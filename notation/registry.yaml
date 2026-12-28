@@ -21479,5 +21479,4 @@ symbols:
     volume: G14
   - latex: 'm_0(n, P)'
     meaning: 'a number for which the ideal sheaf of every closed subscheme of \mathbb{P}^n with the Hilbert polynomial P is m_0(n, P)-regular'
-    concept: castelnuovo-mumford-regularity
     volume: G14

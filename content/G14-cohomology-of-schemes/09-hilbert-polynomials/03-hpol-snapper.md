@@ -21,7 +21,7 @@ It is a numerical polynomial, and its total degree is at most $\dim\operatorname
 We call $P$ the **Snapper polynomial** of $\mathcal{F}$ and $\mathcal{L}_1, \dots, \mathcal{L}_r$. Here $X$ need not be projective, and the $\mathcal{L}_i$ have no positivity. So there may be no section that cuts $X$. The proof replaces the hyperplane by two ideals.
 
 ::: proof
-A polynomial that is $0$ on $\mathbb{Z}^r$ is $0$, so there is at most one. For $m \in \mathbb{Z}^r$ let $\mathcal{L}^m = \mathcal{L}_1^{m_1} \otimes \dots \otimes \mathcal{L}_r^{m_r}$. We fix $r$. For an integer $d \geq -1$ let $E(d)$ be the following claim: for each proper $k$-scheme $Y$ of dimension at most $d$, each coherent $\mathcal{G}$ on $Y$ and all invertible $\mathcal{L}_1, \dots, \mathcal{L}_r$ on $Y$, the function $m \mapsto \chi(Y, \mathcal{G} \otimes \mathcal{L}^m)$ is a polynomial of degree at most $d$. For $d = -1$ the scheme $Y$ is empty, and the function is $0$. Let $d \geq 0$ and assume $E(d - 1)$.
+A polynomial that is $0$ on $\mathbb{Z}^r$ is $0$, so there is at most one. For $m \in \mathbb{Z}^r$ let $\mathcal{L}^m = \mathcal{L}_1^{m_1} \otimes \dots \otimes \mathcal{L}_r^{m_r}$. We fix $r$. For an integer $d \geq -1$ let $E(d)$ be the following claim. Let $Y$ be a proper $k$-scheme of dimension at most $d$, let $\mathcal{G}$ be coherent on $Y$, and let $\mathcal{L}_1, \dots, \mathcal{L}_r$ be invertible on $Y$. Then the function $m \mapsto \chi(Y, \mathcal{G} \otimes \mathcal{L}^m)$ is a polynomial of degree at most $d$. For $d = -1$ the scheme $Y$ is empty, and the function is $0$. Let $d \geq 0$ and assume $E(d - 1)$.
 
 *Reduction to integral schemes.* Fix $Y$ and the $\mathcal{L}_i$. Let $\mathcal{C}$ be the class of the coherent $\mathcal{G}$ on $Y$ for which the function is a polynomial of degree at most $d$. We use dévissage (@lem:sfin-devissage). Twists by $\mathcal{L}^m$ keep sequences exact and $\chi$ is additive, so $\mathcal{C}$ satisfies condition (a). For condition (b) let $Z \subseteq Y$ be an integral closed subscheme. We show that $\mathcal{O}_Z$ is in $\mathcal{C}$. By @prop:cech-projection and part 4 of @prop:sfin-euler we may compute on $Z$, with the restrictions of the $\mathcal{L}_i$. If $\dim Z < d$, then $E(d - 1)$ applies to $Z$. Let $\dim Z = d$.
 
@@ -52,16 +52,19 @@ Let $X$, $\mathcal{F}$, $n$ and $\mathcal{L}_1, \dots, \mathcal{L}_n$ be as in t
 1. We have
 $$ (\mathcal{L}_1 \cdots \mathcal{L}_n \cdot \mathcal{F}) = \sum_{I \subseteq \{1, \dots, n\}}(-1)^{\lvert I\rvert}\chi\Bigl(\mathcal{F} \otimes \bigotimes_{i \in I}\mathcal{L}_i^{-1}\Bigr) . $$ {#eq:hpol-alternating}
 In particular it is an integer.
+
 2. The number does not depend on the order of the $\mathcal{L}_i$. It is additive in each of them: for an invertible sheaf $\mathcal{L}_1'$ we have $((\mathcal{L}_1 \otimes \mathcal{L}_1')\,\mathcal{L}_2 \cdots \mathcal{L}_n \cdot \mathcal{F}) = (\mathcal{L}_1\mathcal{L}_2 \cdots \mathcal{L}_n \cdot \mathcal{F}) + (\mathcal{L}_1'\mathcal{L}_2 \cdots \mathcal{L}_n \cdot \mathcal{F})$.
 3. If $n > \dim\operatorname{Supp}\mathcal{F}$, then the number is $0$. For an exact sequence $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ of coherent sheaves the number of $\mathcal{F}$ is the sum of the numbers of $\mathcal{F}'$ and $\mathcal{F}''$.
 4. Let $\dim X \leq n$, and let $D$ be an effective Cartier divisor on $X$. Then $\dim D \leq n - 1$ and
 $$ (\mathcal{L}_1 \cdots \mathcal{L}_{n-1} \cdot \mathcal{O}_X(D)) = (\mathcal{L}_1|_D \cdots \mathcal{L}_{n-1}|_D) , $$ {#eq:hpol-cut-divisor}
 where the right side is a number on $D$.
+
 5. For an invertible sheaf $\mathcal{L}$ on $X$ the coefficient of $z^n$ in the polynomial $\chi(\mathcal{F} \otimes \mathcal{L}^z)$ is $(\mathcal{L}^n \cdot \mathcal{F})/n!$. If $\mathcal{L}$ is very ample and $n = \dim\operatorname{Supp}\mathcal{F}$, then $(\mathcal{L}^n \cdot \mathcal{F})$ is the degree of $\mathcal{F}$, and it is positive.
 6. If $X$ has pure dimension $1$, then $(\mathcal{L}) = \deg\mathcal{L}$. On a surface in the sense of Chapter 7 the number $(\mathcal{L}\mathcal{M})$ is the intersection number $\mathcal{L} \cdot \mathcal{M}$ of @def:rrsf-intersection.
 :::
 
 ::: proof
+
 1. For a polynomial $g$ let $(\nabla_ig)(z) = g(z) - g(z - e_i)$. The operator $\nabla_i$ sends a monomial without $z_i$ to $0$. A monomial of degree at most $n$ that contains all of $z_1, \dots, z_n$ is $z_1 \cdots z_n$. So $\nabla_1 \cdots \nabla_n$ sends a polynomial of degree at most $n$ to the constant that is its coefficient of $z_1 \cdots z_n$. For the Snapper polynomial $P$ the value of $\nabla_1 \cdots \nabla_nP$ at $0$ is the right side.
 
 2. The first claim follows from the definition. For the second one let $P(u, v, z_2, \dots, z_n)$ be the Snapper polynomial of $\mathcal{F}$ and the $n + 1$ sheaves $\mathcal{L}_1, \mathcal{L}_1', \mathcal{L}_2, \dots, \mathcal{L}_n$. Its degree is at most $n$. For $v = 0$ and for $u = 0$ we get the polynomials of the two numbers on the right. For $u = v = z_1$ we get the polynomial of the left side. There the monomial $z_1z_2 \cdots z_n$ comes only from $uz_2 \cdots z_n$ and from $vz_2 \cdots z_n$. So its coefficient is the sum of these two coefficients.
@@ -93,7 +96,7 @@ The coefficient of $m^2$ is $\frac{1}{2}(l + l')$. Hence $(\mathcal{O}(1)^2) = l
 
 ## A numerical test for ampleness
 
-If $\mathcal{L}$ is ample on $X$, then $(\mathcal{L}^d \cdot Z) > 0$ for each integral closed subscheme $Z$ of dimension $d \geq 1$ (@exr:hpol-ample). The converse is a deep fact.
+If $\mathcal{L}$ is ample on $X$, then $(\mathcal{L}^d \cdot Z) > 0$ for each integral closed subscheme $Z$ of dimension $d \geq 1$ (@exr:hpol-ample). The converse also holds.
 
 ::: theorem thm:hpol-nakai (Nakai's criterion) {lean="none: Mathlib has no ample sheaves"}
 Let $X$ be a proper scheme over an algebraically closed field, and $\mathcal{L}$ an invertible sheaf on $X$. Then $\mathcal{L}$ is ample if and only if $(\mathcal{L}^{\dim Z} \cdot Z) > 0$ for each integral closed subscheme $Z \subseteq X$ of positive dimension.

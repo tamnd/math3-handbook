@@ -39,7 +39,7 @@ For $n = 1$ we have $X = \mathbb{P}^1$ and $0 = 0$. For $n = 2$ the curve is giv
 So the number $\frac{(d-1)(d-2)}{2} - p_a(X)$ is the total length that the projections add at the singular points of the images. For $d \geq 2$ equality holds only for plane curves (@exr:hpol-genus-equality). The twisted cubic goes to a plane cubic with $c = 1$, which has a cusp or a node. The rational quartic of @ex:hpol-quartic goes to a plane quartic with $c = 3$ (@fig:hpol-projection).
 
 ::: figure fig:hpol-projection {fig=g14-hpol-projection width=0.95}
-The rational quartic with the points $(1 : t : t^3 : t^4)$, projected from $Q = (2 : 3 : 4 : -4)$. We draw the chart $2x + w = 1$, in which $Q$ is a point at infinity and the projection is parallel. Left: the curve in space and its shadow. Right: the image in the plane. It has three double points, so $p_a = 0 + 3$.
+The rational quartic with the points $(1 : t : t^3 : t^4)$, projected from $Q = (3 : 3 : 4 : -5)$. We draw the chart $2x - 3y + 2z + w = 1$, in which $Q$ is a point at infinity and the projection is parallel. Left: the curve in space and its shadow. Right: the image in the plane. It has three double points, so $p_a = 0 + 3$.
 :::
 
 ## The polynomials of all subschemes
@@ -61,7 +61,7 @@ $$ r = d + \frac{(d-1)(d-2)}{2} - p_a $$ {#eq:hpol-gotzmann-curve}
 terms. Since $r \geq d$, the bound @eq:hpol-genus-bound holds for every closed subscheme of dimension $1$ and over every field. There is no lower bound: a plane curve with $e$ further points has $p_a = \frac{(d-1)(d-2)}{2} - e$. For integral curves of degree $d \leq 7$ the possible region is shown in @fig:hpol-genus.
 
 ::: figure fig:hpol-genus {fig=g14-hpol-genus width=0.9}
-Pairs of degree and arithmetic genus for $d \leq 7$. The plane curves lie on the upper curve $\frac{(d-1)(d-2)}{2}$, and no integral curve lies above it. In characteristic $0$ the integral curves in $\mathbb{P}^3$ that lie in no plane stay on or below the lower curve, which is Castelnuovo's bound (@exr:hpol-castelnuovo).
+Pairs of degree and arithmetic genus for $d \leq 7$. The plane curves lie on the upper curve $\frac{(d-1)(d-2)}{2}$, and no integral curve lies above it. In characteristic $0$ the integral curves in $\mathbb{P}^3$ that lie in no plane stay on or below the lower curve, which is Castelnuovo's bound (@exr:hpol-castelnuovo). The pairs $(a, b)$ are types of curves on a smooth quadric.
 :::
 
 The number $r$ has a second meaning. It bounds the regularity of all subschemes with the polynomial $P$ at the same time.

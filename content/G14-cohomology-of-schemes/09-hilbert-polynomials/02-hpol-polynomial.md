@@ -20,6 +20,7 @@ Let $r \geq 1$ and let $d \geq 0$ be an integer.
 :::
 
 ::: proof
+
 1. The term of highest degree of $B_\alpha$ is $z^\alpha/\alpha!$. So the $B_\alpha$ are a basis, by induction on the degree. The rule $\binom{z+1}{a} - \binom{z}{a} = \binom{z}{a-1}$ gives $\Delta_jB_\alpha = B_{\alpha - e_j}$, and $0$ if $\alpha_j = 0$. Moreover $B_\alpha(0) = 0$ for $\alpha \neq 0$ and $B_0 = 1$. Put $\Delta^\beta = \Delta_1^{\beta_1}\cdots\Delta_r^{\beta_r}$. For a polynomial $P = \sum c_\alpha B_\alpha$ we get $c_\beta = (\Delta^\beta P)(0)$. This is an integer if $P$ is numerical. The converse holds because the $B_\alpha$ are numerical.
 
 2. Let $g = f(0) + \sum_{0 < \lvert\alpha\rvert \leq d}(\Delta^\alpha f)(0)\,B_\alpha$. The operators $\Delta_i$ commute. So
@@ -68,6 +69,7 @@ So $P_X$ contains three numbers: the dimension of $X$ as its degree, $\deg X$ in
 3. A line has $P(m) = m + 1$. A plane curve of degree $d$ has
 $$ P(m) = dm + 1 - \frac{(d - 1)(d - 2)}{2} $$ {#eq:hpol-plane-curve}
 by @eq:sfin-plane-genus. This is $m + 1$, $2m + 1$, $3m$, $4m - 2$ for $d = 1, 2, 3, 4$.
+
 4. Two skew lines have $P(m) = 2(m + 1) = 2m + 2$. The degree is $2$, as for a conic, but $p_a = -1$.
 :::
 
@@ -80,11 +82,13 @@ Let $n \geq 1$, let $X \subseteq \mathbb{P}^n_k$ be a closed subscheme with the 
 
 1. For all $m \geq -n$
 $$ H_X(m) - P_X(m) = \sum_{i \geq 1}(-1)^i h^i(\mathbb{P}^n_k, \mathcal{I}_X(m)) . $$ {#eq:hpol-difference}
+
 2. Let $\mathcal{I}_X$ be $r$-regular with $r \geq 0$. Then $H_X(m) = h^0(X, \mathcal{O}_X(m)) = P_X(m)$ for all $m \geq r - 1$.
 3. Let $J \subseteq S$ be any homogeneous ideal with the sheaf $\mathcal{I}_X$. Then $P_X$ is the [[hilbert-polynomial]] of the graded module $S/J$. If $k$ is algebraically closed and $X$ is reduced, then $P_X$ is also the Hilbert polynomial of the projective variety of the closed points of $X$ (@def:bzt-hilbert-polynomial).
 :::
 
 ::: proof
+
 1. The saturated ideal is $I_m = H^0(\mathcal{I}_X(m))$, so $H_X(m) = \dim S_m - h^0(\mathcal{I}_X(m))$. For $m \geq -n$ we have $\dim S_m = \chi(\mathcal{O}(m))$ by @cor:cpsp-numbers. Moreover $P_X(m) = \chi(\mathcal{O}(m)) - \chi(\mathcal{I}_X(m))$. We subtract and get $\chi(\mathcal{I}_X(m)) - h^0(\mathcal{I}_X(m))$.
 
 2. We use @thm:sfin-mumford. For $m \geq r - 1$ and $i \geq 1$ the group $H^i(\mathcal{I}_X(m))$ is $0$, since $m \geq r - i$. So $H_X(m) = P_X(m)$ by part 1, because $m \geq -1 \geq -n$. By @cor:sfin-equations $H^i(\mathcal{O}_X(m)) = 0$ for $i > 0$. So $h^0(\mathcal{O}_X(m)) = P_X(m)$.

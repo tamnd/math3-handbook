@@ -35,9 +35,9 @@ At $a = 0$ they become $xz$, $yz$, $z^2$ and $y^3 - x^2w$. The form $z$ also van
 |---|---|---|---|---|---|---|---|
 | $(xz, yz, z^2, y^3 - x^2w)$ | $1$ | $4$ | $7$ | $10$ | $13$ | $16$ | $3m + 1$ |
 
-The missing $1$ is the monomial $zw^{m-1}$. In the chart $w = 1$ it is the function $z$. This function is not $0$ on the scheme of the four forms at $a = 0$, but $x$, $y$ and $z$ kill it. So it lives at the cusp alone. The limit of the curves $C_a$ is the plane cubic with an embedded point at the cusp, which points out of the plane. Section 9.4 proves that this scheme is the limit.
+The missing $1$ is the monomial $zw^{m-1}$. In the chart $w = 1$ it is the function $z$. This function is not $0$ on the scheme of the four forms at $a = 0$, but $x$, $y$ and $z$ kill it. So its support is the cusp. The limit of the curves $C_a$ is the plane cubic with an embedded point at the cusp, which points out of the plane. Section 9.4 proves that this scheme is the limit.
 
-The cubic form is needed. For $a \neq 0$ the three quadrics generate the ideal of $C_a$, since $x(yz - axw) - y(xz - ay^2) = a(y^3 - x^2w)$. At $a = 0$ the quadrics $xz, yz, z^2$ alone leave the whole plane $z = 0$. For $m = 3, 4, 5$ their numbers are $11, 16, 22$, which is too much. How do we know that four forms are enough?
+The cubic form is needed. For $a \neq 0$ the three quadrics generate the ideal of $C_a$, since $x(yz - axw) - y(xz - ay^2) = a(y^3 - x^2w)$. At $a = 0$ the three quadrics $xz, yz, z^2$ leave the whole plane $z = 0$. For $m = 3, 4, 5$ their numbers are $11, 16, 22$, which is too much. How do we know that four forms are enough?
 
 The answer is a theorem. The three lines are values of polynomials for $m \geq 1$, and the polynomial of a family of subschemes over a curve stays the same if and only if the family is flat. So a list of equations is long enough when its count is $3m + 1$. To prove this we need the polynomials for arbitrary sheaves. This is the plan of the first four sections.
 

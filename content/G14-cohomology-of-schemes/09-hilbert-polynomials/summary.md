@@ -19,4 +19,4 @@ title: Summary
 | $H_X$ | the Hilbert function of $X \subseteq \mathbb{P}^n_k$ | @sec:hpol-polynomial |
 | $(\mathcal{L}_1 \cdots \mathcal{L}_n \cdot \mathcal{F})$ | the intersection number of line bundles on $\mathcal{F}$ | @sec:hpol-snapper |
 | $\operatorname{in}(I)$ | the initial ideal of $I$ for a monomial order | @sec:hpol-initial |
-| $m_0(n, P)$ | a bound for the regularity of all $X \subseteq \mathbb{P}^n$ with $P_X = P$ | @sec:hpol-bounded |
+| $m_0(n, P)$ | a number for which the ideal sheaf of every closed subscheme of $\mathbb{P}^n$ with the Hilbert polynomial $P$ is $m_0(n, P)$-regular | @sec:hpol-bounded |
