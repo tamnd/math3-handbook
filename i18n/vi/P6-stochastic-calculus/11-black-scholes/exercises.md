@@ -59,7 +59,7 @@ Một nhà giao dịch bán một quyền chọn mua với giá $C^s$ tính bằ
 :::
 
 ::: exercise exr:bsm-incomplete {level=3}
-Cho $(B^1, B^2)$ là một chuyển động Brown trong $\mathbb{R}^2$ với bộ lọc thông thường của nó, và cho cổ phiếu tuân theo $dS = \mu S \, dt + \sigma S \, dB^1$. Với mỗi $\lambda \in \mathbb{R}$, cho $\mathbb{Q}_\lambda$ có mật độ $\mathcal{E}(-\theta B^1 - \lambda B^2)_T$. Chứng tỏ rằng mỗi $\mathbb{Q}_\lambda$ là một độ đo martingale tương đương. Chứng tỏ rằng $e^{-rT} \mathbb{E}_{\mathbb{Q}_\lambda} \mathbf{1}\{B^2_T > 0\} = e^{-rT} \Phi(-\lambda \sqrt T)$, và suy ra rằng không có chiến lược tự tài trợ nào với giá trị bị chặn có giá trị cuối là $\mathbf{1}\{B^2_T > 0\}$.
+Cho $(B^1, B^2)$ là một chuyển động Brown trong $\mathbb{R}^2$ với bộ lọc thông thường của nó, và cho cổ phiếu tuân theo $dS = \mu S \, dt + \sigma S \, dB^1$. Với mỗi $\lambda \in \mathbb{R}$, gọi $\mathbb{Q}_\lambda$ là độ đo có mật độ $\mathcal{E}(-\theta B^1 - \lambda B^2)_T$. Chứng tỏ rằng mỗi $\mathbb{Q}_\lambda$ là một độ đo martingale tương đương. Chứng tỏ rằng $e^{-rT} \mathbb{E}_{\mathbb{Q}_\lambda} \mathbf{1}\{B^2_T > 0\} = e^{-rT} \Phi(-\lambda \sqrt T)$, và suy ra rằng không có chiến lược tự tài trợ nào có giá trị bị chặn mà giá trị cuối là $\mathbf{1}\{B^2_T > 0\}$.
 :::
 
 ::: exercise exr:bsm-bachelier {level=3}
@@ -71,7 +71,7 @@ Cho $r \ge 0$. Một quyền chọn mua kiểu Mỹ chi trả $(S_\varrho - K)^+
 :::
 
 ::: exercise exr:bsm-compute {level=2 compute=true}
-Ước lượng giá quyền chọn mua ở Mục 11.1 từ $10000$ lần lấy mẫu $S_1$ dưới $\mathbb{Q}$, trước hết theo cách trực tiếp, rồi với biến kiểm soát (control variate) $e^{-rT} S_T - s_0$, có trung bình $0$. Nêu cả hai ước lượng cùng với sai số chuẩn của chúng và tỉ số của các phương sai. Sau đó tính độ lệch chuẩn của sai số phòng hộ với $n = 12$, $52$ và $252$ ngày, và kiểm tra rằng nó gần bằng một hằng số nhân với $n^{-1/2}$.
+Ước lượng giá quyền chọn mua ở Mục 11.1 từ $10000$ lần lấy mẫu $S_1$ dưới $\mathbb{Q}$, trước hết theo cách trực tiếp, rồi với biến kiểm soát (control variate) $e^{-rT} S_T - s_0$, một biến có trung bình $0$. Nêu cả hai ước lượng cùng với sai số chuẩn của chúng và tỉ số của các phương sai. Sau đó tính độ lệch chuẩn của sai số phòng hộ với $n = 12$, $52$ và $252$ thời điểm tái cân bằng, và kiểm tra rằng nó gần bằng một hằng số nhân với $n^{-1/2}$.
 :::
 
 ::: exercise exr:bsm-lean {level=2 lean=true}
@@ -81,6 +81,6 @@ Chứng minh trong Lean với Mathlib rằng $\max(s - k, 0) - \max(k - s, 0) = 
 ## Cùng trao đổi
 
 - Giá của quyền chọn mua không phụ thuộc vào $\mu$. Hai nhà giao dịch bất đồng về tỉ suất sinh lợi trung bình của cổ phiếu vẫn đồng ý về giá. Họ phải đồng ý về điều gì, và vì sao?
-- Phép phòng hộ của @thm:bsm-pde được tái cân bằng tại mọi thời điểm. Bảng ở Mục 11.6 cho thấy cái giá của việc chỉ tái cân bằng tại $n$ ngày. Một khoản phí cho mỗi lần giao dịch làm tăng thêm điều gì, và khi đó nên chọn $n$ ra sao?
+- Phép phòng hộ của @thm:bsm-pde được tái cân bằng tại mọi thời điểm. Bảng ở Mục 11.6 cho thấy cái giá của việc chỉ tái cân bằng tại $n$ thời điểm. Một khoản phí cho mỗi lần giao dịch làm tăng thêm điều gì, và khi đó nên chọn $n$ ra sao?
 - Thị trường của Mục 11.4 là đầy đủ vì nó có một cổ phiếu cho một chuyển động Brown. Những đặc điểm nào của các thị trường thực tế phá vỡ điều này, và cái gì thay cho giá duy nhất?
-- Dự án: sửa `HedgePath` của `examples/P6/blackscholes` để nó phòng hộ với độ biến động $0.25$ trong khi cổ phiếu có độ biến động $0.2$. Kiểm tra rằng khoản lãi dương trên phần lớn các quỹ đạo, sai khác sai số do chỉ tái cân bằng tại $n$ ngày. Sau đó chạy nó với `mu` bằng lãi suất, để các quỹ đạo tuân theo $\mathbb{Q}$, và so sánh khoản lãi trung bình trên $10000$ quỹ đạo với $e^{rT}(C^{0.25} - C^{0.2})$, như trong @exr:bsm-wrong-vol-gain.
+- Dự án: sửa `HedgePath` của `examples/P6/blackscholes` để nó phòng hộ với độ biến động $0.25$ trong khi cổ phiếu có độ biến động $0.2$. Kiểm tra rằng khoản lãi dương trên phần lớn các quỹ đạo, sai khác sai số do chỉ tái cân bằng tại $n$ thời điểm. Sau đó chạy nó với `mu` bằng lãi suất, để các quỹ đạo tuân theo $\mathbb{Q}$, và so sánh khoản lãi trung bình trên $10000$ quỹ đạo với $e^{rT}(C^{0.25} - C^{0.2})$, như trong @exr:bsm-wrong-vol-gain.

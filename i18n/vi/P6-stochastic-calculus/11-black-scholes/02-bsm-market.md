@@ -38,7 +38,7 @@ $$ e^{-rt} X_t = V_0 + \int_0^t \xi_u \, d\widetilde S_u - r \int_0^t D_u \, du 
 Nếu chiến lược là tự tài trợ thì $X = V$, nên $D = 0$ và @eq:bsm-discounted-proof chính là @eq:bsm-discounted. Ngược lại, giả sử có @eq:bsm-discounted. Trừ nó khỏi @eq:bsm-discounted-proof, ta được $D_t = -r \int_0^t D_u \, du$ với mọi $t \le T$, hầu chắc chắn. Trên một quỹ đạo như vậy, $D$ liên tục và $\frac{d}{dt}\big( e^{rt} \int_0^t D_u \, du \big) = e^{rt}(D_t + r \int_0^t D_u \, du) = 0$, nên $\int_0^t D_u \, du = 0$ và $D_t = 0$ với mọi $t$. Vậy $X = V$, tức là @eq:bsm-self-financing.
 :::
 
-Một chiến lược có thể thua lỗ không giới hạn trước khi thắng. Trong một trò chơi công bằng, một người chơi tăng gấp đôi tiền cược sau mỗi lần thua sẽ được $1$ với xác suất $1$, nhưng cần một khoản tín dụng không bị chặn để làm việc đó. Với thời gian liên tục, một chiến lược có thể thử làm như vậy, và vay ngày càng nhiều trong khi cổ phiếu giảm giá. Để loại các chiến lược như thế, ta chặn dưới giá trị.
+Một chiến lược có thể thua lỗ không giới hạn trước khi thắng. Trong một trò chơi công bằng, một người chơi tăng gấp đôi tiền cược sau mỗi lần thua sẽ lãi $1$ với xác suất $1$, nhưng cần một khoản tín dụng không bị chặn để làm việc đó. Với thời gian liên tục, một chiến lược có thể thử làm như vậy, và vay ngày càng nhiều trong khi cổ phiếu giảm giá. Để loại các chiến lược như thế, ta đòi hỏi giá trị bị chặn dưới.
 
 ::: definition def:bsm-arbitrage (Cơ hội kinh doanh chênh lệch giá)
 Một chiến lược tự tài trợ là chấp nhận được nếu có một hằng số $c \ge 0$ sao cho $V_t \ge -c$ với mọi $t \le T$, hầu chắc chắn. Một cơ hội kinh doanh chênh lệch giá là một chiến lược chấp nhận được với
@@ -52,10 +52,10 @@ Lấy $\xi_t = 1$ và $\psi_t = -s_0$: mua một cổ phiếu bằng tiền đi 
 :::
 
 ::: definition def:bsm-european-option (Quyền chọn kiểu châu Âu)
-Cho $h \colon (0, \infty) \to \mathbb{R}$ là một hàm Borel. Quyền lợi tài chính với khoản chi trả $h$ trả $h(S_T)$ tại thời điểm $T$. Quyền chọn mua với giá thực hiện $K > 0$ có $h(x) = (x - K)^+$, và quyền chọn bán có $h(x) = (K - x)^+$.
+Cho $h \colon (0, \infty) \to \mathbb{R}$ là một hàm Borel. Quyền lợi tài chính với khoản chi trả $h$ chi trả $h(S_T)$ tại thời điểm $T$. Quyền chọn mua với giá thực hiện $K > 0$ có $h(x) = (x - K)^+$, và quyền chọn bán có $h(x) = (K - x)^+$.
 :::
 
-Một quyền lợi tài chính như vậy là một **quyền chọn kiểu châu Âu** (European option). Nó chỉ có thể được thực hiện tại $T$, và khoản chi trả của nó chỉ phụ thuộc vào $S_T$. Một quyền chọn kiểu Mỹ có thể được thực hiện tại bất kỳ thời điểm nào trước $T$; Chương 10 trình bày các bài toán loại này, và @exr:bsm-american-call xét quyền chọn mua kiểu Mỹ.
+Một quyền lợi tài chính như vậy là một **quyền chọn kiểu châu Âu** (European option). Nó chỉ có thể được thực hiện tại $T$, và khoản chi trả của nó chỉ phụ thuộc vào $S_T$. Một quyền chọn kiểu Mỹ có thể được thực hiện tại bất kỳ thời điểm nào cho đến $T$; Chương 10 trình bày các bài toán loại này, và @exr:bsm-american-call xét quyền chọn mua kiểu Mỹ.
 
 ::: check chk:bsm-market
 1. Chứng tỏ rằng một chiến lược với $\xi$ và $\psi$ là hằng số thì tự tài trợ.

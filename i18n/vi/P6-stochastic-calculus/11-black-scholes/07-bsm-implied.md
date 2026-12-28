@@ -13,7 +13,7 @@ Cố định $x > 0$, $K > 0$, $\tau > 0$ và $r$, và gọi $c(\sigma)$ là gi�
 :::
 
 ::: proof
-Theo @prop:bsm-greeks, $c'(\sigma) = \nu = x \varphi(d_1) \sqrt \tau > 0$, nên $c$ liên tục và tăng ngặt. Viết $a = \log(x/K) + r \tau$, nên $d_{1,2} = a/(\sigma \sqrt \tau) \pm \frac12 \sigma \sqrt \tau$.
+Theo @prop:bsm-greeks, ta có $c'(\sigma) = \nu = x \varphi(d_1) \sqrt \tau > 0$, nên $c$ liên tục và tăng ngặt. Viết $a = \log(x/K) + r \tau$, nên $d_{1,2} = a/(\sigma \sqrt \tau) \pm \frac12 \sigma \sqrt \tau$.
 
 Khi $\sigma \to \infty$, ta có $d_1 \to \infty$ và $d_2 \to -\infty$, nên $c \to x \cdot 1 - K e^{-r \tau} \cdot 0 = x$. Khi $\sigma \to 0$, có ba trường hợp.
 
@@ -54,15 +54,15 @@ for i := 0; i < 100 && hi-lo > 1e-15; i++ {
 ```
 :::
 
-Với giá $10.4506$ của Mục 11.1, hàm trả về $0.2$. Nếu thị trường tuân theo @eq:bsm-stock thì mọi quyền chọn mua trên cổ phiếu đó sẽ có cùng một độ biến động ngụ ý. Các thị trường thực tế cho thấy một đường cong theo giá thực hiện, gọi là nụ cười (smile) hoặc độ lệch (skew) của độ biến động, và đường cong này thay đổi theo ngày đáo hạn. Một mô hình khớp với mọi quyền chọn mua cùng một lúc để cho độ biến động phụ thuộc vào thời gian và giá.
+Với giá $10.4506$ của Mục 11.1, hàm trả về $0.2$. Nếu thị trường tuân theo @eq:bsm-stock thì mọi quyền chọn mua trên cổ phiếu đó sẽ có cùng một độ biến động ngụ ý. Các thị trường thực tế cho thấy một đường cong theo giá thực hiện, gọi là nụ cười (smile) hoặc độ lệch (skew) của độ biến động, và đường cong này thay đổi theo ngày đáo hạn. Để khớp với mọi quyền chọn mua cùng một lúc, một mô hình cho phép độ biến động phụ thuộc vào thời gian và giá.
 
 ::: definition def:bsm-local-volatility (Độ biến động địa phương)
 Cho $\sigma(t, x) > 0$ là một hàm sao cho phương trình
 $$ dS_t = r S_t \, dt + \sigma(t, S_t) S_t \, dW_t , \qquad S_0 = s_0 , $$ {#eq:bsm-local-volatility}
-với một chuyển động Brown $W$ dưới $\mathbb{Q}$ có một nghiệm duy nhất theo phân phối. Khi đó $\sigma(t, x)$ là một **độ biến động địa phương** (local volatility), và giá của một quyền chọn mua là $C(T, K) = e^{-rT} \, \mathbb{E}_{\mathbb{Q}} (S_T - K)^+$.
+với một chuyển động Brown $W$ dưới $\mathbb{Q}$ có một nghiệm, và nghiệm đó duy nhất theo phân phối. Khi đó $\sigma(t, x)$ là một **độ biến động địa phương** (local volatility), và giá của một quyền chọn mua là $C(T, K) = e^{-rT} \, \mathbb{E}_{\mathbb{Q}} (S_T - K)^+$.
 :::
 
-Dupire phát hiện rằng giá của các quyền chọn mua với mọi giá thực hiện và mọi ngày đáo hạn cho lại hàm này. Giả sử phân phối của $S_T$ có mật độ với mỗi $T > 0$, và $C$ thuộc $C^{1,2}$ theo $(T, K)$ trên $(0, \infty)^2$. Điều này đúng, chẳng hạn, khi $\sigma$ bị chặn và có một cận dưới dương, và $(t, y) \mapsto \sigma(t, e^y)$ trơn với các đạo hàm bị chặn. Khi đó các giá thỏa mãn phương trình tiến (forward equation)
+Dupire phát hiện rằng giá của các quyền chọn mua với mọi giá thực hiện và mọi ngày đáo hạn xác định lại hàm này. Giả sử phân phối của $S_T$ có mật độ với mỗi $T > 0$, và $C$ thuộc $C^{1,2}$ theo $(T, K)$ trên $(0, \infty)^2$. Điều này đúng, chẳng hạn, khi $\sigma$ bị chặn và có một cận dưới dương, và $(t, y) \mapsto \sigma(t, e^y)$ trơn với các đạo hàm bị chặn. Khi đó các giá thỏa mãn phương trình tiến (forward equation)
 $$ \partial_T C = \frac12 \sigma(T, K)^2 K^2 \, \partial_{KK} C - r K \, \partial_K C , \qquad C(0, K) = (s_0 - K)^+ , $$ {#eq:bsm-dupire}
 theo các biến $T$ và $K$, và do đó
 $$ \sigma(T, K)^2 = \frac{2 \big( \partial_T C + r K \, \partial_K C \big)}{K^2 \, \partial_{KK} C} $$
@@ -86,9 +86,9 @@ Hàm $\sigma$ này không bị chặn gần $0$, và một quỹ đạo có th�
 Độ biến động ngụ ý của các giá quyền chọn mua trong mô hình độ biến động địa phương $\sigma(x) = 0.2 \sqrt{100/x}$ theo giá thực hiện từ $60$ đến $150$ (nét liền, có các chấm tại các giá thực hiện được tính), và chính độ biến động địa phương $\sigma(K)$ (nét đứt). Cả hai giảm từ trái sang phải và đi qua $0.2$ tại $100$; đường nét đứt dốc hơn.
 :::
 
-Thị trường của @eq:bsm-stock có một cổ phiếu và một chuyển động Brown. Với các quá trình giá tổng quát, @thm:bsm-no-arbitrage có một định lý đảo của Delbaen và Schachermayer. Cho các giá chiết khấu là các semimartingale bị chặn địa phương. Khi đó một độ đo tương đương mà dưới nó các giá này là martingale địa phương tồn tại khi và chỉ khi không có bữa trưa miễn phí với rủi ro tiến tới không (free lunch with vanishing risk) [@delbaenschachermayer1994]. Điều kiện này nói rằng không có dãy chiến lược chấp nhận được nào có các tính chất sau. Phần âm của các khoản lãi cuối cùng dần tới $0$ một cách đều, và các khoản lãi hội tụ hầu chắc chắn tới một giới hạn $\ge 0$ và dương với xác suất dương. Ta chỉ phát biểu điều này và không chứng minh.
+Thị trường của @eq:bsm-stock có một cổ phiếu và một chuyển động Brown. Với các quá trình giá tổng quát, @thm:bsm-no-arbitrage có một định lý đảo của Delbaen và Schachermayer. Cho các giá chiết khấu là các semimartingale bị chặn địa phương. Khi đó, tồn tại một độ đo tương đương mà dưới nó các giá này là martingale địa phương khi và chỉ khi không có bữa trưa miễn phí với rủi ro tiến tới không (free lunch with vanishing risk) [@delbaenschachermayer1994]. Điều kiện này nói rằng không có dãy chiến lược chấp nhận được nào có đồng thời hai tính chất sau: phần âm của các khoản lãi cuối cùng dần tới $0$ một cách đều, và các khoản lãi hội tụ hầu chắc chắn tới một giới hạn $\ge 0$ và dương với xác suất dương. Ta chỉ phát biểu điều này và không chứng minh.
 
-Gatheral, Jaisson và Rosenbaum phát hiện trong dữ liệu thị trường rằng logarit của độ biến động thực hiện (realized volatility) biến thiên như một chuyển động Brown phân thứ với chỉ số Hurst gần $0.1$, gồ ghề hơn nhiều so với một quá trình khuếch tán [@gatheraljaissonrosenbaum2018]. Các mô hình độ biến động gồ ghề (rough volatility) như vậy thuộc về quyển dự kiến C35 Tính bất định của mô hình và độ biến động gồ ghề.
+Gatheral, Jaisson và Rosenbaum phát hiện trong dữ liệu thị trường rằng lôgarit của độ biến động thực hiện (realized volatility) biến thiên như một chuyển động Brown phân thứ với chỉ số Hurst gần $0.1$, gồ ghề hơn nhiều so với một quá trình khuếch tán [@gatheraljaissonrosenbaum2018]. Các mô hình độ biến động gồ ghề (rough volatility) như vậy thuộc về quyển dự kiến C35 Tính bất định của mô hình và độ biến động gồ ghề.
 
 ::: check chk:bsm-implied
 1. Một quyền chọn mua với $x = K = 100$, $\tau = 1$ và $r = 0.05$ được yết giá $p = 4$. Vì sao nó không có độ biến động ngụ ý?

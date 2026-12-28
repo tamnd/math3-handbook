@@ -14,13 +14,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bsm-market
-1. Khi $\xi$ và $\psi$ là hằng số, $V_t = \xi S_t + \psi e^{rt}$, $\int_0^t \xi \, dS = \xi (S_t - S_0)$ và $\int_0^t \psi r e^{ru} \, du = \psi (e^{rt} - 1)$. Vậy @eq:bsm-self-financing đúng.
+1. Khi $\xi$ và $\psi$ là hằng số, ta có $V_t = \xi S_t + \psi e^{rt}$, $\int_0^t \xi \, dS = \xi (S_t - S_0)$ và $\int_0^t \psi r e^{ru} \, du = \psi (e^{rt} - 1)$. Vậy @eq:bsm-self-financing đúng.
 2. Với $t \ge 1/2$, vế phải của @eq:bsm-self-financing là $S_0 + (S_{1/2} - S_0) = S_{1/2}$, còn $V_t = 0$. Cổ phiếu bị bỏ đi và giá trị $S_{1/2} > 0$ của nó biến mất, nên chiến lược không tự tài trợ.
 :::
 
 ::: answer chk:bsm-emm
 1. Dưới $\mathbb{Q}$, $e^{-rt} S_t$ là một martingale xuất phát từ $s_0$, nên $\mathbb{E}_{\mathbb{Q}} S_t = s_0 e^{rt}$. Dưới $\mathbb{P}$, $S_t = s_0 e^{\mu t} \mathcal{E}(\sigma B)_t$ và $\mathcal{E}(\sigma B)$ là một martingale (@prop:itof-exp-bm), nên $\mathbb{E} S_t = s_0 e^{\mu t}$.
-2. Giá trị chiết khấu là một $\mathbb{Q}$-martingale địa phương. Nó bị chặn dưới bởi $-c$, và chỉ vì lý do này mà nó là một martingale trên dưới $\mathbb{Q}$ (@prop:qvs-supermartingale), nên $\mathbb{E}_{\mathbb{Q}} \widetilde V_T \le V_0 = 0$.
+2. Giá trị chiết khấu là một $\mathbb{Q}$-martingale địa phương. Nó bị chặn dưới bởi $-c$, và chỉ vì lý do này mà nó là một $\mathbb{Q}$-martingale trên (@prop:qvs-supermartingale), nên $\mathbb{E}_{\mathbb{Q}} \widetilde V_T \le V_0 = 0$.
 :::
 
 ::: answer chk:bsm-completeness
@@ -34,7 +34,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bsm-greeks
-1. Theo @eq:bsm-greeks, $\sigma \tau x^2 \Gamma = \sigma \tau x^2 \varphi(d_1)/(x \sigma \sqrt \tau) = x \varphi(d_1) \sqrt \tau = \nu$. Với các số đã cho, $0.2 \cdot 1 \cdot 10^4 \cdot 0.01876 = 37.52$.
+1. Theo @eq:bsm-greeks, ta có $\sigma \tau x^2 \Gamma = \sigma \tau x^2 \varphi(d_1)/(x \sigma \sqrt \tau) = x \varphi(d_1) \sqrt \tau = \nu$. Với các số đã cho, $0.2 \cdot 1 \cdot 10^4 \cdot 0.01876 = 37.52$.
 2. Với $s = \sigma$, vế phải bằng $0$, nên $V_T = h(S_T)$: phép phòng hộ với độ biến động thật sao chép quyền lợi tài chính, như trong @thm:bsm-pde.
 :::
 
@@ -68,11 +68,11 @@ Công thức Itô (@cor:itof-time) với $d\langle S \rangle = \sigma^2 S^2 \, d
 :::
 
 ::: solution exr:bsm-heat
-Với $y = \log x$, ta có $\partial_t v = e^{-r \tau}(r w - \partial_\tau w)$, $\partial_x v = e^{-r \tau} \partial_y w / x$ và $\partial_{xx} v = e^{-r \tau} (\partial_{yy} w - \partial_y w)/x^2$. Thay chúng vào @eq:bsm-pde và chia cho $e^{-r \tau}$: $r w - \partial_\tau w + \frac12 \sigma^2 (\partial_{yy} w - \partial_y w) + r \partial_y w - r w = 0$, tức là phương trình của $w$. Với $b = r - \frac12 \sigma^2$ và $w(\tau, y) = u(\tau, y + b \tau)$, ta có $\partial_\tau w = \partial_\tau u + b \partial_z u$, $\partial_y w = \partial_z u$ và $\partial_{yy} w = \partial_{zz} u$, nên các số hạng chứa $b$ triệt tiêu và $\partial_\tau u = \frac12 \sigma^2 \partial_{zz} u$.
+Với $y = \log x$, ta có $\partial_t v = e^{-r \tau}(r w - \partial_\tau w)$, $\partial_x v = e^{-r \tau} \partial_y w / x$ và $\partial_{xx} v = e^{-r \tau} (\partial_{yy} w - \partial_y w)/x^2$. Thay chúng vào @eq:bsm-pde và chia cho $e^{-r \tau}$, ta được $r w - \partial_\tau w + \frac12 \sigma^2 (\partial_{yy} w - \partial_y w) + r \partial_y w - r w = 0$, tức là phương trình của $w$. Với $b = r - \frac12 \sigma^2$ và $w(\tau, y) = u(\tau, y + b \tau)$, ta có $\partial_\tau w = \partial_\tau u + b \partial_z u$, $\partial_y w = \partial_z u$ và $\partial_{yy} w = \partial_{zz} u$, nên các số hạng chứa $b$ triệt tiêu và $\partial_\tau u = \frac12 \sigma^2 \partial_{zz} u$.
 :::
 
 ::: solution exr:bsm-put-greeks
-Theo @eq:bsm-put, $P = C - x + K e^{-r \tau}$. Vậy $\Delta_P = \Phi(d_1) - 1 = -\Phi(-d_1)$, $\Gamma_P = \Gamma$, $\nu_P = \nu$, và $\Theta_P = \Theta + r K e^{-r \tau} = -x \varphi(d_1) \sigma/(2 \sqrt \tau) + r K e^{-r \tau} \Phi(-d_2)$. Với các số đã cho, $\Delta_P = -0.3632$, $\Gamma_P = 0.01876$, $\nu_P = 37.524$ và $\Theta_P = -6.4140 + 4.7561 = -1.658$. Gamma và vega giống như của quyền chọn mua.
+Theo @eq:bsm-put, ta có $P = C - x + K e^{-r \tau}$. Vậy $\Delta_P = \Phi(d_1) - 1 = -\Phi(-d_1)$, $\Gamma_P = \Gamma$, $\nu_P = \nu$, và $\Theta_P = \Theta + r K e^{-r \tau} = -x \varphi(d_1) \sigma/(2 \sqrt \tau) + r K e^{-r \tau} \Phi(-d_2)$. Với các số đã cho, $\Delta_P = -0.3632$, $\Gamma_P = 0.01876$, $\nu_P = 37.524$ và $\Theta_P = -6.4140 + 4.7561 = -1.658$. Gamma và vega giống như của quyền chọn mua.
 :::
 
 ::: solution exr:bsm-forward
@@ -94,11 +94,11 @@ Theo @exr:bsm-vega-limits, giá quyền chọn bán liên tục và tăng ngặt
 :::
 
 ::: solution exr:bsm-log-law
-Theo @eq:ssde-gbm-solution, $\log S_T = \log s_0 + (\mu - \frac12 \sigma^2) T + \sigma B_T$, có phân phối chuẩn dưới $\mathbb{P}$ với trung bình đã nêu và phương sai $\sigma^2 T$. Dưới $\mathbb{Q}$, $B_T = W_T - \theta T$ với $W_T$ có phân phối chuẩn $N(0, T)$, và $\mu - \sigma \theta = r$. Vậy $\mathbb{P}(S_1 > 100) = \mathbb{P}(0.08 + 0.2 Z > 0) = \Phi(0.4) = 0.6554$ và $\mathbb{Q}(S_1 > 100) = \Phi(0.15) = 0.5596$.
+Theo @eq:ssde-gbm-solution, ta có $\log S_T = \log s_0 + (\mu - \frac12 \sigma^2) T + \sigma B_T$, một biến có phân phối chuẩn dưới $\mathbb{P}$ với trung bình đã nêu và phương sai $\sigma^2 T$. Dưới $\mathbb{Q}$, $B_T = W_T - \theta T$ với $W_T$ có phân phối chuẩn $N(0, T)$, và $\mu - \sigma \theta = r$. Vậy $\mathbb{P}(S_1 > 100) = \mathbb{P}(0.08 + 0.2 Z > 0) = \Phi(0.4) = 0.6554$ và $\mathbb{Q}(S_1 > 100) = \Phi(0.15) = 0.5596$.
 :::
 
 ::: solution exr:bsm-wrong-vol-gain
-(a) Theo @thm:bsm-pde phần 3, chiến lược sao chép bắt đầu từ $C^\sigma$ kết thúc tại $(S_T - K)^+$. Số tiền $C^s - C^\sigma$ trong trái phiếu tăng thành $e^{rT}(C^s - C^\sigma)$, và tổng của hai chiến lược tự tài trợ là tự tài trợ. Sau khi chi trả quyền chọn mua, người đó giữ lại $e^{rT}(C^s - C^\sigma)$, một số dương vì $C$ tăng ngặt theo độ biến động (@prop:bsm-implied-unique).
+(a) Theo phần 3 của @thm:bsm-pde, chiến lược sao chép bắt đầu từ $C^\sigma$ kết thúc tại $(S_T - K)^+$. Số tiền $C^s - C^\sigma$ trong trái phiếu tăng thành $e^{rT}(C^s - C^\sigma)$, và tổng của hai chiến lược tự tài trợ là tự tài trợ. Sau khi chi trả quyền chọn mua, người đó giữ lại $e^{rT}(C^s - C^\sigma)$, một số dương vì $C$ tăng ngặt theo độ biến động (@prop:bsm-implied-unique).
 
 (b) Theo @eq:bsm-wrong-volatility, khoản lãi $V_T - (S_T - K)^+$ là tích phân của $\frac12 e^{r(T - t)} \Gamma^s_t S_t^2 (s^2 - \sigma^2) \ge 0$. Để tính trung bình của nó, ta viết $\widetilde V_T = C^s + \int_0^T \xi \, d\widetilde S = C^s + \int_0^T \xi \sigma \widetilde S \, dW$, với $0 \le \xi \le 1$, vì khoản chi trả của quyền chọn mua là một hàm tăng và Lipschitz với hằng số $1$. Ở đây $\mathbb{E}_{\mathbb{Q}} \int_0^T \widetilde S_t^2 \, dt < \infty$, nên tích phân có trung bình $0$ dưới $\mathbb{Q}$, và $\mathbb{E}_{\mathbb{Q}} \widetilde V_T = C^s$. Cùng với $e^{-rT} \mathbb{E}_{\mathbb{Q}} (S_T - K)^+ = C^\sigma$ (@cor:bsm-price), trung bình chiết khấu của khoản lãi là $C^s - C^\sigma$.
 :::
@@ -108,11 +108,11 @@ Theo @eq:ssde-gbm-solution, $\log S_T = \log s_0 + (\mu - \frac12 \sigma^2) T + 
 :::
 
 ::: solution exr:bsm-bachelier
-Với $c \in \mathbb{R}$ và $d > 0$, $\mathbb{E}(c + d Z)^+ = \int_{-c/d}^\infty (c + d z) \varphi(z) \, dz = c \Phi(c/d) + d \varphi(c/d)$, vì $\int_a^\infty z \varphi(z) \, dz = \varphi(a)$. Với $c = S_0 - K$ và $d = a \sqrt T$, đây là công thức cần chứng minh, và tại $K = S_0$ nó cho $a \sqrt T \varphi(0) = a \sqrt T/\sqrt{2 \pi}$. Với các số đã cho, giá này là $7.9788$, cận của @exr:bsm-zero-rate, nên khi giá thực hiện bằng giá cổ phiếu, giá của Bachelier cao hơn giá $7.9656$ của mô hình có độ biến động $0.2$. Trong mô hình Bachelier, cổ phiếu có thể trở thành âm: $\mathbb{Q}(S_1 < 0) = \Phi(-5) = 2.87 \cdot 10^{-7}$.
+Với $c \in \mathbb{R}$ và $d > 0$, ta có $\mathbb{E}(c + d Z)^+ = \int_{-c/d}^\infty (c + d z) \varphi(z) \, dz = c \Phi(c/d) + d \varphi(c/d)$, vì $\int_a^\infty z \varphi(z) \, dz = \varphi(a)$. Với $c = S_0 - K$ và $d = a \sqrt T$, đây là công thức cần chứng minh, và tại $K = S_0$ nó cho $a \sqrt T \varphi(0) = a \sqrt T/\sqrt{2 \pi}$. Với các số đã cho, giá này là $7.9788$, cận của @exr:bsm-zero-rate, nên khi giá thực hiện bằng giá cổ phiếu, giá của Bachelier cao hơn giá $7.9656$ của mô hình có độ biến động $0.2$. Trong mô hình Bachelier, cổ phiếu có thể trở thành âm: $\mathbb{Q}(S_1 < 0) = \Phi(-5) = 2.87 \cdot 10^{-7}$.
 :::
 
 ::: solution exr:bsm-american-call
-Vì $r \ge 0$ và $\varrho \le T$, $e^{-r \varrho}(S_\varrho - K)^+ = (\widetilde S_\varrho - e^{-r \varrho} K)^+ \le (\widetilde S_\varrho - e^{-rT} K)^+$. Giá chiết khấu của cổ phiếu là một $\mathbb{Q}$-martingale liên tục (@prop:bsm-emm), nên $\widetilde S_\varrho = \mathbb{E}_{\mathbb{Q}}[\widetilde S_T \mid \mathcal{F}_\varrho]$ theo @thm:ctm-optional-stopping với các thời điểm dừng $\varrho \le T$. Đặt $c = e^{-rT} K$. Vì $(y - c)^+ \ge y - c$ và $(y - c)^+ \ge 0$, tính đơn điệu của kỳ vọng có điều kiện (@thm:cexp-properties) cho $\mathbb{E}_{\mathbb{Q}}[(\widetilde S_T - c)^+ \mid \mathcal{F}_\varrho] \ge (\widetilde S_\varrho - c)^+$. Lấy trung bình, ta được $\mathbb{E}_{\mathbb{Q}} e^{-r \varrho}(S_\varrho - K)^+ \le \mathbb{E}_{\mathbb{Q}} (\widetilde S_T - c)^+ = C$. Lựa chọn $\varrho = T$ đạt được cận này, nên chờ đến $T$ là tối ưu.
+Vì $r \ge 0$ và $\varrho \le T$, ta có $e^{-r \varrho}(S_\varrho - K)^+ = (\widetilde S_\varrho - e^{-r \varrho} K)^+ \le (\widetilde S_\varrho - e^{-rT} K)^+$. Giá chiết khấu của cổ phiếu là một $\mathbb{Q}$-martingale liên tục (@prop:bsm-emm), nên $\widetilde S_\varrho = \mathbb{E}_{\mathbb{Q}}[\widetilde S_T \mid \mathcal{F}_\varrho]$ theo @thm:ctm-optional-stopping với các thời điểm dừng $\varrho \le T$. Đặt $c = e^{-rT} K$. Vì $(y - c)^+ \ge y - c$ và $(y - c)^+ \ge 0$, tính đơn điệu của kỳ vọng có điều kiện (@thm:cexp-properties) cho $\mathbb{E}_{\mathbb{Q}}[(\widetilde S_T - c)^+ \mid \mathcal{F}_\varrho] \ge (\widetilde S_\varrho - c)^+$. Lấy trung bình, ta được $\mathbb{E}_{\mathbb{Q}} e^{-r \varrho}(S_\varrho - K)^+ \le \mathbb{E}_{\mathbb{Q}} (\widetilde S_T - c)^+ = C$. Lựa chọn $\varrho = T$ đạt được cận này, nên chờ đến $T$ là tối ưu.
 :::
 
 ::: solution exr:bsm-compute

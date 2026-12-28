@@ -1,5 +1,5 @@
 ---
-title: Liên kết: không có kinh doanh chênh lệch giá như một quan hệ đối ngẫu
+title: "Liên hệ: sự vắng mặt của cơ hội kinh doanh chênh lệch giá như một quan hệ đối ngẫu"
 source: content/P6-stochastic-calculus/11-black-scholes/08-bsm-link-duality.md
 source_hash: "7bc13878"
 translator: agent

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một nhà giao dịch đã bán một quyền chọn muốn biết giá của nó thay đổi ra sao khi cổ phiếu, thời gian hoặc độ biến động thay đổi. Các đạo hàm của giá trả lời câu hỏi này, và mỗi đạo hàm được đặt tên bằng một chữ cái Hy Lạp.
+Một nhà giao dịch đã bán một quyền chọn muốn biết giá của nó thay đổi ra sao khi cổ phiếu, thời gian hoặc độ biến động thay đổi. Các đạo hàm của giá trả lời câu hỏi này, và mỗi đạo hàm được ký hiệu bằng một chữ cái Hy Lạp.
 
 ::: definition def:bsm-greeks (Các hệ số Hy Lạp)
 Cho $v(t, x)$ là giá của một quyền lợi tài chính tại thời điểm $t$ khi $S_t = x$, tính với độ biến động $\sigma$. Các hệ số delta, gamma, theta và vega của nó là
@@ -53,15 +53,15 @@ Hàm $u$ là nghiệm của @eq:bsm-pde với $s$ thay cho $\sigma$. Công thứ
 $$ e^{-rt} u(t, S_t) = u(0, s_0) + \int_0^t \partial_x u \, d\widetilde S + \int_0^t e^{-rq} \Big( \partial_t u - r u + r S_q \partial_x u + \frac12 \sigma^2 S_q^2 \partial_{xx} u \Big) dq , $$
 với $u$ và các đạo hàm của nó lấy tại $(q, S_q)$. Theo phương trình của $u$, hàm dưới dấu tích phân cuối là $\frac12 e^{-rq} (\sigma^2 - s^2) S_q^2 \partial_{xx} u$. Lấy $\widetilde V_t$ trừ đi đẳng thức này, ta được
 $$ \widetilde V_t - e^{-rt} u(t, S_t) = \frac12 \int_0^t e^{-rq} \, \Gamma^s_q \, S_q^2 \, (s^2 - \sigma^2) \, dq \qquad (t < T) . $$
-Cho $t \to T$. Vế trái dần tới $\widetilde V_T - e^{-rT} h(S_T)$, nhờ tính liên tục của $\widetilde V$ và phần 1 của @thm:bsm-pde. Hàm dưới dấu tích phân ở vế phải có dấu của $s^2 - \sigma^2$ với mọi $q$, nên các tích phân hội tụ tới tích phân trên $[0, T]$ theo @thm:mct-monotone. Nhân hai vế với $e^{rT}$.
+Cho $t \to T$. Vế trái dần tới $\widetilde V_T - e^{-rT} h(S_T)$, nhờ tính liên tục của $\widetilde V$ và phần 1 của @thm:bsm-pde. Hàm dưới dấu tích phân ở vế phải cùng dấu với $s^2 - \sigma^2$ với mọi $q$, nên các tích phân hội tụ tới tích phân trên $[0, T]$ theo @thm:mct-monotone. Nhân hai vế với $e^{rT}$.
 :::
 
 Phần lãi hoặc lỗ lớn nhất ở nơi gamma lớn, tức là gần giá thực hiện khi sắp đến ngày đáo hạn. Một nhà giao dịch bán quyền chọn và phòng hộ chúng bằng một độ biến động cao hơn độ biến động mà cổ phiếu thể hiện sẽ có lãi hầu chắc chắn, và đổi lại người mua phải trả giá cao hơn (@exr:bsm-wrong-vol-gain). El Karoui, Jeanblanc-Picqué và Shreve nghiên cứu công thức này và tính bền vững của phép phòng hộ khi độ biến động là ngẫu nhiên [@elkarouijeanblancshreve1998].
 
-Một phép phòng hộ thực tế chỉ được tái cân bằng tại hữu hạn ngày. Tại mỗi ngày $t_i = iT/n$, nó giữ lượng cổ phiếu bằng delta $\partial_x v(t_i, S_{t_i})$ cho đến ngày tiếp theo, và giữ phần giá trị còn lại trong trái phiếu.
+Một phép phòng hộ thực tế chỉ được tái cân bằng tại hữu hạn thời điểm. Tại mỗi thời điểm $t_i = iT/n$, nó giữ lượng cổ phiếu bằng delta $\partial_x v(t_i, S_{t_i})$ cho đến thời điểm tiếp theo, và giữ phần giá trị còn lại trong trái phiếu.
 
 ::: algorithm alg:bsm-hedge (Phòng hộ delta với thời gian rời rạc)
-Hàm `HedgePath` của `examples/P6/blackscholes` đi theo một quỹ đạo của cổ phiếu dưới $\mathbb{P}$ với tỉ suất sinh lợi trung bình `mu`, xuất phát từ giá trị `value[0]`, giá của quyền chọn mua. Giữa hai ngày, cổ phiếu thay đổi theo một bước chính xác của @eq:bsm-stock.
+Hàm `HedgePath` của `examples/P6/blackscholes` đi theo một quỹ đạo của cổ phiếu dưới $\mathbb{P}$ với tỉ suất sinh lợi trung bình `mu`, xuất phát từ giá trị `value[0]`, giá của quyền chọn mua. Giữa hai thời điểm tái cân bằng liên tiếp, cổ phiếu thay đổi theo một bước chính xác của @eq:bsm-stock.
 
 ```go file=examples/P6/blackscholes/blackscholes.go region=hedge
 for i := 0; i < n; i++ {
@@ -79,23 +79,23 @@ for i := 0; i < n; i++ {
 :::
 
 ::: example ex:bsm-hedge-path (Một quỹ đạo được phòng hộ)
-Với hạt giống $1105$, $\mu = 0.1$ và $252$ ngày, quyền chọn mua ở Mục 11.1 được phòng hộ dọc theo một quỹ đạo. Cổ phiếu kết thúc tại $S_1 = 86.6511$, nên quyền chọn mua chi trả $0$, và danh mục đầu tư kết thúc tại $V_1 = 0.3423$ (@fig:bsm-hedge). Trên $10000$ quỹ đạo, với các hạt giống $1102$, $1103$ và $1104$ cho $12$, $52$ và $252$ ngày, sai số $V_T - (S_T - K)^+$ có trung bình và độ lệch chuẩn như dưới đây; trung bình cách $0$ không quá hai sai số chuẩn.
+Với hạt giống $1105$, $\mu = 0.1$ và $252$ thời điểm tái cân bằng, quyền chọn mua ở Mục 11.1 được phòng hộ dọc theo một quỹ đạo. Cổ phiếu kết thúc tại $S_1 = 86.6511$, nên quyền chọn mua chi trả $0$, và danh mục đầu tư kết thúc tại $V_1 = 0.3423$ (@fig:bsm-hedge). Trên $10000$ quỹ đạo, với các hạt giống $1102$, $1103$ và $1104$ cho $12$, $52$ và $252$ thời điểm, sai số $V_T - (S_T - K)^+$ có trung bình và độ lệch chuẩn như dưới đây; trung bình cách $0$ không quá hai sai số chuẩn.
 
-| số ngày $n$ | trung bình (sai số chuẩn) | độ lệch chuẩn | độ lệch chuẩn nhân với $\sqrt n$ |
+| số thời điểm $n$ | trung bình (sai số chuẩn) | độ lệch chuẩn | độ lệch chuẩn nhân với $\sqrt n$ |
 |---|---|---|---|
 | $12$ | $-0.0032$ $(0.0187)$ | $1.8652$ | $6.461$ |
 | $52$ | $-0.0111$ $(0.0093)$ | $0.9270$ | $6.685$ |
 | $252$ | $0.0012$ $(0.0044)$ | $0.4392$ | $6.973$ |
 
-Độ lệch chuẩn giảm như $n^{-1/2}$, nên muốn giảm một nửa sai số thì cần số ngày gấp bốn lần (@fig:bsm-hedging-error).
+Độ lệch chuẩn giảm như $n^{-1/2}$, nên muốn giảm một nửa sai số thì cần số thời điểm gấp bốn lần (@fig:bsm-hedging-error).
 :::
 
 ::: figure fig:bsm-hedge {fig=p6-bsm-hedge width=0.95}
-(a) Một quỹ đạo của cổ phiếu dưới $\mathbb{P}$ trên $[0, 1]$ với $252$ ngày (hạt giống $1105$), từ $100$ đến $86.6511$, và giá thực hiện $100$ (nét đứt). (b) Giá trị $V_t$ của phép phòng hộ delta (nét liền) và giá $v(t, S_t)$ của quyền chọn mua (nét đứt) dọc theo cùng quỹ đạo đó. Hai đường cong luôn gần nhau và kết thúc gần $0$: $V_1 = 0.3423$ và khoản chi trả là $0$.
+(a) Một quỹ đạo của cổ phiếu dưới $\mathbb{P}$ trên $[0, 1]$ với $252$ thời điểm tái cân bằng (hạt giống $1105$), từ $100$ đến $86.6511$, và giá thực hiện $100$ (nét đứt). (b) Giá trị $V_t$ của phép phòng hộ delta (nét liền) và giá $v(t, S_t)$ của quyền chọn mua (nét đứt) dọc theo cùng quỹ đạo đó. Hai đường cong luôn gần nhau và kết thúc gần $0$: $V_1 = 0.3423$ và khoản chi trả là $0$.
 :::
 
 ::: figure fig:bsm-hedging-error {fig=p6-bsm-hedging-error width=0.95}
-Biểu đồ tần suất của sai số phòng hộ $V_T - (S_T - K)^+$ trên $10000$ quỹ đạo với (a) $12$, (b) $52$ và (c) $252$ ngày, với cùng thang ngang từ $-6$ đến $6$. Mỗi biểu đồ có tâm gần $0$, và độ phân tán giảm: độ lệch chuẩn đi từ $1.87$ xuống $0.93$ và $0.44$. $59$ sai số với $12$ ngày và $2$ sai số với $52$ ngày nằm ngoài $[-6, 6]$ không được vẽ.
+Biểu đồ tần suất của sai số phòng hộ $V_T - (S_T - K)^+$ trên $10000$ quỹ đạo với (a) $12$, (b) $52$ và (c) $252$ thời điểm tái cân bằng, với cùng thang ngang từ $-6$ đến $6$. Mỗi biểu đồ có tâm gần $0$, và độ phân tán giảm: độ lệch chuẩn đi từ $1.87$ xuống $0.93$ và $0.44$. Có $59$ sai số với $12$ thời điểm và $2$ sai số với $52$ thời điểm nằm ngoài $[-6, 6]$; chúng không được vẽ.
 :::
 
 ::: check chk:bsm-greeks
