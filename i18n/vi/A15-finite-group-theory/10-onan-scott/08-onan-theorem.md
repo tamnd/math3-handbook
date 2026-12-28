@@ -97,7 +97,7 @@ Các bậc là $|N : N_x|$. Câu cuối cùng của định lý là @prop:onan-i
 :::
 
 ::: figure fig:onan-types {fig=a15-onan-types width=0.95}
-Các câu hỏi của chứng minh dưới dạng một cây quyết định. Mỗi câu hỏi nói về đế $N \cong T^k$ và nhóm con ổn định $N_x$. Nhánh bên trái luôn là câu trả lời có. Năm lá là năm kiểu.
+Các câu hỏi của chứng minh dưới dạng một cây quyết định. Mỗi câu hỏi nói về đế $N \cong T^k$ và nhóm con ổn định $N_x$. Nhánh bên trái luôn là câu trả lời "có". Năm lá là năm kiểu.
 :::
 
 Sự phân loại các nhóm đơn hữu hạn xuất hiện ở đâu? Nó chỉ xuất hiện qua giả thuyết Schreier, trong câu cuối cùng của phát biểu. Danh sách năm kiểu không cần đến nó.
@@ -115,7 +115,7 @@ Mỗi kiểu xuất hiện ở những bậc nào? Đến bậc 1000, định l�
 - *Kiểu tích vòng hoa xoắn*: bậc là $|T|^k \ge 60^2$. Không có nhóm nào đến bậc 1000, và điều này không cần giả thuyết nào.
 
 ::: figure fig:onan-degrees {fig=a15-onan-degrees width=0.95}
-Các bậc không vượt quá 1000 mà tại đó mỗi kiểu có một nhóm nguyên thủy. Mỗi dấu là một bậc. Với kiểu hầu đơn, các dấu lấp đầy cả đường từ 5 trở đi. Đường của kiểu tích vòng hoa xoắn trống.
+Các bậc không vượt quá 1000 mà tại đó mỗi kiểu có một nhóm nguyên thủy. Mỗi vạch là một bậc. Với kiểu hầu đơn, các vạch lấp đầy cả đường từ 5 trở đi. Đường của kiểu tích vòng hoa xoắn trống.
 :::
 
 Nếu $n$ không phải là số nguyên tố, không phải là một lũy thừa $m^l$ với $l \ge 2$, và cũng không phải là cấp của một nhóm đơn, thì chỉ kiểu hầu đơn là có thể. Vậy phần khó của một danh sách các nhóm nguyên thủy là danh sách các nhóm con tối đại của các nhóm hầu đơn.

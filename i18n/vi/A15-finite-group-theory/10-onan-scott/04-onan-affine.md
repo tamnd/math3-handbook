@@ -31,7 +31,7 @@ Một nhóm nguyên thủy thuộc *kiểu hầu đơn* nếu đế của nó l�
 
 Phần 2 cần giả thiết rằng $M$ không chứa $\operatorname{Inn}(T)$. Nhóm $M = A_5$ tối đại trong $S_5$, nhưng tác động của $S_5$ lên hai lớp kề của nó không trung thành.
 
-Ở đây còn một câu hỏi để ngỏ: $T$ có thể chính quy không, tức là có thể xảy ra $T \cap G_x = 1$ không? Câu trả lời là không. Chứng minh của ta giả sử giả thuyết Schreier, nên rốt cuộc nó dựa vào định lý phân loại các nhóm đơn hữu hạn. Xem @prop:onan-inner.
+Ở đây còn một câu hỏi để ngỏ: $T$ có thể chính quy không, tức là có thể xảy ra $T \cap G_x = 1$ không? Câu trả lời là không. Chứng minh của ta giả sử giả thuyết Schreier đúng, nên rốt cuộc nó dựa vào sự phân loại các nhóm đơn hữu hạn. Xem @prop:onan-inner.
 
 ## Các nhóm nguyên thủy bậc 5, 6, 7 và 8
 
