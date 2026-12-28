@@ -4,6 +4,8 @@ import (
 	"maps"
 	"slices"
 	"testing"
+
+	"github.com/tamnd/math3-handbook/examples/G14/cech"
 )
 
 func TestPattern(t *testing.T) {
@@ -152,31 +154,6 @@ func TestSplit(t *testing.T) {
 	}
 }
 
-// All extensions of O(3) by O(-3) over F_7: the middle has the matrix with the rows (t^-3, f) and (0, t^3), and f has
-// the exponents -2, ..., 2.
-func TestExtensions(t *testing.T) {
-	count := map[int]int{}
-	for c := range 7 * 7 * 7 * 7 * 7 {
-		f := Laurent{}
-		for e, x := -2, c; e <= 2; e, x = e+1, x/7 {
-			if x%7 != 0 {
-				f[e] = x % 7
-			}
-		}
-		s := Split(7, [][]Laurent{{{-3: 1}, f}, {{}, {3: 1}}})
-		if s[0]+s[1] != 0 {
-			t.Fatalf("degree of %v is not 0", s)
-		}
-		count[s[0]]++
-	}
-	want := map[int]int{0: 14406, 1: 2352, 2: 48, 3: 1}
-	for a, n := range want {
-		if count[a] != n {
-			t.Errorf("type (%d, %d) occurs %d times, want %d", a, -a, count[a], n)
-		}
-	}
-}
-
 // All matrices (t^-3, f; 0, t^3) over F_7 with exponents of f from -2 to 2.
 // The type is (3-r, r-3), where r is the rank of the matrix (c_{j-i}).
 func TestAllTypes(t *testing.T) {
@@ -196,11 +173,8 @@ func TestAllTypes(t *testing.T) {
 			t.Fatalf("degree of %v is not 0: %v", f, got)
 		}
 		m := [][]int{{c[2], c[3], c[4]}, {c[1], c[2], c[3]}, {c[0], c[1], c[2]}}
-		det := m[0][0]*(m[1][1]*m[2][2]-m[1][2]*m[2][1]) -
-			m[0][1]*(m[1][0]*m[2][2]-m[1][2]*m[2][0]) +
-			m[0][2]*(m[1][0]*m[2][1]-m[1][1]*m[2][0])
-		if (det%prime != 0) != (got[0] == 0) {
-			t.Fatalf("type of %v is %v, determinant %d", f, got, det)
+		if r := cech.Rank(prime, m); got[0] != 3-r {
+			t.Fatalf("type of %v is %v, rank %d", f, got, r)
 		}
 		counts[got[0]]++
 	}

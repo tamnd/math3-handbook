@@ -30,7 +30,7 @@ The next theorem shows that $X$ is never empty.
 
 ## The cohomology
 
-For $J \subseteq \{1, \dots, r\}$ let $d_J$ be the sum of the $d_j$ with $j \in J$. The symbol $\binom{m+n}{n}$ is the polynomial @eq:cpsp-euler.
+For $J \subseteq \{1, \dots, r\}$ let $d_J$ be the sum of the $d_j$ with $j \in J$. The symbol $\binom{m+n}{n}$ is the polynomial @eq:cpsp-euler. We write $\chi$ for the alternating sum of the $h^i$, as in @cor:cpsp-numbers.
 
 ::: theorem thm:cpsp-intersection (Cohomology of a complete intersection) {lean="none: the statement uses the cohomology of the twisting sheaves on projective space, which this library has not stated yet"}
 Let $X \subseteq \mathbb{P}^n_k$ be a complete intersection of type $(d_1, \dots, d_r)$ with $r < n$, let $D = n - r$ and $R = S/(f_1, \dots, f_r)$. Then for all $m \in \mathbb{Z}$:
@@ -43,14 +43,14 @@ Let $X \subseteq \mathbb{P}^n_k$ be a complete intersection of type $(d_1, \dots
 ::: proof
 We use induction on $r$. For $r = 0$ we have $X = \mathbb{P}^n_k$, and the claims are @thm:cpsp-cohomology and @cor:cpsp-numbers. Let $r \geq 1$. Let $X'$ be the complete intersection of $f_1, \dots, f_{r-1}$ and $R'$ its ring. Its dimension is $D + 1 \geq 2$. Since $f_r$ acts injectively on $R'$, the sequence of graded modules
 $$ 0 \to R'(-d_r) \xrightarrow{\ f_r\ } R' \to R \to 0 $$
-is exact. The functor from graded modules to sheaves is exact (@def:qcoh-graded). So for each $m$ we get an exact sequence of sheaves on $\mathbb{P}^n_k$:
+is exact. The functor from graded modules to sheaves is exact, since localization is exact and so is the part of degree $0$ (@def:qcoh-graded). So for each $m$ we get an exact sequence of sheaves on $\mathbb{P}^n_k$:
 $$ 0 \to \mathcal{O}_{X'}(m - d_r) \xrightarrow{\ f_r\ } \mathcal{O}_{X'}(m) \to \mathcal{O}_X(m) \to 0 . $$ {#eq:cpsp-cut}
 The cohomology of these sheaves on $\mathbb{P}^n_k$ is their cohomology on $X'$ and on $X$ (@eq:shfc-closed). The long exact sequence contains
 $$ H^i(X', \mathcal{O}_{X'}(m)) \to H^i(X, \mathcal{O}_X(m)) \to H^{i+1}(X', \mathcal{O}_{X'}(m - d_r)) . $$
 
 For $0 < i < D$ the numbers $i$ and $i + 1$ lie strictly between $0$ and $D + 1$. So both outer groups are $0$ by induction, and the middle group is $0$. For $i > D$ the group is $0$ by @lem:cpsp-dimension and @thm:shfc-vanishing. This is part 2. For $i = 0$ we have $H^1(X', \mathcal{O}_{X'}(m - d_r)) = 0$, since $1 < D + 1$. So $H^0(X, \mathcal{O}_X(m))$ is the cokernel of $f_r : R'_{m - d_r} \to R'_m$, which is $R_m$. This is part 1.
 
-Euler characteristics are additive in exact sequences, so $\chi(\mathcal{O}_X(m)) = \chi(\mathcal{O}_{X'}(m)) - \chi(\mathcal{O}_{X'}(m - d_r))$. In the sum of part 3 the first term is the sum over the $J$ with $r \notin J$, and the second one is the sum over the $J$ with $r \in J$. By part 2 only $h^0$ and $h^D$ remain, and this gives the last formula.
+By the same induction all groups have finite dimension over $k$. So $\chi$ is defined, and it is additive in exact sequences. Hence $\chi(\mathcal{O}_X(m)) = \chi(\mathcal{O}_{X'}(m)) - \chi(\mathcal{O}_{X'}(m - d_r))$. In the sum of part 3 the first term is the sum over the $J$ with $r \notin J$, and the second one is the sum over the $J$ with $r \in J$. By part 2 only $h^0$ and $h^D$ remain, and this gives the last formula.
 :::
 
 ::: corollary cor:cpsp-connected (Complete intersections are connected) {lean="none: the statement uses closed subschemes of projective space, which this library has not stated yet"}
@@ -108,7 +108,7 @@ This table is symmetric too, about $m = \frac{1}{2}$. The reason is a pairing on
 :::
 
 ::: example ex:cpsp-twisted-cubic (The twisted cubic is no complete intersection)
-Let $C \subset \mathbb{P}^3$ be the twisted cubic of @ex:lbd-twisted-cubic, the image of $\mathbb{P}^1$ with $\mathcal{O}_C(1) = \mathcal{O}_{\mathbb{P}^1}(3)$. So $\chi(\mathcal{O}_C(m)) = 3m + 1$ and $h^1(\mathcal{O}_C) = 0$. For a complete intersection of type $(a, b)$ the sum in part 3 is a polynomial in $m$ with the first term $ab\,m$. In fact it applies $f(m) \mapsto f(m) - f(m - a)$ and $f(m) \mapsto f(m) - f(m - b)$ to a polynomial with the first term $\frac{m^3}{6}$. So $ab = 3$, and the type is $(1, 3)$. But then $h^1 = \binom{3}{3} = 1$ by @eq:cpsp-space-curve. Hence $C$ is no complete intersection.
+Let $C \subset \mathbb{P}^3$ be the twisted cubic of @ex:lbd-twisted-cubic, the image of $\mathbb{P}^1$ with $\mathcal{O}_C(1) = \mathcal{O}_{\mathbb{P}^1}(3)$. So $\chi(\mathcal{O}_C(m)) = 3m + 1$ and $h^1(\mathcal{O}_C) = 0$. A complete intersection of dimension $1$ in $\mathbb{P}^3$ has two equations (@lem:cpsp-dimension). For a complete intersection of type $(a, b)$ the sum in part 3 is a polynomial in $m$ with the first term $ab\,m$. In fact it applies $f(m) \mapsto f(m) - f(m - a)$ and $f(m) \mapsto f(m) - f(m - b)$ to a polynomial with the first term $\frac{m^3}{6}$. So $ab = 3$, and the type is $(1, 3)$ up to order. But then $h^1 = \binom{3}{3} = 1$ by @eq:cpsp-space-curve. Hence $C$ is no complete intersection.
 :::
 
 ::: check chk:cpsp-intersections

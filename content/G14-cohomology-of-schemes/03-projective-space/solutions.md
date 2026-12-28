@@ -157,13 +157,13 @@ Hence the endomorphisms of $\mathcal{T}$ are the scalars. If $\mathcal{T}$ is a 
 :::
 
 ::: solution exr:cpsp-random-types
-One run with $100$ random $f$ gave the type $(0, 0)$ for $85$ of them and the type $(1, -1)$ for $15$. The function `Split` of the program for all $7^5 = 16807$ polynomials gives
+The function `Split` of the program for all $7^5 = 16807$ polynomials gives
 
 | type | $(0, 0)$ | $(1, -1)$ | $(2, -2)$ | $(3, -3)$ |
 | --- | --- | --- | --- | --- |
 | number of $f$ | $14406$ | $2352$ | $48$ | $1$ |
 
-So the type $(0, 0)$ occurs with the probability $\frac{6}{7}$.
+So the type $(0, 0)$ occurs with the probability $\frac{6}{7}$. Among $100$ random $f$ we expect about $86$ of this type and about $14$ of the type $(1, -1)$.
 
 The determinant is $1$, so the type is $(a, -a)$ with $a \geq 0$, and $a = h^0(\mathcal{E}_f(-1))$. A section of $\mathcal{E}_f(-1)$ has coordinates $u_1, u_2 \in k[t^{-1}]$ on $U_1$ such that $t^{-1}$ times the matrix times $(u_1, u_2)$ is in $k[t]^2$. The second row says $t^2u_2 \in k[t]$, so $u_2 = b_0 + b_1t^{-1} + b_2t^{-2}$. The first row says $t^{-4}u_1 + t^{-1}fu_2 \in k[t]$. A unique $u_1$ removes all exponents up to $-4$. The coefficients of $t^{-1}, t^{-2}, t^{-3}$ must be $0$, that is, those of $t^0, t^{-1}, t^{-2}$ in $fu_2$. They are $\sum_j c_{j-i}b_j$ for $i = 0, 1, 2$. So $a = 3 - \rho$.
 :::

@@ -39,7 +39,7 @@ This is a map from $R^{r-1}\pi_\ast\mathcal{O}(m)$ to the dual of $\operatorname
 
 ::: example ex:cpsp-ruled (Bundles of lines)
 
-1. Let $Y = \mathbb{P}^1_k$ and $\mathcal{E} = \mathcal{O} \oplus \mathcal{O}(e)$ with $e \geq 0$. The surface $X = \mathbb{P}(\mathcal{E})$ has $h^0(\mathcal{O}_X) = 1$ and $h^1(\mathcal{O}_X) = h^2(\mathcal{O}_X) = 0$ by part 5. By parts 1 and 2 and @cor:shfc-leray $H^i(X, \mathcal{O}(1)) = H^i(\mathbb{P}^1_k, \mathcal{E})$. So $h^0(\mathcal{O}(1)) = e + 2$. By part 4 $R^1\pi_\ast\mathcal{O}(-2) = \mathcal{O}(-e)$.
+1. Let $Y = \mathbb{P}^1_k$ and $\mathcal{E} = \mathcal{O} \oplus \mathcal{O}(e)$ with $e \geq 0$. The surface $X = \mathbb{P}(\mathcal{E})$ has $h^0(\mathcal{O}_X) = 1$ and $h^1(\mathcal{O}_X) = h^2(\mathcal{O}_X) = 0$ by part 5. By parts 1, 2 and 4 and @cor:shfc-leray $H^i(X, \mathcal{O}(1)) = H^i(\mathbb{P}^1_k, \mathcal{E})$. So $h^0(\mathcal{O}(1)) = e + 2$. By part 4 $R^1\pi_\ast\mathcal{O}(-2) = \mathcal{O}(-e)$.
 2. Let $C$ be a plane curve of degree $d$ over $k$, and $\mathcal{E}$ of rank $2$ on $C$. Then $h^1(\mathbb{P}(\mathcal{E}), \mathcal{O}) = h^1(C, \mathcal{O}_C) = \frac{(d-1)(d-2)}{2}$ (@prop:cpsp-hypersurface), and $h^2(\mathbb{P}(\mathcal{E}), \mathcal{O}) = h^2(C, \mathcal{O}_C) = 0$. So for $d \geq 3$ this surface is not isomorphic to any surface in $\mathbb{P}^3$, for which $h^1(\mathcal{O})$ is $0$.
 :::
 

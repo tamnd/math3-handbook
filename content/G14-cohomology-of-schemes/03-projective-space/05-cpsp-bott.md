@@ -39,7 +39,7 @@ and it is $0$ in all other cases.
 This is **Bott's formula**. The cases do not overlap, since $m$ is positive in the first, $0$ in the second and negative in the third. For $p = 0$ and for $p = n$, where $\Omega^n \cong \mathcal{O}(-n-1)$, it gives the numbers of @cor:cpsp-numbers. @fig:cpsp-bott shows all three cases for $n = 3$.
 
 ::: figure fig:cpsp-bott {fig=g14-cpsp-bott width=0.95}
-The places with $h^q(\mathbb{P}^3, \Omega^p(m)) \neq 0$ for $-6 \leq m \leq 6$, one panel for each $p$. In each panel the row $q = 0$ is nonzero for $m > p$ and the row $q = 3$ for $m < p - 3$. The isolated place is $q = p$, $m = 0$. The numbers in the row $q = 0$ for $p$ are those in the row $q = 3$ for $3 - p$, read from the other side.
+The places with $h^q(\mathbb{P}^3, \Omega^p(m)) \neq 0$ for $-6 \leq m \leq 6$, one panel for each $p$. In each panel the row $q = 0$ is nonzero for $m > p$ and the row $q = 3$ for $m < p - 3$. The place in the third color is $q = p$, $m = 0$. The numbers in the row $q = 0$ for $p$ are those in the row $q = 3$ for $3 - p$, read from the other side.
 :::
 
 ::: proof
@@ -82,7 +82,7 @@ The proof divides by no integer in the field $k$. So the numbers are the same in
 
 For $m = 0$ the theorem gives $h^q(\Omega^p) = 1$ for $q = p$ and $0$ for $q \neq p$. These are the *Hodge numbers* $h^{p,q}$ of $\mathbb{P}^n$. In Chapter 10 they give its de Rham cohomology.
 
-::: corollary cor:cpsp-tangent (The tangent bundle of the plane) {lean="none: the statement uses the sheaf of differentials of a morphism of schemes, which Mathlib does not have"}
+::: corollary cor:cpsp-tangent (The tangent bundle does not split) {lean="none: the statement uses the sheaf of differentials of a morphism of schemes, which Mathlib does not have"}
 Let $n \geq 2$. The sheaf $\Omega^1$ on $\mathbb{P}^n_k$ is not isomorphic to a direct sum of sheaves $\mathcal{O}(a_i)$. The tangent sheaf $\mathcal{T} = (\Omega^1)^\vee$ of $\mathbb{P}^n_k$ is no such sum either. For $n = 2$ we have $\mathcal{T} \cong \Omega^1(3)$.
 :::
 

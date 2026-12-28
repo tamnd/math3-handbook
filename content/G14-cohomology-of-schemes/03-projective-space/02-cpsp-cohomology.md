@@ -64,7 +64,7 @@ This gives part 2. It also gives part 1, since the exponents with $N(a) = \varno
 *Step 4.* In both $H^0$ and $H^n$ the map @eq:cpsp-coefficients is the direct sum of the identity maps $A x^a \otimes_A M \to M x^a$. In all other degrees both sides are $0$. This is part 4. In part 5 the inverse image of $U_i$ in $\mathbb{P}^n_B$ is the standard set $U_i$ there. The pullback of cochains sends $x^a$ to $x^a$, and it commutes with the comparison maps $\kappa$ (Section 2.7, @eq:cech-pullback). So $\check{C}^\bullet(\mathfrak{U}, \mathcal{O}(m)) \otimes_A B$ is the Čech complex over $B$, and part 4 for $M = B$ gives the claim.
 :::
 
-The theorem needs no hypothesis on $A$ and none on $M$. For most sheaves such a formula with $M$ holds only if $M$ is flat (@ex:cech-not-flat). Here it holds for all $M$, because the complex is a sum of pieces that are exact by a homotopy or have one term in one degree.
+The theorem needs no hypothesis on $A$ and none on $M$. For other sheaves such a formula with $M$ can fail if $M$ is not flat (@ex:cech-not-flat). Here it holds for all $M$, because the complex is a sum of pieces that are exact by a homotopy or have one term in one degree.
 
 For $n = 0$ the sets "empty" and "full" are not in different degrees. The scheme $\mathbb{P}^0_A$ is $\operatorname{Spec} A$, it is $U_0$, and $H^0(\mathbb{P}^0_A, \mathcal{O}(m)) = A x_0^m$ is free of rank $1$ for every $m$. All other groups are $0$.
 
@@ -88,14 +88,9 @@ In part 3 there are three cases. For $m \geq 0$ the right side is $\binom{m+n}{n
 We write $\binom{m+n}{n}$ for the polynomial @eq:cpsp-euler also when $m$ is negative. For $-n \leq m \leq -1$ the sheaf $\mathcal{O}(m)$ has no cohomology at all. These $n$ values make many proofs work, for example the splitting of bundles in Section 3.6.
 
 ::: example ex:cpsp-plane (The plane)
-For $\mathbb{P}^2$ all $h^1(\mathcal{O}(m))$ are $0$. The other numbers are:
+For $\mathbb{P}^2$ all $h^1(\mathcal{O}(m))$ are $0$, so $\chi = h^0 + h^2$. This is the table at the start of the chapter, with $h^0$ for $m \geq 0$ and $h^2$ for $m < 0$. The other number is $0$.
 
-| $m$ | $-6$ | $-5$ | $-4$ | $-3$ | $-2$ | $-1$ | $0$ | $1$ | $2$ | $3$ | $4$ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $h^0$ | $0$ | $0$ | $0$ | $0$ | $0$ | $0$ | $1$ | $3$ | $6$ | $10$ | $15$ |
-| $h^2$ | $10$ | $6$ | $3$ | $1$ | $0$ | $0$ | $0$ | $0$ | $0$ | $0$ | $0$ |
-
-Here $n$ is even, so $\chi = h^0 + h^2$, and this is the table at the start of the chapter. For $m = -5$ the exponents $-a$ are the ways to write $5$ as a sum of three positive numbers in a fixed order. There are three orders of $3 + 1 + 1$ and three of $2 + 2 + 1$. So $H^2(\mathbb{P}^2_A, \mathcal{O}(-5))$ has the basis
+For $m = -5$ the exponents $-a$ are the ways to write $5$ as a sum of three positive numbers in a fixed order. There are three orders of $3 + 1 + 1$ and three of $2 + 2 + 1$. So $H^2(\mathbb{P}^2_A, \mathcal{O}(-5))$ has the basis
 $$ \frac{1}{x_0^3x_1x_2} , \quad \frac{1}{x_0x_1^3x_2} , \quad \frac{1}{x_0x_1x_2^3} , \quad \frac{1}{x_0^2x_1^2x_2} , \quad \frac{1}{x_0^2x_1x_2^2} , \quad \frac{1}{x_0x_1^2x_2^2} . $$ {#eq:cpsp-minus-five}
 :::
 
@@ -112,8 +107,6 @@ where $\mathcal{O}_H(m)$ is the sheaf $\mathcal{O}(m)$ of $H$. On $H^n$ multipli
 $$ \delta : H^{n-1}(H, \mathcal{O}_H(m)) \to H^n(P, \mathcal{O}(m - 1)) , \qquad x'^b \mapsto \pm\frac{x'^b}{x_n} . $$
 For the last formula we lift the cochain $x'^b$ on $U_0 \cap \dots \cap U_{n-1}$ to $P$. As a cochain of degree $n - 1$ it is $x'^b$ on this set and $0$ on all others. Its coboundary is $(-1)^nx'^b$ on $U_0 \cap \dots \cap U_n$, and we divide it by $x_n$. So the sign is $(-1)^n$. In numbers this is $\binom{-m}{n} - \binom{-m-1}{n} = \binom{-m-1}{n-1}$ for $m \leq -n$.
 :::
-
-The program `examples/G14/projective` computes the ranks of the maps in $C_N^\bullet$ over $\mathbb{F}_2$, $\mathbb{F}_3$ and $\mathbb{F}_7$ for $n \leq 4$ and all sets $N$. The results are those of Step 3.
 
 ::: check chk:cpsp-cohomology
 

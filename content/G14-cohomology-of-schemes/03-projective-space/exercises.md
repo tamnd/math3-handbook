@@ -59,7 +59,7 @@ Let $W = k[t, t^{-1}]^r$. Consider pairs $(L_0, L_1)$ of a $k[t]$-submodule $L_0
 :::
 
 ::: exercise exr:cpsp-null-correlation {level=2}
-On $P = \mathbb{P}^3_k$ let $s = x_0\,dx_1 - x_1\,dx_0 + x_2\,dx_3 - x_3\,dx_2$, a section of $\Omega^1(2)$. Show that $s$ vanishes at no point. So $\mathcal{N} = (\Omega^1(2)/\mathcal{O}s) \otimes \mathcal{O}(-1)$ is locally free of rank $2$. Show $\det\mathcal{N} \cong \mathcal{O}$ and $H^1(\mathcal{N}(-1)) \cong k$, and $H^1(\mathcal{N}(m)) = 0$ for $m \neq -1$. Is $\mathcal{N}$ a sum of line bundles? Compute $h^0(\mathcal{N})$ and $h^0(\mathcal{N}(1))$.
+On $P = \mathbb{P}^3_k$ let $s = x_0\,dx_1 - x_1\,dx_0 + x_2\,dx_3 - x_3\,dx_2$, a section of $\Omega^1(2)$. Show that $s$ vanishes at no point. So $\mathcal{N} = (\Omega^1(2)/\mathcal{O}s) \otimes \mathcal{O}(-1)$ is locally free of rank $2$. It is called a null correlation bundle. Show $\det\mathcal{N} \cong \mathcal{O}$ and $H^1(\mathcal{N}(-1)) \cong k$, and $H^1(\mathcal{N}(m)) = 0$ for $m \neq -1$. Is $\mathcal{N}$ a sum of line bundles? Compute $h^0(\mathcal{N})$ and $h^0(\mathcal{N}(1))$.
 :::
 
 ::: exercise exr:cpsp-end-tangent {level=2}

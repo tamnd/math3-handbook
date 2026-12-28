@@ -82,7 +82,7 @@ The ring $\mathbb{Z}[a_{ij}]$ has unique factorization (@cor:pring-z-ufd). A uni
 *Two special matrices.* For the identity matrix over $\mathbb{Z}$ we have $\eta' = \eta$. So $\varepsilon = 1$. For the matrix $\lambda \cdot 1$ over $\mathbb{Z}[\lambda, \lambda^{-1}]$ the two covers are equal, and $\eta' = \lambda^{-n-1}\eta$. Here $\det = \lambda^{n+1}$, so $s = -1$.
 :::
 
-The proof never computes the class of $\frac{1}{x_0' \cdots x_n'}$ in the old cover. This is not easy by hand: already for $x_0' = x_0 + x_1$ one needs a common refinement of the two covers.
+The proof never computes the class of $\frac{1}{x_0' \cdots x_n'}$ in the old cover.
 
 ::: corollary cor:cpsp-duality (Duality for the twisting sheaves) {lean="none: the statement uses the canonical sheaf of projective space, which this library has not stated yet"}
 For all $m \in \mathbb{Z}$ the bilinear map $H^0(P, \mathcal{O}(m)) \times H^n(P, \omega(-m)) \to A$, $(F, \alpha) \mapsto t(F\alpha)$, is perfect. It does not depend on coordinates.
