@@ -26,7 +26,7 @@ assert max(abs(x[-1]) for x in FED) < 0.76 and max(abs(x[STEPS // 2:]).max() for
 
 ALT = ("Six ragged curves over the time from 0 to 5, all starting at the height 2, in three colours with one thin "
        "and one thick curve of each colour. The thin curves wander between about -0.4 and 2.45. The thick curves "
-       "fall to 0 within about two units of time and then move between about -1 and 1.")
+       "fall towards 0 during about two units of time and then move between about -1 and 1.")
 
 
 @figure("p6-hjb-lqr-paths", size=(FULL * 0.75, 2.1), aspect="auto", alt=ALT)

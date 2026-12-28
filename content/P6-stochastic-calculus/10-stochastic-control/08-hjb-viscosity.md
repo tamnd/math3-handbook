@@ -48,7 +48,7 @@ The function $\lvert x \rvert - 1$ solves the equation away from $0$ as well, bu
 
 The name comes from a second way to pick out the value. Add a small noise to the exit problem: $dX = u \, ds + \sqrt{\varepsilon} \, dB$. The value $v_\varepsilon$ is then smooth and solves $\frac{\varepsilon}{2} v_\varepsilon'' - \lvert v_\varepsilon' \rvert + 1 = 0$, an equation with the small second order term $\frac{\varepsilon}{2} v''$, which in fluid mechanics is the viscosity. As $\varepsilon \to 0$, $v_\varepsilon \to 1 - \lvert x \rvert$ uniformly (@exr:hjb-noisy-exit), and not to any other zigzag. Crandall and Lions showed that limits of this kind are viscosity solutions [@crandalllions1983]; this is the origin of the name.
 
-For the problems of Section 10.3 the value is always a viscosity solution, and it is the only one. We state the two results; Fleming and Soner [@flemingsoner2006, Chapter V] and Pham [@pham2009, Chapter 4] prove them.
+For the problems of Section 10.3 the value is always a viscosity solution, and it is the only one that is bounded and uniformly continuous. We state the two results; Fleming and Soner [@flemingsoner2006, Chapter V] and Pham [@pham2009, Chapter 4] prove them.
 
 ::: theorem thm:hjb-value-viscosity (The value is a viscosity solution, stated)
 Assume @eq:hjb-bounded. Then $v$ is bounded and uniformly continuous on $[0, T] \times \mathbb{R}^n$, and it is a viscosity solution of @eq:hjb-hjb-viscosity on $(0, T) \times \mathbb{R}^n$.

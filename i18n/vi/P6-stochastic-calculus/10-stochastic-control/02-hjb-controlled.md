@@ -1,7 +1,7 @@
 ---
 title: "Các quá trình khuếch tán có điều khiển"
 source: content/P6-stochastic-calculus/10-stochastic-control/02-hjb-controlled.md
-source_hash: "61652532"
+source_hash: "58125558"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Giả sử @eq:hjb-lipschitz, và cho $0 \le t < T$ và $x \in \mathbb{R}^n$.
 :::
 
 ::: proof
-Quá trình $B'_r = B_{t + r} - B_t$ là một chuyển động Brown đối với bộ lọc $(\mathcal{F}_{t + r})_{r \ge 0}$, và bộ lọc này thỏa mãn các điều kiện thông thường. Với $X'_r = X_{t + r}$ và $u'_r = u_{t + r}$, @eq:hjb-state trở thành một phương trình trên $[0, T - t]$ bắt đầu tại thời điểm $0$. Vậy ta có thể lấy $t = 0$. Với $p \ge 1$, các mômen suy ra từ các mômen với $p \ge 2$ nhờ bất đẳng thức Jensen (@prop:lsp-jensen).
+Quá trình $B'_r = B_{t + r} - B_t$ là một chuyển động Brown đối với bộ lọc $(\mathcal{F}_{t + r})_{r \ge 0}$, và bộ lọc này thỏa mãn các điều kiện thông thường. Với $X'_r = X_{t + r}$ và $u'_r = u_{t + r}$, @eq:hjb-state trở thành một phương trình trên $[0, T - t]$ bắt đầu tại thời điểm $0$. Vậy ta có thể lấy $t = 0$. Với $1 \le p < 2$, các mômen suy ra từ các mômen với $p \ge 2$ nhờ bất đẳng thức Jensen (@prop:lsp-jensen).
 
 (2) Các hệ số của phương trình phản hồi là tất định, Borel và thỏa mãn @eq:ssde-lipschitz. Vậy @thm:ssde-existence cho nghiệm mạnh và tính duy nhất theo quỹ đạo, và @prop:ssde-moments (1) cho các mômen.
 

@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: phương trình Hamilton-Jacobi"
 source: content/P6-stochastic-calculus/10-stochastic-control/09-hjb-link-hamilton-jacobi.md
-source_hash: "8f16f548"
+source_hash: "ca14682f"
 translator: agent
 reviewed_by: ""
 ---

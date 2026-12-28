@@ -1,7 +1,7 @@
 ---
 title: "Bộ điều chỉnh tuyến tính bậc hai"
 source: content/P6-stochastic-calculus/10-stochastic-control/05-hjb-lqr.md
-source_hash: "bbcfb7f3"
+source_hash: "fdd13a20"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ và phản hồi tuyến tính $\alpha^*(s, x) = -(b/r) p(s) x$ là tối ưu t�
 ::: proof
 *Một nghiệm của phương trình Riccati.* Đặt $k = b^2 g_T / r \ge 0$ và $D = \sqrt{a^2 + b^2 q / r} \ge \lvert a \rvert$. Gọi $y$ là nghiệm của phương trình tuyến tính $y'' + 2 a y' - (b^2 q / r) y = 0$ thỏa mãn $y(T) = 1$ và $y'(T) = -k$. Các nghiệm đặc trưng của nó là $\lambda_{\pm} = -a \pm D$, với $\lambda_- \le 0 \le \lambda_+$.
 
-Nếu $D > 0$ thì $y(t) = \alpha e^{\lambda_+ (t - T)} + \beta e^{\lambda_- (t - T)}$ với $\alpha + \beta = 1$ và $\alpha \lambda_+ + \beta \lambda_- = -k$, nên $\beta = (D - a + k)/(2 D) \ge 0$. Với $t \le T$, nếu $\alpha \ge 0$ thì không số hạng nào âm và tổng của chúng dương. Nếu $\alpha < 0$ thì $\beta > 1$ và $e^{\lambda_- (t - T)} \ge e^{\lambda_+ (t - T)}$, nên $y(t) \ge (\alpha + \beta) e^{\lambda_+ (t - T)} > 0$. Nếu $D = 0$ thì $a = q = 0$ và $y(t) = 1 + k (T - t) > 0$. Trong mỗi trường hợp, $y > 0$ trên $(-\infty, T]$, và ta đặt $p = -(r / b^2) \, y' / y$. Khi đó $p(T) = (r / b^2) k = g_T$, và
+Nếu $D > 0$ thì $y(t) = \alpha e^{\lambda_+ (t - T)} + \beta e^{\lambda_- (t - T)}$ với $\alpha + \beta = 1$ và $\alpha \lambda_+ + \beta \lambda_- = -k$, nên $\beta = (D - a + k)/(2 D) \ge 0$. Với $t \le T$, nếu $\alpha \ge 0$ thì không số hạng nào âm và tổng của chúng dương, vì $\alpha + \beta = 1$. Nếu $\alpha < 0$ thì $\beta > 1$ và $e^{\lambda_- (t - T)} \ge e^{\lambda_+ (t - T)}$, nên $y(t) \ge (\alpha + \beta) e^{\lambda_+ (t - T)} > 0$. Nếu $D = 0$ thì $a = q = 0$ và $y(t) = 1 + k (T - t) > 0$. Trong mỗi trường hợp, $y > 0$ trên $(-\infty, T]$, và ta đặt $p = -(r / b^2) \, y' / y$. Khi đó $p(T) = (r / b^2) k = g_T$, và
 $$ p' = -\frac{r}{b^2} \Big( \frac{y''}{y} - \frac{y'^2}{y^2} \Big) = -\frac{r}{b^2} \Big( -2 a \frac{y'}{y} + \frac{b^2 q}{r} \Big) + \frac{b^2}{r} p^2 = -2 a p - q + \frac{b^2}{r} p^2 . $$
 Vậy $p$ là một nghiệm trơn của @eq:hjb-riccati trên $[0, T]$.
 

@@ -13,7 +13,7 @@ Assume @eq:hjb-lipschitz, and let $f$ and $g$ be continuous. Let $w \in C^{1, 2}
 The theorem also holds with an open set $O \subseteq \mathbb{R}^n$ in the place of $\mathbb{R}^n$, for starts in $O$ and controls whose states stay in $O$. The bound on $w$ is then replaced by $\mathbb{E} \sup_{t \le s \le T} \lvert w(s, X_s) \rvert < \infty$ for these states.
 :::
 
-The first part says that a smooth supersolution of @eq:hjb-hjb lies below every cost. Hypothesis 2 says that $\alpha^*(s, y)$ attains the infimum in @eq:hjb-hjb. We name a result of this kind a **verification theorem**: it verifies that a candidate is the value.
+The first part says that a smooth subsolution of @eq:hjb-hjb lies below every cost. Hypothesis 2 says that $\alpha^*(s, y)$ attains the infimum in @eq:hjb-hjb. We name a result of this kind a **verification theorem**: it verifies that a candidate is the value.
 
 ::: proof
 Let $u$ be admissible and of finite cost from $(t, x)$, with the state $X$. The bound on $w$ and the moments of $X$ give $\mathbb{E} \sup_s \lvert w(s, X_s) \rvert \le C (1 + \mathbb{E} \sup_s \lvert X_s \rvert^\ell) < \infty$, so it is enough to prove the form with $O$, where $O = \mathbb{R}^n$ is allowed.

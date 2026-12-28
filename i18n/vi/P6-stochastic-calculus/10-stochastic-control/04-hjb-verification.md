@@ -1,7 +1,7 @@
 ---
 title: "Định lý kiểm chứng"
 source: content/P6-stochastic-calculus/10-stochastic-control/04-hjb-verification.md
-source_hash: "89b477dc"
+source_hash: "c3df850a"
 translator: agent
 reviewed_by: ""
 ---

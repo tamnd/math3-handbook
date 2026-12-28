@@ -18,7 +18,7 @@ which is $t L((x - y)/t) + g(y)$ minimized over $y$. The optimal paths are the s
 
 Now add the noise $\sqrt{\varepsilon} \, dB$ to the state. The equation becomes $\partial_s v + \frac{\varepsilon}{2} \Delta v - \frac12 \lvert \nabla v \rvert^2 = 0$, with a term of the second order. The substitution of Hopf [@hopf1950] and Cole [@cole1951], $v = -\varepsilon \log \psi$, removes the square of the gradient: $\psi$ solves the backward heat equation $\partial_s \psi + \frac{\varepsilon}{2} \Delta \psi = 0$ with $\psi(T, \cdot) = e^{-g/\varepsilon}$ (@exr:hjb-cole-hopf). So
 $$ v_\varepsilon(s, x) = -\varepsilon \log \mathbb{E} \exp\Big( -\frac{g(x + \sqrt{\varepsilon} \, B_t)}{\varepsilon} \Big) , \qquad t = T - s . $$ {#eq:hjb-cole-hopf}
-The mean is an integral of $\exp(-(g(y) + \lvert y - x \rvert^2/(2t))/\varepsilon)$ against $dy/(2 \pi \varepsilon t)^{n/2}$. As $\varepsilon \to 0$, the integral is dominated by the points where the exponent is smallest, and $v_\varepsilon$ tends to the Hopf-Lax formula.
+The mean is an integral of $\exp(-(g(y) + \lvert y - x \rvert^2/(2t))/\varepsilon)$ against $dy/(2 \pi \varepsilon t)^{n/2}$. As $\varepsilon \to 0$, the integral is dominated by the points where $g(y) + \lvert y - x \rvert^2/(2t)$ is smallest, and $v_\varepsilon$ tends to the Hopf-Lax formula.
 
 ::: example ex:hjb-vanishing (The data $\lvert y \rvert$)
 Let $n = 1$, $g(y) = \lvert y \rvert$ and $t = 1$. Splitting the mean at $x + \sqrt{\varepsilon} B_1 = 0$ and completing the square in each half gives

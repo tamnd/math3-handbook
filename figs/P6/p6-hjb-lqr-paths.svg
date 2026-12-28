@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.58pt" height="147.04pt" viewBox="0 0 282.58 147.04">
 <!-- figure p6-hjb-lqr-paths from figs/P6/p6-hjb-lqr-paths.py, function lqr_paths; fig:hjb-lqr-paths -->
-<metadata id="m3-figure">{"name": "p6-hjb-lqr-paths", "source": "figs/P6/p6-hjb-lqr-paths.py", "function": "lqr_paths", "labels": ["fig:hjb-lqr-paths"], "sha256": "3657c7f59fd00e1d0860daa64ccdce58e5a60a02cdf6d9c46d0e10d0c316a9b1", "alt": "Six ragged curves over the time from 0 to 5, all starting at the height 2, in three colours with one thin and one thick curve of each colour. The thin curves wander between about -0.4 and 2.45. The thick curves fall to 0 within about two units of time and then move between about -1 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "p6-hjb-lqr-paths", "source": "figs/P6/p6-hjb-lqr-paths.py", "function": "lqr_paths", "labels": ["fig:hjb-lqr-paths"], "sha256": "c9e5f76facd053d6f03d5148f399fd9e249782e6f82adc8b8aa3b4be594713b3", "alt": "Six ragged curves over the time from 0 to 5, all starting at the height 2, in three colours with one thin and one thick curve of each colour. The thin curves wander between about -0.4 and 2.45. The thick curves fall towards 0 during about two units of time and then move between about -1 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

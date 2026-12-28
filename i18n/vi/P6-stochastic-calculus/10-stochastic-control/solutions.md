@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P6-stochastic-calculus/10-stochastic-control/solutions.md
-source_hash: "c9ad2884"
+source_hash: "ca428bed"
 translator: agent
 reviewed_by: ""
 ---

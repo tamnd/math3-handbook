@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm nhớt"
 source: content/P6-stochastic-calculus/10-stochastic-control/08-hjb-viscosity.md
-source_hash: "5d153a2f"
+source_hash: "c8654421"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Hàm $\lvert x \rvert - 1$ cũng thỏa mãn phương trình ngoài điểm $0$,
 
 Tên gọi này xuất phát từ một cách thứ hai để chọn ra hàm giá trị. Thêm một nhiễu nhỏ vào bài toán thoát: $dX = u \, ds + \sqrt{\varepsilon} \, dB$. Khi đó hàm giá trị $v_\varepsilon$ trơn và là nghiệm của $\frac{\varepsilon}{2} v_\varepsilon'' - \lvert v_\varepsilon' \rvert + 1 = 0$, một phương trình có số hạng cấp hai nhỏ $\frac{\varepsilon}{2} v''$; trong cơ học chất lỏng, số hạng này là độ nhớt. Khi $\varepsilon \to 0$, $v_\varepsilon \to 1 - \lvert x \rvert$ đều (@exr:hjb-noisy-exit), và không dần tới một hàm răng cưa nào khác. Crandall và Lions chứng minh rằng các giới hạn loại này là nghiệm nhớt [@crandalllions1983]; đó là nguồn gốc của tên gọi.
 
-Với các bài toán của Mục 10.3, hàm giá trị luôn là một nghiệm nhớt, và là nghiệm nhớt duy nhất. Ta phát biểu hai kết quả này; Fleming và Soner [@flemingsoner2006, Chapter V] và Pham [@pham2009, Chapter 4] chứng minh chúng.
+Với các bài toán của Mục 10.3, hàm giá trị luôn là một nghiệm nhớt, và là nghiệm nhớt duy nhất bị chặn và liên tục đều. Ta phát biểu hai kết quả này; Fleming và Soner [@flemingsoner2006, Chapter V] và Pham [@pham2009, Chapter 4] chứng minh chúng.
 
 ::: theorem thm:hjb-value-viscosity (Hàm giá trị là một nghiệm nhớt, chỉ phát biểu)
 Giả sử @eq:hjb-bounded. Khi đó $v$ bị chặn và liên tục đều trên $[0, T] \times \mathbb{R}^n$, và nó là một nghiệm nhớt của @eq:hjb-hjb-viscosity trên $(0, T) \times \mathbb{R}^n$.

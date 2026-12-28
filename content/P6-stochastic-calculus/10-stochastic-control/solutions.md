@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:hjb-stopping
 1. $\gamma = 0.16/0.16 = 1$, $x^* = K/2 = 0.5$ and $V(x^*) = K - x^* = 0.5$.
-2. In the limit $m \to \infty$: on $\{\tau = \infty\}$ the term $e^{-r (\tau \wedge \tau_m)} w(X_{\tau \wedge \tau_m})$ tends to $0$ because $w$ is bounded and $r > 0$, and the bound $\sup \lvert w \rvert$ allows dominated convergence. The bound also makes the stopped stochastic integral harmless.
+2. In the limit $m \to \infty$: on $\{\tau = \infty\}$ the term $e^{-r (\tau \wedge \tau_m)} w(X_{\tau \wedge \tau_m})$ tends to $0$ because $w$ is bounded and $r > 0$, and the bound $\sup \lvert w \rvert$ allows dominated convergence.
 :::
 
 ::: answer chk:hjb-viscosity
@@ -119,7 +119,7 @@ By the Riccati equation and $c' = -\operatorname{tr}(\Sigma \Sigma^{\top} P)$, t
 ::: solution exr:hjb-put-convex
 1. By the proof of @prop:hjb-perpetual-put, $\mathcal{L} x^{-\gamma} - r x^{-\gamma} = 0$, so Itô's formula gives $dM = -\gamma \sigma M \, dB$. For $s < \tau_\ell$, $X_s > \ell$ and $M_s \le \ell^{-\gamma}$, so the stopped integral has a bounded integrand and $\mathbb{E} M_{t \wedge \tau_\ell} = x^{-\gamma}$. As $t \to \infty$, $M_{t \wedge \tau_\ell} \to e^{-r \tau_\ell} \ell^{-\gamma}$ on $\{\tau_\ell < \infty\}$ and $\to 0$ on $\{\tau_\ell = \infty\}$, with the bound $\ell^{-\gamma}$. Dominated convergence gives $\ell^{-\gamma} \, \mathbb{E}[e^{-r \tau_\ell} \mathbf{1}_{\tau_\ell < \infty}] = x^{-\gamma}$. (The process $M$ is also a martingale on all of $[0, \infty)$, since $M = x^{-\gamma} \exp(-\gamma \sigma B_t - \gamma^2 \sigma^2 t/2)$, but the proof needs only the stopped process.)
 2. The logarithm of $f(\ell) = (K - \ell)(x/\ell)^{-\gamma}$ has the derivative $-1/(K - \ell) + \gamma/\ell$, which decreases strictly and vanishes at $\ell = x^*$. So $x^*$ is the only maximum on $(0, K)$, and it lies in $(0, x]$ when $x \ge x^*$.
-3. $V' = -1$ on $(0, x^*]$ and $V'(x) = -\gamma (K - x^*) (x^*)^{\gamma} x^{-\gamma - 1}$ on $[x^*, \infty)$, which increases from $-1$ to $0$. So $V'$ is continuous, negative and increasing, and $V$ is convex and decreasing.
+3. $V' = -1$ on $(0, x^*]$ and $V'(x) = -\gamma (K - x^*) (x^*)^{\gamma} x^{-\gamma - 1}$ on $[x^*, \infty)$, which increases from $-1$ to $0$. So $V'$ is continuous, negative and nondecreasing, and $V$ is convex and decreasing.
 :::
 
 ::: solution exr:hjb-noisy-exit
@@ -141,7 +141,7 @@ By the Riccati equation and $c' = -\operatorname{tr}(\Sigma \Sigma^{\top} P)$, t
 | $80$ | $11.4487$ | $11.4372$ | $11.4308$ | $0.0587$ |
 | $85$ | $9.9917$ | $9.9851$ | $9.9781$ | $0.0425$ |
 
-The exact values up to the horizon $50$ integrate the density of the first passage time. They are below the formula by $0.04$ at most, since the price rarely reaches a low level for the first time after $50$ years. Each simulated value is within one standard error of the exact value up to $50$. Both the formula and the simulation rank $70$ first among the six levels, in line with the best level $x^* = 71.43$. The simulation by itself separates $70$ from $75$ by $0.15$, about twice the single standard errors ($0.0855$ and $0.0733$). All levels use the same paths, so the difference of two estimates is more accurate than the single errors suggest, but a firm ranking of $65$, $70$ and $75$ would need more paths.
+The exact values up to the horizon $50$ integrate the density of the first passage time. They are below the formula by about $0.04$ at most, since the price rarely reaches a low level for the first time after $50$ years. Each simulated value is within one standard error of the exact value up to $50$. Both the formula and the simulation rank $70$ first among the six levels, in line with the best level $x^* = 71.43$. The simulation by itself separates $70$ from $75$ by $0.15$, about twice the single standard errors ($0.0855$ and $0.0733$). All levels use the same paths, so the difference of two estimates is more accurate than the single errors suggest, but a firm ranking of $65$, $70$ and $75$ would need more paths.
 :::
 
 ::: solution exr:hjb-lean

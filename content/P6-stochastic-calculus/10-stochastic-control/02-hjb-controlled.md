@@ -39,7 +39,7 @@ Assume @eq:hjb-lipschitz, and let $0 \le t < T$ and $x \in \mathbb{R}^n$.
 :::
 
 ::: proof
-The process $B'_r = B_{t + r} - B_t$ is a Brownian motion for the filtration $(\mathcal{F}_{t + r})_{r \ge 0}$, which satisfies the usual conditions. With $X'_r = X_{t + r}$ and $u'_r = u_{t + r}$, @eq:hjb-state becomes an equation on $[0, T - t]$ that starts at the time $0$. So we may take $t = 0$. For $p \ge 1$ the moments follow from those for $p \ge 2$ by the inequality of Jensen (@prop:lsp-jensen).
+The process $B'_r = B_{t + r} - B_t$ is a Brownian motion for the filtration $(\mathcal{F}_{t + r})_{r \ge 0}$, which satisfies the usual conditions. With $X'_r = X_{t + r}$ and $u'_r = u_{t + r}$, @eq:hjb-state becomes an equation on $[0, T - t]$ that starts at the time $0$. So we may take $t = 0$. For $1 \le p < 2$ the moments follow from those for $p \ge 2$ by the inequality of Jensen (@prop:lsp-jensen).
 
 (2) The coefficients of the feedback equation are deterministic, Borel and satisfy @eq:ssde-lipschitz. So @thm:ssde-existence gives the strong solution and pathwise uniqueness, and @prop:ssde-moments (1) gives the moments.
 
