@@ -83,7 +83,7 @@ $\omega^{\varepsilon_0 + 1} < \varepsilon_0^2 < \varepsilon_1 < \varphi_2(0)$. T
 ::: solution exr:pdic-tree-pairs
 
 1. Yes. The leaf goes to the leaf. The child with two leaves goes to the grandchild with two leaves. An edge of $S$ becomes a path with two edges.
-2. No. If the root of $S$ goes to the root of $T$, then the two branches of $S$ must go to different child subtrees of $T$. A branch has two nodes and does not fit into the leaf. If the root of $S$ goes below the root of $T$, then $S$ lies in the star with three leaves. Below its center there are no paths with an edge, so no branch fits.
+2. No. If the root of $S$ goes to the root of $T$, then the two branches of $S$ must go to different child subtrees of $T$. A branch has two nodes and does not fit into the leaf. If the root of $S$ goes below the root of $T$, then $S$ lies in the star with three leaves. Below its centre there are no paths with an edge, so no branch fits.
 :::
 
 ::: solution exr:pdic-rank

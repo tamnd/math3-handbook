@@ -2,7 +2,7 @@
 title: A theorem on finite trees
 ---
 
-Play a game for one person. Write down a finite rooted tree, then another one, and so on. The one rule is that no earlier tree may be embeddable in the new one. You may take trees as large as you like. Can you go on for ever? You cannot: this is the **theorem of Kruskal**. We prove it, and then we read each tree as an ordinal below $\Gamma_0$. The game is then a way down through all these ordinals.
+Play a game for one person. Write down a finite rooted tree, then another one, and so on. The one rule is that no earlier tree may be embeddable in the new one. You may take trees as large as you like. Can you go on for ever? You cannot: this is the **theorem of Kruskal**. We prove it, and then we read each tree as an ordinal below $\Gamma_0$. Then each way down through these ordinals is a way to play the game.
 
 ## Orders without infinite bad sequences
 
