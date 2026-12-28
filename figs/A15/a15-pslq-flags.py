@@ -28,5 +28,5 @@ def flags(c):
         c.point(at(2 * k), r=3.4, color="accent" if k == 0 else "ink")
         c.point(at(2 * k + 1), r=3.4, color="accent" if k == 0 else "ink", hollow=True)
         c.label(at(2 * k, 2.4), "".join(map(str, POINT[k])), pos="center", size="small")
-    c.label((0.4, 1.55), "V_1", pos="center", size="small", color="accent")
+    c.label((0.12, 1.62), "V_1", pos="center", size="small", color="accent")
     c.label(at(1, 2.34), "V_2", pos="center", size="small", color="accent")

@@ -63,12 +63,12 @@ For a prime $p$ let $\pi(p)$ be the share of the pairs $(g, h)$ in $\mathrm{PSL}
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $\pi(p)$ | 0.500 | 0.667 | 0.633 | 0.679 | 0.770 | 0.907 | 0.925 | 0.918 | 0.949 | 0.957 | 0.959 |
 
-For $p = 5$ the exact value is $19/30$, or 2280 of 3600 pairs. There is a jump between $p = 11$ and $p = 13$. Up to $p = 11$ there are subgroups of the small index $p$ by @thm:pslq-galois, and two elements lie easily in one of them. But $\pi(19) < \pi(17)$, so the numbers do not always grow.
+For $p = 5$ the exact value is $19/30$, or 2280 of 3600 pairs. There is a jump between $p = 11$ and $p = 13$. For $p = 5, 7, 11$ there are subgroups of the small index $p$ by @thm:pslq-galois, and two elements lie easily in one of them. But $\pi(19) < \pi(17)$, so the numbers do not always grow.
 :::
 
 If each trial succeeds with probability $\pi$, then we need $1/\pi$ trials on average. For $p = 7$ this is about 1.5. To test a pair we compute the order of the group that it generates with @alg:pslq-points, and compare it with @eq:pslq-orders.
 
-The share tends to 1 in much greater generality. Kantor and Lubotzky proved this in 1990 for the classical simple groups, when the order goes to infinity [@kantorlubotzky1990]. The groups $\mathrm{PSL}_n(q)$ are among them. Their proof uses the classification of the finite simple groups, and we only state the result. The corresponding statement for the groups $A_n$ is a theorem of Dixon, see [@dixon1969].
+The share $\pi(p)$ tends to 1 when $p$ grows, and this holds in much greater generality. Kantor and Lubotzky proved this in 1990 for the classical simple groups, when the order goes to infinity [@kantorlubotzky1990]. The groups $\mathrm{PSL}_n(q)$ are among them. Their proof uses the classification of the finite simple groups, and we only state the result. The corresponding statement for the groups $A_n$ is a theorem of Dixon, see [@dixon1969].
 
 ::: check chk:pslq-computing
 1. How many points and how many nonzero vectors does @alg:pslq-points use for $\mathrm{SL}_4(3)$? What is the quotient of the two orders?

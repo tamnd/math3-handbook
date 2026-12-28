@@ -96,7 +96,7 @@ Find all subgroups of the simple group $G$ of order 168 up to conjugacy, and the
 Write a program that finds the number $m(p)$ of pairs $(g, h)$ that generate $\mathrm{PSL}_2(p)$.
 
 1. Compute $m(p)$ and the share $\pi(p) = m(p)/|G|^2$ for all primes $p \le 31$. How can you use conjugacy to make the program faster?
-2. Show that $m(p)$ is divisible by $p(p^2 - 1)$ for $p \ge 5$. Use this as a test of the program.
+2. Show that $m(p)$ is divisible by $p(p^2 - 1)$ for each prime $p$. Use this as a test of the program.
 3. Two pairs are equivalent if an automorphism of the group maps one to the other. How many classes of generating pairs has $A_5$?
 :::
 

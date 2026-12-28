@@ -14,18 +14,20 @@ Let $G = \mathrm{PSL}_2(q)$, let $q$ be a power of the prime $p$, and let $d = \
 Each element of $G$ other than 1 lies in exactly one of these subgroups.
 :::
 
+For $q = 2$ and $q = 3$ the groups in 2 are all trivial, and their number counts the pairs $\{x, y\}$.
+
 ::: proof
 *Plan of the proof.* An element with a fixed point can be moved to $\infty$, where we know the stabilizer. A matrix without eigenvalues in $\mathbb{F}_q$ generates a field with $q^2$ elements, and this field gives the cyclic group.
 
 Let $1 \ne g \in G$ be the image of $M \in \mathrm{SL}_2(q)$. The fixed points of $g$ are the lines spanned by eigenvectors of $M$. As $M$ is not scalar, there are at most two of them.
 
-*One fixed point.* As $G$ is transitive, we may assume that it is $\infty$. By @eq:pslq-stabilizers $g(x) = sx + b$. If $s \ne 1$, then $b/(1 - s)$ is a second fixed point. So $g(x) = x + b$ with $b \ne 0$. Conversely these maps fix only $\infty$. Together with 1 they form the group $U_\infty$ of order $q$. It is a Sylow $p$-subgroup, because $q$ is the largest power of $p$ in $|G| = q(q^2 - 1)/d$. For other points take conjugates.
+*One fixed point.* As $G$ is transitive, we may assume that it is $\infty$. By @eq:pslq-stabilizers $g(x) = sx + b$. If $s \ne 1$, then $b/(1 - s)$ is a second fixed point. So $g(x) = x + b$ with $b \ne 0$. Conversely these maps fix only $\infty$. Together with 1 they form the group $U_\infty$ of order $q$. It is the image of the group $A_\infty$ of @eq:pslq-root-group. It is a Sylow $p$-subgroup, because $q$ is the largest power of $p$ in $|G| = q(q^2 - 1)/d$. For other points take conjugates.
 
 *Two fixed points.* As $G$ is 2-transitive, we may assume that they are $0$ and $\infty$. The stabilizer $G_{0,\infty}$ consists of the maps $x \mapsto sx$ with $s \in S$, and it is cyclic of order $(q - 1)/d$. For $s \ne 1$ there is no third fixed point.
 
-*No fixed point.* The characteristic polynomial $m$ of $M$ has no root in $\mathbb{F}_q$, and its degree is 2. So it is irreducible, and $K = \{a + bM : a, b \in \mathbb{F}_q\} \cong \mathbb{F}_q[x]/(m)$ is a field with $q^2$ elements inside the ring of $2 \times 2$ matrices. We claim $\det k = k^{q+1}$ for each $k \in K$. If $k$ is the scalar $a$, then $\det k = a^2 = a^{q+1}$. If not, then the characteristic polynomial of $k$ is irreducible over $\mathbb{F}_q$. It has the root $k$ in $K$. The map $y \mapsto y^q$ is an automorphism of $K$ that fixes the elements of $\mathbb{F}_q$, so $k^q$ is also a root. It is different from $k$, because the $q$ roots of $y^q - y$ are the scalars. The determinant is the product of the two roots.
+*No fixed point.* The characteristic polynomial $m$ of $M$ has no root in $\mathbb{F}_q$, and its degree is 2. So it is irreducible, and $K = \{a + bM : a, b \in \mathbb{F}_q\} \cong \mathbb{F}_q[x]/(m)$ is a field with $q^2$ elements inside the ring of $2 \times 2$ matrices. We claim $\det k = k^{q+1}$ for each $k \in K$. If $k$ is the scalar $a$, then $\det k = a^2 = a^{q+1}$. If not, then $k - \lambda \ne 0$ has an inverse in $K$ for each $\lambda \in \mathbb{F}_q$. So $k$ has no eigenvalue in $\mathbb{F}_q$, and its characteristic polynomial is irreducible. It has the root $k$ in $K$. The map $y \mapsto y^q$ is an automorphism of $K$ that fixes the elements of $\mathbb{F}_q$, so $k^q$ is also a root. It is different from $k$, because the $q$ roots of $y^q - y$ are the scalars. The determinant is the product of the two roots.
 
-So $K \cap \mathrm{SL}_2(q) = \{k \in K : k^{q+1} = 1\}$. This is a subgroup of the cyclic group $K^\times$ of order $q^2 - 1$, and it has $q + 1$ elements. It contains the $d$ scalars $\lambda$ with $\lambda^2 = 1$. Its image $C_K$ in $G$ is cyclic of order $(q + 1)/d$, and $g \in C_K$. If $k \in K$ is not a scalar, then it has no eigenvalue in $\mathbb{F}_q$, so its image has no fixed point. In this case also $K = \{a + bk\}$, so the image of $k$ determines $K$. Hence each element without fixed points lies in exactly one group $C_K$.
+So $K \cap \mathrm{SL}_2(q) = \{k \in K : k^{q+1} = 1\}$. This is a subgroup of the cyclic group $K^\times$ of order $q^2 - 1$, and it has $q + 1$ elements. It contains the $d$ scalars $\lambda$ with $\lambda^2 = 1$. Its image $C_K$ in $G$ is cyclic of order $(q + 1)/d$, and $g \in C_K$. If $k \in K$ is not a scalar, then we saw that it has no eigenvalue in $\mathbb{F}_q$, so its image has no fixed point. In this case also $K = \{a + bk\}$, so the image of $k$ determines $K$. Hence each element without fixed points lies in exactly one group $C_K$.
 
 *The number of the groups* $C_K$. It is the number of elements without fixed points, divided by $(q + 1)/d - 1$. This divisor is not 0, since $q + 1 > d$. The number of elements without fixed points is
 $$
@@ -59,7 +61,7 @@ Let $q = p^f$ and $d = \gcd(2, q - 1)$. Each subgroup of $\mathrm{PSL}_2(q)$ is 
 2. a cyclic group of order $z$, where $z$ divides $(q - 1)/d$ or $(q + 1)/d$;
 3. a dihedral group of order $2z$ with $z \ge 2$ as in 2;
 4. $A_4$ if $p > 2$ or $f$ is even, $S_4$ if $16$ divides $q^2 - 1$, and $A_5$ if $p = 5$ or $5$ divides $q^2 - 1$;
-5. a semidirect product of an elementary abelian group of order $p^m$ with a cyclic group of order $t$, where $m \le f$ and $t$ divides $p^m - 1$ and $(q - 1)/d$;
+5. the group of the maps $x \mapsto sx + b$ with $s^t = 1$ and $b \in W$. Here $1 \le m \le f$, and $t$ divides $p^m - 1$ and $(q - 1)/d$. The set $W \subseteq \mathbb{F}_q$ is an additive subgroup of order $p^m$ with $sW = W$ for all these $s$;
 6. $\mathrm{PSL}_2(p^m)$ if $m$ divides $f$, and $\mathrm{PGL}_2(p^m)$ if $2m$ divides $f$.
 :::
 
@@ -111,7 +113,7 @@ Now make a graph on the 12 points. Join $\infty$ to the squares, and $0$ to the 
 
 An element of $H_\infty$ maps the neighbours of $\infty$ to themselves. The point $0$ is the only point other than $\infty$ that is no neighbour of $\infty$ and has no neighbour in common with it. So $H_\infty$ fixes $0$. By @eq:pslq-stabilizers $G_{0,\infty}$ has order 5, so $|H_\infty| = 5$ and $|H| = 12 \cdot 5 = 60$. The index of $H$ is $660/60 = 11$.
 
-We also see which group $H$ is. The matrix $R^2M$ has trace $-1$, so $r^2t$ has order 3. In the abelian group $H/H'$ the image of $r^2t$ has an order that divides 3 and 10, so it is 1. Then the images of $r^2$ and $t$ are equal up to inversion, with orders dividing 5 and 2. So both are 1, and $H$ is perfect. A quotient of $H$ by a maximal normal subgroup is a nonabelian simple group of order at most 60. By @thm:tnsf-below-168 $H \cong A_5$.
+We also see which group $H$ is. The matrix $R^2M$ has trace $-1$, so $r^2t$ has order 3. In the abelian group $H/H'$ the image of $r^2t$ has an order that divides 3 and 10, so it is 1. Then the images of $r^2$ and $t$ are equal up to inversion, with orders dividing 5 and 2. So both are 1, and $H$ is perfect. A quotient of $H$ by a maximal normal subgroup is a nonabelian simple group of order at most 60. By @thm:tnsf-below-168 it is $A_5$, with 60 elements. So the normal subgroup is 1, and $H \cong A_5$.
 :::
 
 ::: check chk:pslq-subgroups

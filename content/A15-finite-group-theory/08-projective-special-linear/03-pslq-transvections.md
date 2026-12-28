@@ -18,7 +18,7 @@ Two rules follow from the definition. If $f(a) = g(a) = 0$, then
 $$
 t_{a,f}\,t_{a,g} = t_{a,f+g}, \qquad\text{and}\qquad h\,t_{a,f}\,h^{-1} = t_{ha,\,f \circ h^{-1}} \quad\text{for } h \in \mathrm{GL}_n(q) ,
 $$ {#eq:pslq-rules}
-with $t_{a,0} = 1$. For the first rule use $g(v + f(v)a) = g(v)$. For the second one apply the left side to $v$: we get $h(h^{-1}v + f(h^{-1}v)a)$.
+with $t_{a,0} = 1$. For the first rule use $f(v + g(v)a) = f(v)$. For the second one apply the left side to $v$: we get $h(h^{-1}v + f(h^{-1}v)a)$.
 
 By the first rule the transvections with a fixed center form, together with 1, an abelian group. Its elements have order 1 or $p$, since $t_{a,f}^k = t_{a,kf}$.
 

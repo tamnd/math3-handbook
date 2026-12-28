@@ -211,7 +211,7 @@ There are 15 classes and 179 subgroups. A program of this chapter finds the same
     | $m(p)$ | 5542272 | 10738800 | 34986864 | 141897000 | 212337600 |
     | $\pi(p)$ | 0.9248 | 0.9181 | 0.9489 | 0.9565 | 0.9590 |
 
-2. An automorphism that fixes $g$ and $h$ fixes the group that they generate. So an automorphism other than 1 moves each generating pair, and all orbits of $\operatorname{Aut}(G)$ on the generating pairs have $|\operatorname{Aut}(G)|$ elements. By @thm:pslq-aut-two with $f = 1$ this number is $p(p^2 - 1)$ for each prime $p$. The quotients for $p = 5, 7, 11, 13$ are $19, 57, 254, 495$.
+2. An automorphism that fixes $g$ and $h$ fixes each element of the group that they generate. So an automorphism other than 1 moves each generating pair, and all orbits of $\operatorname{Aut}(G)$ on the generating pairs have $|\operatorname{Aut}(G)|$ elements. By @thm:pslq-aut-two with $f = 1$ this number is $p(p^2 - 1)$ for each prime $p$. The quotients for $p = 5, 7, 11, 13$ are $19, 57, 254, 495$.
 3. By part 2 the number of classes is $2280/120 = 19$ for $A_5 \cong \mathrm{PSL}_2(5)$.
 :::
 

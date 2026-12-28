@@ -27,7 +27,7 @@ A = {x: sorted((g for g in GROUP if [y for y in range(5) if g[y] == y] == [x]), 
 assert all(len(a) == 3 and all(g[g[y]] == y for g in a for y in range(5)) for a in A.values())
 NAMES = ["0", "1", r"\omega", r"\omega^2", r"\infty"]
 ALT = ("Five rows with three small pictures each. A picture has five dots in a row, for the points 0, 1, omega, omega squared and infinity. In each row one dot is large, "
-       "the first dot in the first row, the second dot in the second row, and so on. Two arcs join the other four dots in pairs. The three pictures of a row show the three ways to form the pairs.")
+       "the first dot in the first row, the second dot in the second row, and so on. The rows have the labels A0, A1, A omega, A omega squared and A infinity. Two arcs join the other four dots in pairs. The three pictures of a row show the three ways to form the pairs.")
 
 
 @figure("a15-pslq-iwasawa", size=(FULL, 3.3), alt=ALT)

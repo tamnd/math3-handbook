@@ -26,7 +26,7 @@ $$ {#eq:pslq-semilinear}
 of the projective line over $\mathbb{F}_q$, where $\varphi(\infty) = \infty$. It is a group, because $\varphi^jg\varphi^{-j}$ is the map $g$ with $\varphi^j$ applied to its coefficients. If $\varphi^j \in \mathrm{PGL}_2(q)$, then $\varphi^j = 1$, because only the identity in $\mathrm{PGL}_2(q)$ fixes $0$, $1$ and $\infty$. So $\mathrm{P}\Gamma\mathrm{L}_2(q)$ has $f\,q(q^2 - 1)$ elements.
 
 ::: theorem thm:pslq-aut-two (Automorphisms in dimension two) {lean="none: not in Mathlib"}
-Let $q = p^f \ge 2$, $d = \gcd(2, q - 1)$ and $G = \mathrm{PSL}_2(q)$. For each automorphism $\alpha$ of $G$ there is exactly one $\tau \in \mathrm{P}\Gamma\mathrm{L}_2(q)$ with $\alpha(g) = \tau g\tau^{-1}$ for all $g \in G$. So
+Let $q = p^f \ge 2$ and $G = \mathrm{PSL}_2(q)$. Let $d = \gcd(2, q - 1)$, which is not the matrix entry above. For each automorphism $\alpha$ of $G$ there is exactly one $\tau \in \mathrm{P}\Gamma\mathrm{L}_2(q)$ with $\alpha(g) = \tau g\tau^{-1}$ for all $g \in G$. So
 $$
 \operatorname{Aut}(G) \cong \mathrm{P}\Gamma\mathrm{L}_2(q) \qquad\text{and}\qquad \operatorname{Aut}(G)/\operatorname{Inn}(G) \cong \mathbb{Z}/d \times \mathbb{Z}/f .
 $$ {#eq:pslq-out-two}
@@ -76,10 +76,10 @@ The groups between $\mathrm{PSL}_2(9)$ and $\mathrm{P}\Gamma\mathrm{L}_2(9)$. Ea
 
 For $n \ge 3$ the graph automorphism is not a product of the other kinds (@exr:pslq-inverse-transpose). Schreier and van der Waerden proved that there is nothing else: each automorphism of $\mathrm{PSL}_n(q)$ is a product of an inner, a diagonal, a field and a graph automorphism [@schreierwaerden1928]. So the quotient $\operatorname{Aut}/\operatorname{Inn}$ has order $2df$ with $d = \gcd(n, q - 1)$. We do not prove this here. We can test it with two isomorphisms: for $\mathrm{PSL}_3(2) \cong \mathrm{PSL}_2(7)$ and for $\mathrm{PSL}_4(2) \cong A_8$ both sides say 2.
 
-The [[schur-multiplier]] of $\mathrm{PSL}_n(q)$ is also known. The group $\mathrm{SL}_n(q)$ is a perfect central extension with a kernel of order $d$. In most cases it is the largest one, so the multiplier is cyclic of order $d$. There are a few exceptions with small $n$ and $q$, where the multiplier is larger [@wilson2009, Chapter 3]. For $n = 2$ the study of this question goes back to Schur [@schur1907]. We do not prove these facts here. For $\mathrm{PSL}_2(4) \cong A_5$ the number 2 agrees with @prop:tnsf-a5-cover.
+The [[schur-multiplier]] of $\mathrm{PSL}_n(q)$ is also known. If $\mathrm{PSL}_n(q)$ is simple, then $\mathrm{SL}_n(q)$ is a perfect central extension of it with a kernel of order $d$. In most cases it is the largest one, so the multiplier is cyclic of order $d$. There are a few exceptions with small $n$ and $q$, where the multiplier is larger [@wilson2009, Chapter 3]. For $n = 2$ the study of this question goes back to Schur [@schur1907]. We do not prove these facts here. For $\mathrm{PSL}_2(5) \cong A_5$ we have $d = 2$, and this agrees with @prop:tnsf-a5-cover. The same group is $\mathrm{PSL}_2(4)$, where $d = 1$. So $q = 4$ is one of the exceptions.
 
 ::: check chk:pslq-automorphisms
 1. What is the order of the automorphism group of $\mathrm{PSL}_2(8)$? For which $q \le 13$ is each automorphism of $\mathrm{PSL}_2(q)$ inner?
-2. Let $g$ be a transvection with the center $\langle a \rangle$ and the axis $\ker f$. What are the center and the axis of $(g^T)^{-1}$?
+2. Let $g$ be a transvection with the center $\langle a \rangle$ and the axis $\ker f$, for a linear form $f$. What are the center and the axis of $(g^T)^{-1}$?
 3. The map $\tau(x) = x^5$ of $\mathbb{F}_7$ fixes 0 and 1 and respects products. Why is it not one of the maps $\tau$ in the proof?
 :::

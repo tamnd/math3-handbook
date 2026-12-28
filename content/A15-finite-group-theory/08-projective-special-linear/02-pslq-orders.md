@@ -88,11 +88,11 @@ For $n = 3$ the first orders are $168$, $5616$ and $20160$, for $q = 2, 3, 4$. F
 
 For $n = 2$ we use the names of Section 1.7: the point $x \in \mathbb{F}_q$ is the line of $(x, 1)$, and $\infty$ is the line of $(1, 0)$. A matrix acts by $x \mapsto (ax + b)/(cx + d)$. If we multiply the matrix by $\lambda$, the determinant is multiplied by $\lambda^2$. So the map belongs to $\mathrm{PSL}_2(q)$ if and only if $ad - bc$ is a nonzero square. For even $q$ each element of $\mathbb{F}_q$ is a square, and $\mathrm{PSL}_2(q) = \mathrm{PGL}_2(q)$. For odd $q$ the index is 2.
 
-We need two stabilizers in $G = \mathrm{PSL}_2(q)$, with $d = \gcd(2, q - 1)$:
+We need two stabilizers in $G = \mathrm{PSL}_2(q)$, where $d$ now denotes $\gcd(2, q - 1)$ and not a matrix entry:
 $$
 G_\infty = \{x \mapsto sx + b : s \in S,\ b \in \mathbb{F}_q\} , \qquad G_{0,\infty} = \{x \mapsto sx : s \in S\} ,
 $$ {#eq:pslq-stabilizers}
-where $S$ is the set of the nonzero squares. The group $S$ is cyclic of order $(q - 1)/d$, so $|G_\infty| = q(q - 1)/d$ and $|G_{0,\infty}| = (q - 1)/d$.
+where $S$ is the set of the nonzero squares. For $G_\infty$ note that a matrix of determinant 1 that fixes $\infty$ has $c = 0$ and the diagonal $a, a^{-1}$. It gives $x \mapsto a^2x + ab$. The group $S$ is cyclic of order $(q - 1)/d$, so $|G_\infty| = q(q - 1)/d$ and $|G_{0,\infty}| = (q - 1)/d$.
 
 ::: check chk:pslq-orders
 1. For which $q \le 9$ is 1 the only scalar matrix in $\mathrm{SL}_3(q)$?
