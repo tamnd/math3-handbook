@@ -63,7 +63,7 @@ $$
 :::
 
 ::: figure fig:frbg-isometry {fig=a15-frbg-isometry width=0.95}
-The two class functions $\alpha$ and $\beta$ of $D_5$ (left) and the class functions of $A_5$ induced from them (right). The bars show the values on the conjugacy classes, and the numbers below give the sizes of the classes. The values on the two classes of rotations do not change. All other values are 0.
+The two class functions $\alpha$ and $\beta$ of $D_5$ (left) and the class functions of $A_5$ induced from them (right). The bars show the values on the conjugacy classes, and the numbers below give the sizes of the classes. The values on the two classes of rotations other than 1 do not change. All other values are 0.
 :::
 
 The example shows how the method works for an unknown group. Suppose that we know only $L$. Then we know the inner products of the induced functions. This leaves few possibilities for the irreducible characters of $G$ that occur in them, and for their signs. Each possibility gives equations between degrees, although we do not know $G$. In @exr:frbg-self-centralizing you find them for simple groups with such a subgroup $L$ of order 10.
@@ -88,7 +88,7 @@ How can one prove that no group of a certain kind exists? The proof of the first
 
 *The contradiction.* One shows that these families have no character in common. Together with $1_G$ they are all irreducible characters of $G$. For odd order the sum of the squares of their degrees does not fit the sizes of the parts in the partition. We refer to [@suzuki1957] for the calculation.
 
-In the odd order theorem the centralizers are not abelian, and the study of the maximal subgroups takes most of the paper.
+In the odd order theorem the centralizers need not be abelian, and the study of the maximal subgroups takes most of the paper.
 
 ::: check chk:frbg-exceptional
 1. Which of these subgroups of $S_4$ are TI subgroups: $\langle (1\ 2\ 3) \rangle$, $V_4$, a Sylow 2-subgroup?
