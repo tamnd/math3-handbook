@@ -1,7 +1,7 @@
 ---
 title: "Các họ nhóm kiểu Lie"
 source: content/A15-finite-group-theory/09-classical-groups/08-liet-families.md
-source_hash: afdd7033
+source_hash: "afdd7033"
 translator: agent
 reviewed_by: ""
 ---

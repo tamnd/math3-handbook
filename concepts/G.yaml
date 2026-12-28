@@ -13894,3 +13894,68 @@
     vi: định lý Petri
   home: G14/06-riemann-roch-curves/07-rrcv-canonical
   prerequisites: [canonical-curve]
+
+- id: semicontinuity-theorem
+  term:
+    en: semicontinuity theorem
+    vi: định lý nửa liên tục
+  home: G14/08-base-change/03-cohb-semicontinuity
+  prerequisites: [coherent-sheaf, flat-morphism, euler-characteristic-of-sheaf]
+
+- id: cohomology-and-base-change
+  term:
+    en: cohomology and base change
+    vi: đối đồng điều và phép đổi cơ sở
+  home: G14/08-base-change/04-cohb-base-change
+  prerequisites: [higher-direct-image, flat-morphism, semicontinuity-theorem]
+
+- id: seesaw-theorem
+  term:
+    en: seesaw theorem
+    vi: định lý bập bênh
+  home: G14/08-base-change/05-cohb-seesaw
+  prerequisites: [picard-group-of-scheme, cohomology-and-base-change]
+
+- id: kodaira-spencer-class
+  term:
+    en: Kodaira-Spencer class
+    vi: lớp Kodaira-Spencer
+  forms:
+    en: [Kodaira-Spencer classes]
+    vi: [các lớp Kodaira-Spencer]
+  home: G14/08-base-change/06-cohb-deformations
+  prerequisites: [cech-cohomology, sheaf-of-differentials, flat-morphism]
+
+- id: normal-sheaf
+  term:
+    en: normal sheaf
+    vi: bó pháp
+  forms:
+    en: [normal sheaves]
+    vi: [các bó pháp]
+  home: G14/08-base-change/06-cohb-deformations
+  prerequisites: [conormal-sheaf]
+
+- id: formal-functions-theorem
+  term:
+    en: theorem on formal functions
+    vi: định lý về hàm hình thức
+  home: G14/08-base-change/07-cohb-formal-functions
+  prerequisites: [higher-direct-image, coherent-sheaf]
+
+- id: zariski-connectedness-theorem
+  term:
+    en: Zariski's connectedness theorem
+    vi: định lý liên thông Zariski
+  home: G14/08-base-change/08-cohb-connectedness
+  prerequisites: [formal-functions-theorem]
+
+- id: stein-factorization
+  term:
+    en: Stein factorization
+    vi: phân tích Stein
+  forms:
+    en: [Stein factorizations]
+    vi: [các phân tích Stein]
+  home: G14/08-base-change/08-cohb-connectedness
+  prerequisites: [zariski-connectedness-theorem, finite-morphism-schemes]
