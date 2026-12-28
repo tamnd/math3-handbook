@@ -26,6 +26,17 @@ var (
 	ten      = pts(0, 0, 9, 1, 10, 6, 6, 10, 1, 8, 3, 3, 7, 4, 4, 7, 2, 5, 8, 8)
 )
 
+// nine has three clusters of three points. No point has depth 4: each
+// point fails one of 10x - 7y <= 10, 10x + 7y >= 110 and y <= 1, and the
+// other side of that line holds only one cluster.
+var nine = pts(0, 0, 1, 0, 0, 1, 12, 0, 11, 0, 11, 1, 6, 10, 5, 9, 7, 9)
+
+func TestNine(t *testing.T) {
+	if _, d := Centerpoint(nine); d != 3 {
+		t.Errorf("nine: best depth %d, want 3", d)
+	}
+}
+
 func TestRadon(t *testing.T) {
 	cases := []struct {
 		name string
