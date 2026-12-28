@@ -1,0 +1,3 @@
+# The figure a15-frbg-partition has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-frbg-partition: 'Một hàng gồm bảy ô ghi x, x + 1 đến x + 6 trong một khung tô màu. Bên dưới là bảy khung cạnh nhau, mỗi khung có hai ô. Khung thứ nhất có 2x và 4x, khung thứ hai có 2x + 6 và 4x + 4, và cứ thế tiếp tục. Bên dưới các khung là các số từ 0 đến 6.'
