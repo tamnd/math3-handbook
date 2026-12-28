@@ -1,7 +1,7 @@
 ---
 title: "Trường hữu hạn và cấp của các nhóm"
 source: content/A15-finite-group-theory/08-projective-special-linear/02-pslq-orders.md
-source_hash: "d234aaf2"
+source_hash: "7dbeb853"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ Ta tập hợp những điều cần biết về các trường hữu hạn, đ�
 
 ## Trường hữu hạn
 
-Cho $K$ là một [[finite-field|trường hữu hạn]] có $q$ phần tử. Các phần tử khác 0 của nó tạo thành một nhóm cyclic $K^\times$ cấp $q - 1$ (@prop:fab-field-cyclic). Vậy $a^{q-1} = 1$ với $a \ne 0$, và $a^q = a$ với mọi $a \in K$.
+Cho $K$ là một trường hữu hạn, tức là một trường có số phần tử $q$ hữu hạn. Các phần tử khác 0 của nó tạo thành một nhóm cyclic $K^\times$ cấp $q - 1$ (@prop:fab-field-cyclic). Vậy $a^{q-1} = 1$ với $a \ne 0$, và $a^q = a$ với mọi $a \in K$.
 
 ::: proposition prop:pslq-finite-field (Trường hữu hạn và các tự đẳng cấu của chúng) {lean="none: Mathlib có FiniteField.algEquivOfCardEq và tự đẳng cấu Frobenius, và liên kết chưa được tạo"}
 1. Một trường hữu hạn có $q = p^f$ phần tử với một số nguyên tố $p$ và một số nguyên $f \ge 1$. Với mỗi $q$ như thế, có một trường có $q$ phần tử, và hai trường bất kỳ như thế đều đẳng cấu.
-2. Các tự đẳng cấu của một trường có $q = p^f$ phần tử tạo thành một nhóm cyclic cấp $f$. Nhóm này được sinh bởi [[frobenius-automorphism|tự đẳng cấu Frobenius]] $\varphi \colon x \mapsto x^p$.
+2. Các tự đẳng cấu của một trường có $q = p^f$ phần tử tạo thành một nhóm cyclic cấp $f$. Nhóm này được sinh bởi tự đẳng cấu Frobenius $\varphi \colon x \mapsto x^p$.
 :::
 
 ::: proof
@@ -33,10 +33,10 @@ Trong $\mathbb{F}_3$, số $-1 = 2$ không phải là một bình phương. Vậ
 
 ## Các nhóm
 
-Cố định $n \ge 2$ và $V = \mathbb{F}_q^n$, với cơ sở chính tắc $e_1, \dots, e_n$. Ta viết $\mathrm{GL}_n(q)$ cho [[general-linear-group|nhóm tuyến tính tổng quát]] $\mathrm{GL}_n(\mathbb{F}_q)$. Một *điểm* là một không gian con của $V$ có số chiều 1, và $X$ là tập tất cả các điểm, tức là [[projective-space|không gian xạ ảnh]] của $V$. Số điểm là $(q^n - 1)/(q - 1)$. Nhóm $\mathrm{GL}_n(q)$ tác động lên $X$.
+Cố định $n \ge 2$ và $V = \mathbb{F}_q^n$, với cơ sở chính tắc $e_1, \dots, e_n$. Ta viết $\mathrm{GL}_n(q)$ cho [[general-linear-group|nhóm tuyến tính tổng quát]] $\mathrm{GL}_n(\mathbb{F}_q)$. Một *điểm* là một không gian con của $V$ có số chiều 1, và $X$ là tập tất cả các điểm. Tập này được gọi là không gian xạ ảnh của $V$. Số điểm là $(q^n - 1)/(q - 1)$. Nhóm $\mathrm{GL}_n(q)$ tác động lên $X$.
 
 ::: definition def:pslq-groups (Nhóm tuyến tính đặc biệt và nhóm tuyến tính đặc biệt xạ ảnh) {lean="none: Mathlib có cả hai nhóm, và liên kết chưa được tạo"}
-**Nhóm tuyến tính đặc biệt** $\mathrm{SL}_n(q)$ là nhóm các ma trận $n \times n$ có định thức 1 trên $\mathbb{F}_q$. Cho $Z$ là nhóm các ma trận vô hướng $\lambda 1$ với $\lambda \in \mathbb{F}_q^\times$. Khi đó [[projective-linear-group|nhóm tuyến tính xạ ảnh]] là $\mathrm{PGL}_n(q) = \mathrm{GL}_n(q)/Z$, và **nhóm tuyến tính đặc biệt xạ ảnh** là $\mathrm{PSL}_n(q) = \mathrm{SL}_n(q)/(\mathrm{SL}_n(q) \cap Z)$.
+**Nhóm tuyến tính đặc biệt** $\mathrm{SL}_n(q)$ là nhóm các ma trận $n \times n$ có định thức 1 trên $\mathbb{F}_q$. Cho $Z$ là nhóm các ma trận vô hướng $\lambda 1$ với $\lambda \in \mathbb{F}_q^\times$. Khi đó nhóm tuyến tính xạ ảnh là $\mathrm{PGL}_n(q) = \mathrm{GL}_n(q)/Z$, và **nhóm tuyến tính đặc biệt xạ ảnh** là $\mathrm{PSL}_n(q) = \mathrm{SL}_n(q)/(\mathrm{SL}_n(q) \cap Z)$.
 :::
 
 Phép bao hàm của $\mathrm{SL}_n(q)$ trong $\mathrm{GL}_n(q)$ làm cho $\mathrm{PSL}_n(q)$ trở thành một nhóm con chuẩn tắc của $\mathrm{PGL}_n(q)$. Ta luôn xem nó ở vị trí này.

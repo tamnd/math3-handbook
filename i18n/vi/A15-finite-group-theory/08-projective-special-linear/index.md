@@ -1,12 +1,12 @@
 ---
 title: "Các nhóm tuyến tính đặc biệt xạ ảnh"
 source: content/A15-finite-group-theory/08-projective-special-linear/index.md
-source_hash: "b012b33e"
+source_hash: "e627f8d5"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy hoán vị bảy điểm của [[fano-plane|mặt phẳng Fano]] sao cho mỗi đường thẳng đi tới một đường thẳng. Có 168 cách làm như vậy. Bây giờ lấy tám điểm $0, 1, \dots, 6, \infty$ và các ánh xạ $x \mapsto (ax + b)/(cx + d)$ modulo 7, trong đó $ad - bc$ là một bình phương khác 0. Cũng có 168 ánh xạ như thế. @fig:pslq-opening cho thấy cả hai tập điểm.
+Mặt phẳng Fano có bảy điểm và bảy đường thẳng, với ba điểm trên mỗi đường thẳng và đúng một đường thẳng đi qua mỗi cặp hai điểm. Hãy hoán vị các điểm của nó sao cho mỗi đường thẳng đi tới một đường thẳng. Có 168 cách làm như vậy. Bây giờ lấy tám điểm $0, 1, \dots, 6, \infty$ và các ánh xạ $x \mapsto (ax + b)/(cx + d)$ modulo 7, trong đó $ad - bc$ là một bình phương khác 0. Cũng có 168 ánh xạ như thế. @fig:pslq-opening cho thấy cả hai tập điểm.
 
 ::: figure fig:pslq-opening {fig=a15-pslq-opening width=0.95}
 Hai nhóm có 168 phần tử. Bên trái: mặt phẳng Fano với bảy vectơ khác không của $\mathbb{F}_2^3$. Bảy đường thẳng của nó là sáu đoạn thẳng và đường tròn. Bên phải: tám điểm của đường thẳng xạ ảnh trên $\mathbb{F}_7$. Các mũi tên nét liền biểu diễn $x \mapsto x + 1$, và các đoạn nét đứt biểu diễn $x \mapsto -1/x$.

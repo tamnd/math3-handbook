@@ -84,7 +84,7 @@ Nhắc lại rằng $[x, y] = xyx^{-1}y^{-1}$, và một [[perfect-group|nhóm h
 $$
 [u_{ij}(c), u_{jk}(1)] = u_{ik}(c) .
 $$ {#eq:pslq-commutator-three}
-Với $i \ne k$ cho trước, có một chỉ số thứ ba $j$, vì $n \ge 3$. Lập luận này đúng với mỗi $q$.
+Với $i \ne k$ cho trước, có một số thứ ba $j$, vì $n \ge 3$. Lập luận này đúng với mỗi $q$.
 
 *Phần 2, $n = 2$.* Với $s \in \mathbb{F}_q^\times$, cho $h(s)$ là ma trận chéo với các phần tử $s$ và $s^{-1}$ trên đường chéo. Khi đó $h(s)u_{12}(c)h(s)^{-1} = u_{12}(s^2c)$, nên
 $$
