@@ -27,7 +27,7 @@ The second axiom allows a quantifier over sets.
 A formula is $\Pi^1_1$ if it has the form $\forall Z \, \theta$ with an arithmetical formula $\theta$. $\Pi^1_1\text{-}\mathsf{CA}_0$ is $\mathsf{RCA}_0$ with comprehension for all $\Pi^1_1$ formulas, with parameters.
 :::
 
-For example, "the program $e$ decides a well-order of a set of numbers" is $\Pi^1_1$, since it speaks of *all* sets $Z$. So this theory has the set of all such $e$. It proves all axioms of $\mathsf{ATR}_0$, and $\mathsf{ATR}_0$ does not prove all of its axioms (Simpson [@simpson2009], Section I.11; we do not prove this here).
+For example, "the program $e$ decides a well-order of a set of numbers" is $\Pi^1_1$, since it speaks of *all* sets $Z$. So this theory has the set of all such $e$. It proves all axioms of $\mathsf{ATR}_0$, and $\mathsf{ATR}_0$ does not prove all axioms of $\Pi^1_1\text{-}\mathsf{CA}_0$ (Simpson [@simpson2009], Section I.11; we do not prove this here).
 
 ## A theorem for each system
 

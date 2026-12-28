@@ -1,0 +1,13 @@
+# The labels of figs/F13/f13-soar-five.py in Vietnamese.
+'ordinal': '{\scriptsize\shortstack[l]{số\\thứ tự}}'
+'base theory': 'lý thuyết nền'
+'Heine and': 'Heine và'
+'Borel': 'Borel'
+'limits of rising': 'giới hạn của dãy'
+'sequences': 'không giảm'
+'comparing two': 'so sánh hai'
+'well-orders': 'thứ tự tốt'
+'divisible part': 'phần chia được'
+'of a group': 'của một nhóm'
+alt:
+  f13-soar-five: "Năm bậc thang cao dần từ trái sang phải. Trên mỗi bậc là tên của một lý thuyết, và ở chân bậc là số thứ tự của nó. Mỗi bậc sau bậc đầu tiên chứa một định lý tương đương với tiên đề mới. RCA không là lý thuyết nền, với số thứ tự omega mũ omega. WKL không có định lý Heine và Borel và có cùng số thứ tự ấy. ACA không có giới hạn của dãy không giảm và epsilon không. ATR không có việc so sánh hai thứ tự tốt và Gamma không. Bậc cao nhất là Pi một một CA không, với phần chia được của một nhóm và số thứ tự psi không của Omega omega."

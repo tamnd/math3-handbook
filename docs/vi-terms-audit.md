@@ -6785,6 +6785,13 @@ Words that need a choice:
 | polynomial hierarchy; the hierarchy collapses; oracle | hệ phân cấp đa thức; hệ phân cấp sụp đổ; lời sấm |
 | extended resolution; extended Frege system | phép hợp giải mở rộng; hệ Frege mở rộng |
 | integer square root; carry | căn bậc hai nguyên; số nhớ |
+| rising sequence (never falls); bounded rising sequence | dãy không giảm; dãy không giảm bị chặn trên |
+| true numbers; strange numbers (of a model) | số chuẩn; số không chuẩn |
+| tree of zeros and ones; dead end; just outside the tree | cây 0-1; ngõ cụt; ngay bên ngoài cây |
+| gap (between two thirds of an interval) | khe hở |
+| equivalent over RCA₀ | tương đương trên RCA₀ |
+| arithmetical transfinite recursion | đệ quy siêu hạn số học |
+| divisible part of a group | phần chia được của một nhóm |
 
 Terms that the plan homes, by chapter:
 
