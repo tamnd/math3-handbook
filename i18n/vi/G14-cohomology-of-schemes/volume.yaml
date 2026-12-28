@@ -7,7 +7,8 @@ prerequisites: [G13, A10]
 lean_lib: G14
 chapters:
   - 01-sheaf-cohomology
+  - 02-cech-cohomology
 source: content/G14-cohomology-of-schemes/volume.yaml
-source_hash: "c09d0f35"
+source_hash: "15cb5ffd"
 translator: agent
 reviewed_by: ""
