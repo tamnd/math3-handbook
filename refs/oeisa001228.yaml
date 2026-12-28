@@ -1,0 +1,11 @@
+key: oeisa001228
+type: web
+authors: [The OEIS Foundation]
+last_names: [OEIS Foundation]
+title: "A001228: Orders of sporadic simple groups"
+publisher: The On-Line Encyclopedia of Integer Sequences
+year: 2026
+url: https://oeis.org/A001228
+accessed: 2026-12-28
+open: true
+note: The 26 orders in full, from 7920 to the order of the Monster.
