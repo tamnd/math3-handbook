@@ -1,7 +1,7 @@
 ---
 title: "Các hàm Bessel biến dạng"
 source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/06-bsfn-modified.md
-source_hash: "5d5ca2b7"
+source_hash: "f71f827a"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ $$ \mathrm{Ai}(x) = \frac1\pi \sqrt{\frac x3} \; K_{1/3}(\zeta) . $$ {#eq:bsfn-a
 
 ::: proof
 Ta dùng định nghĩa của N4, $\mathrm{Ai} = c_1 y_1 - c_2 y_2$ (@eq:frob-ai-bi). Ở đây $c_1 = \frac{3^{-2/3}}{\Gamma(2/3)}$ và $c_2 = \frac{3^{-1/3}}{\Gamma(1/3)}$, còn $y_1 = 1 + \frac{x^3}{6} + \cdots$ và $y_2 = x + \frac{x^4}{12} + \cdots$ là hai chuỗi của @eq:frob-airy-series. Trong mỗi chuỗi, hệ số của $x^{k+3}$ bằng hệ số của $x^k$ chia cho $(k + 2)(k + 3)$. Với $k = 3m$, số chia là $9 (m + 1)(m + \frac23)$, và với $k = 3m + 1$, số chia là $9 (m + 1)(m + \frac43)$. Bây giờ $\frac\zeta2 = \frac13 x^{3/2}$, nên $\big( \frac\zeta2 \big)^2 = \frac{x^3}{9}$, và
-$$ \sqrt{x} \; I_{-1/3}(\zeta) = \frac{3^{1/3}}{\Gamma(\frac23)} \sum_{m=0}^{\infty} \frac{x^{3m}}{9^m \, m! \, (\frac23)_m} = 3 c_1 y_1(x) , \qquad \sqrt{x} \; I_{1/3}(\zeta) = \frac{3^{-1/3}}{\Gamma(\frac43)} \sum_{m=0}^{\infty} \frac{x^{3m+1}}{9^m \, m! \, (\frac43)_m} = 3 c_2 y_2(x) . $$
+$$ \begin{aligned} \sqrt{x} \; I_{-1/3}(\zeta) &= \frac{3^{1/3}}{\Gamma(\frac23)} \sum_{m=0}^{\infty} \frac{x^{3m}}{9^m \, m! \, (\frac23)_m} = 3 c_1 y_1(x) , \\ \sqrt{x} \; I_{1/3}(\zeta) &= \frac{3^{-1/3}}{\Gamma(\frac43)} \sum_{m=0}^{\infty} \frac{x^{3m+1}}{9^m \, m! \, (\frac43)_m} = 3 c_2 y_2(x) . \end{aligned} $$
 Trong bước cuối, $\Gamma(\frac43) = \frac13 \Gamma(\frac13)$. Vì $\sin \frac\pi3 = \frac{\sqrt3}{2}$, ta có $K_{1/3} = \frac{\pi}{\sqrt3} (I_{-1/3} - I_{1/3})$. Vậy vế phải của @eq:bsfn-airy là $\frac{\sqrt x}{3} (I_{-1/3} - I_{1/3})(\zeta) = c_1 y_1 - c_2 y_2$.
 :::
 

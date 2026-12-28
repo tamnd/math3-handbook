@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/solutions.md
-source_hash: "e5cd50e4"
+source_hash: "79756538"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ $$ k(x, y) = \sum_{n \ge 1} \frac{1}{4 \pi^2 n^2} \big( c_n(x) c_n(y) + s_n(x) s
 1. Theo @prop:cst-square-root, $\sqrt{K}$ có các trị riêng $1/(n \pi)$ với các hàm riêng $\sqrt2 \sin(n \pi x)$, và $\ker \sqrt{K} = \ker K = \{0\}$.
 2. Trong cơ sở gồm các hàm riêng, $\lVert \sqrt K \rVert_{\mathrm{HS}}^2 = \sum_n 1/(n^2 \pi^2) = \frac16$. Nhưng $\sum_n 1/(n \pi) = \infty$, nên $\sqrt K$ không thuộc lớp vết.
 3. Theo @thm:cst-hilbert-schmidt-kernel, $\sqrt K = T_h$ với $h = \sum_n \frac{2}{n \pi} \sin(n \pi x) \sin(n \pi y)$ trong $L^2([0, 1]^2)$, như trong @eq:cst-kernel-expansion. Ta có $2 \sin a \sin b = \cos(a - b) - \cos(a + b)$, nên
-$$ h(x, y) = \frac1\pi \sum_n \frac{\cos(n \pi (x - y)) - \cos(n \pi (x + y))}{n} = \frac1\pi \Big( -\log \Big| 2 \sin \frac{\pi (x - y)}{2} \Big| + \log \Big| 2 \sin \frac{\pi (x + y)}{2} \Big| \Big) . $$
+$$ \begin{aligned} h(x, y) &= \frac1\pi \sum_n \frac{\cos(n \pi (x - y)) - \cos(n \pi (x + y))}{n} \\ &= \frac1\pi \Big( -\log \Big| 2 \sin \frac{\pi (x - y)}{2} \Big| + \log \Big| 2 \sin \frac{\pi (x + y)}{2} \Big| \Big) . \end{aligned} $$
 Các chuỗi theo $\theta$ hội tụ trong $L^2[-\pi, \pi]$, và chúng tuần hoàn với chu kỳ $2\pi$. Một hàm $F(\pi (x \pm y))$ trên $[0, 1]^2$ có $\int \!\! \int |F(\pi (x \pm y))|^2 \le \frac{1}{\pi} \int_{-\pi}^{\pi} |F|^2$, nên phép thế giữ nguyên sự hội tụ trong $L^2([0, 1]^2)$. Các thừa số $2$ triệt tiêu trong thương.
 :::
 

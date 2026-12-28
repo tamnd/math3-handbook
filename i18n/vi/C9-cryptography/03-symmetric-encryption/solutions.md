@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C9-cryptography/03-symmetric-encryption/solutions.md
-source_hash: "2809a972"
+source_hash: "8a0b6321"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,7 +108,9 @@ Với một kẻ tấn công hiệu quả, cả bốn số hạng đều không 
 :::
 
 ::: solution exr:symc-ctr-repeat
-1. Các dãy đệm bằng nhau, nên $c \oplus c' = m \oplus m' = \texttt{00 0a 13 11 00 15 1b 00 00 00 00 00 00 0d}$. Hai thông điệp trùng nhau ở các vị trí 1, 5 và 8 đến 13.
+1. Các dãy đệm bằng nhau, nên
+$$ c \oplus c' = m \oplus m' = \texttt{00 0a 13 11 00 15 1b 00 00 00 00 00 00 0d} . $$
+Hai thông điệp trùng nhau ở các vị trí 1, 5 và 8 đến 13.
 2. Ta có $m' = m \oplus c \oplus c'$. Các chữ cái E, E, T ở các vị trí 2 đến 4 trở thành $\texttt{45} \oplus \texttt{0a} = \texttt{4f}$, $\texttt{45} \oplus \texttt{13} = \texttt{56}$ và $\texttt{54} \oplus \texttt{11} = \texttt{45}$, tức là O, V, E. Từ AT trở thành TO, và chữ số $\texttt{39}$ trở thành $\texttt{34}$. Thông điệp là MOVE TO PIER 4.
 3. Lấy hai thông điệp có các đầu vào đầu tiên là $r$ và $r'$. Hai thông điệp này có một đầu vào chung chỉ khi $r - r'$ là một trong $2\ell - 1$ số $-(\ell - 1), \ldots, \ell - 1$ modulo $2^n$. Vì $r$ và $r'$ phân phối đều và độc lập, điều này có xác suất không vượt quá $(2\ell - 1)/2^n$. Bên trong một thông điệp, không có đầu vào nào lặp lại khi $\ell \le 2^n$. Khi $\ell > 2^n$, cận cần chứng minh lớn hơn 1. Có $q(q-1)/2$ cặp thông điệp, nên xác suất không vượt quá
 $$ \frac{q(q-1)}{2} \cdot \frac{2\ell - 1}{2^n} < \frac{q^2 \ell}{2^n} . $$

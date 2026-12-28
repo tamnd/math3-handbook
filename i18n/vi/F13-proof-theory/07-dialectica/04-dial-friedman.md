@@ -1,7 +1,7 @@
 ---
 title: "Mẹo của Friedman"
 source: content/F13-proof-theory/07-dialectica/04-dial-friedman.md
-source_hash: "845bee1a"
+source_hash: "238c1661"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Vậy $(A \wedge B)^C$ là $A^C \wedge B^C$, và điều tương tự đúng v�
 *Phần 2.* Ta quy nạp theo phép suy dẫn. Ta được phép đổi tên các biến thuộc về những lần áp dụng các quy tắc $\forall$I, $\exists$E và quy tắc quy nạp, sao cho các biến này không xuất hiện trong $C$. Khi đó các quy tắc cho $\wedge$, $\vee$, $\rightarrow$, $\forall$ và $\exists$ cùng với quy tắc quy nạp chuyển thành chính các quy tắc ấy. Với quy tắc cho $\bot$, ta có $C$ và cần $A^C$, và đây là phần 1. Tiên đề $s = s$ và các đẳng thức định nghĩa chuyển thành $(s = s) \vee C$ và các công thức tương tự, và chúng suy ra được nhờ quy tắc đưa vào $\vee$. Với quy tắc còn lại cho đẳng thức, ta có $(s = s') \vee C$ và $A^C(s)$. Trong trường hợp thứ nhất, $A^C(s')$ suy ra được nhờ chính quy tắc ấy, và trong trường hợp thứ hai thì nhờ phần 1. Tiên đề $S(s) = 0 \rightarrow \bot$ chuyển thành $(S(s) = 0) \vee C \rightarrow C$. Công thức này suy dẫn được, vì trường hợp thứ nhất không thể xảy ra. Tiên đề cuối cùng cũng tương tự.
 
 *Phần 3.* Ta quy nạp theo $P$. Với các đẳng thức và $\bot$, khẳng định đúng, vì $\bot \vee C$ tương đương với $C$. Nếu khẳng định đúng với $P$ và $Q$ thì ta phải so sánh:
-$$ (P \vee C) \wedge (Q \vee C) \ \text{ với } \ (P \wedge Q) \vee C , \qquad (P \vee C) \vee (Q \vee C) \ \text{ với } \ (P \vee Q) \vee C , \qquad (P \vee C) \rightarrow (Q \vee C) \ \text{ với } \ (P \rightarrow Q) \vee C . $$
+$$ \begin{aligned} (P \vee C) \wedge (Q \vee C) \ &\text{ với } \ (P \wedge Q) \vee C , \\ (P \vee C) \vee (Q \vee C) \ &\text{ với } \ (P \vee Q) \vee C , \\ (P \vee C) \rightarrow (Q \vee C) \ &\text{ với } \ (P \rightarrow Q) \vee C . \end{aligned} $$
 Bằng cách phân biệt trường hợp, ta thấy hai công thức trong mỗi cặp của hai cặp đầu tương đương với nhau. Trong cặp thứ ba, vế phải kéo theo vế trái, cũng bằng cách phân biệt trường hợp. Với chiều ngược lại, hãy dùng $P \vee \neg P$ từ @lem:dial-decidable. Nếu có $P$ thì vế trái cho $Q \vee C$, và do đó cho $(P \rightarrow Q) \vee C$. Nếu có $\neg P$ thì có $P \rightarrow Q$.
 :::
 

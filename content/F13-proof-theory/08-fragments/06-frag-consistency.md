@@ -104,7 +104,7 @@ For each $n \ge 1$ there is a finite set of sentences that proves the same formu
 
 ::: proof
 Let $I$ be the sentence
-$$ \forall a \, \forall x \, \forall s \; \Bigl( \mathrm{Tr}_{\Sigma_n}(a, s[x := 0]) \wedge \forall v \bigl( \mathrm{Tr}_{\Sigma_n}(a, s[x := v]) \rightarrow \mathrm{Tr}_{\Sigma_n}(a, s[x := S(v)]) \bigr) \rightarrow \forall v \, \mathrm{Tr}_{\Sigma_n}(a, s[x := v]) \Bigr) . $$ {#eq:frag-one-axiom}
+$$ \begin{aligned} \forall a \, \forall x \, \forall s \; \Bigl( & \mathrm{Tr}_{\Sigma_n}(a, s[x := 0]) \wedge \forall v \bigl( \mathrm{Tr}_{\Sigma_n}(a, s[x := v]) \rightarrow \mathrm{Tr}_{\Sigma_n}(a, s[x := S(v)]) \bigr) \\ & \rightarrow \forall v \, \mathrm{Tr}_{\Sigma_n}(a, s[x := v]) \Bigr) . \end{aligned} $$ {#eq:frag-one-axiom}
 Up to an equivalence in $\mathsf{I}\Sigma_1$ it is one axiom of $\mathsf{I}\Sigma_n$, with the parameters $a$, $x$ and $s$. Which facts do we need to get back the axiom for a formula $A(x, \vec{z})$ in $\Sigma_n$? We need part 5 of @lem:frag-truth for $A$. This is a different theorem for each $A$, but its proofs have a common stock. They use
 
 - parts 1 to 3 of the lemma, which are finitely many sentences;

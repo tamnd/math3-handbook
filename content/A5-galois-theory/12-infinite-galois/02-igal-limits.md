@@ -42,7 +42,7 @@ The inverse system $\mathbb{Z}/2 \leftarrow \mathbb{Z}/4 \leftarrow \mathbb{Z}/8
 
 ::: example ex:igal-two-adic (Two 2-adic integers)
 The integer $-1$ is the path $(1, 3, 7, 15, \dots)$, with $x_k = 2^k - 1$. The number $1/3$ is also a 2-adic integer. At each level, 3 is odd, so it has an inverse modulo $2^k$:
-$$ 3 \cdot 1 \equiv 1 \pmod 2,\quad 3 \cdot 3 \equiv 1 \pmod 4 \text{ and} \pmod 8,\quad 3 \cdot 11 \equiv 1 \pmod{16} \text{ and} \pmod{32},\quad 3 \cdot 43 \equiv 1 \pmod{64} . $$
+$$ \begin{aligned} 3 \cdot 1 &\equiv 1 \pmod 2, & 3 \cdot 3 &\equiv 1 \pmod 4 \text{ and} \pmod 8, \\ 3 \cdot 11 &\equiv 1 \pmod{16} \text{ and} \pmod{32}, & 3 \cdot 43 &\equiv 1 \pmod{64} . \end{aligned} $$
 These inverses are compatible, since an inverse modulo $2^{k+1}$ reduces to an inverse modulo $2^k$. So $1/3 = (1, 3, 3, 11, 11, 43, \dots)$, and $3 \cdot (1/3) = 1$ in $\mathbb{Z}_2$. The integer 2 has no inverse, since $2x \equiv 1 \pmod 2$ has no solution.
 :::
 

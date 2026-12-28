@@ -33,7 +33,7 @@ $$ \cos(\arcsin x) = \sqrt{1 - x^2} , \qquad \tan(\arcsin x) = \frac{x}{\sqrt{1 
 The triangle shows only the case $0 < x < 1$. The first rule holds for every $x$ in $[-1, 1]$. The proof: $\cos^2\theta = 1 - \sin^2\theta = 1 - x^2$ by the rule $\sin^2\theta + \cos^2\theta = 1$ of Chapter 8. Since $\theta$ lies in $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$, $\cos\theta \ge 0$, and so we take the positive root. The second rule holds for $-1 < x < 1$.
 
 ::: proposition prop:atr-compositions (Compositions)
-$$ \sin(\arccos x) = \sqrt{1 - x^2} \quad (-1 \le x \le 1), \qquad \cos(\arctan x) = \frac{1}{\sqrt{1 + x^2}} , \qquad \sin(\arctan x) = \frac{x}{\sqrt{1 + x^2}} . $$
+$$ \begin{aligned} \sin(\arccos x) &= \sqrt{1 - x^2} \quad (-1 \le x \le 1), \\ \cos(\arctan x) &= \frac{1}{\sqrt{1 + x^2}} , \\ \sin(\arctan x) &= \frac{x}{\sqrt{1 + x^2}} . \end{aligned} $$
 :::
 
 ::: proof

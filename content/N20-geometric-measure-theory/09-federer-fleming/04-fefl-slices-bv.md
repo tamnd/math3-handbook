@@ -73,7 +73,7 @@ $$ T_y = \sum_{x \in E, \, \pi(x) = y} \operatorname{sgn} \langle dx^I, \tau(x) 
 
 ::: proof
 The number $\langle dx^I, \tau(x) \rangle$ is the determinant of $\pi$ on an orthonormal basis of $T_xE$, so its absolute value is the Jacobian $J^E \pi(x)$. By @thm:rcfb-coarea with $k = m$
-$$ T( (\psi \circ \pi) \, \varphi \, dx^I ) = \int_E (\psi \circ \pi) \, \varphi \, \operatorname{sgn} \langle dx^I, \tau \rangle \, \theta \, J^E \pi \, d\mathcal{H}^m = \int_{\mathbb{R}^m} \psi(y) \sum_{x \in E, \, \pi(x) = y} \varphi(x) \operatorname{sgn} \langle dx^I, \tau(x) \rangle \, \theta(x) \, dy . $$
+$$ \begin{aligned} T( (\psi \circ \pi) \, \varphi \, dx^I ) &= \int_E (\psi \circ \pi) \, \varphi \, \operatorname{sgn} \langle dx^I, \tau \rangle \, \theta \, J^E \pi \, d\mathcal{H}^m \\ &= \int_{\mathbb{R}^m} \psi(y) \sum_{x \in E, \, \pi(x) = y} \varphi(x) \operatorname{sgn} \langle dx^I, \tau(x) \rangle \, \theta(x) \, dy . \end{aligned} $$
 With $1$ in place of the sign and $\varphi$, the integral over $y$ is at most $\mathbf{M}(T)$. So for almost every $y$ the sum of the $\theta(x)$ is finite, and there are finitely many $x$. The claim follows from the uniqueness in part 1 of @thm:fefl-slices-bv.
 :::
 

@@ -104,7 +104,9 @@ For an efficient adversary all four terms are negligible.
 :::
 
 ::: solution exr:symc-ctr-repeat
-1. The pads are equal, so $c \oplus c' = m \oplus m' = \texttt{00 0a 13 11 00 15 1b 00 00 00 00 00 00 0d}$. The two messages agree at the places 1, 5 and 8 to 13.
+1. The pads are equal, so
+$$ c \oplus c' = m \oplus m' = \texttt{00 0a 13 11 00 15 1b 00 00 00 00 00 00 0d} . $$
+The two messages agree at the places 1, 5 and 8 to 13.
 2. $m' = m \oplus c \oplus c'$. The letters E, E, T at places 2 to 4 become $\texttt{45} \oplus \texttt{0a} = \texttt{4f}$, $\texttt{45} \oplus \texttt{13} = \texttt{56}$ and $\texttt{54} \oplus \texttt{11} = \texttt{45}$, which are O, V, E. The word AT becomes TO, and the digit $\texttt{39}$ becomes $\texttt{34}$. The message is MOVE TO PIER 4.
 3. Take two messages with the first inputs $r$ and $r'$. They have a common input only if $r - r'$ is one of the $2\ell - 1$ numbers $-(\ell - 1), \ldots, \ell - 1$ modulo $2^n$. Since $r$ and $r'$ are uniform and independent, this has probability at most $(2\ell - 1)/2^n$. Inside one message no input repeats for $\ell \le 2^n$. For $\ell > 2^n$ the claimed bound is above 1. There are $q(q-1)/2$ pairs of messages, so the probability is at most
 $$ \frac{q(q-1)}{2} \cdot \frac{2\ell - 1}{2^n} < \frac{q^2 \ell}{2^n} . $$

@@ -195,7 +195,7 @@ Nửa sau cũng như vậy, do tính đối xứng trong @prop:hpri-explicit. L�
 
 Câu trả lời “còn một hộp để ngỏ” không chứng minh điều gì: độ sâu có thể quá nhỏ. Với họ $(x, y, (1 - 2t)z)$ của @ex:hpri-flat, phép thử phải kết thúc như vậy ở mọi độ sâu. Với độ sâu $24$, nó trả về các hộp chứa một điểm của xích đạo tại một thời điểm có $|t - \frac{1}{2}| < 0.0002$. Đây chính là chỗ có nếp gãy.
 
-::: pitfall pit:hpri-grid (Một số nhỏ không phải là số không, và một số dương không phải là chứng minh)
+::: pitfall pit:hpri-grid (Số nhỏ không phải là số không, số dương không phải là chứng minh)
 Giá trị kỳ dị nhỏ nhất trên một lưới là dương ở mỗi giai đoạn. Điều này không loại trừ một nếp gãy nằm giữa các điểm lưới. Mặt khác, giá trị nhỏ nhất $0.11$ trong @fig:hpri-test là nhỏ, nhưng nó không phải là dấu hiệu của một nếp gãy. Chỉ có một cận cho sự thay đổi, như trong @lem:hpri-clear, mới biến hữu hạn giá trị thành một chứng minh.
 :::
 

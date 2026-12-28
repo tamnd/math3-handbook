@@ -1,7 +1,7 @@
 ---
 title: Giới hạn ngược và nhóm profinite
 source: content/A5-galois-theory/12-infinite-galois/02-igal-limits.md
-source_hash: "37ad2386"
+source_hash: "7b81db83"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Hệ ngược $\mathbb{Z}/2 \leftarrow \mathbb{Z}/4 \leftarrow \mathbb{Z}/8 \lef
 
 ::: example ex:igal-two-adic (Hai số nguyên 2-adic)
 Số nguyên $-1$ là đường đi $(1, 3, 7, 15, \dots)$, với $x_k = 2^k - 1$. Số $1/3$ cũng là một số nguyên 2-adic. Ở mỗi tầng, 3 là số lẻ, nên nó có nghịch đảo modulo $2^k$:
-$$ 3 \cdot 1 \equiv 1 \pmod 2,\quad 3 \cdot 3 \equiv 1 \pmod 4 \text{ và} \pmod 8,\quad 3 \cdot 11 \equiv 1 \pmod{16} \text{ và} \pmod{32},\quad 3 \cdot 43 \equiv 1 \pmod{64} . $$
+$$ \begin{aligned} 3 \cdot 1 &\equiv 1 \pmod 2, & 3 \cdot 3 &\equiv 1 \pmod 4 \text{ và} \pmod 8, \\ 3 \cdot 11 &\equiv 1 \pmod{16} \text{ và} \pmod{32}, & 3 \cdot 43 &\equiv 1 \pmod{64} . \end{aligned} $$
 Các nghịch đảo này tương thích, vì một nghịch đảo modulo $2^{k+1}$ rút gọn thành một nghịch đảo modulo $2^k$. Vậy $1/3 = (1, 3, 3, 11, 11, 43, \dots)$, và $3 \cdot (1/3) = 1$ trong $\mathbb{Z}_2$. Số nguyên 2 không có nghịch đảo, vì $2x \equiv 1 \pmod 2$ không có nghiệm.
 :::
 

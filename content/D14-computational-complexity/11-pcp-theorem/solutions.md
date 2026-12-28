@@ -98,7 +98,7 @@ For $r(n) = n^c + c$ this is at most $2^{p'(n)}$ for a polynomial $p'$. So $\mat
 
 ::: solution exr:pcpg-constants
 (a) With $p = \frac12$ and $s = 1024$
-$$ \log_{10} \kappa = - \frac{\ln 2048 + 2 (4 + \sqrt{2048})}{\ln 10} = -46.093\ldots , \qquad \log_{10} \beta = 4 \log_{10} \kappa - \log_{10} \Bigl( 4 + \frac{520}{8 - 5 \sqrt 2} \Bigr) = -187.125\ldots . $$
+$$ \begin{aligned} \log_{10} \kappa &= - \frac{\ln 2048 + 2 (4 + \sqrt{2048})}{\ln 10} = -46.093\ldots , \\ \log_{10} \beta &= 4 \log_{10} \kappa - \log_{10} \Bigl( 4 + \frac{520}{8 - 5 \sqrt 2} \Bigr) = -187.125\ldots . \end{aligned} $$
 So $\log_{10} t = 2 (\log_{10} 13\,440\,000 - \log_{10} \beta) = 388.507\ldots$, and $t$ has $389$ digits. The test `TestRoundConstants` in `examples/D14/pcp` repeats this.
 
 (b) We have $h > 130^t$, so $\log_{10} h > t \log_{10} 130 > 2t > 10^{388}$. The circuits $D_e$ have $k = 2 \cdot 2^h$ inputs, and the system of the tester has $s \geq k$ variables. So $K \geq K_h = 10 R > 2^{2 s^2} \geq 2^{8 \cdot 2^{2h}} > 2^{2^h}$.

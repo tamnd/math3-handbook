@@ -143,7 +143,7 @@ So $\sum \frac{1}{k^2} = \frac{\pi^2}{6}$ and $\sum \frac{1}{k^4} = \frac{\pi^4}
 
 ::: solution exr:bsfn-ball
 1. Let $\rho = |\xi|$. By @thm:bsfn-radial-fourier and $\big( s^{d/2} J_{d/2}(s) \big)' = s^{d/2} J_{d/2-1}(s)$, with $s = 2\pi r \rho$,
-$$ \hat f(\xi) = 2\pi \rho^{1 - d/2} \int_0^R J_{d/2-1}(2\pi r \rho) \, r^{d/2} \, dr = 2\pi \rho^{1 - d/2} \, \frac{R^{d/2} \, J_{d/2}(2\pi R \rho)}{2\pi \rho} = \Big( \frac R\rho \Big)^{d/2} J_{d/2}(2\pi R \rho) . $$
+$$ \begin{aligned} \hat f(\xi) &= 2\pi \rho^{1 - d/2} \int_0^R J_{d/2-1}(2\pi r \rho) \, r^{d/2} \, dr \\ &= 2\pi \rho^{1 - d/2} \, \frac{R^{d/2} \, J_{d/2}(2\pi R \rho)}{2\pi \rho} = \Big( \frac R\rho \Big)^{d/2} J_{d/2}(2\pi R \rho) . \end{aligned} $$
 For $d = 3$ and $s = 2\pi R \rho$ the formula for $J_{3/2}$ gives $\hat f(\xi) = \frac{R}{\pi \rho^2} \big( \frac{\sin s}{s} - \cos s \big)$.
 2. As $\rho \to 0$ the first term of the series gives $\big( \frac R\rho \big)^{d/2} \frac{(\pi R \rho)^{d/2}}{\Gamma(d/2 + 1)} = \frac{\pi^{d/2} R^d}{\Gamma(\frac d2 + 1)}$. The function $\hat f$ is continuous, and $\hat f(0)$ is the volume.
 3. The volume is also $\int |f|^2 = \int |\hat f|^2$. In polar coordinates and with $t = 2\pi R \rho$ this is $\sigma_d \int_0^\infty \big( \frac R\rho \big)^d J_{d/2}(2\pi R \rho)^2 \, \rho^{d-1} \, d\rho = \sigma_d \, R^d \int_0^\infty J_{d/2}(t)^2 \, \frac{dt}{t}$. The volume of the ball is $\int_0^R \sigma_d \, r^{d-1} dr = \frac{\sigma_d R^d}{d}$. So the integral is $\frac1d$. For $d = 2$ it is $\frac12$. In @ex:bsfn-star we have $4 \int_0^\infty J_1^2 \, \frac{dt}{t} = 2$, which is the same.
@@ -171,7 +171,7 @@ The series converges for all $z$ and has only even powers.
 
 ::: solution exr:bsfn-nicholson
 1. The integrand of @eq:bsfn-macdonald is even, so $K_\nu(z) = \frac12 \int_{-\infty}^{\infty} e^{-z \cosh s + \nu s} \, ds$. The product of two such integrals is an absolutely convergent double integral, because $\operatorname{Re} z = x \cos \alpha > 0$. We put $s = T + U$ and $t = T - U$, with $ds \, dt = 2 \, dT \, dU$. By the addition theorems of $\cosh$
-$$ z \cosh(T + U) + \bar z \cosh(T - U) = 2x \, (p \cosh U + i q \sinh U) , \quad p = \cos \alpha \cosh T , \quad q = \sin \alpha \sinh T . $$
+$$ \begin{aligned} & z \cosh(T + U) + \bar z \cosh(T - U) = 2x \, (p \cosh U + i q \sinh U) , \\ & p = \cos \alpha \cosh T , \quad q = \sin \alpha \sinh T . \end{aligned} $$
 Let $\rho = \sqrt{p^2 + q^2}$ and $\varphi = \arctan \frac qp \in (-\frac\pi2, \frac\pi2)$. Then the bracket is $\rho \cosh(U + i\varphi)$, and $\rho^2 = \cos^2 \alpha \, (1 + \sinh^2 T) + \sin^2 \alpha \sinh^2 T = \sinh^2 T + \cos^2 \alpha$. In the integral over $U$ we move the line of integration from $\operatorname{Im} = \varphi$ to the real line. In the strip between them $\operatorname{Re} \cosh(U + i\eta) = \cosh U \cos \eta \ge \cosh U \cos \varphi$, so the ends give nothing, and by Cauchy's theorem
 $$ \int_{-\infty}^{\infty} e^{-2x\rho \cosh(U + i\varphi)} \, dU = \int_{-\infty}^{\infty} e^{-2x\rho \cosh U} \, dU = 2 K_0(2x\rho) . $$
 So $K_\nu(z) K_\nu(\bar z) = \frac14 \cdot 2 \int_{-\infty}^{\infty} e^{2\nu T} \, 2 K_0(2x\rho) \, dT = 2 \int_0^\infty K_0(2x\rho) \cosh 2\nu T \, dT$.

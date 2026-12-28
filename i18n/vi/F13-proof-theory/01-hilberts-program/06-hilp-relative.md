@@ -1,7 +1,7 @@
 ---
 title: "Phi mâu thuẫn nếu lý thuyết kia phi mâu thuẫn"
 source: content/F13-proof-theory/01-hilberts-program/06-hilp-relative.md
-source_hash: "cdf98528"
+source_hash: "1060e4ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một công thức nguyên tử có một hạng thức nằm trong một hạng
 
 ::: example ex:hilp-even-numbers (Số học trên các số chẵn)
 Ta diễn giải $\mathsf{PA}$ trong $\mathsf{PA}$ với miền là các số chẵn. Số $2n$ đóng vai trò của $n$. Vì vậy, đặt
-$$ \delta(x) \colon \exists z \; x = z + z , \qquad S^{\iota}(x, y) \colon y = S(S(x)) , \qquad {+}^{\iota}(x, z, y) \colon y = x + z , \qquad {\cdot}^{\iota}(x, z, y) \colon y + y = x \cdot z . $$
+$$ \begin{aligned} & \delta(x) \colon \exists z \; x = z + z , & & S^{\iota}(x, y) \colon y = S(S(x)) , \\ & {+}^{\iota}(x, z, y) \colon y = x + z , & & {\cdot}^{\iota}(x, z, y) \colon y + y = x \cdot z . \end{aligned} $$
 Hằng 0 và thứ tự được giữ nguyên. Phép nhân cần một sự điều chỉnh: đóng vai trò của $m \cdot n$ là $2mn$, tức là một nửa của $2m \cdot 2n$. Câu đúng $SS0 + SS0 = SSSS0$ trở thành mệnh đề $4 + 4 = 8$ về các số của $\mathsf{PA}$.
 
 Lý thuyết $\mathsf{PA}$ chứng minh hai điều kiện đầu bằng các luật của nó về các số chẵn (@prop:pa-division). Nó chứng minh các bản dịch của tám tiên đề của $\mathsf{Q}$. Tiên đề quy nạp cho một công thức $A(x)$ trở thành
@@ -87,7 +87,7 @@ Lý thuyết $\mathsf{PA}$ với tiên đề $\mathrm{Con}_{\mathsf{PA}}$ không
 
 Bây giờ ta có thể nói theo một cách khác điều Hilbert mong muốn. Nếu $\mathsf{PRA}$ chứng minh $\mathrm{Con}_T$, như ông hy vọng, thì $T$ sẽ bảo toàn trên $\mathsf{PRA}$ đối với các mệnh đề thực, theo @exr:hilp-pi-one-reflection. Ngược lại, nếu $T$ bảo toàn trên $\mathsf{PRA}$ đối với các câu $\Pi_1$ thì $T$ phi mâu thuẫn, vì $\mathsf{PRA}$ không chứng minh $0 = 1$. Vậy tính bảo toàn đối với các mệnh đề thực cho điều mà Hilbert mong muốn từ một chứng minh của tính phi mâu thuẫn. Định lý Gödel cho thấy mọi lý thuyết $T$ chứng minh $\mathrm{Con}_{\mathsf{PRA}}$ đều không có tính chất này. Nhưng các lý thuyết yếu hơn có thể có nó, và một số trong đó chứa các tập vô hạn. Khi đó câu hỏi còn lại của chương trình Hilbert là:
 
-$$ \text{Những phương pháp lý tưởng nào bảo toàn trên những phương pháp hữu hạn nào, và đối với những mệnh đề thực nào?} $$ {#eq:hilp-remaining-question}
+$$ \begin{gathered} \text{Những phương pháp lý tưởng nào bảo toàn trên những phương pháp hữu hạn nào,} \\ \text{và đối với những mệnh đề thực nào?} \end{gathered} $$ {#eq:hilp-remaining-question}
 
 Cuốn sách này có nhiều câu trả lời. Lý thuyết $\mathsf{PA}$ và phiên bản trực giác của nó chứng minh cùng các câu có dạng $\forall x \, \exists y \, \theta$ với $\theta$ bị chặn (Mục 7.4). Số học với quy nạp cho các công thức $\Sigma_1$ không chứng minh câu nào có dạng ấy mà $\mathsf{PRA}$ không chứng minh (Mục 8.5). Điều tương tự đúng cho một lý thuyết về các tập vô hạn trong đó ta phát triển được một phần lớn của giải tích (Mục 10.8).
 

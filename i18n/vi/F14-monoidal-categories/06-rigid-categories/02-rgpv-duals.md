@@ -1,7 +1,7 @@
 ---
 title: Vật đối ngẫu
 source: content/F14-monoidal-categories/06-rigid-categories/02-rgpv-duals.md
-source_hash: "c3a4959a"
+source_hash: "d22cc7a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Các ánh xạ ngược của chúng là $k \mapsto (1_Z \otimes \operatorname{e
 
 ::: proof
 Ta dùng @thm:adj-unit-counit. Với $L = - \otimes X$ và $R = - \otimes X^*$, đặt $\eta_A = 1_A \otimes \operatorname{coev}_X \colon A \to A \otimes X \otimes X^*$ và $\varepsilon_Z = 1_Z \otimes \operatorname{ev}_X \colon Z \otimes X^* \otimes X \to Z$. Chúng là tự nhiên theo luật hoán đổi. Hai hợp thành trong các đẳng thức tam giác là
-$$ \varepsilon_{A \otimes X} \circ (\eta_A \otimes 1_X) = 1_A \otimes \bigl( (1_X \otimes \operatorname{ev}_X) (\operatorname{coev}_X \otimes 1_X) \bigr) , \qquad (\varepsilon_Z \otimes 1_{X^*}) \circ \eta_{Z \otimes X^*} = 1_Z \otimes \bigl( (\operatorname{ev}_X \otimes 1_{X^*}) (1_{X^*} \otimes \operatorname{coev}_X) \bigr) . $$
+$$ \begin{aligned} \varepsilon_{A \otimes X} \circ (\eta_A \otimes 1_X) &= 1_A \otimes \bigl( (1_X \otimes \operatorname{ev}_X) (\operatorname{coev}_X \otimes 1_X) \bigr) , \\ (\varepsilon_Z \otimes 1_{X^*}) \circ \eta_{Z \otimes X^*} &= 1_Z \otimes \bigl( (\operatorname{ev}_X \otimes 1_{X^*}) (1_{X^*} \otimes \operatorname{coev}_X) \bigr) . \end{aligned} $$
 Theo @eq:rgpv-zigzag, cả hai đều là cấu xạ đồng nhất. Với $L = X^* \otimes -$ và $R = X \otimes -$, đặt $\eta_B = \operatorname{coev}_X \otimes 1_B$ và $\varepsilon_C = \operatorname{ev}_X \otimes 1_C$. Lúc này $\varepsilon L \circ L \eta$ là đẳng thức thứ hai của @eq:rgpv-zigzag được tensor với $1_B$, và $R \varepsilon \circ \eta R$ là đẳng thức thứ nhất được tensor với $1_C$. Các song ánh của @thm:adj-unit-counit chính là các song ánh đã nêu.
 :::
 

@@ -5,7 +5,7 @@ title: Exercises
 In these exercises $M$ is a countable transitive model of ZFC.
 
 ::: exercise exr:cnch-chain {level=1}
-Find a Δ-system with three members among the sets $\{1, 2\}, \{2, 3\}, \{3, 4\}, \{4, 5\}, \{5, 6\}, \{6, 7\}, \{7, 8\}$. Can its root be nonempty? How many members can a Δ-system in this family have?
+Find a Δ-system with three members among the sets $\{1, 2\}$, $\{2, 3\}$, $\{3, 4\}$, $\{4, 5\}$, $\{5, 6\}$, $\{6, 7\}$, $\{7, 8\}$. Can its root be nonempty? How many members can a Δ-system in this family have?
 :::
 
 ::: exercise exr:cnch-countable-family {level=1}

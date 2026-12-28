@@ -1,7 +1,7 @@
 ---
 title: "Cấu trúc Merkle-Damgård"
 source: content/C9-cryptography/04-hash-functions/04-hmsg-merkle-damgard.md
-source_hash: "4d5a3a42"
+source_hash: "6dc1af6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Hàm nén làm việc trên tám từ 32 bit. Trong @alg:hmsg-sha256, dấu $+$ 
 :::
 
 Các hàm của các vòng tác động lên các từ theo từng bit [@fips180, Mục 4.1.2]:
-$$ \begin{aligned} \mathrm{Ch}(e, f, g) &= (e \wedge f) \oplus (\neg e \wedge g), & \mathrm{Maj}(a, b, c) &= (a \wedge b) \oplus (a \wedge c) \oplus (b \wedge c), \\ \Sigma_0(a) &= \mathrm{ROTR}^{2}(a) \oplus \mathrm{ROTR}^{13}(a) \oplus \mathrm{ROTR}^{22}(a), & \Sigma_1(e) &= \mathrm{ROTR}^{6}(e) \oplus \mathrm{ROTR}^{11}(e) \oplus \mathrm{ROTR}^{25}(e), \\ \sigma_0(x) &= \mathrm{ROTR}^{7}(x) \oplus \mathrm{ROTR}^{18}(x) \oplus \mathrm{SHR}^{3}(x), & \sigma_1(x) &= \mathrm{ROTR}^{17}(x) \oplus \mathrm{ROTR}^{19}(x) \oplus \mathrm{SHR}^{10}(x) . \end{aligned} $$
+$$ \begin{aligned} \mathrm{Ch}(e, f, g) &= (e \wedge f) \oplus (\neg e \wedge g), \\ \mathrm{Maj}(a, b, c) &= (a \wedge b) \oplus (a \wedge c) \oplus (b \wedge c), \\ \Sigma_0(a) &= \mathrm{ROTR}^{2}(a) \oplus \mathrm{ROTR}^{13}(a) \oplus \mathrm{ROTR}^{22}(a), \\ \Sigma_1(e) &= \mathrm{ROTR}^{6}(e) \oplus \mathrm{ROTR}^{11}(e) \oplus \mathrm{ROTR}^{25}(e), \\ \sigma_0(x) &= \mathrm{ROTR}^{7}(x) \oplus \mathrm{ROTR}^{18}(x) \oplus \mathrm{SHR}^{3}(x), \\ \sigma_1(x) &= \mathrm{ROTR}^{17}(x) \oplus \mathrm{ROTR}^{19}(x) \oplus \mathrm{SHR}^{10}(x) . \end{aligned} $$
 Tại mỗi bit, $\mathrm{Ch}$ lấy bit của $f$ ở chỗ $e$ có bit 1 và bit của $g$ ở chỗ $e$ có bit 0, còn $\mathrm{Maj}$ lấy giá trị chiếm đa số trong ba bit. Các từ của $\mathrm{IV}$ là 32 bit đầu tiên của phần lẻ của căn bậc hai của tám số nguyên tố đầu tiên. Các hằng $K_0, \ldots, K_{63}$ được lấy theo cùng cách từ căn bậc ba của 64 số nguyên tố đầu tiên [@fips180, Mục 4.2.2 và 5.3.3]. Ai cũng có thể kiểm tra những hằng như vậy, nên những người thiết kế có rất ít tự do để chọn chúng.
 
 Các bước 2 đến 5 là hàm nén. Các vòng của hàm nén hoạt động như một hệ mã khối có khóa lấy từ khối thông điệp và có bản rõ là giá trị chuỗi. Bước 5 cộng giá trị chuỗi cũ vào kết quả, để không ai có thể đảo ngược hàm nén bằng cách chạy ngược các vòng. Một hàm nén có dạng này, xây dựng từ một hệ mã khối, là cấu trúc Davies-Meyer [@katzlindell2020, Chương 7]. Hàm `Compress` của gói `examples/C9/hashing` thực hiện các bước 2 đến 5. Gói này cũng có phần đệm và toàn bộ hàm băm, và các phép thử của gói so sánh hàm băm với gói `crypto/sha256` của Go trên 1000 văn bản ngẫu nhiên.

@@ -1,7 +1,7 @@
 ---
 title: "Giả thiết RSA"
 source: content/C9-cryptography/05-rsa-encryption/03-rsac-assumption.md
-source_hash: "666f4ce2"
+source_hash: "3151ce5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Số $d$ nhỏ nhất như vậy là nghịch đảo của $e$ theo môđun $\la
 
 ::: example ex:rsac-crt-form (Khóa mẫu ở dạng phần dư Trung Hoa)
 @prop:prt-rsa-crt giải mã bằng hai phép lũy thừa nhỏ thay cho một phép lũy thừa lớn. Với khóa mẫu @eq:rsac-running-key, ta có
-$$ d_p = 171703 \bmod 1018 = 679, \qquad d_q = 171703 \bmod 1012 = 675, \qquad q' = 1013^{-1} \bmod 1019 = 849 . $$ {#eq:rsac-crt-key}
+$$ \begin{aligned} d_p &= 171703 \bmod 1018 = 679, \\ d_q &= 171703 \bmod 1012 = 675, \\ q' &= 1013^{-1} \bmod 1019 = 849 . \end{aligned} $$ {#eq:rsac-crt-key}
 Bản mã $c = 461920$ có $c \bmod p = 313$ và $c \bmod q = 1005$. Khi đó $m_1 = 313^{679} \bmod 1019 = 1005$ và $m_2 = 1005^{675} \bmod 1013 = 1011$. Tiếp theo, $h = 849 \cdot (1005 - 1011) \bmod 1019 = 1$, vì $849 \cdot 6 = 5094 = 5 \cdot 1019 - 1$. Vậy $m = 1011 + 1 \cdot 1013 = 2024$. Hai phép lũy thừa có số mũ khoảng 10 bit, so với 18 bit của $d$, và môđun có kích thước bằng một nửa.
 :::
 

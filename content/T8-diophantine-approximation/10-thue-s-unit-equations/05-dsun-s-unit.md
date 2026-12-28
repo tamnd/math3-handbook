@@ -35,7 +35,7 @@ The solutions of $x + y = 1$ in $\{2, 3\}$-units, with $x = \pm2^a3^b$ drawn at 
 ## Identities between three powers
 
 For $N \geq 0$ and $m = 2N + 1$ put
-$$ A_N(a, b) = \sum_{k=0}^{N}\binom{3N+1}{k}\binom{2N-k}{N}a^{N-k}b^k, \quad B_N(a, b) = (-1)^NA_N(b, a), \quad C_N(a, b) = A_N(a + b, -b) . $$
+$$ \begin{aligned} A_N(a, b) &= \sum_{k=0}^{N}\binom{3N+1}{k}\binom{2N-k}{N}a^{N-k}b^k, \\ B_N(a, b) &= (-1)^NA_N(b, a), \qquad C_N(a, b) = A_N(a + b, -b) . \end{aligned} $$
 
 ::: lemma lem:dsun-syzygy (Thue's identities) {lean="none: Mathlib has no approximants of Padé"}
 Let $c = a + b$.

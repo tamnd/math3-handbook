@@ -20,7 +20,7 @@ Two elements of $H^* \otimes H^* \otimes H^*$ are equal if they have the same va
 - *Algebra.* The product is the convolution of $\operatorname{Hom}(H, K)$ with the unit $\varepsilon$ (@prop:hpfm-convolution).
 - *Coalgebra.* Both sides of the coassociative law have the value $f(xyz)$. The counit laws are $\sum f_1(1) f_2(x) = f(1x) = f(x)$ and $\sum f_1(x) f_2(1) = f(x)$.
 - *Bialgebra.* By the axioms of $H$, the value of $\Delta(f f')$ on $x \otimes y$ is
-$$ (f f')(xy) = \sum f(x_1 y_1) f'(x_2 y_2) = \sum f_1(x_1) f_2(y_1) f'_1(x_2) f'_2(y_2) = \sum (f_1 f'_1)(x) \, (f_2 f'_2)(y) , $$
+$$ \begin{aligned} (f f')(xy) &= \sum f(x_1 y_1) f'(x_2 y_2) = \sum f_1(x_1) f_2(y_1) f'_1(x_2) f'_2(y_2) \\ &= \sum (f_1 f'_1)(x) \, (f_2 f'_2)(y) , \end{aligned} $$
 and this is the value of $\Delta(f) \Delta(f')$. The equation $\varepsilon(xy) = \varepsilon(x) \varepsilon(y)$ says that the unit $\varepsilon$ of $H^*$ is group-like. The counit respects products and units since $(f f')(1) = f(1) f'(1)$ and $\varepsilon(1) = 1$.
 - *Antipode.* The value of $\sum S(f_1) f_2$ on $x$ is $\sum f_1(S(x_1)) f_2(x_2) = f\bigl( \sum S(x_1) x_2 \bigr) = \varepsilon(x) f(1)$. This is the counit of $f$ times the unit. The other equation is the same.
 

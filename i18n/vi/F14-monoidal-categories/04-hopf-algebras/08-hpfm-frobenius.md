@@ -1,7 +1,7 @@
 ---
 title: Đối ngẫu hữu hạn chiều và đại số Frobenius
 source: content/F14-monoidal-categories/04-hopf-algebras/08-hpfm-frobenius.md
-source_hash: "8c05bd81"
+source_hash: "3f8d1f55"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Hai phần tử của $H^* \otimes H^* \otimes H^*$ bằng nhau nếu chúng có
 - *Đại số.* Phép nhân là tích chập của $\operatorname{Hom}(H, K)$ với đơn vị $\varepsilon$ (@prop:hpfm-convolution).
 - *Đối đại số.* Cả hai vế của luật đối kết hợp đều có giá trị $f(xyz)$. Các luật đối đơn vị là $\sum f_1(1) f_2(x) = f(1x) = f(x)$ và $\sum f_1(x) f_2(1) = f(x)$.
 - *Song đại số.* Theo các tiên đề của $H$, giá trị của $\Delta(f f')$ tại $x \otimes y$ là
-$$ (f f')(xy) = \sum f(x_1 y_1) f'(x_2 y_2) = \sum f_1(x_1) f_2(y_1) f'_1(x_2) f'_2(y_2) = \sum (f_1 f'_1)(x) \, (f_2 f'_2)(y) , $$
+$$ \begin{aligned} (f f')(xy) &= \sum f(x_1 y_1) f'(x_2 y_2) = \sum f_1(x_1) f_2(y_1) f'_1(x_2) f'_2(y_2) \\ &= \sum (f_1 f'_1)(x) \, (f_2 f'_2)(y) , \end{aligned} $$
 và đó là giá trị của $\Delta(f) \Delta(f')$. Đẳng thức $\varepsilon(xy) = \varepsilon(x) \varepsilon(y)$ nói rằng đơn vị $\varepsilon$ của $H^*$ có kiểu nhóm. Đối đơn vị tương thích với tích và đơn vị vì $(f f')(1) = f(1) f'(1)$ và $\varepsilon(1) = 1$.
 - *Ánh xạ đối cực.* Giá trị của $\sum S(f_1) f_2$ tại $x$ là $\sum f_1(S(x_1)) f_2(x_2) = f\bigl( \sum S(x_1) x_2 \bigr) = \varepsilon(x) f(1)$. Đó là đối đơn vị của $f$ nhân với đơn vị. Đẳng thức còn lại cũng thế.
 

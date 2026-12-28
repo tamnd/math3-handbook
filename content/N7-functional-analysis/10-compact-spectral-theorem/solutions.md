@@ -104,7 +104,7 @@ uniformly on $[0, 1]^2$. So $T_k c_n = c_n/(4 \pi^2 n^2)$, $T_k s_n = s_n/(4 \pi
 1. By @prop:cst-square-root, $\sqrt{K}$ has the eigenvalues $1/(n \pi)$ with the eigenfunctions $\sqrt2 \sin(n \pi x)$, and $\ker \sqrt{K} = \ker K = \{0\}$.
 2. In the basis of eigenfunctions, $\lVert \sqrt K \rVert_{\mathrm{HS}}^2 = \sum_n 1/(n^2 \pi^2) = \frac16$. But $\sum_n 1/(n \pi) = \infty$, so $\sqrt K$ is not of trace class.
 3. By @thm:cst-hilbert-schmidt-kernel, $\sqrt K = T_h$ with $h = \sum_n \frac{2}{n \pi} \sin(n \pi x) \sin(n \pi y)$ in $L^2([0, 1]^2)$, as in @eq:cst-kernel-expansion. Now $2 \sin a \sin b = \cos(a - b) - \cos(a + b)$, so
-$$ h(x, y) = \frac1\pi \sum_n \frac{\cos(n \pi (x - y)) - \cos(n \pi (x + y))}{n} = \frac1\pi \Big( -\log \Big| 2 \sin \frac{\pi (x - y)}{2} \Big| + \log \Big| 2 \sin \frac{\pi (x + y)}{2} \Big| \Big) . $$
+$$ \begin{aligned} h(x, y) &= \frac1\pi \sum_n \frac{\cos(n \pi (x - y)) - \cos(n \pi (x + y))}{n} \\ &= \frac1\pi \Big( -\log \Big| 2 \sin \frac{\pi (x - y)}{2} \Big| + \log \Big| 2 \sin \frac{\pi (x + y)}{2} \Big| \Big) . \end{aligned} $$
 The series in $\theta$ converge in $L^2[-\pi, \pi]$, and they are $2\pi$-periodic. A function $F(\pi (x \pm y))$ on $[0, 1]^2$ has $\int \!\! \int |F(\pi (x \pm y))|^2 \le \frac{1}{\pi} \int_{-\pi}^{\pi} |F|^2$, so the substitution keeps the convergence in $L^2([0, 1]^2)$. The factors $2$ cancel in the quotient.
 :::
 

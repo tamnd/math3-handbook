@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F14-monoidal-categories/09-representation-categories/solutions.md
-source_hash: "1ab203be"
+source_hash: "b1ecddf7"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Vì $R$ khả nghịch, không có $r_{ij}$ nào bằng 0. Vậy $r_{0c} = r_{0c
 $$ R_0 \, \Delta(x) = R_0 (1 \otimes x) + R_0 (x \otimes g) = (g \otimes x + x \otimes 1) R_0 = \Delta^{\mathrm{op}}(x) R_0 . $$
 Hơn nữa $u \, \Delta(x) = 0 = \Delta(x) u$, vì mỗi hạng tử chứa $x^2$ hoặc $x g x = -g x^2$. Vậy $R_b \Delta(x) = R_0 \Delta(x) = R_0 \Delta(x) (1 \otimes 1 + bu) = \Delta^{\mathrm{op}}(x) R_b$. Các phần tử $a$ thỏa mãn @eq:rphf-r-intertwiner tạo thành một đại số con, vì $\Delta$ và $\Delta^{\mathrm{op}}$ là các đồng cấu, và $g$ cùng với $x$ sinh ra $H$.
 3. Với $R_0$, các đẳng thức đúng trong các lũy thừa tensor của $K[\mathbb{Z}/2]$, theo @prop:rphf-super. Đặt $w = x \otimes g \otimes gx$. Khi đó $(\Delta \otimes 1)(u) = u_{23} + w$, và vì $\Delta(gx) = g \otimes gx + gx \otimes 1$, ta cũng có $(1 \otimes \Delta)(u) = w + u_{12}$. Theo phần 1, $(1 \otimes gx) R_0 = R_0 (g \otimes gx)$, nên $u_{13} (R_0)_{23} = (R_0)_{23} w$. Tương tự $u_{13} (R_0)_{12} = (R_0)_{12} w$. Do đó
-$$ (R_b)_{13} (R_b)_{23} = (R_0)_{13} (R_0)_{23} (1 + bw) (1 + b u_{23}) , \qquad (R_b)_{13} (R_b)_{12} = (R_0)_{13} (R_0)_{12} (1 + bw) (1 + b u_{12}) . $$
+$$ \begin{aligned} (R_b)_{13} (R_b)_{23} &= (R_0)_{13} (R_0)_{23} (1 + bw) (1 + b u_{23}) , \\ (R_b)_{13} (R_b)_{12} &= (R_0)_{13} (R_0)_{12} (1 + bw) (1 + b u_{12}) . \end{aligned} $$
 Ở đây $w u_{23} = 0$ vì $(gx)^2 = 0$, và $w u_{12} = 0$ vì $x^2 = 0$. Vậy cả hai tích đúng là những gì @eq:rphf-r-hexagons đòi hỏi. Với khẳng định cuối cùng, $R_0$ không thay đổi qua phép đổi chỗ và $R_0^2 = 1$. Theo phần 1,
 $$ (gx \otimes x) R_0 = (gx \otimes 1) R_0 (g \otimes x) = R_0 (gx \otimes g) (g \otimes x) = R_0 (gxg \otimes gx) = -R_0 u . $$
 Vậy $(R_b)_{21} R_b = R_0 (1 + b \, gx \otimes x) R_0 (1 + bu) = R_0^2 (1 - bu) (1 + bu) = 1$, vì $u^2 = 0$. Nếu áp dụng phép đổi chỗ vào đẳng thức này, ta được $R_b (R_b)_{21} = 1$, nên $R_b$ khả nghịch.

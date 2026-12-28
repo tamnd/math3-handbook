@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P5-information-theory/07-channel-capacity/solutions.md
-source_hash: "4adf5356"
+source_hash: "10eee9e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -127,7 +127,7 @@ $$ C = D(W_0 \,\Vert\, q) = (1 - \alpha) \big( (1 - r) \log 2(1 - r) + r \log 2r
 
 ::: solution exr:cpty-cost
 1. Cho $p'$ là một phân phối có chi phí trung bình không vượt quá chi phí trung bình của $p$. Theo @lem:cpty-compensation, rồi theo điều kiện, và rồi theo $s \ge 0$,
-$$ I(p', W) \le \sum_x p'(x) D(W_x \,\Vert\, q) \le K + s \sum_x p'(x) b(x) \le K + s \sum_x p(x) b(x) = \sum_x p(x) D(W_x \,\Vert\, q) = I(p, W) . $$
+$$ \begin{aligned} I(p', W) &\le \sum_x p'(x) D(W_x \,\Vert\, q) \le K + s \sum_x p'(x) b(x) \le K + s \sum_x p(x) b(x) \\ &= \sum_x p(x) D(W_x \,\Vert\, q) = I(p, W) . \end{aligned} $$
 Trong bước đi tới tổng cuối cùng, điều kiện đúng với đẳng thức cho mỗi chữ cái có $p(x) > 0$.
 2. Khi không có nhiễu, $D(W_x \,\Vert\, q) = \log \frac1{q(x)}$. Cho $s$ là nghiệm của $2^{-s} + 2^{-2s} = 1$. Với $u = 2^{-s}$, phương trình này là $u + u^2 = 1$, nên $u = \frac{\sqrt5 - 1}2$ và $2^s = \frac1u = \frac{1 + \sqrt5}2$. Lấy phân phối $q = (u, u^2)$ trên dấu chấm và dấu gạch. Khi đó $\log \frac1{q(x)} = s \, b(x)$ với cả hai dấu. Với mỗi phân phối $p'$, điều này cho $I(p', W) \le s \sum_x p'(x) b(x)$, nên thương không vượt quá $s$. Phân phối $p' = q$ đạt tới cận này. Giá trị lớn nhất là $s = \log \frac{1 + \sqrt5}2 = 0.694$ bit trong mỗi giây.
 :::
