@@ -1,7 +1,7 @@
 ---
 title: Tính đơn trị và Lean
 source: content/F7-type-theory/11-identity-types/07-idty-lean.md
-source_hash: "e4db8c0b"
+source_hash: "95c984ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Kiểu `Bool ≃ Bool` có đúng hai phần tử, `Equiv.refl Bool` và `notEqu
 :::
 
 ::: proof
-Hai tương đương bằng nhau khi các hàm của chúng trùng nhau tại mỗi điểm, theo `Equiv.ext`. Một tương đương `e` là đơn ánh, nên `e true` và `e false` khác nhau, và trong bốn trường hợp của hai giá trị này chỉ còn lại hai. Nếu `e true = true` và `e false = false`, thì `e` trùng với hàm đồng nhất tại cả hai điểm. Nếu `e true = false` và `e false = true`, thì `e` trùng với `not`. Hai tương đương này khác nhau, vì chúng khác nhau tại `true`. ∎
+Hai tương đương bằng nhau khi các hàm của chúng trùng nhau tại mỗi điểm, theo `Equiv.ext`. Một tương đương `e` là đơn ánh, nên `e true` và `e false` khác nhau, và trong bốn trường hợp của hai giá trị này chỉ còn lại hai. Nếu `e true = true` và `e false = false`, thì `e` trùng với hàm đồng nhất tại cả hai điểm. Nếu `e true = false` và `e false = true`, thì `e` trùng với `not`. Hai tương đương này khác nhau, vì chúng khác nhau tại `true`.
 :::
 
 ::: lean prop:idty-bool-equivs
@@ -55,8 +55,6 @@ theorem not_univalence_bool (ua : (Bool ≃ Bool) → Bool = Bool)
     (h : ∀ e, Equiv.cast (ua e) = e) : False :=
   refl_ne_not ((proof_irrel (ua notEquiv) rfl ▸ h notEquiv : Equiv.cast rfl = notEquiv))
 ```
-
-∎
 :::
 
 ::: lean thm:idty-not-lean

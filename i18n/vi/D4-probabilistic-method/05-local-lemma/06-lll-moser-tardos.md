@@ -1,7 +1,7 @@
 ---
 title: Thuật toán của Moser và Tardos
 source: content/D4-probabilistic-method/05-local-lemma/06-lll-moser-tardos.md
-source_hash: "a2814df9"
+source_hash: "40d4e74b"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ Rút trước toàn bộ phần ngẫu nhiên. Với mỗi biến $X_v$, lấy c
 Giả sử $\tau = \tau(t)$, và cho $u$ là một đỉnh của $\tau$ được thêm vào ứng với bước $s$, mang nhãn $A_i = C(s)$. Cho $v \in S_i$. Một bước $s' < s$ lấy mẫu lại một biến cố có biến $v$ thì có nhãn gần $A_i$. Khi $s'$ được xử lý, $u$ đã ở trong cây, nên $s'$ nhận một đỉnh sâu hơn $u$. Ngược lại, một đỉnh $w$ sâu hơn $u$ có nhãn chứa $v$ được thêm vào sau $u$, vì nếu không thì quy tắc độ sâu lớn nhất sẽ đặt $u$ bên dưới $w$. Vậy nó đến từ một bước trước $s$. Do đó ở bước $s$, biến $v$ có giá trị $X_v^{(r)}$, trong đó $r = r(u, v)$ là số đỉnh của $\tau$ sâu hơn $u$ có nhãn chứa $v$. Số này chỉ phụ thuộc vào $\tau$.
 
 Cho $E_u$ là biến cố $A_i$ xảy ra khi mỗi $X_v$ với $v \in S_i$ lấy giá trị $X_v^{(r(u, v))}$. Khi đó $\tau = \tau(t)$ kéo theo mọi $E_u$ đều xảy ra, vì $A_i$ xảy ra ở bước $s$. Biến cố $E_u$ có xác suất $\mathbb{P}(A_i)$. Hai đỉnh có nhãn chung một biến $v$ nằm ở hai độ sâu khác nhau theo sự kiện 2, và đỉnh sâu hơn có giá trị $r(\cdot, v)$ nhỏ hơn. Vậy các đỉnh khác nhau dùng các bản sao khác nhau, các biến cố $E_u$ độc lập toàn phần, và
-$$ \mathbb{P}(\tau \text{ xuất hiện}) \le \mathbb{P}\Big( \bigcap_{u \in \tau} E_u \Big) = \prod_{u \in \tau} \mathbb{P}(A_{[u]}) . \qquad \square $$
+$$ \mathbb{P}(\tau \text{ xuất hiện}) \le \mathbb{P}\Big( \bigcap_{u \in \tau} E_u \Big) = \prod_{u \in \tau} \mathbb{P}(A_{[u]}) . $$
 :::
 
 ## Chứng minh định lý

@@ -1,7 +1,7 @@
 ---
 title: Ảnh và nghịch ảnh
 source: content/F4-formal-mathematics/08-sets-functions-quotients/02-sfq-images.md
-source_hash: "cfc3e1f0"
+source_hash: "a93190ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ example (α β : Type) (f : α → β) (s₁ s₂ : Set α) :
     · exact ⟨x, Or.inr hx, rfl⟩
 ```
 
-Phần 5 là @exr:sfq-image-laws. ∎
+Phần 5 là @exr:sfq-image-laws.
 :::
 
 ::: lean thm:sfq-image-preimage

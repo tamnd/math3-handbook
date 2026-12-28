@@ -1,7 +1,7 @@
 ---
 title: Các lần vượt lên
 source: content/P3-probability-theory/11-martingale-convergence/02-mconv-upcrossings.md
-source_hash: "41c40caf"
+source_hash: "807ecaec"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $$ (b - a) \, \mathbb{E}\big[U_n[a, b]\big] \le \mathbb{E}\big[(X_n - a)^+\big] 
 Đặt $Y_n = (X_n - a)^+$. Hàm $x \mapsto (x - a)^+$ lồi và không giảm, nên $(Y_n)$ là một martingale dưới (@prop:mart-convex). Quá trình $X$ nhiều nhất là $a$ khi và chỉ khi $Y = 0$, và ít nhất là $b$ khi và chỉ khi $Y \ge b - a$. Vậy $Y$ có cùng các thời điểm $\sigma_j, \tau_j$ đối với khoảng $[0, b - a]$, và cùng lượng nắm giữ $H$. Với $Y$, giao dịch đang mở đã có lợi nhuận $Y_n - Y_{\sigma_j} = Y_n \ge 0$, nên @eq:mconv-strategy cho $Y$ cho ta $(H \cdot Y)_n \ge (b - a) U_n[a, b]$.
 
 Quá trình $1 - H$ khả đoán với giá trị trong $\{0, 1\}$, nên $((1 - H) \cdot Y)_n$ là một martingale dưới bắt đầu tại $0$ (@thm:mart-transform), và trung bình của nó $\ge 0$. Vì $(H \cdot Y)_n + ((1 - H) \cdot Y)_n = Y_n - Y_0$,
-$$ (b - a) \, \mathbb{E}\big[U_n[a, b]\big] \le \mathbb{E}\big[(H \cdot Y)_n\big] \le \mathbb{E}[Y_n - Y_0] . \qquad \square $$
+$$ (b - a) \, \mathbb{E}\big[U_n[a, b]\big] \le \mathbb{E}\big[(H \cdot Y)_n\big] \le \mathbb{E}[Y_n - Y_0] . $$
 :::
 
 Đây là **bất đẳng thức lần vượt lên**. Cận chỉ phụ thuộc vào điểm cuối $X_n$. Với bước ngẫu nhiên công bằng, $a = 0$ và $b = 2$, cận tại $n = 100$ là $\frac12 \mathbb{E}[S_{100}^+] = \frac14 \mathbb{E}\lvert S_{100} \rvert = 1.9897$, từ giá trị $7.9589$ của Chương 10. Hàm Go `WalkUpcrossings` chạy $200\,000$ bước ngẫu nhiên với hạt giống $4$ và tìm được trung bình $1.9875$. Ở đây cận là một đẳng thức. Bước ngẫu nhiên di chuyển theo các bước bằng $1$, nên nó không bao giờ nhảy qua $a$ hay $b$, và tại một thời điểm chẵn, một giao dịch đang mở kết thúc tại một điểm $\le 0$. Với $[-2, 2]$, trung bình là $0.7445$ so với cận $\frac14 \big(\mathbb{E}[(S_{100} + 2)^+] - 2\big) = 0.7648$. @fig:mconv-strategy cho thấy cả hai vế của chứng minh trên $10\,000$ bước ngẫu nhiên: lợi nhuận của chiến lược có trung bình $0$, và trung bình số lần vượt lên luôn nằm dưới cận tại mỗi $n$.

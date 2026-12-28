@@ -98,7 +98,7 @@ Draw the randomness in advance. For each variable $X_v$ take independent copies 
 Suppose that $\tau = \tau(t)$, and let $u$ be a vertex of $\tau$ added for the step $s$, with the label $A_i = C(s)$. Let $v \in S_i$. A step $s' < s$ that resamples an event with the variable $v$ has a label near $A_i$. When $s'$ was processed, $u$ was in the tree, so $s'$ got a vertex deeper than $u$. Conversely, a vertex $w$ deeper than $u$ whose label has $v$ was added after $u$, since otherwise the rule of the largest depth would put $u$ below $w$. So it comes from a step before $s$. Hence at step $s$ the variable $v$ has the value $X_v^{(r)}$, where $r = r(u, v)$ is the number of vertices of $\tau$ deeper than $u$ whose labels have $v$. This number depends on $\tau$ only.
 
 Let $E_u$ be the event that $A_i$ holds when each $X_v$ with $v \in S_i$ takes the value $X_v^{(r(u, v))}$. Then $\tau = \tau(t)$ implies that every $E_u$ happens, since $A_i$ held at step $s$. The event $E_u$ has probability $\mathbb{P}(A_i)$. Two vertices whose labels share a variable $v$ are at different depths by fact 2, and the deeper one has the smaller value of $r(\cdot, v)$. So distinct vertices use distinct copies, the events $E_u$ are mutually independent, and
-$$ \mathbb{P}(\tau \text{ occurs}) \le \mathbb{P}\Big( \bigcap_{u \in \tau} E_u \Big) = \prod_{u \in \tau} \mathbb{P}(A_{[u]}) . \qquad \square $$
+$$ \mathbb{P}(\tau \text{ occurs}) \le \mathbb{P}\Big( \bigcap_{u \in \tau} E_u \Big) = \prod_{u \in \tau} \mathbb{P}(A_{[u]}) . $$
 :::
 
 ## Proof of the theorem

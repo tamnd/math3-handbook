@@ -9,7 +9,7 @@ The type `Bool ≃ Bool` has exactly two elements, `Equiv.refl Bool` and `notEqu
 :::
 
 ::: proof
-Two equivalences are equal when their functions agree at each point, by `Equiv.ext`. An equivalence `e` is injective, so `e true` and `e false` differ, and the four cases of these two values leave two. If `e true = true` and `e false = false`, then `e` agrees with the identity at both points. If `e true = false` and `e false = true`, then `e` agrees with `not`. The two are different, since they differ at `true`. ∎
+Two equivalences are equal when their functions agree at each point, by `Equiv.ext`. An equivalence `e` is injective, so `e true` and `e false` differ, and the four cases of these two values leave two. If `e true = true` and `e false = false`, then `e` agrees with the identity at both points. If `e true = false` and `e false = true`, then `e` agrees with `not`. The two are different, since they differ at `true`.
 :::
 
 ::: lean prop:idty-bool-equivs
@@ -51,8 +51,6 @@ theorem not_univalence_bool (ua : (Bool ≃ Bool) → Bool = Bool)
     (h : ∀ e, Equiv.cast (ua e) = e) : False :=
   refl_ne_not ((proof_irrel (ua notEquiv) rfl ▸ h notEquiv : Equiv.cast rfl = notEquiv))
 ```
-
-∎
 :::
 
 ::: lean thm:idty-not-lean

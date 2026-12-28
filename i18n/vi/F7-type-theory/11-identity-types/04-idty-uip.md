@@ -1,7 +1,7 @@
 ---
 title: UIP và tiên đề K
 source: content/F7-type-theory/11-identity-types/04-idty-uip.md
-source_hash: "74a1dd12"
+source_hash: "73de8e6b"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Với mỗi kiểu $A$, tiên đề K cho $A$ đúng khi và chỉ khi UIP cho $
 ::: proof
 Giả sử K đúng. Cố định $x$, ta chứng minh $\Pi p{:}\mathrm{Id}_A(x, y).\,\mathrm{Id}(p, q)$ với mỗi $y$ và $q : \mathrm{Id}_A(x, y)$, bằng quy nạp đường có gốc theo $q$ với điểm gốc $x$. Trường hợp cơ sở là $\Pi p{:}\mathrm{Id}_A(x, x).\,\mathrm{Id}(p, \mathrm{refl}_x)$. Đây là K cho họ $C\,p = \mathrm{Id}(p, \mathrm{refl}_x)$, mà trường hợp $C\,\mathrm{refl}_x$ của nó có hạng thức $\mathrm{refl}_{\mathrm{refl}_x}$.
 
-Giả sử UIP đúng, và cho $C$, $c : C\,\mathrm{refl}_x$ và $p : \mathrm{Id}_A(x, x)$. UIP cho một đường $u : \mathrm{Id}(\mathrm{refl}_x, p)$, và $\mathrm{transport}^C(u, c)$ là một hạng thức của $C\,p$. ∎
+Giả sử UIP đúng, và cho $C$, $c : C\,\mathrm{refl}_x$ và $p : \mathrm{Id}_A(x, x)$. UIP cho một đường $u : \mathrm{Id}(\mathrm{refl}_x, p)$, và $\mathrm{transport}^C(u, c)$ là một hạng thức của $C\,p$.
 :::
 
 ::: lean thm:idty-k-uip
@@ -62,7 +62,7 @@ Trong Lean, hai chứng minh bất kỳ `p q : a = b` đều bằng nhau, nhờ 
 :::
 
 ::: proof
-`Eq` nằm trong `Prop`, và `proof_irrel : ∀ {a : Prop} (h₁ h₂ : a), h₁ = h₂` là một định lý của Lean suy ra từ quy tắc tính không phân biệt chứng minh theo định nghĩa: hai hạng thức của cùng một mệnh đề thì bằng nhau theo định nghĩa. Vậy `p ≡ q`, và `rfl : p = p` có kiểu `p = q`. Với K, `p ≡ rfl`, nên `C p ≡ C rfl`, và `c : C rfl` có kiểu `C p` theo quy tắc chuyển đổi. ∎
+`Eq` nằm trong `Prop`, và `proof_irrel : ∀ {a : Prop} (h₁ h₂ : a), h₁ = h₂` là một định lý của Lean suy ra từ quy tắc tính không phân biệt chứng minh theo định nghĩa: hai hạng thức của cùng một mệnh đề thì bằng nhau theo định nghĩa. Vậy `p ≡ q`, và `rfl : p = p` có kiểu `p = q`. Với K, `p ≡ rfl`, nên `C p ≡ C rfl`, và `c : C rfl` có kiểu `C p` theo quy tắc chuyển đổi.
 :::
 
 ::: lean prop:idty-lean-uip

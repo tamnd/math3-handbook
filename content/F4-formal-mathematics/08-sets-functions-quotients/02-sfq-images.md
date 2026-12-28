@@ -85,7 +85,7 @@ example (α β : Type) (f : α → β) (s₁ s₂ : Set α) :
     · exact ⟨x, Or.inr hx, rfl⟩
 ```
 
-Part 5 is @exr:sfq-image-laws. ∎
+Part 5 is @exr:sfq-image-laws.
 :::
 
 ::: lean thm:sfq-image-preimage

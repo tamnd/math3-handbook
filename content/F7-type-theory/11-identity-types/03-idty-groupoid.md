@@ -9,7 +9,7 @@ There is a term $\mathrm{sym} : \Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to \mathrm{I
 :::
 
 ::: proof
-By path induction with the motive $C\,x\,y\,p = \mathrm{Id}_A(y, x)$. The case $C\,x\,x\,\mathrm{refl}_x = \mathrm{Id}_A(x, x)$ has the term $\mathrm{refl}_x$. So $\mathrm{sym}(p) = \mathrm{J}_C(\lambda x.\,\mathrm{refl}_x, x, y, p)$, and the computation rule of J gives $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$. ∎
+By path induction with the motive $C\,x\,y\,p = \mathrm{Id}_A(y, x)$. The case $C\,x\,x\,\mathrm{refl}_x = \mathrm{Id}_A(x, x)$ has the term $\mathrm{refl}_x$. So $\mathrm{sym}(p) = \mathrm{J}_C(\lambda x.\,\mathrm{refl}_x, x, y, p)$, and the computation rule of J gives $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$.
 :::
 
 ::: lean prop:idty-symm
@@ -22,7 +22,7 @@ There is a term $\mathrm{trans} : \Pi x\,y\,z{:}A.\,\mathrm{Id}_A(x, y) \to \mat
 :::
 
 ::: proof
-Fix $x$ and $p : \mathrm{Id}_A(x, y)$, and use based path induction on the second path $q$, with the base point $y$ and the motive $C\,w\,q = \mathrm{Id}_A(x, w)$. The case $C\,y\,\mathrm{refl}_y = \mathrm{Id}_A(x, y)$ has the term $p$. So $\mathrm{trans}(p, q)$ is $\mathrm{Id.rec}$ applied to $p$ and $q$, and the computation rule gives $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$. ∎
+Fix $x$ and $p : \mathrm{Id}_A(x, y)$, and use based path induction on the second path $q$, with the base point $y$ and the motive $C\,w\,q = \mathrm{Id}_A(x, w)$. The case $C\,y\,\mathrm{refl}_y = \mathrm{Id}_A(x, y)$ has the term $p$. So $\mathrm{trans}(p, q)$ is $\mathrm{Id.rec}$ applied to $p$ and $q$, and the computation rule gives $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$.
 :::
 
 ::: lean prop:idty-trans
@@ -48,7 +48,7 @@ For $\mathrm{trans}(\mathrm{refl}_w, p) = p$, use based induction on $p$ with th
 
 For the laws of 2, use induction on $p$ with the motive that states the law for $p$. In the base case $\mathrm{sym}(\mathrm{refl}_w) \equiv \mathrm{refl}_w$ and $\mathrm{trans}(\mathrm{refl}_w, \mathrm{refl}_w) \equiv \mathrm{refl}_w$, so both sides are $\mathrm{refl}_w$. Law 3 is the same: $\mathrm{sym}(\mathrm{sym}(\mathrm{refl}_w)) \equiv \mathrm{refl}_w$.
 
-For law 4, fix $p$ and $q$ and use based induction on $r$ with the base point $y$. In the base case, the left side is $\mathrm{trans}(p, \mathrm{trans}(q, \mathrm{refl}_y)) \equiv \mathrm{trans}(p, q)$, and the right side is $\mathrm{trans}(\mathrm{trans}(p, q), \mathrm{refl}_y) \equiv \mathrm{trans}(p, q)$. So $\mathrm{refl}_{\mathrm{trans}(p, q)}$ proves it. ∎
+For law 4, fix $p$ and $q$ and use based induction on $r$ with the base point $y$. In the base case, the left side is $\mathrm{trans}(p, \mathrm{trans}(q, \mathrm{refl}_y)) \equiv \mathrm{trans}(p, q)$, and the right side is $\mathrm{trans}(\mathrm{trans}(p, q), \mathrm{refl}_y) \equiv \mathrm{trans}(p, q)$. So $\mathrm{refl}_{\mathrm{trans}(p, q)}$ proves it.
 :::
 
 ::: lean thm:idty-groupoid
@@ -67,7 +67,7 @@ For $f : A \to B$ there is a term $\mathrm{ap}_f : \Pi x\,y{:}A.\,\mathrm{Id}_A(
 :::
 
 ::: proof
-The term is $\mathrm{J}$ with the motive $\mathrm{Id}_B(f\,x, f\,y)$ and the base case $\mathrm{refl}_{f\,x}$. For the first path, fix $p$ and use based induction on $q$: in the base case both sides reduce to $\mathrm{ap}_f(p)$, since $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ and $\mathrm{ap}_f(\mathrm{refl}_y) \equiv \mathrm{refl}_{f\,y}$. For the second, use induction on $p$: both sides reduce to $\mathrm{refl}_{f\,x}$. ∎
+The term is $\mathrm{J}$ with the motive $\mathrm{Id}_B(f\,x, f\,y)$ and the base case $\mathrm{refl}_{f\,x}$. For the first path, fix $p$ and use based induction on $q$: in the base case both sides reduce to $\mathrm{ap}_f(p)$, since $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ and $\mathrm{ap}_f(\mathrm{refl}_y) \equiv \mathrm{refl}_{f\,y}$. For the second, use induction on $p$: both sides reduce to $\mathrm{refl}_{f\,x}$.
 :::
 
 ::: lean prop:idty-ap
@@ -95,7 +95,7 @@ For $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ and $q : \mathrm{Id}_A(y, z)$:
 :::
 
 ::: proof
-Part 1 is the computation rule. For part 2, fix $p$ and use based induction on $q$; in the base case both sides reduce to $\mathrm{transport}^P(p, u)$. For each path of part 3, use induction on $p$ with $u$ or $v$ in the motive; in the base case both sides reduce to $u$ or to $v$. ∎
+Part 1 is the computation rule. For part 2, fix $p$ and use based induction on $q$; in the base case both sides reduce to $\mathrm{transport}^P(p, u)$. For each path of part 3, use induction on $p$ with $u$ or $v$ in the motive; in the base case both sides reduce to $u$ or to $v$.
 :::
 
 ::: lean prop:idty-transport
