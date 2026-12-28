@@ -33,7 +33,7 @@ Hàm đã mở rộng với $m = 3.5$ và $\varepsilon = .2$. (a) Đồ thị c�
 :::
 
 *Hàm $K$.* Đặt
-$$ K(z) = \begin{cases} m - H(z) & \text{nếu } q(z) \le 1 , \\ f(q(z)) & \text{nếu } q(z) \ge 1 . \end{cases} $$ {#eq:nsqz-K}
+$$ K(z) = \begin{cases} m - H(z) & \text{nếu } q(z) \le 1 , \\ f(q(z)) & \text{nếu } q(z) \ge 1 . \end{cases} $$ {#eq:nsqz-extended-function}
 Ở gần tập $\{ q = 1 \}$ ta có $H = 0$. Vậy trên một lân cận mở của $\{ q \ge 1 \}$, hai hàm $f(q)$ và $K$ trùng nhau, và $K$ là trơn.
 
 ::: lemma lem:nsqz-bounds (Bốn tính chất của $K$) {lean="none: depends on the smooth step and the cutoff functions of this volume"}
