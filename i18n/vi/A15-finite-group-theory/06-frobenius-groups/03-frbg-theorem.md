@@ -62,7 +62,7 @@ Vậy $\langle \theta, \theta \rangle_G = 1$. Ngoài ra $\theta(1) = \psi(1) > 0
 24 phần tử của $S_4$. Khung đậm chứa nhóm nhị diện $H$ cấp 8. Phần dưới của nó là $M = V_4$, và phần trên là $H \setminus M$. Ba hàng đầu là ba liên hợp của $H \setminus M$. Các ô tô màu không nằm trong liên hợp nào trong số đó, và chúng tạo thành nhóm con chuẩn tắc $N = A_4$.
 :::
 
-::: example ex:frbg-wielandt-s4 (Nhóm đối xứng trên bốn chữ cái)
+::: example ex:frbg-wielandt-s4 (Nhóm đối xứng trên bốn điểm)
 Cho $G = S_4$, cho $H$ là một nhóm con nhị diện cấp 8, và cho $M = V_4$. Tập $H \setminus M$ chứa hai chuyển vị và hai 4-chu trình. Ba liên hợp của nó chứa 6 chuyển vị và 6 chu trình độ dài 4. Phần còn lại là $N = A_4$, với $|N| = 3 \cdot 4 = 12$. Nhóm $H/M$ có cấp 2. Cho $\psi$ là đặc trưng khác 1 của nó. Khi đó $\theta_\psi$ bằng 1 trên $A_4$ và bằng $-1$ ở ngoài $A_4$. Đó chính là dấu.
 :::
 
