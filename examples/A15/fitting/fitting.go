@@ -57,8 +57,6 @@ func (g *Group) One() Set {
 	return s
 }
 
-// region layer
-
 // Minimal returns the subgroups M of c, normal in G, such that M/N is a
 // minimal normal subgroup of G/N. Here N and c are normal, and N < c.
 func (g *Group) Minimal(n, c Set) (ms []Set) {
@@ -86,8 +84,11 @@ func (g *Group) Minimal(n, c Set) (ms []Set) {
 	return ms
 }
 
+// region star
+
 // Layer returns E(G), the derived subgroup of S, where S/Z is the product of
-// the minimal normal subgroups of G/Z in C/Z, C = C_G(F) and Z = C \cap F.
+// the minimal normal subgroups of G/Z in C/Z, C = C_G(F) and Z = the
+// intersection of C and F.
 func (g *Group) Layer() Set {
 	f := g.Fitting(g.One())
 	c := g.Centralizer(f)
