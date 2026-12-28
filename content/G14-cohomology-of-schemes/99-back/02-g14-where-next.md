@@ -14,7 +14,7 @@ Section 6.5 finds a group of line bundles on a curve, and Section 8.5 shows how 
 
 ## Birational Geometry
 
-Section 7.5 blows up a point of a surface and finds a curve with the self-intersection $-1$. When can you go back and make such a curve into a point? What is the best model in higher dimensions? The volume G22 answers with canonical divisors and with vanishing theorems. Its milestone is the existence of minimal models for klt pairs of log general type. A klt pair is a variety with a divisor whose singularities are mild, and G22 makes this exact. G22 needs Complex Geometry as well.
+Section 7.5 blows up a point of a surface and finds a curve with the self-intersection $-1$. When can you go back and make such a curve into a point? What is the best model in higher dimensions? The volume G22 answers with canonical divisors and with vanishing theorems. Its milestone is the existence of minimal models for klt pairs of log general type. A klt pair is a variety together with a divisor such that the singularities of the pair are mild, and G22 makes this exact. G22 needs Complex Geometry as well.
 
 ## Stacks and Moduli
 
@@ -38,7 +38,7 @@ Chapter 13 defines the Chern classes of a vector bundle as operations on cycles.
 
 ## p-adic Hodge Theory
 
-Take a smooth projective variety over the $p$-adic numbers. Its algebraic de Rham cohomology and its $p$-adic étale cohomology over an algebraic closure have the same dimension in each degree. The comparison of the two is a theory of its own. The volume T14 leads from Tate's first decomposition to prismatic cohomology, a theory from which one can get both of them back. Its milestone is the theorem of Colmez and Fontaine on representations of a Galois group. T14 needs T12.
+Take a smooth projective variety over the $p$-adic numbers. Its algebraic de Rham cohomology and its $p$-adic étale cohomology over an algebraic closure have the same dimension in each degree. The comparison of the two is a theory of its own. The volume T14 leads from Tate's first decomposition to prismatic cohomology, a theory from which one can get both of them back. Its milestone is the theorem of Colmez and Fontaine on representations of a Galois group. T14 needs T12 as well.
 
 ## Other books
 

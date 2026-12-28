@@ -25,7 +25,7 @@ The thirteen chapters of this book, with short titles, in frames for the four pa
 
 G13 Schemes stopped many times at one question: does a section of a quotient come from a section of the sheaf? This book answers it with numbers. You write an exact sequence, compute one group on projective space, and read the answer.
 
-The method is strong enough for questions that do not speak of sheaves. Take a smooth projective curve of genus $g$ over a field with $q$ elements that stays connected over each larger field. How many points can it have? The answer is at most $q + 1 + 2g\sqrt{q}$, and the proof in Section 7.8 is a computation with curves on a surface. So such a curve of genus 1 over $\mathbb{F}_5$ has at most 10 points. How many lines lie on a smooth cubic surface over an algebraically closed field? G7 Algebraic Varieties counted 27 with a long argument, and Chapter 13 gets this number from a formula for the zeros of a section.
+The method is strong enough for questions that do not speak of sheaves. Take a smooth projective curve of genus $g$ over a field with $q$ elements that stays connected over each larger field. How many points with coordinates in this field can it have? The answer is at most $q + 1 + 2g\sqrt{q}$, and the proof in Section 7.8 is a computation with curves on a surface. So such a curve of genus 1 over $\mathbb{F}_5$ has at most 10 points. How many lines lie on a smooth cubic surface over an algebraically closed field? G7 Algebraic Varieties counted 27 with a long argument, and Chapter 13 gets this number from a formula for the zeros of a section.
 
 The groups also describe families. When an equation depends on a parameter, a dimension can jump at special values, and Chapter 8 says in which direction. The same groups are the tangent spaces of spaces whose points are curves or bundles.
 
@@ -120,7 +120,7 @@ Part I, Chapters 1 to 3, computes. Chapter 1 has the cohomology of sheaves of mo
 
 Part II, Chapters 4 and 5, has the two great theorems. In Chapter 4 the groups of a coherent sheaf on a projective scheme have finite dimension, and a large twist removes the higher ones. Chapter 5 proves Serre duality and finds out which schemes have it.
 
-Part III, Chapters 6 to 9, uses them. Chapter 6 proves the theorem of Riemann and Roch for smooth curves and for singular ones, and follows a curve into the space of its differentials. Chapter 7 multiplies curves on a surface. It proves the second Riemann-Roch theorem and the bound of Weil. Chapter 8 lets a scheme move in a family, and Chapter 9 studies the one number that must not move, the Hilbert polynomial.
+Part III, Chapters 6 to 9, uses them. Chapter 6 proves the theorem of Riemann and Roch for smooth curves and for singular ones, and follows a curve into the space of its differentials. Chapter 7 multiplies curves on a surface. It proves the second Riemann-Roch theorem and the bound of Weil. Chapter 8 lets a scheme move in a family, and Chapter 9 studies the one thing that must not move, the Hilbert polynomial.
 
 Part IV, Chapters 10 to 13, has two subjects. Chapters 10 and 11 make a cohomology from algebraic differential forms, and prove with characteristic $p$ that a spectral sequence in characteristic 0 stops at its first page. Chapters 12 and 13 replace numbers of points by classes of cycles. In this language the zeros of a section of a vector bundle have a class, even if their number is not finite.
 
