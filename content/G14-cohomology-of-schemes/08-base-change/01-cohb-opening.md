@@ -16,11 +16,11 @@ because the connecting map sends $1$ to the class of the extension. For $c \neq 
 The numbers $h^0(\mathcal{E}_c)$ and $h^1(\mathcal{E}_c)$ along the line of the parameters $c$. Both are $0$ for $c \neq 0$, and both jump to $1$ at $c = 0$. The difference stays $0$.
 :::
 
-Three things are remarkable. Both numbers jump up at the special point, not down. They jump at the same point by the same amount, so $\chi(\mathcal{E}_c) = h^0 - h^1$ does not change. And the section of $\mathcal{E}_0$ stands alone: no small change of $c$ carries it along.
+We note three things. Both numbers jump up at the special point, not down. They jump at the same point by the same amount, so $\chi(\mathcal{E}_c) = h^0 - h^1$ does not change. And the section of $\mathcal{E}_0$ does not extend: no small change of $c$ carries it along.
 
 ## Points on a cubic
 
-The second family lives on one curve. Let $k$ be algebraically closed, $E \subset \mathbb{P}^2_k$ a smooth cubic and $O \in E$ a fixed point. For each point $P \in E$ we have the line bundle $\mathcal{O}_E(P - O)$. Its sections are the rational functions on $E$ that vanish at $O$ and have at most a simple pole at $P$. For $P = O$ these are the constants. For $P \neq O$ there is no such function except $0$: a function with exactly one simple pole gives an isomorphism $E \cong \mathbb{P}^1$ (@cor:cdiv-one-pole). But $h^1(\mathcal{O}_E) = 1$ (@prop:cpsp-hypersurface) and $h^1(\mathcal{O}_{\mathbb{P}^1}) = 0$. So
+The second family lives on one curve. Let $k$ be algebraically closed, $E \subset \mathbb{P}^2_k$ a smooth cubic and $O \in E$ a fixed point. For each point $P \in E$ we have the line bundle $\mathcal{O}_E(P - O)$. Its sections are the rational functions on $E$ that vanish at $O$ and have at most a simple pole at $P$. For $P = O$ the sheaf is $\mathcal{O}_E$, and its sections are the constants. For $P \neq O$ there is no such function except $0$: a function with exactly one simple pole gives an isomorphism $E \cong \mathbb{P}^1$ (@cor:cdiv-one-pole). But $h^1(\mathcal{O}_E) = 1$ (@prop:cpsp-hypersurface) and $h^1(\mathcal{O}_{\mathbb{P}^1}) = 0$. So
 $$ h^0(E, \mathcal{O}_E(P - O)) = \begin{cases} 1 & \text{if } P = O , \\ 0 & \text{if } P \neq O . \end{cases} $$ {#eq:cohb-elliptic}
 The two cases are in @fig:cohb-elliptic.
 

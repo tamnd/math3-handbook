@@ -14,7 +14,7 @@ Let $k$ be a field, $X$ a proper geometrically integral scheme over $k$, and $T$
 3. If $\mathcal{L} \cong p^\ast\mathcal{M}'$ for an invertible sheaf $\mathcal{M}'$ on $T$, then $\mathcal{M}' \cong p_\ast\mathcal{L}$.
 :::
 
-This is the **seesaw theorem**. The name reminds of a board with two sides. A line bundle that is flat along $X$ can only move along $T$.
+This is the **seesaw theorem**. The name recalls a board that tips to one of two sides. A line bundle that is flat along $X$ can only move along $T$.
 
 ::: proof
 The morphism $p$ is proper and flat, as a base change of $X \to \operatorname{Spec} k$, so $\mathcal{L}$ is flat over $T$. Each $X_t$ is integral. By @prop:vlc-constants and @thm:cech-flat-base-change we have $H^0(X_t, \mathcal{O}_{X_t}) = \kappa(t)$.

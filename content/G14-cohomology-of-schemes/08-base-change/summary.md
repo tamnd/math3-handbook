@@ -5,10 +5,10 @@ title: Summary
 - For a flat family over an affine Noetherian base there is one finite complex $K^\bullet$ of projective modules that computes the cohomology of all fibres and after all base changes (@thm:cohb-complex).
 - The numbers $h^i(y)$ can only jump up at special points, and $\chi(y)$ is locally constant (@thm:cohb-semicontinuity).
 - If $h^i$ is constant and the base is reduced, then $R^if_\ast\mathcal{F}$ is a vector bundle whose fibres are the groups $H^i$ of the fibres (@thm:cohb-grauert). Over any base, surjectivity of $\varphi^i(y)$ at one point is enough for base change near it (@thm:cohb-base-change).
-- A line bundle on $X \times T$ that is trivial on all fibres over $T$ comes from $T$, if $T$ is reduced (@thm:cohb-seesaw). So $\operatorname{Pic}\mathbb{P}(\mathcal{E}) = \mathbb{Z} \times \operatorname{Pic} Y$ (@cor:cohb-projective-bundle-picard).
-- First-order deformations are counted by $H^1(\mathcal{O}_X)$ for line bundles (@thm:cohb-deformations), by $H^1(\mathcal{T}_X)$ for smooth schemes (@thm:cohb-kodaira-spencer) and by $H^0(\mathcal{N}_{Z/X})$ for closed subschemes (@prop:cohb-hilbert-tangent). Obstructions of smooth schemes lie in $H^2(\mathcal{T}_X)$.
+- Let $X$ be proper and geometrically integral over $k$, and let $T$ be reduced. A line bundle on $X \times T$ that is trivial on all fibres over $T$ comes from $T$ (@thm:cohb-seesaw). For connected $Y$ and rank at least $2$ we have $\operatorname{Pic}\mathbb{P}(\mathcal{E}) = \mathbb{Z} \times \operatorname{Pic} Y$ (@cor:cohb-projective-bundle-picard).
+- The group $H^1(\mathcal{O}_X)$ counts first-order deformations of line bundles (@thm:cohb-deformations). For smooth schemes $H^1(\mathcal{T}_X)$ does this (@thm:cohb-kodaira-spencer), and for closed subschemes $H^0(\mathcal{N}_{Z/X})$ (@prop:cohb-hilbert-tangent). Obstructions of smooth schemes lie in $H^2(\mathcal{T}_X)$.
 - The completion of $R^if_\ast\mathcal{F}$ at $y$ is the limit of the cohomology of the thickenings of the fibre, without flatness (@thm:cohb-formal-functions).
-- If $f_\ast\mathcal{O}_X = \mathcal{O}_Y$, then all fibres are geometrically connected (@thm:cohb-connected). Each proper morphism is such a morphism followed by a finite one (@thm:cohb-stein).
+- If $f$ is proper and $f_\ast\mathcal{O}_X = \mathcal{O}_Y$, then all fibres are geometrically connected (@thm:cohb-connected). Each proper morphism is such a morphism followed by a finite one (@thm:cohb-stein).
 - A proper morphism with finite fibres is finite (@cor:cohb-finite). A quasi-projective morphism with finite fibres is an open immersion followed by a finite morphism (@thm:cohb-zariski).
 
 ## Symbols
