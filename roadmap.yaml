@@ -2003,7 +2003,7 @@ volumes:
     budget: 400
     prerequisites: [D2, D3]
     msc: ["06A", "06B", "06C", "05B", "52C"]
-    status: planned
+    status: writing
   - code: D14
     title: Computational Complexity
     slug: computational-complexity

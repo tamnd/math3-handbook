@@ -7493,3 +7493,81 @@ Terms that the plan homes, by chapter.
 | 12 | valuation on convex bodies; simple valuation; Groemer's extension theorem | hàm định giá trên các vật thể lồi; hàm định giá đơn; định lý mở rộng Groemer |
 | 12 | scissors congruence; Dehn invariant; Klain's volume theorem; Hadwiger's characterization theorem | đồng dư cắt ghép; bất biến Dehn; định lý thể tích Klain; định lý đặc trưng Hadwiger |
 | 12 | principal kinematic formula; Crofton's formula; Buffon's needle | công thức động học chính; công thức Crofton; bài toán cái kim Buffon |
+
+### 5.58 Posets, lattices and matroids (D13)
+
+These words were decided from the plan (docs/plan/95_d13.md) and compared with the registry and with the Vietnamese pages of D1, D2, D3, D7, D12, C7 and G26. They hold for the whole volume. The words of those volumes stay: tập sắp thứ tự (poset), xích (chain), phản xích (antichain), đoạn (interval of a poset), dàn (lattice), dàn Boole (Boolean lattice), dàn ước (divisor lattice), dàn phân hoạch (partition lattice), phân bậc (graded), đại số liên thuộc (incidence algebra), hàm zeta and hàm Möbius của tập sắp thứ tự (zeta function and Möbius function of a poset), tập dưới (down-set), tập trên (up-set), biểu đồ Hasse (Hasse diagram), cặp ghép ổn định (stable matching), đồ thị khoảng (interval graph), đa thức sắc độ (chromatic polynomial), cây khung (spanning tree), matroid đồ thị (graphic matroid), matroid phân hoạch (partition matroid), matroid đối ngẫu (dual matroid), minor (minor), hạng (rank), cơ sở (base), mạch (circuit), phép xóa (deletion) and phép co (contraction).
+
+These words have no firm source and wait for a native reader (#2560): realizer, critical pair and alternating cycle of a poset, balanced pair, semimodular lattice, crosscut, shelling, EL-labelling, falling chain, dismantlable poset, broken circuit, bond lattice, supersolvable lattice, activity of a basis, nowhere-zero flow, beta invariant, Shi arrangement and parking function.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| width; height (of a poset) | độ rộng; chiều cao. Bề rộng is the width of a convex body in G26 |
+| length (of a chain) | độ dài, the number of steps, as in D2. Chiều cao counts elements |
+| to cover; cover relation; upper cover; lower cover | phủ; quan hệ phủ; phần tử phủ trên; phần tử phủ dưới, as in D2 |
+| comparable; incomparable | so sánh được; không so sánh được, as in D2 |
+| meet; join | giao, hội with the signs ∧ and ∨, said once to be cận dưới lớn nhất and cận trên nhỏ nhất |
+| least element; greatest element; minimal; maximal | phần tử nhỏ nhất; phần tử lớn nhất; tối tiểu; tối đại |
+| dimension (of a poset); dimension (of a flat) | số chiều của tập sắp thứ tự; số chiều |
+| modular; semimodular (lattice) | dàn môđula; dàn nửa môđula, with the English word in brackets at the first use. Dưới môđun is submodular (C7), and dàn các môđun con is a lattice of submodules |
+| distributive lattice | dàn phân phối, as in D4 |
+| join-irreducible | bất khả quy đối với hội; D4 writes hợp, since its lattice is a lattice of sets |
+| complement (in a lattice); complement (of a set) | phần bù trong dàn; phần bù |
+| closure; closed set; closure system | bao đóng; tập đóng; hệ tập đóng |
+| atom; coatom; atomistic lattice | nguyên tử; đối nguyên tử; dàn nguyên tử |
+| flat (of a matroid); flat (of an arrangement) | phẳng, as a noun: một phẳng của matroid, with the English word at the first use; không gian giao |
+| hyperplane (of a matroid); hyperplane (of a space) | siêu phẳng của matroid; siêu phẳng |
+| loop; parallel elements | phần tử khuyên, as in C7; các phần tử song song |
+| circuit; cycle (of a graph) | mạch; chu trình |
+| rank function; corank; nullity | hàm hạng; đối hạng; số khuyết |
+| uniform; transversal; simple (matroid) | matroid đều; matroid hoành; matroid đơn |
+| representable; binary; regular (matroid) | biểu diễn được; nhị phân; chính quy |
+| bond; bridge (of a graph) | lát cắt tối tiểu; cầu |
+| plane graph; planar graph; plane dual | đồ thị phẳng đã vẽ; đồ thị phẳng; đối ngẫu phẳng |
+| activity; internally active; externally active | độ hoạt động; hoạt động trong; hoạt động ngoài |
+| flow (with values in a group); flow (in a network) | luồng, with the group in the sentence; luồng trong mạng |
+| arrangement; central; essential | sắp xếp siêu phẳng; tâm; cốt yếu |
+| general position | vị trí tổng quát, as in D7 |
+| region; bounded region; face (of an arrangement) | miền; miền bị chặn; mặt |
+| face; facet (of a complex) | mặt; mặt tối đa, as in C7 |
+| order-preserving; strict | bảo toàn thứ tự; ngặt |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | width; height; chain partition | độ rộng của tập sắp thứ tự; chiều cao của tập sắp thứ tự; phân hoạch thành xích |
+| 1 | Mirsky's theorem; Dilworth's theorem; Greene-Kleitman theorem | định lý Mirsky; định lý Dilworth; định lý Greene-Kleitman |
+| 1 | lattice of maximum antichains; comparability graph | dàn các phản xích cực đại; đồ thị so sánh |
+| 2 | linear extension; ordinal sum of posets; order polynomial | mở rộng tuyến tính; tổng thứ tự; đa thức thứ tự |
+| 2 | balance constant; balanced pair; 1/3-2/3 conjecture | hằng số cân bằng; cặp cân bằng; giả thuyết 1/3-2/3 |
+| 3 | dimension of a poset; realizer; standard example | số chiều của tập sắp thứ tự; bộ hiện thực; ví dụ chuẩn |
+| 3 | critical pair; alternating cycle; Hiraguchi's theorem; interval order | cặp tới hạn; chu trình xen kẽ; định lý Hiraguchi; thứ tự khoảng |
+| 4 | sublattice; lattice homomorphism; closure system | dàn con; đồng cấu dàn; hệ tập đóng |
+| 4 | modular lattice; distributive lattice; semimodular lattice | dàn môđula; dàn phân phối; dàn nửa môđula |
+| 4 | join-irreducible element; complement in a lattice; atomistic lattice | phần tử bất khả quy đối với hội; phần bù trong dàn; dàn nguyên tử |
+| 5 | lattice of down-sets; Birkhoff's representation theorem; zeta polynomial | dàn các tập dưới; định lý biểu diễn Birkhoff; đa thức zeta |
+| 6 | Möbius algebra; Weisner's theorem; Crapo's complementation theorem | đại số Möbius; định lý Weisner; định lý phần bù của Crapo |
+| 6 | crosscut; crosscut theorem | nhát cắt ngang; định lý nhát cắt ngang |
+| 7 | order complex; reduced Euler characteristic; face poset | phức thứ tự; đặc trưng Euler rút gọn; tập sắp thứ tự các mặt |
+| 7 | dismantlable poset; shellable complex; shelling | tập sắp thứ tự tháo dỡ được; phức bóc vỏ được; thứ tự bóc vỏ |
+| 7 | EL-labelling; falling chain | cách gán nhãn EL; xích giảm |
+| 8 | closure; flat; hyperplane; loop (in a matroid) | bao đóng trong matroid; phẳng của matroid; siêu phẳng của matroid; phần tử khuyên |
+| 8 | simple matroid; uniform matroid; transversal matroid; fundamental circuit | matroid đơn; matroid đều; matroid hoành; mạch cơ bản |
+| 8 | Fano matroid; Vámos matroid | matroid Fano; matroid Vámos |
+| 9 | lattice of flats; geometric lattice; bond lattice | dàn các phẳng; dàn hình học; dàn lát cắt |
+| 9 | characteristic polynomial of a matroid; Whitney numbers | đa thức đặc trưng của matroid; các số Whitney |
+| 9 | broken circuit; modular flat; supersolvable lattice | mạch khuyết; phẳng môđula; dàn siêu giải được |
+| 10 | cographic matroid; connected matroid; direct sum of matroids | matroid đối đồ thị; matroid liên thông; tổng trực tiếp của các matroid |
+| 10 | representable, binary and regular matroid; excluded minor; Ingleton's inequality | matroid biểu diễn được, nhị phân, chính quy; minor cấm; bất đẳng thức Ingleton |
+| 11 | Tutte polynomial; rank generating polynomial; Tutte-Grothendieck invariant | đa thức Tutte; đa thức sinh theo hạng; bất biến Tutte-Grothendieck |
+| 11 | activity of a basis; flow polynomial; nowhere-zero flow | độ hoạt động của cơ sở; đa thức luồng; luồng khác không khắp nơi |
+| 12 | hyperplane arrangement; central; essential; in general position | sắp xếp siêu phẳng; sắp xếp tâm; sắp xếp cốt yếu; sắp xếp ở vị trí tổng quát |
+| 12 | intersection poset; characteristic polynomial of an arrangement | tập sắp thứ tự các giao; đa thức đặc trưng của sắp xếp |
+| 12 | deletion and restriction; finite field method | xóa và hạn chế; phương pháp trường hữu hạn |
+| 12 | graphical, braid, Shi and Catalan arrangement | sắp xếp của đồ thị, sắp xếp bện, sắp xếp Shi, sắp xếp Catalan |
+| 13 | region; bounded region; face of an arrangement; Zaslavsky's theorem | miền; miền bị chặn; mặt của sắp xếp; định lý Zaslavsky |
+| 13 | beta invariant; parking function | bất biến beta; hàm đỗ xe |
