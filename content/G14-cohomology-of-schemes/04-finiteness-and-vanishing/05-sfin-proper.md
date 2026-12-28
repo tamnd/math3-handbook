@@ -12,7 +12,7 @@ The same works on each Noetherian scheme. The method is **dévissage of coherent
 Let $X$ be a Noetherian scheme and $\mathcal{C}$ a class of coherent sheaves on $X$ that is closed under isomorphism. Assume:
 
 - (a) The zero sheaf is in $\mathcal{C}$. If two of the three sheaves in an exact sequence $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ of coherent sheaves are in $\mathcal{C}$, then so is the third.
-- (b) For each integral closed subscheme $Z$ of $X$ with the generic point $\eta$ there is a $\mathcal{G}$ in $\mathcal{C}$ with $\operatorname{Supp}\mathcal{G} \subseteq Z$. The maximal ideal of $\mathcal{O}_{X, \eta}$ kills the stalk $\mathcal{G}_\eta$, and $\dim_{\kappa(\eta)}\mathcal{G}_\eta = 1$.
+- (b) For each integral closed subscheme $Z$ of $X$ with the generic point $\eta$, some $\mathcal{G}$ in $\mathcal{C}$ has these properties: $\operatorname{Supp}\mathcal{G} \subseteq Z$, the maximal ideal of $\mathcal{O}_{X, \eta}$ kills $\mathcal{G}_\eta$, and $\dim_{\kappa(\eta)}\mathcal{G}_\eta = 1$.
 
 Then $\mathcal{C}$ contains all coherent sheaves on $X$.
 :::
