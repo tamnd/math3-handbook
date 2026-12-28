@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.13pt" height="92.26pt" viewBox="0 0 371.13 92.26">
-<!-- figure g24-rax-axis from figs/G24/g24-rax-axis.py, function axis_fig; no label -->
-<metadata id="m3-figure">{"name": "g24-rax-axis", "source": "figs/G24/g24-rax-axis.py", "function": "axis_fig", "labels": [], "sha256": "ff1b70ea91217d3ea66a4028bf7199aaf65595808631d34f4ec4ea9801133dd9", "alt": "Three panels, each with two circles, their centres joined by a thin line, and the radical axis as a dashed vertical line through the point K on the line of centres. (a) The circles meet at X and Y, and the axis passes through X and Y. (b) The circles touch at T, and the axis is the common tangent at T. (c) The circles have no common point, and the axis passes between them without meeting either circle."}</metadata>
+<!-- figure g24-rax-axis from figs/G24/g24-rax-axis.py, function axis_fig; fig:rax-axis -->
+<metadata id="m3-figure">{"name": "g24-rax-axis", "source": "figs/G24/g24-rax-axis.py", "function": "axis_fig", "labels": ["fig:rax-axis"], "sha256": "320860094929ee48d02dd951f511749b4680aa1c9c4154a88e3159a248722f80", "alt": "Three panels, each with two circles, their centres joined by a thin line, and the radical axis as a dashed vertical line through the point K on the line of centres. (a) The circles meet at X and Y, and the axis passes through X and Y. (b) The circles touch at T, and the axis is the common tangent at T. (c) The circles have no common point, and the axis passes between them without meeting either circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -22,7 +22,6 @@ the centre of the nine-point circle.
     inverse(P, centre, k)               the inverse of P in the circle with this centre and radius k
     reflect(P, X, Y)                    the mirror image of P in the line XY
     dangle(A, B, C), dline(P, Q, R, S)  directed angles in degrees, in [0, 180)
-    power(P, circle), radical_axis(c1, c2), radical_centre(c1, c2, c3)     powers and lines of equal power
     angle_mark, equal_angles, equal_lengths, right_mark, turn_arrow     marks on a Canvas of mhb.figlib
 
 Run `python3 g24kit.py` for the self-test: it checks the incidences to 1e-9 on random figures and on the triangle with
@@ -295,32 +294,6 @@ def turn_arrow(cv, V, P, Q, r: float, color="accent", label=None, pos="auto", wi
 
 
 # ------------------------------------------------------------------------------------------------ self-test
-def power(P, circle) -> float:
-    """The power |OP|^2 - r^2 of the point P with respect to the circle (O, r)."""
-    O, r = circle
-    v = np.asarray(P, float) - O
-    return float(v @ v - r * r)
-
-
-def radical_axis(c1, c2):
-    """Two points K, K' of the radical axis of two circles with different centres; K is on the line of centres."""
-    (O1, r1), (O2, r2) = c1, c2
-    d = dist(O1, O2)
-    u = (np.asarray(O2, float) - O1) / d
-    K = np.asarray(O1, float) + (d * d + r1 * r1 - r2 * r2) / (2 * d) * u
-    return K, K + perp(u)
-
-
-def radical_centre(c1, c2, c3) -> np.ndarray:
-    """The point with equal powers for three circles whose centres are not collinear."""
-    rows, rhs = [], []
-    for (Oi, ri) in (c2, c3):
-        O1, r1 = c1
-        rows.append(2 * (np.asarray(Oi, float) - O1))
-        rhs.append(float(Oi @ Oi - ri * ri - O1 @ O1 + r1 * r1))
-    return np.linalg.solve(np.array(rows), np.array(rhs))
-
-
 def selftest(seed: int = 24, trials: int = 300) -> int:
     """Check the incidences to 1e-9 on random triangles and circles, and the triangle 13, 14, 15. Returns the number
     of checks."""

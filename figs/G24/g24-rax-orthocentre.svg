@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.94pt" height="207pt" viewBox="0 0 211.94 207">
-<!-- figure g24-rax-orthocentre from figs/G24/g24-rax-orthocentre.py, function orthocentre_fig; no label -->
-<metadata id="m3-figure">{"name": "g24-rax-orthocentre", "source": "figs/G24/g24-rax-orthocentre.py", "function": "orthocentre_fig", "labels": [], "sha256": "845e9e63c7488ed05b219a1ec7c44484f017d1bf4625d6e8987909d533095c5c", "alt": "A triangle ABC with the three circles that have its sides as diameters, drawn thin. The three altitudes AD, BE and CF are dashed. Every two circles meet at a vertex and at the foot of an altitude, and the altitudes meet at the orthocentre H inside the triangle."}</metadata>
+<!-- figure g24-rax-orthocentre from figs/G24/g24-rax-orthocentre.py, function orthocentre_fig; fig:rax-orthocentre -->
+<metadata id="m3-figure">{"name": "g24-rax-orthocentre", "source": "figs/G24/g24-rax-orthocentre.py", "function": "orthocentre_fig", "labels": ["fig:rax-orthocentre"], "sha256": "cf1161544d6790ad6cff844c825f84dc453f0eb7c932c4288e0db3f142fb4ada", "alt": "A triangle ABC with the three circles that have its sides as diameters, drawn thin. The three altitudes AD, BE and CF are dashed. Every two circles meet at a vertex and at the foot of an altitude, and the altitudes meet at the orthocentre H inside the triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

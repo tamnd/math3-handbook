@@ -19,7 +19,7 @@ Write $\Gamma_1$, $\Gamma_2$, $\Gamma_3$ for the circles, $O_1$, $O_2$, $O_3$ fo
 
 (a) The lines $O_1 O_2$ and $O_1 O_3$ are different lines through $O_1$, so they are not parallel. If $\ell_{12}$ and $\ell_{13}$ were parallel, @cor:pll-perp-to-parallel would make $O_1 O_2$ perpendicular to $\ell_{13}$ and so parallel to $O_1 O_3$. So $\ell_{12}$ and $\ell_{13}$ meet at one point $R$. Then $\operatorname{pow}(R, \Gamma_1) = \operatorname{pow}(R, \Gamma_2)$ and $\operatorname{pow}(R, \Gamma_1) = \operatorname{pow}(R, \Gamma_3)$, so $R$ is on $\ell_{23}$ too.
 
-(b) The three axes are perpendicular to one line, the line of the centres, so every two of them are parallel or equal. If two of them have a common point, the argument of (a) puts it on the third axis, and the three axes are the perpendicular to the line of the centres through this point.
+(b) The three axes are perpendicular to one line, the line of the centres, so every two of them are parallel or equal. If two of them have a common point, the argument of (a) puts it on the third axis. Then the three axes are the perpendicular to the line of the centres through this point.
 :::
 
 ::: definition def:rax-radical-centre (Radical centre) {lean="none: G24 writes no Lean"}
@@ -38,7 +38,7 @@ $$ \overline{HA} \cdot \overline{HD} = \overline{HB} \cdot \overline{HE} = \over
 *How the figure leads to the idea.* Draw the circles with the diameters $BC$ and $CA$. Both pass through $C$, and both pass through $F$, because $\angle BFC$ and $\angle AFC$ are right angles. So their common chord is the altitude $CF$, and the altitudes are radical axes.
 
 ::: figure fig:rax-orthocentre {fig=g24-rax-orthocentre width=0.55}
-The circles with the diameters $BC$, $CA$, $AB$. Every two of them meet at a vertex and at the foot of an altitude, so the altitudes are their radical axes, and the orthocentre $H$ is their radical centre.
+The circles with the diameters $BC$, $CA$, $AB$. Every two of them meet at a vertex and at the foot of an altitude. So the altitudes are their radical axes, and the orthocentre $H$ is their radical centre.
 :::
 
 ::: proof

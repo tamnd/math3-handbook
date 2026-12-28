@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.46pt" height="147.49pt" viewBox="0 0 342.46 147.49">
-<!-- figure g24-rax-power from figs/G24/g24-rax-power.py, function power_fig; no label -->
-<metadata id="m3-figure">{"name": "g24-rax-power", "source": "figs/G24/g24-rax-power.py", "function": "power_fig", "labels": [], "sha256": "02045eeeb263bb32f1cd02ae96cf922ee325e3513e48125adc7bb1a01d603c42", "alt": "Two panels with a circle with centre O. (a) A point P inside the circle and a chord AB through P; the perpendicular from O meets the chord at its midpoint F, with a right-angle mark. (b) A point P outside the circle; a line from P cuts the circle at A and then B, with the foot F of the perpendicular from O between them; a second line from P touches the circle at T, and the radius OT is perpendicular to PT."}</metadata>
+<!-- figure g24-rax-power from figs/G24/g24-rax-power.py, function power_fig; fig:rax-power -->
+<metadata id="m3-figure">{"name": "g24-rax-power", "source": "figs/G24/g24-rax-power.py", "function": "power_fig", "labels": ["fig:rax-power"], "sha256": "201786d33341d2d46c9c89d08d7a73978a87816dba8a6f1eaac8b7754cde177b", "alt": "Two panels with a circle with centre O. (a) A point P inside the circle and a chord AB through P; the perpendicular from O meets the chord at its midpoint F, with a right-angle mark. (b) A point P outside the circle; a line from P cuts the circle at A and then B, with the foot F of the perpendicular from O between them; a second line from P touches the circle at T, and the radius OT is perpendicular to PT."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

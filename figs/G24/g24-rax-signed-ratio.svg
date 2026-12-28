@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.78pt" height="169.85pt" viewBox="0 0 377.78 169.85">
-<!-- figure g24-rax-signed-ratio from figs/G24/g24-rax-signed-ratio.py, function signed_ratio; no label -->
-<metadata id="m3-figure">{"name": "g24-rax-signed-ratio", "source": "figs/G24/g24-rax-signed-ratio.py", "function": "signed_ratio", "labels": [], "sha256": "3c53de4cd046688c176918ebe7e82f9ac323f0f3f12fcb829430e983947d5985", "alt": "Two panels. (a) A horizontal line with the points A and B. Left of A it says -1 &lt; r &lt; 0, between A and B it says r &gt; 0, and right of B it says r &lt; -1. (b) Axes with the graph of r = x/(1-x). The graph has two branches: one rises from height -1 on the far left through the origin and up towards the dashed vertical line x = 1; the other comes from far below on the right of x = 1 and rises towards the dashed horizontal line at height -1 without reaching it."}</metadata>
+<!-- figure g24-rax-signed-ratio from figs/G24/g24-rax-signed-ratio.py, function signed_ratio; fig:rax-signed-ratio -->
+<metadata id="m3-figure">{"name": "g24-rax-signed-ratio", "source": "figs/G24/g24-rax-signed-ratio.py", "function": "signed_ratio", "labels": ["fig:rax-signed-ratio"], "sha256": "3c53de4cd046688c176918ebe7e82f9ac323f0f3f12fcb829430e983947d5985", "alt": "Two panels. (a) A horizontal line with the points A and B. Left of A it says -1 &lt; r &lt; 0, between A and B it says r &gt; 0, and right of B it says r &lt; -1. (b) Axes with the graph of r = x/(1-x). The graph has two branches: one rises from height -1 on the far left through the origin and up towards the dashed vertical line x = 1; the other comes from far below on the right of x = 1 and rises towards the dashed horizontal line at height -1 without reaching it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

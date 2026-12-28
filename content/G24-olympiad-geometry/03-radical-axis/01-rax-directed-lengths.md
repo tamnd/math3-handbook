@@ -75,5 +75,5 @@ The identity holds for every position of $P$. By rule (a) its right side is $\lv
 ::: check chk:rax-directed-lengths
 1. On a line with a ruler, $A$, $B$, $C$, $D$ have the numbers $-2$, $1$, $3$, $7$. Find $\overline{AC}$, $\overline{CA}$, $\overline{BD} + \overline{DA}$, and the ratio $r(C) = \overline{AC}/\overline{CB}$.
 2. For $A$ at $0$ and $B$ at $6$, find the points $P$ with $r(P) = 2$, $r(P) = -3$ and $r(P) = -\tfrac12$.
-3. Explain why $\overline{AB}$ alone has no meaning without a ruler, while $\overline{AB} \cdot \overline{AC}$ has one.
+3. Explain why the sign of $\overline{AB}$ depends on the ruler, while $\overline{AB} \cdot \overline{AC}$ does not.
 :::

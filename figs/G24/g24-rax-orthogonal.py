@@ -12,7 +12,8 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(__file__))
-from g24kit import dist, orient, power, pt, radical_centre, tangent_points  # noqa: E402
+from g24kit import dist, orient, pt, tangent_points  # noqa: E402
+from g24rax import power, radical_centre  # noqa: E402
 
 from mhb.figlib import figure  # noqa: E402
 

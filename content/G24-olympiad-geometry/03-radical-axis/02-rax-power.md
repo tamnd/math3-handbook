@@ -20,7 +20,7 @@ $$ \overline{PA} \cdot \overline{PB} = \operatorname{pow}(P, \Gamma) . $$
 :::
 
 ::: proof
-Let $O$ and $\rho$ be the centre and the radius of $\Gamma$, and let $F$ be the foot of the perpendicular from $O$ to $\ell$, with $F = O$ when $O$ is on $\ell$. First we show that $F$ is the midpoint of $AB$. If $A = B$, then $\ell$ is the tangent at $A$, so $OA \perp \ell$ by @thm:cir-tangent-radius (b), and $F = A$. If $A \ne B$ and $AB$ is a diameter, then $O$ is on $\ell$ and is the midpoint, and $F = O$. In the other cases @thm:cir-chord-perp (b) says that $F$ is the midpoint.
+Let $O$ and $\rho$ be the centre and the radius of $\Gamma$. Let $F$ be the foot of the perpendicular from $O$ to $\ell$, with $F = O$ when $O$ is on $\ell$. First we show that $F$ is the midpoint of $AB$. If $A = B$, then $\ell$ is the tangent at $A$, so $OA \perp \ell$ by @thm:cir-tangent-radius (b), and $F = A$. If $A \ne B$ and $AB$ is a diameter, then $O$ is on $\ell$ and is the midpoint, and $F = O$. In the other cases @thm:cir-chord-perp (b) says that $F$ is the midpoint.
 
 By @ex:rax-midpoint with the midpoint $F$ and rule (a) of @lem:rax-directed-rules,
 $$ \overline{PA} \cdot \overline{PB} = \lvert PF \rvert^2 - \lvert FA \rvert^2 . $$
@@ -29,7 +29,7 @@ $$ \lvert OP \rvert^2 = \lvert OF \rvert^2 + \lvert FP \rvert^2, \qquad \rho^2 =
 If a triangle is degenerate, because $F$ equals $O$, $P$ or $A$, the equation for it still holds, since one term is zero. We subtract the second equation from the first, and we get $\lvert PF \rvert^2 - \lvert FA \rvert^2 = \lvert OP \rvert^2 - \rho^2 = \operatorname{pow}(P, \Gamma)$.
 :::
 
-If $P$ is on $\Gamma$, then $P$ is $A$ or $B$, and both sides are zero. If $P$ is not on $\Gamma$ and $A \ne B$, rule (d) of @lem:rax-directed-rules gives a new proof of @lem:cir-inside: $P$ is between $A$ and $B$ exactly when $P$ is inside $\Gamma$.
+If $P$ is on $\Gamma$, then $P$ is $A$ or $B$, and both sides are zero. If $P$ is not on $\Gamma$ and $A \ne B$, rule (d) of @lem:rax-directed-rules gives a new proof of @lem:cir-inside. The point $P$ is between $A$ and $B$ exactly when $P$ is inside $\Gamma$.
 
 ## The converse
 
@@ -55,7 +55,7 @@ The conditions are necessary. On one line the products can be equal, but four po
 When two of the four points come together, the right form of the converse speaks of a tangent.
 
 ::: proposition prop:rax-tangent-converse (Tests for a tangent) {lean="none: G24 writes no Lean; Mathlib has a form of (a) as EuclideanGeometry.Sphere.isTangentAt_iff_dist_sq_eq_power"}
-(a) Let $P$, $A$, $B$ be points of a line, with $A \ne B$ and $P$ different from $A$ and $B$, and let $T$ be a point that is not on this line. The circle through $A$, $B$, $T$ touches the line $PT$ at $T$ exactly when
+(a) Let $P$, $A$, $B$ be points of a line, with $A \ne B$ and $P$ different from $A$ and $B$. Let $T$ be a point that is not on this line. The circle through $A$, $B$, $T$ touches the line $PT$ at $T$ exactly when
 $$ \overline{PA} \cdot \overline{PB} = \lvert PT \rvert^2 . $$
 
 (b) Let $S$ and $T$ be points other than $P$ on two different lines through $P$, with $\lvert PS \rvert = \lvert PT \rvert$. Then exactly one circle touches the line $PS$ at $S$ and the line $PT$ at $T$.

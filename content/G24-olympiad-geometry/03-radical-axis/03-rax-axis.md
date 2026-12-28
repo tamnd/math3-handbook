@@ -2,7 +2,7 @@
 title: The radical axis
 ---
 
-The proof of @ex:rax-two-chords needed only a point with the same power for two circles. We now find all such points. Two different circles with one centre have none: the difference of the powers is the difference of the squares of the radii at every point, and it is not zero. For different centres the difference is a simple function of the position.
+The proof of @ex:rax-two-chords needed only a point with the same power for two circles. We now find all such points. Two different circles with one centre have none. At every point, the difference of the powers is the difference of the squares of the radii, and it is not zero. For different centres the difference is a linear function of the position.
 
 ## The difference of two powers
 
@@ -60,7 +60,7 @@ The radical axis, dashed, for two circles that meet, that touch, and that have n
 Two circles with no common point have no chord to draw, but they still have a radical axis. The reason is @lem:rax-difference: the difference of the powers is a linear function of the position, and it is zero on a whole line. @exr:rax-construct-axis builds this line with ruler and compass.
 
 ::: pitfall pit:rax-tangent-circles (Tangent circles)
-For two circles that touch at $T$, the phrase "the line through the common points" has no meaning, because there is only one common point. A proof that names the radical axis $XY$ must treat this case by itself: the axis is the common tangent at $T$, by part (c), and a product $\overline{PX} \cdot \overline{PY}$ becomes $\lvert PT \rvert^2$.
+For two circles that touch at $T$, the phrase "the line through the common points" has no meaning, because there is only one common point. A proof that names the radical axis $XY$ must treat this case separately. By part (c) the axis is the common tangent at $T$, and a product $\overline{PX} \cdot \overline{PY}$ becomes $\lvert PT \rvert^2$.
 :::
 
 ## The midpoint of a common tangent
@@ -69,7 +69,7 @@ For two circles that touch at $T$, the phrase "the line through the common point
 Two circles $\Gamma_1$ and $\Gamma_2$ meet at two points $X$ and $Y$. A common tangent touches $\Gamma_1$ at $S$ and $\Gamma_2$ at $T$, with $S \ne T$. Prove that the line $XY$ passes through the midpoint of $ST$.
 :::
 
-*How the figure leads to the idea.* The line $XY$ is the radical axis, and the midpoint $M$ of $ST$ sends tangents of equal length, $MS$ and $MT$, to the two circles. Part (e) read backwards puts $M$ on the axis.
+*How the figure leads to the idea.* The line $XY$ is the radical axis. From the midpoint $M$ of $ST$, the tangents $MS$ and $MT$ to the two circles have equal lengths. Part (e) read backwards puts $M$ on the axis.
 
 ::: proof
 Let $M$ be the midpoint of $ST$. The line $MS$ touches $\Gamma_1$ at $S$, so @prop:rax-power gives $\operatorname{pow}(M, \Gamma_1) = \lvert MS \rvert^2$. In the same way $\operatorname{pow}(M, \Gamma_2) = \lvert MT \rvert^2$. These are equal, so $M$ is on the radical axis, which is the line $XY$ by @thm:rax-radical-axis (b).

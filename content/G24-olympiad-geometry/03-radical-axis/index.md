@@ -17,7 +17,7 @@ The angles of Chapter 2 do not answer the question. The three chords make no cyc
 After this chapter you can:
 
 1. compute with directed lengths on a line, and find the point that divides a segment in a given signed ratio;
-2. find the power of a point as a product of directed lengths, and use the converse to prove that four points are concyclic or that a line is a tangent;
+2. find the power of a point as a product of directed lengths, and use the converse to prove that four points are concyclic or that a line touches a circle;
 3. find the radical axis of two circles in every position, and prove that a point lies on it;
 4. use the radical centre to prove that three lines are concurrent, and find the circle that cuts three circles at right angles;
 5. describe the three kinds of coaxal families and their limit points;
