@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-shfc-sequence.py in Vietnamese.
+alt:
+  g14-shfc-sequence: "Ba hàng gồm các nhóm. Hàng i có các nhóm đối đồng điều thứ i của F, G và H với các mũi tên từ trái sang phải, và hàng thứ nhất bắt đầu bằng 0. Từ cuối hàng thứ nhất và cuối hàng thứ hai, một mũi tên delta đi xuống đầu hàng tiếp theo. Mũi tên đầu tiên trong số này, từ H^0 của H đến H^1 của F, được vẽ đậm và có màu. Hàng cuối cùng tiếp tục về bên phải."

@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-shfc-leray.py in Vietnamese.
+alt:
+  g14-shfc-leray: "Bên trái: hai hàng, mỗi hàng có ba nhóm. Hàng dưới có H^p của Y với giá trị trong ảnh trực tiếp của F, với p = 0, 1, 2, và hàng trên có H^p của Y với giá trị trong ảnh trực tiếp bậc cao thứ nhất. Một mũi tên có màu d_2 đi từ nhóm trên cùng bên trái đến nhóm dưới cùng bên phải. Bên phải: một lưới có các chấm ở hàng q = 0 và các số không ở các hàng q = 1 và q = 2, và các mũi tên màu xám đi từ các số không của hàng q = 1 đến các chấm nằm cách hai vị trí về bên phải."

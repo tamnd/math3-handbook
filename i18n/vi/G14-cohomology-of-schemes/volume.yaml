@@ -1,0 +1,13 @@
+code: G14
+title: "Đối đồng điều của lược đồ"
+slug: cohomology-of-schemes
+level: graduate
+budget: 510
+prerequisites: [G13, A10]
+lean_lib: G14
+chapters:
+  - 01-sheaf-cohomology
+source: content/G14-cohomology-of-schemes/volume.yaml
+source_hash: "c09d0f35"
+translator: agent
+reviewed_by: ""

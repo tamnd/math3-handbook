@@ -7039,7 +7039,12 @@ Words that need a choice:
 | push-forward; pull-back (of cycles) | đẩy tới; kéo lùi |
 | normal cone; normal sheaf; normal bundle | nón pháp tuyến; bó pháp; phân thớ pháp |
 | excess intersection; proper intersection | giao dư; giao đúng số chiều |
-| milestone; stated without proof | định lý đích; chỉ phát biểu |
+| milestone; stated without proof | cột mốc; chỉ phát biểu |
+| Godement resolution; flasque resolution | giải thức Godement; giải thức nhão |
+| lift of a section; torsor of lifts | lát cắt nâng; torsor các lát cắt nâng |
+| thickening (closed subscheme with a nilpotent ideal) | phép làm dày |
+| layer of a filtration of a sheaf | tầng |
+| nine lemma (three by three diagram) | bổ đề chín |
 
 Terms that the plan homes, by chapter. The short words đường cong siêu eliptic, đường cong chính tắc and số tự giao are forms of concepts of G6 and G7, so three terms below are longer. The text may write the short word after the first use.
 

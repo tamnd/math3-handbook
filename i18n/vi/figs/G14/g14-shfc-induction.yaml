@@ -1,0 +1,7 @@
+# The labels of figs/G14/g14-shfc-induction.py in Vietnamese.
+'components': 'thành phần'
+'colimits, layers': 'đối giới hạn, tầng'
+'exact sequence': 'dãy khớp'
+'$X \text{ irreducible}$': '$X \text{ bất khả quy}$'
+alt:
+  g14-shfc-induction: "Bốn hộp nằm trên một hàng với các mũi tên ở giữa. Các hộp là: X với F; X bất khả quy với F; X bất khả quy với một thương của bó thác triển bởi 0 của Z từ V; X bất khả quy với một bó con R của Z. Bên dưới các mũi tên là các công cụ: thành phần, đối giới hạn và tầng, dãy khớp. Một mũi tên có màu đi vòng phía trên từ hộp cuối về hộp đầu, với nhãn Y bằng X bỏ đi V, và dim Y nhỏ hơn n."
