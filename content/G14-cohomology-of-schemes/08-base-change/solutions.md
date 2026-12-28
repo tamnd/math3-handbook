@@ -195,6 +195,7 @@ and all $A$-algebras $B$. Let $N$ be any $A$-module, and let $B = A \oplus N$ be
 1. On $\nu^{-1}(p)$ we have $s^2 - 1 = 0$, so the fibre is $\operatorname{Spec} k[s]/(s^2 - 1)$. It consists of the two points $s = 1$ and $s = -1$. Let
 $$ e_2(s) = \tfrac{1}{4}(s + 1)^2(2 - s) , \qquad 1 - e_2(s) = \tfrac{1}{4}(s - 1)^2(s + 2) . $$
 The product $e_2(1 - e_2)$ is divisible by $(s^2 - 1)^2$, so $e_2$ is an idempotent modulo $(s^2 - 1)^2$. It is $1$ at $s = 1$ and $0$ at $s = -1$.
+
 2. The map $\mathcal{O}_C \to \nu_\ast\mathcal{O}$ is not onto: $s$ is not in $k[s^2 - 1, s(s^2 - 1)]$, because a function in this ring has the same value at $s = 1$ and $s = -1$. The completion of $\mathcal{O}_{C,p}$ is a local ring (@prop:acmp-local), and it has only the idempotents $0$ and $1$. By @cor:cohb-formal-local the limit of the rings of the thickenings is the completion of $(\nu_\ast\mathcal{O})_p$. This larger ring contains the limit of the idempotents.
 3. Outside of $(0, 0)$ the morphism is an isomorphism with the inverse $s = y/x$, so the fibre over a point $c$ is $\operatorname{Spec}\kappa(c)$. The fibre over $(0, 0)$ is $\operatorname{Spec} k[s]/(s^2)$. For each extension field $K$ of $k$ the scheme $\operatorname{Spec} K[s]/(s^2)$ is one point. So all fibres are geometrically connected. But $s$ is not in $k[s^2, s^3]$. Hence the converse of @thm:cohb-connected is false.
 :::
@@ -224,6 +225,7 @@ $$ F_1 = xy - tz + t^2a , \quad F_2 = xz - tx + t^2b , \quad F_3 = yz + t^2c $$
 with $a, b, c \in k[x, y, z]$. In fact by @prop:cohb-hilbert-tangent the family over $k[t]/(t^2)$ has the ideal of all $u + tv$ with $u \in I$ and $v \equiv \varphi(u)$ modulo $I$, and we can lift its elements. Now
 $$ xF_3 - yF_2 - tF_1 = t^2(xc - yb + z) $$
 in $R[x, y, z]$, since $t^3 = 0$. This is an element of $J$. By flatness $t^2v \in J$ implies $v \in I$. So $xc - yb + z = 0$ in $k[x, y, z]/I$. This ring has the basis $1, x, x^2, \dots, y, y^2, \dots, z$. The products $xc$ and $yb$ have no term with $z$, because $x$ and $y$ kill $z$. This is a contradiction.
+
 3. The family of the skew lines in Section 8.8 has the ideal $(xy, xz - twx, yz, z^2 - twz)$. It gives the section with $xz \mapsto -wx$, $z^2 \mapsto -wz$ and $0$ for the other generators. The second family has the generators
 $$ xy - twz + t^3w^2 , \quad xz , \quad yz , \quad z^2 - t^2wz . $$
 It gives $xy \mapsto -wz$ and $0$ for the others. The sum of the two sections is $\varphi$. For $t \neq 0$ the second scheme consists of the conic $z = 0$, $xy = -t^3w^2$ and the point $(1 : 0 : 0 : t^2)$: the last three equations say that $z = 0$, or that $x = y = 0$ and $z = t^2w$, and the first one holds at this point.

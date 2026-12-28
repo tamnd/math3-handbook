@@ -43,6 +43,7 @@ Let $A$ be a Noetherian ring, $I$ an ideal, $X$ a proper scheme over $A$, $\math
 
 1. The maps @eq:cohb-formal-map give an isomorphism of the $I$-adic completion of $H^i(X, \mathcal{F})$ with the limit of the thickenings:
 $$ \varprojlim_m\, H^i(X, \mathcal{F})/I^mH^i(X, \mathcal{F}) \xrightarrow{\ \sim\ } \varprojlim_m\, H^i(X_m, \mathcal{F}_m) . $$ {#eq:cohb-formal}
+
 2. There is a $c \geq 0$ such that for all $m \geq 1$ and all $j \geq c$ the image of $H^i(X_{m+j}, \mathcal{F}_{m+j})$ in $H^i(X_m, \mathcal{F}_m)$ is the image of $H^i(X, \mathcal{F})$. In particular the tower satisfies the [[mittag-leffler-condition|Mittag-Leffler condition]].
 :::
 
