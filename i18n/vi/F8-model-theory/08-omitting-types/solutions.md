@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:omty-arithmetic
-1. “Có”, với phép đồng nhất của Mục 8.1. Một mô hình không chuẩn $\mathfrak{M}$ của số học đúng chứa ảnh của $\mathfrak{N}$ như một cấu trúc con sơ cấp, là một mở rộng về cuối theo phần 2 của @prop:pa-standard-initial, và là một mở rộng thực sự. Ngược lại, cho $\mathfrak{N} \preccurlyeq \mathfrak{N}'$ là một mở rộng thực sự. Khi đó $\mathfrak{N}'$ là một mô hình của số học đúng, và $\bar{n}^{\mathfrak{N}'} = n$ với mỗi $n$, nên một phần tử mới là không chuẩn.
+1. “Có”, với phép đồng nhất của Mục 8.1. Một mô hình không chuẩn $\mathfrak{M}$ của số học đúng chứa ảnh của $\mathfrak{N}$ như một cấu trúc con sơ cấp, là một mở rộng cuối theo phần 2 của @prop:pa-standard-initial, và là một mở rộng thực sự. Ngược lại, cho $\mathfrak{N} \preccurlyeq \mathfrak{N}'$ là một mở rộng thực sự. Khi đó $\mathfrak{N}'$ là một mô hình của số học đúng, và $\bar{n}^{\mathfrak{N}'} = n$ với mỗi $n$, nên một phần tử mới là không chuẩn.
 2. Đặt $a = \bar{n}^{\mathfrak{M}}$ và $m_k = \bar{k}^{\mathfrak{M}}$ với $k < n$. Theo phần 2 của @prop:pa-standard-initial, câu $\forall x \, (x < a \to x = m_0 \vee \dots \vee x = m_{n-1})$ đúng trong $\mathfrak{M}_M$, nên câu này thuộc $T$. Vậy phần hữu hạn $\{x < a, x \neq m_0, \dots, x \neq m_{n-1}\}$ của $\Sigma_a$ không có nghiệm trong mô hình nào của $T$.
 3. “Có”. Ta có $\mathfrak{M}_\alpha \preccurlyeq \mathfrak{M}$ theo @thm:mstr-elementary-chain, và đoạn cuối của chứng minh cho thấy rằng mỗi phần tử nằm dưới một phần tử của $M_\alpha$ đều thuộc $M_\alpha$.
 :::

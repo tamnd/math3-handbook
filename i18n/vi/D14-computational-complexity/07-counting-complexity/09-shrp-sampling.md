@@ -1,7 +1,7 @@
 ---
 title: "Đếm bằng cách lấy mẫu"
 source: content/D14-computational-complexity/07-counting-complexity/09-shrp-sampling.md
-source_hash: "80673558"
+source_hash: "87796f59"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Các sơ đồ xấp xỉ
 
 ::: definition def:shrp-fpras (Sơ đồ xấp xỉ cho một số đếm) {lean="none: Mathlib chưa có lớp nào gồm các hàm đếm và chưa có máy xác suất chạy trong thời gian đa thức"}
-Cho $f \colon \{0, 1\}^* \to \{0, 1, 2, \dots\}$. Một [[approximation-scheme-counting|**sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ**]] cho $f$ là một máy xác suất nhận một từ $x$ và một từ $1^e$ với $e \geq 1$. Máy chạy trong thời gian đa thức theo $|x| + e$, và tính một số hữu tỉ $F$ sao cho $|F - f(x)| \leq \frac1e \, f(x)$ với xác suất ít nhất là $\frac34$.
+Cho $f \colon \{0, 1\}^* \to \{0, 1, 2, \dots\}$. Một **sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ** cho $f$ là một máy xác suất nhận một từ $x$ và một từ $1^e$ với $e \geq 1$. Máy chạy trong thời gian đa thức theo $|x| + e$, và tính một số hữu tỉ $F$ sao cho $|F - f(x)| \leq \frac1e \, f(x)$ với xác suất ít nhất là $\frac34$.
 :::
 
 Số $e$ được viết trong hệ đơn phân. Xác suất $\frac34$ trở thành $1 - 2^{-k}$ nếu ta lấy trung vị của $O(k)$ kết quả độc lập. Với $f(x) = 0$, sơ đồ phải trả lời $0$ với xác suất ít nhất là $\frac34$. Đòi hỏi này có cái giá của nó.

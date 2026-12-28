@@ -16,8 +16,8 @@ for _n in F:
     assert abs(_p - _m - PHI[_n]) < 1e-15
     assert abs((A + B) * _p - (A - B) * _m - F[_n]) < 1e-15
 
-ALT = ("Four boxes. Above on the left the equation a phi + b S phi = f. An arrow with the words Cauchy integral goes down to the "
-       "jump problem (a + b) Phi plus - (a - b) Phi minus = f. An arrow with the words canonical solution X goes to the right to the "
+ALT = ("Four boxes. Above on the left the equation a phi + b S phi = f. An arrow with the label Phi = C phi goes down to the "
+       "jump problem (a + b) Phi plus - (a - b) Phi minus = f. An arrow with the label X goes to the right to the "
        "function Phi with its limits. An arrow with the word difference goes up to phi = Phi plus - Phi minus.")
 W, H, GAP, STEP = 4.7, 1.0, 2.5, 2.1
 

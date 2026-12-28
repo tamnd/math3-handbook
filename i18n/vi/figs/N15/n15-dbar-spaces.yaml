@@ -1,0 +1,3 @@
+# The alt text of figs/N15/n15-dbar-spaces.py in Vietnamese.
+alt:
+  n15-dbar-spaces: "Ba hình chữ nhật từ trái sang phải với các tên H_1, H_2 và H_3. Hình ở giữa có hai phần. Phần dưới là ker S và chứa một hình chữ nhật nhỏ hơn, ran T. Phần trên là phần bù trực giao của ker S. Một mũi tên T đi từ H_1 đến ran T. Một mũi tên T* đi từ phần trên đến điểm 0 của H_1. Một mũi tên S đi từ phần dưới đến điểm 0 của H_3, và một mũi tên S thứ hai đi từ phần trên vào H_3."

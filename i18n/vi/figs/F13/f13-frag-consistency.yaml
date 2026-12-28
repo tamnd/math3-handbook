@@ -1,0 +1,16 @@
+# The labels of figs/F13/f13-frag-consistency.py in Vietnamese.
+'$\text{derivations in } \mathsf{I}\Sigma_n$': '$\text{phép suy dẫn trong } \mathsf{I}\Sigma_n$'
+'$\mathsf{I}\Sigma_{n + 1} \text{ reads them}$': '$\mathsf{I}\Sigma_{n + 1} \text{ đọc chúng}$'
+'all kinds': 'mọi loại'
+'of formulas': 'công thức'
+'only': 'chỉ có'
+'remove': 'khử'
+'free cuts': 'phép cắt tự do'
+'axioms': 'các tiên đề'
+'rules and cuts': 'quy tắc và phép cắt'
+'induction rule': 'quy tắc quy nạp'
+'$\text{the end } 0 = 1$': '$\text{cuối: } 0 = 1$'
+'$\mathrm{Tr}$: true': '$\mathrm{Tr}$: đúng'
+'but it is false: a contradiction': 'nhưng nó sai: mâu thuẫn'
+alt:
+  f13-frag-consistency: "Hai khung đặt cạnh nhau. Khung bên trái có tiêu đề: phép suy dẫn trong I Sigma n. Trong khung này, một hình tam giác rộng có đỉnh hướng xuống dưới mang dòng chữ “mọi loại công thức”, và ở đỉnh của nó là dãy suy diễn 0 = 1. Một mũi tên có dòng chữ “khử phép cắt tự do” dẫn đến một hình tam giác cao hơn và hẹp hơn, mang dòng chữ “chỉ có Sigma n, Pi n”, với cùng dãy suy diễn cuối 0 = 1. Khung bên phải có tiêu đề: I Sigma n + 1 đọc chúng. Trong khung này có bốn ô, ô này ở dưới ô kia, được nối bằng các mũi tên đi xuống: các tiên đề; quy tắc và phép cắt; quy tắc quy nạp; cuối cùng là 0 = 1. Mỗi ô được nối bằng một đường chấm chấm với dòng chữ “Tr: đúng”. Ở dưới cùng là dòng chữ “nhưng nó sai: mâu thuẫn”."

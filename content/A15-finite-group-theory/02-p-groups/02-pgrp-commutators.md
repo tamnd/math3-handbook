@@ -56,7 +56,7 @@ This says that the class of $z$ in $G/N$ commutes with the class of $[y^{-1}, x]
 
 The last step is the reason why the lemma speaks of subgroups. The identity gives only commutators with a generator, and the centralizer of an element does the rest.
 
-Recall the [[lower central series]] of A3: $\gamma_1(G) = G$ and $\gamma_{i+1}(G) = [G, \gamma_i(G)]$. A group is nilpotent of class $c$ if $\gamma_{c+1}(G) = 1$ and $\gamma_c(G) \ne 1$. We write $\gamma_i$ when the group is clear.
+Recall the [[lower-central-series]] of A3: $\gamma_1(G) = G$ and $\gamma_{i+1}(G) = [G, \gamma_i(G)]$. A group is nilpotent of class $c$ if $\gamma_{c+1}(G) = 1$ and $\gamma_c(G) \ne 1$. We write $\gamma_i$ when the group is clear.
 
 ::: theorem thm:pgrp-lower-central (Commutators in the lower central series) {lean="none: not in Mathlib in this form"}
 For every group $G$ and all $i, j \ge 1$ we have $[\gamma_i(G), \gamma_j(G)] \le \gamma_{i+j}(G)$.

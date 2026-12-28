@@ -1,5 +1,5 @@
 ---
-title: Automorphism groups and the classification of homogeneous graphs
+title: Automorphism groups and the classification of ultrahomogeneous graphs
 ---
 
 An ultrahomogeneous structure has many automorphisms: each isomorphism between finite substructures extends to one. This section looks at the automorphism group of a limit, at the list of all ultrahomogeneous countable graphs, and at a theorem that connects limits with dynamics.
@@ -34,11 +34,11 @@ At each $a_i$ the formulas that apply give the value $b_i$, so $g$ is well defin
 
 This is a second proof that $(\mathbb{Q}, <)$ is ultrahomogeneous, without a back-and-forth argument. For $\mathfrak{R}$ our proof goes through the extension property.
 
-## The homogeneous graphs
+## The ultrahomogeneous graphs
 
 Which countable graphs are ultrahomogeneous? We know some already. By @thm:frai-random-graph, the graph $\mathfrak{R}$ is one. By @prop:frai-henson, the Henson graphs $\mathfrak{H}_n$ for $n \geq 3$ are limits, so they are ultrahomogeneous. Let $m K_r$ be the disjoint union of $m$ complete graphs with $r$ vertices each, where $m$ and $r$ are positive integers or $\aleph_0$. An isomorphism between finite induced subgraphs of $m K_r$ keeps the relation "in the same complete part", and it extends to an automorphism. Map each part that it meets onto the part of the images, by a bijection that extends the given map. Then map the other parts onto each other; on both sides there are equally many of them. The complement of an ultrahomogeneous graph is ultrahomogeneous, since it has the same isomorphisms between finite substructures.
 
-::: theorem thm:frai-lachlan-woodrow (Countable homogeneous graphs)
+::: theorem thm:frai-lachlan-woodrow (Countable ultrahomogeneous graphs)
 Each countably infinite ultrahomogeneous graph is isomorphic to one of these graphs. They are the random graph $\mathfrak{R}$; a Henson graph $\mathfrak{H}_n$ with $n \geq 3$; a graph $m K_r$ with $m$ or $r$ equal to $\aleph_0$; the complement of one of these.
 :::
 

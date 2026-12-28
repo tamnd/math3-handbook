@@ -7,14 +7,14 @@ A nondeterministic machine can confirm that a path exists, because it can guess 
 N. Immerman and R. Szelepcsényi found the answer in 1987, independently of each other [@immerman1988; @szelepcsenyi1988]. It is enough to know the *number* of the vertices that $s$ reaches. If the machine has confirmed that many different vertices, there are no others.
 
 ::: theorem thm:spcx-immerman-szelepcsenyi (Immerman and Szelepcsényi) {lean="none: Mathlib has no space classes"}
-Let $S$ be space-constructible with $S(n) \geq \log n$. If $A \in \mathrm{NSPACE}(S)$, then the complement $\{0, 1\}^* \setminus A$ is in $\mathrm{NSPACE}(S)$ too. In particular, the complement of each set in $\mathrm{NL}$ is in $\mathrm{NL}$. This is the [[immerman-szelepcsenyi-theorem|**Immerman-Szelepcsényi theorem**]].
+Let $S$ be space-constructible with $S(n) \geq \log n$. If $A \in \mathrm{NSPACE}(S)$, then the complement $\{0, 1\}^* \setminus A$ is in $\mathrm{NSPACE}(S)$ too. In particular, the complement of each set in $\mathrm{NL}$ is in $\mathrm{NL}$. This is the **Immerman-Szelepcsényi theorem**.
 :::
 
 We write $\mathrm{coNSPACE}(S)$ for the class of the complements of the sets in $\mathrm{NSPACE}(S)$, and $\mathrm{coNL}$ for $\mathrm{coNSPACE}(\log n)$. So the theorem says $\mathrm{NSPACE}(S) = \mathrm{coNSPACE}(S)$ and $\mathrm{NL} = \mathrm{coNL}$.
 
 ## The numbers of the layers
 
-Let $G$ be a graph with $V$ vertices and let $s$ be one of them. Let $R_i$ be the set of the vertices that a path with at most $i$ edges reaches from $s$, and let $r_i = |R_i|$. Then $r_0 = 1$, and $R_{V-1}$ contains all vertices that $s$ reaches. The method finds $r_1$ from $r_0$, then $r_2$ from $r_1$, and so on. This is [[inductive-counting|**inductive counting**]].
+Let $G$ be a graph with $V$ vertices and let $s$ be one of them. Let $R_i$ be the set of the vertices that a path with at most $i$ edges reaches from $s$, and let $r_i = |R_i|$. Then $r_0 = 1$, and $R_{V-1}$ contains all vertices that $s$ reaches. The method finds $r_1$ from $r_0$, then $r_2$ from $r_1$, and so on. This is **inductive counting**.
 
 What does it mean that a nondeterministic machine computes a number? Some paths can make wrong guesses. We ask for this: each path either ends with the right number, or it notices a wrong guess and *gives up*. At least one path does not give up.
 

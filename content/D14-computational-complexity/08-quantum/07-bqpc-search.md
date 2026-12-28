@@ -56,7 +56,7 @@ Let $S \subseteq \{0, 1\}^n$ have $N \geq 1$ elements. Take a circuit that asks 
 2. Suppose that the circuit accepts with probability at least $\frac23$ for each function with one mark $x \in S$, and with probability at most $\frac13$ for the function without a mark. Then $T \geq \frac{1}{12} \sqrt N$.
 :::
 
-This is the [[bbbv-theorem|**hybrid lower bound for quantum search**]] [@bennett1997a]. The idea is to look at the run without a mark and to ask how much each question looks at the place $x$. All places share one vector of length $1$ in each question. So there is a place at which the run hardly looks, and a mark at this place makes little difference.
+This is the **hybrid lower bound for quantum search** [@bennett1997a]. The idea is to look at the run without a mark and to ask how much each question looks at the place $x$. All places share one vector of length $1$ in each question. So there is a place at which the run hardly looks, and a mark at this place makes little difference.
 
 ::: proof
 *The weights.* Let $\lvert \varphi_i \rangle$ be the state before the question number $i$ in the run without a mark. Let $w_i(x)$ be the sum of the squares of its amplitudes for the basis words that ask $f(x)$ in this question, with the control letter $1$. The parts for different $x$ have no common word, so

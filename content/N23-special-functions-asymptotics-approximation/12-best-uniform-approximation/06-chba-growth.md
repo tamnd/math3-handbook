@@ -14,7 +14,7 @@ $$ |p^{(k)}(x)| \le |T_n^{(k)}(x)| \qquad \text{for all real } x \text{ with } |
 ::: proof
 Let $x \ge 1$ and $k \le n$. By @prop:dual-lagrange we have $p = \sum_i p(\xi_i) \, \ell_i$ with
 $$ \ell_i(x) = \prod_{j \ne i} \frac{x - \xi_j}{\xi_i - \xi_j} . $$
-The $n$ zeros of $\ell_i$ are different points of $[-1, 1]$. By Rolle's theorem (@thm:rolle) the $n - 1$ zeros of $\ell_i'$ are different points there too, and so on for each derivative. So $\ell_i^{(k)}$ has no zero to the right of 1. It has the sign of the first coefficient of $\ell_i$ there, or it is 0 at 1. This sign is $(-1)^i$, because $\xi_i - \xi_j < 0$ exactly for the $i$ indices $j < i$. Since $T_n(\xi_i) = \cos i\pi = (-1)^i$, we get
+The $n$ zeros of $\ell_i$ are different points of $[-1, 1]$. By Rolle's theorem (@thm:rolle) the $n - 1$ zeros of $\ell_i'$ are different points there too, and so on for each derivative. So $\ell_i^{(k)}$ has no zero to the right of 1. It has the sign of the leading coefficient of $\ell_i$ there, or it is 0 at 1. This sign is $(-1)^i$, because $\xi_i - \xi_j < 0$ exactly for the $i$ indices $j < i$. Since $T_n(\xi_i) = \cos i\pi = (-1)^i$, we get
 $$ |p^{(k)}(x)| \le \sum_{i=0}^n |\ell_i^{(k)}(x)| = \sum_{i=0}^n (-1)^i \ell_i^{(k)}(x) = \sum_{i=0}^n T_n(\xi_i) \, \ell_i^{(k)}(x) = T_n^{(k)}(x) . $$
 For $x \le -1$ we use this for the polynomial $p(-x)$ and $T_n(-x) = (-1)^n T_n(x)$. For $k > n$ both sides are 0.
 :::
@@ -30,7 +30,7 @@ $$ T_n(x) = \tfrac12 \big( w^n + w^{-n} \big) . $$ {#eq:chba-growth-formula}
 Both sides are 1 for $n = 0$ and $x$ for $n = 1$, and both satisfy $u_{n+1} = 2x u_n - u_{n-1}$, because $w + w^{-1} = 2x$. So outside $[-1, 1]$ the growth is exponential in $n$, with the base $w$.
 
 ::: example ex:chba-extrapolation (Extrapolation)
-We know the values of a polynomial $p$ of degree 10 on $[-1, 1]$ with an error of at most $10^{-6}$. How well do we know $p(1.5)$? The difference of $p$ and our polynomial has the degree 10 and is at most $10^{-6}$ on $[-1, 1]$. Here $w = 1.5 + \sqrt{1.25} = 2.618034$ and $T_{10}(1.5) = 7563.5$. So the error at $1.5$ is at most $0.0075635$, and this can happen. At $x = 3$ the factor is already $T_{10}(3) = 22619537$, and nothing remains of the six digits.
+We know the values of a polynomial $p$ of degree 10 on $[-1, 1]$ with an error of at most $10^{-6}$. How well do we know $p(1.5)$? The difference of $p$ and our polynomial has a degree of at most 10 and is at most $10^{-6}$ on $[-1, 1]$. Here $w = 1.5 + \sqrt{1.25} = 2.618034$ and $T_{10}(1.5) = 7563.5$. So the error at $1.5$ is at most $0.0075635$, and this can happen. At $x = 3$ the factor is already $T_{10}(3) = 22619537$, and nothing remains of the six digits.
 :::
 
 At the end point the theorem gives $|p^{(k)}(1)| \le T_n^{(k)}(1)$, for example $|p'(1)| \le n^2$. For the derivative inside the interval see Section 13.5.
@@ -63,7 +63,7 @@ Let $d = \frac{\rho^n}{a^2 - 1}$ and $p = dP$. Then $f(x) - p(x) = - d \operator
 
 ::: example ex:chba-pole (Two functions)
 1. For $a = \frac54$ we have $\sqrt{a^2 - 1} = \frac34$ and $\rho = \frac12$. So $E_n = \frac{16}{9} \cdot 2^{-n}$, for example $E_1 = 0.888889$, $E_2 = 0.444444$ and $E_4 = 0.111111$.
-2. Let $f(x) = \frac{1}{1 + 25 x^2}$. With $s = 2x^2 - 1$ and $a = \frac{27}{25}$ we have $f(x) = \frac{2}{25} \cdot \frac{1}{s + a}$. The substitution of $-s$ for $s$ turns this into the function of the proposition, up to the sign. Here $\rho = \big( \frac{\sqrt{26} - 1}{5} \big)^2$ and $a^2 - 1 = \frac{104}{625}$. Let $q$ be the best polynomial of degree $m$ in $s$. As $x$ runs from 0 to 1, $s$ runs from $-1$ to $1$, and the error of $q(2x^2 - 1)$ alternates at $m + 2$ points. One of them is $x = 0$, because $s = -1$ is one of the points of the proof. With the points $-x$ there are $2m + 3$ points with alternate signs. So $q(2x^2 - 1)$ is best for the degrees $2m$ and $2m + 1$, and
+2. Let $f(x) = \frac{1}{1 + 25 x^2}$. With $s = 2x^2 - 1$ and $a = \frac{27}{25}$ we have $f(x) = \frac{2}{25} \cdot \frac{1}{s + a}$. The substitution of $-s$ for $s$ turns the second factor into the function of the proposition, up to the sign. Here $\rho = \big( \frac{\sqrt{26} - 1}{5} \big)^2$ and $a^2 - 1 = \frac{104}{625}$. Let $q$ be the best polynomial of degree $m$ in $s$. As $x$ runs from 0 to 1, $s$ runs from $-1$ to $1$, and the error of $q(2x^2 - 1)$ alternates at $m + 2$ points. One of them is $x = 0$, because $s = -1$ is one of the points of the proof. With the points $-x$ there are $2m + 3$ points with alternate signs. So $q(2x^2 - 1)$ is best for the degrees $2m$ and $2m + 1$, and
 $$ E_{2m}(f) = E_{2m+1}(f) = \frac{25}{52} \Big( \frac{\sqrt{26} - 1}{5} \Big)^{2m} . $$
 This gives $E_{10}(f) = 0.0659229$ and $E_{20}(f) = 0.00903933$. The base is $0.819804$. The degree must grow by about 23 for two more digits.
 :::

@@ -90,7 +90,7 @@ We state this theorem without proof and use it nowhere [@spector1962; @kohlenbac
 
 ::: check chk:dial-system-t
 
-1. Which sentence proves that $t = \lambda x . \, R_{\mathbb{N}} \, 0 \, (\lambda k . \lambda r . \, S (S r)) \, x$ has a value for each $x$? Which formulas $C_\sigma$ occur in the proof?
+1. Which sentence says that $t = \lambda x . \, R_{\mathbb{N}} \, 0 \, (\lambda k . \lambda r . \, S (S r)) \, x$ has a value for each $x$? Which formulas $C_\sigma$ occur in its proof?
 2. Where does the proof of @lem:dial-computable break if we try to prove the sentence for all terms at once?
 3. Is there a term of System T for the function that takes the code of a closed term of type $\mathbb{N}$ to its value? Give the reason.
 :::

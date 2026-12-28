@@ -10,7 +10,7 @@ So for a long time there was no example of an unprovable statement from ordinary
 
 L. Kirby and J. Paris returned to Goodstein in 1982 [@kirby1982]. They showed with models of arithmetic that $\mathsf{PA}$ does not prove his theorem, already for the bases $2, 3, 4, \dots$, and they invented the hydra. A year later E. A. Cichon found the direct way through the Hardy hierarchy [@cichon1983], and @thm:indp-cichon is his observation. Rathjen shows how close Goodstein himself was in 1944: with tools of that time one can slow down a descending sequence until it is a Goodstein sequence [@rathjen2015].
 
-H. Friedman found the finite form of the theorem of Kruskal. S. Simpson wrote down the proofs in 1985 [@simpson1985]. A. Weiermann began in 2003 to look for the exact borders, with results of R. Otter, J. Matoušek and M. Loebl on the number and the embeddings of trees [@weiermann2003].
+H. Friedman found the finite form of the theorem of Kruskal. S. Simpson wrote down the proofs in 1985 [@simpson1985]. We did not read that paper. The bound $k + i$ in @thm:indp-friedman and the theory $\mathsf{ATR}_0$ are taken from Theorem 2.6 of a later paper by G. Lee [@lee2014]. It has the same notion of embedding and names Friedman and R. Smith as the source. A. Weiermann began in 2003 to look for the exact borders, with results of R. Otter, J. Matoušek and M. Loebl on the number and the embeddings of trees [@weiermann2003].
 
 ## Other conventions
 

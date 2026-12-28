@@ -19,10 +19,11 @@ assert math.isclose(BEST, 133.56, abs_tol=0.01) and math.isclose(q(BEST), 0.8785
 assert all(q(60 + k / 10) >= q(BEST) - 1e-12 for k in range(1201))
 assert math.isclose(q(144), 0.88446, abs_tol=1e-5) and math.isclose(q(180), 1) and math.isclose(q(60), 4 / 3)
 
-ALT = ("A curve over the angles from 60 to 180 degrees. The vertical axis goes from 0.8 to 1.35. The curve falls from "
-       "1.33 at 60 degrees to 1 at 90 degrees, reaches its least value 0.878567 at 133.56 degrees, and rises to 1 at "
-       "180 degrees. A point marks the minimum, and a dashed line goes through it. A second point at 144 degrees, "
-       "only a little higher, has the label 0.88446.")
+ALT = ("A curve over the angles from 60 to 180 degrees. The vertical axis goes from 0.8 to 1.35. The curve falls "
+       "from 1.33 at 60 degrees to 1 at 90 degrees, reaches its least value 0.878567 at 133.56 degrees, and "
+       "rises to 1 at 180 degrees. A point marks the minimum. A horizontal dashed line goes through it, and a "
+       "vertical dashed line joins it to the horizontal axis. A second point at 144 degrees, only a little "
+       "higher, has the label 0.88446.")
 
 X, Y = 0.075, 8.0
 

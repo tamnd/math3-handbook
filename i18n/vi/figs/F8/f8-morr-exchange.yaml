@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-morr-exchange.py in Vietnamese.
+'(a)~vectors in a plane': '(a)~các vectơ trong một mặt phẳng'
+'(b)~a set without structure': '(b)~một tập không có cấu trúc'
+alt:
+  f8-morr-exchange: "Hai hình nhỏ. Trái: các vectơ a, b và c có cùng một gốc, trong đó c kết thúc tại a cộng một nửa của b. Một đoạn nét đứt đi từ đầu mút của a tới đầu mút của c, song song với b, và một đường mảnh chạy dọc theo a. Phải: một khung A với ba chấm, một chấm được đánh dấu ở ngoài khung với nhãn b = c, và bốn chấm rỗng."

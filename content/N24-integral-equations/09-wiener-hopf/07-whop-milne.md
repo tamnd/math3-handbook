@@ -6,7 +6,7 @@ Light in the outer layers of a star is absorbed and emitted again many times. We
 $$ k(x) = \tfrac12 \int_0^1 e^{-|x|/\mu} \, \frac{d\mu}{\mu} = \tfrac12 E_1(|x|) , \qquad E_1(x) = \int_1^\infty e^{-xs} \, \frac{ds}{s} . $$ {#eq:whop-milne-kernel}
 Let $J(x)$ be the light that a thin layer at the depth $x$ absorbs. In equilibrium the layer emits as much as it absorbs. No light comes in from $x < 0$. So
 $$ J(x) = \tfrac12 \int_0^\infty E_1(|x - y|) \, J(y) \, dy , \qquad x > 0 . $$ {#eq:whop-milne}
-To find the solutions of this equation is the **Milne problem**. Milne wrote about this law of temperature in 1921 [@milne1921].
+To find the solutions of this equation is the **Milne problem**. Milne wrote about the temperature in the outer layers of a star in 1921 [@milne1921].
 
 Nothing is lost inside the star, since $\int k \, dx = \int_1^\infty \frac{ds}{s^2} = 1$. The transform of $k$ is a mean of the transforms @eq:whop-two-transforms:
 $$ \hat k(\omega) = \int_1^\infty \frac{ds}{s^2 + \omega^2} = \frac{\arctan \omega}{\omega} , \qquad \sigma(\omega) = 1 - \frac{\arctan \omega}{\omega} = \frac{\omega^2}{3} - \frac{\omega^4}{5} + \cdots $$ {#eq:whop-milne-symbol}

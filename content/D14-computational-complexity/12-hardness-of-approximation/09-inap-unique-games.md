@@ -11,7 +11,7 @@ In a label cover instance the label of $u$ fixes the label of $v$, but not the o
 ::: definition def:inap-unique-games (Unique game, unique games conjecture) {lean="none: a conjecture on reductions that are not in this library"}
 A *unique game* with $k$ labels is a label cover instance with $|\Sigma_U| = |\Sigma_V| = k$ in which each function $\pi_e$ is a bijection.
 
-The [[unique-games-conjecture|**unique games conjecture**]] says: for all $\varepsilon > 0$ and $\delta > 0$ with $\varepsilon + \delta < 1$ there is a number $k$ such that it is $\mathrm{NP}$-hard to distinguish unique games $\Gamma$ with $k$ labels and $\mathrm{val}(\Gamma) \geq 1 - \varepsilon$ from those with $\mathrm{val}(\Gamma) \leq \delta$.
+The **unique games conjecture** says: for all $\varepsilon > 0$ and $\delta > 0$ with $\varepsilon + \delta < 1$ there is a number $k$ such that it is $\mathrm{NP}$-hard to distinguish unique games $\Gamma$ with $k$ labels and $\mathrm{val}(\Gamma) \geq 1 - \varepsilon$ from those with $\mathrm{val}(\Gamma) \leq \delta$.
 :::
 
 The second part of the box is a conjecture, not a theorem. This book does not prove it, and each result that needs it says so.

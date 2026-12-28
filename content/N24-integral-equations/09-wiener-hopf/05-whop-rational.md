@@ -38,7 +38,7 @@ So $g = 1$ gives $u(x) = 1 + \frac34 \big( 4 - 2e^{-x/2} \big) - \frac14 \cdot 2
 ## Complex zeros
 
 ::: example ex:whop-cosine (A kernel with a cosine)
-Let $k(x) = \frac34 e^{-|x|} \cos x$. It is the mean of two exponential functions with the exponents $-(1 \pm i)|x|$, and
+Let $k(x) = \frac34 e^{-|x|} \cos x$. It is $\frac34$ times the mean of two exponential functions with the exponents $-(1 \pm i)|x|$, and
 $$ \sigma(\omega) = \frac{\omega^4 - \frac32 \omega^2 + 1}{\omega^4 + 4} . $$
 The poles are $\pm 1 \pm i$, with all four choices of the signs. The zeros satisfy $\omega^2 = \frac34 \pm \frac{\sqrt7}{4} i$, so they are $\pm\alpha \pm i\beta$ with $\alpha = \sqrt{7/8}$ and $\beta = \frac{1}{2\sqrt2}$ (@fig:whop-planes). There are two zeros and two poles in each half-plane, so $\kappa = 0$. The lower ones give
 $$ \sigma_+(\omega) = \frac{(\omega + i\beta)^2 - \alpha^2}{(\omega + i)^2 - 1} = \frac{\omega^2 + \frac{i}{\sqrt2} \omega - 1}{\omega^2 + 2i\omega - 2} . $$
@@ -82,10 +82,10 @@ The differential equation is $(\omega^2 + b^2) \hat u = (\omega^2 + 1) \hat g$ w
 
 This is true for each rational symbol $\sigma = \frac{P}{Q}$. The equation $W_\sigma u = g$ is a differential equation $P\big( i\frac{d}{dx} \big) u = Q\big( i\frac{d}{dx} \big) g$ with boundary conditions at 0. The count is simple:
 
-- The differential equation without $g$ has the solutions $e^{-i\omega x}$ for the zeros $\omega$ of $P$. The bounded ones among them have zeros in the lower half-plane. A zero of the order $m$ gives $m$ solutions, with the factors $1, x, \dots, x^{m-1}$.
+- The differential equation without $g$ has the solutions $e^{-i\omega x}$ for the zeros $\omega$ of $P$. The bounded ones among them belong to the zeros in the lower half-plane. A zero of the order $m$ gives $m$ solutions, with the factors $1, x, \dots, x^{m-1}$.
 - The function $v = u - g$ is $\int_0^\infty k(x - y) u(y) \, dy$. We can use this formula for $x < 0$ too. There $Q\big( i\frac{d}{dx} \big) v = 0$, and only the poles in the upper half-plane appear, because $v$ is bounded as $x \to -\infty$. At $x = 0$ the function $v$ and its derivatives below the degree of $Q$ go on without a jump, up to terms that come from $u(0)$ and its derivatives. So the number of boundary conditions is the degree of $Q$ minus the number of the poles in the upper half-plane. This is the number of poles in the lower half-plane.
 
-Free constants minus conditions is the number of zeros of $\sigma$ minus the number of its poles in the lower half-plane. A symbol with the limit 1 has as many zeros as poles, so this number is $-\kappa$. The integral equation hides this count, and the winding number shows it.
+Free constants minus conditions is the number of zeros of $\sigma$ in the lower half-plane minus the number of its poles there. A symbol with the limit 1 has as many zeros as poles, so this number is $-\kappa$. The integral equation hides this count, and the winding number shows it.
 
 ::: check chk:whop-rational
 1. Find $b$, the resolvent kernel and the solution for $g = 1$ if $\lambda = -4$.

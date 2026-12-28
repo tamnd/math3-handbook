@@ -1,12 +1,12 @@
 ---
 title: "Các đồng xu có giúp được gì không?"
 source: content/D14-computational-complexity/05-randomized-classes/09-bppr-coins.md
-source_hash: "f15c55c8"
+source_hash: "591496ed"
 translator: agent
 reviewed_by: ""
 ---
 
-Phép kiểm tra Freivalds tung $n$ đồng xu, còn hành trình của @thm:bppr-walk tung nhiều hơn $n^4$ đồng xu. Cần bao nhiêu trong số đó? [[derandomization|**Khử ngẫu nhiên**]] là việc tìm cách thay các đồng xu của một máy bằng một tính toán tất định mà không mất nhiều thời gian. Khi có ít đồng xu, việc này dễ.
+Phép kiểm tra Freivalds tung $n$ đồng xu, còn hành trình của @thm:bppr-walk tung nhiều hơn $n^4$ đồng xu. Cần bao nhiêu trong số đó? **Khử ngẫu nhiên** là việc tìm cách thay các đồng xu của một máy bằng một tính toán tất định mà không mất nhiều thời gian. Khi có ít đồng xu, việc này dễ.
 
 ::: proposition prop:bppr-log-coins (Một máy có ít đồng xu) {lean="none: Mathlib chưa có các máy tung đồng xu"}
 Cho $c \geq 1$ là một số nguyên. Cho $A$ là một tập thuộc $\mathrm{BPP}$ hoặc thuộc $\mathrm{PP}$, và có một máy như trong @def:bppr-classes tung không quá $c \log n + c$ đồng xu trên mỗi nhánh, với các đầu vào có độ dài $n \geq 1$. Khi đó $A \in \mathrm{P}$.

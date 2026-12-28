@@ -1,14 +1,14 @@
 ---
 title: "Mạch gồm các cổng"
 source: content/D14-computational-complexity/08-quantum/03-bqpc-circuits.md
-source_hash: "ea3295de"
+source_hash: "a7f08ec5"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Cổng
 
-Một [[quantum-gate|**cổng lượng tử**]] trên $k$ qubit là một ma trận trực giao có $2^k$ hàng. Ta áp dụng được nó cho $k$ qubit được chọn của một trạng thái của $m$ qubit. Mỗi giá trị của $m - k$ chữ cái còn lại có một vectơ gồm $2^k$ biên độ, và ta nhân mỗi vectơ này với ma trận. Việc này giữ nguyên tổng các bình phương. Vậy trạng thái được đưa tới trạng thái.
+Một **cổng lượng tử** trên $k$ qubit là một ma trận trực giao có $2^k$ hàng. Ta áp dụng được nó cho $k$ qubit được chọn của một trạng thái của $m$ qubit. Mỗi giá trị của $m - k$ chữ cái còn lại có một vectơ gồm $2^k$ biên độ, và ta nhân mỗi vectơ này với ma trận. Việc này giữ nguyên tổng các bình phương. Vậy trạng thái được đưa tới trạng thái.
 
 Ta dùng các cổng sau, trong đó $a, b, c \in \{0, 1\}$ và $\oplus$ là phép cộng môđun $2$.
 
@@ -33,7 +33,7 @@ $$ T = \begin{pmatrix} I_6 & 0 \\ 0 & X \end{pmatrix} , \qquad X = \begin{pmatri
 Một cổng Toffoli có qubit thứ nhất bằng $1$ là một cổng NOT có điều khiển, và có hai qubit đầu bằng $1$ thì là $X$. Nhưng $T \lvert 000 \rangle = \lvert 000 \rangle$: các cổng Toffoli không bao giờ tạo ra số $1$ từ các số không. Vậy các mạch của ta có thêm hai qubit bắt đầu bằng $1$. Từ hai qubit này, một cổng Toffoli tạo ra thêm các số một trên các qubit bắt đầu bằng $0$.
 
 ::: definition def:bqpc-circuit (Mạch lượng tử) {lean="none: Mathlib chưa có mạch lượng tử"}
-Một [[quantum-circuit|**mạch lượng tử**]] trên $m$ qubit là một dãy hữu hạn các cổng, mỗi cổng đi kèm một danh sách các qubit khác nhau mà ta áp dụng cổng đó lên. Nếu không nói gì khác, mỗi cổng là một cổng Hadamard hoặc một cổng Toffoli. *Cỡ* của mạch là số cổng.
+Một **mạch lượng tử** trên $m$ qubit là một dãy hữu hạn các cổng, mỗi cổng đi kèm một danh sách các qubit khác nhau mà ta áp dụng cổng đó lên. Nếu không nói gì khác, mỗi cổng là một cổng Hadamard hoặc một cổng Toffoli. *Cỡ* của mạch là số cổng.
 :::
 
 Ánh xạ tuyến tính của một mạch $Q$ cũng được viết là $Q$. Nếu ta áp dụng các cổng nghịch đảo theo thứ tự ngược lại, ta được ánh xạ nghịch đảo $Q^{-1}$. Với các cổng Hadamard và Toffoli, đó là cùng danh sách các cổng, đọc từ cuối lên.

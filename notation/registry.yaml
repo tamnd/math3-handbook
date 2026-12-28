@@ -369,6 +369,10 @@ symbols:
         concept: finite-section-method
       - scope: N24/11-index-theorems
         meaning: 'the projection of H^2 onto the span of 1, z, \dots, z^{n-1}, as P_n; the projection \frac12(I \pm S) on a closed curve, as P_+ and P_-; the projection of L^2(\mathbb{R}) onto L^2(0, \infty), as P_{>}'
+      - scope: N15/10-stein-manifolds
+        meaning: 'the open polyhedra P_\nu that exhaust a Stein manifold'
+      - scope: N15/11-bergman-kernel
+        meaning: 'the Bergman projection of an open set \Omega, as P_\Omega'
       - scope: N24/12-numerical-methods
         meaning: 'a projection onto a space of finite dimension, as P_n'
         concept: projection-method
@@ -404,6 +408,9 @@ symbols:
       - scope: N23/13-jackson-and-bernstein
         meaning: 'the distance from f to the polynomials of degree at most n on [-1, 1], as E_n(f), or on a circle to the trigonometric polynomials, as E_n^*(f)'
         concept: best-uniform-approximation
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the set of the points where the Lelong number of \varphi is at least c, as E_c(\varphi)'
+        concept: lelong-number
   - latex: '.^{\mathsf T}'
     meaning: the transpose of a matrix
     concept: transpose
@@ -941,6 +948,8 @@ symbols:
         meaning: 'the value of the linear program that belongs to a problem'
       - scope: C7/11-semidefinite
         meaning: 'the weighted Laplacian of a graph'
+      - scope: N15/11-bergman-kernel
+        meaning: 'a tangential Cauchy-Riemann field on a real hypersurface'
       - scope: N24/12-numerical-methods
         meaning: 'the inverse of I - K, and in the section on the fast method the last level of the tree'
   - latex: 'e^{.}'
@@ -1182,6 +1191,8 @@ symbols:
       - scope: N24/11-index-theorems
         meaning: 'the projection I - P of L^2(\mathbb{T})'
         concept: hardy-space-circle
+      - scope: N15/10-stein-manifolds
+        meaning: 'the closed square of the complex numbers whose real and imaginary parts have absolute value at most 1'
       - scope: N24/12-numerical-methods
         meaning: 'the total charge of a group of points'
   - latex: 'R'
@@ -1976,6 +1987,8 @@ symbols:
         meaning: 'the number z - \nu\pi/2 - \pi/4 in the expansions of the Bessel functions for large z'
       - scope: N24/09-wiener-hopf
         meaning: 'the variable of the transform \hat f(\omega), real or in a half-plane'
+      - scope: N15/06-levi-problem
+        meaning: 'the slice \{ z'' : (z'', 0) \in \Omega \} of an open set by the hyperplane z_n = 0'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2273,6 +2286,8 @@ symbols:
         meaning: 'the container that belongs to the fingerprint S, as f(S)'
       - scope: F8/09-fraisse-limits
         meaning: 'the bound \binom{n}{m} 2^m (1 - 2^{-m})^{n - m}, as f(n, m)'
+      - scope: A15/04-transfer
+        meaning: 'the number of groups of the squarefree order n, as f(n)'
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -2428,6 +2443,8 @@ symbols:
         scope: C4
       - scope: F5/10-arithmetical-hierarchy
         meaning: the relations that are both Sigma_n and Pi_n
+      - scope: F13/08-fragments
+        meaning: 'the formulas that are \Sigma_1 and also \Pi_1 in the theory I\Sigma_1, as \Delta_1'
       - scope: C4/08-newton-quasi-newton
         meaning: the radius Delta_k of the trust region at step k
       - scope: G7/03-morphisms-rational-maps
@@ -2620,6 +2637,8 @@ symbols:
         meaning: 'the element of the first level stabilizer of Grigorchuk''s group with the parts g_0 and g_1'
       - scope: N15/05-l2-estimates
         meaning: 'the inner product of two functions or forms in a weighted space, linear in the second place, as (g, f)'
+      - scope: N15/11-bergman-kernel
+        meaning: 'the inner product of two square integrable functions, linear in the second place, as (g, f)'
   - latex: '\lim_{x \to .} .'
     meaning: the limit of the function f at a, as \lim_{x \to a} f(x); with a^+ or a^- the one-sided limits, with \infty the limit at infinity
     concept: function-limit
@@ -3015,6 +3034,8 @@ symbols:
         meaning: 'the character of a representation V of a compact group, as chi_V'
       - scope: G12/09-weyl-formulas
         meaning: 'the character of a representation V as \chi_V, and the character of V(\lambda) as \chi_\lambda'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the cut-off function that is 0 up to T and 1 behind a short interval, as \chi_T'
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -3067,6 +3088,9 @@ symbols:
         meaning: 'the Frobenius-Schur indicator \nu(\chi) of a character'
       - scope: N15/09-coherent-sheaves
         meaning: 'the number of the fiber over y, with multiplicities, as \nu(y)'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the Lelong number of a plurisubharmonic function \varphi at x, as \nu(\varphi, x)'
+        concept: lelong-number
   - latex: '\beta(.)'
     meaning: the smallest size of a vertex cover of G
     concept: vertex-cover
@@ -3082,6 +3106,8 @@ symbols:
         meaning: 'the power series of (1 - e^(-z))/z, also at a linear map'
       - scope: A15/01-permutation-groups
         meaning: 'the share of the elements with a cycle of prime length p, n/2 < p <= n - 3, as \beta(n)'
+      - scope: F13/08-fragments
+        meaning: 'the function that takes a member of a coded sequence of numbers, as \beta(c, d, i) for the member i of the code c, d'
   - latex: '\operatorname{odd}(.)'
     meaning: the number of components of H with an odd number of vertices
     concept: perfect-matching
@@ -3173,6 +3199,8 @@ symbols:
         meaning: 'the space-time polynomial H_n(t, x), the coefficient of \theta^n / n! in e^{\theta x - \theta^2 t / 2}'
       - scope: P5/11-rate-distortion
         meaning: 'the entropy of the cell number of a grid of the width \Delta, as H_\Delta'
+      - scope: N15/11-bergman-kernel
+        meaning: 'the complex tangent space of a real hypersurface at a point p, as H_p'
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -3557,6 +3585,12 @@ symbols:
         meaning: 'the set of all points at most \delta from K in the maximum norm, as K_\delta'
       - scope: P7/11-bernstein-von-mises
         meaning: 'the Kullback-Leibler neighbourhood of the true parameter with the radius \varepsilon, as K_\varepsilon'
+      - scope: N15/10-stein-manifolds
+        meaning: 'the compact polyhedra K_\nu that exhaust a Stein manifold'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the Bergman kernel of the slice \Omega_t, as K_t'
+      - scope: N15/11-bergman-kernel
+        meaning: 'the function K_\Omega(z, w) of z for a fixed point w, as K_w'
       - scope: N24/12-numerical-methods
         meaning: 'the operator of a quadrature rule in place of the integral operator K, as K_n'
         concept: nystrom-method
@@ -3634,6 +3668,8 @@ symbols:
         concept: degraded-broadcast-channel
       - scope: N15/09-coherent-sheaves
         meaning: 'the zero set of the sheaf of ideals \mathcal{I}, as V(\mathcal{I})'
+      - scope: F13/08-fragments
+        meaning: 'the statement that the end sequent of a derivation d is true under each assignment, as V(d)'
       - scope: G16/12-generating-functions-arnold
         meaning: 'the generating function of a small map, as V(x'', y)'
   - latex: 'E(.)'
@@ -3887,6 +3923,9 @@ symbols:
         meaning: 'the cost of a pair uv of vertices, with the triangle inequality, as c(uv), and the cost of a set of edges'
       - scope: G16/12-generating-functions-arnold
         meaning: 'the level where the class v appears, as c(v)'
+      - scope: G14/01-sheaf-cohomology
+        meaning: 'the class of a torsor \mathcal{T} under a sheaf of abelian groups \mathcal{F}, an element of H^1(X, \mathcal{F}), as c(\mathcal{T})'
+        concept: torsor-under-sheaf
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -4576,6 +4615,9 @@ symbols:
         meaning: 'a disc of a continuous family of discs, as \varphi_t'
       - scope: N15/05-l2-estimates
         meaning: 'one of the three weights of the spaces for functions, (0, 1)-forms and (0, 2)-forms, as \varphi_1'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the approximation of a plurisubharmonic function \varphi by 1/m times the logarithm of the Bergman kernel for the weight m \varphi, as \varphi_m'
+        concept: demailly-approximation
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -5356,6 +5398,9 @@ symbols:
         meaning: 'the gradient mapping G_{1/L}(x) = L (x - prox_{g/L}(x - grad f(x)/L)) of the proximal gradient method'
       - scope: N11/09-de-giorgi-nash-moser
         meaning: the Green's function of the operator -div(A grad u), as G_A(x, y)
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'Green''s function of a plane domain D with the pole a, negative on D, as G_D(z, a)'
+        concept: greens-function
   - latex: 'J_{.}(.)'
     meaning: the Jordan block of size k with eigenvalue λ
     concept: jordan-block
@@ -6391,6 +6436,9 @@ symbols:
         meaning: the n-th Fourier coefficient c_n(T) of a periodic distribution T
       - scope: P5/11-rate-distortion
         meaning: 'the factor of the answer \hat x in one step of the iteration for the rate distortion function, as c_r(\hat x)'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the logarithmic capacity of a plane domain D with respect to the point a, as c_D(a)'
+        concept: logarithmic-capacity-point
   # D2 Combinatorics, Chapter 7
   - latex: '\operatorname{SEQ}(.)'
     meaning: the class SEQ(B) of the finite sequences of objects of a class B
@@ -6531,6 +6579,8 @@ symbols:
         concept: multiple-access-channel
       - scope: N23/09-bessel-functions
         meaning: 'the Wronskian f g'' - f'' g of two functions, as W(f, g)'
+      - scope: F13/08-fragments
+        meaning: 'the statement that the walk of Hardy from \hat{\omega}^a ends for each number, as W(a)'
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -6602,6 +6652,9 @@ symbols:
         meaning: 'the sum of the Möbius function \mu(n) over n at most x, as M(x)'
       - scope: N23/07-hypergeometric-functions
         meaning: 'the arithmetic-geometric mean of two positive numbers, as M(\alpha, \beta); with three arguments, the confluent function of Kummer, as M(a, c, z)'
+      - scope: A15/04-transfer
+        meaning: 'the Schur multiplier of a perfect group G, as M(G)'
+        concept: schur-multiplier
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -7130,6 +7183,8 @@ symbols:
         meaning: the sums of the Dirichlet and of the Neumann counting functions of the boxes, as N_D(lambda) and N_N(lambda)
       - scope: G17/07-amenability
         meaning: 'the points at a distance of at most m from a finite set F, as N_m(F)'
+      - scope: N15/10-stein-manifolds
+        meaning: 'the open box around a closed box K with sides that are longer by r in both directions, as N_r(K)'
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
@@ -8966,6 +9021,8 @@ symbols:
         meaning: 'the singular functions of an integral operator K, orthonormal with K e_n = s_n \tilde e_n'
       - scope: F14/12-deligne-theorem
         meaning: 'an idempotent of K[S_n] of rank 1 on the Specht module of \lambda, as e_\lambda'
+      - scope: F13/08-fragments
+        meaning: 'the towers of ordinals with e_0 = \omega and e_{n + 1} = \omega^{e_n}, as e_n'
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -9338,6 +9395,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: C9
         meaning: the challenger of a security game
+      - scope: F13/09-bounded-arithmetic
+        meaning: the functions that one gets from basic functions by composition and bounded recursion on notation
       - scope: P4/10-brownian-construction
         meaning: the σ-algebra of the coordinates on C[0, \infty)
       - scope: N13/03-hilbert-transform
@@ -10573,10 +10632,15 @@ symbols:
         meaning: the first cohomology H^1(D) of a divisor D on a compact Riemann surface, the Laurent tail divisors for D modulo those of the meromorphic functions; for the pair H^1(X; C), the cohomology of X
       - scope: A10
         meaning: 'the cohomology of degree i: of a cochain complex as H^i(C), of a space with values in a sheaf, and of a group with values in a module'
+      - scope: G14/01-sheaf-cohomology
+        meaning: 'the cohomology of degree i of a space with values in a sheaf, as H^i(X, \mathcal{F}), a module over the global functions if \mathcal{F} is a sheaf of modules'
+        concept: sheaf-cohomology
       - scope: N11
         meaning: the Sobolev space W^{k,2}(U) of an open set U
       - scope: N13
         meaning: the real Hardy space H^1(R^n), which consists of the sums of atoms
+      - scope: N15/10-stein-manifolds
+        meaning: 'the cohomology of a sheaf \mathcal{F} near a compact set K, as H^q(K, \mathcal{F}), the colimit of the groups H^q(U, \mathcal{F}) over the open sets U that contain K'
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -11077,6 +11141,9 @@ symbols:
   - latex: '\mathrm{Tr}_{\Sigma_n}'
     meaning: the codes of the true Sigma_n sentences
     volume: F5
+    local:
+      - scope: F13/08-fragments
+        meaning: 'the formula that says that a \Sigma_n formula with the code a is true under the assignment s, as \mathrm{Tr}_{\Sigma_n}(a, s)'
   # F5 Computability, Chapter 11
   - latex: '\deg_m(.)'
     meaning: the m-degree of a set A, the class of the sets B with B equiv_m A
@@ -11126,6 +11193,11 @@ symbols:
       - scope: N15/04-pseudoconvexity
         meaning: 'the plurisubharmonic hull of a compact set K in \Omega, as \hat K_\Omega^{\mathrm{psh}}'
         concept: plurisubharmonic-hull
+      - scope: A15/04-transfer
+        meaning: 'the group of the universal central extension of a perfect group G, as \hat G'
+        concept: universal-central-extension
+      - scope: N15/10-stein-manifolds
+        meaning: 'the holomorphically convex hull of a compact set K in a complex manifold X, as \hat K_X'
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -11141,6 +11213,8 @@ symbols:
         meaning: 'the module of Kähler differentials \Omega_{B/A} of an algebra, or the sheaf of differentials \Omega_{X/S} of a morphism of schemes'
       - scope: N15/05-l2-estimates
         meaning: 'the sublevel set of the points where an exhaustion function p is less than a, as \Omega_a'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the slice of an open set over the parameter t, as \Omega_t'
   # F5 Computability, Chapter 13
   - latex: 'x_{.}(.)'
     meaning: the Pell sequence x_n(a), with x_n(a) + y_n(a) sqrt(a^2 - 1) = (a + sqrt(a^2 - 1))^n
@@ -11283,6 +11357,8 @@ symbols:
         meaning: 'the hom object \mathcal{A}(a, b) of an enriched category \mathcal{A}'
       - scope: A15/02-p-groups
         meaning: 'the set of the abelian subgroups of P of the largest order'
+      - scope: A15/05-fusion
+        meaning: 'the abelian subgroups of a p-group P of the largest order, as \mathcal{A}(P)'
   - latex: '\mathcal{L}(.)'
     meaning: the Lagrange function of a problem with constraints, L(x, lambda, nu) = f(x) + sum of lambda_i g_i(x) + sum of nu_j h_j(x)
     concept: lagrange-function
@@ -11715,6 +11791,9 @@ symbols:
     local:
       - scope: N8/03-l2-theory
         meaning: the space of the trigonometric polynomials of degree at most N, as \mathcal{T}_N
+      - scope: G14/01-sheaf-cohomology
+        meaning: 'the torsor of the lifts of a section s along an epimorphism of sheaves, as \mathcal{T}_s'
+        concept: torsor-under-sheaf
       - scope: N24/12-numerical-methods
         meaning: 'the space of the trigonometric polynomials of degree n without sin nt'
   - latex: 'E^{(.)}'
@@ -12418,6 +12497,8 @@ symbols:
     local:
       - scope: G16/11-capacities-hofer
         meaning: 'the support function of the pentagon T, h_T(d) the largest value of the scalar product with d on T'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the changed function h, constant for large t'
   # P3 Probability Theory, Chapter 8, symbol tables
   - latex: 'D_\Lambda'
     meaning: the set of \theta with \Lambda(\theta) < \infty
@@ -17613,6 +17694,9 @@ symbols:
     meaning: 'the complete multipartite graph with r + 1 parts of size t, as K_{r+1}(t)'
     concept: complete-multipartite-graph
     volume: D7
+    local:
+      - scope: N15/11-bergman-kernel
+        meaning: 'the Bergman kernel of an open set, as K_\Omega(z, w), or with a weight, as K_\varphi(z, w)'
   - latex: 'K^{(.)}(.)'
     meaning: 'the complete k-partite k-uniform hypergraph with t vertices in each class, as K^{(k)}(t)'
     concept: complete-partite-hypergraph
@@ -17912,6 +17996,9 @@ symbols:
     local:
       - scope: N15/08-analytic-sets
         meaning: 'the ideal of the germs at x that vanish on an analytic set A near x, as \mathcal{I}(A_x)'
+      - scope: N15/12-ohsawa-takegoshi
+        meaning: 'the multiplier ideal sheaf of a plurisubharmonic function \varphi, as \mathcal{I}(\varphi)'
+        concept: multiplier-ideal-sheaf
   # D7 Extremal Combinatorics, Chapter 3
   - latex: '\mathbb{F}_p[\sqrt d]'
     meaning: 'the field with p^2 elements x + y \sqrt d, for an odd prime p and a number d that is not a square modulo p'
@@ -18097,6 +18184,9 @@ symbols:
   - latex: '\mathrm{Tr}'
     meaning: the set of the Gödel numbers of the true sentences of arithmetic
     volume: F9
+    local:
+      - scope: F13/08-fragments
+        meaning: 'the truth formula for the \Sigma_n and \Pi_n formulas of one level n, as \mathrm{Tr}(a, s)'
   - latex: '\mathbf{L}[.]'
     meaning: the smallest inner model N with A \cap N \in N, built with a set A as a predicate, as \mathbf{L}[A]
     concept: relative-constructibility
@@ -18438,6 +18528,9 @@ symbols:
     meaning: the short formula for all inputs of length n
     concept: cook-levin-theorem
     volume: D14
+    local:
+      - scope: F13/08-fragments
+        meaning: 'the set of all \Sigma_n and \Pi_n formulas, in negation normal form'
   - latex: '\varphi_x'
     meaning: the short formula for the input x
     concept: cook-levin-theorem
@@ -18478,6 +18571,8 @@ symbols:
     local:
       - scope: N15/04-pseudoconvexity
         meaning: 'the distance from z to the complement of \Omega, as d_\Omega(z)'
+      - scope: N15/11-bergman-kernel
+        meaning: 'the Bergman distance of two points, as d_\Omega(z, w)'
   - latex: '\sim_R'
     meaning: 'the relation between two string diagrams that differ by interchange moves and by the equations in a set R'
     concept: interchange-move
@@ -19971,6 +20066,149 @@ symbols:
     meaning: 'the equations of System T with induction, a theory without quantifiers'
     concept: system-t
     volume: F13
+  # F13 Proof Theory, Chapter 8
+  - latex: '\mathsf{I}\Sigma_n'
+    meaning: 'the theory with induction for the formulas of the class \Sigma_n'
+    concept: sigma-n-induction
+    volume: F13
+  - latex: '\mathsf{I}\Pi_n'
+    meaning: 'the theory with induction for the formulas of the class \Pi_n'
+    concept: sigma-n-induction
+    volume: F13
+  - latex: '\mathsf{L}\Sigma_n'
+    meaning: 'the theory with the least number principle for the formulas of the class \Sigma_n'
+    concept: least-number-principle-schema
+    volume: F13
+  - latex: '\mathsf{L}\Pi_n'
+    meaning: 'the theory with the least number principle for the formulas of the class \Pi_n'
+    concept: least-number-principle-schema
+    volume: F13
+  - latex: '\mathsf{B}\Sigma_n'
+    meaning: 'the theory with collection for the formulas of the class \Sigma_n'
+    concept: collection-schema
+    volume: F13
+  - latex: '\mathsf{B}\Pi_n'
+    meaning: 'the theory with collection for the formulas of the class \Pi_n'
+    concept: collection-schema
+    volume: F13
+  - latex: 'A_w'
+    meaning: 'the formula A with the bound w for its first block of quantifiers'
+    concept: collection-schema
+    volume: F13
+  - latex: '\Sigma_n^+'
+    meaning: 'the class \Sigma_n in the language with a sign for each primitive recursive function'
+    concept: sigma-n-induction
+    volume: F13
+  - latex: '\mathsf{I}\Sigma_n^+'
+    meaning: 'the theory \mathsf{I}\Sigma_n with a sign for each primitive recursive function'
+    concept: sigma-n-induction
+    volume: F13
+  - latex: '\operatorname{rk}_\Phi(.)'
+    meaning: 'the rank of a formula over a class \Phi of formulas, 0 for the members of \Phi, as \operatorname{rk}_\Phi(A)'
+    concept: free-cut
+    volume: F13
+  - latex: '\operatorname{val}(., .)'
+    meaning: 'the value of a term t under an assignment s of numbers to variables, as \operatorname{val}(t, s)'
+    volume: F13
+  - latex: '\operatorname{Sat}_0'
+    meaning: 'the relation of a bounded formula and an assignment that makes it true'
+    volume: F13
+  - latex: '\mathrm{Tr}_{\Pi_n}'
+    meaning: 'the formula that says that x is the code of a \Pi_n formula that is true under an assignment'
+    volume: F13
+  - latex: '\mathsf{J}(.)'
+    meaning: 'the name of a derivation that proves an induction step by step up to a number j, as \mathsf{J}(j)'
+    volume: F13
+  # F13 Proof Theory, Chapter 9
+  - latex: 'x \mathbin{\#} y'
+    meaning: 'the number 2^{|x| \cdot |y|}, where |x| is the number of binary digits of x'
+    concept: smash-function
+    volume: F13
+  - latex: '\mathsf{I}\Delta_0'
+    meaning: 'arithmetic with induction for bounded formulas'
+    concept: bounded-arithmetic
+    volume: F13
+  - latex: '\mathrm{sh}(., .)'
+    meaning: 'the number x without its last |z| binary digits, as \mathrm{sh}(x, z)'
+    concept: bounded-recursion-on-notation
+    volume: F13
+  - latex: '\mathrm{top}(., .)'
+    meaning: 'the number that the first u binary digits of x form, as \mathrm{top}(x, u)'
+    concept: polynomial-induction
+    volume: F13
+  - latex: '\mathsf{FP}'
+    meaning: 'the functions on the natural numbers that are computable in polynomial time'
+    concept: polynomial-time
+    volume: F13
+  - latex: '\Sigma^b_i'
+    meaning: 'the bounded formulas with at most i alternating quantifiers, the first one existential, before an open formula'
+    concept: bounded-arithmetic
+    volume: F13
+  - latex: '\Pi^b_i'
+    meaning: 'the bounded formulas with at most i alternating quantifiers, the first one universal, before an open formula'
+    concept: bounded-arithmetic
+    volume: F13
+  - latex: '\mathsf{BFP}'
+    meaning: 'the base theory of bounded arithmetic with a sign for each function in polynomial time'
+    concept: bounded-arithmetic
+    volume: F13
+  - latex: '\mathsf{S}^i_2'
+    meaning: 'the theory with polynomial induction for the formulas of the class \Sigma^b_i'
+    concept: polynomial-induction
+    volume: F13
+  - latex: '\mathsf{T}^i_2'
+    meaning: 'the theory with ordinary induction for the formulas of the class \Sigma^b_i'
+    concept: polynomial-induction
+    volume: F13
+  - latex: '\mathsf{S}_2'
+    meaning: 'the union of the theories \mathsf{S}^i_2'
+    concept: polynomial-induction
+    volume: F13
+  # F13 Proof Theory, Chapter 10
+  - latex: '\mathcal{L}_2'
+    meaning: 'the language of second-order arithmetic, with variables for numbers and variables for sets of numbers'
+    concept: second-order-arithmetic
+    volume: F13
+  - latex: '\mathsf{RCA}_0'
+    meaning: 'the base theory of second-order arithmetic, with induction for \Sigma^0_1 formulas and comprehension for \Delta^0_1 ones'
+    concept: recursive-comprehension
+    volume: F13
+  - latex: '\Sigma^0_n'
+    meaning: 'the formulas of second-order arithmetic with n blocks of quantifiers over numbers, the first one existential, set parameters, and no quantifier over sets'
+    concept: second-order-arithmetic
+    volume: F13
+  - latex: '\Pi^0_n'
+    meaning: 'the formulas of second-order arithmetic with n blocks of quantifiers over numbers, the first one universal, set parameters, and no quantifier over sets'
+    concept: second-order-arithmetic
+    volume: F13
+  - latex: '\mathrm{REC}'
+    meaning: 'the family of the computable sets of natural numbers'
+    concept: turing-ideal
+    volume: F13
+  - latex: '\mathsf{ACA}_0'
+    meaning: 'the theory \mathsf{RCA}_0 with arithmetical comprehension'
+    concept: arithmetical-comprehension
+    volume: F13
+  - latex: '\mathsf{WKL}_0'
+    meaning: 'the theory \mathsf{RCA}_0 with weak König''s lemma'
+    concept: weak-konig-lemma
+    volume: F13
+  - latex: 'I_\sigma'
+    meaning: 'the closed interval of a string \sigma of zeros and ones, by halves'
+    concept: weak-konig-lemma
+    volume: F13
+  - latex: 'J_\sigma'
+    meaning: 'the closed interval of a string \sigma of zeros and ones, by outer thirds'
+    concept: weak-konig-lemma
+    volume: F13
+  - latex: '\mathsf{ATR}_0'
+    meaning: 'the theory \mathsf{ACA}_0 with arithmetical transfinite recursion'
+    concept: second-order-arithmetic
+    volume: F13
+  - latex: '\Pi^1_1\text{-}\mathsf{CA}_0'
+    meaning: 'the theory \mathsf{ACA}_0 with comprehension for the \Pi^1_1 formulas'
+    concept: second-order-arithmetic
+    volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
     meaning: 'the set of the subsets of a set X with exactly k elements'
@@ -20815,3 +21053,95 @@ symbols:
   - latex: 'a^{\#}'
     meaning: 'the curve of a symbol a with jumps, closed by a segment at each jump'
     volume: N24
+  # A15 Finite Group Theory, Chapter 4
+  - latex: 'V_{. \to .}'
+    meaning: 'the transfer, a homomorphism from a group G to H/H'' for a subgroup H of finite index, as V_{G \to H}'
+    concept: transfer-homomorphism
+    volume: A15
+  - latex: 'O^p(.)'
+    meaning: 'the subgroup of a finite group G that the elements of order prime to p generate, as O^p(G)'
+    volume: A15
+  # N15 Several Complex Variables, Chapter 10
+  - latex: '\mathcal{E}^{p, q}'
+    meaning: 'the sheaf of the smooth forms of type (p, q) on a complex manifold'
+    volume: N15
+  - latex: '\Omega^p'
+    meaning: 'the sheaf of the holomorphic forms of degree p on a complex manifold'
+    volume: N15
+  - latex: 'H^{p, q}(X)'
+    meaning: 'the Dolbeault cohomology of a complex manifold X, the closed forms of type (p, q) modulo the exact ones for \bar\partial'
+    concept: dolbeault-cohomology
+    volume: N15
+  - latex: '\lvert s \rvert_\nu'
+    meaning: 'the size of a section s near K_\nu, by its coefficients for fixed generators'
+    volume: N15
+  - latex: '\mathcal{O}^\ast'
+    meaning: 'the sheaf of the holomorphic functions without zeros'
+    volume: N15
+  # N15 Several Complex Variables, Chapter 6
+  - latex: 'g_{ij}'
+    meaning: 'the holomorphic function on the overlap of two sets of a cover, the difference m_i - m_j or the quotient f_i / f_j of local data'
+    volume: N15
+  # A15 Finite Group Theory, Chapter 5
+  - latex: '\operatorname{Foc}_G(.)'
+    meaning: 'the focal subgroup of a Sylow p-subgroup P of G, generated by the elements x^{-1}y with x, y in P conjugate in G, as \operatorname{Foc}_G(P)'
+    concept: focal-subgroup
+    volume: A15
+  - latex: '\mathcal{F}_P(G)'
+    meaning: 'the fusion system of a finite group G on its Sylow p-subgroup P'
+    concept: fusion-system
+    volume: A15
+  - latex: '\operatorname{Hom}_{\mathcal{F}}(., .)'
+    meaning: 'the morphisms A \to B in a fusion system \mathcal{F}, injective homomorphisms, as \operatorname{Hom}_{\mathcal{F}}(A, B)'
+    concept: fusion-system
+    volume: A15
+  - latex: '\operatorname{Aut}_{\mathcal{F}}(.)'
+    meaning: 'the group of the morphisms A \to A in a fusion system \mathcal{F}, as \operatorname{Aut}_{\mathcal{F}}(A)'
+    concept: fusion-system
+    volume: A15
+  - latex: 'N_\varphi'
+    meaning: 'the largest subgroup of P to which a map \varphi in a fusion system can extend'
+    concept: fusion-system
+    volume: A15
+  # N15 Several Complex Variables, Chapter 12
+  - latex: '\Omega'''
+    meaning: 'the slice of an open set \Omega in C^n where the last coordinate is 0'
+    volume: N15
+  - latex: 'g_T'
+    meaning: 'the changed function g, constant for t at least T'
+    volume: N15
+  # N15 Several Complex Variables, Chapter 11
+  - latex: 'A^2(.)'
+    meaning: 'the space of the square integrable holomorphic functions on an open set, as A^2(\Omega), or with the weight e^{-\varphi}, as A^2(\Omega, \varphi)'
+    concept: bergman-space
+    volume: N15
+  - latex: 'k_\Omega'
+    meaning: 'the Bergman kernel on the diagonal, k_\Omega(z) = K_\Omega(z, z)'
+    concept: bergman-kernel
+    volume: N15
+  - latex: 'g_{j\bar k}'
+    meaning: 'the matrix of the Bergman metric, the mixed second derivatives of the logarithm of the kernel'
+    concept: bergman-metric
+    volume: N15
+  - latex: '\lvert v \rvert_z'
+    meaning: 'the length of a vector v at the point z in the Bergman metric'
+    concept: bergman-metric
+    volume: N15
+  - latex: 'G_\Omega'
+    meaning: 'the determinant of (g_{j\bar k}) divided by k_\Omega, an invariant of biholomorphic maps'
+    volume: N15
+  - latex: '\bar\partial_b'
+    meaning: 'the operator that \bar\partial gives on the functions and forms of a real hypersurface'
+    volume: N15
+  # G14 Cohomology of Schemes, Chapter 1
+  - latex: '\mathcal{C}^{.}(\mathcal{F})'
+    meaning: 'the terms of the Godement resolution of a sheaf \mathcal{F}; the first one is the sheaf of discontinuous sections, with the product of the stalks at the points of V as its sections over V'
+    concept: discontinuous-sections
+    volume: G14
+  - latex: 'j_!\mathcal{F}'
+    meaning: 'the extension by zero of a sheaf \mathcal{F} on an open set U, the sheaf on X with the stalks of \mathcal{F} at the points of U, and 0 elsewhere'
+    concept: extension-by-zero
+    volume: G14
+  - latex: '\mathcal{O}_X^\times'
+    meaning: 'the sheaf of the units of the structure sheaf of X, a sheaf of abelian groups with multiplication'
+    volume: G14

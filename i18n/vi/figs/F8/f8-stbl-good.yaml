@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-stbl-good.py in Vietnamese.
+'four classes of 10 vertices': 'bốn lớp, mỗi lớp 10 đỉnh'
+'half graph': 'nửa đồ thị'
+alt:
+  f8-stbl-good: "Hai bảng hình vuông. Bảng bên trái có bốn khối đầy, mỗi khối mười nhân mười ô, dọc theo đường chéo; riêng các ô nằm đúng trên đường chéo để trống, và mọi ô khác cũng để trống. Trong bảng bên phải, các ô phía trên đường chéo được tô đầy và tạo thành một bậc thang có độ dài bốn mươi."

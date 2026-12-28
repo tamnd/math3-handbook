@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-ipsp-hash.py in Vietnamese.
+'four words': 'bốn từ'
+'two words': 'hai từ'
+alt:
+  d14-ipsp-hash: "Hai hình. Mỗi hình có các từ xếp thành một hàng ở trên và một hàng gồm tám ô có tên từ 000 đến 111 ở dưới. Một mũi tên đi từ mỗi từ tới một ô. Ô 000 có khung đậm được tô màu. Hình bên trái có tên “bốn từ”: 000 đi tới 101, 001 tới 011, 010 tới 000, và 100 tới 110. Mũi tên từ 010 tới ô có khung đậm được tô màu. Hình bên phải có tên “hai từ”: 000 đi tới 101 và 001 tới 011, và không có mũi tên nào tới ô có khung đậm."

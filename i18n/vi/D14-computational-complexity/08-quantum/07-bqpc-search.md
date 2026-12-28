@@ -1,7 +1,7 @@
 ---
 title: "Giới hạn của phép tìm kiếm"
 source: content/D14-computational-complexity/08-quantum/07-bqpc-search.md
-source_hash: "dbd1c568"
+source_hash: "3744147d"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Cho $S \subseteq \{0, 1\}^n$ có $N \geq 1$ phần tử. Lấy một mạch hỏ
 2. Giả sử mạch chấp nhận với xác suất ít nhất là $\frac23$ với mỗi hàm có một dấu $x \in S$, và với xác suất không quá $\frac13$ với hàm không có dấu. Khi đó $T \geq \frac{1}{12} \sqrt N$.
 :::
 
-Đây là [[bbbv-theorem|**cận dưới lai cho tìm kiếm lượng tử**]] [@bennett1997a]. Ý tưởng là nhìn vào lần chạy không có dấu và hỏi mỗi câu hỏi nhìn vào vị trí $x$ bao nhiêu. Mọi vị trí dùng chung một vectơ có độ dài $1$ trong mỗi câu hỏi. Vậy có một vị trí mà lần chạy hầu như không nhìn vào, và một dấu tại vị trí này tạo ra ít khác biệt.
+Đây là **cận dưới lai cho tìm kiếm lượng tử** [@bennett1997a]. Ý tưởng là nhìn vào lần chạy không có dấu và hỏi mỗi câu hỏi nhìn vào vị trí $x$ bao nhiêu. Mọi vị trí dùng chung một vectơ có độ dài $1$ trong mỗi câu hỏi. Vậy có một vị trí mà lần chạy hầu như không nhìn vào, và một dấu tại vị trí này tạo ra ít khác biệt.
 
 ::: proof
 *Các trọng số.* Gọi $\lvert \varphi_i \rangle$ là trạng thái trước câu hỏi thứ $i$ trong lần chạy không có dấu. Gọi $w_i(x)$ là tổng bình phương các biên độ của nó ứng với các từ cơ sở hỏi $f(x)$ trong câu hỏi này, với chữ cái điều khiển $1$. Các phần ứng với các $x$ khác nhau không có từ chung, nên

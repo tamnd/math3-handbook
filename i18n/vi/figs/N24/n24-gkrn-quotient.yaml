@@ -1,0 +1,8 @@
+# The labels of figs/N24/n24-gkrn-quotient.py in Vietnamese.
+'index $-1$': 'chỉ số $-1$'
+'index $0$': 'chỉ số $0$'
+'index $1$': 'chỉ số $1$'
+'invertible': 'khả nghịch'
+'compact': 'compact'
+alt:
+  n24-gkrn-quotient: "Ở trên, một hình chữ nhật rộng biểu diễn các toán tử bị chặn, với ba dải thẳng đứng được ghi chỉ số -1, chỉ số 0 và chỉ số 1. Trong dải ở giữa, một băng lượn sóng chạy từ cạnh trái đến cạnh phải của dải, và băng này được ghi “khả nghịch”. Ở bên trái các dải có một đường thẳng đứng, được ghi “compact”. Ở dưới, một đường nằm ngang biểu diễn đại số Calkin, với ba đoạn nét đậm ở dưới ba dải và một điểm 0 ở dưới đường thẳng của các toán tử compact."

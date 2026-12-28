@@ -13,7 +13,7 @@ For a function $\alpha$ of class $C^1$ let
 $$ \delta \alpha = e^{\varphi} \, \partial (e^{-\varphi} \alpha) = \partial \alpha - (\partial \varphi) \, \alpha . $$ {#eq:dbar-delta-one}
 Let $v$ and $\alpha$ be of class $C^1$ on $D$, one of them with compact support. The integral of $\bar\partial(\bar\alpha \, v \, e^{-\varphi})$ is 0, and $\bar\partial(\bar\alpha \, e^{-\varphi})$ is the conjugate of $\partial(\alpha e^{-\varphi}) = e^{-\varphi} \delta \alpha$. So
 $$ (\alpha, \bar\partial v)_\varphi = - (\delta \alpha, v)_\varphi . $$ {#eq:dbar-parts-one}
-For $\varphi = \lvert z \rvert^2$ it is $- \delta \alpha = \bar z \alpha - \partial \alpha$. With $\alpha = 1$ and $v = \bar z$, which decay fast enough against the weight, both sides of @eq:dbar-parts-one are $\pi$: the left side is $\int e^{-\lvert z \rvert^2}$, and the right side is $\int \lvert z \rvert^2 e^{-\lvert z \rvert^2}$.
+For $\varphi = \lvert z \rvert^2$ it is $- \delta \alpha = \bar z \alpha - \partial \alpha$. With $\alpha = 1$ and $v = \bar z$, whose products with the weight decay fast enough, both sides of @eq:dbar-parts-one are $\pi$: the left side is $\int e^{-\lvert z \rvert^2}$, and the right side is $\int \lvert z \rvert^2 e^{-\lvert z \rvert^2}$.
 
 The operators $\delta$ and $\bar\partial$ do not commute. For $\alpha \in C^2(D)$ the product rule gives
 $$ \delta \bar\partial \alpha - \bar\partial \delta \alpha = - (\partial \varphi) \, \bar\partial \alpha + \bar\partial \big( (\partial \varphi) \, \alpha \big) = \varphi_{z \bar z} \, \alpha . $$ {#eq:dbar-commutator-one}

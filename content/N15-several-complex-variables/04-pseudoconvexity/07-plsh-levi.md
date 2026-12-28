@@ -77,7 +77,7 @@ For the ball $\lvert z \rvert < R$ take $\rho = \lvert z \rvert^2 - R^2$ with $L
 Let $\Omega$ have a boundary of class $C^2$ near $p \in \partial\Omega$. The point $p$ is *strongly pseudoconvex* if $L_\rho(p; w) > 0$ for all complex tangent vectors $w \ne 0$ at $p$. A **strongly pseudoconvex domain** is a bounded open set with a boundary of class $C^2$ such that all its boundary points are strongly pseudoconvex.
 :::
 
-By @lem:plsh-change this does not depend on $\rho$, and by @thm:plsh-levi a strongly pseudoconvex domain is pseudoconvex.
+By @lem:plsh-change this does not depend on $\rho$, and by @thm:plsh-levi a strongly pseudoconvex domain is pseudoconvex. If a pseudoconvex domain has a boundary of class $C^2$, then its boundary points that are not strongly pseudoconvex are called *weakly pseudoconvex*, or *weak points*.
 
 ::: lemma lem:plsh-strong (A strictly plurisubharmonic defining function) {lean="none: not in Mathlib"}
 Let $\Omega$ have a boundary of class $C^k$, $k \ge 2$.

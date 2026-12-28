@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-lvpb-oka.py in Vietnamese.
+'(a)~the $z$-plane': '(a)~mặt phẳng $z$'
+'(b)~the $w$-plane': '(b)~mặt phẳng $w$'
+alt:
+  n15-lvpb-oka: "Hai hình vẽ một mặt phẳng, mỗi hình có một hình vành khăn quanh 0 giữa các bán kính 0.75 và 1.25. Bên trái: hai mảnh đậm hơn của hình vành khăn ở phía trên và phía dưới trục thực, bên trái trục ảo. Mỗi mảnh chứa một điểm được đánh dấu. Bên phải: cũng hai mảnh đó, được dời sang phải 1 đơn vị, vẫn có các điểm được đánh dấu."

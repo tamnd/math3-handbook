@@ -17,9 +17,10 @@ while a(WINDOWS[-1][0]) - a(WINDOWS[-1][1]) >= Fraction(1, 10):
 assert WINDOWS == [(0, 1), (1, 3), (3, 7), (7, 15), (15, 31)]
 
 HI = 2.2
-ALT = ("The points of a sequence over the places 0 to 32. They fall in a straight line from 1 at the place 0 to 0 at the place 10, and "
-       "then they stay at 0. Below the axis are five horizontal bars one after the other, for the windows from 0 to 1, 1 to 3, 3 to 7, 7 to 15 "
-       "and 15 to 31. The first four bars are gray. The last bar is colored and has the word: calm.")
+ALT = ("The points of a sequence over the places 0 to 32. They fall in a straight line from 1 at the place 0 to "
+       "0 at the place 10, and then they stay at 0. Below the axis are five horizontal bars one after the other, "
+       "for the windows from 0 to 1, 1 to 3, 3 to 7, 7 to 15 and 15 to 31. The first four bars are gray, with "
+       "the words: falls by 0.1 or more. The last bar is colored and has the word: calm.")
 
 
 @figure("f13-dial-metastable", size=(FULL, HI), alt=ALT)

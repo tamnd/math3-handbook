@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.66pt" height="96.96pt" viewBox="0 0 358.66 96.96">
 <!-- figure n24-rhpr-dominant from figs/N24/n24-rhpr-dominant.py, function diagram; fig:rhpr-dominant -->
-<metadata id="m3-figure">{"name": "n24-rhpr-dominant", "source": "figs/N24/n24-rhpr-dominant.py", "function": "diagram", "labels": ["fig:rhpr-dominant"], "sha256": "3de673e38592d4f31b46d9ce6226d2cc0d983f28a92a89ee8fdc02cb0f926e0e", "alt": "Four boxes. Above on the left the equation a phi + b S phi = f. An arrow with the words Cauchy integral goes down to the jump problem (a + b) Phi plus - (a - b) Phi minus = f. An arrow with the words canonical solution X goes to the right to the function Phi with its limits. An arrow with the word difference goes up to phi = Phi plus - Phi minus."}</metadata>
+<metadata id="m3-figure">{"name": "n24-rhpr-dominant", "source": "figs/N24/n24-rhpr-dominant.py", "function": "diagram", "labels": ["fig:rhpr-dominant"], "sha256": "47c0c820b1fc58882a9ddb221b5d902615d5528a2721ffe0e0b83200433692bc", "alt": "Four boxes. Above on the left the equation a phi + b S phi = f. An arrow with the label Phi = C phi goes down to the jump problem (a + b) Phi plus - (a - b) Phi minus = f. An arrow with the label X goes to the right to the function Phi with its limits. An arrow with the word difference goes up to phi = Phi plus - Phi minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,17 @@
+# The labels of figs/F13/f13-barm-witness.py in Vietnamese.
+'rule': 'quy tắc'
+'functions': 'các hàm'
+'time': 'thời gian'
+'a witness': 'một nhân chứng'
+'the time': 'thời gian'
+'for the term $t$': 'cho hạng thức $t$'
+'a cut': 'một phép cắt'
+'the time for $f$': 'thời gian cho $f$'
+'plus the time for $g$': 'cộng thời gian cho $g$'
+'induction': 'quy nạp'
+'$|t|$ times the time': '$|t|$ lần thời gian'
+'for one step': 'cho một bước'
+'cut at $s$': 'cắt tại $s$'
+'one round for each digit of $t$': 'một vòng cho mỗi chữ số của $t$'
+alt:
+  f13-barm-witness: "Một bảng với ba hàng và các cột “quy tắc”, “các hàm” và “thời gian”. Hàng một: quy tắc đi từ B(t) đến “có v với B(v)”. Một mũi tên rời một hộp có hạng thức t. Thời gian của hàng này là thời gian cho hạng thức t. Hàng hai: phép cắt. Một mũi tên đi từ hộp f vào hộp g, và một mũi tên rời g. Thời gian của hàng này là thời gian cho f cộng thời gian cho g. Hàng ba: phép quy nạp từ một nửa của y đến y. Một mũi tên đi vào một hộp có chữ g, sau đó là một hộp thứ hai với dòng chữ “cắt tại s”, và một mũi tên rời hộp thứ hai. Một mũi tên đậm dẫn từ cuối, đi phía dưới cả hai hộp, trở lại chỗ bắt đầu, với dòng chữ “một vòng cho mỗi chữ số của t”. Thời gian của hàng này là |t| lần thời gian cho một bước."

@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-frag-ladder.py in Vietnamese.
+'induction, least number': 'quy nạp, số nhỏ nhất'
+'collection': 'thu thập'
+alt:
+  f13-frag-ladder: "Hai cột gồm các khung. Cột bên trái có tiêu đề “quy nạp, số nhỏ nhất” và ba khung, mỗi khung có bốn lý thuyết, lần lượt cho các số 2, 1 và 0 từ trên xuống dưới. Cột bên phải có tiêu đề “thu thập” và hai khung, mỗi khung có hai lý thuyết: khung trên có B Sigma 2 và B Pi 1, khung dưới có B Sigma 1 và B Pi 0. Độ cao của các khung này nằm giữa độ cao của các khung bên trái. Các mũi tên đi từ khung trên cùng bên trái đến khung trên bên phải, trở lại khung giữa bên trái, đến khung dưới bên phải, rồi đến khung cuối cùng bên trái. Các dấu chấm ở trên khung trên cùng cho thấy cái thang còn tiếp tục."

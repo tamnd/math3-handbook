@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-pcpg-rounds.py in Vietnamese.
+'gap': 'khoảng cách'
+'size': 'kích thước'
+'alphabet': 'bảng chữ cái'
+alt:
+  d14-pcpg-rounds: "Ba khung hình với các vòng từ 0 tới 10 trên trục hoành. Khung bên trái, tiêu đề “khoảng cách”: mười một điểm trên một đường thẳng đi lên theo thang lôgarit, từ một phần triệu ở vòng 0 tới hơn một phần nghìn một chút ở vòng 10. Khung ở giữa, tiêu đề “kích thước”: mười một điểm trên một đường thẳng đi lên theo thang lôgarit. Các vạch là 1, K mũ 5 và K mũ 10, nên mỗi vòng nhân kích thước với K, thừa số lớn nhất mà định lý cho phép. Khung bên phải, tiêu đề “bảng chữ cái”: một đường ở mức thấp tại mỗi số nguyên, và bên trong mỗi vòng thì nhảy lên rồi lại nhảy xuống. Mức thấp có vạch ghi 1024. Mức cao không ghi số, và độ cao không theo tỉ lệ."

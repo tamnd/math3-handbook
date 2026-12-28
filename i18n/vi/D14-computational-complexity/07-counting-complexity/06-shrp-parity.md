@@ -1,7 +1,7 @@
 ---
 title: "Lẻ và chẵn"
 source: content/D14-computational-complexity/07-counting-complexity/06-shrp-parity.md
-source_hash: "e5c682a7"
+source_hash: "5dbe2da8"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Chỉ lấy chữ số nhị phân cuối cùng của một số đếm. Câu hỏi “số chứng chỉ có lẻ không?” có những quy tắc tốt hơn câu hỏi “có một chứng chỉ không?”.
 
 ::: definition def:shrp-parity (Lớp ⊕P) {lean="none: Mathlib chưa có lớp nào gồm các hàm đếm"}
-[[parity-p-class|**Lớp ⊕P**]] là tập tất cả các tập $A \subseteq \{0, 1\}^*$ mà có một hàm $f \in \mathrm{\#P}$ sao cho $x \in A$ khi và chỉ khi $f(x)$ là số lẻ. Trong các công thức, ta viết $\mathrm{\oplus P}$.
+**Lớp ⊕P** là tập tất cả các tập $A \subseteq \{0, 1\}^*$ mà có một hàm $f \in \mathrm{\#P}$ sao cho $x \in A$ khi và chỉ khi $f(x)$ là số lẻ. Trong các công thức, ta viết $\mathrm{\oplus P}$.
 :::
 
 Vậy $\mathrm{P} \subseteq \mathrm{\oplus P}$: lấy $f(x) = 1$ với $x \in A$ và $f(x) = 0$ trong trường hợp còn lại. Theo @thm:shrp-sharp-sat, mỗi tập trong $\mathrm{\oplus P}$ quy dẫn được về tập các công thức 3-CNF có số phép gán thỏa mãn là số lẻ.

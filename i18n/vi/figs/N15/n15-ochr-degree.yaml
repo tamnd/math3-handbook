@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-ochr-degree.py in Vietnamese.
+'(a)~zeros over one point': '(a)~các không điểm trên một điểm'
+'(b)~degrees': '(b)~các bậc'
+alt:
+  n15-ochr-degree: "Hai hình. Bên trái, một đĩa D với một điểm c n có một vòng tròn nhỏ bao quanh và được tính hai lần, cùng với ba điểm khác. Bên phải, bốn thanh nằm ngang biểu diễn các bậc. Thanh thứ nhất có độ dài 5, gồm hai phần có độ dài 2 và 3. Thanh thứ hai có độ dài 1, thanh thứ ba và thanh thứ tư có độ dài 4."

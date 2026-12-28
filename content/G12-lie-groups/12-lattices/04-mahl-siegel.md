@@ -5,7 +5,7 @@ title: Siegel sets
 For $n = 2$ we know a set that meets almost each orbit once, up to the sign. For larger $n$ such a set is complicated. For a finite volume we need less: a set of finite measure that meets each orbit at least once. By @lem:mahl-count this is enough.
 
 ::: definition def:mahl-siegel-set (Siegel set)
-The [[siegel-set|**Siegel set**]] of $SL(n, \mathbb{R})$ is the set $\mathfrak{S}$ of the products $g = kan$ with $k \in K$, $a \in A$, $n \in N$ and
+The **Siegel set** of $SL(n, \mathbb{R})$ is the set $\mathfrak{S}$ of the products $g = kan$ with $k \in K$, $a \in A$, $n \in N$ and
 $$ \frac{a_i}{a_{i + 1}} \le \frac{2}{\sqrt3} \quad (1 \le i < n) , \qquad |n_{ij}| \le \frac12 \quad (i < j) . $$ {#eq:mahl-siegel-set}
 :::
 

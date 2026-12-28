@@ -5,7 +5,7 @@ title: Five states are enough
 A machine reads the letters of $x$ in a fixed order, some of them many times. Between two reads it keeps only a little information: one of $w$ states. How much can it compute for a constant $w$? With $w = 2$ it finds the parity. The majority seems to need a counter, and so about $\log n$ bits.
 
 ::: definition def:ckts-branching (Branching program) {lean="none: Mathlib has no branching programs"}
-A [[branching-program|**branching program**]] with $n$ inputs, *width* $w$ and *length* $\ell$ is a list of $\ell$ *instructions* $(v_t, g_t, h_t)$ with a set $F \subseteq \{1, \dots, w\}$. Here $v_t$ is one of the inputs $x_1, \dots, x_n$ or a constant, and $g_t$ and $h_t$ are functions from $\{1, \dots, w\}$ to itself. The program starts in the state $1$. In step $t$ it changes the state $a$ to $g_t(a)$ if $v_t = 1$, and to $h_t(a)$ if $v_t = 0$. It *accepts* $x$ if the state is in $F$ after the last step.
+A **branching program** with $n$ inputs, *width* $w$ and *length* $\ell$ is a list of $\ell$ *instructions* $(v_t, g_t, h_t)$ with a set $F \subseteq \{1, \dots, w\}$. Here $v_t$ is one of the inputs $x_1, \dots, x_n$ or a constant, and $g_t$ and $h_t$ are functions from $\{1, \dots, w\}$ to itself. The program starts in the state $1$. In step $t$ it changes the state $a$ to $g_t(a)$ if $v_t = 1$, and to $h_t(a)$ if $v_t = 0$. It *accepts* $x$ if the state is in $F$ after the last step.
 :::
 
 For the parity take $w = 2$, one instruction for each input, the exchange of $1$ and $2$ for $g_t$, the identity for $h_t$ and $F = \{2\}$.
@@ -41,7 +41,7 @@ A 5-cycle is an even permutation. So $p$, $q$ and all products are in the *alter
 Let $C$ be a circuit of depth $D$ in which no gate has the type $\oplus$ or $\leftrightarrow$. For each 5-cycle $\sigma$ there is a list of at most $4^D$ instructions with permutations in $A_5$ that computes $C$ with $\sigma$. In particular $C$ has a branching program of width $5$ and length at most $4^D$.
 :::
 
-This is [[barrington-theorem|**Barrington's theorem**]] [@barrington1989]. The width does not depend on the circuit.
+This is **Barrington's theorem** [@barrington1989]. The width does not depend on the circuit.
 
 ::: proof
 By induction on $D$ we prove the claim for all 5-cycles $\sigma$ at once, for a node of depth at most $D$.

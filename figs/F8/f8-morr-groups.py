@@ -13,8 +13,8 @@ for (r0, d0), (r1, d1), m in zip(CHAIN, CHAIN[1:], INDEX):
     assert (r1, d1) < (r0, d0)
     assert (r1 < r0) if m is None else (r1 == r0 and d0 == m * d1)
 
-ALT = ("Five nested boxes. From the outside to the inside they have the labels (2, 1), (1, 6), (1, 3), (1, 1) and "
-       "(0, 1), the pairs of rank and degree. The inner box is a dot.")
+ALT = ("Four nested boxes and a dot inside them. From the outside to the inside they have the labels (2, 1), (1, 6), (1, 3), (1, 1) and "
+       "(0, 1), the pairs of rank and degree.")
 
 
 @figure("f8-morr-groups", size=(FULL * 0.8, 2.3), alt=ALT)

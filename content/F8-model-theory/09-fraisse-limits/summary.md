@@ -2,13 +2,13 @@
 title: Summary
 ---
 
-- The age of a structure is the class of its finitely generated substructures (@def:frai-age). A countable class with the hereditary and the joint embedding property is the age of a countable structure (@thm:frai-age).
+- The age of a structure is the class of its finitely generated substructures (@def:frai-age). A class with countably many isomorphism types and with the hereditary and the joint embedding property is the age of a countable structure (@thm:frai-age).
 - A Fraïssé class also has the amalgamation property (@def:frai-amalgamation). It is the age of exactly one countable ultrahomogeneous structure, its Fraïssé limit (@thm:frai-fraisse). Ultrahomogeneous means the extension property (@lem:frai-extension-homogeneous).
 - Limits: $\mathbb{Q}$, the random graph, the Henson graphs (@prop:frai-henson), a universal partial order, the atomless Boolean algebra, an infinite vector space over a finite field. Forests have no amalgamation (@prop:frai-forests).
-- In a finite language of relations, the theory of a limit is complete, $\aleph_0$-categorical, and eliminates quantifiers (@thm:frai-theory).
+- In a finite language of relations, the theory of a limit is complete and eliminates quantifiers, and it is $\aleph_0$-categorical if the limit is infinite (@thm:frai-theory).
 - The random graph is the countable graph with the extension property (@def:frai-extension-property, @thm:frai-random-graph). The digits graph is a copy (@prop:frai-digits), and so is one part of each finite cut (@prop:frai-pieces).
 - A count (@lem:frai-count) gives the zero-one law: a sentence on graphs is true in almost all finite graphs if and only if it is true in $\mathfrak{R}$, and otherwise in almost none (@thm:frai-zero-one). So $\mathfrak{R}$ is pseudofinite (@cor:frai-pseudofinite), and "even" is not first-order (@ex:frai-even).
-- Orbits of the automorphism group of a limit are the quantifier-free types (@prop:frai-orbits). Automorphisms of $\mathbb{Q}$ are explicit (@prop:frai-extend-automorphism). The countable homogeneous graphs are known (@thm:frai-lachlan-woodrow), and extreme amenability matches the Ramsey property (@thm:frai-kpt).
+- Orbits of the automorphism group of a limit are the quantifier-free types (@prop:frai-orbits). Automorphisms of $\mathbb{Q}$ are explicit (@prop:frai-extend-automorphism). The countable ultrahomogeneous graphs are known (@thm:frai-lachlan-woodrow), and extreme amenability matches the Ramsey property (@thm:frai-kpt).
 - A search finds the smallest witnesses in the digits graph (@alg:frai-witness), and Paley graphs satisfy the extension axioms for small sets.
 
 ## Symbols

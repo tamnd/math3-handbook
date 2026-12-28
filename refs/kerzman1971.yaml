@@ -1,0 +1,11 @@
+key: kerzman1971
+type: article
+authors: [Norberto Kerzman]
+title: "The Bergman kernel function. Differentiability at the boundary"
+journal: Mathematische Annalen
+volume: 195
+year: 1971
+pages: 149-158
+doi: 10.1007/BF01419622
+open: false
+note: Shows with the theory of Kohn that the kernel of a smooth strongly pseudoconvex domain is smooth up to the boundary if the second point is fixed inside.

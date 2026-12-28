@@ -7,7 +7,7 @@ For time, the best known way to replace guesses by a deterministic machine costs
 ::: theorem thm:spcx-savitch (Savitch) {lean="none: Mathlib has no space classes"}
 Let $S$ be space-constructible with $S(n) \geq \log n$. Then
 $$ \mathrm{NSPACE}(S) \subseteq \mathrm{SPACE}(S^2) . $$
-This is [[savitch-theorem|**Savitch's theorem**]].
+This is **Savitch's theorem**.
 :::
 
 The proof runs the maze method on the graph of configurations. This graph is too large for the memory, but its edges can be computed.

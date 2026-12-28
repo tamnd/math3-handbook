@@ -4,7 +4,7 @@ title: Circuits of gates
 
 ## Gates
 
-A [[quantum-gate|**quantum gate**]] on $k$ qubits is an orthogonal matrix with $2^k$ rows. We can apply it to $k$ chosen qubits of a state of $m$ qubits. Each value of the other $m - k$ letters has a vector of $2^k$ amplitudes, and we multiply each of these vectors with the matrix. This keeps the sum of the squares. So states go to states.
+A **quantum gate** on $k$ qubits is an orthogonal matrix with $2^k$ rows. We can apply it to $k$ chosen qubits of a state of $m$ qubits. Each value of the other $m - k$ letters has a vector of $2^k$ amplitudes, and we multiply each of these vectors with the matrix. This keeps the sum of the squares. So states go to states.
 
 We use these gates, where $a, b, c \in \{0, 1\}$ and $\oplus$ is the sum modulo $2$.
 
@@ -29,7 +29,7 @@ Here $I_6$ has six rows, for the words with $ab = 0$.
 A Toffoli gate with a first qubit $1$ is a controlled NOT, and with two first qubits $1$ it is $X$. But $T \lvert 000 \rangle = \lvert 000 \rangle$: Toffoli gates never make a $1$ from zeros. So our circuits get two qubits that start as $1$. From them a Toffoli gate makes further ones on qubits that start as $0$.
 
 ::: definition def:bqpc-circuit (Quantum circuit) {lean="none: Mathlib has no quantum circuits"}
-A [[quantum-circuit|**quantum circuit**]] on $m$ qubits is a finite sequence of gates, each with a list of the different qubits to which we apply it. If nothing else is said, each gate is a Hadamard gate or a Toffoli gate. The *size* is the number of gates.
+A **quantum circuit** on $m$ qubits is a finite sequence of gates, each with a list of the different qubits to which we apply it. If nothing else is said, each gate is a Hadamard gate or a Toffoli gate. The *size* is the number of gates.
 :::
 
 For the linear map of a circuit $Q$ we also write $Q$. If we apply the inverse gates in the opposite order, we get the inverse map $Q^{-1}$. For Hadamard and Toffoli gates this is the same list of gates, read from the end.

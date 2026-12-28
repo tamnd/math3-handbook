@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-inap-set-system.py in Vietnamese.
+alt:
+  d14-inap-set-system: "Hai bảng có tám cột cho các điểm từ 000 đến 111. Một ô được tô màu nếu tập của hàng chứa điểm của cột. Bên trái: hàng C1 có bốn ô cuối được tô màu và hàng phần bù của C1 có bốn ô đầu được tô màu, nên mỗi cột có một ô được tô màu. Bên phải: hàng C1 có bốn ô cuối được tô màu, hàng phần bù của C2 có các ô 000, 001, 100 và 101, và hàng C3 có các ô 001, 011, 101 và 111. Cột 010 không có ô nào được tô màu. Cột này có một khung đậm."

@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-inap-walk.py in Vietnamese.
+'$\text{bound}$': '$\text{cận}$'
+'$\text{walk}$': '$\text{hành trình}$'
+'$\text{independent}$': '$\text{độc lập}$'
+alt:
+  d14-inap-walk: "Bên trái: chín điểm xếp thành một hình vuông với các tọa độ x và y từ 0 đến 2. Các đường màu xám nối các điểm thuộc cùng một hàng hoặc cùng một cột. Bốn điểm có x và y bằng 1 hoặc 2 nằm trong một hình vuông được tô với chữ S. Ba mũi tên đậm đi vòng trong hình vuông này, từ (1, 1) tới (2, 1), (2, 2) và (1, 2). Bên phải: một biểu đồ theo số bước t từ 0 đến 3. Ba đường đi xuống bắt đầu tại cùng một điểm ở 0.44. Đường trên có nhãn “cận” và kết thúc ở 0.20, đường giữa có nhãn “hành trình” và kết thúc ở 0.11, và đường dưới có nhãn “độc lập”, ứng với các đỉnh độc lập, và kết thúc ở 0.04."

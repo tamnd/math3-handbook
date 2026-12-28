@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-dbar-cutoffs.py in Vietnamese.
+'(a)~the functions': '(a)~các hàm'
+'(b)~the squares of their slopes and a bound': '(b)~bình phương hệ số góc và một cận'
+alt:
+  n15-dbar-cutoffs: "Hai đồ thị trên khoảng từ 0 đến 1, với một đường nét đứt tại 1. Bên trái: ba đường cong bắt đầu ở độ cao 1 và lần lượt đi xuống 0. Đường cong đi xuống càng muộn thì càng dốc. Bên phải: ba cái bướu, càng về bên phải càng cao và càng hẹp. Một đường cong nằm phía trên cả ba. Đường cong này thấp và không đổi trên một đoạn được đánh dấu K ở cạnh 0, rồi đi lên đến mép trên của đồ thị."

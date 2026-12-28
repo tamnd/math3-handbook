@@ -8,7 +8,7 @@ Hartogs found in 1906 that some domains have no function that stops at the bound
 
 The survey of Merker and Porten calls the step from $K$ to the hull by Cauchy's estimates, as in @lem:dhol-radius, the argument of Cartan and Thullen [@merkerporten2006].
 
-The same history describes the idea behind @prop:dhol-oka-map: embed a domain into a polydisc of higher dimension, extend the problem to the polydisc, and solve it there. Oka used this in his first papers.
+The chronicle of Noguchi also describes the idea behind @prop:dhol-oka-map: embed a domain into a polydisc of higher dimension, extend the problem to the polydisc, and solve it there [@noguchi2018]. Oka used this in his first papers.
 
 ## Where it goes
 

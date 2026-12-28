@@ -1,7 +1,7 @@
 ---
 title: "Ít câu hỏi"
 source: content/D14-computational-complexity/04-polynomial-hierarchy/05-phie-few-questions.md
-source_hash: "79707716"
+source_hash: "302dbefe"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Câu hỏi “có phải $\alpha(G) = k$?” của @sec:phie-opening ghép một
 Lớp $\mathrm{DP}$ gồm các tập $L_1 \cap L_2$ với $L_1 \in \mathrm{NP}$ và $L_2 \in \mathrm{coNP}$.
 :::
 
-Đây là [[complexity-class-dp|**lớp DP**]]. Lớp này chứa mọi tập của $\mathrm{NP}$ và của $\mathrm{coNP}$, vì $L_2$ hoặc $L_1$ có thể là tập mọi từ. Một máy đặt một câu hỏi cho $L_1$ và một câu hỏi cho phần bù của $L_2$, nên $\mathrm{DP} \subseteq \mathrm{P}^{\mathrm{NP}}$.
+Đây là **lớp DP**. Lớp này chứa mọi tập của $\mathrm{NP}$ và của $\mathrm{coNP}$, vì $L_2$ hoặc $L_1$ có thể là tập mọi từ. Một máy đặt một câu hỏi cho $L_1$ và một câu hỏi cho phần bù của $L_2$, nên $\mathrm{DP} \subseteq \mathrm{P}^{\mathrm{NP}}$.
 
 ::: pitfall pit:phie-dp (DP không phải là giao của NP và coNP)
 Một tập của $\mathrm{NP} \cap \mathrm{coNP}$ thuộc cả hai lớp. Một tập của $\mathrm{DP}$ là giao của một tập thuộc $\mathrm{NP}$ và một tập thuộc $\mathrm{coNP}$. Vì $\mathrm{NP} \subseteq \mathrm{DP}$, hai lớp $\mathrm{DP}$ và $\mathrm{NP} \cap \mathrm{coNP}$ bằng nhau khi và chỉ khi $\mathrm{NP} = \mathrm{coNP}$.

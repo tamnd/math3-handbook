@@ -1,0 +1,3 @@
+# The alt text of figs/N15/n15-otex-cusp.py in Vietnamese.
+alt:
+  n15-otex-cusp: "Một đồ thị có trục ngang là số k các lớp vỏ từ 1 đến 6 và trục đứng là tỉ số từ 0 đến 12. Cả ba dãy điểm đều bắt đầu ở 1. Các điểm ứng với c = 1 luôn ở ngay phía trên 1. Các điểm ứng với c = 5/3 nằm trên một đường thẳng, với độ cao k. Các điểm ứng với c = 1.8 đi lên càng lúc càng nhanh và đạt đến khoảng 11 tại k = 4."

@@ -7058,10 +7058,10 @@
 - id: multi-prover-interactive-proof
   term:
     en: multi-prover interactive proof
-    vi: chứng minh tương tác nhiều người chứng minh
+    vi: chứng minh tương tác nhiều bên chứng minh
   forms:
     en: [multi-prover interactive proofs]
-    vi: [các chứng minh tương tác nhiều người chứng minh]
+    vi: [các chứng minh tương tác nhiều bên chứng minh]
   home: D14/10-interactive-proofs/09-ipsp-many-provers
   prerequisites: [complexity-class-ip]
 - id: pcp-verifier

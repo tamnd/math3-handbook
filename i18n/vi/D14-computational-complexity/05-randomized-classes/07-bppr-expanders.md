@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị giãn nở"
 source: content/D14-computational-complexity/05-randomized-classes/07-bppr-expanders.md
-source_hash: "c6c6369c"
+source_hash: "1c6f3b2c"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Khe $1 - \frac{\lambda(G)}{d}$ có thể rất nhỏ, như với một chu trình dài. Những đồ thị nào có khe lớn? Đồ thị đầy đủ có thêm một khuyên tại mỗi đỉnh có $A(u, v) = 1$ với mọi $u$ và $v$, và mọi trị riêng khác với trị riêng thứ nhất đều là $0$. Nhưng bậc của đồ thị này là $n$. Ta muốn có cả hai: một khe không tiến tới $0$, và một bậc không tăng.
 
 ::: definition def:bppr-expander (Đồ thị giãn nở) {lean="none: Mathlib có đồ thị chính quy, nhưng chưa có khái niệm này"}
-Cho $G$ là một đồ thị $d$-chính quy. Số $\lambda(G) / d$ là [[spectral-expansion|**độ giãn nở phổ**]] của $G$. Xét một dãy các đồ thị $d$-chính quy, với cùng một $d$ cho mọi đồ thị, mà các số đỉnh không bị chặn. Dãy này là một họ các [[expander-graph|**đồ thị giãn nở**]] nếu có một số $\sigma < 1$ với $\lambda(G) / d \leq \sigma$ cho mỗi đồ thị $G$ của dãy.
+Cho $G$ là một đồ thị $d$-chính quy. Số $\lambda(G) / d$ là **độ giãn nở phổ** của $G$. Xét một dãy các đồ thị $d$-chính quy, với cùng một $d$ cho mọi đồ thị, mà các số đỉnh không bị chặn. Dãy này là một họ các **đồ thị giãn nở** nếu có một số $\sigma < 1$ với $\lambda(G) / d \leq \sigma$ cho mỗi đồ thị $G$ của dãy.
 :::
 
 Một độ giãn nở phổ *nhỏ* là tốt. Theo @lem:bppr-converge, một hành trình trong một đồ thị như vậy gần với phân phối đều sau $O(\log n)$ bước, chứ không phải sau $n^2$ bước như trên một chu trình. Không đồ thị liên thông nào có thể tốt hơn về cỡ: với bậc $d$, một hành trình gồm $t$ bước tới được không quá $(d + 1)^t$ đỉnh.
@@ -25,7 +25,7 @@ Cho $G$ là một đồ thị $d$-chính quy có $n$ đỉnh, và đặt $\lambd
 $$ \Bigl| e(S, T) - \frac{d \, |S| \, |T|}{n} \Bigr| \leq \lambda \sqrt{ |S| \, |T| \Bigl( 1 - \frac{|S|}{n} \Bigr) \Bigl( 1 - \frac{|T|}{n} \Bigr) } \leq \lambda \sqrt{|S| \, |T|} . $$
 :::
 
-Đây là [[expander-mixing-lemma|**bổ đề trộn của đồ thị giãn nở**]]. Ý tưởng: tách vectơ của mỗi tập thành trung bình của vectơ đó và một phần trực giao với các vectơ hằng.
+Đây là **bổ đề trộn của đồ thị giãn nở**. Ý tưởng: tách vectơ của mỗi tập thành trung bình của vectơ đó và một phần trực giao với các vectơ hằng.
 
 ::: proof
 Gọi $\mathbf{1}_S$ là vectơ có $1$ tại các đỉnh của $S$ và $0$ tại mọi đỉnh khác, và viết $\mathbf{1}_S = \frac{|S|}{n} \mathbf{1} + f$ và $\mathbf{1}_T = \frac{|T|}{n} \mathbf{1} + g$. Khi đó $f$ và $g$ trực giao với $\mathbf{1}$, và

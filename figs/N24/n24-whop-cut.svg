@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358pt" height="169.23pt" viewBox="0 0 358 169.23">
 <!-- figure n24-whop-cut from figs/N24/n24-whop-cut.py, function cut; fig:whop-cut -->
-<metadata id="m3-figure">{"name": "n24-whop-cut", "source": "figs/N24/n24-whop-cut.py", "function": "cut", "labels": ["fig:whop-cut"], "sha256": "c289c5ff1a5bc0d76bbcdaf3b8382d65a1e659fdad8cb1709113684fdf22ed45", "alt": "Two panels over x from 0 to 8. Left, three thin arches start between the heights 1.5 and 2 at x = 0 and end at the same height at x = 2, 4 and 8. The longer the interval, the closer is the first part of the arch to a thick curve that rises from 2 to 4. Right, three thin curves start at the heights 5, 9 and 17 and decrease. The curve for a larger T is higher everywhere."}</metadata>
+<metadata id="m3-figure">{"name": "n24-whop-cut", "source": "figs/N24/n24-whop-cut.py", "function": "cut", "labels": ["fig:whop-cut"], "sha256": "5ea0f682300144b87280d12a134309579e2c7e1665a6d4c35be89ea7ee9ee27d", "alt": "Two panels, left over x from 0 to 8 and right over x from 0 to 5. Left, three thin arches start between the heights 1.5 and 2 at x = 0 and end at the same height at x = 2, 4 and 8. The longer the interval, the closer is the first part of the arch to a thick curve that rises from 2 to 4. Right, three thin curves start at the heights 5, 9 and 17 and decrease. The curve for a larger T is higher everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

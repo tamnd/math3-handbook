@@ -1,7 +1,7 @@
 ---
 title: "Định lý Toda"
 source: content/D14-computational-complexity/07-counting-complexity/07-shrp-toda.md
-source_hash: "e74164e3"
+source_hash: "04e671b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trong @sec:shrp-parity, một tập thuộc hệ phân cấp đã trở thành m
 Ta có $\mathrm{PH} \subseteq \mathrm{P}^{\mathrm{\#P}}$. Với mỗi $A \in \mathrm{PH}$, có một hàm $G \in \mathrm{\#P}$ sao cho một máy tất định quyết định trong thời gian đa thức xem $x \in A$ hay không, chỉ với một câu hỏi $G(x)$.
 :::
 
-Đây là [[toda-theorem|**định lý Toda**]]. Chứng minh có bốn bước.
+Đây là **định lý Toda**. Chứng minh có bốn bước.
 
 1. Theo @thm:shrp-ph-parity, có một hàm $f \in \mathrm{\#P}$ sao cho $f(\langle x, w \rangle)$ lẻ với phần lớn các từ $w$ gồm các kết quả tung nếu $x \in A$, và chỉ với một số ít $w$ nếu $x \notin A$.
 2. Ta muốn biết số $N$ các từ $w$ có giá trị lẻ. Tổng của tất cả các giá trị không cho thấy số này, vì ta chỉ biết mỗi giá trị theo môđun $2$.

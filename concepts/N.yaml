@@ -16973,7 +16973,7 @@
     vi: miền Hartogs của một hàm
   forms:
     en: [Hartogs domain of the function]
-    vi: []
+    vi: [miền Hartogs của hàm]
   home: N15/04-pseudoconvexity/08-plsh-tubes
   prerequisites: [pseudoconvex-domain, reinhardt-domain]
   mathlib: none
@@ -17085,4 +17085,282 @@
     vi: []
   home: N15/09-coherent-sheaves/06-ochr-spaces
   prerequisites: [ideal-sheaf-analytic-set, coherent-analytic-sheaf]
+  mathlib: none
+- id: complex-manifold
+  term:
+    en: complex manifold
+    vi: đa tạp phức
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/02-stei-manifolds
+  prerequisites: [smooth-manifold, biholomorphic-domains]
+  mathlib: none
+- id: stein-manifold
+  term:
+    en: Stein manifold
+    vi: đa tạp Stein
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/03-stei-stein
+  prerequisites: [complex-manifold, holomorphically-convex-domain]
+  mathlib: none
+- id: dolbeault-cohomology
+  term:
+    en: Dolbeault cohomology
+    vi: đối đồng điều Dolbeault
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/04-stei-dolbeault
+  prerequisites: [complex-manifold, form-of-type-pq]
+  mathlib: none
+- id: cartan-lemma-matrices
+  term:
+    en: Cartan's lemma on holomorphic matrices
+    vi: bổ đề Cartan về ma trận chỉnh hình
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/05-stei-matrices
+  prerequisites: [holomorphic-function-several]
+  mathlib: none
+- id: cartan-theorem-a
+  term:
+    en: Cartan's theorem A
+    vi: định lý A của Cartan
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/07-stei-theorem-b
+  prerequisites: [stein-manifold, coherent-analytic-sheaf]
+  mathlib: none
+- id: cartan-theorem-b
+  term:
+    en: Cartan's theorem B
+    vi: định lý B của Cartan
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/07-stei-theorem-b
+  prerequisites: [stein-manifold, coherent-analytic-sheaf]
+  mathlib: none
+- id: oka-principle
+  term:
+    en: Oka principle
+    vi: nguyên lý Oka
+  forms:
+    en: []
+    vi: []
+  home: N15/10-stein-manifolds/09-stei-further
+  prerequisites: [stein-manifold]
+- id: levi-problem
+  term:
+    en: Levi problem
+    vi: bài toán Levi
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/01-lvpb-opening
+  prerequisites: [pseudoconvex-domain, domain-of-holomorphy, levi-form]
+  mathlib: none
+- id: behnke-stein-theorem-union
+  term:
+    en: Behnke-Stein theorem on unions
+    vi: định lý Behnke-Stein về hợp tăng
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/04-lvpb-consequences
+  prerequisites: [levi-problem, domain-of-holomorphy]
+  mathlib: none
+- id: oka-weil-theorem
+  term:
+    en: Oka-Weil theorem
+    vi: định lý Oka-Weil
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/05-lvpb-runge
+  prerequisites: [polynomially-convex-set, hormander-l2-theorem]
+  mathlib: none
+- id: runge-pair
+  term:
+    en: Runge pair of domains
+    vi: cặp miền Runge
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/05-lvpb-runge
+  prerequisites: [holomorphically-convex-hull, oka-weil-theorem]
+  mathlib: none
+- id: cousin-problem-first
+  term:
+    en: first Cousin problem
+    vi: bài toán Cousin thứ nhất
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/06-lvpb-cousin
+  prerequisites: [meromorphic-function, smooth-partition-of-unity, dbar-equation]
+  mathlib: none
+- id: cousin-problem-second
+  term:
+    en: second Cousin problem
+    vi: bài toán Cousin thứ hai
+  forms:
+    en: []
+    vi: []
+  home: N15/06-levi-problem/07-lvpb-cousin-two
+  prerequisites: [cousin-problem-first]
+  mathlib: none
+- id: logarithmic-capacity-point
+  term:
+    en: logarithmic capacity with respect to a point
+    vi: dung lượng lôgarit đối với một điểm
+  forms:
+    en: [capacity with respect to a point]
+    vi: []
+  home: N15/12-ohsawa-takegoshi/02-otex-statement
+  prerequisites: [greens-function, subharmonic-function]
+  mathlib: none
+- id: ohsawa-takegoshi-theorem
+  term:
+    en: Ohsawa-Takegoshi theorem
+    vi: định lý Ohsawa-Takegoshi
+  forms:
+    en: []
+    vi: []
+  home: N15/12-ohsawa-takegoshi/02-otex-statement
+  prerequisites: [logarithmic-capacity-point, hormander-l2-theorem, pseudoconvex-domain]
+  mathlib: none
+- id: suita-conjecture
+  term:
+    en: Suita conjecture
+    vi: giả thuyết Suita
+  forms:
+    en: ["Suita's conjecture"]
+    vi: []
+  home: N15/12-ohsawa-takegoshi/06-otex-suita
+  prerequisites: [ohsawa-takegoshi-theorem, logarithmic-capacity-point]
+  mathlib: none
+- id: lelong-number
+  term:
+    en: Lelong number
+    vi: số Lelong
+  forms:
+    en: [Lelong numbers]
+    vi: []
+  home: N15/12-ohsawa-takegoshi/07-otex-siu
+  prerequisites: [plurisubharmonic-function]
+  mathlib: none
+- id: demailly-approximation
+  term:
+    en: Demailly's approximation
+    vi: xấp xỉ Demailly
+  forms:
+    en: []
+    vi: []
+  home: N15/12-ohsawa-takegoshi/07-otex-siu
+  prerequisites: [ohsawa-takegoshi-theorem, plurisubharmonic-function]
+  mathlib: none
+- id: siu-semicontinuity-theorem
+  term:
+    en: Siu's semicontinuity theorem
+    vi: định lý nửa liên tục Siu
+  forms:
+    en: []
+    vi: []
+  home: N15/12-ohsawa-takegoshi/07-otex-siu
+  prerequisites: [lelong-number, demailly-approximation, complex-analytic-set]
+  mathlib: none
+- id: multiplier-ideal-sheaf
+  term:
+    en: multiplier ideal sheaf
+    vi: bó iđêan nhân tử
+  forms:
+    en: [multiplier ideal sheaves]
+    vi: []
+  home: N15/12-ohsawa-takegoshi/08-otex-multiplier
+  prerequisites: [plurisubharmonic-function, coherent-analytic-sheaf, hormander-l2-theorem]
+- id: bergman-space
+  term:
+    en: Bergman space
+    vi: không gian Bergman
+  forms:
+    en: []
+    vi: []
+  home: N15/11-bergman-kernel/02-berg-kernel
+  prerequisites: [holomorphic-function-several, lp-space, hilbert-space]
+  mathlib: none
+- id: bergman-kernel
+  term:
+    en: Bergman kernel
+    vi: nhân Bergman
+  forms:
+    en: [Bergman kernels]
+    vi: []
+  home: N15/11-bergman-kernel/02-berg-kernel
+  prerequisites: [bergman-space, riesz-frechet-theorem, complete-orthonormal-system]
+  mathlib: none
+- id: bergman-projection
+  term:
+    en: Bergman projection
+    vi: phép chiếu Bergman
+  forms:
+    en: []
+    vi: []
+  home: N15/11-bergman-kernel/02-berg-kernel
+  prerequisites: [bergman-space, orthogonal-projection]
+  mathlib: none
+- id: bergman-metric
+  term:
+    en: Bergman metric
+    vi: mêtric Bergman
+  forms:
+    en: []
+    vi: []
+  home: N15/11-bergman-kernel/04-berg-metric
+  prerequisites: [bergman-kernel, biholomorphic-domains, levi-form]
+  mathlib: none
+- id: cr-hypersurface
+  term:
+    en: real hypersurface with its CR structure
+    vi: siêu mặt thực với cấu trúc CR
+  forms:
+    en: []
+    vi: []
+  home: N15/11-bergman-kernel/06-berg-hypersurface
+  prerequisites: [defining-function-boundary, levi-form]
+  mathlib: none
+- id: cr-function
+  term:
+    en: CR function
+    vi: hàm CR
+  forms:
+    en: [CR functions]
+    vi: []
+  home: N15/11-bergman-kernel/06-berg-hypersurface
+  prerequisites: [cr-hypersurface, tangential-cauchy-riemann]
+  mathlib: none
+- id: tangential-cauchy-riemann
+  term:
+    en: tangential Cauchy-Riemann equations
+    vi: phương trình Cauchy-Riemann tiếp xúc
+  forms:
+    en: []
+    vi: []
+  home: N15/11-bergman-kernel/06-berg-hypersurface
+  prerequisites: [cr-hypersurface, holomorphic-function-several]
+  mathlib: none
+- id: lewy-extension-theorem
+  term:
+    en: Lewy's extension theorem
+    vi: định lý thác triển Lewy
+  forms:
+    en: []
+    vi: []
+  home: N15/11-bergman-kernel/08-berg-lewy-extension
+  prerequisites: [cr-function, cauchy-transform-plane, levi-form]
   mathlib: none

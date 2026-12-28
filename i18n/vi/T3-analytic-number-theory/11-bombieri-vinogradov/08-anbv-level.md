@@ -1,7 +1,7 @@
 ---
 title: "Mức phân bố"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/08-anbv-level.md
-source_hash: "2d633570"
+source_hash: "502d51f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Tổng các sai số còn nhỏ cho tới đâu?
 ## Một tên gọi cho số mũ
 
 ::: definition def:anbv-level (Mức phân bố)
-Cho $0 < \theta \le 1$. Các số nguyên tố có [[level-of-distribution|**mức phân bố**]] $\theta$ nếu với mọi $\varepsilon > 0$ và $A > 0$ và mọi $x \ge 3$
+Cho $0 < \theta \le 1$. Các số nguyên tố có **mức phân bố** $\theta$ nếu với mọi $\varepsilon > 0$ và $A > 0$ và mọi $x \ge 3$
 $$ \sum_{q \le x^{\theta - \varepsilon}} \ \max_{\gcd(a, q) = 1} \Big| \pi(x; q, a) - \frac{\operatorname{li}(x)}{\varphi(q)} \Big| = O_{A, \varepsilon}\Big( \frac{x}{(\log x)^A} \Big) . $$ {#eq:anbv-level}
 :::
 
@@ -23,7 +23,7 @@ Một số tác giả bỏ $\varepsilon$ và xét tổng trên $q \le x^\theta$.
 
 ## Giả thuyết
 
-Nếu các sai số là ngẫu nhiên với độ lớn $\sqrt{x / q}$, thì tổng của chúng với $q \le Q$ vào khoảng $\sqrt{xQ}$. Số này nhỏ hơn $x$ với mọi $Q$ cho tới $x$ chia cho các lũy thừa của lôgarit. Vậy ta có thể hy vọng nhiều hơn $\frac12$. [[elliott-halberstam-conjecture|**Giả thuyết Elliott-Halberstam**]] nói rằng *các số nguyên tố có mức 1* [@elliotthalberstam1970]. Nói cách khác, với mỗi $\theta < 1$ cố định, tổng trên $q \le x^\theta$ là $O_{A, \theta}(x (\log x)^{-A})$.
+Nếu các sai số là ngẫu nhiên với độ lớn $\sqrt{x / q}$, thì tổng của chúng với $q \le Q$ vào khoảng $\sqrt{xQ}$. Số này nhỏ hơn $x$ với mọi $Q$ cho tới $x$ chia cho các lũy thừa của lôgarit. Vậy ta có thể hy vọng nhiều hơn $\frac12$. **Giả thuyết Elliott-Halberstam** nói rằng *các số nguyên tố có mức 1* [@elliotthalberstam1970]. Nói cách khác, với mỗi $\theta < 1$ cố định, tổng trên $q \le x^\theta$ là $O_{A, \theta}(x (\log x)^{-A})$.
 
 Có thể thay $x^{1 - \varepsilon}$ bằng $x (\log x)^{-B}$ không? Mô hình ngẫu nhiên cho phép điều đó, nhưng câu trả lời là không. Friedlander và Granville lấy một số nguyên $a$ và cộng các sai số $|\psi(x; q, a) - \frac{x}{\varphi(q)}|$ trên các $q \le x (\log x)^{-B}$ nguyên tố cùng nhau với $a$. Với mỗi $B > 0$ cố định, có $x$ và $a$ lớn tùy ý để tổng này ít nhất là một hằng số dương nhân với $x$ [@friedlandergranville1989]. Trong miền như vậy, một lớp chỉ có ít số nguyên tố, số lượng cỡ một lũy thừa của $\log x$. Với mỗi $\theta < 1$ cố định, giả thuyết vẫn còn mở.
 

@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-pcpg-walk.py in Vietnamese.
+'$\text{opinion of } v_0 \text{ on } v_3$': '$\text{ý kiến của } v_0 \text{ về } v_3$'
+'$\text{opinion of } v_7 \text{ on } v_4$': '$\text{ý kiến của } v_7 \text{ về } v_4$'
+alt:
+  d14-pcpg-walk: "Tám điểm từ v0 tới v7 trên một hàng từ trái sang phải, được nối bằng bảy đoạn thẳng là các bước của một hành trình. Đoạn từ v3 tới v4 đậm và được tô màu. Một mũi tên nét đứt đi theo hình cung phía trên hàng từ v0 tới v3, với nhãn “ý kiến của v0 về v3”. Một mũi tên nét đứt khác đi theo hình cung phía trên hàng từ v7 tới v4, với nhãn “ý kiến của v7 về v4”. Bên dưới đoạn đậm là cặp mà ràng buộc của cạnh này phải chấp nhận: giá trị tại v3 của chữ cái a của v0, và giá trị tại v4 của chữ cái a phẩy của v7."

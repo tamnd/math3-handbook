@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-ochr-cartan.py in Vietnamese.
+'(a)~the curve and the line': '(a)~đường cong và đường thẳng'
+'(b)~the sums over the slices': '(b)~các tổng trên các mặt cắt'
+alt:
+  n15-ochr-cartan: "Hai hình. Bên trái, một đường cong có điểm lùi tại 0 mở về bên phải, và một đường thẳng đứng nét đứt đi qua điểm lùi này. Bên phải, một đồ thị trên trục c: đường nằm ngang ở độ cao 2, trên đó có một điểm ứng với c = 0, và một điểm thứ hai ở độ cao 4 ứng với c = 0."

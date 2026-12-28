@@ -415,7 +415,7 @@ level: graduate
 prereqs: [N5, N7, G4, A7, A10]
 pages: 522
 msc: [32A, 32B, 32C, 32D, 32E, 32T, 32U, 32W]
-status: writing
+status: released
 ```
 
 **Why read it.** In two or more complex variables, new things happen: a function holomorphic on a shell extends to the whole ball, and only special domains carry functions that cannot extend. This volume explains which domains these are and gives the L^2 method for the ∂̄-equation, a main tool of complex geometry.
@@ -565,7 +565,7 @@ level: graduate
 prereqs: [N4, N8]
 pages: 685
 msc: [33B, 33C, 40E, 40G, 41A, 44A, 42C]
-status: writing
+status: released
 ```
 
 **Why read it.** Physics and number theory need concrete functions and concrete numbers: the gamma function, Bessel functions, orthogonal polynomials, the size of a sum or an integral as a parameter grows. This volume gives the classical methods that compute them: summation and Tauberian theorems, asymptotic expansions, integral transforms and best approximation by polynomials.

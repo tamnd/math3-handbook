@@ -1,0 +1,13 @@
+key: parsons1970
+type: incollection
+authors: [Charles Parsons]
+title: On a number theoretic choice schema and its relation to induction
+booktitle: "Intuitionism and Proof Theory: Proceedings of the Summer Conference at Buffalo N.Y. 1968"
+editors: [A. Kino, J. Myhill, R. E. Vesley]
+series: Studies in Logic and the Foundations of Mathematics
+publisher: North-Holland
+year: 1970
+pages: 459-473
+doi: 10.1016/S0049-237X(08)70771-7
+open: false
+note: Collection and induction for formulas with few quantifiers, and the theorem that relates one-quantifier induction to primitive recursive arithmetic.

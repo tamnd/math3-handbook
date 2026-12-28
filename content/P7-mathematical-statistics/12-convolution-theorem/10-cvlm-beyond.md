@@ -6,7 +6,7 @@ We know only that the law of the data has a finite variance. Through the true la
 
 ## Curves of laws
 
-Let $P$ be a law on $\mathbb{R}$ with the mean $\mu_P$ and the variance $\sigma^2 \in (0, \infty)$. Let $g$ be a bounded Borel function with $\int g \, dP = 0$ that is not $0$ almost everywhere. For small $\lvert t \rvert$
+Let $P$ be a law on $\mathbb{R}$ with the mean $\mu_P$ and the variance $\sigma^2 \in (0, \infty)$. Let $g$ be a bounded Borel function with $\int g \, dP = 0$ and $E_P g^2 > 0$. For small $\lvert t \rvert$
 $$ dP_{t,g} = (1 + t g) \, dP $$ {#eq:cvlm-tilt}
 is a probability measure. This is a model with one real parameter $t$, and $P_{0,g} = P$. For $\lvert t g \rvert \le \frac12$ we have $\lvert \sqrt{1 + tg} - 1 - \frac12 t g \rvert \le t^2 g^2$. So the model is differentiable in quadratic mean at $t = 0$, with the score $g$ and the information $E_P g^2$. The mean of $P_{t,g}$ is
 $$ \mu_P + t \, E_P [x g(x)] = \mu_P + t \, E_P [(x - \mu_P) g(x)] . $$ {#eq:cvlm-mean-curve}

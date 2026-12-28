@@ -1,0 +1,11 @@
+key: openai2026shafsurface
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: A surface counterexample to Shafarevich holomorphic convexity
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/A-surface-counterexample-to-Shafarevich-holomorphic-convexity-September-23-2026/paper.pdf
+open: true
+note: Claims a projective surface whose universal cover is not holomorphically convex. Not refereed.

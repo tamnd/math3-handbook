@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-barm-theories.py in Vietnamese.
+'formulas': 'công thức'
+'polynomial induction:': 'quy nạp đa thức:'
+'one step for each digit': 'một bước cho mỗi chữ số'
+'ordinary induction:': 'quy nạp thông thường:'
+'one step for each number': 'một bước cho mỗi số'
+alt:
+  f13-barm-theories: "Một bảng với ba hàng và hai cột hộp. Cột trái có tiêu đề “quy nạp đa thức: một bước cho mỗi chữ số”, và cột phải có tiêu đề “quy nạp thông thường: một bước cho mỗi số”. Các hàng ứng với các công thức Sigma b 1, Sigma b 2 và Sigma b 3, từ dưới lên trên. Các hộp bên trái là S 1, S 2 và S 3. Các hộp bên phải là T 1 và T 2, và chỗ bên phải của hàng trên cùng có các dấu chấm. Các mũi tên đi từ S 1 sang phải đến T 1, đi lên sang trái đến S 2, sang phải đến T 2, rồi đi lên sang trái đến S 3."
