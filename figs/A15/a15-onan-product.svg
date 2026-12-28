@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.25pt" height="192.85pt" viewBox="0 0 211.25 192.85">
 <!-- figure a15-onan-product from figs/A15/a15-onan-product.py, function cube; fig:onan-product -->
-<metadata id="m3-figure">{"name": "a15-onan-product", "source": "figs/A15/a15-onan-product.py", "function": "cube", "labels": ["fig:onan-product"], "sha256": "b9328880036e3aa9084ab443da7771910d3a645a8787da2167c5ff4e49c31c39", "alt": "A cube of three times three times three dots with thin lines. A thick line goes from the dot (0, 0, 0) to the opposite dot (2, 2, 2) through the dot in the middle of the cube. Three arrows go from (2, 0, 0) to (0, 2, 0), from there to (0, 0, 2) and back to (2, 0, 0)."}</metadata>
+<metadata id="m3-figure">{"name": "a15-onan-product", "source": "figs/A15/a15-onan-product.py", "function": "cube", "labels": ["fig:onan-product"], "sha256": "8f9ee3f3d55f970ed288181873bbbdc667ddbbeb3390287b45eb2f40ba8b0c20", "alt": "A cube of three times three times three dots with thin lines. A thick line goes from the dot (0, 0, 0) to the opposite dot (2, 2, 2) through the dot in the middle of the cube. Three arrows go from (2, 0, 0) to (0, 2, 0), from there to (0, 0, 2) and back to (2, 0, 0)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,16 +132,16 @@
 <use xlink:href="#glyph-0-4" x="74.448" y="9.54"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="132.581" y="66.739"/>
-<use xlink:href="#glyph-0-1" x="135.408" y="66.739"/>
-<use xlink:href="#glyph-0-2" x="139.101" y="66.739"/>
+<use xlink:href="#glyph-0-0" x="133.202" y="73.617"/>
+<use xlink:href="#glyph-0-1" x="136.029" y="73.617"/>
+<use xlink:href="#glyph-0-2" x="139.722" y="73.617"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="142.167" y="66.739"/>
-<use xlink:href="#glyph-0-2" x="145.86" y="66.739"/>
+<use xlink:href="#glyph-0-1" x="142.788" y="73.617"/>
+<use xlink:href="#glyph-0-2" x="146.481" y="73.617"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="148.933" y="66.739"/>
-<use xlink:href="#glyph-0-4" x="152.626" y="66.739"/>
+<use xlink:href="#glyph-0-1" x="149.554" y="73.617"/>
+<use xlink:href="#glyph-0-4" x="153.247" y="73.617"/>
 </g>
 </svg>
