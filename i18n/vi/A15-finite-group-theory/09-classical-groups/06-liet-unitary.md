@@ -86,15 +86,15 @@ Cho $n \ge 4$, và xét các điểm thẳng hàng khác nhau. Một lần nữa
 ::: example ex:liet-psu33 (Hai mươi tám điểm)
 Cho $q = 3$ và $n = 3$. Có $(27 + 1)(9 - 1)/(9 - 1) = 28$ điểm đẳng hướng trong mặt phẳng xạ ảnh trên $\mathbb{F}_9$. Hai điểm trong số đó sinh ra một mặt phẳng không suy biến của $V$, và mặt phẳng này chứa $q + 1 = 4$ điểm đẳng hướng. Vậy 28 điểm nằm trên $28 \cdot 27/(4 \cdot 3) = 63$ *cát tuyến (secant line)* như thế, và mỗi điểm nằm trên $27/3 = 9$ cát tuyến. @fig:liet-unitary cho thấy chúng.
 
-Nhóm $\mathrm{SU}_3(3) = \mathrm{PSU}_3(3)$ cấp 6048 là 2-bắc cầu trên 28 điểm. 27 phần tử $h_{\alpha,s}$ giữ cố định $\langle r \rangle$ và chuyển $\langle f \rangle$ tới 27 điểm còn lại.
+Nhóm $\mathrm{SU}_3(3) = \mathrm{PSU}_3(3)$ cấp 6048 là 2-bắc cầu trên 28 điểm. Có 27 phần tử $h_{\alpha,s}$, chúng giữ cố định $\langle r \rangle$ và chuyển $\langle f \rangle$ tới 27 điểm còn lại.
 :::
 
 ::: figure fig:liet-unitary {fig=a15-liet-unitary width=0.92}
-28 điểm đẳng hướng với $q = 3$ trên bốn vòng tròn, mỗi vòng có bảy điểm, sao cho phép quay $1/7$ vòng tròn ứng với một phần tử cấp 7 của $\mathrm{SU}_3(3)$. Mỗi bức trong chín bức tranh cho thấy một cát tuyến dưới dạng một tứ giác với bốn điểm của nó. Các ảnh của chín cát tuyến này qua các phép quay là toàn bộ 63 cát tuyến.
+Tất cả 28 điểm đẳng hướng với $q = 3$, nằm trên bốn vòng tròn, mỗi vòng có bảy điểm, sao cho phép quay $1/7$ vòng tròn ứng với một phần tử cấp 7 của $\mathrm{SU}_3(3)$. Mỗi bức trong chín bức tranh cho thấy một cát tuyến dưới dạng một tứ giác với bốn điểm của nó. Các ảnh của chín cát tuyến này qua các phép quay là toàn bộ 63 cát tuyến.
 :::
 
 ::: check chk:liet-unitary
-1. $\mathbb{F}_{q^2}^3$ với một dạng Hermite có bao nhiêu điểm đẳng hướng, và có bao nhiêu cát tuyến?
+1. Không gian $\mathbb{F}_{q^2}^3$ với một dạng Hermite có bao nhiêu điểm đẳng hướng, và có bao nhiêu cát tuyến?
 2. Vì sao trong số chiều 3 không có cặp điểm đẳng hướng khác nhau nào thẳng hàng?
 3. Bước nào trong chứng minh của @thm:liet-su-simple không dùng được cho $\mathrm{PSU}_3(2)$?
 :::
