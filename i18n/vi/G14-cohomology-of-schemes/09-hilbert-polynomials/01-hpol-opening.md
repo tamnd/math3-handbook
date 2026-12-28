@@ -1,7 +1,7 @@
 ---
 title: "Ba dòng số"
 source: content/G14-cohomology-of-schemes/09-hilbert-polynomials/01-hpol-opening.md
-source_hash: "57fa1c4d"
+source_hash: "c51268f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,11 +33,11 @@ Các đường cong $C_a$ tiến đến đường bậc ba phẳng khi $a$ dần
 
 Ta xét các phương trình chứ không xét các điểm. Trên $C_a$, bốn dạng sau triệt tiêu:
 $$ xz - ay^2 , \qquad yz - axw , \qquad z^2 - a^2yw , \qquad y^3 - x^2w . $$ {#eq:hpol-cubic-forms}
-Tại $a = 0$, chúng trở thành $xz$, $yz$, $z^2$ và $y^3 - x^2w$. Dạng $z$ cũng triệt tiêu trên đường bậc ba phẳng, nhưng nó không có trong danh sách này. Hãy đếm các dạng bậc $m$ modulo iđêan $(xz, yz, z^2, y^3 - x^2w)$. Mỗi đơn thức có nhân tử $z$ đều bằng $0$, trừ $zw^{m-1}$. Các dạng không chứa $z$ cho ta số $3m$ của đường bậc ba phẳng. Vậy tổng lại là $3m + 1$ với $m \geq 1$, và là $1$ với $m = 0$:
+Tại $a = 0$, chúng trở thành $xz$, $yz$, $z^2$ và $y^3 - x^2w$. Dạng $z$ cũng triệt tiêu trên đường bậc ba phẳng, nhưng nó không có trong danh sách này. Hãy đếm các dạng bậc $m$ modulo iđêan $I_0 = (xz, yz, z^2, y^3 - x^2w)$. Mỗi đơn thức có nhân tử $z$ đều bằng $0$, trừ $zw^{m-1}$. Các dạng không chứa $z$ cho ta số $3m$ của đường bậc ba phẳng. Vậy tổng lại là $3m + 1$ với $m \geq 1$, và là $1$ với $m = 0$:
 
 | $m$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | công thức |
 |---|---|---|---|---|---|---|---|
-| $(xz, yz, z^2, y^3 - x^2w)$ | $1$ | $4$ | $7$ | $10$ | $13$ | $16$ | $3m + 1$ |
+| $I_0$ | $1$ | $4$ | $7$ | $10$ | $13$ | $16$ | $3m + 1$ |
 
 Số $1$ còn thiếu là đơn thức $zw^{m-1}$. Trong mảnh $w = 1$, đó là hàm $z$. Hàm này khác $0$ trên lược đồ xác định bởi bốn dạng ứng với $a = 0$, nhưng nó bị triệt tiêu khi nhân với $x$, với $y$ và với $z$. Vậy giá của hàm này là điểm lùi. Giới hạn của các đường cong $C_a$ là đường bậc ba phẳng cùng với một điểm nhúng tại điểm lùi, và điểm nhúng này hướng ra khỏi mặt phẳng. Mục 9.4 chứng minh rằng lược đồ này là giới hạn.
 

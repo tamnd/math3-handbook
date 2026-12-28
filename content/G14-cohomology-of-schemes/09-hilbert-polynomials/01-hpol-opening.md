@@ -29,11 +29,11 @@ The curves $C_a$ move towards the plane cubic as $a$ goes to $0$, but their numb
 
 We look at the equations and not at the points. On $C_a$ these four forms vanish:
 $$ xz - ay^2 , \qquad yz - axw , \qquad z^2 - a^2yw , \qquad y^3 - x^2w . $$ {#eq:hpol-cubic-forms}
-At $a = 0$ they become $xz$, $yz$, $z^2$ and $y^3 - x^2w$. The form $z$ also vanishes on the plane cubic, but it is not in this list. Count the forms of degree $m$ modulo the ideal $(xz, yz, z^2, y^3 - x^2w)$. Each monomial with the factor $z$ is $0$, except $zw^{m-1}$. The forms without $z$ give the $3m$ of the plane cubic. So the sum is $3m + 1$ again for $m \geq 1$, and it is $1$ for $m = 0$:
+At $a = 0$ they become $xz$, $yz$, $z^2$ and $y^3 - x^2w$. The form $z$ also vanishes on the plane cubic, but it is not in this list. Count the forms of degree $m$ modulo the ideal $I_0 = (xz, yz, z^2, y^3 - x^2w)$. Each monomial with the factor $z$ is $0$, except $zw^{m-1}$. The forms without $z$ give the $3m$ of the plane cubic. So the sum is $3m + 1$ again for $m \geq 1$, and it is $1$ for $m = 0$:
 
 | $m$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | formula |
 |---|---|---|---|---|---|---|---|
-| $(xz, yz, z^2, y^3 - x^2w)$ | $1$ | $4$ | $7$ | $10$ | $13$ | $16$ | $3m + 1$ |
+| $I_0$ | $1$ | $4$ | $7$ | $10$ | $13$ | $16$ | $3m + 1$ |
 
 The missing $1$ is the monomial $zw^{m-1}$. In the chart $w = 1$ it is the function $z$. This function is not $0$ on the scheme of the four forms at $a = 0$, but $x$, $y$ and $z$ kill it. So its support is the cusp. The limit of the curves $C_a$ is the plane cubic with an embedded point at the cusp, which points out of the plane. Section 9.4 proves that this scheme is the limit.
 

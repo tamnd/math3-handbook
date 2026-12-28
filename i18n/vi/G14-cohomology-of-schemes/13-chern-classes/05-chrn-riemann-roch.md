@@ -1,7 +1,7 @@
 ---
 title: "Định lý Grothendieck, Riemann và Roch"
 source: content/G14-cohomology-of-schemes/13-chern-classes/05-chrn-riemann-roch.md
-source_hash: "3f0fb822"
+source_hash: "1a1cecb6"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 Các đặc trưng Euler có tính cộng trong các dãy khớp, còn $c$ có tính nhân. Vậy ta cần các đa thức khác theo các lớp Chern. Trong mục này, các nhóm Chow có hệ số hữu tỉ.
 
 Cho $\mathcal{E}$ là một phân thớ hạng $r$ với các nghiệm Chern $x_1, \dots, x_r$ và $c_i = c_i(\mathcal{E})$. *Đặc trưng Chern* và *lớp Todd* của $\mathcal{E}$ là
-$$ \operatorname{ch}(\mathcal{E}) = \sum_je^{x_j} = r + c_1 + \tfrac{1}{2}(c_1^2 - 2c_2) + \cdots , \qquad \operatorname{td}(\mathcal{E}) = \prod_j\frac{x_j}{1 - e^{-x_j}} = 1 + \tfrac{1}{2}c_1 + \tfrac{1}{12}(c_1^2 + c_2) + \tfrac{1}{24}c_1c_2 + \cdots . $$ {#eq:chrn-todd}
+$$ \begin{aligned} \operatorname{ch}(\mathcal{E}) &= \sum_je^{x_j} = r + c_1 + \tfrac{1}{2}(c_1^2 - 2c_2) + \cdots , \\ \operatorname{td}(\mathcal{E}) &= \prod_j\frac{x_j}{1 - e^{-x_j}} = 1 + \tfrac{1}{2}c_1 + \tfrac{1}{12}(c_1^2 + c_2) + \tfrac{1}{24}c_1c_2 + \cdots . \end{aligned} $$ {#eq:chrn-todd}
 Mỗi phần là một đa thức đối xứng theo các $x_j$, nên nó là một đa thức theo các $c_i$. Theo nguyên lý chẻ, $\operatorname{ch}(\mathcal{E}) = \operatorname{ch}(\mathcal{E}') + \operatorname{ch}(\mathcal{E}'')$ và $\operatorname{td}(\mathcal{E}) = \operatorname{td}(\mathcal{E}')\operatorname{td}(\mathcal{E}'')$ với một dãy khớp như trong @thm:chrn-whitney. Ta cũng có $\operatorname{ch}(\mathcal{E} \otimes \mathcal{F}) = \operatorname{ch}(\mathcal{E})\operatorname{ch}(\mathcal{F})$. Ta viết $\int_X\gamma$ cho bậc của phần của $\gamma \cap [X]$ trong $A_0(X)$.
 
 ::: theorem thm:chrn-riemann-roch (Định lý Riemann-Roch cho các phân thớ) {lean="none: được phát biểu ở đây, không được chứng minh"}

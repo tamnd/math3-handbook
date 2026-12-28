@@ -7,7 +7,7 @@ title: The theorem of Grothendieck, Riemann and Roch
 Euler characteristics are additive in exact sequences, while $c$ is multiplicative. So we need other polynomials in the Chern classes. In this section Chow groups have rational coefficients.
 
 Let $\mathcal{E}$ be a bundle of rank $r$ with the Chern roots $x_1, \dots, x_r$ and $c_i = c_i(\mathcal{E})$. The *Chern character* and the *Todd class* of $\mathcal{E}$ are
-$$ \operatorname{ch}(\mathcal{E}) = \sum_je^{x_j} = r + c_1 + \tfrac{1}{2}(c_1^2 - 2c_2) + \cdots , \qquad \operatorname{td}(\mathcal{E}) = \prod_j\frac{x_j}{1 - e^{-x_j}} = 1 + \tfrac{1}{2}c_1 + \tfrac{1}{12}(c_1^2 + c_2) + \tfrac{1}{24}c_1c_2 + \cdots . $$ {#eq:chrn-todd}
+$$ \begin{aligned} \operatorname{ch}(\mathcal{E}) &= \sum_je^{x_j} = r + c_1 + \tfrac{1}{2}(c_1^2 - 2c_2) + \cdots , \\ \operatorname{td}(\mathcal{E}) &= \prod_j\frac{x_j}{1 - e^{-x_j}} = 1 + \tfrac{1}{2}c_1 + \tfrac{1}{12}(c_1^2 + c_2) + \tfrac{1}{24}c_1c_2 + \cdots . \end{aligned} $$ {#eq:chrn-todd}
 Each part is a symmetric polynomial in the $x_j$, so it is a polynomial in the $c_i$. By the splitting principle $\operatorname{ch}(\mathcal{E}) = \operatorname{ch}(\mathcal{E}') + \operatorname{ch}(\mathcal{E}'')$ and $\operatorname{td}(\mathcal{E}) = \operatorname{td}(\mathcal{E}')\operatorname{td}(\mathcal{E}'')$ for an exact sequence as in @thm:chrn-whitney. Also $\operatorname{ch}(\mathcal{E} \otimes \mathcal{F}) = \operatorname{ch}(\mathcal{E})\operatorname{ch}(\mathcal{F})$. We write $\int_X\gamma$ for the degree of the part of $\gamma \cap [X]$ in $A_0(X)$.
 
 ::: theorem thm:chrn-riemann-roch (Riemann-Roch for bundles) {lean="none: stated here, not proved"}
