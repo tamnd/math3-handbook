@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G14-cohomology-of-schemes/05-serre-duality/exercises.md
-source_hash: "fee44049"
+source_hash: "b8c99257"
 translator: agent
 reviewed_by: ""
 ---

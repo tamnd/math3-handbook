@@ -1,12 +1,12 @@
 ---
 title: "Đối ngẫu Serre"
 source: content/G14-cohomology-of-schemes/05-serre-duality/index.md
-source_hash: "d9d2e592"
+source_hash: "2f7e2bea"
 translator: agent
 reviewed_by: ""
 ---
 
-Cho $k$ là một trường, và cho $C$ là một đường cong phẳng bậc $4$ trên $k$. Với mỗi số nguyên $m$, ta tính số chiều của không gian các lát cắt của $\mathcal{O}_C(m)$ và số chiều của $H^1(C, \mathcal{O}_C(m))$. Ta viết các số này thành hai hàng (@fig:sdua-quartic). Hàng thứ hai chính là hàng thứ nhất đọc từ phải sang trái. Vì sao?
+Cho $k$ là một trường, và cho $C$ là một đường cong phẳng bậc $4$ trên $k$. Với mỗi số nguyên $m$, ta tính số chiều của $H^0(C, \mathcal{O}_C(m))$ và của $H^1(C, \mathcal{O}_C(m))$. Ta viết các số này thành hai hàng (@fig:sdua-quartic). Hàng thứ hai chính là hàng thứ nhất đọc từ phải sang trái. Vì sao?
 
 ::: figure fig:sdua-quartic {fig=g14-sdua-quartic width=0.95}
 Các số $h^0(\mathcal{O}_C(m))$ và $h^1(\mathcal{O}_C(m))$ của một đường cong phẳng bậc $4$. Phép quay nửa vòng quanh tâm, nằm giữa $m = 0$ và $m = 1$, đổi chỗ hai hàng cho nhau.
@@ -14,7 +14,7 @@ Các số $h^0(\mathcal{O}_C(m))$ và $h^1(\mathcal{O}_C(m))$ của một đư�
 
 Nếu $C$ trơn thì bó chính tắc của nó là $\mathcal{O}_C(1)$. Vậy hình vẽ cho thấy rằng $H^1(\mathcal{O}_C(m))$ có cùng số chiều với $H^0(\omega_C \otimes \mathcal{O}_C(-m))$. Đây không phải là một sự trùng hợp ngẫu nhiên của các số chiều. Hai không gian này đối ngẫu với nhau, qua một phép ghép cặp mà bước cuối là một ánh xạ $H^1(C, \omega_C) \to k$ duy nhất, gọi là vết. Hơn nữa, đường cong $C$ không nhất thiết phải trơn. Với bốn đường thẳng, hoặc với một đường thẳng được tính bốn lần, các số vẫn như vậy, mặc dù ở đó không có bó chính tắc nào của các vi phân.
 
-Trong chương này ta tìm xem cái gì thay thế cho bó chính tắc. Với một lược đồ xạ ảnh $X$ có số chiều $n$, ta tìm một bó mạch lạc $\omega^\circ_X$ sao cho với mỗi bó mạch lạc $\mathcal{F}$, không gian $H^n(X, \mathcal{F})$ đối ngẫu với $\operatorname{Hom}(\mathcal{F}, \omega^\circ_X)$. Một bó như vậy luôn tồn tại. Nó chi phối bậc cao nhất. Ở các bậc thấp hơn, tính đối ngẫu có thể không còn đúng, và nó đúng khi và chỉ khi các vành địa phương của $X$ thỏa mãn một điều kiện đại số, đó là điều kiện của Cohen và Macaulay.
+Trong chương này ta tìm xem cái gì thay thế cho bó chính tắc. Với một lược đồ xạ ảnh $X$ có số chiều $n$, ta tìm một bó mạch lạc $\omega^\circ_X$ sao cho với mỗi bó mạch lạc $\mathcal{F}$, không gian $H^n(X, \mathcal{F})$ đối ngẫu với $\operatorname{Hom}(\mathcal{F}, \omega^\circ_X)$. Một bó như vậy luôn tồn tại. Nó chi phối bậc cao nhất. Ở các bậc thấp hơn, tính đối ngẫu có thể không còn đúng. Tính đối ngẫu đúng ở mọi bậc khi và chỉ khi mọi thành phần của $X$ đều có số chiều $n$ và các vành địa phương của $X$ thỏa mãn một điều kiện đại số, đó là điều kiện của Cohen và Macaulay.
 
 Trước hết ta xây dựng công cụ mà các bậc thấp hơn cần đến, đó là các nhóm $\operatorname{Ext}^i(\mathcal{F}, \mathcal{G})$ và các bó $\mathcal{E}xt^i(\mathcal{F}, \mathcal{G})$. Sau đó ta chứng minh tính đối ngẫu cho $\mathbb{P}^n$, rồi chuyển nó sang một lược đồ con đóng $X \subseteq \mathbb{P}^N$. Tiếp theo ta tính $\omega^\circ_X$: với các lược đồ trơn, đó là bó chính tắc, còn với các giao đầy đủ, đó là một phép xoắn của $\mathcal{O}_X$. Với các đường cong, ta tìm lại được ánh xạ vết dưới dạng một tổng các thặng dư.
 
@@ -26,7 +26,7 @@ Sau chương này bạn có thể:
 - phát biểu và chứng minh tính đối ngẫu trên $\mathbb{P}^n_k$ cho mọi bó mạch lạc;
 - xây dựng bó đối ngẫu hóa của một lược đồ xạ ảnh từ một phép nhúng, và chứng minh rằng bó này không phụ thuộc vào phép nhúng;
 - dùng các dãy chính quy hoặc dùng $\operatorname{Ext}$ để quyết định một vành có là Cohen-Macaulay hay không;
-- chứng minh rằng tính đối ngẫu ở mọi bậc tương đương với điều kiện Cohen-Macaulay, và suy ra rằng các ước dồi dào là liên thông;
+- chứng minh rằng tính đối ngẫu đúng ở mọi bậc khi và chỉ khi $X$ là Cohen-Macaulay với mọi thành phần có cùng số chiều, và suy ra rằng các ước dồi dào là liên thông;
 - tìm bó đối ngẫu hóa của một giao đầy đủ, của một lược đồ trơn và của một đường cong kỳ dị;
 - chứng minh định lý thặng dư cho các đường cong trong mọi đặc số, và dùng định lý này để mô tả $H^1$ bằng các phần chính.
 

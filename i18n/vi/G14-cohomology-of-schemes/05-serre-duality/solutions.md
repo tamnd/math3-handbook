@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G14-cohomology-of-schemes/05-serre-duality/solutions.md
-source_hash: "ad9e6c06"
+source_hash: "b65830c9"
 translator: agent
 reviewed_by: ""
 ---
