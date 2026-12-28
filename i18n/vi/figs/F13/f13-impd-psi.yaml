@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-impd-psi.py in Vietnamese.
+'diagonal': 'đường chéo'
+alt:
+  f13-impd-psi: "Một đồ thị với đối số trên trục nằm ngang và giá trị trên trục thẳng đứng. Các vạch trên trục nằm ngang là: 0, giá trị đầu tiên của hàm có chỉ số 2, Omega, Omega cộng giá trị thứ hai của hàm có chỉ số 2, và Omega nhân 2. Các vạch trên trục thẳng đứng là: epsilon không, giá trị thứ nhất và giá trị thứ hai của hàm có chỉ số 2. Đồ thị có màu bắt đầu ở epsilon không, đi lên ở phía trên một đường chéo nét đứt và gặp đường chéo này tại giá trị đầu tiên của hàm có chỉ số 2. Từ đó, nó là một đoạn nằm ngang cho đến Omega. Rồi nó lại đi lên đến giá trị thứ hai và nằm ngang cho đến Omega nhân 2, và sau đó nó lại bắt đầu đi lên một lần nữa."

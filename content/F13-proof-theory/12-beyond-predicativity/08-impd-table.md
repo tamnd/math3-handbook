@@ -38,7 +38,7 @@ An ordinal analysis of a theory $T$ usually gives more than one number. We saw a
 
 - *Consistency.* One principle that goes beyond finite methods is enough: a certain falling sequence of names must end (@thm:gent-consistency).
 - *Functions.* One can say which programs $T$ proves to be total. For $\mathsf{PA}$ they are the functions below some $F_\alpha$ with $\alpha < \varepsilon_0$ (@thm:ptot-classification).
-- *Limits.* The ordinal gives two ways to a true statement that $T$ does not prove. It can imply, provably in $T$, that the ordinal of $T$ is well-ordered, as the theorem of Kruskal and the theorem with gaps do. Or it gives a program that $T$ cannot prove to be total, as the game of Hercules does.
+- *Limits.* The ordinal gives two ways to a true statement that $T$ does not prove. Such a statement can imply, provably in $T$, that the ordinal of $T$ is well-ordered, as the theorem of Kruskal and the theorem with gaps do. Or it can give a program that $T$ cannot prove to be total, as the game of Hercules does.
 
 What does it *not* tell? It does not make a theory certain. That $\varepsilon_0$ is well-ordered is a claim too, and who doubts $\mathsf{PA}$ can also doubt this claim. The gain is that a question about all proofs becomes a question about one concrete order. For the names with $\Omega$ this is harder to see: our proof that they are well-ordered uses an uncountable set (@thm:impd-notation).
 

@@ -23,7 +23,7 @@ In words, $C(\alpha)$ has all ordinals that one can *build* with sums, powers of
 ::: example ex:impd-psi-walk (The first values by hand)
 
 1. *$\alpha = 0$.* Rule 3 gives nothing. With sums and powers we get from 0 to each ordinal below $\varepsilon_0$ and not to $\varepsilon_0$. So $\psi(0) = \varepsilon_0$. Far above, $C(0)$ has $\Omega, \Omega + 1, \omega^{\Omega + 1}, \dots$, with a large gap between (@fig:impd-collapse).
-2. *$\alpha = 1$.* Now $\varepsilon_0 = \psi(0)$ is built, and then $\varepsilon_0 + 1$, $\omega^{\varepsilon_0 + 1}$ and all ordinals up to $\varepsilon_1$. So $\psi(1) = \varepsilon_1$, and we go on in this way: $\psi(\alpha) = \varepsilon_{\alpha}$.
+2. *$\alpha = 1$.* Now $\varepsilon_0 = \psi(0)$ is built, and then $\varepsilon_0 + 1$, $\omega^{\varepsilon_0 + 1}$ and all ordinals below $\varepsilon_1$. So $\psi(1) = \varepsilon_1$, and we go on in this way: $\psi(\alpha) = \varepsilon_{\alpha}$.
 3. *The walk stops.* This goes well as long as $\alpha$ itself is built. Let $\kappa = \varphi_2(0)$ be the first $\alpha$ with $\varepsilon_{\alpha} = \alpha$. All ordinals below $\kappa$ are built, and then $\Omega$ and larger ones. So we may not use $\psi(\kappa)$, and $\psi(\kappa + 1)$ is $\kappa$ again. The same holds for all $\alpha$ up to $\Omega$.
 4. *$\Omega$ helps.* $\Omega$ is built by rule 1. So for $\alpha = \Omega + 1$ we may use $\psi(\Omega) = \kappa$, and $\psi$ rises again: $\psi(\Omega + 1) = \varepsilon_{\kappa + 1}$ (@fig:impd-psi).
 :::

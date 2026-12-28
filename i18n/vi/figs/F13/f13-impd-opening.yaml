@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-impd-opening.py in Vietnamese.
+'round': 'vòng'
+alt:
+  f13-impd-opening: "Năm hàng vòng tròn có số, mỗi hàng ứng với một vòng, vòng 0 ở trên cùng. Hàng 0 có 1. Hàng 1 có 2 và 4. Hàng 2 có 7, 8 và 13. Hàng 3 có 14, 22, 16, 25 và 26. Hàng 4 có 28. Các mũi tên nét liền dẫn từ một người đến số gấp đôi: từ 1 đến 2, từ 2 đến 4 trong cùng một hàng, từ 4 đến 8, từ 7 đến 14, từ 8 đến 16, từ 13 đến 26 và từ 14 đến 28. Các mũi tên nét đứt dẫn đến ba lần số ấy cộng 1: từ 1 đến 4, từ 2 đến 7, từ 4 đến 13, từ 7 đến 22 và từ 8 đến 25."
