@@ -7,7 +7,7 @@ Over a finite field there are few forms: in each dimension one alternating form 
 ## Three kinds of forms
 
 ::: definition def:liet-forms (Spaces with a form) {lean="none: Mathlib has the three kinds of forms separately, and the ties are not made yet"}
-Let $V$ be a vector space of dimension $n \ge 1$, and consider three cases.
+Let $V$ be a vector space of finite dimension $n$, and consider three cases.
 
 1. *Alternating:* $V$ is a space over $\mathbb{F}_q$, and $B$ is an [[alternating-form]] on $V$.
 2. *Hermitian:* $V$ is a space over $\mathbb{F}_{q^2}$. We write $\bar a = a^q$. The form $B$ is linear in the second variable, additive in the first one, and $B(av, w) = \bar aB(v, w)$ and $B(w, v) = \overline{B(v, w)}$. It is the analogue over $\mathbb{F}_{q^2}$ of a [[hermitian-form]] over the complex numbers.
@@ -18,7 +18,7 @@ For a subset $W$ of $V$ let $W^\perp = \{v \in V : B(w, v) = 0 \text{ for all } 
 A vector $v \ne 0$ is *isotropic* if $B(v, v) = 0$ in cases 1 and 2, and if $Q(v) = 0$ in case 3. A subspace is *totally isotropic* if $B$, and in case 3 also $Q$, is 0 on it. It is *anisotropic* if it contains no isotropic vector. A *hyperbolic pair* consists of two isotropic vectors $e, f$ with $B(e, f) = 1$. An *isometry* is an injective linear map that keeps $B$, and in case 3 also $Q$.
 :::
 
-The map $a \mapsto \bar a$ is the automorphism of order 2 of $\mathbb{F}_{q^2}$, since $a^{q^2} = a$ (@prop:pslq-finite-field). In case 1 each vector $v \ne 0$ is isotropic. In case 3 we have $B(v, v) = Q(2v) - 2Q(v) = 2Q(v)$. So for odd $q$ the form $B$ determines $Q$. For even $q$ it does not, and $B$ is alternating. Then many books call the vectors with $Q(v) = 0$ singular.
+The zero space counts as nondegenerate and anisotropic. The map $a \mapsto \bar a$ is the automorphism of order 2 of $\mathbb{F}_{q^2}$, since $a^{q^2} = a$ (@prop:pslq-finite-field). In case 1 each vector $v \ne 0$ is isotropic. In case 3 we have $B(v, v) = Q(2v) - 2Q(v) = 2Q(v)$. So for odd $q$ the form $B$ determines $Q$. For even $q$ it does not, and $B$ is alternating. Then many books call the vectors with $Q(v) = 0$ singular.
 
 ::: pitfall pit:liet-radical (Odd dimension in characteristic 2)
 Let $q$ be even and let $Q(x, y, z) = xy + z^2$ on $\mathbb{F}_q^3$. The polar form is $x_1y_2 + x_2y_1$, and $(0, 0, 1)$ is orthogonal to all vectors. Still the form is nondegenerate in our sense, because $Q(0, 0, 1) = 1$. With the condition $V^\perp = 0$ we would lose all spaces of odd dimension over these fields.
@@ -59,7 +59,7 @@ On $\mathbb{F}_3^2$ the form $x^2 - y^2 = (x - y)(x + y)$ has five zeros. The fo
 Two quadratic forms on the plane $\mathbb{F}_5^2$. Each cell contains the value of the form at the point $(x, y)$. Left: $x^2 - y^2$ is 0 on two lines, which gives 9 zeros. Right: $x^2 - 2y^2$ is 0 only at the origin, because 2 is not a square modulo 5.
 :::
 
-An anisotropic plane exists over each $\mathbb{F}_q$. The *norm* $N(z) = z\bar z = z^{q+1}$ maps $\mathbb{F}_{q^2}$ to $\mathbb{F}_q$. On the space $\mathbb{F}_{q^2}$ of dimension 2 over $\mathbb{F}_q$ it is a quadratic form, with the polar form $z\bar w + \bar zw$. It is 0 only at $z = 0$. The norm maps $\mathbb{F}_{q^2}^\times$ onto $\mathbb{F}_q^\times$. In fact the group $\mathbb{F}_{q^2}^\times$ is cyclic of order $(q - 1)(q + 1)$, so the kernel of $z \mapsto z^{q+1}$ has $q + 1$ elements and the image has $q - 1$.
+An anisotropic plane exists over each $\mathbb{F}_q$. The *norm* $N(z) = z\bar z = z^{q+1}$ maps $\mathbb{F}_{q^2}$ to $\mathbb{F}_q$. On the space $\mathbb{F}_{q^2}$ of dimension 2 over $\mathbb{F}_q$ it is a quadratic form, with the polar form $z\bar w + \bar zw$. It is 0 only at $z = 0$. The norm maps $\mathbb{F}_{q^2}^\times$ onto $\mathbb{F}_q^\times$. By @prop:fab-field-cyclic the group $\mathbb{F}_{q^2}^\times$ is cyclic of order $(q - 1)(q + 1)$, so the kernel of $z \mapsto z^{q+1}$ has $q + 1$ elements and the image has $q - 1$.
 
 ::: theorem thm:liet-forms (Quadratic forms over a finite field) {lean="none: Mathlib has no classification of quadratic forms over finite fields"}
 Let $V$ be a space of dimension $n$ over $\mathbb{F}_q$ with a nondegenerate quadratic form.

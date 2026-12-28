@@ -63,7 +63,7 @@ Let $G$ be the isometry group of $V$, and suppose that there is a hyperbolic pai
 
 *Orthogonal groups in dimension $2m + 1$.* The factor for the dimension $2i + 1$ is $(q^{2i} - 1)q^{2i-1}$. In dimension 1 the isometries are the factors $a$ with $a^2 = 1$, and there are $\gcd(2, q - 1)$ of them.
 
-*Quotients.* The scalar $\lambda$ keeps an alternating form if $\lambda^2 = 1$, and these are the scalars in $\{1, -1\}$. It lies in $\mathrm{SU}_n(q)$ if $\lambda^{q+1} = 1$ and $\lambda^n = 1$. In the cyclic group $\mathbb{F}_{q^2}^\times$ there are $\gcd(n, q + 1)$ such elements.
+*Quotients.* The scalar $\lambda$ keeps an alternating form if and only if $\lambda^2 = 1$, and these are the scalars in $\{1, -1\}$. It lies in $\mathrm{SU}_n(q)$ if and only if $\lambda^{q+1} = 1$ and $\lambda^n = 1$. In the cyclic group $\mathbb{F}_{q^2}^\times$ there are $\gcd(n, q + 1)$ such elements.
 :::
 
 ::: figure fig:liet-orders {fig=a15-liet-orders width=0.92}

@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-Jordan studied groups of linear substitutions over $\mathbb{F}_p$ in 1870 [@jordan1870]. Dickson's book of 1901 treats the classical groups over all finite fields, with their orders and their simple quotients [@dickson1901]. Witt proved in 1937 the theorem of Section 9.3 for quadratic forms, when the characteristic is not 2 [@witt1937]. Arf classified the quadratic forms in characteristic 2 [@arf1941]. Dieudonné studied the classical groups over arbitrary fields [@dieudonne1948], and Artin's book made the geometric method widely known [@artin1957].
+Jordan studied groups of linear substitutions over $\mathbb{F}_p$ in 1870 [@jordan1870]. Dickson's book of 1901 treats the classical groups over all finite fields, with their orders and their simple quotients [@dickson1901]. Witt proved in 1937 the theorem of Section 9.3 for quadratic forms, when the characteristic is not 2 [@witt1937]. Arf studied quadratic forms in characteristic 2 in 1941 [@arf1941], and his invariant separates the two types. Dieudonné studied the classical groups over arbitrary fields [@dieudonne1948], and Artin's book of 1957 treats symplectic and orthogonal geometry [@artin1957].
 
-Chevalley's paper of 1955 gave one construction for all types [@chevalley1955c]. Steinberg found the twisted types in 1959 [@steinberg1959a]. Suzuki found his groups in 1960 [@suzuki1960], and Ree the last two families in 1961 [@ree1961; @ree1961a]. Tits proved in 1964 a general theorem on simplicity [@tits1964]. His theory of buildings is in [@tits1974].
+Chevalley's paper of 1955 gave one construction for all types [@chevalley1955c]. Steinberg published his twisted types in 1959 [@steinberg1959a]. Tits found ${}^3D_4$ and ${}^2E_6$ independently. The groups of Suzuki and Ree followed in 1960 and 1961. Tits proved in 1964 a general theorem on simplicity [@tits1964]. His theory of buildings is in [@tits1974].
 
 We have not read all of these works. For this chapter we opened only the typed Yale version of the notes [@steinberg2016], and the table of orders in [@konig2009]. What we say about the other works rests on library records and on what other authors write about them.
 

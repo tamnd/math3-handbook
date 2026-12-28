@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:liet-unitary
 1. There are $(q^3 + 1)(q^2 - 1)/(q^2 - 1) = q^3 + 1$ points. Two points lie on one secant line, and a secant line has $q + 1$ points. So there are $(q^3 + 1)q^3/((q + 1)q) = q^2(q^2 - q + 1)$ secant lines.
 2. They would span a totally isotropic plane, but the Witt index is 1.
-3. Only the generation. The transvections of $\mathrm{SU}_3(2)$ generate a group of order 54, and $\mathrm{SU}_3(2)$ has order 216.
+3. The generation. The transvections of $\mathrm{SU}_3(2)$ generate a group of order 54, and $\mathrm{SU}_3(2)$ has order 216. The step $G' = G$ uses the generation and fails with it.
 :::
 
 ::: answer chk:liet-orthogonal
@@ -73,7 +73,7 @@ There are $(q^4 - 1)/(q - 1) = (q + 1)(q^2 + 1)$ points, and all are isotropic. 
 
 *Type $-$.* By the proof of @thm:liet-orders the isometries of $\mathbb{F}_{q^2}$ with $N$ are the maps $z \mapsto cz$ and $z \mapsto c\bar z$ with $N(c) = 1$. The first ones form a cyclic group of order $q + 1$. For $s(z) = \bar z$ we get $s(c\,s(z)) = \bar cz = c^{-1}z$.
 
-The group $\mathrm{O}_2^+(3)$ has order 4. It is $D_2$, the Klein four-group, because $r_{-1}$ and $s$ commute.
+The group $\mathrm{O}_2^+(3)$ has order 4. It is the Klein four-group, because $r_{-1}$ and $s$ commute.
 :::
 
 ::: solution exr:liet-sp2
@@ -93,7 +93,7 @@ Let $q$ be odd. The sets $\{x^2\}$ and $\{c - y^2\}$ have $(q + 1)/2$ elements e
 $$
 \frac{q^{2m} - q^{2m-1} - \varepsilon(q^m - q^{m-1})}{q - 1} = q^{2m-1} - \varepsilon q^{m-1} .
 $$
-3. Let $r = 4 - k$ be the dimension of $V/R$. For $r = 0$ and $r = 1$ we get 16 and $8 \cdot 1 = 8$ zeros. For $r = 2$ they are $4 \cdot 3 = 12$ or $4 \cdot 1 = 4$, for $r = 3$ they are $2 \cdot 4 = 8$, and for $r = 4$ they are 10 or 6. So the numbers are $4, 6, 8, 10, 12, 16$.
+3. Let $d = 4 - k$ be the dimension of $V/R$. For $d = 0$ and $d = 1$ we get 16 and $8 \cdot 1 = 8$ zeros. For $d = 2$ they are $4 \cdot 3 = 12$ or $4 \cdot 1 = 4$, for $d = 3$ they are $2 \cdot 4 = 8$, and for $d = 4$ they are 10 or 6. So the numbers are $4, 6, 8, 10, 12, 16$.
 :::
 
 ::: solution exr:liet-sp-polynomial
@@ -140,7 +140,7 @@ The order of $G = \mathrm{O}_4^-(2)$ is 120. There are $(2^2 + 1)(2 - 1) = 5$ is
 
 *The index.* We have $|M| = q^2(q^4 - 1)/2$ and $|\mathrm{O}_4^-(q)| = 2q^2(q^2 + 1)(q^2 - 1)$. So the index is 4.
 
-*The derived group.* Let $G = \mathrm{O}_4^-(q)$. As $q^2 \ge 9$, the group $M$ is perfect by @thm:pslq-perfect. So $M = M' \le G'$. The subgroup $S$ of the elements with determinant 1 has index 2 in $G$ and contains $M$ with index 2. So $S/M$ is abelian and $S' \le M = M' \le S'$. Hence $M = S'$ is normal in $G$. The quotient $G/M$ of order 4 is abelian, so $G' \le M$.
+*The derived group.* Let $G = \mathrm{O}_4^-(q)$. As $q^2 \ge 9$, the group $M$ is perfect by @thm:pslq-perfect. So $M = M' \le G'$. The subgroup $S$ of the elements with determinant 1 has index 2 in $G$. It contains $M$, because $M$ is perfect, and the index is 2. So $S/M$ is abelian and $S' \le M = M' \le S'$. Hence $M = S'$ is normal in $G$. The quotient $G/M$ of order 4 is abelian, so $G' \le M$.
 
 *Even $q$.* Then $-1 = 1$, and $M$ has order $q^2(q^4 - 1)$ and index 2 in $G$. It is perfect, since $q^2 \ge 4$. So $M = G'$, and $\Omega_4^-(q) \cong \mathrm{PSL}_2(q^2)$ too. For $q = 2$ this is the subgroup $A_5$ of $S_5$.
 :::
@@ -204,5 +204,5 @@ theorem transvection_keeps {R V : Type*} [CommRing R]
   ring
 ```
 
-The type of `B` says that it is linear in both variables. The assumption `hB` says `B v v = 0` for all `v`, and Mathlib derives `B v a = -B a v` from it. After `simp only` has multiplied out both sides, four products remain, and they cancel in any commutative ring.
+The type of `B` says that it is linear in both variables. The assumption `hB` says `B v v = 0` for all `v`, and Mathlib derives `B v a = -B a v` from it. After `simp only` the left side is `B v w` and two more terms, which cancel in any commutative ring.
 :::

@@ -11,7 +11,7 @@ Let $B$ be a nondegenerate alternating form on $\mathbb{F}_q^4$. Show that there
 :::
 
 ::: exercise exr:liet-dihedral {level=1}
-Show that $\mathrm{O}_2^+(q)$ is a dihedral group of order $2(q - 1)$, and that $\mathrm{O}_2^-(q)$ is a dihedral group of order $2(q + 1)$. Which group is $\mathrm{O}_2^+(3)$?
+Show that $\mathrm{O}_2^+(q)$ is a dihedral group of order $2(q - 1)$, and that $\mathrm{O}_2^-(q)$ is a dihedral group of order $2(q + 1)$. Which group is $\mathrm{O}_2^+(3)$? Here $\mathbb{Z}/2$ and the Klein four-group also count as dihedral groups, of orders 2 and 4.
 :::
 
 ::: exercise exr:liet-sp2 {level=1}
@@ -24,7 +24,7 @@ Show that each element of $\mathbb{F}_q$ is a sum of two squares. For $c \ne 0$ 
 :::
 
 ::: exercise exr:liet-zeros {level=2}
-Let $Q$ be a quadratic form on $\mathbb{F}_q^n$ that may be degenerate.
+Let $Q$ be a quadratic form on $V = \mathbb{F}_q^n$ that may be degenerate.
 
 1. Let $R$ be the set of the $r \in V^\perp$ with $Q(r) = 0$, and let $k = \dim R$. Express the number of zeros of $Q$ by the number of zeros of a nondegenerate form.
 2. Let $n = 2m$ and let $Q$ be nondegenerate of type $\varepsilon$. How many solutions has $Q(v) = c$ for $c \ne 0$?

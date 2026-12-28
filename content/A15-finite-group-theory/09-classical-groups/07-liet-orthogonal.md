@@ -13,7 +13,7 @@ $\mathrm{Sp}_4(2) \cong S_6$. The derived group of $\mathrm{Sp}_4(2)$ is isomorp
 :::
 
 ::: proof
-The space $E_6$ has dimension 4. So $S_6$ is isomorphic to a subgroup of $\mathrm{Sp}_4(2)$, and both groups have order 720. The derived group of $S_6$ is $A_6$, which is simple by @thm:alt-an-simple.
+The space $E_6$ has dimension 4. So $S_6$ is isomorphic to a subgroup of $\mathrm{Sp}_4(2)$, and both groups have order 720. The derived group of $S_6$ is $A_6$ by @thm:solv-sn, and it is simple by @thm:alt-an-simple.
 :::
 
 The 15 nonzero elements of $E_6$ are the 15 pairs of letters. Let us send $\{1,2\}, \{2,3\}, \{4,5\}, \{5,6\}$ to $1000, 0100, 0010, 0001$. Then $B$ becomes the form @eq:liet-b, and disjoint pairs become points on a common line.
@@ -36,7 +36,7 @@ The nonzero elements of $E_8$. Left: the 28 pairs of the eight letters as segmen
 ::: proof
 For 1, the group $S_8$ keeps $Q$ and acts faithfully on $E_8$. By the example $Q$ has type $+$, and $|\mathrm{O}_6^+(2)| = 40320 = |S_8|$. So the two groups are isomorphic. Let $a = \{i, j\}$. If $Y$ contains exactly one of the letters $i, j$, then $Y + a$ arises from $Y$ if we exchange $i$ and $j$. Otherwise $B(a, Y) = 0$, and the exchange does not change $Y$.
 
-For 2, @thm:liet-klein below says that $\mathrm{SL}_4(2) = \mathrm{PSL}_4(2)$ is isomorphic to the derived group of $\mathrm{O}_6^+(2)$. By part 1 this is the derived group of $S_8$, which is $A_8$.
+For 2, @thm:liet-klein below says that $\mathrm{SL}_4(2) = \mathrm{PSL}_4(2)$ is isomorphic to the derived group of $\mathrm{O}_6^+(2)$. By part 1 this is the derived group of $S_8$, which is $A_8$ by @thm:solv-sn.
 :::
 
 ## Reflections
@@ -82,7 +82,7 @@ For simple groups we must go to the derived group.
 Let $q$ be odd or $n$ even. $\Omega_n^\varepsilon(q)$ is the derived group of $\mathrm{O}_n^\varepsilon(q)$, and $\mathrm{P}\Omega_n^\varepsilon(q)$ is its quotient by the scalars that it contains. For odd $n$ we omit $\varepsilon$.
 :::
 
-Many books define $\Omega$ in another way, as the kernel of the spinor norm in $\mathrm{SO}_n^\varepsilon(q)$ for odd $q$, or of the Dickson invariant for even $q$. The Dickson invariant of $g$ is the rank of $g - 1$ modulo 2. For $n \ge 2$ this gives the same groups [@wilson2009], except for $\mathrm{O}_4^+(2)$. There the kernel has order 36 and the derived group has order 18. For $n = 2$ the orthogonal group is dihedral (@exr:liet-dihedral), and $\Omega_2^\pm(q)$ is the group of the squares of its rotations.
+Many books define $\Omega$ in another way, as the kernel of the spinor norm in $\mathrm{SO}_n^\varepsilon(q)$ for odd $q$, or of the Dickson invariant for even $q$. The spinor norm of a product of reflections $s_a$ is the product of the values $Q(a)$ modulo squares. The Dickson invariant of $g$ is the rank of $g - 1$ modulo 2. For $n \ge 2$ this gives the same groups [@wilson2009], except for $\mathrm{O}_4^+(2)$. There the kernel has order 36 and the derived group has order 18. For $n = 2$ the orthogonal group is dihedral (@exr:liet-dihedral), and $\Omega_2^\pm(q)$ is the group of the squares of its rotations.
 
 ::: theorem thm:liet-omega-simple (Simple orthogonal groups) {lean="none: stated without proof, and not in Mathlib"}
 Let $n \ge 5$, and let $q$ be odd if $n$ is odd. Then $\mathrm{P}\Omega_n^\varepsilon(q)$ is a nonabelian simple group, and
