@@ -7251,6 +7251,9 @@ Words that need a choice:
 | cone order; conic linear system; absolute polar | thứ tự nón; hệ tuyến tính nón; tập cực tuyệt đối, the polar of N7 |
 | adjoint of a linear map; the alternative (Farkas) | toán tử liên hợp, as in N7; định lý luân phiên, as in C4 |
 | subreflexive; regularly convex; partially finite convex program (notes of Chapter 1) | dưới phản xạ; lồi chính quy; quy hoạch lồi hữu hạn một phần |
+| decomposable space; normal integrand (Chapter 2) | không gian phân tích được; hàm dưới dấu tích phân chuẩn tắc |
+| strict epigraph; Lipschitz envelope; affine minorant | trên đồ thị ngặt; bao Lipschitz; cận dưới afin, as in C4 |
+| well; bridge (the common tangent segment of a figure) | giếng; đoạn nối |
 | variational analysis; integrand; filtering | giải tích biến phân; hàm dưới dấu tích phân; phép lọc |
 | short step; long step; predictor; corrector | bước ngắn; bước dài; bước dự báo; bước hiệu chỉnh |
 | scaling point | điểm co giãn |

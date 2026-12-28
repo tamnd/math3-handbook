@@ -1,0 +1,3 @@
+# The labels of figs/C17/c17-lcvf-strong-smooth.py in Vietnamese.
+'(a)~$f$: $1$-strongly convex, a corner at $0$': '(a)~$f$: $1$-lồi mạnh, điểm gãy tại $0$'
+'(b)~$f^* = \frac12 ((\lvert y \rvert - 1)_+)^2$: flat on $[-1, 1]$': '(b)~$f^* = \frac12 ((\lvert y \rvert - 1)_+)^2$: phẳng trên $[-1, 1]$'
