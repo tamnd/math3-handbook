@@ -1941,6 +1941,9 @@ symbols:
         meaning: the projective closure of an affine variety X, as \overline{X}
       - scope: N12
         meaning: the closure of a closable operator A
+      - scope: G24
+        meaning: 'the directed length from A to B on a line with a ruler, as \overline{AB}'
+        concept: directed-length
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -21778,3 +21781,8 @@ symbols:
   - latex: '\int_X'
     meaning: 'the degree of the part of dimension 0 of a cycle class on a proper scheme X over a field'
     volume: G14
+  # G24 Olympiad Geometry, Chapter 3
+  - latex: '\operatorname{pow}(., .)'
+    meaning: 'the power |OP|^2 - \rho^2 of a point P with respect to a circle with centre O and radius \rho, as \operatorname{pow}(P, \Gamma)'
+    concept: power-of-a-point
+    volume: G24
