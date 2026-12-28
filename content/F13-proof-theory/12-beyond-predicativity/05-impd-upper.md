@@ -19,7 +19,7 @@ If $I^{< \alpha}(t)$ has the rank $\omega \cdot \alpha$, then all premises have 
 
 3. from $A(I^{< \Omega}, t)$ infer $I^{< \Omega}(t)$, but only at a height of at least $\Omega$.
 
-Its premise has a larger rank than its conclusion. So the old method lowers the cut rank as far as $\Omega + 1$ and no further.
+Its premise can have a larger rank than its conclusion. So the old method lowers the cut rank as far as $\Omega + 1$ and no further.
 
 ## A cut that needs few premises
 

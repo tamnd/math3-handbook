@@ -76,7 +76,7 @@ The 14 notations up to size 2 are, in their order,
 $$ \begin{gathered} 0, \; 1, \; 2, \; \omega, \; \psi(0), \; \psi(0) + 1, \; \psi(0) \cdot 2, \; \psi(1), \; \psi(\psi(0)), \; \psi(\Omega), \\ \Omega, \; \Omega + 1, \; \Omega + \psi(0), \; \Omega \cdot 2 . \end{gathered} $$
 The tests sort all 904 notations up to size 5 and compare each pair again. For names below $\Gamma_0$ there is a second test. By @thm:impd-psi-values each notation below $\psi(\Omega^\Omega)$ has a code of @sec:pdic-codes. Up to size 7 there are 10985 of them, and both programs put them in the same order.
 
-A second program computes stages (@def:impd-inductive-definition). Its input is a finite list of rules. In each round it adds the conclusions whose premises are all in, until nothing new comes in. For the rumor up to 30 it finds 12 numbers, and the largest one, 28, comes in at round 4.
+The package `inductive` computes stages (@def:impd-inductive-definition). Its input is a finite list of rules. In each round it adds the conclusions whose premises are all in, until nothing new comes in. For the rumor up to 30 it finds 12 numbers, and the largest one, 28, comes in at round 4.
 
 ::: check chk:impd-computing
 

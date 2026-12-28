@@ -41,7 +41,7 @@ The *theorem with gaps* says: for each $N$, these trees with $\trianglelefteq$ a
 - It does not prove the theorem for all $N$ at once. This is a result of Friedman [@freund2022, Remark 2.7]. Simpson has written it up [@simpson1985].
 - With comprehension only for $\Pi^1_1$ formulas *without* parameters, $N = 2$ is already too much [@freund2022, Corollary 7.4]. The reason is the ordinal of this chapter: one can write the notations of @sec:impd-notation, in Freund's form, as trees with the labels 0 and 1.
 
-The same limit holds for a famous theorem of N. Robertson and P. Seymour: each infinite sequence of finite graphs has $i < j$ such that $G_i$ is a minor of $G_j$, that is, comes from it by deleting nodes and edges and contracting edges. Friedman, Robertson and Seymour showed that $\Pi^1_1\text{-}\mathsf{CA}_0$ does not prove it [@friedmanrobertsonseymour1987]. This is not proved here either [@freund2022, Remark 2.7].
+The same limit holds for a theorem of N. Robertson and P. Seymour: each infinite sequence of finite graphs has $i < j$ such that $G_i$ is a minor of $G_j$, that is, comes from it by deleting nodes and edges and contracting edges. Friedman, Robertson and Seymour showed that $\Pi^1_1\text{-}\mathsf{CA}_0$ does not prove it [@friedmanrobertsonseymour1987]. This is not proved here either [@freund2022, Remark 2.7].
 
 ::: check chk:impd-pi11
 

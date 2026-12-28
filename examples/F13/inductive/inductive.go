@@ -18,14 +18,14 @@ const MaxElement = 1_000_000
 
 // Errors for wrong input.
 var (
-	ErrBound = errors.New("the bound is negative or too large")
+	ErrBound = errors.New("the bound is too small or too large")
 	ErrRange = errors.New("a number of a rule is negative or larger than the bound")
 )
 
 // region stages
 
 // Stages returns the stage of each element of the least set that is closed under the rules (def:impd-inductive-definition).
-// A number that is not in the set is no key of the map.
+// A number that is not in the set is no key of the map. The time is the number of rounds times the number of rules.
 func Stages(rules []Rule, bound int) (map[int]int, error) {
 	if err := check(rules, bound); err != nil {
 		return nil, err
@@ -72,8 +72,8 @@ func check(rules []Rule, bound int) error {
 	return nil
 }
 
-// Rumor returns the rules of Section 12.1 for the numbers up to the bound: 1 is in, and n brings in 2n and 3n+1. A chain
-// of calls never goes down, so the rules above the bound do not matter for the numbers up to it.
+// Rumor returns the rules of Section 12.1 for the numbers up to the bound, which is at least 1: 1 is in, and n brings in
+// 2n and 3n+1. A chain of calls never goes down, so the rules above the bound do not matter for the numbers up to it.
 func Rumor(bound int) ([]Rule, error) {
 	if bound < 1 || bound > MaxElement {
 		return nil, fmt.Errorf("%d: %w", bound, ErrBound)

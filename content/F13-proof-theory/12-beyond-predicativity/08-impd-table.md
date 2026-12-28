@@ -22,7 +22,7 @@ The survey is [@rathjensieg2024], Rathjen's text is [@rathjen2017], and Freund's
 The ordinals of the table, from below. Each bar has its theories. The scale is not true: finitely many sums and powers of $\omega$ never lead from one ordinal of the table to the next.
 :::
 
-$\mathsf{PRA}$ has no signs for sets, so it is not in the table. By @cor:soar-friedman $\mathsf{WKL}_0$ proves no more $\Pi_2$ sentences than $\mathsf{PRA}$. A theory without the index $0$ has induction for all formulas of its language. $\mathsf{BI}$ is transfinite induction along each well-order for all formulas. And $\Delta^1_2\text{-}\mathsf{CA}$ is comprehension for the formulas that can be written both with $\forall Z_1 \exists Z_2$ and with $\exists Z_1 \forall Z_2$ in front. The letter $\mathrm{I}$ stands for a still larger sign that is closed under $\xi \mapsto \Omega_\xi$.
+$\mathsf{PRA}$ has no set variable $X$ (@def:gent-pax), so it is not in the table. By @cor:soar-friedman $\mathsf{WKL}_0$ proves no more $\Pi_2$ sentences than $\mathsf{PRA}$. A theory without the index $0$ has induction for all formulas of its language. $\mathsf{BI}$ is transfinite induction along each well-order for all formulas. And $\Delta^1_2\text{-}\mathsf{CA}$ is comprehension for the formulas that can be written both with $\forall Z_1 \exists Z_2$ and with $\exists Z_1 \forall Z_2$ in front. The letter $\mathrm{I}$ stands for a still larger sign that is closed under $\xi \mapsto \Omega_\xi$.
 
 The type theories are those of Martin-Löf, and Rathjen compares them with set theories and with second-order arithmetic. Without W-types, even infinitely many universes lead only to $\Gamma_0$. The axiom of univalence does not change this [@rathjen2017, Corollary 7.2]. A W-type (@def:indt-w-type) is an inductive definition of well-founded trees. One universe with W-types has the same strength as $\Delta^1_2\text{-}\mathsf{CA} + \mathsf{BI}$, and both prove the same $\Pi_2$ sentences. So inductive definitions, and not universes, make the large difference.
 
@@ -38,7 +38,7 @@ An ordinal analysis of a theory $T$ usually gives more than one number. We saw a
 
 - *Consistency.* One principle that goes beyond finite methods is enough: a certain falling sequence of names must end (@thm:gent-consistency).
 - *Functions.* One can say which programs $T$ proves to be total. For $\mathsf{PA}$ they are the functions below some $F_\alpha$ with $\alpha < \varepsilon_0$ (@thm:ptot-classification).
-- *Limits.* There are two ways to a true statement that $T$ does not prove. It can imply, provably in $T$, that the ordinal of $T$ is well-ordered, as the theorem of Kruskal and the theorem with gaps do. Or it gives a program that $T$ cannot prove to be total, as the game of Hercules does.
+- *Limits.* The ordinal gives two ways to a true statement that $T$ does not prove. It can imply, provably in $T$, that the ordinal of $T$ is well-ordered, as the theorem of Kruskal and the theorem with gaps do. Or it gives a program that $T$ cannot prove to be total, as the game of Hercules does.
 
 What does it *not* tell? It does not make a theory certain. That $\varepsilon_0$ is well-ordered is a claim too, and who doubts $\mathsf{PA}$ can also doubt this claim. The gain is that a question about all proofs becomes a question about one concrete order. For the names with $\Omega$ this is harder to see: our proof that they are well-ordered uses an uncountable set (@thm:impd-notation).
 

@@ -66,7 +66,7 @@ func TestCount(t *testing.T) {
 }
 
 // TestLinear sorts all 904 notations up to size 5 and compares each pair with the places in the sorted list. For all
-// 18706 notations up to size 7 it compares each notation with the 60 after it.
+// 18706 notations up to size 7 it compares each notation with the 60 before it and the 60 after it.
 func TestLinear(t *testing.T) {
 	check := func(all []Notation, width int) {
 		for i, a := range all {
