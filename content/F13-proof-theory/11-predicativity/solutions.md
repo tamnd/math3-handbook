@@ -109,7 +109,7 @@ By @thm:tfr-fixed-point there are fixed points above each ordinal. After $\Gamma
 ::: solution exr:pdic-two-powers
 $\mathsf{ACA}_0$ proves by @thm:pdic-girard-hirst: if $X$ is a well-order, then $\omega^X$ is one. Apply the same to the order $\omega^X$. So $\omega^{\omega^X}$ is a well-order.
 
-Now assume the statement for $\omega^{\omega^X}$, and let $X$ be a well-order. Suppose that $t_0 > t_1 > \dots$ is a falling sequence in $\omega^X$. Then the sums $\omega^{t_0} > \omega^{t_1} > \dots$ with one term each are a falling sequence in $\omega^{\omega^X}$, and $\mathsf{RCA}_0$ proves that it exists. This is false. So $\omega^X$ is a well-order, for each well-order $X$. By @thm:pdic-girard-hirst we have $\mathsf{ACA}_0$.
+Now assume the statement for $\omega^{\omega^X}$, and let $X$ be a well-order. Suppose that $t_0 > t_1 > \dots$ is a falling sequence in $\omega^X$. Then the sums $\omega^{t_0} > \omega^{t_1} > \dots$ with one term each are a falling sequence in $\omega^{\omega^X}$, and $\mathsf{RCA}_0$ proves that it exists. This is against the assumption. So $\omega^X$ is a well-order, for each well-order $X$. By @thm:pdic-girard-hirst we have $\mathsf{ACA}_0$.
 :::
 
 ::: solution exr:pdic-product

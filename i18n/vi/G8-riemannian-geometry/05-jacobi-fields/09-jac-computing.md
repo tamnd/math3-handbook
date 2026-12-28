@@ -1,7 +1,7 @@
 ---
 title: "Tính các điểm liên hợp"
 source: content/G8-riemannian-geometry/05-jacobi-fields/09-jac-computing.md
-source_hash: "bc5847a7"
+source_hash: "6b1b8e55"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Trong một bản đồ, phương trình đường trắc địa, các trường
 1. Chọn các vectơ $E_1, \dots, E_{n-1}$ tại $x$ tạo thành một cơ sở trực chuẩn của $v^\perp$. Đặt $A = 0$ và $B = 1$.
 2. Tính tensor $R$ tại điểm hiện tại bằng @alg:rcur-riemann, và ma trận đối xứng $r_{ab} = R(E_b, v, v, E_a)$.
 3. Áp dụng quy tắc Runge-Kutta cho hệ
-$$ \dot{x}^k = v^k , \quad \dot{v}^k = -\Gamma^k_{ij} v^i v^j , \quad \dot{E}_a^k = -\Gamma^k_{ij} v^i E_a^j , \quad \dot{A} = B , \quad \dot{B} = -rA . $$ {#eq:jac-program}
+$$ \dot{x}^k = v^k , \quad \dot{v}^k = -\Gamma^k_{ij} v^i v^j , \quad \dot{E}_a^k = -\Gamma^k_{ij} v^i E_a^j , \quad \dot{A} = B , \quad \dot{B} = -rA . $$
 4. Trả về $x, v, E_a, A, B$ tại thời điểm $t$.
 :::
 

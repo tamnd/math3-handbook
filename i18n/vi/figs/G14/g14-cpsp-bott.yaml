@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-cpsp-bott.py in Vietnamese.
+alt:
+  g14-cpsp-bott: "Bốn bảng, mỗi p từ 0 đến 3 ứng với một bảng, với các hàng q = 0 đến 3 và các cột m = -6 đến 6. Hàng q = 0 có các số ở bên phải m = p, hàng q = 3 có các số ở bên trái m = p - 3. Trong cột m = 0 có một số 1, nằm ở hàng q = p. Mọi vị trí khác là dấu chấm."

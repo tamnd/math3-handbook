@@ -1,0 +1,9 @@
+title: "Đối đồng điều của không gian xạ ảnh"
+budget: 36
+concepts: [cohomology-of-projective-space, trace-map-cohomology, projective-complete-intersection, bott-formula, splitting-type, horrocks-criterion]
+figures: [g14-cpsp-plane, g14-cpsp-line, g14-cpsp-exponents, g14-cpsp-simplex, g14-cpsp-intersection, g14-cpsp-bott, g14-cpsp-splitting, g14-cpsp-lift]
+sources: [serre1955, grothendieck1957a, bott1957, horrocks1964, okonekschneiderspindler1980, hazewinkelmartin1982, hartshorne1977, stacksproject2026, vakil2025, mathlib2026]
+source: content/G14-cohomology-of-schemes/03-projective-space/chapter.yaml
+source_hash: "8d6ba592"
+translator: agent
+reviewed_by: ""
