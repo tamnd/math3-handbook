@@ -40,6 +40,9 @@ $$ \mathbb{E}\Big[\sum_{i=1}^N X_i\Big] = \sum_{i \ge 1} \mathbb{E}\big[X_i \mat
 where the last step is the tail formula for a variable with integer values (@prop:tail-formula).
 :::
 
+::: lean prop:pexp-random-sum
+:::
+
 The condition holds when $N$ is independent of the whole sequence, as in P1. It also holds when the $X_i$ are independent and the decision $N \ge i$, to use the term $X_i$, depends only on $X_1, \ldots, X_{i-1}$. Then $N$ is a stopping time (Chapter 10). For $N$ Poisson with mean $3$ and $X_i$ exponential with mean $1$, $200\,000$ runs with seed $6$ give the mean $2.9996$ of the random sum, and the exact value is $3$.
 
 ## How much mass escapes
@@ -56,6 +59,9 @@ in $[0, \infty]$, and the limit in $K$ exists because the expression is nonincre
 For each $K > 0$, $X_n = \min(X_n, K) + (X_n - K)^+$. The bounded part tends to $\min(X, K)$ almost surely and is dominated by the constant $K$, so $\mathbb{E}[\min(X_n, K)] \to \mathbb{E}[\min(X, K)]$. Hence
 $$ \limsup_n \mathbb{E}[X_n] = \mathbb{E}[\min(X, K)] + \limsup_n \mathbb{E}\big[(X_n - K)^+\big] . $$
 As $K \to \infty$, $\mathbb{E}[\min(X, K)] \uparrow \mathbb{E}[X]$ by monotone convergence, and $\mathbb{E}[X] < \infty$. So the second term converges to $\limsup_n \mathbb{E}[X_n] - \mathbb{E}[X]$, and it is nonincreasing in $K$ because $(x - K)^+$ is. The left side is $\ge 0$ by Fatou's lemma. If the right side is $0$, then $\limsup_n \mathbb{E}[X_n] = \mathbb{E}[X] \le \liminf_n \mathbb{E}[X_n]$, again by Fatou's lemma, so the means converge.
+:::
+
+::: lean prop:pexp-escape
 :::
 
 For the spikes and $n > K$, $\mathbb{E}[(X_n - K)^+] = (n - K)/n \to 1$, so the escaped mass is $1$ for each $K$, which is $\limsup \mathbb{E}[X_n] - \mathbb{E}[X] = 1 - 0$. Since $x \mathbf{1}\{x > 2K\} \le 2 (x - K)^+ \le 2x \mathbf{1}\{x > K\}$ for $x \ge 0$, the escape is $0$ exactly when the tail means $\mathbb{E}[X_n \mathbf{1}\{X_n > K\}]$ are small for large $K$ and large $n$. The next section turns this into a property of a family, uniform integrability.

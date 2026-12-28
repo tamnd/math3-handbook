@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.45pt" height="142.17pt" viewBox="0 0 356.45 142.17">
-<!-- figure g24-dan-opening from figs/G24/g24-dan-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "g24-dan-opening", "source": "figs/G24/g24-dan-opening.py", "function": "opening", "labels": [], "sha256": "2266a49ee1927627979d0e47599338cc635855b4ef7073abc100f1cfadfce6be", "alt": "Two panels, each with two overlapping circles that meet at A at the top and B at the bottom. A grey line through A meets the left circle again at C and the right circle again at D; a grey line through B meets them again at E and F. The segments CE and DF are drawn thick, and they are parallel. In (a) A lies between C and D. In (b) the line through A runs down into the overlap, and C and D are on the same side of A."}</metadata>
+<!-- figure g24-dan-opening from figs/G24/g24-dan-opening.py, function opening; fig:dan-opening -->
+<metadata id="m3-figure">{"name": "g24-dan-opening", "source": "figs/G24/g24-dan-opening.py", "function": "opening", "labels": ["fig:dan-opening"], "sha256": "2266a49ee1927627979d0e47599338cc635855b4ef7073abc100f1cfadfce6be", "alt": "Two panels, each with two overlapping circles that meet at A at the top and B at the bottom. A grey line through A meets the left circle again at C and the right circle again at D; a grey line through B meets them again at E and F. The segments CE and DF are drawn thick, and they are parallel. In (a) A lies between C and D. In (b) the line through A runs down into the overlap, and C and D are on the same side of A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

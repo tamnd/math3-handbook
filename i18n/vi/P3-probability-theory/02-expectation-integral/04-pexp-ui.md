@@ -1,7 +1,7 @@
 ---
 title: Tính khả tích đều
 source: content/P3-probability-theory/02-expectation-integral/04-pexp-ui.md
-source_hash: "18a82a89"
+source_hash: "6fb69a14"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $$ \lim_{K \to \infty} \, \sup_{i \in I} \, \mathbb{E}\big[|X_i| \mathbf{1}\{|X_
 Kỳ vọng đuôi lớn nhất $\sup_n \mathbb{E}[|X_n| \mathbf{1}\{|X_n| > K\}]$ theo mức $K$. Với các gai $n \, \mathbf{1}\{U < 1/n\}$, nó luôn bằng $1$. Với các gai nhỏ hơn $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$, nó giảm như $1/K$. Với một biến mũ, nó bằng $(K + 1) e^{-K}$. Các chấm là các giá trị mô phỏng của @ex:pexp-ui-three-families.
 :::
 
-::: algorithm alg:pexp-ui-tail (Kỳ vọng đuôi thực nghiệm)
+::: algorithm alg:pexp-ui-tail (Kỳ vọng đuôi thực nghiệm) {lean="none: được các phép thử Go kiểm tra"}
 Đầu vào: một mẫu $x_1, \ldots, x_m$ của một biến ngẫu nhiên $X$ và một mức $K \ge 0$.
 
 1. Đặt $s = 0$.
@@ -111,6 +111,9 @@ Có thể chọn hàm $G$ lồi và không giảm.
 Ta chứng minh chiều “nếu”. Chiều “chỉ nếu”, với một $G$ lồi, là @exr:pexp-vallee-poussin-converse. Đặt $C = \sup_i \mathbb{E}[G(|X_i|)]$ và cố định $M > 0$. Chọn $K$ sao cho $G(x) \ge M x$ với mọi $x > K$. Trên biến cố $\{|X_i| > K\}$ ta có $|X_i| \le G(|X_i|)/M$, nên
 $$ \mathbb{E}\big[|X_i| \mathbf{1}\{|X_i| > K\}\big] \le \frac{\mathbb{E}[G(|X_i|)]}{M} \le \frac{C}{M} $$
 với mọi $i$. Vì $M$ tùy ý, các kỳ vọng đuôi tiến tới $0$ một cách đều.
+:::
+
+::: lean thm:pexp-vallee-poussin
 :::
 
 @fig:pexp-vallee-poussin minh họa phép kiểm tra này cho hai họ gai. Với $G(x) = x \log(1 + x)$, các gai $n \, \mathbf{1}\{U < 1/n\}$ cho $\mathbb{E}[G(X_n)] = \log(1 + n)$, không bị chặn. Tiêu chuẩn còn nói nhiều hơn thế: không có hàm $G$ nào với $G(x)/x \to \infty$ cho các trung bình bị chặn trên họ này. Các gai nhỏ hơn vượt qua phép kiểm tra với $G(x) = x^2$.

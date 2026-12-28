@@ -114,6 +114,9 @@ By the first lemma, $|X_n| \le e^{\varepsilon n}$ for all large $n$, almost sure
 For part 2, fix $K > 0$ and put $Z = \log^+ |X_1| / K$. Then $\mathbb{E}[Z] = \infty$. Now $\mathbb{P}(Z > n) \ge \mathbb{P}(Z > t)$ for $t \ge n$, so $\sum_{n \ge 0} \mathbb{P}(Z > n) \ge \int_0^\infty \mathbb{P}(Z > t) \, dt = \infty$. By the second lemma, $|X_n| > e^{K n}$ for infinitely many $n$, almost surely. So $\limsup_n |X_n|^{1/n} \ge e^K$ for each $K$, and $R = 0$.
 :::
 
+::: lean prop:indep-radius
+:::
+
 The standard normal law has $\mathbb{E}[\log^+ |X_1|] \le \mathbb{E}|X_1| < \infty$, so $R = 1$, as the simulation shows. The Cauchy law also gives $R = 1$, although it has no mean. A law with the tail $\mathbb{P}(|X_1| > t) = 1 / \log t$ for $t \ge e$ gives $R = 0$ (@exr:indep-radius-laws).
 
 ::: check chk:indep-tail

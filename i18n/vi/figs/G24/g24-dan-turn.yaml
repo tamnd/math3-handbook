@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-dan-turn.py in Vietnamese.
+'(a)~from $\ell$ to $m$': '(a)~từ $\ell$ đến $m$'
+'(b)~from $m$ to $\ell$': '(b)~từ $m$ đến $\ell$'
+alt:
+  g24-dan-turn: 'Hai hình với cùng hai đường thẳng l và m đi qua một điểm P; l dốc nhẹ lên về bên phải, còn m rất dốc. Trong (a), một mũi tên quay ngược chiều kim đồng hồ từ l đến m qua góc nhỏ giữa chúng, được ghi là góc định hướng từ l đến m. Trong (b), một mũi tên bắt đầu từ m và quay ngược chiều kim đồng hồ qua góc lớn hơn cho đến khi trùng với l, được ghi là góc định hướng từ m đến l.'

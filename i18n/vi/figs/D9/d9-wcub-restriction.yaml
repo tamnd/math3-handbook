@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-wcub-restriction.py in Vietnamese.
+alt:
+  d9-wcub-restriction: "Hai hình vuông cạnh nhau, là hai mặt của hình lập phương có dấu thứ nhất là cộng và là trừ. Mỗi đỉnh mang hai dấu còn lại, dấu của x_2 và dấu của x_3. Trong hình vuông bên trái, hai đỉnh có dấu của x_2 là trừ được tô kín; trong hình vuông bên phải, hai đỉnh có dấu của x_3 là trừ được tô kín. Phía dưới hai hình vuông là x_2 và x_3."

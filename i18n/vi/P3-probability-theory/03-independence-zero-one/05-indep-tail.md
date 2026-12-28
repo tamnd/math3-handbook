@@ -1,7 +1,7 @@
 ---
 title: Biến cố đuôi và luật 0-1 Kolmogorov
 source: content/P3-probability-theory/03-independence-zero-one/05-indep-tail.md
-source_hash: "71110593"
+source_hash: "047a968d"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,6 +116,9 @@ $$ \sum_{n \ge 1} \mathbb{P}\big( |X_n| > e^{\varepsilon n} \big) = \sum_{n \ge 
 Theo bổ đề thứ nhất, $|X_n| \le e^{\varepsilon n}$ với mọi $n$ lớn, hầu chắc chắn, nên $\limsup_n |X_n|^{1/n} \le e^{\varepsilon}$. Lấy $\varepsilon = 1/k$ với mọi $k$: limsup không vượt quá $1$. Với chiều còn lại, có $\delta > 0$ với $p = \mathbb{P}(|X_1| > \delta) > 0$, vì $X_1$ không hầu chắc chắn bằng $0$. Các biến cố $\{|X_n| > \delta\}$ độc lập và có tổng các xác suất bằng $\infty$. Theo bổ đề thứ hai, $|X_n| > \delta$ với vô hạn $n$, và với các $n$ này, $|X_n|^{1/n} > \delta^{1/n} \to 1$. Do đó limsup ít nhất bằng $1$.
 
 Với phần 2, cố định $K > 0$ và đặt $Z = \log^+ |X_1| / K$. Khi đó $\mathbb{E}[Z] = \infty$. Ta có $\mathbb{P}(Z > n) \ge \mathbb{P}(Z > t)$ với $t \ge n$, nên $\sum_{n \ge 0} \mathbb{P}(Z > n) \ge \int_0^\infty \mathbb{P}(Z > t) \, dt = \infty$. Theo bổ đề thứ hai, $|X_n| > e^{K n}$ với vô hạn $n$, hầu chắc chắn. Do đó $\limsup_n |X_n|^{1/n} \ge e^K$ với mỗi $K$, và $R = 0$.
+:::
+
+::: lean prop:indep-radius
 :::
 
 Phân phối chuẩn tắc có $\mathbb{E}[\log^+ |X_1|] \le \mathbb{E}|X_1| < \infty$, nên $R = 1$, đúng như mô phỏng cho thấy. Phân phối Cauchy cũng cho $R = 1$, mặc dù nó không có kỳ vọng. Một phân phối có đuôi $\mathbb{P}(|X_1| > t) = 1 / \log t$ với $t \ge e$ cho $R = 0$ (@exr:indep-radius-laws).

@@ -1,0 +1,13 @@
+code: D9
+title: Hàm Boole
+slug: boolean-functions
+level: graduate
+budget: 350
+prerequisites: [D4]
+lean_lib: D9
+chapters:
+  - 01-fourier-expansion
+source: content/D9-boolean-functions/volume.yaml
+source_hash: "6bf0cbdb"
+translator: agent
+reviewed_by: ""

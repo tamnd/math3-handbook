@@ -383,7 +383,7 @@ level: graduate
 prereqs: [C4, N7]
 pages: 450
 msc: [90C, 49J, 52A, 65K]
-status: planned
+status: writing
 ```
 
 **Why read it.** Convex analysis is the theory behind duality, nonsmooth optimization and interior point methods. This volume develops conjugate functions, subdifferentials and monotone operators, then conic programming and the theory of self-concordant barriers that gives polynomial-time algorithms.

@@ -7192,3 +7192,291 @@ Terms that the plan homes, by chapter, with the other words that recur.
 | 11 | pencil of lines; perspectivity; pole; polar; Apollonius circle; harmonic quadrilateral | chùm đường thẳng; phép phối cảnh; cực; đường đối cực; đường tròn Apollonius; tứ giác điều hòa |
 | 11 | Brocard's theorem; butterfly theorem; La Hire's theorem | định lý Brocard; định lý con bướm; định lý La Hire |
 | 12 | Pascal's theorem; Brianchon's theorem; Feuerbach's theorem; Feuerbach point | định lý Pascal; định lý Brianchon; định lý Feuerbach; điểm Feuerbach |
+
+### 5.54 Convex analysis (C17)
+
+These words were decided from the plan (docs/plan/92_c17.md) and compared with the registry and with the Vietnamese pages of C4 and N7. They hold for the whole volume. The words of those volumes stay: tập cực (polar set), nón đối ngẫu (dual cone), dưới gradient (subgradient), dưới vi phân (subdifferential), hàm liên hợp (conjugate), trên đồ thị (epigraph), hàm chỉ của một tập (indicator function), khe đối ngẫu (duality gap), đối ngẫu mạnh (strong duality), toán tử gần kề (proximal operator), bao Moreau (Moreau envelope), không giãn chặt (firmly nonexpansive), hàm chắn (barrier), tự tương hợp (self-concordant), đường trung tâm (central path), phương pháp bám đường (path-following method), độ giảm Newton (Newton decrement), quy hoạch nửa xác định (semidefinite program), nón tiếp xúc (tangent cone) and nón pháp tuyến (normal cone).
+
+These words have no firm source and wait for a native reader (#2560): infimal convolution, recession cone, quasi-relative interior, coderivative, metric regularity, epi-convergence, spindle, spectrahedron, facial reduction, exposing vector, nice cone, singularity degree, hyperbolicity cone, derivative cone, universal barrier, entropic barrier and self-scaled barrier.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| polar cone; polar set; one-sided polar | nón cực; tập cực; tập cực một phía. Nón đối ngẫu is the dual cone, and the two differ by a sign |
+| resolvent (of a monotone operator) | giải thức, as in N7. The first use in a chapter has toán tử đơn điệu |
+| barrier (function); barrier (obstacle to a proof) | hàm chắn; rào cản, as in D14 |
+| support function; support point; supporting functional | hàm tựa; điểm tựa; phiếm hàm tựa |
+| proper (function); proper cone | chính thường; nón chính thường, which is closed, has interior points and contains no line |
+| closure of a function; closed convex hull | bao đóng của hàm; bao lồi đóng |
+| to be attained (a value) | đạt được |
+| qualification (condition) | điều kiện chính quy của ràng buộc |
+| saddle point; saddle function | điểm yên ngựa; hàm yên ngựa |
+| set-valued operator; graph; domain; range | toán tử đa trị; đồ thị; miền hữu hiệu; miền giá trị |
+| maximal (operator); maximal (element) | cực đại |
+| descent method; forward-backward method; splitting | phương pháp giảm; phương pháp tiến-lùi; phép tách |
+| shadow sequence | dãy bóng |
+| firmly nonexpansive; averaged; co-coercive | không giãn chặt; trung bình hóa; đồng bức |
+| flow; contraction semigroup | dòng; nửa nhóm co |
+| facet; face; exposed face | mặt tối đa; mặt; mặt lộ, as in C7 |
+| edge path; diameter of a polyhedron | đường đi theo cạnh; đường kính của tập đa diện |
+| bit size; relaxation | độ dài bit; nới lỏng |
+| slack; slack vector | phần bù; vectơ bù, as in C4 |
+| strict point (a feasible point in the interior) | điểm chấp nhận được ngặt |
+| slice; shadow; lift | lát cắt; bóng; phép nâng |
+| weak infeasibility; strong infeasibility | vô nghiệm yếu; vô nghiệm mạnh |
+| certificate | chứng chỉ, as in C4 and D12 |
+| eigenvalues of a point (hyperbolic polynomial) | trị riêng của một điểm |
+| ruler; wall (Chapter 11) | thước đo; vách |
+| short step; long step; predictor; corrector | bước ngắn; bước dài; bước dự báo; bước hiệu chỉnh |
+| scaling point | điểm co giãn |
+| milestone; stated without proof | cột mốc; chỉ phát biểu |
+
+Terms that the plan homes, by chapter.
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | dual pair; algebraic interior; quasi-relative interior | cặp đối ngẫu; phần trong đại số; phần trong tựa tương đối |
+| 1 | bipolar theorem; polar cone; recession cone | định lý song cực; nón cực; nón lùi xa |
+| 1 | support point of a convex set; Bishop-Phelps theorem; Krein-Šmulian theorem | điểm tựa của một tập lồi; định lý Bishop-Phelps; định lý Krein-Šmulian |
+| 2 | proper convex function; lower semicontinuous function; Fenchel-Moreau theorem | hàm lồi chính thường; hàm nửa liên tục dưới; định lý Fenchel-Moreau |
+| 2 | infimal convolution; recession function; convex integral functional | tích chập infimum; hàm lùi xa; phiếm hàm tích phân lồi |
+| 3 | ε-subdifferential; Ekeland's variational principle; cyclically monotone set | ε-dưới vi phân; nguyên lý biến phân Ekeland; tập đơn điệu tuần hoàn |
+| 3 | Asplund space; duality mapping | không gian Asplund; ánh xạ đối ngẫu |
+| 4 | perturbation function; Fenchel-Rockafellar duality; Robinson-Ursescu theorem | hàm nhiễu; đối ngẫu Fenchel-Rockafellar; định lý Robinson-Ursescu |
+| 4 | Attouch-Brezis condition; Sion's minimax theorem; Toland duality | điều kiện Attouch-Brezis; định lý minimax Sion; đối ngẫu Toland |
+| 5 | monotone operator; maximally monotone operator; Fitzpatrick function | toán tử đơn điệu; toán tử đơn điệu cực đại; hàm Fitzpatrick |
+| 5 | resolvent of a monotone operator; Yosida approximation; Fejér monotone sequence | giải thức của toán tử đơn điệu; xấp xỉ Yosida; dãy đơn điệu Fejér |
+| 5 | averaged operator; Krasnosel'skiĭ-Mann iteration; proximal point algorithm | toán tử trung bình hóa; phép lặp Krasnosel'skiĭ-Mann; thuật toán điểm gần kề |
+| 5 | Douglas-Rachford splitting; gradient flow of a convex function | phép tách Douglas-Rachford; dòng gradient của hàm lồi |
+| 6 | generalized directional derivative; Clarke subdifferential; Fréchet normal cone | đạo hàm theo hướng suy rộng; dưới vi phân Clarke; nón pháp tuyến Fréchet |
+| 6 | limiting normal cone; limiting subdifferential; extremal principle for closed sets | nón pháp tuyến giới hạn; dưới vi phân giới hạn; nguyên lý cực trị cho các tập đóng |
+| 6 | metric regularity; Lyusternik-Graves theorem; coderivative; epi-convergence | tính chính quy mêtric; định lý Lyusternik-Graves; đối đạo hàm; hội tụ trên đồ thị |
+| 7 | strict complementarity; Hoffman's error bound; bit size of a linear program | tính bù chặt; chặn sai số Hoffman; độ dài bit của quy hoạch tuyến tính |
+| 7 | Hirsch conjecture; spindle; smoothed analysis | giả thuyết Hirsch; đa diện hình thoi; phân tích trơn hóa |
+| 8 | conic program; Lorentz cone; exponential cone; power cone | quy hoạch nón; nón Lorentz; nón mũ; nón lũy thừa |
+| 8 | conic representation; spectrahedron; spectrahedral shadow; linear matrix inequality | biểu diễn nón; phổ diện; bóng của phổ diện; bất đẳng thức ma trận tuyến tính |
+| 8 | S-lemma; robust linear program; symmetric cone; Euclidean Jordan algebra | S-bổ đề; quy hoạch tuyến tính bền vững; nón đối xứng; đại số Jordan Euclid |
+| 9 | conic duality theorem; weakly infeasible system; minimal face; facially exposed cone | định lý đối ngẫu nón; hệ vô nghiệm yếu; mặt tối thiểu; nón có mọi mặt lộ |
+| 9 | nice cone; exposing vector; facial reduction; singularity degree | nón đẹp; vectơ làm lộ mặt; phép rút gọn mặt; bậc kỳ dị |
+| 10 | hyperbolic polynomial; hyperbolicity cone; derivative cone | đa thức hypebolic; nón hypebolic; nón đạo hàm |
+| 10 | determinantal representation; generalized Lax conjecture; hyperbolic program | biểu diễn định thức; giả thuyết Lax tổng quát; quy hoạch hypebolic |
+| 11 | local norm; Dikin ellipsoid; self-concordant barrier; barrier parameter | chuẩn địa phương; ellipsoid Dikin; hàm chắn tự tương hợp; tham số của hàm chắn |
+| 11 | analytic centre; logarithmically homogeneous barrier; conjugate barrier | tâm giải tích; hàm chắn thuần nhất lôgarit; hàm chắn liên hợp |
+| 11 | universal barrier; entropic barrier | hàm chắn phổ dụng; hàm chắn entropy |
+| 12 | central path of a conic program; self-scaled barrier | đường trung tâm của quy hoạch nón; hàm chắn tự co giãn |
+| 12 | Nesterov-Todd direction; tropical central path | hướng Nesterov-Todd; đường trung tâm nhiệt đới |
+
+### 5.55 Boolean functions (D9)
+
+These words were decided from the plan (docs/plan/91_d9.md) and compared with the registry and with the Vietnamese pages of D4, D14, P3 and P8. They hold for the whole volume. The words of those volumes stay: hàm Boole (Boolean function), xác suất tới hạn (critical probability), ngưỡng kỳ vọng (expectation threshold), ngưỡng sắc (sharp threshold), ngưỡng thô (coarse threshold), tập trên with its form họ tăng (up-set), bất đẳng thức Harris (Harris's inequality), phép thử tính tuyến tính (linearity test), đa số (majority), hàm chẵn lẻ (parity function), chứng chỉ (certificate), nhiễu (noise), nửa không gian (halfspace), vectơ Gauss (Gaussian vector), phép ghép cặp (coupling) and giả thuyết trò chơi duy nhất (unique games conjecture).
+
+These words have no firm source and wait for a native reader (#2560): bent function, tribes function, dictator, junta, noise stability, noise sensitivity, pivotal coordinate, block sensitivity, spectral concentration, small-set expansion, level-k inequality, "majority is stablest" and invariance principle for polynomials.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| cube; Boolean cube; hypercube (the graph) | hình lập phương; hình lập phương Boole; đồ thị siêu lập phương, as in D3. Khối lập phương is the solid body |
+| bit; sign; "true"; "false" | bit; dấu; "đúng"; "sai" |
+| character (of the cube) | đặc trưng, as in N8 |
+| weight (at a degree); degree | trọng lượng; bậc. Trọng số is a weight of a voter or of a linear threshold function |
+| restriction (of a function on bits); random restriction | hạn chế; hạn chế ngẫu nhiên. Thu hẹp stays for the restriction of a map to a set |
+| majority; tribes; dictator; parity | hàm đa số; hàm bộ lạc; hàm độc tài; hàm chẵn lẻ |
+| recursive majority; address function | hàm đa số đệ quy; hàm địa chỉ |
+| influence; total influence; influence of a coordinate | độ ảnh hưởng; tổng độ ảnh hưởng; độ ảnh hưởng của một tọa độ. Hàm ảnh hưởng is the influence function of P7 |
+| pivotal; pivotal coordinate | then chốt; tọa độ then chốt |
+| sensitivity (of a Boolean function); sensitive bit; block | độ nhạy; bit nhạy; khối |
+| noise sensitivity; noise sensitive | độ nhạy với nhiễu; nhạy với nhiễu |
+| noise stability; noise stable | độ ổn định với nhiễu; ổn định với nhiễu |
+| ρ-correlated | tương quan với hệ số ρ |
+| query (to a table); example (for learning) | câu hỏi, as in D14; ví dụ |
+| test; to accept; to reject | phép thử; chấp nhận; bác bỏ. Kiểm định is a statistical test |
+| distance (between functions); ε-close; ε-far | khoảng cách; ε-gần; ε-xa |
+| concentrated up to degree d | tập trung đến bậc d |
+| hypothesis (of a learner) | giả thuyết của thuật toán học |
+| linear threshold function; halfspace | hàm ngưỡng tuyến tính; nửa không gian. Hàm ngưỡng alone is the threshold function of D4 |
+| candidate; vote; ranking; election | ứng viên; phiếu; thứ tự xếp hạng; cuộc bầu cử |
+| rational result; circle (of Condorcet) | kết quả hợp lý; vòng quẩn |
+| hypercontractive; hypercontractivity | siêu co; tính siêu co, as in D4 |
+| tail; level | đuôi; mức |
+| biased bit; p-biased | bit lệch; lệch p |
+| window (of a threshold) | cửa sổ |
+| transitive (function, up-set) | bắc cầu |
+| Gaussian space; Gaussian variable | không gian Gauss; biến Gauss |
+| replacement method | phương pháp thay thế, as in P3 |
+| plurality; the plurality question | đa số tương đối; câu hỏi về hàm đa số tương đối |
+| cut; maximum cut | lát cắt; lát cắt cực đại |
+| open (problem); stated | mở; chỉ phát biểu |
+
+Terms that the plan homes, by chapter.
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Boolean cube; character of the cube; Fourier expansion on the cube | hình lập phương Boole; đặc trưng của hình lập phương Boole; khai triển Fourier trên hình lập phương Boole |
+| 1 | Fourier weight; convolution on the cube; random restriction | trọng lượng Fourier; tích chập trên hình lập phương Boole; hạn chế ngẫu nhiên |
+| 1 | dictator function; bent function; uncertainty principle on the cube | hàm độc tài; hàm bent; nguyên lý bất định trên hình lập phương Boole |
+| 2 | influence of a coordinate; pivotal coordinate; total influence | độ ảnh hưởng của một tọa độ; tọa độ then chốt; tổng độ ảnh hưởng |
+| 2 | discrete derivative on the cube; Poincaré inequality on the cube | đạo hàm rời rạc trên hình lập phương Boole; bất đẳng thức Poincaré trên hình lập phương Boole |
+| 2 | edge isoperimetric inequality of the cube; tribes function | bất đẳng thức đẳng chu theo cạnh của hình lập phương Boole; hàm bộ lạc |
+| 3 | decision tree for a Boolean function; certificate complexity; sensitivity of a Boolean function | cây quyết định của hàm Boole; độ phức tạp chứng chỉ; độ nhạy của hàm Boole |
+| 3 | block sensitivity; Fourier degree; Huang's sensitivity theorem | độ nhạy theo khối; bậc Fourier; định lý độ nhạy của Huang |
+| 4 | ρ-correlated inputs; noise operator; noise stability; noise sensitivity | hai đầu vào tương quan với hệ số ρ; toán tử nhiễu; độ ổn định với nhiễu; độ nhạy với nhiễu |
+| 4 | Condorcet paradox; Arrow's theorem for three candidates; linear threshold function | nghịch lý Condorcet; định lý Arrow cho ba ứng viên; hàm ngưỡng tuyến tính |
+| 5 | BLR test; self-correction; dictator test | phép thử BLR; phép tự sửa; phép thử hàm độc tài |
+| 5 | spectral concentration; learning under the uniform distribution; low-degree algorithm | sự tập trung phổ; học dưới phân phối đều; thuật toán bậc thấp |
+| 5 | width of a DNF formula; Goldreich-Levin algorithm; Fourier 1-norm | độ rộng của công thức DNF; thuật toán Goldreich-Levin; 1-chuẩn Fourier |
+| 6 | Bonami lemma; hypercontractive inequality; two-point inequality | bổ đề Bonami; bất đẳng thức siêu co; bất đẳng thức hai điểm |
+| 6 | small-set expansion of the noisy cube; level-k inequality; Friedgut-Kalai-Naor theorem | tính nở của các tập nhỏ trên hình lập phương có nhiễu; bất đẳng thức mức k; định lý Friedgut-Kalai-Naor |
+| 7 | Kahn-Kalai-Linial theorem; Talagrand's influence inequality; transitive function | định lý Kahn-Kalai-Linial; bất đẳng thức Talagrand về độ ảnh hưởng; hàm bắc cầu |
+| 7 | Benjamini-Kalai-Schramm theorem; junta; Friedgut's junta theorem | định lý Benjamini-Kalai-Schramm; junta; định lý junta của Friedgut |
+| 8 | p-biased Fourier basis; Margulis-Russo formula | cơ sở Fourier lệch p; công thức Margulis-Russo |
+| 8 | Friedgut-Kalai theorem; coarse threshold | định lý Friedgut-Kalai; ngưỡng thô |
+| 9 | Gaussian space; Gaussian noise operator; Hermite expansion | không gian Gauss; toán tử nhiễu Gauss; khai triển Hermite |
+| 9 | Gaussian hypercontractivity; invariance principle for multilinear polynomials | tính siêu co Gauss; nguyên lý bất biến cho đa thức đa tuyến tính |
+| 9 | influence in a multilinear polynomial | độ ảnh hưởng trong một đa thức đa tuyến tính |
+| 10 | Gaussian noise stability of a halfspace; Borell's noise stability theorem | độ ổn định với nhiễu Gauss của một nửa không gian; định lý Borell về độ ổn định với nhiễu |
+| 10 | majority is stablest theorem; low-degree influence; dictator test for maximum cut | định lý "hàm đa số là ổn định nhất"; độ ảnh hưởng bậc thấp; phép thử hàm độc tài cho lát cắt cực đại |
+
+### 5.56 Topos theory (F10)
+
+These words were decided from the plan (docs/plan/93_f10.md) and compared with the registry and with the Vietnamese pages of F6, F2, F9, G13 and G14. They hold for the whole volume. The words of F6 stay: vật (object), vật con (subobject), tiền bó (presheaf), bó (sheaf), thớ (stalk), bó hóa (sheafification), đơn cấu, toàn cấu, phép liên hợp, đối giới hạn lọc (filtered colimit) and phạm trù đóng Descartes. The words of F9 stay for forcing.
+
+These words have no firm source and wait for a native reader (#2560): topos and site (both kept as nouns), sieve, frame (of open sets), effective equivalence relation, comparison lemma, flat functor, filterquotient, tripos, assembly, modest set, realizer, collapse topos, bridge.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| topos; toposes; Grothendieck topos; elementary topos | topos, not translated; các topos; topos Grothendieck; topos sơ cấp |
+| site; small site; site of rings; site of definition | site, not translated, explained at the first use as a category with a notion of cover; site nhỏ; site các vành; site xác định topos |
+| sieve; covering sieve; closed sieve | sàng; sàng phủ; sàng đóng. The sieve of number theory has the same word and never stands near |
+| to cover; covering family; cover | phủ; họ phủ; phủ |
+| stage; restriction along an arrow | giai đoạn; hạn chế theo một mũi tên |
+| varying set | tập biến thiên |
+| truth value; object of truth values | giá trị chân lý; vật các giá trị chân lý |
+| subobject classifier; classifying map | bộ phân loại vật con; ánh xạ phân loại |
+| power object; membership relation; singleton map | vật tập lũy thừa; quan hệ thuộc; ánh xạ tập một phần tử. Vật lũy thừa is the exponential object of F6, and tập lũy thừa is the power set of F1 |
+| global element; global section | phần tử toàn cục; lát cắt toàn cục |
+| section (of a sheaf); section (of an epi) | lát cắt; nghịch đảo phải, as in F6, so that the two never have one word |
+| frame; map of frames | khung; ánh xạ khung |
+| Heyting algebra; Heyting implication; regular element | đại số Heyting; phép kéo theo Heyting; phần tử chính quy |
+| excluded middle; Boolean topos | luật bài trung; topos Boole |
+| basis for a topology on a category | cơ sở của một tôpô Grothendieck |
+| matching family; amalgamation; to glue | họ tương thích; phần tử dán; dán |
+| separated presheaf; separated object | tiền bó tách; vật tách |
+| locally surjective; locally injective | toàn ánh địa phương; đơn ánh địa phương |
+| associated sheaf; plus construction | bó liên kết; phép dựng cộng |
+| stable under pullback | ổn định qua kéo lùi |
+| disjoint coproduct; kernel pair; effective equivalence relation | đối tích rời; cặp hạt nhân; quan hệ tương đương hữu hiệu |
+| generating set of objects | tập sinh các vật |
+| natural numbers object | vật số tự nhiên |
+| well-pointed topos | topos có đủ phần tử toàn cục |
+| internal language; internal logic; stage by stage | ngôn ngữ nội tại; logic nội tại; theo từng giai đoạn |
+| formula in context; sequent in context; empty sort | công thức trong ngữ cảnh; dãy suy diễn trong ngữ cảnh, as in F7 and F13; loại rỗng |
+| geometric morphism; inverse image; direct image | cấu xạ hình học; ảnh ngược; ảnh trực tiếp, as in F6 |
+| flat functor; filtering functor | hàm tử phẳng; hàm tử lọc |
+| point of a topos; enough points; sober space | điểm của topos; đủ điểm; không gian sober |
+| torsor in a topos | torsor trong topos, as in G14 |
+| surjection and embedding (of toposes); subtopos | phép toàn ánh hình học; phép nhúng hình học; topos con |
+| closure operator; dense subobject; closed subobject | toán tử bao đóng; vật con trù mật; vật con đóng |
+| double negation topology | tôpô phủ định kép |
+| condition (in a poset of finite partial functions) | điều kiện, as in F9 |
+| generic; generic model; generic subobject | generic; mô hình generic; vật con generic, as in F9 |
+| constant sheaf | bó hằng |
+| geometric formula; geometric theory; coherent theory | công thức hình học; lý thuyết hình học; lý thuyết mạch lạc |
+| classifying topos; object classifier | topos phân loại; topos phân loại vật |
+| syntactic category; syntactic site | phạm trù cú pháp; site cú pháp |
+| Morita equivalence of theories; bridge | tương đương Morita của các lý thuyết; cầu nối |
+| partial combinatory algebra; combinator | đại số tổ hợp tử bộ phận; tổ hợp tử |
+| realizer; to realize; tracked map | phần tử hiện thực hóa; hiện thực hóa; ánh xạ có phần tử theo dõi |
+| assembly; modest set; partial equivalence relation | assembly, not translated; tập khiêm tốn; quan hệ tương đương bộ phận |
+| tripos; realizability topos; effective topos | tripos; topos hiện thực hóa; topos hữu hiệu |
+| milestone; stated without proof | cột mốc; chỉ phát biểu |
+
+The concepts that F10 homes, by chapter:
+
+| Ch. | English | Vietnamese |
+|---|---|---|
+| 1 | sieve; subobject classifier; object of truth values; power object | sàng; bộ phân loại vật con; vật các giá trị chân lý; vật tập lũy thừa |
+| 1 | Heyting algebra; Heyting implication; subpresheaf; global element | đại số Heyting; phép kéo theo Heyting; tiền bó con; phần tử toàn cục |
+| 2 | Grothendieck topology; site; covering sieve; basis for a Grothendieck topology | tôpô Grothendieck; site; sàng phủ; cơ sở của tôpô Grothendieck |
+| 2 | matching family; separated presheaf; canonical topology; subcanonical topology | họ tương thích; tiền bó tách; tôpô chính tắc; tôpô dưới chính tắc |
+| 2 | atomic topology; dense topology; frame (lattice); Zariski site | tôpô nguyên tử; tôpô trù mật; khung; site Zariski |
+| 3 | plus construction; associated sheaf on a site; locally surjective map; closed sieve; subsheaf | phép dựng cộng; bó liên kết trên site; ánh xạ toàn ánh địa phương; sàng đóng; bó con |
+| 3 | comparison lemma; dense subsite; Grothendieck topos; continuous G-set | bổ đề so sánh; site con trù mật; topos Grothendieck; G-tập liên tục |
+| 4 | disjoint coproduct; kernel pair; internal equivalence relation; effective equivalence relation; effective epimorphism | đối tích rời; cặp hạt nhân; quan hệ tương đương nội tại; quan hệ tương đương hữu hiệu; toàn cấu hữu hiệu |
+| 4 | generating set of objects; Giraud's theorem; localic topos; pretopos | tập sinh các vật; định lý Giraud; topos locale; tiền topos |
+| 5 | elementary topos; singleton map; Beck-Chevalley condition; reflexive pair; slice topos; Boolean topos | topos sơ cấp; ánh xạ tập một phần tử; điều kiện Beck-Chevalley; cặp phản xạ; topos lát cắt; topos Boole |
+| 5 | natural numbers object; well-pointed topos; logical functor; elementary theory of the category of sets; dependent product | vật số tự nhiên; topos có đủ phần tử toàn cục; hàm tử logic; lý thuyết sơ cấp của phạm trù các tập hợp; tích phụ thuộc |
+| 6 | internal language of a topos; Kripke-Joyal semantics; formula in context; sequent in context | ngôn ngữ nội tại của topos; ngữ nghĩa Kripke-Joyal; công thức trong ngữ cảnh; dãy suy diễn trong ngữ cảnh |
+| 6 | object of Dedekind real numbers; internal axiom of choice; external axiom of choice; Diaconescu's theorem on choice | vật các số thực Dedekind; tiên đề chọn nội tại; tiên đề chọn ngoại tại; định lý Diaconescu về tiên đề chọn |
+| 7 | geometric morphism; inverse image functor; flat functor; filtering functor; morphism of sites | cấu xạ hình học; hàm tử ảnh ngược; hàm tử phẳng; hàm tử lọc; cấu xạ site |
+| 7 | point of a topos; enough points; sober space; coherent site; Deligne's theorem on points; torsor in a topos; étale geometric morphism | điểm của topos; đủ điểm; không gian sober; site mạch lạc; định lý Deligne về điểm; torsor trong topos; cấu xạ hình học étale |
+| 8 | Lawvere-Tierney topology; universal closure operator; dense subobject; closed subobject; subtopos | tôpô Lawvere-Tierney; toán tử bao đóng phổ dụng; vật con trù mật; vật con đóng; topos con |
+| 8 | geometric embedding; geometric surjection; double negation topology; open subtopos; closed subtopos | phép nhúng hình học; phép toàn ánh hình học; tôpô phủ định kép; topos con mở; topos con đóng |
+| 9 | Cohen topos; constant sheaf on a site; generic subobject; continuum hypothesis in a topos; filterquotient of a topos; collapse topos | topos Cohen; bó hằng trên site; vật con generic; giả thuyết continuum trong topos; thương của topos theo bộ lọc; topos làm sụp |
+| 10 | object classifier; geometric formula; geometric theory; model in a topos; syntactic category; syntactic site | topos phân loại vật; công thức hình học; lý thuyết hình học; mô hình trong topos; phạm trù cú pháp; site cú pháp |
+| 10 | classifying topos; generic model; coherent theory; Zariski topos; Morita equivalence of theories; Schanuel topos | topos phân loại; mô hình generic; lý thuyết mạch lạc; topos Zariski; tương đương Morita của các lý thuyết; topos Schanuel |
+| 11 | partial combinatory algebra; combinatory completeness; Kleene's first algebra; graph model; realizer; assembly | đại số tổ hợp tử bộ phận; tính đầy đủ tổ hợp; đại số thứ nhất của Kleene; mô hình đồ thị; phần tử hiện thực hóa; assembly |
+| 11 | modest set; partial equivalence relation; tripos; realizability topos; effective topos | tập khiêm tốn; quan hệ tương đương bộ phận; tripos; topos hiện thực hóa; topos hữu hiệu |
+| 12 | sheaf with values in a category; universe levels of a site; cocontinuous functor of sites | bó nhận giá trị trong một phạm trù; các mức vũ trụ của site; hàm tử đối liên tục giữa các site |
+
+### 5.57 Convex geometry (G26)
+
+These words were decided from the plan (docs/plan/90_g26.md) and compared with the registry and with the Vietnamese pages of C4, C7, N7, N20, G2, G3 and P8. They hold for the whole volume. The words of those volumes stay: bao lồi (convex hull), bao afin (affine hull), phần trong tương đối (relative interior), siêu phẳng tựa (supporting hyperplane), siêu phẳng tách (separating hyperplane), đa diện lồi (polytope), tập đa diện (polyhedron), mặt tối đa (facet), nón pháp tuyến (normal cone), điểm lộ (exposed point), điểm cực biên (extreme point), lồi ngặt (strictly convex), dưới gradient (subgradient), hàm tựa (support function), khoảng cách Hausdorff (Hausdorff distance), phép đối xứng hóa Steiner (Steiner symmetrization), vĩnh thức (permanent) and lõm loga (log-concave).
+
+These words have no firm source and wait for a native reader (#2560): shelling, valuation on convex bodies, quermassintegral, zonotope, zonoid, permutahedron, body of constant width, difference body, scissors congruence, parallel body, volume product and centre point.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| convex body | vật thể lồi, as in P8. T2 and T8 say vật lồi; G26 does not use it |
+| polytope; polyhedron; V-polytope; H-polytope | đa diện lồi; tập đa diện; V-đa diện; H-đa diện |
+| face; exposed face; facet; edge; vertex | mặt; mặt lộ; mặt tối đa; cạnh; đỉnh |
+| valuation (on convex bodies) | hàm định giá trên các vật thể lồi. The word định giá alone is for fields |
+| sum of sets (Minkowski sum); dilate | tổng Minkowski; ảnh vị tự |
+| width; mean width | bề rộng; bề rộng trung bình |
+| volume; surface area; area | thể tích; diện tích mặt; diện tích |
+| section; projection; shadow | thiết diện; hình chiếu; bóng |
+| centroid; centre point; incentre | trọng tâm; điểm trung tâm; tâm mặt cầu nội tiếp |
+| polar body; polar polytope | vật thể cực; đa diện cực |
+| to shell; shelling; line shelling | bóc vỏ; thứ tự bóc vỏ; thứ tự bóc vỏ theo đường thẳng |
+| simple; simplicial (polytope) | đơn; đơn hình (đa diện đơn; đa diện đơn hình) |
+| interior points (a body with interior points) | điểm trong (vật thể có điểm trong) |
+| stated; stated without proof | chỉ phát biểu; phát biểu không chứng minh |
+| case of equality | trường hợp dấu bằng xảy ra |
+
+Terms that the plan homes, by chapter.
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Radon's theorem; Radon partition; Helly's theorem on convex sets | định lý Radon; phân hoạch Radon; định lý Helly về tập lồi |
+| 1 | centre point; Jung's theorem; Kirchberger's theorem | điểm trung tâm; định lý Jung; định lý Kirchberger |
+| 1 | Minkowski's theorem on extreme points; colourful Carathéodory theorem; Tverberg's theorem | định lý Minkowski về điểm cực biên; định lý Carathéodory tô màu; định lý Tverberg |
+| 2 | convex body; support function of a convex body; sublinear function on ℝⁿ; Minkowski sum | vật thể lồi; hàm tựa của vật thể lồi; hàm dưới tuyến tính trên ℝⁿ; tổng Minkowski |
+| 2 | width of a convex body; mean width; body of constant width; Blaschke selection theorem | bề rộng của vật thể lồi; bề rộng trung bình; vật thể có bề rộng không đổi; định lý chọn Blaschke |
+| 2 | exposed point; exposed face; Straszewicz' theorem; Shapley-Folkman theorem | điểm lộ; mặt lộ; định lý Straszewicz; định lý Shapley-Folkman |
+| 3 | V-polytope; H-polytope; Fourier-Motzkin elimination; polyhedral cone; polar polytope | V-đa diện; H-đa diện; phép khử Fourier-Motzkin; nón đa diện; đa diện cực |
+| 3 | simple polytope; simplicial polytope; normal fan of a polytope; strongly isomorphic polytopes | đa diện đơn; đa diện đơn hình; quạt pháp tuyến của đa diện; các đa diện đẳng cấu mạnh |
+| 3 | zonotope; permutahedron; Birkhoff polytope | zonotope; đa diện hoán vị; đa diện Birkhoff |
+| 4 | face lattice of a polytope; f-vector; h-vector; shelling; line shelling | dàn các mặt của đa diện; f-vectơ; h-vectơ; thứ tự bóc vỏ; thứ tự bóc vỏ theo đường thẳng |
+| 4 | Euler's relation for polytopes; Dehn-Sommerville relations; g-theorem; upper bound theorem for polytopes | hệ thức Euler cho đa diện; các hệ thức Dehn-Sommerville; g-định lý; định lý chặn trên cho đa diện |
+| 4 | cyclic polytope; moment curve; Gale's evenness condition; graph of a polytope; Balinski's theorem | đa diện cyclic; đường cong mômen; điều kiện chẵn Gale; đồ thị của đa diện; định lý Balinski |
+| 5 | Brunn's theorem on sections; Grünbaum's inequality; difference body | định lý Brunn về thiết diện; bất đẳng thức Grünbaum; vật thể hiệu |
+| 5 | Rogers-Shephard inequality; Minkowski content | bất đẳng thức Rogers-Shephard; dung lượng Minkowski |
+| 6 | mixed volume; mixed subdivision; mixed area measure; mixed discriminant | thể tích hỗn hợp; phân hoạch hỗn hợp; độ đo diện tích hỗn hợp; biệt thức hỗn hợp |
+| 6 | Steiner polynomial; quermassintegral; intrinsic volume; parallel body | đa thức Steiner; tích phân quermass; thể tích nội tại; vật thể song song |
+| 6 | Kubota's formula; Minkowski's first inequality | công thức Kubota; bất đẳng thức thứ nhất của Minkowski |
+| 7 | Alexandrov-Fenchel inequality; quadratic form with one positive direction; log-concave sequence | bất đẳng thức Alexandrov-Fenchel; dạng toàn phương có một hướng dương; dãy lõm loga |
+| 8 | surface area of a convex body; isoperimetric deficit; Bonnesen's inequality; Urysohn's inequality | diện tích mặt của vật thể lồi; độ hụt đẳng chu; bất đẳng thức Bonnesen; bất đẳng thức Urysohn |
+| 9 | John ellipsoid; John decomposition of the identity; Löwner ellipsoid; Banach-Mazur distance | ellipsoid John; phân tích John của ánh xạ đồng nhất; ellipsoid Löwner; khoảng cách Banach-Mazur |
+| 9 | geometric Brascamp-Lieb inequality; volume ratio; reverse isoperimetric inequality | bất đẳng thức Brascamp-Lieb hình học; tỉ số thể tích; bất đẳng thức đẳng chu ngược |
+| 10 | volume product; Santaló point; Blaschke-Santaló inequality | tích thể tích; điểm Santaló; bất đẳng thức Blaschke-Santaló |
+| 10 | unconditional body; Hanner polytope; zonoid | vật thể đối xứng qua các mặt phẳng tọa độ; đa diện Hanner; zonoid |
+| 11 | surface area measure; Minkowski problem; Minkowski's existence theorem; Blaschke sum; Kneser-Süss inequality | độ đo diện tích mặt; bài toán Minkowski; định lý tồn tại Minkowski; tổng Blaschke; bất đẳng thức Kneser-Süss |
+| 11 | cosine transform; projection body; Alexandrov's projection theorem | biến đổi cosin; vật thể hình chiếu; định lý hình chiếu của Alexandrov |
+| 12 | valuation on convex bodies; simple valuation; Groemer's extension theorem | hàm định giá trên các vật thể lồi; hàm định giá đơn; định lý mở rộng Groemer |
+| 12 | scissors congruence; Dehn invariant; Klain's volume theorem; Hadwiger's characterization theorem | đồng dư cắt ghép; bất biến Dehn; định lý thể tích Klain; định lý đặc trưng Hadwiger |
+| 12 | principal kinematic formula; Crofton's formula; Buffon's needle | công thức động học chính; công thức Crofton; bài toán cái kim Buffon |
