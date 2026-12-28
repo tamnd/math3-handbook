@@ -14118,3 +14118,49 @@
     vi: [các số Gotzmann]
   home: G14/09-hilbert-polynomials/06-hpol-bounds
   prerequisites: [hilbert-polynomial-of-sheaf, castelnuovo-mumford-regularity]
+
+# G14 Cohomology of Schemes, Chapter 10: Algebraic de Rham cohomology.
+- id: algebraic-de-rham-cohomology
+  term:
+    en: algebraic de Rham cohomology
+    vi: đối đồng điều de Rham đại số
+  home: G14/10-algebraic-de-rham/02-adrc-definition
+  prerequisites: [sheaf-of-differentials, hyperderived-functor, cech-complex-scheme]
+
+- id: hodge-cohomology
+  term:
+    en: Hodge cohomology
+    vi: đối đồng điều Hodge
+  home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
+  prerequisites: [sheaf-of-differentials, sheaf-cohomology]
+
+- id: hodge-numbers
+  term:
+    en: Hodge numbers
+    vi: các số Hodge
+  home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
+  prerequisites: [hodge-cohomology]
+
+- id: hodge-diamond
+  term:
+    en: Hodge diamond
+    vi: hình thoi Hodge
+  forms:
+    en: [Hodge diamonds]
+    vi: [các hình thoi Hodge]
+  home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
+  prerequisites: [hodge-numbers]
+
+- id: hodge-to-de-rham-spectral-sequence
+  term:
+    en: Hodge-to-de Rham spectral sequence
+    vi: dãy phổ từ Hodge đến de Rham
+  home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
+  prerequisites: [hodge-cohomology, algebraic-de-rham-cohomology, spectral-sequence-double-complex]
+
+- id: first-chern-class-de-rham
+  term:
+    en: first de Rham Chern class
+    vi: lớp Chern de Rham thứ nhất
+  home: G14/10-algebraic-de-rham/05-adrc-duality
+  prerequisites: [algebraic-de-rham-cohomology, invertible-sheaf]

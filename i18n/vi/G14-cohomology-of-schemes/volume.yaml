@@ -15,7 +15,8 @@ chapters:
   - 07-riemann-roch-surfaces
   - 08-base-change
   - 09-hilbert-polynomials
+  - 10-algebraic-de-rham
 source: content/G14-cohomology-of-schemes/volume.yaml
-source_hash: "1e8ba9ed"
+source_hash: "3c80aa1c"
 translator: agent
 reviewed_by: ""

@@ -1,0 +1,9 @@
+title: "Đối đồng điều de Rham đại số và dãy phổ từ Hodge đến de Rham"
+budget: 27
+concepts: [algebraic-de-rham-cohomology, hodge-cohomology, hodge-numbers, hodge-diamond, hodge-to-de-rham-spectral-sequence, first-chern-class-de-rham]
+figures: [g14-adrc-loop, g14-adrc-monomials, g14-adrc-double, g14-adrc-page, g14-adrc-diamond]
+sources: [grothendieck1966a, serre1956, hartshorne1975, hartshorne1977, stacksproject2026, mathlib2026]
+source: content/G14-cohomology-of-schemes/10-algebraic-de-rham/chapter.yaml
+source_hash: "fbd40ed7"
+translator: agent
+reviewed_by: ""

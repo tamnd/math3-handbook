@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-adrc-loop.py in Vietnamese.
+alt:
+  g14-adrc-loop: "Trái: mặt phẳng phức bỏ đi điểm 0, điểm này là một chấm rỗng, và một đường tròn quanh nó có một mũi tên. Điểm bắt đầu của đường tròn là điểm 1. Phải: mặt phẳng các giá trị của tích phân. Với m = -1, đường đi là một đoạn thẳng từ 0 thẳng lên 2 pi i. Với m = 1, đường đi là một đường tròn nhỏ qua 0 và kết thúc tại 0."
