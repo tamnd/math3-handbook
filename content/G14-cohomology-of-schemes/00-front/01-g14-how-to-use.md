@@ -129,7 +129,7 @@ Part IV, Chapters 10 to 13, has two subjects. Chapters 10 and 11 make a cohomolo
 You can read the book in order. The paths below are shorter. Each path holds every section that the definitions and proofs of its sections use, and the program of @fig:g14-chapter-graph checks this section by section. All sections can use the letters of Section 1.2. Some sections also name a result from outside the path to compare with it. No proof needs it. The first section of each chapter is its opening question, and it is short, so read it as well.
 
 - The milestone: Sections 1.2 to 1.7, 2.2 to 2.8, 3.2 to 3.4, 4.2 and 4.4 to 4.6. Then read Sections 5.2 to 5.7, 6.2, 6.3, 7.2 and 7.3.
-- Affine schemes and Čech cohomology: Sections 1.2, 1.3, 1.7 and 2.2 to 2.7.
+- Affine schemes and Čech cohomology: Sections 1.2 to 1.4, 1.7 and 2.2 to 2.7.
 - Curves: Sections 1.2 to 1.7, 2.2 to 2.8, 3.2 to 3.4, 4.2 and 4.4 to 4.6. Then read Sections 5.2 to 5.8 and 6.2 to 6.7.
 - Surfaces and the bound of Weil: Sections 1.2 to 1.7, 2.2 to 2.8, 3.2 to 3.4, 4.2 and 4.4 to 4.6. Then read Sections 5.2 to 5.7, 6.2, 6.3 and 7.2 to 7.8.
 - Families: Sections 1.2 to 1.7, 2.2 to 2.8, 3.2, 4.2, 4.5, 4.6 and 8.2 to 8.8.
