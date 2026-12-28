@@ -1167,6 +1167,8 @@ symbols:
       - scope: N24/11-index-theorems
         meaning: 'the orthogonal projection of L^2(\mathbb{T}) onto the Hardy space H^2'
         concept: hardy-space-circle
+      - scope: G14/11-characteristic-p
+        meaning: 'the polynomial ((x + y)^p - x^p - y^p)/p with integer coefficients'
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -4287,6 +4289,9 @@ symbols:
       - scope: G14/03-projective-space
         meaning: 'the form \sum (-1)^i x_i dx_0 \wedge ... \wedge dx_n without dx_i, which generates the canonical sheaf of projective n-space twisted by n + 1'
         concept: trace-map-cohomology
+      - scope: G14/11-characteristic-p
+        meaning: 'the Frobenius automorphism (a, b) -> (a^p, b^p) of the ring W_2(k)'
+        concept: witt-vectors-length-two
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -6314,6 +6319,9 @@ symbols:
         meaning: 'the constant m/\delta^4 + 2\pi with K(z) at most C|z|^4'
       - scope: N15/03-domains-of-holomorphy
         meaning: 'a component of V \cap \Omega, for the sets V and W in the definition of a domain of holomorphy'
+      - scope: G14/11-characteristic-p
+        meaning: 'the inverse of the Cartier isomorphism, from classes of closed forms on X to forms on the twist'
+        concept: cartier-isomorphism
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -7394,6 +7402,8 @@ symbols:
       - scope: G16/09-holomorphic-curves
         meaning: 'a map from a Riemann surface to a manifold, often a J-holomorphic curve'
         concept: pseudoholomorphic-curve
+      - scope: G14/11-characteristic-p
+        meaning: 'the function with G(y) = y^p + p u(y) for a lift of Frobenius G'
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -7598,6 +7608,8 @@ symbols:
         meaning: 'the function a + b of a singular integral equation, or the reciprocal 1/a of a symbol'
       - scope: N24/12-numerical-methods
         meaning: 'the ratio of the distance of a point to the radius of a disc of charges'
+      - scope: G14/11-characteristic-p
+        meaning: 'the coefficient of x^{p-1} in f(x)^{(p-1)/2} for a cubic curve y^2 = f(x), the Hasse coefficient'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -10566,6 +10578,10 @@ symbols:
     meaning: the winding number modulo 2 of a map f around a point y, as W_2(f, y)
     concept: mod-2-winding-number
     volume: G9
+    local:
+      - scope: G14/11-characteristic-p
+        meaning: 'the ring of Witt vectors of length two over a perfect field k, as W_2(k)'
+        concept: witt-vectors-length-two
   # N6 Measure, Chapter 5
   - latex: '\int . \, d\mu'
     meaning: the integral of a function with respect to a measure mu
@@ -11647,6 +11663,9 @@ symbols:
         meaning: 'the sum of a polynomial f and all its derivatives'
       - scope: N23/07-hypergeometric-functions
         meaning: 'the hypergeometric function F(a, b; c; z) with fixed parameters'
+      - scope: G14/11-characteristic-p
+        meaning: "the relative Frobenius morphism X -> X' of a scheme over a field of characteristic p"
+        concept: relative-frobenius
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -11828,6 +11847,8 @@ symbols:
         meaning: 'the map in the delta method, or the function of the scores of a rank statistic'
       - scope: N23/11-mellin-and-hankel
         meaning: 'the function of Ramanujan''s master theorem, with the values \varphi(k) in the coefficients'
+      - scope: G14/11-characteristic-p
+        meaning: 'the map from 1-forms on the twist to cocycles, made of the maps f_\lambda and h_{\lambda\mu}'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -12684,6 +12705,8 @@ symbols:
       - scope: F13/12-beyond-predicativity
         meaning: 'the accessible part of the order of the notations below \Omega'
         concept: accessible-part
+      - scope: G14/11-characteristic-p
+        meaning: "the projection of the twist X' to X, along the map c -> c^p of the field"
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -13155,6 +13178,8 @@ symbols:
         concept: riemann-hilbert-problem
       - scope: N23/11-mellin-and-hankel
         meaning: 'the harmonic sum with the base function g'
+      - scope: G14/11-characteristic-p
+        meaning: 'a lift of Frobenius, an endomorphism of the sheaf of functions of a lift modulo p^2'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -13163,6 +13188,9 @@ symbols:
     local:
       - scope: P4/10-brownian-construction
         meaning: a modification of the process X
+      - scope: G14/11-characteristic-p
+        meaning: 'a lift of a smooth scheme X to the ring W_2(k)'
+        concept: liftable-scheme
   - latex: 'p^{-1}(.)'
     meaning: the fiber p^{-1}(x) of a covering map p over a point x
     concept: covering-map
@@ -16640,6 +16668,9 @@ symbols:
   - latex: 'X_R'
     meaning: the base change of a scheme X over S to the spectrum of a valuation ring R
     volume: G13
+    local:
+      - scope: G14/11-characteristic-p
+        meaning: 'a smooth proper model of a scheme X over a ring R of finite type over the integers'
   # G13 Schemes, Chapter 8
   - latex: '\mathcal{H}om(., .)'
     meaning: the sheaf of homomorphisms of two sheaves of modules
@@ -21566,4 +21597,29 @@ symbols:
     volume: G14
   - latex: 'X^{\mathrm{an}}'
     meaning: 'the complex manifold of the complex points of a smooth scheme X over the complex numbers'
+    volume: G14
+  # N7 Functional Analysis, Chapter 12
+  - latex: "X'"
+    meaning: 'the continuous linear forms on a locally convex space X'
+    volume: N7
+    local:
+      - scope: G14/11-characteristic-p
+        meaning: "the twist of a scheme X over a field k of characteristic p, its base change along c -> c^p"
+        concept: relative-frobenius
+  # G14 Cohomology of Schemes, Chapter 11
+  - latex: 'C^{-1}'
+    meaning: 'the Cartier isomorphism, from forms on the twist to cohomology sheaves of the complex of forms on X'
+    concept: cartier-isomorphism
+    volume: G14
+  - latex: 'f_\lambda'
+    meaning: 'the differential of a lift of Frobenius on the open set U_\lambda, divided by p, as a map of 1-forms'
+    volume: G14
+  - latex: 'h_{\lambda\mu}'
+    meaning: 'the map from 1-forms on the twist to functions with f_\mu - f_\lambda = d h_{\lambda\mu}'
+    volume: G14
+  - latex: '\Phi^i'
+    meaning: 'the map from forms of degree i on the twist to cochains of forms, for i < p'
+    volume: G14
+  - latex: '\mathcal{L}_R'
+    meaning: 'a model of an invertible sheaf \mathcal{L} over the ring R of finite type over the integers'
     volume: G14
