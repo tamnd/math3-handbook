@@ -1498,7 +1498,7 @@ volumes:
     budget: 350
     prerequisites: [S24]
     msc: ["51M", "51N"]
-    status: planned
+    status: writing
   - code: G25
     title: Incidence Geometry and Buildings
     slug: incidence-geometry-and-buildings

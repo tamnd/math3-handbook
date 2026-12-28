@@ -30,6 +30,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | S016 | A blank line stands before each list, heading, table and quote that follows a line of a paragraph or a display: with none, pandoc prints it as text of the paragraph | fault |
 | S017 | The numbers of an ordered list run on, as 1, 2, 3 or 4, 5, 6: pandoc counts from the first number and prints 1, 2, 3, 5 as 1, 2, 3, 4 | fault |
 | S018 | No line, list item, quote or definition starts with a citation and a colon, as `- [@key, Section 3.1]: text`: pandoc reads it as a link reference definition, so the item prints empty | fault |
+| S019 | A `::: proof` block does not end in a hand-written end mark (`∎`, `$\square$`, `\qquad \square $$`): mhb puts one at the end of each proof block, so the page prints two | warning |
 
 ### Labels and references (R)
 
