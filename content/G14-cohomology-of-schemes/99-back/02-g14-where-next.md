@@ -10,7 +10,7 @@ Section 7.8 bounds the number of points of a curve over a finite field with a su
 
 ## Abelian Varieties
 
-Section 6.5 finds a group of line bundles on a curve, and Section 8.5 shows how line bundles move in a family. For a connected smooth projective curve of genus $g$ over an algebraically closed field the line bundles of degree 0, up to isomorphism, are the points of a projective variety of dimension $g$ with a group law. The volume T10 studies such varieties over any field. Its milestone is Tate's isogeny theorem over finite fields. T10 needs T4 Elliptic Curves as well.
+Section 6.5 finds a group of line bundles on a curve, and Section 8.5 shows how line bundles move in a family. Take a connected smooth projective curve of genus $g$ over an algebraically closed field. Its line bundles of degree 0, up to isomorphism, are the points of a projective variety of dimension $g$ with a group law. The volume T10 studies such varieties over any field. Its milestone is Tate's isogeny theorem over finite fields. T10 needs T4 Elliptic Curves as well.
 
 ## Birational Geometry
 
