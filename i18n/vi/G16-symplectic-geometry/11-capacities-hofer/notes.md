@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G16-symplectic-geometry/11-capacities-hofer/notes.md
-source_hash: "2c052d85"
+source_hash: "1233b014"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bề rộng xuất phát từ định lý không nén được trong bài báo n
 
 ## Đi tiếp từ đây
 
-Chương 12 chứng minh giả thuyết Arnold cho xuyến, với tác dụng của các vòng như trong Chương 10. Câu hỏi một dung lượng của một vật thể lồi có thể lớn đến đâu, và mối liên hệ của nó với giả thuyết Mahler, vẫn còn mở. Các bài tổng quan của Schlenk [@schlenk2017] và Hutchings [@hutchings2011b] đi sâu hơn về các phép nhúng.
+Chương 12 chứng minh giả thuyết Arnold cho xuyến, với tác dụng của các vòng như trong Chương 10. Một dung lượng của một vật thể lồi có thể lớn đến đâu vẫn là một câu hỏi mở vào tháng 12 năm 2026. Câu hỏi này có liên hệ với giả thuyết Mahler, như @sec:hofr-viterbo giải thích. Các bài tổng quan của Schlenk [@schlenk2017] và Hutchings [@hutchings2011b] đi sâu hơn về các phép nhúng.
 
 ## Sách khác
 

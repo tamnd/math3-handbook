@@ -1,7 +1,7 @@
 ---
 title: "Các đa tạp con đối đẳng hướng"
 source: content/G16-symplectic-geometry/06-reduction/03-redu-coisotropic.md
-source_hash: "dd0c85a5"
+source_hash: "a4f9f305"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Cho $C$ là một đa tạp con đối đẳng hướng có đối chiều $r$. 
 ::: proof
 Ở gần một điểm của $C$ lấy một bản đồ lát cắt của $M$ (@thm:sie-slice-chart). Nó cho các hàm $f_1, \dots, f_r$ có các vi phân độc lập sao cho $C$ là tập $f_1 = \dots = f_r = 0$. Cho $X_i$ là trường Hamilton của $f_i$. Với $x \in C$ và $v \in T_xC$ ta có $\omega(X_i, v) = df_i(v) = 0$. Vậy $X_i(x) \in K_x$. $r$ vectơ $X_i(x)$ là độc lập, nên chúng là một cơ sở của $K_x$. Chúng phụ thuộc trơn vào $x$, và chúng tiếp xúc với $C$ vì $K_x \subseteq T_xC$.
 
-Hàm $\omega(X_j, X_i) = df_j(X_i)$ bằng $0$ trên $C$. Theo @prop:hflw-commutator, trường $[X_i, X_j]$ thỏa mãn $\omega([X_i, X_j], v) = d(\omega(X_j, X_i))(v) = 0$ với $v \in T_xC$. Vậy $[X_i, X_j]$ nằm trong $K$ tại các điểm của $C$. Các trường tiếp xúc với $C$ có móc tiếp xúc với $C$, và có thể tính móc này trong $C$. Vậy $K$ là đối hợp. Các lá tồn tại theo định lý Frobenius (@thm:frb-global-frobenius).
+Hàm $\omega(X_j, X_i) = df_j(X_i)$ bằng $0$ trên $C$. Theo @prop:hflw-commutator, trường $[X_i, X_j]$ thỏa mãn $\omega([X_i, X_j], v) = d(\omega(X_j, X_i))(v) = 0$ với $v \in T_xC$. Vậy $[X_i, X_j]$ nằm trong $K$ tại các điểm của $C$. Các trường tiếp xúc với $C$ có móc tiếp xúc với $C$, và có thể tính móc này trong $C$. Vậy $K$ là đối hợp. Các lá tồn tại theo định lý Frobenius toàn cục (@thm:frb-global-frobenius), mà G4 phát biểu không kèm chứng minh.
 :::
 
 Nếu $C$ là một mức chính quy của một hàm $H$, thì $r = 1$, và các lá là các quỹ đạo của $X_H$ (@prop:hflw-characteristics). Nếu $C$ là Lagrange, thì $K_x = T_xC$, và các lá là các thành phần của $C$. Với $C = \{ p_1 = \dots = p_r = 0 \}$ trong $\mathbb{R}^{2n}$, các lá là các không gian con afin theo các hướng $q_1, \dots, q_r$.

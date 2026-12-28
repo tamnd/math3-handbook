@@ -1,7 +1,7 @@
 ---
 title: "Dung lượng và thể tích"
 source: content/G16-symplectic-geometry/11-capacities-hofer/09-hofr-viterbo.md
-source_hash: "c39b0941"
+source_hash: "9c6cfbca"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Với một vật thể lồi $K \subset \mathbb{R}^n$ đối xứng qua $0$, v�
 
 Ngày 22 tháng 9 năm 2026 OpenAI đăng một bản thảo tuyên bố rằng $w_G(\operatorname{int} K \times \operatorname{int} K^\circ) = 4$ với mỗi $K$ như vậy có $n \ge 2$ [@openai2026cd]. Nhờ cận theo thể tích, tuyên bố này nếu đúng sẽ chứng minh được giả thuyết Mahler cho các vật thể đối xứng. Một bản thảo của Tang và Zhang ngày 11 tháng 12 năm 2026 kết hợp tuyên bố này với một cận đã biết cho $c_Z$. Nó kết luận rằng mọi dung lượng bằng nhau trên các tích Lagrange của các vật thể lồi đối xứng qua $0$ [@tangzhang2026]. Khi chương này được viết, cả hai bản thảo đều chưa được bình duyệt, và không kết quả nào của cuốn sách này dựa trên chúng.
 
-Còn lại hai câu hỏi. @eq:hofr-viterbo có đúng với các miền lồi đối xứng qua $0$ không? Và một dung lượng của một miền lồi có thể tích $1$ trong $\mathbb{R}^{2n}$ có thể lớn đến đâu? Giá trị lớn nhất đã biết của thương $c(K)^n/(n!\operatorname{vol} K)$ là $((3 + \sqrt5)/5)^{\lfloor n/2 \rfloor}$, từ một cách dựng với các bản sao của $K \times T$ [@haimkislevostrover2026].
+Vào tháng 12 năm 2026 còn lại hai câu hỏi. @eq:hofr-viterbo có đúng với các miền lồi đối xứng qua $0$ không? Và một dung lượng của một miền lồi có thể tích $1$ trong $\mathbb{R}^{2n}$ có thể lớn đến đâu? Giá trị lớn nhất đã biết của thương $c(K)^n/(n!\operatorname{vol} K)$ là $((3 + \sqrt5)/5)^{\lfloor n/2 \rfloor}$, từ một cách dựng với các bản sao của $K \times T$ [@haimkislevostrover2026].
 
 ::: check chk:hofr-viterbo
 1. Kiểm tra @eq:hofr-viterbo, với đẳng thức, cho $c = w_G$ và $K = \overline{B^{2n}(r)}$.

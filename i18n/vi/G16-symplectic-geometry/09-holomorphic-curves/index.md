@@ -1,7 +1,7 @@
 ---
 title: "Cấu trúc hầu phức và đường cong J-chỉnh hình"
 source: content/G16-symplectic-geometry/09-holomorphic-curves/index.md
-source_hash: "f45895c8"
+source_hash: "ef237ee8"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Ba câu hỏi dẫn dắt chương này. Vì sao một đường cong chỉnh h�
 
 @sec:jhol-opening tính diện tích của parabol theo ba cách. @sec:jhol-compatible xây dựng các quy tắc $J$ trên các đa tạp symplectic. @sec:jhol-integrable hỏi khi nào $J$ đến từ các tọa độ phức. @sec:jhol-equation định nghĩa các đường cong chỉnh hình và năng lượng của chúng. @sec:jhol-minimal chứng minh rằng chúng có diện tích nhỏ nhất, và rằng diện tích trong một hình cầu không thể nhỏ. @sec:jhol-spheres tìm mọi mặt cầu của một lớp trong hai ví dụ. @sec:jhol-bubbling chỉ ra một mặt cầu tách ra như thế nào, và @sec:jhol-moduli giải thích cách đếm các mặt cầu đi qua một điểm. Chương 10 dùng số đếm này để chứng tỏ rằng một hình cầu lớn không đặt vừa vào một hình trụ mảnh.
 
-Một số sự kiện của lý thuyết này cần nhiều giải tích hơn những gì ta có. Ta đánh dấu mỗi sự kiện đó bằng cụm từ *được phát biểu* và nêu nguồn của nó.
+Một số sự kiện của lý thuyết này cần nhiều giải tích hơn những gì ta có. Ta đánh dấu mỗi sự kiện đó bằng cụm từ *được phát biểu*. Ta nêu nguồn của mỗi sự kiện mà ta dùng.
 
 ## Mục tiêu
 

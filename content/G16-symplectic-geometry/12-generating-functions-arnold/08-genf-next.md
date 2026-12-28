@@ -11,7 +11,7 @@ Each step of our proof has a partner in the theory of Floer.
 | On the torus | On a closed manifold $M$ |
 | --- | --- |
 | the space $X_N$ of broken paths | the space of contractible loops in $M$, of infinite dimension |
-| the discrete action $\mathcal{A}$ | the action, minus the integral of $\omega$ over a disc with the loop as boundary, minus the integral of $H_t$ |
+| the discrete action $\mathcal{A}$ | the action: minus the integral of $\omega$ over a disc with the loop as boundary, minus the integral of $H_t$ |
 | the index $n(N - 1) + q$ | a difference of indices, since both parts of the quadratic form have infinite dimension |
 | a line of the gradient flow | a map of a cylinder to $M$ that solves an equation like that of the holomorphic curves in Chapter 9 |
 | the cohomology of $(X^b, X^a)$ | a homology made from the closed orbits and the cylinders between them |
@@ -31,7 +31,7 @@ As of December 2026 the state of two questions of this volume is as follows.
 
 | Question | Proved | Claimed in preprints, not refereed |
 | --- | --- | --- |
-| Arnold's conjecture | (b) over $\mathbb{Q}$ (@thm:genf-arnold-betti); (A) in some cases, among them $\pi_2(M) = 0$ | a stronger bound that sees torsion [@baixu2022]; counterexamples to (A), (B) and (a), listed in @sec:genf-arnold |
+| Arnold's conjecture | (b) over $\mathbb{Q}$ (@thm:genf-arnold-betti); (A) in some cases, among them $\pi_2(M) = 0$ | a stronger bound of 2022 that sees torsion [@baixu2022]; counterexamples to (A), (B) and (a), listed in @sec:genf-arnold |
 | Nearby Lagrangian conjecture (@sec:lagr-exact) | some cases, among them $T^*S^2$ and $T^*T^2$ | a counterexample in $T^*(S^9 \times S^{N - 1})$ for some large even $N$ [@openai2026ca]; a proof for the Klein bottle [@gaowuyuan2026] |
 
 ::: check chk:genf-next

@@ -29,7 +29,7 @@ For a symplectic toric manifold $M$ with the image $\Delta$ the Betti numbers ar
 
 In the chart $\Psi_v$, the set $M_J$ consists of the $z \in B_v$ with $z_j \ne 0$ for $j \in I_v \setminus J$. Near $v$ there is a point $a_* \in U_J$ with $s_j(a_*) = 0$ for all $j \in J$. For $a \in U_J$ and $0 \le \tau \le 1$ let $a_\tau = (1 - \tau)^2a + (1 - (1 - \tau)^2)a_*$. It lies in $U_J$, and $s_j(a_\tau) = (1 - \tau)^2s_j(a)$ for $j \in J$. For $a = \mu(z)$ the maps
 $$ z_j \mapsto (1 - \tau)z_j \quad (j \in J) , \qquad z_j \mapsto \sqrt{s_j(a_\tau)/\pi}\,\frac{z_j}{\lvert z_j\rvert} \quad (j \in I_v \setminus J) $$
-are smooth in $z$ and $\tau$. They define a homotopy from the identity of $M_J$ to a map onto the torus over $a_*$, and all of them fix this torus. This proves the claim. By @thm:drc-homotopy-invariance and @eq:drc-kunneth, $b_i(M_J) = \binom ki$ and $\chi(M_J) = \sum_i (-1)^i\binom ki$. So $\chi(M_J) = 0$ for $\lvert J\rvert < n$, and $\chi(M_J) = 1$ for $J = I_v$.
+are smooth in $z$ and $\tau$. They define a homotopy from the identity of $M_J$ to a map onto the torus over $a_*$, and all of them fix this torus. This proves the claim. We use @thm:drc-homotopy-invariance and the Künneth formula @eq:drc-kunneth, which G4 states without proof. They give $b_i(M_J) = \binom ki$ and $\chi(M_J) = \sum_i (-1)^i\binom ki$. So $\chi(M_J) = 0$ for $\lvert J\rvert < n$, and $\chi(M_J) = 1$ for $J = I_v$.
 
 *Sums.* Let $J_1, \dots, J_m$ be sets of this kind, and let those with $n$ elements be different. We show that the union of the $M_{J_i}$ has finite Betti numbers. Its Euler characteristic is the number of the $J_i$ with $n$ elements. For $m = 1$ we know it. Let $A$ be the union for $J_1, \dots, J_{m - 1}$. Since $M_J \cap M_{J'} = M_{J \cap J'}$, the set $A \cap M_{J_m}$ is the union for the sets $J_i \cap J_m$ with $i < m$. All of them have less than $n$ elements. By induction its Betti numbers are finite and its Euler characteristic is $0$. In the exact sequence of @thm:drc-mayer-vietoris the alternating sum of the dimensions is $0$. So $\chi(A \cup M_{J_m}) = \chi(A) + \chi(M_{J_m})$, and all Betti numbers are finite.
 
@@ -73,7 +73,7 @@ Cut the three corners of the triangle $(0, 0)$, $(3, 0)$, $(0, 3)$ with $c = 1$.
 
 ## Self-intersections
 
-Let $n = 2$, and let $S$ be a compact oriented surface in $M$. We orient $M$ by $\omega^2$. By @prop:drc-poincare-duality there is a closed $2$-form $\tau$ with $\int_M \tau \wedge \beta = \int_S \beta$ for each closed $2$-form $\beta$, and its class is unique. The *self-intersection* of $S$ is the number $S \cdot S = \int_S \tau$.
+Let $n = 2$, and let $S$ be a compact oriented surface in $M$. We orient $M$ by $\omega^2$. By @prop:drc-poincare-duality there is a closed $2$-form $\tau$ with $\int_M \tau \wedge \beta = \int_S \beta$ for each closed $2$-form $\beta$, and its class is unique. G4 states this duality without proof. The *self-intersection* of $S$ is the number $S \cdot S = \int_S \tau$.
 
 ::: proposition prop:delz-self-intersection (Self-intersections of the edges) {lean="none: Mathlib has no de Rham cohomology of manifolds"}
 Let $\nu_1, \dots, \nu_d$ be the normals of a Delzant polygon in counterclockwise order, with indices modulo $d$. Then $\nu_{i - 1} + \nu_{i + 1} = -e_i\nu_i$ with an integer $e_i$. The sphere $S_i$ over the side number $i$, with the orientation of $\omega$, has the self-intersection $e_i$.

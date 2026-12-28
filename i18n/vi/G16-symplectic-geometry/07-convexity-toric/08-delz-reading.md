@@ -1,7 +1,7 @@
 ---
 title: "Đọc một đa tạp từ đa diện của nó"
 source: content/G16-symplectic-geometry/07-convexity-toric/08-delz-reading.md
-source_hash: "a8bb461e"
+source_hash: "1d4a3b83"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Với một đa tạp symplectic toric $M$ có ảnh $\Delta$, các số Betti l
 
 Trong bản đồ $\Psi_v$, tập $M_J$ gồm các $z \in B_v$ với $z_j \ne 0$ với $j \in I_v \setminus J$. Ở gần $v$ có một điểm $a_* \in U_J$ với $s_j(a_*) = 0$ với mọi $j \in J$. Với $a \in U_J$ và $0 \le \tau \le 1$ cho $a_\tau = (1 - \tau)^2a + (1 - (1 - \tau)^2)a_*$. Nó nằm trong $U_J$, và $s_j(a_\tau) = (1 - \tau)^2s_j(a)$ với $j \in J$. Với $a = \mu(z)$, các ánh xạ
 $$ z_j \mapsto (1 - \tau)z_j \quad (j \in J) , \qquad z_j \mapsto \sqrt{s_j(a_\tau)/\pi}\,\frac{z_j}{\lvert z_j\rvert} \quad (j \in I_v \setminus J) $$
-trơn theo $z$ và $\tau$. Chúng xác định một phép đồng luân từ ánh xạ đồng nhất của $M_J$ đến một ánh xạ lên xuyến phía trên $a_*$, và tất cả chúng giữ cố định xuyến này. Điều này chứng minh khẳng định. Theo @thm:drc-homotopy-invariance và @eq:drc-kunneth, $b_i(M_J) = \binom ki$ và $\chi(M_J) = \sum_i (-1)^i\binom ki$. Vậy $\chi(M_J) = 0$ với $\lvert J\rvert < n$, và $\chi(M_J) = 1$ với $J = I_v$.
+trơn theo $z$ và $\tau$. Chúng xác định một phép đồng luân từ ánh xạ đồng nhất của $M_J$ đến một ánh xạ lên xuyến phía trên $a_*$, và tất cả chúng giữ cố định xuyến này. Điều này chứng minh khẳng định. Ta dùng @thm:drc-homotopy-invariance và công thức Künneth @eq:drc-kunneth, mà G4 phát biểu không kèm chứng minh. Chúng cho $b_i(M_J) = \binom ki$ và $\chi(M_J) = \sum_i (-1)^i\binom ki$. Vậy $\chi(M_J) = 0$ với $\lvert J\rvert < n$, và $\chi(M_J) = 1$ với $J = I_v$.
 
 *Các tổng.* Cho $J_1, \dots, J_m$ là các tập thuộc loại này, và cho các tập có $n$ phần tử trong số đó khác nhau. Ta chứng tỏ rằng hợp của các $M_{J_i}$ có các số Betti hữu hạn. Đặc trưng Euler của nó là số các $J_i$ có $n$ phần tử. Với $m = 1$ ta đã biết điều này. Cho $A$ là hợp ứng với $J_1, \dots, J_{m - 1}$. Vì $M_J \cap M_{J'} = M_{J \cap J'}$, tập $A \cap M_{J_m}$ là hợp ứng với các tập $J_i \cap J_m$ với $i < m$. Tất cả chúng có ít hơn $n$ phần tử. Theo giả thiết quy nạp, các số Betti của nó là hữu hạn và đặc trưng Euler của nó là $0$. Trong dãy khớp của @thm:drc-mayer-vietoris, tổng đan dấu của các số chiều là $0$. Vậy $\chi(A \cup M_{J_m}) = \chi(A) + \chi(M_{J_m})$, và mọi số Betti là hữu hạn.
 
@@ -77,7 +77,7 @@ Cắt ba góc của tam giác $(0, 0)$, $(3, 0)$, $(0, 3)$ với $c = 1$. Kết 
 
 ## Các số tự giao
 
-Cho $n = 2$, và cho $S$ là một mặt compact có định hướng trong $M$. Ta định hướng $M$ bởi $\omega^2$. Theo @prop:drc-poincare-duality, có một $2$-dạng đóng $\tau$ với $\int_M \tau \wedge \beta = \int_S \beta$ với mỗi $2$-dạng đóng $\beta$, và lớp của nó là duy nhất. *Số tự giao* của $S$ là số $S \cdot S = \int_S \tau$.
+Cho $n = 2$, và cho $S$ là một mặt compact có định hướng trong $M$. Ta định hướng $M$ bởi $\omega^2$. Theo @prop:drc-poincare-duality, có một $2$-dạng đóng $\tau$ với $\int_M \tau \wedge \beta = \int_S \beta$ với mỗi $2$-dạng đóng $\beta$, và lớp của nó là duy nhất. G4 phát biểu tính đối ngẫu này không kèm chứng minh. *Số tự giao* của $S$ là số $S \cdot S = \int_S \tau$.
 
 ::: proposition prop:delz-self-intersection (Các số tự giao của các cạnh) {lean="none: Mathlib has no de Rham cohomology of manifolds"}
 Cho $\nu_1, \dots, \nu_d$ là các pháp tuyến của một đa giác Delzant theo thứ tự ngược chiều kim đồng hồ, với các chỉ số modulo $d$. Khi đó $\nu_{i - 1} + \nu_{i + 1} = -e_i\nu_i$ với một số nguyên $e_i$. Mặt cầu $S_i$ phía trên cạnh thứ $i$, với định hướng của $\omega$, có số tự giao $e_i$.
