@@ -51,6 +51,17 @@ This is the group of the transvections with the center $x$, together with 1. It 
 The conditions of the lemma for $\mathrm{PSL}_2(4)$ on the five points $0, 1, \omega, \omega^2, \infty$. Each row is one of the groups $A_x$: it fixes the point $x$, and its three elements other than 1 exchange the other four points in pairs. The five groups are conjugate, and together they generate the group of order 60.
 :::
 
+::: example ex:pslq-class-sums (A second proof for 168 elements)
+For one small group the conjugacy classes give a proof too. We take $\mathrm{GL}_3(2)$ and use the facts from @ex:pslq-gl3.
+
+- The 21 elements of order 2 are the transvections. They form one class by @thm:pslq-perfect.
+- An element of order 4 is determined by a basis $v, Nv, N^2v$, and any basis occurs. An element of the group sends any basis to any other one. So the 42 elements form one class.
+- An element $g$ of order 3 has a basis $l, e, ge$ with $gl = l$ and $g(ge) = e + ge$. So its matrix in this basis is always the same, and the 56 elements form one class.
+- An element of order 7 commutes only with its powers. So its class has $168/7 = 24$ elements, and there are two such classes.
+
+A normal subgroup is a union of classes, and one of them is $\{1\}$. So its order is 1 plus a sum of some of the numbers $21, 24, 24, 42, 56$. A divisor of 168 other than 168 is at most 84. Up to 84 we can get only the orders $1, 22, 25, 43, 46, 49, 57, 64, 67, 70, 78, 81$, and only 1 divides 168. So the group is simple. Iwasawa's lemma gives this for infinitely many groups at once, and we do not need to know the classes.
+:::
+
 Look again at the two exceptions. The group $\mathrm{SL}_2(2) \cong S_3$ is primitive on three points, $A_x$ has order 2, and the three transpositions generate the group. For $\mathrm{SL}_2(3)$ the conditions 1 and 2 hold in the same way. Only condition 3 fails, and both groups have a normal subgroup that is not scalar.
 
 So we have infinitely many simple groups that are not alternating or cyclic of prime order. By @ex:pslq-small-orders the five numbers in bold in @eq:tnsf-survivors are orders of simple groups: $60$, $168$, $360$, $504$ and $660$ are the orders of $\mathrm{PSL}_2(q)$ for $q = 5, 7, 9, 8, 11$. The number $5616$ belongs to $\mathrm{PSL}_3(3)$, the first of these groups with $n = 3$ and $q > 2$.

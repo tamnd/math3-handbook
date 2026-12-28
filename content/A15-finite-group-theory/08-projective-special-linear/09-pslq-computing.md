@@ -42,6 +42,16 @@ for _, m := range ms {
 }
 ```
 
+::: example ex:pslq-chain (A chain of stabilizers)
+We follow the algorithm of Schreier and Sims for $G = \mathrm{PSL}_3(4)$ on the 21 points. The group is transitive, and the stabilizer of $\langle e_1 \rangle$ is transitive on the other 20 points, because $G$ is 2-transitive.
+
+Let $c$ be a vector outside the plane $\langle e_1, e_2 \rangle$. The matrix with the columns $se_1, e_2, c$ has determinant 1 for a suitable $s$. So the stabilizer of $\langle e_1 \rangle$ and $\langle e_2 \rangle$ is transitive on the $21 - 5 = 16$ points outside the line through these two points. The stabilizer of the three points $\langle e_i \rangle$ comes from the diagonal matrices of determinant 1. There are 9 of them, and 3 are scalar. So
+$$
+|G| = 21 \cdot 20 \cdot 16 \cdot 3 = 20160 .
+$$
+This is the number of @eq:pslq-orders. The last group moves $\langle e_1 + e_2 + e_3 \rangle$ to three different points, so only 1 fixes all four points. An element of $G$ is determined by the images of these four points.
+:::
+
 ## Random pairs that generate
 
 How do we find small sets of generators? For a simple group we can try random elements.

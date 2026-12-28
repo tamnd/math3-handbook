@@ -32,6 +32,10 @@ For 3, a $p$-subgroup lies in a conjugate $gUg^{-1}$ by @thm:syl-second. This gr
 
 The stabilizers of the other flags also have a simple form. The stabilizer of $V_i$ consists of the matrices with a block of zeros of size $(n - i) \times i$ in the lower left corner. For matrix groups in general, $B$ is called a Borel subgroup and the stabilizers of flags are called parabolic subgroups.
 
+::: example ex:pslq-point-stabilizer (The stabilizer of a point)
+In $\mathrm{GL}_3(2)$ the stabilizer of $V_1$ consists of the matrices with the first column $e_1$. The other two entries of row 1 are free, and the lower right block is any element of $\mathrm{GL}_2(2)$. So there are $4 \cdot 6 = 24$ matrices. They permute the four planes that do not contain $V_1$. These planes are the kernels of the four linear forms $f$ with $f(e_1) = 1$, and these forms span the space of all linear forms. So the action on the four planes is faithful, and the stabilizer is isomorphic to $S_4$. Its normal subgroup of order 4 consists of the matrices in which the lower right block is 1. This is the group $A_x$ of @eq:pslq-root-group for the point $x = V_1$.
+:::
+
 ::: figure fig:pslq-flags {fig=a15-pslq-flags width=0.72}
 The $21$ complete flags of $\mathbb{F}_2^3$. The outer circle has the 7 points and the 7 lines of the Fano plane in turn, filled and empty. Each edge joins a point to a line through it, so each edge is a flag. The marked edge is the standard flag.
 :::

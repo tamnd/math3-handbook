@@ -92,7 +92,7 @@ In $A_8$ the involutions $(1\,2)(3\,4)$ and $(1\,2)(3\,4)(5\,6)(7\,8)$ have diff
 The groups $A_8$ and $\mathrm{PSL}_4(2)$ are isomorphic. Chapter 9 proves this, and Dickson gives an isomorphism [@dickson1901, § 268]. There are no more coincidences. Take two different groups $\mathrm{PSL}_n(q)$ that are simple, or one of them and an alternating group. Schreier and van der Waerden proved that they are isomorphic only in the cases that we have met here [@schreierwaerden1928]. @fig:pslq-isomorphisms shows the small cases.
 
 ::: figure fig:pslq-isomorphisms {fig=a15-pslq-isomorphisms width=0.95}
-The groups $\mathrm{PSL}_2(q)$ for $q \le 13$, $\mathrm{PSL}_3(q)$ for $q \le 4$ and $\mathrm{PSL}_4(2)$ with their orders, and some alternating and symmetric groups. A line joins isomorphic groups. A dashed line with a cross joins two groups with the same order that are not isomorphic.
+The groups $\mathrm{PSL}_2(q)$ for $q \le 13$, $\mathrm{PSL}_3(q)$ for $q \le 4$ and $\mathrm{PSL}_4(2)$ with their orders, and some alternating and symmetric groups. A line joins isomorphic groups. A dashed line with a cross joins two groups with the same order that are not isomorphic. The names of groups that are not simple are grey.
 :::
 
 ::: check chk:pslq-isomorphisms
