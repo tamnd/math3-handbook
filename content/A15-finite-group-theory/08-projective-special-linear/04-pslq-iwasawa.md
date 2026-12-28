@@ -64,7 +64,7 @@ A normal subgroup is a union of classes, and one of them is $\{1\}$. So its orde
 
 Look again at the two exceptions. The group $\mathrm{SL}_2(2) \cong S_3$ is primitive on three points, $A_x$ has order 2, and the three transpositions generate the group. For $\mathrm{SL}_2(3)$ the conditions 1 and 2 hold in the same way. Only condition 3 fails, and both groups have a normal subgroup that is not scalar.
 
-So we have infinitely many simple groups that are not alternating or cyclic of prime order. By @ex:pslq-small-orders the five numbers in bold in @eq:tnsf-survivors are orders of simple groups: $60$, $168$, $360$, $504$ and $660$ are the orders of $\mathrm{PSL}_2(q)$ for $q = 5, 7, 9, 8, 11$. The number $5616$ belongs to $\mathrm{PSL}_3(3)$, the first of these groups with $n = 3$ and $q > 2$.
+So we have infinitely many simple groups that are not alternating or cyclic of prime order. For let $p \ge 7$ be prime. If $\mathrm{PSL}_2(p) \cong A_n$, then $p$ divides $n!$, so $n \ge p$. But $p!/2$ is larger than $p(p^2 - 1)/2$. By @ex:pslq-small-orders the five numbers in bold in @eq:tnsf-survivors are orders of simple groups: $60$, $168$, $360$, $504$ and $660$ are the orders of $\mathrm{PSL}_2(q)$ for $q = 5, 7, 9, 8, 11$. The number $5616$, which is too large for that list, belongs to $\mathrm{PSL}_3(3)$, the first of these groups with $n = 3$ and $q > 2$.
 
 ::: check chk:pslq-iwasawa
 1. The group $S_4$ acts primitively on four points. Which abelian normal subgroups $A \ne 1$ has the stabilizer of a point? Which conditions of the lemma fail?

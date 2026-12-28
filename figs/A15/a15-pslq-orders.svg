@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.04pt" height="121.21pt" viewBox="0 0 379.04 121.21">
 <!-- figure a15-pslq-orders from figs/A15/a15-pslq-orders.py, function orders; fig:pslq-orders -->
-<metadata id="m3-figure">{"name": "a15-pslq-orders", "source": "figs/A15/a15-pslq-orders.py", "function": "orders", "labels": ["fig:pslq-orders"], "sha256": "28969bde4e47c36d3004b9797bfaedd40ab84a9dedf1af3ca6d999e6a41dce18", "alt": "Three cubes side by side. Left: the corner 0 is an empty dot, the other seven corners are filled. Middle: the corners 0 and e1 are empty dots, six are filled. Right: the four corners 0, e1, e2 and e1 + e2 of the lower face are empty dots, the four corners of the upper face are filled. Below the cubes are the numbers 7, 6 and 4."}</metadata>
+<metadata id="m3-figure">{"name": "a15-pslq-orders", "source": "figs/A15/a15-pslq-orders.py", "function": "orders", "labels": ["fig:pslq-orders"], "sha256": "389f21e8b41800d8171992c908e011ceb5cf676106c34971dcabc8851ff844d8", "alt": "Three cubes side by side. Left: the corner 0 is an empty dot, the other seven corners are filled. Middle: the corners 0 and e1 are empty dots, six are filled. Right: the four corners 0, e1, e2 and e1 + e2 of the lower face are empty dots, the four corners of the upper face are filled. In each cube the corners 0, e1, e2 and e3 have labels. Below the cubes are the numbers 7, 6 and 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

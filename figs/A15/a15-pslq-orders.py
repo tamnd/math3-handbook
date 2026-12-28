@@ -18,7 +18,7 @@ def span(vs):
 FREE = [[v for v in VEC if v not in span(COLUMNS[:k])] for k in range(3)]
 assert [len(f) for f in FREE] == [7, 6, 4]
 ALT = ("Three cubes side by side. Left: the corner 0 is an empty dot, the other seven corners are filled. Middle: the corners 0 and e1 are empty dots, six are filled. "
-       "Right: the four corners 0, e1, e2 and e1 + e2 of the lower face are empty dots, the four corners of the upper face are filled. Below the cubes are the numbers 7, 6 and 4.")
+       "Right: the four corners 0, e1, e2 and e1 + e2 of the lower face are empty dots, the four corners of the upper face are filled. In each cube the corners 0, e1, e2 and e3 have labels. Below the cubes are the numbers 7, 6 and 4.")
 
 
 def flat(v):

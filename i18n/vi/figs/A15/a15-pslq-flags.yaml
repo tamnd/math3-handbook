@@ -1,0 +1,3 @@
+# The figure a15-pslq-flags has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-pslq-flags: 'Mười bốn chấm trên một đường tròn, bảy chấm đặc và bảy chấm rỗng xen kẽ nhau. Mười bốn cạnh nối các chấm kề nhau trên đường tròn, và bảy dây cung nối mỗi chấm đặc với một chấm rỗng. Các chấm đặc có nhãn là các vectơ 100, 010, 001, 110, 011, 111, 101, theo chiều kim đồng hồ từ trên cùng. Cạnh từ 100 tới chấm rỗng tiếp theo được vẽ đậm, và hai đầu của nó có nhãn V1 và V2.'

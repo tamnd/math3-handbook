@@ -14,7 +14,7 @@ assert CELLS == [(0, 0), (1, 3), (2, 2), (3, 1)]
 
 ALT = ("A square that is divided into four columns and four rows. The first column is marked with A_0 below, and the lowest row "
        "with B_0 on the left. Braces for the whole sides have the labels A and B. Four of the sixteen cells are shaded: the cell "
-       "at the lower left, and three cells on a falling diagonal in the other columns and rows.")
+       "at the lower left, with the letter D, and three cells on a falling diagonal in the other columns and rows.")
 
 
 @figure("a15-onan-goursat", size=(3.2, 2.7), alt=ALT)

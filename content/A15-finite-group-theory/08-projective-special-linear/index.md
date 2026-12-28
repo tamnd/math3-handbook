@@ -2,7 +2,7 @@
 title: The projective special linear groups
 ---
 
-Permute the seven points of the [[fano-plane]] such that each line goes to a line. There are 168 ways to do this. Now take the eight points $0, 1, \dots, 6, \infty$ and the maps $x \mapsto (ax + b)/(cx + d)$ modulo 7, where $ad - bc$ is a square other than 0. There are 168 of these maps too. @fig:pslq-opening shows both sets of points.
+The Fano plane has seven points and seven lines, with three points on each line and one line through each two points. Permute its points such that each line goes to a line. There are 168 ways to do this. Now take the eight points $0, 1, \dots, 6, \infty$ and the maps $x \mapsto (ax + b)/(cx + d)$ modulo 7, where $ad - bc$ is a square other than 0. There are 168 of these maps too. @fig:pslq-opening shows both sets of points.
 
 ::: figure fig:pslq-opening {fig=a15-pslq-opening width=0.95}
 Two groups with 168 elements. Left: the Fano plane with the seven nonzero vectors of $\mathbb{F}_2^3$. Its seven lines are the six segments and the circle. Right: the eight points of the projective line over $\mathbb{F}_7$. The solid arrows show $x \mapsto x + 1$, and the dashed lines show $x \mapsto -1/x$.
@@ -25,6 +25,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From A3 you need actions on cosets (@prop:act-coset-action), the Sylow theorems (@thm:syl-second, @thm:syl-third), the order of $\mathrm{GL}_n(p)$ (@prop:syl-gl-order), and solvable groups (@thm:solv-sn, @thm:solv-closure). You also need the simple alternating groups (@thm:alt-an-simple) and the algorithm of Schreier and Sims (@alg:alt-schreier-sims). The count of a double coset is @prop:mck-double-coset-size, and the case $n = 2$ of the Bruhat decomposition is @prop:mck-bruhat. Section 8.2 uses the characteristic of a field (@thm:idom-characteristic), the map $x \mapsto x^p$ (@prop:idom-frobenius-hom) and irreducible polynomials over $\mathbb{F}_p$ (@cor:irrt-exists). A finite group of units of a field is cyclic (@prop:fab-field-cyclic).
+From A3 you need actions on cosets (@prop:act-coset-action), the Sylow theorems (@thm:syl-second, @thm:syl-third), the order of $\mathrm{GL}_n(p)$ (@prop:syl-gl-order), and solvable groups (@thm:solv-sn, @thm:solv-closure). You also need the simple alternating groups (@thm:alt-an-simple) and the algorithm of Schreier and Sims (@alg:alt-schreier-sims). From A8 you need the count of a double coset (@prop:mck-double-coset-size) and the case $n = 2$ of the Bruhat decomposition (@prop:mck-bruhat). From A4, Section 8.2 uses the characteristic of a field (@thm:idom-characteristic), the map $x \mapsto x^p$ (@prop:idom-frobenius-hom) and irreducible polynomials over $\mathbb{F}_p$ (@cor:irrt-exists). By A3 a finite group of units of a field is cyclic (@prop:fab-field-cyclic).
 
 From Chapter 1 you need primitive and 2-transitive actions (@lem:prim-transitive, @thm:prim-normal-transitive, @prop:prim-two-transitive) and the group $\mathrm{PGL}_2(q)$ with its action @eq:prim-fractional (@prop:prim-pgl2). From Chapter 4 you need Burnside's theorem on normal complements (@thm:tnsf-burnside) and the simple groups of small order (@thm:tnsf-below-168, @eq:tnsf-survivors, @prop:tnsf-a5-cover). Section 8.8 compares the results with Section 7.7 on $S_n$ and $A_6$ (@thm:gfit-aut-symmetric, @thm:gfit-s6, @ex:gfit-a6).

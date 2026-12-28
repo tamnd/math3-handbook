@@ -21,7 +21,7 @@ for m, groups in ROWS:
 assert sorted(q for _, g in ROWS for _, n, q in g if n == 2) == [2, 3, 4, 5, 7, 8, 9, 11, 13]
 ALT = ("A table with ten rows, one for each order. 6: PSL2(2) and S3. 12: PSL2(3) and A4. 60: PSL2(4), PSL2(5) and A5. 168: PSL2(7) and PSL3(2). 360: PSL2(9) and A6. "
        "504, 660 and 1092: PSL2(8), PSL2(11) and PSL2(13), each without a partner. 5616: PSL3(3). 20160: PSL3(4), PSL4(2) and A8. "
-       "In each row lines join neighbours, but between PSL3(4) and PSL4(2) the line is dashed and has a cross.")
+       "In each row lines join neighbours, but between PSL3(4) and PSL4(2) the line is dashed and has a cross. The names in the rows 6 and 12 are grey, because these groups are not simple.")
 
 
 @figure("a15-pslq-isomorphisms", size=(FULL, 3.3), alt=ALT)

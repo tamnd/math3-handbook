@@ -12,7 +12,7 @@ Goursat's lemma goes back to a long article of 1889 on groups of rotations in sp
 
 ## Where it goes
 
-Chapter 11 says what the classification of finite simple groups adds to the almost simple case. Results on all primitive groups, for example on their orders and on small sets that no element except $1$ fixes, often start with the five types. The study of twisted wreath products goes on in [@baddeley1993] and [@fawcett2021].
+Chapter 11 says what the classification of finite simple groups adds to the almost simple case. Results on all primitive groups, for example on their orders and on small sets of points such that only $1$ fixes every point of the set, often start with the five types. The study of twisted wreath products goes on in [@baddeley1993] and [@fawcett2021].
 
 ## Other books
 

@@ -28,7 +28,7 @@ The first two maps give all translations $x \mapsto x + b$, the images of the ma
 
 ## The simple group of order 168
 
-In Section 8.1 we asked whether $\mathrm{GL}_3(2)$ and $\mathrm{PSL}_2(7)$ are isomorphic. For $q = 2$ all determinants and all scalars are 1, so $\mathrm{GL}_3(2) = \mathrm{PSL}_3(2)$. Both groups are simple by @thm:pslq-simple. So the next theorem answers the question.
+In Section 8.1 we asked whether $\mathrm{GL}_3(2)$ and $\mathrm{PSL}_2(7)$ are isomorphic. For $q = 2$ all determinants and all nonzero scalars are 1, so $\mathrm{GL}_3(2) = \mathrm{PSL}_3(2)$. Both groups are simple by @thm:pslq-simple. So the next theorem answers the question.
 
 ::: theorem thm:pslq-168 (The simple group of order 168) {lean="none: not in Mathlib"}
 Each simple group of order 168 is isomorphic to $\mathrm{PSL}_2(7)$. In particular $\mathrm{GL}_3(2) \cong \mathrm{PSL}_2(7)$.
@@ -39,7 +39,7 @@ Each simple group of order 168 is isomorphic to $\mathrm{PSL}_2(7)$. In particul
 
 *Step 1: eight points.* The number of Sylow 7-subgroups is $1$ modulo 7 and divides 24 (@thm:syl-third). It is not 1, because $G$ is simple. So it is 8. The group $G$ permutes them by conjugation, transitively by @thm:syl-second. The kernel of this action is a normal subgroup other than $G$, so it is 1. Hence we may see $G$ as a subgroup of $S_8$. The group $G \cap A_8$ is normal in $G$, and its index is at most 2. So $G \le A_8$.
 
-*Step 2: the stabilizer of a point.* Let $P = \langle u \rangle$ be a Sylow 7-subgroup, and call it $\infty$ as a point. Its stabilizer is $N_G(P)$, of order $168/8 = 21$. As $u \ne 1$ has order 7, it moves the other seven points in one cycle. Choose one of them as $0$, and call $u^x(0)$ the point $x$, for $x \in \mathbb{F}_7$. Then $u(x) = x + 1$. For $h \in N_G(P)$ we have $huh^{-1} = u^a$ with some $a \ne 0$. So $h(x + 1) = h(x) + a$, and $h(x) = ax + b$ with $b = h(0)$. The elements with $a = 1$ are the 7 elements of $P$. So the numbers $a$ that occur form a subgroup of order $21/7 = 3$ in $\mathbb{F}_7^\times$. This is $Q = \{1, 2, 4\}$, and
+*Step 2: the stabilizer of a point.* Let $P = \langle u \rangle$ be a Sylow 7-subgroup, and call it $\infty$ as a point. Its stabilizer is $N_G(P)$, of order $168/8 = 21$. As $u \ne 1$ has order 7, it moves the other seven points in one cycle. Choose one of them as $0$, and call $u^x(0)$ the point $x$, for $x \in \mathbb{F}_7$. Then $u(x) = x + 1$. For $k \in N_G(P)$ we have $kuk^{-1} = u^a$ with some $a \ne 0$. So $k(x + 1) = k(x) + a$, and $k(x) = ax + b$ with $b = k(0)$. The elements with $a = 1$ are the 7 elements of $P$. So the numbers $a$ that occur form a subgroup of order $21/7 = 3$ in $\mathbb{F}_7^\times$. This is $Q = \{1, 2, 4\}$, and
 $$
 G_\infty = \{x \mapsto ax + b : a \in Q,\ b \in \mathbb{F}_7\} .
 $$
@@ -70,7 +70,7 @@ Then $B(\theta v) = \theta^2v^2$, so $BAB^{-1} = A^2$. This is the relation betw
 $$
 (x \mapsto x + 1) \mapsto A, \qquad (x \mapsto 2x) \mapsto B, \qquad (x \mapsto -1/x) \mapsto C .
 $$
-A program of this chapter found $C$. It tried all involutions of $\mathrm{GL}_3(2)$ in the place of $C$, and only this one gives a homomorphism. It compared the two groups element by element.
+A program of this chapter found $C$. It tried all involutions of $\mathrm{GL}_3(2)$ in the place of $C$, and only this one gives a homomorphism. For this $C$ the three pairs of a map and its matrix generate a group of only 168 elements, and so they define an isomorphism.
 :::
 
 ## Two groups of order 20160
@@ -98,5 +98,5 @@ The groups $\mathrm{PSL}_2(q)$ for $q \le 13$, $\mathrm{PSL}_3(q)$ for $q \le 4$
 ::: check chk:pslq-isomorphisms
 1. The group $\mathrm{PSL}_2(9)$ acts on six letters. Which order has the stabilizer of a letter, and to which group is it isomorphic?
 2. Where does the proof of @thm:pslq-168 use that $G$ is simple? Find four places.
-3. Why is the image of $1 + E_{13} + E_{24}$ no transvection?
+3. Why is $1 + E_{13} + E_{24}$ in $\mathrm{SL}_4(2)$ no transvection?
 :::

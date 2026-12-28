@@ -1220,6 +1220,8 @@ symbols:
     concept: qr-factorization
     volume: A1
     local:
+      - scope: G14/06-riemann-roch-curves
+        meaning: 'the ramification divisor of a finite separable morphism of smooth curves'
       - scope: C3/13-preconditioning
         meaning: 'the remainder $L U - A$ of an incomplete factorization'
       - meaning: the resolvent cubic of a quartic
@@ -2493,6 +2495,8 @@ symbols:
     concept: equivalence-relation
     volume: F1
     local:
+      - scope: G14/06-riemann-roch-curves
+        meaning: 'two divisors on a curve are linearly equivalent, \mathcal{O}_C(D) \cong \mathcal{O}_C(E), as D \sim E'
       - meaning: two figures are similar, as in ABC \sim DEF
         scope: S12
       - meaning: a and b are associates, a = ub for a unit u
@@ -11043,6 +11047,8 @@ symbols:
     concept: halting-set
     volume: F5
     local:
+      - scope: G14/06-riemann-roch-curves
+        meaning: 'a canonical divisor of a smooth curve C, a divisor with \mathcal{O}_C(K) \cong \Omega_C'
       - scope: D14/11-pcp-theorem
         meaning: 'the growth of the size in one round of the gap amplification, a factor'
       - scope: P7/05-m-estimators
@@ -13102,6 +13108,8 @@ symbols:
     concept: dissimilarity-matrix
     volume: C5
     local:
+      - scope: G14/06-riemann-roch-curves
+        meaning: 'a divisor of degree 2 with a space of sections of dimension 2 on a hyperelliptic curve'
       - scope: D14/11-pcp-theorem
         meaning: 'a constraint graph, a graph with an alphabet \Sigma and a constraint for each edge'
       - scope: C5/10-random-projections
@@ -15042,6 +15050,8 @@ symbols:
     concept: first-cohomology-divisor
     volume: G6
     local:
+      - scope: G14/06-riemann-roch-curves
+        meaning: 'the dimension of H^i(C, \mathcal{O}_C(D)) for a divisor D on a smooth curve, as h^i(D)'
       - scope: G14/03-projective-space
         meaning: 'the dimension over the field k of the cohomology of degree i of a sheaf, as h^i(\mathcal{F}) or h^i(X, \mathcal{F})'
       - scope: G14/04-finiteness-and-vanishing
@@ -16095,6 +16105,9 @@ symbols:
     meaning: the strict transform of a curve C
     concept: strict-transform
     volume: G7
+    local:
+      - scope: G14/06-riemann-roch-curves
+        meaning: 'the disjoint union of the normalizations of the components of a reduced curve C'
   - latex: 'C_0X'
     meaning: the tangent cone of a variety X at the point 0
     concept: tangent-cone-variety
@@ -19349,6 +19362,9 @@ symbols:
     meaning: the Pitman estimator of a location parameter
     concept: pitman-estimator
     volume: P7
+    local:
+      - scope: G14/06-riemann-roch-curves
+        meaning: 'the dimension of the quotient of the normalization of \mathcal{O}_{C, P} by \mathcal{O}_{C, P} at a point P of a reduced curve'
   # F14 Monoidal Categories, Chapter 8
   - latex: 'S \cdot E'
     meaning: 'the coproduct of copies of an object E of a category, one for each element of the set S'
@@ -21413,6 +21429,29 @@ symbols:
     meaning: 'the twisted wreath product of T by K with respect to a homomorphism \varphi from a subgroup of K to Aut(T)'
     concept: twisted-wreath-product
     volume: A15
+  # G14 Cohomology of Schemes, Chapter 6
+  - latex: '\deg\mathcal{E}'
+    meaning: 'the degree \chi(\mathcal{E}) - r\chi(\mathcal{O}_C) of a locally free sheaf of rank r on a projective curve C over a field'
+    concept: degree-of-vector-bundle
+    volume: G14
+  - latex: 'e_P'
+    meaning: 'the ramification index of a finite morphism of regular curves at a closed point P'
+    volume: G14
+  - latex: 'd_P'
+    meaning: 'the exponent of the different of a finite separable morphism of smooth curves at P, the length of the sheaf of relative differentials there'
+    concept: different-divisor
+    volume: G14
+  - latex: '\operatorname{Pic}^0(E)'
+    meaning: 'the group of the classes of degree 0 of invertible sheaves on a curve E of genus 1'
+    concept: degree-of-invertible-sheaf
+    volume: G14
+  - latex: '\varphi_K'
+    meaning: 'the canonical map of a smooth curve of genus g \geq 2, the morphism to projective space given by the sections of \Omega_C'
+    concept: canonical-curve
+    volume: G14
+  - latex: '\mathcal{F}_2'
+    meaning: 'the extension of \mathcal{O}_E by \mathcal{O}_E on a curve E of genus 1 that does not split'
+    volume: G14
   # A15 Finite Group Theory, Chapter 8
   - latex: '\mathrm{PSL}_n(.)'
     meaning: 'the projective special linear group over the field with q elements, as \mathrm{PSL}_n(q)'

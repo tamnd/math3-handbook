@@ -6846,7 +6846,7 @@ Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợ
 
 These words were decided from the plan (docs/plan/87_a15.md) and compared with the registry and with the Vietnamese pages of A3, A8 and D5. They hold for the whole volume. The words of A3 and A8 stay: nhóm con chuẩn tắc (normal subgroup), hoán tử (commutator), nhóm con ổn định (stabilizer), tâm hóa tử (centralizer), chuẩn hóa tử (normalizer), phần bù (complement), nhân tử hợp thành (composition factor), tích nửa trực tiếp (semidirect product), tích vòng hoa (wreath product), hạt nhân Frobenius (Frobenius kernel), lớp kép (double coset), phép đối hợp (involution) and thiết kế Witt (Witt design). When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Lý thuyết nhóm hữu hạn.
 
-These words have no firm source and wait for a native reader (#2560): holomorph, layer of a group, quasisimple, almost simple, extraspecial, coclass, focal subgroup, weakly closed, essential subgroup, transvection, twisted wreath product, quasithin and synthematic total. The first use of each in the volume has the English word in brackets.
+These words have no firm source and wait for a native reader (#2560): holomorph, layer of a group, quasisimple, almost simple, extraspecial, coclass, focal subgroup, weakly closed, essential subgroup, transvection, diagonal automorphism, twisted wreath product, quasithin and synthematic total. The first use of each in the volume has the English word in brackets.
 
 Words that need a choice:
 
@@ -6902,7 +6902,7 @@ Terms that the plan homes, by chapter:
 | 7 | p-solvable group; almost simple group; outer automorphism group | nhóm p-giải được; nhóm hầu đơn; nhóm tự đẳng cấu ngoài |
 | 7 | synthematic total; Schreier's conjecture | hệ năm bộ ghép cặp (synthematic total); giả thuyết Schreier |
 | 8 | special linear group; projective special linear group; transvection; Iwasawa's lemma | nhóm tuyến tính đặc biệt; nhóm tuyến tính đặc biệt xạ ảnh; phép co dịch (transvection); bổ đề Iwasawa |
-| 8 | flag of subspaces; Bruhat decomposition of GLₙ(q); field automorphism; graph automorphism | cờ các không gian con; phân tích Bruhat của GLₙ(q); tự đẳng cấu trường; tự đẳng cấu đồ thị |
+| 8 | flag of subspaces; Bruhat decomposition of GLₙ(q); field automorphism; graph automorphism; diagonal automorphism | cờ các không gian con; phân tích Bruhat của GLₙ(q); tự đẳng cấu trường; tự đẳng cấu đồ thị; tự đẳng cấu chéo |
 | 9 | finite classical group; finite symplectic group; finite unitary group; finite orthogonal group | nhóm cổ điển hữu hạn; nhóm symplectic hữu hạn; nhóm unita hữu hạn; nhóm trực giao hữu hạn |
 | 9 | Witt's extension theorem; symplectic transvection; unitary transvection; polar space; group of Lie type | định lý mở rộng Witt; phép co dịch symplectic; phép co dịch unita; không gian cực; nhóm kiểu Lie |
 | 10 | subdirect product of groups; Goursat's lemma; full diagonal subgroup | tích trực tiếp con của các nhóm; bổ đề Goursat; nhóm con chéo đầy đủ |
@@ -7079,6 +7079,10 @@ Words that need a choice:
 | linkage; C is linked to D by X | sự liên kết; C liên kết với D qua X |
 | commutator | giao hoán tử |
 | local duality | đối ngẫu địa phương |
+| gap at a point (a pole order that no function has); weight of a point | khoảng trống, as in G6, while khoảng hở is the gap of Chapter 3; trọng số |
+| index of speciality; exponent of the different | chỉ số đặc biệt; số mũ của iđêan sai phân |
+| pencil; double pole; pole order | chùm; cực điểm kép; cấp cực điểm |
+| slope; semistable; saturation of a subsheaf | độ dốc; nửa ổn định; sự bão hòa |
 
 Terms that the plan homes, by chapter. The short words đường cong siêu eliptic, đường cong chính tắc and số tự giao are forms of concepts of G6 and G7, so three terms below are longer. The text may write the short word after the first use.
 
@@ -7100,6 +7104,7 @@ Terms that the plan homes, by chapter. The short words đường cong siêu elip
 | 6 | nodal curve; ramification divisor of a separable map; wild ramification; Artin-Schreier curve | đường cong có điểm nút; ước phân nhánh của ánh xạ tách được; phân nhánh hoang dã; đường cong Artin-Schreier |
 | 6 | special divisor; Clifford's theorem for curves over a field; hyperelliptic curve over a field | ước đặc biệt; định lý Clifford cho đường cong trên một trường; đường cong siêu eliptic trên một trường |
 | 6 | canonical curve in projective space; Petri's theorem | đường cong chính tắc trong không gian xạ ảnh; định lý Petri |
+| 6 | short forms: degree of an invertible sheaf; Riemann-Roch theorem for sheaves; Clifford's theorem for curves | bậc của bó khả nghịch; định lý Riemann-Roch cho bó; định lý Clifford cho đường cong |
 | 7 | intersection number on a surface; self-intersection number on a surface; Riemann-Roch theorem for surfaces | số giao trên mặt; số tự giao của một ước trên mặt; định lý Riemann-Roch cho mặt |
 | 7 | irregularity; geometric genus of a surface; numerical equivalence; Néron-Severi group | độ bất thường; giống hình học của mặt; tương đương số; nhóm Néron-Severi |
 | 7 | Hodge index theorem; Nakai-Moishezon criterion; Castelnuovo-Severi inequality | định lý chỉ số Hodge; tiêu chuẩn Nakai-Moishezon; bất đẳng thức Castelnuovo-Severi |

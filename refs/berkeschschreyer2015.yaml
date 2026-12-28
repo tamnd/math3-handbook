@@ -1,0 +1,12 @@
+key: berkeschschreyer2015
+type: incollection
+authors: [Christine Berkesch, Frank-Olaf Schreyer]
+title: "Syzygies, finite length modules, and random curves"
+booktitle: Commutative Algebra and Noncommutative Algebraic Geometry
+publisher: Cambridge University Press
+year: 2015
+pages: 25-52
+doi: 10.1017/9781107588530.003
+arxiv: "1403.0581"
+open: true
+note: Lecture notes. They prove the theorems of Noether and Petri on canonical curves over the complex numbers by syzygies.

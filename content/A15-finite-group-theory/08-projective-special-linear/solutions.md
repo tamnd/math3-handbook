@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:pslq-isomorphisms
 1. The stabilizer has the order $360/6 = 60$. In $A_6$ it is the group of the even permutations of the other five letters, so it is isomorphic to $A_5$.
-2. In Step 1 it excludes a normal Sylow 7-subgroup, a kernel of the action, and a subgroup $G \cap A_8$ of index 2. In Step 3 it excludes a normal subgroup of index 3.
+2. In Step 1 it excludes a normal Sylow 7-subgroup, a kernel of the action other than 1, and a subgroup $G \cap A_8$ of index 2. In Step 3 it excludes a normal subgroup of index 3.
 3. For a transvection $g$ the map $g - 1$ has rank 1. Here the rank is 2.
 :::
 
@@ -188,7 +188,7 @@ So $H$ lies in the stabilizer $G_W$ of a plane or in the stabilizer $G_v$ of a v
 3. An element $g$ of order 4 is given by a basis $v, Nv, N^2v$ with $N = g - 1$, see @ex:pslq-gl3. Any two bases are related by an element of $G$. So the 42 elements of order 4 are conjugate, and there is one class of $42/2 = 21$ groups $\mathbb{Z}/4$.
 4. The groups $D_4$ are the Sylow 2-subgroups. There is one class of 21 groups.
 5. Each group $V_4$ lies in a Sylow 2-subgroup, so up to conjugacy in $U$. The group $U \cong D_4$ has two subgroups $V_4$. One consists of 1 and the transvections with the center $V_1$, the other one of 1 and the transvections with the axis $V_2$. The first group fixes only one nonzero vector, and the second one fixes the three nonzero vectors of $V_2$. So they are not conjugate. The first kind belongs to the 7 vectors and the second kind to the 7 planes. So there are two classes with 7 groups each.
-6. Let $H$ be a subgroup $A_4$ or $S_4$, and let $V_4 \le H$ be its normal subgroup of order 4. Then $H$ fixes the vector or the plane that belongs to $V_4$. So $H$ lies in $G_v$ or $G_W$, a group $S_4$. It is this group or its only subgroup $A_4$. So there are two classes of 7 groups $S_4$ and two classes of 7 groups $A_4$.
+6. Let $H$ be a subgroup $A_4$ or $S_4$, and let $V_4 \le H$ be its normal subgroup of order 4. Then $H$ fixes the vector or the plane that belongs to $V_4$. So $H$ lies in $G_v$ or $G_W$, a group $S_4$. It is this group or its only subgroup $A_4$. So there are two classes of groups $S_4$ and two classes of groups $A_4$, with 7 groups in each class.
 
 | type | $1$ | $\mathbb{Z}/2$ | $\mathbb{Z}/3$ | $\mathbb{Z}/4$ | $V_4$ | $S_3$ | $\mathbb{Z}/7$ | $D_4$ | $A_4$ | order 21 | $S_4$ | $G$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -211,7 +211,7 @@ There are 15 classes and 179 subgroups. A program of this chapter finds the same
     | $m(p)$ | 5542272 | 10738800 | 34986864 | 141897000 | 212337600 |
     | $\pi(p)$ | 0.9248 | 0.9181 | 0.9489 | 0.9565 | 0.9590 |
 
-2. An automorphism that fixes $g$ and $h$ fixes the group that they generate. So an automorphism other than 1 moves each generating pair, and all orbits of $\operatorname{Aut}(G)$ on the generating pairs have $|\operatorname{Aut}(G)|$ elements. By @thm:pslq-aut-two with $f = 1$ this number is $p(p^2 - 1)$ for each prime $p$. The quotients for $p = 5, 7, 11, 13$ are $19, 57, 254, 495$.
+2. An automorphism that fixes $g$ and $h$ fixes each element of the group that they generate. So an automorphism other than 1 moves each generating pair, and all orbits of $\operatorname{Aut}(G)$ on the generating pairs have $|\operatorname{Aut}(G)|$ elements. By @thm:pslq-aut-two with $f = 1$ this number is $p(p^2 - 1)$ for each prime $p$. The quotients for $p = 5, 7, 11, 13$ are $19, 57, 254, 495$.
 3. By part 2 the number of classes is $2280/120 = 19$ for $A_5 \cong \mathrm{PSL}_2(5)$.
 :::
 

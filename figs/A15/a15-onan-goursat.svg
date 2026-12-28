@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.57pt" height="183.66pt" viewBox="0 0 186.57 183.66">
 <!-- figure a15-onan-goursat from figs/A15/a15-onan-goursat.py, function goursat; fig:onan-goursat -->
-<metadata id="m3-figure">{"name": "a15-onan-goursat", "source": "figs/A15/a15-onan-goursat.py", "function": "goursat", "labels": ["fig:onan-goursat"], "sha256": "78c665032ee09cb9ed74d4e9c572150f5812a057e48a8a225e8fca4b981092fa", "alt": "A square that is divided into four columns and four rows. The first column is marked with A_0 below, and the lowest row with B_0 on the left. Braces for the whole sides have the labels A and B. Four of the sixteen cells are shaded: the cell at the lower left, and three cells on a falling diagonal in the other columns and rows."}</metadata>
+<metadata id="m3-figure">{"name": "a15-onan-goursat", "source": "figs/A15/a15-onan-goursat.py", "function": "goursat", "labels": ["fig:onan-goursat"], "sha256": "d6fefb463d7bbadb4e54fc7eb15a8d636dabf0c0f58179873dafa63c1436d39f", "alt": "A square that is divided into four columns and four rows. The first column is marked with A_0 below, and the lowest row with B_0 on the left. Braces for the whole sides have the labels A and B. Four of the sixteen cells are shaded: the cell at the lower left, with the letter D, and three cells on a falling diagonal in the other columns and rows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

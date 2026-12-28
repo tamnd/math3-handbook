@@ -72,7 +72,7 @@ Here $T$ is a nonabelian simple group. In type 4 the group $S$ is the stabilizer
 Assume Schreier's conjecture. Then also $T_x \ne 1$ in type 2, and $k \ge 6$ in type 5.
 :::
 
-This is the **O'Nan-Scott theorem**. The proof follows the three shapes of $N_x$ from Section 10.2. If $N_x$ does not map onto the factors, it is a product, and we use @lem:onan-coordinates. If it does, Scott's lemma gives blocks. One block leads to the diagonal type, and several blocks lead to the lemma again. @fig:onan-types shows the order of the questions.
+This is the **O'Nan-Scott theorem**. The proof follows the three shapes of $N_x$ from Section 10.2. If $N_x = 1$, the type is twisted wreath. If $N_x \ne 1$ and it does not map onto the factors, it is a product, and we use @lem:onan-coordinates. If it does, Scott's lemma gives blocks. One block leads to the diagonal type, and several blocks lead to the lemma again. @fig:onan-types shows the order of the questions.
 
 ::: proof
 If $N$ is abelian, then $G$ is of affine type by definition, and $N$ is regular. From now on let $N = T_1 \times \dots \times T_k$ with $T_i \cong T$ nonabelian simple. If $k = 1$, then $G$ is of almost simple type by definition. Let $k \ge 2$. Let $R_i$ be the image of the projection of $N_x$ to $T_i$.

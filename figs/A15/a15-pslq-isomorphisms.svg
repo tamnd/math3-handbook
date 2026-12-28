@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.51pt" height="206.86pt" viewBox="0 0 375.51 206.86">
 <!-- figure a15-pslq-isomorphisms from figs/A15/a15-pslq-isomorphisms.py, function isomorphisms; fig:pslq-isomorphisms -->
-<metadata id="m3-figure">{"name": "a15-pslq-isomorphisms", "source": "figs/A15/a15-pslq-isomorphisms.py", "function": "isomorphisms", "labels": ["fig:pslq-isomorphisms"], "sha256": "7ce0eb6c292a1bee44264220e0d16a5a8a9a02ef8576a4ed6cc0e7844e7b151d", "alt": "A table with ten rows, one for each order. 6: PSL2(2) and S3. 12: PSL2(3) and A4. 60: PSL2(4), PSL2(5) and A5. 168: PSL2(7) and PSL3(2). 360: PSL2(9) and A6. 504, 660 and 1092: PSL2(8), PSL2(11) and PSL2(13), each without a partner. 5616: PSL3(3). 20160: PSL3(4), PSL4(2) and A8. In each row lines join neighbours, but between PSL3(4) and PSL4(2) the line is dashed and has a cross."}</metadata>
+<metadata id="m3-figure">{"name": "a15-pslq-isomorphisms", "source": "figs/A15/a15-pslq-isomorphisms.py", "function": "isomorphisms", "labels": ["fig:pslq-isomorphisms"], "sha256": "324a3e6bff0ba183f081dbdbae56adbf5c429d67098099a9438314a7072768f3", "alt": "A table with ten rows, one for each order. 6: PSL2(2) and S3. 12: PSL2(3) and A4. 60: PSL2(4), PSL2(5) and A5. 168: PSL2(7) and PSL3(2). 360: PSL2(9) and A6. 504, 660 and 1092: PSL2(8), PSL2(11) and PSL2(13), each without a partner. 5616: PSL3(3). 20160: PSL3(4), PSL4(2) and A8. In each row lines join neighbours, but between PSL3(4) and PSL4(2) the line is dashed and has a cross. The names in the rows 6 and 12 are grey, because these groups are not simple."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

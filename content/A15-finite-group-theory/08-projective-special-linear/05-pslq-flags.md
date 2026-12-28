@@ -23,7 +23,7 @@ Let $q$ be a power of the prime $p$.
 :::
 
 ::: proof
-For 1, let $W_1 \subset \cdots \subset W_{n-1}$ be a complete flag. Choose $b_1 \in W_1$, then $b_2 \in W_2 \setminus W_1$, and so on, with $b_n \in V \setminus W_{n-1}$. This is a basis with $W_i = \langle b_1, \dots, b_i \rangle$. Divide $b_n$ by the determinant of the matrix with these columns. The new matrix has determinant 1 and sends $V_i$ to $W_i$ for all $i$. A matrix $g$ fixes the standard flag if and only if $ge_i \in V_i$ for all $i$, so if it is upper triangular. Its diagonal entries are not 0, and dividing the columns by them gives $B = UT$. The entries above the diagonal are free, and so are the $n$ nonzero entries on it.
+For 1, let $W_1 \subset \cdots \subset W_{n-1}$ be a complete flag. Choose $b_1 \in W_1$, then $b_2 \in W_2 \setminus W_1$, and so on, with $b_n \in V \setminus W_{n-1}$. This is a basis with $W_i = \langle b_1, \dots, b_i \rangle$. Divide $b_n$ by the determinant of the matrix with these columns. The new matrix has determinant 1 and sends $V_i$ to $W_i$ for all $i$. A matrix $g$ fixes the standard flag if and only if $ge_i \in V_i$ for all $i$, that is, if it is upper triangular. Its diagonal entries are not 0, and dividing the columns by them gives $B = UT$. The entries above the diagonal are free, and so are the $n$ nonzero entries on it.
 
 For 2, $|U| = q^{n(n-1)/2}$, and by @thm:pslq-orders this is the largest power of $p$ in both orders.
 
@@ -42,7 +42,7 @@ The $21$ complete flags of $\mathbb{F}_2^3$. The outer circle has the 7 points a
 
 ## The cells
 
-In how many ways can two flags lie to each other? The group acts on pairs of complete flags, and we may move the first one to the standard flag. So the question is about the orbits of $B$ on the flags $gV_1 \subset gV_2 \subset \cdots$, that is, about the [[double-coset|double cosets]] $BgB$. For $n = 2$ there are two of them (@prop:mck-bruhat).
+How many relative positions can two flags have? The group acts on pairs of complete flags, and we may move the first one to the standard flag. So the question is about the orbits of $B$ on the flags $gV_1 \subset gV_2 \subset \cdots$, that is, about the [[double-coset|double cosets]] $BgB$. For $n = 2$ there are two of them (@prop:mck-bruhat).
 
 For a permutation $w \in S_n$ let $w$ also denote the matrix with $we_j = e_{w(j)}$. Its ones are at the places $(w(j), j)$. Let $\ell(w)$ be the number of inversions, the pairs $i < j$ with $w(i) > w(j)$.
 

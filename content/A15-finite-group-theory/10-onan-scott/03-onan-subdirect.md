@@ -76,7 +76,7 @@ Now let $(t_1, \dots, t_r)$ be given. By induction there is $d \in D$ with $p_j(
 
 We can say it in one more way: if $D$ has $r$ blocks, then $|D| = |T|^r$ when all $T_i$ are isomorphic to $T$. For $r = 1$ we have a full diagonal subgroup, and for $r = k$ the whole product.
 
-::: lemma lem:onan-self-normalizing (Subdirect products normalize only themselves) {lean="none: not in Mathlib"}
+::: lemma lem:onan-self-normalizing (Subdirect products are self-normalizing) {lean="none: not in Mathlib"}
 Let $D$ be a subdirect product of nonabelian simple groups $T_1, \dots, T_k$, and let $N = T_1 \times \dots \times T_k$. Then $N_N(D) = D$.
 :::
 
