@@ -2,7 +2,7 @@
 title: Orthogonal groups
 ---
 
-In Section 9.4 the numbers $6!$ and $8!$ appeared as orders of a symplectic and an orthogonal group. We begin with the explanation, which we also need in the proof of the theorem on reflections.
+We first explain the orders $6!$ and $8!$ of Section 9.4. The proof of the theorem on reflections uses this too.
 
 ## Even subsets
 
@@ -66,7 +66,7 @@ Let $R$ be the group that the reflections generate. A reflection of a subspace $
 
 *Even $q$, $n \ge 4$: hyperbolic pairs.* Let $(e, f)$ be a hyperbolic pair and $Y = \{e, f\}^\perp$. The vectors $f'$ such that $(e, f')$ is a hyperbolic pair are the $f_y = f + y - Q(y)e$ with $y \in Y$, and $Q(f_z - f_y) = -B(f_y, f_z) = Q(z - y)$. If $Q(z - y) \ne 0$, then the reflection for $f_z - f_y$ moves $f_y$ to $f_z$. It fixes $e$, because $B(e, f_z - f_y) = 0$. So from $f = f_0$ we reach $f_y$ if $y$ is a sum of nonisotropic vectors of $Y$. Let $y \in Y$ be isotropic, and let $(y, y')$ be a hyperbolic pair in $Y$. If $q \ge 4$, choose $c \in \mathbb{F}_q$ other than $0$ and $1$. Then $y = (cy + y') + ((1 - c)y - y')$, and $Q$ has the values $c$ and $c - 1$ at the two vectors. If $q = 2$ and $\dim Y \ge 4$, there is a $w \in \{y, y'\}^\perp \cap Y$ with $Q(w) = 1$. Then $y = (y + w) + w$, and $Q(y + w) = Q(w) = 1$. If $q = 2$ and $\dim Y = 2$ with type $-$, there is no isotropic $y$. The only case that remains is $q = 2$ and $Y$ of dimension 2 with type $+$. Then $V$ belongs to $\mathrm{O}_4^+(2)$. In all other cases $R$ is transitive on the hyperbolic pairs.
 
-*Even $q$, $n \ge 4$: induction.* Let $g$ be an isometry. After a correction by an element of $R$ it fixes $e$ and $f$, and it acts on $Y$ as an isometry. The space $Y$ has dimension $n - 2$ and the type of $V$. By induction this isometry is a product of reflections of $Y$. The induction fails only if $Y$ belongs to $\mathrm{O}_4^+(2)$. Then $V$ belongs to $\mathrm{O}_6^+(2)$. By @thm:liet-a8 this group is isomorphic to $S_8$, and the transpositions correspond to reflections. As the transpositions generate $S_8$, the theorem holds for $\mathrm{O}_6^+(2)$ too.
+*Even $q$, $n \ge 4$: induction.* Let $g$ be an isometry. After a correction by an element of $R$ it fixes $e$ and $f$, and it acts on $Y$ as an isometry. The space $Y$ has dimension $n - 2$ and the type of $V$. By induction this isometry is a product of reflections of $Y$. The induction fails only if $Y$ belongs to $\mathrm{O}_4^+(2)$. Then $V$ belongs to $\mathrm{O}_6^+(2)$. By @thm:liet-a8 this group is isomorphic to $S_8$, and the transpositions correspond to reflections. As the transpositions generate $S_8$ (@prop:alt-transpositions-generate), the theorem holds for $\mathrm{O}_6^+(2)$ too.
 :::
 
 ::: example ex:liet-o4plus (The exception $\mathrm{O}_4^+(2)$)
@@ -75,7 +75,7 @@ By @prop:liet-type the form $Q(z, w) = N(z) + N(w)$ on $\mathbb{F}_4^2$ has type
 
 ## The groups $\Omega$
 
-For odd $q$ even the isometries with determinant 1 do not form a perfect group, as we see below. The derived group is the natural candidate.
+For simple groups we must go to the derived group.
 
 ::: definition def:liet-omega (The groups Omega) {lean="none: not in Mathlib"}
 Let $q$ be odd or $n$ even. $\Omega_n^\varepsilon(q)$ is the derived group of $\mathrm{O}_n^\varepsilon(q)$, and $\mathrm{P}\Omega_n^\varepsilon(q)$ is its quotient by the scalars that it contains. For odd $n$ we omit $\varepsilon$.
@@ -107,14 +107,14 @@ For each $q$ we have $\mathrm{P}\Omega_6^+(q) \cong \mathrm{PSL}_4(q)$. More pre
 
 *Step 3: the kernel.* Suppose that $\hat g = \mu$ is a scalar. For independent $v, w$ we have $gv \wedge gw = \mu\,v \wedge w$, and by @prop:wedge-subspace $g$ maps the plane $\langle v, w \rangle$ to itself. Each point is the intersection of two planes. So $g$ fixes all points, and $g = \lambda$ is a scalar by @lem:pslq-points, with $\lambda^2 = \mu$. In particular $\hat g = 1$ if and only if $g = \pm 1$. So the image $M$ of $\mathrm{SL}_4(q)$ has the order $|\mathrm{SL}_4(q)|/\gcd(2, q - 1)$.
 
-*Step 4: the index.* We have $|\mathrm{SL}_4(q)| = q^6(q^2 - 1)(q^3 - 1)(q^4 - 1)$ and $|\mathrm{O}_6^+(q)| = 2q^6(q^3 - 1)(q^2 - 1)(q^4 - 1)$. So $M$ has index 4 in $\mathrm{O}_6^+(q)$ for odd $q$, and index 2 for even $q$.
+*Step 4: the index.* By @thm:pslq-orders and @thm:liet-orders $|\mathrm{SL}_4(q)| = q^6(q^2 - 1)(q^3 - 1)(q^4 - 1)$ and $|\mathrm{O}_6^+(q)| = 2q^6(q^3 - 1)(q^2 - 1)(q^4 - 1)$. So $M$ has index 4 in $\mathrm{O}_6^+(q)$ for odd $q$, and index 2 for even $q$.
 
 *Step 5: $M = \Omega_6^+(q)$.* Let $G = \mathrm{O}_6^+(q)$. The group $M$ is perfect, because $\mathrm{SL}_4(q)$ is perfect by @thm:pslq-perfect. So $M = M' \le G'$. For even $q$ the subgroup $M$ of index 2 is normal with an abelian quotient, and $G' \le M$. For odd $q$ let $S$ be the subgroup of the elements of $G$ with determinant 1. It has index 2 in $G$, since reflections have determinant $-1$. The determinant is 1 on the perfect group $M$, so $M \le S$ with index 2. Hence $M$ is normal in $S$ and $S' \le M = M' \le S'$. So $M = S'$. A derived group of a normal subgroup is normal, so $M$ is normal in $G$. The quotient $G/M$ has order 4 and is abelian. This gives $G' \le M$. In both cases $M = G'$.
 
 *Step 6: scalars.* By Step 3 the scalars in $M$ are the images of the scalars in $\mathrm{SL}_4(q)$. So $M$ modulo its scalars is $\mathrm{PSL}_4(q)$.
 :::
 
-The isotropic points of $\Lambda^2$ are the points $\langle v \wedge w \rangle$. So they correspond to the planes of $\mathbb{F}_q^4$, which are the lines of the projective space of dimension 3. There are $(q^2 + 1)(q^2 + q + 1)$ of them, and 35 for $q = 2$. So the 35 divisions of eight letters are also the 35 lines of the projective space of dimension 3 over $\mathbb{F}_2$. G7 studies this correspondence over any field.
+The isotropic points of $\Lambda^2$ are the points $\langle v \wedge w \rangle$. So they correspond to the planes of $\mathbb{F}_q^4$. There are $(q^2 + 1)(q^2 + q + 1)$ of them. For $q = 2$ this is 35, the number of divisions of eight letters into two sets of four. G7 studies this correspondence over any field.
 
 ::: check chk:liet-orthogonal
 1. Let $q$ be odd. What is the determinant of a product of $k$ reflections? Which determinant has an element of $\Omega_n^\varepsilon(q)$?

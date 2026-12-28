@@ -2,13 +2,13 @@
 title: The families of Lie type
 ---
 
-We compare the classical groups through their flags. Then we give the full list of the families to which they belong.
+We look at the flags of a classical group, and then at all families.
 
 ## Isotropic flags and frames
 
 In Chapter 8 a complete flag of $\mathbb{F}_q^n$ is a chain with one subspace of each dimension $1, \dots, n - 1$. If there is a form, we use only totally isotropic subspaces. Let $V$ be a space of dimension $2m$ over $\mathbb{F}_q$ with a nondegenerate alternating form. A *complete isotropic flag* is a chain $T_1 \subset T_2 \subset \cdots \subset T_m$ of totally isotropic subspaces with $\dim T_i = i$.
 
-Let $(e_1, f_1), \dots, (e_m, f_m)$ be pairwise orthogonal hyperbolic pairs. The set of the $2m$ points $\langle e_i \rangle, \langle f_i \rangle$ is an *isotropic frame*. A flag *belongs* to the frame if points of the frame span all its subspaces.
+Let $(e_1, f_1), \dots, (e_m, f_m)$ be pairwise orthogonal hyperbolic pairs. The set of the $2m$ points $\langle e_i \rangle, \langle f_i \rangle$ is an *isotropic frame*, see @fig:liet-frame. A flag *belongs* to the frame if points of the frame span all its subspaces.
 
 ::: proposition prop:liet-flags (Flags of the symplectic group) {lean="none: not in Mathlib"}
 Let $G = \mathrm{Sp}_{2m}(q)$, where $q$ is a power of the prime $p$.
@@ -31,18 +31,18 @@ The frame of $\mathrm{Sp}_4(q)$. The full points are the four points of the fram
 :::
 
 ::: example ex:liet-octagon (The octagon)
-For $m = 2$ the frame has four points and four planes $\langle e_1, e_2 \rangle$, $\langle e_2, f_1 \rangle$, $\langle f_1, f_2 \rangle$, $\langle f_2, e_1 \rangle$. In @fig:liet-frame they are the eight corners of an octagon, and the eight flags are its edges. The group $W$ has order 8. It consists of the symmetries of the octagon that map points to points, so it is $D_4$. Two reflections generate it: the exchange of $e_1$ and $e_2$, together with $f_1$ and $f_2$, and the exchange of $\langle e_2 \rangle$ and $\langle f_2 \rangle$.
+For $m = 2$ the frame has four points and four planes $\langle e_1, e_2 \rangle$, $\langle e_2, f_1 \rangle$, $\langle f_1, f_2 \rangle$, $\langle f_2, e_1 \rangle$. They are the eight corners of an octagon, and the eight flags are its edges. The group $W$ has order 8. It consists of the symmetries of the octagon that map points to points, so it is $D_4$. Two reflections generate it: the exchange of $e_1$ and $e_2$, together with $f_1$ and $f_2$, and the exchange of $\langle e_2 \rangle$ and $\langle f_2 \rangle$.
 :::
 
-For $\mathrm{SL}_n(q)$ a frame has $n$ points, $W$ is $S_n$, and there are $\prod_{i=1}^n(q^i - 1)/(q - 1)$ complete flags (@cor:pslq-flag-count). In both products the factors are $(q^d - 1)/(q - 1) = 1 + q + \cdots + q^{d-1}$. The numbers $d$ are $2, \dots, n$ for $\mathrm{SL}_n(q)$ and $2, 4, \dots, 2m$ for $\mathrm{Sp}_{2m}(q)$. For $q = 1$ the polynomials give $n!$ and $2^mm!$, the order of $W$. So the numbers $d$ belong to the finite group $W$.
+For $\mathrm{SL}_n(q)$ a frame has $n$ points, $W$ is $S_n$, and there are $\prod_{i=1}^n(q^i - 1)/(q - 1)$ complete flags (@cor:pslq-flag-count). In both products the factors are $1 + q + \cdots + q^{d-1}$, where $d$ is $2, \dots, n$ for $\mathrm{SL}_n(q)$ and $2, 4, \dots, 2m$ for $\mathrm{Sp}_{2m}(q)$. For $q = 1$ they give $n!$ and $2^mm!$, the order of $W$.
 
-All groups of Lie type follow this pattern. In A9 the group $W$ is called the Weyl group, and there it comes from a Lie algebra. G19, A26 and G25 develop the general theory. It calls the stabilizer of a complete flag a Borel subgroup and the stabilizers of smaller flags parabolic subgroups. A BN-pair describes how such a group is built from a Borel subgroup and $W$, and the building is the geometry of all flags.
+All groups of Lie type follow this pattern. In A9 the group $W$ is called the Weyl group, and there it comes from a Lie algebra. G19, A26 and G25 develop the general theory. There the stabilizer of a complete flag is a Borel subgroup, and the stabilizers of smaller flags are parabolic subgroups. A BN-pair describes the group by a Borel subgroup and $W$, and the building is the geometry of all flags.
 
 ## The list
 
 Chevalley found in 1955 one construction for all types of simple Lie algebras over the complex numbers [@chevalley1955c]. For each type and each finite field it gives a group. The types are $A_m, B_m, C_m, D_m$, which lead to classical groups, and $E_6, E_7, E_8, F_4, G_2$. The unitary groups are not of this kind, but there is a second construction. Let $\sigma$ be the automorphism $g \mapsto (\bar g^{T})^{-1}$ of $\mathrm{SL}_n(q^2)$. The elements with $\sigma(g) = g$ are the matrices of $\mathrm{SU}_n(q)$ in an orthonormal basis. Steinberg took the elements that such a *twisted* automorphism fixes in other groups [@steinberg1959a]. A twisted type has a number in front that gives the order of the symmetry, for example ${}^2A_m$. Suzuki [@suzuki1960] and Ree [@ree1961; @ree1961a] found the last families, ${}^2B_2$, ${}^2G_2$ and ${}^2F_4$. They exist only over fields with $2^{2k+1}$ or $3^{2k+1}$ elements.
 
-A **group of Lie type** is a group from one of these constructions over a finite field. We also use the name for its derived group and for the quotients by central subgroups. The table has one simple group for each type.
+A **group of Lie type** is a group from one of these constructions over a finite field. We also use the name for its derived group and for the quotients by central subgroups. The table has one simple group for each type, and @fig:liet-families shows the types.
 
 ::: theorem thm:liet-table (The simple groups of Lie type) {lean="none: stated without proof, and not in Mathlib"}
 Let $q$ be a power of a prime. The groups in the table are nonabelian simple groups of the given order, except for the eight groups in the list below it. Here $\mathrm{P}\Omega$ is the derived group of the orthogonal group modulo its scalars.

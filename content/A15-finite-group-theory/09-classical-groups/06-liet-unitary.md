@@ -2,18 +2,14 @@
 title: Unitary groups
 ---
 
-The plan is the same, but two things are new. The isometries can have a determinant other than 1. And in $\mathrm{SU}_3(2)$ the transvections do not generate the group, so the induction for $\mathrm{SU}_4(2)$ needs an argument of its own.
+The plan is the same, but two things are new. The isometries can have a determinant other than 1, and in $\mathrm{SU}_3(2)$ the transvections do not generate the group.
 
 Let $V = \mathbb{F}_{q^2}^n$ with a nondegenerate Hermitian form $B$. We write $N(a) = a\bar a$ as in Section 9.2.
 
 ## Transvections
 
 ::: definition def:liet-su-transvection (Unitary transvection) {lean="none: not in Mathlib"}
-Let $a \in V$ be isotropic, and let $c \in \mathbb{F}_{q^2}^\times$ with $c + \bar c = 0$. The map
-$$
-t_{a,c}(v) = v + cB(a, v)a
-$$ {#eq:liet-su-transvection}
-is a **unitary transvection** with the center $\langle a \rangle$. We also put $t_{a,0} = 1$.
+Let $a \in V$ be isotropic, and let $c \in \mathbb{F}_{q^2}^\times$ with $c + \bar c = 0$. The map $t_{a,c}(v) = v + cB(a, v)a$ is a **unitary transvection** with the center $\langle a \rangle$. We also put $t_{a,0} = 1$.
 :::
 
 It is an isometry of determinant 1, because $B(t_{a,c}v, t_{a,c}w) - B(v, w) = (c + \bar c)B(v, a)B(a, w) = 0$. Here we used $B(a, a) = 0$. As before $t_{a,c}t_{a,d} = t_{a,c+d}$, $gt_{a,c}g^{-1} = t_{ga,c}$ and $t_{ba,c} = t_{a,cb\bar b}$. There are $q$ elements $c$ with $c + \bar c = 0$. So for an isotropic point $x = \langle a \rangle$ the $t_{a,c}$ form an abelian group $A_x$ of order $q$, which depends only on $x$. It is normal in the stabilizer of $x$.

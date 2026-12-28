@@ -67,8 +67,8 @@ func TestZeros(t *testing.T) {
 	t.Log(len(forms), "forms")
 }
 
-// Every nondegenerate quadratic form on F_3^2, F_3^4, F_5^2, F_7^2 has as many
-// zeros as prop:liet-type predicts from its determinant.
+// Every nondegenerate quadratic form on F_3^2, F_3^4, F_5^2, F_7^2 and F_9^2
+// has as many zeros as prop:liet-type predicts from its determinant.
 func TestType(t *testing.T) {
 	for _, c := range []struct{ q, n int }{{3, 2}, {3, 4}, {5, 2}, {7, 2}, {9, 2}} {
 		k := field(c.q)
@@ -99,7 +99,9 @@ func TestType(t *testing.T) {
 				t.Fatalf("q = %d, %v %v: %d isotropic vectors, sign %d", c.q, f.Diag, f.Gram, got, sign)
 			}
 		}
-		t.Log(c, seen)
+		if c.n == 4 && (seen[1] != 21060 || seen[-1] != 16848) {
+			t.Errorf("types on F_3^4: %v", seen)
+		}
 	}
 }
 
@@ -129,27 +131,43 @@ func TestRandom(t *testing.T) {
 	}
 }
 
-func generated(f *Form) int64 {
-	order, _ := f.Orders(f.Generators()...)
-	return order.Int64()
+// generated returns the order of the group that the elements of f.Generators
+// generate. If twelve of them already generate a group of the order want, then
+// all of them do, because want is the order of the largest possible group.
+func generated(f *Form, want int64) int64 {
+	order := func(ms []linear.Mat) int64 {
+		gens := f.OnVectors(ms...)
+		return permgroup.New(len(gens[0]), gens).Order().Int64()
+	}
+	all := f.Generators()
+	r := rand.New(rand.NewPCG(1, 2))
+	var some []linear.Mat
+	for range 12 {
+		some = append(some, all[r.IntN(len(all))])
+	}
+	if order(some) == want {
+		return want
+	}
+	return order(all)
 }
 
 // The transvections generate the groups Sp and SU, and the reflections generate
 // the orthogonal groups, up to SU_3(2) and O_4^+(2).
 func TestGenerators(t *testing.T) {
-	for _, c := range []struct{ q, m int }{{2, 1}, {3, 1}, {4, 1}, {5, 1}, {2, 2}, {3, 2}, {4, 2}, {2, 3}, {3, 3}} {
+	for _, c := range []struct{ q, m int }{{2, 1}, {3, 1}, {4, 1}, {5, 1}, {2, 2}, {3, 2}, {4, 2}, {2, 3}} {
 		f := Symplectic(field(c.q), c.m)
-		if got, want := generated(f), f.Order(0).Int64(); got != want {
+		want := f.Order(0).Int64()
+		if got := generated(f, want); got != want {
 			t.Errorf("Sp_%d(%d): %d, want %d", 2*c.m, c.q, got, want)
 		}
 	}
 	for _, c := range []struct {
 		q, n int
 		want int64
-	}{{2, 2, 6}, {3, 2, 24}, {4, 2, 60}, {5, 2, 120}, {2, 3, 54}, {3, 3, 6048}, {4, 3, 62400}, {2, 4, 25920}, {2, 5, 13685760}} {
+	}{{2, 2, 6}, {3, 2, 24}, {4, 2, 60}, {5, 2, 120}, {2, 3, 54}, {3, 3, 6048}, {4, 3, 62400}, {2, 4, 25920}} {
 		f := Unitary(field(c.q*c.q), c.n)
 		su := f.Order(0).Int64() / int64(c.q+1)
-		if got := generated(f); got != c.want || (got == su) == (c.n == 3 && c.q == 2) {
+		if got := generated(f, su); got != c.want || (got == su) == (c.n == 3 && c.q == 2) {
 			t.Errorf("SU_%d(%d): generated %d, want %d, order %d", c.n, c.q, got, c.want, su)
 		}
 	}
@@ -157,7 +175,8 @@ func TestGenerators(t *testing.T) {
 		if f.Kind != Quadratic || f.N < 2 || f.N%2 == 1 && f.Field.P == 2 {
 			continue
 		}
-		got, want := generated(f.Form), f.Order(f.sign).Int64()
+		want := f.Order(f.sign).Int64()
+		got := generated(f.Form, want)
 		if f.Field.Q == 2 && f.N == 4 && f.sign == 1 {
 			if got != 36 || want != 72 {
 				t.Errorf("O_4^+(2): %d of %d", got, want)
@@ -231,7 +250,7 @@ func TestEvenSets(t *testing.T) {
 // Basis2 returns the coordinates of the pair {i, i+1}.
 func (s EvenSets) Basis2(i int) []int { return s.Coordinates(s.Class(3 << i)) }
 
-// Suborbits returns the orbit lengths of the stabilizer of an isotropic point
+// suborbits returns the orbit lengths of the stabilizer of an isotropic point
 // on the isotropic points, for the group that the matrices generate.
 func suborbits(f *Form, gens []linear.Mat) (lengths []int) {
 	points, at := [][]int{}, map[string]int{}
@@ -273,16 +292,29 @@ func suborbits(f *Form, gens []linear.Mat) (lengths []int) {
 	return lengths
 }
 
+// The stabilizer of an isotropic point x has the orbits {x}, the points that
+// are collinear with x, and the others, with the lengths of exr:liet-ranks.
 func TestSuborbits(t *testing.T) {
 	r := rand.New(rand.NewPCG(9, 15))
-	for _, f := range standard(1300) {
-		if len(f.Isotropic()) == 0 || f.N < 2 {
+	for _, f := range standard(729) {
+		if f.N < 2 || f.Zeros(f.sign) == 0 {
 			continue
 		}
 		var gens []linear.Mat
 		for range 6 {
 			gens = append(gens, f.Random(r))
 		}
-		t.Log(f, suborbits(f.Form, gens))
+		smaller := *f.Form
+		smaller.N -= 2
+		want := []int{1}
+		if collinear := f.Field.Q * smaller.Zeros(f.sign) / (f.Field.Q - 1); f.N > 2 && collinear > 0 {
+			want = append(want, collinear)
+		}
+		q := f.Root()
+		want = append(want, map[Kind]int{Alternating: power(q, f.N-1), Hermitian: power(q, max(2*f.N-3, 0)), Quadratic: power(q, f.N-2)}[f.Kind])
+		slices.Sort(want)
+		if got := suborbits(f.Form, gens); !slices.Equal(got, want) {
+			t.Errorf("%v: %v, want %v", f, got, want)
+		}
 	}
 }

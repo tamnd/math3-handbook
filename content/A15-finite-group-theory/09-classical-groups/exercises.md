@@ -102,5 +102,4 @@ Write in Lean: if $B$ is an alternating bilinear form on a module over a commuta
 
 - The symplectic groups need no condition on determinants, but the unitary groups do. Where does the proof of simplicity pay for this?
 - In which proofs did characteristic 2 need a different argument, and in which did it make things easier?
-- @fig:liet-opening has a symmetry of order 5, but not each symmetry of the 15 points can be seen. Can you draw the points so that a symmetry of order 3 is visible?
-- Which entries in the table of @thm:liet-table are proved in this book, and which do you have to believe?
+- @fig:liet-opening shows a symmetry of order 5. Can you draw the points so that a symmetry of order 3 is visible?

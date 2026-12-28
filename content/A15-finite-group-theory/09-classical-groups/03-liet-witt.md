@@ -11,7 +11,7 @@ Let $V$ be a space with a nondegenerate form as in @def:liet-forms. Let $U$ be a
 The additional condition is necessary. An isometry of $V$ maps $V^\perp$ to itself. In the space $\mathbb{F}_2^3$ with $Q = xy + z^2$ let $r = (0, 0, 1)$ and $u = (1, 1, 0)$. Then $Q(r) = Q(u) = 1$, and $r \mapsto u$ is an isometry between two lines. It has no extension, because $r \in V^\perp$ and $u \notin V^\perp$.
 
 ::: proof
-*Plan of the proof.* We extend $g$ one dimension at a time. After a correction $g$ is the identity on a hyperplane $U_0$ of $U$, and it moves one more vector $u$ to $u + p$. If $B(p, u) \ne 0$, one simple isometry of $V$ does the same. If not, then $p$ is isotropic, and we extend $g$ first to the hyperplane $\{p\}^\perp$ and then to $V$. The case $V^\perp \ne 0$ comes at the end.
+*Plan of the proof.* We extend $g$ one dimension at a time. After a correction $g$ is the identity on a hyperplane $U_0$ of $U$, and it moves one more vector $u$ to $u + p$. If $B(p, u) \ne 0$, one simple isometry of $V$ does the same. If not, then $p$ is isotropic, and we extend $g$ first to the hyperplane $\{p\}^\perp$ and then to $V$, see @fig:liet-witt. The case $V^\perp \ne 0$ comes at the end.
 
 Suppose first that $V^\perp = 0$. We use induction on $\dim U$. For $U = 0$ the identity is an extension.
 
@@ -20,11 +20,7 @@ $$
 B(u, p) + B(p, u) + B(p, p) = 0, \qquad \text{and in case 3 } \ B(p, u) + Q(p) = 0 .
 $$ {#eq:liet-witt-p}
 
-*Step 2: the case $\beta = B(p, u) \ne 0$.* Let $T(v) = v + \lambda_vp$ with $\lambda_v = \beta^{-1}B(p, v)$. Then $T(v) = v$ on $U_0$, and $T(u) = u + p = g(u)$. We check that $T$ keeps the form. In case 3 $Q(Tv) = Q(v) + \lambda_v\cdot\beta\lambda_v + \lambda_v^2Q(p)$, and this is $Q(v)$ by @eq:liet-witt-p. In cases 1 and 2
-$$
-B(Tv, Tw) - B(v, w) = \lambda_wB(v, p) + \bar\lambda_vB(p, w) + \bar\lambda_v\lambda_wB(p, p),
-$$
-where the bar is the identity in case 1. In case 1 $B(v, p) = -\beta\lambda_v$, $B(p, w) = \beta\lambda_w$ and $B(p, p) = 0$, so the sum is 0. In case 2 $B(v, p) = \bar\beta\bar\lambda_v$ and $B(p, w) = \beta\lambda_w$, and $B(p, p) = -\beta - \bar\beta$ by @eq:liet-witt-p. The sum is $\bar\lambda_v\lambda_w(\bar\beta + \beta - \beta - \bar\beta) = 0$. A linear map $V \to V$ that keeps $B$ is injective, because $V^\perp = 0$. So $T$ is an isometry, and it extends $g$.
+*Step 2: the case $\beta = B(p, u) \ne 0$.* Let $T(v) = v + \lambda_vp$ with $\lambda_v = \beta^{-1}B(p, v)$. Then $T(v) = v$ on $U_0$, and $T(u) = u + p = g(u)$. We check that $T$ keeps the form. In case 3 $Q(Tv) = Q(v) + \lambda_v\cdot\beta\lambda_v + \lambda_v^2Q(p)$, and this is $Q(v)$ by @eq:liet-witt-p. In cases 1 and 2 $B(Tv, Tw) - B(v, w) = \lambda_wB(v, p) + \bar\lambda_vB(p, w) + \bar\lambda_v\lambda_wB(p, p)$, where the bar is the identity in case 1. In case 1 $B(v, p) = -\beta\lambda_v$, $B(p, w) = \beta\lambda_w$ and $B(p, p) = 0$, so the sum is 0. In case 2 $B(v, p) = \bar\beta\bar\lambda_v$ and $B(p, w) = \beta\lambda_w$, and $B(p, p) = -\beta - \bar\beta$ by @eq:liet-witt-p. The sum is $\bar\lambda_v\lambda_w(\bar\beta + \beta - \beta - \bar\beta) = 0$. A linear map $V \to V$ that keeps $B$ is injective, because $V^\perp = 0$. So $T$ is an isometry, and it extends $g$.
 
 *Step 3: the case $B(p, u) = 0$, extension to a hyperplane.* By @eq:liet-witt-p the vector $p$ is isotropic. In case 1 there is nothing to show for this. Let $H = \{p\}^\perp$. It has dimension $\dim V - 1$, and it contains $p$, $U_0$, $u$ and $g(u) = u + p$. So $U$ and $g(U)$ are subspaces of $H$. We want a subspace $W$ with $H = U \oplus W = g(U) \oplus W$. If $g(U) = U$, any complement of $U$ in $H$ will do. If $g(U) \ne U$, then $p \notin U$ and $p \notin g(U)$, and $U \oplus \langle p \rangle = U + g(U) = g(U) \oplus \langle p \rangle$. Let $C$ be a complement of $U + g(U)$ in $H$. Then $W = \langle p \rangle \oplus C$ has the property. Now extend $g$ to $H$ by $g(w) = w$ for $w \in W$. This map $H \to H$ is bijective. It is an isometry, because for $w \in W$ and $v = v_0 + au$ with $v_0 \in U_0$ we have $B(gv, gw) - B(v, w) = B(ap, w) = 0$.
 
@@ -39,8 +35,6 @@ Since $V^\perp = 0$ and $g$ is a bijection of $H$, there is a vector $z''$ that 
 On $V/\langle r \rangle$ the form $B$ gives an alternating form that is nondegenerate, and $g$ gives an isometry $U/\langle r \rangle \to V/\langle r \rangle$. By the first part it extends to an isometry $\tilde g$ of $V/\langle r \rangle$ in case 1. Let $v \in V$. In the coset $\tilde g(v + \langle r \rangle)$ there is exactly one vector $v'$ with $Q(v') = Q(v)$, because $Q(w + ar) = Q(w) + a^2Q(r)$ and squaring is a bijection of $\mathbb{F}_q$. Put $g(v) = v'$. This agrees with the old $g$ on $U$. For $v, w \in V$ we have $B(v', w') = B(v, w)$, so $Q(v' + w') = Q(v + w)$. So $v' + w'$ is the vector $(v + w)'$. In the same way $av' = (av)'$. Hence $g$ is linear and keeps $Q$. If $v' = 0$, then $v \in \langle r \rangle$ and $Q(v) = 0$, so $v = 0$. So $g$ is an isometry.
 :::
 
-The hyperplane $H$ and the vectors $p$, $u$, $z$ are in @fig:liet-witt.
-
 ::: figure fig:liet-witt {fig=a15-liet-witt width=0.8}
 The second case of the proof. The gray plane is $H = \{p\}^\perp$. The isometry moves $u$ to $g(u) = u + p$, and it is first extended to $H$. Then a vector $z$ outside $H$ is moved to a vector $z'$ that has the same values with $g(H)$ as $z$ has with $H$.
 :::
@@ -48,7 +42,7 @@ The second case of the proof. The gray plane is $H = \{p\}^\perp$. The isometry 
 ::: example ex:liet-witt-steps (An extension in steps)
 Let $V = \mathbb{F}_3^3$ with $Q = x^2 + y^2 + z^2$. Here $B(v, w) = 2(v_1w_1 + v_2w_2 + v_3w_3)$. The vector $u = (1, 1, 1)$ is isotropic.
 
-*First isometry:* $g(u) = (1, -1, 1)$. Then $p = (0, -2, 0) = (0, 1, 0)$ and $\beta = B(p, u) = 2 \ne 0$. So Step 2 applies. We have $\lambda_v = v_2$, and $T(v) = v + v_2p$ is the map $(v_1, v_2, v_3) \mapsto (v_1, -v_2, v_3)$.
+*First isometry:* $g(u) = (1, -1, 1)$. Then $p = (0, 1, 0)$ and $\beta = B(p, u) = 2 \ne 0$. By Step 2 $T(v) = v + v_2p$ extends $g$. It is the map $(v_1, v_2, v_3) \mapsto (v_1, -v_2, v_3)$.
 
 *Second isometry:* $g(u) = -u$. Now $p = -2u = u$ and $B(p, u) = 0$. In $H = \{u\}^\perp$ we can take $W = \langle w \rangle$ with $w = (1, -1, 0)$, so $g(w) = w$. The vector $z = (-1, -1, 1)$ is isotropic with $B(u, z) = 1$ and $B(w, z) = 0$. For Step 4 we need $B(-u, z') = 1$ and $B(w, z') = 0$, and $z' = -z$ satisfies both. The extension is $-1$ on $\langle u, z \rangle$ and 1 on $\langle w \rangle$.
 :::
@@ -78,7 +72,7 @@ The groups act on the isotropic points. A *point* of $V$ is a subspace of dimens
 Let $V$ be a space with a nondegenerate form. The **polar space** of $V$ is the set of the isotropic points together with the totally isotropic subspaces. Two isotropic points $x, y$ are *collinear* if $B(x, y) = 0$.
 :::
 
-So two different collinear points span a totally isotropic plane, and we call it a *line* of the polar space. It has $q + 1$ points, or $q^2 + 1$ in the Hermitian case. The picture of Section 9.1 is the polar space of the alternating form on $\mathbb{F}_2^4$. The rule that we found there holds in general. Let $x$ be an isotropic point and $L$ a line. The points $y$ on $L$ with $B(x, y) = 0$ form the kernel of a linear form on $L$. So $x$ is collinear with exactly one point of $L$ or with all of them.
+So two different collinear points span a totally isotropic plane, and we call it a *line* of the polar space. It has $q + 1$ points, or $q^2 + 1$ in the Hermitian case. The picture of Section 9.1 is an example, and the rule that we found there holds in general. Let $x$ be an isotropic point and $L$ a line. The points $y$ on $L$ with $B(x, y) = 0$ form the kernel of a linear form on $L$. So $x$ is collinear with exactly one point of $L$ or with all of them.
 
 ::: check chk:liet-witt
 1. Let $V = \mathbb{F}_5^2$ with $Q = xy$. Which isometries $V \to V$ extend the map $(1, 0) \mapsto (2, 0)$?

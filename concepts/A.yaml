@@ -9424,3 +9424,81 @@
     vi: [các tự đẳng cấu đồ thị]
   home: A15/08-projective-special-linear/08-pslq-automorphisms
   prerequisites: [projective-special-linear-group]
+- id: finite-classical-group
+  term:
+    en: finite classical group
+    vi: nhóm cổ điển hữu hạn
+  forms:
+    en: [finite classical groups]
+    vi: [các nhóm cổ điển hữu hạn]
+  home: A15/09-classical-groups/04-liet-orders
+  prerequisites: [finite-symplectic-group, finite-unitary-group, finite-orthogonal-group, general-linear-group]
+- id: finite-symplectic-group
+  term:
+    en: finite symplectic group
+    vi: nhóm symplectic hữu hạn
+  forms:
+    en: [finite symplectic groups]
+    vi: [các nhóm symplectic hữu hạn]
+  home: A15/09-classical-groups/04-liet-orders
+  prerequisites: [alternating-form, symplectic-basis, finite-field]
+- id: finite-unitary-group
+  term:
+    en: finite unitary group
+    vi: nhóm unita hữu hạn
+  forms:
+    en: [finite unitary groups]
+    vi: [các nhóm unita hữu hạn]
+  home: A15/09-classical-groups/04-liet-orders
+  prerequisites: [hermitian-form, finite-field]
+- id: finite-orthogonal-group
+  term:
+    en: finite orthogonal group
+    vi: nhóm trực giao hữu hạn
+  forms:
+    en: [finite orthogonal groups]
+    vi: [các nhóm trực giao hữu hạn]
+  home: A15/09-classical-groups/04-liet-orders
+  prerequisites: [quadratic-form-field, finite-field]
+- id: witt-extension-theorem
+  term:
+    en: Witt's extension theorem
+    vi: định lý mở rộng Witt
+  home: A15/09-classical-groups/03-liet-witt
+  prerequisites: [alternating-form, hermitian-form, quadratic-form-field]
+- id: symplectic-transvection
+  term:
+    en: symplectic transvection
+    vi: phép co dịch symplectic
+  forms:
+    en: [symplectic transvections]
+    vi: [các phép co dịch symplectic]
+  home: A15/09-classical-groups/05-liet-symplectic
+  prerequisites: [finite-symplectic-group, group-transvection]
+- id: unitary-transvection
+  term:
+    en: unitary transvection
+    vi: phép co dịch unita
+  forms:
+    en: [unitary transvections]
+    vi: [các phép co dịch unita]
+  home: A15/09-classical-groups/06-liet-unitary
+  prerequisites: [finite-unitary-group, group-transvection]
+- id: polar-space
+  term:
+    en: polar space
+    vi: không gian cực
+  forms:
+    en: [polar spaces]
+    vi: [các không gian cực]
+  home: A15/09-classical-groups/03-liet-witt
+  prerequisites: [witt-extension-theorem]
+- id: group-of-lie-type
+  term:
+    en: group of Lie type
+    vi: nhóm kiểu Lie
+  forms:
+    en: [groups of Lie type]
+    vi: [các nhóm kiểu Lie]
+  home: A15/09-classical-groups/08-liet-families
+  prerequisites: [finite-classical-group, simple-group]

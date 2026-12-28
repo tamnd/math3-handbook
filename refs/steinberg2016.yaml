@@ -1,0 +1,12 @@
+key: steinberg2016
+type: book
+authors: [Robert Steinberg]
+title: "Lectures on Chevalley Groups"
+publisher: American Mathematical Society
+series: University Lecture Series
+volume: 66
+year: 2016
+doi: 10.1090/ulect/066
+isbn: "9781470431051"
+open: false
+note: The printed edition of lecture notes from Yale University. They construct the Chevalley groups and the twisted groups, and give their orders and the exceptions to simplicity.

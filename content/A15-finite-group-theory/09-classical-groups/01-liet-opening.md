@@ -6,14 +6,14 @@ Let $V = \mathbb{F}_2^4$, and for $x, y \in V$ let
 $$
 B(x, y) = x_1y_2 + x_2y_1 + x_3y_4 + x_4y_3 .
 $$ {#eq:liet-b}
-This is a bilinear form, and $B(x, x) = 2x_1x_2 + 2x_3x_4 = 0$ for each $x$. So it is an [[alternating-form]]. For $x \ne 0$ the condition $B(x, y) = 0$ is one linear equation for $y$ that is not trivial. It has 8 solutions, and among them are $0$ and $x$.
+It is bilinear, and $B(x, x) = 2x_1x_2 + 2x_3x_4 = 0$ for each $x$. So it is an [[alternating-form]]. For $x \ne 0$ the condition $B(x, y) = 0$ is one linear equation for $y$ that is not trivial. It has 8 solutions, and among them are $0$ and $x$.
 
 We draw the picture. The *points* are the 15 nonzero vectors. The *lines* are the sets $\{x, y, x + y\}$ with $x \ne y$ and $B(x, y) = 0$. Then also $B(x, x + y) = B(y, x + y) = 0$, so it does not matter which two of the three points we start with. A point $x$ has $8 - 2 = 6$ other points $y$ with $B(x, y) = 0$, and they form three pairs $\{y, x + y\}$. So each point lies on 3 lines. There are $15 \cdot 3/3 = 15$ lines. Count them in @fig:liet-opening.
 
 ::: example ex:liet-no-triangle (No triangles)
 Three points of the picture that are pairwise joined by lines lie on one line. Let us see why. Let $x \ne y$ with $B(x, y) = 0$. The two equations $B(x, z) = 0$ and $B(y, z) = 0$ are independent, so they have $4$ solutions $z$. These are $0, x, y, x + y$. So a point $z$ that is joined to $x$ and to $y$ is already on their line.
 
-Next take a line $L = \{x, y, x + y\}$ and a point $z$ that is not on it. By what we just saw, $B(z, x)$, $B(z, y)$ and $B(z, x + y) = B(z, x) + B(z, y)$ are not all 0. So exactly two of these three numbers are 1. Hence $z$ is joined to exactly one point of $L$.
+Next take a line $L = \{x, y, x + y\}$ and a point $z$ that is not on it. So $B(z, x)$, $B(z, y)$ and $B(z, x + y) = B(z, x) + B(z, y)$ are not all 0. So exactly two of these three numbers are 1. Hence $z$ is joined to exactly one point of $L$.
 :::
 
 Now let $G$ be the group of the matrices $g \in \mathrm{GL}_4(2)$ with $B(gx, gy) = B(x, y)$ for all $x, y$. These matrices map lines to lines. Conversely, let $g$ be a permutation of the points that maps lines to lines. For $x \ne y$ we have $B(x, y) = 0$ exactly if $x$ and $y$ lie on a common line, so $B(gx, gy) = B(x, y)$. We show at the end of this section that such a $g$ is linear.
@@ -29,9 +29,9 @@ Let $e_1 = 1000$, $f_1 = 0100$, $e_2 = 0010$, $f_2 = 0001$, where we write a vec
 So $|G| = 15 \cdot 8 \cdot 3 \cdot 2 = 720$.
 :::
 
-This count is the model for the whole chapter. A pair like $(e_1, f_1)$ is a *hyperbolic pair*. We choose such pairs one after the other, and each choice leaves a smaller space of the same kind. For this to work in general, we must know the possible forms, and the smaller space must not depend on the choice. Sections 9.2 and 9.3 give both.
+This count is the model for the whole chapter. We choose *hyperbolic pairs* like $(e_1, f_1)$ one after the other, and each choice leaves a smaller space of the same kind. In general we must know the possible forms, and the smaller space must not depend on the choice. Sections 9.2 and 9.3 give both.
 
-There is a second reason for the number 720. Take six letters, and let the points be their 15 pairs. Join two pairs if they are disjoint. Then the lines are the 15 divisions of the letters into three pairs. A pair $\{1, 2\}$ lies in three divisions, because the other four letters can be divided into two pairs in three ways. This picture has the same numbers as the first one, and it has the $6! = 720$ permutations of the letters as symmetries. Section 9.7 gives the map between the two pictures.
+There is a second reason for the number 720. Take the 15 pairs of six letters as points, and join two pairs if they are disjoint. Then the lines are the 15 divisions of the letters into three pairs, and each pair lies in three of them. This picture has the $6! = 720$ permutations of the letters as symmetries. Section 9.7 gives the map between the two pictures.
 
 ::: example ex:liet-linear (Symmetries are linear)
 Let $g$ be a permutation of the 15 points that maps lines to lines, with $g(0) = 0$ in addition. We have $B(gx, gy) = B(x, y)$ for all $x, y$. Let $d = g(x + y) - g(x) - g(y)$. Then $B(d, g(z)) = B(x + y, z) - B(x, z) - B(y, z) = 0$ for all $z$. Here $g(z)$ runs through all of $V$, and only 0 has the value 0 with all vectors. So $g(x + y) = g(x) + g(y)$, and $g$ is linear.

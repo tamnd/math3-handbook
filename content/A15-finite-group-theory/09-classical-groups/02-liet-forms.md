@@ -21,7 +21,7 @@ A vector $v \ne 0$ is *isotropic* if $B(v, v) = 0$ in cases 1 and 2, and if $Q(v
 The map $a \mapsto \bar a$ is the automorphism of order 2 of $\mathbb{F}_{q^2}$, since $a^{q^2} = a$ (@prop:pslq-finite-field). In case 1 each vector $v \ne 0$ is isotropic. In case 3 we have $B(v, v) = Q(2v) - 2Q(v) = 2Q(v)$. So for odd $q$ the form $B$ determines $Q$. For even $q$ it does not, and $B$ is alternating. Then many books call the vectors with $Q(v) = 0$ singular.
 
 ::: pitfall pit:liet-radical (Odd dimension in characteristic 2)
-Let $q$ be even and let $Q(x, y, z) = xy + z^2$ on $\mathbb{F}_q^3$. The polar form is $x_1y_2 + x_2y_1$, and $(0, 0, 1)$ is orthogonal to all vectors. Still the form is nondegenerate in our sense, because $Q(0, 0, 1) = 1$. If we asked for $V^\perp = 0$, we would lose all spaces of odd dimension over these fields, since an alternating form with $V^\perp = 0$ needs an even dimension.
+Let $q$ be even and let $Q(x, y, z) = xy + z^2$ on $\mathbb{F}_q^3$. The polar form is $x_1y_2 + x_2y_1$, and $(0, 0, 1)$ is orthogonal to all vectors. Still the form is nondegenerate in our sense, because $Q(0, 0, 1) = 1$. With the condition $V^\perp = 0$ we would lose all spaces of odd dimension over these fields.
 :::
 
 ::: lemma lem:liet-hyperbolic (Hyperbolic pairs) {lean="none: not in Mathlib in this form"}
@@ -108,7 +108,7 @@ For 2, we show that the sum of two planes with the form $N$ has type $+$. Choose
 For 3, the plane $\langle e_i, f_i \rangle$ has the form $ax^2 + xy + by^2$ with $a = Q(e_i)$ and $b = Q(f_i)$. It has type $+$ if and only if there is a zero other than $(0, 0)$. If $a = 0$, then $(1, 0)$ is a zero, and $ab = 0 \in D$. If $a \ne 0$, then a zero has $y \ne 0$, and we may take $y = 1$. Multiply $ax^2 + x + b = 0$ by $a$ and put $t = ax$. The equation becomes $t^2 + t = ab$. So the type is $+$ if and only if $ab \in D$. The map $t \mapsto t^2 + t$ is additive with the kernel $\{0, 1\}$, so $D$ is a subgroup of index 2 of $\mathbb{F}_q$. By part 2 the type of $V$ is $-$ if and only if $Q(e_i)Q(f_i) \notin D$ for an odd number of $i$. This means that the sum is not in $D$.
 :::
 
-For $q = 2$ we have $D = \{0\}$, and there is a rule without a basis. By @eq:liet-zeros the form has $2^{2m-1} \pm 2^{m-1}$ zeros among $2^{2m}$ vectors. So the type is $+$ if $Q$ takes the value 0 more often than 1, and $-$ otherwise.
+For $q = 2$ there is a rule without a basis. By @eq:liet-zeros the type is $+$ if $Q$ takes the value 0 more often than 1, and $-$ otherwise.
 
 ## Hermitian forms
 
@@ -125,7 +125,7 @@ For 1, we first find $v$ with $B(v, v) \ne 0$. Suppose that $B(v, v) = 0$ for al
 For 2, let $n \ge 2$, and choose $c$ with $c\bar c = -1$. Then $B(u_1 + cu_2, u_1 + cu_2) = 1 + \bar cc = 0$. So $V$ has an isotropic vector, and by @lem:liet-hyperbolic a hyperbolic pair splits off. We continue until the dimension is 0 or 1. The index is at most $n/2$ by the same lemma.
 :::
 
-Two facts about the pair $\mathbb{F}_q \subset \mathbb{F}_{q^2}$ did the work, and we use them again. The map $a \mapsto a + \bar a$ takes each value in $\mathbb{F}_q$ exactly $q$ times. The map $a \mapsto a\bar a$ takes each value in $\mathbb{F}_q^\times$ exactly $q + 1$ times.
+We shall use two facts again. The map $a \mapsto a + \bar a$ takes each value in $\mathbb{F}_q$ exactly $q$ times. The map $a \mapsto a\bar a$ takes each value in $\mathbb{F}_q^\times$ exactly $q + 1$ times.
 
 ::: check chk:liet-forms
 1. Which type has the form $x^2 + y^2$ over $\mathbb{F}_5$, and over $\mathbb{F}_7$?

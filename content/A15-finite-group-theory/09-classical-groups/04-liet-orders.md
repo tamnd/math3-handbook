@@ -2,14 +2,14 @@
 title: The groups and their orders
 ---
 
-By Section 9.2 we know all nondegenerate forms up to isometry. Isometric spaces have isomorphic isometry groups, so we can name the groups.
+Isometric spaces have isomorphic isometry groups. So the classification of the forms lets us name the groups.
 
 ::: definition def:liet-groups (Finite classical groups) {lean="none: Mathlib has Matrix.symplecticGroup, Matrix.unitaryGroup and QuadraticMap.IsometryEquiv, and the ties are not made yet"}
 Let $n, m \ge 1$, let $q$ be a power of a prime, and let $\varepsilon$ be one of the signs $+$ and $-$.
 
-1. The **symplectic group** $\mathrm{Sp}_{2m}(q)$ is the group of the isometries of a nondegenerate alternating form on $\mathbb{F}_q^{2m}$. The quotient by $\{1, -1\}$ is $\mathrm{PSp}_{2m}(q)$.
-2. The **unitary group** $\mathrm{GU}_n(q)$ is the group of the isometries of a nondegenerate Hermitian form on $\mathbb{F}_{q^2}^n$. The subgroup of the elements with determinant 1 is $\mathrm{SU}_n(q)$, and $\mathrm{PSU}_n(q)$ is its quotient by the group of its scalar matrices.
-3. The **orthogonal group** $\mathrm{O}_{2m}^\varepsilon(q)$ is the group of the isometries of a quadratic form of type $\varepsilon$ on $\mathbb{F}_q^{2m}$. For odd dimension $\mathrm{O}_{2m+1}(q)$ belongs to a nondegenerate quadratic form on $\mathbb{F}_q^{2m+1}$.
+1. The **finite symplectic group** $\mathrm{Sp}_{2m}(q)$ is the group of the isometries of a nondegenerate alternating form on $\mathbb{F}_q^{2m}$. The quotient by $\{1, -1\}$ is $\mathrm{PSp}_{2m}(q)$.
+2. The **finite unitary group** $\mathrm{GU}_n(q)$ is the group of the isometries of a nondegenerate Hermitian form on $\mathbb{F}_{q^2}^n$. The subgroup of the elements with determinant 1 is $\mathrm{SU}_n(q)$, and $\mathrm{PSU}_n(q)$ is its quotient by the group of its scalar matrices.
+3. The **finite orthogonal group** $\mathrm{O}_{2m}^\varepsilon(q)$ is the group of the isometries of a quadratic form of type $\varepsilon$ on $\mathbb{F}_q^{2m}$. For odd dimension $\mathrm{O}_{2m+1}(q)$ belongs to a nondegenerate quadratic form on $\mathbb{F}_q^{2m+1}$.
 
 These groups, the groups $\mathrm{GL}_n(q)$, and the groups that we get from them as derived groups and as quotients by scalars, are the **finite classical groups**.
 :::
@@ -53,11 +53,7 @@ Moreover $|\mathrm{PSp}_{2m}(q)| = |\mathrm{Sp}_{2m}(q)|/\gcd(2, q - 1)$ and $|\
 :::
 
 ::: proof
-Let $G$ be the isometry group of $V$, and suppose that there is a hyperbolic pair. By @cor:liet-witt $G$ is transitive on the $IJ$ hyperbolic pairs. The stabilizer of $(e, f)$ keeps the space $V' = \{e, f\}^\perp$. The restriction to $V'$ is an isomorphism of this stabilizer onto the isometry group of $V'$, because $V = \langle e, f \rangle \oplus V'$, and each isometry of $V'$ extends by the identity on $e$ and $f$. By @lem:liet-hyperbolic and @thm:liet-forms the form on $V'$ is nondegenerate of the same kind and type, in dimension $n - 2$. So
-$$
-|G| = I \cdot J \cdot |G'|,
-$$ {#eq:liet-order-step}
-where $G'$ is the isometry group of $V'$. If $V' = 0$, then $|G'| = 1$. We multiply the factors of @lem:liet-isotropic-count.
+Let $G$ be the isometry group of $V$, and suppose that there is a hyperbolic pair. By @cor:liet-witt $G$ is transitive on the $IJ$ hyperbolic pairs. The stabilizer of $(e, f)$ keeps the space $V' = \{e, f\}^\perp$. The restriction to $V'$ is an isomorphism of this stabilizer onto the isometry group of $V'$, because $V = \langle e, f \rangle \oplus V'$, and each isometry of $V'$ extends by the identity on $e$ and $f$. By @lem:liet-hyperbolic and @thm:liet-forms the form on $V'$ is nondegenerate of the same kind and type, in dimension $n - 2$. So $|G| = I \cdot J \cdot |G'|$, where $G'$ is the isometry group of $V'$. If $V' = 0$, then $|G'| = 1$. We multiply the factors of @lem:liet-isotropic-count, as in @fig:liet-orders.
 
 *Symplectic groups.* The factor for the dimension $2i$ is $(q^{2i} - 1)q^{2i-1}$, and $1 + 3 + \cdots + (2m - 1) = m^2$.
 
@@ -75,19 +71,19 @@ The choices in the proof. Top: for $\mathrm{Sp}_4(3)$ there are $80 \cdot 27$ hy
 :::
 
 ::: example ex:liet-small-orders (Some small orders)
-We put small numbers into the theorem.
+The theorem gives the following numbers.
 
 - $|\mathrm{Sp}_4(2)| = 2^4 \cdot 3 \cdot 15 = 720$, as we counted in Section 9.1.
 - $|\mathrm{Sp}_4(3)| = 3^4 \cdot 8 \cdot 80 = 51840$, and $|\mathrm{PSp}_4(3)| = 25920$.
 - $|\mathrm{PSU}_3(3)| = |\mathrm{SU}_3(3)| = 3^3 \cdot 8 \cdot 28 = 6048$, because $\gcd(3, 4) = 1$.
-- $|\mathrm{PSU}_4(2)| = |\mathrm{SU}_4(2)| = 2^6 \cdot 3 \cdot 9 \cdot 15 = 25920$. This is the order of $\mathrm{PSp}_4(3)$ again.
+- $|\mathrm{PSU}_4(2)| = |\mathrm{SU}_4(2)| = 2^6 \cdot 3 \cdot 9 \cdot 15 = 25920$.
 - $|\mathrm{O}_4^-(2)| = 2 \cdot 2^2 \cdot 5 \cdot 3 = 120$ and $|\mathrm{O}_4^+(2)| = 2 \cdot 2^2 \cdot 3 \cdot 3 = 72$.
 - $|\mathrm{O}_6^+(2)| = 2 \cdot 2^6 \cdot 7 \cdot 3 \cdot 15 = 40320 = 8!$.
 
-The equalities with $6!$ and $8!$ are not accidents, as Section 9.7 shows. For even $q$ the orders of $\mathrm{O}_{2m+1}(q)$ and $\mathrm{Sp}_{2m}(q)$ agree. Step 5 in the proof of @thm:liet-witt gives the reason: $g \mapsto \tilde g$ is an isomorphism between the two groups.
+Section 9.7 explains $6!$ and $8!$. For even $q$ the orders of $\mathrm{O}_{2m+1}(q)$ and $\mathrm{Sp}_{2m}(q)$ agree. Step 5 in the proof of @thm:liet-witt gives the reason: $g \mapsto \tilde g$ is an isomorphism between the two groups.
 :::
 
-The proof of @eq:liet-order-step also counts in the other direction. The number of forms of one kind on a fixed space is $|\mathrm{GL}_n(q)|$ divided by the order of the isometry group. On $\mathbb{F}_2^2$ there are $6/|\mathrm{O}_2^+(2)| = 3$ quadratic forms of type $+$ and $6/|\mathrm{O}_2^-(2)| = 1$ of type $-$. We listed them in @ex:liet-two-planes.
+The orders also count forms. The number of forms of one kind on a fixed space is $|\mathrm{GL}_n(q)|$ divided by the order of the isometry group. On $\mathbb{F}_2^2$ there are $6/2 = 3$ quadratic forms of type $+$ and $6/6 = 1$ of type $-$, as in @ex:liet-two-planes.
 
 ::: check chk:liet-orders
 1. How many isotropic points has a nondegenerate Hermitian form on $\mathbb{F}_4^3$? What is the order of $\mathrm{PSU}_3(2)$?
