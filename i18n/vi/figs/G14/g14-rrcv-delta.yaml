@@ -1,0 +1,7 @@
+# The labels of figs/G14/g14-rrcv-delta.py in Vietnamese.
+'node': 'điểm nút'
+'cusp': 'điểm lùi'
+'tacnode': 'điểm tự tiếp xúc'
+'triple point': 'điểm bội ba'
+alt:
+  g14-rrcv-delta: "Bốn hình nhỏ. Một điểm nút, nơi một đường cong tự cắt, với delta = 1. Một điểm lùi với delta = 1. Một điểm tự tiếp xúc, hai đường cong tiếp xúc nhau tại một điểm, với delta = 2. Ba đường thẳng qua một điểm, với delta = 3."

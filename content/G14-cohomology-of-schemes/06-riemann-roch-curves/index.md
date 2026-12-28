@@ -2,7 +2,7 @@
 title: "Riemann-Roch for curves"
 ---
 
-Take a smooth projective curve $C$ and a point $P$ on it. For each $n$ we count the functions that have a pole of order at most $n$ at $P$ and no other pole. On the line the number is $n + 1$. On the curve $y^2 = x^5 + 1$ with its one point at infinity, the count misses a step twice (@fig:rrcv-gaps). After that it grows by one each time, two below the line. What do the two missing steps measure?
+Take a smooth projective curve $C$ and a point $P$ on it. For each $n$ we count the functions that have a pole of order at most $n$ at $P$ and no other pole. On the line the number is $n + 1$. On the curve $y^2 = x^5 + 1$ with its one point at infinity, the count misses a step twice (@fig:rrcv-gaps). After that it grows by one each time, and it stays two below the count on the line. What do the two missing steps measure?
 
 ::: figure fig:rrcv-gaps {fig=g14-rrcv-gaps width=0.95}
 The dimension of $L(nP)$ for the point at infinity of $y^2 = x^5 + 1$. No function has a pole of order $1$ or $3$ there. The dashed line is $n + 1 - g$ with $g = 2$, and from $n = 3$ on it gives the dimension.

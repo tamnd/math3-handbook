@@ -51,7 +51,7 @@ The line of extension classes of $\mathcal{O}_E$ by $\mathcal{O}_E$. The point $
 Let $P$ be a rational point on $E$. The bundles $\mathcal{O}_E \oplus \mathcal{O}_E$, $\mathcal{F}_2$ and $\mathcal{O}_E(P) \oplus \mathcal{O}_E(-P)$ have the same rank $2$ and the same determinant $\mathcal{O}_E$. The numbers $h^0$ are $2$, $1$ and $1$. The third has a subsheaf of degree $1$, and $\mathcal{F}_2$ has none. On $\mathbb{P}^1$ the group $\operatorname{Ext}^1(\mathcal{O}, \mathcal{O}) = H^1(\mathcal{O})$ is $0$, so there is no bundle like $\mathcal{F}_2$.
 :::
 
-The quotient of the degree by the rank, the *slope*, is $0$ for all three bundles. A bundle is *semistable* if no nonzero subsheaf has a larger slope. The first two are semistable, and the third is not. In the family of all extensions the bundle jumps at the class $0$ from $\mathcal{F}_2$ to $\mathcal{O}_E \oplus \mathcal{O}_E$. So the points of a separated space cannot be all isomorphism classes of bundles. G23 therefore restricts to semistable bundles and identifies two such as these.
+The quotient of the degree by the rank, the *slope*, is $0$ for all three bundles. A bundle is *semistable* if no nonzero subsheaf has a larger slope. The first two are semistable, and the third is not. In the family of all extensions the bundle jumps at the class $0$ from $\mathcal{F}_2$ to $\mathcal{O}_E \oplus \mathcal{O}_E$. So the points of a separated space cannot be all isomorphism classes of bundles. G23 therefore restricts to semistable bundles and identifies two bundles such as $\mathcal{F}_2$ and $\mathcal{O}_E \oplus \mathcal{O}_E$.
 
 ::: check chk:rrcv-bundles
 

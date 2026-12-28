@@ -72,7 +72,7 @@ $$ h^0(K - D) = g - \deg D + (h^0(D) - 1) . $$ {#eq:rrcv-canonical-span}
 3. Let $\psi : C \to \mathbb{P}^1$ be the morphism of $G$. By @thm:rrcv-clifford $\Omega_C \cong \psi^\ast\mathcal{O}(g - 1)$. The pullback $H^0(\mathbb{P}^1, \mathcal{O}(g - 1)) \to H^0(C, \Omega_C)$ is injective, and both spaces have the dimension $g$.
 :::
 
-If $C$ is not hyperelliptic, the image of $\varphi_K$ is the **canonical curve in projective space**. Every isomorphism between two such curves comes from a linear map, because $\Omega_C$ needs no choice. For an effective $D$ the number $h^0(K - D)$ is the dimension of the space of linear forms that vanish on $D$. So @eq:rrcv-canonical-span says that a divisor of degree $d$ on the canonical curve spans a space of dimension $d - h^0(D)$.
+If $C$ is not hyperelliptic, the image of $\varphi_K$ is the **canonical curve in projective space**. Every isomorphism between two such curves comes from a linear map, because $\Omega_C$ needs no choice. For an effective $D$ the number $h^0(K - D)$ is the dimension of the space of linear forms that vanish on $D$. So @eq:rrcv-canonical-span says that a divisor of degree $d$ on the canonical curve spans a projective space of dimension $d - h^0(D)$.
 
 ## Low genus
 
@@ -85,12 +85,12 @@ Let $k$ be algebraically closed, and let $C \subset \mathbb{P}^{g-1}_k$ be a can
 :::
 
 ::: proof
-For $m \geq 2$ we have $h^0(C, \mathcal{O}_C(m)) = h^0(mK) = (2m - 1)(g - 1)$, by @cor:rrcv-vanishing. No linear form vanishes on $C$.
+For $m \geq 2$ we have $h^0(C, \mathcal{O}_C(m)) = h^0(mK) = (2m - 1)(g - 1)$, by @cor:rrcv-vanishing. No nonzero linear form vanishes on $C$.
 
 *The converse statements.* Let $Z$ be a smooth complete intersection of the type $(4)$ in $\mathbb{P}^2$, $(2, 3)$ in $\mathbb{P}^3$ or $(2, 2, 2)$ in $\mathbb{P}^4$. By @eq:sdua-complete-intersection $\Omega_Z \cong \mathcal{O}_Z(1)$. By @thm:cpsp-intersection $h^0(\mathcal{O}_Z) = 1$, and the sections of $\mathcal{O}_Z(1)$ are the linear forms, without relations. So $Z$ is connected, $g = h^0(\Omega_Z)$ is $3$, $4$ or $5$, and the embedding is the canonical map. By @thm:rrcv-canonical $Z$ is not hyperelliptic.
 
 1. The degree of $C$ in $\mathbb{P}^2$ is $2g - 2 = 4$.
-2. There are $10$ quadratic monomials in four variables, and $h^0(\mathcal{O}_C(2)) = 9$. So a quadratic form $F$ vanishes on $C$. It is irreducible, because no linear form vanishes on $C$. Let $F'$ be a second quadratic form that vanishes on $C$ and is no multiple of $F$. Then $Z = V_+(F, F')$ is a complete intersection of dimension $1$ that contains $C$, and $\mathcal{O}_Z(1)$ has the degree $4$. By part 2 of @thm:rrcv-degree this is at least the degree $6$ of $C$, which is false. So $F$ is unique.
+2. There are $10$ quadratic monomials in four variables, and $h^0(\mathcal{O}_C(2)) = 9$. So a quadratic form $F \neq 0$ vanishes on $C$. It is irreducible, because no nonzero linear form vanishes on $C$. Let $F'$ be a second quadratic form that vanishes on $C$ and is no multiple of $F$. Then $Z = V_+(F, F')$ is a complete intersection of dimension $1$ that contains $C$, and $\mathcal{O}_Z(1)$ has the degree $4$. By part 2 of @thm:rrcv-degree this is at least the degree $6$ of $C$, which is false. So $F$ is unique.
 
    There are $20$ cubic monomials, and $h^0(\mathcal{O}_C(3)) = 15$. So the cubic forms that vanish on $C$ have at least the dimension $5$, and the multiples of $F$ have the dimension $4$. Let $G$ be a cubic form that vanishes on $C$ and is no multiple of $F$. Then $Z = V_+(F, G)$ is a complete intersection that contains $C$. By @thm:cpsp-intersection and by the theorem of Riemann and Roch
 $$ \chi(\mathcal{O}_Z(m)) = 6m - 3 = \chi(\mathcal{O}_C(m)) . $$ {#eq:rrcv-genus-four}

@@ -7068,6 +7068,10 @@ Words that need a choice:
 | linkage; C is linked to D by X | sự liên kết; C liên kết với D qua X |
 | commutator | giao hoán tử |
 | local duality | đối ngẫu địa phương |
+| gap at a point (a pole order that no function has); weight of a point | khoảng trống, as in G6, while khoảng hở is the gap of Chapter 3; trọng số |
+| index of speciality; exponent of the different | chỉ số đặc biệt; số mũ của iđêan sai phân |
+| pencil; double pole; pole order | chùm; cực điểm kép; cấp cực điểm |
+| slope; semistable; saturation of a subsheaf | độ dốc; nửa ổn định; sự bão hòa |
 
 Terms that the plan homes, by chapter. The short words đường cong siêu eliptic, đường cong chính tắc and số tự giao are forms of concepts of G6 and G7, so three terms below are longer. The text may write the short word after the first use.
 

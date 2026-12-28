@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="388.96pt" height="133.56pt" viewBox="0 0 388.96 133.56">
 <!-- figure g14-rrcv-degree from figs/G14/g14-rrcv-degree.py, function degree; fig:rrcv-degree -->
-<metadata id="m3-figure">{"name": "g14-rrcv-degree", "source": "figs/G14/g14-rrcv-degree.py", "function": "degree", "labels": ["fig:rrcv-degree"], "sha256": "594c17b9f8787f66e405625a5359c64ae6f98edb88554b59b3014c7b20c3abc3", "alt": "A parabola and a line that cross in two points, which are marked by empty rings. The parabola has two dots with the numbers 2 and 1, and the label degree 3. The line has two dots with the numbers 1 and 1, and the label degree 2. To the right is the sum 5."}</metadata>
+<metadata id="m3-figure">{"name": "g14-rrcv-degree", "source": "figs/G14/g14-rrcv-degree.py", "function": "degree", "labels": ["fig:rrcv-degree"], "sha256": "fd48a89880b310412fab131a24347a50126230791bd1374135f35b038c0eb7e9", "alt": "A parabola and a line that cross in two points, which are marked by empty rings. The parabola has two dots with the numbers 2 and 1. The line has two dots with the numbers 1 and 1. To the right are the degrees 3 and 2 and below them their sum 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

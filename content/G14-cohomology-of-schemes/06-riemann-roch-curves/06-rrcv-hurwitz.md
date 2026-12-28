@@ -117,7 +117,7 @@ Let $k$ be a perfect field, $D$ a smooth geometrically connected curve over $k$,
 :::
 
 ::: proof
-By @lem:rrcv-finite $f$ is finite, so $K(D) \subseteq k(t)$ is a finite extension. Let $M$ be the subfield of all elements that are separable over $K(D)$. Then $k(t)/M$ is purely inseparable of some degree $q$, a power of $p$ (or $q = 1$). The power $q$ of each element of $k(t)$ lies in $M$. So $k(t^q) \subseteq M$, because $k$ is perfect. Both $M$ and $k(t^q)$ have the index $q$ in $k(t)$, so $M = k(t^q)$.
+By @lem:rrcv-finite $f$ is finite, so $K(D) \subseteq k(t)$ is a finite extension. Let $M$ be the subfield of all elements that are separable over $K(D)$. Then $k(t)/M$ is purely inseparable of some degree $q$, a power of $p$ (or $q = 1$). The power $q$ of each element of $k(t)$ lies in $M$. So $k(t^q) \subseteq M$. Both $M$ and $k(t^q)$ have the index $q$ in $k(t)$, so $M = k(t^q)$.
 
 So $f$ factors through the map $t \mapsto t^q$ and a finite separable morphism $\mathbb{P}^1_k \to D$ of some degree $n$. By @eq:rrcv-hurwitz $-2 \geq n(2g_D - 2)$, so $g_D = 0$. The image of a rational point is a rational point of $D$. Now use @prop:rrcv-genus-zero.
 :::
