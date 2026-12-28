@@ -19,7 +19,7 @@ We put the theories of this volume in one table and add some that lie above them
 The survey is [@rathjensieg2024], Rathjen's text is [@rathjen2017], and Freund's is [@freund2022]. The upper bounds in the rows after the second are not proved here. Chapter 11 has the lower bound for $\mathsf{ATR}_0$, and @thm:impd-lower is the one for $\mathsf{ID}_1$. @fig:impd-table shows the order.
 
 ::: figure fig:impd-table {fig=f13-impd-table width=0.95}
-The ordinals of the table, from below. Each step has its theories. The scale is not true: each ordinal is far beyond all that one can get from the one before with sums and powers.
+The ordinals of the table, from below. Each bar has its theories. The scale is not true: each ordinal is far beyond all that one can get from the one before with sums and powers.
 :::
 
 Some words on the rows. $\mathsf{PRA}$ has no signs for sets, so it is not in the table. By @cor:soar-friedman $\mathsf{WKL}_0$ proves no more $\Pi_2$ sentences than $\mathsf{PRA}$. A theory without the index $0$ has induction for all formulas of its language. $\mathsf{BI}$ is transfinite induction along each well-order for all formulas. And $\Delta^1_2\text{-}\mathsf{CA}$ is comprehension for the formulas that can be written both with $\forall Z_1 \exists Z_2$ and with $\exists Z_1 \forall Z_2$ in front. The letter $\mathrm{I}$ stands for a still larger sign that is closed under $\xi \mapsto \Omega_\xi$.

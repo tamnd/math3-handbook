@@ -25,14 +25,14 @@ Its premise has a larger rank than its conclusion. So the old method lowers the 
 
 Must such a derivation stay so large? Look at a cut on $I_A(t)$.
 
-::: example ex:impd-collapse-cut (A cut on "4 is in the rumor")
-Let $A$ be the formula @eq:impd-rumor-formula and $t = 4$. On the left side stands a derivation of $\Gamma, I^{< \Omega}(4)$. It uses that 1, 2 and 4 come in at the rounds 0, 1 and 2. So it needs only $A(I^{< 2}, 4)$, and the same derivation gives $\Gamma, I^{< 3}(4)$.
+::: example ex:impd-collapse-cut (A cut on "7 is in the rumor")
+Let $A$ be the formula @eq:impd-rumor-formula and $t = 7$. On the left side stands a derivation of $\Gamma, I^{< \Omega}(7)$. It uses that 1, 2 and 7 come in at the rounds 0, 1 and 2. So it needs only $A(I^{< 2}, 7)$, and the same derivation gives $\Gamma, I^{< 3}(7)$.
 
-On the right side stands a derivation of $\Gamma, \neg I^{< \Omega}(4)$, and its last step is rule 2. It has a premise $\Gamma, \neg A(I^{< \gamma}, 4)$ for each $\gamma < \Omega$. We keep the premises for $\gamma = 0, 1, 2$ and drop all others. The three that are left give $\Gamma, \neg I^{< 3}(4)$. Now a cut on $I^{< 3}(4)$ gives $\Gamma$ (@fig:impd-operator). The rank of the cut formula was $\Omega$, and it is now $\omega \cdot 3$.
+On the right side stands a derivation of $\Gamma, \neg I^{< \Omega}(7)$, and its last step is rule 2. It has a premise $\Gamma, \neg A(I^{< \gamma}, 7)$ for each $\gamma < \Omega$. We keep the premises for $\gamma = 0, 1, 2$ and drop all others. The three that are left give $\Gamma, \neg I^{< 3}(7)$. Now a cut on $I^{< 3}(7)$ gives $\Gamma$ (@fig:impd-operator). The rank of the cut formula was $\Omega$, and it is now $\omega \cdot 3$.
 :::
 
 ::: figure fig:impd-operator {fig=f13-impd-operator width=0.95}
-The cut on $I^{< \Omega}(4)$ on the left, with a premise for each $\gamma < \Omega$, and the cut on $I^{< 3}(4)$ that takes its place. The left premise says how many premises on the right are needed.
+The cut on $I^{< \Omega}(7)$ on the left, with a premise for each $\gamma < \Omega$, and the cut on $I^{< 3}(7)$ that takes its place. The left premise says how many premises on the right are needed.
 :::
 
 The whole proof goes in this way. The formula $I^{< \Omega}(t)$ on the left is positive, so nothing in it asks for rule 2 with $\alpha = \Omega$. So one can make this derivation countable, say of the height $\delta < \Omega$. If its witnesses for rule 1 are smaller than $\delta$, then it proves $I^{< \delta}(t)$. After that, the right side needs only its premises below $\delta$. The formula $\neg I^{< \Omega}(t)$ is gone, and we can go on with this side.
