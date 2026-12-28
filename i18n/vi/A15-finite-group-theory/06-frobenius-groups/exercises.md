@@ -44,7 +44,7 @@ Cho $M$ là một nhóm con chuẩn tắc của một nhóm Frobenius $G$ với 
 ::: exercise exr:frbg-characters {level=2}
 Cho $G$ là một nhóm Frobenius với hạt nhân $N$ và phần bù $H$. Với $h \in H$ và một đặc trưng $\lambda$ của $N$, cho $\lambda^h$ là đặc trưng $n \mapsto \lambda(h^{-1}nh)$.
 
-1. Cho $h \ne 1$. Chứng minh rằng phép liên hợp bởi $h$ chỉ biến một lớp liên hợp của $N$ thành chính nó, và rằng $\lambda^h = \lambda$ với đúng một đặc trưng bất khả quy $\lambda$ của $N$. Gợi ý: so sánh hai hoán vị, một của các hàng và một của các cột trong bảng đặc trưng của $N$.
+1. Cho $h \ne 1$. Chứng minh rằng phép liên hợp bởi $h$ biến đúng một lớp liên hợp của $N$ thành chính nó, và rằng $\lambda^h = \lambda$ với đúng một đặc trưng bất khả quy $\lambda$ của $N$. Gợi ý: so sánh hai hoán vị, một của các hàng và một của các cột trong bảng đặc trưng của $N$.
 2. Cho $\lambda \ne 1_N$ là một đặc trưng bất khả quy của $N$. Chứng minh rằng $\operatorname{Ind}_N^G\lambda$ là bất khả quy.
 3. Chứng minh rằng mỗi đặc trưng bất khả quy của $G$ là một đặc trưng bất khả quy của $G/N$ hoặc là một trong các đặc trưng ở phần 2.
 4. Tìm bậc của các đặc trưng bất khả quy của nhóm cấp 21 trong @ex:frbg-affine.
@@ -123,5 +123,5 @@ Cho $\varphi$ là một đồng cấu từ một nhóm hữu hạn $G$ đến ch
 
 - *Dạy lại.* Vẽ một hình ngũ giác đều. Để một người khác chọn hai phép đối xứng không có đỉnh bất động, và tính tích của chúng. Sau đó làm như vậy với một hình lục giác đều. Vì sao một trong hai tập phép đối xứng này cho một nhóm con, còn tập kia thì không?
 - Hạt nhân được định nghĩa bằng một quy tắc đơn giản, nhưng chứng minh rằng nó là một nhóm con lại dùng các số phức. Các số phức xuất hiện chính xác ở chỗ nào? Các giá trị của các đặc trưng có thể nằm trong một trường khác không?
-- Một gần trường thỏa mãn mọi quy tắc của một trường trừ hai quy tắc. Những điều bạn biết về các trường, điều nào vẫn đúng trong một gần trường? Hãy xét số nghiệm của $x \circ x = 1$ và của $x \circ x = -1$.
+- Một gần trường thỏa mãn mọi quy tắc của một trường trừ hai quy tắc. Trong những điều bạn biết về các trường, những điều nào vẫn đúng trong một gần trường? Hãy xét số nghiệm của $x \circ x = 1$ và của $x \circ x = -1$.
 - Dự án: Mở rộng bảng của @sec:frbg-computing cho mọi cấp nhiều nhất là 100. Những loại phần bù và hạt nhân mới nào xuất hiện? Dùng chương trình để kiểm tra mỗi nhóm mà bạn tìm được.

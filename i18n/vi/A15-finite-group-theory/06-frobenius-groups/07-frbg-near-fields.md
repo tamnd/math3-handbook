@@ -13,7 +13,7 @@ Trong mỗi nhóm trong hai nhóm của Mục 6.1, có đúng một phần tử 
 ::: definition def:frbg-near-field (Gần trường) {lean="none: Mathlib không có các gần trường"}
 Một **gần trường** là một tập $K$ với một phép cộng và một phép nhân $\circ$ sao cho
 
-1. $(K, +)$ là một nhóm abel với phần tử không là 0,
+1. $(K, +)$ là một nhóm abel, có phần tử không được ký hiệu là 0,
 2. $(K \setminus \{0\}, \circ)$ là một nhóm, với phần tử đơn vị được gọi là 1,
 3. $a \circ 0 = 0$ với mọi $a \in K$,
 4. $(a + b) \circ c = a \circ c + b \circ c$ với mọi $a, b, c \in K$.
@@ -44,7 +44,7 @@ Luật phân phối trái không đúng. Ta có $(1 + i) \circ (1 + i) = -1$. Nh
 :::
 
 ::: figure fig:frbg-near-field {fig=a15-frbg-near-field width=0.8}
-Các tích $a \circ b$ trong gần trường có chín phần tử, với $a, b \ne 0$. Hàng cho $a$ và cột cho $b$. Bốn cột đầu ứng với các bình phương. Trong 24 ô tô màu, tích này khác với tích $ab$ trong trường $\mathbb{F}_9$.
+Các tích $a \circ b$ trong gần trường có chín phần tử, với $a, b \ne 0$. Hàng cho $a$ và cột cho $b$. Bốn cột đầu ứng với các bình phương. Trong 24 ô được tô màu, tích này khác với tích $ab$ trong trường $\mathbb{F}_9$.
 :::
 
 ## Các nhóm 2-bắc cầu chính xác

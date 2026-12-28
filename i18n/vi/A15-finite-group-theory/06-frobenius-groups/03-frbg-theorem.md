@@ -59,7 +59,7 @@ Vậy $\langle \theta, \theta \rangle_G = 1$. Ngoài ra $\theta(1) = \psi(1) > 0
 @fig:frbg-wielandt cho thấy các tập trong chứng minh cho $S_4$.
 
 ::: figure fig:frbg-wielandt {fig=a15-frbg-wielandt width=0.8}
-24 phần tử của $S_4$. Khung đậm chứa nhóm nhị diện $H$ cấp 8. Phần dưới của nó là $M = V_4$, và phần trên là $H \setminus M$. Ba hàng đầu là ba liên hợp của $H \setminus M$. Các ô tô màu không nằm trong liên hợp nào trong số đó, và chúng tạo thành nhóm con chuẩn tắc $N = A_4$.
+24 phần tử của $S_4$. Khung đậm chứa nhóm nhị diện $H$ cấp 8. Phần dưới của nó là $M = V_4$, và phần trên là $H \setminus M$. Ba hàng đầu là ba liên hợp của $H \setminus M$. Các ô được tô màu không nằm trong liên hợp nào trong số đó, và chúng tạo thành nhóm con chuẩn tắc $N = A_4$.
 :::
 
 ::: example ex:frbg-wielandt-s4 (Nhóm đối xứng trên bốn điểm)

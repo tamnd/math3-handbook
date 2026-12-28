@@ -83,7 +83,7 @@ Hạt nhân của một nhóm Frobenius là lũy linh.
 Cho $h$ là một phần tử có cấp nguyên tố trong phần bù. Nó tồn tại vì $H \ne 1$. Phép liên hợp bởi $h$ là một tự đẳng cấu không có điểm bất động của $N$ theo @prop:frbg-descriptions. Cấp của nó bằng cấp của $h$, vì $N \ne 1$. Bây giờ dùng @thm:frbg-thompson.
 :::
 
-Vậy một hạt nhân là tích trực tiếp của các nhóm con Sylow của nó, và $H$ tác động không có điểm bất động lên mỗi nhóm con ấy. Khi đó $|H|$ là ước của $|P| - 1$ với mỗi nhóm con Sylow $P \ne 1$ của $N$. Điều này giới hạn các cấp có thể có mạnh hơn nhiều so với điều kiện trên $|N| - 1$. Ví dụ, cho $|N| = 12$. Khi đó $|H|$ là ước của $4 - 1$ và của $3 - 1$, và $H = 1$. Vậy không có hạt nhân nào có cấp 12.
+Vậy một hạt nhân là tích trực tiếp của các nhóm con Sylow của nó, và $H$ tác động không có điểm bất động lên mỗi nhóm con ấy. Khi đó $|H|$ là ước của $|P| - 1$ với mỗi nhóm con Sylow $P \ne 1$ của $N$. Điều này giới hạn các cấp có thể có mạnh hơn nhiều so với điều kiện về $|N| - 1$. Ví dụ, cho $|N| = 12$. Khi đó $|H|$ là ước của $4 - 1$ và của $3 - 1$, và $H = 1$. Vậy không có hạt nhân nào có cấp 12.
 
 ## Có cần cấp là số nguyên tố không?
 

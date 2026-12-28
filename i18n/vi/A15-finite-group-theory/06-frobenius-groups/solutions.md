@@ -75,7 +75,7 @@ Nếu $n$ chẵn, phép quay $r^{n/2}$ giao hoán với mọi phần tử. Theo 
 ::: solution exr:frbg-small-orders
 Cho $n = |N|$ và $d = |H| \ge 2$. Khi đó $d$ là ước của $n - 1$ và $nd \le 21$, nên $d \le 4$.
 
-Với $d = 2$, ta có $n \le 10$, và $N$ là một nhóm abel cấp lẻ mà phần tử khác 1 của $H$ biến mỗi phần tử thành nghịch đảo của nó. Điều này cho $\mathbb{Z}/3$, $\mathbb{Z}/5$, $\mathbb{Z}/7$, $\mathbb{Z}/9$ và $(\mathbb{Z}/3)^2$.
+Với $d = 2$, ta có $n \le 10$, và $N$ là một nhóm abel cấp lẻ, và phép liên hợp bởi phần tử khác 1 của $H$ biến mỗi phần tử của $N$ thành nghịch đảo của nó. Điều này cho $\mathbb{Z}/3$, $\mathbb{Z}/5$, $\mathbb{Z}/7$, $\mathbb{Z}/9$ và $(\mathbb{Z}/3)^2$.
 
 Với $d = 3$, ta có $n \le 7$, nên $n = 4$ hoặc $n = 7$. Nhóm $\mathbb{Z}/4$ không có tự đẳng cấu nào cấp 3. Với $V_4$ và $\mathbb{Z}/7$, nhóm tự đẳng cấu có đúng một nhóm con cấp 3. Với $d = 4$, ta có $n = 5$, và $\operatorname{Aut}(\mathbb{Z}/5)$ là cyclic cấp 4.
 
