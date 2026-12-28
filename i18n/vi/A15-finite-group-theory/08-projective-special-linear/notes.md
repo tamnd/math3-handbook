@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A15-finite-group-theory/08-projective-special-linear/notes.md
-source_hash: "7f0908bf"
+source_hash: "e3e9052c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Chúng tôi chưa đọc hết các công trình này. Cho chương này, chúng
 
 ## Đi tiếp từ đây
 
-Chương 9 nghiên cứu các nhóm ma trận bảo toàn một dạng, và chứng minh $A_8 \cong \mathrm{PSL}_4(2)$. Trong Chương 11, nhóm $\mathrm{PSL}_3(4)$ là điểm bắt đầu của một cách dựng ba nhóm Mathieu. Cũng ở đó, các nhóm $\mathrm{PSL}_n(q)$ có chỗ của mình trong danh sách mọi nhóm đơn hữu hạn. Trong G6, nhóm cấp 168 lại xuất hiện, lần này là nhóm đối xứng của đường bậc bốn Klein, một mặt có ba lỗ. Trong A11, phân tích Bruhat là một công cụ cho các nhóm đại số trên một trường bất kỳ, và các nhóm con $B$ và $U$ có tên gọi tổng quát của chúng. A26 nghiên cứu các đặc trưng của $\mathrm{GL}_n(q)$.
+Chương 9 nghiên cứu các nhóm ma trận bảo toàn một dạng, và chứng minh $A_8 \cong \mathrm{PSL}_4(2)$. Trong Chương 11, nhóm $\mathrm{PSL}_3(4)$ là điểm bắt đầu của một cách dựng ba nhóm Mathieu. Cũng ở đó, các nhóm $\mathrm{PSL}_n(q)$ có chỗ của mình trong danh sách mọi nhóm đơn hữu hạn. Trong G6, nhóm cấp 168 lại xuất hiện, lần này là nhóm đối xứng của đường bậc bốn Klein. Đây là một đường cong bậc 4, và các điểm phức của nó tạo thành một mặt có ba lỗ. Trong A11, phân tích Bruhat là một công cụ cho các nhóm đại số trên một trường bất kỳ, và các nhóm con $B$ và $U$ có tên gọi tổng quát của chúng. A26 nghiên cứu các đặc trưng của $\mathrm{GL}_n(q)$.
 
 ## Sách khác
 
