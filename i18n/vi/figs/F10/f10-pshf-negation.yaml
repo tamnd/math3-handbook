@@ -1,0 +1,3 @@
+# The labels of figs/F10/f10-pshf-negation.py in Vietnamese.
+alt:
+  f10-pshf-negation: "Ba tam giác đặt cạnh nhau. Trong mỗi tam giác, các đỉnh và các cạnh được đánh dấu tạo thành một đồ thị con. Bên trái, A: các đỉnh 0 và 1. Ở giữa, ¬A: đỉnh 2. Bên phải, ¬¬A: các đỉnh 0 và 1 và cạnh từ 0 tới 1."

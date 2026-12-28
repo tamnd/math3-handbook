@@ -1,0 +1,4 @@
+# The labels of figs/F10/f10-pshf-sieves-edge.py in Vietnamese.
+'(e)~all': '(e)~tất cả'
+alt:
+  f10-pshf-sieves-edge: "Năm khung nhỏ trên một hàng. Mỗi khung có một điểm V bên trái và một điểm E bên phải, hai mũi tên s và t từ V tới E, và một khuyên tại E. Các mũi tên được đánh dấu là: không mũi tên nào; s; t; s và t; cả ba mũi tên, cùng với khuyên."
