@@ -1,7 +1,7 @@
 ---
 title: "Mạch này có bằng 0 không?"
 source: content/D14-computational-complexity/05-randomized-classes/04-bppr-identity.md
-source_hash: "1f1df57d"
+source_hash: "e21fdd42"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Biểu thức $(x + y)(x - y) - (x^2 - y^2)$ có phải là đa thức $0$ không? Ta có thể khai triển biểu thức rồi xem kết quả. Bây giờ lấy một tích của $100$ tổng như $(x_1 + x_2)(x_3 + x_4) \cdots$. Khi khai triển, tích này có $2^{100}$ số hạng. Một quy tắc ngắn cho một đa thức có thể đại diện cho một tổng mà không ai viết ra được.
 
 ::: definition def:bppr-pit (Mạch số học và kiểm tra đồng nhất thức) {lean="none: Mathlib chưa có mạch số học"}
-Một *mạch số học* có kích thước $s$ là một danh sách gồm $s$ cổng. Mỗi cổng là một biến $x_j$, hoặc là hằng số $1$, hoặc có dạng $g + h$, $g - h$ hoặc $g \times h$, trong đó $g$ và $h$ là các cổng đứng trước và có thể trùng nhau. Mỗi cổng tính một đa thức có hệ số nguyên, và đa thức của cổng cuối cùng là đa thức của mạch. Bài toán [[polynomial-identity-testing|**kiểm tra đồng nhất thức đa thức**]] hỏi đa thức của một mạch cho trước có bằng $0$ hay không. Tập $\mathrm{PIT}$ gồm các mạch mà câu trả lời là “có”.
+Một *mạch số học* có kích thước $s$ là một danh sách gồm $s$ cổng. Mỗi cổng là một biến $x_j$, hoặc là hằng số $1$, hoặc có dạng $g + h$, $g - h$ hoặc $g \times h$, trong đó $g$ và $h$ là các cổng đứng trước và có thể trùng nhau. Mỗi cổng tính một đa thức có hệ số nguyên, và đa thức của cổng cuối cùng là đa thức của mạch. Bài toán **kiểm tra đồng nhất thức đa thức** hỏi đa thức của một mạch cho trước có bằng $0$ hay không. Tập $\mathrm{PIT}$ gồm các mạch mà câu trả lời là “có”.
 :::
 
 Để so sánh hai mạch, hãy kiểm tra hiệu của chúng. Từ mã hóa một mạch có kích thước $s$ có độ dài ít nhất là $s$.

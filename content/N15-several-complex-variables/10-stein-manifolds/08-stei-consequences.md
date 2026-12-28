@@ -97,7 +97,7 @@ Let $X = \{(z, w) : \frac34 < |z| < \frac54, \, \frac34 < |w| < \frac54\}$. It i
 
 We look for a function with zeros of order $1$ on $D$ and no other zeros. The data are $f_1 = w - z - 1$ on $U_1 = X \setminus \{w = z + 1, \operatorname{Im} z < 0\}$ and $f_2 = 1$ on $U_2 = X \setminus D$. Suppose there is a solution in the continuous sense: a continuous $f$ on $X$ that is $f_1h_1$ on $U_1$ and $h_2$ on $U_2$, with continuous $h_j$ without zeros. Look at $f$ on the torus $|z| = |w| = 1$. The torus meets $D$ only in $p$, since $|z| = |z + 1| = 1$ gives $z = e^{\pm 2\pi i/3}$. Cut the torus to a square with $p$ inside. The function $f$ has no zero on the edge of the square. Opposite sides carry the same values and are passed in opposite directions. So the winding number of $f$ along the edge is $0$. In the square without $p$ the edge can be deformed to a small circle around $p$. There $h_1$ has the winding number $0$. At $p$ put $z = e^{2\pi i/3 + i\alpha}$ and $w = e^{\pi i/3 + i\beta}$. Then
 $$ w - z - 1 = i\bigl(e^{\pi i/3}\beta - e^{2\pi i/3}\alpha\bigr) + \text{terms of higher order} , $$ {#eq:stei-oka-local}
-and the linear part is an isomorphism $\mathbb{R}^2 \to \mathbb{C}$. So $f_1$ has the winding number $1$ or $-1$ along the small circle. This contradicts the number $0$.
+and the linear part is an isomorphism $\mathbb{R}^2 \to \mathbb{C}$. So $f_1$ has the winding number $1$ or $-1$ along the small circle. This contradicts the winding number $0$ of $f$ along the edge.
 
 So the class of $D$ in $H^2(X, \mathbb{Z}) \cong \mathbb{Z}$ is not $0$, and there is no holomorphic solution either. For zeros of order $k \ge 1$ on $D$ the winding numbers are $\pm k$ and $0$. So no multiple of $D$ has a solution.
 :::
@@ -114,7 +114,7 @@ $$ 0 \to \mathbb{C} \to \mathcal{O} \xrightarrow{d} \Omega^1 \xrightarrow{d} \Om
 We show that it is exact. A function with $df = 0$ is locally constant. Let $\omega$ be a closed holomorphic form of degree $q \ge 1$ on a ball around $0$ in a chart, and let $H(z, t) = tz$. Then $H^\ast dz_j = t \, dz_j + z_j \, dt$, so $H^\ast\omega = \alpha_t + dt \wedge \beta_t$, where $\alpha_t$ and $\beta_t$ are forms in the $dz_j$ with coefficients that are holomorphic in $z$. The homotopy formula (@lem:drc-homotopy-formula) gives $\omega = d\int_0^1\beta_t \, dt$, and $\int_0^1\beta_t \, dt$ is a holomorphic form. So the sequence is exact. In a chart $\Omega^q$ is $\mathcal{O}^N$ with $N = \binom{n}{q}$, so it is coherent and $H^i(X, \Omega^q) = 0$ for $i \ge 1$. By @thm:drvf-acyclic the global sections of the sequence compute $H^q(X, \mathbb{C})$.
 :::
 
-As a smooth manifold $X$ has the dimension $2n$, and only half of the degrees can occur. For $X = (\mathbb{C} \setminus \{0\})^2$ the degree $2$ does occur, by @lem:stei-annuli. The form $\frac{dz}{z} \wedge \frac{dw}{w}$ gives the class.
+As a smooth manifold $X$ has the dimension $2n$, and only half of the degrees can occur. For $X = (\mathbb{C} \setminus \{0\})^2$ the degree $2$ does occur, by @lem:stei-annuli. The form $\frac{dz}{z} \wedge \frac{dw}{w}$ gives a class that is not $0$.
 
 ## The converse
 

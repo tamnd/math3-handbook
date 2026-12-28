@@ -24,7 +24,7 @@ $$ \sum_{q \le Q} \ \sum_{\substack{a \bmod q \\ \gcd(a, q) = 1}} \Big| \psi(x; 
 The first constant is absolute. For the second one this proof gives no way to compute it. So the sum is $O_A(Q x \log x)$ for $x (\log x)^{-A} \le Q \le x$.
 :::
 
-This is the [[barban-davenport-halberstam-theorem|**Barban-Davenport-Halberstam theorem**]].
+This is the **Barban-Davenport-Halberstam theorem**.
 
 ::: proof
 Let $L = \log x$, and let $V$ be the left side. We put $\psi'(x, \chi) = \psi(x, \chi)$ for $\chi \ne \chi_0$ and $\psi'(x, \chi_0) = \psi(x, \chi_0) - x$.

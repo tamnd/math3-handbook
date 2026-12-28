@@ -30,10 +30,10 @@ $$
 For each rational $\varepsilon \in (0, \frac12)$ there is an algorithm with random bits and polynomial time that finds, for each graph $G$ with rational weights $w_{ij} \geq 0$, a cut with the mean weight at least $(\alpha - \varepsilon)\, \mathrm{maxcut}(G)$. Moreover $\mathrm{maxcut}(G) \geq \alpha\, \mathrm{sdp}(G)$.
 :::
 
-This is the [[goemans-williamson-algorithm|**Goemans-Williamson algorithm**]]. The idea of the proof: a random plane through the origin separates two vectors with a probability that is their angle divided by $\pi$ (@fig:inap-plane). Compare this with the contribution of the edge to the program, for each angle.
+This is the **Goemans-Williamson algorithm**. The idea of the proof: a random plane through the origin separates two vectors with a probability that is their angle divided by $\pi$ (@fig:inap-plane). Compare this with the contribution of the edge to the program, for each angle.
 
 ::: figure fig:inap-plane {fig=d14-inap-plane width=0.75}
-Two unit vectors with the angle $\theta$, seen in their own plane. The random plane appears as a line. It separates the vectors if it lies in one of the two shaded sectors, each with the angle $\theta$.
+Two unit vectors with the angle $\theta$, seen in their own plane. The random plane appears as a line. This line separates the vectors if it lies in the two shaded sectors, each with the angle $\theta$.
 :::
 
 ::: proof
@@ -65,7 +65,7 @@ The largest cut is at least the mean, so $\mathrm{maxcut}(G) \geq \alpha(1 - \va
 The chance that an edge is cut, divided by its contribution to the program, as a function of the angle. The least value $0.878567\dots$ is at $133.56$ degrees. The value at $144$ degrees belongs to the cycle with five vertices.
 :::
 
-The digits $0.878567$ are cut, not rounded: $\alpha = 0.8785672\dots$
+More exactly, $\alpha = 0.8785672\dots$, so $\alpha > 0.878567$.
 
 *From the mean to one run.* Let $Z$ be the weight of the cut divided by $\mathrm{maxcut}(G)$. Then $Z \leq 1$ and $\mathbb{E}[Z] \geq \alpha - \varepsilon$. Let $p$ be the probability of $Z \geq \alpha - 2\varepsilon$. If $\alpha \leq 2\varepsilon$, then $p = 1$. Otherwise we get $\alpha - \varepsilon \leq p + \alpha - 2\varepsilon$, so $p \geq \varepsilon$. Let $s \geq 1$. Take the best cut of $\lceil s/\varepsilon \rceil$ independent runs. It has at least the part $\alpha - 2\varepsilon$ of the largest weight with a probability of at least $1 - (1 - \varepsilon)^{s/\varepsilon} \geq 1 - e^{-s}$.
 
@@ -81,7 +81,7 @@ $$
 So $\mathrm{maxcut}/\mathrm{sdp} = 4/4.5225 = 0.88446$, near to $\alpha$. Each edge is cut with the probability $\frac45$. The mean is $4$, and no cut has more edges, so with these exact vectors each random plane gives a best cut, with probability one.
 :::
 
-For a maximization problem the [[integrality-gap|**integrality gap**]] of a relaxation is the greatest lower bound, over all instances with a positive optimum, of the optimum divided by the optimum of the relaxation. For a minimization problem it is the least upper bound of this quotient. For @eq:inap-vector-program the theorem shows that the integrality gap is at least $\alpha$. The cycle shows that it is at most $0.88446$. An algorithm that compares its cut only with $\mathrm{sdp}(G)$ cannot prove a ratio above this number.
+For a maximization problem the **integrality gap** of a relaxation is the greatest lower bound, over all instances with a positive optimum, of the optimum divided by the optimum of the relaxation. For a minimization problem it is the least upper bound of this quotient. For @eq:inap-vector-program the theorem shows that the integrality gap is at least $\alpha$. The cycle shows that it is at most $0.88446$. An algorithm that compares its cut only with $\mathrm{sdp}(G)$ cannot prove a ratio above this number.
 
 If the weights can have both signs, the comparison for each edge fails. For sums $\sum_{i,j} a_{ij} \langle u_i, v_j \rangle$ with arbitrary real numbers $a_{ij}$, the inequality of Grothendieck compares the best value for unit vectors with the best value for signs, up to a constant. P8 proves this inequality.
 

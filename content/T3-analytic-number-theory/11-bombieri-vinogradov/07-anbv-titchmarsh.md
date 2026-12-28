@@ -21,7 +21,7 @@ For $x \ge 10$
 $$ \sum_{p \le x} \tau(p - 1) = \frac{\zeta(2) \zeta(3)}{\zeta(6)} \, x + O\Big( \frac{x \log\log x}{\log x} \Big) . $$ {#eq:anbv-titchmarsh}
 :::
 
-To find this sum is the [[titchmarsh-divisor-problem|**Titchmarsh divisor problem**]].
+To find this sum is the **Titchmarsh divisor problem**.
 
 ## The hyperbola
 

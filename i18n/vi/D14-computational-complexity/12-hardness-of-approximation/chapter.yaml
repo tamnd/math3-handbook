@@ -1,0 +1,9 @@
+title: "Tính khó xấp xỉ"
+budget: 37
+concepts: [optimization-problem-np, approximation-algorithm, approximation-ratio, polynomial-time-approximation-scheme, max-three-sat, gap-preserving-reduction, apx-hard, label-cover-problem, parallel-repetition-theorem, hastad-three-bit-theorem, goemans-williamson-algorithm, integrality-gap, unique-games-conjecture]
+figures: [d14-inap-scale, d14-inap-rounding, d14-inap-gap, d14-inap-walk, d14-inap-clique, d14-inap-label-cover, d14-inap-set-system, d14-inap-plane, d14-inap-constant]
+sources: [arora2009, vazirani2001, trevisan2012, edmonds1965a, johnson1974, ibarrakim1975, sahnigonzalez1976, chvatal1979, grotschellovaszschrijver1981, papadimitriouyannakakis1991, lundyannakakis1994, goemanswilliamson1995, feigeetal1996, aroraetal1998, arorasafra1998, feige1998, raz1998, hastad1999, trevisanetal2000, hastad2001, khot2002, khotkindlermosselodonnell2007, zuckerman2007, dinur2007, dinursteurer2014, khotminzersafra2023, openai2026av, openai2026aw, openai2026ax, openai2026ay, openai2026az, feiminzerwang2026]
+source: content/D14-computational-complexity/12-hardness-of-approximation/chapter.yaml
+source_hash: "a9f0a6d3"
+translator: agent
+reviewed_by: ""

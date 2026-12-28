@@ -2,7 +2,7 @@
 title: Counting zeros off the line
 ---
 
-For $\frac12 \le \sigma \le 1$ and $T > 0$ let $N(\sigma, T)$ be the number of zeros with $\beta_\rho \ge \sigma$ and $0 < \gamma_\rho \le T$, counted with their orders. The Riemann hypothesis says that this number is 0 for all $\sigma > \frac12$. What can we prove? A bound for $N(\sigma, T)$ that is much smaller than $T$ is a [[zero-density-estimate|**zero density estimate**]].
+For $\frac12 \le \sigma \le 1$ and $T > 0$ let $N(\sigma, T)$ be the number of zeros with $\beta_\rho \ge \sigma$ and $0 < \gamma_\rho \le T$, counted with their orders. The Riemann hypothesis says that this number is 0 for all $\sigma > \frac12$. What can we prove? A bound for $N(\sigma, T)$ that is much smaller than $T$ is a **zero density estimate**.
 
 ## Littlewood's lemma
 
@@ -85,7 +85,7 @@ The exponents of $T$. From top to bottom at $\sigma = \frac34$: Carlson (short d
 For primes the largest value of $A(\sigma)$ matters. With Ingham and Huxley it is $\frac{12}{5}$, at $\sigma = \frac34$. With the bound of Guth and Maynard it is $\frac{30}{13}$, at $\sigma = \frac{7}{10}$.
 
 ::: definition def:anrh-density-hypothesis (Density hypothesis)
-The [[density-hypothesis|**density hypothesis**]] says: for every $\varepsilon > 0$, for $\frac12 \le \sigma \le 1$ and $T \ge 2$,
+The **density hypothesis** says: for every $\varepsilon > 0$, for $\frac12 \le \sigma \le 1$ and $T \ge 2$,
 $$ N(\sigma, T) = O_\varepsilon\big( T^{2(1 - \sigma) + \varepsilon} \big) . $$ {#eq:anrh-density-hypothesis}
 :::
 

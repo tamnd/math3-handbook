@@ -63,7 +63,7 @@ There is a probabilistic machine in polynomial time that turns each 3-CNF $\varp
 2. if $\varphi$ is satisfiable, then $\psi$ has exactly one satisfying assignment with probability at least $\frac{1}{8n}$.
 :::
 
-This is the [[valiant-vazirani-theorem|**Valiant-Vazirani theorem**]].
+This is the **Valiant-Vazirani theorem**.
 
 ::: proof
 *The number of equations.* Let $S \subseteq \{0, 1\}^n$ be the set of the satisfying assignments of $\varphi$. If $1 \leq |S| \leq 2^n$, then there is a $k \in \{2, \dots, n + 1\}$ with $2^{k-2} \leq |S| \leq 2^{k-1}$: for $|S| = 1$ take $k = 2$, and for $|S| = 2^n$ take $k = n + 1$. These are $n$ possible numbers, also for $n = 1$. The machine reads $L = \lceil \log n \rceil + 2$ coins as a number, and it lets $k - 2$ be the remainder modulo $n$. Each $k$ then has a probability of at least $\frac1n - 2^{-L} \geq \frac1n - \frac{1}{4n} = \frac{3}{4n}$.

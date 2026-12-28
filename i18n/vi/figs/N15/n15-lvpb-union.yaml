@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-lvpb-union.py in Vietnamese.
+'(a)~the domains': '(a)~các miền'
+'(b)~$-\log d$ on the segment': '(b)~$-\log d$ trên đoạn thẳng'
+alt:
+  n15-lvpb-union: "Hai đồ thị. Bên trái: các trục |z| và |w|. Ba đường cong bắt đầu trên trục thẳng đứng ở các độ cao 1, 2 và 4 và đi xuống về bên phải. Đường cong thứ tư ở phía trên ba đường này và có trục thẳng đứng là tiệm cận. Miền ở phía dưới đường cong này được tô. Một đoạn nằm ngang đậm bắt đầu ở độ cao 0.8 trên trục thẳng đứng. Bên phải: bốn đường cong của hàm -log d trên các điểm của đoạn thẳng, đường này ở phía dưới đường kia. Đường thứ nhất đi lên vô hạn tại 0.75. Ba đường còn lại đi lên về bên phải."

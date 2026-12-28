@@ -1,0 +1,4 @@
+# The labels of figs/D14/d14-inap-plane.py in Vietnamese.
+'$\text{random plane}$': '$\text{mặt phẳng ngẫu nhiên}$'
+alt:
+  d14-inap-plane: "Một đường tròn với hai mũi tên từ tâm tới đường tròn, v_i gần như hướng sang phải và v_j gần như hướng lên trên. Góc giữa hai mũi tên là theta. Hình quạt giữa hai mũi tên được tô, và hình quạt đối diện cũng được tô. Một đường thẳng nét đứt đậm qua tâm đi trong hai hình quạt được tô, nên hai mũi tên ở hai phía khác nhau của đường thẳng này. Đường thẳng có dòng chữ “mặt phẳng ngẫu nhiên”."

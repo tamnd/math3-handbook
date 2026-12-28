@@ -1,7 +1,7 @@
 ---
 title: "SAT cần thời gian hoặc không gian"
 source: content/D14-computational-complexity/04-polynomial-hierarchy/07-phie-fortnow.md
-source_hash: "98f22d6e"
+source_hash: "61b8ff27"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Ta cố định một mã cho các công thức ở dạng chuẩn hội, với 
 Với mọi hằng số $c$, không có máy nào quyết định $\mathrm{SAT}$ trong thời gian $c \, m^{1.2}$ và không gian $c \, m^{0.2}$, trong đó $m \geq 1$ là độ dài của đầu vào.
 :::
 
-Đây là sự [[time-space-tradeoff-sat|**đánh đổi thời gian và không gian cho bài toán thỏa được**]], ở một dạng do Fortnow, và do Fortnow, Lipton, van Melkebeek và Viglas đưa ra (@fortnow1997, @fortnowlipton2005). Để chứng minh, giả sử có một máy $\mathrm{Sol}$ quyết định $\mathrm{SAT}$ trong thời gian $c \, m^{1.2}$ và không gian $c \, m^{0.2}$.
+Đây là sự **đánh đổi thời gian và không gian cho bài toán thỏa được**, ở một dạng do Fortnow, và do Fortnow, Lipton, van Melkebeek và Viglas đưa ra (@fortnow1997, @fortnowlipton2005). Để chứng minh, giả sử có một máy $\mathrm{Sol}$ quyết định $\mathrm{SAT}$ trong thời gian $c \, m^{1.2}$ và không gian $c \, m^{0.2}$.
 
 ## Bỏ đi một lượng từ
 

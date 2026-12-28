@@ -15,7 +15,7 @@ Let $0 < \varepsilon < \frac14$. For lists of $m \geq 1$ equations $x + y + z = 
 2. each assignment satisfies at most $(\frac12 + \varepsilon) m$ equations.
 :::
 
-This is [[hastad-three-bit-theorem|**Håstad's three-bit theorem**]] [@hastad2001]. As a statement on verifiers: each language in $\mathrm{NP}$ has a verifier with $O(\log n)$ random bits that reads *three* bits of the proof and compares their sum with a bit $b$. It accepts correct proofs with a probability of at least $1 - \varepsilon$, and it accepts all proofs of wrong statements with a probability of at most $\frac12 + \varepsilon$.
+This is **Håstad's three-bit theorem** [@hastad2001]. As a statement on verifiers: each language in $\mathrm{NP}$ has a verifier with $O(\log n)$ random bits that reads *three* bits of the proof and compares their sum with a bit $b$. It accepts correct proofs with a probability of at least $1 - \varepsilon$, and it accepts all proofs of wrong statements with a probability of at most $\frac12 + \varepsilon$.
 
 ::: remark rem:inap-gauss (Why not probability one)
 In case 1 the number $1 - \varepsilon$ cannot be replaced by $1$, if $\mathrm{P} \neq \mathrm{NP}$. If all equations can be satisfied at once, then Gauss elimination modulo $2$ finds this out in polynomial time. This is the price of a test that is linear.
@@ -64,7 +64,7 @@ The table compares the results. The second column is what an algorithm reaches, 
 | vertex cover | $2$, @exr:inap-vertex-cover-two | $\frac76 - \varepsilon$ |
 | MAX-CUT | $0.878$ on average, with random bits, Section 12.8 | $\frac{16}{17} + \varepsilon$, with $\frac{16}{17} = 0.941\dots$ |
 
-For the first two problems the numbers meet: with the method of conditional probabilities (@def:drnd-conditional-method) the random assignment becomes an algorithm without random bits. For the last two this book leaves a space between them. Sections 12.8 and 12.9 are about the space for MAX-CUT.
+For the first two problems the numbers meet: with the method of conditional expectations (@def:drnd-conditional-method) the random assignment becomes an algorithm without random bits. For the last two this book leaves a space between them. Sections 12.8 and 12.9 are about the space for MAX-CUT.
 
 ::: check chk:inap-hastad
 1. Write the four clauses of part 1 for the equation $x + y + z = 1$.

@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-otex-cutoff.py in Vietnamese.
+'(a)~the function $\chi_T$': '(a)~hàm $\chi_T$'
+'(b)~the plane of $z_n$': '(b)~mặt phẳng của $z_n$'
+alt:
+  n15-otex-cutoff: "Hai hình. Bên trái: một đường cong bằng 0 cho đến t = 3, đi lên đến 1 giữa 3 và 3.4 rồi giữ nguyên giá trị 1. Bên phải: đĩa đơn vị với một hình vành khăn mỏng được tô màu quanh tâm. Đĩa bên trong hình vành khăn mang nhãn 1, còn phần của đĩa ở bên ngoài hình vành khăn mang nhãn 0. Một mũi tên từ chữ alpha chỉ vào hình vành khăn."

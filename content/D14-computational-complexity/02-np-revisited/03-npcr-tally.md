@@ -5,7 +5,7 @@ title: Tally sets and exponential time
 Which sets in $\mathrm{NP}$ have few words? The extreme case is a set with at most one word of each length.
 
 ::: definition def:npcr-tally (Tally sets and sparse sets) {lean="none: not in Mathlib"}
-A set $U \subseteq \{0, 1\}^*$ is a [[tally-set|**tally set**]] if each of its words has the form $1^m$. A set $S$ is a [[sparse-set|**sparse set**]] if there is a polynomial $p$ such that for each $n$ the set $S$ has at most $p(n)$ words of length at most $n$.
+A set $U \subseteq \{0, 1\}^*$ is a **tally set** if each of its words has the form $1^m$. A set $S$ is a **sparse set** if there is a polynomial $p$ such that for each $n$ the set $S$ has at most $p(n)$ words of length at most $n$.
 :::
 
 A tally set is a set of natural numbers $m$, written with $m$ strokes. The binary numerals of these numbers are much shorter, with about $\log m$ digits. So polynomial time for $1^m$ is exponential time for $\operatorname{bin}(m)$. This observation is due to R. V. Book [@book1974].

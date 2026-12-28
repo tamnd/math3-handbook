@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-jkbn-bernstein.py in Vietnamese.
+alt:
+  n23-jkbn-bernstein: "Một đường nét mảnh có một góc: đường này đi xuống từ 1/2 tại x = 0 đến 0 tại x = 1/2 rồi đi lên đến 1/2 tại x = 1. Ba đường cong trơn nằm phía trên đường này và chạm vào nó ở hai đầu. Đường chấm chấm cao nhất, với giá trị 0.19 ở giữa. Đường nét đứt có giá trị 0.1 ở đó, còn đường nét liền có giá trị 0.05 và bám sát đường nét mảnh ở những nơi khác."

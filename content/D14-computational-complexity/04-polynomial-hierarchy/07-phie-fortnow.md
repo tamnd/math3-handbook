@@ -14,7 +14,7 @@ We fix a code of formulas in conjunctive normal form, with the five symbols $0$,
 For no constant $c$ does a machine decide $\mathrm{SAT}$ in time $c \, m^{1.2}$ and space $c \, m^{0.2}$, where $m \geq 1$ is the length of the input.
 :::
 
-This is the [[time-space-tradeoff-sat|**time-space tradeoff for satisfiability**]], in a form given by Fortnow and by Fortnow, Lipton, van Melkebeek and Viglas (@fortnow1997, @fortnowlipton2005). For the proof, assume that a machine $\mathrm{Sol}$ decides $\mathrm{SAT}$ in time $c \, m^{1.2}$ and space $c \, m^{0.2}$.
+This is the **time-space tradeoff for satisfiability**, in a form given by Fortnow and by Fortnow, Lipton, van Melkebeek and Viglas (@fortnow1997, @fortnowlipton2005). For the proof, assume that a machine $\mathrm{Sol}$ decides $\mathrm{SAT}$ in time $c \, m^{1.2}$ and space $c \, m^{0.2}$.
 
 ## Taking out a quantifier
 

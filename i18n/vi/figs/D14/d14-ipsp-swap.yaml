@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-ipsp-swap.py in Vietnamese.
+'one message of Arthur': 'một thông điệp của Arthur'
+'one message of Merlin': 'một thông điệp của Merlin'
+alt:
+  d14-ipsp-swap: "Hai hàng, mỗi hàng có bốn hộp, đọc từ trái sang phải. Các hộp của Arthur được tô và các hộp của Merlin màu trắng. Hàng trên: Arthur r 1, Merlin y, Arthur r 2, Merlin z. Hàng dưới: Arthur r 1, Arthur r 2 với các chỉ số trên từ 1 đến l, Merlin y, Merlin z với các chỉ số trên từ 1 đến l. Các mũi tên đi từ mỗi hộp ở trên xuống vị trí của hộp đó ở hàng dưới, và hai mũi tên của y và r 2 cắt nhau. Bên dưới hàng dưới, một dấu ngoặc nối hai hộp đầu với dòng chữ “một thông điệp của Arthur”, và một dấu ngoặc nối hai hộp cuối với dòng chữ “một thông điệp của Merlin”."

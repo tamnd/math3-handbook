@@ -1,0 +1,11 @@
+key: openai2026pinched
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "A negatively pinched Kähler threefold without bounded holomorphic coordinates"
+series: "Preprint of September 25, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/A-negatively-pinched-Kahler-threefold-without-bounded-holomorphic-coordinates-September-25-2026/paper.pdf
+open: true
+note: "Claims a contractible domain of dimension three with a complete Kähler metric of pinched negative curvature that is not biholomorphic to a bounded domain. Not refereed."

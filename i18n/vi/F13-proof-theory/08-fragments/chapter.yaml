@@ -1,0 +1,9 @@
+title: "Các mảnh của số học"
+budget: 44
+concepts: [sigma-n-induction, least-number-principle-schema, collection-schema, free-cut, witnessing-method]
+figures: [f13-frag-opening, f13-frag-ladder, f13-frag-collection, f13-frag-sequence, f13-frag-free-cut, f13-frag-witness, f13-frag-consistency, f13-frag-functions, f13-frag-map]
+sources: [hajekpudlak1993, buss1998fragments, kaye1991]
+source: content/F13-proof-theory/08-fragments/chapter.yaml
+source_hash: "b0be4b20"
+translator: agent
+reviewed_by: ""

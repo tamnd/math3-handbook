@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-soar-sorts.py in Vietnamese.
+'numbers': 'các số'
+'sets': 'các tập hợp'
+'$\text{comprehension: the formula } A(n) \text{ gives the set } \{ n : A(n) \}$': '$\text{tiên đề nội hàm: công thức } A(n) \text{ cho ta tập } \{ n : A(n) \}$'
+'induction: a set that has 0, and with each number': 'quy nạp: một tập chứa 0, và cùng với mỗi số'
+'also the next one, has all numbers': 'chứa cả số kế tiếp, thì chứa mọi số'
+alt:
+  f13-soar-sorts: "Hai hộp cạnh nhau. Hộp bên trái có tiêu đề “các số”, với các chữ thường n và m cho các biến, và cho thấy dãy 0, 1, 2, 3, 4, 5 và các dấu chấm. Hộp bên phải có tiêu đề “các tập hợp”, với các chữ hoa X và Y cho các biến, và cho thấy các số chẵn, các số chính phương và các dấu chấm. Ở phía trên, một mũi tên có màu đi từ hộp bên trái sang hộp bên phải, với dòng chữ về tiên đề nội hàm: một công thức cho ta một tập. Ở phía dưới, một mũi tên màu đen đi ngược lại từ phải sang trái, với dòng chữ về quy nạp: một tập chứa 0 và đóng đối với phép lấy số kế tiếp thì chứa mọi số."

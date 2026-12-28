@@ -7,7 +7,7 @@ A long expression is a tree. To find its value, we find the values of the parts 
 ::: definition def:spcx-tree-evaluation (Tree evaluation problem) {lean="none: Mathlib has no such trees"}
 Let $b, d \geq 1$ and $h \geq 0$. We take a tree with a root in which each path from the root has at most $h$ edges, and each vertex $u$ has $d_u \leq d$ children $u_1, \dots, u_{d_u}$ in a fixed order. A leaf $u$ has a *value* $v_u \in \{0, 1\}^b$. Each other vertex $u$ has a function $f_u$ of $d_u$ words of length $b$, and its value is
 $$ v_u = f_u(v_{u_1}, \dots, v_{u_{d_u}}) \in \{0, 1\}^b . $$
-The [[tree-evaluation-problem|**tree evaluation problem**]] asks for the value of the root.
+The **tree evaluation problem** asks for the value of the root.
 :::
 
 The *name* of a vertex is the list of the numbers of the children on the way from the root to it. The tree can be given in two ways. It can be a part of the input, with a word for each leaf and a table for each function $f_u$. Then the machine reads these data on the input tape and does not store them. Or a machine computes them: from the name of $u$ it finds $d_u$ and, if $u$ is a leaf, the value of $u$, and from the name and from words $a_1, \dots, a_{d_u}$ it finds $f_u(a_1, \dots, a_{d_u})$. The first case is a special case of the second.
@@ -16,7 +16,7 @@ The usual method goes down to the first child, finds its value and keeps it, the
 
 ## Registers that are in use
 
-Let $p$ be a prime number, and let a register hold an element of $\mathbb{F}_p$, the field of the numbers modulo $p$. Suppose that all our registers are in use: they hold data of someone else. We may change them during our work, but at the end each one must have its old content. We call such a register a [[catalytic-register|**catalytic register**]], after the catalyst of chemistry, which takes part in a reaction and is there unchanged at the end [@buhrman2014]. What is it good for?
+Let $p$ be a prime number, and let a register hold an element of $\mathbb{F}_p$, the field of the numbers modulo $p$. Suppose that all our registers are in use: they hold data of someone else. We may change them during our work, but at the end each one must have its old content. We call such a register a **catalytic register**, after the catalyst of chemistry, which takes part in a reaction and is there unchanged at the end [@buhrman2014]. What is it good for?
 
 Suppose that a vertex has the values $a$ and $b$ at its two children, two bits. We want to add $f(a, b)$ to a register $Z$. Two other registers $X$ and $Y$ hold unknown numbers $\tau_1$ and $\tau_2$. We add $a$ to $X$ and $b$ to $Y$. Now they hold $\tau_1 + a$ and $\tau_2 + b$, and nobody can read $a$ and $b$ from this without $\tau_1$ and $\tau_2$. The next lemma shows a way. We do it $p - 1$ times, each time with another multiple of $\tau_1$ and $\tau_2$, and the unknown parts cancel.
 

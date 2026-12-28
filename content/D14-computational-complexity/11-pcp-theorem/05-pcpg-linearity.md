@@ -10,7 +10,7 @@ Let $k \geq 1$. The points are the words in $\mathbb{F}_2^k$, added in each coor
 
 The *distance* $\mathrm{dist}(f, g)$ of two functions is the part of the points at which they differ. If $\alpha \neq \beta$, then $\alpha \cdot x$ and $\beta \cdot x$ differ for exactly half of all $x$, since $(\alpha + \beta) \cdot x$ has the value $1$ for half of them. So two different linear functions have the distance $\frac12$. We write $\mathrm{dist}(f)$ for the distance from $f$ to a nearest linear function.
 
-The [[linearity-test|**linearity test**]] chooses $x$ and $y$ independently and uniformly, reads $f(x)$, $f(y)$ and $f(x + y)$, and rejects if $f(x) + f(y) \neq f(x + y)$. It accepts linear functions always. How often does it reject a function that is far from all linear functions?
+The **linearity test** chooses $x$ and $y$ independently and uniformly, reads $f(x)$, $f(y)$ and $f(x + y)$, and rejects if $f(x) + f(y) \neq f(x + y)$. It accepts linear functions always. How often does it reject a function that is far from all linear functions?
 
 ## Fourier coefficients
 
@@ -34,7 +34,7 @@ Only the terms with $\alpha = \beta = \gamma$ remain. This is @eq:pcpg-cubes. No
 $$ 1 - 2\delta = \sum_\alpha \hat f(\alpha) \, \hat f(\alpha)^2 \leq \max_\alpha \hat f(\alpha) \cdot \sum_\alpha \hat f(\alpha)^2 = 1 - 2 \, \mathrm{dist}(f) . $$
 :::
 
-This is the [[blr-theorem|**Blum-Luby-Rubinfeld theorem**]]. The test comes from [@blumlubyrubinfeld1993], and the proof with Fourier coefficients from [@bellareetal1996]. It holds for every $f$. If the test rejects with probability at most $1$ in $20$, then one linear function agrees with $f$ on at least $95$ percent of the points, for each $k$.
+This is the **Blum-Luby-Rubinfeld theorem**. The test comes from [@blumlubyrubinfeld1993], and the proof with Fourier coefficients from [@bellareetal1996]. It holds for every $f$. If the test rejects with probability at most $1$ in $20$, then one linear function agrees with $f$ on at least $95$ percent of the points, for each $k$.
 
 In the program a table is a slice with $2^k$ bits, and a point $x$ is the number with the binary digits $x_1, x_2, \dots$, the lowest digit first. Then `x^y` is the sum of two points, and `OnesCount(alpha&x)&1` is $\alpha \cdot x$. The second function returns the integers $2^k \hat f(\alpha)$.
 
@@ -92,7 +92,7 @@ Let $\mathrm{dist}(f, \ell) \leq \eta$ for a linear function $\ell$. For each fi
 The points $z$ and $x + z$ are both uniform. So $f(z) \neq \ell(z)$ has probability at most $\eta$, and so has $f(x + z) \neq \ell(x + z)$. If neither happens, the sum is $\ell(x + z) + \ell(z) = \ell(x)$.
 :::
 
-The word "fixed" matters. A question at a uniform place finds a right value with probability $1 - \eta$ without any correction. But the next section asks at places of a special form, and there the table could be wrong each time.
+The word "fixed" matters. A question at a uniform place finds a right value with probability at least $1 - \eta$ without any correction. But the next section asks at places of a special form, and there the table could be wrong each time.
 
 ::: check chk:pcpg-linearity
 1. The test rejects $f$ for exactly one pair in four. What does the theorem say about the distance?

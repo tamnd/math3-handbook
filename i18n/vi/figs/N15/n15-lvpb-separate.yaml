@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-lvpb-separate.py in Vietnamese.
+'(a)~the choice of the cut-off': '(a)~cách chọn hàm cắt'
+'(b)~the weights': '(b)~các trọng'
+alt:
+  n15-lvpb-separate: "Hai đồ thị trên trục thực. Bên trái: một parabol âm trên đoạn đậm K từ -1 đến 1, với hai đường nằm ngang nét đứt ở các độ cao c/2 và c. Phía dưới, hàm chi tăng lên 1 ở gần điểm a = 2 rồi lại giảm xuống. Hai dải hẹp được tô đánh dấu nơi hàm này tăng và nơi hàm này giảm. Bên phải: hai đường cong trùng nhau ở phía trên K và ở gần K. Ở cả hai phía, đường cong với t = 3 cao hơn đường cong với t = 1. Tại a, cả hai đường cong đi xuống vô hạn."

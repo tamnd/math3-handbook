@@ -1,7 +1,7 @@
 ---
 title: "Độ sâu"
 source: content/D14-computational-complexity/06-circuits/07-ckts-depth.md
-source_hash: "8a3967b6"
+source_hash: "84bd275c"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,8 +15,8 @@ Cho đến nay một họ mạch có thể chứa bất cứ thứ gì, kể c�
 ::: definition def:ckts-nc (Các lớp NC và AC) {lean="none: Mathlib chưa có mạch Boole"}
 Một họ mạch $C_0, C_1, \dots$ là *đều theo không gian lôgarit* nếu một máy Turing tính được mã của $C_n$ từ $1^n$ trong không gian $O(\log n)$. Khi đó họ này có cỡ đa thức.
 
-1. Với $i \geq 1$, gọi $\mathrm{NC}^i$ là lớp các tập được quyết định bởi một họ mạch đều theo không gian lôgarit có độ sâu $O((\log n)^i)$. Hợp $\mathrm{NC} = \bigcup_{i \geq 1} \mathrm{NC}^i$ là [[nc-class|**lớp NC**]].
-2. Với $i \geq 0$, gọi $\mathrm{AC}^i$ là lớp ta nhận được nếu các cổng là $\neg$ và những cổng $\wedge$ và $\vee$ có số nút hữu hạn tùy ý, và độ sâu là $O((\log n)^i)$. Nói riêng, $\mathrm{AC}^0$ là [[ac-zero-class|**lớp AC⁰**]] gồm các tập có những mạch đều theo không gian lôgarit với độ sâu là hằng số và với các cổng như vậy.
+1. Với $i \geq 1$, gọi $\mathrm{NC}^i$ là lớp các tập được quyết định bởi một họ mạch đều theo không gian lôgarit có độ sâu $O((\log n)^i)$. Hợp $\mathrm{NC} = \bigcup_{i \geq 1} \mathrm{NC}^i$ là **lớp NC**.
+2. Với $i \geq 0$, gọi $\mathrm{AC}^i$ là lớp ta nhận được nếu các cổng là $\neg$ và những cổng $\wedge$ và $\vee$ có số nút hữu hạn tùy ý, và độ sâu là $O((\log n)^i)$. Nói riêng, $\mathrm{AC}^0$ là **lớp AC⁰** gồm các tập có những mạch đều theo không gian lôgarit với độ sâu là hằng số và với các cổng như vậy.
 :::
 
 Như trước đây, $\log n$ ở đây được hiểu là ít nhất bằng $1$.

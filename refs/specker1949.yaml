@@ -1,0 +1,12 @@
+key: specker1949
+type: article
+authors: [Ernst Specker]
+title: Nicht konstruktiv beweisbare Sätze der Analysis
+journal: Journal of Symbolic Logic
+volume: 14
+number: 3
+year: 1949
+pages: 145-158
+doi: 10.2307/2267043
+open: false
+note: Constructs a computable rising bounded sequence of rational numbers whose limit is not a computable real number.

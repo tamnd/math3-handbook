@@ -20,7 +20,7 @@ $M$ *accepts* $x$ if it halts in $q_{\mathrm{acc}}$. It *decides* a set $A \subs
 Later parts change one point each. In @sec:tihi-ntime and in Chapter 5 there are two transition functions, for guesses and for a coin. Chapter 3 counts the cells of the work tapes that the machine visits. In Chapter 4 a further tape holds questions to an oracle.
 
 ::: definition def:tihi-dtime (Deterministic time) {lean="none: Mathlib has only Turing.TM2ComputableInPolyTime, for functions"}
-Let $T \colon \mathbb{N} \to \mathbb{N}$ be a function with $T(n) \geq n + 1$. A machine runs *in time* $T$ if it halts on each input of each length $n$ after at most $T(n)$ steps. The [[multitape-time-class|**class DTIME**]]$(T)$ is the class of all sets $A$ for which there are a constant $c$ and a machine that decides $A$ in time $c \, T$.
+Let $T \colon \mathbb{N} \to \mathbb{N}$ be a function with $T(n) \geq n + 1$. A machine runs *in time* $T$ if it halts on each input of each length $n$ after at most $T(n)$ steps. The **class DTIME**$(T)$ is the class of all sets $A$ for which there are a constant $c$ and a machine that decides $A$ in time $c \, T$.
 :::
 
 The number of work tapes and the alphabet may depend on the set, but not on the input. The condition $T(n) \geq n + 1$ gives the machine the time to read its input and the blank after it. When a formula is smaller than $n + 1$, we mean $n + 1$. So $\mathrm{DTIME}(n)$ means $\mathrm{DTIME}(n + 1)$. In a bound, $\log m$ means at least $1$.
@@ -57,7 +57,7 @@ The definition of $\mathrm{DTIME}(T)$ has a factor $c$. If $T(n)$ grows faster t
 ::: theorem thm:tihi-speedup (Linear speedup) {lean="none: Mathlib does not count the steps of such machines"}
 Let $T(n) \geq n + 1$, and let $M$ decide a set $A$ in time $T$. For each real number $\varepsilon > 0$ there are a constant $c$ and a machine $M'$ that decides $A$ in at most
 $$ (1 + \varepsilon) \, n + \varepsilon \, T(n) + c $$ {#eq:tihi-speedup}
-steps. This is the [[linear-speedup-theorem|**linear speedup theorem**]].
+steps. This is the **linear speedup theorem**.
 :::
 
 The idea is in @fig:tihi-speedup. One cell of $M'$ holds a block of $m$ cells of $M$. In $m$ steps a head of $M$ visits only its own block and one of the two neighbors. So $M'$ reads three blocks, finds in its table what $M$ does in the next $m$ steps, and writes the result.

@@ -6,7 +6,7 @@ title: Graph non-isomorphism
 
 Graphs in this section are simple and have the vertices $1, \dots, n$ with $n \geq 1$. For a permutation $\pi$ of $\{1, \dots, n\}$ let $\pi(G)$ be the graph with the edges $\{\pi(u), \pi(v)\}$ for all edges $\{u, v\}$ of $G$. So $G \cong H$ if and only if $H = \pi(G)$ for some $\pi$.
 
-The [[graph-non-isomorphism-problem|**graph non-isomorphism problem**]] is the set $\mathrm{GNI}$ of all pairs $\langle G_0, G_1 \rangle$ of graphs that are not isomorphic. The set of the pairs of isomorphic graphs is $\mathrm{GI}$. It is in $\mathrm{NP}$, with a permutation as the certificate. So $\mathrm{GNI} \in \mathrm{coNP}$. (A word that is not a pair of graphs is in neither set, and a machine finds this out in polynomial time.)
+The **graph non-isomorphism problem** is the set $\mathrm{GNI}$ of all pairs $\langle G_0, G_1 \rangle$ of graphs that are not isomorphic. The set of the pairs of isomorphic graphs is $\mathrm{GI}$. It is in $\mathrm{NP}$, with a permutation as the certificate. So $\mathrm{GNI} \in \mathrm{coNP}$. (A word that is not a pair of graphs is in neither set, and a machine finds this out in polynomial time.)
 
 ::: theorem thm:ipsp-gni (Goldreich, Micali, Wigderson) {lean="none: Mathlib has isomorphisms of graphs, but no interactive proofs"}
 $\mathrm{GNI} \in \mathrm{IP}$. There is a verifier with at most two rounds that accepts each member with probability $1$ for some prover, and accepts each non-member with probability at most $\frac13$ for each prover.

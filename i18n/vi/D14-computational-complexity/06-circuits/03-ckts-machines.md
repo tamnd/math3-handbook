@@ -1,7 +1,7 @@
 ---
 title: "Từ máy đến mạch"
 source: content/D14-computational-complexity/06-circuits/03-ckts-machines.md
-source_hash: "bfe151a4"
+source_hash: "9b34a61a"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Theo @prop:ckts-closure, ta có thể lấy $\mathrm{SAT}$ làm tập này. Vớ
 ## Bài toán giá trị của mạch
 
 ::: definition def:ckts-cvp (Bài toán giá trị của mạch, P-đầy đủ) {lean="none: Mathlib chưa có mạch Boole và chưa có các lớp không gian"}
-[[circuit-value-problem|**Bài toán giá trị của mạch**]] $\mathrm{CVP}$ là tập tất cả các từ $\langle C, x \rangle$ sao cho $C$ là mã của một mạch với $|x|$ đầu vào và một đầu ra, và $C(x) = 1$. Một tập $B$ là [[p-complete-problem|**P-đầy đủ**]] nếu $B \in \mathrm{P}$ và $A \leq_{\ell} B$ với mỗi $A \in \mathrm{P}$.
+**Bài toán giá trị của mạch** $\mathrm{CVP}$ là tập tất cả các từ $\langle C, x \rangle$ sao cho $C$ là mã của một mạch với $|x|$ đầu vào và một đầu ra, và $C(x) = 1$. Một tập $B$ là **P-đầy đủ** nếu $B \in \mathrm{P}$ và $A \leq_{\ell} B$ với mỗi $A \in \mathrm{P}$.
 :::
 
 Các phép quy dẫn ở đây chạy trong không gian lôgarit (@def:spcx-log-reduction), vì nếu dùng $\leq_p$ thì mỗi tập trong $\mathrm{P}$ khác với $\emptyset$ và $\{0, 1\}^*$ đều sẽ là đầy đủ.
@@ -89,7 +89,7 @@ Nếu $x \in A$, thì ít nhất $\frac23$ số từ $r$ dẫn tới chấp nh�
 
 Các mạch trong điều kiện chỉ được có không quá $n$ cổng. Như vậy là đủ, vì ta có thể dùng một từ dài hơn từ mà $M$ cần.
 
-Những bộ sinh như vậy đến từ đâu? N. Nisan và A. Wigderson tìm ra rằng chỉ một hàm khó là đủ. Lấy $n$ tập con của tập các chữ cái của hạt giống, sao cho hai tập bất kỳ chỉ có ít chữ cái chung. Chữ cái thứ $i$ của $G_n(u)$ là giá trị của hàm khó tại các chữ cái của $u$ nằm trong tập con thứ $i$. Đó là [[nisan-wigderson-generator|**bộ sinh Nisan-Wigderson**]]. Chúng tôi phát biểu định lý mà không chứng minh [@nisanwigderson1994].
+Những bộ sinh như vậy đến từ đâu? N. Nisan và A. Wigderson tìm ra rằng chỉ một hàm khó là đủ. Lấy $n$ tập con của tập các chữ cái của hạt giống, sao cho hai tập bất kỳ chỉ có ít chữ cái chung. Chữ cái thứ $i$ của $G_n(u)$ là giá trị của hàm khó tại các chữ cái của $u$ nằm trong tập con thứ $i$. Đó là **bộ sinh Nisan-Wigderson**. Chúng tôi phát biểu định lý mà không chứng minh [@nisanwigderson1994].
 
 ::: theorem thm:ckts-nisan-wigderson (Nisan và Wigderson) {lean="none: chỉ phát biểu; Mathlib chưa có mạch Boole"}
 Cho $A \in \mathrm{E}$ và $\varepsilon > 0$. Giả sử với mọi $n$ đủ lớn, mỗi mạch với $n$ đầu vào và không quá $2^{\varepsilon n}$ cổng trả lời đúng câu hỏi “$x \in A$” cho không quá $\bigl( \frac12 + 2^{-\varepsilon n} \bigr) 2^n$ từ $x$ có độ dài $n$. Khi đó có một bộ sinh với các tính chất của @prop:ckts-generator. Vậy $\mathrm{BPP} = \mathrm{P}$.

@@ -1,7 +1,7 @@
 ---
 title: "Công thức có lượng từ"
 source: content/D14-computational-complexity/03-space-complexity/06-spcx-tqbf.md
-source_hash: "b3d3e61d"
+source_hash: "ac3dbb82"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 SAT hỏi một công thức có *một* phép gán tốt nào đó hay không. Trong mục này, các lượng từ có thể thay đổi: với mỗi giá trị của $x$ có một giá trị của $y$, và cứ thế tiếp tục. Bài toán mới khó ít nhất bằng mỗi bài toán trong $\mathrm{PSPACE}$.
 
 ::: definition def:spcx-tqbf (Công thức Boole có lượng từ) {lean="none: Mathlib chưa có những công thức như vậy"}
-Một [[quantified-boolean-formula|**công thức Boole có lượng từ**]] là một biểu thức $Q_1 x_1 \, Q_2 x_2 \dots Q_n x_n \; \varphi$. Ở đây $\varphi$ là một công thức mệnh đề có các biến nằm trong số $x_1, \dots, x_n$, và mỗi $Q_i$ là $\forall$ hoặc $\exists$. Các biến nhận các giá trị $0$ (sai) và $1$ (đúng). Vậy $\forall x \, \psi$ đúng nếu $\psi$ đúng với $x = 0$ và với $x = 1$, còn $\exists x \, \psi$ đúng nếu $\psi$ đúng với ít nhất một trong hai giá trị đó. Tập $\mathrm{TQBF}$ gồm mọi công thức Boole có lượng từ mà có giá trị đúng, được viết thành các từ.
+Một **công thức Boole có lượng từ** là một biểu thức $Q_1 x_1 \, Q_2 x_2 \dots Q_n x_n \; \varphi$. Ở đây $\varphi$ là một công thức mệnh đề có các biến nằm trong số $x_1, \dots, x_n$, và mỗi $Q_i$ là $\forall$ hoặc $\exists$. Các biến nhận các giá trị $0$ (sai) và $1$ (đúng). Vậy $\forall x \, \psi$ đúng nếu $\psi$ đúng với $x = 0$ và với $x = 1$, còn $\exists x \, \psi$ đúng nếu $\psi$ đúng với ít nhất một trong hai giá trị đó. Tập $\mathrm{TQBF}$ gồm mọi công thức Boole có lượng từ mà có giá trị đúng, được viết thành các từ.
 :::
 
 Thứ tự của các lượng từ là quan trọng. Công thức $\forall x \, \exists y \, (x \neq y)$ đúng: lấy $y = \neg x$. Công thức $\exists y \, \forall x \, (x \neq y)$ sai, vì một giá trị của $y$ không thể khác cả hai giá trị của $x$. Ở đây $x \neq y$ là cách viết gọn của $(x \vee y) \wedge (\neg x \vee \neg y)$.

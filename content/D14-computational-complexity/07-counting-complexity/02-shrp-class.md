@@ -5,7 +5,7 @@ title: Counting certificates
 A set in $\mathrm{NP}$ asks if there is a certificate. Now we ask for the number of certificates. We measure it with a polynomial and a set in $\mathrm{P}$, so all certificates for $x$ have one length.
 
 ::: definition def:shrp-class (The class #P) {lean="none: Mathlib has no class of counting functions"}
-The [[sharp-p-class|**class #P**]] is the set of all functions $f \colon \{0, 1\}^* \to \{0, 1, 2, \dots\}$ for which there are a polynomial $q$ and a set $B \in \mathrm{P}$ such that for all $x$
+The **class #P** is the set of all functions $f \colon \{0, 1\}^* \to \{0, 1, 2, \dots\}$ for which there are a polynomial $q$ and a set $B \in \mathrm{P}$ such that for all $x$
 $$ f(x) = \# \{ y \in \{0, 1\}^{q(|x|)} : \langle x, y \rangle \in B \} . $$
 We write $\mathrm{\#P}$ in formulas.
 :::
@@ -28,9 +28,9 @@ A word that is not the code of a formula, a matrix or a graph gets the value $0$
 ::: definition def:shrp-reductions (Parsimonious reduction, #P-complete) {lean="none: Mathlib has no reductions in polynomial time between functions"}
 Let $f, g \colon \{0, 1\}^* \to \{0, 1, 2, \dots\}$.
 
-1. A [[parsimonious-reduction|**parsimonious reduction**]] from $f$ to $g$ is a function $h$ that is computable in polynomial time and has $f(x) = g(h(x))$ for all $x$.
+1. A **parsimonious reduction** from $f$ to $g$ is a function $h$ that is computable in polynomial time and has $f(x) = g(h(x))$ for all $x$.
 2. A machine *with an oracle for* $g$ writes a word $z$ on its query tape, and in one step it gets $g(z)$ in binary. The class of the sets that such machines decide in polynomial time is $\mathrm{P}^g$. We put $\mathrm{P}^{\mathrm{\#P}} = \bigcup_{g \in \mathrm{\#P}} \mathrm{P}^g$.
-3. A function $g$ is *#P-hard* if a machine with an oracle for $g$ computes each $f \in \mathrm{\#P}$ in polynomial time. It is [[sharp-p-complete|**#P-complete**]] if also $g \in \mathrm{\#P}$.
+3. A function $g$ is *#P-hard* if a machine with an oracle for $g$ computes each $f \in \mathrm{\#P}$ in polynomial time. It is **#P-complete** if also $g \in \mathrm{\#P}$.
 :::
 
 For $g \in \mathrm{\#P}$ this oracle can be replaced by an oracle for a set: the set of the $\langle z, 1^i \rangle$ such that the binary digit number $i$ of $g(z)$ is $1$. So the notation agrees with @def:phie-relativized. Hardness is defined for functions with integer values too, with a letter for the sign.

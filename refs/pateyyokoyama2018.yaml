@@ -1,0 +1,11 @@
+key: pateyyokoyama2018
+type: article
+authors: [Ludovic Patey, Keita Yokoyama]
+title: The proof-theoretic strength of Ramsey's theorem for pairs and two colors
+journal: Advances in Mathematics
+volume: 330
+year: 2018
+pages: 1034-1070
+doi: 10.1016/j.aim.2018.03.035
+open: false
+note: Proves that the theorem of Ramsey for pairs and two colors adds no new sentence of the form "for all x there is a y" with a bounded formula over Σ₁ induction.

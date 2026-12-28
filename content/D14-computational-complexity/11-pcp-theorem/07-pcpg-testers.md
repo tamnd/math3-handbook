@@ -9,7 +9,7 @@ In the last section the verifier knew the system and wanted to know if a solutio
 The *relative distance* of two words of length $k$ is the part of the places at which they differ. Let $C$ be a circuit with $k \geq 1$ inputs. The word $a \in \{0, 1\}^k$ is *$\delta$-far* from $C$ if its relative distance to each word that $C$ accepts is at least $\delta$. If $C$ accepts no word, then each $a$ is $1$-far.
 
 ::: definition def:pcpg-tester (Assignment tester) {lean="none: Mathlib has no Boolean circuits"}
-Let $q \geq 1$ and $\rho > 0$. An [[assignment-tester|**assignment tester**]] with $q$ bits and the strength $\rho$ is an algorithm. From a circuit $C$ with $k \geq 1$ inputs it computes a length $N \geq 1$ and a list of $R \geq 1$ constraints. Each constraint has $q$ places in a word $(a, \pi)$ with $a \in \{0, 1\}^k$ and $\pi \in \{0, 1\}^N$, and a table of accepted answers. The word $\pi$ is the *added proof*. For each circuit $C$ and each $a \in \{0, 1\}^k$ the following holds.
+Let $q \geq 1$ and $\rho > 0$. An **assignment tester** with $q$ bits and the strength $\rho$ is an algorithm. From a circuit $C$ with $k \geq 1$ inputs it computes a length $N \geq 1$ and a list of $R \geq 1$ constraints. Each constraint has $q$ places in a word $(a, \pi)$ with $a \in \{0, 1\}^k$ and $\pi \in \{0, 1\}^N$, and a table of accepted answers. The word $\pi$ is the *added proof*. For each circuit $C$ and each $a \in \{0, 1\}^k$ the following holds.
 
 1. If $C(a) = 1$, then there is a $\pi$ such that $(a, \pi)$ satisfies all constraints.
 2. If $a$ is $\delta$-far from $C$ with $0 < \delta \leq 1$, then for *each* $\pi$ the word $(a, \pi)$ violates at least the part $\rho \, \delta$ of the constraints.

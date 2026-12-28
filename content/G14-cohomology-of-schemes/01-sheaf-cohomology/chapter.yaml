@@ -1,0 +1,5 @@
+title: Derived functor cohomology of sheaves
+budget: 33
+concepts: [extension-by-zero, injective-sheaf-of-modules, discontinuous-sections, grothendieck-vanishing-theorem, torsor-under-sheaf, higher-direct-image]
+figures: [g14-shfc-missing, g14-shfc-flasque, g14-shfc-sequence, g14-shfc-filtration, g14-shfc-induction, g14-shfc-torsor, g14-shfc-leray]
+sources: [serre1955, grothendieck1957, godement1958, hartshorne1977, stacksproject2026, mathlib2026]

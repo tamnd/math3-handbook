@@ -1,0 +1,13 @@
+key: buss1990
+type: incollection
+authors: [Samuel R. Buss]
+title: "Axiomatizations and conservation results for fragments of bounded arithmetic"
+booktitle: Logic and Computation
+series: Contemporary Mathematics
+volume: 106
+publisher: American Mathematical Society
+year: 1990
+pages: 57-84
+doi: 10.1090/conm/106/1057816
+open: false
+note: Shows that S with one more quantifier is conservative over T for the formulas of that class.

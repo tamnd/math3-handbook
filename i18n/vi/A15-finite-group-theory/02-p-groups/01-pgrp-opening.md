@@ -1,7 +1,7 @@
 ---
 title: "Có bao nhiêu nhóm?"
 source: content/A15-finite-group-theory/02-p-groups/01-pgrp-opening.md
-source_hash: "d8fe3790"
+source_hash: "e4cb9350"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Vậy ta cần những bất biến nhìn thấy phép nhân. Chương này có 
 
 ## Những gì mọi p-nhóm đều có
 
-A3 đã chứng minh rằng một $p$-nhóm $P \ne 1$ có tâm $Z(P) \ne 1$, và nó là một [[nilpotent group|nhóm lũy linh]]. Bổ đề sau gom lại những hệ quả mà ta dùng thường xuyên.
+A3 đã chứng minh rằng một $p$-nhóm $P \ne 1$ có tâm $Z(P) \ne 1$, và nó là một [[nilpotent-group|nhóm lũy linh]]. Bổ đề sau gom lại những hệ quả mà ta dùng thường xuyên.
 
 ::: lemma lem:pgrp-basic (Các sự kiện đầu tiên về p-nhóm) {lean="none: Mathlib có một số phần, và liên kết chưa được tạo"}
 Cho $P$ là một $p$-nhóm, và cho $N \trianglelefteq P$ có cấp $p^a$ với $a \ge 1$.

@@ -1,7 +1,7 @@
 ---
 title: "Vượt ra ngoài hệ phân cấp?"
 source: content/D14-computational-complexity/08-quantum/08-bqpc-beyond.md
-source_hash: "cf9d969e"
+source_hash: "7898b3d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bài báo của P. W. Shor [@shor1997] cho một thuật toán lượng tử có
 
 ## Tương quan Fourier của hai hàm
 
-Với bài toán Simon, một máy $\mathrm{NP}$ có thể đoán hai từ có cùng giá trị. Ta muốn một bài toán mà ở đó cả các phép đoán cũng không giúp được. Cho $f, g : \{0, 1\}^n \to \{1, -1\}$ là hai hàm. [[forrelation|**Tương quan Fourier**]] (forrelation) của chúng là số
+Với bài toán Simon, một máy $\mathrm{NP}$ có thể đoán hai từ có cùng giá trị. Ta muốn một bài toán mà ở đó cả các phép đoán cũng không giúp được. Cho $f, g : \{0, 1\}^n \to \{1, -1\}$ là hai hàm. **Tương quan Fourier** (forrelation) của chúng là số
 $$ \Phi(f, g) = 2^{-3n/2} \sum_{x, y \in \{0, 1\}^n} f(x) \, (-1)^{x \cdot y} \, g(y) . $$ {#eq:bqpc-forrelation}
 Số này so sánh $g$ với hàm mà ta có từ $f$ bằng các cổng Hadamard trên mọi qubit. Tổng có $4^n$ số hạng.
 

@@ -1,0 +1,3 @@
+# The alt text of figs/N15/n15-berg-annulus.py in Vietnamese.
+alt:
+  n15-berg-annulus: "Một biểu đồ với |z| từ 0 đến 1. Đường cong liền đi xuống rất dốc ở bên cạnh một đường thẳng đứng chấm chấm tại 0.1, có điểm thấp nhất ở gần giữa và đi lên rất dốc ở gần 1. Đường cong nét đứt bắt đầu từ một giá trị nhỏ tại 0 và đi lên. Đường cong này luôn ở dưới đường cong liền và đến gần đường cong liền ở bên phải."

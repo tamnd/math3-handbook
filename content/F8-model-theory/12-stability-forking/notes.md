@@ -8,7 +8,7 @@ Shelah studied stable theories in a paper of 1969 [@shelah1969] and single formu
 
 Kim showed in 1998 that forking and dividing are the same in simple theories, and that forking is symmetric and transitive there [@kim1998]. The theorem of Kim and Pillay is in a paper of 1997 [@kimpillay1997]. In 1992 Laskowski connected the independence property with the classes of Vapnik and Chervonenkis [@laskowski1992].
 
-Stability also reached finite combinatorics. Hrushovski used its ideas for subsets of groups with small doubling [@hrushovski2012]. Breuillard, Green and Tao then described approximate groups [@breuillardgreentao2012]. After the regularity lemma of Malliaris and Shelah [@malliarisshelah2014], Chernikov and Starchenko proved one for distal structures, a class without the independence property [@chernikovstarchenko2018].
+Stability also reached finite combinatorics. Hrushovski used its ideas for subsets of small doubling in groups [@hrushovski2012]. Breuillard, Green and Tao then described approximate groups [@breuillardgreentao2012]. After the regularity lemma of Malliaris and Shelah [@malliarisshelah2014], Chernikov and Starchenko proved one for distal structures, a class without the independence property [@chernikovstarchenko2018].
 
 The library Mathlib has the VC dimension as `Finset.vcDim`, the bound for the opposite family as `Finset.vcDim_dualFamily_le`, and the lemma of Szemerédi as `szemeredi_regularity` [@mathlib2026].
 

@@ -1,7 +1,7 @@
 ---
 title: "Tập Siegel"
 source: content/G12-lie-groups/12-lattices/04-mahl-siegel.md
-source_hash: "0f79b6b4"
+source_hash: "e1970da4"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Với $n = 2$, ta biết một tập gặp hầu mọi quỹ đạo một lần, sai khác dấu. Với $n$ lớn hơn, một tập như vậy rất phức tạp. Để có thể tích hữu hạn, ta cần ít hơn: một tập có độ đo hữu hạn gặp mọi quỹ đạo ít nhất một lần. Theo @lem:mahl-count, như vậy là đủ.
 
 ::: definition def:mahl-siegel-set (Tập Siegel)
-[[siegel-set|**Tập Siegel**]] của $SL(n, \mathbb{R})$ là tập $\mathfrak{S}$ gồm các tích $g = kan$ với $k \in K$, $a \in A$, $n \in N$ và
+**Tập Siegel** của $SL(n, \mathbb{R})$ là tập $\mathfrak{S}$ gồm các tích $g = kan$ với $k \in K$, $a \in A$, $n \in N$ và
 $$ \frac{a_i}{a_{i + 1}} \le \frac{2}{\sqrt3} \quad (1 \le i < n) , \qquad |n_{ij}| \le \frac12 \quad (i < j) . $$ {#eq:mahl-siegel-set}
 :::
 

@@ -10,7 +10,7 @@ $$ \sum_{q \le Q} \ \max_{y \le x} \ \max_{\gcd(a, q) = 1} \Big| \psi(y; q, a) -
 The constant depends only on $A$, and this proof gives no way to compute it.
 :::
 
-This is the [[bombieri-vinogradov-theorem|**Bombieri-Vinogradov theorem**]]. It reaches the same $Q$ as the generalized Riemann hypothesis, up to the power of the logarithm.
+This is the **Bombieri-Vinogradov theorem**. It reaches the same $Q$ as the generalized Riemann hypothesis, up to the power of the logarithm.
 
 ::: proof
 Let $L = \log x$, $R_1 = L^{A + 5}$ and $1 \le Q \le \sqrt x \, L^{-B}$. The left side is the sum of $E^*(x, q)$. We start from @eq:anbv-collected and bound the inner sums there by the third part of @lem:anbv-phi-sum, which is at most $\frac{C(1 + L)}{\varphi(r)}$. There are three contributions.

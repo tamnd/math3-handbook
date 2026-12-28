@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.31pt" height="93.56pt" viewBox="0 0 355.31 93.56">
 <!-- figure f8-stbl-independence from figs/F8/f8-stbl-independence.py, function independence; fig:stbl-independence -->
-<metadata id="m3-figure">{"name": "f8-stbl-independence", "source": "figs/F8/f8-stbl-independence.py", "function": "independence", "labels": ["fig:stbl-independence"], "sha256": "4a544c4c1519fe0cc670c28d3ee372b00a5c7bbf051a3a40a548a9f0e7560709", "alt": "On the left a rectangle made of two squares. The lower corners are M, N and N with B, the upper corners are the same sets with a. On the right a square with the corners k, k(a), k(b) and k(a,b). Its two vertical edges carry the number 2 and its two horizontal edges the number 3."}</metadata>
+<metadata id="m3-figure">{"name": "f8-stbl-independence", "source": "figs/F8/f8-stbl-independence.py", "function": "independence", "labels": ["fig:stbl-independence"], "sha256": "c6981172993dac09dbb2b6e5d9765f97c2e0924428e3be2874b3f864d8d16383", "alt": "On the left a rectangle made of two smaller rectangles. The lower corners are M, N and N with B, the upper corners are the same sets with a. On the right a rectangle with the corners k, k(a), k(b) and k(a,b). Its two vertical edges carry the number 2 and its two horizontal edges the number 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

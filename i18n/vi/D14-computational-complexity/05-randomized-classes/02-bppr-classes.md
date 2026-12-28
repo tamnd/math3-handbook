@@ -1,7 +1,7 @@
 ---
 title: "Các máy tung đồng xu"
 source: content/D14-computational-complexity/05-randomized-classes/02-bppr-classes.md
-source_hash: "c2a0ead9"
+source_hash: "fb6054f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Một máy không tất định có hai hàm chuyển, và ở mỗi bước máy có thể dùng hàm nào trong hai hàm cũng được (@def:tihi-ntime). Bây giờ một đồng xu sẽ chọn. Máy vẫn như cũ, nhưng ta đếm các nhánh chấp nhận theo một cách mới.
 
 ::: definition def:bppr-machine (Máy xác suất) {lean="none: Mathlib chưa có các máy tung đồng xu"}
-Một [[probabilistic-turing-machine|**máy Turing xác suất**]] là một máy có hai hàm chuyển $\delta_0$ và $\delta_1$. Trước bước $i$, máy tung một đồng xu cân đối với kết quả $r_i \in \{0, 1\}$, rồi dùng $\delta_{r_i}$. Các lần tung là độc lập. Máy *chạy trong thời gian đa thức* nếu có một đa thức $p$ sao cho với mỗi đầu vào $x$ và mỗi dãy kết quả tung, máy dừng sau không quá $p(|x|)$ bước.
+Một **máy Turing xác suất** là một máy có hai hàm chuyển $\delta_0$ và $\delta_1$. Trước bước $i$, máy tung một đồng xu cân đối với kết quả $r_i \in \{0, 1\}$, rồi dùng $\delta_{r_i}$. Các lần tung là độc lập. Máy *chạy trong thời gian đa thức* nếu có một đa thức $p$ sao cho với mỗi đầu vào $x$ và mỗi dãy kết quả tung, máy dừng sau không quá $p(|x|)$ bước.
 
 Với một máy $M$ như vậy, một đầu vào $x$ có độ dài $n$ và một từ $r \in \{0, 1\}^{p(n)}$, gọi $M(x, r)$ là câu trả lời của $M$ trên $x$ khi các kết quả tung là $r$. Nếu $M$ dừng sớm hơn, máy không dùng phần còn lại của $r$. Ta đặt
 $$ \Pr[M(x) \text{ chấp nhận}] = \frac{\bigl| \{ r \in \{0, 1\}^{p(n)} : M(x, r) \text{ chấp nhận} \} \bigr|}{2^{p(n)}} . $$ {#eq:bppr-count}
@@ -30,10 +30,10 @@ Một máy có sai số quyết định một tập theo nghĩa nào? Có nhiề
 ::: definition def:bppr-classes (Các lớp ngẫu nhiên hóa) {lean="none: Mathlib chưa có các lớp định nghĩa bằng đồng xu"}
 Cho $A \subseteq \{0, 1\}^*$. Trong mỗi trường hợp dưới đây, $M$ là một máy xác suất chạy trong thời gian đa thức, và điều kiện phải đúng với *mọi* đầu vào $x$.
 
-1. Tập $A$ thuộc [[complexity-class-rp|**lớp RP**]] nếu có một máy $M$ với $\Pr[M(x) \text{ chấp nhận}] \geq \frac12$ khi $x \in A$, và $\Pr[M(x) \text{ chấp nhận}] = 0$ khi $x \notin A$. Lớp $\mathrm{coRP}$ gồm các phần bù của những tập trong $\mathrm{RP}$.
-2. Tập $A$ thuộc [[complexity-class-bpp|**lớp BPP**]] nếu có một máy $M$ với $\Pr[M(x) \text{ chấp nhận}] \geq \frac23$ khi $x \in A$, và $\Pr[M(x) \text{ chấp nhận}] \leq \frac13$ khi $x \notin A$.
-3. Tập $A$ thuộc [[complexity-class-zpp|**lớp ZPP**]] nếu có một máy $M$ có thêm một trạng thái dừng thứ ba, ứng với câu trả lời “?”, và có hai tính chất sau. Máy không bao giờ bác bỏ một từ $x \in A$, và không bao giờ chấp nhận một từ $x \notin A$. Máy trả lời “?” với xác suất không vượt quá $\frac12$.
-4. Tập $A$ thuộc [[complexity-class-pp|**lớp PP**]] nếu có một máy $M$ sao cho $x \in A$ khi và chỉ khi $\Pr[M(x) \text{ chấp nhận}] > \frac12$.
+1. Tập $A$ thuộc **lớp RP** nếu có một máy $M$ với $\Pr[M(x) \text{ chấp nhận}] \geq \frac12$ khi $x \in A$, và $\Pr[M(x) \text{ chấp nhận}] = 0$ khi $x \notin A$. Lớp $\mathrm{coRP}$ gồm các phần bù của những tập trong $\mathrm{RP}$.
+2. Tập $A$ thuộc **lớp BPP** nếu có một máy $M$ với $\Pr[M(x) \text{ chấp nhận}] \geq \frac23$ khi $x \in A$, và $\Pr[M(x) \text{ chấp nhận}] \leq \frac13$ khi $x \notin A$.
+3. Tập $A$ thuộc **lớp ZPP** nếu có một máy $M$ có thêm một trạng thái dừng thứ ba, ứng với câu trả lời “?”, và có hai tính chất sau. Máy không bao giờ bác bỏ một từ $x \in A$, và không bao giờ chấp nhận một từ $x \notin A$. Máy trả lời “?” với xác suất không vượt quá $\frac12$.
+4. Tập $A$ thuộc **lớp PP** nếu có một máy $M$ sao cho $x \in A$ khi và chỉ khi $\Pr[M(x) \text{ chấp nhận}] > \frac12$.
 :::
 
 Các chữ cái viết tắt cho các từ tiếng Anh *randomized*, nghĩa là ngẫu nhiên hóa (R), *bounded error, probabilistic*, nghĩa là xác suất với sai số bị chặn (BP), *zero error, probabilistic*, nghĩa là xác suất với sai số không (ZP), và *polynomial time*, nghĩa là thời gian đa thức (chữ P cuối cùng). Các lớp này có nguồn gốc từ bài báo của J. Gill [@gill1977]. @fig:bppr-errors cho thấy các điều kiện.

@@ -1,7 +1,7 @@
 ---
 title: "Đếm mà không cần dấu"
 source: content/D14-computational-complexity/03-space-complexity/05-spcx-counting.md
-source_hash: "14d4357a"
+source_hash: "49fe3e40"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,14 +11,14 @@ Một máy không tất định có thể xác nhận rằng một đường đi
 N. Immerman và R. Szelepcsényi đã tìm ra câu trả lời vào năm 1987, độc lập với nhau [@immerman1988; @szelepcsenyi1988]. Chỉ cần biết *số* đỉnh mà $s$ đi tới được là đủ. Nếu máy đã xác nhận được chừng ấy đỉnh khác nhau thì không còn đỉnh nào khác.
 
 ::: theorem thm:spcx-immerman-szelepcsenyi (Immerman và Szelepcsényi) {lean="none: Mathlib chưa có các lớp không gian"}
-Cho $S$ là một hàm dựng được theo không gian với $S(n) \geq \log n$. Nếu $A \in \mathrm{NSPACE}(S)$ thì phần bù $\{0, 1\}^* \setminus A$ cũng thuộc $\mathrm{NSPACE}(S)$. Nói riêng, phần bù của mỗi tập trong $\mathrm{NL}$ thuộc $\mathrm{NL}$. Đây là [[immerman-szelepcsenyi-theorem|**định lý Immerman-Szelepcsényi**]].
+Cho $S$ là một hàm dựng được theo không gian với $S(n) \geq \log n$. Nếu $A \in \mathrm{NSPACE}(S)$ thì phần bù $\{0, 1\}^* \setminus A$ cũng thuộc $\mathrm{NSPACE}(S)$. Nói riêng, phần bù của mỗi tập trong $\mathrm{NL}$ thuộc $\mathrm{NL}$. Đây là **định lý Immerman-Szelepcsényi**.
 :::
 
 Ta viết $\mathrm{coNSPACE}(S)$ cho lớp các phần bù của các tập trong $\mathrm{NSPACE}(S)$, và $\mathrm{coNL}$ cho $\mathrm{coNSPACE}(\log n)$. Vậy định lý nói rằng $\mathrm{NSPACE}(S) = \mathrm{coNSPACE}(S)$ và $\mathrm{NL} = \mathrm{coNL}$.
 
 ## Số đỉnh của các tầng
 
-Cho $G$ là một đồ thị có $V$ đỉnh và cho $s$ là một trong các đỉnh đó. Gọi $R_i$ là tập các đỉnh mà từ $s$ có một đường đi với không quá $i$ cạnh dẫn tới, và đặt $r_i = |R_i|$. Khi đó $r_0 = 1$, và $R_{V-1}$ chứa mọi đỉnh mà $s$ đi tới được. Phương pháp tìm $r_1$ từ $r_0$, rồi tìm $r_2$ từ $r_1$, và cứ thế tiếp tục. Đây là [[inductive-counting|**phép đếm quy nạp**]].
+Cho $G$ là một đồ thị có $V$ đỉnh và cho $s$ là một trong các đỉnh đó. Gọi $R_i$ là tập các đỉnh mà từ $s$ có một đường đi với không quá $i$ cạnh dẫn tới, và đặt $r_i = |R_i|$. Khi đó $r_0 = 1$, và $R_{V-1}$ chứa mọi đỉnh mà $s$ đi tới được. Phương pháp tìm $r_1$ từ $r_0$, rồi tìm $r_2$ từ $r_1$, và cứ thế tiếp tục. Đây là **phép đếm quy nạp**.
 
 Nói rằng một máy không tất định tính một số nghĩa là gì? Một số nhánh có thể đoán sai. Ta yêu cầu như sau: mỗi nhánh hoặc kết thúc với số đúng, hoặc nhận ra một phép đoán sai và *bỏ cuộc*. Có ít nhất một nhánh không bỏ cuộc.
 

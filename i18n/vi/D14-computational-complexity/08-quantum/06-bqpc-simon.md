@@ -1,7 +1,7 @@
 ---
 title: "Bài toán Simon"
 source: content/D14-computational-complexity/08-quantum/06-bqpc-simon.md
-source_hash: "f9c4f35b"
+source_hash: "5507c5d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Bây giờ ta đưa ra một bài toán mà ở đó các dấu thắng. Đầu 
 ## Các câu hỏi
 
 ::: definition def:bqpc-query (Câu hỏi lượng tử) {lean="none: Mathlib chưa có mạch lượng tử"}
-Cho $f : \{0, 1\}^n \to \{0, 1\}^l$. Một [[quantum-query|**câu hỏi lượng tử**]], hay *câu hỏi*, đến $f$ là cổng $\lvert x \rangle \lvert y \rangle \mapsto \lvert x \rangle \lvert y \oplus f(x) \rangle$ trên $n + l$ qubit. Với một tập $A \subseteq \{0, 1\}^*$ và $k \geq 0$, một câu hỏi đến $A$ là cổng $\lvert u \rangle \lvert b \rangle \mapsto \lvert u \rangle \lvert b \oplus A(u) \rangle$ trên $k + 1$ qubit, với $u \in \{0, 1\}^k$, trong đó $A(u) = 1$ nếu $u \in A$ và $A(u) = 0$ nếu không.
+Cho $f : \{0, 1\}^n \to \{0, 1\}^l$. Một **câu hỏi lượng tử**, hay *câu hỏi*, đến $f$ là cổng $\lvert x \rangle \lvert y \rangle \mapsto \lvert x \rangle \lvert y \oplus f(x) \rangle$ trên $n + l$ qubit. Với một tập $A \subseteq \{0, 1\}^*$ và $k \geq 0$, một câu hỏi đến $A$ là cổng $\lvert u \rangle \lvert b \rangle \mapsto \lvert u \rangle \lvert b \oplus A(u) \rangle$ trên $k + 1$ qubit, với $u \in \{0, 1\}^k$, trong đó $A(u) = 1$ nếu $u \in A$ và $A(u) = 0$ nếu không.
 
 Lớp $\mathrm{BQP}^A$ được định nghĩa như trong @def:bqpc-bqp, nhưng các mạch có thể chứa thêm các câu hỏi đến $A$. Máy viết ra các mạch không có lời sấm.
 :::
@@ -23,7 +23,7 @@ $$ \lvert x \rangle \mapsto 2^{-n/2} \sum_{y \in \{0, 1\}^n} (-1)^{x \cdot y} \l
 
 ## Một vòng
 
-Trong [[simon-problem|**bài toán Simon**]], có một từ $s \in \{0, 1\}^n$ và một hàm $f : \{0, 1\}^n \to \{0, 1\}^n$ với *lời hứa* rằng với mọi $x, x'$
+Trong **bài toán Simon**, có một từ $s \in \{0, 1\}^n$ và một hàm $f : \{0, 1\}^n \to \{0, 1\}^n$ với *lời hứa* rằng với mọi $x, x'$
 $$ f(x) = f(x') \quad \text{khi và chỉ khi} \quad x' = x \ \text{ hoặc } \ x' = x \oplus s . $$ {#eq:bqpc-promise}
 Ta có thể hỏi $f$, và ta muốn tìm $s$. Với $s = 0^n$, hàm là một hoán vị của các từ. Với $s \neq 0^n$, hàm nhận mỗi giá trị của nó đúng hai lần.
 

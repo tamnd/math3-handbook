@@ -5049,6 +5049,11 @@ Words that need a choice:
 | ways around (a barrier) | những con đường vòng |
 | generator; seed; adversary; distinguisher (Section 9.9, the GGM tree) | bộ sinh; hạt giống; kẻ tấn công; bộ phân biệt, as in C9 |
 | parity (the function); accepting path (of a machine with at most one); coset | hàm chẵn lẻ; nhánh chấp nhận, as in Chapter 4; lớp kề |
+| conversation; honest prover; prover that cheats | cuộc trao đổi; bên chứng minh trung thực; bên chứng minh gian dối |
+| popular letter; idle step; polylogarithmic | chữ cái phổ biến; bước nghỉ; đa lôgarit |
+| local test; local decoding; spoiled variable | phép kiểm tra cục bộ; giải mã cục bộ; biến hỏng |
+| tour (travelling salesman); closed walk; terminal | lộ trình; hành trình khép kín; đỉnh đầu cuối |
+| semidefinite program; 2-to-2 game | bài toán quy hoạch nửa xác định; trò chơi hai đối hai |
 
 Terms that the plan homes, by chapter:
 
@@ -5776,6 +5781,8 @@ Words that need a choice:
 | rim (of a disc); wedge; dielectric layer | vành đĩa; góc nhị diện; lớp điện môi |
 | leveled error; alternation (the points, the property) | sai số san bằng; bộ điểm luân phiên, sự luân phiên |
 | defect; barycentric formula; best in the mean; linkage | số khuyết; công thức trọng tâm; xấp xỉ trung bình tốt nhất; cơ cấu thanh truyền |
+| essential supremum; converse theorem of Bernstein; saturation with the order $\varphi_n$ | cận trên đúng cốt yếu; định lý đảo của Bernstein; bão hòa với bậc $\varphi_n$ |
+| blocks; pieces; Steklov mean; function with a bounded spectrum; extrapolation | khối; mảnh; trung bình Steklov; hàm có phổ bị chặn; phép ngoại suy |
 
 Terms that the plan homes, by chapter:
 
@@ -6518,6 +6525,12 @@ Words that need a choice:
 | to stretch (a sequence of indiscernibles); careful extension; constructed set | kéo dãn; mở rộng cẩn thận; tập được dựng |
 | division ring; incidence relation; full model; threshold | vành chia; quan hệ liên thuộc; mô hình đầy; ngưỡng |
 | abstract elementary class; copy (of a tuple, a pair or a chain) | lớp sơ cấp trừu tượng; bản sao |
+| to shatter (a set); neighbor (of a vertex); half graph | phá vỡ hoàn toàn; đỉnh kề; nửa đồ thị |
+| staircase (in a picture); small doubling | hình bậc thang; hệ số nhân đôi nhỏ |
+| normality (of forking); distal structure | tính chuẩn tắc; cấu trúc distal |
+| restricted analytic function; algebraic part (of a set) | hàm giải tích hạn chế; phần đại số |
+| cylindrical algebraic decomposition; sample point | phân hoạch đại số hình trụ; điểm mẫu |
+| open core; refinement (of a cell decomposition) | lõi mở; phép làm mịn |
 
 Terms that the plan homes, by chapter:
 
@@ -6762,6 +6775,23 @@ Words that need a choice:
 | level of a type; bar recursion; metastability; proof mining | bậc của một kiểu; đệ quy thanh; tính giả ổn định; khai thác chứng minh |
 | disjunction property; existence property; thesis of Church; open assumption | tính chất tuyển; tính chất tồn tại; luận đề Church; giả thiết mở |
 | intensional; weakly extensional (theory) | có tính nội hàm; có tính ngoại diên yếu. The scheme of comprehension stays tiên đề nội hàm |
+| bounded quantifier, unbounded quantifier; alternating quantifiers | lượng từ bị chặn, lượng từ không bị chặn; các lượng từ luân phiên nhau |
+| the cut stays (it is not free); every other cut goes away | phép cắt ở lại; mọi phép cắt khác đều khử được |
+| truth formula; a formula defines a function in a theory | công thức chân lý; công thức định nghĩa một hàm trong một lý thuyết |
+| pigeonhole principle; remainder; common divisor | nguyên lý Dirichlet; số dư; ước chung |
+| length of a number; zeros in front | độ dài của một số; các chữ số 0 ở đầu |
+| basic function; to cut off a value, cut-off | hàm cơ sở; cắt giá trị, phép cắt giá trị (khác với phép cắt của phép suy dẫn) |
+| base theory; ordinary induction | lý thuyết nền; quy nạp thông thường |
+| polynomial hierarchy; the hierarchy collapses; oracle | hệ phân cấp đa thức; hệ phân cấp sụp đổ; lời sấm |
+| extended resolution; extended Frege system | phép hợp giải mở rộng; hệ Frege mở rộng |
+| integer square root; carry | căn bậc hai nguyên; số nhớ |
+| rising sequence (never falls); bounded rising sequence | dãy không giảm; dãy không giảm bị chặn trên |
+| true numbers; strange numbers (of a model) | số chuẩn; số không chuẩn |
+| tree of zeros and ones; dead end; just outside the tree | cây 0-1; ngõ cụt; ngay bên ngoài cây |
+| gap (between two thirds of an interval) | khe hở |
+| equivalent over RCA₀ | tương đương trên RCA₀ |
+| arithmetical transfinite recursion | đệ quy siêu hạn số học |
+| divisible part of a group | phần chia được của một nhóm |
 
 Terms that the plan homes, by chapter:
 
@@ -6785,7 +6815,7 @@ Terms that the plan homes, by chapter:
 | 9 | bounded arithmetic; Parikh's theorem; smash function | số học bị chặn; định lý Parikh; hàm thăng |
 | 9 | bounded recursion on notation; polynomial induction | đệ quy bị chặn theo ký hiệu; quy nạp đa thức |
 | 10 | second-order arithmetic; recursive comprehension; arithmetical comprehension | số học bậc hai; tiên đề nội hàm đệ quy; tiên đề nội hàm số học |
-| 10 | ω-model; Turing ideal; weak Kőnig lemma; low basis theorem; reverse mathematics | ω-mô hình; iđêan Turing; bổ đề Kőnig yếu; định lý cơ sở bậc thấp; toán học đảo ngược |
+| 10 | ω-model; Turing ideal; weak König's lemma; low set; low basis theorem; reverse mathematics | ω-mô hình; iđêan Turing; bổ đề König yếu; tập bậc thấp; định lý cơ sở bậc thấp; toán học đảo ngược |
 | 11 | Veblen function; Γ₀; well-ordering principle for an ordinal function | hàm Veblen; Γ₀; nguyên lý thứ tự tốt cho một hàm số thứ tự |
 | 11 | ramified analysis; predicativity; well-quasi-order; Kruskal's tree theorem | giải tích phân tầng; tính vị từ; tựa thứ tự tốt; định lý cây Kruskal |
 | 12 | inductive definition; theory of one inductive definition; accessible part | định nghĩa quy nạp; lý thuyết một định nghĩa quy nạp; phần đạt tới được |
@@ -6916,11 +6946,21 @@ Words that need a choice:
 | spherical shell; compact support; gluing of two solutions | vỏ cầu; giá compact; dán hai nghiệm |
 | cusp of a curve; corner at a cusp; sheet over the base | điểm lùi của đường cong; mũi nhọn; tờ |
 | cone; discriminant; proper map | nón; biệt thức; ánh xạ riêng |
-| compact exhaustion; affine function; spherical shell; slit disc; chronicle | phép vét cạn bằng các bao; hàm affine; vỏ cầu; đĩa bị rạch; bài biên niên sử |
+| compact exhaustion; affine function; spherical shell; slit disc; chronicle | phép vét cạn bằng các bao; hàm afin; vỏ cầu; đĩa bị rạch; bài biên niên sử |
 | exhaustion function (of a domain); weakly pseudoconvex point; worm domain | hàm vét cạn; điểm giả lồi yếu; miền hình con sâu |
 | continuous family of discs; signed distance to the boundary | họ liên tục các đĩa; khoảng cách có dấu đến biên |
 | direct image of a sheaf; support and annihilator of a coherent sheaf; Koszul complex | ảnh trực tiếp của bó; giá và linh hóa tử của bó mạch lạc; phức Koszul |
 | diagonal sequence; power iteration; cross term, curvature term | dãy đường chéo; phép lặp lũy thừa; số hạng hỗn hợp, số hạng độ cong |
+| colimit; derived limit; flasque sheaf | đối giới hạn; giới hạn dẫn xuất; bó nhão |
+| slice (of a set or a box); obstruction | mặt cắt; trở ngại |
+| Oka manifold; contractible space | đa tạp Oka; không gian co rút được |
+| transformation rule (of the Bergman kernel); invariant metric | quy tắc biến đổi; mêtric bất biến |
+| complete orthonormal system | hệ trực chuẩn đầy đủ |
+| punctured disc; best constant; strong openness property | đĩa thủng; hằng số tốt nhất; tính mở mạnh |
+| overlap (of two sets of a cover); cocycle; pullback of a form | phần giao; đối chu trình; phép kéo lùi |
+| winding number; solvable with continuous functions; symbol of an operator | số vòng quay; giải được bằng các hàm liên tục; biểu trưng của toán tử |
+| pole of a weight (a point where it is −∞) | cực điểm của trọng, the same word as for a function |
+| Lebesgue's covering lemma; Lagrange's identity; weighted least squares | bổ đề phủ Lebesgue; đồng nhất thức Lagrange; bình phương tối thiểu có trọng số |
 
 Terms that the plan homes, by chapter:
 
@@ -6959,3 +6999,95 @@ Terms that the plan homes, by chapter:
 | 12 | Lelong number; multiplier ideal sheaf; Demailly's approximation; Siu's semicontinuity theorem | số Lelong; bó iđêan nhân tử; xấp xỉ Demailly; định lý nửa liên tục Siu |
 
 Volumes named in the front and back matter: the titles of N5, N7, N9, N20, G4, G6, G13, A7 and A10 are those of their Vietnamese pages. G14, G15, G29 and N50 are planned volumes: G14 Đối đồng điều của lược đồ; G15 Hình học phức; G29 Kỳ dị; N50 Lý thuyết đa thế vị và phương trình Monge-Ampère phức.
+
+### 5.52 Cohomology of schemes (G14)
+
+These words were decided from the plan (docs/plan/89_g14.md) and compared with the registry and with the Vietnamese pages of G13, A10, A7, G7 and G6. They hold for the whole volume. The words of those volumes stay: lược đồ (scheme), bó mạch lạc (coherent sheaf), bó tựa mạch lạc (quasi-coherent sheaf), bó khả nghịch (invertible sheaf), bó xoắn Serre (twisting sheaf), bó khả nghịch dồi dào (ample invertible sheaf), bó đối pháp (conormal sheaf), cấu xạ phẳng (flat morphism), phép nổ (blow-up), ước ngoại lệ (exceptional divisor), đối đồng điều của bó (sheaf cohomology), bó nhão (flasque sheaf), dịch chuyển số chiều (dimension shifting), dãy phổ (spectral sequence), giống (genus), thặng dư (residue) and lớp cản trở (obstruction class). When a chapter makes a word a registry concept, the registry term rules. The title of the volume is Đối đồng điều của lược đồ.
+
+These words have no firm source and wait for a native reader (#2560): dévissage, regularity in the sense of Castelnuovo and Mumford, dualizing sheaf, splitting type, seesaw theorem, semicontinuity, theorem on formal functions, Snapper polynomial, Gotzmann number, irregularity of a surface, liftable scheme, rational equivalence, fundamental cycle, deformation to the normal cone and Gysin homomorphism. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| cohomology; cohomology group in degree i | đối đồng điều; nhóm đối đồng điều bậc i |
+| stalk; fiber of a morphism; fiber of a sheaf at a point | thớ của bó; thớ; thớ thặng dư, as in G13 |
+| section; global section; generated by its sections | lát cắt; lát cắt toàn cục; sinh bởi các lát cắt toàn cục |
+| extension by zero; extension of sheaves; to extend a section | thác triển bởi 0; mở rộng; thác triển |
+| cover; affine cover; refinement of a cover | phủ; phủ afin; phép làm mịn của phủ |
+| cochain; alternating cochain; cocycle; coboundary | đối xích; đối xích thay phiên; đối chu trình; đối bờ, as in A10 |
+| algebraic cycle; zero-cycle | chu trình đại số; 0-chu trình. Đối chu trình is the cocycle, and chu trình of D3 is a cycle in a graph |
+| torsor; trivial torsor | torsor, not translated, explained at the first use; torsor tầm thường |
+| twist; twisted sheaf; torsion sheaf | phép xoắn; bó được xoắn; bó xoắn theo nghĩa môđun. The two meanings of xoắn never stand in one sentence without a noun |
+| direct image; higher direct image; pullback | ảnh trực tiếp; ảnh trực tiếp bậc cao; kéo lùi |
+| base change; flat base change | phép đổi cơ sở; phép đổi cơ sở phẳng, as in G13 |
+| perfect pairing; duality; dual sheaf; dualizing sheaf | ghép cặp hoàn hảo; đối ngẫu; bó đối ngẫu; bó đối ngẫu hóa |
+| trace map; residue | ánh xạ vết; thặng dư |
+| regular sequence; depth; local complete intersection | dãy chính quy; độ sâu; giao đầy đủ địa phương |
+| regular (local ring); m-regular (sheaf); regularity | chính quy; m-chính quy; chỉ số chính quy |
+| arithmetic genus; geometric genus; irregularity | giống số học; giống hình học; độ bất thường |
+| degree (of a line bundle, of a zero-cycle, of a variety) | bậc |
+| node; cusp; nodal curve; tacnode | điểm nút; điểm lùi; đường cong có điểm nút; điểm tự tiếp xúc, as in G7 |
+| wild ramification; tame ramification | phân nhánh hoang dã; phân nhánh hiền, as in T5 |
+| ramification divisor; different | ước phân nhánh; iđêan sai phân |
+| special divisor; canonical curve | ước đặc biệt; đường cong chính tắc, as in G7 |
+| intersection number; self-intersection number | số giao; số tự giao, as in G7 |
+| numerically trivial; numerical equivalence | tầm thường về số; tương đương số |
+| signature; index theorem | ký số; định lý chỉ số |
+| surface; ruled surface; geometrically ruled surface | mặt; mặt kẻ; mặt kẻ hình học. In G3 a ruled surface is made of lines in ℝ³ |
+| flat family; special fiber; general fiber | họ phẳng; thớ đặc biệt; thớ tổng quát |
+| upper semicontinuous; to jump | nửa liên tục trên; nhảy |
+| formal completion; formal function | đầy đủ hóa hình thức; hàm hình thức |
+| deformation of first order; to lift; lifting | biến dạng cấp một; nâng; phép nâng |
+| closed form; exact form (differentials) | dạng đóng; dạng khớp |
+| degenerate (spectral sequence); degeneration (of a family) | suy biến; sự suy biến. The first use says which one |
+| perfect field; Frobenius; relative Frobenius | trường hoàn chỉnh; Frobenius; Frobenius tương đối |
+| rationally equivalent to zero | tương đương hữu tỉ với 0 |
+| push-forward; pull-back (of cycles) | đẩy tới; kéo lùi |
+| normal cone; normal sheaf; normal bundle | nón pháp tuyến; bó pháp; phân thớ pháp |
+| excess intersection; proper intersection | giao dư; giao đúng số chiều |
+| milestone; stated without proof | cột mốc; chỉ phát biểu |
+| Godement resolution; flasque resolution | giải thức Godement; giải thức nhão |
+| lift of a section; torsor of lifts | lát cắt nâng; torsor các lát cắt nâng |
+| thickening (closed subscheme with a nilpotent ideal) | phép làm dày |
+| layer of a filtration of a sheaf | tầng |
+| nine lemma (three by three diagram) | bổ đề chín |
+
+Terms that the plan homes, by chapter. The short words đường cong siêu eliptic, đường cong chính tắc and số tự giao are forms of concepts of G6 and G7, so three terms below are longer. The text may write the short word after the first use.
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | extension by zero; injective sheaf of modules; sheaf of discontinuous sections | thác triển bởi 0; bó môđun nội xạ; bó các lát cắt không liên tục |
+| 1 | Grothendieck's vanishing theorem; torsor under a sheaf of groups; higher direct image | định lý triệt tiêu Grothendieck; torsor dưới một bó nhóm; ảnh trực tiếp bậc cao |
+| 2 | Čech cohomology; alternating cochain; Čech complex of an affine cover | đối đồng điều Čech; đối xích thay phiên; phức Čech của một phủ afin |
+| 2 | Serre's criterion for affine schemes; flat base change; cup product in sheaf cohomology | tiêu chuẩn Serre cho lược đồ afin; phép đổi cơ sở phẳng; tích cup trong đối đồng điều của bó |
+| 3 | cohomology of projective space; trace map; projective complete intersection scheme | đối đồng điều của không gian xạ ảnh; ánh xạ vết; lược đồ giao đầy đủ xạ ảnh |
+| 3 | Bott's formula; splitting type; Horrocks' criterion | công thức Bott; kiểu phân rã; tiêu chuẩn Horrocks |
+| 4 | Serre's finiteness theorem; Serre's vanishing theorem; projectively normal | định lý hữu hạn Serre; định lý triệt tiêu Serre; chuẩn tắc xạ ảnh |
+| 4 | dévissage of coherent sheaves; Euler characteristic of a coherent sheaf | phép tháo gỡ bó mạch lạc; đặc trưng Euler của bó mạch lạc |
+| 4 | arithmetic genus; Castelnuovo-Mumford regularity | giống số học; chỉ số chính quy Castelnuovo-Mumford |
+| 5 | Ext sheaf; local-to-global spectral sequence for Ext; dualizing sheaf | bó Ext; dãy phổ từ địa phương đến toàn cục cho Ext; bó đối ngẫu hóa |
+| 5 | Cohen-Macaulay scheme; Serre duality for projective schemes; lemma of Enriques, Severi and Zariski | lược đồ Cohen-Macaulay; đối ngẫu Serre cho lược đồ xạ ảnh; bổ đề Enriques-Severi-Zariski |
+| 5 | local complete intersection; trace of differentials; Grothendieck duality | giao đầy đủ địa phương; vết của vi phân; đối ngẫu Grothendieck |
+| 6 | degree of an invertible sheaf on a curve; degree of a vector bundle; Riemann-Roch theorem for sheaves on a curve | bậc của bó khả nghịch trên đường cong; bậc của phân thớ vectơ; định lý Riemann-Roch cho bó trên đường cong |
+| 6 | nodal curve; ramification divisor of a separable map; wild ramification; Artin-Schreier curve | đường cong có điểm nút; ước phân nhánh của ánh xạ tách được; phân nhánh hoang dã; đường cong Artin-Schreier |
+| 6 | special divisor; Clifford's theorem for curves over a field; hyperelliptic curve over a field | ước đặc biệt; định lý Clifford cho đường cong trên một trường; đường cong siêu eliptic trên một trường |
+| 6 | canonical curve in projective space; Petri's theorem | đường cong chính tắc trong không gian xạ ảnh; định lý Petri |
+| 7 | intersection number on a surface; self-intersection number on a surface; Riemann-Roch theorem for surfaces | số giao trên mặt; số tự giao của một ước trên mặt; định lý Riemann-Roch cho mặt |
+| 7 | irregularity; geometric genus of a surface; numerical equivalence; Néron-Severi group | độ bất thường; giống hình học của mặt; tương đương số; nhóm Néron-Severi |
+| 7 | Hodge index theorem; Nakai-Moishezon criterion; Castelnuovo-Severi inequality | định lý chỉ số Hodge; tiêu chuẩn Nakai-Moishezon; bất đẳng thức Castelnuovo-Severi |
+| 7 | Weil bound for curves over finite fields; geometrically ruled surface; Noether's formula | cận Weil cho đường cong trên trường hữu hạn; mặt kẻ hình học; công thức Noether |
+| 8 | semicontinuity theorem; cohomology and base change; seesaw theorem | định lý nửa liên tục; đối đồng điều và phép đổi cơ sở; định lý bập bênh |
+| 8 | Kodaira-Spencer class; normal sheaf; theorem on formal functions | lớp Kodaira-Spencer; bó pháp; định lý về hàm hình thức |
+| 8 | Zariski's connectedness theorem; Stein factorization | định lý liên thông Zariski; phân tích Stein |
+| 9 | Hilbert polynomial of a coherent sheaf; numerical polynomial; Snapper polynomial | đa thức Hilbert của bó mạch lạc; đa thức nhận giá trị nguyên; đa thức Snapper |
+| 9 | intersection number of line bundles; Gröbner degeneration; Gotzmann number | số giao của các phân thớ đường; suy biến Gröbner; số Gotzmann |
+| 10 | algebraic de Rham cohomology; Hodge cohomology; Hodge numbers; Hodge diamond | đối đồng điều de Rham đại số; đối đồng điều Hodge; các số Hodge; hình thoi Hodge |
+| 10 | Hodge-to-de Rham spectral sequence; first Chern class in de Rham cohomology | dãy phổ từ Hodge đến de Rham; lớp Chern thứ nhất trong đối đồng điều de Rham |
+| 11 | relative Frobenius morphism; Cartier isomorphism; Witt vectors of length two | cấu xạ Frobenius tương đối; đẳng cấu Cartier; vectơ Witt cắt cụt độ dài hai |
+| 11 | scheme liftable to W_2; Kodaira-Akizuki-Nakano vanishing theorem | lược đồ nâng được lên W_2; định lý triệt tiêu Kodaira-Akizuki-Nakano |
+| 12 | algebraic cycle; fundamental cycle of a scheme; rational equivalence; Chow group | chu trình đại số; chu trình cơ bản của lược đồ; tương đương hữu tỉ; nhóm Chow |
+| 12 | push-forward of cycles; flat pull-back of cycles; degree of a zero-cycle | phép đẩy tới chu trình; phép kéo lùi phẳng của chu trình; bậc của 0-chu trình |
+| 13 | Chern class in Chow groups; Segre class; Whitney sum formula | lớp Chern trong nhóm Chow; lớp Segre; công thức tổng Whitney |
+| 13 | regular embedding; normal cone of a closed subscheme; deformation to the normal cone | phép nhúng chính quy; nón pháp tuyến của lược đồ con đóng; biến dạng về nón pháp tuyến |
+| 13 | Gysin homomorphism; intersection product of cycles; Grothendieck-Riemann-Roch theorem | đồng cấu Gysin; tích giao của chu trình; định lý Grothendieck-Riemann-Roch |

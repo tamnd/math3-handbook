@@ -1,7 +1,7 @@
 ---
 title: "Trung bình bình phương"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/06-anbv-mean-square.md
-source_hash: "e02d6edc"
+source_hash: "9cd4d3c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ \sum_{q \le Q} \ \sum_{\substack{a \bmod q \\ \gcd(a, q) = 1}} \Big| \psi(x; 
 Hằng số thứ nhất là tuyệt đối. Với hằng số thứ hai, chứng minh này không cho cách nào để tính nó. Vậy tổng là $O_A(Q x \log x)$ với $x (\log x)^{-A} \le Q \le x$.
 :::
 
-Đây là [[barban-davenport-halberstam-theorem|**định lý Barban-Davenport-Halberstam**]].
+Đây là **định lý Barban-Davenport-Halberstam**.
 
 ::: proof
 Đặt $L = \log x$, và gọi $V$ là vế trái. Ta đặt $\psi'(x, \chi) = \psi(x, \chi)$ với $\chi \ne \chi_0$ và $\psi'(x, \chi_0) = \psi(x, \chi_0) - x$.
