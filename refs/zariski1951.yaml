@@ -1,0 +1,10 @@
+key: zariski1951
+type: article
+authors: [Oscar Zariski]
+title: Theory and applications of holomorphic functions on algebraic varieties over arbitrary ground fields
+journal: Memoirs of the American Mathematical Society
+number: 5
+year: 1951
+doi: 10.1090/memo/0005
+open: false
+note: Section 4 of the first part of EGA III names this theory of Zariski as the origin of its comparison theorem.

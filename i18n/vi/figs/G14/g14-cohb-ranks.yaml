@@ -1,0 +1,5 @@
+# The labels of figs/G14/g14-cohb-ranks.py in Vietnamese.
+'$\text{at } y$': '$\text{tại } y$'
+'$\text{at } y_0$': '$\text{tại } y_0$'
+alt:
+  g14-cohb-ranks: "Hai nhóm, mỗi nhóm có ba cột cho K^0, K^1 và K^2 với 3, 4 và 2 ô. Tại điểm tổng quát y, các hạng là 2 và 1, và trong mỗi cột còn lại một ô. Tại điểm đặc biệt y_0, hạng thứ nhất là 1. Còn lại hai ô trong các cột của K^0 và K^1, và một ô trong cột của K^2."

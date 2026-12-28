@@ -7083,6 +7083,10 @@ Words that need a choice:
 | index of speciality; exponent of the different | chỉ số đặc biệt; số mũ của iđêan sai phân |
 | pencil; double pole; pole order | chùm; cực điểm kép; cấp cực điểm |
 | slope; semistable; saturation of a subsheaf | độ dốc; nửa ổn định; sự bão hòa |
+| base change map; to commute with base change; test at one point | ánh xạ đổi cơ sở; giao hoán với phép đổi cơ sở; kiểm tra tại một điểm |
+| rigid; trivial deformation; to vary, to move | cứng; biến dạng tầm thường; thay đổi, chuyển động |
+| block of a matrix; error term (of a limit) | khối; số hạng sai số |
+| scheme-theoretic image; contraction of a connected component | ảnh theo nghĩa lược đồ; co mỗi thành phần liên thông về một điểm |
 
 Terms that the plan homes, by chapter. The short words đường cong siêu eliptic, đường cong chính tắc and số tự giao are forms of concepts of G6 and G7, so three terms below are longer. The text may write the short word after the first use.
 
