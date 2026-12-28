@@ -117,7 +117,7 @@ Với hai cách tráo mười hai lá bài, chương trình tìm ra cấp 95040 
 Cấp chỉ gọi được tên một nhóm trong số các nhóm *đơn*. Nhóm cyclic $\mathbb{Z}/60$ có cấp của $A_5$. Vậy trước hết ta phải biết rằng $G$ là nhóm đơn, chẳng hạn nhờ tác động của nó trên các khối và nhờ các nhóm con chuẩn tắc của nó. Chương trình không kiểm tra điều này.
 :::
 
-Một cái tên chưa phải là điểm kết thúc. Để tính toán trong $G$, ta còn muốn có một đẳng cấu từ $G$ đến nhóm đã biết, theo cả hai chiều. Việc này được gọi là *nhận dạng kiến thiết (constructive recognition)*, và nó cần những phương pháp khác.
+Một cái tên chưa phải là điểm kết thúc. Để tính toán trong $G$, ta còn muốn có một đẳng cấu từ $G$ đến nhóm đã biết, theo cả hai chiều. Việc này được gọi là *nhận dạng có tính xây dựng (constructive recognition)*, và nó cần những phương pháp khác.
 
 ::: check chk:cfsg-computing
 1. Một nhóm đơn có cấp $5616 = 2^4 \cdot 3^3 \cdot 13$. Hãy tìm tên của nó bằng tay.

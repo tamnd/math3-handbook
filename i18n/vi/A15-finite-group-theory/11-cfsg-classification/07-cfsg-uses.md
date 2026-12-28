@@ -79,7 +79,7 @@ Phép tính trong mỗi họ không dài. Nhưng giả thuyết nói về mọi 
 @fig:cfsg-uses tập hợp các định lý của mục này và của mục tiếp theo.
 
 ::: figure fig:cfsg-uses {fig=a15-cfsg-uses width=0.98}
-Các định lý đứng trên định lý phân loại. Năm hộp bên trái là các phát biểu của mục này, và sáu hộp bên phải thuộc Mục 11.8. Viền nét đứt đánh dấu định lý mà chúng tôi nêu tên được một chứng minh đã in không dùng định lý phân loại.
+Các định lý dựa vào định lý phân loại. Năm hộp bên trái là các phát biểu của mục này, và sáu hộp bên phải thuộc Mục 11.8. Viền nét đứt đánh dấu định lý mà chúng tôi nêu tên được một chứng minh đã in không dùng định lý phân loại.
 :::
 
 ## Làm sao để nhận ra

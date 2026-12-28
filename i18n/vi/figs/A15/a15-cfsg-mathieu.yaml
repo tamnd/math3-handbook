@@ -1,0 +1,11 @@
+# The labels of figs/A15/a15-cfsg-mathieu.py in Vietnamese.
+'9 points': '9 điểm'
+'10 points': '10 điểm'
+'11 points': '11 điểm'
+'12 points': '12 điểm'
+'21 points': '21 điểm'
+'22 points': '22 điểm'
+'23 points': '23 điểm'
+'24 points': '24 điểm'
+alt:
+  a15-cfsg-mathieu: 'Hai hàng, mỗi hàng bốn hộp. Mỗi hộp có tên của một nhóm, số điểm của nó và cấp của nó, và một mũi tên dẫn đến hộp tiếp theo. Hàng trên: M_9, 9 điểm, cấp 72; rồi một mũi tên ghi nhân 10 đến M_10, 10 điểm, cấp 720; một mũi tên ghi nhân 11 đến M_11, 11 điểm, cấp 7920; một mũi tên ghi nhân 12 đến M_12, 12 điểm, cấp 95040. Hàng dưới: PSL_3(4), 21 điểm, cấp 20160; một mũi tên ghi nhân 22 đến M_22, 22 điểm, cấp 443520; một mũi tên ghi nhân 23 đến M_23, 23 điểm, cấp 10200960; một mũi tên ghi nhân 24 đến M_24, 24 điểm, cấp 244823040. Mọi hộp trừ các hộp của M_9 và M_10 đều được tô nền.'
