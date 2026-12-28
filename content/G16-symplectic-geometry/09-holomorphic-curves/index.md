@@ -14,7 +14,7 @@ Three questions guide the chapter. Why has a holomorphic curve the least area? H
 
 @sec:jhol-opening computes the area of the parabola in three ways. @sec:jhol-compatible constructs the rules $J$ on symplectic manifolds. @sec:jhol-integrable asks when $J$ comes from complex coordinates. @sec:jhol-equation defines holomorphic curves and their energy. @sec:jhol-minimal proves that they have the least area, and that the area in a ball cannot be small. @sec:jhol-spheres finds all spheres of one class in two examples. @sec:jhol-bubbling shows how a sphere splits, and @sec:jhol-moduli explains how one counts the spheres through a point. Chapter 10 uses this count to show that a large ball does not fit into a thin cylinder.
 
-Some facts of this theory need more analysis than we have. We mark each of them with the word *stated* and name its source.
+Some facts of this theory need more analysis than we have. We mark each of them with the word *stated*. We name the source of each one that we use.
 
 ## Goals
 

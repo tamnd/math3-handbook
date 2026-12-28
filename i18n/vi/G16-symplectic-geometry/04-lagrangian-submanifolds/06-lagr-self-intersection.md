@@ -1,7 +1,7 @@
 ---
 title: "Các mặt Lagrange trong số chiều bốn"
 source: content/G16-symplectic-geometry/04-lagrangian-submanifolds/06-lagr-self-intersection.md
-source_hash: "63d7c9ea"
+source_hash: "23038f3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Cho $L$ là một đa tạp con Lagrange đóng, định hướng được của
 :::
 
 ::: proof
-Cho $v \in \mathbb{R}^{2n}$ là một vectơ dài hơn đường kính của $L$. Các phép tịnh tiến $f_s(x) = x + sv$ là một phép đẩy lệch, và $f_1(L) \cap L$ là rỗng. Vậy tổng trong @eq:lagr-self-intersection không có số hạng nào, và $L \cdot L = 0$. Theo định lý, $\chi(L) = 0$. Một mặt đóng liên thông định hướng được có $\chi = 2 - 2g$, và giống $g$ xác định nó (@cor:cw-distinct-surfaces). Vậy $g = 1$. Xuyến $T(1, 1)$ là một ví dụ.
+Cho $v \in \mathbb{R}^{2n}$ là một vectơ dài hơn đường kính của $L$. Các phép tịnh tiến $f_s(x) = x + sv$ là một phép đẩy lệch, và $f_1(L) \cap L$ là rỗng. Vậy tổng trong @eq:lagr-self-intersection không có số hạng nào, và $L \cdot L = 0$. Vậy $\chi(L) = 0$ theo định lý, và định lý này dựa trên hai sự kiện mà ta chỉ phát biểu. Một mặt đóng liên thông định hướng được có $\chi = 2 - 2g$, và giống $g$ xác định nó (@cor:cw-distinct-surfaces). Vậy $g = 1$. Xuyến $T(1, 1)$ là một ví dụ.
 :::
 
 Một mặt có giống $2$ chắc chắn nhúng được vào $\mathbb{R}^4$, vì nó nhúng được vào $\mathbb{R}^3$. Dạng symplectic loại trừ nó. Theo @thm:darb-darboux và @exr:lagr-torus-everywhere, các mặt xuyến xuất hiện trong mọi đa tạp symplectic có số chiều $4$.

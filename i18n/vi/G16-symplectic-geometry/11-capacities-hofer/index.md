@@ -1,7 +1,7 @@
 ---
 title: "Các dung lượng symplectic và mêtric Hofer"
 source: content/G16-symplectic-geometry/11-capacities-hofer/index.md
-source_hash: "b552fd46"
+source_hash: "e652901d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Ba câu hỏi dẫn dắt ta. Mọi ánh xạ symplectic giữ nguyên những k
 
 @sec:hofr-rigidity chứng minh định lý của Eliashberg và Gromov: một vi phôi là giới hạn đều của các vi phôi symplectic thì là symplectic. @sec:hofr-norm định nghĩa độ dài của một đường các vi phôi Hamilton và chuẩn Hofer. @sec:hofr-energy chứng minh rằng với chuẩn này không hình cầu nào di chuyển được với giá rẻ, và do đó nó là một chuẩn. Đây là chứng minh dài nhất của chương.
 
-@sec:hofr-staircase tính hình cầu nhỏ nhất chứa được một ellipsoid cho trước của $\mathbb{R}^4$, và ở đây câu trả lời là một cầu thang vô hạn. @sec:hofr-viterbo phát biểu giả thuyết của Viterbo về các vật thể lồi và phản ví dụ cho nó.
+@sec:hofr-staircase phát biểu kết quả về hình cầu nhỏ nhất chứa được một ellipsoid cho trước của $\mathbb{R}^4$. Câu trả lời là một cầu thang vô hạn, và mục này tính các bậc đầu tiên của nó. @sec:hofr-viterbo phát biểu giả thuyết của Viterbo về các vật thể lồi và phản ví dụ cho nó.
 
 Nếu bạn chỉ muốn theo mạch chính, hãy đọc @sec:hofr-capacities, @sec:hofr-hofer-zehnder, @sec:hofr-rigidity, @sec:hofr-norm và @sec:hofr-energy. Hai mục cuối của chương không dùng chứng minh nào của các mục khác, chỉ dùng các định nghĩa.
 
