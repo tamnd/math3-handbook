@@ -120,6 +120,6 @@ The group on the left is not $0$. So $X$ has line bundles that are not trivial a
 ::: check chk:shfc-torsors
 1. Let $\mathcal{T}$ have the cocycle $(c_{ij})$. Which torsor has the cocycle $(-c_{ij})$?
 2. Let $X$ be irreducible and $A$ an abelian group. Show from the definition that each torsor under the constant sheaf $\underline{A}$ is trivial.
-3. In @eq:shfc-thickening-picard let $X$ be affine. Why are the maps on the units onto? Which group must be $0$ for the map $H^1(X, \mathcal{I}) \to \operatorname{Pic} X$ to be injective?
+3. In @eq:shfc-thickening-picard let $X$ be affine. Why is the map on the units onto? What follows for the map $H^1(X, \mathcal{I}) \to \operatorname{Pic} X$?
 4. Give the extension of $\mathcal{O}$ by $\mathcal{O}(-2)$ on $\mathbb{P}^1_k$ whose class is $\delta(1)$ for the sequence @eq:shfc-two-points and the section $(1, 0)$ of $\mathcal{O}_Z$. Describe its sections over an open set $V$ as pairs of functions.
 :::
