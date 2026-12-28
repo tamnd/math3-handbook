@@ -14164,3 +14164,73 @@
     vi: lớp Chern de Rham thứ nhất
   home: G14/10-algebraic-de-rham/05-adrc-duality
   prerequisites: [algebraic-de-rham-cohomology, invertible-sheaf]
+
+- id: algebraic-cycle
+  term:
+    en: algebraic cycle
+    vi: chu trình đại số
+  forms:
+    en: [algebraic cycles]
+    vi: [các chu trình đại số]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [closed-subscheme]
+
+- id: cycle-of-subscheme
+  term:
+    en: fundamental cycle of a scheme
+    vi: chu trình cơ bản của lược đồ
+  forms:
+    en: [fundamental cycles of schemes]
+    vi: [các chu trình cơ bản của lược đồ]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [algebraic-cycle, module-length]
+
+- id: rational-equivalence
+  term:
+    en: rational equivalence
+    vi: tương đương hữu tỉ
+  forms:
+    en: [rationally equivalent]
+    vi: [tương đương hữu tỉ]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [algebraic-cycle, weil-divisor-class-group]
+
+- id: chow-group
+  term:
+    en: Chow group
+    vi: nhóm Chow
+  forms:
+    en: [Chow groups]
+    vi: [các nhóm Chow]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [rational-equivalence]
+
+- id: push-forward-of-cycles
+  term:
+    en: push-forward of cycles
+    vi: phép đẩy tới chu trình
+  forms:
+    en: [push-forwards of cycles]
+    vi: [các phép đẩy tới chu trình]
+  home: G14/12-chow-groups/03-chgr-functoriality
+  prerequisites: [chow-group, proper-morphism]
+
+- id: degree-of-zero-cycle
+  term:
+    en: degree of a zero-cycle
+    vi: bậc của 0-chu trình
+  forms:
+    en: [degrees of zero-cycles]
+    vi: [bậc của các 0-chu trình]
+  home: G14/12-chow-groups/03-chgr-functoriality
+  prerequisites: [push-forward-of-cycles]
+
+- id: flat-pull-back-of-cycles
+  term:
+    en: flat pull-back of cycles
+    vi: phép kéo lùi phẳng của chu trình
+  forms:
+    en: [flat pull-backs of cycles]
+    vi: [các phép kéo lùi phẳng của chu trình]
+  home: G14/12-chow-groups/03-chgr-functoriality
+  prerequisites: [chow-group, flat-morphism]
