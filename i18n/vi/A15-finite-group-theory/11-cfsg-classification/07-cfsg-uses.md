@@ -29,7 +29,7 @@ Kế hoạch là lấy một nhóm không giải được có cấp nhỏ nhất
 
 *Một chiều.* Nếu $G$ giải được, thì mỗi nhóm con của $G$ giải được theo phần 1 của @thm:solv-closure.
 
-*Chiều kia.* Ta nói rằng một nhóm có tính chất (P) nếu mỗi hai phần tử của nó sinh ra một nhóm con giải được. Giả sử có một nhóm hữu hạn có tính chất (P) mà không giải được. Cho $G$ là một nhóm như thế có cấp nhỏ nhất. Nhóm tầm thường giải được, nên $G \ne 1$.
+*Chiều kia.* Ta nói rằng một nhóm có tính chất (P) nếu hai phần tử bất kỳ của nó sinh ra một nhóm con giải được. Giả sử có một nhóm hữu hạn có tính chất (P) mà không giải được. Cho $G$ là một nhóm như thế có cấp nhỏ nhất. Nhóm tầm thường giải được, nên $G \ne 1$.
 
 *Nhóm $G$ là nhóm đơn.* Giả sử $N$ là một nhóm con chuẩn tắc với $1 \ne N \ne G$. Hai phần tử của $N$ cũng là hai phần tử của $G$, nên $N$ có tính chất (P). Vì $|N| < |G|$, nhóm $N$ giải được. Bây giờ lấy hai phần tử $xN$ và $yN$ của $G/N$. Chúng sinh ra ảnh của $\langle x, y \rangle$ trong $G/N$. Ảnh này đẳng cấu với một thương của nhóm giải được $\langle x, y \rangle$, nên nó giải được theo phần 2 của @thm:solv-closure. Vậy $G/N$ có tính chất (P). Vì $|G/N| < |G|$, nhóm $G/N$ giải được. Theo phần 3 của cùng định lý ấy, $G$ giải được. Điều này mâu thuẫn với cách chọn $G$.
 

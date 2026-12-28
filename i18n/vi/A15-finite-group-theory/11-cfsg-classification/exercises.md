@@ -74,8 +74,8 @@ Cho $M$ là một nhóm con tối đại giải được của một nhóm hữu
 ::: exercise exr:cfsg-agl-no-extension {level=3}
 Nhóm $\mathrm{AGL}_3(2)$ tác động 3-bắc cầu trên 8 vectơ của $\mathbb{F}_2^3$, và nhóm con ổn định của ba vectơ có cấp 4. Giả sử $G$ là một mở rộng bắc cầu của nó, trên 9 điểm.
 
-1. Chứng minh rằng nhóm con của $\mathrm{AGL}_3(2)$ giữ cố định ba vectơ cho trước giữ cố định đúng bốn vectơ.
-2. Chứng minh rằng nhóm con của $G$ giữ cố định bốn điểm cho trước giữ cố định đúng năm điểm. Suy ra rằng mỗi tập bốn điểm nằm trong đúng một trong các tập năm điểm này.
+1. Xét nhóm con của $\mathrm{AGL}_3(2)$ giữ cố định ba vectơ cho trước. Chứng minh rằng nó giữ cố định đúng bốn vectơ.
+2. Xét nhóm con của $G$ giữ cố định bốn điểm cho trước. Chứng minh rằng nó giữ cố định đúng năm điểm. Suy ra rằng mỗi tập bốn điểm nằm trong đúng một trong các tập năm điểm này.
 3. Đếm các tập năm điểm và tìm ra một mâu thuẫn.
 :::
 

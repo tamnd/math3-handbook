@@ -96,7 +96,7 @@ Cho $G$ được cho bởi các phép hoán vị. Một chuỗi ổn định hó
 - Một phần tử cấp 15 trong $A_8$ là tích của một chu trình độ dài 3 và một chu trình độ dài 5. Có $\binom{8}{3} \cdot 2 \cdot 4! = 2688$ phần tử như thế. Đó là phần $2688/20160 = 2/15$ của nhóm.
 - Nhóm $\mathrm{PSL}_3(4)$ không có phần tử nào cấp 15. `TestNameGroup` xem xét mọi phần tử của nó.
 
-Vậy chương trình lấy 100 phần tử ngẫu nhiên từ chuỗi. Chỉ một phần tử cấp 15 đã chứng minh rằng nhóm là $A_8$. Nếu không có phần tử nào như thế, câu trả lời là $\mathrm{PSL}_3(4)$. Câu trả lời này sai với xác suất nhiều nhất là $(13/15)^{100} < 10^{-6}$. Như trong @alg:prim-giant, sai số chỉ nằm về một phía.
+Vậy chương trình lấy 100 phần tử ngẫu nhiên từ chuỗi. Chỉ một phần tử cấp 15 đã chứng minh rằng nhóm là $A_8$. Nếu không có phần tử nào như thế, câu trả lời là $\mathrm{PSL}_3(4)$. Câu trả lời này sai với xác suất nhiều nhất là $(13/15)^{100} < 10^{-6}$. Như trong @alg:prim-giant, sai lầm chỉ xảy ra ở một phía.
 
 ```go file=examples/A15/cfsg/recognize.go region=name
     g := permgroup.New(len(gens[0]), gens)

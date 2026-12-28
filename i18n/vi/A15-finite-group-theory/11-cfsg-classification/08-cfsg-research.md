@@ -10,7 +10,7 @@ Một số câu hỏi về nhóm hữu hạn dễ phát biểu và đã để ng
 
 ## Hoán tử
 
-Cho $G$ là một nhóm đơn không abel. Các hoán tử $xyx^{-1}y^{-1}$ sinh ra $G' = G$. Nhưng có phải mọi phần tử của $G$ đều bằng một hoán tử duy nhất? Năm 1951, Ore chứng minh điều này cho $A_n$ với $n \ge 5$ và đưa ra giả thuyết rằng nó cũng đúng cho các nhóm khác [@ore1951].
+Cho $G$ là một nhóm đơn không abel. Các hoán tử $xyx^{-1}y^{-1}$ sinh ra $G' = G$. Nhưng có phải mỗi phần tử của $G$ đều chính là một hoán tử không? Năm 1951, Ore chứng minh điều này cho $A_n$ với $n \ge 5$ và đưa ra giả thuyết rằng nó cũng đúng cho các nhóm khác [@ore1951].
 
 ::: theorem thm:cfsg-ore (Giả thuyết Ore) {lean="none: được phát biểu mà không chứng minh, và cần định lý phân loại"}
 Theo định lý phân loại, mỗi phần tử của một nhóm đơn hữu hạn không abel là một hoán tử.

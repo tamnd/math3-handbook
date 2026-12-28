@@ -13,7 +13,7 @@ reviewed_by: ""
 - *Brauer và Fowler*: nếu $u$ là một phép đối hợp của một nhóm đơn hữu hạn $G$ và $m = |C_G(u)|$, thì $|G| \le (m^2 - 1)!$ (@thm:cfsg-brauer-fowler). Vậy một nhóm $H$ chỉ là tâm hóa tử của một phép đối hợp trong hữu hạn nhóm đơn hữu hạn (@cor:cfsg-finitely-many).
 - Chứng minh thứ nhất chia các nhóm theo cấp, 2-hạng (2-rank), kiểu thành phần và kiểu đặc số 2 (@def:cfsg-types). Trường hợp lớn cuối cùng của nó, các nhóm tựa mảnh (quasithin), được khép lại vào năm 2004. Một chứng minh thứ hai đang ra mắt theo từng tập (Mục 11.5).
 - Hai mươi nhóm sporadic là thương của các nhóm con của nhóm Quái vật (Monster). Sáu nhóm kia là các nhóm ngoài lề (pariah) (@thm:cfsg-sporadic-table).
-- Nếu hai phần tử sinh ra mỗi nhóm đơn hữu hạn, thì một nhóm hữu hạn giải được khi và chỉ khi mỗi hai phần tử của nó sinh ra một nhóm giải được (@thm:cfsg-two-generated).
+- Nếu hai phần tử sinh ra mỗi nhóm đơn hữu hạn, thì một nhóm hữu hạn giải được khi và chỉ khi hai phần tử bất kỳ của nó sinh ra một nhóm giải được (@thm:cfsg-two-generated).
 - Định lý phân loại được dùng trong chứng minh các giả thuyết Ore, McKay và Frobenius và giả thuyết chiều cao không (Mục 11.8).
 - Cấp gọi được tên một nhóm đơn hữu hạn, trừ $A_8$ và $\mathrm{PSL}_3(4)$ và trừ các cặp $\mathrm{P}\Omega_{2m+1}(q)$, $\mathrm{PSp}_{2m}(q)$ với $m \ge 3$ và $q$ lẻ (@thm:cfsg-orders, @alg:cfsg-recognize).
 
