@@ -36,7 +36,7 @@ $$ \delta \le \varphi_{\gamma}(\delta) = \sup_n \varphi_{\gamma}(\delta_n) \le \
 Step 1 is the proof of @thm:tfr-fixed-point for many functions at once. It does not ask whether $\alpha$ is a limit.
 
 ::: figure fig:pdic-veblen {fig=f13-pdic-veblen width=0.98}
-Three lines with the values of $\varphi_0$, $\varphi_1$ and $\varphi_2$, not to scale. Each line keeps only some points of the line above: those that the function above does not move. A dashed line joins the same ordinal in two rows.
+Three lines with the values of $\varphi_0$, $\varphi_1$ and $\varphi_2$, not to scale. Each line keeps only some points of the line above: those that the function above does not move. A dashed line joins the same ordinal in two rows. Below each point stands its argument in gray.
 :::
 
 We shall use two facts all the time.

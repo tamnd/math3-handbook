@@ -28,7 +28,7 @@ Call $i$ an *end* if there is no $j > i$ with $q_i \le q_j$. The $q_i$ at the en
 
 Suppose that there is a bad sequence of trees. C. Nash-Williams had the idea to take one whose trees are as small as possible, one after the other [@nashwilliams1963]. Then the *parts* of these trees behave well. We state this for all kinds of things that have a size and parts.
 
-::: lemma lem:pdic-minimal-bad-sequence (A smallest bad sequence) {lean="none: planned as a tie to WellQuasiOrdered of Mathlib"}
+::: lemma lem:pdic-minimal-bad-sequence (A smallest bad sequence) {lean="none: planned as a tie to Set.PartiallyWellOrderedOn.exists_min_bad_of_exists_bad of Mathlib"}
 Let $Q$ have a quasi-order $\le$, and let each $q \in Q$ have a size $|q|$ in the natural numbers and a set of *parts* in $Q$, with $p \le q$ and $|p| < |q|$ for each part $p$ of $q$. If $Q$ is not a well-quasi-order, then there is an infinite bad sequence $q_0, q_1, \dots$ such that the set $P$ of all parts of all the $q_i$ is a well-quasi-order.
 :::
 
