@@ -58,7 +58,7 @@ The construction is natural. Whether $\pi^i$ is an isomorphism is a local questi
 
 For $\mathcal{F} = \mathcal{O}_C$ and $\mathcal{E} = \mathcal{O}(m)$ in @ex:cech-double-cover we get $f_\ast(f^\ast\mathcal{O}(m)) \cong \mathcal{O}(m) \oplus \mathcal{O}(m - g - 1)$. So all numbers $h^i(C, f^\ast\mathcal{O}(m))$ follow from the table for $\mathbb{P}^1_k$. For $g = 1$ and $m = 2$ we have $f_\ast(f^\ast\mathcal{O}(2)) \cong \mathcal{O}(2) \oplus \mathcal{O}$, so $h^0 = 3 + 1 = 4$ and $h^1 = 0$.
 
-The hypothesis on $\mathcal{E}$ cannot be dropped. Exercise @exr:cech-projection-fails shows this for an open immersion.
+The hypothesis on $\mathcal{E}$ cannot be dropped. For an open immersion this is @exr:cech-projection-fails.
 
 ::: check chk:cech-direct-image
 
