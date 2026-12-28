@@ -1308,6 +1308,9 @@ symbols:
         meaning: 'the operator of Schwarz on the circle: Hw is holomorphic in the disc, has the real part w on the circle, and \operatorname{Im}(Hw)(0) = 0'
       - scope: N24/09-wiener-hopf
         meaning: 'the transform of the flux on the half-line x > 0, as H(\omega), and in the section on Milne''s problem the function (1 + \mu)/\tau_+(i/\mu), as H(\mu)'
+      - scope: A15/06-frobenius-groups
+        meaning: 'a complement of a Frobenius group'
+        concept: frobenius-complement
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -2144,6 +2147,9 @@ symbols:
     local:
       - scope: A10/06-group-cohomology
         meaning: 'the cup product of two cochains or classes'
+      - scope: G14/02-cech-cohomology
+        meaning: 'the cup product of two classes of sheaf cohomology, as \alpha \cup \beta'
+        concept: cup-product-sheaf
   - latex: '. \setminus .'
     meaning: the difference of two sets, the elements of the first that are not in the second
     concept: set-difference
@@ -2314,6 +2320,9 @@ symbols:
         meaning: 'the composition of two kernels on the triangle, (a \circ b)(t, s) = \int_s^t a(t, x) b(x, s) dx'
       - scope: A15/02-p-groups
         meaning: 'the central product of two groups H and K'
+      - scope: A15/06-frobenius-groups
+        meaning: 'the multiplication of a near-field, as a \circ b'
+        concept: near-field
   - latex: '\operatorname{id}_{.}'
     meaning: the identity function of a set
     concept: identity-function
@@ -11849,6 +11858,9 @@ symbols:
         concept: finite-part-integral
       - scope: N23/10-laplace-transform
         meaning: 'the number of nodes of Talbot''s rule'
+      - scope: A15/06-frobenius-groups
+        meaning: 'the kernel of a Frobenius group, or the normal subgroup in the theorem of Frobenius and Wielandt'
+        concept: frobenius-kernel
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -18327,6 +18339,10 @@ symbols:
     meaning: the group of homotopy spheres of dimension n up to h-cobordism, as \Theta_n
     concept: group-of-homotopy-spheres
     volume: G9
+    local:
+      - scope: A15/06-frobenius-groups
+        meaning: 'the exceptional characters of a finite group G that belong to a trivial intersection subgroup, as \Theta_i'
+        concept: exceptional-characters
   - latex: 'bP_{.}'
     meaning: the subgroup bP_{n+1} of the group \Theta_n, the classes of the boundaries of parallelizable manifolds
     volume: G9
@@ -21177,3 +21193,27 @@ symbols:
   - latex: '\mathcal{O}_X^\times'
     meaning: 'the sheaf of the units of the structure sheaf of X, a sheaf of abelian groups with multiplication'
     volume: G14
+  # G14 Cohomology of Schemes, Chapter 2
+  - latex: '\check{C}_{\mathrm{full}}^{.}(., .)'
+    meaning: 'the Čech cochains of an open cover on all sequences of indices, with repeated indices and in every order'
+    concept: cech-cohomology
+    volume: G14
+  - latex: '\check{C}_{\mathrm{alt}}^{.}(., .)'
+    meaning: 'the alternating Čech cochains of an open cover with values in a sheaf'
+    concept: alternating-cochain
+    volume: G14
+  - latex: '\check{\mathcal{C}}^{.}(., .)'
+    meaning: 'the terms of the Čech resolution of a sheaf for an open cover, which are sheaves'
+    concept: cech-cohomology
+    volume: G14
+  - latex: '\kappa^{i}'
+    meaning: 'the comparison map from the Čech cohomology of an open cover to the cohomology of the sheaf'
+    concept: cech-cohomology
+    volume: G14
+  - latex: '. \boxtimes .'
+    meaning: 'the external tensor product of a sheaf on X and a sheaf on Y, the tensor product of the two pullbacks on X \times_k Y'
+    volume: G14
+  # A15 Finite Group Theory, Chapter 6
+  - latex: 'A^\#'
+    meaning: 'the set of the elements of a subgroup A other than 1'
+    volume: A15

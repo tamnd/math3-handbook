@@ -9133,3 +9133,48 @@
     vi: [các hệ fusion]
   home: A15/05-fusion/08-fusn-systems
   prerequisites: [fusion-in-sylow-subgroup]
+- id: frobenius-wielandt-theorem
+  term:
+    en: theorem of Frobenius and Wielandt
+    vi: định lý Frobenius-Wielandt
+  home: A15/06-frobenius-groups/03-frbg-theorem
+  prerequisites: [frobenius-kernel]
+- id: fixed-point-free-automorphism
+  term:
+    en: fixed-point-free automorphism
+    vi: tự đẳng cấu không có điểm bất động
+  forms:
+    en: [fixed-point-free automorphisms]
+    vi: [các tự đẳng cấu không có điểm bất động]
+  home: A15/06-frobenius-groups/05-frbg-automorphisms
+  prerequisites: [frobenius-group]
+- id: near-field
+  term:
+    en: near-field
+    vi: gần trường
+  forms:
+    en: [near-fields]
+    vi: [các gần trường]
+  home: A15/06-frobenius-groups/07-frbg-near-fields
+  prerequisites: [field, sharply-transitive-action]
+- id: trivial-intersection-subgroup
+  term:
+    en: trivial intersection subgroup
+    vi: nhóm con giao tầm thường
+  forms:
+    en: [trivial intersection subgroups]
+    vi: [các nhóm con giao tầm thường]
+  home: A15/06-frobenius-groups/08-frbg-exceptional
+  prerequisites: [frobenius-complement]
+- id: exceptional-characters
+  term:
+    en: exceptional characters
+    vi: các đặc trưng ngoại lệ
+  home: A15/06-frobenius-groups/08-frbg-exceptional
+  prerequisites: [trivial-intersection-subgroup, induced-character]
+- id: odd-order-theorem
+  term:
+    en: odd order theorem
+    vi: định lý cấp lẻ
+  home: A15/06-frobenius-groups/08-frbg-exceptional
+  prerequisites: [solvable-group]

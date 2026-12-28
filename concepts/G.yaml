@@ -13573,3 +13573,48 @@
     vi: [các ảnh trực tiếp bậc cao]
   home: G14/01-sheaf-cohomology/07-shfc-direct-images
   prerequisites: [direct-image-sheaf, derived-functor, sheaf-of-modules]
+- id: cech-cohomology
+  term:
+    en: Čech cohomology
+    vi: đối đồng điều Čech
+  home: G14/02-cech-cohomology/02-cech-complex
+  prerequisites: [sheaf-cohomology, cech-complex-cover]
+- id: alternating-cochain
+  term:
+    en: alternating cochain
+    vi: đối xích thay phiên
+  forms:
+    en: [alternating cochains]
+    vi: [các đối xích thay phiên]
+  home: G14/02-cech-cohomology/02-cech-complex
+  prerequisites: [cech-cohomology]
+- id: cech-complex-scheme
+  term:
+    en: Čech complex of an affine cover
+    vi: phức Čech của một phủ afin
+  forms:
+    en: [Čech complexes of affine covers]
+    vi: [các phức Čech của các phủ afin]
+  home: G14/02-cech-cohomology/04-cech-covers
+  prerequisites: [cech-cohomology, affine-scheme, quasi-coherent-sheaf]
+- id: serre-affineness-criterion
+  term:
+    en: "Serre's criterion for affine schemes"
+    vi: tiêu chuẩn Serre cho lược đồ afin
+  home: G14/02-cech-cohomology/05-cech-criterion
+  prerequisites: [sheaf-cohomology, affine-scheme, quasi-coherent-sheaf]
+- id: flat-base-change
+  term:
+    en: flat base change
+    vi: phép đổi cơ sở phẳng
+  home: G14/02-cech-cohomology/07-cech-flat-base-change
+  prerequisites: [higher-direct-image, flat-morphism, quasi-coherent-sheaf]
+- id: cup-product-sheaf
+  term:
+    en: cup product in sheaf cohomology
+    vi: tích cup trong đối đồng điều của bó
+  forms:
+    en: [cup products in sheaf cohomology]
+    vi: [các tích cup trong đối đồng điều của bó]
+  home: G14/02-cech-cohomology/08-cech-products
+  prerequisites: [cech-cohomology, sheaf-cohomology]
