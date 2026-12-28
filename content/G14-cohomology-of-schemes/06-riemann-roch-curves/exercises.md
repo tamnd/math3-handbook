@@ -161,6 +161,6 @@ Look for lemmas on `Multiset.toFinset` and `Multiset.count`, and for the number 
 
 1. The definition $\deg\mathcal{L} = \chi(\mathcal{L}) - \chi(\mathcal{O}_C)$ makes half of the theorem of Riemann and Roch a definition. Where did the work go?
 2. A node costs $k^\times$ in the Picard group, and a cusp costs $k$. How can you see from the picture of a cubic which of the two groups appears?
-3. In characteristic $0$ the ramification indices determine the genus of a cover. What information do you need in characteristic $p$, and where in this chapter did you see that it is new?
+3. In characteristic $0$ the ramification indices determine the genus of a cover. What more do you need in characteristic $p$?
 
-Project: let $q$ be a power of a prime. Count the points of $y^q + y = x^{q+1}$ over $\mathbb{F}_{q^2}$ for $q = 2, 3, 4, 5$ with a program, and compute the genus of the curve.
+Project: count the points of $y^q + y = x^{q+1}$ over $\mathbb{F}_{q^2}$ for $q = 2, 3, 4, 5$ with a program, and compute the genus.
