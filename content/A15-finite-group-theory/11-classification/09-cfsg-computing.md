@@ -36,7 +36,7 @@ Input: a natural number $n$. Output: all nonabelian finite simple groups of orde
 
 1. Compare $n$ with $k!/2$ for $k = 5, 6, \dots$ as long as $k!/2 \le n$.
 2. Take a type of @thm:liet-table with its number $m$, and a value $c$ that the last column can have. Let $F(q)$ be the third column. If $F(2) > cn$, leave this type. Otherwise find the largest integer $q$ with $F(q) \le cn$.
-3. Write the group down if $F(q) = cn$, if $q$ is a power of a prime, if $c$ is the right number for this $q$, and if the table allows $q$ for this type. Leave out the exceptions of the theorem and the second names of Section 11.2.
+3. Test whether $F(q) = cn$, whether $q$ is a power of a prime, and whether $c$ is the right number for this $q$. Write the group down if all this is true and the table allows $q$ for this type. Leave out the exceptions of the theorem and the second names of Section 11.2.
 4. Repeat steps 2 and 3 for all types and all $c$. There are finitely many, because $F(2)$ grows fast with $m$ and $c \le m + 1$.
 5. Compare $n$ with the orders of the 26 sporadic groups and with 17971200.
 :::

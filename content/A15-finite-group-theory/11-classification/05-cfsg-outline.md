@@ -53,7 +53,7 @@ A smaller omission was found later. One case of a component related to $M_{12}$ 
 
 *The state of the first proof.* No single text contains it. By Gorenstein's rough count it occupied about 15,000 journal pages in 1983 [@solomon2001]. We know of no open gap on the day of this report. A proof of this length surely has local errors. The ones that were found so far were repaired. A reader who does not want to depend on this can look for the words "by the classification" in a proof. We always write them.
 
-@fig:cfsg-timeline has the main dates of this chapter.
+@fig:cfsg-timeline has the main dates of this chapter. Two groups of families are in it: those in Dickson's book of 1901 [@dickson1901] and those in Chevalley's paper of 1955 [@chevalley1955c]. The program of 1972 is a plan in 16 steps, which Gorenstein announced at a conference in Chicago [@solomon2001].
 
 ::: figure fig:cfsg-timeline {fig=a15-cfsg-timeline width=0.98}
 Dates from 1861 to 2023. Above the line: simple groups that were found. Below the line: steps of the proof. The scale is stretched after 1950, where most of the dates are.
