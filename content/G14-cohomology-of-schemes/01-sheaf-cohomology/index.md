@@ -10,7 +10,7 @@ Left: the projective line with the two points $0$ and $\infty$, and a value at e
 
 Nothing is wrong near any point: each pair of values comes from functions on small open sets. The obstacle is in the passage from small open sets to the whole space. Sheaf cohomology is the tool that measures this obstacle. It puts the missing dimension into a group $H^1$, and this group depends only on the sheaf of the functions that vanish at the two points.
 
-A10 built the groups $H^i(X, \mathcal{F})$ for every sheaf of abelian groups on every space. This chapter prepares them for schemes. How do they work for sheaves of modules? What can you compute from an exact sequence alone? In which degrees can the groups be nonzero? And what does an element of $H^1$ look like?
+A10 built the groups $H^i(X, \mathcal{F})$ for every sheaf of abelian groups on every space. This chapter prepares them for schemes. How do they work for sheaves of modules? How much can you compute from an exact sequence? In which degrees can the groups be nonzero? And what does an element of $H^1$ look like?
 
 ## Goals
 

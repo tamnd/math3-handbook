@@ -23,7 +23,7 @@ Let $\mathcal{I}$ be an injective $\mathcal{O}_X$-module and $U \subseteq X$ ope
 :::
 
 ::: exercise exr:shfc-connecting {level=2}
-Let $X$ be the affine line over a field, $Y = \{0, 1\}$ and $U = X \setminus Y$. Find two sheaves of vector spaces over $\mathbb{F}_2$ on $X$ that have a filtration with the layers $j_!(\mathbb{F}_2)_U$ and $i_\ast(\mathbb{F}_2)_Y$. The connecting map between the layers shall be $0$ for one sheaf and not $0$ for the other. Compare the dimensions of $H^0$ and $H^1$ with the bound of @lem:shfc-filtration.
+Let $X$ be the affine line over a field, $Y = \{0, 1\}$ and $U = X \setminus Y$. Find two sheaves of vector spaces over $\mathbb{F}_2$ on $X$ that have a filtration with the layers $j_!(\mathbb{F}_2)_U$ and $i_\ast(\mathbb{F}_2)_Y$. The connecting map between the layers must be $0$ for one sheaf and not $0$ for the other. Compare the dimensions of $H^0$ and $H^1$ with the bound of @lem:shfc-filtration.
 :::
 
 ::: exercise exr:shfc-adjoint {level=2}

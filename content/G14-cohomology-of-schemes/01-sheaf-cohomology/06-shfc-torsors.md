@@ -2,7 +2,7 @@
 title: What an element of the first group is
 ---
 
-A class in $H^1(X, \mathcal{F})$ was the obstacle to a lifting problem. Now we turn this around. Every class is the obstacle of some problem, and you can see the problem itself as an object over $X$: a sheaf that has solutions near every point, any two of which differ by a unique section of $\mathcal{F}$.
+A class in $H^1(X, \mathcal{F})$ was the obstacle to a lifting problem. Now we turn this around. Every class is the obstacle of some problem, and you can see the problem itself as an object over $X$. It is a sheaf that has solutions near every point, any two of which differ by a unique section of $\mathcal{F}$.
 
 ## Torsors
 

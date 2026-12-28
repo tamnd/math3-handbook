@@ -153,6 +153,20 @@ $$ F_c \oplus F_d \to F_a \oplus F_b , \qquad (u, v) \mapsto (r_{ca}u - r_{da}v,
 2. Let $m$ of the spaces $F_c$, $F_d$ and $l$ of the spaces $F_a$, $F_b$ be $\mathbb{F}_2$. There are $\binom{2}{m}\binom{2}{l}$ choices and $2^{ml}$ families of maps. The sum is $4 + 18 + 25 = 47$, for $m = 0$, $1$, $2$. The program uses no Mayer-Vietoris sequence. It takes the first step $0 \to \mathcal{F} \to \mathcal{C}^0(\mathcal{F}) \to \mathcal{Z}^1 \to 0$ of the Godement resolution. Then $H^i(X, \mathcal{F}) = H^{i-1}(X, \mathcal{Z}^1)$ for $i \geq 2$, and $H^1(X, \mathcal{F})$ is the cokernel of the map of global sections.
 
 ```go file=examples/G14/finitespace/finitespace.go region=cohomology
+h := make([]int, top+1)
+h[0] = s.Sections()
+if top == 0 {
+    return h
+}
+next := s.Next()
+stalks := 0 // the dimension of the sections of C^0(F), the product of all stalks
+for _, d := range s.Dim {
+    stalks += d
+}
+shifted := next.Cohomology(top - 1)
+h[1] = h[0] - stalks + shifted[0]
+copy(h[2:], shifted[1:])
+return h
 ```
 
    The stalk of $\mathcal{Z}^1$ at $x$ is the product of the $F_y$ over the $y \neq x$ in $U_x$, by $(v_y) \mapsto (v_y - r_{xy}v_x)$. The counts are:
