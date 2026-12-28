@@ -36,7 +36,7 @@ For $m = 2$ the frame has four points and four planes $\langle e_1, e_2 \rangle$
 
 For $\mathrm{SL}_n(q)$ a frame has $n$ points, $W$ is $S_n$, and there are $\prod_{i=1}^n(q^i - 1)/(q - 1)$ complete flags (@cor:pslq-flag-count). In both products the factors are $1 + q + \cdots + q^{d-1}$, where $d$ is $2, \dots, n$ for $\mathrm{SL}_n(q)$ and $2, 4, \dots, 2m$ for $\mathrm{Sp}_{2m}(q)$. For $q = 1$ they give $n!$ and $2^mm!$, the order of $W$.
 
-All groups of Lie type follow this pattern. In A9 the group $W$ is called the Weyl group, and there it comes from a Lie algebra. G19, A26 and G25 develop the general theory. There the stabilizer of a complete flag is a Borel subgroup, and the stabilizers of smaller flags are parabolic subgroups. A BN-pair describes the group by a Borel subgroup and $W$, and the building is the geometry of all flags.
+All groups of Lie type follow this pattern. In A9 the group $W$ is called the Weyl group, and there it comes from a Lie algebra. A11, A26 and G25 develop the general theory. There the stabilizer of a complete flag is a Borel subgroup, and the stabilizers of smaller flags are parabolic subgroups. A BN-pair describes the group by a Borel subgroup and $W$, and the building is the geometry of all flags.
 
 ## The list
 

@@ -1,7 +1,7 @@
 ---
 title: "Các họ nhóm kiểu Lie"
 source: content/A15-finite-group-theory/09-classical-groups/08-liet-families.md
-source_hash: "f040ce04"
+source_hash: afdd7033
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Với $m = 2$, khung có bốn điểm và bốn mặt phẳng $\langle e_1, e_2
 
 Với $\mathrm{SL}_n(q)$, một khung có $n$ điểm, $W$ là $S_n$, và có $\prod_{i=1}^n(q^i - 1)/(q - 1)$ cờ đầy đủ (@cor:pslq-flag-count). Trong cả hai tích, các nhân tử là $1 + q + \cdots + q^{d-1}$, trong đó $d$ là $2, \dots, n$ với $\mathrm{SL}_n(q)$ và là $2, 4, \dots, 2m$ với $\mathrm{Sp}_{2m}(q)$. Với $q = 1$, chúng cho $n!$ và $2^mm!$, tức là cấp của $W$.
 
-Mọi nhóm kiểu Lie đều theo khuôn mẫu này. Trong A9, nhóm $W$ được gọi là nhóm Weyl, và ở đó nó đến từ một đại số Lie. G19, A26 và G25 phát triển lý thuyết tổng quát. Ở đó, nhóm con ổn định của một cờ đầy đủ là một nhóm con Borel, và các nhóm con ổn định của các cờ nhỏ hơn là các nhóm con parabolic. Một cặp BN (BN-pair) mô tả nhóm bằng một nhóm con Borel và $W$, còn building là hình học của tất cả các cờ.
+Mọi nhóm kiểu Lie đều theo khuôn mẫu này. Trong A9, nhóm $W$ được gọi là nhóm Weyl, và ở đó nó đến từ một đại số Lie. A11, A26 và G25 phát triển lý thuyết tổng quát. Ở đó, nhóm con ổn định của một cờ đầy đủ là một nhóm con Borel, và các nhóm con ổn định của các cờ nhỏ hơn là các nhóm con parabolic. Một cặp BN (BN-pair) mô tả nhóm bằng một nhóm con Borel và $W$, còn building là hình học của tất cả các cờ.
 
 ## Danh sách
 
