@@ -64,7 +64,7 @@ Let $X$ be a closed subscheme of $\mathbb{P}^N_k$ such that at each closed point
 The example is part 4 of @prop:sdua-cm-rules. Let $P = \mathbb{P}^N_k$ and $i \in \{0, 1\}$. As in @eq:sdua-dual-ext the group $H^i(X, \mathcal{E}(-q))$ is dual to $H^0(P, \mathcal{E}xt^{N-i}(\mathcal{E}, \omega_P)(q))$ for large $q$. At a closed point $x \in X$ the stalk of this $\operatorname{Ext}$ sheaf is a finite power of $\operatorname{Ext}^{N-i}_A(B, A)$ with $A = \mathcal{O}_{P, x}$ and $B = \mathcal{O}_{X, x}$. It is $0$ by @thm:sdua-cm-ext with $s = 2$, because $N - i > N - 2$. So the sheaf is $0$. $\square$
 :::
 
-This is the **lemma of Enriques, Severi and Zariski**. It answers a geometric question: can a plane section of a surface fall into two pieces?
+This is the **lemma of Enriques, Severi and Zariski**. It answers a geometric question: can a plane section of a surface fall into two pieces (@fig:sdua-connected)?
 
 ::: corollary cor:sdua-connected (Ample divisors are connected) {lean="none: not in Mathlib at the pinned version"}
 Let $X$ be a connected normal projective scheme of dimension at least $2$ over a field $k$. Let $D$ be a nonempty effective Cartier divisor on $X$ such that $\mathcal{O}_X(D)$ is ample. Then $D$ is connected.
