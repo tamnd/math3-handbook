@@ -33,7 +33,7 @@ First let $z \notin \overline{C}$, and let $p$ be the point of $\overline{C}$ ne
 
 Next let $\operatorname{int} C = \varnothing$. Then $\dim C < n$, since otherwise $\operatorname{relint} C = \operatorname{int} C$ would not be empty by @prop:cvxh-relative-interior. Write $\operatorname{aff} C = x_0 + W$ with $W \ne \mathbb{R}^n$. By @thm:complement there is a vector $u \ne 0$ in $W^\perp$. Then $\langle u, x \rangle = \langle u, x_0 \rangle$ on $\operatorname{aff} C$, which contains $\overline{C}$ by @prop:cvxh-closure. So if $z \in \overline{C}$, the vector $u$ works.
 
-Last let $z \in \overline{C}$ and $\operatorname{int} C \ne \varnothing$. Then $\operatorname{aff} C = \mathbb{R}^n$, and $\operatorname{int} \overline{C} = \operatorname{int} C$ by @prop:cvxh-closure. So $z \notin \operatorname{int}\overline{C}$, and there are points $z_k \notin \overline{C}$ with $z_k \to z$. The first case gives vectors $u_k$, which we take of length $1$. By @thm:bolzano-weierstrass-rn a subsequence tends to a vector $u$ of length $1$. From $\langle u_k, x \rangle \ge \langle u_k, z_k \rangle$ we get $\langle u, x \rangle \ge \langle u, z \rangle$ in the limit.
+Last let $z \in \overline{C}$ and $\operatorname{int} C \ne \varnothing$. Then $C$ contains a ball, so $\operatorname{aff} C = \mathbb{R}^n$, and $\operatorname{int} \overline{C} = \operatorname{int} C$ by @prop:cvxh-closure. So $z \notin \operatorname{int}\overline{C}$, and there are points $z_k \notin \overline{C}$ with $z_k \to z$. The first case gives vectors $u_k$, which we take of length $1$. By @thm:bolzano-weierstrass-rn a subsequence tends to a vector $u$ of length $1$. From $\langle u_k, x \rangle \ge \langle u_k, z_k \rangle$ we get $\langle u, x \rangle \ge \langle u, z \rangle$ in the limit.
 :::
 
 ::: theorem thm:cvxh-separation (Separation of convex sets) {lean="none: Mathlib has the compact and closed case as geometric_hahn_banach_compact_closed"}
@@ -81,7 +81,7 @@ Let $C \subseteq \mathbb{R}^n$ be convex and $z \in C$.
 Part 1 is @lem:cvxh-point-separation with the hyperplane $\{x : \langle u, x \rangle = \langle u, z \rangle\}$. For part 2, the sets $\{z\}$ and $C$ have disjoint relative interiors, since $\operatorname{relint}\{z\} = \{z\}$. By part 3 of @thm:cvxh-separation a hyperplane $H = \{\langle u, x \rangle = c\}$ has $\langle u, z \rangle \le c \le \langle u, x \rangle$ for $x \in C$, and $\{z\} \cup C \not\subseteq H$. Since $z \in C$, we get $\langle u, z \rangle = c$. So $H$ supports $C$ at $z$ and does not contain $C$.
 :::
 
-If $C$ has no interior points, part 1 says little: a hyperplane that contains $\operatorname{aff} C$ supports $C$ at each point. Part 2 is the useful form. It works at the points of $C \setminus \operatorname{relint} C$, the relative boundary that lies in $C$.
+If $C$ has no interior points, part 1 says little, since a hyperplane that contains $\operatorname{aff} C$ supports $C$ at each point. Then part 2 is the useful form.
 
 ::: check chk:cvxh-separation
 

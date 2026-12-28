@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.03pt" height="140.75pt" viewBox="0 0 283.03 140.75">
-<!-- figure g26-cvxh-discs from figs/G26/g26-cvxh-discs.py, function discs; no label -->
-<metadata id="m3-figure">{"name": "g26-cvxh-discs", "source": "figs/G26/g26-cvxh-discs.py", "function": "discs", "labels": [], "sha256": "3843253ea0cee96d60dcc6fbfec2f77ec1f7a8d828b64c09e0bd776a7d6b26ed", "alt": "Two pictures. Left: three equal circles whose centres form an equilateral triangle. Each two circles overlap, but a small curved triangle in the middle is in none of the three discs. Right: four equal circles about the corners of a small square. Each three overlap, and a shaded part about the centre of the square lies in all four."}</metadata>
+<!-- figure g26-cvxh-discs from figs/G26/g26-cvxh-discs.py, function discs; fig:cvxh-discs -->
+<metadata id="m3-figure">{"name": "g26-cvxh-discs", "source": "figs/G26/g26-cvxh-discs.py", "function": "discs", "labels": ["fig:cvxh-discs"], "sha256": "70c76b4d6c4b4552f4dc3d5ba1bb3bc8b28bd58dd8b7814546763f8cce1be646", "alt": "Two pictures. Left: three equal circles whose centres form an equilateral triangle. Each two circles overlap, but a small dark triangle with curved sides in the middle is in none of the three discs. Right: four equal circles about the corners of a small square. Each three overlap, and a shaded part about the centre of the square lies in all four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -48,7 +48,7 @@
 <g clip-path="url(#clip-2)">
 <path fill="none" stroke-width="0.897" stroke="#0d9488" stroke-miterlimit="10" d="M 126.14 -73.67 C 126.14 -58.14 113.55 -45.55 98.02 -45.55 C 82.49 -45.55 69.9 -58.14 69.9 -73.67 C 69.9 -89.21 82.49 -101.79 98.02 -101.79 C 113.55 -101.79 126.14 -89.21 126.14 -73.67 Z M 126.14 -73.67 " transform="matrix(0.997, 0, 0, -0.997, -11.094, 2.669)"/>
 </g>
-<path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 74.1 -59.05 C 74.1 -58.28 73.48 -57.65 72.71 -57.65 C 71.94 -57.65 71.31 -58.28 71.31 -59.05 C 71.31 -59.82 71.94 -60.44 72.71 -60.44 C 73.48 -60.44 74.1 -59.82 74.1 -59.05 Z M 74.1 -59.05 " transform="matrix(0.997, 0, 0, -0.997, -11.094, 2.669)"/>
+<path fill="#1f2328" stroke-width="0.299" stroke="#1f2328" stroke-miterlimit="10" d="M 74.75 -57.88 L 74.41 -57.88 L 74.07 -57.91 L 73.73 -57.94 L 71.69 -57.94 L 71.35 -57.91 L 71.01 -57.88 L 70.67 -57.88 L 70.87 -58.17 L 71.07 -58.45 L 71.4 -59.02 L 71.6 -59.3 L 71.77 -59.61 L 71.94 -59.9 L 72.09 -60.21 L 72.25 -60.49 L 72.43 -60.8 L 72.57 -61.09 L 72.71 -61.4 L 72.88 -61.09 L 73.02 -60.8 L 73.19 -60.49 L 73.33 -60.21 L 73.5 -59.9 L 73.67 -59.61 L 73.84 -59.3 L 74.01 -59.02 L 74.21 -58.73 L 74.38 -58.45 L 74.58 -58.17 Z M 74.75 -57.88 " transform="matrix(0.997, 0, 0, -0.997, -11.094, 2.669)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="56.716" y="133.269"/>
 </g>

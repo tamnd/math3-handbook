@@ -26,7 +26,7 @@ lies in both hulls.
 Now let $m = n + 2$ with the hypothesis on $n + 1$ points. The map $\mu \mapsto \sum_i \mu_i (x_i, 1)$ from $\mathbb{R}^{n+2}$ to $\mathbb{R}^{n+1}$ is linear. Its image contains $n + 1$ linearly independent vectors, so its kernel has the dimension $1$ by @thm:rank-nullity-maps. The kernel is the set of affine relations. A relation $\mu \ne 0$ has all $\mu_i \ne 0$, since otherwise $n + 1$ of the points would have a relation. Let $\{I', J'\}$ be a Radon partition with a common point $q = \sum_{I'} \alpha_i x_i = \sum_{J'} \beta_j x_j$, two convex combinations. Put $\nu_i = \alpha_i$ for $i \in I'$ and $\nu_j = -\beta_j$ for $j \in J'$. Then $\nu$ is an affine relation, and $\nu \ne 0$, so $\nu = c\mu$ with $c \ne 0$. Hence all $\nu_i \ne 0$, and $I'$ is the set where $c\mu_i > 0$. So $I' = I$ or $I' = J$, and the coefficients $\alpha_i$ are $\mu_i/s$ or $-\mu_j/s$. Thus $q = p$.
 :::
 
-Without the hypothesis on $n + 1$ points the partition need not be unique. The points $0$, $0$, $1$ and $1$ on a line allow the partitions $\{x_1, x_3\} \cup \{x_2, x_4\}$ and $\{x_1, x_2, x_3\} \cup \{x_4\}$.
+Without the hypothesis on $n + 1$ points the partition need not be unique. The three points $x_1 = 0$, $x_2 = 0$ and $x_3 = 1$ on a line allow the partitions $\{x_1\} \cup \{x_2, x_3\}$ and $\{x_2\} \cup \{x_1, x_3\}$.
 
 The program finds the relation as in @sec:cvxh-caratheodory and splits by the signs.
 
@@ -70,7 +70,7 @@ For the square it finds the point $(1, 1)$ again, and for the triangle with its 
 Look at four convex sets $C_1, \dots, C_4$ in the plane, of which each three meet. For each $i$ choose a point $x_i$ in the three sets $C_j$ with $j \ne i$. The four points have a Radon partition, say $\{x_1, x_3\}$ and $\{x_2, x_4\}$, and a Radon point $p$ (@fig:cvxh-helly). Both $x_1$ and $x_3$ lie in $C_2$ and in $C_4$, so the segment between them lies there too, and $p \in C_2 \cap C_4$. In the same way $p \in C_1 \cap C_3$. So $p$ lies in all four sets.
 
 ::: figure fig:cvxh-helly {fig=g26-cvxh-helly width=0.6}
-The proof of Helly's theorem for four sets in the plane. The point $x_i$ lies in each set except perhaps $C_i$. The four triangles are the sets $\operatorname{conv}\{x_j : j \ne i\}$, the least convex sets that the proof allows. The Radon point $p$ of the four points lies in all of them.
+The proof of Helly's theorem for four sets in the plane. The point $x_i$ lies in each set except perhaps $C_i$. The four triangles are the sets $\operatorname{conv}\{x_j : j \ne i\}$, the least convex sets that the proof allows. Their edges are drawn a little inside, so that all of them can be seen. The Radon point $p$ of the four points lies in all four.
 :::
 
 ::: theorem thm:cvxh-helly (Helly's theorem) {lean="none: Mathlib has it as Convex.helly_theorem"}
@@ -89,7 +89,6 @@ Each hypothesis is needed.
 
 - Convexity: the sets $\{0, 1\}$, $\{1, 2\}$ and $\{0, 2\}$ in $\mathbb{R}$ meet two by two, but not all three.
 - Finitely many sets: the closed half-lines $[k, \infty)$ with $k = 1, 2, \dots$ are convex, and each finitely many of them meet, but no point lies in all of them.
-- Closed sets: the intervals $(0, 1/k]$ are bounded and convex, and again each finitely many meet, but all of them have no common point.
 
 For infinite families, one compact set and closed other sets are enough.
 

@@ -56,52 +56,7 @@ The points $(1, 1/k)$ lie in this set, but their limit $(1, 0)$ does not. So $\o
 
 ## The step in a program
 
-The proof gives an algorithm: find an affine relation, subtract the right multiple of it, and repeat. The program of this chapter works with exact rational numbers in Go. It finds an affine relation as a vector in the kernel of a matrix. The matrix has one row for each coordinate and a last row of ones. Then the step of the proof subtracts $t$ times the relation, with the least ratio $t$.
-
-```go file=examples/G26/helly/helly.go region=caratheodory
-// Caratheodory takes weights w_i > 0 with sum 1 and returns indices and
-// new positive weights with the same point sum w_i pts[i], such that the
-// points that are left are affinely independent. Each step subtracts
-// t c from w, where c is an affine relation and t = min w_i / c_i over
-// c_i > 0; at least one weight becomes 0 and its point is dropped.
-func Caratheodory(pts []Vec, w []*big.Rat) ([]int, []*big.Rat) {
-    idx := make([]int, len(pts))
-    wt := make([]*big.Rat, len(pts))
-    for i := range pts {
-        idx[i] = i
-        wt[i] = new(big.Rat).Set(w[i])
-    }
-    for {
-        sub := make([]Vec, len(idx))
-        for i, j := range idx {
-            sub[i] = pts[j]
-        }
-        c := AffineRelation(sub)
-        if c == nil {
-            return idx, wt
-        }
-        var t *big.Rat
-        for i, ci := range c {
-            if ci.Sign() > 0 {
-                q := new(big.Rat).Quo(wt[i], ci)
-                if t == nil || q.Cmp(t) < 0 {
-                    t = q
-                }
-            }
-        }
-        var idx2 []int
-        var wt2 []*big.Rat
-        for i := range idx {
-            wi := new(big.Rat).Sub(wt[i], new(big.Rat).Mul(t, c[i]))
-            if wi.Sign() > 0 {
-                idx2 = append(idx2, idx[i])
-                wt2 = append(wt2, wi)
-            }
-        }
-        idx, wt = idx2, wt2
-    }
-}
-```
+The proof gives an algorithm: find an affine relation, subtract the right multiple of it, and repeat. The function `Caratheodory` in `examples/G26/helly/helly.go` does this with exact rational numbers. It finds an affine relation as a vector in the kernel of a matrix with one row for each coordinate and a last row of ones. Each step drops at least one point, so the loop ends.
 
 For the hexagon with all weights $\frac16$ the program prints `[0 3] [1/2 1/2]`. Its first relation is not the one above, and it ends with $0 = \frac12 x_1 + \frac12 x_4$. So the result of the theorem is not unique, and sometimes fewer than $\dim A + 1$ points are enough.
 

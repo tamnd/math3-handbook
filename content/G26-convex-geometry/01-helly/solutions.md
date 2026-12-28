@@ -117,7 +117,7 @@ Write $x = \lambda_0 a + \sum_{i = 1}^{m} \lambda_i a_i$ with $a_i \in A$, all $
 ::: solution exr:cvxh-lean-radon
 Multiply out: $(c - b)a - (c - a)b + (b - a)c = ca - ab - cb + ab + bc - ac = 0$, and $(c - b) - (c - a) + (b - a) = 0$. If $a < c$, the coefficients $c - b \ge 0$ at $a$ and $b - a \ge 0$ at $c$ are the positive side, and $-(c - a) < 0$ at $b$ is the negative side. So the partition is $\{a, c\}$ and $\{b\}$, with the Radon point
 $$b = \frac{c - b}{c - a}\, a + \frac{b - a}{c - a}\, c.$$
-In Lean the hull of two points is a segment, and on the line a segment is a closed interval.
+If $a = c$, the three points are equal, and this partition works too. In Lean the hull of two points is a segment, and on the line a segment is a closed interval.
 
 ```lean
 theorem radon_line (a b c : ℝ) (h1 : a ≤ b) (h2 : b ≤ c) :

@@ -48,8 +48,23 @@ for k in range(360):
     CORE.append((r * u[0], r * u[1]))
 assert all(math.dist(p, c) <= 1 + 1e-9 for p in CORE for c in SQ)
 
+
+def between(c, p, q, k=12):
+    """Points of the short arc of the circle about c from p to q."""
+    a = math.atan2(p[1] - c[1], p[0] - c[0])
+    b = math.atan2(q[1] - c[1], q[0] - c[0])
+    d = (b - a + math.pi) % (2 * math.pi) - math.pi
+    return [(c[0] + math.cos(a + d * i / k), c[1] + math.sin(a + d * i / k)) for i in range(k)]
+
+
+# The hole: its corners are the inner crossing points of two circles, at S/(2 sqrt 3) - sqrt(1 - S^2/4) from the centre.
+H = S / (2 * math.sqrt(3)) - math.sqrt(1 - S * S / 4)
+COR = [(-H * c[0] / math.hypot(*c), -H * c[1] / math.hypot(*c)) for c in TRI]
+HOLE = [p for i in range(3) for p in between(TRI[i], COR[(i + 1) % 3], COR[(i + 2) % 3])]
+assert H > 0 and all(min(math.dist(p, c) for c in TRI) >= 1 - 1e-9 for p in HOLE)
+
 ALT = ("Two pictures. Left: three equal circles whose centres form an equilateral triangle. Each two circles overlap, "
-       "but a small curved triangle in the middle is in none of the three discs. Right: four equal circles about the "
+       "but a small dark triangle with curved sides in the middle is in none of the three discs. Right: four equal circles about the "
        "corners of a small square. Each three overlap, and a shaded part about the centre of the square lies in all four.")
 
 
@@ -59,7 +74,7 @@ def discs(a, b):
         c.view(-2.1, 2.1, -2.1, 2.1)
     for c, col in zip(TRI, COLS):
         a.circle(c, 1, color=col, width=0.9)
-    a.point((0, 0), hollow=True, r=1.4)
+    a.polygon(HOLE, color="ink", width=0.3, fill="ink")
     for c, col in zip(SQ, COLS):
         b.circle(c, 1, color=col, width=0.9)
     b.polygon(CORE, color="ink", width=0.5, fill=tint("ink", 0.75))

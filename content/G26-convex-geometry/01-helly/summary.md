@@ -21,6 +21,6 @@ title: Summary
 | $\operatorname{int} A$, $\overline{A}$ | the interior and the closure of $A$ | @sec:cvxh-hulls |
 | $\operatorname{pos} A$ | the nonnegative combinations of points of $A$ | @sec:cvxh-caratheodory |
 | $\operatorname{diam} A$ | the diameter of $A$ | @sec:cvxh-uses |
-| $\langle x, y \rangle$, $\lvert x \rvert$ | the inner product and the norm | @sec:cvxh-separation |
+| $\langle x, y \rangle$, $\lvert x \rvert$ | the inner product and the norm | the introduction |
 | $\operatorname{ext} K$ | the extreme points of $K$ | @sec:cvxh-extreme |
 | $y \otimes w$ | the matrix with the entries $y_k w_l$ | @sec:cvxh-tverberg |

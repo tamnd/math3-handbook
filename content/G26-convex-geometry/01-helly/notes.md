@@ -12,7 +12,7 @@ Tverberg's theorem is from [@tverberg1966]. Birch proved the case $d = 2$ in 195
 
 ## The topological Tverberg theorem
 
-Bárány and Soberón state it in their letters as follows [@baranysoberon2018, Theorem 2.2]. Let $n = (r - 1)(d + 1)$, let $r$ be a prime power, and let $f$ be a continuous map from the $d$-skeleton of the simplex $\Delta_n$ to $\mathbb{R}^d$. Then there are disjoint faces $F_1, \dots, F_r$ of $\Delta_n$ whose images $f(F_j)$ have a common point. After the theorem they report the following. Bárány, Shlosman and Szűcs proved the case of a prime $r$ in 1981, and Özaydin the case of a prime power in 1987. Frick found counterexamples for each $r$ that is not a prime power. His example has $r = 6$ and $d = 19$.
+Bárány and Soberón state it as follows, with their symbols [@baranysoberon2018, Theorem 2.2]. Let $N = (r - 1)(d + 1)$, let $r$ be a prime power, and let $f$ be a continuous map from the $d$-skeleton of the simplex $\Delta_N$ to $\mathbb{R}^d$. Then there are disjoint faces $F_1, \dots, F_r$ of $\Delta_N$ whose images $f(F_j)$ have a common point. After the theorem they report the following. Bárány, Shlosman and Szűcs proved the case of a prime $r$ in 1981, and Özaydin the case of a prime power in 1987. Frick found counterexamples for each $r$ that is not a prime power. His example has $r = 6$ and $d = 19$.
 
 ## Where it goes
 

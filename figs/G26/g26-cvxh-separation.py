@@ -26,7 +26,7 @@ M = ((X0[0] + P[0]) / 2, (X0[1] + P[1]) / 2)
 D = (-N[1], N[0])
 assert all(N[0] * (x - P[0]) + N[1] * (y - P[1]) <= 1e-9 for x, y in zip(EX[::100], EY[::100]))
 ELL = [(A * math.cos(t), B * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 145)]
-HYP = [(x, 1 / x) for x in np.linspace(0.26, 4.0, 120)]
+HYP = [(x, 1 / x) for x in np.linspace(0.26, 4.3, 130)]
 
 ALT = ("Two pictures. Left: a shaded ellipse, a point x outside it, the nearest point p on its edge and the segment "
        "from p to x. Two parallel lines cross this segment at right angles, one through p, which touches the ellipse, "
@@ -47,10 +47,10 @@ def separation(a, b):
     through(a, P, D, 1.05)
     through(a, M, D, 1.05)
     a.segment(P, X0, color="ink", width=0.7, dash="dashed")
-    a.point(P, "p", pos="left")
+    a.point(P, "p", pos="below left")
     a.point(X0, "x", pos="right")
     b.view(-0.6, 4.4, -1.4, 3.6)
-    b.region(HYP + [(4.0, 3.85), (0.26, 3.85)], color="series1", edge=None)
+    b.region(HYP + [(4.3, 3.85), (0.26, 3.85)], color="series1", edge=None)
     b.curve(HYP, color="ink", width=0.9)
     b.region([(-0.5, 0), (4.3, 0), (4.3, -1.3), (-0.5, -1.3)], color="series2", edge=None)
     b.segment((-0.5, 0), (4.3, 0), color="ink", width=0.9)

@@ -47,7 +47,7 @@ Let $v_0, \dots, v_n$ be affinely independent. Prove that each point of their si
 :::
 
 ::: exercise exr:cvxh-exposed {level=2}
-A point $x$ of a convex set $C$ is exposed if a supporting hyperplane $H$ has $C \cap H = \{x\}$. Prove that exposed points are extreme, and that each extreme point of the hull of a finite set is exposed. Find an extreme point of the hull of the discs of radius $1$ about $(\pm 1, 0)$ that is not exposed.
+A point $x$ of a convex set $C$ is *exposed* if a supporting hyperplane $H$ has $C \cap H = \{x\}$. Prove that exposed points are extreme, and that each extreme point of the hull of a finite set is exposed. Find an extreme point of the hull of the discs of radius $1$ about $(\pm 1, 0)$ that is not exposed.
 :::
 
 ::: exercise exr:cvxh-hexagon {level=3}

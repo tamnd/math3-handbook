@@ -19,13 +19,13 @@ Let $A_0, \dots, A_n \subseteq \mathbb{R}^n$, and let $q \in \operatorname{conv}
 This is the **colourful Carathéodory theorem**. With $A_0 = \dots = A_n = A$ it gives @thm:cvxh-caratheodory in $\mathbb{R}^n$.
 
 ::: proof
-Move $q$ to $0$. By @thm:cvxh-caratheodory there are finite sets $B_i \subseteq A_i$ with $0 \in \operatorname{conv} B_i$. There are finitely many rainbow sets $R = \{b_0, \dots, b_n\}$ with $b_i \in B_i$. Each $\operatorname{conv} R$ is compact by @cor:cvxh-hull-compact. Choose $R$ with the least distance $\delta$ from $0$ to $\operatorname{conv} R$, and suppose $\delta > 0$.
+Move $q$ to $0$. By @thm:cvxh-caratheodory there are finite sets $B_i \subseteq A_i$ with $0 \in \operatorname{conv} B_i$. There are finitely many choices $b_0 \in B_0, \dots, b_n \in B_n$. Each choice gives a rainbow set $R = \{b_0, \dots, b_n\}$, and some of the $b_i$ may be equal. Each $\operatorname{conv} R$ is compact by @cor:cvxh-hull-compact. Take a choice with the least distance $\delta$ from $0$ to $\operatorname{conv} R$, and suppose $\delta > 0$.
 
-Let $p$ be the point of $\operatorname{conv} R$ nearest to $0$. By @prop:cvxh-nearest, $\langle p, y \rangle \ge |p|^2$ for all $y \in \operatorname{conv} R$. Write $p = \sum_i \lambda_i b_i$ with $\lambda_i \ge 0$. The average of the numbers $\langle p, b_i \rangle$ with the weights $\lambda_i$ is $|p|^2$, and none is smaller. So each $b_i$ with $\lambda_i > 0$ lies in the hyperplane $H = \{x : \langle p, x \rangle = |p|^2\}$. Then $p \in \operatorname{conv}(R \cap H)$, and $\operatorname{aff}(R \cap H)$ has dimension at most $n - 1$. By @thm:cvxh-caratheodory, $p$ is a convex combination of at most $n$ points of $R$. So $p \in \operatorname{conv}(R \setminus \{b_j\})$ for some colour $j$.
+Let $p$ be the point of $\operatorname{conv} R$ nearest to $0$. By @prop:cvxh-nearest, $\langle p, y \rangle \ge |p|^2$ for all $y \in \operatorname{conv} R$. Write $p = \sum_i \lambda_i b_i$ with $\lambda_i \ge 0$. The average of the numbers $\langle p, b_i \rangle$ with the weights $\lambda_i$ is $|p|^2$, and none is smaller. So each $b_i$ with $\lambda_i > 0$ lies in the hyperplane $H = \{x : \langle p, x \rangle = |p|^2\}$. Then $p \in \operatorname{conv}(R \cap H)$, and $\operatorname{aff}(R \cap H)$ has dimension at most $n - 1$. By @thm:cvxh-caratheodory, $p$ is a convex combination of at most $n$ points of $R$. For each of these points we fix one index $i$ with $b_i$ equal to it. At least one index $j$ is left, and $p \in \operatorname{conv}\{b_i : i \ne j\}$.
 
-Since $0 \in \operatorname{conv} B_j$ and $\langle p, 0 \rangle = 0$, some $b \in B_j$ has $\langle p, b \rangle \le 0$. Put $b$ in the place of $b_j$. The new rainbow set $R'$ has $p$ and $b$ in its hull. For $0 < t \le 1$,
+Since $0 \in \operatorname{conv} B_j$ and $\langle p, 0 \rangle = 0$, some $b \in B_j$ has $\langle p, b \rangle \le 0$. Put $b$ in the place of $b_j$. The new rainbow set has $p$ and $b$ in its hull. For $0 < t \le 1$,
 $$|p + t(b - p)|^2 = |p|^2 + 2t\langle p, b - p \rangle + t^2|b - p|^2,$$
-and $\langle p, b - p \rangle \le -|p|^2 < 0$. For small $t$ the value is less than $\delta^2$, which contradicts the choice of $R$. So $\delta = 0$, and $0 \in \operatorname{conv} R$ since this hull is closed.
+and $\langle p, b - p \rangle \le -|p|^2 < 0$. For small $t$ the value is less than $\delta^2$, which contradicts the least distance. So $\delta = 0$, and $0 \in \operatorname{conv} R$ since this hull is closed.
 :::
 
 ## Tverberg's theorem
@@ -67,7 +67,7 @@ for every $j$, since the weights $r\lambda_i$ with $i \in I_j$ add to $1$.
 
 In the example $n = 2$, $r = 3$ and $N = 7$. The function `Tverberg` in `examples/G26/helly/helly.go` tries the partitions in order and tests the corners of the common part. It finds the partition above. With only the first six points, it finds no partition into three parts.
 
-A common point $p$ of $r$ hulls has depth at least $r$. Indeed, a closed half-space $H$ with $p \in H$ meets each part, or else the open half-space outside $H$ contains that hull and $p$. For $N$ points, $r = \lceil N/(n + 1) \rceil$ satisfies $(r - 1)(n + 1) + 1 \le N$. So Tverberg's theorem gives a second proof of @thm:cvxh-centerpoint.
+A common point $p$ of $r$ hulls has depth at least $r$. Indeed, a closed half-space $H$ with $p \in H$ meets each part, or else the open half-space outside $H$ contains that hull and $p$. For $N$ points, $r = \lceil N/(n + 1) \rceil$ satisfies $(r - 1)(n + 1) + 1 \le N$. Apply Tverberg's theorem to $(r - 1)(n + 1) + 1$ of the points, and put the other points into any parts. The hulls only grow, so they keep a common point. This gives a second proof of @thm:cvxh-centerpoint.
 
 ::: check chk:cvxh-tverberg
 

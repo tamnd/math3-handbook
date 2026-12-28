@@ -28,8 +28,6 @@ On the line we tested pairs, and in the plane we test triples. In $\mathbb{R}^n$
 $$A_0 = \{x : x_1 + \dots + x_n \le -1\}, \qquad A_i = \{x : x_i \ge 0\} \quad (i = 1, \dots, n).$$
 If we omit $A_0$, the origin lies in the other $n$ sets. If we omit $A_j$ with $j \ge 1$, the point $-e_j$ lies in the other $n$ sets, since its coordinate sum is $-1$. But no point lies in all $n + 1$ sets: if $x_i \ge 0$ for all $i$, then $x_1 + \dots + x_n \ge 0 > -1$.
 
-The plan of the chapter follows from these examples. @sec:cvxh-hulls defines hulls and the dimension of a convex set. @sec:cvxh-caratheodory writes points of a hull with few points, and @sec:cvxh-radon-helly proves the theorems of Radon and Helly. @sec:cvxh-uses applies Helly's theorem. @sec:cvxh-separation and @sec:cvxh-extreme separate convex sets and study their extreme points. @sec:cvxh-tverberg adds colours and proves Tverberg's theorem.
-
 ::: check chk:cvxh-opening
 
 1. Find the largest left end of the intervals $[1, 5]$, $[2, 8]$, $[4, 6]$, $[0, 4.5]$ and $[3, 9]$, and the common part of all five.

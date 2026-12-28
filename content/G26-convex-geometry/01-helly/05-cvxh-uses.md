@@ -2,7 +2,7 @@
 title: What Helly's theorem finds
 ---
 
-Helly's theorem turns a question about all sets of a family into a question about $n + 1$ of them. This section shows three uses: a centre point of finitely many points, the least ball around a set of given diameter, and a line through many segments. A fourth use, Kirchberger's theorem, separates two finite sets.
+Helly's theorem turns a question about all sets of a family into a question about $n + 1$ of them. This section shows four uses.
 
 ## Centre points
 
@@ -10,7 +10,7 @@ The median of $N$ numbers has at least $N/2$ of the numbers on each side, if we 
 
 Let $x_1, \dots, x_N$ be points of $\mathbb{R}^n$, where repeated points are allowed and count with their number. The depth of a point $q$ is the least number of indices $i$ with $x_i \in H$, over all closed half-spaces $H$ that contain $q$. A **centre point** of the points is a point of depth at least $N/(n + 1)$.
 
-Take the corners $x_1 = (0, 0)$, $x_2 = (2, 0)$, $x_3 = (0, 2)$ and $x_4 = (2, 2)$ of a square. Its centre $(1, 1)$ is the midpoint of $x_1 x_4$ and of $x_2 x_3$. If a closed half-space $H$ contains the midpoint of two points, then it contains one of the two points. So $H$ contains at least two corners, and the half-plane $\{x_1 \ge 1\}$ contains exactly two. The depth of the centre is $2 \ge 4/3$.
+Take the corners $x_1 = (0, 0)$, $x_2 = (2, 0)$, $x_3 = (0, 2)$ and $x_4 = (2, 2)$ of a square. Its centre $(1, 1)$ is the midpoint of $x_1 x_4$ and of $x_2 x_3$. If a closed half-space $H$ contains the midpoint of two points, then it contains one of the two points. So $H$ contains at least two corners, and the half-plane $\{(x, y) : x \ge 1\}$ contains exactly two. The depth of the centre is $2 \ge 4/3$.
 
 ::: theorem thm:cvxh-centerpoint (Centre points exist) {lean="none: Mathlib does not have centre points"}
 Let $x_1, \dots, x_N$ be points of $\mathbb{R}^n$ with $N \ge 1$, and let repeated points be allowed. Then there is a point $c \in \operatorname{conv}\{x_1, \dots, x_N\}$ such that each closed half-space that contains $c$ contains $x_i$ for at least $N/(n + 1)$ indices $i$.
@@ -26,9 +26,9 @@ Let $H$ be a closed half-space with $c \in H$, and let $U$ be its complement, an
 
 The bound $N/(n + 1)$ can be the best one. Take nine points in three clusters:
 $$A = \{(0, 0), (1, 0), (0, 1)\}, \quad B = \{(12, 0), (11, 0), (11, 1)\}, \quad C = \{(6, 10), (5, 9), (7, 9)\}.$$
-The theorem gives a point of depth at least $9/3 = 3$. No point has depth $4$. Indeed, the points of $A \cup C$ satisfy $10x - 7y \le 10$, the points of $B \cup C$ satisfy $10x + 7y \ge 110$, and the points of $A \cup B$ satisfy $y \le 1$. No point $q$ satisfies all three inequalities, since $y \le 1$ gives $10x \le 17$ and $10x \ge 103$. Say that $q$ has $10x - 7y > 10$. Then the closed half-plane where $10x - 7y$ is at least its value at $q$ contains $q$ and only the three points of $B$. The other two cases are the same. So the largest depth is exactly $3$.
+The theorem gives a point of depth at least $9/3 = 3$. No point has depth $4$. Indeed, the points of $A \cup C$ satisfy $10x - 7y \le 10$, the points of $B \cup C$ satisfy $10x + 7y \ge 110$, and the points of $A \cup B$ satisfy $y \le 1$. No point $q$ satisfies all three inequalities, since $y \le 1$ gives $10x \le 17$ and $10x \ge 103$. Say that $q$ has $10x - 7y > 10$. Then the closed half-plane where $10x - 7y$ is at least its value at $q$ contains $q$ and no point of $A \cup C$, so at most the three points of $B$. The other two cases are the same. So the largest depth is exactly $3$.
 
-The program computes depths in the plane in exact arithmetic. It turns a line about $q$, because the count changes only when the line passes a point. To search for a point of large depth, it tests the given points and the crossing points of lines through two of them.
+The program computes depths in the plane in exact arithmetic. To search for a point of large depth, it tests the given points and the crossing points of lines through two of them.
 
 ```go file=examples/G26/helly/helly.go region=centerpoint
 // Centerpoint returns a candidate of largest depth and its depth. The
@@ -101,14 +101,14 @@ Let $S_1, \dots, S_m$ be finitely many vertical segments $S_i = \{a_i\} \times [
 :::
 
 ::: proof
-If all $a_i$ are equal, the vertical line $x = a_1$ meets all segments. If $m \le 2$, the line through a point of $S_1$ and a point of $S_2$ works. So let $m \ge 3$, and let not all $a_i$ be equal.
+If all $a_i$ are equal, the vertical line $x = a_1$ meets all segments. If $m \le 2$, a line through one point of each segment works. So let $m \ge 3$, and let not all $a_i$ be equal.
 
 A line that is not vertical has the form $y = sx + t$. It meets $S_i$ exactly when $(s, t)$ lies in
 $$Q_i = \{(s, t) \in \mathbb{R}^2 : b_i \le a_i s + t \le c_i\}.$$
 Each $Q_i$ is convex, as the set between two parallel lines. We show that each three sets $Q_i, Q_j, Q_k$ meet. A common line $L$ of $S_i$, $S_j$ and $S_k$ exists. If $L$ is not vertical, it gives a point of $Q_i \cap Q_j \cap Q_k$. If $L$ is vertical, then $a_i = a_j = a_k = a$, and there is an index $l$ with $a_l \ne a$. A common line of $S_i$, $S_j$ and $S_l$ is not vertical, so it meets the line $x = a$ in one point, and this point lies in $S_i \cap S_j$. So the three intervals $[b_i, c_i]$, $[b_j, c_j]$ and $[b_k, c_k]$ meet two by two. By @prop:cvxh-intervals they have a common point $y_0$, and $(0, y_0) \in Q_i \cap Q_j \cap Q_k$. Now @thm:cvxh-helly in $\mathbb{R}^2$ gives a point $(s, t)$ in all $Q_i$. The line $y = sx + t$ meets all segments.
 :::
 
-For example, the segments $S_1 = \{0\} \times [0, 1]$, $S_2 = \{1\} \times [1, 2]$ and $S_3 = \{2\} \times [3, 4]$ give the conditions $t \in [0, 1]$, $s + t \in [1, 2]$ and $2s + t \in [3, 4]$. The point $(s, t) = (1.5, 0)$ satisfies them, so the line $y = 1.5x$ meets all three. Add $S_4 = \{3\} \times [0, 1]$. A line through $S_2$ and $S_3$ has a slope at least $3 - 2 = 1$. At $x = 3$ it has a height at least $3 + 1 = 4 > 1$. So $S_2$, $S_3$ and $S_4$ have no common line, as the proposition predicts for four segments with no common line.
+For example, the segments $S_1 = \{0\} \times [0, 1]$, $S_2 = \{1\} \times [1, 2]$ and $S_3 = \{2\} \times [3, 4]$ give the conditions $t \in [0, 1]$, $s + t \in [1, 2]$ and $2s + t \in [3, 4]$. The point $(s, t) = (1.5, 0)$ satisfies them, so the line $y = 1.5x$ meets all three. Add $S_4 = \{3\} \times [0, 1]$. A line through $S_2$ and $S_3$ has a slope at least $3 - 2 = 1$. At $x = 3$ it has a height at least $3 + 1 = 4 > 1$. So $S_2$, $S_3$ and $S_4$ have no common line, and no line meets all four segments. The three segments show that the hypothesis of the proposition fails here.
 
 ## Kirchberger's theorem
 

@@ -2,11 +2,11 @@
 title: Extreme points
 ---
 
-An extreme point of a convex set $C$ is a point $x \in C$ that lies inside no segment of $C$: if $x = (1 - t)y + tz$ with $y, z \in C$ and $0 < t < 1$, then $y = z = x$. We write $\operatorname{ext} C$ for the set of extreme points. A triangle has its three corners as extreme points. The closed unit disc has the unit circle, and a closed half-plane has none. An extreme point of $\operatorname{conv} A$ lies in $A$. Indeed, if $x = \lambda_1 a_1 + (1 - \lambda_1)y$ with $a_1 \in A$, $0 < \lambda_1 < 1$ and $y \in \operatorname{conv} A$, then $a_1 = x$.
+An extreme point of a convex set $C$ is a point $x \in C$ that lies inside no segment of $C$: if $x = (1 - t)y + tz$ with $y, z \in C$ and $0 < t < 1$, then $y = z = x$. We write $\operatorname{ext} C$ for the set of extreme points. A triangle has its three corners as extreme points. The closed unit disc has the unit circle, and a closed half-plane has none. An extreme point $x$ of $\operatorname{conv} A$ lies in $A$. Indeed, write $x$ as a convex combination of points of $A$, and let $a_1$ have a weight $\lambda_1 > 0$. If $\lambda_1 = 1$, then $x = a_1$. Otherwise $x = \lambda_1 a_1 + (1 - \lambda_1)y$ with $y \in \operatorname{conv} A$, so $a_1 = x$ again.
 
 Let $K$ be convex, and let $H = \{\langle u, x \rangle = c\}$ support $K$ with $\langle u, x \rangle \ge c$ on $K$. Then $F = K \cap H$ has $\operatorname{ext} F \subseteq \operatorname{ext} K$. Let $x \in \operatorname{ext} F$ and $x = (1 - t)y + tz$ with $y, z \in K$ and $0 < t < 1$. Then $(1 - t)\langle u, y \rangle + t\langle u, z \rangle = c$, and both terms are at least their share of $c$. So $y, z \in F$, and $y = z = x$.
 
-::: theorem thm:cvxh-minkowski (Minkowski's theorem on extreme points) {lean="none: Mathlib has it as closure_convexHull_extremePoints"}
+::: theorem thm:cvxh-minkowski (Minkowski's theorem on extreme points) {lean="none: Mathlib has the Krein-Milman form, with a closure, as closure_convexHull_extremePoints"}
 Let $K \subseteq \mathbb{R}^n$ be compact and convex. Then $K = \operatorname{conv} \operatorname{ext} K$. Each point of $K$ is a convex combination of at most $\dim K + 1$ extreme points of $K$.
 :::
 
@@ -34,9 +34,9 @@ For example, $2x + y$ on the square $[0, 1]^2$ takes the values $0, 2, 1, 3$ at 
 
 ## A set whose extreme points are not closed
 
-The set $\operatorname{ext} K$ of a compact convex set need not be closed. Let $C$ be the circle $(x - 1)^2 + y^2 = 1$ in the plane $z = 0$, let $S$ be the segment from $(0, 0, -1)$ to $(0, 0, 1)$, and let $K = \operatorname{conv}(C \cup S)$. The circle passes through the origin, the midpoint of $S$. We claim
+The set $\operatorname{ext} K$ of a compact convex set need not be closed. Let $C$ be the circle $(x - 1)^2 + y^2 = 1$ in the plane $z = 0$, let $S$ be the segment from $(0, 0, -1)$ to $(0, 0, 1)$, and let $K = \operatorname{conv}(C \cup S)$. The set $K$ is compact by @cor:cvxh-hull-compact. The circle passes through the origin, the midpoint of $S$. We claim
 $$\operatorname{ext} K = (C \setminus \{0\}) \cup \{(0, 0, 1), (0, 0, -1)\}.$$
-Extreme points lie in $C \cup S$. The origin and the inner points of $S$ are midpoints of segments in $S$. Now let $q = (1 + \cos\theta, \sin\theta, 0)$ with $\theta \ne \pi$, and $f = x\cos\theta + y\sin\theta$. At the point of $C$ with the angle $\varphi$ we get $f = \cos\theta + \cos(\theta - \varphi)$, so the largest value $1 + \cos\theta > 0$ is taken only at $q$, and $f = 0$ on $S$. A combination of points of $C \cup S$ with $f = 1 + \cos\theta$ uses only $q$, so $q$ is the only point of $K$ where $f$ is largest. If $q = (1 - t)y + tz$ with $y, z \in K$ and $0 < t < 1$, then $f(y) = f(z) = f(q)$, so $y = z = q$, and $q$ is extreme. The function $\pm z$ shows the same for $(0, 0, \pm 1)$. The points of $C$ tend to the origin, which is not extreme.
+Extreme points lie in $C \cup S$. The origin and the inner points of $S$ are midpoints of segments in $S$. Now let $q = (1 + \cos\theta, \sin\theta, 0)$ with $\theta \ne \pi$, and $f = x\cos\theta + y\sin\theta$. At the point of $C$ with the angle $\varphi$ we get $f = \cos\theta + \cos(\theta - \varphi)$, so the largest value $1 + \cos\theta > 0$ is taken only at $q$, and $f = 0$ on $S$. A combination of points of $C \cup S$ with $f = 1 + \cos\theta$ uses only $q$, so $q$ is the only point of $K$ where $f$ is largest. If $q = (1 - t)a + tb$ with $a, b \in K$ and $0 < t < 1$, then $f(a) = f(b) = f(q)$, so $a = b = q$, and $q$ is extreme. The functions $z$ and $-z$ show the same for $(0, 0, 1)$ and $(0, 0, -1)$. The points of $C$ tend to the origin, which is not extreme.
 
 ::: check chk:cvxh-extreme
 
