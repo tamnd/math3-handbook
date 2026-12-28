@@ -7096,6 +7096,21 @@ Words that need a choice:
 | shift of degrees; chain of submodules; chain of three lines | phép dịch bậc; xích; chuỗi ba đường thẳng |
 | base (of a family); basis; rational quartic | cơ sở (của một họ); cơ sở; đường cong hữu tỉ bậc bốn |
 | numerical test; package test (Go) | tiêu chuẩn số; phần kiểm thử của gói |
+| twist of a scheme by Frobenius; lift of Frobenius; to shrink an open set | lược đồ xoắn; phép nâng Frobenius; thu nhỏ |
+| splitting (of an extension or a complex); to split | phép chẻ; chẻ ra |
+| supersingular; Hasse invariant; Hochschild homology | siêu kỳ dị; hệ số Hasse; đồng điều Hochschild |
+| spreading out; model over a ring | phép trải rộng; mô hình |
+| excision; affine bundle; external product | phép cắt bỏ; phân thớ afin; tích ngoài |
+| lattice; uniformizer; factorial domain | dàn; phần tử đơn trị hóa; miền phân tích duy nhất |
+| flat of a relative dimension; of pure dimension k | phẳng và có số chiều tương đối không đổi; có số chiều thuần k |
+| strict transform; lowest form; not identically zero | biến đổi ngặt; dạng bậc thấp nhất; không đồng nhất bằng 0 |
+| normal sheaf; normal cone; deformation space | bó pháp; nón pháp tuyến; không gian biến dạng |
+| splitting principle; Chern roots | nguyên lý chẻ; nghiệm Chern |
+| total Chern class; top Chern class; Chern character; Todd class | lớp Chern toàn phần; lớp Chern cao nhất; đặc trưng Chern; lớp Todd |
+| specialization (of a class); lift of a class; self-intersection formula | phép đặc biệt hóa; lớp nâng; công thức tự giao |
+| total space of a bundle; space of lines; universal subbundle | không gian toàn phần; không gian các đường thẳng; phân thớ con phổ dụng |
+| scheme of zeros; chart of a variety | lược đồ không điểm; mảnh, while a chart of a manifold is bản đồ |
+| quintic threefold; complex multiplication; dual plane | đa tạp ba chiều bậc năm; phép nhân phức; mặt phẳng đối ngẫu |
 
 Terms that the plan homes, by chapter. The short words đường cong siêu eliptic, đường cong chính tắc and số tự giao are forms of concepts of G6 and G7, so three terms below are longer. The text may write the short word after the first use.
 
