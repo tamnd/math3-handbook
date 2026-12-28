@@ -1,0 +1,11 @@
+key: smith2018
+type: book
+authors: [Stephen D. Smith]
+title: "Applying the Classification of Finite Simple Groups: A User's Guide"
+publisher: American Mathematical Society
+series: Mathematical Surveys and Monographs
+volume: 230
+year: 2018
+doi: 10.1090/surv/230
+open: false
+note: Explains how theorems on finite groups follow from the list of the finite simple groups, with Schreier's conjecture as one of the first examples.

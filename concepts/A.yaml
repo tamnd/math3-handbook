@@ -9178,3 +9178,117 @@
     vi: định lý cấp lẻ
   home: A15/06-frobenius-groups/08-frbg-exceptional
   prerequisites: [solvable-group]
+- id: p-core
+  term:
+    en: p-core
+    vi: p-lõi
+  forms:
+    en: [p-cores]
+    vi: [các p-lõi]
+  home: A15/07-fitting-subgroups/02-gfit-fitting
+  prerequisites: [p-group, sylow-subgroup, characteristic-subgroup]
+- id: fitting-subgroup
+  term:
+    en: Fitting subgroup
+    vi: nhóm con Fitting
+  forms:
+    en: [Fitting subgroups]
+    vi: [các nhóm con Fitting]
+  home: A15/07-fitting-subgroups/02-gfit-fitting
+  prerequisites: [nilpotent-group, p-core]
+- id: subnormal-subgroup
+  term:
+    en: subnormal subgroup
+    vi: nhóm con á chuẩn tắc
+  forms:
+    en: [subnormal subgroups]
+    vi: [các nhóm con á chuẩn tắc]
+  home: A15/07-fitting-subgroups/03-gfit-subnormal
+  prerequisites: [normal-subgroup]
+- id: quasisimple-group
+  term:
+    en: quasisimple group
+    vi: nhóm tựa đơn
+  forms:
+    en: [quasisimple groups]
+    vi: [các nhóm tựa đơn]
+  home: A15/07-fitting-subgroups/04-gfit-components
+  prerequisites: [perfect-group, simple-group]
+- id: component-of-group
+  term:
+    en: component of a group
+    vi: thành phần của nhóm
+  forms:
+    en: [components of a group, component of the group]
+    vi: [các thành phần của nhóm]
+  home: A15/07-fitting-subgroups/04-gfit-components
+  prerequisites: [quasisimple-group, subnormal-subgroup]
+- id: layer-of-group
+  term:
+    en: layer of a group
+    vi: tầng của nhóm
+  forms:
+    en: [layers of a group, layer of the group]
+    vi: [các tầng của nhóm]
+  home: A15/07-fitting-subgroups/04-gfit-components
+  prerequisites: [component-of-group]
+- id: generalized-fitting-subgroup
+  term:
+    en: generalized Fitting subgroup
+    vi: nhóm con Fitting suy rộng
+  forms:
+    en: [generalized Fitting subgroups]
+    vi: [các nhóm con Fitting suy rộng]
+  home: A15/07-fitting-subgroups/05-gfit-generalized
+  prerequisites: [fitting-subgroup, layer-of-group]
+- id: p-solvable-group
+  term:
+    en: p-solvable group
+    vi: nhóm p-giải được
+  forms:
+    en: [p-solvable groups]
+    vi: [các nhóm p-giải được]
+  home: A15/07-fitting-subgroups/06-gfit-p-solvable
+  prerequisites: [solvable-group, p-group]
+- id: almost-simple-group
+  term:
+    en: almost simple group
+    vi: nhóm hầu đơn
+  forms:
+    en: [almost simple groups]
+    vi: [các nhóm hầu đơn]
+  home: A15/07-fitting-subgroups/07-gfit-almost-simple
+  prerequisites: [simple-group, inner-automorphism]
+- id: outer-automorphism-group
+  term:
+    en: outer automorphism group
+    vi: nhóm tự đẳng cấu ngoài
+  forms:
+    en: [outer automorphism groups]
+    vi: [các nhóm tự đẳng cấu ngoài]
+  home: A15/07-fitting-subgroups/07-gfit-almost-simple
+  prerequisites: [automorphism, inner-automorphism]
+- id: synthematic-total
+  term:
+    en: synthematic total
+    vi: hệ năm bộ ghép cặp (synthematic total)
+  forms:
+    en: [synthematic totals]
+    vi: [các hệ năm bộ ghép cặp]
+  home: A15/07-fitting-subgroups/07-gfit-almost-simple
+  prerequisites: [permutation]
+- id: schreier-conjecture
+  term:
+    en: Schreier's conjecture
+    vi: giả thuyết Schreier
+  home: A15/07-fitting-subgroups/07-gfit-almost-simple
+  prerequisites: [outer-automorphism-group, solvable-group]
+- id: solvable-radical
+  term:
+    en: solvable radical
+    vi: căn giải được
+  forms:
+    en: [solvable radicals]
+    vi: [các căn giải được]
+  home: A15/07-fitting-subgroups/08-gfit-radical
+  prerequisites: [solvable-group, characteristic-subgroup]
