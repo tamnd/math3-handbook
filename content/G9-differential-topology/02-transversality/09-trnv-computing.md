@@ -32,7 +32,7 @@ Input: a box $B$ with the centre $c$, and the enclosures of $F(c)$ and of $DF(B)
 
 1. Take the matrix of the middle points of the enclosure of $DF(B)$, and compute an approximate inverse $Y$ of it in floating point numbers. Every invertible $Y$ is allowed.
 2. Compute a box that contains
-$$ K(B) = c - Y F(c) + \bigl( I - Y \, DF(B) \bigr) (B - c) . $$ {#eq:trnv-krawczyk}
+$$ K(B) = c - Y F(c) + \bigl( I - Y \, DF(B) \bigr) (B - c) . $$
 
 Output: "exactly one zero, and it is transverse" if $K(B)$ lies in the interior of $B$. "No zero" if $K(B)$ and $B$ have no common point. Otherwise "no decision".
 :::
