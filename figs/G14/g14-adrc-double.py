@@ -6,7 +6,7 @@ DX, DY = 2.6, 1.35
 A, B = 0.62, 0.36                     # half the size of the place for one term
 
 ALT = ("Nine terms C^{p,q} in a square, with p from 0 to 2 to the right and q from 0 to 2 upwards. Arrows d go to the right. "
-       "Arrows for the Cech differential go up, with a plus sign for p = 0 and p = 2 and a minus sign for p = 1. "
+       "Arrows for the Cech differential go up, with no sign for p = 0 and p = 2 and a minus sign for p = 1. "
        "Dashed diagonals join the terms with the same sum p + q = n, for n from 0 to 4.")
 
 SIGN = {p: (-1) ** p for p in range(3)}

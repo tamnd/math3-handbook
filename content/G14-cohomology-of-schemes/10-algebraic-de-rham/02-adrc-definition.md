@@ -62,14 +62,16 @@ The full cochains give the same groups. If a cover $\mathfrak{V}$ refines $\math
 ::: proof
 Let $\Omega^\bullet_X \to \mathcal{I}^\bullet$ be as in @eq:adrc-hyper.
 
-*Affine open sets.* Let $V \subseteq X$ be open and affine. The sheaves $\Omega^p_X$ and $\mathcal{I}^p$ have no higher cohomology on $V$ (@thm:cech-affine, @thm:drvf-flasque). The cone of $\Omega^\bullet_X|_V \to \mathcal{I}^\bullet|_V$ is an acyclic complex that is bounded below, and its terms are sums of such sheaves. By @lem:drvf-acyclic-complex the sections of the cone over $V$ form an acyclic complex. So $\Omega^\bullet_X(V) \to \mathcal{I}^\bullet(V)$ is a quasi-isomorphism.
+*Affine open sets.* The injective sheaves $\mathcal{I}^p$ are flasque (@lem:shfc-injective-flasque). Let $V \subseteq X$ be open and affine. The sheaves $\Omega^p_X$ and $\mathcal{I}^p$ have no higher cohomology on $V$ (@thm:cech-affine, @thm:drvf-flasque). The cone of $\Omega^\bullet_X|_V \to \mathcal{I}^\bullet|_V$ is an acyclic complex that is bounded below, and its terms are sums of such sheaves. By @lem:drvf-acyclic-complex the sections of the cone over $V$ form an acyclic complex. So $\Omega^\bullet_X(V) \to \mathcal{I}^\bullet(V)$ is a quasi-isomorphism.
 
 *The first map.* Consider the morphism of double complexes $\check{C}^q(\mathfrak{U}, \Omega^p_X) \to \check{C}^q(\mathfrak{U}, \mathcal{I}^p)$. For fixed $q$ it is a finite product of the maps of the first step, for the intersections of $q + 1$ sets. So it is a quasi-isomorphism on the total complexes (@cor:chcx-rows-qis).
 
-*The second map.* The sheaf $\mathcal{I}^p$ is flasque. So for each $p$ the complex $\check{C}^\bullet(\mathfrak{U}, \mathcal{I}^p)$ is a resolution of $\Gamma(X, \mathcal{I}^p)$ (part 1 of @thm:grss-cech). By @prop:dbcx-resolution-each the map from $\Gamma(X, \mathcal{I}^\bullet)$ to the total complex is a quasi-isomorphism. The two maps together give @eq:adrc-cech.
+*The second map.* Since $\mathcal{I}^p$ is flasque, for each $p$ the complex $\check{C}^\bullet(\mathfrak{U}, \mathcal{I}^p)$ is a resolution of $\Gamma(X, \mathcal{I}^p)$ (part 1 of @thm:grss-cech). By @prop:dbcx-resolution-each the map from $\Gamma(X, \mathcal{I}^\bullet)$ to the total complex is a quasi-isomorphism. The two maps together give @eq:adrc-cech.
 
 For fixed $p$ the restriction from the full complex to the ordered one is a quasi-isomorphism (@prop:cech-alternating), so it is one on the total complexes. The map $\lambda^\ast$ commutes with all maps above, and it is the identity on $\Gamma(X, \mathcal{I}^\bullet)$. For affine $X$ take the cover by the one set $X$.
 :::
+
+*Other complexes.* The proof uses only that the sheaves are quasi-coherent and that the differentials are $k$-linear. So @eq:adrc-cech holds for every such complex that is bounded below, for example for a part or a quotient of $\Omega^\bullet_X$. The isomorphisms commute with the connecting maps of an exact sequence $0 \to \mathcal{A}^\bullet \to \mathcal{B}^\bullet \to \mathcal{C}^\bullet \to 0$ of such complexes. For this replace $\mathcal{C}^\bullet$ by the cone of $\mathcal{A}^\bullet \to \mathcal{B}^\bullet$. The two are quasi-isomorphic, on Čech cochains too, because the sections over affine open sets form exact sequences. Up to a fixed sign the connecting map is now the projection from the cone to $\mathcal{A}^\bullet[1]$. By part 3 of @thm:grss-cartan-eilenberg the map $\mathcal{A}^\bullet \to \mathcal{B}^\bullet$ extends to injective resolutions, and its cone extends too. The two maps of the proof respect cones and projections.
 
 ::: example ex:adrc-projective-line (The projective line)
 Let $U_0 = \operatorname{Spec} k[z]$ and $U_1 = \operatorname{Spec} k[w]$ with $w = z^{-1}$. In degree $2$ the total complex is $\Omega^1(U_0 \cap U_1)$, with the basis $z^m\,dz$ for $m \in \mathbb{Z}$. The coboundaries are the forms $dg - (\alpha_1 - \alpha_0)$. The forms $\alpha_0$ give all $z^m\,dz$ with $m \geq 0$. Since $w^j\,dw = -z^{-j-2}\,dz$, the forms $\alpha_1$ give all $m \leq -2$. The forms $dg$ have no term $z^{-1}\,dz$. So over every field
@@ -111,6 +113,5 @@ The proof of @prop:cech-cup shows that $\rho^\ast$ is homotopic to the identity 
 
 1. Let $X$ be affine and smooth of relative dimension $n$. In which degrees can $H^m_{\mathrm{dR}}(X/k)$ be nonzero?
 2. Verify $\partial\partial = 0$ from @eq:adrc-total. Where do we need the sign?
-3. Find $H^0_{\mathrm{dR}}(\mathbb{A}^1/k)$ in characteristic $0$ and in characteristic $\ell > 0$.
-4. Let $c$ and $c'$ be cochains in $\check{C}^1(\mathfrak{U}, \Omega^1_X)$. Which sign has $c \cdot c'$ against $c \cup c'$?
+3. Let $c$ and $c'$ be cochains in $\check{C}^1(\mathfrak{U}, \Omega^1_X)$. Which sign has $c \cdot c'$ against $c \cup c'$?
 :::

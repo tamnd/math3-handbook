@@ -10,8 +10,6 @@ For $m = -1$ the rule fails. No other rule helps, because $d\bigl(\sum c_mz^m\bi
 
 For $k = \mathbb{C}$ there is a reason that we can see (@fig:adrc-loop). The integral of $dg$ over a closed path is $0$ for every function $g$. But the integral of $\frac{dz}{z}$ over a loop around $0$ is $2\pi i$. The form with no integral notices the missing point.
 
-Our functions are only the Laurent polynomials. The space of forms modulo differentials still has the right dimension, one for the one hole.
-
 ## Where the rule fails more often
 
 Now let $k$ have the characteristic $\ell > 0$. (In this chapter $\ell$ is a positive characteristic. We need the letter $p$ for the degree of a form.) The denominator $m + 1$ in @eq:adrc-integral is $0$ in $k$ for all $m \equiv -1$ modulo $\ell$. So none of the forms $z^{m\ell-1}\,dz$ has an integral on $\mathbb{G}_m$. For $m \geq 1$ these forms live on the whole line $\mathbb{A}^1$, which has no hole (@fig:adrc-monomials).
@@ -19,8 +17,6 @@ Now let $k$ have the characteristic $\ell > 0$. (In this chapter $\ell$ is a pos
 ::: figure fig:adrc-monomials {fig=g14-adrc-monomials width=0.95}
 The forms $z^m\,dz$ with $-7 \leq m \leq 8$ in the characteristics $0$, $3$ and $5$. A filled circle means that the form is not the differential of a function on $\mathbb{G}_m$. The forms with $m \geq 0$ live on $\mathbb{A}^1$ too.
 :::
-
-So in characteristic $\ell$ the forms on $\mathbb{A}^1$ modulo differentials are a space of infinite dimension. For a projective scheme the numbers will stay finite in every characteristic.
 
 ## Two obstacles
 

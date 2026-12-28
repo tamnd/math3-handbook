@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.02pt" height="176.79pt" viewBox="0 0 324.02 176.79">
 <!-- figure g14-adrc-double from figs/G14/g14-adrc-double.py, function double; fig:adrc-double -->
-<metadata id="m3-figure">{"name": "g14-adrc-double", "source": "figs/G14/g14-adrc-double.py", "function": "double", "labels": ["fig:adrc-double"], "sha256": "eac06b8e4e124a9387960cf1734d3fe719c8a6fadce07a42e0b827bd2d0c94f9", "alt": "Nine terms C^{p,q} in a square, with p from 0 to 2 to the right and q from 0 to 2 upwards. Arrows d go to the right. Arrows for the Cech differential go up, with a plus sign for p = 0 and p = 2 and a minus sign for p = 1. Dashed diagonals join the terms with the same sum p + q = n, for n from 0 to 4."}</metadata>
+<metadata id="m3-figure">{"name": "g14-adrc-double", "source": "figs/G14/g14-adrc-double.py", "function": "double", "labels": ["fig:adrc-double"], "sha256": "bc3d3b9f17e9d5c5b41fbc00e5a95e5d9f216288faa4ce478ff984db3aa206a4", "alt": "Nine terms C^{p,q} in a square, with p from 0 to 2 to the right and q from 0 to 2 upwards. Arrows d go to the right. Arrows for the Cech differential go up, with no sign for p = 0 and p = 2 and a minus sign for p = 1. Dashed diagonals join the terms with the same sum p + q = n, for n from 0 to 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

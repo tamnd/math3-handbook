@@ -59,10 +59,8 @@ A field extension changes neither the Hodge numbers nor the dimensions of the gr
 
 *Degree $q = 0$.* The map $H^0(X, \mathcal{O}_X) \to H^0(X, \Omega^1_X)$ is $0$, because $H^0(X, \mathcal{O}_X) = k$.
 
-*Degree $q = 1$.* Let $K$ be the function field of $X$. By @prop:sdua-repartitions a class in $H^1(X, \mathcal{O}_X)$ is given by a family $(f_P)$ of principal parts $f_P \in K/\mathcal{O}_{X,P}$, for finitely many closed points $P$, and a class in $H^1(X, \Omega^1_X)$ by a family of principal parts of forms. The map $d$ acts on the two flasque resolutions there. So $d_1$ sends the class of $(f_P)$ to the class of $(df_P)$. By @thm:sdua-residues the sum of the residues is an isomorphism $H^1(X, \Omega^1_X) \cong k$; this is the place where we need an algebraically closed field. Let $t$ be a parameter at $P$. The derivative of $\sum c_mt^m$ is $\sum mc_mt^{m-1}$, and its coefficient at $t^{-1}$ is $0 \cdot c_0 = 0$. So all residues of $(df_P)$ are $0$, and $d_1 = 0$.
+*Degree $q = 1$.* Let $K$ be the function field of $X$. By @prop:sdua-repartitions a class in $H^1(X, \mathcal{O}_X)$ is given by a family $(f_P)$ of principal parts $f_P \in K/\mathcal{O}_{X,P}$, for finitely many closed points $P$. A class in $H^1(X, \Omega^1_X)$ is given by a family of principal parts of forms. The map $d$ acts on the two flasque resolutions there. So $d_1$ sends the class of $(f_P)$ to the class of $(df_P)$. By @thm:sdua-residues the sum of the residues is an isomorphism $H^1(X, \Omega^1_X) \cong k$; this is the place where we need an algebraically closed field. Let $t$ be a parameter at $P$. The derivative of $\sum c_mt^m$ is $\sum mc_mt^{m-1}$, and its coefficient at $t^{-1}$ is $0 \cdot c_0 = 0$. So all residues of $(df_P)$ are $0$, and $d_1 = 0$.
 :::
-
-The proof has no condition on the characteristic. The missing integral of $dz/z$, which was a defect in Section 10.1, is the reason why $H^2_{\mathrm{dR}}$ is not $0$.
 
 ## Surfaces in space
 
@@ -86,7 +84,7 @@ All terms $E_1^{p,q}$ with odd $p + q$ are $0$. Every $d_r$ changes the parity o
 Three Hodge diamonds: the projective plane, a smooth surface of degree $4$ in $\mathbb{P}^3$, and the product of $\mathbb{P}^1$ with a curve of genus $g$ (@ex:adrc-ruled). The sums of the rows, at the right of each diamond, are the dimensions of the groups $H^n_{\mathrm{dR}}$.
 :::
 
-Does the sequence always degenerate for proper $X$? In characteristic $0$ it does, and Chapter 11 proves this. In characteristic $\ell$ it can fail for surfaces, and Chapter 11 says when it holds.
+Does the sequence always degenerate for proper $X$? In characteristic $0$ it does, and Chapter 11 proves this. In characteristic $\ell$ it can fail, even for smooth projective surfaces [@antieaubhattmathew2021, Remark 4.14]. This is stated and not proved in this volume. Chapter 11 gives a condition under which the sequence degenerates.
 
 ::: check chk:adrc-spectral-sequence
 

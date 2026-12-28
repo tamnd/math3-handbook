@@ -8,8 +8,8 @@ Let $\mathcal{L}$ be an invertible sheaf on $X$, and let $e_i$ be a basis of $\m
 $$ \Bigl(\frac{dg_{ij}}{g_{ij}}\Bigr) \in \check{C}^1(\mathfrak{U}, \Omega^1_X) $$ {#eq:adrc-chern-cochain}
 is a cocycle for $\check{d}$ and is killed by $d$. It is a form of degree $1$ in the Čech degree $1$. So it is a cocycle for $\partial$ of the total degree $2$.
 
-::: definition def:adrc-chern (First Chern class in de Rham cohomology) {lean="none: the definition uses the complex of the sheaves of forms on a scheme, which Mathlib does not have"}
-Let $X$ be smooth over $k$. The **first Chern class in de Rham cohomology** of an invertible sheaf $\mathcal{L}$ is the class $c_1(\mathcal{L}) \in H^2_{\mathrm{dR}}(X/k)$ of the cocycle @eq:adrc-chern-cochain.
+::: definition def:adrc-chern (First de Rham Chern class) {lean="none: the definition uses the complex of the sheaves of forms on a scheme, which Mathlib does not have"}
+Let $X$ be smooth over $k$. The **first de Rham Chern class** of an invertible sheaf $\mathcal{L}$ is the class $c_1(\mathcal{L}) \in H^2_{\mathrm{dR}}(X/k)$ of the cocycle @eq:adrc-chern-cochain.
 :::
 
 Other bases $u_ie_i$ replace $g_{ij}$ by $g_{ij}u_j/u_i$. This adds $\check{d}\bigl(\frac{du_i}{u_i}\bigr) = -\partial\bigl(\frac{du_i}{u_i}\bigr)$, so the class does not change. A refinement of the cover restricts the cocycle. So the [first Chern class]{.idx sub="in de Rham cohomology"} $c_1(\mathcal{L})$ depends only on $\mathcal{L}$. We get $c_1(\mathcal{L} \otimes \mathcal{M}) = c_1(\mathcal{L}) + c_1(\mathcal{M})$ and $c_1(f^\ast\mathcal{L}) = f^\ast c_1(\mathcal{L})$. By construction the class lies in $F^1H^2_{\mathrm{dR}}(X/k)$.
@@ -19,7 +19,7 @@ Let $k$ be a field and $c = c_1(\mathcal{O}(1)) \in H^2_{\mathrm{dR}}(\mathbb{P}
 :::
 
 ::: proof
-By @thm:adrc-projective-space it is enough to show $c^n \neq 0$. On $U_i = \{x_i \neq 0\}$ we take the basis $e_i = x_i$. Then $g_{ij} = x_j/x_i$. Put $t_i = x_i/x_0$, so that $\frac{dg_{ij}}{g_{ij}} = \frac{dt_j}{t_j} - \frac{dt_i}{t_i}$ for $i, j \geq 1$ and $\frac{dg_{0j}}{g_{0j}} = \frac{dt_j}{t_j}$. By @eq:adrc-product the class $c^n$ has the component
+For $n = 0$ there is nothing to show. Let $n \geq 1$. By @thm:adrc-projective-space it is enough to show $c^n \neq 0$. On $U_i = \{x_i \neq 0\}$ we take the basis $e_i = x_i$. Then $g_{ij} = x_j/x_i$. Put $t_i = x_i/x_0$, so that $\frac{dg_{ij}}{g_{ij}} = \frac{dt_j}{t_j} - \frac{dt_i}{t_i}$ for $i, j \geq 1$ and $\frac{dg_{0j}}{g_{0j}} = \frac{dt_j}{t_j}$. By @eq:adrc-product the class $c^n$ has the component
 $$ \pm\,\frac{dt_1}{t_1} \wedge \Bigl(\frac{dt_2}{t_2} - \frac{dt_1}{t_1}\Bigr) \wedge \dots \wedge \Bigl(\frac{dt_n}{t_n} - \frac{dt_{n-1}}{t_{n-1}}\Bigr) = \pm\,\frac{dt_1 \wedge \dots \wedge dt_n}{t_1 \cdots t_n} $$
 on $U_0 \cap \dots \cap U_n$. By @lem:cpsp-sigma this is $\pm\tau$ with the form $\tau$ of @prop:cpsp-trace, whose class has the trace $1$. So the class is not $0$ in $H^n(\mathbb{P}^n, \Omega^n)$. The proof of @thm:adrc-projective-space shows that $H^n(\mathbb{P}^n, \Omega^n) \to H^{2n}_{\mathrm{dR}}(\mathbb{P}^n_k/k)$ is an isomorphism. Hence $c^n \neq 0$.
 :::
@@ -46,10 +46,10 @@ By @eq:adrc-kunneth the groups $H^n_{\mathrm{dR}}$ have the dimensions $1, 2g, 2
 
 ## Forms of top degree
 
-For duality we need a trace $H^{2n}_{\mathrm{dR}}(X/k) \to k$. Serre duality has a trace on $H^n(X, \Omega^n_X)$. The group $H^{2n}_{\mathrm{dR}}$ is a quotient of $H^n(X, \Omega^n_X)$. If the quotient were smaller, there would be no trace on it. So we must show that $d$ gives nothing in $H^n(X, \Omega^n_X)$. For curves this was the theorem on residues. We write $\omega_X = \Omega^n_X$, and first we put Serre duality in terms of products.
+For duality we need a trace $H^{2n}_{\mathrm{dR}}(X/k) \to k$. This group is a quotient of $H^n(X, \Omega^n_X)$, where Serre duality has a trace. So we must show that $d$ gives nothing in $H^n(X, \Omega^n_X)$. We write $\omega_X = \Omega^n_X$, and first we put Serre duality in terms of products.
 
 ::: lemma lem:adrc-cup-duality (Serre duality by the cup product) {lean="none: Mathlib has no Serre duality"}
-Let $X$ be smooth and projective over $k$ of pure dimension $n$, and let $\mathcal{E}$ be locally free of finite rank. For all $i$ the cup product and the trace of @cor:sdua-smooth give a perfect pairing
+Let $X$ be smooth and projective over $k$ of pure dimension $n$, and let $\mathcal{E}$ be locally free of finite rank. For all $i$ the cup product and a trace $H^n(X, \omega_X) \to k$, which comes from an isomorphism $\omega^\circ_X \cong \omega_X$ of @cor:sdua-smooth, give a perfect pairing
 $$ H^i(X, \mathcal{E}^\vee \otimes \omega_X) \times H^{n-i}(X, \mathcal{E}) \to H^n(X, \omega_X) \to k . $$ {#eq:adrc-cup-duality}
 :::
 
@@ -65,12 +65,7 @@ since $\check{d}\tilde{a}$ kills $\mathcal{K}$ and $\check{d}\tilde{b}$ has valu
 Let $X$ be smooth and projective over $k$ of pure dimension $n \geq 1$. Then the map $H^n(X, \Omega^{n-1}_X) \to H^n(X, \omega_X)$ that $d$ induces is $0$.
 :::
 
-The plan of the proof is an induction on $n$ along a hyperplane section $D$.
-
-- For $n = 1$ the lemma is part of @prop:adrc-curves.
-- We choose a smooth $D$ of dimension $n - 1$ and allow the simple pole $dt/t$ along $D$.
-- The residue along $D$ gives a map $\delta : H^{n-1}(D, \Omega^{n-2}_D) \to H^n(X, \Omega^{n-1}_X)$ that commutes with $d$ up to sign.
-- Serre duality shows that $\delta$ is onto. So the case of $D$ gives the case of $X$.
+The proof is an induction on $n$ along a hyperplane section $D$.
 
 ::: proof
 A field extension keeps the statement, so let $k$ be algebraically closed. Treat the components one by one, so let $X$ be connected and hence integral. For $n = 1$ see the proof of @prop:adrc-curves. Let $n \geq 2$.
@@ -99,14 +94,11 @@ The first sheaf has no global sections by @eq:adrc-no-forms. Let $s \neq 0$ be a
 ::: theorem thm:adrc-poincare (Poincaré duality) {lean="none: Mathlib has neither Serre duality nor the complex of the sheaves of forms on a scheme"}
 Let $X$ be smooth, projective and geometrically connected over a field $k$, of dimension $n$.
 
-1. The map $H^n(X, \omega_X) \to H^{2n}_{\mathrm{dR}}(X/k)$ is an isomorphism. So the trace of Serre duality gives an isomorphism $\operatorname{tr} : H^{2n}_{\mathrm{dR}}(X/k) \cong k$.
+1. The map $H^n(X, \omega_X) \to H^{2n}_{\mathrm{dR}}(X/k)$ is an isomorphism. So a trace of Serre duality gives an isomorphism $\operatorname{tr} : H^{2n}_{\mathrm{dR}}(X/k) \cong k$.
 2. For all $i$ the pairing $H^i_{\mathrm{dR}}(X/k) \times H^{2n-i}_{\mathrm{dR}}(X/k) \to k$, $(\alpha, \beta) \mapsto \operatorname{tr}(\alpha\beta)$, is perfect.
 :::
 
-- We cut the complex at the degree $p$ of forms, into $\Omega^{\geq p}_X$ and its quotient.
-- The lemma gives part 1.
-- The product pairs $\Omega^{\geq p}_X$ with the quotient for $n + 1 - p$, because forms of degree $n + 1$ are $0$.
-- We go down from $p = n + 1$ to $p = 0$. Each step adds one case of Serre duality, by the five lemma.
+Two traces differ by a factor in $k^\times$, because $H^n(X, \omega_X)$ has dimension $1$ for geometrically connected $X$. For a curve over an algebraically closed field we take the sum of the residues (@thm:sdua-residues).
 
 ::: proof
 Let $\mathcal{Q}_p = \Omega^\bullet_X/\Omega^{\geq p}_X$. It has the terms $\Omega^j_X$ with $j < p$. There are exact sequences
@@ -116,7 +108,7 @@ $$ 0 \to \Omega^{p-1}_X[-(p-1)] \to \mathcal{Q}_p \to \mathcal{Q}_{p-1} \to 0 . 
 $$ H^{2n-1}(X, \mathcal{Q}_n) \xrightarrow{\ \delta\ } H^n(X, \omega_X) \to H^{2n}_{\mathrm{dR}}(X/k) \to 0 . $$
 The composite $H^n(X, \Omega^{n-1}_X) \to H^{2n-1}(X, \mathcal{Q}_n) \to H^n(X, \omega_X)$ is the map induced by $d$, up to sign. It is $0$ by @lem:adrc-trace-exact, so $\delta = 0$. By @lem:adrc-cup-duality the trace $H^n(X, \omega_X) \to k$ is dual to $k \to H^0(X, \mathcal{O}_X)$, which is an isomorphism (@prop:vlc-constants).
 
-*The pairings.* We use full cochains for a finite affine cover. A product of a cochain of $\Omega^{\geq p}_X$ with one of $\Omega^{\geq n+1-p}_X$ is $0$. So @eq:adrc-product gives a product of cochains of $\Omega^{\geq p}_X$ and $\mathcal{Q}_{n+1-p}$ with values in $\Omega^\bullet_X$, and pairings
+*The pairings.* We use full cochains for a finite affine cover (see the remark after @prop:adrc-cech). A product of a cochain of $\Omega^{\geq p}_X$ with one of $\Omega^{\geq n+1-p}_X$ is $0$. So @eq:adrc-product gives a product of cochains of $\Omega^{\geq p}_X$ and $\mathcal{Q}_{n+1-p}$ with values in $\Omega^\bullet_X$, and pairings
 $$ H^i(X, \Omega^{\geq p}_X) \times H^{2n-i}(X, \mathcal{Q}_{n+1-p}) \to H^{2n}_{\mathrm{dR}}(X/k) \cong k . $$ {#eq:adrc-pairings}
 For $p = n + 1$ both complexes are $0$. For $p = 0$ the pairing is the one of the theorem. We show by descending induction on $p$ that all pairings @eq:adrc-pairings are perfect.
 
@@ -126,7 +118,7 @@ Both rows continue to the left with $H^{i-p-1}(\Omega^p_X)$ and $H^{n-i+p+1}(\Om
 
 The maps between groups of $\Omega^p_X$ and $\Omega^{n-p}_X$ come from the cup product and the wedge product, up to sign. The wedge product identifies $\Omega^p_X$ with $(\Omega^{n-p}_X)^\vee \otimes \omega_X$, as in the proof of @cor:sdua-hodge-symmetry. So these maps are isomorphisms by @lem:adrc-cup-duality. The maps for $p + 1$ are isomorphisms by induction.
 
-All pairings come from one product of cochains. So the squares without a connecting map commute. For a square with $\delta$ take cocycles $a$ of $\Omega^p_X[-p]$ and $b$ of $\mathcal{Q}_{n-p}$ with total degrees that add up to $2n - 1$. Lift them to cochains $\tilde{a}$ of $\Omega^{\geq p}_X$ and $\tilde{b}$ of $\mathcal{Q}_{n+1-p}$. By @eq:adrc-leibniz
+All pairings come from one product of cochains. So the squares without a connecting map commute. For a square with $\delta$ take cocycles $a$ of $\Omega^p_X[-p]$ and $b$ of $\mathcal{Q}_{n-p}$ with total degrees that add up to $2n - 1$. Lift them to cochains $\tilde{a}$ of $\Omega^{\geq p}_X$ and $\tilde{b}$ of $\mathcal{Q}_{n+1-p}$. By @eq:adrc-leibniz, which holds for the induced product too,
 $$ \partial(\tilde{a} \cdot \tilde{b}) = \partial\tilde{a} \cdot \tilde{b} \pm \tilde{a} \cdot \partial\tilde{b} , $$
 and the two terms represent $\delta a \cdot b$ and $a \cdot \delta b$. The left side is $0$ in $H^{2n}_{\mathrm{dR}}$. So the square commutes up to a sign. We can change the signs of the vertical maps such that all squares commute. By the five lemma (@thm:chcx-five) the map for $\Omega^{\geq p}_X$ is an isomorphism.
 :::
@@ -134,7 +126,7 @@ and the two terms represent $\delta a \cdot b$ and $a \cdot \delta b$. The left 
 So $\dim_k H^i_{\mathrm{dR}}(X/k) = \dim_k H^{2n-i}_{\mathrm{dR}}(X/k)$. This holds in every characteristic, and we did not use that the spectral sequence degenerates.
 
 ::: example ex:adrc-elliptic-pairing (The pairing on an elliptic curve)
-Take $[\omega]$ and $[\eta]$ from @eq:adrc-elliptic-basis. By @eq:adrc-product the product $[\omega][\eta]$ has the one component $-\frac{2x^2}{y}\,\omega$ on $U_0 \cap U_1$, because there are no forms of degree $2$. At $O$ it is $(-2w^{-1} + \cdots)(-2 + \cdots)\,dw$, with the residue $4$. So $\operatorname{tr}([\omega][\eta]) = \pm 4$, where the sign depends on the sign in the isomorphism between Čech classes and residues. By the rule $\beta\alpha = -\alpha\beta$ the squares $[\omega]^2$ and $[\eta]^2$ are $0$. The matrix of the pairing is $\pm\begin{pmatrix} 0 & 4 \\ -4 & 0 \end{pmatrix}$, and it is invertible because the characteristic is not $2$.
+Take $[\omega]$ and $[\eta]$ from @eq:adrc-elliptic-basis. By @eq:adrc-product the product $[\omega][\eta]$ has the one component $-\frac{2x^2}{y}\,\omega$ on $U_0 \cap U_1$, because there are no forms of degree $2$. At $O$ it is $(-2w^{-1} + \cdots)(-2 + \cdots)\,dw$, with the residue $4$. As trace we take the sum of the residues over an algebraic closure of $k$. So $\operatorname{tr}([\omega][\eta]) = \pm 4$. The sign depends on the connecting map chosen in @eq:sdua-repartitions, which this book does not fix. By the rule $\beta\alpha = -\alpha\beta$ the squares $[\omega]^2$ and $[\eta]^2$ are $0$. The matrix of the pairing is $\pm\begin{pmatrix} 0 & 4 \\ -4 & 0 \end{pmatrix}$, and it is invertible because the characteristic is not $2$.
 :::
 
 ::: check chk:adrc-duality

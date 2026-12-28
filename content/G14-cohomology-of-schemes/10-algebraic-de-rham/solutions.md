@@ -15,8 +15,7 @@ title: Solutions
 
 1. Only for $0 \leq m \leq n$. The group is the cohomology of the complex of global forms, and there are no forms of degree above $n$.
 2. For $c \in C^{p,q}$ we get $\partial\partial c = ddc + (-1)^p d\check{d}c + (-1)^{p+1}\check{d}dc + \check{d}\check{d}c = 0$. The sign makes the two mixed terms cancel, since $d$ and $\check{d}$ commute.
-3. It is the kernel of $d$ on $k[z]$. In characteristic $0$ this is $k$, and in characteristic $\ell$ it is $k[z^\ell]$.
-4. Here $q = 1$ and $p' = 1$, so $c \cdot c' = -c \cup c'$.
+3. Here $q = 1$ and $p' = 1$, so $c \cdot c' = -c \cup c'$.
 :::
 
 ::: answer chk:adrc-computations
@@ -45,9 +44,8 @@ title: Solutions
 
 ::: answer chk:adrc-comparison
 
-1. By @thm:adrc-gaga both sides are $0$, since $H^1(\mathbb{P}^1, \mathcal{O}) = 0$. So we use Serre's theorem.
-2. For $\mathbb{C}$ without $r$ points they are $1, r$, from @eq:adrc-line. For a curve of genus $g$ they are $1, 2g, 1$ by @prop:adrc-curves.
-3. On $\mathbb{G}_m$ the map $H^0(X, \mathcal{O}_X) \to H^0(X^{\mathrm{an}}, \mathcal{O}_{X^{\mathrm{an}}})$ is not onto: $e^z$ is not in the image. So the maps on the third terms are no isomorphisms, and the five lemma cannot start.
+1. For $\mathbb{C}$ without $r$ points they are $1, r$, from @eq:adrc-line. For a curve of genus $g$ they are $1, 2g, 1$ by @prop:adrc-curves.
+2. On $\mathbb{G}_m$ the map $H^0(X, \mathcal{O}_X) \to H^0(X^{\mathrm{an}}, \mathcal{O}_{X^{\mathrm{an}}})$ is not onto: $e^z$ is not in the image. So the maps on the third terms are no isomorphisms, and the five lemma cannot start.
 :::
 
 ## Exercises
@@ -83,7 +81,7 @@ A basis is the form $\frac{dx \wedge dy}{xy}$ on $U \cap V$, as a cochain in $C^
 
 ::: solution exr:adrc-residue-sequence
 
-1. Let $\mathcal{A}_m$ be the complex $\mathcal{O}_X(mD) \to \Omega^1_X((m+1)D)$, so that $\mathcal{A}_0$ is the complex $\mathcal{O}_X \to \Omega^1_X(\log D)$. For $m \geq 1$ the quotient $\mathcal{A}_m/\mathcal{A}_{m-1}$ is at each $P_i$ the map from $k \cdot t^{-m}$ to $k \cdot t^{-m-1}\,dt$ with $t^{-m} \mapsto -mt^{-m-1}\,dt$. It is an isomorphism in characteristic $0$. So the quotient is acyclic, and $\mathcal{A}_{m-1} \to \mathcal{A}_m$ is a quasi-isomorphism. The complex $j_\ast\mathcal{O}_U \to j_\ast\Omega^1_U$ is the union of all $\mathcal{A}_m$, so $\mathcal{A}_0$ is quasi-isomorphic to it. For a finite affine cover $(U_i)$ of $X$ the sets $U_i \cap U$ are affine and cover $U$. The Čech complex of $j_\ast\Omega^\bullet_U$ for $(U_i)$ is the one of $\Omega^\bullet_U$ for $(U_i \cap U)$. So the hypercohomology is $H^n_{\mathrm{dR}}(U/k)$ by @prop:adrc-cech.
+1. Let $\mathcal{A}_m$ be the complex $\mathcal{O}_X(mD) \to \Omega^1_X((m+1)D)$, so that $\mathcal{A}_0$ is the complex $\mathcal{O}_X \to \Omega^1_X(\log D)$. For $m \geq 1$ the quotient $\mathcal{A}_m/\mathcal{A}_{m-1}$ is at each $P_i$ the map from $k \cdot t^{-m}$ to $k \cdot t^{-m-1}\,dt$ with $t^{-m} \mapsto -mt^{-m-1}\,dt$. It is an isomorphism in characteristic $0$. So the quotient is acyclic, and $\mathcal{A}_{m-1} \to \mathcal{A}_m$ is a quasi-isomorphism. The complex $j_\ast\mathcal{O}_U \to j_\ast\Omega^1_U$ is the union of all $\mathcal{A}_m$, so $\mathcal{A}_0$ is quasi-isomorphic to it. For a finite affine cover $(U_i)$ of $X$ the sets $U_i \cap U$ are affine and cover $U$. The Čech complex of $j_\ast\Omega^\bullet_U$ for $(U_i)$ is the one of $\Omega^\bullet_U$ for $(U_i \cap U)$. So the hypercohomology is $H^n_{\mathrm{dR}}(U/k)$ by @prop:adrc-cech and the remark after it.
 2. The residue gives $0 \to \Omega^\bullet_X \to \mathcal{A}_0 \to \bigoplus_i k_{P_i}[-1] \to 0$, where $k_{P_i}$ is a skyscraper sheaf. Its long exact sequence is
    $$ 0 \to H^1_{\mathrm{dR}}(X/k) \to H^1_{\mathrm{dR}}(U/k) \to k^r \to H^2_{\mathrm{dR}}(X/k) \to H^2_{\mathrm{dR}}(U/k) \to 0 . $$
    The first map is injective because $H^0$ of the third term is $0$. The last group is a quotient of $H^1(X, \Omega^1_X(D))$, since $H^2(X, \mathcal{O}_X) = 0$. By @lem:adrc-cup-duality $H^1(X, \Omega^1_X(D))$ is dual to $H^0(X, \mathcal{O}_X(-D)) = 0$. By @prop:adrc-curves $H^2_{\mathrm{dR}}(X/k) \cong k$. So $\dim_k H^1_{\mathrm{dR}}(U/k) = 2g + r - 1$. For $\mathbb{A}^1$ without $r - 1$ points, that is $\mathbb{P}^1$ without $r$ points, this is $r - 1$ as in @ex:adrc-line. For the curve $y^2 = x^5 + 1$ with $g = 2$ and $r = 1$ it is $4$ as in @ex:adrc-genus-two.
@@ -139,7 +137,7 @@ The exercise is ours. The steps follow the usual proof of Riemann's bilinear rel
 3. By part 1 the integral is $\omega_1\eta_2 - \omega_2\eta_1$. Outside the disc $\omega \wedge x\omega = 0$. Let $\Delta'$ be a small disc around $O$ where $\rho = 1$. There $\omega \wedge \tilde{\eta} = 0$ too, because both forms are multiples of $dw$. On the ring between, $\omega \wedge \tilde{\eta} = \omega \wedge d(\rho h) = -d(\rho h\omega)$. On the outer circle $\rho = 0$. So Stokes' theorem gives
    $$ \int \omega \wedge \tilde{\eta} = \oint_{\partial\Delta'} h\omega = 2\pi i\,\operatorname{res}_O(h\omega) = 2\pi i \cdot 4 = 8\pi i , $$
    since $h\omega = (-2w^{-1} + \cdots)(-2 + \cdots)\,dw$.
-4. In @ex:adrc-elliptic-pairing the algebraic trace is $\operatorname{tr}([\omega][\eta]) = \pm 4$, the same residue. The factor $2\pi i$ comes from the integral over the small circle, as in @eq:adrc-period. The determinant of the integrals of $\omega$ and $\tilde{\eta}$ over $\gamma_1$, $\gamma_2$ is not $0$. A class in $H^1(E^{\mathrm{an}}, \mathbb{C})$ is known by its two integrals, so $[\omega]$ and $[\eta]$ go to a basis. This agrees with @thm:adrc-grothendieck.
+4. In @ex:adrc-elliptic-pairing the algebraic trace is $\operatorname{tr}([\omega][\eta]) = \pm 4$, the same residue up to the sign. The factor $2\pi i$ comes from the integral over the small circle, as in @eq:adrc-period. The determinant of the integrals of $\omega$ and $\tilde{\eta}$ over $\gamma_1$, $\gamma_2$ is not $0$. A class in $H^1(E^{\mathrm{an}}, \mathbb{C})$ is known by its two integrals, so $[\omega]$ and $[\eta]$ go to a basis. This agrees with @thm:adrc-grothendieck.
 :::
 
 ::: solution exr:adrc-lean

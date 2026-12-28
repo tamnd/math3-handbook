@@ -10,9 +10,9 @@ The form $dz/z$ and a loop around the origin. Left: the loop $z = e^{i\theta}$ i
 
 In this chapter we compute the cohomology of a smooth scheme from its algebraic forms. The sheaves $\Omega^p_X$ and the differential $d$ make up a complex. Its cohomology $H^n_{\mathrm{dR}}(X/k)$ takes all degrees of forms and all degrees of Čech cochains into account at once. It exists for every smooth scheme $X$ over every field $k$. Over $\mathbb{C}$ it is the cohomology of the space of complex points.
 
-We define the groups by the Čech complex of Chapter 2 and compute them for lines without points, for projective spaces and for an elliptic curve. Then we compare them with the groups $H^q(X, \Omega^p_X)$, which we know from Chapters 3 to 5. The comparison is a spectral sequence. It gives an upper bound for the dimensions, and for curves and for surfaces in $\mathbb{P}^3$ it gives the exact numbers.
+We define the groups by the Čech complex of Chapter 2 and compute them for lines without points, for projective spaces and for an elliptic curve. Then a spectral sequence compares them with the groups $H^q(X, \Omega^p_X)$ of Chapters 3 to 5. For curves and for surfaces in $\mathbb{P}^3$ it gives the exact dimensions.
 
-The last part has the structure that one expects from topology. Every line bundle has a class in degree $2$. A product of schemes has the tensor product of the cohomologies. For smooth projective $X$ that is geometrically connected, the groups in the degrees $i$ and $2n - i$ are dual to each other. We prove this over every field. At the end we state the two comparison theorems of Serre and Grothendieck, without proof, and deduce the projective case of the second one from the first.
+Line bundles have classes in degree $2$, and products of schemes give tensor products. For smooth projective schemes we prove Poincaré duality over every field. At the end we state the comparison theorems of Serre and Grothendieck without proof, and deduce the projective case of the second one from the first.
 
 ## Goals
 
@@ -28,7 +28,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need the vanishing of flasque sheaves, the description of line bundles by cocycles (@cor:shfc-picard) and @thm:shfc-compare. From Chapter 2 you need the Čech complex of affine covers and its comparison with sheaf cohomology (@thm:cech-affine, @thm:cech-compare, @cor:cech-bound). You also need refinements and alternating cochains (@lem:cech-carried, @prop:cech-alternating), the cup product (@prop:cech-cup), field extensions (@thm:cech-flat-base-change) and the Künneth formula (@thm:cech-kunneth).
+From Chapter 1 you need flasque sheaves (@lem:shfc-injective-flasque), the description of line bundles by cocycles (@cor:shfc-picard) and @thm:shfc-compare. From Chapter 2 you need the Čech complex of affine covers and its comparison with sheaf cohomology (@thm:cech-affine, @thm:cech-compare, @cor:cech-bound). You also need refinements and alternating cochains (@lem:cech-carried, @prop:cech-alternating), the cup product (@prop:cech-cup), field extensions (@thm:cech-flat-base-change) and the Künneth formula (@thm:cech-kunneth).
 
 From Chapter 3 you need the cohomology of $\mathbb{P}^n$ and of hypersurfaces (@thm:cpsp-cohomology, @thm:cpsp-bott, @lem:cpsp-sigma, @prop:cpsp-trace, @prop:cpsp-hypersurface, @thm:cpsp-intersection). From Chapter 4 you need finiteness and Serre's vanishing theorem (@thm:sfin-serre, @thm:sfin-proper, @cor:sfin-functions). From Chapter 5 you need Serre duality (@thm:sdua-duality, @cor:sdua-smooth, @cor:sdua-connected, @cor:sdua-hodge-symmetry) and the theorem on residues (@prop:sdua-repartitions, @thm:sdua-residues).
 

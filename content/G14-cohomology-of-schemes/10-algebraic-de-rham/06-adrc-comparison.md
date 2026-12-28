@@ -19,9 +19,9 @@ Let $X$ be a smooth scheme over $\mathbb{C}$. There are natural isomorphisms
 $$ H^n_{\mathrm{dR}}(X/\mathbb{C}) \cong H^n(X^{\mathrm{an}}, \mathbb{C}) \qquad \text{for all } n \geq 0 . $$ {#eq:adrc-grothendieck}
 :::
 
-This theorem too is stated and not proved here. It is Theorem 1' of Grothendieck's paper [@grothendieck1966a, p. 96]. The proof there uses Hironaka's resolution of singularities. For affine $X$ it says that the closed algebraic forms modulo the exact ones give the whole cohomology of the manifold.
+The right side is the singular cohomology of G5. This theorem too is stated and not proved here. It is Theorem 1' of Grothendieck's paper [@grothendieck1966a, p. 96]. The proof there uses Hironaka's resolution of singularities. For affine $X$ it says that the closed algebraic forms modulo the exact ones give the whole cohomology of the manifold.
 
-So the question of Section 10.1 has its answer. The left side of @eq:adrc-grothendieck makes sense over every field, and over $\mathbb{C}$ it is the topological cohomology. By @ex:adrc-surfaces a smooth quartic surface over $\mathbb{C}$ has the second Betti number $22$.
+By @ex:adrc-surfaces a smooth quartic surface over $\mathbb{C}$ has the second Betti number $22$.
 
 ## The projective case
 
@@ -36,7 +36,7 @@ of sheaves on $X^{\mathrm{an}}$ is exact. It has the same proof as @prop:adrc-ho
 - On the third terms these are the maps $H^{n-p}(X, \Omega^p_X) \to H^{n-p}(X^{\mathrm{an}}, \Omega^p_{X^{\mathrm{an}}})$. They are isomorphisms by @thm:adrc-gaga, which we use for one sheaf $\Omega^p_X$ at a time. The complex itself is not a complex of coherent sheaves with $\mathcal{O}_X$-linear maps, so the theorem does not apply to it at once.
 - By descending induction on $p$ and the five lemma (@thm:chcx-five) all maps for $\Omega^{\geq p}_X$ are isomorphisms. For $p = 0$ this is @eq:adrc-grothendieck.
 
-This argument says nothing about open $X$. There the groups $H^q(X, \Omega^p_X)$ and their analytic partners differ, and yet the total cohomology agrees.
+This argument says nothing about open $X$. There the groups $H^q(X, \Omega^p_X)$ and their analytic partners can differ, and yet the total cohomology agrees.
 
 ## Periods
 
@@ -50,7 +50,6 @@ The scheme $\mathbb{G}_m$ is defined over $\mathbb{Q}$. Then $H^1_{\mathrm{dR}}(
 
 ::: check chk:adrc-comparison
 
-1. Show without @thm:adrc-grothendieck that $H^1(X, \mathcal{O}_X) \to H^1(X^{\mathrm{an}}, \mathcal{O}_{X^{\mathrm{an}}})$ is an isomorphism for $X = \mathbb{P}^1$. Which theorem do you use?
-2. Find the Betti numbers of $\mathbb{C}$ without $r$ points and of a smooth projective curve of genus $g$ over $\mathbb{C}$ from the results of this chapter.
-3. Why does the deduction for projective $X$ fail for $X = \mathbb{G}_m$?
+1. Find the Betti numbers of $\mathbb{C}$ without $r$ points and of a smooth projective curve of genus $g$ over $\mathbb{C}$ from the results of this chapter.
+2. Why does the deduction for projective $X$ fail for $X = \mathbb{G}_m$?
 :::

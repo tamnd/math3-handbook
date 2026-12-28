@@ -100,6 +100,6 @@ theorem d_pow_char (l : ℕ) [CharP k l] : D k k[X] (X ^ l) = 0 := by
 
 1. Which results of this chapter hold over every field, and which need characteristic $0$? Is there a pattern for affine and for projective schemes?
 2. A cochain for a class on a curve is a pair of forms and a function. Explain to a reader of calculus what the function is for.
-3. The Hodge numbers of a surface are finer than its Betti numbers. Find two diamonds in this chapter with the same $\dim_k H^1_{\mathrm{dR}}$ and different $h^{0,2}$.
+3. Give two diamonds in this chapter with the same $\dim_k H^1_{\mathrm{dR}}$ and different $h^{0,2}$. Do the Betti numbers tell them apart as well?
 
 Project: extend the program to plane curves $y^r = f(x)$ over a field with $\ell$ elements. For projective $X$ the groups are finite, but for the affine curve they are not. Which classes on the affine curve come from $X$?

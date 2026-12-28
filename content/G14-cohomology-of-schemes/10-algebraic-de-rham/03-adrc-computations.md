@@ -49,7 +49,7 @@ For $n = 0$ the scheme is a point. Let $n \geq 1$ and $X = \mathbb{P}^n_k$. By B
 We show by descending induction on $p$ that $H^m(X, \Omega^{\geq p}_X)$ has dimension $1$ for $m = 2p, 2p + 2, \dots, 2n$ and dimension $0$ for all other $m$. For $p = n + 1$ the complex is $0$. Let the claim hold for $p + 1$. The group $H^m(X, \Omega^{\geq p+1}_X)$ is $0$ for $m = 2p$ and $m = 2p + 1$. In the long exact sequence of @eq:adrc-truncation the third term is nonzero only for $m = 2p$. So $H^{2p}(X, \Omega^{\geq p}_X) \cong k$, and for $m \neq 2p$ we get $H^m(X, \Omega^{\geq p+1}_X) \cong H^m(X, \Omega^{\geq p}_X)$. The case $p = 0$ is the theorem.
 :::
 
-These are the Betti numbers of $\mathbb{P}^n(\mathbb{C})$. The infinite groups of $\mathbb{A}^1$ in characteristic $\ell$ are gone, because the projective scheme has finite cohomology for each $\Omega^p$.
+These are the Betti numbers of $\mathbb{P}^n(\mathbb{C})$.
 
 ## An elliptic curve
 
@@ -57,13 +57,12 @@ Let $k$ have a characteristic different from $2$. Let $E \subset \mathbb{P}^2$ b
 $$ v = w^3 + awv^2 + bv^3 . $$ {#eq:adrc-at-infinity}
 So $w$ is a local parameter at $O$, and $v = w^3 + aw^7 + \cdots$. This gives the expansions $y = w^{-3} + \cdots$ and $x = w^{-2} - aw^2 + \cdots$. The form
 $$ \omega = \frac{dx}{y} = (-2 + \cdots)\,dw $$
-is regular at $O$. By @cor:smo-hypersurface $\Omega^1_E \cong \mathcal{O}_E$, so $\omega$ is a basis of $H^0(E, \Omega^1_E)$. On $U_0$ it generates $\Omega^1_E$, and $dy = \frac{1}{2}f'(x)\,\omega$.
+is regular at $O$. On $U_0$ we also have $\omega = \frac{2\,dy}{f'(x)}$, and $y$ and $f'(x)$ have no common zero. So $\omega$ is regular on $U_0$, and it generates $\Omega^1_E$ there, since $dx = y\,\omega$ and $dy = \frac{1}{2}f'(x)\,\omega$. By @cor:smo-hypersurface $\Omega^1_E \cong \mathcal{O}_E$, so $\omega$ is a basis of $H^0(E, \Omega^1_E)$.
 
 The form $x\omega$ is regular on $U_0$. At $O$ it has the expansion $(-2w^{-2} + \cdots)\,dw$ with a double pole. We remove the pole by an exact form. The function $x^2/y = w^{-1} + \cdots$ is regular on $U_0 \cap U_1$, and
 $$ x\omega - 2\,d\Bigl(\frac{x^2}{y}\Bigr) = \Bigl(x - 4x + \frac{x^2(3x^2 + a)}{y^2}\Bigr)\omega = -(2aw^2 + 3bwv)\,\omega . $$ {#eq:adrc-second-kind}
 For the last step replace $-3x$ by $-3xy^2/y^2$ and $y^2$ by $f$. The right side is regular on $U_1$. So by @eq:adrc-two-sets we have two cocycles for the cover $U_0$, $U_1$:
 $$ [\omega] = (\omega, \omega; 0) , \qquad [\eta] = \Bigl(x\omega,\ -(2aw^2 + 3bwv)\,\omega;\ -\frac{2x^2}{y}\Bigr) . $$ {#eq:adrc-elliptic-basis}
-This is the exact meaning of the words *the class of $x\,dx/y$*: a form with a pole at $O$, a correction near $O$, and the function between them.
 
 ::: proposition prop:adrc-elliptic (An elliptic curve) {lean="none: the statement uses the complex of the sheaves of forms on a scheme, which Mathlib does not have"}
 Let $k$ have a characteristic different from $2$, and let $E$ be as above. Then $H^0_{\mathrm{dR}}(E/k)$, $H^1_{\mathrm{dR}}(E/k)$ and $H^2_{\mathrm{dR}}(E/k)$ have the dimensions $1$, $2$, $1$, and the classes $[\omega]$ and $[\eta]$ form a basis of $H^1_{\mathrm{dR}}(E/k)$.
@@ -79,12 +78,12 @@ The map $\varepsilon$ sends a triple $(\alpha_0, \alpha_1; g)$ to the class of $
 So $\varepsilon([\eta]) \neq 0$ and $\varepsilon$ is onto. Hence $\delta = 0$, and @eq:adrc-curve-sequence gives all dimensions and the basis.
 :::
 
-The proof works in characteristic $3$ too, although $H^1_{\mathrm{dR}}(U_0/k)$ has infinite dimension there.
+The proof works in characteristic $3$ too.
 
 ## An affine curve of genus 2
 
 ::: example ex:adrc-genus-two (The curve $y^2 = x^5 + 1$)
-Let $k$ have characteristic $0$ and $B = k[x, y]/(y^2 - x^5 - 1)$. Then $2y\,dy = 5x^4\,dx$. The form $\omega = y\,dx - \frac{2}{5}x\,dy$ satisfies $y\omega = dx$ and $\frac{5}{2}x^4\omega = dy$. So $\omega = dx/y$ generates $\Omega_{B/k}$, and every form is $(P(x) + Q(x)y)\,\omega$ with polynomials $P$, $Q$ in exactly one way. We have
+Let $k$ have characteristic $0$ and $B = k[x, y]/(y^2 - x^5 - 1)$. Then $2y\,dy = 5x^4\,dx$. The form $\omega = y\,dx - \frac{2}{5}x\,dy$ satisfies $y\omega = dx$ and $\frac{5}{2}x^4\omega = dy$. So $\omega = dx/y$ generates $\Omega_{B/k}$. This module is locally free of rank $1$, so $\omega$ is a basis of it. Hence every form is $(P(x) + Q(x)y)\,\omega$ with polynomials $P$, $Q$ in exactly one way. We have
 $$ d(x^m) = mx^{m-1}y\,\omega , \qquad d(x^my) = \Bigl(\bigl(m + \tfrac{5}{2}\bigr)x^{m+4} + mx^{m-1}\Bigr)\omega . $$ {#eq:adrc-reduction}
 The first rule shows that all $Q(x)y\,\omega$ are exact. In the second rule the factor $m + \frac{5}{2}$ is never $0$. So we can lower every degree $\geq 4$ of $P$, and a nonzero $P$ of degree $\leq 3$ never gives an exact form. Hence $H^1_{\mathrm{dR}}$ has the basis $x^i\,dx/y$ with $i = 0, 1, 2, 3$. For $m = 1$ we read off $x^5\omega \sim -\frac{2}{7}\omega$, where $\sim$ means equal up to an exact form.
 :::
@@ -92,7 +91,7 @@ The first rule shows that all $Q(x)y\,\omega$ are exact. In the second rule the 
 The dimension is $4 = 2g$ for the genus $g = 2$. The program of this chapter does this *reduction of poles* for every curve $y^r = f(x)$ (@exr:adrc-pole-order).
 
 ```go file=examples/G14/derham/derham.go region=reduce
-// Reduce writes the class of x^n dx/y^j on y^r = f(x) in the basis x^i dx/y^j with 0 <= i < deg f - 1.
+// Reduce writes x^n dx/y^j on y^r = f(x) in the basis x^i dx/y^j with 0 <= i < deg f - 1, up to exact forms.
 // The entry f[i] is the coefficient of x^i, f has no multiple root, and 0 < j < r.
 func Reduce(f []int64, r, j, n int) []*big.Rat {
     e := len(f) - 1
@@ -103,7 +102,6 @@ func Reduce(f []int64, r, j, n int) []*big.Rat {
     v[n].SetInt64(1)
     for ; n >= e-1; n-- { // subtract c d(x^m y^(r-j)), so that the term x^n goes away
         m := n - e + 1
-        // term is the coefficient of x^(m+i-1) dx/y^j in d(x^m y^(r-j)).
         term := func(i int) *big.Rat { return big.NewRat(int64(m*r+i*(r-j))*f[i], int64(r)) }
         c := new(big.Rat).Quo(v[n], term(e))
         for i := range f {

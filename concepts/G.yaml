@@ -14100,7 +14100,7 @@
 
 - id: first-chern-class-de-rham
   term:
-    en: first Chern class in de Rham cohomology
-    vi: lớp Chern thứ nhất trong đối đồng điều de Rham
+    en: first de Rham Chern class
+    vi: lớp Chern de Rham thứ nhất
   home: G14/10-algebraic-de-rham/05-adrc-duality
   prerequisites: [algebraic-de-rham-cohomology, invertible-sheaf]

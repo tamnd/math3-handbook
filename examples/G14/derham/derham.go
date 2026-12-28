@@ -8,7 +8,7 @@ import "math/big"
 
 // region reduce
 
-// Reduce writes the class of x^n dx/y^j on y^r = f(x) in the basis x^i dx/y^j with 0 <= i < deg f - 1.
+// Reduce writes x^n dx/y^j on y^r = f(x) in the basis x^i dx/y^j with 0 <= i < deg f - 1, up to exact forms.
 // The entry f[i] is the coefficient of x^i, f has no multiple root, and 0 < j < r.
 func Reduce(f []int64, r, j, n int) []*big.Rat {
 	e := len(f) - 1
@@ -19,7 +19,6 @@ func Reduce(f []int64, r, j, n int) []*big.Rat {
 	v[n].SetInt64(1)
 	for ; n >= e-1; n-- { // subtract c d(x^m y^(r-j)), so that the term x^n goes away
 		m := n - e + 1
-		// term is the coefficient of x^(m+i-1) dx/y^j in d(x^m y^(r-j)).
 		term := func(i int) *big.Rat { return big.NewRat(int64(m*r+i*(r-j))*f[i], int64(r)) }
 		c := new(big.Rat).Quo(v[n], term(e))
 		for i := range f {
