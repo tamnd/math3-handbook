@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:onan-twisted
 1. The homomorphism $S_5 \to \operatorname{Aut}(A_5)$, $g \mapsto c_g$, extends $\varphi$. By part 2 of @thm:onan-twisted the action is not primitive.
 2. No. It lies in the stabilizer of one point, which is isomorphic to $A_6$.
-3. In Step 1, through @lem:onan-maximal-invariant, and Step 2 uses Step 1. Step 3 uses $C_G(N) = 1$, which was proved for primitive groups.
+3. In Step 1, through @lem:onan-maximal-invariant, and Step 2 uses Step 1. Step 3 uses $C_G(N) = 1$, which was proved for primitive groups. The first lines of the proof use it too: there is only one minimal normal subgroup, so $G$ permutes the factors transitively.
 :::
 
 ::: answer chk:onan-theorem

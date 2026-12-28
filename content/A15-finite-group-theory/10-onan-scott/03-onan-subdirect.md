@@ -95,7 +95,7 @@ $$
 $$
 The third automorphism is inner, so the element $(1, 1, g^{-1})$ of $A_5^3$ conjugates $D$ to $\{(t, \tau t \tau^{-1}, t)\}$. The second one is not inner: the first two entries above are not conjugate in $A_5$ (@prop:alt-class-split). So no element of $A_5^3$ conjugates $D$ to the standard diagonal. But the automorphism $(1, c_\tau^{-1}, c_g^{-1})$ of $A_5^3$ does it.
 
-How many full diagonal subgroups has $A_5^3$? We may take $\alpha_1 = 1$, and then $\alpha_2, \alpha_3 \in \operatorname{Aut}(A_5)$ are arbitrary. This gives $120^2 = 14400$ subgroups. By @lem:onan-self-normalizing each has $|A_5^3 : D| = 3600$ conjugates in $A_5^3$. So there are four classes, one for each pair of classes in $\operatorname{Out}(A_5)$.
+How many full diagonal subgroups has $A_5^3$? We may take $\alpha_1 = 1$, and then $\alpha_2, \alpha_3 \in \operatorname{Aut}(A_5)$ are arbitrary. This gives $120^2 = 14400$ subgroups. By @lem:onan-self-normalizing each has $|A_5^3 : D| = 3600$ conjugates in $A_5^3$. So there are four classes, one for each pair of elements of $\operatorname{Out}(A_5)$.
 
 With the partition $\{1, 3\}$, $\{2\}$ we get other subdirect products, for example $\{(t, u, t) : t, u \in A_5\}$ of order 3600.
 :::

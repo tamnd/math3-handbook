@@ -50,7 +50,7 @@ If $G$ is of twisted wreath type, then $N = \operatorname{Soc}(G) \cong T^k$ is 
 
 For $n = 5$ the list for $S_5$ is short: $S_1 \times S_4$, $S_2 \times S_3$ and $\mathrm{AGL}_1(5)$, besides $A_5$. For $n = 8$ and $A = A_8$ the group $A \cap (S_2 \wr S_4)$ of case (b) is not maximal. It lies in a group $\mathrm{AGL}_3(2)$, which is contained in $A_8$ [@basile2001]. The group $\mathrm{AGL}_3(2)$ itself is maximal in $A_8$, see @exr:onan-agl-maximal.
 
-When are the groups in the list maximal? For (a) and (b) the answer is short [@basile2001]. The groups $A \cap (S_a \times S_b)$ with $a \ne b$ are maximal in $A$. The groups $A \cap (S_a \wr S_b)$ are maximal, except for $A = A_8$ with $a = 2$ and $b = 4$. For the primitive groups in (c) to (f) Liebeck, Praeger and Saxl found all inclusions between them [@liebeck1987]. The result, the *theorem of Liebeck, Praeger and Saxl*, lists the exceptions, and it uses the classification of the finite simple groups. We do not prove it here.
+When are the groups in the list maximal? For (a) and (b) the answer is short [@basile2001]. The groups $A \cap (S_a \times S_b)$ with $a \ne b$ are maximal in $A$. The groups $A \cap (S_a \wr S_b)$ are maximal, except for $A = A_8$ with $a = 2$ and $b = 4$. For the primitive groups in (c) to (f) Liebeck, Praeger and Saxl decided which of them are maximal [@liebeck1987]. The result, the *theorem of Liebeck, Praeger and Saxl*, lists the exceptions, and it uses the classification of the finite simple groups. We do not prove it here.
 
 ## Five types or eight
 
@@ -77,7 +77,8 @@ Why this weaker condition? Let $G$ act transitively on the vertices of a graph. 
 
 - in the almost simple type $T$ may be regular;
 - in the diagonal type the top group is only transitive on the $k$ factors, or $k = 2$ and it is $1$;
-- in the product type $H$ is only quasiprimitive, and for almost simple $H$ the action need not be the product action.
+- in the product type $H$ is only quasiprimitive, and for almost simple $H$ the action need not be the product action;
+- in the twisted wreath type the socle is regular, and $G_x$ is only transitive on the $k \ge 2$ factors.
 
 ## Finding the type by a program
 

@@ -114,8 +114,8 @@ func TestSmall(t *testing.T) {
 	}
 }
 
-// For n up to 7 every pair that generates a primitive group generates a
-// conjugate of a group of the list, and each group of the list arises.
+// For n up to 7 the orders of the primitive groups that two permutations
+// generate are exactly the orders of the groups of the list.
 func TestPairs(t *testing.T) {
 	t.Parallel()
 	for n := 5; n <= 7; n++ {

@@ -39,7 +39,7 @@ Let $T$ be a finite nonabelian simple group.
 
 1. Let $G = T \wr_\varphi K$ with $k = |K : L|$. In the action of $G$ on the cosets of $K$ the base group $N \cong T^k$ is regular. The action is faithful if and only if $\ker \varphi$ contains no normal subgroup of $K$ other than $1$.
 2. Suppose in part 1 that $L$ is a maximal subgroup of $K$ and that $\operatorname{Inn}(T) \le \varphi(L)$. Then the action is primitive if and only if $\varphi$ is not the restriction of a homomorphism $K \to \operatorname{Aut}(T)$.
-3. Conversely, let $G$ act transitively on $X$ with a regular normal subgroup $N = T_1 \times \dots \times T_k$, where all $T_i$ are isomorphic to $T$ and $G$ permutes them transitively. Let $x \in X$, $K = G_x$ and $L = N_K(T_1)$. Let $\varphi \colon L \to \operatorname{Aut}(T_1)$ be the action by conjugation. Then there is an isomorphism from $G$ to $T_1 \wr_\varphi K$ that maps $N$ to the base group and is the identity on $K$. It is an equivalence of the actions on $X$ and on the cosets of $K$.
+3. Conversely, let $G$ act transitively on $X$ with a regular normal subgroup $N = T_1 \times \dots \times T_k$, where all $T_i$ are isomorphic to $T$ and $G$ permutes them transitively. Let $x \in X$, $K = G_x$ and $L = N_K(T_1)$. Let $\varphi \colon L \to \operatorname{Aut}(T_1)$ be the action by conjugation. Then there is an isomorphism from $G$ to $T_1 \wr_\varphi K$ that maps $N$ to the base group and is the identity on $K$. With this isomorphism the actions on $X$ and on the cosets of $K$ are equivalent.
 :::
 
 ::: proof
@@ -62,6 +62,8 @@ So the map $na \mapsto f_na$ from $G = N \rtimes K$ to $N' \rtimes K$ is an isom
 
 In part 2 the conditions on $L$ and $\varphi(L)$ are hypotheses. We do not claim that each primitive twisted wreath product satisfies the first one. If $L$ is not maximal in $K$, partitions with larger blocks can occur, and one must test more invariant subgroups.
 
+Part 2 also does not say that $N$ is the whole socle. Let $K = T \wr S_k$ with $k \ge 2$, and let $T_1$ be the first factor of the base group of $K$. Let $L = N_K(T_1)$, and let $\varphi$ be the action of $L$ on $T_1$. Then $T \wr_\varphi K$ is primitive by part 2, but one can show that its socle is $T^{2k}$.
+
 ::: definition def:onan-twisted-type (Twisted wreath type) {lean="none: not in Mathlib"}
 A primitive group is of *twisted wreath type* if its socle is a regular group $N \cong T^k$ with a nonabelian simple group $T$ and $k \ge 2$.
 :::
@@ -69,7 +71,9 @@ A primitive group is of *twisted wreath type* if its socle is a regular group $N
 Such a group has only one minimal normal subgroup. If there were two, their product $N$ would have order $|X|^2$ and would not be regular. So $G$ permutes the factors transitively, and part 3 shows that $G$ is a twisted wreath product.
 
 ::: example ex:onan-twisted-a6 (The group with $A_6$ and $A_5$)
-Let $T = A_5$, let $K = A_6$, and let $L \cong A_5$ be the stabilizer of the point $6$. Let $\varphi(b) = c_b$ be the conjugation by $b \in L$ on $T = L$. We check the hypotheses. The group $L$ is maximal in $K$, because $A_6$ is primitive on 6 points. We have $\varphi(L) = \operatorname{Inn}(T)$ and $\ker \varphi = 1$. A homomorphism $\psi \colon A_6 \to \operatorname{Aut}(A_5)$ has the kernel $1$ or $A_6$. The kernel is not $1$, because $\operatorname{Aut}(A_5)$ has only 120 elements. So $\psi$ is trivial, and it does not extend $\varphi$. Hence $A_5 \wr_\varphi A_6$ is primitive. Its degree and order are
+Let $T = A_5$, let $K = A_6$, and let $L \cong A_5$ be the stabilizer of the point $6$. Let $\varphi(b) = c_b$ be the conjugation by $b \in L$ on $T = L$. We check the hypotheses. The group $L$ is maximal in $K$, because $A_6$ is primitive on 6 points. We have $\varphi(L) = \operatorname{Inn}(T)$ and $\ker \varphi = 1$. A homomorphism $\psi \colon A_6 \to \operatorname{Aut}(A_5)$ has the kernel $1$ or $A_6$. The kernel is not $1$, because $\operatorname{Aut}(A_5)$ has only 120 elements. So $\psi$ is trivial, and it does not extend $\varphi$. Hence $G = A_5 \wr_\varphi A_6$ is primitive. The action is faithful by part 1.
+
+Is the base group $N$ the whole socle? As $K$ permutes the factors transitively, $N$ is a minimal normal subgroup. If there were a second one, then $|G| \ge |N|^2 = 60^{12}$ by @thm:prim-two-minimal. But $|G| = 60^6 \cdot 360$. So $N$ is the socle, and $G$ is of twisted wreath type. Its degree and order are
 $$
 60^6 = 46656000000 \qquad \text{and} \qquad 60^6 \cdot 360 = 16796160000000 .
 $$ {#eq:onan-smallest-twisted}

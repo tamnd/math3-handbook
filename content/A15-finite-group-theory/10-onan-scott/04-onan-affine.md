@@ -45,7 +45,7 @@ Here $7{:}3$ is the group of the maps $x \mapsto ax + b$ of $\mathbb{F}_7$ with 
 
 For a prime degree $p$ the affine groups are easy to find by hand. They are the groups $V \rtimes H$ with $H \le \mathrm{GL}_1(p)$, one for each divisor of $p - 1$. This gives three groups for $p = 5$ and four for $p = 7$. For the degree 8 we need the irreducible subgroups of $\mathrm{GL}_3(2)$, a group of order 168. They have the orders 7, 21 and 168. In degree 6 there is no affine group, since 6 is not a prime power.
 
-The program `Small` writes generators of these groups, and `TestSmall` checks that each is primitive and finds its type. For $n \le 7$ the test `TestPairs` also goes through all pairs of permutations. Each pair that generates a primitive group generates one of the groups in the table, up to conjugacy.
+The program `Small` writes generators of these groups, and `TestSmall` checks that each is primitive and finds its type. For $n \le 7$ the test `TestPairs` also goes through all pairs of permutations. The orders of the primitive groups that it finds are exactly the orders in the table.
 :::
 
 Order and degree do not determine the type. The groups $\mathrm{A\Gamma L}_1(8)$ and $\mathrm{PSL}_2(7)$ both have degree 8 and order 168. One is solvable and the other is simple.

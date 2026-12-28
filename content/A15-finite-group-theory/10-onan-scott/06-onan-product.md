@@ -79,7 +79,7 @@ in product action on $Y^l$, and $\operatorname{Soc}(G') = \operatorname{Soc}(H)^
 The socle of a group of diagonal type is never regular, because the point stabilizer in it is $D \cong T$. For almost simple $H$ the condition is an open point here, as we said after @thm:onan-almost-simple. By @thm:onan-product the group $H \wr K$ is itself of product type when $K$ is transitive. For the socle, note that $C_H(\operatorname{Soc}(H)) = 1$ by @prop:onan-embedding, and so $\operatorname{Soc}(H)^l$ has a trivial centralizer in $H \wr K$. A minimal normal subgroup that does not lie in $\operatorname{Soc}(H)^l$ would centralize it. So the socle of $H \wr K$ is a product of simple factors of $\operatorname{Soc}(H)^l$. The product of the remaining factors is normal too, so no factor remains.
 
 ::: example ex:onan-degree-3600 (Two types with the same degree)
-The number $3600 = 60^2$ is the degree of two different kinds of primitive groups.
+Besides $A_{3600}$ and $S_{3600}$, two other kinds of primitive groups have the degree $3600 = 60^2$.
 
 - The group $A_5^3 \rtimes \mathbb{Z}/3$ of @ex:onan-cube is of diagonal type. Its points are the pairs $(x, y)$ of elements of $A_5$. The socle is $A_5^3$, and the stabilizer of a point in the socle is isomorphic to $A_5$.
 - Let $H = A_5 \times A_5$ on the 60 elements of $A_5$. It is primitive and not regular, so $H \wr S_2$ is primitive on 3600 points. It is of product type. The socle is $A_5^4$, and the stabilizer of a point in the socle is isomorphic to $A_5 \times A_5$.

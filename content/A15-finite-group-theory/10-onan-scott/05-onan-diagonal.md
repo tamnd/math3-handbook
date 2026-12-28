@@ -17,7 +17,7 @@ For $k = 2$ the point $[t_1, t_2] = [t_1t_2^{-1}, 1]$ is the element $x = t_1t_2
 For $k = 3$ the points $[x, y, 1]$ form a square with the sides $T$ and $T$. The first factor of $T^3$ changes $x$, and the second one changes $y$. The third factor sends $[x, y, 1]$ to $[x, y, s] = [xs^{-1}, ys^{-1}, 1]$. It moves the points along a third family of lines, see @fig:onan-diagonal. No factor is special here: the definition @eq:onan-points treats all coordinates in the same way.
 
 ::: figure fig:onan-diagonal {fig=a15-onan-diagonal width=0.55}
-The points $[x, y, 1]$ for $k = 3$ as a square. Through each point go three lines, the orbits of the three factors of $T^3$. The first factor moves the points on the horizontal lines, and the second one on the vertical lines. The third one moves them on the lines on which $xy^{-1}$ is constant. The picture is drawn with the cyclic group of order 7 in place of $T$.
+The points $[x, y, 1]$ for $k = 3$ as a square. Through each point go three lines, the orbits of the three factors of $T^3$. The first factor moves the points on the horizontal lines, and the second one on the vertical lines. The third one moves them on the lines on which $xy^{-1}$ is constant. A slanted line that leaves the square at the top goes on at the bottom. The picture is drawn with the cyclic group of order 7 in place of $T$.
 :::
 
 ## The largest group
