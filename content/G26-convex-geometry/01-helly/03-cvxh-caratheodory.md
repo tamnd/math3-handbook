@@ -56,12 +56,7 @@ The points $(1, 1/k)$ lie in this set, but their limit $(1, 0)$ does not. So $\o
 
 ## The step in a program
 
-The proof gives an algorithm: find an affine relation, subtract the right multiple of it, and repeat. The program of this chapter works with exact rational numbers in Go. It finds an affine relation as a vector in the kernel of a matrix. The matrix has one row for each coordinate and a last row of ones.
-
-```go file=examples/G26/helly/helly.go region=relation
-```
-
-The step of the proof subtracts $t$ times the relation, with the least ratio $t$.
+The proof gives an algorithm: find an affine relation, subtract the right multiple of it, and repeat. The program of this chapter works with exact rational numbers in Go. It finds an affine relation as a vector in the kernel of a matrix. The matrix has one row for each coordinate and a last row of ones. Then the step of the proof subtracts $t$ times the relation, with the least ratio $t$.
 
 ```go file=examples/G26/helly/helly.go region=caratheodory
 ```

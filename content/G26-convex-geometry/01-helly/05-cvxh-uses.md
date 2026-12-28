@@ -28,12 +28,7 @@ The bound $N/(n + 1)$ can be the best one. Take nine points in three clusters:
 $$A = \{(0, 0), (1, 0), (0, 1)\}, \quad B = \{(12, 0), (11, 0), (11, 1)\}, \quad C = \{(6, 10), (5, 9), (7, 9)\}.$$
 The theorem gives a point of depth at least $9/3 = 3$. No point has depth $4$. Indeed, the points of $A \cup C$ satisfy $10x - 7y \le 10$, the points of $B \cup C$ satisfy $10x + 7y \ge 110$, and the points of $A \cup B$ satisfy $y \le 1$. No point $q$ satisfies all three inequalities, since $y \le 1$ gives $10x \le 17$ and $10x \ge 103$. Say that $q$ has $10x - 7y > 10$. Then the closed half-plane where $10x - 7y$ is at least its value at $q$ contains $q$ and only the three points of $B$. The other two cases are the same. So the largest depth is exactly $3$.
 
-The program computes depths in the plane in exact arithmetic. It turns a line about $q$, because the count changes only when the line passes a point.
-
-```go file=examples/G26/helly/helly.go region=depth
-```
-
-To search for a deep point, it tests the given points and the crossing points of lines through two of them.
+The program computes depths in the plane in exact arithmetic. It turns a line about $q$, because the count changes only when the line passes a point. To search for a deep point, it tests the given points and the crossing points of lines through two of them.
 
 ```go file=examples/G26/helly/helly.go region=centerpoint
 ```
