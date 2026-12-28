@@ -1,0 +1,12 @@
+key: veblen1908
+type: article
+authors: [Oswald Veblen]
+title: Continuous increasing functions of finite and transfinite ordinals
+journal: Transactions of the American Mathematical Society
+volume: 9
+issue: 3
+year: 1908
+pages: 280-292
+doi: 10.1090/S0002-9947-1908-1500814-9
+open: true
+note: Introduces the hierarchy of functions in which each one lists the common fixed points of the earlier ones.

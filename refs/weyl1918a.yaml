@@ -1,0 +1,10 @@
+key: weyl1918a
+type: book
+authors: [Hermann Weyl]
+title: "Das Kontinuum. Kritische Untersuchungen über die Grundlagen der Analysis"
+publisher: Veit
+address: Leipzig
+year: 1918
+doi: 10.1515/9783112451144
+open: false
+note: In German. Builds a part of analysis from the natural numbers with predicative definitions only.

@@ -20165,6 +20165,35 @@ symbols:
     meaning: 'the theory \mathsf{ACA}_0 with comprehension for the \Pi^1_1 formulas'
     concept: second-order-arithmetic
     volume: F13
+  # F13 Proof Theory, Chapter 11
+  - latex: '\varphi_{.}(.)'
+    meaning: 'the functions of Veblen, \varphi_0(\beta) = \omega^\beta, and \varphi_\alpha lists the common fixed points of all \varphi_\gamma with \gamma < \alpha'
+    concept: veblen-function
+    volume: F13
+  - latex: '\Gamma_0'
+    meaning: 'the least ordinal \alpha with \varphi_\alpha(0) = \alpha'
+    concept: gamma-zero
+    volume: F13
+  - latex: '\varepsilon_\alpha'
+    meaning: 'the epsilon number with the index \alpha, for each ordinal \alpha, equal to \varphi_1(\alpha)'
+    concept: epsilon-number
+    volume: F13
+  - latex: '\omega^X'
+    meaning: 'the linear order of the finite sums of powers of \omega with exponents from a linear order X'
+    concept: ordinal-function-well-ordering-principle
+    volume: F13
+  - latex: 'X^{\beta}'
+    meaning: 'a variable for the sets of level below \beta in ramified analysis'
+    concept: ramified-analysis
+    volume: F13
+  - latex: '\mathsf{RA}_{.}'
+    meaning: 'the system of ramified analysis with sets of the levels up to an ordinal \alpha, as \mathsf{RA}_\alpha'
+    concept: ramified-analysis
+    volume: F13
+  - latex: 'h(T)'
+    meaning: 'the ordinal of a finite rooted tree T below \Gamma_0'
+    concept: kruskal-tree-theorem
+    volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
     meaning: 'the set of the subsets of a set X with exactly k elements'

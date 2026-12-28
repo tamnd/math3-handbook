@@ -5,8 +5,9 @@ An arrow from one chapter to another says that the second chapter uses or names 
 from the list of chapter prerequisites below, checks that they form no cycle, and draws only the arrows that do not
 follow from a chain of others (the transitive reduction). It checks that the drawn arrows give back every use. It also
 checks the reading paths of the front matter section by section: each path contains every section that its sections
-use. NAMED has the sections that name an earlier result only to compare with it, and a path can leave these out. Last
-it checks the drawing: no arrow runs through a box, and no two arrows cross.
+use. NAMED has the sections that name an earlier result only to compare with it, and a path can leave these out.
+POINTS has the sections that repeat a definition in full and say where it was first, and these give no arrow. Last it
+checks the drawing: no arrow runs through a box, and no two arrows cross.
 """
 
 from mhb.figlib import FULL, figure, tint
@@ -63,9 +64,9 @@ SEC_USES = {
     (10, 2): [(8, 2), (8, 3), (10, 1)], (10, 4): [(8, 2), (8, 3), (10, 2), (10, 3)], (10, 5): [(8, 2), (10, 3), (10, 4)],
     (10, 7): [(4, 2), (4, 6), (4, 7), (8, 2), (10, 4)], (10, 8): [(4, 6), (8, 5), (10, 6), (10, 7)],
     (10, 9): [(10, 1), (10, 5)],
-    (11, 2): [(3, 3), (11, 1)], (11, 3): [(3, 4), (11, 2)], (11, 4): [(4, 7), (10, 4), (11, 2)],
-    (11, 5): [(4, 3), (10, 2)], (11, 6): [(4, 5), (11, 2), (11, 5)], (11, 7): [(4, 6), (10, 8), (11, 3), (11, 6)],
-    (11, 8): [(3, 8), (11, 3)], (11, 9): [(11, 3)],
+    (11, 3): [(3, 2), (11, 2)], (11, 4): [(3, 2), (10, 2), (10, 4), (10, 8), (11, 2)], (11, 5): [(4, 3), (10, 4)],
+    (11, 6): [(3, 3), (4, 3), (4, 5), (11, 2), (11, 5)], (11, 7): [(4, 2), (4, 3), (4, 6), (10, 8), (11, 3), (11, 6)],
+    (11, 8): [(10, 8), (11, 2), (11, 3)], (11, 9): [(11, 3), (11, 8)],
     (12, 2): [(4, 2), (12, 1)], (12, 3): [(11, 2), (12, 1)], (12, 4): [(3, 2), (11, 3), (12, 3)],
     (12, 5): [(11, 6), (12, 2), (12, 3)], (12, 6): [(4, 7), (12, 2), (12, 4)], (12, 7): [(10, 8), (12, 5), (12, 6)],
     (12, 8): [(11, 7), (12, 7)], (12, 9): [(12, 4)],
@@ -73,8 +74,11 @@ SEC_USES = {
 # Results that a section names only to compare with them. A reading path can leave these out.
 NAMED = {(6, 1): [(5, 3)], (6, 4): [(3, 8)], (7, 4): [(1, 6)], (7, 7): [(1, 5), (4, 8)], (8, 1): [(1, 3)],
          (8, 3): [(1, 5)], (8, 8): [(1, 3), (1, 5)], (9, 1): [(8, 5)],
-         (9, 6): [(8, 2)], (9, 9): [(8, 9)], (10, 7): [(8, 6)]}
-for uses in (SEC_USES, NAMED):   # every section uses and names only sections before it
+         (9, 6): [(8, 2)], (9, 9): [(8, 9)], (10, 7): [(8, 6)], (11, 1): [(4, 6), (4, 7)],
+         (11, 7): [(4, 7)]}
+# Sections that give a definition in full and only point to an earlier section that has it too. This is no use.
+POINTS = {(11, 8): [(6, 8)]}
+for uses in (SEC_USES, NAMED, POINTS):   # every section uses and names only sections before it
     assert all(u < x and x[1] <= SECTIONS[x[0]] and u[1] <= SECTIONS[u[0]] for x, us in uses.items() for u in us)
 
 

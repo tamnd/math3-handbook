@@ -41,7 +41,7 @@ is bad. Two of the $q$ make no good pair, and two of the $p$ make none. If $q_i 
 :::
 
 ::: figure fig:pdic-bad-sequence {fig=f13-pdic-bad-sequence width=0.95}
-The step of the proof, with $n = 2$. Above is the smallest bad sequence, and below it are parts that are supposed to be bad. The path that keeps $q_0$ and $q_1$ and then goes down to the parts is a bad sequence with a smaller member at the place 2.
+The step of the proof, with $n = 2$. Above is the smallest bad sequence, and below it are parts that are supposed to be bad. A dashed line joins a part with the member that it belongs to. The path that keeps $q_0$ and $q_1$ and then goes down to the parts is a bad sequence with a smaller member at the place 2.
 :::
 
 The choice of $q_i$ looks at all infinite bad sequences at once, and it is made infinitely often. This is ordinary mathematics, but the weak theories of Chapter 10 cannot follow it. The definition is not predicative either: the sequence is chosen among all sequences, itself included.
@@ -60,7 +60,7 @@ This is the **lemma of Higman**. G. Higman proved it in 1952, in a more general 
 
 ## Trees
 
-Recall the embeddings of @sec:indp-outlook. For nodes $x$ and $y$ of a finite rooted tree let $x \wedge y$ be the last common node of the paths from the root to $x$ and to $y$. A tree $S$ is embeddable in $T$ if there is an injective $f$ from the nodes of $S$ to those of $T$ with $f(x \wedge y) = f(x) \wedge f(y)$. The children of a node have no order. A *child subtree* of $T$ is the tree at a child of the root.
+The next definition is also in @sec:indp-outlook, and we give it here in full. For nodes $x$ and $y$ of a finite rooted tree let $x \wedge y$ be the last common node of the paths from the root to $x$ and to $y$. A tree $S$ is embeddable in $T$ if there is an injective $f$ from the nodes of $S$ to those of $T$ with $f(x \wedge y) = f(x) \wedge f(y)$. The children of a node have no order. A *child subtree* of $T$ is the tree at a child of the root.
 
 ::: lemma lem:pdic-embedding-children (Embeddings by the children) {lean="none: Mathlib does not have the theorem of Kruskal"}
 $S$ is embeddable in $T$ exactly if one of these holds:

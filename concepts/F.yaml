@@ -8146,6 +8146,70 @@
     vi: định lý cơ sở bậc thấp
   home: F13/10-second-order-arithmetic/06-soar-low-basis
   prerequisites: [low-set, string-tree]
+- id: veblen-function
+  term:
+    en: Veblen function
+    vi: hàm Veblen
+  forms:
+    en: [Veblen functions]
+  home: F13/11-predicativity/02-pdic-veblen
+  prerequisites: [normal-function, epsilon-number]
+  mathlib: Ordinal.veblen
+- id: gamma-zero
+  term:
+    en: Γ₀
+    vi: Γ₀
+  home: F13/11-predicativity/02-pdic-veblen
+  prerequisites: [veblen-function]
+  mathlib: Ordinal.gamma
+- id: ordinal-function-well-ordering-principle
+  term:
+    en: well-ordering principle for an ordinal function
+    vi: nguyên lý thứ tự tốt cho một hàm số thứ tự
+  forms:
+    en: [well-ordering principle for the ordinal function]
+  home: F13/11-predicativity/04-pdic-girard-hirst
+  prerequisites: [arithmetical-comprehension, reverse-mathematics]
+- id: ramified-analysis
+  term:
+    en: ramified analysis
+    vi: giải tích phân tầng
+  home: F13/11-predicativity/05-pdic-ramified
+  prerequisites: [infinitary-derivation, second-order-arithmetic]
+- id: predicativity
+  term:
+    en: predicativity
+    vi: tính vị từ
+  forms:
+    en: [predicative]
+  home: F13/11-predicativity/05-pdic-ramified
+  prerequisites: [second-order-arithmetic]
+- id: well-quasi-order
+  term:
+    en: well-quasi-order
+    vi: tựa thứ tự tốt
+  forms:
+    en: [well-quasi-orders]
+  home: F13/11-predicativity/08-pdic-kruskal
+  prerequisites: [preorder, well-order]
+  mathlib: WellQuasiOrdered
+- id: higman-lemma
+  term:
+    en: "Higman's lemma"
+    vi: bổ đề Higman
+  forms:
+    en: [lemma of Higman]
+  home: F13/11-predicativity/08-pdic-kruskal
+  prerequisites: [well-quasi-order]
+  mathlib: Set.PartiallyWellOrderedOn.partiallyWellOrderedOn_sublistForall₂
+- id: kruskal-tree-theorem
+  term:
+    en: "Kruskal's tree theorem"
+    vi: định lý cây Kruskal
+  forms:
+    en: [theorem of Kruskal]
+  home: F13/11-predicativity/08-pdic-kruskal
+  prerequisites: [well-quasi-order, higman-lemma, rooted-tree]
 - id: orderable-group
   term:
     en: orderable group

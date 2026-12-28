@@ -7,7 +7,7 @@ Two children play a game. In turn they name a number, and it has to be larger th
 Play it with ordinals. Sums and powers of $\omega$ lead to each ordinal below $\varepsilon_0$, but not to $\varepsilon_0$ itself, since $\omega^{\varepsilon_0} = \varepsilon_0$. So you need a new word, and later another one, at each upright arrow of @fig:pdic-opening.
 
 ::: figure fig:pdic-opening {fig=f13-pdic-opening width=0.95}
-Both lines show the same ordinals. An arrow goes from $\alpha$ below to $\omega^{\alpha}$ above. Most arrows lean to the right. The upright ones stand at the ordinals with $\omega^{\alpha} = \alpha$. They are $\varepsilon_0, \varepsilon_1, \varepsilon_2$ and so on, and a new function has to list them.
+Both lines show the same ordinals, not to scale. An arrow goes from $\alpha$ below to $\omega^{\alpha}$ above. Most arrows lean to the right. The upright ones stand at the ordinals with $\omega^{\alpha} = \alpha$. They are $\varepsilon_0, \varepsilon_1, \varepsilon_2$ and so on, and a new function has to list them.
 :::
 
 Now let functions make the words, and number the functions by ordinals that already have a name. Is there a first ordinal that no name reaches? There is. It is called $\Gamma_0$, and this chapter is about it.

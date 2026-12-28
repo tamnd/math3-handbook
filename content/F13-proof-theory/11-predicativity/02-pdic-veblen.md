@@ -75,7 +75,7 @@ The same is true if $<$ is replaced by $=$ in the four places where it compares 
 :::
 
 ::: figure fig:pdic-compare {fig=f13-pdic-compare width=0.95}
-The three cases. If the indices are equal, the arguments decide. If they differ, the value with the larger index stays as it is, and it is compared with the argument of the other one.
+The three cases. If the indices are equal, the arguments decide. If they differ, the value with the larger index stays as it is, and it is compared with the argument of the other one. Below each case is an example.
 :::
 
 ::: example ex:pdic-compare-two (Two comparisons)
