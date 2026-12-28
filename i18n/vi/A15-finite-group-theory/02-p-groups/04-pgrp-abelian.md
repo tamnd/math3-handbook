@@ -30,11 +30,11 @@ $$
 :::
 
 ::: proof
-Theo @lem:pgrp-basic, có các nhóm con chuẩn tắc $1 = A_0 < A_1 < \dots < A_a = A$ của $P$ với $|A_i| = p^i$, và phép liên hợp $c_g$ bởi một phần tử $g$ của $P$ tác động như phép đồng nhất trên mỗi $A_i/A_{i-1}$. Chọn $b_i \in A_i$ nằm ngoài $A_{i-1}$. Khi đó $b_1, \dots, b_a$ sinh ra $A$, nên hạn chế của $c_g$ lên $A$ được xác định bởi ảnh của các $b_i$. Ảnh của $b_i$ nằm trong lớp kề $b_iA_{i-1}$, và lớp kề này có $p^{i-1}$ phần tử. Vậy có nhiều nhất
+Theo @lem:pgrp-basic, có các nhóm con chuẩn tắc $1 = A_0 < A_1 < \dots < A_a = A$ của $P$ với $|A_i| = p^i$, và phép liên hợp $c_g$ bởi một phần tử $g$ của $P$ tác động như phép đồng nhất trên mỗi $A_i/A_{i-1}$. Chọn $b_i \in A_i$ nằm ngoài $A_{i-1}$. Khi đó $b_1, \dots, b_a$ sinh ra $A$, nên thu hẹp của $c_g$ trên $A$ được xác định bởi ảnh của các $b_i$. Ảnh của $b_i$ nằm trong lớp kề $b_iA_{i-1}$, và lớp kề này có $p^{i-1}$ phần tử. Vậy có nhiều nhất
 $$
 p^{0 + 1 + \dots + (a - 1)} = p^{a(a-1)/2}
 $$
-hạn chế khác nhau. Theo @thm:pgrp-self-centralizing, hai phần tử của $P$ có cùng hạn chế đúng khi chúng nằm trong cùng một lớp kề của $A$. Vậy $p^{n - a} \le p^{a(a-1)/2}$, và $n \le a + a(a-1)/2$.
+thu hẹp khác nhau. Theo @thm:pgrp-self-centralizing, hai phần tử của $P$ có cùng thu hẹp đúng khi chúng nằm trong cùng một lớp kề của $A$. Vậy $p^{n - a} \le p^{a(a-1)/2}$, và $n \le a + a(a-1)/2$.
 :::
 
 Chẳng hạn, một nhóm cấp $p^4$ có một nhóm con chuẩn tắc abel cấp $p^3$, vì $a = 2$ chỉ cho $n \le 3$. Một nhóm cấp $p^{11}$ có một nhóm con như thế cấp $p^5$, vì $a = 4$ cho $n \le 10$. Cận này đúng về bậc độ lớn. Theo một định lý của Ol'shanskii, có một số $c$ sao cho với mọi $n$, có một nhóm cấp $p^n$ không có nhóm con abel nào có cấp lớn hơn $p^{c\sqrt n}$. Ta phát biểu điều này mà không chứng minh [@olshanskii1978].

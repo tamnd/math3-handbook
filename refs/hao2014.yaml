@@ -1,0 +1,13 @@
+key: hao2014
+type: article
+authors: [S. Hao, A. H. Barnett, P. G. Martinsson, P. Young]
+title: "High-order accurate methods for Nyström discretization of integral equations on smooth curves in the plane"
+journal: Advances in Computational Mathematics
+volume: 40
+number: 1
+year: 2014
+pages: 245-272
+doi: 10.1007/s10444-013-9306-3
+url: https://arxiv.org/abs/1112.6262
+open: true
+note: Compares four families of quadrature for kernels with a logarithm. A preprint is arXiv:1112.6262.

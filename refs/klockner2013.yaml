@@ -1,0 +1,12 @@
+key: klockner2013
+type: article
+authors: [Andreas Klöckner, Alexander Barnett, Leslie Greengard, Michael O'Neil]
+title: "Quadrature by expansion: A new method for the evaluation of layer potentials"
+journal: Journal of Computational Physics
+volume: 252
+year: 2013
+pages: 332-349
+doi: 10.1016/j.jcp.2013.06.027
+url: https://arxiv.org/abs/1207.4461
+open: true
+note: Local expansions around points away from the curve, with a theorem on the two errors. A preprint is arXiv:1207.4461.

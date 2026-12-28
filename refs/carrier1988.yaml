@@ -1,0 +1,12 @@
+key: carrier1988
+type: article
+authors: [J. Carrier, L. Greengard, V. Rokhlin]
+title: "A fast adaptive multipole algorithm for particle simulations"
+journal: SIAM Journal on Scientific and Statistical Computing
+volume: 9
+number: 4
+year: 1988
+pages: 669-686
+doi: 10.1137/0909044
+open: false
+note: The fast multipole method with a tree that is finer where there are more points.

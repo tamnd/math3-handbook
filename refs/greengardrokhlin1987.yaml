@@ -1,0 +1,12 @@
+key: greengardrokhlin1987
+type: article
+authors: [L. Greengard, V. Rokhlin]
+title: "A fast algorithm for particle simulations"
+journal: Journal of Computational Physics
+volume: 73
+number: 2
+year: 1987
+pages: 325-348
+doi: 10.1016/0021-9991(87)90140-9
+open: false
+note: The fast multipole method in the plane.
