@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-cpsp-exponents.py in Vietnamese.
+alt:
+  g14-cpsp-exponents: "Một lưới điểm hình vuông. Góc phần tư trên bên phải, nơi cả hai số mũ ít nhất là 0, được tô màu nhạt và ghi N rỗng. Góc phần tư dưới bên trái, nơi cả hai số mũ âm, được tô bằng màu thứ hai và ghi N = {0, 1}. Hai góc phần tư còn lại được ghi N = {0} và N = {1}. Đường thẳng ứng với m = 2 có ba điểm trong góc phần tư thứ nhất vừa nêu, đường thẳng ứng với m = -4 có ba điểm trong góc phần tư thứ hai vừa nêu."

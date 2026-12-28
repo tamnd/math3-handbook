@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N24-integral-equations/04-abel-radon/solutions.md
-source_hash: "ff933a04"
+source_hash: "8b0f19d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -177,9 +177,9 @@ Dạng thứ hai đúng, vì $(\tau, \omega)$ và $(-\tau, -\omega)$ cho cùng m
 
 ::: solution exr:abeq-step
 Đặt $\beta = 1 - \alpha$ và $v = Au$. Với $0 < t < t + h < 1$, hiệu $v(t + h) - v(t)$ là tổng của
-$$ \int_t^{t + h} \frac{k(t + h, s) \, u(s)}{(t + h - s)^\alpha} \, ds , \qquad \int_0^t \frac{k(t + h, s) - k(t, s)}{(t + h - s)^\alpha} \, u(s) \, ds , \qquad \int_0^t k(t, s) \Big( \frac{1}{(t + h - s)^\alpha} - \frac{1}{(t - s)^\alpha} \Big) u(s) \, ds . $$
+$$ \begin{aligned} & \int_t^{t + h} \frac{k(t + h, s) \, u(s)}{(t + h - s)^\alpha} \, ds , \qquad \int_0^t \frac{k(t + h, s) - k(t, s)}{(t + h - s)^\alpha} \, u(s) \, ds , \\ & \int_0^t k(t, s) \Big( \frac{1}{(t + h - s)^\alpha} - \frac{1}{(t - s)^\alpha} \Big) u(s) \, ds . \end{aligned} $$
 Kéo dài $|u|$ bằng 0. Khi đó mỗi số hạng có độ lớn không vượt quá một tích chập của $|u|$ với một hàm không âm. Tích phân của ba hàm này lần lượt không vượt quá
-$$ M \int_0^h x^{-\alpha} \, dx = \frac{M h^\beta}{\beta} , \qquad M_1 h \int_0^1 x^{-\alpha} \, dx = \frac{M_1 h}{\beta} \le \frac{M_1 h^\beta}{\beta} , \qquad M \int_0^\infty \big( x^{-\alpha} - (x + h)^{-\alpha} \big) \, dx = \frac{M h^\beta}{\beta} . $$
+$$ \begin{aligned} & M \int_0^h x^{-\alpha} \, dx = \frac{M h^\beta}{\beta} , \qquad M_1 h \int_0^1 x^{-\alpha} \, dx = \frac{M_1 h}{\beta} \le \frac{M_1 h^\beta}{\beta} , \\ & M \int_0^\infty \big( x^{-\alpha} - (x + h)^{-\alpha} \big) \, dx = \frac{M h^\beta}{\beta} . \end{aligned} $$
 Trong cận thứ hai, $t + h - s < 1$, còn cận thứ ba lấy từ chứng minh của @prop:abeq-smoothing. Theo bất đẳng thức Young,
 $$ \Big( \int_0^{1 - h} |v(t + h) - v(t)|^2 \, dt \Big)^{1/2} \le C_0 h^\beta \lVert u \rVert_2 , \qquad C_0 = \frac{2M + M_1}{\beta} . $$
 Đây là @eq:abeq-square-modulus với một hằng số khác. Chứng minh cận trên trong @thm:abeq-singular-values không dùng thêm điều gì khác về $J^\beta$. Vậy $\lVert A - P_N A \rVert \le C_0 N^{-\beta}$. Do đó $A$ là một giới hạn của các toán tử hạng hữu hạn, và $A$ compact. Với $n \ge 2$, lấy $N = n - 1 \ge \frac n2$, và ta được $s_n(A) \le 2^\beta C_0 \, n^{-\beta}$. Với $n = 1$, bất đẳng thức Young cho $s_1(A) = \lVert A \rVert \le \frac M\beta \le C_0$. Vậy $C = 2^{1 - \alpha} \, \frac{2M + M_1}{1 - \alpha}$ là đủ lớn, và $n^{-\beta} = n^{\alpha - 1}$.

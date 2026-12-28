@@ -2,7 +2,7 @@
 title: Computing with codes and trees
 ---
 
-How many codes are there up to a given size, and in which order do they stand? A program that makes all lists of terms and keeps those that are codes gives this table.
+How many codes are there of each size, and in which order do they stand? A program that makes all lists of terms and keeps those that are codes gives this table.
 
 | size | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -73,7 +73,7 @@ We prove that 2 implies 1, in $\mathsf{RCA}_0$. Let $f$ be one-to-one.
 
 *Step 1: $X$ is a linear order.* The definition is a bounded formula with the parameter $f$, so $X$ is a set. Of two different numbers exactly one is smaller. Let $a <_X b$ and $b <_X c$. Then $a$, $b$ and $c$ are different numbers, and we show $a <_X c$. We look at the largest of the three numbers.
 
-- *It is $a$.* Then $b$ is true at $a$. If $b < c$, then $b <_X c$ says that $b$ is not true at $c$. But $c < a$, a contradiction. So $c < b$, and $c$ is true at $b$. In particular $f(c) < f(b)$. All values between $b$ and $a$ are larger than $f(b)$, so $c$ is true at $a$, and $a <_X c$.
+- *It is $a$.* Then $b$ is true at $a$. If $b < c$, then $b <_X c$ says that $b$ is not true at $c$. But $c < a$, a contradiction. So $c < b$, and $c$ is true at $b$. In particular $f(c) < f(b)$. All values $f(k)$ with $b < k \le a$ are larger than $f(b)$, so $c$ is true at $a$, and $a <_X c$.
 - *It is $b$.* Then $a$ is not true at $b$, and $c$ is true at $b$. If $c < a$, then $c$ is true at $a$, so $a <_X c$. If $a < c$, take $k$ with $a < k \le b$ and $f(k) < f(a)$. If $k \le c$, then $a$ is not true at $c$. If $k > c$, then $f(c) < f(k) < f(a)$, and again $a$ is not true at $c$. So $a <_X c$.
 - *It is $c$.* Then $b$ is not true at $c$, and we show that $a$ is not true at $c$. If $a < b$, then $a$ is not true at $b$, so not at $c$. If $b < a$, then $b$ is true at $a$, but some $k$ with $a < k \le c$ has $f(k) < f(b)$. Since $f(b) < f(a)$, the number $a$ is not true at $c$.
 

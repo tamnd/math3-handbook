@@ -1,0 +1,3 @@
+# The alt text of figs/F13/f13-pdic-codes.py in Vietnamese.
+alt:
+  f13-pdic-codes: "Một cây mọc xuống dưới. Các đỉnh tròn là các mã với giá trị của chúng ở bên cạnh, và các ô vuông màu là các số hạng. Gốc có hai ô vuông ở dưới nó. Ô vuông bên trái có chỉ số 1 ở bên trái, và ở bên phải là đối số, tức là giá trị đầu tiên của hàm có chỉ số 2, cộng 1. Đối số này có hai ô vuông: một ô có chỉ số 2 và đối số 0, và một ô có chỉ số 0 và đối số 0. Chỉ số 2 có hai ô vuông, vì nó là 1 cộng 1. Ô vuông bên phải của gốc có chỉ số 0 ở bên trái và đối số 1 ở bên phải. Có tám ô vuông, và mỗi nhánh kết thúc ở một mã 0, là một vòng tròn trắng."

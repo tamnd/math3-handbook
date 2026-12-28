@@ -9,7 +9,7 @@ Input: data $x_1, \ldots, x_n$, a kernel and bandwidths $h_1, \ldots, h_k$. Outp
 
 1. For each $h$ compute $\int \hat f_h^2 \, dx$. For the normal kernel it is $\frac{1}{n^2} \sum_{i, j} \varphi_{2h^2}(x_i - x_j)$, with the density $\varphi_a$ of $N(0, a)$.
 2. Let $\hat f_{h, -i}$ be the estimate without $x_i$. Compute
-$$ \mathrm{CV}(h) = \int \hat f_h^2 \, dx - \frac2n \sum_{i=1}^n \hat f_{h, -i}(x_i) . $$ {#eq:mnlb-cv}
+$$ \mathrm{CV}(h) = \int \hat f_h^2 \, dx - \frac2n \sum_{i=1}^n \hat f_{h, -i}(x_i) . $$
 3. Return the bandwidth with the least $\mathrm{CV}(h)$.
 :::
 

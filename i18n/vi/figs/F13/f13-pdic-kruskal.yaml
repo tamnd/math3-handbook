@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-pdic-kruskal.py in Vietnamese.
+'nodes': 'số nút'
+alt:
+  f13-pdic-kruskal: "Bốn hàng các cây nhỏ có gốc, xếp theo số nút từ 1 ở dưới cùng đến 4 ở trên cùng; mỗi gốc là nút thấp nhất của cây ấy. Hàng 1: một nút. Hàng 2: đường đi có hai nút. Hàng 3: đường đi có ba nút ở bên trái và hình sao có hai lá ở bên phải. Hàng 4, từ trái sang phải: đường đi có bốn nút, một gốc có một con mà con ấy có hai lá, một gốc có một lá và một nhánh gồm hai nút, và hình sao có ba lá. Các đường đi lên từ cây một nút đến đường đi có hai nút, và từ đó đến cả hai cây của hàng 3. Đường đi có ba nút được nối với ba cây đầu của hàng 4, và hình sao có hai lá được nối với ba cây cuối."

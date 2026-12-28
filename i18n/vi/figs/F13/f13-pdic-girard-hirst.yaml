@@ -1,0 +1,3 @@
+# The alt text of figs/F13/f13-pdic-girard-hirst.py in Vietnamese.
+alt:
+  f13-pdic-girard-hirst: "Ở trên là một đồ thị với các số từ 0 đến 8 trên trục nằm ngang và các giá trị của f là các chấm: 2, 0, 5, 3, 8, 10, 12, 14, 16. Các chấm ở 0 và 2 có màu trắng, các chấm khác được tô đầy màu. Từ mỗi chấm tô đầy, một đường mảnh nằm ngang đi sang phải, và không có chấm nào nằm dưới nó ở bên phải. Ở dưới là một đường thẳng với cùng những số ấy theo thứ tự X, từ trái sang phải: 0, 2, dấu ba chấm, 8, 7, 6, 5, 4, 3, 1. Các số 0 và 2 có màu trắng. Các mũi tên cong dẫn từ số 1 ở đầu bên phải đến 3, đến 4, đến 5 và cứ thế sang trái."
