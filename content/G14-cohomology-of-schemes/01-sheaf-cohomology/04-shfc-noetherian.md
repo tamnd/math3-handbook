@@ -2,7 +2,7 @@
 title: Direct limits on a Noetherian space
 ---
 
-Many sheaves are unions of small pieces. A [[quasi-coherent-sheaf|quasi-coherent sheaf]] on a Noetherian scheme is the union of its coherent submodules, and any sheaf of groups is the union of the subsheaves that finitely many sections generate. Can you compute the cohomology of the union from the pieces? On a [[noetherian-space|Noetherian space]] you can. The proof needs a resolution that is a functor.
+Many sheaves are unions of small pieces. A [[quasi-coherent-sheaf|quasi-coherent sheaf]] on a Noetherian scheme is the union of its coherent submodules, and any sheaf of abelian groups is the union of the subsheaves that finitely many sections generate. Can you compute the cohomology of the union from the pieces? On a [[noetherian-space|Noetherian space]] you can. The proof needs a resolution that is a functor.
 
 ## A resolution without choices
 

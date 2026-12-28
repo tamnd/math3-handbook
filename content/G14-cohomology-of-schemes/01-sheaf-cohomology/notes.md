@@ -6,7 +6,7 @@ title: Notes
 
 Serre brought sheaf cohomology to algebraic varieties in 1955 [@serre1955]. The Zariski topology has no partitions of unity, so the methods of Leray and Cartan did not apply. He defined the groups by open covers, the method of Čech, and he had the long exact sequence only in the cases that he needed. For a coherent sheaf on a variety in projective space he proved $H^i = 0$ above the dimension (No. 52). Two years later Grothendieck defined $H^i(X, -)$ as a derived functor for every space [@grothendieck1957]. Section 3.6 of his paper has @thm:shfc-colimit and, as Theorem 3.6.5, @thm:shfc-vanishing. He calls a Noetherian space a Zariski space. A remark there says that the theorem generalizes one of Serre.
 
-The flasque sheaves and the resolution @eq:shfc-godement come from Godement. Grothendieck thanks him for them, and Godement's book [@godement1958] gives the full theory. Leray's work on sheaves and on the spectral sequence of a map is described in the notes of A10 (Chapters 4 and 10).
+The flasque sheaves and the resolution @eq:shfc-godement come from Godement, and his book [@godement1958] gives the full theory. Leray's work on sheaves and on the spectral sequence of a map is described in the notes of A10 (Chapters 4 and 10).
 
 ## Where it goes
 

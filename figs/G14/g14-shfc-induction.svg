@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="87.65pt" viewBox="0 0 377.76 87.65">
 <!-- figure g14-shfc-induction from figs/G14/g14-shfc-induction.py, function induction; fig:shfc-induction -->
-<metadata id="m3-figure">{"name": "g14-shfc-induction", "source": "figs/G14/g14-shfc-induction.py", "function": "induction", "labels": ["fig:shfc-induction"], "sha256": "65d0219f5d064080fbcb52976132ad28fd5af71db5fa4b2ed3dcffb155e1b3ec", "alt": "Four boxes in a row with arrows between them. The boxes are: X with F; X irreducible with F; X irreducible with a quotient of the extension by zero of Z from V; X irreducible with a subsheaf R of Z. Below the arrows stand the tools: components, colimits and layers, exact sequence. A colored arrow goes over the top from the last box back to the first, with the label Y closed and dim Y less than n."}</metadata>
+<metadata id="m3-figure">{"name": "g14-shfc-induction", "source": "figs/G14/g14-shfc-induction.py", "function": "induction", "labels": ["fig:shfc-induction"], "sha256": "e08a87f68fa16d7d645a8723587aed8209546e5da0524a6432f9b9919d7ed746", "alt": "Four boxes in a row with arrows between them. The boxes are: X with F; X irreducible with F; X irreducible with a quotient of the extension by zero of Z from V; X irreducible with a subsheaf R of Z. Below the arrows stand the tools: components, colimits and layers, exact sequence. A colored arrow goes over the top from the last box back to the first, with the label Y equals X without V, and dim Y less than n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

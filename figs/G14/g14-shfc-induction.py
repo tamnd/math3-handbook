@@ -11,7 +11,7 @@ assert len(CHAIN[:-1]) - 1 < len(CHAIN) - 1
 ALT = ("Four boxes in a row with arrows between them. The boxes are: X with F; X irreducible with F; X irreducible "
        "with a quotient of the extension by zero of Z from V; X irreducible with a subsheaf R of Z. Below the arrows "
        "stand the tools: components, colimits and layers, exact sequence. A colored arrow goes over the top from the last box back to "
-       "the first, with the label Y closed and dim Y less than n.")
+       "the first, with the label Y equals X without V, and dim Y less than n.")
 W, H, STEP = 2.5, 1.35, 3.75
 SHEAVES = (r"\mathcal{F}", r"\mathcal{F}", r"j_!\underline{\mathbb{Z}}_V / \mathcal{R}",
            r"\mathcal{R} \subseteq \underline{\mathbb{Z}}")

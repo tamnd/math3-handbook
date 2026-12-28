@@ -23,10 +23,10 @@ Lifts exist near every point, and two lifts over $V$ differ by a unique section 
 
 *Torsors and cocycles.* Let $\mathcal{T}$ be a torsor with sections $t_i \in \mathcal{T}(U_i)$ for an open cover $\mathcal{U} = (U_i)$. The differences
 $$ c_{ij} = t_j - t_i \in \mathcal{F}(U_i \cap U_j) , \qquad c_{ij} + c_{jk} = c_{ik} , $$ {#eq:shfc-torsor-cocycle}
-form a cocycle of the Čech complex of $\mathcal{U}$ (@fig:shfc-torsor). Other sections $t_i + b_i$ give the cocycle $c_{ij} + b_j - b_i$. So the class of $(c_{ij})$ in $\check{H}^1(\mathcal{U}, \mathcal{F})$ depends only on $\mathcal{T}$.
+form a cocycle of the [[cech-complex-cover|Čech complex]] of $\mathcal{U}$ (A10, Chapter 10). They are drawn in @fig:shfc-torsor. Other sections $t_i + b_i$ give the cocycle $c_{ij} + b_j - b_i$. So the class of $(c_{ij})$ in $\check{H}^1(\mathcal{U}, \mathcal{F})$ depends only on $\mathcal{T}$.
 
 ::: figure fig:shfc-torsor {fig=g14-shfc-torsor width=0.95}
-Left: three open sets that cover a ring, and a solution $t_i$ on each. On each overlap two solutions differ by a section $c_{ij}$ of $\mathcal{F}$. Right: the torsor of two curves with two common points, for the group $\mathbb{Z}/2$. Over each curve there are two copies. They are glued in the same order at $P$ and crossed at $Q$.
+Left: three open sets that cover a ring, and a solution $t_i$ on each. On each overlap two solutions differ by a section $c_{ij}$ of $\mathcal{F}$. Right: the torsor of two curves with two common points, for the group $\mathbb{Z}/2$. Over each curve there are two copies. They are glued in the same order at $P$ and crossed at $Q$. Only the dots are common points: the other crossings come from the drawing.
 :::
 
 ::: theorem thm:shfc-torsors (Torsors and the first cohomology group) {lean="none: the statement uses torsors under a sheaf of groups, which this library has not stated yet"}

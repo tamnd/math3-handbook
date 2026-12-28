@@ -17,7 +17,8 @@ assert (0 + GLUE["Q"] + GLUE["P"]) % 2 == 1
 ALT = ("Left: a circle, and around it three long arcs with the names t_1, t_2 and t_3. Each two arcs overlap in a "
        "short part, and there the circle is thick and has the name of the difference c_ij. Right: below, two curves C_1 "
        "and C_2 that meet in the points P and Q. Above, two copies of each curve. The copies of C_1 are two parallel "
-       "arcs. The copies of C_2 start at the same points over P and cross each other before they end over Q.")
+       "arcs. The copies of C_2 start at the same points over P and cross each other before they end over Q. "
+       "Dots mark the common points over P and over Q.")
 CENTER = {1: 90, 2: 210, 3: 330}
 HALF = 78                                             # half the angle of an open set, in degrees
 RAD = {1: 1.5, 2: 1.66, 3: 1.82}

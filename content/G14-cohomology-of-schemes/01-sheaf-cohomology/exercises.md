@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:shfc-double-points {level=1}
-Let $Z$ be the closed subscheme $x^2y^2 = 0$ of $\mathbb{P}^1_k$. Find $\dim_k \Gamma(Z, \mathcal{O}_Z)$. For $d = 0, 1, 2, 3$ find how many dimensions the forms of degree $d$ miss. For $d = 0$ and $d = 1$ write the conditions on a section of $\mathcal{O}_Z$ to come from a form.
+Let $Z$ be the closed subscheme $x^2y^2 = 0$ of $\mathbb{P}^1_k$. Find $\dim_k \Gamma(Z, \mathcal{O}_Z)$. Identify $\mathcal{O}(d)|_Z$ with $\mathcal{O}_Z$ by the basis $x^d$ on $x \neq 0$ and the basis $y^d$ on $y \neq 0$. For $d = 0, 1, 2, 3$ find how many dimensions the forms of degree $d$ miss. For $d = 0$ and $d = 1$ write the conditions on a section of $\mathcal{O}_Z$ to come from a form.
 :::
 
 ::: exercise exr:shfc-stalks {level=1}
@@ -53,7 +53,7 @@ Let $X$ be a Noetherian space.
 Let $\mathcal{T}$ and $\mathcal{T}'$ be torsors under a sheaf $\mathcal{F}$ of abelian groups. Let $\mathcal{T} + \mathcal{T}'$ be the quotient sheaf of $\mathcal{T} \times \mathcal{T}'$ by the action $(t, t')\cdot f = (t + f, t' - f)$ of $\mathcal{F}$.
 
 1. Show that $\mathcal{T} + \mathcal{T}'$ is an $\mathcal{F}$-torsor with the class $c(\mathcal{T}) + c(\mathcal{T}')$.
-2. Let $\mathcal{F}$ be an $\mathcal{O}_X$-module, and let $\xi$ and $\xi'$ be extensions of $\mathcal{O}_X$ by $\mathcal{F}$. Show that the torsor of the Baer sum (@def:exto-baer-sum) is the sum of the torsors of $\xi$ and $\xi'$. Deduce $\delta_{\xi + \xi'}(1) = \delta_\xi(1) + \delta_{\xi'}(1)$.
+2. Let $\mathcal{F}$ be an $\mathcal{O}_X$-module, and let $\xi$ and $\xi'$ be extensions of $\mathcal{O}_X$ by $\mathcal{F}$. The Baer sum $\xi + \xi'$ is formed as in @def:exto-baer-sum, with the quotient sheaf in the place of the quotient module. Show that its torsor is the sum of the torsors of $\xi$ and $\xi'$. Deduce $\delta_{\xi + \xi'}(1) = \delta_\xi(1) + \delta_{\xi'}(1)$.
 :::
 
 ::: exercise exr:shfc-two-components {level=2}
@@ -143,7 +143,7 @@ def extendByZeroEquiv (A : Type) [AddCommGroup A] (G : TwoSheaf) :
 ## Talk about it
 
 1. "The group $H^1(X, \mathcal{F})$ is the set of problems that have solutions near every point." What is right in this sentence, and when are two problems the same?
-2. Which facts of this chapter hold for every sheaf of groups on every space, and which need modules, a Noetherian space, or a scheme?
+2. Which facts of this chapter hold for every sheaf of abelian groups on every space, and which need modules, a Noetherian space, or a scheme?
 3. A flasque sheaf has no cohomology, and a quasi-coherent sheaf is almost never flasque. Why do we use flasque sheaves in proofs and not in examples?
 
 Project: extend the program of @exr:shfc-four-points to the spaces $S_n$ of @exr:shfc-chain. Compute $H^i(S_n, \mathbb{F}_p)$ for $n \leq 3$, and then put matrices of your choice on some of the arrows of $S_2$. How large can $\dim H^2$ become if all stalks have the dimension at most $1$?

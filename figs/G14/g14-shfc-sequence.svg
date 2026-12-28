@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.78pt" height="98.68pt" viewBox="0 0 377.78 98.68">
 <!-- figure g14-shfc-sequence from figs/G14/g14-shfc-sequence.py, function sequence; fig:shfc-sequence -->
-<metadata id="m3-figure">{"name": "g14-shfc-sequence", "source": "figs/G14/g14-shfc-sequence.py", "function": "sequence", "labels": ["fig:shfc-sequence"], "sha256": "d62c26241f01015fd3e1d3643c6dce96b69b42c5221572ec6d45f846d5994795", "alt": "Three rows of groups. Row i has the i-th cohomology groups of F, G and H with arrows from left to right, and the first row starts with 0. From the end of each row an arrow delta goes down to the start of the next row. The first of these arrows, from H^0 of H to H^1 of F, is thick and colored."}</metadata>
+<metadata id="m3-figure">{"name": "g14-shfc-sequence", "source": "figs/G14/g14-shfc-sequence.py", "function": "sequence", "labels": ["fig:shfc-sequence"], "sha256": "a6b18075a3c5e06a50b37f2347eb1338bcd4657bff4f5def78643f1c437485db", "alt": "Three rows of groups. Row i has the i-th cohomology groups of F, G and H with arrows from left to right, and the first row starts with 0. From the end of the first and of the second row an arrow delta goes down to the start of the next row. The first of these arrows, from H^0 of H to H^1 of F, is thick and colored. The last row goes on to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

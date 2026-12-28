@@ -55,7 +55,7 @@ The sheaf $\mathcal{Q}$ has the stalk $0$ at the points of $V$, so $H^i(X, \math
 
 ## What the bound says
 
-The theorem holds for the topology of a scheme, where closed sets are few. On a [[noetherian-space|Noetherian]] scheme of dimension $n$ it gives $H^i(X, \mathcal{F}) = 0$ for $i > n$, for every $\mathcal{O}_X$-module and every sheaf of groups. A smooth projective variety of dimension $n$ over $\mathbb{C}$ is also a compact manifold of real dimension $2n$, and there the constant sheaf has cohomology up to degree $2n$. The topology of the scheme does not see it: on an irreducible scheme $\underline{\mathbb{Z}}$ is flasque.
+The theorem holds for the topology of a scheme, where closed sets are few. On a [[noetherian-space|Noetherian]] scheme of dimension $n$ it gives $H^i(X, \mathcal{F}) = 0$ for $i > n$, for every $\mathcal{O}_X$-module and every sheaf of abelian groups. A smooth projective variety of dimension $n$ over $\mathbb{C}$ is also a compact manifold of real dimension $2n$, and there the constant sheaf has cohomology up to degree $2n$. The topology of the scheme does not see it: on an irreducible scheme $\underline{\mathbb{Z}}$ is flasque.
 
 More is true for a sheaf with small support. If the stalks of $\mathcal{F}$ are $0$ outside a closed subset $Y$, then $H^i(X, \mathcal{F}) = 0$ for $i > \dim Y$. We used this for $\mathcal{Q}$.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.09pt" height="126.04pt" viewBox="0 0 377.09 126.04">
 <!-- figure g14-shfc-torsor from figs/G14/g14-shfc-torsor.py, function torsor; fig:shfc-torsor -->
-<metadata id="m3-figure">{"name": "g14-shfc-torsor", "source": "figs/G14/g14-shfc-torsor.py", "function": "torsor", "labels": ["fig:shfc-torsor"], "sha256": "7c193af20a411cf736cf453bddd4daca4bc701ca83f67cff4ae9ce258ff8024c", "alt": "Left: a circle, and around it three long arcs with the names t_1, t_2 and t_3. Each two arcs overlap in a short part, and there the circle is thick and has the name of the difference c_ij. Right: below, two curves C_1 and C_2 that meet in the points P and Q. Above, two copies of each curve. The copies of C_1 are two parallel arcs. The copies of C_2 start at the same points over P and cross each other before they end over Q."}</metadata>
+<metadata id="m3-figure">{"name": "g14-shfc-torsor", "source": "figs/G14/g14-shfc-torsor.py", "function": "torsor", "labels": ["fig:shfc-torsor"], "sha256": "b9b6e01e36df6247697a4bff5cb7f40106d7aadf4f4a3b1a9fd35b5e386324ef", "alt": "Left: a circle, and around it three long arcs with the names t_1, t_2 and t_3. Each two arcs overlap in a short part, and there the circle is thick and has the name of the difference c_ij. Right: below, two curves C_1 and C_2 that meet in the points P and Q. Above, two copies of each curve. The copies of C_1 are two parallel arcs. The copies of C_2 start at the same points over P and cross each other before they end over Q. Dots mark the common points over P and over Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

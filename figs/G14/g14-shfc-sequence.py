@@ -11,8 +11,9 @@ STEPS = [(a, b) for a, b in zip(ORDER, ORDER[1:]) if a[0] != b[0]]
 assert STEPS == [((0, 2), (1, 0)), ((1, 2), (2, 0))]
 
 ALT = ("Three rows of groups. Row i has the i-th cohomology groups of F, G and H with arrows from left to right, and "
-       "the first row starts with 0. From the end of each row an arrow delta goes down to the start of the next row. "
-       "The first of these arrows, from H^0 of H to H^1 of F, is thick and colored.")
+       "the first row starts with 0. From the end of the first and of the second row an arrow delta goes down to the "
+       "start of the next row. The first of these arrows, from H^0 of H to H^1 of F, is thick and colored. The last "
+       "row goes on to the right.")
 DX, DY = 3.3, 1.25
 
 

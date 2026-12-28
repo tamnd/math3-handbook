@@ -54,11 +54,11 @@ The page $E_2$ of the Leray spectral sequence. Left: the low corner, with the on
 :::
 
 ::: example ex:shfc-double-cover (A double cover of the line)
-Let $k$ be a field of characteristic other than $2$ and $f : X \to Y$ the morphism $\mathbb{A}^1_k \to \mathbb{A}^1_k$, $t \mapsto s = t^2$. A polynomial in $t$ is $a(s) + b(s)t$ in exactly one way. So $f_\ast\mathcal{O}_X = \mathcal{O}_Y \oplus \mathcal{O}_Y t$. It is free of rank $2$, and each fibre of $f$ has two points when it is counted with multiplicity.
+Let $k$ be a field of characteristic other than $2$ and $f : X \to Y$ the morphism $\mathbb{A}^1_k \to \mathbb{A}^1_k$, $t \mapsto s = t^2$. A polynomial in $t$ is $a(s) + b(s)t$ in exactly one way. So $f_\ast\mathcal{O}_X = \mathcal{O}_Y \oplus \mathcal{O}_Y t$. It is free of rank $2$, and each fibre of $f$ has the degree $2$.
 
 The fibres are finite, but $R^1f_\ast$ need not vanish for a sheaf of abelian groups. Let $\mathcal{F} = j_!\underline{\mathbb{Z}}_U$ with $U = X \setminus \{1, -1\}$. Then $H^1(X, \mathcal{F}) = \mathbb{Z}$ by @ex:shfc-sharp. A nonempty open set $V$ of $Y$ gives the same count on $f^{-1}(V)$. If $1 \in V$, then $f^{-1}(V)$ contains both points, and $H^1(f^{-1}(V), \mathcal{F}) = \mathbb{Z}$. If $1 \notin V$, then $\mathcal{F}$ is the constant sheaf on $f^{-1}(V)$, and the group is $0$. So $R^1f_\ast\mathcal{F}$ is the skyscraper sheaf $\mathbb{Z}$ at the point $1$ of $Y$.
 
-The sections of $f_\ast\mathcal{F}$ over $V$ are $0$ if $1 \in V$ and $\mathbb{Z}$ if not. This is the extension by zero of $\underline{\mathbb{Z}}$ from $Y \setminus \{1\}$. One point misses nothing, so $H^1(Y, f_\ast\mathcal{F}) = 0$. The sequence @eq:shfc-low-corner is $0 \to 0 \to \mathbb{Z} \to \mathbb{Z} \to 0$: the class on $X$ is seen over one point of $Y$.
+The sections of $f_\ast\mathcal{F}$ over a nonempty open set $V$ are $0$ if $1 \in V$ and $\mathbb{Z}$ if not. This is the extension by zero of $\underline{\mathbb{Z}}$ from $Y \setminus \{1\}$. One point misses nothing, so $H^1(Y, f_\ast\mathcal{F}) = 0$. The sequence @eq:shfc-low-corner is $0 \to 0 \to \mathbb{Z} \to \mathbb{Z} \to 0$: the class on $X$ is seen over one point of $Y$.
 :::
 
 ## What we do not know yet

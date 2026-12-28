@@ -30,7 +30,7 @@ The sequence stays exact after the tensor product with an [[invertible-sheaf|inv
 
 Let $\mathcal{L}$ be invertible on $X$, and let $s \in \Gamma(X, \mathcal{L})$ be *regular*: locally $s = f \cdot e$ with a basis $e$ and a function $f$ that is no zero divisor. Let $D = Z(s)$ be the closed subscheme of the zeros of $s$. By @prop:lbd-zeros it is an effective Cartier divisor, and its ideal sheaf is isomorphic to $\mathcal{L}^{-1}$ by multiplication with $s$. We get two sequences:
 $$ 0 \to \mathcal{L}^{-1} \xrightarrow{\ s\ } \mathcal{O}_X \to \mathcal{O}_D \to 0 , \qquad 0 \to \mathcal{O}_X \xrightarrow{\ s\ } \mathcal{L} \to \mathcal{L}|_D \to 0 . $$ {#eq:shfc-section}
-The second one is the first one after the tensor product with $\mathcal{L}$. The sequences of Section 1.1 are of this kind, with $s = xy$ and $\mathcal{L} = \mathcal{O}(2)$.
+The second one is the first one after the tensor product with $\mathcal{L}$. The first sequence of Section 1.1 is of this kind, with $s = xy$ and $\mathcal{L} = \mathcal{O}(2)$.
 
 ::: example ex:shfc-points (Values at r points of the line)
 Let $X = \mathbb{P}^1_k$, and let $Z$ be a set of $r \geq 1$ different points with coordinates in $k$. A product $s$ of $r$ linear forms vanishes at these points, each time to the first order. For every integer $d$ the section $s$ gives the sequence
@@ -88,7 +88,7 @@ Its layers $\mathcal{Q}_m = \mathcal{J}^m\mathcal{F}/\mathcal{J}^{m+1}\mathcal{F
 If $X$ is Noetherian and $\mathcal{F}$ is coherent, then $M$ is finitely generated over the Noetherian ring $A$. So are its submodules and their quotients, and all sheaves in the proof are coherent.
 :::
 
-The proof needs the zero for all sheaves $\mathcal{G}$ on $X_0$, and not only for $\mathcal{O}_{X_0}$. Let $X_0$ be a scheme with an invertible sheaf $\mathcal{L}$, and let $X$ be the same space with the sheaf of rings $\mathcal{O}_{X_0} \oplus \mathcal{L}\varepsilon$, where $\varepsilon^2 = 0$. Then $H^i(X, \mathcal{O}_X) = H^i(X_0, \mathcal{O}_{X_0}) \oplus H^i(X_0, \mathcal{L})$. For $X_0 = \mathbb{P}^1_k$ and $\mathcal{L} = \mathcal{O}(-2)$ the second summand is nonzero, whatever the first one is.
+The proof needs the zero for all sheaves $\mathcal{G}$ on $X_0$, and not only for $\mathcal{O}_{X_0}$. Let $X_0$ be a scheme with an invertible sheaf $\mathcal{L}$, and let $X$ be the same space with the sheaf of rings $\mathcal{O}_{X_0} \oplus \mathcal{L}\varepsilon$, where $\varepsilon^2 = 0$. Then $H^i(X, \mathcal{O}_X) = H^i(X_0, \mathcal{O}_{X_0}) \oplus H^i(X_0, \mathcal{L})$. For $X_0 = \mathbb{P}^1_k$ and $\mathcal{L} = \mathcal{O}(-2)$ the second summand is nonzero for $i = 1$, whatever the first one is.
 
 ## Two open sets
 
