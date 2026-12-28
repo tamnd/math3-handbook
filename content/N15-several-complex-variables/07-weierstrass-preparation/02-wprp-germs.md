@@ -40,7 +40,7 @@ A germ $f \in \mathcal{O}_n$ is a **germ regular in a variable**, here in $z_n$,
 
 The germ of $e^w - 1 - w + z$ is regular of order 2 in $w$, and of order 1 in $z$. Its order as a germ is 1. The order in $z_n$ is never smaller than $\operatorname{ord} f$, since $f(0, z_n)$ contains a term $z_n^k$. If $f = gh$, then $f(0, z_n) = g(0, z_n)h(0, z_n)$. So $f$ is regular in $z_n$ exactly if $g$ and $h$ are, and the orders add.
 
-The germ $zw$ is not regular in $w$, and not in $z$, because it vanishes on both axes. Put $z = z^* + w$ with a new coordinate $z^*$. Then $zw = z^*w + w^2$, and this is regular of order 2 in $w$. The new $w$-axis $z^* = 0$ is the old line $z = w$, and on this line $zw$ is not $0$. @fig:wprp-regular shows the choice.
+The germ $zw$ is not regular in $w$, and not in $z$, because it vanishes on both axes. Put $z = z^* + w$ with a new coordinate $z^*$. Then $zw = z^*w + w^2$, and this is regular of order 2 in $w$. The new $w$-axis $z^* = 0$ is the old line $z = w$, and on this line $zw$ is not identically $0$. @fig:wprp-regular shows the choice.
 
 ::: figure fig:wprp-regular {fig=n15-wprp-regular width=1.0}
 Left: the zero set of $zw$ contains the direction of the $w$-axis. The direction $v$ meets it only at $0$. Right: the curve $z = w^2$ and two directions at $0$. The curve has order 1. In the direction $v$ the function has a zero of order 1, and in the direction of the tangent it has a zero of order 2.
@@ -55,7 +55,7 @@ Let $f_1, \dots, f_m \in \mathcal{O}_n$ be germs that are not $0$, with the firs
 
 ::: proof
 1. The function $z_n \mapsto f_j(L(0, z_n)) = f_j(z_nv)$ has the expansion $\sum_m (f_j)_m(v) \, z_n^m$ in the homogeneous parts $(f_j)_m$ of $f_j$. The terms with $m < \operatorname{ord} f_j$ are $0$. The coefficient for $m = \operatorname{ord} f_j$ is $p_j(v)$, and it is not $0$ since $p(v) \ne 0$.
-2. A homogeneous polynomial of degree $d$ is $p(z', z_n) = z_n^d \, p(z'/z_n, 1)$ for $z_n \ne 0$. If $p(b, 1)$ were $0$ for all $b$, then $p$ would vanish for $z_n \ne 0$, and by continuity everywhere. Here $L_b(0, 1) = (b, 1)$. The zeros of a polynomial that is not $0$ contain no open set, by @thm:hsev-identity. So $b$ can be as small as we like.
+2. A homogeneous polynomial of degree $d$ is $p(z', z_n) = z_n^d \, p(z'/z_n, 1)$ for $z_n \ne 0$. If $p(b, 1)$ were $0$ for all $b$, then $p$ would vanish for $z_n \ne 0$, and by continuity everywhere. Here $L_b(0, 1) = (b, 1)$. The zeros of a polynomial that is not $0$ contain no nonempty open set, by @thm:hsev-identity. So $b$ can be as small as we like.
 :::
 
 The map $f \mapsto f \circ L$ is an automorphism of the ring $\mathcal{O}_n$, with the inverse $f \mapsto f \circ L^{-1}$. So a statement on the ring that holds after a linear change of coordinates holds before it too.

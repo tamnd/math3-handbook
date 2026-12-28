@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.66pt" height="184.83pt" viewBox="0 0 269.66 184.83">
 <!-- figure n15-wprp-discriminant from figs/N15/n15-wprp-discriminant.py, function draw; fig:wprp-discriminant -->
-<metadata id="m3-figure">{"name": "n15-wprp-discriminant", "source": "figs/N15/n15-wprp-discriminant.py", "function": "draw", "labels": ["fig:wprp-discriminant"], "sha256": "7bee91db92f92805ac5ea82cb8e9011e644554a24a2a98ec3dbe68ed25acf5bd", "alt": "A curve like a mirrored letter S over a horizontal z-axis, with a vertical w-axis. Over z between minus 1 and 1 it has three points on each vertical line. Two dashed vertical lines at z = 1 and z = -1 touch it at a marked point with w = 1 and w = -1, and there two zeros meet. Farther out each vertical line meets the curve once."}</metadata>
+<metadata id="m3-figure">{"name": "n15-wprp-discriminant", "source": "figs/N15/n15-wprp-discriminant.py", "function": "draw", "labels": ["fig:wprp-discriminant"], "sha256": "c536c2e92c61791ff76236b113ea4b17854717f6afb4324e2d1da935ac507a54", "alt": "A curve like a mirrored letter S over a horizontal z-axis, with a vertical w-axis. Over z between minus 1 and 1 it has three points on each vertical line. Two dashed vertical lines at z = 1 and z = -1 touch it at a large dot, with w = 1 and w = -1 respectively, and there two zeros meet. A small dot on each of these lines marks the third zero, with w = -2 and w = 2 respectively. Farther out each vertical line meets the curve once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -85,7 +85,7 @@ The program of this section works with a full multiplication table, so it is onl
 A program can say "yes" with a list of elements. For a group that is not solvable a "no" costs more. We know that $A_5$ has no subgroup of order 15 from an argument and not from a search. For solvable groups the question of the opening has a full answer: every set of primes has its Hall subgroup, and up to conjugation there is one.
 
 ::: check chk:schz-computing
-1. Write the equation for a complement of the subgroup of order 2 in $\mathbb{Z}/4$, and in $\mathbb{Z}/2 \times \mathbb{Z}/2$. How many solutions are there?
+1. Write the equation for a complement of the subgroup of order 2 in $\mathbb{Z}/4$, and for a subgroup of order 2 in $\mathbb{Z}/2 \times \mathbb{Z}/2$. How many solutions are there?
 2. Let $N = V_4$ in $S_4$, with $S_4/V_4 \cong \langle a, b \mid a^2, b^3, (ab)^2 \rangle$. Take $g_1 = (1\ 2)$ and $g_2 = (1\ 2\ 3)$. Find the condition that the first relator puts on $v_1$.
 3. In which steps of @alg:schz-hall for $\pi = \{2, 5\}$ and $S_3 \times D_5$ does the subgroup $K$ change?
 :::

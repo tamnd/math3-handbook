@@ -59,7 +59,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-Some theorems are stated without proof, because their proofs need a book of their own. The hardness results of Chapters 10 to 12 and the lower bounds of Section 6.8 are examples. The text marks each of them and says where to find its proof, and no proof of this book uses them.
+Some theorems are stated without proof, because their proofs need a book of their own. The hardness results of Chapters 10 to 12 and the lower bounds of Section 6.8 are examples. The text marks each of them and says where to find its proof. A few proofs of this book use such a theorem, mostly for a bound on the time, and each time the text says so. Examples are the theorem on separation in Section 2.8 and the methods for semidefinite programs in Section 11.5.
 
 This subject moves fast, and some results are younger than this book. A result that exists only as a preprint is called a claim here. The text gives its date and a link, and it says that no referee has checked it. No theorem of this book is such a claim, and no proof uses one.
 

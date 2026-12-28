@@ -337,7 +337,7 @@ volumes:
     budget: 450
     prerequisites: [F2, F3, A5]
     msc: ["03C"]
-    status: review
+    status: released
   - code: F9
     title: Forcing
     slug: forcing
