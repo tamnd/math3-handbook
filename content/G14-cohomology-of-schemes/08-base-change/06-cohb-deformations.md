@@ -84,7 +84,7 @@ Let $X$ be a smooth curve. Then $\mathcal{T}_X$ is the dual of the line bundle $
 | smooth plane cubic | $\mathcal{O}_X$ | $1$ | $1$ |
 | smooth plane quartic | $\mathcal{O}_X(-1)$ | $0$ | $6$ |
 
-The sheaves come from @cor:smo-hypersurface, and the numbers from @thm:cpsp-cohomology and @prop:cpsp-hypersurface. For the quartic $\chi(\mathcal{O}_X(-1)) = \binom{1}{2} - \binom{-3}{2} = -6$ by @thm:cpsp-intersection. So $\mathbb{P}^1$ is rigid, and a cubic varies in one direction. The quartic has genus $3$, and $6 = 3 \cdot 3 - 3$. In fact each smooth geometrically connected curve of genus $g \geq 2$ has $h^0(\mathcal{T}_X) = 0$ and $h^1(\mathcal{T}_X) = 3g - 3$. This follows from the theorem of Riemann and Roch (@thm:rrcv-riemann-roch): the degree of $\mathcal{T}_X$ is $2 - 2g < 0$, and $\chi(\mathcal{T}_X) = 2 - 2g + 1 - g$.
+The sheaves come from @cor:smo-hypersurface, and the numbers from @thm:cpsp-cohomology and @prop:cpsp-hypersurface. For the quartic $\chi(\mathcal{O}_X(-1)) = \binom{1}{2} - \binom{-3}{2} = -6$ by @thm:cpsp-intersection. So $\mathbb{P}^1$ is rigid, and a cubic varies in one direction. The quartic has genus $3$, and $6 = 3 \cdot 3 - 3$. In fact each smooth, proper and geometrically connected curve of genus $g \geq 2$ has $h^0(\mathcal{T}_X) = 0$ and $h^1(\mathcal{T}_X) = 3g - 3$. This follows from the theorem of Riemann and Roch (@thm:rrcv-riemann-roch): the degree of $\mathcal{T}_X$ is $2 - 2g < 0$, and $\chi(\mathcal{T}_X) = 2 - 2g + 1 - g$.
 :::
 
 ## Deformations of a closed subscheme
@@ -124,7 +124,7 @@ over every field. This agrees with a count. All twisted cubics are images of one
 :::
 
 ::: example ex:cohb-line-on-cubic (A line on a cubic surface)
-Let $X \subset \mathbb{P}^3_k$ be a smooth cubic surface that contains a line $L$. Then $\omega_X = \mathcal{O}_X(-1)$ by @cor:smo-hypersurface. The line is defined locally by one equation, since the local rings of $X$ are regular, so $\mathcal{N}_{L/X}$ is a line bundle. By @thm:smo-adjunction $\mathcal{O}_L(-2) = \omega_L \cong \mathcal{O}_L(-1) \otimes \mathcal{N}_{L/X}$. So $\mathcal{N}_{L/X} \cong \mathcal{O}_L(-1)$, and $h^0(\mathcal{N}_{L/X}) = 0$. A line on a smooth cubic surface does not move, not even to first order. This fits to the fact that such a surface has only finitely many lines.
+Let $X \subset \mathbb{P}^3_k$ be a smooth cubic surface that contains a line $L$. Then $\omega_X = \mathcal{O}_X(-1)$ by @cor:smo-hypersurface. The line is defined locally by one equation, since the local rings of $X$ are regular, so $\mathcal{N}_{L/X}$ is a line bundle. By @thm:smo-adjunction $\mathcal{O}_L(-2) = \omega_L \cong \mathcal{O}_L(-1) \otimes \mathcal{N}_{L/X}$. So $\mathcal{N}_{L/X} \cong \mathcal{O}_L(-1)$, and $h^0(\mathcal{N}_{L/X}) = 0$. A line on a smooth cubic surface does not move, not even to first order. This fits the fact that such a surface has only finitely many lines.
 :::
 
 ::: check chk:cohb-deformations
