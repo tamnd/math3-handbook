@@ -1,0 +1,47 @@
+---
+title: Computing with matrices as permutations
+---
+
+A computer can store a group of permutations by a short chain of stabilizers, see @alg:alt-schreier-sims. To use this for a group of matrices over $\mathbb{F}_q$, we let the matrices act on a finite set. The points of the projective space are a good choice.
+
+::: algorithm alg:pslq-points (The order of a group of matrices)
+*Input:* a field $\mathbb{F}_q$ and matrices $g_1, \dots, g_k \in \mathrm{GL}_n(q)$, which generate a group $H$.
+
+*Output:* the order of $H$ and the order of its image $\bar{H}$ in $\mathrm{PGL}_n(q)$.
+
+1. List the points of $\mathbb{F}_q^n$. Represent each point by its vector whose last nonzero coordinate is 1.
+2. For each $g_i$ and each point $\langle v \rangle$ compute $g_iv$, and divide it by its last nonzero coordinate. This gives a permutation $\pi_i$ of the points.
+3. Compute the order of the permutation group $\langle \pi_1, \dots, \pi_k \rangle$ with @alg:alt-schreier-sims. This is $|\bar{H}|$.
+4. Do the steps 2 and 3 with the nonzero vectors in place of the points, without the division. This gives $|H|$.
+:::
+
+The algorithm is correct. A matrix that fixes all vectors is 1, so $H$ acts faithfully on the vectors. By @lem:pslq-points a matrix that fixes all points is scalar, so the group in step 3 is the image of $H$ in $\mathrm{PGL}_n(q)$. The quotient $|H|/|\bar{H}|$ is the number of scalar matrices in $H$.
+
+Step 4 is more expensive, because there are $q - 1$ times as many vectors as points. For $\mathrm{SL}_3(4)$ there are 63 vectors and 21 points, with the orders $60480$ and $20160$. In our Go program the elements of $\mathbb{F}_q$ are the numbers $0, \dots, q - 1$, and `f.Mul` is the multiplication table. Steps 1 and 2 are the following lines.
+
+```go file=examples/A15/linear/points.go region=points
+```
+
+## Random pairs that generate
+
+How do we find small sets of generators? For a simple group we can try random elements.
+
+::: example ex:pslq-random (How often two elements generate the group)
+For a prime $p$ let $\pi(p)$ be the share of the pairs $(g, h)$ in $\mathrm{PSL}_2(p)$ that generate the group. A program finds it by a complete count. By symmetry it takes only one $g$ from each conjugacy class, and it counts all $h$.
+
+| $p$ | 2 | 3 | 5 | 7 | 11 | 13 | 17 | 19 | 23 | 29 | 31 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| $\pi(p)$ | 0.500 | 0.667 | 0.633 | 0.679 | 0.770 | 0.907 | 0.925 | 0.918 | 0.949 | 0.957 | 0.959 |
+
+For $p = 5$ the exact value is $19/30$, or 2280 of 3600 pairs. There is a jump between $p = 11$ and $p = 13$. Up to $p = 11$ there are subgroups of the small index $p$ by @thm:pslq-galois, and two elements lie easily in one of them. But $\pi(19) < \pi(17)$, so the numbers do not always grow.
+:::
+
+If each trial succeeds with probability $\pi$, then we need $1/\pi$ trials on average. For $p = 7$ this is about 1.5. To test a pair we compute the order of the group that it generates with @alg:pslq-points, and compare it with @eq:pslq-orders.
+
+The share tends to 1 in much greater generality. Kantor and Lubotzky proved this in 1990 for all sequences of different classical simple groups, and in particular for the groups $\mathrm{PSL}_n(q)$, when the order goes to infinity [@kantorlubotzky1990]. Their proof uses the classification of the finite simple groups, and we only state the result. The corresponding statement for the groups $A_n$ is a theorem of Dixon, see [@dixon1969].
+
+::: check chk:pslq-computing
+1. How many points and how many nonzero vectors does @alg:pslq-points use for $\mathrm{SL}_4(3)$? What is the quotient of the two orders?
+2. The vectors $(1, 2, 0)$ and $(3, 1, 0)$ over $\mathbb{F}_5$ are given. Which representatives does step 1 of @alg:pslq-points use for their points?
+3. Two random elements generate $\mathrm{PSL}_2(13)$ with probability $0.907$. What is the probability that two independent trials both fail?
+:::
