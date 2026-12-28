@@ -1,0 +1,12 @@
+key: girard1987
+type: book
+authors: [Jean-Yves Girard]
+title: "Proof Theory and Logical Complexity, Volume I"
+publisher: Bibliopolis
+address: Napoli
+series: Studies in Proof Theory, Monographs
+volume: 1
+year: 1987
+isbn: 88-7088-123-7
+open: false
+note: The first volume of a textbook on proof theory with ordinals. It is the source of the theorem that the power of omega keeps well-orders exactly if there are arithmetical sets.

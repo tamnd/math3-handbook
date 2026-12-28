@@ -6821,7 +6821,7 @@ Terms that the plan homes, by chapter:
 | 10 | second-order arithmetic; recursive comprehension; arithmetical comprehension | số học bậc hai; tiên đề nội hàm đệ quy; tiên đề nội hàm số học |
 | 10 | ω-model; Turing ideal; weak König's lemma; low set; low basis theorem; reverse mathematics | ω-mô hình; iđêan Turing; bổ đề König yếu; tập bậc thấp; định lý cơ sở bậc thấp; toán học đảo ngược |
 | 11 | Veblen function; Γ₀; well-ordering principle for an ordinal function | hàm Veblen; Γ₀; nguyên lý thứ tự tốt cho một hàm số thứ tự |
-| 11 | ramified analysis; predicativity; well-quasi-order; Kruskal's tree theorem | giải tích phân tầng; tính vị từ; tựa thứ tự tốt; định lý cây Kruskal |
+| 11 | ramified analysis; predicativity; well-quasi-order; Higman's lemma; Kruskal's tree theorem | giải tích phân tầng; tính vị từ; tựa thứ tự tốt; bổ đề Higman; định lý cây Kruskal |
 | 12 | inductive definition; theory of one inductive definition; accessible part | định nghĩa quy nạp; lý thuyết một định nghĩa quy nạp; phần đạt tới được |
 | 12 | ordinal collapsing function; Bachmann-Howard ordinal; Π¹₁ comprehension | hàm thu gọn số thứ tự; số thứ tự Bachmann-Howard; tiên đề nội hàm Π¹₁ |
 

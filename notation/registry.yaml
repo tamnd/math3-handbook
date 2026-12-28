@@ -7034,6 +7034,9 @@ symbols:
     concept: hartogs-number
     volume: F3
     local:
+      - scope: F13/11-predicativity
+        meaning: 'the ordinal of a finite rooted tree T below \Gamma_0, as h(T)'
+        concept: kruskal-tree-theorem
       - scope: P5/10-gaussian-channel
         meaning: 'the differential entropy of a variable with a density, in bits, as h(X)'
         concept: differential-entropy
@@ -20224,6 +20227,35 @@ symbols:
   - latex: '\Pi^1_1\text{-}\mathsf{CA}_0'
     meaning: 'the theory \mathsf{ACA}_0 with comprehension for the \Pi^1_1 formulas'
     concept: second-order-arithmetic
+    volume: F13
+  # F13 Proof Theory, Chapter 11
+  - latex: '\varphi_{.}(.)'
+    meaning: 'the functions of Veblen, \varphi_0(\beta) = \omega^\beta, and \varphi_\alpha lists the common fixed points of all \varphi_\gamma with \gamma < \alpha'
+    concept: veblen-function
+    volume: F13
+  - latex: '\Gamma_0'
+    meaning: 'the least ordinal \alpha with \varphi_\alpha(0) = \alpha'
+    concept: gamma-zero
+    volume: F13
+  - latex: '\varepsilon_\alpha'
+    meaning: 'the epsilon number with the index \alpha, for each ordinal \alpha, equal to \varphi_1(\alpha)'
+    concept: epsilon-number
+    volume: F13
+  - latex: '\omega^X'
+    meaning: 'the linear order of the finite sums of powers of \omega with exponents from a linear order X'
+    concept: ordinal-function-well-ordering-principle
+    volume: F13
+  - latex: 'X^{\beta}'
+    meaning: 'a variable for the sets of level below \beta in ramified analysis'
+    concept: ramified-analysis
+    volume: F13
+  - latex: '\mathsf{RA}_{.}'
+    meaning: 'the system of ramified analysis with the variables X^\beta for \beta \le \alpha, as \mathsf{RA}_\alpha'
+    concept: ramified-analysis
+    volume: F13
+  - latex: '\varepsilon_X'
+    meaning: 'the linear order of the expressions that sums and powers of \omega make from new signs \varepsilon_x, one for each x in a linear order X'
+    concept: ordinal-function-well-ordering-principle
     volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
