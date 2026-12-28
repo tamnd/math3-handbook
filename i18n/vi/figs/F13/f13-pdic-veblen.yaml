@@ -1,0 +1,3 @@
+# The alt text of figs/F13/f13-pdic-veblen.py in Vietnamese.
+alt:
+  f13-pdic-veblen: "Ba đường thẳng nằm ngang, đường này ở dưới đường kia, với các giá trị của các hàm có chỉ số 0, 1 và 2, không theo tỉ lệ. Đường trên cùng có mười điểm với tên của chúng ở phía trên: 1, omega, epsilon không, một lũy thừa của omega, epsilon một, epsilon omega, giá trị đầu tiên của hàm có chỉ số 2, một lũy thừa của omega, số epsilon kế tiếp, và giá trị thứ hai của hàm có chỉ số 2. Đường ở giữa giữ lại sáu điểm trong số đó, tức là tất cả trừ 1, omega và hai lũy thừa. Đường dưới cùng giữ lại hai điểm. Những điểm mà hàm của một đường giữ nguyên thì có màu, và một đường đứt nét đi từ mỗi điểm ấy xuống cùng số thứ tự đó trên đường tiếp theo. Dưới mỗi điểm là đối số của nó, màu xám."

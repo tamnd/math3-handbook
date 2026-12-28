@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/F13-proof-theory/99-back/02-f13-where-next.md
-source_hash: "3395bab3"
+source_hash: "b2093a8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ F9 là cuốn sách về những gì lý thuyết tập hợp không chứng min
 
 ## F16 Bản số lớn và các mô hình trong
 
-Bảng ở Mục 12.8 sắp các lý thuyết theo số thứ tự của chúng, và nó dừng ở rất xa bên dưới lý thuyết tập hợp. Ở trên lý thuyết tập hợp, thứ tự đến từ các tiên đề về các bản số vô hạn lớn. Cuốn sách dự kiến F16 (Bản số lớn và các mô hình trong) leo lên chiếc thang này. Cột mốc của nó là định lý Martin-Steel về các trò chơi mà các tiên đề này chứng minh là xác định. Nó cần F9.
+Bảng ở Mục 12.8 sắp các lý thuyết theo số thứ tự của chúng, và nó dừng ở rất xa bên dưới các tiên đề thông thường của lý thuyết tập hợp. Ở trên các tiên đề ấy, thứ tự đến từ các tiên đề về các bản số vô hạn lớn. Cuốn sách dự kiến F16 (Bản số lớn và các mô hình trong) leo lên chiếc thang này. Cột mốc của nó là định lý Martin-Steel về các trò chơi mà các tiên đề này chứng minh là xác định. Nó cần F9.
 
 ## D17 Lý thuyết Ramsey
 
@@ -41,7 +41,7 @@ Chương 6 đã dùng một dạng của định lý Ramsey đúng nhưng không
 Bốn cuốn sách bao quát phần lớn nội dung của cuốn này, mỗi cuốn có thứ tự và phong cách riêng.
 
 - A. S. Troelstra và H. Schwichtenberg, *Basic Proof Theory*, là bộ tra cứu cho Chương 2. Sách so sánh nhiều dạng của phép tính dãy suy diễn và suy diễn tự nhiên, và chứng minh định lý khử cắt cùng với các cận.
-- W. Pohlers, *Proof Theory: The First Step into Impredicativity*, đi con đường của Chương 3, 4, 11 và 12. Sách có chứng minh đầy đủ của cận trên mà Mục 12.5 chỉ phác thảo.
+- W. Pohlers, *Proof Theory: The First Step into Impredicativity*, đi con đường của Chương 3, 4, 11 và 12. Bài tổng quan của Rathjen và Sieg nêu sách này như một cuốn nhập môn về phân tích bằng số thứ tự.
 - H. Schwichtenberg và S. S. Wainer, *Proofs and Computations*, gần với Chương 5, 7 và 8. Sách nối các hàm tăng nhanh, các hàm toàn phần chứng minh được và các chương trình từ chứng minh.
 - S. G. Simpson, *Subsystems of Second Order Arithmetic*, là bộ tra cứu lớn cho Chương 10. Sách có năm lý thuyết, các mô hình của chúng và các định lý tương đương với từng lý thuyết.
 

@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-pdic-elimination.py in Vietnamese.
+'cut ranks below': 'hạng cắt nhỏ hơn'
+alt:
+  f13-pdic-elimination: "Bên trái là một trục thẳng đứng cho cận của các hạng cắt, với bốn vạch từ dưới lên: 0, omega, omega cộng 1, omega bình phương. Mỗi vạch có một đường nằm ngang nhạt màu. Bên phải có ba cột. Trong cột thứ nhất, một ô có chiều cao omega đứng ở vạch omega, và một mũi tên ghi gamma bằng 1 dẫn xuống một ô ở vạch 0 có chiều cao epsilon omega. Trong cột thứ hai, một ô có chiều cao omega đứng ở vạch omega cộng 1. Một mũi tên ngắn ghi gamma bằng 0 dẫn đến một ô ở vạch omega có chiều cao omega mũ omega, và từ đó một mũi tên ghi gamma bằng 1 dẫn đến một ô ở vạch 0 có chiều cao là số epsilon với chỉ số là chiều cao này. Trong cột thứ ba, một ô có chiều cao omega đứng ở vạch omega bình phương, và một mũi tên dài ghi gamma bằng 2 dẫn xuống một ô ở vạch 0 có chiều cao là giá trị tại omega của hàm có chỉ số 2."

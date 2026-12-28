@@ -2,7 +2,7 @@
 title: Components
 ---
 
-The group $S_5$ needed the simple group $A_5$, and the group $\mathrm{SL}_2(5) \cdot \langle 2I \rangle$ of order 240 needed $\mathrm{SL}_2(5)$. The second group is not simple, but it is close to $A_5$. We now define this class of groups, look for its members among the subnormal subgroups of $G$, and prove that they cannot disturb each other.
+The group $S_5$ needed the simple group $A_5$, and the group $\mathrm{SL}_2(5) \cdot \langle 2I \rangle$ of order 240 needed $\mathrm{SL}_2(5)$. The group $\mathrm{SL}_2(5)$ is not simple, but it is close to $A_5$. We now define this class of groups, look for its members among the subnormal subgroups of $G$, and prove that they cannot disturb each other.
 
 ## Quasisimple groups
 

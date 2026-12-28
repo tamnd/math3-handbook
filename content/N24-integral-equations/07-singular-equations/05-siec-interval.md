@@ -23,7 +23,7 @@ If $h$ is in $C^\alpha$ with the period $2\pi$, the right side is $-(\mathcal{H}
 From $\cos\theta_0 - \cos\theta = 2 \sin\frac{\theta + \theta_0}{2} \sin\frac{\theta - \theta_0}{2}$ and the formula for the sine of a difference,
 $$ \cot \frac{\theta - \theta_0}{2} - \cot \frac{\theta + \theta_0}{2} = \frac{\sin\theta_0}{\sin\frac{\theta - \theta_0}{2} \sin\frac{\theta + \theta_0}{2}} = \frac{2\sin\theta_0}{\cos\theta_0 - \cos\theta} . $$ {#eq:siec-cot-difference}
 Put $t = \cos\theta$ and $x = \cos\theta_0$ in @eq:siec-finite-hilbert. Then $\varphi(t) \, dt$ becomes $h(\theta) \, d\theta$ on $(0, \pi)$. The symmetric gap around $x$ becomes a gap from $\theta_0 - \varepsilon_1$ to $\theta_0 + \varepsilon_2$ with $\frac{\varepsilon_1}{\varepsilon_2} \to 1$, because the cosine has a derivative that is not 0 at $\theta_0$. As in part 3 of @prop:plem-principal-value the limit is the same as for a symmetric gap. So
-$$ \sin\theta_0 \, (T\varphi)(\cos\theta_0) = \frac1\pi \operatorname{PV} \int_0^\pi h(\theta) \, \frac{\sin\theta_0}{\cos\theta - \cos\theta_0} \, d\theta = -\frac{1}{2\pi} \operatorname{PV} \int_0^\pi h(\theta) \Big( \cot \frac{\theta - \theta_0}{2} - \cot \frac{\theta + \theta_0}{2} \Big) d\theta . $$
+$$ \begin{aligned} \sin\theta_0 \, (T\varphi)(\cos\theta_0) &= \frac1\pi \operatorname{PV} \int_0^\pi h(\theta) \, \frac{\sin\theta_0}{\cos\theta - \cos\theta_0} \, d\theta \\ & = -\frac{1}{2\pi} \operatorname{PV} \int_0^\pi h(\theta) \Big( \cot \frac{\theta - \theta_0}{2} - \cot \frac{\theta + \theta_0}{2} \Big) d\theta . \end{aligned} $$
 In the second term put $-\theta$ in place of $\theta$. Since $h$ is even and the cotangent is odd, it becomes the integral of $h(\theta) \cot\frac{\theta - \theta_0}{2}$ over $(-\pi, 0)$.
 :::
 
@@ -33,7 +33,7 @@ So $U_0 = 1$, $U_1(x) = 2x$, and $\sin(n + 2)\theta + \sin n\theta = 2 \cos\thet
 
 ::: proposition prop:siec-chebyshev (The finite Hilbert transform of Chebyshev polynomials) {lean="none: Mathlib has the polynomials T and U, but no principal value integrals"}
 For $-1 < x < 1$
-$$ \frac1\pi \operatorname{PV} \int_{-1}^1 \frac{T_n(t)}{\sqrt{1 - t^2}} \, \frac{dt}{t - x} = U_{n-1}(x) \quad (n \ge 0) , \qquad \frac1\pi \operatorname{PV} \int_{-1}^1 \sqrt{1 - t^2} \, U_{n-1}(t) \, \frac{dt}{t - x} = -T_n(x) \quad (n \ge 1) . $$ {#eq:siec-chebyshev}
+$$ \begin{aligned} \frac1\pi \operatorname{PV} \int_{-1}^1 \frac{T_n(t)}{\sqrt{1 - t^2}} \, \frac{dt}{t - x} &= U_{n-1}(x) \quad (n \ge 0) , \\ \frac1\pi \operatorname{PV} \int_{-1}^1 \sqrt{1 - t^2} \, U_{n-1}(t) \, \frac{dt}{t - x} &= -T_n(x) \quad (n \ge 1) . \end{aligned} $$ {#eq:siec-chebyshev}
 :::
 
 ::: proof

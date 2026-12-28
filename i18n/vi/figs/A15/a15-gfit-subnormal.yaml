@@ -1,0 +1,3 @@
+# The figure a15-gfit-subnormal has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-gfit-subnormal: 'Một cây có bốn hàng. Trên cùng là D8 cấp 16. Bên dưới là hai nhóm cấp 8, nhóm sinh bởi r^2 và s và nhóm sinh bởi r^2 và rs. Bên dưới mỗi nhóm này là hai nhóm cấp 4, từ trái sang phải là các nhóm sinh bởi r^4 và một trong các phần tử s, r^2 s, rs, r^3 s. Bên dưới mỗi nhóm này là hai nhóm cấp 2, các phần tử sinh từ trái sang phải là s, r^4 s, r^2 s, r^6 s, rs, r^5 s, r^3 s, r^7 s. Các cấp 16, 8, 4, 2 ghi ở bên phải của các hàng.'

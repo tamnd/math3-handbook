@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G14-cohomology-of-schemes/00-front/01-g14-how-to-use.md
-source_hash: "ef816dc9"
+source_hash: "86cc2427"
 translator: agent
 reviewed_by: ""
 ---
@@ -136,9 +136,9 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lược đồ afin và đối đồng điều Čech: các Mục từ 1.2 đến 1.4, 1.7 và từ 2.2 đến 2.7.
 - Đường cong: các Mục từ 1.2 đến 1.7, từ 2.2 đến 2.8, từ 3.2 đến 3.4, 4.2 và từ 4.4 đến 4.6. Sau đó đọc các Mục từ 5.2 đến 5.8 và từ 6.2 đến 6.7.
 - Mặt và cận Weil: các Mục từ 1.2 đến 1.7, từ 2.2 đến 2.8, từ 3.2 đến 3.4, 4.2 và từ 4.4 đến 4.6. Sau đó đọc các Mục từ 5.2 đến 5.7, 6.2, 6.3 và từ 7.2 đến 7.8.
-- Các họ: các Mục từ 1.2 đến 1.7, từ 2.2 đến 2.8, 3.2, 4.2, 4.5, 4.6 và từ 8.2 đến 8.8.
+- Các họ: các Mục từ 1.2 đến 1.7, từ 2.2 đến 2.8, 3.2, 3.4, 4.2, 4.5, 4.6 và từ 8.2 đến 8.8.
 - Biến dạng cấp một: các Mục từ 1.2 đến 1.4, 1.6, từ 2.2 đến 2.4 và 8.6.
-- Đa thức Hilbert và cận Mumford: các Mục từ 1.2 đến 1.5, 1.7, từ 2.2 đến 2.8, 3.2, 3.4 và từ 4.2 đến 4.7. Sau đó đọc các Mục 6.2, 7.2, 8.2, 8.3 và từ 9.2 đến 9.7.
+- Đa thức Hilbert và cận Mumford: các Mục từ 1.2 đến 1.5, 1.7, từ 2.2 đến 2.8, từ 3.2 đến 3.5 và từ 4.2 đến 4.7. Sau đó đọc các Mục 6.2, 7.2, 8.2, 8.3 và từ 9.2 đến 9.7.
 - Đối đồng điều de Rham đại số: các Mục từ 1.2 đến 1.7, từ 2.2 đến 2.8, từ 3.2 đến 3.5, 4.2 và từ 4.4 đến 4.6. Đọc tiếp các Mục từ 5.2 đến 5.8 và từ 8.2 đến 8.4. Sau đó đọc các Mục từ 10.2 đến 10.6 và từ 11.2 đến 11.4.
-- Nhóm Chow: các Mục từ 1.2 đến 1.5, 1.7, từ 2.2 đến 2.8, 3.2, 4.2 và từ 4.4 đến 4.7. Sau đó đọc các Mục 6.2, 7.2, 9.2, 9.3, từ 12.2 đến 12.5 và từ 13.2 đến 13.4.
+- Nhóm Chow: các Mục từ 1.2 đến 1.5, 1.7, từ 2.2 đến 2.8, từ 3.2 đến 3.5, 4.2 và từ 4.4 đến 4.7. Sau đó đọc các Mục 6.2, 7.2, 9.2, 9.3, từ 12.2 đến 12.5 và từ 13.2 đến 13.4.
 - Một khóa học một học kỳ: các Mục từ 1.2 đến 1.7, từ 2.2 đến 2.8, từ 3.2 đến 3.4 và từ 4.2 đến 4.6. Sau đó đọc các Mục từ 5.2 đến 5.7, từ 6.2 đến 6.4, 6.6, 7.2 và 7.3.

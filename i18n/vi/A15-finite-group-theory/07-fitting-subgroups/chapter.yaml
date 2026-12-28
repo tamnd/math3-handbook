@@ -1,0 +1,9 @@
+title: "Nhóm con Fitting và nhóm con Fitting suy rộng"
+budget: 40
+concepts: [p-core, fitting-subgroup, subnormal-subgroup, quasisimple-group, component-of-group, layer-of-group, generalized-fitting-subgroup, p-solvable-group, almost-simple-group, outer-automorphism-group, synthematic-total, schreier-conjecture, solvable-radical]
+figures: [a15-gfit-opening, a15-gfit-series, a15-gfit-subnormal, a15-gfit-components, a15-gfit-star, a15-gfit-p-solvable, a15-gfit-totals, a15-gfit-almost-simple, a15-gfit-radical]
+sources: [alperinlyons1971, aschbacher2000, baer1957, bender1970, fitting1938, hallhigman1956, holder1895a, isaacs2008, janusz1982, kurzweil2004, mathlib2026, smith2018, sylvester1844, wielandt1939]
+source: content/A15-finite-group-theory/07-fitting-subgroups/chapter.yaml
+source_hash: "8139f235"
+translator: agent
+reviewed_by: ""

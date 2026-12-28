@@ -6797,6 +6797,9 @@ Words that need a choice:
 | equivalent over RCA₀ | tương đương trên RCA₀ |
 | arithmetical transfinite recursion | đệ quy siêu hạn số học |
 | divisible part of a group | phần chia được của một nhóm |
+| level (of a set, in ramified analysis); true number; to reach, reachable (Chapter 11) | tầng; số đúng; đạt tới, đạt tới được |
+| predicatively provable; autonomy; thesis | chứng minh được một cách vị từ; tính tự trị; luận đề |
+| bad sequence; to embed in, embeddable (words, trees); node | dãy xấu; nhúng vào, nhúng được vào; nút |
 
 Terms that the plan homes, by chapter:
 
@@ -7058,6 +7061,8 @@ Words that need a choice:
 | thickening (closed subscheme with a nilpotent ideal) | phép làm dày |
 | layer of a filtration of a sheaf | tầng |
 | nine lemma (three by three diagram) | bổ đề chín |
+| leading vector (of a row); second difference; punctured spectrum | vectơ hệ số đầu; sai phân cấp hai; phổ thủng |
+| gap (a section that no form gives); skew lines; punctured cone; evaluation map | khoảng hở; đường thẳng chéo nhau; nón thủng; ánh xạ lấy giá trị |
 
 Terms that the plan homes, by chapter. The short words đường cong siêu eliptic, đường cong chính tắc and số tự giao are forms of concepts of G6 and G7, so three terms below are longer. The text may write the short word after the first use.
 

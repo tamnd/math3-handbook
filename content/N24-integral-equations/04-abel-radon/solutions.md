@@ -173,9 +173,9 @@ The second form holds, because $(\tau, \omega)$ and $(-\tau, -\omega)$ give the 
 
 ::: solution exr:abeq-step
 Let $\beta = 1 - \alpha$ and $v = Au$. For $0 < t < t + h < 1$ the difference $v(t + h) - v(t)$ is the sum of
-$$ \int_t^{t + h} \frac{k(t + h, s) \, u(s)}{(t + h - s)^\alpha} \, ds , \qquad \int_0^t \frac{k(t + h, s) - k(t, s)}{(t + h - s)^\alpha} \, u(s) \, ds , \qquad \int_0^t k(t, s) \Big( \frac{1}{(t + h - s)^\alpha} - \frac{1}{(t - s)^\alpha} \Big) u(s) \, ds . $$
+$$ \begin{aligned} & \int_t^{t + h} \frac{k(t + h, s) \, u(s)}{(t + h - s)^\alpha} \, ds , \qquad \int_0^t \frac{k(t + h, s) - k(t, s)}{(t + h - s)^\alpha} \, u(s) \, ds , \\ & \int_0^t k(t, s) \Big( \frac{1}{(t + h - s)^\alpha} - \frac{1}{(t - s)^\alpha} \Big) u(s) \, ds . \end{aligned} $$
 Extend $|u|$ by 0. Then each term has a size of at most a convolution of $|u|$ with a nonnegative function. The integrals of these three functions are at most
-$$ M \int_0^h x^{-\alpha} \, dx = \frac{M h^\beta}{\beta} , \qquad M_1 h \int_0^1 x^{-\alpha} \, dx = \frac{M_1 h}{\beta} \le \frac{M_1 h^\beta}{\beta} , \qquad M \int_0^\infty \big( x^{-\alpha} - (x + h)^{-\alpha} \big) \, dx = \frac{M h^\beta}{\beta} . $$
+$$ \begin{aligned} & M \int_0^h x^{-\alpha} \, dx = \frac{M h^\beta}{\beta} , \qquad M_1 h \int_0^1 x^{-\alpha} \, dx = \frac{M_1 h}{\beta} \le \frac{M_1 h^\beta}{\beta} , \\ & M \int_0^\infty \big( x^{-\alpha} - (x + h)^{-\alpha} \big) \, dx = \frac{M h^\beta}{\beta} . \end{aligned} $$
 In the second one $t + h - s < 1$, and the third one is from the proof of @prop:abeq-smoothing. By Young's inequality
 $$ \Big( \int_0^{1 - h} |v(t + h) - v(t)|^2 \, dt \Big)^{1/2} \le C_0 h^\beta \lVert u \rVert_2 , \qquad C_0 = \frac{2M + M_1}{\beta} . $$
 This is @eq:abeq-square-modulus with another constant. The proof of the upper bound in @thm:abeq-singular-values used nothing else about $J^\beta$. So $\lVert A - P_N A \rVert \le C_0 N^{-\beta}$. Hence $A$ is a limit of operators of finite rank, and it is compact. For $n \ge 2$ take $N = n - 1 \ge \frac n2$ and get $s_n(A) \le 2^\beta C_0 \, n^{-\beta}$. For $n = 1$ Young's inequality gives $s_1(A) = \lVert A \rVert \le \frac M\beta \le C_0$. So $C = 2^{1 - \alpha} \, \frac{2M + M_1}{1 - \alpha}$ is large enough, and $n^{-\beta} = n^{\alpha - 1}$.

@@ -88,7 +88,7 @@ The function $x e^{-ax}$ has the transform $-\frac{d}{da} \frac{i}{\omega + ia} 
 $$ W_\sigma W_\tau u(x) = \alpha\beta \, u(x) + \int_0^\infty \big( \beta f(x - y) + \alpha g(x - y) \big) u(y) \, dy + \int_0^\infty f(x - z) \int_0^\infty g(z - y) \, u(y) \, dy \, dz . $$
 In the last term we change the order (Fubini). The factor of $u(y)$ is $\int_0^\infty f(x - z) \, g(z - y) \, dz$. If $f = 0$ on $(0, \infty)$, then $f(x - z) = 0$ for $z < x$. Since $x > 0$, the integral over $z > 0$ is the integral over all $z \in \mathbb{R}$, and this is $(f * g)(x - y)$. The symbol $\sigma\tau$ is $\alpha\beta$ plus the transform of $\beta f + \alpha g + f * g$. So the right side is $W_{\sigma\tau} u(x)$.
 2. Let $v = S'u$, so $v(z) = u(z) - 2\int_z^\infty e^{z - y} u(y) \, dy$. Then
-$$ S S' u(x) = u(x) - 2\int_x^\infty e^{x-y} u(y) \, dy - 2\int_0^x e^{-(x-y)} u(y) \, dy + 4 \int_0^\infty u(y) \, e^{-x-y} \int_0^{\min(x, y)} e^{2z} \, dz \, dy . $$
+$$ \begin{aligned} S S' u(x) &= u(x) - 2\int_x^\infty e^{x-y} u(y) \, dy - 2\int_0^x e^{-(x-y)} u(y) \, dy \\ & \qquad + 4 \int_0^\infty u(y) \, e^{-x-y} \int_0^{\min(x, y)} e^{2z} \, dz \, dy . \end{aligned} $$
 The inner integral is $\frac12 \big( e^{2\min(x, y)} - 1 \big)$, and $e^{-x - y + 2\min(x, y)} = e^{-|x - y|}$. So the terms with $e^{-|x-y|}$ cancel, and
 $$ S S' u(x) = u(x) - 2e^{-x} \int_0^\infty e^{-y} \, u(y) \, dy . $$
 Let $Pu = 2e^{-x} \int_0^\infty e^{-y} u(y) \, dy$. Then $P e^{-x} = 2e^{-x} \cdot \frac12 = e^{-x}$, so $P^2 = P$, and the range of $P$ is the set of the multiples of $e^{-x}$. So $S'S = I$, but $SS' = I - P$. The product rule fails for $W_t W_{1/t}$, because $t$ is not in $\mathcal{W}_-$ and $\frac1t$ is not in $\mathcal{W}_+$.
@@ -140,7 +140,7 @@ because $1 + \int_0^\infty \gamma \, dt = \sqrt3$. Now write $J(y) = J(0) + \int
 $$ J(x) = J(0) \int_{-\infty}^x k(s) \, ds + \int_0^\infty J'(z) \int_{-\infty}^{x - z} k(s) \, ds \, dz . $$
 The right side is a constant plus the integral of $J(0) \, k(s) + \int_0^\infty J'(z) \, k(s - z) \, dz$ over $s$ from 0 to $x$. So this function is $J'(x)$ for almost all $x$.
 2. We multiply by $J(x)$ and integrate over $(0, X)$. Since $k$ is even, the last term is $\int_0^\infty J'(y) \int_0^X k(y - x) \, J(x) \, dx \, dy$. For $y < X$ the inner integral is $J(y) - \int_X^\infty k(x - y) \, J(x) \, dx$ by Milne's equation. So
-$$ \int_0^X J' J \, dx = J(0) \int_0^X k J \, dx + \int_0^X J' J \, dy - \int_0^X J'(y) \int_X^\infty k(x - y) J(x) \, dx \, dy + \int_X^\infty J'(y) \int_0^X k(x - y) J(x) \, dx \, dy . $$
+$$ \begin{aligned} \int_0^X J' J \, dx &= J(0) \int_0^X k J \, dx + \int_0^X J' J \, dy \\ & \qquad - \int_0^X J'(y) \int_X^\infty k(x - y) J(x) \, dx \, dy + \int_X^\infty J'(y) \int_0^X k(x - y) J(x) \, dx \, dy . \end{aligned} $$
 In the last term we exchange the names of $x$ and $y$. The last two terms together are $-D(X)$, and the claim follows.
 3. With $J = x + q$ and $J' = 1$ the bracket in $D(X)$ is $x - y$. Put $s = x - y$. For $s < X$ the points $y$ with $y < X < y + s$ fill an interval of length $s$. So $D(X) \to \int_0^\infty s \cdot s \, k(s) \, ds = \frac12 \int_1^\infty \int_0^\infty s^2 e^{-sv} \, ds \, \frac{dv}{v} = \int_1^\infty \frac{dv}{v^4} = \frac13$. On the other side $J(0) \int_0^X kJ \, dx$ tends to $J(0) \int_0^\infty k(y) \, J(y) \, dy = J(0)^2$, by Milne's equation at $x = 0$. Hence $J(0) = \frac{1}{\sqrt3}$.
 4. Write $J(x) = x + q + \varrho(x)$, where $\varrho$ is bounded and tends to 0 at $\infty$, and $J' = 1 + \varepsilon$. The bracket in $D(X)$ is

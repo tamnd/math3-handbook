@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N24-integral-equations/06-cauchy-plemelj/solutions.md
-source_hash: "7a767f14"
+source_hash: "3754eb78"
 translator: agent
 reviewed_by: ""
 ---
@@ -164,7 +164,7 @@ Hàm $u$ không bị chặn ở gần 1, và liên tục ở các chỗ khác. V
 
 ::: solution exr:plem-not-lipschitz
 1. Ta có $1 - e^{is} = -2i \sin \frac s2 \, e^{is/2} = r \, e^{i(s - \pi)/2}$, vì $-i = e^{-i\pi/2}$. Góc $\beta = \frac{s - \pi}{2}$ nằm giữa $-\frac\pi2$ và $\frac\pi2$, nên $\log(1 - z) = \log r + i\beta$. Với $\cos \beta = \sin \frac s2 = \frac r2$ và $\sin \beta = -\cos \frac s2$, ta được
-$$ u = r \, (\log r \, \cos \beta - \beta \sin \beta) = \frac{r^2}{2} \log r + \beta r \cos \frac s2 , \qquad v = r \, (\beta \cos \beta + \log r \, \sin \beta) = \frac{\beta r^2}{2} - r \log r \, \cos \frac s2 . $$
+$$ \begin{aligned} u &= r \, (\log r \, \cos \beta - \beta \sin \beta) = \frac{r^2}{2} \log r + \beta r \cos \frac s2 , \\ v &= r \, (\beta \cos \beta + \log r \, \sin \beta) = \frac{\beta r^2}{2} - r \log r \, \cos \frac s2 . \end{aligned} $$
 2. Các hàm $r$, $\beta$ và $\cos \frac s2$ của $s \in [0, 2\pi]$ có đạo hàm bị chặn. Đạo hàm của $r^2 \log r$ theo $r$ là $2r \log r + r$, và đạo hàm này bị chặn với $0 < r \le 2$. Vậy $u$ có đạo hàm bị chặn trên $(0, 2\pi)$. Hàm này liên tục trên $[0, 2\pi]$ với giá trị 0 tại cả hai đầu. Vậy $u$ liên tục Lipschitz khi được xem là một hàm có chu kỳ $2\pi$. Nhưng $\frac{v(e^{is})}{s} = \frac{\beta r^2}{2s} - \frac rs \log r \, \cos \frac s2$ có dáng điệu như $\log \frac1s$ khi $s \to 0+$, vì $\frac rs \to 1$. Tỉ số này không bị chặn, trong khi $v(1) = 0$. Vậy $v$ không liên tục Lipschitz. Chẳng hạn với $s = 0.001$, ta có $\frac us = -1.574$ và $\frac vs = 6.907$.
 3. Hàm $f$ liên tục trên hình tròn đóng, vì $w \log w \to 0$ khi $w \to 0$, và chỉnh hình trong hình tròn mở. Đặt $F = \frac12 f$ với $|z| \le 1$ và $G(z) = -\frac12 \overline{f(1/\bar z)}$ với $|z| \ge 1$. Hàm $G$ chỉnh hình với $|z| > 1$, vì $\overline{f(\bar w)}$ có một chuỗi lũy thừa theo $w$. Hàm này tiến tới $-\frac12 \overline{f(0)} = 0$ tại $\infty$. Trên đường tròn, $F - G = \frac12 (f + \bar f) = u$. Theo tính duy nhất trong chứng minh của @thm:plem-boundary-values, $F$ và $G$ là các giá trị của $Cu$ ở hai phía. Vậy $Su = F + G = \frac12 (f - \bar f) = iv$.
 4. Trong @eq:plem-privalov-split, chỉ số hạng thứ ba dùng $\alpha < 1$. Với $\alpha = 1$, số hạng này không vượt quá $B\delta \int_{2\delta}^{2\pi} \frac{du}{u} = B\delta \log \frac\pi\delta$. Các số hạng khác không vượt quá $B\delta$. Vậy $|S\varphi(t) - S\varphi(t')| \le B \, \lVert \varphi \rVert_1 \, |t - t'| \, \big( 1 + \log \frac{1}{|t - t'|} \big)$ nếu $|t - t'|$ nhỏ. Theo phần 2, không thể bỏ lôgarit này.

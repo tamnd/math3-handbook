@@ -39,7 +39,7 @@ Step 1 is the proof of @thm:tfr-fixed-point for many functions at once. It does 
 Three lines with the values of $\varphi_0$, $\varphi_1$ and $\varphi_2$, not to scale. Each line keeps only some points of the line above: those that the function above does not move. A dashed line joins the same ordinal in two rows. Below each point stands its argument in gray.
 :::
 
-We shall use two facts all the time.
+We shall use three facts all the time.
 
 $$ \varphi_{\gamma}(\varphi_{\alpha}(\beta)) = \varphi_{\alpha}(\beta) \quad \text{for } \gamma < \alpha , \qquad \alpha \le \varphi_{\alpha}(0) , \quad \beta \le \varphi_{\alpha}(\beta) . $$ {#eq:pdic-two-facts}
 
