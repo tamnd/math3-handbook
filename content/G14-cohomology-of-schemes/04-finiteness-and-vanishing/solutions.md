@@ -208,7 +208,7 @@ This exercise is ours. Let $h$ be a linear form of $H$, and let $\mathcal{I}_\Ga
 $$ 0 \to \mathcal{I}(m - 1) \xrightarrow{h} \mathcal{I}(m) \to \mathcal{I}_\Gamma(m) \to 0 $$
 is exact for all $m$.
 
-*The points.* We have $h^1(\mathcal{I}_\Gamma(0)) = d - 1$ and $h^1(\mathcal{I}_\Gamma(1)) = d - 3$, because the points do not lie on a line. For $m \geq 2$ we have $h^1(\mathcal{I}_\Gamma(m)) = 0$. For $d = 5$ this is @exr:sfin-five-points. For $d \leq 4$ and $P \in \Gamma$ a line through two of the other points and a line through the third one, not through $P$, give a conic that avoids $P$. And $H^2(\mathcal{I}_\Gamma(m)) \cong H^2(\mathcal{O}_H(m)) = 0$ for $m \geq -2$. So $\mathcal{I}_\Gamma$ is $3$-regular.
+*The points.* We have $h^1(\mathcal{I}_\Gamma(0)) = d - 1$ and $h^1(\mathcal{I}_\Gamma(1)) = d - 3$, because the points do not lie on a line. For $m \geq 2$ we have $h^1(\mathcal{I}_\Gamma(m)) = 0$. For $d = 5$ this is @exr:sfin-five-points. For $d = 4$ and $P \in \Gamma$ a line through two of the other points and a line through the third one, not through $P$, give a conic that avoids $P$. For $d = 3$ take the line through the two other points and any line that does not contain $P$. And $H^2(\mathcal{I}_\Gamma(m)) \cong H^2(\mathcal{O}_H(m)) = 0$ for $m \geq -2$. So $\mathcal{I}_\Gamma$ is $3$-regular.
 
 *Part 1.* For $i = 3$ the group $H^3(\mathcal{I}(d - 4)) \cong H^3(\mathcal{O}(d - 4))$ is $0$. For $i = 2$ the map $H^2(\mathcal{I}(t)) \to H^2(\mathcal{I}(t + 1))$ is injective if $H^1(\mathcal{I}_\Gamma(t + 1)) = 0$. This holds for all $t \geq 1$, and for $d = 3$ also for $t = 0$. So it holds for all $t \geq d - 3$. For large $t$ the groups are $0$, so $H^2(\mathcal{I}(d - 3)) = 0$. Only the group for $i = 1$ is left, and its dimension is $a_{d-2}$.
 
@@ -236,7 +236,7 @@ From $a_3 = 1$ we get $3 - c = -2$ and $c = 5$. The line $L$ lies in $X$. So the
 
 *The contradiction.* Let $\Pi$ be a plane that contains $L$. As for $Z$, the length of $C \cap \Pi$ is the length of $C \cap H$, which is $5$. It contains $C \cap L$, which has length $5$ too. So $C \cap \Pi = C \cap L$. Each closed point of $C$ lies in a plane that contains $L$. So each of them lies on $L$, and $C = L$ is in a plane. This is a contradiction, and $a_3 = 0$.
 
-*Part 4.* By @ex:sfin-regularities the curve $C_d$ has $\operatorname{reg}\mathcal{I}_d = d - 1$. It is integral, and it is not in a plane. A theorem of Gruson, Lazarsfeld and Peskine gives the bound $d - 1$ in $\mathbb{P}^3$ for all $d$ and with no hypothesis on $H$. We do not prove it here. It is stated in this form, for all $\mathbb{P}^n$, in the introduction of [@giaimo2006].
+*Part 4.* By @ex:sfin-regularities the curve $C_d$ has $\operatorname{reg}\mathcal{I}_d = d - 1$. It is integral, and it is not in a plane. A theorem of Gruson, Lazarsfeld and Peskine gives the bound $d - 1$ in $\mathbb{P}^3$ for all $d$ and with no hypothesis on $H$. We do not prove it here. The introduction of [@giaimo2006] states it for integral curves in $\mathbb{P}^n$ that are not in a hyperplane, with the bound $d + 2 - n$.
 :::
 
 ::: solution exr:sfin-lean

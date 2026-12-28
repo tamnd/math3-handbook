@@ -81,7 +81,7 @@ Let $X$ be a proper scheme over a field $k$. Then $H^0(X, \mathcal{O}_X)$ is a $
 The first statement is part 2 of @thm:sfin-proper. If $X$ is integral, then $H^0(X, \mathcal{O}_X)$ is a domain of finite dimension over $k$. Multiplication by a nonzero element is injective, so it is onto. Hence each nonzero element has an inverse. An algebraically closed field has no larger finite extension.
 :::
 
-In @prop:vlc-constants we had $H^0 = k$ for geometrically connected and reduced $X$. The corollary says what is left without these hypotheses. For $X = \mathbb{P}^1_{\mathbb{C}}$ over $\mathbb{R}$ the field is $\mathbb{C}$, with dimension $2$. For the double point $X = \operatorname{Spec} k[t]/(t^2)$ the algebra is not a field. For $r$ disjoint copies of $\mathbb{P}^1_k$ it is $k^r$.
+In @prop:vlc-constants we had $H^0 = k$ for geometrically connected and geometrically reduced $X$. The corollary says what is left without these hypotheses. For $X = \mathbb{P}^1_{\mathbb{C}}$ over $\mathbb{R}$ the field is $\mathbb{C}$, with dimension $2$. For the double point $X = \operatorname{Spec} k[t]/(t^2)$ the algebra is not a field. For $r$ disjoint copies of $\mathbb{P}^1_k$ it is $k^r$.
 
 ::: check chk:sfin-proper
 
