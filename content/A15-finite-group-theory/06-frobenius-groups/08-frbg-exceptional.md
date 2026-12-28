@@ -88,7 +88,7 @@ How can one prove that no group of a certain kind exists? The proof of the first
 
 *The contradiction.* One shows that these families have no character in common. Together with $1_G$ they are all irreducible characters of $G$. For odd order the sum of the squares of their degrees does not fit the sizes of the parts in the partition. We refer to [@suzuki1957] for the calculation.
 
-In the odd order theorem the centralizers are not abelian, and the study of the maximal subgroups takes most of the paper.
+In the odd order theorem the centralizers need not be abelian, and the study of the maximal subgroups takes most of the paper.
 
 ::: check chk:frbg-exceptional
 1. Which of these subgroups of $S_4$ are TI subgroups: $\langle (1\ 2\ 3) \rangle$, $V_4$, a Sylow 2-subgroup?

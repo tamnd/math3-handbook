@@ -1,7 +1,7 @@
 ---
 title: "Chín điểm được di chuyển theo hai cách"
 source: content/A15-finite-group-theory/06-frobenius-groups/01-frbg-opening.md
-source_hash: "89f59634"
+source_hash: "06babc6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Phép đếm cho kết quả như nhau trong cả hai nhóm.
 
 Có chín điểm, và mỗi điểm được giữ cố định bởi bảy phần tử khác 1. Trong cả hai nhóm, các phần tử không có điểm bất động cùng với phép đồng nhất tạo thành một nhóm con, đó là nhóm các phép tịnh tiến.
 
-Đây có phải chỉ là một sự tình cờ của các công thức? Nếu hai hoán vị di chuyển mọi điểm, tích của chúng vẫn có thể có một điểm bất động. Trong $S_4$ trên bốn điểm, ba tích của hai chuyển vị và sáu 4-chu trình di chuyển mọi điểm. Cùng với phép đồng nhất, ta có 10 phần tử. Không có nhóm con nào của $S_4$ có cấp 10, vì 10 không phải là ước của 24.
+Đây có phải chỉ là một sự tình cờ của các công thức? Nếu hai hoán vị di chuyển mọi điểm, tích của chúng vẫn có thể có một điểm bất động. Trong $S_4$ trên bốn điểm, ba tích của hai chuyển vị rời nhau và sáu 4-chu trình di chuyển mọi điểm. Cùng với phép đồng nhất, ta có 10 phần tử. Không có nhóm con nào của $S_4$ có cấp 10, vì 10 không phải là ước của 24.
 
 $G_1$ và $G_2$ khác với $S_4$ ở điểm nào? Trong hai nhóm này, chỉ phép đồng nhất giữ cố định hai điểm. Điều kiện này là đủ. Trong một nhóm bắc cầu hữu hạn mà chỉ phép đồng nhất giữ cố định hai điểm, các phần tử không có điểm bất động cùng với phép đồng nhất tạo thành một nhóm con. Đây là định lý của Frobenius trong A8 (@thm:bpq-frobenius-kernel). Chứng minh của nó dùng các đặc trưng, và định lý này là điểm xuất phát của chương.
 

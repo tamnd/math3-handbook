@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A15-finite-group-theory/06-frobenius-groups/solutions.md
-source_hash: "5369cb50"
+source_hash: "500a0de0"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:frbg-theorem
-1. Với $g \notin H$, giao $H \cap gHg^{-1}$ là nhóm $V_4$ của các tích của hai chuyển vị. Vậy điều kiện được thỏa mãn nếu $M$ chứa nhóm này, tức là với $M = V_4$ và $M = H$.
+1. Với $g \notin H$, giao $H \cap gHg^{-1}$ là nhóm $V_4$ gồm phép đồng nhất và các tích của hai chuyển vị rời nhau. Vậy điều kiện được thỏa mãn nếu $M$ chứa nhóm này, tức là với $M = V_4$ và $M = H$.
 2. Phần tử $r^3$ nằm trong tâm. Mỗi liên hợp trong ba liên hợp của $H$ chứa hai phép phản xạ, và các phép phản xạ này khác nhau. Vậy các liên hợp giao nhau tại $M$, và ta áp dụng được định lý. Tập $N$ gồm mọi phần tử khác sáu phép phản xạ. Nó là nhóm $\langle r \rangle$, và $|N| = |G : H||M| = 3 \cdot 2$.
 3. Trong Bước 1, ta cần $hDh^{-1} = D$ với $h \in H$. Trong Bước 3, ta cần các đặc trưng của nhóm thương $H/M$.
 :::
@@ -108,7 +108,7 @@ Có tám nhóm.
 
 *Tích nửa trực tiếp.* Nhóm con chuẩn tắc $V_4$ là một phần bù của $H$. Một 3-chu trình hoán vị ba phần tử của $V_4 \setminus \{1\}$ theo một chu trình. Vậy nó không giao hoán với phần tử nào trong số đó.
 
-*Đẳng cấu.* Các ánh xạ $x \mapsto ax + b$ là các hoán vị của bốn phần tử của $\mathbb{F}_4$. Các ánh xạ $x \mapsto x + b$ với $b \ne 0$ là các tích của hai chuyển vị. Các ánh xạ với $a \ne 1$ giữ cố định một phần tử và có cấp 3, nên chúng là các 3-chu trình. Vậy cả mười hai ánh xạ đều là hoán vị chẵn. Nếu ta đánh số các phần tử của $\mathbb{F}_4$ từ 1 đến 4, ta được một đẳng cấu đến $A_4$.
+*Đẳng cấu.* Các ánh xạ $x \mapsto ax + b$ là các hoán vị của bốn phần tử của $\mathbb{F}_4$. Các ánh xạ $x \mapsto x + b$ với $b \ne 0$ là các tích của hai chuyển vị rời nhau. Các ánh xạ với $a \ne 1$ giữ cố định một phần tử và có cấp 3, nên chúng là các 3-chu trình. Vậy cả mười hai ánh xạ đều là hoán vị chẵn. Nếu ta đánh số các phần tử của $\mathbb{F}_4$ từ 1 đến 4, ta được một đẳng cấu đến $A_4$.
 :::
 
 ::: solution exr:frbg-center

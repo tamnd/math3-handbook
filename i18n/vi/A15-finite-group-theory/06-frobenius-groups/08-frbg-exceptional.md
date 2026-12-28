@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng ngoại lệ và cấp lẻ"
 source: content/A15-finite-group-theory/06-frobenius-groups/08-frbg-exceptional.md
-source_hash: "d83838b5"
+source_hash: "99263c83"
 translator: agent
 reviewed_by: ""
 ---

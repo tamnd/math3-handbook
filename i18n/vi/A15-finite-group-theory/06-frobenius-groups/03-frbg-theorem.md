@@ -1,12 +1,12 @@
 ---
 title: "Định lý Frobenius-Wielandt"
 source: content/A15-finite-group-theory/06-frobenius-groups/03-frbg-theorem.md
-source_hash: "1870b30c"
+source_hash: "1a3efb66"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong $S_4$, cho $H$ là một nhóm nhị diện cấp 8. Nó là một 2-nhóm con Sylow, và nó có ba liên hợp. Hai liên hợp khác nhau giao nhau theo nhóm $V_4$ của các tích của hai chuyển vị. Vậy $S_4$ không phải là một nhóm Frobenius với phần bù $H$. Nhưng các giao này không phải là tùy ý. Chúng đều nằm trong $V_4$, một nhóm con chuẩn tắc của $H$. Có còn một thứ gì đó giống như hạt nhân không?
+Trong $S_4$, cho $H$ là một nhóm nhị diện cấp 8. Nó là một 2-nhóm con Sylow, và nó có ba liên hợp. Hai liên hợp khác nhau giao nhau theo nhóm $V_4$ gồm phép đồng nhất và các tích của hai chuyển vị rời nhau. Vậy $S_4$ không phải là một nhóm Frobenius với phần bù $H$. Nhưng các giao này không phải là tùy ý. Chúng đều nằm trong $V_4$, một nhóm con chuẩn tắc của $H$. Có còn một thứ gì đó giống như hạt nhân không?
 
 ## Định lý
 
