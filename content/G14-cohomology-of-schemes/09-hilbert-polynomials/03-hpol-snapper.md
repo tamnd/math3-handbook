@@ -99,7 +99,7 @@ If $\mathcal{L}$ is ample on $X$, then $(\mathcal{L}^d \cdot Z) > 0$ for each in
 Let $X$ be a proper scheme over an algebraically closed field, and $\mathcal{L}$ an invertible sheaf on $X$. Then $\mathcal{L}$ is ample if and only if $(\mathcal{L}^{\dim Z} \cdot Z) > 0$ for each integral closed subscheme $Z \subseteq X$ of positive dimension.
 :::
 
-We do not prove this theorem here, and no proof in this chapter uses it. Fujino and Miyamoto prove it, even for line bundles with real coefficients [@fujinomiyamoto2022, Theorem 1.3]. For the original statements for line bundles they refer to Kleiman [@kleiman1966]. The case of surfaces is @thm:rrsf-nakai-moishezon, with a proof. The condition on all $Z$ is needed, and not only the one for $Z = X$: on the quadric $\mathcal{O}(-1, -1)$ has the number $2$.
+We do not prove this theorem here, and no proof in this chapter uses it. Fujino and Miyamoto prove it, even for line bundles with real coefficients [@fujinomiyamoto2022, Theorem 1.3]. For the details of the criterion for line bundles they refer to Kleiman [@kleiman1966]. The case of surfaces is @thm:rrsf-nakai-moishezon, with a proof. The condition on all $Z$ is needed, and not only the one for $Z = X$: on the quadric $\mathcal{O}(-1, -1)$ has the number $2$.
 
 ::: check chk:hpol-snapper
 
