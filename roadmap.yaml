@@ -1516,7 +1516,7 @@ volumes:
     budget: 450
     prerequisites: [N6]
     msc: ["52A", "52B"]
-    status: planned
+    status: writing
   - code: G27
     title: Dimension and Continua
     slug: dimension-and-continua

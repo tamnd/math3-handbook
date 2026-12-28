@@ -7266,3 +7266,62 @@ Terms that the plan homes, by chapter.
 | 11 | universal barrier; entropic barrier | hàm chắn phổ dụng; hàm chắn entropy |
 | 12 | central path of a conic program; self-scaled barrier | đường trung tâm của quy hoạch nón; hàm chắn tự co giãn |
 | 12 | Nesterov-Todd direction; tropical central path | hướng Nesterov-Todd; đường trung tâm nhiệt đới |
+
+### 5.57 Convex geometry (G26)
+
+These words were decided from the plan (docs/plan/90_g26.md) and compared with the registry and with the Vietnamese pages of C4, C7, N7, N20, G2, G3 and P8. They hold for the whole volume. The words of those volumes stay: bao lồi (convex hull), bao afin (affine hull), phần trong tương đối (relative interior), siêu phẳng tựa (supporting hyperplane), siêu phẳng tách (separating hyperplane), đa diện lồi (polytope), tập đa diện (polyhedron), mặt tối đa (facet), nón pháp tuyến (normal cone), điểm lộ (exposed point), điểm cực biên (extreme point), lồi ngặt (strictly convex), dưới gradient (subgradient), hàm tựa (support function), khoảng cách Hausdorff (Hausdorff distance), phép đối xứng hóa Steiner (Steiner symmetrization), vĩnh thức (permanent) and lõm loga (log-concave).
+
+These words have no firm source and wait for a native reader (#2560): shelling, valuation on convex bodies, quermassintegral, zonotope, zonoid, permutahedron, body of constant width, difference body, scissors congruence, parallel body, volume product and centre point.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| convex body | vật thể lồi, as in P8. T2 and T8 say vật lồi; G26 does not use it |
+| polytope; polyhedron; V-polytope; H-polytope | đa diện lồi; tập đa diện; V-đa diện; H-đa diện |
+| face; exposed face; facet; edge; vertex | mặt; mặt lộ; mặt tối đa; cạnh; đỉnh |
+| valuation (on convex bodies) | hàm định giá trên các vật thể lồi. The word định giá alone is for fields |
+| sum of sets (Minkowski sum); dilate | tổng Minkowski; ảnh vị tự |
+| width; mean width | bề rộng; bề rộng trung bình |
+| volume; surface area; area | thể tích; diện tích mặt; diện tích |
+| section; projection; shadow | thiết diện; hình chiếu; bóng |
+| centroid; centre point; incentre | trọng tâm; điểm trung tâm; tâm mặt cầu nội tiếp |
+| polar body; polar polytope | vật thể cực; đa diện cực |
+| to shell; shelling; line shelling | bóc vỏ; thứ tự bóc vỏ; thứ tự bóc vỏ theo đường thẳng |
+| simple; simplicial (polytope) | đơn; đơn hình (đa diện đơn; đa diện đơn hình) |
+| interior points (a body with interior points) | điểm trong (vật thể có điểm trong) |
+| stated; stated without proof | chỉ phát biểu; phát biểu không chứng minh |
+| case of equality | trường hợp dấu bằng xảy ra |
+
+Terms that the plan homes, by chapter.
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Radon's theorem; Radon partition; Helly's theorem on convex sets | định lý Radon; phân hoạch Radon; định lý Helly về tập lồi |
+| 1 | centre point; Jung's theorem; Kirchberger's theorem | điểm trung tâm; định lý Jung; định lý Kirchberger |
+| 1 | Minkowski's theorem on extreme points; colourful Carathéodory theorem; Tverberg's theorem | định lý Minkowski về điểm cực biên; định lý Carathéodory tô màu; định lý Tverberg |
+| 2 | convex body; support function of a convex body; sublinear function on ℝⁿ; Minkowski sum | vật thể lồi; hàm tựa của vật thể lồi; hàm dưới tuyến tính trên ℝⁿ; tổng Minkowski |
+| 2 | width of a convex body; mean width; body of constant width; Blaschke selection theorem | bề rộng của vật thể lồi; bề rộng trung bình; vật thể có bề rộng không đổi; định lý chọn Blaschke |
+| 2 | exposed point; exposed face; Straszewicz' theorem; Shapley-Folkman theorem | điểm lộ; mặt lộ; định lý Straszewicz; định lý Shapley-Folkman |
+| 3 | V-polytope; H-polytope; Fourier-Motzkin elimination; polyhedral cone; polar polytope | V-đa diện; H-đa diện; phép khử Fourier-Motzkin; nón đa diện; đa diện cực |
+| 3 | simple polytope; simplicial polytope; normal fan of a polytope; strongly isomorphic polytopes | đa diện đơn; đa diện đơn hình; quạt pháp tuyến của đa diện; các đa diện đẳng cấu mạnh |
+| 3 | zonotope; permutahedron; Birkhoff polytope | zonotope; đa diện hoán vị; đa diện Birkhoff |
+| 4 | face lattice of a polytope; f-vector; h-vector; shelling; line shelling | dàn các mặt của đa diện; f-vectơ; h-vectơ; thứ tự bóc vỏ; thứ tự bóc vỏ theo đường thẳng |
+| 4 | Euler's relation for polytopes; Dehn-Sommerville relations; g-theorem; upper bound theorem for polytopes | hệ thức Euler cho đa diện; các hệ thức Dehn-Sommerville; g-định lý; định lý chặn trên cho đa diện |
+| 4 | cyclic polytope; moment curve; Gale's evenness condition; graph of a polytope; Balinski's theorem | đa diện cyclic; đường cong mômen; điều kiện chẵn Gale; đồ thị của đa diện; định lý Balinski |
+| 5 | Brunn's theorem on sections; Grünbaum's inequality; difference body | định lý Brunn về thiết diện; bất đẳng thức Grünbaum; vật thể hiệu |
+| 5 | Rogers-Shephard inequality; Minkowski content | bất đẳng thức Rogers-Shephard; dung lượng Minkowski |
+| 6 | mixed volume; mixed subdivision; mixed area measure; mixed discriminant | thể tích hỗn hợp; phân hoạch hỗn hợp; độ đo diện tích hỗn hợp; biệt thức hỗn hợp |
+| 6 | Steiner polynomial; quermassintegral; intrinsic volume; parallel body | đa thức Steiner; tích phân quermass; thể tích nội tại; vật thể song song |
+| 6 | Kubota's formula; Minkowski's first inequality | công thức Kubota; bất đẳng thức thứ nhất của Minkowski |
+| 7 | Alexandrov-Fenchel inequality; quadratic form with one positive direction; log-concave sequence | bất đẳng thức Alexandrov-Fenchel; dạng toàn phương có một hướng dương; dãy lõm loga |
+| 8 | surface area of a convex body; isoperimetric deficit; Bonnesen's inequality; Urysohn's inequality | diện tích mặt của vật thể lồi; độ hụt đẳng chu; bất đẳng thức Bonnesen; bất đẳng thức Urysohn |
+| 9 | John ellipsoid; John decomposition of the identity; Löwner ellipsoid; Banach-Mazur distance | ellipsoid John; phân tích John của ánh xạ đồng nhất; ellipsoid Löwner; khoảng cách Banach-Mazur |
+| 9 | geometric Brascamp-Lieb inequality; volume ratio; reverse isoperimetric inequality | bất đẳng thức Brascamp-Lieb hình học; tỉ số thể tích; bất đẳng thức đẳng chu ngược |
+| 10 | volume product; Santaló point; Blaschke-Santaló inequality | tích thể tích; điểm Santaló; bất đẳng thức Blaschke-Santaló |
+| 10 | unconditional body; Hanner polytope; zonoid | vật thể đối xứng qua các mặt phẳng tọa độ; đa diện Hanner; zonoid |
+| 11 | surface area measure; Minkowski problem; Minkowski's existence theorem; Blaschke sum; Kneser-Süss inequality | độ đo diện tích mặt; bài toán Minkowski; định lý tồn tại Minkowski; tổng Blaschke; bất đẳng thức Kneser-Süss |
+| 11 | cosine transform; projection body; Alexandrov's projection theorem | biến đổi cosin; vật thể hình chiếu; định lý hình chiếu của Alexandrov |
+| 12 | valuation on convex bodies; simple valuation; Groemer's extension theorem | hàm định giá trên các vật thể lồi; hàm định giá đơn; định lý mở rộng Groemer |
+| 12 | scissors congruence; Dehn invariant; Klain's volume theorem; Hadwiger's characterization theorem | đồng dư cắt ghép; bất biến Dehn; định lý thể tích Klain; định lý đặc trưng Hadwiger |
+| 12 | principal kinematic formula; Crofton's formula; Buffon's needle | công thức động học chính; công thức Crofton; bài toán cái kim Buffon |
