@@ -1,7 +1,7 @@
 ---
 title: "Hoán tử"
 source: content/A15-finite-group-theory/02-p-groups/02-pgrp-commutators.md
-source_hash: "ae33f0c9"
+source_hash: "21343480"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Giả sử hai nhóm đầu nằm trong $N$. Lấy $x \in B$, $y \in A$ và $z \
 
 Bước cuối cùng là lý do vì sao bổ đề nói về các nhóm con. Đồng nhất thức chỉ cho các hoán tử với một phần tử sinh, và tâm hóa tử của một phần tử làm nốt phần còn lại.
 
-Nhắc lại [[lower central series|dãy tâm dưới]] của A3: $\gamma_1(G) = G$ và $\gamma_{i+1}(G) = [G, \gamma_i(G)]$. Một nhóm là lũy linh có lớp $c$ nếu $\gamma_{c+1}(G) = 1$ và $\gamma_c(G) \ne 1$. Ta viết $\gamma_i$ khi đã rõ đang nói về nhóm nào.
+Nhắc lại [[lower-central-series|dãy tâm dưới]] của A3: $\gamma_1(G) = G$ và $\gamma_{i+1}(G) = [G, \gamma_i(G)]$. Một nhóm là lũy linh có lớp $c$ nếu $\gamma_{c+1}(G) = 1$ và $\gamma_c(G) \ne 1$. Ta viết $\gamma_i$ khi đã rõ đang nói về nhóm nào.
 
 ::: theorem thm:pgrp-lower-central (Hoán tử trong dãy tâm dưới) {lean="none: không có trong Mathlib ở dạng này"}
 Với mỗi nhóm $G$ và mọi $i, j \ge 1$, ta có $[\gamma_i(G), \gamma_j(G)] \le \gamma_{i+j}(G)$.
