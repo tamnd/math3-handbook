@@ -99,8 +99,12 @@ Let $k$ and $g$ be as in part 2 of @thm:nyst-rates, and let $u_n$ be the solutio
 
 1. Show that $r_n = \frac13 (4u_{2n} - u_n)$ satisfies $\lVert r_n - u \rVert \le Ch^4$ with $h = \frac{b - a}{n}$.
 2. Show that $\frac13 (u_{2n} - u_n)$ is $u - u_{2n}$ up to $O(h^4)$. So a program can estimate its error without the solution.
-3. Let $k$ and $g$ have continuous derivatives up to the order 6. Show that $u_n = u + h^2 v_1 + h^4 v_2 + O(h^6)$ with functions $v_1$ and $v_2$ that do not depend on $n$. Use @thm:qdr-euler-maclaurin. Which combination of $r_n$ and $r_{2n}$ has an error $O(h^6)$?
+3. Let $k$ and $g$ have continuous derivatives up to the order 6. Show that $u_n = u + h^2 v_1 + h^4 v_2 + O(h^6)$ with functions $v_1$ and $v_2$ that do not depend on $n$. Take the formula of Euler and Maclaurin below as given. Which combination of $r_n$ and $r_{2n}$ has an error $O(h^6)$?
 4. Test all three parts with a program for the equation of @sec:nyst-opening.
+
+The formula says that for $f \in C^6[a, b]$ the trapezoid rule minus the integral is
+$$ \frac{h^2}{12} \big( f'(b) - f'(a) \big) - \frac{h^4}{720} \big( f'''(b) - f'''(a) \big) + O(h^6) . $$
+C1 proves it (@thm:qdr-euler-maclaurin).
 :::
 
 ::: exercise exr:nyst-graded {level=3}

@@ -72,7 +72,7 @@ The planned volume *Randomized Numerical Linear Algebra* uses the name of Nystr√
 
 ## The operators do not converge in the norm
 
-If $\lVert K_n - K \rVert$ tended to 0, then the Neumann series would give the convergence of the solutions in one line. This does not happen, for no kernel and no sequence of rules.
+If $\lVert K_n - K \rVert$ tended to 0, then the Neumann series would give the convergence of the solutions in one line. This never happens, for any kernel except 0 and any sequence of rules.
 
 ::: proposition prop:nyst-no-norm (No convergence in the norm) {lean="none: the library has no quadrature rules for integral equations"}
 Let $k$ be continuous on $[a, b]^2$, and let $K_n$ belong to a rule with finitely many nodes. Then

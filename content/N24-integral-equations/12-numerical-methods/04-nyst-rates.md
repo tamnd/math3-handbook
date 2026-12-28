@@ -6,7 +6,7 @@ By @thm:nyst-anselone the error of $u_n$ is at most a constant times the error o
 
 We use one remark several times. The error of a rule is a linear function of $f$. If $f$ is complex, we multiply it by a complex $\omega$ with $|\omega| = 1$ so that the error becomes real. Then the error is the one of the real part. So the bounds $\frac{(b-a) h^2}{12} \max |f''|$ of @thm:trapezoidal-error and $\frac{(b-a) h^4}{180} \max |f^{(4)}|$ of @thm:simpson-error hold for complex functions too, and so does the bound of @prop:num-trapezoid-expansion.
 
-For the rules of Gauss we need two facts. Let $P_n$ be the Legendre polynomial of degree $n$ on $[a, b]$. The nodes are its zeros, and the weights are the integrals of the $n$ polynomials $\ell_j$ of degree $n - 1$ with $\ell_j(x_i) = \delta_{ij}$. A polynomial $f$ of degree less than $2n$ is $f = q P_n + r$ with $q$ and $r$ of degree less than $n$. The integral of $q P_n$ is 0, so the rule is exact for $f$. The choice $f = \ell_j^2$ shows that $w_j = \int_a^b \ell_j^2 > 0$.
+For the rules of Gauss we need two facts. Let $P_n$ be the Legendre polynomial of degree $n$ on $[a, b]$. The nodes are its zeros, and the weights are the integrals of the $n$ polynomials $\ell_j$ of degree $n - 1$ with $\ell_j(x_i) = \delta_{ij}$. A polynomial $f$ of degree less than $2n$ is $f = q P_n + r$ with $q$ and $r$ of degree less than $n$. The integral of $q P_n$ is 0, so the rule is exact for $f$. The choice $f = \ell_j^2$ shows that $w_j = \int_a^b \ell_j^2 > 0$. C1 treats these rules in full (@def:qdr-gauss).
 
 ## The solution
 
@@ -75,7 +75,7 @@ $$ D(\lambda) = \sum_{m \ge 0} \frac{(-\lambda)^m}{m!} \, c_m , \qquad D_n(\lamb
 where $c_m$ is the integral of $F_m$, and $c_{m,n}$ is what we get from it if the rule replaces the integral in each variable. We replace the variables one after the other. This writes $c_{m,n} - c_m$ as a sum of $m$ differences. In the difference number $l$ the variables before $t_l$ have sums, the variables after $t_l$ have integrals, and in $t_l$ there is the error of the rule. Sums and integrals of a function with a bound $\varepsilon$ are at most $(b - a) \varepsilon$. So, if $\varepsilon_m$ is a bound for the error of the rule for $F_m$ as a function of one variable, then
 $$ |c_{m,n} - c_m| \le m \, (b - a)^{m-1} \varepsilon_m . $$ {#eq:nyst-minor-error}
 
-*Step 2: the trapezoid rule.* The variable $t_l$ stands in the row $l$ and in the column $l$ of the determinant. A determinant is linear in each row and in each column. So the second derivative of $F_m$ in $t_l$ is a sum of 4 determinants: two derivatives in the row, two in the column, and twice one in each. All their entries are at most $M_2$. By Hadamard's inequality (@thm:fdet-hadamard-inequality) each of them is at most $M_2^m m^{m/2}$. So $\varepsilon_m \le \frac{(b - a) h^2}{12} \cdot 4 M_2^m m^{m/2}$ by @thm:trapezoidal-error. We put this into @eq:nyst-minor-error and sum over $m$.
+*Step 2: the trapezoid rule.* The variable $t_l$ stands in the row $l$ and in the column $l$ of the determinant. The entry $k(t_l, t_l)$ lies in both, and we treat it as $k(s, t)$ with $s = t = t_l$. A determinant is linear in each row and in each column. So the second derivative of $F_m$ in $t_l$ is a sum of 4 determinants: two derivatives in the row, two in the column, and twice one in each. All their entries are at most $M_2$. By Hadamard's inequality (@thm:fdet-hadamard-inequality) each of them is at most $M_2^m m^{m/2}$. So $\varepsilon_m \le \frac{(b - a) h^2}{12} \cdot 4 M_2^m m^{m/2}$ by @thm:trapezoidal-error. We put this into @eq:nyst-minor-error and sum over $m$.
 
 *Step 3: the rule of Gauss.* As a function of $t_l$ the determinant $F_m$ is a polynomial in the functions $k(t_l, t_j)$, $k(t_i, t_l)$ and $k(t_l, t_l)$. So it extends to a holomorphic function on $E$, and there it is at most $M^m m^{m/2}$ by Hadamard's inequality. As in @eq:nyst-gauss-error $\varepsilon_m \le \frac{4 (b - a) \rho}{\rho - 1} \rho^{-2n} M^m m^{m/2}$.
 
@@ -95,9 +95,9 @@ The first column is the determinant of @ex:fdet-exponential, for $k(x, y) = e^{x
 | 6 | .3057856592 | .1702174237 |
 | 8 | | .1702174214 |
 
-Both kernels satisfy the hypothesis of part 2 for each $\rho$. For the sine kernel the function $k(z, z) = 1$ is the simplest possible one. So the error falls faster than each geometric sequence. The trapezoid rule with 64 steps gives $.305754$ and $.170254$, with errors of $3.2 \cdot 10^{-5}$ and $3.7 \cdot 10^{-5}$.
+Both kernels satisfy the hypothesis of part 2 for each $\rho$. For the sine kernel the function $k(z, z) = 1$ is the simplest possible one. So the error falls faster than each geometric sequence. The trapezoid rule with 64 steps gives $.305754$ and $.170254$, with errors of $3.1 \cdot 10^{-5}$ and $3.7 \cdot 10^{-5}$.
 
-The number $.17021742$ has a meaning. Scale a large random Hermitian matrix so that its eigenvalues have the mean distance 1. The number is the limit of the probability that an interval of length 1 in the middle of the spectrum has no eigenvalue. The planned volume P9 *Random Matrices* proves this.
+The number $.17021742$ has a meaning. Take a large random Hermitian matrix with independent Gaussian entries. Scale it so that its eigenvalues in the middle of the spectrum have the mean distance 1. The number is the limit of the probability that an interval of length 1 in the middle of the spectrum has no eigenvalue [@bornemann2010]. The planned volume P9 *Random Matrices* proves this.
 :::
 
 ## The lamps
@@ -122,7 +122,7 @@ For $f(t) = t e^{-t}$ on $[0, 4]$ the solution is $\frac12 (1 - e^{-2t})$. The t
 
 | $h$ | .1 | .05 | .025 | .0125 | .00625 |
 | --- | --- | --- | --- | --- | --- |
-| error | $1.46 \cdot 10^{-3}$ | $3.64 \cdot 10^{-4}$ | $9.11 \cdot 10^{-5}$ | $2.28 \cdot 10^{-5}$ | $5.70 \cdot 10^{-6}$ |
+| error | $1.45 \cdot 10^{-3}$ | $3.64 \cdot 10^{-4}$ | $9.11 \cdot 10^{-5}$ | $2.28 \cdot 10^{-5}$ | $5.70 \cdot 10^{-6}$ |
 
 It is $.146 \, h^2$, as the proposition says. Here $M = \frac1e$, and the maximum in $\tau$ is 2. So the bound is $.25$ for $h = .1$. The factor $e^{2MT}$ makes it much too large, but the power of $h$ is right.
 :::

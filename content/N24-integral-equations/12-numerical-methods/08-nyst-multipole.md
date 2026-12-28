@@ -120,7 +120,7 @@ Let $c = 2\sqrt2 - 1$ and $p \ge 2$, and let the charges be real with $A = \sum_
 $$ |V'_i - V_i| \le \frac{2A}{(p + 1)(c - 1)} \, c^{-p} \le A c^{-p} \qquad \text{for all } i . $$ {#eq:nyst-fast-error}
 2. Let $N \ge 16p$, and let $L$ be the largest number with $4^L \le \frac Np$. Suppose that the points are spread evenly: each of the $4^L$ smallest squares has at most $\kappa N 4^{-L}$ points. Then the sums in the algorithm have at most $(90 + 36\kappa) N p$ terms together, and the number of operations is $O(Np)$.
 
-So for each $\varepsilon \in (0, 1)$ all sums @eq:nyst-sums can be computed with an error of at most $\varepsilon A$ in $O \big( N (1 + \log \frac1\varepsilon) \big)$ operations.
+Let $\varepsilon \in (0, 1)$ and $p = \max \big( 2, \lceil \frac{\log(1/\varepsilon)}{\log c} \rceil \big)$. If $N < 16p$, or if the points are spread evenly as in part 2, then all sums @eq:nyst-sums can be computed with an error of at most $\varepsilon A$ in $O \big( N (1 + \log \frac1\varepsilon) \big)$ operations. The constant depends only on $\kappa$.
 :::
 
 ::: proof
@@ -132,7 +132,7 @@ By part 1 of @lem:nyst-translations the expansions of the step 2 are the exact f
 
 *Part 2.* We count the terms of all sums. The step 1 and the values in the step 4 have at most $2N(p + 1)$ terms. The levels 2 to $L$ have at most $\sum_{l \le L} 4^l \le \frac43 4^L$ squares. Each square has at most one translation of the first kind, one of the third kind and 27 of the second kind, and each translation has at most $(p + 1)^2$ terms. This gives at most $29 \cdot \frac43 \cdot 4^L (p + 1)^2$ terms. Since $4^L \le \frac Np$ and $(p + 1)^2 \le \frac94 p^2$ for $p \ge 2$, this is at most $87 Np$. By the choice of $L$ we have $4^{-L} < \frac{4p}{N}$, so a smallest square has at most $4\kappa p$ points. The direct sums have at most $N \cdot 9 \cdot 4\kappa p$ terms. The sum of the three numbers is at most $(3 + 87 + 36\kappa)Np$. The binomial coefficients and the lists take a bounded number of operations for each term and each square.
 
-For the last sentence take $p = \max \big( 2, \lceil \frac{\log(1/\varepsilon)}{\log c} \rceil \big)$. If $N < 16p$, then the double loop has at most $16Np$ terms.
+*The last statement.* By the choice of $p$ we have $c^{-p} \le \varepsilon$, so part 1 gives the error. Since $p \le 2 + 2 \log \frac1\varepsilon$, part 2 gives the number of operations. If $N < 16p$, then the double loop has at most $16Np$ terms.
 :::
 
 This is the **fast multipole method** of L. Greengard and V. Rokhlin [@greengardrokhlin1987]. Rokhlin had used expansions of this kind for integral equations before [@rokhlin1985]. Since $\log c = .603$, one decimal digit takes $3.8$ terms by the bound.
@@ -178,7 +178,7 @@ phi, res := nystrom.GMRES(apply, b, 1e-12, 50)
 
 The function `GMRES` solves the system with such products only. The next section shows why it needs so few of them.
 
-::: pitfall
+::: pitfall pit:nyst-curve-squares (Points on a curve)
 The points of a curve are not spread evenly in a square. Most of the smallest squares are empty, and the others have many points. With the $L$ of @thm:nyst-cost a run with $N = 10000$ nodes on the ellipse and $p = 30$ took $3.8$ seconds, and with $L = 8$ it took $.57$ seconds. On a smooth curve about $2^L$ squares have points, so one chooses $L$ with $2^L$ in proportion to $\frac Np$.
 :::
 

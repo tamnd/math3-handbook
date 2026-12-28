@@ -215,7 +215,7 @@ The rates agree with part 3. The values of $u_m$ at the points of the mesh in @e
 $$ \mathcal{A}_n(z) \big( v_n - u , \; s_n - (\mu - z) \big) = (K_n u - Ku , \; 0) . $$
 So $|s_n(z) - (\mu - z)|$ and $\lVert v_n - u \rVert$ are at most $C \varepsilon_n$ with $\varepsilon_n = \lVert K_n u - Ku \rVert$.
 4. The function $s_n$ is holomorphic for $|z - \mu| < r$, because the inverse of $\mathcal{A}_n(z)$ is locally a power series in $z$. Let $n$ be so large that $C\varepsilon_n < r$, and let $C\varepsilon_n < \rho < r$. On the circle $|z - \mu| = \rho$ we have $|s_n(z) - (\mu - z)| < |\mu - z|$. By Rouché's theorem (@thm:argp-rouche) $s_n$ has as many zeros in the disc as $\mu - z$, and this is one. This holds for each such $\rho$. So $K_n$ has exactly one eigenvalue $\mu_n$ with $|\mu_n - \mu| < r$, and $|\mu_n - \mu| \le C\varepsilon_n$. The eigenvector $v_n$ with $\ell(v_n) = 1$ satisfies $\lVert v_n - u \rVert \le C\varepsilon_n$.
-5. The kernel is symmetric, so $u = \sin \frac{\pi x}{2}$ is not in the range of $\mu - K$, since this range is orthogonal to $u$. By part 3 of @exr:nyst-bounded-inverses the eigenvalue of $K_n$ is $\mu_n = \frac{h^2}{4 \sin^2 (\pi h / 4)}$. So $\mu_n - \mu = \frac{h^2}{12} + O(h^4)$. For $n = 4$, 8, 16 and 32 the program has $.410533$, $.406589$, $.405610$ and $.405366$, and $\mu = .405285$. The function $y \mapsto \min(x, y) u(y)$ has a bend at $y = x$, but each of its pieces is smooth. So the error of the rule is $O(h^2)$, and the theorem gives the right power of $h$.
+5. The kernel is symmetric, so $u = \sin \frac{\pi x}{2}$ is not in the range of $\mu - K$, since this range is orthogonal to $u$. By part 3 of @exr:nyst-bounded-inverses the eigenvalue of $K_n$ is $\mu_n = \frac{h^2}{4 \sin^2 (\pi h / 4)}$. So $\mu_n - \mu = \frac{h^2}{12} + O(h^4)$. For $n = 4$, 8, 16 and 32 the program has $.410533$, $.406589$, $.405610$ and $.405366$, and $\mu = .405285$. The function $y \mapsto \min(x, y) u(y)$ has a bend at $y = x$, but each of its pieces is smooth. At a node $x$ the bend is a node too. So the error of the rule is $O(h^2)$, and the theorem gives the right power of $h$.
 :::
 
 ::: solution exr:nyst-two-discs
@@ -246,7 +246,7 @@ If $\Lambda$ grows at most like a power of $\frac1\delta$, then $N$ is in propor
 | --- | --- | --- | --- | --- | --- |
 | error of $\varphi$, $\delta = .1$ | $2.2$ | $.54$ | $.016$ | $3.1 \cdot 10^{-5}$ | $1.4 \cdot 10^{-10}$ |
 
-From 128 to 256 nodes the error falls like $e^{-.0963 N}$. The full width of the strip is $\log 1.1 = .0953$. For $\delta = .01$ the errors are larger than 2 up to $N = 256$, and $.16$ for $N = 512$. This is the factor $\frac1\delta$. The second table has the error of $u$ at $(0, 2)$.
+From 128 to 256 nodes the error falls like $e^{-.0963 N}$. The full width of the strip is $\log 1.1 = .0953$. For $\delta = .01$ the errors are larger than 2 up to $N = 256$, and $.16$ for $N = 512$. This is the effect of the factor $\frac1\delta$ in the number of nodes of part 3. The second table has the error of $u$ at $(0, 2)$.
 
 | $N$ | $\delta = 1$ | $\delta = .3$ | $\delta = .1$ | $\delta = .03$ | $\delta = .01$ |
 | --- | --- | --- | --- | --- | --- |

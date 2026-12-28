@@ -110,7 +110,7 @@ Why does this converge? The equation $\Lambda g + Bg = F$ is of the first kind, 
 ::: proof
 *Part 1.* Let $c_0 = \int_0^{2\pi} |\log(4 \sin^2 \frac s2)| \, ds$. For a continuous periodic $f$ let $E_n f(t)$ be the difference of the two sides of @eq:nyst-log-rule. It is 0 for a trigonometric polynomial when $n$ is large. By part 2 of @prop:nyst-log-weights $|E_n f(t)| \le (c_0 + \frac{2\pi^2}{\sqrt3}) \lVert f - p \rVert$ for each polynomial $p$ with $E_n p = 0$. By the theorem of Fejér (@thm:fejr-fejer) $p$ can be as close to $f$ as we want. So $E_n f(t) \to 0$. We apply this to $f = k_1(t, \cdot) u$ and get $(K_n u)(t) \to (Ku)(t)$ for each $t$. Parts 2 and 3 of @prop:nyst-log-weights and the uniform continuity of $k_1$ and $k_2$ show that the functions $K_n u$ with $\lVert u \rVert \le 1$ are bounded and equicontinuous. The rest is as in the proof of @prop:nyst-collective, and then @thm:nyst-anselone applies.
 
-*Part 2, smoothness.* For $r \ge 0$ let $H^r$ be the space of all $v$ with $\sum_m (1 + m^2)^r |\hat v_m|^2 < \infty$. We show that $K$ maps $H^r$ into $H^{r+1}$. Then $u = g + Ku$ lies in $H^0 = L^2$, so in $H^1$, in $H^2$ and so on, and $u$ has derivatives of all orders. For the smooth kernel $k_2$ this is simple. For the other term we write $k_1(t, s) = \sum_{l,m} \kappa_{lm} e^{ilt} e^{ims}$, where the $\kappa_{lm}$ fall faster than each power of $|l| + |m|$. The operator with the logarithm maps $H^r$ into $H^{r+1}$ by @eq:nyst-log-modes. The multiplication by $e^{ims}$ is bounded on $H^r$ with a norm of at most $(2 (1 + m^2))^{r/2}$, because $1 + (j + m)^2 \le 2 (1 + j^2)(1 + m^2)$. So the sum over $l$ and $m$ of the operators $\kappa_{lm} e^{ilt} \, \Lambda \, e^{ims}$ converges in the norm of the operators from $H^r$ to $H^{r+1}$.
+*Part 2, smoothness.* For $r \ge 0$ let $H^r$ be the space of all $v$ with $\sum_m (1 + m^2)^r |\hat v_m|^2 < \infty$. We show that $K$ maps $H^r$ into $H^{r+1}$. Then $u = g + Ku$ lies in $H^0 = L^2$, so in $H^1$, in $H^2$ and so on, and $u$ has derivatives of all orders. For the smooth kernel $k_2$ this is simple. For the other term we write $k_1(t, s) = \sum_{l,m} \kappa_{lm} e^{ilt} e^{ims}$, where the $\kappa_{lm}$ fall faster than each power of $|l| + |m|$. The operator with the logarithm is $-4\pi\Lambda$ with the $\Lambda$ of @eq:nyst-symm-split, and it maps $H^r$ into $H^{r+1}$ by @eq:nyst-log-modes. The multiplication by $e^{ims}$ is bounded on $H^r$ with a norm of at most $(2 (1 + m^2))^{r/2}$, because $1 + (j + m)^2 \le 2 (1 + j^2)(1 + m^2)$. So the sum over $l$ and $m$ of the operators $-4\pi \kappa_{lm} e^{ilt} \, \Lambda \, e^{ims}$ converges in the norm of the operators from $H^r$ to $H^{r+1}$.
 
 *Part 2, the rate.* The functions $f_t = k_1(t, \cdot) u$ have Fourier coefficients with $|\hat f_t(m)| \le C |m|^{-p-1}$, and $C$ does not depend on $t$. The rule is exact for the part of the Fourier series with $|m| < n$. So $|E_n f_t(t)| \le (c_0 + \frac{2\pi^2}{\sqrt3}) \sum_{|m| \ge n} |\hat f_t(m)| \le C' n^{-p}$. The term with $k_2$ has such a bound by part 1 of @thm:nyst-periodic. So $\lVert K_n u - Ku \rVert \le C'' n^{-p}$, and @thm:nyst-anselone gives the claim.
 
@@ -197,9 +197,9 @@ for i := 1; i < len(t); i++ {
 return u
 ```
 
-If $u$ has two continuous derivatives, then the error is $O(d^2)$ for the longest step $d$. But the solutions of such equations are in general not smooth at 0. The function $u = e^t \operatorname{erfc} \sqrt t$ of @ex:volt-erfc is like $1 - \frac{2}{\sqrt\pi} \sqrt t$ there. A linear function on the first step cannot follow this. A **graded mesh** has short steps where the solution is not smooth:
+If $u$ and $h$ have two continuous derivatives in $s$, then the error is $O(d^2)$ for the longest step $d$. But the solutions of such equations are in general not smooth at 0. The function $u = e^t \operatorname{erfc} \sqrt t$ of @ex:volt-erfc is like $1 - \frac{2}{\sqrt\pi} \sqrt t$ there. A linear function on the first step cannot follow this. A **graded mesh** has short steps where the solution is not smooth:
 $$ t_i = T \Big( \frac im \Big)^r , \qquad 0 \le i \le m , \quad r \ge 1 . $$ {#eq:nyst-graded}
-Suppose that $|u(t) - u(0)| \le C t^\beta$ and $|u''(t)| \le C t^{\beta - 2}$ with $0 < \beta < 1$. If $r \ge \frac2\beta$, then the error of the linear interpolation is $O(m^{-2})$, as if $u$ were smooth (@exr:nyst-graded). For $\beta = \frac12$ this is $r = 4$.
+Suppose that $|u(t) - u(0)| \le C t^\beta$ and $|u''(t)| \le C t^{\beta - 2}$ with $0 < \beta < 1$. If $r \ge \frac2\beta$, then the error of the linear interpolation is $O(m^{-2})$, as if $u$ were smooth (@exr:nyst-graded). For a smooth $h$ the same holds for the product $h(t, \cdot) u$, which the method interpolates. For $\beta = \frac12$ this is $r = 4$.
 
 ::: example ex:nyst-graded (Equal and graded steps)
 The equation $u(t) = 1 - \int_0^t \frac{u(s)}{\sqrt{\pi (t - s)}} \, ds$ on $[0, 1]$ has $\alpha = \frac12$ and $h = -\pi^{-1/2}$. The table has the largest error at the points of the mesh.
@@ -219,14 +219,14 @@ Abel's equation of the first kind can use the same weights. Take $\int_0^t (t - 
 
 At a corner of a curve the kernel of the double layer potential has no bound, and the density is not smooth (@sec:layr-surfaces). The curve is still a union of smooth arcs, and a graded mesh on each arc brings the nodes to the corners. For the side $0 \le v \le 1$ of a polygon take $m$ equal steps in a new variable $s$ and
 $$ v(s) = \frac{s^p}{s^p + (1 - s)^p} , \qquad s_j = \frac{j + \frac12}{m} , \quad w_j = \frac{v'(s_j)}{m} . $$ {#eq:nyst-corner-mesh}
-For $p = 1$ the steps are equal. For $p > 1$ the derivative $v'$ is 0 at both ends, and the nodes are close together near the corners.
+Here $v$ goes from 0 to 1. For the integral over the side, multiply $w_j$ by the length of the side. For $p = 1$ the steps are equal. For $p > 1$ the derivative $v'$ is 0 at both ends, and the nodes are close together near the corners.
 
 ::: example ex:nyst-square (The Dirichlet problem in a square)
 Let $\Omega$ be the square with the corners $(\pm1, \pm1)$ and $f = e^{x_1} \cos x_2$. The table has the error of $D\varphi$ at $(.5, .3)$ for $m$ nodes on each side.
 
 | $m$ | $p = 1$ | $p = 2$ | $p = 3$ | $p = 4$ |
 | --- | --- | --- | --- | --- |
-| 8 | $4.7 \cdot 10^{-3}$ | $1.2 \cdot 10^{-2}$ | $3.0 \cdot 10^{-2}$ | $5.4 \cdot 10^{-2}$ |
+| 8 | $4.7 \cdot 10^{-3}$ | $1.1 \cdot 10^{-2}$ | $3.0 \cdot 10^{-2}$ | $5.4 \cdot 10^{-2}$ |
 | 16 | $1.2 \cdot 10^{-3}$ | $2.5 \cdot 10^{-5}$ | $9.9 \cdot 10^{-4}$ | $1.2 \cdot 10^{-2}$ |
 | 32 | $3.0 \cdot 10^{-4}$ | $1.4 \cdot 10^{-7}$ | $1.0 \cdot 10^{-7}$ | $2.3 \cdot 10^{-5}$ |
 | 64 | $7.6 \cdot 10^{-5}$ | $8.6 \cdot 10^{-9}$ | $5.5 \cdot 10^{-14}$ | $8.7 \cdot 10^{-11}$ |
