@@ -108,7 +108,7 @@ This table is symmetric too, about $m = \frac{1}{2}$. The reason is a pairing on
 :::
 
 ::: example ex:cpsp-twisted-cubic (The twisted cubic is no complete intersection)
-Let $C \subset \mathbb{P}^3$ be the twisted cubic of @ex:lbd-twisted-cubic, the image of $\mathbb{P}^1$ with $\mathcal{O}_C(1) = \mathcal{O}_{\mathbb{P}^1}(3)$. So $\chi(\mathcal{O}_C(m)) = 3m + 1$ and $h^1(\mathcal{O}_C) = 0$. For a complete intersection of type $(a, b)$ the sum in part 3 is a polynomial in $m$ with the first term $ab\,m$. In fact it applies $f(m) \mapsto f(m) - f(m - a)$ and $f(m) \mapsto f(m) - f(m - b)$ to a polynomial with the first term $\frac{m^3}{6}$. So $ab = 3$, and the type is $(1, 3)$. But then $h^1 = \binom{3}{3} = 1$ by @eq:cpsp-space-curve. Hence $C$ is no complete intersection. Its ideal needs three generators.
+Let $C \subset \mathbb{P}^3$ be the twisted cubic of @ex:lbd-twisted-cubic, the image of $\mathbb{P}^1$ with $\mathcal{O}_C(1) = \mathcal{O}_{\mathbb{P}^1}(3)$. So $\chi(\mathcal{O}_C(m)) = 3m + 1$ and $h^1(\mathcal{O}_C) = 0$. For a complete intersection of type $(a, b)$ the sum in part 3 is a polynomial in $m$ with the first term $ab\,m$. In fact it applies $f(m) \mapsto f(m) - f(m - a)$ and $f(m) \mapsto f(m) - f(m - b)$ to a polynomial with the first term $\frac{m^3}{6}$. So $ab = 3$, and the type is $(1, 3)$. But then $h^1 = \binom{3}{3} = 1$ by @eq:cpsp-space-curve. Hence $C$ is no complete intersection.
 :::
 
 ::: check chk:cpsp-intersections
