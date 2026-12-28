@@ -41,7 +41,7 @@ is exact. Since $H^1(X, \mathcal{I}') = 0$, there is $f \in \Gamma(X, \mathcal{I
 ::: example ex:cech-criterion-punctured (Where the punctured plane fails)
 Let $X = \mathbb{A}^2_k \setminus \{0\}$, $f_1 = x$ and $f_2 = y$. The sets $X_x$ and $X_y$ are affine and cover $X$. So we have what the first three steps of the proof give, although $X$ is not affine. The kernel of $\varphi : \mathcal{O}_X^2 \to \mathcal{O}_X$, $(a_1, a_2) \mapsto a_1x + a_2y$, consists of the multiples of $(y, -x)$, so it is isomorphic to $\mathcal{O}_X$. The function $1$ is not of the form $a_1x + a_2y$ with $a_1, a_2 \in \Gamma(X, \mathcal{O}_X) = k[x, y]$. Locally we have $1 = \frac{1}{x} \cdot x$ on $X_x$ and $1 = \frac{1}{y} \cdot y$ on $X_y$. The difference of the two solutions is
 $$ (0, \tfrac{1}{y}) - (\tfrac{1}{x}, 0) = -\tfrac{1}{xy}(y, -x) . $$ {#eq:cech-koszul}
-So the obstruction is the class of $-\frac{1}{xy}$ in $H^1(X, \mathcal{O}_X)$, the element that we met on the first page of this chapter.
+So the obstruction is the class of $-\frac{1}{xy}$ in $H^1(X, \mathcal{O}_X)$, up to sign the element that we met on the first page of this chapter.
 :::
 
 ::: pitfall pit:cech-one-ideal

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G14-cohomology-of-schemes/02-cech-cohomology/solutions.md
-source_hash: "84f1daf7"
+source_hash: "b540e29f"
 translator: agent
 reviewed_by: ""
 ---

@@ -252,7 +252,7 @@ both ends are $0$. The third group is not $0$ by @exr:cech-punctured-space with 
 
 3. If $P_1 \cup P_2 = V(f, g)$, then $U = D(f) \cup D(g)$, and $D(f) \cap D(g) = D(fg)$. So $H^2(U, \mathcal{O}) = 0$ by @cor:cech-bound, in contradiction to part 2. Three functions are $xz$, $yw$ and $xw + yz$. They are $0$ on both planes. Conversely let all three be $0$ at a point. If $x = 0$, then $yz = yw = 0$, so $y = 0$ or $z = w = 0$. If $x \neq 0$, then $z = 0$, and $xw = 0$ gives $w = 0$.
 
-So $P_1 \cup P_2$ is a closed set of codimension $2$ that needs three equations, also if we only ask for the set of zeros.
+So $P_1 \cup P_2$ is a closed set of codimension $2$ that needs three equations, even if we only ask for the set of zeros.
 :::
 
 ::: solution exr:cech-lean
