@@ -1,5 +1,5 @@
 title: "Algebraic de Rham cohomology and the Hodge-to-de Rham spectral sequence"
-budget: 27
+budget: 28
 concepts: [algebraic-de-rham-cohomology, hodge-cohomology, hodge-numbers, hodge-diamond, hodge-to-de-rham-spectral-sequence, first-chern-class-de-rham]
 figures: [g14-adrc-loop, g14-adrc-monomials, g14-adrc-double, g14-adrc-page, g14-adrc-diamond]
-sources: [grothendieck1966a, serre1956, hartshorne1975, hartshorne1977, stacksproject2026, mathlib2026]
+sources: [grothendieck1966a, serre1956, hartshorne1975, antieaubhattmathew2021, stacksproject2026, mathlib2026]

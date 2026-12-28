@@ -19,7 +19,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G11 | Characteristic Classes | graduate | | G8 | 400 |
 | G12 | Lie Groups | graduate | | G4, G5, A9, N7 | 450 |
 | G13 | Schemes | graduate | | G7, F6 | 502 |
-| G14 | Cohomology of Schemes | graduate | | G13, A10 | 510 |
+| G14 | Cohomology of Schemes | graduate | | G13, A10 | 513 |
 | G15 | Complex Geometry | graduate | | G6, G11, N11 | 450 |
 | G16 | Symplectic Geometry | graduate | | G5, C8 | 450 |
 | G17 | Geometric Group Theory | graduate | | G3, G5, N7 | 400 |
@@ -51,7 +51,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G43 | Set-Theoretic Topology | research | | F9, G27 | 350 |
 | G44 | Minimal Surfaces and Scalar Curvature | research | | G8, N20 | 400 |
 
-Totals: 44 volumes, 18,905 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,086 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,056 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,469 pages; research 19 volumes, 8,000 pages.
+Totals: 44 volumes, 18,908 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,086 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,056 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,472 pages; research 19 volumes, 8,000 pages.
 
 ## High
 
@@ -417,7 +417,7 @@ title: Cohomology of Schemes
 slug: cohomology-of-schemes
 level: graduate
 prereqs: [G13, A10]
-pages: 510
+pages: 513
 msc: [14F, 14C]
 status: writing
 ```

@@ -2,7 +2,7 @@ code: G14
 title: "Đối đồng điều của lược đồ"
 slug: cohomology-of-schemes
 level: graduate
-budget: 510
+budget: 513
 prerequisites: [G13, A10]
 lean_lib: G14
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 12-chow-groups
   - 13-chern-classes
 source: content/G14-cohomology-of-schemes/volume.yaml
-source_hash: "e47b6f43"
+source_hash: "3e62d2ee"
 translator: agent
 reviewed_by: ""

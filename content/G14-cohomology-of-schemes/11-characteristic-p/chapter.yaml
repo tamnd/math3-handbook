@@ -1,5 +1,5 @@
 title: "Characteristic p and the degeneration of the spectral sequence"
-budget: 24
+budget: 26
 concepts: [relative-frobenius, cartier-isomorphism, witt-vectors-length-two, liftable-scheme, kodaira-akizuki-nakano-vanishing]
 figures: [g14-dgen-pascal, g14-dgen-cartier, g14-dgen-frobenius, g14-dgen-lifts, g14-dgen-spread]
 sources: [deligneillusie1987, katz1970, bhattscholze2022, antieaubhattmathew2021, petrov2023, kodaira1953, akizukinakano1954, stacksproject2026, mathlib2026]

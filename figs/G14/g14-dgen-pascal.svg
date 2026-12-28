@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.65pt" height="186.75pt" viewBox="0 0 327.65 186.75">
-<!-- figure g14-dgen-pascal from figs/G14/g14-dgen-pascal.py, function pascal; no label -->
-<metadata id="m3-figure">{"name": "g14-dgen-pascal", "source": "figs/G14/g14-dgen-pascal.py", "function": "pascal", "labels": [], "sha256": "37cb1e8294cd28d98599a0e54cbe4d091f935516f19f51597f51b2485295f162", "alt": "The rows 0 to 5 of Pascal's triangle. The last row is 1, 5, 10, 10, 5, 1, and its four inner numbers have a frame. Four arrows go down from them to the numbers 1, 2, 2, 1, the quotients by 5."}</metadata>
+<!-- figure g14-dgen-pascal from figs/G14/g14-dgen-pascal.py, function pascal; fig:dgen-pascal -->
+<metadata id="m3-figure">{"name": "g14-dgen-pascal", "source": "figs/G14/g14-dgen-pascal.py", "function": "pascal", "labels": ["fig:dgen-pascal"], "sha256": "37cb1e8294cd28d98599a0e54cbe4d091f935516f19f51597f51b2485295f162", "alt": "The rows 0 to 5 of Pascal's triangle. The last row is 1, 5, 10, 10, 5, 1, and its four inner numbers have a frame. Four arrows go down from them to the numbers 1, 2, 2, 1, the quotients by 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
