@@ -1,0 +1,11 @@
+key: grothendieck1958
+type: article
+authors: [Alexander Grothendieck]
+title: Théorèmes de dualité pour les faisceaux algébriques cohérents
+journal: Séminaire N. Bourbaki
+number: 149
+year: 1958
+pages: 169-193
+url: http://www.numdam.org/item?id=SB_1956-1958__4__169_0
+open: true
+note: In French, a talk of May 1957. Defines Ext sheaves, and proves duality for projective space and for closed subschemes, with the condition of Cohen and Macaulay.

@@ -1,0 +1,11 @@
+# The labels of figs/G14/g14-sdua-ladder.py in Vietnamese.
+'regular': 'chính quy'
+'complete': 'giao'
+'intersection': 'đầy đủ'
+'Cohen-': 'Cohen-'
+'Macaulay': 'Macaulay'
+'equal dimensions,': 'cùng số chiều,'
+'no embedded': 'không có iđêan'
+'primes': 'nguyên tố nhúng'
+alt:
+  g14-sdua-ladder: "Bốn ô trên một hàng với các mũi tên đi từ trái sang phải: chính quy, giao đầy đủ, Cohen-Macaulay, và cùng số chiều, không có iđêan nguyên tố nhúng. Dưới mũi tên thứ nhất có một đường cong với một điểm lùi, dưới mũi tên thứ hai có ba đường thẳng đi qua một điểm, và dưới mũi tên thứ ba có hai mảnh mặt phẳng với một điểm chung."
