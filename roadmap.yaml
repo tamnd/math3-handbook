@@ -1311,7 +1311,7 @@ volumes:
     shelf: G
     level: undergraduate
     year: 3
-    budget: 500
+    budget: 515
     prerequisites: [G1, A2, N2]
     msc: ["58A", "57R"]
     status: released

@@ -1,7 +1,7 @@
 ---
 title: Các bất đẳng thức
 source: content/P3-probability-theory/02-expectation-integral/02-pexp-inequalities.md
-source_hash: "743ba6fd"
+source_hash: "1c467cd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ trong $[0, \infty]$. Vậy $p \mapsto (\mathbb{E}|X|^p)^{1/p}$ là hàm không g
 Đặt $r = q/p > 1$ và áp dụng @eq:pexp-holder với số mũ $r$ cho các biến $|X|^p$ và $1$:
 $$ \mathbb{E}|X|^p = \mathbb{E}\big[|X|^p \cdot 1\big] \le \big(\mathbb{E}|X|^{pr}\big)^{1/r} \big(\mathbb{E}[1]\big)^{1 - 1/r} = \big(\mathbb{E}|X|^q\big)^{p/q} . $$
 Lấy lũy thừa $1/p$ của cả hai vế. Nếu $\mathbb{E}|X|^q = \infty$ thì không có gì phải chứng minh.
+:::
+
+::: lean prop:pexp-lyapunov
 :::
 
 @fig:pexp-lyapunov vẽ hàm $p \mapsto (\mathbb{E}|X|^p)^{1/p}$ cho ba phân phối, với các giá trị chính xác tính từ hàm gamma. Một mô phỏng với hạt giống $3$ và $400\,000$ lần rút từ mỗi phân phối cho các giá trị sau, với giá trị chính xác trong ngoặc:

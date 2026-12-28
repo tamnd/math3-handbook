@@ -11,12 +11,12 @@ This file sets the order in which the 302 volumes are written. The phases 0 to 3
 | 2. First year | v0.6.0 to v0.9.0 | F1, N1, N2, D1, P1 | 5 | 2,313 |
 | 3. Review | v1.0.0 | second reading of the seven first-year volumes | 0 | 0 (revision) |
 | 4. Year two | v1.x, then v2.0.0 | the 17 year 2 volumes and D11 | 18 | 7,221 |
-| 5. Year three | v2.x, then v3.0.0 | the 17 year 3 volumes | 17 | 7,280 |
+| 5. Year three | v2.x, then v3.0.0 | the 17 year 3 volumes | 17 | 7,295 |
 | 6. Year four | v3.x, then v4.0.0 | the 12 year 4 volumes | 12 | 5,140 |
 | 7. Graduate | v4.x, then v5.0.0 | the 86 graduate volumes | 86 | 38,154 |
 | 8. Research | v5.x, then v6.0.0 | the 137 research volumes, with shelf X | 137 | 55,600 |
 | S. School track | beside phases 4 to 8 | G24, then high, middle and elementary | 25 | 6,796 |
-| Total | | | 302 | 123,514 |
+| Total | | | 302 | 123,529 |
 
 The major release `vN.0.0` marks a stage of the university track that is complete and read by a second reader: v1.0.0 the first year, v2.0.0 the second year, v3.0.0 the third, v4.0.0 the fourth, v5.0.0 graduate and v6.0.0 research. The minor numbers assume one release for each volume; a split or a merge changes them. A school volume takes the next minor number of the series in which it is released, and the release notes mark the end of each school level ("high school complete").
 
@@ -59,7 +59,7 @@ The first track has 9 volumes and 3,417 pages; the second has 9 volumes and 3,80
 
 ## Phase 5: year three
 
-1. **Wave 1, the spine (11 volumes, 4,814 pages):** N6 Measure, A6 Modules, G4 Manifolds, A5 Galois Theory, F6 Category Theory, G5 Algebraic Topology, N10 Dynamical Systems, C4 Optimization, F5 Computability, C3 Numerical Linear Algebra, F7 Type Theory. N6 by itself is in the closure of 159 later volumes.
+1. **Wave 1, the spine (11 volumes, 4,829 pages):** N6 Measure, A6 Modules, G4 Manifolds, A5 Galois Theory, F6 Category Theory, G5 Algebraic Topology, N10 Dynamical Systems, C4 Optimization, F5 Computability, C3 Numerical Linear Algebra, F7 Type Theory. N6 by itself is in the closure of 159 later volumes.
 2. **Wave 2 (5 volumes, 2,066 pages):** N7 Functional Analysis, P3 Probability Theory, T4 Elliptic Curves, A8 Representations of Finite Groups, C5 Data Analysis.
 3. **Wave 3 (1 volume, 400 pages):** D4 Probabilistic Method, which needs P3.
 

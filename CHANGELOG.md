@@ -128,6 +128,11 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - 223 new `::: lean` boxes in N1, in English and Vietnamese: the definitions, statements and algorithms of N1 that math3-lean ties now have their box. One more gets its box with the next pin, because the Lean entry changes there.
 - 95 new `::: lean` boxes in T1, in English and Vietnamese: the definitions, statements and algorithms of T1 that math3-lean ties now have their box. 20 more get their box with the next pin, because the Lean entry changes there.
 - The page "How to use this book" of A4, A5, A6, C4, D2, D3, F2, F6, G2, G3, G4 and P2 no longer says that the book has no boxes with Lean code. It says what the boxes "In Lean" give, in English and Vietnamese.
+- `EDITION` pins math3-lean v0.2.36 (commit `531be4f15d140cfb2c6cc0bed14de0452bc300b4`), and `lean/book.json` is the `book.json` of that release.
+- New `::: lean` boxes for the labels that math3-lean ties: 4 in G4, 33 in P3, in English and as many in Vietnamese.
+- The page "How to use this book" of P3 says what the boxes "In Lean" give, in English and Vietnamese.
+- `thm:vff-integral-curves` of G4 is proved in full in Lean now. The reason of `thm:vff-fundamental-flows` says what the library still lacks, in English and Vietnamese.
+- The page budgets of G4 follow the built pages of v0.1.66: Chapter 1 46 pages, Chapter 2 44, Chapter 4 44, Chapter 6 40, Chapter 8 42, Chapter 12 42, and the volume 515. The sums of the roadmap follow.
 - `EDITION` pins math3-lean v0.2.35 (commit `567da99aedfc16c2aa89ad880df2269cf48da1c1`), and `lean/book.json` is the `book.json` of that release.
 - New `::: lean` boxes for the labels that math3-lean ties: 11 in G4, in English and as many in Vietnamese.
 - `EDITION` pins math3-lean v0.2.34 (commit `702a094c022595442c6df7fdd23f76e876be8d36`), and `lean/book.json` is the `book.json` of that release.

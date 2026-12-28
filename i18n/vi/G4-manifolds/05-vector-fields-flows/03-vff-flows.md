@@ -1,17 +1,20 @@
 ---
 title: Dòng
 source: content/G4-manifolds/05-vector-fields-flows/03-vff-flows.md
-source_hash: "ccd7b5f4"
+source_hash: "09fc1a4a"
 translator: agent
 reviewed_by: ""
 ---
 
 Mỗi điểm $p$ có đường cong tích phân cực đại $\gamma_p$ của nó. Bây giờ ta cho cả điểm xuất phát thay đổi. Đi theo tất cả các đường cong trong cùng một khoảng thời gian $t$ sẽ dời mọi điểm của $M$ cùng một lúc, như phép quay của quả địa cầu dời mọi điểm của nó.
 
-::: definition def:vff-flow (Dòng) {lean="none: Mathlib có các đường cong tích phân, nhưng không có dòng cực đại của một trường vectơ"}
+::: definition def:vff-flow (Dòng)
 Cho $X$ là một trường vectơ trơn trên $M$, với các đường cong tích phân cực đại $\gamma_p \colon J_p \to M$. **Miền của dòng** của $X$ là tập
 $$ \mathcal{D} = \{ (t, p) \in \mathbb{R} \times M : t \in J_p \} , $$
 và **dòng cực đại** của $X$ là ánh xạ $\theta \colon \mathcal{D} \to M$, $\theta(t, p) = \gamma_p(t)$. Ta gọi nó là **dòng của trường vectơ**, và viết $\theta_t(p) = \theta(t, p)$. Với mỗi $t$, ánh xạ $\theta_t$ xác định trên tập $M_t = \{ p \in M : (t, p) \in \mathcal{D} \}$.
+:::
+
+::: lean def:vff-flow
 :::
 
 Đường cong $t \mapsto \theta_t(p)$ là $\gamma_p$, và $\theta_0 = \mathrm{id}_M$. Hai ví dụ trong @fig:vff-flow-domain cho thấy hình dạng của $\mathcal{D}$. Với trường $\partial/\partial x$ trên khoảng $M = (0, 1)$, đường cong đi qua $x$ là $t \mapsto x + t$ chừng nào nó còn nằm trong $(0, 1)$. Vậy $J_x = (-x, 1 - x)$, và $\mathcal{D}$ là dải xiên $-x < t < 1 - x$. Với $x^2 \, \partial/\partial x$ trên $\mathbb{R}$, @eq:vff-escape cho $\theta_t(x) = x/(1 - tx)$ trên miền $tx < 1$.
@@ -22,12 +25,15 @@ Hai miền của dòng $\mathcal{D}$ trong mặt phẳng $(t, x)$. (a) Trường
 
 Trong cả hai ví dụ, $\mathcal{D}$ mở và chứa đường thẳng $t = 0$. Dòng tuân theo một luật nhóm, trong phạm vi nó xác định.
 
-::: lemma lem:vff-group-law (Luật nhóm) {lean="none: phát biểu dùng dòng cực đại của một trường vectơ, mà thư viện này chưa định nghĩa"}
+::: lemma lem:vff-group-law (Luật nhóm)
 Cho $p \in M$ và $s \in J_p$, và cho $q = \theta_s(p)$. Khi đó $J_q = J_p - s = \{ t - s : t \in J_p \}$, và $\theta_t(q) = \theta_{s + t}(p)$ với $t \in J_q$.
 :::
 
 ::: proof
 Đường cong $\gamma(t) = \gamma_p(s + t)$, với $t \in J_p - s$, xuất phát tại $q$, và vận tốc của nó là $\gamma_p'(s + t) = X_{\gamma(t)}$. Vậy nó là một đường cong tích phân xuất phát tại $q$. Theo @thm:vff-integral-curves, $J_p - s \subseteq J_q$ và $\gamma = \gamma_q$ trên $J_p - s$. Tương tự, đường cong $t \mapsto \gamma_q(t - s)$ là một đường cong tích phân xuất phát tại $p$, vì $\gamma_q(-s) = p$ theo phần đầu. Vậy $J_q + s \subseteq J_p$, và hai khoảng bằng nhau.
+:::
+
+::: lean lem:vff-group-law
 :::
 
 ## Sự phụ thuộc trơn vào giá trị ban đầu
@@ -42,7 +48,7 @@ Tính liên tục của $\Phi$ đã suy ra từ @thm:cmap-dependence, áp dụng
 
 ## Định lý cơ bản về dòng
 
-::: theorem thm:vff-fundamental-flows (Định lý cơ bản về dòng) {lean="none: phát biểu dùng dòng cực đại của một trường vectơ, mà thư viện này chưa định nghĩa"}
+::: theorem thm:vff-fundamental-flows (Định lý cơ bản về dòng) {lean="none: thư viện này có miền của dòng, dòng cực đại và luật nhóm (def:vff-flow, lem:vff-group-law), nhưng chưa có chứng minh rằng miền của dòng là tập mở, việc này cần thêm khoảng 300 đến 500 dòng làm việc với các bản đồ, và cũng chưa có sự phụ thuộc trơn vào giá trị ban đầu, điều mà Mathlib chưa có"}
 Cho $X$ là một trường vectơ trơn trên $M$, với miền của dòng $\mathcal{D}$ và dòng cực đại $\theta$.
 
 1. $\mathcal{D}$ mở trong $\mathbb{R} \times M$ và chứa $\{0\} \times M$, và $\theta \colon \mathcal{D} \to M$ trơn.
