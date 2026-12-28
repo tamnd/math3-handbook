@@ -1,0 +1,11 @@
+key: openai2026smallcm
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: A complete local domain without a small Cohen-Macaulay module
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/A-Complete-Local-Domain-Without-a-Small-Cohen-Macaulay-Module-September-23-2026/paper.pdf
+open: true
+note: Claims a complete Noetherian normal local domain of dimension 3 that contains the complex numbers and has no nonzero finitely generated maximal Cohen-Macaulay module. Not refereed.
