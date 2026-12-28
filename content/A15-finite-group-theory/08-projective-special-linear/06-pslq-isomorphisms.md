@@ -28,7 +28,7 @@ The first two maps give all translations $x \mapsto x + b$, the images of the ma
 
 ## The simple group of order 168
 
-In Section 8.1 we asked whether $\mathrm{GL}_3(2)$ and $\mathrm{PSL}_2(7)$ are isomorphic. For $q = 2$ all determinants and all scalars are 1, so $\mathrm{GL}_3(2) = \mathrm{PSL}_3(2)$. Both groups are simple by @thm:pslq-simple. So the next theorem answers the question.
+In Section 8.1 we asked whether $\mathrm{GL}_3(2)$ and $\mathrm{PSL}_2(7)$ are isomorphic. For $q = 2$ all determinants and all nonzero scalars are 1, so $\mathrm{GL}_3(2) = \mathrm{PSL}_3(2)$. Both groups are simple by @thm:pslq-simple. So the next theorem answers the question.
 
 ::: theorem thm:pslq-168 (The simple group of order 168) {lean="none: not in Mathlib"}
 Each simple group of order 168 is isomorphic to $\mathrm{PSL}_2(7)$. In particular $\mathrm{GL}_3(2) \cong \mathrm{PSL}_2(7)$.

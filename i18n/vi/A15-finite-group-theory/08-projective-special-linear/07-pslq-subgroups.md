@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm con khi n = 2"
 source: content/A15-finite-group-theory/08-projective-special-linear/07-pslq-subgroups.md
-source_hash: "b4e2e313"
+source_hash: "23bf7a8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Cho $p \ge 5$ là một số nguyên tố và $G = \mathrm{PSL}_2(p)$.
 
 *Phần 2, ba nhóm.* Với $p = 5$, nhóm $G \cong A_5$ chứa $A_4$ với chỉ số 5. Với $p = 7$, nhóm $G \cong \mathrm{GL}_3(2)$ bắc cầu trên 7 vectơ khác không, và nhóm con ổn định của một vectơ có chỉ số 7. Với $p = 11$, xem @ex:pslq-eleven.
 
-*Phần 2, hai điểm bất động.* Bây giờ cho $H$ là một nhóm con chỉ số $p$. Cấp của nó là $N = (p^2 - 1)/2$, và số này không chia hết cho $p$. Cho $Y$ là đường thẳng xạ ảnh trên trường $L = \mathbb{F}_{p^2}$. Nó chứa $X$, và $G$ tác động lên $Y$, vì các phần tử của các ma trận nằm trong $\mathbb{F}_p \subset L$. Cho $1 \ne h \in H$. Vì $p$ không chia hết cấp của $h$, @thm:pslq-partition nói rằng $h$ có hai điểm bất động trong $X$ hoặc không có điểm nào. Trong trường hợp thứ nhất, đó là mọi điểm bất động của nó trong $Y$, vì một ma trận không vô hướng có nhiều nhất hai điểm bất động. Trong trường hợp thứ hai, đa thức đặc trưng của ma trận bất khả quy trên $\mathbb{F}_p$. Theo chứng minh của định lý ấy, nó có hai nghiệm khác nhau trong một trường có $p^2$ phần tử. Vậy mỗi $h \ne 1$ trong $H$ có đúng hai điểm bất động trong $Y$.
+*Phần 2, hai điểm bất động.* Bây giờ cho $H$ là một nhóm con chỉ số $p$. Cấp của nó là $N = (p^2 - 1)/2$, và số này không chia hết cho $p$. Cho $Y$ là đường thẳng xạ ảnh trên trường $L = \mathbb{F}_{p^2}$. Nó chứa $X$, và $G$ tác động lên $Y$, vì các phần tử của các ma trận nằm trong $\mathbb{F}_p \subset L$. Cho $1 \ne h \in H$. Vì $p$ không chia hết cấp của $h$, @thm:pslq-partition nói rằng $h$ có hai điểm bất động trong $X$ hoặc không có điểm nào. Trong trường hợp thứ nhất, đó là tất cả các điểm bất động của nó trong $Y$, vì một ma trận không vô hướng có nhiều nhất hai điểm bất động. Trong trường hợp thứ hai, đa thức đặc trưng của ma trận bất khả quy trên $\mathbb{F}_p$. Theo chứng minh của định lý ấy, nó có hai nghiệm khác nhau trong một trường có $p^2$ phần tử. Vậy mỗi $h \ne 1$ trong $H$ có đúng hai điểm bất động trong $Y$.
 
 *Phần 2, các nhóm con ổn định đều nhỏ.* Ta chứng minh rằng $|H_y| \le (p + 1)/2$ với mỗi $y \in Y$. Nếu $y \in X$, thì $H_y \cap U_y = 1$, vì $p$ không chia hết $|H|$. Vậy $|H_y| \le |G_y : U_y| = (p - 1)/2$. Nếu $y \notin X$, cho $y$ được sinh bởi $v \in L^2$. Với một ma trận $M \in \mathrm{SL}_2(p)$ giữ cố định $y$, cho $Mv = \lambda(M)v$ với $\lambda(M) \in L$. Nếu ta lấy lũy thừa bậc $p$ của mọi tọa độ, ta được $M\bar{v} = \lambda(M)^p\bar{v}$. Vì $y \notin X$, các vectơ $v$ và $\bar{v}$ độc lập tuyến tính. Vậy $\lambda$ là một đồng cấu đơn ánh, và $1 = \det M = \lambda(M)^{p+1}$. Do đó có nhiều nhất $p + 1$ ma trận giữ cố định $y$. Trong đó có $1$ và $-1$, và vì vậy $|G_y| \le (p + 1)/2$.
 
@@ -113,7 +113,7 @@ R = \begin{pmatrix} 5 & 0 \\ 0 & 9 \end{pmatrix}, \qquad M = \begin{pmatrix} 1 &
 $$
 trong $G = \mathrm{PSL}_2(11)$, tức là bởi $r(x) = 3x$ và $t(x) = (x - 2)/(x - 1)$. Ta có $t = (\infty\,1)(0\,2)(3\,6)(4\,8)(5\,9)(7\,10)$. Các quỹ đạo của $r$ là $\{\infty\}$, $\{0\}$, tập $S = \{1, 3, 4, 5, 9\}$ các bình phương khác 0 và tập $\{2, 6, 7, 8, 10\}$ các số còn lại. Vậy $H$ bắc cầu trên 12 điểm.
 
-Bây giờ dựng một đồ thị trên 12 điểm này. Nối $\infty$ với các bình phương khác 0, và nối $0$ với các số không phải là bình phương. Nối một bình phương khác 0 $x$ cả với $5x, 6x, 8x, 9x$, và nối một số $x$ không phải là bình phương cả với $2x, 5x, 7x, 9x$. Mỗi điểm có năm đỉnh kề. Đây là đồ thị gồm các đỉnh và các cạnh của một khối hai mươi mặt đều. Ánh xạ $r$ giữ nguyên đồ thị. Ánh xạ $t$ cũng vậy: chẳng hạn, các đỉnh kề $1, 3, 4, 5, 9$ của $\infty$ đi tới $\infty, 6, 8, 9, 5$, và đó là các đỉnh kề của $1$. Một phép kiểm thử của chương này kiểm tra cả 30 cạnh.
+Bây giờ dựng một đồ thị trên 12 điểm này. Nối $\infty$ với các bình phương khác 0, và nối $0$ với các số không phải là bình phương. Nối mỗi bình phương $x$ khác 0 với cả bốn số $5x, 6x, 8x, 9x$, và nối mỗi số $x$ không phải là bình phương với cả bốn số $2x, 5x, 7x, 9x$. Mỗi điểm có năm đỉnh kề. Đây là đồ thị gồm các đỉnh và các cạnh của một khối hai mươi mặt đều. Ánh xạ $r$ giữ nguyên đồ thị. Ánh xạ $t$ cũng vậy: chẳng hạn, các đỉnh kề $1, 3, 4, 5, 9$ của $\infty$ đi tới $\infty, 6, 8, 9, 5$, và đó là các đỉnh kề của $1$. Một phép kiểm thử của chương này kiểm tra cả 30 cạnh.
 
 Một phần tử của $H_\infty$ biến tập các đỉnh kề của $\infty$ thành chính nó. Điểm $0$ là điểm duy nhất khác $\infty$ không kề với $\infty$ và không có đỉnh kề chung với $\infty$. Vậy $H_\infty$ giữ cố định $0$. Theo @eq:pslq-stabilizers, $G_{0,\infty}$ có cấp 5, nên $|H_\infty| = 5$ và $|H| = 12 \cdot 5 = 60$. Chỉ số của $H$ là $660/60 = 11$.
 

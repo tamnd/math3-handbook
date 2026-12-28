@@ -1,7 +1,7 @@
 ---
 title: "Các tự đẳng cấu"
 source: content/A15-finite-group-theory/08-projective-special-linear/08-pslq-automorphisms.md
-source_hash: "561888fc"
+source_hash: "9f31b451"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $$ {#eq:pslq-out-two}
 $$
 U_{\sigma(gx)} = \alpha(gU_xg^{-1}) = \alpha(g)U_{\sigma(x)}\alpha(g)^{-1} = U_{\alpha(g)\sigma(x)} .
 $$
-Do đó $\sigma g = \alpha(g)\sigma$ như các hoán vị, tức là $\alpha(g) = \sigma g\sigma^{-1}$. Nếu $\sigma'$ có cùng tính chất, thì $\rho = \sigma^{-1}\sigma'$ giao hoán với mọi phần tử của $G$. Vậy với mỗi $x$, $\rho$ gửi điểm bất động duy nhất của $U_x$ tới chính nó, và $\rho = 1$. Do đó $\sigma$ là duy nhất.
+Do đó, xem như các hoán vị, $\sigma g = \alpha(g)\sigma$, tức là $\alpha(g) = \sigma g\sigma^{-1}$. Nếu $\sigma'$ có cùng tính chất, thì $\rho = \sigma^{-1}\sigma'$ giao hoán với mọi phần tử của $G$. Vậy với mỗi $x$, $\rho$ gửi điểm bất động duy nhất của $U_x$ tới chính nó, và $\rho = 1$. Do đó $\sigma$ là duy nhất.
 
 Vậy $\operatorname{Aut}(G)$ đẳng cấu với nhóm $\mathcal{N}$ gồm các hoán vị của $X$ chuẩn hóa $G$. Nhóm $\mathcal{N}$ chứa $\mathrm{PGL}_2(q)$. Nó cũng chứa $\varphi$, vì $\varphi$ biến các bình phương thành các bình phương.
 
@@ -57,7 +57,7 @@ c = \Bigl(\frac{c + 1}{2}\Bigr)^2 - \Bigl(\frac{c - 1}{2}\Bigr)^2
 $$ {#eq:pslq-difference-squares}
 là một hiệu của hai bình phương, và Bước 3 lại cho $\tau(cx) = \tau(c)\tau(x)$. Vậy $\tau$ là một tự đẳng cấu của trường $\mathbb{F}_q$. Theo @prop:pslq-finite-field, nó là một lũy thừa của $\varphi$.
 
-*Bước 5: nhóm thương.* Ta đã chứng minh $\mathcal{N} = \mathrm{P}\Gamma\mathrm{L}_2(q)$. Các tự đẳng cấu trong tương ứng với $G$. Cho $\zeta$ sinh ra $\mathbb{F}_q^\times$, và cho $\delta(x) = \zeta x$. Nhóm thương $\mathrm{PGL}_2(q)/G$ có cấp $d$ và được sinh bởi $\delta$. Ta có $\varphi\delta\varphi^{-1}(x) = \zeta^px$, và $\zeta^p/\zeta = \zeta^{p-1}$ là một bình phương: với $p = 2$, mỗi phần tử đều là một bình phương. Vậy $\delta$ và $\varphi$ giao hoán modulo $G$. Vì không có lũy thừa nào khác 1 của $\varphi$ nằm trong $\mathrm{PGL}_2(q)$, nhóm thương $\mathcal{N}/G$ là tích trực tiếp của các nhóm sinh bởi $\delta$ và $\varphi$.
+*Bước 5: nhóm thương.* Ta đã chứng minh $\mathcal{N} = \mathrm{P}\Gamma\mathrm{L}_2(q)$. Các tự đẳng cấu trong tương ứng với $G$. Cho $\zeta$ sinh ra $\mathbb{F}_q^\times$, và cho $\delta(x) = \zeta x$. Nhóm thương $\mathrm{PGL}_2(q)/G$ có cấp $d$ và được sinh bởi $\delta$. Ta có $\varphi\delta\varphi^{-1}(x) = \zeta^px$, và $\zeta^p/\zeta = \zeta^{p-1}$ là một bình phương: với $p$ lẻ, số mũ $p - 1$ chẵn, và với $p = 2$, mỗi phần tử đều là một bình phương. Vậy $\delta$ và $\varphi$ giao hoán modulo $G$. Vì không có lũy thừa nào khác 1 của $\varphi$ nằm trong $\mathrm{PGL}_2(q)$, nhóm thương $\mathcal{N}/G$ là tích trực tiếp của các nhóm sinh bởi $\delta$ và $\varphi$.
 :::
 
 Chứng minh này đúng với mỗi $q$, kể cả với các nhóm giải được ứng với $q = 2$ và $3$. Với $q = 5$, nó cho $\operatorname{Aut}(A_5) \cong \mathrm{PGL}_2(5)$, một nhóm cấp 120. Theo @thm:gfit-aut-symmetric, đó là $S_5$.
@@ -66,10 +66,10 @@ Chứng minh này đúng với mỗi $q$, kể cả với các nhóm giải đư
 Cho $q = 9$, nên $d = f = 2$ và $G = \mathrm{PSL}_2(9) \cong A_6$. Nhóm tự đẳng cấu $\mathrm{P}\Gamma\mathrm{L}_2(9)$ có 1440 phần tử, và $\mathrm{P}\Gamma\mathrm{L}_2(9)/G \cong \mathbb{Z}/2 \times \mathbb{Z}/2$. Vậy có đúng ba nhóm cấp 720 nằm giữa $G$ và $\mathrm{P}\Gamma\mathrm{L}_2(9)$, xem @fig:pslq-automorphisms:
 
 1. $\mathrm{PGL}_2(9)$ chứa $x \mapsto \zeta x$, trong đó $\zeta = 1 + i$ không phải là một bình phương.
-2. Nhóm thứ hai chứa $x \mapsto x^3$. Nó là $S_6$. Thật vậy, $S_6$ tác động trung thành lên mười cách chia đôi trong chứng minh của @thm:pslq-isomorphisms, và ở đó $(a_1\, a_2)$ tác động như $r + si \mapsto -r + si = -(r + si)^3$. Vì $-1 = i^2$ là một bình phương, ánh xạ này nằm trong tích của $G$ với $x \mapsto x^3$.
+2. Nhóm thứ hai chứa $x \mapsto x^3$. Nó là $S_6$. Thật vậy, $S_6$ tác động trung thành lên mười cách chia đôi trong chứng minh của @thm:pslq-isomorphisms, và ở đó $(a_1\, a_2)$ tác động như $r + si \mapsto -r + si = -(r + si)^3$. Vì $-1 = i^2$ là một bình phương, ánh xạ này nằm trong lớp kề của $G$ chứa $x \mapsto x^3$.
 3. Nhóm thứ ba chứa $x \mapsto \zeta x^3$. Nó được gọi là $M_{10}$.
 
-Vậy các nhóm của @ex:gfit-a6 đã trở nên cụ thể. Trong @exr:pslq-m10, ta chứng minh rằng không có hai nhóm nào trong số đó đẳng cấu. Tự đẳng cấu $x \mapsto \zeta x$ của $A_6$ không đến từ $S_6$. Đây là tự đẳng cấu ngoại lệ của @thm:gfit-s6, nhìn trên đường thẳng xạ ảnh.
+Vậy các nhóm của @ex:gfit-a6 đã trở nên cụ thể. Trong @exr:pslq-m10, ta chứng minh rằng không có hai nhóm nào trong số đó đẳng cấu với nhau. Tự đẳng cấu $x \mapsto \zeta x$ của $A_6$ không đến từ $S_6$. Đây là tự đẳng cấu ngoại lệ của @thm:gfit-s6, nhìn trên đường thẳng xạ ảnh.
 :::
 
 ::: figure fig:pslq-automorphisms {fig=a15-pslq-automorphisms width=0.8}

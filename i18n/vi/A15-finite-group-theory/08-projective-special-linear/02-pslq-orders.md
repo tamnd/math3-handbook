@@ -1,7 +1,7 @@
 ---
 title: "Trường hữu hạn và cấp của các nhóm"
 source: content/A15-finite-group-theory/08-projective-special-linear/02-pslq-orders.md
-source_hash: "7dbeb853"
+source_hash: "a928a15e"
 translator: agent
 reviewed_by: ""
 ---

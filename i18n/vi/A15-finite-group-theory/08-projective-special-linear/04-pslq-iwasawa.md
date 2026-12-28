@@ -26,7 +26,7 @@ Ta chứng minh rằng $NA$ chứa mọi nhóm con liên hợp của $A$. Viết
 Một nhóm con chuẩn tắc khác 1 của $G/K$ là ảnh của một nhóm con chuẩn tắc $N \ge K$ của $G$ với $N \ne K$, nên $N = G$. Do đó $G/K$ là nhóm đơn nếu nó khác 1. Một nhóm thương của một nhóm hoàn hảo là nhóm hoàn hảo, và một nhóm hoàn hảo khác 1 thì không abel.
 :::
 
-Bổ đề này là một cỗ máy: ta đưa vào ba điều kiện có thể tính được, và nhận ra một phát biểu về mọi nhóm con chuẩn tắc. Nó rất hợp với các nhóm như $\mathrm{SL}_n(q)$. Khi đó $x$ là một điểm của không gian xạ ảnh, và $A$ gồm các phép co dịch có tâm là điểm này.
+Bổ đề này là một cỗ máy: ta đưa vào ba điều kiện có thể tính được, và thu được một phát biểu về mọi nhóm con chuẩn tắc. Nó rất hợp với các nhóm như $\mathrm{SL}_n(q)$. Khi đó $x$ là một điểm của không gian xạ ảnh, và $A$ gồm các phép co dịch có tâm là điểm này.
 
 ::: theorem thm:pslq-simple (Tính đơn) {lean="none: Mathlib có trường hợp hạng hai trên các trường có ít nhất bốn phần tử"}
 Cho $n \ge 3$, hoặc cho $n = 2$ và $q \ge 4$.

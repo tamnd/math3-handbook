@@ -14,7 +14,7 @@ Jordan trình bày các nhóm tuyến tính trên trường $\mathbb{F}_p$ trong
 
 Khoảng năm 1899, Schottenfels chứng minh rằng có hai nhóm đơn cấp 20160 không đẳng cấu với nhau [@schottenfels1899]. Trong hai bài báo năm 1955, Artin so sánh cấp của các nhóm đơn đã biết khi ấy [@artin1955; @artin1955b]. Các đẳng cấu và các tự đẳng cấu của các nhóm $\mathrm{PSL}_n$ trên mọi trường do Schreier và van der Waerden tìm ra năm 1928 [@schreierwaerden1928]. Phân tích trong Mục 8.5 mang tên Bruhat, người nghiên cứu nó cho các nhóm Lie năm 1956 [@bruhat1956].
 
-Chúng tôi chưa đọc hết các công trình này. Cho chương này, chúng tôi chỉ mở lá thư [@galois1846] và cuốn sách [@dickson1901]. Những điều chúng tôi nói về các công trình khác dựa vào các bản ghi thư viện, các bài điểm sách báo, và những gì các tác giả khác viết về chúng.
+Chúng tôi chưa đọc hết các công trình này. Để viết chương này, chúng tôi chỉ mở lá thư [@galois1846] và cuốn sách [@dickson1901]. Những điều chúng tôi nói về các công trình khác dựa vào các bản ghi trong danh mục thư viện, các bài điểm sách và điểm bài báo, và những gì các tác giả khác viết về chúng.
 
 ## Đi tiếp từ đây
 

@@ -89,7 +89,7 @@ Xét ba nhóm cấp 720 trong @ex:pslq-ten-points.
 
 1. Chứng minh rằng $\mathrm{PGL}_2(9)$ có các phần tử cấp 10.
 2. Chứng minh rằng $M_{10}$ không có phần tử cấp 2 nào nằm ngoài $\mathrm{PSL}_2(9)$.
-3. Chứng minh rằng không có hai nhóm nào trong ba nhóm này đẳng cấu.
+3. Chứng minh rằng không có hai nhóm nào trong ba nhóm này đẳng cấu với nhau.
 :::
 
 ::: exercise exr:pslq-subgroups-seven {level=3}

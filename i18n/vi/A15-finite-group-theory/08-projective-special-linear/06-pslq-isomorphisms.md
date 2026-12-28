@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm nhỏ đẳng cấu với nhau"
 source: content/A15-finite-group-theory/08-projective-special-linear/06-pslq-isomorphisms.md
-source_hash: "20f79ee7"
+source_hash: "d7633f9f"
 translator: agent
 reviewed_by: ""
 ---

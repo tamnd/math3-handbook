@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A15-finite-group-theory/08-projective-special-linear/solutions.md
-source_hash: "4ac1073d"
+source_hash: "c92c20d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,7 +118,7 @@ Nếu $q$ chẵn, mỗi phần tử là một bình phương, và có một lớ
 1. Nếu $g - 1$ lũy linh, thì $(g - 1)^4 = g^4 - 1 = 0$, nên cấp của $g$ chia hết 4. Ngược lại, nếu $g^4 = 1$, thì $(g - 1)^4 = 0$. Vậy các phần tử lũy đơn là các phần tử cấp 1, 2 và 4. Theo @ex:pslq-gl3, có $1 + 21 + 42 = 64$ phần tử như thế.
 2. Các 2-nhóm con Sylow là các nhóm con liên hợp của $U = B$. Theo @exr:pslq-sylow-count, chúng tương ứng với 21 cờ, và $g$ nằm trong nhóm của một cờ khi và chỉ khi $g$ giữ cố định cờ này. Đặt $N = g - 1$. Một cờ là một cặp $V_1 \subset W$ gồm một điểm và một mặt phẳng.
 
-    *Cấp 4.* Lúc này $N^2 \ne 0$, nên $N$ có hạng 2, và hạt nhân của nó có số chiều 1. Vectơ khác không của một điểm bất động nằm trong $\ker N$, nên có đúng một điểm bất động. Nếu $W$ là một mặt phẳng được $g$ giữ cố định, thì $g$ tác động lên $\mathbb{F}_2^3/W$, một không gian có một vectơ khác không, như phép đồng nhất. Vậy ảnh của $N$ nằm trong $W$, và vì cả hai có số chiều 2 nên chúng bằng nhau. Vậy $g$ giữ cố định nhiều nhất một cờ. Nó giữ cố định ít nhất một cờ, vì nó nằm trong một 2-nhóm con Sylow nào đó.
+    *Cấp 4.* Lúc này $N^2 \ne 0$, nên $N$ có hạng 2, và hạt nhân của nó có số chiều 1. Vectơ khác không của một điểm bất động nằm trong $\ker N$, nên có đúng một điểm bất động. Nếu $W$ là một mặt phẳng được $g$ giữ cố định, thì $g$ tác động như phép đồng nhất lên $\mathbb{F}_2^3/W$, một không gian chỉ có một vectơ khác không. Vậy ảnh của $N$ nằm trong $W$, và vì cả hai có số chiều 2 nên chúng bằng nhau. Vậy $g$ giữ cố định nhiều nhất một cờ. Nó giữ cố định ít nhất một cờ, vì nó nằm trong một 2-nhóm con Sylow nào đó.
 
     *Cấp 2.* Lúc này $g(v) = v + f(v)a$. Các điểm bất động là ba vectơ trong $\ker f$. Các mặt phẳng được $g$ giữ cố định là các mặt phẳng chứa $a$, và có ba mặt phẳng như thế. Điểm $\langle a \rangle$ nằm trong cả ba mặt phẳng. Một điểm bất động khác $\langle b \rangle$ chỉ nằm trong một mặt phẳng trong số đó, là $\langle a, b \rangle = \ker f$. Vậy có $3 + 1 + 1 = 5$ cờ.
 
@@ -187,12 +187,12 @@ Vậy $H$ nằm trong nhóm con ổn định $G_W$ của một mặt phẳng ho�
 
 *Các lớp trong trường hợp 2.* Các nhóm con của $S_4$ có các kiểu $1$, $\mathbb{Z}/2$, $\mathbb{Z}/3$, $\mathbb{Z}/4$, $V_4$, $S_3$, $D_4$, $A_4$, $S_4$. Ta xét lần lượt từng kiểu.
 
-1. Có một nhóm con tầm thường. 21 phép đối hợp là các phép co dịch, và chúng liên hợp với nhau theo @thm:pslq-perfect. Vậy có một lớp gồm 21 nhóm $\mathbb{Z}/2$.
+1. Có một nhóm con tầm thường. Cả 21 phép đối hợp đều là các phép co dịch, và chúng liên hợp với nhau theo @thm:pslq-perfect. Vậy có một lớp gồm 21 nhóm $\mathbb{Z}/2$.
 2. Các nhóm $\mathbb{Z}/3$ là các 3-nhóm con Sylow. Chúng liên hợp với nhau, và có $56/2 = 28$ nhóm. Vậy mỗi chuẩn hóa tử có cấp $168/28 = 6$. Một nhóm con $S_3$ nằm trong chuẩn hóa tử của nhóm con cấp 3 của nó, nên nó bằng chuẩn hóa tử này. Các nhóm $G_W \cong S_4$ chứa những nhóm con như thế, nên cả 28 chuẩn hóa tử đều là các nhóm $S_3$. Do đó có một lớp gồm 28 nhóm $S_3$.
 3. Một phần tử $g$ cấp 4 được cho bởi một cơ sở $v, Nv, N^2v$ với $N = g - 1$, xem @ex:pslq-gl3. Với hai cơ sở bất kỳ, có một phần tử của $G$ gửi cơ sở này tới cơ sở kia. Vậy 42 phần tử cấp 4 liên hợp với nhau, và có một lớp gồm $42/2 = 21$ nhóm $\mathbb{Z}/4$.
 4. Các nhóm $D_4$ là các 2-nhóm con Sylow. Có một lớp gồm 21 nhóm.
 5. Mỗi nhóm $V_4$ nằm trong một 2-nhóm con Sylow, nên sai khác phép liên hợp, nó nằm trong $U$. Nhóm $U \cong D_4$ có hai nhóm con $V_4$. Một nhóm gồm 1 và các phép co dịch có tâm $V_1$, nhóm kia gồm 1 và các phép co dịch có trục $V_2$. Nhóm thứ nhất chỉ giữ cố định một vectơ khác không, còn nhóm thứ hai giữ cố định ba vectơ khác không của $V_2$. Vậy chúng không liên hợp với nhau. Loại thứ nhất ứng với 7 vectơ và loại thứ hai ứng với 7 mặt phẳng. Vậy có hai lớp, mỗi lớp gồm 7 nhóm.
-6. Cho $H$ là một nhóm con $A_4$ hoặc $S_4$, và cho $V_4 \le H$ là nhóm con chuẩn tắc cấp 4 của nó. Khi đó $H$ giữ cố định vectơ hoặc mặt phẳng ứng với $V_4$. Vậy $H$ nằm trong $G_v$ hoặc $G_W$, một nhóm $S_4$. Nó là chính nhóm này hoặc là nhóm con $A_4$ duy nhất của nhóm này. Vậy có hai lớp gồm 7 nhóm $S_4$ và hai lớp gồm 7 nhóm $A_4$.
+6. Cho $H$ là một nhóm con $A_4$ hoặc $S_4$, và cho $V_4 \le H$ là nhóm con chuẩn tắc cấp 4 của nó. Khi đó $H$ giữ cố định vectơ hoặc mặt phẳng ứng với $V_4$. Vậy $H$ nằm trong $G_v$ hoặc $G_W$, một nhóm $S_4$. Nó là chính nhóm này hoặc là nhóm con $A_4$ duy nhất của nhóm này. Vậy có hai lớp nhóm $S_4$ và hai lớp nhóm $A_4$, mỗi lớp gồm 7 nhóm.
 
 | kiểu | $1$ | $\mathbb{Z}/2$ | $\mathbb{Z}/3$ | $\mathbb{Z}/4$ | $V_4$ | $S_3$ | $\mathbb{Z}/7$ | $D_4$ | $A_4$ | cấp 21 | $S_4$ | $G$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -203,7 +203,7 @@ Có 15 lớp và 179 nhóm con. Một chương trình của chương này tìm �
 :::
 
 ::: solution exr:pslq-generating
-1. Nếu $g' = kgk^{-1}$, thì $(g, h) \mapsto (g', khk^{-1})$ là một song ánh giữa các cặp sinh ra nhóm bắt đầu bằng $g$ và các cặp như thế bắt đầu bằng $g'$. Vậy ta lấy một $g$ từ mỗi lớp, đếm các $h$, rồi nhân với cỡ của lớp. Theo cùng cách ấy, tâm hóa tử của $g$ tác động lên các phần tử $h$. Vậy ta chỉ thử một $h$ từ mỗi quỹ đạo của nó, rồi nhân với độ dài của quỹ đạo.
+1. Nếu $g' = kgk^{-1}$, thì $(g, h) \mapsto (g', khk^{-1})$ là một song ánh từ tập các cặp sinh ra nhóm mà phần tử thứ nhất là $g$ đến tập các cặp sinh ra nhóm mà phần tử thứ nhất là $g'$. Vậy ta lấy một $g$ từ mỗi lớp, đếm các $h$, rồi nhân với cỡ của lớp. Theo cùng cách ấy, tâm hóa tử của $g$ tác động lên các phần tử $h$. Vậy ta chỉ thử một $h$ từ mỗi quỹ đạo của nó, rồi nhân với độ dài của quỹ đạo.
 
     | $p$ | 2 | 3 | 5 | 7 | 11 | 13 |
     | --- | --- | --- | --- | --- | --- | --- |

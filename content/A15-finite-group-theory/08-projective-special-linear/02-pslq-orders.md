@@ -24,7 +24,7 @@ For 2, $\varphi$ is a homomorphism by @prop:idom-frobenius-hom. It is injective,
 Because of part 1 we write $\mathbb{F}_q$ for the field with $q$ elements.
 
 ::: example ex:pslq-nine (The field with nine elements)
-In $\mathbb{F}_3$ the number $-1 = 2$ is not a square. So $x^2 + 1$ is irreducible, and $\mathbb{F}_9 = \{r + si : r, s \in \mathbb{F}_3\}$ with $i^2 = -1$. The powers of $1 + i$ are $1 + i,\ 2i,\ 1 + 2i,\ 2,\ 2 + 2i,\ i,\ 2 + i,\ 1$. So $1 + i$ generates $\mathbb{F}_9^\times$. The four squares are $1, 2, i, 2i$. The only automorphism other than the identity is $\varphi(r + si) = (r + si)^3 = r - si$, since $i^3 = -i$.
+In $\mathbb{F}_3$ the number $-1 = 2$ is not a square. So $x^2 + 1$ is irreducible, and $\mathbb{F}_9 = \{r + si : r, s \in \mathbb{F}_3\}$ with $i^2 = -1$. The powers of $1 + i$ are $1 + i,\ 2i,\ 1 + 2i,\ 2,\ 2 + 2i,\ i,\ 2 + i,\ 1$. So $1 + i$ generates $\mathbb{F}_9^\times$. The four nonzero squares are $1, 2, i, 2i$. The only automorphism other than the identity is $\varphi(r + si) = (r + si)^3 = r - si$, since $i^3 = -i$.
 :::
 
 ## The groups
