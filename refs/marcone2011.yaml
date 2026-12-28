@@ -1,0 +1,14 @@
+key: marcone2011
+type: article
+authors: [Alberto Marcone, Antonio Montalbán]
+title: The Veblen functions for computability theorists
+journal: The Journal of Symbolic Logic
+volume: 76
+issue: 2
+year: 2011
+pages: 575-602
+doi: 10.2178/jsl/1305810765
+arxiv: "0910.5442"
+url: https://arxiv.org/abs/0910.5442
+open: true
+note: Computes from an order a falling sequence that gives the jump, for the power of omega, for the epsilon numbers and for the functions of Veblen. The statements that these operations keep well-orders are equivalent to known theories.

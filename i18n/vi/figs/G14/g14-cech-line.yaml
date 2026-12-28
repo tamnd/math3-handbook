@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-cech-line.py in Vietnamese.
+alt:
+  g14-cech-line: "Ba cặp hàng chấm trên các số mũ từ -6 đến 5, với m = 2, m = -1 và m = -4. Trong mỗi cặp, hàng trên được tô đậm khi e lớn hơn hoặc bằng 0, hàng dưới được tô đậm khi e nhỏ hơn hoặc bằng m. Với m = 2, các cột 0, 1 và 2 được tô đậm trong cả hai hàng. Với m = -1, mỗi cột được tô đậm trong đúng một hàng. Với m = -4, các cột -3, -2 và -1 để trống. Ba chấm nhỏ ở hai đầu của mỗi hàng cho thấy hàng đó còn tiếp tục."

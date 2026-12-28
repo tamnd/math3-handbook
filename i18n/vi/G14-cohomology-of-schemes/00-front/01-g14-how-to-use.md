@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G14-cohomology-of-schemes/00-front/01-g14-how-to-use.md
-source_hash: "7119e2c2"
+source_hash: "ef816dc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ Phần IV, các Chương từ 10 đến 13, có hai chủ đề. Các Chương 1
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các định nghĩa và chứng minh trong những mục của nó dùng, và chương trình của @fig:g14-chapter-graph kiểm tra điều này theo từng mục. Mọi mục đều có thể dùng các ký hiệu của Mục 1.2. Một số mục cũng nêu tên một kết quả ngoài lộ trình để so sánh. Không chứng minh nào cần đến kết quả đó. Mục đầu tiên của mỗi chương là câu hỏi mở đầu của chương, và mục này ngắn, nên bạn hãy đọc cả mục đó.
 
 - Cột mốc: các Mục từ 1.2 đến 1.7, từ 2.2 đến 2.8, từ 3.2 đến 3.4, 4.2 và từ 4.4 đến 4.6. Sau đó đọc các Mục từ 5.2 đến 5.7, 6.2, 6.3, 7.2 và 7.3.
-- Lược đồ afin và đối đồng điều Čech: các Mục 1.2, 1.3, 1.7 và từ 2.2 đến 2.7.
+- Lược đồ afin và đối đồng điều Čech: các Mục từ 1.2 đến 1.4, 1.7 và từ 2.2 đến 2.7.
 - Đường cong: các Mục từ 1.2 đến 1.7, từ 2.2 đến 2.8, từ 3.2 đến 3.4, 4.2 và từ 4.4 đến 4.6. Sau đó đọc các Mục từ 5.2 đến 5.8 và từ 6.2 đến 6.7.
 - Mặt và cận Weil: các Mục từ 1.2 đến 1.7, từ 2.2 đến 2.8, từ 3.2 đến 3.4, 4.2 và từ 4.4 đến 4.6. Sau đó đọc các Mục từ 5.2 đến 5.7, 6.2, 6.3 và từ 7.2 đến 7.8.
 - Các họ: các Mục từ 1.2 đến 1.7, từ 2.2 đến 2.8, 3.2, 4.2, 4.5, 4.6 và từ 8.2 đến 8.8.

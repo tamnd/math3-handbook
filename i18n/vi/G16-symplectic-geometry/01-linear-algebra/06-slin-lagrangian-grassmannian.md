@@ -1,7 +1,7 @@
 ---
 title: "Không gian các không gian con Lagrange"
 source: content/G16-symplectic-geometry/01-linear-algebra/06-slin-lagrangian-grassmannian.md
-source_hash: "3b435b46"
+source_hash: "a96019d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Với $u \in U(n)$ ta có $\Pi_{uL} = u\,\Pi_L\,u^{-1}$. Vậy tập này là qu
 
 Nếu $L \cap i\mathbb{R}^n = 0$, thì $L$ chiếu đẳng cấu lên $\mathbb{R}^n$, và $L = L_A$ với một $A$ đối xứng. Cho $\Pi_{11}$ là khối phía trên bên trái của $\Pi_L$, và $\Pi_{21}$ là khối phía dưới bên trái. Với $L = L_A$, chúng là $(1 + A^2)^{-1}$ và $A(1 + A^2)^{-1}$. Vậy $A = \Pi_{21}\Pi_{11}^{-1}$, và $A \mapsto \Pi_{L_A}$ trơn với ánh xạ ngược trơn.
 
-Ảnh là tập mọi $\Pi_L$ mà $\Pi_{11}$ khả nghịch, một tập con mở. Thật vậy, cho $\Pi_{11}x = 0$ với $x \ne 0$. Khi đó $|\Pi_L(x, 0)|^2 = \langle \Pi_L(x, 0), (x, 0) \rangle = 0$, nên $(x, 0)$ trực giao với $L$ và nằm trong $J_0L$. Khi đó $(0, x) = J_0(x, 0)$ nằm trong $L$, và $L \cap i\mathbb{R}^n \ne 0$. Vậy tập mọi $\Pi_L$ là một đa tạp con nhúng ở gần $\Pi_{\mathbb{R}^n}$, có số chiều của không gian các ma trận đối xứng $n \times n$. Các ánh xạ $\Pi \mapsto u\,\Pi\,u^{-1}$ mang điều này đến mọi điểm khác. Bây giờ @thm:lgp-homogeneous đồng nhất quỹ đạo với $U(n)/O(n)$.
+Ảnh là tập mọi $\Pi_L$ mà $\Pi_{11}$ khả nghịch, một tập con mở. Thật vậy, cho $\Pi_{11}x = 0$ với $x \ne 0$. Khi đó $|\Pi_L(x, 0)|^2 = \langle \Pi_L(x, 0), (x, 0) \rangle = 0$, nên $(x, 0)$ trực giao với $L$ và nằm trong $J_0L$. Khi đó $(0, x) = J_0(x, 0)$ nằm trong $L$, và $L \cap i\mathbb{R}^n \ne 0$. Vậy tập mọi $\Pi_L$ là một đa tạp con nhúng ở gần $\Pi_{\mathbb{R}^n}$, có số chiều của không gian các ma trận đối xứng $n \times n$. Các ánh xạ $\Pi \mapsto u\,\Pi\,u^{-1}$ mang điều này đến mọi điểm khác. Bây giờ @thm:lgp-homogeneous đồng nhất quỹ đạo với $U(n)/O(n)$; G4 chỉ phác thảo chứng minh của định lý đó.
 :::
 
 ## Bình phương của định thức

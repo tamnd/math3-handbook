@@ -45,11 +45,12 @@ The book is for students in the first or second year of a graduate program who h
 You do not need to know anything about integral equations. You need these parts of earlier books.
 
 - From N7: Chapters 2 and 3 on Hilbert spaces and bounded operators, Chapter 5 on uniform bounds and bounded inverses, and Chapter 8 on the spectrum. Sections 9.2 to 9.8 are on compact operators and the index. Sections 10.2 to 10.7 are on the spectral theorem and singular values, and Sections 11.2 to 11.4 on Banach algebras.
-- From N8: Sections 1.3 to 1.6, 2.5 and 3.3 on Fourier series, and Sections 5.2, 5.3 and 5.6 on the Fourier transform. Also Sections 6.3 and 6.6 on Plancherel's theorem and the Hilbert transform.
+- From N8: Sections 1.3 to 1.7, 2.4 to 2.6, 3.2 and 3.3 on Fourier series, and Sections 5.2, 5.3 and 5.6 on the Fourier transform. Also Sections 6.3 and 6.6 on Plancherel's theorem and the Hilbert transform.
 - From N5: Sections 3.6 and 3.7 on winding numbers, Chapter 4 on Cauchy's formula, and Chapters 5 to 7 on residues and the argument principle. Sections 8.2 to 8.4 are on harmonic functions. Sections 11.5 to 11.7 on entire functions are needed in Chapters 2 and 10, and Section 12.5 on the gamma and beta functions in Chapters 1 and 4.
-- From N2: Section 3.4 on curvature, Section 12.6 on the angle and the winding number, and Chapter 13 on Green's theorem.
+- From N2: Section 3.4 on curvature, Sections 8.3 and 8.5 on inverse and implicit functions, Section 12.6 on the angle and the winding number, and Chapter 13 on Green's theorem.
 - From N3: Chapter 8 on contractions, where the first integral equation is solved. Also Chapter 10 on the Arzelà-Ascoli theorem and Chapter 14 on approximation by polynomials. Lebesgue's integral is used on almost every page, as N7 uses it.
 - From A2: Section 9.1 on the triangular form of a matrix.
+- From N1: Sections 13.5 and 13.6 on the trapezoid rule and Simpson's rule, with the expansion of the error. Only Chapter 12 needs them.
 
 Take the test @sec:n24-are-you-ready first. It takes about 75 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 
@@ -121,7 +122,7 @@ Part III, Chapters 6 to 8, has kernels with a singularity like $\frac{1}{\tau - 
 
 Part IV, Chapters 9 to 11, has convolutions on a half-line and their matrices. Chapter 9 solves them with a factorization. Chapter 10 is on the matrices of Toeplitz and their determinants, with both limit theorems of Szegő. Chapter 11 proves the theorem of Gohberg and Krein, and it finds the earlier counts again as cases of it.
 
-Part V is Chapter 12. It makes programs from the theory, and it proves how fast their errors fall. The last method of the book adds the potentials of $N$ charges at all their places in a time that grows like $N$, and not like $N^2$.
+Part V is Chapter 12. It makes programs from the theory, and it proves how fast their errors fall. Its fast multipole method adds the potentials of $N$ charges at all their places in a time that grows like $N$, and not like $N^2$.
 
 ## Reading paths
 

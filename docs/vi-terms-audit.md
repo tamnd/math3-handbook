@@ -6039,7 +6039,7 @@ Terms that the plan homes, by chapter:
 | 11 | symplectic capacity; Gromov width; Hofer-Zehnder capacity | dung lượng symplectic; bề rộng Gromov; dung lượng Hofer-Zehnder |
 | 11 | symplectic homeomorphism; Hofer norm; Hofer metric | phép đồng phôi symplectic; chuẩn Hofer; mêtric Hofer |
 | 11 | displacement energy; symplectic folding; symplectic staircase | năng lượng dời; phép gấp symplectic; cầu thang symplectic |
-| 12 | Arnold conjecture; generating function quadratic at infinity | giả thuyết Arnold; hàm sinh toàn phương tại vô cực |
+| 12 | Arnold conjecture; generating function quadratic at infinity | giả thuyết Arnold; hàm sinh toàn phương ở vô cực |
 | 12 | cup length; nondegenerate fixed point; discrete Hamiltonian path | độ dài cup; điểm bất động không suy biến; đường Hamilton rời rạc, which has no link with the đường đi Hamilton of D3 |
 
 Words that the chapters added:
@@ -6094,6 +6094,10 @@ Words that the chapters added:
 | 11 | to displace a set (move it off itself); suspension; wrap | dời một tập khỏi chính nó; phép treo; phép cuốn |
 | 11 | polar body; support function; billiard path | vật đối cực; hàm tựa; đường bi-a |
 | 11 | Lagrangian product; Fibonacci staircase; preprint | tích Lagrange; cầu thang Fibonacci; bản thảo |
+| 12 | small map; discrete action; broken path | ánh xạ nhỏ; tác dụng rời rạc; đường gãy |
+| 12 | displacement; contractible fixed point; relative cup product | độ dịch chuyển; điểm bất động co rút được; tích cup tương đối |
+| 12 | Morse function; index of a field; standard map | hàm Morse; chỉ số của trường; ánh xạ chuẩn |
+| 12 | torsion; refereed; claim; integer shift | phần xoắn; bình duyệt; tuyên bố; phép dịch nguyên |
 
 Volumes named in the front and back matter: G36 Lý thuyết Floer; C43 Cơ học thiên thể; X5 Đối xứng gương; G15 Hình học phức; G39 Hình học nhiệt đới; G21 Lý thuyết gauge; G12 Nhóm Lie; G18 Tôpô số chiều thấp; G26 Hình học lồi; G42 Hình học lồi tiệm cận; C14 Cơ học lượng tử; N16 Lý thuyết ergodic.
 
@@ -6817,7 +6821,7 @@ Terms that the plan homes, by chapter:
 | 10 | second-order arithmetic; recursive comprehension; arithmetical comprehension | số học bậc hai; tiên đề nội hàm đệ quy; tiên đề nội hàm số học |
 | 10 | ω-model; Turing ideal; weak König's lemma; low set; low basis theorem; reverse mathematics | ω-mô hình; iđêan Turing; bổ đề König yếu; tập bậc thấp; định lý cơ sở bậc thấp; toán học đảo ngược |
 | 11 | Veblen function; Γ₀; well-ordering principle for an ordinal function | hàm Veblen; Γ₀; nguyên lý thứ tự tốt cho một hàm số thứ tự |
-| 11 | ramified analysis; predicativity; well-quasi-order; Kruskal's tree theorem | giải tích phân tầng; tính vị từ; tựa thứ tự tốt; định lý cây Kruskal |
+| 11 | ramified analysis; predicativity; well-quasi-order; Higman's lemma; Kruskal's tree theorem | giải tích phân tầng; tính vị từ; tựa thứ tự tốt; bổ đề Higman; định lý cây Kruskal |
 | 12 | inductive definition; theory of one inductive definition; accessible part | định nghĩa quy nạp; lý thuyết một định nghĩa quy nạp; phần đạt tới được |
 | 12 | ordinal collapsing function; Bachmann-Howard ordinal; Π¹₁ comprehension | hàm thu gọn số thứ tự; số thứ tự Bachmann-Howard; tiên đề nội hàm Π¹₁ |
 
@@ -6875,6 +6879,7 @@ Terms that the plan homes, by chapter:
 | 5 | two elements are fused in G; the group P controls fusion | hai phần tử fusion với nhau trong G; nhóm P kiểm soát fusion |
 | 5 | Alperin's fusion theorem; strongly p-embedded subgroup; essential subgroup | định lý fusion Alperin; nhóm con p-nhúng mạnh; nhóm con cốt yếu |
 | 5 | p-local subgroup; p-nilpotent group; fusion system | nhóm con p-địa phương; nhóm p-lũy linh; hệ fusion |
+| 5 | exotic fusion system; saturated; fully normalized subgroup; restriction of a map | hệ fusion lạ; bão hòa; nhóm con được chuẩn hóa đầy đủ; thu hẹp của một ánh xạ |
 | 6 | theorem of Frobenius and Wielandt; fixed-point-free automorphism; near-field | định lý Frobenius-Wielandt; tự đẳng cấu không có điểm bất động; gần trường |
 | 6 | trivial intersection subgroup; exceptional characters; odd order theorem | nhóm con giao tầm thường; các đặc trưng ngoại lệ; định lý cấp lẻ |
 | 7 | p-core; Fitting subgroup; subnormal subgroup; solvable radical | p-lõi; nhóm con Fitting; nhóm con á chuẩn tắc; căn giải được |

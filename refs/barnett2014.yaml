@@ -1,0 +1,13 @@
+key: barnett2014
+type: article
+authors: [Alex H. Barnett]
+title: "Evaluation of layer potentials close to the boundary for Laplace and Helmholtz problems on analytic planar domains"
+journal: SIAM Journal on Scientific Computing
+volume: 36
+number: 2
+year: 2014
+pages: A427-A451
+doi: 10.1137/120900253
+url: https://arxiv.org/abs/1310.5352
+open: true
+note: The error of equal steps near an analytic curve, and local expansions as a repair. A preprint is arXiv:1310.5352.

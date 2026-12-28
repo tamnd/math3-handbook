@@ -1,0 +1,9 @@
+title: "Đối đồng điều Čech"
+budget: 37
+concepts: [cech-cohomology, alternating-cochain, cech-complex-scheme, serre-affineness-criterion, flat-base-change, cup-product-sheaf]
+figures: [g14-cech-punctured, g14-cech-line, g14-cech-nerve, g14-cech-homotopy, g14-cech-criterion, g14-cech-doubled, g14-cech-base-change, g14-cech-kunneth]
+sources: [serre1955, grothendieck1961, grothendieck1961a, grothendieck1963, hartshorne1977, stacksproject2026, vakil2025, mathlib2026]
+source: content/G14-cohomology-of-schemes/02-cech-cohomology/chapter.yaml
+source_hash: "bfdc025b"
+translator: agent
+reviewed_by: ""
