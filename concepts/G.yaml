@@ -13895,6 +13895,105 @@
   home: G14/06-riemann-roch-curves/07-rrcv-canonical
   prerequisites: [canonical-curve]
 
+- id: intersection-number-surface
+  term:
+    en: intersection number on a surface
+    vi: số giao trên mặt
+  forms:
+    en: [intersection numbers on a surface]
+  home: G14/07-riemann-roch-surfaces/02-rrsf-intersection
+  prerequisites: [euler-characteristic-of-sheaf, invertible-sheaf]
+
+- id: self-intersection-number
+  term:
+    en: self-intersection number on a surface
+    vi: số tự giao của một ước trên mặt
+  forms:
+    en: [self-intersection numbers on a surface]
+  home: G14/07-riemann-roch-surfaces/02-rrsf-intersection
+  prerequisites: [intersection-number-surface]
+
+- id: riemann-roch-theorem-surfaces
+  term:
+    en: Riemann-Roch theorem for surfaces
+    vi: định lý Riemann-Roch cho mặt
+  home: G14/07-riemann-roch-surfaces/03-rrsf-riemann-roch
+  prerequisites: [intersection-number-surface, canonical-sheaf]
+
+- id: irregularity-of-surface
+  term:
+    en: irregularity
+    vi: độ bất thường
+  home: G14/07-riemann-roch-surfaces/03-rrsf-riemann-roch
+  prerequisites: [euler-characteristic-of-sheaf]
+
+- id: geometric-genus-surface
+  term:
+    en: geometric genus of a surface
+    vi: giống hình học của mặt
+  home: G14/07-riemann-roch-surfaces/03-rrsf-riemann-roch
+  prerequisites: [canonical-sheaf, arithmetic-genus]
+
+- id: numerical-equivalence
+  term:
+    en: numerical equivalence
+    vi: tương đương số
+  home: G14/07-riemann-roch-surfaces/06-rrsf-index
+  prerequisites: [intersection-number-surface]
+
+- id: neron-severi-group
+  term:
+    en: Néron-Severi group
+    vi: nhóm Néron-Severi
+  forms:
+    en: [Néron-Severi groups]
+  home: G14/07-riemann-roch-surfaces/06-rrsf-index
+  prerequisites: [numerical-equivalence]
+
+- id: hodge-index-theorem
+  term:
+    en: Hodge index theorem
+    vi: định lý chỉ số Hodge
+  home: G14/07-riemann-roch-surfaces/06-rrsf-index
+  prerequisites: [riemann-roch-theorem-surfaces, numerical-equivalence, ample-sheaf]
+
+- id: nakai-moishezon-criterion
+  term:
+    en: Nakai-Moishezon criterion
+    vi: tiêu chuẩn Nakai-Moishezon
+  home: G14/07-riemann-roch-surfaces/07-rrsf-nakai-moishezon
+  prerequisites: [riemann-roch-theorem-surfaces, ample-sheaf]
+
+- id: castelnuovo-severi-inequality
+  term:
+    en: Castelnuovo-Severi inequality
+    vi: bất đẳng thức Castelnuovo-Severi
+  home: G14/07-riemann-roch-surfaces/08-rrsf-weil
+  prerequisites: [hodge-index-theorem]
+
+- id: weil-bound-curves
+  term:
+    en: Weil bound for curves
+    vi: cận Weil cho đường cong
+  home: G14/07-riemann-roch-surfaces/08-rrsf-weil
+  prerequisites: [castelnuovo-severi-inequality]
+
+- id: ruled-surface-algebraic
+  term:
+    en: geometrically ruled surface
+    vi: mặt kẻ hình học
+  forms:
+    en: [geometrically ruled surfaces]
+  home: G14/07-riemann-roch-surfaces/09-rrsf-invariants
+  prerequisites: [projective-bundle]
+
+- id: noether-formula
+  term:
+    en: Noether's formula
+    vi: công thức Noether
+  home: G14/07-riemann-roch-surfaces/09-rrsf-invariants
+  prerequisites: [riemann-roch-theorem-surfaces, irregularity-of-surface, geometric-genus-surface]
+
 - id: semicontinuity-theorem
   term:
     en: semicontinuity theorem
@@ -13959,3 +14058,63 @@
     vi: [các phân tích Stein]
   home: G14/08-base-change/08-cohb-connectedness
   prerequisites: [zariski-connectedness-theorem, finite-morphism-schemes]
+
+- id: hilbert-polynomial-of-sheaf
+  term:
+    en: Hilbert polynomial of a coherent sheaf
+    vi: đa thức Hilbert của bó mạch lạc
+  forms:
+    en: [Hilbert polynomials of coherent sheaves]
+    vi: [các đa thức Hilbert của bó mạch lạc]
+  home: G14/09-hilbert-polynomials/02-hpol-polynomial
+  prerequisites: [hilbert-polynomial, euler-characteristic-of-sheaf]
+
+- id: numerical-polynomial
+  term:
+    en: numerical polynomial
+    vi: đa thức nhận giá trị nguyên
+  forms:
+    en: [numerical polynomials]
+    vi: [các đa thức nhận giá trị nguyên]
+  home: G14/09-hilbert-polynomials/02-hpol-polynomial
+  prerequisites: [polynomial]
+
+- id: snapper-polynomial
+  term:
+    en: Snapper polynomial
+    vi: đa thức Snapper
+  forms:
+    en: [Snapper polynomials]
+    vi: [các đa thức Snapper]
+  home: G14/09-hilbert-polynomials/03-hpol-snapper
+  prerequisites: [hilbert-polynomial-of-sheaf]
+
+- id: intersection-number-line-bundles
+  term:
+    en: intersection number of line bundles
+    vi: số giao của các phân thớ đường
+  forms:
+    en: [intersection numbers of line bundles]
+    vi: [các số giao của các phân thớ đường]
+  home: G14/09-hilbert-polynomials/03-hpol-snapper
+  prerequisites: [snapper-polynomial]
+
+- id: groebner-degeneration
+  term:
+    en: Gröbner degeneration
+    vi: suy biến Gröbner
+  forms:
+    en: [Gröbner degenerations]
+    vi: [các suy biến Gröbner]
+  home: G14/09-hilbert-polynomials/05-hpol-initial
+  prerequisites: [initial-ideal, flat-limit]
+
+- id: gotzmann-number
+  term:
+    en: Gotzmann number
+    vi: số Gotzmann
+  forms:
+    en: [Gotzmann numbers]
+    vi: [các số Gotzmann]
+  home: G14/09-hilbert-polynomials/06-hpol-bounds
+  prerequisites: [hilbert-polynomial-of-sheaf, castelnuovo-mumford-regularity]
