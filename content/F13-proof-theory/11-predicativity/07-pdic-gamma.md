@@ -47,7 +47,9 @@ In the first step above, take the two uses of the theorem at the end of @ex:pdic
 
 ## The systems of Feferman and Schütte
 
-A person writes finite proofs. For an ordinal $\alpha$, given by a code, there is a theory $\mathsf{RA}_{\alpha}$ with variables $X^{\beta}$ for $\beta \le \alpha$. Here the index is the level itself, so $\beta = 0$ is allowed too. The axioms say that the sets of each level are closed under certain definitions. They do not say that there are no other sets. Now call an ordinal *predicatively provable* if it comes from 0 by the following rule. Let $\alpha$ be predicatively provable, and let $\mathsf{RA}_{\alpha}$ prove for a computable linear order that each nonempty set $X^0$ has a first member. Then the type of this order is predicatively provable. This is the rule of Kreisel, as Feferman states it [@feferman2005].
+A person writes finite proofs. For an ordinal $\alpha$, given by a code, there is a theory $\mathsf{RA}_{\alpha}$ with variables $X^{\beta}$ for $\beta \le \alpha$. Here $\beta = 0$ is allowed too. The axioms say that the sets of each kind are closed under certain definitions. In the smallest model $X^{\beta}$ stands for the sets of levels below $\beta$, as in @sec:pdic-ramified, and there is no set $X^0$. But the axioms also hold for larger collections. So what is proved for $X^0$ can be used for the sets of each level that one comes to accept.
+
+Now call an ordinal *predicatively provable* if it comes from 0 by the following rule. Let $\alpha$ be predicatively provable, and let $\mathsf{RA}_{\alpha}$ prove for a computable linear order that each nonempty set $X^0$ has a first member. Then the type of this order is predicatively provable. This is the rule of Kreisel, as Feferman states it [@feferman2005].
 
 ::: theorem thm:pdic-gamma-lower (Feferman and Schütte: the exact limit) {lean="none: stated without proof"}
 The first ordinal that is not predicatively provable is $\Gamma_0$.
