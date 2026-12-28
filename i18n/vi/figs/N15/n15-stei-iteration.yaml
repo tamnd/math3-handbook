@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-stei-iteration.py in Vietnamese.
+'circle': 'đường tròn'
+'rectangles': 'các hình chữ nhật'
+alt:
+  n15-stei-iteration: "Một đồ thị với k = 0, 1, 2, 3 trên trục hoành và sai số từ 10 mũ trừ 10 đến 1 trên trục tung theo thang lôgarit. Các chấm đặc ứng với đường tròn và các vòng tròn nhỏ ứng với các hình chữ nhật đi xuống, và mỗi bước đi xuống dài khoảng gấp đôi bước trước đó. Tại k = 3, sai số khoảng 10 mũ trừ 8 đối với đường tròn và khoảng 10 mũ trừ 10 đối với các hình chữ nhật."

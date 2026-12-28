@@ -1,0 +1,9 @@
+title: "Định lý thác triển Ohsawa-Takegoshi"
+budget: 40
+concepts: [ohsawa-takegoshi-theorem, logarithmic-capacity-point, suita-conjecture, lelong-number, demailly-approximation, siu-semicontinuity-theorem, multiplier-ideal-sheaf]
+figures: [n15-otex-problem, n15-otex-green, n15-otex-functions, n15-otex-cutoff, n15-otex-suita, n15-otex-approximation, n15-otex-lelong, n15-otex-cusp, n15-otex-slices]
+sources: [berndtsson2006, berndtsson2009, berndtssonlempert2016, blocki2013, blocki2014, blocki2014a, demailly2012, guanzhou2015, guanzhou2015a, hiep2014, mathlib2026, nadel1990, ohsawatakegoshi1987, prekopa1973, siu1974, skoda1972a, suita1972]
+source: content/N15-several-complex-variables/12-ohsawa-takegoshi/chapter.yaml
+source_hash: "c251b8d0"
+translator: agent
+reviewed_by: ""

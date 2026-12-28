@@ -1,7 +1,7 @@
 ---
 title: "Các lượng từ có cận độ dài"
 source: content/D14-computational-complexity/04-polynomial-hierarchy/02-phie-levels.md
-source_hash: "2d8c4196"
+source_hash: "72ba02d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Mức $k$ cho phép $k$ lượng từ luân phiên. Với các từ có độ d�
 ::: definition def:phie-hierarchy (Hệ phân cấp đa thức) {lean="none: Mathlib chưa có các lớp thời gian"}
 Cho $k \geq 1$. Một tập $A$ thuộc $\Sigma_k^p$ nếu có một đa thức $q$ và một tập $D \in \mathrm{P}$ sao cho với mọi từ $x$
 $$ x \in A \iff \exists y_1 \, \forall y_2 \, \exists y_3 \cdots \mathsf{Q} y_k \; \langle x, y_1 y_2 \cdots y_k \rangle \in D . $$ {#eq:phie-sigma}
-Ở đây mỗi $y_i$ chạy qua các từ có độ dài $q(|x|)$, còn $k$ lượng từ luân phiên nhau, và $\mathsf{Q}$ là $\exists$ với $k$ lẻ và là $\forall$ với $k$ chẵn. Tập $D$ là *phần lõi*. Một tập thuộc $\Pi_k^p$ nếu tập đó có cùng dạng, nhưng các lượng từ bắt đầu bằng $\forall$. Ta đặt $\Sigma_0^p = \Pi_0^p = \mathrm{P}$. [[polynomial-hierarchy|**Hệ phân cấp đa thức**]] là lớp $\mathrm{PH} = \bigcup_{k \geq 0} \Sigma_k^p$.
+Ở đây mỗi $y_i$ chạy qua các từ có độ dài $q(|x|)$, còn $k$ lượng từ luân phiên nhau, và $\mathsf{Q}$ là $\exists$ với $k$ lẻ và là $\forall$ với $k$ chẵn. Tập $D$ là *phần lõi*. Một tập thuộc $\Pi_k^p$ nếu tập đó có cùng dạng, nhưng các lượng từ bắt đầu bằng $\forall$. Ta đặt $\Sigma_0^p = \Pi_0^p = \mathrm{P}$. **Hệ phân cấp đa thức** là lớp $\mathrm{PH} = \bigcup_{k \geq 0} \Sigma_k^p$.
 :::
 
 Theo @def:npc-verifier, $\Sigma_1^p = \mathrm{NP}$ (@exr:phie-sigma-one). Vì $\neg \exists$ là $\forall \neg$, một tập thuộc $\Pi_k^p$ khi và chỉ khi phần bù của tập đó thuộc $\Sigma_k^p$. Vậy $\Pi_1^p = \mathrm{coNP}$. Câu hỏi 4 của @sec:phie-opening thuộc $\Pi_2^p$: từ $y_1$ là mạch $D$, được chèn thêm ký hiệu cho tới một độ dài chỉ phụ thuộc vào $|x|$, và $y_2$ là đầu vào $a$.

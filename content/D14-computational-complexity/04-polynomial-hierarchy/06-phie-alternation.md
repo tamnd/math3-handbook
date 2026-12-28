@@ -17,7 +17,7 @@ The machine *accepts* $x$ if its start configuration is in $\mathcal{A}$. It *us
 $$ \mathrm{AP} = \bigcup_{k \geq 1} \mathrm{ATIME}(n^k) , \qquad \mathrm{AL} = \mathrm{ASPACE}(\log n) , \qquad \mathrm{APSPACE} = \bigcup_{k \geq 1} \mathrm{ASPACE}(n^k) . $$
 :::
 
-This is the [[alternating-turing-machine|**alternating Turing machine**]] (@chandrakozenstockmeyer1981). The least set exists: it is the intersection of all sets with the three properties. If all states are existential, the machine accepts exactly if some path ends in $q_{\mathrm{acc}}$. If all paths halt, the runs on $x$ form a finite tree, and $\mathcal{A}$ is computed from the leaves up.
+This is the **alternating Turing machine** (@chandrakozenstockmeyer1981). The least set exists: it is the intersection of all sets with the three properties. If all states are existential, the machine accepts exactly if some path ends in $q_{\mathrm{acc}}$. If all paths halt, the runs on $x$ form a finite tree, and $\mathcal{A}$ is computed from the leaves up.
 
 ::: example ex:phie-mod-three (Ones divisible by 3 in logarithmic space)
 Let $A$ be the set of words in which the number of ones is divisible by $3$. An alternating machine works with *claims* $(i, j, r)$: "the letters $x_i \cdots x_{j-1}$ contain $r$ ones, modulo $3$". It starts with the claim $(1, n + 1, 0)$. For a claim with $j \leq i + 1$ it reads the letter $x_i$, or no letter if $j = i$, and it accepts if the claim is right. Otherwise let $h = \lfloor (i + j)/2 \rfloor$. In an existential state the machine guesses $r_1 \in \{0, 1, 2\}$, and in a universal state it chooses one of the claims $(i, h, r_1)$ and $(h, j, r - r_1 \bmod 3)$.

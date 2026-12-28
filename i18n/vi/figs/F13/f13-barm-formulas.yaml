@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-barm-formulas.py in Vietnamese.
+'formulas': 'công thức'
+'sets': 'tập'
+'define': 'định nghĩa'
+alt:
+  f13-barm-formulas: "Hai sơ đồ cùng dạng đứng cạnh nhau, với tiêu đề “công thức” ở bên trái và “tập” ở bên phải. Mỗi sơ đồ có một hộp ở hàng thấp nhất, hai hộp ở mỗi hàng trong hai hàng phía trên, và các dấu chấm ở trên cùng. Bên trái: Sigma b 0, cũng là Pi b 0, rồi Sigma b 1 và Pi b 1, rồi Sigma b 2 và Pi b 2. Bên phải: P, rồi NP và coNP, rồi Sigma p 2 và Pi p 2. Các đoạn thẳng đi lên từ mỗi hộp đến cả hai hộp của hàng tiếp theo. Trong mỗi hàng, một mũi tên đậm với chữ “định nghĩa” đi từ sơ đồ bên trái sang sơ đồ bên phải."

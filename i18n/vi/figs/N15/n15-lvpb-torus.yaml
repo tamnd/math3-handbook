@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-lvpb-torus.py in Vietnamese.
+'(a)~the torus': '(a)~hình xuyến'
+'(b)~two of the curves': '(b)~hai trong các đường cong'
+alt:
+  n15-lvpb-torus: "Hai hình. Bên trái: một hình vuông với các trục theta và t từ 0 đến 2 pi. Hai đường thẳng đứng nét đứt tại 2 pi/3 và 4 pi/3 cắt hình vuông thành ba dải. Dải ở giữa được tô và có n = 1, hai dải kia có n = 0. Trên mỗi đường nét đứt có một điểm được đánh dấu, ở thấp trên đường thứ nhất và ở cao trên đường thứ hai. Bên phải: hai đường tròn bằng nhau và điểm 0. Một đường tròn không đi vòng quanh điểm 0 và cách điểm này một khoảng, còn đường tròn kia đi vòng quanh điểm này."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.79pt" height="151.25pt" viewBox="0 0 295.79 151.25">
 <!-- figure d14-inap-constant from figs/D14/d14-inap-constant.py, function constant; fig:inap-constant -->
-<metadata id="m3-figure">{"name": "d14-inap-constant", "source": "figs/D14/d14-inap-constant.py", "function": "constant", "labels": ["fig:inap-constant"], "sha256": "ded99301d359af291960ca42083aaad0d20256ba0504224fcfee27bf498f2204", "alt": "A curve over the angles from 60 to 180 degrees. The vertical axis goes from 0.8 to 1.35. The curve falls from 1.33 at 60 degrees to 1 at 90 degrees, reaches its least value 0.878567 at 133.56 degrees, and rises to 1 at 180 degrees. A point marks the minimum, and a dashed line goes through it. A second point at 144 degrees, only a little higher, has the label 0.88446."}</metadata>
+<metadata id="m3-figure">{"name": "d14-inap-constant", "source": "figs/D14/d14-inap-constant.py", "function": "constant", "labels": ["fig:inap-constant"], "sha256": "e1ff0941c66b6f1df896ca89501c086543593a3e6e2b875fb60ea3c04333072c", "alt": "A curve over the angles from 60 to 180 degrees. The vertical axis goes from 0.8 to 1.35. The curve falls from 1.33 at 60 degrees to 1 at 90 degrees, reaches its least value 0.878567 at 133.56 degrees, and rises to 1 at 180 degrees. A point marks the minimum. A horizontal dashed line goes through it, and a vertical dashed line joins it to the horizontal axis. A second point at 144 degrees, only a little higher, has the label 0.88446."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

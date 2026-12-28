@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.46pt" height="85.8pt" viewBox="0 0 358.46 85.8">
 <!-- figure f8-mcat-few-types from figs/F8/f8-mcat-few-types.py, function few_types; fig:mcat-few-types -->
-<metadata id="m3-figure">{"name": "f8-mcat-few-types", "source": "figs/F8/f8-mcat-few-types.py", "function": "few_types", "labels": ["fig:mcat-few-types"], "sha256": "cc65ceee497b9781433759df90b0ac3764b461b4866dc2620e1699b93e1b5955", "alt": "Fourteen points in a row, the elements of a part of a well-order. Three of them are filled and named x_0, x_1, x_2: they are the elements of X. Above the row stands the tuple j with three entries: the first between x_0 and x_1, the second equal to x_1, the third after x_2. Below the row stands the tuple j' with entries in the same gaps."}</metadata>
+<metadata id="m3-figure">{"name": "f8-mcat-few-types", "source": "figs/F8/f8-mcat-few-types.py", "function": "few_types", "labels": ["fig:mcat-few-types"], "sha256": "d2be0b178236fafa25955e9ca38fa103f9ba51bd539094701fb142ffe20c1729", "alt": "Fourteen points in a row, the elements of a part of a well-order. Three of them are filled and named x_0, x_1, x_2: they are the elements of X. Above the row stands the tuple j with three entries: the first between x_0 and x_1, the second equal to x_1, the third after x_2. Below the row stands the tuple j' with entries in the same places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

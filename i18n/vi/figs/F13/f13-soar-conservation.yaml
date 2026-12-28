@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-soar-conservation.py in Vietnamese.
+'true numbers': 'số chuẩn'
+'strange numbers': 'số không chuẩn'
+'no formula': '{\footnotesize không có công thức}'
+alt:
+  f13-soar-conservation: "Ở hàng trên cùng, các số của một mô hình đứng trên một đường thẳng. Bên trái là các số chuẩn từ 0 đến 6, sau đó là các dấu chấm. Bên phải, sau một khoảng trống, là các số không chuẩn từ c trừ 3 đến c cộng 3 với các dấu chấm ở hai phía, trong đó c là số chẵn, và chỉ c trừ 2, c và c cộng 2 được ghi ra. Bên dưới là ba hàng, mỗi hàng có một công thức ở bên trái, và số c là tham số của công thức thứ ba. Các số thỏa mãn công thức có chấm đậm, các số còn lại có chấm trắng nhỏ. Công thức x nhỏ hơn 5 cho năm số chuẩn. Công thức cho các số chẵn cho các số cách nhau hai đơn vị ở cả hai phía. Công thức x nhỏ hơn c cho mọi số chuẩn và các số không chuẩn nhỏ hơn c. Ở hàng cuối, bên dưới một đường nét đứt, mọi số chuẩn và chỉ các số chuẩn có dấu chéo, và ở bên trái có ghi “không có công thức”."

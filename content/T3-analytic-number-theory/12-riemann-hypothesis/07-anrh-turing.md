@@ -6,7 +6,7 @@ A program finds 649 sign changes of $Z(t)$ up to the height 1 000. How do we pro
 
 ## Gram points
 
-The function $\vartheta$ is increasing for $t \ge 7$. For $n \ge -1$ the [[gram-point|**Gram point**]] $g_n$ is the number $t \ge 7$ with $\vartheta(t) = \pi n$. Then $\zeta(\tfrac12 + i g_n) = (-1)^n Z(g_n)$. Gram observed in 1903 that this number is usually positive [@gram1903]. If it is positive at $g_n$ and $g_{n+1}$, there is a zero between them. The rule $(-1)^n Z(g_n) > 0$ is called *Gram's law*, but it first fails at $n = 126$.
+The function $\vartheta$ is increasing for $t \ge 7$. For $n \ge -1$ the **Gram point** $g_n$ is the number $t \ge 7$ with $\vartheta(t) = \pi n$. Then $\zeta(\tfrac12 + i g_n) = (-1)^n Z(g_n)$. Gram observed in 1903 that this number is usually positive [@gram1903]. If it is positive at $g_n$ and $g_{n+1}$, there is a zero between them. The rule $(-1)^n Z(g_n) > 0$ is called *Gram's law*, but it first fails at $n = 126$.
 
 | $n$ | 0 | 1 | 125 | 126 | 127 | 128 |
 | --- | --- | --- | --- | --- | --- | --- |

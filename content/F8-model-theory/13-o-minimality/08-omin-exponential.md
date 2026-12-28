@@ -52,7 +52,7 @@ Let $X \subseteq \mathbb{R}^n$ with $n \geq 1$ be definable in an o-minimal expa
 This is the theorem of Pila and Wilkie [@pilawilkie2006]. A proof with an appendix on o-minimal structures is in [@bhardwajvandendries2022].
 
 ::: example ex:omin-power-surface (An algebraic part)
-Let $X = \{(a, b, c) \in \mathbb{R}^3 : 1 < a, b < 2, \; c = a^b\}$, a definable set in $\mathbb{R}_{\mathrm{exp}}$. For each rational $q \in (1, 2)$ the curve of the points $(a, q, a^q)$ is semialgebraic and lies in $X^{\mathrm{alg}}$. By [@bhardwajvandendries2022, Introduction] these curves are all of $X^{\mathrm{alg}}$. So here $X \setminus X^{\mathrm{alg}}$ has no rational point at all, since $b$ is irrational on it.
+Let $X = \{(a, b, c) \in \mathbb{R}^3 : a, b \in (1, 2), \; c = a^b\}$, a definable set in $\mathbb{R}_{\mathrm{exp}}$. For each rational $q \in (1, 2)$ the curve of the points $(a, q, a^q)$ is semialgebraic and lies in $X^{\mathrm{alg}}$. By [@bhardwajvandendries2022, Introduction] these curves are all of $X^{\mathrm{alg}}$. So here $X \setminus X^{\mathrm{alg}}$ has no rational point at all, since $b$ is irrational on it.
 :::
 
 ## Families of subsets of the line

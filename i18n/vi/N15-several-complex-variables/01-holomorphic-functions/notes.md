@@ -16,7 +16,7 @@ Bài báo dài năm 1931 của Henri Cartan chứng minh định lý duy nhất 
 
 ## Đi tiếp từ đây
 
-Chương 2 nghiên cứu các miền chỉ phụ thuộc vào giá trị tuyệt đối của các tọa độ, và định lý đầu tiên sai với $n = 1$: một lỗ hổng có thể biến mất. Các Chương 5 và 6 giải phương trình $\bar\partial$. Chương 8 trở lại các tập không điểm và các ánh xạ đơn ánh. Chương 11 đo các miền bằng mêtric Bergman.
+Chương 2 nghiên cứu các miền chỉ phụ thuộc vào giá trị tuyệt đối của các tọa độ, và định lý đầu tiên sai với $n = 1$: một lỗ có thể biến mất. Các Chương 5 và 6 giải phương trình $\bar\partial$. Chương 8 trở lại các tập không điểm và các ánh xạ đơn ánh. Chương 11 đo các miền bằng mêtric Bergman.
 
 Nhóm tự đẳng cấu của một miền bị chặn thì nhỏ: một tự đẳng cấu được xác định bởi giá trị và đạo hàm của nó tại một điểm. Nhóm của $\mathbb{C}^2$ lớn hơn nhiều, xem @exr:hsev-shears. Jean-Pierre Rosay và Walter Rudin nghiên cứu các ánh xạ từ $\mathbb{C}^n$ vào chính nó [@rosayrudin1988].
 

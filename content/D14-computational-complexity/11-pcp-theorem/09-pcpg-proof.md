@@ -51,7 +51,7 @@ The following statements hold.
 The proof has four steps.
 
 1. Reduce $A$ to the colouring of graphs. A false claim then gives at least one violated edge.
-2. Apply the round of @thm:pcpg-round a logarithmic number of times. The gap doubles until it reaches $\gamma$.
+2. Apply the round of @thm:pcpg-round a logarithmic number of times. The gap at least doubles until it reaches $\gamma$.
 3. Each round multiplies the size by at most $K$, so the size stays polynomial.
 4. Translate the gap into a verifier with @thm:pcpg-equivalence.
 

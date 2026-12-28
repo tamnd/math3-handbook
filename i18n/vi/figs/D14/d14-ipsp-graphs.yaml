@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-ipsp-graphs.py in Vietnamese.
+'path': 'đường đi'
+'star': 'hình sao'
+'copy': 'bản sao'
+alt:
+  d14-ipsp-graphs: "Ba đồ thị, mỗi đồ thị có các đỉnh 1 ở phía dưới bên trái, 2 ở phía trên bên trái, 3 ở phía trên bên phải và 4 ở phía dưới bên phải của một hình vuông. Đồ thị thứ nhất có tên “đường đi” và các cạnh 1-2, 2-3 và 3-4. Đồ thị thứ hai có tên “hình sao” và các cạnh 1-2, 1-3 và 1-4. Đồ thị thứ ba có tên “bản sao” và các cạnh 3-1, 1-4 và 4-2. Các cạnh 3-1 và 4-2 của đồ thị này là hai đường chéo của hình vuông."

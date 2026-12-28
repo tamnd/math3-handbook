@@ -124,7 +124,7 @@ has degree at most $1$ in each variable, and $f = a$ on words. Put $g(x, y, z) =
 
 The sum is at most $n^3$. Take the smallest prime $p > \max(n^3, 36l)$. The prover sends the sum $c$, and the verifier rejects if $c > n^3$ or if $6$ does not divide $c$. So a false claim is false modulo $p$ too. By @thm:ipsp-sum-check the error is at most $2 \cdot \frac{3l \cdot 2}{p} \leq \frac13$, with the factor $2$ for points from coins.
 
-The prover adds up at most $n^3$ values of $g$ for each message. The verifier needs $g$ at one point $(r, r', r'')$. It computes the $3n$ numbers $\chi_u(r)$, $\chi_u(r')$, $\chi_u(r'')$ with $O(nl)$ operations, and then three sums over the $n^2$ pairs $u, v$.
+The prover sends each polynomial by its values at three points, and for this it adds up at most $\frac32 n^3$ values of $g$ for each message. The verifier needs $g$ at one point $(r, r', r'')$. It computes the $3n$ numbers $\chi_u(r)$, $\chi_u(r')$, $\chi_u(r'')$ with $O(nl)$ operations, and then three sums over the $n^2$ pairs $u, v$.
 :::
 
 ::: solution exr:ipsp-three-values

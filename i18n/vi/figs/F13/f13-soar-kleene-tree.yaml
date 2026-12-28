@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-soar-kleene-tree.py in Vietnamese.
+'level': 'mức'
+'nodes': 'số nút'
+'programs 0 and 2': 'chương trình 0, 2'
+'halted': 'đã dừng'
+'program 3': 'chương trình 3'
+alt:
+  f13-soar-kleene-tree: "Một cây mọc lên phía trên, với các mức từ 0 đến 7 ở bên trái và số nút của mỗi mức ở bên phải: 1, 2, 4, 2, 4, 8, 16, 16. Các nút màu đậm có nút ở trên chúng trên mức 7, còn các nút màu trắng với các đường màu xám là ngõ cụt. Một nút của mức 1 và hai nút của mức 2 là ngõ cụt. Từ mức 3 trở đi, cây có hai nửa giống nhau. Trong mỗi nửa, nhánh bên trái đi lên đến mức 6 rồi dừng ở đó, còn nhánh bên phải đạt tới mức 7. Một ghi chú ở mức 3 nói rằng các chương trình 0 và 2 đã dừng, và một ghi chú ở mức 7 nói rằng chương trình 3 đã dừng."

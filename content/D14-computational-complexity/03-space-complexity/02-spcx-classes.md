@@ -7,7 +7,7 @@ A machine of @def:tihi-machine reads its input on a tape of its own. So we can c
 ::: definition def:spcx-space (Space) {lean="none: Mathlib does not count the cells of such machines"}
 Let $S \colon \mathbb{N} \to \mathbb{N}$ be a function with $S(n) \geq 1$. A machine, with or without guesses, *uses space* $S$ if for each input of each length $n$ every path halts and visits at most $S(n)$ cells of the work tapes, all tapes together. The cells of the input tape do not count. If the machine has an output tape, its cells do not count either, because the machine cannot read them again.
 
-The [[space-class|**space class**]] $\mathrm{SPACE}(S)$ is the class of all sets that a deterministic machine decides in space $c \, S$ for a constant $c$. For nondeterministic machines the class is $\mathrm{NSPACE}(S)$.
+The **space class** $\mathrm{SPACE}(S)$ is the class of all sets that a deterministic machine decides in space $c \, S$ for a constant $c$. For nondeterministic machines the class is $\mathrm{NSPACE}(S)$.
 :::
 
 A nondeterministic machine accepts if at least one of its paths accepts (@def:tihi-ntime).
@@ -22,7 +22,7 @@ A second machine $R'$ keeps the number of zeros in binary. It adds $1$ for each 
 
 ## Configurations
 
-What does a machine know at one moment? All of it is in a *configuration*: the state, the contents of the work tapes, and the positions of all heads. The input is not a part of it, because it does not change. If the machine has an output tape, its content and its head are not a part either, because the machine cannot read them. For an input $x$, the configurations are the vertices of a directed graph, the [[configuration-graph|**graph of configurations**]] of the machine on $x$. An edge goes from $C$ to $D$ if one step leads from $C$ to $D$. A machine accepts $x$ exactly if this graph has a path from the start configuration to an accepting one. @fig:spcx-configurations shows a part of such a graph.
+What does a machine know at one moment? All of it is in a *configuration*: the state, the contents of the work tapes, and the positions of all heads. The input is not a part of it, because it does not change. If the machine has an output tape, its content and its head are not a part either, because the machine cannot read them. For an input $x$, the configurations are the vertices of a directed graph, the **graph of configurations** of the machine on $x$. An edge goes from $C$ to $D$ if one step leads from $C$ to $D$. A machine accepts $x$ exactly if this graph has a path from the start configuration to an accepting one. @fig:spcx-configurations shows a part of such a graph.
 
 ::: figure fig:spcx-configurations {fig=d14-spcx-configurations width=0.95}
 The graph of configurations of the machine $R$ of @ex:spcx-two-blocks on the input $0011$. Each box has the state, the position of the input head, and the work tape with a frame around the cell of its head. The last configuration accepts. The gray boxes are configurations that $R$ never reaches from its start.
@@ -52,7 +52,7 @@ For $S(n) \geq \log n$ the factor $n + 2$ is at most $2^{2 S(n) + 1}$, and then 
 To stop a machine in time, Chapter 1 used a clock. For space, the machine must know how many cells it may use.
 
 ::: definition def:spcx-constructible (Space-constructible function) {lean="none: Mathlib has no such bounds"}
-A function $S \colon \mathbb{N} \to \mathbb{N}$ with $S(n) \geq 1$ is a [[space-constructible-function|**space-constructible function**]] if some deterministic machine does the following on each input $x$. It writes the word $1^{S(|x|)}$ on its first work tape, visits at most $c \, S(|x|)$ cells for a constant $c$, and halts.
+A function $S \colon \mathbb{N} \to \mathbb{N}$ with $S(n) \geq 1$ is a **space-constructible function** if some deterministic machine does the following on each input $x$. It writes the word $1^{S(|x|)}$ on its first work tape, visits at most $c \, S(|x|)$ cells for a constant $c$, and halts.
 :::
 
 It is enough to compute $\operatorname{bin}(S(n))$ in space $O(S(n))$. Then the machine subtracts $1$ from this numeral until it is $0$, and it writes a $1$ each time. For example, a counter finds $\operatorname{bin}(n)$ with $\ell(n)$ digits while the machine reads the input. So $\ell(n)$ is space-constructible. The same holds for $n^k$, for $\ell(n)^k$ and for $\lceil \sqrt n \, \rceil$, with $1$ in place of $0$, since short computations with $\operatorname{bin}(n)$ give their numerals. We also call $\log n$ space-constructible and mean $\ell(n)$, which has the same order.
@@ -93,7 +93,7 @@ The list has at most $2^m$ entries of length $m + 1$. For each entry the machine
 :::
 
 ::: definition def:spcx-classes (The classes L, NL and PSPACE) {lean="none: Mathlib has no space classes"}
-The [[complexity-class-l|**class L**]] is $\mathrm{L} = \mathrm{SPACE}(\log n)$, and the [[complexity-class-nl|**class NL**]] is $\mathrm{NL} = \mathrm{NSPACE}(\log n)$. The [[complexity-class-pspace|**class PSPACE**]] is
+The **class L** is $\mathrm{L} = \mathrm{SPACE}(\log n)$, and the **class NL** is $\mathrm{NL} = \mathrm{NSPACE}(\log n)$. The **class PSPACE** is
 $$ \mathrm{PSPACE} = \bigcup_{k \geq 1} \mathrm{SPACE}(n^k) , \qquad \text{and} \quad \mathrm{NPSPACE} = \bigcup_{k \geq 1} \mathrm{NSPACE}(n^k) . $$
 :::
 

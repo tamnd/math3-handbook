@@ -7,9 +7,10 @@ T, D = 2.5, 0.75
 CUTS = [0.0, 0.9, 2.1, 3.5, L]
 assert CUTS[0] == 0 and CUTS[-1] == L and 0 < T - D and T + D < L
 
-ALT = ("Two panels, each with a rectangle that stands for the box, over an axis x from a to b. Left: a thick vertical "
-       "segment K_t at x = t, with a shaded strip on both sides of it. Right: the rectangle is cut by vertical "
-       "segments into four strips S_1 to S_4, every second one shaded. One of the cuts, K_{t_2}, is thick.")
+ALT = ("Two panels, each with a rectangle that stands for the box, over an axis x. Left: the axis has the marks "
+       "a, t and b. A thick vertical segment K_t stands at x = t, with a shaded strip on both sides of it. "
+       "Right: the axis has the marks t_0 to t_4. The rectangle is cut by vertical segments into four strips S_1 "
+       "to S_4, every second one shaded. One of the cuts, K_{t_2}, is thick.")
 
 
 @figure("n15-stei-slices", size=(FULL, 1.75), panels=2, alt=ALT)

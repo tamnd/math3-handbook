@@ -14,7 +14,7 @@ Năm 1955, Serre định nghĩa các bó môđun mạch lạc trên một bó v�
 
 ## Đi tiếp từ đây
 
-Chương 10 tính đối đồng điều của các bó mạch lạc và chứng minh rằng trên nhiều miền, đối đồng điều này bằng $0$. Chương đó dùng các giải thức của @sec:ochr-syzygies và các ảnh trực tiếp của @sec:ochr-finite. Chương 12 dùng các bó iđêan. G13 xây dựng lý thuyết các bó mạch lạc cho các lược đồ. Đối với các lược đồ Noether, các vành hàm trên các tập mở affin là các vành Noether, nên tính hữu hạn của chương này dễ đạt được hơn.
+Chương 10 tính đối đồng điều của các bó mạch lạc và chứng minh rằng trên nhiều miền, đối đồng điều này bằng $0$. Chương đó dùng các giải thức của @sec:ochr-syzygies và các ảnh trực tiếp của @sec:ochr-finite. Chương 12 dùng các bó iđêan. G13 xây dựng lý thuyết các bó mạch lạc cho các lược đồ. Đối với các lược đồ Noether, các vành hàm trên các tập mở afin là các vành Noether, nên tính hữu hạn của chương này dễ đạt được hơn.
 
 ## Sách khác
 

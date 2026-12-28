@@ -7,7 +7,7 @@ To compare problems inside $\mathrm{P}$, the reductions of D12 are too strong. A
 ::: definition def:spcx-log-reduction (Log-space reduction) {lean="none: Mathlib has no space classes"}
 A function $f \colon \{0, 1\}^* \to \{0, 1\}^*$ is *computable in logarithmic space* if a deterministic machine with an output tape computes it in space $O(\log n)$. A set $A$ *reduces to* $B$ *in logarithmic space*, written $A \le_{\ell} B$, if there is such an $f$ with
 $$ x \in A \iff f(x) \in B \qquad \text{for all } x . $$
-The function $f$ is a [[log-space-reduction|**log-space reduction**]]. A set $B$ is *NL-complete* if $B \in \mathrm{NL}$ and $A \le_{\ell} B$ for each $A \in \mathrm{NL}$.
+The function $f$ is a **log-space reduction**. A set $B$ is *NL-complete* if $B \in \mathrm{NL}$ and $A \le_{\ell} B$ for each $A \in \mathrm{NL}$.
 :::
 
 By @lem:spcx-configurations the machine for $f$ halts after a polynomial number of steps. So $|f(x)|$ is at most a polynomial in $|x|$, and $A \le_{\ell} B$ implies $A \le_p B$.
@@ -59,7 +59,7 @@ But a fixed number of passes from left to right adds nothing. $N$ can guess the 
 
 ## The path problem
 
-Let $G$ be a directed graph with the vertices $1, \dots, m$. We write it as a word by $1^m 0$ and then the $m^2$ entries of its table, where the entry for $(u, v)$ is $1$ if there is an edge from $u$ to $v$. The [[directed-path-problem|**path problem in a directed graph**]] is the set
+Let $G$ be a directed graph with the vertices $1, \dots, m$. We write it as a word by $1^m 0$ and then the $m^2$ entries of its table, where the entry for $(u, v)$ is $1$ if there is an edge from $u$ to $v$. The **path problem in a directed graph** is the set
 $$ \mathrm{PATH} = \{ \langle G, s, t \rangle : \text{there is a path from } s \text{ to } t \text{ in } G \} . $$
 
 ::: theorem thm:spcx-path-nl-complete (PATH is NL-complete) {lean="none: Mathlib has no space classes"}

@@ -10,7 +10,7 @@ where the blocks are disjoint lists of variables, every variable of $\varphi$ is
 Let $k \geq 1$. The set $\Sigma_k\mathrm{SAT}$ consists of the codes of the true formulas @eq:phie-blocks with $k$ blocks. Here $\varphi$ is in conjunctive normal form if the last quantifier $\mathsf{Q}$ is $\exists$, and in disjunctive normal form if $\mathsf{Q}$ is $\forall$. The set $\Pi_k\mathrm{SAT}$ is defined in the same way with the quantifiers starting with $\forall$, and with the same rule for the last quantifier.
 :::
 
-These are the problems of [[quantified-sat-level|**satisfiability with $k$ blocks of quantifiers**]]. A formula in disjunctive normal form is a disjunction of *terms*, and a term is a conjunction of literals. The code of a formula lists the blocks and then the clauses or terms, and a word that is not a code is in neither set. So $\Sigma_1\mathrm{SAT}$ is $\mathrm{SAT}$ with a different code.
+These are the problems of **satisfiability with $k$ blocks of quantifiers**. A formula in disjunctive normal form is a disjunction of *terms*, and a term is a conjunction of literals. The code of a formula lists the blocks and then the clauses or terms, and a word that is not a code is in neither set. So $\Sigma_1\mathrm{SAT}$ is $\mathrm{SAT}$ with a different code.
 
 ::: example ex:phie-exists-forall (A formula with two blocks)
 Take $\exists x \, \forall y \, (x \vee y)$. The last quantifier is $\forall$, and $x \vee y$ is in disjunctive normal form with the two terms $x$ and $y$. For $x = 1$ the term $x$ is true for both values of $y$. So the formula is true and its code is in $\Sigma_2\mathrm{SAT}$.

@@ -1,7 +1,7 @@
 ---
 title: "Hệ fusion"
 source: content/A15-finite-group-theory/05-fusion/08-fusn-systems.md
-source_hash: "796a9907"
+source_hash: "b090fc67"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Nhiều định lý đúng với các hệ bão hòa mà không cần một nhó
 
 Một hệ fusion bão hòa được gọi là *ngoại lai* nếu nó không phải là $\mathcal{F}_P(G)$ với bất kỳ nhóm hữu hạn $G$ nào có $P$ là $p$-nhóm con Sylow. Các hệ ngoại lai tồn tại. Ta phát biểu một số kết quả và không chứng minh kết quả nào.
 
-Năm 1974, Solomon nghiên cứu các nhóm có 2-nhóm con Sylow của nhóm Conway $\mathrm{Co}_3$. Có một kiểu fusion trông như có thể xảy ra, và ông chứng minh rằng không có nhóm hữu hạn nào có kiểu này [@solomon1974]. Năm 2002, Levi và Oliver xây dựng một hệ fusion bão hòa thuộc loại này cho mỗi lũy thừa $q$ của một số nguyên tố lẻ, trên một 2-nhóm con Sylow của $\mathrm{Spin}_7(q)$ [@levioliver2002]. Chúng được gọi là các hệ Benson-Solomon. Với $p = 7$, Ruiz và Viruel tìm ra ba hệ ngoại lai trên nhóm cấp $7^3$ có số mũ 7 [@ruizviruel2004].
+Năm 1974, Solomon nghiên cứu các nhóm có 2-nhóm con Sylow của nhóm Conway $\mathrm{Co}_3$. Có một kiểu fusion trông như có thể xảy ra, và ông chứng minh rằng không có nhóm hữu hạn nào có kiểu này [@solomon1974]. Năm 2002, Levi và Oliver xây dựng một hệ fusion bão hòa thuộc loại này cho mỗi lũy thừa $q$ của một số nguyên tố lẻ, trên một 2-nhóm con Sylow của $\mathrm{Spin}_7(q)$ [@levioliver2002]. Chúng được gọi là các hệ Benson-Solomon. Với $p = 7$, Ruiz và Viruel tìm ra ba hệ ngoại lai trên nhóm không abel cấp $7^3$ có số mũ 7 [@ruizviruel2004].
 
 Với $p$ lẻ, người ta biết nhiều họ. Với $p = 2$, các hệ Benson-Solomon là các hệ ngoại lai đơn duy nhất đã biết. Solomon phỏng đoán rằng không còn hệ nào khác, và một bài báo của Henke và Lynd từ năm 2022 cho bằng chứng ủng hộ điều đó [@henkelynd2022]. Một bản thảo ngày 8 tháng 12 năm 2026 của Burrell, Gautam, Lynd và van Beek tuyên bố điều sau đây. Trên các 2-nhóm có cấp không quá $2^{10}$, chỉ có một hệ ngoại lai, đó là hệ nhỏ nhất trong các hệ Benson-Solomon [@burrell2026].
 

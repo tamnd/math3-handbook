@@ -13522,3 +13522,54 @@
     vi: [các hàm sinh toàn phương ở vô cực, toàn phương ở vô cực]
   home: G16/12-generating-functions-arnold/04-genf-conley-zehnder
   prerequisites: [broken-hamiltonian-path, quadratic-form, critical-point-smooth-map]
+- id: extension-by-zero
+  term:
+    en: extension by zero
+    vi: thác triển bởi 0
+  forms:
+    en: [extensions by zero]
+    vi: [các thác triển bởi 0]
+  home: G14/01-sheaf-cohomology/02-shfc-modules
+  prerequisites: [sheaf-of-modules, stalk]
+- id: injective-sheaf-of-modules
+  term:
+    en: injective sheaf of modules
+    vi: bó môđun nội xạ
+  forms:
+    en: [injective sheaves of modules]
+    vi: [các bó môđun nội xạ]
+  home: G14/01-sheaf-cohomology/02-shfc-modules
+  prerequisites: [sheaf-of-modules, injective-object, skyscraper-sheaf]
+- id: discontinuous-sections
+  term:
+    en: sheaf of discontinuous sections
+    vi: bó các lát cắt không liên tục
+  forms:
+    en: [sheaves of discontinuous sections]
+    vi: [các bó các lát cắt không liên tục]
+  home: G14/01-sheaf-cohomology/04-shfc-noetherian
+  prerequisites: [stalk, flasque-sheaf]
+- id: grothendieck-vanishing-theorem
+  term:
+    en: "Grothendieck's vanishing theorem"
+    vi: định lý triệt tiêu Grothendieck
+  home: G14/01-sheaf-cohomology/05-shfc-vanishing
+  prerequisites: [sheaf-cohomology, noetherian-space, krull-dimension, extension-by-zero]
+- id: torsor-under-sheaf
+  term:
+    en: torsor under a sheaf of groups
+    vi: torsor dưới một bó nhóm
+  forms:
+    en: [torsors under a sheaf of groups]
+    vi: [các torsor dưới một bó nhóm]
+  home: G14/01-sheaf-cohomology/06-shfc-torsors
+  prerequisites: [sheaf-cohomology]
+- id: higher-direct-image
+  term:
+    en: higher direct image
+    vi: ảnh trực tiếp bậc cao
+  forms:
+    en: [higher direct images]
+    vi: [các ảnh trực tiếp bậc cao]
+  home: G14/01-sheaf-cohomology/07-shfc-direct-images
+  prerequisites: [direct-image-sheaf, derived-functor, sheaf-of-modules]

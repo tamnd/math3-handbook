@@ -1,7 +1,7 @@
 ---
 title: "Không gian lôgarit"
 source: content/D14-computational-complexity/03-space-complexity/03-spcx-log-space.md
-source_hash: "7fbe0594"
+source_hash: "d8249bf5"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: definition def:spcx-log-reduction (Phép quy dẫn không gian lôgarit) {lean="none: Mathlib chưa có các lớp không gian"}
 Ta nói một hàm $f \colon \{0, 1\}^* \to \{0, 1\}^*$ là *tính được trong không gian lôgarit* nếu một máy tất định có băng đầu ra tính hàm đó trong không gian $O(\log n)$. Ta nói một tập $A$ *quy dẫn được về* $B$ *trong không gian lôgarit*, viết là $A \le_{\ell} B$, nếu có một hàm $f$ như vậy với
 $$ x \in A \iff f(x) \in B \qquad \text{với mọi } x . $$
-Hàm $f$ là một [[log-space-reduction|**phép quy dẫn không gian lôgarit**]]. Một tập $B$ là *NL-đầy đủ* nếu $B \in \mathrm{NL}$ và $A \le_{\ell} B$ với mỗi $A \in \mathrm{NL}$.
+Hàm $f$ là một **phép quy dẫn không gian lôgarit**. Một tập $B$ là *NL-đầy đủ* nếu $B \in \mathrm{NL}$ và $A \le_{\ell} B$ với mỗi $A \in \mathrm{NL}$.
 :::
 
 Theo @lem:spcx-configurations, máy cho hàm $f$ dừng, và số bước không vượt quá một đa thức theo $|x|$. Vậy $|f(x)|$ không vượt quá một đa thức theo $|x|$, và từ $A \le_{\ell} B$ suy ra $A \le_p B$.
@@ -63,7 +63,7 @@ Nhưng nếu số lượt đọc từ trái sang phải là cố định thì ta
 
 ## Bài toán đường đi
 
-Cho $G$ là một đồ thị có hướng với các đỉnh $1, \dots, m$. Ta viết $G$ thành một từ gồm $1^m 0$ rồi $m^2$ phần tử của bảng của đồ thị, trong đó phần tử ứng với $(u, v)$ là $1$ nếu có một cạnh từ $u$ tới $v$. [[directed-path-problem|**Bài toán đường đi trong đồ thị có hướng**]] là tập
+Cho $G$ là một đồ thị có hướng với các đỉnh $1, \dots, m$. Ta viết $G$ thành một từ gồm $1^m 0$ rồi $m^2$ phần tử của bảng của đồ thị, trong đó phần tử ứng với $(u, v)$ là $1$ nếu có một cạnh từ $u$ tới $v$. **Bài toán đường đi trong đồ thị có hướng** là tập
 $$ \mathrm{PATH} = \{ \langle G, s, t \rangle : \text{có một đường đi từ } s \text{ tới } t \text{ trong } G \} . $$
 
 ::: theorem thm:spcx-path-nl-complete (PATH là NL-đầy đủ) {lean="none: Mathlib chưa có các lớp không gian"}

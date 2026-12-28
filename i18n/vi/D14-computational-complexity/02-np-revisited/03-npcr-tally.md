@@ -1,7 +1,7 @@
 ---
 title: "Tập đơn ký hiệu và thời gian hàm mũ"
 source: content/D14-computational-complexity/02-np-revisited/03-npcr-tally.md
-source_hash: "aea753af"
+source_hash: "d0da550a"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Những tập nào trong $\mathrm{NP}$ có ít từ? Trường hợp cực đoan là một tập có không quá một từ với mỗi độ dài.
 
 ::: definition def:npcr-tally (Tập đơn ký hiệu và tập thưa) {lean="none: chưa có trong Mathlib"}
-Một tập $U \subseteq \{0, 1\}^*$ là một [[tally-set|**tập đơn ký hiệu**]] (tally set) nếu mỗi từ của nó có dạng $1^m$. Một tập $S$ là một [[sparse-set|**tập thưa**]] nếu có một đa thức $p$ sao cho với mỗi $n$, tập $S$ có không quá $p(n)$ từ có độ dài không vượt quá $n$.
+Một tập $U \subseteq \{0, 1\}^*$ là một **tập đơn ký hiệu** (tally set) nếu mỗi từ của nó có dạng $1^m$. Một tập $S$ là một **tập thưa** nếu có một đa thức $p$ sao cho với mỗi $n$, tập $S$ có không quá $p(n)$ từ có độ dài không vượt quá $n$.
 :::
 
 Một tập đơn ký hiệu là một tập các số tự nhiên $m$, mỗi số được viết bằng $m$ nét gạch. Cách viết nhị phân của các số này ngắn hơn nhiều, chỉ có khoảng $\log m$ chữ số. Vậy thời gian đa thức với $1^m$ là thời gian hàm mũ với $\operatorname{bin}(m)$. Nhận xét này là của R. V. Book [@book1974].

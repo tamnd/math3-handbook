@@ -1,0 +1,10 @@
+# The labels of figs/F13/f13-dial-game.py in Vietnamese.
+'opponent': 'đối thủ'
+'you': 'bạn'
+'I claim $A$. My witness is $u$.': 'Tôi khẳng định $A$. Nhân chứng của tôi là $u$.'
+'Then $B$ holds, with the witness $V u$.': 'Vậy $B$ đúng, với nhân chứng $V u$.'
+'I attack $V u$ with the challenge $y$.': 'Tôi tấn công $V u$ bằng thách thức $y$.'
+'Then I attack your $u$ with $X u y$.': 'Vậy tôi tấn công $u$ của bạn bằng $X u y$.'
+'You win if $u$ fails at $X u y$ or $V u$ holds at $y$.': 'Bạn thắng nếu $u$ thất bại tại $X u y$ hoặc $V u$ đúng tại $y$.'
+alt:
+  f13-dial-game: "Hai cột, bên trái có tiêu đề “đối thủ”, bên phải có tiêu đề “bạn”, và bốn mũi tên giữa hai cột, từ trên xuống dưới. Mũi tên 1 đi từ đối thủ đến bạn, với u: tôi khẳng định A, nhân chứng của tôi là u. Mũi tên 2 đi ngược lại, với V u: vậy B đúng, với nhân chứng V u. Mũi tên 3 đi đến bạn, với y: tôi tấn công V u bằng thách thức y. Mũi tên 4 đi ngược lại, với X u y: vậy tôi tấn công u của bạn bằng X u y. Ở dưới cùng, một khung tô đậm có dòng chữ: bạn thắng nếu u thất bại tại X u y hoặc V u đúng tại y."

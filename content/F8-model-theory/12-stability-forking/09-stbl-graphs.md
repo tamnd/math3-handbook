@@ -34,7 +34,7 @@ have at least $\varepsilon \lvert A_s \rvert \geq \varepsilon^{i+1} \lvert A \rv
 :::
 
 ::: proposition prop:stbl-good-partition (Partition into good sets)
-Let $G$ have no tree of height $h \geq 1$, and let $0 < \varepsilon < \frac{1}{2}$ and $0 < \delta < 1$.
+Let $h \geq 1$, let $G$ have no tree of height $h$, and let $0 < \varepsilon < \frac{1}{2}$ and $0 < \delta < 1$.
 
 1. There are disjoint $\varepsilon$-good sets $A_1, \dots, A_m$ with $m \leq \delta^{-1} \varepsilon^{1 - h}$ such that fewer than $\delta \lvert V \rvert$ vertices lie in none of them, if $V$ is not empty.
 2. Let $A$ and $B$ be disjoint $\varepsilon$-good sets, and let $d$ be the number of the edges between $A$ and $B$, divided by $\lvert A \rvert \cdot \lvert B \rvert$. Then $d \leq 3 \varepsilon$ or $d \geq 1 - 3 \varepsilon$.

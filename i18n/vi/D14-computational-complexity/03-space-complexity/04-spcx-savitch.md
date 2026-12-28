@@ -1,7 +1,7 @@
 ---
 title: "Định lý Savitch"
 source: content/D14-computational-complexity/03-space-complexity/04-spcx-savitch.md
-source_hash: "785754d5"
+source_hash: "3c3f2745"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: theorem thm:spcx-savitch (Savitch) {lean="none: Mathlib chưa có các lớp không gian"}
 Cho $S$ là một hàm dựng được theo không gian với $S(n) \geq \log n$. Khi đó
 $$ \mathrm{NSPACE}(S) \subseteq \mathrm{SPACE}(S^2) . $$
-Đây là [[savitch-theorem|**định lý Savitch**]].
+Đây là **định lý Savitch**.
 :::
 
 Chứng minh chạy phương pháp mê cung trên đồ thị cấu hình. Đồ thị này quá lớn so với bộ nhớ, nhưng các cạnh của nó tính được.

@@ -15,14 +15,14 @@ Test it on the plane with $f = 1$ and $\varphi = \lvert z \rvert^2$. The solutio
 The theorem of Hörmander, with the solution of the Levi problem, is the milestone of the book. @fig:n15-chapter-graph shows the way to it and what follows.
 
 ::: figure fig:n15-chapter-graph {fig=n15-front-chapter-graph width=0.95}
-The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1 to 6 lead to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Often only a few sections of the earlier chapter are needed. For example, Chapter 12 needs Chapters 7 to 9 only for its Sections 12.7 and 12.8.
+The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1 to 6 lead to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Often only a few sections of the earlier chapter are needed. For example, Chapter 12 needs Chapters 6 to 9 only for its Sections 12.7 and 12.8.
 :::
 
 ## Why read it
 
 A complex manifold looks near each point like a piece of $\mathbb{C}^n$. So the functions of this book are the local functions of complex geometry. The sheaves of Part III were first studied for them, and algebraic geometry took over the language.
 
-The method is useful for other questions too. The same estimate gives the best constant in an extension theorem, and this constant proves a conjecture on plane domains from 1972. It also shows that the worst points of a singular weight are the common zeros of holomorphic functions. A theorem on integrals of log-concave functions follows from the last section.
+The method is useful for other questions too. The same estimate gives the best constant in an extension theorem, and this constant proves a conjecture on plane domains from 1972. It also shows that the worst points of a singular weight are the common zeros of holomorphic functions. An exercise derives from the extension theorem a fact on integrals of log-concave functions.
 
 There is also a warning for the theory of differential equations. The sphere in $\mathbb{C}^2$ carries a linear equation of order one with smooth coefficients. For some smooth right sides it has no solution near a given point. Chapter 11 proves this for the sphere without one point, in coordinates that move this point to infinity.
 
@@ -47,11 +47,11 @@ The book is for graduate students, and for adults who learn on their own. You kn
 
 You need these parts of earlier books.
 
-- From N5 Complex Analysis: Section 1.6 on the derivatives $\frac{\partial}{\partial z}$ and $\frac{\partial}{\partial \bar z}$, Section 3.5 on Green's formula, and Chapter 4 on Cauchy's formula and its consequences. Also Sections 5.1 and 5.3 on Laurent series and singularities, and Chapter 7 on the argument principle. From later chapters you need Sections 8.1 to 8.4 and 8.6 on harmonic functions, 9.5 on the lemma of Schwarz and 10.2 on Montel's theorem.
-- From N7 Functional Analysis: Sections 2.3 and 2.4 on projections and the theorem of Riesz, 5.5 on closed operators, and 7.2 and 7.5 on weak limits. Also Sections 12.3, 12.5 and 12.6 on Fréchet spaces and distributions.
-- From G4 Smooth Manifolds: Sections 4.1, 4.2 and 4.4 on cutoff functions, partitions of unity and Sard's theorem. Also Sections 8.2, 8.4, 8.6 and 9.5 on differential forms and Stokes's theorem.
-- From A7 Commutative Algebra: Sections 1.7 and 7.4 on dimension, 2.8 and 8.7 on local rings, 5.2 and 5.4 on integral extensions, and 9.6 on the dimension theorem. Also Sections 4.3 on minimal primes, and 11.2 and 11.3 on regular local rings.
-- From A10 Homological Algebra: Sections 2.7 on filtered colimits, 3.7, 5.2 and 5.6 on free resolutions, and 4.4 to 4.8 on the cohomology of sheaves. Section 10.7 is on open covers. The definitions of sheaves and stalks are in F6, Sections 12.3 to 12.7.
+- From N5 Complex Analysis: Section 1.6 on the derivatives $\frac{\partial}{\partial z}$ and $\frac{\partial}{\partial \bar z}$, Section 3.5 on Green's formula, and Chapter 4 on Cauchy's formula and its consequences. Also Sections 5.1 and 5.3 on Laurent series and singularities, and Chapter 7 on the argument principle. From later chapters you need Sections 8.1 to 8.6 on harmonic functions, 9.5 on the lemma of Schwarz and 10.2 on Montel's theorem. Single proofs or examples use Sections 10.4 on Riemann's mapping theorem, 11.1 on infinite products, 12.2 on continuation along paths and 12.5 on the beta integral.
+- From N7 Functional Analysis: Sections 2.3 to 2.5 on projections, the theorem of Riesz and orthonormal bases, and 4.6 on separation of convex sets. Also Sections 5.5 on closed operators, 7.2, 7.3 and 7.5 on weak limits, and 12.3 to 12.7 on Fréchet spaces and distributions.
+- From G4 Smooth Manifolds: Sections 2.3 on derivations, 3.4 on submanifolds, and 4.1 to 4.4 on cutoff functions, partitions of unity and Sard's theorem. Also Sections 8.4, 8.6 and 9.5 on differential forms and Stokes's theorem, and 10.2 on the homotopy formula. For forms on $\mathbb{R}^n$ see N2, Sections 16.3 to 16.5.
+- From A7 Commutative Algebra: Sections 1.7 and 7.4 on dimension, 2.8 and 8.7 on local rings, 4.3 on minimal primes and 5.2 to 5.4 on integral extensions. Also Sections 9.6 on the dimension theorem, and 11.2, 11.3 and 11.6 on regular local rings.
+- From A10 Homological Algebra: Sections 1.3 on the five lemma, 2.7 on filtered colimits, and 5.2 and 5.6 on Tor and the Koszul complex. Also Sections 4.4 to 4.8 on derived limits and the cohomology of sheaves, and 10.7 on open covers. The definitions of sheaves and stalks are in F6, Sections 12.3 to 12.7.
 
 Only Chapters 7 to 10 and Sections 12.7 and 12.8 need A7 and A10. If you want the milestone, Bergman kernels or the extension theorem of Chapter 12, you can start without them.
 
@@ -122,9 +122,9 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Extension without estimates: Sections 1.2 to 1.8, 2.2 to 2.7, 2.9, 4.2 and 4.3.
 - The Levi problem and Cousin's problems: Sections 1.2 to 1.7, 2.2, 2.4, 2.8, 2.9, 3.2 to 3.6, 3.8, 4.2 and 4.4 to 4.8. Then read Sections 5.2, 5.4 to 5.7, 5.9 and 6.2 to 6.7.
 - Analytic sets and Chow's theorem: Sections 1.2 to 1.6, 2.2, 2.7, 7.2 to 7.8 and 8.2 to 8.8.
-- Theorems A and B: Sections 1.2 to 1.7, 2.2 to 2.4, 2.7, 2.8 and 3.2 to 3.5. Go on with Sections 4.2, 4.4 to 4.6, 5.2 and 5.4 to 5.9. Then read Sections 7.2 to 7.8, 8.2, 8.4 to 8.8, 9.2 to 9.7 and 10.2 to 10.8.
+- Theorems A and B: Sections 1.2 to 1.7, 2.2 to 2.4, 2.7, 2.8 and 3.2 to 3.5. Go on with Sections 4.2, 4.4 to 4.6, 5.2 and 5.4 to 5.9. Then read Sections 7.2 to 7.8, 8.2, 8.4 to 8.6, 9.2 to 9.6 and 10.2 to 10.8.
 - Bergman kernels: Sections 1.2 to 1.7, 2.2 to 2.4, 2.8, 3.2 to 3.5, 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9 and 11.2 to 11.5.
 - Functions on the boundary: Sections 1.2 to 1.7, 2.4, 2.5, 3.2 to 3.5, 4.2, 4.4, 4.5, 4.7 and 11.6 to 11.9.
-- The extension theorem, Suita's conjecture and moving kernels: Sections 1.2 to 1.7, 2.2 to 2.4, 2.8, 2.9 and 3.2 to 3.5. Go on with Sections 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.6, 11.2, 11.3, 12.2 to 12.6 and 12.9.
+- The extension theorem, Suita's conjecture and moving kernels: Sections 1.2 to 1.7, 2.2 to 2.4, 2.8 and 3.2 to 3.5. Go on with Sections 4.2 and 4.4 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9, 11.2, 11.3, 12.2 to 12.6 and 12.9.
 - Singular weights, with Siu's theorem and multiplier ideals: Sections 1.2 to 1.7, 2.2, 2.4, 2.8, 2.9 and 3.2 to 3.5. Go on with Sections 4.2 and 4.4 to 4.6. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.6, 7.2 to 7.6, 8.2 and 9.2 to 9.4. The last part is Sections 11.2, 12.2 to 12.5, 12.7 and 12.8.
 - A course of one semester: Sections 1.2 to 1.8, 2.2 to 2.6, 2.8, 2.9, 3.2 to 3.6, 3.8 and 4.2 to 4.7. Then read Sections 5.2, 5.4 to 5.7, 5.9, 6.2, 6.3, 6.5, 6.6, 7.2 to 7.5 and 11.2 to 11.4.

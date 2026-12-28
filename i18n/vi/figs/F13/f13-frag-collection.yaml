@@ -1,0 +1,3 @@
+# The alt text of figs/F13/f13-frag-collection.py in Vietnamese.
+alt:
+  f13-frag-collection: "Một hệ trục với các số x từ 0 đến 6 trên trục ngang và y trên trục đứng. Ở trên mỗi x có một điểm. Độ cao của bảy điểm lần lượt là 2, 6, 1, 9, 4, 7 và 3. Một đoạn thẳng nét mảnh nối mỗi điểm với trục ngang. Một đường ngang đậm, nét đứt, có nhãn w = 9 đi qua điểm cao nhất, và mọi điểm khác đều ở dưới đường này."

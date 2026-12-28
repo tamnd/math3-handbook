@@ -7,7 +7,7 @@ Level $k$ allows $k$ alternating quantifiers. For words of known lengths we writ
 ::: definition def:phie-hierarchy (The polynomial hierarchy) {lean="none: Mathlib has no classes defined by time"}
 Let $k \geq 1$. A set $A$ is in $\Sigma_k^p$ if there are a polynomial $q$ and a set $D \in \mathrm{P}$ such that for every word $x$
 $$ x \in A \iff \exists y_1 \, \forall y_2 \, \exists y_3 \cdots \mathsf{Q} y_k \; \langle x, y_1 y_2 \cdots y_k \rangle \in D . $$ {#eq:phie-sigma}
-Here each $y_i$ runs through the words of length $q(|x|)$, the $k$ quantifiers alternate, and $\mathsf{Q}$ is $\exists$ for odd $k$ and $\forall$ for even $k$. The set $D$ is the *matrix*. A set is in $\Pi_k^p$ if it has the same form with the quantifiers starting with $\forall$. We put $\Sigma_0^p = \Pi_0^p = \mathrm{P}$. The [[polynomial-hierarchy|**polynomial hierarchy**]] is the class $\mathrm{PH} = \bigcup_{k \geq 0} \Sigma_k^p$.
+Here each $y_i$ runs through the words of length $q(|x|)$, the $k$ quantifiers alternate, and $\mathsf{Q}$ is $\exists$ for odd $k$ and $\forall$ for even $k$. The set $D$ is the *matrix*. A set is in $\Pi_k^p$ if it has the same form with the quantifiers starting with $\forall$. We put $\Sigma_0^p = \Pi_0^p = \mathrm{P}$. The **polynomial hierarchy** is the class $\mathrm{PH} = \bigcup_{k \geq 0} \Sigma_k^p$.
 :::
 
 By @def:npc-verifier, $\Sigma_1^p = \mathrm{NP}$ (@exr:phie-sigma-one). Since $\neg \exists$ is $\forall \neg$, a set is in $\Pi_k^p$ exactly if its complement is in $\Sigma_k^p$. So $\Pi_1^p = \mathrm{coNP}$. The question 4 of @sec:phie-opening is in $\Pi_2^p$: $y_1$ is the circuit $D$, written with padding to a length that depends only on $|x|$, and $y_2$ is the input $a$.

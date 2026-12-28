@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-soar-opening.py in Vietnamese.
+'stage': 'giai đoạn'
+'program 2': 'chương trình 2'
+'program 0': 'chương trình 0'
+'program 5': 'chương trình 5'
+'program 3': 'chương trình 3'
+alt:
+  f13-soar-opening: "Một đồ thị với các giai đoạn từ 0 đến 8 trên trục hoành và tổng trên trục tung. Đường này nằm ngang và nhảy lên bốn lần. Nó ở mức không cho đến giai đoạn 2, ở đó nó tăng một phần tám vì chương trình 2 dừng. Ở giai đoạn 3, nó tăng một phần hai do chương trình 0. Ở giai đoạn 5, nó tăng một phần sáu mươi tư, một bước rất nhỏ, do chương trình 5. Ở giai đoạn 7, nó tăng một phần mười sáu do chương trình 3. Từ đó trở đi, nó nằm trên một đường nét đứt ở bốn mươi lăm phần sáu mươi tư, là giới hạn."

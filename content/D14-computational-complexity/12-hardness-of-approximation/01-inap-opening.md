@@ -23,7 +23,7 @@ Now the three ask for less. The solution need not be the best one, but it must c
 What makes the difference? $\mathrm{NP}$-completeness is about one step: the value $k$ or the value $k - 1$. The usual reductions keep only this step. An algorithm that is wrong by one percent does not see it. To exclude such an algorithm we need a reduction that leads to two groups of instances with a wide gap between their values. The [[pcp-theorem|PCP theorem]] of Chapter 11 gives a first gap, for $3$-CNF formulas (@cor:pcpg-max-three-sat). In this chapter we carry the gap from problem to problem and make it wider on the way.
 
 ::: check chk:inap-opening
-1. An algorithm for MAX-CUT always returns a cut with at least $\frac{9}{10}$ of the largest number of edges. For which largest values $k$ does it find a best cut?
+1. An algorithm for MAX-CUT always returns a cut with at least $\frac{9}{10}$ of the largest number of edges. Let $k$ be this largest number. For which $k$ is it certain to find a best cut?
 2. An algorithm finds tours of at most twice the least length. Which part of the optimum is this on the line of @fig:inap-scale?
 3. Why does the answer to "is there a tour of length at most $k$?" for all $k$ give the length of the best tour?
 :::

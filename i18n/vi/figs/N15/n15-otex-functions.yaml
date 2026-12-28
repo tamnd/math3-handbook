@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-otex-functions.py in Vietnamese.
+'(a)~$h$ and $g$': '(a)~$h$ và $g$'
+'(b)~the change behind $T = 3$': '(b)~sự thay đổi ở sau $T = 3$'
+alt:
+  n15-otex-functions: "Hai đồ thị. Bên trái: hai đường cong đi xuống với t từ 0.5 đến 8, h ở phía trên g, và hai đường cong tiến lại gần nhau về bên phải. Bên phải: hình phóng to với t từ 2 đến 5. Từ t = 3, một đường nằm ngang nối tiếp g và rời đường cong tại một điểm góc. Đường cong h uốn đi ở sau t = 3 trong một khoảng ngắn và trở thành một đường nằm ngang ở thấp hơn một chút. Các đường cong cũ tiếp tục đi xuống dưới dạng nét đứt."

@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-pcpg-graph.py in Vietnamese.
+alt:
+  d14-pcpg-graph: "Một đồ thị có ba đỉnh ứng với các mệnh đề tuyển ở hàng trên và bốn đỉnh ứng với các biến ở hàng dưới. Chín đường nối mỗi mệnh đề tuyển với ba biến của nó: mệnh đề tuyển thứ nhất với x1, x2 và x3, mệnh đề tuyển thứ hai với x1, x2 và x4, mệnh đề tuyển thứ ba với x1, x3 và x4. Mỗi mệnh đề tuyển là một hộp góc tròn chứa các literal của nó, và bên trên hộp là chữ cái của mệnh đề tuyển, viết bằng màu: 100, 101 và 101. Mỗi biến là một hình tròn chứa tên của biến, và bên dưới là chữ cái của biến: x1 có 1, x2 có 0, x3 có 0 và x4 có 1. Mỗi chữ cái của một biến có thêm hai vị trí ghi dấu sao, và hai vị trí này được bỏ qua. Cả chín ràng buộc đều được thỏa mãn."

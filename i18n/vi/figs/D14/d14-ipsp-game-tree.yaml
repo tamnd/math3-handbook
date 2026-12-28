@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-ipsp-game-tree.py in Vietnamese.
+'maximum $2$': 'lớn nhất $2$'
+'maximum $1$': 'lớn nhất $1$'
+'sum $2 + 1 = 3$': 'tổng $2 + 1 = 3$'
+alt:
+  d14-ipsp-game-tree: "Một cây với gốc ở trên cùng. Gốc có dòng chữ “tổng 2 + 1 = 3”. Hai đoạn thẳng đi xuống các câu hỏi q = 0 và q = 1. Hộp dưới q = 0 có dòng chữ “lớn nhất 2”, và hộp dưới q = 1 có dòng chữ “lớn nhất 1”. Từ mỗi hộp này, hai đoạn thẳng đi xuống các câu trả lời a = 0 và a = 1. Các lá có các số 2 và 1 dưới q = 0, và các số 0 và 1 dưới q = 1. Đoạn thẳng tới câu trả lời 0 dưới q = 0 và đoạn thẳng tới câu trả lời 1 dưới q = 1 là các đoạn đậm và được tô màu."

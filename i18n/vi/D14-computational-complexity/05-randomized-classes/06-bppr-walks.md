@@ -1,7 +1,7 @@
 ---
 title: "Bước ngẫu nhiên với ít bộ nhớ"
 source: content/D14-computational-complexity/05-randomized-classes/06-bppr-walks.md
-source_hash: "23acf860"
+source_hash: "a6aa46b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Với chu trình có $n$ đỉnh, hành trình có $d = 2$, và trị riêng l�
 ::: definition def:bppr-rl (Lớp RL và các đường đi trong đồ thị vô hướng) {lean="none: Mathlib chưa có những lớp như vậy"}
 Một tập $A$ thuộc $\mathrm{RL}$ nếu có một máy xác suất $M$ quyết định $A$ với sai số của $\mathrm{RP}$, và có một hằng số $c$ và một đa thức $p$ với tính chất sau. Trên mỗi đầu vào có độ dài $n \geq 2$ và với *mọi* dãy kết quả tung, $M$ dừng trong vòng $p(n)$ bước và đi tới không quá $c \log n$ ô của các băng làm việc.
 
-[[undirected-connectivity-problem|**Bài toán đường đi trong đồ thị vô hướng**]] $\mathrm{UPATH}$ là tập các từ $\langle G, s, t \rangle$ sao cho đồ thị $G$ có một đường đi giữa hai đỉnh $s$ và $t$ của $G$. Ở đây $G$ không có khuyên và không có cạnh song song, và $G$ được cho bằng ma trận kề của nó.
+**Bài toán đường đi trong đồ thị vô hướng** $\mathrm{UPATH}$ là tập các từ $\langle G, s, t \rangle$ sao cho đồ thị $G$ có một đường đi giữa hai đỉnh $s$ và $t$ của $G$. Ở đây $G$ không có khuyên và không có cạnh song song, và $G$ được cho bằng ma trận kề của nó.
 :::
 
 Điều kiện về thời gian là quan trọng. Nếu bỏ điều kiện này, một máy có thể tung đồng xu cho đến khi thấy $n$ mặt ngửa liên tiếp. Để làm vậy máy chỉ cần một bộ đếm, nhưng thời gian trung bình lớn hơn $2^n$. Cũng như với $\mathrm{RP}$ và $\mathrm{NP}$, ta có $\mathrm{L} \subseteq \mathrm{RL} \subseteq \mathrm{NL}$.

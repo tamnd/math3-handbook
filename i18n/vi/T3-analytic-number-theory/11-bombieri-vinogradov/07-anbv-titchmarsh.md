@@ -1,7 +1,7 @@
 ---
 title: "Các ước của p - 1"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/07-anbv-titchmarsh.md
-source_hash: "43654f14"
+source_hash: "96eda4fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Với $x \ge 10$
 $$ \sum_{p \le x} \tau(p - 1) = \frac{\zeta(2) \zeta(3)}{\zeta(6)} \, x + O\Big( \frac{x \log\log x}{\log x} \Big) . $$ {#eq:anbv-titchmarsh}
 :::
 
-Việc tìm tổng này là [[titchmarsh-divisor-problem|**bài toán ước số Titchmarsh**]].
+Việc tìm tổng này là **bài toán ước số Titchmarsh**.
 
 ## Đường hypebol
 

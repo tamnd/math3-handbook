@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:dhol-two-points {level=1}
-Cho $K = \{a, b\}$ là một tập gồm hai điểm trong một tập mở $\Omega \subseteq \mathbb{C}^n$. Tìm một tích của hai hàm affine chỉ ra rằng $\hat K_\Omega = K$. Bao của một tập hữu hạn là gì?
+Cho $K = \{a, b\}$ là một tập gồm hai điểm trong một tập mở $\Omega \subseteq \mathbb{C}^n$. Tìm một tích của hai hàm afin chỉ ra rằng $\hat K_\Omega = K$. Bao của một tập hữu hạn là gì?
 :::
 
 ::: exercise exr:dhol-shell {level=1}
@@ -129,5 +129,5 @@ theorem mem_closure_convexHull_of_norm_le {E : Type*} [NormedAddCommGroup E]
 ## Cùng trao đổi
 
 - Một người bạn nói: “Miền chỉnh hình là miền mà trên đó có một hàm có điểm kỳ dị tại mỗi điểm biên, nên không cần đến $V$ và $W$.” Đĩa bị rạch nói gì về điều này?
-- Bao nhỏ đi nếu có nhiều hàm hơn. So sánh các hàm affine thực, các đa thức và $\mathcal{O}(\Omega)$. Theo mỗi nghĩa, những tập nào là lồi?
+- Bao nhỏ đi nếu có nhiều hàm hơn. So sánh các hàm afin thực, các đa thức và $\mathcal{O}(\Omega)$. Theo mỗi nghĩa, những tập nào là lồi?
 - Trong @thm:dhol-cartan-thullen, phát biểu (3) nói về các tập compact bên trong $\Omega$, còn phát biểu (5) nói về một hàm ở biên. Bạn sẽ dùng phát biểu nào để chứng minh rằng một tập là miền chỉnh hình, và phát biểu nào để chứng minh rằng một tập không là miền chỉnh hình?

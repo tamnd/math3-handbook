@@ -1,7 +1,7 @@
 ---
 title: "Mọi tập NP-đầy đủ có phải là cùng một tập?"
 source: content/D14-computational-complexity/02-np-revisited/05-npcr-isomorphism.md
-source_hash: "58df9f2f"
+source_hash: "66806d23"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Công thức và đồ thị trông rất khác nhau. Nhưng các phép quy dẫn từ $\mathrm{SAT}$ về $\mathrm{CLIQUE}$ và ngược lại dịch mỗi câu hỏi ở phía này thành một câu hỏi ở phía kia. Liệu $\mathrm{CLIQUE}$ có thể chính là $\mathrm{SAT}$ với các từ mang tên khác không?
 
 ::: definition def:npcr-isomorphic (Các tập đẳng cấu) {lean="none: chưa có trong Mathlib"}
-Hai tập $A, B \subseteq \{0, 1\}^*$ được gọi là [[polynomially-isomorphic-sets|**đẳng cấu trong thời gian đa thức**]] nếu có một song ánh $h : \{0, 1\}^* \to \{0, 1\}^*$ sao cho $x \in A$ khi và chỉ khi $h(x) \in B$, và cả $h$ lẫn $h^{-1}$ đều tính được trong thời gian đa thức.
+Hai tập $A, B \subseteq \{0, 1\}^*$ được gọi là **đẳng cấu trong thời gian đa thức** nếu có một song ánh $h : \{0, 1\}^* \to \{0, 1\}^*$ sao cho $x \in A$ khi và chỉ khi $h(x) \in B$, và cả $h$ lẫn $h^{-1}$ đều tính được trong thời gian đa thức.
 :::
 
 Theo định lý Schröder-Bernstein (@thm:schroeder-bernstein), hai đơn ánh theo hai chiều ngược nhau cho một song ánh. L. Berman và J. Hartmanis dùng điều này năm 1977 [@bermanhartmanis1977]. Hai ông làm cho hai phép quy dẫn trở thành đơn ánh rồi ghép chúng lại như trong định lý đó. Việc tính song ánh cần cẩn thận, vì chứng minh trong F1 đi theo một xích có thể vô hạn.
@@ -19,7 +19,7 @@ Theo định lý Schröder-Bernstein (@thm:schroeder-bernstein), hai đơn ánh 
 Một phép quy dẫn có thể đưa nhiều từ tới cùng một từ. Ta sửa điều này bằng cách viết chính từ $x$ vào kết quả, ở một chỗ mà ta tìm lại được nó.
 
 ::: definition def:npcr-paddable (Tập chèn được) {lean="none: chưa có trong Mathlib"}
-Một tập $A$ là một [[paddable-set|**tập chèn được**]] (paddable set) nếu có các hàm $\mathrm{pad} : \{0, 1\}^* \times \{0, 1\}^* \to \{0, 1\}^*$ và $\mathrm{dec} : \{0, 1\}^* \to \{0, 1\}^*$, cả hai đều tính được trong thời gian đa thức, sao cho với mọi từ $x$ và $y$
+Một tập $A$ là một **tập chèn được** (paddable set) nếu có các hàm $\mathrm{pad} : \{0, 1\}^* \times \{0, 1\}^* \to \{0, 1\}^*$ và $\mathrm{dec} : \{0, 1\}^* \to \{0, 1\}^*$, cả hai đều tính được trong thời gian đa thức, sao cho với mọi từ $x$ và $y$
 
 1. ta có $\mathrm{pad}(x, y) \in A$ khi và chỉ khi $x \in A$;
 2. ta có $|\mathrm{pad}(x, y)| > |x| + |y|$;
@@ -86,7 +86,7 @@ Ba xích giữa hai bản sao của tập các từ, trong đó độ cao của 
 Vậy $\mathrm{SAT}$, $\mathrm{3SAT}$ và $\mathrm{CLIQUE}$ là một tập với ba tên. Mọi bài toán NP-đầy đủ tự nhiên khác mà Berman và Hartmanis đã kiểm tra cũng chèn được.
 
 ::: remark rem:npcr-conjecture (Giả thuyết đẳng cấu)
-[[berman-hartmanis-conjecture|**Giả thuyết đẳng cấu của Berman và Hartmanis**]] nói rằng mọi tập NP-đầy đủ đều đẳng cấu với nhau trong thời gian đa thức. Vào ngày 24 tháng 12 năm 2026, giả thuyết này còn mở. Từ giả thuyết này suy ra $\mathrm{P} \neq \mathrm{NP}$. Thật vậy, nếu $\mathrm{P} = \mathrm{NP}$, thì tập hữu hạn $\{1\}$ là NP-đầy đủ, và tập này không đẳng cấu với tập vô hạn $\mathrm{SAT}$.
+**Giả thuyết đẳng cấu của Berman và Hartmanis** nói rằng mọi tập NP-đầy đủ đều đẳng cấu với nhau trong thời gian đa thức. Vào ngày 24 tháng 12 năm 2026, giả thuyết này còn mở. Từ giả thuyết này suy ra $\mathrm{P} \neq \mathrm{NP}$. Thật vậy, nếu $\mathrm{P} = \mathrm{NP}$, thì tập hữu hạn $\{1\}$ là NP-đầy đủ, và tập này không đẳng cấu với tập vô hạn $\mathrm{SAT}$.
 :::
 
 Nhiều nhà nghiên cứu nghi ngờ giả thuyết này. Cho $f$ là một đơn ánh mà giá trị thì dễ tính còn hàm ngược thì khó tính, và $f$ không làm cho từ nào ngắn đi quá mức đa thức. Khi đó $f(\mathrm{SAT})$ là NP-đầy đủ, nhưng không rõ làm thế nào để chèn thêm vào tập này. Từ giả thuyết suy ra rằng không tập thưa nào là NP-đầy đủ. Thật vậy, số từ có độ dài không vượt quá $n$ của $\mathrm{SAT}$ tăng theo hàm mũ, còn $h$ làm cho các từ dài ra không quá mức đa thức. Hệ quả này là một định lý, nếu $\mathrm{P} \neq \mathrm{NP}$, và ta chứng minh định lý đó ngay sau đây.

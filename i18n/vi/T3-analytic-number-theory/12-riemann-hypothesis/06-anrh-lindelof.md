@@ -1,7 +1,7 @@
 ---
 title: "Giả thuyết Lindelöf"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/06-anrh-lindelof.md
-source_hash: "f2d602ba"
+source_hash: "9b201699"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Giả thuyết tiếp theo nói về độ lớn. Năm 1908, Lindelöf hỏi $\zeta(\frac12 + it)$ có thể tăng nhanh đến đâu [@lindelof1908]. Cận theo tính lồi cho số mũ $\frac14$, và @thm:anex-zeta-half cho $\frac16$.
 
 ::: definition def:anrh-lindelof (Giả thuyết Lindelöf)
-[[lindelof-hypothesis|**Giả thuyết Lindelöf**]] nói rằng: với mọi $\varepsilon > 0$, ta có $\zeta(\tfrac12 + it) = O_\varepsilon(t^\varepsilon)$ khi $t \ge 1$.
+**Giả thuyết Lindelöf** nói rằng: với mọi $\varepsilon > 0$, ta có $\zeta(\tfrac12 + it) = O_\varepsilon(t^\varepsilon)$ khi $t \ge 1$.
 :::
 
 Để so sánh các đường thẳng khác nhau, ta định nghĩa số mũ tăng trưởng

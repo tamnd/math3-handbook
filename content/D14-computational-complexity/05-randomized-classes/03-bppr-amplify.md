@@ -2,7 +2,7 @@
 title: Smaller errors
 ---
 
-Why the number $\frac23$ in the definition of $\mathrm{BPP}$? Nothing depends on it. We run the machine many times and take the answer of the majority. This [[error-reduction|**error reduction**]] turns a small advantage over a coin into near certainty.
+Why the number $\frac23$ in the definition of $\mathrm{BPP}$? Nothing depends on it. We run the machine many times and take the answer of the majority. This **error reduction** turns a small advantage over a coin into near certainty.
 
 ::: theorem thm:bppr-amplification (Majority vote) {lean="none: Mathlib has no classes defined by coins; @exr:bppr-lean states the bound for the vote"}
 Let $c, d \geq 1$ be integers, and let $M$ be a probabilistic machine that runs in polynomial time. Suppose that for each input $x$ of length $n \geq 2$ the answer of $M$ about "$x \in A$" is wrong with probability at most $\frac12 - n^{-c}$. Then there is a probabilistic machine that runs in polynomial time and is wrong on each such $x$ with probability less than $2^{-n^d}$. It runs $M$ exactly $n^{2c + d}$ times.
@@ -55,7 +55,7 @@ For $\mathrm{PP}$ the method fails. There the advantage can be $2^{-p(n)}$ with 
 A machine for $\mathrm{NP}$ needs no special property: *each* nondeterministic machine with a clock decides some set in $\mathrm{NP}$. So the words $\langle N, x, 1^t \rangle$ such that $N$ accepts $x$ within $t$ steps form an $\mathrm{NP}$-complete set. For $\mathrm{BPP}$ this breaks down. If a machine accepts some input with probability $\frac12$, it is not a machine for any set of $\mathrm{BPP}$. The gap between $\frac13$ and $\frac23$ is a promise about the machine on all inputs, and we cannot see from the table of the machine if the promise is kept. For questions of this kind there is a separate notion.
 
 ::: definition def:bppr-promise (Promise problem) {lean="none: Mathlib has no such classes"}
-A [[promise-problem|**promise problem**]] is a pair $(Y, N)$ of disjoint sets of words. A machine *solves* it if it accepts the words in $Y$ and rejects the words in $N$. On all other words it can do anything. The problem $(Y, N)$ is in $\mathrm{prBPP}$ if a probabilistic machine that runs in polynomial time accepts each $x \in Y$ with probability at least $\frac23$ and each $x \in N$ with probability at most $\frac13$. A *reduction* from $(Y, N)$ to $(Y', N')$ is a function $f$ that is computable in polynomial time, with $f(Y) \subseteq Y'$ and $f(N) \subseteq N'$.
+A **promise problem** is a pair $(Y, N)$ of disjoint sets of words. A machine *solves* it if it accepts the words in $Y$ and rejects the words in $N$. On all other words it can do anything. The problem $(Y, N)$ is in $\mathrm{prBPP}$ if a probabilistic machine that runs in polynomial time accepts each $x \in Y$ with probability at least $\frac23$ and each $x \in N$ with probability at most $\frac13$. A *reduction* from $(Y, N)$ to $(Y', N')$ is a function $f$ that is computable in polynomial time, with $f(Y) \subseteq Y'$ and $f(N) \subseteq N'$.
 :::
 
 A set $A$ is the promise problem $(A, \overline{A})$ in which the promise is empty. Now the usual construction works.

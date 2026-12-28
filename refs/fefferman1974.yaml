@@ -1,0 +1,11 @@
+key: fefferman1974
+type: article
+authors: [Charles Fefferman]
+title: "The Bergman kernel and biholomorphic mappings of pseudoconvex domains"
+journal: Inventiones Mathematicae
+volume: 26
+year: 1974
+pages: 1-65
+doi: 10.1007/BF01406845
+open: false
+note: Gives the expansion of the Bergman kernel at a smooth strongly pseudoconvex boundary, and uses it to extend biholomorphic maps smoothly to the boundary.

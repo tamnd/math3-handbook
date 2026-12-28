@@ -1,0 +1,3 @@
+# The alt text of figs/F8/f8-stbl-opening.py in Vietnamese.
+alt:
+  f8-stbl-opening: "Bên trái là một bảng có các hàng và các cột từ 1 đến 5. Ô của bảng ghi 1 nếu số hàng nhỏ hơn số cột, và các ô này tạo thành một bậc thang ở nửa trên bên phải. Bên phải là một đồ thị có năm điểm ở hàng trên và năm điểm ở hàng dưới, và có một cạnh từ a đến b nếu a nhỏ hơn b."

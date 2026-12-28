@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-lvpb-cover.py in Vietnamese.
+'(a)~three sets': '(a)~ba tập'
+'(b)~two intervals': '(b)~hai khoảng'
+alt:
+  n15-lvpb-cover: "Hai hình. Bên trái: ba đĩa U_1, U_2 và U_3 đôi một có phần chung, với các nhãn g_12, g_23 và g_31 trên các phần giao. Phần thuộc cả ba đĩa được tô đậm hơn, và một đường dẫn đi từ phần này đến đẳng thức g_12 + g_23 + g_31 = 0. Bên phải: hai khoảng U_1 và U_2 trên một đường thẳng, có phần chung ở giữa. Phía trên U_1, đường cong h_1 đi từ 0 lên 1. Phía trên U_2, đường cong h_2 đi từ -1 lên 0. Ở phần giao, một mũi tên hai đầu giữa hai đường cong này có độ dài 1. Một đường cong nét đứt phi_1 đi từ 1 xuống 0."

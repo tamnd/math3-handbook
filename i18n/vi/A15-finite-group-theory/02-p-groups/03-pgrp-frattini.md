@@ -1,7 +1,7 @@
 ---
 title: "Nhóm con Frattini"
 source: content/A15-finite-group-theory/02-p-groups/03-pgrp-frattini.md
-source_hash: "f272de09"
+source_hash: "019b0969"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Những tập phần tử nào sinh ra một nhóm? Trong $\mathbb{Z}/12$, tập
 **Nhóm con Frattini** $\Phi(G)$ của một nhóm hữu hạn $G$ là giao của tất cả các nhóm con tối đại của $G$. Nếu $G = 1$, thì không có nhóm con tối đại nào, và $\Phi(G) = 1$.
 :::
 
-Một tự đẳng cấu của $G$ hoán vị các nhóm con tối đại. Vậy $\Phi(G)$ là một [[characteristic subgroup|nhóm con đặc trưng]] của $G$.
+Một tự đẳng cấu của $G$ hoán vị các nhóm con tối đại. Vậy $\Phi(G)$ là một [[characteristic-subgroup|nhóm con đặc trưng]] của $G$.
 
 ::: theorem thm:pgrp-nongenerators (Các phần tử vô dụng) {lean="none: Mathlib có phần thứ hai dưới tên frattini_nongenerating, và liên kết chưa được tạo"}
 Cho $G$ là một nhóm hữu hạn.
@@ -47,7 +47,7 @@ Lập luận Frattini có tên từ chính chứng minh này. Frattini dùng nó
 
 ## Cái bóng của một p-nhóm
 
-Với một $p$-nhóm, nhóm con Frattini dễ tính. Ký hiệu $P^p$ là nhóm con được sinh bởi mọi lũy thừa bậc $p$ của các phần tử của $P$. Nhắc lại từ Chương 1: một [[elementary abelian group|nhóm abel sơ cấp]] có số mũ $p$ cũng chính là một không gian vectơ trên $\mathbb{F}_p$.
+Với một $p$-nhóm, nhóm con Frattini dễ tính. Ký hiệu $P^p$ là nhóm con được sinh bởi mọi lũy thừa bậc $p$ của các phần tử của $P$. Nhắc lại từ Chương 1: một [[elementary-abelian-group|nhóm abel sơ cấp]] có số mũ $p$ cũng chính là một không gian vectơ trên $\mathbb{F}_p$.
 
 ::: theorem thm:pgrp-burnside-basis (Định lý cơ sở Burnside) {lean="none: không có trong Mathlib"}
 Cho $P$ là một $p$-nhóm, và gọi $p^d$ là cấp của $P/\Phi(P)$.

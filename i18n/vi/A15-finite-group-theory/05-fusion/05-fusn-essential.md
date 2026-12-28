@@ -1,7 +1,7 @@
 ---
 title: "Nhóm con cốt yếu"
 source: content/A15-finite-group-theory/05-fusion/05-fusn-essential.md
-source_hash: "aecb59f7"
+source_hash: "bf38a921"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Cho $D$ là tập các $h \in H$ với $S \cap hSh^{-1} \ne 1$. Nó chứa $N_H(
 
 *2 kéo theo 1.* Ta chứng minh rằng $K$ là $p$-nhúng mạnh. Nó chứa $S$, nên $p$ là ước của $|K|$. Cho $h \in H$, và cho $x \ne 1$ là một phần tử cấp $p$ trong $K \cap hKh^{-1}$. Vì $S$ là một nhóm con Sylow của $K$, có $a, b \in K$ với $x \in aSa^{-1}$ và $x \in hbSb^{-1}h^{-1}$. Hai nhóm con Sylow này của $H$ có giao lớn hơn 1, nên $a^{-1}hb \in D \subseteq K$. Do đó $h \in K$.
 
-*1 kéo theo 2.* Cho $M$ là $p$-nhúng mạnh, và cho $T$ là một $p$-nhóm con Sylow của $M$. Với $n \in N_H(T)$, nhóm $T \ne 1$ nằm trong $M \cap nMn^{-1}$, nên $n \in M$. Vậy $N_H(T) \le M$. Nếu $T$ không phải là một nhóm con Sylow của $H$, thì nó sẽ nhỏ hơn một $p$-nhóm con $T_1$ của $H$ chứa nó. Chuẩn hóa tử lớn lên, nên $N_{T_1}(T)$ sẽ là một $p$-nhóm con lớn hơn của $M$. Điều này không thể xảy ra. Vậy $T$ là một nhóm con Sylow của $H$, và ta có thể thay $M$ bằng một liên hợp với $S \le M$. Nếu $h \in D$, thì $S \cap hSh^{-1} \ne 1$ nằm trong $M \cap hMh^{-1}$, nên $h \in M$. Do đó $K \le M \ne H$.
+*1 kéo theo 2.* Cho $M$ là $p$-nhúng mạnh, và cho $T$ là một $p$-nhóm con Sylow của $M$. Với $n \in N_H(T)$, nhóm $T \ne 1$ nằm trong $M \cap nMn^{-1}$, nên $n \in M$. Vậy $N_H(T) \le M$. Nếu $T$ không phải là một nhóm con Sylow của $H$, thì nó sẽ nằm trong một $p$-nhóm con $T_1$ lớn hơn của $H$. Chuẩn hóa tử lớn lên, nên $N_{T_1}(T)$ sẽ là một $p$-nhóm con lớn hơn của $M$. Điều này không thể xảy ra. Vậy $T$ là một nhóm con Sylow của $H$, và ta có thể thay $M$ bằng một liên hợp với $S \le M$. Nếu $h \in D$, thì $S \cap hSh^{-1} \ne 1$ nằm trong $M \cap hMh^{-1}$, nên $h \in M$. Do đó $K \le M \ne H$.
 :::
 
 @fig:fusn-embedded cho thấy ba ví dụ.

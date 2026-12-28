@@ -2,7 +2,7 @@
 title: Cohomology of the sheaf of holomorphic functions
 ---
 
-[[sheaf-cohomology|Sheaf cohomology]] is defined with injective or flasque resolutions, and nobody computes with them. For $\mathcal{O}$ we want a resolution by differential forms. It works because smooth functions can be cut off, so sheaves of smooth objects have no cohomology.
+[[sheaf-cohomology|Sheaf cohomology]] is defined with injective or flasque resolutions, and nobody computes with them. For $\mathcal{O}$ we want a resolution by differential forms. It works because smooth functions can be cut off, so sheaves of smooth objects have no cohomology in positive degrees.
 
 ::: lemma lem:stei-fine (Modules over the smooth functions) {lean="none: Mathlib has sheaf cohomology, but not this vanishing"}
 Let $X$ be a smooth manifold, $\mathcal{C}^\infty$ the sheaf of its smooth complex functions and $\mathcal{F}$ a sheaf of $\mathcal{C}^\infty$-modules. Then $H^q(U, \mathcal{F}) = 0$ for each open $U \subseteq X$ and each $q \ge 1$.
@@ -47,7 +47,7 @@ Both resolutions compute the same group. So @thm:stei-dolbeault now gives more t
 
 ## Two computations by Laurent series
 
-By @thm:plsh-holomorphy each domain of holomorphy is pseudoconvex. This holds for products of open sets in $\mathbb{C}$. If all sets of a cover and all their finite intersections are biholomorphic to pseudoconvex open sets, the complex of the cover computes $H^q$ by @cor:grss-leray-cover. For a cover by $U$ and $V$ this means that
+By @thm:plsh-holomorphy each domain of holomorphy is pseudoconvex. In particular, products of open sets in $\mathbb{C}$ are pseudoconvex. If all sets of a cover and all their finite intersections are biholomorphic to pseudoconvex open sets, the complex of the cover computes $H^q$ by @cor:grss-leray-cover. For a cover by $U$ and $V$ this means that
 $$ H^1(U \cup V, \mathcal{O}) \cong \mathcal{O}(U \cap V)/\bigl(\mathcal{O}(U) + \mathcal{O}(V)\bigr) , \qquad H^q(U \cup V, \mathcal{O}) = 0 \quad (q \ge 2) . $$ {#eq:stei-two-sets}
 
 ::: example ex:stei-projective-line (The projective line)

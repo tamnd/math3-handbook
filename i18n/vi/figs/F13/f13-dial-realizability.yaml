@@ -1,0 +1,17 @@
+# The labels of figs/F13/f13-dial-realizability.py in Vietnamese.
+'formula': 'công thức'
+'Kleene: a number': 'Kleene: một số'
+'modified: terms': 'cải biên: hạng thức'
+'Gödel: witness': 'Gödel: nhân chứng'
+'challenge': 'thách thức'
+'any, if it is true': 'số tùy ý, nếu đúng'
+'none': 'không có'
+'$\langle 0, a \rangle$ or $\langle 1, b \rangle$': '$\langle 0, a \rangle$ hoặc $\langle 1, b \rangle$'
+'side $z$ and $s, t$': 'vế $z$ và $s, t$'
+'side $z$ and $u, v$': 'vế $z$ và $u, v$'
+'program: $a \mapsto b$': 'chương trình: $a \mapsto b$'
+'function: $s \mapsto t$': 'hàm: $s \mapsto t$'
+'program: $n \mapsto a$': 'chương trình: $n \mapsto a$'
+'function: $z \mapsto s$': 'hàm: $z \mapsto s$'
+alt:
+  f13-dial-realizability: "Một bảng có năm cột: công thức, một số theo nghĩa của Kleene, các hạng thức theo nghĩa cải biên, nhân chứng và thách thức theo nghĩa của Gödel. Hàng đẳng thức: số tùy ý nếu đẳng thức đúng, không có hạng thức, không có nhân chứng, không có thách thức. Hàng A và B: một cặp, hai danh sách, cả hai nhân chứng, cả hai thách thức. Hàng A hoặc B: một cặp có 0 hoặc 1 ở đầu, một vế cùng với cả hai danh sách, một vế cùng với cả hai nhân chứng, cả hai thách thức. Hàng nếu A thì B: một chương trình, một hàm, hàm V cùng với hàm X, và thách thức là một nhân chứng u của A cùng với một thách thức y đối với B. Hàng với mọi z: một chương trình, một hàm, một hàm U, và thách thức là z cùng với x. Hàng có một z: một cặp, hạng thức z cùng với một danh sách, z cùng với một nhân chứng, một thách thức x."

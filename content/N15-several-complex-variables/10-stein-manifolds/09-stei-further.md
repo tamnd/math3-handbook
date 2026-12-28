@@ -53,7 +53,7 @@ A *K3 surface* is a compact connected complex manifold of dimension $2$ that is 
 
 ## A question of Shafarevich
 
-Let $Y$ be a connected closed submanifold of $\mathbb{P}^N$, and let $X$ be its universal cover. Shafarevich asked if $X$ is always holomorphically convex. In particular, $X$ should be a Stein manifold if it has no compact analytic subsets of positive dimension. Two preprints claim that both answers are no. The first one, of September 23, 2026, claims a $Y$ of dimension $2$ such that $X$ is not holomorphically convex [@openai2026shafsurface]. The second one, of October 5, 2026, claims a $Y$ of dimension $4$ such that $X$ has no compact analytic subset of positive dimension and is not a Stein manifold [@openai2026shaffourfold].
+Let $Y$ be a connected closed submanifold of $\mathbb{P}^N$, and let $X$ be its universal cover. Shafarevich asked if $X$ is always holomorphically convex. A special case is the question whether $X$ is a Stein manifold if it has no compact analytic subsets of positive dimension. Two preprints claim that both answers are no. The first one, of September 23, 2026, claims a $Y$ of dimension $2$ such that $X$ is not holomorphically convex [@openai2026shafsurface]. The second one, of October 5, 2026, claims a $Y$ of dimension $4$ such that $X$ has no compact analytic subset of positive dimension and is not a Stein manifold [@openai2026shaffourfold].
 
 ::: check chk:stei-further
 1. Find a strictly plurisubharmonic exhaustion function on $\{zw = 1\}$ in the coordinate $z \in \mathbb{C} \setminus \{0\}$.

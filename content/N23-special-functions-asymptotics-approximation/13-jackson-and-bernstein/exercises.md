@@ -58,7 +58,7 @@ Let $\lVert T \rVert_2 = \big( \frac{1}{2\pi} \int_0^{2\pi} |T|^2 \big)^{1/2}$. 
 :::
 
 ::: exercise exr:jkbn-net {level=3}
-Let $p$ be a real or complex polynomial of degree at most $n \ge 1$, and let $\lVert p \rVert$ be its maximum on $[-1, 1]$.
+Let $p$ be a real or complex polynomial of degree at most $n \ge 1$, and let $\lVert p \rVert$ be the maximum of $|p|$ on $[-1, 1]$.
 
 1. Let $S \subset [-1, 1]$ be a finite set such that each point of $[-1, 1]$ has a distance of at most $\frac{1}{2n^2}$ from $S$. Show that $\max_S |p| \ge \frac12 \lVert p \rVert$.
 2. Show the same for the points $\cos \frac{j\pi}{N}$ with $0 \le j \le N$, if $N \ge \pi n$. How many points does each part need for $n = 100$?

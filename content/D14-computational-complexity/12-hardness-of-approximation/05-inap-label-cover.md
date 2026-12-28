@@ -7,7 +7,7 @@ For the wide gaps of set cover we need a better first problem than MAX-3SAT. It 
 ## A game with two sides
 
 ::: definition def:inap-label-cover (Label cover) {lean="none: only used for reductions that are not in this library"}
-An instance $\Gamma$ of the [[label-cover-problem|**label cover problem**]] consists of
+An instance $\Gamma$ of the **label cover problem** consists of
 
 - a finite graph with a left side $U$, a right side $V$ and at least one edge. Each edge joins a vertex of $U$ with a vertex of $V$, and parallel edges are allowed,
 - two finite nonempty alphabets $\Sigma_U$ and $\Sigma_V$,
@@ -93,7 +93,7 @@ A player sees all $k$ questions before the first answer. So the answer to one qu
 For all $\varepsilon > 0$ and all sizes $p$ and $q$ of alphabets there is a constant $c < 1$ with this property. For each label cover instance $\Gamma$ with $|\Sigma_U| = p$, $|\Sigma_V| = q$ and $\mathrm{val}(\Gamma) \leq 1 - \varepsilon$, and for each $k \geq 1$, we have $\mathrm{val}(\Gamma^k) \leq c^k$.
 :::
 
-This is the [[parallel-repetition-theorem|**parallel repetition theorem**]] [@raz1998]. The original theorem is for all games of two players with one round. We state it without proof. The constant $c$ depends only on $\varepsilon$, $p$ and $q$, not on the size of the graph.
+This is the **parallel repetition theorem** [@raz1998]. The original theorem is for all games of two players with one round. We state it without proof. The constant $c$ depends only on $\varepsilon$, $p$ and $q$, not on the size of the graph.
 
 ::: corollary cor:inap-label-cover (Label cover with an arbitrary gap) {lean="none: rests on a theorem of Raz that is stated without proof"}
 By Raz's theorem the following holds for each $\eta$ with $0 < \eta < 1$. There are finite alphabets $\Sigma_U$, $\Sigma_V$ for which it is $\mathrm{NP}$-hard to distinguish label cover instances with $\mathrm{val}(\Gamma) = 1$ from instances with $\mathrm{val}(\Gamma) \leq \eta$.

@@ -1,0 +1,5 @@
+# The labels of figs/F8/f8-stbl-tree.py in Vietnamese.
+'yes': 'có'
+'no': 'không'
+alt:
+  f8-stbl-tree: "Một cây nhị phân gồm các câu hỏi. Gốc hỏi x có nhỏ hơn 5 hay không. Bên dưới gốc, bên trái là câu hỏi x nhỏ hơn 3 và bên phải là câu hỏi x nhỏ hơn 7, rồi đến x nhỏ hơn 2, 4, 6 và 8. Hàng cuối có các số từ 1 đến 8. Đường đi ứng với các câu trả lời lần lượt là không, có, không dẫn tới số 6, và được tô màu."

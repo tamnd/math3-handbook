@@ -7,7 +7,7 @@ How far does the sum of the errors stay small?
 ## A name for the exponent
 
 ::: definition def:anbv-level (Level of distribution)
-Let $0 < \theta \le 1$. The primes have the [[level-of-distribution|**level of distribution**]] $\theta$ if for all $\varepsilon > 0$ and $A > 0$ and all $x \ge 3$
+Let $0 < \theta \le 1$. The primes have the **level of distribution** $\theta$ if for all $\varepsilon > 0$ and $A > 0$ and all $x \ge 3$
 $$ \sum_{q \le x^{\theta - \varepsilon}} \ \max_{\gcd(a, q) = 1} \Big| \pi(x; q, a) - \frac{\operatorname{li}(x)}{\varphi(q)} \Big| = O_{A, \varepsilon}\Big( \frac{x}{(\log x)^A} \Big) . $$ {#eq:anbv-level}
 :::
 
@@ -19,7 +19,7 @@ Some authors leave out the $\varepsilon$ and ask for the sum over $q \le x^\thet
 
 ## The conjecture
 
-If the errors were random with the size $\sqrt{x / q}$, their sum for $q \le Q$ would be about $\sqrt{xQ}$. This is smaller than $x$ for all $Q$ up to $x$ divided by powers of the logarithm. So we can hope for more than $\frac12$. The [[elliott-halberstam-conjecture|**Elliott-Halberstam conjecture**]] says that *the primes have the level 1* [@elliotthalberstam1970]. In other words, for every fixed $\theta < 1$ the sum over $q \le x^\theta$ is $O_{A, \theta}(x (\log x)^{-A})$.
+If the errors were random with the size $\sqrt{x / q}$, their sum for $q \le Q$ would be about $\sqrt{xQ}$. This is smaller than $x$ for all $Q$ up to $x$ divided by powers of the logarithm. So we can hope for more than $\frac12$. The **Elliott-Halberstam conjecture** says that *the primes have the level 1* [@elliotthalberstam1970]. In other words, for every fixed $\theta < 1$ the sum over $q \le x^\theta$ is $O_{A, \theta}(x (\log x)^{-A})$.
 
 Could one replace $x^{1 - \varepsilon}$ by $x (\log x)^{-B}$? The random model would allow it, but the answer is no. Friedlander and Granville take one integer $a$ and add the errors $|\psi(x; q, a) - \frac{x}{\varphi(q)}|$ over the $q \le x (\log x)^{-B}$ that are prime to $a$. For every fixed $B > 0$ there are arbitrarily large $x$ and $a$ for which this sum is at least a positive constant times $x$ [@friedlandergranville1989]. In such a range a class has only a few primes, a power of $\log x$ of them. The conjecture for each fixed $\theta < 1$ is still open.
 

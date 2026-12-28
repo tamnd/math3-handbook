@@ -1,0 +1,8 @@
+# The labels of figs/D14/d14-pcpg-verifier.py in Vietnamese.
+'proof': 'chứng minh'
+'verifier': 'bộ kiểm chứng'
+'$\text{input } x$': '$\text{đầu vào } x$'
+'$\text{coins } \rho$': '$\text{đồng xu } \rho$'
+'accept or reject': 'chấp nhận hoặc bác bỏ'
+alt:
+  d14-pcpg-verifier: "Ở trên cùng là một hàng gồm 22 ô chứa các bit, với nhãn “chứng minh”. Các dấu chấm ở đầu bên phải cho biết rằng hàng này còn tiếp tục. Ba ô, số 4, 11 và 19, có khung đậm được tô màu, và chứa các bit 1, 0 và 1. Bên dưới là một hộp với từ “bộ kiểm chứng”. Ba mũi tên hai chiều nối hộp với ba ô này: một vị trí đi lên và một bit đi xuống. Từ bên trái, hai mũi tên đi vào hộp, một từ đầu vào x và một từ các đồng xu rho. Một mũi tên rời hộp ở bên phải tới dòng chữ “chấp nhận hoặc bác bỏ”."

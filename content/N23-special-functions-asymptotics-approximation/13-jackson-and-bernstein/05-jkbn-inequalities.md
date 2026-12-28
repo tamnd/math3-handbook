@@ -64,7 +64,7 @@ For $n = 0$ both sides are 0. For $n \ge 1$, @eq:jkbn-riesz gives $|T'(t)| \le \
 This is **Bernstein's inequality for trigonometric polynomials**. The substitution $x = \cos \theta$ brings it to the interval.
 
 ::: corollary cor:jkbn-bernstein-interval (Bernstein's inequality on an interval) {lean="none: Mathlib has no such inequality; the proof comes with the Lean file of the volume"}
-Let $p$ be a real or complex polynomial of degree at most $n$, and let $\lVert p \rVert$ be its maximum on $[-1, 1]$. Then for $|x| < 1$
+Let $p$ be a real or complex polynomial of degree at most $n$, and let $\lVert p \rVert$ be the maximum of $|p|$ on $[-1, 1]$. Then for $|x| < 1$
 $$ |p'(x)| \le \frac{n}{\sqrt{1 - x^2}} \, \lVert p \rVert . $$
 :::
 

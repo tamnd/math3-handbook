@@ -1,12 +1,12 @@
 ---
 title: "Sai số nhỏ hơn"
 source: content/D14-computational-complexity/05-randomized-classes/03-bppr-amplify.md
-source_hash: "3da6c9b4"
+source_hash: "5e3e3a29"
 translator: agent
 reviewed_by: ""
 ---
 
-Vì sao định nghĩa của $\mathrm{BPP}$ lại dùng số $\frac23$? Không có gì phụ thuộc vào số này. Ta chạy máy nhiều lần và lấy câu trả lời của đa số. Phép [[error-reduction|**giảm sai số**]] này biến một độ lợi nhỏ so với việc tung đồng xu thành gần như chắc chắn.
+Vì sao định nghĩa của $\mathrm{BPP}$ lại dùng số $\frac23$? Không có gì phụ thuộc vào số này. Ta chạy máy nhiều lần và lấy câu trả lời của đa số. Phép **giảm sai số** này biến một độ lợi nhỏ so với việc tung đồng xu thành gần như chắc chắn.
 
 ::: theorem thm:bppr-amplification (Bỏ phiếu theo đa số) {lean="none: Mathlib chưa có các lớp định nghĩa bằng đồng xu; @exr:bppr-lean phát biểu cận cho việc bỏ phiếu"}
 Cho $c, d \geq 1$ là các số nguyên, và cho $M$ là một máy xác suất chạy trong thời gian đa thức. Giả sử với mỗi đầu vào $x$ có độ dài $n \geq 2$, câu trả lời của $M$ về “$x \in A$” sai với xác suất không vượt quá $\frac12 - n^{-c}$. Khi đó có một máy xác suất chạy trong thời gian đa thức và trả lời sai trên mỗi $x$ như vậy với xác suất nhỏ hơn $2^{-n^d}$. Máy này chạy $M$ đúng $n^{2c + d}$ lần.
@@ -59,7 +59,7 @@ Với $\mathrm{PP}$ phương pháp này không dùng được. Trong lớp này,
 Một máy cho $\mathrm{NP}$ không cần tính chất đặc biệt nào: *mỗi* máy không tất định có đồng hồ đều quyết định một tập nào đó trong $\mathrm{NP}$. Vì vậy các từ $\langle N, x, 1^t \rangle$ sao cho $N$ chấp nhận $x$ trong vòng $t$ bước tạo thành một tập $\mathrm{NP}$-đầy đủ. Với $\mathrm{BPP}$, cách làm này không còn đúng. Nếu một máy chấp nhận một đầu vào nào đó với xác suất $\frac12$, thì máy đó không phải là máy cho bất kỳ tập nào của $\mathrm{BPP}$. Khoảng cách giữa $\frac13$ và $\frac23$ là một lời hứa về máy trên mọi đầu vào, và từ bảng chuyển của máy ta không thấy được lời hứa có được giữ hay không. Có một khái niệm riêng cho những câu hỏi thuộc loại này.
 
 ::: definition def:bppr-promise (Bài toán có hứa hẹn) {lean="none: Mathlib chưa có những lớp như vậy"}
-Một [[promise-problem|**bài toán có hứa hẹn**]] là một cặp $(Y, N)$ gồm hai tập từ rời nhau. Một máy *giải* bài toán này nếu máy chấp nhận các từ trong $Y$ và bác bỏ các từ trong $N$. Trên mọi từ khác, máy có thể làm bất cứ điều gì. Bài toán $(Y, N)$ thuộc $\mathrm{prBPP}$ nếu có một máy xác suất chạy trong thời gian đa thức, chấp nhận mỗi từ $x \in Y$ với xác suất ít nhất là $\frac23$ và mỗi từ $x \in N$ với xác suất không vượt quá $\frac13$. Một *phép quy dẫn* từ $(Y, N)$ về $(Y', N')$ là một hàm $f$ tính được trong thời gian đa thức, với $f(Y) \subseteq Y'$ và $f(N) \subseteq N'$.
+Một **bài toán có hứa hẹn** là một cặp $(Y, N)$ gồm hai tập từ rời nhau. Một máy *giải* bài toán này nếu máy chấp nhận các từ trong $Y$ và bác bỏ các từ trong $N$. Trên mọi từ khác, máy có thể làm bất cứ điều gì. Bài toán $(Y, N)$ thuộc $\mathrm{prBPP}$ nếu có một máy xác suất chạy trong thời gian đa thức, chấp nhận mỗi từ $x \in Y$ với xác suất ít nhất là $\frac23$ và mỗi từ $x \in N$ với xác suất không vượt quá $\frac13$. Một *phép quy dẫn* từ $(Y, N)$ về $(Y', N')$ là một hàm $f$ tính được trong thời gian đa thức, với $f(Y) \subseteq Y'$ và $f(N) \subseteq N'$.
 :::
 
 Một tập $A$ là bài toán có hứa hẹn $(A, \overline{A})$, trong đó lời hứa là rỗng. Bây giờ cách dựng thông thường dùng được.

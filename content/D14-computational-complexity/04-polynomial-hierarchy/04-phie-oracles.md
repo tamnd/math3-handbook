@@ -14,7 +14,7 @@ An *oracle machine* is a machine of @def:tihi-machine with one more tape, the *q
 3. A set $B$ is *reducible to $A$ in polynomial time*, written $B \leq_T^p A$, if $B \in \mathrm{P}^A$.
 :::
 
-These are the [[oracle-complexity-class|**classes with an oracle**]] and the [[polynomial-time-turing-reduction|**polynomial-time Turing reduction**]]. It is $\leq_T$ of F5 (@def:ahier-turing-reducible) with a polynomial time bound.
+These are the **classes with an oracle** and the **polynomial-time Turing reduction**. It is $\leq_T$ of F5 (@def:ahier-turing-reducible) with a polynomial time bound.
 
 A machine with time bound $p(n)$ asks only questions of length at most $p(n)$, and at most $p(n)$ of them.
 
