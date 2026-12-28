@@ -861,6 +861,9 @@ symbols:
     concept: trace
     volume: A1
     local:
+      - scope: G14/05-serre-duality
+        meaning: 'the trace of a class in the cohomology of the dualizing sheaf in the top degree, an element of the field k'
+        concept: dualizing-sheaf
       - scope: F14/06-rigid-categories
         meaning: 'the trace of an endomorphism of a spherical category, a morphism from the unit I to itself'
       - scope: N24/02-fredholm-determinant
@@ -11259,6 +11262,8 @@ symbols:
     concept: chaitin-omega
     volume: F5
     local:
+      - scope: G14/05-serre-duality
+        meaning: 'the rational differential forms of a curve with the function field K, as \Omega_K'
       - scope: G9/08-cobordism
         meaning: 'the group \Omega_n of the closed oriented n-manifolds up to oriented cobordism, and the oriented cobordism ring \Omega_*'
       - scope: N12/12-scattering
@@ -13414,6 +13419,8 @@ symbols:
     concept: residue-of-differential
     volume: G6
     local:
+      - scope: G14/05-serre-duality
+        meaning: 'the residue of a rational form \omega at a closed point P of a smooth curve over an algebraically closed field, as \operatorname{Res}_P\omega'
       - scope: G7/07-bezout-theorem
         meaning: the resultant of two forms F and G with respect to the variable y, as Res_y(F, G)
   - latex: '\operatorname{per}_{.}'
@@ -13667,6 +13674,8 @@ symbols:
     concept: positive-definite-kernel
     volume: C5
     local:
+      - scope: G14/05-serre-duality
+        meaning: 'the residue field at a closed point P, as a sheaf with the one stalk at P'
       - scope: T5/01-absolute-values
         meaning: the field of the Laurent series over a field k with finitely many negative exponents, as k((t))
       - scope: A7/02-localization
@@ -14329,6 +14338,9 @@ symbols:
     concept: field-trace
     volume: D5
     local:
+      - scope: G14/05-serre-duality
+        meaning: 'the trace of a rational form \omega under a finite morphism of curves'
+        concept: trace-of-differentials
       - scope: T2/02-norm-trace-discriminant
         meaning: the trace of an element of a number field, from the field to Q
   # D5 Coding Theory, Chapter 9
@@ -16167,6 +16179,9 @@ symbols:
   - latex: '\operatorname{Ext}^{.}_{.}(., .)'
     meaning: 'the Ext group of degree i of two modules over a ring R, as Ext^i_R(M, N)'
     volume: A10
+    local:
+      - scope: G14/05-serre-duality
+        meaning: 'the Ext group of degree i of two sheaves of modules on a scheme X, as \operatorname{Ext}^i_X(\mathcal{F}, \mathcal{G})'
   - latex: '\operatorname{Tor}_{.}^{.}(., .)'
     meaning: 'the Tor group of degree i of two modules over a ring R, as Tor_i^R(M, N)'
     volume: A10
@@ -21344,4 +21359,20 @@ symbols:
   - latex: '\operatorname{reg}\mathcal{F}'
     meaning: 'the Castelnuovo-Mumford regularity of a coherent sheaf on projective space over a field'
     concept: castelnuovo-mumford-regularity
+    volume: G14
+  # G14 Cohomology of Schemes, Chapter 5
+  - latex: '\mathcal{E}xt^{.}(., .)'
+    meaning: 'the Ext sheaf of degree i of two sheaves of modules, the derived functor of the sheaf of homomorphisms'
+    concept: sheaf-ext
+    volume: G14
+  - latex: 'V^\vee'
+    meaning: 'the dual \operatorname{Hom}_k(V, k) of a vector space V over the field k'
+    volume: G14
+  - latex: '\omega^\circ_{.}'
+    meaning: 'the dualizing sheaf of a projective scheme X, as \omega^\circ_X'
+    concept: dualizing-sheaf
+    volume: G14
+  - latex: 'f^!'
+    meaning: 'the right adjoint of the derived direct image under a proper morphism f'
+    concept: grothendieck-duality
     volume: G14

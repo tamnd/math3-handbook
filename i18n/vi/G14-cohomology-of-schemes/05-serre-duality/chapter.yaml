@@ -1,0 +1,9 @@
+title: "Đối ngẫu Serre"
+budget: 44
+concepts: [sheaf-ext, local-to-global-ext-spectral-sequence, dualizing-sheaf, cohen-macaulay-scheme, serre-duality-scheme, enriques-severi-lemma, local-complete-intersection, trace-of-differentials, grothendieck-duality]
+figures: [g14-sdua-quartic, g14-sdua-planes, g14-sdua-local-global, g14-sdua-embedding, g14-sdua-ladder, g14-sdua-koszul, g14-sdua-connected, g14-sdua-residues, g14-sdua-repartition]
+sources: [serre1955, serre1955b, zariski1952, grothendieck1958, serre1965, hartshorne1966, tate1968, altmankleiman1970, hartshorne1977, migliorenagel2002, eisenbud1995, vakil2025, stacksproject2026, mathlib2026, openai2026smallcm]
+source: content/G14-cohomology-of-schemes/05-serre-duality/chapter.yaml
+source_hash: "f4dd2003"
+translator: agent
+reviewed_by: ""
