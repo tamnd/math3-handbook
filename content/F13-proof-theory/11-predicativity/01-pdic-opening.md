@@ -45,7 +45,7 @@ If $\Gamma_0$ were only the end of a game with names, it would not need a chapte
 2. *A theory of Chapter 10.* The proof-theoretic ordinal of $\mathsf{ATR}_0$, in the sense of @def:gent-proof-theoretic-ordinal, is $\Gamma_0$ (@thm:pdic-atr).
 3. *Finite trees.* J. B. Kruskal proved in 1960 that among infinitely many finite trees there is always one that embeds in a later one [@kruskal1960]. In @sec:pdic-kruskal each ordinal below $\Gamma_0$ becomes such a tree.
 
-In all three places a derivation, or an embedding, is turned into an ordinal by the functions $\varphi_{\alpha}$. So we begin with them.
+In all three places a derivation, or a tree, is turned into an ordinal by the functions $\varphi_{\alpha}$. So we begin with them.
 
 ::: check chk:pdic-opening
 

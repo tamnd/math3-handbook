@@ -19,7 +19,7 @@ The set of the *reachable* ordinals is the smallest set of ordinals with these t
 2. if $\vdash^{\alpha}_{\rho} \mathrm{TI}_\sqsubset(X)$ for some $\sqsubset$ as above, and $\alpha$ and $\rho$ are in it, then the type of $\sqsubset$ and all smaller ordinals are in it.
 :::
 
-In part 2 the order $\sqsubset$ has a type. Indeed, by @thm:pdic-predicative-elimination there is a derivation without cuts. Below $\mathrm{TI}_\sqsubset(X)$ it has no set quantifiers, so it is one of Chapter 4, and its end formula is true for every set $X$. By @prop:gent-ti-truth the relation $\sqsubset$ is well-founded.
+In part 2 the order $\sqsubset$ has a type. Indeed, by @thm:pdic-predicative-elimination there is a derivation without cuts. Its end formula $\mathrm{TI}_\sqsubset(X)$ has no set quantifier, so no formula in it has one, and it is a derivation of Chapter 4. So $\mathrm{TI}_\sqsubset(X)$ is true for every set $X$. By @prop:gent-ti-truth the relation $\sqsubset$ is well-founded.
 
 This definition is made for this book. It keeps the idea of Kreisel and leaves out much: it does not ask *how* a person would come to an infinite derivation. The systems of the literature follow below. We begin with the ordinals below $\varepsilon_0$, because Peano arithmetic proves for each of them that induction works (@thm:gent-lower).
 
@@ -43,11 +43,11 @@ Let $\alpha, \rho < \Gamma_0$ and $\vdash^{\alpha}_{\rho} \mathrm{TI}_\sqsubset(
 
 Steps 1 and 3 are where the functions of Veblen come in. The levels give the index, the height gives the argument, and no use of $\varphi$ on ordinals below $\Gamma_0$ leads out of $\Gamma_0$.
 
-Look at the numbers of the first step. There $\alpha < \omega \cdot 4$ and $\rho = \omega + 1$. If we remove the cuts as in @ex:pdic-heights, first those of rank $\omega$ and then the finite ones, we get the height $\varphi_1(\omega^{\alpha})$, and $\alpha > \omega$. This is far above $\varepsilon_0$. So the bound that we get for the type is not sharp, but nothing in the climb needs a sharp one.
+In the first step above, take the two uses of the theorem at the end of @ex:pdic-heights, with $\alpha > \omega$ in the place of $\omega$. They give the height $\varphi_1(\omega^{\alpha})$. This is far above $\varepsilon_0$. So the bound for the type is not sharp, but nothing in the climb needs a sharp one.
 
 ## The systems of Feferman and Schütte
 
-A person writes finite proofs. For an ordinal $\alpha$, given by a code, there is a theory $\mathsf{RA}_{\alpha}$ with variables $X^{\beta}$ for $\beta \le \alpha$ and with axioms that give the sets of these levels. Now call an ordinal *predicatively provable* if it comes from 0 by the following rule. Let $\alpha$ be predicatively provable, and let $\mathsf{RA}_{\alpha}$ prove for a computable linear order that each nonempty set of level 0 has a first member. Then the type of this order is predicatively provable. This is the rule of Kreisel, as Feferman states it [@feferman2005].
+A person writes finite proofs. For an ordinal $\alpha$, given by a code, there is a theory $\mathsf{RA}_{\alpha}$ with variables $X^{\beta}$ for $\beta \le \alpha$. Here the index is the level itself, so $\beta = 0$ is allowed too. The axioms say that the sets of each level are closed under certain definitions. They do not say that there are no other sets. Now call an ordinal *predicatively provable* if it comes from 0 by the following rule. Let $\alpha$ be predicatively provable, and let $\mathsf{RA}_{\alpha}$ prove for a computable linear order that each nonempty set $X^0$ has a first member. Then the type of this order is predicatively provable. This is the rule of Kreisel, as Feferman states it [@feferman2005].
 
 ::: theorem thm:pdic-gamma-lower (Feferman and Schütte: the exact limit) {lean="none: stated without proof"}
 The first ordinal that is not predicatively provable is $\Gamma_0$.

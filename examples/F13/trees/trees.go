@@ -14,7 +14,7 @@ import (
 	"github.com/tamnd/math3-handbook/examples/F13/veblen"
 )
 
-// Tree is a finite rooted tree.
+// Tree is a finite rooted tree. A tree must not contain itself. A subtree that is used twice counts twice.
 type Tree = hydra.Hydra
 
 // MaxNodes is the largest number of nodes for which All makes the list of all trees.
@@ -180,10 +180,14 @@ func All(n int) ([]Tree, error) {
 }
 
 // LongestBad returns a longest sequence T_1, T_2, ... in which T_i has at most k + i nodes and no tree embeds in a later
-// one. It tries all sequences, and it gives up after the given number of trees.
+// one. It tries all sequences. It gives up after the given number of trees, or if it needs a tree with more than
+// MaxNodes nodes.
 func LongestBad(k, limit int) ([]Tree, error) {
 	if k < 0 {
 		return nil, fmt.Errorf("%d: %w", k, ErrStart)
+	}
+	if k >= MaxNodes { // T_1 can have k + 1 nodes
+		return nil, fmt.Errorf("k = %d: %w", k, ErrNodes)
 	}
 	var best, seq []Tree
 	var pool []Tree // the trees with at most k + len(seq) nodes, and more
@@ -197,7 +201,7 @@ func LongestBad(k, limit int) ([]Tree, error) {
 		for len(sizes) <= n {
 			list, err := All(len(sizes))
 			if err != nil {
-				return fmt.Errorf("%w: %w", ErrLimit, err)
+				return err
 			}
 			pool = append(pool, list...)
 			sizes = append(sizes, len(pool))

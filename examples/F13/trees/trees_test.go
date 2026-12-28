@@ -2,6 +2,7 @@ package trees
 
 import (
 	"errors"
+	"math"
 	"testing"
 
 	"github.com/tamnd/math3-handbook/examples/F13/veblen"
@@ -238,7 +239,9 @@ func TestCode(t *testing.T) {
 	if veblen.Compare(Ordinal(u), c) != 0 {
 		t.Errorf("%v", Ordinal(u))
 	}
-	t.Logf("%v has a tree with %d nodes", c, Nodes(u))
+	if Nodes(u) != 32 {
+		t.Errorf("%v has a tree with %d nodes", c, Nodes(u))
+	}
 }
 
 // TestLongestBad has the longest bad sequences for k = 0, 1, 2.
@@ -266,8 +269,16 @@ func TestLongestBad(t *testing.T) {
 	if _, err := LongestBad(2, 3); !errors.Is(err, ErrLimit) {
 		t.Errorf("limit 3: %v", err)
 	}
-	if _, err := LongestBad(3, 20000); !errors.Is(err, ErrLimit) {
-		t.Errorf("k = 3: %v", err)
+	if _, err := LongestBad(3, 20000); !errors.Is(err, ErrLimit) || errors.Is(err, ErrNodes) {
+		t.Errorf("k = 3, limit 20000: %v", err)
+	}
+	if _, err := LongestBad(3, 1000000); !errors.Is(err, ErrNodes) || errors.Is(err, ErrLimit) {
+		t.Errorf("k = 3, limit 1000000: %v", err)
+	}
+	for _, k := range []int{MaxNodes, math.MaxInt} {
+		if _, err := LongestBad(k, 10); !errors.Is(err, ErrNodes) {
+			t.Errorf("k = %d: %v", k, err)
+		}
 	}
 }
 

@@ -20199,7 +20199,7 @@ symbols:
     concept: ramified-analysis
     volume: F13
   - latex: '\mathsf{RA}_{.}'
-    meaning: 'the system of ramified analysis with sets of the levels up to an ordinal \alpha, as \mathsf{RA}_\alpha'
+    meaning: 'the system of ramified analysis with the variables X^\beta for \beta \le \alpha, as \mathsf{RA}_\alpha'
     concept: ramified-analysis
     volume: F13
   - latex: '\varepsilon_X'

@@ -127,7 +127,7 @@ So $g(S) > g(T)$. With the special case $h(T) = \varphi_2(0) + 1$. The trees hav
 :::
 
 ::: solution exr:pdic-closed-words
-The letters are finitely many, so with $=$ they are a well-quasi-order. By the lemma of Higman the words are one too. Call $m \in W$ *minimal* if no other word of $W$ can be found in it. Two different minimal words cannot be found in each other. If there were infinitely many, they would be a bad sequence. So there are finitely many, $m_1, \dots, m_k$.
+The letters are finitely many, so with $=$ they are a well-quasi-order. By the lemma of Higman the words are one too. Call $m \in W$ *minimal* if no other word of $W$ can be found in it. Two different minimal words cannot be found in each other. If there were infinitely many, they would be a bad sequence. So there are finitely many, $m_1, \dots, m_k$ ($k = 0$ if $W$ is empty).
 
 If some $m_i$ can be found in $w$, then $w \in W$, because $W$ is closed under more letters. Let $w \in W$. Among the words of $W$ that can be found in $w$ take one of least length. It is minimal, since a word found in it is found in $w$ too and is shorter if it is a different one.
 
@@ -191,7 +191,7 @@ $T_1$ cannot be the tree with one node if there is a second tree, since this tre
 
 *$k = 2$.* $T_1$ has at most three nodes. With the path of two nodes we get the length 2 as before. If $T_1$ is the path with three nodes, all later trees have the height 0 or 1. They are stars, and the number of leaves must fall. $T_2$ has at most four nodes, so at most three leaves. The sequence is the path with three nodes and then the stars with $3, 2, 1, 0$ leaves, with the length 5. If $T_1$ is the star with two leaves, then no later tree has a node with two children. They are paths with $4, 3, 2, 1$ nodes, and the length is 5 again. So 5 is the longest length. The program gives 2 and 5 too.
 
-For each $k$ there are finitely many choices for each $T_i$. If the bad sequences had no longest one, there would be bad sequences of every length, and the lemma of Kőnig would give an infinite one, against the theorem of Kruskal. So the search ends. But for $k = 3$ the function stops only at its limit.
+For each $k$ there are finitely many choices for each $T_i$. If the bad sequences had no longest one, there would be bad sequences of every length, and the lemma of Kőnig would give an infinite one, against the theorem of Kruskal. So the search ends. But for $k = 3$ the function does not find the end. With a small limit it stops at the limit. With a larger one it stops because it needs trees with 11 nodes, and `All` lists only trees with at most 10.
 :::
 
 ::: solution exr:pdic-lean-falling

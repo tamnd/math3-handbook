@@ -4,6 +4,7 @@ import (
 	"cmp"
 	"errors"
 	"fmt"
+	"math"
 )
 
 // Table is the beginning f(0), ..., f(N-1) of a one-to-one function on the numbers.
@@ -15,11 +16,12 @@ var (
 	ErrPlace = errors.New("the number is outside of the table")
 )
 
-// NewTable returns the table with the given values. It refuses negative values and values that occur twice.
+// NewTable returns the table with the given values. It refuses negative values, values that occur twice, and
+// math.MaxInt, since a coefficient in Falling can be the value plus 1.
 func NewTable(values ...int) (Table, error) {
 	seen := map[int]bool{}
 	for i, v := range values {
-		if v < 0 || seen[v] {
+		if v < 0 || v == math.MaxInt || seen[v] {
 			return Table{}, fmt.Errorf("value %d at %d: %w", v, i, ErrTable)
 		}
 		seen[v] = true
@@ -117,7 +119,8 @@ func (t Table) compareExponents(x, y Exponent) int {
 	}
 }
 
-// ComparePowers compares two sums that come from Falling of the same table.
+// ComparePowers compares two sums that come from Falling of the same table. It can panic if a number in them is
+// outside of the table.
 func (t Table) ComparePowers(a, b []Power) int {
 	for i := 0; i < len(a) && i < len(b); i++ {
 		if c := t.compareExponents(a[i].Exp, b[i].Exp); c != 0 {

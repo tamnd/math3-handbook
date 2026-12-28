@@ -14,6 +14,8 @@ Let $\le$ be a quasi-order on a set $Q$. A finite or infinite sequence $q_0, q_1
 
 A well-order is one, since in a bad sequence each member is smaller than all earlier ones. A finite set with $=$ is one, because some member comes twice. The pairs of natural numbers with the order in each place are one: this is the lemma of Dickson (@thm:noeth-dickson). The natural numbers with "is a divisor of" are not, because the prime numbers are a bad sequence.
 
+The word already occurs in @sec:noeth-dickson. There it means an order with no infinite falling sequence and no infinite set of members no two of which are comparable. @exr:pdic-not-well shows that both definitions say the same.
+
 In the definition we get one pair $i < j$. We can always have much more.
 
 ::: lemma lem:pdic-rising-part (A part that goes up) {lean="none: planned as a tie to WellQuasiOrdered of Mathlib"}
@@ -44,7 +46,7 @@ is bad. In @fig:pdic-bad-sequence you see this for $n = 2$. Two of the $q$ make 
 The step of the proof, with $n = 2$. Above is the smallest bad sequence, and below it are parts that are supposed to be bad. A dashed line joins a part with the member that it belongs to. The path that keeps $q_0$ and $q_1$ and then goes down to the parts is a bad sequence with a smaller member at the place 2.
 :::
 
-The choice of $q_i$ looks at all infinite bad sequences at once, and it is made infinitely often. This is ordinary mathematics, but the weak theories of Chapter 10 cannot follow it. The definition is not predicative either: the sequence is chosen among all sequences, itself included.
+The choice of $q_i$ looks at all infinite bad sequences at once, and it is made infinitely often. This is ordinary mathematics, but it is strong. At the end of this section we shall see that the theory $\mathsf{ATR}_0$ of Chapter 10 does not prove the theorem of Kruskal. The definition is not predicative either: the sequence is chosen among all sequences, itself included.
 
 The first use is about words. A word $u$ *embeds* in a word $v$ if we can find the letters of $u$ in $v$, in their order, each one or a larger one: $u = a_1 \dots a_m$, $v = b_1 \dots b_n$, and $a_i \le b_{j_i}$ for places $j_1 < \dots < j_m$.
 

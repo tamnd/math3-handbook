@@ -2,6 +2,7 @@ package veblen
 
 import (
 	"errors"
+	"math"
 	"math/rand"
 	"slices"
 	"testing"
@@ -155,7 +156,7 @@ func TestRefused(t *testing.T) {
 			t.Errorf("size %d: %v", n, err)
 		}
 	}
-	for _, f := range [][]int{{2, 0, 2}, {1, -1}} {
+	for _, f := range [][]int{{2, 0, 2}, {1, -1}, {math.MaxInt}, {0, math.MaxInt}} {
 		if _, err := NewTable(f...); !errors.Is(err, ErrTable) {
 			t.Errorf("table %v: %v", f, err)
 		}
@@ -172,6 +173,12 @@ func TestRefused(t *testing.T) {
 	}
 	if _, err := f.Falling(4); !errors.Is(err, ErrPlace) {
 		t.Errorf("stage 4: %v", err)
+	}
+	if f, err = NewTable(math.MaxInt - 1); err != nil {
+		t.Fatal(err)
+	}
+	if a, err := f.Falling(0); err != nil || a[0].Coeff != math.MaxInt {
+		t.Errorf("the largest value: %v, %v", a, err)
 	}
 }
 
