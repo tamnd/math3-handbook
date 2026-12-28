@@ -1,7 +1,7 @@
 ---
 title: Giới hạn và kỳ vọng
 source: content/P3-probability-theory/02-expectation-integral/03-pexp-limits.md
-source_hash: "cc2ef68c"
+source_hash: "593456e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $$ \mathbb{E}\Big[\sum_{i=1}^N X_i\Big] = \sum_{i \ge 1} \mathbb{E}\big[X_i \mat
 trong đó bước cuối là công thức đuôi cho một biến nhận giá trị nguyên (@prop:tail-formula).
 :::
 
+::: lean prop:pexp-random-sum
+:::
+
 Điều kiện được thỏa khi $N$ độc lập với cả dãy, như trong P1. Nó cũng được thỏa khi các $X_i$ độc lập và quyết định $N \ge i$, tức là dùng số hạng $X_i$, chỉ phụ thuộc vào $X_1, \ldots, X_{i-1}$. Khi đó $N$ là một thời điểm dừng (Chương 10). Với $N$ có phân phối Poisson với kỳ vọng $3$ và các $X_i$ có phân phối mũ với kỳ vọng $1$, $200\,000$ lần chạy với hạt giống $6$ cho kỳ vọng $2.9996$ của tổng ngẫu nhiên, và giá trị chính xác là $3$.
 
 ## Bao nhiêu khối lượng thoát đi
@@ -60,6 +63,9 @@ trong $[0, \infty]$, và giới hạn theo $K$ tồn tại vì biểu thức kh�
 Với mỗi $K > 0$, $X_n = \min(X_n, K) + (X_n - K)^+$. Phần bị chặn tiến tới $\min(X, K)$ hầu chắc chắn và bị chặn bởi hằng số $K$, nên $\mathbb{E}[\min(X_n, K)] \to \mathbb{E}[\min(X, K)]$. Do đó
 $$ \limsup_n \mathbb{E}[X_n] = \mathbb{E}[\min(X, K)] + \limsup_n \mathbb{E}\big[(X_n - K)^+\big] . $$
 Khi $K \to \infty$, $\mathbb{E}[\min(X, K)] \uparrow \mathbb{E}[X]$ theo hội tụ đơn điệu, và $\mathbb{E}[X] < \infty$. Vậy số hạng thứ hai hội tụ tới $\limsup_n \mathbb{E}[X_n] - \mathbb{E}[X]$, và nó không tăng theo $K$ vì $(x - K)^+$ cũng như vậy. Vế trái $\ge 0$ theo bổ đề Fatou. Nếu vế phải bằng $0$ thì $\limsup_n \mathbb{E}[X_n] = \mathbb{E}[X] \le \liminf_n \mathbb{E}[X_n]$, lại theo bổ đề Fatou, nên các kỳ vọng hội tụ.
+:::
+
+::: lean prop:pexp-escape
 :::
 
 Với các gai và $n > K$, $\mathbb{E}[(X_n - K)^+] = (n - K)/n \to 1$, nên khối lượng thoát đi bằng $1$ với mỗi $K$, đúng bằng $\limsup \mathbb{E}[X_n] - \mathbb{E}[X] = 1 - 0$. Vì $x \mathbf{1}\{x > 2K\} \le 2 (x - K)^+ \le 2x \mathbf{1}\{x > K\}$ với $x \ge 0$, lượng thoát đi bằng $0$ đúng khi các kỳ vọng đuôi $\mathbb{E}[X_n \mathbf{1}\{X_n > K\}]$ nhỏ với $K$ lớn và $n$ lớn. Mục tiếp theo biến điều này thành một tính chất của một họ, tính khả tích đều.

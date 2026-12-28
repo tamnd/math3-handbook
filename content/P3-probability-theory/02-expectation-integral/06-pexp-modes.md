@@ -73,6 +73,9 @@ $$ \mathbb{P}(|X_n - c| > \varepsilon) \le F_n(c - \varepsilon) + 1 - F_n(c + \v
 The counterexamples: the spikes have $\mathbb{E}|X_n| = 1$, and they tend to $0$ almost surely. For the typewriter, $\mathbb{E}|X_n|^p = 2^{-k} \to 0$, and each point is hit once in each block $2^k \le n < 2^{k + 1}$, so $X_n(\omega)$ converges for no $\omega$. The flip has $|X_n - X| = 1$ and $X_n$ has the law of $X$.
 :::
 
+::: lean thm:pexp-modes
+:::
+
 @fig:pexp-typewriter draws the typewriter as a picture of the sample space against $n$.
 
 ::: figure fig:pexp-typewriter {fig=p3-pexp-typewriter width=1.0}
@@ -81,7 +84,7 @@ The typewriter sequence for $n = 1, \ldots, 63$. Column $n$ is the interval of $
 
 The simulation of @ex:pexp-four-sequences follows the next algorithm, which needs whole paths, since almost sure convergence is a property of paths.
 
-::: algorithm alg:pexp-modes (Simulate the modes of convergence)
+::: algorithm alg:pexp-modes (Simulate the modes of convergence) {lean="none: checked by the Go tests"}
 Input: a way to draw one path $n \mapsto X_n(\omega)$ and its limit $X(\omega)$, an index $n$, a number $m$ of paths and a tolerance $\varepsilon$.
 
 1. Set three counters to $0$: far, mean and settled.
@@ -148,6 +151,9 @@ For random variables $X$ and $Y$ put $d(X, Y) = \mathbb{E}\big[\min(|X - Y|, 1)\
 The function $t \mapsto \min(t, 1)$ is nondecreasing and subadditive on $[0, \infty)$, so $\min(|X - Z|, 1) \le \min(|X - Y|, 1) + \min(|Y - Z|, 1)$, and the triangle inequality follows by taking means. If $d(X, Y) = 0$, then $X = Y$ almost surely. For $0 < \varepsilon < 1$,
 $$ \varepsilon \, \mathbb{P}(|X - Y| > \varepsilon) \le d(X, Y) \le \varepsilon + \mathbb{P}(|X - Y| > \varepsilon) . $$
 The left inequality is Markov's inequality for $\min(|X - Y|, 1)$, and the right one splits the mean on the event $\{|X - Y| > \varepsilon\}$. Both directions of the equivalence follow.
+:::
+
+::: lean prop:pexp-metric-probability
 :::
 
 There is no such distance for almost sure convergence. In a metric space, a sequence converges when each subsequence has a further subsequence with the same limit. So by part 2 of @prop:pexp-subsequence, such a distance would make the typewriter converge almost surely to $0$. @exr:pexp-metric-probability asks for the details.

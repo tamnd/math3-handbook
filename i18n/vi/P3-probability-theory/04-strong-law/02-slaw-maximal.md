@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức cực đại Kolmogorov
 source: content/P3-probability-theory/04-strong-law/02-slaw-maximal.md
-source_hash: "eed16072"
+source_hash: "a964778f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Với $\lambda = 2$, giá trị lớn nhất đạt tới mức này với xác 
 ::: theorem thm:slaw-maximal (Bất đẳng thức cực đại Kolmogorov)
 Cho $X_1, \ldots, X_n$ độc lập, có kỳ vọng $0$ và phương sai hữu hạn, và đặt $S_k = X_1 + \cdots + X_k$. Khi đó với mỗi $\lambda > 0$,
 $$ \mathbb{P}\Big( \max_{k \le n} |S_k| \ge \lambda \Big) \le \frac{\operatorname{Var}(S_n)}{\lambda^2} = \frac{1}{\lambda^2} \sum_{k \le n} \operatorname{Var}(X_k) . $$
+:::
+
+::: lean thm:slaw-maximal
 :::
 
 Ý tưởng của chứng minh là dừng đường đi tại thời điểm đầu tiên $\tau$ mà nó rời khỏi dải $(-\lambda, \lambda)$, như trong @fig:slaw-maximal. Tại thời điểm đó $|S_\tau| \ge \lambda$, và sau đó đường đi tiếp tục với các số gia độc lập với quá khứ. Vậy tính trung bình, $S_n^2$ ít nhất bằng $S_\tau^2$.
@@ -79,6 +82,9 @@ $$ \mathbb{P}(S_n \ge \lambda) \ge \sum_{k \le n} \mathbb{P}(\tau = k) \, \mathb
 Với bất đẳng thức thứ hai, dùng số $k$ đầu tiên với $|S_k| \ge \lambda$, và biến cố $S_n - S_k$ cùng dấu với $S_k$ hoặc bằng $0$.
 :::
 
+::: lean prop:slaw-levy-inequality
+:::
+
 ::: example ex:slaw-levy-signs (Bất đẳng thức Lévy cho mười sáu dấu)
 Với $16$ dấu cân đối, chương trình đếm $2^{16}$ đường đi. Với $\lambda = 2, 4, 6$, nó tìm được $\mathbb{P}(\max_{k \le 16} S_k \ge \lambda) = 0.6291, 0.3323, 0.1435$, so với $2 \, \mathbb{P}(S_{16} \ge \lambda) = 0.8036, 0.4545, 0.2101$. Với các dấu cân đối, phép phản xạ đường đi sau thời điểm $\tau$ của chứng minh cho $\mathbb{P}(\max_{k \le n} S_k \ge \lambda) = \mathbb{P}(S_n \ge \lambda) + \mathbb{P}(S_n > \lambda)$ với các số nguyên $\lambda \ge 1$, nên cận chỉ mất số hạng $\mathbb{P}(S_n = \lambda)$.
 :::
@@ -97,6 +103,9 @@ Gọi $\tau$ là số $k \le n$ đầu tiên với $|S_k| > \lambda$, $\tau = \i
 Bình phương $S_T$ rồi lấy kỳ vọng. Với $j < k$, số hạng $X_j \mathbf{1}\{\tau \ge j\} \mathbf{1}\{\tau \ge k\}$ là một hàm của $X_1, \ldots, X_{k-1}$, và $X_k$ có kỳ vọng $0$, nên các số hạng chéo bằng không. Vậy
 $$ \mathbb{E}[S_T^2] = \sum_{k \le n} \mathbb{E}[X_k^2] \, \mathbb{P}(\tau \ge k) \ge \operatorname{Var}(S_n) \, \mathbb{P}(\tau > n) . $$
 Nếu $\tau > n$ thì $|S_T| = |S_n| \le \lambda$. Nếu $\tau = k \le n$ thì $|S_{k-1}| \le \lambda$ và $|X_k| \le c$, nên $|S_T| \le \lambda + c$. Vậy $\mathbb{E}[S_T^2] \le (\lambda + c)^2$, và $\{\tau > n\}$ chính là biến cố của bổ đề.
+:::
+
+::: lean lem:slaw-lower-maximal
 :::
 
 ::: example ex:slaw-stay-band (Ở lại trong một dải)

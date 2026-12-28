@@ -1,7 +1,7 @@
 ---
 title: Ứng dụng của luật mạnh
 source: content/P3-probability-theory/04-strong-law/07-slaw-uses.md
-source_hash: "9080ccbe"
+source_hash: "e5e29073"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \frac{N_t}{t} \to \frac{1}{\mu} \quad \text{hầu chắc chắn, khi } t \to 
 Theo @prop:slaw-iid-truncation, $S_n / n \to \mu$ trên một biến cố $E$ có xác suất $1$. Cố định một điểm của $E$. Vì $\mu > 0$ nên $S_n \to \infty$, do đó $N_t$ hữu hạn. Mỗi $S_n$ đều hữu hạn, nên $N_t \ge n$ khi $t \ge S_n$, và $N_t \to \infty$. Theo định nghĩa của $N_t$,
 $$ S_{N_t} \le t < S_{N_t + 1} , \quad \text{nên} \quad \frac{S_{N_t}}{N_t} \le \frac{t}{N_t} < \frac{S_{N_t + 1}}{N_t + 1} \cdot \frac{N_t + 1}{N_t} $$
 với $N_t \ge 1$. Cả hai đầu đều tiến tới $\mu$, vì $N_t \to \infty$ chạy qua các số nguyên. Vậy $t / N_t \to \mu$.
+:::
+
+::: lean prop:slaw-renewal
 :::
 
 Tốc độ $1/\mu$ không cần thêm tính chất nào khác của phân phối của $T_1$. Việc nghiên cứu $N_t$ sâu hơn tốc độ của nó là lý thuyết đổi mới, mà P4 sẽ phát triển.
@@ -74,11 +77,14 @@ $$ F_n(x) - F(x) \ge F_n(x_j) - F(x_{j+1}-) \ge F_n(x_j) - F(x_j) - \frac1m . $$
 Vậy $D_n \le R_{n,m} + 1/m$, trong đó $R_{n,m}$ là số lớn nhất trong các số $|F_n(x_j) - F(x_j)|$ và $|F_n(x_j-) - F(x_j-)|$ với $1 \le j \le m - 1$. Hai đầu $j = 0$ và $j = m$ không đóng góp gì, vì $F_n$ và $F$ trùng nhau tại đó. Chỉ có hữu hạn điểm như vậy, nên $R_{n,m} \to 0$ hầu chắc chắn, và $\limsup_n D_n \le 1/m$ hầu chắc chắn. Lấy giao của các biến cố ứng với $m = 2, 3, \ldots$.
 :::
 
+::: lean prop:slaw-glivenko-cantelli
+:::
+
 Cận trên đúng trong $D_n$ lấy trên mọi $x$ thực, nhưng nó dễ tính. Với $F$ liên tục và các giá trị đã sắp xếp $X_{(1)} \le \cdots \le X_{(n)}$, khoảng cách lớn nhất đạt được tại một bước nhảy của $F_n$ hoặc ngay trước bước nhảy đó. Vậy
 $$ D_n = \max_{1 \le i \le n} \max\Big( \frac{i}{n} - F(X_{(i)}), \; F(X_{(i)}) - \frac{i-1}{n} \Big) . $$
 @alg:slaw-glivenko tính đại lượng này.
 
-::: algorithm alg:slaw-glivenko (Khoảng cách sup của một phân phối thực nghiệm)
+::: algorithm alg:slaw-glivenko (Khoảng cách sup của một phân phối thực nghiệm) {lean="none: được các phép thử Go kiểm tra"}
 Sắp xếp mẫu, rồi lấy khoảng cách lớn nhất trước và sau mỗi bước nhảy.
 
 ```go file=examples/P3/series/series.go region=glivenko
@@ -126,7 +132,7 @@ Các tỉ số nằm trong khoảng từ chừng $-1$ đến $1$. Một giá tr�
 Tỉ số $S_n / \sqrt{2 n \log \log n}$ cho mười đường đi có hạt giống của các dấu cân đối, theo $\log_{10} n$ với $n$ từ $10^2$ đến $10^6$, cùng các đường thẳng $\pm 1$ (nét đứt). Phần lớn thời gian các đường đi nằm trong dải. Một vài đường đi vượt qua $\pm 1$ trong một lúc, điều mà định lý cho phép tại các $n$ hữu hạn.
 :::
 
-::: proposition prop:slaw-lil (Luật lôgarit lặp)
+::: proposition prop:slaw-lil (Luật lôgarit lặp) {lean="none: sách phát biểu luật này ở đây mà không chứng minh, và Mathlib không có nó"}
 Cho $X_1, X_2, \ldots$ độc lập cùng phân phối với kỳ vọng $0$ và phương sai $\sigma^2 \in (0, \infty)$. Khi đó, hầu chắc chắn,
 $$ \limsup_{n \to \infty} \frac{S_n}{\sqrt{2 \sigma^2 n \log \log n}} = 1 , \qquad \liminf_{n \to \infty} \frac{S_n}{\sqrt{2 \sigma^2 n \log \log n}} = -1 . $$
 :::

@@ -19,7 +19,7 @@ The density of a heavy tailed law, a Student law with one and a half degrees of 
 
 ## The theorem
 
-::: theorem thm:slaw-three-series (Kolmogorov's three series theorem)
+::: theorem thm:slaw-three-series (Kolmogorov's three series theorem) {lean="none: this library has only one direction, that the sum converges almost surely when the three series converge, not the converse"}
 Let $X_1, X_2, \ldots$ be independent, let $c > 0$, and let $Y_n = X_n \mathbf{1}\{|X_n| \le c\}$. Then $\sum_n X_n$ converges almost surely if and only if the three series
 $$ \text{(i)} \ \sum_n \mathbb{P}(|X_n| > c) , \qquad \text{(ii)} \ \sum_n \mathbb{E}[Y_n] , \qquad \text{(iii)} \ \sum_n \operatorname{Var}(Y_n) $$
 all converge. If one of them diverges, then $\sum_n X_n$ diverges almost surely.
@@ -63,7 +63,7 @@ $$ \sum_n \Big( \mathbb{P}(X_n > 1) + \mathbb{E}[X_n \mathbf{1}\{X_n \le 1\}] \B
 In short, $\sum_n X_n < \infty$ almost surely if and only if $\sum_n \mathbb{E}[\min(X_n, 1)] < \infty$.
 :::
 
-::: algorithm alg:slaw-three-series (The three series of a discrete law)
+::: algorithm alg:slaw-three-series (The three series of a discrete law) {lean="none: checked by the Go tests"}
 For a law given by its values and their probabilities for each $n$, the program adds up to $N$ the three series of @thm:slaw-three-series at the level $c$. Each term is exact, so the only error is the tail beyond $N$. The test checks it on the terms $\pm 1/n$, where the first two series are $0$ and the third is $\sum_n n^{-2} = \pi^2/6$.
 
 ```go file=examples/P3/series/series.go region=three

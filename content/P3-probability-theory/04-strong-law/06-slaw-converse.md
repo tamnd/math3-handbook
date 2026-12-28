@@ -37,6 +37,9 @@ since $\mathbb{P}(Y > t) \le \mathbb{P}(Y > n)$ for $n \le t < n + 1$. The event
 Now $X_n = S_n - S_{n-1}$, so $|X_n| \le |S_n| + |S_{n-1}|$. On $A_n$ one of the two terms is more than $C n / 2$. So $|S_n| / n > C/2$, or $n \ge 2$ and $|S_{n-1}| / (n-1) > |S_{n-1}| / n > C/2$, since $S_0 = 0$. Hence $\limsup_n |S_n| / n \ge C/2$ almost surely. Take $C = 1, 2, 3, \ldots$ and intersect the countably many events of probability $1$.
 :::
 
+::: lean thm:slaw-converse
+:::
+
 With @prop:slaw-iid-truncation, the theorem gives a complete answer for i.i.d. sequences. If $S_n / n$ converges almost surely to a finite limit $c$, then $\mathbb{E}[|X_1|] < \infty$, and then $c = \mathbb{E}[X_1]$. The Cauchy law fails the test, and its running means behave as @ex:slaw-cauchy-means shows.
 
 ::: pitfall pit:slaw-symmetric-centre (A symmetric law need not have a mean)
@@ -55,6 +58,9 @@ Let $X_1, X_2, \ldots$ be i.i.d. and nonnegative, with $\mathbb{E}[X_1] = \infty
 Fix $M > 0$. The variables $\min(X_k, M)$ are i.i.d. and bounded, so by @prop:slaw-iid-truncation,
 $$ \liminf_{n \to \infty} \frac{S_n}{n} \ge \lim_{n \to \infty} \frac1n \sum_{k \le n} \min(X_k, M) = \mathbb{E}[\min(X_1, M)] \quad \text{almost surely.} $$
 As $M = 1, 2, 3, \ldots$ grows, $\min(X_1, M)$ increases to $X_1$, so $\mathbb{E}[\min(X_1, M)] \to \infty$ by @thm:mct-monotone. Intersect the countably many events.
+:::
+
+::: lean prop:slaw-infinite-mean
 :::
 
 ::: example ex:slaw-pareto-infinite (A Pareto law with an infinite mean)

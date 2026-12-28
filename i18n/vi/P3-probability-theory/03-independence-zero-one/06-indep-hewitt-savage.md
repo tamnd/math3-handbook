@@ -1,7 +1,7 @@
 ---
 title: Biến cố hoán đổi được và luật Hewitt-Savage
 source: content/P3-probability-theory/03-independence-zero-one/06-indep-hewitt-savage.md
-source_hash: "88661690"
+source_hash: "b1f7e246"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,6 +105,9 @@ trong đó bước ở giữa dùng việc biến cố là cùng một hàm củ
 4. Ta có $|\mathbb{P}(A) - \mathbb{P}(A_n)| \le \varepsilon_n$ và $|\mathbb{P}(A) - \mathbb{P}(A_n \cap A'_n)| \le \mathbb{P}(A \mathbin{\triangle} A_n) + \mathbb{P}(A \mathbin{\triangle} A'_n) = 2 \varepsilon_n$. Cho $n \to \infty$ trong bước 3: $\mathbb{P}(A) = \mathbb{P}(A)^2$.
 :::
 
+::: lean thm:indep-hewitt-savage
+:::
+
 Luật này cần một phân phối chung cho mọi số hạng. Trong bước 2, hoán vị không được làm thay đổi phân phối của dãy. @exr:indep-hewitt-savage-iid đưa ra các số hạng độc lập với các phân phối khác nhau và một biến cố hoán đổi được có xác suất $\frac12$.
 
 ## Bước ngẫu nhiên
@@ -123,6 +126,9 @@ Phần 1 và khẳng định thứ nhất của phần 2 là @thm:indep-hewitt-s
 Với khẳng định thứ hai của phần 2, viết $S_n = X_1 + S'_n$ với $S'_n = X_2 + \cdots + X_n$. Dãy $(X_2, X_3, \ldots)$ có cùng phân phối với $(X_1, X_2, \ldots)$, nên cũng có $\limsup_n S'_n = c$ hầu chắc chắn. Nếu $c$ hữu hạn thì $c = \limsup_n S_n = X_1 + c$, và $X_1 = 0$ hầu chắc chắn. Do đó $c$ không hữu hạn.
 
 Với phần 3, bước ngẫu nhiên $-S_n$ có các bước với cùng phân phối, nên $\limsup_n (-S_n) = -\liminf_n S_n$ có cùng giá trị hằng $c$. Nếu $c = -\infty$ thì $\liminf_n S_n = +\infty$, lớn hơn $\limsup_n S_n = -\infty$. Điều này không thể xảy ra, nên $c = +\infty$, và $\liminf_n S_n = -c = -\infty$.
+:::
+
+::: lean prop:indep-walk-return-01
 :::
 
 Với [[simple-random-walk|bước ngẫu nhiên đơn giản]] có các bước $\pm 1$, phần 3 nói rằng bước ngẫu nhiên vượt lên trên mọi mức và xuống dưới mọi mức vô hạn lần. Một bước ngẫu nhiên với các bước $\pm 1$ không thể nhảy qua $0$, nên nó thăm $0$ vô hạn lần, với xác suất $1$. Đây là tính hồi quy của bước ngẫu nhiên trong P1, Chương 12, với một chứng minh không cần đếm đường đi. Với $p = 0.6$, luật mạnh cho $S_n / n \to 0.2$, nên $S_n \to \infty$ và bước ngẫu nhiên chỉ thăm $0$ hữu hạn lần.

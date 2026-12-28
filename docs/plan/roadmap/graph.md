@@ -92,8 +92,8 @@ The volumes with the most dependents (volumes that have them in their prerequisi
 
 The largest prerequisite closures, in pages (the honest size of the road to a volume):
 
-- X12 Quantum Topology: 75 volumes, 29,321 pages before it.
-- X14 Arithmetic Quantum Chaos: 74 volumes, 28,690 pages before it.
+- X12 Quantum Topology: 75 volumes, 29,362 pages before it.
+- X14 Arithmetic Quantum Chaos: 74 volumes, 28,731 pages before it.
 - X4 Geometric Langlands: 71 volumes, 27,618 pages before it.
 - X3 The Langlands Program: 65 volumes, 24,918 pages before it.
 - X11 Combinatorial Hodge Theory: 64 volumes, 24,335 pages before it.

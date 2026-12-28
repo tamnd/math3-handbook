@@ -1,7 +1,7 @@
 ---
 title: Tạo ra các biến ngẫu nhiên
 source: content/P3-probability-theory/01-measure-foundations/06-pspace-quantile.md
-source_hash: "7822190b"
+source_hash: "5e4351b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,9 +27,12 @@ Phép biến đổi phân vị của phân phối hỗn hợp trong Mục 1.5. (
 2. Cho $\mu_1, \mu_2, \ldots$ là các phân phối trên $\mathbb{R}$. Trên không gian $[0, 1)$ với các tập Borel và độ đo Lebesgue, có các biến ngẫu nhiên độc lập $X_1, X_2, \ldots$ sao cho $X_n$ có phân phối $\mu_n$ với mỗi $n$.
 :::
 
+::: lean prop:pspace-quantile-sample
+:::
+
 Phần thứ nhất là P1, @thm:quantile-transform, và N6 chứng minh lại nó trong @prop:omeas-quantile. Hàm $F^{-1}$ không giảm, nên nó là hàm Borel. Theo quy tắc đổi chỗ, $\mathbb{P}(F^{-1}(U) \le x) = \mathbb{P}(U \le F(x)) = F(x)$. Phần thứ hai cần một ý tưởng mới, và ta chứng minh nó sau thuật toán.
 
-::: algorithm alg:pspace-quantile (Lấy mẫu một phân phối bằng phép biến đổi phân vị)
+::: algorithm alg:pspace-quantile (Lấy mẫu một phân phối bằng phép biến đổi phân vị) {lean="none: được các phép thử Go kiểm tra"}
 1. Rút $u$ đều trong $(0, 1)$. Nếu bộ sinh cho $u = 0$, rút lại.
 2. Nếu phân phối là một bảng các giá trị $x_1 < \cdots < x_m$ với các tổng tích lũy $c_1 \le \cdots \le c_m = 1$, trả về $x_i$ với $i$ nhỏ nhất thỏa mãn $c_i \ge u$.
 3. Nếu phân phối được cho bởi một công thức của $F$, lấy $a < b$ với $F(a) < u \le F(b)$. Khi $b - a$ còn lớn hơn dung sai, gọi $c$ là trung điểm của $[a, b]$. Nếu $F(c) \ge u$, đặt $b = c$, ngược lại đặt $a = c$.
