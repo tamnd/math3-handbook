@@ -29,4 +29,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From F3 you need normal functions and their fixed points (@thm:tfr-fixed-point), and the arithmetic of ordinals with the normal form of Cantor (@thm:oar-cantor-normal-form). From this volume you need the codes of Chapter 3, infinite derivations and the elimination of cuts (@sec:gent-omega-rule, @sec:gent-cut-elimination), and for @sec:pdic-girard-hirst the theories $\mathsf{RCA}_0$ and $\mathsf{ACA}_0$ of Chapter 10. @sec:pdic-kruskal can be read right after @sec:pdic-codes.
+From F3 you need normal functions and their fixed points (@thm:tfr-fixed-point), and the arithmetic of ordinals with the normal form of Cantor (@thm:oar-cantor-normal-form). From this volume you need the codes of Chapter 3, infinite derivations and the elimination of cuts (@sec:gent-omega-rule, @sec:gent-elimination), and for @sec:pdic-girard-hirst the theories $\mathsf{RCA}_0$ and $\mathsf{ACA}_0$ of Chapter 10. @sec:pdic-kruskal can be read right after @sec:pdic-codes.
