@@ -78,6 +78,26 @@ Hurwitz's formula agrees: $2g - 2 = -2p + (p - 1)(m + 1)$.
 *Counting points.* Over $\mathbb{F}_9$ consider $y^3 + y = x^4$. Choose $c \in \mathbb{F}_9$ with $c^2 = -1$ and put $y = cz$. Then $y^3 + y = -c(z^3 - z)$. With $x = bw$, where $b^4 = -c$ in a larger field, this is $z^3 - z = w^4$. So over the algebraic closure the curve is the one with $(p, m) = (3, 4)$, and its genus is $3$. For $x \in \mathbb{F}_9$ the value $x^4$ is the norm of $x$ to $\mathbb{F}_3$, and $y^3 + y$ is the trace of $y$. The trace is onto, and each value has $3$ preimages. So there are $9 \cdot 3$ points with coordinates in $\mathbb{F}_9$, and with $P$ this makes $28$. The projective line has $10$. The program of this chapter counts them one by one.
 
 ```go file=examples/G14/curves/curves.go region=artinschreier
+// ArtinSchreier returns the genus of the curve y^p - y = x^m and the exponent d of the different of x at the point P
+// over infinity. At P the functions x and y have poles of the orders p and m. The genus is the number of gaps, and d
+// is the order of d(1/x) at P.
+func ArtinSchreier(p, m int) (genus, d int) {
+    genus = len(gaps(p, m, p*m))
+    return genus, (2*genus - 2) + 2*p
+}
+
+// Points counts the points of the curve y^p + cy = x^m over the field f, with the one point at infinity.
+func (f *Field) Points(c, m int) int {
+    count := 1
+    for x := range f.Order {
+        for y := range f.Order {
+            if f.Add(f.Power(y, f.P), f.Mul(c, y)) == f.Power(x, m) {
+                count++
+            }
+        }
+    }
+    return count
+}
 ```
 
 ## The line
