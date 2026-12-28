@@ -1,0 +1,14 @@
+key: rathjen2017
+type: chapter
+authors: [Michael Rathjen]
+title: "Proof Theory of Constructive Systems: Inductive Types and Univalence"
+booktitle: Feferman on Foundations
+series: Outstanding Contributions to Logic
+publisher: Springer
+year: 2017
+pages: 385-419
+doi: 10.1007/978-3-319-63334-3_14
+arxiv: "1610.02191"
+url: https://arxiv.org/abs/1610.02191
+open: true
+note: Compares type theories with and without W-types and univalence to set theories and to systems of second-order arithmetic, and gives their strength.
