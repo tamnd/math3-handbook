@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C9-cryptography/05-rsa-encryption/exercises.md
-source_hash: "2a9586d5"
+source_hash: "3c5f26ec"
 translator: agent
 reviewed_by: ""
 ---

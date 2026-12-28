@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C9-cryptography/05-rsa-encryption/solutions.md
-source_hash: "8712e405"
+source_hash: "557cafbc"
 translator: agent
 reviewed_by: ""
 ---
