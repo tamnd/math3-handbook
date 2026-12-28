@@ -6994,7 +6994,7 @@ symbols:
       - scope: G16/11-capacities-hofer
         meaning: 'the displacement energy of a set A, the infimum of the Hofer norms of the maps that displace A, as e(A)'
         concept: displacement-energy
-      - scope: A15/11-classification
+      - scope: A15/11-cfsg-classification
         meaning: 'the largest rank of an elementary abelian p-group, for an odd prime p, in a 2-local subgroup of G, as e(G)'
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
@@ -10513,7 +10513,7 @@ symbols:
         concept: exchange-method
       - scope: F13/12-beyond-predicativity
         meaning: 'the notations a such that all members of K(a) are in W'
-      - scope: A15/11-classification
+      - scope: A15/11-cfsg-classification
         meaning: 'the Monster'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
@@ -12869,7 +12869,7 @@ symbols:
         meaning: 'an invariant mean on a group'
       - scope: N24/09-wiener-hopf
         meaning: 'the square root of \omega^2 + 1, as m(\omega)'
-      - scope: A15/11-classification
+      - scope: A15/11-cfsg-classification
         meaning: 'the order of the centralizer of an involution of a finite group'
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
@@ -15088,7 +15088,7 @@ symbols:
       - scope: G14/03-projective-space
         meaning: 'the trace map from the top cohomology of the canonical sheaf of projective space to the ring; in the section on the line the coordinate x_1/x_0'
         concept: trace-map-cohomology
-      - scope: A15/11-classification
+      - scope: A15/11-cfsg-classification
         meaning: 'the number of involutions of a finite group G'
   - latex: 'w'
     meaning: the number of errors
@@ -17441,7 +17441,7 @@ symbols:
         meaning: 'the drift of a stochastic differential equation, written b(x) when it does not depend on t'
       - scope: C7/04-flows-cuts
         meaning: 'the supply of a vertex v of a network, as b(v)'
-      - scope: A15/11-classification
+      - scope: A15/11-cfsg-classification
         meaning: 'the number of pairs (u, v) of involutions with the product x, as b(x)'
   # T3 Chapter 11 The Bombieri-Vinogradov theorem
   - latex: 'E^*(. , .)'

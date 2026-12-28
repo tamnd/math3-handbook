@@ -9509,7 +9509,7 @@
   forms:
     en: [classification]
     vi: [các định lý phân loại các nhóm đơn hữu hạn]
-  home: A15/11-classification/02-cfsg-statement
+  home: A15/11-cfsg-classification/02-cfsg-statement
   prerequisites: [simple-group, alternating-group, group-of-lie-type]
 - id: sporadic-group
   term:
@@ -9518,7 +9518,7 @@
   forms:
     en: [sporadic groups]
     vi: [các nhóm sporadic]
-  home: A15/11-classification/02-cfsg-statement
+  home: A15/11-cfsg-classification/02-cfsg-statement
   prerequisites: [simple-group, group-of-lie-type]
 - id: transitive-extension
   term:
@@ -9527,7 +9527,7 @@
   forms:
     en: [transitive extensions]
     vi: [các mở rộng bắc cầu]
-  home: A15/11-classification/03-cfsg-mathieu
+  home: A15/11-cfsg-classification/03-cfsg-mathieu
   prerequisites: [multiply-transitive-action, stabilizer]
 - id: mathieu-group
   term:
@@ -9536,7 +9536,7 @@
   forms:
     en: [Mathieu groups]
     vi: [các nhóm Mathieu]
-  home: A15/11-classification/03-cfsg-mathieu
+  home: A15/11-cfsg-classification/03-cfsg-mathieu
   prerequisites: [transitive-extension, sharply-transitive-action, projective-special-linear-group]
 - id: centralizer-of-involution
   term:
@@ -9545,7 +9545,7 @@
   forms:
     en: [centralizers of involutions]
     vi: [các tâm hóa tử của một phép đối hợp]
-  home: A15/11-classification/04-cfsg-involutions
+  home: A15/11-cfsg-classification/04-cfsg-involutions
   prerequisites: [conjugacy-class]
 - id: brauer-fowler-theorem
   term:
@@ -9554,7 +9554,7 @@
   forms:
     en: [Brauer-Fowler theorem]
     vi: [các định lý Brauer-Fowler]
-  home: A15/11-classification/04-cfsg-involutions
+  home: A15/11-cfsg-classification/04-cfsg-involutions
   prerequisites: [centralizer-of-involution, simple-group]
 - id: component-type-group
   term:
@@ -9563,7 +9563,7 @@
   forms:
     en: [groups of component type]
     vi: [các nhóm kiểu thành phần]
-  home: A15/11-classification/05-cfsg-outline
+  home: A15/11-cfsg-classification/05-cfsg-outline
   prerequisites: [component-of-group, centralizer-of-involution]
 - id: characteristic-two-type-group
   term:
@@ -9572,7 +9572,7 @@
   forms:
     en: [groups of characteristic 2 type]
     vi: [các nhóm kiểu đặc số 2]
-  home: A15/11-classification/05-cfsg-outline
+  home: A15/11-cfsg-classification/05-cfsg-outline
   prerequisites: [generalized-fitting-subgroup, p-local-subgroup]
 - id: quasithin-group
   term:
@@ -9581,5 +9581,5 @@
   forms:
     en: [quasithin groups]
     vi: [các nhóm tựa mảnh]
-  home: A15/11-classification/05-cfsg-outline
+  home: A15/11-cfsg-classification/05-cfsg-outline
   prerequisites: [characteristic-two-type-group]
