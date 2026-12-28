@@ -109,7 +109,7 @@ For $k(x, y) = \frac12 e^{xy}$ on $[0, 1]$ we have $\lVert K \rVert = \frac12 (e
 The second column does not tend to 0. The third one falls like the error of the rule. The theorem applies from 2 steps on, and its bound is about three times the true error.
 :::
 
-Here $\lVert K \rVert < 1$, and a Neumann series would also do. In general $\lVert L \rVert$ is not known. Then a program can compute the matrix $(I - A)^{-1}$ for some $n$ and take its norm as an estimate for $\lVert L \rVert$. If this estimate is large, an eigenvalue of $K$ is close to 1, and we need more nodes.
+Here $\lVert K \rVert < 1$, and a Neumann series would also do. In general $\lVert L \rVert$ is not known. Then a program can compute the matrix $(I - A)^{-1}$ for some $n$ and take its norm as an estimate for $\lVert L \rVert$. If this estimate is large, for example because an eigenvalue of $K$ is close to 1, we need more nodes.
 
 ::: pitfall pit:nyst-small-n (The bound begins at $n_0$)
 For $n < n_0$ the matrix $I - A$ can be singular, though the equation has one solution for each $g$. Take $k(x, y) = \frac12 \cdot \frac{1}{1 + (x - y)^2}$ on $[-1, 1]$, where $\lVert K \rVert = \arctan 1 = .785$, and the rule with the one node 0 and the weight 2. It is the rule of Gauss with one node, and it is exact for linear functions. But the matrix $I - A$ is the number $1 - 2 \cdot \frac12 = 0$. With two nodes the method works, and @ex:nyst-gauss-rate has its errors. A result for one $n$ proves nothing. Compute with $n$ and with $2n$ nodes and compare.

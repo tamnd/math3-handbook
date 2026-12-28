@@ -75,7 +75,7 @@ In a Hilbert space the iterates of GMRES have this property.
 :::
 
 ::: proof
-*The plan for part 1.* Only finitely many eigenvalues of $K$ are larger than $\frac\varepsilon2$ in absolute value. A fixed polynomial removes them. On what remains, the powers of $K$ decrease like the powers of $\varepsilon$.
+*The plan for part 1.* Only finitely many eigenvalues of $K$ are at least $\frac\varepsilon2$ in absolute value. A fixed polynomial removes them. On what remains, the powers of $K$ decrease like the powers of $\varepsilon$.
 
 *Part 1.* By @thm:fred-spectrum the spectrum of $K$ has only finitely many points $\mu_1, \dots, \mu_s$ with $|\mu_i| \ge \frac\varepsilon2$. They are eigenvalues, and none of them is 1. By @thm:fred-riesz and @exr:fred-riesz1918, applied to $\mu_i^{-1} K$, there are integers $\nu_i \ge 1$ with
 $$ X = \ker (K - \mu_i I)^{\nu_i} \oplus (K - \mu_i I)^{\nu_i} X , $$
