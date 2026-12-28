@@ -23,7 +23,7 @@ Phép toán cơ bản là lõi. Với một nhóm con $H$ của $G$, nhóm con c
 6. Tích $E(G)F(G)$ là $F^*(G)$.
 :::
 
-Ta hãy xem vì sao các bước là đúng. Mỗi tập trong bước 1 là giao của $H$ với một số liên hợp của nó, nên nó là một nhóm con. Cuối cùng, mỗi phần tử sinh biến nó thành chính nó, nên nó chuẩn tắc trong $G$. Bước 1 không bao giờ bỏ đi một phần tử của một nhóm con chuẩn tắc của $G$ nằm trong $H$. Vậy kết quả là lõi.
+Ta hãy xem vì sao các bước là đúng. Mỗi tập trong bước 1 là giao của $H$ với một số liên hợp của nó, nên nó là một nhóm con. Khi quá trình kết thúc, mỗi phần tử sinh biến tập thu được thành chính nó, nên tập này chuẩn tắc trong $G$. Bước 1 không bao giờ bỏ đi một phần tử của một nhóm con chuẩn tắc của $G$ nằm trong $H$. Vậy kết quả là lõi.
 
 Với bước 2, cho $P = P_p$. Nhóm $PN/N$ là một $p$-nhóm con Sylow của $G/N$, và giao của các liên hợp của nó là $O_p(G/N)$ theo @eq:gfit-core. Nghịch ảnh của các liên hợp này là các liên hợp của $PN$. Bước 3 là @eq:gfit-product, và bước 4 là dãy Fitting trong Mục 7.8.
 

@@ -67,22 +67,22 @@ Trong cả bốn ví dụ, $F(G)$ khác $1$. Điều này đúng với mọi nh�
 
 ## Tác động lên các nhân tử chính
 
-Một [[chief-series|dãy chính]] $1 = G_0 < G_1 < \dots < G_n = G$ chia $G$ thành các nhân tử chính $G_i/G_{i-1}$ (@def:schz-chief). Nhóm $G$ tác động lên mỗi nhân tử này bằng phép liên hợp. Một phần tử $g$ tâm hóa nhân tử $H/K$ nếu $gxg^{-1}x^{-1} \in K$ với mọi $x \in H$.
+Một [[chief-series|dãy chính]] $1 = G_0 < G_1 < \dots < G_n = G$ chia $G$ thành các nhân tử chính $G_i/G_{i-1}$ (@def:schz-chief). Nhóm $G$ tác động lên mỗi nhân tử này bằng phép liên hợp. Một phần tử $g$ tác động như phép đồng nhất lên nhân tử $H/K$ nếu $gxg^{-1}x^{-1} \in K$ với mọi $x \in H$.
 
-Xét $S_4$ với $1 < V_4 < A_4 < S_4$. Các phần tử tâm hóa nhân tử thứ nhất $V_4$ tạo thành $V_4$. Nhân tử $A_4/V_4$ có cấp 3, và tâm hóa tử của nó là $A_4$. Nhân tử trên cùng có cấp 2, và cả $S_4$ tâm hóa nó. Giao $V_4 \cap A_4 \cap S_4$ là $V_4 = F(S_4)$.
+Xét $S_4$ với $1 < V_4 < A_4 < S_4$. Các phần tử tác động như phép đồng nhất lên nhân tử thứ nhất $V_4$ tạo thành $V_4$. Nhân tử $A_4/V_4$ có cấp 3, và tâm hóa tử của nó là $A_4$. Nhân tử trên cùng có cấp 2, và cả $S_4$ tác động như phép đồng nhất lên nó. Giao $V_4 \cap A_4 \cap S_4$ là $V_4 = F(S_4)$.
 
 ::: theorem thm:gfit-chief (Các nhân tử chính) {lean="none: Mathlib không có dãy chính và không có nhóm con Fitting"}
-Cho $1 = G_0 < G_1 < \dots < G_n = G$ là một dãy chính của một nhóm hữu hạn $G$, và cho $C_i$ là nhóm các phần tử tâm hóa $G_i/G_{i-1}$. Khi đó
+Cho $1 = G_0 < G_1 < \dots < G_n = G$ là một dãy chính của một nhóm hữu hạn $G$, và cho $C_i$ là nhóm các phần tử tác động như phép đồng nhất lên $G_i/G_{i-1}$. Khi đó
 $$
 F(G) = \bigcap_{i=1}^{n} C_i .
 $$ {#eq:gfit-chief}
-Nói riêng, $F(G)$ tâm hóa mỗi nhân tử chính của $G$.
+Nói riêng, $F(G)$ tác động như phép đồng nhất lên mỗi nhân tử chính của $G$.
 :::
 
 ::: proof
 Với $G = 1$ thì không có nhân tử nào, và cả hai vế đều là $1$. Cho $G \ne 1$ và $F = F(G)$.
 
-*$F$ tâm hóa mỗi nhân tử chính $H/K$.* Nhóm con $[H, F]K$ chuẩn tắc trong $G$ và nằm giữa $K$ và $H$. Vậy nó là $K$ hoặc $H$. Trong trường hợp thứ nhất, $F$ tâm hóa $H/K$, như ta muốn. Giả sử $H = [H, F]K$. Ta chứng minh bằng quy nạp rằng $H \le \gamma_m(F)K$ với mọi $m \ge 1$, trong đó $\gamma_m(F)$ là các số hạng của dãy tâm dưới của $F$. Với $m = 1$, điều này đúng, vì $[H, F] \le F = \gamma_1(F)$. Nếu nó đúng với $m$, thì modulo $K$ ta có $[H, F] \le [\gamma_m(F), F] = \gamma_{m+1}(F)$. Vậy $H = [H, F]K \le \gamma_{m+1}(F)K$. Vì $F$ lũy linh, có $m$ với $\gamma_m(F) = 1$, và ta được $H \le K$. Đây là một mâu thuẫn.
+*$F$ tác động như phép đồng nhất lên mỗi nhân tử chính $H/K$.* Nhóm con $[H, F]K$ chuẩn tắc trong $G$ và nằm giữa $K$ và $H$. Vậy nó là $K$ hoặc $H$. Trong trường hợp thứ nhất, $F$ tác động như phép đồng nhất lên $H/K$, như ta muốn. Giả sử $H = [H, F]K$. Ta chứng minh bằng quy nạp rằng $H \le \gamma_m(F)K$ với mọi $m \ge 1$, trong đó $\gamma_m(F)$ là các số hạng của dãy tâm dưới của $F$. Với $m = 1$, điều này đúng, vì $[H, F] \le F = \gamma_1(F)$. Nếu nó đúng với $m$, thì modulo $K$ ta có $[H, F] \le [\gamma_m(F), F] = \gamma_{m+1}(F)$. Vậy $H = [H, F]K \le \gamma_{m+1}(F)K$. Vì $F$ lũy linh, có $m$ với $\gamma_m(F) = 1$, và ta được $H \le K$. Đây là một mâu thuẫn.
 
 *Giao nằm trong $F$.* Cho $C = \bigcap C_i$. Mỗi $C_i$ là hạt nhân của tác động của $G$ lên $G_i/G_{i-1}$, nên $C$ chuẩn tắc trong $G$. Đặt $D_i = C \cap G_i$. Các nhóm $1 = D_0 \le D_1 \le \dots \le D_n = C$ chuẩn tắc trong $C$. Vì $C \le C_i$, ta có $[C, D_i] \le C \cap G_{i-1} = D_{i-1}$. Vậy đây là một dãy tâm của $C$, và $C$ lũy linh. Do đó $C \le F$.
 :::

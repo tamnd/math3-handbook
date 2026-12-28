@@ -1,7 +1,7 @@
 ---
 title: "Các thành phần"
 source: content/A15-finite-group-theory/07-fitting-subgroups/04-gfit-components.md
-source_hash: "ea14eb16"
+source_hash: "07c58ed2"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Nhóm $S_5$ cần nhóm đơn $A_5$, và nhóm $\mathrm{SL}_2(5) \cdot \langle 2
 ## Các nhóm tựa đơn
 
 ::: definition def:gfit-quasisimple (Nhóm tựa đơn) {lean="none: không có trong Mathlib"}
-Một nhóm hữu hạn $K$ là một **nhóm tựa đơn** nếu $K = [K, K]$ và $K/Z(K)$ là một nhóm đơn.
+Một nhóm hữu hạn $K$ là một **nhóm tựa đơn** (quasisimple group) nếu $K = [K, K]$ và $K/Z(K)$ là một nhóm đơn.
 :::
 
 Một nhóm với $K = [K, K]$ được gọi là hoàn hảo (@def:tnsf-perfect). Khi đó thương $K/Z(K)$ cũng hoàn hảo, nên nhóm đơn này không abel. Mỗi nhóm đơn không abel là tựa đơn, với tâm là $1$. Theo @prop:tnsf-a5-cover, nhóm $\mathrm{SL}_2(5)$ hoàn hảo và $\mathrm{SL}_2(5)/\{\pm I\} \cong A_5$. Một phần tử nằm trong tâm của $\mathrm{SL}_2(5)$ có ảnh nằm trong tâm của $A_5$, nên tâm của $\mathrm{SL}_2(5)$ là $\{\pm I\}$, và $\mathrm{SL}_2(5)$ là tựa đơn. Theo cách nói của Mục 4.8, một nhóm tựa đơn là một mở rộng tâm hoàn hảo của một nhóm đơn không abel.

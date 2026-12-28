@@ -24,4 +24,4 @@ Chương 10 dùng các lũy thừa $T^k$ của một nhóm đơn làm đế củ
 
 Isaacs trình bày các nhóm con á chuẩn tắc và định lý Baer từ sớm, và các thành phần muộn hơn nhiều [@isaacs2008, Chapters 2 and 9]. Kurzweil và Stellmacher đặt các nhóm con á chuẩn tắc và các thành phần trong cùng một chương [@kurzweil2004, Chapter 6]. Aschbacher có một chương về $F^*(G)$ hướng tới sự phân loại [@aschbacher2000, Chapter 11].
 
-Mathlib có các nhóm con á chuẩn tắc dưới tên `Subgroup.IsSubnormal`, cùng với giao, ảnh và nghịch ảnh [@mathlib2026]. Chúng tôi không tìm thấy ở đó nhóm con Fitting, các thành phần và các nhóm $p$-giải được.
+Mathlib có các nhóm con á chuẩn tắc dưới tên `Subgroup.IsSubnormal`, cùng với giao, ảnh và nghịch ảnh [@mathlib2026]. Chúng tôi không tìm thấy ở đó nhóm con Fitting, thành phần hay nhóm $p$-giải được.

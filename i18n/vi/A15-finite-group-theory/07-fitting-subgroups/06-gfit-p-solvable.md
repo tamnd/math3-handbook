@@ -62,7 +62,7 @@ Nếu $M/Z$ là một $p$-nhóm, thì $M$ là một $p$-nhóm con chuẩn tắc 
 
 Cho $M/Z$ là một $p'$-nhóm. Khi đó $Z$ là một nhóm con chuẩn tắc abel của $M$, và $|Z|$ nguyên tố cùng nhau với $|M/Z|$. Theo @thm:schz-abelian, nó có một phần bù $K$ trong $M$. Vì $Z$ nằm trong tâm của $M$, ta có $M = Z \times K$. Vậy $K$ là tập mọi phần tử của $M$ có cấp nguyên tố cùng nhau với $p$. Nó đặc trưng trong $M$ và chuẩn tắc trong $G$. Do đó $K \le O_{p'}(G) = 1$ và $M = Z$, điều này sai.
 
-*Phần 2.* Cho $\bar{G} = G/O_{p'}(G)$. Đây là một nhóm $p$-giải được với $O_{p'}(\bar{G}) = 1$, vì nghịch ảnh của $O_{p'}(\bar{G})$ là một $p'$-nhóm con chuẩn tắc của $G$. Ảnh của $P$ là $O_p(\bar{G})$, vì $P$ là một $p$-nhóm con Sylow của $O_{p',p}(G)$. Nếu $g$ tâm hóa $P$, thì ảnh của nó tâm hóa $O_p(\bar{G})$. Theo phần 1, ảnh này nằm trong $O_p(\bar{G})$, nên $g \in O_{p',p}(G)$.
+*Phần 2.* Cho $\bar{G} = G/O_{p'}(G)$. Đây là một nhóm $p$-giải được với $O_{p'}(\bar{G}) = 1$, vì nghịch ảnh của $O_{p'}(\bar{G})$ là một $p'$-nhóm con chuẩn tắc của $G$. Ảnh của $P$ là $O_p(\bar{G})$, vì $P$ là một $p$-nhóm con Sylow của $O_{p',p}(G)$. Nếu $g$ giao hoán với mọi phần tử của $P$, thì ảnh của nó giao hoán với mọi phần tử của $O_p(\bar{G})$. Theo phần 1, ảnh này nằm trong $O_p(\bar{G})$, nên $g \in O_{p',p}(G)$.
 :::
 
 Nếu không có giả thiết rằng $G$ là $p$-giải được, bổ đề sai. Với $G = A_5$ và $p = 2$, cả $O_2(G)$ và $O_{2'}(G)$ đều là $1$, và tâm hóa tử của $1$ là $G$. Điều kiện $O_{p'}(G) = 1$ cũng cần thiết: với $S_3$ và $p = 2$, ta có $O_2(S_3) = 1$.
@@ -91,7 +91,7 @@ $$ {#eq:gfit-ab}
 Đẳng thức thứ hai đúng vì $A$ và $B$ giao hoán với nhau. Theo @lem:pgrp-three-subgroups, ta được $[[A, P], B] = 1$. Vì $[A, P] = P$, nhóm $B$ tác động như phép đồng nhất lên $P$. Vậy $C_P(B) = P$, và $A$ tác động như phép đồng nhất lên nó theo giả thiết. Khi đó $[P, A] = 1 \ne P$, mâu thuẫn.
 :::
 
-Giả thiết rằng $B$ là một $p$-nhóm chỉ được dùng để có $[P, B] < P$. Giả thiết này là cần. Cho $P = \mathbb{F}_4$ với $p = 2$, và cho $A = B = \mathbb{F}_4^\times$ tác động bằng phép nhân. Tác động của $A \times B$ được xác định đúng đắn, vì hai bản sao giao hoán với nhau. Khi đó $C_P(B) = 0$, và $A$ tác động như phép đồng nhất lên nó, nhưng không tác động như phép đồng nhất lên $P$.
+Giả thiết rằng $B$ là một $p$-nhóm chỉ được dùng để có $[P, B] < P$. Giả thiết này là cần. Cho $P = \mathbb{F}_4$ với $p = 2$, và cho $A = B = \mathbb{F}_4^\times$ tác động bằng phép nhân. Tác động của $A \times B$ xác định tốt, vì hai bản sao giao hoán với nhau. Khi đó $C_P(B) = 0$, và $A$ tác động như phép đồng nhất lên nó, nhưng không tác động như phép đồng nhất lên $P$.
 
 ## Các nhóm con địa phương
 
@@ -106,7 +106,7 @@ Cho $Q = O_{p'}(N_G(R))$. Trước hết ta chứng minh định lý cho trườ
 
 *Trường hợp $O_{p'}(G) = 1$.* Cả $Q$ và $R$ chuẩn tắc trong $N_G(R)$, và cấp của chúng nguyên tố cùng nhau. Vậy $Q \cap R = 1$, và $Q$ và $R$ giao hoán với nhau (@lem:sdp-commute). Cho $P = O_p(G)$. Nhóm $Q \times R$ tác động lên $P$ bằng phép liên hợp.
 
-Nhóm $C_P(R)$ nằm trong $N_G(R)$, mà $N_G(R)$ chuẩn hóa $Q$. Vậy $[C_P(R), Q] \le Q$. Ta cũng có $[C_P(R), Q] \le P$, vì $P$ chuẩn tắc trong $G$. Vì $P \cap Q = 1$, nhóm $Q$ tâm hóa $C_P(R)$. Theo @lem:gfit-thompson với $A = Q$ và $B = R$, nó tâm hóa $P$. Khi đó @thm:gfit-hall-higman cho $Q \le C_G(P) \le P$. Vậy $Q = 1$.
+Nhóm $C_P(R)$ nằm trong $N_G(R)$, mà $N_G(R)$ chuẩn hóa $Q$. Vậy $[C_P(R), Q] \le Q$. Ta cũng có $[C_P(R), Q] \le P$, vì $P$ chuẩn tắc trong $G$. Vì $P \cap Q = 1$, nhóm $Q$ giao hoán với $C_P(R)$. Theo @lem:gfit-thompson với $A = Q$ và $B = R$, nó giao hoán với $P$. Khi đó @thm:gfit-hall-higman cho $Q \le C_G(P) \le P$. Vậy $Q = 1$.
 
 *Trường hợp tổng quát.* Cho $N = O_{p'}(G)$ và $\bar{G} = G/N$. Ta khẳng định rằng ảnh của $N_G(R)$ trong $\bar{G}$ là $N_{\bar{G}}(\bar{R})$, trong đó $\bar{R} = RN/N$. Cho $H$ là nghịch ảnh của $N_{\bar{G}}(\bar{R})$, tức là chuẩn hóa tử của $RN$ trong $G$. Nhóm $R$ là một $p$-nhóm con Sylow của $RN$, và $RN$ chuẩn tắc trong $H$. Theo lập luận Frattini (@prop:syl-frattini), ta được $H = RN \cdot N_H(R) = N \cdot N_H(R)$. Vậy $H = N \cdot N_G(R)$, và điều này chứng minh khẳng định.
 

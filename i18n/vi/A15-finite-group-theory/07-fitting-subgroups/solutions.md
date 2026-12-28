@@ -112,7 +112,7 @@ Theo @lem:pgrp-three-subgroups, ta được $[[G, G], W] = 1$. Vì $[G, G] = G$,
 ::: solution exr:gfit-wreath
 Cho $B = T_1 \times \dots \times T_k$ là nhóm cơ sở của $W = T \wr S_k$. Mỗi $T_i$ chuẩn tắc trong $B$, và $B$ chuẩn tắc trong $W$. Vậy các nhóm đơn $T_i$ là các thành phần.
 
-Cho $K$ là một thành phần khác. Theo @thm:gfit-layer, nó giao hoán với mỗi $T_i$, nên $K \le C_W(B)$. Một phần tử $b\sigma$ với $b \in B$ và $\sigma \ne 1$ biến một $T_i$ nào đó thành một nhân tử khác, nên nó không tâm hóa $B$. Do đó $C_W(B) = Z(B) = 1$ và $K = 1$, mâu thuẫn.
+Cho $K$ là một thành phần khác. Theo @thm:gfit-layer, nó giao hoán với mỗi $T_i$, nên $K \le C_W(B)$. Một phần tử $b\sigma$ với $b \in B$ và $\sigma \ne 1$ biến một $T_i$ nào đó thành một nhân tử khác, nên có phần tử của $B$ không giao hoán với nó. Do đó $C_W(B) = Z(B) = 1$ và $K = 1$, mâu thuẫn.
 
 Vậy $E(W) = B$. Nhóm $F(W)$ giao hoán với $E(W)$ theo @eq:gfit-ef, nên $F(W) \le C_W(B) = 1$. Do đó $F^*(W) = B$.
 :::
@@ -152,7 +152,7 @@ Với $G = S_3$ và $H = \langle (1\ 2) \rangle$, ta có $F(H) = H$, nhưng $H \
    Một tự đẳng cấu giữ nguyên cấp của một phần tử và cỡ của một lớp. Vậy chỉ có thể đổi chỗ $(2)$ với $(2, 2, 2)$, $(3)$ với $(3, 3)$, $(4)$ với $(4, 2)$, $(6)$ với $(3, 2)$. Nhưng $\varphi$ biến nhóm con duy nhất $A_6$ có chỉ số 2 thành chính nó, nên nó giữ nguyên dấu. Các 4-chu trình là lẻ, còn các phần tử kiểu $(4, 2)$ là chẵn. Vậy còn lại ba cặp.
 2. Theo @thm:gfit-s6, hai lớp của cặp thứ nhất được đổi chỗ.
 
-   Giả sử $\varphi$ biến các 3-chu trình thành các 3-chu trình. Theo phần 2 của @lem:gfit-transpositions, có một $g \in S_6$ sao cho $\varphi(x) = gxg^{-1}$ với mọi $x \in A_6$. Cho $\psi(s) = g^{-1}\varphi(s)g$, nên $\psi$ là phép đồng nhất trên $A_6$. Với $s \in S_6$ và $x \in A_6$, ta được $\psi(s)x\psi(s)^{-1} = \psi(sxs^{-1}) = sxs^{-1}$. Vậy $s^{-1}\psi(s)$ tâm hóa $A_6$, và nó là $1$. Do đó $\varphi$ là phép liên hợp bởi $g$, nhưng $\varphi$ không phải là tự đẳng cấu trong. Vậy hai lớp của cặp thứ hai được đổi chỗ.
+   Giả sử $\varphi$ biến các 3-chu trình thành các 3-chu trình. Theo phần 2 của @lem:gfit-transpositions, có một $g \in S_6$ sao cho $\varphi(x) = gxg^{-1}$ với mọi $x \in A_6$. Cho $\psi(s) = g^{-1}\varphi(s)g$, nên $\psi$ là phép đồng nhất trên $A_6$. Với $s \in S_6$ và $x \in A_6$, ta được $\psi(s)x\psi(s)^{-1} = \psi(sxs^{-1}) = sxs^{-1}$. Vậy $s^{-1}\psi(s)$ giao hoán với mọi phần tử của $A_6$, và nó là $1$. Do đó $\varphi$ là phép liên hợp bởi $g$, nhưng $\varphi$ không phải là tự đẳng cấu trong. Vậy hai lớp của cặp thứ hai được đổi chỗ.
 
    Cho $c$ là một 6-chu trình. Khi đó $c^3$ có kiểu $(2, 2, 2)$, nên $\varphi(c)^3 = \varphi(c^3)$ là một chuyển vị. Lập phương của một 6-chu trình không phải là một chuyển vị. Vậy $\varphi(c)$ là một phần tử cấp 6 của kiểu kia $(3, 2)$.
 :::
@@ -171,7 +171,7 @@ Cho $I = \operatorname{Inn}(T) \cong T$. Nhóm $A$ là hầu đơn, nên $F^*(A)
 
 Cho $\beta$ là một tự đẳng cấu của $A$. Nó biến nhóm con đặc trưng $F^*(A) = I$ thành chính nó. Vì $t \mapsto c_t$ là một đẳng cấu từ $T$ đến $I$, có một $\alpha \in \operatorname{Aut}(T) = A$ sao cho $\beta(c_t) = c_{\alpha(t)}$ với mọi $t \in T$. Theo @eq:gfit-inner-conjugate, đây là $\alpha c_t \alpha^{-1}$.
 
-Cho $\psi(a) = \alpha^{-1}\beta(a)\alpha$ với $a \in A$. Đây là một tự đẳng cấu của $A$ và là phép đồng nhất trên $I$. Với $a \in A$ và $i \in I$, ta có $aia^{-1} \in I$, nên $\psi(a)i\psi(a)^{-1} = \psi(aia^{-1}) = aia^{-1}$. Do đó $a^{-1}\psi(a)$ tâm hóa $I$, và nó là $1$. Vậy $\psi$ là phép đồng nhất, và $\beta$ là phép liên hợp bởi $\alpha$.
+Cho $\psi(a) = \alpha^{-1}\beta(a)\alpha$ với $a \in A$. Đây là một tự đẳng cấu của $A$ và là phép đồng nhất trên $I$. Với $a \in A$ và $i \in I$, ta có $aia^{-1} \in I$, nên $\psi(a)i\psi(a)^{-1} = \psi(aia^{-1}) = aia^{-1}$. Do đó $a^{-1}\psi(a)$ giao hoán với mọi phần tử của $I$, và nó là $1$. Vậy $\psi$ là phép đồng nhất, và $\beta$ là phép liên hợp bởi $\alpha$.
 :::
 
 ::: solution exr:gfit-transitive-six

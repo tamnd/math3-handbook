@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm con á chuẩn tắc"
 source: content/A15-finite-group-theory/07-fitting-subgroups/03-gfit-subnormal.md
-source_hash: "17b4e4df"
+source_hash: "485cebc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,12 +50,12 @@ Cho $M$ là một nhóm con chuẩn tắc tối tiểu của một nhóm hữu h
 ::: proof
 Ta quy nạp theo $|G|$. Với $S = G$ thì không có gì phải chứng minh. Trong trường hợp còn lại, $S$ nằm trong một nhóm con chuẩn tắc thực sự $N$ của $G$, và $S$ á chuẩn tắc trong $N$. Vì $M \cap N$ chuẩn tắc trong $G$, nó là $1$ hoặc $M$.
 
-*Trường hợp $M \cap N = 1$.* Hai nhóm con chuẩn tắc có giao tầm thường thì giao hoán với nhau (@lem:sdp-commute). Vậy $M$ tâm hóa $N$ và cũng tâm hóa $S$.
+*Trường hợp $M \cap N = 1$.* Hai nhóm con chuẩn tắc có giao tầm thường thì giao hoán với nhau (@lem:sdp-commute). Vậy $M$ giao hoán với $N$ và do đó cũng giao hoán với $S$.
 
 *Trường hợp $M \le N$.* Bây giờ $M$ là một nhóm con chuẩn tắc của $N$, nhưng có thể không tối tiểu. Nó chứa một nhóm con chuẩn tắc tối tiểu của $N$, nên giao của nó với đế $\operatorname{Soc}(N)$ khác $1$. [[socle-of-group|Đế]] đặc trưng trong $N$ (@def:prim-socle), nên nó chuẩn tắc trong $G$. Khi đó $M \cap \operatorname{Soc}(N) \ne 1$ chuẩn tắc trong $G$, và nó là $M$ vì $M$ tối tiểu. Vậy $M \le \operatorname{Soc}(N)$. Giả thiết quy nạp đúng với $N$: mỗi nhóm con chuẩn tắc tối tiểu của $N$ chuẩn hóa $S$. Đế là tích của các nhóm con này, nên nó cũng chuẩn hóa $S$, và $M \le N_G(S)$.
 :::
 
-Trong $D_8$, nhóm con chuẩn tắc tối tiểu duy nhất là tâm $\langle r^4 \rangle$, và một nhóm con nằm trong tâm chuẩn hóa mọi nhóm con. Trong $S_4$, bổ đề nói một điều về $V_4$: nó chuẩn hóa mỗi nhóm con của chính nó. Một nhóm con chuẩn tắc không tối tiểu có thể không có tính chất này. Trong $D_4$, nhóm con $\langle r \rangle$ chuẩn tắc, nhưng $r$ không chuẩn hóa $\langle s \rangle$.
+Trong $D_8$, nhóm con chuẩn tắc tối tiểu duy nhất là tâm $\langle r^4 \rangle$, và mỗi nhóm con nằm trong tâm đều chuẩn hóa mọi nhóm con. Trong $S_4$, bổ đề nói một điều về $V_4$: nó chuẩn hóa mỗi nhóm con của chính nó. Một nhóm con chuẩn tắc không tối tiểu có thể không có tính chất này. Trong $D_4$, nhóm con $\langle r \rangle$ chuẩn tắc, nhưng $r$ không chuẩn hóa $\langle s \rangle$.
 
 ::: theorem thm:gfit-join (Nhóm con sinh bởi các nhóm con á chuẩn tắc) {lean="none: Mathlib có giao của các nhóm con á chuẩn tắc, không có nhóm con mà chúng sinh ra"}
 Cho $S$ và $T$ là các nhóm con á chuẩn tắc của một nhóm hữu hạn $G$. Khi đó nhóm con $\langle S, T \rangle$ á chuẩn tắc trong $G$.
@@ -81,7 +81,7 @@ Nếu $x \in F(G)$, thì mỗi liên hợp $gxg^{-1}$ cũng nằm trong $F(G)$, 
 Cho $G$ là một nhóm hữu hạn và $x \in G$. Khi đó $x \in F(G)$ khi và chỉ khi nhóm $\langle x, gxg^{-1} \rangle$ lũy linh với mỗi $g \in G$.
 :::
 
-Chứng minh trước hết chuyển về một số nguyên tố. Sau đó nó xét các liên hợp của một phần tử có cấp là lũy thừa của $p$ nằm như thế nào trong các $p$-nhóm con Sylow khác nhau. Nếu chúng không nằm theo cùng một cách trong mọi nhóm con ấy, ta lấy hai nhóm con Sylow gần nhau nhất có thể. Khi đó điều kiện về các cặp cho một nhóm con Sylow thứ ba gần với cả hai nhóm con này hơn.
+Chứng minh trước hết chuyển về một số nguyên tố. Sau đó nó xét xem các liên hợp của một phần tử có cấp là lũy thừa của $p$ nằm như thế nào trong các $p$-nhóm con Sylow khác nhau. Nếu chúng không nằm theo cùng một cách trong mọi nhóm con ấy, ta lấy hai nhóm con Sylow gần nhau nhất có thể. Khi đó điều kiện về các cặp cho một nhóm con Sylow thứ ba gần với cả hai nhóm con này hơn.
 
 ::: proof
 Ta đã thấy rằng điều kiện này là cần. Bây giờ giả sử nó đúng với $x$.

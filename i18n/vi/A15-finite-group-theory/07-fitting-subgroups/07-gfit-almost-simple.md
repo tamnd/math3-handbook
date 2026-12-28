@@ -17,7 +17,7 @@ $$ {#eq:gfit-inner-conjugate}
 nên $\operatorname{Inn}(T)$ chuẩn tắc trong $\operatorname{Aut}(T)$. Thương $\operatorname{Out}(T) = \operatorname{Aut}(T)/\operatorname{Inn}(T)$ là **nhóm tự đẳng cấu ngoài** của $T$. Một tự đẳng cấu không phải là tự đẳng cấu trong được gọi là tự đẳng cấu ngoài. Nếu $Z(T) = 1$, thì $t \mapsto c_t$ là một đẳng cấu từ $T$ đến $\operatorname{Inn}(T)$.
 
 ::: definition def:gfit-almost-simple (Nhóm hầu đơn) {lean="none: không có trong Mathlib"}
-Một nhóm hữu hạn $G$ là một **nhóm hầu đơn** nếu có một nhóm đơn không abel $T$ sao cho $G$ đẳng cấu với một nhóm $H$ thỏa mãn $\operatorname{Inn}(T) \le H \le \operatorname{Aut}(T)$.
+Một nhóm hữu hạn $G$ là một **nhóm hầu đơn** (almost simple group) nếu có một nhóm đơn không abel $T$ sao cho $G$ đẳng cấu với một nhóm $H$ thỏa mãn $\operatorname{Inn}(T) \le H \le \operatorname{Aut}(T)$.
 :::
 
 Ta có thể quyết định điều này ngay bên trong $G$ mà không cần xét $\operatorname{Aut}(T)$.
@@ -32,7 +32,7 @@ Cho $S = F^*(G)$ là đơn và không abel. Theo @thm:gfit-bender, tâm hóa t�
 Ngược lại, cho $I \le G \le \operatorname{Aut}(T)$ với $I = \operatorname{Inn}(T) \cong T$. Nếu $\alpha$ giao hoán với mọi $c_t$, thì $c_{\alpha(t)} = c_t$ theo @eq:gfit-inner-conjugate. Vì $Z(T) = 1$, điều này có nghĩa là $\alpha(t) = t$ với mọi $t$. Vậy $C_G(I) = 1$. Nhóm $I$ chuẩn tắc và đơn, nên nó là một thành phần của $G$. Các thành phần khác và $F(G)$ giao hoán với $I$ theo @thm:gfit-layer và @eq:gfit-ef. Vậy chúng là $1$, và $F^*(G) = I$.
 :::
 
-Với $n \ge 5$, các nhóm $A_n$ và $S_n$ là hầu đơn. Nhóm $A_5 \times \mathbb{Z}/2$ thì không, vì nó là nhóm con Fitting suy rộng của chính nó. Nhóm $\operatorname{Out}(T)$ lớn đến đâu? Năm 1926, Schreier phỏng đoán rằng nhóm $\operatorname{Out}(T)$ giải được với mỗi nhóm đơn hữu hạn $T$. Đây là **giả thuyết Schreier**. Nó đúng, nhưng chứng minh đã biết phải đi qua sự phân loại các nhóm đơn hữu hạn. Người ta lấy danh sách các nhóm này và tính $\operatorname{Out}(T)$ cho từng nhóm trong đó [@smith2018]. Ta không chứng minh nó. Khi ta dùng nó ở Mục 7.8, nó sẽ là một giả thiết.
+Với $n \ge 5$, các nhóm $A_n$ và $S_n$ là hầu đơn. Nhóm $A_5 \times \mathbb{Z}/2$ thì không, vì nó là nhóm con Fitting suy rộng của chính nó. Nhóm $\operatorname{Out}(T)$ lớn đến đâu? Năm 1926, Schreier phỏng đoán rằng nhóm $\operatorname{Out}(T)$ giải được với mỗi nhóm đơn hữu hạn $T$. Đây là **giả thuyết Schreier**. Nó đúng, nhưng chứng minh đã biết đi qua sự phân loại các nhóm đơn hữu hạn. Người ta lấy danh sách các nhóm này và tính $\operatorname{Out}(T)$ cho từng nhóm trong đó [@smith2018]. Ta không chứng minh nó. Khi ta dùng nó ở Mục 7.8, nó sẽ là một giả thiết.
 
 ## Lũy thừa của một nhóm đơn
 
