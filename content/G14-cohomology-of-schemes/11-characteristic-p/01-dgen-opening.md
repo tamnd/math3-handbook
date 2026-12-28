@@ -19,7 +19,7 @@ $$ H^0_{\mathrm{dR}}(\mathbb{A}^1/k) = k[t] , \qquad H^1_{\mathrm{dR}}(\mathbb{A
 The functions and the forms on a line with the coordinate $t$ look the same: they are $k[t]$ and $k[t]\,dt$. The class of $z^{p-1}\,dz$ takes the place of $dt$.
 
 ::: figure fig:dgen-cartier {fig=g14-dgen-cartier width=0.95}
-The complex $k[z] \to k[z]\,dz$ in characteristic $3$. A dot in the upper row is a function $z^m$, and a dot in the lower row is a form $z^m\,dz$. An arrow joins $z^m$ to $z^{m-1}\,dz$ if $m$ is not divisible by $3$. The filled dots have no arrow. They are the powers of $t = z^3$ above, and the forms $t^m z^2\,dz$ below.
+The complex $k[z] \to k[z]\,dz$ in characteristic $3$. A dot in the upper row is a function $z^m$, and a dot in the lower row is a form $z^m\,dz$. An arrow joins $z^m$ to $z^{m-1}\,dz$ if $m$ is not divisible by $3$. The number at an arrow is $m$ modulo $3$, the factor in $d(z^m) = mz^{m-1}\,dz$. The filled dots have no arrow. They are the powers of $t = z^3$ above, and the forms $t^m z^2\,dz$ below.
 :::
 
 Why this form? Over the integers $d(z^p) = p\,z^{p-1}\,dz$. So $z^{p-1}\,dz$ is the differential of $t = z^p$ after a division by $p$. In characteristic $p$ we cannot divide by $p$. But a multiple of $p$ modulo $p^2$ has a quotient modulo $p$.
@@ -27,7 +27,7 @@ Why this form? Over the integers $d(z^p) = p\,z^{p-1}\,dz$. So $z^{p-1}\,dz$ is 
 ## Three questions
 
 1. *Smooth schemes.* Are the cohomology sheaves of $\Omega^\bullet_X$ the sheaves of forms on a second scheme for each smooth $X$ over $k$? @sec:dgen-cartier gives the answer.
-2. *Proper schemes.* Let $X$ also be proper. If the complex $\Omega^\bullet_X$ were the direct sum of its cohomology sheaves, we could read off $\dim_k H^m_{\mathrm{dR}}(X/k)$ as a sum of Hodge numbers. When is this so? Deligne and Illusie found a condition: $X$ has a version modulo $p^2$, and its dimension is less than $p$ [@deligneillusie1987, Theorem 2.1]. We prove their theorem in @sec:dgen-deligne-illusie.
+2. *Proper schemes.* Let $X$ also be proper. If the complex $\Omega^\bullet_X$ were the direct sum of its cohomology sheaves, we could read off $\dim_k H^m_{\mathrm{dR}}(X/k)$ as a sum of Hodge numbers. When is this so? For perfect $k$ Deligne and Illusie found a condition: $X$ has a version modulo $p^2$, and its dimension is less than $p$ [@deligneillusie1987, Theorem 2.1]. We prove their theorem in @sec:dgen-deligne-illusie.
 3. *Characteristic $0$.* A smooth projective scheme over $\mathbb{Q}$ has equations with integer coefficients. We can reduce them modulo $p$ and modulo $p^2$ for all large $p$. Does characteristic $p$ then say something over $\mathbb{Q}$? In @sec:dgen-degeneration this gives the degeneration of the spectral sequence, and the vanishing theorem of Kodaira, Akizuki and Nakano.
 
 ::: check chk:dgen-opening

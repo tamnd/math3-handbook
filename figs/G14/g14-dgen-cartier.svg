@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.64pt" height="84.74pt" viewBox="0 0 370.64 84.74">
 <!-- figure g14-dgen-cartier from figs/G14/g14-dgen-cartier.py, function cartier; fig:dgen-cartier -->
-<metadata id="m3-figure">{"name": "g14-dgen-cartier", "source": "figs/G14/g14-dgen-cartier.py", "function": "cartier", "labels": ["fig:dgen-cartier"], "sha256": "b69a062d2acfe06953099b6baa4477385a435a64bacc3ac38a1a16f92e8f4c9b", "alt": "Two rows of dots. The upper row has the functions 1, z, ..., z^9, the lower row the forms dz, z dz, ..., z^8 dz, with z^(m-1) dz below z^m. Arrows go down from z^m for m = 1, 2, 4, 5, 7 and 8. The dots of 1, z^3, z^6 and z^9 above and of z^2 dz, z^5 dz and z^8 dz below are filled and have no arrow."}</metadata>
+<metadata id="m3-figure">{"name": "g14-dgen-cartier", "source": "figs/G14/g14-dgen-cartier.py", "function": "cartier", "labels": ["fig:dgen-cartier"], "sha256": "0951a8afd10edfbf8d43abb77575c561a6502439af35d5503e3e82ede7adcb37", "alt": "Two rows of dots. The upper row has the functions 1, z, ..., z^9, the lower row the forms dz, z dz, ..., z^8 dz, with z^(m-1) dz below z^m. Arrows go down from z^m for m = 1, 2, 4, 5, 7 and 8. The number at an arrow is m modulo 3. The dots of 1, z^3, z^6 and z^9 above and of z^2 dz, z^5 dz and z^8 dz below are filled and have no arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

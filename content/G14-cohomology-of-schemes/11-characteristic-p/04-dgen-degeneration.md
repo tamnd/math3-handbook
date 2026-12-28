@@ -7,7 +7,7 @@ title: Back to characteristic 0
 The curve $y^2 = x^3 + x + 1$ over $\mathbb{Q}$ has the discriminant $-16 \cdot 31$. The same equation defines a smooth projective curve over $\mathbb{Z}/p$ and over $\mathbb{Z}/p^2$ for each prime $p \neq 2, 31$. So it is one member of a family over the ring $R = \mathbb{Z}[\frac{1}{62}]$, and each fibre over a prime $p$ has a lift to $W_2(\mathbb{F}_p) = \mathbb{Z}/p^2$. We now do this for every smooth proper scheme in characteristic $0$ (@fig:dgen-spread). A general field contains more than fractions, so $R$ is a ring of finite type over $\mathbb{Z}$.
 
 ::: figure fig:dgen-spread {fig=g14-dgen-spread width=0.95}
-A model over an open part of $\operatorname{Spec}\mathbb{Z}$. The generic fibre is the scheme in characteristic $0$. Finitely many primes are removed. The fibre over a prime $p$ that remains has the lift over $\mathbb{Z}/p^2$.
+The model of $y^2 = x^3 + x + 1$ over an open part of $\operatorname{Spec}\mathbb{Z}$. The fibre $X$ over the generic point $\eta$ is the curve in characteristic $0$. The primes $2$ and $31$ are removed. The fibre over a prime $p$ that remains has the lift over $\mathbb{Z}/p^2$. The frame shows it for $p = 5$.
 :::
 
 ::: lemma lem:dgen-model (A smooth proper model) {lean="none: the statement needs smooth proper schemes with a model over a ring of finite type, and we did not find spreading out in Mathlib"}
@@ -52,7 +52,7 @@ Let $X_R$ be a model as in @lem:dgen-model, with $n = \dim X$, and let $\mathfra
 The base change of the Čech complexes to a field $\kappa$ over $R$ gives the Čech complexes of $X_R \times_R \kappa$. For $\kappa = K$ this is $X$. So for each point $s \in \operatorname{Spec} R$
 $$ h^{i,j}(X_s) = h^{i,j}(X) , \qquad \dim_{\kappa(s)} H^m_{\mathrm{dR}}(X_s/\kappa(s)) = \dim_K H^m_{\mathrm{dR}}(X/K) . $$ {#eq:dgen-constant}
 
-Let $s$ be a closed point. Its residue field $\kappa(s)$ is finite (@prop:mph-closed-points), so it is perfect of some characteristic $p$. Since $n!$ is a unit in $R$, we have $p > n$. The ideal $p\,W_2(\kappa(s))$ has the square $0$, and $\operatorname{Spec} W_2(\kappa(s))$ has only one point. The ring $R$ is smooth over $\mathbb{Z}$. So by part 1 of @thm:smo-lifting the homomorphism $R \to \kappa(s)$ lifts to a homomorphism $R \to W_2(\kappa(s))$. Then $X_R \times_R W_2(\kappa(s))$ is a lift of $X_s$. By @cor:dgen-degeneration-p the dimensions of $X_s$ satisfy @eq:dgen-char-zero. By @eq:dgen-constant those of $X$ do so too. Part 2 of @thm:adrc-spectral gives the degeneration.
+Let $s$ be a closed point. Its residue field $\kappa(s)$ is finite (@prop:mph-closed-points), so it is perfect of some characteristic $p$. Since $n!$ is a unit in $R$, we have $p > n$. The ideal $p\,W_2(\kappa(s))$ has the square $0$, and $\operatorname{Spec} W_2(\kappa(s))$ has only one point. The ring $R$ is smooth over $\mathbb{Z}$. So by part 1 of @thm:smo-lifting the homomorphism $R \to \kappa(s)$ lifts to a homomorphism $R \to W_2(\kappa(s))$. Then $X_R \times_R W_2(\kappa(s))$ is a lift of $X_s$. By part 1 of @lem:dgen-model the sheaf $\Omega^{n+1}_{X_R/R}$ is $0$. Its restriction to $X_s$ is $\Omega^{n+1}_{X_s/\kappa(s)}$, so $\dim X_s \leq n < p$. By @cor:dgen-degeneration-p the dimensions of $X_s$ satisfy @eq:dgen-char-zero. By @eq:dgen-constant those of $X$ do so too. Part 2 of @thm:adrc-spectral gives the degeneration.
 :::
 
 So every global form on a smooth proper $X$ in characteristic $0$ is closed: this is $d_1 = 0$ on $E_1^{i,0}$. The symmetry $h^{i,j} = h^{j,i}$ for $K = \mathbb{C}$ is not a result of our method. It is a subject of the volume on complex geometry (G15).
@@ -109,7 +109,7 @@ The entry for $\Omega^2(3) \cong \mathcal{O}$ has $i + j = 2 = n$. So we cannot 
 
 ## What can fail in characteristic p
 
-Without a lift both theorems fail for surfaces. Mumford found smooth projective surfaces with global $1$-forms that are not closed [@deligneillusie1987, Remark 2.6 (i)]. Then $d_1 \neq 0$. Raynaud and Szpiro constructed smooth projective surfaces with an ample sheaf $\mathcal{L}$ and $H^1(X, \mathcal{L}^{-1}) \neq 0$ [@deligneillusie1987, Remark 2.10 (ii)]. We do not construct these examples here, and we know them only from the report of Deligne and Illusie. By our theorems such surfaces have no lift to $W_2(k)$ for $p \geq 3$.
+Without a lift both theorems fail for surfaces. Mumford found smooth projective surfaces with global $1$-forms that are not closed [@deligneillusie1987, Remark 2.6 (i)]. Then $d_1 \neq 0$. Raynaud and Szpiro constructed smooth projective surfaces with an ample sheaf $\mathcal{L}$ and $H^1(X, \mathcal{L}^{-1}) \neq 0$ [@deligneillusie1987, Remark 2.10 (ii)]. We do not construct these examples here, and we know them only from the report of Deligne and Illusie. By our theorems such surfaces have no lift to $W_2(k)$ for $p \geq 3$. Deligne and Illusie say this for every $p$.
 
 ::: check chk:dgen-degeneration
 

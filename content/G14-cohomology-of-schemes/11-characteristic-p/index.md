@@ -10,7 +10,7 @@ The rows $0$ to $5$ of Pascal's triangle. The four inner numbers of row $5$ are 
 
 This chapter uses both facts for schemes. By the first one the $p$th power of functions is a morphism $F$ from a scheme $X$ over a field of characteristic $p$ to a second scheme $X'$. Cartier's theorem says that the cohomology sheaves of the complex of forms on $X$ are the sheaves of forms on $X'$. The quotients of the second fact are the coefficients of a polynomial $P$. It gives the addition in a ring $W_2(k)$ of numbers modulo $p^2$, and with it a division by $p$.
 
-The main theorem is due to Deligne and Illusie. If $X$ is smooth of dimension less than $p$ and has a version modulo $p^2$, then the complex of forms is a direct sum of its cohomology sheaves. For proper $X$ it follows that the Hodge-to-de Rham spectral sequence degenerates. A smooth proper scheme in characteristic $0$ has reductions with the same Hodge numbers, so its spectral sequence degenerates too. The same method proves the vanishing theorem of Kodaira, Akizuki and Nakano.
+The main theorem is due to Deligne and Illusie. If $X$ is smooth of dimension less than $p$ over a perfect field, and has a version modulo $p^2$, then the complex of forms is a direct sum of its cohomology sheaves. For proper $X$ it follows that the Hodge-to-de Rham spectral sequence degenerates. A smooth proper scheme in characteristic $0$ has reductions with the same Hodge numbers, so its spectral sequence degenerates too. The same method proves the vanishing theorem of Kodaira, Akizuki and Nakano.
 
 ## Goals
 
@@ -28,7 +28,7 @@ After this chapter you can:
 
 From Chapter 10 you need the de Rham complex and its total Čech complex (@lem:adrc-differential, @prop:adrc-cech), the product of cochains with its signs (@eq:adrc-total, @eq:adrc-product, @eq:adrc-leibniz), and the spectral sequence (@thm:adrc-spectral, @prop:adrc-curves, @ex:adrc-surfaces).
 
-From Chapter 1 you need @thm:shfc-vanishing. From Chapter 2 you need the comparison with Čech cohomology (@thm:cech-affine, @thm:cech-compare), the Čech complex of sheaves (@lem:cech-resolution), the projection formula (@prop:cech-projection), field extensions (@thm:cech-flat-base-change), the Künneth formula (@thm:cech-kunneth) and @ex:cech-double-cover. From Chapters 3 to 5 you need Bott's formula (@thm:cpsp-bott), finiteness (@thm:sfin-proper), ample sheaves (@thm:sfin-ample, @prop:sfin-ample-finite) and Serre duality (@cor:sdua-smooth).
+From Chapter 1 you need @thm:shfc-vanishing. From Chapter 2 you need the comparison with Čech cohomology (@thm:cech-affine, @thm:cech-compare), the Čech complex of sheaves (@lem:cech-resolution), the projection formula (@prop:cech-projection), affine schemes with nilpotent functions (@cor:cech-reduced), field extensions (@thm:cech-flat-base-change), the Künneth formula (@thm:cech-kunneth) and @ex:cech-double-cover. From Chapters 3 to 5 you need Bott's formula (@thm:cpsp-bott), finiteness (@thm:sfin-proper), ample sheaves (@thm:sfin-ample, @prop:sfin-ample-finite) and Serre duality (@cor:sdua-smooth).
 
 From Chapter 8 you need the replacement of a flat complex (@lem:cohb-perfect), and in one exercise @lem:cohb-affine-deformation. Examples and exercises use results on curves and surfaces of Chapters 6 and 7 (@prop:rrcv-ample, @cor:rrcv-vanishing, @ex:rrsf-points, @thm:rrsf-weil-bound).
 

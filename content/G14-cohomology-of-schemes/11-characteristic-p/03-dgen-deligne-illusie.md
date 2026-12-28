@@ -47,7 +47,7 @@ Let $X$ be smooth over $k$. A lift of $X$ to $W_2(k)$ is a smooth scheme $\tilde
 
 A flat scheme $\tilde{X}$ of finite type with this property is smooth, since its fibre is smooth (@thm:flm-smooth). If $X = Y \times \mathbb{F}_p$ for a smooth scheme $Y$ over $\mathbb{Z}$, then $Y \times \mathbb{Z}/p^2$ is a lift. So $\mathbb{A}^n$, $\mathbb{P}^n$ and products of them have lifts over every $k$. Smooth affine schemes and smooth curves have lifts too (@exr:dgen-lift-affine).
 
-Fix a lift $\tilde{X}$. The ideal $p\,\mathcal{O}_{\tilde{X}}$ has the square $0$. So $\tilde{X}$ and $X$ have the same open sets, and the same affine ones. We write $\tilde{\mathcal{O}}$ for $\mathcal{O}_{\tilde{X}}$, a sheaf on the space $X$ with $\tilde{\mathcal{O}}/p\tilde{\mathcal{O}} = \mathcal{O}_X$. By part 2 of @lem:dgen-witt the sequence $W_2(k) \to W_2(k) \to W_2(k)$ of two multiplications by $p$ is exact. Since $\tilde{\mathcal{O}}$ is flat, it stays exact after the tensor product. So $p\tilde{v} = 0$ if and only if $\tilde{v} \in p\tilde{\mathcal{O}}$, and we get an isomorphism
+Fix a lift $\tilde{X}$. The ideal $p\,\mathcal{O}_{\tilde{X}}$ has the square $0$. So $\tilde{X}$ and $X$ have the same open sets, and the same affine ones (@cor:cech-reduced). We write $\tilde{\mathcal{O}}$ for $\mathcal{O}_{\tilde{X}}$, a sheaf on the space $X$ with $\tilde{\mathcal{O}}/p\tilde{\mathcal{O}} = \mathcal{O}_X$. By part 2 of @lem:dgen-witt the sequence $W_2(k) \to W_2(k) \to W_2(k)$ of two multiplications by $p$ is exact. Since $\tilde{\mathcal{O}}$ is flat, it stays exact after the tensor product. So $p\tilde{v} = 0$ if and only if $\tilde{v} \in p\tilde{\mathcal{O}}$, and we get an isomorphism
 $$ \mathcal{O}_X \to p\,\tilde{\mathcal{O}} , \qquad v \mapsto p\,\tilde{v} , \quad \tilde{v} \text{ any lift of } v . $$ {#eq:dgen-divide}
 We write $pv$ for $p\tilde{v}$. This isomorphism is the exact form of "division by $p$".
 
@@ -142,7 +142,7 @@ Let $X$ be smooth and proper with a lift, of any dimension. The maps $\Phi^i$ wi
 
 ::: example ex:dgen-surfaces (Curves and surfaces)
 
-1. A smooth proper curve has dimension $1 < p$ and a lift (@exr:dgen-lift-affine). So its sequence degenerates in every characteristic. We knew this from @prop:adrc-curves by duality.
+1. A smooth proper curve has dimension $1 < p$ and a lift (@exr:dgen-lift-affine). So its sequence degenerates in every characteristic. For projective, geometrically connected curves we knew this from @prop:adrc-curves, by duality and residues.
 2. Let $X \subset \mathbb{P}^3$ be a smooth surface with an equation $g$ of degree $s$. Lift the coefficients of $g$ to $W_2(k)$. The result defines a lift of $X$, because a partial derivative that is a unit modulo $p$ is a unit modulo $p^2$ (@def:smo-smooth). For $p \geq 3$ the corollary gives $\dim_k H^2_{\mathrm{dR}}(X/k) = h^{0,2} + h^{1,1} + h^{2,0}$, for example $1 + 20 + 1 = 22$ for $s = 4$. This is the number of @ex:adrc-surfaces, where we found it from zeros in the diamond.
 :::
 

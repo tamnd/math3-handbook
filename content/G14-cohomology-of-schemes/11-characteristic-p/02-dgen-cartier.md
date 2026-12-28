@@ -18,7 +18,7 @@ For affine $X = \operatorname{Spec} B$ this says $X' = \operatorname{Spec} B'$ w
 If $X \subset \mathbb{A}^n$ is given by polynomials $g_j(z_1, \dots, z_n)$, then $X' \subset \mathbb{A}^n$ is given by the polynomials whose coefficients are the $p$th powers of those of $g_j$. The morphism $F$ sends $(z_1, \dots, z_n)$ to $(z_1^p, \dots, z_n^p)$. For $k = \mathbb{F}_p$ we have $X' = X$.
 
 ::: figure fig:dgen-frobenius {fig=g14-dgen-frobenius width=0.95}
-The scheme $X$, its twist $X'$ and the relative Frobenius morphism $F$. The square on the right is a fibre square over the map $c \mapsto c^p$ of $k$. The composite $W \circ F$ is the absolute Frobenius morphism of $X$.
+The scheme $X$, its twist $X'$ and the relative Frobenius morphism $F$. The square on the right is a fibre square over the map $c \mapsto c^p$ of $k$. The composite $W \circ F$ is the absolute Frobenius morphism of $X$. The slanted arrow says that $F$ is a morphism over $k$. The dashed arrows show the images of a function $y$ under $W^\ast$ and $F^\ast$.
 :::
 
 @fig:dgen-frobenius also shows the projection $W : X' \to X$ with $W^\ast y = y'$.
@@ -102,7 +102,7 @@ $$ C(y^p\omega) = y'\,C(\omega) , \qquad C(y^{p-1}\,dy) = dy' . $$ {#eq:dgen-car
 
 Let $p$ be odd. Let $f \in k[x]$ be a cubic polynomial without multiple roots in an algebraic closure of $k$. Let $E$ be the smooth projective curve $y^2 = f(x)$. As in @ex:cech-double-cover it is glued from two affine curves,
 $$ U : y^2 = f(x) , \qquad V : v^2 = u^4f(1/u) , \qquad u = x^{-1}, \quad v = x^{-2}y . $$ {#eq:dgen-elliptic-cover}
-There $u^4f(1/u)$ is $u$ times a cubic polynomial that is not $0$ at $u = 0$. So exactly one point $O$ of $E$ lies outside $U$.
+There $u^4f(1/u)$ is $u$ times a polynomial of degree at most $3$ that is not $0$ at $u = 0$. So exactly one point $O$ of $E$ lies outside $U$.
 
 ::: proposition prop:dgen-hasse (The Hasse coefficient) {lean="none: the statement uses the cohomology of a sheaf on a curve and the Cartier isomorphism, which Mathlib does not have"}
 Let $c$ be the coefficient of $x^{p-1}$ in $f(x)^{(p-1)/2}$.
@@ -119,7 +119,7 @@ Let $a_l$ be the coefficient of $x^l$ in $f^{(p-1)/2}$. The right side is the su
 
 *Part 2.* By @eq:dgen-cartier-rules
 $$ C\Bigl(\frac{dx}{y}\Bigr) = C\Bigl(\frac{y^{p-1}\,dx}{y^p}\Bigr) = \frac{1}{y'}\,C\bigl(f(x)^{(p-1)/2}\,dx\bigr) . $$
-By the rule at the end of @ex:dgen-line-three we keep the exponents $mp - 1$. The degree of $f^{(p-1)/2}$ is $\frac{3}{2}(p - 1) < 2p - 1$. So only $m = 1$ occurs, with $C(c\,x^{p-1}\,dx) = c\,dx'$. The curve $E'$ is smooth, and $\frac{dx'}{y'}$ is not $0$ there.
+By the rule at the end of @ex:dgen-line-three we keep the exponents $mp - 1$. The degree of $f^{(p-1)/2}$ is $\frac{3}{2}(p - 1) < 2p - 1$. So only $m = 1$ occurs, with $C(c\,x^{p-1}\,dx) = c\,dx'$. On $U'_y$ the functions $2$ and $y'$ are units, so the equation of $E'$ makes $dy'$ a multiple of $dx'$. Since $E'$ is smooth, $dx'$ generates the invertible sheaf $\Omega^1$ there. So $\frac{dx'}{y'}$ is not $0$ at any point of $U'_y$.
 
 *Part 3.* Let $x \in \mathbb{F}_p$. The number of $y \in \mathbb{F}_p$ with $y^2 = f(x)$ is $1$ if $f(x) = 0$, it is $2$ if $f(x)$ is a nonzero square, and $0$ otherwise. So it is $1 + f(x)^{(p-1)/2}$ modulo $p$. Since $\mathbb{F}_p^\times$ is cyclic, the sum of $x^l$ over $x \in \mathbb{F}_p$ is $-1$ if $l > 0$ and $p - 1$ divides $l$. Otherwise it is $0$, also for $l = 0$. All $l$ that occur are less than $2(p - 1)$. So modulo $p$ the number of points is
 $$ 1 + \sum_{x \in \mathbb{F}_p}\bigl(1 + f(x)^{(p-1)/2}\bigr) \equiv 1 + 0 + a_{p-1} \cdot (-1) = 1 - c . $$
@@ -160,7 +160,7 @@ It gives for the seven curves $y^2 = x^3 + ax + b$ of @ex:rrsf-points:
 In each column $N \equiv 1 - c$ modulo $p$. For $(7; (1, 0))$ we see $c = 0$ without a program: $f^3 = x^3(x^2 + 1)^3$ has only odd exponents, and $p - 1 = 6$ is even.
 :::
 
-A curve $E$ with $c = 0$ is called supersingular.
+A curve $E$ with $c = 0$ is called supersingular. The volume on elliptic curves (T4) studies these curves.
 
 ::: check chk:dgen-cartier
 

@@ -6,7 +6,7 @@ title: Notes
 
 The degeneration in characteristic $0$ was known before 1987 from Hodge theory, a part of analysis. In the introduction of their paper Deligne and Illusie report that Faltings gave the first proof without Hodge theory [@deligneillusie1987, p. 247]. They name Kato, and Fontaine and Messing, for degeneration in characteristic $p$ under stronger conditions on the lift. The idea to divide the Frobenius map on forms by $p$ goes back to Mazur (p. 248).
 
-They write that the vanishing theorem in characteristic $p$ and its proof are due to Raynaud (p. 248). For the theorem in characteristic $0$ they cite the papers of Kodaira [@kodaira1953] and of Akizuki and Nakano [@akizukinakano1954]. We did not open these two papers.
+They write that the vanishing theorem in characteristic $p$ and its proof are due to Raynaud (p. 248). For the theorem in characteristic $0$ they cite the papers of Kodaira [@kodaira1953] and of Akizuki and Nakano [@akizukinakano1954].
 
 Katz proves Cartier's theorem in a paper of 1970 [@katz1970, Theorem 7.2]. He follows a construction of Deligne.
 

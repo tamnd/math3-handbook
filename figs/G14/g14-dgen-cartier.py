@@ -10,8 +10,8 @@ assert KERNEL == [0, 3, 6, 9] and COKERNEL == [2, 5, 8]
 assert COKERNEL == [P * j + P - 1 for j in range(3)]
 
 ALT = ("Two rows of dots. The upper row has the functions 1, z, ..., z^9, the lower row the forms dz, z dz, ..., z^8 dz, with "
-       "z^(m-1) dz below z^m. Arrows go down from z^m for m = 1, 2, 4, 5, 7 and 8. The dots of 1, z^3, z^6 and z^9 above and of "
-       "z^2 dz, z^5 dz and z^8 dz below are filled and have no arrow.")
+       "z^(m-1) dz below z^m. Arrows go down from z^m for m = 1, 2, 4, 5, 7 and 8. The number at an arrow is m modulo 3. "
+       "The dots of 1, z^3, z^6 and z^9 above and of z^2 dz, z^5 dz and z^8 dz below are filled and have no arrow.")
 
 
 def power(m):

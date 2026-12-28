@@ -36,7 +36,7 @@ Written by `mhb figs --index --volume G14`; do not edit. Each picture is drawn f
 | <img src="g14-dgen-cartier.svg" width="220" alt="g14-dgen-cartier"><br>g14-dgen-cartier | [g14-dgen-cartier.py `cartier`](g14-dgen-cartier.py#L21) | fig:dgen-cartier | [G14-cohomology-of-schemes/11-characteristic-p/01-dgen-opening.md:21](../../content/G14-cohomology-of-schemes/11-characteristic-p/01-dgen-opening.md#L21) |
 | <img src="g14-dgen-frobenius.svg" width="220" alt="g14-dgen-frobenius"><br>g14-dgen-frobenius | [g14-dgen-frobenius.py `frobenius_square`](g14-dgen-frobenius.py#L17) | fig:dgen-frobenius | [G14-cohomology-of-schemes/11-characteristic-p/02-dgen-cartier.md:20](../../content/G14-cohomology-of-schemes/11-characteristic-p/02-dgen-cartier.md#L20) |
 | <img src="g14-dgen-lifts.svg" width="220" alt="g14-dgen-lifts"><br>g14-dgen-lifts | [g14-dgen-lifts.py `lifts`](g14-dgen-lifts.py#L20) | fig:dgen-lifts | [G14-cohomology-of-schemes/11-characteristic-p/03-dgen-deligne-illusie.md:102](../../content/G14-cohomology-of-schemes/11-characteristic-p/03-dgen-deligne-illusie.md#L102) |
-| <img src="g14-dgen-pascal.svg" width="220" alt="g14-dgen-pascal"><br>g14-dgen-pascal | [g14-dgen-pascal.py `pascal`](g14-dgen-pascal.py#L19) |  |  |
+| <img src="g14-dgen-pascal.svg" width="220" alt="g14-dgen-pascal"><br>g14-dgen-pascal | [g14-dgen-pascal.py `pascal`](g14-dgen-pascal.py#L19) | fig:dgen-pascal | [G14-cohomology-of-schemes/11-characteristic-p/index.md:7](../../content/G14-cohomology-of-schemes/11-characteristic-p/index.md#L7) |
 | <img src="g14-dgen-spread.svg" width="220" alt="g14-dgen-spread"><br>g14-dgen-spread | [g14-dgen-spread.py `spread`](g14-dgen-spread.py#L25) | fig:dgen-spread | [G14-cohomology-of-schemes/11-characteristic-p/04-dgen-degeneration.md:9](../../content/G14-cohomology-of-schemes/11-characteristic-p/04-dgen-degeneration.md#L9) |
 | <img src="g14-front-chapter-graph.svg" width="220" alt="g14-front-chapter-graph"><br>g14-front-chapter-graph | [g14-front-chapter-graph.py `chapter_graph`](g14-front-chapter-graph.py#L226) | fig:g14-chapter-graph | [G14-cohomology-of-schemes/00-front/01-g14-how-to-use.md:20](../../content/G14-cohomology-of-schemes/00-front/01-g14-how-to-use.md#L20) |
 | <img src="g14-rrcv-clifford.svg" width="220" alt="g14-rrcv-clifford"><br>g14-rrcv-clifford | [g14-rrcv-clifford.py `clifford`](g14-rrcv-clifford.py#L18) | fig:rrcv-clifford | [G14-cohomology-of-schemes/06-riemann-roch-curves/07-rrcv-canonical.md:52](../../content/G14-cohomology-of-schemes/06-riemann-roch-curves/07-rrcv-canonical.md#L52) |
@@ -82,4 +82,4 @@ Written by `mhb figs --index --volume G14`; do not edit. Each picture is drawn f
 
 ## Figures no text uses
 
-- g14-dgen-pascal
+None.
