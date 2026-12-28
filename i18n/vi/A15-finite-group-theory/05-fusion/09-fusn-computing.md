@@ -1,7 +1,7 @@
 ---
 title: "Tính fusion"
 source: content/A15-finite-group-theory/05-fusion/09-fusn-computing.md
-source_hash: "87cfc642"
+source_hash: "d44751c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ for _, h := range norm {
 return generate(gens) < len(norm)
 ```
 
-Bảng của bước 1 có $|G|\,|P|$ ô. Điều này không có vấn đề gì với các nhóm có vài chục nghìn phần tử. Với một nhóm lớn, ta không liệt kê $G$. Các chương trình tính tâm hóa tử và chuẩn hóa tử bằng các chuỗi ổn định hóa, chọn một phần tử từ mỗi lớp của $P$, và thử xem các cặp có liên hợp trong $G$ hay không.
+Bảng của bước 1 có $|G|\,|P|$ ô. Điều này không có vấn đề gì với các nhóm có khoảng mười nghìn phần tử. Với một nhóm lớn, ta không liệt kê $G$. Các chương trình tính tâm hóa tử và chuẩn hóa tử bằng các chuỗi ổn định hóa, chọn một phần tử từ mỗi lớp của $P$, và thử xem các cặp có liên hợp trong $G$ hay không.
 
 ## Kết quả
 

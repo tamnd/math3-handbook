@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fusn-alperin
-1. Chỉ $Q_1 = P$. Một ánh xạ với $A = P$ đến từ $N_G(P)$. Với $A = 1$, ánh xạ là một hạn chế của phép đồng nhất trên $P$.
+1. Chỉ $Q_1 = P$. Một ánh xạ với $A = P$ đến từ $N_G(P)$. Với $A = 1$, ánh xạ là một thu hẹp của phép đồng nhất trên $P$.
 2. Trước hết, $y \in P$ đưa $xz$ đến $x$, vì $[y, x] = z$. Sau đó $g_1$ đưa $x$ đến $z$, $g_2$ đưa $z$ đến $y$, và $x \in P$ đưa $y$ đến $yz$. Các nhóm con là $P$, $V_1$, $V_2$, $P$. Vì $y \in N_G(V_1)$ và $x \in N_G(V_2)$, ta cũng có thể dùng hai bước với $g_1y$ và $xg_2$.
 3. Ở hai chỗ. Phần 2 của @lem:fusn-fully-normalized cần rằng $N_P(C)$ là một nhóm con Sylow của $N_G(C)$. Và trong bước $c_w$, nhóm con $Q_1 = C$ phải được chuẩn hóa đầy đủ.
 :::
@@ -142,7 +142,7 @@ Cả ba là abel và bằng tâm hóa tử của chúng trong $P$.
 
 *$Q_1$ là cốt yếu.* Chuyển vị duy nhất trong $Q_1$ là $t$. Vậy $N_G(Q_1) \le C_G(t) = S_4 \times \langle t \rangle$, và trong nhóm này $Q_1$ chuẩn tắc. Vậy chuẩn hóa tử có cấp 48. Tâm hóa tử của $Q_1$ là $Q_1$, và thương là $S_4/V \cong S_3$. Nhóm này có một nhóm con 2-nhúng mạnh.
 
-*$Q_2$ là cốt yếu.* Nhóm $Q_2$ được sinh bởi các chuyển vị $(1\ 3)$, $(2\ 4)$ và $(5\ 6)$ của nó. Chuẩn hóa tử của nó gồm các hoán vị mà chúng hoán vị ba tập $\{1, 3\}$, $\{2, 4\}$, $\{5, 6\}$. Đây là $S_2 \wr S_3$, có cấp 48. Tâm hóa tử là $Q_2$, và thương lại là $S_3$.
+*$Q_2$ là cốt yếu.* Nhóm $Q_2$ được sinh bởi các chuyển vị $(1\ 3)$, $(2\ 4)$ và $(5\ 6)$ của nó. Chuẩn hóa tử của nó gồm các phần tử của $S_6$ hoán vị ba tập $\{1, 3\}$, $\{2, 4\}$, $\{5, 6\}$ với nhau. Đây là $S_2 \wr S_3$, có cấp 48. Tâm hóa tử là $Q_2$, và thương lại là $S_3$.
 :::
 
 ::: solution exr:fusn-psl
@@ -153,11 +153,11 @@ Cho $p$ lẻ, và cho $P$ gồm các ma trận $u_t$ có các số 1 trên đư�
 
 ::: solution exr:fusn-burnside
 1. Theo @thm:fusn-abelian, nhóm con $N_G(P)$ kiểm soát fusion trong $P$. Các phần tử của $N_G(P) = C_G(P)$ tác động trên $P$ như phép đồng nhất. Vậy mỗi ánh xạ trong fusion là một phép bao hàm, và $P$ kiểm soát fusion. Theo @thm:fusn-frobenius, $G$ là $p$-lũy linh.
-2. Nhóm $N_G(P)/C_G(P)$ đẳng cấu với một nhóm con của $\mathrm{GL}_2(p)$, có cấp $p(p-1)^2(p+1)$ (@prop:syl-gl-order). Cấp của $N_G(P)/C_G(P)$ nguyên tố cùng nhau với $p$, vì $P \le C_G(P)$. Cho $\ell$ là một ước nguyên tố của cấp này. Khi đó $\ell > p$, nên $\ell$ là ước của $p + 1$ và $\ell = p + 1$. Với $p$ lẻ, số này là chẵn và lớn hơn 2, mâu thuẫn. Vậy $N_G(P) = C_G(P)$, và ta dùng phần 1. Với $p = 2$, nhóm $A_4$ là một phản ví dụ.
+2. Nhóm $N_G(P)/C_G(P)$ đẳng cấu với một nhóm con của $\mathrm{GL}_2(p)$, và $\mathrm{GL}_2(p)$ có cấp $p(p-1)^2(p+1)$ (@prop:syl-gl-order). Cấp của $N_G(P)/C_G(P)$ nguyên tố cùng nhau với $p$, vì $P \le C_G(P)$. Cho $\ell$ là một ước nguyên tố của cấp này. Khi đó $\ell > p$, nên $\ell$ là ước của $p + 1$ và $\ell = p + 1$. Với $p$ lẻ, số này là chẵn và lớn hơn 2, mâu thuẫn. Vậy $N_G(P) = C_G(P)$, và ta dùng phần 1. Với $p = 2$, nhóm $A_4$ là một phản ví dụ.
 :::
 
 ::: solution exr:fusn-patterns
-Với $P = D_4$, các nhóm con có $C_P(Q) \le Q$ là $V$, $U$, $\langle r \rangle$ và $P$. Các nhóm $\operatorname{Aut}(\langle r \rangle)$ và $\operatorname{Aut}(P)$ là 2-nhóm, nên có một cách chọn cho mỗi nhóm con trong hai nhóm con này. Các nhóm $\operatorname{Aut}(V)$ và $\operatorname{Aut}(U)$ đẳng cấu với $S_3$, và $\operatorname{Aut}_P(Q)$ có cấp 2. Vậy có hai cách chọn cho $V$ và hai cho $U$.
+Với $P = D_4$, các nhóm con có $C_P(Q) \le Q$ là $V$, $U$, $\langle r \rangle$ và $P$. Các nhóm $\operatorname{Aut}(\langle r \rangle)$ và $\operatorname{Aut}(P)$ là 2-nhóm, nên chỉ có một cách chọn cho mỗi nhóm con trong hai nhóm con này. Các nhóm $\operatorname{Aut}(V)$ và $\operatorname{Aut}(U)$ đẳng cấu với $S_3$, và $\operatorname{Aut}_P(Q)$ có cấp 2. Vậy có hai cách chọn cho $V$ và hai cho $U$.
 
 Với $P = Q_8$, các nhóm con là ba nhóm con cyclic cấp 4 và $P$. Mỗi nhóm con cyclic cho một cách chọn. Nhóm $\operatorname{Aut}(P)$ có cấp 24 và đẳng cấu với $S_4$, và $\operatorname{Aut}_P(P) \cong V_4$. Vậy $B_P$ là $V_4$ hoặc $A_4$.
 

@@ -1,12 +1,12 @@
 ---
 title: "Fusion"
 source: content/A15-finite-group-theory/05-fusion/02-fusn-fusion.md
-source_hash: "8f843e2f"
+source_hash: "ec3a73a2"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong chương này, mọi nhóm đều hữu hạn, $p$ là một số nguyên tố, và $P$ là một $p$-nhóm con Sylow của $G$. Với $g \in G$, gọi $c_g$ là phép liên hợp $x \mapsto gxg^{-1}$. Nếu $A$ là một nhóm con của $P$, ta thường hạn chế $c_g$ lên $A$. Khi đó hai phần tử khác nhau $g$ và $h$ có thể cho cùng một ánh xạ trên $A$. Điều này xảy ra đúng khi $h^{-1}g \in C_G(A)$.
+Trong chương này, mọi nhóm đều hữu hạn, $p$ là một số nguyên tố, và $P$ là một $p$-nhóm con Sylow của $G$. Với $g \in G$, gọi $c_g$ là phép liên hợp $x \mapsto gxg^{-1}$. Nếu $A$ là một nhóm con của $P$, ta thường thu hẹp $c_g$ trên $A$. Khi đó hai phần tử khác nhau $g$ và $h$ có thể cho cùng một ánh xạ trên $A$. Điều này xảy ra đúng khi $h^{-1}g \in C_G(A)$.
 
 ## Định nghĩa
 
@@ -23,7 +23,7 @@ Theo định lý Sylow thứ hai (@thm:syl-second), một $p$-nhóm con Sylow kh
 Định nghĩa dùng các ánh xạ chứ không chỉ các cặp phần tử, và một ánh xạ chứa nhiều thông tin hơn. Lấy $p = 3$ và $P = \langle (1\ 2\ 3), (4\ 5\ 6) \rangle$ trong $A_7$ và trong $S_7$. Cả hai nhóm có cùng các lớp fusion. Trong $S_7$, chuyển vị $(4\ 5)$ cho một ánh xạ $P \to P$ giữ cố định $(1\ 2\ 3)$ và biến $(4\ 5\ 6)$ thành nghịch đảo của nó. Trong $A_7$, không phần tử nào cho ánh xạ này: các phần tử của $S_7$ làm được điều đó là $u(4\ 5)$ với $u \in P$, và chúng là hoán vị lẻ.
 
 ::: definition def:fusn-control (Sự kiểm soát fusion) {lean="none: không có trong Mathlib"}
-Cho $P \le H \le G$. Nhóm con $H$ có **sự kiểm soát fusion** trong $P$, hay *kiểm soát fusion* trong $P$, nếu với mỗi ánh xạ $c_g : A \to P$ trong @eq:fusn-maps có một $h \in H$ với $hah^{-1} = gag^{-1}$ với mọi $a \in A$.
+Cho $P \le H \le G$. Nhóm con $H$ có **sự kiểm soát fusion** trong $P$, hay *kiểm soát fusion* trong $P$, nếu với mỗi ánh xạ $c_g : A \to P$ trong @eq:fusn-maps có một $h \in H$ sao cho $hah^{-1} = gag^{-1}$ với mọi $a \in A$.
 :::
 
 Nếu $H$ kiểm soát fusion, thì hai phần tử của $P$ fusion với nhau trong $G$ cũng liên hợp trong $H$: lấy $A = \langle x \rangle$. Nhóm $G$ luôn kiểm soát fusion. Câu hỏi là $H$ có thể nhỏ đến mức nào. Trong Mục 5.1, $S_4$ kiểm soát fusion trong nhóm $S_5$ chứa nó.
@@ -53,7 +53,7 @@ Nhóm $N_G(P)$ có cấp 36. Nó gộp tám phần tử cấp 3 của $P$ thành
 :::
 
 ::: example ex:fusn-s3s3 (Nhóm $S_3 \times S_3$ tại số nguyên tố 3)
-Ở đây $P = A_3 \times A_3$ chuẩn tắc và abel, có cấp 9. Phép liên hợp bởi một cặp chuyển vị nghịch đảo một nhân tử hoặc cả hai. Vậy $(x, y)$ fusion với $(x^{\pm 1}, y^{\pm 1})$. Các lớp của các phần tử khác 1 có cỡ 2, 2 và 4. Trong $A_7$, cũng nhóm $P$ cấp 9 này có các lớp cỡ 4 và 4. Ở đó, một phần tử cấp 4 đổi chỗ hai nhân tử.
+Ở đây $P = A_3 \times A_3$ chuẩn tắc và abel, có cấp 9. Phép liên hợp bởi một chuyển vị trong một nhân tử nghịch đảo nhân tử đó, và phép liên hợp bởi một cặp chuyển vị nghịch đảo cả hai. Vậy $(x, y)$ fusion với $(x^{\pm 1}, y^{\pm 1})$. Các lớp của các phần tử khác 1 có cỡ 2, 2 và 4. Trong $A_7$, cũng nhóm $P$ cấp 9 này có các lớp cỡ 4 và 4. Ở đó, một phần tử cấp 4 đổi chỗ hai nhân tử.
 :::
 
 Giả thiết về $P$ là cần thiết. Trong $S_4$, 2-nhóm con Sylow $P$ là chuẩn hóa tử của chính nó, và $S_4$ có nhiều fusion hơn $P$.
@@ -96,7 +96,7 @@ $$
 Ở đây $i$ và $j$ sinh ra một nhóm con Sylow $P \cong Q_8$, và $w$ có cấp 3. Phần tử $z = i^2$ là $-I$. Nó chỉ giữ cố định vectơ 0, nên $C_G(z)$ là bản sao ấy của $\mathrm{SL}_2(3)$, với 24 trong số 600 phần tử của $G$. Toàn bộ fusion trong $P$ đến từ các phần tử này. Nói riêng, ba nhóm con cấp 4 của $P$ liên hợp với nhau, vì $w$ hoán vị chúng theo một chu trình.
 :::
 
-Nếu $Z(P)$ không đóng yếu, một chuẩn hóa tử thường không đủ. Với $\mathrm{GL}_3(2)$ và $P = D_4$, một nhóm con kiểm soát fusion chứa các phần tử cấp 3 cho $U$ và cho $V$. Trong Mục 5.5, ta sẽ thấy rằng khi đó nó là cả nhóm.
+Nếu $Z(P)$ không đóng yếu, chỉ một chuẩn hóa tử thường là không đủ. Với $\mathrm{GL}_3(2)$ và $P = D_4$, một nhóm con kiểm soát fusion chứa các phần tử cấp 3 cho $U$ và cho $V$. Trong Mục 5.5, ta sẽ thấy rằng khi đó nó là cả nhóm.
 
 ::: check chk:fusn-fusion
 1. Cho $P$ là một 2-nhóm con Sylow của $A_5$. Nhóm con cấp 12 nào kiểm soát fusion trong $P$?

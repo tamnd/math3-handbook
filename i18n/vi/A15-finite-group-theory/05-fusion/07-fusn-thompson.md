@@ -73,10 +73,10 @@ Với $p = 3$, cho $E$ là nhóm các ma trận đường chéo cỡ 3 với cá
 Cho $p$ là một số nguyên tố lẻ và $P$ là một $p$-nhóm con Sylow của một nhóm hữu hạn $G$. Nếu $N_G(J(P))$ và $C_G(Z(P))$ là $p$-lũy linh, thì $G$ là $p$-lũy linh.
 :::
 
-Kế hoạch là: ta lấy một phản ví dụ $G$ có cấp nhỏ nhất. Khi đó mọi nhóm con thực sự chứa $P$ là $p$-lũy linh, và thương theo $p$-nhóm con chuẩn tắc lớn nhất $Q$ cũng vậy. Từ đó, ta tìm ra cấu trúc của $G$. Nó là một tích của $P$ và một nhóm con chuẩn tắc $K$ nữa, và $K/Q$ là một $q$-nhóm abel sơ cấp. Một nhóm con abel $A$ của $P$ có cấp lớn nhất mà không nằm trong $Q$ tác động lên $Z(Q)$. Tính lớn nhất của cấp của $A$ nói rằng nó giữ cố định nhiều phần tử của $Z(Q)$, còn @lem:fusn-fixed-vectors nói rằng nó giữ cố định ít phần tử. @fig:fusn-thompson cho thấy các bước.
+Kế hoạch là: ta lấy một phản ví dụ $G$ có cấp nhỏ nhất. Khi đó mọi nhóm con thực sự chứa $P$ là $p$-lũy linh, và thương theo $p$-nhóm con chuẩn tắc lớn nhất $Q$ cũng vậy. Từ đó, ta tìm ra cấu trúc của $G$. Nó là một tích của $P$ và một nhóm con chuẩn tắc $K$ nữa, và $K/Q$ là một $q$-nhóm abel sơ cấp. Một nhóm con abel $A$ của $P$ có cấp lớn nhất mà không nằm trong $Q$ tác động lên $Z(Q)$. Vì $A$ có cấp lớn nhất, nó giữ cố định nhiều phần tử của $Z(Q)$, còn @lem:fusn-fixed-vectors nói rằng nó giữ cố định ít phần tử. @fig:fusn-thompson cho thấy các bước.
 
 ::: figure fig:fusn-thompson {fig=a15-fusn-thompson width=1.0}
-Sự quy về trong chứng minh. Bên trái: một dãy chuẩn tắc của phản ví dụ có cấp nhỏ nhất, với $Q = O_p(G)$ và $V = Z(Q)$. Bên phải: hai ước lượng cho chỉ số của $C_V(A)$ trong $V$. Chúng mâu thuẫn với nhau khi $p$ lẻ, và chúng phù hợp với nhau với $S_4$ và $p = 2$.
+Sự quy về trong chứng minh. Bên trái: một dãy chuẩn tắc của phản ví dụ có cấp nhỏ nhất, với $Q = O_p(G)$ và $V = Z(Q)$. Bên phải: hai ước lượng cho chỉ số của $C_V(A)$ trong $V$. Chúng mâu thuẫn với nhau khi $p$ lẻ, và chúng phù hợp với nhau khi $G = S_4$ và $p = 2$.
 :::
 
 ::: proof
@@ -88,7 +88,7 @@ Với $P = 1$, nhóm $G$ là $p$-phần bù chuẩn tắc của chính nó. Cho 
 
 Nếu $S = P$, thì $P \le N$. Theo Bước 1, $N = G$, nên $Q_1$ chuẩn tắc trong $G$, và bước này xong.
 
-Giả sử $S < P$. Khi đó $N \ne G$. Chuẩn hóa tử lớn lên, nên $N_P(S) > S$. Các nhóm $J(S)$ và $Z(S)$ là các nhóm con đặc trưng của $S$ và khác 1. Vậy $N_P(S)$ nằm trong $N_G(J(S))$ và trong $N_G(Z(S))$. Cấp của hai chuẩn hóa tử này chia hết cho một lũy thừa của $p$ lớn hơn so với $|N|$. Theo cách chọn $Q_1$, chúng là $p$-lũy linh. Vậy $N_N(J(S))$ và $C_N(Z(S))$ là $p$-lũy linh. Nhóm $N$ nhỏ hơn $G$ và thỏa mãn các giả thiết của định lý với nhóm con Sylow $S$ của nó. Vậy $N$ là $p$-lũy linh, mâu thuẫn.
+Giả sử $S < P$. Khi đó $N \ne G$. Chuẩn hóa tử lớn lên, nên $N_P(S) > S$. Các nhóm $J(S)$ và $Z(S)$ là các nhóm con đặc trưng của $S$ và khác 1. Vậy $N_P(S)$ nằm trong $N_G(J(S))$ và trong $N_G(Z(S))$. Cấp của hai chuẩn hóa tử này chia hết cho một lũy thừa của $p$ lớn hơn lũy thừa cao nhất của $p$ là ước của $|N|$. Theo cách chọn $Q_1$, chúng là $p$-lũy linh. Vậy $N_N(J(S))$ và $C_N(Z(S))$ là $p$-lũy linh. Nhóm $N$ nhỏ hơn $G$ và thỏa mãn các giả thiết của định lý với nhóm con Sylow $S$ của nó. Vậy $N$ là $p$-lũy linh, mâu thuẫn.
 
 *Bước 3. $O_{p'}(G) = 1$.* Đặt $M = O_{p'}(G)$, và viết $\bar G = G/M$. Ánh xạ $P \to \bar P$ là một đẳng cấu. Vậy nó đưa $J(P)$ đến $J(\bar P)$ và $Z(P)$ đến $Z(\bar P)$.
 

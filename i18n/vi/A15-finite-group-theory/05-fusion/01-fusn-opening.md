@@ -50,7 +50,7 @@ Thương $N_G(V)/C_G(V)$ đo điều này. Nó đẳng cấu với một nhóm c
 
 Trong $S_4$, nhóm $V$ chuẩn tắc, và $S_4$ tác động lên nó bằng cả sáu hoán vị. Nhóm $U$ chứa các chuyển vị $s$ và $r^2s$ cùng phần tử $r^2$ có kiểu chu trình khác. Vậy không phần tử nào của $S_4$ hay $S_5$ di chuyển $r^2$ bên trong $U$. Trong $\mathrm{GL}_3(2)$ và $A_6$, trên cả hai nhóm này đều có một tác động cấp 6. Ta kiểm tra điều đó với $\mathrm{GL}_3(2)$ trong Mục 5.5.
 
-Bảng gợi ý một quy tắc: hai số ứng với $V$ và $U$ xác định các phần. Có thể có bốn cặp số. Các cặp $(6, 2)$ và $(2, 6)$ chỉ khác nhau ở tên của $V$ và $U$, vì $D_4$ có một tự đẳng cấu đổi chỗ hai nhóm con này. Vậy quy tắc ấy sẽ cho ba kiểu, và năm nhóm ở trên cho thấy cả ba.
+Bảng gợi ý một quy tắc: hai số ứng với $V$ và $U$ xác định các phần. Có thể có bốn cặp số. Các cặp $(6, 2)$ và $(2, 6)$ chỉ khác nhau ở tên của $V$ và $U$, vì $D_4$ có một tự đẳng cấu đổi chỗ hai nhóm con này. Vậy quy tắc ấy sẽ cho ba kiểu fusion, và năm nhóm ở trên cho thấy cả ba.
 
 Nhưng quy tắc này có đúng không? Một phần tử $g$ của một nhóm lớn có thể đưa $s$ đến $rs$ mà không chuẩn hóa $U$ hay $V$. Những phần tử như thế có thể tạo ra fusion mà hai số ấy không nhìn thấy. Định lý Alperin trong Mục 5.4 loại trừ điều này. Sau đó Mục 5.5 chứng minh rằng trong tất cả các nhóm con của $D_4$, chỉ $V$ và $U$ có thể đóng góp nhiều hơn chính $P$.
 

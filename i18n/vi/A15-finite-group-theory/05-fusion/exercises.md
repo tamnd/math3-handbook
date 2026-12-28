@@ -93,7 +93,7 @@ Cho $P$ là một $p$-nhóm con Sylow abel của $G$.
 :::
 
 ::: exercise exr:fusn-patterns {level=4 compute=true}
-Cho $P$ là một $p$-nhóm. Với mỗi nhóm con $Q \le P$ có $C_P(Q) \le Q$, chọn một nhóm $B_Q$ với $\operatorname{Aut}_P(Q) \le B_Q \le \operatorname{Aut}(Q)$ sao cho $\operatorname{Aut}_P(Q)$ là một $p$-nhóm con Sylow của $B_Q$. Các hạn chế của mọi ánh xạ trong các nhóm $B_Q$ sinh ra một kiểu fusion trên $P$. Viết một chương trình tìm mọi cách chọn với $P = D_4$ và với $P = Q_8$, và tìm các lớp fusion của các phần tử ứng với mỗi cách chọn. Tìm một nhóm hữu hạn cho mỗi kiểu. Những kiểu nào chỉ khác nhau bởi một tự đẳng cấu của $P$?
+Cho $P$ là một $p$-nhóm. Với mỗi nhóm con $Q \le P$ có $C_P(Q) \le Q$, chọn một nhóm $B_Q$ với $\operatorname{Aut}_P(Q) \le B_Q \le \operatorname{Aut}(Q)$ sao cho $\operatorname{Aut}_P(Q)$ là một $p$-nhóm con Sylow của $B_Q$. Các thu hẹp của mọi ánh xạ trong các nhóm $B_Q$ sinh ra một kiểu fusion trên $P$. Viết một chương trình tìm mọi cách chọn với $P = D_4$ và với $P = Q_8$, và tìm các lớp fusion của các phần tử ứng với mỗi cách chọn. Tìm một nhóm hữu hạn cho mỗi kiểu. Những kiểu nào chỉ khác nhau bởi một tự đẳng cấu của $P$?
 :::
 
 ::: exercise exr:fusn-lean {level=2 lean=true}

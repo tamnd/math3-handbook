@@ -49,7 +49,7 @@ Cho $D$ là tập các $h \in H$ với $S \cap hSh^{-1} \ne 1$. Nó chứa $N_H(
 :::
 
 ::: example ex:fusn-embedded-graph (Các phần có nhiều đỉnh)
-Cho $\mathbb{Z}/4 = \langle a \rangle$ tác động lên $\mathbb{Z}/5 \times \mathbb{Z}/3$ bởi $a \cdot (u, v) = (2u, -v)$, và cho $H$ là tích nửa trực tiếp, có cấp 60. Một 2-nhóm con Sylow là cyclic cấp 4. Bình phương $a^2$ đưa $(u, v)$ đến $(-u, v)$, nên nó giao hoán với $\mathbb{Z}/3$. Có 15 2-nhóm con Sylow, nhưng chỉ có năm phần tử cấp 2, mỗi $u$ ứng với một phần tử. Mỗi phần tử này nằm trong ba nhóm con Sylow. Vậy đồ thị có năm phần, mỗi phần có ba đỉnh, xem @fig:fusn-embedded. Nhóm con $K = C_H(a^2)$ cấp 12 là 2-nhúng mạnh.
+Cho $\mathbb{Z}/4 = \langle a \rangle$ tác động lên $\mathbb{Z}/5 \times \mathbb{Z}/3$ bởi $a \cdot (u, v) = (2u, -v)$, và cho $H$ là tích nửa trực tiếp, có cấp 60. Một 2-nhóm con Sylow là cyclic cấp 4. Bình phương $a^2$ đưa $(u, v)$ đến $(-u, v)$, nên nó giao hoán với $\mathbb{Z}/3$. Số 2-nhóm con Sylow là 15, nhưng chỉ có năm phần tử cấp 2, mỗi $u$ ứng với một phần tử. Mỗi phần tử này nằm trong ba nhóm con Sylow. Vậy đồ thị có năm phần, mỗi phần có ba đỉnh, xem @fig:fusn-embedded. Nhóm con $K = C_H(a^2)$ cấp 12 là 2-nhúng mạnh.
 :::
 
 Từ đó suy ra ba hệ quả.
@@ -87,7 +87,7 @@ N = N_G(Q), \qquad C = QC_G(Q) \trianglelefteq N, \qquad S = N_P(Q) .
 $$
 Ở đây $S$ là một $p$-nhóm con Sylow của $N$, và $S > Q$ vì chuẩn hóa tử lớn lên.
 
-*Trường hợp 1: $C_P(Q) \not\le Q$.* Nhóm $R = S \cap C$ là một $p$-nhóm con Sylow của $C$, và nó chứa $Q$ và $C_P(Q)$. Vậy $R > Q$. Lập luận Frattini (@prop:syl-frattini) cho $N = C\,N_N(R)$. Vì $Q \le R \le N_N(R)$, ta viết được $g = ch$ với $c \in C_G(Q)$ và $h \in N_N(R)$. Trên $Q$, các ánh xạ $c_g$ và $c_h$ bằng nhau, vì $c$ giao hoán với mọi phần tử của $hQh^{-1} = Q$. Ánh xạ $c_h : R \to R \le P$ có miền xác định lớn hơn $A$, nên nó thuần theo giả thiết quy nạp. Theo sự kiện 1, hạn chế của nó lên $Q$ là thuần.
+*Trường hợp 1: $C_P(Q) \not\le Q$.* Nhóm $R = S \cap C$ là một $p$-nhóm con Sylow của $C$, và nó chứa $Q$ và $C_P(Q)$. Vậy $R > Q$. Lập luận Frattini (@prop:syl-frattini) cho $N = C\,N_N(R)$. Vì $Q \le R \le N_N(R)$, ta viết được $g = ch$ với $c \in C_G(Q)$ và $h \in N_N(R)$. Trên $Q$, các ánh xạ $c_g$ và $c_h$ bằng nhau, vì $c$ giao hoán với mọi phần tử của $hQh^{-1} = Q$. Ánh xạ $c_h : R \to R \le P$ có miền xác định lớn hơn $A$, nên nó thuần theo giả thiết quy nạp. Theo sự kiện 1, thu hẹp của nó trên $Q$ là thuần.
 
 *Trường hợp 2: $C_P(Q) \le Q$, và $N/C$ không có nhóm con $p$-nhúng mạnh nào.* Bây giờ $S \cap C = Q$. Để thấy điều này, cho $s = qc \in S$ với $q \in Q$ và $c \in C_G(Q)$. Khi đó $c = q^{-1}s$ nằm trong $P$, nên $c \in C_P(Q) \le Q$. Vậy $\bar S = SC/C \cong S/Q$ khác 1, và nó là một $p$-nhóm con Sylow của $\bar N = N/C$. Theo @lem:fusn-embedded, nhóm $\bar N$ được sinh bởi các phần tử $\bar h$ với $\bar S \cap \bar h\bar S\bar h^{-1} \ne 1$.
 
@@ -95,7 +95,7 @@ Cho $\bar h$ là một phần tử như thế, và cho $h \in N$ là một ngh�
 $$
 Y = (Y \cap S)C = (Y \cap hSh^{-1})C .
 $$ {#eq:fusn-two-sylows}
-Cả $Y \cap S$ và $Y \cap hSh^{-1}$ đều là $p$-nhóm con Sylow của $Y$. Mỗi nhóm có chỉ số $|C : Q|$ trong $Y$. Số này nguyên tố cùng nhau với $p$, vì $Q = S \cap C$ là một nhóm con Sylow của $C$. Vậy chúng liên hợp trong $Y$. Theo @eq:fusn-two-sylows, một phần tử của $Y$ là tích của một phần tử của $Y \cap S$ và một phần tử của $C$. Nhân tử thứ nhất chuẩn hóa $Y \cap S$, nên ta tìm được một $c \in C$ với $Y \cap S = c(Y \cap hSh^{-1})c^{-1}$. Đặt $k = ch$ và $R = k^{-1}(Y \cap S)k$. Khi đó $R \le S \le P$ và $kRk^{-1} = Y \cap S \le P$. Cấp của $R$ là $|Y \cap S|$, và số này lớn hơn $|Q|$ vì $Y > C$. Ngoài ra $Q \le R$, vì $k$ chuẩn hóa $Q$. Vậy ánh xạ $c_k : R \to P$ là thuần theo giả thiết quy nạp, và hạn chế của nó lên $Q$ là thuần.
+Cả $Y \cap S$ và $Y \cap hSh^{-1}$ đều là $p$-nhóm con Sylow của $Y$. Mỗi nhóm có chỉ số $|C : Q|$ trong $Y$. Số này nguyên tố cùng nhau với $p$, vì $Q = S \cap C$ là một nhóm con Sylow của $C$. Vậy chúng liên hợp trong $Y$. Theo @eq:fusn-two-sylows, một phần tử của $Y$ là tích của một phần tử của $Y \cap S$ và một phần tử của $C$. Nhân tử thứ nhất chuẩn hóa $Y \cap S$, nên ta tìm được một $c \in C$ với $Y \cap S = c(Y \cap hSh^{-1})c^{-1}$. Đặt $k = ch$ và $R = k^{-1}(Y \cap S)k$. Khi đó $R \le S \le P$ và $kRk^{-1} = Y \cap S \le P$. Cấp của $R$ là $|Y \cap S|$, và số này lớn hơn $|Q|$ vì $Y > C$. Ngoài ra $Q \le R$, vì $k$ chuẩn hóa $Q$. Vậy ánh xạ $c_k : R \to P$ là thuần theo giả thiết quy nạp, và thu hẹp của nó trên $Q$ là thuần.
 
 Suy ra $g = d\,k_1^{\pm 1} \cdots k_n^{\pm 1}$ với $d \in C$ và các phần tử $k_i$ như thế, vì các phần tử $\bar k_i = \bar h_i$ sinh ra $\bar N$. Viết $d = qe$ với $q \in Q \le P$ và $e \in C_G(Q)$. Ánh xạ của $e$ trên $Q$ là phép đồng nhất, và ánh xạ của $q$ là một bước với $Q_1 = P$. Theo các sự kiện 2 và 3, ánh xạ $c_g : Q \to Q$ là thuần.
 :::
@@ -127,7 +127,7 @@ Cho $P = D_4$ là một 2-nhóm con Sylow của $G$, với các nhóm con $V$ v�
 :::
 
 ::: proof
-Các nhóm con $V$ và $U$ chuẩn tắc trong $P$, nên chúng được chuẩn hóa đầy đủ. Nhóm $N_G(P)$ tác động lên $P$ giống như $P$. Thật vậy, một tự đẳng cấu của $P$ đưa $r$ đến $r^{\pm 1}$ và đưa $s$ đến một trong bốn phần tử $r^is$. Vậy $|\operatorname{Aut}(P)| \le 8$, và thương $N_G(P)/PC_G(P)$ có cấp lẻ là 1. Các nhóm con khác của $P$ không cốt yếu, như trong @ex:fusn-gl3. Nếu $|N_G(V)/C_G(V)| = 2$, thì nhóm này là một 2-nhóm, và $V$ không cốt yếu. Nếu cấp là 6, thì $V$ cốt yếu và cả sáu hoán vị của $r^2, rs, r^3s$ xuất hiện. Với $U$ cũng vậy. Theo @thm:fusn-essential, các ánh xạ này và các ánh xạ của $P$ sinh ra fusion. Từ đó suy ra các lớp: các ánh xạ của $P$ cho $\{r^2\}, \{s, r^2s\}, \{rs, r^3s\}$. Sáu hoán vị của $V$ nối lớp thứ nhất với lớp thứ ba, và sáu hoán vị của $U$ nối lớp thứ nhất với lớp thứ hai.
+Các nhóm con $V$ và $U$ chuẩn tắc trong $P$, nên chúng được chuẩn hóa đầy đủ. Nhóm $N_G(P)$ tác động lên $P$ giống như $P$. Thật vậy, một tự đẳng cấu của $P$ đưa $r$ đến $r^{\pm 1}$ và đưa $s$ đến một trong bốn phần tử $r^is$. Vậy $|\operatorname{Aut}(P)| \le 8$, và thương $N_G(P)/PC_G(P)$, vốn có cấp lẻ, có cấp 1. Các nhóm con khác của $P$ không cốt yếu, như trong @ex:fusn-gl3. Nếu $|N_G(V)/C_G(V)| = 2$, thì nhóm này là một 2-nhóm, và $V$ không cốt yếu. Nếu cấp là 6, thì $V$ cốt yếu và cả sáu hoán vị của $r^2, rs, r^3s$ xuất hiện. Với $U$ cũng vậy. Theo @thm:fusn-essential, các ánh xạ này và các ánh xạ của $P$ sinh ra fusion. Từ đó suy ra các lớp: các ánh xạ của $P$ cho $\{r^2\}, \{s, r^2s\}, \{rs, r^3s\}$. Sáu hoán vị của $V$ nối lớp thứ nhất với lớp thứ ba, và sáu hoán vị của $U$ nối lớp thứ nhất với lớp thứ hai.
 :::
 
 ::: check chk:fusn-essential

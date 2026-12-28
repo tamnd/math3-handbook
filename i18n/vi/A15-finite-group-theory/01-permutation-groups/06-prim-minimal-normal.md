@@ -23,7 +23,7 @@ Cho $H \le N \trianglelefteq G$. Nếu $H$ đặc trưng trong $N$, thì $H \tri
 :::
 
 ::: proof
-Với $g \in G$, phép liên hợp $c_g$ gửi $N$ tới $N$. Vậy hạn chế của nó trên $N$ là một tự đẳng cấu của $N$, có thể không phải là tự đẳng cấu trong, và nó gửi $H$ tới $H$. Khẳng định thứ hai có cùng chứng minh, với một $\alpha \in \operatorname{Aut}(G)$ bất kỳ thay cho $c_g$.
+Với $g \in G$, phép liên hợp $c_g$ gửi $N$ tới $N$. Vậy thu hẹp của nó trên $N$ là một tự đẳng cấu của $N$, có thể không phải là tự đẳng cấu trong, và nó gửi $H$ tới $H$. Khẳng định thứ hai có cùng chứng minh, với một $\alpha \in \operatorname{Aut}(G)$ bất kỳ thay cho $c_g$.
 :::
 
 ## Cấu trúc của một nhóm con chuẩn tắc tối tiểu
@@ -52,7 +52,7 @@ Cho $N$ là một nhóm con chuẩn tắc tối tiểu của $G$. Khi đó $N = 
 ::: proof
 Kế hoạch là lấy một nhóm con chuẩn tắc tối tiểu $T$ của $N$, không phải của $G$, rồi gom các liên hợp của nó dưới $G$ cho đến khi tích của chúng là cả $N$.
 
-*Tích.* Với $g \in G$, phép liên hợp $c_g$ hạn chế thành một tự đẳng cấu của $N$. Vậy mỗi liên hợp $gTg^{-1}$ lại là một nhóm con chuẩn tắc tối tiểu của $N$. Chọn nhiều nhất có thể các liên hợp $T_1 = T, T_2, \dots, T_k$ như thế sao cho tích $M = T_1 T_2 \cdots T_k$ của chúng là tích trực tiếp. Cho $S$ là một liên hợp bất kỳ của $T$. Khi đó $S \cap M$ chuẩn tắc trong $N$ và nằm trong $S$, nên nó là $S$ hoặc $1$. Nếu nó là $1$, thì $S$ và $M$ giao hoán với nhau theo @lem:sdp-commute, và $SM$ là một tích trực tiếp có thêm một nhân tử. Điều này mâu thuẫn với cách chọn. Vậy $S \le M$. Do đó $M$ là nhóm con sinh bởi mọi liên hợp của $T$. Vì thế $M$ chuẩn tắc trong $G$, và $M = N$ vì $N$ tối tiểu.
+*Tích.* Với $g \in G$, phép liên hợp $c_g$ thu hẹp thành một tự đẳng cấu của $N$. Vậy mỗi liên hợp $gTg^{-1}$ lại là một nhóm con chuẩn tắc tối tiểu của $N$. Chọn nhiều nhất có thể các liên hợp $T_1 = T, T_2, \dots, T_k$ như thế sao cho tích $M = T_1 T_2 \cdots T_k$ của chúng là tích trực tiếp. Cho $S$ là một liên hợp bất kỳ của $T$. Khi đó $S \cap M$ chuẩn tắc trong $N$ và nằm trong $S$, nên nó là $S$ hoặc $1$. Nếu nó là $1$, thì $S$ và $M$ giao hoán với nhau theo @lem:sdp-commute, và $SM$ là một tích trực tiếp có thêm một nhân tử. Điều này mâu thuẫn với cách chọn. Vậy $S \le M$. Do đó $M$ là nhóm con sinh bởi mọi liên hợp của $T$. Vì thế $M$ chuẩn tắc trong $G$, và $M = N$ vì $N$ tối tiểu.
 
 *Các nhân tử là nhóm đơn.* Cho $R$ là một nhóm con chuẩn tắc của $T_1$. Các nhân tử $T_2, \dots, T_k$ giao hoán với $T_1$, nên chúng chuẩn hóa $R$, và $T_1$ cũng chuẩn hóa $R$. Vậy $R$ chuẩn tắc trong $N$. Vì $T_1$ là một nhóm con chuẩn tắc tối tiểu của $N$, ta được $R = 1$ hoặc $R = T_1$. Các nhân tử khác liên hợp với $T_1$, nên chúng đẳng cấu với nó và cũng là nhóm đơn.
 

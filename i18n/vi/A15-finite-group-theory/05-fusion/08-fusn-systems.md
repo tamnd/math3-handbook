@@ -1,12 +1,12 @@
 ---
 title: "Hệ fusion"
 source: content/A15-finite-group-theory/05-fusion/08-fusn-systems.md
-source_hash: "b090fc67"
+source_hash: "4e856fa7"
 translator: agent
 reviewed_by: ""
 ---
 
-Các nhóm $S_4$ và $S_5$ có cùng fusion trong $D_4$. Các nhóm $\mathrm{GL}_3(2)$ và $A_6$ cũng có cùng fusion với nhau. Trong mọi định lý của chương này, chỉ các nhóm con của $P$ và các ánh xạ giữa chúng là quan trọng. Bây giờ ta biến chúng thành một đối tượng riêng. Khi đó ta có thể hỏi những hệ ánh xạ nào đến từ một nhóm.
+Các nhóm $S_4$ và $S_5$ có cùng fusion trong $D_4$. Các nhóm $\mathrm{GL}_3(2)$ và $A_6$ cũng có cùng một fusion trong $D_4$. Trong mọi định lý của chương này, chỉ các nhóm con của $P$ và các ánh xạ giữa chúng là quan trọng. Bây giờ ta biến chúng thành một đối tượng riêng. Khi đó ta có thể hỏi những hệ ánh xạ nào đến từ một nhóm.
 
 ## Phạm trù
 
@@ -19,7 +19,7 @@ Cho $P$ là một $p$-nhóm hữu hạn. Một **hệ fusion** $\mathcal{F}$ tr�
 Hai nhóm con là *$\mathcal{F}$-liên hợp* nếu có một đẳng cấu giữa chúng trong $\mathcal{F}$.
 :::
 
-Theo điều kiện 1 với $u = 1$, mọi phép bao hàm là cấu xạ. Vậy ta có thể hạn chế một cấu xạ lên một nhóm con nhỏ hơn.
+Theo điều kiện 1 với $u = 1$, mọi phép bao hàm là cấu xạ. Vậy ta có thể thu hẹp một cấu xạ trên một nhóm con nhỏ hơn.
 
 Cho $G$ là một nhóm hữu hạn với $p$-nhóm con Sylow $P$. Hệ fusion $\mathcal{F}_P(G)$ có các cấu xạ $A \to B$ là tất cả các ánh xạ $c_g$ với $g \in G$ và $gAg^{-1} \le B$. Đây là tập hợp trong @eq:fusn-maps, bây giờ cùng với phép hợp thành. Ta viết $\operatorname{Aut}_{\mathcal{F}}(A)$ cho nhóm $\operatorname{Hom}_{\mathcal{F}}(A, A)$. Với $\mathcal{F} = \mathcal{F}_P(G)$, nó đẳng cấu với $N_G(A)/C_G(A)$. Cho $\operatorname{Aut}_P(A)$ là nhóm các ánh xạ $c_u$ trên $A$ với $u \in N_P(A)$. @fig:fusn-category cho thấy một ví dụ.
 
@@ -28,12 +28,12 @@ Hệ fusion của $S_4$ trên $P = D_4$. Mỗi ô là một lớp các nhóm con
 :::
 
 ::: example ex:fusn-system-s4 (Hệ fusion của $S_4$)
-Nhóm $D_4$ có mười nhóm con. Trong $\mathcal{F}_P(S_4)$, chúng tạo thành bảy lớp, xem @fig:fusn-category. Ba nhóm con $\langle r^2 \rangle, \langle rs \rangle, \langle r^3s \rangle$ cấp 2 là một lớp, và $\langle s \rangle, \langle r^2s \rangle$ là một lớp khác. Năm nhóm con còn lại là $1$, $V$, $U$, $\langle r \rangle$ và $P$. Các nhóm $\operatorname{Aut}_{\mathcal{F}}(A)$ có cấp 1 với $|A| \le 2$, cấp 6 với $V$, cấp 2 với $U$ và $\langle r \rangle$, và cấp 4 với $P$. Theo định lý Alperin, mọi cấu xạ là các tích của các hạn chế của các tự đẳng cấu của $V$ và $P$.
+Nhóm $D_4$ có mười nhóm con. Trong $\mathcal{F}_P(S_4)$, chúng tạo thành bảy lớp, xem @fig:fusn-category. Ba nhóm con $\langle r^2 \rangle, \langle rs \rangle, \langle r^3s \rangle$ cấp 2 là một lớp, và $\langle s \rangle, \langle r^2s \rangle$ là một lớp khác. Năm nhóm con còn lại là $1$, $V$, $U$, $\langle r \rangle$ và $P$. Các nhóm $\operatorname{Aut}_{\mathcal{F}}(A)$ có cấp 1 với $|A| \le 2$, cấp 6 với $V$, cấp 2 với $U$ và $\langle r \rangle$, và cấp 4 với $P$. Theo định lý Alperin, mọi cấu xạ là tích của những thu hẹp của các tự đẳng cấu của $V$ và $P$.
 :::
 
 ## Tính bão hòa
 
-Một hệ fusion không nhất thiết đến từ một nhóm. Trên $P = V_4$, ta có thể lấy tất cả các hạn chế của sáu tự đẳng cấu của $P$. Không có nhóm hữu hạn $G$ nào với 2-nhóm con Sylow $P$ cho hệ này. Thật vậy, $P$ là abel và nằm trong $C_G(P)$, nên $N_G(P)/C_G(P)$ có cấp lẻ. Định nghĩa tiếp theo có hai điều kiện. Chúng là những phần của định lý Sylow có thể phát biểu mà không cần $G$.
+Một hệ fusion không nhất thiết đến từ một nhóm. Trên $P = V_4$, ta có thể lấy tất cả các thu hẹp của sáu tự đẳng cấu của $P$. Không có nhóm hữu hạn $G$ nào với 2-nhóm con Sylow $P$ cho hệ này. Thật vậy, $P$ là abel và nằm trong $C_G(P)$, nên $N_G(P)/C_G(P)$ có cấp lẻ. Định nghĩa tiếp theo có hai điều kiện. Chúng là những phần của định lý Sylow có thể phát biểu mà không cần $G$.
 
 ::: definition def:fusn-saturated (Hệ fusion bão hòa) {lean="none: không có trong Mathlib"}
 Một hệ fusion $\mathcal{F}$ trên $P$ là *bão hòa* nếu mỗi nhóm con của $P$ là $\mathcal{F}$-liên hợp với một nhóm con $B$ có các tính chất sau.
@@ -43,7 +43,7 @@ Một hệ fusion $\mathcal{F}$ trên $P$ là *bão hòa* nếu mỗi nhóm con 
 $$
 N_\varphi = \{ u \in N_P(A) : \varphi c_u \varphi^{-1} \in \operatorname{Aut}_P(B) \} .
 $$ {#eq:fusn-extension}
-Khi đó $\varphi$ là hạn chế của một cấu xạ $N_\varphi \to P$ của $\mathcal{F}$.
+Khi đó $\varphi$ là thu hẹp của một cấu xạ $N_\varphi \to P$ của $\mathcal{F}$.
 :::
 
 Nhóm $N_\varphi$ chứa $A$. Nó là nhóm con lớn nhất của $N_P(A)$ mà $\varphi$ có thể mở rộng lên. Thật vậy, nếu $\psi : D \to P$ mở rộng $\varphi$ và $u \in D \cap N_P(A)$, thì $\varphi c_u\varphi^{-1}$ là phép liên hợp bởi $\psi(u)$. Vậy tính chất 2 nói rằng mỗi phép mở rộng không bị loại trừ vì lý do này đều tồn tại. Broto, Levi và Oliver dùng một định nghĩa dài hơn [@broto2003], và hai định nghĩa tương đương [@aschbacher2011, Part I].
@@ -64,21 +64,21 @@ Nhiều định lý đúng với các hệ bão hòa mà không cần một nhó
 
 ## Các hệ không có nhóm
 
-Một hệ fusion bão hòa được gọi là *ngoại lai* nếu nó không phải là $\mathcal{F}_P(G)$ với bất kỳ nhóm hữu hạn $G$ nào có $P$ là $p$-nhóm con Sylow. Các hệ ngoại lai tồn tại. Ta phát biểu một số kết quả và không chứng minh kết quả nào.
+Một hệ fusion bão hòa được gọi là *lạ* nếu nó không phải là $\mathcal{F}_P(G)$ với bất kỳ nhóm hữu hạn $G$ nào có $P$ là $p$-nhóm con Sylow. Các hệ lạ tồn tại. Ta phát biểu một số kết quả và không chứng minh kết quả nào.
 
-Năm 1974, Solomon nghiên cứu các nhóm có 2-nhóm con Sylow của nhóm Conway $\mathrm{Co}_3$. Có một kiểu fusion trông như có thể xảy ra, và ông chứng minh rằng không có nhóm hữu hạn nào có kiểu này [@solomon1974]. Năm 2002, Levi và Oliver xây dựng một hệ fusion bão hòa thuộc loại này cho mỗi lũy thừa $q$ của một số nguyên tố lẻ, trên một 2-nhóm con Sylow của $\mathrm{Spin}_7(q)$ [@levioliver2002]. Chúng được gọi là các hệ Benson-Solomon. Với $p = 7$, Ruiz và Viruel tìm ra ba hệ ngoại lai trên nhóm không abel cấp $7^3$ có số mũ 7 [@ruizviruel2004].
+Năm 1974, Solomon nghiên cứu các nhóm có 2-nhóm con Sylow của nhóm Conway $\mathrm{Co}_3$. Có một kiểu fusion trông như có thể xảy ra, và ông chứng minh rằng không có nhóm hữu hạn nào có kiểu này [@solomon1974]. Năm 2002, Levi và Oliver xây dựng một hệ fusion bão hòa thuộc loại này cho mỗi lũy thừa $q$ của một số nguyên tố lẻ, trên một 2-nhóm con Sylow của $\mathrm{Spin}_7(q)$ [@levioliver2002]. Chúng được gọi là các hệ Benson-Solomon. Với $p = 7$, Ruiz và Viruel tìm ra ba hệ lạ trên nhóm không abel cấp $7^3$ có số mũ 7 [@ruizviruel2004].
 
-Với $p$ lẻ, người ta biết nhiều họ. Với $p = 2$, các hệ Benson-Solomon là các hệ ngoại lai đơn duy nhất đã biết. Solomon phỏng đoán rằng không còn hệ nào khác, và một bài báo của Henke và Lynd từ năm 2022 cho bằng chứng ủng hộ điều đó [@henkelynd2022]. Một bản thảo ngày 8 tháng 12 năm 2026 của Burrell, Gautam, Lynd và van Beek tuyên bố điều sau đây. Trên các 2-nhóm có cấp không quá $2^{10}$, chỉ có một hệ ngoại lai, đó là hệ nhỏ nhất trong các hệ Benson-Solomon [@burrell2026].
+Với $p$ lẻ, người ta biết nhiều họ. Với $p = 2$, các hệ Benson-Solomon là các hệ lạ đơn duy nhất đã biết. Solomon phỏng đoán rằng không còn hệ nào khác, và một bài báo của Henke và Lynd từ năm 2022 cho bằng chứng ủng hộ điều đó [@henkelynd2022]. Một bản thảo ngày 8 tháng 12 năm 2026 của Burrell, Gautam, Lynd và van Beek tuyên bố điều sau đây. Trên các 2-nhóm có cấp không quá $2^{10}$, chỉ có một hệ lạ, đó là hệ nhỏ nhất trong các hệ Benson-Solomon [@burrell2026].
 
-Vì sao các nhà tôpô học nghiên cứu các đối tượng này? Một nhóm hữu hạn $G$ có một không gian phân loại, và $p$-phần của không gian này có thể được dựng từ hệ fusion và một cấu trúc nữa, gọi là *hệ liên kết tâm hóa* (centric linking system). Năm 2003, Broto, Levi và Oliver dùng điều này để gắn một không gian với một hệ trừu tượng [@broto2003]. Chermak chứng minh rằng mỗi hệ fusion bão hòa có đúng một hệ liên kết tâm hóa, sai khác một đẳng cấu [@chermak2013]. Vậy mỗi hệ bão hòa, ngoại lai hay không, đều có một không gian phân loại.
+Vì sao các nhà tôpô học nghiên cứu các đối tượng này? Một nhóm hữu hạn $G$ có một không gian phân loại, và $p$-phần của không gian này có thể được dựng từ hệ fusion và một cấu trúc nữa, gọi là *hệ liên kết tâm hóa* (centric linking system). Năm 2003, Broto, Levi và Oliver dùng điều này để gắn một không gian với một hệ trừu tượng [@broto2003]. Chermak chứng minh rằng mỗi hệ fusion bão hòa có đúng một hệ liên kết tâm hóa, sai khác một đẳng cấu [@chermak2013]. Vậy mỗi hệ bão hòa, lạ hay không, đều có một không gian phân loại.
 
 ## Hai định lý của Glauberman
 
-Cả hai định lý được dùng trong phép phân loại các nhóm đơn hữu hạn. Ta phát biểu chúng mà không chứng minh, và các chương sau nói rõ khi nào chúng dùng các định lý này.
+Cả hai định lý được dùng trong sự phân loại các nhóm đơn hữu hạn. Ta phát biểu chúng mà không chứng minh, và các chương sau nói rõ khi nào chúng dùng các định lý này.
 
 *Kiểm soát bằng một chuẩn hóa tử.* Định lý Thompson dùng $J(P)$ và $Z(P)$. Năm 1968, Glauberman chứng minh rằng với $p$ lẻ, một nhóm con đặc trưng, là tâm của $J(P)$, thường là đủ. Giả sử không có thương nào của một nhóm con của $G$ đẳng cấu với $\mathbb{F}_p^2 \rtimes \mathrm{SL}_2(p)$. Khi đó $N_G(Z(J(P)))$ kiểm soát fusion trong $P$ [@glauberman1968]. Bản thân nhóm bị loại trừ là một phản ví dụ. Với $p = 3$, cho $G = \mathbb{F}_3^2 \rtimes \mathrm{SL}_2(3)$, có cấp 216. Ở đây $P$ có cấp 27, $J(P) = P$, và $Z(P)$ có cấp 3. Nhóm con chuẩn tắc $\mathbb{F}_3^2$ là cốt yếu, và tám phần tử cấp 3 của nó fusion với nhau. Chỉ có hai phần tử trong số đó nằm trong $Z(P)$. Nhóm $N_G(Z(P))$ biến $Z(P)$ thành chính nó, nên nó không kiểm soát fusion.
 
-*Một phép đối hợp nằm trong tâm.* Một phần tử cấp 2 được gọi là một phép đối hợp. Cho $z \in P$ là một phép đối hợp không fusion với phần tử nào khác của $P$, trong đó $p = 2$. Năm 1966, Glauberman chứng minh rằng khi đó $z$ nằm trong tâm modulo nhóm con chuẩn tắc lớn nhất có cấp lẻ $O(G)$: $zO(G) \in Z(G/O(G))$ [@glauberman1966]. Nói riêng, một nhóm đơn không abel không có phép đối hợp nào như thế. Chứng minh dùng các đặc trưng modular, là chủ đề của A26. Với một $P$ cyclic, phát biểu này suy ra từ 2-phần bù chuẩn tắc (@cor:tnsf-smallest-prime).
+*Một phép đối hợp nằm trong tâm.* Một phần tử cấp 2 được gọi là một phép đối hợp. Cho $z \in P$ là một phép đối hợp không fusion với phần tử nào khác của $P$, trong đó $p = 2$. Năm 1966, Glauberman chứng minh rằng khi đó $z$ nằm trong tâm modulo nhóm con chuẩn tắc lớn nhất có cấp lẻ $O(G)$: $zO(G) \in Z(G/O(G))$ [@glauberman1966]. Nói riêng, một nhóm đơn không abel không có phép đối hợp nào như thế. Chứng minh dùng các đặc trưng modular (Chương 11 của A8) và các khối của chúng, một chủ đề của A26. Với một $P$ cyclic, phát biểu này suy ra từ 2-phần bù chuẩn tắc (@cor:tnsf-smallest-prime).
 
 ::: check chk:fusn-systems
 1. Cho $P$ là cyclic cấp 4. Có bao nhiêu hệ fusion bão hòa trên $P$?

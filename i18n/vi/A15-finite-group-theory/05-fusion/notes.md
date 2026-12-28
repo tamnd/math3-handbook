@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A15-finite-group-theory/05-fusion/notes.md
-source_hash: "405cf17b"
+source_hash: "fa72ad07"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,9 +18,9 @@ Phạm trù trong Mục 5.8 có nguồn gốc từ Puig, người gọi nó là 
 
 ## Đi tiếp từ đây
 
-Chương 6 dùng @thm:fusn-thompson để chứng minh rằng một hạt nhân Frobenius là lũy linh. Chương 11 giải thích vị trí của các nhóm con $p$-địa phương trong phép phân loại các nhóm đơn hữu hạn. Ở đó, ta biết tâm hóa tử của một phép đối hợp và muốn tìm nhóm. A26 dùng fusion cho các khối: mỗi khối có một $p$-nhóm con và một hệ fusion trên nhóm con ấy.
+Chương 6 dùng @thm:fusn-thompson để chứng minh rằng một hạt nhân Frobenius là lũy linh. Chương 11 giải thích vị trí của các nhóm con $p$-địa phương trong sự phân loại các nhóm đơn hữu hạn. Ở đó, ta biết tâm hóa tử của một phép đối hợp và muốn tìm nhóm. A26 dùng fusion cho các khối: mỗi khối có một $p$-nhóm con và một hệ fusion trên nhóm con ấy.
 
-Fusion của một nhóm con $P$ cũng quyết định những lớp đối đồng điều nào của $P$ đến từ $G$. Với $n \ge 1$, $p$-phần của $H^n(G, \mathbb{Z})$ gồm các lớp của $H^n(P, \mathbb{Z})$ mà mọi ánh xạ trong @eq:fusn-maps tôn trọng [@cartaneilenberg1956, Chapter XII]. A10 có các công cụ cho việc này.
+Fusion của một nhóm con $P$ cũng quyết định những lớp đối đồng điều nào của $P$ đến từ $G$. Với $n \ge 1$, $p$-phần của $H^n(G, \mathbb{Z})$ gồm các lớp của $H^n(P, \mathbb{Z})$ tương thích với mọi ánh xạ trong @eq:fusn-maps [@cartaneilenberg1956, Chapter XII]. A10 có các công cụ cho việc này.
 
 ## Sách khác
 

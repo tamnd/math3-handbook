@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Frobenius published his theorem in 1901, in the same year as the paper on the groups that now have his name [@frobenius1901a]. He showed this: if each element of an order prime to $p$ that normalizes a $p$-subgroup also centralizes it, then these elements form a characteristic subgroup. This is the step from 3 to 1 in @thm:fusn-frobenius. At the end he used the theorem to prove a result of Burnside: a group of order $p^4qr$ with three different odd primes $p, q, r$ is solvable.
+Frobenius published his theorem in 1901, in the same year as the paper on the groups that now have his name [@frobenius1901a]. He showed this: if each element of an order prime to $p$ that normalizes a $p$-subgroup also centralizes it, then the elements of an order prime to $p$ form a characteristic subgroup. This is the step from 3 to 1 in @thm:fusn-frobenius. At the end he used the theorem to prove a result of Burnside: a group of order $p^4qr$ with three different odd primes $p, q, r$ is solvable.
 
 Grün studied the abelian $p$-quotients of a group in a paper of 1935 and compared them with those of a normalizer [@grun1936]. Higman introduced focal series and the focal subgroup in 1953 [@higman1953]. Alperin's theorem is from 1967 [@alperin1967]. Three years later Goldschmidt gave a shorter list of subgroups that is still enough [@goldschmidt1970a]. The essential subgroups of Section 5.5 are close to his list.
 

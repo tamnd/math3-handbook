@@ -74,7 +74,7 @@ Kế hoạch của chứng minh là quy nạp theo chỉ số $|P : A|$. Với $
 ::: proof
 Ta gọi một ánh xạ $c_g : A \to P$ là *tốt* nếu định lý đúng với $A$ và $g$. Ta dùng ba sự kiện.
 
-1. Nếu $c_g : A \to P$ là tốt, thì hạn chế của nó lên mỗi nhóm con của $A$ là tốt. Vẫn dùng được các $Q_i$ và $g_i$ ấy.
+1. Nếu $c_g : A \to P$ là tốt, thì thu hẹp của nó trên mỗi nhóm con của $A$ là tốt. Vẫn dùng được các $Q_i$ và $g_i$ ấy.
 2. Nếu $c_g : A \to P$ và $c_h : gAg^{-1} \to P$ là tốt, thì $c_{hg} : A \to P$ là tốt. Ta đặt chuỗi thứ hai sau chuỗi thứ nhất.
 3. Nếu $c_g : A \to P$ là tốt, thì ánh xạ ngược $c_{g^{-1}} : gAg^{-1} \to P$ là tốt. Ta đi ngược chuỗi với các phần tử $g_i^{-1}$. Điều này làm được vì $A_i = g_iA_{i-1}g_i^{-1} \le Q_i$.
 
@@ -84,7 +84,7 @@ Cho $A < P$, và giả sử khẳng định đúng với mọi nhóm con của $
 $$
 uAu^{-1} = C, \quad uN_P(A)u^{-1} \le P, \qquad vBv^{-1} = C, \quad vN_P(B)v^{-1} \le P .
 $$ {#eq:fusn-two-moves}
-Vì $A < P$, chuẩn hóa tử lớn lên (@prop:solv-normalizers-grow), nên $N_P(A)$ lớn hơn $A$. Theo giả thiết quy nạp, ánh xạ $c_u : N_P(A) \to P$ là tốt, và theo sự kiện 1, hạn chế của nó lên $A$ là tốt. Nhóm $B$ có cùng cấp với $A$. Vậy $c_v$ là tốt trên $N_P(B)$ và trên $B$.
+Vì $A < P$, chuẩn hóa tử lớn lên (@prop:solv-normalizers-grow), nên $N_P(A)$ lớn hơn $A$. Theo giả thiết quy nạp, ánh xạ $c_u : N_P(A) \to P$ là tốt, và theo sự kiện 1, thu hẹp của nó trên $A$ là tốt. Nhóm $B$ có cùng cấp với $A$. Vậy $c_v$ là tốt trên $N_P(B)$ và trên $B$.
 
 Đặt $w = vgu^{-1}$. Khi đó
 $$
