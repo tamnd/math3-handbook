@@ -3,7 +3,7 @@ title: Lý thuyết chứng minh
 slug: proof-theory
 level: graduate
 year: 5
-budget: 510
+budget: 525
 prerequisites: [F3, F5, F7]
 lean_lib: F13
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-predicativity
   - 12-beyond-predicativity
 source: content/F13-proof-theory/volume.yaml
-source_hash: "520045c6"
+source_hash: "d87a5ce7"
 translator: agent
 reviewed_by: ""

@@ -1,0 +1,5 @@
+# The labels of figs/G14/g14-cohb-complex.py in Vietnamese.
+'$\text{flat, large}$': '$\text{phẳng, lớn}$'
+'$\text{projective, finite}$': '$\text{xạ ảnh, hữu hạn}$'
+alt:
+  g14-cohb-complex: "Hai hàng. Hàng trên có ba hộp lớn C^0, C^1, C^2 với các mũi tên d từ trái sang phải. Hàng dưới có ba hộp nhỏ K^0, K^1, K^2 với các mũi tên d từ trái sang phải. Một mũi tên g đi lên từ mỗi hộp nhỏ đến hộp lớn phía trên nó."

@@ -108,8 +108,8 @@ def bow(p, q, h, cut, n=30):
 BOW = {t: -0.62 if all(hypot(*AT[v]) > INNER + 1e-9 for v in t) and {hypot(*AT[t[0]]), hypot(*AT[t[1]])} != {R} and abs(AT[t[0]][1] - AT[t[1]][1]) < 1e-9 else 0.0 for t in PAIRS}
 assert sorted(BOW.values()) == [-0.62, 0.0, 0.0, 0.0]
 ALT = ("The 15 points of a pentagon with its corners, middle points of edges and inner points. The top corner a = 1000 is large. Three thick lines go through it, the "
-       "two edges and the segment down to the middle of the opposite edge, and their seven points are marked. Four dashed arrows with two tips, one of them bent, join the eight other "
-       "points in pairs: PAIRS.")
+       "two edges and the segment down to the middle of the opposite edge, and their seven points are black. Four dashed arrows with two tips, one of them bent, join the eight other "
+       "points, which are colored, in pairs: PAIRS.")
 ALT = ALT.replace("PAIRS", ", ".join(" and ".join("".join(map(str, v)) for v in t) for t in PAIRS))
 
 

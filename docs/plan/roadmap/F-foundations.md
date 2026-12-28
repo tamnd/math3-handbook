@@ -18,7 +18,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 | F10 | Topos Theory | graduate | | F2, F6 | 400 |
 | F11 | Homotopy Type Theory | graduate | | F7, G5 | 450 |
 | F12 | History of Mathematics | graduate | | A5, N5, G2 | 450 |
-| F13 | Proof Theory | graduate | | F3, F5, F7 | 450 |
+| F13 | Proof Theory | graduate | | F3, F5, F7 | 525 |
 | F14 | Monoidal Categories | graduate | | F6, A8 | 474 |
 | F15 | History of Modern Mathematics | research | | F12, F5, F6 | 400 |
 | F16 | Large Cardinals and Inner Models | research | | F9 | 450 |
@@ -32,7 +32,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 | F24 | Large-Scale Formalization | research | | F7, A10 | 400 |
 | F25 | Tensor Categories | research | | F14, A9 | 400 |
 
-Totals: 25 volumes, 10,299 pages; by level: undergraduate 7 volumes, 2,765 pages (year 1: 1 volume, 363 pages; year 2: 3 volumes, 1,117 pages; year 3: 3 volumes, 1,285 pages); graduate 7 volumes, 3,184 pages; research 11 volumes, 4,350 pages.
+Totals: 25 volumes, 10,374 pages; by level: undergraduate 7 volumes, 2,765 pages (year 1: 1 volume, 363 pages; year 2: 3 volumes, 1,117 pages; year 3: 3 volumes, 1,285 pages); graduate 7 volumes, 3,259 pages; research 11 volumes, 4,350 pages.
 
 ## Undergraduate
 
@@ -339,9 +339,9 @@ title: Proof Theory
 slug: proof-theory
 level: graduate
 prereqs: [F3, F5, F7]
-pages: 450
+pages: 525
 msc: [03F]
-status: writing
+status: released
 ```
 
 **Why read it.** Gödel showed that arithmetic cannot prove its own consistency; Gentzen then measured exactly what it lacks, an induction up to the ordinal $\varepsilon_0$. Proof theory turns proofs into objects you can transform and measure, and from that finds the true strength of a theory, the functions it can prove total, and the bounds hidden in its proofs. It opens F20 and F22.
@@ -680,4 +680,4 @@ The research fields of 03 named in the task are all covered: set theory (F16 lar
 8. **New graduate volumes.** F12 History of Mathematics (the class 01 had no volume), F13 Proof Theory (the class 03F had no volume), F14 Monoidal Categories (the class 18M had only one chapter of F6).
 9. **New research volumes.** The old shelf F stopped at level 4, so the class 03 and the class 18 had no research volume on F, and the class 01 had none at all. New: F15 History of Modern Mathematics; F16 Large Cardinals and Inner Models; F17 Descriptive Set Theory and Borel Combinatorics; F18 O-Minimality and Diophantine Geometry; F19 Stability and Neostability; F20 Reverse Mathematics; F21 Algorithmic Randomness; F22 Proof Mining; F23 Univalent Foundations; F24 Large-Scale Formalization; F25 Tensor Categories.
 10. **Not added.** Higher categories as a research field stay on shelf X as X1, since X2, X7 and X10 need them and they join F with G and A. No volume was merged, split or dropped.
-11. **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: F1 363 (was 350), F4 367 (was 350), F7 435 (was 400), F9 510 (was 400).
+11. **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: F1 363 (was 350), F4 367 (was 350), F7 435 (was 400), F9 510 (was 400), F13 525 (was 450, 2026-12-28).

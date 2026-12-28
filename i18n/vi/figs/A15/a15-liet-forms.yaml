@@ -1,0 +1,3 @@
+# The figure a15-liet-forms has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-liet-forms: 'Hai hình vuông gồm 25 ô, với tọa độ x từ 0 đến 4 theo chiều sang phải và tọa độ y từ 0 đến 4 theo chiều lên trên. Trong mỗi ô có giá trị của dạng. Bên trái, với x bình phương trừ y bình phương, chín ô có giá trị 0 được tô màu: đó là hai đường chéo của mặt phẳng, y = x và y = -x. Bên phải, với x bình phương trừ 2 y bình phương, chỉ có ô của gốc tọa độ có giá trị 0.'

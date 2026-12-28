@@ -1,0 +1,5 @@
+title: "Cohomology and base change, semicontinuity"
+budget: 43
+concepts: [semicontinuity-theorem, cohomology-and-base-change, seesaw-theorem, kodaira-spencer-class, normal-sheaf, formal-functions-theorem, zariski-connectedness-theorem, stein-factorization]
+figures: [g14-cohb-jump, g14-cohb-elliptic, g14-cohb-complex, g14-cohb-ranks, g14-cohb-first-order, g14-cohb-formal, g14-cohb-skew, g14-cohb-stein]
+sources: [hartshorne1977, grothendieck1961, grothendieck1963, grauert1960, zariski1951, stein1956b, vakil2025, stacksproject2026, openai2026lipman, mathlib2026]

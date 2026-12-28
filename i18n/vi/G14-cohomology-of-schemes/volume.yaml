@@ -12,7 +12,8 @@ chapters:
   - 04-finiteness-and-vanishing
   - 05-serre-duality
   - 06-riemann-roch-curves
+  - 08-base-change
 source: content/G14-cohomology-of-schemes/volume.yaml
-source_hash: "f401b0d8"
+source_hash: "33453531"
 translator: agent
 reviewed_by: ""

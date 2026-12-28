@@ -3,7 +3,7 @@ title: Proof Theory
 slug: proof-theory
 level: graduate
 year: 5
-budget: 510
+budget: 525
 prerequisites: [F3, F5, F7]
 lean_lib: F13
 chapters:

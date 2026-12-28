@@ -23,7 +23,7 @@ For 1, @cor:liet-witt moves $T_m$ to each other subspace of dimension $m$ that i
 
 For 2, we divide $|G|$ from @thm:liet-orders by the number of flags. An element of the stabilizer acts on each $T_i/T_{i-1}$ as a scalar. This gives a homomorphism to $(\mathbb{F}_q^\times)^m$. It is onto, because of the maps $e_i \mapsto a_ie_i$, $f_i \mapsto a_i^{-1}f_i$ and the flag with $T_i = \langle e_1, \dots, e_i \rangle$. So the kernel has order $q^{m^2}$, the full power of $p$ in $|G|$. Each $p$-subgroup lies in a conjugate of the kernel by @thm:syl-second.
 
-For 3, in the frame $\langle e_i \rangle$ and $\langle f_i \rangle$ are not collinear, and all other pairs are. So the $m$ pairs are permuted, and there are at most $2^mm!$ permutations. All of them occur: permute the indices, and use the maps with $e_i \mapsto f_i$, $f_i \mapsto -e_i$ that fix the other basis vectors. A flag of the frame is a sequence of $m$ points from different pairs. There are $2m(2m - 2) \cdots 2 = 2^mm!$ of them, and exactly one element of $W$ moves a given one to another one.
+For 3, in the frame $\langle e_i \rangle$ and $\langle f_i \rangle$ are not collinear, and all other pairs are. So the $m$ pairs are permuted, and there are at most $2^mm!$ permutations. All of them occur: permute the indices, and use the maps with $e_i \mapsto f_i$, $f_i \mapsto -e_i$ that fix the other basis vectors. A flag of the frame is a sequence of $m$ points from different pairs. There are $2m(2m - 2) \cdots 2 = 2^mm!$ of them, and for any two of them exactly one element of $W$ moves the first to the second.
 :::
 
 ::: figure fig:liet-frame {fig=a15-liet-frame width=0.55}
@@ -36,7 +36,7 @@ For $m = 2$ the frame has four points and four planes $\langle e_1, e_2 \rangle$
 
 For $\mathrm{SL}_n(q)$ a frame has $n$ points, $W$ is $S_n$, and there are $\prod_{i=1}^n(q^i - 1)/(q - 1)$ complete flags (@cor:pslq-flag-count). In both products the factors are $1 + q + \cdots + q^{d-1}$, where $d$ is $2, \dots, n$ for $\mathrm{SL}_n(q)$ and $2, 4, \dots, 2m$ for $\mathrm{Sp}_{2m}(q)$. For $q = 1$ they give $n!$ and $2^mm!$, the order of $W$.
 
-All groups of Lie type follow this pattern. In A9 the group $W$ is called the Weyl group, and there it comes from a Lie algebra. G19, A26 and G25 develop the general theory. There the stabilizer of a complete flag is a Borel subgroup, and the stabilizers of smaller flags are parabolic subgroups. A BN-pair describes the group by a Borel subgroup and $W$, and the building is the geometry of all flags.
+All groups of Lie type follow this pattern. In A9 the group $W$ is called the Weyl group, and there it comes from a Lie algebra. A11, A26 and G25 develop the general theory. There the stabilizer of a complete flag is a Borel subgroup, and the stabilizers of smaller flags are parabolic subgroups. A BN-pair describes the group by a Borel subgroup and $W$, and the building is the geometry of all flags.
 
 ## The list
 
@@ -73,17 +73,17 @@ The exceptions are as follows.
 - ${}^2G_2(3)$ has a simple derived group of index 3.
 :::
 
-We proved the theorem for $A_m$ in Chapter 8, and Sections 9.5 and 9.6 prove it for $C_m$ and ${}^2A_m$. The rest we only state. The lecture notes of Steinberg [@steinberg2016] contain a proof for all families together, and [@malletesterman2011] derives the orders from the theory of algebraic groups. No proof in this book uses the statement.
+We proved the theorem for $A_m$ in Chapter 8, and Sections 9.5 and 9.6 prove it for $C_m$ and ${}^2A_m$. The rest we only state. The lecture notes of Steinberg [@steinberg2016] contain a proof for all families together, and [@malletesterman2011] derives the orders from the theory of algebraic groups.
 
-The simple derived group of ${}^2F_4(2)$ has order $17971200$ and is called the *Tits group* [@tits1964]. It is in no family. The derived group of $G_2(2)$ is $\mathrm{PSU}_3(3)$, and the one of ${}^2G_2(3)$ is $\mathrm{PSL}_2(8)$ [@steinberg2016]. So their orders are $12096/2 = 6048$ and $1512/3 = 504$.
+The simple derived group of ${}^2F_4(2)$ has order $17971200$ and is called the *Tits group* [@tits1964]. It is in no family. The derived group of $G_2(2)$ is $\mathrm{PSU}_3(3)$, and the one of ${}^2G_2(3)$ is $\mathrm{PSL}_2(8)$ [@steinberg2016].
 
 Some small groups occur twice. We know $\mathrm{PSL}_2(4) \cong \mathrm{PSL}_2(5) \cong A_5$, $\mathrm{PSL}_2(9) \cong A_6$ (@thm:pslq-isomorphisms), $\mathrm{PSL}_2(7) \cong \mathrm{PSL}_3(2)$ (@thm:pslq-168) and $\mathrm{PSL}_4(2) \cong A_8$. We only state $\mathrm{PSp}_4(3) \cong \mathrm{PSU}_4(2)$, see [@wilson2009]. The conditions on $m$ avoid repetitions: $\mathrm{P}\Omega_5(q)$ and $\mathrm{P}\Omega_6^\pm(q)$ have the types $C_2$, $A_3$ and ${}^2A_3$. For odd $q$ and $m \ge 3$ the groups of type $B_m$ and $C_m$ have the same order, but they are not isomorphic [@steinberg2016].
 
 ::: figure fig:liet-families {fig=a15-liet-families width=0.95}
-The families of simple groups of Lie type. Upper row: the types of Chevalley's paper of 1955. Lower row: the twisted types, each below the type from which it comes, with the year of the paper.
+The families of simple groups of Lie type. Upper row: the types of Chevalley's paper of 1955. Below it: the twisted types, each under the type from which it comes, with the year of the paper.
 :::
 
-Together with the cyclic groups of prime order and the groups $A_n$, these families contain all finite simple groups except 26. That is the classification of the finite simple groups, the subject of Chapter 11 and of A24.
+Each finite simple group is cyclic of prime order, a group $A_n$, a group of these families, the Tits group, or one of 26 others. That is the classification of the finite simple groups, the subject of Chapter 11 and of A24.
 
 ::: check chk:liet-families
 1. How many complete isotropic flags has the space of $\mathrm{Sp}_4(2)$? Compare with the picture of Section 9.1.
