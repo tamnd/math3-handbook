@@ -39,6 +39,9 @@ $$ \mathbb{E}|X_n - X| \le \varepsilon + \mathbb{E}\big[|X_n - X| \mathbf{1}_{A_
 Since $X_n \to X$ in probability, $\mathbb{P}(A_n) < \delta$ for each large $n$, and then the right side is less than $3\varepsilon$. Finally, $|\mathbb{E}[X_n] - \mathbb{E}[X]| \le \mathbb{E}|X_n - X|$.
 :::
 
+::: lean thm:pexp-vitali
+:::
+
 Vitali's theorem contains the dominated convergence theorem, by part 2 of @prop:pexp-bounded-lp-ui, and it needs only convergence in probability. For the spikes, $X_n \to 0$ almost surely and $\mathbb{E}|X_n - 0| = 1$, so the family is not uniformly integrable, as @ex:pexp-ui-three-families showed. For the smaller spikes, $\mathbb{E}|X_n| = 1/\sqrt{n} \to 0$, as the theorem predicts.
 
 ::: pitfall pit:pexp-vitali-means (Convergent means do not give uniform integrability)

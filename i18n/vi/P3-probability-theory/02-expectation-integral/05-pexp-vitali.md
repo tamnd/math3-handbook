@@ -1,7 +1,7 @@
 ---
 title: Định lý Vitali và bổ đề Scheffé
 source: content/P3-probability-theory/02-expectation-integral/05-pexp-vitali.md
-source_hash: "bf6402dd"
+source_hash: "cfabb900"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Trước hết, $X$ khả tích. Theo định lý Riesz trong N6 (@prop:lsp-ries
 Tiếp theo, cố định $\varepsilon > 0$. Họ $(X_n)$ và biến đơn lẻ $X$ đều khả tích đều, nên theo phần 2 của @prop:pexp-ui-forms có $\delta > 0$ sao cho $\mathbb{E}[|X_n| \mathbf{1}_A] < \varepsilon$ và $\mathbb{E}[|X| \mathbf{1}_A] < \varepsilon$ với mọi $n$ và mọi biến cố $A$ có $\mathbb{P}(A) < \delta$. Đặt $A_n = \{|X_n - X| > \varepsilon\}$. Khi đó
 $$ \mathbb{E}|X_n - X| \le \varepsilon + \mathbb{E}\big[|X_n - X| \mathbf{1}_{A_n}\big] \le \varepsilon + \mathbb{E}\big[|X_n| \mathbf{1}_{A_n}\big] + \mathbb{E}\big[|X| \mathbf{1}_{A_n}\big] . $$
 Vì $X_n \to X$ theo xác suất nên $\mathbb{P}(A_n) < \delta$ với mọi $n$ đủ lớn, và khi đó vế phải nhỏ hơn $3\varepsilon$. Cuối cùng, $|\mathbb{E}[X_n] - \mathbb{E}[X]| \le \mathbb{E}|X_n - X|$.
+:::
+
+::: lean thm:pexp-vitali
 :::
 
 Định lý Vitali chứa định lý hội tụ bị trội, nhờ phần 2 của @prop:pexp-bounded-lp-ui, và nó chỉ cần hội tụ theo xác suất. Với các gai, $X_n \to 0$ hầu chắc chắn và $\mathbb{E}|X_n - 0| = 1$, nên họ này không khả tích đều, như @ex:pexp-ui-three-families đã cho thấy. Với các gai nhỏ hơn, $\mathbb{E}|X_n| = 1/\sqrt{n} \to 0$, đúng như định lý dự đoán.

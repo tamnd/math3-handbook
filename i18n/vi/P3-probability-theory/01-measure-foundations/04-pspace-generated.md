@@ -1,7 +1,7 @@
 ---
 title: σ-đại số của một biến ngẫu nhiên
 source: content/P3-probability-theory/01-measure-foundations/04-pspace-generated.md
-source_hash: "0aba00fc"
+source_hash: "97e3023e"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Hai con xúc xắc và các biến cố mà một biến quyết định. (a) Bi
 Cho $X$ là một phần tử ngẫu nhiên nhận giá trị trong $(E, \mathcal{E})$ trên $(\Omega, \mathcal{F}, \mathbb{P})$. Họ
 $$ \sigma(X) = \{ X^{-1}(B) : B \in \mathcal{E} \} $$ {#eq:pspace-sigma-x}
 là **σ-đại số sinh bởi biến ngẫu nhiên** $X$, hay sinh bởi phần tử ngẫu nhiên $X$. Với một họ $(X_i)_{i \in I}$ các phần tử ngẫu nhiên, $\sigma(X_i : i \in I)$ là σ-đại số sinh bởi hợp của các $\sigma(X_i)$.
+:::
+
+::: lean def:pspace-generated
 :::
 
 Họ $\sigma(X)$ là một σ-đại số, vì nghịch ảnh bảo toàn phần bù và hợp đếm được. Nó nằm trong $\mathcal{F}$, vì $X$ là một phần tử ngẫu nhiên. Một σ-đại số con $\mathcal{G} \subseteq \mathcal{F}$ làm cho $X$ đo được đúng khi nó chứa mọi tập $X^{-1}(B)$. Vậy $\sigma(X)$ là σ-đại số nhỏ nhất trên $\Omega$ mà đối với nó $X$ đo được. Tương tự, $\sigma(X_i : i \in I)$ là σ-đại số nhỏ nhất mà đối với nó mỗi $X_i$ đều đo được. Với hữu hạn biến ngẫu nhiên, $\sigma(X_1, \ldots, X_n)$ là σ-đại số $\sigma(X)$ của vectơ ngẫu nhiên $X = (X_1, \ldots, X_n)$, theo @ex:pspace-coordinates.
@@ -60,6 +63,9 @@ Với chiều ngược lại, giả sử $Y$ là $\sigma(X)$-đo được. Ta đ
 *Biến đơn giản.* Nếu $Y = \sum_{i=1}^m c_i \mathbf{1}_{A_i}$ với $A_i \in \sigma(X)$, thì $A_i = X^{-1}(B_i)$, và $Y = g(X)$ với $g = \sum_i c_i \mathbf{1}_{B_i}$.
 
 *Giới hạn.* Trong trường hợp tổng quát, đặt $h_n(y) = \max(-n, \min(n, 2^{-n} \lfloor 2^n y \rfloor))$. Mỗi $h_n$ là một hàm Borel chỉ có hữu hạn giá trị, và $h_n(y) \to y$ với mỗi số thực $y$. Biến $Y_n = h_n(Y)$ là biến đơn giản và $\sigma(X)$-đo được, nên theo bước thứ hai, $Y_n = g_n(X)$ với $g_n$ đo được. Gọi $L$ là tập các $e \in E$ mà tại đó $g_n(e)$ hội tụ trong $\mathbb{R}$. Tập này thuộc $\mathcal{E}$, theo lập luận của @ex:pspace-limits. Đặt $g = \lim_n g_n$ trên $L$ và $g = 0$ ngoài $L$. Khi đó $g$ đo được. Với mỗi $\omega$, dãy $g_n(X(\omega)) = Y_n(\omega)$ hội tụ về $Y(\omega)$, nên $X(\omega) \in L$ và $g(X(\omega)) = Y(\omega)$.
+:::
+
+::: lean thm:pspace-doob-dynkin
 :::
 
 Chứng minh không hề dùng đến xác suất $\mathbb{P}$, và điều tương tự cũng đúng cho một $Y$ nhận giá trị trong $\mathbb{R}^n$, xét từng tọa độ (@exr:pspace-doob-dynkin-vector). Hàm $g$ không duy nhất, vì các giá trị của nó ngoài tập giá trị của $X$ là tùy ý. @exr:pspace-lean kiểm tra bổ đề này trong Lean.

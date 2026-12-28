@@ -24,6 +24,9 @@ $$ \mu_{(X, Y)}(B \times C) = \mathbb{P}(X \in B, Y \in C), \qquad (\mu_X \otime
 If the two laws are equal, these two numbers are equal for all $B$ and $C$, and this is the independence of $\sigma(X)$ and $\sigma(Y)$. Conversely, if $X$ and $Y$ are independent, the two probabilities agree on the rectangles. The rectangles form a π-system that generates $\mathcal{E} \otimes \mathcal{G}$, so the two probabilities agree on $\mathcal{E} \otimes \mathcal{G}$ by @thm:pspace-law-unique. The proof for $n$ factors is the same, with the boxes $B_1 \times \cdots \times B_n$.
 :::
 
+::: lean prop:indep-product-law
+:::
+
 With it, Tonelli's and Fubini's theorems of N6 (@thm:fub-tonelli, @thm:fub-fubini) compute the means of independent variables as iterated integrals. P1 proved the next result by an approximation with discrete variables (@thm:expectation-product-independent). Here is a second proof, from the product law and Fubini's theorem.
 
 ::: proposition prop:indep-mean-product (The mean of a product)
@@ -40,6 +43,9 @@ $$ \mathbb{E}[XY] = \int_{\mathbb{R}^2} xy \, d\mu_{(X, Y)}(x, y) = \int_{\mathb
 For part 1 the integrand is nonnegative on the support of the product law, and Tonelli's theorem gives $\int \big( \int xy \, d\mu_Y(y) \big) d\mu_X(x) = \int x \, \mathbb{E}[Y] \, d\mu_X(x) = \mathbb{E}[X] \, \mathbb{E}[Y]$. For part 2, part 1 applied to $|X|$ and $|Y|$ gives $\mathbb{E}|XY| = \mathbb{E}|X| \, \mathbb{E}|Y| < \infty$. So $xy$ is integrable for the product law, and Fubini's theorem gives the same iterated integral. Part 3 is part 2 for the variables $f(X)$ and $g(Y)$, which are independent, since $\sigma(f(X)) \subseteq \sigma(X)$ and $\sigma(g(Y)) \subseteq \sigma(Y)$.
 :::
 
+::: lean prop:indep-mean-product
+:::
+
 In @ex:indep-diagonal the pair $(X, Y')$ has $\mathbb{E}[XY'] = \frac13 \ne \frac14$, so $X$ and $Y'$ are not independent. The converse of part 2 is false: $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ says only that $X$ and $Y$ are uncorrelated. Part 3 for all bounded $f$ and $g$ is equivalent to independence, since the indicators $f = \mathbf{1}_B$ and $g = \mathbf{1}_C$ give the product rule.
 
 ## Independent sequences exist
@@ -54,6 +60,9 @@ Many sequences in probability are not independent: the positions of a random wal
 For each $n \ge 1$ let $\nu_n$ be a probability on $\mathbb{R}^n$ with the Borel sets. Suppose that the family is consistent: for each $n$ and each Borel set $B \subseteq \mathbb{R}^n$,
 $$ \nu_{n+1}(B \times \mathbb{R}) = \nu_n(B) . $$
 Then there is exactly one probability $\nu$ on $\mathbb{R}^{\mathbb{N}}$ with the product σ-algebra such that $\nu(B \times \mathbb{R} \times \mathbb{R} \times \cdots) = \nu_n(B)$ for each $n$ and each Borel set $B \subseteq \mathbb{R}^n$.
+:::
+
+::: lean thm:indep-kolmogorov-extension
 :::
 
 We do not prove the theorem here. Uniqueness follows from @thm:pspace-law-unique, since the cylinders $B \times \mathbb{R} \times \cdots$ form a π-system. The existence is the hard part: $\nu$ is defined on the cylinders by the formula of the theorem, and the extension theorem of Carathéodory (N6, Chapter 3) needs countable additivity on the cylinders. The proof of this uses that a Borel probability on $\mathbb{R}^n$ is inner regular, with compact sets. P4, Chapter 1 proves the theorem for laws on Polish spaces and for index sets other than $\mathbb{N}$.

@@ -4,10 +4,13 @@ title: Flows
 
 Each point $p$ has its maximal integral curve $\gamma_p$. Now let the starting point vary as well. Following all the curves for the same time $t$ moves the points of $M$ at once, as the rotation of the globe moves all its points.
 
-::: definition def:vff-flow (Flow) {lean="none: Mathlib has integral curves, but not the maximal flow of a vector field"}
+::: definition def:vff-flow (Flow)
 Let $X$ be a smooth vector field on $M$, with the maximal integral curves $\gamma_p \colon J_p \to M$. The **flow domain** of $X$ is the set
 $$ \mathcal{D} = \{ (t, p) \in \mathbb{R} \times M : t \in J_p \} , $$
 and the **maximal flow** of $X$ is the map $\theta \colon \mathcal{D} \to M$, $\theta(t, p) = \gamma_p(t)$. We call it the **flow of a vector field**, and we write $\theta_t(p) = \theta(t, p)$. For each $t$, the map $\theta_t$ is defined on the set $M_t = \{ p \in M : (t, p) \in \mathcal{D} \}$.
+:::
+
+::: lean def:vff-flow
 :::
 
 The curve $t \mapsto \theta_t(p)$ is $\gamma_p$, and $\theta_0 = \mathrm{id}_M$. Two examples show the shape of $\mathcal{D}$ in @fig:vff-flow-domain. For the field $\partial/\partial x$ on the interval $M = (0, 1)$, the curve through $x$ is $t \mapsto x + t$ while it stays in $(0, 1)$. So $J_x = (-x, 1 - x)$, and $\mathcal{D}$ is the slanted band $-x < t < 1 - x$. For $x^2 \, \partial/\partial x$ on $\mathbb{R}$, @eq:vff-escape gives $\theta_t(x) = x/(1 - tx)$ on the region $tx < 1$.
@@ -18,12 +21,15 @@ Two flow domains $\mathcal{D}$ in the $(t, x)$-plane. (a) The field $\partial/\p
 
 In both examples $\mathcal{D}$ is open and contains the line $t = 0$. The flow obeys a group law, as far as it is defined.
 
-::: lemma lem:vff-group-law (The group law) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
+::: lemma lem:vff-group-law (The group law)
 Let $p \in M$ and $s \in J_p$, and let $q = \theta_s(p)$. Then $J_q = J_p - s = \{ t - s : t \in J_p \}$, and $\theta_t(q) = \theta_{s + t}(p)$ for $t \in J_q$.
 :::
 
 ::: proof
 The curve $\gamma(t) = \gamma_p(s + t)$, for $t \in J_p - s$, starts at $q$, and its velocity is $\gamma_p'(s + t) = X_{\gamma(t)}$. So it is an integral curve that starts at $q$. By @thm:vff-integral-curves, $J_p - s \subseteq J_q$ and $\gamma = \gamma_q$ on $J_p - s$. In the same way the curve $t \mapsto \gamma_q(t - s)$ is an integral curve that starts at $p$, since $\gamma_q(-s) = p$ by the first part. So $J_q + s \subseteq J_p$, and the two intervals agree.
+:::
+
+::: lean lem:vff-group-law
 :::
 
 ## Smooth dependence on the initial values
@@ -38,7 +44,7 @@ The continuity of $\Phi$ already follows from @thm:cmap-dependence, applied with
 
 ## The fundamental theorem on flows
 
-::: theorem thm:vff-fundamental-flows (The fundamental theorem on flows) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
+::: theorem thm:vff-fundamental-flows (The fundamental theorem on flows) {lean="none: this library has the flow domain, the maximal flow and the group law (def:vff-flow, lem:vff-group-law), but not that the flow domain is open, which needs about 300 to 500 more lines of chart work, nor the smooth dependence on the initial point, which Mathlib does not have"}
 Let $X$ be a smooth vector field on $M$, with the flow domain $\mathcal{D}$ and the maximal flow $\theta$.
 
 1. $\mathcal{D}$ is open in $\mathbb{R} \times M$ and contains $\{0\} \times M$, and $\theta \colon \mathcal{D} \to M$ is smooth.

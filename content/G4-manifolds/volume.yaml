@@ -3,7 +3,7 @@ title: Manifolds
 slug: manifolds
 level: undergraduate
 year: 3
-budget: 500
+budget: 515
 prerequisites: [G1, A2, N2]
 lean_lib: G4
 chapters:

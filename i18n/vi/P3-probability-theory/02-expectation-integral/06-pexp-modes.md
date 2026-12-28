@@ -1,7 +1,7 @@
 ---
 title: Các kiểu hội tụ
 source: content/P3-probability-theory/02-expectation-integral/06-pexp-modes.md
-source_hash: "4a7487b8"
+source_hash: "39712d22"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Các gai hội tụ theo xác suất và hầu chắc chắn, nhưng khoảng c�
 Cho $p \ge 1$, và cho $X_1, X_2, \ldots$ và $X$ là các biến ngẫu nhiên trên cùng một không gian xác suất, có mômen bậc $p$ hữu hạn. Khi đó $X_n \to X$ trong $L^p$, hay theo trung bình bậc $p$, khi
 $$ \mathbb{E}|X_n - X|^p \to 0 . $$
 Với $p = 1$, đây là **hội tụ theo trung bình**, và với $p = 2$, đây là hội tụ theo trung bình bình phương.
+:::
+
+::: lean def:pexp-convergence-mean
 :::
 
 Theo ngôn ngữ của N6, đây là sự hội tụ theo chuẩn của không gian $L^p$ của không gian xác suất. Trên một không gian xác suất, các kiểu hội tụ này có thứ tự: theo bất đẳng thức Lyapunov (@prop:pexp-lyapunov), hội tụ trong $L^p$ kéo theo hội tụ trong $L^q$ với mọi $q < p$.
@@ -132,6 +135,9 @@ Hội tụ theo xác suất không kéo theo hội tụ hầu chắc chắn, nh�
 1. Chọn $n_k > n_{k - 1}$ với $\mathbb{P}(|X_{n_k} - X| > 2^{-k}) < 2^{-k}$. Tổng các xác suất này hữu hạn, nên theo bổ đề Borel và Cantelli, hầu chắc chắn chỉ có hữu hạn biến cố trong số đó xảy ra. Trên biến cố có xác suất $1$ này, $|X_{n_k} - X| \le 2^{-k}$ với mọi $k$ đủ lớn, nên $X_{n_k} \to X$.
 
 2. Nếu $X_n \to X$ theo xác suất thì mọi dãy con cũng vậy, và phần 1 áp dụng được cho dãy con đó. Ngược lại, giả sử $X_n$ không tiến tới $X$ theo xác suất. Khi đó có $\varepsilon > 0$, $\eta > 0$ và một dãy con với $\mathbb{P}(|X_{n_j} - X| > \varepsilon) \ge \eta$ với mọi $j$. Một dãy con của dãy con này hội tụ hầu chắc chắn, do đó hội tụ theo xác suất theo phần 1 của @thm:pexp-modes, và điều này mâu thuẫn với cận $\eta$.
+:::
+
+::: lean prop:pexp-subsequence
 :::
 
 Với dãy máy chữ, dãy con $n_k = 2^k$ cho các khoảng $[0, 2^{-k})$, và $X_{2^k}(\omega) = 0$ ngay khi $2^{-k} \le \omega$. Vậy $X_{2^k} \to 0$ tại mọi $\omega > 0$.

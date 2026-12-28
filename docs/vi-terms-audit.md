@@ -6720,6 +6720,9 @@ Terms that the plan homes, by chapter:
 | 11 | post-quantum cryptography; module learning with errors | mật mã hậu lượng tử; học với lỗi trên môđun |
 | 11 | number-theoretic transform; Fujisaki-Okamoto transform | biến đổi lý thuyết số; phép biến đổi Fujisaki-Okamoto |
 | 11 | Fiat-Shamir with aborts; few-time signature; hybrid key exchange | Fiat-Shamir có hủy; chữ ký dùng vài lần; trao đổi khóa lai |
+| 5 | conforming oracle; conforming (ciphertext) | máy tiên tri hợp khuôn; hợp khuôn |
+| 5 | well formed block; narrowing (step); window of values | khối đúng khuôn dạng; (bước) thu hẹp; cửa sổ |
+| 5 | Bleichenbacher's attack; constant-time rejection | tấn công của Bleichenbacher; từ chối trong thời gian hằng số |
 
 ### 5.49 Proof Theory (F13)
 

@@ -1,0 +1,9 @@
+# The labels of figs/C9/c9-rsac-bleichenbacher.py in Vietnamese.
+'$\text{queries}/10^3$': '$\text{truy vấn}/10^3$'
+'$\text{bits}$': '$\text{bit}$'
+'$s_1$': '$s_1$'
+'$s_2$': '$s_2$'
+'(a)~the whole run': '(a)~toàn bộ lần chạy'
+'(b)~the last queries': '(b)~các truy vấn cuối'
+alt:
+  c9-rsac-bleichenbacher: "Hai hình về độ rộng của tập các số còn có thể, tính bằng bit, theo số truy vấn. Bên trái: toàn bộ lần chạy. Độ rộng là 240 bit cho đến 61048 truy vấn, rồi 224.7 bit cho đến 198890 truy vấn, rồi 222 bit, và giảm về 0 theo một đường gần như thẳng đứng, trong khoảng từ 200000 đến 205503 truy vấn. Bên phải: phần cuối, từ 198890 đến 205503 truy vấn. Các chấm nằm gần như trên một đường thẳng từ 222 bit về 0 bit."

@@ -9,10 +9,10 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | elementary | 8 | 1,546 |
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
-| undergraduate | 54 | 22,964 |
+| undergraduate | 54 | 22,979 |
 | graduate | 86 | 38,154 |
 | research | 137 | 55,600 |
-| total | 302 | 123,514 |
+| total | 302 | 123,529 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | F Foundations | 25 | 10,374 |
 | A Algebra | 33 | 13,710 |
 | N Analysis | 52 | 22,569 |
-| G Geometry and topology | 44 | 18,849 |
+| G Geometry and topology | 44 | 18,864 |
 | T Number theory | 22 | 9,350 |
 | D Discrete mathematics | 26 | 10,300 |
 | P Probability and statistics | 19 | 7,948 |
@@ -105,7 +105,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N6](N-analysis.md#n6-measure) | Measure | 3 | N2, G1 | 450 |
 | [N7](N-analysis.md#n7-functional-analysis) | Functional Analysis | 3 | N6, A2 | 450 |
 | [N10](N-analysis.md#n10-dynamical-systems) | Dynamical Systems | 3 | N4, G1 | 429 |
-| [G4](G-geometry.md#g4-manifolds) | Manifolds | 3 | G1, A2, N2 | 500 |
+| [G4](G-geometry.md#g4-manifolds) | Manifolds | 3 | G1, A2, N2 | 515 |
 | [G5](G-geometry.md#g5-algebraic-topology) | Algebraic Topology | 3 | G1, A4 | 500 |
 | [T4](T-number-theory.md#t4-elliptic-curves) | Elliptic Curves | 3 | T1, A5, N5 | 400 |
 | [D4](D-discrete.md#d4-probabilistic-method) | Probabilistic Method | 3 | D3, P3 | 400 |

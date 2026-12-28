@@ -1,7 +1,7 @@
 ---
 title: Biến cố hoán đổi được và luật Hewitt-Savage
 source: content/P3-probability-theory/03-independence-zero-one/06-indep-hewitt-savage.md
-source_hash: "b8ec23dc"
+source_hash: "88661690"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ Một hoán vị hữu hạn của $\mathbb{N} = \{1, 2, \ldots\}$ là một son
 Cho $X = (X_1, X_2, \ldots)$ là một dãy biến ngẫu nhiên thực, tức là một phần tử ngẫu nhiên của $\mathbb{R}^{\mathbb{N}}$ với σ-đại số tích. Một tập $B$ của σ-đại số tích là đối xứng nếu $x \circ \pi \in B$ khi và chỉ khi $x \in B$, với mọi hoán vị hữu hạn $\pi$ và mọi $x \in \mathbb{R}^{\mathbb{N}}$. Một biến cố $\{X \in B\}$ với $B$ là một tập đối xứng là một biến cố hoán đổi được. Các biến cố này lập thành **σ-đại số hoán đổi được** của $X$.
 :::
 
+::: lean def:indep-exchangeable
+:::
+
 Các tập đối xứng lập thành một σ-đại số, vì các điều kiện được bảo toàn qua phần bù và hợp đếm được. Do đó các biến cố hoán đổi được lập thành một σ-đại số. Mỗi biến cố đuôi đều hoán đổi được. Thật vậy, với mỗi $n$, một biến cố đuôi $A$ có dạng $\{X \in B_n\}$ với $B_n$ thuộc $\sigma(x_{n+1}, x_{n+2}, \ldots)$, σ-đại số của các tọa độ sau $n$. Tập $B_n$ có thể thay đổi theo $n$, nên ta đặt $B = \limsup_n B_n$. Khi đó $A = \limsup_n \{X \in B_n\} = \{X \in B\}$, và $B = \limsup_{n \ge m} B_n$ thuộc $\sigma(x_{m+1}, x_{m+2}, \ldots)$ với mỗi $m$. Một hoán vị hữu hạn $\pi$ giữ nguyên mọi vị trí sau một $m$ nào đó, và $B$ chỉ phụ thuộc vào các vị trí này. Do đó $x \circ \pi \in B$ khi và chỉ khi $x \in B$.
 
 σ-đại số hoán đổi được lớn hơn. Sau đây là các biến cố hoán đổi được không phải là biến cố đuôi:
@@ -80,6 +83,9 @@ Cho $\mathcal{F}_1 \subseteq \mathcal{F}_2 \subseteq \cdots$ là các σ-đại 
 Gọi $\mathcal{G}$ là lớp các biến cố $A$ có tính chất này. Nó chứa mỗi $\mathcal{F}_n$, với $A_n = A$. Ta chỉ ra rằng $\mathcal{G}$ là một σ-đại số, và khi đó $\mathcal{G}$ chứa $\sigma\big(\bigcup_n \mathcal{F}_n\big)$.
 
 Lớp này chứa $\Omega$. Nó đóng với phép lấy phần bù, vì $A^c \mathbin{\triangle} A_n^c = A \mathbin{\triangle} A_n$. Cho $A^{(1)}, A^{(2)}, \ldots$ thuộc $\mathcal{G}$, có hợp là $A$. Theo tính liên tục, có $K$ với $\mathbb{P}\big(A \setminus \bigcup_{k \le K} A^{(k)}\big) < \varepsilon / 2$. Với mỗi $k \le K$, lấy $n_k$ và $B_k \in \mathcal{F}_{n_k}$ với $\mathbb{P}(A^{(k)} \mathbin{\triangle} B_k) < \varepsilon / (2K)$. Đặt $n = \max_k n_k$ và $B = \bigcup_{k \le K} B_k \in \mathcal{F}_n$. Một điểm của $A \mathbin{\triangle} B$ nằm trong $A \setminus \bigcup_{k \le K} A^{(k)}$ hoặc trong một $A^{(k)} \mathbin{\triangle} B_k$ nào đó, nên $\mathbb{P}(A \mathbin{\triangle} B) < \varepsilon / 2 + K \cdot \varepsilon / (2K) = \varepsilon$.
+:::
+
+::: lean lem:indep-approximation
 :::
 
 Bây giờ ta có thể chứng minh **luật 0-1 Hewitt-Savage**, luật 0-1 cho các biến cố hoán đổi được.

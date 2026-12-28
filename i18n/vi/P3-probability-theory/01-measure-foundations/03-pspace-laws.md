@@ -1,7 +1,7 @@
 ---
 title: Phần tử ngẫu nhiên và phân phối của chúng
 source: content/P3-probability-theory/01-measure-foundations/03-pspace-laws.md
-source_hash: "e0274f7f"
+source_hash: "ea85ef19"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong @sec:pspace-three-models, cả dãy các lần tung là một đối tư�
 Cho $(\Omega, \mathcal{F}, \mathbb{P})$ là một không gian xác suất và $(E, \mathcal{E})$ là một không gian đo được. Một **phần tử ngẫu nhiên** của $E$ là một ánh xạ $X \colon \Omega \to E$ sao cho $X^{-1}(B) \in \mathcal{F}$ với mọi $B \in \mathcal{E}$.
 :::
 
+::: lean def:pspace-random-element
+:::
+
 Một biến ngẫu nhiên là một phần tử ngẫu nhiên của $\mathbb{R}$ với các tập Borel của nó (P1, @def:random-variable). Một vectơ ngẫu nhiên là một phần tử ngẫu nhiên của $\mathbb{R}^n$ với các tập Borel của nó. Một dãy ngẫu nhiên là một phần tử ngẫu nhiên của $\mathbb{R}^{\mathbb{N}}$ với σ-đại số tích, tức là σ-đại số sinh bởi các tập $\{ x : x_k \in B \}$ với $k \ge 1$ và $B$ là tập Borel. Một hàm ngẫu nhiên là một phần tử ngẫu nhiên của $C[0, 1]$, với các tập Borel của [[uniform-norm|chuẩn đều]] $\| x \|_\infty = \sup_t |x(t)|$. Định nghĩa đòi hỏi một điều kiện trên mọi tập của $\mathcal{E}$, nhưng chỉ cần kiểm tra điều kiện đó trên một họ sinh.
 
 ::: proposition prop:pspace-measurable-generator (Kiểm tra tính đo được trên một họ sinh)
@@ -22,6 +25,9 @@ Cho $\mathcal{E} = \sigma(\mathcal{C})$ với một họ $\mathcal{C}$ các tậ
 
 ::: proof
 Một chiều là hiển nhiên. Với chiều kia, đặt $\mathcal{G} = \{ B \subseteq E : X^{-1}(B) \in \mathcal{F} \}$. Nghịch ảnh bảo toàn phần bù và hợp đếm được, $X^{-1}(B^c) = X^{-1}(B)^c$ và $X^{-1}(\bigcup B_k) = \bigcup X^{-1}(B_k)$. Vậy $\mathcal{G}$ là một σ-đại số. Theo giả thiết, nó chứa $\mathcal{C}$, nên nó chứa $\sigma(\mathcal{C}) = \mathcal{E}$.
+:::
+
+::: lean prop:pspace-measurable-generator
 :::
 
 Lập luận của chứng minh là “nguyên lý tập tốt”: gom các tập có tính chất cần xét, chứng tỏ rằng chúng tạo thành một σ-đại số, và chứng tỏ rằng một họ sinh có tính chất đó. P1, @prop:rv-halflines là trường hợp của các nửa đường thẳng.
@@ -52,6 +58,9 @@ Với cận trên đúng, $\{ \sup_n X_n \le x \} = \bigcap_n \{ X_n \le x \}$ l
 *Phân phối* của một phần tử ngẫu nhiên $X$ của $(E, \mathcal{E})$ là xác suất $\mu_X$ trên $\mathcal{E}$ cho bởi
 $$ \mu_X(B) = \mathbb{P}(X \in B) = \mathbb{P}\big( X^{-1}(B) \big) , \qquad B \in \mathcal{E} . $$ {#eq:pspace-law}
 Hai phần tử ngẫu nhiên $X$ và $Y$ của $E$, có thể trên những không gian xác suất khác nhau, *bằng nhau theo phân phối* nếu $\mu_X = \mu_Y$, và khi đó ta viết $X \stackrel{d}{=} Y$.
+:::
+
+::: lean def:pspace-law
 :::
 
 Theo ngôn ngữ của N6, phân phối là độ đo ảnh $\mathbb{P} \circ X^{-1}$ (@prop:mfn-image-measure). Việc $\mu_X$ là một xác suất được suy ra như trong chứng minh của @prop:pspace-three-models: nghịch ảnh bảo toàn hợp rời nhau. Với một biến ngẫu nhiên, phân phối chính là phân phối của P1, @def:distribution, và theo @thm:pspace-law-unique nó được xác định bởi hàm phân phối. Với một vectơ ngẫu nhiên, đó là phân phối đồng thời, được xác định bởi hàm phân phối đồng thời.

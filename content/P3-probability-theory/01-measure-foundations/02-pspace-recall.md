@@ -38,6 +38,9 @@ If $A \cup M = A' \cup M'$, with $M \subseteq N$ and $M' \subseteq N'$, then $A$
 A $\bar{\mathbb{P}}$-null set $A \cup M$ has $\mathbb{P}(A) = 0$, so it lies in the null event $A \cup N$, and its subsets are in $\mathcal{N}$. Any extension $\mathbb{Q}$ of $\mathbb{P}$ has $\mathbb{P}(A) \le \mathbb{Q}(A \cup M) \le \mathbb{P}(A \cup N) = \mathbb{P}(A)$. This proves part 3.
 :::
 
+::: lean prop:pspace-complete
+:::
+
 The completion of the Borel sets of $[0, 1]$ under $\lambda$ is the σ-algebra of the Lebesgue measurable sets. Most of the volume works on a space that may or may not be complete. The results do not change, since an event and its version in the completion differ by a null set. Chapter 13 needs a complete space once, and says so there.
 
 ## The π-λ theorem
@@ -58,6 +61,9 @@ Let $\mu$ and $\nu$ be probabilities on a measurable space $(E, \mathcal{E})$, a
 Let $\mathcal{L} = \{ A \in \mathcal{E} : \mu(A) = \nu(A) \}$. It contains $E$, since both have mass $1$. If $A \subseteq B$ are in $\mathcal{L}$, then $\mu(B \setminus A) = \mu(B) - \mu(A) = \nu(B) - \nu(A) = \nu(B \setminus A)$. If $A_1 \subseteq A_2 \subseteq \cdots$ are in $\mathcal{L}$, then by continuity $\mu(\bigcup A_k) = \lim \mu(A_k) = \lim \nu(A_k) = \nu(\bigcup A_k)$. So $\mathcal{L}$ is a λ-system that contains $\mathcal{P}$, and by the π-λ theorem it contains $\sigma(\mathcal{P}) = \mathcal{E}$.
 
 For part 1, the half-lines $(-\infty, x]$ with $\emptyset$ form a π-system. They generate the Borel sets of $\mathbb{R}$: they give $(a, b] = (-\infty, b] \setminus (-\infty, a]$, the open interval $(a, b)$ is the union of the $(a, b - \frac1k]$, and each open set is a countable union of open intervals with rational ends. Part 2 is the same with the sets $(-\infty, x_1] \times \cdots \times (-\infty, x_n]$, closed under intersection by taking the smaller $x_i$ in each coordinate. For part 3, the cylinders of @eq:pspace-cylinder with $\emptyset$ form a π-system, since two cylinders are disjoint or nested, and they generate the product σ-algebra by definition.
+:::
+
+::: lean thm:pspace-law-unique
 :::
 
 The proof does not use that the measures have mass $1$, only that they are finite and agree on $E$. @exr:pspace-intervals asks for the form with the intervals $(a, b]$.

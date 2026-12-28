@@ -1,7 +1,7 @@
 ---
 title: Biến cố đuôi và luật 0-1 Kolmogorov
 source: content/P3-probability-theory/03-independence-zero-one/05-indep-tail.md
-source_hash: "1881e9c9"
+source_hash: "71110593"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Cho $X_1, X_2, \ldots$ là các biến ngẫu nhiên. σ-đại số $\sigma(X_{
 **σ-đại số đuôi** của dãy $X_1, X_2, \ldots$ là
 $$ \mathcal{T} = \bigcap_{n \ge 1} \sigma(X_{n+1}, X_{n+2}, \ldots) . $$
 Một biến cố của $\mathcal{T}$ là một **biến cố đuôi**, và một biến ngẫu nhiên nhận giá trị trong $[-\infty, \infty]$ đo được đối với $\mathcal{T}$ là một biến đuôi. Với một dãy σ-đại số $\mathcal{F}_1, \mathcal{F}_2, \ldots$, σ-đại số đuôi là $\bigcap_n \sigma\big( \bigcup_{k > n} \mathcal{F}_k \big)$.
+:::
+
+::: lean def:indep-tail
 :::
 
 Giao của các σ-đại số là một σ-đại số, nên $\mathcal{T}$ là một σ-đại số. Sau đây là các biến cố đuôi và các biến đuôi của một dãy biến ngẫu nhiên thực:
@@ -57,12 +60,18 @@ Kế hoạch là chỉ ra rằng $\mathcal{T}$ độc lập với chính nó. Kh
 Với các σ-đại số $\mathcal{F}_k$, cùng chứng minh đó vẫn đúng, với $\sigma(\mathcal{F}_1 \cup \cdots \cup \mathcal{F}_n)$ đóng vai trò $\mathcal{G}_n$.
 :::
 
+::: lean thm:indep-kolmogorov-01
+:::
+
 ::: proposition prop:indep-tail-constant (Các biến đuôi là hằng số)
 Cho $Y$ là một biến đuôi của một dãy độc lập, nhận giá trị trong $[-\infty, \infty]$. Khi đó có một hằng số $c \in [-\infty, \infty]$ với $Y = c$ hầu chắc chắn.
 :::
 
 ::: proof
 Với mỗi $y \in \mathbb{R}$, biến cố $\{Y \le y\}$ là một biến cố đuôi, nên $F(y) = \mathbb{P}(Y \le y)$ bằng $0$ hoặc $1$. Hàm $F$ không giảm. Đặt $c = \inf\{y \in \mathbb{R} : F(y) = 1\}$, với $\inf \varnothing = \infty$. Nếu $c$ hữu hạn thì $F(y) = 0$ với $y < c$ và $F(y) = 1$ với $y > c$. Do đó $\mathbb{P}(Y \le c - 1/k) = 0$ và $\mathbb{P}(Y \le c + 1/k) = 1$ với mỗi $k$, và theo tính liên tục, $\mathbb{P}(Y < c) = 0$ và $\mathbb{P}(Y \le c) = 1$. Vậy $Y = c$ hầu chắc chắn. Nếu $c = \infty$ thì $\mathbb{P}(Y \le k) = 0$ với mỗi $k$, và $Y = \infty$ hầu chắc chắn. Nếu $c = -\infty$ thì $\mathbb{P}(Y \le -k) = 1$ với mỗi $k$, và $Y = -\infty$ hầu chắc chắn.
+:::
+
+::: lean prop:indep-tail-constant
 :::
 
 Với một dãy độc lập, $\limsup_n X_n$ và $\limsup_n \frac1n (X_1 + \cdots + X_n)$ là các hằng số, có thể bằng $\pm \infty$. Với biến đuôi $\lim_n L_n / \log_2 n$ của @prop:indep-longest-run, ở những nơi giới hạn tồn tại, @prop:indep-tail-constant chỉ nói rằng nó là một hằng số, còn các bổ đề nói rằng hằng số đó bằng $1$.
