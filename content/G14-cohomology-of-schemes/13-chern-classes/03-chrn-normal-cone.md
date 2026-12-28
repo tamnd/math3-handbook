@@ -17,7 +17,7 @@ Let $\mathcal{I}$ be the ideal sheaf of a regular embedding $Z \to X$ of codimen
 ::: proof
 Let $B$ be a Noetherian local ring and $I$ an ideal with a regular sequence $f_1, \dots, f_d$ of generators. We put $I^n = B$ for $n \leq 0$ and
 $$ R = \bigoplus_{n \in \mathbb{Z}}I^n\lambda^{-n} \subseteq B[\lambda, \lambda^{-1}] . $$ {#eq:chrn-rees}
-Then $R/\lambda R = \bigoplus_{n \geq 0}I^n/I^{n+1}$. Let $A = B[\lambda, T_1, \dots, T_d]$ and $g_j = \lambda T_j - f_j$. The map $A/(g) \to R$ with $T_j \mapsto f_j\lambda^{-1}$ is onto. We show that $\lambda$ is not a zero divisor on $A/(g)$. Then $A/(g)$ lies in its localization $B[\lambda, \lambda^{-1}]$, and $A/(g) = R$. Modulo $\lambda$ this gives $(B/I)[T_1, \dots, T_d] = \bigoplus_nI^n/I^{n+1}$, where $T_j$ is the class of $f_j$. This is the claim.
+Then $R/\lambda R = \bigoplus_{n \geq 0}I^n/I^{n+1}$. Let $A = B[\lambda, T_1, \dots, T_d]$ and $g_j = \lambda T_j - f_j$. The map $A/(g) \to R$ with $T_j \mapsto f_j\lambda^{-1}$ is onto. We show that $\lambda$ is not a zero divisor on $A/(g)$. Then $A/(g)$ lies in its localization $B[\lambda, \lambda^{-1}]$, and $A/(g) = R$. Modulo $\lambda$ this gives $(B/I)[T_1, \dots, T_d] = \bigoplus_nI^n/I^{n+1}$, where $T_j$ is the class of $f_j$.
 
 It is enough to look at the localization $A_{\mathfrak{m}}$ at a prime ideal $\mathfrak{m}$ that contains $\lambda$ and all $g_j$. It contains the $f_j$. The ring $(A/\lambda A)_{\mathfrak{m}}$ is a localization of $B[T_1, \dots, T_d]$, so it is flat over $B$, and $g_j = -f_j$ in it. Hence $\lambda, g_1, \dots, g_d$ is a regular sequence in $A_{\mathfrak{m}}$. We move $\lambda$ to the end with the following fact, applied $d$ times.
 

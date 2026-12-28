@@ -54,7 +54,7 @@ On a smooth projective surface the second rule shows that $\deg([C] \cdot [D])$ 
 Let $X$ be smooth over $K$ of relative dimension $n$. Then $(\alpha \cdot \beta) \cdot \gamma = \alpha \cdot (\beta \cdot \gamma)$ for all classes on $X$. So $A_\ast(X)$ is a commutative ring.
 :::
 
-The proof has two steps. Both sides come from $\alpha \times \beta \times \gamma$ by two Gysin maps, for the diagonal of the first two factors and of the last two. And two Gysin maps commute. The solution of @exr:chrn-associative has the full proof. See also [@stacksproject2026, Tag 0FC1]. No proof in the chapter uses this theorem.
+The proof has two steps. Both sides come from $\alpha \times \beta \times \gamma$ by two Gysin maps, for the diagonal of the first two factors and of the last two. And two Gysin maps commute. The full proof is in the solution of @exr:chrn-associative.
 
 ## Bézout in all dimensions
 
@@ -69,7 +69,7 @@ By @thm:chgr-projective-space $[V] = \deg V \cdot [L_k]$. A linear subspace $L_k
 
 ## The multiplicity at a point
 
-Let $V$ and $W$ be closed subschemes of pure dimensions $k$ and $l$ in a smooth $X$, with $k + l = n$. Let $P$ be an isolated point of $V \cap W$, and $m_P$ the coefficient of $[P]$ in $\delta^![V \times W]$. 
+Let $V$ and $W$ be closed subschemes of pure dimensions $k$ and $l$ in a smooth $X$, with $k + l = n$. Let $P$ be an isolated point of $V \cap W$, and $m_P$ the coefficient of $[P]$ in $\delta^![V \times W]$.
 
 ::: proposition prop:chrn-multiplicity (Bounds for the multiplicity) {lean="none: left to a later pass"}
 We have $1 \leq m_P \leq \ell(\mathcal{O}_{V \cap W,P})$. If the local ring of $V \times W$ at $\delta(P)$ is Cohen-Macaulay, then $m_P = \ell(\mathcal{O}_{V \cap W,P})$.
@@ -86,7 +86,8 @@ This is so if $V$ and $W$ are smooth at $P$, since then $V \times W$ is regular 
 ::: example ex:chrn-planes (Two planes and a third)
 In $X = \mathbb{A}^4$ with the coordinates $x, y, z, w$ let $V$ be the union of the planes $V_1 : x = y = 0$ and $V_2 : z = w = 0$. This is the scheme of @fig:sdua-planes with the ideal $(xz, xw, yz, yw)$. Let $W$ be the plane $x = z$, $y = w$ (@fig:chrn-planes). Then $V \cap W$ has the ring $K[x, y]/(x^2, xy, y^2)$ of length $3$.
 
-The product is additive, and $W$ meets each plane $V_j$ in the reduced origin. So $m_P = 1 + 1 = 2$. If we move $W$ to $x = z + a$, $y = w + b$ with $(a, b) \neq (0, 0)$, it meets $V$ in the two points $(0, 0, -a, -b)$ and $(a, b, 0, 0)$. :::
+The product is additive, and $W$ meets each plane $V_j$ in the reduced origin. So $m_P = 1 + 1 = 2$. If we move $W$ to $x = z + a$, $y = w + b$ with $(a, b) \neq (0, 0)$, it meets $V$ in the two points $(0, 0, -a, -b)$ and $(a, b, 0, 0)$.
+:::
 
 ::: figure fig:chrn-planes {fig=g14-chrn-planes width=0.95}
 Two planes in $\mathbb{A}^4$, drawn as lines, and a third plane $W$. Left: $W$ goes through the common point, and the length is $3$. Right: after a small move there are two points of length $1$.

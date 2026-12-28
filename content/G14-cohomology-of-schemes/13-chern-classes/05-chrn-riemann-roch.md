@@ -35,14 +35,14 @@ $$ \chi(\mathcal{O}_X) = \tfrac{1}{12}\bigl(K_X^2 + c_2(X)\bigr) , \qquad \chi(D
 The second formula is @thm:rrsf-riemann-roch, and the first is Noether's formula (@thm:rrsf-noether) if $c_2(X) = e(X)$.
 :::
 
-The equation $c_2(X) = e(X)$ follows as well. Let $n = \dim X$, and let $x_1, \dots, x_n$ be the roots of $\mathcal{T}_X$. The roots of $\Omega^p_X$ are the sums $-x_{j_1} - \dots - x_{j_p}$ with $j_1 < \dots < j_p$. So $\sum_p(-1)^p\operatorname{ch}(\Omega^p_X) = \prod_j(1 - e^{-x_j})$. The product with $\operatorname{td}(\mathcal{T}_X)$ is $\prod_jx_j$. Hence
+The equation $c_2(X) = e(X)$ follows too. Let $n = \dim X$, and let $x_1, \dots, x_n$ be the roots of $\mathcal{T}_X$. The roots of $\Omega^p_X$ are the sums $-x_{j_1} - \dots - x_{j_p}$ with $j_1 < \dots < j_p$. So $\sum_p(-1)^p\operatorname{ch}(\Omega^p_X) = \prod_j(1 - e^{-x_j})$. The product with $\operatorname{td}(\mathcal{T}_X)$ is $\prod_jx_j$. Hence
 $$ \sum_{p=0}^{n}(-1)^p\chi(X, \Omega^p_X) = \int_Xc_n(\mathcal{T}_X) . $$ {#eq:chrn-euler}
 For $n = 2$ the left side is $e(X)$ by @eq:rrsf-hodge-sum.
 
 ::: example ex:chrn-hypersurfaces (Hypersurfaces)
 Let $X \subset \mathbb{P}^{n+1}$ be a smooth hypersurface of degree $d$, and $h = c_1(\mathcal{O}_X(1))$. The dual of the sequence of @thm:smo-adjunction is $0 \to \mathcal{T}_X \to \mathcal{T}_{\mathbb{P}^{n+1}}|_X \to \mathcal{O}_X(d) \to 0$. So $c(\mathcal{T}_X) = (1 + h)^{n+2}/(1 + dh)$, and $\int_Xh^n = d$.
 
-*Surfaces.* Here $c_1 = (4 - d)h$ and $c_2 = (d^2 - 4d + 6)h^2$. So $c_2(X) = d(d^2 - 4d + 6)$. This is $e(X)$ in @eq:rrsf-space-euler, which came from cohomology.
+*Surfaces.* Here $c_1 = (4 - d)h$ and $c_2 = (d^2 - 4d + 6)h^2$. So $c_2(X) = d(d^2 - 4d + 6)$. This is $e(X)$ in @eq:rrsf-space-euler.
 
 | $d$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
