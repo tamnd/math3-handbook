@@ -1,0 +1,3 @@
+# The figure a15-liet-frame has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-liet-frame: 'Một hình bát giác. Các đỉnh của nó lần lượt là điểm đặc và điểm rỗng. Theo chiều kim đồng hồ từ góc trên bên trái, chúng là <e_1>, <e_1, e_2>, <e_2>, <e_2, f_1>, <f_1>, <f_1, f_2>, <f_2>, <f_2, e_1>, trong đó các điểm được vẽ đặc và các mặt phẳng được vẽ rỗng. Cạnh trên cùng, từ <e_1> tới <e_1, e_2>, được vẽ đậm. Hai đường nét đứt nối hai đầu của cạnh này với các đỉnh đối diện.'

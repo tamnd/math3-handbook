@@ -603,6 +603,8 @@ symbols:
       - scope: G14/03-projective-space
         meaning: 'the set of the places j with a negative exponent a_j in the monomial x^a, as N(a)'
         concept: cohomology-of-projective-space
+      - scope: A15/09-classical-groups
+        meaning: 'the norm a\bar a of an element a of \mathbb{F}_{q^2}, as N(a)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -1135,6 +1137,8 @@ symbols:
         scope: D5/02-linear-codes
       - scope: N8/10-pontryagin-duality
         meaning: the annihilator of a subgroup H, the characters of the group that are 1 on H
+      - scope: A15/09-classical-groups
+        meaning: 'the subspace of the vectors that are orthogonal to a subset with respect to a form'
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -1212,6 +1216,8 @@ symbols:
         meaning: 'the closed square of the complex numbers whose real and imaginary parts have absolute value at most 1'
       - scope: N24/12-numerical-methods
         meaning: 'the total charge of a group of points'
+      - scope: A15/09-classical-groups
+        meaning: 'a nondegenerate quadratic form on a space over a finite field'
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -5853,6 +5859,8 @@ symbols:
         concept: regularizer
       - scope: A15/08-projective-special-linear
         meaning: 'the group of the invertible upper triangular matrices in \mathrm{GL}_n(q)'
+      - scope: A15/09-classical-groups
+        meaning: 'a nondegenerate alternating or Hermitian form, or the polar form of a quadratic form'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -8880,6 +8888,8 @@ symbols:
       - scope: N24/09-wiener-hopf
         meaning: 'the factors of the symbol \sigma_1 in Milne''s problem, as \tau_+ and \tau_-'
         concept: milne-problem
+      - scope: A15/09-classical-groups
+        meaning: 'the symplectic transvection that maps v to v + cB(a, v)a, as \tau_{a,c}'
   - latex: '\rho_{.}'
     meaning: the rotation of the plane about the point P by the angle \theta, as \rho_{P, \theta}
     concept: rotation-about-a-point
@@ -11626,6 +11636,8 @@ symbols:
     local:
       - scope: C7/04-flows-cuts
         meaning: 'the reverse arc of the arc a in the residual network'
+      - scope: A15/09-classical-groups
+        meaning: 'the conjugate a^q of an element a of \mathbb{F}_{q^2}'
   - latex: 'i_k'
     meaning: the random index of SGD at step k
     concept: stochastic-gradient-descent
@@ -12693,6 +12705,8 @@ symbols:
       - scope: F13/12-beyond-predicativity
         meaning: 'the accessible part of the order of the notations below \Omega'
         concept: accessible-part
+      - scope: A15/09-classical-groups
+        meaning: 'the group that the setwise stabilizer of a frame induces on the frame'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -21536,3 +21550,24 @@ symbols:
   - latex: 'm_0(n, P)'
     meaning: 'a number for which the ideal sheaf of every closed subscheme of \mathbb{P}^n with the Hilbert polynomial P is m_0(n, P)-regular'
     volume: G14
+  # A15 Finite Group Theory, Chapter 9
+  - latex: '\mathrm{Sp}_{2m}(.)'
+    meaning: 'the symplectic group, the isometry group of a nondegenerate alternating form over the field with q elements, as \mathrm{Sp}_{2m}(q)'
+    concept: finite-symplectic-group
+    volume: A15
+  - latex: '\mathrm{GU}_n(.)'
+    meaning: 'the isometry group of a nondegenerate Hermitian form over the field with q^2 elements, as \mathrm{GU}_n(q)'
+    concept: finite-unitary-group
+    volume: A15
+  - latex: '\mathrm{SU}_n(.)'
+    meaning: 'the elements of \mathrm{GU}_n(q) with determinant 1, as \mathrm{SU}_n(q)'
+    concept: finite-unitary-group
+    volume: A15
+  - latex: '\mathrm{O}_n^{\varepsilon}(.)'
+    meaning: 'the isometry group of a nondegenerate quadratic form of type \varepsilon over the field with q elements, as \mathrm{O}_n^{\varepsilon}(q)'
+    concept: finite-orthogonal-group
+    volume: A15
+  - latex: '\Omega_n^{\varepsilon}(.)'
+    meaning: 'the derived group of \mathrm{O}_n^{\varepsilon}(q), as \Omega_n^{\varepsilon}(q)'
+    concept: finite-orthogonal-group
+    volume: A15
