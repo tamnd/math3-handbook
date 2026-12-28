@@ -63,7 +63,7 @@ nên $Q \cong Q_8$. Ảnh của $F(\mathrm{GL}_2(3))$ trong $S_4$ lũy linh và 
 *Một nhóm Frobenius cấp 21.* Các ánh xạ $x \mapsto ax + b$ của $\mathbb{F}_7$ với $a \in \{1, 2, 4\}$ tạo thành một nhóm $G$. Các phép tịnh tiến là một nhóm con chuẩn tắc cấp 7. Các nhóm con ổn định của hai điểm khác nhau là hai 3-nhóm con Sylow có giao là $1$. Vậy $F(G) = O_7(G)$ là nhóm các phép tịnh tiến.
 :::
 
-Trong cả bốn ví dụ, $F(G)$ khác $1$. Điều này đúng với mọi nhóm giải được $G \ne 1$: một nhóm con chuẩn tắc tối tiểu của $G$ là một $p$-nhóm abel sơ cấp (@thm:prim-minimal-normal), và nó nằm trong $F(G)$. Với một nhóm tổng quát, $F(G) = 1$ khi và chỉ khi $G$ không có nhóm con chuẩn tắc abel nào ngoài $1$. Thật vậy, nếu $F(G) \ne 1$, thì $Z(F(G)) \ne 1$ là một nhóm con chuẩn tắc abel của $G$.
+Trong cả bốn ví dụ, $F(G)$ khác $1$. Điều này đúng với mọi nhóm giải được $G \ne 1$: một nhóm con chuẩn tắc tối tiểu của $G$ là một $p$-nhóm abel sơ cấp (@thm:prim-minimal-normal), và nó nằm trong $F(G)$. Với một nhóm bất kỳ, $F(G) = 1$ khi và chỉ khi $G$ không có nhóm con chuẩn tắc abel nào ngoài $1$. Thật vậy, nếu $F(G) \ne 1$, thì $Z(F(G)) \ne 1$ là một nhóm con chuẩn tắc abel của $G$.
 
 ## Tác động lên các nhân tử chính
 

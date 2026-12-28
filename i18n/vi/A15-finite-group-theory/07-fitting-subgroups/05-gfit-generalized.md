@@ -20,7 +20,7 @@ Nó là một nhóm con đặc trưng của $G$. Nếu $G$ giải được, nó 
 Cho $G$ là một nhóm hữu hạn. Khi đó $C_G(F^*(G)) \le F^*(G)$.
 :::
 
-Chứng minh đi theo chứng minh cho các nhóm giải được ở @thm:gfit-solvable. Ở đó, một nhóm con chuẩn tắc tối tiểu $M/Z$ là abel và cho một mâu thuẫn. Bây giờ nó cũng có thể là một tích của các nhóm đơn không abel. Khi đó nó tạo ra một thành phần ở sai chỗ.
+Chứng minh đi theo chứng minh cho các nhóm giải được ở @thm:gfit-solvable. Ở đó, một nhóm con chuẩn tắc tối tiểu $M/Z$ là abel và cho một mâu thuẫn. Bây giờ nó cũng có thể là một tích của các nhóm đơn không abel. Khi đó nó tạo ra một thành phần nằm không đúng chỗ.
 
 ::: proof
 Cho $F = F(G)$, $C = C_G(F^*(G))$ và $Z = C \cap F^*(G)$. Tất cả đều là các nhóm con chuẩn tắc của $G$. Nhóm $C$ tâm hóa $Z \le F^*(G)$, nên $Z \le Z(C)$. Giả sử $C \ne Z$. Khi đó $C/Z$ chứa một nhóm con chuẩn tắc tối tiểu $M/Z$ của $G/Z$.
@@ -46,7 +46,7 @@ Cùng với @eq:gfit-bound, điều này trả lời câu hỏi của Mục 7.1.
 Các nhóm con $E = E(G)$ và $F = F(G)$ có giao là $Z(E)$ và sinh ra $F^* = F^*(G)$. Tâm hóa tử của $F^*$ là $Z(F)$, nằm trong $F$. Các con số là các cấp đối với nhóm $A_5 \times S_4$.
 :::
 
-Dễ gọi tên tâm hóa tử trong định lý. Một phần tử của $F^*(G)$ tâm hóa $F^*(G)$ thì nằm trong tâm của $F^*(G)$. Tâm của $F^*(G)$ là một nhóm con chuẩn tắc abel của $G$, nên nó nằm trong $F(G)$ và trong $Z(F(G))$. Theo chiều ngược lại, $Z(F(G))$ giao hoán với $E(G)$ và với $F(G)$. Vậy
+Ta dễ dàng chỉ ra tâm hóa tử trong định lý. Một phần tử của $F^*(G)$ tâm hóa $F^*(G)$ thì nằm trong tâm của $F^*(G)$. Tâm của $F^*(G)$ là một nhóm con chuẩn tắc abel của $G$, nên nó nằm trong $F(G)$ và trong $Z(F(G))$. Theo chiều ngược lại, $Z(F(G))$ giao hoán với $E(G)$ và với $F(G)$. Vậy
 $$
 C_G(F^*(G)) = Z(F(G)) .
 $$ {#eq:gfit-star-center}
@@ -86,7 +86,7 @@ Cho $I$ là giao của các nhóm $H \cdot C_G(H/K)$ trong @eq:gfit-inner, lấy
 
 *Bước 2: $I = E \cdot C_I(E)$.* Cho $g \in I$. Nhóm $E/Z(E)$ là một tích trực tiếp của các nhóm đơn không abel $T_1, \dots, T_n$, và $G$ hoán vị chúng. Với mỗi quỹ đạo của $G$ trên tập này, cho $H_j/Z(E)$ là tích của các $T_i$ trong quỹ đạo đó. Một nhóm con chuẩn tắc của $H_j/Z(E)$ là tích của một số nhóm $T_i$, theo lập luận sau. Nếu nó chứa một phần tử $m$ có thành phần $m_i \ne 1$ trong $T_i$, thì nó chứa $[m, t] = [m_i, t]$ với mọi $t \in T_i$. Một số hoán tử này khác $1$, vì $Z(T_i) = 1$. Vậy giao của nó với nhóm đơn $T_i$ khác $1$, và nó chứa $T_i$. Nếu nhóm con này cũng chuẩn tắc trong $G/Z(E)$, thì nó chứa cả quỹ đạo. Vậy $H_j/Z(E)$ là một nhân tử chính của $G$.
 
-Theo giả thiết, $g$ tác động lên $H_j/Z(E)$ giống như một phần tử $h_j \in H_j$ nào đó. Cho $e$ là tích của các $h_j$ lấy theo mọi quỹ đạo. Vì $H_i/Z(E)$ và $H_j/Z(E)$ giao hoán với nhau với $i \ne j$, phần tử $e \in E$ tác động lên cả $E/Z(E)$ giống như $g$. Vậy $c = e^{-1}g$ tâm hóa $E/Z(E)$. Khi đó $x \mapsto cxc^{-1}x^{-1}$ biến $E$ vào $Z(E)$. Ánh xạ này là một đồng cấu, vì các giá trị của nó nằm trong tâm:
+Theo giả thiết, $g$ tác động lên $H_j/Z(E)$ giống như một phần tử $h_j \in H_j$ nào đó. Cho $e$ là tích của các $h_j$ lấy theo mọi quỹ đạo. Vì $H_i/Z(E)$ và $H_j/Z(E)$ giao hoán với nhau khi $i \ne j$, phần tử $e \in E$ tác động lên cả $E/Z(E)$ giống như $g$. Vậy $c = e^{-1}g$ tâm hóa $E/Z(E)$. Khi đó $x \mapsto cxc^{-1}x^{-1}$ biến $E$ vào $Z(E)$. Ánh xạ này là một đồng cấu, vì các giá trị của nó nằm trong tâm:
 $$
 cxyc^{-1}(xy)^{-1} = cxc^{-1} \cdot (cyc^{-1}y^{-1}) \cdot x^{-1} = cxc^{-1}x^{-1} \cdot cyc^{-1}y^{-1} .
 $$ {#eq:gfit-central-map}
@@ -107,7 +107,7 @@ Bây giờ $D \cap A$ nằm trong tâm của $D$, và $D/(D \cap A) \cong H/A$ l
 *Kết luận.* Nhóm con chuẩn tắc lũy linh $C$ nằm trong $F$. Theo Bước 2, ta được $I = EC \le EF = F^*(G)$.
 :::
 
-Với một nhóm giải được, mọi nhân tử chính đều abel, và định lý nói cùng một điều như @thm:gfit-chief. Ảnh của $F^*(G)$ trong $G/N$ luôn nằm trong $F^*(G/N)$, vì mỗi nhân tử chính của $G/N$ là một nhân tử chính của $G$.
+Với một nhóm giải được, mọi nhân tử chính đều abel, và định lý nói cùng một điều với @thm:gfit-chief. Ảnh của $F^*(G)$ trong $G/N$ luôn nằm trong $F^*(G/N)$, vì mỗi nhân tử chính của $G/N$ là một nhân tử chính của $G$.
 
 ::: check chk:gfit-generalized
 1. Tìm $F^*(S_5 \times S_3)$ và cấp của nó.

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hai nhóm cấp 1440 là $A_5 \times S_4$ và $\operatorname{Aut}(A_6)$. Trong nhóm thứ nhất, một nhóm giải được và một nhóm đơn nằm cạnh nhau. Nhóm thứ hai không có nhóm con chuẩn tắc giải được nào ngoài $1$. Với một nhóm tổng quát, trước hết ta bỏ đi phần giải được ở dưới cùng. Phần còn lại có một hình dạng rõ ràng.
+Hai nhóm cấp 1440 là $A_5 \times S_4$ và $\operatorname{Aut}(A_6)$. Trong nhóm thứ nhất, một nhóm giải được và một nhóm đơn nằm cạnh nhau. Nhóm thứ hai không có nhóm con chuẩn tắc giải được nào ngoài $1$. Với một nhóm bất kỳ, trước hết ta bỏ đi phần giải được ở dưới cùng. Phần còn lại có một hình dạng rõ ràng.
 
 ## Nhóm con chuẩn tắc giải được lớn nhất
 
@@ -38,7 +38,7 @@ Nhóm $\bar{G}$ hoán vị các thành phần của nó, và $K/R$ là hạt nh�
 $$
 K/R \to \operatorname{Aut}(T_1) \times \dots \times \operatorname{Aut}(T_k) .
 $$ {#eq:gfit-kernel-action}
-Nó là đơn ánh theo phần 2, và nó biến $S/R$ thành cả $\operatorname{Inn}(T_1) \times \dots \times \operatorname{Inn}(T_k)$. Ta lấy thương theo các nhóm này và được phần 3. Trong phần 4, nhóm $K/S$ đẳng cấu với một nhóm con của một tích trực tiếp các nhóm giải được, nên nó giải được.
+Nó là đơn ánh theo phần 2, và nó biến $S/R$ thành toàn bộ $\operatorname{Inn}(T_1) \times \dots \times \operatorname{Inn}(T_k)$. Ta lấy thương theo các nhóm này và được phần 3. Trong phần 4, nhóm $K/S$ đẳng cấu với một nhóm con của một tích trực tiếp các nhóm giải được, nên nó giải được.
 :::
 
 Các phần từ 1 đến 3 không phụ thuộc vào sự phân loại các nhóm đơn hữu hạn. Chỉ phần 4 dùng giả thuyết Schreier, và ở đó nó là một giả thiết. Vậy mỗi nhóm hữu hạn có một dãy các nhóm con chuẩn tắc, xem @fig:gfit-radical:
@@ -54,7 +54,7 @@ Bốn lớp của một nhóm hữu hạn. Các con số ở bên phải là c�
 ::: example ex:gfit-radical (Nhóm $\mathrm{GL}_2(5)$)
 Cho $G = \mathrm{GL}_2(5)$, một nhóm cấp 480, và cho $C$ là nhóm gồm bốn ma trận vô hướng. Khi đó $C \le R(G)$. Ảnh $\bar{G} = G/C$ có cấp 120, và nó chứa ảnh $\bar{S} \cong A_5$ của $\mathrm{SL}_2(5)$.
 
-Cho $\bar{N}$ là một nhóm con chuẩn tắc giải được của $\bar{G}$. Giao của nó với nhóm đơn $\bar{S}$ là $1$, nên nó giao hoán với $\bar{S}$. Cho $g \in G$ là một ma trận có ảnh nằm trong $\bar{N}$, và cho $h = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ hoặc $h$ là ma trận chuyển vị của ma trận này. Khi đó $ghg^{-1} = \lambda h$ với $\lambda \in \mathbb{F}_5^\times$. Các vết cho $2 = 2\lambda$, nên $\lambda = 1$. Vậy $g$ giao hoán với hai ma trận này, và nó là một ma trận vô hướng. Do đó $\bar{N} = 1$.
+Cho $\bar{N}$ là một nhóm con chuẩn tắc giải được của $\bar{G}$. Giao của nó với nhóm đơn $\bar{S}$ là $1$, nên nó giao hoán với $\bar{S}$. Cho $g \in G$ là một ma trận có ảnh nằm trong $\bar{N}$, và cho $h = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ hoặc $h$ là ma trận chuyển vị của ma trận này. Khi đó $ghg^{-1} = \lambda h$ với $\lambda \in \mathbb{F}_5^\times$. So sánh các vết, ta được $2 = 2\lambda$, nên $\lambda = 1$. Vậy $g$ giao hoán với hai ma trận này, và nó là một ma trận vô hướng. Do đó $\bar{N} = 1$.
 
 Vậy $R(G) = C$ có cấp 4, và $S/R \cong A_5$ với $k = 1$. Lớp cuối cùng $K/S = G/S$ có cấp $480/(4 \cdot 60) = 2$.
 :::
@@ -62,7 +62,7 @@ Vậy $R(G) = C$ có cấp 4, và $S/R \cong A_5$ với $k = 1$. Lớp cuối c�
 Trong $W = \mathrm{GL}_2(5) \wr \mathbb{Z}/2$, ta thấy được cả bốn lớp. Căn giải được là $C \times C$ có cấp 16. Thương $S/R \cong A_5 \times A_5$ có cấp 3600, và $K$ là nhóm cơ sở, nên $K/S$ có cấp $2 \cdot 2 = 4$. Phần tử đổi chỗ hai tọa độ cho $|G/K| = 2$. Thật vậy, $16 \cdot 3600 \cdot 4 \cdot 2 = 460800 = 480^2 \cdot 2$.
 
 ::: pitfall pit:gfit-radical (Căn giải được không phải là một nhân tử trực tiếp)
-Trong $A_5 \times S_4$, căn giải được có một phần bù là nhóm con chuẩn tắc. Nói chung, không có điều gì như thế là đúng. Trong $\mathrm{SL}_2(5)$, căn giải được $\{\pm I\}$ không có phần bù nào cả, vì $-I$ là phần tử cấp 2 duy nhất. Thật vậy, một ma trận $g$ với $g^2 = I$ chéo hóa được với các giá trị riêng $\pm 1$, và $\det g = 1$ chỉ để lại $\pm I$. Vậy ta biết $R$ và $G/R$, nhưng ta không biết chúng được dán lại với nhau như thế nào.
+Trong $A_5 \times S_4$, căn giải được có một phần bù là nhóm con chuẩn tắc. Nói chung, không có điều gì tương tự như vậy. Trong $\mathrm{SL}_2(5)$, căn giải được $\{\pm I\}$ không có phần bù nào cả, vì $-I$ là phần tử cấp 2 duy nhất. Thật vậy, một ma trận $g$ với $g^2 = I$ chéo hóa được với các giá trị riêng $\pm 1$, và $\det g = 1$ chỉ để lại $\pm I$. Vậy ta biết $R$ và $G/R$, nhưng ta không biết chúng được dán lại với nhau như thế nào.
 :::
 
 ::: check chk:gfit-radical

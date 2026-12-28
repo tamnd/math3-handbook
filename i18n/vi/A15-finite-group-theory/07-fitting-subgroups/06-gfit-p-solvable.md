@@ -22,7 +22,7 @@ các nhóm con chuẩn tắc của $G$ sao cho mỗi thương $G_i/G_{i-1}$ là 
 
 Mọi nhóm giải được đều $p$-giải được với mỗi $p$: lấy một dãy chính. Nhóm $A_5 \times \mathbb{Z}/7$ là $7$-giải được và không giải được. Nhóm $S_5$ không $2$-giải được, vì $A_5$ sẽ phải là một bước. Nếu ta lấy giao của dãy với một nhóm con, hoặc lấy ảnh của dãy trong một nhóm thương, thì các bước vẫn là các $p$-nhóm hoặc các $p'$-nhóm. Vậy các nhóm con và các thương của các nhóm $p$-giải được là $p$-giải được. Với một nhóm con $H$, ta lấy giao với $H$, và $H \cap G_i$ chuẩn tắc trong $H$.
 
-Cho $N$ là một nhóm con chuẩn tắc tối tiểu của một nhóm $p$-giải được $G$. Cho $i$ là chỉ số dưới nhỏ nhất với $N \cap G_i \ne 1$. Khi đó $N \cap G_i = N$ và $N \cap G_{i-1} = 1$, nên $N$ nhúng vào $G_i/G_{i-1}$. Vậy
+Cho $N$ là một nhóm con chuẩn tắc tối tiểu của một nhóm $p$-giải được $G$. Cho $i$ là số nhỏ nhất với $N \cap G_i \ne 1$. Khi đó $N \cap G_i = N$ và $N \cap G_{i-1} = 1$, nên $N$ nhúng vào $G_i/G_{i-1}$. Vậy
 $$
 \text{một nhóm con chuẩn tắc tối tiểu của một nhóm } p\text{-giải được là một } p\text{-nhóm hoặc một } p'\text{-nhóm.}
 $$ {#eq:gfit-p-minimal}
@@ -77,7 +77,7 @@ Cho một $p'$-nhóm $A$ tác động lên một $p$-nhóm $P$. Để thấy r�
 Cho $P$ là một $p$-nhóm hữu hạn và cho nhóm $A \times B$ tác động lên $P$ bằng các tự đẳng cấu, trong đó $A$ là một $p'$-nhóm và $B$ là một $p$-nhóm. Nếu $A$ tác động như phép đồng nhất lên $C_P(B)$, thì $A$ tác động như phép đồng nhất lên $P$.
 :::
 
-Chứng minh so sánh hai nhóm con của $P$: hoán tử $[P, A]$, nhóm con đo tác động của $A$, và $[P, B]$. Nếu một trong hai nhỏ hơn $P$, ta có thể dùng quy nạp trong nhóm con đó.
+Chứng minh so sánh hai nhóm con của $P$: hoán tử $[P, A]$ (nhóm con này đo tác động của $A$) và $[P, B]$. Nếu một trong hai nhỏ hơn $P$, ta có thể dùng quy nạp trong nhóm con đó.
 
 ::: proof
 Ta tính trong tích nửa trực tiếp $P \rtimes (A \times B)$ và quy nạp theo $|P|$. Với $P = 1$ thì không có gì phải chứng minh. Nếu một nhóm con $R$ của $P$ bất biến dưới $A$ và $B$, thì $C_R(B) \le C_P(B)$. Vậy $A$ tác động như phép đồng nhất lên $C_R(B)$, và bổ đề đúng với $R$ theo giả thiết quy nạp nếu $R < P$.

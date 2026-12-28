@@ -96,7 +96,7 @@ Ta sẽ chứng minh $K \subseteq O_p(G)$. Nếu điều này đúng với mọi
 
 Giả sử điều này sai. Trong mọi cặp $p$-nhóm con Sylow $P$, $Q$ với $P \cap K \ne Q \cap K$, ta chọn một cặp sao cho tập $D = P \cap Q \cap K$ lớn nhất có thể. Các nhóm $P$ và $Q$ liên hợp với nhau và $K$ là một lớp liên hợp, nên $P \cap K$ và $Q \cap K$ có cùng cỡ. Vì chúng khác nhau, $D$ là một tập con thực sự của cả hai. Cho $A = \langle D \rangle$. Nếu $D$ rỗng, thì $A = 1$. Vì $A \le P \cap Q$, ta có $A \cap K = D$.
 
-*Bước 3: một phần tử $u \in (P \cap K) \setminus D$ chuẩn hóa $A$.* Nhóm con $A$ của $p$-nhóm $P$ á chuẩn tắc, nên có một chuỗi $A = A_0 \trianglelefteq A_1 \trianglelefteq \dots \trianglelefteq A_m = P$. Ta có $A_0 \cap K = D$ và $A_m \cap K \ne D$. Cho $i \ge 1$ là chỉ số dưới nhỏ nhất với $A_i \cap K \ne D$, và lấy $u \in A_i \cap K$ nằm ngoài $D$. Phần tử $u$ chuẩn hóa $A_{i-1}$. Phép liên hợp bởi $u$ biến $K$ thành chính nó, nên $u$ chuẩn hóa tập $A_{i-1} \cap K = D$. Vậy nó chuẩn hóa $A = \langle D \rangle$.
+*Bước 3: một phần tử $u \in (P \cap K) \setminus D$ chuẩn hóa $A$.* Nhóm con $A$ của $p$-nhóm $P$ á chuẩn tắc, nên có một chuỗi $A = A_0 \trianglelefteq A_1 \trianglelefteq \dots \trianglelefteq A_m = P$. Ta có $A_0 \cap K = D$ và $A_m \cap K \ne D$. Cho $i \ge 1$ là số nhỏ nhất với $A_i \cap K \ne D$, và lấy $u \in A_i \cap K$ nằm ngoài $D$. Phần tử $u$ chuẩn hóa $A_{i-1}$. Phép liên hợp bởi $u$ biến $K$ thành chính nó, nên $u$ chuẩn hóa tập $A_{i-1} \cap K = D$. Vậy nó chuẩn hóa $A = \langle D \rangle$.
 
 Tương tự, có $v \in (Q \cap K) \setminus D$ chuẩn hóa $A$.
 

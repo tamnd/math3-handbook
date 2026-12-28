@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nhóm $S_5$ cần nhóm đơn $A_5$, và nhóm $\mathrm{SL}_2(5) \cdot \langle 2I \rangle$ cấp 240 cần $\mathrm{SL}_2(5)$. Nhóm $\mathrm{SL}_2(5)$ không đơn, nhưng nó gần với $A_5$. Bây giờ ta định nghĩa lớp nhóm này, tìm các nhóm thuộc lớp này trong số các nhóm con á chuẩn tắc của $G$, và chứng minh rằng chúng không thể làm nhiễu lẫn nhau.
+Nhóm $S_5$ cần nhóm đơn $A_5$, và nhóm $\mathrm{SL}_2(5) \cdot \langle 2I \rangle$ cấp 240 cần $\mathrm{SL}_2(5)$. Nhóm $\mathrm{SL}_2(5)$ không đơn, nhưng nó gần với $A_5$. Bây giờ ta định nghĩa lớp nhóm này, tìm các nhóm thuộc lớp này trong số các nhóm con á chuẩn tắc của $G$, và chứng minh rằng chúng không thể gây nhiễu cho nhau.
 
 ## Các nhóm tựa đơn
 
@@ -63,7 +63,7 @@ Cho $G$ là một nhóm hữu hạn.
 3. Cho $K_1, \dots, K_n$ là tất cả các thành phần của $G$ và $E = \langle K_1, \dots, K_n \rangle$. Khi đó $E = K_1K_2 \cdots K_n$ là một nhóm con chuẩn tắc hoàn hảo của $G$, và $Z(E) = Z(K_1) \cdots Z(K_n)$. Thương $E/Z(E)$ là tích trực tiếp của các nhóm đơn không abel $K_iZ(E)/Z(E) \cong K_i/Z(K_i)$.
 :::
 
-Phần 1 là một phép quy nạp theo $|G|$, với các nhóm con chuẩn tắc thực sự $N$ và $M$ chứa $K$ và $U$ tương ứng. Trong trường hợp cuối, bổ đề ba nhóm con giúp ta, vì $K$ hoàn hảo.
+Phần 1 là một phép quy nạp theo $|G|$, với các nhóm con chuẩn tắc thực sự $N$ và $M$ lần lượt chứa $K$ và $U$. Trong trường hợp cuối, bổ đề ba nhóm con giúp ta, vì $K$ hoàn hảo.
 
 ::: proof
 *Phần 1.* Ta quy nạp theo $|G|$ và giả sử $K \not\le U$. Khi đó $U \ne G$.

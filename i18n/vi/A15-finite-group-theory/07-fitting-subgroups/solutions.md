@@ -120,7 +120,7 @@ Vậy $E(W) = B$. Nhóm $F(W)$ giao hoán với $E(W)$ theo @eq:gfit-ef, nên $F
 ::: solution exr:gfit-solvable-core
 Một nhóm giải được là $p$-giải được. Nếu $O_{p'}(G) = 1$, thì phần 1 của @thm:gfit-hall-higman cho $C_G(O_p(G)) \le O_p(G)$.
 
-Ngược lại, cho $C_G(O_p(G)) \le O_p(G)$. Các nhóm con chuẩn tắc $O_{p'}(G)$ và $O_p(G)$ có cấp nguyên tố cùng nhau, nên chúng giao nhau tại $1$ và giao hoán với nhau (@lem:sdp-commute). Do đó $O_{p'}(G) \le C_G(O_p(G)) \le O_p(G)$, và $O_{p'}(G) = 1$.
+Ngược lại, cho $C_G(O_p(G)) \le O_p(G)$. Các nhóm con chuẩn tắc $O_{p'}(G)$ và $O_p(G)$ có cấp nguyên tố cùng nhau, nên chúng có giao là $1$ và giao hoán với nhau (@lem:sdp-commute). Do đó $O_{p'}(G) \le C_G(O_p(G)) \le O_p(G)$, và $O_{p'}(G) = 1$.
 
 Lập luận thứ hai không dùng rằng $G$ giải được, nên chiều này đúng với mọi nhóm hữu hạn. Chiều thứ nhất sai với $G = A_5$ và $p = 2$: cả $O_2(G)$ và $O_{2'}(G)$ đều là $1$, nhưng $C_G(1) = G$.
 :::
@@ -149,7 +149,7 @@ Với $G = S_3$ và $H = \langle (1\ 2) \rangle$, ta có $F(H) = H$, nhưng $H \
    | $(3)$ | 3 | 40 | $(3, 2)$ | 6 | 120 |
    | $(3, 3)$ | 3 | 40 | | | |
 
-   Một tự đẳng cấu giữ nguyên cấp của một phần tử và cỡ của một lớp. Vậy chỉ có thể đổi chỗ $(2)$ và $(2, 2, 2)$, $(3)$ và $(3, 3)$, $(4)$ và $(4, 2)$, $(6)$ và $(3, 2)$. Nhưng $\varphi$ biến nhóm con duy nhất $A_6$ có chỉ số 2 thành chính nó, nên nó giữ nguyên dấu. Các 4-chu trình là lẻ, còn các phần tử kiểu $(4, 2)$ là chẵn. Vậy còn lại ba cặp.
+   Một tự đẳng cấu giữ nguyên cấp của một phần tử và cỡ của một lớp. Vậy chỉ có thể đổi chỗ $(2)$ với $(2, 2, 2)$, $(3)$ với $(3, 3)$, $(4)$ với $(4, 2)$, $(6)$ với $(3, 2)$. Nhưng $\varphi$ biến nhóm con duy nhất $A_6$ có chỉ số 2 thành chính nó, nên nó giữ nguyên dấu. Các 4-chu trình là lẻ, còn các phần tử kiểu $(4, 2)$ là chẵn. Vậy còn lại ba cặp.
 2. Theo @thm:gfit-s6, hai lớp của cặp thứ nhất được đổi chỗ.
 
    Giả sử $\varphi$ biến các 3-chu trình thành các 3-chu trình. Theo phần 2 của @lem:gfit-transpositions, có một $g \in S_6$ sao cho $\varphi(x) = gxg^{-1}$ với mọi $x \in A_6$. Cho $\psi(s) = g^{-1}\varphi(s)g$, nên $\psi$ là phép đồng nhất trên $A_6$. Với $s \in S_6$ và $x \in A_6$, ta được $\psi(s)x\psi(s)^{-1} = \psi(sxs^{-1}) = sxs^{-1}$. Vậy $s^{-1}\psi(s)$ tâm hóa $A_6$, và nó là $1$. Do đó $\varphi$ là phép liên hợp bởi $g$, nhưng $\varphi$ không phải là tự đẳng cấu trong. Vậy hai lớp của cặp thứ hai được đổi chỗ.

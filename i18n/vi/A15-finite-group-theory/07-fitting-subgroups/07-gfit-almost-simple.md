@@ -27,7 +27,7 @@ Một nhóm hữu hạn $G$ là hầu đơn khi và chỉ khi $F^*(G)$ là một
 :::
 
 ::: proof
-Cho $S = F^*(G)$ là đơn và không abel. Theo @thm:gfit-bender, tâm hóa tử $C_G(S)$ nằm trong $S$, nên nó là $Z(S) = 1$. Theo @eq:gfit-action, phép liên hợp nhúng $G$ vào $\operatorname{Aut}(S)$, và nó biến $S$ thành cả $\operatorname{Inn}(S)$. Vậy $G$ là hầu đơn với $T = S$.
+Cho $S = F^*(G)$ là đơn và không abel. Theo @thm:gfit-bender, tâm hóa tử $C_G(S)$ nằm trong $S$, nên nó là $Z(S) = 1$. Theo @eq:gfit-action, phép liên hợp nhúng $G$ vào $\operatorname{Aut}(S)$, và nó biến $S$ thành toàn bộ $\operatorname{Inn}(S)$. Vậy $G$ là hầu đơn với $T = S$.
 
 Ngược lại, cho $I \le G \le \operatorname{Aut}(T)$ với $I = \operatorname{Inn}(T) \cong T$. Nếu $\alpha$ giao hoán với mọi $c_t$, thì $c_{\alpha(t)} = c_t$ theo @eq:gfit-inner-conjugate. Vì $Z(T) = 1$, điều này có nghĩa là $\alpha(t) = t$ với mọi $t$. Vậy $C_G(I) = 1$. Nhóm $I$ chuẩn tắc và đơn, nên nó là một thành phần của $G$. Các thành phần khác và $F(G)$ giao hoán với $I$ theo @thm:gfit-layer và @eq:gfit-ef. Vậy chúng là $1$, và $F^*(G) = I$.
 :::
@@ -52,7 +52,7 @@ Không có nhóm nào khác. Cho $M$ là một nhóm con chuẩn tắc tối ti�
 
 Bây giờ cho $\alpha \in \operatorname{Aut}(T^k)$. Nó hoán vị các nhóm con chuẩn tắc tối tiểu, nên $\alpha(T_i) = T_{\sigma(i)}$ với một $\sigma \in S_k$ nào đó. Cho $\pi_\sigma$ là tự đẳng cấu chuyển phần tử ở vị trí $i$ đến vị trí $\sigma(i)$, như trong @eq:sdp-shuffle. Khi đó $\pi_\sigma^{-1}\alpha$ biến mỗi $T_i$ thành chính nó. Vậy nó tác động bằng một $\alpha_i \in \operatorname{Aut}(T)$ nào đó trong tọa độ $i$. Nó nằm trong nhóm con $\operatorname{Aut}(T)^k$ của $\operatorname{Aut}(T^k)$.
 
-Do đó $\operatorname{Aut}(T^k)$ là tích của $\operatorname{Aut}(T)^k$ và nhóm gồm mọi $\pi_\sigma$. Hai nhóm này giao nhau tại $1$. Phép liên hợp bởi $\pi_\sigma$ di chuyển các phần tử của bộ $(\alpha_1, \dots, \alpha_k)$ theo $\sigma$. Vậy nhóm này là tích vòng hoa của @def:sdp-wreath.
+Do đó $\operatorname{Aut}(T^k)$ là tích của $\operatorname{Aut}(T)^k$ và nhóm gồm mọi $\pi_\sigma$. Hai nhóm này có giao là $1$. Phép liên hợp bởi $\pi_\sigma$ di chuyển các phần tử của bộ $(\alpha_1, \dots, \alpha_k)$ theo $\sigma$. Vậy nhóm này là tích vòng hoa của @def:sdp-wreath.
 
 Các tự đẳng cấu trong của $T^k$ tạo thành nhóm con chuẩn tắc $\operatorname{Inn}(T)^k$ của $\operatorname{Aut}(T)^k$. Ta lấy thương theo nó và được $\operatorname{Out}(T)^k$, với $S_k$ tác động lên các tọa độ.
 :::

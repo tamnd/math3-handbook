@@ -82,7 +82,7 @@ Sai khác phép liên hợp trong $S_6$, có 16 nhóm con bắc cầu của $S_6
 :::
 
 ::: exercise exr:gfit-lean {level=2 lean=true}
-Cho $G$ là một nhóm cấp 36 với một nhóm con chuẩn tắc $M$ cấp 4 và một nhóm con chuẩn tắc $N$ cấp 9.
+Cho $G$ là một nhóm cấp 36 có một nhóm con chuẩn tắc $M$ cấp 4 và một nhóm con chuẩn tắc $N$ cấp 9.
 
 1. Chứng minh rằng $G$ lũy linh.
 2. Chứng minh điều này trong Lean với Mathlib. Các nhóm $M$ và $N$ lũy linh vì chúng là các $p$-nhóm, và $M \times N \to G$, $(m, n) \mapsto mn$, là một đồng cấu toàn ánh.

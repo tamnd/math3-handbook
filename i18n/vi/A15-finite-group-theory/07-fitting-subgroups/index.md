@@ -25,7 +25,7 @@ Học xong chương này, bạn có thể:
 - tìm các thành phần của một nhóm, và các nhóm $E(G)$ và $F^*(G)$;
 - dùng bổ đề Hall-Higman trong một nhóm $p$-giải được;
 - chứng minh rằng $S_6$ có một tự đẳng cấu không phải là tự đẳng cấu trong, và giải thích vì sao không có $S_n$ nào khác có một tự đẳng cấu như thế;
-- mô tả một nhóm hữu hạn bằng căn của nó, các nhóm đơn nằm trên căn và các hoán vị của những nhóm đơn này.
+- mô tả một nhóm hữu hạn bằng căn giải được của nó, các nhóm đơn nằm trên căn này và các hoán vị của những nhóm đơn này.
 
 ## Kiến thức cần có
 
