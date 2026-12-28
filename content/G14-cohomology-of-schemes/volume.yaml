@@ -8,3 +8,4 @@ lean_lib: G14
 chapters:
   - 01-sheaf-cohomology
   - 02-cech-cohomology
+  - 03-projective-space

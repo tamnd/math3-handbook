@@ -1,7 +1,7 @@
 ---
 title: "Giá trị chính"
 source: content/N24-integral-equations/06-cauchy-plemelj/03-plem-principal-value.md
-source_hash: "1e8af7d4"
+source_hash: "0ad22b61"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ trong đó tích phân hội tụ tuyệt đối. Với phần bỏ ra như tron
 
 ::: proof
 *Phần 1.* Đặt $b_\rho(u) = \frac{\gamma'(s + u)}{\gamma(s + u) - z_\rho(s)} - \frac{1}{u - i\rho}$. Theo @lem:plem-comparison, $|b_\rho(u)| \le M$. Với $0 < |\rho| \le \rho_0$, chỉ số đối với $z_\rho(s)$ là
-$$ n(\Gamma, z_\rho(s)) = \frac{1}{2\pi i} \int_{-\pi}^\pi \frac{du}{u - i\rho} + \frac{1}{2\pi i} \int_{-\pi}^\pi b_\rho(u) \, du , \qquad \int_{-\pi}^\pi \frac{du}{u - i\rho} = \int_{-\pi}^\pi \frac{u + i\rho}{u^2 + \rho^2} \, du = 2i \arctan \frac{\pi}{\rho} . $$ {#eq:plem-index-line}
+$$ \begin{aligned} & n(\Gamma, z_\rho(s)) = \frac{1}{2\pi i} \int_{-\pi}^\pi \frac{du}{u - i\rho} + \frac{1}{2\pi i} \int_{-\pi}^\pi b_\rho(u) \, du , \\ & \int_{-\pi}^\pi \frac{du}{u - i\rho} = \int_{-\pi}^\pi \frac{u + i\rho}{u^2 + \rho^2} \, du = 2i \arctan \frac{\pi}{\rho} . \end{aligned} $$ {#eq:plem-index-line}
 Số hạng thứ nhất tiến tới $\frac12$ khi $\rho \to 0+$ và tiến tới $-\frac12$ khi $\rho \to 0-$. Với $u \ne 0$, ta có $b_\rho(u) \to b_0(u)$, nên theo @thm:mct-dominated, trong cả hai trường hợp, số hạng thứ hai tiến tới cùng một số $\beta = \frac{1}{2\pi i} \int_{-\pi}^\pi b_0(u) \, du$. Theo @thm:cint-index-integer, chỉ số là hằng số trên $D$, và bằng 0 trên miền ngoài. Với $\rho < 0$, các điểm thuộc miền ngoài, nên $-\frac12 + \beta = 0$. Do đó $\beta = \frac12$, và với $\rho > 0$, ta được chỉ số $\frac12 + \beta = 1$ trên $D$.
 
 *Phần 2.* Khi bỏ đi các tham số nằm giữa $s - a$ và $s + b$, tích phân là

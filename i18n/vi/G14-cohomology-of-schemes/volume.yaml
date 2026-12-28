@@ -8,7 +8,8 @@ lean_lib: G14
 chapters:
   - 01-sheaf-cohomology
   - 02-cech-cohomology
+  - 03-projective-space
 source: content/G14-cohomology-of-schemes/volume.yaml
-source_hash: "15cb5ffd"
+source_hash: "281659e5"
 translator: agent
 reviewed_by: ""

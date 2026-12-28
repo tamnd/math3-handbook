@@ -1,0 +1,3 @@
+# The alt text of figs/F13/f13-pdic-bad-sequence.py in Vietnamese.
+alt:
+  f13-pdic-bad-sequence: "Hai hàng. Hàng trên có các điểm từ q 0 đến q 6 và dấu ba chấm. Hàng dưới có năm điểm và dấu ba chấm: điểm đầu tiên là p 0, các điểm tiếp theo là p j, p j cộng 1, p j cộng 2 và p j cộng 3. Một đường đứt nét nối mỗi điểm ở hàng dưới với phần tử của hàng trên mà nó là một phần: p 0 với q 4, p j với q 2, p j cộng 1 với q 3, p j cộng 2 với q 5, p j cộng 3 với q 6. Một con đường màu, nét dày, đi từ q 0 đến q 1, rồi đi xuống p j, và đi tiếp sang phải dọc theo hàng dưới. Các điểm từ q 2 đến q 6 và điểm p 0 không nằm trên con đường này."

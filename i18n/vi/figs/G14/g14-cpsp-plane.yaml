@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-cpsp-plane.py in Vietnamese.
+alt:
+  g14-cpsp-plane: "Một parabol trên m với m từ -6 đến 3, có trục tại m = -3/2. Các điểm đặc tại m = 0, 1, 2, 3 có độ cao 1, 3, 6, 10. Các điểm rỗng tại m = -3, -4, -5, -6 có cùng các độ cao đó. Tại m = -1 và m = -2, các điểm ở độ cao 0."

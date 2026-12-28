@@ -2,7 +2,7 @@
 title: Near-fields
 ---
 
-Each of the two groups of Section 6.1 moves every ordered pair of different points to every other one by exactly one element. For $G_1$ these are the maps $x \mapsto xa + b$ of a field. What replaces the field in the case of $G_2$?
+In each of the two groups of Section 6.1, exactly one element moves a given ordered pair of different points to another given pair. For $G_1$ these are the maps $x \mapsto xa + b$ of a field. What replaces the field in the case of $G_2$?
 
 ## Almost a field
 
@@ -72,7 +72,7 @@ For $h \in H$ we have $hn_xh^{-1}0 = hn_x0 = hx$, so
 $$
 hn_xh^{-1} = n_{hx} .
 $$ {#eq:frbg-kernel-action}
-The group $H$ is transitive on $X \setminus \{0\}$, because $G$ is 2-transitive. So all elements of $N \setminus \{1\}$ are conjugate under $H$, and they have the same order. This order is a prime $p$, since some power of an element has prime order. Hence $N$ is a $p$-group, and $Z(N) \ne 1$ by @prop:act-p-group-center. The center is mapped to itself by $H$, so it contains all elements of $N$. Thus $N$ is abelian, and $n$ is a power of $p$.
+The group $H$ is transitive on $X \setminus \{0\}$, because $G$ is 2-transitive. So all elements of $N \setminus \{1\}$ are conjugate under $H$, and they have the same order. This order is a prime $p$, since each element other than 1 has a power of prime order. Hence $N$ is a $p$-group, and $Z(N) \ne 1$ by @prop:act-p-group-center. The center is mapped to itself by $H$, so it contains all elements of $N$. Thus $N$ is abelian, and $n$ is a power of $p$.
 
 *Part 2, the addition.* For $x, y \in X$ define $x + y$ by $n_{x+y} = n_xn_y$. Then $(X, +)$ is a group isomorphic to $N$, its zero element is 0, and $n_b(x) = n_bn_x0 = x + b$. By @eq:frbg-kernel-action each $h \in H$ satisfies $h(x + y) = hx + hy$.
 

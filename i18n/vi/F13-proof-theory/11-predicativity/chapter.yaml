@@ -1,0 +1,9 @@
+title: "Tính vị từ và số thứ tự Γ₀"
+budget: 39
+concepts: [veblen-function, gamma-zero, ordinal-function-well-ordering-principle, ramified-analysis, predicativity, well-quasi-order, higman-lemma, kruskal-tree-theorem]
+figures: [f13-pdic-opening, f13-pdic-veblen, f13-pdic-compare, f13-pdic-codes, f13-pdic-girard-hirst, f13-pdic-levels, f13-pdic-elimination, f13-pdic-kruskal, f13-pdic-bad-sequence]
+sources: [pohlers2009, schutte1977, marcone2011, gallier1991]
+source: content/F13-proof-theory/11-predicativity/chapter.yaml
+source_hash: "600e6db7"
+translator: agent
+reviewed_by: ""

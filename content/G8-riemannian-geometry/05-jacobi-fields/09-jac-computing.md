@@ -12,7 +12,7 @@ Input: a metric $g$, a point $x$, a unit vector $v$, a time $t$ and the number $
 1. Choose vectors $E_1, \dots, E_{n-1}$ at $x$ that form an orthonormal basis of $v^\perp$. Put $A = 0$ and $B = 1$.
 2. Compute the tensor $R$ at the present point with @alg:rcur-riemann, and the symmetric matrix $r_{ab} = R(E_b, v, v, E_a)$.
 3. Apply the rule of Runge and Kutta to the system
-$$ \dot{x}^k = v^k , \quad \dot{v}^k = -\Gamma^k_{ij} v^i v^j , \quad \dot{E}_a^k = -\Gamma^k_{ij} v^i E_a^j , \quad \dot{A} = B , \quad \dot{B} = -rA . $$ {#eq:jac-program}
+$$ \dot{x}^k = v^k , \quad \dot{v}^k = -\Gamma^k_{ij} v^i v^j , \quad \dot{E}_a^k = -\Gamma^k_{ij} v^i E_a^j , \quad \dot{A} = B , \quad \dot{B} = -rA . $$
 4. Return $x, v, E_a, A, B$ at the time $t$.
 :::
 

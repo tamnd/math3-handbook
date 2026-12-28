@@ -255,7 +255,7 @@ From 128 to 256 nodes the error falls like $e^{-.0963 N}$. The full width of the
 | 64 | $< 10^{-13}$ | $1.0 \cdot 10^{-11}$ | $2.2 \cdot 10^{-8}$ | $1.2 \cdot 10^{-7}$ | $2.0 \cdot 10^{-7}$ |
 | 128 | $< 10^{-13}$ | $< 10^{-13}$ | $8.4 \cdot 10^{-12}$ | $6.2 \cdot 10^{-10}$ | $1.5 \cdot 10^{-9}$ |
 
-For $\delta = .01$ and $N = 128$ the density is completely wrong near the gap, and $u(0, 2)$ has nine right digits. The large errors of $\varphi$ sit near the gap, and there they cancel in the integral for a far point. Our proof does not explain this. It shows that the error of the density is not always the right measure for the answer.
+For $\delta = .01$ and $N = 128$ the density is completely wrong near the gap, and $u(0, 2)$ has nine right digits. The large errors of $\varphi$ sit near the gap, and there they cancel in the integral for a far point. Our proof does not explain this. The example shows that the error of the density is not always the right measure for the answer.
 
    For a small $\delta$ equal steps waste most nodes. The density changes quickly only near the gap, on a length that becomes small with $\delta$. One takes panels that become shorter towards the gap, each with a rule of Gauss, as in @sec:nyst-logarithm. If each new panel is half as long as the one before it, then the number of panels grows only like $\log \frac1\delta$. One can also change the unknown: a sum with charges at the mirror points of the two circles contains the difficult part of the solution.
 :::
