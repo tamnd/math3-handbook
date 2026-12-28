@@ -80,7 +80,7 @@ Here $b = -U'$ and $a = 2$, so $\mathcal{L}^* q = (U' q)' + q''$. If this is $0$
 
 ::: solution exr:fkac-ou-fokker-planck
 Let $z = y - m$, so $\log p = -\frac12 \log(2\pi v) - z^2/(2v)$. With $m' = -m$ and $v' = 1 - 2v$,
-$$ \frac{\partial_t p}{p} = -\frac{v'}{2v} + \frac{z m'}{v} + \frac{z^2 v'}{2 v^2} = 1 - \frac{1}{2v} - \frac{m z}{v} + \frac{z^2}{2v^2} - \frac{z^2}{v} . $$
+$$ \begin{aligned} \frac{\partial_t p}{p} &= -\frac{v'}{2v} + \frac{z m'}{v} + \frac{z^2 v'}{2 v^2} \\ &= 1 - \frac{1}{2v} - \frac{m z}{v} + \frac{z^2}{2v^2} - \frac{z^2}{v} . \end{aligned} $$
 Also $\partial_y p = -(z/v) p$ and $\partial_{yy} p = (z^2/v^2 - 1/v) p$. So $\partial_y (y p) = (1 - yz/v) p$ with $yz = z^2 + mz$. The sum $\partial_y(yp) + \frac12 \partial_{yy} p$ is $p$ times the same expression.
 :::
 
@@ -90,7 +90,7 @@ Here $P_t f(x) = \mathbb{E} f(e^{-t} x + \sqrt{v} N)$ with $v = (1 - e^{-2t})/2$
 
 ::: solution exr:fkac-arcsine-transform
 By @thm:fub-fubini, the left side is $\mathbb{E} \int_0^\infty e^{-(\alpha + \lambda A) t} \, dt = \mathbb{E} (\alpha + \lambda A)^{-1}$. With $a = \sin^2 \theta$ and then $w = \tan \theta$,
-$$ \begin{aligned} \int_0^1 \frac{da}{\pi \sqrt{a(1 - a)} \, (\alpha + \lambda a)} &= \frac2\pi \int_0^{\pi/2} \frac{d\theta}{\alpha + \lambda \sin^2 \theta} \\ &= \frac2\pi \int_0^\infty \frac{dw}{\alpha + (\alpha + \lambda) w^2} , \end{aligned} $$
+$$ \begin{aligned} &\int_0^1 \frac{da}{\pi \sqrt{a(1 - a)} \, (\alpha + \lambda a)} \\ &\qquad = \frac2\pi \int_0^{\pi/2} \frac{d\theta}{\alpha + \lambda \sin^2 \theta} \\ &\qquad = \frac2\pi \int_0^\infty \frac{dw}{\alpha + (\alpha + \lambda) w^2} , \end{aligned} $$
 and the last integral is $\frac{\pi}{2} (\alpha (\alpha + \lambda))^{-1/2}$.
 :::
 
@@ -100,7 +100,7 @@ By @prop:ssde-ou with $\theta = 1$ and $\sigma = \sqrt 2$, the law $N(0, 1)$ is 
 
 ::: solution exr:fkac-source
 @eq:fkac-source with $Z_s = e^{-rs}$ gives
-$$ v(t, x) = \int_0^t e^{-rs} (x^2 + s) \, ds = \frac{x^2 (1 - e^{-rt})}{r} + \frac{1 - (1 + rt) e^{-rt}}{r^2} . $$
+$$ \begin{aligned} v(t, x) &= \int_0^t e^{-rs} (x^2 + s) \, ds \\ &= \frac{x^2 (1 - e^{-rt})}{r} + \frac{1 - (1 + rt) e^{-rt}}{r^2} . \end{aligned} $$
 Then $\partial_t v = (x^2 + t) e^{-rt}$, $\frac12 \partial_{xx} v = (1 - e^{-rt})/r$, and $\frac12 \partial_{xx} v - r v + x^2$ is the same. So $v$ solves the equation with quadratic growth, and @cor:fkac-source shows that it is the only such solution. As $t \to \infty$, $v \to x^2/r + 1/r^2$.
 :::
 
@@ -112,7 +112,7 @@ since $-x/\mu$ solves the equation and $1$ and $e^{-2\mu x}$ solve $\mathcal{L} 
 
 ::: solution exr:fkac-poisson-kernel
 By @prop:ctm-hitting-times, $B_\tau = e^{i\Theta}$ lies on the circle. With $z = x_1 + i x_2$, for $n \ge 1$ the polynomials $\operatorname{Re} z^n$ and $\operatorname{Im} z^n$ are harmonic and equal $\cos nt$ and $\sin nt$ at $e^{it}$. @thm:fkac-dirichlet gives $\mathbb{E}_x \cos n\Theta = r^n \cos n\theta$ and $\mathbb{E}_x \sin n\Theta = r^n \sin n\theta$. The geometric series give
-$$ \sum_{n \in \mathbb{Z}} r^{\lvert n \rvert} e^{ins} = \frac{1}{1 - r e^{is}} + \frac{r e^{-is}}{1 - r e^{-is}} = \frac{1 - r^2}{1 - 2r \cos s + r^2} , $$
+$$ \begin{aligned} &\sum_{n \in \mathbb{Z}} r^{\lvert n \rvert} e^{ins} \\ &\qquad = \frac{1}{1 - r e^{is}} + \frac{r e^{-is}}{1 - r e^{-is}} \\ &\qquad = \frac{1 - r^2}{1 - 2r \cos s + r^2} , \end{aligned} $$
 with uniform convergence in $s$. So the stated density gives the same means to $1$, $\cos nt$ and $\sin nt$, hence to every trigonometric polynomial, and by @cor:sw-trigonometric to every continuous function on the circle. Continuous functions decrease to the indicator of the angles in $[a, b]$, $0 \le a \le b < 2\pi$, so the two laws agree on these intervals, a $\pi$-system, and @thm:salg-pi-lambda gives equality.
 :::
 

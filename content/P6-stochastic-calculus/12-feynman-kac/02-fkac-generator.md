@@ -12,7 +12,7 @@ The family $(X^x)_{x \in \mathbb{R}^d}$ is the **Itô diffusion** with the drift
 
 ::: definition def:fkac-generator (Generator)
 The **generator of a diffusion** with the drift $b$ and the diffusion matrix $a$ is the operator
-$$ \mathcal{L} f = \sum_{i} b_i \, \partial_i f + \frac12 \sum_{i, j} a_{ij} \, \partial_{ij} f = b \cdot \nabla f + \tfrac12 \operatorname{tr}(a \nabla^2 f) $$ {#eq:fkac-generator}
+$$ \begin{aligned} \mathcal{L} f &= \sum_i b_i \partial_i f + \frac12 \sum_{i, j} a_{ij} \partial_{ij} f \\ &= b \cdot \nabla f + \tfrac12 \operatorname{tr}(a \nabla^2 f) \end{aligned} $$ {#eq:fkac-generator}
 on functions $f \in C^2(\mathbb{R}^d)$.
 :::
 
@@ -30,7 +30,7 @@ Let $X$ be an Itô diffusion from $x$.
 1. Let $f \in C^2_c(\mathbb{R}^d)$, and let $\tau$ be a stopping time with $\mathbb{E}_x \tau < \infty$. Then
 $$ \mathbb{E}_x f(X_\tau) = f(x) + \mathbb{E}_x \int_0^\tau \mathcal{L} f(X_s) \, ds . $$ {#eq:fkac-dynkin}
 2. Let $f \in C^{1,2}(\mathbb{R} \times \mathbb{R}^d)$ with $f(s, y) = 0$ for all $s$ and all $\lvert y \rvert \ge R$, for some $R$. Let $\tau \le T$ be a bounded stopping time. Then
-$$ \mathbb{E}_x f(\tau, X_\tau) = f(0, x) + \mathbb{E}_x \int_0^\tau (\partial_s + \mathcal{L}) f(s, X_s) \, ds . $$ {#eq:fkac-dynkin-time}
+$$ \begin{aligned} \mathbb{E}_x f(\tau, X_\tau) &= f(0, x) \\ &\quad + \mathbb{E}_x \int_0^\tau (\partial_s + \mathcal{L}) f(s, X_s) \, ds . \end{aligned} $$ {#eq:fkac-dynkin-time}
 :::
 
 ::: proof
@@ -39,7 +39,7 @@ $$ \begin{aligned} f(t, X_t) &= f(0, x) + \int_0^t (\partial_s + \mathcal{L}) f(
 The derivatives of $f$ vanish for $\lvert y \rvert \ge R$, so they are bounded on $[0, T] \times \mathbb{R}^d$, and $b$, $\sigma$, $a$ are bounded on $\lvert y \rvert \le R$. So the integrand of $M$ and $(\partial_s + \mathcal{L}) f$ are bounded, and $M$ is a square integrable martingale on $[0, T]$ (@thm:itoi-integral, @cor:itoi-isometry). Optional stopping (@thm:ctm-optional-stopping) gives $\mathbb{E} M_\tau = 0$. Put $t = \tau$ and take means.
 
 *Part 1.* Apply part 2 to the function $f$, which does not depend on $s$, and the bounded time $\tau \wedge n$:
-$$ \mathbb{E}_x f(X_{\tau \wedge n}) = f(x) + \mathbb{E}_x \int_0^{\tau \wedge n} \mathcal{L} f(X_s) \, ds . $$
+$$ \begin{aligned} \mathbb{E}_x f(X_{\tau \wedge n}) &= f(x) \\ &\quad + \mathbb{E}_x \int_0^{\tau \wedge n} \mathcal{L} f(X_s) \, ds . \end{aligned} $$
 The $ds$ integral is at most $\tau \sup \lvert \mathcal{L} f \rvert$, which has a finite mean. As $\tau < \infty$ almost surely, $X_{\tau \wedge n} \to X_\tau$, and dominated convergence (@thm:mct-dominated) as $n \to \infty$ gives @eq:fkac-dynkin.
 :::
 

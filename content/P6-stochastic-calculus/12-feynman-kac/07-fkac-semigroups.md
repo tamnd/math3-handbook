@@ -24,14 +24,14 @@ Let $X$ be an Itô diffusion. Then $P_t f(x) = \mathbb{E}_x f(X_t)$ is a Feller 
 *Step 1: the bound.* By @prop:ssde-feller, $P_t f$ is bounded and continuous for $f \in C_0$, and part 2 of @def:fkac-feller-semigroup is clear. Let $K$ be the constant of @eq:ssde-lipschitz and $g(y) = (1 + \lvert y \rvert^2)^{-1}$. Then $\nabla g = -2 g^2 y$ and $\partial_{ij} g = -2 g^2 \delta_{ij} + 8 g^3 y_i y_j$, so
 $$ \mathcal{L} g = -2 g^2 \, b \cdot y - g^2 \operatorname{tr} a + 4 g^3 \, y^T a y . $$
 As $\lvert b(y) \rvert \lvert y \rvert \le 2K (1 + \lvert y \rvert^2)$, $\operatorname{tr} a = \lvert \sigma \rvert^2 \le 2K^2 (1 + \lvert y \rvert^2)$ and $y^T a y \le \lvert \sigma \rvert^2 \lvert y \rvert^2$, we get $\lvert \mathcal{L} g \rvert \le C g$ with $C = 4K + 10K^2$, and $\lvert \sigma^T \nabla g \rvert \le 4K$. By Itô's formula (@thm:itof-ito), $g(X_t) - g(x) - \int_0^t \mathcal{L} g(X_s) \, ds$ is the integral of a bounded process against $B$, a martingale with mean $0$ (@thm:itoi-integral). So $\phi(t) = \mathbb{E}_x g(X_t)$ has $\phi(t) \le g(x) + C \int_0^t \phi(s) \, ds$, and Grönwall's lemma (@lem:ssde-gronwall) gives $\phi(t) \le e^{Ct} g(x)$. As $\lvert X_t \rvert < R$ means $g(X_t) > (1 + R^2)^{-1}$, Markov's inequality gives
-$$ \mathbb{P}_x(\lvert X_t \rvert < R) \le (1 + R^2) \, e^{Ct} \, (1 + \lvert x \rvert^2)^{-1} . $$ {#eq:fkac-tail}
+$$ \mathbb{P}_x(\lvert X_t \rvert < R) \le \frac{(1 + R^2) e^{Ct}}{1 + \lvert x \rvert^2} . $$ {#eq:fkac-tail}
 
 *Step 2: $P_t$ maps $C_0$ to $C_0$.* Let $f \in C_0$, $\varepsilon > 0$, and $\lvert f \rvert \le \varepsilon$ outside the ball of radius $R$. Then $\lvert P_t f(x) \rvert \le \varepsilon + \lVert f \rVert \, \mathbb{P}_x(\lvert X_t \rvert < R)$, which is at most $2 \varepsilon$ for large $\lvert x \rvert$ by @eq:fkac-tail.
 
 *Step 3: the semigroup law.* $P_0 f = f$, and $P_{t + s} = P_t P_s$ follows from @thm:ssde-markov, as Section 5.5 shows.
 
-*Step 4: strong continuity.* Let $f$, $\varepsilon$ and $R$ be as in Step 2, and $t \le 1$. By @eq:fkac-tail there is an $R' \ge R$ with $\mathbb{P}_x(\lvert X_t \rvert < R) \le \varepsilon$ for $\lvert x \rvert \ge R'$, and for these $x$, $\lvert P_t f(x) - f(x) \rvert \le (2 + \lVert f \rVert) \varepsilon$. Let $\lvert f(y) - f(z) \rvert \le \varepsilon$ when $\lvert y - z \rvert < \delta$. For $\lvert x \rvert < R'$, part 3 of @prop:ssde-moments with $p = 2$ and Chebyshev's inequality give
-$$ \begin{aligned} \lvert P_t f(x) - f(x) \rvert &\le \varepsilon + 2 \lVert f \rVert \, \frac{\mathbb{E}_x \lvert X_t - x \rvert^2}{\delta^2} \\ &\le \varepsilon + 2 \lVert f \rVert \, \frac{C' (1 + R'^2) \, t}{\delta^2} , \end{aligned} $$
+*Step 4: strong continuity.* Let $f$, $\varepsilon$ and $R$ be as in Step 2, and $t \le 1$. By @eq:fkac-tail there is an $R' \ge R$ with $\mathbb{P}_x(\lvert X_t \rvert < R) \le \varepsilon$ for $\lvert x \rvert \ge R'$, and for these $x$, $\lvert P_t f(x) - f(x) \rvert \le (2 + \lVert f \rVert) \varepsilon$. Let $\lvert f(y) - f(z) \rvert \le \varepsilon$ when $\lvert y - z \rvert < \delta$. For $\lvert x \rvert < R'$, part 3 of @prop:ssde-moments with $p = 2$ gives $\mathbb{E}_x \lvert X_t - x \rvert^2 \le C' (1 + R'^2) \, t$, and Chebyshev's inequality gives
+$$ \begin{aligned} &\lvert P_t f(x) - f(x) \rvert \\ &\quad \le \varepsilon + 2 \lVert f \rVert \mathbb{P}_x(\lvert X_t - x \rvert \ge \delta) \\ &\quad \le \varepsilon + 2 \lVert f \rVert \, C' (1 + R'^2) \, t / \delta^2 , \end{aligned} $$
 with the constant $C'$ of that proposition for $T = 1$. So $\limsup_{t \downarrow 0} \lVert P_t f - f \rVert \le (2 + \lVert f \rVert) \varepsilon$.
 :::
 
@@ -41,7 +41,7 @@ Let $A$ be the generator of the semigroup of an Itô diffusion. Every $f \in C^2
 
 ::: proof
 Here $\mathcal{L} f$ is continuous with compact support, so it is in $C_0$. By @eq:fkac-backward-derivative,
-$$ \frac{P_t f(x) - f(x)}{t} - \mathcal{L} f(x) = \frac1t \int_0^t \big( P_s \mathcal{L} f(x) - \mathcal{L} f(x) \big) \, ds . $$
+$$ \begin{aligned} &\frac{P_t f(x) - f(x)}{t} - \mathcal{L} f(x) \\ &\qquad = \frac1t \int_0^t \big( P_s \mathcal{L} f(x) - \mathcal{L} f(x) \big) \, ds . \end{aligned} $$
 The absolute value is at most $\sup_{s \le t} \lVert P_s \mathcal{L} f - \mathcal{L} f \rVert$, which tends to $0$ by part 3 of @def:fkac-feller-semigroup.
 :::
 
@@ -62,7 +62,7 @@ An Itô diffusion has a **transition density** $p$ if $p : (0, \infty) \times \m
 :::
 
 The adjoint of $\mathcal{L}$ is the operator
-$$ \mathcal{L}^* q = -\sum_i \partial_i (b_i q) + \frac12 \sum_{i, j} \partial_{ij} (a_{ij} q) . $$ {#eq:fkac-adjoint}
+$$ \begin{aligned} \mathcal{L}^* q &= -\sum_i \partial_i (b_i q) \\ &\quad + \frac12 \sum_{i, j} \partial_{ij} (a_{ij} q) . \end{aligned} $$ {#eq:fkac-adjoint}
 If $b \in C^1$, $a \in C^2$, $q \in C^2$ and $f \in C^2_c$, integration by parts gives $\int \mathcal{L} f \, q \, dy = \int f \, \mathcal{L}^* q \, dy$, with no boundary terms.
 
 ::: theorem thm:fkac-forward (The forward equation of Fokker and Planck)
@@ -73,7 +73,7 @@ where $\mathcal{L}^*_y$ acts on the variable $y$.
 
 ::: proof
 Write $p(t, y)$ for $p(t, x, y)$, and let $f \in C^\infty_c$. For $0 < s < t$, @eq:fkac-backward-derivative and the definition of $p$ give
-$$ \begin{aligned} \int f(y) \big( p(t, y) - p(s, y) \big) \, dy &= \int_s^t \int \mathcal{L} f(y) \, p(r, y) \, dy \, dr \\ &= \int_s^t \int f(y) \, \mathcal{L}^* p(r, y) \, dy \, dr , \end{aligned} $$
+$$ \begin{aligned} &\int f(y) \big( p(t, y) - p(s, y) \big) \, dy \\ &\qquad = \int_s^t \int \mathcal{L} f(y) \, p(r, y) \, dy \, dr \\ &\qquad = \int_s^t \int f(y) \, \mathcal{L}^* p(r, y) \, dy \, dr , \end{aligned} $$
 by the integration by parts. As $\partial_t p$ and $\mathcal{L}^* p$ are bounded on $[s/2, 2t] \times \operatorname{supp} f$, differentiation under the integral (@thm:mct-parameter-derivative) gives $\int f \, h(t, \cdot) \, dy = 0$ with $h = \partial_t p - \mathcal{L}^* p$. If $h(t, y_0) \ne 0$, a bump $f \ge 0$ near $y_0$ with $f(y_0) > 0$ makes this integral nonzero, since $h(t, \cdot)$ is continuous. So $h = 0$.
 :::
 

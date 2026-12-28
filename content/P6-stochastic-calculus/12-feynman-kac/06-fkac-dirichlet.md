@@ -16,9 +16,9 @@ Assume $\xi^T a(y) \xi \ge \varepsilon \lvert \xi \rvert^2$ for all $y \in \bar 
 
 ::: proof
 Let $D$ lie in the ball $\lvert y \rvert < R$, and let $\beta = \sup_{\bar D} \lvert b \rvert$. Put $k = 2(\beta + 1)/\varepsilon$, $M = e^{kR}/k$ and $h(y) = -M e^{k y_1}$. Then, on $\bar D$,
-$$ \begin{aligned} \mathcal{L} h(y) &= -M e^{k y_1} \big( k \, b_1(y) + \tfrac12 k^2 a_{11}(y) \big) \le -M k e^{k y_1} \big( \tfrac12 k \varepsilon - \beta \big) \\ &= -M k e^{k y_1} \le -M k e^{-kR} = -1 , \end{aligned} $$
+$$ \begin{aligned} \mathcal{L} h(y) &= -M e^{k y_1} \big( k \, b_1(y) + \tfrac12 k^2 a_{11}(y) \big) \\ &\le -M k e^{k y_1} \big( \tfrac12 k \varepsilon - \beta \big) \\ &= -M k e^{k y_1} \le -M k e^{-kR} = -1 , \end{aligned} $$
 since $a_{11} \ge \varepsilon$ and $y_1 \ge -R$. Let $\psi \in C^2_c$ be $1$ near $\bar D$, so that $\psi h \in C^2_c$ equals $h$ near $\bar D$. For $x \in D$, part 1 of @thm:fkac-dynkin at $\tau \wedge n$ gives
-$$ \begin{aligned} \mathbb{E}_x (\tau \wedge n) &\le -\mathbb{E}_x \int_0^{\tau \wedge n} \mathcal{L} h(X_s) \, ds = h(x) - \mathbb{E}_x h(X_{\tau \wedge n}) \\ &\le 2 \sup_{\bar D} \lvert h \rvert \le \frac{2 e^{2kR}}{k} , \end{aligned} $$
+$$ \begin{aligned} &\mathbb{E}_x (\tau \wedge n) \\ &\qquad \le -\mathbb{E}_x \int_0^{\tau \wedge n} \mathcal{L} h(X_s) \, ds \\ &\qquad = h(x) - \mathbb{E}_x h(X_{\tau \wedge n}) \\ &\qquad \le 2 \sup_{\bar D} \lvert h \rvert \le \frac{2 e^{2kR}}{k} , \end{aligned} $$
 since $X_s \in D$ for $s < \tau$. Let $n \to \infty$ (@thm:mct-monotone).
 :::
 

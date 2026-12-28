@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.39pt" height="152.24pt" viewBox="0 0 302.39 152.24">
 <!-- figure p6-fkac-generator from figs/P6/p6-fkac-generator.py, function generator; fig:fkac-generator -->
-<metadata id="m3-figure">{"name": "p6-fkac-generator", "source": "figs/P6/p6-fkac-generator.py", "function": "generator", "labels": ["fig:fkac-generator"], "sha256": "dee8d0fc4907192ff36a68d6e14e036a1a31d012b387753544d778ecde12d983", "alt": "A ragged path over the times from 0 to 2 that starts at 1.5, rises to about 2.2, falls to about 0.3 and ends near 0.5. At the time 0.5 a dot on the path at the height 0.79 starts a short arrow that goes down and right to the height 0.59 at the time 0.75. From a dashed vertical line through the tip of the arrow, a bell curve opens to the right, with its peak at the height of the tip and its tails from about -0.9 to about 2.1."}</metadata>
+<metadata id="m3-figure">{"name": "p6-fkac-generator", "source": "figs/P6/p6-fkac-generator.py", "function": "generator", "labels": ["fig:fkac-generator"], "sha256": "9c8b0711584c874f974355237b5e1080d6750e17149128a0ff1ced07a40a4830", "alt": "A ragged path over the times from 0 to 2 that starts at 1.5, rises to about 2.0 near the time 0.05, falls to about 0.3 near the time 0.4, climbs to about 2.2 near the time 1.4 and ends near 0.5. At the time 0.5 a dot on the path at the height 0.79 starts a short arrow that goes down and right to the height 0.59 at the time 0.75. From a dashed vertical line through the tip of the arrow, a bell curve opens to the right, with its peak at the height of the tip and its tails from about -0.9 to about 2.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -28,7 +28,7 @@ Let $X = x + B$ in dimension one, $V = c$ a constant, and $f(y) = \cos(k y)$. Fi
 
 ::: exercise exr:fkac-quadratic-lambda {level=2}
 Let $\lambda > 0$, $\beta \ge 0$ and $\kappa = \sqrt{2\lambda}$. Repeat the Gaussian guess of @ex:fkac-quadratic with $f(y) = e^{-\beta y^2}$, and show that
-$$ \mathbb{E} \exp\Big( -\lambda \int_0^1 B_s^2 \, ds - \beta B_1^2 \Big) = \Big( \cosh \kappa + \frac{2\beta}{\kappa} \sinh \kappa \Big)^{-1/2} . $$
+$$ \begin{aligned} &\mathbb{E} \exp\Big( -\lambda \int_0^1 B_s^2 \, ds - \beta B_1^2 \Big) \\ &\qquad = \Big( \cosh \kappa + \frac{2\beta}{\kappa} \sinh \kappa \Big)^{-1/2} . \end{aligned} $$
 For $\beta = 0$ this is @eq:fkac-quadratic.
 :::
 

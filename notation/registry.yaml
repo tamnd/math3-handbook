@@ -12263,6 +12263,8 @@ symbols:
       - scope: N23/12-best-uniform-approximation
         meaning: 'a linear space of continuous functions of finite dimension n'
         concept: haar-space
+      - scope: P6/12-feynman-kac
+        meaning: 'the potential of the weight Z_s'
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator

@@ -28,11 +28,15 @@ SCALE = 0.5   # the width of the sideways density, in units of time per unit of 
 
 assert abs(AT - 0.7874) < 5e-5 and abs(X.min() - 0.2940) < 5e-5 and abs(X.max() - 2.2203) < 5e-5
 assert abs(TIP - 0.5906) < 5e-5
+EARLY = int(np.argmax(X[:201]))   # the first peak, before the time 0.2
+assert 1.95 < X[EARLY] < 2.1 and 0.02 < TIMES[EARLY] < 0.1
+assert 0.3 < TIMES[int(np.argmin(X))] < 0.5 and 1.3 < TIMES[int(np.argmax(X))] < 1.5 and 0.4 < X[-1] < 0.6
 
-ALT = ("A ragged path over the times from 0 to 2 that starts at 1.5, rises to about 2.2, falls to about 0.3 and ends "
-       "near 0.5. At the time 0.5 a dot on the path at the height 0.79 starts a short arrow that goes down and right "
-       "to the height 0.59 at the time 0.75. From a dashed vertical line through the tip of the arrow, a bell curve "
-       "opens to the right, with its peak at the height of the tip and its tails from about -0.9 to about 2.1.")
+ALT = ("A ragged path over the times from 0 to 2 that starts at 1.5, rises to about 2.0 near the time 0.05, falls to "
+       "about 0.3 near the time 0.4, climbs to about 2.2 near the time 1.4 and ends near 0.5. At the time 0.5 a dot on "
+       "the path at the height 0.79 starts a short arrow that goes down and right to the height 0.59 at the time 0.75. "
+       "From a dashed vertical line through the tip of the arrow, a bell curve opens to the right, with its peak at the "
+       "height of the tip and its tails from about -0.9 to about 2.1.")
 
 
 @figure("p6-fkac-generator", size=(WIDE, 2.2), aspect="auto", alt=ALT)

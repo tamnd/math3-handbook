@@ -5,7 +5,7 @@ title: "Time above zero"
 Let $B$ be a Brownian motion from $0$ and let
 $$ A_t = \int_0^t \mathbf{1}\{B_s > 0\} \, ds $$ {#eq:fkac-time-above}
 be the time that it spends above $0$ up to $t$. By symmetry $A_1$ has the mean $\frac12$, and a guess from the law of large numbers would put most of its mass near $\frac12$. The truth is the other way round: $A_1$ has the arcsine law, with the density and the distribution function
-$$ \frac{1}{\pi \sqrt{a (1 - a)}} , \qquad \mathbb{P}(A_1 \le a) = \frac{2}{\pi} \arcsin \sqrt a , \qquad 0 \le a \le 1 . $$ {#eq:fkac-arcsine}
+$$ \begin{gathered} \frac{1}{\pi \sqrt{a (1 - a)}} , \\ \mathbb{P}(A_1 \le a) = \frac{2}{\pi} \arcsin \sqrt a , \qquad 0 \le a \le 1 . \end{gathered} $$ {#eq:fkac-arcsine}
 So $\mathbb{P}(A_1 \le 0.1) = 0.2048$: one path in five spends at most a tenth of its time above $0$. The middle tenth is rare: $\mathbb{P}(0.45 \le A_1 \le 0.55) = 0.0638$ (@fig:fkac-arcsine).
 
 P4 proved the arcsine law with random walks and Donsker's theorem (@prop:dnsk-arcsine).
@@ -29,7 +29,7 @@ for k := 0; k < n; k++ {
 :::
 
 Kac found @eq:fkac-arcsine in 1949 by another road [@kac1949]. He showed that the mean $u(t, x) = \mathbb{E} \, e^{-\lambda A_t}$ for the path from $x$ solves
-$$ \partial_t u = \tfrac12 \partial_{xx} u - \lambda \mathbf{1}\{x > 0\} \, u , \qquad u(0, x) = 1 . $$
+$$ \begin{gathered} \partial_t u = \tfrac12 \partial_{xx} u - \lambda \mathbf{1}\{x > 0\} \, u , \\ u(0, x) = 1 . \end{gathered} $$
 A transform in $t$ turns this into an ordinary differential equation with exponential solutions on each half line, and its solution at $x = 0$ gives the law of $A_1$.
 
 How does an equation know about the paths? A diffusion has a generator, a differential operator that tells how $f(X_t)$ moves in a short time, and means over the paths solve equations built from it. The formula of Feynman and Kac (Section 12.4) is the case with a potential, and Section 12.5 carries out Kac's computation.

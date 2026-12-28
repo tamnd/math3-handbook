@@ -8,7 +8,7 @@ as in @eq:ssde-semigroup. Chapter 5 showed that $P_t f$ is bounded and continuou
 
 ::: proposition prop:fkac-backward-derivative (The derivative of the semigroup)
 Let $f \in C^2_c(\mathbb{R}^d)$. For every $x$ the function $t \mapsto P_t f(x)$ is in $C^1[0, \infty)$, and
-$$ P_t f(x) - f(x) = \int_0^t P_s \mathcal{L} f(x) \, ds , \qquad \partial_t P_t f(x) = P_t \mathcal{L} f(x) . $$ {#eq:fkac-backward-derivative}
+$$ \begin{gathered} P_t f(x) - f(x) = \int_0^t P_s \mathcal{L} f(x) \, ds , \\ \partial_t P_t f(x) = P_t \mathcal{L} f(x) . \end{gathered} $$ {#eq:fkac-backward-derivative}
 :::
 
 ::: proof
@@ -39,7 +39,7 @@ The proof differentiates the flow of @thm:ssde-flow twice in $x$. Section 12.4 p
 Let $dX = -X \, dt + dB$ in dimension one, so $\mathcal{L} = -x \partial_x + \frac12 \partial_{xx}$. By @prop:ssde-ou, $X^x_t = x e^{-t} + s_t Z$ in law, with $Z$ standard normal and $s_t^2 = (1 - e^{-2t})/2$. For the step $f = \mathbf{1}_{(0, \infty)}$,
 $$ \begin{aligned} u(t, x) &= \mathbb{P}(x e^{-t} + s_t Z > 0) = \Phi(g_t x) , \\ g_t &= \frac{e^{-t}}{s_t} , \qquad g_t^2 = \frac{2}{e^{2t} - 1} . \end{aligned} $$
 Write $z = g_t x$. Then $\partial_x u = g_t \varphi(z)$ and $\partial_{xx} u = -z g_t^2 \varphi(z)$, so
-$$ \begin{aligned} -x \partial_x u + \tfrac12 \partial_{xx} u &= -x g_t \varphi(z) \big( 1 + \tfrac12 g_t^2 \big) \\ &= -x g_t \varphi(z) \frac{e^{2t}}{e^{2t} - 1} . \end{aligned} $$
+$$ \begin{aligned} -x \partial_x u + \tfrac12 \partial_{xx} u &= -x g_t \varphi(z) \, (1 + \tfrac12 g_t^2) \\ &= -x g_t \varphi(z) \frac{e^{2t}}{e^{2t} - 1} . \end{aligned} $$
 Differentiating $g_t^2$ gives $g_t \, g_t' = -2 e^{2t}/(e^{2t} - 1)^2$, so $\partial_t u = x g_t' \varphi(z)$ is the same, and $u$ solves @eq:fkac-backward for $t > 0$. The step $f$ is not continuous, so @thm:fkac-backward does not apply, but $u(t, x) \to f(x)$ for $x \ne 0$ (@fig:fkac-backward).
 :::
 
