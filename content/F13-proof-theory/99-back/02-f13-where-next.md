@@ -26,7 +26,7 @@ F9 is the book on what set theory cannot prove. The method of Chapter 6 found tr
 
 ## F16 Large Cardinals and Inner Models
 
-The table of Section 12.8 orders theories by their ordinals, and it stops far below set theory. Above set theory the order comes from axioms on large infinite cardinals. The planned volume F16 Large Cardinals and Inner Models climbs this scale. Its milestone is the theorem of Martin and Steel on the games that these axioms decide. It needs F9.
+The table of Section 12.8 orders theories by their ordinals, and it stops far below the usual axioms of set theory. Above them the order comes from axioms on large infinite cardinals. The planned volume F16 Large Cardinals and Inner Models climbs this scale. Its milestone is the theorem of Martin and Steel on the games that these axioms decide. It needs F9.
 
 ## D17 Ramsey Theory
 
@@ -37,7 +37,7 @@ Chapter 6 used a form of the theorem of Ramsey that is true and has no proof in 
 Four books cover much of the ground of this one, each with its own order and taste.
 
 - A. S. Troelstra and H. Schwichtenberg, *Basic Proof Theory*, is the reference for Chapter 2. It compares many forms of the sequent calculus and natural deduction, and it proves cut elimination with bounds.
-- W. Pohlers, *Proof Theory: The First Step into Impredicativity*, goes the way of Chapters 3, 4, 11 and 12. It has the full proof of the upper bound that Section 12.5 only outlines.
+- W. Pohlers, *Proof Theory: The First Step into Impredicativity*, goes the way of Chapters 3, 4, 11 and 12. The survey of Rathjen and Sieg names it as an introduction to ordinal analysis.
 - H. Schwichtenberg and S. S. Wainer, *Proofs and Computations*, is close to Chapters 5, 7 and 8. It joins the fast-growing functions, the provably total functions and programs from proofs.
 - S. G. Simpson, *Subsystems of Second Order Arithmetic*, is the large reference for Chapter 10. It has the five theories, their models and the theorems that are equivalent to each of them.
 

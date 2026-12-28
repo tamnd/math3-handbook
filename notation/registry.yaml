@@ -507,6 +507,9 @@ symbols:
         meaning: 'the span of the matrix coefficients of a representation V in the algebra of functions, as C(V)'
       - scope: N15/08-analytic-sets
         meaning: 'the cone in \mathbb{C}^{n + 1} without 0 of a set V in projective n-space, as C(V)'
+      - scope: F13/12-beyond-predicativity
+        meaning: 'the set of the ordinals that are built for \alpha from 0 and \Omega with sums, powers of \omega and values of \psi, as C(\alpha)'
+        concept: collapsing-function
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -3336,6 +3339,9 @@ symbols:
       - scope: N24/08-riemann-hilbert
         meaning: 'the Cauchy integral of \log(t^{-\kappa} G), whose exponential gives the canonical solution'
         concept: canonical-solution-rh
+      - scope: F13/12-beyond-predicativity
+        meaning: 'the first uncountable ordinal; in the notations, a sign that is larger than all values of \psi'
+        concept: collapsing-function
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -5570,6 +5576,9 @@ symbols:
     meaning: N is a normal subgroup of G
     concept: normal-subgroup
     volume: A3
+    local:
+      - scope: F13/12-beyond-predicativity
+        meaning: 'S is embeddable in T with the condition on gaps, for trees S and T with labels'
   - latex: 'G/N'
     meaning: the quotient group of G by a normal subgroup N
     concept: quotient-group
@@ -6201,6 +6210,9 @@ symbols:
         meaning: 'the scale of the law of the iterated logarithm, as \psi(n)'
       - scope: N23/01-gamma-and-beta
         meaning: 'the digamma function, the quotient \Gamma''(z)/\Gamma(z)'
+      - scope: F13/12-beyond-predicativity
+        meaning: 'the ordinal collapsing function, the least ordinal that is not in C(\alpha), as \psi(\alpha)'
+        concept: collapsing-function
   - latex: 's_p(.)'
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
@@ -8138,6 +8150,8 @@ symbols:
         meaning: 'the Koszul complex of a sequence x_1, ..., x_n of ring elements'
       - scope: N23/07-hypergeometric-functions
         meaning: 'the complete elliptic integral of the first kind with the modulus k, as K(k)'
+      - scope: F13/12-beyond-predicativity
+        meaning: 'the set of the outer terms \psi(b) of a notation a, those that are not inside of another \psi, as K(a)'
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -10461,6 +10475,8 @@ symbols:
       - scope: N23/12-best-uniform-approximation
         meaning: 'the largest error of the current approximation in the exchange method'
         concept: exchange-method
+      - scope: F13/12-beyond-predicativity
+        meaning: 'the notations a such that all members of K(a) are in W'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -12615,6 +12631,9 @@ symbols:
         meaning: 'the sum of all weights of a graph'
       - scope: C7/12-travelling-salesman
         meaning: 'the set of the vertices with a wrong parity for a path'
+      - scope: F13/12-beyond-predicativity
+        meaning: 'the accessible part of the order of the notations below \Omega'
+        concept: accessible-part
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -20298,6 +20317,26 @@ symbols:
   - latex: '\varepsilon_X'
     meaning: 'the linear order of the expressions that sums and powers of \omega make from new signs \varepsilon_x, one for each x in a linear order X'
     concept: ordinal-function-well-ordering-principle
+    volume: F13
+  # F13 Proof Theory, Chapter 12
+  - latex: 'I^{<\alpha}'
+    meaning: 'the union of the stages I^\beta with \beta < \alpha of an inductive definition; I^\alpha is what the operator makes from it'
+    volume: F13
+  - latex: '\mathsf{ID}_1'
+    meaning: 'the theory of one inductive definition, Peano arithmetic with a sign I_A for the least fixed point of each positive formula A'
+    concept: theory-id1
+    volume: F13
+  - latex: 'D_\zeta'
+    meaning: 'the smallest set that contains \Omega and all ordinals below the epsilon number \zeta and is closed under sums and powers of \omega'
+    concept: collapsing-function
+    volume: F13
+  - latex: 'E_\gamma'
+    meaning: 'the class of the epsilon numbers \eta that are closed under \varphi_{1 + \delta} for all \delta < \gamma with \delta < \eta'
+    concept: collapsing-function
+    volume: F13
+  - latex: '\mathcal{H} \vdash^{\alpha}_{\rho} .'
+    meaning: 'the sequent has a derivation of height \alpha and cut rank \rho that is controlled by the operator \mathcal{H}'
+    concept: theory-id1
     volume: F13
   # F8 Model Theory, Chapter 2
   - latex: '[X]^k'
