@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-hjb-dpp.py in Vietnamese.
+alt:
+  p6-hjb-dpp: "Hai khung. Khung thứ nhất vẽ năm quỹ đạo gồ ghề bắt đầu ở độ cao 1 tại thời điểm 0 và chạy đến thời điểm 1, với một đường thẳng đứng tại thời điểm 0.4. Cho đến đường thẳng này các quỹ đạo có nét đậm, sau đó có nét mảnh. Tại đường thẳng, các quỹ đạo nằm giữa khoảng 0.54 và 1.1, và ở cuối nằm giữa khoảng 0 và 1.15. Khung thứ hai vẽ một parabol quay bề lõm lên trên theo trạng thái từ -1.5 đến 1.5, có giá trị nhỏ nhất khoảng 0.04 tại 0, và năm chấm trên nhánh bên phải của nó, tại các trạng thái giữa khoảng 0.54 và 1.1."

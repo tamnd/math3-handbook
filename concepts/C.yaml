@@ -7743,3 +7743,94 @@
   home: C7/12-travelling-salesman/08-trsp-variants
   prerequisites: [travelling-salesman-problem, triangle-inequality]
   mathlib: none
+# C17 Convex Analysis, Chapter 1 Convex sets and separation in infinite dimension
+- id: dual-pair
+  term:
+    en: dual pair
+    vi: cặp đối ngẫu
+  forms:
+    en: [dual pairs]
+    vi: [các cặp đối ngẫu]
+  home: C17/01-separation/02-csep-dual-pairs
+  prerequisites: [locally-convex-space, weak-topology-normed]
+  mathlib: none
+- id: algebraic-interior
+  term:
+    en: algebraic interior
+    vi: phần trong đại số
+  forms:
+    en: [core of a set]
+    vi: [lõi của một tập]
+  home: C17/01-separation/03-csep-core
+  prerequisites: [convex-set]
+  mathlib: none
+- id: quasi-relative-interior
+  term:
+    en: quasi-relative interior
+    vi: phần trong tựa tương đối
+  forms:
+    en: [quasi-relative interiors]
+    vi: []
+  home: C17/01-separation/03-csep-core
+  prerequisites: [convex-set, convex-cone, locally-convex-space]
+  mathlib: none
+- id: bipolar-theorem
+  term:
+    en: bipolar theorem
+    vi: định lý song cực
+  forms:
+    en: []
+    vi: []
+  home: C17/01-separation/04-csep-polars
+  prerequisites: [dual-pair, polar-set, hahn-banach-separation]
+  mathlib: none
+- id: polar-cone
+  term:
+    en: polar cone
+    vi: nón cực
+  forms:
+    en: [polar cones]
+    vi: [các nón cực]
+  home: C17/01-separation/04-csep-polars
+  prerequisites: [dual-pair, dual-cone]
+  mathlib: none
+- id: recession-cone
+  term:
+    en: recession cone
+    vi: nón lùi xa
+  forms:
+    en: [recession cones, asymptotic cone]
+    vi: [các nón lùi xa]
+  home: C17/01-separation/05-csep-recession
+  prerequisites: [convex-set, convex-cone]
+  mathlib: none
+- id: support-point
+  term:
+    en: support point of a convex set
+    vi: điểm tựa của một tập lồi
+  forms:
+    en: [support point, support points]
+    vi: [điểm tựa]
+  home: C17/01-separation/06-csep-bishop-phelps
+  prerequisites: [supporting-hyperplane, normed-dual-space]
+  mathlib: none
+- id: bishop-phelps-theorem
+  term:
+    en: Bishop-Phelps theorem
+    vi: định lý Bishop-Phelps
+  forms:
+    en: [theorem of Bishop and Phelps]
+    vi: [định lý của Bishop và Phelps]
+  home: C17/01-separation/06-csep-bishop-phelps
+  prerequisites: [support-point, banach-space]
+  mathlib: none
+- id: krein-smulian-theorem
+  term:
+    en: Krein-Šmulian theorem
+    vi: định lý Krein-Šmulian
+  forms:
+    en: [theorem of Krein and Šmulian]
+    vi: [định lý của Krein và Šmulian]
+  home: C17/01-separation/07-csep-krein-smulian
+  prerequisites: [weak-star-topology, banach-alaoglu-theorem]
+  mathlib: none

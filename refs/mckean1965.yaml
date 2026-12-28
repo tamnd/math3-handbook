@@ -1,0 +1,11 @@
+key: mckean1965
+type: article
+authors: [Henry P. McKean, Jr.]
+title: "Appendix: A free boundary problem for the heat equation arising from a problem in mathematical economics"
+journal: Industrial Management Review
+volume: 6
+number: 2
+year: 1965
+pages: 32-39
+open: false
+note: An appendix to Samuelson's paper "Rational theory of warrant pricing" in the same issue. It turns the price of an American warrant on a geometric Brownian motion into a free boundary problem for the heat equation and solves the perpetual case in closed form. Reprinted with Samuelson's paper in Henry P. McKean Jr. Selecta, Springer, 2015, pages 195-232, doi 10.1007/978-3-319-22237-0_11.
