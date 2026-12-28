@@ -80,11 +80,11 @@ Let $t < \Omega$ be a notation. The members of $K(t)$ are finitely many terms $\
 For the formula $X(x)$ this gives an order of the type $t$, by @thm:impd-notation. The supremum of all $t < \Omega$ is $\psi(\varepsilon_{\Omega + 1})$.
 :::
 
+How fast is the climb? By @eq:impd-base-omega $\Omega_1 = \Omega \cdot \omega$, $\Omega_2 = \Omega^\omega$ and $\Omega_3 = \Omega^{\Omega^\omega}$. With @thm:impd-psi-values we get the values in @fig:impd-lower: $\psi(\Omega_0) = \varepsilon_{\varphi_2(0) + 1}$, $\psi(\Omega_1) = \varphi_2(\omega)$ and $\psi(\Omega_2) = \varphi_\omega(0)$. So $\varepsilon_0$ and $\varphi_2(0)$ are passed at the first step. The ordinal $\Gamma_0 = \psi(\Omega^\Omega)$, which no predicative person can reach, lies below $\psi(\Omega_3)$.
+
 ::: figure fig:impd-lower {fig=f13-impd-lower width=0.95}
 The climb. In the upper row the jumps lead from $\Omega_0 = \Omega + 1$ to $\Omega_1, \Omega_2, \Omega_3$. The function $\psi$ brings each of them down to a member of $W$ in the lower row.
 :::
-
-How fast is the climb? By @eq:impd-base-omega $\Omega_1 = \Omega \cdot \omega$, $\Omega_2 = \Omega^\omega$ and $\Omega_3 = \Omega^{\Omega^\omega}$. With @thm:impd-psi-values we get the values in @fig:impd-lower: $\psi(\Omega_0) = \varepsilon_{\varphi_2(0) + 1}$, $\psi(\Omega_1) = \varphi_2(\omega)$ and $\psi(\Omega_2) = \varphi_\omega(0)$. So $\varepsilon_0$ and $\varphi_2(0)$ are passed at the first step. The ordinal $\Gamma_0 = \psi(\Omega^\Omega)$, which no predicative person can reach, lies below $\psi(\Omega_3)$.
 
 Where is the proof impredicative? The formula $G$ speaks about $W$, and the proof uses the least-set schema for formulas of this kind. In the case $n = 0$ of @lem:impd-m-induction the set $W$ is used to prove something about $W$.
 
