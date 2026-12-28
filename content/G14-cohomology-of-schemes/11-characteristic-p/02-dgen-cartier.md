@@ -9,7 +9,7 @@ In this section $k$ is any field of characteristic $p > 0$. As in Chapter 10, a 
 On each scheme $X$ over $k$ the map $y \mapsto y^p$ of functions is a homomorphism of rings. With the identity on points it gives a morphism $X \to X$, the absolute Frobenius morphism. It sends a constant $c$ to $c^p$, so it is not a morphism over $k$. We correct this by a change of the target.
 
 ::: definition def:dgen-frobenius (The relative Frobenius morphism) {lean="none: Mathlib has the Frobenius map of a ring, and we did not find the relative Frobenius morphism of a scheme"}
-Let $X$ be a scheme over $k$. The **twist** $X'$ is the base change of $X$ along the homomorphism $k \to k$, $c \mapsto c^p$. For a function $y$ on an open set $U \subset X$ we write $y'$ for the pullback of $y$ to $U'$. The **relative Frobenius morphism** of $X$ is the morphism $F : X \to X'$ over $k$ with
+Let $X$ be a scheme over $k$. The *twist* $X'$ is the base change of $X$ along the homomorphism $k \to k$, $c \mapsto c^p$. For a function $y$ on an open set $U \subset X$ we write $y'$ for the pullback of $y$ to $U'$. The **relative Frobenius morphism** of $X$ is the morphism $F : X \to X'$ over $k$ with
 $$ F^\ast(y') = y^p . $$ {#eq:dgen-frobenius}
 :::
 
