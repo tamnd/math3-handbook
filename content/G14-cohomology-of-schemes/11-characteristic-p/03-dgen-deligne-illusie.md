@@ -14,6 +14,7 @@ $$ (a, b) + (c, d) = \bigl(a + c,\ b + d - P(a, c)\bigr) , \qquad (a, b)(c, d) =
 :::
 
 ::: lemma lem:dgen-witt (The ring of pairs) {lean="none: Mathlib has the ring structure for every length, and we did not look for these formulas in length two"}
+
 1. $W_2(k)$ is a commutative ring with $0 = (0, 0)$ and $1 = (1, 0)$.
 2. We have $p \cdot (a, b) = (0, a^p)$. The ideal $p\,W_2(k)$ is the kernel of the homomorphism $W_2(k) \to k$, $(a, b) \mapsto a$. It is also the set of all $x$ with $px = 0$, and $p^2 = 0$ in $W_2(k)$.
 3. The map $\sigma(a, b) = (a^p, b^p)$ is an automorphism of the ring $W_2(k)$, and $\sigma(x) - x^p \in p\,W_2(k)$.
@@ -78,6 +79,7 @@ Put $\delta(y) = y^{p-1}\,dy + du(\tilde{y})$. By the first rule it does not dep
 :::
 
 ::: example ex:dgen-lifts (Lifts on the line and its parts)
+
 1. On $\mathbb{A}^1$ or $\mathbb{G}_m$ take $G_1(z) = z^p$. Then $u_1(z) = 0$ and $f_1(dz') = z^{p-1}\,dz$. On $\mathbb{G}_m$ this says $f_1\bigl(\frac{dz'}{z'}\bigr) = \frac{dz}{z}$.
 2. Take $G_2(z) = z^p + p\,g(z)$ with any function $g$. Then $f_2(dz') = z^{p-1}\,dz + dg$ and $h_{12}(dz') = g$. The closed form changes, and its class does not.
 3. Let $p = 3$ and $X = \mathbb{P}^1$ with the coordinates $z$ on $U_0$ and $w = z^{-1}$ on $U_1$. Take $G_0(z) = z^3$ on $U_0$ and $G_1(w) = w^3 + 3w$ on $U_1$. In the coordinate $z$ we have $G_1(z) = (w^3 + 3w)^{-1} = z^3(1 + 3z^2)^{-1} = z^3 - 3z^5$, since $9 = 0$. So $h_{01}(dz') = -z^5$, and
@@ -139,6 +141,7 @@ Let $X$ be smooth and proper with a lift, of any dimension. The maps $\Phi^i$ wi
 :::
 
 ::: example ex:dgen-surfaces (Curves and surfaces)
+
 1. A smooth proper curve has dimension $1 < p$ and a lift (@exr:dgen-lift-affine). So its sequence degenerates in every characteristic. We knew this from @prop:adrc-curves by duality.
 2. Let $X \subset \mathbb{P}^3$ be a smooth surface with an equation $g$ of degree $s$. Lift the coefficients of $g$ to $W_2(k)$. The result defines a lift of $X$, because a partial derivative that is a unit modulo $p$ is a unit modulo $p^2$ (@def:smo-smooth). For $p \geq 3$ the corollary gives $\dim_k H^2_{\mathrm{dR}}(X/k) = h^{0,2} + h^{1,1} + h^{2,0}$, for example $1 + 20 + 1 = 22$ for $s = 4$. This is the number of @ex:adrc-surfaces, where we found it from zeros in the diamond.
 :::

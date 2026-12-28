@@ -38,27 +38,32 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:dgen-closed-forms
+
 1. The exponents $11$ and $5$ are $\equiv 2$ modulo $3$, and $z^3\,dz = d(z^4)$ because $4 = 1$ in $k$. So $\omega = (z^{11} + 2z^5)\,dz + d(z^4)$ and $C(\omega) = (z'^3 + 2z')\,dz'$.
 2. We have $d\omega = 3x^2y^2\,dy \wedge dx + 3x^2y^2\,dx \wedge dy = 0$. By @eq:dgen-cartier-rules $C(y^3 \cdot x^2\,dx) = y'\,dx'$ and $C(x^3 \cdot y^2\,dy) = x'\,dy'$. So $C(\omega) = y'\,dx' + x'\,dy' = d(x'y') \neq 0$, and $\omega$ is not exact. With $h = xy$ we get $h^2\,dh = x^2y^2(y\,dx + x\,dy) = \omega$. This agrees with the rule $C(h^2\,dh) = dh'$.
 :::
 
 ::: solution exr:dgen-witt-sum
+
 1. For $p = 2$ we have $P(a, c) = ac$. So $(1, 1) + (1, 0) = (0,\ 1 + 0 - 1) = (0, 0)$, and $(1, 1) = -1$ is the number $3$.
 2. We have $x^2 = (\alpha^2, 0)$ and $P(\alpha^2, \alpha) = \alpha^3 = 1$. So $x^2 + x = (\alpha^2 + \alpha, -1) = (1, 1)$, and $x^2 + x + 1 = (1, 1) + (1, 0) = 0$ by part 1. In $W_2(\mathbb{F}_4)$ we have $4 = 0$ by @lem:dgen-witt. So $T \mapsto x$ defines a homomorphism from $(\mathbb{Z}/4)[T]/(T^2 + T + 1)$ to $W_2(\mathbb{F}_4)$. Its image $S$ goes onto $\mathbb{F}_4$. For each $a \in \mathbb{F}_4$ the set $S$ contains some $(a, b)$, hence $2(a, b) = (0, a^2)$. These are all pairs $(0, b)$, so the map is onto. Both rings have $16$ elements, so it is bijective.
 :::
 
 ::: solution exr:dgen-twist
+
 1. The coefficients are replaced by their $p$th powers, so $X' : y^2 = x^3 + t^5x + 1$. For $a \in \mathbb{F}_p$ we have $a^p = a$. Then the equations do not change.
 2. The derivatives of $x^2 + xy + y^2 - tz^2$ by $x$ and $y$ are $y$ and $x$. If both are $0$ at a point, then $tz^2 = 0$, so $z = 0$ too. This is no point of $\mathbb{P}^2$, and $X$ is smooth. Let $(x : y : z)$ be a point of $X(k)$. We can take polynomials $x, y, z \in \mathbb{F}_2[t]$ without a common factor. For $t = 0$ we get $x(0)^2 + x(0)y(0) + y(0)^2 = 0$ in $\mathbb{F}_2$. This holds only for $x(0) = y(0) = 0$. So $t$ divides $x$ and $y$, and $t^2$ divides $tz^2$. Then $t$ divides $z$, which is a contradiction. The equation of $X'$ is $x^2 + xy + y^2 = t^2z^2$, and $(t : 0 : 1)$ is a point of $X'(k)$.
 :::
 
 ::: solution exr:dgen-cartier-map
+
 1. Both sides are additive in $f$, and the coefficients of $f$ go to themselves on both sides. So let $f = z^m$. Then $D^{p-1}(z^m) = m(m - 1) \cdots (m - p + 2)\,z^{m-p+1}$. The product has $p - 1$ consecutive factors. If $m \not\equiv -1$ modulo $p$, one of them is divisible by $p$, and $C(z^m\,dz) = 0$ as well. If $m = pl + p - 1$, the product is $(p - 1)! \equiv -1$ by Wilson's theorem. So $-D^{p-1}(z^m) = z^{pl} = F^\ast(z'^l)$, and $C(z^m\,dz) = z'^l\,dz'$.
 2. The polynomial has the degree $8 < 9$, so only the coefficient of $z^4$ counts. The powers of $1 + z + z^2$ have the middle coefficients $1, 1, 3, 7, 19$. So the result is $19\,dz' = 4\,dz'$.
 3. By @eq:dgen-cartier-rules $C(h^{p-1}\,dh) = dh' = g\,dz'$ with $F^\ast g = D(h)^p$. Now use part 1. For $p = 2$ the product rule gives $D(h\,D(h)) = D(h)^2 + h\,D^2(h)$. Here $D^2(z^m) = m(m - 1)z^{m-2} = 0$, and $D(h)^2 = -D(h)^2$.
 :::
 
 ::: solution exr:dgen-supersingular
+
 1. All exponents in $(x^3 + 1)^{(p-1)/2}$ are divisible by $3$, and $p - 1 \equiv 1$ modulo $3$. So $c = 0$. Since $3$ and $p - 1$ have no common factor, $x \mapsto x^3$ is a bijection of $\mathbb{F}_p$. So for each $y \in \mathbb{F}_p$ there is exactly one $x$ with $x^3 = y^2 - 1$. This gives $p$ points and the point $O$.
 2. We have $\frac{dx}{y} = \frac{y^4\,dx}{y^5} = y^{-5}(x^6 + 2x^3 + 1)\,dx$ and $d(y^{-5}) = 0$. So we integrate the polynomial: $g = y^{-5}(3x^7 + 3x^4 + x)$. Indeed $7 \cdot 3 = 21 = 1$ and $4 \cdot 3 = 12 = 2$ modulo $5$.
 3. The curve $E$ has a lift by @exr:dgen-lift-affine, and $1 < p$. So @thm:dgen-deligne-illusie applies. The map $F^\ast$ on forms of degree $1$ is $0$, since $d(y^p) = 0$. So on cohomology it is the composite
@@ -69,6 +74,7 @@ title: Solutions
 :::
 
 ::: solution exr:dgen-hodge-twist
+
 1. The Hodge numbers are part 3 of @lem:dgen-twist. The total Čech complex of forms of $X'$ is that of $X$, tensored with $k$ along $c \mapsto c^p$. This operation is exact, so it does not change the dimensions of the cohomology.
 2. The curve $E'$ has the equation $y^2 = f'(x)$, where $f'$ has the $p$th powers of the coefficients of $f$. The map $a \mapsto a^p$ is a homomorphism, so the coefficient is $c^p$.
 3. Let $q = p^2$. The proof of part 3 of @prop:dgen-hasse works for $k$ with $q$ in the place of $p$. The degree of $f^{(q-1)/2}$ is $\frac{3}{2}(q - 1) < 2(q - 1)$. So $\#E(k) \equiv 1 - a$, where $a$ is the coefficient of $x^{q-1}$ in $f^{(q-1)/2}$. Since $\frac{q-1}{2} = \frac{p-1}{2}(1 + p)$, this polynomial is the product of $\sum_l a_lx^l = f^{(p-1)/2}$ and its $p$th power $\sum_m a_m^px^{pm}$. We need $l + pm = p^2 - 1$, so $l \equiv -1$ modulo $p$. From $l \leq \frac{3}{2}(p - 1) < 2p - 1$ we get $l = p - 1$ and $m = p - 1$. So $a = c \cdot c^p$.
@@ -98,6 +104,7 @@ So $c = 0$ for $p = 3$ and $p = 17$. By @thm:rrsf-weil-bound $N$ lies in an inte
 :::
 
 ::: solution exr:dgen-lift-affine
+
 1. A point of $X$ has an affine open neighbourhood with a standard smooth ring $B = k[z_1, \dots, z_n]/(g_1, \dots, g_r)$. Lift the coefficients of the $g_\nu$ to $W_2(k)$, and let $\tilde{B}$ be the quotient of $W_2(k)[z_1, \dots, z_n]$ by the new polynomials. The Jacobian minor of @def:smo-smooth is a unit modulo $p$. So it is a unit in $\tilde{B}$, and $\tilde{B}$ is smooth over $W_2(k)$.
 
    Let $\tilde{B}_1$, $\tilde{B}_2$ be the rings of two lifts of $U = \operatorname{Spec} B$. The homomorphism $\tilde{B}_1 \to B = \tilde{B}_2/p\tilde{B}_2$ lifts to a homomorphism $\psi : \tilde{B}_1 \to \tilde{B}_2$ over $W_2(k)$. The argument is the first step in the proof of @lem:cohb-affine-deformation, with $W_2(k)$ as the base ring. Modulo $p$ the map $\psi$ is the identity of $B$. By @eq:dgen-divide it is also bijective from $p\tilde{B}_1$ to $p\tilde{B}_2$. So $\psi$ is bijective.
@@ -110,6 +117,7 @@ So $c = 0$ for $p = 3$ and $p = 17$. By @thm:rrsf-weil-bound $N$ lies in an inte
 :::
 
 ::: solution exr:dgen-product-curves
+
 1. Let $\omega_1$, $\omega_2$ be the sheaves of forms on the two curves. The degree of $\omega_1 \otimes \mathcal{L}$ is more than $2g_1 - 2$. So $H^1(C_1, \omega_1 \otimes \mathcal{L}) = 0$ by @cor:rrcv-vanishing, and in the same way $H^1(C_2, \omega_2 \otimes \mathcal{M}) = 0$. We have $\Omega^1_X = (\omega_1 \boxtimes \mathcal{O}) \oplus (\mathcal{O} \boxtimes \omega_2)$ and $\Omega^2_X = \omega_1 \boxtimes \omega_2$ (@prop:smo-sheaf-rules). By @thm:cech-kunneth
    $$ H^2(X, \Omega^1_X \otimes \mathcal{N}) = H^1(\omega_1 \otimes \mathcal{L}) \otimes H^1(\mathcal{M}) \ \oplus\ H^1(\mathcal{L}) \otimes H^1(\omega_2 \otimes \mathcal{M}) = 0 . $$
    Every summand of $H^1(X, \Omega^2_X \otimes \mathcal{N})$ and of $H^2(X, \Omega^2_X \otimes \mathcal{N})$ has a factor $H^1(\omega_1 \otimes \mathcal{L})$ or $H^1(\omega_2 \otimes \mathcal{M})$, so it is $0$. The other groups with $i + j > 2$ are $0$ by dimension.
@@ -119,6 +127,7 @@ So $c = 0$ for $p = 3$ and $p = 17$. By @thm:rrsf-weil-bound $N$ lies in an inte
 :::
 
 ::: solution exr:dgen-obstruction
+
 1. Let $\tilde{y}$ be a section of $A_\mu$, and let $G_\lambda(\tilde{x}) = \tilde{x}^p + pu_\lambda(\tilde{x})$. The map $\psi = \psi_{\lambda\mu}$ is the identity on $pA_\lambda = p\mathcal{O}_X = pA_\mu$. So $\psi G_\lambda\psi^{-1}(\tilde{y}) = \tilde{y}^p + pu_\lambda(\psi^{-1}\tilde{y})$. This is a lift of Frobenius on $A_\mu$, and by @eq:dgen-divided its map is again $f_\lambda$. Part 3 of @lem:dgen-frobenius-lift for the two lifts $\psi G_\lambda\psi^{-1}$ and $G_\mu$ gives a linear map $h_{\lambda\mu}$ with
    $$ p\,h_{\lambda\mu}(dy') = G_\mu(\tilde{y}) - \psi_{\lambda\mu}G_\lambda\psi_{\lambda\mu}^{-1}(\tilde{y}) , \qquad f_\mu - f_\lambda = d \circ h_{\lambda\mu} . $$
 2. We conjugate the first formula with $\psi_{\mu\nu}$, which does not change the left side, and add the formula for $h_{\mu\nu}$. On $A_\nu$ we get

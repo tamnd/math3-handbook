@@ -58,7 +58,7 @@ All these maps are isomorphisms.
 The map $C^{-1}$ is the **Cartier isomorphism** of $X$. Its inverse is called $C$.
 
 ::: example ex:dgen-line-three (The line for $p = 3$)
-Let $B = k[z]$. Then $B' = k[z']$ and $F^\ast z' = z^3$. The theorem claims $\ker d = k[z^3]$, and that the classes of $z^2\,dz$, $z^5\,dz$, $z^8\,dz$, … are a basis of the cokernel of $d$. This is @eq:dgen-line. We have
+Let $B = k[z]$. Then $B' = k[z']$ and $F^\ast z' = z^3$. The theorem claims $\ker d = k[z^3]$, and that the classes of $z^2\,dz$, $z^5\,dz$, $z^8\,dz$ and so on are a basis of the cokernel of $d$. This is @eq:dgen-line. We have
 $$ C^{-1}\bigl((z'^2 - z' + 1)\,dz'\bigr) = [(z^6 - z^3 + 1)z^2\,dz] = [(z^8 - z^5 + z^2)\,dz] . $$
 In the other direction take $\omega = (z^8 + z^7 + 2z^2 + z)\,dz$. The forms $z^7\,dz = d(2z^8)$ and $z\,dz = d(2z^2)$ are exact. So $C([\omega]) = (z'^2 + 2)\,dz'$. For a polynomial in any characteristic $p$ we keep the exponents $mp - 1$ and send $z^{mp-1}\,dz$ to $z'^{m-1}\,dz'$.
 :::
