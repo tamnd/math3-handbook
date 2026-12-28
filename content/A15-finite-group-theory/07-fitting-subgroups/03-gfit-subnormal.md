@@ -26,7 +26,7 @@ with the orders 2, 4, 8 and 16. Each group has index 2 in the next one, so each 
 The two lower rows show the twelve subgroups of $D_8$ that are not normal. Their chains go up to $D_8$ through two copies of $D_4$. Each line means that the lower group is normal in the upper one.
 :::
 
-This holds for every finite nilpotent group. If $S < G$, then $S < N_G(S)$ by @prop:solv-normalizers-grow, and we can climb until we reach $G$. So each subgroup of a finite nilpotent group is subnormal. The converse is an exercise. In $S_3$ the subgroup $\langle (1\ 2) \rangle$ is not subnormal, because the only proper normal subgroups of $S_3$ have orders 1 and 3.
+This holds for every finite nilpotent group. If $S < G$, then $S < N_G(S)$ by @prop:solv-normalizers-grow, and we can climb until we reach $G$. So each subgroup of a finite nilpotent group is subnormal. The converse is @exr:gfit-all-subnormal. In $S_3$ the subgroup $\langle (1\ 2) \rangle$ is not subnormal, because the only proper normal subgroups of $S_3$ have orders 1 and 3.
 
 This last argument is general: if $S \ne G$ is subnormal, then we may leave out repetitions in @eq:gfit-chain. So $S$ lies in the proper normal subgroup $S_{m-1}$ of $G$. We use this often for induction on $|G|$. Four more rules follow directly from the definition. Let $S$ be subnormal in $G$.
 
