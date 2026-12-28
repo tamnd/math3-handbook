@@ -26,7 +26,7 @@ Take two different points $x_1, x_2$ and two different points $y_1, y_2$. How ma
 
 In $G_1$ we need $v = au$. So $a = v/u$, and then $b = y_1 - ax_1$. There is exactly one such map. In $G_2$ we need $v = au$ with a square $a$, or $v = au^3$ with an $a$ that is not a square. The numbers $v/u$ and $v/u^3$ differ by the square $u^2$. So both are squares or both are not. If they are squares, only the first form is possible, and otherwise only the second. Again there is exactly one map.
 
-So each group moves any ordered pair of different points to any other ordered pair, by exactly one element.
+So in each group exactly one element moves a given ordered pair of different points to another given pair.
 
 ## Where they differ
 
@@ -58,7 +58,7 @@ Let $N$ be the subgroup of the translations and $H$ the stabilizer of 0. The que
 
 1. Which groups can occur as $H$? We have seen a cyclic group and a quaternion group (Section 6.4).
 2. Which groups can occur as $N$? In our example $N$ is abelian (Section 6.6).
-3. Which groups move each ordered pair of different points to each other one by exactly one element (Section 6.7)?
+3. Take any two ordered pairs, each of two different points. In which groups does exactly one element always move the first pair to the second (Section 6.7)?
 
 ::: check chk:frbg-opening
 1. Find the fixed point of the map $x \mapsto (1 + i)x^3 + 1$.

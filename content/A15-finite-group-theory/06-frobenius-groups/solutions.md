@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:frbg-theorem
-1. For $g \notin H$ the intersection $H \cap gHg^{-1}$ is the group $V_4$ of the identity and the products of two disjoint transpositions. So the condition holds if $M$ contains this group, that is, for $M = V_4$ and $M = H$.
+1. For $g \notin H$ the intersection $H \cap gHg^{-1}$ is the group $V_4$ of the identity and the products of two disjoint transpositions. So the condition holds exactly if $M$ contains this group, that is, for $M = V_4$ and $M = H$.
 2. The element $r^3$ is central. The three conjugates of $H$ contain two reflections each, and these are different. So the conjugates meet in $M$, and the theorem applies. The set $N$ consists of all elements other than the six reflections. It is the group $\langle r \rangle$, and $|N| = |G : H||M| = 3 \cdot 2$.
 3. In Step 1 we need $hDh^{-1} = D$ for $h \in H$. In Step 3 we need the characters of the quotient $H/M$.
 :::
@@ -193,7 +193,7 @@ Let $x \in Q_1$ have order 4, and put $y = txt^{-1}$. Then $tyt^{-1} = \pm xy$. 
 
 *Part 3.* We have $K \le \mathrm{SL}_2(5)$, since all three determinants are 1. The order 24 is prime to 5. By the first part of @ex:frbg-sl25 $\mathbb{F}_5^2 \rtimes K$ is a Frobenius group, of order $25 \cdot 24 = 600$. The orbits of $K$ on the 24 nonzero vectors have 24 elements, so there is one orbit. So the group is 2-transitive on the 25 vectors. Its order is $25 \cdot 24$, so it is sharply 2-transitive (@lem:prim-one-point-more).
 
-No. The near-field has a multiplicative group isomorphic to $K$. The near-field of @ex:frbg-dickson with $q = 5$ is another one. The nonzero squares in $\mathbb{F}_{25}$ form a cyclic group of order 12 under $\circ$, and $K$ has no element of order 12. Indeed the square of such an element would have order 6, and its fourth power would have order 3 and commute with an element of order 4. But an element of order 3 of $K$ permutes the subgroups of order 4 without fixing one.
+No. This near-field has a multiplicative group isomorphic to $K$. The near-field of @ex:frbg-dickson with $q = 5$ is another one. The nonzero squares in $\mathbb{F}_{25}$ form a cyclic group of order 12 under $\circ$, and $K$ has no element of order 12. Indeed the square of such an element would have order 6, and its fourth power would have order 3 and commute with an element of order 4. But an element of order 3 of $K$ permutes the subgroups of order 4 without fixing one.
 :::
 
 ::: solution exr:frbg-prime-near-field
@@ -217,7 +217,7 @@ Let $N_i$ be the kernel that belongs to $H_i$. By @exr:frbg-fitting both $N_1$ a
 
 *Part 3.* Let $x$ and $y$ be elements other than 1 that lie in different subgroups $U_1$ and $U_2$ of the partition. Let $m$ be the order of $x$. Then $xy$ lies in neither $U_1$ nor $U_2$, so it lies in a third subgroup $U_3$. Since $U$ is abelian, $(xy)^m = x^my^m = y^m$. This element lies in $U_3 \cap U_2 = 1$. So $y^m = 1$, and the order of $y$ divides the order of $x$. By symmetry the two orders are equal.
 
-Two elements $x, x' \ne 1$ of the same subgroup have the same order as an element $y \ne 1$ of another one. So all elements other than 1 have the same order. A power of an element has prime order, so this order is a prime $p$.
+Two elements $x, x' \ne 1$ of the same subgroup have the same order as an element $y \ne 1$ of another one. So all elements other than 1 have the same order. Each element other than 1 has a power of prime order, so this order is a prime $p$.
 :::
 
 ::: solution exr:frbg-self-centralizing

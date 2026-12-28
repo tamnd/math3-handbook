@@ -1,7 +1,7 @@
 ---
 title: "Gần trường"
 source: content/A15-finite-group-theory/06-frobenius-groups/07-frbg-near-fields.md
-source_hash: "65123037"
+source_hash: "9fc6366a"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Trong mỗi nhóm trong hai nhóm của Mục 6.1, có đúng một phần tử 
 ::: definition def:frbg-near-field (Gần trường) {lean="none: Mathlib không có các gần trường"}
 Một **gần trường** là một tập $K$ với một phép cộng và một phép nhân $\circ$ sao cho
 
-1. $(K, +)$ là một nhóm abel, có phần tử không được ký hiệu là 0,
+1. $(K, +)$ là một nhóm abel, và 0 là phần tử không của nó,
 2. $(K \setminus \{0\}, \circ)$ là một nhóm, với phần tử đơn vị được gọi là 1,
 3. $a \circ 0 = 0$ với mọi $a \in K$,
 4. $(a + b) \circ c = a \circ c + b \circ c$ với mọi $a, b, c \in K$.

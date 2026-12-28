@@ -1,7 +1,7 @@
 ---
 title: "Các hạt nhân Frobenius là lũy linh"
 source: content/A15-finite-group-theory/06-frobenius-groups/06-frbg-nilpotent.md
-source_hash: "7ff31974"
+source_hash: "f3da13de"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,8 +33,8 @@ Phân hoạch được dùng trong chứng minh, cho nhóm $U = A_4$ với $M = 
 ::: example ex:frbg-fixed-vector (Giả thiết về đặc số)
 Cho $U = A_4$, $M = V_4$ và $K = \langle (1\ 2\ 3) \rangle$.
 
-1. Cho $U$ tác động lên $\mathbb{Q}^4$ bằng cách hoán vị các tọa độ, và cho $V$ là không gian con gồm các vectơ có tổng các tọa độ bằng 0. Không phải mọi phần tử của $M$ đều tác động tầm thường. Bổ đề bảo đảm có một vectơ khác 0 được $K$ giữ cố định, và $(1, 1, 1, -3)$ là một vectơ như thế.
-2. Trên một trường đặc số 2, kết luận có thể sai. Cho $\mathbb{F}_4 = \{0, 1, \omega, \omega^2\}$, và lấy nhóm các ma trận $\begin{pmatrix} a & b \\ 0 & a^{-1} \end{pmatrix}$ với $a \ne 0$ và $b$ trong $\mathbb{F}_4$. Nó có cấp 12. Các ma trận có $a = 1$ tạo thành một nhóm con chuẩn tắc $M$ cấp 4, và các ma trận đường chéo tạo thành một nhóm con $K$ cấp 3. Đây là một nhóm Frobenius. Bây giờ $K$ chỉ giữ cố định 0 trong $\mathbb{F}_4^2$, vì $\omega \ne 1$ và $\omega^{-1} \ne 1$. Nhưng $M$ không tác động tầm thường.
+1. Cho $U$ tác động lên $\mathbb{Q}^4$ bằng cách hoán vị các tọa độ, và cho $V$ là không gian con gồm các vectơ có tổng các tọa độ bằng 0. Không phải mọi phần tử của $M$ đều tác động như phép đồng nhất. Bổ đề bảo đảm có một vectơ khác 0 được $K$ giữ cố định, và $(1, 1, 1, -3)$ là một vectơ như thế.
+2. Trên một trường đặc số 2, kết luận có thể sai. Cho $\mathbb{F}_4 = \{0, 1, \omega, \omega^2\}$, và lấy nhóm các ma trận $\begin{pmatrix} a & b \\ 0 & a^{-1} \end{pmatrix}$ với $a \ne 0$ và $b$ trong $\mathbb{F}_4$. Nó có cấp 12. Các ma trận có $a = 1$ tạo thành một nhóm con chuẩn tắc $M$ cấp 4, và các ma trận đường chéo tạo thành một nhóm con $K$ cấp 3. Đây là một nhóm Frobenius. Bây giờ $K$ chỉ giữ cố định 0 trong $\mathbb{F}_4^2$, vì $\omega \ne 1$ và $\omega^{-1} \ne 1$. Nhưng $M$ không tác động như phép đồng nhất.
 :::
 
 ## Định lý Thompson
@@ -58,7 +58,7 @@ Cho $\alpha$ là tự đẳng cấu và $r$ là cấp nguyên tố của nó. Ta
 
 Trước hết xét số nguyên tố $p$. Cho $P$ là một $p$-nhóm con Sylow của $G$. Nó chứa $p$-nhóm con chuẩn tắc $V$. Nhóm $P/V$ là một nhóm con Sylow của nhóm lũy linh $G/V$, nên nó chuẩn tắc (@thm:solv-finite-nilpotent). Do đó $P \trianglelefteq G$.
 
-Bây giờ cho $q \ne p$ là một ước nguyên tố của $|G|$. Theo phần 2 của @prop:frbg-automorphism, có một $q$-nhóm con Sylow bất biến $Q$ của $G$. Thu hẹp của $\alpha$ trên $Q$ có cấp $r$ và không có điểm bất động. Vậy $U = Q \rtimes \langle \alpha \rangle$ là một nhóm Frobenius với hạt nhân $Q$ và phần bù $\langle \alpha \rangle$. Ở đây ta dùng việc $r$ là số nguyên tố. Nhóm $U$ tác động lên $V$: phần tử $x \in Q$ gửi $v$ tới $xvx^{-1}$, và $\alpha$ gửi $v$ tới $\alpha(v)$. Các ánh xạ này khớp với nhau, vì $\alpha(xvx^{-1}) = \alpha(x)\alpha(v)\alpha(x)^{-1}$. Chúng tuyến tính trên $\mathbb{F}_p$, và $p$ không phải là ước của $|Q|$. Hơn nữa $\langle \alpha \rangle$ chỉ giữ cố định phần tử 1 của $V$, tức là vectơ 0. Theo @lem:frbg-fixed-vector, $Q$ tác động tầm thường lên $V$. Vậy mỗi phần tử của $Q$ giao hoán với mỗi phần tử của $V$.
+Bây giờ cho $q \ne p$ là một ước nguyên tố của $|G|$. Theo phần 2 của @prop:frbg-automorphism, có một $q$-nhóm con Sylow bất biến $Q$ của $G$. Thu hẹp của $\alpha$ trên $Q$ có cấp $r$ và không có điểm bất động. Vậy $U = Q \rtimes \langle \alpha \rangle$ là một nhóm Frobenius với hạt nhân $Q$ và phần bù $\langle \alpha \rangle$. Ở đây ta dùng việc $r$ là số nguyên tố. Nhóm $U$ tác động lên $V$: phần tử $x \in Q$ gửi $v$ tới $xvx^{-1}$, và $\alpha$ gửi $v$ tới $\alpha(v)$. Các ánh xạ này khớp với nhau, vì $\alpha(xvx^{-1}) = \alpha(x)\alpha(v)\alpha(x)^{-1}$. Chúng tuyến tính trên $\mathbb{F}_p$, và $p$ không phải là ước của $|Q|$. Hơn nữa $\langle \alpha \rangle$ chỉ giữ cố định phần tử 1 của $V$, tức là vectơ 0. Theo @lem:frbg-fixed-vector, $Q$ tác động lên $V$ như phép đồng nhất. Vậy mỗi phần tử của $Q$ giao hoán với mỗi phần tử của $V$.
 
 Vì thế nhóm $QV$ là tích trực tiếp $Q \times V$, và $Q$ là $q$-nhóm con Sylow duy nhất của nó. Vậy $Q$ là nhóm con đặc trưng của $QV$. Nhưng $QV/V$ là một $q$-nhóm con Sylow của nhóm lũy linh $G/V$. Do đó $QV/V$ chuẩn tắc trong $G/V$, và $QV$ chuẩn tắc trong $G$. Theo @lem:prim-characteristic, $Q \trianglelefteq G$.
 
@@ -97,7 +97,7 @@ $$
 trên $\mathbb{F}_5$. Khi đó $c^3 = 1$, $a^2 = -1$ và $aca^{-1} = c^{-1}$. Nhóm $G = V \rtimes \langle c \rangle$ có cấp 75. Nó không lũy linh, vì $c$ không giao hoán với các phần tử của $V$. Ánh xạ $\alpha(v, c^k) = (av, c^{-k})$ là một tự đẳng cấu cấp 4 của $G$. Giả sử nó giữ cố định $(v, c^k)$. Khi đó $c^{2k} = 1$, nên $c^k = 1$. Ngoài ra $av = v$, nên $v = a^2v = -v$, và ta được $v = 0$. Vậy $\alpha$ không có điểm bất động. Bình phương của nó $(v, c^k) \mapsto (-v, c^k)$ giữ cố định ba lũy thừa của $c$. Trong chứng minh trên, Bước 2 không còn đúng với $q = 3$: nhóm $\langle c \rangle \rtimes \langle \alpha \rangle$ không phải là một nhóm Frobenius.
 :::
 
-Điều gì vẫn đúng? Một nhóm hữu hạn có một tự đẳng cấu không có điểm bất động cấp bất kỳ là giải được. Rowley suy ra điều này từ định lý phân loại các nhóm đơn hữu hạn [@rowley1995]. Với một cấp nguyên tố $r$, ta biết nhiều hơn. Higman chứng minh rằng lớp lũy linh của $G$ bị chặn bởi một số chỉ phụ thuộc vào $r$ [@higman1957]. Với $r = 2$, cận này là 1, và với $r = 3$, nó là 2.
+Điều gì vẫn đúng? Một nhóm hữu hạn có một tự đẳng cấu không có điểm bất động, với cấp bất kỳ, thì giải được. Rowley suy ra điều này từ định lý phân loại các nhóm đơn hữu hạn [@rowley1995]. Với một cấp nguyên tố $r$, ta biết nhiều hơn. Higman chứng minh rằng lớp lũy linh của $G$ bị chặn bởi một số chỉ phụ thuộc vào $r$ [@higman1957]. Với $r = 2$, cận này là 1, và với $r = 3$, nó là 2.
 
 ::: check chk:frbg-nilpotent
 1. Cho $S_3$ tác động lên $\mathbb{Q}^3$ bằng cách hoán vị các tọa độ, và cho $V$ là không gian con gồm các vectơ có tổng các tọa độ bằng 0. Tìm một vectơ khác 0 trong $V$ được phần bù $\langle (1\ 2) \rangle$ giữ cố định.

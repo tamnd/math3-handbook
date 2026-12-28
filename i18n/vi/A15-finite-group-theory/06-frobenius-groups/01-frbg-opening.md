@@ -1,7 +1,7 @@
 ---
 title: "Chín điểm được di chuyển theo hai cách"
 source: content/A15-finite-group-theory/06-frobenius-groups/01-frbg-opening.md
-source_hash: "06babc6c"
+source_hash: "5b7b084c"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Gọi $N$ là nhóm con gồm các phép tịnh tiến và $H$ là nhóm con ổ
 
 1. Những nhóm nào có thể xuất hiện làm $H$? Ta đã thấy một nhóm cyclic và một nhóm quaternion (Mục 6.4).
 2. Những nhóm nào có thể xuất hiện làm $N$? Trong ví dụ của ta, $N$ là abel (Mục 6.6).
-3. Những nhóm nào có đúng một phần tử đưa mỗi cặp có thứ tự gồm hai điểm khác nhau tới mỗi cặp khác như thế (Mục 6.7)?
+3. Xét hai cặp có thứ tự bất kỳ, mỗi cặp gồm hai điểm khác nhau. Trong những nhóm nào luôn có đúng một phần tử đưa cặp thứ nhất tới cặp thứ hai (Mục 6.7)?
 
 ::: check chk:frbg-opening
 1. Tìm điểm bất động của ánh xạ $x \mapsto (1 + i)x^3 + 1$.

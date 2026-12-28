@@ -63,7 +63,7 @@ Vậy $\langle \theta, \theta \rangle_G = 1$. Ngoài ra $\theta(1) = \psi(1) > 0
 :::
 
 ::: example ex:frbg-wielandt-s4 (Nhóm đối xứng trên bốn điểm)
-Cho $G = S_4$, cho $H$ là một nhóm con nhị diện cấp 8, và cho $M = V_4$. Tập $H \setminus M$ chứa hai chuyển vị và hai 4-chu trình. Ba liên hợp của nó chứa 6 chuyển vị và 6 chu trình độ dài 4. Phần còn lại là $N = A_4$, với $|N| = 3 \cdot 4 = 12$. Nhóm $H/M$ có cấp 2. Cho $\psi$ là đặc trưng khác 1 của nó. Khi đó $\theta_\psi$ bằng 1 trên $A_4$ và bằng $-1$ ở ngoài $A_4$. Đó chính là dấu.
+Cho $G = S_4$, cho $H$ là một nhóm con nhị diện cấp 8, và cho $M = V_4$. Tập $H \setminus M$ chứa hai chuyển vị và hai 4-chu trình. Ba liên hợp của nó chứa 6 chuyển vị và 6 chu trình độ dài 4. Phần còn lại là $N = A_4$, với $|N| = 3 \cdot 4 = 12$. Nhóm $H/M$ có cấp 2. Cho $\psi$ là đặc trưng khác 1 của nó. Khi đó $\theta_\psi$ bằng 1 trên $A_4$ và bằng $-1$ ở ngoài $A_4$. Đó chính là đặc trưng dấu.
 :::
 
 Trong ví dụ này, $M$ chuẩn tắc trong $G$, và định lý không nói gì nhiều hơn định lý của Frobenius cho $G/M \cong S_3$. Ví dụ tiếp theo thì khác.

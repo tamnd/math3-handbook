@@ -63,7 +63,7 @@ $$
 :::
 
 ::: figure fig:frbg-isometry {fig=a15-frbg-isometry width=0.95}
-The two class functions $\alpha$ and $\beta$ of $D_5$ (left) and the class functions of $A_5$ induced from them (right). The bars show the values on the conjugacy classes, and the numbers below give the sizes of the classes. The values on the two classes of rotations do not change. All other values are 0.
+The two class functions $\alpha$ and $\beta$ of $D_5$ (left) and the class functions of $A_5$ induced from them (right). The bars show the values on the conjugacy classes, and the numbers below give the sizes of the classes. The values on the two classes of rotations other than 1 do not change. All other values are 0.
 :::
 
 The example shows how the method works for an unknown group. Suppose that we know only $L$. Then we know the inner products of the induced functions. This leaves few possibilities for the irreducible characters of $G$ that occur in them, and for their signs. Each possibility gives equations between degrees, although we do not know $G$. In @exr:frbg-self-centralizing you find them for simple groups with such a subgroup $L$ of order 10.

@@ -63,7 +63,7 @@ Các phép kiểm thử liệt kê mọi phần tử của nhiều nhóm khác n
 
 Có bao nhiêu nhóm Frobenius có cấp nhiều nhất là 60, sai khác một đẳng cấu? Với các định lý của chương này, ta có thể tìm chúng bằng tay.
 
-Cho $|N| = n$ và $|H| = d$. Khi đó $d$ là ước của $n - 1$ và $nd \le 60$, nên $d \le 7$. Một phần bù chỉ có các nhóm con cyclic trong số các nhóm con cấp $pq$. Với $d \le 7$, điều này có nghĩa là $H$ cyclic: các nhóm khác có những cấp này là $V_4$ và $S_3$. Theo @cor:frbg-kernel, $N$ lũy linh, và $d$ là ước của $|P| - 1$ với mỗi nhóm con Sylow $P \ne 1$ của $N$.
+Cho $|N| = n$ và $|H| = d$. Khi đó $d$ là ước của $n - 1$ và $nd \le 60$, nên $d \le 7$. Mọi nhóm con cấp $pq$ của một phần bù đều cyclic. Với $d \le 7$, điều này có nghĩa là $H$ cyclic: các nhóm khác có những cấp này là $V_4$ và $S_3$. Theo @cor:frbg-kernel, $N$ lũy linh, và $d$ là ước của $|P| - 1$ với mỗi nhóm con Sylow $P \ne 1$ của $N$.
 
 $N$ có phải là abel không? Với $d$ chẵn, nó là abel, theo @prop:frbg-even. Với $d \ge 3$ lẻ, ta có $n \le 20$, và một nhóm con Sylow không abel $P$ có cấp 8 hoặc 16.
 

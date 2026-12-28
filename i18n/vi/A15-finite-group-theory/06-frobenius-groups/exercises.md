@@ -93,7 +93,7 @@ Một *phân hoạch* của một nhóm $U$ là một tập gồm ít nhất hai
 
 1. Chứng minh rằng mỗi nhóm Frobenius có một phân hoạch.
 2. Tìm một phân hoạch của $S_4$. Các nhóm con của nó có những cấp nào?
-3. Cho $U$ là một nhóm abel hữu hạn có một phân hoạch. Chứng minh rằng có một số nguyên tố $p$ với $x^p = 1$ với mọi $x \in U$.
+3. Cho $U$ là một nhóm abel hữu hạn có một phân hoạch. Chứng minh rằng có một số nguyên tố $p$ sao cho $x^p = 1$ với mọi $x \in U$.
 :::
 
 ::: exercise exr:frbg-self-centralizing {level=3}
@@ -101,7 +101,7 @@ Cho $G$ là một nhóm đơn hữu hạn không abel có một 5-nhóm con Sylo
 
 1. Có các đặc trưng bất khả quy $\Theta_1 \ne \Theta_2$ của $G$ có cùng bậc $f$ và một đặc trưng bất khả quy $\Psi$ có bậc $f + 1$ hoặc $f - 1$, và $1_G$ không nằm trong số đó.
 2. Bậc của mỗi đặc trưng bất khả quy khác $1_G$, $\Theta_1$, $\Theta_2$ và $\Psi$ là một bội của 5.
-3. Nếu $\Psi(1) = f + 1$, thì $f$ có số dư 3 modulo 5. Nếu $\Psi(1) = f - 1$, thì nó có số dư 2.
+3. Nếu $\Psi(1) = f + 1$, thì $f$ đồng dư với 3 modulo 5. Nếu $\Psi(1) = f - 1$, thì $f$ đồng dư với 2 modulo 5.
 
 Kiểm tra kết quả với $A_5$, nhóm có các bậc là 1, 3, 3, 4, 5.
 :::
@@ -116,7 +116,7 @@ Viết một chương trình dựng các gần trường của @ex:frbg-dickson 
 :::
 
 ::: exercise exr:frbg-lean-inverts {level=2 lean=true}
-Cho $\varphi$ là một đồng cấu từ một nhóm hữu hạn $G$ đến chính nó với $\varphi(\varphi(g)) = g$ với mọi $g$, và cho 1 là điểm bất động duy nhất của nó. Chứng minh trong Lean rằng $\varphi(g) = g^{-1}$ với mọi $g$, và rằng $G$ giao hoán. Hãy dùng `MonoidHom.FixedPointFree.commutatorMap_surjective`, tức là phần 1 của @prop:frbg-automorphism cho ánh xạ $x \mapsto x\varphi(x)^{-1}$, nhưng không dùng các bổ đề của Mathlib về các ánh xạ đối hợp.
+Cho $\varphi$ là một đồng cấu từ một nhóm hữu hạn $G$ đến chính nó sao cho $\varphi(\varphi(g)) = g$ với mọi $g$, và cho 1 là điểm bất động duy nhất của nó. Chứng minh trong Lean rằng $\varphi(g) = g^{-1}$ với mọi $g$, và rằng $G$ giao hoán. Hãy dùng `MonoidHom.FixedPointFree.commutatorMap_surjective`, tức là phần 1 của @prop:frbg-automorphism cho ánh xạ $x \mapsto x\varphi(x)^{-1}$, nhưng không dùng các bổ đề của Mathlib về các ánh xạ đối hợp.
 :::
 
 ## Cùng trao đổi

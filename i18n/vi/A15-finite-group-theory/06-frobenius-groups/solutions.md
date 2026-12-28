@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A15-finite-group-theory/06-frobenius-groups/solutions.md
-source_hash: "500a0de0"
+source_hash: "4490d6ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:frbg-theorem
-1. Với $g \notin H$, giao $H \cap gHg^{-1}$ là nhóm $V_4$ gồm phép đồng nhất và các tích của hai chuyển vị rời nhau. Vậy điều kiện được thỏa mãn nếu $M$ chứa nhóm này, tức là với $M = V_4$ và $M = H$.
+1. Với $g \notin H$, giao $H \cap gHg^{-1}$ là nhóm $V_4$ gồm phép đồng nhất và các tích của hai chuyển vị rời nhau. Vậy điều kiện được thỏa mãn khi và chỉ khi $M$ chứa nhóm này, tức là với $M = V_4$ và $M = H$.
 2. Phần tử $r^3$ nằm trong tâm. Mỗi liên hợp trong ba liên hợp của $H$ chứa hai phép phản xạ, và các phép phản xạ này khác nhau. Vậy các liên hợp giao nhau tại $M$, và ta áp dụng được định lý. Tập $N$ gồm mọi phần tử khác sáu phép phản xạ. Nó là nhóm $\langle r \rangle$, và $|N| = |G : H||M| = 3 \cdot 2$.
 3. Trong Bước 1, ta cần $hDh^{-1} = D$ với $h \in H$. Trong Bước 3, ta cần các đặc trưng của nhóm thương $H/M$.
 :::
@@ -160,7 +160,7 @@ Theo @exr:frbg-fitting, nhóm $A$ được xác định bởi $G$. Vậy ta ph�
 ::: solution exr:frbg-order-three
 *Phần 1.* Theo phần 4 của @prop:frbg-automorphism, $x\alpha(x)\alpha^2(x) = 1$. Vậy $\alpha^2(x) = \alpha(x)^{-1}x^{-1}$. Với $x^{-1}$ thay cho $x$, cùng công thức ấy cho $x^{-1}\alpha(x)^{-1}\alpha^2(x)^{-1} = 1$. Vậy $\alpha^2(x) = x^{-1}\alpha(x)^{-1}$. So sánh hai kết quả, ta được $\alpha(x)^{-1}x^{-1} = x^{-1}\alpha(x)^{-1}$. Vậy $x^{-1}$ và $\alpha(x)^{-1}$ giao hoán với nhau, và $x$ và $\alpha(x)$ cũng vậy.
 
-*Phần 2, bước quy về.* Giả sử $\gamma_3(G) \ne 1$. Vì $G$ lũy linh, $\gamma_4(G) \ne \gamma_3(G)$. Nhóm $\gamma_4(G)$ là nhóm con đặc trưng, nên $\alpha$ cảm sinh một tự đẳng cấu không có điểm bất động của $G/\gamma_4(G)$, theo phần 3 của @prop:frbg-automorphism. Nó không tầm thường, nên cấp của nó là 3. Ta thay $G$ bằng $G/\gamma_4(G)$. Vậy $\gamma_4(G) = 1$, và $\gamma_3(G) \ne 1$ nằm trong tâm. Theo @thm:pgrp-lower-central, ta có $[\gamma_2(G), \gamma_2(G)] \le \gamma_4(G) = 1$.
+*Phần 2, quy về trường hợp $\gamma_4(G) = 1$.* Giả sử $\gamma_3(G) \ne 1$. Vì $G$ lũy linh, $\gamma_4(G) \ne \gamma_3(G)$. Nhóm $\gamma_4(G)$ là nhóm con đặc trưng, nên $\alpha$ cảm sinh một tự đẳng cấu không có điểm bất động của $G/\gamma_4(G)$, theo phần 3 của @prop:frbg-automorphism. Nó không tầm thường, nên cấp của nó là 3. Ta thay $G$ bằng $G/\gamma_4(G)$. Vậy $\gamma_4(G) = 1$, và $\gamma_3(G) \ne 1$ nằm trong tâm. Theo @thm:pgrp-lower-central, ta có $[\gamma_2(G), \gamma_2(G)] \le \gamma_4(G) = 1$.
 
 Theo @lem:pgrp-commutator-rules và @thm:pgrp-lower-central, các ánh xạ $b$ và $t$ được xác định tốt và song tuyến tính. Ngoài ra $b(ax, ay) = ab(x, y)$ và $t(aw, az) = at(w, z)$, vì $\alpha$ là một tự đẳng cấu.
 
@@ -221,7 +221,7 @@ Cho $N_i$ là hạt nhân ứng với $H_i$. Theo @exr:frbg-fitting, cả $N_1$ 
 
 *Phần 3.* Cho $x$ và $y$ là các phần tử khác 1 nằm trong hai nhóm con khác nhau $U_1$ và $U_2$ của phân hoạch. Cho $m$ là cấp của $x$. Khi đó $xy$ không nằm trong $U_1$ và cũng không nằm trong $U_2$, nên nó nằm trong một nhóm con thứ ba $U_3$. Vì $U$ là abel, $(xy)^m = x^my^m = y^m$. Phần tử này nằm trong $U_3 \cap U_2 = 1$. Vậy $y^m = 1$, và cấp của $y$ là ước của cấp của $x$. Do tính đối xứng, hai cấp bằng nhau.
 
-Hai phần tử $x, x' \ne 1$ của cùng một nhóm con có cùng cấp với một phần tử $y \ne 1$ của một nhóm con khác. Vậy mọi phần tử khác 1 có cùng cấp. Một lũy thừa của một phần tử có cấp nguyên tố, nên cấp chung này là một số nguyên tố $p$.
+Hai phần tử $x, x' \ne 1$ của cùng một nhóm con có cùng cấp với một phần tử $y \ne 1$ của một nhóm con khác. Vậy mọi phần tử khác 1 có cùng cấp. Mỗi phần tử khác 1 có một lũy thừa có cấp nguyên tố, nên cấp chung này là một số nguyên tố $p$.
 :::
 
 ::: solution exr:frbg-self-centralizing

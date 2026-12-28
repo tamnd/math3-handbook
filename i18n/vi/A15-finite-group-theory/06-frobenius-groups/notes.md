@@ -14,7 +14,7 @@ Lần xuất bản thứ hai của cuốn sách của Burnside chứng minh rằ
 
 Neumann chứng minh năm 1956 rằng một nhóm hữu hạn có một tự đẳng cấu không có điểm bất động cấp 3 thì có lớp lũy linh nhiều nhất là 2 [@neumann1956]. Đây là @exr:frbg-order-three. Định lý của Thompson ra đời năm 1959 [@thompson1959a]. Bài báo của Suzuki là của năm 1957 [@suzuki1957], và định lý cấp lẻ là của năm 1963 [@feitthompson1963].
 
-Có một chứng minh nào của định lý Frobenius mà không dùng đặc trưng không? Ta biết hai văn bản gần đây tuyên bố có một chứng minh như thế. Một bản thảo của He và Xu đã được rút lại ngày 20 tháng 11 năm 2020, với ghi chú rằng chứng minh của một bổ đề là sai [@hexu2020]. Một bản thảo của Zhang ngày 23 tháng 12 năm 2026 tuyên bố có một chứng minh của định lý Frobenius-Wielandt [@zhang2026]. Đến ngày 28 tháng 12 năm 2026, bản thảo này chưa qua bình duyệt, và ta chưa kiểm chứng nó.
+Có chứng minh nào của định lý Frobenius mà không dùng đặc trưng không? Chúng tôi biết hai văn bản gần đây tuyên bố có một chứng minh như thế. Một bản thảo của He và Xu đã được rút lại ngày 20 tháng 11 năm 2020, với ghi chú rằng chứng minh của một bổ đề là sai [@hexu2020]. Một bản thảo của Zhang ngày 23 tháng 12 năm 2026 tuyên bố có một chứng minh của định lý Frobenius-Wielandt [@zhang2026]. Đến ngày 28 tháng 12 năm 2026, bản thảo này chưa qua bình duyệt, và chúng tôi chưa kiểm chứng nó.
 
 ## Đi tiếp từ đây
 

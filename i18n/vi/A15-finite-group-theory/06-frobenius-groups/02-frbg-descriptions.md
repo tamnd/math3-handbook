@@ -29,7 +29,7 @@ Nhóm con $N$ trong 3 là hạt nhân Frobenius. Trong 2, nó gồm 1 và các p
 
 *Từ 1 suy ra 3.* Cho $N$ là hạt nhân Frobenius. Theo @thm:bpq-frobenius-kernel, nó là một nhóm con chuẩn tắc với $G = NH$ và $N \cap H = 1$. Cho $hnh^{-1} = n$ với $n \in N$ và $n \ne 1$. Khi đó $h = nhn^{-1}$ nằm trong $H \cap nHn^{-1}$. Vì $n \notin H$, nhóm này là tầm thường, và $h = 1$.
 
-*Từ 3 suy ra 1.* Cho $g \in G \setminus H$. Viết $g = nh$ với $n \in N$ và $h \in H$. Khi đó $n \ne 1$ và $gHg^{-1} = nHn^{-1}$. Cho $k$ là một phần tử của $H \cap nHn^{-1}$, chẳng hạn $k = nk'n^{-1}$ với $k' \in H$. Modulo $N$, ta có $k = k'$, và $N \cap H = 1$. Vậy $k = k'$, và $k$ giao hoán với $n$. Theo 3, ta được $k = 1$.
+*Từ 3 suy ra 1.* Cho $g \in G \setminus H$. Viết $g = nh$ với $n \in N$ và $h \in H$. Khi đó $n \ne 1$ và $gHg^{-1} = nHn^{-1}$. Cho $k$ là một phần tử của $H \cap nHn^{-1}$, và viết $k = nk'n^{-1}$ với $k' \in H$. Modulo $N$, ta có $k = k'$, và $N \cap H = 1$. Vậy $k = k'$, và $k$ giao hoán với $n$. Theo 3, ta được $k = 1$.
 
 *Hạt nhân.* Cho $N$ như trong 3. Với $g \in G$, ta có $N \cap gHg^{-1} = g(N \cap H)g^{-1} = 1$. Vậy $N$ nằm trong hạt nhân Frobenius. Cả hai tập có $|G : H|$ phần tử, theo $G = NH$ và theo phép đếm trong A8, Mục 7.6. Do đó chúng bằng nhau. Trong 2, các liên hợp của $H$ là các nhóm con ổn định của các điểm (@lem:prim-transitive). Một phần tử không nằm trong nhóm con ổn định của điểm nào khi và chỉ khi nó không có điểm bất động.
 :::

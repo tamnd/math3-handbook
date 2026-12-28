@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng ngoại lệ và cấp lẻ"
 source: content/A15-finite-group-theory/06-frobenius-groups/08-frbg-exceptional.md
-source_hash: "99263c83"
+source_hash: "abd44ec6"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Với mọi $i, j$, ta có $\operatorname{Ind}_L^G(\chi_i - \chi_j) = \delta_j -
 :::
 
 ::: example ex:frbg-isometry-a5 (Chuẩn hóa tử của một 5-nhóm con Sylow trong A5)
-Cho $G = A_5$ và $A = \langle r \rangle$ với $r = (1\ 2\ 3\ 4\ 5)$. Cấp của $A$ là số nguyên tố, nên $A$ là một nhóm con TI. Chuẩn hóa tử $L$ của nó là một nhóm nhị diện $D_5$ cấp 10. Nhóm này có hai đặc trưng bậc 1, đó là $1_L$ và dấu $\lambda$, bằng $-1$ trên các phép phản xạ. Nó có hai đặc trưng bất khả quy $\chi_1, \chi_2$ bậc 2. Chúng bằng 0 trên các phép phản xạ. Đặt $\varphi = (1 + \sqrt5)/2$. Khi đó
+Cho $G = A_5$ và $A = \langle r \rangle$ với $r = (1\ 2\ 3\ 4\ 5)$. Cấp của $A$ là số nguyên tố, nên $A$ là một nhóm con TI. Chuẩn hóa tử $L$ của nó là một nhóm nhị diện $D_5$ cấp 10. Nhóm này có hai đặc trưng bậc 1, đó là $1_L$ và đặc trưng dấu $\lambda$, bằng $-1$ trên các phép phản xạ. Nó có hai đặc trưng bất khả quy $\chi_1, \chi_2$ bậc 2. Chúng bằng 0 trên các phép phản xạ. Đặt $\varphi = (1 + \sqrt5)/2$. Khi đó
 $$
 \chi_1(r) = \varphi - 1, \quad \chi_1(r^2) = -\varphi, \quad \chi_2(r) = -\varphi, \quad \chi_2(r^2) = \varphi - 1 .
 $$
@@ -76,7 +76,7 @@ Ví dụ này cho thấy phương pháp hoạt động ra sao với một nhóm 
 
 Ta phát biểu ba định lý mà chứng minh của chúng dùng các đặc trưng ngoại lệ. Ta không chứng minh chúng ở đây, và không có chứng minh nào trong chương này phụ thuộc vào chúng.
 
-*Các nhóm có các tâm hóa tử abel.* Năm 1957, Suzuki chứng minh rằng một nhóm đơn hữu hạn không abel mà trong đó $C_G(x)$ là abel với mỗi $x \ne 1$ có cấp chẵn [@suzuki1957].
+*Các nhóm có các tâm hóa tử abel.* Năm 1957, Suzuki chứng minh rằng một nhóm đơn hữu hạn không abel $G$ phải có cấp chẵn nếu $C_G(x)$ là abel với mỗi $x \ne 1$ [@suzuki1957].
 
 *Các nhóm con Sylow quaternion.* Năm 1959, Brauer và Suzuki chứng minh rằng một nhóm hữu hạn có một 2-nhóm con Sylow là nhóm quaternion suy rộng thì không đơn [@brauersuzuki1959]. Chính xác hơn, cho $K$ là nhóm con chuẩn tắc lớn nhất có cấp lẻ của nó. Khi đó tâm của $G/K$ có cấp 2.
 

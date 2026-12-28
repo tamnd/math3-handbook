@@ -37,7 +37,7 @@ Cho $H$ là một phần bù Frobenius trong một nhóm hữu hạn $G$.
 ::: proof
 *Phần 1.* Cho $U \le H$ có cấp $pq$ và giả sử $U$ không cyclic. Trước hết ta tìm một nhóm abel mà $U$ tác động lên. Sau đó ta dùng @lem:frbg-partition-sum.
 
-Cho $r$ là một ước nguyên tố của $|N|$. Nhóm $U$ tác động lên $N$ bằng phép liên hợp, và $|U|$ nguyên tố cùng nhau với $|N|$. Một nhóm cấp $pq$ là giải được. Vậy ta có thể dùng @thm:schz-coprime-action, và có một $r$-nhóm con Sylow $R$ của $N$ với $uRu^{-1} = R$ với mọi $u \in U$. Tập
+Cho $r$ là một ước nguyên tố của $|N|$. Nhóm $U$ tác động lên $N$ bằng phép liên hợp, và $|U|$ nguyên tố cùng nhau với $|N|$. Một nhóm cấp $pq$ là giải được. Vậy ta có thể dùng @thm:schz-coprime-action, và có một $r$-nhóm con Sylow $R$ của $N$ sao cho $uRu^{-1} = R$ với mọi $u \in U$. Tập
 $$
 V = \{z \in Z(R) : z^r = 1\}
 $$
