@@ -21572,5 +21572,5 @@ symbols:
     meaning: 'the first Chern class of an invertible sheaf \mathcal{L}, as a map that sends a cycle class of dimension k to one of dimension k - 1'
     volume: G14
   - latex: 'D \cdot \alpha'
-    meaning: 'the first Chern class of the invertible sheaf of a Cartier divisor D, applied to a cycle class \alpha'
+    meaning: 'the first Chern class of the invertible sheaf of a Cartier divisor D, applied to a cycle class \alpha; for an effective D and a cycle \alpha it is defined as a class on D'
     volume: G14

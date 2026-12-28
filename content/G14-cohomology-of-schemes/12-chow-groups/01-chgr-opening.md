@@ -12,7 +12,7 @@ Take the parabola $y = x^2$ and the circle $x^2 + y^2 + (b - 1)y + cx + d = 0$. 
 The parabola $y = x^2$ and three circles. The number at a common point is its multiplicity. The sum is always $4$.
 :::
 
-In the projective plane this holds for any two conics $C = V_+(F)$ and $D = V_+(G)$ without a common component, over an algebraically closed field. A smooth conic $C$ is a projective line, embedded by three forms of degree $2$ in $s, t$. So $G$ restricts to a form of degree $4$ in $s, t$, and this form has four zeros.
+In the projective plane this holds for any two conics $C = V_+(F)$ and $D = V_+(G)$ without a common component, over an algebraically closed field. For a smooth $C$ we can see it directly. Such a $C$ is a projective line, embedded by three forms of degree $2$ in $s, t$. So $G$ restricts to a form of degree $4$ in $s, t$, and this form has four zeros.
 
 ## A conic with itself
 

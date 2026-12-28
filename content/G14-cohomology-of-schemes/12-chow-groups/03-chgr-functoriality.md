@@ -47,7 +47,7 @@ It is the **degree of a zero-cycle**. A morphism $f : X \to Y$ of proper schemes
 
 ## Families over the projective line
 
-Let $W \subseteq X \times \mathbb{P}^1$ be a subvariety that maps onto $\mathbb{P}^1$. The fibres $W(0)$ and $W(\infty)$ of $W \to \mathbb{P}^1$ are closed subschemes of $X$ (@fig:chgr-family).
+Let $W \subseteq X \times \mathbb{P}^1$ be a subvariety with a dense image in $\mathbb{P}^1$. The fibres $W(0)$ and $W(\infty)$ of $W \to \mathbb{P}^1$ are closed subschemes of $X$ (@fig:chgr-family). If $X$ is not proper, a fibre can be empty, and then its cycle is $0$.
 
 ::: figure fig:chgr-family {fig=g14-chgr-family width=0.85}
 A curve $W$ in $X \times \mathbb{P}^1$ for $X = \mathbb{P}^1$. It is the graph of a function with two double zeros and two double poles. The vertical axis shows the part of $\mathbb{P}^1$ from $0$ to $\infty$.
@@ -55,15 +55,15 @@ A curve $W$ in $X \times \mathbb{P}^1$ for $X = \mathbb{P}^1$. It is the graph o
 
 ::: proposition prop:chgr-families (Rational equivalence by families) {lean="none: left to a later pass"}
 
-1. Let $W \subseteq X \times \mathbb{P}^1$ be a subvariety of dimension $k + 1$ that maps onto $\mathbb{P}^1$. The irreducible components of $W(0)$ and $W(\infty)$ have dimension $k$, and $[W(0)] \sim [W(\infty)]$ in $Z_k(X)$.
+1. Let $W \subseteq X \times \mathbb{P}^1$ be a subvariety of dimension $k + 1$ with a dense image in $\mathbb{P}^1$. Each of the fibres $W(0)$ and $W(\infty)$ is empty, or all its irreducible components have dimension $k$. We have $[W(0)] \sim [W(\infty)]$ in $Z_k(X)$.
 2. For a $k$-cycle $\alpha$ on $X$ we have $\alpha \sim 0$ if and only if $\alpha = \sum_i([W_i(0)] - [W_i(\infty)])$ for finitely many subvarieties $W_i$ as in part 1.
 :::
 
 ::: proof
 
-1. Let $t$ be the coordinate of $\mathbb{P}^1$ as a function on $W$. It is not constant. Near $t = 0$ the fibre $W(0)$ is given by the one equation $t = 0$ in the variety $W$. So its components have codimension $1$ (@thm:kpit-principal). At such a component $V$ the coefficient of $[W(0)]$ is $\ell(\mathcal{O}_{W,V}/(t)) = \operatorname{ord}_V(t)$. In the same way $1/t$ gives $[W(\infty)]$. Everywhere else $t$ is a unit. So $\operatorname{div}_W(t)$ is the difference of the two fibres as cycles on $X \times \mathbb{P}^1$. The projection $p : X \times \mathbb{P}^1 \to X$ is proper, and it maps $X \times \{0\}$ and $X \times \{\infty\}$ isomorphically to $X$. Hence $p_\ast\operatorname{div}_W(t) = [W(0)] - [W(\infty)]$, and by @thm:chgr-push-forward this cycle is equivalent to $0$.
+1. Let $t$ be the coordinate of $\mathbb{P}^1$ as a function on $W$. It is not constant. Near $t = 0$ the fibre $W(0)$ is given by the one equation $t = 0$ in the variety $W$. So its components, if there are any, have codimension $1$ (@thm:kpit-principal). At such a component $V$ the coefficient of $[W(0)]$ is $\ell(\mathcal{O}_{W,V}/(t)) = \operatorname{ord}_V(t)$. In the same way $1/t$ gives $[W(\infty)]$. Everywhere else $t$ is a unit. So $\operatorname{div}_W(t)$ is the difference of the two fibres as cycles on $X \times \mathbb{P}^1$. The projection $p : X \times \mathbb{P}^1 \to X$ is proper, and it maps $X \times \{0\}$ and $X \times \{\infty\}$ isomorphically to $X$. Hence $p_\ast\operatorname{div}_W(t) = [W(0)] - [W(\infty)]$, and by @thm:chgr-push-forward this cycle is equivalent to $0$.
 
-2. Let $\alpha = \sum_i\operatorname{div}_{U_i}(r_i)$ with subvarieties $U_i$ of dimension $k + 1$. We leave out the $r_i$ that are algebraic over $K$, because their divisors are $0$. Each other $r_i$ defines a morphism from a nonempty open part of $U_i$ to $\mathbb{P}^1$. Let $W_i \subseteq X \times \mathbb{P}^1$ be the closure of its graph. It is a subvariety of dimension $k + 1$. It maps onto $\mathbb{P}^1$, because $r_i$ is transcendental over $K$. The projection $W_i \to U_i$ is proper and birational, and $t$ on $W_i$ is $r_i$. So part 2 of @thm:chgr-push-forward gives $\operatorname{div}_{U_i}(r_i) = p_\ast\operatorname{div}_{W_i}(t) = [W_i(0)] - [W_i(\infty)]$.
+2. Let $\alpha = \sum_i\operatorname{div}_{U_i}(r_i)$ with subvarieties $U_i$ of dimension $k + 1$. We leave out the $r_i$ that are algebraic over $K$, because their divisors are $0$. Each other $r_i$ defines a morphism from a nonempty open part of $U_i$ to $\mathbb{P}^1$. Let $W_i \subseteq X \times \mathbb{P}^1$ be the closure of its graph. It is a subvariety of dimension $k + 1$. Its image in $\mathbb{P}^1$ is dense, because $r_i$ is transcendental over $K$. The projection $W_i \to U_i$ is proper and birational, and $t$ on $W_i$ is $r_i$. So part 2 of @thm:chgr-push-forward gives $\operatorname{div}_{U_i}(r_i) = p_\ast\operatorname{div}_{W_i}(t) = [W_i(0)] - [W_i(\infty)]$.
 :::
 
 ## Flat pull-back

@@ -23,7 +23,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From A7 you need length (@thm:flen-length-additive), Artinian rings (@thm:nart-structure), Krull's principal ideal theorem (@thm:kpit-principal), going down (@thm:flt-going-down) and discrete valuation rings (@thm:dede-dvr). The norm of a field extension is in A6 (@def:fext-norm-trace, @prop:fext-norm-multiplicative).
+From A5 you need the norm of a field extension (@def:fext-norm-trace, @prop:fext-norm-multiplicative), and from A6 length (@thm:flen-length-additive). From A7 you need Artinian rings (@thm:nart-structure), Krull's principal ideal theorem (@thm:kpit-principal), going down (@thm:flt-going-down) and discrete valuation rings (@thm:dede-dvr).
 
 From G13 you need dimension and normalization (@prop:mph-dimension, @thm:mph-normalization), fibres of flat morphisms (@cor:flm-equal-dimension), divisors (@def:lbd-class-group, @thm:lbd-cartier-pic, @thm:lbd-factorial) and blow-ups (@prop:prj-blow-up-pieces, @thm:lbd-blow-up).
 
