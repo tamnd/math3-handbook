@@ -1,0 +1,9 @@
+title: Hàm sinh và giả thuyết Arnold cho xuyến
+budget: 36
+concepts: [arnold-conjecture, generating-function-at-infinity, cup-length, nondegenerate-fixed-point, broken-hamiltonian-path]
+figures: [g16-genf-mixing, g16-genf-steps, g16-genf-quadratic, g16-genf-classes, g16-genf-morse, g16-genf-three, g16-genf-zero-section, g16-genf-ring]
+sources: [arnold1965, arnold1989, conleyzehnder1983, chaperon1984, hoferzehnder1994, mcduffsalamon2017, hofer1985, laudenbachsikorav1985, floer1988, floer1989, floer1989b, rudyakoprea1999, fukayaono1999, liutian1998, baixu2022, assellestarostka2024, jiao2026, blakeykrutowski2026, openai2026ce, openai2026cf, openai2026ca, gaowuyuan2026, poincare1912, birkhoff1913a, birkhoff1926, brownneumann1977, fayadkatok2004]
+source: content/G16-symplectic-geometry/12-generating-functions-arnold/chapter.yaml
+source_hash: "7c4bf351"
+translator: agent
+reviewed_by: ""

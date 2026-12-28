@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:genf-arnold
-1. By @thm:cup-kunneth the Betti numbers are those of the product $(1 + t^2)(1 + t)^2$, and their sum is $2 \cdot 4 = 8$. The class of the sphere times the two classes of the circles is not zero, so the cup length is at least $3$. Four classes of positive degree with a product of degree at most $4$ would all have degree $1$. But the classes of degree $1$ come from $T^2$, where a product of three of them is zero. So the cup length is $3$. The form (a) asks for $4$ fixed points and (b) for $8$.
+1. By @thm:cup-kunneth the Betti numbers are the coefficients of the product $(1 + t^2)(1 + t)^2$, and their sum is $2 \cdot 4 = 8$. The class of the sphere times the two classes of the circles is not zero, so the cup length is at least $3$. Four classes of positive degree with a product of degree at most $4$ would all have degree $1$. But the classes of degree $1$ come from $T^2$, where a product of three of them is zero. So the cup length is $3$. The form (a) asks for $4$ fixed points and (b) for $8$.
 2. For the identity $d\varphi_z - 1 = 0$, so each fixed point is degenerate if $\dim M > 0$. The theorem needs nondegenerate fixed points.
 3. Take the flow of $\frac1{2\pi}\sin 2\pi y$ at the time $1$, that is, $(x, y) \mapsto (x + \cos 2\pi y, y)$. The point $(0, 0)$ goes once around the torus and is fixed. Its orbit is not contractible, since its lift to the plane ends at $(1, 0)$.
 :::
@@ -63,7 +63,7 @@ title: Solutions
 ::: solution exr:genf-shear
 In the plane the displacement is $(a\sin 2\pi y, 0)$. The contractible fixed points have the displacement $0$ (@prop:genf-lift), so they are the points of the circles $y = 0$ and $y = \frac12$. All fixed points are the points where $a\sin 2\pi y$ is an integer. For $a < 1$ these are the same two circles. For each integer $k$ with $0 < |k| < a$ there are two more circles, and for $|k| = a$ there is one.
 
-The matrix $d\varphi - 1$ has the only entry $2\pi a\cos 2\pi y$ in the upper right corner. It is not invertible, so no fixed point is nondegenerate, and $\varphi$ is degenerate.
+The matrix $d\varphi - 1$ has at most one nonzero entry, $2\pi a\cos 2\pi y$ in the upper right corner. It is not invertible, so no fixed point is nondegenerate, and $\varphi$ is degenerate.
 :::
 
 ::: solution exr:genf-circle

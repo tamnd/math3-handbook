@@ -12,7 +12,7 @@ Let $G$ act transitively and symplectically on a nonempty symplectic manifold $(
 :::
 
 ::: proof
-Let $x \in M$ and $\eta = \mu(x)$. Since $\mu(g \cdot x) = g \cdot \eta$, the image is the orbit $\mathcal{O}$ of $\eta$. The orbit map $\pi_x \colon G \to M$ is a submersion (@thm:lgp-homogeneous), and $\mu \circ \pi_x$ is the orbit map $\pi_\eta \colon G \to \mathcal{O}$ of @lem:momt-orbit. So $\mu \colon M \to \mathcal{O}$ is smooth by @cor:sie-characteristic. It takes $\xi_M(x)$ to $\xi \cdot \eta$, and by @prop:momt-poisson-map and @eq:momt-kks
+Let $x \in M$ and $\eta = \mu(x)$. Since $\mu(g \cdot x) = g \cdot \eta$, the image is the orbit $\mathcal{O}$ of $\eta$. The orbit map $\pi_x \colon G \to M$ is a submersion (@thm:lgp-homogeneous, with a sketch of the proof in G4), and $\mu \circ \pi_x$ is the orbit map $\pi_\eta \colon G \to \mathcal{O}$ of @lem:momt-orbit. So $\mu \colon M \to \mathcal{O}$ is smooth by @cor:sie-characteristic. It takes $\xi_M(x)$ to $\xi \cdot \eta$, and by @prop:momt-poisson-map and @eq:momt-kks
 $$ \omega(\xi_M, \zeta_M) = \langle\mu, [\xi, \zeta]\rangle = \omega_{\mathcal{O}}(\xi \cdot \mu, \zeta \cdot \mu) . $$
 The fields $\xi_M$ span each tangent space, because $G$ acts transitively. So $\mu^*\omega_{\mathcal{O}} = \omega$. If $d\mu(\xi_M) = 0$ at $x$, then $\omega(\xi_M(x), \cdot) = 0$ and $\xi_M(x) = 0$. So $d\mu_x$ is bijective.
 
