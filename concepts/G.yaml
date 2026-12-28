@@ -13618,3 +13618,48 @@
     vi: [các tích cup trong đối đồng điều của bó]
   home: G14/02-cech-cohomology/08-cech-products
   prerequisites: [cech-cohomology, sheaf-cohomology]
+- id: cohomology-of-projective-space
+  term:
+    en: cohomology of projective space
+    vi: đối đồng điều của không gian xạ ảnh
+  home: G14/03-projective-space/02-cpsp-cohomology
+  prerequisites: [sheaf-cohomology, cech-complex-scheme, twisting-sheaf]
+- id: trace-map-cohomology
+  term:
+    en: trace map
+    vi: ánh xạ vết
+  forms:
+    en: [trace maps]
+    vi: [các ánh xạ vết]
+  home: G14/03-projective-space/03-cpsp-pairing
+  prerequisites: [cohomology-of-projective-space, canonical-sheaf]
+- id: projective-complete-intersection
+  term:
+    en: projective complete intersection scheme
+    vi: lược đồ giao đầy đủ xạ ảnh
+  forms:
+    en: [projective complete intersection schemes]
+    vi: [các lược đồ giao đầy đủ xạ ảnh]
+  home: G14/03-projective-space/04-cpsp-intersections
+  prerequisites: [cohomology-of-projective-space]
+- id: bott-formula
+  term:
+    en: "Bott's formula"
+    vi: công thức Bott
+  home: G14/03-projective-space/05-cpsp-bott
+  prerequisites: [cohomology-of-projective-space, euler-sequence, koszul-complex]
+- id: splitting-type
+  term:
+    en: splitting type
+    vi: kiểu phân rã
+  forms:
+    en: [splitting types]
+    vi: [các kiểu phân rã]
+  home: G14/03-projective-space/06-cpsp-bundles
+  prerequisites: [locally-free-sheaf, twisting-sheaf]
+- id: horrocks-criterion
+  term:
+    en: "Horrocks' criterion"
+    vi: tiêu chuẩn Horrocks
+  home: G14/03-projective-space/06-cpsp-bundles
+  prerequisites: [splitting-type, cohomology-of-projective-space]

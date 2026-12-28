@@ -36,7 +36,7 @@ Let $k$ be a field, $n \geq 1$, $0 \leq p \leq n$ and $m \in \mathbb{Z}$. The di
 and it is $0$ in all other cases.
 :::
 
-This is **Bott's formula**. The cases do not overlap, since $m$ is positive in the first, $0$ in the second and negative in the third. For $p = 0$ and for $p = n$, where $\Omega^n \cong \mathcal{O}(-n-1)$, it gives the numbers of @cor:cpsp-numbers.
+This is **Bott's formula**. The cases do not overlap, since $m$ is positive in the first, $0$ in the second and negative in the third. For $p = 0$ and for $p = n$, where $\Omega^n \cong \mathcal{O}(-n-1)$, it gives the numbers of @cor:cpsp-numbers. @fig:cpsp-bott shows all three cases for $n = 3$.
 
 ::: figure fig:cpsp-bott {fig=g14-cpsp-bott width=0.95}
 The places with $h^q(\mathbb{P}^3, \Omega^p(m)) \neq 0$ for $-6 \leq m \leq 6$, one panel for each $p$. In each panel the row $q = 0$ is nonzero for $m > p$ and the row $q = 3$ for $m < p - 3$. The isolated place is $q = p$, $m = 0$. The numbers in the row $q = 0$ for $p$ are those in the row $q = 3$ for $3 - p$, read from the other side.

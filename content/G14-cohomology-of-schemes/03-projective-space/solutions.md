@@ -202,6 +202,7 @@ Twist it by $a$. The relations of degree $a$ are the sections of $\mathcal{O}_L(
 ```lean
 import Mathlib.Data.Sym.Card
 import Mathlib.Data.Finsupp.Multiset
+import Mathlib.SetTheory.Cardinal.Finite
 
 open Finset
 

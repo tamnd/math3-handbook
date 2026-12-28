@@ -40,11 +40,13 @@ satisfies $h(m) - 2h(m - 1) + h(m - 2) = \#\{i : a_i = -m\}$. So $\mathcal{E}$ d
 The sequence $(a_1, \dots, a_r)$ with $a_1 \geq \dots \geq a_r$ of @thm:cpsp-splitting is the **splitting type** of $\mathcal{E}$. The sum $a_1 + \dots + a_r$ is the *degree* of $\mathcal{E}$. It is the number $d$ with $\det\mathcal{E} \cong \mathcal{O}(d)$.
 :::
 
+Two bundles of the same rank and degree can have different types. The sections tell them apart (@fig:cpsp-splitting).
+
 ::: figure fig:cpsp-splitting {fig=g14-cpsp-splitting width=0.85}
 The function $m \mapsto h^0(\mathcal{E}(m))$ for the splitting types $(0, 0)$ and $(2, -2)$. Both bundles have rank $2$ and degree $0$. The functions agree for $m \leq -3$ and for $m \geq 1$. By @eq:cpsp-section-function the step from $m - 1$ to $m$ is larger than the step before it by the number of the $i$ with $a_i = -m$. For the first type it grows by $2$ at $m = 0$, and for the second by $1$ at $m = -2$ and at $m = 2$.
 :::
 
-@fig:cpsp-splitting shows how the sections tell the types apart. The next result says the same as the theorem in terms of matrices, and it has a proof by an algorithm.
+The next result says the same as the theorem in terms of matrices, and it has a proof by an algorithm.
 
 ::: corollary cor:cpsp-matrix (Reduction of a transition matrix) {lean="none: a statement on matrices that needs a new definition of the degrees of the rows"}
 Let $M \in \operatorname{GL}_r(k[t, t^{-1}])$. There are $P \in \operatorname{GL}_r(k[t])$ and $Q \in \operatorname{GL}_r(k[t^{-1}])$ such that $PMQ = \operatorname{diag}(t^{a_1}, \dots, t^{a_r})$ with $a_1 \geq \dots \geq a_r$. The numbers $a_i$ depend only on $M$.

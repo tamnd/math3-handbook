@@ -100,6 +100,7 @@ Prove in Lean 4 that there are $\binom{m+n}{n}$ monomials of degree $m$ in $n + 
 ```lean
 import Mathlib.Data.Sym.Card
 import Mathlib.Data.Finsupp.Multiset
+import Mathlib.SetTheory.Cardinal.Finite
 
 theorem card_monomials (n m : ℕ) :
     Nat.card {a : Fin (n + 1) → ℕ // ∑ i, a i = m} = (m + n).choose n := by
