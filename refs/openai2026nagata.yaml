@@ -1,0 +1,11 @@
+key: openai2026nagata
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Nagata's conjecture for plane curves"
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Nagatas-Conjecture-for-Plane-Curves-September-23-2026/main.pdf
+open: true
+note: 'Claims a bound for the total multiplicity of a plane curve at 10 or more very general complex points. Not refereed.'
