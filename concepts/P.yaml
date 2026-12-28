@@ -7056,3 +7056,85 @@
     vi: []
   home: P7/12-convolution-theorem/07-cvlm-efficient
   prerequisites: [efficient-information, score-function]
+# P6 Stochastic Calculus, Chapter 11
+- id: self-financing-strategy
+  term:
+    en: self-financing strategy
+    vi: chiến lược tự tài trợ
+  forms:
+    en: [self-financing strategies]
+    vi: []
+  home: P6/11-black-scholes/02-bsm-market
+  prerequisites: [ito-integral, geometric-brownian-motion]
+- id: arbitrage-opportunity
+  term:
+    en: arbitrage opportunity
+    vi: cơ hội kinh doanh chênh lệch giá
+  forms:
+    en: [arbitrage opportunities]
+    vi: []
+  home: P6/11-black-scholes/02-bsm-market
+  prerequisites: [self-financing-strategy]
+- id: european-option
+  term:
+    en: European option
+    vi: quyền chọn kiểu châu Âu
+  forms:
+    en: [European options]
+    vi: []
+  home: P6/11-black-scholes/02-bsm-market
+  prerequisites: [geometric-brownian-motion]
+- id: equivalent-martingale-measure
+  term:
+    en: equivalent martingale measure
+    vi: độ đo martingale tương đương
+  forms:
+    en: [equivalent martingale measures]
+    vi: []
+  home: P6/11-black-scholes/03-bsm-emm
+  prerequisites: [girsanov-theorem, martingale, absolutely-continuous-measure]
+- id: complete-market
+  term:
+    en: complete market
+    vi: thị trường đầy đủ
+  forms:
+    en: [complete markets]
+    vi: []
+  home: P6/11-black-scholes/04-bsm-completeness
+  prerequisites: [self-financing-strategy, equivalent-martingale-measure, martingale-representation-theorem]
+- id: black-scholes-equation
+  term:
+    en: Black-Scholes equation
+    vi: phương trình Black-Scholes
+  home: P6/11-black-scholes/05-bsm-pde
+  prerequisites: [ito-formula, partial-derivative, european-option]
+- id: black-scholes-formula
+  term:
+    en: Black-Scholes formula
+    vi: công thức Black-Scholes
+  home: P6/11-black-scholes/05-bsm-pde
+  prerequisites: [black-scholes-equation, standard-normal-distribution]
+- id: option-greeks
+  term:
+    en: option Greeks
+    vi: các hệ số Hy Lạp của quyền chọn
+  home: P6/11-black-scholes/06-bsm-greeks
+  prerequisites: [black-scholes-formula, partial-derivative]
+- id: implied-volatility
+  term:
+    en: implied volatility
+    vi: độ biến động ngụ ý
+  forms:
+    en: [implied volatilities]
+    vi: []
+  home: P6/11-black-scholes/07-bsm-implied
+  prerequisites: [black-scholes-formula]
+- id: local-volatility
+  term:
+    en: local volatility
+    vi: độ biến động địa phương
+  forms:
+    en: [local volatilities]
+    vi: []
+  home: P6/11-black-scholes/07-bsm-implied
+  prerequisites: [stochastic-differential-equation, implied-volatility]

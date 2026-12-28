@@ -1,0 +1,12 @@
+key: merton1973
+type: article
+authors: [Robert C. Merton]
+title: Theory of Rational Option Pricing
+journal: The Bell Journal of Economics and Management Science
+volume: 4
+issue: 1
+year: 1973
+pages: 141-183
+doi: 10.2307/3003143
+open: false
+note: Derives bounds on option prices from the absence of dominance, shows that an American call on a stock without dividends is never exercised early, and extends the formula of Black and Scholes to stochastic rates, dividends and barrier options.

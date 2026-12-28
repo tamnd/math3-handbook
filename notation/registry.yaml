@@ -12102,6 +12102,9 @@ symbols:
     meaning: the congruence subgroup of the matrices in SL_2(Z) with lower left entry divisible by N
     concept: congruence-subgroup
     volume: T4
+    local:
+      - scope: C17
+        meaning: 'the proper lower semicontinuous convex functions on X, as \Gamma_0(X)'
   - latex: 'M_2(\Gamma_0(N))'
     meaning: the space of the modular forms of weight 2 for Gamma_0(N)
     concept: modular-form
@@ -21941,4 +21944,27 @@ symbols:
   - latex: 'C_\infty'
     meaning: the recession cone of a closed convex set C
     concept: recession-cone
+    volume: C17
+  # C17 Convex Analysis, Chapter 2
+  - latex: '\operatorname{cl} .'
+    meaning: the lower semicontinuous hull of a function f, as \operatorname{cl} f
+    concept: lower-semicontinuous-function
+    volume: C17
+  - latex: '\overline{\operatorname{co}} .'
+    meaning: the closed convex hull of a function f, the largest lower semicontinuous convex function below f
+    volume: C17
+  - latex: '. \mathbin{\square} .'
+    meaning: the infimal convolution of two functions
+    concept: infimal-convolution
+    volume: C17
+  - latex: '\operatorname{epi}_s .'
+    meaning: the strict epigraph of a function
+    volume: C17
+  - latex: 'f_\infty'
+    meaning: the recession function of a proper lower semicontinuous convex function f
+    concept: recession-function
+    volume: C17
+  - latex: 'I_\varphi'
+    meaning: the integral functional of an integrand \varphi
+    concept: convex-integral-functional
     volume: C17

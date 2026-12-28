@@ -7,7 +7,8 @@ prerequisites: [C4, N7]
 lean_lib: C17
 chapters:
   - 01-separation
+  - 02-convex-functions-conjugates
 source: content/C17-convex-analysis/volume.yaml
-source_hash: "4a216305"
+source_hash: "64e737a5"
 translator: agent
 reviewed_by: ""

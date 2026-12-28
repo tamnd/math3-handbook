@@ -1,0 +1,11 @@
+key: dupire1994
+type: article
+authors: [Bruno Dupire]
+title: Pricing with a smile
+journal: Risk
+volume: 7
+issue: 1
+year: 1994
+pages: 18-20
+open: false
+note: Shows that call prices for all strikes and maturities fix a unique diffusion with a local volatility, and gives the formula for the local volatility from the derivatives of the call prices.

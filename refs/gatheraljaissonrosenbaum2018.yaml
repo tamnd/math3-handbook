@@ -1,0 +1,12 @@
+key: gatheraljaissonrosenbaum2018
+type: article
+authors: [Jim Gatheral, Thibault Jaisson, Mathieu Rosenbaum]
+title: Volatility is rough
+journal: Quantitative Finance
+volume: 18
+issue: 6
+year: 2018
+pages: 933-949
+doi: 10.1080/14697688.2017.1393551
+open: false
+note: Finds from high-frequency data that the logarithm of realized volatility behaves like a fractional Brownian motion with Hurst index of order 0.1, and proposes the rough fractional stochastic volatility model.
