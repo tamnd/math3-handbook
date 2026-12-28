@@ -27,7 +27,7 @@ Let $N \ge 1$. We take finite rooted trees whose nodes have labels from $\{ 0, \
 1. the roots have the same label, and the child subtrees of $S$ can be sent to *different* child subtrees of $T$ such that $S_i \trianglelefteq T_j$ for each $S_i$ and its image $T_j$;
 2. the label of the root of $S$ is at most the label of the root of $T$, and $S \trianglelefteq T_i$ for some child subtree $T_i$ of $T$.
 
-For $N = 1$ this is @lem:pdic-embedding-children. In general the condition in case 2 says something about each node of $T$ that is passed on the way: its label must not be smaller than the label of the node that we still have to place.
+For $N = 1$ this is @lem:pdic-embedding-children. In general case 2 has a condition for each node of $T$ that we pass on the way. Its label must not be smaller than the label of the node that we still have to place.
 
 ::: example ex:impd-gap (A gap that is too low)
 Let $S$ be the path with the labels 1, 1 from the root on, and let $T$ be the path with the labels 1, 0, 1. If we ask only for equal labels, $S$ is embeddable: root to root, and leaf to leaf. But $S \trianglelefteq T$ is false. In case 1 we would need that the tree with one node 1 goes into the path 0, 1. The labels of the roots differ, and in case 2 we would need $1 \le 0$. In case 2 for $S$ itself we would need that $S$ goes into the path 0, 1, and this fails in the same way.
