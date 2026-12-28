@@ -1,0 +1,8 @@
+key: jain2017
+type: preprint
+authors: [Vishesh Jain]
+title: "A counterexample to the \"Majority is Least Stable\" conjecture"
+year: 2017
+arxiv: "1703.07657"
+open: true
+note: Gives a linear threshold function on five bits that is less noise stable than the majority of five for small correlations. A preprint.

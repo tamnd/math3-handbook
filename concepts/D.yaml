@@ -7425,3 +7425,56 @@
     vi: định lý độ nhạy của Huang
   home: D9/03-degree-and-sensitivity/07-dsen-huang
   prerequisites: [sensitivity-of-function, fourier-degree, hypercube-graph, eigenvalue]
+- id: correlated-inputs
+  term:
+    en: ρ-correlated inputs
+    vi: hai đầu vào tương quan với hệ số ρ
+  forms:
+    en: [correlated pair, correlated pairs, ρ-correlated pair]
+    vi: [cặp đầu vào tương quan]
+  home: D9/04-noise-stability/02-nstb-operator
+  prerequisites: [boolean-cube, correlation]
+- id: noise-operator
+  term:
+    en: noise operator
+    vi: toán tử nhiễu
+  forms:
+    en: [noise operators]
+  home: D9/04-noise-stability/02-nstb-operator
+  prerequisites: [correlated-inputs, fourier-expansion-cube]
+- id: noise-stability
+  term:
+    en: noise stability
+    vi: độ ổn định với nhiễu
+  home: D9/04-noise-stability/02-nstb-operator
+  prerequisites: [noise-operator, fourier-weight]
+- id: noise-sensitivity
+  term:
+    en: noise sensitivity
+    vi: độ nhạy với nhiễu
+  home: D9/04-noise-stability/02-nstb-operator
+  prerequisites: [noise-stability]
+- id: condorcet-paradox
+  term:
+    en: Condorcet paradox
+    vi: nghịch lý Condorcet
+  home: D9/04-noise-stability/04-nstb-condorcet
+  prerequisites: [noise-stability]
+- id: arrow-theorem-three-candidates
+  term:
+    en: Arrow's theorem for three candidates
+    vi: định lý Arrow cho ba ứng viên
+  forms:
+    en: [Arrow's theorem]
+    vi: [định lý Arrow]
+  home: D9/04-noise-stability/05-nstb-arrow
+  prerequisites: [condorcet-paradox, dictator-function]
+- id: linear-threshold-function
+  term:
+    en: linear threshold function
+    vi: hàm ngưỡng tuyến tính
+  forms:
+    en: [linear threshold functions, halfspace, halfspaces]
+    vi: [các hàm ngưỡng tuyến tính, nửa không gian, các nửa không gian]
+  home: D9/04-noise-stability/07-nstb-peres
+  prerequisites: [boolean-cube, noise-sensitivity]

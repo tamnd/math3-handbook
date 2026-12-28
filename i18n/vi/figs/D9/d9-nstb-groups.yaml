@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-nstb-groups.py in Vietnamese.
+alt:
+  d9-nstb-groups: "Bốn chấm nhóm w_1 đến w_4 trên một hàng ở trên cùng, và mười hai chấm bit x_1 đến x_12 trên một hàng ở bên dưới. Một đường nối mỗi bit với nhóm của nó. Nhóm w_3 và ba bit x_2, x_5 và x_8 của nó được vẽ bằng màu nhấn, với các đường đậm. Dưới mỗi bit là dấu z_i của nó, cộng hoặc trừ."

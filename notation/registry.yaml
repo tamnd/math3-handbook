@@ -21952,6 +21952,26 @@ symbols:
     meaning: 'the Fourier degree of a function f on the cube, the largest size of a set S with a nonzero coefficient'
     concept: fourier-degree
     volume: D9
+  # D9 Boolean Functions, Chapter 4
+  - latex: 'T_\rho'
+    meaning: 'the noise operator with correlation rho, which averages f over a rho-correlated copy of the input'
+    concept: noise-operator
+    volume: D9
+    local:
+      - scope: N15/02-hartogs-extension
+        meaning: 'the torus with the center 0 and the radii \rho_j > 0'
+  - latex: '\operatorname{Stab}_\rho[f]'
+    meaning: 'the noise stability of f at correlation rho, the expectation of f(x) f(y) over a rho-correlated pair'
+    concept: noise-stability
+    volume: D9
+  - latex: '\operatorname{NS}_\delta[f]'
+    meaning: 'the noise sensitivity of f at noise rate delta, the chance that f(x) and f(y) differ'
+    concept: noise-sensitivity
+    volume: D9
+  - latex: '\mathrm{NAE}(a, b, c)'
+    meaning: 'the indicator that the three signs a, b and c are not all equal'
+    concept: condorcet-paradox
+    volume: D9
   # C17 Convex Analysis, Chapter 1
   - latex: '\operatorname{core} .'
     meaning: the algebraic interior of a set
