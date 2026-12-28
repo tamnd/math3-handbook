@@ -41,7 +41,7 @@ The sequence $(a_1, \dots, a_r)$ with $a_1 \geq \dots \geq a_r$ of @thm:cpsp-spl
 :::
 
 ::: figure fig:cpsp-splitting {fig=g14-cpsp-splitting width=0.85}
-The function $m \mapsto h^0(\mathcal{E}(m))$ for the splitting types $(0, 0)$ and $(2, -2)$. Both bundles have rank $2$ and degree $0$. The functions agree for $m \leq -3$ and for $m \geq 1$. The slope goes up at $m = -a_i$, as @eq:cpsp-section-function says: by $2$ at $m = 0$ for the first type, and by $1$ at $m = -2$ and at $m = 2$ for the second.
+The function $m \mapsto h^0(\mathcal{E}(m))$ for the splitting types $(0, 0)$ and $(2, -2)$. Both bundles have rank $2$ and degree $0$. The functions agree for $m \leq -3$ and for $m \geq 1$. By @eq:cpsp-section-function the step from $m - 1$ to $m$ is larger than the step before it by the number of the $i$ with $a_i = -m$. For the first type it grows by $2$ at $m = 0$, and for the second by $1$ at $m = -2$ and at $m = 2$.
 :::
 
 @fig:cpsp-splitting shows how the sections tell the types apart. The next result says the same as the theorem in terms of matrices, and it has a proof by an algorithm.
@@ -53,9 +53,9 @@ Let $M \in \operatorname{GL}_r(k[t, t^{-1}])$. There are $P \in \operatorname{GL
 ::: proof
 The bundle of $M$ has a splitting type. Its bases give $P$ and $Q$. Here is a second proof of the existence. Let $d_i$ be the highest exponent of $t$ in row $i$, and let $v_i \in k^r$ be the vector of the coefficients of $t^{d_i}$ in this row.
 
-If $\sum c_iv_i = 0$ with $c \neq 0$, choose $j$ with $c_j \neq 0$ and $d_j$ as large as possible. Replace row $j$ by the sum of the $c_it^{d_j - d_i}$ times row $i$ over all $i$ with $c_i \neq 0$. This is a row operation over $k[t]$, and it makes $d_j$ smaller. We have $\det M = ct^e$ with $c \in k^\times$, and $c$ changes only by a factor in $k^\times$. Always $e \leq \sum d_i$. So the process stops.
+If $\sum c_iv_i = 0$ with $c \neq 0$, choose $j$ with $c_j \neq 0$ and $d_j$ as large as possible. Replace row $j$ by the sum of the $c_it^{d_j - d_i}$ times row $i$ over all $i$ with $c_i \neq 0$. This is a row operation over $k[t]$, and it makes $d_j$ smaller. We have $\det M = ut^e$ with $u \in k^\times$. The operation multiplies $\det M$ by $c_j$, so $e$ stays the same. Always $e \leq \sum d_i$. So the process stops.
 
-Then the $v_i$ are independent. Write $M = \operatorname{diag}(t^{d_1}, \dots, t^{d_r})\,R$. The entries of $R$ are in $k[t^{-1}]$, and at $t^{-1} = 0$ the rows of $R$ are the $v_i$. So $\det R = ct^{e - \sum d_i}$ is not $0$ at $t^{-1} = 0$. Hence it is a constant, and $R \in \operatorname{GL}_r(k[t^{-1}])$. Take $Q = R^{-1}$ and order the rows.
+Then the $v_i$ are independent. Write $M = \operatorname{diag}(t^{d_1}, \dots, t^{d_r})\,R$. The entries of $R$ are in $k[t^{-1}]$, and at $t^{-1} = 0$ the rows of $R$ are the $v_i$. So $\det R$, which is a constant times $t^{e - \sum d_i}$, is not $0$ at $t^{-1} = 0$. Hence it is a constant, and $R \in \operatorname{GL}_r(k[t^{-1}])$. Take $Q = R^{-1}$ and order the rows.
 :::
 
 The program does these steps over $\mathbb{F}_p$. Here `top` returns $d_i$ and $v_i$, and `relation` returns $c$:
