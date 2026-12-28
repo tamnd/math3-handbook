@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A15-finite-group-theory/00-front/01-a15-how-to-use.md
-source_hash: "22bea9ca"
+source_hash: "618f1a4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,11 +43,11 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong A8
 
 Bạn cần những phần sau của các cuốn sách trước.
 
-- Từ A3: tác động và quỹ đạo ở Chương 4, các định lý Sylow ở Chương 5, và các hoán vị cùng tính đơn của $A_n$ ở Chương 6. Bạn cũng cần tích nửa trực tiếp và tích vòng hoa ở Chương 7, nhóm abel hữu hạn ở Chương 8, dãy hợp thành ở Chương 9, và nhóm giải được cùng nhóm lũy linh ở Chương 10. Chương 2 dùng các nhóm cấp 8 ở Chương 12 của A3. Chương 2 và 4 dùng các biểu diễn nhóm bằng phần tử sinh và hệ thức ở Chương 11 của A3.
-- Từ A8: định lý Maschke ở Mục 2.2, các đặc trưng và tính trực giao của chúng ở Chương 3, hạt nhân ở Mục 4.3, đặc trưng cảm sinh và đặc trưng hoán vị ở Chương 5, và lớp kép ở Mục 6.1. Mục 7.5 có định lý Burnside về các cấp $p^a q^b$, và Mục 7.6 có định lý Frobenius. Chương 11 của cuốn sách này dùng cách đếm các căn bậc hai ở Mục 10.4.
+- Từ A3: tác động và quỹ đạo ở Chương 4, các định lý Sylow ở Chương 5, và các hoán vị cùng tính đơn của $A_n$ ở Chương 6. Bạn cũng cần tích nửa trực tiếp và tích vòng hoa ở Chương 7, nhóm abel hữu hạn ở Chương 8, dãy hợp thành ở Chương 9, và nhóm giải được cùng nhóm lũy linh ở Chương 10. Chương 2 dùng các nhóm cấp $p^3$ ở Chương 12 của A3. Các Chương 2, 3 và 4 dùng nhóm tự do và phép trình bày của nhóm ở Chương 11 của A3.
+- Từ A8: định lý Maschke ở Mục 2.2, các đặc trưng và tính trực giao của chúng ở Chương 3, hạt nhân ở Mục 4.3, đặc trưng cảm sinh và đặc trưng hoán vị ở Chương 5, và lớp kép ở Mục 6.1. Mục 7.5 có định lý Burnside về các cấp $p^a q^b$, và Mục 7.6 có định lý Frobenius. Chương 6 của cuốn sách này dùng các bảng đặc trưng ở Mục 4.2 và 4.5 của A8, còn Chương 8 dùng các lớp kép ở Mục 6.6 của A8. Chương 11 dùng kết quả đếm số căn bậc hai ở Mục 10.4 của A8 và nhắc lại các khối ở Mục 11.7 của A8.
 - Từ A6: bổ đề Schur và các môđun nửa đơn ở Chương 10.
-- Từ A4: đặc số và ánh xạ Frobenius ở Chương 3, và các trường hữu hạn ở Mục 6.4.
-- Từ A2: các dạng song tuyến tính, dạng toàn phương và dạng thay phiên ở Chương 10, và lũy thừa ngoài ở Chương 12.
+- Từ A4: đặc số và ánh xạ Frobenius ở Chương 3, và các trường hữu hạn ở Mục 6.4. Mục 5.7 của cuốn sách này dùng kết quả ở Mục 2.6 của A4 về một trường chứa một nghiệm của một đa thức cho trước.
+- Từ A2: các dạng song tuyến tính, dạng toàn phương và dạng thay phiên ở Chương 10, và lũy thừa ngoài ở Chương 12. Mục 5.7 của cuốn sách này dùng các vectơ riêng chung ở Mục 4.6 của A2.
 
 Bạn không cần lý thuyết Galois, đối đồng điều của nhóm, nhóm đại số hay hình học xạ ảnh. Một số mục có nhắc tới chúng, nhưng không chứng minh nào dùng chúng. Hãy làm bài kiểm tra @sec:a15-are-you-ready trước. Bài này mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 

@@ -39,11 +39,11 @@ The book is for students in the first year of a graduate program who have finish
 
 You need these parts of earlier books.
 
-- From A3: actions and orbits in Chapter 4, the Sylow theorems in Chapter 5, and permutations with the simplicity of $A_n$ in Chapter 6. You also need semidirect and wreath products in Chapter 7, finite abelian groups in Chapter 8, composition series in Chapter 9, and solvable and nilpotent groups in Chapter 10. Chapter 2 uses the groups of order 8 from Chapter 12 of A3. Chapters 2 and 4 use presentations from Chapter 11 of A3.
-- From A8: Maschke's theorem in Section 2.2, characters and their orthogonality in Chapter 3, kernels in Section 4.3, induced characters and permutation characters in Chapter 5, and double cosets in Section 6.1. Section 7.5 has Burnside's theorem on the orders $p^a q^b$, and Section 7.6 has the theorem of Frobenius. Chapter 11 of this book uses the count of square roots from Section 10.4.
+- From A3: actions and orbits in Chapter 4, the Sylow theorems in Chapter 5, and permutations with the simplicity of $A_n$ in Chapter 6. You also need semidirect and wreath products in Chapter 7, finite abelian groups in Chapter 8, composition series in Chapter 9, and solvable and nilpotent groups in Chapter 10. Chapter 2 uses the groups of order $p^3$ from Chapter 12 of A3. Chapters 2, 3 and 4 use free groups and presentations from Chapter 11 of A3.
+- From A8: Maschke's theorem in Section 2.2, characters and their orthogonality in Chapter 3, kernels in Section 4.3, induced characters and permutation characters in Chapter 5, and double cosets in Section 6.1. Section 7.5 has Burnside's theorem on the orders $p^a q^b$, and Section 7.6 has the theorem of Frobenius. Chapter 6 of this book uses the character tables of Sections 4.2 and 4.5 of A8, and Chapter 8 the double cosets of Section 6.6 of A8. Chapter 11 uses the count of square roots from Section 10.4 of A8 and recalls the blocks of Section 11.7 of A8.
 - From A6: Schur's lemma and semisimple modules in Chapter 10.
-- From A4: the characteristic and the Frobenius map in Chapter 3, and the finite fields of Section 6.4.
-- From A2: bilinear, quadratic and alternating forms in Chapter 10, and exterior powers in Chapter 12.
+- From A4: the characteristic and the Frobenius map in Chapter 3, and the finite fields of Section 6.4. Section 5.7 of this book uses a field that contains a root of a given polynomial, from Section 2.6 of A4.
+- From A2: bilinear, quadratic and alternating forms in Chapter 10, and exterior powers in Chapter 12. Section 5.7 of this book uses common eigenvectors from Section 4.6 of A2.
 
 You do not need Galois theory, group cohomology, algebraic groups or projective geometry. Some sections name them, and no proof uses them. Take the test @sec:a15-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 

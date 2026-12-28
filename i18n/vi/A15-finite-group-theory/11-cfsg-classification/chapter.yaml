@@ -1,9 +1,9 @@
 title: "Phân loại các nhóm đơn hữu hạn"
-budget: 38
+budget: 44
 concepts: [classification-of-finite-simple-groups, sporadic-group, transitive-extension, mathieu-group, centralizer-of-involution, brauer-fowler-theorem, component-type-group, characteristic-two-type-group, quasithin-group]
 figures: [a15-cfsg-opening, a15-cfsg-families, a15-cfsg-extension, a15-cfsg-mathieu, a15-cfsg-involutions, a15-cfsg-outline, a15-cfsg-timeline, a15-cfsg-sporadic, a15-cfsg-uses]
 sources: [artin1955, aschbacher2004, aschbacher2011, aschbacherguralnick1984, aschbacherlyonssmith2011, aschbachersmith2004, axiom2026, babai2016, babai2017, brauerfowler1955, burness2007, burness2009, burness2010, burnessguralnicksaxl2011, burnside1911, cabanes2026, cameron1981, capdeboscq2023, chevalley1955c, conway1969, conway1985, dickson1901, dixon1996, feitthompson1963, flavell1995, gonthier2013, gorenstein1983, gorenstein1994, gorenstein2018, griess1982, guralnick1983, hall1972, haradasolomon2008, helfgott2019, hering1985, hiss2003, iiyoriyamaki1991, isaacsmallenavarro2007, janko1966, kessarmalle2013, kimmerle1990, liao2026, liebeck2010, luks1980, lyons1972, malle2024, mathieu1861, mathieu1873, mathlib2026, mckay1972, miller1900, oeisa001034, oeisa001228, ore1951, pyber2016, rotman1995, ruhstorfer2025, sims1973, solomon2001, solomon2018, steinberg1962, thompson1968, wilson2009, witt1938, witt1938a]
 source: content/A15-finite-group-theory/11-cfsg-classification/chapter.yaml
-source_hash: "6f2ed9b9"
+source_hash: "8762299f"
 translator: agent
 reviewed_by: ""

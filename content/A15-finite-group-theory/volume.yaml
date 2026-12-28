@@ -3,7 +3,7 @@ title: Finite Group Theory
 slug: finite-group-theory
 level: graduate
 year: 5
-budget: 490
+budget: 503
 prerequisites: [A8]
 lean_lib: A15
 chapters:

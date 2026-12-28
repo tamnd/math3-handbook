@@ -631,10 +631,10 @@ volumes:
     slug: finite-group-theory
     shelf: A
     level: graduate
-    budget: 400
+    budget: 503
     prerequisites: [A8]
     msc: ["20D", "20E", "20B"]
-    status: writing
+    status: released
   - code: A16
     title: Cohen-Macaulay Rings
     slug: cohen-macaulay-rings
