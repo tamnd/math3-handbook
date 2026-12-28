@@ -20,6 +20,26 @@ The algorithm is correct. A matrix that fixes all vectors is 1, so $H$ acts fait
 Step 4 is more expensive, because there are $q - 1$ times as many vectors as points. For $\mathrm{SL}_3(4)$ there are 63 vectors and 21 points, with the orders $60480$ and $20160$. In our Go program the elements of $\mathbb{F}_q$ are the numbers $0, \dots, q - 1$, and `f.Mul` is the multiplication table. Steps 1 and 2 are the following lines.
 
 ```go file=examples/A15/linear/points.go region=points
+points, at := f.Points(len(ms[0])), map[int]int{}
+for i, v := range points {
+    at[f.code(v)] = i
+}
+for _, m := range ms {
+    g := make(perm.Perm, len(points))
+    for i, v := range points {
+        w := f.Apply(m, v)
+        last := len(w) - 1
+        for w[last] == 0 {
+            last--
+        }
+        c := f.Inv(w[last])
+        for k := range w {
+            w[k] = f.Mul[c][w[k]]
+        }
+        g[i] = at[f.code(w)]
+    }
+    gens = append(gens, g)
+}
 ```
 
 ## Random pairs that generate
@@ -27,7 +47,7 @@ Step 4 is more expensive, because there are $q - 1$ times as many vectors as poi
 How do we find small sets of generators? For a simple group we can try random elements.
 
 ::: example ex:pslq-random (How often two elements generate the group)
-For a prime $p$ let $\pi(p)$ be the share of the pairs $(g, h)$ in $\mathrm{PSL}_2(p)$ that generate the group. A program finds it by a complete count. By symmetry it takes only one $g$ from each conjugacy class, and it counts all $h$.
+For a prime $p$ let $\pi(p)$ be the share of the pairs $(g, h)$ in $\mathrm{PSL}_2(p)$ that generate the group. A program finds it by a complete count. By symmetry it tests only one $g$ from each conjugacy class, and one $h$ from each orbit of the centralizer of $g$.
 
 | $p$ | 2 | 3 | 5 | 7 | 11 | 13 | 17 | 19 | 23 | 29 | 31 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -38,7 +58,7 @@ For $p = 5$ the exact value is $19/30$, or 2280 of 3600 pairs. There is a jump b
 
 If each trial succeeds with probability $\pi$, then we need $1/\pi$ trials on average. For $p = 7$ this is about 1.5. To test a pair we compute the order of the group that it generates with @alg:pslq-points, and compare it with @eq:pslq-orders.
 
-The share tends to 1 in much greater generality. Kantor and Lubotzky proved this in 1990 for all sequences of different classical simple groups, and in particular for the groups $\mathrm{PSL}_n(q)$, when the order goes to infinity [@kantorlubotzky1990]. Their proof uses the classification of the finite simple groups, and we only state the result. The corresponding statement for the groups $A_n$ is a theorem of Dixon, see [@dixon1969].
+The share tends to 1 in much greater generality. Kantor and Lubotzky proved this in 1990 for the classical simple groups, when the order goes to infinity [@kantorlubotzky1990]. The groups $\mathrm{PSL}_n(q)$ are among them. Their proof uses the classification of the finite simple groups, and we only state the result. The corresponding statement for the groups $A_n$ is a theorem of Dixon, see [@dixon1969].
 
 ::: check chk:pslq-computing
 1. How many points and how many nonzero vectors does @alg:pslq-points use for $\mathrm{SL}_4(3)$? What is the quotient of the two orders?

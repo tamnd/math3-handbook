@@ -89,7 +89,7 @@ An involution of $\mathrm{PSL}_3(4)$ comes from a matrix $g \in \mathrm{SL}_3(4)
 In $A_8$ the involutions $(1\,2)(3\,4)$ and $(1\,2)(3\,4)(5\,6)(7\,8)$ have different cycle types. In $\mathrm{PSL}_4(2) = \mathrm{SL}_4(2)$ the matrices $g = 1 + E_{12}$ and $g = 1 + E_{13} + E_{24}$ are involutions, and $g - 1$ has the ranks 1 and 2. Conjugate matrices $g$ give the same rank.
 :::
 
-The groups $A_8$ and $\mathrm{PSL}_4(2)$ are isomorphic. We do not prove this here; Dickson gives an isomorphism [@dickson1901, § 268]. There are no more coincidences. Schreier and van der Waerden proved that all isomorphisms between two different groups $\mathrm{PSL}_n(q)$, or between such a simple group and an alternating group, are the ones that we have met here [@schreierwaerden1928]. @fig:pslq-isomorphisms shows the small cases.
+The groups $A_8$ and $\mathrm{PSL}_4(2)$ are isomorphic. Chapter 9 proves this, and Dickson gives an isomorphism [@dickson1901, § 268]. There are no more coincidences. Take two different groups $\mathrm{PSL}_n(q)$ that are simple, or one of them and an alternating group. Schreier and van der Waerden proved that they are isomorphic only in the cases that we have met here [@schreierwaerden1928]. @fig:pslq-isomorphisms shows the small cases.
 
 ::: figure fig:pslq-isomorphisms {fig=a15-pslq-isomorphisms width=0.95}
 The groups $\mathrm{PSL}_2(q)$ for $q \le 13$, $\mathrm{PSL}_3(q)$ for $q \le 4$ and $\mathrm{PSL}_4(2)$ with their orders, and some alternating and symmetric groups. A line joins isomorphic groups. A dashed line with a cross joins two groups with the same order that are not isomorphic.

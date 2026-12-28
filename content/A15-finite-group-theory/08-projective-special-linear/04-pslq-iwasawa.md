@@ -2,7 +2,7 @@
 title: "Iwasawa's lemma and simplicity"
 ---
 
-A normal subgroup of a primitive group is transitive or acts trivially. That is a strong restriction, but $S_4$ is primitive and not simple. Iwasawa found in 1941 which extra information gives simplicity: an abelian normal subgroup in the stabilizer of a point, with enough conjugates [@iwasawa1941].
+A normal subgroup of a primitive group is transitive, or it fixes all points. That is a strong restriction, but $S_4$ is primitive and not simple. Iwasawa found in 1941 which extra information gives simplicity: an abelian normal subgroup in the stabilizer of a point, with enough conjugates [@iwasawa1941]. We call the general statement behind his proof **Iwasawa's lemma**.
 
 ::: lemma lem:pslq-iwasawa (Iwasawa's lemma) {lean="none: Mathlib has MulAction.IwasawaStructure, and the tie is not made yet"}
 Let $G$ be a group that acts primitively on a set $X$, with the kernel $K = \{g \in G : gy = y \text{ for all } y \in X\}$. Let $x \in X$, and let $A$ be a normal subgroup of the stabilizer $G_x$. Suppose that
@@ -45,6 +45,8 @@ This is the group of the transvections with the center $x$, together with 1. It 
 3. The group $G$ is perfect by @thm:pslq-perfect. Here we need the assumption on $n$ and $q$.
 :::
 
+@fig:pslq-iwasawa shows the subgroups $A_x$ in the smallest case.
+
 ::: figure fig:pslq-iwasawa {fig=a15-pslq-iwasawa width=0.95}
 The conditions of the lemma for $\mathrm{PSL}_2(4)$ on the five points $0, 1, \omega, \omega^2, \infty$. Each row is one of the groups $A_x$: it fixes the point $x$, and its three elements other than 1 exchange the other four points in pairs. The five groups are conjugate, and together they generate the group of order 60.
 :::
@@ -54,7 +56,7 @@ Look again at the two exceptions. The group $\mathrm{SL}_2(2) \cong S_3$ is prim
 So we have infinitely many simple groups that are not alternating or cyclic of prime order. By @ex:pslq-small-orders the five numbers in bold in @eq:tnsf-survivors are orders of simple groups: $60$, $168$, $360$, $504$ and $660$ are the orders of $\mathrm{PSL}_2(q)$ for $q = 5, 7, 9, 8, 11$. The number $5616$ belongs to $\mathrm{PSL}_3(3)$, the first of these groups with $n = 3$ and $q > 2$.
 
 ::: check chk:pslq-iwasawa
-1. The group $S_4$ acts primitively on four points. Which abelian normal subgroups $A \ne 1$ has the stabilizer of a point? Which condition of the lemma fails?
+1. The group $S_4$ acts primitively on four points. Which abelian normal subgroups $A \ne 1$ has the stabilizer of a point? Which conditions of the lemma fail?
 2. How many elements has the group $A_x$ for $\mathrm{SL}_3(3)$?
 3. Find all normal subgroups of $\mathrm{SL}_2(5)$ and of $\mathrm{SL}_3(4)$.
 :::

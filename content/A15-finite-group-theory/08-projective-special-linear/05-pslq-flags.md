@@ -2,14 +2,14 @@
 title: Flags and the Bruhat decomposition
 ---
 
-A Sylow $p$-subgroup is usually found by a counting argument. In $\mathrm{GL}_n(q)$, where $q$ is a power of $p$, we can see all of them, and the geometry of the subspaces tells us how they lie in the group.
+A Sylow $p$-subgroup is usually found by a counting argument. In $\mathrm{GL}_n(q)$, where $q$ is a power of $p$, we can see all of them. The geometry of the subspaces tells us how they lie in the group.
 
 ## Flags
 
 ::: definition def:pslq-flag (Flags of subspaces and the groups U, T, B) {lean="none: Mathlib has flags of partial orders, and the tie is not made yet"}
 A **flag of subspaces** of $V = \mathbb{F}_q^n$ is a chain $W_1 \subset W_2 \subset \cdots \subset W_k$ of different subspaces other than $0$ and $V$. It is *complete* if $k = n - 1$. Then $\dim W_i = i$. The *standard flag* consists of the spaces $V_i = \langle e_1, \dots, e_i \rangle$ for $1 \le i \le n - 1$. We also put $V_0 = 0$ and $V_n = V$.
 
-Let $B$ be the group of the invertible upper triangular matrices, $U$ the group of the upper triangular matrices with ones on the diagonal, and $T$ the group of the invertible diagonal matrices.
+Let $B$ be the group of the invertible upper triangular matrices, and $T$ the group of the invertible diagonal matrices. Let $U$ be the group of the upper triangular matrices with ones on the diagonal.
 :::
 
 In A2 a [[flag]] is a complete chain, there with $0$ and $V$ included, and it is used to make one operator triangular. Here we need chains of all lengths, and we let groups act on them. For $n = 3$ a complete flag is a point together with a line through it, see @fig:pslq-flags.
@@ -38,7 +38,7 @@ The $21$ complete flags of $\mathbb{F}_2^3$. The outer circle has the 7 points a
 
 ## The cells
 
-How do two flags lie to each other? The group acts on pairs of complete flags, and we may move the first one to the standard flag. So the question is about the orbits of $B$ on the flags $gV_1 \subset gV_2 \subset \cdots$, that is, about the [[double-coset|double cosets]] $BgB$. For $n = 2$ there are two of them (@prop:mck-bruhat).
+In how many ways can two flags lie to each other? The group acts on pairs of complete flags, and we may move the first one to the standard flag. So the question is about the orbits of $B$ on the flags $gV_1 \subset gV_2 \subset \cdots$, that is, about the [[double-coset|double cosets]] $BgB$. For $n = 2$ there are two of them (@prop:mck-bruhat).
 
 For a permutation $w \in S_n$ let $w$ also denote the matrix with $we_j = e_{w(j)}$. Its ones are at the places $(w(j), j)$. Let $\ell(w)$ be the number of inversions, the pairs $i < j$ with $w(i) > w(j)$.
 
@@ -49,7 +49,7 @@ $$
 $$ {#eq:pslq-bruhat}
 :::
 
-This is the **Bruhat decomposition**, and the sets $BwB$ are called its cells.
+This is the **Bruhat decomposition of $\mathrm{GL}_n(q)$**, and the sets $BwB$ are called its cells.
 
 ::: proof
 *Plan of the proof.* Row and column operations by elements of $U$ bring $g$ to the form $wt$ with $t \in T$. So the sets $BwB$ cover the group. Then we show that $BgB$ determines the dimensions of certain intersections, and that these numbers determine $w$. At last we compute the sizes.
@@ -78,7 +78,7 @@ By @thm:pslq-flags the number is $|\mathrm{GL}_n(q)|/|B|$. The formula for $|\ma
 
 The equation holds for each prime power $q$, so for infinitely many numbers. Hence it is an identity of polynomials in $q$. For $q = 1$ it says $n! = |S_n|$. This is a first hint that $\mathrm{GL}_n(q)$ is a relative of $S_n$ with a parameter $q$.
 
-::: example ex:pslq-six-cells (Six cells in GL_3(2))
+::: example ex:pslq-six-cells (Six cells and 168 matrices)
 For $q = 2$ we have $T = 1$ and $B = U$, a group of order 8. The six permutations have $0, 1, 1, 2, 2, 3$ inversions. So the cells have $8, 16, 16, 32, 32, 64$ elements, and the sum is 168. The number of flags is $1 + 2 + 2 + 4 + 4 + 8 = 21 = 1 \cdot 3 \cdot 7$. @fig:pslq-bruhat shows the cells. For a matrix, Step 1 of the proof finds its cell. For example
 $$
 g = \begin{pmatrix} 1 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}

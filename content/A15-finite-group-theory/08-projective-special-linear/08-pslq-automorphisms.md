@@ -7,7 +7,7 @@ In Section 7.7 the outer automorphism group measured how many groups lie closely
 ::: definition def:pslq-automorphisms (Diagonal, field and graph automorphisms) {lean="none: not in Mathlib"}
 Let $q = p^f$ and $\varphi(x) = x^p$. The following maps are automorphisms of $\mathrm{SL}_n(q)$. They map scalar matrices to scalar matrices, so they give automorphisms of $\mathrm{PSL}_n(q)$.
 
-1. A **diagonal automorphism** is $g \mapsto hgh^{-1}$ with a diagonal matrix $h \in \mathrm{GL}_n(q)$.
+1. A *diagonal automorphism* is $g \mapsto hgh^{-1}$ with a diagonal matrix $h \in \mathrm{GL}_n(q)$.
 2. A **field automorphism** applies a power $\varphi^j$ to all entries of $g$.
 3. The **graph automorphism** is $g \mapsto (g^T)^{-1}$, where $g^T$ is the transposed matrix.
 :::
@@ -25,7 +25,7 @@ x \mapsto \frac{a\varphi^j(x) + b}{c\varphi^j(x) + d}, \qquad ad - bc \ne 0, \qu
 $$ {#eq:pslq-semilinear}
 of the projective line over $\mathbb{F}_q$, where $\varphi(\infty) = \infty$. It is a group, because $\varphi^jg\varphi^{-j}$ is the map $g$ with $\varphi^j$ applied to its coefficients. If $\varphi^j \in \mathrm{PGL}_2(q)$, then $\varphi^j = 1$, because only the identity in $\mathrm{PGL}_2(q)$ fixes $0$, $1$ and $\infty$. So $\mathrm{P\Gamma L}_2(q)$ has $f\,q(q^2 - 1)$ elements.
 
-::: theorem thm:pslq-aut-two (Automorphisms of PSL_2(q)) {lean="none: not in Mathlib"}
+::: theorem thm:pslq-aut-two (Automorphisms in dimension two) {lean="none: not in Mathlib"}
 Let $q = p^f \ge 2$, $d = \gcd(2, q - 1)$ and $G = \mathrm{PSL}_2(q)$. For each automorphism $\alpha$ of $G$ there is exactly one $\tau \in \mathrm{P\Gamma L}_2(q)$ with $\alpha(g) = \tau g\tau^{-1}$ for all $g \in G$. So
 $$
 \operatorname{Aut}(G) \cong \mathrm{P\Gamma L}_2(q) \qquad\text{and}\qquad \operatorname{Aut}(G)/\operatorname{Inn}(G) \cong \mathbb{Z}/d \times \mathbb{Z}/f .

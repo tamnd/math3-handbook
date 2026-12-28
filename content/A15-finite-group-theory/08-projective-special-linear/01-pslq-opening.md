@@ -8,7 +8,7 @@ Now take the $2 \times 2$ matrices with determinant 1 over the field $\mathbb{F}
 
 The first group permutes 7 points and the second one 8 points, see @fig:pslq-opening. Their matrices have different sizes, over fields with different characteristics. Is the common order an accident? As a first test we can compare the orders of the elements.
 
-::: example ex:pslq-gl3 (The orders of the elements of GL_3(2))
+::: example ex:pslq-gl3 (The orders of the elements in the first group)
 Let $V = \mathbb{F}_2^3$ and $1 \ne g \in \mathrm{GL}_3(2)$. We count the elements of order 2, 4 and 3, in this order.
 
 *Order 2.* Then $(g - 1)^2 = g^2 - 1 = 0$, so the image of $g - 1$ lies in its kernel. As $\dim V = 3$, the image has dimension 1. So $g(v) = v + f(v)a$ with a vector $a \ne 0$ and a linear form $f \ne 0$ such that $f(a) = 0$. There are 7 forms $f$, and each kernel has 3 nonzero vectors $a$. This gives 21 elements.
