@@ -42,7 +42,7 @@ By @ex:cbod-support-examples, $h(u) = (a^2 u_1^2 + b^2 u_2^2)^{1/2}$. Since $h(-
 ::: solution exr:cbod-ellipse-polygons
 The corners of $P_m$ lie in $E$, so $P_m \subseteq E$ and $h_{P_m} \le h_E$. By @eq:cbod-metric,
 $$ d_H(P_m, E) = \max_{\theta} \Big( h_E(u(\theta)) - \max_k \langle v_k, u(\theta) \rangle \Big) , \qquad h_E(u) = (4u_1^2 + u_2^2)^{1/2} . $$
-Our program evaluates this on $200000$ equally spaced angles, and it refines the best angle by a search on a short interval. It gives the following values.
+A numerical check on $200000$ equally spaced angles, with a finer search near the best angle, gives the following values.
 
 | $m$ | $d_H(P_m, E)$ | $m^2 d_H(P_m, E)$ |
 | --- | --- | --- |
@@ -106,13 +106,20 @@ Extend $h$ to $H(r u(\theta)) = r h(\theta)$ for $r > 0$. This is $h_K$, and it 
 
 Since $u' = u^\perp$ and $(u^\perp)' = -u$,
 $$ x' = h' u + h u^\perp + h'' u^\perp - h' u = (h + h'') u^\perp . $$
-So $x$ is a closed curve of class $C^1$ whose tangent $u^\perp(\theta)$ turns once around the circle with a positive speed. Each boundary point of $K$ lies in a face $F(K, u)$ by @thm:cvxh-support, so the curve covers $\partial K$. It is one-to-one, since the normals at one point form a convex cone and $x' \ne 0$. By Green's theorem for this curve,
-$$ \operatorname{vol}(K) = \frac12 \int_0^{2\pi} \det(x, x') \, d\theta = \frac12 \int_0^{2\pi} (h + h'') h \, d\theta = \frac12 \int_0^{2\pi} (h^2 - h'^2) \, d\theta . $$
-In the middle step $\det(h u + h' u^\perp, u^\perp) = h$. The last step integrates $h h''$ by parts, and the boundary terms cancel, since $h$ has the period $2\pi$.
+So $x$ has the period $2\pi$, it is of class $C^1$, and $x' \ne 0$. By @thm:cvxh-support each boundary point of $K$ lies in a face $F(K, u)$, so $x$ takes each point of $\partial K$ as a value.
+
+1. $K$ does not lie in a line. If $\langle y, v \rangle$ had the same value for all $y \in K$, with a unit vector $v$, then $K = F(K, v)$ would be one point $z$. Then $h = \langle z, u \rangle$ and $h + h'' = 0$, against the hypothesis. So $K$ has interior points by @prop:cvxh-relative-interior.
+2. The map $x$ is one-to-one on $[0, 2\pi)$. Let $x(s) = x(t) = z$ with $u(s) \ne u(t)$. Both vectors lie in the convex cone $N(K, z)$ of @def:cbod-normal-cone. If $u(s) = -u(t)$, then $\langle y, u(s) \rangle = \langle z, u(s) \rangle$ for all $y \in K$, against part 1. Otherwise $N(K, z)$ holds $u(\theta)$ for all $\theta$ on the shorter arc between $s$ and $t$. So $x(\theta) = z$ on this arc, against $x' \ne 0$.
+3. We may take $0$ to be an interior point. A translation of $K$ by $a$ adds $l(\theta) = \langle a, u(\theta) \rangle$ to $h$, and $l + l'' = 0$. Two integrations by parts give $\int_0^{2\pi} l (h + h'') \, d\theta = \int_0^{2\pi} (l + l'') h \, d\theta = 0$. So the translation does not change $\int_0^{2\pi} h (h + h'') \, d\theta$.
+4. Now $h > 0$, and each ray from $0$ meets $\partial K$ in exactly one point. By part 2 the map $\psi(s, \theta) = s x(\theta)$ is one-to-one on $(0, 1) \times (0, 2\pi)$. Its image is the interior of $K$ without the segment $\{s x(0) : 0 \le s < 1\}$. The segment is a null set. So is $\partial K$, since $\lambda K$ lies in the interior of $K$ for $0 < \lambda < 1$ and $\operatorname{vol}(\lambda K) = \lambda^2 \operatorname{vol}(K)$.
+
+The columns of $D\psi$ are $x$ and $s x'$, and $\det(h u + h' u^\perp, u^\perp) = h$. So $\det D\psi = s \, h (h + h'') > 0$. By @thm:cvar-change-of-variables and @thm:fub-tonelli,
+$$ \operatorname{vol}(K) = \int_0^1 \int_0^{2\pi} s \, h (h + h'') \, d\theta \, ds = \frac12 \int_0^{2\pi} h (h + h'') \, d\theta = \frac12 \int_0^{2\pi} (h^2 - h'^2) \, d\theta . $$
+The last step integrates $h h''$ by parts, and the boundary terms cancel, since $h$ has the period $2\pi$.
 
 The ellipse. Put $D(\theta) = a^2 \cos^2\theta + b^2 \sin^2\theta$, so $h = D^{1/2}$ and $h' = (b^2 - a^2) \sin\theta \cos\theta / h$. Let $a \ne b$. From $(a^2 - b^2)\cos^2\theta = D - b^2$ and $(a^2 - b^2)\sin^2\theta = a^2 - D$,
 $$ h'^2 = \frac{(D - b^2)(a^2 - D)}{D} = -D + (a^2 + b^2) - \frac{a^2 b^2}{D} . $$
-We have $\int_0^{2\pi} D \, d\theta = \pi(a^2 + b^2)$. The substitution $t = \tan\theta$ on each quarter gives $\int_0^{2\pi} D^{-1} \, d\theta = 4 \int_0^\infty (a^2 + b^2 t^2)^{-1} \, dt = 2\pi/(ab)$. So $\int_0^{2\pi} h'^2 \, d\theta = \pi(a^2 + b^2) - 2\pi ab = \pi(a - b)^2$, and
+From $D = h^2$ we get $h h'' + h'^2 = \frac12 D'' = a^2 + b^2 - 2D$. So $h + h'' = a^2 b^2 / h^3 > 0$, and the hypothesis holds. We have $\int_0^{2\pi} D \, d\theta = \pi(a^2 + b^2)$. The substitution $t = \tan\theta$ on each quarter gives $\int_0^{2\pi} D^{-1} \, d\theta = 4 \int_0^\infty (a^2 + b^2 t^2)^{-1} \, dt = 2\pi/(ab)$. So $\int_0^{2\pi} h'^2 \, d\theta = \pi(a^2 + b^2) - 2\pi ab = \pi(a - b)^2$, and
 $$ \frac12 \Big( \pi(a^2 + b^2) - \pi(a - b)^2 \Big) = \pi a b , $$
 the area of the ellipse. For $a = b$ the formula gives $\pi a^2$ at once.
 :::
@@ -183,13 +190,14 @@ Let a disc of radius $r$ and the ellipse $x_1^2/a^2 + x_2^2/b^2 \le 1$ have the 
 :::
 
 ::: solution exr:cbod-blaschke-lebesgue
-The exercise is the Blaschke-Lebesgue theorem. This solution follows the proof of [@harrell2002] in outline, and the paper gives the details.
+The exercise is the Blaschke-Lebesgue theorem. This is an outline and not a full proof. The facts of steps 4 and 5 are taken from the paper [@harrell2002], which proves them.
 
 1. The radius of curvature. Let $K$ have constant width $1$, with $h = h_K(\theta)$. Where $h$ has two derivatives, put $\rho = h + h''$. From $h(\theta) + h(\theta + \pi) = 1$ we get $\rho(\theta) + \rho(\theta + \pi) = 1$, and convexity gives $\rho \ge 0$. So $0 \le \rho \le 1$. The paper works with $\rho$ as a function in $L^2$ of the circle, so it does not need a smooth body.
-2. The area is concave. Translate $K$ so that $\int_0^{2\pi} h \cos\theta \, d\theta = \int_0^{2\pi} h \sin\theta \, d\theta = 0$. Write $h = \frac12 + q$. Then $q(\theta + \pi) = -q(\theta)$, so the Fourier series of $q$ has only odd frequencies $k$, and the translation removes $k = 1$. By @exr:cbod-area-h, $\operatorname{vol}(K) = \frac{\pi}{4} + \frac12 \int_0^{2\pi} (q^2 - q'^2) \, d\theta$. Each frequency $k \ge 3$ adds a negative multiple of $k^2 - 1$ times the square of its coefficient. So the area is a concave quadratic function of $q$, and the disc, with $q = 0$, has the largest area $\pi/4$.
-3. A minimizer is extreme. A concave function on a convex set takes its least value at extreme points. A first variation of $\rho$ shows more: at a minimizer, $\rho = 0$ almost everywhere where $q > 0$, and $\rho = 1$ almost everywhere where $q < 0$.
-4. The shape. On an interval with $\rho = 0$ the equation $q'' + q = -\frac12$ holds. With the largest value $M > 0$ of $q$ at $\theta = 0$, this gives $q = (M + \frac12) \cos\theta - \frac12$ until $q = 0$. There $q$ changes sign, and on the next interval $q'' + q = \frac12$ holds. The pieces repeat, and the period and the rule $q(\theta + \pi) = -q(\theta)$ leave only the regular Reuleaux polygons with an odd number of sides.
-5. The comparison. The areas of these polygons increase with the number of sides, so the triangle wins. The values $A_3 < A_5 < A_7 < A_9$ of @exr:cbod-reuleaux-polygons show the first cases.
+2. The area formula. The formula $\operatorname{vol}(K) = \frac12 \int_0^{2\pi} (h^2 - h'^2) \, d\theta$ of @exr:cbod-area-h holds for each plane body $K$, with $h'$ defined almost everywhere. By @thm:cbod-smooth-approximation there are bodies $K_j \to K$ of class $C^\infty_+$, and their support functions $h_j$ satisfy the formula. Then $h_j \to h$ uniformly, and $\operatorname{vol}(K_j) \to \operatorname{vol}(K)$ by @prop:cbod-volume. By @cor:cbod-gradient, for almost all $\theta$ the set $F(K, u(\theta))$ is one point $x(\theta)$, and $h'(\theta) = \langle x(\theta), u^\perp(\theta) \rangle$. Let $x_j(\theta)$ be the point of $F(K_j, u(\theta))$. These points lie in one ball. The limit $y$ of a subsequence lies in $K$, and $\langle y, u(\theta) \rangle = \lim_j h_j(\theta) = h(\theta)$, so $y = x(\theta)$. So $x_j(\theta) \to x(\theta)$ and $h_j'(\theta) \to h'(\theta)$. All these functions have one bound, so @thm:mct-dominated gives the formula for $K$.
+3. The area is concave. Translate $K$ so that $\int_0^{2\pi} h \cos\theta \, d\theta = \int_0^{2\pi} h \sin\theta \, d\theta = 0$. Write $h = \frac12 + q$. Then $q(\theta + \pi) = -q(\theta)$, so the Fourier series of $q$ has only odd frequencies $k$, and the translation removes $k = 1$. By step 2, $\operatorname{vol}(K) = \frac{\pi}{4} + \frac12 \int_0^{2\pi} (q^2 - q'^2) \, d\theta$. Each frequency $k \ge 3$ adds a negative multiple of $k^2 - 1$ times the square of its coefficient. So the area is a concave quadratic function of $q$, and the disc, with $q = 0$, has the largest area $\pi/4$.
+4. A minimizer is extreme. A body of least area exists by @ex:cbod-least-constant-width. A concave function on a convex set takes its least value at extreme points. A first variation of $\rho$ shows more: at a minimizer, $\rho = 0$ almost everywhere where $q > 0$, and $\rho = 1$ almost everywhere where $q < 0$.
+5. The shape. On an interval with $\rho = 0$ the equation $q'' + q = -\frac12$ holds. With the largest value $M > 0$ of $q$ at $\theta = 0$, this gives $q = (M + \frac12) \cos\theta - \frac12$ until $q = 0$. There $q$ changes sign, and on the next interval $q'' + q = \frac12$ holds. The pieces repeat, and the period and the rule $q(\theta + \pi) = -q(\theta)$ leave only the regular Reuleaux polygons with an odd number of sides.
+6. The comparison. Let $N$ be odd and $\alpha = \pi/(2N)$. In @exr:cbod-reuleaux-polygons we have $R = 1/(2\cos\alpha)$, so $R^2 \sin 4\alpha = \sin 4\alpha / (4\cos^2\alpha) = \tan\alpha \cos 2\alpha$. With $\sin 2\alpha - \tan\alpha \cos 2\alpha = \tan\alpha$ the area is $A_N = \frac{N}{2}(2\alpha - \tan\alpha) = \frac{\pi}{2} - \frac{\pi}{4} \cdot \frac{\tan\alpha}{\alpha}$. The function $(\tan\alpha)/\alpha$ increases on $(0, \pi/2)$, so $A_N$ increases with $N$, and the triangle has the least area.
 
 The paper also gets uniqueness: up to a rotation and a translation, the Reuleaux triangle is the only body of constant width $1$ with the area $(\pi - \sqrt{3})/2$.
 :::

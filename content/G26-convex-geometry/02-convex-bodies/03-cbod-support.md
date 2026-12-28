@@ -18,7 +18,7 @@ For a unit vector $u$ the hyperplane $\{ y : \langle y, u \rangle = h_K(u) \}$ s
 A plane body $K$, a unit vector $u$ and the two supporting lines orthogonal to $u$. The upper line is $\langle y, u \rangle = h_K(u)$ and touches $K$ in the face $F(K, u)$. The lower line is $\langle y, u \rangle = -h_K(-u)$. The distance of the two lines is the width $w_K(u)$.
 :::
 
-Each function $y \mapsto \langle y, x \rangle$ is linear in $x$. A maximum of such functions has two properties. For $\lambda \ge 0$ we have $h_K(\lambda x) = \lambda h_K(x)$. For all $x$ and $z$ we have $\langle y, x + z \rangle \le h_K(x) + h_K(z)$ for each $y \in K$, so $h_K(x + z) \le h_K(x) + h_K(z)$. Thus $h_K$ is sublinear (@def:cbod-sublinear). If $K \subseteq RB$, then $\langle y, x \rangle \le \langle y, z \rangle + R|x - z|$ for $y \in K$, so
+For each $y$ the function $x \mapsto \langle y, x \rangle$ is linear. A maximum of such functions has two properties. For $\lambda \ge 0$ we have $h_K(\lambda x) = \lambda h_K(x)$. For all $x$ and $z$ we have $\langle y, x + z \rangle \le h_K(x) + h_K(z)$ for each $y \in K$, so $h_K(x + z) \le h_K(x) + h_K(z)$. Thus $h_K$ is sublinear (@def:cbod-sublinear). If $K \subseteq RB$, then $\langle y, x \rangle \le \langle y, z \rangle + R|x - z|$ for $y \in K$, so
 $$ |h_K(x) - h_K(z)| \le R \, |x - z| \qquad \text{for all } x, z \in \mathbb{R}^n . $$ {#eq:cbod-support-lipschitz}
 
 ::: definition def:cbod-minkowski-sum (Minkowski sum) {lean="none: Mathlib writes it as A + B with the pointwise addition of sets"}
@@ -42,7 +42,7 @@ The second form in @eq:cbod-mean-width holds since $u \mapsto -u$ keeps $\sigma$
 1. A point: $h_{\{a\}}(x) = \langle a, x \rangle$.
 2. A segment $[-a, a]$: the maximum of $\langle ta, x \rangle$ over $-1 \le t \le 1$ is $|\langle a, x \rangle|$.
 3. The cube $C = [-1, 1]^n$: $\langle y, x \rangle = \sum_i y_i x_i$ is largest when $y_i$ is the sign of $x_i$, so $h_C(x) = \sum_i |x_i|$.
-4. The cross-polytope $C^\circ = \operatorname{conv}\{\pm e_1, \dots, \pm e_n\}$: a linear function has the same maximum on a finite set as on its convex hull. So $h_{C^\circ}(x) = \max_i |x_i|$.
+4. The cross-polytope $O = \operatorname{conv}\{\pm e_1, \dots, \pm e_n\}$: a linear function has the same maximum on a finite set as on its convex hull. So $h_O(x) = \max_i |x_i|$.
 5. The ellipsoid $E = \{ y : \sum_i y_i^2 / a_i^2 \le 1 \}$ with $a_i > 0$: it is $AB$ for the diagonal matrix $A$ with entries $a_i$, and @prop:cbod-support-rules below gives $h_E(x) = h_B(Ax) = \big(\sum_i a_i^2 x_i^2\big)^{1/2}$.
 6. The half-disc $D^+ = \{ y \in \mathbb{R}^2 : |y| \le 1, \ y_2 \ge 0 \}$: if $u_2 \ge 0$ and $u \ne 0$, then $u / |u| \in D^+$ gives the maximum $|u|$ of $\langle y, u \rangle$ over the disc. If $u_2 < 0$, then $\langle y, u \rangle \le y_1 u_1 \le |u_1|$ on $D^+$, with equality at $y = (\pm 1, 0)$. So $h_{D^+}(u) = |u|$ for $u_2 \ge 0$ and $h_{D^+}(u) = |u_1|$ for $u_2 < 0$.
 :::
@@ -65,8 +65,6 @@ Fix $u \in \mathbb{R}^n$. By @thm:cbod-subgradient there is a vector $a$ with $h
 
 For the uniqueness let $L$ be a convex body with $h_L = h$. Each point $x \in L$ satisfies $\langle x, v \rangle \le h_L(v)$ for all $v$, so $L \subseteq K$. If $x \notin L$, then by @thm:cvxh-separation a hyperplane separates $x$ strictly from $L$. So there is a vector $v$ with $\langle x, v \rangle > h_L(v)$, and $x \notin K$. Thus $L = K$.
 :::
-
-So a convex body is the intersection of its supporting half-spaces, as in @cor:cvxh-halfspaces. The next proposition translates operations on bodies into operations on functions.
 
 ::: proposition prop:cbod-support-rules (Rules for support functions) {lean="none: Mathlib does not have the support function of a convex body"}
 Let $K$ and $L$ be convex bodies in $\mathbb{R}^n$, let $\lambda \ge 0$, let $t \in \mathbb{R}^n$, and let $A$ be a real $m \times n$ matrix. Then for all $x \in \mathbb{R}^n$ and $z \in \mathbb{R}^m$:
@@ -101,10 +99,8 @@ Cancellation needs convex sets. In $\mathbb{R}$ we have $\{0, 1\} + [0, 1] = [0,
 
 ## Two sums in the plane
 
-Sums of plane bodies are easy to draw with @prop:cbod-support-rules, since support functions add (@fig:cbod-sum).
-
 ::: example ex:cbod-square-disc (A square plus a disc)
-Let $Q = [0, 1]^2$ and $r > 0$. The sum $Q + rB$ is the set of points at distance at most $r$ from $Q$. It is the union of $Q$, four rectangles of size $1 \times r$ on the sides, and four quarter discs of radius $r$ at the corners. These pieces meet only on their boundaries, so
+Let $Q = [0, 1]^2$ and $r > 0$. The sum $Q + rB$ is the set of points at distance at most $r$ from $Q$ (@fig:cbod-sum). It is the union of $Q$, four rectangles of size $1 \times r$ on the sides, and four quarter discs of radius $r$ at the corners. These pieces meet only on their boundaries, so
 $$ \operatorname{vol}(Q + rB) = 1 + 4r + \pi r^2 . $$ {#eq:cbod-square-disc}
 Its support function is $h_Q(u) + r|u|$, with $h_Q(u) = \max(u_1, 0) + \max(u_2, 0)$. The coefficient $4$ of $r$ is the perimeter of $Q$.
 :::
@@ -114,7 +110,7 @@ Let $T = \operatorname{conv}\{0, e_1, e_2\}$ in $\mathbb{R}^2$. Each point of $T
 :::
 
 ::: figure fig:cbod-sum {fig=g26-cbod-sum width=0.95}
-Left: the unit square $Q$, the disc $rB$ with $r = 0.3$, and the sum $Q + rB$, a square with round corners of area $1 + 4r + \pi r^2$. Right: the triangle $T$, its reflection $-T$ and the hexagon $T - T$. Each edge of the hexagon is parallel to an edge of $T$ or of $-T$ and has the same length.
+Left: the unit square $Q$, a translate of the disc $rB$ with $r = 0.3$, and the sum $Q + rB$, a square with round corners of area $1 + 4r + \pi r^2$. Right: the triangle $T$, its reflection $-T$ and the hexagon $T - T$. Each edge of the hexagon is parallel to an edge of $T$ or of $-T$ and has the same length.
 :::
 
 For two convex polygons the edges of the sum come from the edges of the summands in this way. @cor:cbod-face-sum gives the reason: the face of $K + L$ in a direction is the sum of the faces of $K$ and $L$. The function `Sum` in `examples/G26/support/support.go` adds two polygons by this rule. Its tests check the area $3$ of the hexagon and the area @eq:cbod-square-disc, with polygons of many sides in place of the disc.

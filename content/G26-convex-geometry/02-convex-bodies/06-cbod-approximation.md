@@ -4,7 +4,7 @@ title: Approximation
 
 ## Polytopes
 
-A polytope is the convex hull of finitely many points. Later proofs often work first for polytopes or for smooth bodies, and then pass to all bodies by a limit.
+A polytope is the convex hull of finitely many points.
 
 ::: theorem thm:cbod-polytopes (Approximation by polytopes) {lean="none: Mathlib does not have this statement"}
 Let $K$ be a convex body and $\varepsilon > 0$.
@@ -38,7 +38,7 @@ For $m = 3, 4, 6, 8, 12$ the distance is $0.5$, $0.2929$, $0.1340$, $0.0761$ and
 For $x \ne 0$ we have $h(x) = |x| \, h(x/|x|)$, so a support function is determined by its values on the sphere. Conversely, each function $f$ on $S^{n-1}$ has the extension $\bar f(x) = |x| \, f(x/|x|)$ for $x \ne 0$, with $\bar f(0) = 0$. We call $f$ of class $C^k$ if $\bar f$ is of class $C^k$ on $\mathbb{R}^n \setminus \{0\}$.
 
 ::: definition def:cbod-smooth-body (Smooth body with positive curvature) {lean="none: Mathlib does not have the support function of a convex body"}
-A convex body $L$ is *of class $C^\infty_+$* if $h_L$ is of class $C^\infty$ on $\mathbb{R}^n \setminus \{0\}$ and, for each unit vector $u$, the matrix $D^2 h_L(u)$ of second derivatives is positive definite on $u^\perp$. That is, $\langle D^2 h_L(u) v, v \rangle > 0$ for all $v \ne 0$ with $\langle v, u \rangle = 0$.
+A convex body $L$ is *of class $C^\infty_+$* if $h_L$ is of class $C^\infty$ on $\mathbb{R}^n \setminus \{0\}$ and, for each unit vector $u$, the matrix $D^2 h_L(u)$ of second derivatives is positive definite on $u^\perp$. That is, $\langle D^2 h_L(u) v, v \rangle > 0$ for all $v \ne 0$ with $\langle v, u \rangle = 0$. For $n = 1$ the second condition is empty.
 :::
 
 The direction $u$ itself must be left out. By @prop:euler-homogeneous, $\langle \nabla h_L(x), x \rangle = h_L(x)$ near $u$. The derivative of this identity is $D^2 h_L(x) x = 0$, so $D^2 h_L(u) u = 0$. For the ball, $D^2 |x|$ at a unit vector $u$ is $I - u u^{\mathsf T}$, the orthogonal projection onto $u^\perp$, so $B$ is of class $C^\infty_+$.
@@ -71,8 +71,6 @@ Curvature. Let $H = Th + \delta |x|$, the support function of $L = K' + \delta B
 :::
 
 ## Differences of support functions
-
-So a statement that is linear in the support function extends to all $C^2$ functions on the sphere.
 
 ::: proposition prop:cbod-differences (Differences of support functions) {lean="none: Mathlib does not have the support function of a convex body"}
 Let $f$ be a function of class $C^2$ on $S^{n-1}$. Then there are a convex body $K$ and a number $r \ge 0$ with $f = h_K - r h_B$ on $S^{n-1}$.

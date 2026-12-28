@@ -55,13 +55,13 @@ Let $f$ be convex on the open convex set $U$, let $x \in U$ and $v \in \mathbb{R
 
 ## Subgradients
 
-::: theorem thm:cbod-subgradient (Subgradients exist) {lean="none: Mathlib has the subgradient of a convex function in no form that this chapter uses"}
+::: theorem thm:cbod-subgradient (Subgradients exist) {lean="none: Mathlib has no subgradients"}
 Let $f$ be convex on the open convex set $U$ and let $x \in U$. Then there is a vector $a \in \mathbb{R}^n$ with
 $$ f(y) \ge f(x) + \langle a, y - x \rangle \quad \text{for all } y \in U . $$ {#eq:cbod-subgradient}
 Each such vector satisfies $\langle a, v \rangle \le f'(x; v)$ for all $v$.
 :::
 
-A vector $a$ as in @eq:cbod-subgradient is a subgradient of $f$ at $x$: the graph of the affine function $y \mapsto f(x) + \langle a, y - x \rangle$ touches the graph of $f$ at $x$ and stays below it. For $f(x) = |x|$ and $x = 0$ the subgradients are the vectors $a$ with $|a| \le 1$.
+A vector $a$ as in @eq:cbod-subgradient is a *subgradient* of $f$ at $x$: the graph of the affine function $y \mapsto f(x) + \langle a, y - x \rangle$ touches the graph of $f$ at $x$ and stays below it. For $f(x) = |x|$ and $x = 0$ the subgradients are the vectors $a$ with $|a| \le 1$. The converse of the last claim holds also. If $\langle a, v \rangle \le f'(x; v)$ for all $v$, then $f(y) - f(x) \ge f'(x; y - x) \ge \langle a, y - x \rangle$ by @prop:cbod-directional.
 
 ::: proof
 Let $E = \{(y, s) \in U \times \mathbb{R} : s \ge f(y)\}$, the set above the graph. It is convex. The point $(x, f(x))$ lies in $E$, but the points $(x, f(x) - \epsilon)$ with $\epsilon > 0$ do not, so it is not an interior point. By @thm:cvxh-support there is $(b, \beta) \ne (0, 0)$ in $\mathbb{R}^n \times \mathbb{R}$ with
@@ -100,7 +100,7 @@ a Borel set.
 
 *Step 3.* Let all partial derivatives exist at $x$, and let $g = (\partial_1 f(x), \dots, \partial_n f(x))$ and $p = f'(x; \cdot)$. Then $p(e_i) = g_i$ and $p(-e_i) = -g_i$, so $p(v_i e_i) = v_i g_i$ for each real $v_i$. Subadditivity gives $p(v) \le \sum_i p(v_i e_i) = \langle g, v \rangle$, and also $p(-v) \le -\langle g, v \rangle$. With $p(v) + p(-v) \ge 0$ we get $p(v) \ge \langle g, v \rangle$. So $p(v) = \langle g, v \rangle$ for all $v$.
 
-*Step 4.* Let $f$ be Lipschitz with the constant $L$ on a ball $B(x, 2r) \subseteq U$ (@thm:cbod-lipschitz). For $0 < t < r$ and $w \in S^{n-1}$ put $q_t(w) = (f(x + tw) - f(x))/t$. Then $|q_t(w) - q_t(w')| \le L |w - w'|$, and $q_t(w) \ge \langle g, w \rangle$ by @prop:cbod-directional and Step 3. Let $\epsilon > 0$. By compactness, finitely many points $w_1, \dots, w_m$ of the sphere lie within $\epsilon / L$ of each point of the sphere. Since $q_t(w_j)$ decreases to $\langle g, w_j \rangle$, there is $t_0 > 0$ with $q_t(w_j) < \langle g, w_j \rangle + \epsilon$ for all $j$ and all $t < t_0$. Let $w \in S^{n-1}$ and choose $j$ with $|w - w_j| < \epsilon/L$. We have $|g| \le L$ by @prop:cbod-directional. So for $t < t_0$
+*Step 4.* Let $f$ be Lipschitz with the constant $L > 0$ on a ball $B(x, 2r) \subseteq U$ (@thm:cbod-lipschitz). For $0 < t < r$ and $w \in S^{n-1}$ put $q_t(w) = (f(x + tw) - f(x))/t$. Then $|q_t(w) - q_t(w')| \le L |w - w'|$, and $q_t(w) \ge \langle g, w \rangle$ by @prop:cbod-directional and Step 3. Let $\epsilon > 0$. By compactness there are finitely many points $w_1, \dots, w_m$ of the sphere such that each point of the sphere has a distance less than $\epsilon / L$ from some $w_j$. Since $q_t(w_j)$ decreases to $\langle g, w_j \rangle$, there is $t_0 > 0$ with $q_t(w_j) < \langle g, w_j \rangle + \epsilon$ for all $j$ and all $t < t_0$. Let $w \in S^{n-1}$ and choose $j$ with $|w - w_j| < \epsilon/L$. We have $|g| \le L$ by @prop:cbod-directional. So for $t < t_0$
 $$ 0 \le q_t(w) - \langle g, w \rangle \le |q_t(w) - q_t(w_j)| + \big(q_t(w_j) - \langle g, w_j \rangle\big) + |\langle g, w_j - w \rangle| < 3\epsilon . $$
 With $v = tw$ this says $|f(x + v) - f(x) - \langle g, v \rangle| < 3\epsilon |v|$ for $0 < |v| < t_0$. So $f$ has the derivative $g$ at $x$. This proves part 1.
 

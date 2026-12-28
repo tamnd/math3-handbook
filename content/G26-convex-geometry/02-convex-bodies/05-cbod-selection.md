@@ -4,7 +4,7 @@ title: Blaschke's selection theorem
 
 ## Bounded sequences of bodies
 
-A bounded sequence of points in $\mathbb{R}^n$ has a convergent subsequence. The same holds for convex bodies, and this is the tool that proves that bodies with extreme properties exist.
+A bounded sequence of points in $\mathbb{R}^n$ has a convergent subsequence. The same holds for convex bodies.
 
 ::: theorem thm:cbod-blaschke (Selection theorem) {lean="none: Mathlib does not have the selection theorem"}
 Let $K_1, K_2, \dots$ be convex bodies in a ball $RB$. Then a subsequence converges in $d_H$ to a convex body $K \subseteq RB$.
@@ -41,7 +41,7 @@ A limit of bodies with interior points can be flat. The rectangles $[0, 1] \time
 ## Bodies with an extreme property
 
 ::: example ex:cbod-largest-triangle (A largest triangle in a body)
-Let $K$ be a convex body in the plane. The area of the triangle $\operatorname{conv}\{a, b, c\}$ is $\frac12 |\det(b - a, c - a)|$, a continuous function on the compact set $K \times K \times K$. By @thm:extreme-value-rn it has a largest value, so $K$ holds a triangle of largest area. Here compactness of $K$ is enough.
+Let $K$ be a convex body in the plane with interior points. The area of the triangle $\operatorname{conv}\{a, b, c\}$ is $\frac12 |\det(b - a, c - a)|$, a continuous function on the compact set $K \times K \times K$. By @thm:extreme-value-rn it has a largest value, so $K$ holds a triangle of largest area.
 :::
 
 ::: example ex:cbod-least-triangle (A least triangle around a body)
@@ -50,10 +50,10 @@ Let $K$ be a plane body with $B(z, \rho) \subseteq K$ for some $\rho > 0$, and l
 The corners stay bounded. If $x \in T_j$, then $T_j$ holds the triangle with apex $x$ and with base the diameter of $B(z, \rho)$ orthogonal to $x - z$. This triangle has the area $\rho |x - z|$, so $|x - z| \le (A_0 + 1)/\rho$. By @thm:bolzano-weierstrass-rn the corners of a subsequence converge to three points, with the triangle $T$ as their hull. Then $T_j \to T$ in $d_H$, and $K \subseteq T_j \subseteq T + \varepsilon_j B$ with $\varepsilon_j \to 0$ gives $K \subseteq T$. The area is continuous in the corners, so $T$ has the area $A_0$.
 :::
 
-The selection theorem does the same work for whole bodies. A body of constant width means a body with $w_K(u) = 1$ for all unit $u$.
+In the next example all widths are $1$. @sec:cbod-width studies such bodies.
 
 ::: example ex:cbod-least-constant-width (A least body of constant width)
-Let $\mathcal{W}$ be the set of plane bodies $K$ with $0 \in K$ and $w_K(u) = 1$ for all unit $u$. For $x, y \in K$ and $u = (x - y)/|x - y|$ we have $|x - y| = \langle x - y, u \rangle \le w_K(u) = 1$, so $K \subseteq B$. By @eq:cbod-metric the width $w_K(u)$ is continuous in $K$, and a limit of sets that contain $0$ contains $0$. So $\mathcal{W}$ is closed. By @thm:cbod-blaschke it is compact, and by @prop:cbod-volume the area has a least value on $\mathcal{W}$. The Blaschke-Lebesgue theorem says that the Reuleaux triangle of width $1$ gives this least value (@exr:cbod-blaschke-lebesgue).
+Let $\mathcal{W}$ be the set of plane bodies $K$ with $0 \in K$ and $w_K(u) = 1$ for all unit $u$. For $x, y \in K$ and $u = (x - y)/|x - y|$ we have $|x - y| = \langle x - y, u \rangle \le w_K(u) = 1$, so $K \subseteq B$. By @eq:cbod-metric the width $w_K(u)$ is continuous in $K$, and a limit of sets that contain $0$ contains $0$. So $\mathcal{W}$ is closed. By @thm:cbod-blaschke it is compact, and by @prop:cbod-volume the area has a least value on $\mathcal{W}$. The Blaschke-Lebesgue theorem says that the Reuleaux triangle of width $1$ gives this least value. We do not prove this here, and @exr:cbod-blaschke-lebesgue gives an outline of a proof.
 :::
 
 ::: check chk:cbod-selection

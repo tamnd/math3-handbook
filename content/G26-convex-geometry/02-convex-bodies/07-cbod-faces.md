@@ -4,7 +4,7 @@ title: Faces, normals and exposed points
 
 ## The face as a derivative
 
-The face $F(K, u)$ from @def:cbod-support-function is where the supporting hyperplane with outer normal $u$ touches $K$. It is compact, convex and not empty, so it is a convex body with its own support function. That support function is a derivative of $h_K$.
+The face $F(K, u)$ from @def:cbod-support-function is compact, convex and not empty, so it is a convex body with its own support function. That support function is a derivative of $h_K$.
 
 ::: proposition prop:cbod-face-support (Support function of a face) {lean="none: Mathlib does not have the support function of a convex body"}
 Let $K$ be a convex body and $u \ne 0$. For all $v \in \mathbb{R}^n$,
@@ -41,7 +41,7 @@ By @thm:cbod-differentiable-ae, part 2, the set $N$ of points where $h_K$ has no
 
 ## Normal cones
 
-::: definition def:cbod-normal-cone (Normal cone) {lean="none: Mathlib has the normal cone of a convex set in no form that this chapter uses"}
+::: definition def:cbod-normal-cone (Normal cone) {lean="none: Mathlib has no normal cone of a convex set"}
 The *normal cone* of a convex body $K$ at a point $x \in K$ is $N(K, x) = \{ u : \langle x, u \rangle = h_K(u) \}$. For $u \ne 0$ the condition says that $x \in F(K, u)$.
 :::
 
@@ -57,10 +57,12 @@ Let $K = \{ x : x_1^2/a^2 + x_2^2/b^2 \le 1 \}$. By @ex:cbod-support-examples, $
 An **exposed face** of a convex body $K$ is a set $F(K, u)$ with $u \ne 0$. A point $x \in K$ is an **exposed point** if $\{x\} = F(K, u)$ for some $u \ne 0$. We write $\operatorname{exp} K$ for the set of exposed points.
 :::
 
-An exposed point is an extreme point. Let $\{x\} = F(K, u)$ and $x = \frac12(y + z)$ with $y, z \in K$. Then $\langle y, u \rangle$ and $\langle z, u \rangle$ are at most $h_K(u)$ and have the mean $h_K(u)$, so both lie in $F(K, u)$, and $y = z = x$. The converse fails (@fig:cbod-exposed).
+An exposed point is an extreme point (@sec:cvxh-extreme), as in @exr:cvxh-exposed. Let $\{x\} = F(K, u)$ and $x = \frac12(y + z)$ with $y, z \in K$. Then $\langle y, u \rangle$ and $\langle z, u \rangle$ are at most $h_K(u)$ and have the mean $h_K(u)$, so both lie in $F(K, u)$, and $y = z = x$. The converse fails (@fig:cbod-exposed).
 
 ::: example ex:cbod-stadium (A stadium)
 Let $K = \operatorname{conv}\big( B((-1, 0), 1) \cup B((1, 0), 1) \big) = [-1, 1] \times \{0\} + B$, with $h_K(u) = |u_1| + |u|$. Its boundary consists of two segments on the lines $x_2 = \pm 1$ and two half circles. The point $p = (1, 1)$ is extreme: if $p = \frac12(y + z)$ with $y, z \in K$, then $y_2 = z_2 = 1$, and $K \cap \{x_2 = 1\} = [-1, 1] \times \{1\}$ forces $y = z = p$. But $\langle p, u \rangle = u_1 + u_2$ equals $|u_1| + |u|$ only if $u_1 = 0$ and $u_2 \ge 0$. So $N(K, p)$ is the ray of $e_2$, and the only exposed face that holds $p$ is the segment $F(K, e_2) = [-1, 1] \times \{1\}$. The four points $(\pm 1, \pm 1)$ are extreme and not exposed.
+
+A face of a face need not be an exposed face. Here $F(F(K, e_2), e_1) = \{(1, 1)\}$, and this set is not $F(K, u)$ for any $u$.
 :::
 
 ::: figure fig:cbod-exposed {fig=g26-cbod-exposed width=0.75}
@@ -71,13 +73,11 @@ The stadium $[-1, 1] \times \{0\} + B$. The four hollow points $(\pm 1, \pm 1)$,
 Some books call a convex subset $F$ of $K$ a face if each segment of $K$ whose relative interior meets $F$ lies in $F$. Each exposed face is a face in this sense, but not conversely: $\{(1, 1)\}$ is a face of the stadium and not an exposed face.
 :::
 
-In the stadium the exposed points are dense in the extreme points. This holds for each body.
+In the stadium the exposed points are dense in the extreme points. **Straszewicz' theorem** says this for each body [@straszewicz1935].
 
 ::: theorem thm:cbod-straszewicz (Straszewicz' theorem) {lean="none: Mathlib does not have Straszewicz' theorem"}
 Let $K$ be a convex body. Then $K = \operatorname{conv}(\overline{\operatorname{exp} K})$, so $K$ is the closure of the convex hull of its exposed points, and each extreme point of $K$ is a limit of exposed points.
 :::
-
-The name **Straszewicz' theorem** comes from the paper [@straszewicz1935].
 
 ::: proof
 First, a point $x \in K$ farthest from a point $c$ is exposed. If $x = c$, then $K = \{c\}$. Otherwise let $u = x - c$. For $y \in K$, the Cauchy-Schwarz inequality gives $\langle y - c, u \rangle \le |y - c| |u| \le |u|^2 = \langle x - c, u \rangle$, so $x \in F(K, u)$. If $y \in F(K, u)$, then equality holds throughout, so $y - c = u$ and $y = x$.
@@ -86,7 +86,7 @@ Let $E = \overline{\operatorname{exp} K} \subseteq K$, a compact set, and $M = \
 $$ |y - c|^2 = |y - x|^2 + 2t \langle y - x, u \rangle + t^2 \le D^2 + 2t(\beta - \alpha) + t^2 < t^2 = |x - c|^2 . $$
 This contradicts the choice of $y$. So $K = M$.
 
-Let $x$ be an extreme point of $K$. Then $x = \sum_{i=1}^m \lambda_i e_i$ with $e_i \in E$ and $\lambda_i > 0$. If $m = 1$, then $x = e_1$. If $m \ge 2$, then $x = \lambda_1 e_1 + (1 - \lambda_1) y$ with $y = \sum_{i \ge 2} \lambda_i e_i / (1 - \lambda_1) \in K$, and $x$ extreme gives $e_1 = x$. So $x \in E$. Finally, a convex combination of limits of exposed points is a limit of convex combinations of exposed points. So $M \subseteq \overline{\operatorname{conv}(\operatorname{exp} K)} \subseteq M$, since $M$ is closed.
+Let $x$ be an extreme point of $K$. Then $x = \sum_{i=1}^m \lambda_i z_i$ with $z_i \in E$ and $\lambda_i > 0$. If $m = 1$, then $x = z_1$. If $m \ge 2$, then $x = \lambda_1 z_1 + (1 - \lambda_1) y$ with $y = \sum_{i \ge 2} \lambda_i z_i / (1 - \lambda_1) \in K$, and $x$ extreme gives $z_1 = x$. So $x \in E$. Finally, a convex combination of limits of exposed points is a limit of convex combinations of exposed points. So $M \subseteq \overline{\operatorname{conv}(\operatorname{exp} K)} \subseteq M$, since $M$ is closed.
 :::
 
 ::: check chk:cbod-faces

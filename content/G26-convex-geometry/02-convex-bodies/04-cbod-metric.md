@@ -57,8 +57,6 @@ Intersection is not continuous on $\mathcal{K}^n$. The intersection of two bodie
 In $\mathbb{R}^2$ let $K = [-1, 1] \times \{0\}$ and let $L_t$ be the segment from $(-1, -t)$ to $(1, t)$. Each point $(s, st)$ of $L_t$ has the distance $|st| \le |t|$ from $K$, and $(s, 0)$ has the distance at most $|t|$ from $L_t$. So $d_H(L_t, K) \le |t|$, and $L_t \to K$ as $t \to 0$. For $t \ne 0$ we have $K \cap L_t = \{0\}$, while $K \cap K = K$. So $K \cap L_t$ does not tend to $K \cap K$.
 :::
 
-The two segments have no interior points. Interior points save continuity.
-
 ::: proposition prop:cbod-intersection (Intersection with interior points) {lean="none: Mathlib does not have this statement"}
 Let $K_j \to K$ and $L_j \to L$ in $\mathcal{K}^n$, and let $K \cap L$ have an interior point. Then $K_j \cap L_j$ is a convex body for all large $j$, and $K_j \cap L_j \to K \cap L$.
 :::
@@ -68,7 +66,7 @@ After a translation $2\rho B \subseteq K \cap L$ for some $\rho > 0$. The sequen
 
 Step 1. By @eq:cbod-metric, $h_{K_j}(u) \ge h_K(u) - \delta \ge 2\rho - \delta \ge \rho$ for unit $u$. By @prop:cbod-support-rules, $\rho B \subseteq K_j$. In the same way $\rho B \subseteq L_j$. So $K_j \cap L_j$ is a convex body.
 
-Step 2. Let $x \in K \cap L$ and $\lambda = \delta / (\rho + \delta)$. Since $K \subseteq K_j + \delta B$, we can write $x = a + b$ with $a \in K_j$ and $|b| \le \delta$. Then
+Step 2. If $\delta = 0$, then $K_j = K$ and $L_j = L$. Let $\delta > 0$, $x \in K \cap L$ and $\lambda = \delta / (\rho + \delta)$. Since $K \subseteq K_j + \delta B$, we can write $x = a + b$ with $a \in K_j$ and $|b| \le \delta$. Then
 $$ y = (1 - \lambda)x = (1 - \lambda) a + \lambda \Big( \frac{1 - \lambda}{\lambda} \, b \Big) , $$
 and the last vector has the length at most $(\rho/\delta) \, \delta = \rho$. So $y$ is a convex combination of two points of $K_j$, and $y \in K_j$. In the same way $y \in L_j$. Since $|x - y| = \lambda |x| \le R\delta / \rho$, we get $K \cap L \subseteq (K_j \cap L_j) + (R \delta_j / \rho) B$.
 

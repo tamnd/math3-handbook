@@ -50,4 +50,4 @@ def polygons(c):
     c.point((0, 0), r=1.2)
     c.label(C + np.array([0.35, 0.05]), "K", pos="center")
     c.label(0.8 * (P[1] + P[2]) / 2, "P", pos="center")
-    c.label(LAM * P[4], r"\lambda P", pos="left")
+    c.label(LAM * P[4] - np.array([0.03, 0.03]), r"\lambda P", pos="below left")

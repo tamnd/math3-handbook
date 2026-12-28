@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.83pt" height="106.58pt" viewBox="0 0 368.83 106.58">
-<!-- figure g26-cbod-arc from figs/G26/g26-cbod-arc.py, function arc; no label -->
-<metadata id="m3-figure">{"name": "g26-cbod-arc", "source": "figs/G26/g26-cbod-arc.py", "function": "arc", "labels": [], "sha256": "3c44454dad7f1d7dc8c92f82035859e55a57ef1a85fd4a236d613468dcfb8a58", "alt": "A horizontal strip between the dashed lines &lt;x,u&gt; = 0 and &lt;x,u&gt; = d. The point q is the origin on the lower line, p lies above it on the upper line, and q' lies to the right inside the strip, at distance w from p. Two arcs of radius w join q to q'. The upper arc stays in the strip; the lower arc dips below the line &lt;x,u&gt; = 0."}</metadata>
+<!-- figure g26-cbod-arc from figs/G26/g26-cbod-arc.py, function arc; fig:cbod-arc -->
+<metadata id="m3-figure">{"name": "g26-cbod-arc", "source": "figs/G26/g26-cbod-arc.py", "function": "arc", "labels": ["fig:cbod-arc"], "sha256": "3c44454dad7f1d7dc8c92f82035859e55a57ef1a85fd4a236d613468dcfb8a58", "alt": "A horizontal strip between the dashed lines &lt;x,u&gt; = 0 and &lt;x,u&gt; = d. The point q is the origin on the lower line, p lies above it on the upper line, and q' lies to the right inside the strip, at distance w from p. Two arcs of radius w join q to q'. The upper arc stays in the strip; the lower arc dips below the line &lt;x,u&gt; = 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

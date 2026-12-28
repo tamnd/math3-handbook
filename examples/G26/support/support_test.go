@@ -108,7 +108,7 @@ func TestPerimeter(t *testing.T) {
 	}
 }
 
-func TestBarbier(t *testing.T) {
+func TestReuleauxPerimeter(t *testing.T) {
 	for _, k := range []int{0, 1, 17, 90, 133} {
 		s := float64(k) * math.Pi / 180
 		near(t, "width of the Reuleaux triangle", Reuleaux(s)+Reuleaux(s+math.Pi), 1, 1e-12)

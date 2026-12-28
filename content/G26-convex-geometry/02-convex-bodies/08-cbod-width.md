@@ -2,7 +2,7 @@
 title: Bodies of constant width
 ---
 
-The Reuleaux triangle of @sec:cbod-opening has the width $1$ in each direction. This section finds the perimeter of all such bodies in the plane, and it characterizes them by their diameter.
+The Reuleaux triangle of @sec:cbod-opening has the width $1$ in each direction.
 
 ::: definition def:cbod-constant-width (Body of constant width) {lean="none: Mathlib has no width of a convex body"}
 Let $w > 0$. A convex body $K \subseteq \mathbb{R}^n$ is a **body of constant width** $w$ if $w_K(u) = w$ for all $u \in S^{n-1}$.
@@ -28,7 +28,7 @@ $$ \operatorname{per}(K) = \int_0^{2\pi} h_K(\theta) \, d\theta = \pi \, w(K) . 
 :::
 
 ::: proof
-*Step 1: polygons.* Write $u(\theta) = (\cos\theta, \sin\theta)$ and $u^\perp(\theta) = (-\sin\theta, \cos\theta)$, so that $\frac{d}{d\theta} u^\perp = -u$. Let $P$ have the corners $v_1, \dots, v_m$ in the counterclockwise order, with indices modulo $m$. Then $v_{i+1} - v_i = l_i u^\perp(\theta_i)$ with $l_i > 0$ and $\theta_1 < \dots < \theta_m < \theta_1 + 2\pi$. Put $\theta_0 = \theta_m - 2\pi$. The vector $u(\theta_i)$ is the outer normal of the edge $[v_i, v_{i+1}]$, that is $\langle x - v_i, u(\theta_i) \rangle \le 0$ for $x \in P$.
+*Step 1: polygons.* Write $u(\theta) = (\cos\theta, \sin\theta)$ and $u^\perp(\theta) = (-\sin\theta, \cos\theta)$, so that $\frac{d}{d\theta} u^\perp = -u$. Let $P$ have the corners $v_1, \dots, v_m$ in the counterclockwise order, with indices modulo $m$. Then $v_{i+1} - v_i = l_i u^\perp(\theta_i)$ with $l_i > 0$ and $\theta_1 < \dots < \theta_m < \theta_1 + 2\pi$, since the boundary of a convex polygon turns left at each corner and turns once in all. Put $\theta_0 = \theta_m - 2\pi$. The vector $u(\theta_i)$ is the outer normal of the edge $[v_i, v_{i+1}]$, that is $\langle x - v_i, u(\theta_i) \rangle \le 0$ for $x \in P$.
 
 For $m \ge 3$ we have $\theta_i - \theta_{i-1} < \pi$. So for $\theta_{i-1} \le \theta \le \theta_i$ the vector $u(\theta)$ is a combination of $u(\theta_{i-1})$ and $u(\theta_i)$ with nonnegative weights. Both edges at $v_i$ give $\langle x - v_i, u(\theta) \rangle \le 0$ for $x \in P$, so $h_P(\theta) = \langle v_i, u(\theta) \rangle$. For $m = 2$ we have $\theta_2 = \theta_1 + \pi$, and the sign of $\langle v_2 - v_1, u(\theta) \rangle = l_1 \sin(\theta - \theta_1)$ gives the same result. Hence
 $$ \int_0^{2\pi} h_P \, d\theta = \sum_{i=1}^m \langle v_i, u^\perp(\theta_{i-1}) - u^\perp(\theta_i) \rangle = \sum_{i=1}^m \langle v_{i+1} - v_i, u^\perp(\theta_i) \rangle = \sum_{i=1}^m l_i . $$
@@ -46,9 +46,9 @@ The mean width of the body is $w$, so @eq:cbod-perimeter gives $\operatorname{pe
 :::
 
 ::: example ex:cbod-reuleaux-support (The support function of the Reuleaux triangle)
-Put the centre of the Reuleaux triangle $R$ of width $1$ at $0$, with the corners $p_k = u(\pi/2 + 2\pi k/3)/\sqrt{3}$ for $k = 1, 2, 3$. Then $R = B(p_1, 1) \cap B(p_2, 1) \cap B(p_3, 1)$, and
+Put the centre of the Reuleaux triangle $R$ of width $1$ at $0$, with the corners $p_k = u(\pi/2 + 2\pi k/3)/\sqrt{3}$ for $k = 1, 2, 3$. Then $R = B(p_1, 1) \cap B(p_2, 1) \cap B(p_3, 1)$ has constant width $1$ (@exr:cbod-reuleaux-polygons with $m = 1$), and
 $$ h_R(u) = \begin{cases} \langle p_k, u \rangle & \text{if the angle between } u \text{ and } p_k \text{ is at most } \pi/6, \\ 1 + \langle p_k, u \rangle & \text{if the angle between } u \text{ and } -p_k \text{ is at most } \pi/6. \end{cases} $$
-The six arcs of angle $\pi/3$ cover the circle. For the second line, $R \subseteq B(p_k, 1)$ gives $h_R(u) \le 1 + \langle p_k, u \rangle$. The other two corners lie in the directions $\pm\pi/6$ from $-p_k$, so $p_k + u$ lies on the arc of $R$ about $p_k$, and equality holds. For the first line, $-u$ is within $\pi/6$ of $-p_k$, and $h_R(u) = 1 - h_R(-u) = \langle p_k, u \rangle$, since $R$ has constant width $1$. The integral of $h_R$ over $[0, 2\pi]$ is $\pi$, as @cor:cbod-barbier says. The test `TestBarbier` checks this by numerical integration.
+The six arcs of angle $\pi/3$ cover the circle. For the second line, $R \subseteq B(p_k, 1)$ gives $h_R(u) \le 1 + \langle p_k, u \rangle$. Seen from $p_k$, the other two corners lie in the directions $\pm\pi/6$ from $-p_k$, so $p_k + u$ lies on the arc of $R$ about $p_k$, and equality holds. For the first line, $-u$ is within $\pi/6$ of $-p_k$, and $h_R(u) = 1 - h_R(-u) = \langle p_k, u \rangle$, since $R$ has constant width $1$. The integral of $h_R$ over $[0, 2\pi]$ is $\pi$, as @cor:cbod-barbier says. The test `TestReuleauxPerimeter` checks this by numerical integration.
 :::
 
 ## Complete sets
@@ -64,7 +64,9 @@ Let $q, q'$ and the short arc $\gamma$ be as above. If $x \in \mathbb{R}^n$ has 
 ::: proof
 Put $y(t) = c + w v(t)$ with $v(t) = \cos t \, a + \sin t \, b$. Since $|v(t)| = 1$,
 $$ |y(t) - x|^2 = |c - x|^2 + w^2 - 2w \langle x - c, v(t) \rangle . $$
-Write $\langle x - c, v(t) \rangle = \rho \cos(t - t_0)$ with $\rho \ge 0$. So $y(t) \in B(x, w)$ if and only if $2w\rho \cos(t - t_0) \ge |c - x|^2$. If $\rho = 0$, then $q = y(0)$ gives $x = c$, and $C \subseteq B(x, w)$. If $\rho > 0$, the condition is $\cos(t - t_0) \ge \kappa$ with $\kappa \ge 0$. We may take $|t_0| \le \pi$. Its solutions in $[t_0 - \pi, t_0 + \pi]$ form an interval $J$ of length at most $\pi$ about $t_0$. The condition holds at $t = 0$ and at $t = \varphi$, and the condition has the period $2\pi$. Since $0 < \varphi < \pi$, both $0$ and $\varphi$ lie in $J$ after we replace $t_0$ by $t_0 \pm 2\pi$ if needed. So $[0, \varphi] \subseteq J$, and $\gamma \subseteq B(x, w)$.
+Write $\langle x - c, v(t) \rangle = \rho \cos(t - t_0)$ with $\rho \ge 0$. So $y(t) \in B(x, w)$ if and only if $2w\rho \cos(t - t_0) \ge |c - x|^2$. If $\rho = 0$, then $q = y(0)$ gives $x = c$, and $C \subseteq B(x, w)$. If $\rho > 0$, the condition is $\cos(t - t_0) \ge \kappa$ with $\kappa \ge 0$. We may take $|t_0| \le \pi$. The condition holds at $t = 0$, so $\cos t_0 \ge \kappa \ge 0$ and $|t_0| \le \pi/2$. So $-\pi/2 < \varphi - t_0 < 3\pi/2$. The cosine is negative on $(\pi/2, 3\pi/2)$ and the condition holds at $t = \varphi$, so $\varphi - t_0 \le \pi/2$.
+
+On $[-\pi/2, \pi/2]$ the solutions of $\cos s \ge \kappa$ form an interval, and this interval holds $-t_0$ and $\varphi - t_0$. So it holds $t - t_0$ for all $t \in [0, \varphi]$, and $\gamma \subseteq B(x, w)$.
 :::
 
 The proof of part 2 below is drawn in @fig:cbod-arc.
@@ -98,7 +100,7 @@ since $w - d > 0$ and $w + d - 2s \ge w - d > 0$.
 
 *Two arcs in $K$.* Let $r = |q'|$, so $0 < r \le w$. Let $e = q'/r$, and let $f \in E$ be a unit vector orthogonal to $e$. The points $c_\pm = (r/2) e \pm h f$ with $h = \sqrt{w^2 - r^2/4} > 0$ have the distance $w$ from $0$ and from $q'$. Let $\gamma_\pm$ be the short arc from $0$ to $q'$ on the circle in $E$ with the centre $c_\pm$ and the radius $w$. Each $x \in K$ has $|x| \le w$ and $|x - q'| \le w$. So $\gamma_\pm \subseteq B(x, w)$ by @lem:cbod-short-arc, and $\gamma_\pm \subseteq K \subseteq S$ by @eq:cbod-ball-intersection.
 
-*The arcs leave the strip.* In the notation of the lemma, $\gamma_\pm$ is $y(t) = c_\pm + w(-\cos t \, c_\pm / w + \sin t \, \tau)$ for $0 \le t \le \varphi$, with a unit vector $\tau \perp c_\pm$ in $E$, and $\langle q', \tau \rangle = \langle y(\varphi), \tau \rangle = w \sin\varphi > 0$. The unit vectors of $E$ orthogonal to $c_\pm$ are $\pm(he \mp (r/2) f)/w$, so $\tau_\pm = (he \mp (r/2) f)/w$. Since $y(t) \in S$, we have $0 \le \langle y(t), u \rangle / t \to \langle \tau_\pm, u \rangle$ as $t \downarrow 0$. Write $u = \alpha e + \beta f$ with $\alpha^2 + \beta^2 = 1$. The two inequalities $\langle \tau_\pm, u \rangle \ge 0$ say $h\alpha \ge (r/2)|\beta|$. So $\alpha \ge 0$ and $h^2 \alpha^2 \ge (r^2/4)(1 - \alpha^2)$, that is $w^2 \alpha^2 \ge r^2/4$ and $\alpha \ge r/(2w)$. Then $|q' - wu|^2 = r^2 - 2w\alpha r + w^2 \le w^2$, against @eq:cbod-far. So $d = w$, and $K$ has constant width $w$.
+*The arcs leave the strip.* In the notation of the lemma, $\gamma_\pm$ is $y(t) = c_\pm + w(-\cos t \, c_\pm / w + \sin t \, \tau)$ for $0 \le t \le \varphi$, with a unit vector $\tau \perp c_\pm$ in $E$, and $\langle q', \tau \rangle = \langle y(\varphi), \tau \rangle = w \sin\varphi > 0$. The unit vectors of $E$ orthogonal to $c_\pm$ are $\pm(he \mp (r/2) f)/w$, so $\tau_\pm = (he \mp (r/2) f)/w$. Since $y(t) \in S$, we have $0 \le \langle y(t), u \rangle / t \to w \langle \tau_\pm, u \rangle$ as $t \downarrow 0$. Write $u = \alpha e + \beta f$ with $\alpha^2 + \beta^2 = 1$. The two inequalities $\langle \tau_\pm, u \rangle \ge 0$ say $h\alpha \ge (r/2)|\beta|$. So $\alpha \ge 0$ and $h^2 \alpha^2 \ge (r^2/4)(1 - \alpha^2)$, that is $w^2 \alpha^2 \ge r^2/4$ and $\alpha \ge r/(2w)$. Then $|q' - wu|^2 = r^2 - 2w\alpha r + w^2 \le w^2$, against @eq:cbod-far. So $d = w$, and $K$ has constant width $w$.
 
 *Part 3.* A body that contains $\operatorname{conv} \overline{A}$ contains $A$, so we may take $A$ to be a convex body. Let $\mathcal{M}$ be the set of convex bodies $M \supseteq A$ with $\operatorname{diam} M = w$.
 

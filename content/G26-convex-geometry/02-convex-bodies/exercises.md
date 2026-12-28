@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:cbod-four-bodies {level=1}
-Find the support functions of the triangle $\operatorname{conv}\{0, e_1, e_2\}$, the disc $B(c, r)$, the rectangle $[0, a] \times [0, b]$ and the segment $[p, q]$ in $\mathbb{R}^2$.
+Find the support functions of the triangle $\operatorname{conv}\{0, e_1, e_2\}$, the disc $B(c, r)$, the rectangle $[0, a] \times [0, b]$ and the segment $[p, q]$ in $\mathbb{R}^2$, with $a, b, r \ge 0$.
 :::
 
 ::: exercise exr:cbod-dilates {level=1}
@@ -69,7 +69,7 @@ Let $A_1, \dots, A_m \subseteq \mathbb{R}^n$ be compact. Show that each point of
 :::
 
 ::: exercise exr:cbod-perimeter-width {level=3}
-Show that a plane convex body has $\operatorname{per}(K) \ge \pi \min_u w_K(u)$, with equality only for bodies of constant width. Deduce that an ellipse with the same perimeter and the same least width as a disc is a translate of this disc.
+Show that a plane convex body $K$ with more than one point has $\operatorname{per}(K) \ge \pi \min_u w_K(u)$, with equality only for bodies of constant width. Deduce that an ellipse with the same perimeter and the same least width as a disc is a translate of this disc.
 :::
 
 ::: exercise exr:cbod-blaschke-lebesgue {level=4 source=harrell2002}
