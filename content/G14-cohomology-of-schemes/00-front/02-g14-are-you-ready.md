@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from G13 Schemes, A10 Homological Algebra, A7 Commutative Algebra and G7 Algebraic Varieties. It has 15 questions. Do them with a pencil. Most people need about 75 minutes. The answers are at the back of the book, in @sec:g14-answers, and each answer names the section that teaches the skill.
 
-If you get 10 or more of the first 13 right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 7, 9 and 10 are needed for Chapter 1. Questions 2, 3, 6 and 11 are needed for Chapter 2, and Questions 4, 5 and 8 for Chapter 3. Question 12 is needed for Chapter 4, and Question 13 for Chapter 5.
+If you get 10 or more of the first 13 right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 7, 9 and 10 are needed for Chapter 1. Questions 2, 3, 6 and 11 are needed for Chapter 2, and Questions 4, 5 and 8 for Chapter 3. Question 12 is needed for Chapters 3 and 9, and Question 13 for Chapter 5.
 
 Questions 14 and 15 are needed only for Chapters 6 and 7, so you can leave them for later.
 
@@ -29,7 +29,7 @@ In all questions $k$ is a field, and all rings are commutative.
 
 ## Commutative algebra
 
-12. Let $F$ be a form of degree 3 in $S = k[x, y, z]$. Find the dimension of the part of degree $m$ of $S/(F)$ for each $m \ge 0$. For which $m$ is it given by a polynomial in $m$?
+12. Let $F$ be a nonzero form of degree 3 in $S = k[x, y, z]$. Find the dimension of the part of degree $m$ of $S/(F)$ for each $m \ge 0$. For which $m$ is it given by a polynomial in $m$?
 13. Let $R$ be the local ring of the plane over $k$ at the origin. What are the dimensions of $R/(xy)$ and of $R/(x^2, xy)$? In which of these two rings does the maximal ideal hold an element that is not a zero divisor? Which of the rings $R/(xy)$ and $R/(y - x^2)$ is regular?
 
 ## Curves

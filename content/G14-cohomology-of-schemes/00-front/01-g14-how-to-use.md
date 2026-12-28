@@ -15,7 +15,7 @@ Here is a second case. Let $C$ be a smooth plane curve of degree 4. The table ha
 | $h^0(\mathcal{O}_C(m))$ | 0 | 1 | 3 | 6 |
 | $h^1(\mathcal{O}_C(m))$ | 6 | 3 | 1 | 0 |
 
-Read the second row from right to left, and you get the first row. This is no accident. The spaces $H^1(C, \mathcal{O}_C(m))$ and $H^0(C, \mathcal{O}_C(1 - m))$ are dual to each other. The rule holds on every smooth projective curve, with the sheaf of differentials in the place of $\mathcal{O}_C(1)$. This is Serre duality. Its form for a projective Cohen-Macaulay scheme of any dimension is the milestone of the book, with the Riemann-Roch theorems for curves and for surfaces as its first uses. @fig:g14-chapter-graph shows the way to it and what follows.
+Read the second row from right to left, and you get the first row. This is no accident. The spaces $H^1(C, \mathcal{O}_C(m))$ and $H^0(C, \mathcal{O}_C(1 - m))$ are dual to each other. The rule holds on every smooth projective curve, with the sheaf of differentials in the place of $\mathcal{O}_C(1)$. This is Serre duality. Its form for a projective Cohen-Macaulay scheme, with all components of the same dimension, is the milestone of the book, with the Riemann-Roch theorems for curves and for surfaces as its first uses. @fig:g14-chapter-graph shows the way to it and what follows.
 
 ::: figure fig:g14-chapter-graph {fig=g14-front-chapter-graph width=0.95}
 The thirteen chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1 to 7 have sections on the shortest path to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Often only a few sections of the earlier chapter are needed. For example, Chapter 9 uses only Section 6.2 of Chapter 6 and Section 7.2 of Chapter 7.
@@ -25,7 +25,7 @@ The thirteen chapters of this book, with short titles, in frames for the four pa
 
 G13 Schemes stopped many times at one question: does a section of a quotient come from a section of the sheaf? This book answers it with numbers. You write an exact sequence, compute one group on projective space, and read the answer.
 
-The method is strong enough for questions that do not speak of sheaves. How many points can a curve of genus $g$ have over a field with $q$ elements? The answer is at most $q + 1 + 2g\sqrt{q}$, and the proof in Section 7.8 is a computation with curves on a surface. So a curve of genus 1 over $\mathbb{F}_5$ has at most 10 points. How many lines lie on a smooth cubic surface? G7 Algebraic Varieties counted 27 with a long argument, and Chapter 13 gets this number from a formula for the zeros of a section.
+The method is strong enough for questions that do not speak of sheaves. Take a smooth projective curve of genus $g$ over a field with $q$ elements that stays connected over each larger field. How many points can it have? The answer is at most $q + 1 + 2g\sqrt{q}$, and the proof in Section 7.8 is a computation with curves on a surface. So such a curve of genus 1 over $\mathbb{F}_5$ has at most 10 points. How many lines lie on a smooth cubic surface over an algebraically closed field? G7 Algebraic Varieties counted 27 with a long argument, and Chapter 13 gets this number from a formula for the zeros of a section.
 
 The groups also describe families. When an equation depends on a parameter, a dimension can jump at special values, and Chapter 8 says in which direction. The same groups are the tangent spaces of spaces whose points are curves or bundles.
 
@@ -35,7 +35,7 @@ When you finish the book, you can:
 
 - write the exact sequence that belongs to a question on sections, and name the group that decides it;
 - compute the cohomology of a sheaf from an affine cover with two or three pieces;
-- say with one group when a scheme is affine;
+- say with the groups $H^1$ when a scheme is affine;
 - write the table of the groups $H^i(\mathbb{P}^n, \mathcal{O}(m))$, and get from it the table of a complete intersection;
 - split a vector bundle on the line;
 - say how large a twist must be before a gap closes;
@@ -55,8 +55,8 @@ The book is for graduate students, and for adults who learn on their own. You kn
 You need these parts of earlier books.
 
 - From G13 Schemes: Chapters 1 to 11, which are the path to this book that G13 names. Read also Sections 12.4 on Grassmannians, 12.5 on tangent spaces and 12.7 on families as functors. The chapters that you will open most often are Chapter 8 on quasi-coherent sheaves, Chapter 9 on line bundles, Chapter 10 on differentials and Chapter 11 on flat morphisms.
-- From A10 Homological Algebra: Sections 1.2, 1.3, 1.6 and 2.7 on complexes and limits, and 3.5 on injective objects. The main parts are Sections 4.2 to 4.7 on derived functors and the cohomology of sheaves, and 5.2 to 5.6 on Tor, Ext and the Koszul complex. Read also Sections 5.8 and 5.9 on syzygies and the Künneth formula, 8.2 to 8.5 on spectral sequences, and 10.2, 10.3 and 10.7 on their first uses.
-- From A7 Commutative Algebra: Sections 4.4 on associated primes, 6.6 and 7.2 to 7.6 on dimension, and 8.4 and 8.5 on completion. Sections 9.2 to 9.7 are on Hilbert functions. Read also Sections 10.3 and 10.4 on valuation rings and Dedekind domains, 11.3 to 11.8 on regular local rings, and 12.2 to 12.8 on flatness.
+- From A10 Homological Algebra: Sections 1.2, 1.3, 1.6 and 2.7 on complexes and limits, and 3.5 on injective objects. The main parts are Sections 4.2 to 4.8 on derived functors and the cohomology of sheaves, and 5.2 to 5.6 on Tor, Ext and the Koszul complex. Read also Sections 5.8 and 5.9 on syzygies and the Künneth formula, 8.2 to 8.5 on spectral sequences, and 10.2, 10.3 and 10.7 on their first uses.
+- From A7 Commutative Algebra: Sections 4.4 on associated primes, 6.6 and 7.2 to 7.6 on dimension, and 8.4 and 8.5 on completion. Sections 9.2 to 9.7 are on Hilbert functions. Read also Sections 10.3 and 10.4 on discrete valuation rings and Dedekind domains, 11.3 to 11.8 on regular local rings, and 12.2 to 12.8 on flatness.
 - From A6 Modules: Sections 7.2 on Baer's criterion, 8.3 on exterior powers, 9.3 and 9.4 on length, and 12.3 on Nakayama's lemma.
 - From G7 Algebraic Varieties: Section 5.6 on Bertini's theorem, Sections 7.4 and 7.7 on Bézout's theorem and the degree, and Sections 8.6 to 8.9 on the Riemann-Roch theorem and coverings. Read also Section 9.6 on the genus of a singular curve, and Sections 11.4 and 11.6 on the lines of a cubic surface.
 
@@ -99,7 +99,7 @@ Some schemes come back in many chapters. Test each new theorem on them.
 - The plane without the origin. It is not affine, and its group $H^1(\mathcal{O})$ has infinite dimension.
 - Plane curves, and the curves $y^2 = f(x)$, smooth or with a node or a cusp.
 - The twisted cubic, which has no gap, and the curve of degree 4 at the start of this page, which has one.
-- An elliptic curve, where a line bundle of degree 0 has a section only if it is trivial.
+- An elliptic curve, where a line bundle of degree 0 has a nonzero section only if it is trivial.
 - The quadric $\mathbb{P}^1 \times \mathbb{P}^1$, with lines in two directions.
 - The plane blown up at a point. It has a curve that meets itself in $-1$ points.
 - Two planes in $\mathbb{P}^4$ with one common point, where duality fails.
@@ -116,7 +116,7 @@ $\Omega^p_{X/k}$ is the sheaf of $p$-forms. $\omega_X$ is the canonical sheaf of
 
 ## The four parts
 
-Part I, Chapters 1 to 3, computes. Chapter 1 has the cohomology of sheaves of modules, and proves that it is zero above the dimension of the space. Chapter 2 proves that an affine scheme has no cohomology of positive degree. So the open sets of an affine cover are enough to compute all groups. Chapter 3 does this for projective space, and all later computations start from its table.
+Part I, Chapters 1 to 3, computes. Chapter 1 has the cohomology of sheaves of modules, and proves that it is zero above the dimension of a Noetherian space. Chapter 2 proves that a quasi-coherent sheaf on an affine scheme has no cohomology of positive degree. So on a separated scheme an affine cover is enough to compute the groups of such a sheaf. Chapter 3 does this for projective space, and all later computations start from its table.
 
 Part II, Chapters 4 and 5, has the two great theorems. In Chapter 4 the groups of a coherent sheaf on a projective scheme have finite dimension, and a large twist removes the higher ones. Chapter 5 proves Serre duality and finds out which schemes have it.
 
