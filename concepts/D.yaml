@@ -7387,3 +7387,41 @@
     en: [tribes functions]
   home: D9/02-influences/07-infl-tribes
   prerequisites: [boolean-cube, influence-of-coordinate]
+- id: boolean-decision-tree
+  term:
+    en: decision tree for a Boolean function
+    vi: cây quyết định của hàm Boole
+  forms:
+    en: [decision trees for Boolean functions]
+  home: D9/03-degree-and-sensitivity/02-dsen-trees
+  prerequisites: [decision-tree, boolean-function]
+- id: certificate-complexity
+  term:
+    en: certificate complexity
+    vi: độ phức tạp chứng chỉ
+  home: D9/03-degree-and-sensitivity/02-dsen-trees
+  prerequisites: [boolean-function]
+- id: sensitivity-of-function
+  term:
+    en: sensitivity of a Boolean function
+    vi: độ nhạy của hàm Boole
+  home: D9/03-degree-and-sensitivity/03-dsen-sensitivity
+  prerequisites: [boolean-function, hypercube-graph]
+- id: block-sensitivity
+  term:
+    en: block sensitivity
+    vi: độ nhạy theo khối
+  home: D9/03-degree-and-sensitivity/03-dsen-sensitivity
+  prerequisites: [sensitivity-of-function]
+- id: fourier-degree
+  term:
+    en: Fourier degree
+    vi: bậc Fourier
+  home: D9/03-degree-and-sensitivity/04-dsen-degree
+  prerequisites: [fourier-expansion-cube]
+- id: huang-sensitivity-theorem
+  term:
+    en: Huang's sensitivity theorem
+    vi: định lý độ nhạy của Huang
+  home: D9/03-degree-and-sensitivity/07-dsen-huang
+  prerequisites: [sensitivity-of-function, fourier-degree, hypercube-graph, eigenvalue]

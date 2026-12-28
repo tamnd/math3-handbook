@@ -1,0 +1,11 @@
+key: tal2013
+type: inproceedings
+authors: [Avishay Tal]
+title: Properties and applications of Boolean function composition
+booktitle: Proceedings of the 4th Conference on Innovations in Theoretical Computer Science (ITCS)
+publisher: ACM
+year: 2013
+pages: 441-454
+doi: 10.1145/2422436.2422485
+open: false
+note: Studies how the measures of Boolean functions behave under composition, and proves that the block sensitivity is at most the square of the degree.

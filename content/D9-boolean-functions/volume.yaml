@@ -8,3 +8,4 @@ lean_lib: D9
 chapters:
   - 01-fourier-expansion
   - 02-influences
+  - 03-degree-and-sensitivity

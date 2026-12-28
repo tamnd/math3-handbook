@@ -8,3 +8,4 @@ lean_lib: C17
 chapters:
   - 01-separation
   - 02-convex-functions-conjugates
+  - 03-subdifferentials
