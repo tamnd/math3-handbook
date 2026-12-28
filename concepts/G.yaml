@@ -13789,3 +13789,108 @@
     vi: đối ngẫu Grothendieck
   home: G14/05-serre-duality/09-sdua-grothendieck
   prerequisites: [serre-duality-scheme]
+
+- id: degree-of-invertible-sheaf
+  term:
+    en: degree of an invertible sheaf on a curve
+    vi: bậc của bó khả nghịch trên đường cong
+  forms:
+    en: [degree of an invertible sheaf, degrees of invertible sheaves on a curve]
+    vi: [bậc của bó khả nghịch]
+  home: G14/06-riemann-roch-curves/02-rrcv-degree
+  prerequisites: [euler-characteristic-of-sheaf, invertible-sheaf]
+
+- id: degree-of-vector-bundle
+  term:
+    en: degree of a vector bundle
+    vi: bậc của phân thớ vectơ
+  forms:
+    en: [degrees of vector bundles]
+  home: G14/06-riemann-roch-curves/02-rrcv-degree
+  prerequisites: [degree-of-invertible-sheaf]
+
+- id: riemann-roch-theorem-sheaves
+  term:
+    en: Riemann-Roch theorem for sheaves on a curve
+    vi: định lý Riemann-Roch cho bó trên đường cong
+  forms:
+    en: [Riemann-Roch theorem for sheaves]
+    vi: [định lý Riemann-Roch cho bó]
+  home: G14/06-riemann-roch-curves/03-rrcv-riemann-roch
+  prerequisites: [degree-of-vector-bundle, dualizing-sheaf]
+
+- id: nodal-curve
+  term:
+    en: nodal curve
+    vi: đường cong có điểm nút
+  forms:
+    en: [nodal curves]
+  home: G14/06-riemann-roch-curves/05-rrcv-singular
+  prerequisites: [normalization-of-scheme, dualizing-sheaf]
+
+- id: different-divisor
+  term:
+    en: ramification divisor of a separable map
+    vi: ước phân nhánh của ánh xạ tách được
+  home: G14/06-riemann-roch-curves/06-rrcv-hurwitz
+  prerequisites: [degree-of-invertible-sheaf, canonical-sheaf]
+
+- id: wild-ramification
+  term:
+    en: wild ramification
+    vi: phân nhánh hoang dã
+  home: G14/06-riemann-roch-curves/06-rrcv-hurwitz
+  prerequisites: [different-divisor]
+
+- id: artin-schreier-curve
+  term:
+    en: Artin-Schreier curve
+    vi: đường cong Artin-Schreier
+  forms:
+    en: [Artin-Schreier curves]
+  home: G14/06-riemann-roch-curves/06-rrcv-hurwitz
+  prerequisites: [wild-ramification]
+
+- id: special-divisor
+  term:
+    en: special divisor
+    vi: ước đặc biệt
+  forms:
+    en: [special divisors]
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [riemann-roch-theorem-sheaves]
+
+- id: hyperelliptic-curve
+  term:
+    en: hyperelliptic curve over a field
+    vi: đường cong siêu eliptic trên một trường
+  forms:
+    en: [hyperelliptic curves over a field]
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [degree-of-invertible-sheaf]
+
+- id: clifford-theorem-curves
+  term:
+    en: Clifford's theorem for curves over a field
+    vi: định lý Clifford cho đường cong trên một trường
+  forms:
+    en: [Clifford's theorem for curves]
+    vi: [định lý Clifford cho đường cong]
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [special-divisor, hyperelliptic-curve]
+
+- id: canonical-curve
+  term:
+    en: canonical curve in projective space
+    vi: đường cong chính tắc trong không gian xạ ảnh
+  forms:
+    en: [canonical curves in projective space]
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [hyperelliptic-curve, canonical-sheaf]
+
+- id: petri-theorem
+  term:
+    en: Petri's theorem
+    vi: định lý Petri
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [canonical-curve]
