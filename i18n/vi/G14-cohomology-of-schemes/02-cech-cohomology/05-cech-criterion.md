@@ -45,7 +45,7 @@ là khớp. Vì $H^1(X, \mathcal{I}') = 0$, có một $f \in \Gamma(X, \mathcal{
 ::: example ex:cech-criterion-punctured (Chứng minh không còn đúng ở chỗ nào với mặt phẳng bỏ đi gốc tọa độ)
 Cho $X = \mathbb{A}^2_k \setminus \{0\}$, $f_1 = x$ và $f_2 = y$. Các tập $X_x$ và $X_y$ là afin và phủ $X$. Vậy ta có những gì mà ba bước đầu của chứng minh cho ta, mặc dù $X$ không phải là afin. Hạt nhân của $\varphi : \mathcal{O}_X^2 \to \mathcal{O}_X$, $(a_1, a_2) \mapsto a_1x + a_2y$, gồm các bội của $(y, -x)$, nên nó đẳng cấu với $\mathcal{O}_X$. Hàm $1$ không có dạng $a_1x + a_2y$ với $a_1, a_2 \in \Gamma(X, \mathcal{O}_X) = k[x, y]$. Một cách địa phương, ta có $1 = \frac{1}{x} \cdot x$ trên $X_x$ và $1 = \frac{1}{y} \cdot y$ trên $X_y$. Hiệu của hai nghiệm này là
 $$ (0, \tfrac{1}{y}) - (\tfrac{1}{x}, 0) = -\tfrac{1}{xy}(y, -x) . $$ {#eq:cech-koszul}
-Vậy cản trở là lớp của $-\frac{1}{xy}$ trong $H^1(X, \mathcal{O}_X)$, sai khác dấu là phần tử mà ta đã gặp ở trang đầu tiên của chương này.
+Vậy cản trở là lớp của $-\frac{1}{xy}$ trong $H^1(X, \mathcal{O}_X)$. Sai khác một dấu, đó là phần tử mà ta đã gặp ở trang đầu tiên của chương này.
 :::
 
 ::: pitfall pit:cech-one-ideal
