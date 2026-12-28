@@ -16,7 +16,8 @@ chapters:
   - 08-base-change
   - 09-hilbert-polynomials
   - 10-algebraic-de-rham
+  - 12-chow-groups
 source: content/G14-cohomology-of-schemes/volume.yaml
-source_hash: "3c80aa1c"
+source_hash: "cff58c81"
 translator: agent
 reviewed_by: ""
