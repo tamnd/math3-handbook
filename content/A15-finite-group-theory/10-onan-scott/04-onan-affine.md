@@ -52,7 +52,7 @@ Order and degree do not determine the type. The groups $\mathrm{A\Gamma L}_1(8)$
 
 ## Two minimal normal subgroups
 
-The third case of @thm:prim-two-minimal has a socle with two parts. The next proposition finds the stabilizer $N_x$ in this case.
+Case 3 of @thm:prim-two-minimal has a socle with two parts. The next proposition finds the stabilizer $N_x$ in this case.
 
 ::: proposition prop:onan-two-minimal (Two minimal normal subgroups) {lean="none: not in Mathlib"}
 Let $G$ be primitive with two minimal normal subgroups $M$ and $C$, and let $N = \operatorname{Soc}(G) = M \times C$. Then
@@ -68,7 +68,7 @@ By @thm:prim-two-minimal both $M$ and $C$ are regular. So $|N_x| = |N|/|X| = |M|
 These graphs are the blocks of $N_x$ in @lem:onan-scott. The partition into blocks is unique, so $G_x$ permutes the blocks. Since $G$ permutes $T_1, \dots, T_m$ transitively, @lem:onan-maximal-invariant shows that $G_x$ does this too. So $G_x$ is transitive on the pairs. An element of $N$ maps each factor to itself, and $G = NG_x$.
 :::
 
-For $m = 1$ we have $N \cong T^2$, and $N_x$ is a full diagonal subgroup. The example $A_5 \times A_5$ on 60 points is of this kind. Such groups belong to the diagonal type of the next section. For $m \ge 2$ the group will turn out to be of product type.
+For $m = 1$ we have $N \cong T^2$, and $N_x$ is a full diagonal subgroup. The example $A_5 \times A_5$ on 60 points is of this kind. Such groups belong to the diagonal type of the next section. For $m \ge 2$ the group is of product type, as the proof of @thm:onan-scott shows.
 
 ::: check chk:onan-affine
 1. How many primitive groups of affine type have degree 13? And degree 4?

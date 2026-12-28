@@ -91,7 +91,7 @@ Let $T = A_5$ and $k = 2$, so $|X| = 60$. The points are the elements of $A_5$. 
 | $N\langle \tau\iota \rangle$ | 7200 | 1 | 4 |
 | $W(A_5, 2) = N\langle \tau, \iota \rangle$ | 14400 | 1 | 4 |
 
-The rank is the number of orbits of the stabilizer of the point $1$. For $N$ these are the conjugacy classes of $A_5$: the identity, 15 elements of order 2, 20 of order 3, and two classes of 12 elements of order 5. The map $\tau$ exchanges the last two. Each element of $A_5$ is conjugate to its inverse, so $\iota$ alone changes nothing. No two of the five groups are permutation isomorphic. Such an isomorphism would normalize $N$, so it would lie in $W(A_5, 2)$. But the quotient $W(A_5, 2)/N$ is abelian, and conjugation in it maps each subgroup to itself. The program confirms orders, ranks and types in `TestDiagonalPairs`.
+The rank is the number of orbits of the stabilizer of the point $1$. For $N$ these are the conjugacy classes of $A_5$: the identity, 15 elements of order 2, 20 of order 3, and two classes of 12 elements of order 5. The map $\tau$ exchanges the last two. Each element of $A_5$ is conjugate to its inverse, so $\iota$ maps each class to itself. No two of the five groups are permutation isomorphic. Such an isomorphism would normalize $N$, so it would lie in $W(A_5, 2)$. But the quotient $W(A_5, 2)/N$ is abelian, and conjugation in it maps each subgroup to itself. The program confirms orders, ranks and types in `TestDiagonalPairs`.
 :::
 
 ::: example ex:onan-cube (The groups with socle $A_5^3$)

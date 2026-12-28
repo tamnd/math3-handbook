@@ -21245,3 +21245,14 @@ symbols:
   - latex: 'A^\#'
     meaning: 'the set of the elements of a subgroup A other than 1'
     volume: A15
+  # A15 Finite Group Theory, Chapter 10
+  - latex: '[t_1, \dots, t_k]'
+    meaning: 'the coset of (t_1, \dots, t_k) of the standard diagonal of T^k, a point of a group of diagonal type'
+    volume: A15
+  - latex: 'W(T, k)'
+    meaning: 'the largest diagonal group, the normalizer of T^k in the symmetric group of the cosets of the standard diagonal'
+    volume: A15
+  - latex: 'T \wr_\varphi K'
+    meaning: 'the twisted wreath product of T by K with respect to a homomorphism \varphi from a subgroup of K to Aut(T)'
+    concept: twisted-wreath-product
+    volume: A15

@@ -81,7 +81,7 @@ The program multiplies in this group without its points. The test `TestTwisted` 
 
 ## A regular socle needs six factors
 
-The example has $k = 6$. We now show that fewer factors are impossible, if we may use Schreier's conjecture. The same argument answers the question of Section 10.4 for one factor.
+The example has $k = 6$. We now show that fewer factors are impossible, if we may use [[schreier-conjecture|Schreier's conjecture]]. The same argument answers the question of Section 10.4 for one factor.
 
 ::: proposition prop:onan-inner (Regular socles) {lean="none: not in Mathlib"}
 Assume Schreier's conjecture, that $\operatorname{Out}(T)$ is solvable for each finite simple group $T$. Let $G \le \operatorname{Sym}(X)$ be primitive, and suppose that $N = \operatorname{Soc}(G) = T_1 \times \dots \times T_k$ is nonabelian and regular. Let $K = G_x$, $L = N_K(T_1)$, and let $\varphi \colon L \to \operatorname{Aut}(T_1)$ be the action by conjugation. Then $\operatorname{Inn}(T_1) \le \varphi(L)$ and $k \ge 6$.
