@@ -181,7 +181,7 @@ Let $K$ be algebraically closed. On $G = \operatorname{Gr}(2, 4)$ let $\mathcal{
 *The lines.* Let $S$ be smooth and $L$ a line on $S$. A tangent vector of $Z(s_F)$ at $L$ is a family of lines on $S$ over $K[\varepsilon]$. It is a deformation of $L$ in $S$, and by @prop:cohb-hilbert-tangent these are the elements of $H^0(L, \mathcal{N}_{L/S})$. By @ex:cohb-line-on-cubic $\mathcal{N}_{L/S} \cong \mathcal{O}_L(-1)$, so this group is $0$. Hence $Z(s_F)$ consists of finitely many reduced points. Its codimension is $4$, so $s_F$ is regular, and $S$ contains exactly $27$ lines. This is @thm:cubs-27, in every characteristic.
 :::
 
-The Go package `examples/G14/chern` does such computations. This function uses the roots for all $d$ at once.
+The Go package `examples/G14/chern` does such computations, here for all $d$ at once.
 
 ```go file=examples/G14/chern/chern.go region=sym
 // Sym returns the total Chern class of Sym^d E for E of rank 2.

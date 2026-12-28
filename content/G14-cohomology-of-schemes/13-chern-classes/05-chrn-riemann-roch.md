@@ -50,7 +50,7 @@ Let $X \subset \mathbb{P}^{n+1}$ be a smooth hypersurface of degree $d$, and $h 
 | $c_2(X)$ | 3 | 4 | 9 | 24 | 55 | 108 | 189 |
 | $(K_X^2 + c_2(X))/12$ | 1 | 1 | 1 | 2 | 5 | 11 | 21 |
 
-The last row is $\chi(\mathcal{O}_X) = 1 + \binom{d-1}{3}$, from the sequence $0 \to \mathcal{O}(-d) \to \mathcal{O} \to \mathcal{O}_X \to 0$.
+The last row is $\chi(\mathcal{O}_X) = 1 - \chi(\mathcal{O}(-d)) = 1 + \binom{d-1}{3}$.
 
 *A quintic threefold.* For $n = 3$ and $d = 5$ we get $c_1 = 0$, $c_2 = 10h^2$ and $c_3 = -40h^3$. So $\int_Xc_3 = -200$, and $\chi(\mathcal{O}_X) = \int_X\tfrac{1}{24}c_1c_2 = 0$.
 :::
