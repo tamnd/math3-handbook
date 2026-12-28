@@ -55,11 +55,11 @@ We write $1$ for $\varphi_0(0)$, and $n$ for a sum of $n$ terms $1$. So $\omega$
 1. The ordinal $\varphi_1(\varphi_2(0))$ has the code $\varphi_2(0)$. The expression $\varphi_1(\varphi_2(0))$ is not a term, since its argument is a single term with the larger index $2$.
 2. But $\varphi_1(\varphi_2(0) + 1)$ is a term, because the argument is a sum of two terms.
 3. The ordinals $\alpha_1 = \omega^{\varepsilon_0 + 1}$ and $\alpha_2 = \omega^{\alpha_1}$ of @ex:pdic-epsilon-one have the codes $\varphi_0(\varphi_1(0) + 1)$ and $\varphi_0(\varphi_0(\varphi_1(0) + 1))$.
-4. To compare $\varphi_1(\varphi_2(0) + 1)$ with $\varphi_2(1)$ the algorithm compares the indices $1 < 2$. Then it compares $\varphi_2(0) + 1$ with $\varphi_2(1)$. The first terms have the same index $2$ and the arguments $0 < 1$, so the answer is $<$, as in @ex:pdic-compare-two.
+4. To compare $\varphi_1(\varphi_2(0) + 1)$ with $\varphi_2(1)$ the algorithm compares the indices $1 < 2$. Then it compares $\varphi_2(0) + 1$ with $\varphi_2(1)$. The first terms have the same index $2$ and the arguments $0 < 1$, so the answer is $<$, as in @ex:pdic-compare-two. @fig:pdic-codes has the first of these two with a second term.
 :::
 
 ::: figure fig:pdic-codes {fig=f13-pdic-codes width=0.92}
-The code $\varphi_1(\varphi_2(0) + 1) + \omega$ as a tree. A round vertex is a code, and the squares below it are its terms from left to right. Each square has two branches, to its index on the left and to its argument on the right. The code has eight squares, so its size is 8.
+The code $\varphi_1(\varphi_2(0) + 1) + \omega$ as a tree. A round node is a code, and the squares below it are its terms from left to right. Each square has two branches, to its index on the left and to its argument on the right. The code has eight squares, so its size is 8.
 :::
 
 The codes of Chapter 3 are still there. Write $\varphi_0(a)$ for each $\omega^a$. No index is larger than $0$, so nothing is forbidden, and the comparison is the old one, since step 3 always has $c = e$.

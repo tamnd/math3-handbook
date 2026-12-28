@@ -33,7 +33,7 @@ $$ \delta \le \varphi_{\gamma}(\delta) = \sup_n \varphi_{\gamma}(\delta_n) \le \
 4. *Each $\xi$ in $C_{\alpha}$ is a value.* Since $\xi \le \varphi_{\alpha}(\xi)$, there is a least $\beta$ with $\xi \le \varphi_{\alpha}(\beta)$. Then $\xi$ is larger than $\varphi_{\alpha}(\beta')$ for all $\beta' < \beta$, so the definition gives $\varphi_{\alpha}(\beta) \le \xi$.
 :::
 
-Step 1 is the proof of @thm:tfr-fixed-point for many functions at once. It does not ask whether $\alpha$ is a limit.
+Step 1 is the proof of @thm:tfr-fixed-point for many functions at once. It does not ask whether $\alpha$ is a limit. @fig:pdic-veblen shows the first three functions.
 
 ::: figure fig:pdic-veblen {fig=f13-pdic-veblen width=0.98}
 Three lines with the values of $\varphi_0$, $\varphi_1$ and $\varphi_2$, not to scale. Each line keeps only some points of the line above: those that the function above does not move. A dashed line joins the same ordinal in two rows. Below each point stands its argument in gray.
@@ -74,8 +74,10 @@ The same is true if $<$ is replaced by $=$ in the four places where it compares 
 3. Let $\alpha > \gamma$. Then $\varphi_{\alpha}(\beta) = \varphi_{\gamma}(\varphi_{\alpha}(\beta))$, and we compare $\varphi_{\alpha}(\beta)$ with $\delta$.
 :::
 
+@fig:pdic-compare has the three cases side by side.
+
 ::: figure fig:pdic-compare {fig=f13-pdic-compare width=0.95}
-The three cases. If the indices are equal, the arguments decide. If they differ, the value with the larger index stays as it is, and it is compared with the argument of the other one. Below each case is an example.
+If the indices are equal, the arguments decide. If they differ, the value with the larger index stays as it is, and it is compared with the argument of the other one. Below each case is an example.
 :::
 
 ::: example ex:pdic-compare-two (Two comparisons)
@@ -89,7 +91,7 @@ A larger index never gives a smaller value: if $\alpha \le \gamma$, then $\beta 
 ## The first ordinal that needs itself
 
 ::: definition def:pdic-gamma-zero (The ordinal $\Gamma_0$) {lean="none: planned as a tie to Ordinal.gamma of Mathlib"}
-**$\Gamma_0$** is the least ordinal $\alpha$ with $\varphi_{\alpha}(0) = \alpha$.
+The ordinal **Γ₀**, in formulas $\Gamma_0$, is the least ordinal $\alpha$ with $\varphi_{\alpha}(0) = \alpha$.
 :::
 
 ::: proposition prop:pdic-gamma-closed (How to reach $\Gamma_0$) {lean="none: planned as a tie to Ordinal.veblen_gamma_zero and Ordinal.lt_gamma_zero of Mathlib"}
