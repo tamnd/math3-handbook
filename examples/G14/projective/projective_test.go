@@ -1,6 +1,7 @@
 package projective
 
 import (
+	"maps"
 	"slices"
 	"testing"
 )
@@ -173,5 +174,38 @@ func TestExtensions(t *testing.T) {
 		if count[a] != n {
 			t.Errorf("type (%d, %d) occurs %d times, want %d", a, -a, count[a], n)
 		}
+	}
+}
+
+// All matrices (t^-3, f; 0, t^3) over F_7 with exponents of f from -2 to 2.
+// The type is (3-r, r-3), where r is the rank of the matrix (c_{j-i}).
+func TestAllTypes(t *testing.T) {
+	const prime = 7
+	counts := map[int]int{}
+	for code := 0; code < 7*7*7*7*7; code++ {
+		c := make([]int, 5) // c[e+2] is the coefficient of t^e
+		f := Laurent{}
+		for i, rest := 0, code; i < 5; i, rest = i+1, rest/7 {
+			c[i] = rest % 7
+			if c[i] != 0 {
+				f[i-2] = c[i]
+			}
+		}
+		got := Split(prime, [][]Laurent{{{-3: 1}, f}, {{}, {3: 1}}})
+		if got[0]+got[1] != 0 {
+			t.Fatalf("degree of %v is not 0: %v", f, got)
+		}
+		m := [][]int{{c[2], c[3], c[4]}, {c[1], c[2], c[3]}, {c[0], c[1], c[2]}}
+		det := m[0][0]*(m[1][1]*m[2][2]-m[1][2]*m[2][1]) -
+			m[0][1]*(m[1][0]*m[2][2]-m[1][2]*m[2][0]) +
+			m[0][2]*(m[1][0]*m[2][1]-m[1][1]*m[2][0])
+		if (det%prime != 0) != (got[0] == 0) {
+			t.Fatalf("type of %v is %v, determinant %d", f, got, det)
+		}
+		counts[got[0]]++
+	}
+	want := map[int]int{0: 14406, 1: 2352, 2: 48, 3: 1}
+	if !maps.Equal(counts, want) {
+		t.Errorf("counts are %v, want %v", counts, want)
 	}
 }
