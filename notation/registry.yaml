@@ -10447,6 +10447,8 @@ symbols:
       - scope: N23/12-best-uniform-approximation
         meaning: 'the largest error of the current approximation in the exchange method'
         concept: exchange-method
+      - scope: F13/12-beyond-predicativity
+        meaning: 'the notations a such that all members of K(a) are in W'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -12601,6 +12603,9 @@ symbols:
         meaning: 'the sum of all weights of a graph'
       - scope: C7/12-travelling-salesman
         meaning: 'the set of the vertices with a wrong parity for a path'
+      - scope: F13/12-beyond-predicativity
+        meaning: 'the accessible part of the order of the notations below \Omega'
+        concept: accessible-part
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})

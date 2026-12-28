@@ -16,13 +16,13 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $I^{\alpha}$, $I^{< \alpha}$ | stage $\alpha$, union of the stages below $\alpha$ | @sec:impd-inductive |
+| $I^{< \alpha}$ | union of the stages $I^{\beta}$ for $\beta < \alpha$ | @sec:impd-inductive |
 | $I_A$, $\mathsf{ID}_1$ | sign of the least fixed point of $A$, theory with these signs | @sec:impd-inductive |
 | $\Omega$ | the first uncountable ordinal; as a notation, a sign | @sec:impd-collapsing |
-| $C(\alpha)$, $\psi(\alpha)$ | what can be built, and the first ordinal that cannot | @sec:impd-collapsing |
+| $C(\alpha)$, $\psi(\alpha)$ | set of the ordinals that are built for $\alpha$, least ordinal that is not in this set | @sec:impd-collapsing |
 | $D_{\zeta}$ | what $\Omega$ and the ordinals below $\zeta$ give with sums and powers | @sec:impd-collapsing |
-| $E_{\gamma}$ | epsilon numbers closed under $\varphi_{1 + \delta}$ for $\delta < \gamma$ | @sec:impd-collapsing |
-| $K(a)$ | the outer values of $\psi$ in $a$ | @sec:impd-notation |
-| $W$, $M$ | accessible notations below $\Omega$, notations built from them | @sec:impd-lower |
+| $E_{\gamma}$ | class of the $\varepsilon_{\beta}$ that are closed under $\varphi_{1 + \delta}$ for $\delta < \gamma$ | @sec:impd-collapsing |
+| $K(a)$ | set of the outer terms $\psi(b)$ of $a$ | @sec:impd-notation |
+| $W$, $M$ | accessible part of the notations below $\Omega$, notations with all their outer terms $\psi(b)$ in $W$ | @sec:impd-lower |
 | $\mathcal{H} \vdash^{\alpha}_{\rho} \Gamma$ | derivation controlled by an operator | @sec:impd-upper |
-| $\trianglelefteq$ | embedding with the condition on gaps | @sec:impd-pi11 |
+| $S \trianglelefteq T$ | $S$ embeds in $T$ with the condition on gaps | @sec:impd-pi11 |

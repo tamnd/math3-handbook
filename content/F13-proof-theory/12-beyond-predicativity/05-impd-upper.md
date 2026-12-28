@@ -60,7 +60,7 @@ Let us put the steps together. Let $\mathsf{ID}_1$ prove that each number is in 
 The proof-theoretic ordinal of $\mathsf{ID}_1$ is the Bachmann-Howard ordinal $\psi(\varepsilon_{\Omega + 1})$.
 :::
 
-One half is @thm:impd-lower, and Section 12.6 proves it. The other half says that the ordinal is not larger, and it is not proved here. The survey states the theorem [@rathjensieg2024, Section 5.3 and Theorem 5.12]. The first analysis goes back to Howard in 1972. Freund proves the following form of the upper half [@freund2022, Theorem 7.3]: the theory does not prove that his notations below $\Omega$ are well-ordered. His theorem is about [[pi11-comprehension]] without parameters, and his Theorem 4.5 carries it over from $\mathsf{ID}_1$. Both sources define $\mathsf{ID}_1$ without the sign $X$. The substitution at the start of this section is the step from our definition to theirs.
+One half is @thm:impd-lower, and Section 12.6 proves it. The other half says that the ordinal is not larger, and it is not proved here. The survey states the theorem [@rathjensieg2024, Section 5.3 and Theorem 5.12]. The first analysis goes back to Howard in 1972. Freund proves the following form of the upper half [@freund2022, Theorem 7.3]: the theory does not prove that his notations below $\Omega$ are well-ordered. His theorem is about Π¹₁ comprehension without parameters, and his Theorem 4.5 carries it over from $\mathsf{ID}_1$. Both sources define $\mathsf{ID}_1$ without the sign $X$. The substitution at the start of this section is the step from our definition to theirs.
 
 ::: check chk:impd-upper
 
