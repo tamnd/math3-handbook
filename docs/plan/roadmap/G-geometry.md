@@ -419,7 +419,7 @@ level: graduate
 prereqs: [G13, A10]
 pages: 510
 msc: [14F, 14C]
-status: planned
+status: writing
 ```
 
 **Why read it.** Cohomology measures how far local solutions are from gluing to global ones. On a projective variety it is finite, and its dimensions give the invariants of classical geometry: the genus, Riemann-Roch, intersection numbers. This volume computes them and proves the duality that links them.
