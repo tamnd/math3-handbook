@@ -2437,7 +2437,7 @@ volumes:
     budget: 450
     prerequisites: [C4, N7]
     msc: ["90C", "49J", "52A", "65K"]
-    status: planned
+    status: writing
   - code: C18
     title: Continuum Mechanics and Fields
     slug: continuum-mechanics-and-fields

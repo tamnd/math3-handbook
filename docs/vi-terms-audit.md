@@ -7151,3 +7151,77 @@ Terms that the plan homes, by chapter. The short words đường cong siêu elip
 | 13 | Chern class in Chow groups; Segre class; Whitney sum formula | lớp Chern trong nhóm Chow; lớp Segre; công thức tổng Whitney |
 | 13 | regular embedding; normal cone of a closed subscheme; deformation to the normal cone | phép nhúng chính quy; nón pháp tuyến của lược đồ con đóng; biến dạng về nón pháp tuyến |
 | 13 | Gysin homomorphism; intersection product of cycles; Grothendieck-Riemann-Roch theorem | đồng cấu Gysin; tích giao của chu trình; định lý Grothendieck-Riemann-Roch |
+
+### 5.54 Convex analysis (C17)
+
+These words were decided from the plan (docs/plan/92_c17.md) and compared with the registry and with the Vietnamese pages of C4 and N7. They hold for the whole volume. The words of those volumes stay: tập cực (polar set), nón đối ngẫu (dual cone), dưới gradient (subgradient), dưới vi phân (subdifferential), hàm liên hợp (conjugate), trên đồ thị (epigraph), hàm chỉ của một tập (indicator function), khe đối ngẫu (duality gap), đối ngẫu mạnh (strong duality), toán tử gần kề (proximal operator), bao Moreau (Moreau envelope), không giãn chặt (firmly nonexpansive), hàm chắn (barrier), tự tương hợp (self-concordant), đường trung tâm (central path), phương pháp bám đường (path-following method), độ giảm Newton (Newton decrement), quy hoạch nửa xác định (semidefinite program), nón tiếp xúc (tangent cone) and nón pháp tuyến (normal cone).
+
+These words have no firm source and wait for a native reader (#2560): infimal convolution, recession cone, quasi-relative interior, coderivative, metric regularity, epi-convergence, spindle, spectrahedron, facial reduction, exposing vector, nice cone, singularity degree, hyperbolicity cone, derivative cone, universal barrier, entropic barrier and self-scaled barrier.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| polar cone; polar set; one-sided polar | nón cực; tập cực; tập cực một phía. Nón đối ngẫu is the dual cone, and the two differ by a sign |
+| resolvent (of a monotone operator) | giải thức, as in N7. The first use in a chapter has toán tử đơn điệu |
+| barrier (function); barrier (obstacle to a proof) | hàm chắn; rào cản, as in D14 |
+| support function; support point; supporting functional | hàm tựa; điểm tựa; phiếm hàm tựa |
+| proper (function); proper cone | chính thường; nón chính thường, which is closed, has interior points and contains no line |
+| closure of a function; closed convex hull | bao đóng của hàm; bao lồi đóng |
+| to be attained (a value) | đạt được |
+| qualification (condition) | điều kiện chính quy của ràng buộc |
+| saddle point; saddle function | điểm yên ngựa; hàm yên ngựa |
+| set-valued operator; graph; domain; range | toán tử đa trị; đồ thị; miền hữu hiệu; miền giá trị |
+| maximal (operator); maximal (element) | cực đại |
+| descent method; forward-backward method; splitting | phương pháp giảm; phương pháp tiến-lùi; phép tách |
+| shadow sequence | dãy bóng |
+| firmly nonexpansive; averaged; co-coercive | không giãn chặt; trung bình hóa; đồng bức |
+| flow; contraction semigroup | dòng; nửa nhóm co |
+| facet; face; exposed face | mặt tối đa; mặt; mặt lộ, as in C7 |
+| edge path; diameter of a polyhedron | đường đi theo cạnh; đường kính của tập đa diện |
+| bit size; relaxation | độ dài bit; nới lỏng |
+| slack; slack vector | phần bù; vectơ bù, as in C4 |
+| strict point (a feasible point in the interior) | điểm chấp nhận được ngặt |
+| slice; shadow; lift | lát cắt; bóng; phép nâng |
+| weak infeasibility; strong infeasibility | vô nghiệm yếu; vô nghiệm mạnh |
+| certificate | chứng chỉ, as in C4 and D12 |
+| eigenvalues of a point (hyperbolic polynomial) | trị riêng của một điểm |
+| ruler; wall (Chapter 11) | thước đo; vách |
+| short step; long step; predictor; corrector | bước ngắn; bước dài; bước dự báo; bước hiệu chỉnh |
+| scaling point | điểm co giãn |
+| milestone; stated without proof | cột mốc; chỉ phát biểu |
+
+Terms that the plan homes, by chapter.
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | dual pair; algebraic interior; quasi-relative interior | cặp đối ngẫu; phần trong đại số; phần trong tựa tương đối |
+| 1 | bipolar theorem; polar cone; recession cone | định lý song cực; nón cực; nón lùi xa |
+| 1 | support point of a convex set; Bishop-Phelps theorem; Krein-Šmulian theorem | điểm tựa của một tập lồi; định lý Bishop-Phelps; định lý Krein-Šmulian |
+| 2 | proper convex function; lower semicontinuous function; Fenchel-Moreau theorem | hàm lồi chính thường; hàm nửa liên tục dưới; định lý Fenchel-Moreau |
+| 2 | infimal convolution; recession function; convex integral functional | tích chập infimum; hàm lùi xa; phiếm hàm tích phân lồi |
+| 3 | ε-subdifferential; Ekeland's variational principle; cyclically monotone set | ε-dưới vi phân; nguyên lý biến phân Ekeland; tập đơn điệu tuần hoàn |
+| 3 | Asplund space; duality mapping | không gian Asplund; ánh xạ đối ngẫu |
+| 4 | perturbation function; Fenchel-Rockafellar duality; Robinson-Ursescu theorem | hàm nhiễu; đối ngẫu Fenchel-Rockafellar; định lý Robinson-Ursescu |
+| 4 | Attouch-Brezis condition; Sion's minimax theorem; Toland duality | điều kiện Attouch-Brezis; định lý minimax Sion; đối ngẫu Toland |
+| 5 | monotone operator; maximally monotone operator; Fitzpatrick function | toán tử đơn điệu; toán tử đơn điệu cực đại; hàm Fitzpatrick |
+| 5 | resolvent of a monotone operator; Yosida approximation; Fejér monotone sequence | giải thức của toán tử đơn điệu; xấp xỉ Yosida; dãy đơn điệu Fejér |
+| 5 | averaged operator; Krasnosel'skiĭ-Mann iteration; proximal point algorithm | toán tử trung bình hóa; phép lặp Krasnosel'skiĭ-Mann; thuật toán điểm gần kề |
+| 5 | Douglas-Rachford splitting; gradient flow of a convex function | phép tách Douglas-Rachford; dòng gradient của hàm lồi |
+| 6 | generalized directional derivative; Clarke subdifferential; Fréchet normal cone | đạo hàm theo hướng suy rộng; dưới vi phân Clarke; nón pháp tuyến Fréchet |
+| 6 | limiting normal cone; limiting subdifferential; extremal principle for closed sets | nón pháp tuyến giới hạn; dưới vi phân giới hạn; nguyên lý cực trị cho các tập đóng |
+| 6 | metric regularity; Lyusternik-Graves theorem; coderivative; epi-convergence | tính chính quy mêtric; định lý Lyusternik-Graves; đối đạo hàm; hội tụ trên đồ thị |
+| 7 | strict complementarity; Hoffman's error bound; bit size of a linear program | tính bù chặt; chặn sai số Hoffman; độ dài bit của quy hoạch tuyến tính |
+| 7 | Hirsch conjecture; spindle; smoothed analysis | giả thuyết Hirsch; đa diện hình thoi; phân tích trơn hóa |
+| 8 | conic program; Lorentz cone; exponential cone; power cone | quy hoạch nón; nón Lorentz; nón mũ; nón lũy thừa |
+| 8 | conic representation; spectrahedron; spectrahedral shadow; linear matrix inequality | biểu diễn nón; phổ diện; bóng của phổ diện; bất đẳng thức ma trận tuyến tính |
+| 8 | S-lemma; robust linear program; symmetric cone; Euclidean Jordan algebra | S-bổ đề; quy hoạch tuyến tính bền vững; nón đối xứng; đại số Jordan Euclid |
+| 9 | conic duality theorem; weakly infeasible system; minimal face; facially exposed cone | định lý đối ngẫu nón; hệ vô nghiệm yếu; mặt tối thiểu; nón có mọi mặt lộ |
+| 9 | nice cone; exposing vector; facial reduction; singularity degree | nón đẹp; vectơ làm lộ mặt; phép rút gọn mặt; bậc kỳ dị |
+| 10 | hyperbolic polynomial; hyperbolicity cone; derivative cone | đa thức hypebolic; nón hypebolic; nón đạo hàm |
+| 10 | determinantal representation; generalized Lax conjecture; hyperbolic program | biểu diễn định thức; giả thuyết Lax tổng quát; quy hoạch hypebolic |
+| 11 | local norm; Dikin ellipsoid; self-concordant barrier; barrier parameter | chuẩn địa phương; ellipsoid Dikin; hàm chắn tự tương hợp; tham số của hàm chắn |
+| 11 | analytic centre; logarithmically homogeneous barrier; conjugate barrier | tâm giải tích; hàm chắn thuần nhất lôgarit; hàm chắn liên hợp |
+| 11 | universal barrier; entropic barrier | hàm chắn phổ dụng; hàm chắn entropy |
+| 12 | central path of a conic program; self-scaled barrier | đường trung tâm của quy hoạch nón; hàm chắn tự co giãn |
+| 12 | Nesterov-Todd direction; tropical central path | hướng Nesterov-Todd; đường trung tâm nhiệt đới |
