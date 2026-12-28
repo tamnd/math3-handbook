@@ -122,6 +122,8 @@ symbols:
     concept: cross-product
     volume: A1
     local:
+      - scope: G14/13-chern-classes
+        meaning: 'the external product of cycles, as \alpha \times \beta; on schemes, the fibre product over the field'
       - meaning: the Cartesian product of two sets, the set of the ordered pairs
         scope: F1
       - scope: G5/10-cup-products
@@ -710,6 +712,9 @@ symbols:
     concept: minor
     volume: A1
     local:
+      - scope: G14/13-chern-classes
+        meaning: 'the deformation space of a closed subscheme Z of X, as M_ZX; its fibre at 0 is the normal cone'
+        concept: deformation-to-normal-cone
       - scope: G5
         meaning: the closed orientable surface M_g of genus g
       - scope: T1
@@ -751,6 +756,9 @@ symbols:
     concept: cofactor
     volume: A1
     local:
+      - scope: G14/13-chern-classes
+        meaning: 'the normal cone of a closed subscheme Z of X, as C_ZX'
+        concept: normal-cone-subscheme
       - scope: P5/10-gaussian-channel
         meaning: 'the largest sum of the bits of a channel with a band, in bits for each second, as C_W; with a number as index the bits of one of several channels'
         concept: gaussian-channel
@@ -3399,6 +3407,9 @@ symbols:
     concept: probability-measure
     volume: P1
     local:
+      - scope: G14/13-chern-classes
+        meaning: 'the projective bundle of the invertible quotients of a locally free sheaf; for the dual \mathcal{E}^\vee, as \mathbb{P}(\mathcal{E}^\vee), the space of the lines in the fibres of \mathcal{E}'
+        concept: projective-bundle
       - scope: D1/15-probability
         meaning: the probability of the event A, the sum of the weights of its outcomes; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B
       - scope: A2/12-exterior-algebra
@@ -3947,6 +3958,9 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
+      - scope: G14/13-chern-classes
+        meaning: 'the total Chern class of a locally free sheaf \mathcal{E}, the sum of its Chern classes, as c(\mathcal{E})'
+        concept: chern-class-chow
       - scope: P5/05-source-coding
         meaning: 'the code word of the letter x, as c(x); its length is \ell_x'
         concept: uniquely-decodable-code
@@ -6513,6 +6527,9 @@ symbols:
     concept: correlation-polynomial
     volume: D2
     local:
+      - scope: G14/13-chern-classes
+        meaning: 'the i-th Chern class of a locally free sheaf \mathcal{E}, a map on Chow groups, as c_i(\mathcal{E})'
+        concept: chern-class-chow
       - scope: A4/09-pid-modules
         meaning: the dimension c_k(p) of p^{k-1}T / p^k T over R/(p), the number of elementary divisors p^e with e at least k
       - scope: N8/08-tempered-distributions
@@ -6745,6 +6762,10 @@ symbols:
     meaning: the choice number of the graph G, the least k such that G is k-choosable
     concept: choice-number
     volume: D3
+    local:
+      - scope: G14/13-chern-classes
+        meaning: 'the Chern character of a locally free sheaf \mathcal{E}, the sum of the exponentials of its Chern roots'
+        concept: chern-class-chow
   - latex: "\\operatorname{ch}'(.)"
     meaning: the list chromatic index of the graph G, the choice number of its line graph
     concept: list-chromatic-index
@@ -14713,6 +14734,8 @@ symbols:
     concept: elliptic-coordinates
     volume: C8
     local:
+      - scope: G14/13-chern-classes
+        meaning: 'the first Chern class of the twisting sheaf \mathcal{O}(1) on a projective bundle'
       - scope: G14/07-riemann-roch-surfaces
         meaning: 'the class of a divisor of \mathcal{O}(1) on a projective bundle of rank 2 over a curve'
       - scope: D5/10-macwilliams
@@ -21573,4 +21596,28 @@ symbols:
     volume: G14
   - latex: 'D \cdot \alpha'
     meaning: 'the first Chern class of the invertible sheaf of a Cartier divisor D, applied to a cycle class \alpha; for an effective D and a cycle \alpha it is defined as a class on D'
+    volume: G14
+  # G14 Cohomology of Schemes, Chapter 13
+  - latex: 's_i(\mathcal{E})'
+    meaning: 'the i-th Segre class of a locally free sheaf \mathcal{E}, a map on Chow groups'
+    concept: segre-class
+    volume: G14
+  - latex: 'i^!'
+    meaning: 'the Gysin homomorphism of a regular embedding i of codimension d, from the Chow groups of Y of dimension k to those of Y \times_X Z of dimension k - d'
+    concept: gysin-homomorphism
+    volume: G14
+  - latex: 'i^\ast'
+    meaning: 'the Gysin homomorphism A_k(X) \to A_{k-d}(Z) of a regular embedding i of codimension d; for a divisor, the class D \cdot \alpha'
+    concept: gysin-homomorphism
+    volume: G14
+  - latex: '\alpha \cdot \beta'
+    meaning: 'the intersection product of two cycle classes on a smooth scheme'
+    concept: intersection-product
+    volume: G14
+  - latex: '\operatorname{td}(.)'
+    meaning: 'the Todd class of a locally free sheaf \mathcal{E}, the product of x/(1 - e^{-x}) over its Chern roots x'
+    concept: chern-class-chow
+    volume: G14
+  - latex: '\int_X'
+    meaning: 'the degree of the part of dimension 0 of a cycle class on a proper scheme X over a field'
     volume: G14
