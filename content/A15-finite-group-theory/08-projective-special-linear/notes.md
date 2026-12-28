@@ -14,7 +14,7 @@ We have not read all of these works. For this chapter we opened only the letter 
 
 ## Where it goes
 
-Chapter 9 studies the groups of matrices that preserve a form, and it proves $A_8 \cong \mathrm{PSL}_4(2)$. In Chapter 11 the group $\mathrm{PSL}_3(4)$ is the start of a construction of three Mathieu groups. There the groups $\mathrm{PSL}_n(q)$ also get their place in the list of all finite simple groups. In G6 the group of order 168 appears again as the symmetry group of the [[klein-quartic]]. In A11 the Bruhat decomposition is a tool for algebraic groups over any field, and the subgroups $B$ and $U$ get their general names. A26 studies the characters of $\mathrm{GL}_n(q)$.
+Chapter 9 studies the groups of matrices that preserve a form, and it proves $A_8 \cong \mathrm{PSL}_4(2)$. In Chapter 11 the group $\mathrm{PSL}_3(4)$ is the start of a construction of three Mathieu groups. There the groups $\mathrm{PSL}_n(q)$ also get their place in the list of all finite simple groups. In G6 the group of order 168 appears again as the symmetry group of the Klein quartic, a surface with three holes. In A11 the Bruhat decomposition is a tool for algebraic groups over any field, and the subgroups $B$ and $U$ get their general names. A26 studies the characters of $\mathrm{GL}_n(q)$.
 
 ## Other books
 
