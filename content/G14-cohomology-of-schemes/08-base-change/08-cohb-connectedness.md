@@ -82,7 +82,7 @@ Let $k$ be a field of characteristic $\neq 2$, and let $q : \mathbb{P}^1_k \to \
 
 The last consequence is about morphisms with finite fibres.
 
-::: corollary cor:cohb-finite (Proper and quasi-finite means finite) {lean="none: the statement for schemes needs the finiteness of direct images under proper morphisms, which this library has not stated yet"}
+::: corollary cor:cohb-finite (Proper and quasi-finite means finite) {lean="none: Mathlib has it as AlgebraicGeometry.IsFinite.of_isProper_of_locallyQuasiFinite, and this library has not stated it yet"}
 Let $Y$ be a locally Noetherian scheme and $f : X \to Y$ a proper morphism with finite fibres. Then $f$ is finite.
 :::
 
@@ -94,7 +94,7 @@ Let $y' \in Y'$, let $x$ be its preimage, let $W$ be an affine open neighbourhoo
 
 If the fibres are finite but $f$ is not proper, then points are missing. Zariski's main theorem says that this is the only problem.
 
-::: theorem thm:cohb-zariski (Zariski's main theorem) {lean="none: the statement for quasi-projective morphisms needs direct images under projective morphisms, which this library has not stated yet"}
+::: theorem thm:cohb-zariski (Zariski's main theorem) {lean="none: Mathlib has a form with the relative normalization in AlgebraicGeometry.ZariskisMainTheorem, and this library has not stated the form with a finite scheme yet"}
 Let $Y$ be a Noetherian scheme and $f : X \to Y$ a quasi-projective morphism with finite fibres. Then there are an open immersion $j : X \to Y'$ and a finite morphism $g : Y' \to Y$ with $f = g \circ j$.
 :::
 

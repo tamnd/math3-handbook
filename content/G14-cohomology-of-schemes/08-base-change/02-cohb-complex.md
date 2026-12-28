@@ -20,7 +20,7 @@ The Čech complex of a family and a small complex with the same cohomology. The 
 
 ## Replacing the complex
 
-::: lemma lem:cohb-perfect (A small complex) {lean="none: the statement is about complexes of flat modules with finitely generated cohomology, which Mathlib does not treat"}
+::: lemma lem:cohb-perfect (A small complex) {lean="none: the statement is about complexes of flat modules with finitely generated cohomology, which this library has not stated yet"}
 Let $A$ be a Noetherian ring and $C^\bullet$ a complex of flat $A$-modules with $C^i = 0$ unless $0 \leq i \leq n$. Suppose that all $H^i(C^\bullet)$ are finitely generated. Then there are a complex $K^\bullet$ of finitely generated projective $A$-modules and a morphism of complexes $g : K^\bullet \to C^\bullet$ with the following properties.
 
 1. $K^i = 0$ unless $0 \leq i \leq n$, and $K^i$ is free for $i \geq 1$.

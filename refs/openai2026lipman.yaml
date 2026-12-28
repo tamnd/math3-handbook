@@ -1,0 +1,11 @@
+key: openai2026lipman
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: A singular normal affine surface with free tangent sheaf
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/A-singular-normal-affine-surface-with-free-tangent-sheaf-September-23-2026/paper.pdf
+open: true
+note: Claims a singular normal affine complex surface whose tangent sheaf is free of rank two, against the conjecture of Lipman and Zariski in characteristic zero. Not refereed.
