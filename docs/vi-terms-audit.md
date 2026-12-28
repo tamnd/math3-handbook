@@ -7151,3 +7151,44 @@ Terms that the plan homes, by chapter. The short words đường cong siêu elip
 | 13 | Chern class in Chow groups; Segre class; Whitney sum formula | lớp Chern trong nhóm Chow; lớp Segre; công thức tổng Whitney |
 | 13 | regular embedding; normal cone of a closed subscheme; deformation to the normal cone | phép nhúng chính quy; nón pháp tuyến của lược đồ con đóng; biến dạng về nón pháp tuyến |
 | 13 | Gysin homomorphism; intersection product of cycles; Grothendieck-Riemann-Roch theorem | đồng cấu Gysin; tích giao của chu trình; định lý Grothendieck-Riemann-Roch |
+
+### 5.53 Olympiad geometry (G24)
+
+These words were decided from the plan (docs/plan/94_g24.md) and compared with the registry and with the Vietnamese pages of S12, S16, S19, S23 and G2. They hold for the whole volume. The words of those volumes stay: phương tích của một điểm (power of a point), tứ giác nội tiếp (cyclic quadrilateral), trực tâm (orthocentre), tâm đường tròn nội tiếp (incentre), đường tròn chín điểm (nine-point circle), đường thẳng Euler (Euler line), thẳng hàng (collinear), đồng quy (concurrent), tọa độ trọng tâm (barycentric coordinates), phép đồng dạng xoắn (spiral similarity), phép nghịch đảo (inversion), hai đường tròn trực giao (orthogonal circles), tỉ số kép (cross ratio), hàng điểm điều hòa (harmonic range) and đường đối cực (polar). When a chapter makes a word a registry concept, the registry term rules the text.
+
+Words that need a choice:
+
+- **directed angle**: *góc định hướng*, the word of Vietnamese olympiad books. The sentence "modulo 180°" is *sai khác một bội của 180°* at its first use, and then *theo môđun 180°*.
+- **directed length**: *độ dài đại số*, the word of the older Vietnamese school books; S23's directed segment stays *đoạn thẳng có hướng*.
+- **homothety**: *phép vị tự*, the word that S12 has for enlargement. S12's enlargement has a positive factor, and G24 says at the definition that the factor may be negative.
+- **spiral similarity**: *phép đồng dạng xoắn*, as G2 has it. Many olympiad books say *phép vị tự quay*; the first use names this word too.
+- **coaxal circles**: *các đường tròn đồng trục*. The word *chùm* stays for a pencil of lines (*chùm đường thẳng*).
+- **excentre**: *tâm đường tròn bàng tiếp*, the parallel of *tâm đường tròn nội tiếp*.
+- **pedal triangle**: *tam giác thùy túc*; **orthic triangle**: *tam giác trực tâm*, and at its definition also *tam giác tạo bởi ba chân đường cao*.
+- **to chase angles**: *biến đổi góc*, not a word for word form.
+- **signed area of a triangle**: *diện tích đại số của tam giác*; S24's signed area under a graph stays *diện tích có dấu*.
+
+Terms that the plan homes, by chapter, with the other words that recur.
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | directed angle; Reim's theorem; form of a figure (configuration) | góc định hướng; định lý Reim; thế hình |
+| 1 | to turn counterclockwise; up to a multiple of 180° | quay ngược chiều kim đồng hồ; sai khác một bội của 180° |
+| 2 | orthic triangle; antiparallel lines; complete quadrilateral; Miquel point | tam giác trực tâm; hai đường thẳng đối song; tứ giác toàn phần; điểm Miquel |
+| 2 | foot of an altitude; midpoint of an arc | chân đường cao; điểm chính giữa của cung |
+| 3 | directed length; radical axis; radical centre; coaxal circles | độ dài đại số; trục đẳng phương; tâm đẳng phương; các đường tròn đồng trục |
+| 3 | limit point (of a family of circles); line of centres; common tangent | điểm giới hạn; đường nối tâm; tiếp tuyến chung |
+| 4 | signed area of a triangle; cevian; Ceva's theorem; Menelaus's theorem; Gergonne point | diện tích đại số của tam giác; đường cevian; định lý Ceva; định lý Menelaus; điểm Gergonne |
+| 4 | Newton line; isotomic conjugate; side line (of a triangle) | đường thẳng Newton; điểm liên hợp đẳng cự; đường thẳng chứa cạnh |
+| 5 | medial triangle; excircle; excentre; Nagel point | tam giác trung bình; đường tròn bàng tiếp; tâm đường tròn bàng tiếp; điểm Nagel |
+| 5 | pedal triangle; Simson line; touch point; Euler's relation | tam giác thùy túc; đường thẳng Simson; tiếp điểm; hệ thức Euler |
+| 6 | homothety; centre of similitude (outer, inner); Monge's theorem | phép vị tự; tâm vị tự của hai đường tròn (ngoài, trong); định lý Monge |
+| 6 | spiral similarity; similar with the same sense | phép đồng dạng xoắn; đồng dạng cùng hướng |
+| 7 | isogonal conjugate; symmedian; symmedian point | điểm liên hợp đẳng giác; đường đối trung; điểm Lemoine |
+| 7 | Stewart's theorem; Ptolemy's theorem; Ceva's theorem in sines; Fermat point | định lý Stewart; định lý Ptolemy; định lý Ceva dạng sin; điểm Fermat |
+| 8 | unit circle; Napoleon's theorem | đường tròn đơn vị; định lý Napoleon |
+| 9 | normalized coordinates; displacement vector | tọa độ chuẩn hóa; vectơ dịch chuyển |
+| 10 | centre and radius of inversion; inverse point; Steiner chain; arbelos | cực và bán kính nghịch đảo; điểm nghịch đảo; chuỗi Steiner; hình arbelos |
+| 11 | pencil of lines; perspectivity; pole; polar; Apollonius circle; harmonic quadrilateral | chùm đường thẳng; phép phối cảnh; cực; đường đối cực; đường tròn Apollonius; tứ giác điều hòa |
+| 11 | Brocard's theorem; butterfly theorem; La Hire's theorem | định lý Brocard; định lý con bướm; định lý La Hire |
+| 12 | Pascal's theorem; Brianchon's theorem; Feuerbach's theorem; Feuerbach point | định lý Pascal; định lý Brianchon; định lý Feuerbach; điểm Feuerbach |

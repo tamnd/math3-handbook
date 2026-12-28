@@ -2289,6 +2289,9 @@ symbols:
       - scope: F8
         meaning: 'elementary equivalence of two structures: they make the same sentences true'
         concept: elementary-equivalence
+      - scope: G24
+        meaning: 'equal up to a multiple of 180^\circ, between directed angles'
+        concept: directed-angle
   - latex: '. \colon . \to .'
     meaning: a function from a domain to a codomain, as in f \colon A \to B
     concept: function
@@ -21778,3 +21781,12 @@ symbols:
   - latex: '\int_X'
     meaning: 'the degree of the part of dimension 0 of a cycle class on a proper scheme X over a field'
     volume: G14
+  # G24 Olympiad Geometry, Chapter 1
+  - latex: '\measuredangle(., .)'
+    meaning: 'the directed angle from the first line to the second, modulo 180^\circ'
+    concept: directed-angle
+    volume: G24
+  - latex: '\measuredangle .'
+    meaning: 'the directed angle \measuredangle ABC = \measuredangle(BA, BC) at the vertex B'
+    concept: directed-angle
+    volume: G24
