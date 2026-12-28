@@ -8,7 +8,7 @@ title: Summary
 - Different components commute, and $E(G)$ is their product (@thm:gfit-layer).
 - $F^*(G) = E(G)F(G)$ contains its centralizer in every finite group (@thm:gfit-bender). It is the set of the elements that act on each chief factor as an inner automorphism (@thm:gfit-inner).
 - If $G$ is $p$-solvable and $O_{p'}(G) = 1$, then $C_G(O_p(G)) \le O_p(G)$ (@thm:gfit-hall-higman). For a $p$-subgroup $R$ of a $p$-solvable group, $O_{p'}(N_G(R)) \le O_{p'}(G)$ (@thm:gfit-local-core).
-- $G$ is almost simple if and only if $F^*(G)$ is a nonabelian simple group (@prop:gfit-almost-simple). For such a group $T$ we have $\operatorname{Aut}(T^k) \cong \operatorname{Aut}(T) \wr S_k$ (@thm:gfit-power).
+- $G$ is almost simple if and only if $F^*(G)$ is a nonabelian simple group (@prop:gfit-almost-simple). For a nonabelian simple group $T$ we have $\operatorname{Aut}(T^k) \cong \operatorname{Aut}(T) \wr S_k$ (@thm:gfit-power).
 - For $n \ne 2, 6$ each automorphism of $S_n$ is inner and $\operatorname{Aut}(S_n) \cong S_n$ (@thm:gfit-aut-symmetric). For $n = 6$ the six totals give an outer automorphism, and $|\operatorname{Aut}(S_6)| = 1440$ (@thm:gfit-s6).
 - Above the solvable radical lie a product of nonabelian simple groups, a part of their outer automorphisms, and a permutation group (@thm:gfit-radical-series).
 
