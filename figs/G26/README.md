@@ -1,0 +1,11 @@
+# The figures of G26
+
+Written by `mhb figs --index --volume G26`; do not edit. Each picture is drawn from its program by `mhb figs`; `mhb figs --where NAME` prints the same facts for one figure.
+
+| Figure | Program | Label | Used at |
+| --- | --- | --- | --- |
+| <img src="g26-pltp-shadow.svg" width="220" alt="g26-pltp-shadow"><br>g26-pltp-shadow | [g26-pltp-shadow.py `shadow`](g26-pltp-shadow.py#L50) | fig:pltp-shadow | [G26-convex-geometry/03-polytopes/01-pltp-opening.md:21](../../content/G26-convex-geometry/03-polytopes/01-pltp-opening.md#L21) |
+
+## Figures no text uses
+
+None.
