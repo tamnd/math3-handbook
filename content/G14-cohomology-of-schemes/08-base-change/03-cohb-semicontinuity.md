@@ -27,6 +27,38 @@ So $h^i(y) \geq r$ holds exactly if there are integers $a, b \geq 0$ with $a + b
 
 If $h^i(y)$ jumps at a point, then at least one of the numbers $h^{i-1}$ and $h^{i+1}$ jumps there too, since a rank $r_{i-1}$ or $r_i$ drops. In particular, let $h^i(y_0) = 0$. Then $h^i(y) = 0$ for all $y$ in a neighbourhood of $y_0$. Vanishing is an open condition.
 
+::: example ex:cohb-hankel (Two jumps of different size)
+Let $A = k[t]$, and consider extensions $0 \to \mathcal{O}(-3) \to \mathcal{E} \to \mathcal{O}(1) \to 0$ on $\mathbb{P}^1_A$. Their classes lie in $H^1(\mathcal{O}(-4))$. Let the class be
+$$ t \cdot x_0^{-3}x_1^{-1} + t \cdot x_0^{-2}x_1^{-2} + t^2 \cdot x_0^{-1}x_1^{-3} . $$
+The connecting map $H^0(\mathcal{O}(1)) \to H^1(\mathcal{O}(-3))$ is the product with this class. We use the bases $x_0, x_1$ and $x_0^{-2}x_1^{-1}, x_0^{-1}x_1^{-2}$. The construction of Section 8.2 works in the same way for bases with several elements. So $K^\bullet$ is $A^2 \to A^2$ with the matrix
+$$ D = \begin{pmatrix} t & t \\ t & t^2 \end{pmatrix} , \qquad \det D = t^2(t - 1) . $$ {#eq:cohb-hankel}
+
+| fibre | rank of $D$ | $h^0$ | $h^1$ | bundle |
+| --- | --- | --- | --- | --- |
+| $t \neq 0, 1$ | $2$ | $0$ | $0$ | $\mathcal{O}(-1) \oplus \mathcal{O}(-1)$ |
+| $t = 1$ | $1$ | $1$ | $1$ | $\mathcal{O}(-2) \oplus \mathcal{O}$ |
+| $t = 0$ | $0$ | $2$ | $2$ | $\mathcal{O}(-3) \oplus \mathcal{O}(1)$ |
+
+The degree $-2$ and the number $h^0$ determine the bundle by @thm:cpsp-splitting. The sets $\{h^0 \geq 1\} = \{0, 1\}$ and $\{h^0 \geq 2\} = \{0\}$ are closed, and $\chi = 0$ on every fibre.
+:::
+
+A program can do this for all families of extensions of $\mathcal{O}(b)$ by $\mathcal{O}(a)$ over $\mathbb{F}_p[t]$. It needs the rank of one matrix at each point, and the rank over $\mathbb{F}_p(t)$ for the generic point.
+
+```go file=examples/G14/basechange/basechange.go region=fibre
+// Fibre returns h^0 and h^1 of the bundle E over the point t of F_p.
+func (e Extension) Fibre(p, t int) (h0, h1 int) {
+    return e.numbers(cech.Rank(p, e.At(p, t)))
+}
+
+// Generic returns h^0 and h^1 over the generic point, with the rank over F_p(t).
+func (e Extension) Generic(p int) (h0, h1 int) {
+    return e.numbers(rank(p, e.Matrix()))
+}
+
+// numbers returns h^0 and h^1 if the matrix has the rank r.
+func (e Extension) numbers(r int) (h0, h1 int) { return e.B + 1 - r, -e.A - 1 - r }
+```
+
 ## Hilbert polynomials
 
 For a projective family we can apply the theorem to all twists at once.

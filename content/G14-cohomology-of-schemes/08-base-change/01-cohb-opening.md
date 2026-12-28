@@ -10,24 +10,25 @@ of sheaves on $\mathbb{P}^1_k$ (@prop:shfc-ext-one). The sheaf $\mathcal{E}_c$ i
 
 The groups $H^0(\mathcal{O}(-2))$ and $H^1(\mathcal{O})$ are $0$ (@thm:cpsp-cohomology). So the long exact sequence is
 $$ 0 \to H^0(\mathcal{E}_c) \to k \xrightarrow{\ c\ } k \to H^1(\mathcal{E}_c) \to 0 , $$ {#eq:cohb-line-sequence}
-because the connecting map sends $1$ to the class of the extension. For $c \neq 0$ it is an isomorphism, and $h^0(\mathcal{E}_c) = h^1(\mathcal{E}_c) = 0$. For $c = 0$ it is $0$, and $h^0(\mathcal{E}_0) = h^1(\mathcal{E}_0) = 1$. In fact $\mathcal{E}_0 = \mathcal{O}(-2) \oplus \mathcal{O}$. For $c \neq 0$ the only sum of two line bundles with degree $-2$ in total and without sections is $\mathcal{O}(-1) \oplus \mathcal{O}(-1)$, so this is $\mathcal{E}_c$ (@thm:cpsp-splitting).
+because the connecting map sends $1$ to the class of the extension. For $c \neq 0$ it is an isomorphism, and $h^0(\mathcal{E}_c) = h^1(\mathcal{E}_c) = 0$. For $c = 0$ it is $0$, and $h^0(\mathcal{E}_0) = h^1(\mathcal{E}_0) = 1$. In fact $\mathcal{E}_0 = \mathcal{O}(-2) \oplus \mathcal{O}$. For $c \neq 0$ the only sum of two line bundles with degree $-2$ in total and without sections is $\mathcal{O}(-1) \oplus \mathcal{O}(-1)$, so this is $\mathcal{E}_c$ (@thm:cpsp-splitting). @fig:cohb-jump shows the two numbers.
 
 ::: figure fig:cohb-jump {fig=g14-cohb-jump width=0.8}
 The numbers $h^0(\mathcal{E}_c)$ and $h^1(\mathcal{E}_c)$ along the line of the parameters $c$. Both are $0$ for $c \neq 0$, and both jump to $1$ at $c = 0$. The difference stays $0$.
 :::
 
-@fig:cohb-jump shows the two numbers. Three things are remarkable. Both numbers jump up at the special point, not down. They jump at the same point by the same amount, so $\chi(\mathcal{E}_c) = h^0 - h^1$ does not change. And the section of $\mathcal{E}_0$ stands alone: no small change of $c$ carries it along.
+Three things are remarkable. Both numbers jump up at the special point, not down. They jump at the same point by the same amount, so $\chi(\mathcal{E}_c) = h^0 - h^1$ does not change. And the section of $\mathcal{E}_0$ stands alone: no small change of $c$ carries it along.
 
 ## Points on a cubic
 
 The second family lives on one curve. Let $k$ be algebraically closed, $E \subset \mathbb{P}^2_k$ a smooth cubic and $O \in E$ a fixed point. For each point $P \in E$ we have the line bundle $\mathcal{O}_E(P - O)$. Its sections are the rational functions on $E$ that vanish at $O$ and have at most a simple pole at $P$. For $P = O$ these are the constants. For $P \neq O$ there is no such function except $0$: a function with exactly one simple pole gives an isomorphism $E \cong \mathbb{P}^1$ (@cor:cdiv-one-pole). But $h^1(\mathcal{O}_E) = 1$ (@prop:cpsp-hypersurface) and $h^1(\mathcal{O}_{\mathbb{P}^1}) = 0$. So
 $$ h^0(E, \mathcal{O}_E(P - O)) = \begin{cases} 1 & \text{if } P = O , \\ 0 & \text{if } P \neq O . \end{cases} $$ {#eq:cohb-elliptic}
+The two cases are in @fig:cohb-elliptic.
 
 ::: figure fig:cohb-elliptic {fig=g14-cohb-elliptic width=0.95}
 Left: a smooth cubic with the fixed point $O$ and a moving point $P$. Right: the number $h^0(\mathcal{O}_E(P - O))$ as a function of $P \in E$. It is $1$ at one point of the curve and $0$ at all others.
 :::
 
-The parameter $P$ runs through the curve $E$ itself, and again the number jumps at one point (@fig:cohb-elliptic). The Euler characteristic of $\mathcal{O}_E(P - O)$ is $0$ for each $P$. We see this from the sequences $0 \to \mathcal{O}_E(-O) \to \mathcal{O}_E \to \kappa(O) \to 0$ and $0 \to \mathcal{O}_E(-O) \to \mathcal{O}_E(P - O) \to \kappa(P) \to 0$. So $h^1$ jumps too, and in the same way.
+The parameter $P$ runs through the curve $E$ itself, and again the number jumps at one point. The Euler characteristic of $\mathcal{O}_E(P - O)$ is $0$ for each $P$. We see this from the sequences $0 \to \mathcal{O}_E(-O) \to \mathcal{O}_E \to \kappa(O) \to 0$ and $0 \to \mathcal{O}_E(-O) \to \mathcal{O}_E(P - O) \to \kappa(P) \to 0$. So $h^1$ jumps too, and in the same way.
 
 ## Questions
 

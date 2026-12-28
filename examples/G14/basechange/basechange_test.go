@@ -19,6 +19,21 @@ func TestLine(t *testing.T) {
 	}
 }
 
+// TestHankel is the family with two jumps in the section on semicontinuity.
+func TestHankel(t *testing.T) {
+	e := Extension{A: -3, B: 1, Class: [][]int{{0, 1}, {0, 1}, {0, 0, 1}}}
+	const p = 7
+	if h0, h1 := e.Generic(p); h0 != 0 || h1 != 0 {
+		t.Errorf("generic point: %d, %d", h0, h1)
+	}
+	for c, want := range []int{2, 1, 0, 0, 0, 0, 0} {
+		h0, h1 := e.Fibre(p, c)
+		if s0, s1 := split(p, e, c); h0 != want || h1 != want || s0 != want || s1 != want {
+			t.Errorf("t = %d: %d, %d, want %d twice", c, h0, h1, want)
+		}
+	}
+}
+
 // TestSemicontinuity compares the fibres with the splitting type, and with the generic point, for random families.
 func TestSemicontinuity(t *testing.T) {
 	const p = 11

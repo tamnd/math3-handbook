@@ -152,6 +152,25 @@ Let $P = (x_P, y_P) \neq O$ and $n \geq 1$. The function $x - x_P$ has the divis
 The space $H^0(E, \mathcal{O}_E(nO))$ has the basis of the $x^i$ with $2i \leq n$ and the $x^iy$ with $2i + 3 \leq n$. The program expands these functions in a power series at $-P$. The first $n$ coefficients must be $0$. So $h^0$ is the size of the basis minus the rank of a matrix over $\mathbb{F}_p$.
 
 ```go file=examples/G14/basechange/cubic.go region=torsion
+// Sections returns h^0 of O(nP - nO) for n > 0. For P != O these are the functions in H^0(O(nO)) that vanish to order n
+// at -P, and H^0(O(nO)) has the basis x^i with 2i <= n and x^i y with 2i + 3 <= n.
+func (e Cubic) Sections(n int, q Point) int {
+    if q.Infinity {
+        return 1
+    }
+    x, y := e.expand(n, Point{X: q.X, Y: mod(e.P, -q.Y)})
+    var rows [][]int
+    power := make([]int, n) // the expansion of x^i
+    power[0] = 1
+    for i := 0; 2*i <= n; i++ {
+        rows = append(rows, power)
+        if 2*i+3 <= n {
+            rows = append(rows, multiply(e.P, power, y))
+        }
+        power = multiply(e.P, power, x)
+    }
+    return len(rows) - cech.Rank(e.P, rows)
+}
 ```
 
 The curve has $8$ points over $\mathbb{F}_7$: the point $O$, the points $(0, 0)$, $(1, 0)$, $(6, 0)$, and four points with $x = 4, 5$. The program finds these numbers of points $P$ with $h^0(\mathcal{O}_E(nP - nO)) = 1$. For all other points $h^0 = 0$.

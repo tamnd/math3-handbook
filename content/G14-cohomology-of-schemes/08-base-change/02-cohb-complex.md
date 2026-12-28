@@ -12,7 +12,7 @@ Choose a cover $\mathfrak{U}$ of $X$ by $n + 1$ affine open sets $U_0, \dots, U_
 
 The inverse images of the sets $U_i$ in $X_B$ form an affine cover $\mathfrak{U}_B$ of $X_B$. On an affine set $U = U_{i_0 \dots i_p}$ the sections of $\mathcal{F}_B$ are $\mathcal{F}(U) \otimes_A B$ (@prop:qcoh-tilde-rules). So the Čech complex of $\mathcal{F}_B$ is $C^\bullet \otimes_A B$. The scheme $X_B$ is separated over $\operatorname{Spec} B$, and @thm:cech-compare gives
 $$ H^i(X_B, \mathcal{F}_B) \cong H^i(C^\bullet \otimes_A B) \quad\text{for all } i \text{ and all } A \to B . $$ {#eq:cohb-cech}
-The ring $B$ need not be Noetherian here. For $B = \kappa(y)$ this is the cohomology of the fibre. So one complex over $A$ knows the cohomology of all fibres. But its terms are huge: for $X = \mathbb{P}^1_A$ and $\mathcal{F} = \mathcal{O}_X$ already $C^0 = A[t] \oplus A[t^{-1}]$. The cohomology of $C^\bullet$ itself is small, since $H^i(X, \mathcal{F})$ is a finitely generated $A$-module by @thm:sfin-proper. We want a complex with small terms.
+The ring $B$ need not be Noetherian here. For $B = \kappa(y)$ this is the cohomology of the fibre. So one complex over $A$ knows the cohomology of all fibres. But its terms are huge: for $X = \mathbb{P}^1_A$ and $\mathcal{F} = \mathcal{O}_X$ already $C^0 = A[t] \oplus A[t^{-1}]$. The cohomology of $C^\bullet$ itself is small, since $H^i(X, \mathcal{F})$ is a finitely generated $A$-module by @thm:sfin-proper. We want a complex with small terms, as in @fig:cohb-complex.
 
 ::: figure fig:cohb-complex {fig=g14-cohb-complex width=0.95}
 The Čech complex of a family and a small complex with the same cohomology. The map $g$ gives isomorphisms in cohomology, and it does so after each base change $A \to B$.
