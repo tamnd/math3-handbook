@@ -116,6 +116,8 @@ By the inequality of Cauchy and Schwarz $(3a - 1)^2 \leq 6(a^2 + 1)$, so $3a^2 -
 For $a = 0$ one $b_i$ is $\pm 1$, the others are $0$, and the sum is $-1$: these are the classes $E_i$. For $a = 1$ both sums are $2$, and for $a = 2$ both are $5$. If $\sum b_i^2 = \sum b_i$ for integers $b_i$, then all $b_i$ are $0$ or $1$, since $b^2 > b$ for the other integers. So two of the $b_i$ are $1$ for $a = 1$, and five of them for $a = 2$.
 :::
 
+The program in `examples/G14/surfaces` finds the same $27$ classes by a search, and with $r = 1, 2, 3, 4, 5$ points $1, 3, 6, 10, 16$ classes.
+
 Let no three of the points be on a line and not all six on a conic. Then $X_6$ is a smooth cubic surface (@thm:cubs-six-points), and its $27$ lines are these classes. They are the curves $E_i$, the strict transforms of the lines $P_iP_j$ and the strict transforms of the conics through five of the points (@fig:rrsf-six-points). The square of a line through two of the points is $1 - 2 = -1$, and that of a conic through five is $4 - 5 = -1$. This is the answer to Section 7.1.
 
 ::: figure fig:rrsf-six-points {fig=g14-rrsf-six-points width=0.95}
