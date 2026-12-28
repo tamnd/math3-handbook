@@ -44,7 +44,7 @@ Let $L$ be a closed orientable Lagrangian submanifold of $\mathbb{R}^{2n}$, wher
 :::
 
 ::: proof
-Let $v \in \mathbb{R}^{2n}$ be a vector that is longer than the diameter of $L$. The translations $f_s(x) = x + sv$ are a push-off, and $f_1(L) \cap L$ is empty. So the sum in @eq:lagr-self-intersection has no terms, and $L \cdot L = 0$. By the theorem $\chi(L) = 0$. A closed connected orientable surface has $\chi = 2 - 2g$, and the genus $g$ determines it (@cor:cw-distinct-surfaces). So $g = 1$. The torus $T(1, 1)$ is an example.
+Let $v \in \mathbb{R}^{2n}$ be a vector that is longer than the diameter of $L$. The translations $f_s(x) = x + sv$ are a push-off, and $f_1(L) \cap L$ is empty. So the sum in @eq:lagr-self-intersection has no terms, and $L \cdot L = 0$. So $\chi(L) = 0$ by the theorem, which rests on two facts that we only stated. A closed connected orientable surface has $\chi = 2 - 2g$, and the genus $g$ determines it (@cor:cw-distinct-surfaces). So $g = 1$. The torus $T(1, 1)$ is an example.
 :::
 
 A surface of genus $2$ certainly embeds in $\mathbb{R}^4$, because it embeds in $\mathbb{R}^3$. The symplectic form excludes it. By @thm:darb-darboux and @exr:lagr-torus-everywhere, tori occur in all symplectic manifolds of dimension $4$.

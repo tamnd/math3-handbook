@@ -45,7 +45,7 @@ For a convex body $K \subset \mathbb{R}^n$ that is symmetric about $0$, the pola
 
 On 22 September 2026 OpenAI posted a preprint which claims that $w_G(\operatorname{int} K \times \operatorname{int} K^\circ) = 4$ for each such $K$ with $n \ge 2$ [@openai2026cd]. By the volume bound this would prove Mahler's conjecture for symmetric bodies. A preprint of Tang and Zhang of 11 December 2026 combines this claim with a known bound for $c_Z$. It concludes that all capacities agree on Lagrangian products of convex bodies that are symmetric about $0$ [@tangzhang2026]. When this chapter was written, neither preprint was refereed, and no result of this book rests on them.
 
-Two questions remain. Does @eq:hofr-viterbo hold for convex domains that are symmetric about $0$? And how large can a capacity of a convex domain of volume $1$ in $\mathbb{R}^{2n}$ be? The largest known value of the quotient $c(K)^n/(n!\operatorname{vol} K)$ is $((3 + \sqrt5)/5)^{\lfloor n/2 \rfloor}$, from a construction with copies of $K \times T$ [@haimkislevostrover2026].
+In December 2026 two questions remain. Does @eq:hofr-viterbo hold for convex domains that are symmetric about $0$? And how large can a capacity of a convex domain of volume $1$ in $\mathbb{R}^{2n}$ be? The largest known value of the quotient $c(K)^n/(n!\operatorname{vol} K)$ is $((3 + \sqrt5)/5)^{\lfloor n/2 \rfloor}$, from a construction with copies of $K \times T$ [@haimkislevostrover2026].
 
 ::: check chk:hofr-viterbo
 1. Check @eq:hofr-viterbo with equality for $c = w_G$ and $K = \overline{B^{2n}(r)}$.

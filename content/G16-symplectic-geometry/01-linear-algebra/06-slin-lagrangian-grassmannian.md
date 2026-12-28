@@ -23,7 +23,7 @@ For $u \in U(n)$ we have $\Pi_{uL} = u\,\Pi_L\,u^{-1}$. So the set is the orbit 
 
 If $L \cap i\mathbb{R}^n = 0$, then $L$ projects isomorphically to $\mathbb{R}^n$, and $L = L_A$ with a symmetric $A$. Let $\Pi_{11}$ be the upper left block of $\Pi_L$, and $\Pi_{21}$ the lower left one. For $L = L_A$ they are $(1 + A^2)^{-1}$ and $A(1 + A^2)^{-1}$. So $A = \Pi_{21}\Pi_{11}^{-1}$, and $A \mapsto \Pi_{L_A}$ is smooth with a smooth inverse.
 
-The image is the set of all $\Pi_L$ for which $\Pi_{11}$ is invertible, an open subset. Indeed, let $\Pi_{11}x = 0$ with $x \ne 0$. Then $|\Pi_L(x, 0)|^2 = \langle \Pi_L(x, 0), (x, 0) \rangle = 0$, so $(x, 0)$ is orthogonal to $L$ and lies in $J_0L$. Then $(0, x) = J_0(x, 0)$ lies in $L$, and $L \cap i\mathbb{R}^n \ne 0$. So the set of all $\Pi_L$ is an embedded submanifold near $\Pi_{\mathbb{R}^n}$, with the dimension of the space of the symmetric $n \times n$ matrices. The maps $\Pi \mapsto u\,\Pi\,u^{-1}$ carry this to every other point. Now @thm:lgp-homogeneous identifies the orbit with $U(n)/O(n)$.
+The image is the set of all $\Pi_L$ for which $\Pi_{11}$ is invertible, an open subset. Indeed, let $\Pi_{11}x = 0$ with $x \ne 0$. Then $|\Pi_L(x, 0)|^2 = \langle \Pi_L(x, 0), (x, 0) \rangle = 0$, so $(x, 0)$ is orthogonal to $L$ and lies in $J_0L$. Then $(0, x) = J_0(x, 0)$ lies in $L$, and $L \cap i\mathbb{R}^n \ne 0$. So the set of all $\Pi_L$ is an embedded submanifold near $\Pi_{\mathbb{R}^n}$, with the dimension of the space of the symmetric $n \times n$ matrices. The maps $\Pi \mapsto u\,\Pi\,u^{-1}$ carry this to every other point. Now @thm:lgp-homogeneous identifies the orbit with $U(n)/O(n)$; G4 only sketches the proof of that theorem.
 :::
 
 ## The square of the determinant

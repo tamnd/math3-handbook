@@ -1,0 +1,5 @@
+# The labels of figs/G16/g16-genf-quadratic.py in Vietnamese.
+'(a)~the form $Q$': '(a)~dạng $Q$'
+'(b)~the function $Q + g$': '(b)~hàm $Q + g$'
+alt:
+  g16-genf-quadratic: "Hai hình vuông với các đường mức màu xám. (a) Các đường mức là các đường hypebol trơn mở về bên trái, về bên phải, lên trên và xuống dưới. Các miền ở trên cùng và ở dưới cùng được tô màu xanh lam và có biên dày màu xanh lam. (b) Các đường mức gợn sóng, và có thêm một đường đóng nhỏ chạy quanh tâm. Vẫn có một miền được tô màu ở trên cùng và một miền ở dưới cùng, bây giờ với biên gợn sóng."

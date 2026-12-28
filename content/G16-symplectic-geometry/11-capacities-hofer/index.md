@@ -18,7 +18,7 @@ Three questions guide us. Which sizes do all symplectic maps keep, and how diffe
 
 @sec:hofr-rigidity proves the theorem of Eliashberg and Gromov: a diffeomorphism that is a uniform limit of symplectic diffeomorphisms is symplectic. @sec:hofr-norm defines the length of a Hamiltonian path and the norm of Hofer. @sec:hofr-energy proves that it moves no ball cheaply, and so it is a norm. This is the longest proof of the chapter.
 
-@sec:hofr-staircase computes the smallest ball that holds a given ellipsoid of $\mathbb{R}^4$, where the answer is an infinite staircase. @sec:hofr-viterbo states the conjecture of Viterbo on convex bodies and its counterexample.
+@sec:hofr-staircase states which ball is the smallest that holds a given ellipsoid of $\mathbb{R}^4$. The answer is an infinite staircase, and the section computes its first steps. @sec:hofr-viterbo states the conjecture of Viterbo on convex bodies and its counterexample.
 
 If you want only the main line, read @sec:hofr-capacities, @sec:hofr-hofer-zehnder, @sec:hofr-rigidity, @sec:hofr-norm and @sec:hofr-energy. The last two sections use no proofs of the others, only the definitions.
 
