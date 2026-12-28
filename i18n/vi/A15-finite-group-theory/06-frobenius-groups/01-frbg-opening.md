@@ -1,7 +1,7 @@
 ---
 title: "Chín điểm được di chuyển theo hai cách"
 source: content/A15-finite-group-theory/06-frobenius-groups/01-frbg-opening.md
-source_hash: "5b7b084c"
+source_hash: "2389485b"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Chín điểm của @fig:frbg-opening là các phần tử của trường $\mat
 Nhóm thứ nhất rất quen thuộc. Nó gồm mọi ánh xạ $x \mapsto ax + b$ với $a \ne 0$. Trong nhóm thứ hai, dạng của ánh xạ phụ thuộc vào $a$.
 
 $$
-G_1 = \{x \mapsto ax + b : a, b \in \mathbb{F}_9, \ a \ne 0\}, \qquad G_2 = \{x \mapsto ax + b : a \text{ là bình phương}\} \cup \{x \mapsto ax^3 + b : a \text{ không là bình phương}\} .
+\begin{aligned} G_1 &= \{x \mapsto ax + b : a, b \in \mathbb{F}_9, \ a \ne 0\}, \\ G_2 &= \{x \mapsto ax + b : a \text{ là bình phương}\} \cup \{x \mapsto ax^3 + b : a \text{ không là bình phương}\} . \end{aligned}
 $$ {#eq:frbg-two-groups}
 
 Trong $G_2$, số $a$ cũng khác 0. Phép lập phương là một tự đẳng cấu của trường, vì $(x + y)^3 = x^3 + y^3$ trong đặc số 3. Ngoài ra $x^9 = x$ với mọi $x$.

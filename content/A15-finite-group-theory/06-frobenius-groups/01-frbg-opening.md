@@ -9,7 +9,7 @@ The nine points of @fig:frbg-opening are the elements of the field $\mathbb{F}_9
 The first group is well known. It consists of all maps $x \mapsto ax + b$ with $a \ne 0$. In the second group the form of the map depends on $a$.
 
 $$
-G_1 = \{x \mapsto ax + b : a, b \in \mathbb{F}_9, \ a \ne 0\}, \qquad G_2 = \{x \mapsto ax + b : a \text{ a square}\} \cup \{x \mapsto ax^3 + b : a \text{ not a square}\} .
+\begin{aligned} G_1 &= \{x \mapsto ax + b : a, b \in \mathbb{F}_9, \ a \ne 0\}, \\ G_2 &= \{x \mapsto ax + b : a \text{ a square}\} \cup \{x \mapsto ax^3 + b : a \text{ not a square}\} . \end{aligned}
 $$ {#eq:frbg-two-groups}
 
 In $G_2$ the number $a$ is not 0 either. The cube is an automorphism of the field, because $(x + y)^3 = x^3 + y^3$ in characteristic 3. Also $x^9 = x$ for all $x$.
