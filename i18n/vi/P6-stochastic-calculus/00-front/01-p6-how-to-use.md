@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P6-stochastic-calculus/00-front/01-p6-how-to-use.md
-source_hash: "638bdd69"
+source_hash: "62bc2e10"
 translator: agent
 reviewed_by: ""
 ---
