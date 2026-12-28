@@ -1074,6 +1074,9 @@ symbols:
         concept: rate-distortion-function
       - scope: C7/06-matching-polytope
         meaning: 'the points x >= 0 with at least 1 on each T-cut of a graph, as R(G, T)'
+      - scope: A15/07-fitting-subgroups
+        meaning: 'the solvable radical of a finite group G, its largest solvable normal subgroup, as R(G)'
+        concept: solvable-radical
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -3737,6 +3740,9 @@ symbols:
       - scope: F8/13-o-minimality
         meaning: 'the Euler characteristic of the definable set X, as E(X)'
         concept: euler-characteristic-of-definable-set
+      - scope: A15/07-fitting-subgroups
+        meaning: 'the layer of a finite group G, the product of its components, as E(G)'
+        concept: layer-of-group
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -7863,6 +7869,9 @@ symbols:
         meaning: 'the line transform of a radial function, its integral over a line at the distance p from 0, as F(p)'
       - scope: N23/07-hypergeometric-functions
         meaning: 'the hypergeometric function and its continuation to the plane without [1, \infty), as F(a, b; c; z); also this function with one changed parameter, as F(a + 1) for F(a + 1, b; c; z)'
+      - scope: A15/07-fitting-subgroups
+        meaning: 'the Fitting subgroup of a finite group G, its largest nilpotent normal subgroup, as F(G)'
+        concept: fitting-subgroup
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -21150,6 +21159,25 @@ symbols:
   - latex: 'N_\varphi'
     meaning: 'the largest subgroup of P to which a map \varphi in a fusion system can extend'
     concept: fusion-system
+    volume: A15
+  # A15 Finite Group Theory, Chapter 7
+  - latex: 'O_p(.)'
+    meaning: 'the p-core of a finite group G, its largest normal p-subgroup, as O_p(G)'
+    concept: p-core
+    volume: A15
+  - latex: 'O_{p''}(.)'
+    meaning: 'the largest normal subgroup of a finite group G with an order prime to p, as O_{p''}(G)'
+    volume: A15
+  - latex: 'O_{p'', p}(.)'
+    meaning: 'the preimage in G of the p-core of G/O_{p''}(G), as O_{p'', p}(G)'
+    volume: A15
+  - latex: 'F^*(.)'
+    meaning: 'the generalized Fitting subgroup of a finite group G, the product of its layer and its Fitting subgroup, as F^*(G)'
+    concept: generalized-fitting-subgroup
+    volume: A15
+  - latex: '\operatorname{Out}(.)'
+    meaning: 'the outer automorphism group of a group T, the quotient of Aut(T) by Inn(T), as \operatorname{Out}(T)'
+    concept: outer-automorphism-group
     volume: A15
   # N15 Several Complex Variables, Chapter 12
   - latex: '\Omega'''

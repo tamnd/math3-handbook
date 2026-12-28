@@ -1,0 +1,9 @@
+title: "Các phương pháp số: rời rạc hóa Nyström và các phương pháp đa cực nhanh"
+budget: 54
+concepts: [nystrom-method, collectively-compact, product-integration, logarithmic-quadrature, graded-mesh, quadrature-by-expansion, multipole-expansion, local-expansion, fast-multipole-method, projection-method]
+figures: [n24-nyst-errors, n24-nyst-interpolant, n24-nyst-compact, n24-nyst-strip, n24-nyst-log, n24-nyst-near, n24-nyst-tree, n24-nyst-multipole, n24-nyst-cost]
+sources: [kress2014, atkinson1997, trefethen2014, greengardrokhlin1987, bornemann2010, nystrom1930, anselonepalmer1968, martensen1963, kussmaul1969, rokhlin1985, kress1990, kapurrokhlin1997, alpert1999, klockner2013, barnett2014, carrier1988, runge1901, saad1986, anselonemoore1964, hao2014, mathlib2026]
+source: content/N24-integral-equations/12-numerical-methods/chapter.yaml
+source_hash: "ad063372"
+translator: agent
+reviewed_by: ""
