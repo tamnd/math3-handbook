@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.25pt" height="192.85pt" viewBox="0 0 211.25 192.85">
 <!-- figure a15-onan-product from figs/A15/a15-onan-product.py, function cube; fig:onan-product -->
-<metadata id="m3-figure">{"name": "a15-onan-product", "source": "figs/A15/a15-onan-product.py", "function": "cube", "labels": ["fig:onan-product"], "sha256": "8f9ee3f3d55f970ed288181873bbbdc667ddbbeb3390287b45eb2f40ba8b0c20", "alt": "A cube of three times three times three dots with thin lines. A thick line goes from the dot (0, 0, 0) to the opposite dot (2, 2, 2) through the dot in the middle of the cube. Three arrows go from (2, 0, 0) to (0, 2, 0), from there to (0, 0, 2) and back to (2, 0, 0)."}</metadata>
+<metadata id="m3-figure">{"name": "a15-onan-product", "source": "figs/A15/a15-onan-product.py", "function": "cube", "labels": ["fig:onan-product"], "sha256": "8b5045676e3261d73053531cb4a0e6d3561db00f14a08c2da84be940b69f5d7c", "alt": "A cube of three times three times three dots with thin lines. A thick line goes from the dot (0, 0, 0) to the opposite dot (2, 2, 2) through the dot in the middle of the cube. Three arrows go from (2, 0, 0) to (0, 2, 0), from there to (0, 0, 2) and back to (2, 0, 0)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,17 +131,18 @@
 <use xlink:href="#glyph-0-1" x="70.755" y="9.54"/>
 <use xlink:href="#glyph-0-4" x="74.448" y="9.54"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 155.5 73.55 L 131.63 73.55 C 131.08 73.55 130.64 73.99 130.64 74.54 L 130.64 82.81 C 130.64 83.36 131.08 83.8 131.63 83.8 L 155.5 83.8 C 156.05 83.8 156.49 83.36 156.49 82.81 L 156.49 74.54 C 156.49 73.99 156.05 73.55 155.5 73.55 Z M 155.5 73.55 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="133.202" y="73.617"/>
-<use xlink:href="#glyph-0-1" x="136.029" y="73.617"/>
-<use xlink:href="#glyph-0-2" x="139.722" y="73.617"/>
+<use xlink:href="#glyph-0-0" x="132.129" y="80.835"/>
+<use xlink:href="#glyph-0-1" x="134.956" y="80.835"/>
+<use xlink:href="#glyph-0-2" x="138.649" y="80.835"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="142.788" y="73.617"/>
-<use xlink:href="#glyph-0-2" x="146.481" y="73.617"/>
+<use xlink:href="#glyph-0-1" x="141.714" y="80.835"/>
+<use xlink:href="#glyph-0-2" x="145.407" y="80.835"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="149.554" y="73.617"/>
-<use xlink:href="#glyph-0-4" x="153.247" y="73.617"/>
+<use xlink:href="#glyph-0-1" x="148.481" y="80.835"/>
+<use xlink:href="#glyph-0-4" x="152.174" y="80.835"/>
 </g>
 </svg>
