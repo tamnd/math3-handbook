@@ -85,7 +85,7 @@ If $T$ is totally isotropic, then $T \cap V^\perp = 0$, because $V^\perp$ is ani
 Part 1 is the theorem for a bijective linear map $T \to T'$ and for the elements of $\mathrm{GL}(T)$. In part 2 the maps are $v \mapsto v'$ and $e \mapsto e', f \mapsto f'$. For part 3 let $T'$ be a totally isotropic subspace of the largest dimension, and let $T_1 \le T'$ with $\dim T_1 = \dim T$. If $g(T_1) = T$, then $T \le g(T')$. For part 4 extend an isometry $U_1 \to U_2$ to $g \in G$. Then $g(U_1^\perp) = U_2^\perp$.
 :::
 
-Part 4 is the [[witt-cancellation-theorem]] in our situation. The case of a general field belongs to T5.
+Part 4 says that isometric summands can be cancelled. T5 has this theorem of Witt for quadratic forms over a general field.
 
 The isotropic points are the first object on which the groups act. A *point* of $V$ is a subspace of dimension 1, as in Chapter 8, and it is isotropic if its vectors are.
 

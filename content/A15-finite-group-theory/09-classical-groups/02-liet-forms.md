@@ -43,7 +43,7 @@ For 3, let $\delta = B(f, e)$, which is $-1$ in case 1 and 1 otherwise. For $w \
 For 4, the space $T \cap V^\perp$ is 0, since the form is nondegenerate. So the linear forms $B(e_i, \cdot)$ are linearly independent on $V$: if $\sum_i \bar a_iB(e_i, \cdot) = 0$, then $\sum_i a_ie_i \in V^\perp$. Hence there is a $w$ with $B(e_1, w) = 1$ and $B(e_i, w) = 0$ for $i > 1$. As in part 2 we add a multiple of $e_1$ to $w$ and get an isotropic $f_1$ with the same values $B(e_i, f_1)$. The vectors $e_2, \dots, e_k$ lie in $\{e_1, f_1\}^\perp$. By part 3 we can go on in this space.
 :::
 
-The largest dimension of a totally isotropic subspace is called the *Witt index* of the space. By part 4 it is at most $n/2$. The [[witt-index]] of a quadratic form over any field is studied in T5.
+The largest dimension of a totally isotropic subspace is called the *Witt index* of the space. By part 4 it is at most $n/2$. T5 studies this number for quadratic forms over any field.
 
 For alternating forms the classification is @thm:form-symplectic-basis: a nondegenerate alternating form lives on a space of even dimension $n = 2m$, and there is a basis of $m$ pairwise orthogonal hyperbolic pairs. So for each $m$ there is one form up to isometry, and its Witt index is $m$. We call such a basis a [[symplectic-basis]], as in A2.
 
