@@ -594,7 +594,7 @@ level: graduate
 prereqs: [N6]
 pages: 450
 msc: [52A, 52B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Of all bodies with a given volume, the ball has the least surface area. This volume proves that, and much more, from one idea: the sum of convex bodies. You will see volume behave like a polynomial whose coefficients obey inequalities.

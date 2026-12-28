@@ -22,6 +22,9 @@ and the right side tends to $0$ as $m \to \infty$, since the series of variances
 For the second part, $\mathbb{E}[(S_n - S_m)^2] = \sum_{m < k \le n} \operatorname{Var}(X_k)$ for $m < n$. So $(S_n)$ is a Cauchy sequence in $L^2$, and it has a limit in $L^2$. By Chebyshev's inequality, convergence in $L^2$ gives convergence in probability. So a subsequence converges almost surely to this limit (@prop:pexp-subsequence), and the limit is $S$. Then $\mathbb{E}[S] = \lim \mathbb{E}[S_n] = 0$ and $\operatorname{Var}(S) = \lim \operatorname{Var}(S_n) = \sum_n \operatorname{Var}(X_n)$.
 :::
 
+::: lean thm:slaw-variance-series
+:::
+
 The theorem answers the first question of the chapter: the harmonic series with signs converges almost surely, since $\sum_k 1/k^2 < \infty$. Its sum has the variance $\pi^2/6$, as in @ex:slaw-harmonic-law. If the terms do not have the mean $0$, the theorem applies to $X_n - \mathbb{E}[X_n]$. So $\sum_n X_n$ converges almost surely when $\sum_n \mathbb{E}[X_n]$ converges and $\sum_n \operatorname{Var}(X_n) < \infty$.
 
 ::: example ex:slaw-uniform-terms (Uniform terms)
@@ -44,13 +47,16 @@ $$ \frac12 \le \mathbb{P}\Big( \max_{k \le n} |S_k| \le \lambda \Big) \le \frac{
 The right side tends to $0$ when $\sum_k a_k^2 = \infty$. This is a contradiction, so $\mathbb{P}(C) = 0$.
 :::
 
+::: lean prop:slaw-rademacher
+:::
+
 ::: example ex:slaw-power-signs (The series of the terms $\pm n^{-a}$)
 By @prop:slaw-rademacher, $\sum_n \varepsilon_n n^{-a}$ converges almost surely for $a > \frac12$ and diverges almost surely for $a \le \frac12$. The program computes the sum of the variances $\sum_{n \le N} n^{-2a}$ up to $N = 10^6$: it is $74.8071$ for $a = 0.4$, $5.2761$ for $a = 0.6$ and $1.6449$ for $a = 1$. For $a = 0.4$ it grows like $N^{0.2}/0.2$. For $a = 0.6$ it tends to $\zeta(1.2) = 5.5916$, but slowly: the rest after $N$ is about $N^{-0.2}/0.2 = 0.32$.
 
 At $a = \frac12$ the variance grows like $\log N$, and @fig:slaw-opening shows the spread of the paths growing like $\sqrt{\log N}$. A simulation up to $10^6$ terms cannot tell $a = 0.5$ from $a = 0.6$ with certainty, but the theorem can.
 :::
 
-::: algorithm alg:slaw-random-series (Paths and tails of a random series)
+::: algorithm alg:slaw-random-series (Paths and tails of a random series) {lean="none: checked by the Go tests"}
 The first part follows one path of $\sum_k \varepsilon_k a_k$ and records the partial sums at the given places. The second part estimates $\mathbb{P}(\max_{m < k \le n} |S_k - S_m| \ge \lambda)$ over many paths, and returns it with the bound $\sum_{m < k \le n} a_k^2 / \lambda^2$ of @thm:slaw-maximal. The table of @ex:slaw-tail-harmonic comes from this part.
 
 ```go file=examples/P3/series/series.go region=paths

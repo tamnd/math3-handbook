@@ -1,7 +1,7 @@
 ---
 title: Các bổ đề của Borel và Cantelli
 source: content/P3-probability-theory/03-independence-zero-one/04-indep-borel-cantelli.md
-source_hash: "1662dc17"
+source_hash: "2404f155"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $$ \operatorname{Var}(N_n) = \sum_{k \le n} \mathbb{P}(A_k) \big(1 - \mathbb{P}(
 Do đó $\operatorname{Var}(N_n) / m_n^2 \le 1 / m_n \to 0$, và phần 1 áp dụng được.
 :::
 
+::: lean thm:indep-borel-cantelli-pairwise
+:::
+
 Phần 1 không cần tính độc lập nào; nó chỉ cần số đếm $N_n$ ở gần kỳ vọng của nó. Trong @ex:indep-run-events, chương trình tính phương sai chính xác của số đếm với $c = 0.8$. Tỉ số $\operatorname{Var}(N_n) / m_n^2$ bằng $0.228$ tại $n = 10^3$, $0.141$ tại $n = 10^4$ và $0.087$ tại $n = 10^5$, và nó giảm về $0$. Mệnh đề sau đây chứng minh điều này.
 
 ::: proposition prop:indep-runs-io (Các chuỗi liên tiếp có độ dài $c \log_2 n$)
@@ -70,6 +73,9 @@ Với $c > 1$, $\sum_n \mathbb{P}(A_n) \le \sum_n n^{-c} < \infty$, và @thm:bor
 Cho $c < 1$. Biến cố $A_k$ phụ thuộc vào các lần tung trong cửa sổ $[k, k + r_k - 1]$. Với $j, k \le n$, các độ dài không vượt quá $r_n$, nên hai cửa sổ có $|j - k| \ge r_n$ thì rời nhau. Khi đó $A_j$ và $A_k$ độc lập theo @thm:indep-grouping, và $\operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) = 0$. Với các cặp còn lại, $\operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) \le \mathbb{P}(A_j \cap A_k) \le \mathbb{P}(A_k)$. Với mỗi $k$ có không quá $2 r_n - 1$ chỉ số $j$ với $|j - k| < r_n$, nên
 $$ \operatorname{Var}(N_n) = \sum_{j, k \le n} \operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) \le (2 r_n - 1) \, m_n . $$
 Kỳ vọng tăng như một lũy thừa của $n$: $m_n \ge \frac12 \sum_{k=2}^{n} k^{-c} \ge \frac12 \int_2^{n} t^{-c} \, dt$, và với $n$ lớn, đại lượng này không nhỏ hơn một hằng số nhân với $n^{1-c}$. Ngoài ra $r_n \le c \log_2 n + 1$. Do đó $\operatorname{Var}(N_n) / m_n^2 \le (2 r_n - 1) / m_n \to 0$, và phần 1 của @thm:indep-borel-cantelli-pairwise áp dụng được.
+:::
+
+::: lean prop:indep-runs-io
 :::
 
 ## Chuỗi liên tiếp dài nhất
@@ -92,7 +98,10 @@ Ta có $2^{-\ell} \ge n^{-(1 - \varepsilon)} / 2$ và $\lfloor n/\ell \rfloor \g
 Lấy $\varepsilon = 1/j$ với $j = 2, 3, \ldots$; giao đếm được của các biến cố có xác suất $1$ có xác suất $1$.
 :::
 
-::: algorithm alg:indep-longest-run (Chuỗi mặt ngửa liên tiếp dài nhất)
+::: lean prop:indep-longest-run
+:::
+
+::: algorithm alg:indep-longest-run (Chuỗi mặt ngửa liên tiếp dài nhất) {lean="none: được các phép thử Go kiểm tra"}
 Đầu vào: các lần tung $x_1, \ldots, x_n$, mỗi lần là mặt ngửa hoặc mặt sấp.
 
 1. Đặt $\mathit{best} = 0$ và $\mathit{cur} = 0$.

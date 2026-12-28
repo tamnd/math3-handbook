@@ -23,9 +23,12 @@ The quantile transform of the mixed law of Section 1.5. (a) Four levels $u$ go a
 2. Let $\mu_1, \mu_2, \ldots$ be laws on $\mathbb{R}$. On the space $[0, 1)$ with the Borel sets and Lebesgue measure, there are independent random variables $X_1, X_2, \ldots$ such that $X_n$ has the law $\mu_n$ for each $n$.
 :::
 
+::: lean prop:pspace-quantile-sample
+:::
+
 The first part is P1, @thm:quantile-transform, and N6 proves it again as @prop:omeas-quantile. The function $F^{-1}$ is nondecreasing, so it is Borel. By the switching rule, $\mathbb{P}(F^{-1}(U) \le x) = \mathbb{P}(U \le F(x)) = F(x)$. The second part needs a new idea, and we prove it after the algorithm.
 
-::: algorithm alg:pspace-quantile (Sample a law by the quantile transform)
+::: algorithm alg:pspace-quantile (Sample a law by the quantile transform) {lean="none: checked by the Go tests"}
 1. Draw $u$ uniform in $(0, 1)$. If the generator gives $u = 0$, draw again.
 2. If the law is a table of values $x_1 < \cdots < x_m$ with the cumulative sums $c_1 \le \cdots \le c_m = 1$, output $x_i$ for the least $i$ with $c_i \ge u$.
 3. If the law is given by a formula for $F$, take $a < b$ with $F(a) < u \le F(b)$. While $b - a$ is more than the tolerance, let $c$ be the midpoint of $[a, b]$. If $F(c) \ge u$, put $b = c$, else put $a = c$.

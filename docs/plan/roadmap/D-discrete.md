@@ -292,16 +292,16 @@ level: graduate
 prereqs: [D4]
 pages: 350
 msc: [06E, 68Q, 60C]
-status: planned
+status: writing
 ```
 
 **Why read it.** A Boolean function on n bits has a Fourier expansion, and its coefficients tell you how stable the function is to noise, which bits matter, and how hard the function is to compute or to learn. This volume teaches that analysis and its uses in voting theory, random graphs and complexity.
 
 **Milestone.** The majority is stablest theorem (Mossel, O'Donnell and Oleszkiewicz, 2010), proved by the invariance principle: among functions with small influences, majority is the most stable to noise.
 
-**Chapters.** 1 The Fourier expansion on the cube; 2 Linearity testing; 3 Influences and the Poincaré inequality; 4 Degree, sensitivity and Huang's theorem; 5 Noise stability and Arrow's theorem; 6 Spectral concentration and learning; 7 Hypercontractivity; 8 The Kahn-Kalai-Linial theorem; 9 Friedgut's junta theorem; 10 Sharp thresholds: Russo-Margulis and Friedgut-Kalai; 11 Gaussian space and the invariance principle; 12 Majority is stablest.
+**Chapters.** 1 The Fourier expansion on the cube; 2 Influences and the Poincaré inequality; 3 Degree, sensitivity and Huang's theorem; 4 Noise stability and Arrow's theorem; 5 Testing and learning; 6 Hypercontractivity; 7 The theorems of Kahn, Kalai and Linial and of Friedgut; 8 Sharp thresholds: Russo-Margulis and Friedgut-Kalai; 9 Gaussian space and the invariance principle; 10 Majority is stablest.
 
-**Recent research.** Huang (2019) proved the sensitivity conjecture with a two-page argument on signed adjacency matrices of the cube. Eldan and Gross (2022) proved Talagrand's conjecture on the sum of square roots of influences by stochastic analysis. The Kahn-Kalai conjecture was proved by Park and Pham (2022). Khot, Minzer and Safra (2018) used the analysis of functions on the Grassmann graph to prove the 2-to-2 games theorem. The Fourier entropy-influence conjecture and the Aaronson-Ambainis conjecture are open.
+**Recent research.** Huang (2019) proved the sensitivity conjecture with a two-page argument on signed adjacency matrices of the cube. Eldan and Gross (2022) proved Talagrand's conjecture on the sum of square roots of influences by stochastic analysis. The Kahn-Kalai conjecture was proved by Park and Pham (2022). Khot, Minzer and Safra (2018) used the analysis of functions on the Grassmann graph to prove the 2-to-2 games theorem. On 29 December 2026 the Fourier entropy-influence conjecture is open. For the Aaronson-Ambainis conjecture there is a claimed proof (Turturean, arXiv 2611.09773, 6 November 2026) that is not refereed.
 
 **Sources.** O'Donnell, Analysis of Boolean Functions (2014); Garban and Steif, Noise Sensitivity of Boolean Functions and Percolation (2014).
 
@@ -702,7 +702,7 @@ Additive combinatorics is covered from the combinatorial side by D8 and D21 (11B
 - **D4 Probabilistic Method.** The entropy chapter leaves: the home of entropy is P5, and D8 now lists P5 as a prerequisite for its entropy proof of the polynomial Freiman-Ruzsa theorem. Chernoff bounds leave too (their home is P1, chapter 10). D4 gains chapters on dependent random choice and on correlation inequalities.
 - **D7 Extremal Combinatorics.** The chapter on the 2023 Ramsey bound moves to the new research volume D17; D7 gains a chapter on flag algebras and now ends with the container theorem.
 - **D8 Additive Combinatorics.** The chapters on the Kelley-Meka bound and the Green-Tao theorem move to the new research volume D21; D8 now ends with the polynomial Freiman-Ruzsa theorem.
-- **D9 Boolean Functions.** Huang's sensitivity theorem moves to chapter 4, so that the volume ends with majority is stablest.
+- **D9 Boolean Functions.** Huang's sensitivity theorem is in chapter 3, so that the volume ends with majority is stablest.
 - **D10 Structural Graph Theory.** Graph limits leave it (their home is D7); twin-width and product structure enter chapter 10.
 - **New D11 Olympiad Combinatorics, undergraduate year 1, not `high`.** A `high` volume would come before D1 in the level order and so could not recall D1. It would then have to define again the pigeonhole principle, counting, graphs and recurrences, whose homes are D1 and F1 (D5 forbids this), or become their home, which would change the fixed prerequisites of D1 ([F1]). So D11 is a problem-solving volume after D1: its concepts at home are methods (invariants, monovariants, the extremal principle, colouring arguments) and the Sprague-Grundy theory of impartial games; counting, pigeonhole and graphs are recalled from D1. A strong school student reaches it through F1 and D1, which need only school mathematics; the reading paths should say so.
 - **C2 Algorithms moves to shelf D as D12, and C11 Computational Complexity moves to shelf D as D14.** The new roadmap README gives algorithms and complexity (MSC 68Q, 68R, 68W) to shelf D. D12 keeps the chapters of C2 except the chapters on approximation algorithms (their home is C7 and D25) and on randomized algorithms (home D15), starts above D1 (which has merge sort, Dijkstra, Kruskal and Prim), adds union-find and string algorithms, and ends with the Cook-Levin theorem; it is year 2 with prerequisite P1, as C2 was. D14 keeps the chapters of C11 in a new order that ends with the PCP theorem and hardness of approximation, and its prerequisite C2 becomes D12. The editor should mark C2 and C11 as redirects to D12 and D14 in the C shelf file, and change the edge C2 -> C7 and C2 -> C9 to D12 -> C7 and D12 -> C9.

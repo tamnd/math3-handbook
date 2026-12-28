@@ -1,7 +1,7 @@
 ---
 title: Ba mô hình của một đồng xu
 source: content/P3-probability-theory/01-measure-foundations/01-pspace-three-models.md
-source_hash: "281eac9c"
+source_hash: "493c9b13"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Sự khớp nhau trong @ex:pspace-first-head-even không phải là tình cờ. 
 
 ::: proof
 Theo @eq:pspace-dyadic, $D^{-1}(C(a_1, \ldots, a_n))$ là một khoảng, nên là một tập Borel. Các tập trụ sinh ra $\mathcal{F}_A$, nên $D$ đo được theo @prop:pspace-measurable-generator. Hàm tập $A \mapsto \lambda(D^{-1}(A))$ là một xác suất: nghịch ảnh bảo toàn phần bù và hợp rời nhau, và $\lambda$ cộng tính đếm được. Trên một tập trụ độ dài $n$, nó cho độ dài $2^{-n}$ của khoảng trong @eq:pspace-dyadic, tức là @eq:pspace-fair. Tính duy nhất là @thm:pspace-law-unique, vì các tập trụ cùng với $\emptyset$ tạo thành một π-hệ sinh ra $\mathcal{F}_A$.
+:::
+
+::: lean prop:pspace-three-models
 :::
 
 Vậy mô hình tích tồn tại, và mô hình chữ số nhị phân chính là mô hình tích được nhìn qua ánh xạ $D$. Theo ngôn ngữ của @sec:pspace-laws, dãy các chữ số là một phần tử ngẫu nhiên của $\{0, 1\}^{\mathbb{N}}$, và phân phối của nó là $\mathbb{P}_A$.

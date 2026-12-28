@@ -101,6 +101,9 @@ where the middle step uses that the event is the same function of $X \circ \pi_n
 4. Now $|\mathbb{P}(A) - \mathbb{P}(A_n)| \le \varepsilon_n$ and $|\mathbb{P}(A) - \mathbb{P}(A_n \cap A'_n)| \le \mathbb{P}(A \mathbin{\triangle} A_n) + \mathbb{P}(A \mathbin{\triangle} A'_n) = 2 \varepsilon_n$. Let $n \to \infty$ in step 3: $\mathbb{P}(A) = \mathbb{P}(A)^2$.
 :::
 
+::: lean thm:indep-hewitt-savage
+:::
+
 The law needs one law for all the terms. In step 2 the permutation must not change the law of the sequence. @exr:indep-hewitt-savage-iid gives independent terms with different laws and an exchangeable event of probability $\frac12$.
 
 ## The random walk
@@ -119,6 +122,9 @@ Part 1 and the first claim of part 2 are @thm:indep-hewitt-savage, with @prop:in
 For the second claim of part 2, write $S_n = X_1 + S'_n$ with $S'_n = X_2 + \cdots + X_n$. The sequence $(X_2, X_3, \ldots)$ has the same law as $(X_1, X_2, \ldots)$, so $\limsup_n S'_n = c$ almost surely as well. If $c$ is finite, then $c = \limsup_n S_n = X_1 + c$, and $X_1 = 0$ almost surely. So $c$ is not finite.
 
 For part 3, the walk $-S_n$ has steps with the same law, so $\limsup_n (-S_n) = -\liminf_n S_n$ has the same constant value $c$. If $c = -\infty$, then $\liminf_n S_n = +\infty$, which is larger than $\limsup_n S_n = -\infty$. That is impossible, so $c = +\infty$, and $\liminf_n S_n = -c = -\infty$.
+:::
+
+::: lean prop:indep-walk-return-01
 :::
 
 For the [[simple-random-walk]] with steps $\pm 1$, part 3 says that the walk goes above each level and below each level infinitely often. A walk with steps $\pm 1$ cannot jump over $0$, so it visits $0$ infinitely often, with probability $1$. This is the recurrence of the walk of P1, Chapter 12, with a proof that does not count paths. For $p = 0.6$, the strong law gives $S_n / n \to 0.2$, so $S_n \to \infty$ and the walk visits $0$ only finitely often.
