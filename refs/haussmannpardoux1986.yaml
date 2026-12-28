@@ -1,0 +1,12 @@
+key: haussmannpardoux1986
+type: article
+authors: [Ulrich G. Haussmann, Étienne Pardoux]
+title: Time reversal of diffusions
+journal: The Annals of Probability
+volume: 14
+number: 4
+year: 1986
+pages: 1188-1205
+doi: 10.1214/aop/1176992362
+open: true
+note: Proves that a diffusion run backward in time is a diffusion under integrability conditions on the density and its gradient, and gives the drift of the reversed process.
