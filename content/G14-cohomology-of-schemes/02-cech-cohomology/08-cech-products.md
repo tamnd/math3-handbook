@@ -55,7 +55,7 @@ $$ \bigoplus_{a+b=n} H^a(X, \mathcal{F}) \otimes_k H^b(Y, \mathcal{G}) \to H^n(X
 is an isomorphism.
 :::
 
-The products $U_i \times V_j$ of affine sets are an affine cover of $X \times_k Y$. But the Čech complex of this cover is not the tensor product of the two Čech complexes: in degree $1$ it has a term for two pairs $(i_0, j_0)$, $(i_1, j_1)$ where both indices change. The plan is to go through a double complex in which $I$ and $J$ have separate sequences, to compare it with the Čech complex of the product cover, and to use the Künneth theorem for complexes.
+The products $U_i \times V_j$ of affine sets are an affine cover of $X \times_k Y$. But the Čech complex of this cover is not the tensor product of the two Čech complexes: in degree $1$ it has a term for two pairs $(i_0, j_0)$, $(i_1, j_1)$ where both indices change. The plan is to take a double complex in which $I$ and $J$ have separate sequences. We compare it with the Čech complex of the product cover, and we use the Künneth theorem for complexes.
 
 ::: proof
 *The double complex.* Let $\mathfrak{U} = (U_i)_{i \in I}$ and $\mathfrak{V} = (V_j)_{j \in J}$ be finite affine covers of $X$ and $Y$. Put $Z = X \times_k Y$, and let $\mathfrak{W}$ be the cover of $Z$ by the sets $U_i \times V_j$. For a sheaf $\mathcal{H}$ of abelian groups on $Z$ let
