@@ -7267,6 +7267,77 @@ Terms that the plan homes, by chapter.
 | 12 | central path of a conic program; self-scaled barrier | đường trung tâm của quy hoạch nón; hàm chắn tự co giãn |
 | 12 | Nesterov-Todd direction; tropical central path | hướng Nesterov-Todd; đường trung tâm nhiệt đới |
 
+### 5.55 Boolean functions (D9)
+
+These words were decided from the plan (docs/plan/91_d9.md) and compared with the registry and with the Vietnamese pages of D4, D14, P3 and P8. They hold for the whole volume. The words of those volumes stay: hàm Boole (Boolean function), xác suất tới hạn (critical probability), ngưỡng kỳ vọng (expectation threshold), ngưỡng sắc (sharp threshold), ngưỡng thô (coarse threshold), tập trên with its form họ tăng (up-set), bất đẳng thức Harris (Harris's inequality), phép thử tính tuyến tính (linearity test), đa số (majority), hàm chẵn lẻ (parity function), chứng chỉ (certificate), nhiễu (noise), nửa không gian (halfspace), vectơ Gauss (Gaussian vector), phép ghép cặp (coupling) and giả thuyết trò chơi duy nhất (unique games conjecture).
+
+These words have no firm source and wait for a native reader (#2560): bent function, tribes function, dictator, junta, noise stability, noise sensitivity, pivotal coordinate, block sensitivity, spectral concentration, small-set expansion, level-k inequality, "majority is stablest" and invariance principle for polynomials.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| cube; Boolean cube; hypercube (the graph) | hình lập phương; hình lập phương Boole; đồ thị siêu lập phương, as in D3. Khối lập phương is the solid body |
+| bit; sign; "true"; "false" | bit; dấu; "đúng"; "sai" |
+| character (of the cube) | đặc trưng, as in N8 |
+| weight (at a degree); degree | trọng lượng; bậc. Trọng số is a weight of a voter or of a linear threshold function |
+| restriction (of a function on bits); random restriction | hạn chế; hạn chế ngẫu nhiên. Thu hẹp stays for the restriction of a map to a set |
+| majority; tribes; dictator; parity | hàm đa số; hàm bộ lạc; hàm độc tài; hàm chẵn lẻ |
+| recursive majority; address function | hàm đa số đệ quy; hàm địa chỉ |
+| influence; total influence; influence of a coordinate | độ ảnh hưởng; tổng độ ảnh hưởng; độ ảnh hưởng của một tọa độ. Hàm ảnh hưởng is the influence function of P7 |
+| pivotal; pivotal coordinate | then chốt; tọa độ then chốt |
+| sensitivity (of a Boolean function); sensitive bit; block | độ nhạy; bit nhạy; khối |
+| noise sensitivity; noise sensitive | độ nhạy với nhiễu; nhạy với nhiễu |
+| noise stability; noise stable | độ ổn định với nhiễu; ổn định với nhiễu |
+| ρ-correlated | tương quan với hệ số ρ |
+| query (to a table); example (for learning) | câu hỏi, as in D14; ví dụ |
+| test; to accept; to reject | phép thử; chấp nhận; bác bỏ. Kiểm định is a statistical test |
+| distance (between functions); ε-close; ε-far | khoảng cách; ε-gần; ε-xa |
+| concentrated up to degree d | tập trung đến bậc d |
+| hypothesis (of a learner) | giả thuyết của thuật toán học |
+| linear threshold function; halfspace | hàm ngưỡng tuyến tính; nửa không gian. Hàm ngưỡng alone is the threshold function of D4 |
+| candidate; vote; ranking; election | ứng viên; phiếu; thứ tự xếp hạng; cuộc bầu cử |
+| rational result; circle (of Condorcet) | kết quả hợp lý; vòng quẩn |
+| hypercontractive; hypercontractivity | siêu co; tính siêu co, as in D4 |
+| tail; level | đuôi; mức |
+| biased bit; p-biased | bit lệch; lệch p |
+| window (of a threshold) | cửa sổ |
+| transitive (function, up-set) | bắc cầu |
+| Gaussian space; Gaussian variable | không gian Gauss; biến Gauss |
+| replacement method | phương pháp thay thế, as in P3 |
+| plurality; the plurality question | đa số tương đối; câu hỏi về hàm đa số tương đối |
+| cut; maximum cut | lát cắt; lát cắt cực đại |
+| open (problem); stated | mở; chỉ phát biểu |
+
+Terms that the plan homes, by chapter.
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Boolean cube; character of the cube; Fourier expansion on the cube | hình lập phương Boole; đặc trưng của hình lập phương Boole; khai triển Fourier trên hình lập phương Boole |
+| 1 | Fourier weight; convolution on the cube; random restriction | trọng lượng Fourier; tích chập trên hình lập phương Boole; hạn chế ngẫu nhiên |
+| 1 | dictator function; bent function; uncertainty principle on the cube | hàm độc tài; hàm bent; nguyên lý bất định trên hình lập phương Boole |
+| 2 | influence of a coordinate; pivotal coordinate; total influence | độ ảnh hưởng của một tọa độ; tọa độ then chốt; tổng độ ảnh hưởng |
+| 2 | discrete derivative on the cube; Poincaré inequality on the cube | đạo hàm rời rạc trên hình lập phương Boole; bất đẳng thức Poincaré trên hình lập phương Boole |
+| 2 | edge isoperimetric inequality of the cube; tribes function | bất đẳng thức đẳng chu theo cạnh của hình lập phương Boole; hàm bộ lạc |
+| 3 | decision tree for a Boolean function; certificate complexity; sensitivity of a Boolean function | cây quyết định của hàm Boole; độ phức tạp chứng chỉ; độ nhạy của hàm Boole |
+| 3 | block sensitivity; Fourier degree; Huang's sensitivity theorem | độ nhạy theo khối; bậc Fourier; định lý độ nhạy của Huang |
+| 4 | ρ-correlated inputs; noise operator; noise stability; noise sensitivity | hai đầu vào tương quan với hệ số ρ; toán tử nhiễu; độ ổn định với nhiễu; độ nhạy với nhiễu |
+| 4 | Condorcet paradox; Arrow's theorem for three candidates; linear threshold function | nghịch lý Condorcet; định lý Arrow cho ba ứng viên; hàm ngưỡng tuyến tính |
+| 5 | BLR test; self-correction; dictator test | phép thử BLR; phép tự sửa; phép thử hàm độc tài |
+| 5 | spectral concentration; learning under the uniform distribution; low-degree algorithm | sự tập trung phổ; học dưới phân phối đều; thuật toán bậc thấp |
+| 5 | width of a DNF formula; Goldreich-Levin algorithm; Fourier 1-norm | độ rộng của công thức DNF; thuật toán Goldreich-Levin; 1-chuẩn Fourier |
+| 6 | Bonami lemma; hypercontractive inequality; two-point inequality | bổ đề Bonami; bất đẳng thức siêu co; bất đẳng thức hai điểm |
+| 6 | small-set expansion of the noisy cube; level-k inequality; Friedgut-Kalai-Naor theorem | tính nở của các tập nhỏ trên hình lập phương có nhiễu; bất đẳng thức mức k; định lý Friedgut-Kalai-Naor |
+| 7 | Kahn-Kalai-Linial theorem; Talagrand's influence inequality; transitive function | định lý Kahn-Kalai-Linial; bất đẳng thức Talagrand về độ ảnh hưởng; hàm bắc cầu |
+| 7 | Benjamini-Kalai-Schramm theorem; junta; Friedgut's junta theorem | định lý Benjamini-Kalai-Schramm; junta; định lý junta của Friedgut |
+| 8 | p-biased Fourier basis; Margulis-Russo formula | cơ sở Fourier lệch p; công thức Margulis-Russo |
+| 8 | Friedgut-Kalai theorem; coarse threshold | định lý Friedgut-Kalai; ngưỡng thô |
+| 9 | Gaussian space; Gaussian noise operator; Hermite expansion | không gian Gauss; toán tử nhiễu Gauss; khai triển Hermite |
+| 9 | Gaussian hypercontractivity; invariance principle for multilinear polynomials | tính siêu co Gauss; nguyên lý bất biến cho đa thức đa tuyến tính |
+| 9 | influence in a multilinear polynomial | độ ảnh hưởng trong một đa thức đa tuyến tính |
+| 10 | Gaussian noise stability of a halfspace; Borell's noise stability theorem | độ ổn định với nhiễu Gauss của một nửa không gian; định lý Borell về độ ổn định với nhiễu |
+| 10 | majority is stablest theorem; low-degree influence; dictator test for maximum cut | định lý "hàm đa số là ổn định nhất"; độ ảnh hưởng bậc thấp; phép thử hàm độc tài cho lát cắt cực đại |
+
 ### 5.56 Topos theory (F10)
 
 These words were decided from the plan (docs/plan/93_f10.md) and compared with the registry and with the Vietnamese pages of F6, F2, F9, G13 and G14. They hold for the whole volume. The words of F6 stay: vật (object), vật con (subobject), tiền bó (presheaf), bó (sheaf), thớ (stalk), bó hóa (sheafification), đơn cấu, toàn cấu, phép liên hợp, đối giới hạn lọc (filtered colimit) and phạm trù đóng Descartes. The words of F9 stay for forcing.
