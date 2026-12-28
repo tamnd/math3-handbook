@@ -76,6 +76,7 @@ Let $k$ be algebraically closed and $C$ a reduced curve over $k$ with the normal
 
 1. The dualizing sheaf $\omega^\circ_C$ is the sheaf of the rational forms $\omega$ on $\widetilde{C}$ such that at each point $P$ of the open set
 $$ \sum_{\pi(P') = P}\operatorname{Res}_{P'}(a\omega) = 0 \qquad \text{for all } a \in \mathcal{O}_{C, P} . $$ {#eq:rrcv-rosenlicht}
+
 2. At a node these are the forms with at most simple poles at $P_1$ and $P_2$ and with $\operatorname{Res}_{P_1}\omega + \operatorname{Res}_{P_2}\omega = 0$. The sheaf $\omega^\circ_C$ is invertible there. So a nodal curve is Gorenstein, and $\deg\omega^\circ_C = 2p_a - 2$.
 :::
 

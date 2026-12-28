@@ -11,12 +11,13 @@ In Section 6.1 the number $n$ was the order of the pole that we allowed. By @eq:
 ::: definition def:rrcv-degree (Degree) {lean="none: Mathlib has no Euler characteristic of a coherent sheaf"}
 Let $C$ be a curve over a field $k$.
 
-1. The **degree of an invertible sheaf on a curve** is the integer $\deg\mathcal{L} = \chi(\mathcal{L}) - \chi(\mathcal{O}_C)$, for an invertible sheaf $\mathcal{L}$ on $C$.
+1. The **degree of an invertible sheaf** $\mathcal{L}$ on $C$ is the integer $\deg\mathcal{L} = \chi(\mathcal{L}) - \chi(\mathcal{O}_C)$.
 2. The **degree of a vector bundle** $\mathcal{E}$ on $C$, a locally free sheaf of rank $r$, is $\deg\mathcal{E} = \chi(\mathcal{E}) - r\chi(\mathcal{O}_C)$.
 :::
 
 On $\mathbb{P}^1_k$ we get $\deg\mathcal{O}(m) = (m + 1) - 1 = m$ (@cor:cpsp-numbers). So the definition agrees with the one for $\mathbb{P}^1$ in @def:cpsp-splitting-type. For a plane curve $X$ of degree $d$ we have $\chi(\mathcal{O}_X(m)) = \binom{m+2}{2} - \binom{m+2-d}{2}$ as polynomials in $m$, by the sequence of its equation. So
-$$ \deg\mathcal{O}_X(1) = 2 - (2 - d) = d . $$ {#eq:rrcv-plane-degree} A field extension $K/k$ does not change the degree, because it does not change $\chi$ (@prop:sfin-euler). By definition
+$$ \deg\mathcal{O}_X(1) = 2 - (2 - d) = d . $$ {#eq:rrcv-plane-degree}
+A field extension $K/k$ does not change the degree, because it does not change $\chi$ (@prop:sfin-euler). By definition
 $$ \chi(\mathcal{E}) = \deg\mathcal{E} + r\chi(\mathcal{O}_C) . $$ {#eq:rrcv-euler}
 This is one half of the theorem of Riemann and Roch, and so far it has no content. The content lies in rules that compute the degree without cohomology.
 
@@ -31,6 +32,7 @@ Let $C$ be a curve over a field $k$, and let $\mathcal{E}$ and $\mathcal{E}'$ be
 
 1. For each coherent sheaf $\mathcal{G}$ on $C$
 $$ \chi(\mathcal{G} \otimes \mathcal{E}) = r\chi(\mathcal{G}) + \sum_{j=1}^s \ell(\mathcal{G}_{\eta_j})\deg(\mathcal{E}|_{C_j}) . $$ {#eq:rrcv-twist}
+
 2. We have $\deg\mathcal{E} = \sum_{j=1}^s m_j\deg(\mathcal{E}|_{C_j})$ with the multiplicities $m_j = \ell(\mathcal{O}_{C, \eta_j})$.
 3. We have $\deg(\mathcal{E}' \otimes \mathcal{E}) = r\deg\mathcal{E}' + r'\deg\mathcal{E}$. In particular $\deg : \operatorname{Pic} C \to \mathbb{Z}$ is a homomorphism of groups.
 4. The degree is additive: an exact sequence $0 \to \mathcal{E}_1 \to \mathcal{E}_2 \to \mathcal{E}_3 \to 0$ of locally free sheaves gives $\deg\mathcal{E}_2 = \deg\mathcal{E}_1 + \deg\mathcal{E}_3$.

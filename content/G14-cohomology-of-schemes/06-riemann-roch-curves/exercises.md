@@ -13,6 +13,7 @@ Let $E$ be the smooth curve $y^2 = x^3 - 2$ over $\mathbb{Q}$, with the point $O
 :::
 
 ::: exercise exr:rrcv-forms {level=1}
+
 1. Find $\chi(\Omega_C^{\otimes n})$ for all $n \in \mathbb{Z}$.
 2. Let $g \geq 2$. Find $h^0(\Omega_C^{\otimes n})$ for all $n \in \mathbb{Z}$.
 3. Let $C$ be a smooth plane quartic, and check part 2 for $n = 2, 3, 4$ by counting forms.
@@ -117,6 +118,7 @@ Let $f : \mathbb{P}^1_k \to \mathbb{P}^1_k$ be separable of degree $n \geq 2$ wi
 :::
 
 ::: exercise exr:rrcv-pencil {level=3}
+
 1. Let $P$ be a point of $C$. Show that there is a morphism $C \to \mathbb{P}^1$ of degree at most $g + 1$ such that $P$ is the only point over $\infty$.
 2. Let $g \geq 2$. Show that there is a morphism $C \to \mathbb{P}^1$ of degree at most $g$. (Subtract points from $K$.)
 3. Let $C$ be a smooth plane quartic. Find the least degree of a finite morphism $C \to \mathbb{P}^1$.

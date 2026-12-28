@@ -18,7 +18,7 @@ Let $a = h^0(D)$, $b = h^0(E)$ and $c = h^0(D + E)$. The product of sections is 
 
 We call $C$ a **hyperelliptic curve over a field** if there is a divisor $G$ of degree $2$ on $C$ with $h^0(G) = 2$. Note that $h^0(P) = 1$ for each point $P$. For if $h^0(P) = 2$, then there is a finite morphism $C \to \mathbb{P}^1$ of degree $1$, which is an isomorphism, and $g = 0$. So $h^0(G - P) = 1$ for all $P$, and by @lem:rrcv-test the sections of $\mathcal{O}_C(G)$ give a morphism $C \to \mathbb{P}^1$ of degree $2$. Conversely the fibres of such a morphism are divisors like $G$. A curve of genus $2$ is hyperelliptic with $G = K$.
 
-The next theorem is **Clifford's theorem for curves over a field**.
+The next theorem is **Clifford's theorem for curves** over a field.
 
 ::: theorem thm:rrcv-clifford (Clifford) {lean="none: Mathlib has no complete linear systems on a curve"}
 Let $k$ be algebraically closed, $C$ a smooth connected curve of genus $g \geq 2$ over $k$, and $D$ a special divisor on $C$.

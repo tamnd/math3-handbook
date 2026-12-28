@@ -14,15 +14,17 @@ A curve $C$ has no embedded points if and only if it is Cohen-Macaulay. In parti
 If $C$ is Cohen-Macaulay, it has no embedded points by part 2 of @prop:sdua-cm-rules. Now assume that $C$ has none, and let $P$ be a closed point. All associated primes of $B = \mathcal{O}_{C, P}$ are minimal. The maximal ideal $\mathfrak{n}$ is not minimal, because all components of $C$ have dimension $1$. By prime avoidance (@prop:kpit-avoidance) $\mathfrak{n}$ has an element outside of the associated primes, which is a nonzerodivisor (@thm:pdec-zero-divisors). So $B$ has depth $1 = \dim B$. Part 5 of @prop:sdua-cm-rules gives the rest. A reduced ring has no embedded primes.
 :::
 
-The next statement is the **Riemann-Roch theorem for sheaves on a curve**.
+The next statement is the **Riemann-Roch theorem for sheaves** on a curve.
 
 ::: theorem thm:rrcv-riemann-roch (Riemann-Roch for sheaves) {lean="none: the statement uses the dualizing sheaf of a curve, which Mathlib does not have"}
 Let $C$ be a curve over a field $k$ with the dualizing sheaf $\omega^\circ$. Let $\mathcal{E}$ be a locally free sheaf of rank $r$ and $\mathcal{L}$ an invertible sheaf on $C$.
 
 1. We have
 $$ h^0(\mathcal{E}) - \dim_k\operatorname{Hom}(\mathcal{E}, \omega^\circ) = \deg\mathcal{E} + r(1 - p_a) . $$ {#eq:rrcv-riemann-roch}
+
 2. If $\omega^\circ$ is invertible, then $\deg\omega^\circ = 2p_a - 2$ and
 $$ h^0(\mathcal{L}) - h^0(\omega^\circ \otimes \mathcal{L}^\vee) = \deg\mathcal{L} + 1 - p_a . $$ {#eq:rrcv-riemann-roch-line}
+
 3. If $C$ has no embedded points, then $h^1(\mathcal{E}^\vee \otimes \omega^\circ) = h^0(\mathcal{E})$, and $\chi(\omega^\circ) = -\chi(\mathcal{O}_C)$.
 :::
 

@@ -13795,7 +13795,8 @@
     en: degree of an invertible sheaf on a curve
     vi: bậc của bó khả nghịch trên đường cong
   forms:
-    en: [degrees of invertible sheaves on a curve]
+    en: [degree of an invertible sheaf, degrees of invertible sheaves on a curve]
+    vi: [bậc của bó khả nghịch]
   home: G14/06-riemann-roch-curves/02-rrcv-degree
   prerequisites: [euler-characteristic-of-sheaf, invertible-sheaf]
 
@@ -13812,6 +13813,9 @@
   term:
     en: Riemann-Roch theorem for sheaves on a curve
     vi: định lý Riemann-Roch cho bó trên đường cong
+  forms:
+    en: [Riemann-Roch theorem for sheaves]
+    vi: [định lý Riemann-Roch cho bó]
   home: G14/06-riemann-roch-curves/03-rrcv-riemann-roch
   prerequisites: [degree-of-vector-bundle, dualizing-sheaf]
 
@@ -13869,6 +13873,9 @@
   term:
     en: Clifford's theorem for curves over a field
     vi: định lý Clifford cho đường cong trên một trường
+  forms:
+    en: [Clifford's theorem for curves]
+    vi: [định lý Clifford cho đường cong]
   home: G14/06-riemann-roch-curves/07-rrcv-canonical
   prerequisites: [special-divisor, hyperelliptic-curve]
 
