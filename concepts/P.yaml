@@ -1130,6 +1130,7 @@
     vi: ước lượng hợp lý cực đại
   forms:
     en: [maximum likelihood estimators, maximum likelihood estimate, maximum likelihood estimates, MLE]
+    vi: [giá trị ước lượng hợp lý cực đại]
   home: P2/04-maximum-likelihood/02-mle-estimators
   prerequisites: [likelihood-function, estimator]
 - id: score-function

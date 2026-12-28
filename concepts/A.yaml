@@ -1019,6 +1019,7 @@
     vi: phân tích giá trị kỳ dị
   forms:
     en: [singular value decompositions, SVD, reduced singular value decomposition]
+    vi: [phân tích giá trị kỳ dị rút gọn]
   home: A1/13-svd/02-decomposition
   prerequisites: [singular-value, singular-vectors, orthogonal-matrix]
 - id: spectral-norm
