@@ -50,7 +50,7 @@ If $G$ is of twisted wreath type, then $N = \operatorname{Soc}(G) \cong T^k$ is 
 
 For $n = 5$ the list for $S_5$ is short: $S_1 \times S_4$, $S_2 \times S_3$ and $\mathrm{AGL}_1(5)$, besides $A_5$. For $n = 8$ and $A = A_8$ the group $A \cap (S_2 \wr S_4)$ of case (b) is not maximal. It lies in a group $\mathrm{AGL}_3(2)$, which is contained in $A_8$ [@basile2001]. The group $\mathrm{AGL}_3(2)$ itself is maximal in $A_8$, see @exr:onan-agl-maximal.
 
-When are the groups in the list maximal? For (a) and (b) the answer is short [@basile2001]. The groups $A \cap (S_a \times S_b)$ with $a \ne b$ are maximal in $A$. The groups $A \cap (S_a \wr S_b)$ are maximal, except for $A = A_8$ with $a = 2$ and $b = 4$. For the primitive groups in (c) to (f) Liebeck, Praeger and Saxl found all inclusions between them [@liebeck1987]. The result, the **theorem of Liebeck, Praeger and Saxl**, lists the exceptions, and it uses the classification of the finite simple groups. We do not prove it here.
+When are the groups in the list maximal? For (a) and (b) the answer is short [@basile2001]. The groups $A \cap (S_a \times S_b)$ with $a \ne b$ are maximal in $A$. The groups $A \cap (S_a \wr S_b)$ are maximal, except for $A = A_8$ with $a = 2$ and $b = 4$. For the primitive groups in (c) to (f) Liebeck, Praeger and Saxl found all inclusions between them [@liebeck1987]. The result, the *theorem of Liebeck, Praeger and Saxl*, lists the exceptions, and it uses the classification of the finite simple groups. We do not prove it here.
 
 ## Five types or eight
 
@@ -67,11 +67,11 @@ Other books divide the primitive groups into eight types. This finer division wa
 | product | CD | $H$ is of type SD |
 | twisted wreath | TW | none |
 
-The letters are short for holomorph of an abelian group, almost simple, holomorph of a simple group, simple diagonal, product action, holomorph of a compound group, compound diagonal and twisted wreath. A primitive group has two minimal normal subgroups if and only if it is of type HS or HC. In these two types and in type HA the group contains a regular normal subgroup $M$ with $\lambda(M)\rho(M) \le G \le \operatorname{Hol}(M)$.
+From top to bottom the letters are short for holomorph of an abelian group, almost simple, holomorph of a simple group and simple diagonal. Then follow product action, holomorph of a compound group, compound diagonal and twisted wreath. A primitive group has two minimal normal subgroups if and only if it is of type HS or HC. In these two types and in type HA the group contains a regular normal subgroup $M$ with $\lambda(M)\rho(M) \le G \le \operatorname{Hol}(M)$.
 
 ## Quasiprimitive groups
 
-A transitive group is **quasiprimitive** if each normal subgroup other than $1$ is transitive. Every primitive group is quasiprimitive by @thm:prim-normal-transitive. The converse is false: @pit:prim-quasiprimitive shows $A_5$ on the 12 corners of an icosahedron. In the same way each transitive action of a simple group is quasiprimitive.
+A **quasiprimitive group** is a transitive group in which each normal subgroup other than $1$ is transitive. Every primitive group is quasiprimitive by @thm:prim-normal-transitive. The converse is false: @pit:prim-quasiprimitive shows $A_5$ on the 12 corners of an icosahedron. In the same way each transitive action of a simple group is quasiprimitive.
 
 Why this weaker condition? Let $G$ act transitively on the vertices of a graph. The orbits of a normal subgroup form a smaller graph, on which $G$ acts again. If $G$ is quasiprimitive, no normal subgroup other than $1$ gives a smaller graph with more than one vertex. Praeger proved a theorem of the O'Nan-Scott kind for these groups [@praeger1993]. We state it in the form of [@fawcett2021] and do not prove it here. A finite quasiprimitive group has at most two minimal normal subgroups, so its socle is again $T^k$. The types are the same, with weaker conditions:
 
@@ -96,6 +96,28 @@ Input: a primitive group $G$ on $\{0, \dots, n - 1\}$, as the list of its elemen
 *The algorithm is correct.* The steps 1 to 3 read off types 1, 2 and 5 from the table of @thm:onan-scott. In type 3 the projection of $N_0 \cong T$ to $T_1$ is bijective, so step 4 finds $q = |T_1| = |N_0|$. In type 4 the group $N_0$ is a direct product of $l \ge 2$ nontrivial groups. If $q = |T_1|$, then we are in Case C2 of the proof, and $|N_0| = |T|^l > q$. So step 4 does not return the wrong type. The projection of $N_0$ to $T_1$ has the kernel $N_0 \cap C(T_1)$, and this gives $q$.
 
 ```go file=examples/A15/onan/type.go region=type
+// Find returns the type of the primitive group g and the number k of simple
+// factors of its socle (alg:onan-type). It does not test that g is primitive.
+func Find(g *fitting.Group) (t Type, k int) {
+    n := g.Socle()
+    if n.In(g.Centralizer(n)) {
+        return Affine, len(factors(n.Len()))
+    }
+    ts := g.Components() // the simple factors T_1, ..., T_k of the socle
+    m := Fixer(g, n, 0)  // the stabilizer of a point in the socle
+    // The elements of m with trivial first coordinate commute with T_1.
+    kernel := fitting.Meet(m, g.Centralizer(ts[0]))
+    switch image := m.Len() / kernel.Len(); {
+    case len(ts) == 1:
+        return AlmostSimple, 1
+    case m.Len() == 1:
+        return Twisted, len(ts)
+    case image == ts[0].Len() && m.Len() == image:
+        return Diagonal, len(ts)
+    default:
+        return Product, len(ts)
+    }
+}
 ```
 
 The simple factors of $N$ are the components of $G$ in the sense of Chapter 7. This holds because $C_G(N) = 1$, so $G$ has no solvable normal subgroup other than $1$. The tests run the program on all groups of @ex:onan-small, on the five groups of @ex:onan-a5-sixty, and on the groups with socle $A_5 \times A_5$ of degree 25 and 36.

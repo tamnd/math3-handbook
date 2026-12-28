@@ -8,7 +8,7 @@ Let $G$ be a primitive group with a normal subgroup $N \ne 1$. A point stabilize
 
 Look at $G = S_5 \wr S_2$ on the 25 cells again, with $N = A_5 \times A_5$ and $x = (0, 0)$. Here $N_x = A_4 \times A_4$, and this group is not maximal in $N$, since $A_4 \times A_5$ lies between. But the reflection $s$ fixes $x$, and conjugation by $s$ turns $A_4 \times A_5$ into $A_5 \times A_4$. The intermediate group is destroyed by an element of $G_x$.
 
-A subgroup $J$ of $N$ is called *$G_x$-invariant* if $gJg^{-1} = J$ for all $g \in G_x$. The group $N_x$ is $G_x$-invariant, because $N$ is normal in $G$.
+A subgroup $J$ of $N$ is called *$G_x$-invariant* if $gJg^{-1} = J$ for all $g \in G_x$. The group $N_x$ is $G_x$-invariant, because $N$ is normal in $G$. The next lemma compares the groups between $N_x$ and $N$ with those between $G_x$ and $G$, see @fig:onan-socle.
 
 ::: lemma lem:onan-maximal-invariant (Primitivity from a normal subgroup) {lean="none: not in Mathlib"}
 Let $G$ act transitively on $X$ with $|X| \ge 2$. Let $N$ be a normal subgroup of $G$ that is transitive on $X$, and let $x \in X$.

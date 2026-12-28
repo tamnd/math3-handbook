@@ -109,7 +109,7 @@ So there are exactly two block systems except the trivial ones.
 :::
 
 ::: solution exr:onan-two-transitive
-Let $G$ be 2-transitive, so it is primitive. We exclude three types. In each case we find two points different from $x$ that no element of $G_x$ exchanges.
+Let $G$ be 2-transitive, so it is primitive. We exclude three types. In each case we find two points different from $x$ such that no element of $G_x$ maps the first one to the second one.
 
 *Product type.* $G$ lies in $\operatorname{Sym}(Y) \wr S_l$ with $l \ge 2$. This group preserves the number of coordinates in which two points of $Y^l$ differ. This number can be 1 or 2.
 
@@ -181,6 +181,50 @@ The program `Small` has generators of all primitive groups of the degrees 5 to 1
 It takes too long to try all $g$. But one can bring a pair to a normal form. Start at a point $x$ and number the points in the order in which $a$ and $b$ reach them. The two permutations, written in these numbers, depend only on the pair up to conjugation and on the choice of $x$. The smallest text over all $x$ in an orbit describes the orbit.
 
 ```go file=examples/A15/onan/pairs.go region=form
+// follow numbers the points of the orbit of x under a and b in the order in
+// which a and b reach them, and describes a and b in these numbers. It stops
+// when the text differs from the start of want, if want is not empty.
+func follow(a, b perm.Perm, x int, want []byte) (orbit []int, text []byte) {
+    at := make([]int, len(a)) // the number of a point plus 1
+    at[x] = 1
+    orbit = append(orbit, x)
+    for i := 0; i < len(orbit); i++ {
+        for _, y := range [2]int{a[orbit[i]], b[orbit[i]]} {
+            if at[y] == 0 {
+                orbit = append(orbit, y)
+                at[y] = len(orbit)
+            }
+            text = append(text, byte('A'+at[y]))
+            if n := len(text); len(want) > 0 && (n > len(want) || text[n-1] != want[n-1]) {
+                return orbit, nil
+            }
+        }
+    }
+    return orbit, text
+}
+
+// Form returns a text that is the same for the pairs (a, b) and (c, d) of
+// permutations if and only if one g has gag^{-1} = c and gbg^{-1} = d. It
+// keeps the smallest description of each orbit.
+func Form(a, b perm.Perm) string {
+    var orbits []string
+    done := make([]bool, len(a))
+    for x := range a {
+        if done[x] {
+            continue
+        }
+        orbit, best := follow(a, b, x, nil)
+        for _, y := range orbit {
+            done[y] = true
+            if _, s := follow(a, b, y, nil); string(s) < string(best) {
+                best = s
+            }
+        }
+        orbits = append(orbits, string(best))
+    }
+    slices.Sort(orbits)
+    return strings.Join(orbits, "|")
+}
 ```
 
 The type `Finder` compares the form of $(a, b)$ with the forms of the pairs $(c, d)$ in $P$. Only pairs with the same cycle types are necessary, and $c$ runs only through representatives of the conjugacy classes of $P$. The table has the result for 20000 random pairs of degree 8.

@@ -26,7 +26,7 @@ $$ {#eq:onan-goursat}
 Conversely, for normal subgroups $A_0 \trianglelefteq A$, $B_0 \trianglelefteq B$ and an isomorphism $\theta \colon A/A_0 \to B/B_0$, the set @eq:onan-goursat is a subdirect product of $A$ and $B$.
 :::
 
-This is **Goursat's lemma**. The proof reads the relation "$(a, b)$ lies in $D$" as a map from $A$ to the cosets of $B_0$.
+This is **Goursat's lemma**, and @fig:onan-goursat shows an example. The proof reads the relation "$(a, b)$ lies in $D$" as a map from $A$ to the cosets of $B_0$.
 
 ::: proof
 Let $a \in A$ and $a_0 \in A_0$. There is a $b \in B$ with $(a, b) \in D$, and $(a, b)(a_0, 1)(a, b)^{-1} = (aa_0a^{-1}, 1)$ lies in $D$. So $aa_0a^{-1} \in A_0$, and $A_0$ is normal in $A$. In the same way $B_0$ is normal in $B$.

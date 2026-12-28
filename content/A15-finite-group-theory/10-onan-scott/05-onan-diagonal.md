@@ -28,7 +28,7 @@ $$
 $$ {#eq:onan-diagonal-action}
 
 ::: definition def:onan-diagonal (Diagonal type) {lean="none: not in Mathlib"}
-The group of all permutations @eq:onan-diagonal-action of $X$ is the *largest diagonal group* $W(T, k)$. A primitive group $G$ is of **diagonal type** if there are a finite nonabelian simple group $T$ and a number $k \ge 2$ such that $G$ is permutation isomorphic to a group between $T^k$ and $W(T, k)$.
+The group of all permutations @eq:onan-diagonal-action of $X$ is the *largest diagonal group* $W(T, k)$. Let $T$ be a finite nonabelian simple group and $k \ge 2$. A **primitive group of diagonal type** is a primitive group $G$ that is permutation isomorphic to a group between $T^k$ and $W(T, k)$. We also say that $G$ is of diagonal type.
 :::
 
 ::: proposition prop:onan-normalizer (The normalizer of the socle) {lean="none: not in Mathlib"}
@@ -41,7 +41,7 @@ The group of all permutations @eq:onan-diagonal-action of $X$ is the *largest di
 ::: proof
 1. The kernel of the action of $N$ is a normal subgroup $R$ of $N$ inside $D$. If $(t, \dots, t) \in R$, then the commutator with $(u, 1, \dots, 1)$ is $([t, u], 1, \dots, 1)$. It lies in $R \le D$, so it is $1$ because $k \ge 2$. So $t \in Z(T) = 1$. By @thm:prim-centralizer the centralizer of $N$ in $\operatorname{Sym}(X)$ is isomorphic to $N_N(D)/D$, and this is $1$ by @lem:onan-self-normalizing.
 2. Let $M$ be the normalizer. The maps with $n_i = 1$ in @eq:onan-diagonal-action act on $N$ by conjugation as the automorphisms $(t_i) \mapsto (a(t_{\sigma^{-1}(i)}))$. So $W(T, k) \le M$. For the other direction, $M$ acts on $N$ by conjugation, and the kernel is $1$ by part 1. As $N$ is transitive, $M = NM_x$. Let $g \in M_x$. By @thm:gfit-power it acts on $N$ as $(t_i) \mapsto (a_i(t_{\sigma^{-1}(i)}))$ with $a_i \in \operatorname{Aut}(T)$ and $\sigma \in S_k$. As $g$ fixes $x$, it normalizes $N_x = D$. So $(a_1(t), \dots, a_k(t))$ lies in $D$ for each $t \in T$, and $a_1 = \dots = a_k$. Hence $g$ acts on $N$ in the same way as an element of $W(T, k)$. Since the kernel is $1$, it is this element. So $M_x \le W(T, k)$.
-3. We have just seen that the stabilizer consists of the pairs $(a, \sigma)$. Different pairs act on $N$ in different ways, and $a$ commutes with $\sigma$. So the stabilizer is $\operatorname{Aut}(T) \times S_k$. The order of $W(T, k)$ is $|X|$ times its order, that is, $|T|^{k-1}|\operatorname{Aut}(T)| \, k!$, and $|\operatorname{Aut}(T)| = |T| \cdot |\operatorname{Out}(T)|$. In the stabilizer $D$ is the group $\operatorname{Inn}(T)$. As $W(T, k) = NW(T, k)_x$, the quotient is $(\operatorname{Aut}(T) \times S_k)/\operatorname{Inn}(T)$.
+3. By the proof of part 2 the stabilizer consists of the pairs $(a, \sigma)$. Different pairs act on $N$ in different ways, and $a$ commutes with $\sigma$. So the stabilizer is $\operatorname{Aut}(T) \times S_k$. The order of $W(T, k)$ is $|X|$ times its order, that is, $|T|^{k-1}|\operatorname{Aut}(T)| \, k!$, and $|\operatorname{Aut}(T)| = |T| \cdot |\operatorname{Out}(T)|$. In the stabilizer $D$ is the group $\operatorname{Inn}(T)$. As $W(T, k) = NW(T, k)_x$, the quotient is $(\operatorname{Aut}(T) \times S_k)/\operatorname{Inn}(T)$.
 :::
 
 So a group with this socle and this action is determined by a subgroup of the small group $\operatorname{Out}(T) \times S_k$. When is it primitive?

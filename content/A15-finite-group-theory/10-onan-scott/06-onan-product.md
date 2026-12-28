@@ -2,7 +2,7 @@
 title: Product action
 ---
 
-The cells of a square board are pairs of points on a line. In the same way, the points of a cube of cells are triples. Groups that act on each coordinate and permute the coordinates give the next kind of primitive groups.
+The cells of a square board are pairs of points on a line. In the same way, the points of a cube of cells are triples. Groups that act on each coordinate and permute the coordinates give more primitive groups.
 
 ## The action on a cube
 
@@ -13,7 +13,7 @@ $$
 $$ {#eq:onan-product-action}
 :::
 
-So $\sigma$ moves the entry in place $i$ to place $\sigma(i)$, as in @eq:sdp-shuffle, and then $h_i$ acts in place $i$. This is an action, because the wreath product was defined by the same rule. The degree is $|Y|^l$. The stabilizer of the point $(y, \dots, y)$ is $H_y \wr K$. The group $G_1$ of Section 10.1 is $S_5 \wr S_2$ in product action, with $|Y| = 5$ and $l = 2$.
+So $\sigma$ moves the entry in place $i$ to place $\sigma(i)$, as in @eq:sdp-shuffle, and then $h_i$ acts in place $i$. This is an action, because the wreath product was defined by the same rule. The degree is $|Y|^l$. The stabilizer of the point $(y, \dots, y)$ is $H_y \wr K$. The group $G_1$ of Section 10.1 is $S_5 \wr S_2$ in product action, with $|Y| = 5$ and $l = 2$. For $l = 3$ the set $Y^3$ is a cube, see @fig:onan-product.
 
 The same group $H \wr K$ also acts on $l$ copies of $Y$, with $l \cdot |Y|$ points (@thm:prim-imprimitive). That action always has the copies as blocks. The product action has more points, and it has a chance to be primitive.
 
@@ -69,7 +69,7 @@ The small cases are worth a look. For $l = 1$ the group is $H$ itself, and it ma
 Suppose that $H$ is primitive with a nonabelian socle that is not regular. The product action of $H \wr K$ has the normal subgroup $\operatorname{Soc}(H)^l$, and the point stabilizer in it is a product of $l$ equal groups. Many smaller groups between $\operatorname{Soc}(H)^l$ and $H \wr S_l$ are primitive too. So we define the type by an embedding.
 
 ::: definition def:onan-product-type (Product type) {lean="none: not in Mathlib"}
-A primitive group $G$ is of **product type** if there are a number $l \ge 2$ and a primitive group $H \le \operatorname{Sym}(Y)$ of almost simple or diagonal type, with $\operatorname{Soc}(H)$ not regular on $Y$, such that $G$ is permutation isomorphic to a group $G'$ with
+Let $l \ge 2$, and let $H \le \operatorname{Sym}(Y)$ be a primitive group of almost simple or diagonal type whose socle is not regular on $Y$. A primitive group $G$ is of *product type* if, for some such $l$ and $H$, it is permutation isomorphic to a group $G'$ with
 $$
 \operatorname{Soc}(H)^l \le G' \le H \wr S_l
 $$ {#eq:onan-product-type}

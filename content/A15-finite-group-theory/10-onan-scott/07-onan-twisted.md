@@ -63,7 +63,7 @@ So the map $na \mapsto f_na$ from $G = N \rtimes K$ to $N' \rtimes K$ is an isom
 In part 2 the conditions on $L$ and $\varphi(L)$ are hypotheses. We do not claim that each primitive twisted wreath product satisfies the first one. If $L$ is not maximal in $K$, partitions with larger blocks can occur, and one must test more invariant subgroups.
 
 ::: definition def:onan-twisted-type (Twisted wreath type) {lean="none: not in Mathlib"}
-A primitive group is of **twisted wreath type** if its socle is a regular group $N \cong T^k$ with a nonabelian simple group $T$ and $k \ge 2$.
+A primitive group is of *twisted wreath type* if its socle is a regular group $N \cong T^k$ with a nonabelian simple group $T$ and $k \ge 2$.
 :::
 
 Such a group has only one minimal normal subgroup. If there were two, their product $N$ would have order $|X|^2$ and would not be regular. So $G$ permutes the factors transitively, and part 3 shows that $G$ is a twisted wreath product.
@@ -77,6 +77,30 @@ The program multiplies in this group without its points. The test `TestTwisted` 
 :::
 
 ```go file=examples/A15/onan/twisted.go region=twisted
+// Value returns f(c) for any c in K. It writes c = rb with b in L.
+func (w *TwistedWreath) Value(f []int, c int) int {
+    i := w.at[c]
+    b := w.K.Mul(w.K.Inv(w.reps[i]), c)
+    return w.phi[b].Inv()[f[i]]
+}
+
+// Act returns the function c -> f(a^{-1}c).
+func (w *TwistedWreath) Act(a int, f []int) []int {
+    out := make([]int, len(f))
+    for i, r := range w.reps {
+        out[i] = w.Value(f, w.K.Mul(w.K.Inv(a), r))
+    }
+    return out
+}
+
+// Mul returns the product (f, a)(g, b) = (f * a(g), ab).
+func (w *TwistedWreath) Mul(x, y Elem) Elem {
+    g := w.Act(x.A, y.F)
+    for i := range g {
+        g[i] = w.T.Mul(x.F[i], g[i])
+    }
+    return Elem{g, w.K.Mul(x.A, y.A)}
+}
 ```
 
 ## A regular socle needs six factors
