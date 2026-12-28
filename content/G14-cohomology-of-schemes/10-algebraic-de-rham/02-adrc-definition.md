@@ -43,7 +43,7 @@ Let $\mathfrak{U} = (U_i)_{i \in I}$ be a finite cover of $X$ by affine open set
 $$ C^{p,q} = \check{C}^q(\mathfrak{U}, \Omega^p_X) $$ {#eq:adrc-double}
 form a double complex: $d$ raises the degree $p$ of the form, and the Čech differential, which we now call $\check{d}$, raises $q$ (@fig:adrc-double). The two commute. The total complex has the terms $\bigoplus_{p+q=n} C^{p,q}$ and the differential
 $$ \partial c = dc + (-1)^p\,\check{d}c \qquad \text{for } c \in C^{p,q} $$ {#eq:adrc-total}
-of @def:chcx-total. This sign rule holds in the whole chapter. We write $\check{C}^\bullet(\mathfrak{U}, \Omega^\bullet_X)$ for the total complex, and $\check{C}^\bullet_{\mathrm{full}}(\mathfrak{U}, \Omega^\bullet_X)$ if we use the full Čech cochains of Section 2.4.
+of @def:chcx-total. This sign rule holds in the whole chapter. We write $\check{C}^\bullet(\mathfrak{U}, \Omega^\bullet_X)$ for the total complex, and $\check{C}^\bullet_{\mathrm{full}}(\mathfrak{U}, \Omega^\bullet_X)$ if we use the full Čech cochains of Section 2.2.
 
 ::: figure fig:adrc-double {fig=g14-adrc-double width=0.95}
 The double complex $C^{p,q}$ of a surface with a cover by three affine sets. The degree $p$ of the form grows to the right, and the Čech degree $q$ grows upwards. The terms on a diagonal form one term of the total complex. The sign $(-1)^p$ belongs to the vertical arrows.

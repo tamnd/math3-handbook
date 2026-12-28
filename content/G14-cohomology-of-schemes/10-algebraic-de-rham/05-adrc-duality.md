@@ -12,7 +12,7 @@ is a cocycle for $\check{d}$ and is killed by $d$. It is a form of degree $1$ in
 Let $X$ be smooth over $k$. The **first Chern class in de Rham cohomology** of an invertible sheaf $\mathcal{L}$ is the class $c_1(\mathcal{L}) \in H^2_{\mathrm{dR}}(X/k)$ of the cocycle @eq:adrc-chern-cochain.
 :::
 
-Other bases $u_ie_i$ replace $g_{ij}$ by $g_{ij}u_j/u_i$. This adds $\check{d}\bigl(\frac{du_i}{u_i}\bigr) = -\partial\bigl(\frac{du_i}{u_i}\bigr)$, so the class does not change. A refinement of the cover restricts the cocycle. So $c_1(\mathcal{L})$ depends only on $\mathcal{L}$. We get $c_1(\mathcal{L} \otimes \mathcal{M}) = c_1(\mathcal{L}) + c_1(\mathcal{M})$ and $c_1(f^\ast\mathcal{L}) = f^\ast c_1(\mathcal{L})$. By construction the class lies in $F^1H^2_{\mathrm{dR}}(X/k)$.
+Other bases $u_ie_i$ replace $g_{ij}$ by $g_{ij}u_j/u_i$. This adds $\check{d}\bigl(\frac{du_i}{u_i}\bigr) = -\partial\bigl(\frac{du_i}{u_i}\bigr)$, so the class does not change. A refinement of the cover restricts the cocycle. So the [first Chern class]{.idx sub="in de Rham cohomology"} $c_1(\mathcal{L})$ depends only on $\mathcal{L}$. We get $c_1(\mathcal{L} \otimes \mathcal{M}) = c_1(\mathcal{L}) + c_1(\mathcal{M})$ and $c_1(f^\ast\mathcal{L}) = f^\ast c_1(\mathcal{L})$. By construction the class lies in $F^1H^2_{\mathrm{dR}}(X/k)$.
 
 ::: proposition prop:adrc-chern-powers (Powers of the hyperplane class) {lean="none: the statement uses the complex of the sheaves of forms on a scheme, which Mathlib does not have"}
 Let $k$ be a field and $c = c_1(\mathcal{O}(1)) \in H^2_{\mathrm{dR}}(\mathbb{P}^n_k/k)$. Then $1, c, \dots, c^n$ is a basis of $\bigoplus_m H^m_{\mathrm{dR}}(\mathbb{P}^n_k/k)$, and $c^{n+1} = 0$.

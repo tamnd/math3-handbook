@@ -66,7 +66,7 @@ Let $k$ have characteristic $0$, let $f \in k[x]$ have the degree $2g + 1$ and n
 :::
 
 ::: exercise exr:adrc-periods {level=4}
-Let $E$ be the curve $y^2 = x^3 + ax + b$ over $\mathbb{C}$, as in @prop:adrc-elliptic, and $\omega = dx/y$. The space $E^{\mathrm{an}}$ is a torus $\mathbb{R}^2/\mathbb{Z}^2$ with its orientation as a complex manifold. Let $\gamma_1$, $\gamma_2$ be the loops of the two coordinates $t_1$, $t_2$, moved away from $O$. Put $\omega_i = \int_{\gamma_i}\omega$ and $\eta_i = \int_{\gamma_i}x\omega$. We show the relation of Legendre,
+Let $E$ be the curve $y^2 = x^3 + ax + b$ over $\mathbb{C}$, as in @prop:adrc-elliptic, and $\omega = dx/y$. The space $E^{\mathrm{an}}$ is a torus $\mathbb{R}^2/\mathbb{Z}^2$. We choose its coordinates $t_1$, $t_2$ such that $dt_1 \wedge dt_2$ agrees with the orientation of $E^{\mathrm{an}}$ as a complex manifold. Let $\gamma_1$, $\gamma_2$ be the loops of $t_1$ and $t_2$, moved away from $O$. Put $\omega_i = \int_{\gamma_i}\omega$ and $\eta_i = \int_{\gamma_i}x\omega$. We show the relation of Legendre,
 $$ \omega_1\eta_2 - \omega_2\eta_1 = 8\pi i . $$
 
 1. Let $\alpha$, $\beta$ be closed smooth forms of degree $1$ on the torus with the integrals $\alpha_i$, $\beta_i$ over $\gamma_i$. Show $\int \alpha \wedge \beta = \alpha_1\beta_2 - \alpha_2\beta_1$.

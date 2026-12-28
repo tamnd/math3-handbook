@@ -38,11 +38,11 @@ where $d_r^n$ is the part of $d_r$ that starts in the total degree $n$. After fi
 *Part 3.* By @eq:adrc-page-ranks the sum $\sum_n (-1)^ne_r^n$ is the same for all $r$, since each rank occurs twice with opposite signs. For $r = 1$ it is $\sum_{p,q}(-1)^{p+q}h^{p,q}$.
 :::
 
+If all $d_r$ are $0$, we say that the sequence *degenerates at $E_1$*. By @fig:adrc-page a surface has six arrows $d_1$ and two arrows $d_2$ that we must understand. On $\mathbb{P}^n$ all nonzero terms have $p = q$, so all arrows are $0$, and the theorem gives @thm:adrc-projective-space again.
+
 ::: figure fig:adrc-page {fig=g14-adrc-page width=0.95}
 The first page for a proper surface. All arrows $d_1$ go one step to the right. The only later differentials that can be nonzero are the two arrows $d_2$, two steps to the right and one step down. The terms on a diagonal contribute to one group $H^n_{\mathrm{dR}}$.
 :::
-
-If all $d_r$ are $0$, we say that the sequence *degenerates at $E_1$*. By @fig:adrc-page a surface has six arrows $d_1$ and two arrows $d_2$ that we must understand. On $\mathbb{P}^n$ all nonzero terms have $p = q$, so all arrows are $0$, and the theorem gives @thm:adrc-projective-space again.
 
 The limit carries the filtration
 $$ F^pH^n_{\mathrm{dR}}(X/k) = \operatorname{im}\bigl(H^n(X, \Omega^{\geq p}_X) \to H^n_{\mathrm{dR}}(X/k)\bigr) , $$ {#eq:adrc-filtration}
