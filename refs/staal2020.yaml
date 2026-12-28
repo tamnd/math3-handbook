@@ -1,0 +1,13 @@
+key: staal2020
+type: article
+authors: [Andrew P. Staal]
+title: The ubiquity of smooth Hilbert schemes
+journal: Mathematische Zeitschrift
+volume: 296
+number: 3-4
+year: 2020
+pages: 1593-1611
+doi: 10.1007/s00209-020-02479-8
+arxiv: "1702.00080"
+open: true
+note: Section 2.1 states the classification of Hilbert polynomials by Macaulay and the regularity theorem of Gotzmann.

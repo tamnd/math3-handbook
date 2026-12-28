@@ -14058,3 +14058,63 @@
     vi: [các phân tích Stein]
   home: G14/08-base-change/08-cohb-connectedness
   prerequisites: [zariski-connectedness-theorem, finite-morphism-schemes]
+
+- id: hilbert-polynomial-of-sheaf
+  term:
+    en: Hilbert polynomial of a coherent sheaf
+    vi: đa thức Hilbert của bó mạch lạc
+  forms:
+    en: [Hilbert polynomials of coherent sheaves]
+    vi: [các đa thức Hilbert của bó mạch lạc]
+  home: G14/09-hilbert-polynomials/02-hpol-polynomial
+  prerequisites: [hilbert-polynomial, euler-characteristic-of-sheaf]
+
+- id: numerical-polynomial
+  term:
+    en: numerical polynomial
+    vi: đa thức nhận giá trị nguyên
+  forms:
+    en: [numerical polynomials]
+    vi: [các đa thức nhận giá trị nguyên]
+  home: G14/09-hilbert-polynomials/02-hpol-polynomial
+  prerequisites: [polynomial]
+
+- id: snapper-polynomial
+  term:
+    en: Snapper polynomial
+    vi: đa thức Snapper
+  forms:
+    en: [Snapper polynomials]
+    vi: [các đa thức Snapper]
+  home: G14/09-hilbert-polynomials/03-hpol-snapper
+  prerequisites: [hilbert-polynomial-of-sheaf]
+
+- id: intersection-number-line-bundles
+  term:
+    en: intersection number of line bundles
+    vi: số giao của các phân thớ đường
+  forms:
+    en: [intersection numbers of line bundles]
+    vi: [các số giao của các phân thớ đường]
+  home: G14/09-hilbert-polynomials/03-hpol-snapper
+  prerequisites: [snapper-polynomial]
+
+- id: groebner-degeneration
+  term:
+    en: Gröbner degeneration
+    vi: suy biến Gröbner
+  forms:
+    en: [Gröbner degenerations]
+    vi: [các suy biến Gröbner]
+  home: G14/09-hilbert-polynomials/05-hpol-initial
+  prerequisites: [initial-ideal, flat-limit]
+
+- id: gotzmann-number
+  term:
+    en: Gotzmann number
+    vi: số Gotzmann
+  forms:
+    en: [Gotzmann numbers]
+    vi: [các số Gotzmann]
+  home: G14/09-hilbert-polynomials/06-hpol-bounds
+  prerequisites: [hilbert-polynomial-of-sheaf, castelnuovo-mumford-regularity]
