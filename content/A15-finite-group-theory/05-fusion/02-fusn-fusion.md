@@ -49,7 +49,7 @@ The group $N_G(P)$ has order 36. It fuses the eight elements of order 3 of $P$ i
 :::
 
 ::: example ex:fusn-s3s3 (The group $S_3 \times S_3$ at the prime 3)
-Here $P = A_3 \times A_3$ is normal and abelian of order 9. Conjugation by a pair of transpositions inverts one factor or both. So $(x, y)$ is fused to $(x^{\pm 1}, y^{\pm 1})$. The classes of the elements other than 1 have the sizes 2, 2 and 4. The same group $P$ of order 9 has classes of sizes 4 and 4 in $A_7$. There an element of order 4 exchanges the two factors.
+Here $P = A_3 \times A_3$ is normal and abelian of order 9. Conjugation by a transposition in one factor inverts that factor, and conjugation by a pair of transpositions inverts both. So $(x, y)$ is fused to $(x^{\pm 1}, y^{\pm 1})$. The classes of the elements other than 1 have the sizes 2, 2 and 4. The same group $P$ of order 9 has classes of sizes 4 and 4 in $A_7$. There an element of order 4 exchanges the two factors.
 :::
 
 The assumption on $P$ is needed. In $S_4$ the Sylow 2-subgroup $P$ is its own normalizer, and $S_4$ has more fusion than $P$.

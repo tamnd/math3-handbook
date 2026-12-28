@@ -6879,6 +6879,7 @@ Terms that the plan homes, by chapter:
 | 5 | two elements are fused in G; the group P controls fusion | hai phần tử fusion với nhau trong G; nhóm P kiểm soát fusion |
 | 5 | Alperin's fusion theorem; strongly p-embedded subgroup; essential subgroup | định lý fusion Alperin; nhóm con p-nhúng mạnh; nhóm con cốt yếu |
 | 5 | p-local subgroup; p-nilpotent group; fusion system | nhóm con p-địa phương; nhóm p-lũy linh; hệ fusion |
+| 5 | exotic fusion system; saturated; fully normalized subgroup; restriction of a map | hệ fusion lạ; bão hòa; nhóm con được chuẩn hóa đầy đủ; thu hẹp của một ánh xạ |
 | 6 | theorem of Frobenius and Wielandt; fixed-point-free automorphism; near-field | định lý Frobenius-Wielandt; tự đẳng cấu không có điểm bất động; gần trường |
 | 6 | trivial intersection subgroup; exceptional characters; odd order theorem | nhóm con giao tầm thường; các đặc trưng ngoại lệ; định lý cấp lẻ |
 | 7 | p-core; Fitting subgroup; subnormal subgroup; solvable radical | p-lõi; nhóm con Fitting; nhóm con á chuẩn tắc; căn giải được |

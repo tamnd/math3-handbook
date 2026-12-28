@@ -1,0 +1,11 @@
+key: atkinson1997
+type: book
+authors: [Kendall E. Atkinson]
+title: The Numerical Solution of Integral Equations of the Second Kind
+publisher: Cambridge University Press
+address: Cambridge
+series: Cambridge Monographs on Applied and Computational Mathematics
+year: 1997
+doi: 10.1017/CBO9780511626340
+open: false
+note: Degenerate kernels, projection methods, Nyström's method, iteration, and boundary integral equations in two and three dimensions.

@@ -62,7 +62,7 @@ for _, h := range norm {
 return generate(gens) < len(norm)
 ```
 
-The table of step 1 has $|G|\,|P|$ entries. This is fine for groups with some ten thousand elements. For a large group one does not list $G$. Programs compute centralizers and normalizers with stabilizer chains, choose one element from each class of $P$, and test pairs for conjugacy in $G$.
+The table of step 1 has $|G|\,|P|$ entries. This is fine for groups with about ten thousand elements. For a large group one does not list $G$. Programs compute centralizers and normalizers with stabilizer chains, choose one element from each class of $P$, and test pairs for conjugacy in $G$.
 
 ## Results
 

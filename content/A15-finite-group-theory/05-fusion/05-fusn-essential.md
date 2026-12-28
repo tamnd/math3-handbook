@@ -35,7 +35,7 @@ Let $D$ be the set of the $h \in H$ with $S \cap hSh^{-1} \ne 1$. It contains $N
 
 *2 implies 1.* We show that $K$ is strongly $p$-embedded. It contains $S$, so $p$ divides $|K|$. Let $h \in H$, and let $x \ne 1$ be an element of order $p$ in $K \cap hKh^{-1}$. Since $S$ is a Sylow subgroup of $K$, there are $a, b \in K$ with $x \in aSa^{-1}$ and $x \in hbSb^{-1}h^{-1}$. These two Sylow subgroups of $H$ meet in more than 1, so $a^{-1}hb \in D \subseteq K$. Hence $h \in K$.
 
-*1 implies 2.* Let $M$ be strongly $p$-embedded, and let $T$ be a Sylow $p$-subgroup of $M$. For $n \in N_H(T)$ the group $T \ne 1$ lies in $M \cap nMn^{-1}$, so $n \in M$. Thus $N_H(T) \le M$. If $T$ were not a Sylow subgroup of $H$, then it would be smaller than a $p$-subgroup $T_1$ of $H$. Normalizers grow, so $N_{T_1}(T)$ would be a larger $p$-subgroup of $M$. This is impossible. So $T$ is a Sylow subgroup of $H$, and we may replace $M$ by a conjugate with $S \le M$. If $h \in D$, then $S \cap hSh^{-1} \ne 1$ lies in $M \cap hMh^{-1}$, so $h \in M$. Hence $K \le M \ne H$.
+*1 implies 2.* Let $M$ be strongly $p$-embedded, and let $T$ be a Sylow $p$-subgroup of $M$. For $n \in N_H(T)$ the group $T \ne 1$ lies in $M \cap nMn^{-1}$, so $n \in M$. Thus $N_H(T) \le M$. If $T$ were not a Sylow subgroup of $H$, then it would lie in a larger $p$-subgroup $T_1$ of $H$. Normalizers grow, so $N_{T_1}(T)$ would be a larger $p$-subgroup of $M$. This is impossible. So $T$ is a Sylow subgroup of $H$, and we may replace $M$ by a conjugate with $S \le M$. If $h \in D$, then $S \cap hSh^{-1} \ne 1$ lies in $M \cap hMh^{-1}$, so $h \in M$. Hence $K \le M \ne H$.
 :::
 
 @fig:fusn-embedded shows three examples.

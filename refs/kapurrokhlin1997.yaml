@@ -1,0 +1,12 @@
+key: kapurrokhlin1997
+type: article
+authors: [Sharad Kapur, Vladimir Rokhlin]
+title: "High-order corrected trapezoidal quadrature rules for singular functions"
+journal: SIAM Journal on Numerical Analysis
+volume: 34
+number: 4
+year: 1997
+pages: 1331-1356
+doi: 10.1137/S0036142995287847
+open: false
+note: Changes a few weights of the trapezoid rule near a singular point.
