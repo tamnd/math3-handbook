@@ -10,7 +10,7 @@ The cut of the dynamic programming principle for the regulator with $a = 0$, $b 
 
 In this section we assume more than @eq:hjb-lipschitz:
 
-$$ U \text{ is compact; } b, \sigma, f \text{ are bounded, continuous, and Lipschitz in } x \text{ uniformly in } u; \ g \text{ is bounded and Lipschitz.} $$ {#eq:hjb-bounded}
+$$ \begin{gathered} U \text{ is compact; } b, \sigma, f \text{ are bounded, continuous, and Lipschitz in } x \text{ uniformly in } u; \\ g \text{ is bounded and Lipschitz.} \end{gathered} $$ {#eq:hjb-bounded}
 
 Then every control is bounded, hence admissible and of finite cost by @prop:hjb-state, and $v$ is bounded.
 
