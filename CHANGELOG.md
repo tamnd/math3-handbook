@@ -167,3 +167,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - C5 has a `::: lean` box for each label that math3-lean ties, 173 in English and as many in Vietnamese.
 - F6 and A2 have a `::: lean` box for each label that math3-lean ties, with 52 new ones in F6 and 147 in A2, in English and as many in Vietnamese.
 - C1 and F7 have their `::: lean` boxes, 116 in C1 and 186 in F7, in English and as many in Vietnamese.
+- With mhb 0.2.56 the index of a Vietnamese book takes long bold terms, and three of them gave I002. The registry has the Vietnamese forms "phân tích giá trị kỳ dị rút gọn" of `svd` (A1 §13.2) and "giá trị ước lượng hợp lý cực đại" of `maximum-likelihood-estimator` (P2 §4.2), as it has the English forms "reduced singular value decomposition" and "maximum likelihood estimate". The list item "Thử dự đoán trên một mục mới" of D11 §1.2 is `{.noidx}`: it is no term, and its English is not in the index either.
