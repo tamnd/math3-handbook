@@ -23,7 +23,7 @@ Its premise has a larger rank than its conclusion. So the old method lowers the 
 
 ## A cut that needs few premises
 
-Must such a derivation stay so large? Look at a cut on $I_A(t)$.
+Must such a derivation stay so large?
 
 ::: example ex:impd-collapse-cut (A cut on "7 is in the rumor")
 Let $A$ be the formula @eq:impd-rumor-formula and $t = 7$. On the left side stands a derivation of $\Gamma, I^{< \Omega}(7)$. It uses that 1, 2 and 7 come in at the rounds 0, 1 and 2. So it needs only $A(I^{< 2}, 7)$, and the same derivation gives $\Gamma, I^{< 3}(7)$.
@@ -43,7 +43,7 @@ How large is $\delta$? A function that takes heights to countable heights and ke
 
 An *operator* $\mathcal{H}$ takes a set $X$ of ordinals to a set $\mathcal{H}(X)$, the ordinals that can be built from $X$ in a certain way. We write $\mathcal{H} \vdash^{\alpha}_{\rho} \Gamma$ for a derivation of the height $\alpha$ and the cut rank $\rho$ that is *controlled* by $\mathcal{H}$. This means that $\alpha$ and all $\gamma$ in signs $I^{< \gamma}$ of $\Gamma$ are in $\mathcal{H}(\emptyset)$. The same holds at the premises, with one change. At the premise number $\gamma$ of a rule with many premises, $\gamma$ is known too, and the ordinals have to be in $\mathcal{H}(\{ \gamma \})$. In rule 1 the witness $\gamma$ has to be in $\mathcal{H}(\emptyset)$, and it has to be smaller than the height.
 
-Freund uses a function $\vartheta$ with countable values. It has the same task as our $\psi$, but it is another function. His set $\mathcal{H}_\eta(X)$ contains all that one can build from $X$ and $\Omega$ with sums, powers of $\omega$, and $\vartheta(\xi)$ for $\xi \le \eta$ [@freund2022, Definition 3.10]. All ordinals are notations below $\varepsilon_{\Omega + 1}$.
+Freund's function $\vartheta$ has countable values and the same task as our $\psi$, but it is another function. His set $\mathcal{H}_\eta(X)$ contains all that one can build from $X$ and $\Omega$ with sums, powers of $\omega$, and $\vartheta(\xi)$ for $\xi \le \eta$ [@freund2022, Definition 3.10]. All ordinals are notations below $\varepsilon_{\Omega + 1}$.
 
 ::: theorem thm:impd-collapsing (Collapsing) {lean="none: stated without proof"}
 Let $\Gamma$ be a sequent in which no formula contains $\neg I^{< \Omega}(t)$. If $\mathcal{H}_0 \vdash^{\beta}_{\Omega + 1} \Gamma$, then
@@ -60,7 +60,7 @@ Let us put the steps together. Let $\mathsf{ID}_1$ prove that each number is in 
 The proof-theoretic ordinal of $\mathsf{ID}_1$ is the Bachmann-Howard ordinal $\psi(\varepsilon_{\Omega + 1})$.
 :::
 
-One half is @thm:impd-lower, and Section 12.6 proves it. The other half says that the ordinal is not larger, and it is not proved here. The survey states the theorem [@rathjensieg2024, Section 5.3 and Theorem 5.12]. The first analysis goes back to Howard in 1972. Freund proves the following form of the upper half [@freund2022, Theorem 7.3]: the theory does not prove that his notations below $\Omega$ are well-ordered. His theorem is about Π¹₁ comprehension without parameters, and his Theorem 4.5 carries it over from $\mathsf{ID}_1$. Both sources define $\mathsf{ID}_1$ without the sign $X$. The substitution at the start of this section is the step from our definition to theirs.
+@sec:impd-lower proves one half, which is @thm:impd-lower. The other half says that the ordinal is not larger, and it is not proved here. The survey states the theorem with a function $\psi_{\Omega_1}$ [@rathjensieg2024, Definition 5.11 and Theorem 5.12]. Its definition has more signs, $\Omega_2, \Omega_3, \dots$, but all that they give is at least $\varepsilon_{\Omega + 1}$ and does not help to build a smaller ordinal. So $\psi_{\Omega_1}(\alpha) = \psi(\alpha)$ for all $\alpha \le \varepsilon_{\Omega + 1}$. The first analysis goes back to Howard in 1972. Freund proves the following form of the upper half [@freund2022, Theorem 7.3]: the theory does not prove that his notations below $\Omega$ are well-ordered. His theorem is about Π¹₁ comprehension without parameters, and his Theorem 4.5 carries it over from $\mathsf{ID}_1$. Both sources define $\mathsf{ID}_1$ without the sign $X$. The substitution at the start of this section is the step from our definition to theirs.
 
 ::: check chk:impd-upper
 

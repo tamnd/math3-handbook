@@ -66,7 +66,7 @@ func outer(a Notation) []Notation {
 }
 ```
 
-The function `outer` lists these $b$. So a program can count the notations of each size.
+So a program can count the notations of each size.
 
 | size | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

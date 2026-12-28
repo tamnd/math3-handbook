@@ -16,7 +16,7 @@ One use of [[pi11-comprehension]] without parameters gives one inductive definit
 $\Pi^1_1\text{-}\mathsf{CA}_0$ and $\mathsf{ID}_{< \omega}$ have the same proof-theoretic ordinal, $\psi_0(\Omega_\omega)$.
 :::
 
-This is a part of Theorem 5.13 of the survey [@rathjensieg2024], and it is not proved here. The ordinal needs more names. Let $\Omega_1 = \Omega$, let $\Omega_{n + 1}$ be the first ordinal of a larger cardinality than $\Omega_n$, and let $\Omega_\omega$ be their limit. The rules now have all these ordinals as signs, and a collapsing function for each $\Omega_n$ with values below it. The function for $\Omega_1$ is $\psi_0$. The survey writes $\psi_{\Omega_1}$, and it is not the same function as our $\psi$. With one sign $\Omega$ all names end at $\varepsilon_{\Omega + 1}$, but $\Omega_2$ gives a name to a larger ordinal, and the climb can go on.
+This is a part of Theorem 5.13 of the survey [@rathjensieg2024], and it is not proved here. The ordinal needs more names. Let $\Omega_1 = \Omega$, let $\Omega_{n + 1}$ be the first ordinal of a larger cardinality than $\Omega_n$, and let $\Omega_\omega$ be their limit. The rules now have all these ordinals as signs, and a collapsing function for each $\Omega_n$ with values below it. The function for $\Omega_1$ is $\psi_0$, and the survey writes $\psi_{\Omega_1}$. Up to $\alpha = \varepsilon_{\Omega + 1}$ it is our $\psi$, as we saw in @sec:impd-upper. There all names with one sign $\Omega$ end, but $\Omega_2$ is larger, and the climb can go on.
 
 ## Trees with gaps
 

@@ -36,7 +36,7 @@ The sets $C(0)$, $C(1)$ and $C(\Omega + 1)$ on the line of the ordinals, not to 
 The graph of $\psi$, not to scale. It meets the diagonal at $\varphi_2(0)$ and is constant from there to $\Omega$. After $\Omega$ it rises to $\varphi_2(1)$, and then it is constant again up to $\Omega \cdot 2$.
 :::
 
-From $\Omega$ on, $\psi(\Omega + \alpha)$ runs through the next epsilon numbers. It stops at the next fixed point $\varphi_2(1)$ and waits for $\Omega \cdot 2$. So each summand $\Omega$ counts one fixed point of $\alpha \mapsto \varepsilon_{\alpha}$, that is, one value of $\varphi_2$. When $\varphi_2(\alpha) = \alpha$, this counting stops too, and $\psi$ waits for $\Omega^2$. We now make this exact.
+From $\Omega$ on, $\psi(\Omega + \alpha)$ runs through the next epsilon numbers. It stops at the next fixed point $\varphi_2(1)$ and waits for $\Omega \cdot 2$. So each summand $\Omega$ counts one fixed point of $\alpha \mapsto \varepsilon_{\alpha}$, that is, one value of $\varphi_2$. When $\varphi_2(\alpha) = \alpha$, this counting stops too, and $\psi$ waits for $\Omega^2$.
 
 ## What is built
 
@@ -128,7 +128,7 @@ So $\psi(\Omega^2) = \varphi_3(0)$ and $\psi(\Omega^{\omega}) = \varphi_{\omega}
 Let $\varepsilon_{\Omega + 1}$ be the first epsilon number after $\Omega$. The **Bachmann-Howard ordinal** is $\psi(\varepsilon_{\Omega + 1})$.
 :::
 
-The next epsilon number is the limit of $\Omega + 1$, $\omega^{\Omega + 1}$, $\omega^{\omega^{\Omega + 1}}, \dots$, so the [[bachmann-howard-ordinal]] is the limit of the values of $\psi$ at these places. There the walk stops for good. No $D_{\zeta}$ with $\zeta < \Omega$ has a member from $\varepsilon_{\Omega + 1}$ on, so $\psi$ is constant from there. Other books use other functions $\psi$ or $\vartheta$ and reach the same ordinal. The survey [@rathjensieg2024, Section 5.3.1] has our function in a more general form, and [@freund2022, Section 3] works with a function $\vartheta$.
+The next epsilon number is the limit of $\Omega + 1$, $\omega^{\Omega + 1}$, $\omega^{\omega^{\Omega + 1}}, \dots$, so the [[bachmann-howard-ordinal]] is the limit of the values of $\psi$ at these places. There the walk stops for good. No $D_{\zeta}$ with $\zeta < \Omega$ has a member from $\varepsilon_{\Omega + 1}$ on, so $\psi$ is constant from there. Other books use other functions $\psi$ or $\vartheta$ and reach the same ordinal, as the notes of this chapter explain. The survey [@rathjensieg2024, Section 5.3.1] has our function in a more general form, and [@freund2022, Section 3] works with a function $\vartheta$.
 
 ::: check chk:impd-collapsing
 

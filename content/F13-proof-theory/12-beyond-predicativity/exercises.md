@@ -69,7 +69,7 @@ Anna and Ben move in turns, and each position has at least one move. Anna wins a
 Show that $\mathsf{ID}_1$ proves $\mathrm{Con}_{\mathsf{PA}}$. Use @thm:impd-lower, @lem:onot-ti-descent and @thm:gent-consistency. What has to be formalized in $\mathsf{ID}_1$?
 :::
 
-::: exercise exr:impd-gammas {level=4 source=rathjensieg2024}
+::: exercise exr:impd-gammas {level=4}
 Let $\Gamma_{\alpha}$ be the ordinal number $\alpha$ in the list of all $\eta$ with $\varphi_{\eta}(0) = \eta$, and let $\kappa$ be the least ordinal with $\Gamma_{\kappa} = \kappa$.
 
 1. Why is $\alpha \mapsto \Gamma_{\alpha}$ a normal function? Show that $\alpha < \Gamma_{\alpha}$ for $\alpha < \kappa$.

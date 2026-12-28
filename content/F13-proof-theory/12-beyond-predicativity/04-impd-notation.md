@@ -30,7 +30,7 @@ Three expressions as trees: $\psi(\Omega + \psi(\Omega))$, $\psi(\Omega \cdot 2)
 
 ## The theorem
 
-Each notation has a *value*: read its signs as ordinals and operations. We have to show that the order of the signs is the order of the values, and that nothing is missing.
+Each notation has a *value*: read its signs as ordinals and operations.
 
 ::: theorem thm:impd-notation (Notations for the ordinals that are built) {lean="none: planned in math3-lean with an own type of codes"}
 
@@ -43,11 +43,16 @@ Each notation has a *value*: read its signs as ordinals and operations. We have 
 ::: proof
 The proof is in set theory. We write $a$ also for the value of $a$. All values are below $\varepsilon_{\Omega + 1}$, since the values of $\psi$ are countable.
 
-*Step 1: the condition of normal form.* Let $a$ be a notation for which part 1 holds for all pairs of notations in $a$, together with $a$. We show that
+*Step 1: the condition of normal form.* We write $|a|$ for the size of $a$. Let $a$ be a notation such that part 1 holds for all pairs of notations of size at most $|a|$. We show by induction on $|a|$ that
 $$ a \in C(a) \quad \Longleftrightarrow \quad b < a \text{ for all } \psi(b) \text{ in } K(a) . $$ {#eq:impd-normal-psi}
-Let the right side hold. If $\psi(b) \in K(a)$, then $\psi(b)$ is a smaller notation, so by induction $b \in C(b) \subseteq C(a)$, and $\psi(b) \in C(a)$. And $a$ is made from $K(a)$, $0$ and $\Omega$ by sums and powers of $\omega$. Now let $a \in C(a) = D_{\psi(a)}$. By part 1 of @lem:impd-closed this set contains with $a$ the terms of its normal form and their exponents. In this way we reach each $\psi(b)$ in $K(a)$. So $\psi(b) < \psi(a)$, and hence $b < a$.
+Let the right side hold, and let $\psi(b) \in K(a)$. Since $\psi(b)$ is a notation and $|b| < |a|$, we have $b \in C(b)$ by induction. From $b < a$ we get $b \in C(a)$ and then $\psi(b) \in C(a)$. And $a$ is made from $K(a)$, $0$ and $\Omega$ by sums and powers of $\omega$, so $a \in C(a)$. Now let $a \in C(a) = D_{\psi(a)}$. By part 1 of @lem:impd-closed this set contains with $a$ the terms of its normal form and their exponents. In this way we reach each $\psi(b)$ in $K(a)$. So $\psi(b) < \psi(a)$, and hence $b < a$.
 
-*Step 2: part 1.* We use induction on the common size of $a$ and $b$, and show that the rules in part 3 of @def:impd-notation are true for the values. Then the claim follows, since exactly one of $a < b$, $a = b$ and $b < a$ holds for expressions and for ordinals. Sums of powers of $\omega$ are compared as in @prop:oar-normal-compare. For $\omega^a$ and $\omega^b$ the claim is clear, and also for $\omega^a$ and $e = \omega^e$. If $\psi(a)$ and $\psi(b)$ are terms with $a < b$, then $a \in C(a) \subseteq C(b)$ by step 1. So $\psi(a) < \psi(b)$. And $\psi(a) < \Omega$.
+*Step 2: part 1.* We use induction on the larger one of the two sizes, and for the same larger size on their sum. We show that the rules in part 3 of @def:impd-notation are true for the values. This is enough, since exactly one of $a < b$, $a = b$ and $b < a$ holds for expressions and for ordinals.
+
+- *Two sums, not both a single term.* Two terms of different sums have a smaller sum of sizes, and two terms of the same sum have smaller sizes. So the order of the terms is that of their values, and @prop:oar-normal-compare applies.
+- *$\omega^a$ and $\omega^b$.* Both sizes are smaller for $a$ and $b$.
+- *$\omega^a$ and $e = \omega^e$.* For $a$ and $e$ the larger size does not go up, and the sum goes down.
+- *$\psi(a)$ and $\psi(b)$ with $a < b$.* For $a$ and $b$, and for all pairs in step 1 for $a$, the larger size is smaller. So $a \in C(a) \subseteq C(b)$, and $\psi(a) < \psi(b)$. And always $\psi(a) < \Omega$.
 
 *Step 3: part 2.* Let $N$ be the set of all values. If $\psi(a)$ is a notation, then $a < \varepsilon_{\Omega + 1}$. So by induction on the size $N \subseteq C(\varepsilon_{\Omega + 1})$. For the other direction we show $C(\alpha) \subseteq N$ by induction on $\alpha \le \varepsilon_{\Omega + 1}$. It is enough that $N \cap C(\alpha)$ has the three properties of $C(\alpha)$ in @def:impd-psi. The first two are clear: in a sum the terms before a larger one vanish, and $\omega^e = e$. For the third let $\xi < \alpha$ be in $N \cap C(\alpha)$. The set $C(\xi)$ has members above $\xi$, since $\Omega$, $\omega^{\Omega + 1}$, $\omega^{\omega^{\Omega + 1}}, \dots$ have no bound below $\varepsilon_{\Omega + 1}$. Let $\xi'$ be the least member of $C(\xi)$ with $\xi' \ge \xi$. No member of $C(\xi) = D_{\psi(\xi)}$ is between $\xi$ and $\xi'$. So $\psi(\xi)$ has @eq:impd-psi-least for $\xi'$ too, and $\psi(\xi') = \psi(\xi)$. Then $C(\xi') = C(\xi)$ contains $\xi'$. By the hypothesis for $\xi$, the ordinal $\xi'$ has a notation $a$. By step 1 $\psi(a)$ is a notation, and its value is $\psi(\xi)$.
 

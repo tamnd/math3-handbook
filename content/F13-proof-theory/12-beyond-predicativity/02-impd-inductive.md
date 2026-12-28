@@ -2,7 +2,7 @@
 title: The theory of one inductive definition
 ---
 
-The rumor and the game have the same shape. There is a set of possible members, and there is a step that takes a set and gives the things that come in when all of the set is in already. The two views always agree, and the view from outside can be written as axioms.
+The rumor and the game have the same shape. There is a set of possible members, and there is a step that takes a set and gives the things that come in when all of the set is in already.
 
 ## Operators and their stages
 
