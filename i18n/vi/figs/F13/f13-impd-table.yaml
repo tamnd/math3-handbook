@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-impd-table.py in Vietnamese.
+'$\mathsf{ATR}_0$, universes without W-types': '$\mathsf{ATR}_0$, các vũ trụ không có kiểu W'
+'$\mathsf{ID}_1$, $\Pi^1_1\text{-}\mathsf{CA}_0$ without parameters': '$\mathsf{ID}_1$, $\Pi^1_1\text{-}\mathsf{CA}_0$ không có tham số'
+'$\Delta^1_2\text{-}\mathsf{CA} + \mathsf{BI}$, one universe with W-types': '$\Delta^1_2\text{-}\mathsf{CA} + \mathsf{BI}$, một vũ trụ có kiểu W'
+alt:
+  f13-impd-table: "Bảy thanh xếp chồng lên nhau, và mỗi thanh dài hơn thanh ở ngay dưới nó. Số thứ tự đứng ở bên trái thanh của nó, còn các lý thuyết nằm trong thanh. Từ dưới lên: omega mũ omega với hai lý thuyết yếu nhất của Chương 10; epsilon không với số học Peano và tiên đề nội hàm số học; Gamma không với đệ quy siêu hạn số học và lý thuyết kiểu có các vũ trụ nhưng không có kiểu W; rồi đến thanh có màu, là số thứ tự Bachmann-Howard với lý thuyết một định nghĩa quy nạp và tiên đề nội hàm không có tham số. Phía trên nó là tiên đề nội hàm cho một lượng từ trên các tập hợp với hữu hạn lần định nghĩa lặp lại, cũng tiên đề nội hàm ấy cùng với quy nạp thanh, và ở trên cùng là tiên đề nội hàm mạnh hơn kế tiếp cùng với quy nạp thanh và lý thuyết kiểu có một vũ trụ và kiểu W."

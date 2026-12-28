@@ -43,7 +43,7 @@ How large is $\delta$? A function that takes heights to countable heights and ke
 
 An *operator* $\mathcal{H}$ takes a set $X$ of ordinals to a set $\mathcal{H}(X)$, the ordinals that can be built from $X$ in a certain way. We write $\mathcal{H} \vdash^{\alpha}_{\rho} \Gamma$ for a derivation of the height $\alpha$ and the cut rank $\rho$ that is *controlled* by $\mathcal{H}$. This means that $\alpha$ and all $\gamma$ in signs $I^{< \gamma}$ of $\Gamma$ are in $\mathcal{H}(\emptyset)$. The same holds at the premises, with one change. At the premise number $\gamma$ of a rule with many premises, $\gamma$ is known too, and the ordinals have to be in $\mathcal{H}(\{ \gamma \})$. In rule 1 the witness $\gamma$ has to be in $\mathcal{H}(\emptyset)$, and it has to be smaller than the height.
 
-Freund's function $\vartheta$ has countable values and the same task as our $\psi$, but it is another function. His set $\mathcal{H}_\eta(X)$ contains all that one can build from $X$ and $\Omega$ with sums, powers of $\omega$, and $\vartheta(\xi)$ for $\xi \le \eta$ [@freund2022, Definition 3.10]. All ordinals are notations below $\varepsilon_{\Omega + 1}$.
+Freund's function $\vartheta$ has countable values and the same task as our $\psi$, but it is another function. His set $\mathcal{H}_\eta(X)$ contains all that one can build from $X$ and $\Omega$ with sums, powers of $\omega$, and $\vartheta(\xi)$ for $\xi \le \eta$ [@freund2022, Definition 3.10]. All ordinals here are notations below $\varepsilon_{\Omega + 1}$.
 
 ::: theorem thm:impd-collapsing (Collapsing) {lean="none: stated without proof"}
 Let $\Gamma$ be a sequent in which no formula contains $\neg I^{< \Omega}(t)$. If $\mathcal{H}_0 \vdash^{\beta}_{\Omega + 1} \Gamma$, then
