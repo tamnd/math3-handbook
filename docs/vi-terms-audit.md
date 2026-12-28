@@ -7063,6 +7063,11 @@ Words that need a choice:
 | nine lemma (three by three diagram) | bổ đề chín |
 | leading vector (of a row); second difference; punctured spectrum | vectơ hệ số đầu; sai phân cấp hai; phổ thủng |
 | gap (a section that no form gives); skew lines; punctured cone; evaluation map | khoảng hở; đường thẳng chéo nhau; nón thủng; ánh xạ lấy giá trị |
+| Taylor resolution | giải thức Taylor |
+| triangulated space; triangulation | không gian được tam giác phân; phép tam giác phân |
+| linkage; C is linked to D by X | sự liên kết; C liên kết với D qua X |
+| commutator | giao hoán tử |
+| local duality | đối ngẫu địa phương |
 
 Terms that the plan homes, by chapter. The short words đường cong siêu eliptic, đường cong chính tắc and số tự giao are forms of concepts of G6 and G7, so three terms below are longer. The text may write the short word after the first use.
 
