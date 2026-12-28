@@ -10,7 +10,7 @@ H. Bachmann used uncountable ordinals to name countable ones in 1950 [@bachmann1
 
 ## Other conventions
 
-There are many functions with the names $\psi$ and $\vartheta$. The survey of Buchholz compares them [@buchholz2016]. Freund's $\vartheta$ and our $\psi$ lead to the same ordinal at the end [@freund2022, Section 3], but different terms always have different values under $\vartheta$, and $\psi$ is constant on long intervals. So look at the definition before you compare two books. Freund and the survey also define $\mathsf{ID}_1$ without the sign $X$.
+There are many functions with the names $\psi$ and $\vartheta$. Buchholz wrote a survey of such systems [@buchholz2016]. Freund's $\vartheta$ and our $\psi$ lead to the same ordinal at the end [@freund2022, Section 3], but different terms always have different values under $\vartheta$, and $\psi$ is constant on long intervals. So look at the definition before you compare two books. Freund and the survey also define $\mathsf{ID}_1$ without the sign $X$.
 
 ## Where it goes
 

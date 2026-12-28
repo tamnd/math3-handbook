@@ -103,6 +103,36 @@ func TestSizeTwo(t *testing.T) {
 	}
 }
 
+// TestLargest has the facts of exr:impd-list: the largest notations of each size, and Gamma_0.
+func TestLargest(t *testing.T) {
+	largest := []Notation{{}, Omega, Add(Omega, Omega)}
+	for n := 3; n <= 7; n++ {
+		largest = append(largest, Pow(largest[n-1]))
+	}
+	for n := 1; n <= 7; n++ {
+		list, err := All(n)
+		if err != nil {
+			t.Fatal(err)
+		}
+		slices.SortFunc(list, Compare)
+		if got := list[len(list)-1]; Compare(got, largest[n]) != 0 {
+			t.Errorf("size %d: the largest is %v, want %v", n, got, largest[n])
+		}
+		i, _ := slices.BinarySearchFunc(list, Omega, Compare)
+		if n == 3 && len(list)-i != 13 {
+			t.Errorf("%d notations of size 3 from Omega on, want 13", len(list)-i)
+		}
+		if n >= 2 {
+			if want := psiOf(t, largest[n-1]); Compare(list[i-1], want) != 0 {
+				t.Errorf("size %d: the largest below Omega is %v, want %v", n, list[i-1], want)
+			}
+		}
+	}
+	if g := psiOf(t, omegaPow(Omega)); Compare(g, psiOf(t, largest[4])) != 0 || g.Size() != 5 {
+		t.Errorf("Gamma_0 is %v of size %d", g, g.Size())
+	}
+}
+
 // value returns the code of Chapter 11 for a notation below Omega, as lem:impd-step gives it. It is not defined, and
 // returns false, if an exponent of Omega in an argument of psi is Omega or larger, since the value can then be Gamma_0
 // or larger.
