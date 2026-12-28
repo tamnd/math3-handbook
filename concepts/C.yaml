@@ -7894,4 +7894,54 @@
     vi: [các phiếm hàm tích phân lồi, phiếm hàm tích phân]
   home: C17/02-convex-functions-conjugates/08-lcvf-integral
   prerequisites: [lebesgue-integral, lp-space, convex-conjugate]
+# C17 Convex Analysis, Chapter 3 Subdifferentials
+- id: epsilon-subdifferential
+  term:
+    en: '$\varepsilon$-subdifferential'
+    vi: '$\varepsilon$-dưới vi phân'
+  forms:
+    en: ['$\varepsilon$-subdifferentials', '$\varepsilon$-subgradient', '$\varepsilon$-subgradients', approximate subgradient, approximate subgradients]
+    vi: ['$\varepsilon$-dưới gradient', dưới gradient xấp xỉ]
+  home: C17/03-subdifferentials/04-cvsd-epsilon
+  prerequisites: [subdifferential, convex-conjugate]
+  mathlib: none
+- id: ekeland-variational-principle
+  term:
+    en: Ekeland's variational principle
+    vi: nguyên lý biến phân Ekeland
+  forms:
+    en: [Ekeland's principle, variational principle of Ekeland]
+    vi: [nguyên lý Ekeland]
+  home: C17/03-subdifferentials/05-cvsd-ekeland
+  prerequisites: [complete-metric-space]
+  mathlib: none
+- id: cyclically-monotone-set
+  term:
+    en: cyclically monotone set
+    vi: tập đơn điệu tuần hoàn
+  forms:
+    en: [cyclically monotone, cyclically monotone sets]
+    vi: [đơn điệu tuần hoàn, các tập đơn điệu tuần hoàn]
+  home: C17/03-subdifferentials/06-cvsd-cyclic
+  prerequisites: [subdifferential]
+  mathlib: none
+- id: asplund-space
+  term:
+    en: Asplund space
+    vi: không gian Asplund
+  forms:
+    en: [Asplund spaces]
+    vi: [các không gian Asplund]
+  home: C17/03-subdifferentials/07-cvsd-differentiability
+  prerequisites: [banach-space, frechet-derivative, g-delta-set]
+  mathlib: none
+- id: duality-mapping
+  term:
+    en: duality mapping
+    vi: ánh xạ đối ngẫu chuẩn tắc
+  forms:
+    en: [duality map, duality mappings]
+    vi: [các ánh xạ đối ngẫu chuẩn tắc]
+  home: C17/03-subdifferentials/08-cvsd-duality-mapping
+  prerequisites: [normed-dual-space, subdifferential]
   mathlib: none

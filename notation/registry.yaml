@@ -12276,6 +12276,9 @@ symbols:
     concept: canonical-embedding-bidual
     volume: N7
     local:
+      - scope: C17/03-subdifferentials
+        meaning: 'the duality mapping of a normed space, J(x) = \lVert x \rVert \partial \lVert \cdot \rVert (x) in X^*'
+        concept: duality-mapping
       - meaning: the centring matrix I - (1/n) 1 1^T of a data matrix with n rows
         scope: C5
       - scope: C5/08-mixture-models
@@ -21967,4 +21970,13 @@ symbols:
   - latex: 'I_\varphi'
     meaning: the integral functional of an integrand \varphi
     concept: convex-integral-functional
+    volume: C17
+  # C17 Convex Analysis, Chapter 3
+  - latex: '\partial_\varepsilon .(.)'
+    meaning: 'the epsilon-subdifferential of a convex function f at a point x, as \partial_\varepsilon f(x)'
+    concept: epsilon-subdifferential
+    volume: C17
+  - latex: ".'(.; .)"
+    meaning: 'the one-sided directional derivative of a convex function f at x along d, as f''(x; d)'
+    concept: directional-derivative
     volume: C17
