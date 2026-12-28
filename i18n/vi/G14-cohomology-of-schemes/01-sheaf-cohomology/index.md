@@ -1,7 +1,7 @@
 ---
 title: "Đối đồng điều của bó theo hàm tử dẫn xuất"
 source: content/G14-cohomology-of-schemes/01-sheaf-cohomology/index.md
-source_hash: "570ee2c1"
+source_hash: "57f78c90"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,4 +32,4 @@ Sau chương này bạn có thể:
 
 Từ A10 bạn cần các hàm tử dẫn xuất, đối đồng điều của bó và các dãy Mayer-Vietoris (Chương 4), và các giải thức nội xạ (Chương 3). Bạn cũng cần đối giới hạn lọc của các phức (@prop:lexh-filtered), các hàm tử Ext (Chương 5) và dãy phổ Leray với góc thấp của nó (@thm:grss-leray, @prop:grss-edges). Từ F6 bạn cần bó, thớ của bó và ảnh trực tiếp (Chương 12).
 
-Từ G13 bạn cần các bó môđun (@def:qcoh-module, @prop:qcoh-abelian), các bó tựa mạch lạc (@thm:qcoh-affine), các lược đồ con đóng và iđêan của chúng (@thm:qcoh-closed), các bó $\mathcal{O}(d)$ trên không gian xạ ảnh (@thm:qcoh-sections) và nhóm Picard (@def:lbd-picard, @prop:lbd-transition). Từ A7 bạn cần các không gian bất khả quy, các không gian Noether và số chiều của chúng (Chương 1). Một ví dụ dùng kết quả rằng một đường cong bậc ba không có hàm nào mà cực điểm duy nhất là một cực điểm đơn (@cor:cdiv-one-pole). Các bài tập dùng các môđun xạ ảnh, các môđun nội xạ và phép nâng các lũy đẳng (A6, Chương 3, 7 và 12), và kết quả rằng các môđun phẳng trình bày hữu hạn là xạ ảnh (@prop:flt-projective).
+Từ G13 bạn cần các bó môđun (@def:qcoh-module, @prop:qcoh-abelian), các bó tựa mạch lạc (@thm:qcoh-affine), các lược đồ con đóng và iđêan của chúng (@thm:qcoh-closed), các bó $\mathcal{O}(d)$ trên không gian xạ ảnh (@thm:qcoh-sections) và nhóm Picard (@def:lbd-picard, @prop:lbd-transition). Từ A7 bạn cần các không gian bất khả quy, các không gian Noether và số chiều của chúng (Chương 1). Một ví dụ dùng kết quả rằng một đường cong bậc ba trơn không có hàm nào mà cực điểm duy nhất là một cực điểm đơn (@cor:cdiv-one-pole). Các bài tập dùng các môđun xạ ảnh, các môđun nội xạ và phép nâng các lũy đẳng (A6, Chương 3, 7 và 12), và kết quả rằng các môđun phẳng trình bày hữu hạn là xạ ảnh (@prop:flt-projective).
