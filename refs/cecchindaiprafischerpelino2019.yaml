@@ -1,0 +1,14 @@
+key: cecchindaiprafischerpelino2019
+type: article
+authors: [Alekos Cecchin, Paolo Dai Pra, Markus Fischer, Guglielmo Pelino]
+last_names: [Cecchin, Dai Pra, Fischer, Pelino]
+title: "On the Convergence Problem in Mean Field Games: A Two State Model without Uniqueness"
+journal: SIAM Journal on Control and Optimization
+volume: 57
+number: 4
+year: 2019
+pages: 2443-2466
+doi: 10.1137/18M1222454
+url: https://arxiv.org/abs/1810.05492
+open: true
+note: For a mean field game with the two states -1 and 1 and exactly three equilibria, the games with N players select one of them as N grows, and the value functions tend to the entropy solution of a scalar conservation law.

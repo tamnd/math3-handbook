@@ -1,0 +1,12 @@
+key: lasrylions2007
+type: article
+authors: [Jean-Michel Lasry, Pierre-Louis Lions]
+title: Mean field games
+journal: Japanese Journal of Mathematics
+volume: 2
+number: 1
+year: 2007
+pages: 229-260
+doi: 10.1007/s11537-007-0657-8
+open: false
+note: Introduces mean field games as the limit of games with many identical players. The equilibrium couples a backward equation of Hamilton, Jacobi and Bellman for the value of a player to a forward equation of Fokker and Planck for the law of the players, and is unique under a monotonicity condition.

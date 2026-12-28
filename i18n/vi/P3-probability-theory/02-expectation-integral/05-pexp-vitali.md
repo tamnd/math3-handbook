@@ -1,7 +1,7 @@
 ---
 title: Định lý Vitali và bổ đề Scheffé
 source: content/P3-probability-theory/02-expectation-integral/05-pexp-vitali.md
-source_hash: "cfabb900"
+source_hash: "a9ac537d"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ $$ \sup_{A} |P_n(A) - P(A)| = \frac12 \int |f_n - f| \, d\mu \to 0 . $$ {#eq:pex
 1. Vì $|x| = 2x^+ - x$ nên $|X - X_n| = 2(X - X_n)^+ - (X - X_n)$. Biến $(X - X_n)^+$ tiến tới $0$ hầu chắc chắn và nằm giữa $0$ và $X$, một biến khả tích. Theo định lý hội tụ bị trội, $\mathbb{E}[(X - X_n)^+] \to 0$. Ngoài ra $\mathbb{E}[X - X_n] \to 0$ theo giả thiết. Vậy $\mathbb{E}|X - X_n| \to 0$.
 
 2. Khẳng định thứ nhất là phần 1 trên không gian đo $(S, \mu)$, với $\int f_n \, d\mu = \int f \, d\mu = 1$; chứng minh trên không dùng $\mu(S) = 1$, mà chỉ dùng việc $f$ khả tích. Với một biến cố $A$, $P_n(A) - P(A) = \int_A (f_n - f) \, d\mu$. Đại lượng này lớn nhất khi $A = \{f_n > f\}$, và khi đó nó bằng $\int (f_n - f)^+ \, d\mu$. Vì $\int (f_n - f) \, d\mu = 0$, phần dương và phần âm có tích phân bằng nhau, mỗi tích phân bằng $\frac12 \int |f_n - f| \, d\mu$. Cận tương tự cũng đúng cho $P(A) - P_n(A)$.
+:::
+
+::: lean prop:pexp-scheffe
 :::
 
 Vế trái của @eq:pexp-total-variation là [[total-variation-distance]] giữa $P_n$ và $P$, như trong P1, Chương 12. Nó kiểm soát xác suất của mọi biến cố cùng một lúc, nên nó mạnh hơn nhiều so với hội tụ theo phân phối, và hội tụ theo phân phối là tất cả những gì định lý giới hạn trung tâm cho ta.

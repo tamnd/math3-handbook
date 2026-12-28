@@ -2003,7 +2003,7 @@ volumes:
     budget: 400
     prerequisites: [D2, D3]
     msc: ["06A", "06B", "06C", "05B", "52C"]
-    status: planned
+    status: writing
   - code: D14
     title: Computational Complexity
     slug: computational-complexity
@@ -2147,7 +2147,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 3
-    budget: 466
+    budget: 507
     prerequisites: [P1, N6]
     msc: ["60A", "60F", "60G"]
     status: released

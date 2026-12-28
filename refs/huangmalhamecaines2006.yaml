@@ -1,0 +1,12 @@
+key: huangmalhamecaines2006
+type: article
+authors: [Minyi Huang, Roland P. Malhamé, Peter E. Caines]
+title: "Large population stochastic dynamic games: closed-loop McKean-Vlasov systems and the Nash certainty equivalence principle"
+journal: Communications in Information and Systems
+volume: 6
+number: 3
+year: 2006
+pages: 221-252
+doi: 10.4310/CIS.2006.v6.n3.a5
+open: false
+note: Studies games of many players with weak coupling through the mean of the population. Each player solves a control problem against a given mean, and the mean that these controls produce must be the given one. The resulting controls form approximate Nash equilibria when the number of players is large.

@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-hjb-lqr-paths.py in Vietnamese.
+alt:
+  p6-hjb-lqr-paths: "Sáu đường cong gồ ghề theo thời gian từ 0 đến 5, đều bắt đầu ở độ cao 2, có ba màu, mỗi màu gồm một đường nét mảnh và một đường nét đậm. Các đường nét mảnh đi lang thang giữa khoảng -0.4 và 2.45. Các đường nét đậm hạ về phía 0 trong khoảng hai đơn vị thời gian rồi chuyển động giữa khoảng -1 và 1."

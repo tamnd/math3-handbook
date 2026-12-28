@@ -50,6 +50,9 @@ The map $D \colon [0, 1) \to \{0, 1\}^{\mathbb{N}}$ is measurable from the Borel
 By @eq:pspace-dyadic, $D^{-1}(C(a_1, \ldots, a_n))$ is an interval, so a Borel set. The cylinders generate $\mathcal{F}_A$, so $D$ is measurable by @prop:pspace-measurable-generator. The set function $A \mapsto \lambda(D^{-1}(A))$ is a probability: preimages keep complements and disjoint unions, and $\lambda$ is countably additive. On a cylinder of length $n$ it gives the length $2^{-n}$ of the interval of @eq:pspace-dyadic, which is @eq:pspace-fair. Uniqueness is @thm:pspace-law-unique, since the cylinders and $\emptyset$ form a π-system that generates $\mathcal{F}_A$.
 :::
 
+::: lean prop:pspace-three-models
+:::
+
 So the product model exists, and the model of binary digits is the product model seen through the map $D$. In the language of @sec:pspace-laws, the sequence of digits is a random element of $\{0, 1\}^{\mathbb{N}}$, and its law is $\mathbb{P}_A$.
 
 ## Events of the whole sequence
