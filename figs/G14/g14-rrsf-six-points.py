@@ -39,10 +39,10 @@ def six_points(c):
     pts = [(A * float(x), float(y)) for x, y in SIX]
     a, b = np.array(pts[0]), np.array(pts[1])
     u = (b - a) / np.linalg.norm(b - a)
-    c.segment(a - 0.7 * u, b + 2.6 * u, color="series1", width=1.4)
+    c.segment(a - 0.7 * u, b + 3.35 * u, color="series1", width=1.4)
     for i, p in enumerate(pts, 1):
         c.point(p, color="ink", r=2.6)
-        pos = {1: "above", 2: "above right", 3: "above right", 4: "right", 5: "below", 6: "below left"}[i]
-        c.label(p, f"P_{i}", pos=pos, size="small", gap=4.5)
-    c.label(b + 2.6 * u, r"L - E_1 - E_2", pos="right", size="small", color="series1")
+        pos = {1: "above", 2: "above", 3: "above right", 4: "right", 5: "below", 6: "below left"}[i]
+        c.label((p[0] - 0.06 * (i == 2), p[1]), f"P_{i}", pos=pos, size="small", gap=4.5)
+    c.label((a + b) / 2, r"L - E_1 - E_2", pos="below left", size="small", color="series1")
     c.label((A * np.cos(-2.9) - 0.15, np.sin(-2.9)), r"2L - E_2 - \dots - E_6", pos="left", size="small", color="series2")

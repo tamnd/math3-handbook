@@ -19,8 +19,8 @@ ALT = ("Left: a parabola C' that meets the vertical line E in two points, one ab
 
 @figure("g14-rrsf-blow-up", size=(FULL, 2.4), alt=ALT)
 def blow_up(c):
-    c.segment((0, -1.75 * K), (0, 1.75 * K), color="accent", width=1.5)
-    c.label((0, 1.78 * K), "E", pos="above", size="small", color="accent")
+    c.segment((0, -1.75 * K), (0, 1.75 * K), color="series3", width=1.5)
+    c.label((0, 1.78 * K), "E", pos="above", size="small", color="series3")
     for a, b, col in ((-1.45, -0.5, "series2"), (-0.5, 0.5, "muted"), (0.5, 1.45, "series1")):
         t = np.linspace(a, b, 41)
         c.polyline([(1.6 * K * (u * u - 1), K * u) for u in t], color=col, width=1.4)
@@ -28,8 +28,8 @@ def blow_up(c):
     for s, col in ((1, "series1"), (-1, "series2")):
         c.point((0, K * s), color=col, r=2.8)
     c.label((-1.62 * K, 0), "C'", pos="left", size="small")
-    c.point((S, 0), color="accent", r=2.8)
-    c.label((S + 0.18, 0), "x", pos="right", size="small", color="accent")
+    c.point((S, 0), color="series3", r=2.8)
+    c.label((S + 0.18, 0), "x", pos="right", size="small", color="series3")
     c.label((S - K - 0.05, 0), "C", pos="left", size="small")
     c.arrow((3.0, 0), (4.7, 0), width=0.9)
     c.label((3.85, 0.08), r"\pi", pos="above", size="small")

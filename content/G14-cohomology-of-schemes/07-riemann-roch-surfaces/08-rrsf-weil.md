@@ -49,8 +49,8 @@ Let $k$ be an algebraic closure of $\mathbb{F}_q$. Then $\overline{C} = C \times
 
 Let $X = \overline{C} \times_k \overline{C}$, let $\Delta$ be the diagonal and $\Gamma$ the image of the closed immersion $(\operatorname{id}, F) : \overline{C} \to X$ (@fig:rrsf-frobenius). Both are curves on $X$ that are isomorphic to $\overline{C}$.
 
-::: figure fig:rrsf-frobenius {fig=g14-rrsf-frobenius width=0.9}
-The diagonal $\Delta$ and the graph $\Gamma$ of the Frobenius morphism on $\overline{C} \times \overline{C}$, for $q = 3$. The dots are the points of $C$ over $\mathbb{F}_3$. A horizontal fibre $F_1$ meets $\Gamma$ in one point with multiplicity $3$, and a vertical fibre $F_2$ meets $\Gamma$ once.
+::: figure fig:rrsf-frobenius {fig=g14-rrsf-frobenius width=0.62}
+The diagonal $\Delta$ and the graph $\Gamma$ of the Frobenius morphism on $\overline{C} \times \overline{C}$ for $q = 3$, drawn as the real curves $y = x$ and $y = x^3$. The dots stand for the points of $C$ over $\mathbb{F}_3$. A horizontal fibre $F_1$ meets $\Gamma$ in one point with multiplicity $3$, and a vertical fibre $F_2$ meets $\Gamma$ once.
 :::
 
 ## The bound
@@ -120,7 +120,7 @@ func Points(p int, f ...int) int {
 ::: example ex:rrsf-points (Small curves)
 
 1. Take $y^2 = x^3 + x + 1$ over $\mathbb{F}_5$. The discriminant is $-16(4 + 27) = -496 \equiv 4$, so the curve is smooth, and $g = 1$. For $x = 0, 1, 2, 3, 4$ the right side is $1, 3, 1, 1, 4$. The squares are $0, 1, 4$. So there are $2 + 0 + 2 + 2 + 2 = 8$ points and the one at infinity, hence $N = 9$. The bound allows $2 \leq N \leq 10$, since $2\sqrt{5} = 4.47\dots$.
-2. The program finds $N$ for more curves of genus $1$ (@fig:rrsf-weil).
+2. The program finds $N$ for more curves of genus $1$. For all primes $5 \leq p \leq 47$ each whole number that the bound allows occurs (@fig:rrsf-weil).
 
    | $p$ | $5$ | $5$ | $7$ | $7$ | $11$ | $13$ | $13$ |
    |---|---|---|---|---|---|---|---|
@@ -130,10 +130,6 @@ func Points(p int, f ...int) int {
 
 3. The curve $y^2 = x^5 + 1$ of @ex:rrcv-genus-two has the genus $2$ for $p \neq 2, 5$. Over $\mathbb{F}_3$, $\mathbb{F}_7$, $\mathbb{F}_{11}$ and $\mathbb{F}_{13}$ it has $4$, $8$, $8$ and $14$ points. For $p = 3, 7, 13$ the number $5$ is prime to $p - 1$. So $x \mapsto x^5$ is a bijection of $\mathbb{F}_p$, and $N = p + 1$. For $p = 11$ the values of $x^5$ are $0$, five times $1$ and five times $-1$. The equations $y^2 = 1, 2, 0$ have $2, 0, 1$ solutions, so $N = 2 + 0 + 5 + 1 = 8$.
 4. The bound can be reached. The curve $y^3 + y = x^4$ over $\mathbb{F}_9$ has the genus $3$ and $28 = 9 + 1 + 2 \cdot 3 \cdot 3$ points (@ex:rrcv-artin-schreier).
-:::
-
-::: figure fig:rrsf-weil {fig=g14-rrsf-weil width=0.98}
-The numbers of points of all smooth curves $y^2 = x^3 + ax + b$ over $\mathbb{F}_p$, for the primes $5 \leq p \leq 47$. They lie between the two dashed curves $p + 1 \pm 2\sqrt{p}$, and each whole number between them occurs.
 :::
 
 ::: check chk:rrsf-weil
