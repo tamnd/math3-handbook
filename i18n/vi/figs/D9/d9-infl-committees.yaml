@@ -1,0 +1,5 @@
+# The labels of figs/D9/d9-infl-committees.py in Vietnamese.
+'result': 'kết quả'
+'committees': 'ủy ban'
+alt:
+  d9-infl-committees: "Chín chấm trên một hàng, nằm trong ba khung, mỗi khung ba chấm, ghi từ x_1 đến x_9. Chấm tô kín là phiếu “đúng”, chấm rỗng là phiếu “sai”: x_1, x_2, x_4, x_5 và x_9 được tô kín. Các đường nối đi từ ba người bỏ phiếu của mỗi khung lên một chấm phía trên, là kết quả của ủy ban: hai kết quả đầu được tô kín, kết quả thứ ba là chấm rỗng. Các đường nối đi từ ba chấm này lên một chấm tô kín ở trên cùng, là kết quả chung. Các chấm x_1, x_2, x_4 và x_5 có vòng tròn bao quanh."
