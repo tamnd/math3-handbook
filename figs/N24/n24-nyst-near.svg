@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.63pt" height="158.02pt" viewBox="0 0 300.63 158.02">
 <!-- figure n24-nyst-near from figs/N24/n24-nyst-near.py, function near; fig:nyst-near -->
-<metadata id="m3-figure">{"name": "n24-nyst-near", "source": "figs/N24/n24-nyst-near.py", "function": "near", "labels": ["fig:nyst-near"], "sha256": "bee8b0eecc405e4fb44c1879b45eb43c1c0d5efc4c84a8c7b138604074e73f9b", "alt": "An ellipse filled with small cells in shades of one colour. The darkest cells lie at the curve, most of them near the right end. The shades become lighter in rings towards the middle, and the lightest cells lie around the segment between the foci. Three dashed ellipses follow the rings. A cross near the right end lies between the outer dashed ellipse and the curve, close to the dashed one."}</metadata>
+<metadata id="m3-figure">{"name": "n24-nyst-near", "source": "figs/N24/n24-nyst-near.py", "function": "near", "labels": ["fig:nyst-near"], "sha256": "b7df03934e689c28ce59fe5bf9c6c0b0d0c182bf328af6605093d569544a66a4", "alt": "An ellipse filled with small cells in shades of one colour. The darkest cells lie at the curve, most of them near the right end. The shades become lighter in rings towards the middle, and the lightest cells lie around the segment between the foci. Three dashed ellipses follow the rings. A cross near the right end lies almost on the outer dashed ellipse, a little inside it."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.74 0 L 299.52 0 L 299.52 157.05 L 0.74 157.05 Z M 0.74 0 "/>

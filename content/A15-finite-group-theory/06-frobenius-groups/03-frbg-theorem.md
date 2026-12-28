@@ -2,7 +2,7 @@
 title: The theorem of Frobenius and Wielandt
 ---
 
-In $S_4$ let $H$ be a dihedral group of order 8. It is a Sylow 2-subgroup, and it has three conjugates. Two different conjugates meet in the group $V_4$ of the products of two transpositions. So $S_4$ is not a Frobenius group with the complement $H$. But the intersections are not arbitrary. They all lie in $V_4$, a normal subgroup of $H$. Is there still something like a kernel?
+In $S_4$ let $H$ be a dihedral group of order 8. It is a Sylow 2-subgroup, and it has three conjugates. Two different conjugates meet in the group $V_4$ of the identity and the products of two disjoint transpositions. So $S_4$ is not a Frobenius group with the complement $H$. But the intersections are not arbitrary. They all lie in $V_4$, a normal subgroup of $H$. Is there still something like a kernel?
 
 ## The theorem
 

@@ -29,7 +29,7 @@ The partition that the proof uses, for the group $U = A_4$ with $M = V_4$ and $K
 ::: example ex:frbg-fixed-vector (The hypothesis on the characteristic)
 Let $U = A_4$, $M = V_4$ and $K = \langle (1\ 2\ 3) \rangle$.
 
-1. Let $U$ act on $\mathbb{Q}^4$ by permuting the coordinates, and let $V$ be the subspace of the vectors with the sum of the coordinates equal to 0. The elements of $M$ do not all act as the identity. The lemma promises a vector fixed by $K$, and $(1, 1, 1, -3)$ is one.
+1. Let $U$ act on $\mathbb{Q}^4$ by permuting the coordinates, and let $V$ be the subspace of the vectors with the sum of the coordinates equal to 0. The elements of $M$ do not all act as the identity. The lemma promises a vector other than 0 that $K$ fixes, and $(1, 1, 1, -3)$ is one.
 2. Over a field of characteristic 2 the conclusion can fail. Let $\mathbb{F}_4 = \{0, 1, \omega, \omega^2\}$, and take the group of the matrices $\begin{pmatrix} a & b \\ 0 & a^{-1} \end{pmatrix}$ with $a \ne 0$ and $b$ in $\mathbb{F}_4$. It has order 12. The matrices with $a = 1$ form a normal subgroup $M$ of order 4, and the diagonal ones a subgroup $K$ of order 3. It is a Frobenius group. Now $K$ fixes only 0 in $\mathbb{F}_4^2$, since $\omega \ne 1$ and $\omega^{-1} \ne 1$. But the elements of $M$ do not act as the identity.
 :::
 

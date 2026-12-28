@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-nyst-interpolant.py in Vietnamese.
+alt:
+  n24-nyst-interpolant: "Hai đường cong đi lên với x từ 0 đến 1. Đường nét liền đi qua ba chấm tại x = 0, một phần hai và 1, ở các độ cao 1.13, 1.86 và 3.07. Đường nét đứt của hàm mũ nằm phía dưới đường này, từ 1 tại x = 0 đến 2.72 tại x = 1."

@@ -58,8 +58,8 @@ assert _m[0] > _m[1] > _m[2]
 
 ALT = ("An ellipse filled with small cells in shades of one colour. The darkest cells lie at the curve, most of them near "
        "the right end. The shades become lighter in rings towards the middle, and the lightest cells lie around the segment between the foci. "
-       "Three dashed ellipses follow the rings. A cross near the right end lies between the outer dashed ellipse and the "
-       "curve, close to the dashed one.")
+       "Three dashed ellipses follow the rings. A cross near the right end lies almost on the outer dashed ellipse, "
+       "a little inside it.")
 
 
 @figure("n24-nyst-near", size=(FULL * 0.8, 2.3), alt=ALT)
