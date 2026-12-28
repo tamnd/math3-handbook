@@ -25,7 +25,7 @@ Let $\mathcal{E}$ and $\mathcal{F}$ be bundles of positive rank on $X$, and $\al
 :::
 
 ::: proof
-Let $p' : P' \to X'$ and $f' : P' \to P$ be the projections of $P' = P \times_X X'$, and let $\xi'$ belong to $P'$.
+We compute on the projective bundle and push the result down to $X$. Let $p' : P' \to X'$ and $f' : P' \to P$ be the projections of $P' = P \times_X X'$, and let $\xi'$ belong to $P'$.
 
 1. By @prop:chgr-chern-rules and part 3 of @thm:chgr-pull-back
 $$ f_\ast p'_\ast(\xi'^m \cap p'^\ast\alpha') = p_\ast f'_\ast(\xi'^m \cap p'^\ast\alpha') = p_\ast(\xi^m \cap f'_\ast p'^\ast\alpha') = p_\ast(\xi^m \cap p^\ast f_\ast\alpha') . $$
@@ -36,7 +36,7 @@ $$ f_\ast p'_\ast(\xi'^m \cap p'^\ast\alpha') = p_\ast f'_\ast(\xi'^m \cap p'^\a
 
 4. Let $q : Q \to X$ be the space of lines in $\mathcal{F}$, with the class $\eta$, and $r : P \times_X Q \to X$. By the rules used in parts 1 and 2, $s_i(\mathcal{E}) \cap (s_j(\mathcal{F}) \cap \alpha) = r_\ast(\xi^a \cap \eta^b \cap r^\ast\alpha)$ with $a = \operatorname{rk}\mathcal{E} - 1 + i$ and $b = \operatorname{rk}\mathcal{F} - 1 + j$, and with the pull-backs of $\xi$ and $\eta$. By @thm:chgr-commute we may exchange them. In the same way $c_1(p^\ast\mathcal{L})$ commutes with $\xi$.
 
-5. Here $P = X$ and $\mathcal{O}(-1) = \mathcal{L}$. So $\xi = c_1(\mathcal{L}^\vee) = -c_1(\mathcal{L})$. $\square$
+5. Here $P = X$ and $\mathcal{O}(-1) = \mathcal{L}$. So $\xi = c_1(\mathcal{L}^\vee) = -c_1(\mathcal{L})$.
 :::
 
 ::: theorem thm:chrn-projective-bundle (Chow groups of a projective bundle) {lean="none: left to a later pass"}
@@ -56,7 +56,7 @@ For a subvariety $V$ of $X$ the scheme $p_H^{-1}(V)$ is the divisor $x_{e-1} = 0
 $$ j_\ast p_H^\ast\alpha' = \xi \cap p^\ast\alpha' $$ {#eq:chrn-hyperplane}
 for all $\alpha'$, and $\beta$ is in the image of $\theta$.
 
-*Onto, in general.* The map $\theta$ is compatible with proper push-forward and with restriction to open sets. If the claim is false, there is a minimal closed subscheme of $X$ on which it is false for the restriction of $\mathcal{E}$. Let $X$ be this one. It is not empty. Let $U \subseteq X$ be open and nonempty with $\mathcal{E}|_U$ free, and $Z = X \setminus U$. Let $\beta \in A_k(P)$. Over $U$ it is $\theta_U(\alpha^U_i)$, and the $\alpha^U_i$ are restrictions of classes $\alpha_i$ on $X$ by excision. So $\beta - \theta(\alpha_i)$ comes from $A_k(p^{-1}(Z))$, and there from classes on $Z$. $\square$
+*Onto, in general.* The map $\theta$ is compatible with proper push-forward and with restriction to open sets. If the claim is false, there is a minimal closed subscheme of $X$ on which it is false for the restriction of $\mathcal{E}$. Let $X$ be this one. It is not empty. Let $U \subseteq X$ be open and nonempty with $\mathcal{E}|_U$ free, and $Z = X \setminus U$. Let $\beta \in A_k(P)$. Over $U$ it is $\theta_U(\alpha^U_i)$, and the $\alpha^U_i$ are restrictions of classes $\alpha_i$ on $X$ by excision. So $\beta - \theta(\alpha_i)$ comes from $A_k(p^{-1}(Z))$, and there from classes on $Z$.
 :::
 
 In particular $p^\ast$ is injective.
@@ -92,7 +92,7 @@ We use induction on $e$. For $e = 0$ we have $\mathcal{F} = 0$. A section of $0$
 
 If $\bar s = 0$, then $s$ is a section of $\mathcal{F}_{e-1}$ without zeros. By induction the product without $c_1(\mathcal{M}_e)$ is $0$ on $[Y]$, and $c_1(\mathcal{M}_e)$ commutes with it.
 
-If $\bar s \neq 0$, let $i : Z \to Y$ be its scheme of zeros, an effective Cartier divisor or empty. Then $c_1(\mathcal{M}_e) \cap [Y] = i_\ast[Z]$. On $Z$ the section $s$ lies in $\mathcal{F}_{e-1}$ and has no zeros. So the projection formula for $i$ and induction give $0$. $\square$
+If $\bar s \neq 0$, let $i : Z \to Y$ be its scheme of zeros, an effective Cartier divisor or empty. Then $c_1(\mathcal{M}_e) \cap [Y] = i_\ast[Z]$. On $Z$ the section $s$ lies in $\mathcal{F}_{e-1}$ and has no zeros. So the projection formula for $i$ and induction give $0$.
 :::
 
 ::: lemma lem:chrn-split (Bundles with a filtration) {lean="none: left to a later pass"}
@@ -100,7 +100,7 @@ Let $\mathcal{E}$ be a bundle on $X$ with a filtration by bundles whose quotient
 :::
 
 ::: proof
-Let $e \geq 1$. The inclusion $\mathcal{O}(-1) \to p^\ast\mathcal{E}$ on $P$ is a section of $p^\ast\mathcal{E} \otimes \mathcal{O}(1)$ without zeros. This bundle has a filtration with the quotients $p^\ast\mathcal{L}_j \otimes \mathcal{O}(1)$, whose first Chern class is $\xi + c_1(p^\ast\mathcal{L}_j)$. Let $\sigma_i$ be the $i$-th elementary symmetric polynomial in the $c_1(\mathcal{L}_j)$. By @lem:chrn-nowhere-zero $\sum_{i=0}^{e}\xi^{e-i} \cap p^\ast(\sigma_i \cap \alpha) = 0$ for all classes $\alpha$ on $X$. Let $m \geq 1$. We apply $\xi^{m-1}$ and $p_\ast$. Since $m - 1 + e - i = e - 1 + (m - i)$, we get $\sum_{i=0}^{e}s_{m-i}(\mathcal{E})\sigma_i = 0$. With $s_0 = 1$ and $s_i = 0$ for $i < 0$ this says $s(\mathcal{E}) \cdot \sum_i\sigma_i = 1$. $\square$
+Let $e \geq 1$. The inclusion $\mathcal{O}(-1) \to p^\ast\mathcal{E}$ on $P$ is a section of $p^\ast\mathcal{E} \otimes \mathcal{O}(1)$ without zeros. This bundle has a filtration with the quotients $p^\ast\mathcal{L}_j \otimes \mathcal{O}(1)$, whose first Chern class is $\xi + c_1(p^\ast\mathcal{L}_j)$. Let $\sigma_i$ be the $i$-th elementary symmetric polynomial in the $c_1(\mathcal{L}_j)$. By @lem:chrn-nowhere-zero $\sum_{i=0}^{e}\xi^{e-i} \cap p^\ast(\sigma_i \cap \alpha) = 0$ for all classes $\alpha$ on $X$. Let $m \geq 1$. We apply $\xi^{m-1}$ and $p_\ast$. Since $m - 1 + e - i = e - 1 + (m - i)$, we get $\sum_{i=0}^{e}s_{m-i}(\mathcal{E})\sigma_i = 0$. With $s_0 = 1$ and $s_i = 0$ for $i < 0$ this says $s(\mathcal{E}) \cdot \sum_i\sigma_i = 1$.
 :::
 
 ::: lemma lem:chrn-flag (Pull-back to a filtration) {lean="none: left to a later pass"}
@@ -108,7 +108,7 @@ Let $\mathcal{E}_1, \dots, \mathcal{E}_r$ be bundles on $X$. There is a proper m
 :::
 
 ::: proof
-On $P = \mathbb{P}(\mathcal{E}_1^\vee)$ the bundle $p^\ast\mathcal{E}_1$ has the invertible subsheaf $\mathcal{O}(-1)$ with the quotient $\mathcal{Q}$ of rank one less, and $p^\ast$ is injective by @thm:chrn-projective-bundle. We repeat this with $\mathcal{Q}$, and then with the pull-back of $\mathcal{E}_2$, and so on. A filtration remains one under pull-back. $\square$
+We may leave out bundles of rank $0$. On $P = \mathbb{P}(\mathcal{E}_1^\vee)$ the bundle $p^\ast\mathcal{E}_1$ has the invertible subsheaf $\mathcal{O}(-1)$ with the quotient $\mathcal{Q}$ of rank one less, and $p^\ast$ is injective by @thm:chrn-projective-bundle. We repeat this with $\mathcal{Q}$, and then with the pull-back of $\mathcal{E}_2$, and so on. A filtration remains one under pull-back.
 :::
 
 ::: theorem thm:chrn-whitney (Whitney sum formula) {lean="none: left to a later pass"}
@@ -118,7 +118,7 @@ This is the **Whitney sum formula**. If $\mathcal{E}$ has rank $e$, then $c_i(\m
 :::
 
 ::: proof
-Take $f : X' \to X$ as in @lem:chrn-flag for $\mathcal{E}'$ and $\mathcal{E}''$. Chern classes are compatible with $f^\ast$, and $f^\ast$ is injective. So we may assume that $\mathcal{E}'$ and $\mathcal{E}''$ have such filtrations. Together they give a filtration of $\mathcal{E}$ whose quotients are those of $\mathcal{E}'$ and those of $\mathcal{E}''$. By @lem:chrn-split both sides are the product of the $1 + c_1$ of these quotients. The product has no part of degree larger than $e$. $\square$
+Take $f : X' \to X$ as in @lem:chrn-flag for $\mathcal{E}'$ and $\mathcal{E}''$. Chern classes are compatible with $f^\ast$, and $f^\ast$ is injective. So we may assume that $\mathcal{E}'$ and $\mathcal{E}''$ have such filtrations. Together they give a filtration of $\mathcal{E}$ whose quotients are those of $\mathcal{E}'$ and those of $\mathcal{E}''$. By @lem:chrn-split both sides are the product of the $1 + c_1$ of these quotients. The product has no part of degree larger than $e$.
 :::
 
 The method of this proof is the splitting principle. To prove an identity between Chern classes, we may write $c(\mathcal{E}) = \prod_j(1 + x_j)$ with $x_j = c_1(\mathcal{L}_j)$. The $x_j$ are the *Chern roots*. The roots of $\mathcal{E}^\vee$ are the $-x_j$, so $c_i(\mathcal{E}^\vee) = (-1)^ic_i(\mathcal{E})$. And $c_1(\mathcal{E}) = c_1(\det\mathcal{E})$, since $\det\mathcal{E}$ is the product of the $\mathcal{L}_j$.
@@ -128,7 +128,7 @@ $$ 0 = c_e(\mathcal{Q}) = \sum_{i=0}^{e}c_i(p^\ast\mathcal{E})\,\xi^{e-i} . $$ {
 By @thm:chrn-projective-bundle this equation determines the $c_i(\mathcal{E}) \cap \alpha$. Grothendieck defined the Chern classes by it [@grothendieck1958b, Section 3].
 
 ::: example ex:chrn-tangent (The tangent sheaf of projective space)
-Let $X$ be smooth over $K$. Its tangent sheaf is $\mathcal{T}_X = \Omega_{X/K}^\vee$. The dual of the Euler sequence (@thm:smo-euler) is $0 \to \mathcal{O} \to \mathcal{O}(1)^{n+1} \to \mathcal{T}_{\mathbb{P}^n} \to 0$. So $c(\mathcal{T}_{\mathbb{P}^n}) = (1 + h)^{n+1}$ with $h = c_1(\mathcal{O}(1))$. The degree of $c_n(\mathcal{T}_{\mathbb{P}^n}) \cap [\mathbb{P}^n]$ is $n + 1$. By @prop:chrn-zeros below this is the number of zeros of a regular section, so of a vector field with finitely many zeros. @fig:chrn-fields shows the case $n = 2$.
+Let $X$ be smooth over $K$. Its tangent sheaf is $\mathcal{T}_X = \Omega_{X/K}^\vee$. The dual of the Euler sequence (@thm:smo-euler) is $0 \to \mathcal{O} \to \mathcal{O}(1)^{n+1} \to \mathcal{T}_{\mathbb{P}^n} \to 0$. So $c(\mathcal{T}_{\mathbb{P}^n}) = (1 + h)^{n+1}$ with $h = c_1(\mathcal{O}(1))$. The degree of $c_n(\mathcal{T}_{\mathbb{P}^n}) \cap [\mathbb{P}^n]$ is $n + 1$. By @prop:chrn-zeros below this is the degree of the scheme of zeros of a regular section. So it is the number of zeros of a vector field with finitely many zeros. Each zero $P$ counts with its multiplicity and with the degree $[\kappa(P) : K]$. @fig:chrn-fields shows the case $n = 2$.
 :::
 
 ## The total space
@@ -142,7 +142,7 @@ Let $E$ be the total space of a bundle of rank $e$ on $X$. The map $\pi^\ast : A
 ::: proof
 It is onto by @prop:chgr-affine-bundle. Let $q : \bar E \to X$ be the space of lines in $\mathcal{E} \oplus \mathcal{O}_X$. The projection $\mathcal{O}(-1) \to \mathcal{O}$ to the second summand is a section $t$ of $\mathcal{O}(1)$. Its zeros are the lines in $\mathcal{E}$, so they form the divisor $j : H = \mathbb{P}(\mathcal{E}^\vee) \to \bar E$. If $t$ has no zeros on $T$, then the line is the graph of a homomorphism $\mathcal{O}_T \to \mathcal{E}_T$. So $\bar E \setminus H = E$.
 
-Let $\pi^\ast\alpha = 0$. By excision and @thm:chrn-projective-bundle for $H$ we have $q^\ast\alpha = j_\ast\sum_{i<e}\xi^i \cap p^\ast\alpha_i$. As in @eq:chrn-hyperplane this is $\sum_{i<e}\xi^{i+1} \cap q^\ast\alpha_i$. The rank of $\mathcal{E} \oplus \mathcal{O}_X$ is $e + 1$, so the theorem for $\bar E$ gives $\alpha = 0$. $\square$
+Let $\pi^\ast\alpha = 0$. By excision and @thm:chrn-projective-bundle for $H$ we have $q^\ast\alpha = j_\ast\sum_{i<e}\xi^i \cap p^\ast\alpha_i$. As in @eq:chrn-hyperplane this is $\sum_{i<e}\xi^{i+1} \cap q^\ast\alpha_i$. The rank of $\mathcal{E} \oplus \mathcal{O}_X$ is $e + 1$, so the theorem for $\bar E$ gives $\alpha = 0$.
 :::
 
 ::: lemma lem:chrn-zero-section (The zero section) {lean="none: left to a later pass"}
@@ -156,18 +156,18 @@ The line at a point of $z(X)$ is the summand $\mathcal{O}_X$. So $z^\ast\mathcal
 $$ \sum_{i=0}^{e}q_\ast(\xi^{e+m-i} \cap q^\ast(c_i(\mathcal{E}) \cap \alpha)) = \sum_{i=0}^{e}s_{m-i}(\mathcal{E} \oplus \mathcal{O}_X)\,c_i(\mathcal{E}) \cap \alpha . $$
 Since $c(\mathcal{E} \oplus \mathcal{O}_X) = c(\mathcal{E})$, this is the part of degree $m$ of $s(\mathcal{E})c(\mathcal{E}) = 1$, applied to $\alpha$. So the values agree.
 
-Now we restrict to $E$. There $\mathcal{O}(1)$ is trivial, because $t$ has no zeros. So $c_e(\mathcal{Q})$ becomes $c_e(\pi^\ast\mathcal{E})$, and $z_\ast\alpha$ becomes $s_{0\ast}\alpha$. $\square$
+Now we restrict to $E$. There $\mathcal{O}(1)$ is trivial, because $t$ has no zeros. So $c_e(\mathcal{Q})$ becomes $c_e(\pi^\ast\mathcal{E})$, and $z_\ast\alpha$ becomes $s_{0\ast}\alpha$.
 :::
 
 ## Zeros of a section
 
-A section $s$ of $\mathcal{E}$ is *regular* if at each point $x$ of its scheme of zeros $Z(s)$ its coordinates $f_1, \dots, f_e$ in a local basis of $\mathcal{E}$ are a regular sequence in $\mathcal{O}_{X,x}$. For $e = 1$ this is the usual condition.
+Let $f_1, \dots, f_e$ be the coordinates of a section $s$ of $\mathcal{E}$ in a local basis. The section is *regular* if they are a regular sequence in $\mathcal{O}_{X,x}$ at each point $x$ of its scheme of zeros $Z(s)$. This does not depend on the basis, because $\mathcal{O}_{X,x}$ is Noetherian and local. For $e = 1$ this is the usual condition.
 
 ::: proposition prop:chrn-zeros (Class of the zeros) {lean="none: left to a later pass"}
 Let $X$ be of pure dimension $k$, and $s$ a regular section of a bundle $\mathcal{E}$ of rank $e$. Then $Z(s)$ is empty or of pure dimension $k - e$, and $c_e(\mathcal{E}) \cap [X] = [Z(s)]$ in $A_{k-e}(X)$.
 :::
 
-For $e = 1$ this is part 4 of @prop:chgr-chern-rules. The proof for all $e$ is at the end of Section 13.3, and we do not use the proposition before. If $X$ is Cohen-Macaulay and $Z(s)$ is of pure dimension $k - e$, then $s$ is regular by part 3 of @prop:sdua-cm-rules.
+For $e = 1$ this is part 4 of @prop:chgr-chern-rules. The proof for all $e$ is at the end of Section 13.3. No proof before that place uses the proposition. Only @ex:chrn-tangent and @ex:chrn-27 do. If $X$ is Cohen-Macaulay and $Z(s)$ is of pure dimension $k - e$, then $s$ is regular by part 3 of @prop:sdua-cm-rules.
 
 ## The lines on a cubic surface
 

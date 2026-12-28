@@ -140,7 +140,7 @@ All classes on closed subschemes are compared after push-forward to the larger s
 
    We show $(\alpha \cdot \beta) \times \gamma = \delta_{12}^!\omega$. For $\gamma = [U]$ the product with $[U]$ is a flat pull-back along $X \times X \times U \to X \times X$, followed by a push-forward to $X \times X \times X$. So this is part 1 of @thm:chrn-gysin. The class $\delta_{12}^!\omega$ lives on the subscheme of the points $(x, x, z)$. We identify it with $X \times X$ by $(x, z)$. Then $\operatorname{pr}_{23}$ is the identity on it, and $\delta_{23}^!$ is $\delta^\ast$. So
    $$ (\alpha \cdot \beta) \cdot \gamma = \delta^\ast\bigl((\alpha \cdot \beta) \times \gamma\bigr) = \delta_{23}^!\delta_{12}^!\omega . $$
-   In the same way $\alpha \cdot (\beta \cdot \gamma) = \delta_{12}^!\delta_{23}^!\omega$. By part 3 the two are equal. $\square$
+   In the same way $\alpha \cdot (\beta \cdot \gamma) = \delta_{12}^!\delta_{23}^!\omega$. By part 3 the two are equal.
 :::
 
 ::: solution exr:chrn-lean

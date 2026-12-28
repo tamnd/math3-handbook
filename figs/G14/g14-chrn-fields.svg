@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.26pt" height="140.61pt" viewBox="0 0 380.26 140.61">
 <!-- figure g14-chrn-fields from figs/G14/g14-chrn-fields.py, function fields; fig:chrn-fields -->
-<metadata id="m3-figure">{"name": "g14-chrn-fields", "source": "figs/G14/g14-chrn-fields.py", "function": "fields", "labels": ["fig:chrn-fields"], "sha256": "fa176531fea516b2f2cea901213fb8bebb40cd966e8951989e106357e8ccefdc", "alt": "Left: a triangle whose three corners are marked as zeros. Curves with arrows go from the corner at the lower left to the corner at the top. Right: one marked zero. Ellipses above it touch a horizontal line there, and the curves below the line go past it. All arrows at the line point to the left."}</metadata>
+<metadata id="m3-figure">{"name": "g14-chrn-fields", "source": "figs/G14/g14-chrn-fields.py", "function": "fields", "labels": ["fig:chrn-fields"], "sha256": "21b73ea5af9b2dab3b2e275b2e8c6d741819fa8d76b2cbf92d487b80ac87e96a", "alt": "Left: a triangle whose three corners are marked as zeros. Curves with arrows go from the corner at the lower left to the corner at the top. Right: one marked zero. Three ellipses above it touch a horizontal line there. Outside the ellipses two open curves touch the line at the same zero. The curves below the line go past the zero. All arrows at the line point to the left."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 69 122 L 96 122 L 96 140.22 L 69 140.22 Z M 69 122 "/>

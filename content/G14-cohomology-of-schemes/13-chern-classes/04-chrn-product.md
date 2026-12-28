@@ -22,7 +22,7 @@ Let $\mathcal{I}$ be the ideal sheaf of the diagonal.
 
 1. By @def:smo-sheaf $\mathcal{I}/\mathcal{I}^2 = \Omega_{X/K}$, and this is locally free of rank $n$ (@prop:smo-locally-free). So by Nakayama $n$ elements generate $\mathcal{I}_z$ for each $z = \delta(x)$. The scheme $X \times X$ is smooth of relative dimension $2n$ (@prop:smo-permanence). So $\mathcal{O}_{X \times X,z}$ is regular (@thm:smo-regular), hence Cohen-Macaulay. Its dimension minus $n$ is the dimension of $\mathcal{O}_{X,x}$, by @prop:mph-dimension. So the $n$ elements are a regular sequence by part 3 of @prop:sdua-cm-rules.
 
-2. The points of $Y \times X$ over the diagonal are the pairs $(y, f(y))$. We regard $X \times X$ as a scheme over $X$ by the first projection. By part 1 and @lem:chrn-regular the sheaves $\mathcal{I}^m/\mathcal{I}^{m+1}$ are locally free on $X$. So the sheaves $\mathcal{O}/\mathcal{I}^m$ are flat over $X$, and the sequences $0 \to \mathcal{I}^m/\mathcal{I}^{m+1} \to \mathcal{O}/\mathcal{I}^{m+1} \to \mathcal{O}/\mathcal{I}^m \to 0$ remain exact after the base change $f$. For the ideal sheaf $\mathcal{I}'$ of the graph this gives $\mathcal{I}'^m/\mathcal{I}'^{m+1} = f^\ast(\mathcal{I}^m/\mathcal{I}^{m+1}) = \operatorname{Sym}^m(f^\ast\Omega_{X/K})$. $\square$
+2. The points of $Y \times X$ over the diagonal are the pairs $(y, f(y))$. We regard $X \times X$ as a scheme over $X$ by the first projection. By part 1 and @lem:chrn-regular the sheaves $\mathcal{I}^m/\mathcal{I}^{m+1}$ are locally free on $X$. So the sheaves $\mathcal{O}/\mathcal{I}^m$ are flat over $X$, and the sequences $0 \to \mathcal{I}^m/\mathcal{I}^{m+1} \to \mathcal{O}/\mathcal{I}^{m+1} \to \mathcal{O}/\mathcal{I}^m \to 0$ remain exact after the base change $f$. For the ideal sheaf $\mathcal{I}'$ of the graph this gives $\mathcal{I}'^m/\mathcal{I}'^{m+1} = f^\ast(\mathcal{I}^m/\mathcal{I}^{m+1}) = \operatorname{Sym}^m(f^\ast\Omega_{X/K})$.
 :::
 
 For $\alpha \in A_k(X)$ and $\beta \in A_l(Y)$ there is a class $\alpha \times \beta \in A_{k+l}(X \times Y)$ with $[V] \times [W] = [V \times W]$ for closed subschemes $V$ and $W$ of pure dimension. For a fixed $W$ the map $[V] \mapsto [V \times W]$ is the flat pull-back along $X \times W \to X$, followed by the push-forward to $X \times Y$. So it respects $\sim$, and the same holds for a fixed $V$.
@@ -45,7 +45,7 @@ Let $X$ be smooth over $K$ of relative dimension $n$.
 
 1. The product is bilinear by its definition. Let $\tau$ exchange the two factors of $X \times X$. Then $\tau^\ast(\alpha \times \beta) = \beta \times \alpha$, and $\tau$ is the identity on the diagonal. So parts 1 and 2 of @thm:chrn-gysin give $\delta^\ast\tau^\ast = \delta^\ast$. For a subvariety $V$ the cone of $V$ in $V \times X$ is $N'$ by part 2 of @lem:chrn-diagonal. So $\delta^![V \times X] = [V]$ by @eq:chrn-gysin, and $[V] \cdot [X] = [V]$.
 
-2. The class $(c_i(\mathcal{E}) \cap \alpha) \times \beta$ is $c_i(\operatorname{pr}_1^\ast\mathcal{E}) \cap (\alpha \times \beta)$, since $c_i$ is compatible with flat pull-back and proper push-forward. So the first claim is part 4 of @thm:chrn-gysin. For $D$ we have $[D] = c_1(\mathcal{O}_X(D)) \cap [X]$, and $[X]$ is the unit. $\square$
+2. The class $(c_i(\mathcal{E}) \cap \alpha) \times \beta$ is $c_i(\operatorname{pr}_1^\ast\mathcal{E}) \cap (\alpha \times \beta)$, since $c_i$ is compatible with flat pull-back and proper push-forward. So the first claim is part 4 of @thm:chrn-gysin. For $D$ we have $[D] = c_1(\mathcal{O}_X(D)) \cap [X]$, and $[X]$ is the unit.
 :::
 
 On a smooth projective surface the second rule shows that $\deg([C] \cdot [D])$ is the number $C \cdot D$ of @def:rrsf-intersection, by @prop:chgr-agreement.
@@ -64,7 +64,7 @@ $$ \sum_{P \in V \cap W}m_P\,[\kappa(P) : K] = \deg V \cdot \deg W . $$ {#eq:chr
 :::
 
 ::: proof
-By @thm:chgr-projective-space $[V] = \deg V \cdot [L_k]$. A linear subspace $L_k$ is cut out of $L_{k+1}$ by one linear form, so $[L_k] = h^{n-k} \cap [\mathbb{P}^n]$ with $h = c_1(\mathcal{O}(1))$. By part 2 of @thm:chrn-product $[L_k] \cdot [L_l] = h^{(n-k)+(n-l)} \cap [\mathbb{P}^n] = [L_{k+l-n}]$. For $k + l = n$ we take degrees. $\square$
+By @thm:chgr-projective-space, applied to the components of $V$, and since the degree is additive, $[V] = \deg V \cdot [L_k]$. A linear subspace $L_k$ is cut out of $L_{k+1}$ by one linear form, so $[L_k] = h^{n-k} \cap [\mathbb{P}^n]$ with $h = c_1(\mathcal{O}(1))$. By part 2 of @thm:chrn-product $[L_k] \cdot [L_l] = h^{(n-k)+(n-l)} \cap [\mathbb{P}^n] = [L_{k+l-n}]$. For $k + l = n$ we take degrees.
 :::
 
 ## The multiplicity at a point
@@ -78,7 +78,7 @@ We have $1 \leq m_P \leq \ell(\mathcal{O}_{V \cap W,P})$. If the local ring of $
 ::: proof
 By part 1 of @thm:chrn-gysin we may replace $X$ by a neighbourhood of $P$. So let $V \cap W = \operatorname{Spec}A$ with a local ring $A$ of finite length and $\mathcal{T}_X$ free. Then $N' = \mathbb{A}^n_A$ has one component, with the generic point $\eta$ and the reduced structure $\pi'^{-1}(P)$. The cone $C$ of $V \cap W$ in $V \times W$ is a closed subscheme of $N'$. It is not empty, so it has pure dimension $n$ by @thm:chrn-deformation. Hence $\eta \in C$ and $[C] = \ell(\mathcal{O}_{C,\eta})\,\pi'^\ast[P]$. So $m_P = \ell(\mathcal{O}_{C,\eta}) \geq 1$. The ring $\mathcal{O}_{C,\eta}$ is a quotient of $\mathcal{O}_{N',\eta}$. The length of this ring is $\ell(A)$, because $[N'] = \pi'^\ast[\operatorname{Spec}A]$.
 
-By @lem:chrn-diagonal $n$ elements generate the ideal of $V \cap W$ in the local ring of $V \times W$ at $\delta(P)$. This ring has dimension $n$. If it is Cohen-Macaulay, the elements are a regular sequence. Then $C = N'$ by @lem:chrn-regular, and $m_P = \ell(A)$. $\square$
+By @lem:chrn-diagonal $n$ elements generate the ideal of $V \cap W$ in the local ring of $V \times W$ at $\delta(P)$. This ring has dimension $n$. If it is Cohen-Macaulay, the elements are a regular sequence. Then $C = N'$ by @lem:chrn-regular, and $m_P = \ell(A)$.
 :::
 
 This is so if $V$ and $W$ are smooth at $P$, since then $V \times W$ is regular there. In general the length can be too large.

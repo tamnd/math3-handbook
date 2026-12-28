@@ -33,8 +33,9 @@ for u, v in ((Q(1, 2), Q(3)), (Q(-2), Q(5, 7)), (Q(4, 3), Q(-1))):
 # at infinity x0 = 0: the field is zero only if x is an eigenvector of the nilpotent matrix, and that is (1 : 0 : 0)
 
 ALT = ("Left: a triangle whose three corners are marked as zeros. Curves with arrows go from the corner at the lower left "
-       "to the corner at the top. Right: one marked zero. Ellipses above it touch a horizontal line there, "
-       "and the curves below the line go past it. All arrows at the line point to the left.")
+       "to the corner at the top. Right: one marked zero. Three ellipses above it touch a horizontal line there. "
+       "Outside the ellipses two open curves touch the line at the same zero. "
+       "The curves below the line go past the zero. All arrows at the line point to the left.")
 
 
 def arrowhead(c, p, d, color):
