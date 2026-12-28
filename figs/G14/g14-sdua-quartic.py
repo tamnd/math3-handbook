@@ -22,8 +22,8 @@ assert [H0[m] for m in H0] == [0, 0, 0, 1, 3, 6, 10, 14]
 assert all(H1[m] == H0[1 - m] for m in H0)
 
 ALT = ("Two rows of numbers for m from -3 to 4. The upper row is 0, 0, 0, 1, 3, 6, 10, 14, and the lower row is 14, "
-       "10, 6, 3, 1, 0, 0, 0. Four thin lines go through one marked point in the centre. They join 14 to 14, 10 to "
-       "10, 6 to 6 and 3 to 3.")
+       "10, 6, 3, 1, 0, 0, 0. Five thin lines go through one marked point in the centre. They join 14 to 14, 10 to "
+       "10, 6 to 6, 3 to 3 and 1 to 1.")
 
 
 @figure("g14-sdua-quartic", size=(FULL, 1.9), alt=ALT)
@@ -33,7 +33,7 @@ def quartic(c):
         c.label((u * m, 1.9), str(m), pos="center", size="footnotesize", color="muted")
         c.label((u * m, y), str(H0[m]), pos="center", size="small", color="series1")
         c.label((u * m, -y), str(H1[m]), pos="center", size="small", color="series2")
-        if H0[m] > 1:
+        if H0[m] > 0:
             c.segment((u * m, y - 0.3), (u * (1 - m), 0.3 - y), color="muted", width=0.6)
     x0 = u * LOW - 0.6
     c.segment((x0 - 1.9, 1.55), (u * HIGH + 0.45, 1.55), color="light", width=0.6)

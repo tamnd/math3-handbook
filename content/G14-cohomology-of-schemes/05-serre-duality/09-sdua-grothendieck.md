@@ -14,7 +14,7 @@ Let $S$ be a Noetherian scheme, let $X$ and $Y$ be separated schemes of finite t
 3. If $f$ is finite, then $f_\ast f^!\mathcal{M} = R\mathcal{H}om(f_\ast\mathcal{O}_X, \mathcal{M})$. If $f$ is smooth of relative dimension $d$, then $f^!\mathcal{M} \cong f^\ast\mathcal{M} \otimes \omega_{X/Y}[d]$, where $[d]$ shifts a complex by $d$ places to the left.
 :::
 
-The theorem is due to Grothendieck. The first full account is in [@hartshorne1966]. The form above is in the Stacks project [@stacksproject2026], Tag 0A9E for part 1 and Tag 0AU3 for the rest.
+The theorem is due to Grothendieck. The form above is in the Stacks project [@stacksproject2026], Tag 0A9E for part 1 and Tag 0AU3 for the rest.
 
 For $Y = \operatorname{Spec} k$ and $\mathcal{M} = k$ the complex $f^!k$ replaces the dualizing sheaf. If $X$ is Cohen-Macaulay with all components of dimension $n$, it is $\omega^\circ_X[n]$, and part 2 is @thm:sdua-duality. For the two planes of Section 5.1 it has two cohomology sheaves: $\omega_{Y_1} \oplus \omega_{Y_2}$ in degree $-2$ and $k(P)$ in degree $-1$. They are the two sheaves in @eq:sdua-planes-omega. So with complexes every projective scheme has a duality in all degrees. Part 3 for finite $f$ is @prop:sdua-finite, now in all degrees.
 

@@ -96,7 +96,7 @@ the **local-to-global spectral sequence for Ext**. It is natural in $\mathcal{G}
 We apply @thm:grss-grothendieck to the functors $\mathcal{H}om(\mathcal{F}, -)$, from $\mathcal{O}_X$-modules to sheaves of abelian groups, and $\Gamma(X, -)$. Both are left exact. For an injective $\mathcal{I}$ the sheaf $\mathcal{H}om(\mathcal{F}, \mathcal{I})$ is flasque by @lem:sdua-injective. Flasque sheaves have no cohomology in positive degrees by @thm:drvf-flasque, so the hypothesis on injective objects holds. $\square$
 :::
 
-On an affine scheme, for $\mathcal{F}$ coherent and $\mathcal{G}$ quasi-coherent, only the column $p = 0$ is not $0$, by @thm:cech-affine. So there $\operatorname{Ext}^i_X(\widetilde{M}, \widetilde{N}) = \operatorname{Ext}^i_A(M, N)$. The next examples show the two other extremes.
+On $X = \operatorname{Spec} A$ with $A$ Noetherian, for $\mathcal{F}$ coherent and $\mathcal{G}$ quasi-coherent, only the column $p = 0$ is not $0$, by @thm:cech-affine. So there $\operatorname{Ext}^i_X(\widetilde{M}, \widetilde{N}) = \operatorname{Ext}^i_A(M, N)$. The next examples show the two other extremes.
 
 ::: example ex:sdua-ext-plane (Points and lines on a projective plane)
 On $\mathbb{P}^2_k$ let $P$ be a rational point and $L$ a line. All sheaves $\mathcal{E}xt^q(k(P), \mathcal{G})$ live at $P$ and have no higher cohomology. So for points the global groups are the local ones of @ex:sdua-ext-point: the groups $\operatorname{Ext}^i(k(P), k(P))$ have the dimensions $1, 2, 1$. For $P \in L$ the groups $\operatorname{Ext}^i(k(P), \mathcal{O}_L)$ have the dimensions $0, 1, 1$. If $Q$ is another point, all $\operatorname{Ext}^i(k(P), k(Q))$ are $0$, and so are all $\operatorname{Ext}^i(k(P), \mathcal{O}_L)$ for $P \notin L$.

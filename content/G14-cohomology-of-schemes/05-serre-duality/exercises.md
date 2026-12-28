@@ -124,7 +124,7 @@ Let $X$ be a normal projective surface over $k$, with all components of dimensio
 ::: exercise exr:sdua-double-cover {level=3}
 Let $k$ be algebraically closed with $\operatorname{char} k \neq 2$, let $f \in k[x]$ be a polynomial that is not a square in $k(x)$, and $K = k(x)(y)$ with $y^2 = f$. Let $C$ be the integral smooth projective curve with the function field $K$, and $\pi : C \to \mathbb{P}^1_k$ the morphism given by $x$. Prove part 1 of @thm:sdua-residues for $C$ without @lem:sdua-trace-residue, in these steps. For a parameter $u$ at $Q$ and a point $P$ over $Q$ let $e_P$ be the order of $u$ at $P$. You may use that the numbers $e_P$ over $Q$ have the sum $2$.
 
-1. Let $\eta$ be a rational form on $\mathbb{P}^1_k$ and $Q \in \mathbb{P}^1$. Show $\sum_{\pi(P) = Q}\operatorname{Res}_P\pi^\ast\eta = 2\operatorname{Res}_Q\eta$.
+1. Let $\theta$ be a rational form on $\mathbb{P}^1_k$ and $Q \in \mathbb{P}^1$. Show $\sum_{\pi(P) = Q}\operatorname{Res}_P\pi^\ast\theta = 2\operatorname{Res}_Q\theta$.
 2. Use the automorphism $\sigma$ of $C$ with $\sigma(y) = -y$ to show $\sum_P\operatorname{Res}_P\omega = 0$ for every rational form $\omega$ on $C$.
 3. Let $f(a) = b^2 \neq 0$. Find the residues of $\frac{dx}{(x - a)y}$ at all points where $x = a$.
 :::

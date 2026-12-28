@@ -49,7 +49,7 @@ A scheme $X \subseteq \mathbb{P}^N$ of dimension $n$ and the sheaves $\mathcal{E
 :::
 
 ::: example ex:sdua-planes-again (The two planes a last time)
-For $X = Y_1 \cup Y_2 \subset \mathbb{P}^4_k$ we have $h^1(\mathcal{O}_X(-q)) = 1$ for all $q \geq 1$. So condition 2 fails, and $X$ is not Cohen-Macaulay. We have now three proofs that the point $P$ is bad: by cohomology in @eq:sdua-planes-numbers, by an $\operatorname{Ext}$ sheaf in @eq:sdua-planes-omega, and by a regular sequence in @ex:sdua-two-planes-depth. Two planes in $\mathbb{P}^3$ form a hypersurface, and there the duality holds.
+For the two planes $X \subset \mathbb{P}^4_k$ of Section 5.1 condition 2 fails by @eq:sdua-planes-numbers. So already the numbers $h^1(\mathcal{O}_X(-q))$ show that $X$ is not Cohen-Macaulay. Two planes in $\mathbb{P}^3$ form a hypersurface, and there the duality holds.
 :::
 
 ## Vanishing in degree one

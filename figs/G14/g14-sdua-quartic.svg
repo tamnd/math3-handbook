@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="104.14pt" viewBox="0 0 377.57 104.14">
 <!-- figure g14-sdua-quartic from figs/G14/g14-sdua-quartic.py, function quartic; fig:sdua-quartic -->
-<metadata id="m3-figure">{"name": "g14-sdua-quartic", "source": "figs/G14/g14-sdua-quartic.py", "function": "quartic", "labels": ["fig:sdua-quartic"], "sha256": "2f7994bdf869f9dad026bf4eb3dcab1b3a6f3e454cd8f5cdc6e8f2769167eef2", "alt": "Two rows of numbers for m from -3 to 4. The upper row is 0, 0, 0, 1, 3, 6, 10, 14, and the lower row is 14, 10, 6, 3, 1, 0, 0, 0. Four thin lines go through one marked point in the centre. They join 14 to 14, 10 to 10, 6 to 6 and 3 to 3."}</metadata>
+<metadata id="m3-figure">{"name": "g14-sdua-quartic", "source": "figs/G14/g14-sdua-quartic.py", "function": "quartic", "labels": ["fig:sdua-quartic"], "sha256": "babae41a6b4925db4e557108b00145c0c7fbdd369fbacc3ad6b2157e85cf10d7", "alt": "Two rows of numbers for m from -3 to 4. The upper row is 0, 0, 0, 1, 3, 6, 10, 14, and the lower row is 14, 10, 6, 3, 1, 0, 0, 0. Five thin lines go through one marked point in the centre. They join 14 to 14, 10 to 10, 6 to 6, 3 to 3 and 1 to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -66,6 +66,7 @@
 </g>
 </g>
 </defs>
+<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 201.32 -38.75 L 241.94 -86.88 " transform="matrix(0.992, 0, 0, -0.992, -0.668, 0.284)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 241.94 -38.75 L 201.32 -86.88 " transform="matrix(0.992, 0, 0, -0.992, -0.668, 0.284)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 282.53 -38.75 L 160.73 -86.88 " transform="matrix(0.992, 0, 0, -0.992, -0.668, 0.284)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 323.15 -38.75 L 120.1 -86.88 " transform="matrix(0.992, 0, 0, -0.992, -0.668, 0.284)"/>

@@ -121,7 +121,7 @@ title: Solutions
 ::: solution exr:sdua-quartic-cone
 *Part 1.* Put $p = s^3t$ and $r = st^3$. Then $pr = s^4t^4$, $p^4 = (s^4)^3t^4$ and $r^4 = s^4(t^4)^3$. So $B/(s^4, t^4)$ is spanned by the classes of $1, p, p^2, p^3, r, r^2, r^3$.
 
-*Part 2.* We have $t^4 \cdot (s^3t)^2 = s^6t^6 = s^4 \cdot (st^3)^2 \in s^4B$. But $(s^3t)^2 = s^4 \cdot s^2t^2$ and $s^2t^2 \notin B$. By part 1 $B_\mathfrak{n}/(s^4, t^4)$ has dimension $0$, and $\dim B_\mathfrak{n} = 2$. If $B_\mathfrak{n}$ were Cohen-Macaulay, then $s^4, t^4$ would be a regular sequence by @prop:sdua-cm-rules. So $(s^3t)^2$ would lie in $s^4B_\mathfrak{n}$. Then $g \cdot (s^3t)^2 \in s^4B$ for some $g$ with constant term $c \neq 0$. The ideal $s^4B$ is spanned by monomials. The part of $g \cdot (s^3t)^2$ of degree $8$ is $c\,s^6t^2$, so $s^6t^2 \in s^4B$, a contradiction.
+*Part 2.* We have $t^4 \cdot (s^3t)^2 = s^6t^6 = s^4 \cdot (st^3)^2 \in s^4B$. But $(s^3t)^2 = s^4 \cdot s^2t^2$ and $s^2t^2 \notin B$. By the equations of part 1 $B$ is finite over the polynomial ring $k[s^4, t^4]$, so $\dim B = 2$. Since $B$ is an affine domain and $\mathfrak{n}$ is maximal, $\dim B_\mathfrak{n} = 2$ (@prop:nlst-catenary). By part 1 $B_\mathfrak{n}/(s^4, t^4)$ has dimension $0$. If $B_\mathfrak{n}$ were Cohen-Macaulay, then $s^4, t^4$ would be a regular sequence by @prop:sdua-cm-rules. So $(s^3t)^2$ would lie in $s^4B_\mathfrak{n}$. Then $g \cdot (s^3t)^2 \in s^4B$ for some $g$ with constant term $c \neq 0$. The ideal $s^4B$ is spanned by monomials. The part of $g \cdot (s^3t)^2$ of degree $8$ is $c\,s^6t^2$, so $s^6t^2 \in s^4B$, a contradiction.
 
 *Part 3.* An ideal $\mathfrak{p}$ that contains $s^4$ and $t^4$ contains $p$ and $r$ by the equations of part 1, so it is $\mathfrak{n}$. In $B[1/s^4]$ we have $t/s = s^3t/s^4$. So $B[1/s^4] = k[s^4, s^{-4}, t/s]$, which is a localization of a polynomial ring in two variables. The same holds for $t^4$. So all other local rings are regular, and regular local rings are Cohen-Macaulay.
 :::
@@ -244,10 +244,10 @@ By @thm:sdua-duality $X$ is Cohen-Macaulay exactly if this holds for all $i < n$
 :::
 
 ::: solution exr:sdua-double-cover
-*Part 1.* Let $u$ be a parameter at $Q$. If there are two points over $Q$, then $e_P = 1$ for both, and $u$ is a parameter at both. So both residues are $\operatorname{Res}_Q\eta$. If there is one point $P$, then $u = t^2v$ with a parameter $t$ and $v(0) \neq 0$. Since $\operatorname{char} k \neq 2$, $v$ has a square root in $k[[t]]$. So we may choose $t$ with $u = t^2$. Then $u^jdu = 2t^{2j+1}dt$. Its residue is $2$ for $j = -1$ and $0$ for all other $j$.
+*Part 1.* Let $u$ be a parameter at $Q$. If there are two points over $Q$, then $e_P = 1$ for both, and $u$ is a parameter at both. So both residues are $\operatorname{Res}_Q\theta$. If there is one point $P$, then $u = t^2v$ with a parameter $t$ and $v(0) \neq 0$. Since $\operatorname{char} k \neq 2$, $v$ has a square root in $k[[t]]$. So we may choose $t$ with $u = t^2$. Then $u^jdu = 2t^{2j+1}dt$. Its residue is $2$ for $j = -1$ and $0$ for all other $j$.
 
-*Part 2.* The field $K$ has the basis $1, y$ over $k(x)$, and $dx$ generates $\Omega_K$. So $\omega = (a + by)dx$ with $a, b \in k(x)$. Then $\omega + \sigma^\ast\omega = 2a\,dx = \pi^\ast\eta$ with $\eta = 2a\,dx$ on $\mathbb{P}^1_k$. We have $\operatorname{Res}_P(\sigma^\ast\omega) = \operatorname{Res}_{\sigma(P)}\omega$, so $\omega$ and $\sigma^\ast\omega$ have the same sum of residues. By part 1
-$$ 2\sum_P\operatorname{Res}_P\omega = \sum_P\operatorname{Res}_P\pi^\ast\eta = 2\sum_Q\operatorname{Res}_Q\eta = 0 , $$
+*Part 2.* The field $K$ has the basis $1, y$ over $k(x)$, and $dx$ generates $\Omega_K$. So $\omega = (a + by)dx$ with $a, b \in k(x)$. Then $\omega + \sigma^\ast\omega = 2a\,dx = \pi^\ast\theta$ with $\theta = 2a\,dx$ on $\mathbb{P}^1_k$. We have $\operatorname{Res}_P(\sigma^\ast\omega) = \operatorname{Res}_{\sigma(P)}\omega$, so $\omega$ and $\sigma^\ast\omega$ have the same sum of residues. By part 1
+$$ 2\sum_P\operatorname{Res}_P\omega = \sum_P\operatorname{Res}_P\pi^\ast\theta = 2\sum_Q\operatorname{Res}_Q\theta = 0 , $$
 and $2$ is invertible in $k$.
 
 *Part 3.* There are two points over $a$, with $y = b$ and $y = -b$, and $x - a$ is a parameter at both. The residues are the values of $1/y$, that is $\frac{1}{b}$ and $-\frac{1}{b}$.
@@ -264,7 +264,7 @@ For $m \geq 0$ both $h^1$ on the right are $0$, and for $m < 0$ both $h^0$ are $
 :::
 
 ::: solution exr:sdua-linkage
-Let $\mathcal{F}(m)$ be the twists. By @eq:sdua-complete-intersection $\omega^\circ_X \cong \mathcal{O}_X(e)$. All schemes here have dimension $1$. For a Cohen-Macaulay scheme $D$ whose components have dimension $1$, @thm:sdua-duality gives $h^i(\omega^\circ_D(m)) = h^{1-i}(\mathcal{O}_D(-m))$, so $\chi(\omega^\circ_D(m)) = -\chi(\mathcal{O}_D(-m))$.
+All twists are by $\mathcal{O}_P(1)$, restricted to $X$, $C$ and $C'$. By @eq:sdua-complete-intersection $\omega^\circ_X \cong \mathcal{O}_X(e)$. All schemes here have dimension $1$. For a Cohen-Macaulay scheme $D$ whose components have dimension $1$, @thm:sdua-duality gives $h^i(\omega^\circ_D(m)) = h^{1-i}(\mathcal{O}_D(-m))$, so $\chi(\omega^\circ_D(m)) = -\chi(\mathcal{O}_D(-m))$.
 
 *Part 1.* By @prop:sdua-finite for the inclusion $C \to X$ we have $\omega^\circ_C = \mathcal{H}om_X(\mathcal{O}_C, \omega^\circ_X) \cong \mathcal{J}'(e)$.
 

@@ -48,7 +48,7 @@ Let $X \subset \mathbb{P}^N_k$ be a complete intersection of type $(d_1, \dots, 
 $$ \omega^\circ_X \cong \mathcal{O}_X(d_1 + \cdots + d_r - N - 1) . $$ {#eq:sdua-complete-intersection}
 For $r = 1$ this is @eq:sdua-hypersurface. For two quadrics in $\mathbb{P}^3$ it gives $\omega^\circ_X \cong \mathcal{O}_X$, and duality gives $h^1(\mathcal{O}_X) = h^0(\mathcal{O}_X) = 1$.
 
-A twisted cubic $C$ is not a complete intersection. Indeed $C \cong \mathbb{P}^1$ and $\mathcal{O}_C(1) = \mathcal{O}(3)$ on it (@ex:cpsp-twisted-cubic). If $C$ were a complete intersection, then $\omega_C = \mathcal{O}(-2)$ would be some $\mathcal{O}(3e)$. But $3$ does not divide $-2$. Here we use that $\omega^\circ_C = \omega_C$, and this is our next result.
+We find again that a twisted cubic $C$ is not a complete intersection (@ex:cpsp-twisted-cubic), now without the degree. Here $C \cong \mathbb{P}^1$, and $\mathcal{O}_C(1) = \mathcal{O}(3)$ on it. If $C$ were a complete intersection, then $\omega_C = \mathcal{O}(-2)$ would be some $\mathcal{O}(3e)$. But $3$ does not divide $-2$. We used that $\omega^\circ_C = \omega_C$, and this is our next result.
 :::
 
 ::: corollary cor:sdua-smooth (Smooth schemes) {lean="none: not in Mathlib at the pinned version"}
@@ -80,7 +80,7 @@ For $\mathbb{P}^n$ this is a symmetry of the table in @thm:cpsp-bott. For a smoo
 The dualizing sheaf can also be carried up along a finite morphism. This works without an embedding.
 
 ::: proposition prop:sdua-finite (Finite morphisms) {lean="none: not in Mathlib at the pinned version"}
-Let $f : X \to Y$ be a finite morphism between nonempty projective schemes over $k$ of the same dimension $n$. Let $\omega^\circ_X$ be the coherent sheaf on $X$ with
+Let $f : X \to Y$ be a finite morphism over $k$ between nonempty projective schemes of the same dimension $n$. Let $\omega^\circ_X$ be the coherent sheaf on $X$ with
 $$ f_\ast\omega^\circ_X = \mathcal{H}om_Y(f_\ast\mathcal{O}_X, \omega^\circ_Y) $$ {#eq:sdua-finite}
 as modules over $f_\ast\mathcal{O}_X$, let $e : f_\ast\omega^\circ_X \to \omega^\circ_Y$ be the evaluation $\varphi \mapsto \varphi(1)$, and let $\operatorname{tr}_X = \operatorname{tr}_Y \circ e_\ast$ on $H^n(X, \omega^\circ_X) = H^n(Y, f_\ast\omega^\circ_X)$. Then $(\omega^\circ_X, \operatorname{tr}_X)$ is a dualizing sheaf of $X$.
 :::
