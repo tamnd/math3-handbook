@@ -7178,7 +7178,7 @@ Terms that the plan homes, by chapter, with the other words that recur.
 | 2 | foot of an altitude; midpoint of an arc | chân đường cao; điểm chính giữa của cung |
 | 3 | directed length; radical axis; radical centre; coaxal circles | độ dài đại số; trục đẳng phương; tâm đẳng phương; các đường tròn đồng trục |
 | 3 | limit point (of a family of circles); line of centres; common tangent | điểm giới hạn; đường nối tâm; tiếp tuyến chung |
-| 4 | cevian; Ceva's theorem; Menelaus's theorem; Gergonne point | đường cevian; định lý Ceva; định lý Menelaus; điểm Gergonne |
+| 4 | signed area of a triangle; cevian; Ceva's theorem; Menelaus's theorem; Gergonne point | diện tích đại số của tam giác; đường cevian; định lý Ceva; định lý Menelaus; điểm Gergonne |
 | 4 | Newton line; isotomic conjugate; side line (of a triangle) | đường thẳng Newton; điểm liên hợp đẳng cự; đường thẳng chứa cạnh |
 | 5 | medial triangle; excircle; excentre; Nagel point | tam giác trung bình; đường tròn bàng tiếp; tâm đường tròn bàng tiếp; điểm Nagel |
 | 5 | pedal triangle; Simson line; touch point; Euler's relation | tam giác thùy túc; đường thẳng Simson; tiếp điểm; hệ thức Euler |
@@ -7187,7 +7187,7 @@ Terms that the plan homes, by chapter, with the other words that recur.
 | 7 | isogonal conjugate; symmedian; symmedian point | điểm liên hợp đẳng giác; đường đối trung; điểm Lemoine |
 | 7 | Stewart's theorem; Ptolemy's theorem; Ceva's theorem in sines; Fermat point | định lý Stewart; định lý Ptolemy; định lý Ceva dạng sin; điểm Fermat |
 | 8 | unit circle; Napoleon's theorem | đường tròn đơn vị; định lý Napoleon |
-| 9 | signed area of a triangle; normalized coordinates; displacement vector | diện tích đại số của tam giác; tọa độ chuẩn hóa; vectơ dịch chuyển |
+| 9 | normalized coordinates; displacement vector | tọa độ chuẩn hóa; vectơ dịch chuyển |
 | 10 | centre and radius of inversion; inverse point; Steiner chain; arbelos | cực và bán kính nghịch đảo; điểm nghịch đảo; chuỗi Steiner; hình arbelos |
 | 11 | pencil of lines; perspectivity; pole; polar; Apollonius circle; harmonic quadrilateral | chùm đường thẳng; phép phối cảnh; cực; đường đối cực; đường tròn Apollonius; tứ giác điều hòa |
 | 11 | Brocard's theorem; butterfly theorem; La Hire's theorem | định lý Brocard; định lý con bướm; định lý La Hire |
