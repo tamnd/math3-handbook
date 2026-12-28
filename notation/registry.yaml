@@ -3907,6 +3907,9 @@ symbols:
         meaning: 'the cost of a pair uv of vertices, with the triangle inequality, as c(uv), and the cost of a set of edges'
       - scope: G16/12-generating-functions-arnold
         meaning: 'the level where the class v appears, as c(v)'
+      - scope: G14/01-sheaf-cohomology
+        meaning: 'the class of a torsor \mathcal{T} under a sheaf of abelian groups \mathcal{F}, an element of H^1(X, \mathcal{F}), as c(\mathcal{T})'
+        concept: torsor-under-sheaf
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -10600,6 +10603,9 @@ symbols:
         meaning: the first cohomology H^1(D) of a divisor D on a compact Riemann surface, the Laurent tail divisors for D modulo those of the meromorphic functions; for the pair H^1(X; C), the cohomology of X
       - scope: A10
         meaning: 'the cohomology of degree i: of a cochain complex as H^i(C), of a space with values in a sheaf, and of a group with values in a module'
+      - scope: G14/01-sheaf-cohomology
+        meaning: 'the cohomology of degree i of a space with values in a sheaf, as H^i(X, \mathcal{F}), a module over the global functions if \mathcal{F} is a sheaf of modules'
+        concept: sheaf-cohomology
       - scope: N11
         meaning: the Sobolev space W^{k,2}(U) of an open set U
       - scope: N13
@@ -11756,6 +11762,9 @@ symbols:
     local:
       - scope: N8/03-l2-theory
         meaning: the space of the trigonometric polynomials of degree at most N, as \mathcal{T}_N
+      - scope: G14/01-sheaf-cohomology
+        meaning: 'the torsor of the lifts of a section s along an epimorphism of sheaves, as \mathcal{T}_s'
+        concept: torsor-under-sheaf
   - latex: 'E^{(.)}'
     meaning: the quadratic twist dy^2 = x^3 + ax + b of an elliptic curve E by d, as E^{(d)}
     concept: quadratic-twist
@@ -21044,3 +21053,15 @@ symbols:
   - latex: '\bar\partial_b'
     meaning: 'the operator that \bar\partial gives on the functions and forms of a real hypersurface'
     volume: N15
+  # G14 Cohomology of Schemes, Chapter 1
+  - latex: '\mathcal{C}^{.}(\mathcal{F})'
+    meaning: 'the terms of the Godement resolution of a sheaf \mathcal{F}; the first one is the sheaf of discontinuous sections, with the product of the stalks at the points of V as its sections over V'
+    concept: discontinuous-sections
+    volume: G14
+  - latex: 'j_!\mathcal{F}'
+    meaning: 'the extension by zero of a sheaf \mathcal{F} on an open set U, the sheaf on X with the stalks of \mathcal{F} at the points of U, and 0 elsewhere'
+    concept: extension-by-zero
+    volume: G14
+  - latex: '\mathcal{O}_X^\times'
+    meaning: 'the sheaf of the units of the structure sheaf of X, a sheaf of abelian groups with multiplication'
+    volume: G14
