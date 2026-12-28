@@ -16,7 +16,7 @@ is the product of the classes under the comparison maps $\kappa$.
 
 The index $i_p$ occurs in both factors. The definition makes sense since
 $$ d(c \cup c') = dc \cup c' + (-1)^p \, c \cup dc' . $$ {#eq:cech-leibniz}
-In fact the terms of $dc \cup c'$ and of $(-1)^p c \cup dc'$ are the terms of $d(c \cup c')$ and two more: the last term of the first product, $(-1)^{p+1}c_{i_0 \dots i_p} \otimes c'_{i_{p+1} \dots i_{p+q+1}}$, and the first term of the second product, which is its negative. So the product of cocycles is a cocycle, and it is a coboundary if one factor is a coboundary.
+In fact the terms of $dc \cup c'$ and of $(-1)^p c \cup dc'$ are the terms of $d(c \cup c')$ and two more. One is the last term of the first product, $(-1)^{p+1}c_{i_0 \dots i_p} \otimes c'_{i_{p+1} \dots i_{p+q+1}}$. The other is the first term of the second product, which is its negative. So the product of cocycles is a cocycle, and it is a coboundary if one factor is a coboundary.
 
 The parts of an increasing sequence are increasing. So @eq:cech-cup is also a formula for ordered cochains, and the restriction from the full complex to the ordered one keeps products. For the cover by $U_0$ and $U_1$ of $\mathbb{P}^1$ a section $s = (s_0, s_1)$ and a cochain $c_{01}$ have the products $(s \cup c)_{01} = s_0 \otimes c_{01}$ and $(c \cup s)_{01} = c_{01} \otimes s_1$.
 

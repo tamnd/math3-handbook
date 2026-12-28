@@ -7,6 +7,7 @@ Let $\mathfrak{U}$ consist of one set, $U_1 = X$, and let $\mathcal{G}$ be a pre
 :::
 
 ::: exercise exr:cech-degree-zero {level=1}
+
 1. Let $\mathcal{F}$ be a sheaf. Show that $\check{H}^0(\mathfrak{U}, \mathcal{F}) = \Gamma(X, \mathcal{F})$ for every open cover.
 2. Let $X$ have two points and the discrete topology. Compute $\check{H}^0$ for the cover by the two points and two presheaves with $\mathcal{G}(U) = \mathbb{Z}$ for $U \neq \varnothing$: one has $\mathcal{G}(\varnothing) = 0$, the other one $\mathcal{G}(\varnothing) = \mathbb{Z}$, with identities as restrictions.
 :::
@@ -36,6 +37,7 @@ Let $n \geq 2$, $X = \mathbb{A}^n_k \setminus \{0\}$ and $S = k[x_1, \dots, x_n]
 :::
 
 ::: exercise exr:cech-complements {level=2}
+
 1. Let $F \in k[x, y, z]$ be homogeneous of degree $d \geq 1$. Show that $\mathbb{P}^2_k \setminus V_+(F)$ is affine. Use the functions $m/F$ for the monomials $m$ of degree $d$.
 2. Show that $\mathbb{P}^2_k \setminus \{[1 : 0 : 0]\}$ is not affine. Look at the class of $\frac{x^2}{yz}$.
 :::

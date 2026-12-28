@@ -68,6 +68,7 @@ So $\partial h_p(\mathbf{j}) = z$ by @eq:cech-cone, which is the condition on $h
 :::
 
 ::: proposition prop:cech-alternating (Three complexes, one cohomology) {lean="none: the statement uses alternating cochains, which this library has not stated yet"}
+
 1. The alternating cochains form a subcomplex of the full complex. The restriction to increasing sequences is an isomorphism $\check{C}_{\mathrm{alt}}^\bullet(\mathfrak{U}, \mathcal{G}) \to \check{C}^\bullet(\mathfrak{U}, \mathcal{G})$ of complexes.
 2. The inclusion $\check{C}_{\mathrm{alt}}^\bullet(\mathfrak{U}, \mathcal{G}) \to \check{C}_{\mathrm{full}}^\bullet(\mathfrak{U}, \mathcal{G})$ is a homotopy equivalence. So is the restriction to increasing sequences $\check{C}_{\mathrm{full}}^\bullet(\mathfrak{U}, \mathcal{G}) \to \check{C}^\bullet(\mathfrak{U}, \mathcal{G})$.
 
@@ -123,6 +124,7 @@ $$ \kappa^i = H^i(\beta)^{-1} H^i(\alpha) : \check{H}^i(\mathfrak{U}, \mathcal{F
 In the spectral sequence of @thm:grss-cech it is the map $E_2^{i,0} \to H^i(X, \mathcal{F})$ at the edge.
 
 ::: proposition prop:cech-map (Rules for the comparison map) {lean="none: the statement uses the comparison of Čech cohomology with sheaf cohomology, which Mathlib does not have"}
+
 1. The map $\kappa^0$ is the identity of $\Gamma(X, \mathcal{F})$. All $\kappa^i$ are natural in $\mathcal{F}$. If $\mathcal{F}$ is a module over a sheaf of rings $\mathcal{O}_X$, they are linear over $\Gamma(X, \mathcal{O}_X)$.
 2. The full complex gives the same map. If $\mathfrak{V}$ is a refinement of $\mathfrak{U}$ by $\lambda$, then $\kappa_{\mathfrak{V}}\lambda^\ast = \kappa_{\mathfrak{U}}$. The maps $\kappa$ for $X$ and for an open subset $W$, with the cover $\mathfrak{U} \cap W$, commute with the restrictions to $W$.
 3. Let $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ be an exact sequence of sheaves such that the sections over all $U_{i_0 \dots i_p}$ form exact sequences too. Then $0 \to \check{C}^\bullet(\mathfrak{U}, \mathcal{F}') \to \check{C}^\bullet(\mathfrak{U}, \mathcal{F}) \to \check{C}^\bullet(\mathfrak{U}, \mathcal{F}'') \to 0$ is exact, and $\kappa$ commutes with the connecting maps.

@@ -17,6 +17,7 @@ Let $V = \operatorname{Spec} B$ and $N = H^i(f^{-1}(V), \mathcal{F})$, a $B$-mod
 :::
 
 ::: example ex:cech-direct-image (A line over a base, and a point removed)
+
 1. Let $p : \mathbb{P}^1_Y \to Y$ be the projection. Over each affine open set $V = \operatorname{Spec} B$ the module $H^1(p^{-1}(V), \mathcal{O}(m))$ is free over $B$, with the monomials of @ex:cech-line as basis. So $R^1p_\ast\mathcal{O}(m) \cong \mathcal{O}_Y^{-m-1}$ for $m \leq -2$, and $p_\ast\mathcal{O}(m) \cong \mathcal{O}_Y^{m+1}$ for $m \geq 0$.
 2. Let $j : \mathbb{A}^2_k \setminus \{0\} \to \mathbb{A}^2_k$ be the inclusion. Then $j_\ast\mathcal{O} = \mathcal{O}$, and $R^1j_\ast\mathcal{O}$ is the sheaf of the $k[x, y]$-module with the basis $x^{-a}y^{-b}$, $a, b \geq 1$. All its stalks outside the origin are $0$. It is quasi-coherent, and it is not coherent, since the module is not finitely generated: multiplication by $x$ and $y$ does not lead to larger exponents $a$ and $b$.
 :::

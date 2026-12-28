@@ -243,12 +243,13 @@ Directly: for $y = 0$ the equation gives $x = 0$, which is impossible on $\mathb
 :::
 
 ::: solution exr:cech-two-planes
-The exercise is our own form of a known kind of argument.
+The exercise is our own. Its argument is a known one.
 
 1. We have $U_1 \cap U_2 = U$ and $U_1 \cup U_2 = \mathbb{A}^4_k \setminus (P_1 \cap P_2) = \mathbb{A}^4_k \setminus \{0\}$. The sets $D(x)$ and $D(y)$ cover $U_1$, and $D(z)$ and $D(w)$ cover $U_2$. So $H^i(U_1, \mathcal{O}) = H^i(U_2, \mathcal{O}) = 0$ for $i \geq 2$ by @cor:cech-bound.
 2. In the Mayer-Vietoris sequence
 $$ H^2(U_1, \mathcal{O}) \oplus H^2(U_2, \mathcal{O}) \to H^2(U, \mathcal{O}) \to H^3(\mathbb{A}^4_k \setminus \{0\}, \mathcal{O}) \to H^3(U_1, \mathcal{O}) \oplus H^3(U_2, \mathcal{O}) $$
 both ends are $0$. The third group is not $0$ by @exr:cech-punctured-space with $n = 4$. It has the basis $x^{-a}y^{-b}z^{-c}w^{-d}$ with all exponents of the denominators at least $1$.
+
 3. If $P_1 \cup P_2 = V(f, g)$, then $U = D(f) \cup D(g)$, and $D(f) \cap D(g) = D(fg)$. So $H^2(U, \mathcal{O}) = 0$ by @cor:cech-bound, in contradiction to part 2. Three functions are $xz$, $yw$ and $xw + yz$. They are $0$ on both planes. Conversely let all three be $0$ at a point. If $x = 0$, then $yz = yw = 0$, so $y = 0$ or $z = w = 0$. If $x \neq 0$, then $z = 0$, and $xw = 0$ gives $w = 0$.
 
 So $P_1 \cup P_2$ is a closed set of codimension $2$ that needs three equations, also if we only ask for the set of zeros.
