@@ -9,7 +9,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G1 | Topology | undergraduate | 2 | N3, F3 | 400 |
 | G2 | Classical Geometry | undergraduate | 2 | A2, A3, G24 | 350 |
 | G3 | Curves and Surfaces | undergraduate | 2 | N2, A2 | 413 |
-| G4 | Manifolds | undergraduate | 3 | G1, A2, N2 | 515 |
+| G4 | Manifolds | undergraduate | 3 | G1, A2, N2 | 556 |
 | G5 | Algebraic Topology | undergraduate | 3 | G1, A4 | 500 |
 | G6 | Riemann Surfaces | undergraduate | 4 | N5, G4, G5 | 400 |
 | G7 | Algebraic Varieties | undergraduate | 4 | A7, G1 | 467 |
@@ -51,7 +51,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G43 | Set-Theoretic Topology | research | | F9, G27 | 350 |
 | G44 | Minimal Surfaces and Scalar Curvature | research | | G8, N20 | 400 |
 
-Totals: 44 volumes, 18,864 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,045 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,015 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,469 pages; research 19 volumes, 8,000 pages.
+Totals: 44 volumes, 18,905 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,086 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,056 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,469 pages; research 19 volumes, 8,000 pages.
 
 ## High
 
@@ -170,7 +170,7 @@ slug: manifolds
 level: undergraduate
 year: 3
 prereqs: [G1, A2, N2]
-pages: 515
+pages: 556
 msc: [58A, 57R]
 status: released
 ```

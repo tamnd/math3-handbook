@@ -3,7 +3,7 @@ title: Đa tạp
 slug: manifolds
 level: undergraduate
 year: 3
-budget: 515
+budget: 556
 prerequisites: [G1, A2, N2]
 lean_lib: G4
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-frobenius
   - 12-lie-groups
 source: content/G4-manifolds/volume.yaml
-source_hash: "add11ca2"
+source_hash: "17fd3305"
 translator: agent
 reviewed_by: ""
