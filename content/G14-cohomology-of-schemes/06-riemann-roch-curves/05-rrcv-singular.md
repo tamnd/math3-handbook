@@ -57,7 +57,7 @@ $$ 1 \to H^0(C, \mathcal{O}_C^\times) \to H^0(\widetilde{C}, \mathcal{O}_{\widet
 
 ::: proof
 
-1. The sheaf $\pi_\ast\mathcal{O}_{\widetilde{C}}^\times/\mathcal{O}_C^\times$ is concentrated in the finitely many singular points, with the stalks $\widetilde{\mathcal{O}}_P^\times/\mathcal{O}_{C, P}^\times$. So its $H^0$ is their sum, and its $H^1$ is $0$. By @cor:shfc-picard $H^1(C, \mathcal{O}_C^\times) = \operatorname{Pic} C$. The long exact sequence is therefore @eq:rrcv-picard with $H^1(C, \pi_\ast\mathcal{O}_{\widetilde{C}}^\times)$ in the place of $\operatorname{Pic}\widetilde{C}$. By part 2 of @cor:shfc-leray the two groups are equal if $R^1\pi_\ast\mathcal{O}_{\widetilde{C}}^\times = 0$. By @prop:shfc-direct-image we must show this: each line bundle $\mathcal{M}$ on $\pi^{-1}(V)$, for an affine neighbourhood $V$ of a point $P$, is trivial on $\pi^{-1}(V')$ for a smaller neighbourhood $V'$. The scheme $\pi^{-1}(V)$ is affine, so $\mathcal{M}$ has a section with nonzero values at the finitely many points over $P$. Its zeros form a finite set. Remove the image of this set from $V$.
+1. The sheaf $\pi_\ast\mathcal{O}_{\widetilde{C}}^\times/\mathcal{O}_C^\times$ is concentrated in the finitely many singular points, with the stalks $\widetilde{\mathcal{O}}_P^\times/\mathcal{O}_{C, P}^\times$. So its $H^0$ is their sum, and its $H^1$ is $0$. By @cor:shfc-picard $H^1(C, \mathcal{O}_C^\times) = \operatorname{Pic} C$. The long exact sequence is therefore @eq:rrcv-picard with $H^1(C, \pi_\ast\mathcal{O}_{\widetilde{C}}^\times)$ in the place of $\operatorname{Pic}\widetilde{C}$. By part 2 of @cor:shfc-leray the two groups are equal if $R^1\pi_\ast\mathcal{O}_{\widetilde{C}}^\times = 0$. By @prop:shfc-direct-image we must show this: each line bundle $\mathcal{M}$ on $\pi^{-1}(V)$, for an affine neighbourhood $V$ of a point $P$ whose components all contain $P$, is trivial on $\pi^{-1}(V')$ for a smaller neighbourhood $V'$. The scheme $\pi^{-1}(V)$ is affine, so $\mathcal{M}$ has a section with nonzero values at the finitely many points over $P$. Its zeros form a finite set. Remove the image of this set from $V$.
 2. At a node the map $a \mapsto a(P_1)/a(P_2)$ is a homomorphism onto $k^\times$, and its kernel is $\mathcal{O}_{C, P}^\times$ by @lem:rrcv-delta-one. At a cusp $(a_0 + a_1t)(b_0 + b_1t) \equiv a_0b_0 + (a_0b_1 + a_1b_0)t$ modulo $t^2$. So $a \mapsto a_1/a_0$ is a homomorphism onto $k$, and the elements with $a_1 = 0$ are its kernel.
 :::
 
@@ -69,7 +69,7 @@ Let $C$ be an irreducible plane cubic with a node. Its normalization is $\mathbb
 
 ## Forms at a singular point
 
-The sheaf $\omega^\circ$ also has a description on the normalization. Let $\Omega_K$ be the space of rational forms on $\widetilde{C}$, a family of one rational form for each component.
+The sheaf $\omega^\circ$ also has a description on the normalization (@fig:rrcv-node). Let $\Omega_K$ be the space of rational forms on $\widetilde{C}$, a family of one rational form for each component.
 
 ::: proposition prop:rrcv-nodal-dualizing (Dualizing sheaf of a reduced curve) {lean="none: the statement uses the dualizing sheaf of a curve, which Mathlib does not have"}
 Let $k$ be algebraically closed and $C$ a reduced curve over $k$ with the normalization $\pi : \widetilde{C} \to C$.

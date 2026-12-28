@@ -47,11 +47,11 @@ Since $D + E \sim K$, we get $g + 1 = h^0(D) + h^0(E) \leq h^0(D') + h^0(K - D')
 *Parts 2 and 3.* With $F = D$ this is part 2. With $r = 1$ and $F$ another divisor of degree $2$ with $h^0(F) = 2$ we get $F \sim G$. By @lem:rrcv-sum $h^0(rG) \geq r + 1$. For $r \leq g - 1$ the divisor $(g - 1 - r)G \sim K - rG$ has a section, so $rG$ is special, and part 1 gives equality.
 :::
 
+@fig:rrcv-clifford shows the possible pairs. Outside of the triangle the degree determines $h^0$.
+
 ::: figure fig:rrcv-clifford {fig=g14-rrcv-clifford width=0.95}
 Degree and $h^0 - 1$ of the effective divisors on a curve of genus $6$. Nonspecial divisors lie on the line on the right. Special divisors lie between this line and the line of Clifford. Only $0$, $K$ and the sums of the hyperelliptic pencil reach the upper line.
 :::
-
-@fig:rrcv-clifford shows the possible pairs. Outside of the triangle the degree determines $h^0$.
 
 ## The canonical map
 
@@ -100,15 +100,15 @@ $$ \chi(\mathcal{O}_Z(m)) = 6m - 3 = \chi(\mathcal{O}_C(m)) . $$ {#eq:rrcv-genus
    Now let $C$ be the intersection of three quadrics, and let $D$ be effective of degree $3$ with $h^0(D) = 2$. By @eq:rrcv-canonical-span three independent linear forms vanish on $D$. So $D$ lies in a line $\ell$. Each of the quadrics meets $\ell$ in a scheme that contains $D$, which has length $3$. A quadratic form on $\ell$ with this property is $0$. So all three quadrics contain $\ell$, and $\ell \subseteq C$. This is false, because $C$ is irreducible of degree $8$.
 :::
 
+*Pencils on a curve of genus $4$.* If the quadric is smooth, it is $\mathbb{P}^1 \times \mathbb{P}^1$ (@fig:rrcv-genus-four). The two projections give two morphisms $C \to \mathbb{P}^1$ of degree $3$. If the quadric is a cone, there is only one (@exr:rrcv-cone).
+
 ::: figure fig:rrcv-genus-four {fig=g14-rrcv-genus-four width=0.9}
 A canonical curve of genus $4$ on a smooth quadric. Each line of the two families meets the curve in three points. So the curve has two pencils of degree $3$.
 :::
 
-*Pencils on a curve of genus $4$.* If the quadric is smooth, it is $\mathbb{P}^1 \times \mathbb{P}^1$ (@fig:rrcv-genus-four). The two projections give two morphisms $C \to \mathbb{P}^1$ of degree $3$. If the quadric is a cone, there is only one (@exr:rrcv-cone).
-
 ## Equations in all genera
 
-How many equations does a canonical curve need in general? The next statement is not proved here, and no proof in this handbook volume rests on it. Its second part is **Petri's theorem**.
+How many equations does a canonical curve need in general? The next statement is not proved here, and no proof in this volume rests on it. Its second part is **Petri's theorem**.
 
 ::: theorem thm:rrcv-petri (Noether and Petri) {lean="none: the statement is not proved in the text, and Mathlib has no canonical curves"}
 Let $C \subset \mathbb{P}^{g-1}_{\mathbb{C}}$ be a canonical curve of genus $g \geq 3$ over $\mathbb{C}$, and let $I_C \subset S = \mathbb{C}[x_1, \dots, x_g]$ be its homogeneous ideal.

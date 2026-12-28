@@ -21,11 +21,11 @@ A field extension $K/k$ does not change the degree, because it does not change $
 $$ \chi(\mathcal{E}) = \deg\mathcal{E} + r\chi(\mathcal{O}_C) . $$ {#eq:rrcv-euler}
 This is one half of the theorem of Riemann and Roch, and so far it has no content. The content lies in rules that compute the degree without cohomology.
 
+For the first rule let $C_1, \dots, C_s$ be the irreducible components of $C$ with their reduced structures, as in @fig:rrcv-degree, and let $\eta_j$ be the generic point of $C_j$. The local ring $\mathcal{O}_{C, \eta_j}$ has dimension $0$, so all its finitely generated modules have finite length.
+
 ::: figure fig:rrcv-degree {fig=g14-rrcv-degree width=0.9}
 A curve with two components that meet in two points. A line bundle on it has a degree on each component, and its degree is the sum. The dots are the zeros of a section, with their multiplicities.
 :::
-
-For the first rule let $C_1, \dots, C_s$ be the irreducible components of $C$ with their reduced structures, as in @fig:rrcv-degree, and let $\eta_j$ be the generic point of $C_j$. The local ring $\mathcal{O}_{C, \eta_j}$ has dimension $0$, so all its finitely generated modules have finite length.
 
 ::: theorem thm:rrcv-degree (Rules for the degree) {lean="none: Mathlib has no Euler characteristic of a coherent sheaf"}
 Let $C$ be a curve over a field $k$, and let $\mathcal{E}$ and $\mathcal{E}'$ be locally free sheaves of the ranks $r$ and $r'$ on $C$.

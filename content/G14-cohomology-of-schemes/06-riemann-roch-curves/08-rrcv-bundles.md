@@ -41,11 +41,11 @@ Let $E$ be a smooth geometrically connected curve of genus $1$ over a field $k$.
 3. If $q$ is $0$ on $\mathcal{L}$, then $\mathcal{L} \subseteq i(\mathcal{O}_E)$. So $\deg\mathcal{L} \leq 0$, with equality only for $\mathcal{L} = i(\mathcal{O}_E)$ (@cor:rrcv-sections for $\mathcal{L}^\vee$). If $q$ is not $0$ on $\mathcal{L}$, then $\mathcal{L}^\vee$ has a nonzero section. So $\deg\mathcal{L} \leq 0$, and in the case of equality $q : \mathcal{L} \to \mathcal{O}_E$ is an isomorphism. Then the sequence splits, and this is false. So the degree is negative. In a direct sum $\mathcal{L}_1 \oplus \mathcal{L}_2 = \mathcal{F}_2$ the degrees have the sum $0$. So both are $0$, and both summands are $i(\mathcal{O}_E)$. This is false.
 :::
 
+The group of extension classes is a line, but there are only two bundles on it (@fig:rrcv-extensions). An automorphism of the quotient moves the class and keeps the bundle.
+
 ::: figure fig:rrcv-extensions {fig=g14-rrcv-extensions width=0.9}
 The line of extension classes of $\mathcal{O}_E$ by $\mathcal{O}_E$. The point $0$ is the direct sum. All other points are different extensions, and they have the same bundle.
 :::
-
-The group of extension classes is a line, but there are only two bundles on it (@fig:rrcv-extensions). An automorphism of the quotient moves the class and keeps the bundle.
 
 ::: example ex:rrcv-two-bundles (Three bundles of degree 0)
 Let $P$ be a rational point on $E$. The bundles $\mathcal{O}_E \oplus \mathcal{O}_E$, $\mathcal{F}_2$ and $\mathcal{O}_E(P) \oplus \mathcal{O}_E(-P)$ have the same rank $2$ and the same determinant $\mathcal{O}_E$. The numbers $h^0$ are $2$, $1$ and $1$. So $h^0$ does not separate the last two. But the third has a subsheaf of degree $1$, and $\mathcal{F}_2$ has none. On $\mathbb{P}^1$ the group $\operatorname{Ext}^1(\mathcal{O}, \mathcal{O}) = H^1(\mathcal{O})$ is $0$, so there is no bundle like $\mathcal{F}_2$.
