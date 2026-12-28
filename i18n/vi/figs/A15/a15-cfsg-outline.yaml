@@ -5,5 +5,10 @@
 'component type': 'kiểu thành phần'
 'Aschbacher 1975, and others': 'Aschbacher 1975, và những người khác'
 'characteristic 2 type': 'kiểu đặc số 2'
+'Feit, Thompson 1963': 'Feit, Thompson 1963'
+'Alperin, Brauer, Gorenstein 1970, 1973': 'Alperin, Brauer, Gorenstein 1970, 1973'
+'Gorenstein, Lyons 1983': 'Gorenstein, Lyons 1983'
+'Aschbacher 1981, 1983': 'Aschbacher 1981, 1983'
+'Aschbacher, Smith 2004': 'Aschbacher, Smith 2004'
 alt:
   a15-cfsg-outline: 'Một cây các trường hợp. Ở góc trên bên trái là một hộp có các từ phản ví dụ G. Một đường thẳng đứng đi xuống từ hộp này. Ba đường đi sang phải, đường này nằm dưới đường kia. Mỗi đường có một điều kiện và kết thúc ở một hộp tô nền ghi các tên người và các năm. |G| lẻ: Feit, Thompson 1963. 2-hạng nhiều nhất là 2: Alperin, Brauer, Gorenstein 1970, 1973. Kiểu thành phần: Aschbacher 1975, và những người khác. Đường thẳng đứng kết thúc ở hộp kiểu đặc số 2. Từ hộp này ba đường đi sang phải: e(G) ít nhất là 4: Gorenstein, Lyons 1983. e(G) = 3: Aschbacher 1981, 1983. e(G) nhiều nhất là 2: Aschbacher, Smith 2004.'

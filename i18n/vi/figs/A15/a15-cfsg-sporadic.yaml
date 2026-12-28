@@ -1,5 +1,7 @@
 # The labels of figs/A15/a15-cfsg-sporadic.py in Vietnamese.
 'Monster': 'Quái vật'
 'pariah': 'ngoài lề'
+'Mathieu': 'Mathieu'
+'Leech': 'Leech'
 alt:
   a15-cfsg-sporadic: '26 nhóm sporadic dưới dạng các hộp trong tám hàng, được nối bởi 42 đường đi xuống. Từ trên xuống. M: các đường tới B, Co_1 và Fi_24''. B: tới Th, HN, Co_2 và Fi_23. Fi_24'': tới Fi_23, M_24 và He. J_4: tới M_24. Co_1: tới Co_2, Co_3, Suz và M_24. Fi_23: tới Fi_22 và M_23. Co_2: tới McL, HS và M_23. M_24: tới M_12 và M_23. Fi_22: tới M_12 và M_22. HN: tới HS và M_12. Co_3: tới McL, HS, M_12 và M_23. Suz: tới J_2 và M_12. Ly: tới McL. M_23: tới M_11 và M_22. M_12: tới M_11. McL và HS: tới M_11 và M_22. O''N: tới J_1 và M_11. J_3 và Ru nằm ở góc dưới bên phải và không có đường nào. Sáu hộp của J_1, J_3, J_4, Ly, Ru và O''N có viền nét đứt. Bảng chú giải ở bên phải cho bốn màu: Mathieu, Leech, Quái vật và ngoài lề.'

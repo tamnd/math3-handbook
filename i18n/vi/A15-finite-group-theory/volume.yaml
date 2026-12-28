@@ -3,7 +3,7 @@ title: Lý thuyết nhóm hữu hạn
 slug: finite-group-theory
 level: graduate
 year: 5
-budget: 490
+budget: 503
 prerequisites: [A8]
 lean_lib: A15
 chapters:
@@ -19,6 +19,6 @@ chapters:
   - 10-onan-scott
   - 11-cfsg-classification
 source: content/A15-finite-group-theory/volume.yaml
-source_hash: "216f6247"
+source_hash: "680b46f8"
 translator: agent
 reviewed_by: ""

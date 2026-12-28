@@ -10,15 +10,15 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
 | undergraduate | 54 | 23,020 |
-| graduate | 86 | 38,154 |
+| graduate | 86 | 38,257 |
 | research | 137 | 55,600 |
-| total | 302 | 123,570 |
+| total | 302 | 123,673 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | S School | 24 | 6,446 |
 | F Foundations | 25 | 10,374 |
-| A Algebra | 33 | 13,710 |
+| A Algebra | 33 | 13,813 |
 | N Analysis | 52 | 22,569 |
 | G Geometry and topology | 44 | 18,905 |
 | T Number theory | 22 | 9,350 |
@@ -141,7 +141,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [A11](A-algebra.md#a11-algebraic-groups) | Algebraic Groups | A9, A10, G7, F14 | 450 |
 | [A13](A-algebra.md#a13-algebraic-k-theory) | Algebraic K-Theory | A7, G10 | 450 |
 | [A14](A-algebra.md#a14-lattices-and-universal-algebra) | Lattices and Universal Algebra | A4, F2, G1 | 400 |
-| [A15](A-algebra.md#a15-finite-group-theory) | Finite Group Theory | A8 | 400 |
+| [A15](A-algebra.md#a15-finite-group-theory) | Finite Group Theory | A8 | 503 |
 | [A16](A-algebra.md#a16-cohen-macaulay-rings) | Cohen-Macaulay Rings | A7, A10 | 400 |
 | [A17](A-algebra.md#a17-matrix-analysis) | Matrix Analysis | A2, N3 | 400 |
 | [A18](A-algebra.md#a18-noncommutative-rings) | Noncommutative Rings | A6 | 400 |
