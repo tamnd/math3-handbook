@@ -14,7 +14,7 @@ J. Kruskal proved his theorem in 1960 [@kruskal1960]. The proof with a smallest 
 
 ## Other conventions
 
-Many authors write $\varphi \alpha \beta$ or $\varphi(\alpha, \beta)$. Some begin with the fixed points, so their $\varphi_0(\beta)$ is our $\varepsilon_{\beta}$. In some books $\mathsf{RA}_{\alpha}$ has levels up to $\alpha$, and in others below $\alpha$. @def:pdic-reachable was made for this book. An embedding of trees is often defined without the order of the children. The theorem of Kruskal for our embeddings implies the one for these.
+Many authors write $\varphi \alpha \beta$ or $\varphi(\alpha, \beta)$. Some begin with the fixed points, so their $\varphi_0(\beta)$ is our $\varepsilon_{\beta}$. In some books $\mathsf{RA}_{\alpha}$ has levels up to $\alpha$, and in others below $\alpha$. @def:pdic-reachable was made for this book. Many authors give the children of a node an order that an embedding has to keep. This form of the theorem of Kruskal is stronger. Our proof gives it too, since the lemma of Higman keeps the order of the letters.
 
 ## Where it goes
 

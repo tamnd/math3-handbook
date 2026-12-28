@@ -65,7 +65,7 @@ This is not proved here either. It is Theorem 5.10 in the survey of M. Rathjen a
 
 @thm:pdic-gamma-lower is a theorem about certain systems. "Predicative mathematics ends at $\Gamma_0$" is a sentence of another kind. It says that these systems catch what the word *predicative* means, if the natural numbers are given. No proof can settle this, as no proof settles that the computable functions are those of Turing machines. One can only give reasons.
 
-Feferman's survey [@feferman2005] tells the history of the notion from Russell and Poincaré on, and gives reasons for the thesis. It also names other systems, made without levels for the same idea, that have the same limit. N. Weaver argues against it. He says that $\Gamma_0$ "has nothing to do with predicativism", and that larger ordinals can be reached by predicative means [@weaver2005]. His text is a preprint of 2005 with a last version of 2009, and it was not refereed as far as we could find in 2026. This book takes no side. What it proves is @thm:pdic-gamma-upper, for the model that we defined.
+Feferman's survey [@feferman2005] tells the history of the notion from Russell and Poincaré on, and gives reasons for the thesis. It also names other systems, made without levels for the same idea, that have the same limit. N. Weaver argues against it. He says that $\Gamma_0$ "has nothing to do with predicativism", and that larger ordinals can be reached by predicative means [@weaver2005]. His text is on arXiv, first sent there in 2005 and last changed in 2009. The page names no journal (28 December 2026). This book takes no side. What it proves is @thm:pdic-gamma-upper, for the model that we defined.
 
 ::: check chk:pdic-gamma
 

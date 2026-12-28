@@ -12,7 +12,7 @@ Both lines show the same ordinals. An arrow goes from $\alpha$ below to $\omega^
 
 Now let functions make the words, and number the functions by ordinals that already have a name. Is there a first ordinal that no name reaches? There is. It is called $\Gamma_0$, and this chapter is about it.
 
-The rule of the game, to use only what has a name already, is also a rule for definitions. A set, so some mathematicians asked, may be defined only with sets that are there before it. Such definitions are called predicative. In the 1960s S. Feferman and K. Schütte found, independently, that $\Gamma_0$ is the limit of the well-orders that systems of this kind can justify. And the same ordinal is hidden in a theorem about finite trees, which you can draw on paper.
+The rule of the game, to use only what has a name already, is also a rule for definitions. Some mathematicians demanded that a set is defined only with sets that are there before it. Such definitions are called predicative. In the 1960s S. Feferman and K. Schütte found, independently, that $\Gamma_0$ is the limit of the well-orders that systems of this kind can justify. And the same ordinal is hidden in a theorem about finite trees, which you can draw on paper.
 
 @sec:pdic-opening goes some steps beyond $\varepsilon_0$. @sec:pdic-veblen builds the functions and $\Gamma_0$, and @sec:pdic-codes turns all ordinals below $\Gamma_0$ into finite codes. @sec:pdic-girard-hirst asks what one step up costs. @sec:pdic-ramified puts sets in levels, @sec:pdic-elimination removes the cuts from their derivations, and @sec:pdic-gamma shows that this way stays below $\Gamma_0$. @sec:pdic-kruskal proves the theorem of Kruskal and finds $\Gamma_0$ in it. @sec:pdic-computing has the programs.
 
@@ -22,7 +22,7 @@ After this chapter you can:
 
 - compute with the functions $\varphi_{\alpha}$ and compare two of their values;
 - write an ordinal below $\Gamma_0$ in its normal form, and as a finite code;
-- turn a falling sequence of ordinals into the range of a function;
+- explain why the step from an order $X$ to the order $\omega^X$ costs one jump;
 - find the rank of a formula with sets in levels, and the height of a derivation after its cuts are removed;
 - say what the limit $\Gamma_0$ means for predicative mathematics, what is proved about it, and what is disputed;
 - prove that among infinitely many finite trees one embeds in a later one.

@@ -127,7 +127,7 @@ Over $\mathsf{RCA}_0$:
 2. "if $X$ is a well-order, then $\varphi_X(0)$ is a well-order" is equivalent to $\mathsf{ATR}_0$.
 :::
 
-We do not prove this here. The proofs are in the paper of A. Marcone and A. Montalbán [@marcone2011], Theorem 1.7 and Theorem 1.2. The second result is due to H. Friedman. So a power of $\omega$ costs one jump, the function $\varepsilon$ costs $\omega$ jumps, as in @ex:soar-all-jumps, and the functions with an index from $X$ cost a jump for each step along $X$. In @exr:pdic-epsilon-descent you see where the $\omega$ jumps come from.
+We do not prove this here. The proofs are in the paper of A. Marcone and A. Montalbán [@marcone2011], Theorem 1.7 and Theorem 1.2. The second result is due to H. Friedman. So a power of $\omega$ costs one jump, the function $\varepsilon$ costs $\omega$ jumps, as in @ex:soar-all-jumps, and the functions with an index from $X$ cost jumps that are repeated along well-orders. In @exr:pdic-epsilon-descent you see where the $\omega$ jumps come from.
 
 ::: check chk:pdic-girard-hirst
 
