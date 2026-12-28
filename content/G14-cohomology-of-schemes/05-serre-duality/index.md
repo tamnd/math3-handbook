@@ -26,3 +26,19 @@ After this chapter you can:
 - find the dualizing sheaf of a complete intersection, of a smooth scheme and of a singular curve;
 - prove the residue theorem for curves in every characteristic, and use it to describe $H^1$ by principal parts.
 
+
+From Chapter 1 you need enough injective sheaves of modules (@thm:shfc-injectives), the extension by zero (@prop:shfc-extension-zero, @eq:shfc-open-closed) and extensions of sheaves (@prop:shfc-ext-one). You also need the cohomology of a sheaf on a closed subset (@eq:shfc-closed) and the vanishing above the dimension (@thm:shfc-vanishing).
+
+From Chapter 2 you need affine schemes (@thm:cech-affine), covers by few affine sets (@cor:cech-bound), affine morphisms (@cor:cech-affine-morphism) and products (@thm:cech-kunneth).
+
+From Chapter 3 you need the cohomology of $\mathcal{O}(m)$ (@thm:cpsp-cohomology), the trace and the pairing on $\mathbb{P}^n$ (@prop:cpsp-trace, @thm:cpsp-pairing, @cor:cpsp-duality) and the Hodge numbers of $\mathbb{P}^n$ (@thm:cpsp-bott). The solutions also use complete intersections (@prop:cpsp-hypersurface, @thm:cpsp-intersection) and the splitting of bundles on $\mathbb{P}^1$ (@thm:cpsp-splitting).
+
+From Chapter 4 you need the theorems of Serre (@thm:sfin-serre) and the global functions (@cor:sfin-functions). The solutions also use @prop:sfin-ample-finite, @eq:sfin-gap and the curve $C_4$ of Section 4.1.
+
+From G13 you need coherent sheaves on affine and on projective schemes (@prop:qcoh-tilde-rules, @thm:qcoh-serre, @cor:qcoh-graded-presentation) and closed points (@prop:mph-closed-points). You also need ample sheaves (@thm:lbd-ample) and associated points (@lem:lbd-associated). For differentials you need @prop:smo-sheaf-rules, @prop:smo-locally-free, @thm:smo-regular, @lem:smo-det, @cor:smo-hypersurface and @prop:smo-fields. Curves also need @thm:vlc-proper, @thm:vlc-extend and @prop:vlc-image, and connected schemes need @prop:lrs-idempotents.
+
+From A10 you need derived functors (@thm:drvf-universal, @thm:drvf-flasque, @prop:drvf-closed), resolutions (@thm:resl-comparison, @thm:resl-horseshoe) and $\operatorname{Ext}$ of modules (@def:exto-ext, @thm:exto-ext-balance, @thm:exto-extensions). You also need the Koszul complex (@thm:exto-koszul-regular), the spectral sequence of Grothendieck (@thm:grss-grothendieck) and the five lemma (@thm:chcx-five).
+
+From A7 you need associated primes (@prop:pdec-ass-nonempty, @prop:pdec-ass-finite, @thm:pdec-zero-divisors), prime avoidance (@prop:kpit-avoidance) and dimension (@prop:nlst-catenary, @prop:hsam-hypersurface, @prop:hsam-parameters-exist). You also need regular local rings (@thm:rlr-domain, @prop:rlr-quotient, @prop:rlr-polynomial) and, for curves, completions (@prop:acmp-tensor) and integral closure (@prop:dede-closure). From A6 you need the lemma of Nakayama (@thm:jrad-nakayama) and determinants (@prop:talg-det-top).
+
+Section 5.8 compares its results with the repartitions of G7 (@def:cdiv-repartition, @prop:cdiv-residues). You can read it without them.

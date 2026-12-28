@@ -7,7 +7,7 @@ title: The dualizing sheaf
 In this section $X$ is a projective scheme over a field $k$, that is, a closed subscheme of some $\mathbb{P}^N_k$. We ask for duality in the top degree only.
 
 ::: definition def:sdua-dualizing (Dualizing sheaf) {lean="none: not in Mathlib at the pinned version"}
-Let $X$ be a nonempty projective scheme of dimension $n$ over a field $k$. A **dualizing sheaf** of $X$ is a coherent sheaf $\omega^\circ_X$ on $X$ with a linear map $\operatorname{tr} : H^n(X, \omega^\circ_X) \to k$, the **trace**, such that for each coherent sheaf $\mathcal{F}$ on $X$ the pairing
+Let $X$ be a nonempty projective scheme of dimension $n$ over a field $k$. A **dualizing sheaf** of $X$ is a coherent sheaf $\omega^\circ_X$ on $X$ with a linear map $\operatorname{tr} : H^n(X, \omega^\circ_X) \to k$, the *trace*, such that for each coherent sheaf $\mathcal{F}$ on $X$ the pairing
 $$ \operatorname{Hom}_X(\mathcal{F}, \omega^\circ_X) \times H^n(X, \mathcal{F}) \to k , \qquad (\varphi, \beta) \mapsto \operatorname{tr}(\varphi_\ast(\beta)) $$ {#eq:sdua-dualizing}
 is a perfect pairing of vector spaces of finite dimension.
 :::

@@ -13714,3 +13714,78 @@
     vi: chỉ số chính quy Castelnuovo-Mumford
   home: G14/04-finiteness-and-vanishing/07-sfin-regularity
   prerequisites: [serre-vanishing-theorem, koszul-complex]
+
+- id: sheaf-ext
+  term:
+    en: Ext sheaf
+    vi: bó Ext
+  forms:
+    en: [Ext sheaves]
+    vi: [các bó Ext]
+  home: G14/05-serre-duality/02-sdua-ext
+  prerequisites: [ext-functor, sheaf-hom, injective-resolution]
+
+- id: local-to-global-ext-spectral-sequence
+  term:
+    en: local-to-global spectral sequence for Ext
+    vi: dãy phổ từ địa phương đến toàn cục cho Ext
+  home: G14/05-serre-duality/02-sdua-ext
+  prerequisites: [sheaf-ext, sheaf-cohomology]
+
+- id: dualizing-sheaf
+  term:
+    en: dualizing sheaf
+    vi: bó đối ngẫu hóa
+  forms:
+    en: [dualizing sheaves]
+    vi: [các bó đối ngẫu hóa]
+  home: G14/05-serre-duality/04-sdua-dualizing
+  prerequisites: [sheaf-ext, trace-map-cohomology, canonical-sheaf]
+
+- id: cohen-macaulay-scheme
+  term:
+    en: Cohen-Macaulay scheme
+    vi: lược đồ Cohen-Macaulay
+  forms:
+    en: [Cohen-Macaulay schemes]
+    vi: [các lược đồ Cohen-Macaulay]
+  home: G14/05-serre-duality/05-sdua-cohen-macaulay
+  prerequisites: [regular-local-ring, system-of-parameters]
+
+- id: serre-duality-scheme
+  term:
+    en: Serre duality for projective schemes
+    vi: đối ngẫu Serre cho lược đồ xạ ảnh
+  home: G14/05-serre-duality/06-sdua-duality
+  prerequisites: [dualizing-sheaf, cohen-macaulay-scheme]
+
+- id: enriques-severi-lemma
+  term:
+    en: lemma of Enriques, Severi and Zariski
+    vi: bổ đề Enriques-Severi-Zariski
+  home: G14/05-serre-duality/06-sdua-duality
+  prerequisites: [serre-duality-scheme]
+
+- id: local-complete-intersection
+  term:
+    en: local complete intersection
+    vi: giao đầy đủ địa phương
+  forms:
+    en: [local complete intersections]
+    vi: [các giao đầy đủ địa phương]
+  home: G14/05-serre-duality/07-sdua-computed
+  prerequisites: [koszul-complex, sheaf-of-ideals]
+
+- id: trace-of-differentials
+  term:
+    en: trace of differentials
+    vi: vết của vi phân
+  home: G14/05-serre-duality/08-sdua-residues
+  prerequisites: [field-trace, dualizing-sheaf]
+
+- id: grothendieck-duality
+  term:
+    en: Grothendieck duality
+    vi: đối ngẫu Grothendieck
+  home: G14/05-serre-duality/09-sdua-grothendieck
+  prerequisites: [serre-duality-scheme]

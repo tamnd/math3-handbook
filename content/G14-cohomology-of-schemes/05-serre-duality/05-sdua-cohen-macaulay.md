@@ -18,7 +18,7 @@ Let $B$ be the local ring of $X = Y_1 \cup Y_2$ at $P$, that is, of $k[x_0, x_1,
 Could another first element do better? The next lemma says no.
 :::
 
-::: lemma lem:sdua-depth (Regular sequences and Ext) {lean="none: IsLocalRing.depth is in Mathlib, the test by Ext is not at the pinned version"}
+::: lemma lem:sdua-depth (Regular sequences and Ext) {lean="none: part 1 is ModuleCat.exists_isRegular_tfae in Mathlib, the theorem of Rees; part 2 was not found at the pinned version"}
 Let $(B, \mathfrak{n})$ be a Noetherian local ring with the residue field $\kappa$, let $M \neq 0$ be a finitely generated $B$-module and $s \geq 0$.
 
 1. There is a sequence of length $s$ in $\mathfrak{n}$ that is regular on $M$ if and only if $\operatorname{Ext}^i_B(\kappa, M) = 0$ for all $i < s$.
@@ -86,6 +86,7 @@ Let $(B, \mathfrak{n})$ be a Noetherian local ring of dimension $n$.
 :::
 
 ::: proof
+
 1. By @prop:hsam-hypersurface we have $\dim B/xB = n - 1$. A regular sequence of length $n - 1$ on $B/xB$ gives one of length $n$ on $B$ that begins with $x$. Conversely, if $B$ is Cohen-Macaulay, then by part 2 of @lem:sdua-depth the sequence $x$ is the beginning of a regular sequence of length $n$.
 2. We show more: if $\mathfrak{n}$ contains a regular sequence $x_1, \dots, x_s$ on $B$, then $\dim B/\mathfrak{p} \geq s$ for each $\mathfrak{p} \in \operatorname{Ass} B$. For $s = 0$ this is trivial. Let $s \geq 1$, $x = x_1$, and let $J = \{b \in B : \mathfrak{p}b = 0\}$, which is not $0$. If $J \subseteq xB$, then each $b \in J$ is $xc$, and $\mathfrak{p}xc = 0$ gives $\mathfrak{p}c = 0$. So $J = xJ$, and $J = 0$ by @thm:jrad-nakayama, a contradiction. So some $b \in J$ has a nonzero image in $B/xB$. The annihilator of this image contains $\mathfrak{p}$ and $x$, and it lies in an associated prime $\mathfrak{q}$ of $B/xB$ (@prop:pdec-ass-nonempty). We have $x \notin \mathfrak{p}$, because $x$ is a nonzerodivisor. So $\mathfrak{p} \subsetneq \mathfrak{q}$ and $\dim B/\mathfrak{p} \geq \dim B/\mathfrak{q} + 1 \geq (s - 1) + 1$ by induction.
 3. By @prop:hsam-hypersurface each of the $r$ elements lowers the dimension by at most $1$, so each lowers it by exactly $1$. In particular $x_1$ lies in no prime $\mathfrak{p}$ with $\dim B/\mathfrak{p} = n$. By part 2 it lies in no associated prime, so it is a nonzerodivisor by @thm:pdec-zero-divisors. By part 1 the ring $B/x_1B$ is Cohen-Macaulay. Go on with $x_2, \dots, x_r$.

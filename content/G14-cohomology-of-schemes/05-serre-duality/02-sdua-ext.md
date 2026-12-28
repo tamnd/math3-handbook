@@ -35,6 +35,7 @@ Let $(X, \mathcal{O}_X)$ be a ringed space, and let $\mathcal{F}$ and $\mathcal{
 2. A short exact sequence $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ gives a long exact sequence
 $$ \cdots \to \mathcal{E}xt^i(\mathcal{F}'', \mathcal{G}) \to \mathcal{E}xt^i(\mathcal{F}, \mathcal{G}) \to \mathcal{E}xt^i(\mathcal{F}', \mathcal{G}) \xrightarrow{\ \partial\ } \mathcal{E}xt^{i+1}(\mathcal{F}'', \mathcal{G}) \to \cdots , $$ {#eq:sdua-ext-long}
 and the same holds for the groups $\operatorname{Ext}^i_X$.
+
 3. Let $\mathcal{L}$ be locally free of finite rank, with the dual $\mathcal{L}^\vee$. Then $\operatorname{Ext}^i_X(\mathcal{F} \otimes \mathcal{L}, \mathcal{G}) \cong \operatorname{Ext}^i_X(\mathcal{F}, \mathcal{L}^\vee \otimes \mathcal{G})$ and $\mathcal{E}xt^i(\mathcal{F} \otimes \mathcal{L}, \mathcal{G}) \cong \mathcal{E}xt^i(\mathcal{F}, \mathcal{L}^\vee \otimes \mathcal{G}) \cong \mathcal{L}^\vee \otimes \mathcal{E}xt^i(\mathcal{F}, \mathcal{G})$. In particular $\operatorname{Ext}^i_X(\mathcal{L}, \mathcal{G}) \cong H^i(X, \mathcal{L}^\vee \otimes \mathcal{G})$.
 4. Let $\cdots \to \mathcal{E}_1 \to \mathcal{E}_0 \to \mathcal{F} \to 0$ be exact with all $\mathcal{E}_j$ locally free of finite rank. Then $\mathcal{E}xt^i(\mathcal{F}, \mathcal{G})$ is the $i$-th cohomology sheaf of the complex $\mathcal{H}om(\mathcal{E}_\bullet, \mathcal{G})$.
 :::

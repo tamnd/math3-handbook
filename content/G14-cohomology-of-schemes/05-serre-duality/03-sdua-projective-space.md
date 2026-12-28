@@ -31,6 +31,7 @@ Let $k$ be a field, $n \geq 0$, $P = \mathbb{P}^n_k$, and let $\mathcal{F}$ be a
 1. For $0 \leq i \leq n$ the pairing
 $$ \operatorname{Ext}^i_P(\mathcal{F}, \omega) \times H^{n-i}(P, \mathcal{F}) \to k , \qquad (\alpha, \beta) \mapsto t(\alpha_\ast(\beta)) $$ {#eq:sdua-projective-space}
 is a perfect pairing of vector spaces of finite dimension.
+
 2. For $i > n$ we have $\operatorname{Ext}^i_P(\mathcal{F}, \omega) = 0$.
 :::
 

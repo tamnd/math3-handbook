@@ -22,6 +22,7 @@ It sends the class of $u : K_r(f) = Ae_{1 \cdots r} \to N$ to the homomorphism w
 :::
 
 ::: proof
+
 1. The $\bar f_i$ generate $I/I^2$. Let $\sum_i a_if_i \in I^2$. Then $\sum_i a_if_i = \sum_i b_if_i$ with $b_i \in I$. So $(a_i - b_i)_i$ is a cycle in $K_1(f)$, and it is the image of an element of $K_2(f)$. The entries of the matrix of $K_2(f) \to K_1(f)$ are $0$ or $\pm f_j$, so $a_i - b_i \in I$, and $a_i \in I$.
 2. The complex $K(f)$ is a free resolution of $B$ of length $r$, so $\operatorname{Ext}^i_A(B, N)$ is the cohomology of $\operatorname{Hom}_A(K(f), N)$. This is $0$ for $i > r$. By @eq:exto-koszul-d the differential sends $e_{1 \cdots r}$ to a sum of basis elements with the coefficients $\pm f_j$. So the image of $\operatorname{Hom}(K_{r-1}(f), N)$ in $\operatorname{Hom}(K_r(f), N) = N$ is $IN$. With part 1 this gives the isomorphism. Now let $g_1, \dots, g_r$ be other generators of $I$ with the same property, and $g_j = \sum_l c_{jl}f_l$. The map $K_1(g) \to K_1(f)$, $e'_j \mapsto \sum_l c_{jl}e_l$, and its exterior powers form a morphism of complexes $K(g) \to K(f)$ over the identity of $B$. In the degree $r$ it sends $e'_{1 \cdots r}$ to $\det(c)e_{1 \cdots r}$ (@prop:talg-det-top). So the class of $u$ is given for $g$ by $u'$ with $u'(e'_{1 \cdots r}) = \det(c)u(e_{1 \cdots r})$. In $\Lambda^r(I/I^2)$ we have $\bar g_1 \wedge \cdots \wedge \bar g_r = \det(\bar c)\bar f_1 \wedge \cdots \wedge \bar f_r$. So $u$ and $u'$ define the same homomorphism. $\square$
 :::
@@ -69,7 +70,7 @@ Let $X$ be a projective scheme that is smooth over a field $k$ of relative dimen
 :::
 
 ::: proof
-The product $\Omega^p_X \otimes \Omega^{n-p}_X \to \Omega^n_X = \omega_X$ is perfect: for a local basis $\eta_1, \dots, \eta_n$ of $\Omega_X$ and sets $S$, $T$ of indices with $|S| = p$, $|T| = n - p$ the product $\eta_S \wedge \eta_T$ is $\pm\eta_1 \wedge \cdots \wedge \eta_n$ if $T$ is the complement of $S$, and it is $0$ otherwise. So $\Omega^{n-p}_X \cong (\Omega^p_X)^\vee \otimes \omega_X$. Now apply @cor:sdua-smooth to $\mathcal{E} = \Omega^p_X$. $\square$
+The product $\Omega^p_X \otimes \Omega^{n-p}_X \to \Omega^n_X = \omega_X$ is perfect. Indeed let $\eta_1, \dots, \eta_n$ be a local basis of $\Omega_X$, and let $S$, $T$ be sets of indices with $|S| = p$ and $|T| = n - p$. Then the product $\eta_S \wedge \eta_T$ is $\pm\eta_1 \wedge \cdots \wedge \eta_n$ if $T$ is the complement of $S$, and it is $0$ otherwise. So $\Omega^{n-p}_X \cong (\Omega^p_X)^\vee \otimes \omega_X$. Now apply @cor:sdua-smooth to $\mathcal{E} = \Omega^p_X$. $\square$
 :::
 
 For $\mathbb{P}^n$ this is a symmetry of the table in @thm:cpsp-bott. For a smooth curve $C$ it says that $h^1(\mathcal{O}_C) = h^0(\omega_C)$ and $h^1(\omega_C) = h^0(\mathcal{O}_C)$.
