@@ -137,5 +137,5 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - First-order deformations: Sections 1.2 to 1.7, 2.2 to 2.7, 3.2, 3.4 and 8.6.
 - Hilbert polynomials and the bound of Mumford: Sections 1.2 to 1.7, 2.2 to 2.8, 3.2 to 3.5, 3.7 and 4.2 to 4.7. Then read Sections 5.5, 6.2, 7.2, 8.2, 8.3 and 9.2 to 9.7.
 - Algebraic de Rham cohomology: Sections 1.2 to 1.7, 2.2 to 2.8, 3.2 to 3.5 and 4.2 to 4.6. Go on with Sections 5.2 to 5.8 and 8.2. Then read Sections 10.2 to 10.6 and 11.2 to 11.4.
-- Chow groups: Sections 1.2 to 1.7, 2.2 to 2.8, 3.2 to 3.5, 3.7 and 4.2 to 4.7. Then read Sections 5.5, 6.2, 7.2, 8.2, 8.3, 8.7, 8.8, 9.2, 9.3, 12.2 to 12.5 and 13.2 to 13.4.
+- Chow groups: Sections 1.2 to 1.7, 2.2 to 2.8, 3.2 to 3.5, 3.7 and 4.2 to 4.7. Then read Sections 5.5, 6.2, 7.2, 8.2, 8.3, 8.6 to 8.8, 9.2, 9.3, 12.2 to 12.5 and 13.2 to 13.4.
 - A course of one semester: Sections 1.2 to 1.7, 2.2 to 2.8, 3.2 to 3.4 and 4.2 to 4.6. Then read Sections 5.2 to 5.7, 6.2 to 6.4, 6.6, 7.2 and 7.3.

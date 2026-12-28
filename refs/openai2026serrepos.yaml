@@ -1,0 +1,11 @@
+key: openai2026serrepos
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Positivity of Serre's intersection multiplicity"
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/paper.pdf
+open: true
+note: 'Claims that the alternating sum of the lengths of Tor is positive for two nonzero finitely generated modules of complementary dimensions over a regular local ring, if their tensor product has finite length. Not refereed.'
