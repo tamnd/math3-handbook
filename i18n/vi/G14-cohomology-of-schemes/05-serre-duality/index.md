@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu Serre"
 source: content/G14-cohomology-of-schemes/05-serre-duality/index.md
-source_hash: "2f7e2bea"
+source_hash: "3bfd9156"
 translator: agent
 reviewed_by: ""
 ---
