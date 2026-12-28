@@ -8086,6 +8086,66 @@
     vi: quy nạp đa thức
   home: F13/09-bounded-arithmetic/06-barm-theories
   prerequisites: [bounded-arithmetic, bounded-recursion-on-notation]
+- id: second-order-arithmetic
+  term:
+    en: second-order arithmetic
+    vi: số học bậc hai
+  home: F13/10-second-order-arithmetic/02-soar-language
+  prerequisites: [peano-arithmetic, arithmetical-hierarchy]
+- id: recursive-comprehension
+  term:
+    en: recursive comprehension
+    vi: tiên đề nội hàm đệ quy
+  home: F13/10-second-order-arithmetic/02-soar-language
+  prerequisites: [second-order-arithmetic, sigma-n-induction]
+- id: omega-model
+  term:
+    en: ω-model
+    vi: ω-mô hình
+  forms:
+    en: [ω-models]
+  home: F13/10-second-order-arithmetic/03-soar-omega-models
+  prerequisites: [second-order-arithmetic]
+- id: turing-ideal
+  term:
+    en: Turing ideal
+    vi: iđêan Turing
+  forms:
+    en: [Turing ideals]
+  home: F13/10-second-order-arithmetic/03-soar-omega-models
+  prerequisites: [turing-reducible]
+- id: arithmetical-comprehension
+  term:
+    en: arithmetical comprehension
+    vi: tiên đề nội hàm số học
+  home: F13/10-second-order-arithmetic/04-soar-aca
+  prerequisites: [recursive-comprehension, turing-jump]
+- id: reverse-mathematics
+  term:
+    en: reverse mathematics
+    vi: toán học đảo ngược
+  home: F13/10-second-order-arithmetic/04-soar-aca
+  prerequisites: [recursive-comprehension, arithmetical-comprehension]
+- id: weak-konig-lemma
+  term:
+    en: "weak König's lemma"
+    vi: bổ đề König yếu
+  home: F13/10-second-order-arithmetic/05-soar-wkl
+  prerequisites: [konig-lemma, recursive-comprehension]
+- id: low-set
+  term:
+    en: low set
+    vi: tập bậc thấp
+  forms:
+    en: [low sets]
+  home: F13/10-second-order-arithmetic/06-soar-low-basis
+  prerequisites: [turing-jump]
+- id: low-basis-theorem
+  term:
+    en: low basis theorem
+    vi: định lý cơ sở bậc thấp
+  home: F13/10-second-order-arithmetic/06-soar-low-basis
+  prerequisites: [low-set, string-tree]
 - id: orderable-group
   term:
     en: orderable group

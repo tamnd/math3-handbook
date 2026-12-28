@@ -1,7 +1,7 @@
 ---
 title: "Một cây trong ít không gian"
 source: content/D14-computational-complexity/03-space-complexity/08-spcx-tree.md
-source_hash: "0f8c599e"
+source_hash: "5e65a9f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Một biểu thức dài là một cây. Để tìm giá trị của biểu th�
 ::: definition def:spcx-tree-evaluation (Bài toán tính giá trị cây) {lean="none: Mathlib chưa có những cây như vậy"}
 Cho $b, d \geq 1$ và $h \geq 0$. Ta lấy một cây có gốc, trong đó mỗi đường đi từ gốc có không quá $h$ cạnh, và mỗi đỉnh $u$ có $d_u \leq d$ con $u_1, \dots, u_{d_u}$ theo một thứ tự cố định. Một lá $u$ có một *giá trị* $v_u \in \{0, 1\}^b$. Mỗi đỉnh $u$ khác có một hàm $f_u$ của $d_u$ từ có độ dài $b$, và giá trị của đỉnh này là
 $$ v_u = f_u(v_{u_1}, \dots, v_{u_{d_u}}) \in \{0, 1\}^b . $$
-[[tree-evaluation-problem|**Bài toán tính giá trị cây**]] yêu cầu tìm giá trị của gốc.
+**Bài toán tính giá trị cây** yêu cầu tìm giá trị của gốc.
 :::
 
 *Tên* của một đỉnh là danh sách số thứ tự của các con trên đường đi từ gốc tới đỉnh đó. Cây có thể được cho theo hai cách. Cây có thể là một phần của đầu vào, với một từ cho mỗi lá và một bảng cho mỗi hàm $f_u$. Khi đó máy đọc các dữ liệu này trên băng đầu vào và không lưu giữ chúng. Hoặc có một máy để tính các dữ liệu này: từ tên của $u$, máy tìm $d_u$ và, nếu $u$ là một lá, giá trị của $u$. Từ tên này cùng các từ $a_1, \dots, a_{d_u}$, máy tìm $f_u(a_1, \dots, a_{d_u})$. Cách thứ nhất là một trường hợp riêng của cách thứ hai.
@@ -20,7 +20,7 @@ Phương pháp thông thường đi xuống con thứ nhất, tìm và giữ gi�
 
 ## Các thanh ghi đang được dùng
 
-Cho $p$ là một số nguyên tố, và cho mỗi thanh ghi chứa một phần tử của $\mathbb{F}_p$, trường các số modulo $p$. Giả sử mọi thanh ghi của ta đều đang được dùng: chúng chứa dữ liệu của người khác. Ta được phép thay đổi chúng trong khi làm việc, nhưng cuối cùng mỗi thanh ghi phải có lại nội dung cũ. Ta gọi một thanh ghi như vậy là một [[catalytic-register|**thanh ghi xúc tác**]] (tiếng Anh: catalytic register), theo tên của chất xúc tác trong hóa học, chất tham gia vào một phản ứng và cuối cùng vẫn còn nguyên [@buhrman2014]. Một thanh ghi như vậy dùng được vào việc gì?
+Cho $p$ là một số nguyên tố, và cho mỗi thanh ghi chứa một phần tử của $\mathbb{F}_p$, trường các số modulo $p$. Giả sử mọi thanh ghi của ta đều đang được dùng: chúng chứa dữ liệu của người khác. Ta được phép thay đổi chúng trong khi làm việc, nhưng cuối cùng mỗi thanh ghi phải có lại nội dung cũ. Ta gọi một thanh ghi như vậy là một **thanh ghi xúc tác** (tiếng Anh: catalytic register), theo tên của chất xúc tác trong hóa học, chất tham gia vào một phản ứng và cuối cùng vẫn còn nguyên [@buhrman2014]. Một thanh ghi như vậy dùng được vào việc gì?
 
 Giả sử hai con của một đỉnh có các giá trị $a$ và $b$, là hai bit. Ta muốn cộng $f(a, b)$ vào một thanh ghi $Z$. Hai thanh ghi khác $X$ và $Y$ chứa các số chưa biết $\tau_1$ và $\tau_2$. Ta cộng $a$ vào $X$ và cộng $b$ vào $Y$. Bây giờ chúng chứa $\tau_1 + a$ và $\tau_2 + b$, và không ai có thể đọc được $a$ và $b$ từ đó nếu không biết $\tau_1$ và $\tau_2$. Bổ đề tiếp theo cho thấy một cách làm. Ta làm việc này $p - 1$ lần, mỗi lần với một bội khác của $\tau_1$ và $\tau_2$, và các phần chưa biết triệt tiêu nhau.
 

@@ -1,7 +1,7 @@
 ---
 title: "Đồng xu và sự sụp đổ"
 source: content/D14-computational-complexity/06-circuits/05-ckts-karp-lipton.md
-source_hash: "faf40abb"
+source_hash: "24551e47"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Lời khuyên chỉ phụ thuộc vào độ dài của đầu vào. Mục này 
 Ta có $\mathrm{BPP} \subseteq \mathrm{P/poly}$.
 :::
 
-Đây là [[adleman-theorem|**định lý Adleman**]] [@adleman1978]. Nếu xác suất sai nhỏ hơn $2^{-n}$, thì có một từ gồm các kết quả tung tốt cho cả $2^n$ đầu vào có độ dài $n$. Từ này là lời khuyên.
+Đây là **định lý Adleman** [@adleman1978]. Nếu xác suất sai nhỏ hơn $2^{-n}$, thì có một từ gồm các kết quả tung tốt cho cả $2^n$ đầu vào có độ dài $n$. Từ này là lời khuyên.
 
 ::: proof
 Cho $A \in \mathrm{BPP}$. Xác suất sai của máy cho $A$ không vượt quá $\frac13 \leq \frac12 - n^{-3}$ với $n \geq 2$. Theo @thm:bppr-amplification với $c = 3$ và $d = 1$, có một máy $M$ chạy trong thời gian đa thức và trả lời sai trên mỗi từ có độ dài $n \geq 2$ với xác suất nhỏ hơn $2^{-n}$. Máy $M$ dùng $p(n)$ đồng xu.
@@ -26,7 +26,7 @@ Chứng minh không cho một cách nhanh để tìm một từ tốt. Một b�
 
 ## Mạch nhỏ cho SAT
 
-Lời khuyên có giúp được cả cho $\mathrm{SAT}$ không? R. M. Karp và R. J. Lipton chỉ ra rằng khi đó hệ phân cấp sẽ dừng lại [@karplipton1980]. Đây là [[karp-lipton-theorem|**định lý Karp-Lipton**]].
+Lời khuyên có giúp được cả cho $\mathrm{SAT}$ không? R. M. Karp và R. J. Lipton chỉ ra rằng khi đó hệ phân cấp sẽ dừng lại [@karplipton1980]. Đây là **định lý Karp-Lipton**.
 
 ::: theorem thm:ckts-karp-lipton (Karp và Lipton) {lean="none: Mathlib chưa có mạch Boole và chưa có hệ phân cấp đa thức"}
 Nếu $\mathrm{NP} \subseteq \mathrm{P/poly}$, thì $\mathrm{PH} = \Sigma_2^p$.

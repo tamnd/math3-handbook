@@ -1,7 +1,7 @@
 ---
 title: "Sự luân phiên"
 source: content/D14-computational-complexity/04-polynomial-hierarchy/06-phie-alternation.md
-source_hash: "faa0b3c9"
+source_hash: "ac5665e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Máy *chấp nhận* $x$ nếu cấu hình đầu của máy thuộc $\mathcal{A
 $$ \mathrm{AP} = \bigcup_{k \geq 1} \mathrm{ATIME}(n^k) , \qquad \mathrm{AL} = \mathrm{ASPACE}(\log n) , \qquad \mathrm{APSPACE} = \bigcup_{k \geq 1} \mathrm{ASPACE}(n^k) . $$
 :::
 
-Đây là [[alternating-turing-machine|**máy Turing luân phiên**]] (@chandrakozenstockmeyer1981). Tập nhỏ nhất tồn tại: đó là giao của mọi tập có ba tính chất trên. Nếu mọi trạng thái đều là trạng thái tồn tại, thì máy chấp nhận khi và chỉ khi có một nhánh kết thúc ở $q_{\mathrm{acc}}$. Nếu mọi nhánh đều dừng, thì các lần chạy trên $x$ tạo thành một cây hữu hạn, và $\mathcal{A}$ được tính từ các lá đi lên.
+Đây là **máy Turing luân phiên** (@chandrakozenstockmeyer1981). Tập nhỏ nhất tồn tại: đó là giao của mọi tập có ba tính chất trên. Nếu mọi trạng thái đều là trạng thái tồn tại, thì máy chấp nhận khi và chỉ khi có một nhánh kết thúc ở $q_{\mathrm{acc}}$. Nếu mọi nhánh đều dừng, thì các lần chạy trên $x$ tạo thành một cây hữu hạn, và $\mathcal{A}$ được tính từ các lá đi lên.
 
 ::: example ex:phie-mod-three (Số chữ số một chia hết cho 3, trong không gian lôgarit)
 Cho $A$ là tập các từ mà số chữ số một của từ chia hết cho $3$. Một máy luân phiên làm việc với các *khẳng định* $(i, j, r)$: “các chữ cái $x_i \cdots x_{j-1}$ chứa $r$ chữ số một, theo modulo $3$”. Máy bắt đầu với khẳng định $(1, n + 1, 0)$. Với một khẳng định có $j \leq i + 1$, máy đọc chữ cái $x_i$, hoặc không đọc chữ cái nào nếu $j = i$, và chấp nhận nếu khẳng định đúng. Trong trường hợp còn lại, đặt $h = \lfloor (i + j)/2 \rfloor$. Ở một trạng thái tồn tại, máy đoán $r_1 \in \{0, 1, 2\}$, và ở một trạng thái với mọi, máy chọn một trong hai khẳng định $(i, h, r_1)$ và $(h, j, r - r_1 \bmod 3)$.

@@ -1,7 +1,7 @@
 ---
 title: "Phủ nhãn"
 source: content/D14-computational-complexity/12-hardness-of-approximation/05-inap-label-cover.md
-source_hash: "1ad9ea4a"
+source_hash: "06f41ff1"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Một trò chơi với hai phía
 
 ::: definition def:inap-label-cover (Phủ nhãn) {lean="none: chỉ dùng cho các phép quy dẫn không có trong thư viện này"}
-Một thể hiện $\Gamma$ của [[label-cover-problem|**bài toán phủ nhãn**]] (label cover) gồm
+Một thể hiện $\Gamma$ của **bài toán phủ nhãn** (label cover) gồm
 
 - một đồ thị hữu hạn với phía trái $U$, phía phải $V$ và ít nhất một cạnh. Mỗi cạnh nối một đỉnh của $U$ với một đỉnh của $V$, và cho phép có cạnh song song,
 - hai bảng chữ cái hữu hạn không rỗng $\Sigma_U$ và $\Sigma_V$,
@@ -97,7 +97,7 @@ Một người chơi thấy cả $k$ câu hỏi trước câu trả lời đầu
 Với mọi $\varepsilon > 0$ và mọi kích thước $p$ và $q$ của các bảng chữ cái, có một hằng số $c < 1$ với tính chất sau. Với mỗi thể hiện $\Gamma$ của bài toán phủ nhãn có $|\Sigma_U| = p$, $|\Sigma_V| = q$ và $\mathrm{val}(\Gamma) \leq 1 - \varepsilon$, và với mỗi $k \geq 1$, ta có $\mathrm{val}(\Gamma^k) \leq c^k$.
 :::
 
-Đây là [[parallel-repetition-theorem|**định lý lặp song song**]] [@raz1998]. Định lý gốc dành cho mọi trò chơi hai người chơi với một vòng. Ta phát biểu định lý mà không chứng minh. Hằng số $c$ chỉ phụ thuộc vào $\varepsilon$, $p$ và $q$, không phụ thuộc vào kích thước của đồ thị.
+Đây là **định lý lặp song song** [@raz1998]. Định lý gốc dành cho mọi trò chơi hai người chơi với một vòng. Ta phát biểu định lý mà không chứng minh. Hằng số $c$ chỉ phụ thuộc vào $\varepsilon$, $p$ và $q$, không phụ thuộc vào kích thước của đồ thị.
 
 ::: corollary cor:inap-label-cover (Phủ nhãn với khoảng cách tùy ý) {lean="none: dựa trên một định lý của Raz, được phát biểu mà không chứng minh"}
 Theo định lý Raz, khẳng định sau đúng với mỗi $\eta$ sao cho $0 < \eta < 1$. Có các bảng chữ cái hữu hạn $\Sigma_U$, $\Sigma_V$ sao cho việc phân biệt các thể hiện của bài toán phủ nhãn có $\mathrm{val}(\Gamma) = 1$ với các thể hiện có $\mathrm{val}(\Gamma) \leq \eta$ là $\mathrm{NP}$-khó.

@@ -1,7 +1,7 @@
 ---
 title: "Phép mô phỏng phổ dụng trên hai băng"
 source: content/D14-computational-complexity/01-time-hierarchy/04-tihi-universal.md
-source_hash: "1b42a40f"
+source_hash: "3e99b598"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Một máy phổ dụng có một số băng cố định, nhưng nó phải chạy được các máy có số băng tùy ý. Ta cũng muốn các đầu đọc của nó dịch chuyển theo một cách đã biết trước.
 
 ::: definition def:tihi-oblivious (Máy lãng quên) {lean="none: Mathlib chưa có những máy như vậy"}
-Một [[oblivious-turing-machine|**máy Turing có đầu đọc không phụ thuộc đầu vào**]], gọi ngắn gọn là máy lãng quên (oblivious), là một máy mà số bước chỉ phụ thuộc vào độ dài $n$ của đầu vào, và vị trí của các đầu đọc sau $s$ bước chỉ phụ thuộc vào $n$ và $s$.
+Một **máy Turing có đầu đọc không phụ thuộc đầu vào**, gọi ngắn gọn là máy lãng quên (oblivious), là một máy mà số bước chỉ phụ thuộc vào độ dài $n$ của đầu vào, và vị trí của các đầu đọc sau $s$ bước chỉ phụ thuộc vào $n$ và $s$.
 :::
 
 Vậy ta biết trước bước nào đọc cái mà một bước trước đó đã viết. Chương 2 và Chương 6 dùng điều này.

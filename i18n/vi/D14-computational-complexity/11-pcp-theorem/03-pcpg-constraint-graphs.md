@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị ràng buộc"
 source: content/D14-computational-complexity/11-pcp-theorem/03-pcpg-constraint-graphs.md
-source_hash: "257043b5"
+source_hash: "ad54c6f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,9 +13,9 @@ Ta có thể vẽ các ràng buộc trên hai biến thành các cạnh. Khi đ�
 Trong chương này, một đồ thị là hữu hạn và vô hướng, và có thể có khuyên và cạnh song song, như trong @sec:bppr-expanders. Một khuyên tại $v$ được tính một lần trong bậc của $v$. Trong mục này và trong @sec:pcpg-powering, chữ $n$ là số đỉnh.
 
 ::: definition def:pcpg-constraint-graph (Đồ thị ràng buộc, giá trị không thỏa mãn) {lean="none: chỉ dùng với các phép quy dẫn trong thời gian đa thức"}
-Một [[constraint-graph|**đồ thị ràng buộc**]] $G = (V, E, \Sigma, C)$ là một đồ thị $(V, E)$ có $n \geq 1$ đỉnh, cùng với một *bảng chữ cái* $\Sigma$ có ít nhất hai chữ cái và một *ràng buộc* cho mỗi cạnh. Ràng buộc $C_e$ của một cạnh $e$ giữa $u$ và $v$ là một tập các cặp $(a, b) \in \Sigma \times \Sigma$, trong đó $a$ ứng với $u$ và $b$ ứng với $v$.
+Một **đồ thị ràng buộc** $G = (V, E, \Sigma, C)$ là một đồ thị $(V, E)$ có $n \geq 1$ đỉnh, cùng với một *bảng chữ cái* $\Sigma$ có ít nhất hai chữ cái và một *ràng buộc* cho mỗi cạnh. Ràng buộc $C_e$ của một cạnh $e$ giữa $u$ và $v$ là một tập các cặp $(a, b) \in \Sigma \times \Sigma$, trong đó $a$ ứng với $u$ và $b$ ứng với $v$.
 
-Một *phép gán* là một hàm $\sigma \colon V \to \Sigma$. Phép gán *vi phạm* $e$ nếu $(\sigma(u), \sigma(v)) \notin C_e$. [[unsat-value|**Giá trị không thỏa mãn**]] $\mathrm{UNSAT}(G)$ là tỉ lệ nhỏ nhất các cạnh mà một phép gán vi phạm,
+Một *phép gán* là một hàm $\sigma \colon V \to \Sigma$. Phép gán *vi phạm* $e$ nếu $(\sigma(u), \sigma(v)) \notin C_e$. **Giá trị không thỏa mãn** $\mathrm{UNSAT}(G)$ là tỉ lệ nhỏ nhất các cạnh mà một phép gán vi phạm,
 $$ \mathrm{UNSAT}(G) = \min_{\sigma} \frac{ | \{ e \in E : \sigma \text{ vi phạm } e \} | }{|E|} , $$ {#eq:pcpg-unsat}
 và $\mathrm{UNSAT}(G) = 0$ nếu $E$ rỗng.
 :::

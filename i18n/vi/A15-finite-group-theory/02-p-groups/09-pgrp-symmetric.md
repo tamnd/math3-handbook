@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm con Sylow của nhóm đối xứng"
 source: content/A15-finite-group-theory/02-p-groups/09-pgrp-symmetric.md
-source_hash: "7d51378a"
+source_hash: "1a4c00ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ {#eq:pgrp-digits}
 
 ## Tích vòng hoa
 
-Nhắc lại [[wreath product|tích vòng hoa]] $G \wr H = G^m \rtimes H$ với một nhóm $H \le S_m$. Ở đây $G^m$ là tích trực tiếp của $m$ bản sao của $G$, và nhóm $H$ hoán vị $m$ nhân tử ấy. Cũng như vậy, $P_{k-1}^p$ dưới đây là tích trực tiếp của $p$ bản sao, chứ không phải một nhóm gồm các lũy thừa bậc $p$. Cho $\mathbb{Z}/p \le S_p$ được sinh bởi một chu trình độ dài $p$. Đặt $P_0 = 1$ và
+Nhắc lại [[wreath-product|tích vòng hoa]] $G \wr H = G^m \rtimes H$ với một nhóm $H \le S_m$. Ở đây $G^m$ là tích trực tiếp của $m$ bản sao của $G$, và nhóm $H$ hoán vị $m$ nhân tử ấy. Cũng như vậy, $P_{k-1}^p$ dưới đây là tích trực tiếp của $p$ bản sao, chứ không phải một nhóm gồm các lũy thừa bậc $p$. Cho $\mathbb{Z}/p \le S_p$ được sinh bởi một chu trình độ dài $p$. Đặt $P_0 = 1$ và
 $$
 P_k = P_{k-1} \wr \mathbb{Z}/p \quad (k \ge 1) .
 $$

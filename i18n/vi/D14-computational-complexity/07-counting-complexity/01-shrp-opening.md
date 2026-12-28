@@ -1,7 +1,7 @@
 ---
 title: "Một dấu làm nên khác biệt"
 source: content/D14-computational-complexity/07-counting-complexity/01-shrp-opening.md
-source_hash: "c1079672"
+source_hash: "41a88f4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 Định thức của một ma trận $n \times n$ là một tổng gồm $n!$ tích có dấu (@thm:det-formula). Bỏ các dấu đi, ta được một hàm khác.
 
 ::: definition def:shrp-permanent (Vĩnh thức) {lean="none: Mathlib có vĩnh thức của ma trận, nhưng chưa có mối liên hệ của vĩnh thức với các cặp ghép hoàn hảo và các phủ chu trình"}
-[[matrix-permanent|**Vĩnh thức của ma trận**]] $M = (m_{ij})$ có $n$ hàng và $n$ cột là
+**Vĩnh thức của ma trận** $M = (m_{ij})$ có $n$ hàng và $n$ cột là
 $$ \operatorname{perm} M = \sum_{\sigma} m_{1 \sigma(1)} \, m_{2 \sigma(2)} \cdots m_{n \sigma(n)} , $$ {#eq:shrp-permanent}
 trong đó $\sigma$ chạy qua mọi hoán vị của $\{1, \dots, n\}$. Với $n = 0$, vĩnh thức là $1$.
 :::

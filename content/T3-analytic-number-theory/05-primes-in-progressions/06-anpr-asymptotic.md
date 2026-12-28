@@ -37,7 +37,7 @@ $$ \psi(x; q, a) \sim \frac{x}{\varphi(q)} , \qquad \theta(x; q, a) \sim \frac{x
 So $\frac{\pi(x; q, a)}{\pi(x)} \to \frac{1}{\varphi(q)}$.
 :::
 
-This is the [[prime-number-theorem-progressions|**prime number theorem for arithmetic progressions**]].
+This is the **prime number theorem for arithmetic progressions**.
 
 ::: proof
 *Step 1: the series.* Let $a_n = \Lambda(n)$ if $n \equiv a \pmod q$, and $a_n = 0$ if not. Then $a_n \ge 0$, and $A(x) = \psi(x; q, a) \le \psi(x) \le 4x$ by @eq:anpt-psi-bound. For $\sigma > 1$ the derivative of @eq:anpr-log-l is $\frac{L'(s, \chi)}{L(s, \chi)} = -\sum \chi(n) \Lambda(n) n^{-s}$. By @eq:anch-class-sum

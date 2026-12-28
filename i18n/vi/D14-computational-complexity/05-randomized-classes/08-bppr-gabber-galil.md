@@ -1,7 +1,7 @@
 ---
 title: "Một họ tường minh"
 source: content/D14-computational-complexity/05-randomized-classes/08-bppr-gabber-galil.md
-source_hash: "d9e049ce"
+source_hash: "b07496e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Một thuật toán cần một đồ thị mà thuật toán tính được các đỉnh kề. G. A. Margulis đưa ra họ tường minh đầu tiên vào năm 1973 [@margulis1973]. O. Gabber và Z. Galil đưa ra các đồ thị loại này với một hằng số tường minh [@gabbergalil1981].
 
 ::: definition def:bppr-gabber-galil (Đồ thị Gabber-Galil) {lean="none: Mathlib chưa có họ đồ thị giãn nở tường minh nào"}
-Cho $n \geq 1$. [[gabber-galil-expander|**Đồ thị Gabber-Galil**]] $G_n$ có các đỉnh là $n^2$ cặp $(x, y)$ các số nguyên theo modulo $n$. Tám cạnh tại $(x, y)$ đi tới
+Cho $n \geq 1$. **Đồ thị Gabber-Galil** $G_n$ có các đỉnh là $n^2$ cặp $(x, y)$ các số nguyên theo modulo $n$. Tám cạnh tại $(x, y)$ đi tới
 $$ (x \pm 2y, \, y), \quad (x \pm (2y + 1), \, y), \quad (x, \, y \pm 2x), \quad (x, \, y \pm (2x + 1)) , $$
 tất cả theo modulo $n$. Phần tử ở vị trí $(z, w)$ của ma trận kề là số ánh xạ đưa $z$ tới $w$ trong tám ánh xạ này.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Định lý"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/04-anbv-theorem.md
-source_hash: "964b814a"
+source_hash: "fec82b49"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ \sum_{q \le Q} \ \max_{y \le x} \ \max_{\gcd(a, q) = 1} \Big| \psi(y; q, a) -
 Hằng số chỉ phụ thuộc vào $A$, và chứng minh này không cho cách nào để tính nó.
 :::
 
-Đây là [[bombieri-vinogradov-theorem|**định lý Bombieri-Vinogradov**]]. Nó đạt tới cùng $Q$ như giả thuyết Riemann tổng quát, sai khác lũy thừa của lôgarit.
+Đây là **định lý Bombieri-Vinogradov**. Nó đạt tới cùng $Q$ như giả thuyết Riemann tổng quát, sai khác lũy thừa của lôgarit.
 
 ::: proof
 Đặt $L = \log x$, $R_1 = L^{A + 5}$ và cho $1 \le Q \le \sqrt x \, L^{-B}$. Vế trái là tổng của $E^*(x, q)$. Ta xuất phát từ @eq:anbv-collected và chặn các tổng bên trong ở đó bằng phần thứ ba của @lem:anbv-phi-sum, với cận không vượt quá $\frac{C(1 + L)}{\varphi(r)}$. Có ba đóng góp.

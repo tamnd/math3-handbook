@@ -1,7 +1,7 @@
 ---
 title: "Bộ kiểm tra cho một mạch nhỏ"
 source: content/D14-computational-complexity/11-pcp-theorem/07-pcpg-testers.md
-source_hash: "4b989a2e"
+source_hash: "44f94d26"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Trong mục trước, bộ kiểm chứng biết hệ phương trình và muốn
 *Khoảng cách tương đối* của hai từ có độ dài $k$ là tỉ lệ các vị trí mà tại đó hai từ khác nhau. Cho $C$ là một mạch có $k \geq 1$ đầu vào. Từ $a \in \{0, 1\}^k$ là *$\delta$-xa* đối với $C$ nếu khoảng cách tương đối từ $a$ tới mỗi từ mà $C$ chấp nhận ít nhất là $\delta$. Nếu $C$ không chấp nhận từ nào, thì mỗi $a$ đều là $1$-xa.
 
 ::: definition def:pcpg-tester (Bộ kiểm tra phép gán) {lean="none: Mathlib chưa có mạch Boole"}
-Cho $q \geq 1$ và $\rho > 0$. Một [[assignment-tester|**bộ kiểm tra phép gán**]] với $q$ bit và độ mạnh $\rho$ là một thuật toán. Từ một mạch $C$ có $k \geq 1$ đầu vào, thuật toán tính một độ dài $N \geq 1$ và một danh sách gồm $R \geq 1$ ràng buộc. Mỗi ràng buộc có $q$ vị trí trong một từ $(a, \pi)$ với $a \in \{0, 1\}^k$ và $\pi \in \{0, 1\}^N$, cùng một bảng các câu trả lời được chấp nhận. Từ $\pi$ là *chứng minh bổ sung*. Với mỗi mạch $C$ và mỗi $a \in \{0, 1\}^k$, các điều sau đây đúng.
+Cho $q \geq 1$ và $\rho > 0$. Một **bộ kiểm tra phép gán** với $q$ bit và độ mạnh $\rho$ là một thuật toán. Từ một mạch $C$ có $k \geq 1$ đầu vào, thuật toán tính một độ dài $N \geq 1$ và một danh sách gồm $R \geq 1$ ràng buộc. Mỗi ràng buộc có $q$ vị trí trong một từ $(a, \pi)$ với $a \in \{0, 1\}^k$ và $\pi \in \{0, 1\}^N$, cùng một bảng các câu trả lời được chấp nhận. Từ $\pi$ là *chứng minh bổ sung*. Với mỗi mạch $C$ và mỗi $a \in \{0, 1\}^k$, các điều sau đây đúng.
 
 1. Nếu $C(a) = 1$, thì có một $\pi$ sao cho $(a, \pi)$ thỏa mãn mọi ràng buộc.
 2. Nếu $a$ là $\delta$-xa đối với $C$ với $0 < \delta \leq 1$, thì với *mỗi* $\pi$, từ $(a, \pi)$ vi phạm ít nhất tỉ lệ $\rho \, \delta$ các ràng buộc.

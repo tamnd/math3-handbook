@@ -1,7 +1,7 @@
 ---
 title: "Mạch và lời khuyên"
 source: content/D14-computational-complexity/06-circuits/02-ckts-classes.md
-source_hash: "35041134"
+source_hash: "665b2978"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,12 +9,12 @@ reviewed_by: ""
 ## Mạch
 
 ::: definition def:ckts-circuit (Mạch Boole) {lean="none: Mathlib chưa có mạch Boole"}
-Cho $n \geq 0$. Một [[boolean-circuit|**mạch Boole**]] $C$ với $n$ đầu vào là một dãy hữu hạn các *cổng* $g_1, \dots, g_s$ cùng với một danh sách các *đầu ra*. Các *nút* của mạch là các hằng $0$ và $1$, các đầu vào $x_1, \dots, x_n$ và các cổng. Mỗi cổng $g_i$ có một *loại*, là một trong $16$ hàm $\{0, 1\}^2 \to \{0, 1\}$, và một cặp có thứ tự gồm hai nút, mỗi nút là một hằng, một đầu vào hoặc một cổng $g_j$ với $j < i$. Hai nút này có thể bằng nhau. Các đầu ra là các nút. Nếu không nói gì thêm, mạch có một đầu ra.
+Cho $n \geq 0$. Một **mạch Boole** $C$ với $n$ đầu vào là một dãy hữu hạn các *cổng* $g_1, \dots, g_s$ cùng với một danh sách các *đầu ra*. Các *nút* của mạch là các hằng $0$ và $1$, các đầu vào $x_1, \dots, x_n$ và các cổng. Mỗi cổng $g_i$ có một *loại*, là một trong $16$ hàm $\{0, 1\}^2 \to \{0, 1\}$, và một cặp có thứ tự gồm hai nút, mỗi nút là một hằng, một đầu vào hoặc một cổng $g_j$ với $j < i$. Hai nút này có thể bằng nhau. Các đầu ra là các nút. Nếu không nói gì thêm, mạch có một đầu ra.
 
 Với $x \in \{0, 1\}^n$, mỗi nút có một *giá trị*. Một hằng có giá trị của chính nó, và đầu vào $x_i$ có giá trị là chữ cái thứ $i$ của $x$. Một cổng áp dụng loại của nó vào các giá trị của hai nút của nó. Giá trị $C(x)$ là giá trị của đầu ra.
 
-1. [[circuit-size|**Cỡ của mạch**]] là số cổng $s$ của mạch đó. *Cỡ của một hàm* $f \colon \{0, 1\}^n \to \{0, 1\}$ là cỡ nhỏ nhất của một mạch có $C(x) = f(x)$ với mọi $x$.
-2. Các hằng và các đầu vào có độ sâu $0$. Một cổng có độ sâu $1 + \max(d, d')$, nếu hai nút của nó có các độ sâu $d$ và $d'$. [[circuit-depth|**Độ sâu của mạch**]] là độ sâu lớn nhất của một nút.
+1. **Cỡ của mạch** là số cổng $s$ của mạch đó. *Cỡ của một hàm* $f \colon \{0, 1\}^n \to \{0, 1\}$ là cỡ nhỏ nhất của một mạch có $C(x) = f(x)$ với mọi $x$.
+2. Các hằng và các đầu vào có độ sâu $0$. Một cổng có độ sâu $1 + \max(d, d')$, nếu hai nút của nó có các độ sâu $d$ và $d'$. **Độ sâu của mạch** là độ sâu lớn nhất của một nút.
 :::
 
 Các hằng, các đầu vào và các bản sao của giá trị là miễn phí. Một phép phủ định là một cổng và có giá là $1$, nhưng cổng tiếp theo thường có thể chứa luôn phép phủ định đó: biểu thức $a \wedge \neg b$ là một cổng. Đây là cách đo của @sec:ckts-opening, và mọi cận trong chương dùng cách đo này. Nếu chỉ dùng các cổng $\wedge$, $\vee$ và $\neg$, thì cỡ tăng lên không quá $4$ lần, vì chẳng hạn $a \oplus b = (a \vee b) \wedge \neg (a \wedge b)$.
@@ -26,7 +26,7 @@ Các công thức của @sec:npcr-short được đo bằng số mệnh đề tu
 ## Một mạch cho mỗi độ dài
 
 ::: definition def:ckts-p-poly (Lớp P/poly) {lean="none: Mathlib chưa có mạch Boole"}
-Một *họ mạch* là một dãy $C_0, C_1, C_2, \dots$, trong đó $C_n$ có $n$ đầu vào. Họ này *quyết định* tập $A \subseteq \{0, 1\}^*$ nếu với mọi $n$ và mọi từ $x$ có độ dài $n$, ta có $C_n(x) = 1$ khi và chỉ khi $x \in A$. Họ có *cỡ đa thức* nếu có một số $k$ sao cho $C_n$ có không quá $n^k + k$ cổng với mọi $n$. [[p-poly-class|**Lớp P/poly**]], viết là $\mathrm{P/poly}$, là lớp tất cả các tập được quyết định bởi một họ mạch có cỡ đa thức.
+Một *họ mạch* là một dãy $C_0, C_1, C_2, \dots$, trong đó $C_n$ có $n$ đầu vào. Họ này *quyết định* tập $A \subseteq \{0, 1\}^*$ nếu với mọi $n$ và mọi từ $x$ có độ dài $n$, ta có $C_n(x) = 1$ khi và chỉ khi $x \in A$. Họ có *cỡ đa thức* nếu có một số $k$ sao cho $C_n$ có không quá $n^k + k$ cổng với mọi $n$. **Lớp P/poly**, viết là $\mathrm{P/poly}$, là lớp tất cả các tập được quyết định bởi một họ mạch có cỡ đa thức.
 :::
 
 Định nghĩa không hỏi làm sao tìm được $C_n$. Tên gọi đến từ một cách mô tả thứ hai, trong đó một máy nhận được một sự trợ giúp chỉ phụ thuộc vào độ dài của đầu vào.
@@ -38,7 +38,7 @@ Với một tập $A \subseteq \{0, 1\}^*$, các phát biểu sau tương đươ
 2. Có một tập $D \in \mathrm{P}$, một đa thức $q$ và các từ $a_0, a_1, a_2, \dots$ với $|a_n| \leq q(n)$ sao cho $x \in A \iff \langle x, a_{|x|} \rangle \in D$ với mọi từ $x$.
 :::
 
-Từ $a_n$ là [[advice-string|**lời khuyên**]] cho độ dài $n$. Khi thay $\mathrm{P}$ bằng một lớp $\mathcal{C}$, Điều kiện 2 định nghĩa lớp $\mathcal{C}/\mathrm{poly}$. Định lý cần những mạch mô phỏng một máy. Ta cắt lần chạy của máy thành những khối nhỏ giống hệt nhau.
+Từ $a_n$ là **lời khuyên** cho độ dài $n$. Khi thay $\mathrm{P}$ bằng một lớp $\mathcal{C}$, Điều kiện 2 định nghĩa lớp $\mathcal{C}/\mathrm{poly}$. Định lý cần những mạch mô phỏng một máy. Ta cắt lần chạy của máy thành những khối nhỏ giống hệt nhau.
 
 ::: lemma lem:ckts-table (Mạch của một bảng) {lean="none: Mathlib chưa có mạch Boole"}
 Cho $M$ là một máy một băng của F5. Có một hằng số $c$ sao cho với mọi $n \geq 0$ và $t \geq 1$ có một mạch $C_{n,t}$ với $n$ đầu vào và không quá $c \, t^2$ cổng. Mạch này có $C_{n,t}(x) = 1$ khi và chỉ khi $M$ dừng trên $x$ sau không quá $t$ bước với một ký hiệu $1$ dưới đầu đọc. Một máy Turing tính được một mã của $C_{n,t}$ từ $1^n$ và $1^t$ trong không gian $O(\log (n + t))$.

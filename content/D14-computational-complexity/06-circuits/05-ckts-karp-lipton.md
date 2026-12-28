@@ -10,7 +10,7 @@ Advice depends on the length of the input only. This section uses such words in 
 $\mathrm{BPP} \subseteq \mathrm{P/poly}$.
 :::
 
-This is [[adleman-theorem|**Adleman's theorem**]] [@adleman1978]. If the error is less than $2^{-n}$, then one word of coins is good for all $2^n$ inputs of length $n$. This word is the advice.
+This is **Adleman's theorem** [@adleman1978]. If the error is less than $2^{-n}$, then one word of coins is good for all $2^n$ inputs of length $n$. This word is the advice.
 
 ::: proof
 Let $A \in \mathrm{BPP}$. The error of its machine is at most $\frac13 \leq \frac12 - n^{-3}$ for $n \geq 2$. By @thm:bppr-amplification with $c = 3$ and $d = 1$ there is a machine $M$ that runs in polynomial time and is wrong on each word of length $n \geq 2$ with probability less than $2^{-n}$. It uses $p(n)$ coins.
@@ -22,7 +22,7 @@ The proof gives no fast way to find a good word. A generator as in @prop:ckts-ge
 
 ## Small circuits for SAT
 
-Could advice help for $\mathrm{SAT}$ too? R. M. Karp and R. J. Lipton showed that then the hierarchy would stop [@karplipton1980]. This is the [[karp-lipton-theorem|**Karp-Lipton theorem**]].
+Could advice help for $\mathrm{SAT}$ too? R. M. Karp and R. J. Lipton showed that then the hierarchy would stop [@karplipton1980]. This is the **Karp-Lipton theorem**.
 
 ::: theorem thm:ckts-karp-lipton (Karp and Lipton) {lean="none: Mathlib has no Boolean circuits and no polynomial hierarchy"}
 If $\mathrm{NP} \subseteq \mathrm{P/poly}$, then $\mathrm{PH} = \Sigma_2^p$.

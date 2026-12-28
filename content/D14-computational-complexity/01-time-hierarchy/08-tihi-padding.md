@@ -4,7 +4,7 @@ title: Padding, and what is not known
 
 ## Longer words
 
-The time of a machine is counted against the length of its input. The [[padding-argument|**padding argument**]] uses this. Write so many extra symbols after each word of a set that a slow machine for the set is fast in the new length. Then a statement on small time bounds gives one on large ones.
+The time of a machine is counted against the length of its input. The **padding argument** uses this. Write so many extra symbols after each word of a set that a slow machine for the set is fast in the new length. Then a statement on small time bounds gives one on large ones.
 
 ::: proposition prop:tihi-padding (Equalities go up) {lean="none: Mathlib has no time classes"}
 1. If $\mathrm{P} = \mathrm{NP}$, then $\mathrm{EXP} = \mathrm{NEXP}$.

@@ -8,7 +8,7 @@ For a matrix with the entries $0$ and $1$ nothing cancels in the permanent. The 
 The permanent of matrices with entries $0$ and $1$ is #P-complete. So the number of perfect matchings of a bipartite graph is #P-complete.
 :::
 
-This is [[valiant-permanent-theorem|**Valiant's theorem on the permanent**]] [@valiant1979]. The proof changes the matrix $M_\varphi$ in two steps. Modulo a large power of $2$ the entry $-1$ becomes a large positive number. Then large weights are built from arcs of weight $1$.
+This is **Valiant's theorem on the permanent** [@valiant1979]. The proof changes the matrix $M_\varphi$ in two steps. Modulo a large power of $2$ the entry $-1$ becomes a large positive number. Then large weights are built from arcs of weight $1$.
 
 ## Weights from single arcs
 
@@ -112,7 +112,7 @@ Use @eq:shrp-lipton modulo several primes whose product is more than $n! \geq \o
 
 With @thm:shrp-zero-one this says: if the permanent is easy for most matrices, then each function in $\mathrm{\#P}$ is easy for all inputs, with coins. @exr:shrp-lipton-half shows that much less than most is enough.
 
-The permanent has a second property of this kind. A function is [[downward-self-reducible|**downward self-reducible**]] if a machine computes it in polynomial time from its own values at shorter words. For the permanent we expand along the first row:
+The permanent has a second property of this kind. A function is **downward self-reducible** if a machine computes it in polynomial time from its own values at shorter words. For the permanent we expand along the first row:
 $$ \operatorname{perm} M = \sum_{j=1}^{n} m_{1j} \operatorname{perm} M_{1j} , $$ {#eq:shrp-expand}
 where $M_{1j}$ is $M$ without the row $1$ and the column $j$. This follows from @eq:shrp-permanent if we sort the permutations by $j = \sigma(1)$. So $n$ questions about matrices with $n - 1$ rows are enough. Chapter 10 uses polynomials on a line in a similar way.
 

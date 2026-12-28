@@ -43,7 +43,7 @@ So we need invariants that see the multiplication. This chapter has several: the
 
 ## What every p-group has
 
-A3 proved that a $p$-group $P \ne 1$ has a center $Z(P) \ne 1$, and that it is a [[nilpotent group]]. The next lemma collects the consequences that we use all the time.
+A3 proved that a $p$-group $P \ne 1$ has a center $Z(P) \ne 1$, and that it is a [[nilpotent-group]]. The next lemma collects the consequences that we use all the time.
 
 ::: lemma lem:pgrp-basic (First facts on p-groups) {lean="none: Mathlib has some of the parts, and the tie is not made yet"}
 Let $P$ be a $p$-group, and let $N \trianglelefteq P$ have order $p^a$ with $a \ge 1$.

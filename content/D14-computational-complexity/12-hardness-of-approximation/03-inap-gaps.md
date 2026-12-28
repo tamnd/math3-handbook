@@ -4,7 +4,7 @@ title: A gap is a lower bound
 
 ## The first gap
 
-An instance of [[max-three-sat|**MAX-3SAT**]] is a list of $m \geq 1$ clauses, which may repeat. Each clause has one, two or three literals on different variables. A solution is an assignment, and its value is the number of satisfied clauses.
+An instance of **MAX-3SAT** is a list of $m \geq 1$ clauses, which may repeat. Each clause has one, two or three literals on different variables. A solution is an assignment, and its value is the number of satisfied clauses.
 
 ::: theorem thm:inap-max-three-sat (MAX-3SAT has no scheme) {lean="none: rests on the PCP theorem, which is not in Mathlib"}
 Let $\varepsilon_0$ be a positive rational number that is at most the constant $\varepsilon$ of @cor:pcpg-max-three-sat. If $\mathrm{P} \neq \mathrm{NP}$, then no approximation algorithm for MAX-3SAT has a constant ratio $\rho > 1 - \varepsilon_0$. This holds also for the instances in which each clause has exactly three literals. So MAX-3SAT has no polynomial-time approximation scheme.
@@ -28,7 +28,7 @@ Let $P$ be an NP optimization problem, and let $c(x)$ and $s(x)$ be numbers that
 - If $P$ is a maximization problem and $s \leq c$: yes if $\mathrm{opt}(x) \geq c(x)$, and no if $\mathrm{opt}(x) < s(x)$.
 - If $P$ is a minimization problem and $s \geq c$: yes if $\mathrm{opt}(x) \leq c(x)$, and no if $\mathrm{opt}(x) > s(x)$.
 
-A [[gap-preserving-reduction|**gap-preserving reduction**]] from one gap problem to another one is a function $f$, computed in polynomial time, that sends yes instances to yes instances and no instances to no instances.
+A **gap-preserving reduction** from one gap problem to another one is a function $f$, computed in polynomial time, that sends yes instances to yes instances and no instances to no instances.
 :::
 
 A gap problem is a promise problem, and @def:pcpg-csp says what $\mathrm{NP}$-hard means for it. "It is $\mathrm{NP}$-hard to distinguish two groups" says the same. "It is $\mathrm{NP}$-hard to approximate $P$ within the ratio $\rho$" means that some $\mathrm{Gap}_{c, s}(P)$ is $\mathrm{NP}$-hard, with $s \leq \rho c$ for a maximization problem and $s \geq \rho c$ for a minimization problem. For a maximization problem the factor $F$ is the ratio $1/F$.
@@ -55,7 +55,7 @@ Let $P$ and $Q$ be NP optimization problems. An *L-reduction* from $P$ to $Q$ co
 1. $\mathrm{opt}_Q(f(x)) \leq \alpha \cdot \mathrm{opt}_P(x)$,
 2. $g(x, y)$ is a feasible solution of $x$, and $\bigl| c_P(x, g(x, y)) - \mathrm{opt}_P(x) \bigr| \leq \beta \cdot \bigl| c_Q(f(x), y) - \mathrm{opt}_Q(f(x)) \bigr|$.
 
-We call $Q$ [[apx-hard|**APX-hard**]] if there is an L-reduction from MAX-3SAT to $Q$.
+We call $Q$ **APX-hard** if there is an L-reduction from MAX-3SAT to $Q$.
 :::
 
 Other books define APX-hard with other kinds of reductions. In this book it is always this one [@papadimitriouyannakakis1991]. L-reductions can be composed: the constants multiply (@exr:inap-compose).

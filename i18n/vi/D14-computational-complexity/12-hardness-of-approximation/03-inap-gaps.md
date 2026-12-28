@@ -1,14 +1,14 @@
 ---
 title: "Một khoảng cách là một cận dưới"
 source: content/D14-computational-complexity/12-hardness-of-approximation/03-inap-gaps.md
-source_hash: "afd3ac0f"
+source_hash: "463dc48d"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Khoảng cách đầu tiên
 
-Một thể hiện của [[max-three-sat|**MAX-3SAT**]] là một danh sách gồm $m \geq 1$ mệnh đề tuyển, trong đó các mệnh đề tuyển có thể lặp lại. Mỗi mệnh đề tuyển có một, hai hoặc ba literal trên các biến khác nhau. Một nghiệm là một phép gán, và giá trị của phép gán là số mệnh đề tuyển được thỏa mãn.
+Một thể hiện của **MAX-3SAT** là một danh sách gồm $m \geq 1$ mệnh đề tuyển, trong đó các mệnh đề tuyển có thể lặp lại. Mỗi mệnh đề tuyển có một, hai hoặc ba literal trên các biến khác nhau. Một nghiệm là một phép gán, và giá trị của phép gán là số mệnh đề tuyển được thỏa mãn.
 
 ::: theorem thm:inap-max-three-sat (MAX-3SAT không có sơ đồ) {lean="none: dựa trên định lý PCP, chưa có trong Mathlib"}
 Cho $\varepsilon_0$ là một số hữu tỉ dương không vượt quá hằng số $\varepsilon$ của @cor:pcpg-max-three-sat. Nếu $\mathrm{P} \neq \mathrm{NP}$, thì không thuật toán xấp xỉ nào cho MAX-3SAT có tỉ số là một hằng số $\rho > 1 - \varepsilon_0$. Điều này cũng đúng nếu ta chỉ xét các thể hiện mà mỗi mệnh đề tuyển có đúng ba literal. Vậy MAX-3SAT không có sơ đồ xấp xỉ thời gian đa thức.
@@ -32,7 +32,7 @@ Cho $P$ là một bài toán tối ưu NP, và cho $c(x)$ và $s(x)$ là các s�
 - Nếu $P$ là một bài toán cực đại hóa và $s \leq c$: “có” nếu $\mathrm{opt}(x) \geq c(x)$, và “không” nếu $\mathrm{opt}(x) < s(x)$.
 - Nếu $P$ là một bài toán cực tiểu hóa và $s \geq c$: “có” nếu $\mathrm{opt}(x) \leq c(x)$, và “không” nếu $\mathrm{opt}(x) > s(x)$.
 
-Một [[gap-preserving-reduction|**phép quy dẫn bảo toàn khoảng cách**]] từ một bài toán khoảng cách về một bài toán khoảng cách khác là một hàm $f$, tính được trong thời gian đa thức, đưa các thể hiện “có” tới các thể hiện “có” và các thể hiện “không” tới các thể hiện “không”.
+Một **phép quy dẫn bảo toàn khoảng cách** từ một bài toán khoảng cách về một bài toán khoảng cách khác là một hàm $f$, tính được trong thời gian đa thức, đưa các thể hiện “có” tới các thể hiện “có” và các thể hiện “không” tới các thể hiện “không”.
 :::
 
 Một bài toán khoảng cách là một bài toán có hứa hẹn, và @def:pcpg-csp nói $\mathrm{NP}$-khó nghĩa là gì đối với một bài toán như vậy. Câu “việc phân biệt hai nhóm là $\mathrm{NP}$-khó” cũng có nghĩa như thế. Câu “việc xấp xỉ $P$ với tỉ số $\rho$ là $\mathrm{NP}$-khó” có nghĩa là một bài toán $\mathrm{Gap}_{c, s}(P)$ nào đó là $\mathrm{NP}$-khó, với $s \leq \rho c$ đối với một bài toán cực đại hóa và $s \geq \rho c$ đối với một bài toán cực tiểu hóa. Đối với một bài toán cực đại hóa, thừa số $F$ là tỉ số $1/F$.
@@ -59,7 +59,7 @@ Cho $P$ và $Q$ là các bài toán tối ưu NP. Một *phép L-quy dẫn* từ
 1. ta có $\mathrm{opt}_Q(f(x)) \leq \alpha \cdot \mathrm{opt}_P(x)$,
 2. giá trị $g(x, y)$ là một nghiệm chấp nhận được của $x$, và $\bigl| c_P(x, g(x, y)) - \mathrm{opt}_P(x) \bigr| \leq \beta \cdot \bigl| c_Q(f(x), y) - \mathrm{opt}_Q(f(x)) \bigr|$.
 
-Ta gọi $Q$ là [[apx-hard|**APX-khó**]] nếu có một phép L-quy dẫn từ MAX-3SAT về $Q$.
+Ta gọi $Q$ là **APX-khó** nếu có một phép L-quy dẫn từ MAX-3SAT về $Q$.
 :::
 
 Các sách khác định nghĩa APX-khó bằng những loại phép quy dẫn khác. Trong sách này, đó luôn là phép L-quy dẫn [@papadimitriouyannakakis1991]. Có thể hợp thành các phép L-quy dẫn: khi đó các hằng số được nhân với nhau (@exr:inap-compose).

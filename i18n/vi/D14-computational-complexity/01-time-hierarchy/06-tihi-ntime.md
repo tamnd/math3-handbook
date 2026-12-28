@@ -1,7 +1,7 @@
 ---
 title: "Thời gian không tất định"
 source: content/D14-computational-complexity/01-time-hierarchy/06-tihi-ntime.md
-source_hash: "d4a1feb4"
+source_hash: "18c6d395"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ D12 đã định nghĩa $\mathrm{NP}$ bằng các chứng chỉ. Các máy biế
 ::: definition def:tihi-ntime (Thời gian không tất định) {lean="none: Mathlib chưa có thời gian không tất định"}
 Một *máy không tất định* $N$ là một máy như trong @def:tihi-machine với hai hàm chuyển $\delta_0$ và $\delta_1$. Ở mỗi bước máy có thể dùng hàm nào cũng được. Một từ $b_1 b_2 \dots b_t$ trên $\{0, 1\}$ cố định các lựa chọn của $t$ bước đầu tiên. Mỗi dãy lựa chọn cho một *nhánh* của $N$ trên $x$, và nhánh này kết thúc khi $N$ dừng. Ở một bước mà $\delta_0$ và $\delta_1$ cho kết quả như nhau, cả hai lựa chọn cho cùng một nhánh. Máy $N$ *chấp nhận* $x$ nếu có ít nhất một nhánh dừng ở $q_{\mathrm{acc}}$.
 
-Máy $N$ quyết định $A$ *trong thời gian* $T$ nếu mỗi nhánh trên mỗi đầu vào có độ dài $n$ dừng sau không quá $T(n)$ bước, và $N$ chấp nhận đúng các từ $x \in A$. [[ntime-class|**Lớp NTIME**]]$(T)$ là lớp mọi tập mà một máy không tất định quyết định trong thời gian $c \, T$ với một hằng số $c$. Ngoài ra, đặt $\mathrm{NE} = \bigcup_{c \geq 1} \mathrm{NTIME}(2^{cn})$ và $\mathrm{NEXP} = \bigcup_{k \geq 1} \mathrm{NTIME}(2^{n^k})$.
+Máy $N$ quyết định $A$ *trong thời gian* $T$ nếu mỗi nhánh trên mỗi đầu vào có độ dài $n$ dừng sau không quá $T(n)$ bước, và $N$ chấp nhận đúng các từ $x \in A$. **Lớp NTIME**$(T)$ là lớp mọi tập mà một máy không tất định quyết định trong thời gian $c \, T$ với một hằng số $c$. Ngoài ra, đặt $\mathrm{NE} = \bigcup_{c \geq 1} \mathrm{NTIME}(2^{cn})$ và $\mathrm{NEXP} = \bigcup_{k \geq 1} \mathrm{NTIME}(2^{n^k})$.
 :::
 
 Mô tả của một máy không tất định liệt kê cả hai bảng. Mã và số thứ tự được hiểu như trong @sec:tihi-machines, và $N_\alpha$ và $N_i$ là các máy không tất định có mã $\alpha$ và có số thứ tự $i$.

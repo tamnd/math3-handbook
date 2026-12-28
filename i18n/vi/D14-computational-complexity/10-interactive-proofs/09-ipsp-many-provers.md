@@ -1,14 +1,14 @@
 ---
 title: "Nhiều hơn một bên chứng minh"
 source: content/D14-computational-complexity/10-interactive-proofs/09-ipsp-many-provers.md
-source_hash: "d42837c5"
+source_hash: "abfdbff6"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Hai nghi phạm trong hai phòng
 
-Hai nghi phạm ở hai phòng riêng đều có thể nói dối, nhưng khó mà nói dối giống nhau khi không biết người kia đã bị hỏi gì. Trong một [[multi-prover-interactive-proof|**chứng minh tương tác nhiều bên chứng minh**]], một bộ kiểm chứng chạy trong thời gian đa thức gửi các câu hỏi cho hai hoặc nhiều bên chứng minh. Các bên chứng minh có thể thống nhất một chiến lược từ trước, nhưng trong cuộc trao đổi không bên nào thấy các thông điệp của một bên khác. Tính đầy đủ và tính đúng đắn giống như trong @def:ipsp-class. Lớp này là $\mathrm{MIP}$. M. Ben-Or, S. Goldwasser, J. Kilian và A. Wigderson đã định nghĩa mô hình này [@benor1988].
+Hai nghi phạm ở hai phòng riêng đều có thể nói dối, nhưng khó mà nói dối giống nhau khi không biết người kia đã bị hỏi gì. Trong một **chứng minh tương tác nhiều bên chứng minh**, một bộ kiểm chứng chạy trong thời gian đa thức gửi các câu hỏi cho hai hoặc nhiều bên chứng minh. Các bên chứng minh có thể thống nhất một chiến lược từ trước, nhưng trong cuộc trao đổi không bên nào thấy các thông điệp của một bên khác. Tính đầy đủ và tính đúng đắn giống như trong @def:ipsp-class. Lớp này là $\mathrm{MIP}$. M. Ben-Or, S. Goldwasser, J. Kilian và A. Wigderson đã định nghĩa mô hình này [@benor1988].
 
 Các câu trả lời về sau của một bên chứng minh có thể phụ thuộc vào mọi câu hỏi trước đó. Ta có thể hỏi lại một trong các câu hỏi trước đó với một bên chứng minh thứ hai, và bên thứ hai không biết bên thứ nhất đã thấy câu hỏi này trong bối cảnh nào. Vậy bên thứ nhất bị buộc phải theo một hàm được cố định từ trước.
 

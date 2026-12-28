@@ -7,7 +7,7 @@ Now we give a problem where the signs win. The input is a function that we can o
 ## Questions
 
 ::: definition def:bqpc-query (Quantum query) {lean="none: Mathlib has no quantum circuits"}
-Let $f : \{0, 1\}^n \to \{0, 1\}^l$. A [[quantum-query|**quantum query**]] or *question* to $f$ is the gate $\lvert x \rangle \lvert y \rangle \mapsto \lvert x \rangle \lvert y \oplus f(x) \rangle$ on $n + l$ qubits. For a set $A \subseteq \{0, 1\}^*$ and $k \geq 0$, a question to $A$ is the gate $\lvert u \rangle \lvert b \rangle \mapsto \lvert u \rangle \lvert b \oplus A(u) \rangle$ on $k + 1$ qubits, with $u \in \{0, 1\}^k$, where $A(u) = 1$ if $u \in A$ and $A(u) = 0$ if not.
+Let $f : \{0, 1\}^n \to \{0, 1\}^l$. A **quantum query** or *question* to $f$ is the gate $\lvert x \rangle \lvert y \rangle \mapsto \lvert x \rangle \lvert y \oplus f(x) \rangle$ on $n + l$ qubits. For a set $A \subseteq \{0, 1\}^*$ and $k \geq 0$, a question to $A$ is the gate $\lvert u \rangle \lvert b \rangle \mapsto \lvert u \rangle \lvert b \oplus A(u) \rangle$ on $k + 1$ qubits, with $u \in \{0, 1\}^k$, where $A(u) = 1$ if $u \in A$ and $A(u) = 0$ if not.
 
 The class $\mathrm{BQP}^A$ is defined as in @def:bqpc-bqp, but the circuits may also contain questions to $A$. The machine that writes the circuits has no oracle.
 :::
@@ -19,7 +19,7 @@ $$ \lvert x \rangle \mapsto 2^{-n/2} \sum_{y \in \{0, 1\}^n} (-1)^{x \cdot y} \l
 
 ## One round
 
-In [[simon-problem|**Simon's problem**]] there is a word $s \in \{0, 1\}^n$ and a function $f : \{0, 1\}^n \to \{0, 1\}^n$ with the *promise* that for all $x, x'$
+In **Simon's problem** there is a word $s \in \{0, 1\}^n$ and a function $f : \{0, 1\}^n \to \{0, 1\}^n$ with the *promise* that for all $x, x'$
 $$ f(x) = f(x') \quad \text{exactly if} \quad x' = x \ \text{ or } \ x' = x \oplus s . $$ {#eq:bqpc-promise}
 We may ask $f$, and we want $s$. For $s = 0^n$ the function is a permutation of the words. For $s \neq 0^n$ it takes each of its values exactly twice.
 

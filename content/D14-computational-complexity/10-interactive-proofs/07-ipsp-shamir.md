@@ -8,7 +8,7 @@ A quantified formula $\forall x_1 \exists x_2 \cdots \varphi$ is a game with $2^
 $$ \forall_i \, g = g|_{x_i = 0} \cdot g|_{x_i = 1} , \qquad \exists_i \, g = g|_{x_i = 0} + g|_{x_i = 1} - g|_{x_i = 0} \cdot g|_{x_i = 1} . $$ {#eq:ipsp-quantifiers}
 On the numbers $0$ and $1$ these are "and" and "or". So we could ask the prover for one variable after the other, as before. But each operator has a product, and it can double the degree in each variable that is left. After the $n - 1$ operators for $x_n, \dots, x_2$ the degree in $x_1$ can be $2^{n-1}$ times the degree in $\hat\varphi$.
 
-The way out uses that only the values at $0$ and $1$ matter, and there $x^2 = x$. Define the [[linearization-operator|**linearization operator**]]
+The way out uses that only the values at $0$ and $1$ matter, and there $x^2 = x$. Define the **linearization operator**
 $$ \Lambda_i \, g = (1 - x_i) \cdot g|_{x_i = 0} + x_i \cdot g|_{x_i = 1} $$ {#eq:ipsp-linearize}
 This polynomial has the same values as $g$ at the points with $x_i \in \{0, 1\}$, and its degree in $x_i$ is at most $1$. The operator comes from A. Shen's proof of the theorem [@shen1992].
 
@@ -115,7 +115,7 @@ The argument `prove` is the prover. It gets the number `j` of the operator, the 
 $\mathrm{IP} = \mathrm{PSPACE}$. Each set in $\mathrm{PSPACE}$ has a protocol with public coins and completeness $1$.
 :::
 
-This is [[shamir-theorem|**Shamir's theorem**]] [@shamir1992]. The plan is this. First we turn the input $x$ into a quantified formula. Then we turn its matrix into a polynomial over $\mathbb{F}_p$. The protocol takes off one operator after the other, and each step costs one random point. At the end we bound the error by the sum of the degrees divided by $p$.
+This is **Shamir's theorem** [@shamir1992]. The plan is this. First we turn the input $x$ into a quantified formula. Then we turn its matrix into a polynomial over $\mathbb{F}_p$. The protocol takes off one operator after the other, and each step costs one random point. At the end we bound the error by the sum of the degrees divided by $p$.
 
 ::: proof
 The inclusion $\mathrm{IP} \subseteq \mathrm{PSPACE}$ is @prop:ipsp-in-pspace. Let $A \in \mathrm{PSPACE}$. By @cor:spcx-tqbf-cnf a function in polynomial time takes $x$ to a formula $\Phi = Q_1 x_1 \cdots Q_n x_n \, \varphi$ such that $x \in A$ if and only if $\Phi$ is true. Here $\varphi$ is a conjunction of $m$ clauses with at most three literals. Let $N$ be the length of $\Phi$. As in @thm:ipsp-sharp-sat we remove repeated literals and clauses that are always true. Then $n, m \leq N$, and $\hat\varphi$ has degree at most $D = N$ in each variable.

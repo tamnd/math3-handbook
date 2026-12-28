@@ -1,7 +1,7 @@
 ---
 title: "Trở lại một bảng chữ cái nhỏ"
 source: content/D14-computational-complexity/11-pcp-theorem/08-pcpg-composition.md
-source_hash: "1c6e3fee"
+source_hash: "38039969"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Với mỗi $h \geq 1$, có một hằng số $K_h$ và một thuật toán ch�
 3. Ta có $\mathrm{UNSAT}(G') \geq \frac{1}{1600} \mathrm{UNSAT}(G)$.
 :::
 
-Thừa số mất mát $1600$ không phụ thuộc vào $h$. Đây là lý do của toàn bộ cách dựng: một bảng chữ cái lớn làm tăng kích thước, nhưng không làm giảm giá trị không thỏa mãn. @fig:pcpg-composition cho thấy điều xảy ra với một cạnh. Việc thay các chữ cái lớn bằng các chữ cái có kích thước cố định là phép [[alphabet-reduction|**thu nhỏ bảng chữ cái**]].
+Thừa số mất mát $1600$ không phụ thuộc vào $h$. Đây là lý do của toàn bộ cách dựng: một bảng chữ cái lớn làm tăng kích thước, nhưng không làm giảm giá trị không thỏa mãn. @fig:pcpg-composition cho thấy điều xảy ra với một cạnh. Việc thay các chữ cái lớn bằng các chữ cái có kích thước cố định là phép **thu nhỏ bảng chữ cái**.
 
 ::: figure fig:pcpg-composition {fig=d14-pcpg-composition width=0.95}
 Một cạnh được thay bằng một bộ kiểm tra. Các khối của $u$ và $v$ chứa các từ dài, và các cạnh khác tại $u$ và $v$ dùng chính các khối này.

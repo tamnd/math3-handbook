@@ -57,7 +57,7 @@ For the cycle with $n$ vertices the walk has $d = 2$, and the second largest eig
 ::: definition def:bppr-rl (The class RL and undirected paths) {lean="none: Mathlib has no such classes"}
 A set $A$ is in $\mathrm{RL}$ if a probabilistic machine $M$ decides it with the error of $\mathrm{RP}$, and there are a constant $c$ and a polynomial $p$ with the following property. On each input of length $n \geq 2$ and for *every* sequence of coins, $M$ halts within $p(n)$ steps and visits at most $c \log n$ cells of its work tapes.
 
-The [[undirected-connectivity-problem|**undirected path problem**]] $\mathrm{UPATH}$ is the set of the words $\langle G, s, t \rangle$ such that the graph $G$ has a path between its vertices $s$ and $t$. Here $G$ has no loops and no parallel edges, and it is given by its adjacency matrix.
+The **undirected path problem** $\mathrm{UPATH}$ is the set of the words $\langle G, s, t \rangle$ such that the graph $G$ has a path between its vertices $s$ and $t$. Here $G$ has no loops and no parallel edges, and it is given by its adjacency matrix.
 :::
 
 The condition on the time matters. Without it, a machine could toss coins until it has seen $n$ heads in a row. It needs only a counter for this, but the expected time is more than $2^n$. As for $\mathrm{RP}$ and $\mathrm{NP}$, we have $\mathrm{L} \subseteq \mathrm{RL} \subseteq \mathrm{NL}$.

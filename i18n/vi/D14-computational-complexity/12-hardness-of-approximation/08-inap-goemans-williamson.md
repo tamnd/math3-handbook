@@ -1,7 +1,7 @@
 ---
 title: "Làm tròn các vectơ"
 source: content/D14-computational-complexity/12-hardness-of-approximation/08-inap-goemans-williamson.md
-source_hash: "85b77eb4"
+source_hash: "00922afc"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $$
 Với mỗi số hữu tỉ $\varepsilon \in (0, \frac12)$, có một thuật toán với các bit ngẫu nhiên và thời gian đa thức tìm được, cho mỗi đồ thị $G$ với các trọng số hữu tỉ $w_{ij} \geq 0$, một lát cắt có trọng số trung bình ít nhất là $(\alpha - \varepsilon)\, \mathrm{maxcut}(G)$. Hơn nữa, $\mathrm{maxcut}(G) \geq \alpha\, \mathrm{sdp}(G)$.
 :::
 
-Đây là [[goemans-williamson-algorithm|**thuật toán Goemans-Williamson**]]. Ý tưởng của chứng minh như sau: một mặt phẳng ngẫu nhiên qua gốc tọa độ tách hai vectơ với xác suất bằng góc giữa hai vectơ đó chia cho $\pi$ (@fig:inap-plane). Với mỗi góc, ta so sánh xác suất này với phần đóng góp của cạnh vào bài toán quy hoạch.
+Đây là **thuật toán Goemans-Williamson**. Ý tưởng của chứng minh như sau: một mặt phẳng ngẫu nhiên qua gốc tọa độ tách hai vectơ với xác suất bằng góc giữa hai vectơ đó chia cho $\pi$ (@fig:inap-plane). Với mỗi góc, ta so sánh xác suất này với phần đóng góp của cạnh vào bài toán quy hoạch.
 
 ::: figure fig:inap-plane {fig=d14-inap-plane width=0.75}
 Hai vectơ đơn vị với góc $\theta$, được nhìn trong mặt phẳng của chính chúng. Mặt phẳng ngẫu nhiên hiện ra như một đường thẳng. Mặt phẳng này tách hai vectơ nếu đường thẳng đó nằm trong hai hình quạt được tô, mỗi hình quạt có góc $\theta$.
@@ -85,7 +85,7 @@ $$
 Vậy $\mathrm{maxcut}/\mathrm{sdp} = 4/4.5225 = 0.88446$, gần với $\alpha$. Mỗi cạnh bị cắt với xác suất $\frac45$. Trung bình là $4$, và không lát cắt nào có nhiều cạnh hơn, nên với đúng các vectơ này, mỗi mặt phẳng ngẫu nhiên cho một lát cắt tốt nhất, với xác suất một.
 :::
 
-Với một bài toán cực đại hóa, [[integrality-gap|**khe nguyên**]] của một bài toán nới lỏng là cận dưới lớn nhất, trên mọi thể hiện có giá trị tối ưu dương, của giá trị tối ưu chia cho giá trị tối ưu của bài toán nới lỏng. Với một bài toán cực tiểu hóa, khe nguyên là cận trên nhỏ nhất của thương này. Với @eq:inap-vector-program, định lý chỉ ra rằng khe nguyên ít nhất là $\alpha$. Chu trình trên chỉ ra rằng khe nguyên nhiều nhất là $0.88446$. Một thuật toán chỉ so sánh lát cắt của mình với $\mathrm{sdp}(G)$ không thể chứng minh một tỉ số lớn hơn con số này.
+Với một bài toán cực đại hóa, **khe nguyên** của một bài toán nới lỏng là cận dưới lớn nhất, trên mọi thể hiện có giá trị tối ưu dương, của giá trị tối ưu chia cho giá trị tối ưu của bài toán nới lỏng. Với một bài toán cực tiểu hóa, khe nguyên là cận trên nhỏ nhất của thương này. Với @eq:inap-vector-program, định lý chỉ ra rằng khe nguyên ít nhất là $\alpha$. Chu trình trên chỉ ra rằng khe nguyên nhiều nhất là $0.88446$. Một thuật toán chỉ so sánh lát cắt của mình với $\mathrm{sdp}(G)$ không thể chứng minh một tỉ số lớn hơn con số này.
 
 Nếu các trọng số có thể mang cả hai dấu, thì phép so sánh cho mỗi cạnh không còn đúng. Với các tổng $\sum_{i,j} a_{ij} \langle u_i, v_j \rangle$, trong đó $a_{ij}$ là các số thực tùy ý, bất đẳng thức Grothendieck so sánh giá trị tốt nhất với các vectơ đơn vị và giá trị tốt nhất với các dấu, sai khác một hằng số. P8 chứng minh bất đẳng thức này.
 

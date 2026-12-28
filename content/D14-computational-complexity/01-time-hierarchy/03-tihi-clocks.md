@@ -5,7 +5,7 @@ title: Clocks
 To stop after $T(n)$ steps, a machine must first find out how large $T(n)$ is, in no more than about $T(n)$ steps. Write $\operatorname{bin}(m)$ for the binary numeral of $m \geq 1$ and $\ell(m) = \lfloor \log m \rfloor + 1$ for its length.
 
 ::: definition def:tihi-constructible (Time-constructible function) {lean="none: Mathlib has no such bounds"}
-A function $T \colon \mathbb{N} \to \mathbb{N}$ with $T(n) \geq n + 1$ is a [[time-constructible-function|**time-constructible function**]] if some machine computes it in its own time. This means that on each input $x$ the machine writes $\operatorname{bin}(T(|x|))$ on its output tape and halts within $c \, T(|x|)$ steps, for a constant $c$.
+A function $T \colon \mathbb{N} \to \mathbb{N}$ with $T(n) \geq n + 1$ is a **time-constructible function** if some machine computes it in its own time. This means that on each input $x$ the machine writes $\operatorname{bin}(T(|x|))$ on its output tape and halts within $c \, T(|x|)$ steps, for a constant $c$.
 :::
 
 The usual bounds are of this kind, because sums and products keep the property.

@@ -1,0 +1,11 @@
+key: jockuschsoare1972
+type: article
+authors: [Carl G. Jockusch, Robert I. Soare]
+title: Π⁰₁ classes and degrees of theories
+journal: Transactions of the American Mathematical Society
+volume: 173
+year: 1972
+pages: 33-56
+doi: 10.1090/S0002-9947-1972-0316227-0
+open: true
+note: Proves the low basis theorem. Each nonempty class of paths of a computable 0-1 tree has a member whose jump is computable from the halting problem.

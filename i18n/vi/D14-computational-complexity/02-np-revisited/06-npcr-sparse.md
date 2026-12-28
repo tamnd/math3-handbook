@@ -1,7 +1,7 @@
 ---
 title: "Các tập thưa"
 source: content/D14-computational-complexity/02-np-revisited/06-npcr-sparse.md
-source_hash: "8396f3e3"
+source_hash: "f7434612"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,14 +12,14 @@ Giả sử $\mathrm{SAT} \le_p S$ với một tập thưa $S$ (@def:npcr-tally).
 Nếu $\mathrm{P} \neq \mathrm{NP}$, thì không tập thưa nào là NP-khó. Nói cách khác, nếu $\mathrm{SAT} \le_p S$ với một tập thưa $S$, thì $\mathrm{P} = \mathrm{NP}$.
 :::
 
-Đây là [[mahaney-theorem|**định lý Mahaney**]] [@mahaney1982]. Ta đi theo chứng minh ngắn hơn của M. Ogiwara và O. Watanabe [@ogiwarawatanabe1991]. Tập $S$ không nhất thiết thuộc $\mathrm{NP}$. Chỉ cần đa thức của nó tồn tại là đủ.
+Đây là **định lý Mahaney** [@mahaney1982]. Ta đi theo chứng minh ngắn hơn của M. Ogiwara và O. Watanabe [@ogiwarawatanabe1991]. Tập $S$ không nhất thiết thuộc $\mathrm{NP}$. Chỉ cần đa thức của nó tồn tại là đủ.
 
 ## Các câu hỏi về phía bên trái
 
 Các phép gán cho một công thức $\varphi$ có $m$ biến là các từ trong $\{0, 1\}^m$, và ta xếp chúng từ trái sang phải như các số. Nếu chỉ đặt một câu hỏi về $\varphi$, ta chỉ được một từ nằm trong $S$ hoặc nằm ngoài $S$, và ta không có gì để so sánh. Vì vậy ta đặt một câu hỏi cho mỗi phép gán.
 
 ::: definition def:npcr-left-set (Tập trái) {lean="none: chưa có trong Mathlib"}
-[[left-set|**Tập trái**]] $\mathrm{Left}$ của $\mathrm{SAT}$ gồm các cặp $\langle \varphi, a \rangle$ mà $\varphi$ có một phép gán thỏa mãn $b \leq a$. Ở đây $\varphi$ là một công thức có $m$ biến, và $a, b \in \{0, 1\}^m$ được so sánh như các cách viết nhị phân.
+**Tập trái** $\mathrm{Left}$ của $\mathrm{SAT}$ gồm các cặp $\langle \varphi, a \rangle$ mà $\varphi$ có một phép gán thỏa mãn $b \leq a$. Ở đây $\varphi$ là một công thức có $m$ biến, và $a, b \in \{0, 1\}^m$ được so sánh như các cách viết nhị phân.
 :::
 
 Tập $\mathrm{Left}$ thuộc $\mathrm{NP}$, vì $b$ là một chứng chỉ. Cho $\varphi$ là một công thức thỏa được, và gọi $a^*$ là phép gán thỏa mãn ngoài cùng bên trái của nó. Khi đó $\langle \varphi, a \rangle \in \mathrm{Left}$ khi và chỉ khi $a \geq a^*$. Vậy mọi câu trả lời ở bên trái $a^*$ đều là “không”, và mọi câu trả lời từ $a^*$ trở đi đều là “có”, như trong @fig:npcr-left-set. Ta muốn tìm ranh giới này.

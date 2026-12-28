@@ -1,12 +1,12 @@
 ---
 title: "Đếm các không điểm nằm ngoài đường tới hạn"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/04-anrh-density.md
-source_hash: "a7c2afb0"
+source_hash: "a0ec318b"
 translator: agent
 reviewed_by: ""
 ---
 
-Với $\frac12 \le \sigma \le 1$ và $T > 0$, gọi $N(\sigma, T)$ là số các không điểm với $\beta_\rho \ge \sigma$ và $0 < \gamma_\rho \le T$, được đếm kể cả cấp. Giả thuyết Riemann nói rằng số này bằng 0 với mọi $\sigma > \frac12$. Ta có thể chứng minh được gì? Một cận cho $N(\sigma, T)$ nhỏ hơn $T$ nhiều được gọi là một [[zero-density-estimate|**ước lượng mật độ không điểm**]].
+Với $\frac12 \le \sigma \le 1$ và $T > 0$, gọi $N(\sigma, T)$ là số các không điểm với $\beta_\rho \ge \sigma$ và $0 < \gamma_\rho \le T$, được đếm kể cả cấp. Giả thuyết Riemann nói rằng số này bằng 0 với mọi $\sigma > \frac12$. Ta có thể chứng minh được gì? Một cận cho $N(\sigma, T)$ nhỏ hơn $T$ nhiều được gọi là một **ước lượng mật độ không điểm**.
 
 ## Bổ đề Littlewood
 
@@ -89,7 +89,7 @@ Các số mũ của $T$. Từ trên xuống dưới tại $\sigma = \frac34$: Ca
 Đối với các số nguyên tố, giá trị lớn nhất của $A(\sigma)$ là điều quan trọng. Với Ingham và Huxley, giá trị đó là $\frac{12}{5}$, tại $\sigma = \frac34$. Với cận của Guth và Maynard, giá trị đó là $\frac{30}{13}$, tại $\sigma = \frac{7}{10}$.
 
 ::: definition def:anrh-density-hypothesis (Giả thuyết mật độ)
-[[density-hypothesis|**Giả thuyết mật độ**]] nói rằng: với mọi $\varepsilon > 0$, với $\frac12 \le \sigma \le 1$ và $T \ge 2$, ta có
+**Giả thuyết mật độ** nói rằng: với mọi $\varepsilon > 0$, với $\frac12 \le \sigma \le 1$ và $T \ge 2$, ta có
 $$ N(\sigma, T) = O_\varepsilon\big( T^{2(1 - \sigma) + \varepsilon} \big) . $$ {#eq:anrh-density-hypothesis}
 :::
 

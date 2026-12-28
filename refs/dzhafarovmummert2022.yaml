@@ -1,0 +1,10 @@
+key: dzhafarovmummert2022
+type: book
+authors: [Damir D. Dzhafarov, Carl Mummert]
+title: "Reverse Mathematics: Problems, Reductions, and Proofs"
+publisher: Springer
+series: Theory and Applications of Computability
+year: 2022
+doi: 10.1007/978-3-031-11367-3
+open: false
+note: A textbook on reverse mathematics that treats theorems as problems with instances and solutions, and uses the tools of computability theory.

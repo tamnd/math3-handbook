@@ -1,7 +1,7 @@
 ---
 title: "Trò chơi duy nhất"
 source: content/D14-computational-complexity/12-hardness-of-approximation/09-inap-unique-games.md
-source_hash: "68925518"
+source_hash: "f498d04a"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Trong một thể hiện của bài toán phủ nhãn, nhãn của $u$ xác đ�
 ::: definition def:inap-unique-games (Trò chơi duy nhất, giả thuyết trò chơi duy nhất) {lean="none: một giả thuyết về các phép quy dẫn không có trong thư viện này"}
 Một *trò chơi duy nhất* với $k$ nhãn là một thể hiện của bài toán phủ nhãn với $|\Sigma_U| = |\Sigma_V| = k$ trong đó mỗi hàm $\pi_e$ là một song ánh.
 
-[[unique-games-conjecture|**Giả thuyết trò chơi duy nhất**]] nói rằng: với mọi $\varepsilon > 0$ và $\delta > 0$ sao cho $\varepsilon + \delta < 1$, có một số $k$ sao cho việc phân biệt các trò chơi duy nhất $\Gamma$ có $k$ nhãn và $\mathrm{val}(\Gamma) \geq 1 - \varepsilon$ với các trò chơi có $\mathrm{val}(\Gamma) \leq \delta$ là $\mathrm{NP}$-khó.
+**Giả thuyết trò chơi duy nhất** nói rằng: với mọi $\varepsilon > 0$ và $\delta > 0$ sao cho $\varepsilon + \delta < 1$, có một số $k$ sao cho việc phân biệt các trò chơi duy nhất $\Gamma$ có $k$ nhãn và $\mathrm{val}(\Gamma) \geq 1 - \varepsilon$ với các trò chơi có $\mathrm{val}(\Gamma) \leq \delta$ là $\mathrm{NP}$-khó.
 :::
 
 Phần thứ hai của khung này là một giả thuyết, không phải một định lý. Cuốn sách này không chứng minh giả thuyết đó, và mỗi kết quả cần đến giả thuyết đều nói rõ điều này.

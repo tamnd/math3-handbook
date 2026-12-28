@@ -5,7 +5,7 @@ title: An explicit family
 An algorithm needs a graph whose neighbours it can compute. G. A. Margulis gave the first explicit family in 1973 [@margulis1973]. O. Gabber and Z. Galil gave graphs of this kind with an explicit constant [@gabbergalil1981].
 
 ::: definition def:bppr-gabber-galil (The Gabber-Galil graph) {lean="none: Mathlib has no explicit family of expanders"}
-Let $n \geq 1$. The [[gabber-galil-expander|**Gabber-Galil graph**]] $G_n$ has the $n^2$ pairs $(x, y)$ of integers modulo $n$ as vertices. The eight edges at $(x, y)$ go to
+Let $n \geq 1$. The **Gabber-Galil graph** $G_n$ has the $n^2$ pairs $(x, y)$ of integers modulo $n$ as vertices. The eight edges at $(x, y)$ go to
 $$ (x \pm 2y, \, y), \quad (x \pm (2y + 1), \, y), \quad (x, \, y \pm 2x), \quad (x, \, y \pm (2x + 1)) , $$
 all modulo $n$. Its adjacency matrix has at the place $(z, w)$ the number of the eight maps that send $z$ to $w$.
 :::

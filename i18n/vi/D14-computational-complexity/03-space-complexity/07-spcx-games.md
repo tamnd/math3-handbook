@@ -1,7 +1,7 @@
 ---
 title: "Trò chơi"
 source: content/D14-computational-complexity/03-space-complexity/07-spcx-games.md
-source_hash: "68add64d"
+source_hash: "f69c1d33"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Vậy câu hỏi ai có thể thắng trong một trò chơi như thế là PSPA
 Trong một trò chơi của trẻ em, một người chơi nói tên của một địa danh. Tên tiếp theo phải bắt đầu bằng chữ cái cuối cùng của tên trước đó: Hà Nội, Istanbul, London, Nairobi. Không tên nào được dùng hai lần. Người chơi đầu tiên không tìm được tên nào sẽ thua.
 
 ::: definition def:spcx-geography (Trò chơi địa danh tổng quát) {lean="none: Mathlib chưa có trò chơi như vậy"}
-Cho $G$ là một đồ thị có hướng hữu hạn và $s$ là một đỉnh. Một quân cờ đứng ở $s$, và $s$ là một đỉnh *đã tới*. Hai người chơi, I và II, lần lượt đi, và I đi trước. Một nước đi đưa quân cờ theo một cạnh tới một đỉnh chưa tới, và sau đó đỉnh này là một đỉnh đã tới. Người chơi không đi được sẽ thua. [[generalized-geography|**Trò chơi địa danh tổng quát**]] là tập mọi $\langle G, s \rangle$ mà I có chiến lược thắng.
+Cho $G$ là một đồ thị có hướng hữu hạn và $s$ là một đỉnh. Một quân cờ đứng ở $s$, và $s$ là một đỉnh *đã tới*. Hai người chơi, I và II, lần lượt đi, và I đi trước. Một nước đi đưa quân cờ theo một cạnh tới một đỉnh chưa tới, và sau đó đỉnh này là một đỉnh đã tới. Người chơi không đi được sẽ thua. **Trò chơi địa danh tổng quát** là tập mọi $\langle G, s \rangle$ mà I có chiến lược thắng.
 :::
 
 ::: theorem thm:spcx-geography (Trò chơi địa danh là PSPACE-đầy đủ) {lean="none: Mathlib chưa có các lớp không gian"}

@@ -1,7 +1,7 @@
 ---
 title: "Các bài toán đầy đủ"
 source: content/D14-computational-complexity/04-polynomial-hierarchy/03-phie-complete.md
-source_hash: "ea2c46cd"
+source_hash: "dae57cff"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ trong đó các khối là những danh sách biến rời nhau, mỗi biến c�
 Cho $k \geq 1$. Tập $\Sigma_k\mathrm{SAT}$ gồm các mã của những công thức đúng có dạng @eq:phie-blocks với $k$ khối. Ở đây $\varphi$ có dạng chuẩn hội nếu lượng từ cuối cùng $\mathsf{Q}$ là $\exists$, và có dạng chuẩn tuyển nếu $\mathsf{Q}$ là $\forall$. Tập $\Pi_k\mathrm{SAT}$ được định nghĩa theo cùng cách với các lượng từ bắt đầu bằng $\forall$, và với cùng quy tắc cho lượng từ cuối cùng.
 :::
 
-Đây là các [[quantified-sat-level|**bài toán thỏa được với $k$ khối lượng từ**]]. Một công thức ở dạng chuẩn tuyển là một tuyển của các *số hạng*, và một số hạng là một hội của các literal. Mã của một công thức liệt kê các khối rồi liệt kê các mệnh đề tuyển hoặc các số hạng, và một từ không phải là mã thì không thuộc tập nào trong hai tập. Vậy $\Sigma_1\mathrm{SAT}$ là $\mathrm{SAT}$ với một mã khác.
+Đây là các **bài toán thỏa được với $k$ khối lượng từ**. Một công thức ở dạng chuẩn tuyển là một tuyển của các *số hạng*, và một số hạng là một hội của các literal. Mã của một công thức liệt kê các khối rồi liệt kê các mệnh đề tuyển hoặc các số hạng, và một từ không phải là mã thì không thuộc tập nào trong hai tập. Vậy $\Sigma_1\mathrm{SAT}$ là $\mathrm{SAT}$ với một mã khác.
 
 ::: example ex:phie-exists-forall (Một công thức có hai khối)
 Lấy $\exists x \, \forall y \, (x \vee y)$. Lượng từ cuối cùng là $\forall$, và $x \vee y$ có dạng chuẩn tuyển với hai số hạng $x$ và $y$. Với $x = 1$, số hạng $x$ đúng với cả hai giá trị của $y$. Vậy công thức đúng, và mã của công thức thuộc $\Sigma_2\mathrm{SAT}$.
