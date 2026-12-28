@@ -1,0 +1,13 @@
+code: G26
+title: Hình học lồi
+slug: convex-geometry
+level: graduate
+budget: 450
+prerequisites: [N6]
+lean_lib: G26
+chapters:
+  - 01-helly
+source: content/G26-convex-geometry/volume.yaml
+source_hash: "d1d2b686"
+translator: agent
+reviewed_by: ""

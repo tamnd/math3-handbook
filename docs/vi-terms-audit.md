@@ -7364,6 +7364,7 @@ Words that need a choice:
 | convex body | vật thể lồi, as in P8. T2 and T8 say vật lồi; G26 does not use it |
 | polytope; polyhedron; V-polytope; H-polytope | đa diện lồi; tập đa diện; V-đa diện; H-đa diện |
 | face; exposed face; facet; edge; vertex | mặt; mặt lộ; mặt tối đa; cạnh; đỉnh |
+| cross-polytope | đa diện chữ thập, with the English word in brackets at the first place in a chapter. No earlier page of the series has a word for it |
 | valuation (on convex bodies) | hàm định giá trên các vật thể lồi. The word định giá alone is for fields |
 | sum of sets (Minkowski sum); dilate | tổng Minkowski; ảnh vị tự |
 | width; mean width | bề rộng; bề rộng trung bình |
