@@ -34,7 +34,7 @@ For example, $2x + y$ on the square $[0, 1]^2$ takes the values $0, 2, 1, 3$ at 
 
 ## A set whose extreme points are not closed
 
-In the plane the set $\operatorname{ext} K$ of a compact convex set is closed (Exercise @exr:cvxh-exposed shows a related fact). In $\mathbb{R}^3$ it need not be. Let $C$ be the circle $(x - 1)^2 + y^2 = 1$ in the plane $z = 0$, let $S$ be the segment from $(0, 0, -1)$ to $(0, 0, 1)$, and let $K = \operatorname{conv}(C \cup S)$. The circle passes through the origin, the midpoint of $S$. We claim
+The set $\operatorname{ext} K$ of a compact convex set need not be closed. Let $C$ be the circle $(x - 1)^2 + y^2 = 1$ in the plane $z = 0$, let $S$ be the segment from $(0, 0, -1)$ to $(0, 0, 1)$, and let $K = \operatorname{conv}(C \cup S)$. The circle passes through the origin, the midpoint of $S$. We claim
 $$\operatorname{ext} K = (C \setminus \{0\}) \cup \{(0, 0, 1), (0, 0, -1)\}.$$
 Extreme points lie in $C \cup S$. The origin and the inner points of $S$ are midpoints of segments in $S$. Now let $q = (1 + \cos\theta, \sin\theta, 0)$ with $\theta \ne \pi$, and $f = x\cos\theta + y\sin\theta$. At the point of $C$ with the angle $\varphi$ we get $f = \cos\theta + \cos(\theta - \varphi)$, so the largest value $1 + \cos\theta > 0$ is taken only at $q$, and $f = 0$ on $S$. A combination of points of $C \cup S$ with $f = 1 + \cos\theta$ uses only $q$, so $q$ is the only point of $K$ where $f$ is largest. If $q = (1 - t)y + tz$ with $y, z \in K$ and $0 < t < 1$, then $f(y) = f(z) = f(q)$, so $y = z = q$, and $q$ is extreme. The function $\pm z$ shows the same for $(0, 0, \pm 1)$. The points of $C$ tend to the origin, which is not extreme.
 

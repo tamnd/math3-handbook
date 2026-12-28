@@ -31,6 +31,20 @@ The theorem gives a point of depth at least $9/3 = 3$. No point has depth $4$. I
 The program computes depths in the plane in exact arithmetic. It turns a line about $q$, because the count changes only when the line passes a point. To search for a deep point, it tests the given points and the crossing points of lines through two of them.
 
 ```go file=examples/G26/helly/helly.go region=centerpoint
+// Centerpoint returns a candidate of largest depth and its depth. The
+// set of points of depth at least k is an intersection of closed
+// half-planes whose edges pass through two of the points, so when it is
+// not empty one of its corners is a candidate.
+func Centerpoint(pts []Vec) (Vec, int) {
+    var best Vec
+    d := -1
+    for _, q := range Candidates(pts) {
+        if e := Depth(q, pts); e > d {
+            best, d = q, e
+        }
+    }
+    return best, d
+}
 ```
 
 For the nine points its best depth is $3$, the number that we found by proof. For the square it finds depth $2$.

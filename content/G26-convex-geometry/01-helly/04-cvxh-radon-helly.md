@@ -31,6 +31,36 @@ Without the hypothesis on $n + 1$ points the partition need not be unique. The p
 The program finds the relation as in @sec:cvxh-caratheodory and splits by the signs.
 
 ```go file=examples/G26/helly/helly.go region=radon
+// Radon returns a partition of the indices of pts into pos and rest and a
+// point p in the hulls of both parts. The indices i with c_i > 0 form
+// pos, and p = sum_{c_i>0} c_i pts[i] / sum_{c_i>0} c_i. It returns
+// ok = false when the points are affinely independent.
+func Radon(pts []Vec) (pos, rest []int, p Vec, ok bool) {
+    c := AffineRelation(pts)
+    if c == nil {
+        return nil, nil, nil, false
+    }
+    s := new(big.Rat)
+    p = make(Vec, len(pts[0]))
+    for j := range p {
+        p[j] = new(big.Rat)
+    }
+    for i, ci := range c {
+        if ci.Sign() <= 0 {
+            rest = append(rest, i)
+            continue
+        }
+        pos = append(pos, i)
+        s.Add(s, ci)
+        for j := range p {
+            p[j].Add(p[j], new(big.Rat).Mul(ci, pts[i][j]))
+        }
+    }
+    for j := range p {
+        p[j].Quo(p[j], s)
+    }
+    return pos, rest, p, true
+}
 ```
 
 For the square it finds the point $(1, 1)$ again, and for the triangle with its inner point it finds $(1, 1)$ as the point that is alone.

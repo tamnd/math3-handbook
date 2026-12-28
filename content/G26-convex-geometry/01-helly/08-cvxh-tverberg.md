@@ -68,6 +68,45 @@ for every $j$, since the weights $r\lambda_i$ with $i \in I_j$ add to $1$.
 In the example $n = 2$, $r = 3$ and $N = 7$. The program tries the partitions in order and tests the corners of the common part. It finds the partition above. For the first six points alone it finds no partition into three parts.
 
 ```go file=examples/G26/helly/helly.go region=tverberg
+// Tverberg searches the partitions of pts into r nonempty parts and
+// returns the first one whose hulls have a common point, with that point.
+// Labels run as a counter in base r, the last point fastest; a labelling
+// is used only when the labels first appear in the order 0, 1, ..., r-1.
+// The hulls meet in a convex polygon whose corners are candidates.
+func Tverberg(pts []Vec, r int) ([][]int, Vec, bool) {
+    n := len(pts)
+    cand := Candidates(pts)
+    lab := make([]int, n)
+    for {
+        if parts := canonical(lab, r); parts != nil {
+            for _, q := range cand {
+                all := true
+                for _, part := range parts {
+                    s := make([]Vec, len(part))
+                    for i, j := range part {
+                        s[i] = pts[j]
+                    }
+                    if !InHull(q, s) {
+                        all = false
+                        break
+                    }
+                }
+                if all {
+                    return parts, q, true
+                }
+            }
+        }
+        i := n - 1
+        for i >= 0 && lab[i] == r-1 {
+            lab[i] = 0
+            i--
+        }
+        if i < 0 {
+            return nil, nil, false
+        }
+        lab[i]++
+    }
+}
 ```
 
 A common point $p$ of $r$ hulls has depth at least $r$. Indeed, a closed half-space $H$ with $p \in H$ meets each part, or else the open half-space outside $H$ contains that hull and $p$. For $N$ points, $r = \lceil N/(n + 1) \rceil$ satisfies $(r - 1)(n + 1) + 1 \le N$. So Tverberg's theorem gives a second proof of @thm:cvxh-centerpoint.
