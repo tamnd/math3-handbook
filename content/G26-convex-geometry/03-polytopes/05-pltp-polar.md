@@ -6,6 +6,8 @@ title: Polarity
 
 The square $[-1, 1]^2$ has the rows $\pm x_1 \le 1$ and $\pm x_2 \le 1$. A vector $y$ is in its polar if and only if $\langle v, y \rangle \le 1$ for the four corners $v = (\pm 1, \pm 1)$, that is, $|y_1| + |y_2| \le 1$. So the polar of the square is $\operatorname{conv}\{\pm e_1, \pm e_2\}$, the hull of the normals of its rows. The four edges of the square match the four corners of the polar, and the four corners match the four edges.
 
+If $P$ is a polytope with $0 \in \operatorname{int} P$, we call $P^\circ$ the **polar polytope** of $P$. The name is justified by part 1 of the next theorem.
+
 ::: theorem thm:pltp-polar (Polar of a polytope) {lean="none: Mathlib has no polar of a set in a Euclidean space"}
 Let $P \subseteq \mathbb{R}^n$ be a polytope with $0 \in \operatorname{int} P$.
 
