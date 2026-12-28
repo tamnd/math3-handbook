@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.27pt" height="196.95pt" viewBox="0 0 378.27 196.95">
 <!-- figure a15-pslq-iwasawa from figs/A15/a15-pslq-iwasawa.py, function iwasawa; fig:pslq-iwasawa -->
-<metadata id="m3-figure">{"name": "a15-pslq-iwasawa", "source": "figs/A15/a15-pslq-iwasawa.py", "function": "iwasawa", "labels": ["fig:pslq-iwasawa"], "sha256": "02be18f6b0bca2e43c45e99f29e2cb0b2a1e53bb05adbcbc6c733af7fbc9cc81", "alt": "Five rows with three small pictures each. A picture has five dots in a row, for the points 0, 1, omega, omega squared and infinity. In each row one dot is large, the first dot in the first row, the second dot in the second row, and so on. Two arcs join the other four dots in pairs. The three pictures of a row show the three ways to form the pairs."}</metadata>
+<metadata id="m3-figure">{"name": "a15-pslq-iwasawa", "source": "figs/A15/a15-pslq-iwasawa.py", "function": "iwasawa", "labels": ["fig:pslq-iwasawa"], "sha256": "57b3e662ab14b1004b3fa573541c91124340b24ca0c90a5ee57b10dcb716db99", "alt": "Five rows with three small pictures each. A picture has five dots in a row, for the points 0, 1, omega, omega squared and infinity. In each row one dot is large, the first dot in the first row, the second dot in the second row, and so on. The rows have the labels A0, A1, A omega, A omega squared and A infinity. Two arcs join the other four dots in pairs. The three pictures of a row show the three ways to form the pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
