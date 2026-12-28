@@ -6745,7 +6745,7 @@ Words that need a choice:
 | battle of Hercules and the hydra; head | trận đấu giữa Hercules và con hydra; đầu |
 | fragment of arithmetic | mảnh của số học |
 | predicative; impredicative | vị từ; phi vị từ, as in F7 |
-| ordinal analysis | phân tích số thứ tự |
+| ordinal analysis | phân tích bằng số thứ tự |
 | collapse (of ordinals) | phép thu gọn. Phép co is the Mostowski collapse of F3 |
 | base theory | lý thuyết nền |
 | bound (noun) | cận; bị chặn is the adjective |
@@ -6800,6 +6800,17 @@ Words that need a choice:
 | level (of a set, in ramified analysis); true number; to reach, reachable (Chapter 11) | tầng; số đúng; đạt tới, đạt tới được |
 | predicatively provable; autonomy; thesis | chứng minh được một cách vị từ; tính tự trị; luận đề |
 | bad sequence; to embed in, embeddable (words, trees); node | dãy xấu; nhúng vào, nhúng được vào; nút |
+| monotone operator; stage (of an element, of an inductive definition) | toán tử đơn điệu; giai đoạn |
+| ordinal notation (Chapter 12); recipe; built | ký hiệu số thứ tự, always in full; cách dựng; dựng được |
+| to collapse; controlled by an operator | thu gọn; được kiểm soát bởi một toán tử |
+| epsilon number; the next epsilon number after x | số epsilon; số epsilon kế tiếp sau x |
+| gap embeddability; theorem with gaps | tính nhúng được có khe hở; định lý có khe hở |
+| minor (of a graph); to contract an edge | minor; co cạnh |
+| universe; W-type; univalence axiom | vũ trụ; kiểu W; tiên đề đơn trị |
+| bar induction; well-founded tree | quy nạp thanh; cây bị chặn dưới tốt |
+| reduction (of one theory to another) | phép quy về |
+| position (in a game); winning strategy | vị trí; chiến lược thắng |
+| rumor; round (of a rumor) | tin đồn; vòng |
 
 Terms that the plan homes, by chapter:
 

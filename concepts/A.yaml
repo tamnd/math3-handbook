@@ -9292,3 +9292,69 @@
     vi: [các căn giải được]
   home: A15/07-fitting-subgroups/08-gfit-radical
   prerequisites: [solvable-group, characteristic-subgroup]
+- id: subdirect-product
+  term:
+    en: subdirect product of groups
+    vi: tích trực tiếp con của các nhóm
+  forms:
+    en: [subdirect product, subdirect products]
+    vi: [các tích trực tiếp con]
+  home: A15/10-onan-scott/03-onan-subdirect
+  prerequisites: [direct-product, group-homomorphism]
+- id: goursat-lemma
+  term:
+    en: Goursat's lemma
+    vi: bổ đề Goursat
+  home: A15/10-onan-scott/03-onan-subdirect
+  prerequisites: [subdirect-product, quotient-group]
+- id: full-diagonal-subgroup
+  term:
+    en: full diagonal subgroup
+    vi: nhóm con chéo đầy đủ
+  forms:
+    en: [full diagonal subgroups]
+    vi: [các nhóm con chéo đầy đủ]
+  home: A15/10-onan-scott/03-onan-subdirect
+  prerequisites: [subdirect-product, simple-group]
+- id: diagonal-type-group
+  term:
+    en: primitive group of diagonal type
+    vi: nhóm nguyên thủy kiểu đường chéo
+  forms:
+    en: [primitive groups of diagonal type]
+    vi: [các nhóm nguyên thủy kiểu đường chéo]
+  home: A15/10-onan-scott/05-onan-diagonal
+  prerequisites: [primitive-permutation-group, full-diagonal-subgroup, socle-of-group]
+- id: product-action
+  term:
+    en: product action
+    vi: tác động tích
+  forms:
+    en: [product actions]
+    vi: [các tác động tích]
+  home: A15/10-onan-scott/06-onan-product
+  prerequisites: [wreath-product, primitive-permutation-group]
+- id: twisted-wreath-product
+  term:
+    en: twisted wreath product
+    vi: tích vòng hoa xoắn
+  forms:
+    en: [twisted wreath products]
+    vi: [các tích vòng hoa xoắn]
+  home: A15/10-onan-scott/07-onan-twisted
+  prerequisites: [semidirect-product, wreath-product, regular-action]
+- id: onan-scott-theorem
+  term:
+    en: O'Nan-Scott theorem
+    vi: định lý O'Nan-Scott
+  home: A15/10-onan-scott/08-onan-theorem
+  prerequisites: [socle-of-group, almost-simple-group, diagonal-type-group, product-action, twisted-wreath-product]
+- id: quasiprimitive-group
+  term:
+    en: quasiprimitive group
+    vi: nhóm tựa nguyên thủy
+  forms:
+    en: [quasiprimitive groups]
+    vi: [các nhóm tựa nguyên thủy]
+  home: A15/10-onan-scott/09-onan-uses
+  prerequisites: [primitive-permutation-group]

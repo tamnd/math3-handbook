@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-impd-collapse.py in Vietnamese.
+'gap': 'khe hở'
+alt:
+  f13-impd-collapse: "Ba đường thẳng nằm ngang màu xám, đường này ở dưới đường kia, cho các tập hợp C của 0, C của 1 và C của Omega cộng 1, tất cả theo cùng một tỉ lệ. Các vạch ở phía trên, từ trái sang phải, là: 0, epsilon không, epsilon một, giá trị đầu tiên của hàm có chỉ số 2, số epsilon kế tiếp sau nó, Omega và Omega nhân 2. Trên mỗi đường, một thanh màu nét dày bắt đầu ở 0 và kết thúc ở một điểm trắng. Trên đường thứ nhất, nó kết thúc ở epsilon không, trên đường thứ hai ở epsilon một, và trên đường thứ ba ở số epsilon đứng ngay sau giá trị đầu tiên của hàm có chỉ số 2. Từ đó đến Omega, đường thẳng để trống, và ở đấy có chữ “khe hở”. Tại Omega, một thanh mới và ngắn hơn bắt đầu bằng một điểm tô đầy, và thêm một thanh nữa bắt đầu tại Omega nhân 2, đi đến dấu ba chấm ở đầu bên phải."

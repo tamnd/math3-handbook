@@ -1,0 +1,4 @@
+# The labels of figs/F13/f13-impd-lower.py in Vietnamese.
+'jump': 'bước nhảy'
+alt:
+  f13-impd-lower: "Hai đường thẳng nằm ngang. Trên đường trên có bốn điểm mang tên Omega với chỉ số 0, 1, 2 và 3, và phía trên chúng là cùng những số thứ tự ấy viết bằng Omega: Omega cộng 1, Omega nhân omega, Omega mũ omega, và Omega mũ Omega mũ omega. Tiếp theo là dấu ba chấm và giới hạn, tức là số epsilon đứng ngay sau Omega. Các mũi tên cong ghi “bước nhảy” dẫn từ mỗi điểm đến điểm tiếp theo. Từ mỗi điểm, một mũi tên ghi psi dẫn xuống đường dưới. Các giá trị ở đó là: số epsilon đứng ngay sau giá trị đầu tiên của hàm có chỉ số 2, giá trị của hàm này tại omega, giá trị đầu tiên của hàm có chỉ số omega, psi của Omega với chỉ số 3, rồi dấu ba chấm và giá trị của psi tại giới hạn. Các vạch màu xám trên đường dưới cho thấy epsilon không và giá trị đầu tiên của hàm có chỉ số 2 ở đầu bên trái, đứng trước tất cả các giá trị ấy, và Gamma không nằm giữa giá trị thứ ba và giá trị thứ tư."
