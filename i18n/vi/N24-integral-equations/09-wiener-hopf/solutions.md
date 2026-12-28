@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N24-integral-equations/09-wiener-hopf/solutions.md
-source_hash: "8dd6f5d8"
+source_hash: "848e2fd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Hàm $x e^{-ax}$ có biến đổi $-\frac{d}{da} \frac{i}{\omega + ia} = -\frac
 $$ W_\sigma W_\tau u(x) = \alpha\beta \, u(x) + \int_0^\infty \big( \beta f(x - y) + \alpha g(x - y) \big) u(y) \, dy + \int_0^\infty f(x - z) \int_0^\infty g(z - y) \, u(y) \, dy \, dz . $$
 Trong số hạng cuối, ta đổi thứ tự (Fubini). Hệ số của $u(y)$ là $\int_0^\infty f(x - z) \, g(z - y) \, dz$. Nếu $f = 0$ trên $(0, \infty)$, thì $f(x - z) = 0$ với $z < x$. Vì $x > 0$, tích phân trên $z > 0$ bằng tích phân trên mọi $z \in \mathbb{R}$, và tích phân này là $(f * g)(x - y)$. Ký hiệu $\sigma\tau$ bằng $\alpha\beta$ cộng với biến đổi của $\beta f + \alpha g + f * g$. Vậy vế phải là $W_{\sigma\tau} u(x)$.
 2. Đặt $v = S'u$, nên $v(z) = u(z) - 2\int_z^\infty e^{z - y} u(y) \, dy$. Khi đó
-$$ S S' u(x) = u(x) - 2\int_x^\infty e^{x-y} u(y) \, dy - 2\int_0^x e^{-(x-y)} u(y) \, dy + 4 \int_0^\infty u(y) \, e^{-x-y} \int_0^{\min(x, y)} e^{2z} \, dz \, dy . $$
+$$ \begin{aligned} S S' u(x) &= u(x) - 2\int_x^\infty e^{x-y} u(y) \, dy - 2\int_0^x e^{-(x-y)} u(y) \, dy \\ & \qquad + 4 \int_0^\infty u(y) \, e^{-x-y} \int_0^{\min(x, y)} e^{2z} \, dz \, dy . \end{aligned} $$
 Tích phân bên trong là $\frac12 \big( e^{2\min(x, y)} - 1 \big)$, và $e^{-x - y + 2\min(x, y)} = e^{-|x - y|}$. Vậy các số hạng có $e^{-|x-y|}$ triệt tiêu nhau, và
 $$ S S' u(x) = u(x) - 2e^{-x} \int_0^\infty e^{-y} \, u(y) \, dy . $$
 Đặt $Pu = 2e^{-x} \int_0^\infty e^{-y} u(y) \, dy$. Khi đó $P e^{-x} = 2e^{-x} \cdot \frac12 = e^{-x}$, nên $P^2 = P$, và ảnh của $P$ là tập các bội của $e^{-x}$. Vậy $S'S = I$, nhưng $SS' = I - P$. Quy tắc tích không đúng cho $W_t W_{1/t}$, vì $t$ không thuộc $\mathcal{W}_-$ và $\frac1t$ không thuộc $\mathcal{W}_+$.
@@ -144,7 +144,7 @@ vì $1 + \int_0^\infty \gamma \, dt = \sqrt3$. Bây giờ ta viết $J(y) = J(0)
 $$ J(x) = J(0) \int_{-\infty}^x k(s) \, ds + \int_0^\infty J'(z) \int_{-\infty}^{x - z} k(s) \, ds \, dz . $$
 Vế phải là một hằng số cộng với tích phân của $J(0) \, k(s) + \int_0^\infty J'(z) \, k(s - z) \, dz$ theo $s$ từ 0 đến $x$. Vậy hàm này là $J'(x)$ với hầu khắp $x$.
 2. Ta nhân với $J(x)$ và lấy tích phân trên $(0, X)$. Vì $k$ là hàm chẵn, số hạng cuối là $\int_0^\infty J'(y) \int_0^X k(y - x) \, J(x) \, dx \, dy$. Với $y < X$, theo phương trình Milne, tích phân bên trong là $J(y) - \int_X^\infty k(x - y) \, J(x) \, dx$. Vậy
-$$ \int_0^X J' J \, dx = J(0) \int_0^X k J \, dx + \int_0^X J' J \, dy - \int_0^X J'(y) \int_X^\infty k(x - y) J(x) \, dx \, dy + \int_X^\infty J'(y) \int_0^X k(x - y) J(x) \, dx \, dy . $$
+$$ \begin{aligned} \int_0^X J' J \, dx &= J(0) \int_0^X k J \, dx + \int_0^X J' J \, dy \\ & \qquad - \int_0^X J'(y) \int_X^\infty k(x - y) J(x) \, dx \, dy + \int_X^\infty J'(y) \int_0^X k(x - y) J(x) \, dx \, dy . \end{aligned} $$
 Trong số hạng cuối, ta đổi tên $x$ và $y$ cho nhau. Hai số hạng cuối cộng lại là $-D(X)$, và ta được khẳng định.
 3. Với $J = x + q$ và $J' = 1$, biểu thức trong ngoặc của $D(X)$ là $x - y$. Đặt $s = x - y$. Với $s < X$, các điểm $y$ có $y < X < y + s$ lấp đầy một khoảng có độ dài $s$. Vậy $D(X) \to \int_0^\infty s \cdot s \, k(s) \, ds = \frac12 \int_1^\infty \int_0^\infty s^2 e^{-sv} \, ds \, \frac{dv}{v} = \int_1^\infty \frac{dv}{v^4} = \frac13$. Ở vế kia, theo phương trình Milne tại $x = 0$, $J(0) \int_0^X kJ \, dx$ tiến tới $J(0) \int_0^\infty k(y) \, J(y) \, dy = J(0)^2$. Do đó $J(0) = \frac{1}{\sqrt3}$.
 4. Viết $J(x) = x + q + \varrho(x)$, trong đó $\varrho$ bị chặn và tiến tới 0 tại $\infty$, và $J' = 1 + \varepsilon$. Biểu thức trong ngoặc của $D(X)$ là
