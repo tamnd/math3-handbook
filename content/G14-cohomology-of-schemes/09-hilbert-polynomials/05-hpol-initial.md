@@ -13,7 +13,7 @@ Let $x^{\alpha_1} > x^{\beta_1}, \dots, x^{\alpha_N} > x^{\beta_N}$ be finitely 
 :::
 
 ::: proof
-Put $v_j = \alpha_j - \beta_j$, and let $C \subset \mathbb{R}^{n+1}$ be the convex hull of $v_1, \dots, v_N$. Suppose that $0 \in C$. Then $\sum_{j \in J} c_jv_j = 0$ for a nonempty set $J$ and real numbers $c_j > 0$. This linear system has rational coefficients, so its rational solutions are dense in its real solutions. Hence there is a solution with positive rational numbers, and after multiplication with positive integers $c_j$. But then
+For $N = 0$ take $\omega = 0$. Let $N \geq 1$. Put $v_j = \alpha_j - \beta_j$, and let $C \subset \mathbb{R}^{n+1}$ be the convex hull of $v_1, \dots, v_N$. Suppose that $0 \in C$. Then $\sum_{j \in J} c_jv_j = 0$ for a nonempty set $J$ and real numbers $c_j > 0$. This linear system has rational coefficients, so its rational solutions are dense in its real solutions. Hence there is a solution with positive rational numbers, and after multiplication with positive integers $c_j$. But then
 $$ \prod_{j \in J} (x^{\alpha_j})^{c_j} = \prod_{j \in J} (x^{\beta_j})^{c_j} , $$
 while the order gives $>$. So $0 \notin C$.
 
@@ -47,7 +47,7 @@ With $u = c$ this is claim 3.
 
 *Flatness.* Let $R_m$ be the part of degree $m$ of $S[u]/\tilde I$. The functions on the open set $x_i \neq 0$ of $\mathcal{X}$ are the direct limit of the free modules $R_m$ with the multiplications by $x_i$ as maps. So they are flat over $k[u]$.
 
-Now all fibres have the same Hilbert polynomial, and $H_I(m)$ is the number of standard monomials of degree $m$.
+Now all fibres have the same Hilbert polynomial, and $H_I(m) = \dim_k(S/I)_m$ is the number of standard monomials of degree $m$.
 :::
 
 The passage from $X$ to $X_0$ is a **Gröbner degeneration**. It replaces $X$ by a scheme that is a union of coordinate subspaces, perhaps with nilpotent functions. Dimension, degree and all numbers $\chi(\mathcal{O}_X(m))$ remain the same, so $p_a(X_0) = p_a(X)$. Other properties are lost. $X_0$ can have many components, and the groups $H^i$ of the limit can be larger.

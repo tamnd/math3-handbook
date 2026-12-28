@@ -60,6 +60,8 @@ The field $k$ may be finite: the proof uses one coordinate for each $Z$ and no g
 The polynomial $P$ of the theorem is the **Hilbert polynomial of a coherent sheaf** $\mathcal{F}$ with respect to $\mathcal{L}$. We write $P_{\mathcal{F}}$, and $P_X$ for $\mathcal{F} = \mathcal{O}_X$. For $\mathcal{F} \neq 0$ the integer $e$ is the *degree* of $\mathcal{F}$. For a nonempty closed subscheme $X \subseteq \mathbb{P}^n_k$ with $\mathcal{L} = \mathcal{O}_X(1)$ it is the degree $\deg X$.
 :::
 
+For an invertible sheaf on a curve the number $e$ is not the degree of Chapter 6. That degree is in the constant term of the polynomial.
+
 So $P_X$ contains three numbers: the dimension of $X$ as its degree, $\deg X$ in the leading coefficient, and $P_X(0) = \chi(\mathcal{O}_X)$. For $X \neq \emptyset$ the last one gives the [[arithmetic-genus]] $p_a(X) = (-1)^{\dim X}(P_X(0) - 1)$. An extension of the field $k$ does not change $P_X$, by part 2 of @prop:sfin-euler.
 
 ::: example ex:hpol-list (Points and curves)

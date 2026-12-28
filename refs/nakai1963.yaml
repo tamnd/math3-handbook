@@ -1,11 +1,12 @@
 key: nakai1963
 type: article
 authors: [Yoshikazu Nakai]
-title: A Criterion of an Ample Sheaf on a Projective Scheme
+title: 'A criterion of an ample sheaf on a projective scheme'
 journal: American Journal of Mathematics
-volume: 85
-number: 1
+volume: "85"
+number: "1"
 year: 1963
+pages: "14"
 doi: 10.2307/2373180
 open: false
-note: The paper behind the name of Nakai in the criterion for ample line bundles.
+note: 'The page is the first page.'

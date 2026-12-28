@@ -48,7 +48,7 @@ So the module $M_m$ is free: by Nakayama's lemma $P(m)$ elements generate it, an
 Let $m_0$ be such that $M_m$ is free for $m \geq m_0$. On the affine piece $U_i$ where $x_i \neq 0$ each section of $\mathcal{F}$ has the form $s/x_i^m$ with $s \in M_m$ and $m$ as large as we like. The section $s/x_i^m$ is $0$ if and only if a power of $x_i$ kills $s$ (@lem:qcoh-extend for $\mathcal{O}(1)$ and $x_i$). So $\Gamma(U_i, \mathcal{F})$ is the direct limit of the $M_m$, $m \geq m_0$, with the multiplications by $x_i$ as maps. A direct limit of flat modules is flat. So $\mathcal{F}$ is flat over $A$.
 :::
 
-The proof uses that $T$ is integral only for the free module $M_m$. If $T$ is reduced, then one also gets a free module from equal ranks at all points (@thm:qcoh-constant-rank). For a base with nilpotent functions the criterion is false: over $\operatorname{Spec} k[\varepsilon]/(\varepsilon^2)$ there is only one fibre and so only one polynomial (@exr:hpol-nonreduced).
+The proof uses that $T$ is integral only for the free module $M_m$. If $T$ is only reduced, the same proof works. We take one $m$ that is large enough for the closed point of $\operatorname{Spec} A$ and for the finitely many minimal primes of $A$. Then the kernel $N$ is $0$ at each minimal prime, and so $N = 0$, because the reduced ring $A$ is contained in the product of its localizations at these primes. For a base with nilpotent functions the criterion is false: over $\operatorname{Spec} k[\varepsilon]/(\varepsilon^2)$ there is only one fibre and so only one polynomial (@exr:hpol-nonreduced).
 
 ## How to find a limit
 

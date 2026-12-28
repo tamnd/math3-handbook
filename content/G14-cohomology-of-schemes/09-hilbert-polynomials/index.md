@@ -29,7 +29,7 @@ After this chapter you can:
 
 From A7 you need associated primes (@prop:pdec-ass-finite), the Hilbert polynomial of a graded module (@thm:hsam-hilbert), dimension after division by one element (@prop:hsam-hypersurface), flat modules over a local ring (@thm:flt-local-free) and Gröbner bases (@prop:grob-exists, @prop:grob-macaulay). Section 9.4 proves the statement @thm:flt-hilbert-polynomial. The definition for projective varieties in G7 is @def:bzt-hilbert-polynomial.
 
-From G13 you need the dimension of schemes over a field (@prop:mph-dimension), extension of sections (@lem:qcoh-extend), sheaves of constant rank (@thm:qcoh-constant-rank), ample line bundles (@thm:lbd-ample), smooth points (@prop:smo-fields, @thm:smo-regular) and flat limits (@thm:flm-limit). Two examples there are close to ours (@ex:flm-cubic, @ex:flm-lines).
+From G13 you need the dimension of schemes over a field (@prop:mph-dimension), extension of sections (@lem:qcoh-extend), ample line bundles (@thm:lbd-ample, @prop:prj-quasi-proper), smooth points (@prop:smo-fields, @thm:smo-regular) and flat limits (@thm:flm-limit). Two examples there are close to ours (@ex:flm-cubic, @ex:flm-lines).
 
 From Chapters 1 to 3 you need direct images (@cor:shfc-leray, @prop:cech-projection), base change and products (@thm:cech-flat-base-change, @thm:cech-kunneth) and the numbers of $\mathcal{O}(m)$ (@eq:cpsp-euler, @cor:cpsp-numbers, @thm:cpsp-projective-bundle).
 

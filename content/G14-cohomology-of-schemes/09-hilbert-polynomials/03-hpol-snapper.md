@@ -33,7 +33,7 @@ The left terms are isomorphic. So for $f(m) = \chi(Z, \mathcal{L}^m|_Z)$ we get
 $$ f(m + e_j) - f(m) = \chi(\mathcal{O}_Z/\mathcal{I} \otimes \mathcal{L}^{m + e_j}) - \chi(\mathcal{O}_Z/\mathcal{J} \otimes \mathcal{L}^m) . $$ {#eq:hpol-two-ideals}
 The closed subschemes of $\mathcal{I}$ and $\mathcal{J}$ are not all of $Z$, so their dimension is at most $d - 1$. By $E(d - 1)$ the right side is a polynomial of degree at most $d - 1$. This holds for every $j$. By @lem:hpol-numerical $f$ is a numerical polynomial of degree at most $d$. So $\mathcal{O}_Z$ is in $\mathcal{C}$, and $E(d)$ follows.
 
-*End.* The annihilator of $\mathcal{F}$ defines a closed subscheme $j : Y \to X$ with the points of $\operatorname{Supp}\mathcal{F}$, and $\mathcal{F} = j_\ast j^\ast\mathcal{F}$. We apply $E(\dim Y)$ to $j^\ast\mathcal{F}$ and the $j^\ast\mathcal{L}_i$, with @prop:cech-projection as before.
+*End.* For $\mathcal{F} = 0$ the polynomial is $0$. Let $\mathcal{F} \neq 0$. The annihilator of $\mathcal{F}$ defines a closed subscheme $j : Y \to X$ with the points of $\operatorname{Supp}\mathcal{F}$, and $\mathcal{F} = j_\ast j^\ast\mathcal{F}$. We apply $E(\dim Y)$ to $j^\ast\mathcal{F}$ and the $j^\ast\mathcal{L}_i$, with @prop:cech-projection as before.
 :::
 
 For $r = 1$ and $\mathcal{L}$ very ample this is @thm:hpol-polynomial again, but there the degree is exact. In general it can be smaller: for $\mathcal{L} = \mathcal{O}_X$ the polynomial is constant.
@@ -60,7 +60,7 @@ $$ (\mathcal{L}_1 \cdots \mathcal{L}_{n-1} \cdot \mathcal{O}_X(D)) = (\mathcal{L
 where the right side is a number on $D$.
 
 5. For an invertible sheaf $\mathcal{L}$ on $X$ the coefficient of $z^n$ in the polynomial $\chi(\mathcal{F} \otimes \mathcal{L}^z)$ is $(\mathcal{L}^n \cdot \mathcal{F})/n!$. If $\mathcal{L}$ is very ample and $n = \dim\operatorname{Supp}\mathcal{F}$, then $(\mathcal{L}^n \cdot \mathcal{F})$ is the degree of $\mathcal{F}$, and it is positive.
-6. If $X$ has pure dimension $1$, then $(\mathcal{L}) = \deg\mathcal{L}$. On a surface in the sense of Chapter 7 the number $(\mathcal{L}\mathcal{M})$ is the intersection number $\mathcal{L} \cdot \mathcal{M}$ of @def:rrsf-intersection.
+6. If $X$ is a curve in the sense of Chapter 6 (nonempty and projective, with all irreducible components of dimension $1$), then $(\mathcal{L}) = \deg\mathcal{L}$. On a surface in the sense of Chapter 7 the number $(\mathcal{L}\mathcal{M})$ is the intersection number $\mathcal{L} \cdot \mathcal{M}$ of @def:rrsf-intersection.
 :::
 
 ::: proof
@@ -96,7 +96,7 @@ The coefficient of $m^2$ is $\frac{1}{2}(l + l')$. Hence $(\mathcal{O}(1)^2) = l
 
 ## A numerical test for ampleness
 
-If $\mathcal{L}$ is ample on $X$, then $(\mathcal{L}^d \cdot Z) > 0$ for each integral closed subscheme $Z$ of dimension $d \geq 1$ (@exr:hpol-ample). The converse also holds.
+If $\mathcal{L}$ is ample on $X$, then $(\mathcal{L}^d \cdot Z) > 0$ for each integral closed subscheme $Z$ of dimension $d \geq 1$ (@exr:hpol-ample). The exercise has $X$ projective, and this is no restriction: a proper scheme over a field with an ample invertible sheaf is projective (@thm:lbd-ample, @prop:prj-quasi-proper). The converse also holds.
 
 ::: theorem thm:hpol-nakai (Nakai's criterion) {lean="none: Mathlib has no ample sheaves"}
 Let $X$ be a proper scheme over an algebraically closed field, and $\mathcal{L}$ an invertible sheaf on $X$. Then $\mathcal{L}$ is ample if and only if $(\mathcal{L}^{\dim Z} \cdot Z) > 0$ for each integral closed subscheme $Z \subseteq X$ of positive dimension.

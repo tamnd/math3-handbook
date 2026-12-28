@@ -80,7 +80,7 @@ By the Künneth formula (@thm:cech-kunneth) $\chi(\mathcal{L}) = (a + 1)(b + 1)(
 ::: solution exr:hpol-double
 Let $L = V_+(x, y)$, and let $\mathcal{N}$ be the ideal sheaf of $L$ in $X_e$. As in @ex:sfin-double-line it is an $\mathcal{O}_L$-module with the generators $x, y$ and the one relation $z^ex = w^ey$:
 $$ 0 \to \mathcal{O}_L(-1 - e) \xrightarrow{(z^e, -w^e)} \mathcal{O}_L(-1)^2 \to \mathcal{N} \to 0 . $$
-So $\chi(\mathcal{N}(m)) = 2m - (m - e) = m + e$, and $P_{X_e}(m) = (m + 1) + (m + e) = 2m + 1 + e$. Hence $p_a(X_e) = -e$. There is no lower bound for $p_a$, not even for schemes of degree $2$ without embedded points whose reduced subscheme is a line.
+The forms $z^e$ and $w^e$ have no common zero on $L$, so $\mathcal{N}$ is an invertible sheaf on $L$. It is the kernel of $\mathcal{O}_{X_e} \to \mathcal{O}_L$, so $X_e$ has no embedded points. We get $\chi(\mathcal{N}(m)) = 2m - (m - e) = m + e$, and $P_{X_e}(m) = (m + 1) + (m + e) = 2m + 1 + e$. Hence $p_a(X_e) = -e$. There is no lower bound for $p_a$, not even for schemes of degree $2$ without embedded points whose reduced subscheme is a line.
 :::
 
 ::: solution exr:hpol-lines
@@ -133,11 +133,11 @@ Only the last ideal has a first $m$ that is larger than the Gotzmann number minu
 :::
 
 ::: solution exr:hpol-surface
-Suppose $P_X = m^2 + 1$. A larger field changes nothing, so let $k$ be infinite. Let $H$ be a hyperplane that avoids the associated points of $X$, and $Y = X \cap H$. By @eq:hpol-cut
+Suppose $P_X = m^2 + 1$. A larger field changes nothing, so let $k$ be infinite. Let $H$ be a hyperplane that avoids the associated points of $X$, and $Y = X \cap H$. As in @eq:hpol-cut we get
 $$ P_Y(m) = (m^2 + 1) - ((m - 1)^2 + 1) = 2m - 1 . $$
 Let $h$ be a linear form that avoids the associated points of $Y$. Then $\Gamma = Y \cap V_+(h)$ has the polynomial $2$, so it has length $2$. The ideal $I_Y$ is saturated, so $h$ is a nonzerodivisor on $S/I_Y$. The ring $S/(I_Y + hS)$ maps onto $S/I_\Gamma$. Hence
 $$ H_Y(m) - H_Y(m - 1) \geq H_\Gamma(m) . $$
-Here $H_\Gamma(0) = 1$. If $H_\Gamma(1) = 1$, then $n$ independent linear forms vanish on $\Gamma$, and $\Gamma$ is contained in one reduced point. This contradicts the length $2$. So $H_\Gamma(m) \geq 2$ for $m \geq 1$, since $H_\Gamma$ does not decrease. Adding up we get $H_Y(m) \geq 2m + 1$. For large $m$ this contradicts $H_Y(m) = 2m - 1$.
+Here $H_\Gamma(0) = 1$. If $H_\Gamma(1) = 1$, then $n$ independent linear forms vanish on $\Gamma$, and $\Gamma$ is contained in one reduced point. This contradicts the length $2$. So $H_\Gamma(1) \geq 2$. The field is infinite, so some linear form avoids the points of $\Gamma$. It is a nonzerodivisor on $S/I_\Gamma$, so $H_\Gamma(m) \leq H_\Gamma(m + 1)$. Hence $H_\Gamma(m) \geq 2$ for $m \geq 1$. Adding up we get $H_Y(m) \geq 2m + 1$. For large $m$ this contradicts $H_Y(m) = 2m - 1$.
 :::
 
 ::: solution exr:hpol-nonreduced
@@ -171,7 +171,7 @@ Let $\Gamma = X \cap H$.
 $$ p_a(X) \leq 1 - d + \sum_{l \geq 0}\max(d - 2l - 1, 0) . $$
 For $d = 2e$ the sum is $(2e - 1) + (2e - 3) + \dots + 1 = e^2$, and the bound is $e^2 - 2e + 1 = (e - 1)^2$. For $d = 2e + 1$ the sum is $2e + (2e - 2) + \dots + 2 = e(e + 1)$, and the bound is $e(e + 1) - 2e = e(e - 1)$.
 
-*Equality.* By @exr:hpol-type-ab a curve of type $(e, e)$ has $p_a = (e - 1)^2$, and one of type $(e, e + 1)$ has $p_a = (e - 1)e$.
+*Equality.* By @exr:hpol-type-ab a curve of type $(e, e)$ has $p_a = (e - 1)^2$, and one of type $(e, e + 1)$ has $p_a = (e - 1)e$. Integral curves of each type $(a, b)$ with $a, b \geq 1$ exist. In affine coordinates $u, v$ of the two factors take the closure of $u + (u^a - 1)v^b = 0$. This polynomial is irreducible by Eisenstein's criterion for the prime $u$ of $k[u]$, and it has the degree $a$ in $u$ and $b$ in $v$.
 
 In characteristic $0$ a plane $H$ as in the hypothesis exists for every integral curve that lies in no plane. This needs an argument about general planes that we do not give. Petrakiev [@petrakiev2008, Section 2.1] states the bound in all $\mathbb{P}^n$ and sketches the proof.
 :::

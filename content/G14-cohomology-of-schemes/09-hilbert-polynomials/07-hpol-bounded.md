@@ -4,7 +4,7 @@ title: One bound for all subschemes
 
 ## The bound
 
-Gotzmann's number is the best bound for the regularity of all subschemes with one polynomial. A larger bound of this kind has a short proof, and for many purposes any bound is enough. The proof of Mumford [@mumford1966] is an induction over hyperplane sections. For a polynomial $P \in \mathbb{Q}[z]$ we define integers $m_0(n, P)$ by
+Let $P \neq 0$ be the Hilbert polynomial of a closed subscheme $X \neq \mathbb{P}^n$ of $\mathbb{P}^n$. Then Gotzmann's number is the best bound for the regularity of all subschemes of $\mathbb{P}^n$ with this polynomial. It is the maximum of the regularity of the saturated monomial ideals with the polynomial $P$ [@haimansturmfels2004, Section 4]. A larger bound of this kind has a short proof, and for many purposes any bound is enough. The proof of Mumford [@mumford1966] is an induction over hyperplane sections. For a polynomial $P \in \mathbb{Q}[z]$ we define integers $m_0(n, P)$ by
 $$ m_0(0, P) = 0 , \qquad m_0(n, P) = m_1 + \max(P(m_1 - 1), 0) , \quad m_1 = m_0(n - 1, \ P(z) - P(z - 1)) . $$ {#eq:hpol-recursion}
 If a value of $P$ in this recursion is not an integer, we round it up.
 
@@ -17,9 +17,9 @@ The plan has four steps. We cut $X$ with a general hyperplane $H$ and know a bou
 
 Let $n = 0$. Then $\mathcal{I}_X$ is a sheaf on one point, and it is $0$-regular. Let $n \geq 1$. By flat base change (@thm:cech-flat-base-change) the numbers $h^i(\mathcal{I}_X(m))$ and the polynomial do not change if we replace $k$ by $k(u)$. So we may assume that $k$ is infinite. Write $\mathcal{I} = \mathcal{I}_X$.
 
-*The hyperplane.* The scheme $X$ has finitely many associated points (@prop:pdec-ass-finite). For each of them the linear forms that vanish there are a proper subspace of $S_1$. An infinite field gives a linear form $h$ outside these finitely many subspaces. Then $h : \mathcal{O}_X(-1) \to \mathcal{O}_X$ is injective. Let $H = V_+(h) \cong \mathbb{P}^{n-1}_k$, and let $\mathcal{J} \subseteq \mathcal{O}_H$ be the ideal sheaf of $X \cap H$. The three maps $h$ on $\mathcal{I}$, $\mathcal{O}_{\mathbb{P}^n}$ and $\mathcal{O}_X$ are injective, so their cokernels form an exact sequence, and the cokernel for $\mathcal{I}$ is $\mathcal{J}$. We twist with $\mathcal{O}(m)$:
+*The hyperplane.* The scheme $X$ has finitely many associated points (@prop:pdec-ass-finite). For each of them the linear forms that vanish there are a proper subspace of $S_1$. An infinite field gives a linear form $h \neq 0$ outside these finitely many subspaces. Then $h : \mathcal{O}_X(-1) \to \mathcal{O}_X$ is injective. Let $H = V_+(h) \cong \mathbb{P}^{n-1}_k$, and let $\mathcal{J} \subseteq \mathcal{O}_H$ be the ideal sheaf of $X \cap H$. The three maps $h$ on $\mathcal{I}$, $\mathcal{O}_{\mathbb{P}^n}$ and $\mathcal{O}_X$ are injective, so their cokernels form an exact sequence, and the cokernel for $\mathcal{I}$ is $\mathcal{J}$. We twist with $\mathcal{O}(m)$:
 $$ 0 \to \mathcal{I}(m - 1) \xrightarrow{h} \mathcal{I}(m) \to \mathcal{J}(m) \to 0 . $$ {#eq:hpol-restriction}
-By @eq:hpol-cut the polynomial of $X \cap H$ is $P(z) - P(z - 1)$. By induction $\mathcal{J}$ is $m_1$-regular. So $H^i(\mathcal{J}(m)) = 0$ for $i \geq 1$ and $m \geq m_1 - i$ (@thm:sfin-mumford).
+As in @eq:hpol-cut the polynomial of $X \cap H$ is $P(z) - P(z - 1)$, since $h$ is injective on $\mathcal{O}_X(-1)$. By induction $\mathcal{J}$ is $m_1$-regular. So $H^i(\mathcal{J}(m)) = 0$ for $i \geq 1$ and $m \geq m_1 - i$ (@thm:sfin-mumford).
 
 *The groups with $i \geq 2$.* Let $m \geq m_1 - i$. In
 $$ H^{i-1}(\mathcal{J}(m + 1)) \to H^i(\mathcal{I}(m)) \to H^i(\mathcal{I}(m + 1)) $$
