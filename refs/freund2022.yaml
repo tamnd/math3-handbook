@@ -1,0 +1,9 @@
+key: freund2022
+type: preprint
+authors: [Anton Freund]
+title: "Impredicativity and Trees with Gap Condition: A Second Course on Ordinal Analysis"
+year: 2022
+arxiv: "2204.09321"
+url: https://arxiv.org/abs/2204.09321
+open: true
+note: Lecture notes. They prove with operator controlled derivations that comprehension for Π¹₁ formulas without parameters does not prove the well-ordering of the ordinal of Bachmann and Howard, and apply this to trees with the condition on gaps. The second version is of 10 August 2022.

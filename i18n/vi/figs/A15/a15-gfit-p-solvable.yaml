@@ -1,0 +1,3 @@
+# The figure a15-gfit-p-solvable has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-gfit-p-solvable: 'Hai chuỗi, mỗi chuỗi bốn điểm, đi từ 1 ở dưới cùng đến G ở trên cùng. Bên trái, p = 2: các điểm ở giữa là 2''-nhóm con chuẩn tắc lớn nhất và nhóm O_{2'',2}(G), các bước là 3, 8, 3 tính từ dưới lên. Bên phải, p = 3: các điểm ở giữa là O_{3''}(G) và O_{3'',3}(G), các bước là 4, 9, 2. Bước giữa của mỗi chuỗi là một đường đậm.'

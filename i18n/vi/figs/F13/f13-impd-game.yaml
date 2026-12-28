@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-impd-game.py in Vietnamese.
+'say': '\footnotesize\strut nói'
+'start': '\footnotesize\strut bắt đầu'
+'pass': '\footnotesize\strut bỏ lượt'
+'stage': 'giai đoạn'
+'none': 'không có'
+alt:
+  f13-impd-game: "Ở phía dưới bên trái, các vị trí 0, 1, 2, 3, 4 và dấu ba chấm nằm thành một hàng, với một mũi tên từ mỗi số đến số đứng trước nó. Vị trí “nói” nằm ở phía trên, về bên phải, với một mũi tên xuống mỗi số và xuống dấu ba chấm. Vị trí “bắt đầu” nằm bên phải vị trí “nói”, với một mũi tên đến “nói”. Ở ngoài cùng bên phải, vị trí “bỏ lượt” đứng một mình, với một mũi tên quay về chính nó. Dưới một đường kẻ ở phía dưới là các giai đoạn: 0, 1, 2, 3, 4 ở dưới các số, omega ở dưới “nói”, omega cộng 1 ở dưới “bắt đầu”, và chữ “không có” ở dưới “bỏ lượt”."

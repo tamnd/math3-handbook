@@ -1,7 +1,7 @@
 ---
 title: "Đếm sau một phép đẩy"
 source: content/G9-differential-topology/02-transversality/09-trnv-computing.md
-source_hash: "06f20686"
+source_hash: "d0567dfa"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Với các khoảng $s$ và $t$, một chương trình có thể tính hai kho�
 
 1. Lấy ma trận các điểm giữa của khoảng bao của $DF(B)$, và tính một ma trận nghịch đảo gần đúng $Y$ của nó bằng số dấu phẩy động. Mọi ma trận khả nghịch $Y$ đều được phép.
 2. Tính một hộp chứa
-$$ K(B) = c - Y F(c) + \bigl( I - Y \, DF(B) \bigr) (B - c) . $$ {#eq:trnv-krawczyk}
+$$ K(B) = c - Y F(c) + \bigl( I - Y \, DF(B) \bigr) (B - c) . $$
 
 Đầu ra: "đúng một không điểm, và nó hoành" nếu $K(B)$ nằm ở phần trong của $B$. "Không có không điểm" nếu $K(B)$ và $B$ không có điểm chung. Trong các trường hợp còn lại, "chưa quyết định".
 :::

@@ -1,0 +1,13 @@
+key: buchholz2016
+type: chapter
+authors: [Wilfried Buchholz]
+title: A Survey on Ordinal Notations Around the Bachmann-Howard Ordinal
+booktitle: Advances in Proof Theory
+series: Progress in Computer Science and Applied Logic
+volume: 28
+publisher: Springer
+year: 2016
+pages: 1-29
+doi: 10.1007/978-3-319-29198-7_1
+open: false
+note: A survey of the notation systems for the ordinals up to the one of Bachmann and Howard.

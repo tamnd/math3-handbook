@@ -5909,6 +5909,7 @@ Words that need a choice:
 | oblique derivative problem; operator of Schwarz; Hardy projection | bài toán đạo hàm theo phương xiên; toán tử Schwarz; phép chiếu Hardy |
 | flux; gray atmosphere; half-line; winding number | thông lượng; khí quyển xám; nửa đường thẳng; số vòng quấn |
 | inverse up to compact operators; null vector; Weyl spectrum | nghịch đảo modulo các toán tử compact; vectơ của hạt nhân; phổ Weyl |
+| plain sum; 5h rule; translation of an expansion; low numerical rank | tổng thường; quy tắc 5h; phép dời tâm; hạng thấp về mặt số trị |
 
 Terms that the plan homes, by chapter:
 
@@ -6744,7 +6745,7 @@ Words that need a choice:
 | battle of Hercules and the hydra; head | trận đấu giữa Hercules và con hydra; đầu |
 | fragment of arithmetic | mảnh của số học |
 | predicative; impredicative | vị từ; phi vị từ, as in F7 |
-| ordinal analysis | phân tích số thứ tự |
+| ordinal analysis | phân tích bằng số thứ tự |
 | collapse (of ordinals) | phép thu gọn. Phép co is the Mostowski collapse of F3 |
 | base theory | lý thuyết nền |
 | bound (noun) | cận; bị chặn is the adjective |
@@ -6796,6 +6797,20 @@ Words that need a choice:
 | equivalent over RCA₀ | tương đương trên RCA₀ |
 | arithmetical transfinite recursion | đệ quy siêu hạn số học |
 | divisible part of a group | phần chia được của một nhóm |
+| level (of a set, in ramified analysis); true number; to reach, reachable (Chapter 11) | tầng; số đúng; đạt tới, đạt tới được |
+| predicatively provable; autonomy; thesis | chứng minh được một cách vị từ; tính tự trị; luận đề |
+| bad sequence; to embed in, embeddable (words, trees); node | dãy xấu; nhúng vào, nhúng được vào; nút |
+| monotone operator; stage (of an element, of an inductive definition) | toán tử đơn điệu; giai đoạn |
+| ordinal notation (Chapter 12); recipe; built | ký hiệu số thứ tự, always in full; cách dựng; dựng được |
+| to collapse; controlled by an operator | thu gọn; được kiểm soát bởi một toán tử |
+| epsilon number; the next epsilon number after x | số epsilon; số epsilon kế tiếp sau x |
+| gap embeddability; theorem with gaps | tính nhúng được có khe hở; định lý có khe hở |
+| minor (of a graph); to contract an edge | minor; co cạnh |
+| universe; W-type; univalence axiom | vũ trụ; kiểu W; tiên đề đơn trị |
+| bar induction; well-founded tree | quy nạp thanh; cây bị chặn dưới tốt |
+| reduction (of one theory to another) | phép quy về |
+| position (in a game); winning strategy | vị trí; chiến lược thắng |
+| rumor; round (of a rumor) | tin đồn; vòng |
 
 Terms that the plan homes, by chapter:
 
@@ -7057,6 +7072,13 @@ Words that need a choice:
 | thickening (closed subscheme with a nilpotent ideal) | phép làm dày |
 | layer of a filtration of a sheaf | tầng |
 | nine lemma (three by three diagram) | bổ đề chín |
+| leading vector (of a row); second difference; punctured spectrum | vectơ hệ số đầu; sai phân cấp hai; phổ thủng |
+| gap (a section that no form gives); skew lines; punctured cone; evaluation map | khoảng hở; đường thẳng chéo nhau; nón thủng; ánh xạ lấy giá trị |
+| Taylor resolution | giải thức Taylor |
+| triangulated space; triangulation | không gian được tam giác phân; phép tam giác phân |
+| linkage; C is linked to D by X | sự liên kết; C liên kết với D qua X |
+| commutator | giao hoán tử |
+| local duality | đối ngẫu địa phương |
 
 Terms that the plan homes, by chapter. The short words đường cong siêu eliptic, đường cong chính tắc and số tự giao are forms of concepts of G6 and G7, so three terms below are longer. The text may write the short word after the first use.
 

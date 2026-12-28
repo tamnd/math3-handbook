@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-sdua-repartition.py in Vietnamese.
+alt:
+  g14-sdua-repartition: "Một đường cong C với ba điểm được đánh dấu P_1, P_2, P_3. Tại mỗi điểm, một đường thẳng đứng nét đứt là đường tiệm cận của một đồ thị có một cực điểm. Tại P_1, cả hai nhánh đều đi lên. Tại P_2 và P_3, nhánh bên phải đi lên và nhánh bên trái đi xuống. Ở phía trên có ghi các phần chính t_1^{-2} + 3t_1^{-1}, 2t_2^{-1} và t_3^{-3}. Dưới đường cong là dãy K, tổng của các K/O_{C, P}, H^1(C, O_C), 0 với các mũi tên đi từ trái sang phải."
