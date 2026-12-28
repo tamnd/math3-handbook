@@ -86,7 +86,7 @@ Let $X$ be smooth over $k$.
 2. For a field extension $K/k$ we have $H^n_{\mathrm{dR}}(X_K/K) \cong K \otimes_k H^n_{\mathrm{dR}}(X/k)$.
 3. There is a bilinear product $H^a_{\mathrm{dR}}(X/k) \times H^b_{\mathrm{dR}}(X/k) \to H^{a+b}_{\mathrm{dR}}(X/k)$. It is associative with the unit $1$, it satisfies $\beta\alpha = (-1)^{ab}\alpha\beta$, and $f^\ast$ respects it.
 4. If $X = U \cup V$ with open sets $U$, $V$, there is a long exact Mayer-Vietoris sequence
-$$ \cdots \to H^n_{\mathrm{dR}}(X/k) \to H^n_{\mathrm{dR}}(U/k) \oplus H^n_{\mathrm{dR}}(V/k) \to H^n_{\mathrm{dR}}(U \cap V/k) \to H^{n+1}_{\mathrm{dR}}(X/k) \to \cdots . $$
+   $$ \cdots \to H^n_{\mathrm{dR}}(X/k) \to H^n_{\mathrm{dR}}(U/k) \oplus H^n_{\mathrm{dR}}(V/k) \to H^n_{\mathrm{dR}}(U \cap V/k) \to H^{n+1}_{\mathrm{dR}}(X/k) \to \cdots . $$
 :::
 
 The product comes from the cup product of cochains of Section 2.8 and the wedge product of forms. For $c \in \check{C}^q_{\mathrm{full}}(\mathfrak{U}, \Omega^p_X)$ and $c' \in \check{C}^{q'}_{\mathrm{full}}(\mathfrak{U}, \Omega^{p'}_X)$ let

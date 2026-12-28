@@ -92,6 +92,29 @@ The first rule shows that all $Q(x)y\,\omega$ are exact. In the second rule the 
 The dimension is $4 = 2g$ for the genus $g = 2$. The program of this chapter does this *reduction of poles* for every curve $y^r = f(x)$ (@exr:adrc-pole-order).
 
 ```go file=examples/G14/derham/derham.go region=reduce
+// Reduce writes the class of x^n dx/y^j on y^r = f(x) in the basis x^i dx/y^j with 0 <= i < deg f - 1.
+// The entry f[i] is the coefficient of x^i, f has no multiple root, and 0 < j < r.
+func Reduce(f []int64, r, j, n int) []*big.Rat {
+    e := len(f) - 1
+    v := make([]*big.Rat, max(n+1, e-1))
+    for i := range v {
+        v[i] = new(big.Rat)
+    }
+    v[n].SetInt64(1)
+    for ; n >= e-1; n-- { // subtract c d(x^m y^(r-j)), so that the term x^n goes away
+        m := n - e + 1
+        // term is the coefficient of x^(m+i-1) dx/y^j in d(x^m y^(r-j)).
+        term := func(i int) *big.Rat { return big.NewRat(int64(m*r+i*(r-j))*f[i], int64(r)) }
+        c := new(big.Rat).Quo(v[n], term(e))
+        for i := range f {
+            if m+i > 0 {
+                w := v[m+i-1]
+                w.Sub(w, new(big.Rat).Mul(c, term(i)))
+            }
+        }
+    }
+    return v[:e-1]
+}
 ```
 
 ::: check chk:adrc-computations

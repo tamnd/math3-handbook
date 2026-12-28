@@ -28,7 +28,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need the vanishing of flasque sheaves, the description of line bundles by cocycles (@cor:shfc-picard) and @thm:shfc-compare. From Chapter 2 you need the Čech complex of affine covers and its comparison with sheaf cohomology (@thm:cech-affine, @thm:cech-compare, @cor:cech-bound), refinements and alternating cochains (@lem:cech-carried, @prop:cech-alternating), the cup product (@prop:cech-cup), field extensions (@thm:cech-flat-base-change) and the Künneth formula (@thm:cech-kunneth).
+From Chapter 1 you need the vanishing of flasque sheaves, the description of line bundles by cocycles (@cor:shfc-picard) and @thm:shfc-compare. From Chapter 2 you need the Čech complex of affine covers and its comparison with sheaf cohomology (@thm:cech-affine, @thm:cech-compare, @cor:cech-bound). You also need refinements and alternating cochains (@lem:cech-carried, @prop:cech-alternating), the cup product (@prop:cech-cup), field extensions (@thm:cech-flat-base-change) and the Künneth formula (@thm:cech-kunneth).
 
 From Chapter 3 you need the cohomology of $\mathbb{P}^n$ and of hypersurfaces (@thm:cpsp-cohomology, @thm:cpsp-bott, @lem:cpsp-sigma, @prop:cpsp-trace, @prop:cpsp-hypersurface, @thm:cpsp-intersection). From Chapter 4 you need finiteness and Serre's vanishing theorem (@thm:sfin-serre, @thm:sfin-proper, @cor:sfin-functions). From Chapter 5 you need Serre duality (@thm:sdua-duality, @cor:sdua-smooth, @cor:sdua-connected, @cor:sdua-hodge-symmetry) and the theorem on residues (@prop:sdua-repartitions, @thm:sdua-residues).
 

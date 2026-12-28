@@ -20,11 +20,11 @@ For proper $X$ the numbers are finite (@thm:sfin-proper). A field extension does
 Let $X$ be smooth over a field $k$.
 
 1. There is a convergent spectral sequence
-$$ E_1^{p,q} = H^q(X, \Omega^p_X) \Longrightarrow H^{p+q}_{\mathrm{dR}}(X/k) , $$ {#eq:adrc-spectral}
-the **Hodge-to-de Rham spectral sequence**. It is natural in $X$, and $d_1 : H^q(X, \Omega^p_X) \to H^q(X, \Omega^{p+1}_X)$ is the map that $d$ induces.
+   $$ E_1^{p,q} = H^q(X, \Omega^p_X) \Longrightarrow H^{p+q}_{\mathrm{dR}}(X/k) , $$ {#eq:adrc-spectral}
+   the **Hodge-to-de Rham spectral sequence**. It is natural in $X$, and $d_1 : H^q(X, \Omega^p_X) \to H^q(X, \Omega^{p+1}_X)$ is the map that $d$ induces.
 2. Let $X$ be proper. Then all $H^n_{\mathrm{dR}}(X/k)$ have finite dimension, and
-$$ \dim_k H^n_{\mathrm{dR}}(X/k) \leq \sum_{p+q=n} h^{p,q} . $$ {#eq:adrc-inequality}
-Equality holds for all $n$ if and only if all differentials $d_r$ with $r \geq 1$ are $0$.
+   $$ \dim_k H^n_{\mathrm{dR}}(X/k) \leq \sum_{p+q=n} h^{p,q} . $$ {#eq:adrc-inequality}
+   Equality holds for all $n$ if and only if all differentials $d_r$ with $r \geq 1$ are $0$.
 3. For proper $X$ we have $\sum_n (-1)^n\dim_k H^n_{\mathrm{dR}}(X/k) = \sum_p (-1)^p\chi(X, \Omega^p_X)$.
 :::
 
@@ -82,10 +82,8 @@ Here $\chi(\mathcal{O}_X(m)) = \binom{m+3}{3} - \binom{m-s+3}{3}$, where the bin
 All terms $E_1^{p,q}$ with odd $p + q$ are $0$. Every $d_r$ changes the parity of $p + q$. So the sequence degenerates at $E_1$, in every characteristic, and the last line of the table follows.
 :::
 
-
-
 ::: figure fig:adrc-diamond {fig=g14-adrc-diamond width=0.95}
-Three Hodge diamonds: the projective plane, a smooth surface of degree $4$ in $\mathbb{P}^3$, and the product of $\mathbb{P}^1$ with a curve of genus $g$ (@ex:adrc-ruled). The sums of the rows are the dimensions of the groups $H^n_{\mathrm{dR}}$.
+Three Hodge diamonds: the projective plane, a smooth surface of degree $4$ in $\mathbb{P}^3$, and the product of $\mathbb{P}^1$ with a curve of genus $g$ (@ex:adrc-ruled). The sums of the rows, at the right of each diamond, are the dimensions of the groups $H^n_{\mathrm{dR}}$.
 :::
 
 Does the sequence always degenerate for proper $X$? In characteristic $0$ it does, and Chapter 11 proves this. In characteristic $\ell$ it can fail for surfaces, and Chapter 11 says when it holds.
