@@ -21,7 +21,7 @@ $$ 2g_C - 2 = n(2g_D - 2) + \sum_{P \in C} d_P\deg P . $$ {#eq:rrcv-hurwitz}
 ::: proof
 
 1. The sequence is exact on the right for every morphism (@thm:smo-sequences). At the generic point of $C$ the first map is $K(C) \otimes_{K(D)} \Omega_{K(D)/k} \to \Omega_{K(C)/k}$. It is an isomorphism, because $K(C)/K(D)$ is finite and separable (@prop:smo-fields). So the kernel is $0$ at the generic point. It is a subsheaf of an invertible sheaf on an integral scheme, so it is $0$. The cokernel is $0$ at the generic point, so it has finite support.
-2. The first map is a regular section of the invertible sheaf $\Omega_C \otimes (f^\ast\Omega_D)^\vee$. Its divisor of zeros is $R$. Now take degrees with @thm:rrcv-degree and @prop:rrcv-pullback.
+2. The first map is a regular section of the invertible sheaf $\Omega_C \otimes (f^\ast\Omega_D)^\vee$. Its divisor of zeros is $R$. Now take degrees with @eq:rrcv-divisor-form, @thm:rrcv-degree and @prop:rrcv-pullback.
 :::
 
 The divisor $R$ is the **ramification divisor of a separable map**. The number $d_P$ is the *exponent of the different* at $P$. T2 treats ramification in number fields, where primes take the place of points. It follows from @eq:rrcv-hurwitz that $g_C \geq g_D$.
