@@ -26,7 +26,7 @@ Tổng lấy trên các đặc trưng bất khả quy của $G$. Vậy ta phải
 Các đặc trưng của $A_5$ có các bậc 1, 3, 3, 4 và 5. Với một phần tử cấp 2, các giá trị là $1, -1, -1, 0, 1$. Tổng là $1 - \frac13 - \frac13 + 0 + \frac15 = \frac{8}{15}$, và có 32 cặp. Theo cách ấy, mỗi phần tử cấp 3 đến từ 63 cặp, mỗi phần tử cấp 5 đến từ 65 cặp, và phần tử 1 đến từ 300 cặp. Mọi cặp đều đã được đếm: $300 + 15 \cdot 32 + 20 \cdot 63 + 24 \cdot 65 = 3600 = 60^2$.
 :::
 
-Thompson đòi hỏi nhiều hơn: có phải $G$ có một lớp liên hợp $C$ sao cho mỗi phần tử là tích của hai phần tử của $C$? Điều này sẽ cho ngay giả thuyết Ore. Nếu $1 = ab$ với $a, b \in C$, thì $C$ chứa nghịch đảo của $a$. Vậy mỗi phần tử có dạng $c\,yc^{-1}y^{-1}$ với $c \in C$. Một bản thảo tháng 8 năm 2026 tuyên bố đã xong các trường hợp cuối cùng của phát biểu này [@liao2026]. Chúng tôi không tìm thấy bài điểm báo nào về nó.
+Thompson đòi hỏi nhiều hơn: có phải $G$ có một lớp liên hợp $C$ sao cho mỗi phần tử là tích của hai phần tử của $C$? Điều này sẽ cho ngay giả thuyết Ore. Nếu $1 = ab$ với $a, b \in C$, thì $C$ chứa nghịch đảo của $a$. Vậy mỗi phần tử có dạng $c\,yc^{-1}y^{-1}$ với $c \in C$. Một bản thảo tháng 8 năm 2026 tuyên bố đã xong các trường hợp cuối cùng của phát biểu này [@liao2026]. Chúng tôi không tìm thấy bài điểm nào về nó.
 
 ## Đặc trưng có bậc lẻ
 
@@ -34,7 +34,7 @@ Thompson đòi hỏi nhiều hơn: có phải $G$ có một lớp liên hợp $C
 Cho $G$ là một nhóm hữu hạn, $p$ là một số nguyên tố và $P$ là một $p$-nhóm con Sylow của $G$. Khi đó, theo định lý phân loại, $G$ và $N_G(P)$ có cùng số đặc trưng bất khả quy có bậc không chia hết cho $p$.
 :::
 
-Năm 1972, McKay cho in quan sát của ông với $p = 2$ và một số nhóm đơn [@mckay1972]. Năm 2007, Isaacs, Malle và Navarro quy phát biểu này về một tính chất của các nhóm đơn hữu hạn [@isaacsmallenavarro2007]. Sau đó phải chứng minh tính chất ấy cho từng họ và từng số nguyên tố. Cabanes và Späth hoàn tất trường hợp cuối cùng. Bài báo của họ được đưa lên arXiv năm 2024 và ra mắt năm 2026 [@cabanes2026].
+Năm 1972, McKay cho in quan sát của ông với $p = 2$ và một số nhóm đơn [@mckay1972]. Năm 2007, Isaacs, Malle và Navarro quy phát biểu này về một tính chất của các nhóm đơn hữu hạn [@isaacsmallenavarro2007]. Sau đó phải chứng minh tính chất ấy cho từng họ và từng số nguyên tố. Cabanes và Späth hoàn tất trường hợp cuối cùng. Bài báo của họ được đưa lên arXiv năm 2024 và được công bố trên tạp chí năm 2026 [@cabanes2026].
 
 ::: example ex:cfsg-mckay (Trở lại nhóm $A_5$)
 Lấy $p = 2$. Bốn trong các bậc 1, 3, 3, 4 và 5 là số lẻ. Ở đây $P = V_4$ và $N_G(P) = A_4$, với các đặc trưng bất khả quy có các bậc 1, 1, 1 và 3. Cả bốn đều lẻ. Với $p = 5$, các bậc không chia hết cho 5 là 1, 3, 3 và 4. Chuẩn hóa tử là nhóm nhị diện $D_5$, với các bậc 1, 1, 2 và 2. Lại có bốn đặc trưng ở cả hai bên.
@@ -71,7 +71,7 @@ Chúng tôi không biết một thuật toán nào chỉ cần một số bướ
 Một *cơ sở (base)* của một nhóm hoán vị $G$ là một tập điểm sao cho chỉ có $1$ giữ cố định mọi điểm của tập ấy. Trong một chuỗi ổn định hóa, ta giữ cố định các điểm của một cơ sở, lần lượt từng điểm một. Với $S_n$, một cơ sở cần $n - 1$ điểm. Cameron đưa ra giả thuyết rằng phần lớn các nhóm nguyên thủy khác có những cơ sở gồm một ít điểm.
 
 ::: theorem thm:cfsg-base (Cỡ của cơ sở) {lean="none: được phát biểu mà không chứng minh, và cần định lý phân loại"}
-Cho $G$ là một nhóm nguyên thủy hầu đơn với đế $T$. Loại trừ các tác động *tiêu chuẩn (standard)*: các tác động của $T = A_m$ trên các tập chữ cái hoặc trên các phân hoạch $m$ chữ cái thành các phần bằng nhau, và các tác động của các nhóm cổ điển trên các không gian con cùng với một ít tác động họ hàng gần. Khi đó, theo định lý phân loại, $G$ có một cơ sở gồm nhiều nhất bảy điểm. Số 7 chỉ cần đến với $M_{24}$ trên 24 điểm.
+Cho $G$ là một nhóm nguyên thủy hầu đơn với đế $T$. Loại trừ các tác động *tiêu chuẩn (standard)*: các tác động của $T = A_m$ trên các tập chữ cái hoặc trên các phân hoạch $m$ chữ cái thành các phần bằng nhau, và các tác động của các nhóm cổ điển trên các không gian con cùng với một ít tác động họ hàng gần. Khi đó, theo định lý phân loại, $G$ có một cơ sở gồm nhiều nhất bảy điểm. Chỉ với $M_{24}$ trên 24 điểm mới cần đến số 7.
 :::
 
 Chứng minh nằm rải trong bốn bài báo từ năm 2007 đến năm 2011 [@burness2007; @burness2009; @burness2010; @burnessguralnicksaxl2011]. Bài đầu tiên có danh sách chính xác các tác động tiêu chuẩn.

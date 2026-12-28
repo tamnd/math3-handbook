@@ -6,7 +6,7 @@ FOUND = [(1861, "$M_{12}$", 5), (1873, "$M_{24}$", 4), (1901, "Dickson's familie
          (1965, "$J_1$", 0), (1973, "the Monster", 1), (1976, "$J_4$", 0)]
 STEPS = [(1892, "orders to 200", 0), (1955, "Brauer, Fowler", 7), (1963, "odd order", 6), (1972, "Gorenstein's program", 5),
          (1975, "component theorem", 4), (1983, "all but one case printed", 3), (1994, "second proof, No. 1", 2),
-         (2004, "quasithin", 1), (2008, "omission", 0), (2023, "second proof, No. 10", 4)]
+         (2004, "quasithin", 1), (2008, "omission", 0), (2023, "second proof, No. 10", 6)]
 assert [y for y, _, _ in FOUND] == sorted(y for y, _, _ in FOUND) and [y for y, _, _ in STEPS] == sorted(y for y, _, _ in STEPS)
 
 ALT = ("A horizontal line of time from 1861 to 2023 with marks at 1870, 1900, 1950, 1960 and each tenth year to 2020. "

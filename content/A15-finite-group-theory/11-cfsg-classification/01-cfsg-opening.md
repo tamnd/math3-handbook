@@ -45,7 +45,7 @@ For $7920 = 2^4 \cdot 3^2 \cdot 5 \cdot 11$ this leaves $q^N = 16, 9, 5$ or $11$
 - For $N = 3$ no power fits, since 16, 9, 5 and 11 are not cubes.
 - For $N = 4$ the group is $\mathrm{PSp}_4(2)$ of order 720. It is not simple.
 
-The derived groups of the exceptions in the theorem have the orders 360, 6048, 504 and 17971200. So 7920 is the order of no group in a family.
+The simple derived groups of the exceptions in the theorem have the orders 360, 6048, 504 and 17971200. So 7920 is the order of no group in a family.
 :::
 
 The program of Section 11.9 does the same for all five orders and finds no group in a family.

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hai cách tráo của Mục 1.1 cho một nhóm 5-bắc cầu trên 12 điểm, và một máy tính đã tìm ra cấp của nó. Bây giờ ta dựng nhóm này và bốn nhóm khác bằng tay. Ta bắt đầu với một nhóm 2-bắc cầu và thêm lần lượt từng điểm. Mỗi điểm mới làm cho nhóm bắc cầu thêm một bậc.
+Hai cách tráo của Mục 1.1 cho một nhóm 5-bắc cầu trên 12 điểm, và một máy tính đã tìm ra cấp của nó. Bây giờ ta dựng nhóm này và bốn nhóm khác bằng tay. Ta bắt đầu với một nhóm 2-bắc cầu và thêm lần lượt từng điểm. Mỗi điểm mới làm cho tính bắc cầu của nhóm tăng thêm một mức.
 
 ## Một điểm mới
 
@@ -80,11 +80,11 @@ Cho $z$ là một phần tử của trường $\mathbb{F}_9$ với $z^2 = 1 - z$
 $$
 z^0, \dots, z^7 = 1,\ z,\ 1 - z,\ -1 - z,\ -1,\ -z,\ z - 1,\ z + 1 .
 $$ {#eq:cfsg-powers}
-Vậy các phần tử khác không là các lũy thừa của $z$, và $z^4 = -1$. Các số chính phương là các lũy thừa với số mũ chẵn. Ánh xạ $y \mapsto y^3$ bảo toàn tổng và tích. Đặt
+Vậy các phần tử khác không là các lũy thừa của $z$, và $z^4 = -1$. Các bình phương là các lũy thừa với số mũ chẵn. Ánh xạ $y \mapsto y^3$ bảo toàn tổng và tích. Đặt
 $$
 a(y) = z^2y, \qquad b(y) = z\,y^3 .
 $$ {#eq:cfsg-quaternion}
-Ta tính $a^2(y) = -y$, $b^2(y) = z(zy^3)^3 = z^4y^9 = -y$ và $ba(y) = z^7y^3 = a^{-1}b(y)$. Vậy $Q = \langle a, b \rangle$ là một [[quaternion-group|nhóm quaternion]] cấp 8. Nó gồm bốn ánh xạ $y \mapsto cy$ với $c$ là một số chính phương khác không, và bốn ánh xạ $y \mapsto cy^3$ với $c$ không phải là một số chính phương. Tám ánh xạ này gửi $1$ tới tám phần tử $c$ khác nhau. Vậy $Q$ chính quy trên các phần tử khác không.
+Ta tính $a^2(y) = -y$, $b^2(y) = z(zy^3)^3 = z^4y^9 = -y$ và $ba(y) = z^7y^3 = a^{-1}b(y)$. Vậy $Q = \langle a, b \rangle$ là một [[quaternion-group|nhóm quaternion]] cấp 8. Nó gồm bốn ánh xạ $y \mapsto cy$ với $c$ là một bình phương khác không, và bốn ánh xạ $y \mapsto cy^3$ với $c$ không phải là một bình phương. Tám ánh xạ này gửi $1$ tới tám phần tử $c$ khác nhau. Vậy $Q$ chính quy trên các phần tử khác không.
 
 Cho $M_9$ là nhóm các ánh xạ $y \mapsto q(y) + t$ với $q \in Q$ và $t \in \mathbb{F}_9$. Nó là nhóm thứ hai có 72 phần tử trong Mục 6.1. Nó bắc cầu trên chín điểm, và nhóm con ổn định $Q$ của $0$ chính quy trên các điểm còn lại. Vậy $M_9$ là 2-bắc cầu chính xác.
 
@@ -105,7 +105,7 @@ Mỗi $h_i$ đổi chỗ hai điểm và tác động lên các điểm còn l�
 
 Ta kiểm tra ba tính chất của @lem:cfsg-extension cho mỗi bước.
 
-*Bước 1: $G = M_9$ và $x = 0$.* Vì $1/(1/y) = y$, ta có $h_1^2 = 1$. Liên hợp bởi $h_1$ của $y \mapsto cy$ là $y \mapsto c^{-1}y$, còn của $y \mapsto cy^3$ là $y \mapsto c^{-1}y^3$. Vì $c$ và $c^{-1}$ cùng là số chính phương hoặc cùng không phải, $h_1$ chuẩn hóa $Q$. Cho $j = z^2$, nên $j^2 = -1$, và cho $g(y) = y + j$. Khi đó $gh_1$ gửi $\infty_1$ tới $j$, $j$ tới $j^{-1} + j = 0$, và $0$ tới $\infty_1$. Với mỗi $y$ khác, các ảnh là
+*Bước 1: $G = M_9$ và $x = 0$.* Vì $1/(1/y) = y$, ta có $h_1^2 = 1$. Liên hợp bởi $h_1$ của $y \mapsto cy$ là $y \mapsto c^{-1}y$, còn của $y \mapsto cy^3$ là $y \mapsto c^{-1}y^3$. Vì $c$ và $c^{-1}$ cùng là bình phương hoặc cùng không phải, $h_1$ chuẩn hóa $Q$. Cho $j = z^2$, nên $j^2 = -1$, và cho $g(y) = y + j$. Khi đó $gh_1$ gửi $\infty_1$ tới $j$, $j$ tới $j^{-1} + j = 0$, và $0$ tới $\infty_1$. Với mỗi $y$ khác, các ảnh là
 $$
 y \ \mapsto\ \frac{jy + 1}{y} \ \mapsto\ \frac{y}{jy + 1} + j = \frac{j}{jy + 1} \ \mapsto\ \frac{jy + 1}{j} + j = y .
 $$ {#eq:cfsg-step-one}
@@ -177,7 +177,7 @@ Tích $v^2w^2$ nhận thêm nhân tử $\alpha^4 = \alpha$ trong mỗi lần áp
 @fig:cfsg-mathieu đặt sáu bước cạnh nhau.
 
 ::: figure fig:cfsg-mathieu {fig=a15-cfsg-mathieu width=0.95}
-Hai dây chuyền. Mỗi hộp ghi một nhóm, số điểm của nó và cấp của nó. Mỗi mũi tên thêm một điểm, và số ở mũi tên là số điểm mới. Đó cũng là số lần mà cấp tăng lên. Các nhóm đơn được tô nền. Các nhóm $M_9$ và $M_{10}$ không phải là nhóm đơn.
+Hai dây chuyền. Mỗi hộp ghi một nhóm, số điểm của nó và cấp của nó. Mỗi mũi tên thêm một điểm, và số ở mũi tên là số điểm mới. Cấp cũng được nhân với chính số này. Các nhóm đơn được tô nền. Các nhóm $M_9$ và $M_{10}$ không phải là nhóm đơn.
 :::
 
 ## Năm nhóm này là nhóm đơn
@@ -220,7 +220,7 @@ $$ {#eq:cfsg-orders-large}
 Vậy một phần tử của $M_{24}$ được xác định bởi các ảnh của bảy điểm thích hợp.
 :::
 
-Nhóm $M_{10}$ không phải là nhóm đơn. Các ánh xạ $y \mapsto (ay + b)/(cy + d)$ có định thức $ad - bc$ là một số chính phương tạo thành một nhóm con $\mathrm{PSL}_2(9)$ có chỉ số 2 trong nó. Nhóm con này chứa các phép tịnh tiến, chứa $a$, và chứa $h_1$ với định thức $-1 = z^4$ là một số chính phương. Còn lại 360 phần tử, và chúng có các cấp 4 và 8. Vậy $M_{10}$ là nhóm $A_6{\cdot}2$ của @ex:cfsg-atlas.
+Nhóm $M_{10}$ không phải là nhóm đơn. Các ánh xạ $y \mapsto (ay + b)/(cy + d)$ có định thức $ad - bc$ là một bình phương tạo thành một nhóm con $\mathrm{PSL}_2(9)$ có chỉ số 2 trong nó. Nhóm con này chứa các phép tịnh tiến, chứa $a$, và chứa $h_1$ với định thức $-1 = z^4$ là một bình phương. Còn lại 360 phần tử, và chúng có các cấp 4 và 8. Vậy $M_{10}$ là nhóm $A_6{\cdot}2$ của @ex:cfsg-atlas.
 
 ## Trở lại với các cách tráo
 

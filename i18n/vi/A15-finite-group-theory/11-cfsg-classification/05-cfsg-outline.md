@@ -1,7 +1,7 @@
 ---
-title: "Chứng minh trong nét chính"
+title: "Những nét chính của chứng minh"
 source: content/A15-finite-group-theory/11-cfsg-classification/05-cfsg-outline.md
-source_hash: "b1452a29"
+source_hash: "048f1277"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Một **nhóm tựa mảnh** (quasithin group) là một nhóm hữu hạn $G$ k
 
 Nếu $G$ là nhóm kiểu Lie trên một trường có $2^a$ phần tử, thì $e(G)$ tăng theo cỡ của các ma trận. Vậy các nhóm tựa mảnh là các nhóm ma trận nhỏ. Trường hợp $e(G) \ge 4$ nằm trong một tập sách của Gorenstein và Lyons được in năm 1983. Aschbacher xét $e(G) = 3$ trong hai bài báo năm 1981 và 1983. Mỗi lần đều còn lại một vài cấu hình, và các bài báo khác đã hoàn tất chúng [@solomon2001].
 
-*Nhóm tựa mảnh.* Mason làm việc về trường hợp này và viết một bản đánh máy dài khoảng 800 trang. Năm 1981, Gorenstein khẳng định rằng chứng minh đã đầy đủ. Đến cuối năm 1983, mọi bài báo khác đã được in. Bản đánh máy ấy không bao giờ ra mắt, và vào khoảng năm 1989 Aschbacher nhận thấy rằng nó không đầy đủ. Trong vài năm, đây là một lỗ hổng thật sự trong chứng minh. Aschbacher và Smith bắt đầu lại vào năm 1996. Hai tập sách của họ ra mắt năm 2004 [@aschbachersmith2004], và cùng năm đó Aschbacher viết một bản tường trình về tình trạng của sự phân loại [@aschbacher2004]. Định nghĩa ở đó rộng hơn định nghĩa của ta một chút.
+*Nhóm tựa mảnh.* Mason làm việc về trường hợp này và viết một bản đánh máy dài khoảng 800 trang. Năm 1981, Gorenstein khẳng định rằng chứng minh đã đầy đủ. Đến cuối năm 1983, mọi bài báo khác đã được in. Bản đánh máy ấy không bao giờ được công bố, và vào khoảng năm 1989 Aschbacher nhận thấy rằng nó không đầy đủ. Trong nhiều năm, đây là một lỗ hổng thật sự trong chứng minh. Aschbacher và Smith bắt đầu lại vào năm 1996. Hai tập sách của họ ra mắt năm 2004 [@aschbachersmith2004], và cùng năm đó Aschbacher viết một bản tường trình về tình trạng của sự phân loại [@aschbacher2004]. Định nghĩa ở đó rộng hơn định nghĩa của ta một chút.
 
 Một chỗ bỏ sót nhỏ hơn được tìm ra sau đó. Một trường hợp của một thành phần liên quan đến $M_{12}$ hoặc $M_{22}$ chưa được xét đầy đủ. Harada và Solomon khép lại nó vào năm 2008 [@haradasolomon2008].
 

@@ -14,10 +14,10 @@ Lyons computed the order of his group in 1972, and Sims built the group in 1973 
 
 ## Where it goes
 
-The volume A24 studies random generators and the growth of finite groups, and it uses the statements of Section 11.7. Blocks and the conjecture of McKay go on in A26. The connection of the Monster with modular functions is a subject of X15. The systems of blocks of $M_{12}$ and $M_{24}$ and the codes that belong to them are in D5. For the time that an algorithm for graph isomorphism needs, see D14.
+The volume A24 studies random generators and the growth of finite groups, and it uses the statements of Section 11.7. Blocks and the conjecture of McKay go on in A26. The connection of the Monster with modular functions is a subject of X15. The Witt designs, which are the clubs and the blocks of Section 11.3, and the codes that belong to them are in D5. For the time that an algorithm for graph isomorphism needs, see D14.
 
 ## Other books
 
-Wilson's book has a chapter on each part of the list and constructs many sporadic groups [@wilson2009]. Chapter 9 of Rotman's book has the Mathieu groups by the method of Section 11.3, with their systems of blocks [@rotman1995]. The first volume of the second proof explains its plan and its terms [@gorenstein1994]. The long outline of the characteristic 2 half is in [@aschbacherlyonssmith2011]. The book of Dixon and Mortimer lists the 2-transitive groups [@dixon1996, Chapter 7].
+Wilson's book has a chapter on each part of the list and constructs many sporadic groups [@wilson2009]. Chapter 9 of Rotman's book has the Mathieu groups by the method of Section 11.3, with their Witt designs [@rotman1995]. The first volume of the second proof explains its plan and its terms [@gorenstein1994]. The long outline of the characteristic 2 half is in [@aschbacherlyonssmith2011]. The book of Dixon and Mortimer lists the 2-transitive groups [@dixon1996, Chapter 7].
 
 Mathlib has multiply transitive actions, Iwasawa's criterion and dihedral groups [@mathlib2026]. We found neither the Mathieu groups nor the statement of the classification there.

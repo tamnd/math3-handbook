@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Năm 1965, Janko thông báo một nhóm đơn cấp 175560, và bài báo đầy đủ ra mắt sau đó vào năm 1966 [@janko1966; @hiss2003]. Đó là nhóm sporadic mới đầu tiên sau khoảng một thế kỷ. Đến năm 1976, người ta đã tìm ra thêm hai mươi nhóm nữa, và từ đó đến nay không có thêm nhóm nào.
+Năm 1965, Janko thông báo một nhóm đơn cấp 175560, và bài báo đầy đủ được công bố sau đó vào năm 1966 [@janko1966; @hiss2003]. Đó là nhóm sporadic mới đầu tiên sau khoảng một thế kỷ. Đến năm 1976, người ta đã tìm ra thêm hai mươi nhóm nữa, và từ đó đến nay không có thêm nhóm nào.
 
 ## Bảng các nhóm
 
@@ -47,7 +47,7 @@ Hai mươi nhóm trong bảng đẳng cấu với các thương $H/K$, trong đ�
 
 *Định lý này không được chứng minh ở đây*, trừ việc Mục 11.3 đã dựng năm nhóm Mathieu và chứng minh rằng chúng là nhóm đơn. Các cấp có trong cuốn ATLAS [@conway1985] và trong một bảng mở [@oeisa001228]. Chúng tôi đã so sánh cả tích lẫn số thập phân với bảng ấy. Các tên người và các năm theo một bài tổng quan của Hiss [@hiss2003]. Một ô trống ở cột cuối nghĩa là chính những người ấy đã dựng nhóm trong cùng công trình.
 
-Có hai cột, vì một nhóm thường được tìm ra trước khi có ai biết rằng nó tồn tại. Có người giả định rằng tồn tại một nhóm đơn với một nhóm con nhất định, rồi tính cấp của nó và một phần các đặc trưng của nó. Đó là bằng chứng tốt, và đó không phải là một chứng minh. Sau đó một người khác dựng nhóm ấy, nhiều lần là với một máy tính. Phần lớn các năm là năm in, nên chúng có thể muộn hơn lúc tìm ra. Fischer mô tả các nhóm của ông tại Oberwolfach năm 1969 [@hiss2003], và Janko tìm ra $J_4$ vào đầu năm 1974 [@solomon2001]. Các cấp của $\mathrm{HN}$, $\mathrm{Th}$ và $M$ do Conway, Harada và Thompson tìm ra [@hiss2003]. Với $\mathrm{O'N}$, phép dựng thậm chí có năm sớm hơn.
+Có hai cột, vì một nhóm thường được tìm ra trước khi có ai biết rằng nó tồn tại. Có người giả định rằng tồn tại một nhóm đơn với một nhóm con nhất định, rồi tính cấp của nó và một phần các đặc trưng của nó. Đó là bằng chứng tốt, nhưng đó không phải là một chứng minh. Sau đó một người khác dựng nhóm ấy, nhiều lần là với một máy tính. Phần lớn các năm là năm in, nên chúng có thể muộn hơn lúc tìm ra. Fischer mô tả các nhóm của ông tại Oberwolfach năm 1969 [@hiss2003], và Janko tìm ra $J_4$ vào đầu năm 1974 [@solomon2001]. Các cấp của $\mathrm{HN}$, $\mathrm{Th}$ và $M$ do Conway, Harada và Thompson tìm ra [@hiss2003]. Với $\mathrm{O'N}$, phép dựng thậm chí có năm sớm hơn.
 
 ## Bốn cách tìm ra một nhóm
 

@@ -72,14 +72,14 @@ Cho $G$ là một nhóm hoán vị 4-bắc cầu trên $n$ điểm và không ch
 
 ## Tự đẳng cấu ngoài
 
-Giả thuyết Schreier nói rằng $\operatorname{Out}(T)$ giải được với mỗi nhóm đơn hữu hạn $T$. Mục 7.7 đã phát biểu nó, và @thm:onan-scott có nó làm một giả thiết. Chứng minh đi qua danh sách. Với $\mathbb{Z}/p$, nhóm $\operatorname{Out}(T)$ là nhóm cyclic. Với $A_n$ trong đó $n \ge 5$, nó có cấp 2, hoặc 4 khi $n = 6$. Với các nhóm sporadic, cấp của nó là 1 hoặc 2 [@wilson2009]. Các nhóm kiểu Lie có ba loại tự đẳng cấu ngoài: phép liên hợp bởi các ma trận chéo của một nhóm lớn hơn, các tự đẳng cấu của trường, và các phép đối xứng của biểu đồ. Mỗi loại cho một nhóm giải được, và cùng nhau chúng cho một nhóm giải được [@wilson2009]. Với $T = \mathrm{PSL}_3(4)$, ba loại đóng góp theo thứ tự đó là $3$, $2$ và $2$, nên $|\operatorname{Out}(T)| = 12$.
+Giả thuyết Schreier nói rằng $\operatorname{Out}(T)$ giải được với mỗi nhóm đơn hữu hạn $T$. Mục 7.7 đã phát biểu nó, và @thm:onan-scott dùng nó làm một giả thiết. Chứng minh đi qua danh sách. Với $\mathbb{Z}/p$, nhóm $\operatorname{Out}(T)$ là nhóm cyclic. Với $A_n$ trong đó $n \ge 5$, nó có cấp 2, hoặc 4 khi $n = 6$. Với các nhóm sporadic, cấp của nó là 1 hoặc 2 [@wilson2009]. Các nhóm kiểu Lie có ba loại tự đẳng cấu ngoài: phép liên hợp bởi các ma trận chéo của một nhóm lớn hơn, các tự đẳng cấu của trường, và các phép đối xứng của biểu đồ. Mỗi loại cho một nhóm giải được, và cùng nhau chúng cho một nhóm giải được [@wilson2009]. Với $T = \mathrm{PSL}_3(4)$, ba loại đóng góp theo thứ tự đó là $3$, $2$ và $2$, nên $|\operatorname{Out}(T)| = 12$.
 
 Phép tính trong mỗi họ không dài. Nhưng giả thuyết nói về mọi nhóm đơn, nên chứng minh cần toàn bộ danh sách.
 
 @fig:cfsg-uses tập hợp các định lý của mục này và của mục tiếp theo.
 
 ::: figure fig:cfsg-uses {fig=a15-cfsg-uses width=0.98}
-Các định lý dựa vào định lý phân loại. Năm hộp bên trái là các phát biểu của mục này, và sáu hộp bên phải thuộc Mục 11.8. Viền nét đứt đánh dấu định lý mà chúng tôi nêu tên được một chứng minh đã in không dùng định lý phân loại.
+Các định lý dựa vào định lý phân loại. Năm hộp bên trái là các phát biểu của mục này, và sáu hộp bên phải thuộc Mục 11.8. Viền nét đứt đánh dấu định lý mà chúng tôi nêu được một chứng minh đã in không dùng định lý phân loại.
 :::
 
 ## Làm sao để nhận ra

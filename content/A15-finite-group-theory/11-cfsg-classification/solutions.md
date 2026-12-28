@@ -69,7 +69,7 @@ The sieve left 21 numbers. It could not say that the 16 other numbers have no si
 ::: solution exr:cfsg-alternating-names
 By the table in Section 11.2 they are $A_5 \cong \mathrm{PSL}_2(4) \cong \mathrm{PSL}_2(5)$, $A_6 \cong \mathrm{PSL}_2(9)$ and $A_8 \cong \mathrm{PSL}_4(2)$.
 
-For $A_7$ the order is $2520 = 2^3 \cdot 3^2 \cdot 5 \cdot 7$. As in @ex:cfsg-7920, $q^N$ is $8$, $9$, $5$ or $7$. For $N = 1$ we get the orders 504, 360, 60 and 168. For $N = 2$ we would need $\mathrm{Sz}(3)$, which does not exist. For $N = 3$ we have $q = 2$, with the orders 168 and 72. The derived groups of the exceptions have the orders 360, 6048, 504 and 17971200. So 2520 does not occur.
+For $A_7$ the order is $2520 = 2^3 \cdot 3^2 \cdot 5 \cdot 7$. As in @ex:cfsg-7920, $q^N$ is $8$, $9$, $5$ or $7$. For $N = 1$ we get the orders 504, 360, 60 and 168. For $N = 2$ we would need $\mathrm{Sz}(3)$, which does not exist. For $N = 3$ we have $q = 2$, with the orders 168 and 72. The simple derived groups of the exceptions have the orders 360, 6048, 504 and 17971200. So 2520 does not occur.
 :::
 
 ::: solution exr:cfsg-m24-order

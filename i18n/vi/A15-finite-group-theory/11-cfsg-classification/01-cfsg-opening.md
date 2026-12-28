@@ -1,7 +1,7 @@
 ---
 title: "Năm cấp không khớp vào đâu cả"
 source: content/A15-finite-group-theory/11-cfsg-classification/01-cfsg-opening.md
-source_hash: "feef4589"
+source_hash: "973385a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Còn năm nhóm đơn không abel nữa có cấp nhỏ hơn 1000000.
 
 Các năm lấy từ bảng trong [@hiss2003]. Nhóm thứ hai là một người bạn cũ. Hai cách tráo mười hai lá bài trong Mục 1.1 sinh ra một nhóm cấp 95040, và Mục 11.3 cho thấy đó là $M_{12}$.
 
-Một số như 7920 có thể ẩn trong một trong các họ vô hạn không? Mỗi họ có vô hạn nhóm, nhưng chính cấp đã loại trừ gần như tất cả các nhóm ấy.
+Liệu một con số như 7920 có thể ẩn trong một trong các họ vô hạn không? Mỗi họ có vô hạn nhóm, nhưng chính cấp đã loại trừ gần như tất cả các nhóm ấy.
 
 ::: example ex:cfsg-7920 (Không họ nào có một nhóm cấp 7920)
 Các nhóm thay phiên có các cấp 60, 360, 2520, 20160 và các cấp lớn hơn, nên 7920 không nằm trong số đó. Bây giờ hãy nhìn @thm:liet-table. Mỗi cấp ở đó là $q^N$ nhân với một tích của các nhân tử $q^d \pm 1$ và có thể thêm $q^8 + q^4 + 1$, rồi chia cho một số $c$. Nếu $q$ là một lũy thừa của số nguyên tố $p$, thì $p$ không chia hết nhân tử nào trong các nhân tử này, và $p$ không chia hết $c$. Vậy $q^N$ là lũy thừa lớn nhất của $p$ chia hết cấp.
@@ -49,14 +49,14 @@ Với $7920 = 2^4 \cdot 3^2 \cdot 5 \cdot 11$, chỉ còn $q^N = 16, 9, 5$ hoặ
 - Với $N = 3$, không lũy thừa nào phù hợp, vì 16, 9, 5 và 11 không phải là lập phương.
 - Với $N = 4$, nhóm là $\mathrm{PSp}_4(2)$ có cấp 720. Nó không phải là nhóm đơn.
 
-Các nhóm con hoán tử của các ngoại lệ trong định lý có các cấp 360, 6048, 504 và 17971200. Vậy 7920 không phải là cấp của nhóm nào trong một họ.
+Các nhóm con hoán tử đơn của các ngoại lệ trong định lý có các cấp 360, 6048, 504 và 17971200. Vậy 7920 không phải là cấp của nhóm nào trong một họ.
 :::
 
 Chương trình của Mục 11.9 làm như thế với cả năm cấp và không tìm thấy nhóm nào trong một họ.
 
 ## Danh sách thứ hai có đầy đủ không?
 
-Chiều kia khó hơn nhiều. Để nói rằng có 56 nhóm, ta phải biết rằng không thiếu nhóm đơn nào. Với các cấp nhỏ, ta có thể làm điều này bằng các định lý Sylow và bằng những phép đếm như trong Mục 4.7. Hölder xét các cấp đến 200 vào năm 1892. Cole đi đến 660, còn Miller và Ling đi đến 2001 vào năm 1900 [@solomon2001]. Với nhiều lý thuyết hơn và một máy tính, Marshall Hall tìm trong khoảng đến một triệu. Báo cáo của ông ra mắt năm 1972 [@hall1972].
+Chiều kia khó hơn nhiều. Để nói rằng có 56 nhóm, ta phải biết rằng không thiếu nhóm đơn nào. Với các cấp nhỏ, ta có thể làm điều này bằng các định lý Sylow và bằng những phép đếm như trong Mục 4.7. Hölder xét các cấp đến 200 vào năm 1892. Cole đi đến 660, còn Miller và Ling đi đến 2001 vào năm 1900 [@solomon2001]. Với nhiều lý thuyết hơn và một máy tính, Marshall Hall tìm trong khoảng đến một triệu. Báo cáo của ông được công bố năm 1972 [@hall1972].
 
 Với tất cả các cấp cùng một lúc, một phép tìm kiếm như thế là vô vọng. Không có số cuối cùng nào để thử. Điều ta có thể hy vọng là một định lý nói rằng: *các họ và hữu hạn nhóm khác, và không còn gì nữa*. Định lý ấy tồn tại. Phép đếm cho 56 nhóm của chúng tôi dùng nó, và chúng tôi đã so sánh các cấp với một danh sách đã công bố [@oeisa001034].
 

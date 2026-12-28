@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A15-finite-group-theory/11-cfsg-classification/solutions.md
-source_hash: "68b7ddfb"
+source_hash: "bc16f7e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Cái sàng để lại 21 số. Nó không thể nói rằng 16 số kia không 
 ::: solution exr:cfsg-alternating-names
 Theo bảng trong Mục 11.2, đó là $A_5 \cong \mathrm{PSL}_2(4) \cong \mathrm{PSL}_2(5)$, $A_6 \cong \mathrm{PSL}_2(9)$ và $A_8 \cong \mathrm{PSL}_4(2)$.
 
-Với $A_7$, cấp là $2520 = 2^3 \cdot 3^2 \cdot 5 \cdot 7$. Như trong @ex:cfsg-7920, $q^N$ là $8$, $9$, $5$ hoặc $7$. Với $N = 1$, ta được các cấp 504, 360, 60 và 168. Với $N = 2$, ta sẽ cần $\mathrm{Sz}(3)$, và nhóm này không tồn tại. Với $N = 3$, ta có $q = 2$, với các cấp 168 và 72. Các nhóm con hoán tử của các ngoại lệ có các cấp 360, 6048, 504 và 17971200. Vậy 2520 không xuất hiện.
+Với $A_7$, cấp là $2520 = 2^3 \cdot 3^2 \cdot 5 \cdot 7$. Như trong @ex:cfsg-7920, $q^N$ là $8$, $9$, $5$ hoặc $7$. Với $N = 1$, ta được các cấp 504, 360, 60 và 168. Với $N = 2$, ta sẽ cần $\mathrm{Sz}(3)$, và nhóm này không tồn tại. Với $N = 3$, ta có $q = 2$, với các cấp 168 và 72. Các nhóm con hoán tử đơn của các ngoại lệ có các cấp 360, 6048, 504 và 17971200. Vậy 2520 không xuất hiện.
 :::
 
 ::: solution exr:cfsg-m24-order
@@ -151,7 +151,7 @@ Trong @thm:cfsg-two-generated, điều kiện là về *mọi* cặp của $G$. 
 ::: solution exr:cfsg-m11-twelve
 1. Theo chuỗi ổn định hóa, $H$ bắc cầu. Nhóm con ổn định của một điểm bắc cầu trên 11 điểm kia, và nhóm con ổn định của hai điểm bắc cầu trên 10 điểm còn lại. Vậy $H$ là 3-bắc cầu theo @lem:prim-one-point-more. Cấp của nó là $12 \cdot 11 \cdot 10 \cdot 6 = 7920$, và $|S| = 7920/12 = 660$.
 2. Nhóm $S$ là 2-bắc cầu trên 11 điểm, nên nó nguyên thủy. Cho $P = \langle a \rangle$. Như trong chứng minh của @thm:cfsg-mathieu, $C_S(P) = P$, và $|N_S(P)|$ chia hết 110. Số các 11-nhóm con Sylow chia hết 60 và $\equiv 1$ modulo 11, nên nó là 1 hoặc 12. Nếu nó là 1, thì $|N_S(P)| = 660$, một điều sai. Vậy nó là 12. Cho $N \ne 1$ là một nhóm con chuẩn tắc của $S$. Nó bắc cầu trên 11 điểm (@thm:prim-normal-transitive), nên 11 chia hết $|N|$. Vậy $N$ chứa một 11-nhóm con Sylow của $S$, và khi đó chứa cả 12 nhóm con ấy. Số của chúng chia hết $|N|$. Do đó $132$ chia hết $|N|$, và $|N|$ là 132 hoặc 660. Giả sử nó là 132. Khi đó $N$ có $12 \cdot 10 = 120$ phần tử cấp 11 và 12 phần tử khác. Với mỗi điểm $y$ trong 11 điểm, nhóm con ổn định $N_y$ có $132/11 = 12$ phần tử, và không phần tử nào có cấp 11. Vậy $N_y$ là cùng một tập với mỗi $y$, và $N_y = 1$, một mâu thuẫn. Do đó $N = S$.
-3. Các ánh xạ $a'$ và $v'$ có các ma trận $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ và $\begin{pmatrix} 0 & -3 \\ 1 & 0 \end{pmatrix}$. Định thức thứ hai là $3 = 5^2$, một số chính phương. Vậy cả hai ánh xạ nằm trong $\mathrm{PSL}_2(11)$, nhóm này có 660 phần tử. Nhóm sinh bởi các cặp được chiếu lên $\langle a, v \rangle = S$ với 660 phần tử, nên phép chiếu này là một đẳng cấu. Phép chiếu kia có một hạt nhân, là một nhóm con chuẩn tắc. Vì $S$ là nhóm đơn và $a' \ne 1$, hạt nhân này là $1$. Vậy $\langle a', v' \rangle$ có 660 phần tử, và nó là $\mathrm{PSL}_2(11)$.
+3. Các ánh xạ $a'$ và $v'$ có các ma trận $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ và $\begin{pmatrix} 0 & -3 \\ 1 & 0 \end{pmatrix}$. Định thức thứ hai là $3 = 5^2$, một bình phương. Vậy cả hai ánh xạ nằm trong $\mathrm{PSL}_2(11)$, nhóm này có 660 phần tử. Nhóm sinh bởi các cặp được chiếu lên $\langle a, v \rangle = S$ với 660 phần tử, nên phép chiếu này là một đẳng cấu. Phép chiếu kia có một hạt nhân, là một nhóm con chuẩn tắc. Vì $S$ là nhóm đơn và $a' \ne 1$, hạt nhân này là $1$. Vậy $\langle a', v' \rangle$ có 660 phần tử, và nó là $\mathrm{PSL}_2(11)$.
 4. Nhóm $H$ là 2-bắc cầu, nên nó nguyên thủy. Một nhóm con chuẩn tắc chính quy của một nhóm 2-bắc cầu có cấp là một lũy thừa nguyên tố (@thm:prim-regular-normal), và 12 không phải là một số như thế. Nhóm con ổn định $S$ là nhóm đơn. Vậy $H$ là nhóm đơn.
 :::
 

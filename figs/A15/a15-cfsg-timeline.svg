@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.7pt" height="230.47pt" viewBox="0 0 381.7 230.47">
 <!-- figure a15-cfsg-timeline from figs/A15/a15-cfsg-timeline.py, function timeline; fig:cfsg-timeline -->
-<metadata id="m3-figure">{"name": "a15-cfsg-timeline", "source": "figs/A15/a15-cfsg-timeline.py", "function": "timeline", "labels": ["fig:cfsg-timeline"], "sha256": "8cadc3082872d1d0c4ca3fef509059fc476d843deb6dba7e5de09f425d62c5e4", "alt": "A horizontal line of time from 1861 to 2023 with marks at 1870, 1900, 1950, 1960 and each tenth year to 2020. The marks have no numbers. Years after 1950 take more room. Above the line: 1861 M_12, 1873 M_24, 1901 Dickson's families, 1955 Chevalley's families, 1965 J_1, 1973 the Monster, 1976 J_4. Below the line: 1892 orders to 200, 1955 Brauer and Fowler, 1963 odd order, 1972 Gorenstein's program, 1975 component theorem, 1983 all but one case printed, 1994 second proof No. 1, 2004 quasithin, 2008 omission, 2023 second proof No. 10. A thin line joins each date with its place on the line of time."}</metadata>
+<metadata id="m3-figure">{"name": "a15-cfsg-timeline", "source": "figs/A15/a15-cfsg-timeline.py", "function": "timeline", "labels": ["fig:cfsg-timeline"], "sha256": "97d755d8b1798fa725c4a84863dbe1dc3ac477110312001966887273d056bff3", "alt": "A horizontal line of time from 1861 to 2023 with marks at 1870, 1900, 1950, 1960 and each tenth year to 2020. The marks have no numbers. Years after 1950 take more room. Above the line: 1861 M_12, 1873 M_24, 1901 Dickson's families, 1955 Chevalley's families, 1965 J_1, 1973 the Monster, 1976 J_4. Below the line: 1892 orders to 200, 1955 Brauer and Fowler, 1963 odd order, 1972 Gorenstein's program, 1975 component theorem, 1983 all but one case printed, 1994 second proof No. 1, 2004 quasithin, 2008 omission, 2023 second proof No. 10. A thin line joins each date with its place on the line of time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -179,7 +179,7 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 258.3 -101.51 L 258.3 -144 " transform="matrix(0.998, 0, 0, -0.998, -1.457, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 298.83 -101.51 L 298.83 -129.97 " transform="matrix(0.998, 0, 0, -0.998, -1.457, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 315.05 -101.51 L 315.05 -115.91 " transform="matrix(0.998, 0, 0, -0.998, -1.457, 2.55)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 375.85 -101.51 L 375.85 -172.06 " transform="matrix(0.998, 0, 0, -0.998, -1.457, 2.55)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 375.85 -101.51 L 375.85 -200.15 " transform="matrix(0.998, 0, 0, -0.998, -1.457, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 17.15 -103.01 L 17.15 -100.01 " transform="matrix(0.998, 0, 0, -0.998, -1.457, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 40.68 -103.01 L 40.68 -100.01 " transform="matrix(0.998, 0, 0, -0.998, -1.457, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 79.94 -103.01 L 79.94 -100.01 " transform="matrix(0.998, 0, 0, -0.998, -1.457, 2.55)"/>
@@ -586,42 +586,42 @@
 <use xlink:href="#glyph-0-13" x="358.124" y="120.727"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-28" x="286.061" y="176.065"/>
-<use xlink:href="#glyph-0-6" x="289.759" y="176.065"/>
-<use xlink:href="#glyph-0-28" x="293.456" y="176.065"/>
-<use xlink:href="#glyph-0-4" x="297.154" y="176.065"/>
+<use xlink:href="#glyph-0-28" x="286.061" y="204.093"/>
+<use xlink:href="#glyph-0-6" x="289.759" y="204.093"/>
+<use xlink:href="#glyph-0-28" x="293.456" y="204.093"/>
+<use xlink:href="#glyph-0-4" x="297.154" y="204.093"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="302.84" y="176.065"/>
-<use xlink:href="#glyph-0-19" x="305.941" y="176.065"/>
+<use xlink:href="#glyph-0-11" x="302.84" y="204.093"/>
+<use xlink:href="#glyph-0-19" x="305.941" y="204.093"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="309.551" y="176.065"/>
-<use xlink:href="#glyph-0-12" x="312.954" y="176.065"/>
-<use xlink:href="#glyph-0-13" x="316.962" y="176.065"/>
-<use xlink:href="#glyph-0-29" x="321.272" y="176.065"/>
+<use xlink:href="#glyph-0-9" x="309.551" y="204.093"/>
+<use xlink:href="#glyph-0-12" x="312.954" y="204.093"/>
+<use xlink:href="#glyph-0-13" x="316.962" y="204.093"/>
+<use xlink:href="#glyph-0-29" x="321.272" y="204.093"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-36" x="327.284" y="176.065"/>
-<use xlink:href="#glyph-0-27" x="331.411" y="176.065"/>
+<use xlink:href="#glyph-0-36" x="327.284" y="204.093"/>
+<use xlink:href="#glyph-0-27" x="331.411" y="204.093"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="334.313" y="176.065"/>
+<use xlink:href="#glyph-0-12" x="334.313" y="204.093"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="338.368" y="176.065"/>
-<use xlink:href="#glyph-0-15" x="342.376" y="176.065"/>
-<use xlink:href="#glyph-0-32" x="344.841" y="176.065"/>
+<use xlink:href="#glyph-0-12" x="338.368" y="204.093"/>
+<use xlink:href="#glyph-0-15" x="342.376" y="204.093"/>
+<use xlink:href="#glyph-0-32" x="344.841" y="204.093"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-40" x="348.579" y="176.065"/>
-<use xlink:href="#glyph-0-12" x="354.137" y="176.065"/>
+<use xlink:href="#glyph-0-40" x="348.579" y="204.093"/>
+<use xlink:href="#glyph-0-12" x="354.137" y="204.093"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-41" x="358.073" y="176.065"/>
+<use xlink:href="#glyph-0-41" x="358.073" y="204.093"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="362.462" y="176.065"/>
-<use xlink:href="#glyph-0-6" x="366.16" y="176.065"/>
+<use xlink:href="#glyph-0-0" x="362.462" y="204.093"/>
+<use xlink:href="#glyph-0-6" x="366.16" y="204.093"/>
 </g>
 </svg>
