@@ -7087,6 +7087,12 @@ Words that need a choice:
 | rigid; trivial deformation; to vary, to move | cứng; biến dạng tầm thường; thay đổi, chuyển động |
 | block of a matrix; error term (of a limit) | khối; số hạng sai số |
 | scheme-theoretic image; contraction of a connected component | ảnh theo nghĩa lược đồ; co mỗi thành phần liên thông về một điểm |
+| intersection pairing; ample cone; double six | phép ghép cặp giao; nón dồi dào; bộ sáu kép |
+| to move a curve; to be rigid (a curve) | di chuyển một đường cong; là cứng |
+| birational onto its image | song hữu tỉ lên ảnh của nó |
+| shift of degrees; chain of submodules; chain of three lines | phép dịch bậc; xích; chuỗi ba đường thẳng |
+| base (of a family); basis; rational quartic | cơ sở (của một họ); cơ sở; đường cong hữu tỉ bậc bốn |
+| numerical test; package test (Go) | tiêu chuẩn số; phần kiểm thử của gói |
 
 Terms that the plan homes, by chapter. The short words đường cong siêu eliptic, đường cong chính tắc and số tự giao are forms of concepts of G6 and G7, so three terms below are longer. The text may write the short word after the first use.
 
