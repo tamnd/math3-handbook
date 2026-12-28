@@ -54,20 +54,20 @@ Take the test @sec:g16-are-you-ready first. It takes about 60 minutes. Each answ
 
 Each chapter has the same parts.
 
-1. A figure and a question that the chapter answers, on an example with numbers.
+1. A figure on an example with numbers, and in most chapters a question. Some of these questions get only a part of the answer, and the text says so.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
-4. The sections. They have the definitions, the theorems with full proofs, and worked examples with numbers. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
+4. The sections. They have the definitions, the theorems, most of them with full proofs, and worked examples with numbers. Some long proofs start with a plan in words. A box with the name "Pitfall" names an error that is easy to make.
 5. Algorithms. Each chapter has programs in the language Go. Examples are the normal form of an ellipsoid, the polytope of a toric manifold, and a periodic orbit found as a critical point. The programs are in the folder `examples/G16` of the source of the book, with tests that check the numbers of the text.
 6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has the group of symplectic matrices, convex hulls and the exterior derivative of a form on a normed space. We found no symplectic manifold in it, no moment map, no contact form and no capacity. So most theorems of this book still wait for a proof in Mathlib. Each chapter has one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
-7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
+7. "Check yourself" at the end of each section except Section 7.9: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
 9. A summary.
-10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
+10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea. Four stars (★★★★) are harder problems, and each of them comes from a paper, a book or lecture notes that it names. Not every chapter has one. Every exercise has a solution at the end of its chapter.
 
-Some theorems are stated without proof, because their proofs need tools that this book does not have. Two of them are the compactness theorem for holomorphic curves and the theorem that a holomorphic sphere passes through each point of certain manifolds. The text marks each of them with the word "stated" and names its source. A few results rest on a stated theorem, for example Gromov's own proof in Section 10.3. Each of them names the stated theorem in its first words. No other proof rests on one.
+Some theorems are stated without proof, because their proofs need tools that this book does not have. Two of them are the compactness theorem for holomorphic curves and the theorem that a holomorphic sphere passes through each point of certain manifolds. For nearly all of them the text names the source, and in most cases it says that the theorem is only stated. A few results rest on a stated theorem, for example Gromov's own proof in Section 10.3 and the corollary on surfaces in $\mathbb{R}^4$ in Section 4.6. Some proofs also use a theorem that an earlier book states without proof, for example the Künneth formula in Section 7.8.
 
-When the text says that a question is open, it gives a date. In 2026 several preprints claimed answers to questions of this field. A preprint that no referee has read is named with its date, and no proof of the book uses it.
+When the text says that a question is open, it often gives a date. In 2026 several preprints claimed answers to questions of this field. A preprint of 2026 is named with its date, and no proof of the book uses it.
 
 Two sections show where a chapter meets another volume. They have the word "Link" in their heading, and they are at the ends of Chapters 7 and 12. No later section uses them.
 

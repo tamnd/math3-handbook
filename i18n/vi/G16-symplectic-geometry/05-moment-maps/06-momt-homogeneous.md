@@ -1,7 +1,7 @@
 ---
 title: "Các không gian thuần nhất"
 source: content/G16-symplectic-geometry/05-moment-maps/06-momt-homogeneous.md
-source_hash: "778937b1"
+source_hash: "c3f0c560"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $G$ tác động bắc cầu và symplectic lên một đa tạp symplectic 
 :::
 
 ::: proof
-Cho $x \in M$ và $\eta = \mu(x)$. Vì $\mu(g \cdot x) = g \cdot \eta$, ảnh là quỹ đạo $\mathcal{O}$ của $\eta$. Ánh xạ quỹ đạo $\pi_x \colon G \to M$ là một phép ngập (@thm:lgp-homogeneous), và $\mu \circ \pi_x$ là ánh xạ quỹ đạo $\pi_\eta \colon G \to \mathcal{O}$ của @lem:momt-orbit. Vậy $\mu \colon M \to \mathcal{O}$ trơn theo @cor:sie-characteristic. Nó đưa $\xi_M(x)$ đến $\xi \cdot \eta$, và theo @prop:momt-poisson-map và @eq:momt-kks
+Cho $x \in M$ và $\eta = \mu(x)$. Vì $\mu(g \cdot x) = g \cdot \eta$, ảnh là quỹ đạo $\mathcal{O}$ của $\eta$. Ánh xạ quỹ đạo $\pi_x \colon G \to M$ là một phép ngập (@thm:lgp-homogeneous, với phác thảo chứng minh trong G4), và $\mu \circ \pi_x$ là ánh xạ quỹ đạo $\pi_\eta \colon G \to \mathcal{O}$ của @lem:momt-orbit. Vậy $\mu \colon M \to \mathcal{O}$ trơn theo @cor:sie-characteristic. Nó đưa $\xi_M(x)$ đến $\xi \cdot \eta$, và theo @prop:momt-poisson-map và @eq:momt-kks
 $$ \omega(\xi_M, \zeta_M) = \langle\mu, [\xi, \zeta]\rangle = \omega_{\mathcal{O}}(\xi \cdot \mu, \zeta \cdot \mu) . $$
 Các trường $\xi_M$ sinh ra mỗi không gian tiếp xúc, vì $G$ tác động bắc cầu. Vậy $\mu^*\omega_{\mathcal{O}} = \omega$. Nếu $d\mu(\xi_M) = 0$ tại $x$, thì $\omega(\xi_M(x), \cdot) = 0$ và $\xi_M(x) = 0$. Vậy $d\mu_x$ là song ánh.
 
