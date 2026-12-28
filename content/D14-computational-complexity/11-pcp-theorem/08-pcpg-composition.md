@@ -18,7 +18,7 @@ For each $h \geq 1$ there are a constant $K_h$ and an algorithm in polynomial ti
 3. $\mathrm{UNSAT}(G') \geq \frac{1}{1600} \mathrm{UNSAT}(G)$.
 :::
 
-The loss of $1600$ does not depend on $h$. This is the reason for the whole construction: a large alphabet costs size, but no gap. @fig:pcpg-composition shows what happens to one edge. The replacement of large letters by letters of a fixed size is the [[alphabet-reduction|**alphabet reduction**]].
+The loss of $1600$ does not depend on $h$. This is the reason for the whole construction: a large alphabet costs size, but no gap. @fig:pcpg-composition shows what happens to one edge. The replacement of large letters by letters of a fixed size is the **alphabet reduction**.
 
 ::: figure fig:pcpg-composition {fig=d14-pcpg-composition width=0.95}
 One edge is replaced by a tester. The blocks of $u$ and $v$ hold long words, and the other edges at $u$ and $v$ use the same blocks.

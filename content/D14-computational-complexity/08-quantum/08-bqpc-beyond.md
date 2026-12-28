@@ -14,7 +14,7 @@ P. W. Shor's paper [@shor1997] gives a quantum algorithm with small error that f
 
 ## The forrelation of two functions
 
-For Simon's problem an $\mathrm{NP}$ machine can guess two words with the same value. We want a problem in which also guesses do not help. Let $f, g : \{0, 1\}^n \to \{1, -1\}$ be two functions. Their [[forrelation|**forrelation**]] is the number
+For Simon's problem an $\mathrm{NP}$ machine can guess two words with the same value. We want a problem in which also guesses do not help. Let $f, g : \{0, 1\}^n \to \{1, -1\}$ be two functions. Their **forrelation** is the number
 $$ \Phi(f, g) = 2^{-3n/2} \sum_{x, y \in \{0, 1\}^n} f(x) \, (-1)^{x \cdot y} \, g(y) . $$ {#eq:bqpc-forrelation}
 It compares $g$ with the function that we get from $f$ with Hadamard gates on all qubits. The sum has $4^n$ terms.
 

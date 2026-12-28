@@ -1,0 +1,12 @@
+key: buss1995a
+type: article
+authors: [Samuel R. Buss]
+title: "Relating the bounded arithmetic and polynomial time hierarchies"
+venue: Annals of Pure and Applied Logic
+volume: "75"
+number: "1-2"
+year: 1995
+pages: 67-77
+doi: 10.1016/0168-0072(94)00057-A
+open: false
+note: The hierarchy of theories of bounded arithmetic collapses if and only if the theory proves that the polynomial hierarchy collapses.

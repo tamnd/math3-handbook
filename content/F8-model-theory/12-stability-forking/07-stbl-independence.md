@@ -37,7 +37,7 @@ Let $\mathfrak{M}$ be a model, $a$ and $b$ tuples, and $B$ a small set.
 5. If $\lvert N \rvert \leq \lvert \mathcal{L} \rvert$, take $\mathfrak{M} = \mathfrak{N}$. Otherwise let $q = \operatorname{tp}(a / N)$. There are at most $\lvert \mathcal{L} \rvert$ formulas $d_q \varphi$, and each has finitely many parameters in $N$. By @thm:mstr-downward there is $\mathfrak{M} \preccurlyeq \mathfrak{N}$ that contains all of them, with $\lvert M \rvert \leq \lvert \mathcal{L} \rvert$. So the formulas $d_q \varphi$ are over $M$, and they define $p = \operatorname{tp}(a / M)$ as well. So $q$ is the heir of $p$.
 :::
 
-The picture behind rule 4 has the shape of two squares side by side, as in @fig:stbl-independence. If both squares are independent, then so is the large rectangle, and conversely.
+The picture behind rule 4 has the shape of two rectangles side by side, as in @fig:stbl-independence. If both small rectangles are independent, then so is the large one, and conversely.
 
 ::: figure fig:stbl-independence {fig=f8-stbl-independence width=0.95}
 On the left the rule of transitivity. The lower row grows from $M$ to $N$ to $N \cup B$, and the upper row has $a$ added. On the right algebraically closed $k$ and tuples $a$, $b$ with two and three independent entries. The number at an edge is a transcendence degree. Independence means that opposite edges have the same number. The drawing shows inclusions, not sizes.
@@ -79,7 +79,7 @@ In a totally transcendental theory each type over a model has Morley degree $1$.
 :::
 
 ::: proof
-Let $\varphi \in p$ have rank $\alpha = \operatorname{MR}(p)$ and degree $d = \operatorname{MD}(p)$. By @thm:morr-degree there are a small set $B \supseteq M$ and formulas $\varphi_1, \dots, \varphi_d$ over $B$ of rank $\alpha$, without common solutions in pairs, that imply $\varphi$. Each $\varphi_i$ lies in a type over $B$ of rank $\alpha$. As in the last proof this type extends $p$, so it is the heir of $p$. There is one heir, so $d = 1$.
+Let $\varphi \in p$ have rank $\alpha = \operatorname{MR}(p)$ and degree $d = \operatorname{MD}(p)$. By @thm:morr-degree there are a small set $B \supseteq M$ and formulas $\varphi_1, \dots, \varphi_d$ over $B$ of rank $\alpha$, without common solutions in pairs, that imply $\varphi$. Each $\varphi_i$ lies in a type over $B$ of rank $\alpha$. As in the proof of @prop:stbl-rank this type extends $p$, so it is the heir of $p$. There is one heir, so $d = 1$.
 :::
 
 ::: example ex:stbl-pairwise (Independent in pairs, but not together)

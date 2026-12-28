@@ -1,0 +1,11 @@
+key: buss1985
+type: inproceedings
+authors: [Samuel R. Buss]
+title: "The polynomial hierarchy and fragments of bounded arithmetic"
+booktitle: Proceedings of the Seventeenth Annual ACM Symposium on Theory of Computing
+publisher: ACM
+year: 1985
+pages: 285-290
+doi: 10.1145/22145.22177
+open: false
+note: The first report on the theories S and T of bounded arithmetic and their connection with the polynomial hierarchy.

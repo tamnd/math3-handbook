@@ -138,7 +138,7 @@ level: graduate
 prereqs: [P1, N3]
 pages: 475
 msc: [94A, 62B]
-status: writing
+status: released
 ```
 
 **Why read it.** Entropy measures how much a message can be compressed, and capacity measures how fast it can be sent through noise. Shannon proved in 1948 that both limits can be reached, and the proof (random codes, typical sets, Fano's inequality) is a method that statistics, combinatorics and learning theory now use. This volume is also the home of entropy for the rest of the library.
@@ -188,7 +188,7 @@ level: graduate
 prereqs: [P2, P8]
 pages: 452
 msc: [62F, 62C, 62G, 62E]
-status: writing
+status: released
 ```
 
 **Why read it.** Which estimator is best, and best in what sense? Mathematical statistics answers with decision theory and asymptotics: it gives lower bounds that no method can beat and shows which methods reach them. This volume is the base of every research volume on statistics in this shelf.

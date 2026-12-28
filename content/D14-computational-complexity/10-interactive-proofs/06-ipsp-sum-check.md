@@ -23,7 +23,7 @@ Let $g$ be a polynomial over $\mathbb{F}_p$ in $n$ variables with degree at most
 2. If the sum is not $c$, then for each prover the verifier accepts with probability at most $\frac{nd}{p}$.
 :::
 
-This is the [[sum-check-protocol|**sum-check protocol**]] of C. Lund, L. Fortnow, H. Karloff and N. Nisan [@lund1992].
+This is the **sum-check protocol** of C. Lund, L. Fortnow, H. Karloff and N. Nisan [@lund1992].
 
 ::: proof
 *The protocol.* Put $c_0 = c$. In round $i$ the points $r_1, \dots, r_{i-1}$ are known, and the present claim is that the polynomial
@@ -41,7 +41,7 @@ The first part shows that $\tilde{s}_i - s_i$ is not the zero polynomial. It has
 
 ## A formula becomes a polynomial
 
-The [[arithmetization|**arithmetization**]] of a formula replaces truth values by numbers, with $1$ for true and $0$ for false. The variable $x_i$ stays $x_i$, and
+The **arithmetization** of a formula replaces truth values by numbers, with $1$ for true and $0$ for false. The variable $x_i$ stays $x_i$, and
 $$ \lnot a \mapsto 1 - a , \qquad a \land b \mapsto a b , \qquad a \lor b \mapsto a + b - ab = 1 - (1-a)(1-b) . $$ {#eq:ipsp-arithmetic}
 The result $\hat\varphi$ is a polynomial that has the value of $\varphi$ at each point of $\{0, 1\}^n$. It also has values at all other points of $\mathbb{F}_p^n$. A clause contributes the degree $1$ to each of its variables, if no variable occurs twice in it. So for a CNF with $m$ clauses, $\hat\varphi$ has degree at most $m$ in each variable. The verifier puts numbers in and computes, and does not multiply it out.
 

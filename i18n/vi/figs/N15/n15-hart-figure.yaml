@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-hart-figure.py in Vietnamese.
+'(a)~the figure': '(a)~hình Hartogs'
+'(b)~the circle of integration': '(b)~đường tròn lấy tích phân'
+alt:
+  n15-hart-figure: "Hai hình. Bên trái: các trục |z| và |w| từ 0 đến 1. Một vùng hình chữ L được tô màu, gồm phần ở bên trái a và phần ở phía trên b. Một đường nét đứt ở độ cao c chạy ngang qua phần trên, từ cạnh này sang cạnh kia. Bên phải: mặt phẳng của w. Một hình vành khăn giữa các bán kính b và 1 được tô màu và chứa một đường tròn bán kính c. Chấm w nằm trong đĩa trống ở giữa."

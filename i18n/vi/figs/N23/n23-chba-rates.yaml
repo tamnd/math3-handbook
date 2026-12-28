@@ -1,0 +1,3 @@
+# The alt text of figs/N23/n23-chba-rates.py in Vietnamese.
+alt:
+  n23-chba-rates: "Lôgarit của sai số theo n từ 0 đến 50. Một dãy chấm đi xuống chậm, từ khoảng -0.9 đến -2.25. Sáu ô vuông đi xuống nhanh hơn, từ khoảng -1.1 tại n = 5 đến -4.4 tại n = 49. Một đường cong nét liền đi xuống nhanh nhất, từ khoảng -0.5 tại n = 1 đến -8.7 tại n = 50."

@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-inap-rounding.py in Vietnamese.
+alt:
+  d14-inap-rounding: "Bốn cột trên nền các đường nằm ngang ở các độ cao 0, K, 2K và cứ thế tới 8K. Các cột có các giá trị 297, 401, 498 và 612. Phần đậm của mỗi cột kết thúc tại một đường ngang, lần lượt ở 3K, 5K, 6K và 8K. Phía trên phần đậm, một phần nhạt kéo dài tới giá trị của cột. Phần nhạt cao gần bằng cả một bậc với 297, khoảng một phần tư bậc với 401, khoảng nửa bậc với 498, và không có với 612."

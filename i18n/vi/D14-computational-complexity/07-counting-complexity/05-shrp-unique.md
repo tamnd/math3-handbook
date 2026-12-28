@@ -1,7 +1,7 @@
 ---
 title: "Một phần tử còn lại"
 source: content/D14-computational-complexity/07-counting-complexity/05-shrp-unique.md
-source_hash: "0e1f22db"
+source_hash: "b7eee1f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Có một máy xác suất chạy trong thời gian đa thức biến mỗi côn
 2. nếu $\varphi$ thỏa được, thì $\psi$ có đúng một phép gán thỏa mãn với xác suất ít nhất là $\frac{1}{8n}$.
 :::
 
-Đây là [[valiant-vazirani-theorem|**định lý Valiant-Vazirani**]].
+Đây là **định lý Valiant-Vazirani**.
 
 ::: proof
 *Số phương trình.* Gọi $S \subseteq \{0, 1\}^n$ là tập các phép gán thỏa mãn $\varphi$. Nếu $1 \leq |S| \leq 2^n$, thì có một $k \in \{2, \dots, n + 1\}$ với $2^{k-2} \leq |S| \leq 2^{k-1}$: với $|S| = 1$ lấy $k = 2$, và với $|S| = 2^n$ lấy $k = n + 1$. Có $n$ số $k$ có thể chọn, kể cả khi $n = 1$. Máy đọc $L = \lceil \log n \rceil + 2$ đồng xu như một số, rồi lấy $k - 2$ là số dư của số này theo môđun $n$. Khi đó mỗi $k$ có xác suất ít nhất là $\frac1n - 2^{-L} \geq \frac1n - \frac{1}{4n} = \frac{3}{4n}$.

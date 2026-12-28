@@ -1,7 +1,7 @@
 ---
 title: "Đồng hồ"
 source: content/D14-computational-complexity/01-time-hierarchy/03-tihi-clocks.md
-source_hash: "44048b23"
+source_hash: "20f729b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Để dừng sau $T(n)$ bước, trước hết một máy phải tìm ra $T(n)$ lớn bao nhiêu, trong không quá khoảng $T(n)$ bước. Ta viết $\operatorname{bin}(m)$ cho cách viết nhị phân của $m \geq 1$ và $\ell(m) = \lfloor \log m \rfloor + 1$ cho độ dài của cách viết này.
 
 ::: definition def:tihi-constructible (Hàm dựng được theo thời gian) {lean="none: Mathlib chưa có những cận như vậy"}
-Một hàm $T \colon \mathbb{N} \to \mathbb{N}$ với $T(n) \geq n + 1$ là một [[time-constructible-function|**hàm dựng được theo thời gian**]] (time-constructible) nếu có một máy tính hàm này trong chính thời gian của nó. Điều này có nghĩa là trên mỗi đầu vào $x$, máy viết $\operatorname{bin}(T(|x|))$ lên băng đầu ra và dừng trong vòng $c \, T(|x|)$ bước, với một hằng số $c$.
+Một hàm $T \colon \mathbb{N} \to \mathbb{N}$ với $T(n) \geq n + 1$ là một **hàm dựng được theo thời gian** (time-constructible) nếu có một máy tính hàm này trong chính thời gian của nó. Điều này có nghĩa là trên mỗi đầu vào $x$, máy viết $\operatorname{bin}(T(|x|))$ lên băng đầu ra và dừng trong vòng $c \, T(|x|)$ bước, với một hằng số $c$.
 :::
 
 Các cận thường gặp đều thuộc loại này, vì phép cộng và phép nhân giữ nguyên tính chất đó.

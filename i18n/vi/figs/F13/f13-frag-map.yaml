@@ -1,0 +1,9 @@
+# The labels of figs/F13/f13-frag-map.py in Vietnamese.
+'$\text{bounded by } F_\alpha, \ \alpha < \varepsilon_0$': '$\text{bị chặn bởi } F_\alpha, \ \alpha < \varepsilon_0$'
+'$\text{bounded by } F_\alpha, \ \alpha < \omega^{\omega^\omega}$': '$\text{bị chặn bởi } F_\alpha, \ \alpha < \omega^{\omega^\omega}$'
+'$\text{bounded by } F_\alpha, \ \alpha < \omega^\omega$': '$\text{bị chặn bởi } F_\alpha, \ \alpha < \omega^\omega$'
+'$\text{the primitive recursive ones}$': '$\text{các hàm đệ quy nguyên thủy}$'
+'$\text{bounded by polynomials, } 2^x \text{ is not one}$': '$\text{bị chặn bởi đa thức, } 2^x \text{ thì không}$'
+'proves consistent': '\shortstack[l]{chứng minh\\phi mâu thuẫn}'
+alt:
+  f13-frag-map: "Một cột gồm bảy ô, lý thuyết mạnh nhất ở trên cùng: PA, I Sigma 3, I Sigma 2, B Sigma 2, I Sigma 1, PRA, I Sigma 0. Giữa PA và I Sigma 3 là một đường chấm chấm, các ô còn lại được nối bằng các đoạn thẳng. Bên cạnh mỗi ô là lớp hàm của lý thuyết ấy. Với PA: bị chặn bởi F alpha với alpha nhỏ hơn epsilon 0. Với I Sigma 3: alpha nhỏ hơn một tháp gồm ba omega. Với I Sigma 2: alpha nhỏ hơn omega lũy thừa omega. Tiếp theo, ba lần là các hàm đệ quy nguyên thủy, trong cùng một dải tô đậm. Ở dưới cùng là các hàm bị chặn bởi đa thức, trong đó không có 2 lũy thừa x. Ở bên phải có ba mũi tên gấp khúc vuông góc, mỗi mũi tên có dòng chữ nói rằng lý thuyết ở đầu mũi tên phía trên chứng minh lý thuyết ở đầu phía dưới phi mâu thuẫn. Chúng dẫn từ PA đến I Sigma 3, từ I Sigma 3 đến I Sigma 2, và từ I Sigma 2 đến I Sigma 1."

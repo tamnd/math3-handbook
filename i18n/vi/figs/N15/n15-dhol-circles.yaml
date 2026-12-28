@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-dhol-circles.py in Vietnamese.
+'(a)~the first circle': '(a)~đường tròn thứ nhất'
+'(b)~the second circle': '(b)~đường tròn thứ hai'
+alt:
+  n15-dhol-circles: "Hai hình phối cảnh của mặt phẳng z, được vẽ thành một hình bình hành. Bên trái: đường tròn đơn vị K_1 nằm trong mặt phẳng, và đĩa bên trong nó được tô màu. Bên phải: đường tròn đơn vị của mặt phẳng được vẽ bằng nét đứt. Đường cong kín K_2 nằm phía trên đường tròn này, cao ở phía bên phải và thấp hơn mặt phẳng ở phía bên trái. Những đoạn thẳng đứng mảnh nối hai đường cong với nhau."

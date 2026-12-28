@@ -14,8 +14,8 @@ By part 2 of @prop:hsev-osgood it is enough to show that each point of $\Omega$ 
 
 1. By induction $f$ is holomorphic in $z' = (z_1, \ldots, z_{n-1})$ together. Baire's theorem gives a thin polydisc on which $f$ is bounded. It is thin in $z'$ and has the full width in $z_n$.
 2. There $f$ is a power series in $z'$ whose coefficients $c_\nu(z_n)$ are holomorphic.
-3. For each fixed $z_n$ this series converges in a large polydisc. This gives an upper limit for the size of the coefficients at each point $z_n$.
-4. Hartogs' lemma makes this limit uniform. So the series is bounded on a large polydisc, which contains the given point.
+3. For each fixed $z_n$ this series converges in a large polydisc. This bounds the upper limit of $\lvert c_\nu(z_n) \rvert^{1/\lvert \nu \rvert}$ at each point $z_n$.
+4. Hartogs' lemma gives a slightly larger bound that is uniform for $z_n$ in a smaller disc. So the series is bounded on a large polydisc, which contains the given point.
 
 @fig:plsh-separate shows the three polydiscs.
 

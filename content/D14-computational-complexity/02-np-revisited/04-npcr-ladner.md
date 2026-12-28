@@ -2,7 +2,7 @@
 title: Ladner's theorem
 ---
 
-Let $\mathrm{P} \neq \mathrm{NP}$. A set in $\mathrm{NP}$ that is neither in $\mathrm{P}$ nor NP-complete is called an [[np-intermediate|**NP-intermediate set**]]. R. E. Ladner proved in 1975 that such sets exist [@ladner1975].
+Let $\mathrm{P} \neq \mathrm{NP}$. A set in $\mathrm{NP}$ that is neither in $\mathrm{P}$ nor NP-complete is called an **NP-intermediate set**. R. E. Ladner proved in 1975 that such sets exist [@ladner1975].
 
 Padding can change how hard a set is. If we write $2^n$ ones after each formula with $n$ letters, then there is enough time to try all assignments, and the padded set is in $\mathrm{P}$. If we write only $n^5$ ones, the padded set is still NP-complete. We want an amount of padding between these two for which the set is neither. A function finds it by looking at the set while the set is under construction.
 
@@ -10,7 +10,7 @@ Padding can change how hard a set is. If we write $2^n$ ones after each formula 
 If $\mathrm{P} \neq \mathrm{NP}$, then there is an NP-intermediate set.
 :::
 
-This is [[ladner-theorem|**Ladner's theorem**]]. For the proof we pad each formula $\varphi$ with $n = |\varphi| \geq 1$ letters by $n^{H(n)}$ ones:
+This is **Ladner's theorem**. For the proof we pad each formula $\varphi$ with $n = |\varphi| \geq 1$ letters by $n^{H(n)}$ ones:
 $$ S = \{ \varphi \, 0 \, 1^{n^{H(n)}} : \varphi \in \mathrm{SAT}, \ |\varphi| = n \} . $$ {#eq:npcr-ladner-set}
 While $H(n)$ stays the same, the padding is polynomial. When $H$ grows, it exceeds each polynomial. The function $H$ watches the machines $P_1, P_2, \dots$ of @prop:tihi-clocked-list, which decide exactly the sets in $\mathrm{P}$. It grows by $1$ each time that the next machine has made a mistake on $S$.
 

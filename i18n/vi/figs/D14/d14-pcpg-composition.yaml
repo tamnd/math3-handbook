@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-pcpg-composition.py in Vietnamese.
+'$\text{tester for } e$': '$\text{bộ kiểm tra cho } e$'
+'$\text{block of } u\text{: } H(a)$': '$\text{khối của } u\text{: } H(a)$'
+'$\text{block of } v\text{: } H(b)$': '$\text{khối của } v\text{: } H(b)$'
+alt:
+  d14-pcpg-composition: "Bên trái: một đồ thị có hai đỉnh u và v là hai điểm lớn. Một đường đậm được tô màu với chữ e nối hai đỉnh này, và mỗi đỉnh có thêm hai đường màu xám tới các đỉnh khác không được vẽ. Một mũi tên dẫn tới hình bên phải. Bên phải: hai đỉnh bây giờ là hai hàng, mỗi hàng tám ô, gồm khối của u với từ dài H(a) và khối của v với từ dài H(b). Giữa hai khối là một hộp được tô màu với nhãn “bộ kiểm tra cho e”. Trong hộp có bốn hình vuông nhỏ là các đỉnh kiểm tra, và bên dưới chúng là một hàng ô, tức là chứng minh bổ sung. Các đường màu nối hai trong bốn đỉnh kiểm tra với các ô thuộc khối của u và nối hai đỉnh còn lại với các ô thuộc khối của v. Từ mỗi đỉnh kiểm tra có một đường tới chứng minh bổ sung, thay cho chín vị trí khác của đỉnh đó. Bốn ô được đọc được tô màu. Các đường màu xám đi lên từ hai ô của mỗi khối. Chúng thuộc về các bộ kiểm tra của những cạnh khác tại u và v, không được vẽ ở đây."

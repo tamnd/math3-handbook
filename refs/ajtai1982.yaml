@@ -9,4 +9,4 @@ year: 1982
 pages: 9-12
 doi: 10.1016/S0304-0208(08)73484-4
 open: false
-note: Proves that a graph with n vertices and m >= 4n edges has at least c m^3/n^2 crossings in every drawing in the plane, the crossing lemma.
+note: Proves that a graph with n vertices and m >= 4n edges has at least c m\^3/n\^2 crossings in every drawing in the plane, the crossing lemma.

@@ -4,15 +4,15 @@ title: Public coins
 
 ## Arthur and Merlin
 
-L. Babai gave names to the two players when the coins are open [@babai1985]. King Arthur tosses coins and has polynomial time. The wizard Merlin can compute everything, and can lie. In a [[public-coin-protocol|**protocol with public coins**]] each message of Arthur consists of all the coins that he has tossed since his last message. After the last message a deterministic machine reads the input and all messages and decides in polynomial time. So Merlin knows all of Arthur's coins of the past, and none of the future.
+L. Babai gave names to the two players when the coins are open [@babai1985]. King Arthur tosses coins and has polynomial time. The wizard Merlin can compute everything, and can lie. In a **protocol with public coins** each message of Arthur consists of all the coins that he has tossed since his last message. After the last message a deterministic machine reads the input and all messages and decides in polynomial time. So Merlin knows all of Arthur's coins of the past, and none of the future.
 
 Two orders of two messages give two classes.
 
 ::: definition def:ipsp-am (MA and AM) {lean="none: Mathlib has no classes defined by coins"}
 Let $A$ be a set, $q$ a polynomial with $q(n) \geq 1$, and $D \in \mathrm{P}$. For an input $x$ of length $n$, let $r$ be uniform in $\{0, 1\}^{q(n)}$, and let $y$ run through $\{0, 1\}^{q(n)}$.
 
-1. $A$ is in the [[merlin-arthur-class|**class MA**]] if for some $q$ and $D$: for $x \in A$ there is a $y$ with $\Pr_r[\langle x, r y \rangle \in D] \geq \frac23$, and for $x \notin A$ each $y$ has $\Pr_r[\langle x, r y \rangle \in D] \leq \frac13$.
-2. $A$ is in the [[arthur-merlin-class|**class AM**]] if for some $q$ and $D$: the probability over $r$ that some $y$ has $\langle x, r y \rangle \in D$ is at least $\frac23$ for $x \in A$, and at most $\frac13$ for $x \notin A$.
+1. $A$ is in the **class MA** if for some $q$ and $D$: for $x \in A$ there is a $y$ with $\Pr_r[\langle x, r y \rangle \in D] \geq \frac23$, and for $x \notin A$ each $y$ has $\Pr_r[\langle x, r y \rangle \in D] \leq \frac13$.
+2. $A$ is in the **class AM** if for some $q$ and $D$: the probability over $r$ that some $y$ has $\langle x, r y \rangle \in D$ is at least $\frac23$ for $x \in A$, and at most $\frac13$ for $x \notin A$.
 :::
 
 In $\mathrm{MA}$ Merlin writes first and Arthur then tests the message with coins. In $\mathrm{AM}$ Arthur sends the coins first, so Merlin's $y$ may depend on $r$. We say that $y$ is *good for* $r$ if $\langle x, ry \rangle \in D$. The words $r$ and $y$ may also have two different polynomial lengths: fill up the shorter one, and let $D$ ignore the added letters. If Arthur ignores his coins, we get $\mathrm{NP} \subseteq \mathrm{MA}$, and if he ignores Merlin's message, we get $\mathrm{BPP} \subseteq \mathrm{MA}$. Both classes are in $\mathrm{IP}$. For $\mathrm{AM}$ the verifier sends its coins as its question. For $\mathrm{MA}$ it asks an empty question and then tests the answer with its coins.

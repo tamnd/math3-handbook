@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.86pt" height="164.04pt" viewBox="0 0 314.86 164.04">
 <!-- figure f8-stbl-good from figs/F8/f8-stbl-good.py, function good; fig:stbl-good -->
-<metadata id="m3-figure">{"name": "f8-stbl-good", "source": "figs/F8/f8-stbl-good.py", "function": "good", "labels": ["fig:stbl-good"], "sha256": "9b85202ae02071edfb067b5cafe317cf350bcc6b4872f9ef2e2f78402c0953c8", "alt": "Two square tables. The left one has four full blocks of ten by ten cells along the diagonal, with empty cells on the diagonal itself, and all other cells are empty. In the right one the cells above the diagonal are full and form a staircase with forty steps."}</metadata>
+<metadata id="m3-figure">{"name": "f8-stbl-good", "source": "figs/F8/f8-stbl-good.py", "function": "good", "labels": ["fig:stbl-good"], "sha256": "a26a96ebe2f9595cf679184b6a0bf42a63c0914de909c120724f55db8571b121", "alt": "Two square tables. The left one has four full blocks of ten by ten cells along the diagonal, with empty cells on the diagonal itself, and all other cells are empty. In the right one the cells above the diagonal are full and form a staircase of length forty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

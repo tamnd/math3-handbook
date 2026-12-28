@@ -5,7 +5,7 @@ title: Odd and even
 Take only the last binary digit of a count. The question "is the number of certificates odd?" has better rules than the question "is there a certificate?".
 
 ::: definition def:shrp-parity (The class ⊕P) {lean="none: Mathlib has no class of counting functions"}
-The [[parity-p-class|**class ⊕P**]] is the set of all $A \subseteq \{0, 1\}^*$ for which there is an $f \in \mathrm{\#P}$ such that $x \in A$ if and only if $f(x)$ is odd. We write $\mathrm{\oplus P}$ in formulas.
+The **class ⊕P** is the set of all $A \subseteq \{0, 1\}^*$ for which there is an $f \in \mathrm{\#P}$ such that $x \in A$ if and only if $f(x)$ is odd. We write $\mathrm{\oplus P}$ in formulas.
 :::
 
 So $\mathrm{P} \subseteq \mathrm{\oplus P}$: take $f(x) = 1$ for $x \in A$ and $f(x) = 0$ otherwise. By @thm:shrp-sharp-sat each set in $\mathrm{\oplus P}$ is reducible to the set of the 3-CNFs with an odd number of satisfying assignments.

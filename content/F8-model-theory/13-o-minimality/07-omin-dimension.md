@@ -108,6 +108,6 @@ There is a converse. If the structure expands a real closed field, two definable
 ::: check chk:omin-dimension
 
 1. Compute $\dim X$ and $E(X)$ for the set $X$ of all $(x, y) \in \mathbb{R}^2$ with $xy = 0$.
-2. Is there a definable bijection between the circle and the half-open interval $[0, 1)$ that is not excluded by dimension and Euler characteristic?
+2. Do dimension and Euler characteristic exclude a definable bijection between the circle and the half-open interval $[0, 1)$? Is there one?
 3. Show that $E(X \setminus \{a\}) = E(X) - 1$ for each $a \in X$, and compute $E$ for the plane without two points.
 :::

@@ -1,0 +1,5 @@
+# The labels of figs/N15/n15-aset-image.py in Vietnamese.
+'(a)~the image of a polydisc': '(a)~ảnh của một đa đĩa'
+'(b)~the image of $\mathbb{C}^2$': '(b)~ảnh của $\mathbb{C}^2$'
+alt:
+  n15-aset-image: "Bên trái: hai tam giác được tô màu, một ở bên phải và một ở bên trái điểm 0, có các cạnh nét đứt và gặp nhau tại điểm 0 được tô đặc. Bên phải: cả hình vuông được tô màu trừ trục đứng nét đứt, và điểm 0 trên trục này được tô đặc."

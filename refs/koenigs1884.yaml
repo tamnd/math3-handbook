@@ -9,4 +9,4 @@ pages: S3-S41
 doi: 10.24033/asens.247
 url: http://www.numdam.org/item/ASENS_1884_3_1__S3_0/
 open: true
-note: In French. Solves Schröder's equation φ(f(x)) = λ φ(x) near a fixed point with multiplier 0 < |λ| < 1, by the limit of f^n(x)/λ^n, and shows that the solution is analytic and unique up to a constant factor.
+note: In French. Solves Schröder's equation φ(f(x)) = λ φ(x) near a fixed point with multiplier 0 < |λ| < 1, by the limit of f\^n(x)/λ\^n, and shows that the solution is analytic and unique up to a constant factor.

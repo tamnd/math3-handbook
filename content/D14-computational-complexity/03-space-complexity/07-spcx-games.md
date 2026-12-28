@@ -15,7 +15,7 @@ So the question who can win such a game is PSPACE-complete, by @thm:spcx-tqbf.
 In a game for children, one player says the name of a place. The next name must start with the last letter of the name before: Hanoi, Istanbul, London, Nairobi. No name can be used twice. The first player who finds no name loses.
 
 ::: definition def:spcx-geography (Generalized geography) {lean="none: Mathlib has no such game"}
-Let $G$ be a finite directed graph and $s$ a vertex. A token stands on $s$, and $s$ is *visited*. Two players, I and II, move in turn, and I begins. A move takes the token along an edge to a vertex that is not yet visited, and this vertex is then visited. A player who cannot move loses. [[generalized-geography|**Generalized geography**]] is the set of all $\langle G, s \rangle$ for which I has a winning plan.
+Let $G$ be a finite directed graph and $s$ a vertex. A token stands on $s$, and $s$ is *visited*. Two players, I and II, move in turn, and I begins. A move takes the token along an edge to a vertex that is not yet visited, and this vertex is then visited. A player who cannot move loses. **Generalized geography** is the set of all $\langle G, s \rangle$ for which I has a winning plan.
 :::
 
 ::: theorem thm:spcx-geography (Geography is PSPACE-complete) {lean="none: Mathlib has no space classes"}

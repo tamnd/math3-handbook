@@ -15,14 +15,18 @@ while step(RUN[-1]):
     RUN.append(step(RUN[-1]))
 assert RUN == [60, 30, 15, 5]
 
-LEFT = ["Suppose: no $d$ satisfies $P$.", "No $d \\leq k$ divides $n$,", "by induction on $k$.", "But $n$ divides $n$:"]
-RIGHT = ["Theorem: if $P(d)$, then $C$.", "Each $d \\leq k$ that divides $n$", "gives $C$, by induction on $k$.", "And $n$ divides $n$:"]
+LEFT = ["Suppose: no $d$ satisfies $P$.", "No $d$ with $2 \\leq d \\leq k$ divides $n$,", "by induction on $k$.",
+        "But $n$ divides $n$:"]
+RIGHT = ["Theorem: if $P(d)$, then $C$.", "Each $d$ with $2 \\leq d \\leq k$ that divides $n$",
+         "gives $C$, by induction on $k$.", "And $n$ divides $n$:"]
 
 HI = 2.1
-ALT = ("Two columns. The left column has the title: before. Its lines are: suppose that no d satisfies P; no d up to k divides n, by "
-       "induction on k; but n divides n; and at the end a shaded box with the sign for falsity. The right column has the title: after. Its lines "
-       "are: theorem, if P of d then C; each d up to k that divides n gives C, by induction on k; and n divides n; and at the end a "
-       "shaded box with C. Below the right column is the chain 60, 30, 15, 5 with arrows, and below the 5 the label P(5).")
+ALT = ("Two columns. The left column has the title: before. Its lines are: suppose that no d satisfies P; no d "
+       "from 2 to k divides n, by induction on k; but n divides n; and at the end a shaded box with the sign for "
+       "falsity. The right column has the title: after. Its lines are: theorem, if P of d then C; each d from 2 "
+       "to k that divides n gives C, by induction on k; and n divides n; and at the end a shaded box with C. "
+       "Below stand the words: the program for 60; and the chain 60, 30, 15, 5 with arrows, and below the 5 the "
+       "label P(5).")
 
 
 @figure("f13-dial-friedman", size=(FULL, HI), alt=ALT)

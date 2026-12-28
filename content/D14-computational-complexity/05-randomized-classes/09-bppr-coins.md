@@ -2,7 +2,7 @@
 title: Do coins help?
 ---
 
-Freivalds' test tosses $n$ coins, the walk of @thm:bppr-walk tosses more than $n^4$. How many of them are needed? [[derandomization|**Derandomization**]] is the attempt to replace the coins of a machine by a deterministic computation, without much loss of time. When there are few coins, this is easy.
+Freivalds' test tosses $n$ coins, the walk of @thm:bppr-walk tosses more than $n^4$. How many of them are needed? **Derandomization** is the attempt to replace the coins of a machine by a deterministic computation, without much loss of time. When there are few coins, this is easy.
 
 ::: proposition prop:bppr-log-coins (A machine with few coins) {lean="none: Mathlib has no machines that toss coins"}
 Let $c \geq 1$ be an integer. Let $A$ be a set in $\mathrm{BPP}$, or in $\mathrm{PP}$, that has a machine as in @def:bppr-classes which tosses at most $c \log n + c$ coins on each path, on inputs of length $n \geq 1$. Then $A \in \mathrm{P}$.

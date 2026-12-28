@@ -22,10 +22,10 @@ sign = lambda u, v: (u > v) - (u < v)
 for j, k in product(range(N), repeat=2):
     assert (place(j) == place(k)) == all(sign(j, x) == sign(k, x) for x in X)
 
-ALT = ("Fourteen points in a row, the elements of a part of a well-order. Three of them are filled and named x_0, "
-       "x_1, x_2: they are the elements of X. Above the row stands the tuple j with three entries: the first between "
-       "x_0 and x_1, the second equal to x_1, the third after x_2. Below the row stands the tuple j' with entries in "
-       "the same gaps.")
+ALT = ("Fourteen points in a row, the elements of a part of a well-order. Three of them are filled and named "
+       "x_0, x_1, x_2: they are the elements of X. Above the row stands the tuple j with three entries: the "
+       "first between x_0 and x_1, the second equal to x_1, the third after x_2. Below the row stands the tuple "
+       "j' with entries in the same places.")
 
 
 @figure("f8-mcat-few-types", size=(FULL * 0.95, 1.9), alt=ALT)

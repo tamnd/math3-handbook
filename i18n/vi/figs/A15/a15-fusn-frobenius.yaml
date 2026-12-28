@@ -1,0 +1,10 @@
+# The labels of figs/A15/a15-fusn-frobenius.py in Vietnamese.
+'$p\text{-nilpotent}$': '$p\text{-lũy linh}$'
+'$p\text{-groups}$': '$\text{các }p\text{-nhóm}$'
+'controls fusion': 'kiểm soát fusion'
+'fused elements are': 'hai phần tử fusion'
+'$\text{conjugate in }P$': '$\text{thì liên hợp trong }P$'
+'Alperin': 'Alperin'
+'focal subgroup': 'nhóm con tiêu điểm'
+alt:
+  a15-fusn-frobenius: 'Năm khung có số và các mũi tên theo một vòng. Hàng trên: 1, G là p-lũy linh; 2, mọi N_G(Q) là p-lũy linh; 3, mọi N_G(Q)/C_G(Q) là p-nhóm. Hàng dưới: 5, hai phần tử fusion thì liên hợp trong P, ở bên trái; 4, P kiểm soát fusion, ở bên phải. Các mũi tên đi từ 1 đến 2, 2 đến 3, 3 đến 4 với chữ Alperin, 4 đến 5, và một mũi tên dày từ 5 đến 1 với các chữ nhóm con tiêu điểm.'

@@ -10,7 +10,7 @@ The question "is $\alpha(G) = k$?" of @sec:phie-opening joins a statement in $\m
 The class $\mathrm{DP}$ consists of the sets $L_1 \cap L_2$ with $L_1 \in \mathrm{NP}$ and $L_2 \in \mathrm{coNP}$.
 :::
 
-This is the [[complexity-class-dp|**class DP**]]. It contains $\mathrm{NP}$ and $\mathrm{coNP}$, since $L_2$ or $L_1$ may be the set of all words. A machine asks one question for $L_1$ and one for the complement of $L_2$, so $\mathrm{DP} \subseteq \mathrm{P}^{\mathrm{NP}}$.
+This is the **class DP**. It contains $\mathrm{NP}$ and $\mathrm{coNP}$, since $L_2$ or $L_1$ may be the set of all words. A machine asks one question for $L_1$ and one for the complement of $L_2$, so $\mathrm{DP} \subseteq \mathrm{P}^{\mathrm{NP}}$.
 
 ::: pitfall pit:phie-dp (DP is not NP intersected with coNP)
 A set of $\mathrm{NP} \cap \mathrm{coNP}$ is in both classes. A set of $\mathrm{DP}$ is an intersection of two sets, one from each class. Since $\mathrm{DP}$ contains $\mathrm{NP}$, the two classes are equal exactly if $\mathrm{NP} = \mathrm{coNP}$.

@@ -10,7 +10,7 @@ The tree is the same as before. But now other degrees are right. The start and t
 $$ A, B, H, F, C, B, E, D, G \qquad \text{with } 31 + 14 = 45 \text{ km}. $$
 The shortcut leaves out the second visit of B. The path A, B, H, F, C, E, D, G has 45 km again, because the way from C to E goes through B anyway. The best path has 33 km. For the end H instead of G, the wrong towns are F and G. The walk costs $31 + 6 = 37$, and the best path costs 33 again.
 
-This is the algorithm of Hoogeveen [@hoogeveen1991]. Its ratio is worse than $\frac32$. The reason is the matching. The vertices of $W$ cut a round trip into two matchings, but they cut a path into one matching and a rest that does not touch all of $W$.
+This is the algorithm of Hoogeveen [@hoogeveen1991]. Its ratio is worse than $\frac32$. The reason is the matching. The wrong vertices cut a round trip into two matchings, but they cut a path into one matching and a rest that does not touch all of them.
 
 ::: theorem thm:trsp-path (Hoogeveen 1991) {lean="none: Mathlib has no minimum spanning trees or matchings with costs; checked by the Go tests"}
 Let $c$ be the costs of a metric instance on $V$, and let $s \neq t$ be two vertices. Find a cheapest spanning tree $T$. Let $W$ be the set of the vertices whose degree in $T$ has the wrong parity: an even degree for $s$ and $t$, an odd degree for the other vertices. Add a cheapest perfect matching $M$ on $W$, follow an Euler walk from $s$ to $t$, and take shortcuts. The result is a path from $s$ to $t$ through all vertices. Its cost is at most $\frac53$ times the smallest cost of such a path.

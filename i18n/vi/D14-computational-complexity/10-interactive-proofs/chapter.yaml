@@ -1,0 +1,9 @@
+title: "Chứng minh tương tác và IP = PSPACE"
+budget: 34
+concepts: [complexity-class-ip, graph-non-isomorphism-problem, arthur-merlin-class, merlin-arthur-class, public-coin-protocol, set-lower-bound-protocol, sum-check-protocol, arithmetization, shamir-theorem, linearization-operator, multi-prover-interactive-proof]
+figures: [d14-ipsp-graphs, d14-ipsp-rounds, d14-ipsp-game-tree, d14-ipsp-swap, d14-ipsp-classes, d14-ipsp-hash, d14-ipsp-sum-check, d14-ipsp-cheat, d14-ipsp-operators]
+sources: [arora2009, goldreich2008, babai1985, goldwassersipser1986, boppanahastadzachos1987, babaimoran1988, benor1988, fortnowsipser1988, goldwassermicalirackoff1989, babaifortnowlund1991, gmw1991, lund1992, shamir1992, shen1992, goldwasserkalairothblum2015, jinatarajan2021, babai2016]
+source: content/D14-computational-complexity/10-interactive-proofs/chapter.yaml
+source_hash: "1f93e2b7"
+translator: agent
+reviewed_by: ""

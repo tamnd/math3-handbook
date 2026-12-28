@@ -5,12 +5,12 @@ title: Circuits and advice
 ## Circuits
 
 ::: definition def:ckts-circuit (Boolean circuit) {lean="none: Mathlib has no Boolean circuits"}
-Let $n \geq 0$. A [[boolean-circuit|**Boolean circuit**]] $C$ with $n$ inputs is a finite sequence of *gates* $g_1, \dots, g_s$ and a list of *outputs*. Its *nodes* are the constants $0$ and $1$, the inputs $x_1, \dots, x_n$ and the gates. Each gate $g_i$ has a *type*, which is one of the $16$ functions $\{0, 1\}^2 \to \{0, 1\}$, and an ordered pair of nodes that are constants, inputs or gates $g_j$ with $j < i$. The two nodes may be equal. The outputs are nodes. If nothing else is said, there is one output.
+Let $n \geq 0$. A **Boolean circuit** $C$ with $n$ inputs is a finite sequence of *gates* $g_1, \dots, g_s$ and a list of *outputs*. Its *nodes* are the constants $0$ and $1$, the inputs $x_1, \dots, x_n$ and the gates. Each gate $g_i$ has a *type*, which is one of the $16$ functions $\{0, 1\}^2 \to \{0, 1\}$, and an ordered pair of nodes that are constants, inputs or gates $g_j$ with $j < i$. The two nodes may be equal. The outputs are nodes. If nothing else is said, there is one output.
 
 For $x \in \{0, 1\}^n$ each node has a *value*. A constant has its own value, and the input $x_i$ has the $i$-th letter of $x$. A gate applies its type to the values of its two nodes. The value $C(x)$ is the value of the output.
 
-1. The [[circuit-size|**size of a circuit**]] is its number $s$ of gates. The *size of a function* $f \colon \{0, 1\}^n \to \{0, 1\}$ is the least size of a circuit with $C(x) = f(x)$ for all $x$.
-2. Constants and inputs have the depth $0$. A gate has the depth $1 + \max(d, d')$, if its nodes have the depths $d$ and $d'$. The [[circuit-depth|**depth of a circuit**]] is the largest depth of a node.
+1. The **size of a circuit** is its number $s$ of gates. The *size of a function* $f \colon \{0, 1\}^n \to \{0, 1\}$ is the least size of a circuit with $C(x) = f(x)$ for all $x$.
+2. Constants and inputs have the depth $0$. A gate has the depth $1 + \max(d, d')$, if its nodes have the depths $d$ and $d'$. The **depth of a circuit** is the largest depth of a node.
 :::
 
 Constants, inputs and copies of values are free. A negation is a gate and costs $1$, but the next gate can often contain it: $a \wedge \neg b$ is one gate. This is the measure of @sec:ckts-opening, and all bounds of the chapter use it. With only the gates $\wedge$, $\vee$ and $\neg$, the size grows by a factor of at most $4$, since for example $a \oplus b = (a \vee b) \wedge \neg (a \wedge b)$.
@@ -22,7 +22,7 @@ The formulas of @sec:npcr-short count clauses. A gate says that $u = o(a, b)$ fo
 ## One circuit for each length
 
 ::: definition def:ckts-p-poly (The class P/poly) {lean="none: Mathlib has no Boolean circuits"}
-A *family of circuits* is a sequence $C_0, C_1, C_2, \dots$, where $C_n$ has $n$ inputs. It *decides* the set $A \subseteq \{0, 1\}^*$ if $C_n(x) = 1$ holds exactly if $x \in A$, for all $n$ and all words $x$ of length $n$. The family has *polynomial size* if there is a $k$ such that $C_n$ has at most $n^k + k$ gates for all $n$. The [[p-poly-class|**class P/poly**]], written $\mathrm{P/poly}$, is the class of all sets that a family of polynomial size decides.
+A *family of circuits* is a sequence $C_0, C_1, C_2, \dots$, where $C_n$ has $n$ inputs. It *decides* the set $A \subseteq \{0, 1\}^*$ if $C_n(x) = 1$ holds exactly if $x \in A$, for all $n$ and all words $x$ of length $n$. The family has *polynomial size* if there is a $k$ such that $C_n$ has at most $n^k + k$ gates for all $n$. The **class P/poly**, written $\mathrm{P/poly}$, is the class of all sets that a family of polynomial size decides.
 :::
 
 The definition does not ask how to find $C_n$. The name comes from a second description, in which a machine gets a help that depends only on the length of the input.
@@ -34,7 +34,7 @@ For $A \subseteq \{0, 1\}^*$ the following are equivalent.
 2. There are a set $D \in \mathrm{P}$, a polynomial $q$ and words $a_0, a_1, a_2, \dots$ with $|a_n| \leq q(n)$ such that $x \in A \iff \langle x, a_{|x|} \rangle \in D$ for all words $x$.
 :::
 
-The word $a_n$ is the [[advice-string|**advice**]] for the length $n$. For a class $\mathcal{C}$ in the place of $\mathrm{P}$, Condition 2 defines the class $\mathcal{C}/\mathrm{poly}$. The theorem needs circuits that simulate a machine. We cut the run of the machine into small blocks that all look the same.
+The word $a_n$ is the **advice** for the length $n$. For a class $\mathcal{C}$ in the place of $\mathrm{P}$, Condition 2 defines the class $\mathcal{C}/\mathrm{poly}$. The theorem needs circuits that simulate a machine. We cut the run of the machine into small blocks that all look the same.
 
 ::: lemma lem:ckts-table (The circuit of a table) {lean="none: Mathlib has no Boolean circuits"}
 Let $M$ be a machine of F5 with one tape. There is a constant $c$ such that for all $n \geq 0$ and $t \geq 1$ there is a circuit $C_{n,t}$ with $n$ inputs and at most $c \, t^2$ gates. It has $C_{n,t}(x) = 1$ exactly if $M$ halts on $x$ after at most $t$ steps with a $1$ under its head. A machine computes a code of $C_{n,t}$ from $1^n$ and $1^t$ in space $O(\log (n + t))$.

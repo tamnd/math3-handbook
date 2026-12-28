@@ -86,7 +86,7 @@ Here $q^{-12\delta} \ge q^{-\varepsilon/2}$. The logarithm costs little: $\log(q
 *The character $\chi_1$ itself.* The number $L(1, \chi_1)$ is positive. If we replace $C$ by the smaller one of $C$ and $L(1, \chi_1) \, q_1^\varepsilon$, then @eq:ansg-siegel also holds for $\chi = \chi_1$.
 :::
 
-This is [[siegel-theorem-l-functions|**Siegel's theorem on L-functions**]].
+This is **Siegel's theorem on L-functions**.
 
 ::: example ex:ansg-quarter (The two cases for one quarter)
 Let $\varepsilon = \frac14$, so $\delta = \frac{1}{96}$. The question is whether some $L(s, \chi)$ has a zero with $1 - \frac{1}{96} \le s < 1$.

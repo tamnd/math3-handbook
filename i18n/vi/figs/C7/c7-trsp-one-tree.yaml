@@ -1,0 +1,5 @@
+# The labels of figs/C7/c7-trsp-one-tree.py in Vietnamese.
+'(a)~no prices, 28 km': '(a)~không có giá, 28 km'
+'(b)~with prices, 32 km': '(b)~có giá, 32 km'
+alt:
+  c7-trsp-one-tree: 'Sáu thị trấn từ C đến H vẽ hai lần, với độ dài của các cạnh được vẽ. (a) Các cạnh DE, EH, CD, CF, DG và FG, 28 km. Ba cạnh gặp nhau ở D, và H có một cạnh. (b) Cạnh CD được thay bằng cạnh CH có độ dài 9, và sáu cạnh lập thành một chuyến đi vòng dài 32 km. Giá là 2 ở D, -2 ở H và 0 ở các thị trấn khác.'

@@ -35,7 +35,7 @@ for _T in TS:
         assert np.isclose(left_side(first, _T, _x, lambda s: 3 / 8 * np.exp(-s), lambda s: 3 / 8 * np.exp(s)), 1, atol=1e-5)
         assert np.isclose(left_side(second, _T, _x, lambda s: 0 * s, lambda s: 2 * np.exp(s)), math.exp(-_x), atol=1e-5)
 
-ALT = ("Two panels over x from 0 to 8. Left, three thin arches start between the heights 1.5 and 2 at x = 0 and end at the same height at "
+ALT = ("Two panels, left over x from 0 to 8 and right over x from 0 to 5. Left, three thin arches start between the heights 1.5 and 2 at x = 0 and end at the same height at "
        "x = 2, 4 and 8. The longer the interval, the closer is the first part of the arch to a thick curve that rises from 2 to "
        "4. Right, three thin curves start at the heights 5, 9 and 17 and decrease. The curve for a larger T is higher everywhere.")
 assert np.allclose([second(T, 0) for T in TS], [5, 9, 17])

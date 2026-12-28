@@ -1,0 +1,12 @@
+key: parikh1971
+type: article
+authors: [Rohit Parikh]
+title: "Existence and feasibility in arithmetic"
+venue: The Journal of Symbolic Logic
+volume: "36"
+number: "3"
+year: 1971
+pages: 494-508
+doi: 10.2307/2269958
+open: false
+note: Introduces arithmetic with induction for bounded formulas and shows that its existence theorems have bounds that are terms.

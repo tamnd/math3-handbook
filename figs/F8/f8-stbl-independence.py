@@ -1,4 +1,4 @@
-"""F8, Chapter 12, fig:stbl-independence. Transitivity as two squares, and a square of fields.
+"""F8, Chapter 12, fig:stbl-independence. Transitivity as two rectangles, and a rectangle of fields.
 
 The tuples of the right picture are a = (s, t) and b = (u, v, w) with five independent elements. The program counts the
 transcendence degree of each field as the number of its independent generators and prints the differences at the edges.
@@ -12,9 +12,9 @@ assert EDGE["k", "k(a)"] == EDGE["k(b)", "k(a,b)"] == 2
 assert EDGE["k", "k(b)"] == EDGE["k(a)", "k(a,b)"] == 3
 assert len(GEN["k(a,b)"]) == 5
 
-ALT = ("On the left a rectangle made of two squares. The lower corners are M, N and N with B, the upper corners are the "
-       "same sets with a. On the right a square with the corners k, k(a), k(b) and k(a,b). Its two vertical edges carry "
-       "the number 2 and its two horizontal edges the number 3.")
+ALT = ("On the left a rectangle made of two smaller rectangles. The lower corners are M, N and N with B, the "
+       "upper corners are the same sets with a. On the right a rectangle with the corners k, k(a), k(b) and "
+       "k(a,b). Its two vertical edges carry the number 2 and its two horizontal edges the number 3.")
 
 
 @figure("f8-stbl-independence", size=(FULL * 0.95, 1.95), alt=ALT)

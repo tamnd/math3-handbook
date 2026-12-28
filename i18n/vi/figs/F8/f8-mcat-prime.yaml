@@ -1,0 +1,4 @@
+# The labels of figs/F8/f8-mcat-prime.py in Vietnamese.
+'not in the image': 'không thuộc ảnh'
+alt:
+  f8-mcat-prime: "Hai hàng. Hàng trên là mô hình M: một khung tô màu A, rồi ba điểm a_0, a_1, a_2, rồi dấu ba chấm. Các đường viền lồng nhau cho thấy các tập A_1, A_2 và A_3, chúng chứa A và lần lượt một, hai và ba điểm trong số đó. Hàng dưới là mô hình N: một khung tô màu f(A), rồi các điểm c_0, c_1, c_2 và dấu ba chấm, và xa hơn về bên phải là một phần của N không thuộc ảnh. Một mũi tên liền nét f đi từ A đến f(A). Các mũi tên nét đứt đi từ mỗi a_i đến c_i."

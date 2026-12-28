@@ -1,0 +1,9 @@
+title: "Định lý phạm trù của Morley"
+budget: 36
+concepts: [skolem-expansion, ehrenfeucht-mostowski-model, vaughtian-pair, prime-model-over-set, uncountably-categorical-theory, morley-theorem]
+figures: [f8-mcat-opening, f8-mcat-plan, f8-mcat-skolem, f8-mcat-few-types, f8-mcat-prime, f8-mcat-vaughtian, f8-mcat-two-cardinal, f8-mcat-strongly-minimal, f8-mcat-isomorphism]
+sources: [los1954, vaught1954, ehrenfeuchtmostowski1956, vaught1961, morleyvaught1962, lindstrom1964, morley1965, baldwinlachlan1971, shelah1974a, baldwin1988, hrushovski1993, zilber1993, hrushovskizilber1996, marker2002, tentziegler2012, chernikov2017, kruckman2022, castle2024, openai2026ea, mathlib2026]
+source: content/F8-model-theory/11-morley-theorem/chapter.yaml
+source_hash: "d3928f89"
+translator: agent
+reviewed_by: ""

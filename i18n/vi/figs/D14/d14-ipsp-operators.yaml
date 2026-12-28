@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-ipsp-operators.py in Vietnamese.
+'degree': 'bậc'
+'applied first': 'áp dụng trước'
+alt:
+  d14-ipsp-operators: "Chín hộp xếp thành một hàng và đa thức của phi ở đầu bên phải. Từ trái sang phải, các hộp có các toán tử Q 1, Lambda 1, một khoảng trống, Q 2, Lambda 1, Lambda 2, một khoảng trống, Q 3, Lambda 1, Lambda 2, Lambda 3. Các hộp của các lượng từ được tô. Bên dưới các hộp ghi các bậc 1, 2, rồi 1, 2, 2, rồi 1, D, D, D. Một mũi tên phía trên hàng đi từ phải sang trái, với dòng chữ “áp dụng trước” ở đầu xuất phát của mũi tên."

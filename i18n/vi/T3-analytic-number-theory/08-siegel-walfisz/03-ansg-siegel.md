@@ -1,7 +1,7 @@
 ---
 title: "Định lý Siegel"
 source: content/T3-analytic-number-theory/08-siegel-walfisz/03-ansg-siegel.md
-source_hash: "45390690"
+source_hash: "ae99af16"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ $$ L(1, \chi) \ge \frac{1 - \beta_1}{2 \, (\log q_1 + 2)(\log(q_1 q) + 2)} \, (2
 *Chính đặc trưng $\chi_1$.* Số $L(1, \chi_1)$ là dương. Nếu ta thay $C$ bằng số nhỏ hơn trong hai số $C$ và $L(1, \chi_1) \, q_1^\varepsilon$, thì @eq:ansg-siegel cũng đúng với $\chi = \chi_1$.
 :::
 
-Đây là [[siegel-theorem-l-functions|**định lý Siegel về hàm L**]].
+Đây là **định lý Siegel về hàm L**.
 
 ::: example ex:ansg-quarter (Hai trường hợp với một phần tư)
 Cho $\varepsilon = \frac14$, tức là $\delta = \frac{1}{96}$. Câu hỏi là có $L(s, \chi)$ nào có một không điểm với $1 - \frac{1}{96} \le s < 1$ hay không.

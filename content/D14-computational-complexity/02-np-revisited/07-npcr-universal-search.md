@@ -14,7 +14,7 @@ steps.
 3. If $\mathrm{P} = \mathrm{NP}$, then there is a polynomial $r$ such that $W$ halts on each satisfiable formula $\varphi$ after at most $r(|\varphi|)$ steps.
 :::
 
-This method is called [[universal-search|**universal search**]]. The factor $\log t$ is the price of the universal machine, which has a fixed number of tapes (@cor:tihi-universal).
+This method is called **universal search**. The factor $\log t$ is the price of the universal machine, which has a fixed number of tapes (@cor:tihi-universal).
 
 ::: proof
 *The machine $W$.* It works in stages $j = 1, 2, 3, \dots$ In stage $j$ it goes through all codes $\alpha$ of machines with $1 \leq |\alpha| \leq j / 2$. For each of them it starts the following work from the beginning:

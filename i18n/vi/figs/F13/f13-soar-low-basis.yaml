@@ -1,0 +1,8 @@
+# The labels of figs/F13/f13-soar-low-basis.py in Vietnamese.
+'level': 'mức'
+'first program: finite': 'chương trình thứ nhất: hữu hạn'
+'we keep the whole tree': 'ta giữ cả cây'
+'second program: infinite': 'chương trình thứ hai: vô hạn'
+'we keep the dark part': 'ta giữ phần màu đậm'
+alt:
+  f13-soar-low-basis: "Cùng một cây được vẽ hai lần, cạnh nhau. Cây mọc lên phía trên, với các mức từ 0 đến 10 ở bên trái. Trong cả hai hình, các nút mà trên đó chương trình không dừng có màu đậm, và các nút còn lại có màu xám nhạt. Trong hình bên trái, các nút màu đậm kết thúc ở mức 6. Mức 7 không có nút màu đậm nào, và dòng chữ bên dưới nói rằng ta giữ cả cây. Trong hình bên phải, hai nhánh màu đậm đi tiếp từ mức 7 đến mức 10, với các dấu chấm ở phía trên. Dòng chữ bên dưới nói rằng ta giữ phần màu đậm."

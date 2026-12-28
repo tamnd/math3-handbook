@@ -1,0 +1,12 @@
+# The labels of figs/F8/f8-stbl-circle.py in Vietnamese.
+'$\varphi$ is stable': '$\varphi$ ổn định'
+'no infinite $\varphi$-tree': 'không có $\varphi$-cây vô hạn'
+'$R_\varphi(x = x)$ is finite': '$R_\varphi(x = x)$ hữu hạn'
+'$\varphi$-types have definitions': '$\varphi$-kiểu có định nghĩa'
+'sets, Ramsey': 'tập hợp, Ramsey'
+'branches': 'nhánh'
+'compactness': 'tính compact'
+'least rank': 'hạng nhỏ nhất'
+'a cut': 'một lát cắt'
+alt:
+  f8-stbl-circle: "Năm khung: công thức φ ổn định; số các φ-kiểu trên A nhiều nhất bằng cỡ của A; không có φ-cây vô hạn; hạng của φ hữu hạn; các φ-kiểu có định nghĩa. Các mũi tên đi vòng quanh, từ mỗi khung đến khung tiếp theo rồi trở về khung đầu tiên, lần lượt với các nhãn: tập hợp và Ramsey, nhánh, tính compact, hạng nhỏ nhất, một lát cắt."

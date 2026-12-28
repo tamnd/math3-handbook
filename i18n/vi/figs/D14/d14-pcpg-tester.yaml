@@ -1,0 +1,6 @@
+# The labels of figs/D14/d14-pcpg-tester.py in Vietnamese.
+'$\text{word } a$': '$\text{từ } a$'
+'$\text{added proof } \pi$': '$\text{chứng minh bổ sung } \pi$'
+'constraints': 'các ràng buộc'
+alt:
+  d14-pcpg-tester: "Ở bên trái là một hộp với chữ C, tức là mạch. Một mũi tên đi từ hộp này tới một hàng gồm năm hình vuông nhỏ ở trên cùng, biểu diễn các ràng buộc. Ở dưới cùng là hai hàng ô cạnh nhau: bốn ô với nhãn “từ a” ở dấu ngoặc nhọn, và một hàng dài hơn gồm 18 ô với nhãn “chứng minh bổ sung” ở dấu ngoặc nhọn, còn tiếp tục sau ba dấu chấm. Hình vuông ở giữa trong số các ràng buộc được tô màu. Mười đường có màu đi xuống từ hình vuông này: một đường kết thúc tại một ô của từ a, chín đường kết thúc tại các ô của chứng minh bổ sung, và mười ô này được tô màu. Các đường của bốn ràng buộc còn lại không được vẽ."

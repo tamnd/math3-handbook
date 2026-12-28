@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-inap-constant.py in Vietnamese.
+alt:
+  d14-inap-constant: "Một đường cong theo các góc từ 60 đến 180 độ. Trục đứng đi từ 0.8 đến 1.35. Đường cong giảm từ 1.33 tại 60 độ xuống 1 tại 90 độ, đạt giá trị nhỏ nhất 0.878567 tại 133.56 độ, rồi tăng lên 1 tại 180 độ. Một điểm đánh dấu chỗ nhỏ nhất. Một đường nét đứt nằm ngang đi qua điểm này, và một đường nét đứt thẳng đứng nối điểm này với trục ngang. Một điểm thứ hai tại 144 độ, chỉ cao hơn một chút, có nhãn 0.88446."

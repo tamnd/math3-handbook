@@ -9,9 +9,9 @@ Constraints on two variables can be drawn as edges. Then walks and eigenvalues a
 In this chapter a graph is finite and undirected, and it may have loops and parallel edges, as in @sec:bppr-expanders. A loop at $v$ counts once in the degree of $v$. In this section and in @sec:pcpg-powering the letter $n$ stands for the number of vertices.
 
 ::: definition def:pcpg-constraint-graph (Constraint graph, unsat value) {lean="none: used only with polynomial-time reductions"}
-A [[constraint-graph|**constraint graph**]] $G = (V, E, \Sigma, C)$ is a graph $(V, E)$ with $n \geq 1$ vertices, an *alphabet* $\Sigma$ with at least two letters, and a *constraint* for each edge. The constraint $C_e$ of an edge $e$ between $u$ and $v$ is a set of pairs $(a, b) \in \Sigma \times \Sigma$, where $a$ belongs to $u$ and $b$ to $v$.
+A **constraint graph** $G = (V, E, \Sigma, C)$ is a graph $(V, E)$ with $n \geq 1$ vertices, an *alphabet* $\Sigma$ with at least two letters, and a *constraint* for each edge. The constraint $C_e$ of an edge $e$ between $u$ and $v$ is a set of pairs $(a, b) \in \Sigma \times \Sigma$, where $a$ belongs to $u$ and $b$ to $v$.
 
-An *assignment* is a function $\sigma \colon V \to \Sigma$. It *violates* $e$ if $(\sigma(u), \sigma(v)) \notin C_e$. The [[unsat-value|**unsat value**]] $\mathrm{UNSAT}(G)$ is the least part of the edges that an assignment violates,
+An *assignment* is a function $\sigma \colon V \to \Sigma$. It *violates* $e$ if $(\sigma(u), \sigma(v)) \notin C_e$. The **unsat value** $\mathrm{UNSAT}(G)$ is the least part of the edges that an assignment violates,
 $$ \mathrm{UNSAT}(G) = \min_{\sigma} \frac{ | \{ e \in E : \sigma \text{ violates } e \} | }{|E|} , $$ {#eq:pcpg-unsat}
 and $\mathrm{UNSAT}(G) = 0$ if $E$ is empty.
 :::

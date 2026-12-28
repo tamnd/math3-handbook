@@ -5,18 +5,18 @@ title: Ratios and schemes
 ## Problems with a value
 
 ::: definition def:inap-ratio (NP optimization problem, approximation ratio, scheme) {lean="none: this library has no optimization problems with a time bound"}
-An [[optimization-problem-np|**NP optimization problem**]] consists of
+An **NP optimization problem** consists of
 
 - a set of instances that can be recognized in polynomial time,
 - for each instance $x$ a set of *feasible solutions*, which is not empty. Their length is at most a fixed polynomial in $|x|$, and a polynomial-time algorithm decides if a string is a feasible solution of $x$,
 - an integer value $c(x, y) \geq 0$ for each feasible solution $y$, which is computed in polynomial time,
 - the word "maximize" or "minimize".
 
-The optimum $\mathrm{opt}(x)$ is the largest or the least value of a feasible solution. An [[approximation-algorithm|**approximation algorithm**]] is a polynomial-time algorithm that finds a feasible solution $y$ for each instance $x$. It has the [[approximation-ratio|**approximation ratio**]] $\rho$ if for all $x$
+The optimum $\mathrm{opt}(x)$ is the largest or the least value of a feasible solution. An **approximation algorithm** is a polynomial-time algorithm that finds a feasible solution $y$ for each instance $x$. It has the **approximation ratio** $\rho$ if for all $x$
 $$
 c(x, y) \leq \rho \cdot \mathrm{opt}(x) \ \text{(minimize, } \rho \geq 1\text{)}, \qquad c(x, y) \geq \rho \cdot \mathrm{opt}(x) \ \text{(maximize, } 0 < \rho \leq 1\text{)}.
 $$
-The ratio may also be a function of the instance, for example of the number $n$ of cities. A [[polynomial-time-approximation-scheme|**polynomial-time approximation scheme**]] is an algorithm with the input $x$ and a rational number $\varepsilon \in (0, 1)$. It has the ratio $1 + \varepsilon$ for a minimization problem and $1 - \varepsilon$ for a maximization problem. For each fixed $\varepsilon$ its running time is at most a polynomial in $|x|$.
+The ratio may also be a function of the instance, for example of the number $n$ of cities. A **polynomial-time approximation scheme** is an algorithm with the input $x$ and a rational number $\varepsilon \in (0, 1)$. It has the ratio $1 + \varepsilon$ for a minimization problem and $1 - \varepsilon$ for a maximization problem. For each fixed $\varepsilon$ its running time is at most a polynomial in $|x|$.
 :::
 
 There are finitely many solutions, so the optimum exists. If the optimum of a minimization problem is $0$, then an algorithm with any ratio must find a best solution.

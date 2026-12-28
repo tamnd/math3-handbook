@@ -1,0 +1,11 @@
+# The labels of figs/D14/d14-inap-scale.py in Vietnamese.
+'$\text{knapsack}$': '$\text{cái túi}$'
+'$\text{MAX-3SAT}$': '$\text{MAX-3SAT}$'
+'$\text{MAX-CUT}$': '$\text{MAX-CUT}$'
+'$\text{metric tours}$': '$\text{lộ trình mêtric}$'
+'$\text{vertex cover}$': '$\text{phủ đỉnh}$'
+'$\text{set cover}$': '$\text{phủ tập hợp}$'
+'$\text{cliques}$': '$\text{clique}$'
+'$\text{arbitrary tours}$': '$\text{lộ trình tùy ý}$'
+alt:
+  d14-inap-scale: "Tám thanh nằm ngang phía trên một đường thẳng từ 0 đến 1. Thanh đậm của bài toán cái túi đi tới đầu mút bên phải và có nhãn 1 - epsilon. Với MAX-3SAT có đúng ba literal, thanh đậm đi tới 7/8, và một thanh gạch chéo lấp đầy phần còn lại tới 1. Với MAX-CUT, thanh đậm đi tới 0.878 và một thanh gạch chéo bắt đầu tại 16/17, giữa hai thanh có một khoảng trắng nhỏ. Với các lộ trình mêtric, một thanh đậm đi tới 2/3, và không có phần gạch chéo. Với phủ đỉnh, thanh đậm đi tới 1/2 và thanh gạch chéo bắt đầu tại 6/7, giữa hai thanh có một khoảng trắng rộng. Với phủ tập hợp, clique và các lộ trình tùy ý, toàn bộ chiều dài được gạch chéo."

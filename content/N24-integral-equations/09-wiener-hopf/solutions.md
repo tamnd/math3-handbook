@@ -72,7 +72,7 @@ title: Solutions
 ::: solution exr:whop-read-factors
 1. The zeros are $\pm 2i$ and the poles are $\pm i$. So $\sigma_+ = \frac{\omega + 2i}{\omega + i}$ and $\sigma_- = \frac{\omega - 2i}{\omega - i}$. From $\frac{1}{\sigma_+} = 1 - \frac{i}{\omega + 2i}$ we get $\gamma_+(x) = -e^{-2x}$, and $\gamma_- = \gamma_+$ because $\sigma$ is even.
 2. $1 - \sigma = -\frac{3}{\omega^2 + 1}$, so $k(x) = -\frac32 e^{-|x|}$. This is $\lambda = -\frac32$ and $b = 2$.
-3. By @prop:whop-exponential $u(x) = \frac14 + \frac14 e^{-2x}$. So $u(0) = \frac12$ and $u(\infty) = \frac14$. The proposition gives $u(0) = \frac{1}{\sigma_-(0)} = \frac12$ and $u(\infty) = \frac{1}{\sigma(0)} = \frac14$. Here the value at the edge is larger than the limit, because $k < 0$.
+3. By @prop:whop-exponential $u(x) = \frac14 + \frac14 e^{-2x}$. So $u(0) = \frac12$ and $u(\infty) = \frac14$. @prop:whop-constant gives $u(0) = \frac{1}{\sigma_-(0)} = \frac12$ and $u(\infty) = \frac{1}{\sigma(0)} = \frac14$. Here the value at the edge is larger than the limit, because $k < 0$.
 :::
 
 ::: solution exr:whop-exponential-source
@@ -130,7 +130,7 @@ All solutions are $u = 3e^{-2x} + ce^{-x}$ with a constant $c$. Check: $S'(3e^{-
 2. $|\hat k(\omega)| \le c < 1$, so $\sigma$ is positive and $\kappa = 0$. By @prop:whop-constant $u(0) = \frac{1}{\sqrt{1 - c}}$ and $u(\infty) = \frac{1}{1 - c}$. For $c = 0.9$ these are 3.1623 and 10.
 3. For $|\operatorname{Im} \omega| < 1$ the formula for $\hat k$ as an integral holds too. At $\omega = -i\eta$ it is
 $$ \hat k(-i\eta) = c \int_1^\infty \frac{ds}{s^2 - \eta^2} = \frac{c}{2\eta} \log \frac{1 + \eta}{1 - \eta} = c \Big( 1 + \frac{\eta^2}{3} + \frac{\eta^4}{5} + \cdots \Big) . $$
-This increases from $c$ to $\infty$ for $0 < \eta < 1$, so it is 1 at exactly one point. For $c = 0.9$ a bisection gives $\eta = 0.5254$. This is a zero of $\sigma_+$. As in @sec:whop-rational we expect that the edge is felt over the length $\frac1\eta = 1.9032$.
+This increases from $c$ to $\infty$ for $0 < \eta < 1$, so it is 1 at exactly one point. For $c = 0.9$ a bisection gives $\eta = 0.5254$. The point $-i\eta$ is a zero of $\sigma_+$. As in @sec:whop-rational we expect that the edge is felt over the length $\frac1\eta = 1.9032$.
 :::
 
 ::: solution exr:whop-milne-edge

@@ -1,0 +1,7 @@
+# The labels of figs/N15/n15-dhol-reinhardt.py in Vietnamese.
+'(a)~ball': '(a)~hình cầu'
+'(b)~ellipsoid': '(b)~ellipsoid'
+'(c)~part of a bidisc': '(c)~một phần của song đĩa'
+'(d)~not convex': '(d)~không lồi'
+alt:
+  n15-dhol-reinhardt: "Bốn đồ thị với các trục s và t. Mỗi đồ thị cho thấy một tập được tô màu, kéo dài vô hạn về bên trái và xuống dưới. 1: tập nằm dưới một đường cong có góc tròn ở gần gốc tọa độ. 2: một tập tương tự với góc có dạng khác. 3: một góc phần tư mặt phẳng có đỉnh góc bị cắt bởi một đường thẳng dốc. 4: mọi điểm có s nhỏ hơn 0 hoặc t nhỏ hơn 0, một tập có góc lõm tại gốc tọa độ."

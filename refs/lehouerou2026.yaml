@@ -1,0 +1,13 @@
+key: lehouerou2026
+type: article
+authors: [Quentin Le Houérou, Ludovic Levy Patey, Keita Yokoyama]
+last_names: [Le Houérou, Levy Patey, Yokoyama]
+title: Π⁰₄ conservation of Ramsey's theorem for pairs
+journal: Journal of the London Mathematical Society
+volume: 113
+number: 1
+year: 2026
+doi: 10.1112/jlms.70419
+arxiv: "2404.18974"
+open: true
+note: Article e70419. Proves that over RCA₀ with Σ⁰₂ collection the theorem of Ramsey for pairs and two colors adds no new sentence of the class Π⁰₄, also with a set variable in front. We opened only the arXiv text, version 3 of 6 May 2026, not the journal article. It says that the proof of Proposition 5.4 in the journal was wrong, that a corrigendum followed, and that version 3 has the repaired proof.

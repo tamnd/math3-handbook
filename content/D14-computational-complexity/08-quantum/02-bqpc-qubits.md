@@ -12,7 +12,7 @@ $$ \lvert \psi \rangle = \sum_{x \in \{0, 1\}^m} a_x \lvert x \rangle , \qquad a
 Here the $2^m$ vectors $\lvert x \rangle$ are the standard basis of the space $\mathbb{R}^{2^m}$, with one basis vector for each word $x$. The number $a_x$ is the *amplitude* of $x$. The letter number $j$ of the words belongs to the *qubit* number $j$.
 :::
 
-So a [[quantum-state|**quantum state**]] is a vector of length $1$, and a [[qubit|**qubit**]] is one of the $m$ places of the words. The sign $\lvert \cdot \rangle$ marks a vector and has no other meaning. In this chapter $\langle x, y \rangle$ is still the code of a pair of words. We write the scalar product of two states with a dot: $\lvert \psi \rangle \cdot \lvert \varphi \rangle = \sum_x a_x b_x$.
+So a **quantum state** is a vector of length $1$, and a **qubit** is one of the $m$ places of the words. The sign $\lvert \cdot \rangle$ marks a vector and has no other meaning. In this chapter $\langle x, y \rangle$ is still the code of a pair of words. We write the scalar product of two states with a dot: $\lvert \psi \rangle \cdot \lvert \varphi \rangle = \sum_x a_x b_x$.
 
 A state of one qubit is $\cos \alpha \, \lvert 0 \rangle + \sin \alpha \, \lvert 1 \rangle$ for some angle $\alpha$. So these states form a circle. Physics takes complex amplitudes. At the end of the chapter we see that real numbers are enough.
 
@@ -21,7 +21,7 @@ A state of one qubit is $\cos \alpha \, \lvert 0 \rangle + \sin \alpha \, \lvert
 To *measure* all qubits of $\lvert \psi \rangle$ gives the result $x$ with probability $a_x^2$. By @eq:bqpc-state these numbers have the sum $1$. We often look at only some of the qubits.
 
 ::: definition def:bqpc-measurement (Measurement of some qubits) {lean="none: Mathlib has no quantum measurements"}
-Let $\lvert \psi \rangle$ be a state of $m$ qubits with the amplitudes $a_{uv}$, where $u$ consists of the first $k$ letters and $v$ of the others. A [[quantum-measurement|**quantum measurement**]], or *measurement*, of the first $k$ qubits gives the result $u \in \{0, 1\}^k$ with the probability
+Let $\lvert \psi \rangle$ be a state of $m$ qubits with the amplitudes $a_{uv}$, where $u$ consists of the first $k$ letters and $v$ of the others. A **quantum measurement**, or *measurement*, of the first $k$ qubits gives the result $u \in \{0, 1\}^k$ with the probability
 $$ p(u) = \sum_v a_{uv}^2 . $$
 After the result $u$ the state is $\frac{1}{\sqrt{p(u)}} \sum_v a_{uv} \lvert uv \rangle$. A result with $p(u) = 0$ does not occur, and it has no state after it. The same definition holds for each other choice of $k$ qubits.
 :::
@@ -41,7 +41,7 @@ $$ \lvert \psi \rangle \lvert \varphi \rangle = \sum_{u, v} a_u b_v \lvert uv \r
 Its length is $1$, since $\sum_{u,v} a_u^2 b_v^2 = 1$. For words this gives $\lvert u \rangle \lvert v \rangle = \lvert uv \rangle$. The results $u$ and $v$ of the two groups are independent, with the probabilities $a_u^2 b_v^2$. Scalar products multiply:
 $$ \lvert \psi \rangle \lvert \varphi \rangle \cdot \lvert \psi' \rangle \lvert \varphi' \rangle = \bigl( \lvert \psi \rangle \cdot \lvert \psi' \rangle \bigr) \bigl( \lvert \varphi \rangle \cdot \lvert \varphi' \rangle \bigr) . $$ {#eq:bqpc-product-dot}
 
-A state of two groups of qubits that is not a product of a state of the first and a state of the second group is an [[entangled-state|**entangled state**]].
+A state of two groups of qubits that is not a product of a state of the first and a state of the second group is an **entangled state**.
 
 ::: example ex:bqpc-entangled (A state that is not a product)
 Let $\lvert \beta \rangle = \frac{1}{\sqrt2} (\lvert 00 \rangle + \lvert 11 \rangle)$. Suppose that it is a product with the amplitudes $a_0, a_1$ and $b_0, b_1$. The word $01$ has the amplitude $a_0 b_1 = 0$, so $a_0 = 0$ or $b_1 = 0$. But then $a_0 b_0 = 0$ or $a_1 b_1 = 0$, and both products must be $\frac{1}{\sqrt2}$. So $\lvert \beta \rangle$ is entangled.
@@ -59,7 +59,7 @@ $$ U \, \lvert \psi \rangle \lvert e \rangle = \lvert \psi \rangle \lvert \psi \
 for some states $\lvert g \rangle$ and $\lvert h \rangle$ of $r$ qubits. Then $\lvert \psi \rangle = \pm \lvert \varphi \rangle$, or the two states are orthogonal.
 :::
 
-This is the [[no-cloning-theorem|**no-cloning theorem**]] of W. K. Wootters and W. H. Zurek [@wootterszurek1982].
+This is the **no-cloning theorem** of W. K. Wootters and W. H. Zurek [@wootterszurek1982].
 
 ::: proof
 Let $s = \lvert \psi \rangle \cdot \lvert \varphi \rangle$ and $t = \lvert g \rangle \cdot \lvert h \rangle$. An orthogonal matrix keeps scalar products. So we take the scalar product of the two equations and use @eq:bqpc-product-dot on both sides. The left sides give $s \cdot \lvert e \rangle \cdot \lvert e \rangle = s$, and the right sides give $s^2 t$. If $s \neq 0$, then $s t = 1$. By the inequality of Cauchy and Schwarz (@thm:orth-cauchy-schwarz) $|s| \leq 1$ and $|t| \leq 1$, so $|s| = 1$. For two vectors of length $1$ this means $\lvert \psi \rangle = \pm \lvert \varphi \rangle$: with $s = \pm 1$ we have $\bigl| \lvert \psi \rangle - s \lvert \varphi \rangle \bigr|^2 = 1 - 2 s^2 + s^2 = 0$.

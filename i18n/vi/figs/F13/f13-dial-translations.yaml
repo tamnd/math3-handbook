@@ -1,0 +1,11 @@
+# The labels of figs/F13/f13-dial-translations.py in Vietnamese.
+'negative translation': 'phép dịch âm'
+'Friedman translation': 'phép dịch Friedman'
+'a program': 'một chương trình'
+'Kleene, Section 7.3': 'Kleene, Mục 7.3'
+'terms of System T': 'các hạng thức của Hệ T'
+'modified, Section 7.5': 'cải biên, Mục 7.5'
+'terms and challenges': 'các hạng thức và thách thức'
+'Gödel, Sections 7.6 and 7.7': 'Gödel, Mục 7.6 và 7.7'
+alt:
+  f13-dial-translations: "Năm khung. Bên trái là PA, ở giữa là HA. Một mũi tên từ PA đến HA có dòng chữ: phép dịch âm, A thành A với chỉ số trên N. Một mũi tên bắt đầu và kết thúc tại HA có dòng chữ: phép dịch Friedman, A thành A với chỉ số trên C. Ba mũi tên dẫn từ HA đến ba khung ở bên phải. Khung thứ nhất có dòng chữ: một chương trình, Kleene, Mục 7.3. Khung thứ hai có dòng chữ: các hạng thức của Hệ T, cải biên, Mục 7.5. Khung thứ ba có dòng chữ: các hạng thức và thách thức, Gödel, Mục 7.6 và 7.7."

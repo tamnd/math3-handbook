@@ -29,7 +29,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N21 | Optimal Transport | research | | N17, P3, G8 | 400 |
 | N22 | Evolution Equations | graduate | | N11, N13 | 450 |
 | N23 | Special Functions, Asymptotics and Approximation | graduate | | N4, N8 | 685 |
-| N24 | Integral Equations | graduate | | N8 | 538 |
+| N24 | Integral Equations | graduate | | N8 | 545 |
 | N25 | Differential and Difference Equations in the Complex Domain | graduate | | N23, N24, G5 | 400 |
 | N26 | Abstract Harmonic Analysis | graduate | | N14, G12 | 400 |
 | N27 | Smooth Dynamical Systems | graduate | | N16, G4 | 450 |
@@ -59,7 +59,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N51 | Amenability and Property (T) | research | | N26 | 350 |
 | N52 | Harmonic Measure and Rectifiability | research | | N20, N29 | 400 |
 
-Totals: 52 volumes, 22,483 pages; by level: undergraduate 10 volumes, 4,570 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,341 pages; year 3: 3 volumes, 1,329 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,863 pages; research 25 volumes, 10,050 pages.
+Totals: 52 volumes, 22,490 pages; by level: undergraduate 10 volumes, 4,570 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,341 pages; year 3: 3 volumes, 1,329 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,870 pages; research 25 volumes, 10,050 pages.
 
 ## Undergraduate
 
@@ -415,7 +415,7 @@ level: graduate
 prereqs: [N5, N7, G4, A7, A10]
 pages: 522
 msc: [32A, 32B, 32C, 32D, 32E, 32T, 32U, 32W]
-status: writing
+status: released
 ```
 
 **Why read it.** In two or more complex variables, new things happen: a function holomorphic on a shell extends to the whole ball, and only special domains carry functions that cannot extend. This volume explains which domains these are and gives the L^2 method for the ∂̄-equation, a main tool of complex geometry.
@@ -565,7 +565,7 @@ level: graduate
 prereqs: [N4, N8]
 pages: 685
 msc: [33B, 33C, 40E, 40G, 41A, 44A, 42C]
-status: writing
+status: released
 ```
 
 **Why read it.** Physics and number theory need concrete functions and concrete numbers: the gamma function, Bessel functions, orthogonal polynomials, the size of a sum or an integral as a parameter grows. This volume gives the classical methods that compute them: summation and Tauberian theorems, asymptotic expansions, integral transforms and best approximation by polynomials.
@@ -588,7 +588,7 @@ title: Integral Equations
 slug: integral-equations
 level: graduate
 prereqs: [N8]
-pages: 538
+pages: 545
 msc: [45B, 45D, 45E, 47B, 47A, 30E]
 status: writing
 ```

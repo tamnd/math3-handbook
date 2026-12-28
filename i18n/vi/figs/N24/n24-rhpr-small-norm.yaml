@@ -1,0 +1,6 @@
+# The labels of figs/N24/n24-rhpr-small-norm.py in Vietnamese.
+'1 term': '1 số hạng'
+'2 terms': '2 số hạng'
+'3 terms': '3 số hạng'
+alt:
+  n24-rhpr-small-norm: "Ba đường cong tăng trong một hình có hai trục theo thang lôgarit, với delta từ 0.01 đến 1. Đường nét liền ứng với 1 số hạng là đường cao nhất và có hệ số góc 1, đường nét đứt ứng với 2 số hạng có hệ số góc 2, và đường chấm ứng với 3 số hạng là đường thấp nhất và có hệ số góc 3. Ở phía phải, ba đường cong tiến lại gần nhau."

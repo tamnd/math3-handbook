@@ -41,13 +41,13 @@ The book is for students in the first year of a graduate program who have finish
 
 You do not need functional analysis beyond a few facts on Hilbert spaces, and no number theory. The facts on primes that Chapter 4 uses are proved there or in N5. You need these parts of earlier books.
 
-- From N4: Section 2.7 on the Laplace transform, and Sections 5.3 and 5.4 on the Wronskian. Then Sections 6.2 to 6.7 on series solutions with the functions of Legendre, Hermite, Airy and Bessel, and Section 8.3 on the zeros of solutions.
-- From N5: Sections 2.6 and 2.7 on logarithms and powers, Chapter 4 on Cauchy's integral formula, and Chapter 6 on residues. Also Section 7.2 on the argument principle, Section 11.7 on Hadamard's theorem, and Sections 12.4 to 12.8 on the gamma function and the zeta function.
-- From N6: Chapter 6 on dominated convergence, Chapter 7 on the theorems of Tonelli and Fubini, and Sections 8.2 to 8.6 on the spaces $L^p$.
-- From N8: Sections 2.4 to 2.6 on the means of a Fourier series, and Section 3.7 on the Bernoulli polynomials. Then Chapter 5 on the Fourier transform, and Sections 7.3 and 7.4 on Poisson summation.
-- From N3: Chapter 12 on functions of bounded variation, and Sections 14.6 and 14.7 on approximation by polynomials.
+- From N4: Section 2.7 on the Laplace transform, and Sections 5.1 to 5.3 on linear systems and the Wronskian. Then Sections 6.2 to 6.7 on series solutions with the functions of Legendre, Hermite, Airy and Bessel, and Section 8.3 on the zeros of solutions.
+- From N5: Sections 2.6 and 2.7 on logarithms and powers, Section 3.7 on Cauchy's theorem, and Chapter 4 on his integral formula. Then Sections 5.1 to 5.3 on Laurent series and Chapter 6 on residues. Also Sections 7.2 to 7.5 on the zeros of holomorphic functions, Section 11.7 on Hadamard's theorem, and Sections 12.4 to 12.8 on the gamma function and the zeta function.
+- From N6: Section 3.6 on the measures of Lebesgue and Stieltjes, Chapter 6 on dominated convergence, and Chapter 7 on the theorems of Tonelli and Fubini. Then Sections 8.2 to 8.6 on the spaces $L^p$, and Section 10.6 on absolutely continuous functions.
+- From N8: Section 1.7 on absolutely convergent Fourier series, Sections 2.4 to 2.6 on the means of a Fourier series, and Section 3.7 on the Bernoulli polynomials. Then Chapter 5 on the Fourier transform, and Sections 7.3 and 7.4 on Poisson summation.
+- From N3: Sections 5.4 and 5.5 on continuous functions on compact spaces, Chapter 12 on functions of bounded variation, and Sections 14.6 and 14.7 on approximation by polynomials.
 - From N7: Section 2.5 on orthonormal bases, and Section 5.2 on the theorem of Banach and Steinhaus.
-- From N1: Sections 12.4 to 12.7 on improper integrals and the gamma function, and Section 15.6 on Abel's theorem.
+- From N1: Sections 12.4 to 12.7 on improper integrals and the gamma function, Section 14.7 on the polynomials of Bernstein, and Section 15.6 on Abel's theorem.
 
 The closure of this book also holds N2, A1, A2, G1, F1, F3 and school volumes. Take the test @sec:n23-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 
@@ -66,7 +66,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-Some theorems are stated without proof, because their proofs are long or need tools that this book does not have. Two of them are Titchmarsh's theorem on convolutions and Graf's addition theorem for Bessel functions. The text marks each of them with the word "stated" and names its source. No result with a full proof rests on such a theorem.
+Some theorems are stated without proof, because their proofs are long or need tools that this book does not have. Two of them are Titchmarsh's theorem on convolutions and Graf's addition theorem for Bessel functions. The text says each time that it gives no proof, and it names a source. No result with a full proof rests on such a theorem.
 
 When the text says that something is unknown, it gives a date. A preprint that no referee has read is named with its date, and no proof of the book uses it.
 

@@ -941,7 +941,7 @@ volumes:
     budget: 522
     prerequisites: [N5, N7, G4, A7, A10]
     msc: ["32A", "32B", "32C", "32D", "32E", "32T", "32U", "32W"]
-    status: writing
+    status: released
   - code: N16
     title: Ergodic Theory
     slug: ergodic-theory
@@ -1013,13 +1013,13 @@ volumes:
     budget: 685
     prerequisites: [N4, N8]
     msc: ["33B", "33C", "40E", "40G", "41A", "44A", "42C"]
-    status: writing
+    status: released
   - code: N24
     title: Integral Equations
     slug: integral-equations
     shelf: N
     level: graduate
-    budget: 538
+    budget: 545
     prerequisites: [N8]
     msc: ["45B", "45D", "45E", "47B", "47A", "30E"]
     status: writing
@@ -1404,10 +1404,10 @@ volumes:
     slug: cohomology-of-schemes
     shelf: G
     level: graduate
-    budget: 450
+    budget: 510
     prerequisites: [G13, A10]
     msc: ["14F", "14C"]
-    status: planned
+    status: writing
   - code: G15
     title: Complex Geometry
     slug: complex-geometry
@@ -2012,7 +2012,7 @@ volumes:
     budget: 482
     prerequisites: [F5, D4, D12]
     msc: ["68Q", "03D"]
-    status: writing
+    status: released
   - code: D15
     title: Randomized Algorithms
     slug: randomized-algorithms
@@ -2169,7 +2169,7 @@ volumes:
     budget: 475
     prerequisites: [P1, N3]
     msc: ["94A", "62B"]
-    status: writing
+    status: released
   - code: P6
     title: Stochastic Calculus
     slug: stochastic-calculus
@@ -2187,7 +2187,7 @@ volumes:
     budget: 452
     prerequisites: [P2, P8]
     msc: ["62F", "62C", "62G", "62E"]
-    status: writing
+    status: released
   - code: P8
     title: High-Dimensional Probability
     slug: high-dimensional-probability
@@ -2354,7 +2354,7 @@ volumes:
     budget: 450
     prerequisites: [C4, D3, D12]
     msc: ["90C", "05C", "52B"]
-    status: writing
+    status: released
   - code: C8
     title: Classical Mechanics
     slug: classical-mechanics

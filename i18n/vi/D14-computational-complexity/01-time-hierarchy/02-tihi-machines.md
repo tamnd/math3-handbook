@@ -1,7 +1,7 @@
 ---
 title: "Máy có nhiều băng"
 source: content/D14-computational-complexity/01-time-hierarchy/02-tihi-machines.md
-source_hash: "b1528c05"
+source_hash: "51ccb57c"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Máy $M$ *chấp nhận* $x$ nếu nó dừng ở $q_{\mathrm{acc}}$. Máy này 
 Các phần sau mỗi lần thay đổi một điểm. Trong @sec:tihi-ntime và trong Chương 5 có hai hàm chuyển, để đoán và để tung đồng xu. Chương 3 đếm các ô của băng làm việc mà máy đi tới. Trong Chương 4, thêm một băng nữa chứa các câu hỏi gửi tới một lời sấm.
 
 ::: definition def:tihi-dtime (Thời gian tất định) {lean="none: Mathlib chỉ có khái niệm tính được trong thời gian đa thức, và chỉ cho các hàm"}
-Cho $T \colon \mathbb{N} \to \mathbb{N}$ là một hàm với $T(n) \geq n + 1$. Một máy chạy *trong thời gian* $T$ nếu trên mỗi đầu vào có độ dài $n$ bất kỳ, máy dừng sau không quá $T(n)$ bước. [[multitape-time-class|**Lớp DTIME**]]$(T)$ là lớp mọi tập $A$ sao cho có một hằng số $c$ và một máy quyết định $A$ trong thời gian $c \, T$.
+Cho $T \colon \mathbb{N} \to \mathbb{N}$ là một hàm với $T(n) \geq n + 1$. Một máy chạy *trong thời gian* $T$ nếu trên mỗi đầu vào có độ dài $n$ bất kỳ, máy dừng sau không quá $T(n)$ bước. **Lớp DTIME**$(T)$ là lớp mọi tập $A$ sao cho có một hằng số $c$ và một máy quyết định $A$ trong thời gian $c \, T$.
 :::
 
 Số băng làm việc và bảng chữ cái được phép phụ thuộc vào tập, nhưng không được phụ thuộc vào đầu vào. Điều kiện $T(n) \geq n + 1$ cho máy đủ thời gian để đọc đầu vào và ô trống đứng sau. Khi một công thức nhỏ hơn $n + 1$, ta hiểu đó là $n + 1$. Vậy $\mathrm{DTIME}(n)$ có nghĩa là $\mathrm{DTIME}(n + 1)$. Trong một cận, $\log m$ được hiểu là ít nhất bằng $1$.
@@ -61,7 +61,7 @@ Từ thứ $i$, với $i \geq 1$, là cách viết nhị phân của $i$ bỏ đ
 ::: theorem thm:tihi-speedup (Tăng tốc tuyến tính) {lean="none: Mathlib không đếm số bước của các máy như thế này"}
 Cho $T(n) \geq n + 1$, và giả sử $M$ quyết định một tập $A$ trong thời gian $T$. Với mỗi số thực $\varepsilon > 0$ có một hằng số $c$ và một máy $M'$ quyết định $A$ trong không quá
 $$ (1 + \varepsilon) \, n + \varepsilon \, T(n) + c $$ {#eq:tihi-speedup}
-bước. Đây là [[linear-speedup-theorem|**định lý tăng tốc tuyến tính**]].
+bước. Đây là **định lý tăng tốc tuyến tính**.
 :::
 
 Ý tưởng nằm trong @fig:tihi-speedup. Một ô của $M'$ chứa một khối gồm $m$ ô của $M$. Trong $m$ bước, một đầu đọc của $M$ chỉ tới khối của chính nó và một trong hai khối kề bên. Vậy $M'$ đọc ba khối, tra trong bảng của nó xem $M$ làm gì trong $m$ bước tiếp theo, rồi viết kết quả.

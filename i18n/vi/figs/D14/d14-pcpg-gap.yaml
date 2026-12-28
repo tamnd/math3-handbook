@@ -1,0 +1,7 @@
+# The labels of figs/D14/d14-pcpg-gap.py in Vietnamese.
+'$\text{words outside } A$': '$\text{các từ ngoài } A$'
+'$\text{words of } A$': '$\text{các từ thuộc } A$'
+'empty': 'trống'
+'$\mathrm{val}$': '$\mathrm{val}$'
+alt:
+  d14-pcpg-gap: "Ở trên cùng là một hình chữ nhật dài biểu diễn tất cả các từ. Một đường thẳng đứng chia hình này thành phần bên trái, các từ ngoài A, có bảy điểm, và phần bên phải được tô màu, các từ thuộc A, có ba điểm. Bên dưới là một trục cho giá trị val từ 0 tới 1, với một vạch tại 1 trừ epsilon. Các mũi tên mảnh đi từ bảy điểm bên trái tới các giá trị nhiều nhất là 1 trừ epsilon, và một trong các mũi tên này kết thúc tại vạch đó. Các mũi tên đậm có màu đi từ ba điểm bên phải tới giá trị 1. Phần của trục giữa 1 trừ epsilon và 1 là một dải màu xám với từ “trống”, và không có mũi tên nào kết thúc trong dải này."

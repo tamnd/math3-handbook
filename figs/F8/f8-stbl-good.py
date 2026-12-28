@@ -32,9 +32,9 @@ for _ in range(300):
     A = rng.sample(range(N), rng.randint(2, N))
     assert worst(A, range(N), HALF) >= F(1, 3)
 
-ALT = ("Two square tables. The left one has four full blocks of ten by ten cells along the diagonal, with empty cells on "
-       "the diagonal itself, and all other cells are empty. In the right one the cells above the diagonal are full and "
-       "form a staircase with forty steps.")
+ALT = ("Two square tables. The left one has four full blocks of ten by ten cells along the diagonal, with empty "
+       "cells on the diagonal itself, and all other cells are empty. In the right one the cells above the "
+       "diagonal are full and form a staircase of length forty.")
 
 
 @figure("f8-stbl-good", size=(FULL * 0.85, 2.35), alt=ALT)

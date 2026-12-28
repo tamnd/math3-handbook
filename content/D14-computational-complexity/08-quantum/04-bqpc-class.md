@@ -14,7 +14,7 @@ A set $A \subseteq \{0, 1\}^*$ is in $\mathrm{BQP}$ if there is a deterministic 
 with the following property. For each $x \in \{0, 1\}^n$ start with the state $\lvert x \rangle \lvert 0^w \rangle \lvert 11 \rangle$, apply $Q_n$ and measure the output qubit. If $x \in A$, the result is $1$ with probability at least $\frac23$. If $x \notin A$, the result is $1$ with probability at most $\frac13$.
 :::
 
-This is the [[complexity-class-bqp|**class BQP**]]. The letters stand for bounded error, quantum and polynomial time. We say that the circuit *accepts* $x$ if the result is $1$, and $\Pr[Q_n(x) = 1]$ is the probability of this. Three remarks:
+This is the **class BQP**. The letters stand for bounded error, quantum and polynomial time. We say that the circuit *accepts* $x$ if the result is $1$, and $\Pr[Q_n(x) = 1]$ is the probability of this. Three remarks:
 
 - The machine sees only $1^n$. So all words of length $n$ share one circuit, and $x$ enters as a basis state. The machine writes in polynomial time, and so $w$ and the size of $Q_n$ are at most polynomial in $n$.
 - There is one measurement, at the end. In place of a measurement in the middle, a controlled NOT copies the qubit to a new qubit, which no later gate touches. The final probabilities are the same.

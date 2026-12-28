@@ -1,0 +1,10 @@
+key: hajekpudlak1993
+type: book
+authors: [Petr Hájek, Pavel Pudlák]
+title: Metamathematics of First-Order Arithmetic
+publisher: Springer
+series: Perspectives in Mathematical Logic
+year: 1993
+doi: 10.1007/978-3-662-22156-3
+open: false
+note: The standard book on the fragments of Peano arithmetic. It treats induction and collection for classes of formulas, partial truth definitions, provably recursive functions and bounded arithmetic.

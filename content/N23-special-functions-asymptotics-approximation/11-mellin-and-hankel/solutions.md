@@ -141,8 +141,8 @@ $$ \int_0^\infty e^{-\delta x} \sqrt x \, J_0(x) \, dx = \frac12 \int_0^\infty e
 $$ \int_0^\infty \sqrt r \, F(r) \, \frac{\sin(2\pi r\varrho)}{\pi \sqrt{r\varrho}} \, r \, dr = \frac{1}{\pi \sqrt\varrho} \int_0^\infty F(r) \sin(2\pi r\varrho) \, r \, dr . $$
    It converges absolutely by the assumption. So it is the transform for almost every $\varrho$, by part 3 of @thm:melh-hankel-plancherel. The factor $2\pi \varrho^{-1/2}$ of @eq:melh-radial gives the claim.
 
-   Let $g(r) = r F(r)$ and $G(\varrho) = \varrho \, \hat f(\xi) = 2 \int_0^\infty g(r) \sin(2\pi r\varrho) \, dr$. In polar coordinates the two norms are $4\pi \int_0^\infty |g|^2 \, dr$ and $4\pi \int_0^\infty |G|^2 \, d\varrho$. So Plancherel's theorem is $\int_0^\infty |G(\varrho)|^2 \, d\varrho = \int_0^\infty |g(r)|^2 \, dr$. The sine transform on the half-line is unitary.
-2. For $b > 0$ we have $\int_0^\infty r e^{-r} \sin(br) \, dr = \operatorname{Im} \frac{1}{(1 - ib)^2} = \frac{2b}{(1 + b^2)^2}$. With $b = 2\pi\varrho$ this gives $\hat f(\xi) = \frac{8\pi}{(1 + 4\pi^2 \varrho^2)^2}$. The norm of $f$ is $4\pi \int_0^\infty e^{-2r} r^2 \, dr = \pi$. The other side is
+   Let $g(r) = r F(r)$ and $G(\varrho) = \varrho \, \hat f(\xi) = 2 \int_0^\infty g(r) \sin(2\pi r\varrho) \, dr$. In polar coordinates the squares of the two norms are $4\pi \int_0^\infty |g|^2 \, dr$ and $4\pi \int_0^\infty |G|^2 \, d\varrho$. So Plancherel's theorem is $\int_0^\infty |G(\varrho)|^2 \, d\varrho = \int_0^\infty |g(r)|^2 \, dr$. The sine transform on the half-line is unitary.
+2. For $b > 0$ we have $\int_0^\infty r e^{-r} \sin(br) \, dr = \operatorname{Im} \frac{1}{(1 - ib)^2} = \frac{2b}{(1 + b^2)^2}$. With $b = 2\pi\varrho$ this gives $\hat f(\xi) = \frac{8\pi}{(1 + 4\pi^2 \varrho^2)^2}$. The square of the norm of $f$ is $4\pi \int_0^\infty e^{-2r} r^2 \, dr = \pi$. The other side is
 $$ 4\pi \int_0^\infty \frac{64\pi^2 \varrho^2}{(1 + 4\pi^2 \varrho^2)^4} \, d\varrho = 32 \int_0^\infty \frac{b^2}{(1 + b^2)^4} \, db = 32 \cdot \frac{\pi}{32} = \pi . $$
 :::
 
@@ -227,7 +227,7 @@ $$ -\frac{1}{2\pi i} \int_{c - i\infty}^{c + i\infty} \Xi(-s) \, x^s \, ds = -\f
 
 ::: solution exr:melh-compute
 1. For $P$ in @eq:melh-log-periodic the term with $j = 2$ is smaller than the first by a factor of about $4 \cdot 10^{-13}$. So the amplitude is $\frac{2\pi}{\ln 2 \, \sinh(2\pi^2/\ln 2)} = 7.774892515 \cdot 10^{-12}$. For $P$ in @eq:melh-binary the first term has the amplitude $\frac{2}{\ln 2} \big| \Gamma \big( \frac{2\pi i}{\ln 2} \big) \big| = 1.573157701 \cdot 10^{-6}$, and the second one $7.3 \cdot 10^{-13}$. This changes the seventh digit. We look for the extreme values with Newton's method for $P'(v) = 0$. The minimum is $-1.573158209 \cdot 10^{-6}$ at $v = 0.611104$, and the maximum is $1.573157193 \cdot 10^{-6}$ at $v = 0.111104$. So $\max |P| = 1.573158209 \cdot 10^{-6}$.
-2. We take $x = 2^{10 + i/8}$ and 160 terms of each sum, with 30 decimal digits. From $S(x)$ we subtract $\frac{\ln x}{\ln 2} + \frac12$ and the rest $\sum_{m \ge 1} \frac{1}{1 + 2^m x}$ of the last solution. From $B(x)$ we subtract $\log_2 x + \frac{\gamma}{\ln 2} + \frac12$. There the rest $\sum e^{-2^k x}$ is below $10^{-800}$.
+2. We take $x = 2^{10 + i/8}$ and 160 terms of each sum, with 30 decimal digits. From $S(x)$ we subtract $\frac{\ln x}{\ln 2} + \frac12$ and the rest $\sum_{m \ge 1} \frac{1}{1 + 2^m x}$ of the solution of @exr:melh-log-periodic. From $B(x)$ we subtract $\log_2 x + \frac{\gamma}{\ln 2} + \frac12$. There the rest $\sum e^{-2^k x}$ is below $10^{-800}$.
 
    | $i$ | from $S$ | from $B$ |
    | --- | --- | --- |

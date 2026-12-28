@@ -11,7 +11,7 @@ A corner of the table for five machines and their codes, as an example. A filled
 This set is not decidable at all. For a theorem on time, the diagonal machine runs each machine with a clock, and it gives the opposite answer only when the answer comes in time.
 
 ::: theorem thm:tihi-time-hierarchy (Time hierarchy) {lean="none: Mathlib has no time classes"}
-Let $f, g \colon \mathbb{N} \to \mathbb{N}$ with $f(n) \geq n + 1$. Let $g$ be time-constructible and let $f(n) \log f(n) = o(g(n))$. Then $\mathrm{DTIME}(f) \subsetneq \mathrm{DTIME}(g)$. This is the [[time-hierarchy-theorem|**time hierarchy theorem**]].
+Let $f, g \colon \mathbb{N} \to \mathbb{N}$ with $f(n) \geq n + 1$. Let $g$ be time-constructible and let $f(n) \log f(n) = o(g(n))$. Then $\mathrm{DTIME}(f) \subsetneq \mathrm{DTIME}(g)$. This is the **time hierarchy theorem**.
 :::
 
 ::: proof
@@ -36,7 +36,7 @@ For example $\mathrm{DTIME}(n^2) \neq \mathrm{DTIME}(n^{2.01})$, if we round the
 
 ::: definition def:tihi-exp (Exponential time) {lean="none: Mathlib has no time classes"}
 $$ \mathrm{E} = \bigcup_{c \geq 1} \mathrm{DTIME}(2^{cn}) , \qquad \mathrm{EXP} = \bigcup_{k \geq 1} \mathrm{DTIME}(2^{n^k}) . $$
-The [[complexity-class-exp|**class EXP**]] is the class of the sets that a machine decides in time $2^{p(n)}$ for a polynomial $p$.
+The **class EXP** is the class of the sets that a machine decides in time $2^{p(n)}$ for a polynomial $p$.
 :::
 
 The class $\mathrm{E}$ is smaller than $\mathrm{EXP}$ (@exr:tihi-e-exp). $\mathrm{EXP}$ is closed under reductions in polynomial time, because $2^{q(p(n))}$ is again a bound of this form for polynomials $p$ and $q$. But $\mathrm{E}$ is not (@exr:tihi-e-not-closed).

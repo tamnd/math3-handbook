@@ -4,7 +4,7 @@ title: More than one prover
 
 ## Two suspects in two rooms
 
-Two suspects in separate rooms can both lie, but it is hard to lie in the same way without knowing what the other was asked. In a [[multi-prover-interactive-proof|**multi-prover interactive proof**]] a verifier in polynomial time sends questions to two or more provers. The provers may agree on a strategy before, but during the conversation no prover sees the messages of another. Completeness and soundness are as in @def:ipsp-class. The class is $\mathrm{MIP}$. M. Ben-Or, S. Goldwasser, J. Kilian and A. Wigderson defined this model [@benor1988].
+Two suspects in separate rooms can both lie, but it is hard to lie in the same way without knowing what the other was asked. In a **multi-prover interactive proof** a verifier in polynomial time sends questions to two or more provers. The provers may agree on a strategy before, but during the conversation no prover sees the messages of another. Completeness and soundness are as in @def:ipsp-class. The class is $\mathrm{MIP}$. M. Ben-Or, S. Goldwasser, J. Kilian and A. Wigderson defined this model [@benor1988].
 
 The later answers of one prover may depend on all earlier questions. A second prover can be asked one of the earlier questions again, and it does not know in which context the first prover saw it. So the first one is held to a function that is fixed in advance.
 

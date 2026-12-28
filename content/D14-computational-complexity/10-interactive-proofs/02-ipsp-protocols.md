@@ -23,7 +23,7 @@ The coins are *private*: the prover sees the questions, but not $r$. The prover 
 For fixed $V$, $P$ and $x$ the probability that $V$ accepts is a count: the number of $r \in \{0, 1\}^{p(n)}$ with an accepting conversation, divided by $2^{p(n)}$.
 
 ::: definition def:ipsp-class (The class IP) {lean="none: Mathlib has no interactive proofs"}
-A set $A$ is in the [[complexity-class-ip|**class IP**]], written $\mathrm{IP}$, if there is a verifier $V$ with these two properties.
+A set $A$ is in the **class IP**, written $\mathrm{IP}$, if there is a verifier $V$ with these two properties.
 
 1. *Completeness.* There is a prover $P$ such that for each $x \in A$ the verifier accepts $x$ with probability at least $\frac23$ in the conversation with $P$.
 2. *Soundness.* For each $x \notin A$ and for each prover $P^*$, the verifier accepts $x$ with probability at most $\frac13$ in the conversation with $P^*$.
