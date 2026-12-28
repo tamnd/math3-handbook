@@ -5,12 +5,14 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:shfc-opening
+
 1. The form is $y$, and the sheaf on the left is $\mathcal{O}(-1)$. The map $k \to k$ of the global sections is the identity, so nothing is missing: every value at one point is the value of a constant.
 2. For $\mathcal{O}$ and $\mathcal{O}(-1)$ every monomial $x^ay^b$ on the overlap has $a \geq 0$ or $b \geq 0$, since two negative exponents have a sum of at most $-2$. So the quotient is $0$. For $\mathcal{O}(-5)$ the monomials with $a, b \leq -1$ and $a + b = -5$ have $a = -1, -2, -3, -4$. The dimension is $4$.
 3. On $x \neq 0$ the form $y^2$ is $t^2$, and $Z$ lies in this open set. So $\Gamma(Z, \mathcal{O}_Z) = k[t]/(t^2)$, of dimension $2$. The functions on $X$ are constants, so the sections $a + bt$ with $b = 0$ come from functions.
 :::
 
 ::: answer chk:shfc-modules
+
 1. $\mathcal{O}_X$ is $R \to K$, $j_!\mathcal{O}_U$ is $0 \to K$, and $j_\ast\mathcal{O}_U$ is $K \to K$, the identity. Only the last one is flasque.
 2. By part 3 of @prop:shfc-extension-zero the group is $(i_!\mathcal{O}_V)(U)$. A section over $U$ is a section of $\mathcal{O}_V$ over $U \cap V = \varnothing$. So the group is $0$.
 3. First, multiplication by $n$ on $\mathcal{F}$ is $0$, and it induces multiplication by $n$ on $H^i(X, \mathcal{F})$. Second, $\mathcal{F}$ is a module over the constant sheaf of rings $\underline{\mathbb{Z}/n}$. So $H^i(X, \mathcal{F})$ is a module over its global sections by @thm:shfc-compare, and these contain $\mathbb{Z}/n$.
@@ -18,18 +20,21 @@ title: Solutions
 :::
 
 ::: answer chk:shfc-sequences
+
 1. For $i > 0$ the map is an isomorphism, since the groups $H^i(X, \mathcal{F})$ and $H^{i+1}(X, \mathcal{F})$ beside it are $0$. For $i = 0$ it is onto, since $H^1(X, \mathcal{F}) = 0$, and its kernel is $H^0(X, \mathcal{F})$.
 2. The values are $(\alpha, \alpha + \beta, \alpha - \beta, \beta)$. For $(0, 0, 0, 1)$ we would need $\alpha = 0$, $\beta = 1$ and $\alpha + \beta = 0$. So this vector is no value vector.
 3. The filtration is $0 \subset (t^2) \subset (t) \subset \mathcal{O}_X$. Each layer is one-dimensional over $k$, with the bases $t^2$, $t$ and $1$. On $X_0 = \operatorname{Spec} k$ each layer is the sheaf $\mathcal{O}_{X_0}$.
 :::
 
 ::: answer chk:shfc-noetherian
+
 1. Let $r : A_s \to A_\eta$ be the restriction. $\mathcal{C}^0(\mathcal{F})$ is the projection $A_s \times A_\eta \to A_\eta$. The cokernel of $\mathcal{F} \to \mathcal{C}^0(\mathcal{F})$ is $0$ at $\eta$. At $s$ it is $(A_s \times A_\eta)/\{(a, r(a))\} \cong A_\eta$ by $(a, b) \mapsto b - r(a)$. So $\mathcal{Z}^1 = (A_\eta \to 0)$ and $\mathcal{C}^1(\mathcal{F}) = (A_\eta \to 0)$ too, and all later terms are $0$. The resolution stops with $\mathcal{C}^0(\mathcal{F})$ exactly when $A_\eta = 0$.
 2. The cover of $\mathbb{N}$ by its points has no finite subcover. The proof for all covers starts with a finite set $A_0$, and there is none. The product over infinitely many sets does not commute with the colimit.
 3. The subsheaves that finitely many sections generate form a filtered system with the colimit $\mathcal{F}$. By @thm:shfc-colimit the group $H^i(X, \mathcal{F})$ is the colimit of the groups $H^i(X, \mathcal{F}') = 0$.
 :::
 
 ::: answer chk:shfc-vanishing
+
 1. Let $Z$ be an irreducible component. If $Z$ had a closed subset other than $\varnothing$ and $Z$, a component of this subset would give a chain of length $1$. So $\varnothing$ and $Z$ are the only closed subsets of $Z$. Two different components are disjoint, since their intersection is closed in both. So $X$ is a finite disjoint union of open sets $Z$ in which each point has the only neighborhood $Z$ inside $Z$. On each of them $\Gamma$ is a stalk, and it is exact (@ex:drvf-one-point). A finite sum of exact functors is exact.
 2. The stalk at the generic point is $\mathbb{Z}$, so $d = 1$. The largest $V$ with $1 \in \mathcal{R}(V)$ is $X \setminus \{0, 1\}$, and $Y = \{0, 1\}$. It cannot be larger, since the stalks at $0$ and $1$ are $2\mathbb{Z}$ and $3\mathbb{Z}$. The proof also works with a smaller $V$.
 3. The kernel $\mathcal{R}$ stands on the left of the sequence, so $H^i(X, \mathcal{F})$ is followed by $H^{i+1}(X, \mathcal{R})$. The claim is for all degrees above $n$, and $i + 1 > n$ if $i > n$.
@@ -37,6 +42,7 @@ title: Solutions
 :::
 
 ::: answer chk:shfc-torsors
+
 1. Take the same sheaf $\mathcal{T}$ with the new action $t * f = t - f$. Then $t_j = t_i * (-c_{ij})$.
 2. Over each nonempty open set the sections of $\underline{A}$ are $A$. Let $U_i$ be nonempty sets of the cover with $t_i \in \mathcal{T}(U_i)$, and fix one index $0$. On $U_0 \cap U_i \neq \varnothing$ we have $t_i - t_0 = a_i \in A$. Replace $t_i$ by $t_i - a_i$. Now $t_i = t_0$ on $U_0 \cap U_i$. On $U_i \cap U_j$ the difference $t_j - t_i$ is a constant, and it is $0$ on $U_0 \cap U_i \cap U_j$, which is not empty. So the $t_i$ glue to a global section.
 3. Let $X = \operatorname{Spec} A$. Lifts $u$ and $v$ of a unit of $A/I$ and of its inverse satisfy $uv \in 1 + I$, and these are units. So each unit lifts, and $H^1(X, \mathcal{I}) \to \operatorname{Pic} X$ is injective.
@@ -44,6 +50,7 @@ title: Solutions
 :::
 
 ::: answer chk:shfc-direct-images
+
 1. The sheaf $\mathcal{F}$ is a group $A$. Then $j_\ast\mathcal{F}$ is the identity $A \to A$. The stalk of $R^ij_\ast\mathcal{F}$ at $s$ is $H^i(\{\eta\}, A) = 0$ for $i > 0$, and the stalk at $\eta$ is the same group. So $R^ij_\ast\mathcal{F} = 0$ for $i > 0$.
 2. Let $\mathcal{F} \to \mathcal{G}^\bullet$ be a resolution by flasque modules. The complex $f_\ast\mathcal{G}^\bullet$ is a resolution of $f_\ast\mathcal{F}$, since its other cohomology sheaves are the $R^if_\ast\mathcal{F} = 0$. Its terms are flasque. So $R^ig_\ast(f_\ast\mathcal{F})$ is the cohomology of $g_\ast f_\ast\mathcal{G}^\bullet = (gf)_\ast\mathcal{G}^\bullet$, and this is $R^i(gf)_\ast\mathcal{F}$.
 3. A nonempty open set $W$ of $X$ contains at most one point that is not in $U$. So $H^1(W, j_!\underline{\mathbb{Z}}_U)$ is the cokernel of $\mathbb{Z} \to \mathbb{Z}$ or of $\mathbb{Z} \to 0$, and it is $0$. Hence both groups are $0$.
@@ -86,6 +93,7 @@ The sum $\mathcal{L}_1 \oplus \mathcal{L}_2$ has the connecting map $0$, and its
 :::
 
 ::: solution exr:shfc-adjoint
+
 1. The stalks of $j_!\mathcal{F}$ are those of $\mathcal{F}$ on $U$ and $0$ outside $U$. A sequence of sheaves is exact when its stalks are. So $j_!$ is exact.
 2. A morphism from the sheaf associated with $P$ to the sheaf $\mathcal{G}$ is a morphism of presheaves $P \to \mathcal{G}$. For $V \not\subseteq U$ it is $0 \to \mathcal{G}(V)$, and there is no choice and no condition. For $V \subseteq U$ it is a family of linear maps $\mathcal{F}(V) \to \mathcal{G}(V)$ that commute with restrictions. This is a morphism $\mathcal{F} \to \mathcal{G}|_U$. The bijection is the restriction of morphisms to $U$, so it is natural.
 3. The groups $\operatorname{Ext}^i_{\mathcal{O}_X}(j_!\mathcal{O}_U, -)$ are the derived functors of $\mathcal{G} \mapsto \operatorname{Hom}(j_!\mathcal{O}_U, \mathcal{G}) = \Gamma(U, \mathcal{G}|_U)$. The restriction to $U$ is exact, and it sends injective modules to injective modules (@exr:shfc-restriction). By @prop:drvf-exact-composite the derived functors are $H^i(U, \mathcal{G}|_U)$.
@@ -102,6 +110,7 @@ The sheaf $\bigoplus_n \mathcal{F}_n$ is $\underline{\mathbb{Z}}$ on each $X_n$.
 :::
 
 ::: solution exr:shfc-constant
+
 1. Let the components $Z_1, \dots, Z_r$ be pairwise disjoint. There are finitely many, so each $Z_a$ is open. For $U \subseteq X$ open $\underline{\mathbb{Z}}(U)$ is the product of the groups $\underline{\mathbb{Z}}(U \cap Z_a)$, which are $\mathbb{Z}$ or $0$. The restriction from $X$ is onto in each factor, so $\underline{\mathbb{Z}}$ is flasque.
 
    Now let $P \in Z_1 \cap Z_2$. The sets $U_1 = X \setminus \bigcup_{a \neq 1} Z_a$ and $U_2 = X \setminus \bigcup_{a \neq 2} Z_a$ are open and nonempty. They lie in $Z_1$ and in $Z_2$, and $U_1 \cap U_2 = \varnothing$. Let $s$ be $0$ on $U_1$ and $1$ on $U_2$. An extension of $s$ to $X$ would be constant on the connected sets $Z_1$ and $Z_2$, with the values $0$ and $1$. At $P$ this is impossible. So $\underline{\mathbb{Z}}$ is not flasque.
@@ -109,6 +118,7 @@ The sheaf $\bigoplus_n \mathcal{F}_n$ is $\underline{\mathbb{Z}}$ on each $X_n$.
 :::
 
 ::: solution exr:shfc-baer
+
 1. Write $[t, t']$ for the class of a pair and let $[t, t'] + f = [t + f, t'] = [t, t' + f]$. Let $V$ be an open set over which $\mathcal{T}$ and $\mathcal{T}'$ have sections $t$ and $t'$. Every section over $V$ is locally $[t + g, t' + g'] = [t, t'] + (g + g')$. If $[t, t'] + f = [t, t']$, then $(t + f, t') = (t + h, t' - h)$ for some $h$. So $h = 0$ and $f = 0$. Hence locally the difference of two sections exists and is unique, and by gluing this holds on every open set. Condition 2 holds on a common cover.
 
    Let $t_i$ and $t'_i$ be sections over a common cover $(U_i)$ with the cocycles $c$ and $c'$. Then $[t_j, t'_j] = [t_i + c_{ij}, t'_i + c'_{ij}] = [t_i, t'_i] + c_{ij} + c'_{ij}$. By part 2 of @thm:shfc-torsors the class is the sum.
@@ -116,6 +126,7 @@ The sheaf $\bigoplus_n \mathcal{F}_n$ is $\underline{\mathbb{Z}}$ on each $X_n$.
 :::
 
 ::: solution exr:shfc-two-components
+
 1. By @exr:shfc-disjoint $H^i(C, \mathbb{Z}) = H^i(C_1, \mathbb{Z}) \oplus H^i(C_2, \mathbb{Z})$. This is $\mathbb{Z}^2$ for $i = 0$ and $0$ for $i > 0$, since $C_1$ and $C_2$ are irreducible. For a map to one point $R^q$ is $H^q(C, -)$, and a point has no higher cohomology. So all five groups of the low corner are $0$.
 2. The map $f$ is a closed immersion of spaces on each $C_a$. A set $f^{-1}(V)$ is the disjoint union of the $C_a \cap V$, so $R^qf_\ast$ is the sum of the higher direct images of the two inclusions. By @prop:shfc-direct-image they are $0$ for $q > 0$. By @cor:shfc-leray $H^1(X, f_\ast\underline{\mathbb{Z}}) = H^1(C, \mathbb{Z}) = 0$, and all five groups are $0$ again.
 
@@ -125,6 +136,7 @@ $$ 0 \to \mathbb{Z} \to \mathbb{Z}^2 \xrightarrow{\ (a, b) \mapsto (b - a,\ b - 
 :::
 
 ::: solution exr:shfc-affine-picard
+
 1. On an affine scheme an invertible sheaf is $\widetilde{P}$ for an invertible module $P$, one that is locally free of rank $1$ (@thm:qcoh-affine, @prop:lbd-inverse).
 
    *Injective.* Let $P/IP \cong A/I$, and let $e \in P$ be a lift of a generator. Then $P = Ae + IP$. We insert this once more and get $P = Ae + I(Ae + IP) = Ae$, since $I^2 = 0$. So $A \to P$, $a \mapsto ae$, is onto. In the localization at a prime ideal $P$ is free of rank $1$, and the map is multiplication by an element that generates $A_{\mathfrak{p}}$, so by a unit. Hence $A \cong P$. The map of the Picard groups is a homomorphism, so it is injective.
@@ -134,6 +146,7 @@ $$ 0 \to \mathbb{Z} \to \mathbb{Z}^2 \xrightarrow{\ (a, b) \mapsto (b - a,\ b - 
 :::
 
 ::: solution exr:shfc-four-points
+
 1. The stalk at a point $x$ is the group of the sections over the smallest open set around $x$. The open sets of $a$ and $b$ are single points, and those of $c$ and $d$ contain $a$ and $b$. So the restrictions are the four matrices, and there is no condition on them since no three points form a chain. The sets $U_c$ and $U_d$ cover $X$, they have no cohomology in positive degrees, and $U_c \cap U_d = \{a, b\}$ is discrete. By @thm:drvf-mayer-vietoris $H^0$ and $H^1$ are the kernel and the cokernel of
 $$ F_c \oplus F_d \to F_a \oplus F_b , \qquad (u, v) \mapsto (r_{ca}u - r_{da}v,\ r_{cb}u - r_{db}v) , $$
    and $H^i = 0$ for $i \geq 2$. The kernel and the cokernel of a matrix have dimensions with the difference of the statement.
@@ -154,6 +167,7 @@ $$ F_c \oplus F_d \to F_a \oplus F_b , \qquad (u, v) \mapsto (r_{ca}u - r_{da}v,
 :::
 
 ::: solution exr:shfc-products
+
 1. The restriction $\prod_a \mathcal{F}_a(X) \to \prod_a \mathcal{F}_a(U)$ is a product of surjective maps, so it is surjective.
 2. Embed each $\mathcal{F}_a$ in a flasque sheaf $\mathcal{I}_a$ with the quotient $\mathcal{Q}_a$. By part 1 $\mathcal{I} = \prod_a \mathcal{I}_a$ is flasque. Let $\mathcal{Q} = \mathcal{I}/\mathcal{F}$. Let $\mathcal{T} = \mathcal{T}_q$ be an $\mathcal{F}$-torsor with lifts $g_i = (g_{i,a})_a$ of $q \in \mathcal{Q}(X)$ over a cover $(U_i)$, and let $q_a$ be the image of $q$ in $\mathcal{Q}_a(X)$. By naturality the image of $c(\mathcal{T})$ in $H^1(X, \mathcal{F}_a)$ is $\delta(q_a)$. This is the class of the torsor $\mathcal{T}_{q_a}$, which has the cocycle $(g_{j,a} - g_{i,a})$. So the map sends a cocycle to the family of its components.
 
@@ -188,4 +202,55 @@ This exercise is ours. A closed subset of $X$ is $X$ or a finite set of closed p
 4. Let $R_o$ be the local ring at $o$, and $\mathcal{G}$ the sheaf of $R/xR$. We compute $\operatorname{Ext}^i_{\mathcal{O}_X}(\mathcal{G}, o_\ast k)$. Let $k \to E^\bullet$ be an injective resolution of $R_o$-modules. The functor $o_\ast$ is exact, since $o$ is a closed point, and it sends injective modules to injective sheaves of modules (see the proof of @thm:shfc-injectives). So $o_\ast E^\bullet$ is an injective resolution of $o_\ast k$. By @eq:shfc-skyscraper-adjoint $\operatorname{Hom}_{\mathcal{O}_X}(\mathcal{G}, o_\ast E^n) = \operatorname{Hom}_{R_o}(\mathcal{G}_o, E^n)$. Hence
 $$ \operatorname{Ext}^i_{\mathcal{O}_X}(\mathcal{G}, o_\ast k) = \operatorname{Ext}^i_{R_o}(R_o/xR_o, k) . $$
    In $R = k[x, y]/(xy)$ the elements that $x$ kills are the multiples of $y$, and the elements that $y$ kills are the multiples of $x$. So $\cdots \xrightarrow{x} R_o \xrightarrow{y} R_o \xrightarrow{x} R_o$ is a free resolution of $R_o/xR_o$. On $\operatorname{Hom}(R_o, k) = k$ both $x$ and $y$ act as $0$. So all these groups are $k$, for every $i \geq 0$. With an injective resolution of $o_\ast k$ of length $n$ the groups would be $0$ for $i > n$. So there is none.
+:::
+
+::: solution exr:shfc-lean
+```lean
+import Mathlib.Algebra.Group.Hom.Basic
+import Mathlib.Algebra.Group.PUnit
+import Mathlib.Logic.Equiv.Defs
+
+/-- A sheaf of abelian groups on the space with the points `η` and `s`. -/
+structure TwoSheaf where
+  S : Type
+  E : Type
+  [groupS : AddCommGroup S]
+  [groupE : AddCommGroup E]
+  res : S →+ E
+
+attribute [instance] TwoSheaf.groupS TwoSheaf.groupE
+
+/-- A morphism: two homomorphisms that commute with the restriction. -/
+structure TwoSheaf.Hom (F G : TwoSheaf) where
+  onS : F.S →+ G.S
+  onE : F.E →+ G.E
+  comm : ∀ x, onE (F.res x) = G.res (onS x)
+
+/-- The extension by zero of a group `A` at the open point. -/
+def extendByZero (A : Type) [AddCommGroup A] : TwoSheaf where
+  S := PUnit
+  E := A
+  res := 0
+
+theorem extendByZero_sections (A : Type) [AddCommGroup A] (x : (extendByZero A).S) :
+    x = 0 := rfl
+
+/-- Morphisms from the extension by zero are homomorphisms at the open point. -/
+def extendByZeroEquiv (A : Type) [AddCommGroup A] (G : TwoSheaf) :
+    TwoSheaf.Hom (extendByZero A) G ≃ (A →+ G.E) where
+  toFun φ := φ.onE
+  invFun u := ⟨0, u, fun _ => by
+    change u 0 = G.res 0
+    rw [map_zero, map_zero]⟩
+  left_inv φ := by
+    obtain ⟨a, b, h⟩ := φ
+    have ha : a = 0 := by
+      ext x
+      exact map_zero a
+    subst ha
+    rfl
+  right_inv _ := rfl
+```
+
+On paper: the only open set that contains $s$ is the whole space, so the extension by zero has the sections $0$ over the whole space and $A$ over $\{\eta\}$. A morphism $\varphi$ to $\mathcal{G}$ is a pair of homomorphisms $0 \to \mathcal{G}(X)$ and $u : A \to \mathcal{G}(\{\eta\})$. The first one is zero. The square with the restrictions commutes for each $u$, since both ways send $0$ to $0$. So $\varphi \mapsto u$ is a bijection. In the program `left_inv` says that $\varphi$ is determined by $u$, and the field `comm` of the inverse is the commuting square.
 :::

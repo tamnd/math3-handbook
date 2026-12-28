@@ -23,6 +23,7 @@ Let $f : X \to Y$ be a morphism of ringed spaces, $\mathcal{F}$ an $\mathcal{O}_
 :::
 
 ::: proof
+
 1. Let $\mathcal{F} \to \mathcal{G}^\bullet$ be a resolution by flasque modules. The cohomology sheaf of the complex $f_\ast\mathcal{G}^\bullet$ in degree $i$ is associated with the presheaf $V \mapsto H^i(\mathcal{G}^\bullet(f^{-1}(V)))$, and this group is $H^i(f^{-1}(V), \mathcal{F})$ by @thm:drvf-flasque. An injective resolution is of this kind (@lem:shfc-injective-flasque), and it computes $R^if_\ast\mathcal{F}$. For a flasque $\mathcal{F}$ the presheaf is $0$ in the degrees $i > 0$. So flasque modules are acyclic for $f_\ast$, and every resolution by them computes $R^if_\ast$ (@thm:drvf-acyclic). A10 has the same description for sheaves of abelian groups (@thm:grss-leray).
 2. Both sides are associated with the same presheaf on $V$.
 3. In this case $f_\ast$ is exact: its stalks are those of $\mathcal{F}$ at the points of $f(X)$, and $0$ elsewhere.
@@ -43,12 +44,13 @@ $$ 0 \to H^1(Y, f_\ast\mathcal{F}) \to H^1(X, \mathcal{F}) \to H^0(Y, R^1f_\ast\
 :::
 
 ::: proof
-1. In the spectral sequence only the row $q = 0$ is nonzero (@fig:shfc-leray). No differential starts or ends at a nonzero place, so $E_2^{i,0} = E_\infty^{i,0} = H^i(X, \mathcal{F})$. You can also see it on a resolution, and this gives the linear structure. Let $\mathcal{F} \to \mathcal{G}^\bullet$ be a resolution by flasque modules. The complex $f_\ast\mathcal{G}^\bullet$ has the cohomology sheaves $R^qf_\ast\mathcal{F}$, so it is a resolution of $f_\ast\mathcal{F}$, and its terms are flasque. Both groups are the cohomology of $\Gamma(Y, f_\ast\mathcal{G}^\bullet) = \Gamma(X, \mathcal{G}^\bullet)$.
+
+1. In the spectral sequence only the row $q = 0$ is nonzero (@fig:shfc-leray). Every differential starts or ends in a zero, so $E_2^{i,0} = E_\infty^{i,0} = H^i(X, \mathcal{F})$. You can also see it on a resolution, and this gives the linear structure. Let $\mathcal{F} \to \mathcal{G}^\bullet$ be a resolution by flasque modules. The complex $f_\ast\mathcal{G}^\bullet$ has the cohomology sheaves $R^qf_\ast\mathcal{F}$, so it is a resolution of $f_\ast\mathcal{F}$, and its terms are flasque. Both groups are the cohomology of $\Gamma(Y, f_\ast\mathcal{G}^\bullet) = \Gamma(X, \mathcal{G}^\bullet)$.
 2. This is @eq:grss-five-term for the functors $f_\ast$ and $\Gamma(Y, -)$.
 :::
 
 ::: figure fig:shfc-leray {fig=g14-shfc-leray width=0.95}
-The page $E_2$ of the Leray spectral sequence. Left: the low corner, with the one differential that decides if a class of $H^0(Y, R^1f_\ast\mathcal{F})$ comes from $H^1(X, \mathcal{F})$. Right: only the row $q = 0$ is nonzero. Every differential starts or ends in a zero, so the row is the cohomology of $X$.
+The page $E_2$ of the Leray spectral sequence. Left: the low corner, with the one differential that decides if a class of $H^0(Y, R^1f_\ast\mathcal{F})$ comes from $H^1(X, \mathcal{F})$. Right: only the row $q = 0$ is nonzero. So this row is the cohomology of $X$.
 :::
 
 ::: example ex:shfc-double-cover (A double cover of the line)
@@ -61,9 +63,10 @@ The sections of $f_\ast\mathcal{F}$ over $V$ are $0$ if $1 \in V$ and $\mathbb{Z
 
 ## What we do not know yet
 
-This chapter has rules, bounds and pictures, but it has computed few groups on schemes. We do not know if $H^i(X, \mathcal{F}) = 0$ for a quasi-coherent sheaf on an affine scheme. We found subspaces of $H^1(\mathbb{P}^1_k, \mathcal{O}(-r))$, but not the groups. A flasque resolution is of no help here, since its terms are too large to write down. Chapter 2 proves that affine schemes have no higher cohomology. Then a cover by finitely many affine open sets gives a small complex, and every group of this chapter can be computed with matrices.
+We do not know if $H^i(X, \mathcal{F}) = 0$ for a quasi-coherent sheaf on an affine scheme. We found subspaces of $H^1(\mathbb{P}^1_k, \mathcal{O}(-r))$, but not the groups. Chapter 2 proves that affine schemes have no higher cohomology. Then a cover by finitely many affine open sets gives a complex that is small enough for a computation.
 
 ::: check chk:shfc-direct-images
+
 1. Let $j : U \to X$ be the inclusion of the open point in the space of @ex:shfc-two-point. Compute $j_\ast\mathcal{F}$ and $R^ij_\ast\mathcal{F}$ for all $i > 0$.
 2. Let $f : X \to Y$ and $g : Y \to W$ be morphisms of ringed spaces with $R^if_\ast\mathcal{F} = 0$ for $i > 0$. Show that $R^i(gf)_\ast\mathcal{F} \cong R^ig_\ast(f_\ast\mathcal{F})$.
 3. In @ex:shfc-double-cover take $U = X \setminus \{0\}$. Compute $R^1f_\ast(j_!\underline{\mathbb{Z}}_U)$ and $H^1(X, j_!\underline{\mathbb{Z}}_U)$.

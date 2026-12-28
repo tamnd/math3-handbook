@@ -2,11 +2,11 @@
 title: Working with the long exact sequence
 ---
 
-Most computations with sheaf cohomology start with a short exact sequence $0 \to \mathcal{F} \to \mathcal{G} \to \mathcal{H} \to 0$. You place the sheaf that you want to know next to two sheaves that you know better. This section shows how to read the long exact sequence, and it collects the three places where the short sequences come from.
+Most computations with sheaf cohomology start with a short exact sequence $0 \to \mathcal{F} \to \mathcal{G} \to \mathcal{H} \to 0$. You place the sheaf that you want to know next to two sheaves that you know better. This section shows where such sequences come from.
 
 ## Reading the sequence
 
-@fig:shfc-sequence shows the long exact sequence as a staircase. Exactness gives four rules, and each of them needs only a few of the groups.
+@fig:shfc-sequence shows the long exact sequence as a staircase. Exactness gives three rules, and each of them needs only a few of the groups.
 
 ::: figure fig:shfc-sequence {fig=g14-shfc-sequence width=0.95}
 The long exact sequence of $0 \to \mathcal{F} \to \mathcal{G} \to \mathcal{H} \to 0$. Each row is one degree, and the connecting maps $\delta$ go from the end of a row to the start of the next. The marked step is the one that decides whether a section of $\mathcal{H}$ lifts to a section of $\mathcal{G}$.
@@ -15,7 +15,6 @@ The long exact sequence of $0 \to \mathcal{F} \to \mathcal{G} \to \mathcal{H} \t
 1. *Lifting.* The cokernel of $H^0(X, \mathcal{G}) \to H^0(X, \mathcal{H})$ is a submodule of $H^1(X, \mathcal{F})$. It is all of $H^1(X, \mathcal{F})$ if $H^1(X, \mathcal{G}) = 0$.
 2. *Between two zeros.* If $H^i(X, \mathcal{F}) = 0$ and $H^i(X, \mathcal{H}) = 0$, then $H^i(X, \mathcal{G}) = 0$.
 3. *Shifting.* If $H^i(X, \mathcal{G}) = 0$ and $H^{i+1}(X, \mathcal{G}) = 0$, then $\delta : H^i(X, \mathcal{H}) \to H^{i+1}(X, \mathcal{F})$ is an isomorphism. This is [[dimension-shifting|dimension shifting]].
-4. *Two of three.* If two of the three sheaves have no cohomology in all degrees $i > 0$, then the third has none in the degrees $i > 1$. For $\mathcal{G}$ and $\mathcal{H}$ this holds in the degrees $i > 0$ too. For $\mathcal{F}$ the group $H^1(X, \mathcal{F})$ is the cokernel of rule 1, and it can be nonzero.
 
 Rule 2 looks at one degree only. We shall use it with one fixed $i$ and with no knowledge of the other degrees.
 
@@ -40,8 +39,6 @@ The sheaf on the right has the sections $k^r$, one value for each point. By @thm
 
 Let $0 \leq d < r$. A nonzero form of degree $d$ has at most $d$ zeros, so the map $\Gamma(X, \mathcal{O}(d)) \to k^r$ is injective. By rule 1 the space $H^1(X, \mathcal{O}(d - r))$ contains a subspace of the dimension $r - d - 1$. For $d = 0$ this is the count of Section 1.1: two points miss $1$ dimension and three points miss $2$. For $d = r - 1$ nothing is missing. There is exactly one form of degree $r - 1$ with $r$ given values, which is the interpolation formula of Lagrange. For $d = -1$ there are no forms, and $H^1(X, \mathcal{O}(-1 - r))$ contains $k^r$.
 :::
-
-With $H^1(\mathbb{P}^1_k, \mathcal{O}) = 0$ the example would give the exact dimension of $H^1(X, \mathcal{O}(-r))$, by rule 1. We do not know this group yet, and Chapter 2 computes it.
 
 ## Third source: a filtration
 
@@ -70,7 +67,7 @@ A sheaf $\mathcal{F}$ with three layers, and the two sequences that build it. Fi
 
 In part 2 the sign $\leq$ cannot be replaced by $=$. A connecting map between two layers can cancel a class in degree $i$ against a class in degree $i + 1$, and an exercise builds such a sheaf.
 
-The main use of the lemma is a scheme with nilpotent functions. Let $\mathcal{J}$ be a quasi-coherent sheaf of ideals on $X$ with $\mathcal{J}^r = 0$ for some $r \geq 1$. Its closed subscheme $X_0$ has the same points as $X$, since a nilpotent function lies in every prime ideal. Only the functions differ. On a Noetherian scheme $X$ the ideal sheaf of all nilpotent functions is of this form, and then $X_0 = X_{\mathrm{red}}$. Indeed $X$ is covered by finitely many affine open sets, and on each of them the ideal has finitely many generators.
+The main use of the lemma is a scheme with nilpotent functions. Let $\mathcal{J}$ be a quasi-coherent sheaf of ideals on $X$ with $\mathcal{J}^r = 0$ for some $r \geq 1$. Its closed subscheme $X_0$ has the same points as $X$, since a nilpotent function lies in every prime ideal. On a Noetherian scheme $X$ the ideal sheaf of all nilpotent functions is of this form, and then $X_0 = X_{\mathrm{red}}$. Indeed $X$ is covered by finitely many affine open sets, and on each of them the ideal has finitely many generators.
 
 ::: proposition prop:shfc-thickening (Nilpotent functions) {lean="none: the statement uses the cohomology of quasi-coherent sheaves, which Mathlib does not have"}
 Let $X$ be a scheme, $\mathcal{J}$ a quasi-coherent sheaf of ideals with $\mathcal{J}^r = 0$ for some $r \geq 1$, and $X_0$ the closed subscheme of $\mathcal{J}$. Fix one integer $i > 0$. The following are equivalent.
@@ -102,12 +99,13 @@ Let $X$ be the line with two origins over a field $k$ (@ex:schm-two-origins). It
 $$ 0 \to \Gamma(X, \mathcal{O}_X) \to k[t] \oplus k[t] \xrightarrow{\ (f, g) \mapsto f - g\ } k[t, t^{-1}] \xrightarrow{\ \delta\ } H^1(X, \mathcal{O}_X) . $$ {#eq:shfc-two-origins}
 So $\Gamma(X, \mathcal{O}_X) = k[t]$, and no function separates the two origins. The image of the middle map is $k[t]$. So $H^1(X, \mathcal{O}_X)$ contains the space $k[t, t^{-1}]/k[t]$, which has the infinite basis $t^{-1}, t^{-2}, \dots$.
 
-Compare the line $\mathbb{P}^1_k$. Its two open sets are glued by $t \mapsto t^{-1}$, so the middle map is $k[t] \oplus k[t^{-1}] \to k[t, t^{-1}]$. It is onto, and we see no class. The same two pieces, glued in another way, have another $H^1$.
+Compare the line $\mathbb{P}^1_k$. Its two open sets are glued by $t \mapsto t^{-1}$, so the middle map is $k[t] \oplus k[t^{-1}] \to k[t, t^{-1}]$. It is onto, and we see no class.
 :::
 
-In both cases the next term of the sequence is $H^1(\mathbb{A}^1_k, \mathcal{O})^2$. Chapter 2 proves that this group is $0$. So the classes that we see are all classes, and the example becomes a method.
+In both cases the next term of the sequence is $H^1(\mathbb{A}^1_k, \mathcal{O})^2$. Chapter 2 proves that this group is $0$. So we see all classes.
 
 ::: check chk:shfc-sequences
+
 1. Let $H^i(X, \mathcal{F}) = 0$ for all $i > 0$. What do you know about the map $H^i(X, \mathcal{G}) \to H^i(X, \mathcal{H})$ for $i = 0$ and for $i > 0$?
 2. In @ex:shfc-points take $r = 4$ and $d = 1$. Give a vector of $k^4$ that is no value vector of a linear form, for the points $(1 : 0)$, $(1 : 1)$, $(1 : -1)$, $(0 : 1)$ and characteristic other than $2$. Use the values of $\alpha x + \beta y$ at these coordinates.
 3. Let $X = \operatorname{Spec} k[t]/(t^3)$ and $\mathcal{J}$ the sheaf of the ideal $(t)$. Write the filtration @eq:shfc-powers for $\mathcal{F} = \mathcal{O}_X$ and give its layers.

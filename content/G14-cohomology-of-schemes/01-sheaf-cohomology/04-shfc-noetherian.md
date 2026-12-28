@@ -2,11 +2,11 @@
 title: Direct limits on a Noetherian space
 ---
 
-Many sheaves are unions of small pieces. A [[quasi-coherent-sheaf|quasi-coherent sheaf]] on a Noetherian scheme is the union of its coherent submodules, and any sheaf of groups is the union of the subsheaves that finitely many sections generate. Can you compute the cohomology of the union from the pieces? On a [[noetherian-space|Noetherian space]] you can. The proof needs a resolution that is a functor, so we build this first.
+Many sheaves are unions of small pieces. A [[quasi-coherent-sheaf|quasi-coherent sheaf]] on a Noetherian scheme is the union of its coherent submodules, and any sheaf of groups is the union of the subsheaves that finitely many sections generate. Can you compute the cohomology of the union from the pieces? On a [[noetherian-space|Noetherian space]] you can. The proof needs a resolution that is a functor.
 
 ## A resolution without choices
 
-An injective resolution needs choices, and it does not move with the sheaf. Godement found a flasque resolution with no choice at all [@godement1958].
+An injective resolution needs choices. Godement found a flasque resolution with no choice at all [@godement1958].
 
 For a sheaf $\mathcal{F}$ on a space $X$ the **sheaf of discontinuous sections** $\mathcal{C}^0(\mathcal{F})$ has the sections
 $$ \mathcal{C}^0(\mathcal{F})(V) = \prod_{x \in V} \mathcal{F}_x , $$ {#eq:shfc-discontinuous}
@@ -24,6 +24,7 @@ Let $\mathcal{F}$ be a sheaf of abelian groups on a space $X$.
 :::
 
 ::: proof
+
 1. The sequence is exact by its construction, since each $\mathcal{Z}^n \to \mathcal{C}^n(\mathcal{F})$ is a monomorphism with the cokernel $\mathcal{Z}^{n+1}$. For $U \subseteq V$ the projection $\prod_{x \in V} \to \prod_{x \in U}$ is onto. So sheaves of the form $\mathcal{C}^0(\mathcal{G})$ are flasque, and @thm:drvf-flasque applies.
 2. A morphism acts on the germs, so $\mathcal{C}^0$ is a functor and $\mathcal{F} \to \mathcal{C}^0(\mathcal{F})$ is natural. Hence the cokernel $\mathcal{Z}^1$ is a functor, and we repeat the step. Let $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ be exact. Then the stalks form exact sequences, and so do their products over the points of $V$. So $\mathcal{C}^0$ is exact on each open set. By the nine lemma, on the stalks, the cokernels $\mathcal{Z}^1$ form an exact sequence too. Induction on $n$ gives the claim.
 3. A function on $V$ acts on $\mathcal{F}_x$ by its germ at $x$. All constructions keep this action.
@@ -43,6 +44,7 @@ Let $X$ be a Noetherian space, $J$ a small filtered category and $j \mapsto \mat
 :::
 
 ::: proof
+
 1. *Finite covers.* Let $V = V_1 \cup \dots \cup V_n$ be an open cover with $n \geq 0$. The sheaf condition for $\mathcal{F}_j$ says that the sequence
 $$ 0 \to \mathcal{F}_j(V) \to \bigoplus_{a} \mathcal{F}_j(V_a) \to \bigoplus_{a < b} \mathcal{F}_j(V_a \cap V_b) $$ {#eq:shfc-finite-cover}
 is exact, where the last map is $(s_a) \mapsto (s_b - s_a)$. The products are finite, so they are direct sums and commute with the colimit. Filtered colimits of groups are exact (@prop:lexh-filtered). So the same sequence with $P$ is exact, and $P$ satisfies the sheaf condition for finite covers. The case $n = 0$ gives $P(\varnothing) = 0$.
@@ -69,11 +71,10 @@ $$ \underline{\mathbb{Z}} \xrightarrow{\ 2\ } \underline{\mathbb{Z}} \xrightarro
 Multiplication by $2$ on the sheaf gives multiplication by $2$ on $H^1$. So $H^1(X, \underline{\mathbb{Z}[1/2]})$ is the colimit of $\mathbb{Z} \xrightarrow{2} \mathbb{Z} \xrightarrow{2} \cdots$, and this is $\mathbb{Z}[1/2]$. The groups $H^0$ behave in the same way.
 :::
 
-The example is a localization. Let $X$ be a scheme whose space is Noetherian, $\mathcal{F}$ an $\mathcal{O}_X$-module and $f \in \Gamma(X, \mathcal{O}_X)$. The colimit $\mathcal{F}_f$ of $\mathcal{F} \xrightarrow{f} \mathcal{F} \xrightarrow{f} \cdots$ has $H^i(X, \mathcal{F}_f) = H^i(X, \mathcal{F})_f$, by the same steps.
-
 The hypothesis on $X$ is needed. On the infinite discrete space $\mathbb{N}$ let $\mathcal{F}_n$ be the skyscraper sheaf $\mathbb{Z}$ at $n$. The sheaf $\bigoplus \mathcal{F}_n$ has the stalk $\mathbb{Z}$ at each point, and its global sections are the product $\prod_n \mathbb{Z}$. The direct sum of the groups $\Gamma(\mathbb{N}, \mathcal{F}_n)$ is smaller. An exercise moves this fault to $H^1$.
 
 ::: check chk:shfc-noetherian
+
 1. Let $X = \{\eta, s\}$ be the space of @ex:shfc-two-point and $\mathcal{F} = (A_s \to A_\eta)$. Compute $\mathcal{C}^0(\mathcal{F})$ and $\mathcal{C}^1(\mathcal{F})$ as homomorphisms. When does the resolution stop with $\mathcal{C}^0(\mathcal{F})$?
 2. Where does the proof of @lem:shfc-colimit-sheaf fail for the cover of $\mathbb{N}$ by its points?
 3. Let $X$ be a Noetherian space and $\mathcal{F}$ a sheaf of abelian groups with $H^i(X, \mathcal{F}') = 0$ for one $i$ and all subsheaves $\mathcal{F}' \subseteq \mathcal{F}$ that finitely many sections generate. Show that $H^i(X, \mathcal{F}) = 0$.

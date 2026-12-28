@@ -28,16 +28,17 @@ is exact.
 :::
 
 ::: proof
+
 1. Sheafification does not change stalks. For $x \in U$ the open sets $V \subseteq U$ with $x \in V$ are enough to compute the stalk of $P$, and it is $\mathcal{F}_x$. If $x \notin U$, then no open set around $x$ lies in $U$, and $P_x = 0$. On the open subsets of $U$ the presheaf $P$ is the sheaf $\mathcal{F}$ already.
 2. Let $Q(V)$ be the group in the statement. The condition on the support can be tested on an open cover of $V$. So $Q$ is a subsheaf of $V \mapsto \mathcal{F}(U \cap V)$. For $V \subseteq U$ we have $Q(V) = \mathcal{F}(V)$. So there is a morphism $P \to Q$, and it is an isomorphism on the stalks at the points of $U$. Let $x \notin U$ and $s \in Q(V)$ with $x \in V$. The set $S = \operatorname{Supp} s$ is closed in $V$ and does not contain $x$. The restriction of $s$ to $V \setminus S$ is $0$, so the germ of $s$ at $x$ is $0$. Hence $Q_x = 0 = P_x$. The morphism $j_!\mathcal{F} \to Q$ is an isomorphism on all stalks, and so it is an isomorphism (@thm:shv-stalks-iso).
 3. A morphism from $j_!\mathcal{O}_U$ to the sheaf $\mathcal{G}$ is a morphism of presheaves from $P$ to $\mathcal{G}$. It is linear on $P(U) = \mathcal{O}_U(U)$, so it is determined on each $V \subseteq U$ by the image $s$ of $1$, as $a \mapsto a\,s|_V$. For $V \not\subseteq U$ there is no choice. Conversely each $s \in \mathcal{G}(U)$ gives a morphism by this formula.
 4. The first map sends a section with closed support to its extension by $0$. We check the stalks. At $x \in U$ the sequence is $0 \to \mathcal{G}_x \to \mathcal{G}_x \to 0 \to 0$, and at $x \in Z$ it is $0 \to 0 \to \mathcal{G}_x \to \mathcal{G}_x \to 0$.
 :::
 
-@fig:shfc-flasque shows part 2. The section $s$ on the left can be continued by $0$ over $V$, because $V$ is covered by $U \cap V$ and the open set $V \setminus \operatorname{Supp} s$. On the right this fails.
+@fig:shfc-flasque shows part 2. On the left $V$ is covered by $U \cap V$ and the open set $V \setminus \operatorname{Supp} s$, so the section can be continued by $0$.
 
 ::: figure fig:shfc-flasque {fig=g14-shfc-flasque width=0.95}
-Two open sets $U$ and $V$, with a section $s$ of a sheaf over $U \cap V$. The dark set is the support of $s$. Left: the support is closed in $V$, so $s$ extends by $0$ to all of $V$, and it is a section of $j_!\mathcal{F}$ over $V$. Right: the support reaches the boundary of $U$ inside $V$. It is not closed in $V$, and $s$ is no section of $j_!\mathcal{F}$ over $V$.
+Two open sets $U$ and $V$, with a section $s$ of a sheaf over $U \cap V$. The dark set is the support of $s$. Left: the support is closed in $V$, and $s$ is a section of $j_!\mathcal{F}$ over $V$. Right: the support reaches the boundary of $U$ inside $V$. It is not closed in $V$, and $s$ is no such section.
 :::
 
 By part 3 a section $s \in \mathcal{G}(U)$ is the same as a morphism $j_!\mathcal{O}_U \to \mathcal{G}$. So the sheaves $j_!\mathcal{O}_U$ for all $U$ do the work that the free module $R$ does for $R$-modules. For each $\mathcal{G}$ the sum of these morphisms, over all pairs $(U, s)$ with $s \in \mathcal{G}(U)$, is an epimorphism $\bigoplus j_!\mathcal{O}_U \to \mathcal{G}$.
@@ -87,6 +88,7 @@ Let $(X, \mathcal{O}_X)$ be a ringed space and $R = \Gamma(X, \mathcal{O}_X)$. F
 :::
 
 ::: proof
+
 1. Let $\varphi : \mathsf{Mod}(\mathcal{O}_X) \to \mathsf{Sh}(X, \mathsf{Ab})$ and $\psi : \mathsf{Mod}_R \to \mathsf{Ab}$ be the functors that forget the module structure. Both are exact, the first by @prop:qcoh-abelian. We use @prop:drvf-exact-composite twice. First $\psi$ is exact, so $\psi H^i_{\mathrm{mod}}(X, -)$ is the derived functor of $\mathcal{F} \mapsto \psi\Gamma(X, \mathcal{F}) = \Gamma(X, \varphi\mathcal{F})$. Second, $\varphi$ is exact, and it sends injective modules to flasque sheaves (@lem:shfc-injective-flasque). These are acyclic (@thm:drvf-flasque). So the derived functor of $\mathcal{F} \mapsto \Gamma(X, \varphi\mathcal{F})$ is $H^i(X, \varphi\mathcal{F})$.
 2. The functors $H^i_{\mathrm{mod}}$ and their connecting maps have values in $R$-modules and $R$-linear maps. For the last claim let $\mathcal{F} \to \mathcal{I}^\bullet$ be an injective resolution in $\mathsf{Mod}(\mathcal{O}_X)$. The multiplication by $a$ on all $\mathcal{I}^n$ is a morphism of complexes that extends $a : \mathcal{F} \to \mathcal{F}$. On $\Gamma(X, \mathcal{I}^\bullet)$ it is the action of $a$.
 3. By part 1 the sheaves $\mathcal{G}^n$ are acyclic for $\Gamma(X, -) : \mathsf{Mod}(\mathcal{O}_X) \to \mathsf{Mod}_R$. So @thm:drvf-acyclic applies to this functor.
@@ -97,6 +99,7 @@ From now on we write $H^i(X, \mathcal{F})$ for both. For an open set $U$ the gro
 One consequence is used again and again. If $a \in \Gamma(X, \mathcal{O}_X)$ satisfies $a\mathcal{F} = 0$, then $aH^i(X, \mathcal{F}) = 0$ for all $i$. In the sequence @eq:shfc-two-long all maps are $k$-linear, so it makes sense to count dimensions there.
 
 ::: check chk:shfc-modules
+
 1. Let $X = \operatorname{Spec} R$ for a discrete valuation ring $R$ with the field of fractions $K$, and let $U = \{\eta\}$. Write the sheaves $\mathcal{O}_X$, $j_!\mathcal{O}_U$ and $j_\ast\mathcal{O}_U$ as homomorphisms $A_s \to A_\eta$. Which of them are flasque?
 2. Let $U$ and $V$ be open sets with $U \cap V = \varnothing$. Compute $\operatorname{Hom}(j_!\mathcal{O}_U, i_!\mathcal{O}_V)$ for the inclusions $j$ of $U$ and $i$ of $V$.
 3. Let $n \geq 1$ be an integer and let $\mathcal{F}$ be a sheaf of abelian groups with $n\mathcal{F} = 0$. Show in two ways that $n$ kills every $H^i(X, \mathcal{F})$.

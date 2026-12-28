@@ -41,6 +41,7 @@ where $k_p$ is the [[skyscraper-sheaf|skyscraper sheaf]] $k$ at $p$. Is there a 
 Each of these questions has the same form. A sheaf $\mathcal{G}$ maps onto a sheaf $\mathcal{H}$, and we ask which sections of $\mathcal{H}$ come from sections of $\mathcal{G}$. The kernel $\mathcal{F}$ decides it. For any $\mathcal{F}$ the group $H^1(X, \mathcal{F})$ takes the obstacles, and if it is $0$, all sections lift.
 
 ::: check chk:shfc-opening
+
 1. Let $Z$ be the point $0$ of $X = \mathbb{P}^1_k$. Which sheaf stands on the left of the exact sequence? Which dimension is missing?
 2. Show with monomials, as in @eq:shfc-two-cokernel, that nothing stays for the sheaves $\mathcal{O}$ and $\mathcal{O}(-1)$. Which dimension do you get for $\mathcal{O}(-5)$?
 3. Let $Z$ be the closed subscheme of $X$ of the form $y^2$. What are the global sections of $\mathcal{O}_Z$, and which of them come from functions on $X$?

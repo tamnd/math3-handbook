@@ -37,6 +37,7 @@ Let $\mathcal{F}$ be a sheaf of abelian groups on a space $X$.
 :::
 
 ::: proof
+
 1. Let $\mathcal{I} = \mathcal{C}^0(\mathcal{F})$ be the flasque sheaf of @prop:shfc-godement and $p : \mathcal{I} \to \mathcal{Q} = \mathcal{I}/\mathcal{F}$. Since $H^1(X, \mathcal{I}) = 0$, the connecting map $\delta_{\mathcal{I}}$ gives an isomorphism of $\mathcal{Q}(X)/p(\mathcal{I}(X))$ with $H^1(X, \mathcal{F})$.
 
    *Each torsor is a $\mathcal{T}_q$.* Let $\mathcal{T}$ be a torsor. Each stalk $\mathcal{T}_x$ is nonempty by condition 2, and we choose an element $\tau_x$ in it. For $t \in \mathcal{T}(V)$ let $\varphi(t) = (t_x - \tau_x)_{x \in V} \in \mathcal{I}(V)$. Then $\varphi(t + f) = \varphi(t) + f$. So $p(\varphi(t))$ does not depend on the section $t$. These elements on the sets $U_i$ agree on the overlaps, and they glue to a section $q \in \mathcal{Q}(X)$. Now $\varphi$ is a morphism of torsors $\mathcal{T} \to \mathcal{T}_q$, so it is an isomorphism.
@@ -77,6 +78,7 @@ Let $(X, \mathcal{O}_X)$ be a ringed space and $\mathcal{F}$ an $\mathcal{O}_X$-
 :::
 
 ::: proof
+
 1. Both sides are the right derived functors of $\operatorname{Hom}_{\mathcal{O}_X}(\mathcal{O}_X, -) = \Gamma(X, -)$ on $\mathsf{Mod}(\mathcal{O}_X)$ (@def:exto-ext, @thm:shfc-compare).
 2. Embed $\mathcal{F}$ in an injective sheaf of modules $\mathcal{I}$ with the quotient $p : \mathcal{I} \to \mathcal{Q}$. Each class in $H^1(X, \mathcal{F})$ is $\delta_{\mathcal{I}}(q)$ for some $q \in \mathcal{Q}(X)$. For such a $q$ let
 $$ \mathcal{E}_q = \{ (y, a) \in \mathcal{I} \oplus \mathcal{O}_X : p(y) = aq \} . $$ {#eq:shfc-pullback}
@@ -118,6 +120,7 @@ $$ 0 \to H^1(\mathbb{P}^1_k, \mathcal{O}(-2)) \to \operatorname{Pic} X \to \math
 The group on the left is not $0$. So $X$ has line bundles that are not trivial and become trivial on $\mathbb{P}^1_k$.
 
 ::: check chk:shfc-torsors
+
 1. Let $\mathcal{T}$ have the cocycle $(c_{ij})$. Which torsor has the cocycle $(-c_{ij})$?
 2. Let $X$ be irreducible and $A$ an abelian group. Show from the definition that each torsor under the constant sheaf $\underline{A}$ is trivial.
 3. In @eq:shfc-thickening-picard let $X$ be affine. Why is the map on the units onto? What follows for the map $H^1(X, \mathcal{I}) \to \operatorname{Pic} X$?

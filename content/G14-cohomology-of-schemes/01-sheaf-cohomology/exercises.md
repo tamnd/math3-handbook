@@ -23,7 +23,7 @@ Let $\mathcal{I}$ be an injective $\mathcal{O}_X$-module and $U \subseteq X$ ope
 :::
 
 ::: exercise exr:shfc-connecting {level=2}
-Let $X$ be the affine line over a field, $Y = \{0, 1\}$ and $U = X \setminus Y$. Find two sheaves of vector spaces over $\mathbb{F}_2$ on $X$ that have a filtration with the layers $j_!(\mathbb{F}_2)_U$ and $i_\ast(\mathbb{F}_2)_Y$, such that the connecting map between the layers is $0$ for one sheaf and not $0$ for the other. Compare the dimensions of $H^0$ and $H^1$ with the bound of @lem:shfc-filtration.
+Let $X$ be the affine line over a field, $Y = \{0, 1\}$ and $U = X \setminus Y$. Find two sheaves of vector spaces over $\mathbb{F}_2$ on $X$ that have a filtration with the layers $j_!(\mathbb{F}_2)_U$ and $i_\ast(\mathbb{F}_2)_Y$. The connecting map between the layers shall be $0$ for one sheaf and not $0$ for the other. Compare the dimensions of $H^0$ and $H^1$ with the bound of @lem:shfc-filtration.
 :::
 
 ::: exercise exr:shfc-adjoint {level=2}
@@ -99,7 +99,45 @@ Let $X$ be an integral Noetherian scheme of dimension $1$ whose local rings $\ma
 :::
 
 ::: exercise exr:shfc-lean {level=2 lean=true}
-A sheaf of abelian groups on the space $\{\eta, s\}$ of @ex:shfc-two-point is a homomorphism `res : S →+ E`, where `S` is the group of the global sections. Define the extension by zero of a group `A` at $\eta$ in Lean. Show that its global sections are $0$, and that a morphism from it to a sheaf $\mathcal{G}$ is the same as a homomorphism from `A` to the sections of $\mathcal{G}$ over $\{\eta\}$.
+A sheaf of abelian groups on the space $\{\eta, s\}$ of @ex:shfc-two-point is a homomorphism `res : S →+ E`, where `S` is the group of the global sections. The code below defines the morphisms and the extension by zero of a group `A` at $\eta$. Show that the global sections of this extension are $0$, and that a morphism from it to a sheaf $\mathcal{G}$ is the same as a homomorphism from `A` to the sections of $\mathcal{G}$ over $\{\eta\}$. Replace each `sorry`.
+
+```lean
+import Mathlib.Algebra.Group.Hom.Basic
+import Mathlib.Algebra.Group.PUnit
+import Mathlib.Logic.Equiv.Defs
+
+/-- A sheaf of abelian groups on the space with the points `η` and `s`. -/
+structure TwoSheaf where
+  S : Type
+  E : Type
+  [groupS : AddCommGroup S]
+  [groupE : AddCommGroup E]
+  res : S →+ E
+
+attribute [instance] TwoSheaf.groupS TwoSheaf.groupE
+
+/-- A morphism: two homomorphisms that commute with the restriction. -/
+structure TwoSheaf.Hom (F G : TwoSheaf) where
+  onS : F.S →+ G.S
+  onE : F.E →+ G.E
+  comm : ∀ x, onE (F.res x) = G.res (onS x)
+
+/-- The extension by zero of a group `A` at the open point. -/
+def extendByZero (A : Type) [AddCommGroup A] : TwoSheaf where
+  S := PUnit
+  E := A
+  res := 0
+
+theorem extendByZero_sections (A : Type) [AddCommGroup A] (x : (extendByZero A).S) :
+    x = 0 := by sorry
+
+/-- Morphisms from the extension by zero are homomorphisms at the open point. -/
+def extendByZeroEquiv (A : Type) [AddCommGroup A] (G : TwoSheaf) :
+    TwoSheaf.Hom (extendByZero A) G ≃ (A →+ G.E) := by sorry
+```
+:::
+
+::: lean exr:shfc-lean
 :::
 
 ## Talk about it

@@ -66,6 +66,7 @@ In @eq:shfc-points the sheaf on the right lives on finitely many closed points, 
 :::
 
 ::: check chk:shfc-vanishing
+
 1. Let $X$ be a Noetherian space of dimension $0$. Show directly, without the theorem, that $H^i(X, \mathcal{F}) = 0$ for $i > 0$.
 2. On the line $X = \mathbb{A}^1_{\mathbb{Q}}$ let $\mathcal{R} \subseteq \underline{\mathbb{Z}}$ be the subsheaf of the sections whose value is even at the point $0$ and divisible by $3$ at the point $1$. What are $d$, $V$ and $Y$ in step 4? Can $V$ be larger?
 3. Why does step 3 need the degree $i + 1$, and why is this no problem?
