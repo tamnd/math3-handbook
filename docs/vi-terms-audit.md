@@ -5193,6 +5193,15 @@ Words that need a choice:
 | filtered space; continuation (of a path after a stopping time) | không gian có bộ lọc; phần nối tiếp |
 | reflection, mirror image (of a path); long-run average | phép phản xạ, ảnh phản xạ, ảnh gương; trung bình dài hạn |
 | no solution is adapted to the completed filtration of B | không nghiệm nào thích nghi với bộ lọc đầy đủ hóa của B. Tanaka's equation is never said to have "no strong solution", in either language |
+| controller; running cost; final cost; of finite cost | người điều khiển; chi phí tức thời; chi phí cuối; có chi phí hữu hạn |
+| Markov control; feedback; state; horizon | điều khiển Markov; phản hồi; trạng thái; thời hạn, with thời hạn vô hạn for an infinite horizon |
+| utility, utility function; relative risk aversion; consumption; short sale | độ thỏa dụng, hàm thỏa dụng; hệ số ngại rủi ro tương đối; tiêu dùng; bán khống |
+| perpetual American put; exercise level; reward; discount rate | quyền chọn bán kiểu Mỹ vĩnh viễn; mức thực hiện; phần thưởng; suất chiết khấu |
+| smooth fit; continuation region; stopping region; variational inequality; free boundary problem | khớp trơn; miền tiếp tục; miền dừng; bất đẳng thức biến phân; bài toán biên tự do |
+| piecewise C² with the corners c_i | thuộc C² từng khúc với các điểm gãy c_i |
+| viscosity subsolution, viscosity supersolution; comparison principle; degenerate elliptic; vanishing viscosity | nghiệm dưới nhớt, nghiệm trên nhớt; nguyên lý so sánh; eliptic suy biến; độ nhớt triệt tiêu |
+| mean field game; master equation; Nash equilibrium; monotonicity condition | trò chơi trường trung bình; phương trình chủ; cân bằng Nash; điều kiện đơn điệu |
+| measurable selection; Cole-Hopf transform; Pontryagin's maximum principle | phép chọn đo được; phép biến đổi Cole-Hopf; nguyên lý cực đại Pontryagin |
 
 Terms that the plan homes, by chapter:
 
