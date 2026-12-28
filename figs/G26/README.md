@@ -4,6 +4,7 @@ Written by `mhb figs --index --volume G26`; do not edit. Each picture is drawn f
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
+| <img src="g26-cbod-exposed.svg" width="220" alt="g26-cbod-exposed"><br>g26-cbod-exposed | [g26-cbod-exposed.py `exposed`](g26-cbod-exposed.py#L39) | fig:cbod-exposed | [G26-convex-geometry/02-convex-bodies/07-cbod-faces.md:66](../../content/G26-convex-geometry/02-convex-bodies/07-cbod-faces.md#L66) |
 | <img src="g26-cbod-hausdorff.svg" width="220" alt="g26-cbod-hausdorff"><br>g26-cbod-hausdorff | [g26-cbod-hausdorff.py `hausdorff`](g26-cbod-hausdorff.py#L66) | fig:cbod-hausdorff | [G26-convex-geometry/02-convex-bodies/04-cbod-metric.md:9](../../content/G26-convex-geometry/02-convex-bodies/04-cbod-metric.md#L9) |
 | <img src="g26-cbod-polygons.svg" width="220" alt="g26-cbod-polygons"><br>g26-cbod-polygons | [g26-cbod-polygons.py `polygons`](g26-cbod-polygons.py#L45) | fig:cbod-polygons | [G26-convex-geometry/02-convex-bodies/06-cbod-approximation.md:25](../../content/G26-convex-geometry/02-convex-bodies/06-cbod-approximation.md#L25) |
 | <img src="g26-cbod-reuleaux.svg" width="220" alt="g26-cbod-reuleaux"><br>g26-cbod-reuleaux | [g26-cbod-reuleaux.py `reuleaux`](g26-cbod-reuleaux.py#L55) | fig:cbod-reuleaux | [G26-convex-geometry/02-convex-bodies/01-cbod-opening.md:11](../../content/G26-convex-geometry/02-convex-bodies/01-cbod-opening.md#L11) |
