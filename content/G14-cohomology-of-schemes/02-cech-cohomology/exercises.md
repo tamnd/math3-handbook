@@ -24,7 +24,7 @@ Which of these schemes over $k$ can be covered by two affine open sets: $\mathbb
 :::
 
 ::: exercise exr:cech-three-sets {level=2}
-Cover $\mathbb{P}^1_k$ by $V_1 = D(x)$, $V_2 = D(y)$ and $V_3 = D(x + y)$. Show with @prop:cech-refinement that this cover and the cover by $V_1, V_2$ have the same groups $\check{H}^p$ for each $\mathcal{O}(m)$. Find a cocycle $(c_{12}, c_{13}, c_{23})$ for $\mathcal{O}(-2)$ with $c_{12} = \frac{1}{xy}$.
+Cover $\mathbb{P}^1_k$ by $V_1 = D(x)$, $V_2 = D(y)$ and $V_3 = D(x + y)$. Show with @thm:cech-compare that this cover and the cover by $V_1, V_2$ have the same groups $\check{H}^p$ for each $\mathcal{O}(m)$, by the map that leaves out the index $3$. Why is @prop:cech-refinement not enough? Find a cocycle $(c_{12}, c_{13}, c_{23})$ for $\mathcal{O}(-2)$ with $c_{12} = \frac{1}{xy}$.
 :::
 
 ::: exercise exr:cech-own-cover {level=2}
@@ -41,7 +41,10 @@ Let $n \geq 2$, $X = \mathbb{A}^n_k \setminus \{0\}$ and $S = k[x_1, \dots, x_n]
 :::
 
 ::: exercise exr:cech-closed {level=2}
-Use @thm:cech-serre-criterion to show again that a closed subscheme $Z$ of an affine scheme $X$ is affine. Then show the same for every affine morphism $Z \to X$ to an affine scheme.
+Let $X$ be an affine scheme. Use @thm:cech-serre-criterion for both parts.
+
+1. Show again that a closed subscheme $Z$ of $X$ is affine.
+2. Let $f : Z \to X$ be a morphism, and let $X$ have a cover by affine open sets $V_j$ for which all $f^{-1}(V_j)$ are affine. Show that $Z$ is affine.
 :::
 
 ::: exercise exr:cech-quadric-cup {level=2}
@@ -75,7 +78,7 @@ Let $X$ be a separated and quasi-compact scheme over $k$, let $B$ be a $k$-algeb
 2. Let $X = \mathbb{P}^1_k$, $B = k[s]$, and let $D$ be the closed subscheme $x^2 = sy^2$ of $\mathbb{P}^1_k \times \mathbb{A}^1_k$. Compute $\Gamma(D, \mathcal{O}_D)$ as a $k[s]$-module from the sequence of $D$, and compare with a direct description of $D$.
 :::
 
-::: exercise exr:cech-two-planes {level=4 source=hartshorne1977}
+::: exercise exr:cech-two-planes {level=4}
 In $\mathbb{A}^4_k$ with the coordinates $x, y, z, w$ let $P_1 = \{x = y = 0\}$, $P_2 = \{z = w = 0\}$ and $U = \mathbb{A}^4_k \setminus (P_1 \cup P_2)$.
 
 1. Let $U_i = \mathbb{A}^4_k \setminus P_i$. Find $U_1 \cap U_2$ and $U_1 \cup U_2$, and show $H^i(U_1, \mathcal{O}) = H^i(U_2, \mathcal{O}) = 0$ for $i \geq 2$.
