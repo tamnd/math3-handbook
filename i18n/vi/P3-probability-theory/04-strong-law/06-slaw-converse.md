@@ -1,7 +1,7 @@
 ---
 title: Định lý đảo và kỳ vọng vô hạn
 source: content/P3-probability-theory/04-strong-law/06-slaw-converse.md
-source_hash: "3e995e74"
+source_hash: "f48a3c2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ vì $\mathbb{P}(Y > t) \le \mathbb{P}(Y > n)$ với $n \le t < n + 1$. Các bi�
 Ta có $X_n = S_n - S_{n-1}$, nên $|X_n| \le |S_n| + |S_{n-1}|$. Trên $A_n$, một trong hai số hạng lớn hơn $C n / 2$. Do đó $|S_n| / n > C/2$, hoặc $n \ge 2$ và $|S_{n-1}| / (n-1) > |S_{n-1}| / n > C/2$, vì $S_0 = 0$. Vậy $\limsup_n |S_n| / n \ge C/2$ hầu chắc chắn. Lấy $C = 1, 2, 3, \ldots$ và lấy giao đếm được của các biến cố có xác suất $1$.
 :::
 
+::: lean thm:slaw-converse
+:::
+
 Cùng với @prop:slaw-iid-truncation, định lý cho một câu trả lời đầy đủ với các dãy độc lập cùng phân phối. Nếu $S_n / n$ hội tụ hầu chắc chắn tới một giới hạn hữu hạn $c$ thì $\mathbb{E}[|X_1|] < \infty$, và khi đó $c = \mathbb{E}[X_1]$. Phân phối Cauchy không qua được phép thử này, và các trung bình chạy của nó hành xử như @ex:slaw-cauchy-means cho thấy.
 
 ::: pitfall pit:slaw-symmetric-centre (Một phân phối đối xứng không nhất thiết có kỳ vọng)
@@ -59,6 +62,9 @@ Cho $X_1, X_2, \ldots$ độc lập cùng phân phối và không âm, với $\m
 Cố định $M > 0$. Các biến $\min(X_k, M)$ độc lập cùng phân phối và bị chặn, nên theo @prop:slaw-iid-truncation,
 $$ \liminf_{n \to \infty} \frac{S_n}{n} \ge \lim_{n \to \infty} \frac1n \sum_{k \le n} \min(X_k, M) = \mathbb{E}[\min(X_1, M)] \quad \text{hầu chắc chắn.} $$
 Khi $M = 1, 2, 3, \ldots$ tăng, $\min(X_1, M)$ tăng tới $X_1$, nên $\mathbb{E}[\min(X_1, M)] \to \infty$ theo @thm:mct-monotone. Lấy giao đếm được của các biến cố đó.
+:::
+
+::: lean prop:slaw-infinite-mean
 :::
 
 ::: example ex:slaw-pareto-infinite (Một phân phối Pareto có kỳ vọng vô hạn)

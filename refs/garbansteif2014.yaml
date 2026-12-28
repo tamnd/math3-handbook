@@ -1,0 +1,11 @@
+key: garbansteif2014
+type: book
+authors: [Christophe Garban, Jeffrey E. Steif]
+title: Noise Sensitivity of Boolean Functions and Percolation
+publisher: Cambridge University Press
+year: 2014
+isbn: 978-1-107-07643-3
+doi: 10.1017/CBO9781139924160
+url: https://arxiv.org/abs/1102.5761
+open: true
+note: Graduate lectures that lead from Fourier analysis on the cube to the noise sensitivity of percolation. Chapter IV of the arXiv notes treats the Fourier expansion and the spectrum of a Boolean function with examples.

@@ -1,0 +1,12 @@
+key: flemingsoner2006
+type: book
+authors: [Wendell H. Fleming, H. Mete Soner]
+title: Controlled Markov Processes and Viscosity Solutions
+edition: 2
+publisher: Springer
+series: Stochastic Modelling and Applied Probability
+year: 2006
+isbn: 978-0-387-26045-7
+doi: 10.1007/0-387-31071-1
+open: false
+note: A graduate text on deterministic and stochastic optimal control. Chapter III treats classical solutions and verification, Chapter IV controlled diffusions in R^n with dynamic programming, and Chapter V viscosity solutions of second order equations.

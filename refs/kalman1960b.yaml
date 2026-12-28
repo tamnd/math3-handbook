@@ -1,0 +1,10 @@
+key: kalman1960b
+type: article
+authors: [Rudolf E. Kalman]
+title: Contributions to the theory of optimal control
+journal: Boletín de la Sociedad Matemática Mexicana (2)
+volume: 5
+year: 1960
+pages: 102-119
+open: false
+note: Solves the problem of a linear system with a quadratic cost, the linear quadratic regulator, by a matrix Riccati equation whose solution gives the optimal control as a linear feedback of the state. Data checked in zbMATH, which also lists an erratum on page 299 of the same volume.

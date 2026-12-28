@@ -1,7 +1,7 @@
 ---
 title: Chuỗi có tổng các phương sai hữu hạn
 source: content/P3-probability-theory/04-strong-law/03-slaw-variance-series.md
-source_hash: "15ce8ae8"
+source_hash: "9a121c37"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ và vế phải tiến tới $0$ khi $m \to \infty$, vì chuỗi các phương s
 Với phần thứ hai, $\mathbb{E}[(S_n - S_m)^2] = \sum_{m < k \le n} \operatorname{Var}(X_k)$ với $m < n$. Vậy $(S_n)$ là một dãy Cauchy trong $L^2$, và nó có giới hạn trong $L^2$. Theo bất đẳng thức Chebyshev, hội tụ trong $L^2$ kéo theo hội tụ theo xác suất. Do đó có một dãy con hội tụ hầu chắc chắn về giới hạn này (@prop:pexp-subsequence), và giới hạn đó là $S$. Khi đó $\mathbb{E}[S] = \lim \mathbb{E}[S_n] = 0$ và $\operatorname{Var}(S) = \lim \operatorname{Var}(S_n) = \sum_n \operatorname{Var}(X_n)$.
 :::
 
+::: lean thm:slaw-variance-series
+:::
+
 Định lý trả lời câu hỏi đầu tiên của chương: chuỗi điều hòa có dấu ngẫu nhiên hội tụ hầu chắc chắn, vì $\sum_k 1/k^2 < \infty$. Tổng của nó có phương sai $\pi^2/6$, như trong @ex:slaw-harmonic-law. Nếu các số hạng không có kỳ vọng $0$, định lý áp dụng được cho $X_n - \mathbb{E}[X_n]$. Vậy $\sum_n X_n$ hội tụ hầu chắc chắn khi $\sum_n \mathbb{E}[X_n]$ hội tụ và $\sum_n \operatorname{Var}(X_n) < \infty$.
 
 ::: example ex:slaw-uniform-terms (Các số hạng có phân phối đều)
@@ -48,13 +51,16 @@ $$ \frac12 \le \mathbb{P}\Big( \max_{k \le n} |S_k| \le \lambda \Big) \le \frac{
 Vế phải tiến tới $0$ khi $\sum_k a_k^2 = \infty$. Đây là một mâu thuẫn, nên $\mathbb{P}(C) = 0$.
 :::
 
+::: lean prop:slaw-rademacher
+:::
+
 ::: example ex:slaw-power-signs (Chuỗi các số hạng $\pm n^{-a}$)
 Theo @prop:slaw-rademacher, $\sum_n \varepsilon_n n^{-a}$ hội tụ hầu chắc chắn với $a > \frac12$ và phân kỳ hầu chắc chắn với $a \le \frac12$. Chương trình tính tổng các phương sai $\sum_{n \le N} n^{-2a}$ tới $N = 10^6$: tổng này bằng $74.8071$ với $a = 0.4$, $5.2761$ với $a = 0.6$ và $1.6449$ với $a = 1$. Với $a = 0.4$, tổng tăng như $N^{0.2}/0.2$. Với $a = 0.6$, tổng tiến tới $\zeta(1.2) = 5.5916$, nhưng chậm: phần còn lại sau $N$ xấp xỉ $N^{-0.2}/0.2 = 0.32$.
 
 Tại $a = \frac12$, phương sai tăng như $\log N$, và @fig:slaw-opening cho thấy độ phân tán của các đường đi tăng như $\sqrt{\log N}$. Một mô phỏng tới $10^6$ số hạng không thể phân biệt chắc chắn $a = 0.5$ với $a = 0.6$, nhưng định lý thì làm được.
 :::
 
-::: algorithm alg:slaw-random-series (Các đường đi và các đuôi của một chuỗi ngẫu nhiên)
+::: algorithm alg:slaw-random-series (Các đường đi và các đuôi của một chuỗi ngẫu nhiên) {lean="none: được các phép thử Go kiểm tra"}
 Phần thứ nhất theo dõi một đường đi của $\sum_k \varepsilon_k a_k$ và ghi lại các tổng riêng tại các vị trí cho trước. Phần thứ hai ước lượng $\mathbb{P}(\max_{m < k \le n} |S_k - S_m| \ge \lambda)$ trên nhiều đường đi, và trả về giá trị đó cùng với cận $\sum_{m < k \le n} a_k^2 / \lambda^2$ của @thm:slaw-maximal. Bảng của @ex:slaw-tail-harmonic lấy từ phần này.
 
 ```go file=examples/P3/series/series.go region=paths

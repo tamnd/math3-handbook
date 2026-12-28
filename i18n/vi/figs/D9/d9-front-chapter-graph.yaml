@@ -1,0 +1,17 @@
+# The labels of figs/D9/d9-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'1 Fourier': '1 Fourier'
+'2 Influences': '2 Độ ảnh hưởng'
+'3 Sensitivity': '3 Độ nhạy'
+'4 Noise': '4 Nhiễu'
+'5 Testing': '5 Phép thử'
+'6 Noise and norms': '6 Nhiễu và chuẩn'
+'7 Juntas': '7 Junta'
+'8 Thresholds': '8 Ngưỡng'
+'9 Invariance': '9 Tính bất biến'
+'10 Majority': '10 Hàm đa số'
+alt:
+  d9-front-chapter-graph: "Mười khung, mỗi khung cho một chương của cuốn sách, có số chương, tên ngắn và phần của chương. Các khung của cùng một phần có chung một màu. Chúng nằm trên ba hàng. Hàng trên có 3, 5, 7 và 8 từ trái sang phải. Hàng giữa có 1, 2, 4, 6 và 9, và 1 nằm ở tận bên trái. 3 nằm trên 2, 5 trên 4, 7 trên 6 và 8 trên 9. Hàng dưới chỉ có 10, nằm dưới 9. Khung của Chương 10, chương có cột mốc, có viền dày. Ở hàng giữa, các mũi tên đi sang phải từ 1 tới 2, tới 4, tới 6 và tới 9. Ở hàng trên, các mũi tên đi sang phải từ 3 tới 5, tới 7 và tới 8. Các mũi tên đi lên từ 2 tới 3, từ 4 tới 5 và từ 6 tới 7. Một mũi tên đi xuống từ 9 tới 10. Không có mũi tên nào nối 8 và 9."

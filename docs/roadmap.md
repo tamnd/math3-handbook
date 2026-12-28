@@ -45,16 +45,16 @@ The field names follow `volume.yaml` (`docs/content-format.md`, section 2): the 
 
 ## The numbers
 
-The roadmap has 302 volumes and 123,676 pages of budget.
+The roadmap has 302 volumes and 123,717 pages of budget.
 
 | Level | Volumes | Pages |
 | --- | --- | --- |
 | elementary | 8 | 1,546 |
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
-| undergraduate | 54 | 23,020 |
+| undergraduate | 54 | 23,061 |
 | graduate | 86 | 38,260 |
 | research | 137 | 55,600 |
-| total | 302 | 123,676 |
+| total | 302 | 123,717 |
 
 The order of the levels is a rule: a prerequisite of a volume has a level at most the level of the volume. The plan of the map, its rules for growth and its reading paths are in `docs/plan/roadmap/README.md`.

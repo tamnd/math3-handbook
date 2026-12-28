@@ -2147,7 +2147,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 3
-    budget: 466
+    budget: 507
     prerequisites: [P1, N6]
     msc: ["60A", "60F", "60G"]
     status: released

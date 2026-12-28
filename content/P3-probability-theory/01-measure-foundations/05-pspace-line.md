@@ -49,7 +49,7 @@ The ternary digits of $C$ are $2 b_1, 2 b_2, \ldots$, so they are all $0$ or $2$
 The Cantor law. (a) Its distribution function is the [[cantor-function|Cantor function]]: it is continuous, it rises from $0$ to $1$, and it is flat on each removed middle third. (b) A histogram of $10000$ values from @alg:pspace-cantor, with seed $4$ and $81$ bins of width $1/81$. All the values fall in the $16$ bins that meet the fourth stage of the [[cantor-set|Cantor set]], about $625$ in each.
 :::
 
-::: algorithm alg:pspace-cantor (Sample the Cantor law and compute its distribution function)
+::: algorithm alg:pspace-cantor (Sample the Cantor law and compute its distribution function) {lean="none: checked by the Go tests"}
 1. To draw a value, toss $k$ fair coins $b_1, \ldots, b_k$ and output $\sum_{j \le k} 2 b_j 3^{-j}$.
 2. To compute $F(x)$ for $x$ in $[0, 1)$, read the ternary digits $a_1, a_2, \ldots$ of $x$ in turn, with the weight $w = 1/2$ at the start and the sum $f = 0$.
 3. At a digit $0$, add nothing. At a digit $2$, add $w$ to $f$. In both cases, halve $w$ and go on.
@@ -122,6 +122,9 @@ The Cantor function $G$ satisfies the same three equations, and they are the rul
 By parts 1 and 2, the Cantor law has no atoms and lives on the null set $K$, so it is singular continuous.
 :::
 
+::: lean prop:pspace-cantor-law
+:::
+
 ::: pitfall pit:pspace-continuous-not-density (A continuous distribution function need not have a density)
 P1 called a law continuous when it had a density. A continuous distribution function is not enough for that. The Cantor function is continuous, and its derivative is $0$ at each point outside $K$, so almost everywhere. If the Cantor law had a density $f$, then $\mathbb{P}(C \in K) = \int_K f \, d\lambda = 0$, since $\lambda(K) = 0$. This is false by part 1. So you cannot get the law back from the derivative of $F$ here: the integral of $F'$ is $0$, not $F$.
 :::
@@ -152,6 +155,9 @@ We prove that the parts exist. @exr:pspace-decomposition-unique asks for the uni
 *The absolutely continuous part.* Put $\mu_{ac}(B) = \nu(B \setminus S)$. Let $\lambda(B) = 0$ and $B' = B \setminus S$. Then $\gamma(B') = 0$, and
 $$ \nu(B') = \int_{B'} h \, d\nu + \int_{B'} h \, d\gamma = \int_{B'} h \, d\nu . $$
 So $\int_{B'} (1 - h) \, d\nu = 0$. Since $1 - h > 0$ on $B'$, this gives $\nu(B') = 0$. So $\mu_{ac}$ is absolutely continuous, and $\mu = \mu_d + \mu_{ac} + \mu_{sc}$.
+:::
+
+::: lean thm:pspace-lebesgue-decomposition-law
 :::
 
 The same proof works for laws on $\mathbb{R}^n$, with the standard normal law of $\mathbb{R}^n$ as $\gamma$.
