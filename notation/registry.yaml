@@ -8126,7 +8126,7 @@ symbols:
       - scope: N23/07-hypergeometric-functions
         meaning: 'the complete elliptic integral of the first kind with the modulus k, as K(k)'
       - scope: F13/12-beyond-predicativity
-        meaning: 'the set of all \psi(b) that occur in a notation a outside of any other \psi, as K(a)'
+        meaning: 'the set of the outer terms \psi(b) of a notation a, those that are not inside of another \psi, as K(a)'
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -20279,7 +20279,6 @@ symbols:
   # F13 Proof Theory, Chapter 12
   - latex: 'I^{<\alpha}'
     meaning: 'the union of the stages I^\beta with \beta < \alpha of an inductive definition; I^\alpha is what the operator makes from it'
-    concept: inductive-definition
     volume: F13
   - latex: '\mathsf{ID}_1'
     meaning: 'the theory of one inductive definition, Peano arithmetic with a sign I_A for the least fixed point of each positive formula A'
