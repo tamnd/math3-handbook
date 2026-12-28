@@ -27,7 +27,7 @@ Cho $X$ như trong định nghĩa. Tại mỗi điểm đóng $x$ của $X$, và
 :::
 
 ::: proof
-Cho $x \in U_i$. Vành $A_i = k[x_0/x_i, \dots, x_n/x_i]$ là phần bậc $0$ của $S_{x_i}$. Phép địa phương hóa là khớp, nên $f_j/x_i^{d_j}$ tác động như một ánh xạ đơn ánh trên $A_i/(f_1/x_i^{d_1}, \dots, f_{j-1}/x_i^{d_{j-1}})$, và cả trên địa phương hóa của vành này tại $x$. Vành địa phương của $\mathbb{P}^n_k$ tại $x$ có số chiều $n$ (@prop:mph-dimension). Mọi $f_j/x_i^{d_j}$ đều thuộc iđêan cực đại của nó. Theo phần 3 của @prop:hsam-hypersurface, mỗi phần tử này làm số chiều giảm đi $1$. Mỗi điểm của một lược đồ kiểu hữu hạn trên $k$ có một điểm đóng trong bao đóng của nó, nên khẳng định cuối suy ra từ @prop:mph-dimension-local.
+Cho $x \in U_i$. Vành $A_i = k[x_0/x_i, \dots, x_n/x_i]$ là phần bậc $0$ của $S_{x_i}$. Phép địa phương hóa là khớp, nên $f_j/x_i^{d_j}$ tác động như một ánh xạ đơn ánh trên $A_i/(f_1/x_i^{d_1}, \dots, f_{j-1}/x_i^{d_{j-1}})$, và cả trên địa phương hóa của vành này tại $x$. Vành địa phương của $\mathbb{P}^n_k$ tại $x$ có số chiều $n$ (@prop:mph-dimension). Mọi $f_j/x_i^{d_j}$ đều thuộc iđêan tối đại của nó. Theo phần 3 của @prop:hsam-hypersurface, mỗi phần tử này làm số chiều giảm đi $1$. Mỗi điểm của một lược đồ kiểu hữu hạn trên $k$ có một điểm đóng trong bao đóng của nó, nên khẳng định cuối suy ra từ @prop:mph-dimension-local.
 :::
 
 Định lý tiếp theo cho thấy $X$ không bao giờ rỗng.
