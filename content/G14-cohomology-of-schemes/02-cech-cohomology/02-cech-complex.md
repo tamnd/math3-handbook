@@ -104,16 +104,14 @@ Now let $\mathcal{F}$ be a sheaf of abelian groups on $X$. For $V \subseteq X$ o
 ::: lemma lem:cech-resolution (The Čech resolution) {lean="none: the statement uses the complex of sheaves of a cover, which this library has not stated yet"}
 The sequence of sheaves
 $$ 0 \to \mathcal{F} \to \check{\mathcal{C}}^0(\mathfrak{U}, \mathcal{F}) \to \check{\mathcal{C}}^1(\mathfrak{U}, \mathcal{F}) \to \cdots $$ {#eq:cech-resolution}
-is exact. More precisely, let $V$ be an open set that lies in one $U_j$. Then the complex of the sections over $V$ is homotopic to $0$. If $\mathcal{F}$ is flasque, then so are all $\check{\mathcal{C}}^p(\mathfrak{U}, \mathcal{F})$.
+is exact. More precisely, let $V$ be an open set that lies in one $U_j$. Then the complex of the sections over $V$ is homotopic to $0$.
 :::
 
 ::: proof
-We use alternating cochains. For $p \geq 1$ and a cochain $c$ of degree $p$ on $V$ put $(hc)_{i_0 \dots i_{p-1}} = c_{j i_0 \dots i_{p-1}}$. This is a section over $V \cap U_{i_0 \dots i_{p-1}}$, since $V \subseteq U_j$. For $p = 0$ let $hc = c_j \in \mathcal{F}(V)$. The cochain $hc$ is alternating, and
+The homotopy is the one in the proof of @thm:grss-cech. We use alternating cochains. For $p \geq 1$ and a cochain $c$ of degree $p$ on $V$ put $(hc)_{i_0 \dots i_{p-1}} = c_{j i_0 \dots i_{p-1}}$. This is a section over $V \cap U_{i_0 \dots i_{p-1}}$, since $V \subseteq U_j$. For $p = 0$ let $hc = c_j \in \mathcal{F}(V)$. The cochain $hc$ is alternating, and
 $$ (hdc)_{i_0 \dots i_p} = (dc)_{j i_0 \dots i_p} = c_{i_0 \dots i_p} - \sum_{k=0}^{p} (-1)^k c_{j i_0 \dots \widehat{i_k} \dots i_p} = c_{i_0 \dots i_p} - (dhc)_{i_0 \dots i_p} . $$ {#eq:cech-homotopy}
-For $p = 0$ the sum is $c_j$, the image of $hc$ in $\check{C}^0$. So $hd + dh = 1$ in all degrees $p \geq 0$, and for $s \in \mathcal{F}(V)$ the family $(s|_{V \cap U_i})_i$ has the image $s$ under $h$. The sets $V$ that lie in some $U_j$ are a basis of the topology, so the sequence of sheaves is exact. Restrictions to open sets, direct images and products of flasque sheaves are flasque. This gives the last claim.
+For $p = 0$ the sum is $c_j$, the image of $hc$ in $\check{C}^0$. So $hd + dh = 1$ in all degrees $p \geq 0$, and for $s \in \mathcal{F}(V)$ the family $(s|_{V \cap U_i})_i$ has the image $s$ under $h$. The sets $V$ that lie in some $U_j$ are a basis of the topology, so the sequence of sheaves is exact.
 :::
-
-The homotopy uses the index $j$, so it exists over $V \subseteq U_j$ and not over $X$. Over $X$ the complex has the cohomology $\check{H}^p(\mathfrak{U}, \mathcal{F})$, which need not be $0$.
 
 ## From Čech classes to cohomology classes
 
@@ -121,7 +119,6 @@ Let $\mathcal{F} \to \mathcal{C}^\bullet(\mathcal{F})$ be the Godement resolutio
 $$ \check{C}^\bullet(\mathfrak{U}, \mathcal{F}) \xrightarrow{\ \alpha\ } \operatorname{Tot}(K) \xleftarrow{\ \beta\ } \Gamma(X, \mathcal{C}^\bullet(\mathcal{F})) . $$ {#eq:cech-map}
 The map $\alpha$ comes from $\mathcal{F} \to \mathcal{C}^0(\mathcal{F})$. The map $\beta$ sends a section to the family of its restrictions in $K^{0,q}$. Each $\mathcal{C}^q(\mathcal{F})$ is flasque, so by part 1 of @thm:grss-cech the row $K^{\bullet,q}$ has only the cohomology $\Gamma(X, \mathcal{C}^q(\mathcal{F}))$, in degree $0$. By @cor:chcx-rows-qis $\beta$ is a quasi-isomorphism. So we get the *comparison map*
 $$ \kappa^i = H^i(\beta)^{-1} H^i(\alpha) : \check{H}^i(\mathfrak{U}, \mathcal{F}) \to H^i(X, \mathcal{F}) . $$ {#eq:cech-kappa}
-In the spectral sequence of @thm:grss-cech it is the map $E_2^{i,0} \to H^i(X, \mathcal{F})$ at the edge.
 
 ::: proposition prop:cech-map (Rules for the comparison map) {lean="none: the statement uses the comparison of Čech cohomology with sheaf cohomology, which Mathlib does not have"}
 

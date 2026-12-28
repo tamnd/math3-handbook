@@ -13,9 +13,10 @@ PAIRS = [(s, s - {1}) for s in SETS if 1 in s]
 assert {s for p in PAIRS for s in p} == set(SETS) and len(PAIRS) == 4
 assert all(s | {1} == t | {1} and len(t) == len(s) - 1 for s, t in PAIRS)
 
-ALT = ("Four columns for the degrees -1, 0, 1 and 2. The upper terms have the index 1: M_1 in degree 0, M_12 and M_13 "
-       "in degree 1, M_123 in degree 2. The lower terms do not: M in degree -1, M_2 and M_3 in degree 0, M_23 in "
-       "degree 1. An arrow h goes from each upper term back by one degree to the lower term with the same value.")
+ALT = ("Four columns for the degrees -1, 0, 1 and 2. The upper terms have the index 1: M_{f_1} in degree 0, "
+       "M_{f_1f_2} and M_{f_1f_3} in degree 1, M_{f_1f_2f_3} in degree 2. The lower terms do not: M in degree -1, "
+       "M_{f_2} and M_{f_3} in degree 0, M_{f_2f_3} in degree 1. An arrow h goes from each "
+       "upper term back by one degree to the lower term with the same value.")
 DX = 3.3
 Y = {(1,): 2.6, (1, 2): 3.1, (1, 3): 2.1, (1, 2, 3): 2.6, (): 0.5, (2,): 1.0, (3,): 0.0, (2, 3): 0.5}
 

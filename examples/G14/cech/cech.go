@@ -152,9 +152,9 @@ func DoubleCover(p, g, m int) (h0, h1 int) {
 	for n := 0; m-g-1-n >= -bound; n++ { // t^m v u^n on the second piece
 		rows = append(rows, unit(m-g-1-n, 1))
 	}
-	columns := len(rows)
+	count := len(rows)
 	rank := Rank(p, rows)
-	return columns - rank, size - rank
+	return count - rank, size - rank
 	// endregion
 }
 

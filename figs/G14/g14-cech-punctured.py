@@ -12,9 +12,9 @@ D = 4
 for d in range(2, 9):
     assert sum(1 for a in range(-d, d + 1) if a < 0 and -d - a < 0) == d - 1
 
-ALT = ("A lattice of dots with the axes a and b. The half plane with b at least 0 has one tint and the label x not "
-       "zero, and the half plane with a at least 0 has another tint and the label y not zero. The dots with a and b "
-       "both negative are larger and colored. A dashed line a + b = -4 goes through three of them.")
+ALT = ("A lattice of dots with the axes a and b. The places with b at least 0 have one tint and the label x "
+       "not zero. The places with a at least 0 and b below 0 have another tint, with the label y not zero. The dots with "
+       "a and b both negative are larger and colored. A dashed line a + b = -4 goes through three of them.")
 
 
 @figure("g14-cech-punctured", size=(WIDE, 2.9), alt=ALT)

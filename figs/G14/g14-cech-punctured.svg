@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.98pt" height="201.59pt" viewBox="0 0 280.98 201.59">
 <!-- figure g14-cech-punctured from figs/G14/g14-cech-punctured.py, function punctured; fig:cech-punctured -->
-<metadata id="m3-figure">{"name": "g14-cech-punctured", "source": "figs/G14/g14-cech-punctured.py", "function": "punctured", "labels": ["fig:cech-punctured"], "sha256": "d54407b45fc4f95579975f53050b70d2d29afb6f921cdbcd96a2193a5d082ae3", "alt": "A lattice of dots with the axes a and b. The half plane with b at least 0 has one tint and the label x not zero, and the half plane with a at least 0 has another tint and the label y not zero. The dots with a and b both negative are larger and colored. A dashed line a + b = -4 goes through three of them."}</metadata>
+<metadata id="m3-figure">{"name": "g14-cech-punctured", "source": "figs/G14/g14-cech-punctured.py", "function": "punctured", "labels": ["fig:cech-punctured"], "sha256": "7afb7d0fda869ff33556d8da92c056338afebbaed4f4ae941c783915d99bc764", "alt": "A lattice of dots with the axes a and b. The places with b at least 0 have one tint and the label x not zero. The places with a at least 0 and b below 0 have another tint, with the label y not zero. The dots with a and b both negative are larger and colored. A dashed line a + b = -4 goes through three of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

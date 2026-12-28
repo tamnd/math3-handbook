@@ -16,7 +16,8 @@ for m in CASES:
 
 ALT = ("Three pairs of rows of dots over the exponents from -6 to 5, for m = 2, m = -1 and m = -4. The upper row of a "
        "pair is filled for e at least 0, the lower row for e at most m. For m = 2 the columns 0, 1 and 2 are filled in "
-       "both rows. For m = -1 each column is filled in one row. For m = -4 the columns -3, -2 and -1 are empty.")
+       "both rows. For m = -1 each column is filled in one row. For m = -4 the columns -3, -2 and -1 are empty. "
+       "Three small dots at both ends of each row show that it goes on.")
 
 
 @figure("g14-cech-line", size=(FULL, 2.5), alt=ALT)
@@ -34,10 +35,11 @@ def line(c):
                     c.point(p, color="ink", r=2.3)
                 else:
                     c.point(p, color="muted", hollow=True, r=1.6)
-        c.label((LOW - 0.7, y), "U_0", pos="left", size="small")
-        c.label((LOW - 0.7, y - 0.6), "U_1", pos="left", size="small")
-        c.label((LOW - 2.0, y - 0.3), f"m = {m}", pos="left")
+        c.label((LOW - 1.45, y), "U_0", pos="left", size="small")
+        c.label((LOW - 1.45, y - 0.6), "U_1", pos="left", size="small")
+        c.label((LOW - 2.7, y - 0.3), f"m = {m}", pos="left")
         for row in (0, 1):
             c.label((HIGH + 0.6, y - 0.6 * row), r"\cdots", pos="right", size="small", color="muted")
+            c.label((LOW - 0.6, y - 0.6 * row), r"\cdots", pos="left", size="small", color="muted")
     for e in range(LOW, HIGH + 1):
         c.label((e, 0.45), f"t^{{{e}}}", pos="above", size="footnotesize")

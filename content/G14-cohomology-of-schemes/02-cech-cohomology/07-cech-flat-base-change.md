@@ -27,7 +27,7 @@ $$ B \otimes_A H^i(X, \mathcal{F}) \to H^i(X_B, \mathcal{F}_B) $$ {#eq:cech-flat
 is an isomorphism, where $\mathcal{F}_B$ is the pullback of $\mathcal{F}$ to $X_B$.
 :::
 
-The theorem has the name **flat base change**. The idea of the proof is that the Čech complex over $B$ is the Čech complex over $A$, tensored with $B$, and that a flat tensor product keeps the cohomology of a complex.
+The theorem has the name **flat base change**. If $X$ is separated and $Y = \operatorname{Spec} A$, there is a short reason. The Čech complex over $B$ is the Čech complex over $A$, tensored with $B$, and a flat tensor product commutes with the cohomology of a complex. For quasi-separated $X$ we add one affine piece at a time. We use the Mayer-Vietoris sequence, which stays exact after a flat tensor product.
 
 ::: proof
 *The affine case.* Let $Y = \operatorname{Spec} A$ and $Y' = \operatorname{Spec} B$. For $U \subseteq X$ open and quasi-compact let $U_B$ be its inverse image in $X_B$, and let $P(U)$ be the statement that $B \otimes_A H^i(U, \mathcal{F}) \to H^i(U_B, \mathcal{F}_B)$ is an isomorphism for all $i \geq 0$. Let $U = \operatorname{Spec} C$ be affine and $\mathcal{F}|_U = \widetilde{M}$. Then $U_B = \operatorname{Spec}(B \otimes_A C)$, and $\mathcal{F}_B|_{U_B}$ belongs to the module $(B \otimes_A C) \otimes_C M = B \otimes_A M$ (@prop:qcoh-tilde-rules). So $P(U)$ holds for $i = 0$, and for $i > 0$ both sides are $0$ by @thm:cech-affine.
@@ -62,7 +62,7 @@ Now let $\mathcal{I}$ be a quasi-coherent sheaf of ideals on $X$. By @thm:cech-f
 ::: example ex:cech-not-flat (The fibre of the punctured plane)
 Let $X = \mathbb{A}^2_k \setminus \{0\}$ with the coordinates $x, y$, let $A = k[x]$, and let $B = k = k[x]/(x)$, which is not flat over $A$. The fibre is $X_0 = \{x = 0\} = \operatorname{Spec} k[y, y^{-1}]$. In degree $0$ the map @eq:cech-flat-affine is $k \otimes_{k[x]} k[x, y] = k[y] \to k[y, y^{-1}]$, which is not onto. Multiplication by $x$ gives the exact sequence $0 \to \mathcal{O}_X \to \mathcal{O}_X \to \mathcal{O}_{X_0} \to 0$. Its long exact sequence shows where the missing functions go:
 $$ 0 \to H^0(X, \mathcal{O}_X)/x \to H^0(X_0, \mathcal{O}_{X_0}) \xrightarrow{\ \delta\ } \{\alpha \in H^1(X, \mathcal{O}_X) : x\alpha = 0\} \to 0 . $$ {#eq:cech-not-flat-delta}
-The function $y^{-b}$ on the fibre goes to the class of $x^{-1}y^{-b}$, up to sign. It is not the restriction of a function on $X$.
+For $b \geq 1$ the function $y^{-b}$ on the fibre goes to the class of $x^{-1}y^{-b}$, up to sign. It is not the restriction of a function on $X$.
 :::
 
 So a base change to a fibre can produce new sections, and the classes that are killed by a function of the base measure them.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.08pt" height="131.21pt" viewBox="0 0 373.08 131.21">
 <!-- figure g14-cech-homotopy from figs/G14/g14-cech-homotopy.py, function homotopy; fig:cech-homotopy -->
-<metadata id="m3-figure">{"name": "g14-cech-homotopy", "source": "figs/G14/g14-cech-homotopy.py", "function": "homotopy", "labels": ["fig:cech-homotopy"], "sha256": "f1c0e20640a5c2188731ae5ff6bfc26260b647b79ed3ed97a720acf75eed95f8", "alt": "Four columns for the degrees -1, 0, 1 and 2. The upper terms have the index 1: M_1 in degree 0, M_12 and M_13 in degree 1, M_123 in degree 2. The lower terms do not: M in degree -1, M_2 and M_3 in degree 0, M_23 in degree 1. An arrow h goes from each upper term back by one degree to the lower term with the same value."}</metadata>
+<metadata id="m3-figure">{"name": "g14-cech-homotopy", "source": "figs/G14/g14-cech-homotopy.py", "function": "homotopy", "labels": ["fig:cech-homotopy"], "sha256": "2108171270d2fdf1e0b86c605381d76287276620f01233fa33aad525df2f6d4e", "alt": "Four columns for the degrees -1, 0, 1 and 2. The upper terms have the index 1: M_{f_1} in degree 0, M_{f_1f_2} and M_{f_1f_3} in degree 1, M_{f_1f_2f_3} in degree 2. The lower terms do not: M in degree -1, M_{f_2} and M_{f_3} in degree 0, M_{f_2f_3} in degree 1. An arrow h goes from each upper term back by one degree to the lower term with the same value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

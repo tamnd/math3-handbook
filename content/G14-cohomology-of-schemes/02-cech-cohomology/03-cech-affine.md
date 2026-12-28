@@ -17,13 +17,13 @@ with the Čech differentials is exact. So $\check{H}^0 = M$ and $\check{H}^p = 0
 :::
 
 ::: proof
-Let $N$ be a cohomology module of the sequence, at any place. If $N_{f_j} = 0$ for all $j$, then $N = 0$. In fact for $x \in N$ some power $f_j^m$ kills $x$ for all $j$, and the powers $f_1^m, \dots, f_n^m$ generate $A$ too. Localization is exact. So $N_{f_j}$ is the cohomology of the sequence that we get by inverting $f_j$. This is the sequence for the cover $D(f_j) \cap D(f_i)$ of $D(f_j)$, with $M$ in front. One set of this cover is $D(f_j)$. By @lem:cech-resolution with $V = D(f_j)$ the sequence is homotopic to $0$. Hence $N_{f_j} = 0$.
+Let $N$ be a cohomology module of the sequence, at any place. If $N_{f_j} = 0$ for all $j$, then $N = 0$. In fact for $x \in N$ some power $f_j^m$ kills $x$ for all $j$, and the powers $f_1^m, \dots, f_n^m$ generate $A$ too. Localization is exact. So $N_{f_j}$ is the cohomology of the sequence that we get by inverting $f_j$. This is the sequence for the cover $D(f_j) \cap D(f_i)$ of $D(f_j)$, with $M_{f_j}$ in front. One set of this cover is $D(f_j)$. By @lem:cech-resolution with $V = D(f_j)$ the sequence is homotopic to $0$. Hence $N_{f_j} = 0$.
 :::
 
 @fig:cech-homotopy shows the homotopy for $n = 3$ and $j = 1$. After $f_1$ is inverted, a cochain on $D(f_2) \cap D(f_3)$ and a cochain on $D(f_1) \cap D(f_2) \cap D(f_3)$ have the same values. The homotopy moves the values from the terms with the index $1$ to the terms without it.
 
 ::: figure fig:cech-homotopy {fig=g14-cech-homotopy width=0.95}
-The standard complex for $f_1, f_2, f_3$ after $f_1$ is inverted. The terms split into equal pairs, one with the index $1$ and one without it. The homotopy $h$ goes from the term with the index $1$ back to its partner, so nothing is left.
+The standard complex for $f_1, f_2, f_3$ after $f_1$ is inverted. Each term belongs to a set $S \subseteq \{1, 2, 3\}$ of indices. The terms split into equal pairs, one with $1 \in S$ and one with $1 \notin S$. The homotopy $h$ goes from the term with $1 \in S$ back to its partner, so nothing is left.
 :::
 
 ## The vanishing theorem

@@ -13578,7 +13578,7 @@
     en: Čech cohomology
     vi: đối đồng điều Čech
   home: G14/02-cech-cohomology/02-cech-complex
-  prerequisites: [sheaf-cohomology]
+  prerequisites: [sheaf-cohomology, cech-complex-cover]
 - id: alternating-cochain
   term:
     en: alternating cochain

@@ -82,7 +82,7 @@ Let $X$ be a quasi-compact and quasi-separated scheme and $i \geq 0$.
 ::: proof
 *Part 1.* Let $P(U)$ be the statement that $H^i(U, \mathcal{F})_f \to H^i(U \cap X_f, \mathcal{F})$ is an isomorphism for all $i \geq 0$. If $U$ is affine, then so is $U \cap X_f$. For $i = 0$ the statement is part 3 of @thm:qcoh-affine, and for $i > 0$ both sides are $0$. Now assume $P(U)$, $P(V)$ and $P(U \cap V)$. The Mayer-Vietoris sequence of $U$ and $V$ (@thm:drvf-mayer-vietoris) is linear over $\Gamma(X, \mathcal{O}_X)$, since the Godement resolution is. It stays exact after localization at $f$. We map it to the Mayer-Vietoris sequence of $U \cap X_f$ and $V \cap X_f$. Two of three neighbouring maps are isomorphisms, so $P(U \cup V)$ holds by the five lemma (@thm:chcx-five). @lem:cech-induction gives $P(X)$.
 
-*Part 2.* The argument is the same. On an affine open set the functor $M \mapsto \widetilde{M}$ commutes with colimits (@prop:qcoh-tilde-functor), filtered colimits are exact, and the higher groups are $0$.
+*Part 2.* The argument is the same. On an affine open set the functor $M \mapsto \widetilde{M}$ commutes with colimits, since it is a left adjoint (@prop:qcoh-tilde-functor). Also filtered colimits are exact, and the higher groups are $0$.
 :::
 
 For the punctured plane $X$ and $f = x$ part 1 says that $H^1(X, \mathcal{O}_X)_x = H^1(D(x), \mathcal{O}) = 0$. We see it in the basis: each $x^{-a}y^{-b}$ is killed by a power of $x$.

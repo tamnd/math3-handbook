@@ -46,7 +46,7 @@ Let $n \geq 2$, $X = \mathbb{A}^n_k \setminus \{0\}$ and $S = k[x_1, \dots, x_n]
 Let $X$ be an affine scheme. Use @thm:cech-serre-criterion for both parts.
 
 1. Show again that a closed subscheme $Z$ of $X$ is affine.
-2. Let $f : Z \to X$ be a morphism, and let $X$ have a cover by affine open sets $V_j$ for which all $f^{-1}(V_j)$ are affine. Show that $Z$ is affine.
+2. Let $f : Z \to X$ be a morphism, and let $X$ have a cover by affine open sets $V_j$ for which all $f^{-1}(V_j)$ are affine. Show again (@thm:mph-affine-local) that $Z$ is affine.
 :::
 
 ::: exercise exr:cech-quadric-cup {level=2}

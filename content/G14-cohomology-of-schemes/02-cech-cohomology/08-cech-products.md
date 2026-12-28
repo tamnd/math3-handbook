@@ -49,6 +49,8 @@ goes to a space with the basis $\frac{1}{xy}$. The first space has the basis $x^
 Let $k$ be a field, let $X$ and $Y$ be schemes over $k$, and let $\mathrm{pr}_1$ and $\mathrm{pr}_2$ be the projections of $X \times_k Y$. For $\mathcal{F}$ on $X$ and $\mathcal{G}$ on $Y$ we write $\mathcal{F} \boxtimes \mathcal{G} = \mathrm{pr}_1^\ast\mathcal{F} \otimes \mathrm{pr}_2^\ast\mathcal{G}$. If $U = \operatorname{Spec} R$ and $V = \operatorname{Spec} S$ are affine, and $\mathcal{F}$, $\mathcal{G}$ belong to the modules $M$, $N$, then $\mathcal{F} \boxtimes \mathcal{G}$ belongs to
 $$ (M \otimes_k S) \otimes_{R \otimes_k S} (R \otimes_k N) = M \otimes_k N . $$ {#eq:cech-box}
 
+If $X$ and $Y$ are separated, then so is $X \times_k Y$ (@prop:vlc-separated-rules).
+
 ::: theorem thm:cech-kunneth (Künneth formula) {lean="none: the statement uses the cup product of sheaf cohomology, which Mathlib does not have"}
 Let $X$ and $Y$ be quasi-compact and separated schemes over a field $k$, and let $\mathcal{F}$ and $\mathcal{G}$ be quasi-coherent sheaves on $X$ and $Y$. For every $n \geq 0$ the map
 $$ \bigoplus_{a+b=n} H^a(X, \mathcal{F}) \otimes_k H^b(Y, \mathcal{G}) \to H^n(X \times_k Y, \mathcal{F} \boxtimes \mathcal{G}) , \qquad \alpha \otimes \beta \mapsto \mathrm{pr}_1^\ast\alpha \cup \mathrm{pr}_2^\ast\beta , $$ {#eq:cech-kunneth}

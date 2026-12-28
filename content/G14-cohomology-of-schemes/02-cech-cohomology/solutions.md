@@ -183,9 +183,9 @@ for n := 0; m-n >= -bound; n++ { // t^m u^n on the second piece
 for n := 0; m-g-1-n >= -bound; n++ { // t^m v u^n on the second piece
     rows = append(rows, unit(m-g-1-n, 1))
 }
-columns := len(rows)
+count := len(rows)
 rank := Rank(p, rows)
-return columns - rank, size - rank
+return count - rank, size - rank
 ```
 
 The polynomial $q$ does not occur in the matrix. It enters only when we multiply two functions with $w$, since $w^2 = q$. So the numbers depend on $g$ and $m$ only. For $m = 0$ all $h^0$ are $1$, and
@@ -205,7 +205,7 @@ This agrees with $f_\ast f^\ast\mathcal{O}(m) \cong \mathcal{O}(m) \oplus \mathc
 :::
 
 ::: solution exr:cech-chevalley
-*Part 1.* For a closed subscheme $Z$ of $Y$ the morphism $X \times_Y Z \to Z$ is finite and surjective, and $X \times_Y Z$ is a closed subscheme of $X$, so it is affine. If $Y$ is not affine, then among the closed sets that carry a closed subscheme that is not affine there is a smallest one, since $Y$ is Noetherian. We replace $Y$ by this subscheme. Then every closed subscheme with a smaller underlying set is affine. By @cor:cech-reduced we may replace $Y$ by $Y_{\mathrm{red}}$.
+*Part 1.* For a closed subscheme $Z$ of $Y$ the morphism $X \times_Y Z \to Z$ is finite and surjective, and $X \times_Y Z$ is a closed subscheme of $X$, so it is affine. If $Y$ is not affine, then among the closed sets that carry a closed subscheme that is not affine there is a minimal one, since $Y$ is Noetherian. We replace $Y$ by this subscheme. Then every closed subscheme with a smaller underlying set is affine. By @cor:cech-reduced we may replace $Y$ by $Y_{\mathrm{red}}$.
 
 Let $Y$ be reduced with more than one irreducible component. Let $Y_1$ be one of them and $Y_2$ the union of the others, with the reduced ideal sheaves $\mathcal{I}_1$ and $\mathcal{I}_2$. Since $Y$ is reduced, $\mathcal{I}_1\mathcal{I}_2 \subseteq \mathcal{I}_1 \cap \mathcal{I}_2 = 0$. Let $\mathcal{F}$ be quasi-coherent on $Y$. In the sequence
 $$ 0 \to \mathcal{I}_1\mathcal{F} \to \mathcal{F} \to \mathcal{F}/\mathcal{I}_1\mathcal{F} \to 0 $$
@@ -243,7 +243,7 @@ Directly: for $y = 0$ the equation gives $x = 0$, which is impossible on $\mathb
 :::
 
 ::: solution exr:cech-two-planes
-The exercise is our own. Its argument is a known one.
+The example is a known one. The steps and the proof here are ours.
 
 1. We have $U_1 \cap U_2 = U$ and $U_1 \cup U_2 = \mathbb{A}^4_k \setminus (P_1 \cap P_2) = \mathbb{A}^4_k \setminus \{0\}$. The sets $D(x)$ and $D(y)$ cover $U_1$, and $D(z)$ and $D(w)$ cover $U_2$. So $H^i(U_1, \mathcal{O}) = H^i(U_2, \mathcal{O}) = 0$ for $i \geq 2$ by @cor:cech-bound.
 2. In the Mayer-Vietoris sequence
