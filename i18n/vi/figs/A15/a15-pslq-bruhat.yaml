@@ -1,0 +1,3 @@
+# The figure a15-pslq-bruhat has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-pslq-bruhat: 'Sáu hình vuông cạnh nhau, mỗi hình có ba nhân ba phần tử. Hình thứ nhất có các số 1 trên đường chéo và không có dấu sao. Hai hình tiếp theo, ứng với (1 2) và (2 3), mỗi hình có một dấu sao. Sau đó (1 2 3) và (1 3 2) mỗi hình có hai dấu sao, và (1 3) có ba dấu sao. Các vị trí có dấu sao được tô màu, các phần tử còn lại là 0. Dưới mỗi hình vuông là số dấu sao, tức là độ dài của w.'

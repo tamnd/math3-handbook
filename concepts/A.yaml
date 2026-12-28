@@ -9358,3 +9358,69 @@
     vi: [các nhóm tựa nguyên thủy]
   home: A15/10-onan-scott/09-onan-uses
   prerequisites: [primitive-permutation-group]
+- id: special-linear-group
+  term:
+    en: special linear group
+    vi: nhóm tuyến tính đặc biệt
+  forms:
+    en: [special linear groups]
+    vi: [các nhóm tuyến tính đặc biệt]
+  home: A15/08-projective-special-linear/02-pslq-orders
+  prerequisites: [general-linear-group, finite-field]
+- id: projective-special-linear-group
+  term:
+    en: projective special linear group
+    vi: nhóm tuyến tính đặc biệt xạ ảnh
+  forms:
+    en: [projective special linear groups]
+    vi: [các nhóm tuyến tính đặc biệt xạ ảnh]
+  home: A15/08-projective-special-linear/02-pslq-orders
+  prerequisites: [special-linear-group, projective-linear-group]
+- id: group-transvection
+  term:
+    en: transvection
+    vi: phép co dịch (transvection)
+  forms:
+    en: [transvections]
+    vi: [các phép co dịch]
+  home: A15/08-projective-special-linear/03-pslq-transvections
+  prerequisites: [special-linear-group, elementary-matrix]
+- id: iwasawa-lemma
+  term:
+    en: Iwasawa's lemma
+    vi: bổ đề Iwasawa
+  home: A15/08-projective-special-linear/04-pslq-iwasawa
+  prerequisites: [primitive-permutation-group, perfect-group]
+- id: flag-of-subspaces
+  term:
+    en: flag of subspaces
+    vi: cờ các không gian con
+  forms:
+    en: [flags of subspaces]
+    vi: [các cờ không gian con]
+  home: A15/08-projective-special-linear/05-pslq-flags
+  prerequisites: [flag, general-linear-group]
+- id: finite-bruhat-decomposition
+  term:
+    en: Bruhat decomposition of $\mathrm{GL}_n(q)$
+    vi: phân tích Bruhat của $\mathrm{GL}_n(q)$
+  home: A15/08-projective-special-linear/05-pslq-flags
+  prerequisites: [flag-of-subspaces, double-coset]
+- id: field-automorphism
+  term:
+    en: field automorphism
+    vi: tự đẳng cấu trường
+  forms:
+    en: [field automorphisms]
+    vi: [các tự đẳng cấu trường]
+  home: A15/08-projective-special-linear/08-pslq-automorphisms
+  prerequisites: [projective-special-linear-group, frobenius-automorphism]
+- id: graph-automorphism
+  term:
+    en: graph automorphism
+    vi: tự đẳng cấu đồ thị
+  forms:
+    en: [graph automorphisms]
+    vi: [các tự đẳng cấu đồ thị]
+  home: A15/08-projective-special-linear/08-pslq-automorphisms
+  prerequisites: [projective-special-linear-group]
