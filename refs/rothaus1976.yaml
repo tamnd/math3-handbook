@@ -1,0 +1,12 @@
+key: rothaus1976
+type: article
+authors: [O. S. Rothaus]
+title: On "bent" functions
+journal: Journal of Combinatorial Theory, Series A
+volume: 20
+number: 3
+year: 1976
+pages: 300-305
+doi: 10.1016/0097-3165(76)90024-8
+open: false
+note: Names and studies the bent functions, the Boolean functions whose Fourier coefficients all have the same absolute value.
