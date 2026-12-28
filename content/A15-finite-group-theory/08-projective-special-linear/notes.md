@@ -10,7 +10,7 @@ Jordan treated the linear groups over the field $\mathbb{F}_p$ in his book of 18
 
 Schottenfels proved in 1899 that two simple groups of order 20160 are not isomorphic [@schottenfels1899]. Artin compared in 1955 the orders of all simple groups that were known then [@artin1955]. The isomorphisms and automorphisms of the groups $\mathrm{PSL}_n$ over all fields were found by Schreier and van der Waerden in 1928 [@schreierwaerden1928]. The decomposition of Section 8.5 is named after Bruhat, who studied it for Lie groups in 1956 [@bruhat1956].
 
-We have not read all of these works. We know the papers [@iwasawa1941], [@schottenfels1899], [@artin1955], [@schreierwaerden1928] and [@kantorlubotzky1990] only from reviews, library records and what other authors write about them.
+We have not read all of these works. For this chapter we opened only the letter [@galois1846] and the book [@dickson1901]. What we say about the other works rests on library records, reviews and what other authors write about them.
 
 ## Where it goes
 
