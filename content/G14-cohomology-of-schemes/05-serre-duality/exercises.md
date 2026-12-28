@@ -184,4 +184,4 @@ Do it first on paper. For the first theorem unfold the definition with `isWeakly
 2. The dualizing sheaf is defined by a property, and it is built from an embedding. Where in this chapter did you need the property, and where the construction?
 3. In characteristic $0$ the residue theorem on a compact Riemann surface follows from the theorem of Stokes. What takes the place of Stokes in our proof?
 
-Project: take the six vertices of the triangulated projective plane, and the ideal of the monomials of the sets of vertices that are not faces. Show with the program that its ring is Cohen-Macaulay over $\mathbb{F}_3$, but not over $\mathbb{F}_2$. Then look for other triangulated surfaces and spaces, and guess which property of the space decides.
+Project: take the six vertices of the triangulated projective plane, and the ideal of the monomials of the sets of vertices that are not faces. Show with the program that the quotient ring by this ideal is Cohen-Macaulay over $\mathbb{F}_3$, but not over $\mathbb{F}_2$. Then look for other triangulated surfaces and spaces, and guess which property of the space decides.
