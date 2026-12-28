@@ -64,7 +64,7 @@ Một bảng chỉ tốt bằng các mục của nó. Năm thói quen giúp ích
 2. **Đi đủ xa.** Bốn mục hiếm khi cho thấy một quy luật; tám tới mười mục thường cho thấy.
 3. **Nhìn bảng theo nhiều cách:** hiệu, tỉ số, những chỗ giá trị trở về ban đầu, thừa số, số dư theo modulo 2 hay 3.
 4. **Ghi lại các nhận xét,** kể cả những nhận xét nhỏ. Dự đoán thường kết hợp hai hay ba nhận xét.
-5. **Thử dự đoán trên một mục mới** không được dùng để đưa ra nó.
+5. **Thử dự đoán trên một mục mới**{.noidx} không được dùng để đưa ra nó.
 
 ## Một quy luật sai
 
