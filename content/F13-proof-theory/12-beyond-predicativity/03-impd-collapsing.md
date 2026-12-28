@@ -43,11 +43,11 @@ From $\Omega$ on, $\psi(\Omega + \alpha)$ runs through the next epsilon numbers.
 All about $C(\alpha)$ follows from the single ordinal $\psi(\alpha)$.
 
 ::: lemma lem:impd-closed (The sets $C(\alpha)$) {lean="none: planned in math3-lean, Mathlib has no such function"}
-For an epsilon number $\zeta \le \Omega$ let $D_{\zeta}$ be the smallest set that contains $\Omega$ and all ordinals below $\zeta$ and is closed under $a + b$ and $\omega^a$.
+For an epsilon number $\zeta \le \Omega$ let $D_{\zeta}$ be the smallest set that contains $\Omega$ and all ordinals below $\zeta$ and is closed under $a + b$ and $\omega^a$. We look at the condition
+$$ \psi(\nu) < \zeta \quad \text{for all } \nu < \alpha \text{ in } D_{\zeta} . $$ {#eq:impd-psi-least}
 
 1. Each member of $D_{\zeta}$ is below $\zeta$ or at least $\Omega$. With an ordinal, $D_{\zeta}$ contains the terms $\omega^c$ of its Cantor normal form and their exponents $c$.
-2. $\psi(\alpha)$ is an epsilon number, and $C(\alpha) = D_{\psi(\alpha)}$. Moreover, $\psi(\alpha)$ is the least epsilon number $\zeta$ such that
-$$ \psi(\nu) < \zeta \quad \text{for all } \nu < \alpha \text{ in } D_{\zeta} . $$ {#eq:impd-psi-least}
+2. $\psi(\alpha)$ is an epsilon number, and $C(\alpha) = D_{\psi(\alpha)}$. Moreover, $\psi(\alpha)$ is the least epsilon number $\zeta$ with @eq:impd-psi-least.
 3. If $\alpha \in C(\alpha)$, then $\psi(\alpha + 1)$ is the next epsilon number after $\psi(\alpha)$. If not, then $\psi(\alpha + 1) = \psi(\alpha)$.
 4. If $\lambda$ is a limit, then $\psi(\lambda) = \sup_{\alpha < \lambda} \psi(\alpha)$.
 :::
