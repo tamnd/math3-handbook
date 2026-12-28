@@ -30,4 +30,4 @@ where $\Phi$ is the standard normal distribution function. The Hopf-Lax formula 
 The value $v_\varepsilon$ of @ex:hjb-vanishing on $[-2, 2]$ for $\varepsilon = 1$ (dotted), $0.1$ (dashed) and $0.01$ (dash-dot), above the Hopf-Lax solution $\min_y \{ (x - y)^2/2 + \lvert y \rvert \}$ (solid). As $\varepsilon$ decreases, the curves fall to the Hopf-Lax solution.
 :::
 
-The limit of $v_\varepsilon$ is a viscosity solution, by the result of Crandall and Lions quoted in Section 10.8, and the uniqueness theorem of N9 (@thm:phj-unique) shows by other means that the Hopf-Lax formula is the right solution. So the two chapters pick the same solution, one by semiconcavity and one by touching with test functions.
+The limit of $v_\varepsilon$ is a viscosity solution, by the result of Crandall and Lions quoted in @sec:hjb-viscosity, and the uniqueness theorem of N9 (@thm:phj-unique) shows by other means that the Hopf-Lax formula is the right solution. So the two chapters pick the same solution, one by semiconcavity and one by touching with test functions.

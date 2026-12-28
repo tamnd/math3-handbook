@@ -6138,6 +6138,88 @@
     vi: []
   home: P6/09-local-time/08-ltim-ray-knight
   prerequisites: [local-time, squared-bessel-process, hitting-time]
+# P6 Stochastic Calculus, Chapter 10
+- id: controlled-diffusion
+  term:
+    en: controlled diffusion
+    vi: quá trình khuếch tán có điều khiển
+  forms:
+    en: [controlled diffusions]
+    vi: []
+  home: P6/10-stochastic-control/02-hjb-controlled
+  prerequisites: [stochastic-differential-equation, strong-solution-sde, lipschitz-condition]
+- id: value-function
+  term:
+    en: value function
+    vi: hàm giá trị
+  forms:
+    en: [value functions]
+    vi: []
+  home: P6/10-stochastic-control/02-hjb-controlled
+  prerequisites: [controlled-diffusion, expectation]
+- id: dynamic-programming-principle
+  term:
+    en: dynamic programming principle
+    vi: nguyên lý quy hoạch động
+  forms:
+    en: []
+    vi: []
+  home: P6/10-stochastic-control/03-hjb-dpp
+  prerequisites: [value-function, conditional-expectation, dynamic-programming]
+- id: hamilton-jacobi-bellman-equation
+  term:
+    en: Hamilton-Jacobi-Bellman equation
+    vi: phương trình Hamilton-Jacobi-Bellman
+  forms:
+    en: [Hamilton-Jacobi-Bellman equations, HJB equation, HJB equations]
+    vi: [phương trình HJB]
+  home: P6/10-stochastic-control/03-hjb-dpp
+  prerequisites: [dynamic-programming-principle, ito-formula, infinitesimal-generator, hamilton-jacobi-equation]
+- id: verification-theorem
+  term:
+    en: verification theorem
+    vi: định lý kiểm chứng
+  forms:
+    en: [verification theorems]
+    vi: []
+  home: P6/10-stochastic-control/04-hjb-verification
+  prerequisites: [hamilton-jacobi-bellman-equation, ito-formula, local-martingale, stopping-time]
+- id: linear-quadratic-regulator
+  term:
+    en: linear quadratic regulator
+    vi: bộ điều chỉnh tuyến tính bậc hai
+  forms:
+    en: [linear quadratic regulators]
+    vi: []
+  home: P6/10-stochastic-control/05-hjb-lqr
+  prerequisites: [verification-theorem, riccati-equation]
+- id: merton-problem
+  term:
+    en: Merton problem
+    vi: bài toán Merton
+  forms:
+    en: []
+    vi: []
+  home: P6/10-stochastic-control/06-hjb-merton
+  prerequisites: [verification-theorem, geometric-brownian-motion]
+- id: optimal-stopping
+  term:
+    en: optimal stopping
+    vi: dừng tối ưu
+  forms:
+    en: []
+    vi: []
+  home: P6/10-stochastic-control/07-hjb-stopping
+  prerequisites: [stopping-time, brownian-motion, ito-formula, value-function]
+- id: viscosity-solution
+  term:
+    en: viscosity solution
+    vi: nghiệm nhớt
+  forms:
+    en: [viscosity solutions]
+    vi: []
+  home: P6/10-stochastic-control/08-hjb-viscosity
+  prerequisites: [hamilton-jacobi-bellman-equation, value-function]
 # P7 Mathematical Statistics, Chapter 5
 - id: z-estimator
   term:
