@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-hpol-staircase.py in Vietnamese.
+alt:
+  g14-hpol-staircase: "Trái: một tứ diện với các đỉnh x, y, z, w và 35 điểm nguyên. Các điểm trên ba cạnh từ x đến y, từ y đến z và từ z đến w, tổng cộng 13 điểm, được vẽ lớn và có màu; 22 điểm còn lại nhỏ và có màu xám. Phải: bốn đường gấp khúc gồm ba cạnh đi từ x qua y và z đến w. Với m = 1, 2, 3, 4, chúng mang 4, 7, 10 và 13 điểm."

@@ -1,0 +1,5 @@
+title: Hilbert polynomials
+budget: 35
+concepts: [hilbert-polynomial-of-sheaf, numerical-polynomial, snapper-polynomial, intersection-number-line-bundles, groebner-degeneration, gotzmann-number]
+figures: [g14-hpol-cubics, g14-hpol-function, g14-hpol-points, g14-hpol-snapper, g14-hpol-staircase, g14-hpol-projection, g14-hpol-genus]
+sources: [hartshorne1977, kleiman1966, kleiman2005, mumford1966, eisenbud1995, macaulay1927, gotzmann1978, snapper1959, nakai1963, fujinomiyamoto2022, staal2020, haimansturmfels2004, petrakiev2008, grothendieck1961b, stacksproject2026, mathlib2026]

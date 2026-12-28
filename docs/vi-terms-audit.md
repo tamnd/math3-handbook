@@ -7087,6 +7087,12 @@ Words that need a choice:
 | rigid; trivial deformation; to vary, to move | cứng; biến dạng tầm thường; thay đổi, chuyển động |
 | block of a matrix; error term (of a limit) | khối; số hạng sai số |
 | scheme-theoretic image; contraction of a connected component | ảnh theo nghĩa lược đồ; co mỗi thành phần liên thông về một điểm |
+| intersection pairing; ample cone; double six | phép ghép cặp giao; nón dồi dào; bộ sáu kép |
+| to move a curve; to be rigid (a curve) | di chuyển một đường cong; là cứng |
+| birational onto its image | song hữu tỉ lên ảnh của nó |
+| shift of degrees; chain of submodules; chain of three lines | phép dịch bậc; xích; chuỗi ba đường thẳng |
+| base (of a family); basis; rational quartic | cơ sở (của một họ); cơ sở; đường cong hữu tỉ bậc bốn |
+| numerical test; package test (Go) | tiêu chuẩn số; phần kiểm thử của gói |
 
 Terms that the plan homes, by chapter. The short words đường cong siêu eliptic, đường cong chính tắc and số tự giao are forms of concepts of G6 and G7, so three terms below are longer. The text may write the short word after the first use.
 
@@ -7112,7 +7118,7 @@ Terms that the plan homes, by chapter. The short words đường cong siêu elip
 | 7 | intersection number on a surface; self-intersection number on a surface; Riemann-Roch theorem for surfaces | số giao trên mặt; số tự giao của một ước trên mặt; định lý Riemann-Roch cho mặt |
 | 7 | irregularity; geometric genus of a surface; numerical equivalence; Néron-Severi group | độ bất thường; giống hình học của mặt; tương đương số; nhóm Néron-Severi |
 | 7 | Hodge index theorem; Nakai-Moishezon criterion; Castelnuovo-Severi inequality | định lý chỉ số Hodge; tiêu chuẩn Nakai-Moishezon; bất đẳng thức Castelnuovo-Severi |
-| 7 | Weil bound for curves over finite fields; geometrically ruled surface; Noether's formula | cận Weil cho đường cong trên trường hữu hạn; mặt kẻ hình học; công thức Noether |
+| 7 | Weil bound for curves; geometrically ruled surface; Noether's formula | cận Weil cho đường cong; mặt kẻ hình học; công thức Noether |
 | 8 | semicontinuity theorem; cohomology and base change; seesaw theorem | định lý nửa liên tục; đối đồng điều và phép đổi cơ sở; định lý bập bênh |
 | 8 | Kodaira-Spencer class; normal sheaf; theorem on formal functions | lớp Kodaira-Spencer; bó pháp; định lý về hàm hình thức |
 | 8 | Zariski's connectedness theorem; Stein factorization | định lý liên thông Zariski; phân tích Stein |

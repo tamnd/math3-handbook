@@ -12,8 +12,10 @@ chapters:
   - 04-finiteness-and-vanishing
   - 05-serre-duality
   - 06-riemann-roch-curves
+  - 07-riemann-roch-surfaces
   - 08-base-change
+  - 09-hilbert-polynomials
 source: content/G14-cohomology-of-schemes/volume.yaml
-source_hash: "33453531"
+source_hash: "1e8ba9ed"
 translator: agent
 reviewed_by: ""

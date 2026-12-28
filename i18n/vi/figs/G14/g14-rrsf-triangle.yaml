@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-rrsf-triangle.py in Vietnamese.
+alt:
+  g14-rrsf-triangle: "Bên trái: ba đường thẳng L, L' và L'' tạo thành một tam giác, và một đường nét đứt là nơi mặt phẳng của H cắt mặt phẳng của tam giác. Đường này gặp mỗi đường trong ba đường thẳng tại một điểm. Bên phải: một bảng các số giao. Mỗi đường thẳng có số trừ 1 với chính nó và số 1 với hai đường kia, nên mỗi hàng có tổng 1, và đó là số giao với H."
