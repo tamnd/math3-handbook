@@ -22,7 +22,7 @@ For $|w| < 1$ we have $\operatorname{Log}(1 - w) = -\sum_{k \ge 1} \frac{w^k}{k}
 $$ \sum_{k > p} \frac{A c^{-k}}{k} \le \frac{A}{p + 1} \cdot \frac{c^{-p-1}}{1 - \frac1c} = \frac{A \, c^{-p}}{(p + 1)(c - 1)} . $$
 :::
 
-This is a **multipole expansion**. The term $Q \log z$ is the potential of the whole charge at the center, $\frac{a_1}{z}$ is the field of a dipole, and the next terms belong to finer details of the cloud. Each further term divides the bound by $c$, and the number of charges does not occur. So $p + 1$ numbers replace the cloud, for all points outside the disc of radius $cR$ at once. The coefficients take $Np$ multiplications.
+This is a **multipole expansion**. The term $Q \log z$ is the potential of the whole charge at the center, $\frac{a_1}{z}$ is the potential of a dipole, and the next terms belong to finer details of the cloud. Each further term divides the bound by $c$, and the number of charges does not occur. So $p + 1$ numbers replace the cloud, for all points outside the disc of radius $cR$ at once. The coefficients take $Np$ multiplications.
 
 ::: example ex:nyst-charges (One hundred charges)
 A random number generator gives 100 points in the unit disc and charges between $-1$ and 1. Here $A = 48.86$ and $Q = -2.67$. The table has the largest error of the real part at 360 points of the circle $|z| = 2$, and the bound of @thm:nyst-multipole with $c = 2$.

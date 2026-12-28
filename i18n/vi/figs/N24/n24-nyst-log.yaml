@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-nyst-log.py in Vietnamese.
+alt:
+  n24-nyst-log: "Ba đường cong theo s từ 0 đến 2 pi. Đường nét liền và đường nét đứt đều có một đỉnh nhọn tại s = 1 tiến ra vô cùng. Đường nét liền nằm phía dưới đường nét đứt hoặc nằm trên chính đường đó. Đường chấm không có đỉnh nhọn: đường này thay đổi trơn giữa âm 0.11 và 0."

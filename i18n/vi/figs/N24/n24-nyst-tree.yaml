@@ -1,0 +1,3 @@
+# The alt text of figs/N24/n24-nyst-tree.py in Vietnamese.
+alt:
+  n24-nyst-tree: "Một lưới ô vuông gồm 16 nhân 16 ô, với các đường đậm hơn quanh mỗi khối 2 nhân 2 ô. Một ô có màu đen. Tám ô quanh ô đen có màu đậm. Hai mươi bảy ô màu nhạt lấp đầy phần còn lại của một khối 6 nhân 6 ô, khối này vươn xa hơn một ô về phía trên và phía bên phải so với phía dưới và phía bên trái. Mọi ô khác có màu trắng."
