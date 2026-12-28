@@ -138,7 +138,7 @@ Two sections of $\mathcal{O}_X(D)$ with the same divisor differ by a constant (@
 
 1. Let $D = \sum_i M_i$. Two different lines that meet have the product $1$, and $M_i^2 = 2 - d$. So $D^2 = m(2 - d) + m(m - 1) = m(m + 1 - d)$ and $D \cdot H = m$. By @cor:rrsf-hodge-inequality $m^2 \geq d \cdot m(m + 1 - d)$. This is $m(d - 1) \leq d(d - 1)$, so $m \leq d$.
 2. For $m = d$ there is equality, so $dD \equiv dH$. The group $\operatorname{Num} X$ has no torsion, hence $D \equiv H$.
-3. There are at most three of them. If there are three, then $M_1 + M_2 + M_3 \equiv H$, and the three lines are a plane section: on a cubic surface numerical and linear equivalence agree (@thm:cubs-six-points, @ex:rrsf-neron-severi), and each effective divisor in the class of $H$ is cut out by a plane.
+3. There are at most three of them. If there are three, then $M_1 + M_2 + M_3 \equiv H$ by part 2. On a cubic surface numerical and linear equivalence agree (@thm:cubs-six-points, @ex:rrsf-neron-severi). Each effective divisor in the class of $H$ is cut out by a plane, so the three lines are a plane section.
 :::
 
 ::: solution exr:rrsf-trivial-canonical
@@ -178,7 +178,7 @@ theorem index_inequality {V : Type*} [AddCommGroup V] (B : V →+ V →+ ℤ)
     B x x * B h h ≤ B x h ^ 2 := by
   have orth : B (B h h • x - B x h • h) h = 0 := by
     simp only [map_sub, map_zsmul, AddMonoidHom.sub_apply, AddMonoidHom.smul_apply, smul_eq_mul]
-    ring
+    exact sub_eq_zero.2 (mul_comm _ _)
   have key := index _ orth
   simp only [map_sub, map_zsmul, AddMonoidHom.sub_apply, AddMonoidHom.smul_apply, smul_eq_mul,
     symm h x] at key
@@ -219,6 +219,7 @@ $$ 2g - 2 \leq D^2 + K \cdot D \leq 2nn' + (2c - 2)n + (2c' - 2)n' , $$
 $$ \log Z(T) = \sum_d B_d\sum_{j \geq 1} \frac{T^{dj}}{j} = \sum_{n \geq 1} \Bigl(\sum_{d \mid n} dB_d\Bigr)\frac{T^n}{n} . $$
    The coefficients of $T$ and $T^2$ in the exponential are $N_1$ and $\frac{1}{2}N_2 + \frac{1}{2}N_1^2$.
 2. By the Weil bound $N_n > 0$ for all large $n$. So for large $n$ there are closed points whose degrees divide $n$ and $n + 1$. These degrees are coprime, and an integral combination of the two points has degree $1$. So there are as many classes of each degree as of degree $0$. The number $h$ is finite: a class of degree $2$ has $\chi = 1$ by @thm:rrcv-riemann-roch, so it contains an effective divisor, and $A_2$ is finite.
+
    A class with $h^0 = m$ contains $\frac{q^m - 1}{q - 1}$ effective divisors. In degree $2$ we have $h^0 = 1 + h^0(K_C - D)$ with $\deg(K_C - D) = 0$. This is $2$ for the canonical class and $1$ for all others. So $A_2 = h + q$. In degree $n \geq 3$ we have $h^0 = n - 1$.
 3. The formula $h\frac{q^{n-1} - 1}{q - 1}$ is $0$ for $n = 1$ and $h$ for $n = 2$. So
 $$ Z(T) = 1 + N_1T + qT^2 + \sum_{n \geq 2} h\frac{q^{n-1} - 1}{q - 1}T^n = 1 + N_1T + qT^2 + \frac{hT^2}{(1 - T)(1 - qT)} . $$
@@ -243,9 +244,11 @@ In part 1 use the sequence $0 \to \mathcal{O}_X(H + (i - 1)E) \to \mathcal{O}_X(
 1. Such an $H$ exists by @thm:sfin-serre. We have $(H + iE) \cdot E = m - i$ and $E \cong \mathbb{P}^1_k$, which gives the sequence of the hint. For $1 \leq i \leq m$ we have $H^1(E, \mathcal{O}(m - i)) = 0$, so the claim follows from $i - 1$ to $i$. Let $s$ be the section of $\mathcal{O}_X(E)$ with the divisor $E$. The sections $s^mt$ with $t \in H^0(\mathcal{O}_X(H))$ generate $\mathcal{O}_X(M)$ outside $E$. On $E$ the sheaf is trivial. Since $H^1(\mathcal{O}_X(H + (m - 1)E)) = 0$, the section $1$ of $\mathcal{O}_E$ lifts, and the lift has no zero on $E$.
 2. On $E$ all sections of $M$ are constant, so $\varphi(E)$ is a point $p$. The sections $s^mt$ vanish on $E$, and in each point outside $E$ one of them is not $0$. So $\varphi^{-1}(p) = E$. Choose coordinates such that $z_0, \dots, z_l$ belong to a basis of the space of the $s^mt$, and let $U$ be the open set where one of $z_0, \dots, z_l$ is not $0$. Then $X \setminus E \to U \to \mathbb{P}^l_k$ is the restriction of the closed immersion given by $H$. So the composite is an immersion. Since $U \to \mathbb{P}^l_k$ is separated, $X \setminus E \to U$ is an immersion too (@prop:vlc-graph). The set $\varphi(X)$ is closed, and $\varphi(X \setminus E) = \varphi(X) \setminus \{p\}$ is closed in $\mathbb{P}^N_k \setminus \{p\}$. An immersion with a closed image is a closed immersion.
 3. *The scheme $Y$.* The sheaf $\varphi_\ast\mathcal{O}_X$ is coherent (@thm:sfin-proper). So $Y$ is finite over $\mathbb{P}^N_k$, and it is projective (@prop:sfin-ample-finite). The morphism $\varphi$ factors through $f : X \to Y$ with $f_\ast\mathcal{O}_X = \mathcal{O}_Y$. The rings of $Y$ are rings of functions on open sets of $X$, so $Y$ is integral. By part 2 $f$ is an isomorphism outside $p$. It is proper, and its image is dense, so $f$ is surjective. The fibre of $Y$ over $p$ is finite and is the image of $E$, so it is one point $y$, and $f^{-1}(y) = E$. Hence $Y$ has dimension $2$.
+
    *Vanishing.* The sheaf $\mathcal{O}_X(M) = \varphi^\ast\mathcal{O}(1)$ is trivial on $X_A$, because it comes from $\operatorname{Spec} A$. So $\mathcal{O}(H) \cong \mathcal{O}(-mE)$ on $X_A$, and $m \geq 1$. The scheme $X_A$ is closed in a projective space over $A$, with $\mathcal{O}(1)$ restricting to $\mathcal{O}(H)$. By @thm:sfin-serre, for the sheaves $\mathcal{O}(-jE)$ with $0 \leq j < m$, we get $H^1(X_A, \mathcal{O}(-nE)) = 0$ for all large $n$. The sequence
 $$ 0 \to \mathcal{O}(-(n + 1)E) \to \mathcal{O}(-nE) \to \mathcal{O}_E(n) \to 0 $$
    and $H^1(\mathbb{P}^1_k, \mathcal{O}(n)) = 0$ for $n \geq 0$ carry this down to $n = 0$. From $0 \to \mathcal{O} \to \mathcal{O}(E) \to \mathcal{O}_E(-1) \to 0$ we also get $H^1(X_A, \mathcal{O}(E)) = 0$.
+
    *Two generators.* We have $H^0(X_A, \mathcal{O}) = A$ (@thm:cech-flat-base-change). A function in $A$ is in the maximal ideal $\mathfrak{m}$ if and only if it is $0$ on $E$, so $H^0(X_A, \mathcal{O}(-E)) = \mathfrak{m}$. Since $H^1(\mathcal{O}(-2E)) = 0$, there are $u, v \in \mathfrak{m}$ that map to a basis of $H^0(E, \mathcal{O}(1))$. The common zeros of the sections $u, v$ of $\mathcal{O}(-E)$ are closed in $X_A$ and not on $E$. Their image in $\operatorname{Spec} A$ is closed and does not contain $y$, so it is empty. So $(u, v) : \mathcal{O}^2 \to \mathcal{O}(-E)$ is surjective. Its kernel is invertible, and the determinant shows that it is $\mathcal{O}(E)$. Since $H^1(\mathcal{O}(E)) = 0$, the map $A^2 \to \mathfrak{m}$ is surjective.
 4. The ring $A$ has dimension $2$, so it is regular. Outside $y$ the scheme $Y$ is $X \setminus E$. So $Y$ is regular, hence smooth (@thm:smo-regular), and it is a surface. Let $V = \operatorname{Spec} R$ be an affine neighbourhood of $y$ such that $u, v$ are in $R$, generate the ideal of $y$ in $R$, and generate $\mathcal{O}(-E)$ over $V$. The two sections give a morphism $f^{-1}(V) \to \mathbb{P}^1_V$ into the closed subscheme $u\,y_1 = v\,y_0$ for the coordinates $y_0, y_1$, because $uv = vu$. By @lem:rrsf-blow-up-equation this subscheme is the blow-up of $V$ in $y$: over $V \setminus \{y\}$ both are $V \setminus \{y\}$. The morphism agrees with the identity outside $E$. So we get a morphism $g : X \to \widetilde{Y}$ over $Y$ to the blow-up of $Y$ in $y$. On $E$ it is an isomorphism to the curve over $y$, because $u, v$ restrict to a basis of $H^0(E, \mathcal{O}(1))$. So $g$ is bijective on closed points, and it is finite by @lem:rrsf-finite-fibres. It is birational, and $\widetilde{Y}$ is normal, since its local rings are factorial (@thm:rrsf-factorial). So $g$ is an isomorphism.
 :::

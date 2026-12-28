@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-In these exercises $k$ is an algebraically closed field, $X$ is a surface over $k$ with a canonical divisor $K$, and $X_r$ is the plane with $r$ different points $P_1, \dots, P_r$ blown up, with the classes $L, E_1, \dots, E_r$ of Section 7.5. The text says it if something else holds.
+In these exercises $k$ is an algebraically closed field, and $X$ is a surface over $k$ with a canonical divisor $K$. By $X_r$ we mean the plane with $r$ different points $P_1, \dots, P_r$ blown up, with the classes $L, E_1, \dots, E_r$ of @sec:rrsf-blow-up. The text says it if something else holds.
 
 ::: exercise exr:rrsf-quadric {level=1}
 Let $C$ be a divisor of type $(2, 3)$ and $D$ a divisor of type $(1, 4)$ on the quadric.
@@ -152,7 +152,7 @@ An *exceptional curve* on $X$ is a curve $E \cong \mathbb{P}^1_k$ with $E^2 = -1
 :::
 
 ::: exercise exr:rrsf-contraction {level=4 source=stacksproject2026}
-Prove Castelnuovo's contraction theorem [@stacksproject2026, Tag 0C2I]: for each exceptional curve $E$ on $X$ there is a surface $Y$ with a closed point $y$ such that $X$ is the blow-up of $Y$ in $y$ and $E$ is the curve over $y$.
+Let $E$ be an exceptional curve on $X$. Prove Castelnuovo's contraction theorem [@stacksproject2026, Tag 0C2I]: there is a surface $Y$ with a closed point $y$ such that $X$ is the blow-up of $Y$ in $y$, and $E$ is the curve over $y$.
 
 1. Let $H$ be very ample with $H^1(X, \mathcal{O}_X(H)) = 0$, let $m = H \cdot E$ and $M = H + mE$. Show that $H^1(X, \mathcal{O}_X(H + iE)) = 0$ for $0 \leq i \leq m$ and that $M$ is globally generated.
 2. Let $\varphi : X \to \mathbb{P}^N_k$ be the morphism of all sections of $M$ and $p = \varphi(E)$. Show that $\varphi$ is a closed immersion $X \setminus E \to \mathbb{P}^N_k \setminus \{p\}$.
@@ -162,7 +162,7 @@ Prove Castelnuovo's contraction theorem [@stacksproject2026, Tag 0C2I]: for each
 
 ## Talk about it
 
-1. The number $C^2$ is computed without moving $C$. For which curves on your favourite surface can you move $C$, and what do you count then?
+1. The number $C^2$ is computed without moving $C$. For which curves on a surface that you know can you move $C$, and what do you count then?
 2. The index theorem holds in every characteristic, and its proof uses no topology. What replaces the topology?
 3. The proof of the Weil bound is about the surface $C \times C$. Which information on $C$ is on this surface and is hard to see on the curve?
 

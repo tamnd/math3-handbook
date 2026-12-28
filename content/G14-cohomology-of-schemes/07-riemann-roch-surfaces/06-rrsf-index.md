@@ -59,7 +59,7 @@ On the quadric the form is $2ab$ in the coordinates of $\mathcal{O}(a, b)$, with
 
 ## The theorem of Néron and Severi
 
-Two invertible sheaves on $X$ are *algebraically equivalent* if a chain of families joins them. Each family is an invertible sheaf on $X \times T$ with a connected scheme $T$ of finite type over $k$, and each step goes from its restriction at one closed point of $T$ to its restriction at another. The classes that are algebraically equivalent to $0$ form a subgroup $\operatorname{Pic}^0 X$.
+Two invertible sheaves on $X$ are *algebraically equivalent* if a chain of families joins them. Each family is an invertible sheaf on $X \times T$ with a connected scheme $T$ of finite type over $k$. Each step goes from its restriction at one closed point of $T$ to its restriction at another. The classes that are algebraically equivalent to $0$ form a subgroup $\operatorname{Pic}^0 X$.
 
 ::: definition def:rrsf-neron-severi (Néron-Severi group) {lean="none: Mathlib has no Picard group of a scheme"}
 The **Néron-Severi group** of a surface $X$ is $\operatorname{NS}(X) = \operatorname{Pic} X/\operatorname{Pic}^0 X$.

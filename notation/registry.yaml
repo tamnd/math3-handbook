@@ -2258,6 +2258,9 @@ symbols:
     concept: logical-equivalence
     volume: F1
     local:
+      - scope: G14/07-riemann-roch-surfaces
+        meaning: 'two divisors on a surface are numerically equivalent, D \cdot C = E \cdot C for all curves C, as D \equiv E'
+        concept: numerical-equivalence
       - meaning: conversion of terms, the least congruence that contains the computation steps
         scope: F7/07-dependent-types
       - meaning: definitional equality of two Lean expressions, as the kernel decides it
@@ -2315,6 +2318,8 @@ symbols:
     concept: graph-of-function
     volume: F1
     local:
+      - scope: G14/07-riemann-roch-surfaces
+        meaning: 'the graph of a morphism of curves, a curve on their product, as \Gamma_f'
       - scope: N9/05-heat-equation
         meaning: the parabolic boundary of the cylinder U_T, as Gamma_T
       - scope: G7/03-morphisms-rational-maps
@@ -2487,6 +2492,8 @@ symbols:
     concept: equivalence-relation
     volume: F1
     local:
+      - scope: G14/07-riemann-roch-surfaces
+        meaning: 'two divisors on a surface are linearly equivalent, \mathcal{O}_X(D) \cong \mathcal{O}_X(E), as D \sim E'
       - scope: G14/06-riemann-roch-curves
         meaning: 'two divisors on a curve are linearly equivalent, \mathcal{O}_C(D) \cong \mathcal{O}_C(E), as D \sim E'
       - meaning: two figures are similar, as in ABC \sim DEF
@@ -6934,6 +6941,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: G14/07-riemann-roch-surfaces
+        meaning: 'the Euler number of a surface, the alternating sum of the numbers h^j(X, \Omega_X^i), as e(X)'
       - scope: D14/05-randomized-classes
         meaning: the number of edges from a set S of vertices to a set T, as e(S, T)
       - meaning: the chosen leader of the coset with the syndrome s, as e(s)
@@ -11025,6 +11034,8 @@ symbols:
     concept: halting-set
     volume: F5
     local:
+      - scope: G14/07-riemann-roch-surfaces
+        meaning: 'a canonical divisor of a surface X, a divisor with \mathcal{O}_X(K) \cong \omega_X'
       - scope: G14/06-riemann-roch-curves
         meaning: 'a canonical divisor of a smooth curve C, a divisor with \mathcal{O}_C(K) \cong \Omega_C'
       - scope: D14/11-pcp-theorem
@@ -12275,6 +12286,9 @@ symbols:
     concept: path-homotopy
     volume: G5
     local:
+      - scope: G14/07-riemann-roch-surfaces
+        meaning: 'the intersection number of two divisors or invertible sheaves on a surface, as C \cdot D'
+        concept: intersection-number-surface
       - scope: G9/03-intersection-mod-2
         meaning: the intersection number modulo 2 of two submanifolds, as S . Z
       - scope: G9/04-oriented-intersection
@@ -12667,6 +12681,9 @@ symbols:
     meaning: the probability 1 - p of a failure
     volume: P3
     local:
+      - scope: G14/07-riemann-roch-surfaces
+        meaning: 'the irregularity h^1(X, \mathcal{O}_X) of a surface, and in Section 7.8 the number of elements of a finite field'
+        concept: irregularity-of-surface
       - meaning: the variance of the state noise
         scope: P3/09-conditional-expectations
       - scope: T4/10-complex-multiplication
@@ -14642,6 +14659,8 @@ symbols:
     concept: elliptic-coordinates
     volume: C8
     local:
+      - scope: G14/07-riemann-roch-surfaces
+        meaning: 'the class of a divisor of \mathcal{O}(1) on a projective bundle of rank 2 over a curve'
       - scope: D5/10-macwilliams
         meaning: the polynomial x^4y^4(x^4 - y^4)^4 of the theorem of Gleason
       - scope: P4/08-branching-processes
@@ -15021,6 +15040,8 @@ symbols:
     concept: first-cohomology-divisor
     volume: G6
     local:
+      - scope: G14/07-riemann-roch-surfaces
+        meaning: 'the dimension of H^i(X, \mathcal{O}_X(D)) for a divisor D on a surface, as h^i(D)'
       - scope: G14/06-riemann-roch-curves
         meaning: 'the dimension of H^i(C, \mathcal{O}_C(D)) for a divisor D on a smooth curve, as h^i(D)'
       - scope: G14/03-projective-space
@@ -21414,4 +21435,17 @@ symbols:
     volume: G14
   - latex: '\mathcal{F}_2'
     meaning: 'the extension of \mathcal{O}_E by \mathcal{O}_E on a curve E of genus 1 that does not split'
+    volume: G14
+  # G14 Cohomology of Schemes, Chapter 7
+  - latex: 'p_g'
+    meaning: 'the geometric genus h^0(X, \omega_X) of a surface X'
+    concept: geometric-genus-surface
+    volume: G14
+  - latex: '\operatorname{Num} X'
+    meaning: 'the Picard group of a surface X modulo the numerically trivial classes'
+    concept: numerical-equivalence
+    volume: G14
+  - latex: '\operatorname{NS}(X)'
+    meaning: 'the group of the classes of divisors on a surface X up to algebraic equivalence'
+    concept: neron-severi-group
     volume: G14
