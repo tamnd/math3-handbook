@@ -1,0 +1,12 @@
+key: rokhlin1985
+type: article
+authors: [V. Rokhlin]
+title: "Rapid solution of integral equations of classical potential theory"
+journal: Journal of Computational Physics
+volume: 60
+number: 2
+year: 1985
+pages: 187-207
+doi: 10.1016/0021-9991(85)90002-6
+open: false
+note: A fast method for the boundary integral equations of the Laplace equation in the plane.
