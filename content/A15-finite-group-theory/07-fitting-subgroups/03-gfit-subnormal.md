@@ -99,8 +99,6 @@ In the same way there is $v \in (Q \cap K) \setminus D$ that normalizes $A$.
 *Step 4: a third Sylow subgroup.* By @eq:gfit-pairs the group $\langle u, v \rangle$ is a $p$-group. It normalizes the $p$-group $A$, so $A\langle u, v \rangle$ is a $p$-group. It lies in a Sylow $p$-subgroup $R$ of $G$. The set $R \cap P \cap K$ contains $D$ and $u$, so it is larger than $D$. By the choice of $P$ and $Q$ this forces $R \cap K = P \cap K$. The set $R \cap Q \cap K$ contains $D$ and $v$, so also $R \cap K = Q \cap K$. Hence $P \cap K = Q \cap K$, a contradiction.
 :::
 
-The pairs in the theorem must be conjugate. It is not enough that $x$ generates a nilpotent group with some conjugates. In $S_4$ the transposition $(1\ 2)$ commutes with $(3\ 4)$, but $(1\ 2)$ and $(2\ 3)$ generate a copy of $S_3$.
-
 ::: example ex:gfit-baer (Elements of order 2 in $S_4$)
 Let $x = (1\ 2)(3\ 4)$. Its conjugates are the three elements of $V_4$ different from $1$, and each two of them commute. So $x \in F(S_4)$. For $x = (1\ 2)$ the pair $(1\ 2)$, $(2\ 3)$ shows $x \notin F(S_4)$. For $x$ of order 2, the group $\langle x, gxg^{-1} \rangle$ is dihedral, and it is nilpotent exactly if the order of $x \cdot gxg^{-1}$ is a power of 2. So for involutions the theorem is a test on the orders of products.
 :::

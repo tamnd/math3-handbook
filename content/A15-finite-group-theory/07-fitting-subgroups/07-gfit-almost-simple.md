@@ -41,8 +41,6 @@ $$
 $$ {#eq:gfit-power}
 :::
 
-The plan is to recognize the $k$ factors inside $T^k$. They are its minimal normal subgroups, so each automorphism must permute them.
-
 ::: proof
 Let $T_i \le T^k$ be the group of the elements that are $1$ outside the coordinate $i$. A normal subgroup of $T^k$ inside $T_i$ is normal in $T_i \cong T$. So $T_i$ is a minimal normal subgroup of $T^k$.
 
@@ -55,7 +53,7 @@ Hence $\operatorname{Aut}(T^k)$ is the product of $\operatorname{Aut}(T)^k$ and 
 The inner automorphisms of $T^k$ form the normal subgroup $\operatorname{Inn}(T)^k$ of $\operatorname{Aut}(T)^k$. We divide by it and get $\operatorname{Out}(T)^k$ with $S_k$ on the coordinates.
 :::
 
-The proof uses twice that $T$ is not abelian, each time as $Z(T) = 1$. For $T = \mathbb{Z}/2$ and $k = 2$ the theorem is false: $\operatorname{Aut}(V_4)$ has order 6, but $\operatorname{Aut}(\mathbb{Z}/2) \wr S_2$ has order 2.
+The proof uses only once that $T$ is not abelian, as $Z(T) = 1$. For $T = \mathbb{Z}/2$ and $k = 2$ the theorem is false: $\operatorname{Aut}(V_4)$ has order 6, but $\operatorname{Aut}(\mathbb{Z}/2) \wr S_2$ has order 2.
 
 ## Automorphisms of the symmetric groups
 
@@ -74,7 +72,7 @@ Is each automorphism of $S_n$ inner? An inner automorphism maps transpositions t
 
 Let $y_3 = (a\ b\ c_3)$ and $y_4 = (a\ b\ c_4)$. We claim that $y_i$ maps $a$ to $b$ for all $i$. Suppose that $y_i$ does not, for some $i \ge 5$. Compare it with $y_3$: it maps $b$ to $c_3$ or $c_3$ to $a$. Compare it with $y_4$: it maps $b$ to $c_4$ or $c_4$ to $a$. As $c_3 \ne c_4$, it cannot map $b$ to both points, nor both points to $a$. So one of $c_3, c_4$ is the image of $b$, and the other one goes to $a$. Then $y_i$ moves the four points $a, b, c_3, c_4$, which is impossible for a 3-cycle.
 
-So $y_i = (a\ b\ c_i)$ for all $i$. Let $g(1) = a$, $g(2) = b$ and $g(i) = c_i$. Then $\alpha$ and the conjugation by $g$ agree on all $x_i$. The $x_i$ generate $A_n$. Indeed, each even permutation is a product of an even number of transpositions $(1\ i)$, so it is a product of elements $(1\ i)(1\ j)$. We have $(1\ i)(1\ 2) = x_i$ for $i \ge 3$, and $(1\ i)(1\ j) = (1\ i)(1\ 2) \cdot (1\ 2)(1\ j) = x_ix_j^{-1}$ for $i, j \ge 3$.
+So $y_i = (a\ b\ c_i)$ for all $i$. Let $g(1) = a$, $g(2) = b$ and $g(i) = c_i$. Then $\alpha$ and the conjugation by $g$ agree on all $x_i$. The $x_i$ generate $A_n$. Indeed, each even permutation is a product of an even number of transpositions $(1\ i)$, so it is a product of elements $(1\ i)(1\ j)$. We have $(1\ i)(1\ 2) = x_i$ for $i \ge 3$, and $(1\ i)(1\ j) = (1\ i)(1\ 2) \cdot (1\ 2)(1\ j) = x_ix_j^{-1}$ for $i, j \ge 3$. Finally $(1\ 2)(1\ j) = x_j^{-1}$.
 :::
 
 So we ask which automorphisms move the class of the transpositions. An automorphism maps a class of elements of order 2 to a class of elements of order 2, of the same size.
@@ -142,7 +140,7 @@ The six totals of the points $1, \dots, 6$. In each panel the five synthemes hav
 :::
 
 ::: example ex:gfit-totals (Three images)
-@fig:gfit-totals shows the totals $X_1, X_2$ in the first column, $X_3, X_4$ in the second and $X_5, X_6$ in the third. The transposition $(1\ 2)$ exchanges the two totals in each column, so $\varphi((1\ 2)) = (1\ 2)(3\ 4)(5\ 6)$. With the same numbers $\varphi((1\ 2)(3\ 4)(5\ 6)) = (1\ 2)$. The 3-cycle $(1\ 2\ 3)$ becomes $(1\ 4\ 5)(2\ 6\ 3)$, so $\varphi$ also exchanges the 40 cycles of length 3 with the 40 products of two disjoint 3-cycles. The program computes the images of all 720 elements. It also finds that $\varphi$ exchanges the 120 cycles of length 6 with the 120 elements of type $(3, 2)$, and that it preserves each of the other classes.
+@fig:gfit-totals shows the totals $X_1, X_2$ in the first column, $X_3, X_4$ in the second and $X_5, X_6$ in the third. The transposition $(1\ 2)$ exchanges the two totals in each column, so $\varphi((1\ 2)) = (1\ 2)(3\ 4)(5\ 6)$. With the same numbers $\varphi((1\ 2)(3\ 4)(5\ 6)) = (1\ 2)$. The 3-cycle $(1\ 2\ 3)$ becomes $(1\ 4\ 5)(2\ 6\ 3)$, so $\varphi$ also exchanges the 40 cycles of length 3 with the 40 products of two disjoint 3-cycles. The program computes the images of all 720 elements. It also finds that $\varphi$ exchanges the 120 cycles of length 6 with the 120 products of a 3-cycle and a transposition disjoint from it, and that it preserves each of the other classes.
 :::
 
 Let $H$ be the stabilizer of a total. It has index 6 in $S_6$, and it is isomorphic to $S_5$. By Step 4 it contains no transposition. So it is not the stabilizer of a point, and in fact it is transitive on the six points. Indeed, a subgroup with an orbit of $j < 6$ points has at most $j! \, (6-j)!$ elements. This is less than 120 except for $j = 1$ and $j = 5$, and then the subgroup would be the stabilizer of a point.
@@ -152,7 +150,7 @@ Let $H$ be the stabilizer of a total. It has index 6 in $S_6$, and it is isomorp
 ::: example ex:gfit-a6 (The groups between $A_6$ and its automorphism group)
 Let $A = \operatorname{Aut}(A_6)$. The group $S_6$ acts on $A_6$ by conjugation, and no element except $1$ acts as the identity. The automorphism $\varphi$ of $S_6$ maps $A_6$ to itself, because $A_6$ is the only subgroup of index 2 (@cor:alt-normal-sn).
 
-The elements of order 3 in $A_6$ form two classes of 40 elements: the 3-cycles, and the products of two disjoint 3-cycles. So an automorphism of $A_6$ preserves the two classes or exchanges them. If it preserves them, it is the conjugation by an element of $S_6$ (@lem:gfit-transpositions). As $\varphi$ exchanges them, $S_6$ has index 2 in $A$, and $|A| = 1440$.
+The elements of order 3 in $A_6$ form two classes of 40 elements: the 3-cycles, and the products of two disjoint 3-cycles. So an automorphism of $A_6$ preserves the two classes or exchanges them. If it preserves them, it is the conjugation by an element of $S_6$ (@lem:gfit-transpositions). As $\varphi$ exchanges them (@ex:gfit-totals), $S_6$ has index 2 in $A$, and $|A| = 1440$.
 
 The 144 cycles of length 5 also form two classes in $A_6$, of 72 elements each (@prop:alt-class-split). The conjugation by a transposition exchanges these. So $A$ acts on two pairs of classes, and we get a homomorphism $A \to \mathbb{Z}/2 \times \mathbb{Z}/2$. It is surjective, because the transposition moves only the second pair and $\varphi$ moves the first one. The kernel has index 4 and contains $\operatorname{Inn}(A_6)$, which has index 4 too. Hence $\operatorname{Out}(A_6) \cong \mathbb{Z}/2 \times \mathbb{Z}/2$.
 

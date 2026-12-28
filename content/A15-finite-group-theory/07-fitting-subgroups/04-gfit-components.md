@@ -12,7 +12,7 @@ A finite group $K$ is a **quasisimple group** if $K = [K, K]$ and $K/Z(K)$ is a 
 
 A group with $K = [K, K]$ is called perfect (@def:tnsf-perfect). The quotient $K/Z(K)$ is then perfect too, so this simple group is not abelian. Each nonabelian simple group is quasisimple, with center $1$. By @prop:tnsf-a5-cover the group $\mathrm{SL}_2(5)$ is perfect and $\mathrm{SL}_2(5)/\{\pm I\} \cong A_5$. A central element of $\mathrm{SL}_2(5)$ has a central image in $A_5$, so the center is $\{\pm I\}$, and $\mathrm{SL}_2(5)$ is quasisimple. In the language of Section 4.8, a quasisimple group is a perfect central extension of a nonabelian simple group.
 
-Both conditions are needed. The group $S_5$ has center $1$ but is not perfect. The group $\mathrm{GL}_2(5)$ modulo its center is $S_5$. A perfect group can have a large solvable part, as the group of all maps $v \mapsto Av + b$ of $\mathbb{F}_5^2$ with $A \in \mathrm{SL}_2(5)$ shows. Its center is $1$, and it is not simple.
+Both conditions are needed. The group of order 240 in Section 7.1 has the simple quotient $A_5$ by its center, but it is not perfect. Its derived subgroup is $\mathrm{SL}_2(5)$. A perfect group can have a large solvable part, as the group of all maps $v \mapsto Av + b$ of $\mathbb{F}_5^2$ with $A \in \mathrm{SL}_2(5)$ shows. Its center is $1$, and it is not simple.
 
 ::: lemma lem:gfit-quasisimple (Subgroups and quotients) {lean="none: Mathlib has no quasisimple groups"}
 Let $K$ be a quasisimple group.
@@ -59,7 +59,7 @@ Let $G$ be a finite group.
 3. Let $K_1, \dots, K_n$ be all components of $G$ and $E = \langle K_1, \dots, K_n \rangle$. Then $E = K_1K_2 \cdots K_n$ is a perfect normal subgroup of $G$, and $Z(E) = Z(K_1) \cdots Z(K_n)$. The quotient $E/Z(E)$ is the direct product of the nonabelian simple groups $K_iZ(E)/Z(E) \cong K_i/Z(K_i)$.
 :::
 
-For part 1 the plan is an induction on $|G|$. We put $K$ and $U$ into proper normal subgroups $N$ and $M$ of $G$. In $N$ and in $M$ the induction hypothesis applies. The remaining case is that $K$ commutes with $N \cap M$ but we do not know it for $M$. There the three subgroups lemma helps, because $K$ is perfect.
+Part 1 is an induction on $|G|$ with proper normal subgroups $N$ and $M$ that contain $K$ and $U$. In the last case the three subgroups lemma helps, because $K$ is perfect.
 
 ::: proof
 *Part 1.* We use induction on $|G|$ and assume $K \not\le U$. Then $U \ne G$.
@@ -81,7 +81,7 @@ because $[K, M] = [M, K]$. By @lem:pgrp-three-subgroups also $[[K, K], M] = 1$. 
 Let $Z = Z(K_1) \cdots Z(K_n)$. An element of $Z(K_i)$ commutes with $K_i$ and with all other $K_j$, so $Z \le Z(E)$. An element of $K_i \cap Z$ is central in $K_i$, so $K_i \cap Z = Z(K_i)$. Thus the image $\bar{K}_i$ of $K_i$ in $E/Z$ is isomorphic to $K_i/Z(K_i)$, a nonabelian simple group. The group $\bar{K}_i$ commutes with the product of the other images. So the intersection of $\bar{K}_i$ with this product is central in $\bar{K}_i$, and it is $1$. By @thm:sdp-internal-direct $E/Z$ is the direct product of the $\bar{K}_i$. The center of $E/Z$ is the product of the centers of the $\bar{K}_i$, which is $1$. So $Z(E) \le Z$, and $Z(E) = Z$.
 :::
 
-The proof of part 1 uses "perfect" twice: for $K = G$ and in @eq:gfit-three. A subnormal subgroup of prime order shows that this is needed. In $D_4$ the subgroup $\langle s \rangle$ does not lie in $\langle r \rangle$, and it does not commute with it.
+Part 1 is false for subnormal subgroups that are not perfect. In $D_4$ the subgroup $\langle s \rangle$ does not lie in $\langle r \rangle$, and it does not commute with it.
 
 The subgroup $E$ of part 3 is called the **layer of the group** $G$, and we write $E(G)$.
 

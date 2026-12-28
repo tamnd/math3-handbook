@@ -16,7 +16,7 @@ If $C_G(N) \le N$, then the kernel is $Z(N)$. So $G/Z(N)$ embeds in $\operatorna
 $$
 |G| \text{ divides } |Z(N)| \cdot |\operatorname{Aut}(N)| .
 $$ {#eq:gfit-bound}
-We then say that $N$ controls $G$. Only finitely many groups $G$ are possible for a given $N$, and each quotient $G/Z(N)$ is a subgroup of $\operatorname{Aut}(N)$.
+We then say that $N$ controls $G$. Only finitely many groups $G$ are possible for a given $N$, and each quotient $G/Z(N)$ is isomorphic to a subgroup of $\operatorname{Aut}(N)$.
 
 The choice $N = G$ always has this property. The subgroup $N$ helps only if it is simpler than $G$. In $S_4$ it is abelian. Can we always find a normal subgroup $N$ of a simple form that controls $G$?
 
@@ -38,20 +38,9 @@ A nonabelian simple group does not help either, because $G$ has no nonabelian si
 Finally, $\mathrm{SL}_2(5)$ is normal, but its centralizer contains the element $2I$, which is not in $\mathrm{SL}_2(5)$. In this group we need the product of $Z$ and $\mathrm{SL}_2(5)$, and this product is $G$.
 :::
 
-## What the chapter finds
+## Pieces that are not normal
 
-Here are the four groups that we use most in this chapter. The last column is the subgroup $F^*(G)$ of Section 7.5.
-
-| Group $G$ | Order | Largest nilpotent normal subgroup | Order of its centralizer | $F^*(G)$ |
-| --- | --- | --- | --- | --- |
-| $S_4$ | 24 | $V_4$ | 4 | $V_4$ |
-| $S_5$ | 120 | $1$ | 120 | $A_5$ |
-| $\mathrm{SL}_2(5) \cdot \langle 2I \rangle$ | 240 | $\langle 2I \rangle$ | 240 | $G$ |
-| $A_5 \times S_4$ | 1440 | $1 \times V_4$ | 240 | $A_5 \times V_4$ |
-
-For the solvable group $S_4$ the largest nilpotent normal subgroup is enough. Section 7.2 proves this for all finite solvable groups. For the others we must add normal pieces such as $A_5$ and $\mathrm{SL}_2(5)$. The right pieces are not always normal in $G$. In $A_5 \wr \mathbb{Z}/2$ the two factors $A_5$ are exchanged, and each one is normal only in $A_5 \times A_5$. So Section 7.3 first studies subgroups that we reach by several steps, each one normal in the next.
-
-The final answer is that $F^*(G)$ contains its centralizer in every finite group $G$. It is a product of two parts that commute: a nilpotent group, and a product of pieces that are simple up to their centers. The second half of the chapter uses this. If $G$ is $p$-solvable, one prime is enough. If $F^*(G)$ is simple, then $G$ lies between a simple group and its automorphism group.
+For the solvable group $S_4$ the largest nilpotent normal subgroup is enough. Section 7.2 proves this for all finite solvable groups. For the other two groups we must add normal pieces such as $A_5$ and $\mathrm{SL}_2(5)$. The right pieces are not always normal in $G$. In $A_5 \wr \mathbb{Z}/2$ the two factors $A_5$ are exchanged, and each one is normal only in $A_5 \times A_5$. So Section 7.3 first studies subgroups that we reach by several steps, each one normal in the next.
 
 ::: check chk:gfit-opening
 1. Show that the subgroup $\{1, (1\ 2)(3\ 4)\}$ of $V_4$ does not contain its centralizer in $S_4$. How large is this centralizer?

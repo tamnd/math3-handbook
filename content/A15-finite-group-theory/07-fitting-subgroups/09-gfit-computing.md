@@ -15,7 +15,7 @@ Input: a list of the elements of a finite group $G$, some generators of $G$, and
 2. *$p$-core of a quotient.* For a normal subgroup $N$ compute the core of $P_pN$. It is the preimage of $O_p(G/N)$.
 3. *Fitting subgroup of a quotient.* The product of the groups from step 2 over all $p$ is the preimage of $F(G/N)$. For $N = 1$ this is $F(G)$.
 4. *Radical.* Start with $N = 1$. Replace $N$ by the group from step 3 until nothing changes. The result is $R(G)$.
-5. *Layer.* Let $F = F(G)$, $C = C_G(F)$ and $Z = C \cap F$. Find the minimal normal subgroups $M/Z$ of $G/Z$ with $M \le C$: for $x \in C$ outside $Z$ take the normal closure of $x$ in $G$ times $Z$, and keep the smallest ones. Let $S$ be the product of $Z$ and all these $M$. Then $E(G) = [S, S]$.
+5. *Layer.* Let $F = F(G)$, $C = C_G(F)$ and $Z = C \cap F$. Find the minimal normal subgroups $M/Z$ of $G/Z$ with $M \le C$: for $x \in C$ outside $Z$ take the normal closure of $x$ in $G$ times $Z$, and keep those that contain no other one of these groups. Let $S$ be the product of $Z$ and all these $M$. Then $E(G) = [S, S]$.
 6. The product $E(G)F(G)$ is $F^*(G)$.
 :::
 
@@ -78,7 +78,7 @@ func (g *Group) Radical() Set {
 }
 ```
 
-The layer follows step 5. The method `Minimal` returns the subgroups $M$, and with $N = 1$ and $C = G$ it gives the socle of $G$.
+The layer follows step 5. The method `Minimal` returns the subgroups $M$, and with $N = 1$ and $C = G$ their product is the socle of $G$.
 
 ```go file=examples/A15/fitting/fitting.go region=star
 // Layer returns E(G), the derived subgroup of S, where S/Z is the product of
@@ -95,8 +95,6 @@ func (g *Group) Layer() Set {
 func (g *Group) Star() Set { return g.Join(g.Layer(), g.Fitting(g.One())) }
 ```
 
-For a group with millions of elements we would not list the elements. The stabilizer chains of @sec:alt-schreier-sims give the order of such a group and a membership test, but the core and the centralizer then need better methods.
-
 ## Results
 
 | Group $G$ | $\lvert G \rvert$ | $\lvert F(G) \rvert$ | Orders of the components | $\lvert F^*(G) \rvert$ | $\lvert R(G) \rvert$ |
@@ -111,8 +109,6 @@ For a group with millions of elements we would not list the elements. The stabil
 | the group of @ex:gfit-two-sl25 | 7200 | 2 | 120, 120 | 7200 | 2 |
 
 The tests compare these results with the theorems of the chapter. In each group of the table the program checks $C_G(F^*(G)) \le F^*(G)$. It also computes $F(G)$ in a second way, as the set of all $x$ with a nilpotent normal closure. Baer's theorem is tested in the same way for one subgroup from each of the 56 classes of subgroups of $S_6$.
-
-In the row of $\mathrm{GL}_2(5)$ the three numbers 4, 120 and 240 show again why both parts are necessary. The groups $F(G)$ and $E(G)$ have the product $F^*(G)$ of order $4 \cdot 120/2 = 240$, and the center of $\mathrm{SL}_2(5)$ is counted only once.
 
 ::: check chk:gfit-computing
 1. Let $G = S_4$ with the generators $(1\ 2\ 3\ 4)$ and $(1\ 2)$, and let $H$ be the stabilizer of the point 4. Do step 1 by hand. Which elements are left after the first round, and what is the core?

@@ -27,8 +27,6 @@ Let $G$ be a finite group with $R = R(G)$, and let $S$ be the normal subgroup wi
 4. Assume Schreier's conjecture for the groups $T_1, \dots, T_k$, that is, assume that all $\operatorname{Out}(T_i)$ are solvable. Then $K/S$ is solvable.
 :::
 
-The proof puts together what we know about $F^*$. The radical is gone, so only components are left.
-
 ::: proof
 Let $\bar{G} = G/R$. We have $R(\bar{G}) = 1$, and so $F(\bar{G}) = 1$. By @cor:gfit-socle the groups $\operatorname{Soc}(\bar{G})$ and $F^*(\bar{G})$ are equal, and they are the direct product of the components $T_1, \dots, T_k$ of $\bar{G}$. These are nonabelian simple groups. Let $\bar{S}$ be this product. By @thm:gfit-bender the centralizer of $\bar{S}$ in $\bar{G}$ lies in $\bar{S}$, so it is $Z(\bar{S}) = 1$. For $k = 0$ this says $\bar{G} = 1$. In general it says that $\bar{G}$ acts faithfully on $\bar{S}$. This proves parts 1 and 2.
 
@@ -43,7 +41,7 @@ Parts 1 to 3 do not depend on the classification. Only part 4 uses the conjectur
 $$
 1 \le R \le S \le K \le G
 $$ {#eq:gfit-four-layers}
-with a solvable group $R$, a product $S/R$ of $k$ nonabelian simple groups, a small group $K/S$ and a permutation group $G/K$ of degree $k$. A nonabelian simple group has at least 60 elements, so $60^k \le |G|$. For $k \le 4$ the group $S_k$ is solvable. Then, under the assumption of part 4, $G/S$ is solvable.
+with a solvable group $R$, a product $S/R$ of $k$ nonabelian simple groups, a group $K/S$ of outer automorphisms and a permutation group $G/K$ of degree $k$. A nonabelian simple group has at least 60 elements (@prop:syl-not-simple), so $60^k \le |G|$. For $k \le 4$ the group $S_k$ is solvable. Then, under the assumption of part 4, $G/S$ is solvable.
 
 ::: figure fig:gfit-radical {fig=a15-gfit-radical width=0.75}
 The four layers of a finite group. The numbers on the right are the orders of the layers for the group $\mathrm{GL}_2(5) \wr \mathbb{Z}/2$ of order 460800.
@@ -54,7 +52,7 @@ Let $G = \mathrm{GL}_2(5)$, a group of order 480, and let $C$ be the group of th
 
 Let $\bar{N}$ be a solvable normal subgroup of $\bar{G}$. It meets the simple group $\bar{S}$ in $1$, so it commutes with $\bar{S}$. Let $g \in G$ be a matrix with an image in $\bar{N}$, and let $h = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ or its transpose. Then $ghg^{-1} = \lambda h$ with $\lambda \in \mathbb{F}_5^\times$. The traces give $2 = 2\lambda$, so $\lambda = 1$. So $g$ commutes with these two matrices, and it is a scalar matrix. Hence $\bar{N} = 1$.
 
-So $R(G) = C$ has order 4, and $S/R \cong A_5$ with $k = 1$. The last layer $K/S = G/S$ has order $480/(4 \cdot 60) = 2$. In particular $F(G) = C$, although $G$ is far from nilpotent.
+So $R(G) = C$ has order 4, and $S/R \cong A_5$ with $k = 1$. The last layer $K/S = G/S$ has order $480/(4 \cdot 60) = 2$.
 :::
 
 In $W = \mathrm{GL}_2(5) \wr \mathbb{Z}/2$ all four layers are visible. The radical is $C \times C$ of order 16. The quotient $S/R \cong A_5 \times A_5$ has order 3600, and $K$ is the base group, so $K/S$ has order $2 \cdot 2 = 4$. The element that exchanges the two coordinates gives $|G/K| = 2$. Indeed $16 \cdot 3600 \cdot 4 \cdot 2 = 460800 = 480^2 \cdot 2$.

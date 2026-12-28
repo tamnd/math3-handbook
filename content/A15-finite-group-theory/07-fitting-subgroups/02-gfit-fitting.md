@@ -83,8 +83,6 @@ For $G = 1$ there are no factors, and both sides are $1$. Let $G \ne 1$ and $F =
 *The intersection lies in $F$.* Let $C = \bigcap C_i$. Each $C_i$ is the kernel of the action of $G$ on $G_i/G_{i-1}$, so $C$ is normal in $G$. Put $D_i = C \cap G_i$. The groups $1 = D_0 \le D_1 \le \dots \le D_n = C$ are normal in $C$. As $C \le C_i$, we have $[C, D_i] \le C \cap G_{i-1} = D_{i-1}$. So this is a central series of $C$, and $C$ is nilpotent. Hence $C \le F$.
 :::
 
-The two halves use different things. The first half needs that $H/K$ has no smaller invariant subgroup. The second half works for every series of normal subgroups.
-
 ## Solvable groups
 
 ::: theorem thm:gfit-solvable (The Fitting subgroup of a solvable group) {lean="none: Mathlib has no Fitting subgroup"}
@@ -116,8 +114,6 @@ Let $G$ be a finite group. Then $\Phi(G) \le F(G)$ and $F(G/\Phi(G)) = F(G)/\Phi
 ::: proof
 The group $\Phi(G)$ is normal, and it is nilpotent by @thm:pgrp-frattini-nilpotent. So it lies in $F(G)$, and $F(G)/\Phi(G)$ is a nilpotent normal subgroup of $G/\Phi(G)$. This gives $F(G)/\Phi(G) \le F(G/\Phi(G))$. For the other inclusion write $F(G/\Phi(G)) = N/\Phi(G)$ with a normal subgroup $N$ of $G$. By the same theorem $N$ is nilpotent, because $N/\Phi(G)$ is. So $N \le F(G)$.
 :::
-
-So a question about $F(G)$ can often be moved to $G/\Phi(G)$, where the Fitting subgroup is easier.
 
 ::: check chk:gfit-fitting
 1. Find $O_2(A_4 \times S_3)$ and $O_3(A_4 \times S_3)$, and then the order of $F(A_4 \times S_3)$.

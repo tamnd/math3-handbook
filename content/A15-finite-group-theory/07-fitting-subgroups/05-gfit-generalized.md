@@ -73,7 +73,7 @@ Take $G = S_5$ with the chief series $1 < A_5 < S_5$. An odd permutation does no
 Let $G$ be a finite group. Then $F^*(G)$ is the set of the elements of $G$ that act on each chief factor of $G$ as an inner automorphism.
 :::
 
-The first half is short: a component goes into a chief factor or commutes with it. For the second half we write such an element as a product of an element of $E(G)$ and an element $c$ that commutes with $E(G)$. Then we show that all these elements $c$ form a nilpotent group.
+For the second half of the proof we write such an element as a product of an element of $E(G)$ and an element $c$ that commutes with $E(G)$. Then we show that all these elements $c$ form a nilpotent group.
 
 ::: proof
 Let $I$ be the intersection of the groups $H \cdot C_G(H/K)$ in @eq:gfit-inner over all chief factors $H/K$ of $G$. Both $H$ and $C_G(H/K)$ are normal in $G$, so $I$ is a normal subgroup of $G$. We must show $I = F^*(G)$. Let $E = E(G)$ and $F = F(G)$.
@@ -88,7 +88,7 @@ cxyc^{-1}(xy)^{-1} = cxc^{-1} \cdot (cyc^{-1}y^{-1}) \cdot x^{-1} = cxc^{-1}x^{-
 $$ {#eq:gfit-central-map}
 A homomorphism from the perfect group $E$ to an abelian group is trivial. So $c$ centralizes $E$. By Step 1 we have $e \in I$, so $c \in C_I(E)$.
 
-*Step 3: $C = C_I(E)$ is nilpotent.* The group $C$ is normal in $G$. Take a chain $1 = C_0 < C_1 < \dots < C_m = C$ of normal subgroups of $G$ in which each $C_i/C_{i-1}$ is a chief factor. If all these factors are abelian, then the elements of $C \le I$ act as the identity on them. So the chain is a central series of $C$, and $C$ is nilpotent.
+*Step 3: $C = C_I(E)$ is nilpotent.* The group $C$ is normal in $G$. Take a chain $1 = C_0 < C_1 < \dots < C_r = C$ of normal subgroups of $G$ in which each $C_i/C_{i-1}$ is a chief factor. If all these factors are abelian, then the elements of $C \le I$ act as the identity on them. So the chain is a central series of $C$, and $C$ is nilpotent.
 
 Suppose that some factor is not abelian, and let $H/A = C_i/C_{i-1}$ be the lowest one. Then $A$ is solvable, and $H \le I$ acts as the identity on the factors below $A$. Let $D$ be the last member of the derived series of $H$, so $D = [D, D]$. The quotient $H/A$ is a product of nonabelian simple groups and is perfect. So each member of the derived series of $H$ maps onto $H/A$, and $H = DA$.
 
@@ -98,15 +98,15 @@ $$
 $$ {#eq:gfit-anti}
 So $d \mapsto [d, x]^{-1}$ is a homomorphism from $D$ to the solvable group $C_{j-1}$. The image is perfect and solvable, so it is $1$. This proves $[D, C_j] = 1$.
 
-Now $D \cap A$ is central in $D$, and $D/(D \cap A) \cong H/A$ is a product of nonabelian simple groups. The group $D$ is characteristic in $H$ and so normal in $G$. By @lem:gfit-lift there is a component $K$ of $G$ with $K \le D \le C$. But $K \le E$, and $C$ centralizes $E$. So $K$ is abelian, a contradiction.
+Now $D \cap A$ is central in $D$, and $D/(D \cap A) \cong H/A$ is a product of nonabelian simple groups. The group $D$ is characteristic in $H$ and so normal in $G$. By @lem:gfit-lift there is a component $L$ of $G$ with $L \le D \le C$. But $L \le E$, and $C$ centralizes $E$. So $L$ is abelian, a contradiction.
 
 *Conclusion.* The nilpotent normal subgroup $C$ lies in $F$. By Step 2 we get $I = EC \le EF = F^*(G)$.
 :::
 
-For a solvable group all chief factors are abelian, and the theorem says the same as @thm:gfit-chief. For other groups it explains why quotients can be difficult. The image of $F^*(G)$ in $G/N$ always lies in $F^*(G/N)$, because each chief factor of $G/N$ is one of $G$.
+For a solvable group all chief factors are abelian, and the theorem says the same as @thm:gfit-chief. The image of $F^*(G)$ in $G/N$ always lies in $F^*(G/N)$, because each chief factor of $G/N$ is one of $G$.
 
 ::: check chk:gfit-generalized
 1. Find $F^*(S_5 \times S_3)$ and its order.
 2. Let $G$ be a finite group and $F^*(G) = \mathbb{Z}/3$. Which two groups can $G$ be?
-3. Does an element of $S_6$ of cycle type $(2)$ act on the chief factor $A_6$ as an inner automorphism?
+3. Does a transposition of $S_6$ act on the chief factor $A_6$ as an inner automorphism?
 :::
