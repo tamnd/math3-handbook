@@ -40,4 +40,4 @@ def cube(c):
     c.label((2, 0, 0), "(2, 0, 0)", pos="below", size="footnotesize")
     c.label((0, 2, 0), "(0, 2, 0)", pos="right", size="footnotesize")
     c.label((0, 0, 2), "(0, 0, 2)", pos="above", size="footnotesize")
-    c.label((2, 2, 2), "(2, 2, 2)", pos="below right", size="footnotesize")
+    c.label((2, 2, 2), "(2, 2, 2)", pos=-60, size="footnotesize", halo=True)
