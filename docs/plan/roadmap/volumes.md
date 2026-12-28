@@ -10,14 +10,14 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
 | undergraduate | 54 | 22,964 |
-| graduate | 86 | 38,079 |
+| graduate | 86 | 38,154 |
 | research | 137 | 55,600 |
-| total | 302 | 123,439 |
+| total | 302 | 123,514 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | S School | 24 | 6,446 |
-| F Foundations | 25 | 10,299 |
+| F Foundations | 25 | 10,374 |
 | A Algebra | 33 | 13,710 |
 | N Analysis | 52 | 22,569 |
 | G Geometry and topology | 44 | 18,849 |
@@ -135,7 +135,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [F10](F-foundations.md#f10-topos-theory) | Topos Theory | F2, F6 | 400 |
 | [F11](F-foundations.md#f11-homotopy-type-theory) | Homotopy Type Theory | F7, G5 | 450 |
 | [F12](F-foundations.md#f12-history-of-mathematics) | History of Mathematics | A5, N5, G2 | 450 |
-| [F13](F-foundations.md#f13-proof-theory) | Proof Theory | F3, F5, F7 | 450 |
+| [F13](F-foundations.md#f13-proof-theory) | Proof Theory | F3, F5, F7 | 525 |
 | [F14](F-foundations.md#f14-monoidal-categories) | Monoidal Categories | F6, A8 | 474 |
 | [A10](A-algebra.md#a10-homological-algebra) | Homological Algebra | A6, F6 | 450 |
 | [A11](A-algebra.md#a11-algebraic-groups) | Algebraic Groups | A9, A10, G7, F14 | 450 |
