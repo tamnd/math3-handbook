@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Kodaira and Spencer studied families of compact complex manifolds. Grauert reports two of their results: $h^i$ of the sheaf of vector fields along the fibres is upper semicontinuous, and its direct image is locally free if $h^i$ is constant. Grauert's paper of 1960 proves that direct images of coherent analytic sheaves under proper maps are coherent [@grauert1960]. Its last section has both results, with short or sketched proofs, for every coherent sheaf that is flat over a reduced base (Sätze 3 and 5), and the constancy of $\chi$ (Satz 6).
+Kodaira and Spencer studied families of compact complex manifolds. Grauert reports two of their results [@grauert1960, p. 234]. For the sheaf of vector fields along the fibres $h^i$ is upper semicontinuous, and its direct image in degree $i$ is locally free if $h^j$ is constant for all $j \leq i$. Grauert's paper of 1960 proves that direct images of coherent analytic sheaves under proper maps are coherent [@grauert1960]. Its last section proves semicontinuity, and local freeness if $h^i$ is constant in the one degree $i$, for every coherent sheaf that is flat over a reduced base (Sätze 3 and 5). The proofs are short or sketched. Satz 6 is the constancy of $\chi$.
 
 Grothendieck gives semicontinuity and the exchange property for proper morphisms of locally Noetherian schemes in EGA III [@grothendieck1963, Théorème 7.7.5]. For the step from constant dimension to exactness over a reduced base he names Grauert (Section 6.1).
 
@@ -16,7 +16,7 @@ Chapter 9 uses the constant Hilbert polynomial of a flat projective family. The 
 
 Lipman and Zariski asked if a complex variety with a locally free tangent sheaf must be smooth. A preprint of September 2026, not refereed, claims a counterexample: a singular normal affine surface with a free tangent sheaf of rank two [@openai2026lipman].
 
-Mathlib [@mathlib2026] has Zariski's main theorem for separated morphisms of finite type, in the form with the relative normalization, and also @cor:cohb-finite. In the version of November 2026 we did not find @thm:cohb-semicontinuity, @thm:cohb-base-change, @thm:cohb-formal-functions or the Stein factorization.
+Mathlib [@mathlib2026] has Zariski's main theorem for separated morphisms of finite type, in the form with the relative normalization, and also @cor:cohb-finite. We did not find @thm:cohb-semicontinuity or @thm:cohb-formal-functions in the version of November 2026.
 
 ## Other books
 

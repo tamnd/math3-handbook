@@ -21387,7 +21387,7 @@ symbols:
     volume: G14
   # G14 Cohomology of Schemes, Chapter 8
   - latex: 'K^\bullet'
-    meaning: 'a finite complex of finitely generated free modules over the ring of the base that computes the cohomology of all fibres of a flat family'
+    meaning: 'a finite complex of finitely generated projective modules over the ring of the base that computes the cohomology of all fibres of a flat family'
     concept: semicontinuity-theorem
     volume: G14
   - latex: '\varphi^{.}(.)'

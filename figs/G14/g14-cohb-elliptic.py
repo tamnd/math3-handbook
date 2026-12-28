@@ -20,14 +20,14 @@ O = (1.3, float(height(1.3)))
 P = [(x, float(e * height(x))) for x, e in ((0.1, 1), (-0.9, 1), (-0.9, -1), (0.4, -1))]
 assert all(abs(y * y - x**3 - A * x - B) < 1e-9 for x, y in [O, *P])
 
-ALT = ("Left: a smooth cubic curve E with the point O, a point P and three pale positions of P. Right: the curve E is "
+ALT = ("Left: a smooth cubic curve E with the point O, a point P and three hollow circles for other positions of P. Right: the curve E is "
        "drawn as a closed ring. Over all points of the ring except O the value is 0. Over O a dot stands at height 1.")
 
 
 @figure("g14-cohb-elliptic", size=(FULL, 2.6), alt=ALT)
 def elliptic(c):
     c.polyline(CURVE, color="ink", width=1.3)
-    c.label((1.75, -2.2), "E", pos="right", size="small")
+    c.label((1.95, -2.2), "E", pos="right", size="small")
     c.point(O, color="series2", r=3.0)
     c.label(O, "O", pos="right", size="small", color="series2")
     for k, p in enumerate(P):

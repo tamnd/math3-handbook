@@ -13,7 +13,7 @@ Two skew lines come together. At $t = 0$ they cross, and the limit has an embedd
 ::: example ex:cohb-skew (Functions on a pair of lines)
 The function $s = z/w$ is $0$ on $L$ and $t$ on $L_t$. It is regular on the whole of $X$: at a point with $w = 0$ either $x$ or $y$ is a unit. The equations $x(z - tw) = 0$ and $yz = 0$ show that $z = tw$ or $z = 0$ near this point, so $s = t$ or $s = 0$ there. On $X$ we have $s^2 = ts$.
 
-For $c \neq 0$ the fibre has $h^0(c) = 2$ with the basis $1, s$. On $X_0$ the multiples of $s$ form the functions at the embedded point. They are the kernel of $\mathcal{O}_{X_0} \to \mathcal{O}_{L \cup L_0}$, a space of dimension $1$, and $L \cup L_0$ is a plane conic with $h^0 = 1$ (@prop:cpsp-hypersurface). So $h^0(0) = 2$ with the basis $1, s$ again. By @thm:cohb-grauert $f_\ast\mathcal{O}_X$ is locally free of rank $2$ and commutes with the passage to fibres. So
+At every point $c \neq 0$ of the line, closed or not, the fibre has $h^0(c) = 2$ with the basis $1, s$. On $X_0$ the multiples of $s$ form the functions at the embedded point. They are the kernel of $\mathcal{O}_{X_0} \to \mathcal{O}_{L \cup L_0}$, a space of dimension $1$, and $L \cup L_0$ is a plane conic with $h^0 = 1$ (@prop:cpsp-hypersurface). So $h^0(0) = 2$ with the basis $1, s$ again. By @thm:cohb-grauert $f_\ast\mathcal{O}_X$ is locally free of rank $2$ and commutes with the passage to fibres. So
 $$ H^0(X, \mathcal{O}_X) = k[t] \oplus k[t]s = k[t, s]/(s(s - t)) . $$ {#eq:cohb-skew}
 Its spectrum is the union of the two lines $s = 0$ and $s = t$, which cross at the origin. Over $c \neq 0$ it has two points, and over $0$ one point. These are the connected components of the fibres.
 :::
@@ -65,7 +65,7 @@ where $g$ is finite, $f'$ is proper and $\mathcal{O}_{Y'} \to f'_\ast\mathcal{O}
 This is the **Stein factorization** of $f$ (@fig:cohb-stein).
 
 ::: figure fig:cohb-stein {fig=g14-cohb-stein width=0.9}
-The Stein factorization. The morphism $f'$ contracts each connected component of a fibre to one point. The finite morphism $g$ sends these points to $Y$.
+The Stein factorization. The morphism $f'$ contracts each connected component of a fibre to one point.
 :::
 
 ::: proof
@@ -79,8 +79,6 @@ Let $k$ be a field of characteristic $\neq 2$, and let $q : \mathbb{P}^1_k \to \
 :::
 
 ## Finite fibres
-
-The last consequence is about morphisms with finite fibres.
 
 ::: corollary cor:cohb-finite (Proper and quasi-finite means finite) {lean="none: Mathlib has it as AlgebraicGeometry.IsFinite.of_isProper_of_locallyQuasiFinite, and this library has not stated it yet"}
 Let $Y$ be a locally Noetherian scheme and $f : X \to Y$ a proper morphism with finite fibres. Then $f$ is finite.
@@ -106,7 +104,7 @@ Let $Y$ be a Noetherian scheme and $f : X \to Y$ a quasi-projective morphism wit
 *The open immersion.* The set $V' = Y' \setminus h(\overline{X} \setminus X)$ is open, because $h$ is closed. The last step shows that $h(x) \in V'$ for each $x \in X$. So $h^{-1}(V') = X$. The morphism $h : X \to V'$ is proper, its fibres are single points, and $\mathcal{O}_{V'} = h_\ast\mathcal{O}_X$. By the second part of the last proof it is an isomorphism. So $X \cong V'$ is open in $Y'$.
 :::
 
-The theorem holds for all separated morphisms of finite type with finite fibres (@thm:mph-zariski). The proof is the same if we take $\overline{X}$ from Nagata's theorem (@thm:vlc-nagata), which G13 states without proof. That is why we assume that $f$ is quasi-projective.
+The theorem holds for all separated morphisms of finite type with finite fibres (@thm:mph-zariski). The proof is the same if we take $\overline{X}$ from Nagata's theorem (@thm:vlc-nagata), which G13 states without proof.
 
 ::: check chk:cohb-connectedness
 

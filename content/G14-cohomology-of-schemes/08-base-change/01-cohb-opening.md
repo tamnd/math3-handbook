@@ -16,7 +16,7 @@ because the connecting map sends $1$ to the class of the extension. For $c \neq 
 The numbers $h^0(\mathcal{E}_c)$ and $h^1(\mathcal{E}_c)$ along the line of the parameters $c$. Both are $0$ for $c \neq 0$, and both jump to $1$ at $c = 0$. The difference stays $0$.
 :::
 
-We note three things. Both numbers jump up at the special point, not down. They jump at the same point by the same amount, so $\chi(\mathcal{E}_c) = h^0 - h^1$ does not change. And the section of $\mathcal{E}_0$ does not extend: no small change of $c$ carries it along.
+Both numbers jump up at the special point, not down. They jump at the same point by the same amount, so $\chi(\mathcal{E}_c) = h^0 - h^1$ does not change. And the section of $\mathcal{E}_0$ does not extend: no small change of $c$ carries it along.
 
 ## Points on a cubic
 
@@ -28,7 +28,7 @@ The two cases are in @fig:cohb-elliptic.
 Left: a smooth cubic with the fixed point $O$ and a moving point $P$. Right: the number $h^0(\mathcal{O}_E(P - O))$ as a function of $P \in E$. It is $1$ at one point of the curve and $0$ at all others.
 :::
 
-The parameter $P$ runs through the curve $E$ itself, and again the number jumps at one point. The Euler characteristic of $\mathcal{O}_E(P - O)$ is $0$ for each $P$. We see this from the sequences $0 \to \mathcal{O}_E(-O) \to \mathcal{O}_E \to \kappa(O) \to 0$ and $0 \to \mathcal{O}_E(-O) \to \mathcal{O}_E(P - O) \to \kappa(P) \to 0$. So $h^1$ jumps too, and in the same way.
+The Euler characteristic of $\mathcal{O}_E(P - O)$ is $0$ for each $P$. We see this from the sequences $0 \to \mathcal{O}_E(-O) \to \mathcal{O}_E \to \kappa(O) \to 0$ and $0 \to \mathcal{O}_E(-O) \to \mathcal{O}_E(P - O) \to \kappa(P) \to 0$. So $h^1$ jumps too, and in the same way.
 
 ## Questions
 
@@ -45,7 +45,7 @@ In both examples it is not onto for $i = 0$ and the special point. In the first 
 2. When is @eq:cohb-fibre-map an isomorphism? Section 8.4 gives a test at a single point $y$.
 3. What does the family know if the map is not an isomorphism, or if there is no flatness? Section 8.7 answers with infinitesimal neighbourhoods of the fibre, and Section 8.8 draws conclusions about connected fibres.
 
-Section 8.5 applies the first two answers to line bundles that vary with a parameter, and Section 8.6 studies the smallest families of all: those over the ring $k[\varepsilon]$ with $\varepsilon^2 = 0$. There cohomology groups are the answers to geometric questions, for example in how many directions a scheme can vary.
+Section 8.5 applies the first two answers to line bundles that vary with a parameter, and Section 8.6 studies the smallest families of all: those over the ring $k[\varepsilon]$ with $\varepsilon^2 = 0$.
 
 ::: check chk:cohb-opening
 

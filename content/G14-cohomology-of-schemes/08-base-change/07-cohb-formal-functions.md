@@ -4,7 +4,7 @@ title: Formal functions
 
 ## All thickenings at once
 
-The fibre over a point does not know the cohomology near the point. For the family of @ex:cohb-line-complex the fibre over $0$ has a section, and no neighbourhood has one. First-order information helps a little, and we can go on: we look at the fibre together with all its thickenings.
+The fibre over a point does not know the cohomology near the point. For the family of @ex:cohb-line-complex the fibre over $0$ has a section, and no neighbourhood has one. So we look at the fibre together with all its thickenings.
 
 Let $A$ be a Noetherian ring, $I$ an ideal, $f : X \to \operatorname{Spec} A$ a proper morphism and $\mathcal{F}$ a coherent sheaf on $X$. For $m \geq 1$ let
 $$ X_m = X \times_{\operatorname{Spec} A} \operatorname{Spec} A/I^m , \qquad \mathcal{F}_m = \mathcal{F}/I^m\mathcal{F} . $$ {#eq:cohb-thickenings}
@@ -13,7 +13,7 @@ $$ H^i(X, \mathcal{F})/I^mH^i(X, \mathcal{F}) \to H^i(X_m, \mathcal{F}_m) . $$ {
 By base change for $A \to A/I^m$ a single one of them need not be injective or onto. We prove that the errors disappear in the limit.
 
 ::: figure fig:cohb-formal {fig=g14-cohb-formal width=0.8}
-The fibre $X_1$ over a point, and the thickenings $X_2$ and $X_3$. All of them have the same points. The larger the number $m$ is, the more $X_m$ knows about the directions that leave the fibre.
+The fibre $X_1$ over a point, and the thickenings $X_2$ and $X_3$. The larger the number $m$ is, the more $X_m$ knows about the directions that leave the fibre.
 :::
 
 ::: example ex:cohb-formal-jump (Sections that disappear in the limit)
@@ -50,8 +50,8 @@ $$ \varprojlim_m\, H^i(X, \mathcal{F})/I^mH^i(X, \mathcal{F}) \xrightarrow{\ \si
 This is the **theorem on formal functions**. The plan of the proof has four steps.
 
 1. An exact sequence compares $H^i(X, \mathcal{F})$ and $H^i(X_m, \mathcal{F}_m)$. It has two error terms, a filtration $N_m$ and a kernel $Q_m$.
-2. The filtration $N_m$ gives the $I$-adic topology, because it is finitely generated over the Rees algebra.
-3. The maps $Q_{m+c} \to Q_m$ are $0$ for a fixed $c$, because the $Q_m$ are finitely generated over the Rees algebra too.
+2. The filtration $N_m$ gives the $I$-adic topology, by the finiteness over the Rees algebra.
+3. The maps $Q_{m+c} \to Q_m$ are $0$ for a fixed $c$, by the same finiteness.
 4. The limit of the exact sequences gives the theorem.
 
 ::: proof
@@ -77,16 +77,16 @@ $$ (R^if_\ast\mathcal{F})_y^\wedge \cong \varprojlim_m\, H^i(X_m, \mathcal{F}_m)
 The morphism $\operatorname{Spec} \mathcal{O}_{Y,y} \to Y$ is flat. By @thm:cech-flat-base-change the stalk $(R^if_\ast\mathcal{F})_y$ is $H^i$ of the pullback of $\mathcal{F}$ to $X \times_Y \operatorname{Spec} \mathcal{O}_{Y,y}$. We apply the theorem to this scheme with $A = \mathcal{O}_{Y,y}$ and $I = \mathfrak{m}_y$.
 :::
 
-No flatness of $\mathcal{F}$ is needed. The price is the completion. It costs little: a finitely generated module over a Noetherian local ring embeds in its completion (@cor:acmp-embeds). So $R^if_\ast\mathcal{F}$ is $0$ near $y$ as soon as the limit is $0$.
+No flatness of $\mathcal{F}$ is needed. The completion costs little: a finitely generated module over a Noetherian local ring embeds in its completion (@cor:acmp-embeds). So $R^if_\ast\mathcal{F}$ is $0$ near $y$ as soon as the limit is $0$.
 
 ::: example ex:cohb-blow-up (The blow-up of a point in the plane)
 Let $b : X \to \mathbb{A}^2_k$ be the blow-up of the origin, with the ideal $\mathfrak{m} = (x, y)$ and the exceptional curve $E \cong \mathbb{P}^1$. It is not flat. We compute $R^1b_\ast\mathcal{O}_X$ from the thickenings.
 
-The ideal $\mathfrak{m}\mathcal{O}_X$ is the line bundle $\mathcal{O}(1)$ of $X = \operatorname{Proj} \bigoplus_m \mathfrak{m}^m$ (@prop:prj-blow-up-pieces). So $\mathfrak{m}^m\mathcal{O}_X/\mathfrak{m}^{m+1}\mathcal{O}_X$ is $\mathcal{O}_E(m)$, and there are exact sequences
+The ideal $\mathfrak{m}\mathcal{O}_X$ is the line bundle $\mathcal{O}(1)$ of $X = \operatorname{Proj} \bigoplus_m \mathfrak{m}^m$ (@prop:prj-blow-up-pieces): on $D_+(ft)$ the ideal is free with the generator $f$, and $\mathcal{O}(1)$ is free with the generator $ft$. On an overlap $f/g = ft/gt$, so $f \mapsto ft$ glues to an isomorphism. So $\mathfrak{m}^m\mathcal{O}_X/\mathfrak{m}^{m+1}\mathcal{O}_X$ is $\mathcal{O}_E(m)$, and there are exact sequences
 $$ 0 \to \mathcal{O}_E(m) \to \mathcal{O}_{X_{m+1}} \to \mathcal{O}_{X_m} \to 0 \qquad (m \geq 1) $$ {#eq:cohb-blow-up}
 with $X_1 = E$. Since $H^1(\mathbb{P}^1, \mathcal{O}(m)) = 0$ for $m \geq 0$, all $H^1(X_m, \mathcal{O})$ are $0$. By @cor:cohb-formal-local the stalk of $R^1b_\ast\mathcal{O}_X$ at the origin is $0$. Outside the origin $b$ is an isomorphism, so $R^1b_\ast\mathcal{O}_X = 0$.
 
-The spaces of functions have the dimensions $h^0(X_m, \mathcal{O}) = 1 + 2 + \cdots + m$. This is the number of monomials of degree less than $m$ in $x, y$, so $H^0(X_m, \mathcal{O}) = k[x, y]/\mathfrak{m}^m$. The functions near $E$ are the functions near the origin.
+The natural map $k[x, y]/\mathfrak{m}^m \to H^0(X_m, \mathcal{O})$ is an isomorphism. For $m = 1$ both sides are $k$. For the step from $m$ to $m + 1$ we compare $0 \to \mathfrak{m}^m/\mathfrak{m}^{m+1} \to k[x, y]/\mathfrak{m}^{m+1} \to k[x, y]/\mathfrak{m}^m \to 0$ with the sections of @eq:cohb-blow-up, which are exact on the right too. On the left the map is the isomorphism of the forms of degree $m$ in $x, y$ with $H^0(\mathbb{P}^1, \mathcal{O}(m))$. So the middle map is an isomorphism (@thm:chcx-five). The functions near $E$ are the functions near the origin.
 :::
 
 ::: check chk:cohb-formal-functions

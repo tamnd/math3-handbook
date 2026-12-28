@@ -104,8 +104,8 @@ Let $X$ be a scheme over a field $k$ and $Z \subseteq X$ a closed subscheme with
 ::: proof
 *Affine case.* Let $X = \operatorname{Spec} B$ and let $Z$ have the ideal $I$. We look for ideals $I' \subseteq B[\varepsilon] = B \oplus \varepsilon B$ with image $I$ in $B$ such that $B[\varepsilon]/I'$ is flat over $k[\varepsilon]$. The only ideal of $k[\varepsilon]$ except $0$ and the whole ring is $(\varepsilon) \cong k$. So by @thm:exto-flat flatness means that $B/I = (B[\varepsilon]/I') \otimes k \to B[\varepsilon]/I'$, $b \mapsto \varepsilon b$, is injective. In other words, $\varepsilon b \in I'$ implies $b \in I$. The converse holds always: if $b \in I$, then some $b + \varepsilon c$ is in $I'$, and so is $\varepsilon b$.
 
-Let $I'$ be such an ideal. For $a \in I$ there is a $b \in B$ with $a + \varepsilon b \in I'$, and $b$ is unique modulo $I$. We put $\varphi(a) = b + I$. This is a $B$-linear map $I \to B/I$. It vanishes on $I^2$, because $\varphi(aa') = a\varphi(a') = 0$. So $\varphi \in \operatorname{Hom}(I/I^2, B/I)$. Conversely each such $\varphi$ gives
-$$ I' = \{ a + \varepsilon b : a \in I , \ b + I = \varphi(a) \} . $$ {#eq:cohb-graph-ideal}
+Let $I'$ be such an ideal. For $a \in I$ there is a $b \in B$ with $a + \varepsilon b \in I'$, and $b$ is unique modulo $I$. We put $u(a) = b + I$. This is a $B$-linear map $I \to B/I$. It vanishes on $I^2$, because $u(aa') = au(a') = 0$. So $u \in \operatorname{Hom}(I/I^2, B/I)$. Conversely each such $u$ gives
+$$ I' = \{ a + \varepsilon b : a \in I , \ b + I = u(a) \} . $$ {#eq:cohb-graph-ideal}
 This is an ideal, since $(c + \varepsilon d)(a + \varepsilon b) = ca + \varepsilon(cb + da)$ with $da \in I$. It has the two properties, and both constructions are inverse to each other.
 
 *General case.* The constructions commute with the restriction to smaller affine open sets. So they glue, and global families correspond to global sections of $\mathcal{N}_{Z/X}$.
@@ -124,7 +124,11 @@ over every field. This agrees with a count. All twisted cubics are images of one
 :::
 
 ::: example ex:cohb-line-on-cubic (A line on a cubic surface)
-Let $X \subset \mathbb{P}^3_k$ be a smooth cubic surface that contains a line $L$. Then $\omega_X = \mathcal{O}_X(-1)$ by @cor:smo-hypersurface. The line is defined locally by one equation, since the local rings of $X$ are regular, so $\mathcal{N}_{L/X}$ is a line bundle. By @thm:smo-adjunction $\mathcal{O}_L(-2) = \omega_L \cong \mathcal{O}_L(-1) \otimes \mathcal{N}_{L/X}$. So $\mathcal{N}_{L/X} \cong \mathcal{O}_L(-1)$, and $h^0(\mathcal{N}_{L/X}) = 0$. A line on a smooth cubic surface does not move, not even to first order. This fits the fact that such a surface has only finitely many lines.
+Let $X \subset \mathbb{P}^3_k$ be a smooth cubic surface that contains a line $L$. Then $\omega_X = \mathcal{O}_X(-1)$ by @cor:smo-hypersurface.
+
+The line is defined locally by one equation in $X$. To see this let $l_1 = l_2 = 0$ be the equations of $L$ and $F = l_1g_1 + l_2g_2$ that of $X$. We use the same letters for the local equations near a closed point $x \in L$. Let $\mathfrak{m}$ be the maximal ideal of $\mathcal{O}_{\mathbb{P}^3,x}$. The ring $\mathcal{O}_{X,x}$ is regular of dimension $2$ (@thm:smo-regular), so $F \notin \mathfrak{m}^2$. Since $l_1, l_2 \in \mathfrak{m}$, one $g_i$ is a unit at $x$, say $g_1$. Then $l_1 = -g_1^{-1}g_2l_2$ on $X$ near $x$, and $l_2$ generates the ideal of $L$. It is not $0$ in $\mathcal{O}_{X,x}$, because $\dim L < \dim X$. So it is not a zero divisor (@thm:rlr-domain).
+
+Hence $\mathcal{N}_{L/X}$ is a line bundle. By @thm:smo-adjunction $\mathcal{O}_L(-2) = \omega_L \cong \mathcal{O}_L(-1) \otimes \mathcal{N}_{L/X}$. So $\mathcal{N}_{L/X} \cong \mathcal{O}_L(-1)$, and $h^0(\mathcal{N}_{L/X}) = 0$. The line does not move, not even to first order.
 :::
 
 ::: check chk:cohb-deformations

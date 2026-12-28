@@ -100,7 +100,7 @@ For $m \geq 0$ the function $h^0$ is upper semicontinuous. For $m < 0$ it is $0$
 :::
 
 ::: answer exr:cohb-plane-family
-*Flatness.* Let $x$ be a point of $X$ over $y \in \operatorname{Spec} A$, let $P$ be the local ring of $\mathbb{P}^2_A$ at $x$, and let $g \in P$ be the local equation of $X$. The ring $P$ is flat over $A_y$. The coefficients of $F$ generate $A$, so not all of them are $0$ in $\kappa(y)$. Hence $g$ is not $0$ in the local ring $P/\mathfrak{m}_yP$ of $\mathbb{P}^2_{\kappa(y)}$, which is a domain. By @lem:flm-slicing the multiplication by $g$ is injective on $P$, and $P/gP$ is flat over $A_y$.
+*Flatness.* Let $p$ be a point of $X$ over the prime ideal $\mathfrak{q}$ of $A$, let $P$ be the local ring of $\mathbb{P}^2_A$ at $p$, and let $g \in P$ be the local equation of $X$. The ring $P$ is flat over $A_{\mathfrak{q}}$. The coefficients of $F$ generate $A$, so not all of them are $0$ in $\kappa(\mathfrak{q})$. Hence $g$ is not $0$ in the local ring $P/\mathfrak{q}P$ of $\mathbb{P}^2_{\kappa(\mathfrak{q})}$, which is a domain. By @lem:flm-slicing the multiplication by $g$ is injective on $P$, and $P/gP$ is flat over $A_{\mathfrak{q}}$.
 
 *Cohomology.* So there is an exact sequence $0 \to \mathcal{O}(-d) \xrightarrow{F} \mathcal{O} \to \mathcal{O}_X \to 0$ on $\mathbb{P}^2_A$. Since $\mathcal{O}_X$ is flat over $A$, it stays exact after each base change $A \to B$. On $\mathbb{P}^2_B$ we have $H^1(\mathcal{O}) = H^2(\mathcal{O}) = 0$. So the connecting map is an isomorphism
 $$ H^1(X_B, \mathcal{O}_{X_B}) \to H^2(\mathbb{P}^2_B, \mathcal{O}(-d)) . $$
@@ -143,7 +143,7 @@ From $0 \to \mathcal{O}_P(m - 4) \to \mathcal{O}_P(m) \to \mathcal{O}_X(m) \to 0
 
 *The image.* The kernel of $H^0(\mathcal{N}_{X/P}) \to H^1(X, \mathcal{T}_X)$ is the image of $H^0(\mathcal{T}_P|_X)$, of dimension $15 - h^0(\mathcal{T}_X)$. So the image has the dimension $34 - 15 + h^0(\mathcal{T}_X) = 19 + h^0(\mathcal{T}_X)$. The cokernel lies in $H^1(\mathcal{T}_P|_X)$, so its dimension is at most $1$.
 
-*The meaning.* A section of $\mathcal{N}_{X/P}$ is a family over $k[\varepsilon]$ of surfaces in $P$, by @prop:cohb-hilbert-tangent. The map forgets the embedding and keeps the family as a deformation of $X$. The kernel comes from vector fields on $P$, which move $X$ without a change of its isomorphism class. The cokernel measures the first-order deformations of $X$ that do not come from surfaces in $P$, and they form at most one more direction. In fact $h^0(\mathcal{T}_X) = 0$ for these surfaces. This is a deeper theorem, and we do not use it.
+*The meaning.* A section of $\mathcal{N}_{X/P}$ is a family over $k[\varepsilon]$ of surfaces in $P$, by @prop:cohb-hilbert-tangent. The map forgets the embedding and keeps the family as a deformation of $X$. The kernel comes from vector fields on $P$, which move $X$ without a change of its isomorphism class: the map $H^0(\mathcal{T}_P) \to H^0(\mathcal{T}_P|_X)$ is injective, since $H^0(\mathcal{T}_P(-4)) = 0$, and both sides have dimension $15$. The cokernel measures the first-order deformations of $X$ that do not come from surfaces in $P$, and they form at most one more direction.
 :::
 
 ::: answer exr:cohb-torsion
@@ -219,16 +219,16 @@ If $f$ is finite, then its image is also closed. It is not empty, and $Y$ is irr
 Let $S = k[w, x, y, z]$. In degree $m \geq 1$ the space $(S/I)_m$ has the basis $w^{m-j}x^j$ for $0 \leq j \leq m$, $w^{m-j}y^j$ for $1 \leq j \leq m$, and $w^{m-1}z$. Four linear relations generate all relations between the generators $xy, xz, yz, z^2$:
 $$ z \cdot xy = y \cdot xz , \quad x \cdot yz = y \cdot xz , \quad z \cdot xz = x \cdot z^2 , \quad z \cdot yz = y \cdot z^2 . $$
 
-1. The map $\varphi$ must respect the relations modulo $I$. The values of the left and the right sides are $-wz^2$ and $-wxy$, then $0$ and $-wxy$, then $-wxz$ and $-wxz$, and $0$ and $-wyz$. All of them are $0$ in $S/I$. So $\varphi$ is a homomorphism $I \to S/I$ of degree $0$, and it gives a section of the normal sheaf.
+1. Let $u$ be the map with these values. It must respect the relations modulo $I$. The values of the left and the right sides are $-wz^2$ and $-wxy$, then $0$ and $-wxy$, then $-wxz$ and $-wxz$, and $0$ and $-wyz$. All of them are $0$ in $S/I$. So $u$ is a homomorphism $I \to S/I$ of degree $0$, and it gives a section of the normal sheaf.
 2. We work in the chart $w = 1$. Suppose that there is a flat family over $R = k[t]/(t^3)$ with the ideal $J \subset R[x, y, z]$ that restricts to the given one. Then $J$ contains elements
 $$ F_1 = xy - tz + t^2a , \quad F_2 = xz - tx + t^2b , \quad F_3 = yz + t^2c $$
-with $a, b, c \in k[x, y, z]$. In fact by @prop:cohb-hilbert-tangent the family over $k[t]/(t^2)$ has the ideal of all $u + tv$ with $u \in I$ and $v \equiv \varphi(u)$ modulo $I$, and we can lift its elements. Now
+with $a, b, c \in k[x, y, z]$. In fact by @prop:cohb-hilbert-tangent the family over $k[t]/(t^2)$ has the ideal of all $f + tv$ with $f \in I$ and $v \equiv u(f)$ modulo $I$, and we can lift its elements. Now
 $$ xF_3 - yF_2 - tF_1 = t^2(xc - yb + z) $$
 in $R[x, y, z]$, since $t^3 = 0$. This is an element of $J$. By flatness $t^2v \in J$ implies $v \in I$. So $xc - yb + z = 0$ in $k[x, y, z]/I$. This ring has the basis $1, x, x^2, \dots, y, y^2, \dots, z$. The products $xc$ and $yb$ have no term with $z$, because $x$ and $y$ kill $z$. This is a contradiction.
 
 3. The family of the skew lines in Section 8.8 has the ideal $(xy, xz - twx, yz, z^2 - twz)$. It gives the section with $xz \mapsto -wx$, $z^2 \mapsto -wz$ and $0$ for the other generators. The second family has the generators
 $$ xy - twz + t^3w^2 , \quad xz , \quad yz , \quad z^2 - t^2wz . $$
-It gives $xy \mapsto -wz$ and $0$ for the others. The sum of the two sections is $\varphi$. For $t \neq 0$ the second scheme consists of the conic $z = 0$, $xy = -t^3w^2$ and the point $(1 : 0 : 0 : t^2)$: the last three equations say that $z = 0$, or that $x = y = 0$ and $z = t^2w$, and the first one holds at this point.
+It gives $xy \mapsto -wz$ and $0$ for the others. The sum of the two sections is $u$. For $t \neq 0$ the second scheme consists of the conic $z = 0$, $xy = -t^3w^2$ and the point $(1 : 0 : 0 : t^2)$: the last three equations say that $z = 0$, or that $x = y = 0$ and $z = t^2w$, and the first one holds at this point.
 
    The second family is flat. As in @ex:flm-lines we use the generators as rules, now $xy \mapsto twz - t^3w^2$, $xz \mapsto 0$, $yz \mapsto 0$, $z^2 \mapsto t^2wz$. The only products with two different reductions are $xyz$, $xz^2$ and $yz^2$. For $xyz$ the first rule gives $twz^2 - t^3w^2z$, and this is $t \cdot t^2w^2z - t^3w^2z = 0$. The other rules give $0$. For $xz^2$ and $yz^2$ all rules give $0$. So the monomials above are a basis of the quotient over $k[t]$ in each degree $m \geq 1$.
 4. By the relations a section of $\mathcal{N}_{Z/\mathbb{P}^3}$ is given by the images $a, b, c, d \in H^0(Z, \mathcal{O}_Z(2))$ of $xy, xz, yz, z^2$, with

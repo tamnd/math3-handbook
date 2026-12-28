@@ -90,7 +90,7 @@ Let $Y$ be a locally Noetherian scheme and $f : X \to Y$ a proper flat morphism 
 ::: exercise exr:cohb-obstructed {level=4}
 Let $Z \subset \mathbb{P}^3_k$ be the subscheme with the ideal $I = (xy, xz, yz, z^2)$ in $k[w, x, y, z]$. It is the limit of the pairs of skew lines in Section 8.8.
 
-1. Show that $xy \mapsto -wz$, $xz \mapsto -wx$, $yz \mapsto 0$, $z^2 \mapsto -wz$ defines a global section of $\mathcal{N}_{Z/\mathbb{P}^3}$.
+1. Show that $u(xy) = -wz$, $u(xz) = -wx$, $u(yz) = 0$, $u(z^2) = -wz$ defines a global section $u$ of $\mathcal{N}_{Z/\mathbb{P}^3}$.
 2. Show that the corresponding family over $k[t]/(t^2)$ is not the restriction of a flat family of closed subschemes over $k[t]/(t^3)$.
 3. Show that this section is the sum of two sections that come from flat families over $\mathbb{A}^1_k$. The general member of one is a pair of skew lines, and that of the other one is a conic and a point outside of its plane.
 4. Compute $h^0(\mathcal{N}_{Z/\mathbb{P}^3})$, and compare it with the number of parameters of both kinds of schemes.
