@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-hjb-put.py in Vietnamese.
+alt:
+  p6-hjb-put: "Hai đường theo giá từ 0 đến 200. Một đường nét mảnh hạ từ 100 tại giá 0 xuống 0 tại giá 100 rồi chạy dọc theo 0. Một đường cong nét đậm nằm trên đường mảnh cho đến giá 71.43, được đánh dấu bằng một đường thẳng đứng nét đứt, rồi rời đường mảnh một cách trơn với cùng độ dốc và giảm chậm, luôn ở phía trên 0; độ cao của nó khoảng 12.3 tại giá 100 và khoảng 2.2 tại giá 200."

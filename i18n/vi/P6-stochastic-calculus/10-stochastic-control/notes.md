@@ -1,0 +1,23 @@
+---
+title: Ghi chú
+source: content/P6-stochastic-calculus/10-stochastic-control/notes.md
+source_hash: "58280131"
+translator: agent
+reviewed_by: ""
+---
+
+## Lịch sử
+
+Cuốn sách năm 1957 của Bellman phát biểu nguyên lý tối ưu: các quyết định còn lại của một chính sách tối ưu là tối ưu đối với trạng thái mà quyết định đầu tiên đưa tới [@bellman1957]. Từ nguyên lý này ông suy ra các phương trình hàm cho hàm giá trị, dạng rời rạc của @thm:hjb-dpp. Năm 1960, Kalman giải bài toán của một hệ tuyến tính có chi phí bậc hai [@kalman1960b]. Một phương trình Riccati ma trận cho điều khiển tối ưu dưới dạng một phản hồi tuyến tính của trạng thái, như trong @thm:hjb-lqr. Năm 1965, McKean viết một phụ lục cho bài báo của Samuelson về giá của một chứng quyền, tức là quyền mua một cổ phiếu [@mckean1965]. Ông đưa giá của chứng quyền kiểu Mỹ về một bài toán biên tự do cho phương trình truyền nhiệt, và giải trường hợp vĩnh viễn ở dạng đóng, như @prop:hjb-perpetual-put làm với quyền chọn bán. Năm 1969, Merton dùng quy hoạch động với thời gian liên tục để chọn mức tiêu dùng và các tỉ lệ tài sản trong một trái phiếu và trong các cổ phiếu [@merton1969]. Khi hệ số ngại rủi ro tương đối là hằng số, các tỉ lệ của ông là hằng số, như trong @thm:hjb-merton.
+
+Các hàm giá trị thường không trơn, nên phương trình Hamilton-Jacobi-Bellman cần được hiểu theo một nghĩa yếu. Năm 1983, Crandall và Lions định nghĩa nghiệm nhớt của các phương trình cấp một và chứng minh tính duy nhất của chúng [@crandalllions1983]. Lý thuyết cho các phương trình cấp hai, cùng với nguyên lý so sánh, được tổng quan trong bài hướng dẫn năm 1992 của Crandall, Ishii và Lions [@crandallishiilions1992]. Huang, Malhamé và Caines năm 2006 [@huangmalhamecaines2006] cùng Lasry và Lions năm 2007 [@lasrylions2007] đưa ra các trò chơi trường trung bình, độc lập với nhau. Năm 2019, Cardaliaguet, Delarue, Lasry và Lions giải phương trình chủ dưới một điều kiện đơn điệu [@cardaliaguetdelaruelasrylions2019]. Nhờ nó, họ chứng minh rằng các cân bằng của các trò chơi có $N$ người chơi hội tụ tới trò chơi trường trung bình.
+
+## Đi tiếp từ đây
+
+Chương 11 định giá các quyền chọn kiểu Mỹ. Với một thời hạn hữu hạn, giá trị của một quyền chọn bán kiểu Mỹ là nghiệm của một bất đẳng thức biến phân giống @eq:hjb-variational nhưng có thêm thời gian, và miền dừng của nó được giới hạn bởi một đường cong chứ không phải bởi một mức duy nhất. Quyển dự kiến D12 Thuật toán, trong chương về quy hoạch động, giải các bài toán với thời gian rời rạc và trên các tập hữu hạn bằng cùng nguyên lý như trong Mục 10.3. Quyển dự kiến C24 Lý thuyết điều khiển trình bày tính điều khiển được, tính ổn định, bộ điều chỉnh cùng với bộ lọc Kalman, và nguyên lý cực đại Pontryagin. Nguyên lý đó cho các điều kiện cần của một điều khiển tối ưu bằng một phương trình liên hợp thay cho một hàm giá trị. Quyển dự kiến N35 Trò chơi trường trung bình nghiên cứu các trò chơi có nhiều người chơi nhỏ. Mỗi người chơi giải một bài toán điều khiển của chương này, và phân phối của mọi người chơi phải là phân phối mà các điều khiển tối ưu của họ tạo ra. Mục 10.9 nối chương này với phương trình Hamilton-Jacobi của N9 Chương 9.
+
+## Sách khác
+
+Fleming và Soner [@flemingsoner2006, Chapters III and IV] chứng minh định lý kiểm chứng và nguyên lý quy hoạch động cho các quá trình khuếch tán có điều khiển, và Chương V của họ chứng minh nguyên lý so sánh và kết quả rằng hàm giá trị là một nghiệm nhớt. Pham [@pham2009] trình bày cách tiếp cận cổ điển với các ví dụ từ tài chính trong Chương 3. Chương 4 của ông trình bày nghiệm nhớt, và Chương 5 của ông trình bày dừng tối ưu. Øksendal [@oksendal2003, Chapters 10 and 11] trình bày dừng tối ưu và điều khiển ngẫu nhiên ở mức của chương này. Karatzas và Shreve [@karatzasshreve1991, Section 5.8] giải bài toán Merton có tiêu dùng như một ứng dụng của giải tích ngẫu nhiên.
+
+Mathlib có thời điểm dừng, `MeasureTheory.IsStoppingTime`, và thời điểm chạm của các quá trình thích nghi, `MeasureTheory.hittingBtwn` và `MeasureTheory.hittingAfter`. Nó không có tích phân ngẫu nhiên, không có quá trình khuếch tán có điều khiển và không có nghiệm nhớt tại commit được dùng cho quyển này [@mathlib2026]. Tính duy nhất cho phương trình Riccati là một trường hợp của `ODE_solution_unique`. Bên ngoài Mathlib, Degenne, Ledvinka, Marion và Pfaffelhuber dựng chuyển động Brown trong Lean [@degenneledvinkamarionpfaffelhuber2025], và Coelho dựng tích phân Itô theo chuyển động Brown dựa trên công trình của họ [@coelho2026]. Vào ngày 2026-12-24, cả hai là bản thảo chưa qua phản biện. @exr:hjb-lean chứng minh trong Lean một bước của một bộ điều chỉnh với thời gian rời rạc: chi phí nhỏ nhất của $a u^2 + b (x + u)^2$ là $a b x^2 / (a + b)$.
