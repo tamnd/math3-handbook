@@ -7261,3 +7261,74 @@
     vi: giả thuyết trò chơi duy nhất
   home: D14/12-hardness-of-approximation/09-inap-unique-games
   prerequisites: [label-cover-problem]
+# D9 Chapter 1 The Fourier expansion on the cube
+- id: boolean-cube
+  term:
+    en: Boolean cube
+    vi: hình lập phương Boole
+  forms:
+    en: [Boolean cubes]
+  home: D9/01-fourier-expansion/02-wcub-cube
+  prerequisites: [finite-probability-space, hypercube-graph]
+- id: character-of-cube
+  term:
+    en: character of the cube
+    vi: đặc trưng của hình lập phương Boole
+  forms:
+    en: [character, characters, characters of the cube]
+  home: D9/01-fourier-expansion/03-wcub-expansion
+  prerequisites: [boolean-cube]
+- id: fourier-expansion-cube
+  term:
+    en: Fourier expansion on the cube
+    vi: khai triển Fourier trên hình lập phương Boole
+  forms:
+    en: [Fourier expansion, Fourier expansions]
+  home: D9/01-fourier-expansion/03-wcub-expansion
+  prerequisites: [character-of-cube, orthonormal-basis]
+- id: fourier-weight
+  term:
+    en: Fourier weight
+    vi: trọng lượng Fourier
+  forms:
+    en: [Fourier weights]
+  home: D9/01-fourier-expansion/04-wcub-parseval
+  prerequisites: [fourier-expansion-cube]
+- id: convolution-on-cube
+  term:
+    en: convolution on the cube
+    vi: tích chập trên hình lập phương Boole
+  forms:
+    en: [convolution]
+  home: D9/01-fourier-expansion/05-wcub-restrictions
+  prerequisites: [fourier-expansion-cube]
+- id: random-restriction
+  term:
+    en: random restriction
+    vi: hạn chế ngẫu nhiên
+  forms:
+    en: [random restrictions]
+  home: D9/01-fourier-expansion/05-wcub-restrictions
+  prerequisites: [fourier-expansion-cube]
+- id: dictator-function
+  term:
+    en: dictator function
+    vi: hàm độc tài
+  forms:
+    en: [dictator, dictators, dictator functions]
+  home: D9/01-fourier-expansion/06-wcub-catalogue
+  prerequisites: [boolean-cube]
+- id: bent-function
+  term:
+    en: bent function
+    vi: hàm bent
+  forms:
+    en: [bent, bent functions]
+  home: D9/01-fourier-expansion/06-wcub-catalogue
+  prerequisites: [fourier-expansion-cube]
+- id: uncertainty-principle-cube
+  term:
+    en: uncertainty principle on the cube
+    vi: nguyên lý bất định trên hình lập phương Boole
+  home: D9/01-fourier-expansion/07-wcub-transform
+  prerequisites: [fourier-expansion-cube]

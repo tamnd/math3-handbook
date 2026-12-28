@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-wcub-butterfly.py in Vietnamese.
+alt:
+  d9-wcub-butterfly: "Bốn cột, mỗi cột tám số, được nối bằng các đường thẳng. Giữa hai cột, mỗi số có một đường đi ngang thẳng sang và một đường bắt chéo sang số cùng cặp, cách nó 1, rồi 2, rồi 4 vị trí. Cột đầu chứa 1, 1, 1, -1, 1, -1, -1, -1 và cột cuối chứa 0, 4, 4, 0, 4, 0, 0, -4."

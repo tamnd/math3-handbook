@@ -3067,6 +3067,8 @@ symbols:
     meaning: the indicator function of a subset, with the value 1 on the subset and 0 off it
     volume: D1
     local:
+      - scope: D9
+        meaning: 'the character of the cube, the product of the coordinates x_i for i in S, as \chi_S'
       - scope: A8
         meaning: the character of a representation V, as \chi_V; also a numbered character, as \chi_1
       - scope: N8/09-finite-abelian-groups
@@ -6071,6 +6073,8 @@ symbols:
     concept: mobius-function
     volume: T1
     local:
+      - scope: D9
+        meaning: 'the measure \lvert A \rvert / 2^n of a set A of points of the cube, as \mu(A)'
       - scope: D3
         meaning: the multiplicity of a multigraph G, the largest number of edges that join two vertices
       - scope: D2
@@ -8651,6 +8655,8 @@ symbols:
     concept: evaluation-map
     volume: G1
     local:
+      - scope: D9
+        meaning: 'the Fourier coefficient \mathbb{E}[f \chi_S] of a function f on the cube, as \hat{f}(S)'
       - scope: A8
         meaning: the Fourier coefficient of a function f on G at a representation rho, the sum of f(g) rho(g), as \hat{f}(\rho)
       - scope: N8
@@ -21778,3 +21784,38 @@ symbols:
   - latex: '\int_X'
     meaning: 'the degree of the part of dimension 0 of a cycle class on a proper scheme X over a field'
     volume: G14
+  # D9 Boolean Functions, Chapter 1
+  - latex: '\{-1, 1\}^n'
+    meaning: 'the Boolean cube of dimension n with the uniform probability'
+    concept: boolean-cube
+    volume: D9
+  - latex: 'x^{\oplus i}'
+    meaning: 'the point x with the sign of the coordinate x_i changed'
+    concept: boolean-cube
+    volume: D9
+  - latex: 'x^{i \to b}'
+    meaning: 'the point x with the coordinate x_i replaced by b'
+    concept: boolean-cube
+    volume: D9
+  - latex: 'W^k[f]'
+    meaning: 'the Fourier weight of f at level k, the sum of \hat{f}(S)^2 over \lvert S \rvert = k; W^{\le k}[f] is the sum of the weights at the levels at most k'
+    concept: fourier-weight
+    volume: D9
+  - latex: 'f^{=k}'
+    meaning: 'the part of degree exactly k of the expansion of f; f^{\le k} is the part of degree at most k'
+    concept: fourier-weight
+    volume: D9
+  - latex: '\mathbb{E}_I f'
+    meaning: 'the mean of f over the coordinates in I, a function of the other coordinates'
+    volume: D9
+  - latex: 'f_z'
+    meaning: 'the restriction of f with the coordinates outside J fixed to z'
+    concept: random-restriction
+    volume: D9
+  - latex: '\mathrm{Maj}_n'
+    meaning: 'the majority of n signs, for n odd'
+    volume: D9
+  - latex: '\mathrm{IP}_{2k}'
+    meaning: 'the inner product modulo 2 on 2k bits, in signs'
+    concept: bent-function
+    volume: D9
