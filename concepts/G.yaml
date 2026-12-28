@@ -13714,3 +13714,646 @@
     vi: chỉ số chính quy Castelnuovo-Mumford
   home: G14/04-finiteness-and-vanishing/07-sfin-regularity
   prerequisites: [serre-vanishing-theorem, koszul-complex]
+
+- id: sheaf-ext
+  term:
+    en: Ext sheaf
+    vi: bó Ext
+  forms:
+    en: [Ext sheaves]
+    vi: [các bó Ext]
+  home: G14/05-serre-duality/02-sdua-ext
+  prerequisites: [ext-functor, sheaf-hom, injective-resolution]
+
+- id: local-to-global-ext-spectral-sequence
+  term:
+    en: local-to-global spectral sequence for Ext
+    vi: dãy phổ từ địa phương đến toàn cục cho Ext
+  home: G14/05-serre-duality/02-sdua-ext
+  prerequisites: [sheaf-ext, sheaf-cohomology]
+
+- id: dualizing-sheaf
+  term:
+    en: dualizing sheaf
+    vi: bó đối ngẫu hóa
+  forms:
+    en: [dualizing sheaves]
+    vi: [các bó đối ngẫu hóa]
+  home: G14/05-serre-duality/04-sdua-dualizing
+  prerequisites: [sheaf-ext, trace-map-cohomology, canonical-sheaf]
+
+- id: cohen-macaulay-scheme
+  term:
+    en: Cohen-Macaulay scheme
+    vi: lược đồ Cohen-Macaulay
+  forms:
+    en: [Cohen-Macaulay schemes]
+    vi: [các lược đồ Cohen-Macaulay]
+  home: G14/05-serre-duality/05-sdua-cohen-macaulay
+  prerequisites: [regular-local-ring, system-of-parameters]
+
+- id: serre-duality-scheme
+  term:
+    en: Serre duality for projective schemes
+    vi: đối ngẫu Serre cho lược đồ xạ ảnh
+  home: G14/05-serre-duality/06-sdua-duality
+  prerequisites: [dualizing-sheaf, cohen-macaulay-scheme]
+
+- id: enriques-severi-lemma
+  term:
+    en: lemma of Enriques, Severi and Zariski
+    vi: bổ đề Enriques-Severi-Zariski
+  home: G14/05-serre-duality/06-sdua-duality
+  prerequisites: [serre-duality-scheme]
+
+- id: local-complete-intersection
+  term:
+    en: local complete intersection
+    vi: giao đầy đủ địa phương
+  forms:
+    en: [local complete intersections]
+    vi: [các giao đầy đủ địa phương]
+  home: G14/05-serre-duality/07-sdua-computed
+  prerequisites: [koszul-complex, sheaf-of-ideals]
+
+- id: trace-of-differentials
+  term:
+    en: trace of differentials
+    vi: vết của vi phân
+  home: G14/05-serre-duality/08-sdua-residues
+  prerequisites: [field-trace, dualizing-sheaf]
+
+- id: grothendieck-duality
+  term:
+    en: Grothendieck duality
+    vi: đối ngẫu Grothendieck
+  home: G14/05-serre-duality/09-sdua-grothendieck
+  prerequisites: [serre-duality-scheme]
+
+- id: degree-of-invertible-sheaf
+  term:
+    en: degree of an invertible sheaf on a curve
+    vi: bậc của bó khả nghịch trên đường cong
+  forms:
+    en: [degree of an invertible sheaf, degrees of invertible sheaves on a curve]
+    vi: [bậc của bó khả nghịch]
+  home: G14/06-riemann-roch-curves/02-rrcv-degree
+  prerequisites: [euler-characteristic-of-sheaf, invertible-sheaf]
+
+- id: degree-of-vector-bundle
+  term:
+    en: degree of a vector bundle
+    vi: bậc của phân thớ vectơ
+  forms:
+    en: [degrees of vector bundles]
+  home: G14/06-riemann-roch-curves/02-rrcv-degree
+  prerequisites: [degree-of-invertible-sheaf]
+
+- id: riemann-roch-theorem-sheaves
+  term:
+    en: Riemann-Roch theorem for sheaves on a curve
+    vi: định lý Riemann-Roch cho bó trên đường cong
+  forms:
+    en: [Riemann-Roch theorem for sheaves]
+    vi: [định lý Riemann-Roch cho bó]
+  home: G14/06-riemann-roch-curves/03-rrcv-riemann-roch
+  prerequisites: [degree-of-vector-bundle, dualizing-sheaf]
+
+- id: nodal-curve
+  term:
+    en: nodal curve
+    vi: đường cong có điểm nút
+  forms:
+    en: [nodal curves]
+  home: G14/06-riemann-roch-curves/05-rrcv-singular
+  prerequisites: [normalization-of-scheme, dualizing-sheaf]
+
+- id: different-divisor
+  term:
+    en: ramification divisor of a separable map
+    vi: ước phân nhánh của ánh xạ tách được
+  home: G14/06-riemann-roch-curves/06-rrcv-hurwitz
+  prerequisites: [degree-of-invertible-sheaf, canonical-sheaf]
+
+- id: wild-ramification
+  term:
+    en: wild ramification
+    vi: phân nhánh hoang dã
+  home: G14/06-riemann-roch-curves/06-rrcv-hurwitz
+  prerequisites: [different-divisor]
+
+- id: artin-schreier-curve
+  term:
+    en: Artin-Schreier curve
+    vi: đường cong Artin-Schreier
+  forms:
+    en: [Artin-Schreier curves]
+  home: G14/06-riemann-roch-curves/06-rrcv-hurwitz
+  prerequisites: [wild-ramification]
+
+- id: special-divisor
+  term:
+    en: special divisor
+    vi: ước đặc biệt
+  forms:
+    en: [special divisors]
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [riemann-roch-theorem-sheaves]
+
+- id: hyperelliptic-curve
+  term:
+    en: hyperelliptic curve over a field
+    vi: đường cong siêu eliptic trên một trường
+  forms:
+    en: [hyperelliptic curves over a field]
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [degree-of-invertible-sheaf]
+
+- id: clifford-theorem-curves
+  term:
+    en: Clifford's theorem for curves over a field
+    vi: định lý Clifford cho đường cong trên một trường
+  forms:
+    en: [Clifford's theorem for curves]
+    vi: [định lý Clifford cho đường cong]
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [special-divisor, hyperelliptic-curve]
+
+- id: canonical-curve
+  term:
+    en: canonical curve in projective space
+    vi: đường cong chính tắc trong không gian xạ ảnh
+  forms:
+    en: [canonical curves in projective space]
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [hyperelliptic-curve, canonical-sheaf]
+
+- id: petri-theorem
+  term:
+    en: Petri's theorem
+    vi: định lý Petri
+  home: G14/06-riemann-roch-curves/07-rrcv-canonical
+  prerequisites: [canonical-curve]
+
+- id: intersection-number-surface
+  term:
+    en: intersection number on a surface
+    vi: số giao trên mặt
+  forms:
+    en: [intersection numbers on a surface]
+  home: G14/07-riemann-roch-surfaces/02-rrsf-intersection
+  prerequisites: [euler-characteristic-of-sheaf, invertible-sheaf]
+
+- id: self-intersection-number
+  term:
+    en: self-intersection number on a surface
+    vi: số tự giao của một ước trên mặt
+  forms:
+    en: [self-intersection numbers on a surface]
+  home: G14/07-riemann-roch-surfaces/02-rrsf-intersection
+  prerequisites: [intersection-number-surface]
+
+- id: riemann-roch-theorem-surfaces
+  term:
+    en: Riemann-Roch theorem for surfaces
+    vi: định lý Riemann-Roch cho mặt
+  home: G14/07-riemann-roch-surfaces/03-rrsf-riemann-roch
+  prerequisites: [intersection-number-surface, canonical-sheaf]
+
+- id: irregularity-of-surface
+  term:
+    en: irregularity
+    vi: độ bất thường
+  home: G14/07-riemann-roch-surfaces/03-rrsf-riemann-roch
+  prerequisites: [euler-characteristic-of-sheaf]
+
+- id: geometric-genus-surface
+  term:
+    en: geometric genus of a surface
+    vi: giống hình học của mặt
+  home: G14/07-riemann-roch-surfaces/03-rrsf-riemann-roch
+  prerequisites: [canonical-sheaf, arithmetic-genus]
+
+- id: numerical-equivalence
+  term:
+    en: numerical equivalence
+    vi: tương đương số
+  home: G14/07-riemann-roch-surfaces/06-rrsf-index
+  prerequisites: [intersection-number-surface]
+
+- id: neron-severi-group
+  term:
+    en: Néron-Severi group
+    vi: nhóm Néron-Severi
+  forms:
+    en: [Néron-Severi groups]
+  home: G14/07-riemann-roch-surfaces/06-rrsf-index
+  prerequisites: [numerical-equivalence]
+
+- id: hodge-index-theorem
+  term:
+    en: Hodge index theorem
+    vi: định lý chỉ số Hodge
+  home: G14/07-riemann-roch-surfaces/06-rrsf-index
+  prerequisites: [riemann-roch-theorem-surfaces, numerical-equivalence, ample-sheaf]
+
+- id: nakai-moishezon-criterion
+  term:
+    en: Nakai-Moishezon criterion
+    vi: tiêu chuẩn Nakai-Moishezon
+  home: G14/07-riemann-roch-surfaces/07-rrsf-nakai-moishezon
+  prerequisites: [riemann-roch-theorem-surfaces, ample-sheaf]
+
+- id: castelnuovo-severi-inequality
+  term:
+    en: Castelnuovo-Severi inequality
+    vi: bất đẳng thức Castelnuovo-Severi
+  home: G14/07-riemann-roch-surfaces/08-rrsf-weil
+  prerequisites: [hodge-index-theorem]
+
+- id: weil-bound-curves
+  term:
+    en: Weil bound for curves
+    vi: cận Weil cho đường cong
+  home: G14/07-riemann-roch-surfaces/08-rrsf-weil
+  prerequisites: [castelnuovo-severi-inequality]
+
+- id: ruled-surface-algebraic
+  term:
+    en: geometrically ruled surface
+    vi: mặt kẻ hình học
+  forms:
+    en: [geometrically ruled surfaces]
+  home: G14/07-riemann-roch-surfaces/09-rrsf-invariants
+  prerequisites: [projective-bundle]
+
+- id: noether-formula
+  term:
+    en: Noether's formula
+    vi: công thức Noether
+  home: G14/07-riemann-roch-surfaces/09-rrsf-invariants
+  prerequisites: [riemann-roch-theorem-surfaces, irregularity-of-surface, geometric-genus-surface]
+
+- id: semicontinuity-theorem
+  term:
+    en: semicontinuity theorem
+    vi: định lý nửa liên tục
+  home: G14/08-base-change/03-cohb-semicontinuity
+  prerequisites: [coherent-sheaf, flat-morphism, euler-characteristic-of-sheaf]
+
+- id: cohomology-and-base-change
+  term:
+    en: cohomology and base change
+    vi: đối đồng điều và phép đổi cơ sở
+  home: G14/08-base-change/04-cohb-base-change
+  prerequisites: [higher-direct-image, flat-morphism, semicontinuity-theorem]
+
+- id: seesaw-theorem
+  term:
+    en: seesaw theorem
+    vi: định lý bập bênh
+  home: G14/08-base-change/05-cohb-seesaw
+  prerequisites: [picard-group-of-scheme, cohomology-and-base-change]
+
+- id: kodaira-spencer-class
+  term:
+    en: Kodaira-Spencer class
+    vi: lớp Kodaira-Spencer
+  forms:
+    en: [Kodaira-Spencer classes]
+    vi: [các lớp Kodaira-Spencer]
+  home: G14/08-base-change/06-cohb-deformations
+  prerequisites: [cech-cohomology, sheaf-of-differentials, flat-morphism]
+
+- id: normal-sheaf
+  term:
+    en: normal sheaf
+    vi: bó pháp
+  forms:
+    en: [normal sheaves]
+    vi: [các bó pháp]
+  home: G14/08-base-change/06-cohb-deformations
+  prerequisites: [conormal-sheaf]
+
+- id: formal-functions-theorem
+  term:
+    en: theorem on formal functions
+    vi: định lý về hàm hình thức
+  home: G14/08-base-change/07-cohb-formal-functions
+  prerequisites: [higher-direct-image, coherent-sheaf]
+
+- id: zariski-connectedness-theorem
+  term:
+    en: Zariski's connectedness theorem
+    vi: định lý liên thông Zariski
+  home: G14/08-base-change/08-cohb-connectedness
+  prerequisites: [formal-functions-theorem]
+
+- id: stein-factorization
+  term:
+    en: Stein factorization
+    vi: phân tích Stein
+  forms:
+    en: [Stein factorizations]
+    vi: [các phân tích Stein]
+  home: G14/08-base-change/08-cohb-connectedness
+  prerequisites: [zariski-connectedness-theorem, finite-morphism-schemes]
+
+- id: hilbert-polynomial-of-sheaf
+  term:
+    en: Hilbert polynomial of a coherent sheaf
+    vi: đa thức Hilbert của bó mạch lạc
+  forms:
+    en: [Hilbert polynomials of coherent sheaves]
+    vi: [các đa thức Hilbert của bó mạch lạc]
+  home: G14/09-hilbert-polynomials/02-hpol-polynomial
+  prerequisites: [hilbert-polynomial, euler-characteristic-of-sheaf]
+
+- id: numerical-polynomial
+  term:
+    en: numerical polynomial
+    vi: đa thức nhận giá trị nguyên
+  forms:
+    en: [numerical polynomials]
+    vi: [các đa thức nhận giá trị nguyên]
+  home: G14/09-hilbert-polynomials/02-hpol-polynomial
+  prerequisites: [polynomial]
+
+- id: snapper-polynomial
+  term:
+    en: Snapper polynomial
+    vi: đa thức Snapper
+  forms:
+    en: [Snapper polynomials]
+    vi: [các đa thức Snapper]
+  home: G14/09-hilbert-polynomials/03-hpol-snapper
+  prerequisites: [hilbert-polynomial-of-sheaf]
+
+- id: intersection-number-line-bundles
+  term:
+    en: intersection number of line bundles
+    vi: số giao của các phân thớ đường
+  forms:
+    en: [intersection numbers of line bundles]
+    vi: [các số giao của các phân thớ đường]
+  home: G14/09-hilbert-polynomials/03-hpol-snapper
+  prerequisites: [snapper-polynomial]
+
+- id: groebner-degeneration
+  term:
+    en: Gröbner degeneration
+    vi: suy biến Gröbner
+  forms:
+    en: [Gröbner degenerations]
+    vi: [các suy biến Gröbner]
+  home: G14/09-hilbert-polynomials/05-hpol-initial
+  prerequisites: [initial-ideal, flat-limit]
+
+- id: gotzmann-number
+  term:
+    en: Gotzmann number
+    vi: số Gotzmann
+  forms:
+    en: [Gotzmann numbers]
+    vi: [các số Gotzmann]
+  home: G14/09-hilbert-polynomials/06-hpol-bounds
+  prerequisites: [hilbert-polynomial-of-sheaf, castelnuovo-mumford-regularity]
+
+# G14 Cohomology of Schemes, Chapter 10: Algebraic de Rham cohomology.
+- id: algebraic-de-rham-cohomology
+  term:
+    en: algebraic de Rham cohomology
+    vi: đối đồng điều de Rham đại số
+  home: G14/10-algebraic-de-rham/02-adrc-definition
+  prerequisites: [sheaf-of-differentials, hyperderived-functor, cech-complex-scheme]
+
+- id: hodge-cohomology
+  term:
+    en: Hodge cohomology
+    vi: đối đồng điều Hodge
+  home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
+  prerequisites: [sheaf-of-differentials, sheaf-cohomology]
+
+- id: hodge-numbers
+  term:
+    en: Hodge numbers
+    vi: các số Hodge
+  home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
+  prerequisites: [hodge-cohomology]
+
+- id: hodge-diamond
+  term:
+    en: Hodge diamond
+    vi: hình thoi Hodge
+  forms:
+    en: [Hodge diamonds]
+    vi: [các hình thoi Hodge]
+  home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
+  prerequisites: [hodge-numbers]
+
+- id: hodge-to-de-rham-spectral-sequence
+  term:
+    en: Hodge-to-de Rham spectral sequence
+    vi: dãy phổ từ Hodge đến de Rham
+  home: G14/10-algebraic-de-rham/04-adrc-spectral-sequence
+  prerequisites: [hodge-cohomology, algebraic-de-rham-cohomology, spectral-sequence-double-complex]
+
+- id: first-chern-class-de-rham
+  term:
+    en: first de Rham Chern class
+    vi: lớp Chern de Rham thứ nhất
+  home: G14/10-algebraic-de-rham/05-adrc-duality
+  prerequisites: [algebraic-de-rham-cohomology, invertible-sheaf]
+
+- id: algebraic-cycle
+  term:
+    en: algebraic cycle
+    vi: chu trình đại số
+  forms:
+    en: [algebraic cycles]
+    vi: [các chu trình đại số]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [closed-subscheme]
+
+- id: cycle-of-subscheme
+  term:
+    en: fundamental cycle of a scheme
+    vi: chu trình cơ bản của lược đồ
+  forms:
+    en: [fundamental cycles of schemes]
+    vi: [các chu trình cơ bản của lược đồ]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [algebraic-cycle, module-length]
+
+- id: rational-equivalence
+  term:
+    en: rational equivalence
+    vi: tương đương hữu tỉ
+  forms:
+    en: [rationally equivalent]
+    vi: [tương đương hữu tỉ]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [algebraic-cycle, weil-divisor-class-group]
+
+- id: chow-group
+  term:
+    en: Chow group
+    vi: nhóm Chow
+  forms:
+    en: [Chow groups]
+    vi: [các nhóm Chow]
+  home: G14/12-chow-groups/02-chgr-cycles
+  prerequisites: [rational-equivalence]
+
+- id: push-forward-of-cycles
+  term:
+    en: push-forward of cycles
+    vi: phép đẩy tới chu trình
+  forms:
+    en: [push-forwards of cycles]
+    vi: [các phép đẩy tới chu trình]
+  home: G14/12-chow-groups/03-chgr-functoriality
+  prerequisites: [chow-group, proper-morphism]
+
+- id: degree-of-zero-cycle
+  term:
+    en: degree of a zero-cycle
+    vi: bậc của 0-chu trình
+  forms:
+    en: [degrees of zero-cycles]
+    vi: [bậc của các 0-chu trình]
+  home: G14/12-chow-groups/03-chgr-functoriality
+  prerequisites: [push-forward-of-cycles]
+
+- id: flat-pull-back-of-cycles
+  term:
+    en: flat pull-back of cycles
+    vi: phép kéo lùi phẳng của chu trình
+  forms:
+    en: [flat pull-backs of cycles]
+    vi: [các phép kéo lùi phẳng của chu trình]
+  home: G14/12-chow-groups/03-chgr-functoriality
+  prerequisites: [chow-group, flat-morphism]
+
+# G14 Cohomology of Schemes, Chapter 11: characteristic p and the degeneration of the spectral sequence
+- id: relative-frobenius
+  term:
+    en: relative Frobenius morphism
+    vi: cấu xạ Frobenius tương đối
+  home: G14/11-characteristic-p/02-dgen-cartier
+  prerequisites: [scheme]
+
+- id: cartier-isomorphism
+  term:
+    en: Cartier isomorphism
+    vi: đẳng cấu Cartier
+  home: G14/11-characteristic-p/02-dgen-cartier
+  prerequisites: [relative-frobenius, algebraic-de-rham-cohomology]
+
+- id: witt-vectors-length-two
+  term:
+    en: Witt vectors of length two
+    vi: vectơ Witt cắt cụt độ dài hai
+  home: G14/11-characteristic-p/03-dgen-deligne-illusie
+  prerequisites: [perfect-field]
+
+- id: liftable-scheme
+  term:
+    en: scheme liftable to $W_2$
+    vi: lược đồ nâng được lên $W_2$
+  home: G14/11-characteristic-p/03-dgen-deligne-illusie
+  prerequisites: [witt-vectors-length-two, smooth-morphism-schemes]
+
+- id: kodaira-akizuki-nakano-vanishing
+  term:
+    en: Kodaira-Akizuki-Nakano vanishing theorem
+    vi: định lý triệt tiêu Kodaira-Akizuki-Nakano
+  home: G14/11-characteristic-p/04-dgen-degeneration
+  prerequisites: [ample-sheaf, hodge-cohomology, liftable-scheme]
+
+- id: segre-class
+  term:
+    en: Segre class
+    vi: lớp Segre
+  forms:
+    en: [Segre classes]
+    vi: [các lớp Segre]
+  home: G14/13-chern-classes/02-chrn-chern-classes
+  prerequisites: [chow-group, projective-bundle, flat-pull-back-of-cycles]
+
+- id: chern-class-chow
+  term:
+    en: Chern class in Chow groups
+    vi: lớp Chern trong nhóm Chow
+  forms:
+    en: [Chern classes in Chow groups]
+    vi: [các lớp Chern trong nhóm Chow]
+  home: G14/13-chern-classes/02-chrn-chern-classes
+  prerequisites: [segre-class]
+
+- id: whitney-sum-formula
+  term:
+    en: Whitney sum formula
+    vi: công thức tổng Whitney
+  forms:
+    en: [Whitney sum formulas]
+    vi: [các công thức tổng Whitney]
+  home: G14/13-chern-classes/02-chrn-chern-classes
+  prerequisites: [chern-class-chow]
+
+- id: normal-cone-subscheme
+  term:
+    en: normal cone of a closed subscheme
+    vi: nón pháp tuyến của lược đồ con đóng
+  forms:
+    en: [normal cones of closed subschemes]
+    vi: [các nón pháp tuyến của lược đồ con đóng]
+  home: G14/13-chern-classes/03-chrn-normal-cone
+  prerequisites: [blow-up-of-subscheme]
+
+- id: regular-embedding
+  term:
+    en: regular embedding
+    vi: phép nhúng chính quy
+  forms:
+    en: [regular embeddings]
+    vi: [các phép nhúng chính quy]
+  home: G14/13-chern-classes/03-chrn-normal-cone
+  prerequisites: [conormal-sheaf]
+
+- id: deformation-to-normal-cone
+  term:
+    en: deformation to the normal cone
+    vi: biến dạng về nón pháp tuyến
+  forms:
+    en: [deformations to the normal cone]
+    vi: [các biến dạng về nón pháp tuyến]
+  home: G14/13-chern-classes/03-chrn-normal-cone
+  prerequisites: [normal-cone-subscheme, flat-family]
+
+- id: gysin-homomorphism
+  term:
+    en: Gysin homomorphism
+    vi: đồng cấu Gysin
+  forms:
+    en: [Gysin homomorphisms]
+    vi: [các đồng cấu Gysin]
+  home: G14/13-chern-classes/03-chrn-normal-cone
+  prerequisites: [regular-embedding, deformation-to-normal-cone, chow-group]
+
+- id: intersection-product
+  term:
+    en: intersection product of cycles
+    vi: tích giao của chu trình
+  forms:
+    en: [intersection products of cycles]
+    vi: [các tích giao của chu trình]
+  home: G14/13-chern-classes/04-chrn-product
+  prerequisites: [gysin-homomorphism]
+
+- id: grothendieck-riemann-roch-theorem
+  term:
+    en: Grothendieck-Riemann-Roch theorem
+    vi: định lý Grothendieck-Riemann-Roch
+  home: G14/13-chern-classes/05-chrn-riemann-roch
+  prerequisites: [chern-class-chow, push-forward-of-cycles]

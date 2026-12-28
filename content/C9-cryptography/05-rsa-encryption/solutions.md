@@ -224,6 +224,20 @@ So two of the three sets give the factor. This agrees with the remark after @alg
 4. The bound is $N^{1/65537} < 2^{2048/65537} < 2^{0.04}$, so only $|x_0| \le 1$, less than two bits. The method finds nothing of use for a large $e$.
 :::
 
+::: solution exr:rsac-bleichenbacher
+1. The query is conforming only if $ms \bmod N$ lies in $\{2B, \ldots, 3B - 1\}$. Since $s \le N/(3B)$ and $m < 3B$, we have $ms < N$, so $ms \bmod N = ms$. Since $s \ge 2$ and $m \ge 2B$, we have $ms \ge 4B > 3B - 1$. So the query is not conforming.
+
+2. By induction on $i$. The number $m$ lies in $[2B, 3B - 1]$, the only interval of $M_0$. Let $m$ lie in $[a, b]$ in $M_{i-1}$. The factor $s_i$ was accepted, so $c\,s_i^e \bmod N$ is conforming, and $(c\,s_i^e)^d \equiv m s_i$ by @lem:rsac-carmichael. So @eq:rsac-conforming holds with $s = s_i$. By @lem:rsac-bleichenbacher, some $r$ in @eq:rsac-bleichenbacher-r gives an interval @eq:rsac-bleichenbacher-interval that contains $m$. It is not empty, so it is in $M_i$. The algorithm stops only when $M_i$ is one interval $[a, a]$. This interval contains $m$, so $a = m$, and $s_0 = 1$.
+
+3. An interval of $M_i$ lies in $[(2B + rN)/s_i, (3B - 1 + rN)/s_i]$, of length $(B - 1)/s_i$. A real interval of length $L$ holds at most $\lfloor L \rfloor + 1$ integers. In step 2c, $s_i \ge (2B + rN)/b$ and $rN \ge 2(b s_{i-1} - 2B)$. So $s_i \ge (2 b s_{i-1} - 2B)/b = 2 s_{i-1} - 2B/b$, and $2B/b \le 1$. Hence $s_i - 1 \ge 2(s_{i-1} - 1)$, and after $j$ such steps $s_{t+j} - 1 \ge 2^j (s_t - 1)$. An interval holds one number when $\lfloor (B-1)/s \rfloor = 0$, that is when $s \ge B$. This holds if $2^j (s_t - 1) \ge B - 1$. By part 1, $s_t \ge s_1 > N/(3B) > 85$, so $j = \lceil \log_2 ((B-1)/(s_t - 1)) \rceil$ steps are enough, fewer than $\log_2 B = 8(k-2)$. This says nothing about the number of intervals, but each of them is now one candidate.
+
+4. By @eq:rsac-bleichenbacher-r, $r$ lies in a real interval of length
+$$ \frac{(b s_i - 2B) - (a s_i - 3B + 1)}{N} = \frac{s_i (b - a) + B - 1}{N} , $$
+which gives the count. For $i = 1$ we have $b - a = B - 1$, so there are at most $\lfloor (s_1 + 1)(B-1)/N \rfloor + 1$ values of $r$, about $s_1 B/N + 1$. Each gives at most one interval. So the first factor can split the set into many pieces when $s_1$ is large, and then step 2b is needed.
+
+5. The block is well formed when the 8 bytes after $\texttt{00}\,\texttt{02}$ are not 0, and one of the other $k - 10$ bytes is 0. The bytes are independent and uniform, so the probability of the first event is $(255/256)^8$, that of the second is $1 - (255/256)^{k-10}$, and $p$ is their product. For $k = 32$, $p \approx 0.969 \cdot 0.0825 \approx 0.080$. For $k = 128$, $p \approx 0.969 \cdot 0.370 \approx 0.358$. In the model each query of step 2a is conforming with probability $q = pB/N$, so the number of queries has a geometric law with mean $1/q$. This is about $53164/0.080 \approx 665000$ in the first case and $65536/0.358 \approx 183000$ in the second. The probability of at most 61047 queries is $1 - (1 - q)^{61047} \approx 1 - e^{-61047/665000} \approx 0.09$. So the run was lucky, but not by a surprising amount.
+:::
+
 ::: solution exr:rsac-order-compute
 `Order(2, N, limit)` returns $r = 46828$, after $r - 1$ products, and `FactorWithOrder(2, N, limit)` returns $1019$ and $1013$, as in @ex:rsac-order-factoring. For $a = 3$ the order is $515108 = \lambda_C(N)$, after $515107$ products, and $y = 3^{257554} \bmod N = 687826$ gives $\gcd(y - 1, N) = 1019$ and $\gcd(y + 1, N) = 1013$. For $a = 6$ the order is $257554$, after $257553$ products, and $y = 6^{128777} \bmod N = 344421$ gives $\gcd(y - 1, N) = 1013$ and $\gcd(y + 1, N) = 1019$. The orders modulo $1019$ and $1013$ explain this. For $a = 3$ they are $509$ and $1012$, with 2-exponents 0 and 2, so $y \equiv 1 \pmod{1019}$. For $a = 6$ they are $1018$ and $253$, with 2-exponents 1 and 0, so $y \equiv 1 \pmod{1013}$. In each case $\gcd(y - 1, N)$ is the prime with the smaller 2-exponent. The test `TestExerciseNumbers` of the package checks these numbers.
 :::

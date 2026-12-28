@@ -81,6 +81,9 @@ By @thm:slaw-kolmogorov, $\frac1n \sum_{k \le n} (Y_k - \mathbb{E}[Y_k]) \to 0$ 
 Step 3. $\mathbb{E}[Y_k] = \mathbb{E}[X_1 \mathbf{1}\{|X_1| \le k\}] \to \mu$ by dominated convergence (@thm:mct-dominated), with the bound $|X_1|$. So the averages $\frac1n \sum_{k \le n} \mathbb{E}[Y_k]$ also tend to $\mu$, by the same argument as the end of the proof of @lem:slaw-kronecker. The three steps give $S_n / n \to \mu$.
 :::
 
+::: lean prop:slaw-iid-truncation
+:::
+
 ::: example ex:slaw-pareto-means (A Pareto law with a finite mean)
 Let $X$ have the Pareto law with $\mathbb{P}(X > x) = x^{-1.5}$ for $x \ge 1$. It has the mean $3$ and an infinite variance. In Step 1, $\sum_{n \ge 1} \mathbb{P}(X > n) = \sum_n n^{-1.5} = \zeta(1.5) = 2.612$, which is less than $\mathbb{E}[X] = 3$. The program prints the running means for the seeds $17$, $18$ and $19$:
 

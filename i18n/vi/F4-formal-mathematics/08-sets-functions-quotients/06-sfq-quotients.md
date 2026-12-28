@@ -1,7 +1,7 @@
 ---
 title: Thương
 source: content/F4-formal-mathematics/08-sets-functions-quotients/06-sfq-quotients.md
-source_hash: "be9609ec"
+source_hash: "37724bf5"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Cho `f : α → β` là hằng trên các lớp của `s`. Khi đó có đúng m
 :::
 
 ::: proof
-Sự tồn tại: `g = Quotient.lift f h`, và `g ⟦a⟧ = f a` đúng theo quy tắc tính toán của phép nâng. Tính duy nhất: cho `g` có tính chất đó. Theo tính ngoại diên của hàm, chỉ cần chỉ ra rằng `g q` và phép nâng trùng nhau tại mỗi `q`, và theo `Quot.ind`, chỉ cần chỉ ra điều đó tại mỗi `⟦a⟧`. Ở đó cả hai đều là `f a`. ∎
+Sự tồn tại: `g = Quotient.lift f h`, và `g ⟦a⟧ = f a` đúng theo quy tắc tính toán của phép nâng. Tính duy nhất: cho `g` có tính chất đó. Theo tính ngoại diên của hàm, chỉ cần chỉ ra rằng `g q` và phép nâng trùng nhau tại mỗi `q`, và theo `Quot.ind`, chỉ cần chỉ ra điều đó tại mỗi `⟦a⟧`. Ở đó cả hai đều là `f a`.
 :::
 
 ::: lean thm:sfq-lift

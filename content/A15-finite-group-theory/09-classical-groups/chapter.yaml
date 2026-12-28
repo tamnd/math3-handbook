@@ -1,0 +1,5 @@
+title: The classical groups as groups of Lie type
+budget: 41
+concepts: [finite-classical-group, finite-symplectic-group, finite-unitary-group, finite-orthogonal-group, witt-extension-theorem, symplectic-transvection, unitary-transvection, polar-space, group-of-lie-type]
+figures: [a15-liet-opening, a15-liet-forms, a15-liet-witt, a15-liet-orders, a15-liet-transvection, a15-liet-unitary, a15-liet-even-subsets, a15-liet-frame, a15-liet-families]
+sources: [witt1937, arf1941, dieudonne1948, chevalley1955c, artin1957, steinberg1959a, suzuki1960, ree1961, ree1961a, tits1964, tits1974, dickson1901, jordan1870, kleidman1990, konig2009, malletesterman2011, steinberg2016, grove2002, wilson2009, aschbacher2000, mathlib2026]

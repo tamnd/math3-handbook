@@ -1,0 +1,12 @@
+key: burness2009
+type: article
+authors: [Timothy C. Burness, Martin W. Liebeck, Aner Shalev]
+title: Base sizes for simple groups and a conjecture of Cameron
+journal: Proceedings of the London Mathematical Society
+volume: 98
+number: 1
+year: 2009
+pages: 116-162
+doi: 10.1112/plms/pdn024
+open: false
+note: Bounds the base sizes of the nonstandard actions of simple groups of Lie type.

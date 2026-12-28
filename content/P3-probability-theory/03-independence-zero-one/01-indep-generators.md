@@ -54,6 +54,9 @@ $$ \mathbb{P}\Big( \bigcap_{j \in J} A_j \Big) = \prod_{j \in J} \mathbb{P}(A_j)
 Random elements $(X_i)_{i \in I}$ are independent when the σ-algebras $\sigma(X_i)$ are independent. Classes of events $(\mathcal{C}_i)_{i \in I}$, each a subset of $\mathcal{F}$, are independent when @eq:indep-product-rule holds for each finite $J$ and each choice $A_j \in \mathcal{C}_j$.
 :::
 
+::: lean def:indep-sigma-algebras
+:::
+
 For random variables this is the definition of [[independent-random-variables]] in P1, @def:independent-random-variables, since $\sigma(X)$ is the family of the events $\{X \in B\}$ for Borel sets $B$. For events, $A_1, A_2, \ldots$ are mutually independent in the sense of @def:mutually-independent exactly when the σ-algebras $\{\varnothing, A_i, A_i^c, \Omega\}$ are independent, by @prop:cp-independent-complements. The index set $I$ can be infinite, but each condition involves only finitely many events.
 
 ## A π-system is enough
@@ -76,6 +79,9 @@ Fix $j_0 \in J$ and events $A_j \in \mathcal{P}_j$ for $j \in J \setminus \{j_0\
 So $\mathcal{D}$ is a Dynkin system, or λ-system (@def:salg-dynkin). It contains the π-system $\mathcal{P}_{j_0}$ by the hypothesis. By the π-λ theorem, $\mathcal{D}$ contains $\sigma(\mathcal{P}_{j_0})$.
 
 So the classes $\sigma(\mathcal{P}_{j_0})$ and $\mathcal{P}_j$ for $j \ne j_0$ are independent. Each class is still a π-system, so the same step applies to the next index of $J$. After $|J|$ steps each $\mathcal{P}_j$ is replaced by $\sigma(\mathcal{P}_j)$.
+:::
+
+::: lean thm:indep-pi-system
 :::
 
 The hypothesis is needed for each finite subfamily, since step 1 of the proof uses the smaller family. If $\Omega$ lies in each $\mathcal{P}_i$, as for the rectangles, the condition for the whole family contains the conditions for the smaller ones.
@@ -104,6 +110,9 @@ Let $\mathcal{P}_k$ be the class of the finite intersections $A_{i_1} \cap \cdot
 Take a finite set $L \subseteq K$ and a set $B_k \in \mathcal{P}_k$ for each $k \in L$. Each $B_k$ is an intersection of events from distinct $\mathcal{F}_i$ with $i \in I_k$, and the blocks $I_k$ are disjoint. So all these events come from distinct σ-algebras, and @eq:indep-product-rule for the $\mathcal{F}_i$ gives
 $$ \mathbb{P}\Big( \bigcap_{k \in L} B_k \Big) = \prod_{k \in L} \prod_{l} \mathbb{P}(A_{i_l}) = \prod_{k \in L} \mathbb{P}(B_k) . $$
 So the classes $\mathcal{P}_k$ are independent, and @thm:indep-pi-system finishes the proof.
+:::
+
+::: lean thm:indep-grouping
 :::
 
 A function of a block is measurable for the σ-algebra of the block. So for an independent sequence $X_1, X_2, \ldots$, the variables $X_1 + X_2 + X_3$, $\max(X_4, X_5)$ and $\limsup_n X_n$ are independent, since they use the disjoint blocks $\{1, 2, 3\}$, $\{4, 5\}$ and $\{6, 7, \ldots\}$. The last variable needs the infinite block: $\limsup_n X_n$ does not depend on $X_1, \ldots, X_5$, and it is measurable for $\sigma(X_6, X_7, \ldots)$.

@@ -1,0 +1,12 @@
+key: thompson1968
+type: article
+authors: [John G. Thompson]
+title: Nonsolvable finite groups all of whose local subgroups are solvable
+journal: Bulletin of the American Mathematical Society
+volume: 74
+number: 3
+year: 1968
+pages: 383-437
+doi: 10.1090/S0002-9904-1968-11953-6
+open: true
+note: The first of the papers on N-groups. It gives as a corollary that a group is solvable if each two elements generate a solvable group.

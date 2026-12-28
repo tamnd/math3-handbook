@@ -1,0 +1,11 @@
+key: openai2026fujita
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Fujita's freeness conjecture"
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Fujitas-freeness-conjecture-September-23-2026/Fujitas-freeness-conjecture-September-23-2026.pdf
+open: true
+note: 'Claims that K + mL is globally generated for m at least n + 1 on a smooth complex projective variety of dimension n with an ample L. Not refereed.'

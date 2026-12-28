@@ -23,7 +23,7 @@ For each type $A$, axiom K for $A$ holds if and only if UIP for $A$ holds.
 ::: proof
 Let K hold. Fix $x$, and prove $\Pi p{:}\mathrm{Id}_A(x, y).\,\mathrm{Id}(p, q)$ for each $y$ and $q : \mathrm{Id}_A(x, y)$, by based path induction on $q$ with the base point $x$. The base case is $\Pi p{:}\mathrm{Id}_A(x, x).\,\mathrm{Id}(p, \mathrm{refl}_x)$. This is K for the family $C\,p = \mathrm{Id}(p, \mathrm{refl}_x)$, whose case $C\,\mathrm{refl}_x$ has the term $\mathrm{refl}_{\mathrm{refl}_x}$.
 
-Let UIP hold, and let $C$, $c : C\,\mathrm{refl}_x$ and $p : \mathrm{Id}_A(x, x)$ be given. UIP gives a path $u : \mathrm{Id}(\mathrm{refl}_x, p)$, and $\mathrm{transport}^C(u, c)$ is a term of $C\,p$. ∎
+Let UIP hold, and let $C$, $c : C\,\mathrm{refl}_x$ and $p : \mathrm{Id}_A(x, x)$ be given. UIP gives a path $u : \mathrm{Id}(\mathrm{refl}_x, p)$, and $\mathrm{transport}^C(u, c)$ is a term of $C\,p$.
 :::
 
 ::: lean thm:idty-k-uip
@@ -58,7 +58,7 @@ In Lean, any two proofs `p q : a = b` are equal, by `proof_irrel p q` and even b
 :::
 
 ::: proof
-`Eq` lives in `Prop`, and `proof_irrel : ∀ {a : Prop} (h₁ h₂ : a), h₁ = h₂` is a theorem of Lean that follows from the rule of definitional proof irrelevance: two terms of one proposition are definitionally equal. So `p ≡ q`, and `rfl : p = p` has the type `p = q`. For K, `p ≡ rfl`, so `C p ≡ C rfl`, and `c : C rfl` has the type `C p` by conversion. ∎
+`Eq` lives in `Prop`, and `proof_irrel : ∀ {a : Prop} (h₁ h₂ : a), h₁ = h₂` is a theorem of Lean that follows from the rule of definitional proof irrelevance: two terms of one proposition are definitionally equal. So `p ≡ q`, and `rfl : p = p` has the type `p = q`. For K, `p ≡ rfl`, so `C p ≡ C rfl`, and `c : C rfl` has the type `C p` by conversion.
 :::
 
 ::: lean prop:idty-lean-uip

@@ -1,0 +1,8 @@
+# The labels of figs/G14/g14-adrc-monomials.py in Vietnamese.
+'characteristic 0': 'đặc số 0'
+'characteristic 3': 'đặc số 3'
+'characteristic 5': 'đặc số 5'
+'$\text{forms on } \mathbb{A}^1$': '$\text{các dạng trên } \mathbb{A}^1$'
+'$\text{only on } \mathbb{G}_m$': '$\text{chỉ trên } \mathbb{G}_m$'
+alt:
+  g14-adrc-monomials: "Ba hàng hình tròn ứng với m từ -7 đến 8. Trong đặc số 0, chỉ hình tròn ở m = -1 được tô kín. Trong đặc số 3, các hình tròn tô kín ở -7, -4, -1, 2, 5 và 8. Trong đặc số 5, chúng ở -6, -1 và 4. Một vùng xám phía sau các hình tròn có m lớn hơn hoặc bằng 0 đánh dấu các dạng trên đường thẳng A^1."

@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-hpol-genus.py in Vietnamese.
+alt:
+  g14-hpol-genus: "Các trục với bậc d từ 1 đến 7 và p_a từ 0 đến 15. Đường phía trên đi qua 0, 0, 1, 3, 6, 10, 15, và đường phía dưới, bắt đầu từ d = 3, đi qua 0, 1, 2, 4, 6. Các chấm lấp đầy các điểm nguyên từ 0 lên đến đường phía dưới, và khoảng giữa hai đường để trống. Sáu chấm có tên (1, 2), (1, 3), (2, 2), (2, 3), (3, 3), (3, 4)."

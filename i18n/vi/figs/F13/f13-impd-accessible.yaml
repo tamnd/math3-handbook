@@ -1,0 +1,6 @@
+# The labels of figs/F13/f13-impd-accessible.py in Vietnamese.
+'accessible part': 'phần đạt tới được'
+'stage': 'giai đoạn'
+'no stage': 'không có giai đoạn'
+alt:
+  f13-impd-accessible: "Một đường thẳng nằm ngang với các số. Ở nửa bên trái có các điểm màu 0, 2, 4, 6 rồi dấu ba chấm, và phía trên chúng là một dấu ngoặc nhọn ghi “phần đạt tới được”. Bên dưới là các giai đoạn của chúng: 0, 1, 2, 3 và dấu ba chấm. Ở nửa bên phải, trước hết là dấu ba chấm, rồi đến các điểm trắng 7, 5, 3, 1, với số 1 ở đầu bên phải. Các mũi tên cong ở phía trên dẫn sang trái, từ 1 đến 3, từ 3 đến 5, từ 5 đến 7 và từ 7 vào dấu ba chấm. Bên dưới có dòng chữ “không có giai đoạn”."

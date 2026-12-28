@@ -1,0 +1,16 @@
+# The labels of figs/A15/a15-cfsg-timeline.py in Vietnamese.
+"1901 Dickson's families": '1901 các họ của Dickson'
+"1955 Chevalley's families": '1955 các họ của Chevalley'
+'1973 the Monster': '1973 nhóm Quái vật'
+'1892 orders to 200': '1892 cấp đến 200'
+'1963 odd order': '1963 cấp lẻ'
+"1972 Gorenstein's program": '1972 chương trình của Gorenstein'
+'1975 component theorem': '1975 định lý thành phần'
+'1983 all but one case printed': '1983 đã in, trừ một trường hợp'
+'1994 second proof, No. 1': '1994 chứng minh thứ hai, tập 1'
+'2004 quasithin': '2004 tựa mảnh'
+'2008 omission': '2008 chỗ bỏ sót'
+'2023 second proof, No. 10': '2023 chứng minh thứ hai, tập 10'
+'1955 Brauer, Fowler': '1955 Brauer, Fowler'
+alt:
+  a15-cfsg-timeline: 'Một đường thời gian nằm ngang từ 1861 đến 2023 với các vạch tại 1870, 1900, 1950, 1960 và mỗi mười năm đến 2020. Các vạch không có số. Các năm sau 1950 chiếm nhiều chỗ hơn. Phía trên đường: 1861 M_12, 1873 M_24, 1901 các họ của Dickson, 1955 các họ của Chevalley, 1965 J_1, 1973 nhóm Quái vật, 1976 J_4. Phía dưới đường: 1892 cấp đến 200, 1955 Brauer và Fowler, 1963 cấp lẻ, 1972 chương trình của Gorenstein, 1975 định lý thành phần, 1983 đã in, trừ một trường hợp, 1994 chứng minh thứ hai, tập 1, 2004 tựa mảnh, 2008 chỗ bỏ sót, 2023 chứng minh thứ hai, tập 10. Một đường mảnh nối mỗi mốc với chỗ của nó trên đường thời gian.'

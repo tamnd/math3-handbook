@@ -1,0 +1,5 @@
+# The labels of figs/G14/g14-rrcv-wild.py in Vietnamese.
+'length 2': 'độ dài 2'
+'length 4': 'độ dài 4'
+alt:
+  g14-rrcv-wild: "Hai hình cạnh nhau. Trong mỗi hình, ba nhánh của một đường cong gặp nhau tại một điểm P nằm trên một điểm Q của một đường thẳng. Phía trên điểm P bên trái có hai ô vuông, cho độ dài 2 của trường hợp hiền u = t^3. Phía trên điểm P bên phải có bốn ô vuông, cho độ dài 4 của trường hợp hoang dã."

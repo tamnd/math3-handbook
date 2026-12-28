@@ -1,0 +1,5 @@
+title: The projective special linear groups
+budget: 39
+concepts: [special-linear-group, projective-special-linear-group, group-transvection, iwasawa-lemma, flag-of-subspaces, finite-bruhat-decomposition, field-automorphism, graph-automorphism]
+figures: [a15-pslq-opening, a15-pslq-orders, a15-pslq-transvection, a15-pslq-iwasawa, a15-pslq-flags, a15-pslq-bruhat, a15-pslq-isomorphisms, a15-pslq-partition, a15-pslq-automorphisms]
+sources: [grove2002, rotman1995, aschbacher2000, huppert1967, wilson2009, dickson1901, iwasawa1941, schreierwaerden1928, schur1907, galois1846, jordan1870, moore1893, schottenfels1899, artin1955, artin1955b, bruhat1956, kantorlubotzky1990, dixon1969, mathlib2026]

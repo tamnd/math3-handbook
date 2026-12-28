@@ -1,0 +1,9 @@
+title: "Vượt ra ngoài tính vị từ: một phác thảo"
+budget: 32
+concepts: [inductive-definition, theory-id1, accessible-part, collapsing-function, bachmann-howard-ordinal, pi11-comprehension]
+figures: [f13-impd-opening, f13-impd-game, f13-impd-accessible, f13-impd-collapse, f13-impd-psi, f13-impd-notation, f13-impd-operator, f13-impd-lower, f13-impd-table]
+sources: [freund2022, rathjensieg2024, rathjen2017]
+source: content/F13-proof-theory/12-beyond-predicativity/chapter.yaml
+source_hash: "16d47822"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,9 @@
+title: "Các nhóm Chow và các lớp Chern thứ nhất"
+budget: 26
+concepts: [algebraic-cycle, cycle-of-subscheme, rational-equivalence, chow-group, push-forward-of-cycles, flat-pull-back-of-cycles, degree-of-zero-cycle]
+figures: [g14-chgr-moves, g14-chgr-conics, g14-chgr-norm, g14-chgr-family, g14-chgr-excision, g14-chgr-commute]
+sources: [fulton1998, eisenbudharris2016, stacksproject2026, mathlib2026, chow1956, samuel1956]
+source: content/G14-cohomology-of-schemes/12-chow-groups/chapter.yaml
+source_hash: "aa8fbb05"
+translator: agent
+reviewed_by: ""

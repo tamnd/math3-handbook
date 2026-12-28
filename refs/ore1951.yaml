@@ -1,0 +1,12 @@
+key: ore1951
+type: article
+authors: [Oystein Ore]
+title: Some remarks on commutators
+journal: Proceedings of the American Mathematical Society
+volume: 2
+number: 2
+year: 1951
+pages: 307-314
+doi: 10.1090/S0002-9939-1951-0040298-4
+open: true
+note: Shows that each element of the alternating group of degree at least 5 is a commutator, and asks about other simple groups.

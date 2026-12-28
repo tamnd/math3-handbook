@@ -1,7 +1,7 @@
 ---
 title: Hai cách tính một kỳ vọng
 source: content/P3-probability-theory/02-expectation-integral/01-pexp-two-ways.md
-source_hash: "4269c2f5"
+source_hash: "55801fa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ Cho $X$ là một phần tử ngẫu nhiên của một không gian đo được
 
 1. Nếu $g \ge 0$ thì $\mathbb{E}[g(X)] = \int_E g \, d\mu_X$, trong đó cả hai vế có thể bằng $+\infty$.
 2. Biến $g(X)$ khả tích khi và chỉ khi $g$ khả tích theo $\mu_X$, và khi đó $\mathbb{E}[g(X)] = \int_E g \, d\mu_X$.
+:::
+
+::: lean thm:pexp-change-variables
 :::
 
 Chứng minh dùng quy trình chuẩn, một khuôn mẫu sẽ còn trở lại nhiều lần trong cuốn sách này. Ta chứng minh khẳng định cho các hàm chỉ thị, rồi cho các hàm đơn giản nhờ tính tuyến tính, rồi cho các hàm không âm nhờ hội tụ đơn điệu, và cuối cùng cho các hàm khả tích bằng cách lấy phần dương và phần âm.

@@ -1,7 +1,7 @@
 ---
 title: Các đường lập thành một grupoit
 source: content/F7-type-theory/11-identity-types/03-idty-groupoid.md
-source_hash: "e2cc8f23"
+source_hash: "e1053049"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Có một hạng thức $\mathrm{sym} : \Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to \
 :::
 
 ::: proof
-Bằng quy nạp đường với động cơ $C\,x\,y\,p = \mathrm{Id}_A(y, x)$. Trường hợp $C\,x\,x\,\mathrm{refl}_x = \mathrm{Id}_A(x, x)$ có hạng thức $\mathrm{refl}_x$. Vậy $\mathrm{sym}(p) = \mathrm{J}_C(\lambda x.\,\mathrm{refl}_x, x, y, p)$, và quy tắc tính toán của J cho $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$. ∎
+Bằng quy nạp đường với động cơ $C\,x\,y\,p = \mathrm{Id}_A(y, x)$. Trường hợp $C\,x\,x\,\mathrm{refl}_x = \mathrm{Id}_A(x, x)$ có hạng thức $\mathrm{refl}_x$. Vậy $\mathrm{sym}(p) = \mathrm{J}_C(\lambda x.\,\mathrm{refl}_x, x, y, p)$, và quy tắc tính toán của J cho $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$.
 :::
 
 ::: lean prop:idty-symm
@@ -26,7 +26,7 @@ Có một hạng thức $\mathrm{trans} : \Pi x\,y\,z{:}A.\,\mathrm{Id}_A(x, y) 
 :::
 
 ::: proof
-Cố định $x$ và $p : \mathrm{Id}_A(x, y)$, và dùng quy nạp đường có gốc trên đường thứ hai $q$, với điểm gốc $y$ và động cơ $C\,w\,q = \mathrm{Id}_A(x, w)$. Trường hợp $C\,y\,\mathrm{refl}_y = \mathrm{Id}_A(x, y)$ có hạng thức $p$. Vậy $\mathrm{trans}(p, q)$ là $\mathrm{Id.rec}$ áp dụng cho $p$ và $q$, và quy tắc tính toán cho $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$. ∎
+Cố định $x$ và $p : \mathrm{Id}_A(x, y)$, và dùng quy nạp đường có gốc trên đường thứ hai $q$, với điểm gốc $y$ và động cơ $C\,w\,q = \mathrm{Id}_A(x, w)$. Trường hợp $C\,y\,\mathrm{refl}_y = \mathrm{Id}_A(x, y)$ có hạng thức $p$. Vậy $\mathrm{trans}(p, q)$ là $\mathrm{Id.rec}$ áp dụng cho $p$ và $q$, và quy tắc tính toán cho $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$.
 :::
 
 ::: lean prop:idty-trans
@@ -52,7 +52,7 @@ Với $\mathrm{trans}(\mathrm{refl}_w, p) = p$, dùng quy nạp có gốc trên 
 
 Với các luật của 2, dùng quy nạp trên $p$ với động cơ phát biểu luật đó cho $p$. Trong trường hợp cơ sở $\mathrm{sym}(\mathrm{refl}_w) \equiv \mathrm{refl}_w$ và $\mathrm{trans}(\mathrm{refl}_w, \mathrm{refl}_w) \equiv \mathrm{refl}_w$, nên cả hai vế đều là $\mathrm{refl}_w$. Luật 3 cũng vậy: $\mathrm{sym}(\mathrm{sym}(\mathrm{refl}_w)) \equiv \mathrm{refl}_w$.
 
-Với luật 4, cố định $p$ và $q$ và dùng quy nạp có gốc trên $r$ với điểm gốc $y$. Trong trường hợp cơ sở, vế trái là $\mathrm{trans}(p, \mathrm{trans}(q, \mathrm{refl}_y)) \equiv \mathrm{trans}(p, q)$, và vế phải là $\mathrm{trans}(\mathrm{trans}(p, q), \mathrm{refl}_y) \equiv \mathrm{trans}(p, q)$. Vậy $\mathrm{refl}_{\mathrm{trans}(p, q)}$ chứng minh nó. ∎
+Với luật 4, cố định $p$ và $q$ và dùng quy nạp có gốc trên $r$ với điểm gốc $y$. Trong trường hợp cơ sở, vế trái là $\mathrm{trans}(p, \mathrm{trans}(q, \mathrm{refl}_y)) \equiv \mathrm{trans}(p, q)$, và vế phải là $\mathrm{trans}(\mathrm{trans}(p, q), \mathrm{refl}_y) \equiv \mathrm{trans}(p, q)$. Vậy $\mathrm{refl}_{\mathrm{trans}(p, q)}$ chứng minh nó.
 :::
 
 ::: lean thm:idty-groupoid
@@ -71,7 +71,7 @@ Với $f : A \to B$, có một hạng thức $\mathrm{ap}_f : \Pi x\,y{:}A.\,\ma
 :::
 
 ::: proof
-Hạng thức đó là $\mathrm{J}$ với động cơ $\mathrm{Id}_B(f\,x, f\,y)$ và trường hợp cơ sở $\mathrm{refl}_{f\,x}$. Với đường thứ nhất, cố định $p$ và dùng quy nạp có gốc trên $q$: trong trường hợp cơ sở cả hai vế rút gọn về $\mathrm{ap}_f(p)$, vì $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ và $\mathrm{ap}_f(\mathrm{refl}_y) \equiv \mathrm{refl}_{f\,y}$. Với đường thứ hai, dùng quy nạp trên $p$: cả hai vế rút gọn về $\mathrm{refl}_{f\,x}$. ∎
+Hạng thức đó là $\mathrm{J}$ với động cơ $\mathrm{Id}_B(f\,x, f\,y)$ và trường hợp cơ sở $\mathrm{refl}_{f\,x}$. Với đường thứ nhất, cố định $p$ và dùng quy nạp có gốc trên $q$: trong trường hợp cơ sở cả hai vế rút gọn về $\mathrm{ap}_f(p)$, vì $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ và $\mathrm{ap}_f(\mathrm{refl}_y) \equiv \mathrm{refl}_{f\,y}$. Với đường thứ hai, dùng quy nạp trên $p$: cả hai vế rút gọn về $\mathrm{refl}_{f\,x}$.
 :::
 
 ::: lean prop:idty-ap
@@ -99,7 +99,7 @@ Với $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ và $q : \mathrm{Id}_A(y, z)$:
 :::
 
 ::: proof
-Phần 1 là quy tắc tính toán. Với phần 2, cố định $p$ và dùng quy nạp có gốc trên $q$; trong trường hợp cơ sở cả hai vế rút gọn về $\mathrm{transport}^P(p, u)$. Với mỗi đường của phần 3, dùng quy nạp trên $p$ với $u$ hoặc $v$ trong động cơ; trong trường hợp cơ sở cả hai vế rút gọn về $u$ hoặc về $v$. ∎
+Phần 1 là quy tắc tính toán. Với phần 2, cố định $p$ và dùng quy nạp có gốc trên $q$; trong trường hợp cơ sở cả hai vế rút gọn về $\mathrm{transport}^P(p, u)$. Với mỗi đường của phần 3, dùng quy nạp trên $p$ với $u$ hoặc $v$ trong động cơ; trong trường hợp cơ sở cả hai vế rút gọn về $u$ hoặc về $v$.
 :::
 
 ::: lean prop:idty-transport

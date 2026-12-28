@@ -1,0 +1,5 @@
+title: "Riemann-Roch for curves"
+budget: 38
+concepts: [degree-of-invertible-sheaf, degree-of-vector-bundle, riemann-roch-theorem-sheaves, nodal-curve, different-divisor, wild-ramification, artin-schreier-curve, special-divisor, hyperelliptic-curve, clifford-theorem-curves, canonical-curve, petri-theorem]
+figures: [g14-rrcv-gaps, g14-rrcv-degree, g14-rrcv-delta, g14-rrcv-node, g14-rrcv-wild, g14-rrcv-clifford, g14-rrcv-genus-four, g14-rrcv-extensions]
+sources: [riemann1857, roch1865, brillnoether1874, noether1880, petri1923, rosenlicht1952, atiyah1957, saintdonat1973, hartshorne1977, gray1998, huneke1999, kleimanmartins2009, berkeschschreyer2015, biswasschaffhauser2016, park2022, stacksproject2026, mathlib2026]

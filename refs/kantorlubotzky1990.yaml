@@ -1,0 +1,12 @@
+key: kantorlubotzky1990
+type: article
+authors: [William M. Kantor, Alexander Lubotzky]
+title: The probability of generating a finite classical group
+journal: Geometriae Dedicata
+volume: 36
+number: 1
+year: 1990
+pages: 67-87
+doi: 10.1007/BF00181465
+open: false
+note: Proves with the classification of the finite simple groups that two random elements of a finite simple classical group generate it with a probability that tends to 1 when the order grows.

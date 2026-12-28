@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P3-probability-theory/00-front/01-p3-how-to-use.md
-source_hash: "326089d1"
+source_hash: "fac7b23e"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Mỗi mục mở đầu bằng một mô phỏng hoặc một ví dụ giải sẵn trên một trường hợp nhỏ, chẳng hạn một con xúc xắc, một đồng xu tung vài lần hoặc một bước ngẫu nhiên mười bước. Sau đó mục đưa ra các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài hơn nửa trang bắt đầu bằng kế hoạch của nó trong vài bước đánh số. Một định lý mà cuốn sách phát biểu không chứng minh thì nói rõ điều đó, và ghi tên một nguồn. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình viết bằng ngôn ngữ Go. Ví dụ là phép lấy mẫu bằng phép biến đổi phân vị, loạt mặt ngửa dài nhất trong một dãy lần tung và phép tìm ngược số của một hàm đặc trưng. Các ví dụ khác là phép biến đổi Legendre của một hàm lồi, thời gian chờ kỳ vọng cho một từ, bình Pólya và cách dựng chuyển động Brown của Lévy. Các chương trình nằm trong thư mục `examples/P3` của mã nguồn cuốn sách. Mỗi chương trình dùng một hạt giống cố định, nên nó in ra cùng các số mỗi lần chạy, và các phép thử của nó so các số đó với giá trị chính xác. Phần lớn các hình của cuốn sách được vẽ từ kết quả của một chương trình như vậy.
-6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có một phần lớn lý thuyết xác suất, từ tính độc lập và luật mạnh số lớn đến kỳ vọng có điều kiện và martingale. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
+6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có một phần lớn lý thuyết xác suất, từ tính độc lập và luật mạnh số lớn đến kỳ vọng có điều kiện và martingale. Sau một số phát biểu của cuốn sách này có một khung mang tên “Trong Lean”. Khung này cho biết tên của phát biểu trong Lean và phát biểu đó theo cách Lean đọc, và bạn có thể bỏ qua nó. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 9. Một bản tóm tắt.

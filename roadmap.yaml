@@ -379,10 +379,10 @@ volumes:
     slug: proof-theory
     shelf: F
     level: graduate
-    budget: 450
+    budget: 525
     prerequisites: [F3, F5, F7]
     msc: ["03F"]
-    status: writing
+    status: released
   - code: F14
     title: Monoidal Categories
     slug: monoidal-categories
@@ -631,10 +631,10 @@ volumes:
     slug: finite-group-theory
     shelf: A
     level: graduate
-    budget: 400
+    budget: 503
     prerequisites: [A8]
     msc: ["20D", "20E", "20B"]
-    status: writing
+    status: released
   - code: A16
     title: Cohen-Macaulay Rings
     slug: cohen-macaulay-rings
@@ -1311,7 +1311,7 @@ volumes:
     shelf: G
     level: undergraduate
     year: 3
-    budget: 500
+    budget: 556
     prerequisites: [G1, A2, N2]
     msc: ["58A", "57R"]
     status: released
@@ -1404,7 +1404,7 @@ volumes:
     slug: cohomology-of-schemes
     shelf: G
     level: graduate
-    budget: 510
+    budget: 513
     prerequisites: [G13, A10]
     msc: ["14F", "14C"]
     status: writing

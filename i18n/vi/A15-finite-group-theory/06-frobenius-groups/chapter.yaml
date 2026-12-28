@@ -1,9 +1,9 @@
 title: "Nhóm Frobenius"
-budget: 38
+budget: 40
 concepts: [frobenius-wielandt-theorem, fixed-point-free-automorphism, near-field, trivial-intersection-subgroup, exceptional-characters, odd-order-theorem]
 figures: [a15-frbg-opening, a15-frbg-partition, a15-frbg-wielandt, a15-frbg-complement, a15-frbg-inversion, a15-frbg-fixed-vector, a15-frbg-thompson, a15-frbg-near-field, a15-frbg-isometry]
 sources: [isaacs2008, isaacs1976, huppert1967, dixon1996, burnside1897, frobenius1901, dickson1905, burnside1911, zassenhaus1935, neumann1956, higman1957, suzuki1957, wielandt1958, brauersuzuki1959, thompson1959a, feitthompson1963, rowley1995, gonthier2013, rips2017, allcock2018, hexu2020, zhang2026, mathlib2026]
 source: content/A15-finite-group-theory/06-frobenius-groups/chapter.yaml
-source_hash: "120de9c1"
+source_hash: "599a8fa6"
 translator: agent
 reviewed_by: ""

@@ -17,7 +17,7 @@ The fields of $S^1$, $S^2$, $T^2$ and $S^3$ in @sec:vff-fields are complete, sin
 
 The support of a field $X$ is the closure of the set of the points where $X_p \ne 0$.
 
-::: lemma lem:vff-uniform-time (A uniform time) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
+::: lemma lem:vff-uniform-time (A uniform time)
 Let $K \subseteq M$ be compact. There is an $\varepsilon > 0$ with $(-\varepsilon, \varepsilon) \times K \subseteq \mathcal{D}$.
 :::
 
@@ -25,7 +25,10 @@ Let $K \subseteq M$ be compact. There is an $\varepsilon > 0$ with $(-\varepsilo
 By @thm:vff-fundamental-flows, $\mathcal{D}$ is open and contains $\{0\} \times K$. So each $p \in K$ has a neighbourhood $(-\varepsilon_p, \varepsilon_p) \times U_p$ in $\mathcal{D}$. Finitely many $U_p$ cover $K$. Let $\varepsilon$ be the least of their $\varepsilon_p$.
 :::
 
-::: theorem thm:vff-compact-complete (Compact support gives completeness) {lean="none: this library has not stated it yet"}
+::: lean lem:vff-uniform-time
+:::
+
+::: theorem thm:vff-compact-complete (Compact support gives completeness)
 A smooth vector field with compact support is complete. In particular every smooth vector field on a compact manifold is complete.
 :::
 
@@ -33,6 +36,9 @@ A smooth vector field with compact support is complete. In particular every smoo
 Let $K$ be the support of $X$, and take $\varepsilon$ from @lem:vff-uniform-time. For $p \notin K$ we have $X_p = 0$, and the constant curve at $p$ is an integral curve on $\mathbb{R}$. So $(-\varepsilon, \varepsilon) \times M \subseteq \mathcal{D}$: every maximal integral curve is defined for $|t| < \varepsilon$ around each of its starting points.
 
 Suppose that $J_p = (a, b)$ with $b < \infty$. Take $s \in J_p$ with $s > b - \varepsilon$, and let $q = \theta_s(p)$. By @lem:vff-group-law, $J_q = J_p - s$, whose right end is $b - s < \varepsilon$. But $J_q \supseteq (-\varepsilon, \varepsilon)$. This is a contradiction, so $b = \infty$. In the same way $a = -\infty$.
+:::
+
+::: lean thm:vff-compact-complete
 :::
 
 The proof gives more. If a maximal integral curve has a finite end, it cannot stay in a compact set near that end.

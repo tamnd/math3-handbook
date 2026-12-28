@@ -1,0 +1,5 @@
+title: Chern classes and intersection theory
+budget: 26
+concepts: [segre-class, chern-class-chow, whitney-sum-formula, normal-cone-subscheme, regular-embedding, deformation-to-normal-cone, gysin-homomorphism, intersection-product, grothendieck-riemann-roch-theorem]
+figures: [g14-chrn-fields, g14-chrn-projective-bundle, g14-chrn-deformation, g14-chrn-diagonal, g14-chrn-planes]
+sources: [fulton1998, eisenbudharris2016, serre1965, hirzebruch1966, grothendieck1958b, borelserre1958, stacksproject2026, mathlib2026, openai2026serrepos, openai2026hodgecm]

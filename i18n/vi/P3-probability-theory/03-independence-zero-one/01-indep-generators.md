@@ -1,7 +1,7 @@
 ---
 title: Kiểm tra tính độc lập trên các họ sinh
 source: content/P3-probability-theory/03-independence-zero-one/01-indep-generators.md
-source_hash: "52fa6f0c"
+source_hash: "2434cf19"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $$ \mathbb{P}\Big( \bigcap_{j \in J} A_j \Big) = \prod_{j \in J} \mathbb{P}(A_j)
 Các phần tử ngẫu nhiên $(X_i)_{i \in I}$ là độc lập khi các σ-đại số $\sigma(X_i)$ độc lập. Các lớp biến cố $(\mathcal{C}_i)_{i \in I}$, mỗi lớp là một tập con của $\mathcal{F}$, là độc lập khi @eq:indep-product-rule đúng với mỗi $J$ hữu hạn và mỗi cách chọn $A_j \in \mathcal{C}_j$.
 :::
 
+::: lean def:indep-sigma-algebras
+:::
+
 Với các biến ngẫu nhiên, đây là định nghĩa [[independent-random-variables]] trong P1, @def:independent-random-variables, vì $\sigma(X)$ là họ các biến cố $\{X \in B\}$ với $B$ là tập Borel. Với các biến cố, $A_1, A_2, \ldots$ độc lập toàn phần theo nghĩa của @def:mutually-independent khi và chỉ khi các σ-đại số $\{\varnothing, A_i, A_i^c, \Omega\}$ độc lập, theo @prop:cp-independent-complements. Tập chỉ số $I$ có thể vô hạn, nhưng mỗi điều kiện chỉ liên quan đến hữu hạn biến cố.
 
 ## Một π-hệ là đủ
@@ -80,6 +83,9 @@ Cố định $j_0 \in J$ và các biến cố $A_j \in \mathcal{P}_j$ với $j \
 Vậy $\mathcal{D}$ là một hệ Dynkin, hay λ-hệ (@def:salg-dynkin). Theo giả thiết, nó chứa π-hệ $\mathcal{P}_{j_0}$. Theo định lý π-λ, $\mathcal{D}$ chứa $\sigma(\mathcal{P}_{j_0})$.
 
 Vậy các lớp $\sigma(\mathcal{P}_{j_0})$ và $\mathcal{P}_j$ với $j \ne j_0$ là độc lập. Mỗi lớp vẫn là một π-hệ, nên cùng bước đó áp dụng được cho chỉ số tiếp theo của $J$. Sau $|J|$ bước, mỗi $\mathcal{P}_j$ được thay bằng $\sigma(\mathcal{P}_j)$.
+:::
+
+::: lean thm:indep-pi-system
 :::
 
 Giả thiết cần cho mỗi họ con hữu hạn, vì bước 1 của chứng minh dùng họ nhỏ hơn. Nếu $\Omega$ thuộc mỗi $\mathcal{P}_i$, như với các hình chữ nhật, thì điều kiện cho cả họ đã chứa các điều kiện cho các họ nhỏ hơn.
@@ -108,6 +114,9 @@ Gọi $\mathcal{P}_k$ là lớp các giao hữu hạn $A_{i_1} \cap \cdots \cap 
 Lấy một tập hữu hạn $L \subseteq K$ và một tập $B_k \in \mathcal{P}_k$ với mỗi $k \in L$. Mỗi $B_k$ là giao của các biến cố lấy từ các $\mathcal{F}_i$ phân biệt với $i \in I_k$, và các khối $I_k$ rời nhau. Vậy mọi biến cố này đến từ các σ-đại số phân biệt, và @eq:indep-product-rule cho các $\mathcal{F}_i$ cho
 $$ \mathbb{P}\Big( \bigcap_{k \in L} B_k \Big) = \prod_{k \in L} \prod_{l} \mathbb{P}(A_{i_l}) = \prod_{k \in L} \mathbb{P}(B_k) . $$
 Vậy các lớp $\mathcal{P}_k$ độc lập, và @thm:indep-pi-system hoàn tất chứng minh.
+:::
+
+::: lean thm:indep-grouping
 :::
 
 Một hàm của một khối là đo được đối với σ-đại số của khối đó. Vậy với một dãy độc lập $X_1, X_2, \ldots$, các biến $X_1 + X_2 + X_3$, $\max(X_4, X_5)$ và $\limsup_n X_n$ độc lập, vì chúng dùng các khối rời nhau $\{1, 2, 3\}$, $\{4, 5\}$ và $\{6, 7, \ldots\}$. Biến cuối cùng cần khối vô hạn: $\limsup_n X_n$ không phụ thuộc vào $X_1, \ldots, X_5$, và nó đo được đối với $\sigma(X_6, X_7, \ldots)$.

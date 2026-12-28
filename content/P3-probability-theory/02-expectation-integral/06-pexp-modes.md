@@ -36,6 +36,9 @@ $$ \mathbb{E}|X_n - X|^p \to 0 . $$
 For $p = 1$ this is **convergence in mean**, and for $p = 2$ it is convergence in mean square.
 :::
 
+::: lean def:pexp-convergence-mean
+:::
+
 In the language of N6 this is convergence in the norm of the space $L^p$ of the probability space. On a probability space the modes are ordered: by Lyapunov's inequality (@prop:pexp-lyapunov), convergence in $L^p$ gives convergence in $L^q$ for each $q < p$.
 
 @fig:pexp-modes shows the four modes in one diagram, with the condition for each way back and a counterexample that shows that it is needed.
@@ -128,6 +131,9 @@ Convergence in probability does not give almost sure convergence, but it gives i
 1. Choose $n_k > n_{k - 1}$ with $\mathbb{P}(|X_{n_k} - X| > 2^{-k}) < 2^{-k}$. The sum of these probabilities is finite, so by the lemma of Borel and Cantelli, almost surely only finitely many of the events occur. On this event of probability $1$, $|X_{n_k} - X| \le 2^{-k}$ for each large $k$, so $X_{n_k} \to X$.
 
 2. If $X_n \to X$ in probability, so does each subsequence, and part 1 applies to it. Conversely, suppose that $X_n$ does not tend to $X$ in probability. Then there are $\varepsilon > 0$, $\eta > 0$ and a subsequence with $\mathbb{P}(|X_{n_j} - X| > \varepsilon) \ge \eta$ for each $j$. A further subsequence of it converges almost surely, so in probability by part 1 of @thm:pexp-modes, and this contradicts the bound $\eta$.
+:::
+
+::: lean prop:pexp-subsequence
 :::
 
 For the typewriter, the subsequence $n_k = 2^k$ gives the intervals $[0, 2^{-k})$, and $X_{2^k}(\omega) = 0$ as soon as $2^{-k} \le \omega$. So $X_{2^k} \to 0$ at each $\omega > 0$.

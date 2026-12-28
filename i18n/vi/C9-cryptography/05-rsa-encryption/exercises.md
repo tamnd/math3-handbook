@@ -146,6 +146,16 @@ Cho $(N, e)$ là một khóa RSA với $e = 3$, và dùng @prop:rsac-coppersmith
 4. Với $e = 65537$, cùng phương pháp đó tìm được bao nhiêu bit chưa biết khi $N$ có 2048 bit?
 :::
 
+::: exercise exr:rsac-bleichenbacher {level=4 source=bleichenbacher1998}
+Cuộc tấn công của @alg:rsac-bleichenbacher [@bleichenbacher1998], đầy đủ. Cho $N$ có $k \ge 12$ byte và đặt $B = 256^{k-2}$, sao cho $N \ge 256 B$. Bản mã $c = m^e \bmod N$ là trung thực, nên $2B \le m < 3B$ và $s_0 = 1$.
+
+1. Chỉ ra rằng không có $s$ nào với $2 \le s \le N/(3B)$ làm cho $c\,s^e \bmod N$ hợp khuôn.
+2. Chứng minh rằng $m$ nằm trong một đoạn của mỗi $M_i$, và thuật toán trả về $m$ nếu thuật toán dừng.
+3. Chỉ ra rằng mỗi đoạn của $M_i$ có nhiều nhất $\lfloor (B-1)/s_i \rfloor + 1$ số nguyên, và bước 2c cho $s_i \ge 2s_{i-1} - 1$. Giả sử các bước $t+1, \ldots, t+j$ đều dùng bước 2c. Cần $j$ lớn đến mức nào để mỗi đoạn của $M_{t+j}$ là một số duy nhất?
+4. Cho $M_{i-1}$ là một đoạn $[a, b]$. Chỉ ra rằng bước 3 có nhiều nhất $\lfloor (s_i (b - a) + B - 1)/N \rfloor + 1$ giá trị của $r$. Điều này cho gì với $i = 1$?
+5. Dùng mô hình kinh nghiệm: $ms \bmod N$ phân phối đều theo môđun $N$, và $k - 2$ byte cuối của một số trong cửa sổ phân phối đều. Chỉ ra rằng một số trong cửa sổ là một khối đúng khuôn dạng với xác suất $p = (255/256)^8 (1 - (255/256)^{k-10})$. Tính $p$ với $k = 32$ và $k = 128$. Bước 2a cần trung bình bao nhiêu truy vấn nếu $N/B = 53164$ và $k = 32$, và nếu $N/B = 2^{16}$ và $k = 128$? Lần chạy của @ex:rsac-bleichenbacher cần 61047 truy vấn cho $s_1$. Điều đó có đáng ngạc nhiên không?
+:::
+
 ::: exercise exr:rsac-order-compute {level=2 compute=true}
 Các hàm `Order` và `FactorWithOrder` của gói `rsa` thuộc về @alg:rsac-order-factoring. Với $N = 1032247$, tìm cấp của 2 và các nhân tử mà cấp đó cho, như trong @ex:rsac-order-factoring. Sau đó làm tương tự với $a = 3$ và $a = 6$. Trong mỗi trường hợp, nhân tử nào đến từ $\gcd(a^{r/2} - 1, N)$, và mỗi lần tìm cấp tốn bao nhiêu phép nhân?
 :::

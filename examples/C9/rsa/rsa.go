@@ -2,8 +2,10 @@
 // running key, the factors from a pair of exponents (alg:rsac-factor-from-d),
 // the cube root of a broadcast message, Wiener's attack (alg:rsac-wiener),
 // square roots modulo pq and the Goldwasser-Micali scheme, the quadratic sieve
-// (alg:rsac-quadratic-sieve) and factoring with an order
-// (alg:rsac-order-factoring). Textbook RSA is not secure, and the keys here are
+// (alg:rsac-quadratic-sieve), factoring with an order
+// (alg:rsac-order-factoring) and Bleichenbacher's narrowing of an interval
+// against a local oracle for PKCS #1 v1.5 padding
+// (alg:rsac-bleichenbacher). Textbook RSA is not secure, and the keys here are
 // toys. For real data use the package crypto/rsa of the Go standard library.
 package rsa
 

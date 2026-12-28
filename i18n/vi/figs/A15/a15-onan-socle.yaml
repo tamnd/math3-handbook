@@ -1,0 +1,3 @@
+# The figure a15-onan-socle has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-onan-socle: 'Hai cột, mỗi cột ba điểm. Từ dưới lên, cột bên trái có N_x, J và N, cột bên phải có G_x, JG_x và G. Cột bên phải nằm cao hơn. Có các đường nối các điểm của mỗi cột, và ba đường xiên đi lên từ N_x tới G_x, từ J tới JG_x và từ N tới G. Các điểm J và JG_x là vòng tròn rỗng, và các đường tại chúng là nét đứt.'

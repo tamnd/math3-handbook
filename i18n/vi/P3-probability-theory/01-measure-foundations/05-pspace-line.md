@@ -1,7 +1,7 @@
 ---
 title: Phân phối trên đường thẳng
 source: content/P3-probability-theory/01-measure-foundations/05-pspace-line.md
-source_hash: "b55d7a30"
+source_hash: "ae276c16"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Cho $\mu$ là một độ đo hữu hạn trên các tập Borel của $\mathbb{
 3. Độ đo $\mu$ là *liên tục kỳ dị* nếu $\mu(\{x\}) = 0$ với mỗi $x$ và $\mu(\mathbb{R} \setminus N) = 0$ với một tập Borel $N$ nào đó có $\lambda(N) = 0$.
 
 Một xác suất thuộc loại thứ ba là một **phân phối liên tục kỳ dị**.
+:::
+
+::: lean def:pspace-singular-law
 :::
 
 Theo định lý Radon-Nikodym (N6, @thm:radn-radon-nikodym), $\mu$ liên tục tuyệt đối đúng khi nó có hàm mật độ: một hàm Borel $f \ge 0$ với $\mu(B) = \int_B f \, d\lambda$ với mọi tập Borel $B$. Hai loại đầu là các phân phối rời rạc và các phân phối liên tục của P1. Loại thứ ba là mới. Hàm phân phối của nó liên tục, nhưng nó không có hàm mật độ.

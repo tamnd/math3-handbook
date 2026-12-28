@@ -1,0 +1,5 @@
+# The labels of figs/F13/f13-impd-notation.py in Vietnamese.
+'no condition': 'không có điều kiện'
+'$\Omega < \psi(\Omega)$ is false': '$\Omega < \psi(\Omega)$ sai'
+alt:
+  f13-impd-notation: "Ba cây mọc xuống dưới, với một ký hiệu trong mỗi vòng tròn, và biểu thức ở phía trên mỗi cây. Cây thứ nhất có psi ở trên cùng, bên dưới là Omega ở bên trái và psi ở bên phải; dưới psi thứ hai này có một Omega. Cây thứ hai có psi ở trên cùng và hai vòng tròn chứa Omega ở bên dưới. Giữa biểu thức thứ nhất và biểu thức thứ hai có một dấu nhỏ hơn. Cây thứ ba chỉ có một nhánh: psi, dưới nó là psi, và dưới nữa là Omega; các vòng tròn chứa psi của cây này có nét đứt. Dưới cây thứ nhất có ghi: Omega nhỏ hơn Omega cộng psi của Omega. Dưới cây thứ hai có ghi rằng không có điều kiện. Dưới cây thứ ba có ghi rằng Omega nhỏ hơn psi của Omega là sai."

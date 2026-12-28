@@ -3,7 +3,7 @@ title: Finite Group Theory
 slug: finite-group-theory
 level: graduate
 year: 5
-budget: 490
+budget: 503
 prerequisites: [A8]
 lean_lib: A15
 chapters:
@@ -17,4 +17,4 @@ chapters:
   - 08-projective-special-linear
   - 09-classical-groups
   - 10-onan-scott
-  - 11-classification
+  - 11-cfsg-classification

@@ -1,0 +1,12 @@
+key: brauerfowler1955
+type: article
+authors: [Richard Brauer, K. A. Fowler]
+title: On groups of even order
+journal: Annals of Mathematics
+volume: 62
+number: 3
+year: 1955
+pages: 565-583
+doi: 10.2307/1970080
+open: false
+note: Bounds the order of a simple group by the order of the centralizer of an involution.

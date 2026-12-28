@@ -1,7 +1,7 @@
 ---
 title: Độ đo tích và sự tồn tại
 source: content/P3-probability-theory/03-independence-zero-one/02-indep-products.md
-source_hash: "c18ac772"
+source_hash: "e90d3210"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \mu_{(X, Y)}(B \times C) = \mathbb{P}(X \in B, Y \in C), \qquad (\mu_X \otime
 Nếu hai phân phối bằng nhau thì hai số này bằng nhau với mọi $B$ và $C$, và đó chính là tính độc lập của $\sigma(X)$ và $\sigma(Y)$. Ngược lại, nếu $X$ và $Y$ độc lập thì hai xác suất bằng nhau trên các hình chữ nhật. Các hình chữ nhật tạo thành một π-hệ sinh ra $\mathcal{E} \otimes \mathcal{G}$, nên hai xác suất bằng nhau trên $\mathcal{E} \otimes \mathcal{G}$ theo @thm:pspace-law-unique. Chứng minh cho $n$ thừa số cũng như vậy, với các hộp $B_1 \times \cdots \times B_n$.
 :::
 
+::: lean prop:indep-product-law
+:::
+
 Nhờ nó, các định lý Tonelli và Fubini của N6 (@thm:fub-tonelli, @thm:fub-fubini) tính các kỳ vọng của các biến độc lập như các tích phân lặp. P1 đã chứng minh kết quả tiếp theo bằng cách xấp xỉ bởi các biến rời rạc (@thm:expectation-product-independent). Dưới đây là một chứng minh thứ hai, từ phân phối tích và định lý Fubini.
 
 ::: proposition prop:indep-mean-product (Kỳ vọng của một tích)
@@ -44,6 +47,9 @@ $$ \mathbb{E}[XY] = \int_{\mathbb{R}^2} xy \, d\mu_{(X, Y)}(x, y) = \int_{\mathb
 Với phần 1, hàm dưới dấu tích phân không âm trên giá của phân phối tích, và định lý Tonelli cho $\int \big( \int xy \, d\mu_Y(y) \big) d\mu_X(x) = \int x \, \mathbb{E}[Y] \, d\mu_X(x) = \mathbb{E}[X] \, \mathbb{E}[Y]$. Với phần 2, phần 1 áp dụng cho $|X|$ và $|Y|$ cho $\mathbb{E}|XY| = \mathbb{E}|X| \, \mathbb{E}|Y| < \infty$. Vậy $xy$ khả tích đối với phân phối tích, và định lý Fubini cho cùng tích phân lặp đó. Phần 3 là phần 2 áp dụng cho các biến $f(X)$ và $g(Y)$, là các biến độc lập, vì $\sigma(f(X)) \subseteq \sigma(X)$ và $\sigma(g(Y)) \subseteq \sigma(Y)$.
 :::
 
+::: lean prop:indep-mean-product
+:::
+
 Trong @ex:indep-diagonal, cặp $(X, Y')$ có $\mathbb{E}[XY'] = \frac13 \ne \frac14$, nên $X$ và $Y'$ không độc lập. Chiều ngược lại của phần 2 sai: $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ chỉ nói rằng $X$ và $Y$ không tương quan. Phần 3 với mọi $f$ và $g$ bị chặn tương đương với tính độc lập, vì các hàm chỉ thị $f = \mathbf{1}_B$ và $g = \mathbf{1}_C$ cho quy tắc tích.
 
 ## Các dãy độc lập tồn tại
@@ -58,6 +64,9 @@ Nhiều dãy trong xác suất không độc lập: các vị trí của một b
 Với mỗi $n \ge 1$, cho $\nu_n$ là một xác suất trên $\mathbb{R}^n$ với các tập Borel. Giả sử họ này tương thích: với mỗi $n$ và mỗi tập Borel $B \subseteq \mathbb{R}^n$,
 $$ \nu_{n+1}(B \times \mathbb{R}) = \nu_n(B) . $$
 Khi đó có đúng một xác suất $\nu$ trên $\mathbb{R}^{\mathbb{N}}$ với σ-đại số tích sao cho $\nu(B \times \mathbb{R} \times \mathbb{R} \times \cdots) = \nu_n(B)$ với mỗi $n$ và mỗi tập Borel $B \subseteq \mathbb{R}^n$.
+:::
+
+::: lean thm:indep-kolmogorov-extension
 :::
 
 Ở đây ta không chứng minh định lý này. Tính duy nhất suy ra từ @thm:pspace-law-unique, vì các tập trụ $B \times \mathbb{R} \times \cdots$ tạo thành một π-hệ. Sự tồn tại là phần khó: $\nu$ được định nghĩa trên các tập trụ bằng công thức của định lý, và định lý mở rộng Carathéodory (N6, Chương 3) cần tính cộng tính đếm được trên các tập trụ. Chứng minh điều này dùng tính chất một xác suất Borel trên $\mathbb{R}^n$ là chính quy trong, với các tập compact. P4, Chương 1 chứng minh định lý cho các phân phối trên các không gian Ba Lan và cho các tập chỉ số khác $\mathbb{N}$.

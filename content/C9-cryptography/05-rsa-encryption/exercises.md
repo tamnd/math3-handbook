@@ -141,6 +141,16 @@ Let $(N, e)$ be an RSA key with $e = 3$, and use @prop:rsac-coppersmith as a too
 4. With $e = 65537$, how many unknown bits does the same method find for $N$ of 2048 bits?
 :::
 
+::: exercise exr:rsac-bleichenbacher {level=4 source=bleichenbacher1998}
+The attack of @alg:rsac-bleichenbacher [@bleichenbacher1998], in full. Let $N$ have $k \ge 12$ bytes and let $B = 256^{k-2}$, so that $N \ge 256 B$. The ciphertext $c = m^e \bmod N$ is honest, so $2B \le m < 3B$ and $s_0 = 1$.
+
+1. Show that no $s$ with $2 \le s \le N/(3B)$ makes $c\,s^e \bmod N$ conforming.
+2. Prove that $m$ lies in an interval of each $M_i$, and that the algorithm returns $m$ if it stops.
+3. Show that each interval of $M_i$ has at most $\lfloor (B-1)/s_i \rfloor + 1$ integers, and that step 2c gives $s_i \ge 2s_{i-1} - 1$. Suppose that the steps $t+1, \ldots, t+j$ all use step 2c. How large must $j$ be so that each interval of $M_{t+j}$ is a single number?
+4. Let $M_{i-1}$ be one interval $[a, b]$. Show that step 3 has at most $\lfloor (s_i (b - a) + B - 1)/N \rfloor + 1$ values of $r$. What does this give for $i = 1$?
+5. Use the heuristic model: $ms \bmod N$ is uniform modulo $N$, and the last $k - 2$ bytes of a number in the window are uniform. Show that a number in the window is a well formed block with probability $p = (255/256)^8 (1 - (255/256)^{k-10})$. Compute $p$ for $k = 32$ and $k = 128$. How many queries does step 2a need on average if $N/B = 53164$ and $k = 32$, and if $N/B = 2^{16}$ and $k = 128$? The run of @ex:rsac-bleichenbacher needed 61047 queries for $s_1$. Is this surprising?
+:::
+
 ::: exercise exr:rsac-order-compute {level=2 compute=true}
 The functions `Order` and `FactorWithOrder` of the package `rsa` belong to @alg:rsac-order-factoring. For $N = 1032247$, find the order of 2 and the factors that it gives, as in @ex:rsac-order-factoring. Then do the same for $a = 3$ and $a = 6$. Which factor comes from $\gcd(a^{r/2} - 1, N)$ in each case, and how many products does each search for the order make?
 :::
