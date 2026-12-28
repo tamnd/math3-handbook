@@ -137,9 +137,6 @@ def extendByZeroEquiv (A : Type) [AddCommGroup A] (G : TwoSheaf) :
 ```
 :::
 
-::: lean exr:shfc-lean
-:::
-
 ## Talk about it
 
 1. "The group $H^1(X, \mathcal{F})$ is the set of problems that have solutions near every point." What is right in this sentence, and when are two problems the same?

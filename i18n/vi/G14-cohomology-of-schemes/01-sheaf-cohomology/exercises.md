@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G14-cohomology-of-schemes/01-sheaf-cohomology/exercises.md
-source_hash: "1b167c99"
+source_hash: "07165fe7"
 translator: agent
 reviewed_by: ""
 ---
@@ -139,9 +139,6 @@ theorem extendByZero_sections (A : Type) [AddCommGroup A] (x : (extendByZero A).
 def extendByZeroEquiv (A : Type) [AddCommGroup A] (G : TwoSheaf) :
     TwoSheaf.Hom (extendByZero A) G ≃ (A →+ G.E) := by sorry
 ```
-:::
-
-::: lean exr:shfc-lean
 :::
 
 ## Cùng trao đổi
