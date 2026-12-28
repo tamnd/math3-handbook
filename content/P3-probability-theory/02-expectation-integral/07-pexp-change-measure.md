@@ -33,6 +33,9 @@ $$ \mathbb{Q}(A) = \mathbb{E}\big[Z \mathbf{1}_A\big] , \qquad A \in \mathcal{F}
 We write $Z = d\mathbb{Q}/d\mathbb{P}$, and $\mathbb{E}_\mathbb{Q}$ for the expectation under $\mathbb{Q}$. The passage from $\mathbb{P}$ to $\mathbb{Q}$ is a **change of probability**.
 :::
 
+::: lean def:pexp-change-measure
+:::
+
 $\mathbb{Q}$ is a probability: $\mathbb{Q}(\Omega) = \mathbb{E}[Z] = 1$, and countable additivity follows from monotone convergence for series. This is the measure with density of N6 (@prop:mct-density-measure), and $\mathbb{P}(A) = 0$ implies $\mathbb{Q}(A) = 0$. The theorem of Radon and Nikodym (N6, @thm:radn-radon-nikodym) gives the converse: each probability $\mathbb{Q}$ on $\mathcal{F}$ with this property has a density $Z$, unique almost surely.
 
 ::: proposition prop:pexp-change-law (Means under a change of probability)
@@ -49,6 +52,9 @@ Let $\mathbb{Q}$ have the density $Z$ with respect to $\mathbb{P}$.
 2. By part 1 with $Y = \mathbf{1}_A / Z$, which is defined almost surely, $\mathbb{E}_\mathbb{Q}[\mathbf{1}_A / Z] = \mathbb{E}[\mathbf{1}_A \mathbf{1}\{Z > 0\}] = \mathbb{P}(A)$.
 
 3. The first formula is part 1 with $Y = \mathbf{1}\{X \in B\}$. If $Z = h(X)$, then $\mathbb{E}[h(X) \mathbf{1}\{X \in B\}] = \int_B h \, d\mu_X$ by @thm:pexp-change-variables.
+:::
+
+::: lean prop:pexp-change-law
 :::
 
 In @ex:pexp-reweight-coin the density is $Z = h(H)$ with $h(k) = (2p)^k (2(1 - p))^{10 - k}$. By part 3 the law of $H$ under $\mathbb{Q}$ has the weights $h(k) \binom{10}{k} 2^{-10} = \binom{10}{k} p^k (1 - p)^{10 - k}$, the binomial law with the parameter $p$. @fig:pexp-tilt shows the density and the two laws.

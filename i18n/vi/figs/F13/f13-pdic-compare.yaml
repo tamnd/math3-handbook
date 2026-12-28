@@ -1,0 +1,10 @@
+# The labels of figs/F13/f13-pdic-compare.py in Vietnamese.
+'compare $\varphi_{\alpha}(\beta)$ with $\varphi_{\gamma}(\delta)$': 'so sánh $\varphi_{\alpha}(\beta)$ với $\varphi_{\gamma}(\delta)$'
+'compare $\beta \ \text{with}\ \varphi_{\gamma}(\delta)$': 'so sánh $\beta \ \text{với}\ \varphi_{\gamma}(\delta)$'
+'since $5 < \varphi_2(0)$': 'vì $5 < \varphi_2(0)$'
+'compare $\beta \ \text{with}\ \delta$': 'so sánh $\beta \ \text{với}\ \delta$'
+'since $5 > 2$': 'vì $5 > 2$'
+'compare $\varphi_{\alpha}(\beta) \ \text{with}\ \delta$': 'so sánh $\varphi_{\alpha}(\beta) \ \text{với}\ \delta$'
+'since $\varepsilon_1 < \varepsilon_1 + 1$': 'vì $\varepsilon_1 < \varepsilon_1 + 1$'
+alt:
+  f13-pdic-compare: "Ở trên cùng, một ô yêu cầu so sánh hai giá trị của các hàm Veblen, giá trị thứ nhất có chỉ số alpha và đối số beta, giá trị thứ hai có chỉ số gamma và đối số delta. Ba mũi tên dẫn xuống ba ô. Bên trái, alpha nhỏ hơn gamma: so sánh beta với giá trị thứ hai. Ở giữa, hai chỉ số bằng nhau: so sánh beta với delta. Bên phải, alpha lớn hơn gamma: so sánh giá trị thứ nhất với delta. Dưới mỗi ô có một ví dụ. Bên trái: chỉ số 1 tại 5 nhỏ hơn chỉ số 2 tại 0, vì 5 nhỏ hơn. Ở giữa: chỉ số 1 tại 5 lớn hơn chỉ số 1 tại 2, vì 5 lớn hơn 2. Bên phải: chỉ số 1 tại 1 nhỏ hơn chỉ số 0 tại epsilon một cộng 1, vì epsilon một nhỏ hơn epsilon một cộng 1."

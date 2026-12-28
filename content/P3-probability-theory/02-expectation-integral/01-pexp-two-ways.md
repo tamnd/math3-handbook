@@ -58,6 +58,9 @@ Let $X$ be a random element of a measurable space $(E, \mathcal{E})$ with the la
 2. The variable $g(X)$ is integrable if and only if $g$ is integrable against $\mu_X$, and then $\mathbb{E}[g(X)] = \int_E g \, d\mu_X$.
 :::
 
+::: lean thm:pexp-change-variables
+:::
+
 The proof uses the standard machine, a pattern that comes back many times in this volume. We prove the claim for indicators, then for simple functions by linearity, then for nonnegative functions by monotone convergence, and last for integrable functions by taking the positive and negative parts.
 
 ::: proof

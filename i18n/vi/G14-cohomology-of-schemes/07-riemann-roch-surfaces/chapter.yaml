@@ -1,0 +1,9 @@
+title: "Riemann-Roch cho mặt"
+budget: 42
+concepts: [intersection-number-surface, self-intersection-number, riemann-roch-theorem-surfaces, irregularity-of-surface, geometric-genus-surface, numerical-equivalence, neron-severi-group, hodge-index-theorem, nakai-moishezon-criterion, castelnuovo-severi-inequality, weil-bound-curves, ruled-surface-algebraic, noether-formula]
+figures: [g14-rrsf-weil, g14-rrsf-triangle, g14-rrsf-move, g14-rrsf-blow-up, g14-rrsf-tacnode, g14-rrsf-six-points, g14-rrsf-index, g14-rrsf-ample, g14-rrsf-frobenius]
+sources: [severi1906, hodge1937, weil1948b, neron1952, grothendieck1958a, mattucktate1958, nakai1963, hartshorne1970, hartshorne1977, beauville1996, kleiman2005, liedtke2013, milne2015, liuouyang2020, openai2026fujita, openai2026nagata, stacksproject2026, mathlib2026]
+source: content/G14-cohomology-of-schemes/07-riemann-roch-surfaces/chapter.yaml
+source_hash: "2fea5c4d"
+translator: agent
+reviewed_by: ""

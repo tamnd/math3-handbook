@@ -1,0 +1,5 @@
+# The labels of figs/G14/g14-sfin-chow.py in Vietnamese.
+'projective': 'xạ ảnh'
+'proper': 'riêng'
+alt:
+  g14-sfin-chow: "Một hình bầu dục Z' ở trên và một hình bầu dục Z ở dưới, với một mũi tên pi đi xuống từ Z' đến Z. Trong Z, một đường cong ngắn nét đậm được ghi B. Trong Z', một mảng tô màu lớn hơn nằm phía trên đường cong đó được ghi pi^{-1}(B). Các phần nằm ngoài hai tập này được ghi cùng một chữ U. Từ Z' và từ Z có các mũi tên đi sang phải đến Y: mũi tên trên ghi “xạ ảnh”, mũi tên dưới ghi “riêng”."

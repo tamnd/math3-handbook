@@ -8,7 +8,7 @@ The width comes from the non-squeezing theorem in Gromov's paper of 1985 [@gromo
 
 ## Where it goes
 
-Chapter 12 proves Arnold's conjecture for the torus, with the action of loops as in Chapter 10. The question of how large a capacity of a convex body can be, and its link with Mahler's conjecture, is open. The surveys of Schlenk [@schlenk2017] and Hutchings [@hutchings2011b] go further into embeddings.
+Chapter 12 proves Arnold's conjecture for the torus, with the action of loops as in Chapter 10. How large a capacity of a convex body can be is an open question in December 2026. It is linked with Mahler's conjecture, as @sec:hofr-viterbo explains. The surveys of Schlenk [@schlenk2017] and Hutchings [@hutchings2011b] go further into embeddings.
 
 ## Other books
 

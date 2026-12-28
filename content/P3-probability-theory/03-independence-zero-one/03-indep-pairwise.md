@@ -24,6 +24,9 @@ $$ Y_S = \sum_{i \in S} B_i \bmod 2 . $$
 The $2^k - 1$ bits $Y_S$ are the pairwise independent family of $k$ bits. For $k = 2$ they are $B_1$, $B_2$ and $B_1 \oplus B_2$.
 :::
 
+::: lean def:indep-pairwise-family
+:::
+
 ::: proposition prop:indep-xor (The family is pairwise independent)
 1. Each $Y_S$ is a fair bit.
 2. For distinct nonempty sets $S$ and $T$, the bits $Y_S$ and $Y_T$ are independent.
@@ -38,6 +41,9 @@ For part 1, take $i \in S$. The map that changes the bit $B_i$ is a bijection of
 For part 2, the sets differ, so one of them has an element that the other one does not have. Say $i \in S \setminus T$; the other case is the same. For each value $b$ of $Y_T$, the seeds with $Y_T = b$ are closed under the change of $B_i$, since $i \notin T$. On these seeds the change of $B_i$ changes $Y_S$, so half of them have $Y_S = 1$. By part 1 there are $2^{k-1}$ seeds with $Y_T = b$, so each of the four values of $(Y_S, Y_T)$ has $2^{k-2}$ seeds. This is the probability $\frac14 = \frac12 \cdot \frac12$.
 
 For part 3, each $B_i$ with $i \in S \cap T$ appears twice in $Y_S + Y_T$, so $Y_S \oplus Y_T = Y_U$. If $Y_S = Y_T = 1$ then $Y_U = 0$. The set $U$ is nonempty, since $S \ne T$.
+:::
+
+::: lean prop:indep-xor
 :::
 
 The program checks part 2, and so part 1, by counting the seeds, for $k = 2, \ldots, 6$. It checks part 3 for one triple of masks with $k = 3$. For $k$ bits it uses the mask of $S$, a number from $1$ to $2^k - 1$, and the parity of the bits of $x$ in $S$.
@@ -67,6 +73,9 @@ $$ \operatorname{Var}(X_1 + \cdots + X_n) = \operatorname{Var}(X_1) + \cdots + \
 
 ::: proof
 By @thm:variance-of-sum the variance of the sum is $\sum_i \operatorname{Var}(X_i) + 2 \sum_{i < j} \operatorname{Cov}(X_i, X_j)$. For $i \ne j$ the variables $X_i$ and $X_j$ are independent, so $\mathbb{E}[X_i X_j] = \mathbb{E}[X_i] \, \mathbb{E}[X_j]$ by @prop:indep-mean-product, and each covariance is $0$.
+:::
+
+::: lean prop:indep-variance-pairwise
 :::
 
 So Chebyshev's inequality, and with it the weak law of P1 (@thm:weak-law), holds for pairwise independent variables. Etemadi proved in 1981 that even the strong law holds for pairwise independent variables with one law and a finite mean, and N6 gives his proof (@thm:fub-strong-law).

@@ -1,0 +1,10 @@
+key: liu2002
+type: book
+authors: [Qing Liu]
+title: Algebraic Geometry and Arithmetic Curves
+publisher: Oxford University Press
+year: 2002
+isbn: 978-0-19-850284-5
+doi: 10.1093/oso/9780198502845.001.0001
+open: false
+note: A course on schemes that goes on to curves over a field and over a Dedekind domain. Chapter 7 has the theorem of Riemann and Roch for curves.

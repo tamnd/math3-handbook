@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Kronecker và luật mạnh Kolmogorov
 source: content/P3-probability-theory/04-strong-law/05-slaw-kolmogorov.md
-source_hash: "b1a1b5a3"
+source_hash: "57b8575e"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,6 +83,9 @@ $$ \sum_n \frac{\operatorname{Var}(Y_n)}{n^2} \le \sum_n \frac{\mathbb{E}[X_1^2 
 Theo @thm:slaw-kolmogorov, $\frac1n \sum_{k \le n} (Y_k - \mathbb{E}[Y_k]) \to 0$ hầu chắc chắn.
 
 Bước 3. $\mathbb{E}[Y_k] = \mathbb{E}[X_1 \mathbf{1}\{|X_1| \le k\}] \to \mu$ theo hội tụ bị trội (@thm:mct-dominated), với cận $|X_1|$. Do đó các trung bình $\frac1n \sum_{k \le n} \mathbb{E}[Y_k]$ cũng tiến tới $\mu$, bằng cùng lập luận như ở cuối chứng minh của @lem:slaw-kronecker. Ba bước cho $S_n / n \to \mu$.
+:::
+
+::: lean prop:slaw-iid-truncation
 :::
 
 ::: example ex:slaw-pareto-means (Một phân phối Pareto có kỳ vọng hữu hạn)

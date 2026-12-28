@@ -1,7 +1,7 @@
 ---
 title: Trường đầy đủ
 source: content/G4-manifolds/05-vector-fields-flows/04-vff-complete.md
-source_hash: "a83d799d"
+source_hash: "28ecd220"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Các trường của $S^1$, $S^2$, $T^2$ và $S^3$ trong @sec:vff-fields là đ�
 
 Giá của một trường $X$ là bao đóng của tập các điểm mà tại đó $X_p \ne 0$.
 
-::: lemma lem:vff-uniform-time (Một thời gian đều) {lean="none: phát biểu dùng dòng cực đại của một trường vectơ, mà thư viện này chưa định nghĩa"}
+::: lemma lem:vff-uniform-time (Một thời gian đều)
 Cho $K \subseteq M$ là tập compact. Tồn tại $\varepsilon > 0$ sao cho $(-\varepsilon, \varepsilon) \times K \subseteq \mathcal{D}$.
 :::
 
@@ -29,7 +29,10 @@ Cho $K \subseteq M$ là tập compact. Tồn tại $\varepsilon > 0$ sao cho $(-
 Theo @thm:vff-fundamental-flows, $\mathcal{D}$ mở và chứa $\{0\} \times K$. Vậy mỗi $p \in K$ có một lân cận $(-\varepsilon_p, \varepsilon_p) \times U_p$ nằm trong $\mathcal{D}$. Hữu hạn tập $U_p$ phủ $K$. Lấy $\varepsilon$ là số nhỏ nhất trong các $\varepsilon_p$ của chúng.
 :::
 
-::: theorem thm:vff-compact-complete (Giá compact cho tính đầy đủ) {lean="none: thư viện này chưa phát biểu kết quả này"}
+::: lean lem:vff-uniform-time
+:::
+
+::: theorem thm:vff-compact-complete (Giá compact cho tính đầy đủ)
 Một trường vectơ trơn có giá compact là đầy đủ. Nói riêng, mọi trường vectơ trơn trên một đa tạp compact đều đầy đủ.
 :::
 
@@ -37,6 +40,9 @@ Một trường vectơ trơn có giá compact là đầy đủ. Nói riêng, m�
 Cho $K$ là giá của $X$, và lấy $\varepsilon$ từ @lem:vff-uniform-time. Với $p \notin K$ ta có $X_p = 0$, và đường cong hằng tại $p$ là một đường cong tích phân trên $\mathbb{R}$. Vậy $(-\varepsilon, \varepsilon) \times M \subseteq \mathcal{D}$: mọi đường cong tích phân cực đại đều xác định với $|t| < \varepsilon$ quanh mỗi điểm xuất phát của nó.
 
 Giả sử $J_p = (a, b)$ với $b < \infty$. Lấy $s \in J_p$ với $s > b - \varepsilon$, và đặt $q = \theta_s(p)$. Theo @lem:vff-group-law, $J_q = J_p - s$, có đầu mút phải là $b - s < \varepsilon$. Nhưng $J_q \supseteq (-\varepsilon, \varepsilon)$. Đây là một mâu thuẫn, nên $b = \infty$. Tương tự, $a = -\infty$.
+:::
+
+::: lean thm:vff-compact-complete
 :::
 
 Chứng minh cho ta nhiều hơn thế. Nếu một đường cong tích phân cực đại có một đầu mút hữu hạn, nó không thể ở lại trong một tập compact gần đầu mút đó.

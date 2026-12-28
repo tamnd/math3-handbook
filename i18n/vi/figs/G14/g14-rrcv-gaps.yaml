@@ -1,0 +1,4 @@
+# The labels of figs/G14/g14-rrcv-gaps.py in Vietnamese.
+'gap': '\footnotesize khoảng trống\hphantom{trống i}'
+alt:
+  g14-rrcv-gaps: "Bảy chấm ở n = 0 đến 6 với các độ cao 1, 1, 2, 2, 3, 4, 5. Các chấm ở n = 1 và n = 3 là vòng tròn rỗng với nhãn “khoảng trống”. Một đường nét đứt đi từ độ cao 0 ở n = 1 lên độ cao 5 ở n = 6, và nó đi qua các chấm từ n = 3 trở đi."

@@ -1,0 +1,12 @@
+key: higman1952
+type: article
+authors: [Graham Higman]
+title: Ordering by divisibility in abstract algebras
+journal: Proceedings of the London Mathematical Society
+volume: s3-2
+issue: 1
+year: 1952
+pages: 326-336
+doi: 10.1112/plms/s3-2.1.326
+open: false
+note: Has the result that the finite words over a well-quasi-ordered set of letters are well-quasi-ordered, in a more general form.

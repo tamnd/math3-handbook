@@ -9,18 +9,18 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | elementary | 8 | 1,546 |
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
-| undergraduate | 54 | 22,964 |
-| graduate | 86 | 38,000 |
+| undergraduate | 54 | 22,979 |
+| graduate | 86 | 38,154 |
 | research | 137 | 55,600 |
-| total | 302 | 123,360 |
+| total | 302 | 123,529 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | S School | 24 | 6,446 |
-| F Foundations | 25 | 10,299 |
+| F Foundations | 25 | 10,374 |
 | A Algebra | 33 | 13,710 |
-| N Analysis | 52 | 22,490 |
-| G Geometry and topology | 44 | 18,849 |
+| N Analysis | 52 | 22,569 |
+| G Geometry and topology | 44 | 18,864 |
 | T Number theory | 22 | 9,350 |
 | D Discrete mathematics | 26 | 10,300 |
 | P Probability and statistics | 19 | 7,948 |
@@ -105,7 +105,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N6](N-analysis.md#n6-measure) | Measure | 3 | N2, G1 | 450 |
 | [N7](N-analysis.md#n7-functional-analysis) | Functional Analysis | 3 | N6, A2 | 450 |
 | [N10](N-analysis.md#n10-dynamical-systems) | Dynamical Systems | 3 | N4, G1 | 429 |
-| [G4](G-geometry.md#g4-manifolds) | Manifolds | 3 | G1, A2, N2 | 500 |
+| [G4](G-geometry.md#g4-manifolds) | Manifolds | 3 | G1, A2, N2 | 515 |
 | [G5](G-geometry.md#g5-algebraic-topology) | Algebraic Topology | 3 | G1, A4 | 500 |
 | [T4](T-number-theory.md#t4-elliptic-curves) | Elliptic Curves | 3 | T1, A5, N5 | 400 |
 | [D4](D-discrete.md#d4-probabilistic-method) | Probabilistic Method | 3 | D3, P3 | 400 |
@@ -135,7 +135,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [F10](F-foundations.md#f10-topos-theory) | Topos Theory | F2, F6 | 400 |
 | [F11](F-foundations.md#f11-homotopy-type-theory) | Homotopy Type Theory | F7, G5 | 450 |
 | [F12](F-foundations.md#f12-history-of-mathematics) | History of Mathematics | A5, N5, G2 | 450 |
-| [F13](F-foundations.md#f13-proof-theory) | Proof Theory | F3, F5, F7 | 450 |
+| [F13](F-foundations.md#f13-proof-theory) | Proof Theory | F3, F5, F7 | 525 |
 | [F14](F-foundations.md#f14-monoidal-categories) | Monoidal Categories | F6, A8 | 474 |
 | [A10](A-algebra.md#a10-homological-algebra) | Homological Algebra | A6, F6 | 450 |
 | [A11](A-algebra.md#a11-algebraic-groups) | Algebraic Groups | A9, A10, G7, F14 | 450 |
@@ -159,7 +159,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N11, G4 | 530 |
 | [N22](N-analysis.md#n22-evolution-equations) | Evolution Equations | N11, N13 | 450 |
 | [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 685 |
-| [N24](N-analysis.md#n24-integral-equations) | Integral Equations | N8 | 545 |
+| [N24](N-analysis.md#n24-integral-equations) | Integral Equations | N8 | 624 |
 | [N25](N-analysis.md#n25-differential-and-difference-equations-in-the-complex-domain) | Differential and Difference Equations in the Complex Domain | N23, N24, G5 | 400 |
 | [N26](N-analysis.md#n26-abstract-harmonic-analysis) | Abstract Harmonic Analysis | N14, G12 | 400 |
 | [N27](N-analysis.md#n27-smooth-dynamical-systems) | Smooth Dynamical Systems | N16, G4 | 450 |

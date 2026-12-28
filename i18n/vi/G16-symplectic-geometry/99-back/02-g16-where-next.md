@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/G16-symplectic-geometry/99-back/02-g16-where-next.md
-source_hash: "d7be94a4"
+source_hash: "d6c81d89"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Mục 3.6 dùng định lý hồi quy Poincaré trên một mức năng lượng
 Năm cuốn sách bao quát phần lớn nội dung của cuốn sách này, mỗi cuốn có thứ tự và phong cách riêng.
 
 - D. McDuff và D. Salamon, *Introduction to Symplectic Topology*, là cuốn sách chuẩn cho toàn bộ chủ đề, với nhiều ví dụ.
-- H. Hofer và E. Zehnder, *Symplectic Invariants and Hamiltonian Dynamics*, bắt đầu từ các quỹ đạo đóng. Chứng minh thứ hai của Chương 10 đi theo sách này.
+- H. Hofer và E. Zehnder, *Symplectic Invariants and Hamiltonian Dynamics*, bắt đầu từ các quỹ đạo đóng. Chứng minh thứ hai của Chương 10 theo cùng ý tưởng đó.
 - A. Cannas da Silva, *Lectures on Symplectic Geometry*, ngắn và rõ ràng, và mạnh về ánh xạ mômen và đa tạp toric.
 - H. Geiges, *An Introduction to Contact Topology*, bàn đến chủ đề của Chương 8 và đi xa hơn nhiều.
 - L. Polterovich, *The Geometry of the Group of Symplectic Diffeomorphisms*, nói về mêtric của Chương 11 và những gì nó cho biết về chuyển động.

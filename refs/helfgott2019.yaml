@@ -1,0 +1,11 @@
+key: helfgott2019
+type: article
+authors: [Harald Andrés Helfgott]
+title: "Isomorphismes de graphes en temps quasi-polynomial (d'après Babai et Luks, Weisfeiler-Leman, ...)"
+journal: Astérisque
+volume: 407
+year: 2019
+pages: 135-182
+doi: 10.24033/ast.1063
+open: false
+note: A complete account of Babai's algorithm for graph isomorphism, after its correction, from the Bourbaki seminar.

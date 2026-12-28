@@ -70,6 +70,9 @@ With $A = \Omega$ and a $K$ where the supremum of the tail means is at most $1$,
 Conversely, suppose 1 and 2, and let $C = \sup_i \mathbb{E}|X_i|$. Fix $\varepsilon > 0$ and take $\delta$ from part 2. By Markov's inequality, $\mathbb{P}(|X_i| > K) \le C / K < \delta$ for each $i$ when $K > C / \delta$. Part 2 with $A = \{|X_i| > K\}$ then gives a tail mean below $\varepsilon$ for each $i$.
 :::
 
+::: lean prop:pexp-ui-forms
+:::
+
 Part 1 is not enough without part 2: the spikes have $\mathbb{E}|X_n| = 1$ for each $n$. Part 2 fails for them, since $A = \{U < 1/n\}$ has the probability $1/n$ and $\mathbb{E}[X_n \mathbf{1}_A] = 1$.
 
 ## Sufficient conditions
@@ -83,6 +86,9 @@ Part 1 is not enough without part 2: the spikes have $\mathbb{E}|X_n| = 1$ for e
 ::: proof
 For one integrable $Y$, $Y \mathbf{1}\{Y > K\} \to 0$ almost surely as $K \to \infty$ and it is dominated by $Y$, so $\mathbb{E}[Y \mathbf{1}\{Y > K\}] \to 0$ by dominated convergence. This gives part 1, by a maximum over the finite family. For part 2, $|X_i| \mathbf{1}\{|X_i| > K\} \le Y \mathbf{1}\{Y > K\}$, so each tail mean is at most the tail mean of $Y$. For part 3, on the event $\{|X_i| > K\}$ we have $|X_i| \le |X_i|^p / K^{p - 1}$, so
 $$ \mathbb{E}\big[|X_i| \mathbf{1}\{|X_i| > K\}\big] \le \frac{\sup_j \mathbb{E}|X_j|^p}{K^{p - 1}} \to 0 . $$
+:::
+
+::: lean prop:pexp-bounded-lp-ui
 :::
 
 The smaller spikes have $\mathbb{E}[X_n^2] = n \cdot \frac1n = 1$, so part 3 applies with $p = 2$, and the bound is $1/K$, the rate in @fig:pexp-ui. The spikes are bounded in $L^1$ only, and $p = 1$ is not enough.

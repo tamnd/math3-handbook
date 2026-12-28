@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-sdua-embedding.py in Vietnamese.
+alt:
+  g14-sdua-embedding: "Hai hàng. Trong mỗi hàng, bên trái là hình vẽ một mặt X trong một khung P^4 và bên phải là các vị trí j = 0, 1, 2, 3, 4. Với một mảnh trơn của một mặt, chỉ có vị trí j = 2 được tô đặc. Với hai mảnh mặt phẳng có một điểm chung, các vị trí j = 2 và j = 3 được tô đặc."

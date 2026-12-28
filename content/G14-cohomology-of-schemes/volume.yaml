@@ -1,0 +1,18 @@
+code: G14
+title: Cohomology of Schemes
+slug: cohomology-of-schemes
+level: graduate
+budget: 510
+prerequisites: [G13, A10]
+lean_lib: G14
+chapters:
+  - 01-sheaf-cohomology
+  - 02-cech-cohomology
+  - 03-projective-space
+  - 04-finiteness-and-vanishing
+  - 05-serre-duality
+  - 06-riemann-roch-curves
+  - 07-riemann-roch-surfaces
+  - 08-base-change
+  - 09-hilbert-polynomials
+  - 10-algebraic-de-rham

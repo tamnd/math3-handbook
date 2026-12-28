@@ -56,6 +56,9 @@ A finite permutation of $\mathbb{N} = \{1, 2, \ldots\}$ is a bijection $\pi$ of 
 Let $X = (X_1, X_2, \ldots)$ be a sequence of real random variables, a random element of $\mathbb{R}^{\mathbb{N}}$ with the product σ-algebra. A set $B$ of the product σ-algebra is symmetric when $x \circ \pi \in B$ exactly when $x \in B$, for each finite permutation $\pi$ and each $x \in \mathbb{R}^{\mathbb{N}}$. An event $\{X \in B\}$ with a symmetric set $B$ is an exchangeable event. These events form the **exchangeable σ-algebra** of $X$.
 :::
 
+::: lean def:indep-exchangeable
+:::
+
 The symmetric sets form a σ-algebra, since the conditions are kept under complements and countable unions. So the exchangeable events form a σ-algebra. Each tail event is exchangeable. Indeed, for each $n$ a tail event $A$ has the form $\{X \in B_n\}$ with $B_n$ in $\sigma(x_{n+1}, x_{n+2}, \ldots)$, the σ-algebra of the coordinates after $n$. The set $B_n$ can change with $n$, so let $B = \limsup_n B_n$. Then $A = \limsup_n \{X \in B_n\} = \{X \in B\}$, and $B = \limsup_{n \ge m} B_n$ is in $\sigma(x_{m+1}, x_{m+2}, \ldots)$ for each $m$. A finite permutation $\pi$ fixes all places after some $m$, and $B$ depends only on these places. So $x \circ \pi \in B$ exactly when $x \in B$.
 
 The exchangeable σ-algebra is larger. Here are exchangeable events that are not tail events:
@@ -76,6 +79,9 @@ Let $\mathcal{F}_1 \subseteq \mathcal{F}_2 \subseteq \cdots$ be σ-algebras, and
 Let $\mathcal{G}$ be the class of the events $A$ with this property. It contains each $\mathcal{F}_n$, with $A_n = A$. We show that $\mathcal{G}$ is a σ-algebra, and then $\mathcal{G}$ contains $\sigma\big(\bigcup_n \mathcal{F}_n\big)$.
 
 It contains $\Omega$. It is closed under complements, since $A^c \mathbin{\triangle} A_n^c = A \mathbin{\triangle} A_n$. Let $A^{(1)}, A^{(2)}, \ldots$ be in $\mathcal{G}$, with the union $A$. By continuity, there is $K$ with $\mathbb{P}\big(A \setminus \bigcup_{k \le K} A^{(k)}\big) < \varepsilon / 2$. For each $k \le K$ take $n_k$ and $B_k \in \mathcal{F}_{n_k}$ with $\mathbb{P}(A^{(k)} \mathbin{\triangle} B_k) < \varepsilon / (2K)$. Put $n = \max_k n_k$ and $B = \bigcup_{k \le K} B_k \in \mathcal{F}_n$. A point of $A \mathbin{\triangle} B$ lies in $A \setminus \bigcup_{k \le K} A^{(k)}$ or in some $A^{(k)} \mathbin{\triangle} B_k$, so $\mathbb{P}(A \mathbin{\triangle} B) < \varepsilon / 2 + K \cdot \varepsilon / (2K) = \varepsilon$.
+:::
+
+::: lean lem:indep-approximation
 :::
 
 Now we can prove the **Hewitt-Savage 0-1 law**, the 0-1 law for exchangeable events.

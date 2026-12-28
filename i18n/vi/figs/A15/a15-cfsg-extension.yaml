@@ -1,0 +1,6 @@
+# The labels of figs/A15/a15-cfsg-extension.py in Vietnamese.
+'(a)~the points': '(a)~các điểm'
+'(b)~the elements of $G^{+}$': '(b)~các phần tử của $G^{+}$'
+'image of $\infty$': 'ảnh của $\infty$'
+alt:
+  a15-cfsg-extension: 'Hai hình. (a) Một hình bầu dục có tên X chứa bảy điểm. Hai điểm trong số đó có tên x và gx. Điểm vô cực nằm bên ngoài, phía trên x. Một mũi tên hai đầu với chữ h nối vô cực và x, và một mũi tên với chữ g đi từ x tới gx. (b) Một hàng sáu hộp có cùng cỡ. Hộp thứ nhất được tô nền và có tên G. Các hộp khác có tên hG, ghG, ba chấm, ahG và ba chấm. Bên dưới các hộp là các ảnh của vô cực: vô cực, x, gx, ba chấm, ax, ba chấm. Một dấu ngoặc nhọn trên năm hộp bên phải có tên GhG.'

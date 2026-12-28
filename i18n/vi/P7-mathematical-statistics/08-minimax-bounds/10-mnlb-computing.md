@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/P7-mathematical-statistics/08-minimax-bounds/10-mnlb-computing.md
-source_hash: "74569a2c"
+source_hash: "6bba20bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Các định lý cho cấp của độ rộng băng tốt nhất, nhưng một c
 
 1. Với mỗi $h$, tính $\int \hat f_h^2 \, dx$. Với hạch chuẩn, tích phân này là $\frac{1}{n^2} \sum_{i, j} \varphi_{2h^2}(x_i - x_j)$, trong đó $\varphi_a$ là mật độ của $N(0, a)$.
 2. Gọi $\hat f_{h, -i}$ là ước lượng khi bỏ $x_i$. Tính
-$$ \mathrm{CV}(h) = \int \hat f_h^2 \, dx - \frac2n \sum_{i=1}^n \hat f_{h, -i}(x_i) . $$ {#eq:mnlb-cv}
+$$ \mathrm{CV}(h) = \int \hat f_h^2 \, dx - \frac2n \sum_{i=1}^n \hat f_{h, -i}(x_i) . $$
 3. Trả về độ rộng băng có $\mathrm{CV}(h)$ nhỏ nhất.
 :::
 

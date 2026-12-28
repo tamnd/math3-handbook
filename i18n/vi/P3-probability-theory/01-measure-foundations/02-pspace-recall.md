@@ -1,7 +1,7 @@
 ---
 title: Nhắc lại về không gian xác suất
 source: content/P3-probability-theory/01-measure-foundations/02-pspace-recall.md
-source_hash: "4dc964ba"
+source_hash: "dc74e1b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Nếu $A \cup M = A' \cup M'$, với $M \subseteq N$ và $M' \subseteq N'$, thì
 Một tập $\bar{\mathbb{P}}$-không đáng kể $A \cup M$ có $\mathbb{P}(A) = 0$, nên nó nằm trong biến cố không đáng kể $A \cup N$, và các tập con của nó thuộc $\mathcal{N}$. Mọi mở rộng $\mathbb{Q}$ của $\mathbb{P}$ đều có $\mathbb{P}(A) \le \mathbb{Q}(A \cup M) \le \mathbb{P}(A \cup N) = \mathbb{P}(A)$. Điều này chứng minh phần 3.
 :::
 
+::: lean prop:pspace-complete
+:::
+
 Bổ sung đầy đủ của các tập Borel của $[0, 1]$ theo $\lambda$ là σ-đại số các tập đo được Lebesgue. Phần lớn cuốn sách làm việc trên một không gian có thể đầy đủ hoặc không. Các kết quả không thay đổi, vì một biến cố và phiên bản của nó trong bổ sung đầy đủ chỉ sai khác nhau một tập không đáng kể. Chương 13 cần một không gian đầy đủ ở một chỗ, và sẽ nói rõ điều đó tại chỗ ấy.
 
 ## Định lý π-λ
@@ -62,6 +65,9 @@ Cho $\mu$ và $\nu$ là các xác suất trên một không gian đo được $(
 Đặt $\mathcal{L} = \{ A \in \mathcal{E} : \mu(A) = \nu(A) \}$. Họ này chứa $E$, vì cả hai xác suất đều có khối lượng $1$. Nếu $A \subseteq B$ thuộc $\mathcal{L}$ thì $\mu(B \setminus A) = \mu(B) - \mu(A) = \nu(B) - \nu(A) = \nu(B \setminus A)$. Nếu $A_1 \subseteq A_2 \subseteq \cdots$ thuộc $\mathcal{L}$ thì theo tính liên tục, $\mu(\bigcup A_k) = \lim \mu(A_k) = \lim \nu(A_k) = \nu(\bigcup A_k)$. Vậy $\mathcal{L}$ là một λ-hệ chứa $\mathcal{P}$, và theo định lý π-λ nó chứa $\sigma(\mathcal{P}) = \mathcal{E}$.
 
 Với phần 1, các nửa đường thẳng $(-\infty, x]$ cùng với $\emptyset$ tạo thành một π-hệ. Chúng sinh ra các tập Borel của $\mathbb{R}$: từ chúng ta được $(a, b] = (-\infty, b] \setminus (-\infty, a]$, khoảng mở $(a, b)$ là hợp của các $(a, b - \frac1k]$, và mỗi tập mở là một hợp đếm được các khoảng mở có đầu mút hữu tỉ. Phần 2 cũng vậy, với các tập $(-\infty, x_1] \times \cdots \times (-\infty, x_n]$, đóng với phép giao bằng cách lấy $x_i$ nhỏ hơn ở mỗi tọa độ. Với phần 3, các tập trụ của @eq:pspace-cylinder cùng với $\emptyset$ tạo thành một π-hệ, vì hai tập trụ hoặc rời nhau hoặc lồng nhau, và theo định nghĩa chúng sinh ra σ-đại số tích.
+:::
+
+::: lean thm:pspace-law-unique
 :::
 
 Chứng minh không dùng việc các độ đo có khối lượng $1$, mà chỉ dùng việc chúng hữu hạn và trùng nhau trên $E$. @exr:pspace-intervals yêu cầu dạng với các khoảng $(a, b]$.

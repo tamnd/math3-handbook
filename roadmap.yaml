@@ -379,10 +379,10 @@ volumes:
     slug: proof-theory
     shelf: F
     level: graduate
-    budget: 450
+    budget: 525
     prerequisites: [F3, F5, F7]
     msc: ["03F"]
-    status: writing
+    status: released
   - code: F14
     title: Monoidal Categories
     slug: monoidal-categories
@@ -1019,7 +1019,7 @@ volumes:
     slug: integral-equations
     shelf: N
     level: graduate
-    budget: 545
+    budget: 624
     prerequisites: [N8]
     msc: ["45B", "45D", "45E", "47B", "47A", "30E"]
     status: writing
@@ -1311,7 +1311,7 @@ volumes:
     shelf: G
     level: undergraduate
     year: 3
-    budget: 500
+    budget: 515
     prerequisites: [G1, A2, N2]
     msc: ["58A", "57R"]
     status: released
@@ -1407,7 +1407,7 @@ volumes:
     budget: 510
     prerequisites: [G13, A10]
     msc: ["14F", "14C"]
-    status: planned
+    status: writing
   - code: G15
     title: Complex Geometry
     slug: complex-geometry

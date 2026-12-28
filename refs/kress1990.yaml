@@ -1,0 +1,12 @@
+key: kress1990
+type: article
+authors: [Rainer Kress]
+title: "A Nyström method for boundary integral equations in domains with corners"
+journal: Numerische Mathematik
+volume: 58
+number: 1
+year: 1990
+pages: 145-161
+doi: 10.1007/BF01385616
+open: false
+note: A substitution that moves the nodes towards the corners.

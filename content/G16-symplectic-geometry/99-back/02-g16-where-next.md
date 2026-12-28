@@ -53,7 +53,7 @@ Section 3.6 uses Poincaré's recurrence theorem on an energy level, and Section 
 Five books cover much of the ground of this one, each with its own order and taste.
 
 - D. McDuff and D. Salamon, *Introduction to Symplectic Topology*, is the standard book for the whole subject, with many examples.
-- H. Hofer and E. Zehnder, *Symplectic Invariants and Hamiltonian Dynamics*, starts from closed orbits. The second proof of Chapter 10 follows it.
+- H. Hofer and E. Zehnder, *Symplectic Invariants and Hamiltonian Dynamics*, starts from closed orbits. The second proof of Chapter 10 follows the same idea.
 - A. Cannas da Silva, *Lectures on Symplectic Geometry*, is short and clear, and it is strong on moment maps and toric manifolds.
 - H. Geiges, *An Introduction to Contact Topology*, takes up the subject of Chapter 8 and goes far beyond it.
 - L. Polterovich, *The Geometry of the Group of Symplectic Diffeomorphisms*, is about the metric of Chapter 11 and what it says on motion.

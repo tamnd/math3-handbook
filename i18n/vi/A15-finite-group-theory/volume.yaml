@@ -17,8 +17,8 @@ chapters:
   - 08-projective-special-linear
   - 09-classical-groups
   - 10-onan-scott
-  - 11-classification
+  - 11-cfsg-classification
 source: content/A15-finite-group-theory/volume.yaml
-source_hash: "92d6be0b"
+source_hash: "216f6247"
 translator: agent
 reviewed_by: ""

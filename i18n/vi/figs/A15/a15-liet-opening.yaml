@@ -1,0 +1,3 @@
+# The figure a15-liet-opening has no words: only the Vietnamese alt text is needed.
+alt:
+  a15-liet-opening: 'Một hình ngũ giác với 15 điểm: năm đỉnh, năm trung điểm của các cạnh và năm điểm bên trong. Các đường thẳng là năm cạnh, năm đoạn thẳng đi từ một đỉnh qua một điểm bên trong tới trung điểm của cạnh đối diện, và năm cung đi qua hai điểm bên trong và một trung điểm. Mỗi điểm có một từ gồm bốn chữ số 0 và 1. Đường thẳng được đánh dấu là một trong các cạnh, với hai đỉnh 1000 và 0010 và trung điểm 1010.'

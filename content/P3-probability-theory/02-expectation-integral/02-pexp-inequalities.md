@@ -34,6 +34,9 @@ $$ \mathbb{E}|X|^p = \mathbb{E}\big[|X|^p \cdot 1\big] \le \big(\mathbb{E}|X|^{p
 Take the power $1/p$ of both sides. If $\mathbb{E}|X|^q = \infty$ there is nothing to prove.
 :::
 
+::: lean prop:pexp-lyapunov
+:::
+
 @fig:pexp-lyapunov shows the function $p \mapsto (\mathbb{E}|X|^p)^{1/p}$ for three laws, with the exact values from the gamma function. A simulation with seed $3$ and $400\,000$ draws of each law gives these values, with the exact ones in brackets:
 
 | $p$ | uniform on $[0, 1]$ | exponential | standard normal |

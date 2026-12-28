@@ -1,0 +1,11 @@
+key: grothendieck1966a
+type: article
+authors: [Alexander Grothendieck]
+title: On the de Rham cohomology of algebraic varieties
+journal: Publications Mathématiques de l'IHÉS
+volume: 29
+year: 1966
+pages: 95-103
+doi: 10.1007/bf02684807
+open: true
+note: A letter to Atiyah of October 1963 with later notes. It shows that the cohomology of the complex of algebraic forms on a smooth scheme over the complex numbers is the complex cohomology of its space of points.

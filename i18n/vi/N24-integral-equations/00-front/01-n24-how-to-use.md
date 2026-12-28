@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N24-integral-equations/00-front/01-n24-how-to-use.md
-source_hash: "564e896d"
+source_hash: "66471afd"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,11 +49,12 @@ Cuốn sách dành cho sinh viên năm thứ nhất hoặc năm thứ hai cao h�
 Bạn không cần biết gì về phương trình tích phân. Bạn cần những phần sau của các cuốn sách trước.
 
 - Từ N7: Chương 2 và 3 về không gian Hilbert và toán tử bị chặn, Chương 5 về cận đều và nghịch đảo bị chặn, và Chương 8 về phổ. Mục 9.2 đến 9.8 nói về toán tử compact và chỉ số. Mục 10.2 đến 10.7 nói về định lý phổ và giá trị kỳ dị, và Mục 11.2 đến 11.4 nói về đại số Banach.
-- Từ N8: Mục 1.3 đến 1.6, 2.5 và 3.3 về chuỗi Fourier, và Mục 5.2, 5.3 và 5.6 về phép biến đổi Fourier. Bạn cũng cần Mục 6.3 và 6.6 về định lý Plancherel và biến đổi Hilbert.
+- Từ N8: Mục 1.3 đến 1.7, 2.4 đến 2.6, 3.2 và 3.3 về chuỗi Fourier, và Mục 5.2, 5.3 và 5.6 về phép biến đổi Fourier. Bạn cũng cần Mục 6.3 và 6.6 về định lý Plancherel và biến đổi Hilbert.
 - Từ N5: Mục 3.6 và 3.7 về số vòng quấn, Chương 4 về công thức Cauchy, và Chương 5 đến 7 về thặng dư và nguyên lý acgumen. Mục 8.2 đến 8.4 nói về hàm điều hòa. Mục 11.5 đến 11.7 về hàm nguyên cần cho Chương 2 và 10, và Mục 12.5 về hàm gamma và hàm beta cần cho Chương 1 và 4.
-- Từ N2: Mục 3.4 về độ cong, Mục 12.6 về góc và số vòng quấn, và Chương 13 về định lý Green.
+- Từ N2: Mục 3.4 về độ cong, Mục 8.3 và 8.5 về hàm ngược và hàm ẩn, Mục 12.6 về góc và số vòng quấn, và Chương 13 về định lý Green.
 - Từ N3: Chương 8 về ánh xạ co, nơi phương trình tích phân đầu tiên được giải. Bạn cũng cần Chương 10 về định lý Arzelà-Ascoli và Chương 14 về xấp xỉ bằng đa thức. Tích phân Lebesgue được dùng ở gần như mọi trang, theo cách N7 dùng nó.
 - Từ A2: Mục 9.1 về dạng tam giác của một ma trận.
+- Từ N1: Mục 13.5 và 13.6 về công thức hình thang và công thức Simpson, cùng khai triển của sai số. Chỉ Chương 12 cần hai mục này.
 
 Hãy làm bài kiểm tra @sec:n24-are-you-ready trước. Bài này mất khoảng 75 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -125,7 +126,7 @@ Phần III, Chương 6 đến 8, có các nhân với điểm kỳ dị như c�
 
 Phần IV, Chương 9 đến 11, có các tích chập trên nửa đường thẳng và các ma trận của chúng. Chương 9 giải các phương trình ấy bằng một phép phân tích thành nhân tử. Chương 10 nói về các ma trận Toeplitz và định thức của chúng, với cả hai định lý giới hạn của Szegő. Chương 11 chứng minh định lý Gohberg-Krein, và tìm lại các phép đếm trước đó như những trường hợp của định lý này.
 
-Phần V là Chương 12. Chương này biến lý thuyết thành chương trình, và chứng minh các sai số của chúng giảm nhanh đến đâu. Phương pháp cuối cùng của cuốn sách cộng các thế vị của $N$ điện tích tại mọi vị trí của chúng trong một thời gian tăng như $N$, chứ không như $N^2$.
+Phần V là Chương 12. Chương này biến lý thuyết thành chương trình, và chứng minh các sai số của chúng giảm nhanh đến đâu. Phương pháp đa cực nhanh trong chương này cộng các thế vị của $N$ điện tích tại mọi vị trí của chúng trong một thời gian tăng như $N$, chứ không như $N^2$.
 
 ## Các lộ trình đọc
 

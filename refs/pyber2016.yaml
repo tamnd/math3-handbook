@@ -1,0 +1,8 @@
+key: pyber2016
+type: preprint
+authors: [László Pyber]
+title: "A CFSG-free analysis of Babai's quasipolynomial GI-algorithm"
+year: 2016
+arxiv: "1605.08266"
+open: true
+note: Preprint of 26 May 2016. Claims a weaker but still quasipolynomial bound for graph isomorphism that does not use the classification of finite simple groups.

@@ -1,0 +1,6 @@
+# The labels of figs/A15/a15-cfsg-opening.py in Vietnamese.
+'alternating': 'thay phiên'
+'matrices': 'ma trận'
+'others': 'còn lại'
+alt:
+  a15-cfsg-opening: 'Ba hàng chấm phía trên một đường nằm ngang có thang logarit và các vạch tại 100, 1000, 10000, 100000 và 1000000. Hàng trên, thay phiên, có năm chấm với các tên từ A_5 đến A_9. Hàng giữa, ma trận, có 46 chấm nằm sát nhau ở bên phải. Hàng dưới, còn lại, có năm chấm với các số 7920, 95040, 175560, 443520 và 604800. Một đường nét đứt thẳng đứng tại 20160 nối chấm của A_8 với một chấm ở hàng giữa, chấm này có tên PSL_3(4).'

@@ -1,7 +1,7 @@
 ---
 title: Định lý ba chuỗi
 source: content/P3-probability-theory/04-strong-law/04-slaw-three-series.md
-source_hash: "c84f33c9"
+source_hash: "95f148db"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một chuỗi có thể hội tụ dù tổng các phương sai của các số 
 
 ::: definition def:slaw-truncation (Phép cắt cụt)
 Cho $X$ là một biến ngẫu nhiên và $c > 0$. Phép cắt cụt của $X$ tại mức $c$ là $Y = X \mathbf{1}\{|X| \le c\}$. Nó bị chặn bởi $c$, nên nó có mọi mômen, và $Y = X$ trên biến cố $\{|X| \le c\}$.
+:::
+
+::: lean def:slaw-truncation
 :::
 
 Với một chuỗi $\sum_n X_n$ và một mức $c$, ba chuỗi số đo ba cách mà chuỗi có thể không hội tụ. @fig:slaw-truncation vẽ chúng cho một số hạng: khối lượng nằm ngoài mức, kỳ vọng của phép cắt cụt và độ phân tán của nó.

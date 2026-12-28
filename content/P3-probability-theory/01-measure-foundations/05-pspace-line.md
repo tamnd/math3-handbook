@@ -34,6 +34,9 @@ Let $\mu$ be a finite measure on the Borel sets of $\mathbb{R}$, and let $\lambd
 A probability of the third kind is a **singular continuous law**.
 :::
 
+::: lean def:pspace-singular-law
+:::
+
 By the Radon-Nikodym theorem (N6, @thm:radn-radon-nikodym), $\mu$ is absolutely continuous exactly when it has a density: a Borel function $f \ge 0$ with $\mu(B) = \int_B f \, d\lambda$ for all Borel $B$. The first two kinds are the discrete and the continuous laws of P1. The third kind is new. Its distribution function is continuous, but it has no density.
 
 ## The Cantor law

@@ -1,7 +1,7 @@
 ---
 title: Đổi xác suất
 source: content/P3-probability-theory/02-expectation-integral/07-pexp-change-measure.md
-source_hash: "a6f75008"
+source_hash: "d3c726a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ \mathbb{Q}(A) = \mathbb{E}\big[Z \mathbf{1}_A\big] , \qquad A \in \mathcal{F}
 Ta viết $Z = d\mathbb{Q}/d\mathbb{P}$, và $\mathbb{E}_\mathbb{Q}$ cho kỳ vọng theo $\mathbb{Q}$. Việc chuyển từ $\mathbb{P}$ sang $\mathbb{Q}$ là một **phép đổi xác suất**.
 :::
 
+::: lean def:pexp-change-measure
+:::
+
 $\mathbb{Q}$ là một xác suất: $\mathbb{Q}(\Omega) = \mathbb{E}[Z] = 1$, và tính cộng tính đếm được suy ra từ định lý hội tụ đơn điệu cho chuỗi. Đây là độ đo có mật độ của N6 (@prop:mct-density-measure), và $\mathbb{P}(A) = 0$ kéo theo $\mathbb{Q}(A) = 0$. Định lý của Radon và Nikodym (N6, @thm:radn-radon-nikodym) cho chiều ngược lại: mọi xác suất $\mathbb{Q}$ trên $\mathcal{F}$ có tính chất này đều có một hàm mật độ $Z$, duy nhất hầu chắc chắn.
 
 ::: proposition prop:pexp-change-law (Kỳ vọng sau một phép đổi xác suất)
@@ -53,6 +56,9 @@ Cho $\mathbb{Q}$ có hàm mật độ $Z$ đối với $\mathbb{P}$.
 2. Theo phần 1 với $Y = \mathbf{1}_A / Z$, một biến xác định hầu chắc chắn, ta có $\mathbb{E}_\mathbb{Q}[\mathbf{1}_A / Z] = \mathbb{E}[\mathbf{1}_A \mathbf{1}\{Z > 0\}] = \mathbb{P}(A)$.
 
 3. Công thức thứ nhất là phần 1 với $Y = \mathbf{1}\{X \in B\}$. Nếu $Z = h(X)$ thì $\mathbb{E}[h(X) \mathbf{1}\{X \in B\}] = \int_B h \, d\mu_X$ theo @thm:pexp-change-variables.
+:::
+
+::: lean prop:pexp-change-law
 :::
 
 Trong @ex:pexp-reweight-coin, hàm mật độ là $Z = h(H)$ với $h(k) = (2p)^k (2(1 - p))^{10 - k}$. Theo phần 3, phân phối của $H$ theo $\mathbb{Q}$ có các trọng số $h(k) \binom{10}{k} 2^{-10} = \binom{10}{k} p^k (1 - p)^{10 - k}$, tức là phân phối nhị thức với tham số $p$. @fig:pexp-tilt vẽ hàm mật độ và hai phân phối.

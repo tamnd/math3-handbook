@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-rrsf-weil.py in Vietnamese.
+alt:
+  g14-rrsf-weil: "Số nguyên tố p tăng dần sang phải, từ 5 đến 47, và số điểm N tăng dần lên trên. Phía trên mỗi số nguyên tố có một cột các chấm, mỗi chấm ứng với một số nguyên nằm giữa hai đường cong nét đứt p + 1 cộng và trừ 2 lần căn bậc hai của p. Các cột dài dần theo p. Một đường mảnh ở giữa là N = p + 1."

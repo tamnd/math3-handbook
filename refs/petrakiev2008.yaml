@@ -1,0 +1,12 @@
+key: petrakiev2008
+type: article
+authors: [Ivan Petrakiev]
+title: Castelnuovo theory via Gröbner bases
+journal: Journal für die reine und angewandte Mathematik
+volume: 2008
+number: 619
+year: 2008
+doi: 10.1515/crelle.2008.040
+arxiv: "math/0604517"
+open: true
+note: Section 2.1 recalls the bound of Castelnuovo for the genus of a curve in projective space, over an algebraically closed field of characteristic zero.

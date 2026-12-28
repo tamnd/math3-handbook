@@ -1,0 +1,10 @@
+key: babai2017
+type: web
+authors: [László Babai]
+title: Graph isomorphism update
+publisher: University of Chicago
+year: 2017
+url: https://people.cs.uchicago.edu/~laci/update.html
+accessed: 2026-12-28
+open: true
+note: The author withdraws the quasipolynomial bound on 4 January 2017 after a remark of Helfgott, and restores it on 9 January with a corrected step.

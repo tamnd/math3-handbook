@@ -15612,6 +15612,107 @@
   home: N24/11-index-theorems/09-gkrn-systems
   prerequisites: [toeplitz-operator, toeplitz-symbol]
   mathlib: none
+# N24 Integral Equations, Chapter 12
+- id: nystrom-method
+  term:
+    en: Nyström method
+    vi: phương pháp Nyström
+  forms:
+    en: ["Nyström's method"]
+    vi: [phương pháp của Nyström]
+  home: N24/12-numerical-methods/02-nyst-method
+  prerequisites: [integral-equation, gaussian-quadrature]
+  mathlib: none
+- id: collectively-compact
+  term:
+    en: collectively compact
+    vi: compact chung
+  forms:
+    en: []
+    vi: []
+  home: N24/12-numerical-methods/03-nyst-convergence
+  prerequisites: [compact-operator, relatively-compact, nystrom-method]
+  mathlib: none
+- id: product-integration
+  term:
+    en: product integration
+    vi: cầu phương theo tích
+  forms:
+    en: []
+    vi: []
+  home: N24/12-numerical-methods/06-nyst-logarithm
+  prerequisites: [nystrom-method]
+  mathlib: none
+- id: logarithmic-quadrature
+  term:
+    en: quadrature for a logarithmic kernel
+    vi: cầu phương cho nhân lôgarit
+  forms:
+    en: []
+    vi: []
+  home: N24/12-numerical-methods/06-nyst-logarithm
+  prerequisites: [product-integration, boundary-integral-equation]
+  mathlib: none
+- id: graded-mesh
+  term:
+    en: graded mesh
+    vi: lưới phân bậc
+  forms:
+    en: [graded meshes]
+    vi: [các lưới phân bậc]
+  home: N24/12-numerical-methods/06-nyst-logarithm
+  prerequisites: [product-integration]
+  mathlib: none
+- id: local-expansion
+  term:
+    en: local expansion
+    vi: khai triển địa phương
+  forms:
+    en: [local expansions]
+    vi: [các khai triển địa phương]
+  home: N24/12-numerical-methods/07-nyst-close
+  prerequisites: [taylor-series]
+  mathlib: none
+- id: quadrature-by-expansion
+  term:
+    en: quadrature by expansion
+    vi: cầu phương bằng khai triển
+  forms:
+    en: []
+    vi: []
+  home: N24/12-numerical-methods/07-nyst-close
+  prerequisites: [local-expansion, double-layer-potential]
+  mathlib: none
+- id: multipole-expansion
+  term:
+    en: multipole expansion
+    vi: khai triển đa cực
+  forms:
+    en: [multipole expansions]
+    vi: [các khai triển đa cực]
+  home: N24/12-numerical-methods/08-nyst-multipole
+  prerequisites: [laurent-series]
+  mathlib: none
+- id: fast-multipole-method
+  term:
+    en: fast multipole method
+    vi: phương pháp đa cực nhanh
+  forms:
+    en: [fast multipole methods]
+    vi: []
+  home: N24/12-numerical-methods/08-nyst-multipole
+  prerequisites: [multipole-expansion, local-expansion]
+  mathlib: none
+- id: projection-method
+  term:
+    en: projection method
+    vi: phương pháp chiếu
+  forms:
+    en: [projection methods]
+    vi: [các phương pháp chiếu]
+  home: N24/12-numerical-methods/09-nyst-projection
+  prerequisites: [compact-operator, collocation-method]
+  mathlib: none
 # N24 Integral Equations, Chapter 7
 - id: singular-integral-equation
   term:

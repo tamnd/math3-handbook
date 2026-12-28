@@ -8,6 +8,9 @@ A series can converge although the variances of its terms add up to infinity. In
 Let $X$ be a random variable and $c > 0$. The truncation of $X$ at the level $c$ is $Y = X \mathbf{1}\{|X| \le c\}$. It is bounded by $c$, so it has all moments, and $Y = X$ on the event $\{|X| \le c\}$.
 :::
 
+::: lean def:slaw-truncation
+:::
+
 For a series $\sum_n X_n$ and a level $c$, three series of numbers measure the three ways in which it can fail to converge. @fig:slaw-truncation shows them for one term: the mass beyond the level, the mean of the truncation and its spread.
 
 ::: figure fig:slaw-truncation {fig=p3-slaw-truncation width=0.8}

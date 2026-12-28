@@ -1,0 +1,3 @@
+# The alt text of figs/G14/g14-hpol-snapper.py in Vietnamese.
+alt:
+  g14-hpol-snapper: "Một hình vuông gồm các điểm nguyên (a, b) với a và b từ -4 đến 2. Tại mỗi điểm có ghi số (a + 1)(b + 1). Một đường thẳng đứng tại a = -1 và một đường nằm ngang tại b = -1 mang các số 0. Trong các miền ở phía trên bên phải và phía dưới bên trái, các số lên đến 9; trong hai miền còn lại, các số xuống đến -9."

@@ -1,0 +1,13 @@
+key: friedmanrobertsonseymour1987
+type: chapter
+authors: [Harvey Friedman, Neil Robertson, Paul Seymour]
+title: The metamathematics of the graph minor theorem
+booktitle: Logic and Combinatorics
+series: Contemporary Mathematics
+volume: 65
+publisher: American Mathematical Society
+year: 1987
+pages: 229-261
+doi: 10.1090/conm/065/891251
+open: false
+note: Shows that the theorem on graph minors for graphs of bounded tree-width is equivalent to the theorem of Friedman on trees with gaps, so comprehension for Π¹₁ formulas does not prove it.

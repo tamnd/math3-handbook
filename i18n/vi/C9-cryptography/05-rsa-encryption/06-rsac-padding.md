@@ -1,12 +1,12 @@
 ---
 title: "Phần đệm và tiên tri ngẫu nhiên"
 source: content/C9-cryptography/05-rsa-encryption/06-rsac-padding.md
-source_hash: "c11a7723"
+source_hash: ac66e6fe
 translator: agent
 reviewed_by: ""
 ---
 
-RSA sách giáo khoa thất bại vì hai lý do: hệ mã hóa này không thực hiện lựa chọn ngẫu nhiên nào, và nó bảo toàn tích (@sec:rsac-textbook). Một hệ mã hóa an toàn phải che giấu cả hai tính chất này. Mục này đưa ra hai cách làm điều đó, và cả hai cách đều dùng các hàm băm trong mô hình tiên tri ngẫu nhiên của @def:hmsg-random-oracle. Cách thứ nhất ngắn: mã hóa một điểm phân phối đều $x$ và lấy $H(x)$ làm khóa. Ta chứng minh rằng cách này cho một cơ chế có độ an toàn CCA, với một phép quy dẫn chặt về bài toán RSA. Cách thứ hai, OAEP, cho một thông điệp và các bit ngẫu nhiên đi qua hai vòng hàm băm trước phép lũy thừa. Cách này có trong các tiêu chuẩn, nhưng chứng minh của nó dài hơn và kém chặt hơn nhiều, nên ta phát biểu kết quả mà không chứng minh.
+RSA sách giáo khoa thất bại vì hai lý do: hệ mã hóa này không thực hiện lựa chọn ngẫu nhiên nào, và nó bảo toàn tích (@sec:rsac-textbook). Một hệ mã hóa an toàn phải che giấu cả hai tính chất này. Mục này đưa ra hai cách làm điều đó, và cả hai cách đều dùng các hàm băm trong mô hình tiên tri ngẫu nhiên của @def:hmsg-random-oracle. Cách thứ nhất ngắn: mã hóa một điểm phân phối đều $x$ và lấy $H(x)$ làm khóa. Ta chứng minh rằng cách này cho một cơ chế có độ an toàn CCA, với một phép quy dẫn chặt về bài toán RSA. Cách thứ hai, OAEP, cho một thông điệp và các bit ngẫu nhiên đi qua hai vòng hàm băm trước phép lũy thừa. Cách này có trong các tiêu chuẩn, nhưng chứng minh của nó dài hơn và kém chặt hơn nhiều, nên ta phát biểu kết quả mà không chứng minh. Mục này kết thúc bằng một phần đệm cũ hơn, không có chứng minh nào như vậy, và cuộc tấn công của Bleichenbacher lên phần đệm đó. Cuộc tấn công này cho thấy một chứng minh an toàn trước tấn công chọn bản mã bảo vệ ta khỏi điều gì.
 
 ## Một khóa từ một điểm ngẫu nhiên
 
@@ -87,6 +87,68 @@ trong thời gian $t' \le 2t + q_H (q_H + 2q_G) \cdot O(k^3)$.
 Đây là Định lý 2 của bản đăng trên tạp chí [@fujisaki2004, Định lý 2], và Định lý 3 của họ cải thiện các hằng số. Ta không chứng minh mệnh đề này. Boneh và Shoup phát biểu kết quả tổng quát cho một hàm một chiều trên một phần miền [@bonehshoup2023, Định lý 12.13], và Bài tập 12.24 của họ xét bước suy ra từ giả thiết RSA. Hãy so sánh cận này với @eq:rsac-rsa-kem-bound. Ở đó phép quy dẫn không mất gì. Ở đây lợi thế xuất hiện dưới dạng bình phương, và thời gian tăng theo $q_H^2$. Với một kẻ tấn công có $\varepsilon = 2^{-20}$, trong trường hợp tốt nhất cận chỉ cho $\varepsilon' \approx 2^{-42}$, nên với một môđun có kích thước cho trước, chứng minh này nói được ít hơn nhiều. Các tác giả cũng lưu ý rằng RSA không phải là một hoán vị của mọi xâu $k$ bit, vì $N < 2^k$, và họ bàn về các cách khắc phục điều này [@fujisaki2004, Nhận xét 2].
 
 Trong thực tế, PKCS #1 quy định các chi tiết [@rfc8017, Mục 7.1.1]. Khối dữ liệu là $DB = \mathit{lHash} \,\|\, PS \,\|\, \texttt{01} \,\|\, M$, trong đó $\mathit{lHash}$ là giá trị băm của một nhãn, $PS$ là một dãy các byte 0, và $M$ là thông điệp. Một hạt giống ngẫu nhiên gồm $hLen$ byte tạo mặt nạ cho $DB$ thông qua một hàm sinh mặt nạ, rồi khối đã được che lại tạo mặt nạ cho hạt giống. Khối kết quả của cách mã hóa dữ liệu (encoded block) là $EM = \texttt{00} \,\|\, \mathit{maskedSeed} \,\|\, \mathit{maskedDB}$, và bản mã là $EM^e \bmod N$. Byte đầu tiên bằng 0 và khối có số byte bằng số byte của $N$, nên $EM < N$. Vậy $\mathit{maskedDB}$ đóng vai $s$, $\mathit{maskedSeed}$ đóng vai $t$, và các byte cố định đứng trước $M$ đóng vai $0^{k_1}$. Thứ tự của $s$ và $t$ ngược với thứ tự trong @eq:rsac-oaep, và các tác giả lưu ý rằng kết quả của họ đúng với cả hai thứ tự [@fujisaki2004, Mục 5].
+
+## Cuộc tấn công của Bleichenbacher
+
+Phiên bản 1.5 của PKCS #1, có trong tiêu chuẩn từ trước OAEP, dùng một phần đệm đơn giản hơn. RFC 8017 vẫn mô tả phần đệm này, “chỉ để tương thích với các ứng dụng đang có” [@rfc8017, Mục 7]. Trong phần này, $k$ là số byte của $N$, nên $256^{k-1} \le N < 256^k$. Một thông điệp $M$ dài nhiều nhất $k - 11$ byte trở thành khối $k$ byte
+$$ EM = \texttt{00} \,\|\, \texttt{02} \,\|\, PS \,\|\, \texttt{00} \,\|\, M , $$ {#eq:rsac-pkcs1-block}
+trong đó $PS$ gồm $k - 3 - |M|$ byte ngẫu nhiên, không byte nào bằng 0, và $|M|$ là số byte của $M$. Vậy $PS$ có ít nhất 8 byte. Ta đọc khối này thành một số $m < N$, và bản mã là $c = m^e \bmod N$ [@rfc8017, Mục 7.2.1]. Bên nhận tính $c^d \bmod N$ và kiểm tra khuôn dạng: hai byte $\texttt{00}$ và $\texttt{02}$, sau đó ít nhất 8 byte khác 0, rồi một byte $\texttt{00}$. Nếu phép kiểm tra thất bại, kết quả là một lỗi giải mã [@rfc8017, Mục 7.2.2].
+
+Giả sử bất kỳ ai cũng có thể gửi một bản mã cho bên nhận và biết được phép kiểm tra có thành công hay không. Một *máy tiên tri hợp khuôn* (conforming oracle) chỉ là câu trả lời này: với mỗi $y$, máy cho biết $y^d \bmod N$ có phải là một khối có dạng @eq:rsac-pkcs1-block hay không, và khi đúng ta nói $y$ là *hợp khuôn*. Máy không cho thấy thông điệp. Trong trò chơi chọn bản mã của @def:rsac-pke-security, kẻ tấn công nhận được toàn bộ kết quả giải mã của $y$, nên kẻ tấn công tự tính được câu trả lời này. Năm 1998, Bleichenbacher chỉ ra rằng một bit này, được hỏi nhiều lần, cho toàn bộ $m$ [@bleichenbacher1998].
+
+Cuộc tấn công bắt đầu từ một sự kiện. Đặt $B = 256^{k-2}$. Một khối bắt đầu bằng $\texttt{00}$ và $\texttt{02}$, xem như một số, không nhỏ hơn $2B$ và nhỏ hơn $3B$. Bây giờ cho $c = m^e \bmod N$ là bản mã mà kẻ tấn công muốn đọc, chọn một số $s$, và hỏi về $y = c\,s^e \bmod N$. Theo @lem:rsac-carmichael, $y^d \equiv (ms)^{ed} \equiv ms \pmod N$. Vậy nếu $y$ hợp khuôn thì
+$$ 2B \le ms \bmod N < 3B . $$ {#eq:rsac-conforming}
+Kẻ tấn công biết $s$ và $N$ nhưng không biết $m$. Vậy mỗi câu trả lời “có” là một thông tin về $m$: số $ms$ nằm trong cửa sổ từ $2B$ đến $3B - 1$, được dời đi một bội nào đó của $N$. Phần đệm không làm mất quy tắc nhân của RSA sách giáo khoa (@prop:rsac-textbook-fails), và phép kiểm tra khuôn dạng biến quy tắc này thành thông tin.
+
+:::: lemma lem:rsac-bleichenbacher (Một bước thu hẹp)
+Cho $m$, $a$ và $b$ là các số nguyên với $2B \le a \le m \le b < 3B$, và cho $s \ge 1$ thỏa mãn @eq:rsac-conforming. Khi đó có một số nguyên $r$ với
+$$ \frac{as - 3B + 1}{N} \le r \le \frac{bs - 2B}{N} $$ {#eq:rsac-bleichenbacher-r}
+sao cho
+$$ \max\left( a, \left\lceil \frac{2B + rN}{s} \right\rceil \right) \le m \le \min\left( b, \left\lfloor \frac{3B - 1 + rN}{s} \right\rfloor \right) . $$ {#eq:rsac-bleichenbacher-interval}
+::::
+
+::: proof
+Đặt $r = \lfloor ms/N \rfloor$, sao cho $ms - rN = ms \bmod N$. Theo @eq:rsac-conforming,
+$$ 2B + rN \le ms \le 3B - 1 + rN . $$
+Bất đẳng thức bên trái cho $rN \le ms - 2B \le bs - 2B$. Bất đẳng thức bên phải cho $rN \ge ms - 3B + 1 \ge as - 3B + 1$. Đây là @eq:rsac-bleichenbacher-r. Chia hai bất đẳng thức cho $s$. Vì $m$ là số nguyên, ta có thể làm tròn đầu dưới lên và đầu trên xuống, và $a \le m \le b$ cho @eq:rsac-bleichenbacher-interval.
+:::
+
+Cuộc tấn công giữ một tập $M_i$ gồm các đoạn phải chứa số chưa biết, và áp dụng bổ đề mỗi khi tìm được một bản mã hợp khuôn mới.
+
+:::: algorithm alg:rsac-bleichenbacher (Cuộc tấn công của Bleichenbacher)
+1. đầu vào: khóa công khai $(N, e)$, bản mã $c$ và một máy tiên tri hợp khuôn; đặt $B := 256^{k-2}$
+2. bước 1: tìm một phần tử khả nghịch $s_0$ sao cho $c_0 := c\,s_0^e \bmod N$ hợp khuôn ($s_0 = 1$ nếu $c$ là một bản mã trung thực); đặt $M_0 := \{[2B, 3B - 1]\}$ và $i := 1$
+3. bước 2: tìm $s_i$ tiếp theo sao cho $c_0\,s_i^e \bmod N$ hợp khuôn:
+4. $\quad$ (2a) nếu $i = 1$: lấy $s_1 \ge N/(3B)$ nhỏ nhất như vậy
+5. $\quad$ (2b) nếu $i > 1$ và $M_{i-1}$ có từ hai đoạn trở lên: lấy $s_i > s_{i-1}$ nhỏ nhất như vậy
+6. $\quad$ (2c) nếu $i > 1$ và $M_{i-1}$ là một đoạn $[a, b]$: với $r = \lceil 2(bs_{i-1} - 2B)/N \rceil$, rồi $r + 1$, và cứ thế, thử mọi $s$ với $(2B + rN)/b \le s \le (3B - 1 + rN)/a$
+7. bước 3: cho $M_i$ gồm các đoạn khác rỗng của @eq:rsac-bleichenbacher-interval với $s = s_i$, với mọi $[a, b]$ trong $M_{i-1}$ và mọi $r$ trong @eq:rsac-bleichenbacher-r
+8. bước 4: nếu $M_i$ là một đoạn $[a, a]$: trả về $m := a\,s_0^{-1} \bmod N$; ngược lại đặt $i := i + 1$ và quay về bước 2
+::::
+
+Một kết quả được trả về thì luôn đúng. Đặt $m_0 = c_0^d \bmod N = m s_0 \bmod N$. Đây là một khối hợp khuôn, nên nằm trong đoạn của $M_0$. Mỗi $s_i$ thỏa mãn @eq:rsac-conforming với $m_0$ thay cho $m$. Vậy @lem:rsac-bleichenbacher cho thấy bằng quy nạp rằng $m_0$ nằm trong một đoạn của mỗi $M_i$. Khi chỉ còn một số, số đó là $m_0$. Bước 1 chỉ cần khi bản thân $c$ không hợp khuôn: một $s_0$ ngẫu nhiên làm mù $c$.
+
+Bước 2a không bỏ sót gì. Với $2 \le s$, ta có $m_0 s \ge 4B$, nằm phía trên cửa sổ. Vậy $s$ chỉ có thể thỏa mãn @eq:rsac-conforming nếu $m_0 s \ge 2B + N$, và khi đó $s > N/(3B)$ vì $m_0 < 3B$. Bước 2c là phần chạy nhanh. Mỗi thừa số mà bước này thử đều thỏa mãn
+$$ s \ge \frac{2B + rN}{b} \ge \frac{2B + 2(b s_{i-1} - 2B)}{b} = 2 s_{i-1} - \frac{2B}{b} \ge 2 s_{i-1} - 1 , $$
+nên thừa số tăng khoảng gấp đôi. Một đoạn của $M_i$ nằm giữa $(2B + rN)/s_i$ và $(3B - 1 + rN)/s_i$, nên chứa nhiều nhất $\lfloor (B - 1)/s_i \rfloor + 1$ số nguyên. Khi $s_i$ tăng gấp đôi, cận này giảm khoảng một bit. Vậy sau khoảng $\log_2 B = 8(k - 2)$ bước thì chỉ còn một số.
+
+Cần bao nhiêu truy vấn? Ta không chứng minh, mà chỉ dùng lập luận kinh nghiệm rằng $m_0 s \bmod N$ hành xử như một số phân phối đều theo môđun $N$. Khi đó một thừa số $s$ đưa số này vào cửa sổ với xác suất khoảng $B/N$, nằm giữa $2^{-16}$ và $2^{-8}$. Máy tiên tri đòi hỏi nhiều hơn hai byte đầu, nên máy trả lời “có” còn ít hơn nữa. Điều này làm tốn thêm truy vấn, nhưng không bao giờ cho kết quả sai, vì bổ đề chỉ dùng cửa sổ. Phần lớn truy vấn dành cho các lần tìm kiếm ở bước 2a và 2b. Bleichenbacher thấy rằng với một môđun 1024 bit, khoảng một triệu truy vấn là đủ [@bleichenbacher1998]. Ta không chứng minh điều này.
+
+::: example ex:rsac-bleichenbacher (Cuộc tấn công lên một khóa nhỏ)
+Gói `rsa` trong `examples/C9/rsa/` tạo một khóa có môđun 256 bit, nên $k = 32$, $B = 2^{240}$ và $N/B \approx 53164$. Số mũ là $e = 65537$. Thông điệp là bốn ký tự `2024`, nên $PS$ có 25 byte. Máy tiên tri là một hàm của chương trình: hàm này giải mã bằng $d$ và trả về một bit. Cuộc tấn công chỉ nhận được bit đó.
+
+Ở đây $s_0 = 1$. Lần tìm kiếm ở bước 2a bắt đầu từ $\lceil N/(3B) \rceil = 17722$ và dừng ở $s_1 = 78768$, sau tổng cộng 61048 truy vấn. $M_1$ có hai đoạn, nên bước 2b chạy một lần và tìm được $s_2 = 216610$, sau 198890 truy vấn. Từ đó về sau $M_i$ là một đoạn, và bước 2c chia đôi đoạn này khoảng một lần mỗi bước. Tại $i = 222$ chỉ còn một số, sau 205503 truy vấn. Đó là khối cần tìm, và bốn byte cuối của khối là `2024`. Vậy 220 bước cuối tốn 6613 truy vấn, khoảng 30 truy vấn mỗi bước. Chương trình không phân tích $N$ và không tìm ra $d$. @fig:rsac-bleichenbacher cho thấy lần chạy này.
+:::
+
+::: figure fig:rsac-bleichenbacher {fig=c9-rsac-bleichenbacher width=0.95}
+Lần chạy của @ex:rsac-bleichenbacher. Trục đứng là $\log_2$ của số các số nguyên trong $M_i$, theo số truy vấn. Bên trái: toàn bộ lần chạy. Tập không đổi trong khi cuộc tấn công đang tìm một thừa số, và hai lần tìm $s_1$ và $s_2$ tốn phần lớn truy vấn. Bên phải: các truy vấn cuối, từ $s_2$ đến hết. Ở đó bước 2c bỏ đi khoảng một bit mỗi bước, và đường đi xuống gần như thẳng từ 222 bit về 0.
+:::
+
+Cuộc tấn công không phá giả thiết RSA, cũng không phá phép lũy thừa. Cuộc tấn công dùng một thông tin mà khuôn dạng để lộ, qua một câu trả lời trông vô hại. Bài học thiết kế là bên nhận phải an toàn trước mọi bản mã mà bất kỳ ai có thể gửi, không chỉ trước các bản mã trung thực. Đó chính là điều mà trò chơi chọn bản mã đòi hỏi. Các truy vấn $c\,s^e$ của cuộc tấn công khác bản mã thách đấu $c$, nên trò chơi cho phép chúng, và trả lời mỗi truy vấn bằng nhiều hơn một bit. Vậy trong một hệ mã an toàn theo trò chơi này, một máy tiên tri hợp khuôn không giúp gì. Có ba cách đạt mục tiêu đó.
+
+- Dùng một phần đệm có chứng minh an toàn trước tấn công chọn bản mã, chẳng hạn RSA-OAEP (@prop:rsac-oaep).
+- Ở nơi bắt buộc phải giữ khuôn dạng cũ, hãy xóa bỏ máy tiên tri. Bên nhận không được để ai phân biệt các lý do thất bại, qua thông báo lỗi hay qua thời gian xử lý [@rfc8017, Mục 7.2.2]. *Từ chối trong thời gian hằng số* nghĩa là bên nhận thực hiện cùng các bước trong cùng một thời gian cho khối đúng và khối sai, và tiếp tục với một giá trị ngẫu nhiên thay cho khối sai. Khi đó người gửi một khối sai chỉ thấy đúng những gì mà người gửi một khối đúng mình không biết sẽ thấy. Làm đúng việc này là khó, và không chứng minh nào trong mục này bao quát nó.
+- Không dùng phần đệm nào. Trong cơ chế của @thm:rsac-rsa-kem, mỗi $c$ trong khoảng đều nhận khóa $H(c^d \bmod N)$. Không có khuôn dạng nào để kiểm tra, nên không có gì để một máy tiên tri tiết lộ, và chứng minh bao quát mọi truy vấn.
 
 ::: check chk:rsac-padding
 1. Trong @ex:rsac-rsa-kem, kẻ tấn công còn hỏi $H$ tại $4048$. Vì sao việc này không giúp kẻ tấn công quyết định $k_\beta$ có phải là $H(2024)$ hay không?

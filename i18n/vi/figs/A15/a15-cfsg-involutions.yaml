@@ -1,0 +1,4 @@
+# The labels of figs/A15/a15-cfsg-involutions.py in Vietnamese.
+'order of $uv$': 'cấp của $uv$'
+alt:
+  a15-cfsg-involutions: 'Một hình vuông gồm 15 nhân 15 ô với bốn màu, được các đường dày hơn chia thành 5 nhân 5 khối, mỗi khối 3 nhân 3 ô. 15 ô trên đường chéo có màu đen, ứng với cấp 1. 30 ô còn lại của năm khối trên đường chéo có màu đậm của cấp 2. Bên ngoài các khối này, 60 ô có màu nhạt hơn của cấp 3, và 120 ô gần như trắng, ứng với cấp 5. Bảng chú giải ở bên phải, có tên cấp của uv, cho bốn màu cùng với các số 1, 2, 3 và 5.'
