@@ -151,7 +151,7 @@ Two sections of $\mathcal{O}_X(D)$ with the same divisor differ by a constant (@
 
 1. $N \geq q + 1 - 2\sqrt{q} = (\sqrt{q} - 1)^2 > 0$.
 2. $q + 1 - 4\sqrt{q} > 0$ holds if and only if $\sqrt{q} > 2 + \sqrt{3}$, so $q > 13.9\dots$. The prime powers from $16$ on satisfy this.
-3. For $x \in \mathbb{F}_3$ we have $x^3 = x$, so the right side is $-1$, and this is no square in $\mathbb{F}_3$. At infinity put $u = 1/x$ and $v = y/x^3$. Then $v^2 = -(1 - u^2)^2 - u^6$, and $u = 0$ gives $v^2 = -1$. So there is no point with values in $\mathbb{F}_3$. The right side $f$ has $f' = 2(x^3 - x)$. In a common zero of $f$ and $f'$ we would have $f = -1$, so $f$ has six simple roots. The morphism $x$ to $\mathbb{P}^1$ has the degree $2$ and is ramified in the six points with $y = 0$. By @thm:rrcv-hurwitz $2g - 2 = -4 + 6$, so $g = 2$.
+3. For $x \in \mathbb{F}_3$ we have $x^3 = x$, so the right side is $-1$, and this is no square in $\mathbb{F}_3$. At infinity put $u = 1/x$ and $v = y/x^3$. Then $v^2 = -(1 - u^2)^2 - u^6$, and $u = 0$ gives $v^2 = -1$. So there is no point with values in $\mathbb{F}_3$. The right side $f$ has $f' = 2(x^3 - x)$. In a common zero of $f$ and $f'$ we would have $f = -1$, so $f$ has six simple roots. In particular $f$ is not a square over $k$, and the curve is geometrically integral. The morphism $x$ to $\mathbb{P}^1$ has the degree $2$ and is ramified in the six points with $y = 0$. By @thm:rrcv-hurwitz $2g - 2 = -4 + 6$, so $g = 2$.
 :::
 
 ::: solution exr:rrsf-count

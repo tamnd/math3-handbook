@@ -12,11 +12,11 @@ Nakai published his criterion for ample sheaves in 1963 [@nakai1963].
 
 ## Where it goes
 
-Chapter 13 obtains @thm:rrsf-noether from the theorem of Hirzebruch, Riemann and Roch, which holds in every dimension. T4 uses the Weil bound for elliptic curves. G22 classifies the compact complex surfaces, and exceptional curves and ruled surfaces are the start of that work.
+Chapter 13 obtains @thm:rrsf-noether from the theorem of Hirzebruch, Riemann and Roch, which holds in every dimension. For curves of genus $1$ the Weil bound is Hasse's theorem, which belongs to T4. G22 classifies the compact complex surfaces, and exceptional curves and ruled surfaces are the start of that work.
 
 Two questions about surfaces lead to recent work. For a smooth projective surface and an ample $L$, when is $K + mL$ globally generated? Fujita's conjecture says that $m \geq n + 1$ is enough in dimension $n$, so $m \geq 3$ for a surface. A preprint of September 23, 2026 claims a proof over the complex numbers in every dimension, and it is not refereed [@openai2026fujita]. How large can the sum of the multiplicities of a plane curve of degree $d$ in $r \geq 10$ points be? For special points it can be large. Nagata's conjecture says that it is less than $d\sqrt{r}$ if the points avoid a countable union of proper closed sets. A second preprint of the same day claims a proof, and it is not refereed [@openai2026nagata].
 
-Mathlib [@mathlib2026] has quadratic forms over a ring and their signature over the real numbers. In the version of November 2026 we did not find intersection numbers on a surface, blow-ups of schemes, the canonical sheaf of a scheme or the Weil bound there.
+Mathlib [@mathlib2026] has quadratic forms and their signature. In the version of November 2026 we did not find intersection numbers on a surface, blow-ups of schemes, the canonical sheaf of a scheme or the Weil bound there.
 
 ## Other books
 
