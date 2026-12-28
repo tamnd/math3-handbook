@@ -20,7 +20,7 @@ The disc of diameter $1$ has the area $\pi/4 \approx 0.7854$. So the widths in a
 
 Fix a direction, that is a unit vector $u$. Push a line orthogonal to $u$ from far away in the direction $-u$ toward the body $K$, and stop when it touches $K$. The line is then $\{x : \langle x, u \rangle = h_K(u)\}$ with
 $$ h_K(u) = \max_{x \in K} \langle x, u \rangle . $$
-The number $h_K(u)$ is the signed distance of the line from the origin. The width of $K$ in the direction $u$ is $h_K(u) + h_K(-u)$, the distance between the two lines orthogonal to $u$. For the Reuleaux triangle the sum is $1$ for each $u$, but the single values $h_R(u)$ depend on $u$ in a way that a disc does not copy. Section @sec:cbod-width finds $h_R$ in six pieces.
+The number $h_K(u)$ is the signed distance of the line from the origin. The width of $K$ in the direction $u$ is $h_K(u) + h_K(-u)$, the distance between the two lines orthogonal to $u$. For the Reuleaux triangle the sum is $1$ for each $u$, but the single values $h_R(u)$ depend on $u$ in a way that a disc does not copy. @sec:cbod-width finds $h_R$ in six pieces.
 
 We will see that $K$ is the set of points that lie behind all these lines, so $h_K$ determines $K$ (@thm:cbod-support). Sums of bodies become sums of functions, and the distance of two bodies becomes the largest difference of two functions. Questions about bodies become questions about one class of convex functions.
 

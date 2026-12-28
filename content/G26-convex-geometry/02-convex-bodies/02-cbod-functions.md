@@ -110,7 +110,7 @@ With $v = tw$ this says $|f(x + v) - f(x) - \langle g, v \rangle| < 3\epsilon |v
 For part 2, a function with a derivative at $x$ has all partial derivatives there. With part 1 the set of points without a derivative is $N_1 \cup \dots \cup N_n$. It is a Borel null set by Steps 1 and 2.
 :::
 
-For $n = 1$ the theorem says that a convex function on an open interval has a derivative outside a countable set, and Step 2 proves this. Exercise @exr:cbod-c1 shows that on an open set where a convex function has a derivative everywhere, the derivative is continuous.
+For $n = 1$ the theorem says that a convex function on an open interval has a derivative outside a countable set, and Step 2 proves this. In @exr:cbod-c1 you show that on an open set where a convex function has a derivative everywhere, the derivative is continuous.
 
 ::: check chk:cbod-functions
 1. Find a Lipschitz constant for $f(x) = x^4$ on $[-2, 2]$, and show that $f$ is not Lipschitz on $\mathbb{R}$.
