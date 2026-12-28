@@ -21,11 +21,11 @@ Theo định lý phân loại, mỗi nhóm đơn hữu hạn được sinh bởi
 Định lý trông như một sự kiện chỉ về các nhóm đơn. Nhưng nó cho một phép thử tính giải được, và phép thử này dùng được trong mọi nhóm hữu hạn.
 
 ::: theorem thm:cfsg-two-generated (Tính giải được nhìn thấy trên các cặp) {lean="none: dựa vào một định lý mà Mathlib không có"}
-Giả sử @thm:cfsg-simple-generated. Một nhóm hữu hạn $G$ giải được nếu và chỉ nếu $\langle x, y \rangle$ giải được với mọi $x, y \in G$.
+Giả sử @thm:cfsg-simple-generated. Một nhóm hữu hạn $G$ giải được khi và chỉ khi $\langle x, y \rangle$ giải được với mọi $x, y \in G$.
 :::
 
 ::: proof
-Kế hoạch là lấy một nhóm không giải được có cấp nhỏ nhất mà trong đó mọi cặp phần tử đều sinh ra các nhóm con giải được. Ta chỉ ra rằng nó là nhóm đơn. Khi đó hai phần tử sinh ra toàn bộ nhóm, và đây là một mâu thuẫn.
+Kế hoạch là lấy một nhóm không giải được có cấp nhỏ nhất mà trong đó mọi cặp phần tử đều sinh ra các nhóm con giải được. Ta chứng minh rằng nó là nhóm đơn. Khi đó hai phần tử sinh ra toàn bộ nhóm, và đây là một mâu thuẫn.
 
 *Một chiều.* Nếu $G$ giải được, thì mỗi nhóm con của $G$ giải được theo phần 1 của @thm:solv-closure.
 
@@ -58,9 +58,9 @@ Với $n = 2$, chỉ số là $q + 1$, và ta cần cả $q$ lẫn $q + 1$ đề
 Với $q = 7$, nhóm cấp 168 có một nhóm con cấp 21 và chỉ số 8. Cũng nhóm ấy là $\mathrm{PSL}_3(2)$. Ở đó, phần 2 cho các nhóm con ổn định của các điểm và của các đường thẳng, với chỉ số 7. Nhóm này không có nhóm con nào khác có chỉ số là lũy thừa nguyên tố.
 :::
 
-Những danh sách như thế trả lời các câu hỏi về mọi nhóm hữu hạn. Ví dụ, cho $M$ là một nhóm con cực đại của $G$ có chỉ số là một lũy thừa của một số nguyên tố. Khi đó $G$ tác động lên các lớp kề của $M$ như một nhóm nguyên thủy. Nếu nhóm này hầu đơn, thì định lý giới hạn đế của nó trong một vài họ.
+Những danh sách như thế trả lời các câu hỏi về mọi nhóm hữu hạn. Ví dụ, cho $M$ là một nhóm con tối đại của $G$ có chỉ số là một lũy thừa của một số nguyên tố. Khi đó $G$ tác động lên các lớp kề của $M$ như một nhóm nguyên thủy. Nếu nhóm này hầu đơn, thì định lý giới hạn đế của nó trong một vài họ.
 
-## Các nhóm bắc cầu bậc cao
+## Các nhóm có tính bắc cầu cao
 
 Một nhóm 2-bắc cầu thuộc kiểu afin hoặc kiểu hầu đơn (@exr:onan-two-transitive). Trong trường hợp thứ hai, đế nằm trong danh sách, và ta có thể tìm mọi tác động của nó mà bắc cầu trên các cặp. Trong trường hợp thứ nhất, ta cần các nhóm tuyến tính bắc cầu trên các vectơ khác không [@hering1985]. Bằng cách này, mọi nhóm 2-bắc cầu đều đã biết [@cameron1981; @dixon1996, Chapter 7]. Ta chỉ phát biểu phần cuối của danh sách.
 
@@ -87,7 +87,7 @@ Các định lý đứng trên định lý phân loại. Năm hộp bên trái l
 Trong một bài báo, việc dùng định lý có thể bị che khuất. Nó có thể nằm trong một bổ đề được trích dẫn. Các dấu hiệu sau đây giúp ta nhận ra.
 
 - Chứng minh nói "theo định lý phân loại" (by the classification), "theo CFSG" (by CFSG), hoặc "bằng cách xem xét các nhóm đơn" (by inspection of the simple groups).
-- Chứng minh trích dẫn danh sách các nhóm 2-bắc cầu, các nhóm con cực đại của các nhóm đơn, hoặc giả thuyết Schreier.
+- Chứng minh trích dẫn danh sách các nhóm 2-bắc cầu, các nhóm con tối đại của các nhóm đơn, hoặc giả thuyết Schreier.
 - Định lý có một danh sách ngắn các ngoại lệ, trong đó có các nhóm sporadic.
 
 Định lý Burnside về các nhóm cấp $p^aq^b$ không phụ thuộc vào nó. Định lý cấp lẻ và mọi kết quả có chứng minh đầy đủ trong các Chương 1 đến 10 cũng vậy.

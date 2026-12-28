@@ -83,6 +83,6 @@ Các nhóm ngoài lề không tách rời khỏi các nhóm khác. Hình cho th�
 
 ::: check chk:cfsg-sporadic
 1. Những nhóm sporadic nào có cấp chia hết cho 37?
-2. Dùng các cấp để chỉ ra rằng $J_1$ không phải là thương của một nhóm con của $M_{24}$.
-3. Cấp của $\mathrm{HS}$ chia hết $|M|$. Điều này có chỉ ra rằng $\mathrm{HS}$ là thương của một nhóm con của $M$ không?
+2. Dùng các cấp để chứng minh rằng $J_1$ không phải là thương của một nhóm con của $M_{24}$.
+3. Cấp của $\mathrm{HS}$ chia hết $|M|$. Điều này có cho thấy rằng $\mathrm{HS}$ là thương của một nhóm con của $M$ không?
 :::

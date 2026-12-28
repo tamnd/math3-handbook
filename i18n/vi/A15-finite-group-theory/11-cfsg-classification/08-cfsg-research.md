@@ -10,7 +10,7 @@ Một số câu hỏi về nhóm hữu hạn dễ phát biểu và đã để ng
 
 ## Hoán tử
 
-Cho $G$ là một nhóm đơn không abel. Các hoán tử $xyx^{-1}y^{-1}$ sinh ra $G' = G$. Nhưng có phải mọi phần tử của $G$ đều là một hoán tử duy nhất? Năm 1951, Ore chứng minh điều này cho $A_n$ với $n \ge 5$ và đưa ra giả thuyết rằng nó cũng đúng cho các nhóm khác [@ore1951].
+Cho $G$ là một nhóm đơn không abel. Các hoán tử $xyx^{-1}y^{-1}$ sinh ra $G' = G$. Nhưng có phải mọi phần tử của $G$ đều bằng một hoán tử duy nhất? Năm 1951, Ore chứng minh điều này cho $A_n$ với $n \ge 5$ và đưa ra giả thuyết rằng nó cũng đúng cho các nhóm khác [@ore1951].
 
 ::: theorem thm:cfsg-ore (Giả thuyết Ore) {lean="none: được phát biểu mà không chứng minh, và cần định lý phân loại"}
 Theo định lý phân loại, mỗi phần tử của một nhóm đơn hữu hạn không abel là một hoán tử.
@@ -43,7 +43,7 @@ Lấy $p = 2$. Bốn trong các bậc 1, 3, 3, 4 và 5 là số lẻ. Ở đây 
 Để đến định lý thứ hai, hãy nhớ lại từ A8 (@def:modr-block) rằng một số nguyên tố $p$ chia các đặc trưng bất khả quy của $G$ thành các *khối (block)*. Ứng với mỗi khối là một $p$-nhóm con $D$ của $G$, sai khác một phép liên hợp, được gọi là một *nhóm khuyết (defect group)*. Với khối của đặc trưng tầm thường, nó là một $p$-nhóm con Sylow. Ta viết $n_p$ cho lũy thừa lớn nhất của $p$ chia hết $n$.
 
 ::: theorem thm:cfsg-height-zero (Giả thuyết chiều cao không của Brauer) {lean="none: được phát biểu mà không chứng minh, và cần định lý phân loại"}
-Cho $B$ là một khối của một nhóm hữu hạn $G$ với số nguyên tố $p$, có nhóm khuyết $D$. Khi đó, theo định lý phân loại, $D$ là nhóm abel nếu và chỉ nếu $\chi(1)_p = |G : D|_p$ với mọi đặc trưng bất khả quy $\chi$ trong $B$.
+Cho $B$ là một khối của một nhóm hữu hạn $G$ với số nguyên tố $p$, có nhóm khuyết $D$. Khi đó, theo định lý phân loại, $D$ là nhóm abel khi và chỉ khi $\chi(1)_p = |G : D|_p$ với mọi đặc trưng bất khả quy $\chi$ trong $B$.
 :::
 
 Kessar và Malle hoàn thành một chiều vào năm 2013 [@kessarmalle2013]. Chiều kia được Ruhstorfer chứng minh với $p = 2$ [@ruhstorfer2025], và được Malle, Navarro, Schaeffer Fry và Tiep chứng minh với $p$ lẻ [@malle2024]. Trong $A_5$ với $p = 2$, các đặc trưng có bậc 1, 3, 3 và 5 tạo thành một khối. Nhóm khuyết của nó là nhóm abel $V_4$, và cả bốn bậc đều lẻ. Đặc trưng bậc 4 tự nó là một khối với $D = 1$, và $4 = 60_2$.
