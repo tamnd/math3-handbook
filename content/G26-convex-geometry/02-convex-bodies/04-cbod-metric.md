@@ -66,7 +66,7 @@ After a translation $2\rho B \subseteq K \cap L$ for some $\rho > 0$. The sequen
 
 Step 1. By @eq:cbod-metric, $h_{K_j}(u) \ge h_K(u) - \delta \ge 2\rho - \delta \ge \rho$ for unit $u$. By @prop:cbod-support-rules, $\rho B \subseteq K_j$. In the same way $\rho B \subseteq L_j$. So $K_j \cap L_j$ is a convex body.
 
-Step 2. If $\delta = 0$, then $K_j = K$ and $L_j = L$. Let $\delta > 0$, $x \in K \cap L$ and $\lambda = \delta / (\rho + \delta)$. Since $K \subseteq K_j + \delta B$, we can write $x = a + b$ with $a \in K_j$ and $|b| \le \delta$. Then
+Step 2. If $\delta = 0$, then $K_j = K$ and $L_j = L$, and the inclusion at the end of this step holds with the radius $0$. Let $\delta > 0$, $x \in K \cap L$ and $\lambda = \delta / (\rho + \delta)$. Since $K \subseteq K_j + \delta B$, we can write $x = a + b$ with $a \in K_j$ and $|b| \le \delta$. Then
 $$ y = (1 - \lambda)x = (1 - \lambda) a + \lambda \Big( \frac{1 - \lambda}{\lambda} \, b \Big) , $$
 and the last vector has the length at most $(\rho/\delta) \, \delta = \rho$. So $y$ is a convex combination of two points of $K_j$, and $y \in K_j$. In the same way $y \in L_j$. Since $|x - y| = \lambda |x| \le R\delta / \rho$, we get $K \cap L \subseteq (K_j \cap L_j) + (R \delta_j / \rho) B$.
 

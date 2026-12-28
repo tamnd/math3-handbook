@@ -62,7 +62,7 @@ An exposed point is an extreme point (@sec:cvxh-extreme), as in @exr:cvxh-expose
 ::: example ex:cbod-stadium (A stadium)
 Let $K = \operatorname{conv}\big( B((-1, 0), 1) \cup B((1, 0), 1) \big) = [-1, 1] \times \{0\} + B$, with $h_K(u) = |u_1| + |u|$. Its boundary consists of two segments on the lines $x_2 = \pm 1$ and two half circles. The point $p = (1, 1)$ is extreme: if $p = \frac12(y + z)$ with $y, z \in K$, then $y_2 = z_2 = 1$, and $K \cap \{x_2 = 1\} = [-1, 1] \times \{1\}$ forces $y = z = p$. But $\langle p, u \rangle = u_1 + u_2$ equals $|u_1| + |u|$ only if $u_1 = 0$ and $u_2 \ge 0$. So $N(K, p)$ is the ray of $e_2$, and the only exposed face that holds $p$ is the segment $F(K, e_2) = [-1, 1] \times \{1\}$. The four points $(\pm 1, \pm 1)$ are extreme and not exposed.
 
-A face of a face need not be an exposed face. Here $F(F(K, e_2), e_1) = \{(1, 1)\}$, and this set is not $F(K, u)$ for any $u$.
+An exposed face of an exposed face need not be an exposed face of $K$. Here $F(F(K, e_2), e_1) = \{(1, 1)\}$, and this set is not $F(K, u)$ for any $u$.
 :::
 
 ::: figure fig:cbod-exposed {fig=g26-cbod-exposed width=0.75}

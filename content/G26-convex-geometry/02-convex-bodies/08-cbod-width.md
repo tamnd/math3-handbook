@@ -17,10 +17,10 @@ and a body of constant width $w$ has the diameter $w$.
 ## Perimeter
 
 ::: definition def:cbod-perimeter (Perimeter) {lean="none: Mathlib has no perimeter of a convex set"}
-A convex polygon $P$ is the hull of finitely many points of $\mathbb{R}^2$. If $P$ has the corners $v_1, \dots, v_m$ in the counterclockwise order, with $m \ge 2$ and $v_{m+1} = v_1$, its perimeter is $\operatorname{per}(P) = \sum_{i=1}^m |v_{i+1} - v_i|$. A point has the perimeter $0$. The perimeter of a convex body $K \subseteq \mathbb{R}^2$ is the supremum of $\operatorname{per}(P)$ over all convex polygons $P \subseteq K$.
+A convex polygon $P$ is the hull of a finite set $V \subseteq \mathbb{R}^2$. For a unit vector $u$ the face $F(P, u)$ is the hull of the points of $V$ in it, so it is a point or a segment. It is a segment only if $u$ is orthogonal to $x - y$ for two different points $x, y \in V$, so for finitely many $u$. The perimeter $\operatorname{per}(P)$ is the sum of the lengths of all these segments $F(P, u)$. The perimeter of a convex body $K \subseteq \mathbb{R}^2$ is the supremum of $\operatorname{per}(P)$ over all convex polygons $P \subseteq K$.
 :::
 
-A segment of length $l$ has the perimeter $2l$.
+So the perimeter adds the lengths of the edges, and a point has the perimeter $0$. A segment of length $l$ has the perimeter $2l$, since it is its own face for two unit vectors $u$ and $-u$.
 
 ::: proposition prop:cbod-perimeter (Perimeter from the support function) {lean="none: Mathlib has no perimeter of a convex set"}
 For each convex body $K \subseteq \mathbb{R}^2$,
@@ -28,11 +28,13 @@ $$ \operatorname{per}(K) = \int_0^{2\pi} h_K(\theta) \, d\theta = \pi \, w(K) . 
 :::
 
 ::: proof
-*Step 1: polygons.* Write $u(\theta) = (\cos\theta, \sin\theta)$ and $u^\perp(\theta) = (-\sin\theta, \cos\theta)$, so that $\frac{d}{d\theta} u^\perp = -u$. Let $P$ have the corners $v_1, \dots, v_m$ in the counterclockwise order, with indices modulo $m$. Then $v_{i+1} - v_i = l_i u^\perp(\theta_i)$ with $l_i > 0$ and $\theta_1 < \dots < \theta_m < \theta_1 + 2\pi$, since the boundary of a convex polygon turns left at each corner and turns once in all. Put $\theta_0 = \theta_m - 2\pi$. The vector $u(\theta_i)$ is the outer normal of the edge $[v_i, v_{i+1}]$, that is $\langle x - v_i, u(\theta_i) \rangle \le 0$ for $x \in P$.
+*Step 1: polygons.* Write $u(\theta) = (\cos\theta, \sin\theta)$ and $u^\perp(\theta) = (-\sin\theta, \cos\theta)$, so that $\frac{d}{d\theta} u = u^\perp$ and $\frac{d}{d\theta} u^\perp = -u$. Let $P = \operatorname{conv} V$ with $V$ finite. If $P$ is a point, then $h_P(\theta) = \langle v, u(\theta) \rangle$ for this point $v$, and both sides are $0$. Now let $P$ have more than one point. Let $\theta_1 < \dots < \theta_m$ be the angles in $[0, 2\pi)$ for which $F(P, u(\theta))$ is a segment, and let $l_i > 0$ be its length at $\theta_i$. We use the indices modulo $m$ and turn the angles by $2\pi$ where this is necessary.
 
-For $m \ge 3$ we have $\theta_i - \theta_{i-1} < \pi$. So for $\theta_{i-1} \le \theta \le \theta_i$ the vector $u(\theta)$ is a combination of $u(\theta_{i-1})$ and $u(\theta_i)$ with nonnegative weights. Both edges at $v_i$ give $\langle x - v_i, u(\theta) \rangle \le 0$ for $x \in P$, so $h_P(\theta) = \langle v_i, u(\theta) \rangle$. For $m = 2$ we have $\theta_2 = \theta_1 + \pi$, and the sign of $\langle v_2 - v_1, u(\theta) \rangle = l_1 \sin(\theta - \theta_1)$ gives the same result. Hence
-$$ \int_0^{2\pi} h_P \, d\theta = \sum_{i=1}^m \langle v_i, u^\perp(\theta_{i-1}) - u^\perp(\theta_i) \rangle = \sum_{i=1}^m \langle v_{i+1} - v_i, u^\perp(\theta_i) \rangle = \sum_{i=1}^m l_i . $$
-In the middle step the term with $u^\perp(\theta_i)$ comes from the indices $i$ and $i + 1$, and $u^\perp(\theta_0) = u^\perp(\theta_m)$. For a point both sides are $0$.
+On an open arc without such angles, $F(P, u(\theta))$ is one point $v(\theta)$ of $V$. The set of the angles with $v(\theta) = v$ is open, because $\langle v, u(\theta) \rangle > \langle x, u(\theta) \rangle$ for the finitely many other $x \in V$ stays true near $\theta$. The arc is connected, so $v(\theta)$ is constant on it. In particular $m \ge 1$: a constant $v(\theta) = v$ for all $\theta$ gives $\langle x - v, u \rangle \le 0$ for all $u$ and all $x \in P$, so $P = \{v\}$. Let $v_i$ be the point for the arc from $\theta_{i-1}$ to $\theta_i$. For $m = 1$ this is the circle without $\theta_1$.
+
+At $\theta_i$ the face is a segment $[a, b]$ with $b - a = l_i u^\perp(\theta_i)$. The points of $V$ outside this segment have a smaller product with $u(\theta_i)$, and so also with $u(\theta)$ for $\theta$ near $\theta_i$. The derivative of $\langle x, u(\theta) \rangle$ at $\theta_i$ is $\langle x, u^\perp(\theta_i) \rangle$, and on the segment it is largest at $b$ and least at $a$. So $v_{i+1} = b$ and $v_i = a$, that is $v_{i+1} - v_i = l_i u^\perp(\theta_i)$. Since $h_P(\theta) = \langle v_i, u(\theta) \rangle$ between $\theta_{i-1}$ and $\theta_i$,
+$$ \int_0^{2\pi} h_P \, d\theta = \sum_{i=1}^m \langle v_i, u^\perp(\theta_{i-1}) - u^\perp(\theta_i) \rangle = \sum_{i=1}^m \langle v_{i+1} - v_i, u^\perp(\theta_i) \rangle = \sum_{i=1}^m l_i = \operatorname{per}(P) . $$
+In the middle step the term with $u^\perp(\theta_i)$ comes from the indices $i$ and $i + 1$.
 
 *Step 2: the limit.* If $P \subseteq Q$ are convex polygons, then $h_P \le h_Q$ by @prop:cbod-support-rules, so $\operatorname{per}(P) \le \operatorname{per}(Q)$ by Step 1. So the two definitions of the perimeter of a polygon agree, and $\operatorname{per}(K) \le \int_0^{2\pi} h_K \, d\theta$ for each body $K$. By @thm:cbod-polytopes there are convex polygons $P_j \subseteq K$ with $d_H(P_j, K) \to 0$. By @eq:cbod-metric, $h_{P_j} \to h_K$ uniformly, so $\operatorname{per}(K) \ge \int_0^{2\pi} h_{P_j} \, d\theta \to \int_0^{2\pi} h_K \, d\theta$. The last form in @eq:cbod-perimeter is the plane formula for $w(K)$ in @sec:cbod-support.
 :::
