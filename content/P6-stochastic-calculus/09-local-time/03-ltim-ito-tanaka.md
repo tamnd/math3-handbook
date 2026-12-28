@@ -44,7 +44,7 @@ We call @eq:ltim-ito-tanaka the **Itô-Tanaka formula**. For $f(x) = \lvert x - 
 
 ::: proof
 Both sides are linear in $f$, so let $f$ be convex and $\mu \ge 0$. Let $f_n(x) = \int f(x - y) \rho_n(y) \, dy$, a function in $C^\infty$, since its derivatives fall on $\rho_n$. Writing $f(x - y) = f(x_0 - y) + \int_{x_0}^x f'_-(u - y) \, du$ and using Fubini's theorem, $f_n'(x) = \int f'_-(x - y) \rho_n(y) \, dy$. As $n \to \infty$, $f_n(x) \to f(x)$, and $f_n'(x) \to f'_-(x)$, because $\rho_n$ lives on $(0, 1/n)$ and $f'_-$ is left continuous. For $x < x'$, Fubini's theorem gives
-$$ f_n'(x') - f_n'(x) = \int \rho_n(y) \, \mu([x - y, x' - y)) \, dy = \int \mu(da) \int_x^{x'} \rho_n(z - a) \, dz = \int_x^{x'} \Big( \int \rho_n(z - a) \, \mu(da) \Big) dz , $$
+$$ \begin{aligned} f_n'(x') - f_n'(x) &= \int \rho_n(y) \, \mu([x - y, x' - y)) \, dy = \int \mu(da) \int_x^{x'} \rho_n(z - a) \, dz \\ &= \int_x^{x'} \Big( \int \rho_n(z - a) \, \mu(da) \Big) dz , \end{aligned} $$
 so $f_n''(x) = \int \rho_n(x - a) \, \mu(da)$. Itô's formula for $f_n$ and Fubini's theorem once more give
 $$ f_n(X_t) = f_n(X_0) + \int_0^t f_n'(X_s) \, dX_s + \frac12 \int_{\mathbb{R}} L^{a,n}_t \, \mu(da) . $$
 

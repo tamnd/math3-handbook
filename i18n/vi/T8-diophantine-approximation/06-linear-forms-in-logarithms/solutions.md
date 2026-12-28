@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/solutions.md
-source_hash: "e2668cf7"
+source_hash: "7e625859"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ \Phi(z_1, z_2) = \exp\bigl((1 + \beta_1)z_1\log\alpha_1 + \beta_2z_2\log\alph
 :::
 
 ::: answer chk:dbak-uses
-1. Cả $n$ và $n + 1$ phải có dạng $2^i3^j$. Đến $101$, các số này là $1, 2, 3, 4, 6, 8, 9, 12, 16, 18, 24, 27, 32, 36, 48, 54, 64, 72, 81, 96$. Các cặp số liền nhau là $(1, 2)$, $(2, 3)$, $(3, 4)$ và $(8, 9)$. Vậy $n = 1, 2, 3, 8$.
+1. Cả $n$ và $n + 1$ phải có dạng $2^i3^j$. Đến $101$, các số này là $1, 2, 3, 4, 6, 8, 9, 12, 16$, $18, 24, 27, 32, 36$, $48, 54, 64, 72, 81, 96$. Các cặp số liền nhau là $(1, 2)$, $(2, 3)$, $(3, 4)$ và $(8, 9)$. Vậy $n = 1, 2, 3, 8$.
 2. Một đa thức chỉ có một nghiệm là $a(x - r)^k$, với $r$ hữu tỉ. Với $f = x^2$ và $n = 2^j$, giá trị $f(n) = 4^j$ có ước nguyên tố lớn nhất là $2$, và ước này không tăng.
 3. Ở đây $x = 3$, $p = 2$, $y = 2$ và $q = 3$. Cả hai đều đúng: $p = 2$ chia hết $y = 2$, và $q = 3$ chia hết $x = 3$.
 :::

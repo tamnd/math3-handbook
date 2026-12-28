@@ -1,7 +1,7 @@
 ---
 title: Hàm tử và phép biến đổi
 source: content/F14-monoidal-categories/01-monoidal-categories/05-mnct-functors.md
-source_hash: "6467eb26"
+source_hash: "e6cfb266"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Nếu $F$ và $G$ là mạnh, thì $G \circ F$ là mạnh. Nếu $(F, \psi, \psi
 Họ $\chi$ tự nhiên vì là hợp thành của các phép biến đổi tự nhiên. Với ba nhân tử, ta viết $\alpha'$ cho $\alpha_{F(A), F(B), F(C)}$ và $\alpha''$ cho $\alpha_{GF(A), GF(B), GF(C)}$. Tính tự nhiên của $\gamma$ đối với $\varphi_{A, B}$ và $1_{F(C)}$ cho phép ta chuyển $G(\varphi_{A, B}) \otimes 1$ sang bên trái $\gamma$:
 $$ \begin{aligned} GF(\alpha) \circ \chi_{A \otimes B, C} \circ (\chi_{A, B} \otimes 1) &= G\bigl( F(\alpha) \circ \varphi_{A \otimes B, C} \circ (\varphi_{A, B} \otimes 1) \bigr) \circ \gamma_{F(A) \otimes F(B), F(C)} \circ (\gamma_{F(A), F(B)} \otimes 1) \\ &= G\bigl( \varphi_{A, B \otimes C} \circ (1 \otimes \varphi_{B, C}) \bigr) \circ G(\alpha') \circ \gamma_{F(A) \otimes F(B), F(C)} \circ (\gamma_{F(A), F(B)} \otimes 1) \\ &= G\bigl( \varphi_{A, B \otimes C} \circ (1 \otimes \varphi_{B, C}) \bigr) \circ \gamma_{F(A), F(B) \otimes F(C)} \circ (1 \otimes \gamma_{F(B), F(C)}) \circ \alpha'' \\ &= \chi_{A, B \otimes C} \circ (1 \otimes \chi_{B, C}) \circ \alpha'' . \end{aligned} $$
 Bước thứ hai là @eq:mnct-lax-assoc cho $F$, bước thứ ba là cùng đẳng thức đó cho $G$, và bước cuối là tính tự nhiên của $\gamma$ đối với $1$ và $\varphi_{B, C}$. Với vật đơn vị, tính tự nhiên của $\gamma$ đối với $\varphi_0$ và @eq:mnct-lax-unit cho $F$ và cho $G$ dẫn tới
-$$ GF(\lambda_A) \circ \chi_{I, A} \circ (\chi_0 \otimes 1) = G\bigl( F(\lambda_A) \circ \varphi_{I, A} \circ (\varphi_0 \otimes 1) \bigr) \circ \gamma_{I, F(A)} \circ (\gamma_0 \otimes 1) = G(\lambda_{F(A)}) \circ \gamma_{I, F(A)} \circ (\gamma_0 \otimes 1) = \lambda_{GF(A)} . $$
+$$ \begin{aligned} GF(\lambda_A) \circ \chi_{I, A} \circ (\chi_0 \otimes 1) &= G\bigl( F(\lambda_A) \circ \varphi_{I, A} \circ (\varphi_0 \otimes 1) \bigr) \circ \gamma_{I, F(A)} \circ (\gamma_0 \otimes 1) \\ &= G(\lambda_{F(A)}) \circ \gamma_{I, F(A)} \circ (\gamma_0 \otimes 1) = \lambda_{GF(A)} . \end{aligned} $$
 Đẳng thức cho $\rho$ cũng như vậy với các nhân tử đổi chỗ. Nếu mọi ánh xạ là đẳng cấu, thì $\chi$ và $\chi_0$ cũng vậy. Trường hợp đối lỏng là trường hợp lỏng cho các phạm trù đối.
 :::
 

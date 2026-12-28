@@ -34,7 +34,7 @@ The least such $d$ is the inverse of $e$ modulo $\lambda_C(N)$, and it can be sm
 
 ::: example ex:rsac-crt-form (The running key in CRT form)
 @prop:prt-rsa-crt decrypts with two small powers in place of one large power. For the running key @eq:rsac-running-key,
-$$ d_p = 171703 \bmod 1018 = 679, \qquad d_q = 171703 \bmod 1012 = 675, \qquad q' = 1013^{-1} \bmod 1019 = 849 . $$ {#eq:rsac-crt-key}
+$$ \begin{aligned} d_p &= 171703 \bmod 1018 = 679, \\ d_q &= 171703 \bmod 1012 = 675, \\ q' &= 1013^{-1} \bmod 1019 = 849 . \end{aligned} $$ {#eq:rsac-crt-key}
 The ciphertext $c = 461920$ has $c \bmod p = 313$ and $c \bmod q = 1005$. Then $m_1 = 313^{679} \bmod 1019 = 1005$ and $m_2 = 1005^{675} \bmod 1013 = 1011$. Next $h = 849 \cdot (1005 - 1011) \bmod 1019 = 1$, since $849 \cdot 6 = 5094 = 5 \cdot 1019 - 1$. So $m = 1011 + 1 \cdot 1013 = 2024$. The two powers have exponents of about 10 bits, against 18 bits for $d$, and moduli of half the size.
 :::
 

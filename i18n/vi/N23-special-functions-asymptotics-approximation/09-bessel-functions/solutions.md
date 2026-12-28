@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/solutions.md
-source_hash: "5b59a1f7"
+source_hash: "8f968c68"
 translator: agent
 reviewed_by: ""
 ---
@@ -147,7 +147,7 @@ Vậy $\sum \frac{1}{k^2} = \frac{\pi^2}{6}$ và $\sum \frac{1}{k^4} = \frac{\pi
 
 ::: solution exr:bsfn-ball
 1. Đặt $\rho = |\xi|$. Theo @thm:bsfn-radial-fourier và $\big( s^{d/2} J_{d/2}(s) \big)' = s^{d/2} J_{d/2-1}(s)$, với $s = 2\pi r \rho$, ta có
-$$ \hat f(\xi) = 2\pi \rho^{1 - d/2} \int_0^R J_{d/2-1}(2\pi r \rho) \, r^{d/2} \, dr = 2\pi \rho^{1 - d/2} \, \frac{R^{d/2} \, J_{d/2}(2\pi R \rho)}{2\pi \rho} = \Big( \frac R\rho \Big)^{d/2} J_{d/2}(2\pi R \rho) . $$
+$$ \begin{aligned} \hat f(\xi) &= 2\pi \rho^{1 - d/2} \int_0^R J_{d/2-1}(2\pi r \rho) \, r^{d/2} \, dr \\ &= 2\pi \rho^{1 - d/2} \, \frac{R^{d/2} \, J_{d/2}(2\pi R \rho)}{2\pi \rho} = \Big( \frac R\rho \Big)^{d/2} J_{d/2}(2\pi R \rho) . \end{aligned} $$
 Với $d = 3$ và $s = 2\pi R \rho$, công thức của $J_{3/2}$ cho $\hat f(\xi) = \frac{R}{\pi \rho^2} \big( \frac{\sin s}{s} - \cos s \big)$.
 2. Khi $\rho \to 0$, số hạng đầu tiên của chuỗi cho $\big( \frac R\rho \big)^{d/2} \frac{(\pi R \rho)^{d/2}}{\Gamma(d/2 + 1)} = \frac{\pi^{d/2} R^d}{\Gamma(\frac d2 + 1)}$. Hàm $\hat f$ liên tục, và $\hat f(0)$ là thể tích.
 3. Thể tích cũng là $\int |f|^2 = \int |\hat f|^2$. Trong tọa độ cực và với $t = 2\pi R \rho$, giá trị này là $\sigma_d \int_0^\infty \big( \frac R\rho \big)^d J_{d/2}(2\pi R \rho)^2 \, \rho^{d-1} \, d\rho = \sigma_d \, R^d \int_0^\infty J_{d/2}(t)^2 \, \frac{dt}{t}$. Thể tích của hình cầu là $\int_0^R \sigma_d \, r^{d-1} dr = \frac{\sigma_d R^d}{d}$. Vậy tích phân là $\frac1d$. Với $d = 2$, tích phân là $\frac12$. Trong @ex:bsfn-star, ta có $4 \int_0^\infty J_1^2 \, \frac{dt}{t} = 2$, cùng một kết quả.
@@ -175,7 +175,7 @@ Chuỗi hội tụ với mọi $z$ và chỉ có các lũy thừa chẵn.
 
 ::: solution exr:bsfn-nicholson
 1. Hàm dưới dấu tích phân của @eq:bsfn-macdonald là chẵn, nên $K_\nu(z) = \frac12 \int_{-\infty}^{\infty} e^{-z \cosh s + \nu s} \, ds$. Tích của hai tích phân như thế là một tích phân kép hội tụ tuyệt đối, vì $\operatorname{Re} z = x \cos \alpha > 0$. Ta đặt $s = T + U$ và $t = T - U$, với $ds \, dt = 2 \, dT \, dU$. Theo các công thức cộng của $\cosh$,
-$$ z \cosh(T + U) + \bar z \cosh(T - U) = 2x \, (p \cosh U + i q \sinh U) , \quad p = \cos \alpha \cosh T , \quad q = \sin \alpha \sinh T . $$
+$$ \begin{aligned} & z \cosh(T + U) + \bar z \cosh(T - U) = 2x \, (p \cosh U + i q \sinh U) , \\ & p = \cos \alpha \cosh T , \quad q = \sin \alpha \sinh T . \end{aligned} $$
 Đặt $\rho = \sqrt{p^2 + q^2}$ và $\varphi = \arctan \frac qp \in (-\frac\pi2, \frac\pi2)$. Khi đó biểu thức trong ngoặc là $\rho \cosh(U + i\varphi)$, và $\rho^2 = \cos^2 \alpha \, (1 + \sinh^2 T) + \sin^2 \alpha \sinh^2 T = \sinh^2 T + \cos^2 \alpha$. Trong tích phân theo $U$, ta dời đường lấy tích phân từ $\operatorname{Im} = \varphi$ về đường thẳng thực. Trong dải giữa hai đường ấy, $\operatorname{Re} \cosh(U + i\eta) = \cosh U \cos \eta \ge \cosh U \cos \varphi$, nên hai đầu không đóng góp gì, và theo định lý Cauchy,
 $$ \int_{-\infty}^{\infty} e^{-2x\rho \cosh(U + i\varphi)} \, dU = \int_{-\infty}^{\infty} e^{-2x\rho \cosh U} \, dU = 2 K_0(2x\rho) . $$
 Vậy $K_\nu(z) K_\nu(\bar z) = \frac14 \cdot 2 \int_{-\infty}^{\infty} e^{2\nu T} \, 2 K_0(2x\rho) \, dT = 2 \int_0^\infty K_0(2x\rho) \cosh 2\nu T \, dT$.

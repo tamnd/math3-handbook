@@ -33,7 +33,7 @@ Their inverses are $k \mapsto (1_Z \otimes \operatorname{ev}_X) \circ (k \otimes
 
 ::: proof
 We use @thm:adj-unit-counit. For $L = - \otimes X$ and $R = - \otimes X^*$ let $\eta_A = 1_A \otimes \operatorname{coev}_X \colon A \to A \otimes X \otimes X^*$ and $\varepsilon_Z = 1_Z \otimes \operatorname{ev}_X \colon Z \otimes X^* \otimes X \to Z$. They are natural by the interchange law. The two composites of the triangle identities are
-$$ \varepsilon_{A \otimes X} \circ (\eta_A \otimes 1_X) = 1_A \otimes \bigl( (1_X \otimes \operatorname{ev}_X) (\operatorname{coev}_X \otimes 1_X) \bigr) , \qquad (\varepsilon_Z \otimes 1_{X^*}) \circ \eta_{Z \otimes X^*} = 1_Z \otimes \bigl( (\operatorname{ev}_X \otimes 1_{X^*}) (1_{X^*} \otimes \operatorname{coev}_X) \bigr) . $$
+$$ \begin{aligned} \varepsilon_{A \otimes X} \circ (\eta_A \otimes 1_X) &= 1_A \otimes \bigl( (1_X \otimes \operatorname{ev}_X) (\operatorname{coev}_X \otimes 1_X) \bigr) , \\ (\varepsilon_Z \otimes 1_{X^*}) \circ \eta_{Z \otimes X^*} &= 1_Z \otimes \bigl( (\operatorname{ev}_X \otimes 1_{X^*}) (1_{X^*} \otimes \operatorname{coev}_X) \bigr) . \end{aligned} $$
 By @eq:rgpv-zigzag both are identities. For $L = X^* \otimes -$ and $R = X \otimes -$ let $\eta_B = \operatorname{coev}_X \otimes 1_B$ and $\varepsilon_C = \operatorname{ev}_X \otimes 1_C$. Now $\varepsilon L \circ L \eta$ is the second equation of @eq:rgpv-zigzag tensored with $1_B$, and $R \varepsilon \circ \eta R$ is the first one tensored with $1_C$. The bijections of @thm:adj-unit-counit are the claimed ones.
 :::
 

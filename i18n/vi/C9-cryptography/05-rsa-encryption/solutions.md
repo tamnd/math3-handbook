@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C9-cryptography/05-rsa-encryption/solutions.md
-source_hash: "557cafbc"
+source_hash: "25ce6fed"
 translator: agent
 reviewed_by: ""
 ---
@@ -168,7 +168,7 @@ và lợi thế là $\frac12 - 2^{-\ell}$.
 Bình phương của mỗi số trong bốn số này đồng dư với $873854$ theo môđun $N$. Các cặp $\pm x$ là $416384 + 786989 = N$ và $485873 + 717500 = N$.
 
 3. Viết một căn dưới dạng $x = 1024 u + v$ với $0 \le v < 1024$. Một thông điệp có $x < 2^{20}$ và $u = v$. Các căn cho
-$$ 416384 = 1024 \cdot 406 + 640, \quad 485873 = 1024 \cdot 474 + 497, \quad 717500 = 1024 \cdot 700 + 700, \quad 786989 = 1024 \cdot 768 + 557 . $$
+$$ \begin{aligned} 416384 &= 1024 \cdot 406 + 640, & 485873 &= 1024 \cdot 474 + 497, \\ 717500 &= 1024 \cdot 700 + 700, & 786989 &= 1024 \cdot 768 + 557 . \end{aligned} $$
 Cả bốn căn đều nhỏ hơn $2^{20} = 1048576$, nhưng chỉ có $717500$ có hai nửa bằng nhau. Vậy $m = 717500$ và $m_0 = 700$. Với $x = 717500$: căn $416384$ có cùng phần dư $713$ theo môđun $1091$, nên $\gcd(717500 - 416384, N) = \gcd(301116, N) = 1091$. Căn $786989$ có cùng phần dư $550$ theo môđun $1103$, nên $\gcd(717500 - 786989, N) = 1103$. Căn $485873 = N - 717500$ cho $\gcd(485873 - 717500, N) = \gcd(231627, N) = 1$, một ước tầm thường. Đây là quy tắc sau @thm:rsac-rabin: hai căn không nằm trong cùng một cặp $\pm x$ cho các nhân tử.
 
 4. Các thông điệp là các số $1025 m_0$ với $0 \le m_0 < 1024$, nên có $1024$ thông điệp, tất cả đều nhỏ hơn $N$. Một số phân phối đều theo môđun $N$ có dạng này với xác suất $1024/N \approx 1/1175$, và theo cận hợp, ít nhất một trong ba số như vậy có dạng này với xác suất không vượt quá $3 \cdot 1024/N \approx 0.0026$. Đây là một lập luận kinh nghiệm, vì ba căn sai không phân phối đều và không độc lập: $m$ và các nhân tử xác định chúng. Với một số $N$, có thể có những thông điệp mà các căn sai của chúng cũng có dạng này, và khi đó bên nhận không thể quyết định. Quy tắc này chỉ làm cho trường hợp đó trở nên hiếm. Với một mẫu gồm $t$ bit thay cho 10 bit, cùng lập luận kinh nghiệm đó cho khoảng $3 \cdot 2^{-t}$.

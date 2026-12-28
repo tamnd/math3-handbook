@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T8-diophantine-approximation/11-metric-approximation/solutions.md
-source_hash: "60363098"
+source_hash: "57e0cdec"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Ta có $D_Q \leq KS_Q^2 + S_Q$, trong đó số hạng thứ hai đến từ $q 
 
 ::: solution exr:dmet-parts
 Vì $\frac{\varphi(n)}n \geq \frac{\varphi(n)}q$ với $n \leq q$, ta có $F(q) \geq \frac{\Phi(q)}q$. Thương $\frac{\Phi(q)}{q^2}$ dương và tiến đến $\frac3{\pi^2}$ (T1, @prop:arf-phi-sum), nên nó ít nhất là một $c > 0$ nào đó với mọi $q \geq 1$. Khi đó $F(q) \geq cq$. Vì $\psi(q) - \psi(q + 1) \geq 0$, ta có
-$$ \sum_{q\leq Q}\psi(q)\frac{\varphi(q)}q = \psi(Q)F(Q) + \sum_{q<Q}\bigl(\psi(q) - \psi(q+1)\bigr)F(q) \geq c\Bigl(\psi(Q)Q + \sum_{q<Q}\bigl(\psi(q) - \psi(q+1)\bigr)q\Bigr) = c\sum_{q\leq Q}\psi(q) . $$
+$$ \begin{aligned} \sum_{q\leq Q}\psi(q)\frac{\varphi(q)}q &= \psi(Q)F(Q) + \sum_{q<Q}\bigl(\psi(q) - \psi(q+1)\bigr)F(q) \\ &\geq c\Bigl(\psi(Q)Q + \sum_{q<Q}\bigl(\psi(q) - \psi(q+1)\bigr)q\Bigr) = c\sum_{q\leq Q}\psi(q) . \end{aligned} $$
 Vậy @eq:dmet-average đúng với mọi $Q$. Nếu $\sum\psi(q) = \infty$, thì định lý cho độ đo $1$.
 :::
 

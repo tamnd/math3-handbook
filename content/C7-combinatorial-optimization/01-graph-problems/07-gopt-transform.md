@@ -15,7 +15,7 @@ Start with a triangle $x, y, z$ with the weights $xy = 5$, $yz = 4$ and $xz = 3$
 ::: proposition prop:gopt-matching-transform (Largest weight and perfect matchings) {lean="none: Mathlib has no matchings with weights"}
 1. Let $G$ have $n$ vertices and $m$ edges with weights $w(e)$. Let $G_2$ consist of two copies of $G$ and an edge $vv'$ from each vertex $v$ to its copy $v'$. An edge $e$ of the first copy has the cost $-w(e)$, and all other edges have the cost 0. Then $G_2$ has $2n$ vertices, $2m + n$ edges and a perfect matching, and
 $$
-\min \{ \text{cost of a perfect matching of } G_2 \} = - \max \{ w(M) : M \text{ is a matching of } G \} .
+\begin{aligned} & \min \{ \text{cost of a perfect matching of } G_2 \} \\ & \qquad = - \max \{ w(M) : M \text{ is a matching of } G \} . \end{aligned}
 $$
 The edges of an optimal perfect matching in the first copy form a matching of $G$ of the largest weight.
 2. Let $G$ have $n$ vertices and edges with costs $c(e)$. Put $K = 1 + \sum_{e} \lvert c(e) \rvert$, and give each edge the weight $K - c(e)$. Let $M$ be a matching of the largest weight. If $M$ has $n / 2$ edges, it is a perfect matching of the smallest cost. Otherwise $G$ has no perfect matching.

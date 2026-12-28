@@ -123,7 +123,7 @@ $$ C = D(W_0 \,\Vert\, q) = (1 - \alpha) \big( (1 - r) \log 2(1 - r) + r \log 2r
 
 ::: solution exr:cpty-cost
 1. Let $p'$ be a law whose mean cost is at most the mean cost of $p$. By @lem:cpty-compensation, then by the condition, and then by $s \ge 0$,
-$$ I(p', W) \le \sum_x p'(x) D(W_x \,\Vert\, q) \le K + s \sum_x p'(x) b(x) \le K + s \sum_x p(x) b(x) = \sum_x p(x) D(W_x \,\Vert\, q) = I(p, W) . $$
+$$ \begin{aligned} I(p', W) &\le \sum_x p'(x) D(W_x \,\Vert\, q) \le K + s \sum_x p'(x) b(x) \le K + s \sum_x p(x) b(x) \\ &= \sum_x p(x) D(W_x \,\Vert\, q) = I(p, W) . \end{aligned} $$
 In the step to the last sum the condition holds with equality for each letter with $p(x) > 0$.
 2. Without noise $D(W_x \,\Vert\, q) = \log \frac1{q(x)}$. Let $s$ solve $2^{-s} + 2^{-2s} = 1$. With $u = 2^{-s}$ this is $u + u^2 = 1$, so $u = \frac{\sqrt5 - 1}2$ and $2^s = \frac1u = \frac{1 + \sqrt5}2$. Take the law $q = (u, u^2)$ on the dot and the dash. Then $\log \frac1{q(x)} = s \, b(x)$ for both signs. For each law $p'$ this gives $I(p', W) \le s \sum_x p'(x) b(x)$, so the quotient is at most $s$. The law $p' = q$ reaches it. The largest value is $s = \log \frac{1 + \sqrt5}2 = 0.694$ bits in each second.
 :::

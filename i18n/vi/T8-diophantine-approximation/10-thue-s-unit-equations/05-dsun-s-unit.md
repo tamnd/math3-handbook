@@ -1,7 +1,7 @@
 ---
 title: "Phương trình x + y = 1 trong các phần tử S-khả nghịch"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/05-dsun-s-unit.md
-source_hash: "a3759c8a"
+source_hash: "dc57dc62"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Các nghiệm của $x + y = 1$ trong các phần tử $\{2, 3\}$-khả nghịch
 ## Các đồng nhất thức giữa ba lũy thừa
 
 Với $N \geq 0$ và $m = 2N + 1$, đặt
-$$ A_N(a, b) = \sum_{k=0}^{N}\binom{3N+1}{k}\binom{2N-k}{N}a^{N-k}b^k, \quad B_N(a, b) = (-1)^NA_N(b, a), \quad C_N(a, b) = A_N(a + b, -b) . $$
+$$ \begin{aligned} A_N(a, b) &= \sum_{k=0}^{N}\binom{3N+1}{k}\binom{2N-k}{N}a^{N-k}b^k, \\ B_N(a, b) &= (-1)^NA_N(b, a), \qquad C_N(a, b) = A_N(a + b, -b) . \end{aligned} $$
 
 ::: lemma lem:dsun-syzygy (Các đồng nhất thức Thue) {lean="none: Mathlib has no approximants of Padé"}
 Đặt $c = a + b$.

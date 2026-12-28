@@ -1,7 +1,7 @@
 ---
 title: "Công thức Itô-Tanaka"
 source: content/P6-stochastic-calculus/09-local-time/03-ltim-ito-tanaka.md
-source_hash: "4c0e6c81"
+source_hash: "964f054e"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Ta gọi @eq:ltim-ito-tanaka là **công thức Itô-Tanaka**. Với $f(x) = \lv
 
 ::: proof
 Cả hai vế tuyến tính theo $f$, nên có thể cho $f$ lồi và $\mu \ge 0$. Đặt $f_n(x) = \int f(x - y) \rho_n(y) \, dy$, một hàm thuộc $C^\infty$, vì các đạo hàm của nó tác động lên $\rho_n$. Viết $f(x - y) = f(x_0 - y) + \int_{x_0}^x f'_-(u - y) \, du$ và dùng định lý Fubini, ta được $f_n'(x) = \int f'_-(x - y) \rho_n(y) \, dy$. Khi $n \to \infty$, $f_n(x) \to f(x)$, và $f_n'(x) \to f'_-(x)$, vì $\rho_n$ tập trung trên $(0, 1/n)$ và $f'_-$ liên tục trái. Với $x < x'$, định lý Fubini cho
-$$ f_n'(x') - f_n'(x) = \int \rho_n(y) \, \mu([x - y, x' - y)) \, dy = \int \mu(da) \int_x^{x'} \rho_n(z - a) \, dz = \int_x^{x'} \Big( \int \rho_n(z - a) \, \mu(da) \Big) dz , $$
+$$ \begin{aligned} f_n'(x') - f_n'(x) &= \int \rho_n(y) \, \mu([x - y, x' - y)) \, dy = \int \mu(da) \int_x^{x'} \rho_n(z - a) \, dz \\ &= \int_x^{x'} \Big( \int \rho_n(z - a) \, \mu(da) \Big) dz , \end{aligned} $$
 nên $f_n''(x) = \int \rho_n(x - a) \, \mu(da)$. Từ công thức Itô cho $f_n$ và định lý Fubini, dùng thêm một lần nữa, ta được
 $$ f_n(X_t) = f_n(X_0) + \int_0^t f_n'(X_s) \, dX_s + \frac12 \int_{\mathbb{R}} L^{a,n}_t \, \mu(da) . $$
 

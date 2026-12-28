@@ -93,7 +93,7 @@ $$ \mathrm{Ai}(x) = \frac1\pi \sqrt{\frac x3} \; K_{1/3}(\zeta) . $$ {#eq:bsfn-a
 
 ::: proof
 We use the definition of N4, $\mathrm{Ai} = c_1 y_1 - c_2 y_2$ (@eq:frob-ai-bi). Here $c_1 = \frac{3^{-2/3}}{\Gamma(2/3)}$ and $c_2 = \frac{3^{-1/3}}{\Gamma(1/3)}$, and $y_1 = 1 + \frac{x^3}{6} + \cdots$ and $y_2 = x + \frac{x^4}{12} + \cdots$ are the two series of @eq:frob-airy-series. In each of them the coefficient of $x^{k+3}$ is that of $x^k$ divided by $(k + 2)(k + 3)$. For $k = 3m$ the divisor is $9 (m + 1)(m + \frac23)$, and for $k = 3m + 1$ it is $9 (m + 1)(m + \frac43)$. Now $\frac\zeta2 = \frac13 x^{3/2}$, so $\big( \frac\zeta2 \big)^2 = \frac{x^3}{9}$, and
-$$ \sqrt{x} \; I_{-1/3}(\zeta) = \frac{3^{1/3}}{\Gamma(\frac23)} \sum_{m=0}^{\infty} \frac{x^{3m}}{9^m \, m! \, (\frac23)_m} = 3 c_1 y_1(x) , \qquad \sqrt{x} \; I_{1/3}(\zeta) = \frac{3^{-1/3}}{\Gamma(\frac43)} \sum_{m=0}^{\infty} \frac{x^{3m+1}}{9^m \, m! \, (\frac43)_m} = 3 c_2 y_2(x) . $$
+$$ \begin{aligned} \sqrt{x} \; I_{-1/3}(\zeta) &= \frac{3^{1/3}}{\Gamma(\frac23)} \sum_{m=0}^{\infty} \frac{x^{3m}}{9^m \, m! \, (\frac23)_m} = 3 c_1 y_1(x) , \\ \sqrt{x} \; I_{1/3}(\zeta) &= \frac{3^{-1/3}}{\Gamma(\frac43)} \sum_{m=0}^{\infty} \frac{x^{3m+1}}{9^m \, m! \, (\frac43)_m} = 3 c_2 y_2(x) . \end{aligned} $$
 In the last step $\Gamma(\frac43) = \frac13 \Gamma(\frac13)$. Since $\sin \frac\pi3 = \frac{\sqrt3}{2}$, we have $K_{1/3} = \frac{\pi}{\sqrt3} (I_{-1/3} - I_{1/3})$. So the right side of @eq:bsfn-airy is $\frac{\sqrt x}{3} (I_{-1/3} - I_{1/3})(\zeta) = c_1 y_1 - c_2 y_2$.
 :::
 

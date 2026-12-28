@@ -1,7 +1,7 @@
 ---
 title: "Mỗi mức nhìn thấy mức ở dưới"
 source: content/F13-proof-theory/08-fragments/06-frag-consistency.md
-source_hash: "63596b5a"
+source_hash: "0aeca5b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ Với mỗi $n \ge 1$, có một tập hữu hạn các câu chứng minh cùng 
 
 ::: proof
 Cho $I$ là câu
-$$ \forall a \, \forall x \, \forall s \; \Bigl( \mathrm{Tr}_{\Sigma_n}(a, s[x := 0]) \wedge \forall v \bigl( \mathrm{Tr}_{\Sigma_n}(a, s[x := v]) \rightarrow \mathrm{Tr}_{\Sigma_n}(a, s[x := S(v)]) \bigr) \rightarrow \forall v \, \mathrm{Tr}_{\Sigma_n}(a, s[x := v]) \Bigr) . $$ {#eq:frag-one-axiom}
+$$ \begin{aligned} \forall a \, \forall x \, \forall s \; \Bigl( & \mathrm{Tr}_{\Sigma_n}(a, s[x := 0]) \wedge \forall v \bigl( \mathrm{Tr}_{\Sigma_n}(a, s[x := v]) \rightarrow \mathrm{Tr}_{\Sigma_n}(a, s[x := S(v)]) \bigr) \\ & \rightarrow \forall v \, \mathrm{Tr}_{\Sigma_n}(a, s[x := v]) \Bigr) . \end{aligned} $$ {#eq:frag-one-axiom}
 Sai khác một phép tương đương trong $\mathsf{I}\Sigma_1$, đó là một tiên đề của $\mathsf{I}\Sigma_n$, với các tham số $a$, $x$ và $s$. Ta cần những điều gì để lấy lại tiên đề cho một công thức $A(x, \vec{z})$ thuộc $\Sigma_n$? Ta cần phần 5 của @lem:frag-truth cho $A$. Với mỗi $A$, đó là một định lý khác, nhưng các chứng minh của chúng có một kho chung. Chúng dùng
 
 - các phần 1 đến 3 của bổ đề, là hữu hạn câu;

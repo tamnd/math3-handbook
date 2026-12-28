@@ -1,7 +1,7 @@
 ---
 title: "Lát cắt theo một phép chiếu"
 source: content/N20-geometric-measure-theory/09-federer-fleming/04-fefl-slices-bv.md
-source_hash: "4e0e3359"
+source_hash: "956b8be1"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ $$ T_y = \sum_{x \in E, \, \pi(x) = y} \operatorname{sgn} \langle dx^I, \tau(x) 
 
 ::: proof
 Số $\langle dx^I, \tau(x) \rangle$ là định thức của $\pi$ trên một cơ sở trực chuẩn của $T_xE$, nên giá trị tuyệt đối của nó là Jacobi $J^E \pi(x)$. Theo @thm:rcfb-coarea với $k = m$, ta có
-$$ T( (\psi \circ \pi) \, \varphi \, dx^I ) = \int_E (\psi \circ \pi) \, \varphi \, \operatorname{sgn} \langle dx^I, \tau \rangle \, \theta \, J^E \pi \, d\mathcal{H}^m = \int_{\mathbb{R}^m} \psi(y) \sum_{x \in E, \, \pi(x) = y} \varphi(x) \operatorname{sgn} \langle dx^I, \tau(x) \rangle \, \theta(x) \, dy . $$
+$$ \begin{aligned} T( (\psi \circ \pi) \, \varphi \, dx^I ) &= \int_E (\psi \circ \pi) \, \varphi \, \operatorname{sgn} \langle dx^I, \tau \rangle \, \theta \, J^E \pi \, d\mathcal{H}^m \\ &= \int_{\mathbb{R}^m} \psi(y) \sum_{x \in E, \, \pi(x) = y} \varphi(x) \operatorname{sgn} \langle dx^I, \tau(x) \rangle \, \theta(x) \, dy . \end{aligned} $$
 Khi thay dấu và $\varphi$ bằng $1$, tích phân theo $y$ không quá $\mathbf{M}(T)$. Do đó với hầu hết mọi $y$, tổng của các $\theta(x)$ là hữu hạn, và có hữu hạn $x$. Khẳng định suy ra từ tính duy nhất trong phần 1 của @thm:fefl-slices-bv.
 :::
 

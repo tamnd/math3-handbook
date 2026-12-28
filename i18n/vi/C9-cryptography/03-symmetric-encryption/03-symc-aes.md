@@ -49,7 +49,7 @@ $$ w_i = \begin{cases} w_{i-4} \oplus w_{i-1} & \text{nếu } 4 \nmid i, \\ w_{i
 Lấy byte đầu tiên sau MixColumns trong @fig:symc-aes-round. Byte này bằng $\texttt{02} \cdot \texttt{d4} \oplus \texttt{03} \cdot \texttt{bf} \oplus \texttt{5d} \oplus \texttt{30}$. Thừa số $\texttt{02}$ là $x$. Thừa số này dịch byte sang trái, và nếu một bit rơi ra ngoài thì ta cộng thêm $\texttt{1b}$. Vậy $\texttt{02} \cdot \texttt{d4} = \texttt{a8} \oplus \texttt{1b} = \texttt{b3}$. Tương tự, $\texttt{02} \cdot \texttt{bf} = \texttt{7e} \oplus \texttt{1b} = \texttt{65}$, nên $\texttt{03} \cdot \texttt{bf} = \texttt{65} \oplus \texttt{bf} = \texttt{da}$. Tổng là $\texttt{b3} \oplus \texttt{da} \oplus \texttt{5d} \oplus \texttt{30} = \texttt{04}$, như trong hình.
 :::
 
-Chương trình làm theo thuật toán. Với khóa $\texttt{000102} \ldots \texttt{0f}$ và khối $\texttt{00112233445566778899aabbccddeeff}$, chương trình cho $\texttt{69c4e0d86a7b0430d8cdb78070b4c55a}$, giống như chuẩn năm 2001 trong Phụ lục C.1 của nó. Chương trình cho cùng kết quả với thư viện Go trên 2000 cặp khóa và khối ngẫu nhiên.
+Chương trình làm theo thuật toán. Khối $\texttt{00112233445566778899aabbccddeeff}$ với khóa $\texttt{000102} \ldots \texttt{0f}$ cho $\texttt{69c4e0d86a7b0430d8cdb78070b4c55a}$, giống như chuẩn năm 2001 trong Phụ lục C.1 của nó. Chương trình cho cùng kết quả với thư viện Go trên 2000 cặp khóa và khối ngẫu nhiên.
 
 ```go file=examples/C9/symmetric/aes.go region=encrypt
 // Encrypt sends one block through AES-128.

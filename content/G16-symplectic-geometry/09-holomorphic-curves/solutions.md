@@ -105,7 +105,7 @@ We have $du = (du_1, du_2)$, so $du \circ j = J \circ du$ says $du_k \circ j = J
 
 ::: solution exr:jhol-tensor
 1. By the definition and $J^2 = -1$,
-$$ N_J(JX, Y) = -[X, JY] + J[X, Y] - J[JX, JY] - [JX, Y] = -J\big( [JX, JY] - J[JX, Y] - J[X, JY] - [X, Y] \big) . $$
+$$ \begin{aligned} N_J(JX, Y) &= -[X, JY] + J[X, Y] - J[JX, JY] - [JX, Y] \\ &= -J\big( [JX, JY] - J[JX, Y] - J[X, JY] - [X, Y] \big) . \end{aligned} $$
 This is $-JN_J(X, Y)$. By antisymmetry $N_J(X, JY) = -N_J(JY, X) = JN_J(Y, X) = -JN_J(X, Y)$.
 2. The brackets are $[J\partial_i, J\partial_j] = \sum_{k,l}\big( J^l_i\,\partial_lJ^k_j - J^l_j\,\partial_lJ^k_i \big)\partial_k$, $[J\partial_i, \partial_j] = -\sum_l \partial_jJ^l_i\,\partial_l$ and $[\partial_i, J\partial_j] = \sum_l \partial_iJ^l_j\,\partial_l$. So the coefficient of $\partial_k$ in $N_J(\partial_i, \partial_j)$ is
 $$ \sum_l \big( J^l_i\,\partial_lJ^k_j - J^l_j\,\partial_lJ^k_i + J^k_l\,\partial_jJ^l_i - J^k_l\,\partial_iJ^l_j \big) . $$

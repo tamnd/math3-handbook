@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G16-symplectic-geometry/09-holomorphic-curves/solutions.md
-source_hash: "2753856e"
+source_hash: "2be6cd69"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Ta có $du = (du_1, du_2)$, nên $du \circ j = J \circ du$ nói rằng $du_k \ci
 
 ::: solution exr:jhol-tensor
 1. Theo định nghĩa và $J^2 = -1$,
-$$ N_J(JX, Y) = -[X, JY] + J[X, Y] - J[JX, JY] - [JX, Y] = -J\big( [JX, JY] - J[JX, Y] - J[X, JY] - [X, Y] \big) . $$
+$$ \begin{aligned} N_J(JX, Y) &= -[X, JY] + J[X, Y] - J[JX, JY] - [JX, Y] \\ &= -J\big( [JX, JY] - J[JX, Y] - J[X, JY] - [X, Y] \big) . \end{aligned} $$
 Đây là $-JN_J(X, Y)$. Do tính phản đối xứng, $N_J(X, JY) = -N_J(JY, X) = JN_J(Y, X) = -JN_J(X, Y)$.
 2. Các móc là $[J\partial_i, J\partial_j] = \sum_{k,l}\big( J^l_i\,\partial_lJ^k_j - J^l_j\,\partial_lJ^k_i \big)\partial_k$, $[J\partial_i, \partial_j] = -\sum_l \partial_jJ^l_i\,\partial_l$ và $[\partial_i, J\partial_j] = \sum_l \partial_iJ^l_j\,\partial_l$. Vậy hệ số của $\partial_k$ trong $N_J(\partial_i, \partial_j)$ là
 $$ \sum_l \big( J^l_i\,\partial_lJ^k_j - J^l_j\,\partial_lJ^k_i + J^k_l\,\partial_jJ^l_i - J^k_l\,\partial_iJ^l_j \big) . $$

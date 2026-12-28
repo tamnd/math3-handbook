@@ -1,7 +1,7 @@
 ---
 title: "PRA nói về các chứng minh"
 source: content/F13-proof-theory/01-hilberts-program/04-hilp-arithmetization.md
-source_hash: "58a1530e"
+source_hash: "6a09517d"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Lý thuyết $\mathsf{PRA}$ là một lý thuyết về các số. Tính phi mâ
 F2 cho mỗi công thức $A$ của số học một số $\ulcorner A \urcorner$ và cho mỗi phép suy dẫn một số (@def:inc-godel-number). Ta dùng cùng phép mã hóa đó cho các ngôn ngữ khác. Nếu một ngôn ngữ có vô hạn ký hiệu hàm, như ngôn ngữ của $\mathsf{PRA}$, thì ta cần một mã cho mỗi ký hiệu. Với $\mathsf{PRA}$, ta lấy mã của định nghĩa, như trong @sec:prec-diagonal. Ta gọi số ứng với một đối tượng là *mã* của đối tượng đó.
 
 Cho $T$ là một lý thuyết có các tiên đề được cho bởi một danh sách $\alpha(0), \alpha(1), \alpha(2), \dots$, trong đó $\alpha$ là một hàm đệ quy nguyên thủy và $\alpha(n)$ là mã của một tiên đề. Một *chứng minh* trong $T$ là một phép suy dẫn trong suy diễn tự nhiên (@def:fnd-derivable) cùng với một số $n$, sao cho mỗi giả thiết mở là một trong các tiên đề $\alpha(0), \dots, \alpha(n)$. Các lý thuyết $\mathsf{PRA}$ và $\mathsf{PA}$ có một danh sách như vậy. Một phép kiểm tra đệ quy nguyên thủy quyết định $n$ có phải là mã của một tiên đề hay không. Nếu phải, đặt $\alpha(n) = n$, còn nếu không phải, lấy $\alpha(n)$ là một tiên đề cố định. Hàm
-$$ \mathrm{Prf}_T(p, a) = \begin{cases} 1 & \text{nếu } p \text{ là mã của một chứng minh trong } T \text{ và } a \text{ là mã của công thức cuối cùng của nó,} \\ 0 & \text{trong các trường hợp còn lại} \end{cases} $$ {#eq:hilp-prf}
+$$ \mathrm{Prf}_T(p, a) = \begin{cases} 1 & \text{nếu } p \text{ là mã của một chứng minh trong } T \\ & \text{và } a \text{ là mã của công thức cuối cùng của nó,} \\ 0 & \text{trong các trường hợp còn lại} \end{cases} $$ {#eq:hilp-prf}
 là đệ quy nguyên thủy. Để kiểm tra một cây, ta kiểm tra quy tắc cuối cùng rồi kiểm tra các cây nhỏ hơn ở phía trên nó. Mã của các cây này là những số nhỏ hơn, nên đây là một phép đệ quy theo toàn bộ giá trị trước (@prop:prec-course-of-values). Mọi phép tìm kiếm trong sự kiểm tra này đều bị chặn (@thm:prec-closure). F2 viết $\mathrm{Prf}_T$ cho một công thức. Ở đây nó là một ký hiệu hàm của $\mathsf{PRA}$, ứng với định nghĩa mà ta được khi viết ra phép kiểm tra này. Ta cũng viết $\mathrm{Prf}_T(p, a)$ cho công thức $\mathrm{Prf}_T(p, a) = \bar{1}$.
 
 Bên trong $\mathsf{PRA}$ bây giờ có hai loại số hạng số. Ký hiệu $\bar{n}$ là số hạng số của một số cố định $n$. Với một biến $x$, hàm $\operatorname{num}(x)$, với $\operatorname{num}(0) = \ulcorner 0 \urcorner$, cho mã của số hạng số có $x$ ký hiệu $S$. Nếu $A(x)$ là một công thức thì $\ulcorner A(\dot{x}) \urcorner$ là hàm của $x$ cho mã của $A(\bar{n})$ khi $x = n$. Hàm này đệ quy nguyên thủy, vì nó thay biến bằng $\operatorname{num}(x)$ trong một xâu cố định. Dấu chấm nói rằng giá trị của $x$ được đặt vào, chứ không phải chữ $x$. @fig:hilp-levels cho thấy một phép suy dẫn, mã của nó, và một mệnh đề của $\mathsf{PRA}$ về mã đó.

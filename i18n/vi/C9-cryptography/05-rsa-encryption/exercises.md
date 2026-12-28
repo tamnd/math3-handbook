@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C9-cryptography/05-rsa-encryption/exercises.md
-source_hash: "3c5f26ec"
+source_hash: "6f456edc"
 translator: agent
 reviewed_by: ""
 ---
@@ -129,7 +129,7 @@ Chạy các bước cuối của @alg:rsac-quadratic-sieve trên $N = 1607329$ v
 
 1. Tìm cơ sở nhân tử.
 2. Năm trong số các hệ thức với $x = 1268, \ldots, 1327$ là
-$$ Q(1268) = 495, \quad Q(1273) = 13200, \quad Q(1279) = 28512, \quad Q(1313) = 116640, \quad Q(1327) = 153600 . $$
+$$ \begin{aligned} Q(1268) &= 495, & Q(1273) &= 13200, & Q(1279) &= 28512, \\ Q(1313) &= 116640, & Q(1327) &= 153600 . \end{aligned} $$
 Phân tích các giá trị này trên cơ sở nhân tử và viết các vectơ theo môđun 2 của chúng.
 
 3. Tìm mọi tập khác rỗng $S$ gồm các hệ thức trong năm hệ thức này có tổng các vectơ bằng không, bằng phép khử Gauss trên $\mathbb{F}_2$.

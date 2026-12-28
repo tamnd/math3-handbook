@@ -1,14 +1,14 @@
 ---
 title: "Bài tập"
 source: content/C9-cryptography/03-symmetric-encryption/exercises.md
-source_hash: "c5856b06"
+source_hash: "67db3ddb"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: exercise exr:symc-two-texts {level=1}
 Alice mã hóa hai văn bản, mỗi văn bản gồm 12 ký tự là chữ cái in hoa hoặc dấu cách, viết bằng ASCII, với cùng một dãy đệm. Các bản mã là
-$$ c = \texttt{a2 db ad fd 45 16 d0 01 c4 db ee 60}, \qquad c' = \texttt{a6 df aa ed 45 04 d7 16 c4 c2 e0 7d} . $$
+$$ \begin{aligned} c &= \texttt{a2 db ad fd 45 16 d0 01 c4 db ee 60}, \\ c' &= \texttt{a6 df aa ed 45 04 d7 16 c4 c2 e0 7d} . \end{aligned} $$
 
 1. Hãy tính $c \oplus c'$. Hai văn bản trùng nhau ở những vị trí nào?
 2. Kẻ tấn công đoán rằng một văn bản có từ THE ở các vị trí 6 đến 8. Trong ASCII, các chữ cái từ A đến Z là $\texttt{41}$ đến $\texttt{5a}$, và dấu cách là $\texttt{20}$. Văn bản kia có gì ở các vị trí đó?

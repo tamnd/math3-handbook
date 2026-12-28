@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P5-information-theory/11-rate-distortion/solutions.md
-source_hash: "f598bda6"
+source_hash: "0b719df3"
 translator: agent
 reviewed_by: ""
 ---
@@ -190,7 +190,7 @@ Bài tập này được soạn cho chương này, không lấy từ một cuố
 1. Các câu trả lời 3 và 4 có trung bình $\frac{2 + 1 + 0 + 1 + 2 + 3}6 = 1.5$. Các câu trả lời 2 và 5 có trung bình $\frac{11}6$, còn 1 và 6 có trung bình $\frac{15}6$. Vậy $D_{\max} = 1.5$.
 2. Ta dừng khi hai cận của $A(s)$ khác nhau không quá $10^{-7}$. Các điểm $(D, R)$ là $(1.4142, 0.0213)$, $(1.0000, 0.3333)$ và $(0.4222, 1.1419)$. Với độ dốc $-1$, phân phối hội tụ chậm, và các số $D$ và $R$ kém chính xác hơn $A(s)$. Chúng đúng đến khoảng ba chữ số. Với độ dốc $-\frac12$, chỉ có các câu trả lời 3 và 4 xuất hiện.
 3. Cho $r = (0, \frac13, \frac16, \frac16, \frac13, 0)$ và $2^{-s} = \frac12$. Với $x = 1$, ta được $Z_r = \frac16 + \frac1{24} + \frac1{48} + \frac1{48} = \frac14$, với $x = 2$, ta được $\frac13 + \frac1{12} + \frac1{24} + \frac1{24} = \frac12$, và với $x = 3$, ta được $\frac16 + \frac16 + \frac1{12} + \frac1{12} = \frac12$. Ba giá trị còn lại suy ra từ tính đối xứng. Các thừa số là
-$$ c_r(1) = \frac16 \Big( 4 + 1 + \frac12 + \frac14 + \frac18 + \frac18 \Big) = 1 , \quad c_r(2) = \frac16 \Big( 2 + 2 + 1 + \frac12 + \frac14 + \frac14 \Big) = 1 , \quad c_r(3) = \frac16 \Big( 1 + 1 + 2 + 1 + \frac12 + \frac12 \Big) = 1 . $$
+$$ \begin{aligned} c_r(1) &= \frac16 \Big( 4 + 1 + \frac12 + \frac14 + \frac18 + \frac18 \Big) = 1 , \\ c_r(2) &= \frac16 \Big( 2 + 2 + 1 + \frac12 + \frac14 + \frac14 \Big) = 1 , \\ c_r(3) &= \frac16 \Big( 1 + 1 + 2 + 1 + \frac12 + \frac12 \Big) = 1 . \end{aligned} $$
 Do tính đối xứng, mọi thừa số đều bằng 1, nên $r$ là tốt nhất (@thm:ratd-kkt). Khi đó $A(1) = \frac{2 \cdot 2 + 4 \cdot 1}6 = \frac43$. Kênh $W^r$ có các độ méo trung bình $\frac{19}{12}$, $\frac7{12}$, $\frac56$ với $x = 1, 2, 3$. Trung bình của ba số này bằng 1. Vậy $R(1) = \frac43 - 1 = \frac13$.
 :::
 

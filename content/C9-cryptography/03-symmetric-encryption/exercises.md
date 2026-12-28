@@ -4,7 +4,7 @@ title: Exercises
 
 ::: exercise exr:symc-two-texts {level=1}
 Alice encrypts two texts of 12 capital letters and spaces in ASCII with the same pad. The ciphertexts are
-$$ c = \texttt{a2 db ad fd 45 16 d0 01 c4 db ee 60}, \qquad c' = \texttt{a6 df aa ed 45 04 d7 16 c4 c2 e0 7d} . $$
+$$ \begin{aligned} c &= \texttt{a2 db ad fd 45 16 d0 01 c4 db ee 60}, \\ c' &= \texttt{a6 df aa ed 45 04 d7 16 c4 c2 e0 7d} . \end{aligned} $$
 
 1. Compute $c \oplus c'$. At which places do the two texts agree?
 2. The adversary guesses that one text has the word THE at places 6 to 8. In ASCII, A to Z are $\texttt{41}$ to $\texttt{5a}$, and a space is $\texttt{20}$. What does the other text have there?

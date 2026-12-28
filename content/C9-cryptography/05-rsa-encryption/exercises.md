@@ -125,7 +125,7 @@ Run the last steps of @alg:rsac-quadratic-sieve on $N = 1607329$ with $B = 13$, 
 
 1. Find the factor base.
 2. Five of the relations for $x = 1268, \ldots, 1327$ are
-$$ Q(1268) = 495, \quad Q(1273) = 13200, \quad Q(1279) = 28512, \quad Q(1313) = 116640, \quad Q(1327) = 153600 . $$
+$$ \begin{aligned} Q(1268) &= 495, & Q(1273) &= 13200, & Q(1279) &= 28512, \\ Q(1313) &= 116640, & Q(1327) &= 153600 . \end{aligned} $$
 Factor these values over the factor base and write their vectors modulo 2.
 3. Find all nonempty sets $S$ of these five relations whose vectors add to zero, by Gaussian elimination over $\mathbb{F}_2$.
 4. For each set, compute $X$ and $Y$ as in step 8 and $\gcd(X - Y, N)$. Which sets give a factor of $N$?

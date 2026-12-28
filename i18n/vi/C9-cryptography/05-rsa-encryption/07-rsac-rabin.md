@@ -74,7 +74,7 @@ Lấy $N = 1032247 = 1019 \cdot 1013$. Vì $1019 \equiv 3$ và $1013 \equiv 5 \p
 
 Cái giá của chứng minh là kích thước: mỗi bit tốn cả một phần tử theo môđun $N$, tức là hàng nghìn bit cho một bit. Hệ mật cũng có một cấu trúc đại số có ích: tích của hai bản mã là bản mã của tổng hai bit theo môđun 2 (@exr:rsac-gm-xor). Cùng một khuôn mẫu, một hệ mã hóa có độ an toàn dựa trên một bài toán quyết định, sẽ trở lại trong Chương 6 với một hệ mã hóa có kích thước dùng được trong thực tế.
 
-::: pitfall pit:rsac-rabin-cca (Một chứng minh trước một kiểu tấn công không phải là chứng minh trước mọi kiểu tấn công)
+::: pitfall pit:rsac-rabin-cca (Một chứng minh trước một kiểu tấn công không đủ cho mọi kiểu)
 @thm:rsac-rabin chỉ ra rằng việc khôi phục $m$ từ $c = m^2$ khó ít nhất bằng việc phân tích ra thừa số. Định lý không nói gì về một kẻ tấn công có máy tiên tri giải mã, và trong trò chơi đó, chính phép quy dẫn là cuộc tấn công. Một hệ mã hóa dựa trên bình phương cần một phần đệm có chứng minh cả trước tấn công chọn bản mã.
 :::
 

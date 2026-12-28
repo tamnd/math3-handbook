@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A6-modules/02-exact-sequences/exercises.md
-source_hash: "a89219dc"
+source_hash: "87e05063"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Xét biểu đồ của @thm:exsq-five.
 
 ::: exercise exr:exsq-compute-homology {level=2 compute=true}
 Có thể dựng mặt xuyến từ một đỉnh, ba cạnh và hai tam giác, và dựng mặt phẳng xạ ảnh từ hai đỉnh, ba cạnh và hai mặt. Các ma trận biên của chúng là
-$$ \text{mặt xuyến: } d_1 = \begin{pmatrix} 0 & 0 & 0 \end{pmatrix}, \; d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ -1 & -1 \end{pmatrix}; \qquad \text{mặt phẳng: } d_1 = \begin{pmatrix} -1 & 1 & 0 \\ 1 & -1 & 0 \end{pmatrix}, \; d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ -1 & 1 \end{pmatrix}. $$
+$$ \begin{aligned} \text{mặt xuyến: } d_1 &= \begin{pmatrix} 0 & 0 & 0 \end{pmatrix}, \; d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ -1 & -1 \end{pmatrix}; \\ \text{mặt phẳng: } d_1 &= \begin{pmatrix} -1 & 1 & 0 \\ 1 & -1 & 0 \end{pmatrix}, \; d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ -1 & 1 \end{pmatrix}. \end{aligned} $$
 Kiểm tra rằng $d_1 d_2 = 0$, và tìm $H_0$, $H_1$ và $H_2$ của mỗi phức theo @prop:exsq-homology-smith. Sau đó hãy viết một chương trình, hoặc dùng `examples/A6/exact`, để tính đồng điều của một phức bất kỳ thuộc loại này, và kiểm tra lại các đáp số của bạn.
 :::
 

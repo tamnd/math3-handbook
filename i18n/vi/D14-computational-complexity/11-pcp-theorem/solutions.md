@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D14-computational-complexity/11-pcp-theorem/solutions.md
-source_hash: "d79e2a1b"
+source_hash: "9ca5efa8"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ Với $r(n) = n^c + c$, thời gian này nhiều nhất là $2^{p'(n)}$ với m�
 
 ::: solution exr:pcpg-constants
 (a) Với $p = \frac12$ và $s = 1024$
-$$ \log_{10} \kappa = - \frac{\ln 2048 + 2 (4 + \sqrt{2048})}{\ln 10} = -46.093\ldots , \qquad \log_{10} \beta = 4 \log_{10} \kappa - \log_{10} \Bigl( 4 + \frac{520}{8 - 5 \sqrt 2} \Bigr) = -187.125\ldots . $$
+$$ \begin{aligned} \log_{10} \kappa &= - \frac{\ln 2048 + 2 (4 + \sqrt{2048})}{\ln 10} = -46.093\ldots , \\ \log_{10} \beta &= 4 \log_{10} \kappa - \log_{10} \Bigl( 4 + \frac{520}{8 - 5 \sqrt 2} \Bigr) = -187.125\ldots . \end{aligned} $$
 Vậy $\log_{10} t = 2 (\log_{10} 13\,440\,000 - \log_{10} \beta) = 388.507\ldots$, và $t$ có $389$ chữ số. Phép kiểm thử `TestRoundConstants` trong `examples/D14/pcp` tính lại các số này.
 
 (b) Ta có $h > 130^t$, nên $\log_{10} h > t \log_{10} 130 > 2t > 10^{388}$. Các mạch $D_e$ có $k = 2 \cdot 2^h$ đầu vào, và hệ của bộ kiểm tra có $s \geq k$ biến. Vậy $K \geq K_h = 10 R > 2^{2 s^2} \geq 2^{8 \cdot 2^{2h}} > 2^{2^h}$.

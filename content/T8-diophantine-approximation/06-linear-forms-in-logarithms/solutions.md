@@ -48,7 +48,7 @@ $$ \Phi(z_1, z_2) = \exp\bigl((1 + \beta_1)z_1\log\alpha_1 + \beta_2z_2\log\alph
 :::
 
 ::: answer chk:dbak-uses
-1. Both $n$ and $n + 1$ must be of the form $2^i3^j$. Up to $101$ these numbers are $1, 2, 3, 4, 6, 8, 9, 12, 16, 18, 24, 27, 32, 36, 48, 54, 64, 72, 81, 96$. The neighbors are $(1, 2)$, $(2, 3)$, $(3, 4)$ and $(8, 9)$. So $n = 1, 2, 3, 8$.
+1. Both $n$ and $n + 1$ must be of the form $2^i3^j$. Up to $101$ these numbers are $1, 2, 3, 4, 6, 8, 9, 12, 16$, $18, 24, 27, 32, 36$, $48, 54, 64, 72, 81, 96$. The neighbors are $(1, 2)$, $(2, 3)$, $(3, 4)$ and $(8, 9)$. So $n = 1, 2, 3, 8$.
 2. A polynomial with one root is $a(x - r)^k$, with $r$ rational. For $f = x^2$ and $n = 2^j$ the value $f(n) = 4^j$ has the largest prime factor $2$, which does not grow.
 3. Here $x = 3$, $p = 2$, $y = 2$ and $q = 3$. Both hold: $p = 2$ divides $y = 2$, and $q = 3$ divides $x = 3$.
 :::

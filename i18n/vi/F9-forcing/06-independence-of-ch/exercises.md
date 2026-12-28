@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/F9-forcing/06-independence-of-ch/exercises.md
-source_hash: "c688ff92"
+source_hash: "0dc46deb"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Trong các bài tập này, $M$ là một mô hình bắc cầu đếm được của ZFC.
 
 ::: exercise exr:cnch-chain {level=1}
-Tìm một hệ Δ gồm ba thành viên trong số các tập $\{1, 2\}, \{2, 3\}, \{3, 4\}, \{4, 5\}, \{5, 6\}, \{6, 7\}, \{7, 8\}$. Lõi của nó có thể khác rỗng không? Một hệ Δ trong họ này có thể có bao nhiêu thành viên?
+Tìm một hệ Δ gồm ba thành viên trong số các tập $\{1, 2\}$, $\{2, 3\}$, $\{3, 4\}$, $\{4, 5\}$, $\{5, 6\}$, $\{6, 7\}$, $\{7, 8\}$. Lõi của nó có thể khác rỗng không? Một hệ Δ trong họ này có thể có bao nhiêu thành viên?
 :::
 
 ::: exercise exr:cnch-countable-family {level=1}

@@ -97,7 +97,7 @@ We have $D_Q \leq KS_Q^2 + S_Q$, where the second term comes from $q = r$. So $\
 
 ::: solution exr:dmet-parts
 Since $\frac{\varphi(n)}n \geq \frac{\varphi(n)}q$ for $n \leq q$, we have $F(q) \geq \frac{\Phi(q)}q$. The quotient $\frac{\Phi(q)}{q^2}$ is positive and tends to $\frac3{\pi^2}$ (T1, @prop:arf-phi-sum), so it is at least some $c > 0$ for all $q \geq 1$. Then $F(q) \geq cq$. As $\psi(q) - \psi(q + 1) \geq 0$,
-$$ \sum_{q\leq Q}\psi(q)\frac{\varphi(q)}q = \psi(Q)F(Q) + \sum_{q<Q}\bigl(\psi(q) - \psi(q+1)\bigr)F(q) \geq c\Bigl(\psi(Q)Q + \sum_{q<Q}\bigl(\psi(q) - \psi(q+1)\bigr)q\Bigr) = c\sum_{q\leq Q}\psi(q) . $$
+$$ \begin{aligned} \sum_{q\leq Q}\psi(q)\frac{\varphi(q)}q &= \psi(Q)F(Q) + \sum_{q<Q}\bigl(\psi(q) - \psi(q+1)\bigr)F(q) \\ &\geq c\Bigl(\psi(Q)Q + \sum_{q<Q}\bigl(\psi(q) - \psi(q+1)\bigr)q\Bigr) = c\sum_{q\leq Q}\psi(q) . \end{aligned} $$
 So @eq:dmet-average holds for all $Q$. If $\sum\psi(q) = \infty$, the theorem gives the measure $1$.
 :::
 

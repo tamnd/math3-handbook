@@ -1,7 +1,7 @@
 ---
 title: "Các quy tắc cho hàm số ngược"
 source: content/S19-trigonometry/11-inverse-trig/03-atr-rules.md
-source_hash: "f25ff042"
+source_hash: "47aff970"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $$ \cos(\arcsin x) = \sqrt{1 - x^2} , \qquad \tan(\arcsin x) = \frac{x}{\sqrt{1 
 Tam giác chỉ cho thấy trường hợp $0 < x < 1$. Quy tắc thứ nhất đúng với mọi $x$ trong $[-1, 1]$. Chứng minh: $\cos^2\theta = 1 - \sin^2\theta = 1 - x^2$ theo quy tắc $\sin^2\theta + \cos^2\theta = 1$ của Chương 8. Vì $\theta$ nằm trong $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ nên $\cos\theta \ge 0$, và do đó ta lấy căn dương. Quy tắc thứ hai đúng với $-1 < x < 1$.
 
 ::: proposition prop:atr-compositions (Các hàm hợp)
-$$ \sin(\arccos x) = \sqrt{1 - x^2} \quad (-1 \le x \le 1), \qquad \cos(\arctan x) = \frac{1}{\sqrt{1 + x^2}} , \qquad \sin(\arctan x) = \frac{x}{\sqrt{1 + x^2}} . $$
+$$ \begin{aligned} \sin(\arccos x) &= \sqrt{1 - x^2} \quad (-1 \le x \le 1), \\ \cos(\arctan x) &= \frac{1}{\sqrt{1 + x^2}} , \\ \sin(\arctan x) &= \frac{x}{\sqrt{1 + x^2}} . \end{aligned} $$
 :::
 
 ::: proof

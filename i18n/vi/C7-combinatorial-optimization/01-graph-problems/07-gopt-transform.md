@@ -1,7 +1,7 @@
 ---
 title: "Một bài toán bên trong một bài toán khác"
 source: content/C7-combinatorial-optimization/01-graph-problems/07-gopt-transform.md
-source_hash: "0c884cc9"
+source_hash: "94aba868"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Hãy bắt đầu với một tam giác $x, y, z$ có các trọng số $xy = 5$
 ::: proposition prop:gopt-matching-transform (Trọng số lớn nhất và cặp ghép hoàn hảo) {lean="none: Mathlib không có cặp ghép có trọng số"}
 1. Cho $G$ có $n$ đỉnh và $m$ cạnh với các trọng số $w(e)$. Cho $G_2$ gồm hai bản sao của $G$ và một cạnh $vv'$ từ mỗi đỉnh $v$ đến bản sao $v'$ của nó. Một cạnh $e$ của bản sao thứ nhất có chi phí $-w(e)$, và mọi cạnh khác có chi phí 0. Khi đó $G_2$ có $2n$ đỉnh, $2m + n$ cạnh và một cặp ghép hoàn hảo, và
 $$
-\min \{ \text{chi phí của một cặp ghép hoàn hảo của } G_2 \} = - \max \{ w(M) : M \text{ là một cặp ghép của } G \} .
+\begin{aligned} & \min \{ \text{chi phí của một cặp ghép hoàn hảo của } G_2 \} \\ & \qquad = - \max \{ w(M) : M \text{ là một cặp ghép của } G \} . \end{aligned}
 $$
 Các cạnh trong bản sao thứ nhất của một cặp ghép hoàn hảo tối ưu tạo thành một cặp ghép của $G$ có trọng số lớn nhất.
 2. Cho $G$ có $n$ đỉnh và các cạnh với chi phí $c(e)$. Đặt $K = 1 + \sum_{e} \lvert c(e) \rvert$, và cho mỗi cạnh trọng số $K - c(e)$. Cho $M$ là một cặp ghép có trọng số lớn nhất. Nếu $M$ có $n / 2$ cạnh, thì nó là một cặp ghép hoàn hảo có chi phí nhỏ nhất. Nếu không, $G$ không có cặp ghép hoàn hảo.
