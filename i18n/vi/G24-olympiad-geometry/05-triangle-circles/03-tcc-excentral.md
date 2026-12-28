@@ -33,10 +33,10 @@ Tam giác tâm bàng tiếp $I_a I_b I_c$. Các đường cao của nó đi qua 
 
 (c) Đường thẳng $I_a B$ là đường phân giác ngoài tại $B$, nên nó vuông góc với $IB$. Theo cùng cách đó, $I_a C \perp IC$. Theo @prop:dan-laws (ii) và (iv), ta có
 $$ \measuredangle(I_a B, I_a C) \equiv \measuredangle(I_a B, IB) + \measuredangle(IB, IC) + \measuredangle(IC, I_a C) \equiv 90^\circ + \measuredangle BIC + 90^\circ \equiv \measuredangle BIC . $$
-Các đường thẳng $I_a B$ và $I_a C$ chính là các đường thẳng $I_a I_c$ và $I_a I_b$. Gọi $\theta_a$ là góc thông thường tại $I_a$ của tam giác tâm bàng tiếp. Theo @prop:dan-signed, $\theta_a \equiv \pm \measuredangle(I_a I_c, I_a I_b)$ và $\measuredangle BIC \equiv \pm \angle BIC$. Theo @ex:ctr-angle-bic, $\angle BIC = 90^\circ + \tfrac12 A$. Do đó $\theta_a \equiv \pm (90^\circ + \tfrac12 A)$, và vì $0^\circ < \theta_a < 180^\circ$ nên chỉ còn $\theta_a = 90^\circ + \tfrac12 A$ hoặc $\theta_a = 90^\circ - \tfrac12 A$. Điều này cũng đúng tại $I_b$ và $I_c$. Ba góc có tổng bằng $180^\circ$. Riêng ba giá trị nhỏ hơn đã có tổng $270^\circ - \tfrac12 (A + B + C) = 180^\circ$. Vậy mỗi góc nhận giá trị nhỏ hơn của nó. Cả ba góc đều nhỏ hơn $90^\circ$, và theo (b) và @def:cyq-orthic, $ABC$ là tam giác trực tâm của $I_a I_b I_c$.
+Các đường thẳng $I_a B$ và $I_a C$ chính là các đường thẳng $I_a I_c$ và $I_a I_b$. Gọi $\theta_a$ là góc thông thường tại $I_a$ của tam giác tâm bàng tiếp. Theo @prop:dan-signed, $\theta_a \equiv \pm \measuredangle(I_a I_c, I_a I_b)$ và $\measuredangle BIC \equiv \pm \angle BIC$. Theo @ex:ctr-angle-bic, $\angle BIC = 90^\circ + \tfrac12 A$. Do đó $\theta_a \equiv \pm (90^\circ + \tfrac12 A)$, và vì $0^\circ < \theta_a < 180^\circ$ nên chỉ còn $\theta_a = 90^\circ + \tfrac12 A$ hoặc $\theta_a = 90^\circ - \tfrac12 A$. Điều này cũng đúng tại $I_b$ và $I_c$. Ba góc có tổng bằng $180^\circ$. Riêng ba giá trị nhỏ hơn đã có tổng $270^\circ - \tfrac12 (A + B + C) = 180^\circ$. Vậy mỗi góc nhận giá trị nhỏ hơn trong hai giá trị có thể của nó. Cả ba góc đều nhỏ hơn $90^\circ$, và theo (b) và @def:cyq-orthic, $ABC$ là tam giác trực tâm của $I_a I_b I_c$.
 :::
 
-Bây giờ @thm:cyq-orthic-incentre (a), áp dụng cho tam giác nhọn $I_a I_b I_c$, nói rằng trực tâm $I$ của tam giác này là tâm đường tròn nội tiếp của tam giác trực tâm $ABC$ của nó. Điều này phù hợp với chỗ ta bắt đầu.
+Bây giờ @thm:cyq-orthic-incentre (a), áp dụng cho tam giác nhọn $I_a I_b I_c$, nói rằng trực tâm $I$ của tam giác này là tâm đường tròn nội tiếp của tam giác trực tâm $ABC$ của nó. Điều này phù hợp với cách chọn $I$ lúc đầu.
 
 ## Đường tròn ngoại tiếp là một đường tròn chín điểm
 
@@ -53,7 +53,7 @@ Gọi $\Gamma$ là đường tròn ngoại tiếp của $ABC$, có tâm $O$ và 
 :::
 
 ::: proof
-(a) Theo @thm:tcc-nine-point, đường tròn chín điểm của $I_a I_b I_c$ đi qua chân $A$, $B$, $C$ của các đường cao của tam giác này. Chỉ có một đường tròn đi qua ba điểm không thẳng hàng, nên đó là $\Gamma$.
+(a) Theo @thm:tcc-nine-point, đường tròn chín điểm của $I_a I_b I_c$ đi qua $A$, $B$, $C$, là chân các đường cao của tam giác này. Chỉ có một đường tròn đi qua ba điểm không thẳng hàng, nên đó là $\Gamma$.
 
 (b) Trung điểm của $II_a$ là trung điểm của một đoạn thẳng nối trực tâm với một đỉnh, nên nó nằm trên $\Gamma$ theo (a). Theo @prop:tcc-exradius (a), các điểm $A$, $I$, $I_a$ nằm theo thứ tự đó trên đường phân giác tại $A$, nên trung điểm này không phải là $A$. Theo @thm:cyq-arc-midpoint, đường thẳng $AI$ chỉ cắt $\Gamma$ tại $A$ và $L$. Vậy $L$ là trung điểm của $II_a$, $\lvert LI \rvert = \lvert LI_a \rvert$, và @thm:cyq-arc-midpoint cho phần còn lại.
 
@@ -69,7 +69,7 @@ Chứng minh rằng $\lvert II_a \rvert = 4R \sin \tfrac{A}{2}$ và $\lvert LB \
 *Từ hình vẽ đến ý tưởng.* Trong @fig:tcc-excentral, đoạn thẳng $II_a$ là đường kính của một đường tròn đi qua $B$ và $C$. Tâm $L$ của đường tròn này nằm trên $\Gamma$. Vì vậy $\lvert II_a \rvert = 2 \lvert LB \rvert$, và $LB$ là một dây cung của $\Gamma$. Định lý sin đổi một dây cung thành một góc.
 
 ::: proof
-Theo @thm:cyq-arc-midpoint, $L$ và $A$ nằm khác phía đối với $BC$, và $L$ nằm trên đường phân giác tại $A$. Tia phân giác gốc $A$ cắt đoạn thẳng $BC$, còn tia đối của nó nằm hoàn toàn về phía của $A$. Vì vậy $L$ nằm trên tia phân giác, và $\angle BAL = \tfrac12 A$. Tam giác $ABL$ có đường tròn ngoại tiếp là $\Gamma$, nên @thm:law-sines-circle cho $\lvert LB \rvert = 2R \sin \angle BAL = 2R \sin \tfrac{A}{2}$. Theo @cor:tcc-incentre-excentre (b), $\lvert II_a \rvert = 2 \lvert LB \rvert = 4R \sin \tfrac{A}{2}$.
+Theo @thm:cyq-arc-midpoint, $L$ và $A$ nằm khác phía đối với $BC$, và $L$ nằm trên đường phân giác tại $A$. Tia phân giác gốc $A$ cắt đoạn thẳng $BC$, còn tia đối của nó nằm hoàn toàn về phía của $A$ đối với $BC$. Vì vậy $L$ nằm trên tia phân giác, và $\angle BAL = \tfrac12 A$. Tam giác $ABL$ có đường tròn ngoại tiếp là $\Gamma$, nên @thm:law-sines-circle cho $\lvert LB \rvert = 2R \sin \angle BAL = 2R \sin \tfrac{A}{2}$. Theo @cor:tcc-incentre-excentre (b), $\lvert II_a \rvert = 2 \lvert LB \rvert = 4R \sin \tfrac{A}{2}$.
 :::
 
 ## Điểm Nagel

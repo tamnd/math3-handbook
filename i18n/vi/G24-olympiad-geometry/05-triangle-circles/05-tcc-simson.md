@@ -1,12 +1,12 @@
 ---
 title: "Tam giác thùy túc và đường thẳng Simson"
 source: content/G24-olympiad-geometry/05-triangle-circles/05-tcc-simson.md
-source_hash: "b9bb6738"
+source_hash: "cb5ca2e2"
 translator: agent
 reviewed_by: ""
 ---
 
-Từ một điểm $P$, hãy kẻ các đường vuông góc đến ba đường thẳng chứa cạnh. Chân của chúng tạo thành một tam giác, và các cạnh của tam giác này cho biết $P$ cách các đỉnh bao xa. Với một họ các điểm, tam giác bị suy biến: ba chân đường vuông góc nằm trên một đường thẳng. Các bài toán Olympic hay dùng đường thẳng này, và chứng minh của nó là một ví dụ mẫu về chuỗi góc định hướng với đủ mọi trường hợp.
+Từ một điểm $P$, hãy kẻ các đường vuông góc đến ba đường thẳng chứa cạnh. Chân của chúng tạo thành một tam giác, và các cạnh của tam giác này cho biết $P$ cách các đỉnh bao xa. Với một họ các điểm, tam giác bị suy biến: ba chân đường vuông góc nằm trên một đường thẳng. Các bài toán Olympic hay dùng đường thẳng này, và chứng minh của định lý về nó là một ví dụ mẫu về chuỗi góc định hướng với đủ mọi trường hợp.
 
 ## Tam giác thùy túc
 
@@ -36,8 +36,8 @@ Tam giác thùy túc $P_a P_b P_c$ của một điểm $P$ nằm bên trong tam 
 
 ## Đường thẳng Simson
 
-::: theorem thm:tcc-simson (Ba chân thẳng hàng với các điểm của đường tròn ngoại tiếp) {lean="none: G24 không viết Lean; chứng minh là một chuỗi góc định hướng"}
-Gọi $\Gamma$ là đường tròn ngoại tiếp của $ABC$. Với mọi điểm $P$, ba chân $P_a$, $P_b$, $P_c$ thẳng hàng khi và chỉ khi $P$ nằm trên $\Gamma$.
+::: theorem thm:tcc-simson (Ba chân đường vuông góc thẳng hàng khi điểm nằm trên đường tròn ngoại tiếp) {lean="none: G24 không viết Lean; chứng minh là một chuỗi góc định hướng"}
+Gọi $\Gamma$ là đường tròn ngoại tiếp của $ABC$. Với mọi điểm $P$, ba chân đường vuông góc $P_a$, $P_b$, $P_c$ thẳng hàng khi và chỉ khi $P$ nằm trên $\Gamma$.
 :::
 
 ::: proof
@@ -45,16 +45,16 @@ Gọi $\Gamma$ là đường tròn ngoại tiếp của $ABC$. Với mọi đi�
 
 *Trường hợp 2: $P$ nằm trên một đường thẳng chứa cạnh nhưng không phải là đỉnh,* chẳng hạn trên $BC$. Một đường thẳng cắt $\Gamma$ tại nhiều nhất hai điểm (@cor:cir-line-twice), nên $P$ không nằm trên $\Gamma$. Ta chỉ ra rằng ba chân không thẳng hàng. Ở đây $P_a = P$. Các chân $P_b$ và $P_c$ khác $P$, vì nếu không thì $P$ nằm trên hai đường thẳng chứa cạnh và là một đỉnh. Nếu $P_b = P_c$ thì điểm này là $A$, và $PA$ vuông góc với cả $CA$ và $AB$, điều này không thể xảy ra. Vậy $P$, $P_b$, $P_c$ là ba điểm khác nhau. Cùng với $A$, chúng nằm trên đường tròn đường kính $PA$ (@cor:cir-semicircle (b)). Theo @cor:cir-line-twice, chúng không thẳng hàng.
 
-*Trường hợp 3: $P$ không nằm trên đường thẳng chứa cạnh nào.* Khi đó không chân nào là $P$. Ba chân khác nhau: nếu $P_a = P_b$ thì điểm này là đỉnh $C$, và $PC$ vuông góc với hai đường thẳng chứa cạnh. Ta khẳng định rằng
+*Trường hợp 3: $P$ không nằm trên đường thẳng chứa cạnh nào.* Khi đó không chân nào là $P$. Ba chân khác nhau: nếu $P_a = P_b$ thì điểm này là đỉnh $C$, và $PC$ vuông góc với hai đường thẳng chứa cạnh, điều này không thể xảy ra. Ta khẳng định rằng
 $$ \measuredangle(P_a P_b, P_a P) \equiv \measuredangle(CA, CP) . \qquad (1) $$
-Nếu $P_a = C$ thì đường thẳng $P_a P_b$ là $CA$, và (1) là hiển nhiên. Nếu $P_b = C$ thì cả hai vế của (1) đều là $90^\circ$, vì $P_a P \perp BC$ và $CP \perp CA$. Nếu không thì $P_a$ và $P_b$ cùng với $C$ và $P$ nằm trên đường tròn đường kính $PC$. Điểm $C$ không nằm trên đường thẳng $P P_b$, vì $P_b \ne C$. Điểm $P_a$ cũng không nằm trên đường thẳng đó, theo @cor:cir-line-twice cho đường tròn này. Khi đó @thm:dan-concyclic cho $\measuredangle P_b P_a P \equiv \measuredangle P_b C P$, tức là (1). Theo cùng cách đó, với $B$ thay cho $C$, ta được
+Nếu $P_a = C$ thì đường thẳng $P_a P_b$ là $CA$, và (1) là hiển nhiên. Nếu $P_b = C$ thì cả hai vế của (1) đều là $90^\circ$, vì $P_a P \perp BC$ và $CP \perp CA$. Trong các trường hợp còn lại, $P_a$ và $P_b$ cùng với $C$ và $P$ nằm trên đường tròn đường kính $PC$. Điểm $C$ không nằm trên đường thẳng $P P_b$, vì $P_b \ne C$. Điểm $P_a$ cũng không nằm trên đường thẳng đó, theo @cor:cir-line-twice cho đường tròn này. Khi đó @thm:dan-concyclic cho $\measuredangle P_b P_a P \equiv \measuredangle P_b C P$, tức là (1). Theo cùng cách đó, với $B$ thay cho $C$, ta được
 $$ \measuredangle(P_a P_c, P_a P) \equiv \measuredangle(BA, BP) . \qquad (2) $$
 Theo @cor:dan-collinear với đường thẳng $P_a P$, ba chân thẳng hàng khi và chỉ khi hai vế trái của (1) và (2) đồng dư với nhau. Điều này xảy ra khi và chỉ khi $\measuredangle ACP \equiv \measuredangle ABP$. Hai điểm $B$ và $C$ không nằm trên đường thẳng $AP$. Vì vậy theo @thm:dan-concyclic, điều này xảy ra khi và chỉ khi $A$, $P$, $B$, $C$ cùng nằm trên một đường tròn, tức là khi $P$ nằm trên $\Gamma$.
 :::
 
-Với một điểm $P$ của $\Gamma$ không phải là đỉnh, ta ở trong Trường hợp 3, và ba chân khác nhau cùng nằm trên một đường thẳng. Đường thẳng này được gọi là **đường thẳng Simson** của $P$. Với $P = A$, các chân là $A$, $A$ và chân đường cao kẻ từ $A$, và đường thẳng tự nhiên đi qua chúng là đường cao kẻ từ $A$.
+Với một điểm $P$ của $\Gamma$ không phải là đỉnh, ta ở trong Trường hợp 3, và ba chân khác nhau cùng nằm trên một đường thẳng. Đường thẳng này được gọi là **đường thẳng Simson** của $P$. Với $P = A$, các chân là $A$, $A$ và chân đường cao kẻ từ $A$, và đường thẳng đi qua chúng là đường cao kẻ từ $A$.
 
-Tên gọi này để vinh danh Robert Simson, nhưng đường thẳng xuất hiện lần đầu trong một bài báo của William Wallace năm 1799 [@oconnor2005wa].
+Tên gọi này nhằm vinh danh Robert Simson, nhưng đường thẳng này xuất hiện lần đầu trong một bài báo của William Wallace năm 1799 [@oconnor2005wa].
 
 ## Đường thẳng Simson chia đôi $PH$
 
@@ -69,7 +69,7 @@ Cho $P$ là một điểm của $\Gamma$ không phải là đỉnh. Khi đó đ�
 ::: proof
 Gọi $Q_a$ và $Q_b$ lần lượt là ảnh đối xứng của $P$ qua $BC$ và $CA$. Hai điểm này khác nhau, vì trung điểm của các đoạn thẳng nối chúng với $P$ là $P_a \ne P_b$. Gọi $H_a$ và $H_b$ lần lượt là ảnh đối xứng của $H$ qua $BC$ và $CA$. Chúng nằm trên $\Gamma$ theo @thm:cyq-reflect-orthocentre (a). Trước hết ta chỉ ra rằng $Q_a$, $Q_b$, $H$ thẳng hàng.
 
-Nếu $P = H_a$ thì $Q_a = H$, và khẳng định là hiển nhiên; nếu $P = H_b$ thì cũng vậy. Nếu không thì phép đối xứng qua $BC$ biến đường thẳng $PH_a$ thành đường thẳng $Q_a H$. Gọi $h$ là đường cao kẻ từ $A$; nó đi qua $H$ và $H_a$. Theo @prop:dan-reflection (b) và @prop:dan-laws, ta có
+Nếu $P = H_a$ thì $Q_a = H$, và khẳng định là hiển nhiên; nếu $P = H_b$ thì cũng vậy. Trong các trường hợp còn lại, phép đối xứng qua $BC$ biến đường thẳng $PH_a$ thành đường thẳng $Q_a H$. Gọi $h$ là đường cao kẻ từ $A$; nó đi qua $H$ và $H_a$. Theo @prop:dan-reflection (b) và @prop:dan-laws, ta có
 $$ \measuredangle(BC, Q_a H) \equiv \measuredangle(PH_a, BC) \equiv \measuredangle(PH_a, h) + 90^\circ . $$
 Ta khẳng định rằng $\measuredangle(PH_a, h) \equiv \measuredangle PCA$. Nếu $H_a = C$ thì điều này là hiển nhiên. Nếu $H_a = A$ thì chân $D$ của $h$ là trung điểm của $AH$, nên $\overrightarrow{AD} = \tfrac12 \overrightarrow{AH} = \overrightarrow{OM_a}$ theo @prop:tcc-ah-om. Do đó $\overrightarrow{AO} = \overrightarrow{DM_a}$, và $AO \parallel BC$, nên $h \perp OA$. Theo @thm:cir-tangent-radius (a), $h$ là tiếp tuyến tại $A$, và khẳng định chính là @prop:dan-tangent. Trong các trường hợp còn lại, $h = AH_a$, và khẳng định chính là @thm:dan-concyclic cho $P$, $A$, $H_a$, $C$ trên $\Gamma$. Làm lại các bước này với phép đối xứng qua $CA$, ta được $\measuredangle(CA, Q_b H) \equiv \measuredangle PCB + 90^\circ$. Bây giờ ta có
 $$ \measuredangle(Q_a H, Q_b H) \equiv \measuredangle(Q_a H, BC) + \measuredangle(BC, CA) + \measuredangle(CA, Q_b H) \equiv - \measuredangle PCA + \measuredangle BCA + \measuredangle PCB \equiv 0 , $$

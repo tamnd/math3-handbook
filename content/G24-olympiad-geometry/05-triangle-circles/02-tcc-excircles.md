@@ -15,7 +15,7 @@ In this section and the rest of the chapter, $D$, $E$, $F$ are the points where 
 By the triangle inequality, $s - a = \tfrac12 (b + c - a) > 0$, and in the same way $s - b > 0$ and $s - c > 0$.
 
 ::: proposition prop:tcc-excentres (The excircle exists) {lean="none: G24 writes no Lean; the proof constructs the circle from its tangent lengths"}
-Let $X_c$ and $X_b$ be the points of the rays $AB$ and $AC$ with $\lvert AX_c \rvert = \lvert AX_b \rvert = s$. Let $J$ be the point of the bisector of the angle $A$ with $\lvert AJ \rvert \cos \tfrac{A}{2} = s$, and put $\rho = \lvert JX_c \rvert$.
+Let $X_c$ and $X_b$ be the points of the rays $AB$ and $AC$ with $\lvert AX_c \rvert = \lvert AX_b \rvert = s$. Let $J$ be the point of the bisector ray of the angle $A$ with $\lvert AJ \rvert \cos \tfrac{A}{2} = s$, and put $\rho = \lvert JX_c \rvert$.
 
 (a) The point $X_c$ lies beyond $B$, with $\lvert BX_c \rvert = s - c$, and $X_b$ lies beyond $C$, with $\lvert CX_b \rvert = s - b$.
 

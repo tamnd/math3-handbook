@@ -48,7 +48,7 @@ $$ \measuredangle(P_a P_c, P_a P) \equiv \measuredangle(BA, BP) . \qquad (2) $$
 By @cor:dan-collinear with the line $P_a P$, the feet are collinear exactly when the left sides of (1) and (2) agree. This holds exactly when $\measuredangle ACP \equiv \measuredangle ABP$. The points $B$ and $C$ are not on the line $AP$. So by @thm:dan-concyclic this holds exactly when $A$, $P$, $B$, $C$ are concyclic, that is, when $P$ is on $\Gamma$.
 :::
 
-For a point $P$ of $\Gamma$ that is not a vertex, Case 3 applies, and the three different feet lie on one line. This line is the **Simson line** of $P$. For $P = A$ the feet are $A$, $A$ and the foot of the altitude from $A$, and the natural line through them is the altitude from $A$.
+For a point $P$ of $\Gamma$ that is not a vertex, Case 3 applies, and the three different feet lie on one line. This line is the **Simson line** of $P$. For $P = A$ the feet are $A$, $A$ and the foot of the altitude from $A$, and the line through them is the altitude from $A$.
 
 The name honours Robert Simson, but the line appears first in a paper of William Wallace in 1799 [@oconnor2005wa].
 

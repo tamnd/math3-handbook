@@ -17,7 +17,7 @@ Cho $a = 14$, $b = 15$, $c = 13$. Tìm $s$, diện tích $K$, $r$, $R$, $r_a$, $
 :::
 
 ::: exercise exr:tcc-antipode {level=1}
-Cho tam giác $ABC$ không vuông tại $B$ và cũng không vuông tại $C$. Gọi $P$ là điểm xuyên tâm đối của $A$ trên $\Gamma$. Tìm các chân $P_b$, $P_c$ và đường thẳng Simson của $P$. Kiểm tra @prop:tcc-simson-midpoint với điểm này.
+Cho tam giác $ABC$ không vuông tại $B$ và cũng không vuông tại $C$. Gọi $P$ là điểm xuyên tâm đối của $A$ trên $\Gamma$. Tìm chân $P_b$, $P_c$ của các đường vuông góc kẻ từ $P$ và đường thẳng Simson của $P$. Kiểm tra @prop:tcc-simson-midpoint với điểm này.
 :::
 
 ::: exercise exr:tcc-right-radii {level=1}

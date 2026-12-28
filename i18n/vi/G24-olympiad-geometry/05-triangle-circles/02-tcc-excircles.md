@@ -1,12 +1,12 @@
 ---
 title: "Đường tròn nội tiếp và các đường tròn bàng tiếp"
 source: content/G24-olympiad-geometry/05-triangle-circles/02-tcc-excircles.md
-source_hash: "2f55ce6e"
+source_hash: "7e06e921"
 translator: agent
 reviewed_by: ""
 ---
 
-Đường tròn nội tiếp tiếp xúc với ba cạnh của tam giác. Còn có ba đường tròn nữa tiếp xúc với cả ba đường thẳng chứa cạnh: mỗi đường tròn đó tiếp xúc với một cạnh và với phần kéo dài của hai cạnh kia (@fig:tcc-four-circles). Các bài toán Olympic hay dùng chúng, vì độ dài các đoạn tiếp tuyến của chúng là những biểu thức ngắn theo $a$, $b$, $c$. Ta dựng mỗi đường tròn bàng tiếp từ độ dài các đoạn tiếp tuyến của nó. Khi đó cách dựng chứng minh rằng đường tròn tồn tại và cho thấy nó tiếp xúc với các đường thẳng tại đâu.
+Đường tròn nội tiếp tiếp xúc với ba cạnh của tam giác. Còn có ba đường tròn nữa tiếp xúc với cả ba đường thẳng chứa cạnh: mỗi đường tròn đó tiếp xúc với một cạnh và với phần kéo dài của hai cạnh kia (@fig:tcc-four-circles). Các bài toán Olympic hay dùng chúng, vì độ dài các đoạn tiếp tuyến của chúng là những biểu thức ngắn theo $a$, $b$, $c$. Ta dựng mỗi đường tròn bàng tiếp từ độ dài các đoạn tiếp tuyến của nó. Khi đó chính cách dựng này chứng minh rằng đường tròn tồn tại và cho thấy nó tiếp xúc với các đường thẳng tại đâu.
 
 ::: figure fig:tcc-four-circles {fig=g24-tcc-four-circles width=0.62}
 Đường tròn nội tiếp có tâm $I$ và ba đường tròn bàng tiếp có tâm $I_a$, $I_b$, $I_c$. Mỗi đường tròn tiếp xúc với cả ba đường thẳng chứa cạnh.
@@ -46,7 +46,7 @@ Do đó $2ay = a^2 + a(b - c)$, và $y = s - c$. Vì $s - c > 0$ và $a - (s - c
 Đường tròn trong @prop:tcc-excentres được gọi là **đường tròn bàng tiếp** góc $A$ của $ABC$. Tâm $I_a = J$ của nó được gọi là **tâm đường tròn bàng tiếp** góc $A$, và bán kính $r_a = \rho$ của nó được gọi là *bán kính đường tròn bàng tiếp* góc $A$. Các đường tròn bàng tiếp góc $B$ và góc $C$, với các tâm $I_b$, $I_c$ và các bán kính $r_b$, $r_c$, có được từ cùng cách dựng đó tại $B$ và tại $C$.
 :::
 
-Vậy $I_a$ nằm trên đường phân giác của góc $A$ và trên các đường phân giác ngoài tại $B$ và $C$. Đường tròn bàng tiếp góc $A$ tiếp xúc với cạnh $BC$ tại một điểm nằm bên trong cạnh, và tiếp xúc với hai đường thẳng $CA$ và $AB$ tại những điểm nằm ngoài các cạnh. Ta gọi $D_a$, $E_a$, $F_a$ lần lượt là tiếp điểm của đường tròn bàng tiếp góc $A$ với $BC$, $CA$, $AB$, và với $b$ và $c$ cũng vậy. Ta còn viết $D' = D_a$, $E' = E_b$ và $F' = F_c$ cho những điểm mà tại đó các đường tròn bàng tiếp tiếp xúc với chính các cạnh.
+Vậy $I_a$ nằm trên đường phân giác của góc $A$ và trên các đường phân giác ngoài tại $B$ và $C$. Đường tròn bàng tiếp góc $A$ tiếp xúc với cạnh $BC$ tại một điểm nằm bên trong cạnh, và tiếp xúc với hai đường thẳng $CA$ và $AB$ tại những điểm nằm ngoài các cạnh. Ta gọi $D_a$, $E_a$, $F_a$ lần lượt là tiếp điểm của đường tròn bàng tiếp góc $A$ với $BC$, $CA$, $AB$; các ký hiệu với chỉ số $b$ và $c$ được hiểu tương tự cho đường tròn bàng tiếp góc $B$ và góc $C$. Ta còn viết $D' = D_a$, $E' = E_b$ và $F' = F_c$ cho những điểm mà tại đó các đường tròn bàng tiếp tiếp xúc với chính các cạnh.
 
 ## Độ dài các đoạn tiếp tuyến và các bán kính
 
@@ -58,7 +58,7 @@ $$ \lvert AE_a \rvert = \lvert AF_a \rvert = s , \qquad \lvert BF_a \rvert = \lv
 :::
 
 ::: proof
-Theo @thm:ctr-incentre, chân các đường vuông góc kẻ từ $I$ đến các đường thẳng chứa cạnh nằm trên các cạnh và cách $I$ một khoảng $r$. Vì vậy theo @thm:cir-tangent-radius (a), chúng là các điểm $D$, $E$, $F$. Chân $D$ không phải là $B$: nếu không thì góc $IBC$ bằng $90^\circ$, nhưng góc này bằng $\tfrac12 \angle B$ nên là góc nhọn. Do đó $\lvert IB \rvert^2 = r^2 + \lvert BD \rvert^2 > r^2$, và $B$ nằm ngoài đường tròn nội tiếp. Theo @thm:cir-equal-tangents (a), $\lvert BF \rvert = \lvert BD \rvert$. Theo cùng cách đó, $\lvert AE \rvert = \lvert AF \rvert$ và $\lvert CD \rvert = \lvert CE \rvert$. Gọi các độ dài này là $x$, $y$, $z$, ứng với $A$, $B$, $C$. Các tiếp điểm nằm trên các cạnh, nên $y + z = a$, $z + x = b$ và $x + y = c$. Cộng lại, ta được $x + y + z = s$, nên $x = s - a$, $y = s - b$, $z = s - c$. Các độ dài cho đường tròn bàng tiếp chính là @prop:tcc-excentres (a) và (b).
+Theo @thm:ctr-incentre, chân các đường vuông góc kẻ từ $I$ đến các đường thẳng chứa cạnh nằm trên các cạnh và cách $I$ một khoảng $r$. Vì vậy theo @thm:cir-tangent-radius (a), chúng là các điểm $D$, $E$, $F$. Chân $D$ không phải là $B$: nếu không thì góc $IBC$ bằng $90^\circ$, nhưng góc này bằng $\tfrac12 \angle B$ nên là góc nhọn. Do đó $\lvert IB \rvert^2 = r^2 + \lvert BD \rvert^2 > r^2$, và $B$ nằm ngoài đường tròn nội tiếp. Theo @thm:cir-equal-tangents (a), $\lvert BF \rvert = \lvert BD \rvert$. Theo cùng cách đó, $\lvert AE \rvert = \lvert AF \rvert$ và $\lvert CD \rvert = \lvert CE \rvert$. Gọi các độ dài này là $x$, $y$, $z$, ứng với $A$, $B$, $C$. Các tiếp điểm nằm trên các cạnh, nên $y + z = a$, $z + x = b$ và $x + y = c$. Cộng lại, ta được $x + y + z = s$, nên $x = s - a$, $y = s - b$, $z = s - c$. Các độ dài ứng với đường tròn bàng tiếp đã có trong @prop:tcc-excentres (a) và (b).
 :::
 
 ::: figure fig:tcc-touch-points {fig=g24-tcc-touch-points width=0.6}
@@ -74,7 +74,7 @@ Theo @thm:ctr-incentre, chân các đường vuông góc kẻ từ $I$ đến c�
 :::
 
 ::: proof
-Hai điểm $I$ và $I_a$ nằm trên tia phân giác của góc $A$, theo @thm:ctr-incentre và @def:tcc-excircle. Chân các đường vuông góc kẻ từ chúng đến $AB$ là $F$ và $F_a$, lần lượt cách $A$ các khoảng $s - a$ và $s$ theo @prop:tcc-tangent-lengths. Hai tam giác vuông $AFI$ và $AF_aI_a$ có góc tại $A$ bằng $\tfrac{A}{2}$. Do đó $\lvert AI \rvert = (s - a)/\cos \tfrac{A}{2}$ và $\lvert AI_a \rvert = s / \cos \tfrac{A}{2}$, trên cùng một tia. Từ đó suy ra (a). Các cạnh góc vuông đối diện với $A$ cho $r = \lvert IF \rvert = (s - a) \tan \tfrac{A}{2}$ và $r_a = s \tan \tfrac{A}{2}$, tức là (b).
+Hai điểm $I$ và $I_a$ nằm trên tia phân giác của góc $A$, theo @thm:ctr-incentre và @def:tcc-excircle. Chân các đường vuông góc kẻ từ chúng đến $AB$ là $F$ và $F_a$, lần lượt cách $A$ các khoảng $s - a$ và $s$ theo @prop:tcc-tangent-lengths. Hai tam giác vuông $AFI$ và $AF_aI_a$ có góc tại $A$ bằng $\tfrac{A}{2}$. Do đó $\lvert AI \rvert = (s - a)/\cos \tfrac{A}{2}$ và $\lvert AI_a \rvert = s / \cos \tfrac{A}{2}$, mà $I$ và $I_a$ nằm trên cùng một tia gốc $A$. Từ đó suy ra (a). Các cạnh góc vuông đối diện với $A$ cho $r = \lvert IF \rvert = (s - a) \tan \tfrac{A}{2}$ và $r_a = s \tan \tfrac{A}{2}$, tức là (b).
 
 Theo @prop:ara-inradius với tâm đường tròn nội tiếp, $K = \tfrac12 r (a + b + c) = rs$. Theo (b), $r_a (s - a) = s (s - a) \tan \tfrac{A}{2} = rs = K$. Lập luận này tại $B$ và tại $C$ cho hai bán kính còn lại.
 :::

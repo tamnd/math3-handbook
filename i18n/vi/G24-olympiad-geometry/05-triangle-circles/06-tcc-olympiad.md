@@ -6,24 +6,24 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các đường tròn của chương này mang theo nhiều góc vuông và nhiều độ dài bằng nhau. Bán kính vuông góc với tiếp tuyến tại tiếp điểm, hai đoạn tiếp tuyến kẻ từ một điểm dài bằng nhau, và tại mỗi đỉnh đường phân giác trong vuông góc với đường phân giác ngoài. Trong mỗi bài toán dưới đây, một sự kiện như thế đưa câu hỏi về một phép tính với các độ dài $s - a$, $s - b$, $s - c$ hoặc với @prop:tcc-pedal-sides.
+Các đường tròn của chương này mang theo nhiều góc vuông và nhiều độ dài bằng nhau. Bán kính vuông góc với tiếp tuyến tại tiếp điểm, hai đoạn tiếp tuyến kẻ từ một điểm dài bằng nhau, và tại mỗi đỉnh đường phân giác trong vuông góc với đường phân giác ngoài. Trong mỗi bài toán dưới đây, một tính chất như thế đưa bài toán về một phép tính với các độ dài $s - a$, $s - b$, $s - c$ hoặc với @prop:tcc-pedal-sides.
 
 ::: example ex:tcc-imo2012 (IMO 2012, Bài 1)
 Bài toán lấy từ kỳ thi Olympic tổ chức tại Mar del Plata [@imo2012]. Cho tam giác $ABC$, và gọi $J$ là tâm đường tròn bàng tiếp góc $A$ của nó. Đường tròn bàng tiếp này tiếp xúc với cạnh $BC$ tại $M$ và với các đường thẳng $AB$ và $AC$ lần lượt tại $K$ và $L$. Các đường thẳng $LM$ và $BJ$ cắt nhau tại $F$, và các đường thẳng $KM$ và $CJ$ cắt nhau tại $G$. Gọi $S$ và $T$ lần lượt là giao điểm của các đường thẳng $AF$ và $AG$ với đường thẳng $BC$. Chứng minh rằng $M$ là trung điểm của $ST$.
 :::
 
-*Từ hình vẽ đến ý tưởng.* Trong @fig:tcc-imo2012, đường thẳng $AF$ trông vuông góc với $BJ$. Nếu đúng như vậy thì phép đối xứng qua đường phân giác ngoài $BJ$ biến $A$ thành $S$, nên $\lvert BS \rvert = \lvert BA \rvert = c$. Vì $\lvert BM \rvert = s - c$, ta được $\lvert SM \rvert = s$, và ở phía kia, theo cùng cách đó, $\lvert TM \rvert = s$. Để chứng minh $AF \perp BJ$, ta chỉ ra rằng $F$ nằm trên đường tròn đường kính $AJ$, đường tròn này đi qua $K$ và $L$.
+*Từ hình vẽ đến ý tưởng.* Trong @fig:tcc-imo2012, đường thẳng $AF$ trông có vẻ vuông góc với $BJ$. Nếu đúng như vậy thì phép đối xứng qua đường phân giác ngoài $BJ$ biến $A$ thành $S$, nên $\lvert BS \rvert = \lvert BA \rvert = c$. Vì $\lvert BM \rvert = s - c$, ta được $\lvert SM \rvert = s$, và ở phía kia, theo cùng cách đó, $\lvert TM \rvert = s$. Để chứng minh $AF \perp BJ$, ta chỉ ra rằng $F$ nằm trên đường tròn đường kính $AJ$, đường tròn này đi qua $K$ và $L$.
 
 ::: figure fig:tcc-imo2012 {fig=g24-tcc-imo2012 width=0.6}
 IMO 2012, Bài 1. Các đường thẳng $AF$ và $AG$ lần lượt vuông góc với $BJ$ và $CJ$. Chúng cắt đường thẳng $BC$ tại $S$ và $T$, và $\lvert SM \rvert = \lvert TM \rvert = s$.
 :::
 
 ::: proof
-*Các sự kiện được dùng.* Theo @prop:tcc-excentres, $J$ nằm trên đường phân giác $AI$ của góc $A$, và $BJ \perp BI$, $CJ \perp CI$. Đường tròn bàng tiếp tiếp xúc với cạnh $BC$ tại $M$, với tia $AB$ tại điểm $K$ ở phía bên kia $B$, và với tia $AC$ tại điểm $L$ ở phía bên kia $C$. Theo @prop:tcc-tangent-lengths, $\lvert BM \rvert = \lvert BK \rvert = s - c$ và $\lvert CM \rvert = \lvert CL \rvert = s - b$. Vì $\lvert CL \rvert = \lvert CM \rvert$ và $\lvert JL \rvert = \lvert JM \rvert$, đường thẳng $CJ$ là đường trung trực của $LM$ (@cor:iso-two-points), nên $LM \perp CJ$. Theo cùng cách đó, $BJ$ là đường trung trực của $KM$.
+*Các kết quả được dùng.* Theo @prop:tcc-excentres, $J$ nằm trên đường phân giác $AI$ của góc $A$, và $BJ \perp BI$, $CJ \perp CI$. Đường tròn bàng tiếp tiếp xúc với cạnh $BC$ tại $M$, với tia $AB$ tại điểm $K$ ở phía bên kia $B$, và với tia $AC$ tại điểm $L$ ở phía bên kia $C$. Theo @prop:tcc-tangent-lengths, $\lvert BM \rvert = \lvert BK \rvert = s - c$ và $\lvert CM \rvert = \lvert CL \rvert = s - b$. Vì $\lvert CL \rvert = \lvert CM \rvert$ và $\lvert JL \rvert = \lvert JM \rvert$, đường thẳng $CJ$ là đường trung trực của $LM$ (@cor:iso-two-points), nên $LM \perp CJ$. Theo cùng cách đó, $BJ$ là đường trung trực của $KM$.
 
 *Các điểm khác nhau.* Đường thẳng $LM$ chỉ cắt đường thẳng $AC$ tại $L$, nên $A$ không nằm trên $LM$, và $F \ne A$. Tâm $J$ không nằm trên dây cung $LM$: nếu không thì $LM$ là một đường kính, và hai tiếp tuyến $AC$ và $BC$ tại hai đầu của nó song song với nhau. Vì vậy $F \ne J$. Nếu $F = L$ thì đường thẳng $BJ$ là đường thẳng $LJ$, nên $BJ \perp AC$. Vì $BJ \perp BI$, đường thẳng $BI$ song song với $AC$. Nhưng đường phân giác $BI$ cắt cạnh $AC$. Vậy $F \ne L$.
 
-*Góc tại $F$.* Đặt $\varepsilon = 1$ nếu $A$, $B$, $C$ chạy cùng chiều kim đồng hồ và $\varepsilon = -1$ nếu ngược lại. Điểm $I$ nằm bên trong tam giác (@thm:ctr-incentre). Vì vậy $I$ nằm cùng phía với $A$ đối với $BC$, và cùng phía với $B$ đối với $CA$. Theo @lem:dan-orientation, các bộ ba $C, I, B$ và $C, A, I$ chạy cùng chiều với $A, B, C$. Theo @prop:dan-signed và @ex:ctr-angle-bic, ta có
+*Góc tại $F$.* Đặt $\varepsilon = 1$ nếu $A$, $B$, $C$ chạy theo chiều kim đồng hồ và $\varepsilon = -1$ nếu ngược lại. Điểm $I$ nằm bên trong tam giác (@thm:ctr-incentre). Vì vậy $I$ nằm cùng phía với $A$ đối với $BC$, và cùng phía với $B$ đối với $CA$. Theo @lem:dan-orientation, các bộ ba $C, I, B$ và $C, A, I$ chạy cùng chiều với $A, B, C$. Theo @prop:dan-signed và @ex:ctr-angle-bic, ta có
 $$ \measuredangle CIB \equiv \varepsilon \left(90^\circ + \tfrac12 A\right) , \qquad \measuredangle CAI \equiv \varepsilon \cdot \tfrac12 A . $$
 Các đường thẳng $CJ$ và $BJ$ là các đường thẳng $CI$ và $BI$ quay đi $90^\circ$, nên $\measuredangle(CJ, BJ) \equiv \measuredangle CIB$ theo @prop:dan-laws. Do đó ta có
 $$ \measuredangle LFJ = \measuredangle(LM, BJ) \equiv \measuredangle(LM, CJ) + \measuredangle(CJ, BJ) \equiv 90^\circ + \varepsilon \left(90^\circ + \tfrac12 A\right) \equiv \varepsilon \cdot \tfrac12 A \equiv \measuredangle LAJ , $$
@@ -33,7 +33,7 @@ vì $90^\circ + 90^\circ \varepsilon$ bằng $0^\circ$ hoặc $180^\circ$, và c
 
 *Bước cuối.* Phép đối xứng qua $BJ$ đổi chỗ $K$ và $M$, nên nó biến tia $BK$ thành tia $BM$. Điểm $A$ nằm trên tia đối của tia $BK$. Vì vậy ảnh $A'$ của $A$ nằm trên tia đối của tia $BM$, tức là tia đi từ $B$ ra xa $C$, và $\lvert BA' \rvert = c$. Đoạn thẳng $AA'$ vuông góc với $BJ$, nên $A'$ nằm trên đường thẳng $AF$. Hai đường thẳng $AF$ và $BC$ khác nhau và chỉ cắt nhau tại $S$, nên $S = A'$. Khi đó $B$ nằm giữa $S$ và $M$, và ta có
 $$ \lvert SM \rvert = \lvert SB \rvert + \lvert BM \rvert = c + (s - c) = s . $$
-Đổi vai trò của $B$ và $C$, các bước này cho $AG \perp CJ$, một điểm $T$ nằm trên tia đối của tia $CB$, và $\lvert TM \rvert = b + (s - b) = s$. Hai điểm $S$ và $T$ nằm khác phía đối với $M$, nên $M$ là trung điểm của $ST$.
+Đổi vai trò của $B$ và $C$ và làm lại các bước này, ta được $AG \perp CJ$, điểm $T$ nằm trên tia đối của tia $CB$, và $\lvert TM \rvert = b + (s - b) = s$. Hai điểm $S$ và $T$ nằm khác phía đối với $M$, nên $M$ là trung điểm của $ST$.
 :::
 
 Chứng minh cho nhiều hơn điều bài toán hỏi: $\lvert ST \rvert = 2s$ là chu vi của tam giác.

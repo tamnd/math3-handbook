@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:tcc-excentral
 1. Theo @thm:tcc-excentral (c), các góc là $70^\circ$, $60^\circ$ và $50^\circ$.
 2. $\lvert II_a \rvert = 4R \sin 30^\circ = 10$ theo @ex:tcc-ii-a, và bán kính đường tròn ngoại tiếp là $2R = 10$ theo @cor:tcc-incentre-excentre (d).
-3. Chiều đảo của định lý Ceva cho phép ba đường thẳng song song với nhau. Bổ đề chỉ ra rằng hai đường thẳng nối hai đỉnh với hai điểm nằm bên trong các cạnh đối diện cắt nhau, nên ba đường thẳng không song song.
+3. Chiều đảo của định lý Ceva cho phép ba đường thẳng song song với nhau. Bổ đề chỉ ra rằng hai đường thẳng nối hai đỉnh với hai điểm nằm bên trong các cạnh đối diện thì cắt nhau, nên ba đường thẳng không song song.
 :::
 
 ::: answer chk:tcc-euler-relation
@@ -61,7 +61,7 @@ Theo @thm:tcc-euler-relation, $\lvert OI \rvert^2 = 4225/64 - 65 = 65/64$. Tính
 :::
 
 ::: solution exr:tcc-right-radii
-Đường tròn nội tiếp tiếp xúc với $CB$ tại $D$ và với $CA$ tại $E$, với $\lvert CD \rvert = \lvert CE \rvert = s - c$ (@prop:tcc-tangent-lengths). Tứ giác $CDIE$ có góc vuông tại $C$, $D$, $E$, nên nó là một hình chữ nhật, và $r = \lvert ID \rvert = \lvert CE \rvert = s - c$. Đường tròn bàng tiếp góc $A$ tiếp xúc với các đường thẳng $CB$ và $CA$ lần lượt tại $D_a$ và $E_a$, với $\lvert CD_a \rvert = \lvert CE_a \rvert = s - b$. Cùng lập luận với hình chữ nhật như trên cho $r_a = s - b$. Đổi vai trò của các chữ cái, ta thấy độ dài các đoạn tiếp tuyến kẻ từ $C$ đến các đường tròn bàng tiếp góc $B$ và góc $C$ lần lượt là $s - a$ và $s$, nên $r_b = s - a$ và $r_c = s$. Với $3, 4, 5$: $s = 6$, $K = 6$, và $r = 1$, $r_a = 2$, $r_b = 3$, $r_c = 6$. Các số này phù hợp với $K/s$, $K/(s - a)$, $K/(s - b)$, $K/(s - c)$.
+Đường tròn nội tiếp tiếp xúc với $CB$ tại $D$ và với $CA$ tại $E$, với $\lvert CD \rvert = \lvert CE \rvert = s - c$ (@prop:tcc-tangent-lengths). Tứ giác $CDIE$ có góc vuông tại $C$, $D$, $E$, nên nó là một hình chữ nhật, và $r = \lvert ID \rvert = \lvert CE \rvert = s - c$. Đường tròn bàng tiếp góc $A$ tiếp xúc với các đường thẳng $CB$ và $CA$ lần lượt tại $D_a$ và $E_a$, với $\lvert CD_a \rvert = \lvert CE_a \rvert = s - b$. Lập luận với hình chữ nhật như trên cho $r_a = s - b$. Đổi vai trò của các chữ cái, ta thấy độ dài các đoạn tiếp tuyến kẻ từ $C$ đến các đường tròn bàng tiếp góc $B$ và góc $C$ lần lượt là $s - a$ và $s$, nên $r_b = s - a$ và $r_c = s$. Với $3, 4, 5$: $s = 6$, $K = 6$, và $r = 1$, $r_a = 2$, $r_b = 3$, $r_c = 6$. Các số này phù hợp với $K/s$, $K/(s - a)$, $K/(s - b)$, $K/(s - c)$.
 :::
 
 ::: solution exr:tcc-exradii-area

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong S16, chứng minh của sự kiện mở đầu dùng định lý đường trung bình và bỏ qua một số tam giác đặc biệt. Trong một tam giác tù, trực tâm nằm ngoài tam giác, và chân của hai đường cao nằm ngoài các cạnh. Một chứng minh bằng vectơ không cần hình vẽ. Ta lấy tâm đường tròn ngoại tiếp $O$ làm gốc tọa độ. Khi đó vectơ vị trí của ba đỉnh có cùng độ dài $R$, và trực tâm có một công thức ngắn gọn.
+Trong S16, chứng minh của kết quả ở phần mở đầu dùng định lý đường trung bình và bỏ qua một số tam giác đặc biệt. Trong một tam giác tù, trực tâm nằm ngoài tam giác, và chân của hai đường cao nằm ngoài các cạnh. Một chứng minh bằng vectơ không cần hình vẽ. Ta lấy tâm đường tròn ngoại tiếp $O$ làm gốc tọa độ. Khi đó vectơ vị trí của ba đỉnh có cùng độ dài $R$, và trực tâm có một công thức ngắn gọn.
 
 Trong mục này, $ABC$ là một tam giác với đường tròn ngoại tiếp $\Gamma$, tâm đường tròn ngoại tiếp $O$, bán kính đường tròn ngoại tiếp $R$ và trực tâm $H$. Trung điểm của $BC$, $CA$, $AB$ lần lượt là $M_a$, $M_b$, $M_c$. Chân các đường cao kẻ từ $A$, $B$, $C$ lần lượt là $D$, $E$, $F$, như trong Chương 2.
 
@@ -70,7 +70,7 @@ Cho $P$ là một điểm của đường tròn ngoại tiếp $\Gamma$. Chứng
 Lấy $O$ làm gốc tọa độ, và gọi $Q$ là trung điểm của $HP$. Theo @prop:midpoint-vector, $\mathbf{q} = \tfrac12 (\mathbf{h} + \mathbf{p})$. Vì $\mathbf{n} = \tfrac12 \mathbf{h}$ theo chứng minh của @thm:tcc-nine-point, ta có $\mathbf{q} - \mathbf{n} = \tfrac12 \mathbf{p}$, và vectơ này có độ dài $\tfrac12 R$. Vậy $Q$ nằm trên đường tròn chín điểm.
 :::
 
-Phép biến hình đưa mỗi điểm $P$ thành trung điểm của $HP$ biến $\Gamma$ thành đường tròn chín điểm. Chương 6 gọi một phép biến hình như vậy là một phép vị tự, có tâm $H$ và tỉ số $\tfrac12$. @sec:tcc-simson dùng phép vị tự này một lần nữa.
+Xét phép biến hình biến mỗi điểm $P$ thành trung điểm của $HP$. Phép biến hình này biến $\Gamma$ thành đường tròn chín điểm. Chương 6 gọi một phép biến hình như vậy là một phép vị tự, có tâm $H$ và tỉ số $\tfrac12$. @sec:tcc-simson dùng phép vị tự này một lần nữa.
 
 ::: check chk:tcc-nine-point
 1. Cho một tam giác có $\lvert OM_a \rvert = 3$. Tìm $\lvert AH \rvert$. Đáp số có phụ thuộc vào góc tại $A$ không?

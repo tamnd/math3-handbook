@@ -9,7 +9,7 @@ reviewed_by: ""
 Đường thẳng Euler chứa $O$ và $H$, nhưng thường không chứa $I$. Vì vậy ta cần một ý tưởng khác để tìm khoảng cách từ $O$ đến $I$. Phương tích của $I$ đối với đường tròn ngoại tiếp $\Gamma$ là $\lvert OI \rvert^2 - R^2$. Dây cung của $\Gamma$ đi qua $I$ dọc theo đường phân giác kẻ từ $A$ có hai đầu là $A$ và $L$ (@fig:tcc-euler-relation). Tam giác vuông $AFI$ cho $\lvert IA \rvert$, và @sec:tcc-excentral cho $\lvert IL \rvert$.
 
 ::: figure fig:tcc-euler-relation {fig=g24-tcc-euler-relation width=0.5}
-Dây cung $AL$ của đường tròn ngoại tiếp đi qua $I$, và đường thẳng này kéo dài đến $I_a$. Đường tròn nét đứt có tâm $L$ đi qua $B$, $C$, $I$ và $I_a$.
+Dây cung $AL$ của đường tròn ngoại tiếp đi qua $I$, và đường thẳng $AL$ đi tiếp đến $I_a$. Đường tròn nét đứt có tâm $L$ đi qua $B$, $C$, $I$ và $I_a$.
 :::
 
 ::: theorem thm:tcc-euler-relation (Hệ thức Euler) {lean="none: G24 không viết Lean; chứng minh dùng phương tích của một điểm"}
