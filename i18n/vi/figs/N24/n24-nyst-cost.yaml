@@ -1,0 +1,5 @@
+# The labels of figs/N24/n24-nyst-cost.py in Vietnamese.
+'double loop': 'vòng lặp kép'
+'fast method': 'phương pháp nhanh'
+alt:
+  n24-nyst-cost: "Các chấm trong một hình có hai thang lôgarit, N từ 1000 đến 64000 và thời gian từ 0.01 đến 100 giây. Ba chấm của vòng lặp kép nằm trên một đường thẳng nét đứt có hệ số góc 2, từ 0.06 đến 14 giây. Bốn chấm của phương pháp nhanh nằm trên một đường thẳng nét đứt có hệ số góc 1, từ 0.025 đến 2.4 giây."

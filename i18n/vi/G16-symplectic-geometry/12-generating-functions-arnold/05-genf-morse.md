@@ -1,7 +1,7 @@
 ---
 title: "Trường hợp không suy biến"
 source: content/G16-symplectic-geometry/12-generating-functions-arnold/05-genf-morse.md
-source_hash: "0883d659"
+source_hash: "04d63004"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ f = f(p) - |v^-|^2 + |v^+|^2 . $$ {#eq:genf-morse-form}
 Ta dùng phương pháp đường của Moser, như với định lý Darboux trong Chương 2. Lấy một bản đồ $z$ với $p = 0$, cho $f(p) = 0$, và đặt $f_0(z) = \frac12\langle Az, z \rangle$ và $f_t = (1 - t)f_0 + tf$. Ta tìm một trường $X_t$ với $X_t(0) = 0$ có dòng $\psi_t$ thỏa mãn $f_t \circ \psi_t = f_0$. Đạo hàm theo $t$ phải bằng $0$, nên ta cần
 $$ f - f_0 + \langle \nabla f_t, X_t \rangle = 0 . $$ {#eq:genf-moser}
 Theo công thức Taylor dọc theo đoạn thẳng từ $0$ đến $z$,
-$$ f(z) - f_0(z) = \langle R(z)z, z \rangle , \quad R(z) = \int_0^1(1 - r)\bigl( D^2f(rz) - A \bigr)\,dr , \qquad \nabla f_t(z) = B_t(z)z , \quad B_t(z) = \int_0^1D^2f_t(rz)\,dr . $$
+$$ \begin{aligned} f(z) - f_0(z) &= \langle R(z)z, z \rangle , & R(z) &= \int_0^1(1 - r)\bigl( D^2f(rz) - A \bigr)\,dr , \\ \nabla f_t(z) &= B_t(z)z , & B_t(z) &= \int_0^1D^2f_t(rz)\,dr . \end{aligned} $$
 Các ma trận $R$ và $B_t$ là đối xứng, và $B_t(0) = A$ khả nghịch. Vậy $B_t(z)$ khả nghịch với mọi $t \in [0, 1]$ nếu $z$ ở gần $0$. Trường $X_t(z) = -B_t(z)^{-1}R(z)z$ là nghiệm của @eq:genf-moser, vì $\langle B_tz, X_t \rangle = \langle z, B_tX_t \rangle$. Nó bằng $0$ tại $0$, nên dòng của nó tồn tại ở gần $0$ cho đến thời điểm $1$. Khi đó $f \circ \psi_1 = f_0$, và một phép đổi biến tuyến tính đưa $f_0$ về dạng @eq:genf-morse-form.
 :::
 

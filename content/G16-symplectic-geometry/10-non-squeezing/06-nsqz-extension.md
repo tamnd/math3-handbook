@@ -29,7 +29,7 @@ The extended function for $m = 3.5$ and $\varepsilon = .2$. (a) The graph of $K$
 :::
 
 *The function $K$.* Put
-$$ K(z) = \begin{cases} m - H(z) & \text{if } q(z) \le 1 , \\ f(q(z)) & \text{if } q(z) \ge 1 . \end{cases} $$ {#eq:nsqz-K}
+$$ K(z) = \begin{cases} m - H(z) & \text{if } q(z) \le 1 , \\ f(q(z)) & \text{if } q(z) \ge 1 . \end{cases} $$ {#eq:nsqz-extended-function}
 Near the set $\{ q = 1 \}$ we have $H = 0$. So on an open neighborhood of $\{ q \ge 1 \}$ both $f(q)$ and $K$ agree, and $K$ is smooth.
 
 ::: lemma lem:nsqz-bounds (Four properties of $K$) {lean="none: depends on the smooth step and the cutoff functions of this volume"}

@@ -17,7 +17,7 @@ $$ f = f(p) - |v^-|^2 + |v^+|^2 . $$ {#eq:genf-morse-form}
 We use the path method of Moser, as for the theorem of Darboux in Chapter 2. Take a chart $z$ with $p = 0$, let $f(p) = 0$, and put $f_0(z) = \frac12\langle Az, z \rangle$ and $f_t = (1 - t)f_0 + tf$. We look for a field $X_t$ with $X_t(0) = 0$ whose flow $\psi_t$ satisfies $f_t \circ \psi_t = f_0$. The derivative in $t$ must be $0$, so we need
 $$ f - f_0 + \langle \nabla f_t, X_t \rangle = 0 . $$ {#eq:genf-moser}
 By Taylor's formula along the segment from $0$ to $z$,
-$$ f(z) - f_0(z) = \langle R(z)z, z \rangle , \quad R(z) = \int_0^1(1 - r)\bigl( D^2f(rz) - A \bigr)\,dr , \qquad \nabla f_t(z) = B_t(z)z , \quad B_t(z) = \int_0^1D^2f_t(rz)\,dr . $$
+$$ \begin{aligned} f(z) - f_0(z) &= \langle R(z)z, z \rangle , & R(z) &= \int_0^1(1 - r)\bigl( D^2f(rz) - A \bigr)\,dr , \\ \nabla f_t(z) &= B_t(z)z , & B_t(z) &= \int_0^1D^2f_t(rz)\,dr . \end{aligned} $$
 The matrices $R$ and $B_t$ are symmetric, and $B_t(0) = A$ is invertible. So $B_t(z)$ is invertible for all $t \in [0, 1]$ if $z$ is near $0$. The field $X_t(z) = -B_t(z)^{-1}R(z)z$ solves @eq:genf-moser, because $\langle B_tz, X_t \rangle = \langle z, B_tX_t \rangle$. It is $0$ at $0$, so its flow exists near $0$ up to the time $1$. Then $f \circ \psi_1 = f_0$, and a linear change of the variables brings $f_0$ to the form @eq:genf-morse-form.
 :::
 
