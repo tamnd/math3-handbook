@@ -102,7 +102,7 @@ By @eq:gfit-bound a solvable group with Fitting subgroup $F$ has at most $|Z(F)|
 If $G$ is solvable and $F(G) \ne G$, we can repeat the step in $G/F(G)$. Put $F_0 = 1$, and let $F_{i+1}/F_i$ be the Fitting subgroup of $G/F_i$. This is the *Fitting series* of $G$. As a solvable group different from $1$ has a Fitting subgroup different from $1$, the series reaches $G$. For $S_4$ it is $1 < V_4 < A_4 < S_4$, as @fig:gfit-series shows. For $\mathrm{GL}_2(3)$ the orders are 1, 8, 24 and 48.
 
 ::: figure fig:gfit-series {fig=a15-gfit-series width=0.75}
-The Fitting series of $S_4$. Each step is the largest nilpotent normal subgroup of the quotient above the subgroup below it.
+The Fitting series of $S_4$. In each quotient the shaded part is the largest nilpotent normal subgroup, and the number is its order.
 :::
 
 ## The Frattini quotient
