@@ -673,6 +673,8 @@ symbols:
       - scope: F8/10-morley-rank
         meaning: 'the size of a basis of a set B in a pregeometry, and the dimension of a tuple b over a set A, as \dim(b/A)'
         concept: pregeometry
+      - scope: G26/01-helly
+        meaning: 'the dimension of a set A of \mathbb{R}^n, the dimension of its affine hull'
   - latex: '[.]_{\mathcal{.}\mathcal{.}}'
     meaning: the matrix of a linear map T in the basis B of its domain and the basis C of its target, as [T]_{\mathcal{C}\mathcal{B}}
     concept: matrix-of-map
@@ -21778,3 +21780,10 @@ symbols:
   - latex: '\int_X'
     meaning: 'the degree of the part of dimension 0 of a cycle class on a proper scheme X over a field'
     volume: G14
+  # G26 Convex Geometry, Chapter 1
+  - latex: '\operatorname{relint} .'
+    meaning: 'the relative interior of a convex set, its interior in its affine hull'
+    volume: G26
+  - latex: '\operatorname{pos} .'
+    meaning: 'the set of the nonnegative combinations of the points of a set'
+    volume: G26
