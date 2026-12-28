@@ -26,6 +26,7 @@ After this chapter you can:
 - find the dualizing sheaf of a complete intersection, of a smooth scheme and of a singular curve;
 - prove the residue theorem for curves in every characteristic, and use it to describe $H^1$ by principal parts.
 
+## Prerequisites
 
 From Chapter 1 you need enough injective sheaves of modules (@thm:shfc-injectives), the extension by zero (@prop:shfc-extension-zero, @eq:shfc-open-closed) and extensions of sheaves (@prop:shfc-ext-one). You also need the cohomology of a sheaf on a closed subset (@eq:shfc-closed) and the vanishing above the dimension (@thm:shfc-vanishing).
 

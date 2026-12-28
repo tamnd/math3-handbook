@@ -144,9 +144,8 @@ Let $C \subset P = \mathbb{P}^3_k$ be a Cohen-Macaulay closed subscheme, all of 
 2. Show that $C'$ is Cohen-Macaulay and that all its components have the dimension $1$. Show that $C$ is linked to $C'$ by $X$.
 3. Show $\deg C + \deg C' = ab$ and $p_a(C) - p_a(C') = \frac{e}{2}(\deg C - \deg C')$.
 4. Show that $H^1(P, \mathcal{I}_C(m))$ and $H^1(P, \mathcal{I}_{C'}(e - m))$ are dual to each other for all $m$.
-5. Let $C = C_4$ and $(a, b) = (2, 3)$. Find $\deg C'$, $p_a(C')$ and $h^1(\mathcal{I}_{C'}(m))$ for all $m$. Which curves of degree $2$ have these numbers?
+5. Let $C = C_4$ and $(a, b) = (2, 3)$. Find $\deg C'$, $p_a(C')$ and $h^1(\mathcal{I}_{C'}(m))$ for all $m$. Name a curve of degree $2$ with these numbers.
 :::
-
 
 ::: exercise exr:sdua-lean {level=2 lean=true}
 Prove in Lean that the Koszul complex $0 \to R \to R^2 \to R$ of two elements $f, g$ is exact at the first two places if $f, g$ is a regular sequence. Then show that $x_0, x_1$ is such a sequence in a polynomial ring. Mathlib says `IsWeaklyRegular` when it does not ask $(f, g) \neq R$.
