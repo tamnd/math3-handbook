@@ -4,13 +4,7 @@ title: Which divisors are ample
 
 ## The criterion
 
-An ample divisor $H$ has $H^2 > 0$ and $H \cdot C > 0$ for each curve $C$ (@cor:rrsf-positive). These numbers decide. The next statement is the **Nakai-Moishezon criterion** for surfaces.
-
-::: theorem thm:rrsf-nakai-moishezon (Nakai and Moishezon) {lean="none: Mathlib has no intersection pairing on a surface"}
-An invertible sheaf $\mathcal{L}$ on a surface $X$ is ample if and only if $\mathcal{L}^2 > 0$ and $\mathcal{L} \cdot \mathcal{O}_X(C) > 0$ for each curve $C$ on $X$. Here $\mathcal{L}^2$ is the number $\mathcal{L} \cdot \mathcal{L}$.
-:::
-
-For the proof we need finite morphisms.
+An ample divisor $H$ has $H^2 > 0$ and $H \cdot C > 0$ for each curve $C$ (@cor:rrsf-positive). These numbers decide. For the proof we need a lemma on finite morphisms.
 
 ::: lemma lem:rrsf-finite-fibres (Finite fibres) {lean="none: Mathlib has no coherence of direct images"}
 Let $X$ be a projective scheme over $k$, $Y$ a separated scheme of finite type over $k$ and $\varphi : X \to Y$ a $k$-morphism. If the fibre over each closed point of $Y$ is a finite set, then $\varphi$ is finite.
@@ -20,7 +14,13 @@ Let $X$ be a projective scheme over $k$, $Y$ a separated scheme of finite type o
 The proof of @lem:rrcv-finite uses that $X$ is projective, that $Y$ is separated of finite type, and that each fibre over a closed point is a finite set of closed points. We repeat its steps. The morphism is proper, so $\varphi_\ast\mathcal{O}_X$ is coherent, and it is enough that $\varphi$ is affine. Let $y$ be a closed point and $S = \varphi^{-1}(y)$. By @thm:sfin-serre some form on the projective space of $X$ has no zero on $S$, so $S$ lies in an affine open set $U \subseteq X$. The set $\varphi(X \setminus U)$ is closed and does not contain $y$. Let $V$ be an affine open neighbourhood of $y$ that does not meet it. Then $\varphi^{-1}(V) = U \times_Y V$ is closed in $U \times_k V$, so it is affine. The sets $V$ cover $Y$.
 :::
 
-::: proof {of=thm:rrsf-nakai-moishezon}
+The next statement is the **Nakai-Moishezon criterion** for surfaces.
+
+::: theorem thm:rrsf-nakai-moishezon (Nakai and Moishezon) {lean="none: Mathlib has no intersection pairing on a surface"}
+An invertible sheaf $\mathcal{L}$ on a surface $X$ is ample if and only if $\mathcal{L}^2 > 0$ and $\mathcal{L} \cdot \mathcal{O}_X(C) > 0$ for each curve $C$ on $X$. Here $\mathcal{L}^2$ is the number $\mathcal{L} \cdot \mathcal{L}$.
+:::
+
+::: proof
 Only one direction is left. Let the numbers be positive.
 
 *A divisor.* Let $H$ be ample, and take $H$ effective and not $0$. It is a sum of curves, so $\mathcal{L} \cdot \mathcal{O}_X(H) > 0$. By @cor:rrsf-effective some power $\mathcal{L}^m$ with $m \geq 1$ is $\mathcal{O}_X(D)$ with an effective divisor $D \neq 0$. By @lem:lbd-ample-rules we may replace $\mathcal{L}$ by $\mathcal{L}^m$, so let $\mathcal{L} = \mathcal{O}_X(D)$.
@@ -46,7 +46,7 @@ So the ample classes are a subset of $\operatorname{Num} X$. By the criterion a 
 
 ::: example ex:rrsf-ample-cones (Quadric and plane with one point blown up)
 
-1. On the quadric a curve of type $(c, d)$ has $c, d \geq 0$ and $(c, d) \neq (0, 0)$, because it does not lie on all fibres of a projection. So $\mathcal{O}(a, b)$ is ample if and only if $a, b > 0$. These conditions are necessary by $b = \mathcal{O}(a, b) \cdot F$ and $a = \mathcal{O}(a, b) \cdot G$. If they hold, then $2ab > 0$ and $ad + bc > 0$.
+1. On the quadric let $C$ be a curve of type $(c, d)$. Some fibre $F$ and some fibre $G$ do not contain $C$, so $d = C \cdot F \geq 0$ and $c = C \cdot G \geq 0$. They are not both $0$, since $\mathcal{O}(1, 1)$ is ample. So $\mathcal{O}(a, b)$ is ample if and only if $a, b > 0$. These conditions are necessary by $b = \mathcal{O}(a, b) \cdot F$ and $a = \mathcal{O}(a, b) \cdot G$. If they hold, then $2ab > 0$ and $ad + bc > 0$.
 2. On $X_1$, the plane with the point $P$ blown up, let $F = L - E$. The strict transforms of the lines through $P$ are the curves in this class, and one goes through each point of $X_1$. We have $F^2 = 0$ and $F \cdot E = 1$. The divisor $D = aL - bE$ is ample if and only if $a > b > 0$. The conditions are necessary, since $D \cdot E = b$ and $D \cdot F = a - b$. Let them hold. Then $D^2 = a^2 - b^2 > 0$. A curve $C \neq E$ in the class $cL - dE$ has $d = C \cdot E \geq 0$, and $c - d = C \cdot F \geq 0$ because some curve of the class $F$ does not contain $C$. So $c > 0$, and $D \cdot C = ac - bd \geq (a - b)c > 0$.
 :::
 

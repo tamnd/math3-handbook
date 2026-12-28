@@ -12,7 +12,9 @@ Two divisors $D$ and $D'$ on a surface are in **numerical equivalence** if $D - 
 
 The pairing is defined on $\operatorname{Num} X$, and there only $0$ is orthogonal to everything. The group has no torsion: if $nD \equiv 0$ with $n \neq 0$, then $n(D \cdot C) = 0$ for each curve $C$, so $D \equiv 0$.
 
-Linear equivalence is finer. On $C \times C'$ with a curve $C'$ of genus at least $1$ let $D = \mathrm{pr}_2^\ast(P - Q)$ for two points $P \neq Q$ of $C'$. We will see in Section 7.8 that $D \equiv 0$. But $D \not\sim 0$, since its restriction to $\{x\} \times C'$ is $P - Q$, and this is the divisor of a function only on a rational curve.
+Fibres are the first example. Let $f : X \to T$ be a surjective morphism to a smooth projective connected curve $T$, and let $\mathfrak{a}$ be a divisor on $T$. For a curve $C$ on $X$ either $f(C)$ is a point, or $C \to T$ is finite (@lem:rrcv-finite). By @prop:rrcv-pullback
+$$ f^\ast\mathfrak{a} \cdot C = \deg(C \to T)\deg\mathfrak{a} , $$ {#eq:rrsf-fibres}
+where the degree of a constant map is $0$. So the class of $f^\ast\mathfrak{a}$ in $\operatorname{Num} X$ depends only on $\deg\mathfrak{a}$, and all fibres of $f$ are numerically equivalent. Linear equivalence is finer. Let $X = T' \times T$ for two such curves, where $T$ is not rational, let $f$ be the second projection, and let $P \neq Q$ be points of $T$. Then $f^\ast P \not\sim f^\ast Q$, since the restrictions to $\{x\} \times T \cong T$ are $P$ and $Q$, and $P - Q$ is no divisor of a function on $T$.
 
 ## The theorem
 
@@ -42,10 +44,10 @@ Let $H$ be ample and $D$ any divisor on a surface $X$.
 
 1. The divisor $D' = (H^2)D - (D \cdot H)H$ is orthogonal to $H$, and $D'^2 = H^2\bigl(H^2D^2 - (D \cdot H)^2\bigr)$. The theorem says that this is at most $0$, and $0$ only for $D' \equiv 0$. Divide by $H^2 > 0$.
 2. Let $V_{\mathbb{Q}}$ be the span over $\mathbb{Q}$. By the theorem the form is negative definite on the orthogonal complement of $H$ in $V_{\mathbb{Q}}$. An orthogonal basis of this complement and $H$ are together an orthogonal basis over $\mathbb{Q}$ with one positive square, and all other squares are negative. It is also a basis over $\mathbb{R}$: a rational form with a nonzero determinant stays nondegenerate.
-3. In part 2 let $V$ be spanned by $H$, $M$ and $D$. The complement of $M$ in $V$ is negative definite, because $V$ has no plane on which the form is positive definite, and no positive vector is orthogonal to a nonzero vector of square $0$.
+3. Let $D \not\equiv 0$ and $D^2 \geq 0$. The classes of $M$ and $D$ span a plane, and $(xM + yD)^2 = x^2M^2 + y^2D^2 \geq 0$ for all $x, y \in \mathbb{R}$. One of these vectors is not $0$ and is orthogonal to $H$. By part 2, for the span $V$ of $H$, $M$ and $D$, its square is negative. This is a contradiction.
 :::
 
-So $\operatorname{Num} X \otimes \mathbb{R}$ looks like the space of special relativity (@fig:rrsf-index). The classes with $D^2 > 0$ form a cone with two halves, and $D \cdot H$ is positive on one half and negative on the other. By @cor:rrsf-effective the first half contains, up to multiples, only classes of effective divisors.
+So $\operatorname{Num} X \otimes \mathbb{R}$ has one positive direction (@fig:rrsf-index). The classes with $D^2 > 0$ form a cone with two halves, and $D \cdot H$ is positive on one half and negative on the other. By @cor:rrsf-effective each divisor with its class in the first half has an effective multiple.
 
 ::: figure fig:rrsf-index {fig=g14-rrsf-index width=0.95}
 The cone $D^2 = 0$ in a space $\operatorname{Num} X \otimes \mathbb{R}$ of dimension $3$. The class $H$ is inside one half. The plane $H^\perp$ meets the cone only in $0$, and all its other classes have negative squares.
