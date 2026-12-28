@@ -29,9 +29,11 @@ In each part we construct a map on $Y$. Whether it is an isomorphism can be chec
 3. On $\pi^{-1}(V)$ the Euler sequence @eq:cpsp-euler-sequence is
 $$ 0 \to \Omega_{\mathbb{P}(\mathcal{E})/Y} \xrightarrow{\ \theta\ } \pi^\ast\mathcal{E} \otimes \mathcal{O}(-1) \xrightarrow{\ \delta\ } \mathcal{O} \to 0 . $$ {#eq:cpsp-relative-euler}
 Here $\delta$ is the universal quotient, twisted by $-1$. By the chain rule $\sum_j \frac{\partial g}{\partial x_j}dx_j = \sum_j \frac{\partial g}{\partial x_j'}dx_j'$ for two bases $x_j$ and $x_j'$ of $S_1$, so $\theta$ does not depend on the basis either. Hence the sequences glue. By @lem:smo-det we get $\omega_{\mathbb{P}(\mathcal{E})/Y} \cong \det(\pi^\ast\mathcal{E} \otimes \mathcal{O}(-1)) = \pi^\ast(\det\mathcal{E}) \otimes \mathcal{O}(-r)$. By @prop:cpsp-trace the trace map $H^n(\mathbb{P}^n_A, \omega) \to A$ is the same for all bases of $\mathcal{E}$ on $V$. By part 5 of @thm:cpsp-cohomology it is compatible with smaller sets $V$. So these isomorphisms glue.
+
 4. By part 3 and @prop:cech-projection we have $R^{r-1}\pi_\ast\mathcal{O}(-r) \otimes \det\mathcal{E} \cong \mathcal{O}_Y$. Multiplication with sections, as in @eq:cpsp-action, gives
 $$ \operatorname{Sym}^{-m-r}\mathcal{E} \otimes R^{r-1}\pi_\ast\mathcal{O}(m) \to R^{r-1}\pi_\ast\mathcal{O}(-r) \cong (\det\mathcal{E})^\vee . $$
 This is a map from $R^{r-1}\pi_\ast\mathcal{O}(m)$ to the dual of $\operatorname{Sym}^{-m-r}\mathcal{E} \otimes \det\mathcal{E}$. On $V$ it is an isomorphism by @thm:cpsp-pairing with $-m - n - 1 = -m - r$ in the place of $m$.
+
 5. On $V$ let $\mathcal{G} = \widetilde{M}$. Then $\pi^\ast\mathcal{G}$ is $\mathcal{O} \otimes_A M$. Parts 1 and 2 of @thm:cpsp-cohomology with the twist $0$ give $H^0 = M$ and $H^i = 0$ for $i \neq 0, n$. By part 4 there $H^n(\mathcal{O} \otimes_A M) = H^n(\mathcal{O}) \otimes_A M = 0$. So the canonical map $\mathcal{G} \to \pi_\ast\pi^\ast\mathcal{G}$ is an isomorphism, and the $R^i$ are $0$ for $i > 0$. The last claim is part 1 of @cor:shfc-leray.
 :::
 

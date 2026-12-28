@@ -189,6 +189,7 @@ The exercise is ours.
 1. The three forms have no common zero. So as in the proof of @thm:cpsp-splitting the cokernel is locally free, of rank $2$, and its determinant is $\mathcal{O}(d)$ by @lem:smo-det. The same holds for the restriction to $L$, so $a_1 + a_2 = d$. The dual sequence on $L$ is
 $$ 0 \to \mathcal{O}_L(-a_1) \oplus \mathcal{O}_L(-a_2) \to \mathcal{O}_L^3 \to \mathcal{O}_L(d) \to 0 , \qquad (A, B, C) \mapsto Ax_0^d + Bx_1^d + Cx_2^d . $$
 Twist it by $a$. The relations of degree $a$ are the sections of $\mathcal{O}_L(a - a_1) \oplus \mathcal{O}_L(a - a_2)$. There are nonzero ones exactly for $a \geq a_2$. There are none for $a < 0$, so $a_2 \geq 0$.
+
 2. Let $u_2 = 0$; the other cases are the same. On $L$ the linear form $u_0x_0 + u_1x_1$ is $0$. So one of $x_0, x_1$ is a constant $c$ times the other, say $x_1 = cx_0$. Then $-c^d x_0^d + x_1^d = 0$ is a relation of degree $0$. So $a_2 = 0$ and $a_1 = d$.
 3. Since $a_1 \geq a_2$, we have $a_2 \leq d/2$. Let $(A, B, C) \neq 0$ be a relation of degree $a$, and $f = Ax_0^d$, $g = Bx_1^d$, $h = Cx_2^d$. All three have degree $a + d$. The derivatives $f_x, f_y$ and $f$ are divisible by $x_0^{d-1}$, so $W$ is. In the same way $x_1^{d-1}$ divides $W$. Since $h = -f - g$, we have $f_xh_y - f_yh_x = -W$, so $x_2^{d-1}$ divides $W$ too. No two of the linear forms $x_0, x_1, x_2$ on $L$ are proportional, since $u_0u_1u_2 \neq 0$.
 
@@ -226,7 +227,8 @@ theorem card_top_classes (n m : ℕ) :
   · have h : ∑ i, (b.1 i - 1) + (n + 1) = ∑ i, b.1 i := by
       rw [← sum_congr rfl fun i _ => Nat.sub_add_cancel (b.2.1 i), sum_add_distrib]
       simp
-    have := b.2.2
+    have hb := b.2.2
+    show ∑ i, (b.1 i - 1) = m
     omega
   · rw [sum_add_distrib, a.2]
     simp [add_assoc]

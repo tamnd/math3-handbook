@@ -30,7 +30,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need the vanishing above the dimension (@thm:shfc-vanishing), the cohomology of a sheaf on a closed subset (@eq:shfc-closed), extensions as classes in $H^1$ (@prop:shfc-ext-one), line bundles on thickenings (@prop:shfc-thickening-picard) and higher direct images (@cor:shfc-leray). From Chapter 2 you need the alternating Čech complex of an affine cover (@prop:cech-alternating, @thm:cech-compare), direct images (@thm:cech-direct-image, @prop:cech-projection), flat base change (@thm:cech-flat-base-change) and cup products (@eq:cech-cup).
+From Chapter 1 you need the vanishing above the dimension (@thm:shfc-vanishing), the cohomology of a sheaf on a closed subset (@eq:shfc-closed) and higher direct images (@cor:shfc-leray). You also need extensions as classes in $H^1$ (@prop:shfc-ext-one) and line bundles on thickenings (@prop:shfc-thickening-picard). From Chapter 2 you need the alternating Čech complex of an affine cover (@prop:cech-alternating, @thm:cech-compare), direct images (@thm:cech-direct-image, @prop:cech-projection), flat base change (@thm:cech-flat-base-change) and cup products (@eq:cech-cup).
 
 From G13 you need the sheaf of a graded module and twisting sheaves (@def:qcoh-graded, @lem:qcoh-graded-pieces, @thm:qcoh-serre), Nakayama's lemma for sheaves (@prop:qcoh-nakayama), the dimension of schemes over a field (@prop:mph-dimension) and line bundles on $\mathbb{P}^n$ (@cor:lbd-pic-pn). You also need the Euler sequence and the canonical sheaf (@thm:smo-euler, @lem:smo-det, @def:smo-canonical, @thm:smo-adjunction), and projective bundles (@def:fop-projective-bundle).
 
