@@ -105,13 +105,13 @@ import Mathlib.FieldTheory.RatFunc.Basic
 
 open Polynomial
 
-variable {k : Type*} [Field k] {m n : Type*} [Fintype m] [Fintype n]
+variable {k : Type*} [Field k] {m n : Type*}
 
 theorem linearIndependent_of_eval_zero {ι : Type*} [Fintype ι] (v : ι → m → k[X])
     (h : LinearIndependent k fun i a => (v i a).eval 0) : LinearIndependent k[X] v := by
   sorry
 
-theorem rank_eval_zero_le (M : Matrix m n k[X]) :
+theorem rank_eval_zero_le [Fintype m] [Fintype n] (M : Matrix m n k[X]) :
     (M.map (eval 0)).rank ≤ (M.map (algebraMap k[X] (RatFunc k))).rank := by
   sorry
 ```

@@ -241,5 +241,58 @@ For $m \geq 1$ the map $(S/I)_m \to H^0(Z, \mathcal{O}_Z(m))$ is an isomorphism.
 ::: answer exr:cohb-lean
 The first statement holds because a relation over $k[t]$ can be divided by $t$ until one coefficient is not $0$ at $t = 0$. For the second one we choose columns of $M(0)$ that form a basis of the span of its columns. By the first statement the same columns of $M$ are linearly independent over $k[t]$, and so over $k(t)$.
 
-LEANPROOF
+```lean
+import Mathlib.LinearAlgebra.Matrix.Rank
+import Mathlib.FieldTheory.RatFunc.Basic
+
+open Polynomial
+
+variable {k : Type*} [Field k] {m n : Type*}
+
+theorem linearIndependent_of_eval_zero {ι : Type*} [Fintype ι] (v : ι → m → k[X])
+    (h : LinearIndependent k fun i a => (v i a).eval 0) : LinearIndependent k[X] v := by
+  rw [Fintype.linearIndependent_iff] at h ⊢
+  have key : ∀ N (g : ι → k[X]), ∑ i, g i • v i = 0 → ∀ i, X ^ N ∣ g i := by
+    intro N
+    induction N with
+    | zero => intro g _ i; simp
+    | succ N ih =>
+      intro g hg
+      have h0 : ∀ i, X ∣ g i := by
+        intro i
+        rw [X_dvd_iff, coeff_zero_eq_eval_zero]
+        refine h (fun i => (g i).eval 0) ?_ i
+        ext a
+        simpa [eval_finsetSum] using congrArg (eval 0) (congrFun hg a)
+      choose q hq using h0
+      have hq0 : ∑ i, q i • v i = 0 := by
+        have : (X : k[X]) • ∑ i, q i • v i = 0 := by
+          rw [Finset.smul_sum, ← hg]
+          exact Finset.sum_congr rfl fun i _ => by rw [hq i, mul_smul]
+        exact (smul_eq_zero.mp this).resolve_left X_ne_zero
+      intro i
+      rw [hq i, pow_succ']
+      exact mul_dvd_mul_left X (ih q hq0 i)
+  intro g hg i
+  ext d
+  exact X_pow_dvd_iff.mp (key (d + 1) g hg i) d (Nat.lt_succ_self d)
+
+theorem rank_eval_zero_le [Fintype m] [Fintype n] (M : Matrix m n k[X]) :
+    (M.map (eval 0)).rank ≤ (M.map (algebraMap k[X] (RatFunc k))).rank := by
+  classical
+  obtain ⟨κ, c, hc, hspan, hind⟩ := exists_linearIndependent' k (M.map (eval 0)).col
+  have := Fintype.ofInjective c hc
+  have hv := linearIndependent_of_eval_zero (fun i a => M a (c i)) hind
+  have hw : LinearIndependent (RatFunc k)
+      ((M.map (algebraMap k[X] (RatFunc k))).col ∘ c) := by
+    rw [← LinearIndependent.iff_fractionRing k[X] (RatFunc k)]
+    refine hv.map' ((Algebra.linearMap k[X] (RatFunc k)).compLeft m) ?_
+    rw [LinearMap.ker_eq_bot]
+    intro x y hxy
+    ext1 a
+    exact IsFractionRing.injective k[X] (RatFunc k) (congrFun hxy a)
+  rw [Matrix.rank_eq_finrank_span_cols, Matrix.rank_eq_finrank_span_cols, ← hspan,
+    finrank_span_eq_card hind, ← finrank_span_eq_card hw]
+  exact Submodule.finrank_mono (Submodule.span_mono (Set.range_comp_subset_range c _))
+```
 :::
