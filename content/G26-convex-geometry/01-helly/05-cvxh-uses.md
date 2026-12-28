@@ -51,7 +51,7 @@ For the nine points its best depth is $3$, the number that we found by proof. Fo
 
 ## Jung's theorem
 
-A set of diameter $D$ lies in a ball of radius $D$ about each of its points. Jung's theorem gives a smaller radius. The diameter of a nonempty bounded set $A$ is $\operatorname{diam} A = \sup\{\lVert x - y \rVert : x, y \in A\}$.
+A set of diameter $D$ lies in a ball of radius $D$ about each of its points. Jung's theorem gives a smaller radius. The diameter of a nonempty bounded set $A$ is $\operatorname{diam} A = \sup\{|x - y| : x, y \in A\}$.
 
 ::: theorem thm:cvxh-jung (Jung's theorem) {lean="none: Mathlib does not have this theorem"}
 Let $A \subseteq \mathbb{R}^n$ be nonempty and bounded with $\operatorname{diam} A = D$. Then $A$ lies in a closed ball of radius
@@ -69,27 +69,27 @@ The plan has four steps.
 3. One sum of squares gives the bound for a finite set.
 4. Helly's theorem for balls gives the bound for $A$.
 
-Steps 1 to 3. Let $F = \{x_1, \dots, x_m\}$ be a finite set with $\lVert x_i - x_j \rVert \le D$ for all $i, j$. Put $r(z) = \max_i \lVert z - x_i \rVert$, a continuous function. By @thm:extreme-value-rn it has a least value on the closed ball about $x_1$ of radius $D$, at a point $c$. Outside this ball $r(z) \ge \lVert z - x_1 \rVert > D \ge r(x_1)$, so $R = r(c)$ is the least value of $r$ on $\mathbb{R}^n$. Let $S$ be the set of the $i$ with $\lVert c - x_i \rVert = R$, and $K = \operatorname{conv}\{x_i : i \in S\}$.
+Steps 1 to 3. Let $F = \{x_1, \dots, x_m\}$ be a finite set with $|x_i - x_j| \le D$ for all $i, j$. Put $r(z) = \max_i |z - x_i|$, a continuous function. By @thm:extreme-value-rn it has a least value on the closed ball about $x_1$ of radius $D$, at a point $c$. Outside this ball $r(z) \ge |z - x_1| > D \ge r(x_1)$, so $R = r(c)$ is the least value of $r$ on $\mathbb{R}^n$. Let $S$ be the set of the $i$ with $|c - x_i| = R$, and $K = \operatorname{conv}\{x_i : i \in S\}$.
 
 We show that $c \in K$. Suppose not. The set $K$ is compact by @cor:cvxh-hull-compact, so it has a point $p$ nearest to $c$, by @thm:extreme-value-rn. Let $y \in K$ and $t \in (0, 1]$. The point $p + t(y - p)$ lies in $K$, so
-$$\lVert c - p \rVert^2 \le \lVert c - p - t(y - p) \rVert^2 = \lVert c - p \rVert^2 - 2t\langle c - p, y - p \rangle + t^2 \lVert y - p \rVert^2.$$
+$$|c - p|^2 \le |c - p - t(y - p)|^2 = |c - p|^2 - 2t\langle c - p, y - p \rangle + t^2 |y - p|^2.$$
 We divide by $t$ and let $t \to 0$. This gives $\langle c - p, y - p \rangle \le 0$. Put $v = p - c \ne 0$. Then for all $y \in K$
-$$\langle v, y - c \rangle = \langle v, p - c \rangle - \langle c - p, y - p \rangle \ge \lVert v \rVert^2.$$
+$$\langle v, y - c \rangle = \langle v, p - c \rangle - \langle c - p, y - p \rangle \ge |v|^2.$$
 For $s \in (0, 2)$ and $i \in S$ this gives
-$$\lVert c + sv - x_i \rVert^2 = R^2 - 2s\langle v, x_i - c \rangle + s^2 \lVert v \rVert^2 \le R^2 - s(2 - s)\lVert v \rVert^2 < R^2.$$
-For $i \notin S$ we have $\lVert c - x_i \rVert < R$, and this stays true at $c + sv$ for small $s$. So $r(c + sv) < R$ for small $s > 0$. This is impossible, and so $c \in K$.
+$$|c + sv - x_i|^2 = R^2 - 2s\langle v, x_i - c \rangle + s^2 |v|^2 \le R^2 - s(2 - s)|v|^2 < R^2.$$
+For $i \notin S$ we have $|c - x_i| < R$, and this stays true at $c + sv$ for small $s$. So $r(c + sv) < R$ for small $s > 0$. This is impossible, and so $c \in K$.
 
-By @thm:cvxh-caratheodory we can write $c = \sum_{i \in S'} \lambda_i x_i$ with $S' \subseteq S$, all $\lambda_i > 0$, $\sum_i \lambda_i = 1$, and affinely independent points. So $S'$ has $s \le n + 1$ elements. Fix $j \in S'$. Since $\sum_{i \in S'} \lambda_i (x_i - c) = 0$ and $\lVert x_i - c \rVert = R$ for $i \in S'$,
-$$\sum_{i \in S'} \lambda_i \lVert x_i - x_j \rVert^2 = \sum_{i \in S'} \lambda_i \big(\lVert x_i - c \rVert^2 - 2\langle x_i - c, x_j - c \rangle + \lVert x_j - c \rVert^2\big) = 2R^2.$$
+By @thm:cvxh-caratheodory we can write $c = \sum_{i \in S'} \lambda_i x_i$ with $S' \subseteq S$, all $\lambda_i > 0$, $\sum_i \lambda_i = 1$, and affinely independent points. So $S'$ has $s \le n + 1$ elements. Fix $j \in S'$. Since $\sum_{i \in S'} \lambda_i (x_i - c) = 0$ and $|x_i - c| = R$ for $i \in S'$,
+$$\sum_{i \in S'} \lambda_i |x_i - x_j|^2 = \sum_{i \in S'} \lambda_i \big(|x_i - c|^2 - 2\langle x_i - c, x_j - c \rangle + |x_j - c|^2\big) = 2R^2.$$
 The term with $i = j$ is $0$, and the others are at most $\lambda_i D^2$. So $2R^2 \le (1 - \lambda_j)D^2$. The sum over the $s$ elements $j \in S'$ gives $2sR^2 \le (s - 1)D^2$. Since $(s - 1)/s$ grows with $s$ and $s \le n + 1$,
 $$R^2 \le \frac{s - 1}{2s} D^2 \le \frac{n}{2(n + 1)} D^2.$$
 So $F$ lies in the closed ball about $c$ of radius $R_n$.
 
 Step 4. For $x \in A$ let $B_x$ be the closed ball about $x$ of radius $R_n$. A point $z$ lies in all $B_x$ exactly when $A$ lies in the closed ball about $z$ of radius $R_n$. If $A$ is finite, Step 3 applies to $F = A$. Otherwise the balls $B_x$ form an infinite family of compact convex sets. For each $n + 1$ points $y_0, \dots, y_n$ of $A$, Step 3 applied to $F = \{y_0, \dots, y_n\}$ gives a point in $B_{y_0} \cap \dots \cap B_{y_n}$. So @cor:cvxh-helly-infinite gives a point in all $B_x$.
 
-Equality. Let $v_0, \dots, v_n$ be the vertices, with $\lVert v_i - v_j \rVert = D$ for $i \ne j$, and $g = \frac{1}{n+1}\sum_i v_i$. Since $\sum_i (v_i - g) = 0$,
-$$\sum_{i, j} \lVert v_i - v_j \rVert^2 = \sum_{i, j} \big(\lVert v_i - g \rVert^2 + \lVert v_j - g \rVert^2 - 2\langle v_i - g, v_j - g \rangle\big) = 2(n + 1)\sum_i \lVert v_i - g \rVert^2.$$
-The left side is $n(n + 1)D^2$, so $\sum_i \lVert v_i - g \rVert^2 = nD^2/2$. In the same way $\sum_i \lVert v_i - q \rVert^2 = (n + 1)\lVert q - g \rVert^2 + nD^2/2$ for each point $q$. If the ball about $q$ of radius $r$ contains all $v_i$, then $(n + 1)r^2 \ge nD^2/2$, and so $r \ge R_n$.
+Equality. Let $v_0, \dots, v_n$ be the vertices, with $|v_i - v_j| = D$ for $i \ne j$, and $g = \frac{1}{n+1}\sum_i v_i$. Since $\sum_i (v_i - g) = 0$,
+$$\sum_{i, j} |v_i - v_j|^2 = \sum_{i, j} \big(|v_i - g|^2 + |v_j - g|^2 - 2\langle v_i - g, v_j - g \rangle\big) = 2(n + 1)\sum_i |v_i - g|^2.$$
+The left side is $n(n + 1)D^2$, so $\sum_i |v_i - g|^2 = nD^2/2$. In the same way $\sum_i |v_i - q|^2 = (n + 1)|q - g|^2 + nD^2/2$ for each point $q$. If the ball about $q$ of radius $r$ contains all $v_i$, then $(n + 1)r^2 \ge nD^2/2$, and so $r \ge R_n$.
 :::
 
 Such a simplex exists in $\mathbb{R}^n$. The points $(D/\sqrt{2})e_i$ with $i = 1, \dots, n + 1$ have the distance $D$ from each other. They lie in the set $a + W$, where $a = (D/\sqrt{2})e_1$ and $W = \{x \in \mathbb{R}^{n+1} : x_1 + \dots + x_{n+1} = 0\}$ has the dimension $n$. By @cor:orth-basis-exists the space $W$ has an orthonormal basis $w_1, \dots, w_n$. The map $a + w \mapsto (\langle w, w_1 \rangle, \dots, \langle w, w_n \rangle)$ from $a + W$ to $\mathbb{R}^n$ keeps all distances.

@@ -21,11 +21,11 @@ This is the **colourful Carathéodory theorem**. With $A_0 = \dots = A_n = A$ it
 ::: proof
 Move $q$ to $0$. By @thm:cvxh-caratheodory there are finite sets $B_i \subseteq A_i$ with $0 \in \operatorname{conv} B_i$. There are finitely many rainbow sets $R = \{b_0, \dots, b_n\}$ with $b_i \in B_i$. Each $\operatorname{conv} R$ is compact by @cor:cvxh-hull-compact. Choose $R$ with the least distance $\delta$ from $0$ to $\operatorname{conv} R$, and suppose $\delta > 0$.
 
-Let $p$ be the point of $\operatorname{conv} R$ nearest to $0$. By @prop:cvxh-nearest, $\langle p, y \rangle \ge \lVert p \rVert^2$ for all $y \in \operatorname{conv} R$. Write $p = \sum_i \lambda_i b_i$ with $\lambda_i \ge 0$. The average of the numbers $\langle p, b_i \rangle$ with the weights $\lambda_i$ is $\lVert p \rVert^2$, and none is smaller. So each $b_i$ with $\lambda_i > 0$ lies in the hyperplane $H = \{x : \langle p, x \rangle = \lVert p \rVert^2\}$. Then $p \in \operatorname{conv}(R \cap H)$, and $\operatorname{aff}(R \cap H)$ has dimension at most $n - 1$. By @thm:cvxh-caratheodory, $p$ is a convex combination of at most $n$ points of $R$. So $p \in \operatorname{conv}(R \setminus \{b_j\})$ for some colour $j$.
+Let $p$ be the point of $\operatorname{conv} R$ nearest to $0$. By @prop:cvxh-nearest, $\langle p, y \rangle \ge |p|^2$ for all $y \in \operatorname{conv} R$. Write $p = \sum_i \lambda_i b_i$ with $\lambda_i \ge 0$. The average of the numbers $\langle p, b_i \rangle$ with the weights $\lambda_i$ is $|p|^2$, and none is smaller. So each $b_i$ with $\lambda_i > 0$ lies in the hyperplane $H = \{x : \langle p, x \rangle = |p|^2\}$. Then $p \in \operatorname{conv}(R \cap H)$, and $\operatorname{aff}(R \cap H)$ has dimension at most $n - 1$. By @thm:cvxh-caratheodory, $p$ is a convex combination of at most $n$ points of $R$. So $p \in \operatorname{conv}(R \setminus \{b_j\})$ for some colour $j$.
 
 Since $0 \in \operatorname{conv} B_j$ and $\langle p, 0 \rangle = 0$, some $b \in B_j$ has $\langle p, b \rangle \le 0$. Put $b$ in the place of $b_j$. The new rainbow set $R'$ has $p$ and $b$ in its hull. For $0 < t \le 1$,
-$$\lVert p + t(b - p) \rVert^2 = \lVert p \rVert^2 + 2t\langle p, b - p \rangle + t^2\lVert b - p \rVert^2,$$
-and $\langle p, b - p \rangle \le -\lVert p \rVert^2 < 0$. For small $t$ the value is less than $\delta^2$, which contradicts the choice of $R$. So $\delta = 0$, and $0 \in \operatorname{conv} R$ since this hull is closed.
+$$|p + t(b - p)|^2 = |p|^2 + 2t\langle p, b - p \rangle + t^2|b - p|^2,$$
+and $\langle p, b - p \rangle \le -|p|^2 < 0$. For small $t$ the value is less than $\delta^2$, which contradicts the choice of $R$. So $\delta = 0$, and $0 \in \operatorname{conv} R$ since this hull is closed.
 :::
 
 ## Tverberg's theorem

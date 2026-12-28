@@ -10,7 +10,7 @@ Left: three unit discs about the corners of an equilateral triangle with side $1
 
 The three theorems take only a few lines each, but they have many uses. With them we find a centre point of a finite set of points, the smallest ball around a set of given diameter, and lines that meet a family of segments. Then we separate convex sets by hyperplanes, and we write a compact convex set as the hull of its extreme points. The last section adds colours to Carathéodory's theorem and proves Tverberg's theorem, which splits many points into many parts.
 
-All sets in this chapter lie in $\mathbb{R}^n$ with the inner product $\langle x, y \rangle$ and the norm $\lVert x \rVert$. We take $n \ge 1$.
+All sets in this chapter lie in $\mathbb{R}^n$ with the inner product $\langle x, y \rangle$ and the norm $|x| = \sqrt{\langle x, x \rangle}$. For a real number $t$ the bars give the absolute value $|t|$. We take $n \ge 1$.
 
 ## Goals
 

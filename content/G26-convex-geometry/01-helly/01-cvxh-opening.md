@@ -16,9 +16,9 @@ The proof needs closed intervals. The open intervals $(0, 2)$ and $(1, 3)$ meet,
 
 ## Discs in the plane
 
-In the plane the same question has a new answer. Put three closed discs of radius $1$ about the corners $c_1, c_2, c_3$ of an equilateral triangle with side $1.8$ (@fig:cvxh-discs, left). Each two discs meet, since their centres have the distance $1.8 < 2$. But the three discs have no common point. Let $g$ be the centre of the triangle. Then $\lVert c_i - g \rVert^2 = 1.8^2/3 = 1.08$, and $\sum_i (c_i - g) = 0$. For each point $p$ we expand the squares:
-$$\sum_{i=1}^{3} \lVert p - c_i \rVert^2 = 3\lVert p - g \rVert^2 + 2\Big\langle p - g, \sum_{i=1}^{3} (g - c_i)\Big\rangle + \sum_{i=1}^{3} \lVert c_i - g \rVert^2 \ge 3.24.$$
-So $\lVert p - c_i \rVert^2 > 1$ for some $i$, and $p$ is not in that disc. The three discs surround a hole about $g$.
+In the plane the same question has a new answer. Put three closed discs of radius $1$ about the corners $c_1, c_2, c_3$ of an equilateral triangle with side $1.8$ (@fig:cvxh-discs, left). Each two discs meet, since their centres have the distance $1.8 < 2$. But the three discs have no common point. Let $g$ be the centre of the triangle. Then $|c_i - g|^2 = 1.8^2/3 = 1.08$, and $\sum_i (c_i - g) = 0$. For each point $p$ we expand the squares:
+$$\sum_{i=1}^{3} |p - c_i|^2 = 3|p - g|^2 + 2\Big\langle p - g, \sum_{i=1}^{3} (g - c_i)\Big\rangle + \sum_{i=1}^{3} |c_i - g|^2 \ge 3.24.$$
+So $|p - c_i|^2 > 1$ for some $i$, and $p$ is not in that disc. The three discs surround a hole about $g$.
 
 Now take four unit discs about the points $(\pm 0.65, \pm 0.65)$ (@fig:cvxh-discs, right). The origin has the distance $0.65\sqrt{2} \approx 0.9192 < 1$ from each centre, so it lies in all four discs. The drawing suggests a rule: in the plane, if each three of finitely many convex sets meet, then all of them meet. This rule is Helly's theorem for $n = 2$ (@thm:cvxh-helly).
 

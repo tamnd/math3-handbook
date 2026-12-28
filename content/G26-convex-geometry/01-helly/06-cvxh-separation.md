@@ -9,10 +9,10 @@ Let $C \subseteq \mathbb{R}^n$ be closed, convex and nonempty, and let $z \in \m
 :::
 
 ::: proof
-Fix $y_0 \in C$ and $\rho = \lVert z - y_0 \rVert$. The set of $y \in C$ with $\lVert z - y \rVert \le \rho$ is compact and not empty. By @thm:extreme-value-rn the distance to $z$ has a least value on it, at a point $p$. Points of $C$ outside this set are farther than $\rho$, so $p$ is nearest to $z$ in $C$. For $y \in C$ and $t \in (0, 1]$ the point $p + t(y - p)$ lies in $C$, so
-$$0 \le \lVert z - p - t(y - p) \rVert^2 - \lVert z - p \rVert^2 = -2t\langle z - p, y - p \rangle + t^2\lVert y - p \rVert^2.$$
+Fix $y_0 \in C$ and $\rho = |z - y_0|$. The set of $y \in C$ with $|z - y| \le \rho$ is compact and not empty. By @thm:extreme-value-rn the distance to $z$ has a least value on it, at a point $p$. Points of $C$ outside this set are farther than $\rho$, so $p$ is nearest to $z$ in $C$. For $y \in C$ and $t \in (0, 1]$ the point $p + t(y - p)$ lies in $C$, so
+$$0 \le |z - p - t(y - p)|^2 - |z - p|^2 = -2t\langle z - p, y - p \rangle + t^2|y - p|^2.$$
 Divide by $t$ and let $t \to 0$: this gives $\langle z - p, y - p \rangle \le 0$. Conversely, let a point $p \in C$ have this property. Then for all $y \in C$
-$$\lVert z - y \rVert^2 = \lVert z - p \rVert^2 - 2\langle z - p, y - p \rangle + \lVert y - p \rVert^2 \ge \lVert z - p \rVert^2 + \lVert y - p \rVert^2.$$
+$$|z - y|^2 = |z - p|^2 - 2\langle z - p, y - p \rangle + |y - p|^2 \ge |z - p|^2 + |y - p|^2.$$
 So each $y \ne p$ is farther from $z$ than $p$, and the nearest point is unique.
 :::
 
@@ -29,7 +29,7 @@ Let $C \subseteq \mathbb{R}^n$ be convex, and let $z \notin \operatorname{int} C
 ::: proof
 If $C = \varnothing$, each $u \ne 0$ works. Let $C \ne \varnothing$. By @prop:cvxh-closure the closure $\overline{C}$ is convex, and it is closed.
 
-First let $z \notin \overline{C}$, and let $p$ be the point of $\overline{C}$ nearest to $z$. Put $u = p - z \ne 0$. By @prop:cvxh-nearest, $\langle u, x \rangle \ge \langle u, p \rangle = \langle u, z \rangle + \lVert u \rVert^2$ for all $x \in C$.
+First let $z \notin \overline{C}$, and let $p$ be the point of $\overline{C}$ nearest to $z$. Put $u = p - z \ne 0$. By @prop:cvxh-nearest, $\langle u, x \rangle \ge \langle u, p \rangle = \langle u, z \rangle + |u|^2$ for all $x \in C$.
 
 Next let $\operatorname{int} C = \varnothing$. Then $\dim C < n$, since otherwise $\operatorname{relint} C = \operatorname{int} C$ would not be empty by @prop:cvxh-relative-interior. Write $\operatorname{aff} C = x_0 + W$ with $W \ne \mathbb{R}^n$. By @thm:complement there is a vector $u \ne 0$ in $W^\perp$. Then $\langle u, x \rangle = \langle u, x_0 \rangle$ on $\operatorname{aff} C$, which contains $\overline{C}$ by @prop:cvxh-closure. So if $z \in \overline{C}$, the vector $u$ works.
 
@@ -49,7 +49,7 @@ Conversely, if a hyperplane separates $A$ and $B$ properly, then $\operatorname{
 ::: proof
 For sets $X$ and $Y$ write $X - Y$ for the set of the differences $x - y$. If $X$ and $Y$ are convex, so is $X - Y$.
 
-1. The set $D = A - B$ is convex, and $0 \notin D$. It is closed. Indeed, let $a_k - b_k \to d$. By @def:compact-rn a subsequence of $b_k$ tends to some $b \in B$. Then $a_k \to d + b$ along it, and $d + b \in A$ since $A$ is closed. Let $p$ be the point of $D$ nearest to $0$. By @prop:cvxh-nearest $\langle p, a - b \rangle \ge \lVert p \rVert^2 > 0$ for all $a \in A$ and $b \in B$. The function $\langle p, b \rangle$ has a largest value $\beta$ on $B$ by @thm:extreme-value-rn. With $c = \beta + \lVert p \rVert^2/2$ we get $\langle p, a \rangle > c > \langle p, b \rangle$.
+1. The set $D = A - B$ is convex, and $0 \notin D$. It is closed. Indeed, let $a_k - b_k \to d$. By @def:compact-rn a subsequence of $b_k$ tends to some $b \in B$. Then $a_k \to d + b$ along it, and $d + b \in A$ since $A$ is closed. Let $p$ be the point of $D$ nearest to $0$. By @prop:cvxh-nearest $\langle p, a - b \rangle \ge |p|^2 > 0$ for all $a \in A$ and $b \in B$. The function $\langle p, b \rangle$ has a largest value $\beta$ on $B$ by @thm:extreme-value-rn. With $c = \beta + |p|^2/2$ we get $\langle p, a \rangle > c > \langle p, b \rangle$.
 2. Disjoint sets have disjoint relative interiors, so part 3 below applies.
 3. Let $A' = \operatorname{relint} A$ and $B' = \operatorname{relint} B$. They are convex by @lem:cvxh-segment, and nonempty by @prop:cvxh-relative-interior. So $D = A' - B'$ is convex, and $0 \notin D$. Let $V$ be the span of $D$. The set $D + V^\perp$ is convex and does not contain $0$: if $d + w = 0$ with $d \in D$ and $w \in V^\perp$, then $d = -w \in V \cap V^\perp = \{0\}$. By @lem:cvxh-point-separation there is $u \ne 0$ with $\langle u, d + w \rangle \ge 0$ for all $d \in D$ and $w \in V^\perp$. Since $w$ may be replaced by $tw$ for all $t \in \mathbb{R}$, we get $\langle u, w \rangle = 0$, so $u \in (V^\perp)^\perp = V$ by @thm:complement. If $\langle u, d \rangle = 0$ for all $d \in D$, then $u \perp V$, so $u = 0$. Hence $\langle u, a \rangle \ge \langle u, b \rangle$ for all $a \in A'$ and $b \in B'$, with a strict inequality for some pair. Choose $c$ with $\inf_{A'} \langle u, a \rangle \ge c \ge \sup_{B'} \langle u, b \rangle$. The inequalities pass to the closures, which contain $A$ and $B$ by @prop:cvxh-closure. The two points of a pair with a strict inequality do not both lie in $H$.
 

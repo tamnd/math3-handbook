@@ -65,9 +65,9 @@ Let $C \subseteq \mathbb{R}^n$ be a nonempty convex set with $\dim C = k$, and l
 :::
 
 ::: proof
-For $k = 0$ we have $C = \{x_0\} = \operatorname{relint} C$. Let $k \ge 1$, and put $T(t) = \sum_{i=1}^{k} t_i (x_i - x_0)$ for $t \in \mathbb{R}^k$. The map $T$ is linear and injective, since the vectors $x_i - x_0$ are linearly independent. It maps $\mathbb{R}^k$ onto the space $W$ with $\operatorname{aff} C = x_0 + W$, because $\dim W = k$. The function $t \mapsto \lVert T(t) \rVert$ is continuous and positive on the unit sphere of $\mathbb{R}^k$, which is compact. By @thm:extreme-value-rn it has a least value $c > 0$ there, and so $\lVert T(t) \rVert \ge c \lVert t \rVert$ for all $t$.
+For $k = 0$ we have $C = \{x_0\} = \operatorname{relint} C$. Let $k \ge 1$, and put $T(t) = \sum_{i=1}^{k} t_i (x_i - x_0)$ for $t \in \mathbb{R}^k$. The map $T$ is linear and injective, since the vectors $x_i - x_0$ are linearly independent. It maps $\mathbb{R}^k$ onto the space $W$ with $\operatorname{aff} C = x_0 + W$, because $\dim W = k$. The function $t \mapsto |T(t)|$ is continuous and positive on the unit sphere of $\mathbb{R}^k$, which is compact. By @thm:extreme-value-rn it has a least value $c > 0$ there, and so $|T(t)| \ge c |t|$ for all $t$.
 
-Put $\varepsilon = c/(k(k+1))$, and let $y \in \operatorname{aff} C$ with $\lVert y - b \rVert < \varepsilon$. Write $y = x_0 + T(t)$, and let $\beta = (\frac{1}{k+1}, \dots, \frac{1}{k+1})$, so that $b = x_0 + T(\beta)$. Then $\lVert t - \beta \rVert \le \lVert y - b \rVert/c < 1/(k(k+1))$. Hence each $t_i > \frac{1}{k+1} - \frac{1}{k(k+1)} \ge 0$, and
+Put $\varepsilon = c/(k(k+1))$, and let $y \in \operatorname{aff} C$ with $|y - b| < \varepsilon$. Write $y = x_0 + T(t)$, and let $\beta = (\frac{1}{k+1}, \dots, \frac{1}{k+1})$, so that $b = x_0 + T(\beta)$. Then $|t - \beta| \le |y - b|/c < 1/(k(k+1))$. Hence each $t_i > \frac{1}{k+1} - \frac{1}{k(k+1)} \ge 0$, and
 $$1 - \sum_{i=1}^{k} t_i = \frac{1}{k+1} - \sum_{i=1}^{k} (t_i - \beta_i) > \frac{1}{k+1} - \frac{k}{k(k+1)} = 0.$$
 So $y = (1 - \sum_i t_i) x_0 + \sum_i t_i x_i$ is a convex combination of points of $C$, and $y \in C$ by @prop:cvxh-combinations.
 :::
@@ -79,10 +79,10 @@ Let $C$ be convex, $x \in \operatorname{relint} C$ and $y \in \overline{C}$. The
 :::
 
 ::: proof
-Choose $\varepsilon > 0$ with $B(x, \varepsilon) \cap \operatorname{aff} C \subseteq C$, fix $t \in [0, 1)$, and let $w = (1 - t)x + ty$. Put $\delta = (1 - t)\varepsilon/2$. Since $y \in \overline{C}$, there is a point $y' \in C$ with $t\lVert y - y' \rVert < \delta$. Let $z \in \operatorname{aff} C$ with $\lVert z - w \rVert < \delta$, and put
+Choose $\varepsilon > 0$ with $B(x, \varepsilon) \cap \operatorname{aff} C \subseteq C$, fix $t \in [0, 1)$, and let $w = (1 - t)x + ty$. Put $\delta = (1 - t)\varepsilon/2$. Since $y \in \overline{C}$, there is a point $y' \in C$ with $t|y - y'| < \delta$. Let $z \in \operatorname{aff} C$ with $|z - w| < \delta$, and put
 $$u = \frac{z - t y'}{1 - t}.$$
 Then $u$ is an affine combination of $z$ and $y'$, so $u \in \operatorname{aff} C$. Also $(1 - t)(u - x) = z - w + t(y - y')$, so
-$$\lVert u - x \rVert < \frac{\delta + \delta}{1 - t} = \varepsilon.$$
+$$|u - x| < \frac{\delta + \delta}{1 - t} = \varepsilon.$$
 Hence $u \in C$, and $z = (1 - t)u + ty'$ lies in $C$. This holds for $z = w$ too, so $w \in C$ and $B(w, \delta) \cap \operatorname{aff} C \subseteq C$.
 :::
 
@@ -97,9 +97,9 @@ Let $C \subseteq \mathbb{R}^n$ be convex. Then:
 
 ::: proof
 
-1. Let $a, b \in \overline{C}$, $t \in [0, 1]$ and $\varepsilon > 0$. Choose $a', b' \in C$ with $\lVert a - a' \rVert < \varepsilon$ and $\lVert b - b' \rVert < \varepsilon$. The point $(1 - t)a' + tb'$ lies in $C$, and its distance from $(1 - t)a + tb$ is less than $\varepsilon$. So $(1 - t)a + tb \in \overline{C}$.
+1. Let $a, b \in \overline{C}$, $t \in [0, 1]$ and $\varepsilon > 0$. Choose $a', b' \in C$ with $|a - a'| < \varepsilon$ and $|b - b'| < \varepsilon$. The point $(1 - t)a' + tb'$ lies in $C$, and its distance from $(1 - t)a + tb$ is less than $\varepsilon$. So $(1 - t)a + tb \in \overline{C}$.
 2. The set $\operatorname{aff} C$ is closed and contains $C$, so it contains $\overline{C}$ by @prop:top-interior-closure. Hence $\operatorname{aff} C \subseteq \operatorname{aff} \overline{C} \subseteq \operatorname{aff} C$.
-3. If $B(x, \varepsilon) \cap \operatorname{aff} C \subseteq C$, then the same ball works for $\overline{C}$, by part 2. So $\operatorname{relint} C \subseteq \operatorname{relint} \overline{C}$. Conversely, let $z \in \operatorname{relint} \overline{C}$ with $B(z, \varepsilon) \cap \operatorname{aff} C \subseteq \overline{C}$. Then $C \ne \varnothing$, and @prop:cvxh-relative-interior gives a point $x \in \operatorname{relint} C$. If $z = x$, we are done. If not, put $\eta = \varepsilon/(2\lVert z - x \rVert)$ and $y = z + \eta(z - x)$. Then $y \in \operatorname{aff} C$ and $\lVert y - z \rVert = \varepsilon/2$, so $y \in \overline{C}$. Now $z = (1 - s)x + sy$ with $s = 1/(1 + \eta) < 1$, and @lem:cvxh-segment gives $z \in \operatorname{relint} C$.
+3. If $B(x, \varepsilon) \cap \operatorname{aff} C \subseteq C$, then the same ball works for $\overline{C}$, by part 2. So $\operatorname{relint} C \subseteq \operatorname{relint} \overline{C}$. Conversely, let $z \in \operatorname{relint} \overline{C}$ with $B(z, \varepsilon) \cap \operatorname{aff} C \subseteq \overline{C}$. Then $C \ne \varnothing$, and @prop:cvxh-relative-interior gives a point $x \in \operatorname{relint} C$. If $z = x$, we are done. If not, put $\eta = \varepsilon/(2|z - x|)$ and $y = z + \eta(z - x)$. Then $y \in \operatorname{aff} C$ and $|y - z| = \varepsilon/2$, so $y \in \overline{C}$. Now $z = (1 - s)x + sy$ with $s = 1/(1 + \eta) < 1$, and @lem:cvxh-segment gives $z \in \operatorname{relint} C$.
 4. Since $\operatorname{relint} C \subseteq C$, we have $\overline{\operatorname{relint} C} \subseteq \overline{C}$. Conversely, let $y \in \overline{C}$. Then $C \ne \varnothing$; take $x \in \operatorname{relint} C$. The points $(1 - t)x + ty$ with $t < 1$ lie in $\operatorname{relint} C$ by @lem:cvxh-segment, and they tend to $y$ as $t \to 1$. So $y \in \overline{\operatorname{relint} C}$.
 :::
 

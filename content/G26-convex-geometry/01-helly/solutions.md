@@ -65,7 +65,7 @@ title: Solutions
 ::: solution exr:cvxh-five-hulls
 
 1. The segment from $(0, 0)$ to $(2, 1)$, since a segment is convex.
-2. The closed unit disc. It is convex by the triangle inequality. A point $x$ with $0 < \lVert x \rVert \le 1$ is $\frac{1 + \lVert x \rVert}{2} \frac{x}{\lVert x \rVert} + \frac{1 - \lVert x \rVert}{2} \frac{-x}{\lVert x \rVert}$, and $0$ is the midpoint of $(1, 0)$ and $(-1, 0)$.
+2. The closed unit disc. It is convex by the triangle inequality. A point $x$ with $0 < |x| \le 1$ is $\frac{1 + |x|}{2} \frac{x}{|x|} + \frac{1 - |x|}{2} \frac{-x}{|x|}$, and $0$ is the midpoint of $(1, 0)$ and $(-1, 0)$.
 3. The segment from $(0, 0)$ to $(2, 0)$.
 4. The set $\{y \ge x^2\}$. It is convex, since $x^2$ is a convex function. If $y > x^2$, put $d = \sqrt{y - x^2}$. Then $(x, y)$ is the midpoint of $(x - d, (x - d)^2)$ and $(x + d, (x + d)^2)$.
 5. The whole plane, since $(a, b) = \frac12 (2a, 0) + \frac12 (0, 2b)$.
@@ -140,13 +140,13 @@ Let $H = \{\langle u, x \rangle = c\}$ with $\langle u, y \rangle \ge c$ on $C$ 
 
 Let $K = \operatorname{conv} P$ with $P$ finite, and let $x \in \operatorname{ext} K$. Then $x \in P$, by @sec:cvxh-extreme. If $P = \{x\}$, each hyperplane through $x$ exposes it. Otherwise let $Q = P \setminus \{x\}$. If $x \in \operatorname{conv} Q$, then $x$ is an extreme point of $\operatorname{conv} Q$, so $x \in Q$, which is false. So $x \notin \operatorname{conv} Q$, and this hull is compact by @cor:cvxh-hull-compact. Part 1 of @thm:cvxh-separation gives $u$ and $c$ with $\langle u, x \rangle > c > \langle u, y \rangle$ for all $y \in \operatorname{conv} Q$. A point of $K$ is $\lambda x + (1 - \lambda)y$ with $y \in \operatorname{conv} Q$. Its value of $\langle u, \cdot \rangle$ is less than $\langle u, x \rangle$ unless $\lambda = 1$. So the hyperplane $\langle u, \cdot \rangle = \langle u, x \rangle$ supports $K$ and meets it only at $x$.
 
-Let $K$ be the hull of the two discs $D_\pm$ about $(\pm 1, 0)$, and $x = (1, 1)$. All points of the discs have $y \le 1$, and only $(\pm 1, 1)$ have $y = 1$. A point of $K$ is a convex combination of points of the discs, and it has $y = 1$ only if all the points with positive weight have $y = 1$. So $K \cap \{y = 1\}$ is the segment from $(-1, 1)$ to $(1, 1)$. If $x = (1 - t)p + tq$ with $p, q \in K$ and $0 < t < 1$, then $p$ and $q$ lie in this segment, and $x$ is its end, so $p = q = x$. Thus $x$ is extreme. A hyperplane $\langle u, \cdot \rangle = \langle u, x \rangle$ that supports $K$ at $x$ also supports $D_+$ at $x$. On $D_+$ the function $\langle u, \cdot \rangle$ is largest only at $(1, 0) + u/\lVert u \rVert$, so $u/\lVert u \rVert = (0, 1)$. The only supporting line at $x$ is $y = 1$, and it meets $K$ in a segment. So $x$ is not exposed.
+Let $K$ be the hull of the two discs $D_\pm$ about $(\pm 1, 0)$, and $x = (1, 1)$. All points of the discs have $y \le 1$, and only $(\pm 1, 1)$ have $y = 1$. A point of $K$ is a convex combination of points of the discs, and it has $y = 1$ only if all the points with positive weight have $y = 1$. So $K \cap \{y = 1\}$ is the segment from $(-1, 1)$ to $(1, 1)$. If $x = (1 - t)p + tq$ with $p, q \in K$ and $0 < t < 1$, then $p$ and $q$ lie in this segment, and $x$ is its end, so $p = q = x$. Thus $x$ is extreme. A hyperplane $\langle u, \cdot \rangle = \langle u, x \rangle$ that supports $K$ at $x$ also supports $D_+$ at $x$. On $D_+$ the function $\langle u, \cdot \rangle$ is largest only at $(1, 0) + u/|u|$, so $u/|u| = (0, 1)$. The only supporting line at $x$ is $y = 1$, and it meets $K$ in a segment. So $x$ is not exposed.
 :::
 
 ::: solution exr:cvxh-hexagon
-The closure of $A$ has the same diameter, and it is compact by @thm:heine-borel, so we take $A$ compact. For a unit vector $u$ let $M(u)$ and $m(u)$ be the largest and the least value of $\langle u, a \rangle$ on $A$, and $c(u) = (M(u) + m(u))/2$. For $a, b \in A$ we have $\langle u, a - b \rangle \le \lVert a - b \rVert \le 1$, so $M(u) - m(u) \le 1$ and
+The closure of $A$ has the same diameter, and it is compact by @thm:heine-borel, so we take $A$ compact. For a unit vector $u$ let $M(u)$ and $m(u)$ be the largest and the least value of $\langle u, a \rangle$ on $A$, and $c(u) = (M(u) + m(u))/2$. For $a, b \in A$ we have $\langle u, a - b \rangle \le |a - b| \le 1$, so $M(u) - m(u) \le 1$ and
 $$A \subseteq S(u) = \{x : \lvert \langle u, x \rangle - c(u) \rvert \le \tfrac12\}.$$
-Let $R$ be the largest norm on $A$. Then $\langle u, a \rangle \le \langle v, a \rangle + R\lVert u - v \rVert$, so $\lvert M(u) - M(v) \rvert \le R\lVert u - v \rVert$, and the same holds for $m$. So $c$ is continuous. Also $M(-u) = -m(u)$, so $c(-u) = -c(u)$.
+Let $R$ be the largest norm on $A$. Then $\langle u, a \rangle \le \langle v, a \rangle + R|u - v|$, so $\lvert M(u) - M(v) \rvert \le R|u - v|$, and the same holds for $m$. So $c$ is continuous. Also $M(-u) = -m(u)$, so $c(-u) = -c(u)$.
 
 Let $u(\theta) = (\cos\theta, \sin\theta)$. The sum formulas give $u(\theta + \frac{\pi}{3}) = u(\theta) + u(\theta + \frac{2\pi}{3})$. Put
 $$g(\theta) = c(u(\theta)) - c(u(\theta + \tfrac{\pi}{3})) + c(u(\theta + \tfrac{2\pi}{3})).$$
@@ -182,7 +182,7 @@ Now drop one point. If we drop $0$, only points of $Q$ remain, and a hyperplane 
 :::
 
 ::: solution exr:cvxh-steinitz
-First, $0 \in \operatorname{int}\operatorname{conv} A$ gives $\operatorname{pos} A = \mathbb{R}^n$. Indeed, $\operatorname{conv} A$ contains a ball about $0$ of some radius $\varepsilon$. For $v \ne 0$ the vector $\frac{\varepsilon}{2\lVert v \rVert}v$ is in $\operatorname{conv} A \subseteq \operatorname{pos} A$, and so is $v$.
+First, $0 \in \operatorname{int}\operatorname{conv} A$ gives $\operatorname{pos} A = \mathbb{R}^n$. Indeed, $\operatorname{conv} A$ contains a ball about $0$ of some radius $\varepsilon$. For $v \ne 0$ the vector $\frac{\varepsilon}{2|v|}v$ is in $\operatorname{conv} A \subseteq \operatorname{pos} A$, and so is $v$.
 
 Second, if $\operatorname{pos} B = \mathbb{R}^n$, then $0 \in \operatorname{int}\operatorname{conv} B$. If not, @lem:cvxh-point-separation gives $u \ne 0$ with $\langle u, x \rangle \ge 0$ on $\operatorname{conv} B$. Then $\langle u, x \rangle \ge 0$ on $\operatorname{pos} B = \mathbb{R}^n$, but $\langle u, -u \rangle < 0$.
 
