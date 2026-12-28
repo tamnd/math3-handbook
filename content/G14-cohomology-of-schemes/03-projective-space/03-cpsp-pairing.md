@@ -51,7 +51,7 @@ Let $\sigma = \delta(dx_0 \wedge \dots \wedge dx_n) = \sum_{i=0}^{n} (-1)^ix_i\,
 :::
 
 ::: proof
-We have $\theta(dt_i) = x_0^{-1}dx_i - x_0^{-2}x_i\,dx_0$. In the product of these $n$ elements $dx_0$ can occur once. So
+We have $\theta(dt_i) = x_0^{-1}dx_i - x_0^{-2}x_i\,dx_0$. In the product of these $n$ elements $dx_0$ can occur at most once. So
 $$ dt_1 \wedge \dots \wedge dt_n = x_0^{-n}\,dx_1 \wedge \dots \wedge dx_n - \sum_{i=1}^{n} x_0^{-n-1}x_i\,dx_1 \wedge \dots \wedge dx_0 \wedge \dots \wedge dx_n , $$
 where $dx_0$ stands at the place of $dx_i$. If we move it to the front, we get the factor $(-1)^{i-1}$. So the sum is $x_0^{-n-1}\sigma$. The left side is a basis of $\omega$ on $U_0$, and $x_0^{-n-1}$ is a basis of $\mathcal{O}(-n-1)$ there. So $g \mapsto g\sigma$ is an isomorphism over $U_0$.
 

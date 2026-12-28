@@ -53,7 +53,7 @@ Let $M \in \operatorname{GL}_r(k[t, t^{-1}])$. There are $P \in \operatorname{GL
 :::
 
 ::: proof
-The bundle of $M$ has a splitting type. Its bases give $P$ and $Q$. Here is a second proof of the existence. Let $d_i$ be the highest exponent of $t$ in row $i$, and let $v_i \in k^r$ be the vector of the coefficients of $t^{d_i}$ in this row.
+The bundle of $M$ has a splitting type. Its bases give $P$ and $Q$. Here is a second proof of the existence. Let $d_i$ be the highest exponent of $t$ in row $i$, and let $v_i \in k^r$ be the vector of the coefficients of $t^{d_i}$ in this row, the leading vector of the row.
 
 If $\sum c_iv_i = 0$ with $c \neq 0$, choose $j$ with $c_j \neq 0$ and $d_j$ as large as possible. Replace row $j$ by the sum of the $c_it^{d_j - d_i}$ times row $i$ over all $i$ with $c_i \neq 0$. This is a row operation over $k[t]$, and it makes $d_j$ smaller. We have $\det M = ut^e$ with $u \in k^\times$. The operation multiplies $\det M$ by $c_j$, so $e$ stays the same. Always $e \leq \sum d_i$. So the process stops.
 

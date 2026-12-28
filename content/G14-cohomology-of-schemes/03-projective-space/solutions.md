@@ -45,7 +45,7 @@ title: Solutions
 
 ::: answer chk:cpsp-bundles
 
-1. The rows have the degrees $1$ and $2$ and both the leading vector $(0, 1)$. Row 2 minus $t$ times row 1 is $(-t^{-1}, 0)$. Now the degrees are $1$ and $-1$, with independent vectors. The type is $(1, -1)$.
+1. The rows have the degrees $1$ and $2$, and both have the leading vector $(0, 1)$. Row 2 minus $t$ times row 1 is $(-t^{-1}, 0)$. Now the degrees are $1$ and $-1$, with independent vectors. The type is $(1, -1)$.
 2. The second differences are $0$ for $m = 0$, $2$ for $m = 1$ and $0$ for $m = 2$. For $m = -1$ the difference is $1$, since $h^0(\mathcal{E}(-3)) = 0$. So $a_i = 1$ occurs once and $a_i = -1$ twice. The type is $(1, -1, -1)$.
 3. The lift needs $H^1(\mathcal{E}(-a_i - 1)) = 0$, which is in the hypothesis only for $1 < n$. And $\mathcal{O}_H(a) \cong \mathcal{O}_H(b)$ gives $a = b$ only if $H$ is not a point.
 4. We need $a_2 \geq -1$. So the types are $(0, 0)$ and $(1, -1)$.
