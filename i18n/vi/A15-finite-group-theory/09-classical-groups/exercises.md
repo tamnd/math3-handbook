@@ -83,7 +83,7 @@ Cho $B$ là dạng thay phiên của $\mathrm{Sp}_{2m}(2)$, và cho $Q$ là mộ
 ::: exercise exr:liet-s8 {level=3}
 Cho $S_8 = \mathrm{O}_6^+(2)$ tác động lên $E_8$ như trong @thm:liet-a8.
 
-1. Cho một cách chia tám chữ thành hai tập, mỗi tập bốn chữ. Tìm các quỹ đạo của nhóm con ổn định của nó trên cả 35 cách chia. Những cách chia nào thẳng hàng với cách chia đã cho?
+1. Cho một cách chia tám chữ cái thành hai tập, mỗi tập bốn chữ cái. Tìm các quỹ đạo của nhóm con ổn định của nó trên cả 35 cách chia. Những cách chia nào thẳng hàng với cách chia đã cho?
 2. Chứng minh rằng có 30 không gian con hoàn toàn đẳng hướng có số chiều 3, và rằng một phép chuyển vị không giữ nguyên không gian con nào trong số đó.
 3. Chứng minh rằng $A_8$ tác động 2-bắc cầu trên một tập có 15 phần tử.
 :::

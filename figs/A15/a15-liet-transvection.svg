@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.89pt" height="229.93pt" viewBox="0 0 246.89 229.93">
 <!-- figure a15-liet-transvection from figs/A15/a15-liet-transvection.py, function transvection; fig:liet-transvection -->
-<metadata id="m3-figure">{"name": "a15-liet-transvection", "source": "figs/A15/a15-liet-transvection.py", "function": "transvection", "labels": ["fig:liet-transvection"], "sha256": "53e11ba9b2f819a76c1e28573f592bf90d588b6dcdc2b670fe4bf2bb2721c93b", "alt": "The 15 points of a pentagon with its corners, middle points of edges and inner points. The top corner a = 1000 is large. Three thick lines go through it, the two edges and the segment down to the middle of the opposite edge, and their seven points are marked. Four dashed arrows with two tips, one of them bent, join the eight other points in pairs: 0100 and 1100, 0101 and 1101, 0110 and 1110, 0111 and 1111."}</metadata>
+<metadata id="m3-figure">{"name": "a15-liet-transvection", "source": "figs/A15/a15-liet-transvection.py", "function": "transvection", "labels": ["fig:liet-transvection"], "sha256": "9efd4bca494ffa5ca36cabbf05fc879f76f73e1cc9a023e9cbe240870e7e4fed", "alt": "The 15 points of a pentagon with its corners, middle points of edges and inner points. The top corner a = 1000 is large. Three thick lines go through it, the two edges and the segment down to the middle of the opposite edge, and their seven points are black. Four dashed arrows with two tips, one of them bent, join the eight other points, which are colored, in pairs: 0100 and 1100, 0101 and 1101, 0110 and 1110, 0111 and 1111."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

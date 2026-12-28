@@ -2,7 +2,7 @@
 title: Forms over finite fields
 ---
 
-Over a finite field there are few forms: in each dimension one alternating form or none, one Hermitian form, and at most two quadratic forms up to a factor.
+Over a finite field there are few nondegenerate forms up to isometry: in each dimension one alternating form or none, one Hermitian form, and at most two quadratic forms.
 
 ## Three kinds of forms
 

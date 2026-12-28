@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A15-finite-group-theory/09-classical-groups/solutions.md
-source_hash: "f9103188"
+source_hash: "2ce010f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,14 +46,14 @@ reviewed_by: ""
 
 ::: answer chk:liet-orthogonal
 1. Định thức ấy là $(-1)^k$. Một phần tử của $\Omega_n^\varepsilon(q)$ là một tích các hoán tử, nên định thức của nó bằng 1.
-2. Đó là các tập con có một số chẵn chữ trong $\{1, 2, 3, 4\}$. Một tập có $Q = 0$ và có bốn chữ, khác tập đã cho và phần bù của nó, thì có hai chữ ở mỗi bên. Có $6 \cdot 6 = 36$ tập như thế, nên có 18 lớp.
-3. Chứng minh ấy dùng $4Q(v) \ne 0$ để thấy rằng một trong hai vectơ $w - v$ và $w + v$ không đẳng hướng. Với $q$ chẵn, hai vectơ này bằng nhau, và cả hai có thể đẳng hướng. Hơn nữa, $\{v\}^\perp$ chứa $v$, nên nó không phải là một phần bù của $\langle v \rangle$.
+2. Đó là các tập con chứa một số chẵn các chữ cái trong $\{1, 2, 3, 4\}$. Một tập có $Q = 0$ và có bốn chữ cái, khác tập đã cho và phần bù của nó, thì có hai chữ cái ở mỗi bên. Có $6 \cdot 6 = 36$ tập như thế, nên có 18 lớp.
+3. Chứng minh ấy dùng $4Q(v) \ne 0$ để thấy rằng ít nhất một trong hai vectơ $w - v$ và $w + v$ không đẳng hướng. Với $q$ chẵn, hai vectơ này bằng nhau, và cả hai có thể đẳng hướng. Hơn nữa, $\{v\}^\perp$ chứa $v$, nên nó không phải là một phần bù của $\langle v \rangle$.
 :::
 
 ::: answer chk:liet-families
 1. $15 \cdot 3 = 45$. Trong hình, một cờ là một điểm cùng với một đường thẳng đi qua nó.
 2. $8^2 \cdot 65 \cdot 7 = 29120$. Số này không chia hết cho 3, vì tổng các chữ số của nó là 14.
-3. Các số là 2 và 6. Ta chờ đợi rằng $W$ có cấp $2 \cdot 6 = 12$, và điều này đúng: nó là một nhóm nhị diện.
+3. Các số là 2 và 6. Ta dự đoán rằng $W$ có cấp $2 \cdot 6 = 12$, và điều này đúng: nó là một nhóm nhị diện.
 :::
 
 ::: answer chk:liet-computing
@@ -159,7 +159,7 @@ Theo @prop:liet-type với $D = \{0\}$, hai loại bằng nhau khi và chỉ khi
 :::
 
 ::: solution exr:liet-s8
-1. Cho $Y$ là một tập gồm bốn chữ. Một cách chia $\{Z, I \setminus Z\}$ khác cách chia đã cho thì có $|Y \cap Z| = 2$, hoặc $|Y \cap Z| \in \{1, 3\}$. Trong trường hợp thứ nhất có $6 \cdot 6/2 = 18$ cách chia, trong trường hợp thứ hai có $4 \cdot 4 = 16$. Nhóm con ổn định chứa mọi hoán vị biến $Y$ thành chính nó, nên nó bắc cầu trên cả hai tập cách chia. Các cách chia thuộc trường hợp thứ nhất là các cách chia thẳng hàng, vì $B(Y, Z) = |Y \cap Z| \bmod 2$. Vậy các độ dài là $1, 18, 16$.
+1. Cho $Y$ là một tập gồm bốn chữ cái. Một cách chia $\{Z, I \setminus Z\}$ khác cách chia đã cho thì có $|Y \cap Z| = 2$, hoặc $|Y \cap Z| \in \{1, 3\}$. Trong trường hợp thứ nhất có $6 \cdot 6/2 = 18$ cách chia, trong trường hợp thứ hai có $4 \cdot 4 = 16$. Nhóm con ổn định chứa mọi hoán vị biến $Y$ thành chính nó, nên nó bắc cầu trên cả hai tập cách chia. Các cách chia thuộc trường hợp thứ nhất là các cách chia thẳng hàng, vì $B(Y, Z) = |Y \cap Z| \bmod 2$. Vậy các độ dài là $1, 18, 16$.
 2. Ta đếm các cờ gồm một điểm đẳng hướng, một mặt phẳng hoàn toàn đẳng hướng và một không gian con hoàn toàn đẳng hướng có số chiều 3. Có 35 điểm $x$. Không gian $x^\perp/x$ ứng với $\mathrm{O}_4^+(2)$ và có 9 điểm đẳng hướng. Với mỗi điểm trong số này, không gian thương tiếp theo ứng với $\mathrm{O}_2^+(2)$ và có 2 điểm đẳng hướng. Vậy có $35 \cdot 9 \cdot 2 = 630$ cờ. Một không gian có số chiều 3 trên $\mathbb{F}_2$ có $7 \cdot 3 = 21$ cờ. Vậy có $630/21 = 30$ không gian con $T$. Cho $s$ là phép phản xạ ứng với một vectơ $a$ có $Q(a) = 1$, và giả sử $sT = T$. Với $t \in T$, ta được $B(a, t)a \in T$. Vì $a \notin T$, mọi $B(a, t)$ đều bằng 0. Nhưng khi đó $T + \langle a \rangle$ nằm trong $T^\perp$, một không gian có số chiều 3 giống như $T$. Đây là một mâu thuẫn. Theo @thm:liet-a8, các phép chuyển vị là những phép phản xạ như thế.
 3. Theo @thm:liet-a8, $A_8 \cong \mathrm{SL}_4(2)$. Theo @lem:pslq-points, nhóm này tác động 2-bắc cầu trên 15 điểm của $\mathbb{F}_2^4$. Nói theo $E_8$, tập này gồm 15 trong 30 không gian con, cụ thể là các $T_v = \{v \wedge w : w \in \mathbb{F}_2^4\}$.
 :::
@@ -173,7 +173,7 @@ Thật ra hai hình học này đẳng cấu với nhau, và hai nhóm cũng v�
 :::
 
 ::: solution exr:liet-ranks
-Chương trình của chúng tôi lấy sáu phép đẳng cự ngẫu nhiên, cho chúng tác động lên các điểm đẳng hướng, và tính các quỹ đạo của nhóm con giữ cố định một điểm. Một số kết quả nằm trong bảng.
+Chương trình của ta lấy sáu phép đẳng cự ngẫu nhiên, cho chúng tác động lên các điểm đẳng hướng, và tính các quỹ đạo của nhóm con giữ cố định một điểm. Một số kết quả nằm trong bảng.
 
 | nhóm | độ dài | nhóm | độ dài |
 | --- | --- | --- | --- |

@@ -52,7 +52,7 @@ Nếu $n = 3$, thì $q \ge 3$, và có một $\gamma \ne 0$ với $N(\gamma) \ne
 Để chứng minh khẳng định, cho $u, u'$ là các vectơ đơn vị trong $\{v\}^\perp$. Nếu chúng tỉ lệ với nhau hoặc sinh ra một mặt phẳng không suy biến, thì Bước 1 trong không gian $\{v\}^\perp$ chuyển $u$ thành $u'$ và giữ cố định $v$. Nếu không, ta có thể giả sử $u' = u + r$ như trong Bước 2, với $r$ đẳng hướng và trực giao với $u$ và $v$. Ta viết ra một phần tử của $T$ cho việc này. Ta đang ở đặc số 2, và $c = 1$ thỏa mãn $c + \bar c = 0$. Nếu $y$ đẳng hướng và $B(r, y) = 0$, thì $r + y$ cũng đẳng hướng, và $s_y = t_{r+y,1}t_{y,1}t_{r,1}$ là ánh xạ $x \mapsto x + B(y, x)r + B(r, x)y$. Thật vậy, ba vectơ này đôi một trực giao. Vậy $s_y(x) - x$ là tổng của $B(r, x)r$, $B(y, x)y$ và $B(r + y, x)(r + y)$. Cho $\omega \in \mathbb{F}_4$ với $\omega^2 = \omega + 1$, nên $\bar\omega = \omega + 1$ và $N(\omega) = 1$. Các vectơ $y_1 = \omega u + v$ và $y_2 = \bar\omega u + v$ đẳng hướng và trực giao với $r$. Từ $B(r, u) = B(r, v) = 0$, ta được $s_{y_1}s_{y_2}(v) = v + (1 + 1)r = v$ và $s_{y_1}s_{y_2}(u) = u + (\bar\omega + \omega)r = u + r$. Vậy $s_{y_1}s_{y_2}$ là phần tử của $T_v$ mà ta cần.
 :::
 
-Trường hợp $(3, 2)$ thật sự là một ngoại lệ. Trong $\mathrm{SU}_3(2)$, một nhóm cấp 216, các phép co dịch chỉ sinh ra một nhóm con cấp 54. Các phép kiểm thử trong chương trình của chúng tôi tính ra con số này, và @exr:liet-psu32 cho thấy nhóm này giải được.
+Trường hợp $(3, 2)$ thật sự là một ngoại lệ. Trong $\mathrm{SU}_3(2)$, một nhóm cấp 216, các phép co dịch chỉ sinh ra một nhóm con cấp 54. Các phép kiểm thử trong chương trình của ta tính ra con số này, và @exr:liet-psu32 cho thấy nhóm này giải được.
 
 ## Các nhóm đơn
 
@@ -90,7 +90,7 @@ Nhóm $\mathrm{SU}_3(3) = \mathrm{PSU}_3(3)$ cấp 6048 là 2-bắc cầu trên 
 :::
 
 ::: figure fig:liet-unitary {fig=a15-liet-unitary width=0.92}
-Tất cả 28 điểm đẳng hướng với $q = 3$, nằm trên bốn vòng tròn, mỗi vòng có bảy điểm, sao cho phép quay $1/7$ vòng tròn ứng với một phần tử cấp 7 của $\mathrm{SU}_3(3)$. Mỗi bức trong chín bức tranh cho thấy một cát tuyến dưới dạng một tứ giác với bốn điểm của nó. Các ảnh của chín cát tuyến này qua các phép quay là toàn bộ 63 cát tuyến.
+Tất cả 28 điểm đẳng hướng với $q = 3$, nằm trên bốn vòng tròn, mỗi vòng có bảy điểm, sao cho phép quay $1/7$ vòng tròn ứng với một phần tử cấp 7 của $\mathrm{SU}_3(3)$. Mỗi hình trong chín hình cho thấy một cát tuyến dưới dạng một tứ giác với bốn điểm của nó. Các ảnh của chín cát tuyến này qua các phép quay là toàn bộ 63 cát tuyến.
 :::
 
 ::: check chk:liet-unitary

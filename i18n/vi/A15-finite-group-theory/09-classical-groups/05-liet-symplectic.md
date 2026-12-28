@@ -22,7 +22,7 @@ $$
 $$ {#eq:liet-sp-rules}
 Vậy với một điểm $x = \langle a \rangle$, tập $A_x = \{\tau_{a,c} : c \in \mathbb{F}_q\}$ là một nhóm abel cấp $q$. Nó chỉ phụ thuộc vào $x$, và $gA_xg^{-1} = A_{gx}$. Do đó $A_x$ là một nhóm con chuẩn tắc của nhóm con ổn định của $x$.
 
-@fig:liet-transvection cho một ví dụ với $q = 2$. Phép co dịch này đổi chỗ $v$ và $v + a$ với tám điểm nằm ngoài $\{a\}^\perp$.
+@fig:liet-transvection cho một ví dụ với $q = 2$. Với mỗi điểm $v$ trong tám điểm nằm ngoài $\{a\}^\perp$, phép co dịch này đổi chỗ $v$ và $v + a$.
 
 ::: figure fig:liet-transvection {fig=a15-liet-transvection width=0.72}
 Phép co dịch $v \mapsto v + B(a, v)a$ trên 15 điểm của $\mathbb{F}_2^4$ với $a = 1000$. Điểm lớn là tâm $a$. Ba đường thẳng đi qua $a$ được vẽ đậm, và bảy điểm của chúng đứng yên. Các mũi tên nối bốn cặp điểm được đổi chỗ cho nhau.

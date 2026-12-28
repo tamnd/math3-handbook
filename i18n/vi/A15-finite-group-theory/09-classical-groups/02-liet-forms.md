@@ -1,12 +1,12 @@
 ---
 title: "Các dạng trên trường hữu hạn"
 source: content/A15-finite-group-theory/09-classical-groups/02-liet-forms.md
-source_hash: "4cfe871b"
+source_hash: "842f24ef"
 translator: agent
 reviewed_by: ""
 ---
 
-Trên một trường hữu hạn chỉ có ít dạng: trong mỗi số chiều có một dạng thay phiên hoặc không có dạng thay phiên nào, có một dạng Hermite, và có nhiều nhất hai dạng toàn phương, sai khác một nhân tử.
+Trên một trường hữu hạn chỉ có ít dạng không suy biến, sai khác phép đẳng cự: trong mỗi số chiều có một dạng thay phiên hoặc không có dạng thay phiên nào, có một dạng Hermite, và có nhiều nhất hai dạng toàn phương.
 
 ## Ba loại dạng
 
@@ -60,7 +60,7 @@ Trên $\mathbb{F}_3^2$, dạng $x^2 - y^2 = (x - y)(x + y)$ có năm không đi�
 :::
 
 ::: figure fig:liet-forms {fig=a15-liet-forms width=0.9}
-Hai dạng toàn phương trên mặt phẳng $\mathbb{F}_5^2$. Mỗi ô chứa giá trị của dạng tại điểm $(x, y)$. Bên trái: $x^2 - y^2$ bằng 0 trên hai đường thẳng, và ta được 9 không điểm. Bên phải: $x^2 - 2y^2$ chỉ bằng 0 tại gốc, vì 2 không phải là một bình phương modulo 5.
+Hai dạng toàn phương trên mặt phẳng $\mathbb{F}_5^2$. Mỗi ô chứa giá trị của dạng tại điểm $(x, y)$. Bên trái: $x^2 - y^2$ bằng 0 trên hai đường thẳng, và ta được 9 không điểm. Bên phải: $x^2 - 2y^2$ chỉ bằng 0 tại gốc tọa độ, vì 2 không phải là một bình phương modulo 5.
 :::
 
 Trên mỗi $\mathbb{F}_q$ đều có một mặt phẳng không đẳng hướng. *Chuẩn* $N(z) = z\bar z = z^{q+1}$ biến $\mathbb{F}_{q^2}$ vào $\mathbb{F}_q$. Trên không gian $\mathbb{F}_{q^2}$ có số chiều 2 trên $\mathbb{F}_q$, nó là một dạng toàn phương, với dạng cực $z\bar w + \bar zw$. Nó chỉ bằng 0 tại $z = 0$. Chuẩn biến $\mathbb{F}_{q^2}^\times$ lên toàn bộ $\mathbb{F}_q^\times$. Theo @prop:fab-field-cyclic, nhóm $\mathbb{F}_{q^2}^\times$ là cyclic cấp $(q - 1)(q + 1)$, nên hạt nhân của $z \mapsto z^{q+1}$ có $q + 1$ phần tử và ảnh có $q - 1$ phần tử.

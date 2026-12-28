@@ -19,7 +19,7 @@ Cho $G = \mathrm{Sp}_{2m}(q)$, trong đó $q$ là một lũy thừa của số n
 
 1. $G$ bắc cầu trên các cờ đẳng hướng đầy đủ, và số các cờ này là $\prod_{i=1}^m\dfrac{q^{2i} - 1}{q - 1}$.
 2. Nhóm con ổn định của một cờ như thế có cấp $q^{m^2}(q - 1)^m$. Nó có một nhóm con chuẩn tắc cấp $q^{m^2}$, và nhóm con này là một $p$-nhóm con Sylow của $G$. Mỗi $p$-nhóm con của $G$ giữ cố định một cờ đẳng hướng đầy đủ.
-3. Các phần tử của $G$ giữ nguyên một khung hoán vị $2m$ điểm của khung, và các hoán vị này tạo thành một nhóm $W$ cấp $2^mm!$. Nhóm này chính quy trên các cờ thuộc khung.
+3. Nhóm con gồm các phần tử của $G$ giữ nguyên một khung tác động lên $2m$ điểm của khung như một nhóm hoán vị $W$ cấp $2^mm!$. Nhóm này chính quy trên các cờ thuộc khung.
 :::
 
 ::: proof
@@ -31,7 +31,7 @@ Với phần 3, trong khung, $\langle e_i \rangle$ và $\langle f_i \rangle$ kh�
 :::
 
 ::: figure fig:liet-frame {fig=a15-liet-frame width=0.55}
-Khung của $\mathrm{Sp}_4(q)$. Các điểm đặc là bốn điểm của khung, và các điểm rỗng là bốn mặt phẳng hoàn toàn đẳng hướng của nó. Mỗi cạnh là một cờ. Cạnh được đánh dấu là cờ $\langle e_1 \rangle \subset \langle e_1, e_2 \rangle$. Các đường nét đứt là trục của hai phép phản xạ chuyển cạnh này tới hai cạnh bên cạnh nó.
+Khung của $\mathrm{Sp}_4(q)$. Các điểm đặc là bốn điểm của khung, và các điểm rỗng là bốn mặt phẳng hoàn toàn đẳng hướng của nó. Mỗi cạnh là một cờ. Cạnh được đánh dấu là cờ $\langle e_1 \rangle \subset \langle e_1, e_2 \rangle$. Các đường nét đứt là trục của hai phép phản xạ chuyển cạnh này tới hai cạnh kề với nó.
 :::
 
 ::: example ex:liet-octagon (Hình bát giác)
@@ -92,5 +92,5 @@ Mỗi nhóm đơn hữu hạn là một nhóm cyclic cấp nguyên tố, một n
 ::: check chk:liet-families
 1. Không gian của $\mathrm{Sp}_4(2)$ có bao nhiêu cờ đẳng hướng đầy đủ? So sánh với hình của Mục 9.1.
 2. Cấp của ${}^2B_2(8)$ là bao nhiêu? Nó có chia hết cho 3 không?
-3. Những số $d$ nào ứng với $G_2$, và bạn chờ đợi nhóm $W$ của nó có cấp bao nhiêu?
+3. Những số $d$ nào ứng với $G_2$, và bạn dự đoán nhóm $W$ của nó có cấp bao nhiêu?
 :::

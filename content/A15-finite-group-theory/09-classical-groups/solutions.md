@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:liet-orthogonal
 1. It is $(-1)^k$. An element of $\Omega_n^\varepsilon(q)$ is a product of commutators, so its determinant is 1.
 2. Those with an even number of letters in $\{1, 2, 3, 4\}$. A set with $Q = 0$ and four letters, other than the given one and its complement, has two letters on each side. There are $6 \cdot 6 = 36$ such sets, so 18 classes.
-3. The proof uses $4Q(v) \ne 0$ to see that one of the vectors $w - v$ and $w + v$ is not isotropic. For even $q$ the two vectors are equal, and both can be isotropic. Also $\{v\}^\perp$ contains $v$, so it is not a complement of $\langle v \rangle$.
+3. The proof uses $4Q(v) \ne 0$ to see that at least one of the vectors $w - v$ and $w + v$ is not isotropic. For even $q$ the two vectors are equal, and both can be isotropic. Also $\{v\}^\perp$ contains $v$, so it is not a complement of $\langle v \rangle$.
 :::
 
 ::: answer chk:liet-families

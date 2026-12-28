@@ -35,7 +35,7 @@ Vậy $|G| = 15 \cdot 8 \cdot 3 \cdot 2 = 720$.
 
 Phép đếm này là khuôn mẫu cho cả chương. Ta chọn lần lượt các *cặp hyperbolic (hyperbolic pair)* như $(e_1, f_1)$, và mỗi lần chọn để lại một không gian nhỏ hơn cùng loại. Trong trường hợp tổng quát, ta phải biết những dạng nào có thể xuất hiện, và không gian nhỏ hơn không được phụ thuộc vào cách chọn. Mục 9.2 và Mục 9.3 cho cả hai điều này.
 
-Con số 720 còn có một lý do thứ hai. Lấy 15 cặp của sáu chữ làm điểm, và nối hai cặp nếu chúng rời nhau. Khi đó các đường thẳng là 15 cách chia sáu chữ thành ba cặp, và mỗi cặp nằm trong ba cách chia. Bức tranh này nhận $6! = 720$ hoán vị của các chữ làm phép đối xứng. Mục 9.7 cho ánh xạ giữa hai bức tranh.
+Con số 720 còn có một lý do thứ hai. Lấy 15 cặp của sáu chữ cái làm điểm, và nối hai cặp nếu chúng rời nhau. Khi đó các đường thẳng là 15 cách chia sáu chữ cái thành ba cặp, và mỗi cặp nằm trong ba cách chia. Bức tranh này nhận $6! = 720$ hoán vị của các chữ cái làm phép đối xứng. Mục 9.7 cho ánh xạ giữa hai bức tranh.
 
 ::: example ex:liet-linear (Các phép đối xứng là tuyến tính)
 Cho $g$ là một hoán vị của 15 điểm biến đường thẳng thành đường thẳng, và đặt thêm $g(0) = 0$. Ta có $B(gx, gy) = B(x, y)$ với mọi $x, y$. Đặt $d = g(x + y) - g(x) - g(y)$. Khi đó $B(d, g(z)) = B(x + y, z) - B(x, z) - B(y, z) = 0$ với mọi $z$. Ở đây $g(z)$ chạy qua toàn bộ $V$, và chỉ có vectơ 0 cho giá trị 0 với mọi vectơ. Vậy $g(x + y) = g(x) + g(y)$, và $g$ là tuyến tính.

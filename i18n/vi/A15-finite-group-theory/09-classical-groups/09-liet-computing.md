@@ -50,7 +50,7 @@ for i := range f.N {
 Với một dạng thay phiên, mọi nghiệm đều có giá trị đúng, còn với các dạng khác thì trong $q$ nghiệm có khoảng một nghiệm như thế. Vậy trong mỗi bước, một vài lần thử là đủ.
 
 ::: example ex:liet-average (Kiểm thử bộ sinh ngẫu nhiên)
-Theo @thm:act-burnside, số vectơ bất động trung bình của các phần tử của $G$ là số quỹ đạo của $G$ trên $V$. Với $\mathrm{Sp}_{2m}(q)$ có hai quỹ đạo, là $\{0\}$ và phần còn lại. Với $\mathrm{O}_6^+(2)$ có ba quỹ đạo: $0$, 35 vectơ đẳng hướng và 28 vectơ khác. Với 20000 phần tử ngẫu nhiên, chương trình của chúng tôi tìm được các số trung bình 2.022 cho $\mathrm{Sp}_6(2)$ và 2.995 cho $\mathrm{O}_6^+(2)$.
+Theo @thm:act-burnside, số vectơ bất động trung bình của các phần tử của $G$ là số quỹ đạo của $G$ trên $V$. Với $\mathrm{Sp}_{2m}(q)$ có hai quỹ đạo, là $\{0\}$ và phần còn lại. Với $\mathrm{O}_6^+(2)$ có ba quỹ đạo: $0$, 35 vectơ đẳng hướng và 28 vectơ khác. Với 20000 phần tử ngẫu nhiên, chương trình của ta tìm được các số trung bình 2.022 cho $\mathrm{Sp}_6(2)$ và 2.995 cho $\mathrm{O}_6^+(2)$.
 :::
 
 Các phép kiểm thử của gói chương trình so sánh @lem:liet-isotropic-count và @thm:liet-forms với các danh sách đầy đủ, cho mọi dạng chính tắc có nhiều nhất 729 vectơ. Chúng cũng tính cấp của các nhóm do các phép co dịch và các phép phản xạ sinh ra, bằng thuật toán Schreier-Sims (@alg:alt-schreier-sims).

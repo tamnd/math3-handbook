@@ -2,12 +2,12 @@
 
 from mhb.figlib import FULL, figure
 
-UPPER = ["A_n", "B_n", "C_n", "D_n", "E_6", "E_7", "E_8", "F_4", "G_2"]
-LOWER = [("A_n", r"{}^2\!A_n", "1959", 0), ("B_n", r"{}^2\!B_2", "1960", 0), ("D_n", r"{}^2\!D_n", "1959", 0), ("D_n", r"{}^3\!D_4", "1959", 1), ("E_6", r"{}^2\!E_6", "1959", 0),
+UPPER = ["A_m", "B_m", "C_m", "D_m", "E_6", "E_7", "E_8", "F_4", "G_2"]
+LOWER = [("A_m", r"{}^2\!A_m", "1959", 0), ("B_m", r"{}^2\!B_2", "1960", 0), ("D_m", r"{}^2\!D_m", "1959", 0), ("D_m", r"{}^3\!D_4", "1959", 1), ("E_6", r"{}^2\!E_6", "1959", 0),
          ("F_4", r"{}^2\!F_4", "1961", 0), ("G_2", r"{}^2\!G_2", "1961", 0)]
 assert len(UPPER) + len(LOWER) == 16
-ALT = ("Two rows of boxes. Upper row, with the year 1955 on its left: A_n, B_n, C_n, D_n, E_6, E_7, E_8, F_4, G_2. Lower boxes, joined to the box above them: 2A_n with 1959 below "
-       "A_n, 2B_2 with 1960 below B_n, 2D_n and under it 3D_4 with 1959 below D_n, 2E_6 with 1959 below E_6, 2F_4 with 1961 below F_4, and 2G_2 with 1961 below G_2.")
+ALT = ("Two rows of boxes. Upper row, with the year 1955 on its left: A_m, B_m, C_m, D_m, E_6, E_7, E_8, F_4, G_2. Lower boxes, joined to the box above them: 2A_m with 1959 below "
+       "A_m, 2B_2 with 1960 below B_m, 2D_m and under it 3D_4 with 1959 below D_m, 2E_6 with 1959 below E_6, 2F_4 with 1961 below F_4, and 2G_2 with 1961 below G_2.")
 
 
 @figure("a15-liet-families", size=(FULL, 2.0), alt=ALT)

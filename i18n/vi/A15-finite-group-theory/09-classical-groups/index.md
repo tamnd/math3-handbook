@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Sáu chữ có 15 cặp, chẳng hạn $\{1, 2\}$. Có 15 cách chia sáu chữ thành ba cặp, chẳng hạn $\{1,2\}, \{3,4\}, \{5,6\}$. Bây giờ lấy 15 vectơ khác không của $\mathbb{F}_2^4$ và dạng $B(x, y) = x_1y_2 + x_2y_1 + x_3y_4 + x_4y_3$. Dạng này bằng 0 trên 15 mặt phẳng. Hai bức tranh là một, và đó là @fig:liet-opening. Nhóm đối xứng của nó có $720 = 6!$ phần tử. Vì sao một nhóm ma trận lại biết đến sáu chữ?
+Sáu chữ cái có 15 cặp, chẳng hạn $\{1, 2\}$. Có 15 cách chia sáu chữ cái thành ba cặp, chẳng hạn $\{1,2\}, \{3,4\}, \{5,6\}$. Bây giờ lấy 15 vectơ khác không của $\mathbb{F}_2^4$ và dạng $B(x, y) = x_1y_2 + x_2y_1 + x_3y_4 + x_4y_3$. Dạng này bằng 0 trên 15 mặt phẳng. Hai bức tranh là một, và đó là @fig:liet-opening. Nhóm đối xứng của nó có $720 = 6!$ phần tử. Vì sao một nhóm ma trận lại biết đến sáu chữ cái?
 
 ::: figure fig:liet-opening {fig=a15-liet-opening width=0.72}
 Các điểm là 15 vectơ khác không của $\mathbb{F}_2^4$, và các đường thẳng là 15 mặt phẳng mà trên đó dạng $B$ bằng 0: năm cạnh, năm đoạn thẳng đi qua một đỉnh và năm cung. Mỗi đường thẳng có ba điểm, và mỗi điểm nằm trên ba đường thẳng. Đường thẳng được đánh dấu gồm $1000$, $0010$ và $1010$.

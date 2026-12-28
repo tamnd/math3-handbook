@@ -87,7 +87,7 @@ Các cách chọn trong chứng minh. Ở trên: với $\mathrm{Sp}_4(3)$, có $
 Mục 9.7 giải thích $6!$ và $8!$. Với $q$ chẵn, cấp của $\mathrm{O}_{2m+1}(q)$ và cấp của $\mathrm{Sp}_{2m}(q)$ bằng nhau. Bước 5 trong chứng minh của @thm:liet-witt cho lý do: $g \mapsto \tilde g$ là một đẳng cấu giữa hai nhóm.
 :::
 
-Các cấp cũng đếm được các dạng. Số các dạng cùng loại trên một không gian cố định bằng $|\mathrm{GL}_n(q)|$ chia cho cấp của nhóm đẳng cự. Trên $\mathbb{F}_2^2$ có $6/2 = 3$ dạng toàn phương loại $+$ và $6/6 = 1$ dạng loại $-$, như trong @ex:liet-two-planes.
+Từ các cấp này, ta cũng đếm được số các dạng. Số các dạng cùng loại trên một không gian cố định bằng $|\mathrm{GL}_n(q)|$ chia cho cấp của nhóm đẳng cự. Trên $\mathbb{F}_2^2$ có $6/2 = 3$ dạng toàn phương loại $+$ và $6/6 = 1$ dạng loại $-$, như trong @ex:liet-two-planes.
 
 ::: check chk:liet-orders
 1. Một dạng Hermite không suy biến trên $\mathbb{F}_4^3$ có bao nhiêu điểm đẳng hướng? Cấp của $\mathrm{PSU}_3(2)$ là bao nhiêu?
