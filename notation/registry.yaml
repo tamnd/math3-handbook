@@ -457,6 +457,8 @@ symbols:
         meaning: 'the free monoidal category on a set S, as \mathcal{F}(S)'
       - scope: G13/08-quasi-coherent-sheaves
         meaning: 'the twist of a sheaf of modules on a closed subscheme of projective space, its tensor product with the twisting sheaf, as \mathcal{F}(m)'
+      - scope: G14/04-finiteness-and-vanishing
+        meaning: 'the twist of a coherent sheaf on a projective scheme by the twisting sheaf, as \mathcal{F}(m)'
       - scope: N15/09-coherent-sheaves
         meaning: 'the fiber \mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x of the sheaf \mathcal{F} at x, as \mathcal{F}(x)'
   - latex: 'C(.)'
@@ -3163,6 +3165,9 @@ symbols:
         meaning: 'a bicharacter of an abelian group, the factor of a braiding on graded spaces, as \chi(a, b)'
       - scope: G14/03-projective-space
         meaning: 'the Euler characteristic of a sheaf, the alternating sum of the numbers h^i, as \chi(\mathcal{O}(m))'
+      - scope: G14/04-finiteness-and-vanishing
+        meaning: 'the Euler characteristic of a coherent sheaf on a proper scheme over a field, the alternating sum of the numbers h^i, as \chi(\mathcal{F}) or \chi(X, \mathcal{F})'
+        concept: euler-characteristic-of-sheaf
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -14979,6 +14984,8 @@ symbols:
     local:
       - scope: G14/03-projective-space
         meaning: 'the dimension over the field k of the cohomology of degree i of a sheaf, as h^i(\mathcal{F}) or h^i(X, \mathcal{F})'
+      - scope: G14/04-finiteness-and-vanishing
+        meaning: 'the dimension over the field k of the cohomology of degree i of a sheaf, as h^i(\mathcal{F}) or h^i(X, \mathcal{F})'
   # D5 Coding Theory, Chapter 8
   - latex: 't'
     meaning: the unique decoding radius
@@ -15523,6 +15530,9 @@ symbols:
   - latex: 'S_m'
     meaning: the part of degree m of the ring S = k[x, y, z], the forms of degree m with 0
     volume: G7
+    local:
+      - scope: G14/04-finiteness-and-vanishing
+        meaning: 'the space of the forms of degree m in the variables x_0, ..., x_n of projective space, with 0'
   - latex: 'A_m'
     meaning: the part of degree m of a graded ring A
     volume: G7
@@ -21280,4 +21290,19 @@ symbols:
   - latex: '\mathcal{K}_p'
     meaning: 'the term of degree p of the Koszul complex on projective space, the exterior power \Lambda^p V tensored with \mathcal{O}(-p)'
     concept: bott-formula
+    volume: G14
+  # G14 Cohomology of Schemes, Chapter 4
+  - latex: 'M_{\geq e}'
+    meaning: 'the part of a graded module M in the degrees m with m \geq e, a graded submodule'
+    volume: G14
+  - latex: '\Gamma_{\geq e}(.)'
+    meaning: 'the sum of all H^0(P, \mathcal{F}(m)) with m \geq e, a graded module'
+    volume: G14
+  - latex: 'p_a(.)'
+    meaning: 'the arithmetic genus of a proper scheme X over a field, (-1)^n(\chi(\mathcal{O}_X) - 1) for dimension n'
+    concept: arithmetic-genus
+    volume: G14
+  - latex: '\operatorname{reg}\mathcal{F}'
+    meaning: 'the Castelnuovo-Mumford regularity of a coherent sheaf on projective space over a field'
+    concept: castelnuovo-mumford-regularity
     volume: G14

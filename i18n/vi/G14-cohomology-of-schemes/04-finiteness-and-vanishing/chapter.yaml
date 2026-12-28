@@ -1,0 +1,9 @@
+title: "Các định lý hữu hạn và triệt tiêu của Serre"
+budget: 38
+concepts: [serre-finiteness-theorem, serre-vanishing-theorem, projectively-normal, devissage, euler-characteristic-of-sheaf, arithmetic-genus, castelnuovo-mumford-regularity]
+figures: [g14-sfin-skew, g14-sfin-quartic, g14-sfin-induction, g14-sfin-graded, g14-sfin-chow, g14-sfin-genus, g14-sfin-regularity]
+sources: [serre1955, grothendieck1961, mumford1966, eisenbud1995, grusonlazarsfeldpeskine1983, giaimo2006, nitsure2005, kleiman2005, hartshorne1977, stacksproject2026, vakil2025, mathlib2026]
+source: content/G14-cohomology-of-schemes/04-finiteness-and-vanishing/chapter.yaml
+source_hash: "f30e630b"
+translator: agent
+reviewed_by: ""

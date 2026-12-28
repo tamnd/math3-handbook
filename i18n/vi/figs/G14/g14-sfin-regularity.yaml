@@ -1,0 +1,4 @@
+# The labels of figs/G14/g14-sfin-regularity.py in Vietnamese.
+'twist': 'phép xoắn'
+alt:
+  g14-sfin-regularity: "Một bảng với các hàng i = 1, 2, 3 và các cột từ -5 đến 5. Hàng 1 có một số, là số 1 ở cột 1. Hàng 2 có các số 19, 15, 11, 7, 3 ở các cột -5 đến -1. Hàng 3 có các số 4 và 1 ở các cột -5 và -4. Một đường thẳng ghi m = 3 đi qua các cột 2, 1, 0 của các hàng 1, 2, 3 và không gặp số nào. Một đường thẳng nét đứt ghi m = 2 đi qua các cột 1, 0, -1 và gặp số 1 ở hàng 1."
