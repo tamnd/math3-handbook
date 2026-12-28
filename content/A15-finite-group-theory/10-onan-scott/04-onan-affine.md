@@ -23,7 +23,7 @@ This fits @lem:onan-maximal-invariant. The group $V$ is regular, so $G$ is primi
 2. The action on $G/M$ is primitive by @cor:prim-maximal. Let $R \ne 1$ be a normal subgroup of $G$. If $R \cap \operatorname{Inn}(T) = 1$, then $R$ centralizes $\operatorname{Inn}(T)$ by @lem:sdp-commute. By @eq:gfit-inner-conjugate an automorphism that commutes with all $c_t$ satisfies $c_{\alpha(t)} = c_t$, so $\alpha(t) = t$ for all $t$. This gives $R = 1$, a contradiction. So $R \cap \operatorname{Inn}(T) \ne 1$, and $R$ contains the simple group $\operatorname{Inn}(T)$. Hence $\operatorname{Inn}(T)$ is the only minimal normal subgroup, and it is the socle. The kernel of the action is a normal subgroup inside $M$. It does not contain $\operatorname{Inn}(T)$, so it is $1$.
 :::
 
-A primitive group is of *almost simple type* if its socle is a nonabelian simple group. The theorem translates the search for these groups into the search for the maximal subgroups of the almost simple groups. It gives no list. For a single simple group this can be a long piece of work, and Chapter 11 says what is known.
+A primitive group is of *almost simple type* if its socle is a nonabelian simple group. The theorem translates the search for these groups into the search for the maximal subgroups of the almost simple groups. It gives no list. For a single simple group this can be a long piece of work, and Chapter 11 gives the answer only for subgroups whose index is a power of a prime.
 
 Part 2 needs that $M$ does not contain $\operatorname{Inn}(T)$. The group $M = A_5$ is maximal in $S_5$, but the action of $S_5$ on its two cosets is not faithful.
 
