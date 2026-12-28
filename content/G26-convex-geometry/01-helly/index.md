@@ -6,7 +6,7 @@ Draw some convex sets in the plane, and suppose that each three of them have a c
 
 The three theorems take only a few lines each, but they have many uses. With them we find a centre point of a finite set of points, the smallest ball around a set of given diameter, and lines that meet a family of segments. Then we separate convex sets by hyperplanes, and we write a compact convex set as the hull of its extreme points. The last section adds colours to Carathéodory's theorem and proves Tverberg's theorem, which splits many points into many parts.
 
-All sets in this chapter lie in $\mathbb{R}^n$ with the inner product $\langle x, y \rangle$ and the norm $\lVert x \rVert$. We take $n \ge 1$. In $\mathbb{R}^0$ there is only one point, and all statements are true and empty there.
+All sets in this chapter lie in $\mathbb{R}^n$ with the inner product $\langle x, y \rangle$ and the norm $\lVert x \rVert$. We take $n \ge 1$.
 
 ## Goals
 

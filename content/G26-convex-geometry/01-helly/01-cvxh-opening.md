@@ -4,7 +4,7 @@ title: Three discs and a hole
 
 Take the four intervals $[0, 4]$, $[1, 6]$, $[3, 5]$ and $[2, 7]$ on the line. Each two of them meet. For example, $[0, 4]$ and $[3, 5]$ have the common part $[3, 4]$. The largest left end is $3$, and the smallest right end is $4$. So all four intervals contain $[3, 4]$. On the line this always happens.
 
-::: proposition prop:cvxh-intervals (Intervals that meet two by two) {lean="none: a short fact about intervals that this chapter does not state in Lean"}
+::: proposition prop:cvxh-intervals (Intervals that meet two by two) {lean="none: a short fact about intervals"}
 Let $[a_1, b_1], \dots, [a_m, b_m]$ be finitely many closed intervals in $\mathbb{R}$, and suppose that each two of them have a common point. Then the largest left end $a_k = \max_i a_i$ lies in all of them.
 :::
 

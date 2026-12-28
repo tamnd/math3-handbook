@@ -4,7 +4,7 @@ title: Separation
 
 Take the closed unit disc and the point $z = (3, 4)$ outside it. The point of the disc nearest to $z$ is $p = (\frac35, \frac45)$, on the ray from $0$ to $z$. The line through the midpoint $(\frac95, \frac{12}{5})$ of $p$ and $z$ with the normal $z - p$ is $3x + 4y = 15$. The disc lies in $3x + 4y \le 5$, and $z$ gives $25$. So this line separates the disc from $z$. The same construction works for each closed convex set (@fig:cvxh-separation, left).
 
-::: proposition prop:cvxh-nearest (The nearest point) {lean="none: Mathlib has it as exists_norm_eq_iInf_of_complete_convex with norm_eq_iInf_iff_real_inner_le_zero"}
+::: proposition prop:cvxh-nearest (The nearest point) {lean="none: Mathlib has it as exists_norm_eq_iInf_of_complete_convex"}
 Let $C \subseteq \mathbb{R}^n$ be closed, convex and nonempty, and let $z \in \mathbb{R}^n$. Then exactly one point $p \in C$ is nearest to $z$. A point $p \in C$ is this point exactly when $\langle z - p, y - p \rangle \le 0$ for all $y \in C$.
 :::
 

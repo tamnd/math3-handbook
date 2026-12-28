@@ -40,7 +40,7 @@ For example, $(2, 3) = 2 \cdot (1, 1) + 1 \cdot (0, 1)$ uses two of the three po
 
 ## Compact and closed sets
 
-::: corollary cor:cvxh-hull-compact (The hull of a compact set is compact) {lean="none: Mathlib has it as Set.Finite.isCompact_convexHull for finite sets, and this chapter proves the general case"}
+::: corollary cor:cvxh-hull-compact (The hull of a compact set is compact) {lean="none: Mathlib has the finite case as Set.Finite.isCompact_convexHull"}
 Let $K \subseteq \mathbb{R}^n$ be compact. Then $\operatorname{conv} K$ is compact.
 :::
 

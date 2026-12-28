@@ -38,7 +38,7 @@ Points $x_0, \dots, x_k$ are affinely independent if the only numbers $\mu_0, \d
 $$\sum_{i=0}^{k} \mu_i x_i = 0 \quad \text{and} \quad \sum_{i=0}^{k} \mu_i = 0$$
 are $\mu_0 = \dots = \mu_k = 0$. A family $(\mu_i)$ with these two sums equal to $0$ is an affine relation of the points. Since $\sum_i \mu_i (x_i, 1) = (\sum_i \mu_i x_i, \sum_i \mu_i)$, the points are affinely independent exactly when the vectors $(x_i, 1) \in \mathbb{R}^{n+1}$ are linearly independent. They are also affinely independent exactly when $x_1 - x_0, \dots, x_k - x_0$ are linearly independent: a relation $\sum_{i \ge 1} \mu_i (x_i - x_0) = 0$ is the affine relation with $\mu_0 = -\sum_{i \ge 1} \mu_i$. For example, $(0, 0)$, $(1, 0)$ and $(0, 1)$ are affinely independent, but $(0, 0)$, $(1, 1)$ and $(2, 2)$ are not.
 
-::: lemma lem:cvxh-affine-relation (Too many points have an affine relation) {lean="none: a short step of linear algebra that the later proofs use"}
+::: lemma lem:cvxh-affine-relation (Too many points have an affine relation) {lean="none: a short step of linear algebra"}
 Let $x_1, \dots, x_m$ lie in an affine subspace $x_0 + W$ of $\mathbb{R}^n$ with $\dim W = d$, and let $m \ge d + 2$. Then the points have an affine relation $(\mu_i)$ in which not all $\mu_i$ are $0$. In particular, each $m \ge n + 2$ points of $\mathbb{R}^n$ have such a relation.
 :::
 
@@ -74,7 +74,7 @@ So $y = (1 - \sum_i t_i) x_0 + \sum_i t_i x_i$ is a convex combination of points
 
 The next lemma is the tool for all later work with relative interiors. Here $\overline{C}$ is the closure of $C$.
 
-::: lemma lem:cvxh-segment (The segment lemma) {lean="none: Mathlib has a form of it as Convex.openSegment_interior_closure_subset_interior for the interior"}
+::: lemma lem:cvxh-segment (The segment lemma) {lean="none: Mathlib has the form for the interior as Convex.openSegment_interior_closure_subset_interior"}
 Let $C$ be convex, $x \in \operatorname{relint} C$ and $y \in \overline{C}$. Then $(1 - t)x + ty \in \operatorname{relint} C$ for all $t \in [0, 1)$. So the segment from $x$ to $y$, without the point $y$, lies in $\operatorname{relint} C$.
 :::
 
