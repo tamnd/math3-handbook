@@ -25,7 +25,7 @@ The value of the Merton problem is $v(t, x) = e^{\lambda (T - t)} \, \Psi(x)$, w
 :::
 
 ::: proof
-We could apply @thm:hjb-verification on $O = (0, \infty)$ in its form for a maximum. The wealth has an explicit form, and it gives a shorter proof with the same idea. Fix a portfolio $\pi$, let $\lvert \pi \rvert \le M$, and put $q = 1 - \gamma$ and $N_s = \int_t^s \pi_r \sigma \, dB_r$.
+We use the explicit wealth in place of @thm:hjb-verification. Fix a portfolio $\pi$, let $\lvert \pi \rvert \le M$, and put $q = 1 - \gamma$ and $N_s = \int_t^s \pi_r \sigma \, dB_r$.
 
 *The wealth.* By @thm:itof-exponential, applied to the processes after the time $t$, the solution of @eq:hjb-merton-wealth is $X_s = x \exp\big( \int_t^s (r + \pi_r (\mu - r) - \frac12 \pi_r^2 \sigma^2) \, dr + N_s \big)$; it is positive. A short computation gives
 $$ \Psi(X_T) = \Psi(x) \, Z_T \exp\Big( q \int_t^T G(\pi_s) \, ds \Big) , \qquad Z_s = \exp\Big( q N_s - \frac{q^2}{2} \int_t^s \pi_r^2 \sigma^2 \, dr \Big) , $$ {#eq:hjb-merton-explicit}
@@ -36,10 +36,10 @@ because $q (-\frac12 \pi^2 \sigma^2) + \frac{q^2}{2} \pi^2 \sigma^2 = -\frac{\ga
 *The comparison.* By @eq:hjb-merton-g, $G(\pi_s) \le G(\pi^*) = \lambda / q$. If $\gamma < 1$, then $q > 0$ and $\Psi(x) > 0$, so @eq:hjb-merton-explicit gives $\Psi(X_T) \le \Psi(x) Z_T e^{\lambda (T - t)}$. If $\gamma > 1$, then $q < 0$ and $\Psi(x) < 0$, and the factor $\exp(q \int G(\pi_s) \, ds)$ is at least $e^{\lambda (T - t)}$, so again $\Psi(X_T) \le \Psi(x) Z_T e^{\lambda (T - t)}$. Taking means, $\mathbb{E} \, \Psi(X_T) \le e^{\lambda (T - t)} \Psi(x)$. For the constant portfolio $\pi^*$, $G(\pi^*_s) = \lambda / q$ for all $s$, the inequality is an equality, and $\mathbb{E} \, \Psi(X^*_T) = e^{\lambda (T - t)} \Psi(x)$.
 :::
 
-The gap $G(\pi^*) - G(\pi_s) = \frac{\gamma \sigma^2}{2} (\pi_s - \pi^*)^2$ is the drift that @thm:hjb-verification would find in $w(s, X_s)$. The optimal rule ignores the time, the wealth and the past: the investor of Section 10.1 could not do better with any bounded rule. Pham [@pham2009, Chapter 3] solves the problem for a larger class of portfolios.
+The gap $G(\pi^*) - G(\pi_s) = \frac{\gamma \sigma^2}{2} (\pi_s - \pi^*)^2$ is the drift that @thm:hjb-verification would find in $w(s, X_s)$. The optimal rule ignores the time, the wealth and the past. Pham [@pham2009, Chapter 3] solves the problem for a larger class of portfolios.
 
 ::: example ex:hjb-merton-value (The value for the opening numbers)
-With $r = 0.02$, $\mu = 0.08$, $\sigma = 0.2$ and $\gamma = 2$, @eq:hjb-merton-lambda gives $\lambda = -(0.02 + 0.0036/0.16) = -0.0425$. So $v(t, x) = -e^{-0.0425 (T - t)}/x$, which is @eq:hjb-fixed-utility at $\pi = 0.75$. For a utility $-1/y$, the value equals the utility of the sure wealth $x e^{0.0425 (T - t)}$: the investor would accept a sure growth at the rate $4.25$ percent, more than the bond rate $2$ percent, in exchange for the stock. The function `MertonRate` of `examples/P6/control` returns $-0.0425$.
+With $r = 0.02$, $\mu = 0.08$, $\sigma = 0.2$ and $\gamma = 2$, @eq:hjb-merton-lambda gives $\lambda = -(0.02 + 0.0036/0.16) = -0.0425$. So $v(t, x) = -e^{-0.0425 (T - t)}/x$, which is @eq:hjb-fixed-utility at $\pi = 0.75$. For a utility $-1/y$, the value equals the utility of the sure wealth $x e^{0.0425 (T - t)}$. So the investor would give up the stock for a sure growth at the rate $4.25$ percent, more than the bond rate $2$ percent. The function `MertonRate` of `examples/P6/control` returns $-0.0425$.
 :::
 
 @fig:hjb-merton-wealth compares three fractions on the same market.

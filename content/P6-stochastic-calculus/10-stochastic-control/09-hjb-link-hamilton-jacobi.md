@@ -12,7 +12,7 @@ Take $\sigma = 0$, $b(x, u) = u$ with $U = \mathbb{R}^n$, the running cost $f(x,
 
 The value is the Hopf-Lax formula. With $t = T - s$ and $y = X_T$, the inequality of Cauchy and Schwarz gives $\lvert y - x \rvert^2 = \lvert \int_s^T u \rvert^2 \le t \int_s^T \lvert u \rvert^2$, so the cost is at least $\lvert x - y \rvert^2/(2t) + g(y)$. The constant control $u = (y - x)/t$ attains this bound. Taking the infimum over $y$,
 $$ v(s, x) = \min_{y \in \mathbb{R}^n} \Big\{ \frac{\lvert x - y \rvert^2}{2 t} + g(y) \Big\} , $$
-which is $t L((x - y)/t) + g(y)$ minimized over $y$. The optimal paths are the straight lines of N9, the characteristics, and the corners of $u$ appear where two straight lines reach the same point with the same cost.
+which is $t L((x - y)/t) + g(y)$ minimized over $y$. The optimal paths are the straight characteristics of N9.
 
 ## The vanishing viscosity limit {#sec:hjb-link-vanishing link=N9}
 
@@ -30,4 +30,4 @@ where $\Phi$ is the standard normal distribution function. The Hopf-Lax formula 
 The value $v_\varepsilon$ of @ex:hjb-vanishing on $[-2, 2]$ for $\varepsilon = 1$ (dotted), $0.1$ (dashed) and $0.01$ (dash-dot), above the Hopf-Lax solution $\min_y \{ (x - y)^2/2 + \lvert y \rvert \}$ (solid). As $\varepsilon$ decreases, the curves fall to the Hopf-Lax solution.
 :::
 
-The limit of $v_\varepsilon$ is a viscosity solution, by the result of Crandall and Lions quoted in @sec:hjb-viscosity, and the uniqueness theorem of N9 (@thm:phj-unique) shows by other means that the Hopf-Lax formula is the right solution. So the two chapters pick the same solution, one by semiconcavity and one by touching with test functions.
+The limit of $v_\varepsilon$ is a viscosity solution, by the result of Crandall and Lions quoted in @sec:hjb-viscosity. The uniqueness theorem of N9 (@thm:phj-unique) shows by other means that the Hopf-Lax formula is the right solution. So the two chapters pick the same solution, one by semiconcavity and one by touching with test functions.

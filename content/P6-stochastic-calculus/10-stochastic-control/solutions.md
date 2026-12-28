@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:hjb-opening
 1. $\pi^* = 0.06/(4 \cdot 0.04) = 0.375$. A more cautious investor holds half as much stock.
-2. The wealth @eq:hjb-wealth is a geometric Brownian motion for every $\pi$, so it stays positive, and $\pi > 1$ is allowed. It means that the investor holds stock worth more than her wealth and finances the difference by a negative bond position, that is, by borrowing at the rate $r$. For $\gamma = 2$ such a fraction is worse than $0.75$, but every $\pi \in (0, 1.5)$ still beats the bond alone.
+2. The wealth @eq:hjb-wealth is a geometric Brownian motion for every $\pi$, so it stays positive, and $\pi > 1$ is allowed. It means that the investor holds stock worth more than her wealth and finances the difference by a negative bond position, that is, by borrowing at the rate $r$. For $\gamma = 2$ such a fraction is worse than $0.75$, but every $\pi \in (0, 1.5)$ still beats a portfolio of bonds only.
 :::
 
 ::: answer chk:hjb-controlled
@@ -26,7 +26,7 @@ title: Solutions
 
 ::: answer chk:hjb-lqr
 1. The equation is $p' = p^2$ with $p(T) = 1$, so $p(t) = 1/(1 + T - t)$ and $v(t, x) = x^2/(1 + T - t) + \sigma^2 \log(1 + T - t)$.
-2. $p'(T) = -q < 0$, so $p(t) > 0$ for $t$ slightly below $T$. If $p(t_0) = 0$ for some $t_0 < T$, then $p'(t_0) = -q < 0$, and $p < 0$ just after $t_0$, which contradicts $p \ge 0$.
+2. $p'(T) = -q < 0$, so $p(t) > 0$ for $t$ slightly below $T$. If $p(t_0) = 0$ for some $t_0 < T$, then $p'(t_0) = -q < 0$, and $p < 0$ shortly after $t_0$, which contradicts $p \ge 0$.
 :::
 
 ::: answer chk:hjb-merton
@@ -107,7 +107,7 @@ In @thm:hjb-lqr the Riccati equation is $p' = 2 p^2$ with $p(T) = k/2$, so $1/p$
 ::: solution exr:hjb-dpp-inequality
 Run the proof of @thm:hjb-verification with the end time $t + h < T$ in the place of $T$, and with $\tau_n \wedge (t + h)$ in the place of $\tau_n$. The function $w$ is $C^{1, 2}$ on $[0, t + h] \times \mathbb{R}^n$, so no limit at the time $T$ is needed. The localization in space and in $\int \lvert \sigma \rvert^2$ and the dominated convergence are as before, with the bound $\mathbb{E} \sup_s \lvert w(s, X_s) \rvert < \infty$ from the growth of $w$. Hypothesis 1 gives $w(t, x) \le \mathbb{E}[\int_t^{t + h} f(X_s, u_s) \, ds + w(t + h, X_{t + h})]$, and hypothesis 2 gives equality for $u^*$. With $w = v$, the infimum of the right side over the admissible controls of finite cost is at least $v(t, x)$, and $u^*$ attains $v(t, x)$. This is @eq:hjb-dpp for these controls.
 
-No selection is needed because one Markov control $\alpha^*$ is optimal from every start at once: after the time $t + h$ the feedback continues from whatever state was reached. Without a smooth $v$ and an optimal feedback, the proof of "$\le$" in @eq:hjb-dpp must attach to each state $X_{t + h}(\omega)$ a nearly optimal control from that state, and the map from the state to the control must be measurable for the glued process to be a control.
+No selection is needed because one Markov control $\alpha^*$ is optimal from every start at once: after the time $t + h$ the feedback continues from whatever state was reached. Without a smooth $v$ and an optimal feedback, the proof of "$\le$" in @eq:hjb-dpp must attach to each state $X_{t + h}(\omega)$ a nearly optimal control from that state. The map from the state to the control must be measurable, or the glued process is not a control.
 :::
 
 ::: solution exr:hjb-matrix-riccati
@@ -123,7 +123,7 @@ By the Riccati equation and $c' = -\operatorname{tr}(\Sigma \Sigma^{\top} P)$, t
 :::
 
 ::: solution exr:hjb-noisy-exit
-1. For $x > 0$, $v_\varepsilon' = -1 + e^{-2x/\varepsilon} \in (-1, 0]$ and $v_\varepsilon'' = -\frac{2}{\varepsilon} e^{-2x/\varepsilon}$. So $\frac{\varepsilon}{2} v_\varepsilon'' - \lvert v_\varepsilon' \rvert + 1 = -e^{-2x/\varepsilon} - 1 + e^{-2x/\varepsilon} + 1 = 0$. The function is even, $v_\varepsilon'(0\pm) = 0$ and $v_\varepsilon''(0\pm) = -2/\varepsilon$, so the formula defines a $C^2$ function on $\mathbb{R}$. Clearly $v_\varepsilon(\pm 1) = 0$, and $v_\varepsilon \ge 0$ on $[-1, 1]$, since it decreases in $\lvert x \rvert$.
+1. For $x > 0$, $v_\varepsilon' = -1 + e^{-2x/\varepsilon} \in (-1, 0]$ and $v_\varepsilon'' = -\frac{2}{\varepsilon} e^{-2x/\varepsilon}$. So $\frac{\varepsilon}{2} v_\varepsilon'' - \lvert v_\varepsilon' \rvert + 1 = -e^{-2x/\varepsilon} - 1 + e^{-2x/\varepsilon} + 1 = 0$. The function is even, $v_\varepsilon'(0\pm) = 0$ and $v_\varepsilon''(0\pm) = -2/\varepsilon$, so the formula defines a $C^2$ function on $\mathbb{R}$. At $x = \pm 1$, $1 - \lvert x \rvert = 0$ and the two exponentials are equal, so $v_\varepsilon(\pm 1) = 0$, and $v_\varepsilon \ge 0$ on $[-1, 1]$, since it decreases in $\lvert x \rvert$.
 2. Itô's formula gives $v_\varepsilon(X_{\tau \wedge t}) = v_\varepsilon(x) + \int_0^{\tau \wedge t} (u_s v_\varepsilon' + \frac{\varepsilon}{2} v_\varepsilon'')(X_s) \, ds + \sqrt{\varepsilon} \int_0^{\tau \wedge t} v_\varepsilon'(X_s) \, dB_s$. The integrand of the drift is at least $-\lvert v_\varepsilon' \rvert + \frac{\varepsilon}{2} v_\varepsilon'' = -1$, and the stochastic integral has a bounded integrand and the mean $0$. So $\mathbb{E} v_\varepsilon(X_{\tau \wedge t}) \ge v_\varepsilon(x) - \mathbb{E}(\tau \wedge t)$. If $\mathbb{E} \tau = \infty$ there is nothing to prove. Otherwise $\tau < \infty$ almost surely, $v_\varepsilon(X_\tau) = 0$, and $t \to \infty$ with bounded convergence gives $0 \ge v_\varepsilon(x) - \mathbb{E} \tau$.
 3. The function $\alpha_\delta$ is Lipschitz, so the feedback equation has a strong solution (@thm:ssde-existence). For $\lvert x \rvert \ge \delta$, $\alpha_\delta(x) v_\varepsilon'(x) = -\lvert v_\varepsilon'(x) \rvert$, and the drift integrand is $-1$. For $\lvert x \rvert < \delta$, $\alpha_\delta v_\varepsilon' = -(\lvert x \rvert/\delta) \lvert v_\varepsilon' \rvert \le 0$, and the integrand is $\lvert v_\varepsilon' \rvert (1 - \lvert x \rvert/\delta) - 1 \le \lvert v_\varepsilon'(x) \rvert - 1 \le 2\delta/\varepsilon - 1$, since $1 - e^{-y} \le y$. So $\mathbb{E} v_\varepsilon(X_{\tau \wedge t}) \le v_\varepsilon(x) - (1 - 2\delta/\varepsilon) \mathbb{E}(\tau \wedge t)$, and $v_\varepsilon \ge 0$ gives $\mathbb{E}(\tau \wedge t) \le v_\varepsilon(x)/(1 - 2\delta/\varepsilon)$. Monotone convergence (@thm:mct-monotone) gives the bound for $\mathbb{E} \tau$. With part 2, the least mean exit time lies between $v_\varepsilon(x)$ and $v_\varepsilon(x)/(1 - 2\delta/\varepsilon)$ for every $\delta$, so it is $v_\varepsilon(x)$.
 4. $(1 - \lvert x \rvert) - v_\varepsilon(x) = \frac{\varepsilon}{2} (e^{-2\lvert x \rvert/\varepsilon} - e^{-2/\varepsilon})$, which lies in $[0, \varepsilon/2]$ for $\lvert x \rvert \le 1$.
@@ -141,7 +141,7 @@ By the Riccati equation and $c' = -\operatorname{tr}(\Sigma \Sigma^{\top} P)$, t
 | $80$ | $11.4487$ | $11.4372$ | $11.4308$ | $0.0587$ |
 | $85$ | $9.9917$ | $9.9851$ | $9.9781$ | $0.0425$ |
 
-The exact values up to the horizon $50$ integrate the density of the first passage time, and they are a little below the formula, by $0.04$ at most: the price rarely reaches a low level for the first time after $50$ years. Each simulated value is within one standard error of the exact value up to $50$. Both the formula and the simulation rank $70$ first among the six levels, in line with the best level $b = 71.43$. The simulation alone separates $70$ from $75$ by $0.15$, less than twice the single standard errors. All levels use the same paths, so the difference of two estimates is more accurate than the single errors suggest, but a firm ranking of $65$, $70$ and $75$ would need more paths.
+The exact values up to the horizon $50$ integrate the density of the first passage time. They are below the formula by $0.04$ at most, since the price rarely reaches a low level for the first time after $50$ years. Each simulated value is within one standard error of the exact value up to $50$. Both the formula and the simulation rank $70$ first among the six levels, in line with the best level $b = 71.43$. The simulation by itself separates $70$ from $75$ by $0.15$, less than twice the single standard errors. All levels use the same paths, so the difference of two estimates is more accurate than the single errors suggest, but a firm ranking of $65$, $70$ and $75$ would need more paths.
 :::
 
 ::: solution exr:hjb-lean

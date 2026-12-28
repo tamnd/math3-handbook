@@ -16,7 +16,7 @@ $$ \pi^* = \frac{\mu - r}{\gamma \sigma^2} = \frac{0.06}{2 \cdot 0.04} = 0.75 , 
 with the value $0.0425$. So the best fixed fraction is $0.75$, for every horizon $T$ and every start $x$ (@fig:hjb-fraction). With $\pi = 0$ the bracket is $0.02$, and with $\pi = 1.5$ it is again $0.02$: twice the best fraction is as bad as no stock at all. The function `MertonFraction` of `examples/P6/control` returns $0.75$.
 :::
 
-The investor can do more than fix a fraction. She can change $\pi$ with the time and with her wealth, by any rule that uses only the past. Can such a rule beat $0.75$? There are infinitely many rules, and a direct comparison is hopeless. Section 10.6 answers the question with the tools of this chapter: no rule does better, and the value is $e^{\lambda (T - t)} \Psi(x)$ with an explicit $\lambda$.
+The investor can do more than fix a fraction. She can change $\pi$ with the time and with her wealth, by any rule that uses only the past. Can such a rule beat $0.75$? Section 10.6 answers the question with the tools of this chapter: no rule does better, and the value is $e^{\lambda (T - t)} \Psi(x)$ with an explicit $\lambda$.
 
 ::: check chk:hjb-opening
 1. Find the best fixed fraction for $\gamma = 4$, with the other numbers as above.

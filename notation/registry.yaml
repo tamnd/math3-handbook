@@ -1849,6 +1849,8 @@ symbols:
         concept: contact-structure
       - scope: N24/07-singular-equations
         meaning: 'in the problem of the wing, the angle between the plate and the stream'
+      - scope: P6/10-stochastic-control
+        meaning: 'a Markov control, a feedback u_s = \alpha(s, X_s)'
 
   # S22 Chapter 11
 
@@ -2334,6 +2336,8 @@ symbols:
         meaning: 'the bound \binom{n}{m} 2^m (1 - 2^{-m})^{n - m}, as f(n, m)'
       - scope: A15/04-transfer
         meaning: 'the number of groups of the squarefree order n, as f(n)'
+      - scope: P6/10-stochastic-control
+        meaning: 'the running cost of a control problem, as f(x, u)'
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -3020,6 +3024,8 @@ symbols:
       - scope: N23/12-best-uniform-approximation
         meaning: 'the number in strong uniqueness'
         concept: strong-uniqueness
+      - scope: P6/10-stochastic-control
+        meaning: 'the relative risk aversion in Section 10.6, and 2 r / \sigma^2 in Section 10.7'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -3753,6 +3759,8 @@ symbols:
         meaning: 'the statement that the end sequent of a derivation d is true under each assignment, as V(d)'
       - scope: G16/12-generating-functions-arnold
         meaning: 'the generating function of a small map, as V(x'', y)'
+      - scope: P6/10-stochastic-control
+        meaning: 'the value of a stopping problem, as V(x)'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -3939,6 +3947,8 @@ symbols:
         meaning: 'the law of a random variable X, as p(x), and the conditional law of Y given X = x, as p(y \mid x)'
       - scope: C7/05-weighted-matchings
         meaning: 'the sum of y_v and of all y_S with v in S'
+      - scope: P6/10-stochastic-control
+        meaning: 'the solution of the Riccati equation of the regulator, as p(t)'
   # D1 Discrete Mathematics, Chapter 8
   - latex: 'B_n'
     meaning: the Bell number, the number of partitions of an n-set
@@ -5818,6 +5828,8 @@ symbols:
         meaning: 'the solution of Milne''s equation with J(x) - x \to q, as J(x)'
       - scope: A15
         meaning: 'the Thompson subgroup of a p-group P'
+      - scope: P6/10-stochastic-control
+        meaning: 'the mean cost of a control u from the time t and the state x, as J(t, x; u)'
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -6193,6 +6205,8 @@ symbols:
         meaning: the function of Littlewood and Paley from the t-derivative of the Poisson extension of f, as g(f)
       - scope: T3/04-characters-l-functions
         meaning: the Gauss sum of a character chi modulo q, the sum of chi(n) e(n/q), as g(\chi)
+      - scope: P6/10-stochastic-control
+        meaning: 'the final cost of a control problem, as g(x)'
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -7003,6 +7017,8 @@ symbols:
       - scope: N24/11-index-theorems
         meaning: 'the Hankel operator of a symbol a on H^2, with the matrix (a_{j+k+1}), as H(a)'
         concept: hankel-operator
+      - scope: P6/10-stochastic-control
+        meaning: 'the Hamiltonian of a control problem, as H(x, p, A)'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -7773,6 +7789,8 @@ symbols:
         meaning: 'the first exponent of a BCH code'
       - scope: N9/02-transport-characteristics
         meaning: the velocity field of a transport equation
+      - scope: P6/10-stochastic-control
+        meaning: 'the exercise level of the perpetual put'
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -7843,6 +7861,8 @@ symbols:
       - scope: N24/08-riemann-hilbert
         meaning: 'the direction in Hilbert''s boundary value problem, a function on the circle without zeros'
         concept: hilbert-boundary-problem
+      - scope: P6/10-stochastic-control
+        meaning: 'the rate in the value e^{\lambda (T - t)} \Psi(x) of the Merton problem'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -13450,6 +13470,8 @@ symbols:
         meaning: 'the interpolation determinant with all points multiplied by z, as \Psi(z)'
       - scope: N24/08-riemann-hilbert
         meaning: 'the Cauchy integral of g/X^+'
+      - scope: P6/10-stochastic-control
+        meaning: 'the utility y^{1 - \gamma}/(1 - \gamma), as \Psi(y)'
   # G5 Algebraic Topology, Chapter 8
   - latex: '\deg . |_{.}'
     meaning: the local degree of a map f at an isolated point x of the preimage of a point, as deg f|_x
@@ -19882,6 +19904,16 @@ symbols:
   - latex: '\mathcal{F}^0_t'
     meaning: 'the natural filtration \sigma(B_s : s \le t) of B'
     volume: P6
+  # P6 Stochastic Calculus, Chapter 10
+  - latex: 'X^{t, x, u}'
+    meaning: 'the state of a controlled diffusion from x at the time t under the control u'
+    volume: P6
+  - latex: 'L^u'
+    meaning: 'the generator of a controlled diffusion with the control frozen at u'
+    volume: P6
+  - latex: '\pi^*'
+    meaning: 'the optimal fraction of the wealth in the stock'
+    volume: P6
   # C7 Combinatorial Optimization, Chapter 3
   - latex: 'c_\pi(.)'
     meaning: 'the reduced cost c(a) + \pi(v) - \pi(w) of an arc a = (v, w) for a potential \pi'
@@ -21612,6 +21644,9 @@ symbols:
   - latex: 'U'
     meaning: 'the group of the upper triangular matrices with ones on the diagonal in \mathrm{GL}_n(q)'
     volume: A15
+    local:
+      - scope: P6/10-stochastic-control
+        meaning: 'the control set, a closed subset of \mathbb{R}^k'
   - latex: '\mathrm{P}\Gamma\mathrm{L}_2(.)'
     meaning: 'the group generated by \mathrm{PGL}_2(q) and the map x to x^p on the projective line over the field with q elements'
     volume: A15

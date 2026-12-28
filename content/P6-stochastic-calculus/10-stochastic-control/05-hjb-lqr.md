@@ -32,7 +32,7 @@ with equality exactly at $u = \alpha^*(t, x)$. The feedback coefficients $y \map
 *Sign and uniqueness.* The costs are at least $0$, so $p(t) x^2 + c(t) = v(t, x) \ge 0$ for all $x$, and $p(t) \ge 0$. If $\tilde p$ is another solution on $[0, T]$, the verification step applies to it as well, so $\tilde p(t) x^2 + \tilde c(t) = v(t, x) = p(t) x^2 + c(t)$ for all $x$, and $\tilde p = p$.
 :::
 
-The optimal feedback does not depend on $\sigma$. The noise only adds the constant $\sigma^2 \int_t^T p$ to the value (@exr:hjb-sigma). The substitution $p = -(r / b^2) y'/y$ turns the Riccati equation into a linear equation of the second order. Chapter N4 treats this substitution in general (@thm:foe-riccati-linear). The proof above only needs the explicit check.
+The optimal feedback does not depend on $\sigma$. The noise only adds the constant $\sigma^2 \int_t^T p$ to the value (@exr:hjb-sigma). The substitution $p = -(r / b^2) y'/y$ turns the Riccati equation into a linear equation of the second order. Chapter N4 treats this substitution in general (@thm:foe-riccati-linear).
 
 @fig:hjb-riccati shows $p$ for $a = -\frac12$, $b = q = r = 1$ and $g_T = 0$. The equation is then $p' = p + p^2 - 1$. Its constant solutions are the roots of $p^2 + p - 1 = 0$, and as the horizon grows, $p(0)$ tends to the positive root $(\sqrt5 - 1)/2 = 0.618034$, the golden ratio minus $1$. The function `RiccatiLimit` of `examples/P6/control` returns this root for any $a$, $b$, $q$ and $r$.
 
@@ -40,46 +40,11 @@ The optimal feedback does not depend on $\sigma$. The noise only adds the consta
 The solution $p$ of $p' = p + p^2 - 1$ with $p(T) = 0$, the Riccati equation @eq:hjb-riccati for $a = -\frac12$, $b = q = r = 1$, $g_T = 0$, on $[0, T]$ for $T = 1$ (solid), $2$ (dashed), $4$ (dash-dot) and $8$ (dotted). Each curve is $0$ at its horizon and rises as $t$ goes back. The values $p(0)$ approach the level $0.618$ (the thin horizontal line).
 :::
 
-::: algorithm alg:hjb-riccati (The Riccati equation backward in time)
-The array `p` holds $p$ at the grid times $k h$, $h = T/n$, with `p[n]` $= g_T$. Each step is one step of the classical method of Runge and Kutta backward in time, and `c` accumulates $\sigma^2 \int p$ by the trapezoid rule.
+The function `Riccati` of `examples/P6/control` solves @eq:hjb-riccati backward in time by the classical method of Runge and Kutta, and it sums $c$ by the trapezoid rule. On our test machine, with $1000$ steps per unit of time, it gives $p(0) = 0.530330$, $0.608320$, $0.617923$ and $0.618034$ for $T = 1$, $2$, $4$ and $8$.
 
-```go file=examples/P6/control/control.go region=riccati
-for k := n; k > 0; k-- {
-    y := p[k]
-    k1 := riccatiRHS(y, a, b, q, r)
-    k2 := riccatiRHS(y-h/2*k1, a, b, q, r)
-    k3 := riccatiRHS(y-h/2*k2, a, b, q, r)
-    k4 := riccatiRHS(y-h*k3, a, b, q, r)
-    p[k-1] = y - h/6*(k1+2*k2+2*k3+k4)
-    c[k-1] = c[k] + sigma*sigma*h/2*(p[k]+p[k-1])
-}
-```
-:::
+The function `RegulatorFD` of `examples/P6/control` solves @eq:hjb-hjb for the regulator by the explicit scheme with central differences, without the guess $w = p x^2 + c$. For $a = 0$, $b = q = r = 1$, $\sigma = 0.5$, $g_T = 0$ and $T = 1$ the exact value is $v(0, x) = \tanh(1) \, x^2 + 0.25 \log \cosh 1$. On $[-4, 4]$ with $161$ points and $4000$ steps, the scheme gives $v(0, 1) = 0.87007$ against the exact $0.87004$.
 
-On our test machine, with $1000$ steps per unit of time, the code gives $p(0) = 0.530330$, $0.608320$, $0.617923$ and $0.618034$ for $T = 1$, $2$, $4$ and $8$. For $a = 0$, $b = q = r = 1$ and $g_T = 0$ the equation is $p' = p^2 - 1$, and its solution is $p(t) = \tanh(T - t)$, which tends to $1$; the code gives $0.761594$, $0.964028$, $0.999329$ and $1.000000$.
-
-The equation @eq:hjb-hjb can also be solved on a grid, without the guess $w = p x^2 + c$. This is how one treats problems with no closed form.
-
-::: algorithm alg:hjb-regulator-fd (The equation on a grid)
-The array `v` holds $w(t, \cdot)$ at the points `x[i]` of $[-L, L]$ with the spacing `dx`. One step of length `dt` goes from the time $t$ to $t - $ `dt` by the explicit scheme with central differences for $w_t + a x w_x + \frac12 \sigma^2 w_{xx} + q x^2 - b^2 w_x^2/(4 r) = 0$. The two end values come from the Riccati solution.
-
-```go file=examples/P6/control/control.go region=regulatorfd
-for k := nt; k > 0; k-- {
-    for i := 1; i < nx-1; i++ {
-        vx := (v[i+1] - v[i-1]) / (2 * dx)
-        vxx := (v[i+1] - 2*v[i] + v[i-1]) / (dx * dx)
-        w[i] = v[i] + dt*(a*x[i]*vx+sigma*sigma/2*vxx+q*x[i]*x[i]-b*b*vx*vx/(4*r))
-    }
-    w[0] = p[k-1]*L*L + c[k-1]
-    w[nx-1] = w[0]
-    v, w = w, v
-}
-```
-:::
-
-For $a = 0$, $b = q = r = 1$, $\sigma = 0.5$, $g_T = 0$ and $T = 1$, the exact value is $v(0, x) = \tanh(1) \, x^2 + 0.25 \log \cosh 1$. With $L = 4$, $161$ points and $4000$ steps, the scheme gives $v(0, 1) = 0.87007$ against the exact $0.87004$. The explicit scheme is stable only when `dt` is small against `dx` squared; here $\sigma^2 \, dt / dx^2 = 0.025$.
-
-The same method solves problems on an infinite horizon with a discount. The next example is the one behind the level $0.618$.
+The next example is the one behind the level $0.618$.
 
 ::: example ex:hjb-golden (A discounted regulator)
 Let $dX = u \, dt + \sigma \, dB$ on $[0, \infty)$ from $x$, and minimize $J(x; u) = \mathbb{E} \int_0^\infty e^{-s} (X_s^2 + u_s^2) \, ds$ over the controls that are admissible on each $[0, T]$. Let $p = (\sqrt5 - 1)/2$, so $p^2 + p - 1 = 0$, and let $w(x) = p x^2 + p \sigma^2$. We claim that the value is

@@ -40,7 +40,7 @@ Assume @eq:hjb-bounded and the principle @eq:hjb-dpp. If $v \in C^{1, 2}([0, T) 
 ::: proof
 The final condition $v(T, \cdot) = g$ is part of @def:hjb-value-function. Fix $t < T$ and $x$, and let $0 < h < T - t$. For a control $u$ with the state $X$, Itô's formula (@cor:itof-time, for the processes after the time $t$) gives
 $$ v(t + h, X_{t + h}) = v(t, x) + \int_t^{t + h} \big( \partial_t v + L^{u_s} v \big)(s, X_s) \, ds + \int_t^{t + h} \nabla v(s, X_s)^{\top} \sigma(X_s, u_s) \, dB_s . $$
-Strictly, @cor:itof-time asks for a function on $\mathbb{R} \times \mathbb{R}^n$. On $[0, t + h] \times \mathbb{R}^n$ the function $v$ agrees with one: reflect it in the time at $0$ and at $t + h$, as in Section 3.4, and multiply by a smooth function of the time that is $1$ on $[0, t + h]$ and vanishes near the ends of the larger interval. The integrand of the stochastic integral is bounded, so the integral has the mean $0$ (@thm:itoi-integral). With $\Gamma(s, y, u) = \partial_t v(s, y) + L^u v(s, y) + f(y, u)$ we get
+Strictly, @cor:itof-time asks for a function on $\mathbb{R} \times \mathbb{R}^n$. On $[0, t + h] \times \mathbb{R}^n$ the function $v$ agrees with one. To get it, reflect $v$ in the time at $0$ and at $t + h$, as in Section 3.4. Then multiply it by a smooth function of the time that is $1$ on $[0, t + h]$ and vanishes near the ends of the larger interval. The integrand of the stochastic integral is bounded, so the integral has the mean $0$ (@thm:itoi-integral). With $\Gamma(s, y, u) = \partial_t v(s, y) + L^u v(s, y) + f(y, u)$ we get
 $$ \mathbb{E} \Big[ \int_t^{t + h} f(X_s, u_s) \, ds + v(t + h, X_{t + h}) \Big] - v(t, x) = \mathbb{E} \int_t^{t + h} \Gamma(s, X_s, u_s) \, ds . $$ {#eq:hjb-derivation-step}
 The function $\Gamma$ is continuous and bounded on $[0, t + h] \times \mathbb{R}^n \times U$.
 
@@ -48,14 +48,14 @@ The function $\Gamma$ is continuous and bounded on $[0, t + h] \times \mathbb{R}
 
 *The infimum is at most $0$.* Let $G(s, y) = \inf_{u \in U} \Gamma(s, y, u)$. As $U$ is compact, $\Gamma$ is uniformly continuous on $[0, t + h] \times \bar D \times U$ for each closed ball $\bar D$, so $G$ is continuous; it is bounded by $\lVert \Gamma \rVert$. Let $\varepsilon > 0$. By @eq:hjb-dpp there is a control $u^h$ with the state $X^h$ whose left side in @eq:hjb-derivation-step is at most $\varepsilon h$. As $\Gamma \ge G$,
 $$ \varepsilon \ge \frac1h \, \mathbb{E} \int_t^{t + h} G(s, X^h_s) \, ds . $$
-Let $K$ bound $\lvert b \rvert$ and $\lvert \sigma \rvert$. By the inequality of Cauchy and Schwarz, Doob's inequality @eq:ctm-doob-lp and the isometry, $\mathbb{E} \sup_{t \le s \le t + h} \lvert X^h_s - x \rvert^2 \le 2 K^2 h^2 + 8 K^2 h$, whatever the control. For $\delta > 0$ let $\omega(\delta, h)$ be the largest value of $\lvert G(s, y) - G(t, x) \rvert$ for $t \le s \le t + h$ and $\lvert y - x \rvert \le \delta$. Splitting on the event $\{\sup_s \lvert X^h_s - x \rvert > \delta\}$ and using the inequality of Chebyshev,
+Let $K$ bound $\lvert b \rvert$ and $\lvert \sigma \rvert$. By the inequality of Cauchy and Schwarz, Doob's inequality @eq:ctm-doob-lp and the isometry @cor:itoi-isometry, $\mathbb{E} \sup_{t \le s \le t + h} \lvert X^h_s - x \rvert^2 \le 2 K^2 h^2 + 8 K^2 h$, whatever the control. For $\delta > 0$ let $\omega(\delta, h)$ be the largest value of $\lvert G(s, y) - G(t, x) \rvert$ for $t \le s \le t + h$ and $\lvert y - x \rvert \le \delta$. Splitting on the event $\{\sup_s \lvert X^h_s - x \rvert > \delta\}$ and using the inequality of Chebyshev,
 $$ \Big\lvert \frac1h \, \mathbb{E} \int_t^{t + h} G(s, X^h_s) \, ds - G(t, x) \Big\rvert \le \omega(\delta, h) + 2 \lVert \Gamma \rVert \frac{2 K^2 h^2 + 8 K^2 h}{\delta^2} . $$
 Let $h \to 0$ and then $\delta \to 0$. The right side tends to $0$ by the continuity of $G$, so $G(t, x) \le \varepsilon$. As $\varepsilon$ is arbitrary, $G(t, x) \le 0$.
 
 The two parts give $G(t, x) = 0$, which is @eq:hjb-hjb at $(t, x)$.
 :::
 
-The proposition needs a smooth value, and values are often not smooth (Section 10.8). The useful direction is the converse, the verification theorem of the next section. Its proof does not use @thm:hjb-dpp, and neither do Sections 10.5 to 10.7.
+The proposition needs a smooth value, and values are often not smooth (Section 10.8). The verification theorem of the next section does not use @thm:hjb-dpp, and neither do Sections 10.5 to 10.7.
 
 ::: check chk:hjb-dpp
 1. Write @eq:hjb-hjb for $n = m = 1$, $b(x, u) = u$, $\sigma = 1$, $U = [-1, 1]$, $f = x^2$ and $g = 0$, and find the minimizing $u$ in terms of $\partial_x w$.

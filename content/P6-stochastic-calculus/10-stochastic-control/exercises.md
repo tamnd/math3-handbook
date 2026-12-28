@@ -79,7 +79,7 @@ $$ v_\varepsilon(x) = 1 - \lvert x \rvert - \frac{\varepsilon}{2} \big( e^{-2 \l
 :::
 
 ::: exercise exr:hjb-compute {level=2 compute=true}
-With `PutStopSim` of `examples/P6/control` and the seed $1017$, estimate for the put of @ex:hjb-put, from $x = 100$, the mean discounted payoff of stopping at the levels $\ell = 60, 65, \dots, 85$, with $20000$ paths of $5000$ steps up to the horizon $50$. Compare each estimate with the exact payoff up to the horizon $50$ and with the formula $(K - \ell)(x/\ell)^{-\gamma}$. Which level is best, and how sure can you be from the simulation alone?
+With `PutStopSim` of `examples/P6/control` and the seed $1017$, estimate the mean discounted payoff of stopping the put of @ex:hjb-put at the levels $\ell = 60, 65, \dots, 85$, from $x = 100$. Use $20000$ paths of $5000$ steps up to the horizon $50$. Compare each estimate with the exact payoff up to the horizon $50$ and with the formula $(K - \ell)(x/\ell)^{-\gamma}$. Which level is best, and how sure can you be from the simulation only?
 :::
 
 ::: exercise exr:hjb-lean {level=2 lean=true}
