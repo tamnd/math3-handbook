@@ -1,7 +1,7 @@
 ---
 title: "Một bảng các lý thuyết, và ý nghĩa của nó"
 source: content/F13-proof-theory/12-beyond-predicativity/08-impd-table.md
-source_hash: "1a22ef0f"
+source_hash: "26bab219"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Một phân tích bằng số thứ tự cho một lý thuyết $T$ thường ch
 
 - *Tính phi mâu thuẫn.* Chỉ cần một nguyên lý vượt ra ngoài các phương pháp hữu hạn luận: một dãy giảm nhất định gồm các tên phải kết thúc (@thm:gent-consistency).
 - *Hàm.* Ta nói được những chương trình nào được $T$ chứng minh là toàn phần. Đối với $\mathsf{PA}$, đó là các hàm ở dưới một $F_\alpha$ nào đó với $\alpha < \varepsilon_0$ (@thm:ptot-classification).
-- *Giới hạn.* Số thứ tự cho ta hai con đường đến một mệnh đề đúng mà $T$ không chứng minh. Mệnh đề ấy có thể kéo theo, và điều này chứng minh được trong $T$, rằng số thứ tự của $T$ được sắp thứ tự tốt, như định lý Kruskal và định lý có khe hở. Hoặc số thứ tự ấy cho ta một chương trình mà $T$ không chứng minh được là toàn phần, như trò chơi của Hercules.
+- *Giới hạn.* Số thứ tự cho ta hai con đường đến một mệnh đề đúng mà $T$ không chứng minh. Một mệnh đề như vậy có thể kéo theo, và điều này chứng minh được trong $T$, rằng số thứ tự của $T$ được sắp thứ tự tốt, như định lý Kruskal và định lý có khe hở. Hoặc mệnh đề ấy có thể cho ta một chương trình mà $T$ không chứng minh được là toàn phần, như trò chơi của Hercules.
 
 Số thứ tự *không* cho ta biết điều gì? Nó không làm cho một lý thuyết trở nên chắc chắn. Nói rằng $\varepsilon_0$ được sắp thứ tự tốt cũng là một khẳng định, và ai nghi ngờ $\mathsf{PA}$ thì cũng có thể nghi ngờ khẳng định này. Cái lợi là ở chỗ một câu hỏi về mọi chứng minh trở thành một câu hỏi về một thứ tự cụ thể. Đối với những cái tên có $\Omega$, điều này khó thấy hơn: chứng minh của ta rằng chúng được sắp thứ tự tốt dùng một tập không đếm được (@thm:impd-notation).
 
