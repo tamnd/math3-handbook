@@ -2,7 +2,7 @@
 title: The families of Lie type
 ---
 
-The classical groups are not a loose collection. In this section we compare them through their flags. Then we give the full list of the families to which they belong.
+We compare the classical groups through their flags. Then we give the full list of the families to which they belong.
 
 ## Isotropic flags and frames
 
@@ -34,13 +34,15 @@ The frame of $\mathrm{Sp}_4(q)$. The full points are the four points of the fram
 For $m = 2$ the frame has four points and four planes $\langle e_1, e_2 \rangle$, $\langle e_2, f_1 \rangle$, $\langle f_1, f_2 \rangle$, $\langle f_2, e_1 \rangle$. In @fig:liet-frame they are the eight corners of an octagon, and the eight flags are its edges. The group $W$ has order 8. It consists of the symmetries of the octagon that map points to points, so it is $D_4$. Two reflections generate it: the exchange of $e_1$ and $e_2$, together with $f_1$ and $f_2$, and the exchange of $\langle e_2 \rangle$ and $\langle f_2 \rangle$.
 :::
 
-For $\mathrm{SL}_n(q)$ the same things are in Chapter 8. A frame has $n$ points, $W$ is $S_n$, and the number of complete flags is $\prod_{i=1}^n(q^i - 1)/(q - 1)$. Compare the two products. In each case the factors are $(q^d - 1)/(q - 1) = 1 + q + \cdots + q^{d-1}$. The numbers $d$ are $2, \dots, n$ for $\mathrm{SL}_n(q)$ and $2, 4, \dots, 2m$ for $\mathrm{Sp}_{2m}(q)$. If we put $q = 1$ into the polynomials, we get $n!$ and $2^mm!$, the order of $W$. So the numbers $d$ belong to the finite group $W$, and $q$ only comes in through the powers.
+For $\mathrm{SL}_n(q)$ a frame has $n$ points, $W$ is $S_n$, and there are $\prod_{i=1}^n(q^i - 1)/(q - 1)$ complete flags (@cor:pslq-flag-count). In both products the factors are $(q^d - 1)/(q - 1) = 1 + q + \cdots + q^{d-1}$. The numbers $d$ are $2, \dots, n$ for $\mathrm{SL}_n(q)$ and $2, 4, \dots, 2m$ for $\mathrm{Sp}_{2m}(q)$. For $q = 1$ the polynomials give $n!$ and $2^mm!$, the order of $W$. So the numbers $d$ belong to the finite group $W$.
 
-This is the pattern of all groups of Lie type. The group $W$ is called the Weyl group in A9, where it comes from a Lie algebra. The theory of these groups in general uses four more names. The stabilizer of a complete flag is a Borel subgroup, the stabilizers of the smaller flags are the parabolic subgroups, a BN-pair describes how the group is put together from a Borel subgroup and $W$, and the building is the geometry of all flags. G19, A26 and G25 develop this.
+All groups of Lie type follow this pattern. In A9 the group $W$ is called the Weyl group, and there it comes from a Lie algebra. G19, A26 and G25 develop the general theory. It calls the stabilizer of a complete flag a Borel subgroup and the stabilizers of smaller flags parabolic subgroups. A BN-pair describes how such a group is built from a Borel subgroup and $W$, and the building is the geometry of all flags.
 
 ## The list
 
-Chevalley found in 1955 one construction for all types of simple Lie algebras over the complex numbers [@chevalley1955c]. For each type and each finite field it gives a group. The types are $A_m, B_m, C_m, D_m$, which lead to classical groups, and $E_6, E_7, E_8, F_4, G_2$. The unitary groups are not of this kind, but there is a second construction. Let $\sigma$ be the automorphism $g \mapsto (\bar g^{T})^{-1}$ of $\mathrm{SL}_n(q^2)$. The elements with $\sigma(g) = g$ are the matrices of $\mathrm{SU}_n(q)$ in an orthonormal basis. Steinberg took the elements that such a *twisted* automorphism fixes in other groups [@steinberg1959a]. A twisted type has a number in front that gives the order of the symmetry, for example ${}^2A_m$. Suzuki [@suzuki1960] and Ree [@ree1961; @ree1961a] found the last families, ${}^2B_2$, ${}^2G_2$ and ${}^2F_4$. They exist only for odd powers of 2 or 3.
+Chevalley found in 1955 one construction for all types of simple Lie algebras over the complex numbers [@chevalley1955c]. For each type and each finite field it gives a group. The types are $A_m, B_m, C_m, D_m$, which lead to classical groups, and $E_6, E_7, E_8, F_4, G_2$. The unitary groups are not of this kind, but there is a second construction. Let $\sigma$ be the automorphism $g \mapsto (\bar g^{T})^{-1}$ of $\mathrm{SL}_n(q^2)$. The elements with $\sigma(g) = g$ are the matrices of $\mathrm{SU}_n(q)$ in an orthonormal basis. Steinberg took the elements that such a *twisted* automorphism fixes in other groups [@steinberg1959a]. A twisted type has a number in front that gives the order of the symmetry, for example ${}^2A_m$. Suzuki [@suzuki1960] and Ree [@ree1961; @ree1961a] found the last families, ${}^2B_2$, ${}^2G_2$ and ${}^2F_4$. They exist only over fields with $2^{2k+1}$ or $3^{2k+1}$ elements.
+
+A **group of Lie type** is a group from one of these constructions over a finite field. We also use the name for its derived group and for the quotients by central subgroups. The table has one simple group for each type.
 
 ::: theorem thm:liet-table (The simple groups of Lie type) {lean="none: stated without proof, and not in Mathlib"}
 Let $q$ be a power of a prime. The groups in the table are nonabelian simple groups of the given order, except for the eight groups in the list below it. Here $\mathrm{P}\Omega$ is the derived group of the orthogonal group modulo its scalars.
@@ -75,7 +77,7 @@ We proved the theorem for $A_m$ in Chapter 8, and Sections 9.5 and 9.6 prove it 
 
 The simple derived group of ${}^2F_4(2)$ has order $17971200$ and is called the *Tits group* [@tits1964]. It is in no family. The derived group of $G_2(2)$ is $\mathrm{PSU}_3(3)$, and the one of ${}^2G_2(3)$ is $\mathrm{PSL}_2(8)$ [@steinberg2016]. So their orders are $12096/2 = 6048$ and $1512/3 = 504$.
 
-We also know that some small groups occur twice in lists: $\mathrm{PSL}_2(4) \cong \mathrm{PSL}_2(5) \cong A_5$ and $\mathrm{PSL}_2(9) \cong A_6$ (@thm:pslq-isomorphisms), $\mathrm{PSL}_2(7) \cong \mathrm{PSL}_3(2)$ (@thm:pslq-168), and $\mathrm{PSL}_4(2) \cong A_8$, $\mathrm{PSp}_4(2)' \cong A_6$ from Section 9.7. The conditions on $m$ in the table avoid others: $\mathrm{P}\Omega_5(q)$ and $\mathrm{P}\Omega_6^\pm(q)$ are groups of type $C_2$, $A_3$ and ${}^2A_3$. One more is $\mathrm{PSp}_4(3) \cong \mathrm{PSU}_4(2)$, see [@wilson2009]. The two groups have the same order by @ex:liet-small-orders. For odd $q$ and $m \ge 3$ the groups of type $B_m$ and $C_m$ have the same order too, but they are not isomorphic [@steinberg2016].
+Some small groups occur twice. We know $\mathrm{PSL}_2(4) \cong \mathrm{PSL}_2(5) \cong A_5$, $\mathrm{PSL}_2(9) \cong A_6$ (@thm:pslq-isomorphisms), $\mathrm{PSL}_2(7) \cong \mathrm{PSL}_3(2)$ (@thm:pslq-168) and $\mathrm{PSL}_4(2) \cong A_8$. We only state $\mathrm{PSp}_4(3) \cong \mathrm{PSU}_4(2)$, see [@wilson2009]. The conditions on $m$ avoid repetitions: $\mathrm{P}\Omega_5(q)$ and $\mathrm{P}\Omega_6^\pm(q)$ have the types $C_2$, $A_3$ and ${}^2A_3$. For odd $q$ and $m \ge 3$ the groups of type $B_m$ and $C_m$ have the same order, but they are not isomorphic [@steinberg2016].
 
 ::: figure fig:liet-families {fig=a15-liet-families width=0.95}
 The families of simple groups of Lie type. Upper row: the types of Chevalley's paper of 1955. Lower row: the twisted types, each below the type from which it comes, with the year of the paper.

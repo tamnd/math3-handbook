@@ -16,7 +16,7 @@ Three points of the picture that are pairwise joined by lines lie on one line. L
 Next take a line $L = \{x, y, x + y\}$ and a point $z$ that is not on it. By what we just saw, $B(z, x)$, $B(z, y)$ and $B(z, x + y) = B(z, x) + B(z, y)$ are not all 0. So exactly two of these three numbers are 1. Hence $z$ is joined to exactly one point of $L$.
 :::
 
-Now we look for the symmetries. Let $G$ be the group of the matrices $g \in \mathrm{GL}_4(2)$ with $B(gx, gy) = B(x, y)$ for all $x, y$. These matrices map lines to lines. Conversely, let $g$ be a permutation of the points that maps lines to lines. For $x \ne y$ we have $B(x, y) = 0$ exactly if $x$ and $y$ lie on a common line, so $B(gx, gy) = B(x, y)$. We show at the end of this section that such a $g$ is linear.
+Now let $G$ be the group of the matrices $g \in \mathrm{GL}_4(2)$ with $B(gx, gy) = B(x, y)$ for all $x, y$. These matrices map lines to lines. Conversely, let $g$ be a permutation of the points that maps lines to lines. For $x \ne y$ we have $B(x, y) = 0$ exactly if $x$ and $y$ lie on a common line, so $B(gx, gy) = B(x, y)$. We show at the end of this section that such a $g$ is linear.
 
 ::: example ex:liet-order-720 (The order of the group)
 Let $e_1 = 1000$, $f_1 = 0100$, $e_2 = 0010$, $f_2 = 0001$, where we write a vector as a word. Then $B(e_1, f_1) = B(e_2, f_2) = 1$, and all other pairs of these vectors have the value 0. An element $g \in G$ is determined by the four images, and the images have the same values of $B$. Conversely, let $e_1', f_1', e_2', f_2'$ be vectors with the same values of $B$ as $e_1, f_1, e_2, f_2$. They are independent: if $ae_1' + bf_1' + ce_2' + df_2' = 0$, then the value of $B$ with $f_1'$ gives $a = 0$, and in the same way $b = c = d = 0$. So exactly one matrix sends $e_i$ to $e_i'$ and $f_i$ to $f_i'$, and it lies in $G$. We count the choices.
@@ -29,16 +29,12 @@ Let $e_1 = 1000$, $f_1 = 0100$, $e_2 = 0010$, $f_2 = 0001$, where we write a vec
 So $|G| = 15 \cdot 8 \cdot 3 \cdot 2 = 720$.
 :::
 
-This count is the model for the whole chapter. A pair like $(e_1, f_1)$ is a *hyperbolic pair*. We choose such pairs one after the other, and each choice leaves a smaller space of the same kind. Two things must be clear before this works in general. We must know the possible forms, and we must know that the smaller space does not depend on the choice. Sections 9.2 and 9.3 give both.
+This count is the model for the whole chapter. A pair like $(e_1, f_1)$ is a *hyperbolic pair*. We choose such pairs one after the other, and each choice leaves a smaller space of the same kind. For this to work in general, we must know the possible forms, and the smaller space must not depend on the choice. Sections 9.2 and 9.3 give both.
 
-There is a second reason for the number 720. Take six letters, and let the points be their 15 pairs. Join two pairs if they are disjoint. Then the lines are the 15 divisions of the letters into three pairs. A pair $\{1, 2\}$ lies in three divisions, because the other four letters can be divided into two pairs in three ways. This picture has the same numbers as the first one, and it has the $6! = 720$ permutations of the letters as symmetries. In Section 9.7 we give the map between the two pictures. It sends a pair of letters to a vector of $V$.
+There is a second reason for the number 720. Take six letters, and let the points be their 15 pairs. Join two pairs if they are disjoint. Then the lines are the 15 divisions of the letters into three pairs. A pair $\{1, 2\}$ lies in three divisions, because the other four letters can be divided into two pairs in three ways. This picture has the same numbers as the first one, and it has the $6! = 720$ permutations of the letters as symmetries. Section 9.7 gives the map between the two pictures.
 
 ::: example ex:liet-linear (Symmetries are linear)
-Let $g$ be a permutation of the 15 points that maps lines to lines, with $g(0) = 0$ in addition. We have $B(gx, gy) = B(x, y)$ for all $x, y$. So for all $x, y, z$
-$$
-B(g(x + y) - g(x) - g(y), g(z)) = B(x + y, z) - B(x, z) - B(y, z) = 0 .
-$$
-Here $g(z)$ runs through all of $V$, and only 0 has the value 0 with all vectors. So $g(x + y) = g(x) + g(y)$, and $g$ is linear.
+Let $g$ be a permutation of the 15 points that maps lines to lines, with $g(0) = 0$ in addition. We have $B(gx, gy) = B(x, y)$ for all $x, y$. Let $d = g(x + y) - g(x) - g(y)$. Then $B(d, g(z)) = B(x + y, z) - B(x, z) - B(y, z) = 0$ for all $z$. Here $g(z)$ runs through all of $V$, and only 0 has the value 0 with all vectors. So $g(x + y) = g(x) + g(y)$, and $g$ is linear.
 :::
 
 So the group of all symmetries of @fig:liet-opening is $G$, the group of the $4 \times 4$ matrices over $\mathbb{F}_2$ that keep $B$. The drawing itself shows only 10 of them, the rotations and reflections of a pentagon.

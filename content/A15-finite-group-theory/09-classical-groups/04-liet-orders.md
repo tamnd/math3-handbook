@@ -2,7 +2,7 @@
 title: The groups and their orders
 ---
 
-Now we name the groups. By Section 9.2 a nondegenerate form is determined up to isometry by its kind, its dimension and, for quadratic forms, one more piece of information. Isometric spaces have isomorphic isometry groups.
+By Section 9.2 we know all nondegenerate forms up to isometry. Isometric spaces have isomorphic isometry groups, so we can name the groups.
 
 ::: definition def:liet-groups (Finite classical groups) {lean="none: Mathlib has Matrix.symplecticGroup, Matrix.unitaryGroup and QuadraticMap.IsometryEquiv, and the ties are not made yet"}
 Let $n, m \ge 1$, let $q$ be a power of a prime, and let $\varepsilon$ be one of the signs $+$ and $-$.
@@ -14,7 +14,7 @@ Let $n, m \ge 1$, let $q$ be a power of a prime, and let $\varepsilon$ be one of
 These groups, the groups $\mathrm{GL}_n(q)$, and the groups that we get from them as derived groups and as quotients by scalars, are the **finite classical groups**.
 :::
 
-The two forms in odd dimension are multiples of each other for odd $q$, so they have the same isometries. The unitary groups consist of matrices over $\mathbb{F}_{q^2}$. Some books write $\mathrm{U}_n(q^2)$ for this reason, so look at the convention before you compare orders.
+The two forms in odd dimension are multiples of each other for odd $q$, so they have the same isometries. The unitary groups consist of matrices over $\mathbb{F}_{q^2}$, so some books write $\mathrm{U}_n(q^2)$.
 
 To find the order we follow the count of @ex:liet-order-720. We need the number of hyperbolic pairs.
 
@@ -34,11 +34,7 @@ In the formulas $\varepsilon$ stands for $1$ or $-1$.
 ::: proof
 *The number $I$.* For the alternating form all nonzero vectors count. For quadratic forms $I = Z(V) - 1$ with $Z(V)$ from @eq:liet-zeros, and $q^{2m-1} + \varepsilon q^m - \varepsilon q^{m-1} - 1$ is the product in the table.
 
-Let $V_n$ be a Hermitian space of dimension $n$ with an orthonormal basis $u_1, \dots, u_n$, and let $Z_n$ be the number of the $v \in V_n$ with $B(v, v) = 0$, with the zero vector. Write $v = w + au_n$ with $w \in V_{n-1} = \langle u_1, \dots, u_{n-1} \rangle$. Then $B(v, v) = B(w, w) + a\bar a$. If $B(w, w) = 0$, only $a = 0$ gives 0. For each of the other $w$ there are $q + 1$ values of $a$. So
-$$
-Z_n = Z_{n-1} + (q + 1)(q^{2n-2} - Z_{n-1}) = (q + 1)q^{2n-2} - qZ_{n-1} .
-$$
-With $Z_1 = 1$ we get by induction $Z_n = q^{2n-1} + (-1)^n(q^n - q^{n-1})$, and $I = Z_n - 1$ is the product in the table.
+Let $V_n$ be a Hermitian space of dimension $n$ with an orthonormal basis $u_1, \dots, u_n$, and let $Z_n$ be the number of the $v \in V_n$ with $B(v, v) = 0$, with the zero vector. Write $v = w + au_n$ with $w \in V_{n-1} = \langle u_1, \dots, u_{n-1} \rangle$. Then $B(v, v) = B(w, w) + a\bar a$. If $B(w, w) = 0$, only $a = 0$ gives 0. For each of the other $w$ there are $q + 1$ values of $a$. So $Z_n = Z_{n-1} + (q + 1)(q^{2n-2} - Z_{n-1}) = (q + 1)q^{2n-2} - qZ_{n-1}$. With $Z_1 = 1$ we get by induction $Z_n = q^{2n-1} + (-1)^n(q^n - q^{n-1})$, and $I = Z_n - 1$ is the product in the table.
 
 *The number $J$.* Let $A$ be the set of the $w \in V$ with $B(e, w) = 1$. It has $q^{n-1}$ elements, or $q^{2(n-1)}$ in the Hermitian case. It is a union of the sets $\{w + ae\}$, where $a$ runs through the field. In the alternating case all elements of $A$ are isotropic. In the quadratic case $Q(w + ae) = Q(w) + a$, so each of the $q^{n-2}$ sets contains one isotropic vector. In the Hermitian case $B(w + ae, w + ae) = B(w, w) + a + \bar a$ is 0 for $q$ values of $a$. There are $q^{2n-4}$ sets, and we get $q^{2n-3}$ vectors.
 :::
@@ -67,11 +63,7 @@ where $G'$ is the isometry group of $V'$. If $V' = 0$, then $|G'| = 1$. We multi
 
 *Unitary groups.* The factor for the dimension $i$ is $(q^i - (-1)^i)(q^{i-1} - (-1)^{i-1}) \cdot q^{(i-1)+(i-2)}$. This is the product of the two factors that belong to $i$ and $i - 1$ in @eq:liet-orders. For $n = 1$ the group consists of the $a \in \mathbb{F}_{q^2}$ with $a\bar a = 1$. It has $q + 1$ elements, as in the formula. For any $n$ let $M$ be the matrix of $g \in \mathrm{GU}_n(q)$ in an orthonormal basis. Then $\overline{M}^{\,T}M = 1$, so $a = \det M$ satisfies $a\bar a = 1$. All these $a$ occur, for example for the diagonal matrix with the entries $a, 1, \dots, 1$. So $\mathrm{SU}_n(q)$ has index $q + 1$.
 
-*Orthogonal groups in dimension $2m$.* The factor for the dimension $2i$ is $(q^i - \varepsilon)(q^{i-1} + \varepsilon)q^{2i-2}$. For $\varepsilon = +$ the product for $i = 1, \dots, m$ is
-$$
-q^{m(m-1)} \cdot (q^m - 1)\prod_{i=1}^{m-1}(q^i - 1)(q^i + 1) \cdot 2,
-$$
-where the factor 2 is $q^0 + 1$. For $\varepsilon = -$ the last space is the anisotropic plane, which we take as $\mathbb{F}_{q^2}$ with the norm $N$. The $q + 1$ multiplications by an $a$ with $N(a) = 1$ are isometries. They are transitive on the vectors of norm 1. Let $g$ be an isometry with $g(1) = 1$, and let $z \in \mathbb{F}_{q^2}$. Then $g(z)$ and $z$ have the same norm and the same value of the polar form with 1, which is $z + \bar z$. So $g(z)$ is a root of $X^2 - (z + \bar z)X + z\bar z$, and $g(z) \in \{z, \bar z\}$. Fix one $z \notin \mathbb{F}_q$. As $g$ is linear, it is the identity or the map $z \mapsto \bar z$. So the order is $2(q + 1)$. The product with the factors for $i = 2, \dots, m$ is the stated one.
+*Orthogonal groups in dimension $2m$.* The factor for the dimension $2i$ is $(q^i - \varepsilon)(q^{i-1} + \varepsilon)q^{2i-2}$. For $\varepsilon = +$ we multiply over $i = 1, \dots, m$. The factors $(q^i - 1)(q^i + 1)$ with $i < m$ give $q^{2i} - 1$, and the factor 2 is $q^0 + 1$. For $\varepsilon = -$ the last space is the anisotropic plane, which we take as $\mathbb{F}_{q^2}$ with the norm $N$. The $q + 1$ multiplications by an $a$ with $N(a) = 1$ are isometries. They are transitive on the vectors of norm 1. Let $g$ be an isometry with $g(1) = 1$, and let $z \in \mathbb{F}_{q^2}$. Then $g(z)$ and $z$ have the same norm and the same value of the polar form with 1, which is $z + \bar z$. So $g(z)$ is a root of $X^2 - (z + \bar z)X + z\bar z$, and $g(z) \in \{z, \bar z\}$. Fix one $z \notin \mathbb{F}_q$. As $g$ is linear, it is the identity or the map $z \mapsto \bar z$. So the order is $2(q + 1)$. The product with the factors for $i = 2, \dots, m$ is the stated one.
 
 *Orthogonal groups in dimension $2m + 1$.* The factor for the dimension $2i + 1$ is $(q^{2i} - 1)q^{2i-1}$. In dimension 1 the isometries are the factors $a$ with $a^2 = 1$, and there are $\gcd(2, q - 1)$ of them.
 
@@ -96,8 +88,6 @@ The equalities with $6!$ and $8!$ are not accidents, as Section 9.7 shows. For e
 :::
 
 The proof of @eq:liet-order-step also counts in the other direction. The number of forms of one kind on a fixed space is $|\mathrm{GL}_n(q)|$ divided by the order of the isometry group. On $\mathbb{F}_2^2$ there are $6/|\mathrm{O}_2^+(2)| = 3$ quadratic forms of type $+$ and $6/|\mathrm{O}_2^-(2)| = 1$ of type $-$. We listed them in @ex:liet-two-planes.
-
-The exponent of $q$ in each order counts dimensions of a different kind. For $\mathrm{Sp}_{2m}(q)$ the number $q^{m^2}$ is the order of a Sylow $p$-subgroup. In Section 9.8 we find this subgroup in the stabilizer of a chain of subspaces, and we compare the $m$ factors $q^{2i} - 1$ of the different families.
 
 ::: check chk:liet-orders
 1. How many isotropic points has a nondegenerate Hermitian form on $\mathbb{F}_4^3$? What is the order of $\mathrm{PSU}_3(2)$?
