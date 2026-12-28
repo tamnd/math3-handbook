@@ -229,3 +229,22 @@ The result is part of Atiyah's classification of the vector bundles of all ranks
 
    No sheaf in the last row is a sum of two invertible sheaves. By @prop:rrcv-genus-one the classes in $\operatorname{Pic}^0(E)$ are the points of $E$.
 :::
+
+::: solution exr:rrcv-lean
+
+On paper: over an algebraically closed field $f$ is a constant times a product of $\deg f$ factors $x - a$. So the multiplicities of the roots have the sum $\deg f$, and the order at infinity cancels it. For $f = 0$ Lean uses the conventions that there are no roots and that the degree is $0$, and the statement is true too. In the proof the multiplicity of $a$ is the number of times that $a$ occurs in the multiset of the roots.
+
+```lean
+import Mathlib.FieldTheory.IsAlgClosed.Basic
+
+open Polynomial
+
+theorem degree_principal_divisor {k : Type*} [Field k] [IsAlgClosed k] [DecidableEq k]
+    (f : k[X]) :
+    ∑ a ∈ f.roots.toFinset, (f.rootMultiplicity a : ℤ) - f.natDegree = 0 := by
+  have h : ∑ a ∈ f.roots.toFinset, f.rootMultiplicity a = f.natDegree := by
+    simp_rw [← count_roots]
+    rw [Multiset.toFinset_sum_count_eq, IsAlgClosed.card_roots_eq_natDegree]
+  rw [← h, Nat.cast_sum, sub_self]
+```
+:::

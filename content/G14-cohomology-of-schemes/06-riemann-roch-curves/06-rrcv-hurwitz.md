@@ -26,7 +26,7 @@ $$ 2g_C - 2 = n(2g_D - 2) + \sum_{P \in C} d_P\deg P . $$ {#eq:rrcv-hurwitz}
 
 The divisor $R$ is the **ramification divisor of a separable map**. The number $d_P$ is the *exponent of the different* at $P$. It follows from @eq:rrcv-hurwitz that $g_C \geq g_D$.
 
-*Separable is needed.* Let $p > 0$. The Frobenius map $\mathbb{P}^1 \to \mathbb{P}^1$, $t \mapsto t^p$, has degree $p$. Here $d(t^p) = 0$, so the first map in @eq:rrcv-hurwitz-sequence is $0$, and $\Omega_{C/D} = \Omega_C$ has no finite length. No divisor can repair the formula. On a curve of genus $2$ over $\mathbb{F}_3$ the map that raises all coordinates to the power $3$ goes from $C$ to $C$ and has degree $3$. The two sides are then $2$ and $6 + \deg R$.
+*Separable is needed.* Let $p > 0$. The Frobenius map $\mathbb{P}^1 \to \mathbb{P}^1$, $t \mapsto t^p$, has degree $p$. Here $d(t^p) = 0$, so the first map in @eq:rrcv-hurwitz-sequence is $0$, and $\Omega_{C/D} = \Omega_C$ has no finite length. So the formula has no meaning here (@exr:rrcv-frobenius).
 
 ## The exponent
 

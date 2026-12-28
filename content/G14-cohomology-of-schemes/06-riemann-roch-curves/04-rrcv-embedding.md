@@ -82,8 +82,6 @@ $$ 1, \quad x, \quad y, \quad x^2, \quad xy, \quad x^3, \quad y^2 $$
 2. Let $\mathcal{L}$ have degree $0$. Then $h^0(\mathcal{L}(O)) = 1$. So there is exactly one effective divisor $D$ with $\mathcal{O}_E(D) \cong \mathcal{L}(O)$. Its degree is $1$, so it is a rational point $P$. This proves the bijection. The lines cut out the divisors of the sections of $\mathcal{O}_E(3O)$. So $P + Q + R$ is cut out by a line if and only if $\mathcal{O}_E(P + Q + R) \cong \mathcal{O}_E(3O)$, and this says that the sum of the three classes is $0$.
 :::
 
-The theorem also explains the axioms of the group law. The associative law on a cubic is hard to see from the construction with lines, and in $\operatorname{Pic}^0(E)$ there is nothing to prove.
-
 ::: check chk:rrcv-embedding
 
 1. Let $C$ have genus $2$, over an algebraically closed field. Which is the smallest degree in which every line bundle is very ample, and into which $\mathbb{P}^n$ does it map $C$?

@@ -100,8 +100,6 @@ is onto. For all large $n$ the left group is $0$, and then the right group is $0
 Conversely let $\mathcal{L}$ be ample. Some power $\mathcal{L}^m$ with $m \geq 1$ is globally generated. By @cor:rrcv-sections its degree is at least $0$, and if it is $0$, then $\mathcal{L}^m \cong \mathcal{O}_C$. In this case $\mathcal{O}_C$ is ample, so the ideal sheaf $\mathcal{I}_P$ of a point $P$ is globally generated. But $H^0(C, \mathcal{O}_C)$ is a field by @cor:sfin-functions. An element that vanishes at $P$ is $0$, so $H^0(C, \mathcal{I}_P) = 0$ and $\mathcal{I}_P = 0$. This is false. So $\deg\mathcal{L} > 0$.
 :::
 
-The criterion uses the reduced structure on the components. Another structure gives the same answer. For if $C'$ is a closed subscheme of $C$ with the space $C_j$ and with no other component, then $\deg(\mathcal{L}|_{C'}) = \ell(\mathcal{O}_{C', \eta_j})\deg(\mathcal{L}|_{C_j})$ by part 2 of @thm:rrcv-degree, and the two degrees have the same sign.
-
 ::: check chk:rrcv-degree
 
 1. Let $X$ be the double line $x_0^2 = 0$ in $\mathbb{P}^2_k$ and $L$ the line $x_0 = 0$. Find $\deg\mathcal{O}_X(1)$ and $\deg\mathcal{O}_L(1)$, and check part 2 of the theorem.

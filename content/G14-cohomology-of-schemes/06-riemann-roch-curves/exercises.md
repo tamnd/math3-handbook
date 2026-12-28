@@ -154,7 +154,7 @@ theorem degree_principal_divisor {k : Type*} [Field k] [IsAlgClosed k] [Decidabl
   sorry
 ```
 
-Do it first on paper. Then look for lemmas on `Multiset.toFinset` and `Multiset.count`, and for the number of roots over an algebraically closed field.
+Look for lemmas on `Multiset.toFinset` and `Multiset.count`, and for the number of roots over an algebraically closed field.
 :::
 
 ## Talk about it
@@ -163,4 +163,4 @@ Do it first on paper. Then look for lemmas on `Multiset.toFinset` and `Multiset.
 2. A node costs $k^\times$ in the Picard group, and a cusp costs $k$. How can you see from the picture of a cubic which of the two groups appears?
 3. In characteristic $0$ the ramification indices determine the genus of a cover. What information do you need in characteristic $p$, and where in this chapter did you see that it is new?
 
-Project: let $q$ be a power of a prime. Count the points of $y^q + y = x^{q+1}$ over $\mathbb{F}_{q^2}$ for $q = 2, 3, 4, 5$ with a program, and compute the genus of the curve. Then change the exponents, and look for curves of the same genus with more points.
+Project: let $q$ be a power of a prime. Count the points of $y^q + y = x^{q+1}$ over $\mathbb{F}_{q^2}$ for $q = 2, 3, 4, 5$ with a program, and compute the genus of the curve.

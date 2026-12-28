@@ -40,15 +40,12 @@ Now take the curve $y^2 = x^5$ with the same second chart, whose equation is $w^
 
 But this curve is a line in disguise. Put $t = y/x^2$. Then $x = t^2$ and $y = t^5$, and the curve is the image of $\mathbb{P}^1$. On $\mathbb{P}^1$ there are no gaps, because $t^n$ has a pole of order $n$. The singular point at the origin costs two functions: $t$ and $t^3$ are regular on the line, and they are not in $k[t^2, t^5]$.
 
-These observations lead to the questions of this chapter.
+So we have to answer these questions.
 
-- What is the number that replaces $n$ for an arbitrary line bundle on an arbitrary curve (Section 6.2)?
+- Which number replaces $n$ for a line bundle on an arbitrary curve (Section 6.2)?
 - Why does the difference $h^0 - h^1$ depend only on this number, and what is $h^1$ (Section 6.3)?
-- When do the sections of a line bundle give an embedding (Section 6.4)?
 - How much does a singular point cost, and what do forms look like there (Section 6.5)?
-- How do forms change under a map between curves, also when the characteristic divides the number of sheets (Section 6.6)?
-- How large can $h^0$ be when $h^1$ is not $0$, and which curves are extreme (Section 6.7)?
-- What remains true for bundles of higher rank (Section 6.8)?
+- How large can $h^0$ be when $h^1$ is not $0$ (Section 6.7)?
 
 ::: check chk:rrcv-opening
 
