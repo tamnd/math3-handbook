@@ -2,7 +2,7 @@
 title: The solvable radical
 ---
 
-Two groups of order 1440 are $A_5 \times S_4$ and $\operatorname{Aut}(A_6)$. In the first one a solvable group and a simple group lie side by side. The second one has no solvable normal subgroup except $1$. For a general group we first remove the solvable part at the bottom. The rest has a very clear shape.
+Two groups of order 1440 are $A_5 \times S_4$ and $\operatorname{Aut}(A_6)$. In the first one a solvable group and a simple group lie side by side. The second one has no solvable normal subgroup except $1$. For a general group we first remove the solvable part at the bottom. The rest has a clear shape.
 
 ## The largest solvable normal subgroup
 
@@ -39,7 +39,7 @@ $$ {#eq:gfit-kernel-action}
 It is injective by part 2, and it maps $S/R$ onto $\operatorname{Inn}(T_1) \times \dots \times \operatorname{Inn}(T_k)$. We divide by these groups and get part 3. In part 4 the group $K/S$ is isomorphic to a subgroup of a direct product of solvable groups, so it is solvable.
 :::
 
-Parts 1 to 3 do not depend on the classification. Only part 4 uses the conjecture, and there it is an assumption. So each finite group has a normal series
+Parts 1 to 3 do not depend on the classification. Only part 4 uses the conjecture, and there it is an assumption. So each finite group has a normal series, see @fig:gfit-radical:
 $$
 1 \le R \le S \le K \le G
 $$ {#eq:gfit-four-layers}

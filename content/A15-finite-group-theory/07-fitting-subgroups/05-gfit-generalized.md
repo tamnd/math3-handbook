@@ -33,7 +33,7 @@ Together with @eq:gfit-bound this answers the question of Section 7.1. If $N = F
 
 *The group $\mathrm{SL}_2(5)$.* It is quasisimple, so $F^*(\mathrm{SL}_2(5)) = \mathrm{SL}_2(5)$. The Fitting subgroup is the center $\{\pm I\}$. For the group $G = \mathrm{SL}_2(5) \cdot \langle 2I \rangle$ we get $E(G) = \mathrm{SL}_2(5)$, $F(G) = \langle 2I \rangle$ and $F^*(G) = G$.
 
-*The group $A_5 \times S_4$.* The layer contains $A_5 \times 1$. Another component would centralize it and so lie in $1 \times S_4$, which is solvable. So $E = A_5 \times 1$. A nilpotent normal subgroup has a projection to $A_5$ that is normal and nilpotent, so it lies in $1 \times S_4$. Hence $F = 1 \times V_4$, and $F^*(A_5 \times S_4) = A_5 \times V_4$ has order 240.
+*The group $A_5 \times S_4$.* The layer contains $A_5 \times 1$. Another component would centralize it and so lie in $1 \times S_4$, which is solvable. So $E = A_5 \times 1$. A nilpotent normal subgroup has a projection to $A_5$ that is normal and nilpotent, so it lies in $1 \times S_4$. Hence $F = 1 \times V_4$, and $F^*(A_5 \times S_4) = A_5 \times V_4$ has order 240, see @fig:gfit-star.
 
 *The group $W = A_5 \wr \mathbb{Z}/2$ of order 7200.* Let $B = A_5 \times A_5$ be its base group. An element of $W$ that centralizes $B$ does not exchange the two factors, so it lies in $B$ and is $1$. The two factors are components, and another component would lie in $C_W(B) = 1$. The group $F(W)$ commutes with $B = E(W)$ by @eq:gfit-ef, so it is $1$ too. Hence $F^*(W) = B$ has order 3600.
 :::
@@ -56,12 +56,12 @@ Let $G$ be a finite group with $F(G) = 1$. Then $F^*(G) = E(G) = \operatorname{S
 ::: proof
 We have $F^*(G) = E(G)$, and $Z(E(G)) \le F(G) = 1$. By part 3 of @thm:gfit-layer the group $E(G)$ is the direct product of its components, and they are simple.
 
-Let $N$ be a minimal normal subgroup of $G$. It is not abelian because $F(G) = 1$. So it is a product of simple components, and $N \le E(G)$. Hence $\operatorname{Soc}(G) \le E(G)$. In the other direction let $K$ be a component and $N$ the product of all its conjugates. Then $N$ is normal in $G$ and is not $1$, so it contains a minimal normal subgroup $N_0$ of $G$. By what we just saw, $N_0$ is a product of components of $G$. Such a component $L \le N$ is not abelian, so it does not commute with all conjugates of $K$. By @thm:gfit-layer it is one of them. So $N_0$ contains one conjugate of $K$, and then all of them. So $K \le N = N_0 \le \operatorname{Soc}(G)$.
+Let $N$ be a minimal normal subgroup of $G$. It is not abelian because $F(G) = 1$. So it is a product of simple components, and $N \le E(G)$. Hence $\operatorname{Soc}(G) \le E(G)$. In the other direction let $K$ be a component and $N$ the product of all its conjugates. Then $N$ is normal in $G$ and is not $1$, so it contains a minimal normal subgroup $N_0$ of $G$. As we saw above, $N_0$ is a product of components of $G$. Such a component $L \le N$ is not abelian, so it does not commute with all conjugates of $K$. By @thm:gfit-layer it is one of them. So $N_0$ contains one conjugate of $K$, and then all of them. So $K \le N = N_0 \le \operatorname{Soc}(G)$.
 :::
 
 ## Inner automorphisms on chief factors
 
-@thm:gfit-chief describes $F(G)$ by the action on chief factors: its elements act trivially on all of them. For $F^*(G)$ we allow a little more. Let $H/K$ be a chief factor of $G$. An element $g \in G$ acts on $H/K$ as an [[inner-automorphism|inner automorphism]] if there is an $h \in H$ with $gxg^{-1}K = hxh^{-1}K$ for all $x \in H$. This means that $h^{-1}g$ centralizes $H/K$. If $C_G(H/K)$ is the group of the elements that centralize $H/K$, then the condition is
+@thm:gfit-chief describes $F(G)$ by the action on chief factors: its elements act as the identity on all of them. For $F^*(G)$ we allow a little more. Let $H/K$ be a chief factor of $G$. An element $g \in G$ acts on $H/K$ as an [[inner-automorphism|inner automorphism]] if there is an $h \in H$ with $gxg^{-1}K = hxh^{-1}K$ for all $x \in H$. This means that $h^{-1}g$ centralizes $H/K$. If $C_G(H/K)$ is the group of the elements that centralize $H/K$, then the condition is
 $$
 g \in H \cdot C_G(H/K) .
 $$ {#eq:gfit-inner}
@@ -88,9 +88,9 @@ cxyc^{-1}(xy)^{-1} = cxc^{-1} \cdot (cyc^{-1}y^{-1}) \cdot x^{-1} = cxc^{-1}x^{-
 $$ {#eq:gfit-central-map}
 A homomorphism from the perfect group $E$ to an abelian group is trivial. So $c$ centralizes $E$. By Step 1 we have $e \in I$, so $c \in C_I(E)$.
 
-*Step 3: $C = C_I(E)$ is nilpotent.* The group $C$ is normal in $G$. Take a chain $1 = C_0 < C_1 < \dots < C_m = C$ of normal subgroups of $G$ in which each $C_i/C_{i-1}$ is a chief factor. If all these factors are abelian, then the elements of $C \le I$ act trivially on them. So the chain is a central series of $C$, and $C$ is nilpotent.
+*Step 3: $C = C_I(E)$ is nilpotent.* The group $C$ is normal in $G$. Take a chain $1 = C_0 < C_1 < \dots < C_m = C$ of normal subgroups of $G$ in which each $C_i/C_{i-1}$ is a chief factor. If all these factors are abelian, then the elements of $C \le I$ act as the identity on them. So the chain is a central series of $C$, and $C$ is nilpotent.
 
-Suppose that some factor is not abelian, and let $H/A = C_i/C_{i-1}$ be the lowest one. Then $A$ is solvable, and $H \le I$ acts trivially on the factors below $A$. Let $D$ be the last member of the derived series of $H$, so $D = [D, D]$. The quotient $H/A$ is a product of nonabelian simple groups and is perfect. So each member of the derived series of $H$ maps onto $H/A$, and $H = DA$.
+Suppose that some factor is not abelian, and let $H/A = C_i/C_{i-1}$ be the lowest one. Then $A$ is solvable, and $H \le I$ acts as the identity on the factors below $A$. Let $D$ be the last member of the derived series of $H$, so $D = [D, D]$. The quotient $H/A$ is a product of nonabelian simple groups and is perfect. So each member of the derived series of $H$ maps onto $H/A$, and $H = DA$.
 
 We claim that $D$ commutes with $A$. We show $[D, C_j] = 1$ for $j = 0, 1, \dots, i - 1$ by induction. It is clear for $j = 0$. Let it be true for $j - 1$, and let $x \in C_j$. For $d, d' \in D$ the elements $[d, x]$ and $[d', x]$ lie in $C_{j-1}$, so they commute with $D$. Hence
 $$

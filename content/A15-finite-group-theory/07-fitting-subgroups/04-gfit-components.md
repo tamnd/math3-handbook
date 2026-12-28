@@ -2,7 +2,7 @@
 title: Components
 ---
 
-The group $S_5$ needed the simple group $A_5$, and the group $\mathrm{SL}_2(5) \cdot \langle 2I \rangle$ of order 240 needed $\mathrm{SL}_2(5)$. The second group is not simple, but it is very close to $A_5$. We now define this class of groups, look for its members among the subnormal subgroups of $G$, and prove that they cannot disturb each other.
+The group $S_5$ needed the simple group $A_5$, and the group $\mathrm{SL}_2(5) \cdot \langle 2I \rangle$ of order 240 needed $\mathrm{SL}_2(5)$. The second group is not simple, but it is close to $A_5$. We now define this class of groups, look for its members among the subnormal subgroups of $G$, and prove that they cannot disturb each other.
 
 ## Quasisimple groups
 
@@ -30,7 +30,7 @@ Let $K$ be a quasisimple group.
 ## Components and the layer
 
 ::: definition def:gfit-component (Component) {lean="none: not in Mathlib"}
-A **component** of a finite group $G$ is a subnormal quasisimple subgroup of $G$.
+Let $G$ be a finite group. A subnormal quasisimple subgroup of $G$ is a **component of the group** $G$, or a *component* of $G$ for short.
 :::
 
 The two factors of $A_5 \times A_5$ are components. In $A_5 \wr \mathbb{Z}/2$ they are still components, but they are not normal, because the element of order 2 exchanges them. In general an automorphism of $G$ maps components to components. So $G$ permutes its components by conjugation. A solvable group has no components, since a perfect group different from $1$ is not solvable.
@@ -83,7 +83,7 @@ Let $Z = Z(K_1) \cdots Z(K_n)$. An element of $Z(K_i)$ commutes with $K_i$ and w
 
 The proof of part 1 uses "perfect" twice: for $K = G$ and in @eq:gfit-three. A subnormal subgroup of prime order shows that this is needed. In $D_4$ the subgroup $\langle s \rangle$ does not lie in $\langle r \rangle$, and it does not commute with it.
 
-The subgroup $E$ of part 3 is called the **layer** of $G$, and we write $E(G)$.
+The subgroup $E$ of part 3 is called the **layer of the group** $G$, and we write $E(G)$.
 
 ::: example ex:gfit-two-sl25 (Two components with a common center)
 Let $G$ be the group of all maps $X \mapsto AXB^{-1}$ of the set $\mathrm{SL}_2(5)$ to itself, with $A, B \in \mathrm{SL}_2(5)$. The pair $(A, B)$ gives the identity only if $AB^{-1} = I$ (take $X = I$) and $A$ commutes with every $X$. So the kernel of $\mathrm{SL}_2(5) \times \mathrm{SL}_2(5) \to G$ consists of $(I, I)$ and $(-I, -I)$. Hence $|G| = 120^2/2 = 7200$.

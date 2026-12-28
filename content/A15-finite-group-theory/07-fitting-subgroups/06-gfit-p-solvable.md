@@ -67,27 +67,27 @@ For a solvable group $G$ with $O_{p'}(G) = 1$ the theorem says nothing new, beca
 
 ## Two groups that act together
 
-Let a $p'$-group $A$ act on a $p$-group $P$. To see that the action is trivial, it can be enough to look at a small part of $P$. We already know one such result: $A$ acts trivially on $P$ if it does so on the factors of an $A$-invariant series (@cor:schz-trivial-series). The next lemma uses a second group, a $p$-group $B$ that acts on $P$ and commutes with $A$. If $A$ fixes the points that $B$ fixes, then it fixes everything.
+Let a $p'$-group $A$ act on a $p$-group $P$. To see that the action is trivial, it can be enough to look at a small part of $P$. We already know one such result: $A$ acts as the identity on $P$ if it does so on the factors of an $A$-invariant series (@cor:schz-trivial-series). The next lemma uses a second group, a $p$-group $B$ that acts on $P$ and commutes with $A$. If $A$ fixes the points that $B$ fixes, then it fixes everything.
 
 ::: lemma lem:gfit-thompson (Thompson's lemma on $A \times B$) {lean="none: not in Mathlib"}
-Let $P$ be a finite $p$-group and let the group $A \times B$ act on $P$ by automorphisms, where $A$ is a $p'$-group and $B$ is a $p$-group. If $A$ acts trivially on $C_P(B)$, then $A$ acts trivially on $P$.
+Let $P$ be a finite $p$-group and let the group $A \times B$ act on $P$ by automorphisms, where $A$ is a $p'$-group and $B$ is a $p$-group. If $A$ acts as the identity on $C_P(B)$, then $A$ acts as the identity on $P$.
 :::
 
 The proof compares two subgroups of $P$: the commutator $[P, A]$, which measures the action of $A$, and $[P, B]$. If one of them is smaller than $P$, we can use induction in it.
 
 ::: proof
-We compute in the semidirect product $P \rtimes (A \times B)$ and use induction on $|P|$. For $P = 1$ there is nothing to show. If a subgroup $R$ of $P$ is invariant under $A$ and $B$, then $C_R(B) \le C_P(B)$. So $A$ acts trivially on $C_R(B)$, and the lemma holds for $R$ by induction if $R < P$.
+We compute in the semidirect product $P \rtimes (A \times B)$ and use induction on $|P|$. For $P = 1$ there is nothing to show. If a subgroup $R$ of $P$ is invariant under $A$ and $B$, then $C_R(B) \le C_P(B)$. So $A$ acts as the identity on $C_R(B)$, and the lemma holds for $R$ by induction if $R < P$.
 
-*The case $[P, A] < P$.* The group $[P, A]$ is normal in $P$ and invariant under $A$. It is also invariant under $B$, because $B$ commutes with $A$ and maps $P$ to itself. By induction $A$ acts trivially on it, so $[[P, A], A] = 1$. The orders of $P$ and $A$ are coprime and $P$ is solvable, so @thm:schz-coprime-action gives $[[P, A], A] = [P, A]$. Hence $[P, A] = 1$.
+*The case $[P, A] < P$.* The group $[P, A]$ is normal in $P$ and invariant under $A$. It is also invariant under $B$, because $B$ commutes with $A$ and maps $P$ to itself. By induction $A$ acts as the identity on it, so $[[P, A], A] = 1$. The orders of $P$ and $A$ are coprime and $P$ is solvable, so @thm:schz-coprime-action gives $[[P, A], A] = [P, A]$. Hence $[P, A] = 1$.
 
-*The case $[P, A] = P$.* We show that this case does not occur. The group $PB$ is a $p$-group and so nilpotent, and $P \ne 1$ is normal in it. If $[P, PB] = P$, then $P$ lies in every member of the lower central series of $PB$, which is false. So $[P, B] \le [P, PB] < P$. The group $[P, B]$ is normal in $P$ and invariant under $B$ and $A$. By induction $A$ acts trivially on it:
+*The case $[P, A] = P$.* We show that this case does not occur. The group $PB$ is a $p$-group and so nilpotent, and $P \ne 1$ is normal in it. If $[P, PB] = P$, then $P$ lies in every member of the lower central series of $PB$, which is false. So $[P, B] \le [P, PB] < P$. The group $[P, B]$ is normal in $P$ and invariant under $B$ and $A$. By induction $A$ acts as the identity on it:
 $$
 [[P, B], A] = 1 \quad \text{and} \quad [[B, A], P] = 1 .
 $$ {#eq:gfit-ab}
-The second equation is true because $A$ and $B$ commute. By @lem:pgrp-three-subgroups we get $[[A, P], B] = 1$. Since $[A, P] = P$, the group $B$ acts trivially on $P$. So $C_P(B) = P$, and $A$ acts trivially on it by assumption. Then $[P, A] = 1 \ne P$, a contradiction.
+The second equation is true because $A$ and $B$ commute. By @lem:pgrp-three-subgroups we get $[[A, P], B] = 1$. Since $[A, P] = P$, the group $B$ acts as the identity on $P$. So $C_P(B) = P$, and $A$ acts as the identity on it by assumption. Then $[P, A] = 1 \ne P$, a contradiction.
 :::
 
-The assumption that $B$ is a $p$-group is used only for $[P, B] < P$. It is needed. Let $P = \mathbb{F}_4$ with $p = 2$, and let $A = B = \mathbb{F}_4^\times$ act by multiplication. The action of $A \times B$ is well defined, because the two copies commute. Then $C_P(B) = 0$, and $A$ acts trivially on it, but not on $P$.
+The assumption that $B$ is a $p$-group is used only for $[P, B] < P$. It is needed. Let $P = \mathbb{F}_4$ with $p = 2$, and let $A = B = \mathbb{F}_4^\times$ act by multiplication. The action of $A \times B$ is well defined, because the two copies commute. Then $C_P(B) = 0$, and $A$ acts as the identity on it, but not on $P$.
 
 ## Local subgroups
 

@@ -51,7 +51,7 @@ We use induction on $|G|$. For $S = G$ there is nothing to show. Otherwise $S$ l
 *The case $M \le N$.* Now $M$ is a normal subgroup of $N$, but perhaps not a minimal one. It contains a minimal normal subgroup of $N$, so it meets the socle $\operatorname{Soc}(N)$ not only in $1$. The [[socle-of-group|socle]] is characteristic in $N$ (@def:prim-socle), so it is normal in $G$. Then $M \cap \operatorname{Soc}(N) \ne 1$ is normal in $G$, and it is $M$ because $M$ is minimal. So $M \le \operatorname{Soc}(N)$. The induction hypothesis holds for $N$: each minimal normal subgroup of $N$ normalizes $S$. The socle is the product of these subgroups, so it normalizes $S$ too, and $M \le N_G(S)$.
 :::
 
-In $D_8$ the only minimal normal subgroup is the center $\langle r^4 \rangle$, and of course it normalizes each subgroup. In $S_4$ the lemma says something about $V_4$: it normalizes each of its own subgroups. A normal subgroup that is not minimal can fail. In $D_4$ the subgroup $\langle r \rangle$ is normal, but $r$ does not normalize $\langle s \rangle$.
+In $D_8$ the only minimal normal subgroup is the center $\langle r^4 \rangle$, and a central subgroup normalizes each subgroup. In $S_4$ the lemma says something about $V_4$: it normalizes each of its own subgroups. A normal subgroup that is not minimal can fail. In $D_4$ the subgroup $\langle r \rangle$ is normal, but $r$ does not normalize $\langle s \rangle$.
 
 ::: theorem thm:gfit-join (Join of subnormal subgroups) {lean="none: Mathlib has the intersection of subnormal subgroups, not the join"}
 Let $S$ and $T$ be subnormal subgroups of a finite group $G$. Then the subgroup $\langle S, T \rangle$ is subnormal in $G$.

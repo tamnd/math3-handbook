@@ -32,49 +32,49 @@ In Go a subgroup is a set of positions in the list of the elements. The method `
 ```go file=examples/A15/fitting/fitting.go region=core
 // Core returns the largest normal subgroup of G in the subgroup h.
 func (g *Group) Core(h Set) Set {
-	for size := h.Len(); ; {
-		d := make(Set, len(h))
-		for x := range h {
-			d[x] = h[x]
-			for _, s := range g.Gens {
-				d[x] = d[x] && h[g.Conj(s, x)]
-			}
-		}
-		h = d
-		if h.Len() == size {
-			return h
-		}
-		size = h.Len()
-	}
+    for size := h.Len(); ; {
+        d := make(Set, len(h))
+        for x := range h {
+            d[x] = h[x]
+            for _, s := range g.Gens {
+                d[x] = d[x] && h[g.Conj(s, x)]
+            }
+        }
+        h = d
+        if h.Len() == size {
+            return h
+        }
+        size = h.Len()
+    }
 }
 
 // PCore returns the preimage in G of O_p(G/N): the core of PN, for a Sylow
 // p-subgroup P.
 func (g *Group) PCore(p int, n Set) Set {
-	pn, _ := g.Span(append(n.List(), g.sylow[p]...)...)
-	return g.Core(pn)
+    pn, _ := g.Span(append(n.List(), g.sylow[p]...)...)
+    return g.Core(pn)
 }
 
 // Fitting returns the preimage in G of the Fitting subgroup of G/N.
 func (g *Group) Fitting(n Set) Set {
-	f := n
-	for _, p := range primes(len(g.Elems)) {
-		f = g.Join(f, g.PCore(p, n))
-	}
-	return f
+    f := n
+    for _, p := range primes(len(g.Elems)) {
+        f = g.Join(f, g.PCore(p, n))
+    }
+    return f
 }
 
 // Radical returns the solvable radical of G, the last member of the Fitting
 // series 1 < F(G) < ...
 func (g *Group) Radical() Set {
-	r := g.One()
-	for {
-		f := g.Fitting(r)
-		if f.Len() == r.Len() {
-			return r
-		}
-		r = f
-	}
+    r := g.One()
+    for {
+        f := g.Fitting(r)
+        if f.Len() == r.Len() {
+            return r
+        }
+        r = f
+    }
 }
 ```
 
@@ -85,10 +85,10 @@ The layer follows step 5. The method `Minimal` returns the subgroups $M$, and wi
 // the minimal normal subgroups of G/Z in C/Z, C = C_G(F) and Z = the
 // intersection of C and F.
 func (g *Group) Layer() Set {
-	f := g.Fitting(g.One())
-	c := g.Centralizer(f)
-	z := Meet(c, f)
-	return g.Derived(g.Join(append(g.Minimal(z, c), z)...))
+    f := g.Fitting(g.One())
+    c := g.Centralizer(f)
+    z := Meet(c, f)
+    return g.Derived(g.Join(append(g.Minimal(z, c), z)...))
 }
 
 // Star returns the generalized Fitting subgroup F^*(G) = E(G)F(G).

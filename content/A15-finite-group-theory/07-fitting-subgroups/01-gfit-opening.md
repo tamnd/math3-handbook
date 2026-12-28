@@ -4,7 +4,7 @@ title: Which part controls the rest?
 
 Take an element $g \in S_4$ that commutes with each element of $V_4 = \{1, (1\ 2)(3\ 4), (1\ 3)(2\ 4), (1\ 4)(2\ 3)\}$. The group $V_4$ sends the point 1 to each of the four points, so some $v \in V_4$ has $v(1) = g(1)$. Then $h = v^{-1}g$ fixes 1 and still commutes with $V_4$. For $w \in V_4$ we get $h(w(1)) = w(h(1)) = w(1)$, so $h$ fixes all points. Hence $g = v$ lies in $V_4$.
 
-This small fact says a lot about $S_4$. Each $g$ acts on the normal subgroup $V_4$ by the conjugation $x \mapsto gxg^{-1}$. This gives a homomorphism $S_4 \to \operatorname{Aut}(V_4)$, and its kernel is the centralizer of $V_4$, which is $V_4$ itself. So $S_4/V_4$ is a group of automorphisms of $V_4$. As $\operatorname{Aut}(V_4)$ has only 6 elements, a group with such a normal subgroup $V_4$ has at most 24 elements.
+This small fact tells us much about $S_4$. Each $g$ acts on the normal subgroup $V_4$ by the conjugation $x \mapsto gxg^{-1}$. This gives a homomorphism $S_4 \to \operatorname{Aut}(V_4)$, and its kernel is the centralizer of $V_4$, which is $V_4$ itself. So $S_4/V_4$ is a group of automorphisms of $V_4$. As $\operatorname{Aut}(V_4)$ has only 6 elements, a group with such a normal subgroup $V_4$ has at most 24 elements.
 
 ## A normal subgroup that contains its centralizer
 
@@ -18,7 +18,7 @@ $$
 $$ {#eq:gfit-bound}
 We then say that $N$ controls $G$. Only finitely many groups $G$ are possible for a given $N$, and each quotient $G/Z(N)$ is a subgroup of $\operatorname{Aut}(N)$.
 
-Of course $N = G$ always has this property. The subgroup $N$ helps only if it is simpler than $G$. In $S_4$ it is abelian. Can we always find a normal subgroup $N$ of a simple form that controls $G$?
+The choice $N = G$ always has this property. The subgroup $N$ helps only if it is simpler than $G$. In $S_4$ it is abelian. Can we always find a normal subgroup $N$ of a simple form that controls $G$?
 
 ## Two groups where a nilpotent subgroup fails
 

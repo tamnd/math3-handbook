@@ -9174,7 +9174,7 @@
     en: component of a group
     vi: thành phần của nhóm
   forms:
-    en: [components of a group]
+    en: [components of a group, component of the group]
     vi: [các thành phần của nhóm]
   home: A15/07-fitting-subgroups/04-gfit-components
   prerequisites: [quasisimple-group, subnormal-subgroup]
@@ -9183,7 +9183,7 @@
     en: layer of a group
     vi: tầng của nhóm
   forms:
-    en: [layers of a group]
+    en: [layers of a group, layer of the group]
     vi: [các tầng của nhóm]
   home: A15/07-fitting-subgroups/04-gfit-components
   prerequisites: [component-of-group]

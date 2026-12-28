@@ -109,6 +109,28 @@ type example struct {
 	want string // the orders of G, F(G), the components, F^*(G), the radical
 }
 
+// affine returns the group of the maps v -> Av+b on the p^2 vectors, for the
+// matrices A that ms generate.
+func affine(p int, ms ...Mat) *Group {
+	maps := []func(x, y int) (int, int){
+		func(x, y int) (int, int) { return x + 1, y },
+		func(x, y int) (int, int) { return x, y + 1 },
+	}
+	for _, m := range ms {
+		maps = append(maps, func(x, y int) (int, int) { return m[0]*x + m[1]*y, m[2]*x + m[3]*y })
+	}
+	var gens []perm.Perm
+	for _, f := range maps {
+		g := make(perm.Perm, p*p)
+		for v := range g {
+			x, y := f(v/p, v%p)
+			g[v] = x%p*p + y%p
+		}
+		gens = append(gens, g)
+	}
+	return New(p*p, gens)
+}
+
 func examples() []example {
 	return []example{
 		{"S_3", Parse(3, "(1 2 3); (1 2)"), "6 3 [] 3 6"},
@@ -125,6 +147,7 @@ func examples() []example {
 		{"S_4 x S_3", Parse(7, "(1 2 3 4); (1 2); (5 6 7); (5 6)"), "144 12 [] 12 144"},
 		{"A_4 x S_3", Parse(7, "(1 2 3); (2 3 4); (5 6 7); (5 6)"), "72 12 [] 12 72"},
 		{"S_6", Parse(6, "(1 2 3 4 5 6); (1 2)"), "720 1 [360] 360 1"},
+		{"the maps v -> Av+b", affine(5, upper, lower), "3000 25 [] 25 50"},
 	}
 }
 
@@ -155,6 +178,22 @@ func TestExamples(t *testing.T) {
 			if nilpotent(g.Closure(g.Gens, x), orders) != fit[x] {
 				t.Errorf("%s: the Fitting subgroup is wrong at %v", e.name, g.Elems[x])
 			}
+		}
+	}
+}
+
+func TestDihedral(t *testing.T) {
+	for n := 3; n <= 32; n++ {
+		r, s := make(perm.Perm, n), make(perm.Perm, n)
+		for i := range n {
+			r[i], s[i] = (i+1)%n, (n-i)%n
+		}
+		want := n
+		if n&(n-1) == 0 {
+			want = 2 * n
+		}
+		if g := New(n, []perm.Perm{r, s}); len(g.Elems) != 2*n || g.Fitting(g.One()).Len() != want {
+			t.Errorf("n = %d: the Fitting subgroup is wrong", n)
 		}
 	}
 }

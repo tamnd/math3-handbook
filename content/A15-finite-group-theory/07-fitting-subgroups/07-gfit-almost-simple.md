@@ -128,7 +128,7 @@ $$
 $$ {#eq:gfit-three-synthemes}
 because for $14$ the other possible partners are $25|36$, with long diagonals, and $23|56$, with duads of $s'$ and $s$. In the same way we find the partners of $25$ and $36$. The three synthemes in @eq:gfit-three-synthemes use each of the nine duads once. So together with $s$ and $s'$ they form a total, and it is the only one.
 
-*Step 3: six totals.* There are $15 \cdot 8 = 120$ ordered pairs of disjoint synthemes. Each total contains $5 \cdot 4 = 20$ of them, and each pair lies in one total. So the number of totals is $120/20 = 6$.
+*Step 3: six totals.* @fig:gfit-totals shows them. There are $15 \cdot 8 = 120$ ordered pairs of disjoint synthemes. Each total contains $5 \cdot 4 = 20$ of them, and each pair lies in one total. So the number of totals is $120/20 = 6$.
 
 *Step 4: the action of $\tau = (1\ 2)$.* Let $X$ be a total. It contains a syntheme $s'$ in which $1$ and $2$ are not paired, so $s' = 1a|2b|cd$. Then $\tau$ maps $s'$ to $1b|2a|cd$. This is another syntheme, and it shares the duad $cd$ with $s'$. Two different synthemes of a total are disjoint, so $\tau(s') \notin X$ and $\tau(X) \ne X$. So $\tau$ fixes no total. As $\tau^2 = 1$, it acts on the six totals as a product of three disjoint transpositions.
 
@@ -150,7 +150,7 @@ Let $H$ be the stabilizer of a total. It has index 6 in $S_6$, and it is isomorp
 ## The groups above $A_6$
 
 ::: example ex:gfit-a6 (The groups between $A_6$ and its automorphism group)
-Let $A = \operatorname{Aut}(A_6)$. The group $S_6$ acts on $A_6$ by conjugation, and no element except $1$ acts trivially. The automorphism $\varphi$ of $S_6$ maps $A_6$ to itself, because $A_6$ is the only subgroup of index 2 (@cor:alt-normal-sn).
+Let $A = \operatorname{Aut}(A_6)$. The group $S_6$ acts on $A_6$ by conjugation, and no element except $1$ acts as the identity. The automorphism $\varphi$ of $S_6$ maps $A_6$ to itself, because $A_6$ is the only subgroup of index 2 (@cor:alt-normal-sn).
 
 The elements of order 3 in $A_6$ form two classes of 40 elements: the 3-cycles, and the products of two disjoint 3-cycles. So an automorphism of $A_6$ preserves the two classes or exchanges them. If it preserves them, it is the conjugation by an element of $S_6$ (@lem:gfit-transpositions). As $\varphi$ exchanges them, $S_6$ has index 2 in $A$, and $|A| = 1440$.
 

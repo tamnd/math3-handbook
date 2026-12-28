@@ -16,7 +16,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $O_p(G)$ | the $p$-core, the largest normal $p$-subgroup | @def:gfit-core |
+| $O_p(G)$ | the $p$-core of a finite group $G$, its largest normal $p$-subgroup | @def:gfit-core |
 | $F(G)$ | the Fitting subgroup, the largest nilpotent normal subgroup | @def:gfit-fitting |
 | $E(G)$ | the layer, the product of the components | 7.4 |
 | $F^*(G)$ | the generalized Fitting subgroup $E(G)F(G)$ | @def:gfit-generalized |
