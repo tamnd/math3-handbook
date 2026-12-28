@@ -5825,6 +5825,8 @@ symbols:
     meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
     local:
+      - scope: C9/05-rsa-encryption
+        meaning: the number 256^(k-2) for a modulus of k bytes, in the attack on the padding of PKCS
       - scope: D5/03-hamming-golay
         meaning: the 12 x 12 bordered circulant in the generator matrix [I | B] of the extended Golay code
       - scope: C3/05-singular-value-decomposition

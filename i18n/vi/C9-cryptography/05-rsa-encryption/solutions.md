@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C9-cryptography/05-rsa-encryption/solutions.md
-source_hash: "39a48ee3"
+source_hash: "557cafbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -226,6 +226,20 @@ Vậy hai trong ba tập cho nhân tử đó. Điều này phù hợp với nh�
 2. Bây giờ $f(x) = (A + 2^j x)^3 - c$ có hệ số cao nhất $2^{3j}$. Vì $N$ lẻ, số $u = 2^{-3j} \bmod N$ tồn tại, và $g(x) = u f(x)$, rút gọn theo môđun $N$, là đa thức monic có cùng các nghiệm theo môđun $N$. Phần 1 áp dụng được cho $g$.
 3. Giả thiết RSA nói về một phần tử khả nghịch phân phối đều. Ở đây $m$ nằm trong một tập đã biết có ít hơn $N^{1/3}$ phần tử, chiếm một tỉ lệ nhỏ hơn $2N^{-2/3}$ của mọi phần tử khả nghịch, vì $\varphi(N) > N/2$, và tỉ lệ này là không đáng kể. Giả thiết không nói gì về một tập như vậy.
 4. Cận là $N^{1/65537} < 2^{2048/65537} < 2^{0.04}$, nên chỉ có $|x_0| \le 1$, ít hơn hai bit. Với một số $e$ lớn, phương pháp này không tìm được gì có ích.
+:::
+
+::: solution exr:rsac-bleichenbacher
+1. Truy vấn chỉ hợp khuôn nếu $ms \bmod N$ nằm trong $\{2B, \ldots, 3B - 1\}$. Vì $s \le N/(3B)$ và $m < 3B$, ta có $ms < N$, nên $ms \bmod N = ms$. Vì $s \ge 2$ và $m \ge 2B$, ta có $ms \ge 4B > 3B - 1$. Vậy truy vấn không hợp khuôn.
+
+2. Quy nạp theo $i$. Số $m$ nằm trong $[2B, 3B - 1]$, là đoạn duy nhất của $M_0$. Giả sử $m$ nằm trong $[a, b]$ thuộc $M_{i-1}$. Thừa số $s_i$ đã được chấp nhận, nên $c\,s_i^e \bmod N$ hợp khuôn, và $(c\,s_i^e)^d \equiv m s_i$ theo @lem:rsac-carmichael. Vậy @eq:rsac-conforming đúng với $s = s_i$. Theo @lem:rsac-bleichenbacher, một $r$ nào đó trong @eq:rsac-bleichenbacher-r cho một đoạn @eq:rsac-bleichenbacher-interval chứa $m$. Đoạn này khác rỗng, nên thuộc $M_i$. Thuật toán chỉ dừng khi $M_i$ là một đoạn $[a, a]$. Đoạn này chứa $m$, nên $a = m$, và $s_0 = 1$.
+
+3. Một đoạn của $M_i$ nằm trong $[(2B + rN)/s_i, (3B - 1 + rN)/s_i]$, có độ dài $(B - 1)/s_i$. Một đoạn số thực có độ dài $L$ chứa nhiều nhất $\lfloor L \rfloor + 1$ số nguyên. Ở bước 2c, $s_i \ge (2B + rN)/b$ và $rN \ge 2(b s_{i-1} - 2B)$. Vậy $s_i \ge (2 b s_{i-1} - 2B)/b = 2 s_{i-1} - 2B/b$, và $2B/b \le 1$. Do đó $s_i - 1 \ge 2(s_{i-1} - 1)$, và sau $j$ bước như vậy $s_{t+j} - 1 \ge 2^j (s_t - 1)$. Một đoạn chứa một số khi $\lfloor (B-1)/s \rfloor = 0$, tức là khi $s \ge B$. Điều này đúng nếu $2^j (s_t - 1) \ge B - 1$. Theo phần 1, $s_t \ge s_1 > N/(3B) > 85$, nên $j = \lceil \log_2 ((B-1)/(s_t - 1)) \rceil$ bước là đủ, ít hơn $\log_2 B = 8(k-2)$. Điều này không nói gì về số đoạn, nhưng mỗi đoạn lúc này là một ứng viên.
+
+4. Theo @eq:rsac-bleichenbacher-r, $r$ nằm trong một đoạn số thực có độ dài
+$$ \frac{(b s_i - 2B) - (a s_i - 3B + 1)}{N} = \frac{s_i (b - a) + B - 1}{N} , $$
+từ đó suy ra số lượng cần tìm. Với $i = 1$ ta có $b - a = B - 1$, nên có nhiều nhất $\lfloor (s_1 + 1)(B-1)/N \rfloor + 1$ giá trị của $r$, khoảng $s_1 B/N + 1$. Mỗi giá trị cho nhiều nhất một đoạn. Vậy khi $s_1$ lớn, thừa số đầu tiên có thể chia tập thành nhiều mảnh, và khi đó cần bước 2b.
+
+5. Khối đúng khuôn dạng khi 8 byte sau $\texttt{00}\,\texttt{02}$ khác 0, và một trong $k - 10$ byte còn lại bằng 0. Các byte độc lập và phân phối đều, nên xác suất của biến cố thứ nhất là $(255/256)^8$, của biến cố thứ hai là $1 - (255/256)^{k-10}$, và $p$ là tích của chúng. Với $k = 32$, $p \approx 0.969 \cdot 0.0825 \approx 0.080$. Với $k = 128$, $p \approx 0.969 \cdot 0.370 \approx 0.358$. Trong mô hình, mỗi truy vấn của bước 2a hợp khuôn với xác suất $q = pB/N$, nên số truy vấn có phân phối hình học với trung bình $1/q$. Trung bình này khoảng $53164/0.080 \approx 665000$ trong trường hợp đầu và $65536/0.358 \approx 183000$ trong trường hợp sau. Xác suất cần nhiều nhất 61047 truy vấn là $1 - (1 - q)^{61047} \approx 1 - e^{-61047/665000} \approx 0.09$. Vậy lần chạy đó gặp may, nhưng không may đến mức đáng ngạc nhiên.
 :::
 
 ::: solution exr:rsac-order-compute
