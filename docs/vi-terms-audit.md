@@ -7128,7 +7128,7 @@ Terms that the plan homes, by chapter. The short words đường cong siêu elip
 | 9 | Hilbert polynomial of a coherent sheaf; numerical polynomial; Snapper polynomial | đa thức Hilbert của bó mạch lạc; đa thức nhận giá trị nguyên; đa thức Snapper |
 | 9 | intersection number of line bundles; Gröbner degeneration; Gotzmann number | số giao của các phân thớ đường; suy biến Gröbner; số Gotzmann |
 | 10 | algebraic de Rham cohomology; Hodge cohomology; Hodge numbers; Hodge diamond | đối đồng điều de Rham đại số; đối đồng điều Hodge; các số Hodge; hình thoi Hodge |
-| 10 | Hodge-to-de Rham spectral sequence; first Chern class in de Rham cohomology | dãy phổ từ Hodge đến de Rham; lớp Chern thứ nhất trong đối đồng điều de Rham |
+| 10 | Hodge-to-de Rham spectral sequence; first de Rham Chern class | dãy phổ từ Hodge đến de Rham; lớp Chern de Rham thứ nhất |
 | 11 | relative Frobenius morphism; Cartier isomorphism; Witt vectors of length two | cấu xạ Frobenius tương đối; đẳng cấu Cartier; vectơ Witt cắt cụt độ dài hai |
 | 11 | scheme liftable to W_2; Kodaira-Akizuki-Nakano vanishing theorem | lược đồ nâng được lên W_2; định lý triệt tiêu Kodaira-Akizuki-Nakano |
 | 12 | algebraic cycle; fundamental cycle of a scheme; rational equivalence; Chow group | chu trình đại số; chu trình cơ bản của lược đồ; tương đương hữu tỉ; nhóm Chow |

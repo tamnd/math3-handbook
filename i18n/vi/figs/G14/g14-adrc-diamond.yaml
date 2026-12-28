@@ -1,0 +1,4 @@
+# The labels of figs/G14/g14-adrc-diamond.py in Vietnamese.
+'$\text{degree } 4 \text{ in } \mathbb{P}^3$': '$\text{bậc } 4 \text{ trong } \mathbb{P}^3$'
+alt:
+  g14-adrc-diamond: "Ba hình thoi gồm các số, với h^{0,0} ở dưới cùng. Mặt phẳng xạ ảnh: 1; 0 0; 0 1 0; 0 0; 1. Mặt bậc bốn: 1; 0 0; 1 20 1; 0 0; 1. Tích của đường thẳng xạ ảnh với một đường cong giống g: 1; g g; 0 2 0; g g; 1. Tổng của các hàng đứng ở bên phải mỗi hình thoi: 1, 0, 1, 0, 1 và 1, 0, 22, 0, 1 và 1, 2g, 2, 2g, 1."
