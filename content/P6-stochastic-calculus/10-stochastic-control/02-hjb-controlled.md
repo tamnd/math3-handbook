@@ -1,5 +1,5 @@
 ---
-title: "Controlled diffusions and the value function"
+title: "Controlled diffusions"
 ---
 
 The control takes values in a closed set $U \subseteq \mathbb{R}^k$, the control set. The coefficients $b : \mathbb{R}^n \times U \to \mathbb{R}^n$ and $\sigma : \mathbb{R}^n \times U \to \mathbb{R}^{n \times m}$ are continuous. For every $M > 0$ there is a constant $K_M$ such that for all $x, y \in \mathbb{R}^n$ and all $u \in U$ with $\lvert u \rvert \le M$

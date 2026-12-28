@@ -7790,7 +7790,7 @@ symbols:
       - scope: N9/02-transport-characteristics
         meaning: the velocity field of a transport equation
       - scope: P6/10-stochastic-control
-        meaning: 'the exercise level of the perpetual put'
+        meaning: 'the drift of a controlled diffusion, as b(x, u), and the coefficient of the control in the regulator'
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -15493,6 +15493,8 @@ symbols:
     local:
       - scope: C7/09-submodular-functions
         meaning: 'the minimum norm point of the base polytope of f'
+      - scope: P6/10-stochastic-control
+        meaning: 'the exercise level \gamma K/(1 + \gamma) of the perpetual put'
   - latex: '\mathcal{K} .'
     meaning: the Kelvin transform of a function
     concept: kelvin-transform
@@ -19908,8 +19910,8 @@ symbols:
   - latex: 'X^{t, x, u}'
     meaning: 'the state of a controlled diffusion from x at the time t under the control u'
     volume: P6
-  - latex: 'L^u'
-    meaning: 'the generator of a controlled diffusion with the control frozen at u'
+  - latex: '\mathcal{L}^u'
+    meaning: 'the generator \mathcal{L} of a controlled diffusion with the control frozen at u'
     volume: P6
   - latex: '\pi^*'
     meaning: 'the optimal fraction of the wealth in the stock'

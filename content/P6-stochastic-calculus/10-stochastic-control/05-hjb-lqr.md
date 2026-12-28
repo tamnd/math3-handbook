@@ -26,13 +26,13 @@ $$ p' = -\frac{r}{b^2} \Big( \frac{y''}{y} - \frac{y'^2}{y^2} \Big) = -\frac{r}{
 So $p$ is a smooth solution of @eq:hjb-riccati on $[0, T]$.
 
 *Verification.* Let $c$ be as in @eq:hjb-riccati and $w = p x^2 + c$. Then $w$ is smooth, $w(T, \cdot) = g$, and $\lvert w \rvert \le C (1 + x^2)$. For every $u$, completing the square gives
-$$ \partial_t w + L^u w + f(x, u) = (p' + 2 a p + q) x^2 + c' + \sigma^2 p + 2 b p x u + r u^2 = r \Big( u + \frac{b}{r} p x \Big)^2 \ge 0 , $$
+$$ \partial_t w + \mathcal{L}^u w + f(x, u) = (p' + 2 a p + q) x^2 + c' + \sigma^2 p + 2 b p x u + r u^2 = r \Big( u + \frac{b}{r} p x \Big)^2 \ge 0 , $$
 with equality exactly at $u = \alpha^*(t, x)$. The feedback coefficients $y \mapsto a y + b \alpha^*(s, y) = (a - b^2 p(s)/r) y$ and $\sigma$ satisfy @eq:ssde-lipschitz, since $p$ is bounded on $[0, T]$. By @prop:hjb-state (2) the feedback is admissible, and its cost is finite, since its state has finite moments and $\lvert u^*_s \rvert \le C \lvert X^*_s \rvert$. Both parts of @thm:hjb-verification give @eq:hjb-lqr-value and the optimality of $\alpha^*$.
 
 *Sign and uniqueness.* The costs are at least $0$, so $p(t) x^2 + c(t) = v(t, x) \ge 0$ for all $x$, and $p(t) \ge 0$. If $\tilde p$ is another solution on $[0, T]$, the verification step applies to it as well, so $\tilde p(t) x^2 + \tilde c(t) = v(t, x) = p(t) x^2 + c(t)$ for all $x$, and $\tilde p = p$.
 :::
 
-The optimal feedback does not depend on $\sigma$. The noise only adds the constant $\sigma^2 \int_t^T p$ to the value (@exr:hjb-sigma). The substitution $p = -(r / b^2) y'/y$ turns the Riccati equation into a linear equation of the second order. Chapter N4 treats this substitution in general (@thm:foe-riccati-linear).
+The optimal feedback does not depend on $\sigma$. The noise only adds the constant $\sigma^2 \int_t^T p$ to the value (@exr:hjb-sigma). The substitution $p = -(r / b^2) y'/y$ turns the Riccati equation into a linear equation of the second order. N4 Chapter 1 treats this substitution in general (@thm:foe-riccati-linear).
 
 @fig:hjb-riccati shows $p$ for $a = -\frac12$, $b = q = r = 1$ and $g_T = 0$. The equation is then $p' = p + p^2 - 1$. Its constant solutions are the roots of $p^2 + p - 1 = 0$, and as the horizon grows, $p(0)$ tends to the positive root $(\sqrt5 - 1)/2 = 0.618034$, the golden ratio minus $1$. The function `RiccatiLimit` of `examples/P6/control` returns this root for any $a$, $b$, $q$ and $r$.
 

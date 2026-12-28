@@ -1,5 +1,5 @@
 ---
-title: "A portfolio with a fixed fraction"
+title: "How much to put in the stock?"
 ---
 
 An investor has the wealth $x > 0$. A bond pays the interest rate $r = 0.02$. A stock has the price $S$ with $dS = S (\mu \, dt + \sigma \, dB)$, a geometric Brownian motion with $\mu = 0.08$ and $\sigma = 0.2$ (@prop:ssde-gbm). The investor keeps the fraction $\pi$ of her wealth in the stock and the rest in the bond, and she trades all the time to keep the fraction fixed. Her wealth then satisfies

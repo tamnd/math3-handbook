@@ -46,9 +46,7 @@ func (s *Source) Normals() (float64, float64) {
 // MertonFraction returns the optimal fraction (mu - r)/(gamma sigma^2) of
 // wealth in the stock, for the utility x^(1-gamma)/(1-gamma).
 func MertonFraction(mu, r, sigma, gamma float64) float64 {
-	// region merton
 	return (mu - r) / (gamma * sigma * sigma)
-	// endregion
 }
 
 // MertonRate returns lambda = (1-gamma)(r + (mu-r)^2/(2 gamma sigma^2)), so
@@ -83,7 +81,6 @@ func Riccati(a, b, q, r, gT, sigma, T float64, n int) (p, c []float64) {
 	c = make([]float64, n+1)
 	h := T / float64(n)
 	p[n] = gT
-	// region riccati
 	for k := n; k > 0; k-- {
 		y := p[k]
 		k1 := riccatiRHS(y, a, b, q, r)
@@ -93,7 +90,6 @@ func Riccati(a, b, q, r, gT, sigma, T float64, n int) (p, c []float64) {
 		p[k-1] = y - h/6*(k1+2*k2+2*k3+k4)
 		c[k-1] = c[k] + sigma*sigma*h/2*(p[k]+p[k-1])
 	}
-	// endregion
 	return p, c
 }
 
@@ -119,7 +115,6 @@ func RegulatorFD(a, b, q, r, sigma, gT, T, L float64, nx, nt int) (x, v []float6
 	p, c := Riccati(a, b, q, r, gT, sigma, T, nt)
 	dt := T / float64(nt)
 	w := make([]float64, nx)
-	// region regulatorfd
 	for k := nt; k > 0; k-- {
 		for i := 1; i < nx-1; i++ {
 			vx := (v[i+1] - v[i-1]) / (2 * dx)
@@ -130,7 +125,6 @@ func RegulatorFD(a, b, q, r, sigma, gT, T, L float64, nx, nt int) (x, v []float6
 		w[nx-1] = w[0]
 		v, w = w, v
 	}
-	// endregion
 	return x, v
 }
 
@@ -190,7 +184,9 @@ func PutStopTruncated(x, b, r, sigma, K, H float64, n int) float64 {
 // points is detected with the law of the Brownian bridge: the log price
 // crosses the level l on a step from y0 to y1, both above l, with the
 // probability exp(-2 (y0 - l)(y1 - l)/(sigma^2 h)). It returns the means and
-// their standard errors.
+// their standard errors. The payoff is discounted at the end of the step in
+// which the crossing happens. When steps is odd, the second normal of the
+// last pair is not used.
 func PutStopSim(levels []float64, x, r, sigma, K, H float64, steps, paths int, seed uint64) (mean, se []float64) {
 	s := NewSource(seed)
 	m := len(levels)
@@ -206,7 +202,6 @@ func PutStopSim(levels []float64, x, r, sigma, K, H float64, steps, paths int, s
 	sd := sigma * math.Sqrt(h)
 	hit := make([]bool, m)
 	pay := make([]float64, m)
-	// region putsim
 	for p := 0; p < paths; p++ {
 		for j := range hit {
 			hit[j], pay[j] = false, 0
@@ -216,6 +211,9 @@ func PutStopSim(levels []float64, x, r, sigma, K, H float64, steps, paths int, s
 		for k := 0; k < steps && left > 0; k += 2 {
 			z1, z2 := s.Normals()
 			for i, z := range []float64{z1, z2} {
+				if k+i >= steps {
+					break
+				}
 				y1 := y + drift + sd*z
 				u := s.Uniform()
 				t := float64(k+1+i) * h
@@ -237,7 +235,6 @@ func PutStopSim(levels []float64, x, r, sigma, K, H float64, steps, paths int, s
 			sq[j] += pay[j] * pay[j]
 		}
 	}
-	// endregion
 	n := float64(paths)
 	for j := range mean {
 		mean[j] /= n

@@ -35,7 +35,7 @@ title: Solutions
 :::
 
 ::: answer chk:hjb-stopping
-1. $\gamma = 0.16/0.16 = 1$, $b = K/2 = 0.5$ and $V(b) = K - b = 0.5$.
+1. $\gamma = 0.16/0.16 = 1$, $x^* = K/2 = 0.5$ and $V(x^*) = K - x^* = 0.5$.
 2. In the limit $m \to \infty$: on $\{\tau = \infty\}$ the term $e^{-r (\tau \wedge \tau_m)} w(X_{\tau \wedge \tau_m})$ tends to $0$ because $w$ is bounded and $r > 0$, and the bound $\sup \lvert w \rvert$ allows dominated convergence. The bound also makes the stopped stochastic integral harmless.
 :::
 
@@ -55,11 +55,11 @@ The equation is $\partial_t w + \frac12 \partial_{xx} w + \min_u (u \, \partial_
 :::
 
 ::: solution exr:hjb-put-level
-$\gamma = 0.06/0.09 = \frac23$ and $b = \frac23 \cdot 100 / \frac53 = 40$. Then $V(100) = 60 \cdot 2.5^{-2/3} = 32.57$.
+$\gamma = 0.06/0.09 = \frac23$ and $x^* = \frac23 \cdot 100 / \frac53 = 40$. Then $V(100) = 60 \cdot 2.5^{-2/3} = 32.57$.
 :::
 
 ::: solution exr:hjb-smooth-fit
-$w''(b-) = 0$, and $w''(b+) = \gamma (\gamma + 1)(K - b)/b^2 = (\gamma + 1)/b > 0$ by $\gamma (K - b) = b$. So $w''$ jumps at $b$. For the level $\ell$, the derivative from the left is $-1$ and from the right $-\gamma (K - \ell)/\ell$. They agree only when $\gamma (K - \ell) = \ell$, that is, $\ell = b$.
+$w''(x^*-) = 0$, and $w''(x^*+) = \gamma (\gamma + 1)(K - x^*)/(x^*)^2 = (\gamma + 1)/x^* > 0$ by $\gamma (K - x^*) = x^*$. So $w''$ jumps at $x^*$. For the level $\ell$, the derivative from the left is $-1$ and from the right $-\gamma (K - \ell)/\ell$. They agree only when $\gamma (K - \ell) = \ell$, that is, $\ell = x^*$.
 :::
 
 ::: solution exr:hjb-finite-regulator
@@ -105,21 +105,21 @@ In @thm:hjb-lqr the Riccati equation is $p' = 2 p^2$ with $p(T) = k/2$, so $1/p$
 :::
 
 ::: solution exr:hjb-dpp-inequality
-Run the proof of @thm:hjb-verification with the end time $t + h < T$ in the place of $T$, and with $\tau_n \wedge (t + h)$ in the place of $\tau_n$. The function $w$ is $C^{1, 2}$ on $[0, t + h] \times \mathbb{R}^n$, so no limit at the time $T$ is needed. The localization in space and in $\int \lvert \sigma \rvert^2$ and the dominated convergence are as before, with the bound $\mathbb{E} \sup_s \lvert w(s, X_s) \rvert < \infty$ from the growth of $w$. Hypothesis 1 gives $w(t, x) \le \mathbb{E}[\int_t^{t + h} f(X_s, u_s) \, ds + w(t + h, X_{t + h})]$, and hypothesis 2 gives equality for $u^*$. With $w = v$, the infimum of the right side over the admissible controls of finite cost is at least $v(t, x)$, and $u^*$ attains $v(t, x)$. This is @eq:hjb-dpp for these controls.
+Run the proof of @thm:hjb-verification with the end time $t + h < T$ in the place of $T$, and with $\tau_k \wedge (t + h)$ in the place of $\tau_k$. The function $w$ is $C^{1, 2}$ on $[0, t + h] \times \mathbb{R}^n$, so no limit at the time $T$ is needed. The localization in space and in $\int \lvert \sigma \rvert^2$ and the dominated convergence are as before, with the bound $\mathbb{E} \sup_s \lvert w(s, X_s) \rvert < \infty$ from the growth of $w$. Hypothesis 1 gives $w(t, x) \le \mathbb{E}[\int_t^{t + h} f(X_s, u_s) \, ds + w(t + h, X_{t + h})]$, and hypothesis 2 gives equality for $u^*$. With $w = v$, the infimum of the right side over the admissible controls of finite cost is at least $v(t, x)$, and $u^*$ attains $v(t, x)$. This is @eq:hjb-dpp for these controls.
 
 No selection is needed because one Markov control $\alpha^*$ is optimal from every start at once: after the time $t + h$ the feedback continues from whatever state was reached. Without a smooth $v$ and an optimal feedback, the proof of "$\le$" in @eq:hjb-dpp must attach to each state $X_{t + h}(\omega)$ a nearly optimal control from that state. The map from the state to the control must be measurable, or the glued process is not a control.
 :::
 
 ::: solution exr:hjb-matrix-riccati
 Let $w = x^{\top} P(t) x + c(t)$ with $c(t) = \int_t^T \operatorname{tr}(\Sigma \Sigma^{\top} P)$. Then $\nabla w = 2 P x$ and $D^2 w = 2 P$, and for every $u$
-$$ \partial_t w + L^u w + x^{\top} Q x + u^{\top} R u = x^{\top} (P' + A^{\top} P + P A + Q) x + c' + \operatorname{tr}(\Sigma \Sigma^{\top} P) + 2 u^{\top} C^{\top} P x + u^{\top} R u . $$
+$$ \partial_t w + \mathcal{L}^u w + x^{\top} Q x + u^{\top} R u = x^{\top} (P' + A^{\top} P + P A + Q) x + c' + \operatorname{tr}(\Sigma \Sigma^{\top} P) + 2 u^{\top} C^{\top} P x + u^{\top} R u . $$
 By the Riccati equation and $c' = -\operatorname{tr}(\Sigma \Sigma^{\top} P)$, the right side is $x^{\top} P C R^{-1} C^{\top} P x + 2 u^{\top} C^{\top} P x + u^{\top} R u = (u + R^{-1} C^{\top} P x)^{\top} R \, (u + R^{-1} C^{\top} P x) \ge 0$, with equality exactly at the feedback. The function $w$ grows like $\lvert x \rvert^2$, the coefficients satisfy @eq:hjb-lipschitz, and the feedback is linear in $x$ with a continuous coefficient, so it is admissible by @prop:hjb-state (2) and has a finite cost. @thm:hjb-verification gives the claim.
 :::
 
 ::: solution exr:hjb-put-convex
-1. By the proof of @prop:hjb-perpetual-put, $L x^{-\gamma} - r x^{-\gamma} = 0$, so Itô's formula gives $dM = -\gamma \sigma M \, dB$. For $s < \tau_\ell$, $X_s > \ell$ and $M_s \le \ell^{-\gamma}$, so the stopped integral has a bounded integrand and $\mathbb{E} M_{t \wedge \tau_\ell} = x^{-\gamma}$. As $t \to \infty$, $M_{t \wedge \tau_\ell} \to e^{-r \tau_\ell} \ell^{-\gamma}$ on $\{\tau_\ell < \infty\}$ and $\to 0$ on $\{\tau_\ell = \infty\}$, with the bound $\ell^{-\gamma}$. Dominated convergence gives $\ell^{-\gamma} \, \mathbb{E}[e^{-r \tau_\ell} \mathbf{1}_{\tau_\ell < \infty}] = x^{-\gamma}$. (The process $M$ is also a martingale on all of $[0, \infty)$, since $M = x^{-\gamma} \exp(-\gamma \sigma B_t - \gamma^2 \sigma^2 t/2)$, but the proof needs only the stopped process.)
-2. The logarithm of $f(\ell) = (K - \ell)(x/\ell)^{-\gamma}$ has the derivative $-1/(K - \ell) + \gamma/\ell$, which decreases strictly and vanishes at $\ell = b$. So $b$ is the only maximum on $(0, K)$, and it lies in $(0, x]$ when $x \ge b$.
-3. $V' = -1$ on $(0, b]$ and $V'(x) = -\gamma (K - b) b^{\gamma} x^{-\gamma - 1}$ on $[b, \infty)$, which increases from $-1$ to $0$. So $V'$ is continuous, negative and increasing, and $V$ is convex and decreasing.
+1. By the proof of @prop:hjb-perpetual-put, $\mathcal{L} x^{-\gamma} - r x^{-\gamma} = 0$, so Itô's formula gives $dM = -\gamma \sigma M \, dB$. For $s < \tau_\ell$, $X_s > \ell$ and $M_s \le \ell^{-\gamma}$, so the stopped integral has a bounded integrand and $\mathbb{E} M_{t \wedge \tau_\ell} = x^{-\gamma}$. As $t \to \infty$, $M_{t \wedge \tau_\ell} \to e^{-r \tau_\ell} \ell^{-\gamma}$ on $\{\tau_\ell < \infty\}$ and $\to 0$ on $\{\tau_\ell = \infty\}$, with the bound $\ell^{-\gamma}$. Dominated convergence gives $\ell^{-\gamma} \, \mathbb{E}[e^{-r \tau_\ell} \mathbf{1}_{\tau_\ell < \infty}] = x^{-\gamma}$. (The process $M$ is also a martingale on all of $[0, \infty)$, since $M = x^{-\gamma} \exp(-\gamma \sigma B_t - \gamma^2 \sigma^2 t/2)$, but the proof needs only the stopped process.)
+2. The logarithm of $f(\ell) = (K - \ell)(x/\ell)^{-\gamma}$ has the derivative $-1/(K - \ell) + \gamma/\ell$, which decreases strictly and vanishes at $\ell = x^*$. So $x^*$ is the only maximum on $(0, K)$, and it lies in $(0, x]$ when $x \ge x^*$.
+3. $V' = -1$ on $(0, x^*]$ and $V'(x) = -\gamma (K - x^*) (x^*)^{\gamma} x^{-\gamma - 1}$ on $[x^*, \infty)$, which increases from $-1$ to $0$. So $V'$ is continuous, negative and increasing, and $V$ is convex and decreasing.
 :::
 
 ::: solution exr:hjb-noisy-exit
@@ -141,7 +141,7 @@ By the Riccati equation and $c' = -\operatorname{tr}(\Sigma \Sigma^{\top} P)$, t
 | $80$ | $11.4487$ | $11.4372$ | $11.4308$ | $0.0587$ |
 | $85$ | $9.9917$ | $9.9851$ | $9.9781$ | $0.0425$ |
 
-The exact values up to the horizon $50$ integrate the density of the first passage time. They are below the formula by $0.04$ at most, since the price rarely reaches a low level for the first time after $50$ years. Each simulated value is within one standard error of the exact value up to $50$. Both the formula and the simulation rank $70$ first among the six levels, in line with the best level $b = 71.43$. The simulation by itself separates $70$ from $75$ by $0.15$, less than twice the single standard errors. All levels use the same paths, so the difference of two estimates is more accurate than the single errors suggest, but a firm ranking of $65$, $70$ and $75$ would need more paths.
+The exact values up to the horizon $50$ integrate the density of the first passage time. They are below the formula by $0.04$ at most, since the price rarely reaches a low level for the first time after $50$ years. Each simulated value is within one standard error of the exact value up to $50$. Both the formula and the simulation rank $70$ first among the six levels, in line with the best level $x^* = 71.43$. The simulation by itself separates $70$ from $75$ by $0.15$, about twice the single standard errors ($0.0855$ and $0.0733$). All levels use the same paths, so the difference of two estimates is more accurate than the single errors suggest, but a firm ranking of $65$, $70$ and $75$ would need more paths.
 :::
 
 ::: solution exr:hjb-lean

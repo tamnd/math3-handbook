@@ -1,11 +1,11 @@
 ---
-title: "The dynamic programming principle"
+title: "Dynamic programming"
 ---
 
 Bellman's idea is to cut a problem at an intermediate time $t + h$. Whatever the controller did before $t + h$, from then on she faces the problem from $(t + h, X_{t + h})$, whose least cost is $v(t + h, X_{t + h})$. So the best she can do is to minimize the cost up to $t + h$ plus this value. @fig:hjb-dpp shows the cut.
 
 ::: figure fig:hjb-dpp {fig=p6-hjb-dpp width=0.95 panels=2}
-The cut of the dynamic programming principle for the regulator with $a = 0$, $b = q = r = 1$, $\sigma = 0.5$, $T = 1$ of Section 10.5, where $v(s, y) = \tanh(1 - s) \, y^2 + 0.25 \log \cosh(1 - s)$. (a) Five paths from $(0, 1)$ under the optimal feedback, solid up to the cut at $s = 0.4$ (the vertical line) and thin after it. (b) The value $y \mapsto v(0.4, y)$ with dots at the five states at the cut.
+The cut of the dynamic programming principle for the regulator with $a = 0$, $b = q = r = 1$, $\sigma = 0.5$, $T = 1$, $g_T = 0$ of Section 10.5, where $v(s, y) = \tanh(1 - s) \, y^2 + 0.25 \log \cosh(1 - s)$. (a) Five paths from $(0, 1)$ under the optimal feedback, solid up to the cut at $s = 0.4$ (the vertical line) and thin after it. (b) The value $y \mapsto v(0.4, y)$ with dots at the five states at the cut.
 :::
 
 In this section we assume more than @eq:hjb-lipschitz:
@@ -23,12 +23,12 @@ where the infimum is over all controls on $[t, T]$.
 Fleming and Soner [@flemingsoner2006, Chapter IV] and Pham [@pham2009, Chapter 3] prove the theorem. We name the **dynamic programming principle** @eq:hjb-dpp and explain where its proof is hard. For "$\ge$", take any control and condition on $\mathcal{F}_{t + h}$. Given $\mathcal{F}_{t + h}$, the cost after $t + h$ is the cost of a control from the random start $(t + h, X_{t + h})$, so it is at least $v(t + h, X_{t + h})$. Making this precise needs regular conditional laws on the space of paths. For "$\le$", one runs a control up to $t + h$ and then switches to a control that is nearly optimal from $(t + h, X_{t + h})$. This control must be chosen as a function of the random state $X_{t + h}$, and the function must be measurable, or the switched process is not a control. A theorem of measurable selection supplies such a choice, or, under @eq:hjb-bounded, a partition of $\mathbb{R}^n$ into small Borel sets together with the continuity of $v$. When the equation below has a smooth solution with an optimal Markov control, @exr:hjb-dpp-inequality proves @eq:hjb-dpp without either tool.
 
 The principle turns into an equation when $h \to 0$. The operator in it is the generator of the diffusion with the control frozen at $u$:
-$$ L^u \varphi(x) = b(x, u) \cdot \nabla \varphi(x) + \frac12 \operatorname{tr} \big( \sigma \sigma^{\top}(x, u) \, D^2 \varphi(x) \big) , $$ {#eq:hjb-generator}
-where $\nabla \varphi$ and $D^2 \varphi$ are the gradient and the Hessian of $\varphi$ in $x$. For a function $w(t, x)$, $L^u w$ acts on $x$.
+$$ \mathcal{L}^u \varphi(x) = b(x, u) \cdot \nabla \varphi(x) + \frac12 \operatorname{tr} \big( \sigma \sigma^{\top}(x, u) \, D^2 \varphi(x) \big) , $$ {#eq:hjb-generator}
+where $\nabla \varphi$ and $D^2 \varphi$ are the gradient and the Hessian of $\varphi$ in $x$. For a function $w(t, x)$, $\mathcal{L}^u w$ acts on $x$.
 
 ::: definition def:hjb-equation (The equation of Hamilton, Jacobi and Bellman)
 The **Hamilton-Jacobi-Bellman equation** of the problem is
-$$ \partial_t w(t, x) + \inf_{u \in U} \big( L^u w(t, x) + f(x, u) \big) = 0 \quad \text{on } [0, T) \times \mathbb{R}^n , \qquad w(T, x) = g(x) . $$ {#eq:hjb-hjb}
+$$ \partial_t w(t, x) + \inf_{u \in U} \big( \mathcal{L}^u w(t, x) + f(x, u) \big) = 0 \quad \text{on } [0, T) \times \mathbb{R}^n , \qquad w(T, x) = g(x) . $$ {#eq:hjb-hjb}
 :::
 
 For a problem of maximization the infimum becomes a supremum. The function $H(x, p, A) = \inf_{u \in U} \big( b(x, u) \cdot p + \frac12 \operatorname{tr}(\sigma \sigma^{\top}(x, u) A) + f(x, u) \big)$ is the Hamiltonian, and the equation reads $\partial_t w + H(x, \nabla w, D^2 w) = 0$.
@@ -39,8 +39,8 @@ Assume @eq:hjb-bounded and the principle @eq:hjb-dpp. If $v \in C^{1, 2}([0, T) 
 
 ::: proof
 The final condition $v(T, \cdot) = g$ is part of @def:hjb-value-function. Fix $t < T$ and $x$, and let $0 < h < T - t$. For a control $u$ with the state $X$, Itô's formula (@cor:itof-time, for the processes after the time $t$) gives
-$$ v(t + h, X_{t + h}) = v(t, x) + \int_t^{t + h} \big( \partial_t v + L^{u_s} v \big)(s, X_s) \, ds + \int_t^{t + h} \nabla v(s, X_s)^{\top} \sigma(X_s, u_s) \, dB_s . $$
-Strictly, @cor:itof-time asks for a function on $\mathbb{R} \times \mathbb{R}^n$. On $[0, t + h] \times \mathbb{R}^n$ the function $v$ agrees with one. To get it, reflect $v$ in the time at $0$ and at $t + h$, as in Section 3.4. Then multiply it by a smooth function of the time that is $1$ on $[0, t + h]$ and vanishes near the ends of the larger interval. The integrand of the stochastic integral is bounded, so the integral has the mean $0$ (@thm:itoi-integral). With $\Gamma(s, y, u) = \partial_t v(s, y) + L^u v(s, y) + f(y, u)$ we get
+$$ v(t + h, X_{t + h}) = v(t, x) + \int_t^{t + h} \big( \partial_t v + \mathcal{L}^{u_s} v \big)(s, X_s) \, ds + \int_t^{t + h} \nabla v(s, X_s)^{\top} \sigma(X_s, u_s) \, dB_s . $$
+Strictly, @cor:itof-time asks for a function on $\mathbb{R} \times \mathbb{R}^n$. On $[0, t + h] \times \mathbb{R}^n$ the function $v$ agrees with one. To get it, reflect $v$ in the time at $0$ and at $t + h$, as in Section 3.4. Then multiply it by a smooth function of the time that is $1$ on $[0, t + h]$ and vanishes near the ends of the larger interval. The integrand of the stochastic integral is bounded, so the integral has the mean $0$ (@thm:itoi-integral). With $\Gamma(s, y, u) = \partial_t v(s, y) + \mathcal{L}^u v(s, y) + f(y, u)$ we get
 $$ \mathbb{E} \Big[ \int_t^{t + h} f(X_s, u_s) \, ds + v(t + h, X_{t + h}) \Big] - v(t, x) = \mathbb{E} \int_t^{t + h} \Gamma(s, X_s, u_s) \, ds . $$ {#eq:hjb-derivation-step}
 The function $\Gamma$ is continuous and bounded on $[0, t + h] \times \mathbb{R}^n \times U$.
 

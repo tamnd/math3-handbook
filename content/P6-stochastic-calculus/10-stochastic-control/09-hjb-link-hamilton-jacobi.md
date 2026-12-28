@@ -2,11 +2,11 @@
 title: "Link: the Hamilton-Jacobi equation"
 ---
 
-This section connects the chapter with the Hamilton-Jacobi equation of Chapter N9. Nothing in this volume depends on it.
+This section connects the chapter with the Hamilton-Jacobi equation of N9 Chapter 9. Nothing in this volume depends on it.
 
 ## The Hopf-Lax formula as a value function {#sec:hjb-link-hopf-lax link=N9}
 
-Chapter N9 solves $u_t + H(\nabla u) = 0$ with $u(x, 0) = g(x)$, for a convex and superlinear $H$ with the Legendre transform $L$, by the Hopf-Lax formula $u(x, t) = \min_y \{ t L((x - y)/t) + g(y) \}$ (@thm:phj-hopf-lax). The formula is the value of a control problem without noise. We show this for $H(p) = L(p) = \frac12 \lvert p \rvert^2$, where all steps are explicit.
+N9 Chapter 9 solves $u_t + H(\nabla u) = 0$ with $u(x, 0) = g(x)$, for a convex and superlinear $H$ with the Legendre transform $L$, by the Hopf-Lax formula $u(x, t) = \min_y \{ t L((x - y)/t) + g(y) \}$ (@thm:phj-hopf-lax). The formula is the value of a control problem without noise. We show this for $H(p) = L(p) = \frac12 \lvert p \rvert^2$, where all steps are explicit.
 
 Take $\sigma = 0$, $b(x, u) = u$ with $U = \mathbb{R}^n$, the running cost $f(x, u) = \frac12 \lvert u \rvert^2$ and a Lipschitz final cost $g$. A control is now a deterministic function $u$ with $\int_s^T \lvert u_r \rvert^2 \, dr < \infty$, and the state is $X_r = x + \int_s^r u$. The infimum in @eq:hjb-hjb is $\inf_u (u \cdot p + \frac12 \lvert u \rvert^2) = -\frac12 \lvert p \rvert^2$, at $u = -p$. So the equation is $\partial_s v - \frac12 \lvert \nabla v \rvert^2 = 0$, and $u(x, t) = v(T - t, x)$ solves the equation of N9 with the time to go $t = T - s$.
 

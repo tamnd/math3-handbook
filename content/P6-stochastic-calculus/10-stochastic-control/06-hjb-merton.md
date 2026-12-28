@@ -1,5 +1,5 @@
 ---
-title: "The portfolio problem of Merton"
+title: "The problem of Merton"
 ---
 
 We return to the investor of Section 10.1 and let her change the fraction at will.

@@ -11,11 +11,11 @@ Write @eq:hjb-hjb for $dX = u \, dt + dB$ with the cost $\mathbb{E} \int_t^T (X_
 :::
 
 ::: exercise exr:hjb-put-level {level=1}
-Find the exercise level $b$ and the value $V(100)$ of the perpetual American put with $r = 0.03$, $\sigma = 0.3$ and $K = 100$.
+Find the exercise level $x^*$ and the value $V(100)$ of the perpetual American put with $r = 0.03$, $\sigma = 0.3$ and $K = 100$.
 :::
 
 ::: exercise exr:hjb-smooth-fit {level=1}
-For the function $w$ of @prop:hjb-perpetual-put, compute $w''(b-)$ and $w''(b+)$, and show that $w$ is not $C^2$. Then show that for a level $\ell \ne b$ in $(0, K)$, the function equal to $K - x$ on $(0, \ell]$ and to $(K - \ell)(x/\ell)^{-\gamma}$ on $(\ell, \infty)$ is not $C^1$ at $\ell$.
+For the function $w$ of @prop:hjb-perpetual-put, compute $w''(x^*-)$ and $w''(x^*+)$, and show that $w$ is not $C^2$. Then show that for a level $\ell \ne x^*$ in $(0, K)$, the function equal to $K - x$ on $(0, \ell]$ and to $(K - \ell)(x/\ell)^{-\gamma}$ on $(\ell, \infty)$ is not $C^1$ at $\ell$.
 :::
 
 ::: exercise exr:hjb-finite-regulator {level=2}
@@ -31,11 +31,11 @@ In the problem of Merton, replace $\Psi$ by $\log y$. Show directly from the for
 :::
 
 ::: exercise exr:hjb-consumption {level=2}
-An investor with the wealth $X$ consumes at the rate $c_s > 0$ and keeps the fraction $\pi_s$ in the stock, so $dX = (X (r + \pi (\mu - r)) - c) \, ds + X \pi \sigma \, dB$. She maximizes $\mathbb{E} \int_0^\infty e^{-\rho s} \log c_s \, ds$ with $\rho > 0$. Write the equation $\rho w = \sup_{c, \pi} (\log c + L^{c, \pi} w)$ for a function $w(x)$, try $w = A \log x + B$, and find $A$, $B$ and the candidate rule. Show that she consumes the fixed fraction $\rho$ of her wealth per unit of time, whatever the market.
+An investor with the wealth $X$ consumes at the rate $c_s > 0$ and keeps the fraction $\pi_s$ in the stock, so $dX = (X (r + \pi (\mu - r)) - c) \, ds + X \pi \sigma \, dB$. She maximizes $\mathbb{E} \int_0^\infty e^{-\rho s} \log c_s \, ds$ with $\rho > 0$. Write the equation $\rho w = \sup_{c, \pi} (\log c + \mathcal{L}^{c, \pi} w)$ for a function $w(x)$, try $w = A \log x + B$, and find $A$, $B$ and the candidate rule. Show that she consumes the fixed fraction $\rho$ of her wealth per unit of time, whatever the market.
 :::
 
 ::: exercise exr:hjb-perpetual-call {level=2}
-Let $dX = r X \, dt + \sigma X \, dB$ with $r > 0$, and let $g(x) = (x - K)^+$ with $K > 0$. Show that the value @eq:hjb-stopping-value of the perpetual call is $V(x) = x$, and that no stopping time attains it. Why does @thm:hjb-stopping-verification not apply?
+Let $dX = r X \, dt + \sigma X \, dB$ with $r > 0$, and let $g(x) = (x - K)^+$ with $K > 0$. Show that the value $V(x) = \sup_\tau \mathbb{E}[e^{-r\tau} g(X^x_\tau) \mathbf{1}_{\tau < \infty}]$, the formula @eq:hjb-stopping-value read for this unbounded $g$, is $V(x) = x$, and that no stopping time attains it. Why does @thm:hjb-stopping-verification not apply?
 :::
 
 ::: exercise exr:hjb-zigzag {level=2}
@@ -64,7 +64,7 @@ Let $dX = (A X + C u) \, dt + \Sigma \, dB$ in $\mathbb{R}^n$, with constant mat
 In the setting of @prop:hjb-perpetual-put, let $0 < \ell \le x$ and let $\tau_\ell$ be the first time that $X \le \ell$.
 
 1. Show that $M_t = e^{-r t} X_t^{-\gamma}$ is a martingale, and deduce $\mathbb{E}[e^{-r \tau_\ell} \mathbf{1}_{\tau_\ell < \infty}] = (x/\ell)^{-\gamma}$.
-2. For $x \ge b$, show that $\ell \mapsto (K - \ell)(x/\ell)^{-\gamma}$ has its only maximum on $(0, \min(x, K))$ at $\ell = b$. So every other level gives less.
+2. For $x \ge x^*$, show that $\ell \mapsto (K - \ell)(x/\ell)^{-\gamma}$ has its only maximum on $(0, \min(x, K)]$ at $\ell = x^*$. So every other level gives less.
 3. Show that $V$ is convex and decreasing.
 :::
 
