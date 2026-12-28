@@ -27,4 +27,12 @@ After this chapter you can:
 
 ## Prerequisites
 
-PREREQ
+From A7 you need associated primes (@prop:pdec-ass-finite), the Hilbert polynomial of a graded module (@thm:hsam-hilbert), dimension after division by one element (@prop:hsam-hypersurface), flat modules over a local ring (@thm:flt-local-free) and Gröbner bases (@prop:grob-exists, @prop:grob-macaulay). Section 9.4 proves the statement @thm:flt-hilbert-polynomial. The definition for projective varieties in G7 is @def:bzt-hilbert-polynomial.
+
+From G13 you need the dimension of schemes over a field (@prop:mph-dimension), extension of sections (@lem:qcoh-extend), sheaves of constant rank (@thm:qcoh-constant-rank), ample line bundles (@thm:lbd-ample), smooth points (@prop:smo-fields, @thm:smo-regular) and flat limits (@thm:flm-limit). Two examples there are close to ours (@ex:flm-cubic, @ex:flm-lines).
+
+From Chapters 1 to 3 you need direct images (@cor:shfc-leray, @prop:cech-projection), base change and products (@thm:cech-flat-base-change, @thm:cech-kunneth) and the numbers of $\mathcal{O}(m)$ (@eq:cpsp-euler, @cor:cpsp-numbers, @thm:cpsp-projective-bundle).
+
+From Chapter 4 you need Serre's theorems (@thm:sfin-serre, @thm:sfin-gamma-star), the Euler characteristic (@lem:sfin-devissage, @prop:sfin-euler), regularity (@thm:sfin-mumford, @cor:sfin-equations) and the examples @ex:sfin-plane-curves, @ex:sfin-double-line and @ex:sfin-regularities.
+
+From Chapter 6 you need degrees on curves (@def:rrcv-degree, @thm:rrcv-degree, @prop:rrcv-pullback) and @lem:rrcv-finite. Chapter 8 gives the constant polynomial of a flat family (@cor:cohb-hilbert). We compare with the numbers on a surface in Chapter 7 (@def:rrsf-intersection, @prop:rrsf-ruled, @thm:rrsf-nakai-moishezon). Only the comparison in Section 9.3 uses them.

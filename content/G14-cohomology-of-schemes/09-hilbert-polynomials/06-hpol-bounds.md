@@ -79,6 +79,24 @@ The polynomial $3z + 1$ has $r = 3 + 1 - 0 = 4$ terms. The twisted cubic is alre
 The numbers $b_j$ come from $P$ step by step: $b_1$ is the degree of $P$, and $P(z + 1) - \binom{z + 1 + b_1}{b_1}$ has the same form with the numbers $b_2, \dots, b_r$. The following Go method does this. It gives the answer “false” when a leading coefficient becomes negative.
 
 ```go file=examples/G14/hilbert/hilbert.go region=terms
+// Terms returns the numbers b_1 >= b_2 >= ... >= b_r >= 0 for which p(m) is the sum of the r binomial coefficients
+// C(m+b_j-j+1, b_j). The result is false if there are no such numbers.
+func (p Poly) Terms() ([]int, bool) {
+    var terms []int
+    for len(p) > 0 {
+        b := len(p) - 1
+        if p[b] < 0 {
+            return nil, false
+        }
+        terms = append(terms, b)
+        values := make([]int, len(p))
+        for m := range values {
+            values[m] = p.At(m+1) - binomial(m+1+b, b)
+        }
+        p = Interpolate(values)
+    }
+    return terms, true
+}
 ```
 
 For $3z + 1$ the first steps give $3(z+1) + 1 - (z + 2) = 2z + 2$, then $z + 2$, then $1$, and then $0$. So the numbers are $1, 1, 1, 0$. For $z^2 + 1$ the method finds no such numbers, and @exr:hpol-surface shows directly that no closed subscheme has this polynomial.
