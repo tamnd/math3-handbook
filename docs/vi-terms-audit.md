@@ -5909,6 +5909,7 @@ Words that need a choice:
 | oblique derivative problem; operator of Schwarz; Hardy projection | bài toán đạo hàm theo phương xiên; toán tử Schwarz; phép chiếu Hardy |
 | flux; gray atmosphere; half-line; winding number | thông lượng; khí quyển xám; nửa đường thẳng; số vòng quấn |
 | inverse up to compact operators; null vector; Weyl spectrum | nghịch đảo modulo các toán tử compact; vectơ của hạt nhân; phổ Weyl |
+| plain sum; 5h rule; translation of an expansion; low numerical rank | tổng thường; quy tắc 5h; phép dời tâm; hạng thấp về mặt số trị |
 
 Terms that the plan homes, by chapter:
 

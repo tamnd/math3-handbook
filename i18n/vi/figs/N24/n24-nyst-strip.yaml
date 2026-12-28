@@ -1,0 +1,4 @@
+# The labels of figs/N24/n24-nyst-strip.py in Vietnamese.
+'value at $(.5, .3)$': 'giá trị tại $(.5, .3)$'
+alt:
+  n24-nyst-strip: "Hai hình. Bên trái: một dải tô màu quanh trục thực trên ba chu kỳ, với hai biên tại cộng trừ log 3. Trên biên trên có ba chấm và trên biên dưới có ba chấm, mỗi chu kỳ một cặp. Bên phải: hai dãy chấm trên thang lôgarit theo N. Các sai số của mật độ giảm dọc theo một đường thẳng nét đứt dốc đứng đến 10 lũy thừa âm 11 tại N = 28. Các sai số của giá trị tại một điểm phía trong nằm gần một đường thẳng nét đứt ít dốc hơn và đạt đến cỡ này tại N = 64."

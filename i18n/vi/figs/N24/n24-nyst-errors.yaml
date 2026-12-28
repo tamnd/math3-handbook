@@ -1,0 +1,7 @@
+# The labels of figs/N24/n24-nyst-errors.py in Vietnamese.
+'$\text{nodes}$': '$\text{số nút}$'
+'trapezoid rule': 'công thức hình thang'
+"Simpson's rule": 'công thức Simpson'
+'rules of Gauss': 'các công thức Gauss'
+alt:
+  n24-nyst-errors: "Ba dãy chấm trên thang lôgarit theo số nút. Dãy của công thức hình thang giảm chậm từ 0.4 với 3 nút đến 0.005 với 17 nút. Dãy của công thức Simpson giảm từ 0.02 đến 4 nhân 10 lũy thừa âm 6. Dãy của các công thức Gauss giảm theo một đường dốc đứng cong dần xuống dưới, từ 0.5 với 1 nút đến 10 lũy thừa âm 12 với 6 nút, và từ 7 nút trở đi luôn ở dưới 10 lũy thừa âm 14."
