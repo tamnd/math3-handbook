@@ -2,7 +2,7 @@
 title: The nine-point circle
 ---
 
-The proof of the opening fact in S16 uses the midpoint theorem, and the figure decides where the points lie. In an obtuse triangle the orthocentre is outside, and two feet of altitudes are outside the sides. A proof with vectors needs no figure. We take the circumcentre $O$ as the origin. Then all three vertices have position vectors of the same length $R$, and the orthocentre has a short formula.
+The proof of the opening fact in S16 uses the midpoint theorem, and it leaves out some special triangles. In an obtuse triangle the orthocentre is outside, and two feet of altitudes are outside the sides. A proof with vectors needs no figure. We take the circumcentre $O$ as the origin. Then all three vertices have position vectors of the same length $R$, and the orthocentre has a short formula.
 
 In this section $ABC$ is a triangle with the circumcircle $\Gamma$, the circumcentre $O$, the circumradius $R$ and the orthocentre $H$. The midpoints of $BC$, $CA$, $AB$ are $M_a$, $M_b$, $M_c$. The feet of the altitudes from $A$, $B$, $C$ are $D$, $E$, $F$, as in Chapter 2.
 

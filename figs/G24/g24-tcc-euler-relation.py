@@ -43,7 +43,7 @@ def euler(cv):
     cv.point(A, "A", pos=90)
     cv.point(B, "B", pos=200)
     cv.point(C, "C", pos=-20)
-    cv.point(O, "O", pos=90)
+    cv.point(O, "O", pos=150)
     cv.point(I, "I", pos=150)
     cv.point(L, "L", pos=-40)
     cv.point(Ia, "I_a", pos=-90)

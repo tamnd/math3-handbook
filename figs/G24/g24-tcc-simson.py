@@ -18,7 +18,7 @@ from mhb.figlib import figure  # noqa: E402
 A, B, C = triangle_from_sides(5.0, 4.4, 5.6)
 O, R = circumcircle(A, B, C)
 H = orthocentre(A, B, C)
-P = on_circle((O, R), 90.0)
+P = on_circle((O, R), 105.0)
 Pa, Pb, Pc = foot(P, B, C), foot(P, C, A), foot(P, A, B)
 Qa, Qb = reflect(P, B, C), reflect(P, C, A)
 X = midpoint(P, H)

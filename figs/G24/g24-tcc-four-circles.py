@@ -62,7 +62,8 @@ def four(cv):
     for V, P, Q in [(A, B, C), (B, C, A), (C, A, B)]:
         u = (V - P) / dist(V, P) + (V - Q) / dist(V, Q)
         cv.point(V)
-        cv.label(V, V_NAME[id(V)], pos=float(np.degrees(np.arctan2(u[1], u[0]))), gap=7.0)
+        pos = -20.0 if V is C else float(np.degrees(np.arctan2(u[1], u[0])))
+        cv.label(V, V_NAME[id(V)], pos=pos, gap=7.0)
     cv.point(I, "I", pos=90)
     cv.point(Ia, "I_a", pos=-90)
     cv.point(Ib, "I_b", pos=0)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.47pt" height="169.85pt" viewBox="0 0 226.47 169.85">
-<!-- figure g24-tcc-imo2012 from figs/G24/g24-tcc-imo2012.py, function imo2012; no label -->
-<metadata id="m3-figure">{"name": "g24-tcc-imo2012", "source": "figs/G24/g24-tcc-imo2012.py", "function": "imo2012", "labels": [], "sha256": "5a2396b6883304b584178b408814e3cc6dfb00bc9e3652b42de293ce35cf1852", "alt": "A triangle ABC and its excircle opposite A, with the centre J. The excircle touches BC at M and the extensions of AB and AC at K and L. The line LM meets BJ at F, and KM meets CJ at G. The lines AF and AG are perpendicular to BJ and CJ and meet the line BC at S and T, on either side of M."}</metadata>
+<!-- figure g24-tcc-imo2012 from figs/G24/g24-tcc-imo2012.py, function imo2012; fig:tcc-imo2012 -->
+<metadata id="m3-figure">{"name": "g24-tcc-imo2012", "source": "figs/G24/g24-tcc-imo2012.py", "function": "imo2012", "labels": ["fig:tcc-imo2012"], "sha256": "d7d00507e1e7e9e7e782e617765f193f7e75ffc25c75d7e9cbe517acc88cbf36", "alt": "A triangle ABC and its excircle opposite A, with the centre J. The excircle touches BC at M and the extensions of AB and AC at K and L. The line LM meets BJ at F, and KM meets CJ at G. The lines AF and AG are perpendicular to BJ and CJ and meet the line BC at S and T, on either side of M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -86,7 +86,7 @@
 <use xlink:href="#glyph-0-3" x="110.541" y="128.687"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="116.3" y="78.998"/>
+<use xlink:href="#glyph-0-4" x="108.953" y="79.422"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="53.134" y="110.689"/>
@@ -98,7 +98,7 @@
 <use xlink:href="#glyph-0-7" x="40.811" y="44.465"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="151.311" y="44.469"/>
+<use xlink:href="#glyph-0-8" x="150.152" y="37.275"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-9" x="15.452" y="63.604"/>
