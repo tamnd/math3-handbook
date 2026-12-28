@@ -8,7 +8,8 @@ lean_lib: D9
 chapters:
   - 01-fourier-expansion
   - 02-influences
+  - 03-degree-and-sensitivity
 source: content/D9-boolean-functions/volume.yaml
-source_hash: "9c082423"
+source_hash: "25a108b4"
 translator: agent
 reviewed_by: ""
