@@ -1965,7 +1965,7 @@ volumes:
     budget: 350
     prerequisites: [D4]
     msc: ["06E", "68Q", "60C"]
-    status: planned
+    status: writing
   - code: D10
     title: Structural Graph Theory
     slug: structural-graph-theory

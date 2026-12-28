@@ -7,3 +7,4 @@ prerequisites: [N6]
 lean_lib: G26
 chapters:
   - 01-helly
+  - 02-convex-bodies

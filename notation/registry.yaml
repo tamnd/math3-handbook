@@ -607,6 +607,8 @@ symbols:
         concept: cohomology-of-projective-space
       - scope: A15/09-classical-groups
         meaning: 'the norm a\bar a of an element a of \mathbb{F}_{q^2}, as N(a)'
+      - scope: G26/02-convex-bodies
+        meaning: 'the normal cone of a convex body K at a point x, as N(K, x)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -1982,7 +1984,7 @@ symbols:
         meaning: 'the place of a number n in a well-founded relation, an ordinal, as |n|'
       - scope: N15/02-hartogs-extension
         meaning: 'the set of all points (\lvert z_1 \rvert, \ldots, \lvert z_n \rvert) with z in a Reinhardt domain \Omega, as \lvert \Omega \rvert; with a star, \lvert \Omega \rvert^*, only the points without a coordinate 0'
-      - scope: G26/01-helly
+      - scope: G26
         meaning: 'the Euclidean norm of a vector x of \mathbb{R}^n, as |x| = \sqrt{\langle x, x \rangle}; for a real number it is the absolute value'
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
@@ -5215,6 +5217,8 @@ symbols:
         meaning: 'the Gaussian width of a set T, as w(T)'
       - scope: N24/06-cauchy-plemelj
         meaning: 'the difference between the kernel of a closed curve \Gamma and \frac12 \cot \frac{\sigma - s}{2}, as w(s, \sigma)'
+      - scope: G26/02-convex-bodies
+        meaning: 'the mean width of a convex body K, as w(K)'
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -5970,6 +5974,8 @@ symbols:
     local:
       - scope: D4/07-exposure-martingales
         meaning: the Hamming distance from a point x to a nonempty set A, the least d_H(x, y) over y in A, as d_H(x, A)
+      - scope: G26/02-convex-bodies
+        meaning: 'the Hausdorff distance of two convex bodies K and L, as d_H(K, L)'
   - latex: 'd_E(s, t)'
     meaning: the edit distance of two strings, the least number of insertions, deletions and substitutions that turn one into the other
     concept: edit-distance
@@ -8003,6 +8009,8 @@ symbols:
       - scope: A15/07-fitting-subgroups
         meaning: 'the Fitting subgroup of a finite group G, its largest nilpotent normal subgroup, as F(G)'
         concept: fitting-subgroup
+      - scope: G26/02-convex-bodies
+        meaning: 'the face of a convex body K in the direction u, as F(K, u)'
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -16138,6 +16146,8 @@ symbols:
     local:
       - scope: N20/07-sharp-isoperimetry
         meaning: 'the support function of a convex set K'
+      - scope: G26/02-convex-bodies
+        meaning: 'the support function of a convex body K, as h_K'
   - latex: '\mathcal{O}_{K,S}'
     meaning: the ring of S-integers of $K$ for a finite set $S$ of primes
     concept: s-integers
@@ -18498,6 +18508,8 @@ symbols:
     local:
       - scope: T8
         meaning: 'the exponent of Mahler for the polynomials of degree at most n at a real number \xi, as w_n(\xi)'
+      - scope: G26/02-convex-bodies
+        meaning: 'the width of a convex body K in the direction u, as w_K(u)'
   - latex: 'F^A'
     meaning: 'the vector space of all functions from a finite set A to a field F'
     volume: D7
@@ -21788,4 +21800,12 @@ symbols:
     volume: G26
   - latex: '\operatorname{pos} .'
     meaning: 'the set of the nonnegative combinations of the points of a set'
+    volume: G26
+  # G26 Convex Geometry, Chapter 2
+  - latex: '\operatorname{exp} K'
+    meaning: 'the set of exposed points of a convex body K'
+    concept: exposed-point
+    volume: G26
+  - latex: '\operatorname{per}(K)'
+    meaning: 'the perimeter of a plane convex body K'
     volume: G26
