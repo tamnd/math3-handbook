@@ -57,6 +57,7 @@ Let $\mathcal{W}$ be the set of plane bodies $K$ with $0 \in K$ and $w_K(u) = 1$
 :::
 
 ::: check chk:cbod-selection
+
 1. Does the sequence of intervals $[0, j]$ in $\mathbb{R}$ have a convergent subsequence?
 2. In the proof of @thm:cbod-blaschke, why is the limit $h$ a support function and not only a continuous function?
 3. In @ex:cbod-least-triangle, why must the area of the limit triangle be positive?

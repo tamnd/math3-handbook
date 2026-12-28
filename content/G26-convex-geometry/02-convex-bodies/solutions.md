@@ -84,6 +84,7 @@ On paper: there are $x \in A$ with $\langle x, u \rangle = a$ and $y \in C$ with
 
 ```lean
 import Mathlib
+open Pointwise
 
 theorem g26_supp_add {n : ℕ} (u : EuclideanSpace ℝ (Fin n)) {A C : Set (EuclideanSpace ℝ (Fin n))} {a b : ℝ}
     (ha : IsGreatest ((fun x => inner ℝ x u) '' A) a)
@@ -97,7 +98,7 @@ theorem g26_supp_add {n : ℕ} (u : EuclideanSpace ℝ (Fin n)) {A C : Set (Eucl
   exact add_le_add (ha2 ⟨x', hx', rfl⟩) (hb2 ⟨y', hy', rfl⟩)
 ```
 
-The first two lines take the points $x$ and $y$ out of the hypotheses. The `refine` line gives the point $x + y$, and the last three lines prove the bound for a point $x' + y'$.
+The line `open Pointwise` makes $A + C$ the set of the sums $x + y$. The first two lines of the proof take the points $x$ and $y$ out of the hypotheses. The `refine` line gives the point $x + y$, and the last three lines prove the bound for a point $x' + y'$.
 :::
 
 ::: solution exr:cbod-area-h
@@ -196,12 +197,14 @@ The paper also gets uniqueness: up to a rotation and a translation, the Reuleaux
 ## Check yourself
 
 ::: answer chk:cbod-opening
+
 1. The three arcs have the radius $1$ and the angle $\pi/3$, so the perimeter is $3 \cdot \pi/3 = \pi$. The disc of diameter $1$ has the perimeter $\pi$ as well.
 2. For a unit vector $u$, $h_{B(0, 1/2)}(u) = 1/2$ and $h_{B(c, 1/2)}(u) = \langle c, u \rangle + 1/2$.
 3. The width is $1$ in the direction of a side and $\sqrt{2}$ in the direction of a diagonal.
 :::
 
 ::: answer chk:cbod-functions
+
 1. On $[-2, 2]$ we have $|f'(x)| = 4|x|^3 \le 32$, so $32$ is a Lipschitz constant. On $\mathbb{R}$ the quotient $(f(x) - f(0))/x = x^3$ is not bounded, so $f$ is not Lipschitz there.
 2. Near $x = (0, 1)$ we have $f(x + tv) = |t v_1| + 1 + t v_2$ for small $t > 0$, so $f'(x; v) = |v_1| + v_2$. The subgradients are the vectors $a$ with $\langle a, v \rangle \le |v_1| + v_2$ for all $v$. This holds exactly for $a = (a_1, 1)$ with $|a_1| \le 1$.
 3. The function has no derivative on the two axes $\{x_1 = 0\}$ and $\{x_2 = 0\}$. A line in $\mathbb{R}^2$ has the measure $0$, so the union is a null set.
@@ -209,36 +212,42 @@ The paper also gets uniqueness: up to a rotation and a translation, the Reuleaux
 :::
 
 ::: answer chk:cbod-support
+
 1. $h_C(u) = |u_1| + |u_2| = 3/5 + 4/5 = 7/5$.
 2. It is the rectangle $[-1, 1] \times [-2, 2]$, the sum of the segments $[-1, 1] \times \{0\}$ and $\{0\} \times [-2, 2]$.
 3. In the direction $e_1$ the width is $h(e_1) + h(-e_1) = 1 + 1 = 2$. In the direction $e_2$ it is $h(e_2) + h(-e_2) = 1 + 0 = 1$.
 :::
 
 ::: answer chk:cbod-metric
+
 1. On $S^0 = \{1, -1\}$ the support functions are $h_{[0, 1]}(1) = 1$, $h_{[0, 1]}(-1) = 0$, $h_{[0, 2]}(1) = 2$ and $h_{[0, 2]}(-1) = 0$. So the distance is $1$.
 2. $h_{K + M} - h_{L + M} = h_K - h_L$ by @prop:cbod-support-rules, and @eq:cbod-metric gives the claim.
 3. Yes. $h_K(u) = |u_1|$ and $h_{L_t}(u) = |u_1 + t u_2|$, so the difference is at most $|t| |u_2| \le |t|$ in absolute value, and it is $|t|$ at $u = e_2$.
 :::
 
 ::: answer chk:cbod-selection
+
 1. No. The intervals have $d_H([0, j], [0, k]) = |j - k| \ge 1$ for $j \ne k$, so no subsequence is a Cauchy sequence. The intervals do not lie in one ball, so @thm:cbod-blaschke does not apply.
 2. Each $h_j$ is sublinear, and the two conditions of @def:cbod-sublinear pass to pointwise limits. So $h$ is sublinear, and @thm:cbod-support makes it a support function.
 3. The limit triangle $T$ holds $K$, and $K$ holds the disc $B(z, \rho)$. So the area of $T$ is at least $\pi\rho^2 > 0$.
 :::
 
 ::: answer chk:cbod-approximation
+
 1. We need $1 - \cos(\pi/m) < 0.01$, that is $\pi/m < \arccos(0.99) \approx 0.141539$, or $m > 22.196$. So $m \ge 23$. The value for $m = 22$ is $0.010179$, and for $m = 23$ it is $0.009314$.
 2. For $K = B$ we get $Th(x) = \int |x + |x| z| \, \varphi(|z|) \, dz = c|x|$, with $c = \int |e + z| \, \varphi(|z|) \, dz > 0$. The number $c$ is the same for each unit vector $e$, since $\varphi(|z|)$ does not change under rotations. The function $c|x|$ has no derivative at $0$. In general a positively homogeneous function with a derivative at $0$ is linear, so only the support function of a point is smooth at $0$.
 3. The support function of the segment is $h(x) = |x_1|$. It has no derivative at the points $(0, x_2)$, so it is not of class $C^\infty$ on $\mathbb{R}^2 \setminus \{0\}$.
 :::
 
 ::: answer chk:cbod-faces
+
 1. $F(C, (1, 0))$ is the side $\{1\} \times [-1, 1]$, and $F(C, (1, 1))$ is the corner $(1, 1)$.
 2. Yes. For $u = (1, -1)$ each $y \in D^+$ has $y_1 - y_2 \le 1$, since $y_1 \le 1$ and $y_2 \ge 0$. Equality needs $y_1 = 1$ and $y_2 = 0$. So $F(D^+, u) = \{(1, 0)\}$.
 3. $\nabla h_B(u) = u/|u|$, and $F(B, u) = \{u/|u|\}$, as @cor:cbod-gradient says.
 :::
 
 ::: answer chk:cbod-width
+
 1. By @cor:cbod-barbier the perimeter is $2\pi$. The body $K - K$ is $2B$, the disc of radius $2$ about $0$.
 2. No. The point $(1/2, -1/10)$ has the distances $\sqrt{0.26}$ from $(0, 0)$ and $(1, 0)$ and $\sqrt{1.46}$ from $(0, 1)$ and $(1, 1)$. These are less than $\sqrt{2}$, so the square with this point has the diameter $\sqrt{2}$.
 3. $h_K(\theta) = \max(\cos\theta, 0) + \max(\sin\theta, 0)$, and each term has the integral $2$ over $[0, 2\pi]$. So the integral is $4$, the perimeter of the square, as @eq:cbod-perimeter says.

@@ -14,6 +14,7 @@ Let $K$ be a convex body and $\varepsilon > 0$.
 :::
 
 ::: proof
+
 1. The open balls of radius $\varepsilon$ about the points of $K$ cover $K$, so finitely many of them cover $K$, say about $x_1, \dots, x_k$. Let $P = \operatorname{conv}\{x_1, \dots, x_k\}$. Then $P \subseteq K$, and $K \subseteq \{x_1, \dots, x_k\} + \varepsilon B \subseteq P + \varepsilon B$.
 2. Let $\rho B \subseteq K$ with $\rho > 0$, so $h_K(u) \ge \rho$ for unit $u$. Let $\delta = \varepsilon\rho/(1 + \varepsilon)$, and take $P$ from part 1 with $d_H(P, K) \le \delta$. For unit $u$, @eq:cbod-metric gives
 $$ h_K(u) \le h_P(u) + \delta \le h_P(u) + \frac{\delta}{\rho} h_K(u) . $$
@@ -90,6 +91,7 @@ Let $a, b \in \mathbb{R}^n$ and $0 \le t \le 1$. If the line through $a$ and $b$
 :::
 
 ::: check chk:cbod-approximation
+
 1. For which $m$ is $d_H(P_m, B) < 0.01$ by @eq:cbod-regular-polygons?
 2. Why does $Th$ in the proof of @thm:cbod-smooth-approximation fail to be smooth at $0$ for $K = B$?
 3. Show that the segment $[-e_1, e_1]$ in $\mathbb{R}^2$ is not of class $C^\infty_+$.

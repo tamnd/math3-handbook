@@ -38,6 +38,7 @@ The second form in @eq:cbod-mean-width holds since $u \mapsto -u$ keeps $\sigma$
 ## Support functions of some bodies
 
 ::: example ex:cbod-support-examples (Six support functions)
+
 1. A point: $h_{\{a\}}(x) = \langle a, x \rangle$.
 2. A segment $[-a, a]$: the maximum of $\langle ta, x \rangle$ over $-1 \le t \le 1$ is $|\langle a, x \rangle|$.
 3. The cube $C = [-1, 1]^n$: $\langle y, x \rangle = \sum_i y_i x_i$ is largest when $y_i$ is the sign of $x_i$, so $h_C(x) = \sum_i |x_i|$.
@@ -78,6 +79,7 @@ Let $K$ and $L$ be convex bodies in $\mathbb{R}^n$, let $\lambda \ge 0$, let $t 
 :::
 
 ::: proof
+
 1. For $y \in K$ and $y' \in L$ we have $\langle y + y', x \rangle \le h_K(x) + h_L(x)$, with equality when $y$ and $y'$ are maximizers. The other two rules follow from $\langle \lambda y, x \rangle = \lambda \langle y, x \rangle$ and $\langle -y, x \rangle = \langle y, -x \rangle$.
 2. This is part 1 with $L = \{t\}$ and the first example of @ex:cbod-support-examples.
 3. The set $AK$ is the image of $K$ under $y \mapsto Ay$, and $\langle Ay, z \rangle = \langle y, A^{\mathsf T} z \rangle$.
@@ -118,6 +120,7 @@ Left: the unit square $Q$, the disc $rB$ with $r = 0.3$, and the sum $Q + rB$, a
 For two convex polygons the edges of the sum come from the edges of the summands in this way. @cor:cbod-face-sum gives the reason: the face of $K + L$ in a direction is the sum of the faces of $K$ and $L$. The function `Sum` in `examples/G26/support/support.go` adds two polygons by this rule. Its tests check the area $3$ of the hexagon and the area @eq:cbod-square-disc, with polygons of many sides in place of the disc.
 
 ::: check chk:cbod-support
+
 1. Find $h_C(u)$ for the square $C = [-1, 1]^2$ and $u = (3/5, 4/5)$.
 2. Of which body is $h(x) = |x_1| + 2|x_2|$ the support function?
 3. Find the widths of the half-disc $D^+$ in the directions $e_1$ and $e_2$.

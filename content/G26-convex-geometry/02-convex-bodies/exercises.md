@@ -35,7 +35,7 @@ For which real $a, b, c$ is $h(x) = a|x_1| + b|x_2| + c(x_1^2 + x_2^2)^{1/2}$ a 
 :::
 
 ::: exercise exr:cbod-lean-sum {level=2 lean=true}
-In Lean take `EuclideanSpace ℝ (Fin n)`. State and prove: if $a$ is the greatest value of $\langle x, u \rangle$ on a set $A$ and $b$ is the greatest value on $C$, then $a + b$ is the greatest value on $A + C$. Use `IsGreatest`, `Set.add_mem_add` and `inner_add_left`.
+In Lean take the space `EuclideanSpace` over the real numbers with the index type `Fin n`. State and prove: if $a$ is the greatest value of $\langle x, u \rangle$ on a set $A$ and $b$ is the greatest value on $C$, then $a + b$ is the greatest value on $A + C$. Use `open Pointwise`, `IsGreatest`, `Set.add_mem_add` and `inner_add_left`.
 :::
 
 ::: exercise exr:cbod-area-h {level=2}

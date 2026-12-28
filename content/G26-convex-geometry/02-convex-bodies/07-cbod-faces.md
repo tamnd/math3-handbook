@@ -90,6 +90,7 @@ Let $x$ be an extreme point of $K$. Then $x = \sum_{i=1}^m \lambda_i e_i$ with $
 :::
 
 ::: check chk:cbod-faces
+
 1. Find $F(C, u)$ for the square $C = [-1, 1]^2$ and $u = (1, 0)$ and $u = (1, 1)$.
 2. Is the corner $(1, 0)$ of the half-disc $D^+$ an exposed point?
 3. Find $\nabla h_B(u)$ for $u \ne 0$, and check @cor:cbod-gradient for the ball.

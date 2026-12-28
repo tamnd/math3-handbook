@@ -76,6 +76,7 @@ Step 3. Let $\varepsilon > 0$. If $K_j \cap L_j \subseteq (K \cap L) + \varepsil
 :::
 
 ::: check chk:cbod-metric
+
 1. Find $d_H([0, 1], [0, 2])$ in $\mathbb{R}$ from the support functions.
 2. Show that $d_H(K + M, L + M) = d_H(K, L)$ for convex bodies $K$, $L$ and $M$.
 3. In @ex:cbod-crossing-segments, is $d_H(L_t, K)$ equal to $|t|$?

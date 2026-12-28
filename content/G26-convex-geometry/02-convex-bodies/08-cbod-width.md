@@ -120,6 +120,7 @@ Each point of $\operatorname{conv} A_i$ lies within $D$ of each point of $A_i$. 
 :::
 
 ::: check chk:cbod-width
+
 1. A plane body $K$ has the width $2$ in each direction. Find its perimeter and the body $K - K$.
 2. Is the square $[0, 1]^2$ complete? If not, find a larger set with the same diameter.
 3. Compute $\int_0^{2\pi} h_K(\theta) \, d\theta$ for $K = [0, 1]^2$, and compare it with the perimeter.

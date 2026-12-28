@@ -38,17 +38,18 @@ The first condition with $\lambda = 0$ gives $p(0) = 0$. A sublinear function is
 Let $f$ be convex on the open convex set $U$, let $x \in U$ and $v \in \mathbb{R}^n$. Then:
 
 1. The quotient $(f(x + tv) - f(x))/t$ decreases as $t > 0$ decreases, and the limit
-$$ f'(x; v) = \lim_{t \downarrow 0} \frac{f(x + tv) - f(x)}{t} $$
-exists as a finite number. In particular $f(x + tv) \ge f(x) + t f'(x; v)$ when $t > 0$ and $x + tv \in U$.
+   $$ f'(x; v) = \lim_{t \downarrow 0} \frac{f(x + tv) - f(x)}{t} $$
+   exists as a finite number. In particular $f(x + tv) \ge f(x) + t f'(x; v)$ when $t > 0$ and $x + tv \in U$.
 2. The function $v \mapsto f'(x; v)$ is sublinear.
 3. If $f$ is Lipschitz with the constant $L$ on a ball about $x$, then $|f'(x; v)| \le L|v|$.
 :::
 
 ::: proof
+
 1. The function $g(t) = f(x + tv)$ is convex on an open interval $I$ that contains $0$. By the lemma of the three chords (@lem:mvt-three-chords), the slope $(g(t) - g(0))/t$ increases with $t$ on $I \setminus \{0\}$. So for $t > 0$ it decreases as $t \downarrow 0$, and it stays above the slope $(g(0) - g(s))/(0 - s)$ for any fixed $s < 0$ in $I$. A decreasing function that is bounded below has a finite limit. The inequality is the statement that the slope at $t$ is at least the limit.
 2. For $\lambda > 0$ we substitute $t = s/\lambda$: $(f(x + t\lambda v) - f(x))/t = \lambda (f(x + s v) - f(x))/s$, and both sides converge as $s \downarrow 0$. For $\lambda = 0$ both sides are $0$. For subadditivity, the point $x + t(v + w)$ is the midpoint of $x + 2tv$ and $x + 2tw$, so
-$$ \frac{f(x + t(v + w)) - f(x)}{t} \le \frac{f(x + 2tv) - f(x)}{2t} + \frac{f(x + 2tw) - f(x)}{2t} . $$
-As $t \downarrow 0$ this gives $f'(x; v + w) \le f'(x; v) + f'(x; w)$.
+   $$ \frac{f(x + t(v + w)) - f(x)}{t} \le \frac{f(x + 2tv) - f(x)}{2t} + \frac{f(x + 2tw) - f(x)}{2t} . $$
+   As $t \downarrow 0$ this gives $f'(x; v + w) \le f'(x; v) + f'(x; w)$.
 3. The quotients have the absolute value at most $L|v|$ for small $t$.
 :::
 
@@ -109,6 +110,7 @@ For part 2, a function with a derivative at $x$ has all partial derivatives ther
 For $n = 1$, Step 2 shows that a convex function on an open interval has a derivative outside a countable set. By @exr:cbod-c1 the derivative is continuous on each open set where it exists.
 
 ::: check chk:cbod-functions
+
 1. Find a Lipschitz constant for $f(x) = x^4$ on $[-2, 2]$, and show that $f$ is not Lipschitz on $\mathbb{R}$.
 2. Compute $f'(x; v)$ for $f(x_1, x_2) = |x_1| + |x_2|$ at $x = (0, 1)$, and find all subgradients there.
 3. Where has $f(x_1, x_2) = |x_1| + |x_2|$ no derivative? Check that this set is a null set.
