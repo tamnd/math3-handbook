@@ -19,5 +19,5 @@ title: Summary
 | $T$, $k$ | a nonabelian simple group, and the number of its copies in the socle | 10.2 |
 | $[t_1, \dots, t_k]$ | the coset of $(t_1, \dots, t_k)$ of the standard diagonal of $T^k$ | 10.5 |
 | $W(T, k)$ | the largest diagonal group, of order $\lvert T \rvert^k \lvert \operatorname{Out}(T) \rvert k!$ | @def:onan-diagonal |
-| $H \wr K$ on $Y^l$ | the product action of a wreath product | @def:onan-product |
+| $H \wr K$ | the wreath product, in product action on $Y^l$ | @def:onan-product |
 | $T \wr_\varphi K$ | the twisted wreath product with respect to $\varphi$ | @def:onan-twisted |

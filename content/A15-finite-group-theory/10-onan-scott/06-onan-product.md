@@ -18,7 +18,7 @@ So $\sigma$ moves the entry in place $i$ to place $\sigma(i)$, as in @eq:sdp-shu
 The same group $H \wr K$ also acts on $l$ copies of $Y$, with $l \cdot |Y|$ points (@thm:prim-imprimitive). That action always has the copies as blocks. The product action has more points, and it has a chance to be primitive.
 
 ::: figure fig:onan-product {fig=a15-onan-product width=0.6}
-The set $Y^3$ for a set $Y$ with three points, as a cube of 27 cells. The element $\sigma = (1\ 2\ 3)$ moves the entry in place 1 to place 2, the one in place 2 to place 3 and the one in place 3 to place 1. It turns the cube about the thick diagonal, whose three cells it fixes. The arrows show the orbit of one more cell.
+The set $Y^3$ for a set $Y$ with three points, as a cube of 27 points. The element $\sigma = (1\ 2\ 3)$ moves the entry in place 1 to place 2, the one in place 2 to place 3 and the one in place 3 to place 1. It turns the cube about the thick diagonal, whose three points it fixes. The arrows show the orbit of one more point.
 :::
 
 ::: example ex:onan-wreath-cyclic (A wreath product that is not primitive)
