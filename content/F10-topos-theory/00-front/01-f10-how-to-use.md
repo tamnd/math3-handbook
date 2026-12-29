@@ -114,6 +114,6 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Only the independence of the continuum hypothesis: the same path without Chapter 10, and with only Section 7.2 from Chapter 7.
 - Logic and computation: Sections 1.1 to 1.7, 1.9, 2.1 to 2.6 and 3.1 to 3.8. Then come Chapters 5 and 6, Sections 7.2, 8.1 to 8.6 and 8.8, and Chapter 11.
 - Geometry: Chapters 1 to 4, Sections 5.1 to 5.8, and Chapter 7.
-- The path to F23 Univalent Foundations: Chapters 1 to 8, and then Section 12.9.
+- The path to F23 Univalent Foundations: Chapters 1 to 8, and then Section 12.8.
 - The path to condensed sets: Chapters 1 to 4, Sections 5.1 to 5.6 and 7.1 to 7.8, and Chapter 12.
 - A course of one semester: Sections 1.1 to 1.7, 1.9, 2.1 to 2.7 and 3.1 to 3.8. Then come Chapter 5 and Sections 6.1 to 6.6 and 7.2. The course ends with Sections 6.9, 8.1 to 8.6 and 8.8 and Chapter 9, or with Sections 7.3 to 7.5 and 10.1 to 10.6.

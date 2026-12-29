@@ -1,0 +1,4 @@
+# The labels of figs/F11/f11-scir-double.py in Vietnamese.
+'$\mathrm{base}$': '$\mathrm{base}$'
+alt:
+  f11-scir-double: "Hình elip ở dưới cùng là đường tròn, với base ở bên phải. Phía trên nó, một đường cong khép kín quay hai lần. Một đường nét đứt đi lên từ base và gặp đường cong tại hai điểm, 0 ở trên và 1 ở dưới. Lượt đi thứ nhất, được tô màu, đi từ 0 tới 1, và lượt đi thứ hai đi từ 1 trở về 0."

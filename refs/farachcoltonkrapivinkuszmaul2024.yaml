@@ -1,0 +1,12 @@
+key: farachcoltonkrapivinkuszmaul2024
+type: inproceedings
+authors: [Martín Farach-Colton, Andrew Krapivin, William Kuszmaul]
+title: Optimal bounds for open addressing without reordering
+booktitle: 2024 IEEE 65th Annual Symposium on Foundations of Computer Science (FOCS 2024)
+publisher: IEEE
+year: 2024
+pages: 594-605
+doi: 10.1109/focs61266.2024.00045
+arxiv: "2501.02305"
+open: true
+note: Disproves the conjecture of Yao on greedy open addressing with funnel hashing, whose expected worst-case probe complexity is O(log^2 1/delta) when a share delta of the cells is free, and proves a matching lower bound for greedy methods. The arXiv version is free.

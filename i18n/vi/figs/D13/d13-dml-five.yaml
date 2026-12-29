@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-dml-five.py in Vietnamese.
+alt:
+  d13-dml-five: "Năm biểu đồ Hasse đặt cạnh nhau, mỗi biểu đồ có năm chấm. Thứ nhất là một xích gồm năm chấm. Tiếp theo là một hình vuông có thêm một chấm ở trên cùng. Tiếp theo là một hình vuông đứng trên một chấm thêm ở dưới cùng. Tiếp theo là ngũ giác N_5: bên trái là một xích đi từ chấm dưới cùng qua a và c đến chấm trên cùng, bên phải là một chấm b được nối với chấm dưới cùng và chấm trên cùng. Cuối cùng là hình thoi M_3, có ba chấm ở hàng giữa."

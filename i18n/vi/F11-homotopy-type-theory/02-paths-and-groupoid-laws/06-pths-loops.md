@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các vòng tại một điểm của một kiểu tạo thành một kiểu có phép hợp thành, và các vòng giữa các vòng lại tạo thành một kiểu khác. Trong tô pô, nhóm đồng luân thứ hai của một không gian có tính giao hoán. Mục này chứng minh phát biểu tương ứng trong lý thuyết kiểu: hai 2-vòng bất kỳ giao hoán với nhau sai khác một 3-đường.
+Các vòng tại một điểm của một kiểu tạo thành một kiểu có phép hợp thành, và các vòng giữa các vòng lại tạo thành một kiểu khác. Trong tôpô, nhóm đồng luân thứ hai của một không gian có tính giao hoán. Mục này chứng minh phát biểu tương ứng trong lý thuyết kiểu: hai 2-vòng bất kỳ giao hoán với nhau sai khác một 3-đường.
 
 ## Kiểu có điểm gốc và không gian vòng
 

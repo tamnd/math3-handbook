@@ -1,0 +1,13 @@
+key: shenfeldvanhandel2023
+type: article
+authors: [Yair Shenfeld, Ramon van Handel]
+title: "The extremals of the Alexandrov-Fenchel inequality for convex polytopes"
+journal: Acta Mathematica
+volume: 231
+number: 1
+year: 2023
+pages: 89-204
+doi: 10.4310/acta.2023.v231.n1.a3
+arxiv: "2011.04059"
+open: true
+note: Finds all cases of equality in the Alexandrov-Fenchel inequality when the reference bodies are polytopes, and treats the equality cases of Stanley's inequality.

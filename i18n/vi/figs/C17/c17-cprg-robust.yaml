@@ -1,0 +1,4 @@
+# The labels of figs/C17/c17-cprg-robust.py in Vietnamese.
+'(a)~the set $U$ of normals': '(a)~tập $U$ các pháp tuyến'
+alt:
+  c17-cprg-robust: "Hai khung. Trái: trong mặt phẳng (a1, a2), một elip dẹt có tâm tại (1, 1), rộng hơn cao, với tám điểm được đánh dấu trên biên của nó. Phải: trong mặt phẳng (x1, x2), tám đường thẳng mảnh có hệ số góc gần trừ 1, đường thẳng nét đứt x1 + x2 = 1, và một miền được tô màu nằm phía dưới và bên trái mọi đường thẳng, có biên phía trên bên phải là một đường cong trơn tiếp xúc với mọi đường thẳng."

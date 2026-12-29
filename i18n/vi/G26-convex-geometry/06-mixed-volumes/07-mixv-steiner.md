@@ -25,7 +25,7 @@ Số $W_j(K)$ trong @eq:mixv-steiner là **tích phân quermass** thứ $j$ củ
 
 Ở đây $W_0(K) = \operatorname{vol}(K)$ và $W_n(K) = \operatorname{vol}(B) = \kappa_n$. Theo @eq:mixv-ball-measure, $W_{n-1}(K) = V(B, \dots, B, K) = \kappa_n w(K)/2$. Với hình lập phương đơn vị, @ex:mixv-cube cho $W_1 = 2$, $W_2 = \pi$ và $S(Q) = 6$, tổng diện tích của sáu mặt.
 
-@fig:mixv-steiner cho thấy trường hợp phẳng với tam giác $T = \operatorname{conv}\{0, (2, 0), (0, 1)\}$. Các hình chữ nhật trên các cạnh có tổng diện tích $(3 + \sqrt{5}) t$, và các hình quạt tại các góc lấp đầy một hình tròn bán kính $t$. Vậy đa thức Steiner của $T$ là $1 + (3 + \sqrt{5}) t + \pi t^2$. Chương trình vẽ hình kiểm tra điều này bằng cách đếm các điểm của một lưới mịn.
+@fig:mixv-steiner cho thấy trường hợp phẳng với tam giác $T = \operatorname{conv}\{0, (2, 0), (0, 1)\}$. Các hình chữ nhật trên các cạnh có tổng diện tích $(3 + \sqrt{5}) t$, và các hình quạt tại các đỉnh lấp đầy một hình tròn bán kính $t$. Vậy đa thức Steiner của $T$ là $1 + (3 + \sqrt{5}) t + \pi t^2$. Chương trình vẽ hình kiểm tra điều này bằng cách đếm các điểm của một lưới mịn.
 
 ::: figure fig:mixv-steiner {fig=g26-mixv-steiner width=0.85}
 Vật thể song song $T + tB$ của một tam giác. (a) Tam giác, một hình chữ nhật chiều cao $t$ trên mỗi cạnh và một hình quạt tại mỗi góc. (b) Ba hình quạt ghép thành hình tròn $tB$.

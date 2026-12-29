@@ -1,0 +1,12 @@
+key: boseetal2008
+type: article
+authors: [Prosenjit Bose, Hua Guo, Evangelos Kranakis, Anil Maheshwari, Pat Morin, Jason Morrison, Michiel Smid, Yihui Tang]
+title: On the false-positive rate of Bloom filters
+journal: Information Processing Letters
+volume: 108
+number: 4
+year: 2008
+pages: 210-213
+doi: 10.1016/j.ipl.2008.05.018
+open: false
+note: Shows that the classical formula for the false positive rate of a Bloom filter is only a lower bound, gives the exact rate with Stirling numbers of the second kind, and bounds the error of the classical formula.

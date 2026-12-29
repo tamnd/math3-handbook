@@ -1,0 +1,12 @@
+key: stanley1981
+type: article
+authors: [Richard P. Stanley]
+title: "Two combinatorial applications of the Aleksandrov-Fenchel inequalities"
+journal: Journal of Combinatorial Theory, Series A
+volume: 31
+number: 1
+year: 1981
+pages: 56-65
+doi: 10.1016/0097-3165(81)90053-4
+open: false
+note: Proves that the numbers of linear extensions with a fixed element at height i form a log-concave sequence, with mixed volumes of order polytopes.

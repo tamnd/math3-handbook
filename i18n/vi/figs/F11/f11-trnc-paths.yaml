@@ -1,0 +1,7 @@
+# The labels of figs/F11/f11-trnc-paths.py in Vietnamese.
+'$r(u) = \lvert \mathrm{refl}_x \rvert_n$': '$r(u) = \lvert \mathrm{refl}_x \rvert_n$'
+'$\mathrm{encode}(u, v, q)$': '$\mathrm{encode}(u, v, q)$'
+'$\mathrm{code}(u, u)$': '$\mathrm{code}(u, u)$'
+'$\mathrm{code}(u, v) = \lVert x = y \rVert_n$': '$\mathrm{code}(u, v) = \lVert x = y \rVert_n$'
+alt:
+  f11-trnc-paths: "Một đường nằm ngang T, tức phép chặt cụt bậc n cộng 1 của A, với hai điểm u và v. Một cung ngắn q đi từ u tới v ở phía trên đường này. Trên u và trên v có hai đoạn thẳng đứng, là các thớ code của u, u và code của u, v; thớ sau là phép n-chặt cụt của x bằng y. Trên thớ thứ nhất có điểm r của u, lớp của refl x. Một mũi tên nét đứt đi từ điểm đó tới điểm encode của u, v, q trên thớ thứ hai."

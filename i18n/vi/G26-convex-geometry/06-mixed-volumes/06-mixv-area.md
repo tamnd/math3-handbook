@@ -46,11 +46,11 @@ Viết $\bar K = (K_1, \dots, K_{n-1})$ và $V(\bar K, L) = V(K_1, \dots, K_{n-1
 
 *Bước 1.* Gọi $D$ là tập các hàm $h_L - h_M$ trên $S^{n-1}$, với $L$ và $M$ là các vật thể lồi. Theo @prop:cbod-support-rules, $h_L + h_{L'} = h_{L + L'}$ và $\lambda h_L = h_{\lambda L}$ với $\lambda \ge 0$. Ngoài ra $-(h_L - h_M) = h_M - h_L$, nên $D$ là một không gian vectơ. Nó chứa $1 = h_B$. Nếu $h_L - h_M = h_{L'} - h_{M'}$, thì $h_{L + M'} = h_{L' + M}$, nên $L + M' = L' + M$ theo tính duy nhất trong @thm:cbod-support. Khi đó phần 1 và phần 2 của @thm:mixv-rules cho $V(\bar K, L) + V(\bar K, M') = V(\bar K, L') + V(\bar K, M)$. Do đó
 $$ T(h_L - h_M) = n V(\bar K, L) - n V(\bar K, M) $$
-được định nghĩa tốt trên $D$, và cũng các quy tắc đó cho thấy $T$ tuyến tính.
+được định nghĩa tốt trên $D$, và chính các quy tắc đó cho thấy $T$ tuyến tính.
 
 *Bước 2.* Cho $h_L - h_M \ge 0$ trên $S^{n-1}$. Cả hai hàm đều thuần nhất dương, nên $h_M \le h_L$ trên $\mathbb{R}^n$, và $M \subseteq L$ theo phần 4 của @prop:cbod-support-rules. Phần 6 của @thm:mixv-rules cho $T(h_L - h_M) \ge 0$. Cho $f \in D$ và $c = \lVert f \rVert_\infty$. Các hàm $c \pm f$ nằm trong $D$ và không âm, nên $|T f| \le c \, T(1)$, với $T(1) = nV(\bar K, B)$.
 
-*Bước 3.* Các thu hẹp lên $S^{n-1}$ của các đa thức theo $x_1, \dots, x_n$ lập thành một đại số con của $C(S^{n-1})$. Đại số con này chứa $1$ và các hàm tọa độ, nên nó tách các điểm và không triệt tiêu tại điểm nào. Theo @thm:sw-stone-weierstrass, nó trù mật. Với một đa thức $p$, hàm $x \mapsto |x| p(x/|x|)$ trơn ở ngoài $0$, nên @prop:cbod-differences đặt $p$ trên $S^{n-1}$ vào $D$. Do đó $D$ trù mật trong $C(S^{n-1})$.
+*Bước 3.* Các thu hẹp lên $S^{n-1}$ của các đa thức theo $x_1, \dots, x_n$ lập thành một đại số con của $C(S^{n-1})$. Đại số con này chứa $1$ và các hàm tọa độ, nên nó tách các điểm và không triệt tiêu tại điểm nào. Theo @thm:sw-stone-weierstrass, nó trù mật. Với một đa thức $p$, hàm $x \mapsto |x| p(x/|x|)$ trơn ở ngoài $0$, nên theo @prop:cbod-differences, thu hẹp của $p$ lên $S^{n-1}$ thuộc $D$. Do đó $D$ trù mật trong $C(S^{n-1})$.
 
 Cho $f \in C(S^{n-1})$, và cho $f_k \in D$ với $\lVert f - f_k \rVert_\infty \to 0$. Theo Bước 2, $|T f_k - T f_l| \le T(1) \lVert f_k - f_l \rVert_\infty$, nên $T f_k$ là một dãy Cauchy. Giới hạn $\bar T f$ của nó không phụ thuộc vào dãy, $\bar T$ tuyến tính, và $|\bar T f| \le T(1) \lVert f \rVert_\infty$. Nếu $f \ge 0$, thì $f_k + \lVert f - f_k \rVert_\infty$ nằm trong $D$ và không âm. Vậy $T f_k + T(1) \lVert f - f_k \rVert_\infty \ge 0$, và khi qua giới hạn, $\bar T f \ge 0$.
 
@@ -69,7 +69,7 @@ $$ \Big| \int f \, dS_k - \int f \, dS \Big| \le \big( M + S(S^{n-1}) \big) \var
 và số hạng cuối dần tới $0$. Mỗi hàm liên tục trên $S^{n-1}$ đều bị chặn, nên đây là hội tụ yếu theo nghĩa của @def:rmk-weak-convergence.
 :::
 
-Phần 3 chứa lại @prop:mixv-closed: với một đa diện lồi $P$ có điểm trong, @eq:mixv-polytope-measure cho $S_P = \sum_{u \in U(P)} |F(P, u)|_{n-1} \, \delta_u$.
+Phần 3 lại cho ta @prop:mixv-closed: với một đa diện lồi $P$ có điểm trong, @eq:mixv-polytope-measure cho $S_P = \sum_{u \in U(P)} |F(P, u)|_{n-1} \, \delta_u$.
 
 ## Độ đo của hình cầu
 
@@ -84,7 +84,7 @@ Cho $n \ge 1$ và $G = O(n)$. Có đúng một độ đo xác suất Borel $\nu$
 
 Cho $g \in G$. Ánh xạ $X \mapsto gX$ tác động lên từng cột, nên nó là một ánh xạ tuyến tính của $\mathbb{R}^{n^2}$ có định thức $(\det g)^n = \pm 1$. Nó bảo toàn $|X|_F$, vì $|gx| = |x|$ với mỗi cột $x$, nên nó biến $D$ lên $D$. Theo @thm:cvar-linear, $\gamma(gA) = \operatorname{vol}(g(A \cap D)) / \operatorname{vol}(D) = \gamma(A)$ với mỗi tập Borel $A$.
 
-Gọi $Z$ là tập các $X$ có $\det X = 0$. Với $k = 1, \dots, n$, gọi $Z_k$ là tập các $X$ mà $k - 1$ cột đầu độc lập và $k$ cột đầu phụ thuộc. Với $k = 1$, điều kiện thứ nhất là điều kiện rỗng. Mỗi $Z_k$ là một tập Borel, vì $m$ cột đầu độc lập khi và chỉ khi định thức Gram của chúng khác $0$, và định thức này là một hàm liên tục của $X$. Nếu các cột của $X$ phụ thuộc, gọi $k$ là số nhỏ nhất sao cho $k$ cột đầu phụ thuộc. Khi đó $X \in Z_k$. Vậy $Z$ là hợp của $Z_1, \dots, Z_n$.
+Gọi $Z$ là tập các $X$ có $\det X = 0$. Với $k = 1, \dots, n$, gọi $Z_k$ là tập các $X$ mà $k - 1$ cột đầu độc lập và $k$ cột đầu phụ thuộc. Với $k = 1$, điều kiện thứ nhất luôn đúng, vì không có cột nào. Mỗi $Z_k$ là một tập Borel, vì $m$ cột đầu độc lập khi và chỉ khi định thức Gram của chúng khác $0$, và định thức này là một hàm liên tục của $X$. Nếu các cột của $X$ phụ thuộc, gọi $k$ là số nhỏ nhất sao cho $k$ cột đầu phụ thuộc. Khi đó $X \in Z_k$. Vậy $Z$ là hợp của $Z_1, \dots, Z_n$.
 
 Cố định $k$ và mọi cột trừ cột $k$. Nếu $k - 1$ cột đầu phụ thuộc, thì không có cột $k$ nào cho một điểm của $Z_k$. Nếu không, cột $k$ phải nằm trong bao tuyến tính của $k - 1$ cột đầu, một không gian con tuyến tính có số chiều $k - 1 < n$. Không gian con này nằm trong một siêu phẳng, và một phép quay mang siêu phẳng đó lên $\{x_n = 0\}$, nên nó là một tập có độ đo không của $\mathbb{R}^n$ theo @thm:cvar-linear. Bây giờ @thm:fub-tonelli, với cột $k$ là một thừa số và các cột còn lại là thừa số thứ hai, cho $\operatorname{vol}(Z_k) = 0$. Do đó $\operatorname{vol}(Z) = 0$ và $\gamma(Z) = 0$.
 

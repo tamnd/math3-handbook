@@ -1,0 +1,12 @@
+key: lewisparriloramana2005
+type: article
+authors: [Adrian S. Lewis, Pablo A. Parrilo, Motakuri V. Ramana]
+title: The Lax conjecture is true
+journal: Proceedings of the American Mathematical Society
+volume: 133
+number: 9
+year: 2005
+pages: 2495-2499
+doi: 10.1090/S0002-9939-05-07752-X
+open: true
+note: "Proposition 2: every semidefinite slice is a hyperbolicity cone. Conjecture 4 states Lax's conjecture of 1958 for polynomials on R^3, and Theorem 8, the theorem of Helton and Vinnikov on real zero polynomials in two variables, is shown to be equivalent to it."

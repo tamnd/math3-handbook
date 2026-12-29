@@ -52,7 +52,7 @@ Trong @eq:bry-circle, ba đường tròn sau đây ứng với các bộ ba $(u,
 ::: proof
 (a) Các đỉnh nằm trên đường tròn ngoại tiếp, nên phương tích của chúng bằng $0$.
 
-(b) Gọi $E$ là tiếp điểm của đường tròn nội tiếp trên $CA$. Theo @thm:cir-tangent-radius, $IE \perp CA$. Áp dụng định lý Pythagoras (@thm:pyth-theorem) trong tam giác $AEI$ và @prop:tcc-tangent-lengths, ta được $\lvert AI \rvert^2 - r^2 = \lvert AE \rvert^2 = (s - a)^2$. Điều tương tự đúng với $B$ và $C$.
+(b) Gọi $E$ là tiếp điểm của đường tròn nội tiếp trên $CA$. Theo @thm:cir-tangent-radius, $IE \perp CA$. Áp dụng định lý Pythagore (@thm:pyth-theorem) trong tam giác $AEI$ và @prop:tcc-tangent-lengths, ta được $\lvert AI \rvert^2 - r^2 = \lvert AE \rvert^2 = (s - a)^2$. Điều tương tự đúng với $B$ và $C$.
 
 (c) Lấy $O$ làm gốc tọa độ, khi đó $\lvert A \rvert = \lvert B \rvert = \lvert C \rvert = R$. Từ $c^2 = \lvert A - B \rvert^2$ ta được $2 A \cdot B = 2R^2 - c^2$, và tương tự với hai cặp còn lại. Theo @prop:tcc-ah-om, $H = A + B + C$, và theo @thm:tcc-nine-point, đường tròn chín điểm có tâm $N = \tfrac12 (A + B + C)$ và bán kính $\tfrac12 R$. Khi đó
 $$ \begin{aligned} 4 \lvert A - N \rvert^2 &= \lvert A - B - C \rvert^2 = 3R^2 - 2A \cdot B - 2A \cdot C + 2B \cdot C \\ &= R^2 + b^2 + c^2 - a^2 . \end{aligned} $$

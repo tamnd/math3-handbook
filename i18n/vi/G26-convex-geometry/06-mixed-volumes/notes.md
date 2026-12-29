@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Steiner tìm ra công thức của @sec:mixv-steiner vào năm 1840 cho các khối đa diện lồi [@steiner1840]. Ông lăn một quả cầu bán kính $h$ trên bề mặt. Tâm của quả cầu vạch ra một mặt song song gồm các bản sao của các mặt, các mảnh hình trụ dọc theo các cạnh và các mảnh mặt cầu tại các góc. Vậy thể tích giữa hai mặt là một đa thức theo $h$. Các hệ số của nó là tổng của các cạnh nhân với các góc nhị diện ngoài của chúng và tổng của các góc khối cực tại các góc. Đây là phép tính của @ex:mixv-tetrahedron. Sau đó Steiner chuyển sang các mặt cong với các bán kính cong chính, như trong @exr:mixv-curvatures.
+Steiner tìm ra công thức của @sec:mixv-steiner vào năm 1840 cho các khối đa diện lồi [@steiner1840]. Ông lăn một quả cầu bán kính $h$ trên bề mặt. Tâm của quả cầu vạch ra một mặt song song gồm các bản sao của các mặt, các mảnh hình trụ dọc theo các cạnh và các mảnh mặt cầu tại các đỉnh. Vậy thể tích giữa hai mặt là một đa thức theo $h$. Các hệ số của nó là tổng của các cạnh nhân với các góc nhị diện ngoài của chúng và tổng của các góc khối cực tại các đỉnh. Đây là phép tính của @ex:mixv-tetrahedron. Sau đó Steiner chuyển sang các mặt cong với các bán kính cong chính, như trong @exr:mixv-curvatures.
 
 Hug và Weil nói rằng Minkowski là người đầu tiên chứng minh bất đẳng thức của @thm:mixv-first, bất đẳng thức mang tên ông [@hugweil2011, Theorem 3.4.3]. Trong cuốn sách trước đó của ông về hình học các số, Minkowski nghiên cứu các điểm nguyên cùng với các vật thể lồi và thấy rằng mỗi vật thể lồi có tâm cho một chuẩn [@minkowski1896]. Chúng tôi không mở bài báo năm 1903 của ông về thể tích và diện tích mặt, nên chương này không nói bài báo đó chứa gì.
 

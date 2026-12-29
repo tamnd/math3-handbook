@@ -1,0 +1,12 @@
+key: barr1974
+type: article
+authors: [Michael Barr]
+title: Toposes without points
+journal: Journal of Pure and Applied Algebra
+volume: 5
+number: 3
+pages: 265-280
+year: 1974
+doi: 10.1016/0022-4049(74)90037-1
+open: false
+note: Shows that each Grothendieck topos receives a surjective geometric morphism from the sheaves on a complete Boolean algebra, so that a topos without points is still covered by a Boolean one. The paper made toposes without points a subject of study.

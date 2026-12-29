@@ -60,7 +60,7 @@ Phần 1 là phần 2 của @prop:mixv-alternating cho danh sách $K_1, \dots, K
 
 Phần 2. Lấy danh sách $K_1, K_1', K_2, \dots, K_n$ với các biến $a, b, \lambda_2, \dots, \lambda_n$, và đặt $a = \alpha\mu$, $b = \beta\mu$. Khi đó $\operatorname{vol}(\mu(\alpha K_1 + \beta K_1') + \sum \lambda_i K_i)$ có hai khai triển theo @eq:mixv-polynomial. Các hệ số của $\mu\lambda_2 \cdots \lambda_n$ là $n!$ lần hai vế của phần 2.
 
-Phần 3 và phần 4. Một phép tịnh tiến và ánh xạ $A$ nhân $\operatorname{vol}(\sum \lambda_i K_i)$ với thừa số $1$ và $|\det A|$ (@thm:cvar-linear). So sánh các hệ số.
+Phần 3 và phần 4. Một phép tịnh tiến và ánh xạ $A$ lần lượt nhân $\operatorname{vol}(\sum \lambda_i K_i)$ với thừa số $1$ và $|\det A|$ (@thm:cvar-linear). So sánh các hệ số.
 
 Phần 5. Theo @eq:mixv-alternating, $V$ là một tổng hữu hạn các thể tích của các tổng. Tổng của các vật thể hội tụ thì hội tụ, theo @prop:cbod-support-rules và @prop:cbod-metric, và thể tích liên tục (@prop:cbod-volume).
 

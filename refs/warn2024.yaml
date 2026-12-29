@@ -1,0 +1,9 @@
+key: warn2024
+type: preprint
+authors: [David Wärn]
+last_names: [Wärn]
+title: Path spaces of pushouts
+year: 2024
+arxiv: "2402.12339"
+open: true
+note: Describes the pullback of the cospan of a homotopy pushout, and the loop spaces of homotopy pushouts, as colimits of sequences of approximations, the zigzag construction. In homotopy type theory this shows that a pushout of sets is a 1-type. First version of 19 February 2024, second version of 5 August 2025. The arXiv page named no journal on 29 December 2026, so the result is not refereed.

@@ -1,0 +1,10 @@
+key: chatterjee2026bpmnc
+type: report
+authors: [Abhranil Chatterjee, Sumanta Ghosh, Rohit Gurjar, Roshan Raj, Thomas Thierauf]
+title: "Bipartite Matching is in NC"
+series: "ECCC TR26-100, revised version of November 13, 2026"
+publisher: Electronic Colloquium on Computational Complexity
+year: 2026
+url: https://eccc.weizmann.ac.il/report/2026/100/
+open: true
+note: Claims that bipartite matching is in NC, also for the weighted version with small weights and for the search version. A preprint.

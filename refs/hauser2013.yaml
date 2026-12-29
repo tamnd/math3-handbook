@@ -1,0 +1,8 @@
+key: hauser2013
+type: preprint
+authors: [Raphael Hauser]
+title: The S-procedure via dual cone calculus
+year: 2013
+arxiv: "1305.2444"
+open: true
+note: "Proves the S-lemma with a calculus of dual cones. The introduction credits the S-lemma to Yakubovich (1971), as a generalization of results of Finsler, of Hestenes and McShane and of Dines, and says that Yakubovich's proof used the theorem of Dines on the joint range of two quadratic forms."

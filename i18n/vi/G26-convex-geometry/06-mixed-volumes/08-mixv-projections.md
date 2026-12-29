@@ -13,7 +13,7 @@ Với một vectơ đơn vị $u$ và một tập $A$, gọi $A | u^\perp$ là h
 Hình lập phương đơn vị $Q$ trong $\mathbb{R}^3$ có bóng diện tích $1$ theo hướng $e_3$, bóng diện tích $\sqrt{2}$ theo hướng $(1, 1, 0)/\sqrt{2}$, và bóng là một hình lục giác đều diện tích $\sqrt{3}$ theo hướng $(1, 1, 1)/\sqrt{3}$ (@fig:mixv-shadow). Trong mỗi trường hợp, diện tích bằng $|u_1| + |u_2| + |u_3|$. Giá trị trung bình của $|u_i|$ trên mặt cầu là $1/2$, nên bóng trung bình là $3/2$, bằng một phần tư diện tích mặt $6$.
 
 ::: figure fig:mixv-shadow {fig=g26-mixv-shadow width=0.95}
-Hình lập phương đơn vị và các bóng của nó trực giao với $e_3$, $(1, 1, 0)$ và $(1, 1, 1)$, cùng diện tích của chúng, tất cả theo một tỉ lệ. Mũi tên trên hình lập phương là hướng $u$ của ánh sáng cho bóng cuối cùng.
+Hình lập phương đơn vị và các bóng của nó trực giao với $e_3$, $(1, 1, 0)$ và $(1, 1, 1)$, cùng diện tích của chúng, tất cả vẽ cùng một tỉ lệ. Mũi tên trên hình lập phương là hướng $u$ của ánh sáng cho bóng cuối cùng.
 :::
 
 ::: theorem thm:mixv-cauchy (Công thức Cauchy) {lean="none: Mathlib không có thể tích hỗn hợp"}

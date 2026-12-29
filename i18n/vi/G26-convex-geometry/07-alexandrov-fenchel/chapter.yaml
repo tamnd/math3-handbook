@@ -1,0 +1,9 @@
+title: "Bất đẳng thức Alexandrov-Fenchel"
+budget: 34
+concepts: [alexandrov-fenchel-inequality, hyperbolic-quadratic-form, log-concave-sequence]
+figures: [g26-alfe-rectangles, g26-alfe-cone, g26-alfe-class, g26-alfe-spectrum, g26-alfe-sequence, g26-alfe-poset, g26-alfe-cut-cube]
+sources: [shenfeldvanhandel2019, shenfeldvanhandel2023, chanpak2024, stanley1981, egorychev1981, falikman1981, brauner2026, hugweil2011]
+source: content/G26-convex-geometry/07-alexandrov-fenchel/chapter.yaml
+source_hash: "a843a8b7"
+translator: agent
+reviewed_by: ""

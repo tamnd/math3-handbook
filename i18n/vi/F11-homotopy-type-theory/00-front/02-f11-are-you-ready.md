@@ -1,7 +1,7 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/F11-homotopy-type-theory/00-front/02-f11-are-you-ready.md
-source_hash: "dacf6d46"
+source_hash: "19e4c01f"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,0 +1,11 @@
+key: bubeckeldan2015
+type: report
+authors: [Sébastien Bubeck, Ronen Eldan]
+title: "The entropic barrier: a simple and optimal universal self-concordant barrier"
+series: "arXiv:1412.1587v3"
+publisher: arXiv
+year: 2015
+url: https://arxiv.org/abs/1412.1587v3
+doi: 10.48550/arXiv.1412.1587
+open: true
+note: 'Version 3 of 12 April 2015. Theorem 1: for a convex body K in R^n the conjugate of the logarithm of the Laplace transform of K is a (1 + e_n) n-self-concordant barrier, with e_n at most 100 sqrt(log(n)/n) for n >= 80. Section 2.1 reports the identity of Güler, u = log n! + log phi on proper cones. It gives as new that the universal barrier is n-self-concordant on cones and that each convex body has an (n+1)-barrier. It notes that Hildebrand and Fox found these bounds independently, and it defines the entropic barrier of a cone. Section 3 identifies the barrier of a convex body with minus an entropy. Section 5 proves that the third moment of an isotropic log-concave variable is at most 2. We read only version 3.'

@@ -1,0 +1,5 @@
+# The labels of figs/C17/c17-cdfr-closed.py in Vietnamese.
+'(a)~the cone $L$ and the ray $\ker A \cap L$': '(a)~nón $L$ và tia $\ker A \cap L$'
+'(b)~the image $A(L)$': '(b)~ảnh $A(L)$'
+alt:
+  c17-cdfr-closed: "Hai khung. Trái: một nón tròn đứng có đỉnh tại gốc tọa độ và mặt trên được tô màu, nhìn từ phía trên, với các trục x_1, x_2, x_3; các phần bị khuất của các trục được vẽ nét đứt. Một đường đậm trên mặt nón xuất phát từ đỉnh là tia ker A ∩ L, và phần kéo dài nét đứt của nó bên dưới đỉnh là phần còn lại của đường thẳng ker A. Bốn chấm trên mặt nón đánh dấu các điểm x(s). Phải: ảnh trong mặt phẳng, nửa mặt phẳng được tô màu bên phải trục đứng; trục này được vẽ nét đứt, trừ gốc tọa độ, là một chấm tô đầy. Điểm (0, 1) là một chấm rỗng, và bốn chấm trên đường thẳng ở độ cao 1 tiến dần đến nó."

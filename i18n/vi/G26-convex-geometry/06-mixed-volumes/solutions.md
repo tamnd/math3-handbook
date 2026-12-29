@@ -31,11 +31,11 @@ Ta luôn có $V_0 = W_n/\kappa_n = 1$. Một đoạn thẳng nằm trên một �
 :::
 
 ::: solution exr:mixv-edge-formula
-Các cạnh của $P$ có các pháp tuyến $\pm e_1, \pm e_2$ và độ dài $1$. Với $h_Q(e_1) = 2$, $h_Q(e_2) = 1$ và $h_Q(-e_1) = h_Q(-e_2) = 0$, ta được $2V(P, Q) = 3$. Các cạnh của $Q$ có các pháp tuyến $-e_2$, $-e_1$ và $(1, 2)/\sqrt{5}$, với các độ dài $2$, $1$ và $\sqrt{5}$. Ở đây $h_P(-e_1) = h_P(-e_2) = 0$ và $h_P((1, 2)/\sqrt{5}) = 3/\sqrt{5}$, đạt tại góc $(1, 1)$. Vậy ta lại có $2V(Q, P) = 3$. Tổng $P + Q$ có các góc $(0, 0)$, $(3, 0)$, $(3, 1)$, $(1, 2)$, $(0, 2)$ và diện tích $5$, và $5 - 1 - 1 = 3$. Phép thử Go `TestMixedAreaSquareTriangle` kiểm tra $V(P, Q) = V(Q, P) = 1.5$.
+Các cạnh của $P$ có các pháp tuyến $\pm e_1, \pm e_2$ và độ dài $1$. Với $h_Q(e_1) = 2$, $h_Q(e_2) = 1$ và $h_Q(-e_1) = h_Q(-e_2) = 0$, ta được $2V(P, Q) = 3$. Các cạnh của $Q$ có các pháp tuyến $-e_2$, $-e_1$ và $(1, 2)/\sqrt{5}$, với các độ dài $2$, $1$ và $\sqrt{5}$. Ở đây $h_P(-e_1) = h_P(-e_2) = 0$ và $h_P((1, 2)/\sqrt{5}) = 3/\sqrt{5}$, đạt tại đỉnh $(1, 1)$. Vậy ta lại có $2V(Q, P) = 3$. Tổng $P + Q$ có các đỉnh $(0, 0)$, $(3, 0)$, $(3, 1)$, $(1, 2)$, $(0, 2)$ và diện tích $5$, và $5 - 1 - 1 = 3$. Phép thử Go `TestMixedAreaSquareTriangle` kiểm tra $V(P, Q) = V(Q, P) = 1.5$.
 :::
 
 ::: solution exr:mixv-reflection
-Một ánh xạ afin khả nghịch $x \mapsto Ax + b$ nhân $\operatorname{vol}(T)$, $\operatorname{vol}(T - T)$ và $V(T, -T)$ với $|\det A|$ (@thm:mixv-rules, phần 3 và phần 4). Vậy ta cho $T = \operatorname{conv}\{0, e_1, e_2\}$. Tổng của hai đa diện lồi là bao lồi của các tổng của các góc của chúng, nên $T - T$ là bao lồi của $0, \pm e_1, \pm e_2, \pm(e_1 - e_2)$. Đây là hình lục giác có các góc $(1, 0)$, $(0, 1)$, $(-1, 1)$, $(-1, 0)$, $(0, -1)$, $(1, -1)$, và công thức dây giày cho diện tích $3 = 6 \operatorname{vol}(T)$. Theo @eq:mixv-binomial, $3 = \operatorname{vol}(T) + 2V(T, -T) + \operatorname{vol}(-T) = 1 + 2V(T, -T)$, nên $V(T, -T) = 1 = 2 \operatorname{vol}(T)$.
+Một ánh xạ afin khả nghịch $x \mapsto Ax + b$ nhân $\operatorname{vol}(T)$, $\operatorname{vol}(T - T)$ và $V(T, -T)$ với $|\det A|$ (@thm:mixv-rules, phần 3 và phần 4). Vậy ta cho $T = \operatorname{conv}\{0, e_1, e_2\}$. Tổng của hai đa diện lồi là bao lồi của các tổng của các đỉnh của chúng, nên $T - T$ là bao lồi của $0, \pm e_1, \pm e_2, \pm(e_1 - e_2)$. Đây là hình lục giác có các đỉnh $(1, 0)$, $(0, 1)$, $(-1, 1)$, $(-1, 0)$, $(0, -1)$, $(1, -1)$, và công thức dây giày cho diện tích $3 = 6 \operatorname{vol}(T)$. Theo @eq:mixv-binomial, $3 = \operatorname{vol}(T) + 2V(T, -T) + \operatorname{vol}(-T) = 1 + 2V(T, -T)$, nên $V(T, -T) = 1 = 2 \operatorname{vol}(T)$.
 :::
 
 ::: solution exr:mixv-three
@@ -45,7 +45,7 @@ nên $V(L_1, L_2, B) = \frac13$.
 :::
 
 ::: solution exr:mixv-lean-polar
-Trên giấy. Khai triển $\langle sx + ty, A(sx + ty) \rangle$ nhờ tính tuyến tính theo từng vị trí. Hai số hạng ở giữa là $st \langle x, Ay \rangle$ và $st \langle y, Ax \rangle$, và $\langle y, Ax \rangle = \langle A^T y, x \rangle = \langle x, Ay \rangle$ vì $A^T = A$. Đặt $s = t = 1$ để được khẳng định thứ hai.
+Trên giấy. Khai triển $\langle sx + ty, A(sx + ty) \rangle$ nhờ tính tuyến tính theo từng biến. Hai số hạng ở giữa là $st \langle x, Ay \rangle$ và $st \langle y, Ax \rangle$, và $\langle y, Ax \rangle = \langle A^T y, x \rangle = \langle x, Ay \rangle$ vì $A^T = A$. Đặt $s = t = 1$ để được khẳng định thứ hai.
 
 ```lean
 import Mathlib

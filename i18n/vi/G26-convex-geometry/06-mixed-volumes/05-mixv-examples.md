@@ -69,7 +69,7 @@ Cho $A_1, \dots, A_n \subseteq \mathbb{Z}^n$ là các tập hữu hạn, $P_j = 
 Mondal viết $\operatorname{MV}$ cho thể tích hỗn hợp với $\operatorname{MV}(P, \dots, P) = n! \operatorname{vol}(P)$ [@mondal2021, Theorem VII.2], nên $\operatorname{MV} = n! \, V$. Ta không chứng minh định lý này; chứng minh của nó dùng các đa tạp toric.
 
 ::: example ex:mixv-bernstein (Hai phương trình trong mặt phẳng)
-Cho $f_1 = xy - 6$ và $f_2 = xy + x + y - 11$. Các đa giác Newton là đoạn thẳng $P_1 = [0, (1, 1)]$ và hình vuông $P_2 = [0, 1]^2$. Tổng của chúng là lục giác có các đỉnh $(0, 0)$, $(1, 0)$, $(2, 1)$, $(2, 2)$, $(1, 2)$ và $(0, 1)$, có diện tích $3$, nên $2V(P_1, P_2) = 3 - 0 - 1 = 2$. Trong @fig:mixv-newton, mỗi ô hỗn hợp trong hai ô có diện tích $1$.
+Cho $f_1 = xy - 6$ và $f_2 = xy + x + y - 11$. Các đa giác Newton là đoạn thẳng $P_1 = [0, (1, 1)]$ và hình vuông $P_2 = [0, 1]^2$. Tổng của chúng là lục giác có các đỉnh $(0, 0)$, $(1, 0)$, $(2, 1)$, $(2, 2)$, $(1, 2)$ và $(0, 1)$, có diện tích $3$, nên $2V(P_1, P_2) = 3 - 0 - 1 = 2$. Trong @fig:mixv-newton, hai ô hỗn hợp đều có diện tích $1$.
 
 Bây giờ ta tìm mọi không điểm. Hiệu $f_2 - f_1 = x + y - 5$ cho $y = 5 - x$, và khi đó $x(5 - x) = 6$, nên $x \in \{2, 3\}$. Các không điểm là $(2, 3)$ và $(3, 2)$, và cả hai đều nằm trong xuyến. Chỉ có hữu hạn không điểm, nên mỗi không điểm cô lập, và theo phần 1 của @thm:mixv-bernstein mỗi không điểm có bội $1$. Vậy cận $2$ đạt được. Hàm `Zeros` trong `examples/G26/mixed` chạy phương pháp Newton từ nhiều điểm xuất phát trong $(\mathbb{C}^*)^2$, và nó cũng tìm được đúng hai không điểm này.
 
