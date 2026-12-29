@@ -31,7 +31,7 @@ Let $A, B, C : \mathcal{U}_i$, $f : A \to B$ and $g : A \to C$. The **homotopy p
 3. Computation: with $s := \mathrm{ind}_{\sqcup}(h, k, G)$, we have $s(\mathrm{inl}(b)) \equiv h(b)$ and $s(\mathrm{inr}(c)) \equiv k(c)$ by judgements, and there is a path $\beta_{\sqcup}(a) : \mathrm{apd}_s(\mathrm{glue}(a)) = G(a)$ for each $a$.
 :::
 
-We call it the pushout for short. When the maps matter we write $B \sqcup^A_{f, g} C$. @fig:hits-pushout draws it. As for the circle, the constant family $P(x) := Y$ gives the rule for maps into $Y$. A **cocone** under the span with vertex $Y$ is an element of
+We call it the pushout for short. When the maps matter we write $B \sqcup^A_{f, g} C$. @fig:hits-pushout draws it. As for the circle, the constant family $P(x) := Y$ gives the rule for maps into $Y$. A *cocone* under the span with vertex $Y$ is an element of
 $$ \mathrm{cocone}(Y) := \sum_{h : B \to Y} \sum_{k : C \to Y} \prod_{a : A} \bigl(h(f(a)) = k(g(a))\bigr). $$
 For each cocone $(h, k, G)$ there is a map $\mathrm{rec}_{\sqcup}(h, k, G) : B \sqcup^A C \to Y$ that sends $\mathrm{inl}(b)$ to $h(b)$ and $\mathrm{inr}(c)$ to $k(c)$ by judgements, with a path $\beta'_{\sqcup}(a) : \mathrm{ap}_{\mathrm{rec}_{\sqcup}(h, k, G)}(\mathrm{glue}(a)) = G(a)$. The proof is that of @lem:hits-circle-rec, with $c_{\mathrm{glue}(a)}$ in place of $c_{\mathrm{loop}}$.
 

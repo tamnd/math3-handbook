@@ -3542,6 +3542,8 @@ symbols:
     concept: sigma-algebra
     volume: P1
     local:
+      - scope: F11/06-higher-inductive-types
+        meaning: 'the loop $\mathrm{merid}(a) \bullet \mathrm{merid}(a_0)^{-1}$ at the north pole'
       - scope: G9/08-cobordism
         meaning: 'the signature of a closed oriented manifold M, as \sigma(M)'
       - scope: N7
@@ -6263,6 +6265,8 @@ symbols:
     meaning: the number of the distinct prime factors of n
     volume: T1
     local:
+      - scope: F11/06-higher-inductive-types
+        meaning: 'the path from $\mathrm{ap}_j(p)$ to $\gamma(x) \bullet \gamma(x'')^{-1}$ for a family of paths $\gamma$'
       - scope: P8/10-chaining
         meaning: 'the modulus of continuity of a path on a countable dense set, as \omega(\delta)'
       - meaning: the clique number of the graph G, the largest size of a clique
@@ -22592,4 +22596,72 @@ symbols:
   - latex: '\mathrm{J}_C'
     meaning: path induction with the motive C
     concept: path-induction
+    volume: F11
+  # F11 Homotopy Type Theory, Chapter 6
+  - latex: '\mathrm{base}'
+    meaning: 'the point constructor of the circle type'
+    concept: point-constructor
+    volume: F11
+  - latex: '\mathrm{loop}'
+    meaning: 'the path constructor of the circle type, a path from base to base'
+    concept: path-constructor
+    volume: F11
+  - latex: '\mathrm{glue}(.)'
+    meaning: 'the path constructor of a pushout, from inl(f(a)) to inr(g(a))'
+    concept: homotopy-pushout-type
+    volume: F11
+  - latex: '\mathrm{merid}(.)'
+    meaning: 'the meridian of a suspension through a, a path from the north pole to the south pole'
+    concept: suspension-type
+    volume: F11
+  - latex: '\mathrm{cocone}(.)'
+    meaning: 'the type of cocones under a span with the vertex Y'
+    concept: homotopy-pushout-type
+    volume: F11
+  - latex: '\mathrm{coeq}(.)'
+    meaning: 'the coequalizer of two maps f, g : E \to A'
+    concept: coequalizer
+    volume: F11
+  - latex: 'S^1'
+    meaning: 'the circle type'
+    concept: circle-type
+    volume: F11
+  - latex: '\mathrm{ind}_{S^1}(.)'
+    meaning: 'the section of a family over the circle with the value b at base and the path l over loop'
+    concept: circle-type
+    volume: F11
+  - latex: '\beta_{S^1}(.)'
+    meaning: 'the path that computes the induction of the circle on loop'
+    concept: circle-type
+    volume: F11
+  - latex: '\mathrm{rec}_{S^1}(.)'
+    meaning: 'the map out of the circle that sends base to a and loop to p'
+    concept: circle-type
+    volume: F11
+  - latex: 'B \sqcup^A C'
+    meaning: 'the homotopy pushout of a span B <- A -> C of types'
+    concept: homotopy-pushout-type
+    volume: F11
+  - latex: '\mathrm{rec}_{\sqcup}(.)'
+    meaning: 'the map out of a pushout given by the cocone (h, k, G)'
+    concept: homotopy-pushout-type
+    volume: F11
+  - latex: '\Sigma A'
+    meaning: 'the suspension of the type A'
+    concept: suspension-type
+    volume: F11
+  - latex: '\mathrm{N}'
+    meaning: 'the north pole of a suspension'
+    concept: suspension-type
+    volume: F11
+  - latex: '\mathrm{S}'
+    meaning: 'the south pole of a suspension'
+    concept: suspension-type
+    volume: F11
+  - latex: 'S^n'
+    meaning: 'the sphere type of dimension n'
+    concept: sphere-type
+    volume: F11
+  - latex: '\mathrm{conv}_p'
+    meaning: 'the equivalence from paths over p in a family of paths to a path in the base'
     volume: F11

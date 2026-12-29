@@ -2,7 +2,7 @@
 title: Glue two sticks
 ---
 
-Take two sticks and glue their ends: the left end of the first stick to the left end of the second, and the right end to the right end. You get a ring. Take two round caps and a short tube, and glue the rim of each cap to one end of the tube. You get a ball, or more exactly its surface. In both cases we start with simple pieces and say which points to glue. The result has a hole, or a hollow inside, that no piece has alone.
+Take two sticks and glue their ends: the left end of the first stick to the left end of the second, and the right end to the right end. You get a ring. Take two round caps and a short tube, and glue the rim of each cap to one end of the tube. You get a ball, or more exactly its surface. In both cases we start with simple pieces and say which points to glue. The result has a hole, or a hollow inside, that no piece has on its own.
 
 Topology makes this exact with quotient spaces: a point of the glued space is a class of points of the pieces. Type theory has no quotient of this kind at the start. It has paths. To glue a point $x$ to a point $y$ is to add a path $x = y$. So a type that is glued from pieces is given by its points and by some of its paths. Such a type is a *higher inductive type*. Its rules list point constructors, as for $\mathbb{N}$, and path constructors, which have no counterpart for $\mathbb{N}$.
 

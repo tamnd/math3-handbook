@@ -2,7 +2,7 @@
 title: The flattening lemma
 ---
 
-A family over a pushout is given by recursion into a universe. On the two sides it is a family of types, and along each glue path it is an equivalence of fibers. This section computes the total space of such a family. The answer is again a pushout, built from the fibers. The result is the flattening lemma. We prove it with the dependent universal property of @thm:hits-pushout-universal and the comparison of @cor:hits-yoneda-data.
+A family over a pushout is given by recursion into a universe. On the two sides it is a family of types, and along each glue path it is an equivalence of fibers. This section computes the total space of such a family. The answer is again a pushout, built from the fibers. The result is the **flattening lemma**. We prove it with the dependent universal property of @thm:hits-pushout-universal and the comparison of @cor:hits-yoneda-data.
 
 Fix a span $B \xleftarrow{f} A \xrightarrow{g} C$ of types in $\mathcal{U}_i$. The data for a family over its pushout are two families and a family of equivalences:
 $$ P_B : B \to \mathcal{U}_i, \qquad P_C : C \to \mathcal{U}_i, \qquad e_a : P_B(f(a)) \simeq P_C(g(a)) \ \text{ for } a : A. $$
@@ -14,9 +14,9 @@ Transport in $P$ along $\mathrm{glue}(a)$ is $e_a$, but only up to a path. For $
 $$ \begin{aligned} \mathrm{transport}^P(\mathrm{glue}(a), u) &= \mathrm{transport}^{X \mapsto X}(\mathrm{ap}_P(\mathrm{glue}(a)), u) \\ &= \mathrm{transport}^{X \mapsto X}(\mathrm{ua}(e_a), u) = e_a(u). \end{aligned} $$
 The first is part 3 of @prop:pths-transport-laws. The second is $\mathrm{ap}$ of the function $q \mapsto \mathrm{transport}^{X \mapsto X}(q, u)$ on $\pi(a)$. The third is part 1 of @lem:uafe-transport-ua. Let $\tau_a(u)$ be the concatenation of the three paths.
 
-The fibers form a second span, the **total span**:
+The fibers form a second span, the *total span*:
 $$ \sum_{b : B} P_B(b) \ \xleftarrow{\ \tilde f\ } \ \sum_{a : A} P_B(f(a)) \ \xrightarrow{\ \tilde g\ } \ \sum_{c : C} P_C(c), $$
-with $\tilde f((a, u)) := (f(a), u)$ and $\tilde g((a, u)) := (g(a), e_a(u))$. Let $Q$ be its pushout. All three types and $Q$ lie in $\mathcal{U}_i$.
+with $\tilde f((a, u)) := (f(a), u)$ and $\tilde g((a, u)) := (g(a), e_a(u))$. Let $Q$ be its pushout. @fig:hits-flattening shows both spans. All three types and $Q$ lie in $\mathcal{U}_i$.
 
 ::: figure fig:hits-flattening {fig=f11-hits-flattening width=0.9}
 The flattening lemma. The lower row is the span and its pushout. Over each point sits a fiber of $P$, and along a glue path the fiber of $f(a)$ is carried to the fiber of $g(a)$ by $e_a$. The upper row is the total span. The total space of $P$ is the pushout of the upper row.
@@ -91,10 +91,6 @@ The map $\chi$ of @prop:hits-coequalizer-universal is an equivalence $\alpha'_Y 
 The path $\beta'_{S^1}(X, \mathrm{ua}(e)) : \mathrm{ap}_P(\mathrm{loop}) = \mathrm{ua}(e)$ of @lem:hits-circle-rec gives a path $\tau(u) : \mathrm{transport}^P(\mathrm{loop}, u) = e(u)$, by the same three steps as $\tau_a(u)$. For $t : T \to Y$ the map $t \mapsto s_t$, part 1 of @thm:hits-circle-universal for $R(z) := P(z) \to Y$, $L_{\mathrm{loop}}$ and concatenation with $\mathrm{ap}_{s_t(\mathrm{base})}(\tau(u))$ give an equivalence $\alpha_Y : (T \to Y) \simeq D(Y)$. Its naturality is step 4 above with $p := \mathrm{loop}$. @cor:hits-yoneda-data ends the proof.
 :::
 
-::: figure fig:hits-mapping-torus {fig=f11-hits-mapping-torus width=0.9}
-The total space of $P_{(X, e)}$ for $X := \mathrm{Fin}(5)$ and the permutation $\sigma$ of @ex:hits-two-cycles. The fiber over base is five points. Going once around the circle carries each point $x$ to $\sigma(x)$. The strands close up into two circles, one through $0, 1$ and one through $2, 3, 4$.
-:::
-
 ::: example ex:hits-two-cycles (A permutation with two cycles)
 Let $X := \mathrm{Fin}(5)$ and let $\sigma$ be the permutation with $0 \mapsto 1 \mapsto 0$ and $2 \mapsto 3 \mapsto 4 \mapsto 2$. It is an equivalence, with the inverse permutation and homotopies by cases. By @cor:hits-flattening-circle the total space $T$ of $P_{(X, \sigma)}$ is $\mathrm{coeq}(\mathrm{id}, \sigma)$. A map $T \to Y$ is an element of $D(Y)$: five points $y_0, \ldots, y_4$ and five paths
 $$ w_0 : y_0 = y_1, \quad w_1 : y_1 = y_0, \quad w_2 : y_2 = y_3, \quad w_3 : y_3 = y_4, \quad w_4 : y_4 = y_2. $$
@@ -103,7 +99,11 @@ $$ D(Y) \ \simeq \ \sum_{y_0 : Y} (y_0 = y_0) \ \times \ \sum_{y_2 : Y} (y_2 = y
 By part 2 of @thm:hits-circle-universal and part 3 of @prop:uafe-universal this is $(S^1 + S^1 \to Y)$. So a map out of $T$ is a map out of two circles. A check of naturality, as in step 4, would turn this into $T \simeq S^1 + S^1$. We do not write it out, and we use the example as a picture. @exr:hits-cycles asks which points of $T$ are joined by paths.
 :::
 
-In the picture, the cycles of $\sigma$ become the circles of $T$. A cycle of length $m$ gives one circle, which runs $m$ times around the base circle.
+In @fig:hits-mapping-torus, the cycles of $\sigma$ become the circles of $T$. A cycle of length $m$ gives one circle, which runs $m$ times around the base circle.
+
+::: figure fig:hits-mapping-torus {fig=f11-hits-mapping-torus width=0.9}
+The total space of $P_{(X, e)}$ for $X := \mathrm{Fin}(5)$ and the permutation $\sigma$ of @ex:hits-two-cycles. The fiber over base is five points. Going once around the circle carries each point $x$ to $\sigma(x)$. The strands close up into two circles, one through $0, 1$ and one through $2, 3, 4$.
+:::
 
 ::: check chk:hits-flattening
 
