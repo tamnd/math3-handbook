@@ -8,7 +8,8 @@ lean_lib: D15
 chapters:
   - 01-min-cut-contraction
   - 02-balls-into-bins
+  - 03-randomized-hashing
 source: content/D15-randomized-algorithms/volume.yaml
-source_hash: "90ff2532"
+source_hash: "25f9914e"
 translator: agent
 reviewed_by: ""
