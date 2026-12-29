@@ -36,7 +36,9 @@ Let $K \subseteq \mathbb{R}^n$ be a convex body with interior points. Then:
 
 1. $\Phi_K$ is strictly convex and continuously differentiable on $\operatorname{int} K$, with
 $$ \nabla \Phi_K(z) = \int_{S^{n-1}} u \, \big( h_K(u) - \langle z, u \rangle \big)^{-n-1} \, d\sigma(u) . $$
+
 2. If $z_j \in \operatorname{int} K$ and $z_j \to z_0 \in \partial K$, then $\Phi_K(z_j) \to \infty$.
+
 3. $\Phi_K$ has exactly one least point in $\operatorname{int} K$.
 4. For $z \in \operatorname{int} K$, $\int_{(K - z)^\circ} y \, dy = \nabla \Phi_K(z)/(n + 1)$. So the least point is the only $z \in \operatorname{int} K$ for which $(K - z)^\circ$ has its centroid at $0$.
 5. Let $T x = Ax + b$ with an invertible matrix $A$. Then $\Phi_{TK}(Tz) = |\det A|^{-1} \Phi_K(z)$ for $z \in \operatorname{int} K$, and $T$ maps the least point of $\Phi_K$ to the least point of $\Phi_{TK}$.

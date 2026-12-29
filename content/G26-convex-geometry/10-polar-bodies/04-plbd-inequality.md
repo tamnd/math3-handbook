@@ -53,7 +53,7 @@ $$ U(c) = \frac1n \int_{\langle v, u \rangle > 0} \big( h_K(v) - \langle y, v \r
 The integrand increases strictly with $c$, so $U$ is strictly increasing, and it is continuous by @thm:mct-dominated. Let $c \to b(y)$, so that $z_c \to z_b = y + b(y) u \in \partial K$. Let $u_0$ be an outer unit normal of $K$ at $z_b$. The interior point $z_c$ satisfies $\langle z_c, u_0 \rangle < h_K(u_0) = \langle z_b, u_0 \rangle$, so $\langle u, u_0 \rangle > 0$. The half-sphere $\{ \langle v, u \rangle > 0 \}$ is a neighbourhood of $u_0$, and the proof of part 2 of @thm:plbd-santalo-point, with @lem:plbd-divergent for this half-sphere, gives $U(c) \to \infty$. In the same way $D$ is strictly decreasing and continuous and $D(c) \to \infty$ for $c \to a(y)$. So $U - D$ increases strictly from $-\infty$ to $\infty$, and by @thm:intermediate-value there is a $c$ with $U(c) = D(c)$.
 
 Step 3. Let $z = z_c$ for this $c$. Part 6 of @prop:isym-steiner gives $\operatorname{St}_u(K - z) = \operatorname{St}_u K - y$. We replace $K$ by $K - z$. Now $0 \in \operatorname{int} K$, the Santaló point of $\operatorname{St}_u K$ is $0$, and $u^\perp$ halves $L = K^\circ$. Let $L' = (\operatorname{St}_u K)^\circ$. For $t > 0$ and $p \in u^\perp$,
-$$ p + tu \in L \iff \langle p, x \rangle + t b(x) \le 1 , \qquad p - tu \in L \iff \langle p, x \rangle - t a(x) \le 1 , \qquad p \pm tu \in L' \iff \langle p, x \rangle + \frac{t}{2} \ell(x) \le 1 , $$
+$$ \begin{aligned} p + tu \in L &\iff \langle p, x \rangle + t b(x) \le 1 , \\ p - tu \in L &\iff \langle p, x \rangle - t a(x) \le 1 , \\ p \pm tu \in L' &\iff \langle p, x \rangle + \frac{t}{2} \ell(x) \le 1 , \end{aligned} $$
 each for all $x \in K'$. Let $t_1, t_2 > 0$ with $L(t_1) \ne \varnothing$ and $L(-t_2) \ne \varnothing$, and put $\lambda = t_2/(t_1 + t_2)$, $\mu = t_1/(t_1 + t_2)$ and $\tau = 2t_1 t_2/(t_1 + t_2)$. Then $\lambda t_1 = \mu t_2 = \tau/2$. For $p_1 \in L(t_1)$ and $p_2 \in L(-t_2)$ add $\lambda$ times the first condition and $\mu$ times the second:
 $$ \langle \lambda p_1 + \mu p_2, x \rangle + \frac{\tau}{2} \big( b(x) - a(x) \big) \le 1 \quad \text{for all } x \in K' . $$
 So $\lambda L(t_1) + \mu L(-t_2) \subseteq L'(\tau)$.
@@ -74,6 +74,8 @@ The half-disc $H$ and $u = e_2$. The polar $L = (H - z)^\circ$, where $z = (0, 0
 :::
 
 ## The inequality
+
+The next theorem is the **Blaschke-Santaló inequality**.
 
 ::: theorem thm:plbd-blaschke-santalo (The Blaschke-Santaló inequality) {lean="none: Mathlib has no volume product and no Santaló point"}
 Let $K \subseteq \mathbb{R}^n$ be a convex body with interior points. Then

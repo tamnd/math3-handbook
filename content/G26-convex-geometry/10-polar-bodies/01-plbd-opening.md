@@ -20,10 +20,6 @@ For the last formula write $\sin(2\pi/m) = 2 \sin(\pi/m) \cos(\pi/m)$. The table
 
 The products grow with $m$. Since $m \sin(\pi/m) \to \pi$, they tend to $\pi^2 \approx 9.8696$, which is $\operatorname{vol}(B) \operatorname{vol}(B^\circ) = \pi \cdot \pi$ for the disc. The triangle has the smallest product of the table and the disc has the largest.
 
-::: figure fig:plbd-polygons {fig=g26-plbd-polygons width=0.9}
-(a) The regular pentagon $P_5$ with its vertices on the unit circle, and its polar $P_5^\circ$, whose edges touch the circle at these vertices. (b) The products $\operatorname{vol}(P_m) \operatorname{vol}(P_m^\circ) = m^2 \sin^2(\pi/m)$ for $m = 3, \dots, 8$, below the line at $\pi^2$.
-:::
-
 ## Linear maps and translations
 
 A linear map does not change the product. If $T$ is an invertible linear map, then $(TK)^\circ = (T^{\mathsf T})^{-1} K^\circ$, as we show in @prop:plbd-polar-rules. The volume of $TK$ is $|\det T| \operatorname{vol}(K)$ and the volume of $(TK)^\circ$ is $|\det T|^{-1} \operatorname{vol}(K^\circ)$, so the factors cancel. Each ellipse has the product $\pi^2$, and each affine image of a regular polygon at its centre has the product of @eq:plbd-polygons.

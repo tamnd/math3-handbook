@@ -2,13 +2,17 @@
 title: Polar bodies and the Blaschke-Santaló inequality
 ---
 
-Each convex body $K$ with $0$ in its interior has a polar body $K^\circ$, the set of the points $y$ with $\langle x, y \rangle \le 1$ for all $x \in K$. A large body has a small polar, and the product $\operatorname{vol}(K) \operatorname{vol}(K^\circ)$ does not change under linear maps. For the regular polygons with $m$ vertices this product is $m^2 \sin^2(\pi/m)$, which grows from $6.75$ for the triangle to $\pi^2$ for the disc.
+Each convex body $K$ with $0$ in its interior has a polar body $K^\circ$, the set of the points $y$ with $\langle x, y \rangle \le 1$ for all $x \in K$. A large body has a small polar, and the product $\operatorname{vol}(K) \operatorname{vol}(K^\circ)$ does not change under linear maps. For the regular polygons with $m$ vertices this product is $m^2 \sin^2(\pi/m)$, which grows from $6.75$ for the triangle to $\pi^2$ for the disc, as in @fig:plbd-polygons.
 
 The product depends on the place of $0$. For each body there is exactly one point, the Santaló point, where the volume of the polar is least, and there the polar has its centroid. The product at this point is the volume product $\mathcal{P}(K)$.
 
-The Blaschke-Santaló inequality says that $\mathcal{P}(K) \le \kappa_n^2$, the value of the ball, with equality exactly for ellipsoids. We prove it with Steiner symmetrization from Chapter 8: one symmetrization does not lower the least volume of the polar, and the proof of this step uses the inequality of Brunn and Minkowski in one dimension less. The case of equality needs more work. In the plane it comes from a differential equation for the support function, and in higher dimensions from a theorem on bodies whose sections are all centrally symmetric.
+The Blaschke-Santaló inequality says that $\mathcal{P}(K) \le \kappa_n^2$, the value of the ball, with equality exactly for ellipsoids. We prove it with Steiner symmetrization from Chapter 8. One symmetrization does not lower the least volume of the polar, and the proof of this step uses the inequality of Brunn and Minkowski in one dimension less. The case of equality needs more work. In the plane it comes from a differential equation for the support function, and in higher dimensions from a theorem on bodies whose sections are all centrally symmetric.
 
 The lower bound is a famous problem of Mahler. He conjectured that the cube and the simplex have the least products. We prove these bounds for bodies with the symmetries of the cube, for polygons and for zonoids. The best lower bound in general dimension is stated with its source, together with the case of dimension 3 for bodies with a centre.
+
+::: figure fig:plbd-polygons {fig=g26-plbd-polygons width=0.9}
+(a) The regular pentagon $P_5$ with its vertices on the unit circle, and its polar $P_5^\circ$, whose edges touch the circle at these vertices. (b) The products $\operatorname{vol}(P_m) \operatorname{vol}(P_m^\circ) = m^2 \sin^2(\pi/m)$ for $m = 3, \dots, 8$, below the line at $\pi^2$.
+:::
 
 ## Goals
 

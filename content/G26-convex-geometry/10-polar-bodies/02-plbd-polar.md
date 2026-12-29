@@ -25,7 +25,9 @@ Parts 1 and 2 follow from the definition, since each point of $A$ gives one cond
 Part 2 of @thm:pltp-polar gives $K^{\circ\circ} = K$ for convex bodies with $0 \in K$. We now find $A^{\circ\circ}$ for each set $A$, and we decide when the polar is bounded.
 
 ::: theorem thm:plbd-bipolar (The bipolar theorem) {lean="none: Mathlib has LinearMap.subset_bipolar, the inclusion of a set in its bipolar for the absolute polar"}
+
 1. For each set $A \subseteq \mathbb{R}^n$, $A^{\circ\circ}$ is the closure of $\operatorname{conv}(A \cup \{0\})$. In particular $C^{\circ\circ} = C$ for each closed convex set $C$ with $0 \in C$.
+
 2. Let $K$ be a convex body. Then $K^\circ$ is bounded if and only if $0 \in \operatorname{int} K$.
 3. Let $K$ be a convex body with $0 \in \operatorname{int} K$. Then $K^\circ$ is a convex body with $0 \in \operatorname{int} K^\circ$, and $K^{\circ\circ} = K$.
 :::

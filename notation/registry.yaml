@@ -22352,8 +22352,11 @@ symbols:
     meaning: 'the sum of 2^{in(v)} over the vertices v of a polytope, for an orientation O of its graph'
     volume: G26
   # G26 Convex Geometry, Chapter 10
-  - latex: '\Phi_K'
+  - latex: '\Phi_K(.)'
     meaning: 'the volume of the polar body (K - z)^\circ as a function of an interior point z of a convex body K, as \Phi_K(z)'
+    volume: G26
+  - latex: '\operatorname{St}_u .'
+    meaning: 'the Steiner symmetral of a convex body K in the direction of a unit vector u, as \operatorname{St}_u K'
     volume: G26
   - latex: '\|.\|_K'
     meaning: 'the gauge of a convex body K with 0 in its interior, the least t >= 0 with x in tK, as \|x\|_K'

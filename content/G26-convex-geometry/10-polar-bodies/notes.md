@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Fradelizi, Meyer and Zvavitch give the history of the volume product in their survey [@fradelizimeyerzvavitch2023, Section 1]. They say that Blaschke proved the upper bound of @thm:plbd-blaschke-santalo in the dimensions $2$ and $3$, and that Santaló extended his results to all dimensions with the same tools. They name Petty as the first to prove the case of equality, and they note that the argument of Santaló for this case was not quite valid. The original proofs rest on the affine isoperimetric inequality [@fradelizimeyerzvavitch2023, Section 2].
+Fradelizi, Meyer and Zvavitch give the history of the volume product in their survey [@fradelizimeyerzvavitch2023, Section 1]. They say that Blaschke proved the upper bound of @thm:plbd-blaschke-santalo in the dimensions $2$ and $3$, and that Santaló extended his results to all dimensions with the same tools. They name Petty as the first to prove the case of equality, and they note that the argument of Santaló for this case had a gap. The original proofs rest on the affine isoperimetric inequality [@fradelizimeyerzvavitch2023, Section 2].
 
 Meyer and Pajor proved the inequality with Steiner symmetrization [@meyerpajor1990], and Section 2.1 of the survey sketches their proof. @sec:plbd-inequality follows this route, with @lem:plbd-one-dimensional as the step in one variable.
 
