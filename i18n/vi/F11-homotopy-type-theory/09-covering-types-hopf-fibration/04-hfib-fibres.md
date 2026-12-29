@@ -39,7 +39,7 @@ Nhờ quy nạp theo $k$, với $\Omega^{k+1}(g) \equiv \Omega^k(\Omega(g))$, c�
 Cố định một ánh xạ bảo toàn điểm gốc $(f, f_0) : (E, e_0) \to (B, b_0)$. Đặt $F := \mathrm{fib}_f(b_0)$, với điểm gốc $(e_0, f_0)$, và đặt $i := \mathrm{pr}_1 : F \to E$, bảo toàn điểm gốc nhờ $\mathrm{refl}_{e_0}$.
 
 ::: definition def:hfib-fibre-sequence (Dãy thớ) {lean="none: Lean's Eq is a Prop with proof irrelevance, so homotopy fibers and pointed equivalences have no content there"}
-Một **dãy thớ** (fibre sequence) $F' \to E \to B$ là một ánh xạ bảo toàn điểm gốc $f : E \to B$ cùng với một kiểu có điểm gốc $F'$ và một tương đương bảo toàn điểm gốc $e : F' \to \mathrm{fib}_f(b_0)$. Ánh xạ thứ nhất của nó là $\mathrm{pr}_1 \circ e : F' \to E$.
+Một **dãy thớ** (fiber sequence) $F' \to E \to B$ là một ánh xạ bảo toàn điểm gốc $f : E \to B$ cùng với một kiểu có điểm gốc $F'$ và một tương đương bảo toàn điểm gốc $e : F' \to \mathrm{fib}_f(b_0)$. Ánh xạ thứ nhất của nó là $\mathrm{pr}_1 \circ e : F' \to E$.
 :::
 
 Vậy $F \to E \to B$ là một dãy thớ với $e$ là ánh xạ đồng nhất và với ánh xạ thứ nhất là $i$. Kết quả tiếp theo cho biết thớ của $i$, rồi thớ của ánh xạ kế tiếp. Đặt $\delta : \Omega(B, b_0) \to F$, $\delta(q) := (e_0, f_0 \bullet q)$, bảo toàn điểm gốc nhờ $\mathrm{refl}$, vì $f_0 \bullet \mathrm{refl} \equiv f_0$.

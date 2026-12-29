@@ -60,5 +60,5 @@ Bước 3 cho một đẳng cấu đã chọn, không chỉ cho biết rằng t�
 
 1. Đoạn nào của dãy khớp dài chỉ ra rằng $\partial_1$ là toàn ánh?
 2. Vì sao chứng minh phần 2 của hệ quả cần $k \ge 3$?
-3. Trong Bước 3, vì sao chỉ biết rằng tồn tại thuần túy một đường $s = \mathrm{N}$ thì chưa đủ?
+3. Trong bước 3, vì sao chỉ biết rằng tồn tại thuần túy một đường $s = \mathrm{N}$ thì chưa đủ?
 :::

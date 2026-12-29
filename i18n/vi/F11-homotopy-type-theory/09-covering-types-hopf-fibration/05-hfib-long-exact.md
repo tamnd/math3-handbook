@@ -19,7 +19,7 @@ Cho $(g, g_0) : (X, x_0) \to (Y, y_0)$ là một ánh xạ bảo toàn điểm g
 :::
 
 ::: proof
-Cho $z : \pi_0(X)$. Cả hai vế của khẳng định đều là mệnh đề, nên nhờ quy nạp trên phép chặt cụt ta có thể lấy $z \equiv \lvert x \rvert_0$. Khi đó $\pi_0(g)(z) \equiv \lvert g(x) \rvert_0$, và @thm:trnc-paths với $n = -1$ cho $(\lvert g(x) \rvert_0 = \lvert y_0 \rvert_0) \simeq \lVert g(x) = y_0 \rVert_{-1}$. Nếu tồn tại thuần túy một $u : g(x) = y_0$ thì $\pi_0(j)$ đưa $\lvert (x, u) \rvert_0$ tới $z$. Ngược lại, cho $w : \pi_0(G)$ với $\pi_0(j)(w) = z$. Tồn tại thuần túy một cặp $(x', u')$ với $w = \lvert (x', u') \rvert_0$, và khi đó $\lvert x' \rvert_0 = \lvert x \rvert_0$, nên tồn tại thuần túy một đường $x' = x$. Vận chuyển $u' : g(x') = y_0$ dọc theo đường này, ta được theo nghĩa tồn tại thuần túy một đường $g(x) = y_0$.
+Cho $z : \pi_0(X)$. Cả hai vế của khẳng định đều là mệnh đề, nên nhờ quy nạp trên phép chặt cụt ta có thể lấy $z \equiv \lvert x \rvert_0$. Khi đó $\pi_0(g)(z) \equiv \lvert g(x) \rvert_0$, và @thm:trnc-paths với $n = -1$ cho $(\lvert g(x) \rvert_0 = \lvert y_0 \rvert_0) \simeq \lVert g(x) = y_0 \rVert_{-1}$. Nếu tồn tại thuần túy một $u : g(x) = y_0$ thì $\pi_0(j)$ đưa $\lvert (x, u) \rvert_0$ tới $z$. Ngược lại, cho $w : \pi_0(G)$ với $\pi_0(j)(w) = z$. Tồn tại thuần túy một cặp $(x', u')$ với $w = \lvert (x', u') \rvert_0$, và khi đó $\lvert x' \rvert_0 = \lvert x \rvert_0$, nên tồn tại thuần túy một đường $x' = x$. Vận chuyển $u' : g(x') = y_0$ dọc theo đường này, ta thấy tồn tại thuần túy một đường $g(x) = y_0$.
 :::
 
 Bổ đề tiếp theo đưa thớ vào bên trong các không gian vòng. Viết $\mathrm{refl}^k$ cho điểm gốc của $\Omega^k(Y, y_0)$.

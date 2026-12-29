@@ -1,12 +1,12 @@
 ---
 title: "Ánh xạ cổ điển"
 source: content/F11-homotopy-type-theory/09-covering-types-hopf-fibration/09-hfib-classical.md
-source_hash: "fdad09fe"
+source_hash: "2f572d7f"
 translator: agent
 reviewed_by: ""
 ---
 
-Các kiểu trong chương này mang những tên gọi từ tôpô. Mục này cho thấy các không gian đứng sau những tên gọi đó: ánh xạ Hopf từ mặt cầu $3$ chiều tới mặt cầu $2$ chiều, các thớ của nó, và cách chúng móc vào nhau. Không định lý nào của tập này nói về các mặt cầu tôpô, và không chứng minh nào trong đó dựa trên các sự kiện về không gian. Tôpô ở đây giải thích các tên gọi và các hình vẽ, và cho các kết quả để so sánh.
+Các kiểu trong chương này mang những tên gọi từ tôpô. Mục này cho thấy các không gian đứng sau những tên gọi đó: ánh xạ Hopf từ mặt cầu $3$ chiều tới mặt cầu $2$ chiều, các thớ của nó, và cách chúng móc vào nhau. Không định lý nào của cuốn sách này nói về các mặt cầu tôpô, và không chứng minh nào trong đó dựa trên các sự kiện về không gian. Tôpô ở đây giải thích các tên gọi và các hình vẽ, và cho các kết quả để so sánh.
 
 ## Ánh xạ và các thớ của nó
 
@@ -20,7 +20,7 @@ Với $|\lambda| = 1$, ta có $h(\lambda z, \lambda w) = h(z, w)$, vì $\lambda 
 
 ## Sự móc nối
 
-Hai đường cong kín rời nhau trong $\mathbb{R}^3$ có một số móc nối: số lần một đường cong quấn quanh đường cong kia, có tính dấu. Một công thức cho số này là tích phân kép của Gauss trên hai đường cong. Đây là số móc nối của G9, phát biểu bằng lời. Để nhìn thấy các thớ của $h$ trong $\mathbb{R}^3$, ta bỏ điểm $(0, i)$ khỏi $S^3$ và dùng phép chiếu nổi
+Hai đường cong kín rời nhau trong $\mathbb{R}^3$ có một số móc nối: số lần một đường cong quấn quanh đường cong kia, có tính dấu. Một công thức cho số này là tích phân kép của Gauss trên hai đường cong. Đây là số móc nối của G9. Để nhìn thấy các thớ của $h$ trong $\mathbb{R}^3$, ta bỏ điểm $(0, i)$ khỏi $S^3$ và dùng phép chiếu nổi
 $$ (z, w) \mapsto \frac{(\operatorname{Re} z, \ \operatorname{Im} z, \ \operatorname{Re} w)}{1 - \operatorname{Im} w} . $$
 Thớ trên $(0, 1)$ trở thành đường tròn đơn vị trong mặt phẳng của hai tọa độ đầu. Thớ trên $(1, 0)$ trở thành một đường tròn đi qua mặt phẳng đó một lần ở bên trong và một lần ở bên ngoài đường tròn đơn vị. Hai đường tròn móc vào nhau một lần, như trong @fig:hfib-linking. Hai thớ bất kỳ của $h$ không đi qua điểm đã bỏ đều móc vào nhau một lần theo nghĩa này, và Hopf đã dùng sự móc nối để chỉ ra rằng $h$ không đồng luân với một ánh xạ hằng.
 
@@ -75,7 +75,7 @@ G5 cho một chứng minh thứ hai rằng $h$ không đồng luân với một 
 
 ## Thêm hai phân thớ
 
-Phép dựng trong @sec:hfib-hopf-construction cần một H-không gian. Trong tôpô, mặt cầu $3$ chiều có một cấu trúc như thế, từ phép nhân của các quaternion đơn vị. Buchholtz và Rijke dựng H-không gian này trên kiểu $S^3$ bằng một phép dựng Cayley-Dickson, và được một họ các mặt cầu $3$ chiều trên $S^4$ với không gian toàn phần $S^7$ [@buchholtzrijke2018]. Buchholtz và Rijke cũng định nghĩa các không gian xạ ảnh thực dưới dạng các kiểu, cùng với một họ trên $\mathbb{R}P^n$ gồm các tập hợp có hai phần tử, với không gian toàn phần là $S^n$ [@buchholtzrijke2017]. Ta phát biểu các kết quả này mà không chứng minh chúng trong tập này.
+Phép dựng trong @sec:hfib-hopf-construction cần một H-không gian. Trong tôpô, mặt cầu $3$ chiều có một cấu trúc như thế, từ phép nhân của các quaternion đơn vị. Buchholtz và Rijke dựng H-không gian này trên kiểu $S^3$ bằng một phép dựng Cayley-Dickson, và được một họ các mặt cầu $3$ chiều trên $S^4$ với không gian toàn phần $S^7$ [@buchholtzrijke2018]. Buchholtz và Rijke cũng định nghĩa các không gian xạ ảnh thực dưới dạng các kiểu, cùng với một họ trên $\mathbb{R}P^n$ gồm các tập hợp có hai phần tử, với không gian toàn phần là $S^n$ [@buchholtzrijke2017]. Ta phát biểu các kết quả này mà không chứng minh chúng trong cuốn sách này.
 
 ## So sánh các phủ
 

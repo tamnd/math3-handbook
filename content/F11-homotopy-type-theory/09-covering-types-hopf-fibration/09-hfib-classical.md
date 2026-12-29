@@ -10,13 +10,13 @@ Let $S^3 := \{(z, w) \in \mathbb{C}^2 : |z|^2 + |w|^2 = 1\}$ and $S^2 := \{(c, t
 $$ h(z, w) := \bigl(2 z \bar w, \ |z|^2 - |w|^2\bigr) . $$
 For all $z, w \in \mathbb{C}$ the identity
 $$ |2 z \bar w|^2 + \bigl(|z|^2 - |w|^2\bigr)^2 = \bigl(|z|^2 + |w|^2\bigr)^2 $$ {#eq:hfib-hopf-identity}
-holds, since both sides expand to $|z|^4 + 2|z|^2|w|^2 + |w|^4$. So $h$ sends $S^3$ to $S^2$. This continuous map $h : S^3 \to S^2$ is the Hopf map of Volume G4 in words. Hopf studied it in 1931 [@hopf1931].
+holds, since both sides expand to $|z|^4 + 2|z|^2|w|^2 + |w|^4$. So $h$ sends $S^3$ to $S^2$. This continuous map $h : S^3 \to S^2$ is the Hopf map of Volume G4. Hopf studied it in 1931 [@hopf1931].
 
 For $|\lambda| = 1$ we have $h(\lambda z, \lambda w) = h(z, w)$, since $\lambda \bar\lambda = 1$. Conversely, let $h(z, w) = h(z', w')$ on $S^3$. The second entries and $|z|^2 + |w|^2 = 1$ give $|z| = |z'|$ and $|w| = |w'|$. If $z \ne 0$, put $\lambda := z'/z$, so $|\lambda| = 1$. From $z \bar w = z' \bar w'$ we get $\bar w' = \bar w / \lambda = \bar\lambda \bar w$, so $w' = \lambda w$. If $z = 0$, then $z' = 0$, $|w| = |w'| = 1$, and $\lambda := w'/w$ works. So each fiber $h^{-1}(c, t)$ is a circle $\{(\lambda z, \lambda w) : |\lambda| = 1\}$. In this sense $h$ is a family of circles over $S^2$ with total space $S^3$, the shape of @thm:hfib-hopf. The fiber over $(0, 1)$ is the circle of points $(\lambda, 0)$.
 
 ## Linking
 
-Two disjoint closed curves in $\mathbb{R}^3$ have a linking number: the signed number of times one curve winds around the other. One formula for it is the double integral of Gauss over the two curves. This is the linking number of Volume G9 in words. To see fibers of $h$ in $\mathbb{R}^3$, remove the point $(0, i)$ from $S^3$ and use the stereographic projection
+Two disjoint closed curves in $\mathbb{R}^3$ have a linking number: the signed number of times one curve winds around the other. One formula for it is the double integral of Gauss over the two curves. This is the linking number of Volume G9. To see fibers of $h$ in $\mathbb{R}^3$, remove the point $(0, i)$ from $S^3$ and use the stereographic projection
 $$ (z, w) \mapsto \frac{(\operatorname{Re} z, \ \operatorname{Im} z, \ \operatorname{Re} w)}{1 - \operatorname{Im} w} . $$
 The fiber over $(0, 1)$ becomes the unit circle in the plane of the first two coordinates. The fiber over $(1, 0)$ becomes a circle through that plane, once inside and once outside the unit circle. The two circles link once, as in @fig:hfib-linking. Each two fibers of $h$ that avoid the removed point link once in this sense, and Hopf used the linking to show that $h$ is not homotopic to a constant map.
 

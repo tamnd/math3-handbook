@@ -18,8 +18,8 @@ reviewed_by: ""
 ::: answer chk:hfib-coverings
 
 1. Vận chuyển dọc theo $p \bullet q$ là vận chuyển dọc theo $p$ trước rồi dọc theo $q$ sau, nên phép vận chuyển cho một tác động từ bên phải. Vận chuyển dọc theo $p^{-1}$ biến nó thành một tác động từ bên trái, như trong @def:act-action.
-2. Lớp $u(x) \equiv [(x, \lvert \mathrm{refl} \rvert_0)]$ của Bước 4.
-3. Ở Bước 5. Phần tử của $\mathrm{biinv}(\tau_{a_0})$ cho một phần tử của $\mathrm{biinv}(\tau_a)$ với mỗi $a$, nhờ quy nạp dọc theo ánh xạ $(-1)$-liên thông $\hat a_0$.
+2. Lớp $u(x) \equiv [(x, \lvert \mathrm{refl} \rvert_0)]$ của bước 4.
+3. Ở bước 5. Phần tử của $\mathrm{biinv}(\tau_{a_0})$ cho một phần tử của $\mathrm{biinv}(\tau_a)$ với mỗi $a$, nhờ quy nạp dọc theo ánh xạ $(-1)$-liên thông $\hat a_0$.
 :::
 
 ::: answer chk:hfib-universal

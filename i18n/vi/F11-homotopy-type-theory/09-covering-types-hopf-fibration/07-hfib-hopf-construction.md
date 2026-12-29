@@ -68,5 +68,5 @@ func XorJoin() (edges [][2]int, overEdge []int) {
 
 1. Các phép tịnh tiến nào làm cho $H$ là một họ, và các phép tịnh tiến nào làm cho $\alpha$ là một tương đương?
 2. Trong @ex:hfib-xor, hai đường nào của $\mathbf{2} * \mathbf{2}$ nằm trên $\mathrm{merid}(1_{\mathbf{2}})$?
-3. Vì sao hai hình vuông ở Bước 2 giao hoán nhờ $\mathrm{refl}$ chứ không chỉ sai khác một đường?
+3. Vì sao hai hình vuông ở bước 2 giao hoán nhờ $\mathrm{refl}$ chứ không chỉ sai khác một đường?
 :::
