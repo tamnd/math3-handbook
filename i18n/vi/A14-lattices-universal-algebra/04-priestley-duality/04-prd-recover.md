@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Dàn và không gian xác định lẫn nhau. Một bổ đề chứa các lập luận compact cho cả hai chiều, và @fig:prd-compactness vẽ hai bước của bổ đề đó.
+Dàn và không gian xác định lẫn nhau. Một bổ đề chứa các lập luận về tính compact cho cả hai chiều, và @fig:prd-compactness vẽ hai bước của bổ đề đó.
 
 ::: lemma lem:prd-separate (Tách các tập đóng) {lean="none: Mathlib has exists_isClopen_upper_of_not_le at commit fc4f59e577f and no form of this lemma; the tie waits for Math3/A14/Ch04Priestley.lean"}
-Cho $X$ là một không gian Priestley. Cho $\mathcal{U}$ là một tập các tập trên vừa mở vừa đóng của $X$, chứa $\varnothing$ và $X$, và đóng đối với hợp hữu hạn và giao hữu hạn. Giả sử với mọi $x \not\le y$, có một $U \in \mathcal{U}$ chứa $x$ và không chứa $y$. Cho $A$ và $B$ là hai tập con đóng của $X$ với $a \not\le b$ với mọi $a \in A$ và $b \in B$. Khi đó có một $U \in \mathcal{U}$ với $A \subseteq U$ và $U \cap B = \varnothing$.
+Cho $X$ là một không gian Priestley. Cho $\mathcal{U}$ là một tập các tập trên vừa mở vừa đóng của $X$, chứa $\varnothing$ và $X$, và đóng đối với hợp hữu hạn và giao hữu hạn. Giả sử với mọi $x \not\le y$, có một $U \in \mathcal{U}$ chứa $x$ và không chứa $y$. Cho $A$ và $B$ là hai tập con đóng của $X$ sao cho $a \not\le b$ với mọi $a \in A$ và $b \in B$. Khi đó có một $U \in \mathcal{U}$ với $A \subseteq U$ và $U \cap B = \varnothing$.
 :::
 
 ::: proof
@@ -17,7 +17,7 @@ Nếu $A = \varnothing$, lấy $U = \varnothing$. Nếu $B = \varnothing$, lấy
 
 Cố định $b \in B$. Với mỗi $a \in A$, ta có $a \not\le b$, nên có một $U_a \in \mathcal{U}$ chứa $a$ và không chứa $b$. Các tập mở này phủ $A$, nên hữu hạn tập trong số chúng phủ $A$. Hợp $V_b$ của các tập đó nằm trong $\mathcal{U}$, chứa $A$ và không chứa $b$.
 
-Các tập mở $X \setminus V_b$ với $b \in B$ phủ $B$. Vậy hữu hạn tập trong số chúng, ứng với $b_1, \dots, b_m$, phủ $B$. Khi đó $U = V_{b_1} \cap \dots \cap V_{b_m}$ nằm trong $\mathcal{U}$ và chứa $A$. Một điểm $b \in B$ nằm ngoài ít nhất một tập $V_{b_i}$, nên $U \cap B = \varnothing$.
+Các tập mở $X \setminus V_b$ với $b \in B$ phủ $B$. Vậy hữu hạn tập trong số chúng, ứng với $b_1, \dots, b_m$, phủ $B$. Khi đó $U = V_{b_1} \cap \dots \cap V_{b_m}$ nằm trong $\mathcal{U}$ và chứa $A$. Mỗi điểm $b \in B$ nằm ngoài ít nhất một tập $V_{b_i}$, nên $U \cap B = \varnothing$.
 :::
 
 ::: figure fig:prd-compactness {fig=a14-prd-compactness width=0.85}
@@ -60,7 +60,7 @@ Nếu $x \le y$, thì mỗi tập trên chứa $x$ đều chứa $y$, nên $\var
 
 Với $U \in \operatorname{ClopUp} X$, ta có $\varepsilon^{-1}(\widehat{U}) = U$, và ảnh ngược của phần bù của $\widehat{U}$ là $X \setminus U$. Các tập này mở, nên $\varepsilon$ liên tục theo @prop:tmap-subbasis-test.
 
-Cho $H$ là một lọc nguyên tố của $\operatorname{ClopUp} X$. Cho $\mathcal{K}$ là họ các tập đóng $U$ với $U \in H$ và $X \setminus V$ với $V \notin H$. Lấy $U_1, \dots, U_m \in H$ và $V_1, \dots, V_n \notin H$. Khi đó $U = U_1 \cap \dots \cap U_m$ nằm trong $H$, với $U = X$ khi $m = 0$. Vì $H$ là nguyên tố, $V = V_1 \cup \dots \cup V_n$ không nằm trong $H$, với $V = \varnothing$ khi $n = 0$. Nếu $U \setminus V$ rỗng, thì $U \subseteq V$ sẽ đặt $V$ vào $H$. Vậy $\mathcal{K}$ có tính chất giao hữu hạn. Theo @thm:tcpt-fip, có một điểm $x$ nằm trong mỗi thành viên của $\mathcal{K}$. Khi đó $H \subseteq \varepsilon(x)$, và không tập $V \notin H$ nào chứa $x$. Vậy $\varepsilon(x) = H$, và $\varepsilon$ là toàn ánh.
+Cho $H$ là một lọc nguyên tố của $\operatorname{ClopUp} X$. Cho $\mathcal{K}$ là họ các tập đóng $U$ với $U \in H$ và $X \setminus V$ với $V \notin H$. Lấy $U_1, \dots, U_m \in H$ và $V_1, \dots, V_n \notin H$. Khi đó $U = U_1 \cap \dots \cap U_m$ nằm trong $H$, với $U = X$ khi $m = 0$. Vì $H$ là nguyên tố, $V = V_1 \cup \dots \cup V_n$ không nằm trong $H$, với $V = \varnothing$ khi $n = 0$. Nếu $U \setminus V$ rỗng, thì $U \subseteq V$, nên $V$ nằm trong $H$, vô lý. Vậy $\mathcal{K}$ có tính chất giao hữu hạn. Theo @thm:tcpt-fip, có một điểm $x$ nằm trong mỗi thành viên của $\mathcal{K}$. Khi đó $H \subseteq \varepsilon(x)$, và không tập $V \notin H$ nào chứa $x$. Vậy $\varepsilon(x) = H$, và $\varepsilon$ là toàn ánh.
 
 Không gian $X$ compact, và $X(\operatorname{ClopUp} X)$ là Hausdorff theo @thm:prd-dual-space và @prop:prd-hausdorff. Vậy song ánh liên tục $\varepsilon$ là một phép đồng phôi theo @thm:tcpt-homeomorphism. Cuối cùng, $\varepsilon(x) \in \widehat{U}$ khi và chỉ khi $x \in U$, và $\varepsilon$ là toàn ánh, nên $\varepsilon(U) = \widehat{U}$.
 :::
@@ -72,5 +72,5 @@ Các chứng minh dùng tiên đề chọn theo hai cách. Định lý iđêan n
 ::: check chk:prd-recover
 
 1. Cho $X = \{x, y\}$ với tôpô rời rạc và $x < y$. Tìm $\varepsilon(x)$ và $\varepsilon(y)$.
-2. Trong @ex:prd-omega-dual, chứng minh mà không dùng @thm:prd-recover rằng tập $N$ không phải là một tập $\widehat{c}$ nào.
+2. Trong @ex:prd-omega-dual, chứng minh rằng tập $N$ không phải là tập $\widehat{c}$ nào, mà không dùng @thm:prd-recover.
 :::

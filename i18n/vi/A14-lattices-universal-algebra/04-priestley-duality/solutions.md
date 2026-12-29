@@ -93,13 +93,13 @@ Cho $I$ là một iđêan. Nếu $a \in I$, thì $\widehat{a} \subseteq \Theta(I
 ::: solution exr:prd-onto
 Cho $b \in M$, và đặt $A = h^*(\widehat{b})$ và $B = h^*(X(M) \setminus \widehat{b})$. Các tập $\widehat{b}$ và $X(M) \setminus \widehat{b}$ đóng trong một không gian compact, nên chúng compact (@thm:tcpt-closed-subset). Các ảnh $A$ và $B$ của chúng compact theo @thm:tcpt-image. Chúng đóng trong không gian Hausdorff $X(L)$ theo @thm:tcpt-compact-closed.
 
-Cho $h^*(G) \in A$ và $h^*(G') \in B$, với $b \in G$ và $b \notin G'$. Nếu $h^*(G) \subseteq h^*(G')$, thì $G \subseteq G'$, vì $h^*$ là một phép nhúng thứ tự. Điều này cho $b \in G'$, điều này sai. Vậy $h^*(G) \not\subseteq h^*(G')$.
+Cho $h^*(G) \in A$ và $h^*(G') \in B$, với $b \in G$ và $b \notin G'$. Nếu $h^*(G) \subseteq h^*(G')$, thì $G \subseteq G'$, vì $h^*$ là một phép nhúng thứ tự. Điều này cho $b \in G'$, vô lý. Vậy $h^*(G) \not\subseteq h^*(G')$.
 
 Theo @thm:prd-recover (1), các tập trên vừa mở vừa đóng của $X(L)$ là các tập $\widehat{a}$. Vậy @lem:prd-separate cho một $a \in L$ với $A \subseteq \widehat{a}$ và $\widehat{a} \cap B = \varnothing$. Theo @thm:prd-maps (1), $G \in \widehat{h(a)}$ khi và chỉ khi $h^*(G) \in \widehat{a}$. Điều này đúng với $G \in \widehat{b}$ và sai với $G \notin \widehat{b}$. Vậy $\widehat{h(a)} = \widehat{b}$, và $h(a) = b$ theo @thm:prd-recover (1).
 :::
 
 ::: solution exr:prd-finite-subsets
-Hợp và giao của hai tập hữu hạn là hữu hạn. Hợp với $\mathbb{N}$ là $\mathbb{N}$, và giao với $\mathbb{N}$ là tập còn lại. Vậy $L$ là một dàn con của $\mathcal{P}(\mathbb{N})$ với các phần tử biên $\varnothing$ và $\mathbb{N}$, và nó phân phối.
+Hợp và giao của hai tập hữu hạn là hữu hạn. Hợp với $\mathbb{N}$ là $\mathbb{N}$, và giao với $\mathbb{N}$ là tập còn lại. Vậy $L$ là một dàn con của $\mathcal{P}(\mathbb{N})$ với phần tử nhỏ nhất $\varnothing$ và phần tử lớn nhất $\mathbb{N}$, và nó phân phối.
 
 Với $n \in \mathbb{N}$, gọi $F_n$ là tập các $a \in L$ với $n \in a$. Nó là một lọc thực sự, và nó nguyên tố. Đặt $F_\infty = \{\mathbb{N}\}$. Nó là một lọc thực sự. Nó nguyên tố, vì hợp của hai tập hữu hạn không phải là $\mathbb{N}$.
 
@@ -119,7 +119,7 @@ Với $\lvert J(L) \rvert = 3$, tập sắp thứ tự $J(L)$ là một phản x
 :::
 
 ::: solution exr:prd-open-heyting
-Các tập mở lập thành một dàn bị chặn với $\cup$ và $\cap$, với các phần tử biên $\varnothing$ và $X$. Gọi $W$ là phần trong của $(X \setminus U) \cup V$. Tập này mở, và $U \cap W \subseteq U \cap ((X \setminus U) \cup V) \subseteq V$. Nếu $O$ mở và $U \cap O \subseteq V$, thì $O \subseteq (X \setminus U) \cup V$. Vì $O$ mở, $O \subseteq W$. Vậy $W$ là tập mở lớn nhất như thế.
+Các tập mở lập thành một dàn bị chặn với $\cup$ và $\cap$, với phần tử nhỏ nhất $\varnothing$ và phần tử lớn nhất $X$. Gọi $W$ là phần trong của $(X \setminus U) \cup V$. Tập này mở, và $U \cap W \subseteq U \cap ((X \setminus U) \cup V) \subseteq V$. Nếu $O$ mở và $U \cap O \subseteq V$, thì $O \subseteq (X \setminus U) \cup V$. Vì $O$ mở, $O \subseteq W$. Vậy $W$ là tập mở lớn nhất như thế.
 :::
 
 ::: solution exr:prd-heyting-distributive
@@ -153,7 +153,7 @@ Nó là toàn ánh. Cho $U_i$ là một tập trên vừa mở vừa đóng củ
 :::
 
 ::: solution exr:prd-local-ring
-Tập $R$ chứa $(0, 0)$ và $(1, 1)$, và nó đóng đối với phép cộng và phép lấy phần tử đối. Nó đóng đối với phép nhân, vì $aa' - bb' = a(a' - b') + (a - b)b'$. Vậy $R$ là một vành. Theo @ex:prd-two-point-spectrum, các phần tử khả nghịch của $S$ là các phần tử nằm ngoài $pS$, và $0$ và $pS$ là các iđêan nguyên tố duy nhất của $S$.
+Tập $R$ chứa $(0, 0)$ và $(1, 1)$, và nó đóng đối với phép cộng và phép lấy phần tử đối. Nó đóng đối với phép nhân, vì $aa' - bb' = a(a' - b') + (a - b)b'$. Vậy $R$ là một vành. Theo @ex:prd-two-point-spectrum, các phần tử khả nghịch của $S$ là các phần tử nằm ngoài $pS$; $0$ và $pS$ là các iđêan nguyên tố duy nhất của $S$.
 
 (1) Cho $(a, b) \in R$. Vì $a - b \in pS$, ta có $a \in pS$ khi và chỉ khi $b \in pS$. Nếu $a \notin pS$, thì $a$ và $b$ là các phần tử khả nghịch của $S$, và $a^{-1} - b^{-1} = (b - a) a^{-1} b^{-1} \in pS$. Vậy $(a^{-1}, b^{-1})$ nằm trong $R$, và $(a, b)$ là một phần tử khả nghịch của $R$. Nếu $a \in pS$, thì $a$ không khả nghịch trong $S$, nên $(a, b)$ không khả nghịch trong $R$. Vậy các phần tử không khả nghịch lập thành $M = \{(a, b) \in R : a \in pS\}$, và đây là một iđêan vì $pS$ là một iđêan. Một iđêan thực sự không chứa phần tử khả nghịch nào, nên nó nằm trong $M$. Vậy $M$ là iđêan tối đại duy nhất.
 
@@ -171,7 +171,7 @@ Các tập mở là các phần bù của chúng: $\varnothing$, $\{P_1, P_2\}$,
 :::
 
 ::: solution exr:prd-lean
-Tập `Set.Ici x` gồm các phần tử nằm trên $x$ là một tập trên theo `IsUpperSet.Ici`. Mỗi tập đều vừa mở vừa đóng trong một không gian rời rạc theo `isClopen_discrete`. Tập đó chứa $x$, và không chứa $y$ theo giả thiết. Cùng một số hạng với `Set.Ici _` cho một instance `PriestleySpace α`. Khi đó `exists_isClopen_upper_of_not_le` cho kết quả, vì bổ đề này chỉ cần `[Preorder α]` và `[PriestleySpace α]`. Mathlib chứng minh bổ đề trực tiếp từ lớp này, không cần lập luận tôpô nào. Lời giải đã được kiểm tra với Lean 4.36.0 và Mathlib tại commit fc4f59e577f.
+Tập `Set.Ici x` gồm các phần tử nằm trên $x$ là một tập trên theo `IsUpperSet.Ici`. Mỗi tập đều vừa mở vừa đóng trong một không gian rời rạc theo `isClopen_discrete`. Tập đó chứa $x$, và không chứa $y$ theo giả thiết. Cùng một hạng thức với `Set.Ici _` cho một instance `PriestleySpace α`. Khi đó `exists_isClopen_upper_of_not_le` cho kết quả, vì bổ đề này chỉ cần `[Preorder α]` và `[PriestleySpace α]`. Mathlib chứng minh bổ đề trực tiếp từ lớp này, không cần lập luận tôpô nào. Lời giải đã được kiểm tra với Lean 4.36.0 và Mathlib tại commit fc4f59e577f.
 
 ```lean
 import Mathlib.Topology.Order.Priestley

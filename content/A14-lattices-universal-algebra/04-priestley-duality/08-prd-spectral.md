@@ -70,7 +70,7 @@ Fix a prime number $p$. Let $R$ be the ring of the rational numbers $m/n$ with $
 
 The ring $R$ is a domain, so $0$ is a prime ideal. The ideal $R = p^0 R$ is not proper. Let $xy \in pR$. If $x$ or $y$ is $0$, it lies in $pR$. Otherwise write $x = p^i u$ and $y = p^j v$. Then $i + j \ge 1$, since $pR$ contains no unit. So $x \in pR$ or $y \in pR$, and $pR$ is prime. For $k \ge 2$ the ideal $p^k R$ contains $p \cdot p^{k-1}$ but neither $p$ nor $p^{k-1}$, so it is not prime. Thus $R$ has the two prime ideals $0 \subseteq pR$.
 
-In the Zariski topology the closed sets are the sets $V(I)$ of the prime ideals that contain an ideal $I$. So the closure of a prime ideal $P$ is the set of the prime ideals that contain $P$. The order of @thm:prd-spectral (2) is reverse inclusion. Here they are $\varnothing$, $\{pR\}$ and both points. So the open sets are $\varnothing$, $\{0\}$ and both points. This is the spectral topology of $X(\mathbf{3})$, the chain $\mathord{\uparrow} 1 \subseteq \mathord{\uparrow} a$. The ideal $0$ plays the part of $\mathord{\uparrow} a$, and its closure is the whole space.
+In the Zariski topology the closed sets are the sets $V(I)$ of the prime ideals that contain an ideal $I$. So the closure of a prime ideal $P$ is the set of the prime ideals that contain $P$. The order of @thm:prd-spectral (2) is reverse inclusion. Here the closed sets are $\varnothing$, $\{pR\}$ and both points. So the open sets are $\varnothing$, $\{0\}$ and both points. This is the spectral topology of $X(\mathbf{3})$, the chain $\mathord{\uparrow} 1 \subseteq \mathord{\uparrow} a$. The ideal $0$ plays the part of $\mathord{\uparrow} a$, and its closure is the whole space.
 :::
 
 ::: check chk:prd-spectral

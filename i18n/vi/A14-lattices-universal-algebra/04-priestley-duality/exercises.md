@@ -59,7 +59,7 @@ Cho $S$ là một tập. Với một tập hữu hạn $T \subseteq S$, đặt $
 :::
 
 ::: exercise exr:prd-products {level=3}
-Cho $L$ là một dàn phân phối bị chặn. Chứng minh rằng $L$ đẳng cấu với một tích $L_1 \times L_2$ của hai dàn, mỗi dàn có ít nhất hai phần tử, khi và chỉ khi điều sau đúng. Không gian $X(L)$ là hợp của hai tập vừa mở vừa đóng khác rỗng rời nhau, và không điểm nào của tập này so sánh được với một điểm của tập kia.
+Cho $L$ là một dàn phân phối bị chặn. Chứng minh rằng $L$ đẳng cấu với một tích $L_1 \times L_2$ của hai dàn, mỗi dàn có ít nhất hai phần tử, khi và chỉ khi điều sau đúng. Không gian $X(L)$ là hợp của hai tập vừa mở vừa đóng khác rỗng rời nhau, và không điểm nào của tập này so sánh được với điểm nào của tập kia.
 :::
 
 ::: exercise exr:prd-local-ring {level=4}

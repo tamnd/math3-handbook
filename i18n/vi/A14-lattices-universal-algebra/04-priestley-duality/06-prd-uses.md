@@ -1,7 +1,7 @@
 ---
 title: "Các ứng dụng của đối ngẫu"
 source: content/A14-lattices-universal-algebra/04-priestley-duality/06-prd-uses.md
-source_hash: "166574fd"
+source_hash: "b6d97eb8"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,14 +24,14 @@ Vậy đối ngẫu Priestley chứa đối ngẫu Stone. Một không gian Bool
 
 ## Dàn tự do
 
-Cho $S$ là một tập. Một *dàn phân phối bị chặn tự do* trên $S$ là một dàn phân phối bị chặn $F$ cùng với một ánh xạ $g \colon S \to F$ có tính chất sau. Với mỗi dàn phân phối bị chặn $D$ và mỗi ánh xạ $d \colon S \to D$, chỉ có đúng một đồng cấu bị chặn $h \colon F \to D$ với $h \circ g = d$. Khác với @def:mdi-free-distributive, định nghĩa này giữ nguyên các phần tử biên.
+Cho $S$ là một tập. Một *dàn phân phối bị chặn tự do* trên $S$ là một dàn phân phối bị chặn $F$ cùng với một ánh xạ $g \colon S \to F$ có tính chất sau. Với mỗi dàn phân phối bị chặn $D$ và mỗi ánh xạ $d \colon S \to D$, chỉ có đúng một đồng cấu bị chặn $h \colon F \to D$ với $h \circ g = d$. Khác với @def:mdi-free-distributive, định nghĩa này giữ nguyên phần tử nhỏ nhất và phần tử lớn nhất.
 
 ::: proposition prop:prd-free (Dàn phân phối bị chặn tự do) {lean="none: Mathlib at commit fc4f59e577f has no free distributive lattice; the tie waits for Math3/A14/Ch04Priestley.lean"}
 Cho $S$ là một tập, và cho $e(s)$ là tập trên vừa mở vừa đóng của @eq:prd-cube-e. Khi đó $\operatorname{ClopUp} 2^S$ cùng với ánh xạ $e$ là một dàn phân phối bị chặn tự do trên $S$. Không gian đối ngẫu của nó là $2^S$ với thứ tự của @ex:prd-cube.
 :::
 
 ::: proof
-Cho $D$ là một dàn phân phối bị chặn và $d \colon S \to D$ là một ánh xạ. Định nghĩa $f \colon X(D) \to 2^S$ bởi $f(G)(s) = 1$ khi và chỉ khi $d(s) \in G$. Khi đó $f^{-1}(e(s)) = \widehat{d(s)}$, và các phần bù tương ứng với nhau. Vậy $f$ liên tục theo @prop:tmap-subbasis-test, và nó bảo toàn thứ tự. Gọi $\varepsilon$ là ánh xạ của @thm:prd-recover (2) với $X = 2^S$. Theo @thm:prd-maps (2), ánh xạ liên tục $\varepsilon \circ f$ là $h^*$ với chỉ có đúng một đồng cấu bị chặn $h \colon \operatorname{ClopUp} 2^S \to D$.
+Cho $D$ là một dàn phân phối bị chặn và $d \colon S \to D$ là một ánh xạ. Định nghĩa $f \colon X(D) \to 2^S$ bởi $f(G)(s) = 1$ khi và chỉ khi $d(s) \in G$. Khi đó $f^{-1}(e(s)) = \widehat{d(s)}$, và các phần bù tương ứng với nhau. Vậy $f$ liên tục theo @prop:tmap-subbasis-test, và nó bảo toàn thứ tự. Gọi $\varepsilon$ là ánh xạ của @thm:prd-recover (2) với $X = 2^S$. Theo @thm:prd-maps (2), ánh xạ liên tục $\varepsilon \circ f$, vốn bảo toàn thứ tự, bằng $h^*$ với một đồng cấu bị chặn $h \colon \operatorname{ClopUp} 2^S \to D$, và chỉ có đúng một đồng cấu như thế.
 
 Theo @thm:prd-maps (1) và $\varepsilon(U) = \widehat{U}$, với mỗi $U \in \operatorname{ClopUp} 2^S$,
 $$ \widehat{h(U)} = (h^*)^{-1}(\widehat{U}) = f^{-1}(\varepsilon^{-1}(\widehat{U})) = f^{-1}(U) . $$

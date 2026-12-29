@@ -27,7 +27,7 @@ Let $S$ be a set, and let $e(s)$ be the clopen up-set of @eq:prd-cube-e. Then $\
 :::
 
 ::: proof
-Let $D$ be a bounded distributive lattice and $d \colon S \to D$ a map. Define $f \colon X(D) \to 2^S$ by $f(G)(s) = 1$ exactly when $d(s) \in G$. Then $f^{-1}(e(s)) = \widehat{d(s)}$, and the complements correspond. So $f$ is continuous by @prop:tmap-subbasis-test, and it keeps the order. Let $\varepsilon$ be the map of @thm:prd-recover (2) for $X = 2^S$. By @thm:prd-maps (2) the continuous map $\varepsilon \circ f$ is $h^*$ for exactly one bounded homomorphism $h \colon \operatorname{ClopUp} 2^S \to D$.
+Let $D$ be a bounded distributive lattice and $d \colon S \to D$ a map. Define $f \colon X(D) \to 2^S$ by $f(G)(s) = 1$ exactly when $d(s) \in G$. Then $f^{-1}(e(s)) = \widehat{d(s)}$, and the complements correspond. So $f$ is continuous by @prop:tmap-subbasis-test, and it keeps the order. Let $\varepsilon$ be the map of @thm:prd-recover (2) for $X = 2^S$. By @thm:prd-maps (2) the continuous map $\varepsilon \circ f$, which keeps the order, is $h^*$ for exactly one bounded homomorphism $h \colon \operatorname{ClopUp} 2^S \to D$.
 
 By @thm:prd-maps (1) and $\varepsilon(U) = \widehat{U}$, for each $U \in \operatorname{ClopUp} 2^S$,
 $$ \widehat{h(U)} = (h^*)^{-1}(\widehat{U}) = f^{-1}(\varepsilon^{-1}(\widehat{U})) = f^{-1}(U) . $$

@@ -17,5 +17,5 @@ Gehrke và van Gool xây dựng lý thuyết đối ngẫu cho các dàn phân p
 ::: check chk:prd-next
 
 1. Lớp `PriestleySpace` bỏ đi giả thiết nào của @def:prd-priestley-space?
-2. Kết quả nào của chương này làm cho $X \mapsto \operatorname{ClopUp} X$ không làm mất thông tin nào về một không gian Priestley?
+2. Kết quả nào của chương này cho thấy $X \mapsto \operatorname{ClopUp} X$ không làm mất thông tin nào về một không gian Priestley?
 :::

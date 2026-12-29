@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một đại số Heyting là một dàn bị chặn $L$ trong đó, với mọi $a, b \in L$, có một phần tử $c$ lớn nhất với $a \wedge c \le b$; phần tử $c$ này được viết là $a \to b$. Khái niệm này thuộc về F10. Mỗi đại số Heyting đều phân phối (@exr:prd-heyting-distributive). Trong một đại số Boole, $a \to b = a' \vee b$.
+Một đại số Heyting là một dàn bị chặn $L$ trong đó, với mọi $a, b \in L$, có một phần tử $c$ lớn nhất sao cho $a \wedge c \le b$; phần tử $c$ này được viết là $a \to b$. Khái niệm này thuộc về F10. Mỗi đại số Heyting đều phân phối (@exr:prd-heyting-distributive). Trong một đại số Boole, $a \to b = a' \vee b$.
 
 Hai họ ví dụ đến từ các không gian và các thứ tự.
 
@@ -41,17 +41,17 @@ Esakia đã tìm ra các không gian Priestley của các đại số Heyting. T
 $$ \mathord{\downarrow} (\widehat{a} \setminus \widehat{b}) = X \setminus \widehat{a \to b} . $$ {#eq:prd-esakia-down}
 Cho $F \subseteq G$ với $a \in G$ và $b \notin G$. Nếu $a \to b \in F$, thì $G$ chứa $a$ và $a \to b$. Vậy nó chứa $a \wedge (a \to b)$, phần tử này nằm dưới $b$, nên $b \in G$. Điều đó sai, nên $F \notin \widehat{a \to b}$.
 
-Ngược lại, cho $F$ là một lọc nguyên tố với $a \to b \notin F$. Gọi $G_0$ là tập các $c \in L$ với $c \ge f \wedge a$ với ít nhất một $f \in F$. Nó là một lọc chứa $F$ và $a$. Nếu $b \in G_0$, thì $f \wedge a \le b$ với ít nhất một $f \in F$. Khi đó $f \le a \to b$, và $a \to b \in F$, điều này sai. Vậy $G_0$ và iđêan $\mathord{\downarrow} b$ rời nhau. Theo @thm:mdi-prime-ideal và @lem:mdi-prime-complement, có một lọc nguyên tố $G$ chứa $G_0$ và không chứa $b$. Khi đó $F \subseteq G$ và $G \in \widehat{a} \setminus \widehat{b}$. Điều này chứng minh đẳng thức.
+Ngược lại, cho $F$ là một lọc nguyên tố với $a \to b \notin F$. Gọi $G_0$ là tập các $c \in L$ sao cho $c \ge f \wedge a$ với ít nhất một $f \in F$. Nó là một lọc chứa $F$ và $a$. Nếu $b \in G_0$, thì $f \wedge a \le b$ với ít nhất một $f \in F$. Khi đó $f \le a \to b$, và $a \to b \in F$, điều này sai. Vậy $G_0$ và iđêan $\mathord{\downarrow} b$ rời nhau. Theo @thm:mdi-prime-ideal và @lem:mdi-prime-complement, có một lọc nguyên tố $G$ chứa $G_0$ và không chứa $b$. Khi đó $F \subseteq G$ và $G \in \widehat{a} \setminus \widehat{b}$. Điều này chứng minh đẳng thức.
 
 Cho $K \subseteq X$ là một tập vừa mở vừa đóng. Theo @lem:prd-clopen-pieces và @thm:prd-recover (1), $K$ là hợp của hữu hạn tập $\widehat{a_i} \setminus \widehat{b_i}$. Phép toán $\mathord{\downarrow}$ giao hoán với phép hợp. Vậy $\mathord{\downarrow} K$ là hợp của các tập vừa mở vừa đóng $X \setminus \widehat{a_i \to b_i}$, và nó vừa mở vừa đóng.
 
 Bây giờ giả sử $\mathord{\downarrow} K$ vừa mở vừa đóng với mỗi tập vừa mở vừa đóng $K$. Theo @thm:prd-recover (1), chỉ cần chứng minh rằng $\operatorname{ClopUp} X$ là một đại số Heyting. Với $U, V \in \operatorname{ClopUp} X$, đặt $U \to V = X \setminus \mathord{\downarrow} (U \setminus V)$. Tập $U \setminus V$ vừa mở vừa đóng, nên $\mathord{\downarrow} (U \setminus V)$ là một tập dưới vừa mở vừa đóng. Vậy $U \to V$ là một tập trên vừa mở vừa đóng.
 
-Cho $W$ là một tập trên vừa mở vừa đóng. Giả sử $W$ có giao khác rỗng với $\mathord{\downarrow} (U \setminus V)$, tại một điểm $w$, với $w \le z$ với ít nhất một $z \in U \setminus V$. Khi đó $z \in W$, vì $W$ là một tập trên, nên $W \cap U \not\subseteq V$. Ngược lại, nếu $W \cap U \not\subseteq V$, thì $W$ có giao khác rỗng với $U \setminus V$. Vậy $W \cap U \subseteq V$ khi và chỉ khi $W \subseteq U \to V$, và $U \to V$ là tập $W$ lớn nhất như thế.
+Cho $W$ là một tập trên vừa mở vừa đóng. Giả sử $W$ chứa một điểm của $\mathord{\downarrow} (U \setminus V)$, gọi điểm đó là $w$, và $w \le z$ với ít nhất một $z \in U \setminus V$. Khi đó $z \in W$, vì $W$ là một tập trên, nên $W \cap U \not\subseteq V$. Ngược lại, nếu $W \cap U \not\subseteq V$, thì $W$ có giao khác rỗng với $U \setminus V$. Vậy $W \cap U \subseteq V$ khi và chỉ khi $W \subseteq U \to V$, và $U \to V$ là tập $W$ lớn nhất như thế.
 
 (2) Với mọi $a, b \in L$, ta có $h(a) \wedge h(a \to b) = h(a \wedge (a \to b)) \le h(b)$. Vậy $h(a \to b) \le h(a) \to h(b)$ luôn đúng.
 
-Giả sử $h$ bảo toàn $\to$. Cho $G \in X(M)$ và $F \in X(L)$ với $h^*(G) \subseteq F$. Gọi $G_0$ là tập các $d \in M$ với $d \ge g \wedge h(f)$ với ít nhất một $g \in G$ và ít nhất một $f \in F$. Nó là một lọc chứa $G$ và $h(F)$. Tập $L \setminus F$ là một iđêan, vì $F$ là nguyên tố. Vậy tập $I$ của các $d \le h(c)$ với $c \notin F$ là một iđêan của $M$.
+Giả sử $h$ bảo toàn $\to$. Cho $G \in X(M)$ và $F \in X(L)$ với $h^*(G) \subseteq F$. Gọi $G_0$ là tập các $d \in M$ sao cho $d \ge g \wedge h(f)$ với ít nhất một $g \in G$ và ít nhất một $f \in F$. Nó là một lọc chứa $G$ và $h(F)$. Tập $L \setminus F$ là một iđêan, vì $F$ là nguyên tố. Vậy tập $I$ của các $d \le h(c)$ với $c \notin F$ là một iđêan của $M$.
 
 Hai tập $G_0$ và $I$ rời nhau. Nếu không, $g \wedge h(f) \le h(c)$ với $g \in G$, $f \in F$ và $c \notin F$. Khi đó $g \le h(f) \to h(c) = h(f \to c)$, nên $f \to c \in h^*(G) \subseteq F$. Vậy $F$ chứa $f \wedge (f \to c)$, phần tử này nằm dưới $c$, nên $c \in F$. Điều đó sai.
 
@@ -69,7 +69,7 @@ Cho $X = \{x_0, x_1, x_2, \dots\} \cup \{x_\infty, t\}$. Cho $\{x_0, x_1, \dots,
 
 Tập $K = \{t\}$ vừa mở vừa đóng, nhưng $\mathord{\downarrow} K = \{x_\infty, t\}$ không mở. Vì $X$ là không gian đối ngẫu của $\operatorname{ClopUp} X$ (@thm:prd-recover), phần 1 cho thấy $\operatorname{ClopUp} X$ không phải là một đại số Heyting. Thật vậy, phần tử còn thiếu là $\{t\} \to \varnothing$, tập trên vừa mở vừa đóng lớn nhất rời nhau với $\{t\}$. Các tập trên vừa mở vừa đóng không chứa $t$ là các tập hữu hạn gồm các điểm $x_n$, và không có tập lớn nhất trong số đó.
 
-Ngược lại, xích $C$ của @ex:prd-omega-dual là một đại số Heyting, với $a \to b = 1$ khi $a \le b$ và $a \to b = b$ trong trường hợp còn lại. F2 dùng cùng công thức này trên xích $0 < \tfrac{1}{2} < 1$ để chứng minh rằng luật Peirce cần đến quy tắc RAA (@prop:psc-peirce-not-intuitionistic). Trong $X(C)$, mỗi tập vừa mở vừa đóng khác rỗng $K$ chứa ít nhất một điểm $\mathord{\uparrow} k$, vì $\{\mathord{\uparrow} \omega\}$ không mở. Với $k$ nhỏ nhất như thế, $\mathord{\downarrow} K = \{\mathord{\uparrow} m : m \ge k\} \cup \{\mathord{\uparrow} \omega\}$. Phần bù của nó là một tập hữu hạn các điểm cô lập, nên nó vừa mở vừa đóng, đúng như phần 1 dự đoán.
+Trái lại, xích $C$ của @ex:prd-omega-dual là một đại số Heyting, với $a \to b = 1$ khi $a \le b$ và $a \to b = b$ trong trường hợp còn lại. F2 dùng cùng công thức này trên xích $0 < \tfrac{1}{2} < 1$ để chứng minh rằng luật Peirce cần đến quy tắc RAA (@prop:psc-peirce-not-intuitionistic). Trong $X(C)$, mỗi tập vừa mở vừa đóng khác rỗng $K$ chứa ít nhất một điểm $\mathord{\uparrow} k$, vì $\{\mathord{\uparrow} \omega\}$ không mở. Với $k$ nhỏ nhất như thế, $\mathord{\downarrow} K = \{\mathord{\uparrow} m : m \ge k\} \cup \{\mathord{\uparrow} \omega\}$. Phần bù của nó là một tập hữu hạn các điểm cô lập, nên nó vừa mở vừa đóng, đúng như phần 1 dự đoán.
 :::
 
 ::: figure fig:prd-not-esakia {fig=a14-prd-not-esakia width=0.75}

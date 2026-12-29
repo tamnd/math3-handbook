@@ -44,9 +44,9 @@ $$ e(s) = \{x \in 2^S : x(s) = 1\} . $$ {#eq:prd-cube-e}
 Tập này vừa mở vừa đóng, vì nó và phần bù của nó là ảnh ngược của các điểm qua một phép chiếu. Nó là một tập trên. Nếu $x \not\le y$, thì $x(s) = 1$ và $y(s) = 0$ với ít nhất một $s$, và $e(s)$ chứa $x$ và không chứa $y$. Vậy $2^S$ là một không gian Priestley.
 :::
 
-Thứ tự phải hợp với tôpô. Đoạn $[0, 1]$ với thứ tự và tôpô thông thường là compact. Nhưng nó liên thông, nên các tập vừa mở vừa đóng duy nhất của nó là $\varnothing$ và $[0, 1]$ (@prop:tcon-clopen). Không có tập trên vừa mở vừa đóng nào chứa $1$ và không chứa $0$, nên $[0, 1]$ không phải là một không gian Priestley.
+Thứ tự phải hợp với tôpô. Đoạn $[0, 1]$ với thứ tự và tôpô thông thường là compact. Nhưng nó liên thông, nên nó chỉ có hai tập vừa mở vừa đóng là $\varnothing$ và $[0, 1]$ (@prop:tcon-clopen). Không có tập trên vừa mở vừa đóng nào chứa $1$ và không chứa $0$, nên $[0, 1]$ không phải là một không gian Priestley.
 
-Với một không gian Priestley $X$, gọi $\operatorname{ClopUp} X$ là tập các tập trên vừa mở vừa đóng của nó. Hợp và giao hữu hạn của các tập trên vừa mở vừa đóng là các tập trên vừa mở vừa đóng, và $\varnothing$ và $X$ cũng vậy. Vậy $\operatorname{ClopUp} X$ là một dàn con bị chặn của tập lũy thừa của $X$, và nó phân phối. Với một tập sắp thứ tự hữu hạn $P$ như trong @ex:prd-finite-poset, $\operatorname{ClopUp} P$ là dàn của mọi tập trên của $P$.
+Với một không gian Priestley $X$, gọi $\operatorname{ClopUp} X$ là tập các tập trên vừa mở vừa đóng của nó. Hợp và giao hữu hạn của các tập trên vừa mở vừa đóng là các tập trên vừa mở vừa đóng; $\varnothing$ và $X$ cũng vậy. Vậy $\operatorname{ClopUp} X$ là một dàn con bị chặn của tập lũy thừa của $X$, và nó phân phối. Với một tập sắp thứ tự hữu hạn $P$ như trong @ex:prd-finite-poset, $\operatorname{ClopUp} P$ là dàn của mọi tập trên của $P$.
 
 ::: check chk:prd-ordered-spaces
 
