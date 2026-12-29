@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-ltc-opening.py in Vietnamese.
+alt:
+  a14-ltc-opening: "Bốn biểu đồ Hasse trên hai hàng, mỗi hàng hai biểu đồ. Biểu đồ thứ nhất có nhóm tầm thường ở dưới cùng, ba nhóm con sinh bởi các chuyển vị (1 2), (1 3), (2 3) và nhóm con sinh bởi chu trình độ dài 3 (1 2 3) ở giữa, và S3 ở trên cùng. Biểu đồ thứ hai có không gian không ở dưới cùng, ba đường thẳng y = 0, y = x và x = 0 ở giữa, và mặt phẳng ở trên cùng. Biểu đồ thứ ba là một xích từ tập rỗng tới {3}, rồi tách thành {1, 3} và {2, 3}, hai tập này gặp lại nhau tại X = {1, 2, 3}. Biểu đồ thứ tư có phân hoạch 1|2|3 ở dưới cùng, ba phân hoạch 12|3, 13|2 và 1|23 ở giữa, và 123 ở trên cùng."

@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-glt-fano.py in Vietnamese.
+alt:
+  d13-glt-fano: "Biểu đồ Hasse của dàn các phẳng của matroid Fano, xếp thành bốn hàng. Hàng dưới cùng: tập rỗng. Hàng thứ hai: bảy điểm từ 1 đến 7. Hàng thứ ba: bảy đường thẳng 124, 135, 167, 236, 257, 347 và 456. Hàng trên cùng: toàn bộ tập E. Các đoạn thẳng của biểu đồ nối tập rỗng với mỗi điểm, nối mỗi điểm với ba đường thẳng đi qua nó, và nối mỗi đường thẳng với E."

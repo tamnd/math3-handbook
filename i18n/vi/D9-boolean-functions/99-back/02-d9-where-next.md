@@ -14,7 +14,7 @@ Mục 5.7 đã phát biểu rằng một mạch nhỏ có độ sâu hằng số
 
 ## D25 Chứng minh kiểm tra được theo xác suất
 
-Ba câu hỏi của Chương 5 và phép thử cho lát cắt cực đại ở Mục 10.7 là các bộ phận bên trong của một cỗ máy lớn hơn. D25 ghép các phép thử như vậy với các trò chơi hai người và chứng minh rằng một số bài toán không có cách xấp xỉ tốt, trừ khi P = NP. Đích của nó là định lý về các trò chơi 2-đối-2, định lý mà Mục 10.8 chỉ phát biểu. Bạn cần các Chương 4 đến 7 và Mục 10.7. D14 Độ phức tạp tính toán chứng minh định lý PCP, và đó là một cuốn sách nên đọc trước D25.
+Ba câu hỏi của Chương 5 và phép thử cho lát cắt cực đại ở Mục 10.7 là các bộ phận bên trong của một cỗ máy lớn hơn. D25 ghép các phép thử như vậy với các trò chơi hai người và chứng minh rằng một số bài toán không có cách xấp xỉ tốt, trừ khi P = NP. Đích của nó là định lý về các trò chơi hai đối hai, định lý mà Mục 10.8 chỉ phát biểu. Bạn cần các Chương 4 đến 7 và Mục 10.7. D14 Độ phức tạp tính toán chứng minh định lý PCP, và đó là một cuốn sách nên đọc trước D25.
 
 ## D8 Tổ hợp cộng tính
 

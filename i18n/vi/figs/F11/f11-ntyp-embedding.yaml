@@ -1,0 +1,7 @@
+# The labels of figs/F11/f11-ntyp-embedding.py in Vietnamese.
+'$\mathrm{ref\mkern1mu l}_\star$': '$\mathrm{ref\mkern1mu l}_\star$'
+'$\mathrm{ref\mkern1mu l}_{\mathbf{2}}$': '$\mathrm{ref\mkern1mu l}_{\mathbf{2}}$'
+'$\mathrm{ua}(\mathrm{exch})$': '$\mathrm{ua}(\mathrm{exch})$'
+'$\mathrm{ap}_f$': '$\mathrm{ap}_f$'
+alt:
+  f11-ntyp-embedding: "Bên trái là một khung chữ nhật cho kiểu 1, với điểm sao và một vòng refl tại điểm sao. Bên phải là một hình bầu dục cho U không, với điểm 2 và hai vòng tại điểm này: refl ở bên trái và ua của exch ở bên phải. Một mũi tên nét liền f đi từ điểm sao tới 2. Một mũi tên nét đứt ap f đi từ vòng refl tại điểm sao tới vòng refl tại 2. Không có mũi tên nào đi tới ua của exch."

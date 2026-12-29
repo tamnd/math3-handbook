@@ -1,0 +1,12 @@
+key: kirschmitzenmacherwieder2010
+type: article
+authors: [Adam Kirsch, Michael Mitzenmacher, Udi Wieder]
+title: "More robust hashing: cuckoo hashing with a stash"
+journal: SIAM Journal on Computing
+volume: 39
+number: 4
+year: 2010
+pages: 1543-1561
+doi: 10.1137/080728743
+open: false
+note: Adds a stash of s cells to cuckoo hashing with fully random functions, and shows that the stash overflows with probability O(n^(-s-1)) instead of O(1/n). A preliminary version is in the proceedings of ESA 2008.

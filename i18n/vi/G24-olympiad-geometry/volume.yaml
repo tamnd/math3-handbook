@@ -5,12 +5,23 @@ description: >-
 slug: olympiad-geometry
 level: high
 grades: [10, 11, 12]
-budget: 350
+budget: 354
 prerequisites: [S24]
 lean_lib: G24
 chapters:
   - 01-directed-angles
+  - 02-angle-chasing
+  - 03-radical-axis
+  - 04-ceva-menelaus
+  - 05-triangle-circles
+  - 06-homothety-spiral
+  - 07-lengths-sines
+  - 08-complex-coordinates
+  - 09-barycentric
+  - 10-circle-inversion
+  - 11-poles-polars
+  - 12-pascal-feuerbach
 source: content/G24-olympiad-geometry/volume.yaml
-source_hash: "d320c873"
+source_hash: "fcb1838a"
 translator: agent
 reviewed_by: ""

@@ -1,0 +1,9 @@
+title: "Toán tử đơn điệu và ánh xạ gần kề"
+budget: 42
+concepts: [monotone-operator, maximally-monotone-operator, fitzpatrick-function, resolvent-monotone-operator, yosida-approximation, fejer-monotone-sequence, averaged-operator, krasnoselskii-mann-iteration, proximal-point-algorithm, douglas-rachford-splitting, convex-gradient-flow]
+figures: [c17-mxmn-spiral, c17-mxmn-graph, c17-mxmn-yosida, c17-mxmn-disks, c17-mxmn-fejer, c17-mxmn-two-lines, c17-mxmn-flow]
+sources: [minty1962, opial1967, rockafellar1970b, rockafellar1976, douglasrachford1956, lionsmercier1979, svaiter2011, svaiter2018, bacak2013, guler1991, baillon1978, peypouquetsorin2009, reichsimons2005, simons2008, bauschkecombettes2017, brezis2011, barbuprecupanu2012]
+source: content/C17-convex-analysis/05-monotone-operators/chapter.yaml
+source_hash: "1d4ce340"
+translator: agent
+reviewed_by: ""

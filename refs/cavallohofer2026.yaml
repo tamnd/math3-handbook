@@ -1,0 +1,11 @@
+key: cavallohofer2026
+type: article
+authors: [Evan Cavallo, Jonas Höfer]
+last_names: [Cavallo, Höfer]
+title: Univalence without function extensionality
+journal: Electronic Notes in Theoretical Informatics and Computer Science
+volume: 6
+year: 2026
+doi: 10.46298/entics.19622
+open: true
+note: In the proceedings of MFPS, article 19622, published on 4 November 2026. Shows that categorical univalence does not imply function extensionality, with a polynomial model built over a model that has a univalent universe.

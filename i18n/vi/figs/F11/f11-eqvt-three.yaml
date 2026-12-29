@@ -1,0 +1,10 @@
+# The labels of figs/F11/f11-eqvt-three.py in Vietnamese.
+'inverse with two homotopies': 'nghịch đảo kèm hai đồng luân'
+'one inverse from two': 'một nghịch đảo từ hai'
+'two from one': 'hai nghịch đảo từ một'
+'change of one homotopy': 'đổi một đồng luân'
+'centers of the fibers': 'tâm của các thớ'
+'inverse from the centers': 'nghịch đảo từ các tâm'
+'$\mathrm{biinv}(f)$': '$\mathrm{biinv}(f)$'
+alt:
+  f11-eqvt-three: "Một tam giác gồm ba khung: biinv(f) ở trên cùng, isHAE(f) ở dưới bên trái, isContrMap(f) ở dưới bên phải, và một khung ở giữa có nhãn nghịch đảo kèm hai đồng luân. Hai mũi tên nối khung trên cùng với khung giữa, mỗi chiều một mũi tên, có nhãn một nghịch đảo từ hai và hai nghịch đảo từ một. Một mũi tên có nhãn đổi một đồng luân đi từ khung giữa tới isHAE(f), một mũi tên có nhãn tâm của các thớ đi từ isHAE(f) tới isContrMap(f), và một mũi tên có nhãn nghịch đảo từ các tâm đi từ isContrMap(f) tới khung giữa."

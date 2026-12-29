@@ -1,0 +1,5 @@
+# The labels of figs/D13/d13-mtd-two-lists.py in Vietnamese.
+'(a)~five vectors': '(a)~năm vectơ'
+'(b)~five edges': '(b)~năm cạnh'
+alt:
+  d13-mtd-two-lists: "Hai ô. Bên trái: năm mũi tên xuất phát từ một gốc chung, vẽ theo phối cảnh. Mũi tên a chỉ xuống dưới và sang trái, b chỉ sang phải, c chỉ xuống dưới và sang phải, d chỉ thẳng lên trên, và e chỉ lên trên và sang phải. Các đường chấm mảnh hoàn tất hình bình hành của a và b tại c, và nối c với e, song song với d. Bên phải: một đồ thị có bốn đỉnh, 1 ở bên trái, 2 ở trên cùng, 3 ở dưới cùng và 4 ở bên phải. Các cạnh là a từ 1 đến 2, b từ 1 đến 3, c từ 2 đến 3 (thẳng đứng, ở giữa), d từ 2 đến 4 và e từ 3 đến 4."

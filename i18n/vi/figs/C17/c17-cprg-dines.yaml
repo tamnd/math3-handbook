@@ -1,0 +1,4 @@
+# The labels of figs/C17/c17-cprg-dines.py in Vietnamese.
+'(a)~$W$ is the cone over $E$': '(a)~$W$ là nón trên $E$'
+alt:
+  c17-cprg-dines: "Hai khung trong mặt phẳng (u, v). Trái: một elip nghiêng nằm bên phải gốc tọa độ, giữa u = 1 và u = 2, và một hình nêm được tô màu xuất phát từ gốc tọa độ, chứa elip và tiếp xúc với nó dọc theo hai tia. Phải: một elip đi qua gốc tọa độ, và nửa mặt phẳng mở u > 0 được tô màu; trục v được vẽ nét đứt vì nó không thuộc tập hợp, trừ gốc tọa độ, là một chấm tô đầy."

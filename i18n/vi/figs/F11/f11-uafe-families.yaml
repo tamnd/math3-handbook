@@ -1,0 +1,4 @@
+# The labels of figs/F11/f11-uafe-families.py in Vietnamese.
+'fibers': 'các thớ'
+alt:
+  f11-uafe-families: "Bên trái: một cột năm điểm từ 0 đến 4, có nhãn Fin 5, với các mũi tên tới một cột ba điểm từ 0 đến 2, có nhãn Fin 3. Các điểm 0 và 1 đi tới 0, điểm 2 đi tới 1, và các điểm 3 và 4 đi tới 2. Ở giữa: một mũi tên sang phải có nhãn các thớ và một mũi tên sang trái có nhãn Sigma, pr 1 (không gian toàn phần và phép chiếu thứ nhất). Bên phải: ba điểm 0, 1 và 2 trên một đường thẳng, có nhãn Fin 3. Phía trên 0 là một cột có các điểm 0 và 1, phía trên 1 là một cột có điểm 2, và phía trên 2 là một cột có các điểm 3 và 4. Mỗi điểm của Fin 3 và các điểm nằm trên nó có cùng một màu."

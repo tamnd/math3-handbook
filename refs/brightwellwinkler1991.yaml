@@ -1,0 +1,12 @@
+key: brightwellwinkler1991
+type: article
+authors: [Graham Brightwell, Peter Winkler]
+title: Counting linear extensions
+journal: Order
+volume: 8
+number: 3
+year: 1991
+pages: 225-242
+doi: 10.1007/bf00383444
+open: false
+note: Proves that counting the linear extensions of a finite poset is #P-complete.

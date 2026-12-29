@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-shfs-union.py in Vietnamese.
+'in $A$': 'trong $A$'
+'in $B$': 'trong $B$'
+alt:
+  f10-shfs-union: "Các trục với đường thẳng f của t bằng t. Một đường nằm ngang nét đứt ở độ cao âm 1 đánh dấu dải f lớn hơn hoặc bằng âm 1 của A, và một đường nét đứt ở độ cao 1 đánh dấu dải f nhỏ hơn hoặc bằng 1 của B. Bên dưới trục, hai thanh chỉ ra nơi f nằm trong mỗi dải: từ âm 1 sang phải cho A, và từ bên trái tới 1 cho B."

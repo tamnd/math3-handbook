@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-dml-eighteen.py in Vietnamese.
+alt:
+  d13-dml-eighteen: "18 phần tử của dàn phân phối sinh bởi x, y và z, xếp thành bảy hàng. Từ dưới lên: xyz; xy, xz, yz; xy hội xz, xy hội yz, xz hội yz; x, trung vị xy hội xz hội yz, y, z; x hội yz, y hội xz, z hội xy; x hội y, x hội z, y hội z; và x hội y hội z ở trên cùng. Các đường thẳng nối mỗi phần tử với các phần tử phủ nó. Các phần tử sinh x, y, z được đánh dấu."

@@ -1,0 +1,78 @@
+---
+title: Closure operators
+---
+
+Each family of @sec:ltc-opening comes with a rule that makes a member out of any subset. A set of elements of a group generates a subgroup, a set of vectors spans a subspace, and a set of points of a space has a closure. This section shows that such rules and the families of their closed sets are two views of one thing, and that the closed sets always form a complete lattice.
+
+## Closure operators and closure systems
+
+::: definition def:ltc-closure-operator (Closure operator) {lean="none: Mathlib has the structure ClosureOperator at commit fc4f59e577f; the tie waits for Math3/A14/Ch01Lattices.lean"}
+Let $X$ be a set. A **closure operator** on $X$ is a map $C : \mathcal{P}(X) \to \mathcal{P}(X)$ such that for all $A, B \subseteq X$:
+
+1. $A \subseteq C(A)$;
+2. if $A \subseteq B$, then $C(A) \subseteq C(B)$;
+3. $C(C(A)) = C(A)$.
+
+A set $A$ is *closed* for $C$ when $C(A) = A$.
+:::
+
+The three conditions say that $C$ is extensive, order-preserving and idempotent. By the third condition, each set $C(A)$ is closed. So the closed sets are exactly the sets of the form $C(A)$.
+
+::: definition def:ltc-closure-system (Closure system) {lean="none: planned for Math3/A14/Ch01Lattices.lean, which is not written yet"}
+Let $X$ be a set. A *closure system* on $X$ is a family $\mathcal{C}$ of subsets of $X$ such that the intersection of each subfamily of $\mathcal{C}$ lies in $\mathcal{C}$. The intersection of the empty subfamily is $X$, so $X \in \mathcal{C}$.
+:::
+
+::: theorem thm:ltc-closure-correspondence (Closure operators and closure systems) {lean="none: Mathlib has ClosureOperator.ofCompletePred at commit fc4f59e577f; the tie waits for Math3/A14/Ch01Lattices.lean"}
+Let $X$ be a set.
+
+1. For each closure operator $C$ on $X$, the family $\mathcal{C}_C$ of the closed sets of $C$ is a closure system.
+2. For each closure system $\mathcal{C}$ on $X$, the map $C_{\mathcal{C}}(A) = \bigcap \{Z \in \mathcal{C} : A \subseteq Z\}$ is a closure operator.
+3. The two constructions are inverse to each other.
+4. The closed sets of a closure operator $C$, ordered by inclusion, form a complete lattice. In it, $\bigwedge \mathcal{S} = \bigcap \mathcal{S}$ and $\bigvee \mathcal{S} = C(\bigcup \mathcal{S})$ for each family $\mathcal{S}$ of closed sets.
+:::
+
+::: proof
+*Part 1.* Let $\mathcal{S}$ be a family of closed sets, and let $D = \bigcap \mathcal{S}$, with $D = X$ when $\mathcal{S}$ is empty. For each $Z \in \mathcal{S}$ we have $D \subseteq Z$, so $C(D) \subseteq C(Z) = Z$. So $C(D) \subseteq D$, and $D \subseteq C(D)$ by condition 1. So $D$ is closed. For the empty family, $X \subseteq C(X) \subseteq X$.
+
+*Part 2.* The set $A$ lies inside each $Z$ of the intersection, so $A \subseteq C_{\mathcal{C}}(A)$. If $A \subseteq B$, then each $Z \in \mathcal{C}$ that contains $B$ also contains $A$. So the intersection for $A$ runs over more sets, and $C_{\mathcal{C}}(A) \subseteq C_{\mathcal{C}}(B)$. The set $C_{\mathcal{C}}(A)$ lies in $\mathcal{C}$, since $\mathcal{C}$ is closed under intersections. So $C_{\mathcal{C}}(A)$ is the least member of $\mathcal{C}$ that contains $A$. The least member that contains $C_{\mathcal{C}}(A)$ is $C_{\mathcal{C}}(A)$ itself, so $C_{\mathcal{C}}(C_{\mathcal{C}}(A)) = C_{\mathcal{C}}(A)$.
+
+*Part 3.* Start with a closure operator $C$, and let $C'$ be the operator of part 2 for $\mathcal{C}_C$. Then $C'(A)$ is the intersection of the closed sets that contain $A$. The set $C(A)$ is one of them, so $C'(A) \subseteq C(A)$. If $Z$ is closed and $A \subseteq Z$, then $C(A) \subseteq C(Z) = Z$. So $C(A) \subseteq C'(A)$, and $C' = C$.
+
+Now start with a closure system $\mathcal{C}$. If $Z \in \mathcal{C}$, then $Z$ is the least member of $\mathcal{C}$ that contains $Z$, so $C_{\mathcal{C}}(Z) = Z$, and $Z$ is closed. If $C_{\mathcal{C}}(A) = A$, then $A$ is an intersection of members of $\mathcal{C}$, so $A \in \mathcal{C}$. So the closed sets of $C_{\mathcal{C}}$ are the members of $\mathcal{C}$.
+
+*Part 4.* By part 1, $\bigcap \mathcal{S}$ is closed. It lies inside each member of $\mathcal{S}$, and each closed set inside all members of $\mathcal{S}$ lies inside $\bigcap \mathcal{S}$. So it is the greatest lower bound of $\mathcal{S}$. By the dual form of @prop:ltc-all-joins the closed sets form a complete lattice. The set $C(\bigcup \mathcal{S})$ is closed, and it contains each member of $\mathcal{S}$. If a closed set $Z$ contains each member of $\mathcal{S}$, then $\bigcup \mathcal{S} \subseteq Z$, so $C(\bigcup \mathcal{S}) \subseteq C(Z) = Z$. So $C(\bigcup \mathcal{S})$ is the least upper bound.
+:::
+
+Burris and Sankappanavar prove parts 1 and 4 as Theorem I.5.2 and leave part 3 as an exercise [@burrissankappanavar1981, Theorem I.5.2 and Exercise I.5.5].
+
+## Examples
+
+::: example ex:ltc-closure-examples (Four closure operators)
+1. *Subgroups.* Let $G$ be a group, and let $C(A) = \langle A \rangle$ be the subgroup generated by $A \subseteq G$ (@def:cos-generated). It is the least subgroup that contains $A$, so $C$ is the closure operator of the closure system of the subgroups. Here $C(\varnothing) = \{e\}$ is not empty, and $C(A \cup B)$ is in general larger than $C(A) \cup C(B)$.
+2. *Convex hulls.* A set $A \subseteq \mathbb{R}^n$ is convex when it contains the segment between each two of its points. An intersection of convex sets is convex, so the convex sets form a closure system. Its closure operator sends $A$ to its convex hull, the least convex set that contains $A$. The convex hull of two points is a segment, so it is not the union of the hulls of the two points.
+3. *Topological closure.* In a topological space, the closed sets form a closure system, and its closure operator is $A \mapsto \overline{A}$ (@def:tsp-closure). This operator has two more properties: $\overline{\varnothing} = \varnothing$ and $\overline{A \cup B} = \overline{A} \cup \overline{B}$. G1 calls an operator with all these properties a [[kuratowski-closure-operator|Kuratowski closure operator]], and G1 proves that such operators are the same as topologies (@thm:tsp-closure-axioms). The first two examples show that a closure operator need not have the two extra properties. So G1's closure is one closure operator among many.
+4. *Deductive closure.* In F2, a set $\Sigma$ of sentences has the set $\operatorname{Cn}(\Sigma)$ of its consequences, the sentences true in each model of $\Sigma$. Each sentence of $\Sigma$ is true in each model of $\Sigma$, so $\Sigma \subseteq \operatorname{Cn}(\Sigma)$. If $\Sigma \subseteq \Sigma'$, then each model of $\Sigma'$ is a model of $\Sigma$, so $\operatorname{Cn}(\Sigma) \subseteq \operatorname{Cn}(\Sigma')$. A model of $\Sigma$ is a model of $\operatorname{Cn}(\Sigma)$, so $\operatorname{Cn}(\operatorname{Cn}(\Sigma)) = \operatorname{Cn}(\Sigma)$. So $\operatorname{Cn}$ is a closure operator, and its closed sets are the [[deductively-closed-theory|deductively closed theories]] (@def:dfn-theory).
+:::
+
+## A closure operator on three points
+
+::: example ex:ltc-three-points (A closure system with five members)
+Let $X = \{1, 2, 3\}$, and let $\mathcal{C} = \{\varnothing, \{1\}, \{2\}, \{3\}, X\}$. The intersection of two different members is $\varnothing$ or one of the two, so $\mathcal{C}$ is a closure system. Its closure operator fixes $\varnothing$, the three points and $X$, and it sends each set with two points to $X$. @fig:ltc-closure shows the operator and the lattice of the closed sets. In this lattice, $\{1\} \vee \{2\} = C(\{1, 2\}) = X$, while the union is $\{1, 2\}$. The lattice has five elements: a least one, a largest one, and three elements between them that are not comparable. Chapter 2 calls this lattice $M_3$.
+:::
+
+::: figure fig:ltc-closure {fig=a14-ltc-closure width=0.85}
+Left: the eight subsets of $\{1, 2, 3\}$, ordered by inclusion. The closed sets of the closure system $\{\varnothing, \{1\}, \{2\}, \{3\}, X\}$ are marked, and an arrow goes from each set with two points to its closure $X$. Right: the five closed sets, ordered by inclusion. The join of $\{1\}$ and $\{2\}$ is $X$, not $\{1, 2\}$.
+:::
+
+How many closure systems are there on a small set? On a set with two points, $X = \{1, 2\}$, a closure system contains $X$ and some of $\varnothing$, $\{1\}$, $\{2\}$. If it contains $\{1\}$ and $\{2\}$, it must contain $\{1\} \cap \{2\} = \varnothing$. This leaves seven families:
+$$ \begin{aligned} &\{X\}, \quad \{X, \varnothing\}, \quad \{X, \{1\}\}, \quad \{X, \{2\}\}, \\ &\{X, \{1\}, \varnothing\}, \quad \{X, \{2\}, \varnothing\}, \quad \{X, \{1\}, \{2\}, \varnothing\} . \end{aligned} $$ {#eq:ltc-seven}
+On a set with $n$ points, a family is a set of some of the $2^n$ subsets. For a finite set it is sufficient to test that the family contains $X$ and the intersection of each two members. An intersection of finitely many members is reached two at a time. The program `closure.go` in `examples/A14/lattices/` codes a subset as a bit mask and a family as a mask of masks.
+
+For $n = 0, 1, 2, 3$ the program finds $1$, $2$, $7$ and $61$ closure systems. For $n = 4$ it finds $2480$. For each closure system with $n \le 3$, the test builds the closure operator of part 2. It checks that this is a closure operator whose closed sets are the given family, as part 3 says.
+
+::: check chk:ltc-closure-operators
+
+1. On $X = \{1, 2, 3\}$, let $C(A) = A \cup \{1\}$ for each $A$. Show that $C$ is a closure operator, and list its closed sets.
+2. Is the family $\{\{1\}, \{2\}, \{1, 2\}\}$ a closure system on $\{1, 2\}$? Is the family $\{\{1\}, \{1, 2\}, \{1, 3\}, \{1, 2, 3\}\}$ a closure system on $\{1, 2, 3\}$?
+3. In the group $\mathbb{Z}$, find $\langle \{4\} \rangle \vee \langle \{6\} \rangle$ in the lattice of subgroups, and compare it with $\langle \{4\} \rangle \cup \langle \{6\} \rangle$.
+:::

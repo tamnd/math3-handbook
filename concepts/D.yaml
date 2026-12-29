@@ -1894,6 +1894,220 @@
     vi: [các dàn phân hoạch]
   home: D2/09-mobius-inversion/02-mob-lattices
   prerequisites: [lattice-order, partition]
+- id: sublattice
+  term:
+    en: sublattice
+    vi: dàn con
+  forms:
+    en: [sublattices]
+    vi: [các dàn con]
+  home: D13/04-distributive-modular-lattices/02-dml-operations
+  prerequisites: [lattice-order]
+- id: lattice-homomorphism
+  term:
+    en: lattice homomorphism
+    vi: đồng cấu dàn
+  forms:
+    en: [lattice homomorphisms]
+    vi: [các đồng cấu dàn]
+  home: D13/04-distributive-modular-lattices/02-dml-operations
+  prerequisites: [lattice-order]
+  mathlib: LatticeHom
+- id: closure-system
+  term:
+    en: closure system
+    vi: hệ tập đóng
+  forms:
+    en: [closure systems]
+    vi: [các hệ tập đóng]
+  home: D13/04-distributive-modular-lattices/03-dml-closure
+  prerequisites: [lattice-order]
+  mathlib: ClosureOperator.ofCompletePred
+- id: modular-lattice
+  term:
+    en: modular lattice
+    vi: dàn môđula
+  forms:
+    en: [modular lattices, modular, modular law]
+    vi: [các dàn môđula, luật môđula]
+  home: D13/04-distributive-modular-lattices/04-dml-modular
+  prerequisites: [lattice-order, sublattice]
+  mathlib: IsModularLattice
+- id: distributive-lattice
+  term:
+    en: distributive lattice
+    vi: dàn phân phối
+  forms:
+    en: [distributive lattices, distributive, distributive law]
+    vi: [các dàn phân phối, luật phân phối]
+  home: D13/04-distributive-modular-lattices/05-dml-distributive
+  prerequisites: [modular-lattice]
+  mathlib: DistribLattice
+- id: semimodular-lattice
+  term:
+    en: semimodular lattice
+    vi: dàn nửa môđula
+  forms:
+    en: [semimodular lattices, semimodular, upper semimodular lattice]
+    vi: [các dàn nửa môđula]
+  home: D13/04-distributive-modular-lattices/06-dml-semimodular
+  prerequisites: [modular-lattice, graded-poset]
+  mathlib: IsUpperModularLattice
+- id: join-irreducible-element
+  term:
+    en: join-irreducible element
+    vi: phần tử bất khả quy đối với hội
+  forms:
+    en: [join-irreducible elements, join-irreducible]
+    vi: [các phần tử bất khả quy đối với hội]
+  home: D13/04-distributive-modular-lattices/07-dml-decompositions
+  prerequisites: [lattice-order]
+  mathlib: SupIrred
+- id: lattice-complement
+  term:
+    en: complement in a lattice
+    vi: phần bù trong dàn
+  forms:
+    en: [complement, complements, complemented lattice]
+    vi: [phần bù, dàn có phần bù]
+  home: D13/04-distributive-modular-lattices/07-dml-decompositions
+  prerequisites: [lattice-order]
+  mathlib: ComplementedLattice
+- id: atomistic-lattice
+  term:
+    en: atomistic lattice
+    vi: dàn nguyên tử
+  forms:
+    en: [atomistic lattices, atomistic]
+    vi: [các dàn nguyên tử]
+  home: D13/04-distributive-modular-lattices/07-dml-decompositions
+  prerequisites: [lattice-order, lattice-complement]
+  mathlib: IsAtomistic
+- id: lattice-of-down-sets
+  term:
+    en: lattice of down-sets
+    vi: dàn các tập dưới
+  forms:
+    en: [lattices of down-sets]
+    vi: [các dàn các tập dưới]
+  home: D13/05-birkhoff-representation/02-brk-down-sets
+  prerequisites: [distributive-lattice, partial-order]
+  mathlib: LowerSet
+- id: birkhoff-representation-theorem
+  term:
+    en: Birkhoff's representation theorem
+    vi: định lý biểu diễn Birkhoff
+  home: D13/05-birkhoff-representation/03-brk-theorem
+  prerequisites: [lattice-of-down-sets, join-irreducible-element]
+  mathlib: OrderIso.lowerSetSupIrred
+- id: zeta-polynomial
+  term:
+    en: zeta polynomial
+    vi: đa thức zeta
+  forms:
+    en: [zeta polynomials]
+    vi: [các đa thức zeta]
+  home: D13/05-birkhoff-representation/06-brk-zeta-polynomial
+  prerequisites: [poset-chain, binomial-coefficient]
+- id: mobius-algebra
+  term:
+    en: Möbius algebra
+    vi: đại số Möbius
+  forms:
+    en: [Möbius algebras]
+    vi: [các đại số Möbius]
+  home: D13/06-mobius-functions-of-lattices/02-mfl-mobius-algebra
+  prerequisites: [lattice-order, mobius-function-poset]
+- id: weisner-theorem
+  term:
+    en: Weisner's theorem
+    vi: định lý Weisner
+  home: D13/06-mobius-functions-of-lattices/03-mfl-weisner
+  prerequisites: [lattice-order, mobius-function-poset]
+- id: crosscut
+  term:
+    en: crosscut
+    vi: nhát cắt ngang
+  forms:
+    en: [crosscuts]
+    vi: [các nhát cắt ngang]
+  home: D13/06-mobius-functions-of-lattices/05-mfl-crosscuts
+  prerequisites: [lattice-order, antichain]
+- id: crosscut-theorem
+  term:
+    en: crosscut theorem
+    vi: định lý nhát cắt ngang
+  home: D13/06-mobius-functions-of-lattices/05-mfl-crosscuts
+  prerequisites: [crosscut, mobius-function-poset]
+- id: crapo-complementation-theorem
+  term:
+    en: Crapo's complementation theorem
+    vi: định lý phần bù của Crapo
+  home: D13/06-mobius-functions-of-lattices/06-mfl-crapo
+  prerequisites: [lattice-complement, mobius-function-poset]
+- id: reduced-euler-characteristic
+  term:
+    en: reduced Euler characteristic
+    vi: đặc trưng Euler rút gọn
+  forms:
+    en: [reduced Euler characteristics]
+    vi: [các đặc trưng Euler rút gọn]
+  home: D13/07-order-complexes/02-ocx-complexes
+  prerequisites: [finite-set, power-set]
+- id: order-complex
+  term:
+    en: order complex
+    vi: phức thứ tự
+  forms:
+    en: [order complexes]
+    vi: [các phức thứ tự]
+  home: D13/07-order-complexes/03-ocx-hall
+  prerequisites: [poset-chain, reduced-euler-characteristic]
+- id: face-poset
+  term:
+    en: face poset
+    vi: tập sắp thứ tự các mặt
+  forms:
+    en: [face posets]
+    vi: [các tập sắp thứ tự các mặt]
+  home: D13/07-order-complexes/04-ocx-faces
+  prerequisites: [order-complex]
+- id: dismantlable-poset
+  term:
+    en: dismantlable poset
+    vi: tập sắp thứ tự tháo dỡ được
+  forms:
+    en: [dismantlable posets]
+    vi: [các tập sắp thứ tự tháo dỡ được]
+  home: D13/07-order-complexes/05-ocx-dismantling
+  prerequisites: [order-complex, partial-order]
+- id: shellable-complex
+  term:
+    en: shellable complex
+    vi: phức bóc vỏ được
+  forms:
+    en: [shellable complexes]
+    vi: [các phức bóc vỏ được]
+  home: D13/07-order-complexes/06-ocx-shellable
+  prerequisites: [reduced-euler-characteristic]
+- id: el-labelling
+  term:
+    en: EL-labelling
+    vi: cách gán nhãn EL
+  forms:
+    en: [EL-labellings]
+    vi: [các cách gán nhãn EL]
+  home: D13/07-order-complexes/07-ocx-labels
+  prerequisites: [graded-poset, shellable-complex, order-complex]
+- id: falling-chain
+  term:
+    en: falling chain
+    vi: xích giảm
+  forms:
+    en: [falling chains]
+    vi: [các xích giảm]
+  home: D13/07-order-complexes/07-ocx-labels
+  prerequisites: [el-labelling, poset-chain]
 - id: incidence-algebra
   term:
     en: incidence algebra
@@ -7587,6 +7801,176 @@
     en: [Friedgut-Kalai-Naor theorem, FKN theorem]
   home: D9/06-hypercontractivity/07-hypc-fkn
   prerequisites: [bonami-lemma, fourier-weight, dictator-function]
+- id: kahn-kalai-linial-theorem
+  term:
+    en: theorem of Kahn, Kalai and Linial
+    vi: định lý Kahn-Kalai-Linial
+  forms:
+    en: [Kahn-Kalai-Linial theorem, KKL theorem]
+  home: D9/07-influences-and-juntas/02-kkln-kkl
+  prerequisites: [influence-of-coordinate, hypercontractive-inequality, poincare-inequality-cube]
+- id: transitive-function
+  term:
+    en: transitive function
+    vi: hàm bắc cầu
+  forms:
+    en: [transitive functions]
+  home: D9/07-influences-and-juntas/02-kkln-kkl
+  prerequisites: [influence-of-coordinate]
+- id: talagrand-influence-inequality
+  term:
+    en: Talagrand's influence inequality
+    vi: bất đẳng thức Talagrand về độ ảnh hưởng
+  home: D9/07-influences-and-juntas/03-kkln-talagrand
+  prerequisites: [influence-of-coordinate, hypercontractive-inequality]
+- id: noise-sensitivity-theorem
+  term:
+    en: theorem of Benjamini, Kalai and Schramm
+    vi: định lý Benjamini-Kalai-Schramm
+  forms:
+    en: [Benjamini-Kalai-Schramm theorem]
+  home: D9/07-influences-and-juntas/04-kkln-noise
+  prerequisites: [noise-sensitivity, influence-of-coordinate]
+- id: junta
+  term:
+    en: junta
+    vi: junta
+  forms:
+    en: [juntas]
+  home: D9/07-influences-and-juntas/05-kkln-juntas
+  prerequisites: [boolean-cube]
+- id: friedgut-junta-theorem
+  term:
+    en: Friedgut's junta theorem
+    vi: định lý junta của Friedgut
+  forms:
+    en: [Friedgut's theorem]
+  home: D9/07-influences-and-juntas/06-kkln-friedgut
+  prerequisites: [junta, total-influence, spectral-concentration, hypercontractive-inequality]
+# D9 Chapter 8 Sharp thresholds
+- id: p-biased-fourier-basis
+  term:
+    en: $p$-biased Fourier basis
+    vi: cơ sở Fourier lệch p
+  forms:
+    en: [p-biased Fourier basis, biased Fourier basis]
+  home: D9/08-sharp-thresholds/02-shth-basis
+  prerequisites: [product-measure, influence-of-coordinate, total-influence]
+- id: margulis-russo-formula
+  term:
+    en: formula of Margulis and Russo
+    vi: công thức Margulis-Russo
+  forms:
+    en: [Margulis-Russo formula, Russo's formula]
+  home: D9/08-sharp-thresholds/03-shth-russo
+  prerequisites: [up-set, product-measure, influence-of-coordinate, total-influence]
+- id: friedgut-kalai-theorem
+  term:
+    en: theorem of Friedgut and Kalai
+    vi: định lý Friedgut-Kalai
+  forms:
+    en: [Friedgut-Kalai theorem]
+  home: D9/08-sharp-thresholds/05-shth-friedgut-kalai
+  prerequisites: [margulis-russo-formula, sharp-threshold, critical-probability, hypercontractive-inequality, mean-value-theorem]
+- id: coarse-threshold
+  term:
+    en: coarse threshold
+    vi: ngưỡng thô
+  forms:
+    en: [coarse thresholds]
+  home: D9/08-sharp-thresholds/05-shth-friedgut-kalai
+  prerequisites: [sharp-threshold, critical-probability, up-set]
+# D9 Chapter 9 Gaussian space and the invariance principle
+- id: gaussian-space
+  term:
+    en: Gaussian space
+    vi: không gian Gauss
+  forms:
+    en: [Gauss space]
+  home: D9/09-invariance-principle/02-gsip-space
+  prerequisites: [multivariate-normal-distribution, lp-norm]
+- id: gaussian-noise-operator
+  term:
+    en: Gaussian noise operator
+    vi: toán tử nhiễu Gauss
+  forms:
+    en: [Gaussian noise operators]
+  home: D9/09-invariance-principle/02-gsip-space
+  prerequisites: [gaussian-space, noise-operator, gaussian-random-vector]
+- id: hermite-expansion
+  term:
+    en: Hermite expansion
+    vi: khai triển Hermite
+  forms:
+    en: [Hermite expansions, Hermite coefficient, Hermite coefficients]
+  home: D9/09-invariance-principle/03-gsip-hermite
+  prerequisites: [gaussian-space, orthonormal-basis, characteristic-function]
+- id: gaussian-hypercontractivity
+  term:
+    en: Gaussian hypercontractivity
+    vi: tính siêu co Gauss
+  forms:
+    en: [hypercontractive inequality in Gaussian space]
+  home: D9/09-invariance-principle/04-gsip-hypercontractive
+  prerequisites: [gaussian-noise-operator, hypercontractive-inequality, lindeberg-feller-theorem, weak-convergence-of-measures]
+- id: multilinear-polynomial-influence
+  term:
+    en: influence in a multilinear polynomial
+    vi: độ ảnh hưởng trong một đa thức đa tuyến tính
+  forms:
+    en: [influences in a multilinear polynomial]
+  home: D9/09-invariance-principle/06-gsip-invariance
+  prerequisites: [influence-of-coordinate, fourier-weight]
+- id: invariance-principle-low-degree
+  term:
+    en: invariance principle for multilinear polynomials
+    vi: nguyên lý bất biến cho đa thức đa tuyến tính
+  forms:
+    en: [invariance principle, Mossel-O'Donnell-Oleszkiewicz invariance principle]
+  home: D9/09-invariance-principle/06-gsip-invariance
+  prerequisites: [multilinear-polynomial-influence, bonami-lemma, lindeberg-feller-theorem, berry-esseen-theorem, standard-normal-distribution]
+# D9 Chapter 10 Majority is stablest
+- id: gaussian-stability-of-halfspace
+  term:
+    en: Gaussian noise stability of a halfspace
+    vi: độ ổn định với nhiễu Gauss của một nửa không gian
+  forms:
+    en: [Gaussian noise stability of halfspaces, quadrant function]
+    vi: [hàm góc phần tư]
+  home: D9/10-majority-is-stablest/02-mjst-halfspaces
+  prerequisites: [bivariate-normal-distribution, gaussian-random-vector, noise-stability]
+- id: borell-noise-stability-theorem
+  term:
+    en: Borell's noise stability theorem
+    vi: định lý Borell về độ ổn định với nhiễu
+  forms:
+    en: [Borell's theorem, theorem of Borell]
+  home: D9/10-majority-is-stablest/04-mjst-borell
+  prerequisites: [gaussian-stability-of-halfspace, noise-operator, normal-distribution]
+- id: majority-is-stablest
+  term:
+    en: majority is stablest theorem
+    vi: định lý "hàm đa số là ổn định nhất"
+  forms:
+    en: [majority is stablest]
+  home: D9/10-majority-is-stablest/05-mjst-theorem
+  prerequisites: [borell-noise-stability-theorem, noise-stability, influence-of-coordinate, low-degree-influence]
+- id: low-degree-influence
+  term:
+    en: low-degree influence
+    vi: độ ảnh hưởng bậc thấp
+  forms:
+    en: [low-degree influences]
+  home: D9/10-majority-is-stablest/05-mjst-theorem
+  prerequisites: [influence-of-coordinate]
+- id: max-cut-dictator-test
+  term:
+    en: dictator test for maximum cut
+    vi: phép thử hàm độc tài cho lát cắt cực đại
+  forms:
+    en: [dictator tests for maximum cut, dictator test for the maximum cut]
+  home: D9/10-majority-is-stablest/07-mjst-max-cut
+  prerequisites: [max-cut, dictator-test, noise-stability, semidefinite-program]
 - id: poset-width
   term:
     en: width of a poset
@@ -7645,3 +8029,411 @@
     vi: định lý Greene-Kleitman
   home: D13/01-chains-and-antichains/08-dlw-families
   prerequisites: [dilworth-theorem, mirsky-theorem]
+- id: linear-extension
+  term:
+    en: linear extension
+    vi: mở rộng tuyến tính
+  forms:
+    en: [linear extensions]
+  home: D13/02-linear-extensions/02-lnx-extensions
+  prerequisites: [partial-order, total-order]
+  mathlib: LinearExtension
+- id: ordinal-sum
+  term:
+    en: ordinal sum of posets
+    vi: tổng thứ tự
+  forms:
+    en: [ordinal sum, ordinal sums]
+  home: D13/02-linear-extensions/03-lnx-counting
+  prerequisites: [partial-order]
+- id: order-polynomial
+  term:
+    en: order polynomial
+    vi: đa thức thứ tự
+  forms:
+    en: [order polynomials]
+  home: D13/02-linear-extensions/05-lnx-order-polynomial
+  prerequisites: [partial-order, linear-extension, binomial-coefficient]
+- id: balance-constant
+  term:
+    en: balance constant
+    vi: hằng số cân bằng
+  home: D13/02-linear-extensions/06-lnx-balance
+  prerequisites: [linear-extension]
+- id: balanced-pair
+  term:
+    en: balanced pair
+    vi: cặp cân bằng
+  forms:
+    en: [balanced pairs]
+  home: D13/02-linear-extensions/06-lnx-balance
+  prerequisites: [linear-extension]
+- id: one-third-two-thirds-conjecture
+  term:
+    en: 1/3-2/3 conjecture
+    vi: giả thuyết 1/3-2/3
+  home: D13/02-linear-extensions/07-lnx-width-two
+  prerequisites: [balanced-pair, balance-constant]
+# D15 Randomized Algorithms
+# Chapter 1 Las Vegas and Monte Carlo: minimum cuts by contraction
+- id: las-vegas-algorithm
+  term:
+    en: Las Vegas algorithm
+    vi: thuật toán Las Vegas
+  forms:
+    en: [Las Vegas algorithms]
+  home: D15/01-min-cut-contraction/02-mcut-kinds
+  prerequisites: [randomized-algorithm, word-ram]
+- id: monte-carlo-algorithm
+  term:
+    en: Monte Carlo algorithm
+    vi: thuật toán Monte Carlo
+  forms:
+    en: [Monte Carlo algorithms]
+  home: D15/01-min-cut-contraction/02-mcut-kinds
+  prerequisites: [randomized-algorithm, word-ram]
+- id: amplification-by-repetition
+  term:
+    en: amplification by repetition
+    vi: khuếch đại bằng lặp lại
+  home: D15/01-min-cut-contraction/03-mcut-amplify
+  prerequisites: [monte-carlo-algorithm, independent-events]
+- id: near-minimum-cut
+  term:
+    en: near-minimum cut
+    vi: lát cắt gần nhỏ nhất
+  forms:
+    en: [near-minimum cuts]
+  home: D15/01-min-cut-contraction/05-mcut-count
+  prerequisites: [graph-cut, multigraph]
+- id: karger-stein-algorithm
+  term:
+    en: Karger-Stein algorithm
+    vi: thuật toán Karger-Stein
+  forms:
+    en: [algorithm of Karger and Stein]
+  home: D15/01-min-cut-contraction/06-mcut-karger-stein
+  prerequisites: [edge-contraction, monte-carlo-algorithm, amplification-by-repetition]
+# Chapter 2 Balls into bins and the power of two choices
+- id: balls-into-bins
+  term:
+    en: balls into bins
+    vi: mô hình bỏ bi vào hộp
+  home: D15/02-balls-into-bins/01-bins-opening
+  prerequisites: [binomial-distribution, hash-table]
+- id: maximum-load
+  term:
+    en: maximum load
+    vi: tải lớn nhất
+  forms:
+    en: [maximum loads]
+  home: D15/02-balls-into-bins/01-bins-opening
+  prerequisites: [balls-into-bins]
+- id: multiplicative-chernoff-bound
+  term:
+    en: multiplicative Chernoff bound
+    vi: cận Chernoff dạng nhân
+  forms:
+    en: [multiplicative Chernoff bounds]
+    vi: [các cận Chernoff dạng nhân]
+  home: D15/02-balls-into-bins/02-bins-chernoff
+  prerequisites: [moment-generating-function, binomial-distribution]
+- id: median-trick
+  term:
+    en: median trick
+    vi: mẹo trung vị
+  home: D15/02-balls-into-bins/03-bins-median
+  prerequisites: [median, randomized-algorithm]
+- id: poisson-approximation-balls
+  term:
+    en: Poisson approximation for balls and bins
+    vi: xấp xỉ Poisson cho bi và hộp
+  home: D15/02-balls-into-bins/05-bins-poisson
+  prerequisites: [balls-into-bins, poisson-distribution]
+- id: power-of-two-choices
+  term:
+    en: power of two choices
+    vi: sức mạnh của hai lựa chọn
+  home: D15/02-balls-into-bins/07-bins-two-choices
+  prerequisites: [balls-into-bins, maximum-load]
+- id: layered-induction
+  term:
+    en: layered induction
+    vi: quy nạp theo tầng
+  home: D15/02-balls-into-bins/07-bins-two-choices
+  prerequisites: [power-of-two-choices, multiplicative-chernoff-bound]
+- id: order-dimension
+  term:
+    en: dimension of a poset
+    vi: số chiều của tập sắp thứ tự
+  forms:
+    en: [order dimension]
+  home: D13/03-order-dimension/02-odm-realizers
+  prerequisites: [partial-order, linear-extension, realizer-of-poset]
+- id: realizer-of-poset
+  term:
+    en: realizer of a poset
+    vi: bộ hiện thực
+  forms:
+    en: [realizer, realizers]
+  home: D13/03-order-dimension/02-odm-realizers
+  prerequisites: [partial-order, linear-extension]
+- id: standard-example
+  term:
+    en: standard example
+    vi: ví dụ chuẩn
+  forms:
+    en: [standard examples]
+  home: D13/03-order-dimension/03-odm-standard
+  prerequisites: [partial-order, order-dimension]
+- id: critical-pair-of-poset
+  term:
+    en: critical pair of a poset
+    vi: cặp tới hạn
+  forms:
+    en: [critical pair, critical pairs]
+  home: D13/03-order-dimension/04-odm-critical
+  prerequisites: [partial-order, linear-extension]
+- id: alternating-cycle-of-poset
+  term:
+    en: alternating cycle of a poset
+    vi: chu trình xen kẽ
+  forms:
+    en: [alternating cycle, alternating cycles]
+  home: D13/03-order-dimension/04-odm-critical
+  prerequisites: [critical-pair-of-poset, linear-extension]
+- id: hiraguchi-theorem
+  term:
+    en: Hiraguchi's theorem
+    vi: định lý Hiraguchi
+  home: D13/03-order-dimension/06-odm-hiraguchi
+  prerequisites: [order-dimension, standard-example]
+- id: interval-order
+  term:
+    en: interval order
+    vi: thứ tự khoảng
+  forms:
+    en: [interval orders]
+  home: D13/03-order-dimension/08-odm-interval
+  prerequisites: [partial-order, interval-graph]
+# D15 Randomized Algorithms, Chapter 3
+- id: strongly-universal-hashing
+  term:
+    en: strongly universal hashing
+    vi: băm phổ quát mạnh
+  forms:
+    en: [strongly universal, strongly universal family, strongly universal families, pairwise independent hashing]
+    vi: [phổ quát mạnh, họ băm phổ quát mạnh]
+  home: D15/03-randomized-hashing/02-hash-families
+  prerequisites: [universal-hashing, finite-field]
+- id: perfect-hashing
+  term:
+    en: perfect hashing
+    vi: băm hoàn hảo
+  forms:
+    en: [perfect hash function, perfect hash functions, perfect hash table]
+    vi: [hàm băm hoàn hảo, bảng băm hoàn hảo]
+  home: D15/03-randomized-hashing/03-hash-fks
+  prerequisites: [hash-function, hash-table]
+- id: fks-perfect-hashing
+  term:
+    en: FKS perfect hashing
+    vi: băm hoàn hảo FKS
+  forms:
+    en: [FKS hashing, two-level hashing]
+    vi: [băm FKS, băm hai tầng]
+  home: D15/03-randomized-hashing/03-hash-fks
+  prerequisites: [perfect-hashing, universal-hashing]
+- id: cuckoo-graph
+  term:
+    en: cuckoo graph
+    vi: đồ thị chim cu
+  forms:
+    en: [cuckoo graphs]
+    vi: [các đồ thị chim cu]
+  home: D15/03-randomized-hashing/04-hash-cuckoo-graph
+  prerequisites: [bipartite-graph, multigraph, hash-function]
+- id: cuckoo-hashing
+  term:
+    en: cuckoo hashing
+    vi: băm chim cu
+  forms:
+    en: [cuckoo table, cuckoo tables]
+    vi: [bảng băm chim cu]
+  home: D15/03-randomized-hashing/05-hash-cuckoo
+  prerequisites: [cuckoo-graph, hash-table]
+- id: bloom-filter
+  term:
+    en: Bloom filter
+    vi: bộ lọc Bloom
+  forms:
+    en: [Bloom filters]
+    vi: [các bộ lọc Bloom]
+  home: D15/03-randomized-hashing/06-hash-bloom
+  prerequisites: [hash-function, false-positive]
+- id: matroid-loop
+  term:
+    en: loop of a matroid
+    vi: phần tử khuyên của matroid
+  forms:
+    en: [loops of a matroid]
+    vi: [các phần tử khuyên của matroid]
+  home: D13/08-matroid-axioms/04-mtd-circuits
+  prerequisites: [matroid, matroid-circuit]
+  mathlib: Matroid.IsLoop
+- id: fundamental-circuit
+  term:
+    en: fundamental circuit
+    vi: mạch cơ bản
+  forms:
+    en: [fundamental circuits]
+    vi: [các mạch cơ bản]
+  home: D13/08-matroid-axioms/04-mtd-circuits
+  prerequisites: [matroid-base, matroid-circuit]
+  mathlib: Matroid.fundCircuit
+- id: matroid-closure
+  term:
+    en: closure in a matroid
+    vi: bao đóng trong matroid
+  forms:
+    en: [closure of a set in a matroid]
+    vi: [bao đóng của một tập trong matroid]
+  home: D13/08-matroid-axioms/05-mtd-closure
+  prerequisites: [matroid-rank-function, span]
+  mathlib: Matroid.closure
+- id: matroid-flat
+  term:
+    en: flat of a matroid
+    vi: phẳng của matroid
+  forms:
+    en: [flat, flats, flats of a matroid]
+    vi: [phẳng, các phẳng, các phẳng của matroid]
+  home: D13/08-matroid-axioms/05-mtd-closure
+  prerequisites: [matroid-closure]
+  mathlib: Matroid.IsFlat
+- id: matroid-hyperplane
+  term:
+    en: hyperplane of a matroid
+    vi: siêu phẳng của matroid
+  forms:
+    en: [hyperplanes of a matroid]
+    vi: [các siêu phẳng của matroid]
+  home: D13/08-matroid-axioms/05-mtd-closure
+  prerequisites: [matroid-flat, matroid-rank-function]
+- id: transversal-matroid
+  term:
+    en: transversal matroid
+    vi: matroid hoành
+  forms:
+    en: [transversal matroids, partial transversal, partial transversals]
+    vi: [các matroid hoành]
+  home: D13/08-matroid-axioms/07-mtd-transversals
+  prerequisites: [matroid, matching, bipartite-graph]
+- id: uniform-matroid
+  term:
+    en: uniform matroid
+    vi: matroid đều
+  forms:
+    en: [uniform matroids]
+    vi: [các matroid đều]
+  home: D13/08-matroid-axioms/08-mtd-small
+  prerequisites: [matroid]
+- id: fano-matroid
+  term:
+    en: Fano matroid
+    vi: matroid Fano
+  forms:
+    en: [non-Fano matroid]
+    vi: [matroid không Fano]
+  home: D13/08-matroid-axioms/08-mtd-small
+  prerequisites: [matroid, fano-plane, span]
+- id: vamos-matroid
+  term:
+    en: Vámos matroid
+    vi: matroid Vámos
+  forms:
+    en: [matroid of Vámos]
+    vi: [matroid của Vámos]
+  home: D13/08-matroid-axioms/08-mtd-small
+  prerequisites: [matroid, matroid-circuit]
+- id: simple-matroid
+  term:
+    en: simple matroid
+    vi: matroid đơn
+  forms:
+    en: [simple matroids]
+    vi: [các matroid đơn]
+  home: D13/08-matroid-axioms/08-mtd-small
+  prerequisites: [matroid-loop]
+- id: lattice-of-flats
+  term:
+    en: lattice of flats
+    vi: dàn các phẳng
+  forms:
+    en: [lattices of flats]
+    vi: [các dàn các phẳng]
+  home: D13/09-geometric-lattices/02-glt-flats
+  prerequisites: [matroid-flat, lattice-order]
+- id: geometric-lattice
+  term:
+    en: geometric lattice
+    vi: dàn hình học
+  forms:
+    en: [geometric lattices]
+    vi: [các dàn hình học]
+  home: D13/09-geometric-lattices/02-glt-flats
+  prerequisites: [atomistic-lattice, semimodular-lattice]
+- id: bond-lattice
+  term:
+    en: bond lattice
+    vi: dàn lát cắt
+  forms:
+    en: [bond lattices]
+    vi: [các dàn lát cắt]
+  home: D13/09-geometric-lattices/03-glt-examples
+  prerequisites: [partition-lattice, connected-component]
+- id: characteristic-polynomial-of-matroid
+  term:
+    en: characteristic polynomial of a matroid
+    vi: đa thức đặc trưng của matroid
+  forms:
+    en: [characteristic polynomials of matroids]
+    vi: [các đa thức đặc trưng của matroid]
+  home: D13/09-geometric-lattices/04-glt-characteristic
+  prerequisites: [lattice-of-flats, mobius-function-poset]
+- id: whitney-numbers-of-lattice
+  term:
+    en: Whitney numbers of a lattice
+    vi: các số Whitney của dàn
+  forms:
+    en: [Whitney numbers]
+    vi: [các số Whitney]
+  home: D13/09-geometric-lattices/04-glt-characteristic
+  prerequisites: [geometric-lattice, mobius-function-poset]
+- id: broken-circuit
+  term:
+    en: broken circuit
+    vi: mạch khuyết
+  forms:
+    en: [broken circuits]
+    vi: [các mạch khuyết]
+  home: D13/09-geometric-lattices/05-glt-broken-circuits
+  prerequisites: [matroid-circuit]
+- id: modular-flat
+  term:
+    en: modular flat
+    vi: phẳng môđula
+  forms:
+    en: [modular flats]
+    vi: [các phẳng môđula]
+  home: D13/09-geometric-lattices/06-glt-modular-flats
+  prerequisites: [lattice-of-flats, modular-lattice]
+- id: supersolvable-lattice
+  term:
+    en: supersolvable lattice
+    vi: dàn siêu giải được
+  forms:
+    en: [supersolvable lattices]
+    vi: [các dàn siêu giải được]
+  home: D13/09-geometric-lattices/06-glt-modular-flats
+  prerequisites: [modular-flat, geometric-lattice]

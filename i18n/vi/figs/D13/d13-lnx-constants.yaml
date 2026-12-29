@@ -1,0 +1,4 @@
+# The labels of figs/D13/d13-lnx-constants.py in Vietnamese.
+'conjecture': 'giả thuyết'
+alt:
+  d13-lnx-constants: "Một đường nằm ngang từ 0 đến 1/2 có các vạch đánh dấu. Bên dưới đường: (5 - sqrt 5)/10, khoảng 0.276, với năm 1995. Bên trên đường: 3/11, khoảng 0.273, với năm 1984, và 1/3 với chữ giả thuyết. Các vạch của 3/11 và (5 - sqrt 5)/10 nằm rất gần nhau."

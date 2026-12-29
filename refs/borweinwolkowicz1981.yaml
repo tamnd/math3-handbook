@@ -1,0 +1,12 @@
+key: borweinwolkowicz1981
+type: article
+authors: [Jon Borwein, Henry Wolkowicz]
+title: Regularizing the abstract convex program
+journal: Journal of Mathematical Analysis and Applications
+volume: 83
+number: 2
+year: 1981
+pages: 495-530
+doi: 10.1016/0022-247x(81)90138-4
+open: true
+note: "Introduces the minimal cone of a convex program and gives duality and Lagrange multiplier theorems without a constraint qualification, by restriction to that cone. Title, pages and year verified through the Crossref record; the paper is described after its sequel borweinwolkowicz1981f and the survey drusvyatskiywolkowicz2017, which were opened."
