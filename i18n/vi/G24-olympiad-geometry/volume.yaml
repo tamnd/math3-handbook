@@ -14,7 +14,13 @@ chapters:
   - 03-radical-axis
   - 04-ceva-menelaus
   - 05-triangle-circles
+  - 06-homothety-spiral
+  - 07-lengths-sines
+  - 08-complex-coordinates
+  - 09-barycentric
+  - 10-circle-inversion
+  - 11-poles-polars
 source: content/G24-olympiad-geometry/volume.yaml
-source_hash: "53a923a4"
+source_hash: "6f2697b7"
 translator: agent
 reviewed_by: ""

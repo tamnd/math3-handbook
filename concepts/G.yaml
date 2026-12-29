@@ -756,6 +756,7 @@
   home: G2/05-affine-geometry/01-afg-spaces
   prerequisites: [affine-combination, basis]
   mathlib: AffineBasis.coord
+  first_met: G24/09-barycentric/01-bry-areas
 - id: affine-subspace
   term:
     en: affine subspace
@@ -1571,6 +1572,7 @@
     vi: [các điểm ở vô cực]
   home: G2/08-projective-plane/01-rpp-perspective
   prerequisites: [incidence-geometry, finite-affine-plane]
+  first_met: G24/11-poles-polars/01-plh-cross-ratio
 - id: line-at-infinity
   term:
     en: line at infinity
@@ -2089,6 +2091,7 @@
     vi: []
   home: G2/09-projective-maps/03-pmap-cross-ratio
   prerequisites: [projective-space, determinant]
+  first_met: G24/11-poles-polars/01-plh-cross-ratio
 - id: harmonic-quadruple
   term:
     en: harmonic quadruple
@@ -2098,6 +2101,7 @@
     vi: []
   home: G2/09-projective-maps/03-pmap-cross-ratio
   prerequisites: [projective-cross-ratio]
+  first_met: G24/11-poles-polars/02-plh-harmonic
 - id: complete-quadrangle
   term:
     en: complete quadrangle
@@ -2116,6 +2120,7 @@
     vi: []
   home: G2/09-projective-maps/04-pmap-perspectivities
   prerequisites: [projective-plane]
+  first_met: G24/11-poles-polars/01-plh-cross-ratio
 - id: projectivity
   term:
     en: projectivity
@@ -2143,6 +2148,7 @@
     vi: []
   home: G2/09-projective-maps/06-pmap-pascal
   prerequisites: [projective-conic, bilinear-form]
+  first_met: G24/11-poles-polars/04-plh-polar
 - id: pascal-theorem
   term:
     en: Pascal's theorem
@@ -2248,6 +2254,7 @@
     vi: []
   home: G2/02-plane-isometries/06-ipl-similarities
   prerequisites: [similarity-transformation]
+  first_met: G24/06-homothety-spiral/01-hmt-homothety
   mathlib: AffineMap.homothety
 - id: spiral-similarity
   term:
@@ -2258,6 +2265,7 @@
     vi: []
   home: G2/02-plane-isometries/06-ipl-similarities
   prerequisites: [similarity-transformation, dilation]
+  first_met: G24/06-homothety-spiral/04-hmt-spiral
 # G2 Classical Geometry, Chapter 3: Isometries of space.
 - id: screw-motion
   term:
@@ -14546,6 +14554,74 @@
     vi: []
   home: G24/05-triangle-circles/05-tcc-simson
   prerequisites: [pedal-triangle, circumcircle]
+
+# G24 Olympiad Geometry, Chapter 6: Homothety and spiral similarity.
+- id: centre-of-similitude
+  term:
+    en: centre of similitude
+    vi: tâm vị tự của hai đường tròn
+  forms:
+    en: [centres of similitude, outer centre of similitude, inner centre of similitude]
+    vi: [tâm vị tự, tâm vị tự ngoài, tâm vị tự trong]
+  home: G24/06-homothety-spiral/02-hmt-two-circles
+  prerequisites: [enlargement, circle]
+# G24 Olympiad Geometry, Chapter 7: Lengths by trigonometry.
+- id: isogonal-conjugate
+  term:
+    en: isogonal conjugate
+    vi: điểm liên hợp đẳng giác
+  forms:
+    en: [isogonal conjugates]
+    vi: []
+  home: G24/07-lengths-sines/03-lgt-isogonal
+  prerequisites: [angle-bisector, reflection-in-a-line, concurrent-lines]
+- id: symmedian
+  term:
+    en: symmedian
+    vi: đường đối trung
+  forms:
+    en: [symmedians]
+    vi: [các đường đối trung]
+  home: G24/07-lengths-sines/03-lgt-isogonal
+  prerequisites: [median-of-triangle, angle-bisector, reflection-in-a-line]
+- id: stewart-theorem
+  term:
+    en: Stewart's theorem
+    vi: định lý Stewart
+  forms:
+    en: [theorem of Stewart]
+    vi: []
+  home: G24/07-lengths-sines/04-lgt-stewart
+  prerequisites: [cevian, law-of-cosines]
+- id: ptolemy-theorem
+  term:
+    en: Ptolemy's theorem
+    vi: định lý Ptolemy
+  forms:
+    en: [theorem of Ptolemy]
+    vi: []
+  home: G24/07-lengths-sines/05-lgt-ptolemy
+  prerequisites: [cyclic-quadrilateral, pedal-triangle, simson-line]
+
+# G24 Olympiad Geometry, Chapter 11: Poles, polars and harmonic division.
+- id: apollonius-circle
+  term:
+    en: circle of Apollonius
+    vi: đường tròn Apollonius
+  forms:
+    en: [Apollonius circle, circles of Apollonius]
+    vi: [các đường tròn Apollonius]
+  home: G24/11-poles-polars/02-plh-harmonic
+  prerequisites: [circle, harmonic-quadruple, inversion]
+- id: harmonic-quadrilateral
+  term:
+    en: harmonic quadrilateral
+    vi: tứ giác điều hòa
+  forms:
+    en: [harmonic quadrilaterals]
+    vi: [các tứ giác điều hòa]
+  home: G24/11-poles-polars/03-plh-quadrilateral
+  prerequisites: [cyclic-quadrilateral, projective-cross-ratio, harmonic-quadruple]
 
 # G26 Convex Geometry, Chapter 1: The theorems of Carathéodory, Radon and Helly.
 
