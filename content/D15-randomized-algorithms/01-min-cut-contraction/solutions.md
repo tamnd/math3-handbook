@@ -63,7 +63,7 @@ A side with $s$ vertices, $1 \le s \le n - 1$, gives a cut with $s(n - s)$ edges
 :::
 
 ::: solution exr:mcut-runs-fifty
-Here $\binom{50}{2} = 1225$. The bound $e^{-k/1225} \le 10^{-6}$ asks for $k \ge 1225 \ln 10^6 \approx 16924.0004$, so 16925 runs. The exact form asks for $k \ge \ln 10^6/(-\ln(1 - 1/1225)) \approx 16917.3$, so 16918 runs. Our program computes both numbers.
+Here $\binom{50}{2} = 1225$. The bound $e^{-k/1225} \le 10^{-6}$ asks for $k \ge 1225 \ln 10^6 \approx 16924.0004$, so 16925 runs. The exact form asks for $k \ge \ln 10^6/(-\ln(1 - 1/1225)) \approx 16917.1$, so 16918 runs. Our program computes both numbers.
 :::
 
 ::: solution exr:mcut-stop-time

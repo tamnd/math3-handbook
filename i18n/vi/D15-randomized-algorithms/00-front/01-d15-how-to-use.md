@@ -41,7 +41,7 @@ Khi học xong cuốn sách, bạn có thể:
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ nhất hoặc năm thứ hai cao học đã học xong D4 Phương pháp xác suất, D12 Thuật toán và P4 Quá trình ngẫu nhiên. Sinh viên khoa học máy tính, sinh viên tổ hợp và sinh viên xác suất đều dùng được. Người lớn học ở nhà cũng dùng được sách, vì mỗi bài tập đều có lời giải. D20 Mở rộng tuyến tính và chiều của thứ tự và D26 Độ phức tạp chi tiết bắt đầu từ cuốn sách này.
+Cuốn sách dành cho sinh viên năm thứ nhất hoặc năm thứ hai cao học đã học xong D4 Phương pháp xác suất, D12 Thuật toán và P4 Quá trình ngẫu nhiên. Sinh viên khoa học máy tính, sinh viên tổ hợp và sinh viên xác suất đều dùng được. Người lớn học ở nhà cũng dùng được sách, vì mỗi bài tập đều có lời giải. D20 Mở rộng tuyến tính và số chiều của tập sắp thứ tự và D26 Độ phức tạp chi tiết bắt đầu từ cuốn sách này.
 
 Bạn cần những phần sau của các cuốn sách trước.
 

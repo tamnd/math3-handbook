@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D15-randomized-algorithms/01-min-cut-contraction/solutions.md
-source_hash: "c94b3a8a"
+source_hash: "3449dfe9"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Một phía gồm $s$ đỉnh, $1 \le s \le n - 1$, cho một lát cắt có $s(
 :::
 
 ::: solution exr:mcut-runs-fifty
-Ở đây $\binom{50}{2} = 1225$. Cận $e^{-k/1225} \le 10^{-6}$ đòi hỏi $k \ge 1225 \ln 10^6 \approx 16924.0004$, tức là 16925 lần chạy. Dạng chính xác đòi hỏi $k \ge \ln 10^6/(-\ln(1 - 1/1225)) \approx 16917.3$, tức là 16918 lần chạy. Chương trình của chúng tôi tính cả hai số này.
+Ở đây $\binom{50}{2} = 1225$. Cận $e^{-k/1225} \le 10^{-6}$ đòi hỏi $k \ge 1225 \ln 10^6 \approx 16924.0004$, tức là 16925 lần chạy. Dạng chính xác đòi hỏi $k \ge \ln 10^6/(-\ln(1 - 1/1225)) \approx 16917.1$, tức là 16918 lần chạy. Chương trình của chúng tôi tính cả hai số này.
 :::
 
 ::: solution exr:mcut-stop-time

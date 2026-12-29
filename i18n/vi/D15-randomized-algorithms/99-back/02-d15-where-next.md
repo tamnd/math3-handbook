@@ -18,7 +18,7 @@ Chương 1 đã định nghĩa các thuật toán Las Vegas và Monte Carlo, và
 
 ## P14 Thời gian trộn
 
-Các Chương 9 đến 12 đã chặn các thời gian trộn bằng phép ghép cặp, bằng ghép cặp theo đường và bằng các đường chính tắc. P14 có lý thuyết đầy đủ: so sánh các dạng Dirichlet, các bất đẳng thức Sobolev lôgarit, hiện tượng ngưỡng cắt, mô hình Ising ở nhiệt độ cao, và tính độc lập phổ. Các Mục 9.8 và 11.9 của cuốn sách này đã phát biểu một số kết quả của nó. Bạn cần các Chương 9 và 11.
+Các Chương 9 đến 12 đã chặn các thời gian trộn bằng phép ghép cặp, bằng ghép cặp theo đường và bằng các đường chính tắc. P14 có lý thuyết đầy đủ: so sánh các dạng Dirichlet, các bất đẳng thức Sobolev lôgarit, hiện tượng ngưỡng, mô hình Ising ở nhiệt độ cao, và tính độc lập phổ. Các Mục 9.8 và 11.9 của cuốn sách này đã phát biểu một số kết quả của nó. Bạn cần các Chương 9 và 11.
 
 ## D22 Lý thuyết đồ thị phổ và đồ thị giãn nở
 
@@ -28,7 +28,7 @@ Chương 5 đã tính các thời gian chạm từ điện trở hiệu dụng c
 
 Chương 1 đã tìm một lát cắt nhỏ nhất trong thời gian $O(n^2 \log^3 n)$ với sai số nhỏ. D26 hỏi số mũ chính xác của thời gian chạy của các bài toán như vậy, và chứng minh các cận dưới từ một số ít giả thuyết. Nó cũng có các thuật toán tìm luồng cực đại trong thời gian gần tuyến tính. Bạn cần Chương 1 và Chương 4.
 
-## D20 Mở rộng tuyến tính và chiều của thứ tự
+## D20 Mở rộng tuyến tính và số chiều của tập sắp thứ tự
 
 Một thứ tự bộ phận có nhiều mở rộng tuyến tính. Brightwell và Winkler chứng minh năm 1991 rằng việc đếm chính xác chúng là #P-đầy đủ. Một xích Markov trên các mở rộng này trộn nhanh, và Chương 10 biến một xích như vậy thành một số đếm. D20 dùng điều này, cùng với hình học của các thứ tự. Bạn cần các Chương 9 và 10.
 
