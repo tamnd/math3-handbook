@@ -8491,3 +8491,60 @@
   home: C17/09-conic-duality/06-cdfr-reduction
   prerequisites: [facial-reduction]
   mathlib: none
+- id: hyperbolic-polynomial
+  term:
+    en: hyperbolic polynomial
+    vi: đa thức hyperbolic
+  forms:
+    en: [hyperbolic polynomials, hyperbolic in the direction]
+    vi: [các đa thức hyperbolic]
+  home: C17/10-hyperbolic-polynomials/02-hpbl-definition
+  prerequisites: [homogeneous-polynomial, determinant]
+  mathlib: none
+- id: hyperbolicity-cone
+  term:
+    en: hyperbolicity cone
+    vi: nón hyperbolic
+  forms:
+    en: [hyperbolicity cones]
+    vi: [các nón hyperbolic]
+  home: C17/10-hyperbolic-polynomials/03-hpbl-garding
+  prerequisites: [hyperbolic-polynomial, convex-cone, connected-component]
+  mathlib: none
+- id: derivative-relaxation
+  term:
+    en: derivative cone
+    vi: nón đạo hàm
+  forms:
+    en: [derivative cones, derivative relaxation, derivative relaxations]
+    vi: [các nón đạo hàm]
+  home: C17/10-hyperbolic-polynomials/05-hpbl-relaxations
+  prerequisites: [hyperbolicity-cone, directional-derivative, elementary-symmetric-polynomial]
+  mathlib: none
+- id: determinantal-representation
+  term:
+    en: determinantal representation
+    vi: biểu diễn định thức
+  forms:
+    en: [determinantal representations]
+    vi: [các biểu diễn định thức]
+  home: C17/10-hyperbolic-polynomials/07-hpbl-lax
+  prerequisites: [hyperbolic-polynomial, symmetric-matrix, linear-matrix-inequality]
+  mathlib: none
+- id: generalized-lax-conjecture
+  term:
+    en: generalized Lax conjecture
+    vi: giả thuyết Lax tổng quát
+  home: C17/10-hyperbolic-polynomials/07-hpbl-lax
+  prerequisites: [determinantal-representation, hyperbolicity-cone, spectrahedron]
+  mathlib: none
+- id: hyperbolic-program
+  term:
+    en: hyperbolic program
+    vi: quy hoạch hyperbolic
+  forms:
+    en: [hyperbolic programs, hyperbolic programming]
+    vi: [các quy hoạch hyperbolic]
+  home: C17/10-hyperbolic-polynomials/06-hpbl-barrier
+  prerequisites: [hyperbolicity-cone, conic-program, self-concordant-function]
+  mathlib: none

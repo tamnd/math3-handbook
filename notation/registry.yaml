@@ -419,6 +419,8 @@ symbols:
     concept: elementary-matrix
     volume: A1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the elementary symmetric function of degree j on R^m, as E_j(u)'
       - scope: P5/09-channel-coding
         meaning: 'Gallager''s function E_0(\rho, p), and the random coding exponent E_r(R)'
         concept: random-coding-exponent
@@ -2706,6 +2708,8 @@ symbols:
     concept: partial-order
     volume: F1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'majorization, u \prec v: the sums of the k largest entries of u are at most those of v, and the full sums are equal'
       - meaning: is smaller than, as in A \prec B when A \preceq B and A is not equinumerous to B
         scope: F1/10-cardinality
       - meaning: K \prec f when f is in C_c(X), 0 <= f <= 1 and f = 1 on K; f \prec U when f is in C_c(X), 0 <= f <= 1 and supp f lies in U
@@ -2912,6 +2916,8 @@ symbols:
     concept: higher-derivative
     volume: N1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the k-th derivative D_e^k p of a polynomial in the direction e, as p^{(k)}'
       - scope: A7/04-primary-decomposition
         meaning: the n-th symbolic power of a prime p, as \mathfrak{p}^{(n)}
       - scope: F13/05-provably-total
@@ -6315,6 +6321,8 @@ symbols:
     concept: divisor-sum-function
     volume: T1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the sum of the k largest eigenvalues of x for a hyperbolic polynomial, as \sigma_k(x)'
       - scope: C6/09-sparse-representations
         meaning: the error of the best approximation of x by a vector with at most k nonzero entries
   - latex: '\mu(.)'
@@ -6387,6 +6395,8 @@ symbols:
     concept: liouville-function
     volume: T1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the vector (lambda_1(x), ..., lambda_m(x)) of the eigenvalues of x for a hyperbolic polynomial, as \lambda(x)'
       - scope: D14/11-pcp-theorem
         meaning: 'the largest absolute value of an eigenvalue of a regular graph G other than the first one, as \lambda(G)'
       - scope: D14/05-randomized-classes
@@ -7102,6 +7112,8 @@ symbols:
     concept: graph-spectrum
     volume: D3
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the j-th largest eigenvalue of x for a hyperbolic polynomial, as \lambda_j(x)'
       - scope: P5/08-fano-converse
         meaning: 'the chance that a code decodes the message m wrongly, as \lambda_m'
         concept: channel-code
@@ -8372,6 +8384,8 @@ symbols:
     concept: lebesgue-constant
     volume: C1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the hyperbolicity cone of p in the direction e, as \Lambda_+(p, e), and its interior \Lambda_{++}(p, e)'
       - scope: T5/10-positive-characteristic
         meaning: 'the set of the zeros of the polynomial C_P(x) of Carlitz, as \Lambda_P'
       - meaning: the likelihood ratio statistic Lambda_n of a sample of size n
@@ -12394,6 +12408,8 @@ symbols:
     concept: frobenius-endomorphism
     volume: T4
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the barrier -log p on the interior of the hyperbolicity cone of p'
       - scope: C4/09-interior-point
         meaning: the logarithmic barrier -sum_i log(-g_i)
       - meaning: the density of N(0, 1)
@@ -22805,6 +22821,11 @@ symbols:
     volume: C17
   - latex: 'd_R'
     meaning: 'the value of the dual of Ramana of a semidefinite program'
+    volume: C17
+  # C17 Convex Analysis, Chapter 10
+  - latex: '\operatorname{mult}_{.}(.)'
+    meaning: 'the number of zero eigenvalues of x for a hyperbolic polynomial p, as \operatorname{mult}_p(x)'
+    concept: hyperbolic-polynomial
     volume: C17
   # F10 Topos Theory, Chapter 1
   - latex: 'f_!'
