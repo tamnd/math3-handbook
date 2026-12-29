@@ -158,7 +158,7 @@ Take the square root.
 :::
 
 ::: solution exr:mcin-lean-variance
-Pull the factor out with `variance_const_mul`, write the function as a sum of functions, and apply `IndepFun.variance_sum`. The code was not compiled.
+Pull the factor out with `variance_const_mul`, write the function as a sum of functions, and apply `IndepFun.variance_sum`. The code was compiled with Lean 4 and Mathlib.
 
 ```lean
 import Mathlib
