@@ -1,7 +1,7 @@
 ---
 title: "Các phép chiếu"
 source: content/G26-convex-geometry/06-mixed-volumes/08-mixv-projections.md
-source_hash: "d1916871"
+source_hash: "8ae9e885"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Phần 2. Đặt $K = B$ trong phần 1. Bóng của $B$ là hình cầu đơn v
 Phần 3. Hàm $(u, v) \mapsto |\langle u, v \rangle|$ liên tục và không âm. Lấy tích phân phần 1 theo $u$, và dùng @thm:fub-tonelli và phần 2. Kết quả là $\kappa_{n-1} S_K(S^{n-1}) = \kappa_{n-1} S(K)$.
 :::
 
-Với $n = 3$, hệ số là $\kappa_2/(3\kappa_3) = 1/4$. Với hình lập phương, @eq:mixv-cauchy có $S_Q$ với khối lượng $1$ tại mỗi điểm $\pm e_i$, và nó cho diện tích $|u_1| + |u_2| + |u_3|$ đã tìm ở trên. Chương trình của @fig:mixv-shadow kiểm tra ba bóng và giá trị trung bình $3/2$ bằng một công thức cầu phương trên mặt cầu. Hàm `MeanShadow` trong `examples/G26/mixed` nhận các mặt tối đa của một đa diện lồi, tính các bóng của nó bằng @eq:mixv-cauchy, và tìm được giá trị trung bình $\sqrt{3}/4$ cho tứ diện đều có cạnh $1$, bằng một công thức cầu phương chính xác đến ba chữ số thập phân. Giá trị này bằng một phần tư diện tích mặt $\sqrt{3}$ của tứ diện.
+Với $n = 3$, hệ số là $\kappa_2/(3\kappa_3) = 1/4$. Với hình lập phương, @eq:mixv-cauchy có $S_Q$ với khối lượng $1$ tại mỗi điểm $\pm e_i$, và nó cho diện tích $|u_1| + |u_2| + |u_3|$ đã tìm ở trên. Chương trình của @fig:mixv-shadow kiểm tra ba bóng và giá trị trung bình $3/2$ bằng một công thức cầu phương trên mặt cầu. Hàm `MeanShadow` trong `examples/G26/mixed` nhận các mặt tối đa của một đa diện lồi, tính các bóng của nó bằng @eq:mixv-cauchy, và tìm giá trị trung bình của chúng bằng một công thức cầu phương. Với tứ diện đều có cạnh $1$, giá trị trung bình là $\sqrt{3}/4$, chính xác đến ba chữ số thập phân, bằng một phần tư diện tích mặt $\sqrt{3}$ của nó.
 
 ## Giá trị trung bình trên các không gian con
 
