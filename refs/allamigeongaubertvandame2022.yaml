@@ -1,0 +1,12 @@
+key: allamigeongaubertvandame2022
+type: inproceedings
+authors: [Xavier Allamigeon, Stéphane Gaubert, Nicolas Vandame]
+title: No self-concordant barrier interior point method is strongly polynomial
+booktitle: 54th Annual ACM SIGACT Symposium on Theory of Computing (STOC)
+publisher: ACM
+year: 2022
+pages: 515-528
+doi: 10.1145/3519935.3519997
+url: https://arxiv.org/abs/2201.02186
+open: true
+note: Extends the lower bound for the logarithmic barrier to every self-concordant barrier, with linear programs in dimension n with 2n constraints that need a number of iterations exponential in n.
