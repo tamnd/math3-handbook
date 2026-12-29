@@ -53,6 +53,20 @@ The lift for $n = 2$. The three contact points $u_i$ of a regular triangle $K$ b
 The program computes the two bounds of the volume ratio.
 
 ```go file=examples/G26/john/john.go region=ratios
+// Ball returns the volume kappa_n of the unit ball of R^n.
+func Ball(n int) float64 {
+    return math.Pow(math.Pi, float64(n)/2) / math.Gamma(float64(n)/2+1)
+}
+
+// Ratios returns the volume ratios of the cube, 2^n / kappa_n, and of the
+// regular simplex, n^{n/2} (n + 1)^{(n + 1)/2} / (n! kappa_n).
+func Ratios(n int) (cube, simplex float64) {
+    f := float64(n)
+    cube = math.Pow(2, f) / Ball(n)
+    vol := math.Pow(f, f/2) * math.Pow(f+1, (f+1)/2) / math.Gamma(f+1)
+    simplex = vol / Ball(n)
+    return cube, simplex
+}
 ```
 
 | $n$ | cube $2^n / \kappa_n$ | regular simplex |

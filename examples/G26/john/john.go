@@ -201,7 +201,8 @@ func Shape(pts [][]float64, alpha []float64, r float64) Ellipsoid {
 // the ellipsoid of the weights with R = rho - 1, which contains all points.
 // The points must not lie in one hyperplane. With maxSteps >= 0 it stops
 // after at most maxSteps steps.
-func Khachiyan(pts [][]float64, eps float64, maxSteps int) (Ellipsoid, []float64, int, error) {
+func Khachiyan(pts [][]float64, eps float64, maxSteps int) (
+	Ellipsoid, []float64, int, error) {
 	m, d := len(pts), float64(len(pts[0])+1)
 	alpha := make([]float64, m)
 	for i := range alpha {
@@ -242,7 +243,8 @@ func Ball(n int) float64 {
 func Ratios(n int) (cube, simplex float64) {
 	f := float64(n)
 	cube = math.Pow(2, f) / Ball(n)
-	simplex = math.Pow(f, f/2) * math.Pow(f+1, (f+1)/2) / math.Gamma(f+1) / Ball(n)
+	vol := math.Pow(f, f/2) * math.Pow(f+1, (f+1)/2) / math.Gamma(f+1)
+	simplex = vol / Ball(n)
 	return cube, simplex
 }
 

@@ -43,6 +43,40 @@ At the start, $X - m^{-1} q_j q_j^T$ is positive semidefinite. With $w = X^{-1/2
 If $\rho = n + 1$ exactly, then $E$ is the Löwner ellipsoid. Indeed, $\sum_i \alpha_i \rho_i = n + 1$ forces $\rho_i = n + 1$ for all $i$. Let $y_i = (nS)^{-1/2} (p_i - c)$. By @eq:jhne-lifted, $|y_i| = 1$, and the weights $n\alpha_i$ satisfy $\sum_i n\alpha_i y_i y_i^T = I$ and $\sum_i n\alpha_i y_i = 0$. So by @prop:jhne-lowner-test, $B$ is the Löwner ellipsoid of the hull of the $y_i$, and the affine map $y \mapsto c + (nS)^{1/2} y$ carries $B$ to $E$. For a small $\varepsilon$ the weights $n\alpha_i$ are close to John weights, and the program uses them in this way.
 
 ```go file=examples/G26/john/john.go region=khachiyan
+// Khachiyan starts with equal weights and moves weight to the point
+// with the largest rho_i, with the step of Section 9.7, until
+// rho <= (1 + eps)(n + 1). It returns the weights, the number of steps and
+// the ellipsoid of the weights with R = rho - 1, which contains all points.
+// The points must not lie in one hyperplane. With maxSteps >= 0 it stops
+// after at most maxSteps steps.
+func Khachiyan(pts [][]float64, eps float64, maxSteps int) (
+    Ellipsoid, []float64, int, error) {
+    m, d := len(pts), float64(len(pts[0])+1)
+    alpha := make([]float64, m)
+    for i := range alpha {
+        alpha[i] = 1 / float64(m)
+    }
+    for steps := 0; ; steps++ {
+        r, err := rho(pts, alpha)
+        if err != nil {
+            return Ellipsoid{}, nil, steps, err
+        }
+        j := 0
+        for i := range r {
+            if r[i] > r[j] {
+                j = i
+            }
+        }
+        if r[j] <= (1+eps)*d || steps == maxSteps {
+            return Shape(pts, alpha, r[j]-1), alpha, steps, nil
+        }
+        beta := (r[j]/d - 1) / (r[j] - 1)
+        for i := range alpha {
+            alpha[i] *= 1 - beta
+        }
+        alpha[j] += beta
+    }
+}
 ```
 
 For the four points $(0, 0)$, $(4, 0)$, $(5, 3)$, $(1, 2)$ our test machine gives the numbers below. @fig:jhne-khachiyan shows the ellipses after $0$, $2$ and $8$ steps. The area can grow in one step, as in the first step here; only $\det X$ must grow.
