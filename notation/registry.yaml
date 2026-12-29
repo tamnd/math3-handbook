@@ -2571,6 +2571,8 @@ symbols:
       - scope: F8
         meaning: 'the set of the tuples in a structure that satisfy the formula \varphi, as \varphi(\mathfrak{M})'
         concept: definable-set
+      - scope: D15/02-balls-into-bins
+        meaning: 'the exponent (1 + \delta)\ln(1 + \delta) - \delta of the Chernoff bound, as \varphi(\delta)'
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -7425,6 +7427,8 @@ symbols:
         meaning: 'the binary entropy function, the entropy in bits of a law with the two chances p and 1 - p, as h(p)'
       - scope: C7/04-flows-cuts
         meaning: 'the height of a vertex v in the push-relabel algorithm, as h(v)'
+      - scope: D15/02-balls-into-bins
+        meaning: 'the height of the ball t, the load of its bin just after it is placed, as h(t)'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -7843,6 +7847,8 @@ symbols:
         meaning: 'a nonabelian simple group, one of the k isomorphic factors of the socle'
       - scope: A15/08-projective-special-linear
         meaning: 'the group of the invertible diagonal matrices in \mathrm{GL}_n(q)'
+      - scope: D15/02-balls-into-bins
+        meaning: 'the number of balls until no bin is empty'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -13621,6 +13627,8 @@ symbols:
         concept: liouville-vector-field
       - scope: N24/08-riemann-hilbert
         meaning: 'the function (a + b)X^+ = (a - b)X^- on \Gamma'
+      - scope: D15/02-balls-into-bins
+        meaning: 'the number of empty bins'
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -22840,6 +22848,19 @@ symbols:
     meaning: path induction with the motive C
     concept: path-induction
     volume: F11
+  # D15 Randomized Algorithms, Chapter 2
+  - latex: 'X_j'
+    meaning: the load of the bin j
+    concept: balls-into-bins
+    volume: D15
+  - latex: '\nu_i(t)'
+    meaning: the number of bins with load at least i after t balls
+    concept: layered-induction
+    volume: D15
+  - latex: '\beta_i'
+    meaning: the bound of the layer i on \nu_i
+    concept: layered-induction
+    volume: D15
   # D15 Randomized Algorithms, Chapter 3
   - latex: 'g_{a,b}'
     meaning: 'the affine map g_{a,b}(x) = ax + b in \mathbb{F}_p'

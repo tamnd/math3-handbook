@@ -7,7 +7,8 @@ prerequisites: [D4, D12, P4]
 lean_lib: D15
 chapters:
   - 01-min-cut-contraction
+  - 02-balls-into-bins
 source: content/D15-randomized-algorithms/volume.yaml
-source_hash: "a07141a2"
+source_hash: "90ff2532"
 translator: agent
 reviewed_by: ""

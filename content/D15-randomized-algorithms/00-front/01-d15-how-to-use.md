@@ -29,7 +29,7 @@ When you finish the book, you can:
 - compute hitting, commute and cover times of walks from effective resistance, and sample a uniform spanning tree;
 - estimate the second moment, the frequent items and the number of distinct items of a stream in small space;
 - reduce the dimension of a set of points and find near neighbours with hashing;
-- run the resampling algorithm with entropy compression, and sample exactly by partial rejection;
+- run the resampling algorithm and analyse it by entropy compression, and sample exactly by partial rejection;
 - bound the mixing time of Glauber dynamics by path coupling, and sample exactly by coupling from the past;
 - pass between approximate counting and almost uniform sampling for self-reducible problems;
 - bound the spectral gap of a chain by canonical paths, and count the matchings of a graph approximately;

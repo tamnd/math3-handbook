@@ -1,0 +1,4 @@
+# The labels of figs/D15/d15-bins-poisson.py in Vietnamese.
+'$\text{Poisson, mean } 1$': '$\text{Poisson, trung bình } 1$'
+alt:
+  d15-bins-poisson: "Biểu đồ cột của các xác suất theo tải k, từ 0 đến 5. Ở mỗi k có hai cột, cho 5 viên bi vào 5 hộp và cho 50 viên bi vào 50 hộp, và một chấm cho phân phối Poisson có trung bình 1. Các cột và chấm nằm giữa 0.32 và 0.41 tại k bằng 0 và 1, gần 0.19 tại 2, gần 0.06 tại 3, và gần như bằng 0 tại 4 và 5. Cột của 5 hộp tại k bằng 1 cao hơn chấm của nó thấy rõ, và cột của 50 hộp gần như chạm chấm của nó ở mọi k."
