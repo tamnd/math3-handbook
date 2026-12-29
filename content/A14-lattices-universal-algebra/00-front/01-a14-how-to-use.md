@@ -17,7 +17,7 @@ The table has six classes. A group is an algebra with a product, an inverse and 
 
 In each row the last column says "yes" exactly when the three middle columns say "yes". This is the milestone of the book, the theorem that Garrett Birkhoff published in 1935. A class of algebras is defined by identities exactly when it is closed under homomorphic images, subalgebras and products. Chapter 7 proves it for algebras of every kind.
 
-One idea runs through the book. A set of objects that is closed under a rule forms a lattice. Two maps between two kinds of objects, each of which reverses inclusion, make two lattices mirror images of each other. The book uses this idea four times. It uses it for closed sets and closure operators in Chapter 1, and for elements and prime filters in Chapters 2 to 4. It uses it for classes of algebras and sets of identities in Chapter 7, and for operations and relations in Chapters 10 to 12. @fig:a14-chapter-graph shows the twelve chapters and how they depend on each other.
+One idea runs through the book. The family of all sets that are closed under a rule forms a lattice. Two maps between two kinds of objects, each of which reverses inclusion, make two lattices mirror images of each other. The book uses this idea four times. It uses it for closed sets and closure operators in Chapter 1, and for elements and prime filters in Chapters 2 to 4. It uses it for classes of algebras and sets of identities in Chapter 7, and for operations and relations in Chapters 10 to 12. @fig:a14-chapter-graph shows the twelve chapters and how they depend on each other.
 
 ::: figure fig:a14-chapter-graph {fig=a14-front-chapter-graph width=0.95}
 The twelve chapters of this book, with short titles. The boxes of each part share a color, and the thick frame marks Chapter 7, which has the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use a chapter from which a path of arrows leads to it, and no arrow is drawn for such a use. A chapter often needs only a few sections of an earlier one, and the reading paths below take this into account.
@@ -50,7 +50,7 @@ The book is for students in the first or second year of a graduate program who h
 You need these parts of earlier books.
 
 - From A4: ideals and ring homomorphisms in Sections 1.5 and 1.6, and quotient rings and the isomorphism theorems in Chapter 2. Also maximal ideals by Zorn's lemma in Section 2.5, and the Chinese remainder theorem in Chapter 7.
-- From A3: normal subgroups and quotient groups in Sections 3.3 and 3.4, the isomorphism theorems for groups in Sections 3.5 and 3.6, and the lattice of subgroups in Section 2.7.
+- From A3: normal subgroups and quotient groups in Sections 3.3 and 3.4, and the isomorphism theorems for groups in Sections 3.5 and 3.6. Also the lattice of subgroups in Section 2.7.
 - From F2: Boolean algebras in Sections 2.3 and 2.4, with filters, ultrafilters and Stone's theorem in Sections 2.5 and 2.6. First-order languages, terms, structures and substructures are in Chapter 5. Ultraproducts and Łoś's theorem are in Section 8.3.
 - From G1: compact spaces and Hausdorff spaces in Sections 5.1 and 5.2, products in Section 3.2, and Tychonoff's theorem and the Cantor cube in Sections 9.1 and 9.4. Chapters 3, 4 and 10 need them, and the other chapters do not.
 - From F1: relations, equivalence relations, partitions, partial orders and least upper bounds in Chapter 6.

@@ -1,0 +1,18 @@
+# The labels of figs/A14/a14-front-chapter-graph.py in Vietnamese.
+'1 Lattices': '1 Dàn'
+'2 Distributive': '2 Phân phối'
+'3 Stone': '3 Stone'
+'4 Priestley': '4 Priestley'
+'5 Hölder': '5 Hölder'
+'6 Congruences': '6 Đồng dư'
+'7 Birkhoff HSP': '7 Birkhoff HSP'
+"8 Mal'cev": "8 Mal'cev"
+'9 Jónsson': '9 Jónsson'
+'10 Clones': '10 Clone'
+'11 Pol and Inv': '11 Pol và Inv'
+'12 Post': '12 Post'
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+alt:
+  a14-front-chapter-graph: "Mười hai khung, mỗi khung cho một chương của cuốn sách, với số chương, một tên ngắn và phần của chương. Các khung của mỗi phần có chung một màu. Chúng nằm trên ba hàng. Hàng trên có 1, 2, 3 và 4 từ trái sang phải. Hàng giữa có 6 dưới 2, 5 dưới 3, và 12 ở tận cùng bên phải. Hàng dưới có 7 dưới 6, rồi 8, 9, 10 và 11. Khung của Chương 7, chương có cột mốc, có viền dày. Ở hàng trên, các mũi tên đi sang phải từ 1 tới 2, từ 2 tới 3 và từ 3 tới 4. Một mũi tên đi xuống từ 2 tới 6, và một mũi tên đi xuống và sang phải từ 2 tới 5. Một mũi tên đi xuống từ 6 tới 7. Ở hàng dưới, các mũi tên đi sang phải từ 7 tới 8, từ 8 tới 9, từ 9 tới 10 và từ 10 tới 11. Một mũi tên đi lên từ 11 tới 12."
