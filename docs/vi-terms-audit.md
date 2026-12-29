@@ -8061,3 +8061,74 @@ Terms that the plan homes, by chapter:
 | 12 | upper nilradical; Köthe problem; unique product group | căn nil trên; bài toán Köthe; nhóm có tích duy nhất |
 | 12 | zero divisor conjecture; unit conjecture; trivial unit; direct finiteness conjecture | giả thuyết ước của không; giả thuyết phần tử khả nghịch; phần tử khả nghịch tầm thường; giả thuyết hữu hạn trực tiếp |
 | 12 | directly finite ring; trace on a group ring; Promislow group | vành hữu hạn trực tiếp; vết trên vành nhóm; nhóm Promislow |
+
+### 5.64 Kac-Moody algebras (A20)
+
+These words were decided from the plan (docs/plan/101_a20.md) and compared with the registry and with the Vietnamese pages of A2, A3, A6, A9 and A15. They hold for the whole volume. The words of those volumes stay: ma trận Cartan (Cartan matrix), sơ đồ Dynkin (Dynkin diagram), hệ nghiệm (root system), nghiệm đơn (simple root), không gian nghiệm (root space), dây nghiệm (root string), dàn nghiệm and dàn trọng (root lattice and weight lattice), nhóm Weyl (Weyl group), buồng Weyl (Weyl chamber), trọng trội (dominant weight), trọng cơ bản (fundamental weight), vectơ trọng cao nhất (highest weight vector), môđun Verma (Verma module), hệ thức Serre (Serre relations), phần tử Casimir (Casimir element), đại số bao phổ dụng (universal enveloping algebra), đại số con Cartan (Cartan subalgebra), phép suy dẫn (derivation), mở rộng tâm (central extension), hàm theta (theta function), tích ba Jacobi (Jacobi triple product) and dạng modula (modular form).
+
+These words have no firm source and wait for a native reader (#2560): mark and comark, alcove, Tits cone, realization of a matrix, null root, string function, central charge, conformal weight, coset construction, vertex operator, vertex algebra, mutual locality, moonshine.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| affine | afin, also in đại số Lie afin, nhóm Weyl afin and sơ đồ Dynkin afin |
+| matrix of finite, affine, indefinite type | ma trận kiểu hữu hạn; kiểu afin; kiểu bất định. An indefinite quadratic form stays dạng không xác định |
+| real root; imaginary root | nghiệm thực; nghiệm ảo. A real solution of an equation is nghiệm thực too, so a page that uses both writes nghiệm thực của phương trình for the solution |
+| null root ($\delta$) | nghiệm ảo cơ sở $\delta$. Nghiệm không is not used, because it reads as the solution 0 |
+| multiplicity (of a root) | bội |
+| marks; comarks | các nhãn; các đối nhãn |
+| symmetrizable | đối xứng hóa được, as chéo hóa được |
+| realization (of a matrix) | thể hiện. Biểu diễn is a representation and is never used here |
+| loop algebra; twisted loop algebra | đại số vòng; đại số vòng xoắn. Khuyên is a loop of a graph |
+| level (of a weight, of a module) | mức. "At level $k$" is ở mức $k$ |
+| critical level | mức tới hạn |
+| cocycle (of a Lie algebra) | 2-đối chu trình |
+| integrable (module) | khả tích |
+| locally nilpotent | lũy linh địa phương |
+| restricted module | môđun hạn chế |
+| evaluation module | môđun lấy giá trị, as ánh xạ lấy giá trị of G1. Định giá is a valuation |
+| unitary | unita |
+| contravariant form | dạng phản biến |
+| character (of a module) | đặc trưng |
+| denominator (of the character formula); denominator identity | mẫu thức; đồng nhất thức mẫu thức |
+| specialization; principal specialization | sự chuyên biệt hóa; sự chuyên biệt hóa chính |
+| normal ordering | sắp thứ tự chuẩn. Dạng chuẩn is a normal form |
+| oscillator; vacuum | dao động tử; chân không |
+| central charge | điện tích trung tâm |
+| conformal weight | trọng bảo giác |
+| weight (of a modular form) | trọng số, as in 5.12 on Riemann surfaces. Trọng alone is a weight of a module |
+| modular group; modular transformation | nhóm modula; phép biến đổi modula |
+| string (of weights); string function | dây; hàm dây |
+| formal distribution | phân bố hình thức |
+| field (in a vertex algebra) | trường toán tử. Trường alone is a field of scalars |
+| locality; mutually local | tính địa phương; địa phương với nhau |
+| moonshine | moonshine, not translated and in upright letters |
+| "stated"; "open"; "a preprint claims" | "chỉ phát biểu"; "còn mở" with the date; "một bản thảo ... khẳng định", with "chưa qua phản biện" and the date |
+| Kac, Moody, Macdonald, Virasoro, Sugawara, Verlinde, Borcherds, McKay, Thompson | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | generalized Cartan matrix; symmetrizable matrix; affine Cartan matrix; indefinite type; hyperbolic matrix | ma trận Cartan suy rộng; ma trận đối xứng hóa được; ma trận Cartan afin; kiểu bất định; ma trận hyperbolic |
+| 1 | affine Dynkin diagram; marks and comarks; dual Coxeter number | sơ đồ Dynkin afin; các nhãn và các đối nhãn; số Coxeter đối ngẫu |
+| 2 | realization of a matrix; Kac-Moody algebra; Chevalley generators; Chevalley involution | thể hiện của ma trận; đại số Kac-Moody; các phần tử sinh Chevalley; phép đối hợp Chevalley |
+| 2 | triangular decomposition; multiplicity of a root; locally nilpotent operator | phân tích tam giác; bội của một nghiệm; toán tử lũy linh địa phương |
+| 3 | standard invariant form; Weyl vector of a Kac-Moody algebra; restricted module; Casimir operator of a Kac-Moody algebra | dạng bất biến chuẩn; vectơ Weyl của đại số Kac-Moody; môđun hạn chế; toán tử Casimir của đại số Kac-Moody |
+| 3 | null root; canonical central element; normalized invariant form | nghiệm ảo cơ sở; phần tử tâm chính tắc; dạng bất biến chuẩn hóa |
+| 4 | Weyl group of a Kac-Moody algebra; real root; imaginary root; Tits cone | nhóm Weyl của đại số Kac-Moody; nghiệm thực; nghiệm ảo; nón Tits |
+| 4 | affine Weyl group; alcove; affine root system | nhóm Weyl afin; hốc; hệ nghiệm afin |
+| 5 | central extension of a Lie algebra; 2-cocycle of a Lie algebra; loop algebra; affine Lie algebra | mở rộng tâm của đại số Lie; 2-đối chu trình của đại số Lie; đại số vòng; đại số Lie afin |
+| 5 | level of a weight; twisted loop algebra; homogeneous Heisenberg subalgebra; evaluation module | mức của một trọng; đại số vòng xoắn; đại số con Heisenberg thuần nhất; môđun lấy giá trị |
+| 6 | category O; integrable module; dominant weight of a Kac-Moody algebra; maximal weight | phạm trù O; môđun khả tích; trọng trội của đại số Kac-Moody; trọng cực đại |
+| 6 | contravariant Hermitian form; unitary highest weight module | dạng Hermite phản biến; môđun trọng cao nhất unita |
+| 7 | Weyl-Kac character formula; denominator identity; Gabber-Kac theorem; principal specialization | công thức đặc trưng Weyl-Kac; đồng nhất thức mẫu thức; định lý Gabber-Kac; sự chuyên biệt hóa chính |
+| 8 | Macdonald identities; strange formula; quintuple product identity | các đồng nhất thức Macdonald; công thức lạ; đồng nhất thức tích năm |
+| 9 | Witt algebra; Virasoro algebra; central charge; oscillator representation; normal ordering | đại số Witt; đại số Virasoro; điện tích trung tâm; biểu diễn dao động tử; sắp thứ tự chuẩn |
+| 9 | Sugawara construction; conformal weight; modular anomaly; coset construction; critical level; Kac determinant | cách dựng Sugawara; trọng bảo giác; dị thường modula; cách dựng lớp kề; mức tới hạn; định thức Kac |
+| 10 | theta function of degree k; Kac-Peterson formula; modular S-matrix; string function; Verlinde formula | hàm theta bậc k; công thức Kac-Peterson; ma trận S modula; hàm dây; công thức Verlinde |
+| 11 | formal distribution; mutual locality; Fock space of a lattice; vertex operator; basic representation | phân bố hình thức; tính địa phương với nhau; không gian Fock của một dàn; toán tử đỉnh; biểu diễn cơ bản |
+| 11 | Frenkel-Kac construction; boson-fermion correspondence; vertex algebra | cách dựng Frenkel-Kac; tương ứng boson-fermion; đại số đỉnh |
+| 12 | Borcherds algebra; imaginary simple root; moonshine module; McKay-Thompson series | đại số Borcherds; nghiệm đơn ảo; môđun moonshine; chuỗi McKay-Thompson |
+| 12 | monstrous moonshine; monster Lie algebra; umbral moonshine | moonshine quái vật; đại số Lie quái vật; moonshine umbral |

@@ -497,7 +497,7 @@ level: graduate
 prereqs: [A9]
 pages: 400
 msc: [17B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Drop the finiteness condition from a Cartan matrix and you get infinite-dimensional Lie algebras with the same combinatorics. The affine ones are loop algebras; their characters are modular forms, and their denominator identities are the Macdonald identities, which contain Jacobi's triple product. This volume is the bridge from Lie theory to number theory and to conformal field theory.
