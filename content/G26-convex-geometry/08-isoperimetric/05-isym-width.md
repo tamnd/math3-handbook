@@ -24,7 +24,7 @@ Now let $A$ be compact. Its convex hull $K$ is compact by @cor:cvxh-hull-compact
 
 The volume N20 proves @thm:hcov-isodiametric for all sets, with Steiner symmetrization in place of the Brunn-Minkowski inequality, and does not treat the case of equality. The proof above needs compact sets, and it gives the case of equality.
 
-A set of diameter $d$ need not lie in a ball of diameter $d$ (@pit:hcov-ball). The set $M$ of the proof is the way around this. Let $T$ be the equilateral triangle with side $1$. Its area is $\frac{\sqrt3}{4} = 0.4330$, and its circumradius is $\frac{1}{\sqrt3} = 0.5774$. The set $\frac12 (T - T)$ is the regular hexagon with side $\frac12$. It has the area $\frac{3\sqrt3}{8} = 0.6495$ and the circumradius $\frac12$, and it lies in the disc of area $\frac{\pi}{4} = 0.7854$.
+A set of diameter $d$ need not lie in a ball of diameter $d$ (@pit:hcov-ball). The set $M$ of the proof is the way around this. Let $T$ be the equilateral triangle with side $1$. Its area is $\frac{\sqrt3}{4} = 0.4330$, and its circumradius is $\frac{1}{\sqrt3} = 0.5774$. The set $\frac12 (T - T)$ is the regular hexagon with side $\frac12$. It has the area $\frac{3\sqrt3}{8} = 0.6495$ and the circumradius $\frac12$, and it lies in the disc of area $\frac{\pi}{4} = 0.7854$ (@fig:isym-diameter).
 
 ::: figure fig:isym-diameter {fig=g26-isym-diameter width=0.8}
 The triangle $T$ with side $1$, its reflection $-T$, and the hexagon $\frac12 (T - T)$ in the disc of radius $\frac12$. The triangle does not fit in this disc, but the hexagon does, and its area is at least that of $T$.

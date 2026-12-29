@@ -18,7 +18,7 @@ The last claim comes from @prop:mixv-positive. The mixed volume $V(K, \dots, K, 
 
 We compare $S(K)$ with the Hausdorff measure $\mathcal{H}^{n-1}$ of @def:haus-measure. By part 2 of @prop:haus-lebesgue-line, $\mathcal{H}^{m} = c_m m_m$ on the Borel sets of $\mathbb{R}^m$, for the constant $c_m = \mathcal{H}^m((0, 1]^m)$. The volume N6 writes $\kappa_m$ for this constant. We write $c_m$, since here $\kappa_m$ is the volume of the unit ball. The value of $c_m$ is not needed, and $c_1 = 1$ by part 1 of @prop:haus-lebesgue-line.
 
-::: lemma lem:isym-hyperplane (Hausdorff measure on a hyperplane) {lean="none: Mathlib has hausdorffMeasure_pi_real, the equality of the Hausdorff measure and volume on ι → ℝ with the distance of the largest coordinate, and no form for a hyperplane"}
+::: lemma lem:isym-hyperplane (Hausdorff measure on a hyperplane) {lean="none: Mathlib has hausdorffMeasure_pi_real, the equality of the Hausdorff measure and volume on the functions from a finite type to the real numbers with the distance of the largest coordinate, and no form for a hyperplane"}
 Let $E$ be an affine hyperplane in $\mathbb{R}^n$, $n \ge 2$, and let $A \subseteq E$ be a Borel set. Then $\mathcal{H}^{n-1}(A) = c_{n-1} |A|_{n-1}$.
 :::
 
@@ -40,6 +40,7 @@ Let $C \subseteq D$ be convex bodies in $\mathbb{R}^n$.
 :::
 
 ::: proof
+
 1. Put $p = p_C(x)$ and $q = p_C(y)$. By @prop:cvxh-nearest, $\langle x - p, q - p \rangle \le 0$ and $\langle y - q, p - q \rangle \le 0$. The sum of these two numbers is $\langle (x - y) - (p - q), q - p \rangle = |p - q|^2 - \langle x - y, p - q \rangle$. So $|p - q|^2 \le \langle x - y, p - q \rangle \le |x - y| \, |p - q|$.
 2. Let $y \in \partial C$. By part 1 of @thm:cvxh-support there is a unit vector $u$ with $\langle z - y, u \rangle \le 0$ for all $z \in C$. For $t \ge 0$ and $z \in C$ we get $\langle (y + tu) - y, z - y \rangle = t \langle u, z - y \rangle \le 0$, so $p_C(y + tu) = y$ by @prop:cvxh-nearest. The set of $t \ge 0$ with $y + tu \in D$ is compact and contains $0$, since $y \in C \subseteq D$. Let $t^*$ be its largest element. Then $y + t^* u \in D$, and $y + tu \notin D$ for $t > t^*$. So $y + t^* u \in \partial D$, and its image is $y$.
 :::

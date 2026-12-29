@@ -13,7 +13,7 @@ This is **Bonnesen's inequality**. If $L^2 = 4\pi A$, then $R = r$. A disc $x + 
 
 ## Counting points on circles
 
-The proof counts the points where a circle of radius $t$ meets the boundary, and integrates this number over the centres of the circles. For $x \in \mathbb{R}^2$ and $t > 0$ let $C(x, t) = \{y : |y - x| = t\}$. For a set $E \subseteq \mathbb{R}^2$ let $N_E(x)$ be the number of points of $E \cap C(x, t)$, a number in $\{0, 1, 2, \dots\} \cup \{\infty\}$.
+The proof counts the points where a circle of radius $t$ meets the boundary, as in @fig:isym-bonnesen, and integrates this number over the centres of the circles. For $x \in \mathbb{R}^2$ and $t > 0$ let $C(x, t) = \{y : |y - x| = t\}$. For a set $E \subseteq \mathbb{R}^2$ let $N_E(x)$ be the number of points of $E \cap C(x, t)$, a number in $\{0, 1, 2, \dots\} \cup \{\infty\}$.
 
 ::: lemma lem:isym-segment-count (Circles that meet a segment) {lean="none: Mathlib has no such integral"}
 Let $e$ be a segment of length $a$ in the plane, and let $t > 0$. Then $\int_{\mathbb{R}^2} N_e(x) \, dx = 4at$.

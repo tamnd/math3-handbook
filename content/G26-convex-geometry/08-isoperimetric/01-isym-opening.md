@@ -4,7 +4,7 @@ title: Dido's question
 
 ## A rope around a field
 
-In Book 1 of the Aeneid, Virgil tells how the people of Dido came to the coast of Africa. They bought ground there, "taurino quantum possent circumdare tergo", as much as they could surround with the hide of a bull, and they called the place Byrsa from this deal (lines 365 to 368 of [@vergil2026]). The text does not say how they used the hide. The question that mathematicians took from the story is this: a rope has the length $L$, and its ends are tied together. Which closed curve made by the rope surrounds the largest area?
+In Book 1 of the Aeneid, Virgil tells how the people of Dido came to the coast of Africa. They bought ground there, "taurino quantum possent circumdare tergo", as much as they could surround with the hide of a bull. They called the place Byrsa from this deal (lines 365 to 368 of [@vergil2026]). The text does not say how they used the hide. The question that mathematicians took from the story is this: a rope has the length $L$, and its ends are tied together. Which closed curve made by the rope surrounds the largest area?
 
 Three answers that come to mind are a square, a regular hexagon and a circle. The square has the side $L/4$ and the area $L^2/16$. The regular hexagon has the side $L/6$, and it consists of six equilateral triangles of area $\frac{\sqrt{3}}{4} (L/6)^2$, so its area is $L^2/(8\sqrt{3})$. The circle has the radius $L/(2\pi)$ and the area $L^2/(4\pi)$. For $L = 1$ these areas are
 
@@ -15,10 +15,6 @@ So the hexagon is better than the square, and the circle is better than both, as
 $$ \frac{L^2}{4\pi A} = \frac{4 m^2 \sin^2(\pi/m)}{2\pi m \sin(2\pi/m)} = \frac{m \tan(\pi/m)}{\pi} . $$
 
 This is $1.6540$ for $m = 3$, $1.2732$ for $m = 4$ and $1.1027$ for $m = 6$, and it tends to $1$ as $m \to \infty$. This quotient is the inverse of the isoperimetric ratio of @prop:gpc-polygons.
-
-::: figure fig:isym-dido {fig=g26-isym-dido width=0.9}
-Four closed curves of length $1$: a rectangle with the sides $0.4$ and $0.1$, a square, a regular hexagon and a circle. The numbers are the areas inside, $0.0400$, $0.0625$, $0.0722$ and $0.0796$.
-:::
 
 The isoperimetric inequality says that no curve of length $L$ surrounds more than $L^2/(4\pi)$. The volume G3 proves it for closed curves that are smooth on finitely many pieces (@thm:gpc-isoperimetric). In this chapter we prove it for convex bodies in every dimension, and we prove that only the balls give equality.
 

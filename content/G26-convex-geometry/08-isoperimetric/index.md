@@ -2,7 +2,11 @@
 title: The isoperimetric inequality and symmetrization
 ---
 
-A rope of length $L$ closes a region of area $A$ in the plane. Then $L^2 \ge 4\pi A$, and only the circle gives equality. In space a body of volume $V$ with surface area $S$ has $S^3 \ge 36\pi V^2$, and only the ball gives equality. These are the isoperimetric inequalities. The volume G3 proves the plane case for curves. This chapter proves the inequality in $\mathbb{R}^n$ for all convex bodies, and then for compact sets.
+A rope of length $L$ closes a region of area $A$ in the plane. Then $L^2 \ge 4\pi A$, and only the circle gives equality (@fig:isym-dido). In space a body of volume $V$ with surface area $S$ has $S^3 \ge 36\pi V^2$, and only the ball gives equality. These are the isoperimetric inequalities. The volume G3 proves the plane case for curves. This chapter proves the inequality in $\mathbb{R}^n$ for all convex bodies, and then for compact sets.
+
+::: figure fig:isym-dido {fig=g26-isym-dido width=0.9}
+Four closed curves of length $1$: a rectangle with the sides $0.4$ and $0.1$, a square, a regular hexagon and a circle. The numbers are the areas inside, $0.0400$, $0.0625$, $0.0722$ and $0.0796$.
+:::
 
 The surface area of a convex body is the number $S(K) = nV(K[n-1], B)$ of Chapter 6. We first show that it is the area of the boundary in three senses: the sum of the areas of the facets of a polytope, the Minkowski content, and the Hausdorff measure of the boundary. Then the inequality follows from Minkowski's first inequality in two lines. A second proof uses Steiner symmetrization. Each symmetrization keeps the volume and does not increase the surface area, and a suitable sequence of them moves each body to a ball.
 
