@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G24-olympiad-geometry/08-complex-coordinates/solutions.md
-source_hash: "274dae03"
+source_hash: "af023511"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,7 @@ foot := func(a, b, c complex128) complex128 {
 ```
 
 Hiệu của chân đường cao kẻ từ $A$ và $n$ là $-bc/(2a)$, nên phỏng đoán đúng, theo @exr:cxg-nine-point.
+
 3. Chưa. Đó chỉ là một dấu hiệu ủng hộ phỏng đoán. Việc làm tròn có thể che đi một sai số nhỏ, và khẳng định có thể sai với những tam giác mà chương trình không thử.
 :::
 

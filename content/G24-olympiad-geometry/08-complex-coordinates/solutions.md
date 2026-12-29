@@ -38,6 +38,7 @@ foot := func(a, b, c complex128) complex128 {
 ```
 
 The foot from $A$ minus $n$ is $-bc/(2a)$, so the guess is true, by @exr:cxg-nine-point.
+
 3. No. It is evidence. Rounding can hide a small error, and the claim may fail on triangles that the program did not try.
 :::
 

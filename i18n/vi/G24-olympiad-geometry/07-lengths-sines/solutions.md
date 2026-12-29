@@ -98,7 +98,7 @@ Vì $\sin 20^\circ = 2 \sin 10^\circ \sin 80^\circ$, vế phải bằng $\sin 80
 :::
 
 ::: solution exr:lgt-ptolemy-addition
-Bán kính bằng $\tfrac12$. Theo @cor:cir-semicircle, hai góc $ABC$ và $ADC$ vuông, nên $\lvert AB \rvert = \cos x$, $\lvert BC \rvert = \sin x$, $\lvert AD \rvert = \cos y$ và $\lvert CD \rvert = \sin y$. Hai điểm $B$ và $D$ nằm khác phía đối với $AC$, nên $\angle BAD = x + y < 180^\circ$. Theo @thm:law-sines-circle, $\lvert BD \rvert = \sin(x + y)$. Theo tiêu chuẩn khác phía trong @sec:lgt-ptolemy, $A$ và $C$ tách $B$ và $D$. Vì vậy @thm:lgt-ptolemy cho $\cos x \sin y + \sin x \cos y = 1 \cdot \sin(x + y)$.
+Bán kính bằng $\tfrac12$. Theo @cor:cir-semicircle, hai góc $ABC$ và $ADC$ vuông, nên $\lvert AB \rvert = \cos x$, $\lvert BC \rvert = \sin x$, $\lvert AD \rvert = \cos y$ và $\lvert CD \rvert = \sin y$. Hai điểm $B$ và $D$ nằm khác phía đối với $AC$, nên $\angle BAD = x + y < 180^\circ$. Theo @thm:law-sines-circle, $\lvert BD \rvert = \sin(x + y)$. Theo tiêu chuẩn khác phía, $A$ và $C$ tách $B$ và $D$. Vì vậy @thm:lgt-ptolemy cho $\cos x \sin y + \sin x \cos y = 1 \cdot \sin(x + y)$.
 :::
 
 ::: solution exr:lgt-symmedian-distances

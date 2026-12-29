@@ -1,0 +1,12 @@
+key: feynman1948
+type: article
+authors: [Richard P. Feynman]
+title: Space-time approach to non-relativistic quantum mechanics
+journal: Reviews of Modern Physics
+volume: 20
+number: 2
+year: 1948
+pages: 367-387
+doi: 10.1103/RevModPhys.20.367
+open: false
+note: Writes the solution of the Schrödinger equation as a sum over paths, the idea that Kac turned into a mean over Brownian paths.
