@@ -2003,6 +2003,9 @@ symbols:
         concept: directed-length
       - scope: F10/03-sheaves-sites
         meaning: 'the closure of a sieve S, or of a subpresheaf, for a Grothendieck topology, as \overline{S}'
+      - scope: F10/08-lawvere-tierney
+        meaning: 'the closure of a subobject A for an operator j, as \overline{A}'
+        concept: universal-closure-operator
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -22770,6 +22773,30 @@ symbols:
   - latex: '\mathsf{Tors}_G(\mathcal{E})'
     meaning: 'the left G-torsors in \mathcal{E}'
     concept: torsor-in-topos
+    volume: F10
+  - latex: '\Omega_j'
+    meaning: 'the equalizer of j and the identity of \Omega, which classifies the closed subobjects'
+    concept: lawvere-tierney-topology
+    volume: F10
+  - latex: '\mathsf{Sh}_j(\mathcal{E})'
+    meaning: 'the $j$-sheaves of a topos $\mathcal{E}$'
+    concept: subtopos
+    volume: F10
+  - latex: 'j_f'
+    meaning: 'the operator of a geometric morphism f, whose closure is the inverse image of f_* f^* A along the unit'
+    concept: subtopos
+    volume: F10
+  - latex: '\neg\neg'
+    meaning: 'the double negation operator on \Omega'
+    concept: double-negation-topology
+    volume: F10
+  - latex: 'u \Rightarrow {-}'
+    meaning: 'the operator of the open subtopos of a subterminal object u'
+    concept: open-subtopos
+    volume: F10
+  - latex: 'u \vee {-}'
+    meaning: 'the operator of the closed subtopos of a subterminal object u'
+    concept: closed-subtopos
     volume: F10
   # F11 Homotopy Type Theory, Chapter 1
   - latex: '. := .'

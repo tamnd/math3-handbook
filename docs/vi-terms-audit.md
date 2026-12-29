@@ -7553,6 +7553,19 @@ Words that need a choice:
 | essential image; terminal category; pushout | ảnh cốt yếu; phạm trù cuối; đối tích thớ, after tích thớ |
 | span (two arrows with one source); conjugate (a transformation by an equivalence) | cặp mũi tên chung nguồn, a phrase and no term; hợp thành ở hai phía, a phrase, so that liên hợp stays for adjoints and for conjugacy |
 | cofinite topology; Sierpiński space; singleton (set) | tôpô đối hữu hạn; không gian Sierpiński; tập một phần tử |
+| operator (Lawvere-Tierney topology); local operator | toán tử, the alias in concepts/F.yaml; toán tử địa phương, in the notes of Chapter 8 |
+| $j$-sheaf; dense for $j$; closed for $k$ | $j$-bó, after $G$-tập; trù mật đối với $j$; đóng đối với $k$ |
+| dense truth value; universal closure; closure (of a subobject) | giá trị chân lý trù mật; bao đóng phổ dụng; bao đóng |
+| geometric embedding; geometric surjection; subtopos (trivial, dense) | phép nhúng hình học, short phép nhúng, verb nhúng; phép toàn ánh hình học, short phép toàn ánh; topos con (tầm thường, trù mật) |
+| factorization (of a geometric morphism) | phân tích, as for phân tích qua |
+| injections (of a sum) in Chapter 8 | các ánh xạ vào các hạng tử, a phrase, because phép nhúng names the geometric embeddings in this chapter |
+| regular hull; slit; slit disk | bao chính quy; khe; đĩa có khe |
+| the operators “$u$ or” and “$u$ implies” | toán tử “$u$ hoặc”; toán tử “$u$ kéo theo” |
+| inflationary (operator) | làm lớn mỗi vật con, a phrase |
+| separated quotient; closed diagonal | thương tách; đường chéo đóng |
+| complete graph; subterminal graph; sizes (of a graph) | đồ thị đầy đủ; đồ thị dưới cuối; kích thước |
+| measure zero; swap (map) | độ đo không; phép đổi chỗ |
+| proceedings (of a conference) | kỷ yếu hội nghị |
 
 The concepts that F10 homes, by chapter:
 

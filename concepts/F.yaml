@@ -9761,6 +9761,97 @@
     vi: [các cấu xạ hình học étale]
   home: F10/07-geometric-morphisms/09-gmor-torsors
   prerequisites: [geometric-morphism, slice-category]
+# F10 Topos Theory, Chapter 8
+- id: lawvere-tierney-topology
+  term:
+    en: Lawvere-Tierney topology
+    vi: tôpô Lawvere-Tierney
+  forms:
+    en: [Lawvere-Tierney topologies, operator, operators, local operator]
+    vi: [các tôpô Lawvere-Tierney, toán tử, các toán tử, toán tử địa phương]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [elementary-topos, subobject-classifier, heyting-algebra]
+- id: universal-closure-operator
+  term:
+    en: universal closure operator
+    vi: toán tử bao đóng phổ dụng
+  forms:
+    en: [universal closure operators]
+    vi: [các toán tử bao đóng phổ dụng]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [elementary-topos, subobject]
+- id: dense-subobject
+  term:
+    en: dense subobject
+    vi: vật con trù mật
+  forms:
+    en: [dense subobjects, dense mono, dense monos]
+    vi: [các vật con trù mật, đơn cấu trù mật, các đơn cấu trù mật]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [lawvere-tierney-topology, subobject]
+- id: closed-subobject
+  term:
+    en: closed subobject
+    vi: vật con đóng
+  forms:
+    en: [closed subobjects]
+    vi: [các vật con đóng]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [lawvere-tierney-topology, subobject]
+- id: geometric-embedding
+  term:
+    en: geometric embedding
+    vi: phép nhúng hình học
+  forms:
+    en: [geometric embeddings, embedding of toposes]
+    vi: [các phép nhúng hình học]
+  home: F10/08-lawvere-tierney/06-lawt-sheaf-topos
+  prerequisites: [geometric-morphism, fully-faithful-functor]
+- id: subtopos
+  term:
+    en: subtopos
+    vi: topos con
+  forms:
+    en: [subtoposes]
+    vi: [các topos con]
+  home: F10/08-lawvere-tierney/06-lawt-sheaf-topos
+  prerequisites: [geometric-embedding, lawvere-tierney-topology]
+- id: geometric-surjection
+  term:
+    en: geometric surjection
+    vi: phép toàn ánh hình học
+  forms:
+    en: [geometric surjections, surjection of toposes]
+    vi: [các phép toàn ánh hình học]
+  home: F10/08-lawvere-tierney/07-lawt-factorization
+  prerequisites: [geometric-morphism, faithful-functor]
+- id: double-negation-topology
+  term:
+    en: double negation topology
+    vi: tôpô phủ định kép
+  forms:
+    en: [double negation topologies]
+    vi: [các tôpô phủ định kép]
+  home: F10/08-lawvere-tierney/08-lawt-double-negation
+  prerequisites: [lawvere-tierney-topology, boolean-topos, regular-open-set]
+- id: open-subtopos
+  term:
+    en: open subtopos
+    vi: topos con mở
+  forms:
+    en: [open subtoposes]
+    vi: [các topos con mở]
+  home: F10/08-lawvere-tierney/09-lawt-subtoposes
+  prerequisites: [subtopos, slice-category]
+- id: closed-subtopos
+  term:
+    en: closed subtopos
+    vi: topos con đóng
+  forms:
+    en: [closed subtoposes]
+    vi: [các topos con đóng]
+  home: F10/08-lawvere-tierney/09-lawt-subtoposes
+  prerequisites: [subtopos, open-subtopos]
 # F11 Homotopy Type Theory, Chapter 1
 # F11 Homotopy Type Theory, Chapter 1
 - id: judgmental-computation-rule

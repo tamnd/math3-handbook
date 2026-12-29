@@ -14,7 +14,8 @@ chapters:
   - 05-elementary-toposes
   - 06-internal-logic
   - 07-geometric-morphisms
+  - 08-lawvere-tierney
 source: content/F10-topos-theory/volume.yaml
-source_hash: "ebd39013"
+source_hash: "7cb7bce3"
 translator: agent
 reviewed_by: ""
