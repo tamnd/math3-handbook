@@ -7904,7 +7904,7 @@ Terms that the plan homes, by chapter:
 
 These words were decided from the plan (docs/plan/97_f11.md) and compared with the registry and with the Vietnamese pages of F4, F6, F7, A2, A3, A10, G1, G4 and G5. They hold for the whole volume. The words of those volumes stay: kiểu đồng nhất (identity type), quy nạp đường (path induction), vận chuyển dọc một đường (transport along a path), tính duy nhất của chứng minh đồng nhất (uniqueness of identity proofs), tiên đề K (axiom K), mô hình grupoit (groupoid model), kiểu co rút được (contractible type), ánh xạ khả nghịch hai phía (bi-invertible map), tiên đề đơn trị (univalence axiom), lý thuyết kiểu đồng luân (homotopy type theory), hàm khử (eliminator), vũ trụ tích lũy (cumulative universe), tính ngoại diên của hàm (function extensionality), tính ngoại diên của mệnh đề (propositional extensionality), kiểu thương (quotient type), tiên đề chọn (axiom of choice), nhóm cơ bản (fundamental group), không gian phủ (covering space), phủ phổ dụng (universal cover), phép treo (suspension), tổng nêm (wedge sum), bó đường tròn (bouquet of circles), hình vuông tích thớ and hình vuông đối tích thớ (pullback and pushout square), bộ đối cân bằng (coequalizer), dãy khớp (exact sequence) and số vòng quấn (winding number).
 
-These words have no firm source and wait for a native reader (#2560): encode-decode method, whiskering, half adjoint equivalence, fibrewise equivalence, fundamental theorem of identity types, transport of structure, mere proposition, mere existence, propositional resizing, higher inductive type, flattening lemma, n-truncation, connected map, fibre sequence, wedge connectivity lemma, stable range, structure identity principle, Rezk completion.
+These words have no firm source and wait for a native reader (#2560): encode-decode method, whiskering, half adjoint equivalence, fibrewise equivalence, fundamental theorem of identity types, transport of structure, mere proposition, mere existence, propositional resizing, higher inductive type, flattening lemma, n-truncation, connected map, fibre sequence, wedge connectivity lemma, stable range, structure identity principle, Rezk completion, stem, stable stem, James-Hopf invariant.
 
 Words that need a choice:
 
@@ -7964,6 +7964,7 @@ Terms that the plan homes, by chapter:
 | 9 | H-space; Hopf construction; Hopf fibration of types | H-không gian; phép dựng Hopf; phân thớ Hopf của các kiểu |
 | 10 | wedge connectivity lemma; suspension unit map | bổ đề liên thông của tổng nêm; ánh xạ đơn vị của phép treo |
 | 10 | Freudenthal suspension theorem; stable range | định lý treo Freudenthal; miền ổn định |
+| 10 | stem; stable stem; James-Hopf invariant | thân, with a few words of explanation at its first use; thân ổn định; bất biến James-Hopf, as bất biến Hopf of G5 |
 | 11 | precategory; univalent category; standard notion of structure | tiền phạm trù; phạm trù đơn trị; khái niệm cấu trúc chuẩn |
 | 11 | structure identity principle; Rezk completion; magma | nguyên lý đồng nhất cấu trúc; bổ sung đầy đủ Rezk; magma |
 | 12 | synthetic homotopy theory | lý thuyết đồng luân tổng hợp |
