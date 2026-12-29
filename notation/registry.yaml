@@ -968,8 +968,6 @@ symbols:
     concept: graph-laplacian
     volume: A1
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the bound 3\lceil 2\log_{1+\varepsilon} r \rceil + 3 on the placements of one insertion'
       - scope: P5/05-source-coding
         meaning: 'the mean length of a code; L_n is the least one for blocks of n letters'
       - scope: C4/12-nonconvex
@@ -1031,6 +1029,8 @@ symbols:
         meaning: the left adjoint of Phi in Giraud's theorem, which glues a sheaf from generators
       - scope: C17/07-polyhedra-complexity
         meaning: 'the bit size of a system A x \le b'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the bound 3\lceil 2\log_{1+\varepsilon} r \rceil + 3 on the placements of one insertion'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -1517,8 +1517,6 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the set of keys to store'
       - scope: P7/05-m-estimators
         meaning: 'the matrix P \psi \psi^T at the target \theta_0, the covariance matrix of the estimating function'
       - scope: P7/02-decision-theory
@@ -1593,6 +1591,8 @@ symbols:
         concept: singular-cauchy-operator
       - scope: A15/08-projective-special-linear
         meaning: 'the set of the nonzero squares of \mathbb{F}_q'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the set of keys to store'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -1784,8 +1784,6 @@ symbols:
     concept: data-correlation-coefficient
     volume: S22
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the number of cells of each cuckoo table'
       - scope: T4
         meaning: the rank of the group E(Q) of an elliptic curve over Q
       - meaning: the essential infimum of X_1
@@ -1816,6 +1814,8 @@ symbols:
         meaning: 'the sample correlation, the order of a kernel or the number of conditions of a hypothesis'
       - scope: N24/09-wiener-hopf
         meaning: 'the resolvent kernel of a Wiener-Hopf operator, as r(x, y)'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the number of cells of each cuckoo table'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -1883,8 +1883,6 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the load factor \alpha = n/m'
       - scope: D14/12-hardness-of-approximation
         meaning: 'the ratio 0.878567... of the random plane for MAX-CUT'
       - scope: T4/06-curves-finite-fields
@@ -1916,6 +1914,8 @@ symbols:
         meaning: 'in the problem of the wing, the angle between the plate and the stream'
       - scope: P6/10-stochastic-control
         meaning: 'a Markov control, a feedback u_s = \alpha(s, X_s)'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the load factor \alpha = n/m'
 
   # S22 Chapter 11
 
@@ -2930,6 +2930,8 @@ symbols:
         meaning: 'the loss of an action a when theta is the parameter, as L(\theta, a)'
       - scope: D14/02-np-revisited
         meaning: the number of steps in the first r rounds of the simulation, as L(r)
+      - scope: C17/08-conic-programs
+        meaning: 'the map y \mapsto x \circ y of a Jordan algebra, as L(x)'
       - scope: T5/10-positive-characteristic
         meaning: 'the L-function of the quadratic extension of F_q(t) by the square root of g, as L(u, g)'
       - scope: N2/03-curves
@@ -3700,6 +3702,8 @@ symbols:
         meaning: 'the Gibbs law e^{-U}/Z of a Langevin diffusion'
       - scope: C17/07-polyhedra-complexity
         meaning: 'the projection (x, t) \mapsto x of a wedge to its base'
+      - scope: D13/03-order-dimension
+        meaning: 'the sequence of the places in the second list of a realizer, read in the order of the first list'
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -4126,6 +4130,8 @@ symbols:
         meaning: 'the unit ball of \mathbb{C}^n'
       - scope: G26/03-polytopes
         meaning: the Birkhoff polytope of the doubly stochastic n x n matrices
+      - scope: D13/03-order-dimension
+        meaning: 'the subsets of {1, ..., n}, ordered by inclusion'
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -5396,6 +5402,8 @@ symbols:
         meaning: 'the difference between the kernel of a closed curve \Gamma and \frac12 \cot \frac{\sigma - s}{2}, as w(s, \sigma)'
       - scope: G26/02-convex-bodies
         meaning: 'the mean width of a convex body K, as w(K)'
+      - scope: D13/03-order-dimension
+        meaning: 'the width of a poset P, the largest size of an antichain, as w(P)'
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -5756,6 +5764,8 @@ symbols:
         meaning: 'with the upper index k, the sum of A_{n-j}^k a_j over j <= n for a series with the terms a_j'
       - scope: P7/12-convolution-theorem
         meaning: 'the scaled error \sqrt n (T_n - \psi(\theta_0)) of an estimator with the target at \theta_0'
+      - scope: D13/03-order-dimension
+        meaning: 'the standard example with 2n elements: a_i < b_j exactly when i != j'
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -5816,6 +5826,8 @@ symbols:
         scope: D5/02-linear-codes
       - scope: G12/10-compact-classification
         meaning: 'the group of the automorphisms of a root datum R, as Aut(R)'
+      - scope: C17/08-conic-programs
+        meaning: 'the linear bijections g with g K = K of a cone K, as \operatorname{Aut}(K)'
   - latex: 'c_g'
     meaning: conjugation by g, the map x to g x g^(-1)
     concept: conjugate-element
@@ -6048,8 +6060,6 @@ symbols:
     meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the number of bits that a filter writes'
       - scope: C9/05-rsa-encryption
         meaning: the number 256^(k-2) for a modulus of k bytes, in the attack on the padding of PKCS
       - scope: D5/03-hamming-golay
@@ -6088,6 +6098,8 @@ symbols:
         meaning: 'the group of the invertible upper triangular matrices in \mathrm{GL}_n(q)'
       - scope: A15/09-classical-groups
         meaning: 'a nondegenerate alternating or Hermitian form, or the polar form of a quadratic form'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the number of bits that a filter writes'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -7870,8 +7882,6 @@ symbols:
     concept: givens-rotation
     volume: C3
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the number c = m/n of bits per key'
       - scope: P8
         meaning: a small universal constant, which can change from line to line
       - scope: N7/01-banach-spaces
@@ -7917,6 +7927,8 @@ symbols:
         meaning: 'the ratio of the distance of a point to the radius of a disc of charges'
       - scope: G14/11-characteristic-p
         meaning: 'the coefficient of x^{p-1} in f(x)^{(p-1)/2} for a cubic curve y^2 = f(x), the Hasse coefficient'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the number c = m/n of bits per key'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -8183,8 +8195,6 @@ symbols:
     meaning: the regularized upper incomplete gamma function Q(a, x) = 1 - P(a, x)
     volume: P2
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the set of keys with the answer "yes" for the string w, as Q(w)'
       - scope: P5/04-equipartition
         meaning: 'the chance that a standard normal variable exceeds t, as Q(t)'
       - scope: P4/04-mixing-first-look
@@ -8213,6 +8223,8 @@ symbols:
         meaning: 'the solutions of the linear system of Edmonds for the perfect matchings of a graph, as Q(G)'
       - scope: P7/09-multiple-testing
         meaning: 'the tail rate, the chance that a hypothesis is true if its statistic is at least z, as Q(z)'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the set of keys with the answer "yes" for the string w, as Q(w)'
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -8464,6 +8476,8 @@ symbols:
         meaning: 'the strongly minimal set \varphi(\mathfrak{M}, a'') in the model \mathfrak{M}, as D(\mathfrak{M}, a'')'
       - scope: G26/05-brunn-minkowski
         meaning: 'the first variation of the volume of a convex body K in the direction of L, as D(K, L)'
+      - scope: D13/03-order-dimension
+        meaning: 'the set of the elements strictly below x in a poset, as D(x)'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -10571,8 +10585,6 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the margin in r \ge (1 + \varepsilon)n, or the false positive rate of a filter'
       - scope: P8/01-sub-gaussian
         meaning: with an index, independent random signs
       - scope: G13/02-spectrum-of-a-ring
@@ -10609,6 +10621,8 @@ symbols:
         meaning: 'the duality gap of a point of the base polytope of f'
       - scope: G16/10-non-squeezing
         meaning: 'the surplus of the slope over \pi, with \pi + \varepsilon < m'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the margin in r \ge (1 + \varepsilon)n, or the false positive rate of a filter'
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -10955,8 +10969,6 @@ symbols:
     concept: preconditioner
     volume: C3
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the bound n + \varepsilon(u - n) on the size of Q(w)'
       - scope: P7/02-decision-theory
         meaning: 'the law of the data when the parameter is drawn from the prior'
       - scope: C8/01-newton-two-body
@@ -11000,6 +11012,8 @@ symbols:
         meaning: 'the notations a such that all members of K(a) are in W'
       - scope: A15/11-cfsg-classification
         meaning: 'the Monster'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the bound n + \varepsilon(u - n) on the size of Q(w)'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -13253,8 +13267,6 @@ symbols:
     meaning: the probability 1 - p of a failure
     volume: P3
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the ratio q = n/r of keys to cells of one table'
       - scope: G14/07-riemann-roch-surfaces
         meaning: 'the irregularity h^1(X, \mathcal{O}_X) of a surface, and in Section 7.8 the number of elements of a finite field'
         concept: irregularity-of-surface
@@ -13291,6 +13303,8 @@ symbols:
         concept: hopf-constant
       - scope: D9/10-majority-is-stablest
         meaning: 'the quotient of Goemans and Williamson, the cut probability arccos(rho)/pi over (1 - rho)/2, as q(rho)'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the ratio q = n/r of keys to cells of one table'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -13299,8 +13313,6 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the probability that a query for a fixed y \notin S gets the answer "yes"'
       - scope: D14/12-hardness-of-approximation
         meaning: 'the approximation ratio'
       - scope: P7/05-m-estimators
@@ -13370,6 +13382,8 @@ symbols:
       - scope: N15/04-pseudoconvexity
         meaning: 'a defining function of the boundary'
         concept: defining-function-boundary
+      - scope: D15/03-randomized-hashing
+        meaning: 'the probability that a query for a fixed y \notin S gets the answer "yes"'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -13402,8 +13416,6 @@ symbols:
     meaning: the mean of a law
     volume: P3
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the number of cells of a table, or of bits of a Bloom filter'
       - meaning: the mean number of children
         scope: P3/11-martingale-convergence
       - scope: C8/01-newton-two-body
@@ -13428,6 +13440,8 @@ symbols:
         meaning: 'the square root of \omega^2 + 1, as m(\omega)'
       - scope: A15/11-cfsg-classification
         meaning: 'the order of the centralizer of an involution of a finite group'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the number of cells of a table, or of bits of a Bloom filter'
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -14638,8 +14652,6 @@ symbols:
     concept: kepler-problem
     volume: C8
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the number of functions of a Bloom filter'
       - scope: C8/05-symmetry-noether
         meaning: the degree of a homogeneous potential energy; also the constant of the Kepler potential
       - scope: T5
@@ -14659,6 +14671,8 @@ symbols:
         concept: weakly-singular-kernel
       - scope: C7/10-lp-rounding
         meaning: 'the largest size of a set, and in Section 10.6 the number of different ends'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the number of functions of a Bloom filter'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -15116,8 +15130,6 @@ symbols:
     meaning: a vector field on the configuration space, the generator of a one-parameter group
     volume: C8
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the number of bits of a Bloom filter that remain 0'
       - scope: P4/13-donsker
         meaning: 'a random element of C[0, 1]'
       - scope: N16/06-continued-fraction-digits
@@ -15127,6 +15139,8 @@ symbols:
       - scope: N24/08-riemann-hilbert
         meaning: 'the canonical solution of a homogeneous Riemann-Hilbert problem, with the limits X^+ and X^- on \Gamma'
         concept: canonical-solution-rh
+      - scope: D15/03-randomized-hashing
+        meaning: 'the number of bits of a Bloom filter that remain 0'
   - latex: 'h_s'
     meaning: a one-parameter group of maps of the configuration space, with the parameter s
     volume: C8
@@ -17798,6 +17812,8 @@ symbols:
     local:
       - scope: N20/02-lipschitz-functions
         meaning: the cube with the center of the cube Q and 5/4 times its side
+      - scope: D13/03-order-dimension
+        meaning: 'the reverse of a linear order Q'
   - latex: 'NF'
     meaning: the nontangential maximal function of a function F on the half-space
     concept: carleson-measure
@@ -20034,6 +20050,8 @@ symbols:
       - scope: G24/07-lengths-sines
         meaning: 'the isogonal conjugate of a point P off the side lines of a triangle, as P^*'
         concept: isogonal-conjugate
+      - scope: D13/03-order-dimension
+        meaning: 'the dual of a poset P, with each relation reversed'
   - latex: 'P_\theta^T'
     meaning: 'the law of the statistic T under P_\theta'
     volume: P7
@@ -22193,12 +22211,12 @@ symbols:
     meaning: 'the group of the upper triangular matrices with ones on the diagonal in \mathrm{GL}_n(q)'
     volume: A15
     local:
-      - scope: D15/03-randomized-hashing
-        meaning: 'the set of all keys'
       - scope: P6/10-stochastic-control
         meaning: 'the control set, a closed subset of \mathbb{R}^k'
       - scope: P6/12-feynman-kac
         meaning: 'the potential of a Langevin diffusion'
+      - scope: D15/03-randomized-hashing
+        meaning: 'the set of all keys'
   - latex: '\mathrm{P}\Gamma\mathrm{L}_2(.)'
     meaning: 'the group generated by \mathrm{PGL}_2(q) and the map x to x^p on the projective line over the field with q elements'
     volume: A15
@@ -22669,6 +22687,15 @@ symbols:
     meaning: 'the bit size of a rational number, vector or matrix r, as \operatorname{size}(r)'
     concept: bit-length-linear-program
     volume: C17
+  # C17 Convex Analysis, Chapter 8
+  - latex: '\mathbb{L}^{.}'
+    meaning: 'the Lorentz cone of the pairs (x, t) in R^n x R with \lVert x \rVert \le t, as \mathbb{L}^{n+1}'
+    concept: lorentz-cone
+    volume: C17
+  - latex: 'K_{\exp}'
+    meaning: 'the exponential cone, the closure of the set of the (x, y, z) with y > 0 and y e^{x/y} \le z'
+    concept: exponential-cone
+    volume: C17
   # F10 Topos Theory, Chapter 1
   - latex: 'f_!'
     meaning: 'the left adjoint of f^* for a functor f between small categories'
@@ -22912,6 +22939,19 @@ symbols:
     meaning: the bound of the layer i on \nu_i
     concept: layered-induction
     volume: D15
+  # D13 Posets, Lattices and Matroids, Chapter 3
+  - latex: 'P - x'
+    meaning: 'the subposet of a poset P on the elements other than x, as P - x'
+    concept: partial-order
+    volume: D13
+  - latex: 'D_z'
+    meaning: 'the elements of an antichain A strictly below an element z outside A, as D_z'
+    concept: antichain
+    volume: D13
+  - latex: 'U_z'
+    meaning: 'the elements of an antichain A strictly above an element z outside A, as U_z'
+    concept: antichain
+    volume: D13
   # D15 Randomized Algorithms, Chapter 3
   - latex: 'g_{a,b}'
     meaning: 'the affine map g_{a,b}(x) = ax + b in \mathbb{F}_p'

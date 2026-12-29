@@ -1,0 +1,13 @@
+key: scheiderer2018
+type: article
+authors: [Claus Scheiderer]
+title: Spectrahedral Shadows
+journal: SIAM Journal on Applied Algebra and Geometry
+volume: 2
+number: 1
+year: 2018
+pages: 26-44
+doi: 10.1137/17M1118981
+arxiv: "1612.07048"
+open: true
+note: "Proves that the cone of nonnegative forms of degree 2d in n variables is a spectrahedral shadow only when it equals the cone of sums of squares (Corollary 4.25), and so disproves the conjecture of Helton and Nie that every convex semialgebraic set is a spectrahedral shadow."

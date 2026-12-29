@@ -13,7 +13,8 @@ chapters:
   - 05-monotone-operators
   - 06-variational-analysis
   - 07-polyhedra-complexity
+  - 08-conic-programs
 source: content/C17-convex-analysis/volume.yaml
-source_hash: "34f8803c"
+source_hash: "565f66ee"
 translator: agent
 reviewed_by: ""

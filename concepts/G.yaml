@@ -1674,6 +1674,7 @@
     vi: []
   home: G2/08-projective-plane/05-rpp-desargues-pappus
   prerequisites: [projective-plane, field]
+  first_met: G24/12-pascal-feuerbach/01-pbf-pascal
 # G2 Classical Geometry, Chapter 10: The hyperboloid model and the Lorentz group.
 - id: lorentz-form
   term:
@@ -2158,6 +2159,7 @@
     vi: []
   home: G2/09-projective-maps/06-pmap-pascal
   prerequisites: [projective-conic]
+  first_met: G24/12-pascal-feuerbach/01-pbf-pascal
 
 # G2 Classical Geometry, Chapter 2: Isometries of the plane.
 # euclidean-isometry is the isometry of the Euclidean plane; N3 homes isometry of metric spaces, which is not in the closure of G2.
@@ -3340,6 +3342,7 @@
     en: [circle inversion]
     vi: []
   home: G2/11-disc-half-plane/01-pdh-inversion
+  first_met: G24/10-circle-inversion/01-ivc-map
   prerequisites: [circle, complex-plane]
 - id: generalized-circle
   term:
@@ -14622,6 +14625,25 @@
     vi: [các tứ giác điều hòa]
   home: G24/11-poles-polars/03-plh-quadrilateral
   prerequisites: [cyclic-quadrilateral, projective-cross-ratio, harmonic-quadruple]
+# G24 Olympiad Geometry, Chapter 12: Pascal, Brianchon and Feuerbach.
+- id: brianchon-theorem
+  term:
+    en: Brianchon's theorem
+    vi: định lý Brianchon
+  forms:
+    en: [theorem of Brianchon]
+    vi: []
+  home: G24/12-pascal-feuerbach/02-pbf-brianchon
+  prerequisites: [pascal-theorem, pole-and-polar, tangent-to-circle]
+- id: feuerbach-point
+  term:
+    en: Feuerbach point
+    vi: điểm Feuerbach
+  forms:
+    en: [Feuerbach points]
+    vi: []
+  home: G24/12-pascal-feuerbach/03-pbf-feuerbach
+  prerequisites: [nine-point-circle, incircle, excircle]
 
 # G26 Convex Geometry, Chapter 1: The theorems of Carathéodory, Radon and Helly.
 
