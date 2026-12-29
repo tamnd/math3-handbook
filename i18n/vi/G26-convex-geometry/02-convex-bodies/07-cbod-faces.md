@@ -20,7 +20,7 @@ Giới hạn này tồn tại theo @prop:cbod-directional. Viết $h = h_K$. N�
 
 Với bất đẳng thức kia, lấy $t > 0$ đủ nhỏ để $u + tv \ne 0$, và lấy một điểm $x_t \in F(K, u + tv)$. Khi đó
 $$ h(u + tv) = \langle x_t, u \rangle + t \langle x_t, v \rangle \le h(u) + t \langle x_t, v \rangle . $$
-Lấy $t_k \downarrow 0$ sao cho $x_{t_k}$ hội tụ đến một điểm $x \in K$. Khi đó $\langle x, u \rangle = \lim h(u + t_k v) = h(u)$, vì $h$ liên tục, nên $x \in F(K, u)$. Công thức hiển thị cuối cùng cho $h'(u; v) \le \langle x, v \rangle \le h_{F(K, u)}(v)$.
+Lấy $t_k \downarrow 0$ sao cho $x_{t_k}$ hội tụ tới một điểm $x \in K$. Khi đó $\langle x, u \rangle = \lim h(u + t_k v) = h(u)$, vì $h$ liên tục, nên $x \in F(K, u)$. Công thức hiển thị cuối cùng cho $h'(u; v) \le \langle x, v \rangle \le h_{F(K, u)}(v)$.
 :::
 
 ::: corollary cor:cbod-face-sum (Các mặt của một tổng) {lean="none: Mathlib không có hàm tựa của vật thể lồi"}
