@@ -1,0 +1,31 @@
+---
+title: The Minkowski problem
+---
+
+Take five vectors in the plane with the sum $0$. Sort them by their angles and put them one after the other, the tail of each at the head of the one before. The path closes, and it is the boundary of a convex pentagon. The lengths of the edges and the directions of their outer normals come from the vectors and from nothing else. So a convex polygon is fixed, up to a translation, by its edges as vectors.
+
+In space, a convex polytope has facets, and each facet has an area and a unit outer normal. Minkowski asked which lists of normals and areas come from a polytope, and he gave the answer in 1897. The areas times the normals must add up to $0$, and the normals must not lie in a closed half of the sphere. These two conditions are also sufficient, and the polytope is unique up to a translation.
+
+For a general convex body $K$ the list of facets becomes the surface area measure $S_K$ of Chapter 6. The Minkowski problem asks which measures on the sphere are surface area measures. This chapter gives the full answer. A finite measure $\mu$ on $S^{n-1}$ is $S_K$ for a body $K$ with interior points exactly when $\int u \, d\mu(u) = 0$ and $\mu$ is not concentrated on a great subsphere. Then $K$ is unique up to a translation.
+
+The proofs use the tools of the earlier chapters. Uniqueness comes from Minkowski's first inequality and its case of equality. Existence for polytopes comes from a problem of maximum: among the polytopes with the given normals, take the one with the largest volume for a fixed value of a linear function of the support numbers. The method of Lagrange then gives the right areas. Existence for general measures comes from approximation by polytopes, the selection theorem of Blaschke and the weak continuity of $S_K$.
+
+The second half of the chapter turns to central symmetry. The projection body $\Pi K$ has the support function $u \mapsto |K|u^\perp|_{n-1}$, the area of the shadow of $K$ in the direction $u$. Its support function is the cosine transform of $S_K$. We prove that the cosine transform of an even measure determines the measure, with integrals of derivatives of a Gaussian function and with no harmonic analysis. From this comes Alexandrov's theorem: a centrally symmetric body is fixed by the areas of its shadows. The same result describes the zonoids. The last section computes $S_K$ for smooth bodies, where its density is the reciprocal of the Gauss curvature, and states the regularity theorem of Cheng and Yau.
+
+## Goals
+
+After this chapter you can:
+
+- compute the surface area measure of polygons, polytopes and simple curved bodies, and check the two necessary conditions;
+- prove that a body with interior points is fixed by its surface area measure, up to a translation;
+- construct the polytope with given normals and areas by a problem of maximum, and compute it with a program;
+- prove the existence theorem for general measures, form Blaschke sums and prove the inequality of Kneser and Süss;
+- prove that the cosine transform of an even measure determines the measure, and decide whether a body is a zonoid;
+- compute projection bodies and prove Alexandrov's projection theorem;
+- compute the density of $S_K$ for smooth bodies from the support function and from the Gauss curvature.
+
+## Prerequisites
+
+From Chapter 2 of this book you need support functions and their rules (@def:cbod-support-function, @thm:cbod-support, @prop:cbod-support-rules), the distance of bodies (@prop:cbod-metric, @prop:cbod-volume), the selection theorem of Blaschke (@thm:cbod-blaschke), approximation by polytopes and by smooth bodies (@thm:cbod-polytopes, @thm:cbod-smooth-approximation, @def:cbod-smooth-body) and the faces of a body (@cor:cbod-gradient). From Chapter 3 you need facets and zonotopes (@thm:pltp-facets, @def:pltp-zonotope). From Chapter 6 you need mixed volumes and their rules (@thm:mixv-rules, @thm:mixv-first), the area measures (@thm:mixv-area-measure, @def:mixv-area-measure, @prop:mixv-ball-measure, @prop:mixv-flat, @lem:mixv-rotation-measure), the facets of a polytope (@prop:mixv-cone-formula, @prop:mixv-closed), Cauchy's formula (@thm:mixv-cauchy) and smooth bodies (@thm:mixv-smooth). From Chapter 8 you need the surface area of a body (@def:isym-surface-area), and from Chapter 10 the word zonoid (@sec:plbd-cases).
+
+From N2 you need the method of Lagrange (@thm:lagrange-one-constraint) and the inverse function theorem (@thm:inverse-function). From N3 you need the theorem of Stone and Weierstrass (@thm:sw-stone-weierstrass). From N6 you need the theorems of Tonelli and Fubini (@thm:fub-tonelli, @thm:fub-fubini), dominated convergence (@thm:mct-dominated), polar coordinates and the Gaussian integral (@thm:cvar-polar, @prop:cvar-gaussian, @prop:cvar-sphere-area), and the theorem of Riesz with weak convergence (@thm:rmk-riesz, @thm:rmk-regular, @def:rmk-weak-convergence).
