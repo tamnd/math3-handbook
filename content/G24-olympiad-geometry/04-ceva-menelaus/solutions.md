@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:cev-lines
 1. The point $D$ is on $BC$ and on the fourth line. If $D = B$, then $B$ is on the lines $AB$, $BC$ and the fourth line, and three of the lines pass through one point. In the same way $D \ne C$.
-2. $CA \parallel C'A'$. This is (c) of @thm:cev-desargues with the letters moved on by one.
+2. $CA \parallel C'A'$. This is (c) of @thm:cev-desargues with the letters moved on by two.
 3. The first paragraph. The lines $OA$ and $OB$ are not different, so the triangles are not in perspective from $O$, and $OAB$ is not a triangle. Also $AB = A'B'$, so the pair $AB$, $A'B'$ does not meet at one point.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.75pt" height="246.23pt" viewBox="0 0 215.75 246.23">
 <!-- figure g24-cyq-reflect from figs/G24/g24-cyq-reflect.py, function picture; fig:cyq-reflect -->
-<metadata id="m3-figure">{"name": "g24-cyq-reflect", "source": "figs/G24/g24-cyq-reflect.py", "function": "picture", "labels": ["fig:cyq-reflect"], "sha256": "b7f3aa5ff061ce4e6feddc7fdec825126c88f4b7aa33a99d179059a50cf45853", "alt": "An acute triangle ABC inside its circumcircle with centre O. The orthocentre H is joined to its three mirror images in the side lines: H_a below BC, H_b beyond CA and H_c beyond AB, and all three lie on the circumcircle. The point H' is the mirror image of H in the midpoint M of BC; it lies on the circle opposite to A, and the diameter AH' passes through O. A dashed circle through B, H and C has the same size as the circumcircle."}</metadata>
+<metadata id="m3-figure">{"name": "g24-cyq-reflect", "source": "figs/G24/g24-cyq-reflect.py", "function": "picture", "labels": ["fig:cyq-reflect"], "sha256": "2ce618d8ef95bea4004c12c49fc462ca546d14a8afea573ecccf71ad0e1909fb", "alt": "An acute triangle ABC inside its circumcircle with centre O. The orthocentre H is joined to its three mirror images in the side lines: H_a below BC, H_b beyond CA and H_c beyond AB, and all three lie on the circumcircle. The point H' is the mirror image of H in the midpoint M of BC; it lies on the circle opposite to A, and the diameter AH' passes through O. A dashed circle through B, H and C has the same size as the circumcircle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

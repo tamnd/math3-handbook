@@ -38,6 +38,8 @@ Let $A_1$, $B_1$, $C_1$ be the midpoints of $AH$, $BH$, $CH$.
 Let $N$ be the midpoint of $OH$. The nine points $M_a$, $M_b$, $M_c$, $D$, $E$, $F$, $A_1$, $B_1$, $C_1$ lie on the circle with the centre $N$ and the radius $\tfrac12 R$. The segments $M_a A_1$, $M_b B_1$, $M_c C_1$ are diameters of this circle.
 :::
 
+@fig:tcc-nine-point shows this circle for an obtuse triangle.
+
 ::: figure fig:tcc-nine-point {fig=g24-tcc-nine-point width=0.6}
 An obtuse triangle. The centre $N$ of the nine-point circle is the midpoint of $OH$, and $G$ is on the same line. The dashed segment from $M_a$ to $A_1$ is a diameter, and the foot $D$ sees it at a right angle.
 :::

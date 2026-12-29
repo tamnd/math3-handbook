@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="191.26pt" height="226.45pt" viewBox="0 0 191.26 226.45">
 <!-- figure g24-cyq-antiparallel from figs/G24/g24-cyq-antiparallel.py, function antiparallel; fig:cyq-antiparallel -->
-<metadata id="m3-figure">{"name": "g24-cyq-antiparallel", "source": "figs/G24/g24-cyq-antiparallel.py", "function": "antiparallel", "labels": ["fig:cyq-antiparallel"], "sha256": "5812028b8b176a069da2f5f3854b7d54161520cf85f1948d184cad583ac280c3", "alt": "A triangle ABC with its circumcircle. A second circle passes through B and C and crosses the side AB at P and the side AC at Q. The segment PQ is drawn thick. The tangent t to the circumcircle at A is parallel to PQ. Equal single arcs mark the angle APQ and the angle ACB. From A, the line to the circumcentre O crosses PQ at a right angle, and the altitude AD meets BC at a right angle. Equal double arcs mark the angle BAD and the angle OAC."}</metadata>
+<metadata id="m3-figure">{"name": "g24-cyq-antiparallel", "source": "figs/G24/g24-cyq-antiparallel.py", "function": "antiparallel", "labels": ["fig:cyq-antiparallel"], "sha256": "72b36f439a2e776623f3f4ddb1d6887f8ba0f40e6eb708a099b017d85b5bb694", "alt": "A triangle ABC with its circumcircle. A second circle passes through B and C and crosses the side AB at P and the side AC at Q. The segment PQ is drawn thick. The tangent t to the circumcircle at A is parallel to PQ. Equal single arcs mark the angle APQ and the angle ACB. From A, the line to the circumcentre O crosses PQ at a right angle, and the altitude AD meets BC at a right angle. Equal double arcs mark the angle BAD and the angle OAC."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

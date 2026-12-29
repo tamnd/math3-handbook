@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.42pt" height="169pt" viewBox="0 0 369.42 169">
 <!-- figure g24-cyq-orthic from figs/G24/g24-cyq-orthic.py, function orthic; fig:cyq-orthic -->
-<metadata id="m3-figure">{"name": "g24-cyq-orthic", "source": "figs/G24/g24-cyq-orthic.py", "function": "orthic", "labels": ["fig:cyq-orthic"], "sha256": "c0d021994e303bfb4a3e15454aefcc7f600a2da4596333ff118956cf009407f2", "alt": "Two panels. (a) An acute triangle ABC with grey altitudes AD, BE, CF through H and the orthic triangle DEF drawn thick. At each vertex of DEF two equal arcs show that the altitude halves the angle, so H is the centre of the circle inside DEF. (b) A triangle with an obtuse angle at A; the feet E and F lie beyond A and H is above A, outside. The orthic triangle DEF contains A, and the equal arcs at D, E and F show that AD, AE and AF halve its angles."}</metadata>
+<metadata id="m3-figure">{"name": "g24-cyq-orthic", "source": "figs/G24/g24-cyq-orthic.py", "function": "orthic", "labels": ["fig:cyq-orthic"], "sha256": "36f000eec30874128ceabbf424dffb6a45e16d0ddbeb1e64c7b597918644769f", "alt": "Two panels. (a) An acute triangle ABC with grey altitudes AD, BE, CF through H and the orthic triangle DEF drawn thick. At each vertex of DEF two equal arcs show that the altitude halves the angle, so H is the centre of the circle inside DEF. (b) A triangle with an obtuse angle at A; the feet E and F lie beyond A and H is above A, outside. The orthic triangle DEF contains A, and the equal arcs at D, E and F show that AD, AE and AF halve its angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

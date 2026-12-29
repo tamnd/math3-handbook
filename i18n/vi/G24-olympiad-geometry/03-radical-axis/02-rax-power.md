@@ -1,7 +1,7 @@
 ---
 title: "Phương tích của một điểm"
 source: content/G24-olympiad-geometry/03-radical-axis/02-rax-power.md
-source_hash: "630a4c4c"
+source_hash: "96ee1bff"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,8 @@ Phương tích âm khi $P$ nằm bên trong $\Gamma$, bằng không khi $P$ nằ
 Cho $\Gamma$ là một đường tròn, $P$ là một điểm, và $\ell$ là một đường thẳng đi qua $P$ và có điểm chung với $\Gamma$. Nếu $\ell$ cắt $\Gamma$ tại hai điểm $A$ và $B$, hoặc nếu $\ell$ tiếp xúc với $\Gamma$ tại một điểm $A$ và ta đặt $B = A$, thì
 $$ \overline{PA} \cdot \overline{PB} = \operatorname{pow}(P, \Gamma) . $$
 :::
+
+@fig:rax-power cho thấy một điểm $P$ nằm bên trong và một điểm $P$ nằm bên ngoài đường tròn.
 
 ::: figure fig:rax-power {fig=g24-rax-power width=0.9}
 (a) Khi $P$ nằm bên trong, $P$ nằm giữa $A$ và $B$ và tích là số âm. (b) Khi $P$ nằm bên ngoài, cát tuyến và tiếp tuyến cho cùng một số dương. Chân $F$ của đường vuông góc kẻ từ $O$ là trung điểm của dây cung.

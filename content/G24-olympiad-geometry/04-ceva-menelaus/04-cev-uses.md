@@ -34,7 +34,7 @@ $$ \frac{\lvert BX \rvert}{\lvert XC \rvert} \cdot \frac{\lvert CY \rvert}{\lver
 The three ratios are positive, so this is the product of @eq:cev-ceva.
 :::
 
-If the angle $C$ is right, (c) fails as it stands: the feet from $A$ and from $B$ are both $C$ (@lem:dan-foot (b)), and Ceva's theorem does not apply. The altitudes from $A$ and $B$ are then the lines $AC$ and $BC$, and all three altitudes pass through $C$.
+If the angle $C$ is right, the proof of (c) fails as it stands: the feet from $A$ and from $B$ are both $C$ (@lem:dan-foot (b)), and Ceva's theorem does not apply. The altitudes from $A$ and $B$ are then the lines $AC$ and $BC$, and all three altitudes pass through $C$.
 
 ::: definition def:cev-gergonne (Gergonne point) {lean="none: G24 writes no Lean; the point is defined by part (d) of the proposition"}
 The common point of the lines $AX$, $BY$, $CZ$ of @prop:cev-centres (d) is the **Gergonne point** of the triangle $ABC$.

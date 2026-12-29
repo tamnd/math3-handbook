@@ -14,6 +14,8 @@ $$ \lvert LB \rvert = \lvert LC \rvert = \lvert LI \rvert . $$
 The line $AI$ meets $\Gamma$ at $A$ and $L$ only.
 :::
 
+In @fig:cyq-arc-midpoint the three equal lengths are radii of one circle with the centre $L$.
+
 ::: figure fig:cyq-arc-midpoint {fig=g24-cyq-arc-midpoint width=0.55}
 The bisector of the angle at $A$ meets the circumcircle again at $L$, the midpoint of the arc $BC$. The circle with the centre $L$ passes through $B$, $I$ and $C$. Every point $P$ of this circle inside the triangle sees $BC$ at the same angle as $I$.
 :::

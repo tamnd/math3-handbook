@@ -1,7 +1,7 @@
 ---
 title: "Độ dài đại số"
 source: content/G24-olympiad-geometry/03-radical-axis/01-rax-directed-lengths.md
-source_hash: "51bac3a9"
+source_hash: "3310151c"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,8 @@ Một điểm $P$ của đường thẳng $AB$ chia đoạn thẳng $AB$ thành 
 Cho $A \ne B$ là hai điểm của một đường thẳng $\ell$. Với mỗi điểm $P$ của $\ell$ khác $B$, đặt $r(P) = \overline{AP} / \overline{PB}$. Khi đó $r$ nhận mọi giá trị thực trừ $-1$, và nhận mỗi giá trị tại đúng một điểm. Ngoài ra, $r(P) > 0$ khi và chỉ khi $P$ nằm giữa $A$ và $B$, còn $r(P) < -1$ khi và chỉ khi $B$ nằm giữa $A$ và $P$.
 :::
 
+@fig:rax-signed-ratio cho thấy dấu của $r$ trên đường thẳng và đồ thị của $r$.
+
 ::: figure fig:rax-signed-ratio {fig=g24-rax-signed-ratio width=0.95}
 (a) Dấu của $r(P)$ trên ba phần của đường thẳng $AB$. (b) Đồ thị của $r$ với $A$ ở số $0$ và $B$ ở số $1$. Đồ thị không bao giờ gặp đường thẳng nét đứt ở độ cao $-1$.
 :::
@@ -68,7 +70,7 @@ Cho $M$ là trung điểm của đoạn thẳng $AB$, và $P$ là một điểm 
 $$ \overline{PA} \cdot \overline{PB} = \overline{PM}^2 - \overline{MA}^2 . $$
 :::
 
-*Từ hình vẽ đến ý tưởng.* Hãy vẽ $P$ bên ngoài đoạn thẳng, rồi vẽ $P$ bên trong đoạn thẳng. Trong cả hai hình, $\lvert PA \rvert$ và $\lvert PB \rvert$ khác $\lvert PM \rvert$ một lượng $\lvert MA \rvert$, với dấu khác nhau. Điều này gợi ý một hiệu của hai bình phương, và độ dài đại số gộp hai hình vẽ thành một phép tính.
+*Từ hình vẽ đến ý tưởng.* Hãy vẽ $P$ bên ngoài đoạn thẳng, rồi vẽ $P$ bên trong đoạn thẳng. Khi $P$ nằm bên ngoài, $\lvert PA \rvert$ và $\lvert PB \rvert$ là $\lvert PM \rvert - \lvert MA \rvert$ và $\lvert PM \rvert + \lvert MA \rvert$, theo một thứ tự nào đó. Khi $P$ nằm bên trong, chúng là $\lvert MA \rvert - \lvert PM \rvert$ và $\lvert MA \rvert + \lvert PM \rvert$. Mỗi tích là một hiệu của hai bình phương, và độ dài đại số gộp hai hình vẽ thành một phép tính.
 
 ::: proof
 Vì $M$ là trung điểm, $\overline{MB} = \overline{AM} = -\overline{MA}$. Theo quy tắc (b) của @lem:rax-directed-rules, $\overline{PA} = \overline{PM} + \overline{MA}$ và $\overline{PB} = \overline{PM} + \overline{MB} = \overline{PM} - \overline{MA}$. Tích của hai vế phải là $\overline{PM}^2 - \overline{MA}^2$.

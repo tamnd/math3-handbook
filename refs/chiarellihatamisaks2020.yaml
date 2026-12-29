@@ -1,0 +1,12 @@
+key: chiarellihatamisaks2020
+type: article
+authors: [John Chiarelli, Pooya Hatami, Michael Saks]
+title: An asymptotically tight bound on the number of relevant variables in a bounded degree Boolean function
+journal: Combinatorica
+volume: 40
+number: 2
+year: 2020
+pages: 237-244
+doi: 10.1007/s00493-019-4136-7
+open: false
+note: Proves that a Boolean function of degree d depends on at most a constant times 2^d variables, which is tight up to the constant.

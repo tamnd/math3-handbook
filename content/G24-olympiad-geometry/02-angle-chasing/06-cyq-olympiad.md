@@ -10,6 +10,8 @@ The last problem of the chapter needs the first two habits of @sec:cyq-method.
 Let $ABCDE$ be a convex pentagon with $\lvert BC \rvert = \lvert DE \rvert$. A point $T$ inside the pentagon satisfies $\lvert TB \rvert = \lvert TD \rvert$, $\lvert TC \rvert = \lvert TE \rvert$ and $\angle ABT = \angle TEA$. The line $AB$ meets the lines $CD$ and $CT$ at $P$ and $Q$, and the points $P$, $B$, $A$, $Q$ lie on their line in this order. The line $AE$ meets the lines $CD$ and $DT$ at $R$ and $S$, and the points $R$, $E$, $A$, $S$ lie on their line in this order. Prove that $P$, $S$, $Q$, $R$ lie on a circle.
 :::
 
+@fig:cyq-imo2022 shows such a pentagon with the points in the given order.
+
 ::: figure fig:cyq-imo2022 {fig=g24-cyq-imo2022 width=0.6}
 The figure of @ex:cyq-imo2022. The circle through $P$, $S$, $Q$, $R$ is the claim. The dashed circle through $C$, $D$, $Q$, $S$ is the bridge.
 :::

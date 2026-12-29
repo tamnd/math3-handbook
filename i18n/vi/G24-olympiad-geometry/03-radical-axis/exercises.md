@@ -41,7 +41,7 @@ Hai đường tròn có tâm khác nhau, và $h$ là một số. Chứng minh r�
 :::
 
 ::: exercise exr:rax-construct-axis {level=3}
-Hai đường tròn có tâm khác nhau không có điểm chung. Hãy dựng trục đẳng phương của chúng bằng thước và compa, và chứng minh rằng cách dựng là đúng.
+Cho hai đường tròn có tâm khác nhau và không có điểm chung. Hãy dựng trục đẳng phương của chúng bằng thước và compa, và chứng minh rằng cách dựng là đúng.
 :::
 
 ::: exercise exr:rax-equal-powers-three {level=3}

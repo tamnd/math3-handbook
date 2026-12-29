@@ -14,7 +14,7 @@ Recall the complete quadrilateral of Chapter 2 (@def:cyq-complete-quadrilateral)
 The midpoints of the three diagonals of a complete quadrilateral lie on one line.
 :::
 
-This line is the *Newton line* of the complete quadrilateral.
+This line is the *Newton line* of the complete quadrilateral. @fig:cev-newton shows it with the three midpoints.
 
 ::: figure fig:cev-newton {fig=g24-cev-newton width=0.62}
 The four lines $BC$, $CA$, $AB$ and $DEF$. The diagonals $AD$, $BE$, $CF$ have the midpoints $L$, $M$, $N$, and these lie on one line. The points $A'$, $B'$, $C'$ are the midpoints of the sides of $ABC$.
@@ -48,6 +48,8 @@ Let the triangles $ABC$ and $A'B'C'$ be in perspective from a point $O$. Then $B
 
 (c) If $BC \parallel B'C'$ and $CA \parallel C'A'$, then $AB \parallel A'B'$.
 :::
+
+@fig:cev-desargues shows part (a).
 
 ::: figure fig:cev-desargues {fig=g24-cev-desargues width=0.62}
 The triangles $ABC$ and $A'B'C'$ are in perspective from $O$. The pairs of corresponding side lines meet at $X$, $Y$, $Z$, which lie on one line.

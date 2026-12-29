@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.71pt" height="147.52pt" viewBox="0 0 341.71 147.52">
 <!-- figure g24-rax-power from figs/G24/g24-rax-power.py, function power_fig; fig:rax-power -->
-<metadata id="m3-figure">{"name": "g24-rax-power", "source": "figs/G24/g24-rax-power.py", "function": "power_fig", "labels": ["fig:rax-power"], "sha256": "3acc4f9f5ea4e143e1ad26dfb4c311a0ae1c7b09bc839e720ca6685c845eefa6", "alt": "Hai hình, mỗi hình có một đường tròn tâm O. (a) Một điểm P bên trong đường tròn và một dây cung AB đi qua P; đường vuông góc kẻ từ O cắt dây cung tại trung điểm F của nó, với dấu góc vuông. (b) Một điểm P bên ngoài đường tròn; một đường thẳng đi từ P cắt đường tròn tại A rồi tại B, với chân F của đường vuông góc kẻ từ O nằm giữa hai điểm này; một đường thẳng thứ hai đi từ P tiếp xúc với đường tròn tại T, và bán kính OT vuông góc với PT."}</metadata>
+<metadata id="m3-figure">{"name": "g24-rax-power", "source": "figs/G24/g24-rax-power.py", "function": "power_fig", "labels": ["fig:rax-power"], "sha256": "c4f4332b82354912dcfb9a28d83a877d29cca9dd6fb9f5eda567b7fe86e8c4e5", "alt": "Hai hình, mỗi hình có một đường tròn tâm O. (a) Một điểm P bên trong đường tròn và một dây cung AB đi qua P; đường vuông góc kẻ từ O cắt dây cung tại trung điểm F của nó, với dấu góc vuông. (b) Một điểm P bên ngoài đường tròn; một đường thẳng đi từ P cắt đường tròn tại A rồi tại B, với chân F của đường vuông góc kẻ từ O nằm giữa hai điểm này; một đường thẳng thứ hai đi từ P tiếp xúc với đường tròn tại T, và bán kính OT vuông góc với PT."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

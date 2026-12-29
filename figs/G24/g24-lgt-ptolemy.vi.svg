@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.98pt" height="151.6pt" viewBox="0 0 298.98 151.6">
 <!-- figure g24-lgt-ptolemy from figs/G24/g24-lgt-ptolemy.py, function ptolemy; fig:lgt-ptolemy -->
-<metadata id="m3-figure">{"name": "g24-lgt-ptolemy", "source": "figs/G24/g24-lgt-ptolemy.py", "function": "ptolemy", "labels": ["fig:lgt-ptolemy"], "sha256": "d31d1b08f980c91fc755f372ec89fc88f14d29968af19f69985108ff0968a3c9", "alt": "Hai hình. (a) Một đường tròn có bốn điểm A, B, C, D theo thứ tự này, tứ giác ABCD, và hai đường chéo AC và BD được tô màu. (b) Tam giác ABC trong đường tròn ngoại tiếp nét đứt, và một điểm D nằm bên trong tam giác. Các đoạn thẳng kẻ từ D vuông góc với BC, CA, AB lần lượt tại D_a, D_b, D_c, và ba chân này tạo thành một tam giác có các cạnh được tô màu."}</metadata>
+<metadata id="m3-figure">{"name": "g24-lgt-ptolemy", "source": "figs/G24/g24-lgt-ptolemy.py", "function": "ptolemy", "labels": ["fig:lgt-ptolemy"], "sha256": "d31d1b08f980c91fc755f372ec89fc88f14d29968af19f69985108ff0968a3c9", "alt": "Hai hình. (a) Một đường tròn có bốn điểm A, B, C, D theo thứ tự này, tứ giác ABCD, và hai đường chéo AC và BD được tô màu. (b) Tam giác ABC trong đường tròn ngoại tiếp nét đứt, và một điểm D nằm bên trong tam giác. Các đoạn thẳng kẻ từ D vuông góc với BC, CA, AB lần lượt tại D_a, D_b, D_c, và ba chân này tạo thành tam giác thùy túc, có các cạnh được tô màu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

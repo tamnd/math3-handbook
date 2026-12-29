@@ -1,0 +1,12 @@
+key: borweinlewis1992
+type: article
+authors: [J. M. Borwein, A. S. Lewis]
+title: "Partially finite convex programming, Part I: Quasi relative interiors and duality theory"
+journal: Mathematical Programming
+volume: 57
+number: 1-3
+year: 1992
+pages: 15-48
+doi: 10.1007/BF01581072
+open: false
+note: Studies the quasi relative interior of a convex set and its use in the duality theory of partially finite convex programs. Verified through the Crossref record and zbMATH (Zbl 0778.90049); the abstract was not open to us.

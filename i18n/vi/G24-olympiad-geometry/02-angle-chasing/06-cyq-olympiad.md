@@ -1,7 +1,7 @@
 ---
-title: "Một bài toán olympic"
+title: "Một bài toán Olympic"
 source: content/G24-olympiad-geometry/02-angle-chasing/06-cyq-olympiad.md
-source_hash: "137e8b11"
+source_hash: "1aa09024"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,8 @@ Bài toán cuối của chương cần hai thói quen đầu của @sec:cyq-meth
 ::: example ex:cyq-imo2022 (IMO 2022, Bài 4)
 Cho $ABCDE$ là một hình ngũ giác lồi với $\lvert BC \rvert = \lvert DE \rvert$. Một điểm $T$ nằm bên trong ngũ giác thỏa mãn $\lvert TB \rvert = \lvert TD \rvert$, $\lvert TC \rvert = \lvert TE \rvert$ và $\angle ABT = \angle TEA$. Đường thẳng $AB$ cắt các đường thẳng $CD$ và $CT$ tại $P$ và $Q$, và các điểm $P$, $B$, $A$, $Q$ nằm trên đường thẳng đó theo thứ tự này. Đường thẳng $AE$ cắt các đường thẳng $CD$ và $DT$ tại $R$ và $S$, và các điểm $R$, $E$, $A$, $S$ nằm trên đường thẳng đó theo thứ tự này. Chứng minh rằng $P$, $S$, $Q$, $R$ cùng nằm trên một đường tròn.
 :::
+
+@fig:cyq-imo2022 cho thấy một ngũ giác như thế với các điểm theo đúng thứ tự đã cho.
 
 ::: figure fig:cyq-imo2022 {fig=g24-cyq-imo2022 width=0.6}
 Hình vẽ của @ex:cyq-imo2022. Đường tròn đi qua $P$, $S$, $Q$, $R$ là điều phải chứng minh. Đường tròn nét đứt đi qua $C$, $D$, $Q$, $S$ là cầu nối.

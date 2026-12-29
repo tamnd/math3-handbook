@@ -292,16 +292,16 @@ level: graduate
 prereqs: [D4]
 pages: 350
 msc: [06E, 68Q, 60C]
-status: planned
+status: writing
 ```
 
 **Why read it.** A Boolean function on n bits has a Fourier expansion, and its coefficients tell you how stable the function is to noise, which bits matter, and how hard the function is to compute or to learn. This volume teaches that analysis and its uses in voting theory, random graphs and complexity.
 
 **Milestone.** The majority is stablest theorem (Mossel, O'Donnell and Oleszkiewicz, 2010), proved by the invariance principle: among functions with small influences, majority is the most stable to noise.
 
-**Chapters.** 1 The Fourier expansion on the cube; 2 Linearity testing; 3 Influences and the Poincaré inequality; 4 Degree, sensitivity and Huang's theorem; 5 Noise stability and Arrow's theorem; 6 Spectral concentration and learning; 7 Hypercontractivity; 8 The Kahn-Kalai-Linial theorem; 9 Friedgut's junta theorem; 10 Sharp thresholds: Russo-Margulis and Friedgut-Kalai; 11 Gaussian space and the invariance principle; 12 Majority is stablest.
+**Chapters.** 1 The Fourier expansion on the cube; 2 Influences and the Poincaré inequality; 3 Degree, sensitivity and Huang's theorem; 4 Noise stability and Arrow's theorem; 5 Testing and learning; 6 Hypercontractivity; 7 The theorems of Kahn, Kalai and Linial and of Friedgut; 8 Sharp thresholds: Russo-Margulis and Friedgut-Kalai; 9 Gaussian space and the invariance principle; 10 Majority is stablest.
 
-**Recent research.** Huang (2019) proved the sensitivity conjecture with a two-page argument on signed adjacency matrices of the cube. Eldan and Gross (2022) proved Talagrand's conjecture on the sum of square roots of influences by stochastic analysis. The Kahn-Kalai conjecture was proved by Park and Pham (2022). Khot, Minzer and Safra (2018) used the analysis of functions on the Grassmann graph to prove the 2-to-2 games theorem. The Fourier entropy-influence conjecture and the Aaronson-Ambainis conjecture are open.
+**Recent research.** Huang (2019) proved the sensitivity conjecture with a two-page argument on signed adjacency matrices of the cube. Eldan and Gross (2022) proved Talagrand's conjecture on the sum of square roots of influences by stochastic analysis. The Kahn-Kalai conjecture was proved by Park and Pham (2022). Khot, Minzer and Safra (2018) used the analysis of functions on the Grassmann graph to prove the 2-to-2 games theorem. On 29 December 2026 the Fourier entropy-influence conjecture is open. For the Aaronson-Ambainis conjecture there is a claimed proof (Turturean, arXiv 2611.09773, 6 November 2026) that is not refereed.
 
 **Sources.** O'Donnell, Analysis of Boolean Functions (2014); Garban and Steif, Noise Sensitivity of Boolean Functions and Percolation (2014).
 
@@ -317,16 +317,16 @@ level: graduate
 prereqs: [D2, D3]
 pages: 400
 msc: [06A, 06B, 06C, 05B, 52C]
-status: planned
+status: writing
 ```
 
 **Why read it.** A poset is the right setting for chains, antichains and Möbius inversion; a lattice of flats is the right setting for independence in linear algebra and graphs. This volume develops both, and it ends with a theorem that counts the regions cut out by hyperplanes using only the lattice of their intersections.
 
-**Milestone.** Zaslavsky's theorem: a real hyperplane arrangement has (-1)^n chi(-1) regions and |chi(1)| bounded regions, where chi is the characteristic polynomial of its lattice of flats.
+**Milestone.** Zaslavsky's theorem: an arrangement of hyperplanes in real n-space has (-1)^n chi(-1) regions, where chi is the characteristic polynomial of its intersection poset. If the normals span the space, |chi(1)| of the regions are bounded.
 
 **Chapters.** 1 Chains and antichains: the theorems of Dilworth and Mirsky; 2 Linear extensions and the 1/3-2/3 conjecture; 3 The dimension of a poset; 4 Lattices: distributive, modular and semimodular; 5 Birkhoff's representation theorem for finite distributive lattices; 6 Möbius functions of lattices: the theorems of Weisner and Crapo; 7 Order complexes and Philip Hall's theorem; 8 Matroids: independence, rank, circuits and closure; 9 Geometric lattices and lattices of flats; 10 Minors, duality and representability; 11 The Tutte polynomial and deletion-contraction invariants; 12 Hyperplane arrangements and the characteristic polynomial; 13 Zaslavsky's theorem.
 
-**Recent research.** Adiprasito, Huh and Katz (2018) proved the log-concavity of the coefficients of the characteristic polynomial of every matroid (X11 Combinatorial Hodge Theory). Geelen, Gerards and Whittle announced (2013) a proof of Rota's conjecture that matroids representable over a fixed finite field have finitely many excluded minors; the write-up is in progress. Pokrovskiy (2020) proved an asymptotic form of Rota's basis conjecture. The 1/3-2/3 conjecture on linear extensions is open, and the best constant is that of Brightwell, Felsner and Trotter (1995).
+**Recent research.** Adiprasito, Huh and Katz (2018) proved the log-concavity of the coefficients of the characteristic polynomial of every matroid (X11 Combinatorial Hodge Theory). Geelen, Gerards and Whittle announced (2013) a proof of Rota's conjecture that matroids representable over a fixed finite field have finitely many excluded minors; the write-up is in progress. Pokrovskiy (2025) proved an asymptotic form of Rota's basis conjecture. The best refereed constant for the 1/3-2/3 conjecture on linear extensions is that of Brightwell, Felsner and Trotter (1995). Preprints of December 2026 claim a proof of the conjecture (for example arXiv 2612.27594); none was refereed on 2026-12-29, and the volume states it as a conjecture.
 
 **Sources.** Stanley, Enumerative Combinatorics, Volume 1, chapter 3 (2nd ed., 2012); Davey and Priestley, Introduction to Lattices and Order (2nd ed., 2002); Oxley, Matroid Theory (2nd ed., 2011); Stanley, An introduction to hyperplane arrangements (2007).
 
@@ -367,16 +367,16 @@ level: graduate
 prereqs: [D4, D12, P4]
 pages: 400
 msc: [68W, 68Q, 60J]
-status: planned
+status: writing
 ```
 
 **Why read it.** Coin flips make many algorithms simpler and faster: hashing, sketching, testing identities, sampling. This volume teaches the probabilistic analysis of such algorithms and leads you to a problem where randomness is the only known road to an efficient answer: approximating the permanent.
 
-**Milestone.** The fully polynomial randomized approximation scheme for the permanent of a nonnegative matrix (Jerrum, Sinclair and Vigoda, 2004), built on the equivalence of approximate counting and sampling and on canonical paths for a Markov chain on matchings.
+**Milestone.** The fully polynomial randomized approximation scheme for the permanent of a matrix with nonnegative entries (Jerrum, Sinclair and Vigoda, 2004). It is built on the equivalence of approximate counting and sampling, on a Markov chain on perfect and near-perfect matchings with weights on the holes, on canonical paths for that chain, and on annealing from the complete bipartite graph.
 
-**Chapters.** 1 Las Vegas and Monte Carlo: minimum cuts by contraction; 2 Balls into bins and the power of two choices; 3 Hashing: universal, perfect and cuckoo hashing; 4 Fingerprints and polynomial identity testing; 5 Random walks on graphs: hitting times, cover times and electrical networks; 6 Streaming and sketching; 7 Dimension reduction and nearest neighbour search; 8 The algorithmic local lemma (Moser and Tardos, 2010); 9 Markov chain Monte Carlo: the Metropolis rule and Glauber dynamics, with the coupling and conductance bounds of P4; 10 Approximate counting and its equivalence with sampling; 11 Canonical paths and the matching chain; 12 Approximating the permanent.
+**Chapters.** 1 Las Vegas and Monte Carlo: minimum cuts by contraction; 2 Balls into bins and the power of two choices; 3 Hashing: universal, perfect and cuckoo hashing; 4 Fingerprints and polynomial identity testing; 5 Random walks on graphs: hitting times, cover times and electrical networks; 6 Streaming and sketching; 7 Dimension reduction and nearest neighbour search; 8 The algorithmic local lemma: entropy compression, resampling and exact sampling; 9 Markov chain Monte Carlo: the Metropolis rule and Glauber dynamics, with the coupling and conductance bounds of P4; 10 Approximate counting and its equivalence with sampling; 11 Canonical paths and the matching chain; 12 Approximating the permanent.
 
-**Recent research.** Moser and Tardos (2010) made the local lemma algorithmic. Anari, Liu and Oveis Gharan (2020) introduced spectral independence, which gave fast mixing of Glauber dynamics for the hardcore model up to the uniqueness threshold; Sly (2010) had shown that approximate counting is hard beyond it. Anari, Liu, Oveis Gharan and Vinzant (2019) proved the Mihail-Vazirani conjecture on the bases-exchange walk and counted bases of matroids approximately. Chen, Kyng, Liu, Peng, Probst Gutenberg and Sachdeva (2022) computed maximum flows in almost-linear time. Derandomizing polynomial identity testing is open.
+**Recent research.** Moser and Tardos (2010) made the local lemma algorithmic (D4 proves it), and Guo, Jerrum and Liu (2019) turned resampling into exact sampling. Anari, Liu and Oveis Gharan (2020) introduced spectral independence, which gave fast mixing of Glauber dynamics for the hardcore model below the uniqueness threshold; Sly (2010) had shown that approximate counting is hard beyond it, and Chen, Chen, Yin and Zhang (2025) proved polynomial mixing at the threshold. Anari, Liu, Oveis Gharan and Vinzant (2019) proved the Mihail-Vazirani conjecture on the bases-exchange walk and counted bases of matroids approximately. Chen, Feng, Ju and Miao (2025) showed that the chain of Jerrum and Sinclair on matchings mixes in about Δ²m steps, up to factors of log. Preprints of 2026 claim faster schemes for the permanent of 0-1 matrices (arXiv 2608.26599 and 2609.20717) and a scheme for the number of perfect matchings of every graph (a preprint of OpenAI of September 2026); none was refereed on 2026-12-29. Derandomizing polynomial identity testing is open on 2026-12-29.
 
 **Sources.** Motwani and Raghavan, Randomized Algorithms (1995); Mitzenmacher and Upfal, Probability and Computing (2nd ed., 2017); Jerrum, Counting, Sampling and Integrating: Algorithms and Complexity (2003).
 
@@ -702,8 +702,10 @@ Additive combinatorics is covered from the combinatorial side by D8 and D21 (11B
 - **D4 Probabilistic Method.** The entropy chapter leaves: the home of entropy is P5, and D8 now lists P5 as a prerequisite for its entropy proof of the polynomial Freiman-Ruzsa theorem. Chernoff bounds leave too (their home is P1, chapter 10). D4 gains chapters on dependent random choice and on correlation inequalities.
 - **D7 Extremal Combinatorics.** The chapter on the 2023 Ramsey bound moves to the new research volume D17; D7 gains a chapter on flag algebras and now ends with the container theorem.
 - **D8 Additive Combinatorics.** The chapters on the Kelley-Meka bound and the Green-Tao theorem move to the new research volume D21; D8 now ends with the polynomial Freiman-Ruzsa theorem.
-- **D9 Boolean Functions.** Huang's sensitivity theorem moves to chapter 4, so that the volume ends with majority is stablest.
+- **D9 Boolean Functions.** Huang's sensitivity theorem is in chapter 3, so that the volume ends with majority is stablest.
 - **D10 Structural Graph Theory.** Graph limits leave it (their home is D7); twin-width and product structure enter chapter 10.
+- **D13 Posets, Lattices and Matroids.** The matroid and its dual, minors and rank function have their homes in D12 and C7, which D13 does not have as prerequisites. D13 defines them again in one sentence each and proves what it uses.
+- **D15 Randomized Algorithms.** Chapter 8 does not prove the theorem of Moser and Tardos again, since its home is D4 (chapter 5). It proves the entropy compression of Moser and the partial rejection sampling of Guo, Jerrum and Liu, and its title changes. Chapters 10 to 12 share the proof of the milestone: the equivalence of counting and sampling (10), canonical paths and the chain on all matchings (11), and the hole weights with the annealing (12). Maximum flow in almost-linear time leaves the recent research of D15, since D26 has it. D15 defines again in one sentence each the words that it takes from C5, C7 and D14, which are not its prerequisites.
 - **New D11 Olympiad Combinatorics, undergraduate year 1, not `high`.** A `high` volume would come before D1 in the level order and so could not recall D1. It would then have to define again the pigeonhole principle, counting, graphs and recurrences, whose homes are D1 and F1 (D5 forbids this), or become their home, which would change the fixed prerequisites of D1 ([F1]). So D11 is a problem-solving volume after D1: its concepts at home are methods (invariants, monovariants, the extremal principle, colouring arguments) and the Sprague-Grundy theory of impartial games; counting, pigeonhole and graphs are recalled from D1. A strong school student reaches it through F1 and D1, which need only school mathematics; the reading paths should say so.
 - **C2 Algorithms moves to shelf D as D12, and C11 Computational Complexity moves to shelf D as D14.** The new roadmap README gives algorithms and complexity (MSC 68Q, 68R, 68W) to shelf D. D12 keeps the chapters of C2 except the chapters on approximation algorithms (their home is C7 and D25) and on randomized algorithms (home D15), starts above D1 (which has merge sort, Dijkstra, Kruskal and Prim), adds union-find and string algorithms, and ends with the Cook-Levin theorem; it is year 2 with prerequisite P1, as C2 was. D14 keeps the chapters of C11 in a new order that ends with the PCP theorem and hardness of approximation, and its prerequisite C2 becomes D12. The editor should mark C2 and C11 as redirects to D12 and D14 in the C shelf file, and change the edge C2 -> C7 and C2 -> C9 to D12 -> C7 and D12 -> C9.
 - **New graduate volumes.** D13 Posets, Lattices and Matroids gives MSC 06 a graduate home (posets, lattices, lattices of flats, matroids, arrangements). D15 Randomized Algorithms and D16 Pseudorandomness give 68W and 68Q graduate volumes beyond D14.

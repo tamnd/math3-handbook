@@ -20,6 +20,9 @@ Let $X_1, \ldots, X_n$ be independent with the mean $0$ and finite variances, an
 $$ \mathbb{P}\Big( \max_{k \le n} |S_k| \ge \lambda \Big) \le \frac{\operatorname{Var}(S_n)}{\lambda^2} = \frac{1}{\lambda^2} \sum_{k \le n} \operatorname{Var}(X_k) . $$
 :::
 
+::: lean thm:slaw-maximal
+:::
+
 The idea of the proof is to stop the path at the first time $\tau$ at which it leaves the band $(-\lambda, \lambda)$, as in @fig:slaw-maximal. At that time $|S_\tau| \ge \lambda$, and after it the path goes on with increments that are independent of the past. So on average $S_n^2$ is at least $S_\tau^2$.
 
 ::: figure fig:slaw-maximal {fig=p3-slaw-maximal width=0.8}
@@ -75,6 +78,9 @@ $$ \mathbb{P}(S_n \ge \lambda) \ge \sum_{k \le n} \mathbb{P}(\tau = k) \, \mathb
 For the second inequality use the first $k$ with $|S_k| \ge \lambda$, and the event that $S_n - S_k$ has the sign of $S_k$ or is $0$.
 :::
 
+::: lean prop:slaw-levy-inequality
+:::
+
 ::: example ex:slaw-levy-signs (Lévy's inequality for sixteen signs)
 For $16$ fair signs the program counts the $2^{16}$ paths. For $\lambda = 2, 4, 6$ it finds $\mathbb{P}(\max_{k \le 16} S_k \ge \lambda) = 0.6291, 0.3323, 0.1435$, against $2 \, \mathbb{P}(S_{16} \ge \lambda) = 0.8036, 0.4545, 0.2101$. For fair signs, a reflection of the path after the time $\tau$ of the proof gives $\mathbb{P}(\max_{k \le n} S_k \ge \lambda) = \mathbb{P}(S_n \ge \lambda) + \mathbb{P}(S_n > \lambda)$ for whole numbers $\lambda \ge 1$, so the bound loses only the term $\mathbb{P}(S_n = \lambda)$.
 :::
@@ -93,6 +99,9 @@ Let $\tau$ be the first $k \le n$ with $|S_k| > \lambda$, $\tau = \infty$ if the
 Square $S_T$ and take the mean. For $j < k$ the term $X_j \mathbf{1}\{\tau \ge j\} \mathbf{1}\{\tau \ge k\}$ is a function of $X_1, \ldots, X_{k-1}$, and $X_k$ has the mean $0$, so the cross terms vanish. So
 $$ \mathbb{E}[S_T^2] = \sum_{k \le n} \mathbb{E}[X_k^2] \, \mathbb{P}(\tau \ge k) \ge \operatorname{Var}(S_n) \, \mathbb{P}(\tau > n) . $$
 If $\tau > n$, then $|S_T| = |S_n| \le \lambda$. If $\tau = k \le n$, then $|S_{k-1}| \le \lambda$ and $|X_k| \le c$, so $|S_T| \le \lambda + c$. So $\mathbb{E}[S_T^2] \le (\lambda + c)^2$, and $\{\tau > n\}$ is the event of the lemma.
+:::
+
+::: lean lem:slaw-lower-maximal
 :::
 
 ::: example ex:slaw-stay-band (Staying in a band)

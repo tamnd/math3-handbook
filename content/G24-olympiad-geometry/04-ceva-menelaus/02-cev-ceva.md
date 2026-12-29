@@ -13,7 +13,7 @@ Let $D$, $E$, $F$ be points of the lines $BC$, $CA$, $AB$, none of them a vertex
 $$ \frac{\overline{BD}}{\overline{DC}} \cdot \frac{\overline{CE}}{\overline{EA}} \cdot \frac{\overline{AF}}{\overline{FB}} = 1 . $$ {#eq:cev-ceva}
 :::
 
-This is **Ceva's theorem**. The letters run around the triangle: from $B$ through $D$ to $C$, from $C$ through $E$ to $A$, and from $A$ through $F$ to $B$.
+This is **Ceva's theorem**. The letters run around the triangle: from $B$ through $D$ to $C$, from $C$ through $E$ to $A$, and from $A$ through $F$ to $B$. @fig:cev-ceva shows the three kinds of figure.
 
 ::: figure fig:cev-ceva {fig=g24-cev-ceva width=1.0}
 (a) The cevians meet at a point inside the triangle, and $D$, $E$, $F$ are inside the sides. (b) They meet at a point outside, and two of the feet are outside the sides. (c) Three parallel cevians.

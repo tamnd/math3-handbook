@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.45pt" height="137.48pt" viewBox="0 0 312.45 137.48">
-<!-- figure g24-dan-turn from figs/G24/g24-dan-turn.py, function turn; no label -->
-<metadata id="m3-figure">{"name": "g24-dan-turn", "source": "figs/G24/g24-dan-turn.py", "function": "turn", "labels": [], "sha256": "b1ab8e9925cad218ddc0ef622363aed4f12ad2019ef9c8fcb5f6f1be877740f8", "alt": "Two panels with the same two lines l and m through a point P; l rises gently to the right and m rises steeply. In (a) an arrow turns counterclockwise from l to m through the small angle between them, marked the directed angle from l to m. In (b) an arrow starts on m and turns counterclockwise through the larger angle until it lies along l, marked the directed angle from m to l."}</metadata>
+<!-- figure g24-dan-turn from figs/G24/g24-dan-turn.py, function turn; fig:dan-turn -->
+<metadata id="m3-figure">{"name": "g24-dan-turn", "source": "figs/G24/g24-dan-turn.py", "function": "turn", "labels": ["fig:dan-turn"], "sha256": "b1ab8e9925cad218ddc0ef622363aed4f12ad2019ef9c8fcb5f6f1be877740f8", "alt": "Two panels with the same two lines l and m through a point P; l rises gently to the right and m rises steeply. In (a) an arrow turns counterclockwise from l to m through the small angle between them, marked the directed angle from l to m. In (b) an arrow starts on m and turns counterclockwise through the larger angle until it lies along l, marked the directed angle from m to l."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

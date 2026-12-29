@@ -1,0 +1,3 @@
+# The labels of figs/C17/c17-cvsd-no-subgradient.py in Vietnamese.
+'(a)~$x_n = n^{-1.4}$ and $2 n x_n$': '(a)~$x_n = n^{-1.4}$ và $2 n x_n$'
+'(b)~$\lVert z - x \rVert \to 0$ and $\lVert y^{(N)} \rVert \to \infty$': '(b)~$\lVert z - x \rVert \to 0$ và $\lVert y^{(N)} \rVert \to \infty$'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.02pt" height="248.75pt" viewBox="0 0 239.02 248.75">
 <!-- figure g24-cyq-imo2022 from figs/G24/g24-cyq-imo2022.py, function imo2022; fig:cyq-imo2022 -->
-<metadata id="m3-figure">{"name": "g24-cyq-imo2022", "source": "figs/G24/g24-cyq-imo2022.py", "function": "imo2022", "labels": ["fig:cyq-imo2022"], "sha256": "dac6cd2743643d1797a5af70e3d2f0c780007ba7c0cd4a872b5d0d0f78798a61", "alt": "A convex pentagon ABCDE with a point T inside. Equal tick marks show |BC| = |DE|, |TB| = |TD| and |TC| = |TE|, and equal arcs mark the angles ABT and TEA. The line AB meets the line CD at P and the line CT at Q beyond A; the line AE meets CD at R and DT at S beyond A. One circle passes through P, S, Q, R, and a dashed circle passes through C, D, Q, S."}</metadata>
+<metadata id="m3-figure">{"name": "g24-cyq-imo2022", "source": "figs/G24/g24-cyq-imo2022.py", "function": "imo2022", "labels": ["fig:cyq-imo2022"], "sha256": "f082426b15c6fa328f4c9b4f0b920b8f3cada7fe2622286588a5c35e3524a6ce", "alt": "A convex pentagon ABCDE with a point T inside. Equal tick marks show |BC| = |DE|, |TB| = |TD| and |TC| = |TE|, and equal arcs mark the angles ABT and TEA. The line AB meets the line CD at P and the line CT at Q beyond A; the line AE meets CD at R and DT at S beyond A. One circle passes through P, S, Q, R, and a dashed circle passes through C, D, Q, S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

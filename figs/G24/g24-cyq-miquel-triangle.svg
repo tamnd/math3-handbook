@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.29pt" height="189.22pt" viewBox="0 0 365.29 189.22">
 <!-- figure g24-cyq-miquel-triangle from figs/G24/g24-cyq-miquel-triangle.py, function mt; fig:cyq-miquel-triangle -->
-<metadata id="m3-figure">{"name": "g24-cyq-miquel-triangle", "source": "figs/G24/g24-cyq-miquel-triangle.py", "function": "mt", "labels": ["fig:cyq-miquel-triangle"], "sha256": "612e5088874fc15c83e4dd22c68f5e3acd7c61c212514fcec600b12db67c2f0c", "alt": "Two panels. (a) A triangle ABC with points D, E, F inside the sides BC, CA, AB. Three coloured circles through A, E, F, through B, F, D and through C, D, E meet at one point M inside the triangle. Segments join M to D, E and F, and equal arcs mark the angles that they make with the sides. (b) The same construction with D on the line BC beyond C; the three circles again meet at one point M, now outside the triangle."}</metadata>
+<metadata id="m3-figure">{"name": "g24-cyq-miquel-triangle", "source": "figs/G24/g24-cyq-miquel-triangle.py", "function": "mt", "labels": ["fig:cyq-miquel-triangle"], "sha256": "c1fe969d5543af98f9aa516ef395823dbafdcee95f865ad8a646b441bab8affb", "alt": "Two panels. (a) A triangle ABC with points D, E, F inside the sides BC, CA, AB. Three coloured circles through A, E, F, through B, F, D and through C, D, E meet at one point M inside the triangle. Segments join M to D, E and F, and equal arcs mark the angles that they make with the sides. (b) The same construction with D on the line BC beyond C; the three circles again meet at one point M, now outside the triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

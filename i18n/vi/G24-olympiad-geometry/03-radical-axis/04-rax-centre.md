@@ -58,7 +58,7 @@ Chân đường cao $D$ nằm trên $\omega_b$ theo @cor:cir-semicircle (b), ho�
 ## Các đường tròn cắt nhau vuông góc
 
 ::: definition def:rax-orthogonal (Hai đường tròn trực giao) {lean="none: G24 không viết Lean"}
-Hai đường tròn có tâm $O_1$ và $O_2$ là *trực giao* nếu chúng có một điểm chung $X$ với $O_1 X \perp O_2 X$.
+Hai đường tròn có tâm $O_1$ và $O_2$ được gọi là *trực giao* nếu chúng có một điểm chung $X$ với $O_1 X \perp O_2 X$.
 :::
 
 ::: proposition prop:rax-orthogonal (Tiêu chuẩn để hai đường tròn trực giao) {lean="none: G24 không viết Lean"}

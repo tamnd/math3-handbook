@@ -6138,6 +6138,88 @@
     vi: []
   home: P6/09-local-time/08-ltim-ray-knight
   prerequisites: [local-time, squared-bessel-process, hitting-time]
+# P6 Stochastic Calculus, Chapter 10
+- id: controlled-diffusion
+  term:
+    en: controlled diffusion
+    vi: quá trình khuếch tán có điều khiển
+  forms:
+    en: [controlled diffusions]
+    vi: []
+  home: P6/10-stochastic-control/02-hjb-controlled
+  prerequisites: [stochastic-differential-equation, strong-solution-sde, lipschitz-condition]
+- id: value-function
+  term:
+    en: value function
+    vi: hàm giá trị
+  forms:
+    en: [value functions]
+    vi: []
+  home: P6/10-stochastic-control/02-hjb-controlled
+  prerequisites: [controlled-diffusion, expectation]
+- id: dynamic-programming-principle
+  term:
+    en: dynamic programming principle
+    vi: nguyên lý quy hoạch động
+  forms:
+    en: []
+    vi: []
+  home: P6/10-stochastic-control/03-hjb-dpp
+  prerequisites: [value-function, conditional-expectation, dynamic-programming]
+- id: hamilton-jacobi-bellman-equation
+  term:
+    en: Hamilton-Jacobi-Bellman equation
+    vi: phương trình Hamilton-Jacobi-Bellman
+  forms:
+    en: [Hamilton-Jacobi-Bellman equations, HJB equation, HJB equations]
+    vi: [phương trình HJB]
+  home: P6/10-stochastic-control/03-hjb-dpp
+  prerequisites: [dynamic-programming-principle, ito-formula, infinitesimal-generator, hamilton-jacobi-equation]
+- id: verification-theorem
+  term:
+    en: verification theorem
+    vi: định lý kiểm chứng
+  forms:
+    en: [verification theorems]
+    vi: []
+  home: P6/10-stochastic-control/04-hjb-verification
+  prerequisites: [hamilton-jacobi-bellman-equation, ito-formula, local-martingale, stopping-time]
+- id: linear-quadratic-regulator
+  term:
+    en: linear quadratic regulator
+    vi: bộ điều chỉnh tuyến tính bậc hai
+  forms:
+    en: [linear quadratic regulators]
+    vi: []
+  home: P6/10-stochastic-control/05-hjb-lqr
+  prerequisites: [verification-theorem, riccati-equation]
+- id: merton-problem
+  term:
+    en: Merton problem
+    vi: bài toán Merton
+  forms:
+    en: []
+    vi: []
+  home: P6/10-stochastic-control/06-hjb-merton
+  prerequisites: [verification-theorem, geometric-brownian-motion]
+- id: optimal-stopping
+  term:
+    en: optimal stopping
+    vi: dừng tối ưu
+  forms:
+    en: []
+    vi: []
+  home: P6/10-stochastic-control/07-hjb-stopping
+  prerequisites: [stopping-time, brownian-motion, ito-formula, value-function]
+- id: viscosity-solution
+  term:
+    en: viscosity solution
+    vi: nghiệm nhớt
+  forms:
+    en: [viscosity solutions]
+    vi: []
+  home: P6/10-stochastic-control/08-hjb-viscosity
+  prerequisites: [hamilton-jacobi-bellman-equation, value-function]
 # P7 Mathematical Statistics, Chapter 5
 - id: z-estimator
   term:
@@ -6974,3 +7056,85 @@
     vi: []
   home: P7/12-convolution-theorem/07-cvlm-efficient
   prerequisites: [efficient-information, score-function]
+# P6 Stochastic Calculus, Chapter 11
+- id: self-financing-strategy
+  term:
+    en: self-financing strategy
+    vi: chiến lược tự tài trợ
+  forms:
+    en: [self-financing strategies]
+    vi: []
+  home: P6/11-black-scholes/02-bsm-market
+  prerequisites: [ito-integral, geometric-brownian-motion]
+- id: arbitrage-opportunity
+  term:
+    en: arbitrage opportunity
+    vi: cơ hội kinh doanh chênh lệch giá
+  forms:
+    en: [arbitrage opportunities]
+    vi: []
+  home: P6/11-black-scholes/02-bsm-market
+  prerequisites: [self-financing-strategy]
+- id: european-option
+  term:
+    en: European option
+    vi: quyền chọn kiểu châu Âu
+  forms:
+    en: [European options]
+    vi: []
+  home: P6/11-black-scholes/02-bsm-market
+  prerequisites: [geometric-brownian-motion]
+- id: equivalent-martingale-measure
+  term:
+    en: equivalent martingale measure
+    vi: độ đo martingale tương đương
+  forms:
+    en: [equivalent martingale measures]
+    vi: []
+  home: P6/11-black-scholes/03-bsm-emm
+  prerequisites: [girsanov-theorem, martingale, absolutely-continuous-measure]
+- id: complete-market
+  term:
+    en: complete market
+    vi: thị trường đầy đủ
+  forms:
+    en: [complete markets]
+    vi: []
+  home: P6/11-black-scholes/04-bsm-completeness
+  prerequisites: [self-financing-strategy, equivalent-martingale-measure, martingale-representation-theorem]
+- id: black-scholes-equation
+  term:
+    en: Black-Scholes equation
+    vi: phương trình Black-Scholes
+  home: P6/11-black-scholes/05-bsm-pde
+  prerequisites: [ito-formula, partial-derivative, european-option]
+- id: black-scholes-formula
+  term:
+    en: Black-Scholes formula
+    vi: công thức Black-Scholes
+  home: P6/11-black-scholes/05-bsm-pde
+  prerequisites: [black-scholes-equation, standard-normal-distribution]
+- id: option-greeks
+  term:
+    en: option Greeks
+    vi: các hệ số Hy Lạp của quyền chọn
+  home: P6/11-black-scholes/06-bsm-greeks
+  prerequisites: [black-scholes-formula, partial-derivative]
+- id: implied-volatility
+  term:
+    en: implied volatility
+    vi: độ biến động ngụ ý
+  forms:
+    en: [implied volatilities]
+    vi: []
+  home: P6/11-black-scholes/07-bsm-implied
+  prerequisites: [black-scholes-formula]
+- id: local-volatility
+  term:
+    en: local volatility
+    vi: độ biến động địa phương
+  forms:
+    en: [local volatilities]
+    vi: []
+  home: P6/11-black-scholes/07-bsm-implied
+  prerequisites: [stochastic-differential-equation, implied-volatility]

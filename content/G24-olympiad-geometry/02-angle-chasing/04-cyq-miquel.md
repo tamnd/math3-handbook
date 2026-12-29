@@ -42,6 +42,8 @@ The six vertices are different. If two pairs of lines met at one point, this poi
 The circumcircles of the four triangles of a complete quadrilateral pass through one point, and this point is not a vertex. It is the only common point of the four circles, and it is called the **Miquel point** of the complete quadrilateral.
 :::
 
+@fig:cyq-complete-quadrilateral shows the four circles and their common point $M$.
+
 ::: figure fig:cyq-complete-quadrilateral {fig=g24-cyq-complete-quadrilateral width=0.6}
 A complete quadrilateral with the lines $a$, $b$, $c$, $d$ and the six vertices $A$, $B$, $C$, $D$, $E$, $F$. The circumcircles of the four triangles $ABC$, $AEF$, $BFD$, $CDE$ pass through the Miquel point $M$.
 :::

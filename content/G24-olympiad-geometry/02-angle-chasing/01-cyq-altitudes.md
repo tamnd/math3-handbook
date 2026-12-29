@@ -43,6 +43,8 @@ Let $ABC$ be a triangle with the circumcircle $\Gamma$ and the orthocentre $H$.
 (b) Let $M$ be the midpoint of $BC$. The mirror image $H'$ of $H$ in the point $M$ lies on $\Gamma$, and $AH'$ is a diameter of $\Gamma$. The same holds for the midpoints of $CA$ and $AB$.
 :::
 
+@fig:cyq-reflect shows the points $H_a$, $H_b$, $H_c$ and $H'$ on the circumcircle.
+
 ::: figure fig:cyq-reflect {fig=g24-cyq-reflect width=0.55}
 The mirror images $H_a$, $H_b$, $H_c$ of $H$ in the side lines, and the image $H'$ in the midpoint $M$ of $BC$, lie on the circumcircle. The point $H'$ is opposite to $A$. The dashed circle $BHC$ has the radius $R$ (@exr:dan-altitudes).
 :::

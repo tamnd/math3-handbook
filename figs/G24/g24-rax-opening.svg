@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.62pt" height="233.74pt" viewBox="0 0 187.62 233.74">
 <!-- figure g24-rax-opening from figs/G24/g24-rax-opening.py, function opening; fig:rax-opening -->
-<metadata id="m3-figure">{"name": "g24-rax-opening", "source": "figs/G24/g24-rax-opening.py", "function": "opening", "labels": ["fig:rax-opening"], "sha256": "07d0291327d14e7f4393324ea61b5d0aff11ec6a8ac03d4afe1eff1b8979b7f4", "alt": "Three circles that overlap in pairs. For each pair the line through its two common points is drawn. The three lines pass through one point R outside the circles, and from R a tangent segment goes to each circle; the three tangent segments carry the same mark of equal length."}</metadata>
+<metadata id="m3-figure">{"name": "g24-rax-opening", "source": "figs/G24/g24-rax-opening.py", "function": "opening", "labels": ["fig:rax-opening"], "sha256": "761bb2d3b15080da467b20f8c8ad3bbe00d0c7f655bf1b499c4c72e1dbf2c980", "alt": "Three circles that overlap in pairs. For each pair the line through its two common points is drawn. The three lines pass through one point R outside the circles, and from R a tangent segment goes to each circle; the three tangent segments carry the same mark of equal length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

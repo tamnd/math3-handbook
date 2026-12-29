@@ -45,6 +45,8 @@ A point $P$ of the line $AB$ divides the segment $AB$ in two parts. The ratio of
 Let $A \ne B$ be points of a line $\ell$. For each point $P$ of $\ell$ other than $B$, put $r(P) = \overline{AP} / \overline{PB}$. Then $r$ takes every real value except $-1$, and each value at exactly one point. Also $r(P) > 0$ exactly when $P$ is between $A$ and $B$, and $r(P) < -1$ exactly when $B$ is between $A$ and $P$.
 :::
 
+@fig:rax-signed-ratio shows the sign of $r$ on the line, and the graph of $r$.
+
 ::: figure fig:rax-signed-ratio {fig=g24-rax-signed-ratio width=0.95}
 (a) The sign of $r(P)$ on the three pieces of the line $AB$. (b) The graph of $r$ for $A$ at $0$ and $B$ at $1$. It never meets the dashed line at the height $-1$.
 :::
@@ -64,7 +66,7 @@ Let $M$ be the midpoint of a segment $AB$, and let $P$ be a point of the line $A
 $$ \overline{PA} \cdot \overline{PB} = \overline{PM}^2 - \overline{MA}^2 . $$
 :::
 
-*How the figure leads to the idea.* Draw $P$ outside the segment and then inside it. In both pictures $\lvert PA \rvert$ and $\lvert PB \rvert$ differ from $\lvert PM \rvert$ by $\lvert MA \rvert$, with different signs. This suggests a difference of two squares, and directed lengths make the two pictures one computation.
+*How the figure leads to the idea.* Draw $P$ outside the segment and then inside it. Outside, $\lvert PA \rvert$ and $\lvert PB \rvert$ are $\lvert PM \rvert - \lvert MA \rvert$ and $\lvert PM \rvert + \lvert MA \rvert$, in some order. Inside, they are $\lvert MA \rvert - \lvert PM \rvert$ and $\lvert MA \rvert + \lvert PM \rvert$. Each product is a difference of two squares, and directed lengths make the two pictures one computation.
 
 ::: proof
 As $M$ is the midpoint, $\overline{MB} = \overline{AM} = -\overline{MA}$. By rule (b) of @lem:rax-directed-rules, $\overline{PA} = \overline{PM} + \overline{MA}$ and $\overline{PB} = \overline{PM} + \overline{MB} = \overline{PM} - \overline{MA}$. The product of the two right sides is $\overline{PM}^2 - \overline{MA}^2$.

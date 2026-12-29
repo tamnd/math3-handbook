@@ -1,7 +1,7 @@
 ---
 title: "Đường tròn chín điểm"
 source: content/G24-olympiad-geometry/05-triangle-circles/01-tcc-nine-point.md
-source_hash: "b508da9b"
+source_hash: "aa5b51bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,8 @@ Gọi $A_1$, $B_1$, $C_1$ lần lượt là trung điểm của $AH$, $BH$, $CH$
 ::: theorem thm:tcc-nine-point (Đường tròn chín điểm) {lean="none: G24 không viết Lean; chứng minh là một phép tính với vectơ"}
 Gọi $N$ là trung điểm của $OH$. Chín điểm $M_a$, $M_b$, $M_c$, $D$, $E$, $F$, $A_1$, $B_1$, $C_1$ cùng nằm trên đường tròn có tâm $N$ và bán kính $\tfrac12 R$. Các đoạn thẳng $M_a A_1$, $M_b B_1$, $M_c C_1$ là các đường kính của đường tròn này.
 :::
+
+@fig:tcc-nine-point cho thấy đường tròn này trong một tam giác tù.
 
 ::: figure fig:tcc-nine-point {fig=g24-tcc-nine-point width=0.6}
 Một tam giác tù. Tâm $N$ của đường tròn chín điểm là trung điểm của $OH$, và $G$ nằm trên cùng đường thẳng đó. Đoạn thẳng nét đứt từ $M_a$ đến $A_1$ là một đường kính, và từ chân đường cao $D$ ta nhìn đường kính này dưới một góc vuông.

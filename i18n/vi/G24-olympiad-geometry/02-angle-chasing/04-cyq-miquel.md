@@ -1,7 +1,7 @@
 ---
 title: "Định lý Miquel"
 source: content/G24-olympiad-geometry/02-angle-chasing/04-cyq-miquel.md
-source_hash: "ef70ab60"
+source_hash: "a62e1c01"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,8 @@ Sáu đỉnh đôi một khác nhau. Nếu hai cặp đường thẳng cắt nha
 ::: theorem thm:cyq-miquel (Định lý Miquel) {lean="none: định lý Miquel không có trong Mathlib"}
 Các đường tròn ngoại tiếp của bốn tam giác của một tứ giác toàn phần cùng đi qua một điểm, và điểm này không phải là đỉnh. Đó là điểm chung duy nhất của bốn đường tròn, và nó được gọi là **điểm Miquel** của tứ giác toàn phần.
 :::
+
+@fig:cyq-complete-quadrilateral cho thấy bốn đường tròn và điểm chung $M$ của chúng.
 
 ::: figure fig:cyq-complete-quadrilateral {fig=g24-cyq-complete-quadrilateral width=0.6}
 Một tứ giác toàn phần với các đường thẳng $a$, $b$, $c$, $d$ và sáu đỉnh $A$, $B$, $C$, $D$, $E$, $F$. Các đường tròn ngoại tiếp của bốn tam giác $ABC$, $AEF$, $BFD$, $CDE$ đi qua điểm Miquel $M$.

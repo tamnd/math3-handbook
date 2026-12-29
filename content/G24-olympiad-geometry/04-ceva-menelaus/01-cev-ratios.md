@@ -63,6 +63,8 @@ $$ \frac{\overline{DB}}{\overline{DC}} = \frac{[XYB]}{[XYC]} . $$
 $$ \frac{\overline{BD}}{\overline{DC}} = \frac{[PAB]}{[PCA]} . $$ {#eq:cev-area-ratio}
 :::
 
+@fig:cev-areas shows part (b) for a point $P$ inside the triangle and for a point outside.
+
 ::: figure fig:cev-areas {fig=g24-cev-areas width=0.9}
 The cevian $AD$ through $P$, and the triangles $PAB$ and $PCA$. (a) $P$ inside the triangle: both triangles run in the same sense, and $D$ is between $B$ and $C$. (b) $P$ outside: the two triangles run in opposite senses, and $D$ is outside the segment $BC$.
 :::

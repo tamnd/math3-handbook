@@ -12,7 +12,7 @@ An olympiad has problems in geometry, combinatorics, number theory and algebra. 
 
 G2 Classical Geometry takes the tools of Parts II to IV and asks what they have in common. Homotheties, spiral similarities and reflections form groups of maps. Barycentric coordinates work in space, and in any number of dimensions. The point at infinity, which this book uses only as a way of speaking, becomes a real point of the projective plane. There the theorem of Pascal holds for every conic, and a pole and its polar change places in a duality. Inversions become the reflections of a new geometry, in which a line has many parallels through one point.
 
-N5 Complex Analysis meets inversion again, together with the maps $z \mapsto \frac{\alpha z + \beta}{\gamma z + \delta}$, which take circles and lines to circles and lines. G5 Algebraic Geometry studies curves of any degree, and gives another reason for the theorem of Pascal.
+N5 Complex Analysis meets inversion again, together with the maps $z \mapsto \frac{\alpha z + \beta}{\gamma z + \delta}$, which take circles and lines to circles and lines. G7 Algebraic Varieties studies curves of any degree, and gives another reason for the theorem of Pascal.
 
 ## Proofs that a computer checks
 

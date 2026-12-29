@@ -1,0 +1,12 @@
+key: kreinsmulian1940
+type: article
+authors: [M. Krein, V. Šmulian]
+title: On Regularly Convex Sets in the Space Conjugate to a Banach Space
+journal: Annals of Mathematics
+volume: 41
+number: 3
+year: 1940
+pages: 556-583
+doi: 10.2307/1968735
+open: false
+note: Calls a set of the dual regularly convex when each point outside it is separated from it by an element of the space, and proves that an unbounded set is regularly convex when its intersection with each bounded regularly convex set is regularly convex. Crossref gives only the first page; the page range is from zbMATH (JFM 66.0533.02, Zbl 0024.41305).

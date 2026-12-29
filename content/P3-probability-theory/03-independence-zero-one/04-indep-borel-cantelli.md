@@ -54,6 +54,9 @@ $$ \operatorname{Var}(N_n) = \sum_{k \le n} \mathbb{P}(A_k) \big(1 - \mathbb{P}(
 So $\operatorname{Var}(N_n) / m_n^2 \le 1 / m_n \to 0$, and part 1 applies.
 :::
 
+::: lean thm:indep-borel-cantelli-pairwise
+:::
+
 Part 1 does not need any independence; it needs only that the count $N_n$ is close to its mean. In @ex:indep-run-events the program computes the exact variance of the count for $c = 0.8$. The ratio $\operatorname{Var}(N_n) / m_n^2$ is $0.228$ at $n = 10^3$, $0.141$ at $n = 10^4$ and $0.087$ at $n = 10^5$, and it falls to $0$. The next proposition proves this.
 
 ::: proposition prop:indep-runs-io (Runs of length $c \log_2 n$)
@@ -66,6 +69,9 @@ For $c > 1$, $\sum_n \mathbb{P}(A_n) \le \sum_n n^{-c} < \infty$, and @thm:borel
 Let $c < 1$. The event $A_k$ depends on the tosses in the window $[k, k + r_k - 1]$. For $j, k \le n$ the lengths are at most $r_n$, so two windows with $|j - k| \ge r_n$ are disjoint. Then $A_j$ and $A_k$ are independent by @thm:indep-grouping, and $\operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) = 0$. For the other pairs, $\operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) \le \mathbb{P}(A_j \cap A_k) \le \mathbb{P}(A_k)$. For each $k$ there are at most $2 r_n - 1$ indices $j$ with $|j - k| < r_n$, so
 $$ \operatorname{Var}(N_n) = \sum_{j, k \le n} \operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) \le (2 r_n - 1) \, m_n . $$
 The mean grows like a power of $n$: $m_n \ge \frac12 \sum_{k=2}^{n} k^{-c} \ge \frac12 \int_2^{n} t^{-c} \, dt$, which is at least a constant times $n^{1-c}$ for large $n$. And $r_n \le c \log_2 n + 1$. So $\operatorname{Var}(N_n) / m_n^2 \le (2 r_n - 1) / m_n \to 0$, and part 1 of @thm:indep-borel-cantelli-pairwise applies.
+:::
+
+::: lean prop:indep-runs-io
 :::
 
 ## The longest run
@@ -88,7 +94,10 @@ Now $2^{-\ell} \ge n^{-(1 - \varepsilon)} / 2$ and $\lfloor n/\ell \rfloor \ge n
 Take $\varepsilon = 1/j$ for $j = 2, 3, \ldots$; a countable intersection of events of probability $1$ has probability $1$.
 :::
 
-::: algorithm alg:indep-longest-run (The longest run of heads)
+::: lean prop:indep-longest-run
+:::
+
+::: algorithm alg:indep-longest-run (The longest run of heads) {lean="none: checked by the Go tests"}
 Input: tosses $x_1, \ldots, x_n$, each a head or a tail.
 
 1. Put $\mathit{best} = 0$ and $\mathit{cur} = 0$.

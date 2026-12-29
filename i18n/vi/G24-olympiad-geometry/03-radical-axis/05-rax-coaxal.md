@@ -6,24 +6,24 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mọi đường tròn đi qua hai điểm $X$ và $Y$ có trục đẳng phương chung là $XY$. Còn những tập hợp đường tròn nào khác có chung một trục đẳng phương?
+Mọi đường tròn đi qua hai điểm $X$ và $Y$ đều có trục đẳng phương chung là $XY$. Còn những tập hợp đường tròn nào khác có chung một trục đẳng phương?
 
 ## Các đường tròn đồng trục
 
 ::: definition def:rax-coaxal (Các đường tròn đồng trục) {lean="none: G24 không viết Lean"}
-Một họ gồm ít nhất hai đường tròn có tâm đôi một khác nhau là một họ **các đường tròn đồng trục** nếu mọi cặp đường tròn của họ có cùng một trục đẳng phương.
+Một họ gồm ít nhất hai đường tròn có tâm đôi một khác nhau là một họ **các đường tròn đồng trục** nếu mọi cặp đường tròn trong họ này đều có cùng một trục đẳng phương.
 :::
 
 ::: proposition prop:rax-limit-points (Ba loại họ đường tròn đồng trục) {lean="none: G24 không viết Lean"}
 Cho các đường tròn của một họ đường tròn đồng trục có trục đẳng phương $\ell$.
 
-(a) Các tâm của chúng nằm trên một đường thẳng $m \perp \ell$. Gọi $K$ là điểm chung của $\ell$ và $m$, khi đó $K$ có cùng một phương tích $c$ đối với mọi đường tròn. Một đường tròn có tâm $Q$ nằm trên $m$ và bán kính $\rho$ có thể được thêm vào họ khi và chỉ khi $\lvert KQ \rvert^2 - \rho^2 = c$.
+(a) Các tâm của chúng nằm trên một đường thẳng $m \perp \ell$. Gọi $K$ là điểm chung của $\ell$ và $m$, khi đó $K$ có cùng một phương tích $c$ đối với mọi đường tròn của họ. Một đường tròn có tâm $Q$ nằm trên $m$ và bán kính $\rho$ có thể được thêm vào họ khi và chỉ khi $\lvert KQ \rvert^2 - \rho^2 = c$.
 
-(b) Nếu $c < 0$ thì mọi đường tròn đi qua hai điểm của $\ell$ cách $K$ một khoảng $\sqrt{-c}$.
+(b) Nếu $c < 0$ thì mọi đường tròn của họ đều đi qua hai điểm của $\ell$ cách $K$ một khoảng $\sqrt{-c}$.
 
-(c) Nếu $c = 0$ thì mọi đường tròn tiếp xúc với $\ell$ tại $K$.
+(c) Nếu $c = 0$ thì mọi đường tròn của họ đều tiếp xúc với $\ell$ tại $K$.
 
-(d) Nếu $c > 0$ thì không có hai đường tròn nào có điểm chung. Gọi $L_1$ và $L_2$ là hai điểm của $m$ cách $K$ một khoảng $\sqrt{c}$, gọi là các *điểm giới hạn* của họ. Khi đó mỗi đường tròn của họ chứa đúng một điểm giới hạn ở bên trong.
+(d) Nếu $c > 0$ thì không có hai đường tròn nào của họ có điểm chung. Gọi $L_1$ và $L_2$ là hai điểm của $m$ cách $K$ một khoảng $\sqrt{c}$, gọi là các *điểm giới hạn* của họ. Khi đó mỗi đường tròn của họ chứa đúng một điểm giới hạn ở bên trong.
 :::
 
 ::: proof
@@ -51,7 +51,7 @@ Cho $\mathcal{F}$ là một họ đường tròn đồng trục như trong @prop
 :::
 
 ::: proof
-(a) Đổi vai trò của $\ell$ và $m$, @eq:rax-power-on-axis nói rằng mọi điểm $P$ của $m$ có phương tích $\lvert PK \rvert^2 - c$ đối với mỗi đường tròn của $\mathcal{F}'$. Hai đường tròn của $\mathcal{F}'$ có cùng tâm thì có cùng bán kính, nên các tâm đôi một khác nhau. Vậy hai đường tròn bất kỳ của $\mathcal{F}'$ có trục đẳng phương là $m$.
+(a) Khi đổi vai trò của $\ell$ và $m$ cho nhau, @eq:rax-power-on-axis nói rằng mọi điểm $P$ của $m$ có phương tích $\lvert PK \rvert^2 - c$ đối với mỗi đường tròn của $\mathcal{F}'$. Hai đường tròn của $\mathcal{F}'$ có cùng tâm thì có cùng bán kính, nên các tâm đôi một khác nhau. Vậy hai đường tròn bất kỳ của $\mathcal{F}'$ có trục đẳng phương là $m$.
 
 (b) Cho $\Gamma \in \mathcal{F}$ có tâm $Q$ và bán kính $\rho$, và cho $\Gamma' \in \mathcal{F}'$ có tâm $Q'$ và bán kính $\rho'$. Khi đó $\rho^2 = \lvert KQ \rvert^2 - c$ và $\rho'^2 = \lvert KQ' \rvert^2 + c$. Vì $KQ \perp KQ'$, @thm:pyt-similar cho $\lvert QQ' \rvert^2 = \lvert KQ \rvert^2 + \lvert KQ' \rvert^2 = \rho^2 + \rho'^2$. Theo @prop:rax-orthogonal, hai đường tròn trực giao.
 

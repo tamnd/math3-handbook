@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.74pt" height="226.54pt" viewBox="0 0 224.74 226.54">
 <!-- figure g24-rax-families from figs/G24/g24-rax-families.py, function families_fig; fig:rax-families -->
-<metadata id="m3-figure">{"name": "g24-rax-families", "source": "figs/G24/g24-rax-families.py", "function": "families_fig", "labels": ["fig:rax-families"], "sha256": "c96d11251cefbe01aaacf7246161888c033cd709f3da49eb52cea80ad17a19ce", "alt": "Four solid circles with centres on a horizontal line, all passing through two points X and Y on a vertical line. Four dashed circles with centres on the vertical line: two small ones around X and Y, and two larger ones that contain them. Every dashed circle crosses every solid circle at right angles."}</metadata>
+<metadata id="m3-figure">{"name": "g24-rax-families", "source": "figs/G24/g24-rax-families.py", "function": "families_fig", "labels": ["fig:rax-families"], "sha256": "e58b9bc35f0b8dd9b3810690a156033e92c71afb404b7f39ae14495b21dc40f4", "alt": "Four solid circles with centres on a horizontal line, all passing through two points X and Y on a vertical line. Four dashed circles with centres on the vertical line: two small ones around X and Y, and two larger ones that contain them. Every dashed circle crosses every solid circle at right angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

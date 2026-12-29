@@ -1,7 +1,7 @@
 ---
 title: "Tam giác thùy túc và đường thẳng Simson"
 source: content/G24-olympiad-geometry/05-triangle-circles/05-tcc-simson.md
-source_hash: "cb5ca2e2"
+source_hash: "ab1aa44e"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,8 @@ Với một điểm $P$ của $\Gamma$ không phải là đỉnh, ta ở trong T
 Tên gọi này nhằm vinh danh Robert Simson, nhưng đường thẳng này xuất hiện lần đầu trong một bài báo của William Wallace năm 1799 [@oconnor2005wa].
 
 ## Đường thẳng Simson chia đôi $PH$
+
+Trong @fig:tcc-simson, đường thẳng Simson của $P$ có vẻ cắt $PH$ tại trung điểm. Kết quả sau đây chứng minh điều đó.
 
 ::: figure fig:tcc-simson {fig=g24-tcc-simson width=0.55}
 Đường thẳng Simson của một điểm $P$ trên đường tròn ngoại tiếp, với các chân $P_a$, $P_b$, $P_c$. Nó cắt đoạn thẳng nét đứt $PH$ tại trung điểm $X$ của đoạn này.

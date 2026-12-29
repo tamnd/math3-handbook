@@ -10,6 +10,8 @@ In an olympiad problem the triangle of Ceva or Menelaus is often not in the stat
 In a regular hexagon $ABCDEF$, the point $M$ is inside the diagonal $AC$ and the point $N$ is inside the diagonal $CE$, with $\lvert AM \rvert / \lvert AC \rvert = \lvert CN \rvert / \lvert CE \rvert = r$. For which $r$ are $B$, $M$, $N$ collinear?
 :::
 
+@fig:cev-olympiad (a) shows the hexagon with the points $M$ and $N$.
+
 ::: figure fig:cev-olympiad {fig=g24-cev-olympiad width=1.0}
 (a) The hexagon of @ex:cev-imo1982 with $r = 1/\sqrt3$; the line $BMN$ crosses the triangle $GCE$. (b) The figure of @ex:cev-cmo1994: the parallel to $BC$ through $A$ meets $DF$ at $P$ and $DE$ at $Q$.
 :::

@@ -2248,6 +2248,7 @@
     vi: []
   home: G2/02-plane-isometries/06-ipl-similarities
   prerequisites: [similarity-transformation]
+  first_met: G24/06-homothety-spiral/01-hmt-homothety
   mathlib: AffineMap.homothety
 - id: spiral-similarity
   term:
@@ -2258,6 +2259,7 @@
     vi: []
   home: G2/02-plane-isometries/06-ipl-similarities
   prerequisites: [similarity-transformation, dilation]
+  first_met: G24/06-homothety-spiral/04-hmt-spiral
 # G2 Classical Geometry, Chapter 3: Isometries of space.
 - id: screw-motion
   term:
@@ -14546,6 +14548,17 @@
     vi: []
   home: G24/05-triangle-circles/05-tcc-simson
   prerequisites: [pedal-triangle, circumcircle]
+
+# G24 Olympiad Geometry, Chapter 6: Homothety and spiral similarity.
+- id: centre-of-similitude
+  term:
+    en: centre of similitude
+    vi: tâm vị tự của hai đường tròn
+  forms:
+    en: [centres of similitude, outer centre of similitude, inner centre of similitude]
+    vi: [tâm vị tự, tâm vị tự ngoài, tâm vị tự trong]
+  home: G24/06-homothety-spiral/02-hmt-two-circles
+  prerequisites: [enlargement, circle]
 # G24 Olympiad Geometry, Chapter 7: Lengths by trigonometry.
 - id: isogonal-conjugate
   term:

@@ -1,0 +1,4 @@
+# The labels of figs/D9/d9-tlrn-dictator.py in Vietnamese.
+'distance': 'khoảng cách'
+alt:
+  d9-tlrn-dictator: "Một đồ thị hình vuông, với xác suất bác bỏ delta từ 0 đến 1 theo chiều ngang và khoảng cách tới hàm độc tài gần nhất từ 0 đến 1 theo chiều dọc. Có các chấm cho 256 hàm trên 3 bit, nhiều chấm nằm chồng lên nhau. Một đường chéo mảnh đi từ góc 0, 0 đến góc 1, 1. Một đường thẳng đứng nét đứt nằm tại delta = 1/8. Ở bên trái đường nét đứt, các chấm duy nhất nằm ở góc 0, 0, và đó là ba hàm độc tài. Chấm đầu tiên ở phía trên đường chéo nằm tại delta = 2/9."

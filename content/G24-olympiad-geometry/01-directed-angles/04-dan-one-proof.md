@@ -57,7 +57,7 @@ $$ \measuredangle(FG, CA) \equiv \measuredangle(t, AC) \equiv \measuredangle ABC
 
 *The angles at $F$ and $G$.* By @thm:dan-concyclic on the circle $BDFK$, on $\Gamma$ and on the circle $CGEL$,
 $$ \measuredangle(FK, FG) \equiv \measuredangle KFD + \measuredangle DFG \equiv \measuredangle KBD + \measuredangle DFG = \measuredangle ABC + \measuredangle DFG , $$
-$$ \measuredangle(GF, GL) \equiv \measuredangle FGE + \measuredangle EGL \equiv \measuredangle FDE + \measuredangle ECL = \measuredangle(DF, BC) + \measuredangle(BC, CA) \equiv \measuredangle(DF, FG) + \measuredangle(FG, CA) . $$
+$$ \begin{aligned} \measuredangle(GF, GL) &\equiv \measuredangle FGE + \measuredangle EGL \equiv \measuredangle FDE + \measuredangle ECL \\ &= \measuredangle(DF, BC) + \measuredangle(BC, CA) \equiv \measuredangle(DF, FG) + \measuredangle(FG, CA) . \end{aligned} $$
 The last sum is $\measuredangle DFG + \measuredangle ABC$. So $\measuredangle(FK, FG) \equiv \measuredangle(GF, GL)$.
 
 *The reflection.* Let $\sigma$ be the reflection in $AO$. By @def:mov-flip it swaps $F$ and $G$, so it maps the line $FG$ to itself and the line $FK$ to a line $m$ through $G$. By @prop:dan-reflection (b), $\measuredangle(m, GF) \equiv -\measuredangle(FK, FG) \equiv -\measuredangle(GF, GL) = \measuredangle(GL, GF)$. So $\measuredangle(m, GL) \equiv 0$, and $m = GL$ by law (iii), since both pass through $G$. A reflection applied twice is the identity, so $\sigma$ also maps $GL$ to $FK$. Then $\sigma(X)$ lies on both lines, and these lines meet only at $X$. So $\sigma(X) = X$, and $X$ lies on the mirror $AO$.

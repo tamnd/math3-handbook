@@ -44,7 +44,7 @@ reviewed_by: ""
 3. Điểm $P$ nằm trên trục đẳng phương $XY$, nên $\overline{PC} \cdot \overline{PM} = \overline{PB} \cdot \overline{PN}$, và ta áp dụng được @thm:rax-power-converse.
 :::
 
-## Bài tập
+## Lời giải các bài tập
 
 ::: solution exr:rax-euler-four
 Lấy một cái thước trên đường thẳng, với các số $a$, $b$, $c$, $d$. Tổng là $(b - a)(d - c) + (c - a)(b - d) + (d - a)(c - b)$. Khi khai triển, mỗi tích trong sáu tích $ab$, $ac$, $ad$, $bc$, $bd$, $cd$ xuất hiện một lần với mỗi dấu, nên tổng bằng $0$.
@@ -111,5 +111,5 @@ Hai đường tròn đi qua $H$ có tâm là trung điểm của $BC$ và của 
 :::
 
 ::: hint exr:rax-imo2000
-Cho $MN$ cắt $AB$ tại $K$. Phương tích cho $\lvert KA \rvert^2 = \lvert KB \rvert^2$, nên $K$ là trung điểm của $AB$. Hai điểm $P$ và $Q$ nằm trên đường thẳng $CD$, song song với $AB$, nên $M$ là trung điểm của $PQ$. Dùng tiếp tuyến tại $A$ và $AB \parallel CD$ để chỉ ra rằng $AB$ chia đôi góc $EAM$, và theo cùng cách đó tại $B$. Khi đó $E$ là ảnh đối xứng của $M$ qua $AB$, và $EM$ là đường trung trực của $PQ$.
+Gọi $K$ là giao điểm của $MN$ và $AB$. Phương tích cho $\lvert KA \rvert^2 = \lvert KB \rvert^2$, nên $K$ là trung điểm của $AB$. Hai điểm $P$ và $Q$ nằm trên đường thẳng $CD$, song song với $AB$, nên $M$ là trung điểm của $PQ$. Dùng tiếp tuyến tại $A$ và $AB \parallel CD$ để chỉ ra rằng $AB$ chia đôi góc $EAM$, và theo cùng cách đó tại $B$. Khi đó $E$ là ảnh đối xứng của $M$ qua $AB$, và $EM$ là đường trung trực của $PQ$.
 :::
