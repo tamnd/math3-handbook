@@ -2,7 +2,7 @@
 title: Martin-Löf type theory and identity types
 ---
 
-This chapter fixes the type theory of the volume. It is the theory of the 2013 book [@hottbook2013]: dependent functions and pairs, finite types, the natural numbers and the integers, a tower of universes, and identity types. Most of the rules are those of F7 in a new notation. The new points are the computation rules as judgements, path induction with one end fixed, and a reading of logic in which a proof of existence gives an example. @fig:mltt-swap shows the question that starts the chapter: in how many ways is a type equal to itself?
+This chapter fixes the type theory of the volume. It is the theory of the 2013 book [@hottbook2013], with the integers added as a basic type. Its parts are dependent functions and pairs, finite types, the natural numbers and the integers, a tower of universes, and identity types. Most of the rules are those of F7 in a new notation. The new points are the computation rules as judgements, path induction with one end fixed, and a reading of logic in which a proof of existence gives an example. @fig:mltt-swap shows the question that starts the chapter: in how many ways is a type equal to itself?
 
 ::: figure fig:mltt-swap {fig=f11-mltt-swap width=0.8}
 The two ways to match the type $\mathbf{2}$ with itself. On the left each element goes to itself. On the right the exchange sends $0_{\mathbf{2}}$ to $1_{\mathbf{2}}$ and $1_{\mathbf{2}}$ to $0_{\mathbf{2}}$. Chapter 4 shows that the type $\mathbf{2} = \mathbf{2}$ has one element for each matching.

@@ -15,7 +15,7 @@ title: Solutions
 
 1. The judgement is $\vdash \mathrm{exch}(1_{\mathbf{2}}) \equiv 0_{\mathbf{2}} : \mathbf{2}$, in the empty context. It is the fourth form, $\Gamma \vdash a \equiv b : A$.
 2. A context is a list of variables, each with its type. The equation $x \equiv 0_{\mathbf{2}}$ is a judgement, not a type, so no variable can have it as its type. The checker decides judgements by computation and cannot assume one. The identity type $x = 0_{\mathbf{2}}$ is a type, so a variable $p$ of it can be in a context.
-3. The definition $\delta$ unfolds $\mathrm{exch}$, and its first equation gives $\mathrm{exch}(0_{\mathbf{2}}) \equiv 1_{\mathbf{2}}$. So the types $\mathrm{exch}(0_{\mathbf{2}}) = 1_{\mathbf{2}}$ and $1_{\mathbf{2}} = 1_{\mathbf{2}}$ are judgmentally equal. The rule of $\mathrm{refl}$ gives $\mathrm{refl}_{1_{\mathbf{2}}} : 1_{\mathbf{2}} = 1_{\mathbf{2}}$, and the conversion rule moves it to the first type.
+3. The δ-rule unfolds $\mathrm{exch}$, and its first equation gives $\mathrm{exch}(0_{\mathbf{2}}) \equiv 1_{\mathbf{2}}$. So the types $\mathrm{exch}(0_{\mathbf{2}}) = 1_{\mathbf{2}}$ and $1_{\mathbf{2}} = 1_{\mathbf{2}}$ are judgmentally equal. The rule of $\mathrm{refl}$ gives $\mathrm{refl}_{1_{\mathbf{2}}} : 1_{\mathbf{2}} = 1_{\mathbf{2}}$, and the conversion rule moves it to the first type.
 :::
 
 ::: answer chk:mltt-pi-sigma
@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:mltt-identity
 
-1. Fix $z$. Take the motive $C(x, y, p) := ((y = z) \to (x = z))$ and the case $\lambda x.\, \lambda r.\, r$, whose type $(x = z) \to (x = z)$ is $C(x, x, \mathrm{refl}_x)$. Then $\mathrm{J}_C(\lambda x.\, \lambda r.\, r, x, y, p)(r) : x = z$, and on $\mathrm{refl}_x$ it gives $r$.
+1. Fix $z$. The type of $r : y = z$ depends on the end $y$, so $r$ goes into the motive. Take the motive $C(x, y, p) := ((y = z) \to (x = z))$ and the case $\lambda x.\, \lambda r.\, r$, whose type $(x = z) \to (x = z)$ is $C(x, x, \mathrm{refl}_x)$. Then $\mathrm{J}_C(\lambda x.\, \lambda r.\, r, x, y, p)(r) : x = z$, and on $\mathrm{refl}_x$ it gives $r$.
 2. $C'((a, \mathrm{refl}_a)) \equiv C(\mathrm{pr}_1((a, \mathrm{refl}_a)), \mathrm{pr}_2((a, \mathrm{refl}_a))) \equiv C(a, \mathrm{refl}_a)$ by the definition of $C'$ and the rules of the projections. The conversion rule then gives $c : C'((a, \mathrm{refl}_a))$.
 3. Yes: $p$ and $p$ are both elements of $x = y$, so $p =_{x = y} p$ is a type. The case has the type $\Pi(x : A)\, (\mathrm{refl}_x = \mathrm{refl}_x)$, which is $\Pi(x : A)\, C(x, x, \mathrm{refl}_x)$. J gives an element of $p = p$ for each $p$. This says nothing new, since $\mathrm{refl}_p$ is already one.
 :::
@@ -212,7 +212,7 @@ The cases of $t$ are two. For $t \equiv \mathrm{inr}(\star)$ both sides compute 
 
 $$ D(x, y, p) := \big( h(x, y, p)_1 =_{x = y} p \big). $$
 
-It is well typed: $h(x, y, p)$ goes from $(x, \mathrm{refl}_x)$ to $(y, p)$, so its image under $\mathrm{pr}_1$ is a path $x = y$, like $p$. At $\mathrm{refl}_x$, @eq:mltt-h gives $h(x, x, \mathrm{refl}_x) \equiv \mathrm{refl}_{(x, \mathrm{refl}_x)}$, whose image is $\mathrm{refl}_x$ by the rule of the action on paths. So $D(x, x, \mathrm{refl}_x) \equiv (\mathrm{refl}_x = \mathrm{refl}_x)$, with the case $\mathrm{refl}_{\mathrm{refl}_x}$. With $y :\equiv x$ and $p :\equiv q$ we get $r_1 = q$.
+It is well typed: $h(x, y, p)$ goes from $(x, \mathrm{refl}_x)$ to $(y, p)$, so its image under $\mathrm{pr}_1$ is a path $x = y$, like $p$. At $\mathrm{refl}_x$, @eq:mltt-h gives $h(x, x, \mathrm{refl}_x) \equiv \mathrm{refl}_{(x, \mathrm{refl}_x)}$, whose image is $\mathrm{refl}_x$ by the rule of the action on paths. So $D(x, x, \mathrm{refl}_x) \equiv (\mathrm{refl}_x = \mathrm{refl}_x)$, with the case $\mathrm{refl}_{\mathrm{refl}_x}$. With $y := x$ and $p := q$ we get $r_1 = q$.
 
 *Why $r$ does not give $q = \mathrm{refl}_x$.* The path $r$ moves the first component along $q$ itself, not along $\mathrm{refl}_x$. A path between two pairs relates the second components only after a transport along the path between the first components. Chapter 2 makes this precise. Here the transport goes along $q$, and it takes $\mathrm{refl}_x$ to $q$ itself, as Chapter 2 computes. So $r$ only relates $q$ to $q$. To get $q = \mathrm{refl}_x$ one needs a path from $(x, \mathrm{refl}_x)$ to $(x, q)$ whose first component is $\mathrm{refl}_x$, and this is the statement itself. No other proof can exist either: in the groupoid model some types have a loop that is not equal to $\mathrm{refl}$ (@thm:idty-hofmann-streicher).
 :::

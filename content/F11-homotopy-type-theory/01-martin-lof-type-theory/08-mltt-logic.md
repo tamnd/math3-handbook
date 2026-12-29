@@ -29,7 +29,7 @@ The rules of the types are the rules of the logic. A proof of $A \times B$ is a 
 
 The last line is the reading of this volume, with the identity type of @sec:mltt-identity. Its elements are the paths of the later chapters.
 
-The line for "there is" deserves a remark. An element of $\Sigma(x : A)\, P(x)$ contains its point: $\mathrm{pr}_1$ takes it out. So "there is" in the dictionary is existence with data. In Lean, the existential quantifier is a proposition, and no term of Lean reads the point back (@prop:univ-exists-truncated). The two readings give different theorems, as the next result shows.
+The line for "there is" deserves a remark. An element of $\Sigma(x : A)\, P(x)$ contains its point: $\mathrm{pr}_1$ takes it out. So "there is" in the dictionary is existence with data. In Lean, the existential quantifier is a proposition, and no function on its proofs gives back the point of each proof (@prop:univ-exists-truncated). The two readings give different theorems, as the next result shows.
 
 ::: example ex:mltt-larger-number (A larger number for each number)
 The statement "for each $n : \mathbb{N}$ there is a larger $m$" needs an order. Define $(n < m) := \Sigma(k : \mathbb{N})\, (n + \mathrm{succ}(k) = m)$. The statement becomes the type $\Pi(n : \mathbb{N})\, \Sigma(m : \mathbb{N})\, (n < m)$. By @eq:mltt-nat-rules, $n + \mathrm{succ}(0) \equiv \mathrm{succ}(n + 0) \equiv \mathrm{succ}(n)$, so $\mathrm{refl}_{\mathrm{succ}(n)} : n + \mathrm{succ}(0) = \mathrm{succ}(n)$ by the conversion rule. So

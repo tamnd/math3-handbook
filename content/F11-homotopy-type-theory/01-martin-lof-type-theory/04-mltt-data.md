@@ -124,7 +124,7 @@ The second statement has the same proof, with the split of $n$ in the case $\mat
 4. $\mathrm{pred}(\mathrm{succ}(\mathrm{neg}(\mathrm{succ}(m)))) \equiv \mathrm{pred}(\mathrm{neg}(m)) \equiv \mathrm{neg}(\mathrm{succ}(m))$.
 :::
 
-Each case is $\mathrm{refl}$, but the proof is not a judgement for a variable $z$. The term $\mathrm{succ}(\mathrm{pred}(z))$ waits for $z$ to be a constructor, as $0 + n$ did. Chapter 8 uses this proposition to make $\mathrm{succ}$ an equivalence of $\mathbb{Z}$. The universal cover of the circle sends the loop to this equivalence.
+Each case is $\mathrm{refl}$, but the proof is not a judgement for a variable $z$. The term $\mathrm{succ}(\mathrm{pred}(z))$ waits for $z$ to be a constructor, as $0 + n$ did. Chapter 3 uses this proposition to make $\mathrm{succ}$ an equivalence of $\mathbb{Z}$. In Chapter 8, the universal cover of the circle sends the loop to this equivalence.
 
 ## Sorted pairs
 

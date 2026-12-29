@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from F7 Type Theory, F4 Formal Mathematics, G5 Algebraic Topology, A3 Groups and A2 Advanced Linear Algebra. It has 16 questions. Do them with a pencil. Most people need about 75 minutes. The answers are at the back of the book, in @sec:f11-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 to 5 are needed from Chapter 1 on, and Question 6 from Section 1.5 on. Questions 7 and 8 are needed for the exercises in Lean and for Chapter 12. Questions 9 to 12 are needed only for the comparisons with spaces and for Part IV. Questions 13 and 14 are needed from Chapter 4 on, Question 15 for Chapter 8, and Question 16 for Chapter 9.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 to 5 are needed from Chapter 1 on, and Question 6 from Section 1.5 on. Questions 7 and 8 are needed for the exercises in Lean and for Chapter 12. Questions 9 to 12 are needed only for the comparisons with spaces and for Part IV. Questions 13 and 14 are needed from Section 2.8 on, Question 15 for Chapter 8, and Question 16 for Chapter 9.
 
 ## Types and terms
 

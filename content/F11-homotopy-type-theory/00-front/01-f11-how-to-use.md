@@ -9,8 +9,8 @@ Two things can be equal in more than one way. Take the type $\mathbf{2}$ with it
 | The type $\mathbf{2}$ and itself | 2 | 4 |
 | The type $\mathrm{Fin}(3)$ and itself | 6 | 4 |
 | The point $\mathrm{base}$ of the circle $S^1$ and itself | one for each integer | 8 |
-| A loop of loops at a point of the sphere $S^2$ and the constant one, up to a path | one for each integer | 9 |
-| The same with $n$ levels of loops on $S^n$, for $n \ge 1$, up to a path | one for each integer | 10 |
+| The constant loop at a point of the sphere $S^2$ and itself, up to a path | one for each integer | 9 |
+| The constant $(n-1)$-fold loop at a point of $S^n$ and itself, for $n \ge 1$, up to a path (for $n = 1$ it is the point) | one for each integer | 10 |
 
 The first two rows come from the univalence axiom of Chapter 4: an equality of two types is an equivalence between them. The type $\mathrm{Fin}(3)$ has three elements, and it has $3 \cdot 2 \cdot 1 = 6$ equivalences with itself. The other rows are theorems about types that behave as spaces. In the third row a loop around the circle counts its turns, and the count can be any integer.
 
@@ -48,9 +48,9 @@ The book is for students in a graduate program who have finished F7 Type Theory 
 You need these parts of earlier books.
 
 - From F7: dependent functions and pairs in Chapter 7, inductive types and their recursors in Chapter 8, cumulative universes and the paradox of Girard in Chapter 10, and all of Chapter 11 on identity types. Chapter 1 of this book recalls the rules, and the later chapters use them from Chapter 2 on.
-- From G5: homotopy and the fundamental group in Chapters 1 and 2, coverings in Chapter 4, and cell complexes in Chapter 6. Parts IV and V of this book compare their theorems with G5, and Chapters 8 to 10 use the pictures of G5. No proof of this book uses a theorem about topological spaces.
+- From G5: homotopy and the fundamental group in Chapters 1 and 2, coverings in Chapter 4, cell complexes in Chapter 5, and simplicial homology in Section 6.3. Parts IV and V of this book compare their theorems with G5, and Chapters 8 to 10 use the pictures of G5. No proof of this book uses a theorem about topological spaces.
 - From F4: terms, universes and inductive types of Lean in Chapter 2, equality and rewriting in Section 3.5, and quotients in Section 8.6. Each chapter has one exercise in Lean, and Chapter 12 uses Lean throughout.
-- From A3: groups, homomorphisms, group actions with orbits and stabilizers, and free groups. Chapters 8, 9 and 11 use them. From A2: exact sequences, for Chapter 9.
+- From A3: groups, homomorphisms, group actions with orbits and stabilizers, and free groups. Chapters 2, 4, 8, 9 and 11 use them. From A2: exact sequences, for Chapter 9.
 
 Take the test @sec:f11-are-you-ready first. It takes about 75 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 

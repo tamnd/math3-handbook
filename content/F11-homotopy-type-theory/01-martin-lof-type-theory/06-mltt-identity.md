@@ -47,7 +47,7 @@ Chapter 3 reads this as the statement that the type of paths from $x$ is contrac
 In many proofs one end point is a fixed term, and the motive makes sense only for paths that start there. The sorted pairs of @sec:mltt-data are an example. The second form of the rule fits this case.
 
 ::: theorem thm:mltt-based-induction (Based path induction) {lean="none: a theorem about the eliminator J of the type theory of the volume; in Lean the based form is the primitive Eq.rec"}
-Let $a : A$, let $C : \Pi(y : A)\, ((a = y) \to \mathcal{U})$, and let $c : C(a, \mathrm{refl}_a)$. Then there is a function $f : \Pi(y : A)\, \Pi(p : a = y)\, C(y, p)$ with $f(a, \mathrm{refl}_a) \equiv c$.
+Let $A : \mathcal{U}$ and $a : A$, let $C : \Pi(y : A)\, ((a = y) \to \mathcal{U})$, and let $c : C(a, \mathrm{refl}_a)$. Then there is a function $f : \Pi(y : A)\, \Pi(p : a = y)\, C(y, p)$ with $f(a, \mathrm{refl}_a) \equiv c$.
 :::
 
 The rule of the theorem is **based path induction**. @fig:mltt-based draws it. Only the end $y$ moves, back along $p$ to $a$, and the path becomes $\mathrm{refl}_a$.
@@ -56,7 +56,7 @@ The rule of the theorem is **based path induction**. @fig:mltt-based draws it. O
 Based path induction. The start point $a$ stays fixed. On the left, a path $p$ from $a$ to a free end $y$, with the motive $C(y, p)$. In the middle, $y$ slides back along $p$. On the right, $y$ has reached $a$, the path is $\mathrm{refl}_a$, and the case $c$ is an element of $C(a, \mathrm{refl}_a)$.
 :::
 
-We cannot apply J to $C$ at once: the motive of J must be defined for all start points $x$, and $C$ is defined only for paths from $a$. The proof goes round this in two steps. First, the element $(y, p)$ of the type of paths from $a$ equals $(a, \mathrm{refl}_a)$, by the third proof above. Second, we move $c$ along this path, in the family that $C$ defines on pairs. The computation rule follows from the rule of J, used twice. The proof uses only the universe $\mathcal{U}$ of $C$. F7 gave another proof that needs a larger universe (@rem:idty-based).
+We cannot apply J to $C$ at once: the motive of J must be defined for all start points $x$, and $C$ is defined only for paths from $a$. The proof goes round this in two steps. First, the element $(y, p)$ of the type of paths from $a$ equals $(a, \mathrm{refl}_a)$, by the third proof above. Second, we move $c$ along this path, in the family that $C$ defines on pairs. The computation rule follows from the rule of J, used twice. The motive $E$ has its values in the universe of $A$, and the motive $D$ below has its values in the universe of $C$. Both are $\mathcal{U}$ here, so the proof needs no larger universe. F7 gave another proof that needs a larger universe (@rem:idty-based).
 
 ::: proof
 Write $P_a := \Sigma(z : A)\, (a = z)$ for the type of paths from $a$, and define a family over it by
@@ -71,7 +71,7 @@ For $y : A$ and $p : a = y$, @eq:mltt-h gives a path $h(a, y, p) : (a, \mathrm{r
 
 $$ f(y, p) := \mathrm{transport}^{C'}(h(a, y, p),\ c) : C'((y, p)) \equiv C(y, p). $$
 
-For the computation rule, put $y :\equiv a$ and $p :\equiv \mathrm{refl}_a$. Then $h(a, a, \mathrm{refl}_a) \equiv \mathrm{refl}_{(a, \mathrm{refl}_a)}$ by @eq:mltt-h, which is the rule of J for $E$. So $f(a, \mathrm{refl}_a) \equiv \mathrm{transport}^{C'}(\mathrm{refl}_{(a, \mathrm{refl}_a)}, c) \equiv c$, by the rule of J for $D$.
+For the computation rule, put $y := a$ and $p := \mathrm{refl}_a$. Then $h(a, a, \mathrm{refl}_a) \equiv \mathrm{refl}_{(a, \mathrm{refl}_a)}$ by @eq:mltt-h, which is the rule of J for $E$. So $f(a, \mathrm{refl}_a) \equiv \mathrm{transport}^{C'}(\mathrm{refl}_{(a, \mathrm{refl}_a)}, c) \equiv c$, by the rule of J for $D$.
 :::
 
 The converse is short. Given a motive $C(x, y, p)$ of J and a case $c$, fix $x$ and apply the theorem with $a := x$, the motive $C(x, -, -)$ and the case $c(x)$. So the two forms of path induction give the same theorems, with the same computation rules. @exr:mltt-j-from-based asks for the details. From now on we use whichever form fits, and we call both path induction.
@@ -100,7 +100,7 @@ Let $x : A$ and $q : x = x$, a *loop* at $x$. Is $q = \mathrm{refl}_x$? Here is 
 
 J needs a motive $C(x, y, p)$ for all $x, y : A$ and all $p : x = y$, such that $C(x, x, q)$ is the type $q = \mathrm{refl}_x$. The natural choice is $C(x, y, p) := (p = \mathrm{refl}_x)$. To form an identity type, both sides must be elements of one type. Here $p : x = y$ and $\mathrm{refl}_x : x = x$. For variables $x$ and $y$, the types $x = y$ and $x = x$ are not judgmentally equal. So $p = \mathrm{refl}_x$ is not a type, and the motive is not well formed. The failure is in the formation rule of the identity type, before J is used.
 
-Other choices do not help. A motive must be a type for all $x$, $y$ and $p : x = y$. With $y$ a variable, no closed term of the type $x = y$ is available to compare $p$ with. A motive that compares $p$ with itself, such as $p = p$, is well formed, but J then proves the trivial statement $q = q$. Based path induction fails in the same way: its motive $D(y, p) := (p = \mathrm{refl}_a)$ compares $p : a = y$ with $\mathrm{refl}_a : a = a$.
+Other choices do not help. A motive must be a type for all $x$, $y$ and $p : x = y$. With $y$ a variable, the only terms of the type $x = y$ at hand are $p$ and terms built from $p$. A motive that compares $p$ with itself, such as $p = p$, is well formed, but J then proves the trivial statement $q = q$. Based path induction fails in the same way: its motive $D(y, p) := (p = \mathrm{refl}_a)$ compares $p : a = y$ with $\mathrm{refl}_a : a = a$.
 
 The picture says the same thing. In @fig:mltt-based only the end $y$ moves. A loop has both ends fixed at $a$, so there is nothing to slide. The third proof above does give $(x, \mathrm{refl}_x) = (x, q)$ in $\Sigma(z : A)\, (x = z)$, a path between two pairs. @exr:mltt-loop-fails asks why this path does not give $q = \mathrm{refl}_x$.
 
