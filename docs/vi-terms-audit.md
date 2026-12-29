@@ -7406,6 +7406,11 @@ Words that need a choice:
 | power object; membership relation; singleton map | vật tập lũy thừa; quan hệ thuộc; ánh xạ tập một phần tử. Vật lũy thừa is the exponential object of F6, and tập lũy thừa is the power set of F1 |
 | global element; global section | phần tử toàn cục; lát cắt toàn cục |
 | section (of a sheaf); section (of an epi) | lát cắt; nghịch đảo phải, as in F6, so that the two never have one word |
+| slice category; slice topos | phạm trù lát cắt; topos lát cắt. Write the full name each time: lát cắt without the noun means only a section |
+| stalk; fibre of a map | thớ; thớ. Write "thớ của bó" and "thớ của ánh xạ" where both occur |
+| pullback of two maps (the object); pullback of an arrow, a sieve or a subobject | tích thớ; kéo lùi, as in F6 |
+| to preserve (limits, order); to fix | bảo toàn; giữ cố định |
+| exactly for; if and only if | khi và chỉ khi. Do not write "đúng với" for "exactly for" |
 | frame; map of frames | khung; ánh xạ khung |
 | Heyting algebra; Heyting implication; regular element | đại số Heyting; phép kéo theo Heyting; phần tử chính quy |
 | excluded middle; Boolean topos | luật bài trung; topos Boole |
@@ -7440,6 +7445,10 @@ Words that need a choice:
 | assembly; modest set; partial equivalence relation | assembly, not translated; tập khiêm tốn; quan hệ tương đương bộ phận |
 | tripos; realizability topos; effective topos | tripos; topos hiện thực hóa; topos hữu hiệu |
 | milestone; stated without proof | cột mốc; chỉ phát biểu |
+| reflexive graph; discrete graph; ends of an edge | đồ thị phản xạ; đồ thị rời rạc; đầu mút |
+| meet; join; distributive lattice; down-set | giao; hợp; dàn phân phối; tập dưới |
+| maximal sieve; change of stages; disjoint union | sàng cực đại; đổi giai đoạn; hợp rời |
+| idempotent; split idempotent; retract; projective object | mũi tên lũy đẳng; mũi tên lũy đẳng chẻ; co rút; vật xạ ảnh |
 
 The concepts that F10 homes, by chapter:
 
