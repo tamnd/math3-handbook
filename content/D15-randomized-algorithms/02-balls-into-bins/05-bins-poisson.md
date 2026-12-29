@@ -18,7 +18,7 @@ Let $n \ge 1$ and $m > 0$, and let $S = Y^{(m)}_1 + \dots + Y^{(m)}_n$. For each
 
 ::: proof
 Let $k_1, \dots, k_n \ge 0$ be integers with $k_1 + \dots + k_n = k$, and let $\lambda = m/n$. The $Y^{(m)}_j$ are independent, and $S$ has the law $\operatorname{Poisson}(n\lambda)$. So
-$$ \mathbb{P}\bigl(Y^{(m)} = (k_1, \dots, k_n) \mid S = k\bigr) = \frac{\prod_{j} e^{-\lambda}\lambda^{k_j}/k_j!}{e^{-n\lambda}(n\lambda)^k/k!} = \frac{k!}{k_1! \cdots k_n!} \cdot \frac{1}{n^k} . $$
+$$ \begin{aligned} \mathbb{P}\bigl(Y^{(m)} = (k_1, \dots, k_n) \mid S = k\bigr) &= \frac{\prod_{j} e^{-\lambda}\lambda^{k_j}/k_j!}{e^{-n\lambda}(n\lambda)^k/k!} \\ &= \frac{k!}{k_1! \cdots k_n!} \cdot \frac{1}{n^k} . \end{aligned} $$
 The powers of $e^{-\lambda}$ and of $\lambda$ cancel, since $\sum_j k_j = k$. On the other side, the $k$ balls give the loads $(k_1, \dots, k_n)$ exactly when $k_j$ of them go into the bin $j$ for each $j$. There are $k!/(k_1! \cdots k_n!)$ ways to choose which balls go into which bin, and each way has probability $n^{-k}$. So $\mathbb{P}(X^{(k)} = (k_1, \dots, k_n))$ is the same number. If the $k_j$ do not sum to $k$, both probabilities are $0$.
 :::
 
@@ -62,24 +62,35 @@ In a run with $m = n = 1000$ and the generator `rand.NewPCG(5, 1000)` of the Go 
 Now the lower bound. The event that every bin holds fewer than $k$ balls has a nonincreasing $g$, so part 2 of @thm:bins-poisson applies. In the Poisson model the $n$ loads are independent, and the probability is a product.
 
 ::: corollary cor:bins-max-load-lower (Lower bound on the maximum load) {lean="none: planned for Math3/D15/Ch02BallsBins.lean, which is not written yet"}
-Throw $m = n$ balls into $n \ge 3$ bins as in @def:bins-model, and let $k = \lceil \ln n/\ln \ln n \rceil$. If $k! \le n/(2e\ln n)$, then
+Throw $m = n$ balls into $n \ge 443$ bins as in @def:bins-model. Then
 
-$$ \mathbb{P}\Bigl(\max_j X_j \ge \frac{\ln n}{\ln \ln n}\Bigr) \ge 1 - \frac{2}{n^2} . $$ {#eq:bins-max-load-lower}
-
-The condition $k! \le n/(2e\ln n)$ holds for $n = 1000$ and for every $n \ge 5635$.
+$$ \mathbb{P}\Bigl(\max_j X_j \ge \frac{\ln n}{\ln \ln n}\Bigr) \ge 1 - \frac{1}{n} . $$ {#eq:bins-max-load-lower}
 :::
 
 ::: proof
-The loads are integers, so $\max_j X_j \ge \ln n/\ln\ln n$ holds exactly when $\max_j X_j \ge k$. Let $A$ be the set of load vectors with all entries at most $k - 1$, and let $f$ be its indicator. Then $g(r) = \mathbb{P}(X^{(r)} \in A)$ is nonincreasing in $r$. Indeed, throw $r + 1$ balls; the first $r$ of them give loads with the law of $X^{(r)}$, and the last ball only adds to one load. So if the loads of all $r + 1$ balls lie in $A$, then the loads of the first $r$ balls lie in $A$. By part 2 of @thm:bins-poisson with $m = n$,
+Let $k = \lceil \ln n/\ln \ln n \rceil$. The loads are integers, so $\max_j X_j \ge \ln n/\ln\ln n$ holds exactly when $\max_j X_j \ge k$. Let $A$ be the set of load vectors with all entries at most $k - 1$, and let $f$ be its indicator. Then $g(r) = \mathbb{P}(X^{(r)} \in A)$ is nonincreasing in $r$. Indeed, throw $r + 1$ balls; the first $r$ of them give loads with the law of $X^{(r)}$, and the last ball only adds to one load. So if the loads of all $r + 1$ balls lie in $A$, then the loads of the first $r$ balls lie in $A$. By part 2 of @thm:bins-poisson with $m = n$,
 $$ \mathbb{P}(X^{(n)} \in A) \le 2\,\mathbb{P}(Y^{(n)} \in A) = 2 \prod_{j=1}^{n} \mathbb{P}(Y^{(n)}_j \le k - 1) . $$
 Each $Y^{(n)}_j$ has the law $\operatorname{Poisson}(1)$, so $\mathbb{P}(Y^{(n)}_j \ge k) \ge \mathbb{P}(Y^{(n)}_j = k) = 1/(e\,k!)$. With $1 - x \le e^{-x}$,
-$$ \mathbb{P}(X^{(n)} \in A) \le 2\Bigl(1 - \frac{1}{e\,k!}\Bigr)^{n} \le 2\exp\Bigl(-\frac{n}{e\,k!}\Bigr) \le 2\exp(-2\ln n) = \frac{2}{n^2} , $$
-where the last step uses $k! \le n/(2e\ln n)$.
+$$ \mathbb{P}(X^{(n)} \in A) \le 2\Bigl(1 - \frac{1}{e\,k!}\Bigr)^{n} \le 2\exp\Bigl(-\frac{n}{e\,k!}\Bigr) . $$
+The right side is at most $2\exp(-\ln(2n)) = \frac{1}{n}$ if
 
-It remains to check the condition. For $n = 1000$ we have $\ln n/\ln\ln n = 3.574$, so $k = 4$, and $4! = 24 \le 1000/(2e\ln 1000) = 26.628$. For $n \ge 5635$ the check has two parts. @exr:bins-lower-constants proves the condition for every $n \ge e^{e^3} = 5.28491 \cdot 10^8$. Below that point, $\ln n/\ln\ln n \le e^3/3 = 6.695$, so $k \in \{5, 6, 7\}$ for $5635 \le n < e^{e^3}$. The function $\ell/\ln \ell$ increases for $\ell > e$, so $k$ is a nondecreasing function of $n$ for $n > e^e$, and each value of $k$ holds on an interval of $n$. On each such interval $k!$ is fixed, while $n/(2e\ln n)$ increases. So if the condition holds at one $n$ of such an interval, it holds at every larger $n$ of the interval. The program in examples/D15/bins checks the condition at $n = 5635$, where $k = 5$, and at the least $n$ of the intervals for $k = 6$ and $k = 7$.
+$$ k! \le \rho(n) , \qquad \text{where } \rho(n) = \frac{n}{e\ln(2n)} . $$ {#eq:bins-lower-condition}
+
+It remains to check @eq:bins-lower-condition for every $n \ge 443$. The derivative of $\rho$ is $(\ln(2n) - 1)/(e\ln^2(2n))$, which is positive for $n \ge 2$, so $\rho$ increases. For $n \ge e^{e^3} = 5.28491 \cdot 10^8$, @exr:bins-lower-constants proves $k! \le n/(2e\ln n)$. Since $\ln(2n) \le 2\ln n$ for $n \ge 2$, this gives @eq:bins-lower-condition.
+
+Now let $443 \le n < e^{e^3}$. Then $\ln n/\ln\ln n \le e^3/3 = 6.695$, so $k \le 7$. The function $\ell/\ln \ell$ increases for $\ell > e$, so $k$ is a nondecreasing function of $n$ for $n > e^e$, and each value of $k$ holds on an interval of $n$. On such an interval $k!$ is fixed and $\rho(n)$ increases. So if @eq:bins-lower-condition holds at one $n$ of the interval, it holds at every larger $n$ of the interval. It is enough to check $n = 443$ and the first $n$ of each later interval:
+
+1. At $n = 443$ we have $k = 4$ and $\rho(443) = 24.013 \ge 4! = 24$.
+2. From $n = 5504$ on, $k = 5$, and $\rho(5504) = 217.57 \ge 5! = 120$.
+3. From $n = 332106$ on, $k = 6$, and $\rho(332106) = 9113.2 \ge 6! = 720$.
+4. From $n = 24128092$ on, $k = 7$, and $\rho(24128092) = 501707.6 \ge 7! = 5040$.
+
+The program in examples/D15/bins finds these first points and checks the four values.
 :::
 
-The condition can fail for small $n$. For $n = 100$ we get $k = 4$, but $100/(2e\ln 100) = 3.994 < 24$. In fact the condition fails for every $n \le 885$ and for $5504 \le n \le 5634$, where $k = 5$ for the first time, and it holds for all other $n$. The program checks this for every $n \le 200000$. The last failure is at $n = 5634$, where $n/(2e\ln n) = 119.9916 < 120$. For $n = 10^6$ we get $k = 6$ and $720 \le 13314$, and for $n = 10^9$ we get $k = 7$ and $5040 \le 8.876 \cdot 10^6$.
+The condition @eq:bins-lower-condition fails for small $n$. For $n = 100$ we get $k = 4$, but $\rho(100) = 6.943 < 24$. The program tests each $n \le 200000$. The condition fails exactly for $3 \le n \le 83$ and for $94 \le n \le 442$, and it holds for every other $n \ge 3$. The last failure is at $n = 442$, where $\rho(442) = 23.967 < 24$. So $443$ is the least bound from which this proof covers every larger $n$.
+
+For a given $n$ the proof gives more than the corollary says. For $n = 1000$ we get $k = 4$, and the proof gives $\mathbb{P}(\max_j X_j < 4) \le 2\exp(-1000/(24e)) = 4.41 \cdot 10^{-7}$, far below $1/n = 10^{-3}$. For $n = 10^6$ we get $k = 6$ and $720 \le \rho(10^6) = 25356$, and for $n = 10^9$ we get $k = 7$ and $5040 \le \rho(10^9) = 1.718 \cdot 10^7$.
 
 So with one choice the maximum load lies between $\ln n/\ln\ln n$ and $3\ln n/\ln\ln n$ with high probability. @sec:bins-known states the sharper result of Raab and Steger: the maximum load is $(1 + o(1))\ln n/\ln\ln n$ with high probability.
 

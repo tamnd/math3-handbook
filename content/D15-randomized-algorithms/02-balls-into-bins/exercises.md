@@ -66,12 +66,12 @@ Throw $m = 2n$ balls into $n \ge 3$ bins with two choices and any tie rule. Adap
 :::
 
 ::: exercise exr:bins-lower-constants {level=3}
-This exercise proves the condition of @cor:bins-max-load-lower for large $n$. Let $L = \ln n$, $\ell = \ln L$, $x = L/\ell$ and $k = \lceil x \rceil$, and assume $\ell \ge 3$, that is $n \ge e^{e^3}$.
+This exercise proves the inequality $k! \le n/(2e\ln n)$ for large $n$, which gives the condition @eq:bins-lower-condition in the proof of @cor:bins-max-load-lower. Let $L = \ln n$, $\ell = \ln L$, $x = L/\ell$ and $k = \lceil x \rceil$, and assume $\ell \ge 3$, that is $n \ge e^{e^3}$.
 
 1. Use the bound $m! \le e\sqrt{m}(m/e)^m$ from the proof of @thm:bins-poisson and $k \le x + 1$ to show $\ln k! \le (x + 1)\ln(x + 1) - x + \frac{1}{2}\ln(x + 1)$.
-2. Show that the condition $k! \le n/(2e\ln n)$ follows from $x(1 + \ln\ell) \ge 2.5\ell + 3.2$.
+2. Show that $k! \le n/(2e\ln n)$ follows from $x(1 + \ln\ell) \ge 2.5\ell + 3.2$.
 3. Prove this inequality for all $\ell \ge 3$.
-4. Explain why it is enough to check the condition at the least $n$ of each interval of $n$ with a fixed $k$ below $e^{e^3}$. Check it there with a program, and find the last $n$ at which the condition fails.
+4. The proof of @cor:bins-max-load-lower checks @eq:bins-lower-condition at the first $n$ of each interval of $n$ with a fixed $k$. Find with a program the first $n$ of the intervals for $k = 4, 5, 6, 7$, and find all $n \ge 3$ at which @eq:bins-lower-condition fails.
 :::
 
 ::: exercise exr:bins-left {level=3}

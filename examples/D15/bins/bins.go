@@ -215,11 +215,19 @@ func PoissonCDF(lambda float64, k int) float64 {
 	return s
 }
 
-// LowerK returns k = ceil(ln n/ln ln n) and whether k! <= n/(2e ln n), the condition of cor:bins-max-load-lower.
-func LowerK(n float64) (int, bool) {
-	k := int(math.Ceil(math.Log(n) / math.Log(math.Log(n))))
+// LowerK returns k = ceil(ln n/ln ln n), whether k! <= n/(2e ln n) (the inequality of exr:bins-lower-constants),
+// and whether k! <= n/(e ln 2n) (the condition eq:bins-lower-condition in the proof of cor:bins-max-load-lower).
+func LowerK(n float64) (k int, a, b bool) {
+	k = int(math.Ceil(math.Log(n) / math.Log(math.Log(n))))
 	lg, _ := math.Lgamma(float64(k + 1))
-	return k, lg <= math.Log(n)-math.Log(2*math.E*math.Log(n))
+	a = lg <= math.Log(n)-math.Log(2*math.E*math.Log(n))
+	b = lg <= math.Log(n)-math.Log(math.E*math.Log(2*n))
+	return k, a, b
+}
+
+// Rho returns n/(e ln 2n), the right side of eq:bins-lower-condition.
+func Rho(n float64) float64 {
+	return n / (math.E * math.Log(2*n))
 }
 
 // EmptyMean returns n(1 - 1/n)^m, the mean number of empty bins after m balls.

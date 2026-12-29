@@ -75,7 +75,7 @@ Let $f(x) = e^{-x} - 1 + x$. Then $f'(x) = 1 - e^{-x}$, which is negative for $x
 Put $x = \frac{1}{n}$. Both sides of $0 \le 1 - \frac{1}{n} \le e^{-1/n}$ are nonnegative, and $y \mapsto y^m$ is nondecreasing on $[0, \infty)$. So $(1 - \frac{1}{n})^m \le e^{-m/n}$, and $m = n$ gives $(1 - \frac{1}{n})^n \le e^{-1}$.
 
 For $n \ge 2$, apply the inequality $1 + y \le e^y$ (the case $x = -y$) with $y = \frac{1}{n-1}$. Then
-$$ \Bigl(1 - \frac{1}{n}\Bigr)^{n-1} = \Bigl(\frac{n-1}{n}\Bigr)^{n-1} = \Bigl(1 + \frac{1}{n-1}\Bigr)^{-(n-1)} \ge \bigl(e^{1/(n-1)}\bigr)^{-(n-1)} = e^{-1} . $$
+$$ \begin{aligned} \Bigl(1 - \frac{1}{n}\Bigr)^{n-1} &= \Bigl(\frac{n-1}{n}\Bigr)^{n-1} = \Bigl(1 + \frac{1}{n-1}\Bigr)^{-(n-1)} \\ &\ge \bigl(e^{1/(n-1)}\bigr)^{-(n-1)} = e^{-1} . \end{aligned} $$
 :::
 
 ::: solution exr:bins-median-good
@@ -135,11 +135,11 @@ The function `Throw` of the Go package in examples/D15/bins throws the balls, an
 | $10^6$ | one choice | $100$ | $8$: $32\%$, $9$: $57\%$, $10$: $10\%$, $13$: $1\%$ |
 | $10^6$ | two choices | $100$ | $4$: $100\%$ |
 
-With one choice and $n = 10^3$, no run reached the threshold $10.72$ of @prop:bins-max-load-upper, and no run had a maximum load below $4$, as @cor:bins-max-load-lower predicts. The share of runs with maximum load at least $7$ is $8.18\%$. The union bound of @ex:bins-max-load-thousand gives at most $8.2\%$, and it is nearly exact here, since two bins with load $7$ are rare. For $n = 10^6$ every run lies between $\lceil 5.261 \rceil = 6$ and $15.78$.
+With one choice and $n = 10^3$, no run reached the threshold $10.72$ of @prop:bins-max-load-upper, and no run had a maximum load below $4$. This agrees with the proof of @cor:bins-max-load-lower, which bounds the probability of a maximum load below $4$ by $4.41 \cdot 10^{-7}$ for $n = 1000$. The share of runs with maximum load at least $7$ is $8.18\%$. The union bound of @ex:bins-max-load-thousand gives at most $8.2\%$, and it is nearly exact here, since two bins with load $7$ are rare. For $n = 10^6$ every run lies between $\lceil 5.261 \rceil = 6$ and $15.78$.
 
 One run with $n = 10^6$ and one choice had a maximum load of $13$. This is a rare event. A fixed bin has load at least $13$ with probability $6.4 \cdot 10^{-11}$, so the chance of a load of $13$ in one run is about $6.4 \cdot 10^{-5}$, and in $100$ runs about $0.6\%$. In that run the other loads were small: one bin had load $10$, one had load $9$, and all others had load at most $8$. The rare runs show why a bound must hold with a stated probability: a few samples cannot show the tail.
 
-With two choices the maximum load is $3$ or $4$ for $n = 10^3$, and $4$ for $n = 10^6$. The proof of @thm:bins-two-choices gives the bound $11$ for $n = 10^6$ in @ex:bins-million. The runs are far below it.
+With two choices the maximum load is $3$ or $4$ in all but one of the $10^4$ runs for $n = 10^3$, and that run had the maximum load $2$. For $n = 10^6$ it is $4$ in every run. The proof of @thm:bins-two-choices gives the bound $11$ for $n = 10^6$ in @ex:bins-million. The runs are far below it.
 :::
 
 ::: solution exr:bins-poisson-increasing
@@ -169,7 +169,7 @@ So $\mathbb{P}(\max_j X_j \ge i^* + 3) \le (i^* - 21 + 2592\ln^4 n)/n^2 \le (k_0
 ::: solution exr:bins-lower-constants
 Part 1. Let $f(y) = y\ln y - y + 1 + \frac{1}{2}\ln y$. The proof of @thm:bins-poisson shows $\ln k! \le f(k)$. Now $f'(y) = \ln y + 1/(2y) > 0$ for $y \ge 1$, so $f$ increases on $[1, \infty)$. Since $k \le x + 1$, we get $\ln k! \le f(x + 1) = (x + 1)\ln(x + 1) - x + \frac{1}{2}\ln(x + 1)$.
 
-Part 2. The condition reads $\ln k! \le L - 1 - \ln 2 - \ell$. We bound each term of part 1. First $\ln(x + 1) \le \ln x + 1/x$, since $\ln(1 + 1/x) \le 1/x$. Next $\ln x = \ell - \ln\ell \le \ell$, and $x\ln x = L - x\ln\ell$. So
+Part 2. The inequality $k! \le n/(2e\ln n)$ reads $\ln k! \le L - 1 - \ln 2 - \ell$. We bound each term of part 1. First $\ln(x + 1) \le \ln x + 1/x$, since $\ln(1 + 1/x) \le 1/x$. Next $\ln x = \ell - \ln\ell \le \ell$, and $x\ln x = L - x\ln\ell$. So
 $$ \begin{aligned} (x + 1)\ln(x + 1) &\le x\ln x + \ln x + 1 + \frac{1}{x} \le L - x\ln\ell + \ell + 1 + \frac{1}{x} , \\ \frac{1}{2}\ln(x + 1) &\le \frac{\ell}{2} + \frac{1}{2x} . \end{aligned} $$
 Hence $\ln k! \le L - x(1 + \ln\ell) + 1.5\ell + 1 + 1.5/x$. The function $\ell \mapsto e^\ell/\ell$ increases for $\ell \ge 1$, and at $\ell = 3$ it is $6.695$. So $1/x \le 0.15$, and $\ln k! \le L - x(1 + \ln\ell) + 1.5\ell + 1.225$. This is at most $L - 1 - \ln 2 - \ell$ when $x(1 + \ln\ell) \ge 2.5\ell + 2.225 + \ln 2$. Since $2.225 + \ln 2 = 2.918 \le 3.2$, the inequality $x(1 + \ln\ell) \ge 2.5\ell + 3.2$ is enough.
 
@@ -177,14 +177,14 @@ Part 3. Let $G(\ell) = (e^\ell/\ell)(1 + \ln\ell) - 2.5\ell - 3.2$. At $\ell = 3
 $$ \frac{e^\ell}{\ell}\Bigl((1 + \ln\ell)\Bigl(1 - \frac{1}{\ell}\Bigr) + \frac{1}{\ell}\Bigr) \ge 6.695 \cdot \frac{2}{3} \cdot 2.0986 = 9.37 $$
 for $\ell \ge 3$, which is more than $2.5$. So $G$ increases on $[3, \infty)$, and $G(\ell) > 0$ for all $\ell \ge 3$.
 
-Part 4. For $n > e^e$ the number $k$ is a nondecreasing function of $n$, since $\ell \mapsto e^\ell/\ell$ increases. So each value of $k$ holds on an interval of integers $n$. On such an interval $k!$ is fixed, and $n/(2e\ln n)$ increases with $n$. So if the condition holds at one $n$ of the interval, it holds at every larger $n$ of the interval. A program finds the least $n$ of each interval: $n = 94$ for $k = 4$, $5504$ for $k = 5$, $332106$ for $k = 6$ and $24128092$ for $k = 7$. At $332106$ we get $720 \le 4805.0$, and at $24128092$ we get $5040 \le 261082.6$. So the condition holds on the intervals for $k = 6$ and $k = 7$, and part 3 covers all $n \ge e^{e^3}$. At $5504$ the condition fails, since $117.54 < 120$. The program then tests each $n$ of this interval in turn. The condition fails up to $n = 5634$, where $n/(2e\ln n) = 119.9916$, and holds from $n = 5635$ on. So the last failure is at $n = 5634$.
+Part 4. Write $\rho(n) = n/(e\ln(2n))$, as in @eq:bins-lower-condition. For $n > e^e$ the number $k$ is a nondecreasing function of $n$, since $\ell \mapsto e^\ell/\ell$ increases. So each value of $k$ holds on an interval of integers $n$. A program finds the first $n$ of each interval by bisection: $n = 94$ for $k = 4$, $5504$ for $k = 5$, $332106$ for $k = 6$ and $24128092$ for $k = 7$. At $94$ the condition fails, since $\rho(94) = 6.604 < 24$. The program then tests each $n$ of this interval in turn. The condition fails up to $n = 442$, where $\rho(442) = 23.967$, and holds from $n = 443$ on. At the other three points it holds, since $217.57 \ge 120$, $9113.2 \ge 720$ and $501707.6 \ge 5040$. For $n \le 93$ a test of each $n$ shows that the condition fails exactly for $3 \le n \le 83$. So @eq:bins-lower-condition fails exactly for $3 \le n \le 83$ and for $94 \le n \le 442$, and the proof of @cor:bins-max-load-lower covers every $n \ge 443$.
 :::
 
 ::: solution exr:bins-left
 Only one step of the proof of @thm:bins-two-choices uses the rule of choice: the bound on the probability that ball $t$ has height at least $i + 1$, given the past. All the rest uses only the counts $\nu_i$ and $\eta_i$, @eq:bins-nu-eta and @lem:bins-domination. So it suffices to prove @eq:bins-step for the new rule.
 
 Let $L_t$ and $R_t$ be the two choices of ball $t$, and let $X_t = (L_t, R_t)$. The tie rule is fixed, so the bin of ball $t$ is a function of $X_1, \dots, X_t$, and $X_t$ is independent of $X_1, \dots, X_{t-1}$. Ball $t$ has height at least $i + 1$ exactly when both $L_t$ and $R_t$ have load at least $i$, whatever the tie rule does. Let $\nu^L$ and $\nu^R$ be the numbers of bins with load at least $i$ in the two halves after $t - 1$ balls. Then $\nu^L + \nu^R = \nu_i(t-1)$, and, given the past, the probability of this event is
-$$ \frac{\nu^L}{n/2} \cdot \frac{\nu^R}{n/2} = \frac{4\nu^L\nu^R}{n^2} \le \frac{4}{n^2}\Bigl(\frac{\nu^L + \nu^R}{2}\Bigr)^{2} = \Bigl(\frac{\nu_i(t-1)}{n}\Bigr)^{2} . $$
+$$ \begin{aligned} \frac{\nu^L}{n/2} \cdot \frac{\nu^R}{n/2} &= \frac{4\nu^L\nu^R}{n^2} \\ &\le \frac{4}{n^2}\Bigl(\frac{\nu^L + \nu^R}{2}\Bigr)^{2} = \Bigl(\frac{\nu_i(t-1)}{n}\Bigr)^{2} . \end{aligned} $$
 So, as before, $\mathbb{P}(Y_t = 1 \mid X_1, \dots, X_{t-1}) \le (b/n)^2$, and @eq:bins-step holds. The rest of the proof gives @eq:bins-two-choices for this rule.
 :::
 
@@ -194,7 +194,7 @@ $$ 2(4 \cdot 2^i - i - 4) + i + 3 = 4 \cdot 2^{i+1} - (i + 1) - 4 . $$
 So it holds for all $i$ by induction. Also $a_i \ge 0$, so $\gamma_{i+1}/\gamma_i = 2^{-(a_i + i + 3)} \le \frac{1}{8}$.
 
 Step 2. Let the two chosen bins have the loads $u \le v$ before ball $t$ arrives. If $u \ge i$ and not both loads are at least $i + 1$, then $u = i$. The ball goes into a chosen bin with the least load $u = i$, so its height is $i + 1$, whatever the tie rule does. Now let $t$ be a ball of the phase $i$, so $t - 1 \ge t_i$. The counts never decrease, so on $F_i$ we have $\nu_i(t-1) \ge \gamma_i$. The two choices are independent of the past. So, given the past, on $F_i$ and when $\nu_{i+1}(t-1) < \gamma_{i+1}$,
-$$ \mathbb{P}\bigl(h(t) = i + 1 \bigm| \text{past}\bigr) \ge \Bigl(\frac{\gamma_i}{n}\Bigr)^{2} - \Bigl(\frac{\gamma_{i+1}}{n}\Bigr)^{2} \ge \frac{63}{64}\Bigl(\frac{\gamma_i}{n}\Bigr)^{2} \ge q_i . $$
+$$ \begin{aligned} \mathbb{P}\bigl(h(t) = i + 1 \bigm| \text{past}\bigr) &\ge \Bigl(\frac{\gamma_i}{n}\Bigr)^{2} - \Bigl(\frac{\gamma_{i+1}}{n}\Bigr)^{2} \\ &\ge \frac{63}{64}\Bigl(\frac{\gamma_i}{n}\Bigr)^{2} \ge q_i . \end{aligned} $$
 
 Step 3. Let $X_t = (I_{t,1}, I_{t,2}, C_t)$, as before @eq:bins-step. For each ball $t$ of the phase $i$, let $Z_t = 1$ when $F_i$ fails, or $h(t) = i + 1$, or $\nu_{i+1}(t-1) \ge \gamma_{i+1}$, and $Z_t = 0$ otherwise. Then $Z_t$ is a function of $X_1, \dots, X_t$. Given the past, the first and the third case are fixed, and in those cases $Z_t = 1$ surely. In the remaining case step 2 applies. So $\mathbb{P}(Z_t = 1 \mid \text{past}) \ge q_i$ always.
 
@@ -203,7 +203,7 @@ Assume that $F_i$ holds and $\sum_t Z_t \ge \gamma_{i+1}$, but $\nu_{i+1}(t_{i+1
 Let $N_i = n/2^{i+1}$. Apply @lem:bins-domination to the indicators $1 - Z_t$ of the $N_i$ balls of the phase, with $p = 1 - q_i$. For its first variable take the vector $(X_1, \dots, X_{t_i + 1})$, and then $X_{t_i + 2}, \dots, X_{t_{i+1}}$. The hypothesis for the first ball holds on average over the past, since it holds given each past. For each integer $s$ the lemma gives $\mathbb{P}(\sum_t Z_t \le s) \le \mathbb{P}(\operatorname{Bin}(N_i, q_i) \le s)$.
 
 Step 4. The mean is $N_i q_i = (n/2^{i+1}) \cdot \gamma_i^2/(2n^2) = \gamma_i^2/(2^{i+2}n) = 2\gamma_{i+1}$. By step 3 and part 3 of @cor:bins-chernoff-forms with $\delta = \frac{1}{2}$,
-$$ \mathbb{P}(F_i \setminus F_{i+1}) \le \mathbb{P}\Bigl(\sum_t Z_t < \gamma_{i+1}\Bigr) \le \mathbb{P}\bigl(\operatorname{Bin}(N_i, q_i) \le \gamma_{i+1}\bigr) \le e^{-\frac{1}{4} \cdot 2\gamma_{i+1}/2} = e^{-\gamma_{i+1}/4} . $$
+$$ \begin{aligned} \mathbb{P}(F_i \setminus F_{i+1}) &\le \mathbb{P}\Bigl(\sum_t Z_t < \gamma_{i+1}\Bigr) \le \mathbb{P}\bigl(\operatorname{Bin}(N_i, q_i) \le \gamma_{i+1}\bigr) \\ &\le e^{-\frac{1}{4} \cdot 2\gamma_{i+1}/2} = e^{-\gamma_{i+1}/4} . \end{aligned} $$
 
 Step 5. The $\gamma_i$ decrease to $0$ and $\gamma_0 = n \ge 8\ln n$, so $i_1$ exists, and $\gamma_i \ge 8\ln n$ for all $i \le i_1$. Since $\gamma_{i_1} > 8$, we have $a_{i_1} < \log_2 n - 3$. Also $a_i \ge 2^i$ and $a_i \ge i$ for $i \ge 1$. So $i_1 + 1 \le \log_2 n$, the phases $0, \dots, i_1 - 1$ have integer lengths, and $t_{i_1} \le n$. Also $2^{i_1} \le \log_2 n$, so $i_1 \le \log_2\log_2 n$.
 

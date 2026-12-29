@@ -44,11 +44,11 @@ Let $X$ and $\mu$ be as in @thm:bins-chernoff, with $\mu > 0$.
 Part 1. By @thm:bins-chernoff it is enough to show $\varphi(\delta) \ge \delta^2/3$ for $0 \le \delta \le 1$. Let $f(\delta) = \delta^2/3 - \varphi(\delta)$. Then $f(0) = 0$ and $f'(\delta) = \frac{2\delta}{3} - \ln(1 + \delta)$. Further $f''(\delta) = \frac{2}{3} - \frac{1}{1 + \delta}$, which is negative for $\delta < \frac{1}{2}$ and positive for $\delta > \frac{1}{2}$. So $f'$ decreases on $[0, \frac{1}{2}]$ and increases on $[\frac{1}{2}, 1]$, and its largest value on $[0, 1]$ is at an end point. Both end values are at most $0$: $f'(0) = 0$ and $f'(1) = \frac{2}{3} - \ln 2 < 0$. So $f' \le 0$ on $[0, 1]$, and $f(\delta) \le f(0) = 0$.
 
 Part 2. Let $1 + \delta = R/\mu$, so $1 + \delta \ge 6$. Since $e^\delta \le e^{1 + \delta}$, @thm:bins-chernoff gives
-$$ \mathbb{P}(X \ge R) \le \Bigl( \frac{e^{1 + \delta}}{(1 + \delta)^{1 + \delta}} \Bigr)^{\mu} = \Bigl( \frac{e}{1 + \delta} \Bigr)^{(1 + \delta)\mu} \le \Bigl( \frac{e}{6} \Bigr)^{R} \le 2^{-R} , $$
+$$ \begin{aligned} \mathbb{P}(X \ge R) &\le \Bigl( \frac{e^{1 + \delta}}{(1 + \delta)^{1 + \delta}} \Bigr)^{\mu} = \Bigl( \frac{e}{1 + \delta} \Bigr)^{(1 + \delta)\mu} \\ &\le \Bigl( \frac{e}{6} \Bigr)^{R} \le 2^{-R} , \end{aligned} $$
 where the last step uses $e < 3$.
 
 Part 3. Fix $t > 0$. The variable $e^{-tX}$ is positive, so Markov's inequality (@thm:markov-inequality) gives
-$$ \mathbb{P}\bigl(X \le (1 - \delta)\mu\bigr) = \mathbb{P}\bigl(e^{-tX} \ge e^{-t(1 - \delta)\mu}\bigr) \le e^{t(1 - \delta)\mu} \, \mathbb{E}\bigl[e^{-tX}\bigr] . $$
+$$ \begin{aligned} \mathbb{P}\bigl(X \le (1 - \delta)\mu\bigr) &= \mathbb{P}\bigl(e^{-tX} \ge e^{-t(1 - \delta)\mu}\bigr) \\ &\le e^{t(1 - \delta)\mu} \, \mathbb{E}\bigl[e^{-tX}\bigr] . \end{aligned} $$
 As in the proof of @thm:bins-chernoff with $-t$ in place of $t$, $\mathbb{E}[e^{-tX}] \le \exp(\mu(e^{-t} - 1))$. Choose $t = -\ln(1 - \delta) > 0$, so $e^{-t} - 1 = -\delta$. The exponent of the bound is $\mu\bigl(-\delta - (1 - \delta)\ln(1 - \delta)\bigr)$, which gives the first bound. For the second, expand $\ln(1 - \delta) = -\sum_{k \ge 1} \delta^k/k$:
 $$ \begin{aligned} (1 - \delta)\ln(1 - \delta) &= -\sum_{k \ge 1} \frac{\delta^k}{k} + \sum_{k \ge 1} \frac{\delta^{k+1}}{k} \\ &= -\delta + \sum_{k \ge 2} \frac{\delta^k}{k(k-1)} \ge -\delta + \frac{\delta^2}{2} . \end{aligned} $$
 So $-\delta - (1 - \delta)\ln(1 - \delta) \le -\delta^2/2$.

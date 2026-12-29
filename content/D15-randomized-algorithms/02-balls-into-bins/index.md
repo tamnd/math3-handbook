@@ -14,7 +14,7 @@ After this chapter you can:
 
 - prove the multiplicative Chernoff bound $\bigl(e^\delta/(1+\delta)^{1+\delta}\bigr)^{\mu}$ and its simple forms, and choose between it and Hoeffding's bound;
 - make an estimate reliable with probability $1 - \delta$ by the median of $8\ln(1/\delta)$ copies;
-- prove that the maximum load of $n$ balls in $n$ bins is at most $3\ln n/\ln\ln n$ with probability at least $1 - \frac{1}{n}$, and at least $\ln n/\ln\ln n$ with probability at least $1 - 2/n^2$ for $n \ge 5635$;
+- prove that the maximum load of $n$ balls in $n$ bins is at most $3\ln n/\ln\ln n$ with probability at least $1 - \frac{1}{n}$, and at least $\ln n/\ln\ln n$ with probability at least $1 - \frac{1}{n}$ for $n \ge 443$;
 - replace the dependent loads by independent Poisson variables, at the cost of a factor $e\sqrt{m}$, or $2$ for monotone events;
 - bound the number of empty bins and the time to fill all bins;
 - prove by layered induction that two choices give a maximum load of at most $\log_2\log_2 n + 8$ with probability $1 - o(1/n)$;

@@ -39,7 +39,7 @@ We prove the lemma by induction on $N$, for all probability spaces at once. For 
 Assume the claim for $N$, and take $N + 1$ variables. Fix a value $x$ of $X_1$ with positive probability, and let $y = Y_1$ on the event $X_1 = x$. Under the conditional probability $\mathbb{P}(\cdot \mid X_1 = x)$, the variables $X_2, \dots, X_{N+1}$ and the indicators $Y_2, \dots, Y_{N+1}$ satisfy the hypotheses of the lemma with $N$ in place of $N + 1$. So the induction hypothesis gives
 $$ \mathbb{P}\bigl(Y_2 + \dots + Y_{N+1} \ge k - y \bigm| X_1 = x\bigr) \le G_N(k - y) . $$
 Average over $x$, and let $q = \mathbb{P}(Y_1 = 1) \le p$. Since $G_N(k-1) \ge G_N(k)$,
-$$ \mathbb{P}\Bigl(\sum_{t=1}^{N+1} Y_t \ge k\Bigr) \le (1 - q)\,G_N(k) + q\,G_N(k-1) \le (1 - p)\,G_N(k) + p\,G_N(k-1) = G_{N+1}(k) . $$
+$$ \begin{aligned} \mathbb{P}\Bigl(\sum_{t=1}^{N+1} Y_t \ge k\Bigr) &\le (1 - q)\,G_N(k) + q\,G_N(k-1) \\ &\le (1 - p)\,G_N(k) + p\,G_N(k-1) = G_{N+1}(k) . \end{aligned} $$
 :::
 
 We apply the lemma with $X_t = (I_{t,1}, I_{t,2}, C_t)$. Here the bin of ball $t$ is a function of $X_1, \dots, X_t$, and the choices $(I_{t,1}, I_{t,2})$ are independent of $X_1, \dots, X_{t-1}$. Fix $i \ge 1$ and $b$ with $0 \le b \le n$, and let $Y_t = 1$ when $h(t) \ge i + 1$ and $\nu_i(t - 1) \le b$. Given $X_1, \dots, X_{t-1}$, the number $\nu_i(t-1)$ is fixed, and $Y_t = 1$ has probability $(\nu_i(t-1)/n)^2 \le (b/n)^2$ if $\nu_i(t-1) \le b$, and $0$ otherwise. The counts $\nu_i(t)$ never decrease in $t$. So on the event $\nu_i(m) \le b$, every ball of height at least $i + 1$ has $Y_t = 1$, and $\eta_{i+1}(m) = Y_1 + \dots + Y_m$. The lemma gives, for each $k$,
@@ -77,11 +77,11 @@ where the last step uses $np_i \ge 2\ln n$, which holds since $i < i^*$. The com
 Next we bound $i^*$. Let $k_0 = \lceil \log_2\log_2 n \rceil$. Since $n \ge 3$, $\log_2 n > 1$ and $k_0 \ge 1$. By the closed form, $np_{6+k} = \beta_{6+k}^2/n = n\,2^{-2^{k+1}}/e^2$. For $k = k_0 - 1$ we have $2^{k+1} = 2^{k_0} \ge \log_2 n$, so $2^{-2^{k+1}} \le 1/n$ and $np_{5+k_0} \le e^{-2} = 0.135$. This is less than $2\ln 3 = 2.197 \le 2\ln n$. So $i^* \le 5 + k_0$.
 
 Step 3. Let $F$ be the event $\nu_{i^*+1} \le 6\ln n$. On $E_{i^*} \setminus F$ we have $\eta_{i^*+1} > 6\ln n$. Apply @eq:bins-step with $b = \beta_{i^*}$, and then @thm:bins-chernoff with the mean $np_{i^*} < 2\ln n$, with $\mu_H = 2\ln n$ and with $\delta = 2$:
-$$ \mathbb{P}(E_{i^*} \setminus F) \le \mathbb{P}\bigl(\operatorname{Bin}(n, p_{i^*}) \ge 6\ln n\bigr) \le \Bigl(\frac{e^2}{27}\Bigr)^{2\ln n} = n^{-2(3\ln 3 - 2)} \le n^{-2} , $$
+$$ \begin{aligned} \mathbb{P}(E_{i^*} \setminus F) &\le \mathbb{P}\bigl(\operatorname{Bin}(n, p_{i^*}) \ge 6\ln n\bigr) \le \Bigl(\frac{e^2}{27}\Bigr)^{2\ln n} \\ &= n^{-2(3\ln 3 - 2)} \le n^{-2} , \end{aligned} $$
 since $2(3\ln 3 - 2) = 2.591674$.
 
 Step 4. If $6\ln n \ge n$, then $648\ln^4 n/n^2 \ge n^2/2 > 1$, and @eq:bins-two-choices holds, because every probability is at most $1$. So let $6\ln n < n$, and apply @eq:bins-step with $i^* + 1$ in place of $i$ and $b = 6\ln n$. The probability that a binomial variable is at least $2$ is at most the expected number of pairs of successes, so
-$$ \mathbb{P}(\eta_{i^*+2} \ge 2 \text{ and } F) \le \binom{n}{2}\Bigl(\frac{6\ln n}{n}\Bigr)^{4} \le \frac{n^2}{2} \cdot \frac{1296 \ln^4 n}{n^4} = \frac{648\ln^4 n}{n^2} . $$
+$$ \begin{aligned} \mathbb{P}(\eta_{i^*+2} \ge 2 \text{ and } F) &\le \binom{n}{2}\Bigl(\frac{6\ln n}{n}\Bigr)^{4} \\ &\le \frac{n^2}{2} \cdot \frac{1296 \ln^4 n}{n^4} = \frac{648\ln^4 n}{n^2} . \end{aligned} $$
 If some bin has load at least $i^* + 3$, it holds two balls of heights $i^* + 2$ and $i^* + 3$, so $\eta_{i^*+2} \ge 2$. Putting the three bounds together,
 $$ \mathbb{P}\Bigl(\max_j X_j \ge i^* + 3\Bigr) \le \frac{i^* - 6}{n^2} + \frac{1}{n^2} + \frac{648\ln^4 n}{n^2} = \frac{i^* - 5 + 648\ln^4 n}{n^2} . $$
 Now $i^* + 3 \le k_0 + 8$, so the event in @eq:bins-two-choices lies in the event on the left. Also $i^* - 5 \le k_0 \le 1 + \log_2 n \le 1 + 1.45\ln n \le 3\ln n \le 52\ln^4 n$, since $\ln n \ge \ln 3 > 1$. This gives @eq:bins-two-choices.
@@ -103,11 +103,11 @@ Let $m = n = 10^6$. The layers of @eq:bins-layers and their means are as follows
 
 Here $2\ln n = 27.6310$, so $i^* = 9$. The proof shows that the maximum load is at most $i^* + 2 = 11$, with an error of at most $(4 + 648\ln^4 n)/n^2 = 2.36 \cdot 10^{-5}$. The weaker form @eq:bins-two-choices gives the bound $\lceil \log_2\log_2 n \rceil + 7 = 12$ with an error of at most $700\ln^4 n/n^2 = 2.55 \cdot 10^{-5}$. The values of $i^*$ are $7$ for $n = 10^3$ and $10$ for $n = 10^9$ and $n = 10^{12}$.
 
-The true loads are much smaller, as @fig:bins-layers shows. One run with the generator `rand.NewPCG(7, 1000000)` of Go and two choices, with ties to the first chosen bin, gave $\nu_1, \dots, \nu_4 = 761719, 229414, 8859, 8$, and maximum load $4$. Then one choice, with the same generator continued, gave $\nu_1, \dots, \nu_9 = 632087, 264527, 80203, 18966, 3543, 575, 84, 14, 1$, and maximum load $9$. With two choices the counts fall like a square at each step; with one choice they fall by a factor that grows only slowly.
+The true loads are much smaller. One run with the generator `rand.NewPCG(7, 1000000)` of Go and two choices, with ties to the first chosen bin, gave $\nu_1, \dots, \nu_4 = 761719, 229414, 8859, 8$, and maximum load $4$. Then one choice, with the same generator continued, gave $\nu_1, \dots, \nu_9 = 632087, 264527, 80203, 18966, 3543, 575, 84, 14, 1$, and maximum load $9$. With two choices the counts fall like a square at each step; with one choice they fall by a factor that grows only slowly. @fig:bins-layers shows the same picture for another pair of runs with the same parameters.
 :::
 
 ::: figure fig:bins-layers {fig=d15-bins-layers width=0.85}
-For $n = 10^6$ balls in $10^6$ bins, the $\log_{10}$ of the number $\nu_i$ of bins with load at least $i$, for $i = 1, \dots, 10$. The dashed curve is one run with one choice, and the solid curve is one run with two choices. Both runs use the generator `random.Random(7)` of Python. The dotted curve shows the layers $\beta_6, \dots, \beta_9$ of @eq:bins-layers. The stair of two choices ends at $i = 4$, far below the layers of the proof.
+For $n = 10^6$ balls in $10^6$ bins, the $\log_{10}$ of the number $\nu_i$ of bins with load at least $i$, for $i = 1, \dots, 10$. The dashed curve is one run with one choice, and the solid curve is one run with two choices. Both runs use the generator `random.Random(7)` of Python, so they are not the runs of @ex:bins-million. The dotted curve shows the layers $\beta_6, \dots, \beta_9$ of @eq:bins-layers. The stair of two choices ends at $i = 4$, far below the layers of the proof.
 :::
 
 The same proof works for $m = 2n$ balls (@exr:bins-two-n), and for the rule that chooses one bin in each half of the bins and breaks ties to the left (@exr:bins-left). The generator of @ex:bins-million, continued after its two runs, gave the following. The rule with halves gave $\nu_1, \nu_2, \nu_3 = 771932, 223655, 4413$, with maximum load $3$, and two choices with $m = 2 \cdot 10^6$ balls gave $\nu_1, \dots, \nu_5 = 964347, 748384, 271114, 16131, 24$, with maximum load $5$.

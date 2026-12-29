@@ -45,7 +45,7 @@ The leading term $\ln n/\ln \ln n$ is $3.574$, $5.261$ and $6.837$ for these thr
 ::: example ex:bins-max-load-thousand (A thousand balls)
 Let $m = n = 1000$. One load has the law $\operatorname{Bin}(1000, \frac{1}{1000})$. Its exact tails are $\mathbb{P}(X_j \ge 4) = 0.0189268$, $\mathbb{P}(X_j \ge 5) = 0.00363688$, $\mathbb{P}(X_j \ge 6) = 0.00058807$ and $\mathbb{P}(X_j \ge 7) = 8.197 \cdot 10^{-5}$. For $M = 4$ the bound @eq:bins-one-load gives $\binom{1000}{4}/1000^4 = 0.0414171$ and $1/4! = 0.0416667$.
 
-The expected number of bins with load at least $4$ is $1000 \cdot 0.0189268 = 18.9$. In the run of @sec:bins-opening there were $17$ such bins, and $3$ bins with load $5$. The expected number of bins with load at least $7$ is $0.082$, so by the union bound the maximum load is at most $6$ with probability at least $0.918$. The threshold of @prop:bins-max-load-upper is $10.72$. Its proof shows $\mathbb{P}(X_j \ge 11) \le 2.37 \cdot 10^{-8}$, against the exact $9.59996 \cdot 10^{-9}$.
+The expected number of bins with load at least $4$ is $1000 \cdot 0.0189268 = 18.9$. In the run of @sec:bins-opening there were $17$ such bins, and $3$ bins with load $5$. The expected number of bins with load at least $7$ is $0.082$, so by the union bound the maximum load is at most $6$ with probability at least $0.918$. The threshold of @prop:bins-max-load-upper is $10.72$. The first bound of @eq:bins-one-load gives $\mathbb{P}(X_j \ge 11) \le 2.37 \cdot 10^{-8}$, against the exact $9.59996 \cdot 10^{-9}$.
 :::
 
 The same count works for any number $m$ of balls. The load $X_j$ is at least $M$ only if some set of $M$ balls lies in the bin $j$, so for $1 \le M \le m$

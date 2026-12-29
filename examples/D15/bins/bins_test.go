@@ -196,33 +196,46 @@ func TestPoisson(t *testing.T) {
 	rel(t, "P(Poi(10)<=10)", PoissonCDF(10, 10), 0.58304)
 	rel(t, "P(Poi(100)<=100)", PoissonCDF(100, 100), 0.526562)
 	for _, c := range []struct {
-		n  float64
-		k  int
-		ok bool
-	}{{100, 4, false}, {1e3, 4, true}, {1e6, 6, true}, {1e9, 7, true}} {
-		k, ok := LowerK(c.n)
-		if k != c.k || ok != c.ok {
-			t.Errorf("n=%g: k=%d ok=%v, want %d %v", c.n, k, ok, c.k, c.ok)
+		n    float64
+		k    int
+		a, b bool
+	}{{100, 4, false, false}, {1e3, 4, true, true}, {1e6, 6, true, true}, {1e9, 7, true, true}} {
+		k, a, b := LowerK(c.n)
+		if k != c.k || a != c.a || b != c.b {
+			t.Errorf("n=%g: k=%d a=%v b=%v, want %d %v %v", c.n, k, a, b, c.k, c.a, c.b)
 		}
 	}
-	// the last failure of the condition k! <= n/(2e ln n) below 200000 is n = 5634
-	last := 0
+	// for n <= 200000, the condition k! <= n/(e ln 2n) fails exactly for 3 <= n <= 83 and 94 <= n <= 442
+	fails, start := "", 0
+	for n := 3; n <= 200001; n++ {
+		_, _, b := LowerK(float64(n))
+		if !b && start == 0 {
+			start = n
+		}
+		if b && start != 0 {
+			fails += fmt.Sprintf("[%d %d]", start, n-1)
+			start = 0
+		}
+	}
+	if fails != "[3 83][94 442]" {
+		t.Errorf("the condition fails on %s", fails)
+	}
+	// k! <= n/(2e ln n) implies k! <= n/(e ln 2n), since ln 2n <= 2 ln n for n >= 2
 	for n := 3; n <= 200000; n++ {
-		if _, ok := LowerK(float64(n)); !ok {
-			last = n
+		if _, a, b := LowerK(float64(n)); a && !b {
+			t.Errorf("n=%d: the first inequality holds and the second fails", n)
 		}
 	}
-	wantInt(t, "last failure", last, 5634)
-	// From 5635 to e^(e^3): ln n/ln ln n increases for n >= 16, so k is constant on blocks of n, and n/ln n
-	// increases, so it is enough to check n = 5635 and the first n of each later block (k = 6 and 7).
+	// From 443 to e^(e^3): ln n/ln ln n increases for n >= 16, so k is constant on blocks of n, and n/ln 2n
+	// increases, so it is enough to check n = 443 and the first n of each later block (k = 5, 6 and 7).
 	top := math.Exp(math.Exp(3))
 	L := func(n float64) float64 { return math.Log(n) / math.Log(math.Log(n)) }
-	if _, ok := LowerK(5635); !ok {
-		t.Error("the condition fails at n = 5635")
+	if k, _, b := LowerK(443); k != 4 || !b {
+		t.Errorf("n = 443: k=%d b=%v", k, b)
 	}
 	starts := 0
-	for k := 6; float64(k-1) < L(top); k++ {
-		lo, hi := 5635.0, top // L(lo) <= k-1 < L(hi)
+	for k := 5; float64(k-1) < L(top); k++ {
+		lo, hi := 443.0, top // L(lo) <= k-1 < L(hi)
 		for hi-lo > 1 {
 			mid := math.Floor((lo + hi) / 2)
 			if L(mid) > float64(k-1) {
@@ -231,12 +244,12 @@ func TestPoisson(t *testing.T) {
 				lo = mid
 			}
 		}
-		if kk, ok := LowerK(hi); kk != k || !ok {
-			t.Errorf("block k=%d starts at n=%g: k=%d ok=%v", k, hi, kk, ok)
+		if kk, _, b := LowerK(hi); kk != k || !b {
+			t.Errorf("block k=%d starts at n=%g: k=%d b=%v", k, hi, kk, b)
 		}
 		starts++
 	}
-	wantInt(t, "blocks checked", starts, 2)
+	wantInt(t, "blocks checked", starts, 3)
 	if L(top) >= 7 {
 		t.Errorf("ln n/ln ln n at e^(e^3) is %g, not below 7", L(top))
 	}
@@ -388,7 +401,10 @@ func TestExtras(t *testing.T) {
 	near(t, "e^2/27 exponent", 2*(2-3*math.Log(3)), -2.591674, 5e-7)
 	near(t, "log2 log2 n - ln ln n/ln 2", -math.Log(math.Ln2)/math.Ln2, 0.528766, 5e-7)
 	rel(t, "(e/4)^20", math.Pow(math.E/4, 20), 0.000441255)
-	near(t, "n/(2e ln n) at 10^6", 1e6/(2*math.E*math.Log(1e6)), 13314, 0.5)
-	near(t, "n/(2e ln n) at 5634", 5634/(2*math.E*math.Log(5634)), 119.9916, 5e-5)
+	near(t, "rho(10^6)", Rho(1e6), 25356, 0.5)
+	near(t, "rho(10^9)", Rho(1e9), 1.718e7, 5e3)
+	near(t, "rho(100)", Rho(100), 6.943, 5e-4)
+	near(t, "rho(442)", Rho(442), 23.967, 5e-4)
+	near(t, "2 exp(-1000/(24e))", 2*math.Exp(-1000/(24*math.E)), 4.41e-7, 5e-10)
 	near(t, "e^(e^3)", math.Exp(math.Exp(3)), 5.28491e8, 5e3)
 }

@@ -27,22 +27,28 @@ func TestSolutions(t *testing.T) {
 	near(t, "253/365", 253.0/365, 0.693, 5e-4)
 	near(t, "12 ln 2 - 1", 12*math.Ln2-1, 7.318, 5e-4)
 
-	// exr:bins-lower-constants, part 4: the least n of each interval with a fixed k, and the bound there
+	// cor:bins-max-load-lower and exr:bins-lower-constants, part 4: the first n of each interval with a fixed k,
+	// and rho(n) = n/(e ln 2n) there; n = 443 is where the condition starts to hold for k = 4
 	for _, c := range []struct {
-		n    float64
-		k    int
-		ok   bool
-		size float64
-	}{{94, 4, false, 3.80568}, {5504, 5, false, 117.541}, {332106, 6, true, 4805.04}, {24128092, 7, true, 261082.6}} {
-		k, ok := LowerK(c.n)
+		n   float64
+		k   int
+		ok  bool
+		rho float64
+		tol float64
+	}{{94, 4, false, 6.604, 5e-4}, {5504, 5, true, 217.57, 5e-3}, {332106, 6, true, 9113.2, 0.05}, {24128092, 7, true, 501707.6, 0.05}} {
+		k, _, b := LowerK(c.n)
 		wantInt(t, "k", k, c.k)
-		if ok != c.ok {
-			t.Errorf("n=%g: condition %v, want %v", c.n, ok, c.ok)
+		if b != c.ok {
+			t.Errorf("n=%g: condition %v, want %v", c.n, b, c.ok)
 		}
-		if k0, _ := LowerK(c.n - 1); k0 != c.k-1 {
+		if k0, _, _ := LowerK(c.n - 1); k0 != c.k-1 {
 			t.Errorf("n=%g: k = %d one step before, want %d", c.n-1, k0, c.k-1)
 		}
-		near(t, "n/(2e ln n)", c.n/(2*math.E*math.Log(c.n)), c.size, 5e-2)
+		near(t, "rho", Rho(c.n), c.rho, c.tol)
+	}
+	near(t, "rho(443)", Rho(443), 24.013, 5e-4)
+	if k, _, b := LowerK(442); k != 4 || b {
+		t.Errorf("n = 442: k=%d b=%v, want 4 false", k, b)
 	}
 	// exr:bins-lower-constants, parts 2 and 3, at ell = 3
 	x := math.Exp(3) / 3
