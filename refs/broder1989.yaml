@@ -1,0 +1,10 @@
+key: broder1989
+type: inproceedings
+authors: [Andrei Broder]
+title: Generating random spanning trees
+venue: 30th Annual Symposium on Foundations of Computer Science
+pages: 442-447
+year: 1989
+doi: 10.1109/SFCS.1989.63516
+open: false
+note: The algorithm that runs a random walk until it covers the graph and keeps the edge of first entrance into each vertex, found at the same time as Aldous found it.
