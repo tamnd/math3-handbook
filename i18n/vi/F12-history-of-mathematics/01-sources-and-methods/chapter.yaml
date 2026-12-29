@@ -1,0 +1,9 @@
+title: "Nguồn và phương pháp: làm sao ta biết các nhà toán học xưa đã biết gì"
+budget: 32
+concepts: [primary-source, critical-edition, conformal-translation, conventional-radiocarbon-age, inverse-variance-weighted-mean, historical-legend]
+figures: [f12-srcm-timeline, f12-srcm-copy-chain, f12-srcm-decay, f12-srcm-weights, f12-srcm-bakhshali, f12-srcm-legend-gap, f12-srcm-milestone]
+sources: [robson2001, mansfieldwildberger2017, heath1908, heath1921v1, hoyrup2017, stuiver1977, reimer2020, wardwilson1978, chivall2024, hoyrup2017aims, taylor1818, morgan1914, galois1846, cardano1545, abel1826b, bronkramsey2025]
+source: content/F12-history-of-mathematics/01-sources-and-methods/chapter.yaml
+source_hash: "398d7ee7"
+translator: agent
+reviewed_by: ""

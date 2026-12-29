@@ -1,0 +1,6 @@
+# The labels of figs/F12/f12-meso-plimpton-triangles.py in Vietnamese.
+'row 1, 44.76°': 'hàng 1, 44.76°'
+'row 11, 36.87°': 'hàng 11, 36.87°'
+'row 15, 31.89°': 'hàng 15, 31.89°'
+alt:
+  f12-meso-plimpton-triangles: "Mười lăm tam giác vuông có một đỉnh chung ở góc dưới bên trái và một cạnh dài nằm ngang chung có độ dài 1. Các đường chéo của chúng tạo thành một hình quạt gồm mười lăm đường thẳng, kết thúc trên một đường thẳng đứng ở khoảng cách 1, ở các độ cao từ khoảng 0.99 với hàng 1 xuống khoảng 0.62 với hàng 15. Một đường nét đứt ở góc 45 độ nằm phía trên tất cả các đường đó. Các hàng 1, 11 và 15 được ghi nhãn bằng góc của chúng, 44.76, 36.87 và 31.89 độ."

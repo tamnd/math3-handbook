@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.29pt" height="168.78pt" viewBox="0 0 293.29 168.78">
-<!-- figure f12-srcm-bakhshali from figs/F12/f12-srcm-bakhshali.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-srcm-bakhshali", "source": "figs/F12/f12-srcm-bakhshali.py", "function": "draw", "labels": [], "sha256": "aa014be26fde127f64d239990db46dea26acbd10d5ab7407c9429689773ba45d", "alt": "Five points with vertical error bars, one for each of folios 15, 16, 23, 33 and 55, against a vertical axis of radiocarbon age from 1000 to 1180 years BP. The point of folio 16 is at 1047 and drawn in a second colour; the others lie between 1096 and 1145. A shaded band around a solid line at 1107 shows the weighted mean of all five. A dashed line at 1123 shows the weighted mean of the four folios without folio 16."}</metadata>
+<!-- figure f12-srcm-bakhshali from figs/F12/f12-srcm-bakhshali.py, function draw; fig:srcm-bakhshali -->
+<metadata id="m3-figure">{"name": "f12-srcm-bakhshali", "source": "figs/F12/f12-srcm-bakhshali.py", "function": "draw", "labels": ["fig:srcm-bakhshali"], "sha256": "aa014be26fde127f64d239990db46dea26acbd10d5ab7407c9429689773ba45d", "alt": "Five points with vertical error bars, one for each of folios 15, 16, 23, 33 and 55, against a vertical axis of radiocarbon age from 1000 to 1180 years BP. The point of folio 16 is at 1047 and drawn in a second colour; the others lie between 1096 and 1145. A shaded band around a solid line at 1107 shows the weighted mean of all five. A dashed line at 1123 shows the weighted mean of the four folios without folio 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

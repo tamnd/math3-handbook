@@ -18,7 +18,7 @@ The value has a name in another text. A list of coefficients, YBC 7243, gives $1
 
 ## How good is the value?
 
-The square of the value is $1;59,59,59,38,1,40$ (@exr:meso-square-value), a little less than 2. Fowler and Robson square the neighbors of the value in a note. They conclude that $1;24,51,10$ is the best approximation of $\sqrt 2$ with three sexagesimal places (p. 375). Here is the reason in our terms. From $(1;24,51,10)^2 < 2 < (1;24,51,11)^2$ we get $1;24,51,10 < \sqrt 2 < 1;24,51,11$. The gap between the two ends is $1/60^3 \approx 4.6 \cdot 10^{-6}$, and $\sqrt 2$ lies $6.0 \cdot 10^{-7}$ above the lower end. So the lower end is the nearer one.
+The square of the value is $1;59,59,59,38,1,40$ (@exr:meso-square-value), a little less than 2. Fowler and Robson square the neighbors of the value in a note. They conclude that $1;24,51,10$ is the best four-place approximation of $\sqrt 2$ (p. 375). They count the place of the units, so in our count the value has three places. Here is the reason in our terms. From $(1;24,51,10)^2 < 2 < (1;24,51,11)^2$ we get $1;24,51,10 < \sqrt 2 < 1;24,51,11$. The gap between the two ends is $1/60^3 \approx 4.6 \cdot 10^{-6}$, and $\sqrt 2$ lies $6.0 \cdot 10^{-7}$ above the lower end. So the lower end is the nearer one.
 
 ## A reconstruction of the method
 

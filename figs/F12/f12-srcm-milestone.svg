@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="140.59pt" viewBox="0 0 377.76 140.59">
-<!-- figure f12-srcm-milestone from figs/F12/f12-srcm-milestone.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-srcm-milestone", "source": "figs/F12/f12-srcm-milestone.py", "function": "draw", "labels": [], "sha256": "a4608a937d24efb48b04a3933b124840aba763c901c5aaffff73854d3914f92f", "alt": "Six boxes in two rows of three, joined by arrows in reading order. Top row: BM 13901, a square and its side, Sections 2.1 and 2.4; al-Khwarizmi, six cases, Sections 6.1, 6.3 and 6.4; Khayyam, cubics by conics, Sections 6.5 and 6.6. Bottom row: Cardano and Ferrari, cubic and quartic, Sections 7.1 and 7.3 to 7.7; Lagrange, resolvents, Sections 11.1 and 11.2; Abel and Galois, degree five, Sections 11.4 to 11.6."}</metadata>
+<!-- figure f12-srcm-milestone from figs/F12/f12-srcm-milestone.py, function draw; fig:srcm-milestone -->
+<metadata id="m3-figure">{"name": "f12-srcm-milestone", "source": "figs/F12/f12-srcm-milestone.py", "function": "draw", "labels": ["fig:srcm-milestone"], "sha256": "a4608a937d24efb48b04a3933b124840aba763c901c5aaffff73854d3914f92f", "alt": "Six boxes in two rows of three, joined by arrows in reading order. Top row: BM 13901, a square and its side, Sections 2.1 and 2.4; al-Khwarizmi, six cases, Sections 6.1, 6.3 and 6.4; Khayyam, cubics by conics, Sections 6.5 and 6.6. Bottom row: Cardano and Ferrari, cubic and quartic, Sections 7.1 and 7.3 to 7.7; Lagrange, resolvents, Sections 11.1 and 11.2; Abel and Galois, degree five, Sections 11.4 to 11.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

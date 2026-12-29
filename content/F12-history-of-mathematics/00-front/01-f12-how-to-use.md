@@ -46,7 +46,7 @@ You need these parts of earlier books.
 - From G2: the axioms of Hilbert in Chapter 1, spherical geometry in Chapter 7, and the models of the hyperbolic plane in Chapters 10 to 12. Chapter 12 uses them.
 - From F1: Euclid's algorithm in Section 8.4, and countable sets and the diagonal argument in Chapter 10. Chapters 3 and 12 use them.
 
-Chapters 1 to 6 need only school mathematics and F1. Take the test @sec:f12-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you reach the chapter that needs it.
+Chapters 1 to 6 need school mathematics, F1, and the natural logarithm with its derivative from N1, which Chapter 1 uses. Take the test @sec:f12-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you reach the chapter that needs it.
 
 ## How a chapter goes
 
@@ -82,7 +82,7 @@ The book writes old numbers and old words in modern signs, and the table says ho
 | Notation | Meaning |
 | --- | --- |
 | $1;24,51,10$ | the sexagesimal number $1 + \frac{24}{60} + \frac{51}{60^2} + \frac{10}{60^3}$; the semicolon separates the whole part, and the commas separate the places |
-| $1\ 24\ 51\ 10$ | a sexagesimal number as a tablet writes it, with no mark of its size; used only in transcriptions |
+| $1\,24\,51\,10$ | a sexagesimal number as a tablet writes it, with no mark of its size; used only in transcriptions |
 | $1/n$ | a unit fraction; the Egyptian sign is described in words |
 | $a : b$ | the ratio of two magnitudes; in Euclid a ratio is not a number |
 | $x$, $x^2$, $x^3$ | the unknown, its square and its cube; the text gives each time the word of the translation, such as "thing", "square" or "cube" |

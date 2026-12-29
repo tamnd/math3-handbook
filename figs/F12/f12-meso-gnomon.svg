@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.19pt" height="134.13pt" viewBox="0 0 336.19 134.13">
-<!-- figure f12-meso-gnomon from figs/F12/f12-meso-gnomon.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-meso-gnomon", "source": "figs/F12/f12-meso-gnomon.py", "function": "draw", "labels": [], "sha256": "138840d490e7d62e6518992c9ffc7ffe9b8e32ae8718c2f7c0809af29378fa38", "alt": "Two panels. On the left, a square of side x carries on its right a rectangle of width b, cut by a dashed line into two halves of width b over 2; the outer half is tinted. On the right, the tinted half lies below the square, so that square and two halves form a gnomon. The small square of side b over 2 in the lower right corner is dashed and tinted in another color; it completes a square of side x plus b over 2."}</metadata>
+<!-- figure f12-meso-gnomon from figs/F12/f12-meso-gnomon.py, function draw; fig:meso-gnomon -->
+<metadata id="m3-figure">{"name": "f12-meso-gnomon", "source": "figs/F12/f12-meso-gnomon.py", "function": "draw", "labels": ["fig:meso-gnomon"], "sha256": "138840d490e7d62e6518992c9ffc7ffe9b8e32ae8718c2f7c0809af29378fa38", "alt": "Two panels. On the left, a square of side x carries on its right a rectangle of width b, cut by a dashed line into two halves of width b over 2; the outer half is tinted. On the right, the tinted half lies below the square, so that square and two halves form a gnomon. The small square of side b over 2 in the lower right corner is dashed and tinted in another color; it completes a square of side x plus b over 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

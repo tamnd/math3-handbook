@@ -8,5 +8,5 @@ number: 4
 year: 2017
 pages: 395-419
 doi: 10.1016/j.hm.2017.08.001
-open: false
-note: Reads the tablet Plimpton 322 as a table of trigonometry with exact sexagesimal ratios. Not opened for this book; we know its title and data from Crossref only.
+open: true
+note: Reads the tablet Plimpton 322 as a table of trigonometry with exact sexagesimal ratios. Open access under CC BY-NC-ND 4.0, as the first page of the article and Crossref state; a copy is in the UNSW repository at http://hdl.handle.net/1959.4/unsworks_49132. That PDF has a cover page, so the printed page is the PDF page plus 393.

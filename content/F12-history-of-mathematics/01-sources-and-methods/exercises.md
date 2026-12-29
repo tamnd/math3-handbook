@@ -79,7 +79,7 @@ Then explain in one or two sentences what part of $-2 \ln L$ the statistic $T$ i
 :::
 
 ::: exercise exr:srcm-bakhshali-t {level=3}
-Compute. The Bakhshali report gives $T = 11.416$ for the five folios, and the table of @sec:srcm-dating gives $T = 11.45$.
+Compute. The Bakhshali report gives $T = 11.416$ for the five folios, and @ex:srcm-bakhshali-five gives $T = 11.45$.
 
 1. Recompute $\bar{t}$, $1/\sqrt{W}$ and $T$ from the five published ages with a program, to four decimal places.
 2. Prove that $\partial T / \partial t_j = 2 w_j (t_j - \bar{t})$.
