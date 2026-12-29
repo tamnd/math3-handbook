@@ -44,7 +44,7 @@ Take $x = 2;24 = 12/5$, so $1/x = 0;25$. Then $d/l = (2;24 + 0;25)/2 = 1;24,30 =
 | 14 | $1;51,6,40$ | 50 | 27 | 29 31 | 53 49 | 45 00 |
 | 15 | $1;48$ | 9 | 5 | 28 | 53 | 45 |
 
-Row 11 is 15 times the triple $(3, 4, 5)$, and in row 15 both $p$ and $q$ are odd (@exr:meso-row-fifteen). The other rows are the triples of part 2. In every row $p$ and $q$ are regular, so $x$ and $1/x$ have finite expansions (@thm:meso-regular). Robson's Table 1 adds the column $l$; it prints 1 20 in row 5 and 1 54 in row 10, where the rule gives 1 12 and 1 48 00 (p. 173). The tablet has seven errors against these values, and Chapter 1 lists them (@sec:srcm-recompute).
+Row 11 is 15 times the triple $(3, 4, 5)$, and in row 15 both $p$ and $q$ are odd (@exr:meso-row-fifteen). The other rows are the triples of part 2. In every row $p$ and $q$ are regular, so $x$ and $1/x$ have finite expansions (@thm:meso-regular). Robson's Table 1 adds the column $l$; it prints 1 20 in row 5 and 1 54 in row 10, where the rule gives 1 12 and 1 48 00 (p. 173). Her Table 6 prints 0;33 20 for $(x - 1/x)/2$ in row 15, where the right value is 0;37 20 (p. 186). The tablet has seven errors against these values, and Chapter 1 lists them (@sec:srcm-recompute).
 
 ## The order of the rows
 
@@ -52,7 +52,7 @@ Column I falls from row to row, and so does $x$. The reason is that $x + 1/x$ gr
 $$ \left(y + \frac{1}{y}\right) - \left(x + \frac{1}{x}\right) = (y - x)\left(1 - \frac{1}{xy}\right) > 0. $$
 So $(d/l)^2 = (x + 1/x)^2/4$ is larger for a larger $x$, and to sort column I is to sort $x$.
 
-The angle $\theta$ opposite $b$ has $\tan\theta = b/l$. @fig:meso-plimpton-triangles draws the fifteen triangles with $l = 1$. The angles fall from 44.76° in row 1 to 31.89° in row 15, and all are under 45° (@exr:meso-under-45). The steps between rows run from 0.46° to 1.89°, so the angles are not equally spaced.
+The angle $\theta$ opposite $b$ has $\tan\theta = b/l$. @fig:meso-plimpton-triangles draws the fifteen triangles with $l = 1$. The angles fall from 44.76° in row 1 to 31.89° in row 15, and all are under 45° (@exr:meso-under-45). The steps between rows run from 0.47° to 1.89°, so the angles are not equally spaced.
 
 ::: figure fig:meso-plimpton-triangles {fig=f12-meso-plimpton-triangles width=0.6}
 The fifteen triangles of Plimpton 322 with long side $l = 1$ and a common vertex. The diagonal of row $n$ ends at height $b/l$. Rows 1, 11 and 15 are marked with their angles; the dashed line is at 45°.
