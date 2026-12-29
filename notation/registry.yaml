@@ -810,6 +810,8 @@ symbols:
     concept: cofactor
     volume: A1
     local:
+      - scope: A14/05-ordered-groups-holder
+        meaning: 'the smallest convex subgroup of an ordered abelian group that contains g > 0, as C_g'
       - scope: G14/13-chern-classes
         meaning: 'the normal cone of a closed subscheme Z of X, as C_ZX'
         concept: normal-cone-subscheme
@@ -1357,6 +1359,8 @@ symbols:
     concept: householder-reflection
     volume: A1
     local:
+      - scope: A14/05-ordered-groups-holder
+        meaning: 'the group of the real functions with well-ordered support on the Archimedean classes, in the theorem of Hahn'
       - scope: N12/12-scattering
         meaning: the operator H_0 + V, the free operator -\Delta plus a potential V
       - meaning: the Hilbert cube, the sequences x with 0 ≤ x_n ≤ 1/n, with the metric of ℓ^2
@@ -2063,6 +2067,8 @@ symbols:
     concept: modulus
     volume: S23
     local:
+      - scope: A14/05-ordered-groups-holder
+        meaning: 'the absolute value max(h, -h), or max(g, g^{-1}), of an element of an ordered group, as |h|'
       - scope: T5/10-positive-characteristic
         meaning: 'the number q^(deg a) of the elements of A/(a) for a nonzero polynomial a over F_q'
       - scope: T5
@@ -2988,6 +2994,8 @@ symbols:
     concept: lower-sum
     volume: N1
     local:
+      - scope: A14/05-ordered-groups-holder
+        meaning: 'the set of the fractions m/n with e^m <= g^n, for an element g of an Archimedean ordered group, as L(g)'
       - scope: P7/02-decision-theory
         meaning: 'the loss of an action a when theta is the parameter, as L(\theta, a)'
       - scope: D14/02-np-revisited
@@ -9934,6 +9942,9 @@ symbols:
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
     volume: N6
+    local:
+      - scope: A14/05-ordered-groups-holder
+        meaning: 'the integer m with e^m <= g^n < e^{m+1}, for an Archimedean ordered group, as m_n(g)'
   - latex: '\mu_F'
     meaning: the Lebesgue-Stieltjes measure of an increasing right continuous function F
     concept: lebesgue-stieltjes-measure
@@ -15671,6 +15682,8 @@ symbols:
     meaning: the stabilizer of a point under the action of R^n on a regular component, a discrete subgroup of R^n
     volume: C8
     local:
+      - scope: A14/05-ordered-groups-holder
+        meaning: 'the ordered set of the Archimedean classes of an ordered abelian group'
       - scope: D14/12-hardness-of-approximation
         meaning: 'a label cover instance'
       - scope: G12/12-lattices
@@ -23516,6 +23529,23 @@ symbols:
   - latex: '\operatorname{ClopUp} .'
     meaning: 'the lattice of the clopen up-sets of a Priestley space X, as \operatorname{ClopUp} X'
     concept: priestley-space
+    volume: A14
+  # A14 Lattices and Universal Algebra, Chapter 5
+  - latex: 'G^+'
+    meaning: 'the positive cone of a partially ordered group G, the set of the g with 1 <= g, as G^+'
+    concept: positive-cone
+    volume: A14
+  - latex: 'g^+'
+    meaning: 'the positive part g \vee 1 of an element g of an l-group'
+    concept: lattice-ordered-group
+    volume: A14
+  - latex: 'g^-'
+    meaning: 'the negative part g^{-1} \vee 1 of an element g of an l-group'
+    concept: lattice-ordered-group
+    volume: A14
+  - latex: '\varphi_e'
+    meaning: 'the map of an Archimedean ordered group into the real numbers given by the unit e, as \varphi_e'
+    concept: holder-theorem
     volume: A14
   # D15 Randomized Algorithms, Chapter 2
   - latex: 'X_j'
