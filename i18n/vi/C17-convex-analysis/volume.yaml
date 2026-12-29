@@ -14,7 +14,8 @@ chapters:
   - 06-variational-analysis
   - 07-polyhedra-complexity
   - 08-conic-programs
+  - 09-conic-duality
 source: content/C17-convex-analysis/volume.yaml
-source_hash: "565f66ee"
+source_hash: "fa2b8d13"
 translator: agent
 reviewed_by: ""
