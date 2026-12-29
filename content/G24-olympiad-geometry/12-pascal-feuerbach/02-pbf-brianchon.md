@@ -79,7 +79,7 @@ Now $w = 0$ exactly when $A + C = B + D$, that is $M = N$, and this holds exactl
 :::
 
 ::: check chk:pbf-brianchon
-1. In @thm:pbf-brianchon, why does no side $AB$ of the hexagon $ABCDEF$ pass through $O$?
+1. In @thm:pbf-brianchon, why does no side of the hexagon $ABCDEF$ pass through $O$?
 2. Where do the diagonals of a regular hexagon of tangents meet, and which case of the proof is this?
 3. Where does the proof of @prop:pbf-newton use the incircle?
 4. A convex kite $ABCD$ with $\lvert AB \rvert = \lvert AD \rvert$ and $\lvert CB \rvert = \lvert CD \rvert$, which is not a rhombus, has an incircle. Where is $I$ on the Newton line?

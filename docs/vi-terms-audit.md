@@ -7234,6 +7234,10 @@ Terms that the plan homes, by chapter, with the other words that recur.
 | 11 | harmonic conjugate; harmonic mean; point at infinity | điểm liên hợp điều hòa; trung bình điều hòa; điểm ở vô cực (một cách nói, không viết "vô tận") |
 | 11 | self-polar triangle; diagonal points; test with sides; with a ruler only | tam giác tự đối cực; điểm chéo; tiêu chuẩn khác phía; chỉ bằng thước thẳng (không chia vạch) |
 | 12 | Pascal's theorem; Brianchon's theorem; Feuerbach's theorem; Feuerbach point | định lý Pascal; định lý Brianchon; định lý Feuerbach; điểm Feuerbach |
+| 12 | Pascal line; opposite sides of a hexagon; double vertex | đường thẳng Pascal; hai cạnh đối nhau của lục giác; đỉnh kép (hai điểm kề nhau trùng nhau, cạnh là tiếp tuyến) |
+| 12 | hexagon (quadrilateral) circumscribed about ω; kite; rhombus | lục giác (tứ giác) ngoại tiếp ω; hình cánh diều; hình thoi |
+| 12 | touch from inside; touch from outside; the turn of the names | tiếp xúc trong; tiếp xúc ngoài; quay vòng tên các điểm |
+| 12 | shortlist (of the IMO); Problem G1; Solution 2 | danh sách rút gọn các bài toán đề xuất; Bài G1; Lời giải 2 (trong trích dẫn) |
 
 ### 5.54 Convex analysis (C17)
 

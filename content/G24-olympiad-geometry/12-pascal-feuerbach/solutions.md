@@ -76,13 +76,13 @@ The touch points are inner points of the four sides, so they are different. By @
 $$ f(I) = \frac{4Rrs - 8r^2 s}{2s} = 2r(R - 2r) . $$
 So $\operatorname{pow}(I, \nu) = -r^2 - r(R - 2r) = r^2 - Rr$. Then $\lvert NI \rvert^2 = \tfrac14 R^2 - Rr + r^2 = (\tfrac12 R - r)^2$, and $R \ge 2r$ (@thm:tcc-euler-relation (c)) gives $\lvert NI \rvert = \tfrac12 R - r$.
 
-(c) The powers for $\nu$ are $\tfrac14 (b^2 + c^2 - a^2)$, $\tfrac14 (c^2 + a^2 - b^2)$, $\tfrac14 (a^2 + b^2 - c^2)$ by @cor:bry-circles-named (c). The differences with the powers for $\omega_a$ are $\tfrac12 (a + b)(a + c)$, $\tfrac12 (b - c)(b + a)$, $\tfrac12 (c - b)(c + a)$. These are the coefficients of $f$ with $-a$ in place of $a$. Call this new form $g$. At $I_a = \tfrac{1}{2(s - a)} (-a, b, c)$, (a) with $-a$ in place of $a$ gives
+(c) The powers for $\nu$ are $\tfrac14 (b^2 + c^2 - a^2)$, $\tfrac14 (c^2 + a^2 - b^2)$, $\tfrac14 (a^2 + b^2 - c^2)$ by @cor:bry-circles-named (c). The differences with the powers for $\omega_a$ are $\tfrac12 (a + b)(a + c)$, $\tfrac12 (b - c)(b + a)$, $\tfrac12 (c - b)(c + a)$. These are half the coefficients of $f$ with $-a$ in place of $a$. Call this new form $g$. At $I_a = \tfrac{1}{2(s - a)} (-a, b, c)$, (a) with $-a$ in place of $a$ gives
 $$ g(I_a) = \frac{-abc - 8s(s - b)(s - c)}{2(s - a)} , $$
 because $s$ becomes $s - a$, and $s - a$, $s - b$, $s - c$ become $s$, $-(s - c)$, $-(s - b)$. Now $K = r_a(s - a)$, so $abc = 4R r_a (s - a)$ and $s(s - b)(s - c) = K^2/(s - a) = r_a^2 (s - a)$. So $g(I_a) = -2r_a(R + 2r_a)$, and $\operatorname{pow}(I_a, \nu) = -r_a^2 + r_a(R + 2r_a) = r_a^2 + Rr_a$. Thus $\lvert NI_a \rvert^2 = (\tfrac12 R + r_a)^2$.
 :::
 
 ::: solution exr:pbf-four-points
-Here $s = 21$ and $s - a$, $s - b$, $s - c$ are $7$, $6$, $8$. The formula of @sec:pbf-coordinates gives $F_a = (84 : -5832 : -5046) = (14 : -972 : -841)$. The same proof with $-b$ or $-c$ in place of $a$ gives
+Here $s = 21$ and $s - a$, $s - b$, $s - c$ are $7$, $6$, $8$. The formula of @sec:pbf-coordinates gives $F_a = (84 : -5832 : -5046) = (14 : -972 : -841)$. The same proof with $-b$ in place of $b$, or $-c$ in place of $c$, gives
 $$ F_b = \bigl( -(s - c)(b + c)^2 : s(c - a)^2 : -(s - a)(a + b)^2 \bigr) = (-896 : 3 : -841) , $$
 $$ F_c = \bigl( -(s - b)(b + c)^2 : -(s - a)(c + a)^2 : s(a - b)^2 \bigr) = (-224 : -243 : 1) . $$
 For $F = (14 : 3 : 4)$ we use $S_A = 99$, $S_B = 70$, $S_C = 126$, so $(u, v, w) = (\tfrac{99}{2}, 35, 63)$ by @cor:bry-circles-named (c). Then $a^2 yz + b^2 zx + c^2 xy = 2352 + 12600 + 7098 = 22050$ and $(ux + vy + wz)(x + y + z) = 1050 \cdot 21 = 22050$, so @eq:bry-circle holds. Only $F$ is inside the triangle: its coordinates have one sign, and each of the other three points has coordinates of both signs.

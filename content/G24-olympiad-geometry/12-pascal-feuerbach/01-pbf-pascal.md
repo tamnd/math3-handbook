@@ -24,7 +24,7 @@ Let $ABCDEF$ be a hexagon whose vertices are six different points of a circle $\
 (c) If two pairs of opposite sides are parallel, then the third pair is parallel too.
 :::
 
-The line of (a) is the *Pascal line* of the hexagon. A regular hexagon is the case (c). In the proof, two lines through $Z$ cut four lines, as in @fig:pbf-pascal.
+The line of (a) is the *Pascal line* of the hexagon. A regular hexagon is the case (c). In the proof, two lines cut four lines through $Z$, as in @fig:pbf-pascal.
 
 ::: figure fig:pbf-pascal {fig=g24-pbf-pascal width=0.62}
 The proof of Pascal's theorem. The lines through $D$ meet $AB$ at $A$, $B$, $U$, $X$. The lines through $Z$ meet $AB$ at the same points and $BC$ at $V$, $B$, $C$, $Y$.
@@ -38,7 +38,7 @@ $$ (A, B; U, X) = k , \qquad (V, B; C, Y) = k . $$
 
 Now take four lines through $Z$: $z_1 = FA$, $z_2 = ZB$, $z_3 = CD$, and $z_4 = ZX$, or the parallel to $AB$ through $Z$ if $X = \infty$. The point $Z$ is not on $AB$, since $AB$ meets $FA$ only at $A$, and $Z \ne A$. The lines $z_1$, $z_2$, $z_3$, $z_4$ meet $AB$ at $A$, $B$, $U$, $X$. These are four different points or $\infty$. Indeed, $U$ and $X$ are not $A$ or $B$ by (P1). A common point $U = X$ would lie on $CD$ and $DE$, so it would be $D$, which is not on $AB$. And $U = X = \infty$ would make $CD$ and $DE$ parallel. So the four lines are different, and @thm:plh-perspectivity gives $(z_1, z_2; z_3, z_4) = k$.
 
-The point $Z$ is not on $BC$, since $BC$ meets $CD$ only at $C$. The lines $z_1$, $z_2$, $z_3$ meet $BC$ at $V$, $B$, $C$. Let $z_4$ meet $BC$ at $X^*$, with $X^* = \infty$ if $z_4 \parallel BC$. By @thm:plh-perspectivity again, $(V, B; C, X^*) = k = (V, B; C, Y)$. If $V$ is a point, @lem:plh-fourth-point (a) gives $X^* = Y$. This includes the case $X^* = Y = \infty$, because no point $D$ has $(V, B; C, D) = (V, B; C, \infty)$. If $V = \infty$, then $FA \parallel BC$, so neither $z_4$ nor $EF$ is parallel to $BC$. Both $X^*$ and $Y$ are points, and the value $\overline{BX^*}/\overline{BC} = \overline{BY}/\overline{BC}$ gives $X^* = Y$.
+The point $Z$ is not on $BC$, since $BC$ meets $CD$ only at $C$. The lines $z_1$, $z_2$, $z_3$ meet $BC$ at $V$, $B$, $C$. Let $z_4$ meet $BC$ at $X^*$, with $X^* = \infty$ if $z_4 \parallel BC$. By @thm:plh-perspectivity again, $(V, B; C, X^*) = k = (V, B; C, Y)$. If $V$ is a point, @lem:plh-fourth-point (a) gives $X^* = Y$. This includes the case $X^* = Y = \infty$, because no point $W$ has $(V, B; C, W) = (V, B; C, \infty)$. If $V = \infty$, then $FA \parallel BC$, so neither $z_4$ nor $EF$ is parallel to $BC$. Both $X^*$ and $Y$ are points, and the value $\overline{BX^*}/\overline{BC} = \overline{BY}/\overline{BC}$ gives $X^* = Y$.
 
 So $z_4$ meets $BC$ at $Y$, or $z_4 \parallel BC$ when $Y = \infty$. This gives three facts.
 

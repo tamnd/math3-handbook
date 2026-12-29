@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-pbf-opening.py in Vietnamese.
+'(a)~the order $ABCDEF$ of the circle': '(a)~thứ tự $ABCDEF$ trên đường tròn'
+'(b)~a path that crosses itself': '(b)~một đường gấp khúc tự cắt'
+alt:
+  g24-pbf-opening: 'Hai hình có cùng một đường tròn và cùng sáu điểm trên đó. Trong mỗi hình, các điểm được nối thành một đường gấp khúc khép kín gồm sáu đoạn thẳng, và được ghi tên từ A đến F dọc theo đường gấp khúc; trong hình thứ hai, đường gấp khúc tự cắt. Các cạnh đối nhau được kéo dài bằng nét mảnh đến các giao điểm X, Y và Z của chúng, và một đường thẳng nét đứt đi qua ba điểm này.'
