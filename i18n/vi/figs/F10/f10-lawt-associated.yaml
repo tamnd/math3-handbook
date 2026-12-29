@@ -1,0 +1,6 @@
+# The labels of figs/F10/f10-lawt-associated.py in Vietnamese.
+'(a)~$G$, size $(2, 3)$': '(a)~$G$, kích thước $(2, 3)$'
+'(b)~$I$, size $(2, 2)$': '(b)~$I$, kích thước $(2, 2)$'
+'(c)~$\mathbf{a} G$, size $(2, 4)$': '(c)~$\mathbf{a} G$, kích thước $(2, 4)$'
+alt:
+  f10-lawt-associated: "Ba đồ thị đặt cạnh nhau trên hai đỉnh u và v. Bên trái, G: hai cạnh song song từ u đến v và một khuyên tại v. Ở giữa, I: một cạnh từ u đến v và khuyên tại v. Bên phải, a G: một cạnh theo mỗi chiều giữa u và v và một khuyên tại mỗi đỉnh."
