@@ -123,7 +123,7 @@ func TestPolygon(t *testing.T) {
 	}
 }
 
-// The exact values of Section 1.2 and of exr:pean-not-injective and exr:pean-four-values.
+// The exact values of Section 1.2 and of exr:pean-hilbert-symmetry and exr:pean-four-values.
 func TestHilbertValues(t *testing.T) {
 	half, quarter := rat(1, 2), rat(1, 4)
 	cases := []struct {

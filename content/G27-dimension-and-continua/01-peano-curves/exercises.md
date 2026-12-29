@@ -35,7 +35,7 @@ Let $U \subseteq \mathbb{R}^n$ be open and connected, and let $x \ne y$ in $U$.
 :::
 
 ::: exercise exr:pean-ah-padding {level=2}
-In the proof of @thm:pean-alexandroff-hausdorff, repeat some children of each node, so that a node $v$ has exactly $2^{j(v)}$ children for some $j(v) \ge 0$. Code the children of $v$ by the $2^{j(v)}$ words of length $j(v)$ in the digits $0$ and $2$. Show that every point of $C$ is then the code of a path, so that $K = C$ and the proof needs no retraction.
+In the proof of @thm:pean-alexandroff-hausdorff, repeat some children of each node, so that a node $v$ has exactly $2^{j(v)}$ children for some $j(v) \ge 1$. Code the children of $v$ by the $2^{j(v)}$ words of length $j(v)$ in the digits $0$ and $2$. Show that every point of $C$ is then the code of a path, so that $K = C$ and the proof needs no retraction.
 :::
 
 ::: exercise exr:pean-three-sets {level=2}

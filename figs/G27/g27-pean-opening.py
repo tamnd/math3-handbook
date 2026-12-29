@@ -35,8 +35,8 @@ for n, s in SQ.items():
     assert all(abs(p[0] - q[0]) + abs(p[1] - q[1]) == 1 for p, q in zip(s, s[1:]))
     assert s[0] == (0, 0) and s[-1] == (3 ** n - 1, 3 ** n - 1)
 
-ALT = ("Three unit squares side by side. In each a grey grid of 3 by 3, 9 by 9 and 27 by 27 squares, and a polygon "
-       "that joins the centres of the squares. The polygon starts at the lower left corner, runs up, down and up "
+ALT = ("Three unit squares side by side. In each a grey grid, of 3 by 3 squares in the first and of 9 by 9 "
+       "squares in the other two, and a polygon that joins the centres of the squares of side 1/3, 1/9 and 1/27. The polygon starts at the lower left corner, runs up, down and up "
        "again in columns, and ends at the upper right corner, with a finer pattern of the same kind at each step.")
 
 

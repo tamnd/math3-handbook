@@ -11,6 +11,8 @@ A Hausdorff space $Y$ is a continuous image of $I$ if and only if $Y$ is a Peano
 ::: proof
 If $Y$ is an image of $I$, then it is a Peano continuum by @prop:pean-hausdorff-image.
 
+For the converse we follow a plan in three steps. First we take a map $\varphi$ of $C$ onto $X$. Then we join the images of the end points of each gap by an arc of small diameter. Last we check continuity inside the gaps, at their end points and at the other points of $C$.
+
 Let $X$ be a Peano continuum. By @thm:pean-alexandroff-hausdorff there is a map $\varphi$ of $C$ onto $X$. The set $I \setminus C$ is the union of countably many disjoint open intervals $(a, b)$ with $a, b \in C$, the gaps of $C$. Their total length is at most $1$, so for each $\delta > 0$ only finitely many gaps are longer than $\delta$. If $\varphi(a) = \varphi(b)$, let $p_{ab}$ be the constant path at this point. Otherwise some topological arcs in $X$ have the end points $\varphi(a)$ and $\varphi(b)$, by @thm:pean-arcwise. Let $\eta(a, b)$ be the infimum of their diameters, choose such an arc $A_{ab}$ with diameter less than $\eta(a, b) + (b - a)$, and let $p_{ab} \colon I \to A_{ab}$ be a homeomorphism with $p_{ab}(0) = \varphi(a)$ and $p_{ab}(1) = \varphi(b)$. Define $F \colon I \to X$ by
 
 $$ F(t) = \varphi(t) \ \text{ for } t \in C, \qquad F(t) = p_{ab} \Big( \frac{t - a}{b - a} \Big) \ \text{ for } t \in (a, b) . $$
@@ -41,7 +43,7 @@ The segment over the gap $(a, b)$ has length $\lvert \lambda(a) - \lambda(b) \rv
 :::
 
 ::: figure fig:pean-lebesgue {fig=g27-pean-lebesgue width=0.9}
-Lebesgue's curve for $n = 2$ and $n = 4$. On each interval of $C_n$ the curve fills a dyadic square, and the squares are numbered in the order of the intervals on $I$. The segments over the gaps of $C_n$ (in colour) are part of $L$. Each one joins the upper right corner of a square to the lower left corner of the next square, along a line of the grid.
+Lebesgue's curve for $n = 2$ and $n = 4$. On each interval of $C_n$ the curve fills a dyadic square, and the squares are numbered in the order of the intervals on $I$. The segments over the gaps of $C_n$ are part of $L$. They are drawn as arrows a little beside the grid lines that they follow. Each one joins the upper right corner of a square to the lower left corner of the next square, along a line of the grid.
 :::
 
 ::: check chk:pean-hahn-mazurkiewicz

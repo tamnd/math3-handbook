@@ -27,7 +27,7 @@ $$ \Sigma_1 = \{ y \in K : \lvert y - c \rvert_\infty \ge \varepsilon \}, \qquad
 
 The point $y_0$ is not in $\Sigma_1$, so $g$ has no zero on the compact set $\Sigma_1$. Let $\delta = \min \{ \tfrac{1}{10}, \min_{\Sigma_1} \lvert g \rvert \}$, with $\delta = \tfrac{1}{10}$ if $\Sigma_1 = \varnothing$.
 
-*Step 2.* By @ex:sw-lipschitz, applied to each coordinate on the compact metric space $\Sigma$, there is a Lipschitz map $P \colon \Sigma \to \mathbb{R}^n$ with $\lvert P - G \rvert < \delta / 4$ on $\Sigma$. By @lem:pean-thin-image, $P(\Sigma_2)$ does not contain the ball $\lvert v \rvert < \delta / 4$, so we can choose $v$ in this ball with $v \notin P(\Sigma_2)$. Let $\Psi = P - v$. Then $\lvert \Psi - G \rvert < \delta / 2$ on $\Sigma$. The map $\Psi$ has no zero on $\Sigma_2$, by the choice of $v$, and none on $\Sigma_1$, since there $\lvert \Psi \rvert > \lvert g \rvert - \delta / 2 \ge \delta / 2$.
+*Step 2.* By @ex:sw-lipschitz, applied to each coordinate with tolerance $\delta / (4 \sqrt{n})$ on the compact metric space $\Sigma$, there is a Lipschitz map $P \colon \Sigma \to \mathbb{R}^n$ with $\lvert P - G \rvert < \delta / 4$ on $\Sigma$. By @lem:pean-thin-image, $P(\Sigma_2)$ does not contain the ball $\lvert v \rvert < \delta / 4$, so we can choose $v$ in this ball with $v \notin P(\Sigma_2)$. Let $\Psi = P - v$. Then $\lvert \Psi - G \rvert < \delta / 2$ on $\Sigma$. The map $\Psi$ has no zero on $\Sigma_2$, by the choice of $v$, and none on $\Sigma_1$, since there $\lvert \Psi \rvert > \lvert g \rvert - \delta / 2 \ge \delta / 2$.
 
 *Step 3.* Define $\Phi \colon K \to \Sigma$ by $\Phi(y) = y$ if $\lvert y - c \rvert_\infty \ge \varepsilon$, and
 
