@@ -16,7 +16,7 @@ Reordering the components of an iterated Σ-type is an equivalence. For example 
 ::: proof
 Part 1. Let $K$ be the contraction, so $K(x) : x_0 = x$. Put $K'(x) := K(x_0)^{-1} \bullet K(x)$. Then $K'(x) : x_0 = x$, and the inverse law gives a path $\omega : K'(x_0) = \mathrm{refl}_{x_0}$. Define $\theta(x, r) := \mathrm{transport}^R(K'(x)^{-1}, r)$, a map from the Σ-type to $R(x_0)$. For $r : R(x_0)$ we have $\theta(x_0, r) = \mathrm{transport}^R(\mathrm{refl}^{-1}, r) \equiv r$, by $\mathrm{ap}$ of the function $q \mapsto \mathrm{transport}^R(q^{-1}, r)$ on $\omega$. For $(x, r)$ in the Σ-type, the path $K'(x)$ and the second law of @prop:pths-transport-laws give a pair of paths, and @thm:pths-sigma-paths turns it into a path $(x_0, \theta(x, r)) = (x, r)$. So $\theta$ is an inverse with two homotopies, and part 2 of @lem:eqvt-biinv-inverse ends the proof.
 
-Part 2. By @prop:uafe-choice the type is equivalent to $\prod_{e : E} \sum_{y : Y(e)} (u(e) = y)$. Each factor is a singleton, contractible by @prop:eqvt-singleton. By @thm:uafe-weak-funext the product is contractible. A type equivalent to a contractible type is a retract of it, so it is contractible by @prop:eqvt-retract-contractible. The center that this proposition gives is the image of $\lambda e.\, (u(e), \mathrm{refl})$ under the map $\mathrm{back}$ of @prop:uafe-choice, which is $(u, \lambda e.\, \mathrm{refl}_{u(e)})$.
+Part 2. By @prop:uafe-choice the type is equivalent to $\prod_{e : E} \sum_{y : Y(e)} (u(e) = y)$. Each factor is a singleton, contractible by @prop:eqvt-singleton. By @thm:uafe-weak-funext the product is contractible. A type equivalent to a contractible type is a retract of it, so it is contractible by @prop:eqvt-retract-contractible. In a contractible type each element $x_0$ is a center: if $K$ is a contraction, then $x \mapsto K(x_0)^{-1} \bullet K(x)$ is a family of paths $x_0 = x$. So we may take $(u, \lambda e.\, \mathrm{refl}_{u(e)})$ as the center.
 :::
 
 ## The rules
@@ -89,7 +89,7 @@ An equivalence of spans from $B \xleftarrow{f} A \xrightarrow{g} C$ to $B' \xlef
 $$ H : \prod_{a : A} \beta(f(a)) = f'(\alpha(a)), \qquad K : \prod_{a : A} \gamma(g(a)) = g'(\alpha(a)). $$
 The homotopies say that the two squares of the diagram commute up to paths.
 
-::: proposition prop:hits-pushout-equivalence (Equivalent spans have equivalent pushouts) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: proposition prop:hits-pushout-equivalence (Equivalent spans have equivalent pushouts) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
 Let $(\alpha, \beta, \gamma, H, K)$ be an equivalence of spans between spans of $\mathcal{U}_i$. Then there is an equivalence $B \sqcup^A_{f, g} C \simeq B' \sqcup^{A'}_{f', g'} C'$. The proof uses the axiom for $\mathcal{U}_i$.
 :::
 
@@ -129,6 +129,16 @@ Parts 1 and 2 of @prop:pths-ap-laws, the inverse law and $\mathrm{lu}$ give this
 :::
 
 So a map out of $\mathrm{coeq}(f, g)$ is a map $h$ out of $A$ with a path $h(f(e)) = h(g(e))$ for each $e$. @sec:hits-flattening uses the coequalizer of $\mathrm{id}_X$ and an equivalence $X \simeq X$.
+
+::: corollary cor:hits-coequalizer-induction (Induction on a coequalizer) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
+Let $P : \mathrm{coeq}(f, g) \to \mathcal{U}_j$, let $b : \prod_{a : A} P(\iota(a))$, and let $\ell(e) : b(f(e)) =^P_{\kappa(e)} b(g(e))$ for each $e : E$. Then there is a section $s$ of $P$ with $s(\iota(a)) \equiv b(a)$.
+:::
+
+::: proof
+For $e : E$ write $p := \mathrm{glue}(\mathrm{inl}(e))$ and $q := \mathrm{glue}(\mathrm{inr}(e))$. Then $p : \iota(f(e)) = \mathrm{inr}(e)$, $q : \iota(g(e)) = \mathrm{inr}(e)$ and $\kappa(e) \equiv p \bullet q^{-1}$. We use induction on the pushout. On $\mathrm{inl}(a)$ take $b(a)$, and on $\mathrm{inr}(e)$ take $\mathrm{transport}^P(q, b(g(e)))$. We give the family of paths over $E + E$ by cases. Over $q$ we need a path $\mathrm{transport}^P(q, b(g(e))) = \mathrm{transport}^P(q, b(g(e)))$, and we take $\mathrm{refl}$.
+
+Over $p$ we need a path $\mathrm{transport}^P(p, b(f(e))) = \mathrm{transport}^P(q, b(g(e)))$. The groupoid laws give a path $p = \kappa(e) \bullet q$, since $p \bullet q^{-1} \bullet q = p$. Apply $\mathrm{ap}$ of the function $r \mapsto \mathrm{transport}^P(r, b(f(e)))$ to it. This gives a path from the left side to $\mathrm{transport}^P(\kappa(e) \bullet q, b(f(e)))$. Part 1 of @prop:pths-transport-laws takes this to $\mathrm{transport}^P(q, \mathrm{transport}^P(\kappa(e), b(f(e))))$. Last, $\mathrm{ap}$ of $\mathrm{transport}^P(q, -)$ on $\ell(e)$ gives a path to the right side. The section $s$ from the induction sends $\iota(a) \equiv \mathrm{inl}(a)$ to $b(a)$ by a judgement.
+:::
 
 ::: check chk:hits-pushouts
 

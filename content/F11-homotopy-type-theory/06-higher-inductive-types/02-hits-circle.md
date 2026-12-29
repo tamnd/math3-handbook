@@ -2,7 +2,7 @@
 title: The circle
 ---
 
-The circle is the simplest type with a path that is not $\mathrm{refl}$. Section 1.7 listed its rules among the schemes of the volume. Here we state them in full, derive the rule for maps into a fixed type, and prove that a map out of the circle is the same as a point with a loop. Then we show that the loop is not $\mathrm{refl}$.
+The circle is the simplest type with a path that is not $\mathrm{refl}$. Section 1.7 listed its rules among the schemes of the volume. Here we state them in full and derive the rule for maps into a fixed type. We prove that a map out of the circle is the same as a point with a loop. Then we show that the loop is not $\mathrm{refl}$.
 
 ## The rules
 

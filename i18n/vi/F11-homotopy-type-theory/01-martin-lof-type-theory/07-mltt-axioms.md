@@ -1,7 +1,7 @@
 ---
 title: "Tiên đề và lược đồ quy tắc của cuốn sách này"
 source: content/F11-homotopy-type-theory/01-martin-lof-type-theory/07-mltt-axioms.md
-source_hash: "6c050e5d"
+source_hash: "466916ac"
 translator: agent
 reviewed_by: ""
 ---
