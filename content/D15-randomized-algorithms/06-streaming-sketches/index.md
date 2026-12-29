@@ -2,7 +2,7 @@
 title: Streaming and sketching
 ---
 
-A router sees billions of packets, and a search engine sees billions of queries. Each item passes once, and there is no room to keep them all. Still we want numbers about the whole stream: how many items are distinct, which items are frequent, how uneven the counts are. This chapter shows that a few random numbers, chosen before the stream starts, answer such questions in a memory of a few hundred or a few thousand words. It also shows that without coins the same questions can need memory linear in the number of possible items.
+A router sees billions of packets, and a search engine sees billions of queries. Each item passes once, and there is no room to keep them all. Still we want numbers about the whole stream: how many items are distinct, which items are frequent, how uneven the counts are. This chapter shows that a few random numbers, chosen before the stream starts, answer such questions in a memory that grows only like the logarithm of the number of possible items. It also shows that without coins the same questions can need memory linear in the number of possible items.
 
 @fig:skch-space compares the memory of exact counting with the memory of the methods of this chapter. The exact table grows like $n$, the number of possible items. The sketches grow like $\log n$.
 
@@ -20,8 +20,8 @@ After this chapter you can:
 - build the Count-Min sketch and Count Sketch, and state exactly what each one guarantees;
 - run the summary of Misra and Gries, and prove its bound without coins;
 - estimate $F_0$ from the $k$ smallest hash values, by the law of an order statistic;
-- prove that the counter of Morris has the mean $n + 1$ after $n$ items, and bound its bits.
+- prove that the report of the Morris counter has the mean $n$ after $n$ items, and bound its bits.
 
 ## Prerequisites
 
-From Chapter 2 you need the median trick (@prop:bins-median-trick) and the Chernoff bound (@thm:bins-chernoff). From Chapter 3 you need $k$-wise independent families of polynomials (@prop:hash-polynomial). From D12 Chapter 4 you need [[universal-hashing|universal families]] (@thm:dst-universal). From D4 Chapter 11 you need $k$-wise independence (@def:drnd-k-wise) and pairwise independent bits (@prop:drnd-pairwise-bits). From probability you need linearity of expectation (@thm:linearity-expectation), the variance of a sum (@thm:variance-of-sum), Markov's inequality (@thm:markov-inequality), Chebyshev's inequality (@thm:chebyshev-inequality) and the beta law (@def:beta-law, @prop:cl-beta-function). You need finite fields and the word RAM of D12 Chapter 1.
+From Chapter 2 you need the median trick (@prop:bins-median-trick) and the Chernoff bound (@thm:bins-chernoff). From Chapter 3 you need $k$-wise independent families of polynomials (@prop:hash-polynomial). From D12 Chapter 4 you need [[universal-hashing|universal families]] (@thm:dst-universal). From D4 Chapter 11 you need $k$-wise independence (@def:drnd-k-wise) and pairwise independent bits (@prop:drnd-pairwise-bits). From probability you need linearity of expectation (@thm:linearity-expectation), the variance of a sum (@thm:variance-of-sum), Markov's inequality (@thm:markov-inequality), Chebyshev's inequality (@thm:chebyshev-inequality) and the beta law (@def:beta-law, @prop:cl-beta-function). You need the definition of a field and the word RAM of D12 Chapter 1.

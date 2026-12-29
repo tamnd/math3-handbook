@@ -10,7 +10,7 @@ title: Summary
 - Count Sketch adds pairwise independent signs and takes a median. Its error is at most $\varepsilon\|f\|_2$ for a fixed item with probability $1 - \delta$, and it allows deletions (@prop:skch-count-sketch).
 - Misra-Gries with $k$ counters is deterministic and gives $f_x - N/(k+1) \le \hat f_x \le f_x$ for every item (@prop:skch-misra-gries). It lists every item with $f_x > N/(k+1)$, but possibly others too.
 - With fully random hashing, the $k$-th smallest hash value has the law $\operatorname{Beta}(k, F_0 - k + 1)$, and $(k-1)/V_{(k)}$ is an unbiased estimate of $F_0$ (@prop:skch-kmv-mean). With $k = \lceil 4/\varepsilon^2 \rceil + 2$ and a median, it is within $\varepsilon F_0$ with probability $1 - \delta$ (@thm:skch-kmv). Pairwise independence suffices for the estimate $k/V_{(k)}$ with $k \ge 8/\varepsilon^2$.
-- The Morris counter keeps $X \approx \log_2 n$ and reports $2^X - 1$, with the mean $n$ and the variance $n(n-1)/2$. It uses $\log_2\log_2 n + O(1)$ bits with high probability (@prop:skch-morris).
+- The Morris counter keeps $X \approx \log_2 n$ and reports $2^X - 1$, with the mean $n$ and the variance $n(n-1)/2$. It uses $\log_2\log_2 n + O(1)$ bits with probability at least $1 - 1/n$ (@prop:skch-morris).
 - High moments $F_k$, $k > 5$, need $\Omega(n^{1-5/k})$ bits even with randomness, and $F_0$ has an algorithm with $O(\varepsilon^{-2} + \log n)$ bits (@sec:skch-known).
 
 ## Symbols
@@ -18,9 +18,10 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $n$ | the number of possible items, $[n] = \{1, \dots, n\}$ | @sec:skch-model |
-| $N$ | the length of a plain stream | @sec:skch-model |
+| $N$ | the length of a stream | @sec:skch-model |
 | $a_j$, $c_j$ | the item and the change of the update $j$ | @sec:skch-model |
-| $f$, $f_i$ | the frequency vector and the count of the item $i$ | @sec:skch-model |
+| $f$ | the frequency vector | @sec:skch-model |
+| $f_i$ | the count of the item $i$ | @sec:skch-model |
 | $F_k$ | the frequency moment $\sum_i f_i^k$; $F_0$ counts the items with $f_i \ne 0$ | @sec:skch-model |
 | $F_\infty$ | the largest count $\max_i \lvert f_i \rvert$ | @sec:skch-model |
 | $\lVert f \rVert_2$ | the norm $\sqrt{F_2}$ | @sec:skch-model |
@@ -29,8 +30,8 @@ title: Summary
 | $\varepsilon$, $\delta$ | the relative or additive error and the failure probability | @sec:skch-ams |
 | $s_i$ | the random sign of the item $i$ | @sec:skch-ams |
 | $Z$ | the AMS counter $\sum_i s_i f_i$ | @sec:skch-ams |
-| $c$, $g$ | the copies in one mean and the number of means | @sec:skch-ams |
-| $u$ | the number of bits of an element of the field $\mathbb{F}_{2^u}$ | @sec:skch-ams |
+| $\ell$, $g$ | the copies in one mean and the number of means | @sec:skch-ams |
+| $u$ | the number of bits of an element of the field $F$, $q = 2^u$ | @sec:skch-ams |
 | $w$, $d$ | the width and the depth of a Count-Min or Count Sketch table | @sec:skch-count-min |
 | $h_r$ | the hash function of the row $r$ | @sec:skch-count-min |
 | $\hat f_i$ | the estimate of $f_i$ | @sec:skch-count-min |

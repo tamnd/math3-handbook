@@ -35,7 +35,7 @@ $$
 :::
 
 ::: exercise exr:skch-turnstile-cm {level=2}
-Let $F_1 = \sum_j |f_j|$ for counts of both signs. Give counts and hash functions for which the Count-Min estimate of @def:skch-count-min is $f_i - F_1 + 1$. Then show: if each row has width $w = \lceil 4/\varepsilon \rceil$, the median over $d$ rows, with $d$ odd and $d \ge 8\ln(1/\delta)$, is within $\varepsilon F_1$ of $f_i$ with probability at least $1 - \delta$.
+Let the counts have both signs, and recall $\lVert f \rVert_1 = \sum_j |f_j|$. Give counts and hash functions for which the Count-Min estimate of @def:skch-count-min is $f_i - \lVert f \rVert_1 + 1$. Then show: if each row has width $w = \lceil 4/\varepsilon \rceil$, the median over $d$ rows, with $d$ odd and $d \ge 8\ln(1/\delta)$, is within $\varepsilon\lVert f \rVert_1$ of $f_i$ with probability at least $1 - \delta$.
 :::
 
 ::: exercise exr:skch-beta-moments {level=2}
@@ -53,7 +53,7 @@ Compare the results with the bounds of the chapter.
 :::
 
 ::: exercise exr:skch-equality-reduction {level=2}
-Let $m = \lfloor n/2 \rfloor$, and let a deterministic streaming algorithm on $[n]$ compute $F_0$ exactly with $s$ bits. For $x \in \{0, 1\}^m$ let $S_x$ be the stream of the items $2j - 1 + x_j$, for $j = 1, \dots, m$. Build a deterministic protocol (@def:fing-protocol) for equality on strings of $m$ bits with cost $s + 1$. Deduce from @prop:fing-equality-lower that $s \ge m$.
+Let $L = \lfloor n/2 \rfloor$, and let a deterministic streaming algorithm on $[n]$ compute $F_0$ exactly with $s$ bits. For $x \in \{0, 1\}^L$ let $S_x$ be the stream of the items $2j - 1 + x_j$, for $j = 1, \dots, L$. Build a deterministic protocol (@def:fing-protocol) for equality on strings of $L$ bits with cost $s + 1$. Deduce from @prop:fing-equality-lower that $s \ge L$.
 :::
 
 ::: exercise exr:skch-copies {level=2}
@@ -65,21 +65,21 @@ Let $0 < a \le 1$. A counter with base $1 + a$ adds $1$ to $X$ with probability 
 :::
 
 ::: exercise exr:skch-least-hash {level=3}
-Keep only the least hash value $V_{(1)}$ of the $m = F_0$ distinct items, with a fully random hash. Show that $\mathbb{E}[1/V_{(1)}]$ is infinite. Show that $\mathbb{P}(V_{(1)} \le 1/(2m)) \ge 1 - e^{-1/2}$ and that $\mathbb{P}(V_{(1)} \ge c/m) \le e^{-c}$. What does one copy of the least value tell you about $m$?
+Keep only the least hash value $V_{(1)}$ of the $m = F_0$ distinct items, with a fully random hash. Show that $\mathbb{E}[1/V_{(1)}]$ is infinite. Show that $\mathbb{P}(V_{(1)} \le 1/(2m)) \ge 1 - e^{-1/2}$ and that $\mathbb{P}(V_{(1)} \ge \lambda/m) \le e^{-\lambda}$ for $\lambda > 0$. What does one copy of the least value tell you about $m$?
 :::
 
 ::: exercise exr:skch-cvm {level=4}
-This exercise proves the estimator of @sec:skch-known. Let $m \ge 1$, $0 < \varepsilon, \delta < 1$, and $T = \lceil (12/\varepsilon^2)\log_2(8m/\delta) \rceil$. Run the algorithm with the buffer size $T$ on a stream of $m$ items, with $F_0$ distinct ones. It reports failure if the buffer is still full after a halving.
+This exercise proves the estimator of @sec:skch-known. Let $N \ge 1$, $0 < \varepsilon, \delta < 1$, and $T = \lceil (12/\varepsilon^2)\log_2(8N/\delta) \rceil$. Run the algorithm with the buffer size $T$ on a stream of $N$ items, with $F_0$ distinct ones. It reports failure if the buffer is still full after a halving.
 
-1. Show that one halving leaves the buffer full with probability $2^{-T}$. Deduce that failure has probability at most $m2^{-T} \le \delta/8$.
+1. Show that one halving leaves the buffer full with probability $2^{-T}$. Deduce that failure has probability at most $N2^{-T} \le \delta/8$.
 2. From now on drop the failure rule. Give each arrival its own sequence of fair coins. Let $Y_{k,j}$ be the set of the items among $a_1, \dots, a_j$ whose last arrival has $k$ heads as its first $k$ coins. Show that each such item is in $Y_{k,j}$ independently with probability $2^{-k}$. Show that the coins can drive the run so that $X = Y_{k,j}$ whenever $p = 2^{-k}$ after item $j$.
-3. If $F_0 < T$, the buffer never fills, and the report is exact. Let $F_0 \ge T$, and let $\ell$ be the largest $k$ with $F_0/2^k \ge T/4$. If $p$ falls below $2^{-\ell}$ at item $j$, then $|Y_{\ell,j}| = T$, while $\mathbb{E}|Y_{\ell,j}| < T/2$. Use @thm:bins-chernoff and the union bound to show that this has probability at most $\delta/4$.
-4. For $q \le \ell$, use @cor:bins-chernoff-forms to bound the probability that $|2^q|Y_{q,m}| - F_0| > \varepsilon F_0$. Sum over $q$, a geometric sum, and get at most $\delta/2$.
-5. Conclude that the report is within $\varepsilon F_0$ with probability at least $1 - \delta$. Compute $T$ for $\varepsilon = 0.1$, $\delta = 0.01$ and $m = 10^6$.
+3. If $F_0 < T$, the buffer never fills, and the report is exact. Let $F_0 \ge T$, and let $\kappa$ be the largest $k$ with $F_0/2^k \ge T/4$. If $p$ falls below $2^{-\kappa}$ at item $j$, then $|Y_{\kappa,j}| = T$, while $\mathbb{E}|Y_{\kappa,j}| < T/2$. Use @thm:bins-chernoff and the union bound to show that this has probability at most $\delta/4$.
+4. For $q \le \kappa$, use @cor:bins-chernoff-forms to bound the probability that $|2^q|Y_{q,N}| - F_0| > \varepsilon F_0$. Sum over $q$, a geometric sum, and get at most $\delta/2$.
+5. Conclude that the report is within $\varepsilon F_0$ with probability at least $1 - \delta$. Compute $T$ for $\varepsilon = 0.1$, $\delta = 0.01$ and $N = 10^6$.
 :::
 
 ::: exercise exr:skch-lean {level=2 lean=true}
-Prove in Lean the step of @prop:skch-morris for a law $p$ on $\{0, \dots, m\}$: the mean of $2^{X'}$ is the mean of $2^X$ plus $1$.
+Prove in Lean the step of @prop:skch-morris for a law $p$ on $\{0, \dots, K\}$: the mean of $2^{X'}$ is the mean of $2^X$ plus $1$.
 
 ```lean
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
@@ -89,11 +89,11 @@ import Mathlib.Tactic.NormNum
 
 open Finset
 
-theorem morris_step (m : ℕ) (p : ℕ → ℝ)
-    (hp : ∑ k ∈ range (m + 1), p k = 1) :
-    ∑ k ∈ range (m + 1),
+theorem morris_step (K : ℕ) (p : ℕ → ℝ)
+    (hp : ∑ k ∈ range (K + 1), p k = 1) :
+    ∑ k ∈ range (K + 1),
         p k * ((1 - (1 / 2 : ℝ) ^ k) * 2 ^ k + (1 / 2 : ℝ) ^ k * 2 ^ (k + 1))
-      = ∑ k ∈ range (m + 1), p k * 2 ^ k + 1 := by
+      = ∑ k ∈ range (K + 1), p k * 2 ^ k + 1 := by
   sorry
 ```
 :::

@@ -350,7 +350,7 @@ func KMV(items []int, k int, key uint64) float64 {
 // endregion kmv
 
 // region morris
-// MorrisStep adds 1 to the counter x with probability 2^-x.
+// MorrisStep adds 1 to the counter x with probability 2^-x (for x < 63).
 func MorrisStep(x int, r *rand.Rand) int {
 	if x < 63 && r.Uint64N(uint64(1)<<x) == 0 {
 		return x + 1

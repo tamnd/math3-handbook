@@ -4,17 +4,17 @@ title: Notes
 
 ## History
 
-Morris described his approximate counter in 1978 [@morris1978]. Flajolet and Martin estimated the number of distinct items in 1985 [@flajoletmartin1985]. They hashed each item and kept the positions of the lowest one bits of the hash values. Their analysis assumed fully random hashing, and their averaged version has a standard error of about $0.78/\sqrt{m}$ for $m$ copies [@flajoletmartin1985, equation (40)].
+Morris described his approximate counter in 1978 [@morris1978]. Flajolet and Martin estimated the number of distinct items in 1985 [@flajoletmartin1985]. They hashed each item and kept the positions of the lowest one bits of the hash values. Their analysis assumed fully random hashing, and their averaged version has a standard error of about $0.78/\sqrt{\ell}$ for $\ell$ copies [@flajoletmartin1985, equation (40)].
 
-Misra and Gries published their summary in 1982 as an algorithm for the values that occur more than $n/k$ times [@misragries1982]. Its space is proportional to $k$.
+Misra and Gries published their summary in 1982 as an algorithm for the values that occur more than $N/k$ times [@misragries1982]. Its space is proportional to $k$.
 
-Alon, Matias and Szegedy presented their paper at STOC in 1996, and the journal version appeared in 1999 [@alonmatiasszegedy1999]. It gave the sketch of @thm:skch-ams, built the 4-wise independent signs from codes over $\mathbb{F}_{2^d}$, and proved the lower bounds of @sec:skch-known. Their introduction states that the counter of Morris approximates $F_1$ with $O(\log\log m)$ bits.
+Alon, Matias and Szegedy presented their paper at STOC in 1996, and the journal version appeared in 1999 [@alonmatiasszegedy1999]. It gave the sketch of @thm:skch-ams, built the 4-wise independent signs from codes over $\mathbb{F}_{2^u}$, and proved the lower bounds of @sec:skch-known. Their introduction states that the counter of Morris approximates $F_1$ with $O(\log\log N)$ bits.
 
 Charikar, Chen and Farach-Colton introduced Count Sketch at ICALP in 2002, with pairwise independent buckets and signs [@charikarchenfarachcolton2004]. Cormode and Muthukrishnan introduced Count-Min, with $w = \lceil e/\varepsilon \rceil$ and $d = \lceil \ln(1/\delta) \rceil$, at LATIN in 2004 [@cormodemuthukrishnan2005]. Bar-Yossef, Jayram, Kumar, Sivakumar and Trevisan gave three algorithms for $F_0$ without the assumption of fully random hashing [@baryossefetal2002]. In 2010 Kane, Nelson and Woodruff matched the known lower bounds on space for a constant failure probability [@kanenelsonwoodruff2010]. The sampling estimator of Chakraborty, Vinodchandran and Meel appeared at ESA in 2022 [@chakrabortyvinodchandranmeel2022].
 
 ## The versions we read
 
-- For [@alonmatiasszegedy1999] we read the version from the web page of an author. Its Theorem 2.2 and Propositions 3.1, 3.7 and 3.8 are the facts that we cite.
+- For [@alonmatiasszegedy1999] we read the version from the web page of an author. Its Theorems 2.2 and 3.2 and Propositions 3.1, 3.7 and 3.8 are the facts that we cite.
 - For [@cormodemuthukrishnan2005] we read the LATIN 2004 version. Its Theorem 1 is the bound of @thm:skch-count-min.
 - For [@charikarchenfarachcolton2004] we read the ICALP 2002 version. Its Lemma 4 is the sharper bound of @sec:skch-count-min.
 - For [@kanenelsonwoodruff2010] and [@flajoletmartin1985] we read the published papers.

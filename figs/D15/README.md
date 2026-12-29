@@ -39,7 +39,7 @@ Written by `mhb figs --index --volume D15`; do not edit. Each picture is drawn f
 | <img src="d15-skch-morris.svg" width="220" alt="d15-skch-morris"><br>d15-skch-morris | [d15-skch-morris.py `draw`](d15-skch-morris.py#L59) | fig:skch-morris | [D15-randomized-algorithms/06-streaming-sketches/07-skch-morris.md:39](../../content/D15-randomized-algorithms/06-streaming-sketches/07-skch-morris.md#L39) |
 | <img src="d15-skch-signs.svg" width="220" alt="d15-skch-signs"><br>d15-skch-signs | [d15-skch-signs.py `draw`](d15-skch-signs.py#L59) | fig:skch-signs | [D15-randomized-algorithms/06-streaming-sketches/03-skch-ams.md:15](../../content/D15-randomized-algorithms/06-streaming-sketches/03-skch-ams.md#L15) |
 | <img src="d15-skch-space.svg" width="220" alt="d15-skch-space"><br>d15-skch-space | [d15-skch-space.py `draw`](d15-skch-space.py#L64) | fig:skch-space | [D15-randomized-algorithms/06-streaming-sketches/index.md:9](../../content/D15-randomized-algorithms/06-streaming-sketches/index.md#L9) |
-| <img src="d15-skch-stream.svg" width="220" alt="d15-skch-stream"><br>d15-skch-stream | [d15-skch-stream.py `draw`](d15-skch-stream.py#L22) | fig:skch-stream | [D15-randomized-algorithms/06-streaming-sketches/01-skch-opening.md:17](../../content/D15-randomized-algorithms/06-streaming-sketches/01-skch-opening.md#L17) |
+| <img src="d15-skch-stream.svg" width="220" alt="d15-skch-stream"><br>d15-skch-stream | [d15-skch-stream.py `draw`](d15-skch-stream.py#L22) | fig:skch-stream | [D15-randomized-algorithms/06-streaming-sketches/01-skch-opening.md:18](../../content/D15-randomized-algorithms/06-streaming-sketches/01-skch-opening.md#L18) |
 
 ## Figures no text uses
 

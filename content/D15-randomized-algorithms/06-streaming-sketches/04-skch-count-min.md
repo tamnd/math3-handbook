@@ -25,7 +25,7 @@ The estimates are $\hat f_{\mathtt{a}} = \min(12, 9) = 9$, $\hat f_{\mathtt{b}} 
 The Count-Min table of @ex:skch-count-min, with $2$ rows and $3$ columns. Each cell shows its counter and the letters that hash to it. The two cells of the letter $\mathtt{c}$ are marked; they hold $12$ and $7$, so the estimate of $f_{\mathtt{c}} = 3$ is $7$.
 :::
 
-For the hash functions we take the family of @thm:dst-universal. Fix a prime $p > \max(n, w)$, and view the items as the numbers $1, \dots, n$. For $w \ge 2$ the functions $h_{a,b}(x) = ((ax + b) \bmod p) \bmod w$ form a universal family (@def:dst-universal-family): two fixed items collide with probability at most $1/w$. A function of the family is stored as the pair $(a, b)$, in $2\lceil \log_2 p \rceil$ bits. By Bertrand's postulate, proved in T1 Elementary Number Theory, some prime with $\max(n, w) < p \le 2\max(n, w)$ exists.
+For the hash functions we take the family of @thm:dst-universal. Fix a prime $p > \max(n, w)$, and view the items as the numbers $1, \dots, n$. For $w \ge 2$ the functions $h_{a,b}(x) = ((ax + b) \bmod p) \bmod w$, with $a \in \{1, \dots, p - 1\}$ and $b \in \{0, \dots, p - 1\}$, form a universal family (@def:dst-universal-family): two fixed items collide with probability at most $1/w$. A function of the family is stored as the pair $(a, b)$, in $2\lceil \log_2 p \rceil$ bits. By Bertrand's postulate, proved in T1 Elementary Number Theory, some prime with $\max(n, w) < p \le 2\max(n, w)$ exists.
 
 ::: theorem thm:skch-count-min (The Count-Min bound) {lean="none: planned for Math3/D15/Ch06Streaming.lean, which is not written yet"}
 Let $0 < \varepsilon < 1$ and $0 < \delta < 1$, and let $w = \lceil e/\varepsilon \rceil$ and $d = \lceil \ln(1/\delta) \rceil$. Draw $h_1, \dots, h_d$ independently from the universal family above. Then for every stream with counts $f_j \ge 0$ and every item $i$,
@@ -84,7 +84,7 @@ $$
 The rows use independent draws, so $X_1, \dots, X_d$ are independent. By @prop:bins-median-trick with $\theta = f_i$, accuracy $\varepsilon\|f\|_2$ and $2k + 1 = d$, the median is off by more than $\varepsilon\|f\|_2$ with probability at most $e^{-d/8} \le \delta$.
 :::
 
-The proof never uses $f_j \ge 0$, so Count Sketch works in the turnstile model. Since $\|f\|_2 \le F_1$, its error bound is never worse than that of Count-Min, and it is much better when a few items hold most of the stream. The price is the width, $O(1/\varepsilon^2)$ in place of $O(1/\varepsilon)$. The bound holds for one fixed item. For all $n$ items at once, replace $\delta$ by $\delta/n$ and use the union bound (@thm:union-bound). Charikar, Chen and Farach-Colton prove a sharper form, in which the largest counts are left out of the norm [@charikarchenfarachcolton2004].
+The proof never uses $f_j \ge 0$, so Count Sketch works in the turnstile model. Since $\|f\|_2 \le \|f\|_1$, and $\|f\|_1 = F_1$ when all counts are at least $0$, its error bound is never worse than that of Count-Min. It is much better when a few items hold most of the stream. The price is the width, $O(1/\varepsilon^2)$ in place of $O(1/\varepsilon)$. The bound holds for one fixed item. For all $n$ items at once, replace $\delta$ by $\delta/n$ and use the union bound (@thm:union-bound). Charikar, Chen and Farach-Colton prove a sharper form, in which the largest counts are left out of the norm [@charikarchenfarachcolton2004].
 
 ::: check chk:skch-count-min
 

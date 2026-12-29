@@ -71,7 +71,7 @@ Let $m = F_0$. If $m < k$, each copy reports $m$, and $Y = m$. Let $m \ge k$. Th
 
 A fully random function on $[n]$ cannot be stored in small memory. Suppose now only that the values $h(i)$ are uniform on $(0, 1)$ and pairwise independent. Then the beta law need not hold, and $(k - 1)/V_{(k)}$ need not have the mean $m$. A count of values below a threshold still works, by the second moment.
 
-For $0 < t < 1$ let $X_t$ be the number of distinct items $i$ with $h(i) \le t$. It is a sum of $m$ pairwise independent indicators with mean $t$. So $\mathbb{E}X_t = mt$, and by @prop:indep-variance-pairwise, $\mathrm{Var}X_t = mt(1-t) \le mt$. Consider the report $k/V_{(k)}$. Let $t_1 = k/((1+\varepsilon)m)$. Then $k/V_{(k)} \ge (1 + \varepsilon)m$ means $V_{(k)} \le t_1$, that is $X_{t_1} \ge k = (1+\varepsilon)\mathbb{E}X_{t_1}$. By @eq:smm-concentration of @thm:smm-second-moment,
+For $0 < t < 1$ let $X_t$ be the number of distinct items $i$ with $h(i) \le t$. It is a sum of $m$ pairwise independent indicators with mean $t$. So $\mathbb{E}X_t = mt$, and by @prop:indep-variance-pairwise, $\mathrm{Var}X_t = mt(1-t) \le mt$. Consider the report $k/V_{(k)}$. We use it in place of $(k-1)/V_{(k)}$ because it makes the thresholds $t_1$ and $t_2$ simple; the report $(k-1)/V_{(k)}$ gives the same bound with $k - 1$ in place of $k$. Let $t_1 = k/((1+\varepsilon)m)$. Then $k/V_{(k)} \ge (1 + \varepsilon)m$ means $V_{(k)} \le t_1$, that is $X_{t_1} \ge k = (1+\varepsilon)\mathbb{E}X_{t_1}$. By @eq:smm-concentration of @thm:smm-second-moment,
 $$
 \mathbb{P}\Bigl(\frac{k}{V_{(k)}} \ge (1+\varepsilon)m\Bigr)
     \le \frac{\mathrm{Var}X_{t_1}}{\varepsilon^2(\mathbb{E}X_{t_1})^2}
@@ -80,7 +80,7 @@ $$
 $$
 In the same way, with $t_2 = k/((1-\varepsilon)m)$, the report is at most $(1 - \varepsilon)m$ only if $X_{t_2} < k$, which has probability at most $(1-\varepsilon)/(\varepsilon^2 k)$. If $t_2 \ge 1$, it has probability $0$. So the report is off by a factor outside $(1 - \varepsilon, 1 + \varepsilon)$ with probability at most $2/(\varepsilon^2 k)$. This is at most $1/4$ for $k \ge 8/\varepsilon^2$, and the median trick finishes as before.
 
-So pairwise independence costs a factor of about $2$ in $k$ and the exact mean, but not the form of the bound. A pairwise independent hash into $\{0, \dots, M - 1\}$ for a large $M$ has a seed of $O(\log n + \log M)$ bits. We do not analyze the rounding to such a grid here.
+So pairwise independence costs a factor of about $2$ in $k$ and the exact mean, but not the form of the bound. Pairwise independent values on a grid of $M$ points in $(0, 1)$ come from the linear polynomials of @prop:hash-polynomial, over a field with $M \ge n$ elements, such as $\mathbb{F}_p$ for a prime $p = M$. Their seed has $2\lceil \log_2 M \rceil$ bits. We do not analyze the rounding to such a grid here.
 
 ::: check chk:skch-distinct
 

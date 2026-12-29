@@ -57,8 +57,8 @@ CURVES = [("exact table", exact, "ink", "solid"), ("lower bound", lower, "ink", 
 ALT = ("A plot of bits against n from 2 to the 8 to 2 to the 40, both axes logarithmic, bits from 10 to 10 to the "
        "14. The exact table is a steep straight line from about 10 to the 4 to above 10 to the 13. The dashed "
        "lower bound is a parallel line about two and a half decades lower. The AMS sketch is nearly flat near "
-       "10 to the 7, Count-Min is nearly flat near 5000 bits, and Misra-Gries is nearly flat between about 400 and "
-       "650 bits. The steep lines cross the AMS line near n = 2 to the 17 and 2 to the 27.")
+       "10 to the 7, Count-Min is nearly flat near 5000 bits, and Misra-Gries is nearly flat between about 370 and "
+       "660 bits. The steep lines cross the AMS line between 2 to the 17 and 2 to the 18, and between 2 to the 26 and 2 to the 27.")
 
 
 @figure("d15-skch-space", size=(4.25, 2.6), aspect="auto", alt=ALT)

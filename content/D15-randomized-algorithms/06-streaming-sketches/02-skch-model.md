@@ -18,15 +18,15 @@ The machine is the word RAM of D12 Chapter 1 with a fair coin of unit cost. All 
 Let $f$ be the frequency vector of a stream. For $k \ge 1$ the $k$-th **frequency moment** is $F_k = \sum_{i=1}^{n} f_i^k$. The moment $F_0$ is the number of indices $i$ with $f_i \ne 0$, and $F_\infty = \max_i |f_i|$.
 :::
 
-For a plain stream, $F_0$ is the number of distinct items and $F_1 = N$ is the length. We also write $\lVert f \rVert_1 = \sum_i |f_i|$ and $\lVert f \rVert_2 = \sqrt{F_2}$. An estimate $y$ of a number $F > 0$ is within a factor $c \ge 1$ if $F/c \le y \le cF$. It is within $1 \pm \varepsilon$ if $|y - F| \le \varepsilon F$.
+For a plain stream, $F_0$ is the number of distinct items and $F_1 = N$ is the length. We also write $\lVert f \rVert_1 = \sum_i |f_i|$ and $\lVert f \rVert_2 = \sqrt{F_2}$. An estimate $y$ of a number $F > 0$ is within a factor $1.1$ if $F/1.1 \le y \le 1.1F$, and in the same way for other factors. It is within $1 \pm \varepsilon$ if $|y - F| \le \varepsilon F$.
 
 A counter that adds $1$ for each item computes $F_1$ exactly in $\lceil \log_2(N + 1) \rceil$ bits. The next proposition shows that $F_0$ is different. Its proof uses the binary entropy $H(\alpha) = -\alpha\log_2\alpha - (1 - \alpha)\log_2(1 - \alpha)$, and $H(1/4) = 0.811278$ to six digits.
 
 ::: proposition prop:skch-deterministic-lower (Deterministic algorithms for distinct items) {lean="none: planned for Math3/D15/Ch06Streaming.lean, which is not written yet"}
-Let $n \ge 2$, and let $N = \lfloor n/2 \rfloor$.
+Let $n \ge 2$, and let $L = \lfloor n/2 \rfloor$.
 
 1. A deterministic streaming algorithm over $[n]$ that outputs $F_0$ exactly on every stream uses at least $n$ bits.
-2. A deterministic streaming algorithm over $[n]$ that outputs $F_0$ within a factor $1.1$ on every nonempty stream uses at least $(1 - H(1/4))N \ge 0.188N$ bits.
+2. A deterministic streaming algorithm over $[n]$ that outputs $F_0$ within a factor $1.1$ on every nonempty stream uses at least $(1 - H(1/4))L \ge 0.188L$ bits.
 :::
 
 ::: proof
@@ -34,21 +34,21 @@ Two streams that lead to the same state get the same output after every common c
 
 Part 1. For each set $S \subseteq [n]$ let $\sigma_S$ be the stream of the elements of $S$ in increasing order. Suppose that $\sigma_S$ and $\sigma_T$ lead to the same state for some $S \ne T$, and say that $i \in S \setminus T$ (otherwise swap the names). With the empty continuation, the outputs are $|S|$ and $|T|$, so $|S| = |T|$. With the continuation $(i)$, the outputs are $F_0 = |S|$ and $F_0 = |T| + 1$, so $|S| = |T| + 1$. This is a contradiction. So the $2^n$ streams $\sigma_S$ lead to $2^n$ different states, and $2^s \ge |Q| \ge 2^n$.
 
-Part 2. Step 1: a code. Let $d = \lfloor N/4 \rfloor + 1$ and $r = d - 1$. The ball of radius $r$ about a word of $\{0, 1\}^N$ has $V = \sum_{j \le r} \binom{N}{j}$ words in the Hamming distance. Choose words $x^{(1)}, x^{(2)}, \dots$ one by one, each at distance at least $d$ from all words chosen before. This is possible while the chosen balls do not cover $\{0, 1\}^N$. So it gives a set $C$ of words with pairwise distances at least $d$ and $|C| \ge 2^N/V$.
+Part 2. Step 1: a code. Let $r = \lfloor L/4 \rfloor$. The ball of radius $r$ about a word of $\{0, 1\}^L$ has $V = \sum_{j \le r} \binom{L}{j}$ words in the Hamming distance. Choose words $x^{(1)}, x^{(2)}, \dots$ one by one, each at distance at least $r + 1$ from all words chosen before. This is possible while the chosen balls do not cover $\{0, 1\}^L$. So it gives a set $C$ of words with pairwise distances at least $r + 1$ and $|C| \ge 2^L/V$.
 
-Step 2: the size of the ball. Let $\alpha = 1/4$, so $r \le \alpha N$. For $j \le \alpha N$ we have $\alpha^j(1 - \alpha)^{N - j} = (1 - \alpha)^N (\frac{\alpha}{1 - \alpha})^j \ge \alpha^{\alpha N}(1 - \alpha)^{(1 - \alpha)N}$, since $\frac{\alpha}{1 - \alpha} \le 1$. By the binomial theorem,
+Step 2: the size of the ball. Let $\alpha = 1/4$, so $r \le \alpha L$. For $j \le \alpha L$ we have $\alpha^j(1 - \alpha)^{L - j} = (1 - \alpha)^L (\frac{\alpha}{1 - \alpha})^j \ge \alpha^{\alpha L}(1 - \alpha)^{(1 - \alpha)L}$, since $\frac{\alpha}{1 - \alpha} \le 1$. By the binomial theorem,
 $$
 \begin{aligned}
-    1 &= \sum_{j=0}^{N} \binom{N}{j}\alpha^j(1 - \alpha)^{N - j}
-    \ge V\alpha^{\alpha N}(1 - \alpha)^{(1 - \alpha)N} \\
-    &= V \cdot 2^{-H(\alpha)N} .
+    1 &= \sum_{j=0}^{L} \binom{L}{j}\alpha^j(1 - \alpha)^{L - j}
+    \ge V\alpha^{\alpha L}(1 - \alpha)^{(1 - \alpha)L} \\
+    &= V \cdot 2^{-H(\alpha)L} .
     \end{aligned}
 $$
-So $V \le 2^{H(1/4)N}$ and $|C| \ge 2^{(1 - H(1/4))N}$.
+So $V \le 2^{H(1/4)L}$ and $|C| \ge 2^{(1 - H(1/4))L}$.
 
-Step 3: the streams. For $x \in C$ let $S_x = \{2j - 1 + x_j : 1 \le j \le N\}$, a set of $N$ items of $[2N] \subseteq [n]$, and let $\sigma_x$ list $S_x$ in increasing order. For $x \ne y$ in $C$ the sets $S_x$ and $S_y$ differ in the places $j$ with $x_j \ne y_j$. So $|S_x \cup S_y| = N + \mathrm{dist}(x, y) \ge N + d$.
+Step 3: the streams. For $x \in C$ let $S_x = \{2j - 1 + x_j : 1 \le j \le L\}$, a set of $L$ items of $[2L] \subseteq [n]$, and let $\sigma_x$ list $S_x$ in increasing order. For $x \ne y$ in $C$ the sets $S_x$ and $S_y$ differ in the places $j$ with $x_j \ne y_j$. So $|S_x \cup S_y| = L + \mathrm{dist}(x, y) \ge L + r + 1$.
 
-Step 4: the contradiction. Suppose that $\sigma_x$ and $\sigma_y$ lead to the same state for some $x \ne y$. Continue both with $\sigma_x$. The stream $\sigma_x\sigma_x$ has $F_0 = N$, and $\sigma_y\sigma_x$ has $F_0 \ge N + d > \frac{5}{4}N$. The common output $z$ satisfies $z \le 1.1N$ and $z \ge (N + d)/1.1 > 1.136N$. This is impossible, so the words of $C$ lead to different states. Hence $2^s \ge |C|$, and $s \ge (1 - H(1/4))N$, where $1 - H(1/4) = 0.188722$ to six digits.
+Step 4: the contradiction. Suppose that $\sigma_x$ and $\sigma_y$ lead to the same state for some $x \ne y$. Continue both with $\sigma_x$. The stream $\sigma_x\sigma_x$ has $F_0 = L$, and $\sigma_y\sigma_x$ has $F_0 \ge L + r + 1 > \frac{5}{4}L$. The common output $z$ satisfies $z \le 1.1L$ and $z \ge (L + r + 1)/1.1 > 1.136L$. This is impossible, so the words of $C$ lead to different states. Hence $2^s \ge |C|$, and $s \ge (1 - H(1/4))L$, where $1 - H(1/4) = 0.188722$ to six digits.
 :::
 
 Both parts are claims about every stream. A randomized algorithm only has to be good with high probability on each fixed stream, and the following sections show that this changes the answer. Alon, Matias and Szegedy proved part 2 in the form "relative error $0.1$" with a family of sets of size $n/4$ [@alonmatiasszegedy1999, Proposition 3.7]. @exr:skch-equality-reduction gives a weaker form of part 1 from the bound for equality in Chapter 4.
@@ -57,5 +57,5 @@ Both parts are claims about every stream. A randomized algorithm only has to be 
 
 1. A stream of updates is $(3, 2), (1, 5), (3, -1)$ over $[3]$. Give $f$, $F_0$ and $F_2$. Which model is it?
 2. In part 1, why must the stream $\sigma_S$ use the elements of $S$ in a fixed order?
-3. For $N = 8$, what are $d$ and $r$, and what is the bound $2^N/V$?
+3. For $L = 8$, what are $r$ and $V$, and what is the bound $2^L/V$?
 :::

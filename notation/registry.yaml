@@ -8119,8 +8119,6 @@ symbols:
         meaning: 'the coefficient of x^{p-1} in f(x)^{(p-1)/2} for a cubic curve y^2 = f(x), the Hasse coefficient'
       - scope: D15/03-randomized-hashing
         meaning: 'the number c = m/n of bits per key'
-      - scope: D15/06-streaming-sketches
-        meaning: 'the copies in one mean'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -8362,7 +8360,7 @@ symbols:
         meaning: 'the number of faces of dimension $i$ of a complex'
         concept: reduced-euler-characteristic
       - scope: D15/06-streaming-sketches
-        meaning: 'the frequency of the item i in a stream, the number of times it occurs'
+        meaning: 'the count of the item i, the number of times it occurs in a stream'
   - latex: 'A_k'
     meaning: the truncated SVD of rank k of a matrix A
     concept: truncated-svd
@@ -12759,7 +12757,7 @@ symbols:
         meaning: 'the kernel of a Frobenius group, or the normal subgroup in the theorem of Frobenius and Wielandt'
         concept: frobenius-kernel
       - scope: D15/06-streaming-sketches
-        meaning: 'the length of a plain stream'
+        meaning: 'the length of a stream'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -14957,6 +14955,8 @@ symbols:
         meaning: 'the length of the interval on which the slope of f grows to \pi + \varepsilon'
       - scope: N24/09-wiener-hopf
         meaning: 'the function whose transform is \log \sigma'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the copies in one mean'
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -15225,7 +15225,7 @@ symbols:
       - scope: G16/10-non-squeezing
         meaning: 'the function of q that extends m - H, with the slope \pi + \varepsilon far away'
       - scope: D15/06-streaming-sketches
-        meaning: 'the frequency vector and the count of the item $i$'
+        meaning: 'the frequency vector'
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
