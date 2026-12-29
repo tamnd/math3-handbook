@@ -1,0 +1,9 @@
+code: D15
+title: Randomized Algorithms
+slug: randomized-algorithms
+level: graduate
+budget: 400
+prerequisites: [D4, D12, P4]
+lean_lib: D15
+chapters:
+  - 01-min-cut-contraction
