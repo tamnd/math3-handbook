@@ -8,11 +8,11 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | --- | --- | --- |
 | elementary | 8 | 1,546 |
 | middle | 6 | 1,640 |
-| high | 11 | 3,610 |
+| high | 11 | 3,614 |
 | undergraduate | 54 | 23,061 |
-| graduate | 86 | 38,225 |
+| graduate | 86 | 38,268 |
 | research | 137 | 55,600 |
-| total | 302 | 123,682 |
+| total | 302 | 123,729 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -20,11 +20,11 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | F Foundations | 25 | 10,374 |
 | A Algebra | 33 | 13,813 |
 | N Analysis | 52 | 22,569 |
-| G Geometry and topology | 44 | 18,908 |
+| G Geometry and topology | 44 | 18,912 |
 | T Number theory | 22 | 9,350 |
-| D Discrete mathematics | 26 | 10,300 |
+| D Discrete mathematics | 26 | 10,316 |
 | P Probability and statistics | 19 | 7,954 |
-| C Computation and applications | 42 | 17,718 |
+| C Computation and applications | 42 | 17,745 |
 | X Frontiers | 15 | 6,250 |
 
 ## Elementary
@@ -65,7 +65,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [S22](S-school.md#s22-statistics) | Statistics | 11 to 12 | S21 | 300 |
 | [S23](S-school.md#s23-vectors-and-complex-numbers) | Vectors and Complex Numbers | 11 to 12 | S19, S20 | 320 |
 | [S24](S-school.md#s24-precalculus) | Precalculus | 12 to 12 | S21, S23 | 340 |
-| [G24](G-geometry.md#g24-olympiad-geometry) | Olympiad Geometry | 10 to 12 | S24 | 350 |
+| [G24](G-geometry.md#g24-olympiad-geometry) | Olympiad Geometry | 10 to 12 | S24 | 354 |
 
 ## Undergraduate
 
@@ -193,7 +193,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [D6](D-discrete.md#d6-algebraic-combinatorics) | Algebraic Combinatorics | D2, A8 | 400 |
 | [D7](D-discrete.md#d7-extremal-combinatorics) | Extremal Combinatorics | D4 | 518 |
 | [D8](D-discrete.md#d8-additive-combinatorics) | Additive Combinatorics | D7, N8, N16, A3, P5 | 400 |
-| [D9](D-discrete.md#d9-boolean-functions) | Boolean Functions | D4 | 350 |
+| [D9](D-discrete.md#d9-boolean-functions) | Boolean Functions | D4 | 366 |
 | [D13](D-discrete.md#d13-posets,-lattices-and-matroids) | Posets, Lattices and Matroids | D2, D3 | 400 |
 | [D14](D-discrete.md#d14-computational-complexity) | Computational Complexity | F5, D4, D12 | 482 |
 | [D15](D-discrete.md#d15-randomized-algorithms) | Randomized Algorithms | D4, D12, P4 | 400 |
@@ -208,7 +208,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [C13](C-computation.md#c13-monte-carlo-methods) | Monte Carlo Methods | P4, C1 | 400 |
 | [C14](C-computation.md#c14-quantum-mechanics) | Quantum Mechanics | N12, A9, C8 | 450 |
 | [C15](C-computation.md#c15-general-relativity) | General Relativity | G8, N9 | 400 |
-| [C17](C-computation.md#c17-convex-analysis) | Convex Analysis | C4, N7 | 450 |
+| [C17](C-computation.md#c17-convex-analysis) | Convex Analysis | C4, N7 | 477 |
 | [C18](C-computation.md#c18-continuum-mechanics-and-fields) | Continuum Mechanics and Fields | N11, C8 | 500 |
 | [C19](C-computation.md#c19-statistical-mechanics) | Statistical Mechanics | P3, C14 | 450 |
 | [C20](C-computation.md#c20-mathematics-of-the-earth-and-the-sky) | Mathematics of the Earth and the Sky | C18, N10 | 450 |

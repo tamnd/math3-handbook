@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-cev-areas.py in Vietnamese.
+'(a)~$P$ inside': '(a)~$P$ nằm bên trong'
+'(b)~$P$ outside': '(b)~$P$ nằm bên ngoài'
+alt:
+  g24-cev-areas: 'Hai hình có cùng một tam giác ABC, với B và C nằm trên cạnh đáy nằm ngang. (a) Điểm P nằm bên trong tam giác. Đường thẳng đi từ A qua P cắt cạnh BC tại D nằm giữa B và C. Tam giác PAB được tô một màu và tam giác PCA được tô màu khác. (b) Điểm P nằm bên ngoài tam giác, ở phía bên kia cạnh CA. Đường thẳng AP cắt đường thẳng BC tại D ở phía bên kia C, và cạnh đáy được kéo dài đến D. Hai tam giác PAB và PCA được tô bằng cùng hai màu đó.'

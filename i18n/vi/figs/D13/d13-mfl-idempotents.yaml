@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-mfl-idempotents.py in Vietnamese.
+alt:
+  d13-mfl-idempotents: "Hai bản sao của hình ngũ giác. Trong mỗi bản sao, phần tử dưới cùng được nối với a và với b, a được nối với c ở trên nó, còn c và b được nối với phần tử trên cùng. Bản sao bên trái ghi tên các phần tử. Bản sao bên phải ghi các hệ số của lũy đẳng ứng với phần tử trên cùng: 1 tại phần tử dưới cùng, 0 tại a, trừ 1 tại b, trừ 1 tại c và 1 tại phần tử trên cùng."

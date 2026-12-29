@@ -1,0 +1,12 @@
+key: lindstrom1969b
+type: article
+authors: [Bernt Lindström]
+title: "Determinants on semilattices"
+journal: Proceedings of the American Mathematical Society
+volume: 20
+number: 1
+year: 1969
+pages: 207-208
+doi: 10.1090/S0002-9939-1969-0238738-4
+open: true
+note: Computes the determinant of a matrix whose entries depend on the meet of the row and the column in a finite meet-semilattice, as a product over the elements.

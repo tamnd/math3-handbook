@@ -1,0 +1,13 @@
+key: kalaikleitman1992
+type: article
+authors: [Gil Kalai, Daniel J. Kleitman]
+title: A quasi-polynomial bound for the diameter of graphs of polyhedra
+journal: Bulletin of the American Mathematical Society
+volume: 26
+number: 2
+year: 1992
+pages: 315-316
+doi: 10.1090/s0273-0979-1992-00285-9
+arxiv: "math/9204233"
+open: true
+note: Proves that the diameter of a polyhedron of dimension d with n facets is at most n to the power log d + 2.

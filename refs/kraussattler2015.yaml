@@ -1,0 +1,13 @@
+key: kraussattler2015
+type: article
+authors: [Nicolai Kraus, Christian Sattler]
+title: Higher Homotopies in a Hierarchy of Univalent Universes
+venue: ACM Transactions on Computational Logic
+volume: 16
+number: 2
+pages: 1-12
+year: 2015
+doi: 10.1145/2729979
+arxiv: "1311.4002"
+open: true
+note: Shows that in a tower of univalent universes the universe U_n is not an n-type, and that its part of n-types is an (n+1)-type that is not an n-type, without higher inductive types. The proof is formalized in Agda.

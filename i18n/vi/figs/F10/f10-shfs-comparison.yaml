@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-shfs-comparison.py in Vietnamese.
+'(a)~$\mathcal{D}_d$ on $d$': '(a)~$\mathcal{D}_d$ trên $d$'
+'(b)~$\mathcal{D}_c$ on $c$': '(b)~$\mathcal{D}_c$ trên $c$'
+alt:
+  f10-shfs-comparison: "Hai bản của tập sắp thứ tự bộ phận năm điểm: y ở dưới cùng, d ở trên nó, x 1 và x 2 cạnh nhau ở trên d, và c ở trên cùng. Các điểm y, x 1 và x 2 được tô đặc. Trong bản thứ nhất, một mũi tên tô màu đi từ y tới d. Trong bản thứ hai, các mũi tên tô màu đi từ x 1 và từ x 2 tới c, và một mũi tên tô màu cong vòng qua phía bên trái từ y tới c và đi vào c từ bên trái."

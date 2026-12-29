@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-brk-stable.py in Vietnamese.
+alt:
+  d13-brk-stable: "Sáu chấm trong một biểu đồ Hasse: M1 ở dưới cùng, M2 ở trên nó, rồi M3 ở bên trái và M4 ở bên phải, rồi M5 ở trên cả hai, và M6 ở trên cùng. Mỗi chấm mang cặp ghép của nó: M1 là A2 B4 C3 D1, M2 là A3 B4 C2 D1, M3 là A1 B4 C2 D3, M4 là A3 B2 C4 D1, M5 là A1 B2 C4 D3 và M6 là A1 B3 C4 D2. Các chấm M2, M3, M4 và M6 được tô màu."

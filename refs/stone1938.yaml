@@ -1,0 +1,13 @@
+key: stone1938
+type: article
+authors: [M. H. Stone]
+title: "Topological representations of distributive lattices and Brouwerian logics"
+journal: "Časopis pro pěstování matematiky a fysiky"
+volume: 67
+number: 1
+year: 1938
+pages: 1-25
+doi: 10.21136/cpmf.1938.124080
+url: http://dml.cz/dmlcz/124080
+open: true
+note: Proves that a set is a prime ideal exactly when its complement is a prime filter (Theorem 4), that the homomorphisms onto a lattice with two elements correspond to these pairs (Theorem 5), that each distributive lattice has prime ideals that separate a disjoint ideal and filter (Theorem 6, credited to Birkhoff), and that each distributive lattice is a lattice of sets of prime ideals (Theorems 12 and 13). The second part of the paper adds a topology on these sets. Gehrke and van Gool cite this paper as Stone 1937b, in Čas. Mat. Fys. 67.

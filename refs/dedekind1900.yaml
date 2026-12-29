@@ -1,0 +1,12 @@
+key: dedekind1900
+type: article
+authors: [R. Dedekind]
+title: "Ueber die von drei Moduln erzeugte Dualgruppe"
+journal: Mathematische Annalen
+volume: 53
+number: 3
+year: 1900
+pages: 371-403
+doi: 10.1007/bf01448979
+open: false
+note: Describes the modular lattice that three modules generate, which has 28 elements in the free case.

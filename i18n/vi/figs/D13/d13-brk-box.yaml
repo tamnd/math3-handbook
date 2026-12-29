@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-brk-box.py in Vietnamese.
+alt:
+  d13-brk-box: "Mười hộp nhỏ có hai hàng và ba cột, mỗi hộp chứa biểu đồ của một phân hoạch được tô từ góc trên bên trái, nối với nhau bằng các đoạn thẳng thành một biểu đồ Hasse. Từ dưới lên: hộp rỗng; một ô; hai ô trên một hàng và hai ô trên một cột; ba ô trên một hàng và phân hoạch 2, 1; rồi 3, 1 và 2, 2; rồi 3, 2; và hộp đầy ở trên cùng. Các hộp của các phân hoạch 1; 2; 1, 1; 3; 2, 2 và 3, 3 có khung dày tô màu."

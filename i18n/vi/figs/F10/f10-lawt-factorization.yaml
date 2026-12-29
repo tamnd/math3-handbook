@@ -1,0 +1,6 @@
+# The labels of figs/F10/f10-lawt-factorization.py in Vietnamese.
+'$\text{onto}$': '$\text{toàn ánh}$'
+'$\text{surjection}$': '$\text{phép toàn ánh}$'
+'$\text{embedding}$': '$\text{phép nhúng}$'
+alt:
+  f10-lawt-factorization: "Hàng trên: một không gian Y với hai điểm y 1 và y 2, một mũi tên đến không gian con h của Y với các điểm a và c, và một mũi tên bao hàm đến không gian X với các điểm a, b, c, mà các tập mở a và a, b được vẽ là các hộp lồng nhau. Hàng dưới: các bó trên Y, một mũi tên có nhãn phép toàn ánh đến topos con của j, và một mũi tên có nhãn phép nhúng đến các bó trên X."

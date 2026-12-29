@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-gmor-torsor.py in Vietnamese.
+'(a)~two sections over $U$': '(a)~hai lát cắt trên $U$'
+'(b)~one loop ends at $-w$': '(b)~một vòng kết thúc tại $-w$'
+alt:
+  f10-gmor-torsor: "Hai hình. Trong mỗi hình, một đường tròn nhỏ là đáy, và một đường cong kín chạy hai vòng quanh nó, tự cắt một lần ở bên trái. Trong hình thứ nhất, một cung tô màu U của đáy ở bên phải có hai cung nâng tô màu, cung ở ngoài có nhãn s và cung ở trong có nhãn trừ s. Trong hình thứ hai, một nửa đường cong được tô màu: nó bắt đầu tại một chấm đặc w trên nhánh ngoài ở trên cùng và kết thúc tại một chấm rỗng trừ w trên nhánh trong ở trên cùng."

@@ -1,0 +1,9 @@
+title: "Phép băm: phổ quát, hoàn hảo và chim cu"
+budget: 32
+concepts: [strongly-universal-hashing, perfect-hashing, fks-perfect-hashing, cuckoo-graph, cuckoo-hashing, bloom-filter]
+figures: [d15-hash-months, d15-hash-fks, d15-hash-cuckoo-graph, d15-hash-cuckoo-moves, d15-hash-bloom, d15-hash-bloom-rate, d15-hash-space]
+sources: [carter1979, wegman1981, fredmankomlosszemeredi1984, paghrodler2004, bloom1970, brodermitzenmacher2004, boseetal2008, farachcoltonkrapivinkuszmaul2024, paghpaghruzic2009, kirschmitzenmacherwieder2010, aumullerdietzfelbingerwoelfel2012, fotakisetal2005, knuth1998, mathlib2026]
+source: content/D15-randomized-algorithms/03-randomized-hashing/chapter.yaml
+source_hash: "655d711a"
+translator: agent
+reviewed_by: ""

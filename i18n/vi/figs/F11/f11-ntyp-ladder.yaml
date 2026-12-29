@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-ntyp-ladder.py in Vietnamese.
+'$\mathrm{ref\mkern1mu l}$': '$\mathrm{ref\mkern1mu l}$'
+'$\mathrm{ua}(\mathrm{exch})$': '$\mathrm{ua}(\mathrm{exch})$'
+alt:
+  f11-ntyp-ladder: "Bốn khung chữ nhật trên một hàng. Bên dưới chúng là các bậc trừ 2, trừ 1, 0 và 1. Bên trên chúng là các kiểu 1, 0, N và kiểu của các tập hợp của U không. Khung thứ nhất có một điểm, điểm sao. Khung thứ hai rỗng. Khung thứ ba có các điểm 0, 1, 2 và 3 xếp thành một cột, không có đường nào giữa chúng. Khung thứ tư có điểm 2 với hai vòng, refl ở bên trái và ua của exch ở bên phải."

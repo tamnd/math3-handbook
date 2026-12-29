@@ -1,0 +1,8 @@
+# The labels of figs/F11/f11-hits-join.py in Vietnamese.
+'$\mathrm{inl}(0)$': '$\mathrm{inl}(0)$'
+'$\mathrm{inl}(1)$': '$\mathrm{inl}(1)$'
+'$\mathrm{inr}(0)$': '$\mathrm{inr}(0)$'
+'$\mathrm{inr}(1)$': '$\mathrm{inr}(1)$'
+'$\mathrm{inr}(2)$': '$\mathrm{inr}(2)$'
+alt:
+  f11-hits-join: "Hai điểm bên trái mang nhãn inl của 0 và inl của 1, và ba điểm bên phải mang nhãn inr của 0, inr của 1 và inr của 2. Mỗi điểm bên trái được nối với mỗi điểm bên phải bằng một cạnh, tổng cộng sáu cạnh. Bốn cạnh của hình vuông qua inl của 0, inr của 0, inl của 1 và inr của 1 được tô màu."

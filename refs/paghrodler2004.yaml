@@ -1,0 +1,12 @@
+key: paghrodler2004
+type: article
+authors: [Rasmus Pagh, Flemming Friche Rodler]
+title: Cuckoo hashing
+journal: Journal of Algorithms
+volume: 51
+number: 2
+year: 2004
+pages: 122-144
+doi: 10.1016/j.jalgor.2003.12.002
+open: false
+note: Two tables and two hash functions, each key in one of its two cells, so a lookup reads two cells. An insertion moves keys along a path, with a rehash after too many moves, and takes constant expected time when each table has a little more than n cells. A preliminary version is in the proceedings of ESA 2001.

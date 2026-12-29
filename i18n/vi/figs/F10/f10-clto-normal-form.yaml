@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-clto-normal-form.py in Vietnamese.
+'distributive': 'luật phân phối'
+'Frobenius': 'luật Frobenius'
+alt:
+  f10-clto-normal-form: "Bên trái: cây của công thức. Gốc của nó là tồn tại y, rồi và, với lá R của x y và một nút hoặc ở giữa, có các con là S của y và tồn tại z trên T của y z. Các dấu chỉ vào nút và, luật phân phối, và vào nút tồn tại z, luật Frobenius. Bên phải: dạng chuẩn tắc, một nút hoặc ở gốc với hai nhánh, tồn tại y trên R và S, và tồn tại y, tồn tại z trên R và T."

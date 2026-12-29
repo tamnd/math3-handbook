@@ -10245,6 +10245,384 @@
     vi: phương pháp giả định một lần
   home: F12/02-mesopotamia-and-egypt/08-meso-false-position
   prerequisites: [linear-equation]
+# F11 Homotopy Type Theory, Chapter 7
+# F11 Homotopy Type Theory, Chapter 7
+# F11 Homotopy Type Theory, Chapter 7
+- id: propositional-truncation
+  term:
+    en: propositional truncation
+    vi: phép chặt cụt mệnh đề
+  home: F11/07-truncations-and-images/02-trnc-propositional
+  prerequisites: [mere-proposition, universe-of-types]
+- id: mere-existence
+  term:
+    en: mere existence
+    vi: tồn tại thuần túy
+  home: F11/07-truncations-and-images/02-trnc-propositional
+  prerequisites: [propositional-truncation, existential-quantifier]
+- id: n-truncation
+  term:
+    en: n-truncation
+    vi: phép n-chặt cụt
+  home: F11/07-truncations-and-images/03-trnc-n
+  prerequisites: [n-type, propositional-truncation]
+- id: connected-type
+  term:
+    en: n-connected type
+    vi: kiểu n-liên thông
+  home: F11/07-truncations-and-images/05-trnc-connected
+  prerequisites: [n-truncation]
+- id: connected-map
+  term:
+    en: n-connected map
+    vi: ánh xạ n-liên thông
+  home: F11/07-truncations-and-images/05-trnc-connected
+  prerequisites: [connected-type, homotopy-fibre-of-map]
+- id: n-image
+  term:
+    en: n-image
+    vi: n-ảnh
+  home: F11/07-truncations-and-images/06-trnc-images
+  prerequisites: [n-truncation, homotopy-fibre-of-map, n-truncated-map]
+- id: surjective-map-of-types
+  term:
+    en: surjective map of types
+    vi: toàn ánh giữa các kiểu
+  home: F11/07-truncations-and-images/06-trnc-images
+  prerequisites: [connected-map, mere-existence]
+- id: set-quotient-of-type
+  term:
+    en: set quotient of a type
+    vi: thương tập hợp của một kiểu
+  home: F11/07-truncations-and-images/07-trnc-quotients
+  prerequisites: [h-set, mere-proposition, equivalence-relation]
+# F11 Homotopy Type Theory, Chapter 8
+# F11 Homotopy Type Theory, Chapter 8
+- id: homotopy-group-of-type
+  term:
+    en: homotopy group of a type
+    vi: nhóm đồng luân của một kiểu
+  forms:
+    en: [homotopy groups of a type]
+    vi: [các nhóm đồng luân của một kiểu]
+  home: F11/08-circle-fundamental-group/02-scir-homotopy-groups
+  prerequisites: [loop-space-of-type, pointed-type, fundamental-group]
+- id: universal-cover-of-circle
+  term:
+    en: universal cover of the circle type
+    vi: phủ phổ dụng của kiểu đường tròn
+  forms:
+    en: [universal covers of the circle type]
+    vi: []
+  home: F11/08-circle-fundamental-group/03-scir-cover
+  prerequisites: [circle-type, flattening-lemma, univalence-axiom, universal-cover]
+- id: winding-number-of-loop
+  term:
+    en: winding number of a loop
+    vi: số vòng quấn của một vòng
+  forms:
+    en: [winding numbers of loops]
+    vi: []
+  home: F11/08-circle-fundamental-group/05-scir-winding
+  prerequisites: [circle-type, universal-cover-of-circle, encode-decode-method, winding-number]
+# F11 Homotopy Type Theory, Chapter 9
+- id: covering-type
+  term:
+    en: covering of a type
+    vi: phủ của một kiểu
+  forms:
+    en: [coverings of a type, covering of A, coverings]
+    vi: [các phủ của một kiểu]
+  home: F11/09-covering-types-hopf-fibration/02-hfib-coverings
+  prerequisites: [h-set, pointed-type, connected-type, group-action, covering-space]
+- id: fibre-sequence
+  term:
+    en: fiber sequence
+    vi: dãy thớ
+  forms:
+    en: [fiber sequences]
+    vi: [các dãy thớ]
+  home: F11/09-covering-types-hopf-fibration/04-hfib-fibres
+  prerequisites: [homotopy-fibre-of-map, pointed-map, loop-space-of-type]
+- id: long-exact-sequence-of-types
+  term:
+    en: long exact sequence of a map
+    vi: dãy khớp dài của một ánh xạ
+  forms:
+    en: [long exact sequence, long exact sequences]
+    vi: [dãy khớp dài, các dãy khớp dài]
+  home: F11/09-covering-types-hopf-fibration/05-hfib-long-exact
+  prerequisites: [fibre-sequence, homotopy-group-of-type, exact-sequence]
+- id: h-space
+  term:
+    en: H-space
+    vi: H-không gian
+  forms:
+    en: [H-spaces]
+    vi: [các H-không gian]
+  home: F11/09-covering-types-hopf-fibration/06-hfib-h-spaces
+  prerequisites: [pointed-type, connected-type]
+- id: hopf-construction
+  term:
+    en: Hopf construction
+    vi: phép dựng Hopf
+  forms:
+    en: [Hopf constructions]
+    vi: []
+  home: F11/09-covering-types-hopf-fibration/07-hfib-hopf-construction
+  prerequisites: [h-space, suspension-type, join-of-types, flattening-lemma, univalence-axiom]
+- id: hopf-fibration-type
+  term:
+    en: Hopf fibration of types
+    vi: phân thớ Hopf của các kiểu
+  forms:
+    en: [Hopf fibration]
+    vi: [phân thớ Hopf]
+  home: F11/09-covering-types-hopf-fibration/08-hfib-hopf
+  prerequisites: [hopf-construction, circle-type, sphere-type, long-exact-sequence-of-types, hopf-map]
+# F10 Topos Theory, Chapter 9
+- id: internal-continuum-hypothesis
+  term:
+    en: continuum hypothesis in a topos
+    vi: giả thuyết continuum trong topos
+  forms:
+    en: [internal continuum hypothesis]
+    vi: [giả thuyết continuum nội tại]
+  home: F10/09-cohen-topos/02-cotp-statement
+  prerequisites: [continuum-hypothesis, internal-language-of-topos, natural-numbers-object]
+- id: cohen-topos
+  term:
+    en: Cohen topos
+    vi: topos Cohen
+  forms:
+    en: [Cohen toposes]
+    vi: [các topos Cohen]
+  home: F10/09-cohen-topos/03-cotp-topos
+  prerequisites: [double-negation-topology, dense-topology, partial-function]
+- id: constant-sheaf-on-site
+  term:
+    en: constant sheaf on a site
+    vi: bó hằng trên site
+  forms:
+    en: [constant sheaves on a site]
+    vi: [các bó hằng trên site]
+  home: F10/09-cohen-topos/03-cotp-topos
+  prerequisites: [sheafification, grothendieck-topos]
+- id: generic-subobject
+  term:
+    en: generic subobject
+    vi: vật con generic
+  forms:
+    en: [generic subobjects]
+    vi: [các vật con generic]
+  home: F10/09-cohen-topos/04-cotp-generic
+  prerequisites: [cohen-topos, power-object, generic-filter]
+- id: collapse-topos
+  term:
+    en: collapse topos
+    vi: topos làm sụp
+  forms:
+    en: [collapse toposes]
+    vi: [các topos làm sụp]
+  home: F10/09-cohen-topos/07-cotp-collapse
+  prerequisites: [double-negation-topology, partial-function, cohen-topos]
+- id: filterquotient
+  term:
+    en: filterquotient of a topos
+    vi: thương của topos theo bộ lọc
+  forms:
+    en: [filterquotient, filterquotients]
+    vi: [các thương của topos theo bộ lọc]
+  home: F10/09-cohen-topos/08-cotp-filterquotient
+  prerequisites: [elementary-topos, logical-functor, boolean-filter]
+# F10 Topos Theory, Chapter 10
+- id: object-classifier
+  term:
+    en: object classifier
+    vi: topos phân loại vật
+  home: F10/10-classifying-toposes/01-clto-opening
+  prerequisites: [grothendieck-topos, geometric-morphism, functor-category]
+- id: geometric-formula
+  term:
+    en: geometric formula
+    vi: công thức hình học
+  forms:
+    en: [geometric formulas]
+    vi: [các công thức hình học]
+  home: F10/10-classifying-toposes/02-clto-theories
+  prerequisites: [first-order-language, formula-in-context, disjunction, existential-quantifier]
+- id: geometric-theory
+  term:
+    en: geometric theory
+    vi: lý thuyết hình học
+  forms:
+    en: [geometric theories]
+    vi: [các lý thuyết hình học]
+  home: F10/10-classifying-toposes/02-clto-theories
+  prerequisites: [geometric-formula, sequent-in-context]
+- id: coherent-theory
+  term:
+    en: coherent theory
+    vi: lý thuyết mạch lạc
+  forms:
+    en: [coherent theories]
+    vi: [các lý thuyết mạch lạc]
+  home: F10/10-classifying-toposes/02-clto-theories
+  prerequisites: [geometric-theory]
+- id: model-in-topos
+  term:
+    en: model in a topos
+    vi: mô hình trong một topos
+  forms:
+    en: [models in a topos, 'model of $\mathbb{T}$ in $\mathcal{E}$']
+    vi: [các mô hình trong một topos]
+  home: F10/10-classifying-toposes/02-clto-theories
+  prerequisites: [geometric-theory, grothendieck-topos, first-order-structure, internal-language-of-topos]
+- id: syntactic-category
+  term:
+    en: syntactic category
+    vi: phạm trù cú pháp
+  forms:
+    en: [syntactic categories]
+    vi: [các phạm trù cú pháp]
+  home: F10/10-classifying-toposes/04-clto-syntactic
+  prerequisites: [geometric-theory, formula-in-context, category]
+- id: syntactic-site
+  term:
+    en: syntactic site
+    vi: site cú pháp
+  forms:
+    en: [syntactic sites]
+    vi: [các site cú pháp]
+  home: F10/10-classifying-toposes/05-clto-site
+  prerequisites: [syntactic-category, site, subcanonical-topology]
+- id: classifying-topos
+  term:
+    en: classifying topos
+    vi: topos phân loại
+  forms:
+    en: [classifying toposes]
+    vi: [các topos phân loại]
+  home: F10/10-classifying-toposes/06-clto-classifying-topos
+  prerequisites: [syntactic-site, model-in-topos, geometric-morphism, equivalence-of-categories]
+- id: generic-model-of-theory
+  term:
+    en: generic model
+    vi: mô hình generic
+  forms:
+    en: [generic models]
+    vi: [các mô hình generic]
+  home: F10/10-classifying-toposes/06-clto-classifying-topos
+  prerequisites: [classifying-topos, model-in-topos]
+- id: zariski-topos
+  term:
+    en: Zariski topos
+    vi: topos Zariski
+  home: F10/10-classifying-toposes/07-clto-examples
+  prerequisites: [zariski-site, classifying-topos, commutative-ring]
+- id: morita-equivalence-of-theories
+  term:
+    en: Morita equivalence of theories
+    vi: tương đương Morita của các lý thuyết
+  forms:
+    en: [Morita equivalences of theories]
+    vi: [các tương đương Morita của các lý thuyết]
+  home: F10/10-classifying-toposes/09-clto-bridges
+  prerequisites: [geometric-theory, model-in-topos, classifying-topos, equivalence-of-categories]
+- id: schanuel-topos
+  term:
+    en: Schanuel topos
+    vi: topos Schanuel
+  home: F10/10-classifying-toposes/09-clto-bridges
+  prerequisites: [atomic-topology, symmetric-group, classifying-topos]
+# F10 Topos Theory, Chapter 11
+- id: partial-combinatory-algebra
+  term:
+    en: partial combinatory algebra
+    vi: đại số tổ hợp tử bộ phận
+  forms:
+    en: [partial combinatory algebras]
+    vi: [các đại số tổ hợp tử bộ phận]
+  home: F10/11-effective-topos/02-eftp-pca
+  prerequisites: [partial-function]
+- id: combinatory-completeness
+  term:
+    en: combinatory completeness
+    vi: tính đầy đủ tổ hợp
+  home: F10/11-effective-topos/02-eftp-pca
+  prerequisites: [partial-combinatory-algebra]
+- id: kleene-first-algebra
+  term:
+    en: Kleene's first algebra
+    vi: đại số thứ nhất của Kleene
+  home: F10/11-effective-topos/03-eftp-algebras
+  prerequisites: [partial-combinatory-algebra, partial-recursive-function]
+- id: graph-model
+  term:
+    en: graph model
+    vi: mô hình đồ thị
+  home: F10/11-effective-topos/03-eftp-algebras
+  prerequisites: [partial-combinatory-algebra]
+- id: realizer
+  term:
+    en: realizer
+    vi: phần tử hiện thực hóa
+  forms:
+    en: [realizers]
+    vi: [các phần tử hiện thực hóa]
+  home: F10/11-effective-topos/04-eftp-assemblies
+  prerequisites: [partial-combinatory-algebra]
+- id: assembly-over-pca
+  term:
+    en: assembly
+    vi: assembly
+  forms:
+    en: [assemblies]
+    vi: [các assembly]
+  home: F10/11-effective-topos/04-eftp-assemblies
+  prerequisites: [realizer]
+- id: modest-set
+  term:
+    en: modest set
+    vi: tập khiêm tốn
+  forms:
+    en: [modest sets]
+    vi: [các tập khiêm tốn]
+  home: F10/11-effective-topos/04-eftp-assemblies
+  prerequisites: [assembly-over-pca]
+- id: partial-equivalence-relation
+  term:
+    en: partial equivalence relation
+    vi: quan hệ tương đương bộ phận
+  forms:
+    en: [partial equivalence relations]
+    vi: [các quan hệ tương đương bộ phận]
+  home: F10/11-effective-topos/04-eftp-assemblies
+  prerequisites: [equivalence-relation]
+- id: tripos
+  term:
+    en: tripos
+    vi: tripos
+  forms:
+    en: [triposes]
+    vi: [các tripos]
+  home: F10/11-effective-topos/05-eftp-tripos
+  prerequisites: [heyting-algebra]
+- id: realizability-topos
+  term:
+    en: realizability topos
+    vi: topos hiện thực hóa
+  forms:
+    en: [realizability toposes]
+    vi: [các topos hiện thực hóa]
+  home: F10/11-effective-topos/06-eftp-objects
+  prerequisites: [tripos, elementary-topos]
+- id: effective-topos
+  term:
+    en: effective topos
+    vi: topos hữu hiệu
+  home: F10/11-effective-topos/06-eftp-objects
+  prerequisites: [realizability-topos, kleene-first-algebra]
 # F12 History of Mathematics, Chapter 3
 - id: incommensurable-magnitudes
   term:

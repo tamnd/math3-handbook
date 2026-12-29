@@ -1,0 +1,9 @@
+title: "Đa thức hyperbolic và quy hoạch hyperbolic"
+budget: 28
+concepts: [hyperbolic-polynomial, hyperbolicity-cone, derivative-relaxation, determinantal-representation, generalized-lax-conjecture, hyperbolic-program]
+figures: [c17-hpbl-elementary, c17-hpbl-ovals, c17-hpbl-roots, c17-hpbl-garding, c17-hpbl-quartic, c17-hpbl-lax]
+sources: [garding1959, garding1951, renegar2006, bauschkegulerlewissendov2001, guler1997, lewisparriloramana2005, heltonvinnikov2007, branden2011, branden2014, gurvits2008]
+source: content/C17-convex-analysis/10-hyperbolic-polynomials/chapter.yaml
+source_hash: "117d420d"
+translator: agent
+reviewed_by: ""

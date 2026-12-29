@@ -8702,6 +8702,240 @@
     vi: [các nâng cấp dg]
   home: A10/13-total-derived-functors/08-tdrf-beyond
   prerequisites: [triangulated-category, hom-complex]
+# A14 Lattices and Universal Algebra, Chapter 1: lattices, closure and fixed points.
+- id: order-preserving-map
+  term:
+    en: order-preserving map
+    vi: ánh xạ bảo toàn thứ tự
+  forms:
+    en: [order-preserving maps]
+    vi: [các ánh xạ bảo toàn thứ tự]
+  home: A14/01-lattices-and-closure/03-ltc-maps-ideals
+  prerequisites: [partial-order]
+- id: lattice-ideal
+  term:
+    en: ideal of a lattice
+    vi: iđêan của dàn
+  forms:
+    en: [ideals of a lattice, lattice ideal, lattice ideals]
+    vi: [các iđêan của dàn]
+  home: A14/01-lattices-and-closure/03-ltc-maps-ideals
+  prerequisites: [partial-order, least-upper-bound]
+- id: lattice-filter
+  term:
+    en: filter of a lattice
+    vi: lọc của dàn
+  forms:
+    en: [filters of a lattice, lattice filter, lattice filters]
+    vi: [các lọc của dàn]
+  home: A14/01-lattices-and-closure/03-ltc-maps-ideals
+  prerequisites: [lattice-ideal]
+- id: complete-lattice
+  term:
+    en: complete lattice
+    vi: dàn đầy đủ
+  forms:
+    en: [complete lattices]
+    vi: [các dàn đầy đủ]
+  home: A14/01-lattices-and-closure/04-ltc-complete
+  prerequisites: [partial-order, least-upper-bound]
+- id: knaster-tarski-theorem
+  term:
+    en: Knaster-Tarski theorem
+    vi: định lý Knaster-Tarski
+  forms:
+    en: [theorem of Knaster and Tarski]
+    vi: [các định lý Knaster-Tarski]
+  home: A14/01-lattices-and-closure/05-ltc-knaster-tarski
+  prerequisites: [complete-lattice, order-preserving-map, fixed-point]
+- id: closure-operator
+  term:
+    en: closure operator
+    vi: toán tử bao đóng
+  forms:
+    en: [closure operators]
+    vi: [các toán tử bao đóng]
+  home: A14/01-lattices-and-closure/06-ltc-closure-operators
+  prerequisites: [complete-lattice, kuratowski-closure-operator]
+- id: compact-element
+  term:
+    en: compact element
+    vi: phần tử compact
+  forms:
+    en: [compact elements]
+    vi: [các phần tử compact]
+  home: A14/01-lattices-and-closure/07-ltc-algebraic
+  prerequisites: [complete-lattice]
+- id: algebraic-lattice
+  term:
+    en: algebraic lattice
+    vi: dàn đại số
+  forms:
+    en: [algebraic lattices]
+    vi: [các dàn đại số]
+  home: A14/01-lattices-and-closure/07-ltc-algebraic
+  prerequisites: [compact-element]
+- id: algebraic-closure-operator
+  term:
+    en: algebraic closure operator
+    vi: toán tử bao đóng đại số
+  forms:
+    en: [algebraic closure operators]
+    vi: [các toán tử bao đóng đại số]
+  home: A14/01-lattices-and-closure/07-ltc-algebraic
+  prerequisites: [closure-operator, algebraic-lattice]
+- id: polarity
+  term:
+    en: polarity
+    vi: phép đối cực
+  forms:
+    en: [polarities]
+    vi: [các phép đối cực]
+  home: A14/01-lattices-and-closure/08-ltc-polarities
+  prerequisites: [closure-operator]
+- id: dedekind-macneille-completion
+  term:
+    en: Dedekind-MacNeille completion
+    vi: bổ sung đầy đủ Dedekind-MacNeille
+  forms:
+    en: [Dedekind-MacNeille completions]
+    vi: [các bổ sung đầy đủ Dedekind-MacNeille]
+  home: A14/01-lattices-and-closure/08-ltc-polarities
+  prerequisites: [polarity, complete-lattice, dedekind-cut]
+- id: prime-lattice-ideal
+  term:
+    en: prime ideal of a lattice
+    vi: iđêan nguyên tố của dàn
+  forms:
+    en: [prime ideals of a lattice]
+    vi: [các iđêan nguyên tố của dàn]
+  home: A14/02-modular-distributive-lattices/06-mdi-prime-ideals
+  prerequisites: [lattice-ideal]
+- id: prime-filter
+  term:
+    en: prime filter
+    vi: lọc nguyên tố
+  forms:
+    en: [prime filters]
+    vi: [các lọc nguyên tố]
+  home: A14/02-modular-distributive-lattices/06-mdi-prime-ideals
+  prerequisites: [lattice-filter]
+- id: distributive-prime-ideal-theorem
+  term:
+    en: prime ideal theorem for distributive lattices
+    vi: định lý iđêan nguyên tố cho dàn phân phối
+  forms:
+    en: [prime ideal theorems for distributive lattices]
+    vi: [các định lý iđêan nguyên tố cho dàn phân phối]
+  home: A14/02-modular-distributive-lattices/06-mdi-prime-ideals
+  prerequisites: [prime-lattice-ideal, prime-filter]
+- id: distributive-lattice-representation
+  term:
+    en: representation of distributive lattices
+    vi: biểu diễn dàn phân phối
+  forms:
+    en: [representations of distributive lattices]
+    vi: [các biểu diễn dàn phân phối]
+  home: A14/02-modular-distributive-lattices/07-mdi-representation
+  prerequisites: [prime-filter, distributive-prime-ideal-theorem]
+- id: monotone-boolean-function
+  term:
+    en: monotone Boolean function
+    vi: hàm Boole đơn điệu
+  forms:
+    en: [monotone Boolean functions]
+    vi: [các hàm Boole đơn điệu]
+  home: A14/02-modular-distributive-lattices/08-mdi-free-distributive
+  prerequisites: [boolean-function, order-preserving-map]
+- id: free-distributive-lattice
+  term:
+    en: free distributive lattice
+    vi: dàn phân phối tự do
+  forms:
+    en: [free distributive lattices]
+    vi: [các dàn phân phối tự do]
+  home: A14/02-modular-distributive-lattices/08-mdi-free-distributive
+  prerequisites: [lattice-order, monotone-boolean-function]
+- id: zero-dimensional-space
+  term:
+    en: zero-dimensional space
+    vi: không gian không chiều
+  forms:
+    en: [zero-dimensional spaces]
+    vi: [các không gian không chiều]
+  home: A14/03-boolean-algebras-stone-duality/03-stn-boolean-spaces
+  prerequisites: [topology-basis, hausdorff-space]
+  mathlib: ZeroDimensionalSpace
+- id: clopen-algebra
+  term:
+    en: algebra of clopen sets
+    vi: đại số các tập vừa mở vừa đóng
+  forms:
+    en: [algebras of clopen sets]
+    vi: [các đại số các tập vừa mở vừa đóng]
+  home: A14/03-boolean-algebras-stone-duality/03-stn-boolean-spaces
+  prerequisites: [boolean-algebra, topological-space]
+  mathlib: TopologicalSpace.Clopens
+- id: stone-space
+  term:
+    en: Stone space
+    vi: không gian Stone
+  forms:
+    en: [Stone spaces]
+    vi: [các không gian Stone]
+  home: A14/03-boolean-algebras-stone-duality/04-stn-stone-space
+  prerequisites: [ultrafilter, zero-dimensional-space, clopen-algebra]
+- id: stone-duality
+  term:
+    en: Stone duality
+    vi: đối ngẫu Stone
+  home: A14/03-boolean-algebras-stone-duality/06-stn-maps
+  prerequisites: [stone-space, boolean-homomorphism, continuous-map]
+- id: free-boolean-algebra
+  term:
+    en: free Boolean algebra
+    vi: đại số Boole tự do
+  forms:
+    en: [free Boolean algebras]
+    vi: [các đại số Boole tự do]
+  home: A14/03-boolean-algebras-stone-duality/07-stn-examples
+  prerequisites: [boolean-homomorphism, cantor-cube, clopen-algebra]
+- id: extremally-disconnected-space
+  term:
+    en: extremally disconnected space
+    vi: không gian cực không liên thông
+  forms:
+    en: [extremally disconnected spaces]
+    vi: [các không gian cực không liên thông]
+  home: A14/03-boolean-algebras-stone-duality/08-stn-complete
+  prerequisites: [stone-space, complete-lattice]
+  mathlib: ExtremallyDisconnected
+- id: priestley-space
+  term:
+    en: Priestley space
+    vi: không gian Priestley
+  forms:
+    en: [Priestley spaces]
+    vi: [các không gian Priestley]
+  home: A14/04-priestley-duality/02-prd-ordered-spaces
+  prerequisites: [partial-order, zero-dimensional-space, hausdorff-space, top-compact-space]
+  mathlib: PriestleySpace
+- id: priestley-duality
+  term:
+    en: Priestley duality
+    vi: đối ngẫu Priestley
+  home: A14/04-priestley-duality/05-prd-maps
+  prerequisites: [priestley-space, prime-filter, stone-duality]
+- id: spectral-space
+  term:
+    en: spectral space
+    vi: không gian phổ
+  forms:
+    en: [spectral spaces]
+    vi: [các không gian phổ]
+  home: A14/04-priestley-duality/08-prd-spectral
+  prerequisites: [priestley-space]
+  mathlib: SpectralSpace
 - id: semiregular-action
   term:
     en: semiregular action
@@ -9584,3 +9818,142 @@
     vi: [các nhóm tựa mảnh]
   home: A15/11-cfsg-classification/05-cfsg-outline
   prerequisites: [characteristic-two-type-group]
+# A20 Kac-Moody Algebras, Chapter 1: generalized Cartan matrices.
+# generalized-cartan-matrix generalizes cartan-matrix (A9): each Cartan matrix of A9, transposed, is a generalized Cartan matrix of finite type.
+- id: generalized-cartan-matrix
+  term:
+    en: generalized Cartan matrix
+    vi: ma trận Cartan suy rộng
+  forms:
+    en: [generalized Cartan matrices, GCM]
+    vi: [các ma trận Cartan suy rộng]
+  home: A20/01-generalized-cartan-matrices/02-gcmx-matrices
+  prerequisites: [cartan-matrix, dynkin-diagram]
+- id: symmetrizable-matrix
+  term:
+    en: symmetrizable matrix
+    vi: ma trận đối xứng hóa được
+  forms:
+    en: [symmetrizable matrices, symmetrizable]
+    vi: [các ma trận đối xứng hóa được, đối xứng hóa được]
+  home: A20/01-generalized-cartan-matrices/03-gcmx-symmetrizable
+  prerequisites: [generalized-cartan-matrix, symmetric-matrix]
+- id: affine-cartan-matrix
+  term:
+    en: affine Cartan matrix
+    vi: ma trận Cartan afin
+  forms:
+    en: [affine Cartan matrices, affine type, matrix of affine type]
+    vi: [các ma trận Cartan afin, kiểu afin, ma trận kiểu afin]
+  home: A20/01-generalized-cartan-matrices/04-gcmx-trichotomy
+  prerequisites: [generalized-cartan-matrix, perron-root, irreducible-matrix]
+- id: indefinite-cartan-matrix
+  term:
+    en: indefinite type
+    vi: kiểu bất định
+  forms:
+    en: [matrix of indefinite type, indefinite Cartan matrix, indefinite Cartan matrices]
+    vi: [ma trận kiểu bất định]
+  home: A20/01-generalized-cartan-matrices/04-gcmx-trichotomy
+  prerequisites: [generalized-cartan-matrix, perron-root, irreducible-matrix]
+- id: affine-dynkin-diagram
+  term:
+    en: affine Dynkin diagram
+    vi: sơ đồ Dynkin afin
+  forms:
+    en: [affine Dynkin diagrams, affine diagram, affine diagrams]
+    vi: [các sơ đồ Dynkin afin]
+  home: A20/01-generalized-cartan-matrices/06-gcmx-classification
+  prerequisites: [affine-cartan-matrix, dynkin-diagram]
+- id: affine-marks
+  term:
+    en: marks and comarks
+    vi: các nhãn và các đối nhãn
+  forms:
+    en: [marks, comarks, mark, comark]
+    vi: [các nhãn, các đối nhãn, nhãn, đối nhãn]
+  home: A20/01-generalized-cartan-matrices/07-gcmx-marks
+  prerequisites: [affine-cartan-matrix, highest-root]
+- id: dual-coxeter-number
+  term:
+    en: dual Coxeter number
+    vi: số Coxeter đối ngẫu
+  forms:
+    en: [dual Coxeter numbers]
+    vi: [các số Coxeter đối ngẫu]
+  home: A20/01-generalized-cartan-matrices/07-gcmx-marks
+  prerequisites: [affine-marks, root-system-coxeter-number]
+- id: hyperbolic-cartan-matrix
+  term:
+    en: hyperbolic matrix
+    vi: ma trận hyperbolic
+  forms:
+    en: [hyperbolic matrices, hyperbolic Cartan matrix, hyperbolic diagram, hyperbolic diagrams]
+    vi: [các ma trận hyperbolic]
+  home: A20/01-generalized-cartan-matrices/08-gcmx-hyperbolic
+  prerequisites: [indefinite-cartan-matrix, affine-cartan-matrix]
+# A20 Kac-Moody Algebras, Chapter 2: Kac-Moody algebras by generators and relations.
+# kac-moody-algebra generalizes semisimple-lie-algebra (A9): a semisimple algebra with Cartan matrix C is g(C^T).
+- id: realization-of-matrix
+  term:
+    en: realization of a matrix
+    vi: thể hiện của ma trận
+  forms:
+    en: [realization, realizations, realizations of a matrix]
+    vi: [các thể hiện của ma trận]
+  home: A20/02-kac-moody-by-generators/02-kmal-realization
+  prerequisites: [generalized-cartan-matrix, dual-space]
+- id: kac-moody-algebra
+  term:
+    en: Kac-Moody algebra
+    vi: đại số Kac-Moody
+  forms:
+    en: [Kac-Moody algebras]
+    vi: [các đại số Kac-Moody]
+  home: A20/02-kac-moody-by-generators/04-kmal-algebra
+  prerequisites: [realization-of-matrix, free-lie-algebra, lie-ideal, semisimple-lie-algebra]
+- id: chevalley-generators
+  term:
+    en: Chevalley generators
+    vi: các phần tử sinh Chevalley
+  forms:
+    en: [Chevalley generator]
+    vi: [phần tử sinh Chevalley]
+  home: A20/02-kac-moody-by-generators/04-kmal-algebra
+  prerequisites: [kac-moody-algebra]
+- id: chevalley-involution
+  term:
+    en: Chevalley involution
+    vi: phép đối hợp Chevalley
+  forms:
+    en: [Chevalley involutions]
+    vi: [các phép đối hợp Chevalley]
+  home: A20/02-kac-moody-by-generators/04-kmal-algebra
+  prerequisites: [kac-moody-algebra, chevalley-generators]
+- id: lie-triangular-decomposition
+  term:
+    en: triangular decomposition
+    vi: phân tích tam giác
+  forms:
+    en: [triangular decompositions]
+    vi: [các phân tích tam giác]
+  home: A20/02-kac-moody-by-generators/04-kmal-algebra
+  prerequisites: [kac-moody-algebra, root-space-decomposition]
+- id: kac-moody-root-multiplicity
+  term:
+    en: multiplicity of a root
+    vi: bội của một nghiệm
+  forms:
+    en: [root multiplicity, root multiplicities, multiplicities of roots]
+    vi: [bội của nghiệm, các bội của nghiệm]
+  home: A20/02-kac-moody-by-generators/04-kmal-algebra
+  prerequisites: [kac-moody-algebra, root-space]
+- id: locally-nilpotent-operator
+  term:
+    en: locally nilpotent operator
+    vi: toán tử lũy linh địa phương
+  forms:
+    en: [locally nilpotent operators, locally nilpotent]
+    vi: [các toán tử lũy linh địa phương, lũy linh địa phương]
+  home: A20/02-kac-moody-by-generators/06-kmal-serre
+  prerequisites: [nilpotent-operator]

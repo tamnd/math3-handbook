@@ -1,0 +1,5 @@
+title: "Geometric lattices and lattices of flats"
+budget: 34
+concepts: [lattice-of-flats, geometric-lattice, bond-lattice, characteristic-polynomial-of-matroid, whitney-numbers-of-lattice, broken-circuit, modular-flat, supersolvable-lattice]
+figures: [d13-glt-partitions, d13-glt-fano, d13-glt-bond, d13-glt-broken, d13-glt-modular, d13-glt-permutation, d13-glt-levels]
+sources: [stanley2012, stanley2007, adiprasitohuhkatz2018, bradenmatherneproudfoot2024, bradenhuhmatherneproudfootwang2026, mathlib2026]

@@ -1,0 +1,6 @@
+# The labels of figs/F11/f11-hits-circle.py in Vietnamese.
+'$\mathrm{base}$': '$\mathrm{base}$'
+'$\mathrm{loop}$': '$\mathrm{loop}$'
+'$\mathrm{rec}_{S^1}(a, p)$': '$\mathrm{rec}_{S^1}(a, p)$'
+alt:
+  f11-hits-circle: "Bên trái là một đường tròn với một điểm mang nhãn base ở phía bên phải của nó và một mũi tên đi quanh nó mang nhãn loop. Bên phải là một vùng góc tròn mang nhãn A, với một điểm a và một đường cong kín p bắt đầu và kết thúc tại a. Một mũi tên mang nhãn rec của a và p đi từ đường tròn tới vùng này."

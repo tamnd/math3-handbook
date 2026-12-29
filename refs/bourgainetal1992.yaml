@@ -1,0 +1,11 @@
+key: bourgainetal1992
+type: article
+authors: [Jean Bourgain, Jeff Kahn, Gil Kalai, Yitzhak Katznelson, Nathan Linial]
+title: The influence of variables in product spaces
+journal: Israel Journal of Mathematics
+volume: 77
+year: 1992
+pages: 55-64
+doi: 10.1007/BF02808010
+open: false
+note: Carries the theorem of Kahn, Kalai and Linial to functions on general product spaces, among them the cube [0, 1]^n.

@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-gmor-tensor.py in Vietnamese.
+'(a)~2 components': '(a)~$2$ thành phần'
+'(b)~3 components in a connected square': '(b)~$3$ thành phần trong một hình vuông liên thông'
+alt:
+  f10-gmor-tensor: "Hai hình. Trong hình thứ nhất có bốn chấm: các chấm 1, 2 và 3 được nối bởi hai đoạn thẳng thành một đường đi, và chấm 4 có một khuyên nhỏ. Trong hình thứ hai là một hình vuông đơn vị tô bóng. Đường chéo của nó từ góc s s đến góc t t được vẽ đậm, và hai góc còn lại s t và t s được đánh dấu bằng chấm."

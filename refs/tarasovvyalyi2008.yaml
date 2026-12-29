@@ -1,0 +1,13 @@
+key: tarasovvyalyi2008
+type: article
+authors: [Sergey P. Tarasov, Mikhail N. Vyalyi]
+title: Semidefinite programming and arithmetic circuit evaluation
+journal: Discrete Applied Mathematics
+volume: 156
+number: 11
+year: 2008
+pages: 2070-2078
+doi: 10.1016/j.dam.2007.04.023
+arxiv: cs/0512035
+open: true
+note: "Reduces the comparison of numbers computed by arithmetic circuits to semidefinite feasibility, and recalls the known facts on the complexity of that problem. Opened in the arXiv version."

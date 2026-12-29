@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-hmt-nagel.py in Vietnamese.
+'(a)~the diameter $DD^*$': '(a)~đường kính $DD^*$'
+'(b)~the Nagel line': '(b)~đường thẳng Nagel'
+alt:
+  g24-hmt-nagel: 'Hai hình, mỗi hình có một tam giác ABC, với B và C nằm trên đáy nằm ngang. (a) Đường tròn nội tiếp có tâm I tiếp xúc với BC tại D; đường kính đi qua D có đầu kia là D* ở điểm cao nhất của đường tròn nội tiếp. Đường tròn bàng tiếp góc A nằm phía dưới BC và tiếp xúc với BC tại D''. Một đường thẳng từ A đi qua D* và D''. Một đường thẳng nét đứt đi qua I và trung điểm M_a của BC song song với đường thẳng đó. (b) Các đường mảnh nối A với D'', B với E'' trên CA và C với F'' trên AB; chúng cắt nhau tại điểm Nagel N_a. Một đường thẳng nét đứt đi qua I, G và N_a, trong đó G nằm giữa hai điểm kia và gần I hơn.'
