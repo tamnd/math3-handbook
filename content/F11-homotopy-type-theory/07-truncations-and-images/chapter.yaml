@@ -1,0 +1,5 @@
+title: Truncations and the image factorization
+budget: 42
+concepts: [propositional-truncation, mere-existence, n-truncation, connected-type, connected-map, n-image, surjective-map-of-types, set-quotient-of-type]
+figures: [f11-trnc-levels, f11-trnc-drawer, f11-trnc-paths, f11-trnc-connected, f11-trnc-factorization, f11-trnc-quotient, f11-trnc-join]
+sources: [hottbook2013, rijke2025, rijkeshulmanspitters2020, krausescardocoquandaltenkirch2017, rijke2017, awodeybauer2004, diaconescu1975, brunerie2016]

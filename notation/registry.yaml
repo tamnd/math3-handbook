@@ -4872,6 +4872,8 @@ symbols:
     local:
       - scope: A14/02-modular-distributive-lattices
         meaning: 'the Dedekind number, the number of monotone Boolean functions of n variables, as d(n)'
+      - scope: G26/09-john-ellipsoid
+        meaning: 'the Banach-Mazur distance of two symmetric convex bodies K and L with interior points, the least \lambda \ge 1 with L \subseteq T K \subseteq \lambda L for an invertible linear map T, as d(K, L)'
       - scope: P5/03-entropy-inequalities
         meaning: 'the entropic Ruzsa distance of two variables X and Y, as d(X, Y)'
       - scope: P5/02-divergence-information
@@ -7596,8 +7598,6 @@ symbols:
     concept: hartogs-number
     volume: F3
     local:
-      - scope: D15/05-random-walks-electrical
-        meaning: 'the edge expansion of $G$, as $h(G)$'
       - scope: A14/02-modular-distributive-lattices
         meaning: 'the height of an element a of a lattice of finite length, as h(a)'
       - scope: D9/03-degree-and-sensitivity
@@ -7650,6 +7650,8 @@ symbols:
         meaning: 'the vector of facet numbers (h_K(u_1), ..., h_K(u_m)) of a polytope K of a class, as h(K)'
       - scope: D15/02-balls-into-bins
         meaning: 'the height of the ball t, the load of its bin just after it is placed, as h(t)'
+      - scope: D15/05-random-walks-electrical
+        meaning: 'the edge expansion of $G$, as $h(G)$'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -8134,8 +8136,6 @@ symbols:
     concept: least-squares-solution
     volume: C3
     local:
-      - scope: D15/05-random-walks-electrical
-        meaning: 'a flow, a function on the oriented edges'
       - scope: P8/02-random-vectors
         meaning: 'a random point of the sphere S^{n-1} with the uniform law'
       - scope: C4/12-nonconvex
@@ -8174,6 +8174,8 @@ symbols:
         meaning: 'the market price of risk (\mu - r)/\sigma'
       - scope: N23/07-hypergeometric-functions
         meaning: 'the operator z d/dz'
+      - scope: D15/05-random-walks-electrical
+        meaning: 'a flow, a function on the oriented edges'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -8242,6 +8244,8 @@ symbols:
         meaning: the velocity field of a transport equation
       - scope: P6/10-stochastic-control
         meaning: 'the drift of a controlled diffusion, as b(x, u), and the coefficient of the control in the regulator'
+      - scope: F12/02-mesopotamia-and-egypt
+        meaning: the short side of a row of Plimpton 322
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -9891,6 +9895,8 @@ symbols:
     concept: lebesgue-measurable-set
     volume: N6
     local:
+      - scope: G26/09-john-ellipsoid
+        meaning: 'the Löwner ellipsoid of the points, the ellipsoid of least volume that contains them'
       - scope: G7/12-spaces-with-functions
         meaning: 'a line bundle on a variety'
       - scope: T3/04-characters-l-functions
@@ -15088,6 +15094,8 @@ symbols:
         meaning: 'the number of layers of the hypertree of SLH-DSA; also the number of low bits of t that ML-DSA drops'
       - scope: N24/11-index-theorems
         meaning: 'the function a - b of a singular integral equation'
+      - scope: F12/02-mesopotamia-and-egypt
+        meaning: the diagonal of a row of Plimpton 322
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -15482,6 +15490,8 @@ symbols:
         meaning: the length of a box
       - scope: P7/08-minimax-bounds
         meaning: 'the largest integer that is strictly smaller than \beta'
+      - scope: F12/02-mesopotamia-and-egypt
+        meaning: the long side of a row of Plimpton 322
   - latex: '\mathbb{I}'
     meaning: the inertia tensor of a rigid body about the fixed point, in the body frame
     concept: inertia-tensor
@@ -22791,6 +22801,18 @@ symbols:
   - latex: '\operatorname{St}_u K'
     meaning: 'the Steiner symmetral of a convex body K in the direction of a unit vector u'
     volume: G26
+  # G26 Convex Geometry, Chapter 9
+  - latex: '\mathcal{E}_K'
+    meaning: 'the John ellipsoid of a convex body K, the ellipsoid of largest volume in K'
+    concept: john-ellipsoid
+    volume: G26
+  - latex: 'u u^T'
+    meaning: 'the n by n matrix of a column vector u times its transpose, the map x \mapsto \langle x, u \rangle u'
+    volume: G26
+  - latex: '\operatorname{vr}(K)'
+    meaning: 'the volume ratio of a convex body K, the quotient \operatorname{vol}(K) / \operatorname{vol}(\mathcal{E}_K) with no root'
+    concept: volume-ratio
+    volume: G26
   # D9 Boolean Functions, Chapter 1
   - latex: '\{-1, 1\}^n'
     meaning: 'the Boolean cube of dimension n with the uniform probability'
@@ -23670,6 +23692,52 @@ symbols:
     meaning: '1 if x = y and 0 otherwise, the equality function EQ(x, y) of two strings'
     concept: fingerprinting-for-equality
     volume: D15
+  # F12 History of Mathematics, Chapter 2
+  - latex: 'd_k, \dots, d_0; e_1, \dots, e_m'
+    meaning: 'a number in base sixty, with a semicolon after the units place'
+    concept: sexagesimal-place-value
+    volume: F12
+  # F11 Homotopy Type Theory, Chapter 7
+  - latex: '\lVert A \rVert_n'
+    meaning: 'the $n$-truncation of A'
+    concept: n-truncation
+    volume: F11
+  - latex: '\lvert a \rvert_n'
+    meaning: 'the point of \lVert A \rVert_n for a : A'
+    concept: n-truncation
+    volume: F11
+  - latex: '\exists_{x : A} P(x)'
+    meaning: 'there merely is an x : A with P(x), the type \lVert \sum_{x : A} P(x) \rVert'
+    concept: mere-existence
+    volume: F11
+  - latex: 'A \lor B'
+    meaning: 'merely A or B, the type \lVert A + B \rVert'
+    concept: propositional-truncation
+    volume: F11
+  - latex: '\mathrm{AC}_{i, j}'
+    meaning: 'the axiom of choice for sets of \mathcal{U}_i and families of sets of \mathcal{U}_j'
+    concept: axiom-of-choice
+    volume: F11
+  - latex: '\mathrm{isConn}_n(A)'
+    meaning: 'the proposition that A is n-connected, \mathrm{isContr}(\lVert A \rVert_n)'
+    concept: connected-type
+    volume: F11
+  - latex: '\mathrm{im}_n(f)'
+    meaning: 'the $n$-image of f, with the maps h_f : A \to \mathrm{im}_n(f) and g_f : \mathrm{im}_n(f) \to B'
+    concept: n-image
+    volume: F11
+  - latex: '\mathrm{im}(f)'
+    meaning: 'the image of f, the (-1)-image \mathrm{im}_{-1}(f)'
+    concept: n-image
+    volume: F11
+  - latex: '\mathrm{Fact}_n(f)'
+    meaning: 'the type of factorizations of f into an n-connected and an n-truncated map'
+    concept: connected-map
+    volume: F11
+  - latex: 'A / R'
+    meaning: 'the set quotient of A by R'
+    concept: set-quotient-of-type
+    volume: F11
   # D15 Randomized Algorithms, Chapter 5
   - latex: '\operatorname{LE}(.)'
     meaning: 'the loop-erasure of a walk $\gamma$, as $\operatorname{LE}(\gamma)$'

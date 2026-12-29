@@ -10190,3 +10190,109 @@
     vi: bổ đề làm phẳng
   home: F11/06-higher-inductive-types/07-hits-flattening
   prerequisites: [homotopy-pushout-type, sigma-type, univalence-axiom]
+# F12 History of Mathematics, Chapter 2
+- id: sexagesimal-place-value
+  term:
+    en: sexagesimal place-value notation
+    vi: cách ghi số theo vị trí cơ số 60
+  forms:
+    en: [sexagesimal notation, base sixty]
+    vi: [cơ số 60]
+  home: F12/02-mesopotamia-and-egypt/02-meso-sexagesimal
+  prerequisites: [place-value]
+- id: regular-sexagesimal-number
+  term:
+    en: regular number (base sixty)
+    vi: số chính quy (cơ số 60)
+  forms:
+    en: [regular numbers (base sixty)]
+    vi: [các số chính quy (cơ số 60)]
+  home: F12/02-mesopotamia-and-egypt/02-meso-sexagesimal
+  prerequisites: [prime-factorization, sexagesimal-place-value]
+- id: reciprocal-table
+  term:
+    en: table of reciprocals
+    vi: bảng nghịch đảo
+  forms:
+    en: [tables of reciprocals]
+    vi: [các bảng nghịch đảo]
+  home: F12/02-mesopotamia-and-egypt/02-meso-sexagesimal
+  prerequisites: [reciprocal, sexagesimal-place-value]
+- id: cut-and-paste-geometry
+  term:
+    en: cut-and-paste geometry
+    vi: hình học cắt và ghép
+  home: F12/02-mesopotamia-and-egypt/04-meso-cut-and-paste
+  prerequisites: [completing-the-square]
+- id: egyptian-fraction
+  term:
+    en: Egyptian fraction
+    vi: phân số Ai Cập
+  forms:
+    en: [Egyptian fractions]
+    vi: [các phân số Ai Cập]
+  home: F12/02-mesopotamia-and-egypt/07-meso-unit-fractions
+  prerequisites: [unit-fraction]
+- id: two-over-n-table
+  term:
+    en: 2/n table
+    vi: bảng 2/n
+  home: F12/02-mesopotamia-and-egypt/07-meso-unit-fractions
+  prerequisites: [egyptian-fraction]
+- id: single-false-position
+  term:
+    en: single false position
+    vi: phương pháp giả định một lần
+  home: F12/02-mesopotamia-and-egypt/08-meso-false-position
+  prerequisites: [linear-equation]
+# F11 Homotopy Type Theory, Chapter 7
+# F11 Homotopy Type Theory, Chapter 7
+# F11 Homotopy Type Theory, Chapter 7
+- id: propositional-truncation
+  term:
+    en: propositional truncation
+    vi: phép chặt cụt mệnh đề
+  home: F11/07-truncations-and-images/02-trnc-propositional
+  prerequisites: [mere-proposition, universe-of-types]
+- id: mere-existence
+  term:
+    en: mere existence
+    vi: tồn tại thuần túy
+  home: F11/07-truncations-and-images/02-trnc-propositional
+  prerequisites: [propositional-truncation, existential-quantifier]
+- id: n-truncation
+  term:
+    en: n-truncation
+    vi: phép n-chặt cụt
+  home: F11/07-truncations-and-images/03-trnc-n
+  prerequisites: [n-type, propositional-truncation]
+- id: connected-type
+  term:
+    en: n-connected type
+    vi: kiểu n-liên thông
+  home: F11/07-truncations-and-images/05-trnc-connected
+  prerequisites: [n-truncation]
+- id: connected-map
+  term:
+    en: n-connected map
+    vi: ánh xạ n-liên thông
+  home: F11/07-truncations-and-images/05-trnc-connected
+  prerequisites: [connected-type, homotopy-fibre-of-map]
+- id: n-image
+  term:
+    en: n-image
+    vi: n-ảnh
+  home: F11/07-truncations-and-images/06-trnc-images
+  prerequisites: [n-truncation, homotopy-fibre-of-map, n-truncated-map]
+- id: surjective-map-of-types
+  term:
+    en: surjective map of types
+    vi: toàn ánh giữa các kiểu
+  home: F11/07-truncations-and-images/06-trnc-images
+  prerequisites: [connected-map, mere-existence]
+- id: set-quotient-of-type
+  term:
+    en: set quotient of a type
+    vi: thương tập hợp của một kiểu
+  home: F11/07-truncations-and-images/07-trnc-quotients
+  prerequisites: [h-set, mere-proposition, equivalence-relation]
