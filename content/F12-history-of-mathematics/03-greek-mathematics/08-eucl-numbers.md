@@ -10,7 +10,7 @@ Heath translates IX.20 as follows [@heath1908, vol. II, p. 412]:
 
 > Prime numbers are more than any assigned multitude of prime numbers.
 
-Euclid takes three primes $A$, $B$, $C$ as the assigned multitude. He takes the least number $DE$ that they measure and adds the unit $DF$. The number $EF$ is either prime, or some prime $G$ measures it. In the second case $G$ is none of $A$, $B$, $C$, since otherwise $G$ would measure $DE$ and $EF$, and so the unit. Either way there is a prime that is not in the list (pp. 412-413). In modern words, no finite list contains all primes. This is @thm:infinitely-many-primes in F1, with the same proof.
+Euclid takes three primes $A$, $B$, $C$ as the assigned multitude. He takes the least number $DE$ that they measure and adds the unit $DF$. The number $EF$ is either prime, or some prime $G$ measures it. In the second case $G$ is none of $A$, $B$, $C$, since otherwise $G$ would measure $DE$ and $EF$, and so the unit. Either way there is a prime that is not in the list (p. 412). In modern words, no finite list contains all primes. This is @thm:infinitely-many-primes in F1, with the same proof.
 
 The restatement loses two things. Euclid never speaks of the set of all primes, or of an infinite set. He shows that any given list can be made longer, and he shows it for a list of three, as a model for any list. And Euclid uses the least number that the primes measure, where the modern proof uses their product. Both work, because the proof needs only a number that each given prime measures.
 
@@ -27,7 +27,7 @@ Let $n \ge 2$. If $p = 2^n - 1$ is prime, then $N = 2^{n-1} p$ is perfect.
 :::
 
 ::: proof
-First we find all divisors of $N$. Let $d$ divide $N$, and write $d = 2^i m$ with $m$ odd. Then $m$ divides $N = 2^{n-1} p$. Since $m$ is odd, it has no common prime factor with $2^{n-1}$, so by Euclid's lemma (@thm:euclid-lemma) $m$ divides $p$. So $m = 1$ or $m = p$. Also $2^i$ divides $2^{n-1} p$ with $p$ odd, so $i \le n - 1$. Hence the divisors of $N$ are the numbers $2^i$ and $2^i p$ with $0 \le i \le n - 1$. These $2n$ numbers are distinct, because the $2^i$ are even or 1, and the $2^i p$ are divisible by the odd prime $p$.
+First we find all divisors of $N$. Let $d$ divide $N$, and write $d = 2^i m$ with $m$ odd. Then $m$ divides $N = 2^{n-1} p$. Since $m$ is odd, it has no common prime factor with $2^{n-1}$, so by Euclid's lemma (@thm:euclid-lemma) $m$ divides $p$. So $m = 1$ or $m = p$. Also $2^i$ divides $2^{n-1} p$ with $p$ odd, so $i \le n - 1$. Hence the divisors of $N$ are the numbers $2^i$ and $2^i p$ with $0 \le i \le n - 1$. These $2n$ numbers are distinct, because the prime $p$ divides each $2^i p$ and no $2^i$.
 
 Their sum is
 $$ \sum_{i=0}^{n-1} 2^i + p \sum_{i=0}^{n-1} 2^i = (1 + p)(2^n - 1) = 2^n p = 2N. $$

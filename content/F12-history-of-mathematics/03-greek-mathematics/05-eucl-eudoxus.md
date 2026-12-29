@@ -2,7 +2,7 @@
 title: Eudoxus and the definition of equal ratios
 ---
 
-A proof about ratios of lines that counts units in each line fails when the lines are incommensurable. Book V of the Elements gives a theory of ratios that never needs a common measure. A scholium that Heath prints says that "some say" this book is "the discovery of Eudoxus" [@heath1908, vol. II, p. 112]. The scholium is one of the sources that tie Book V to Eudoxus of Cnidus, a mathematician of the fourth century BCE.
+A proof about ratios of lines that counts units in each line fails when the lines are incommensurable. Book V of the Elements gives a theory of ratios that never needs a common measure. A scholium that Heath reports says that "some say" this book is "the discovery of Eudoxus" [@heath1908, vol. II, p. 112]. The scholium is one of the sources that tie Book V to Eudoxus of Cnidus, a mathematician of the fourth century BCE.
 
 ## Definitions 4 and 5
 
@@ -26,7 +26,7 @@ Definition 5 for the side $a$ and the diagonal $b$ of one square, and the side $
 
 ## The definition and the cut
 
-The test "$na < mb$" says that the fraction $m/n$ lies below the ratio of $a$ to $b$. So a ratio decides which fractions lie below it, and Definition 5 says that two ratios are equal when they decide the same way. This is the idea of a Dedekind cut.
+The test "$mb < na$" says that the fraction $m/n$ lies below the ratio of $a$ to $b$. So a ratio decides which fractions lie below it, and Definition 5 says that two ratios are equal when they decide the same way. This is the idea of a Dedekind cut.
 
 We use only these facts about magnitudes of one kind. Any two are comparable, so that exactly one of $x < y$, $x = y$, $x > y$ holds. Sums and multiples behave as in arithmetic, for example $m(nx) = (mn)x$ and $k(x + y) = kx + ky$. Also $x < y$ holds if and only if $nx < ny$, and then $x + z < y + z$. If $x < y$, then $y = x + z$ for some magnitude $z$. And the axiom of Archimedes holds. For such magnitudes $a, b$ put
 $$ L(a, b) = \{ m/n : m, n \ge 1 \text{ and } mb < na \}. $$ {#eq:eucl-lower}
@@ -37,7 +37,7 @@ Let $a, b$ be magnitudes of one kind and $c, d$ magnitudes of one kind, with the
 :::
 
 ::: proof
-If $a : b = c : d$, then the third condition of @eq:eucl-def5 says that $mb < na$ if and only if $md < nc$, so $L(a, b) = L(c, d)$.
+If $a : b = c : d$, then the first condition of @eq:eucl-def5 says that $mb < na$ if and only if $md < nc$, so $L(a, b) = L(c, d)$.
 
 Suppose now that $L(a, b) = L(c, d)$. Then $mb < na$ if and only if $md < nc$, for all $m, n$. We show next that $na = mb$ implies $nc = md$. Let $na = mb$. If $nc > md$, then $m/n$ lies in $L(c, d) = L(a, b)$, so $mb < na$, which is false. If $nc < md$, write $md = nc + e$. By the axiom of Archimedes there is $k$ with $ke > c$. Then
 $$ (km)d = (kn)c + ke > (kn + 1)c, \qquad (km)b = (kn)a < (kn + 1)a. $$

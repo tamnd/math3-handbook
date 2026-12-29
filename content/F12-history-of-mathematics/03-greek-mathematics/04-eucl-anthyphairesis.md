@@ -41,10 +41,10 @@ For two numbers the last rest is their greatest common divisor (@exr:eucl-last-r
 
 Take a rectangle with sides $\sqrt 2$ and $1$, as in @fig:eucl-anthyphairesis. One square of side 1 fits, and the rest has width $\sqrt 2 - 1$. Two squares of that side fit into the side 1, since $2(\sqrt 2 - 1) < 1 < 3(\sqrt 2 - 1)$. The rest is
 $$ 1 - 2(\sqrt 2 - 1) = 3 - 2\sqrt 2 = (\sqrt 2 - 1)^2. $$ {#eq:eucl-rest}
-So the pair $(1, \sqrt 2 - 1)$ has become $(\sqrt 2 - 1, (\sqrt 2 - 1)^2)$, the same pair shrunk by the factor $\sqrt 2 - 1$. The next step is the same step at a smaller scale, and it again takes two squares. The anthyphairesis of $\sqrt 2$ and $1$ is $1, 2, 2, 2, \ldots$, without end. By @prop:eucl-x2 this gives a third proof of @thm:eucl-side-diagonal. It is the descent of @sec:eucl-incommensurable written as a strip: there the new side $d - s$ and the new diagonal $2s - d = s - (d - s)$ were the first two rests.
+So the pair $(1, \sqrt 2 - 1)$ has become $(\sqrt 2 - 1, (\sqrt 2 - 1)^2)$, the same pair shrunk by the factor $\sqrt 2 - 1$. The next step is the same step at a smaller scale, and it again takes two squares. The anthyphairesis of $\sqrt 2$ and $1$ is $1, 2, 2, 2, \ldots$, without end. By @prop:eucl-x2 this gives a third proof of @thm:eucl-side-diagonal. It is the descent of @sec:eucl-incommensurable written as a strip: there the new side $d - s$ was the first rest, and the new diagonal $2s - d = s - (d - s)$ is what is left of $s$ after one square of side $d - s$.
 
 ::: figure fig:eucl-anthyphairesis {fig=f12-eucl-anthyphairesis width=0.7}
-The anthyphairesis of $\sqrt 2$ and $1$ drawn as a strip. Each square carries its step number. Step 1 cuts one square of side 1, and steps 2, 3 and 4 each cut two squares, every time smaller by the factor $\sqrt 2 - 1$.
+The anthyphairesis of $\sqrt 2$ and $1$ drawn as a strip. Each square of the first three steps carries its step number. Step 1 cuts one square of side 1, and steps 2, 3 and 4 each cut two squares, every time smaller by the factor $\sqrt 2 - 1$.
 :::
 
 The program also computes the anthyphairesis of numbers of the form $(p + q\sqrt n)/r$ in exact arithmetic. Its test runs $\sqrt 2$ and $1$ for 20 steps and finds $1$ followed by nineteen 2s.
@@ -73,7 +73,7 @@ The fractions $d_n/a_n$ lie on the two sides of $\sqrt 2$ in turn: $1 < \sqrt 2 
 
 ## Ratios as anthyphairesis, a reconstruction
 
-Aristotle's Topics mentions a proof in which "the same ratio" was defined by anthyphairesis. Heath quotes the passage at 158b29: the areas and the lines have the same *antanairesis*, and this is the definition of the same ratio [@heath1908, vol. II, p. 120]. Alexander of Aphrodisias calls it the definition of proportion that the ancients used. On this reading, $a : b = c : d$ meant that the anthyphairesis of $a$ and $b$ is the same list as that of $c$ and $d$. The definition works for incommensurable pairs, where the lists are infinite. Heiberg took Euclid's later definition for a paraphrase of this one, and Heath disagrees (pp. 120-121). So the passage tells us that such a definition existed. How much of Greek geometry before Eudoxus used it is a reconstruction, which this book does not try to settle.
+Aristotle's Topics mentions a proof in which "the same ratio" was defined by anthyphairesis. Heath quotes the passage at 158b29: the areas and the lines have the same *antanairesis*, and this is the definition of the same ratio [@heath1908, vol. II, p. 120]. Alexander of Aphrodisias calls it the definition of proportion that the ancients used. On this reading, $a : b = c : d$ meant that the anthyphairesis of $a$ and $b$ is the same list as that of $c$ and $d$. The definition works for incommensurable pairs, where the lists are infinite. Heiberg took Euclid's Definition 5 for Euclid's own paraphrase of this one. Heath disagrees: for him Definition 5, like the theory, is due to Eudoxus (pp. 120-121). So the passage tells us that such a definition existed. How much of Greek geometry before Eudoxus used it is a reconstruction, which this book does not try to settle.
 
 ::: check chk:eucl-anthyphairesis
 
