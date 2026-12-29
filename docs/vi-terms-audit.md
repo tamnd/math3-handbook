@@ -5194,6 +5194,16 @@ Words that need a choice:
 | invariant law | phân phối bất biến, which is độ đo bất biến of P4 Chapter 2 when it has mass one |
 | Langevin diffusion; time reversal of a diffusion | khuếch tán Langevin; phép đảo thời gian của một quá trình khuếch tán, as đảo thời gian của xích in P4 Chapter 6 |
 | score in x; score-based diffusion model | hàm điểm theo x, with the word hàm điểm of `score-function` in P2; the P6 score is ∇_x log p_t, the gradient in the state, not the P2 score in the parameter, and the text never links it to that concept; mô hình khuếch tán dựa trên hàm điểm |
+| killing (of a path), killed; rate of death; survive; potential; weight | cơ chế giết, bị giết; tốc độ chết; sống sót; thế; trọng số |
+| arcsine law; Kac's transform; polynomial growth | luật arcsin; phép biến đổi của Kac; độ tăng đa thức |
+| forward equation (Kolmogorov, Fokker-Planck); adjoint; dual | phương trình tiến; toán tử liên hợp; đối ngẫu |
+| positive maximum principle; strong continuity; Hille-Yosida theorem | nguyên lý cực đại dương; tính liên tục mạnh; định lý Hille-Yosida |
+| Gibbs law; double well; barrier; sampler | phân phối Gibbs; giếng thế đôi; rào thế; bộ lấy mẫu |
+| regular (boundary) point; Lebesgue's thorn; punctured disk | điểm chính quy; gai Lebesgue; hình tròn bỏ tâm |
+| implicit scheme; tridiagonal system; trapezoid rule; Simpson's rule | lược đồ ẩn; hệ ba đường chéo; công thức hình thang; công thức Simpson |
+| Trotter product formula; contraction semigroup; form sum; action (mechanics) | công thức tích Trotter; nửa nhóm co; tổng dạng; tác dụng |
+| generative model; neural network; particle; histogram | mô hình sinh; mạng nơ-ron; hạt; biểu đồ tần suất |
+| scaling (of Brownian motion) | tính co giãn; phép co giãn for the map, as in P4 Chapter 12 |
 | well posed, well-posedness (of a martingale problem) | đặt chỉnh, tính đặt chỉnh, as in N9 |
 | tight family, tightness; uniformly elliptic, ellipticity | họ chặt, tính chặt, as in P3; eliptic đều, tính eliptic, as in N11 |
 | path space; coordinate process; Wiener measure | không gian quỹ đạo; quá trình tọa độ; độ đo Wiener, as in P3 |
@@ -7217,7 +7227,7 @@ Terms that the plan homes, by chapter, with the other words that recur.
 
 These words were decided from the plan (docs/plan/92_c17.md) and compared with the registry and with the Vietnamese pages of C4 and N7. They hold for the whole volume. The words of those volumes stay: tập cực (polar set), nón đối ngẫu (dual cone), dưới gradient (subgradient), dưới vi phân (subdifferential), hàm liên hợp (conjugate), trên đồ thị (epigraph), hàm chỉ của một tập (indicator function), khe đối ngẫu (duality gap), đối ngẫu mạnh (strong duality), toán tử gần kề (proximal operator), bao Moreau (Moreau envelope), không giãn chặt (firmly nonexpansive), hàm chắn (barrier), tự tương hợp (self-concordant), đường trung tâm (central path), phương pháp bám đường (path-following method), độ giảm Newton (Newton decrement), quy hoạch nửa xác định (semidefinite program), nón tiếp xúc (tangent cone) and nón pháp tuyến (normal cone).
 
-These words have no firm source and wait for a native reader (#2560): infimal convolution, recession cone, quasi-relative interior, coderivative, metric regularity, epi-convergence, spindle, spectrahedron, facial reduction, exposing vector, nice cone, singularity degree, hyperbolicity cone, derivative cone, universal barrier, entropic barrier, self-scaled barrier, subreflexive, regularly convex and partially finite convex program.
+These words have no firm source and wait for a native reader (#2560): infimal convolution, recession cone, quasi-relative interior, coderivative, metric regularity, epi-convergence, spindle, spectrahedron, facial reduction, exposing vector, nice cone, singularity degree, hyperbolicity cone, derivative cone, universal barrier, entropic barrier, self-scaled barrier, subreflexive, regularly convex, partially finite convex program, hemicontinuous, demiclosedness principle and governing sequence.
 
 Words that need a choice:
 
@@ -7259,6 +7269,11 @@ Words that need a choice:
 | one-sided directional derivative; Fenchel-Young gap | đạo hàm một phía theo hướng; khe Fenchel-Young |
 | Šmulian's test; strong or weak differentiability space (Asplund's words) | tiêu chuẩn Šmulian; không gian khả vi mạnh hoặc yếu |
 | oriented area | diện tích có hướng |
+| exact at a point (infimal convolution, Chapter 4) | chính xác tại z |
+| transport plan; expected payment | kế hoạch vận tải; khoản trả kỳ vọng |
+| convexlike; concavelike (Fan's words) | kiểu lồi; kiểu lõm |
+| resolving multipliers (Kantorovich's words) | nhân tử giải |
+| polyhedral function; wall of a taut string | hàm đa diện; vách |
 | variational analysis; integrand; filtering | giải tích biến phân; hàm dưới dấu tích phân; phép lọc |
 | short step; long step; predictor; corrector | bước ngắn; bước dài; bước dự báo; bước hiệu chỉnh |
 | scaling point | điểm co giãn |
@@ -7281,6 +7296,11 @@ Terms that the plan homes, by chapter.
 | 5 | resolvent of a monotone operator; Yosida approximation; Fejér monotone sequence | giải thức của toán tử đơn điệu; xấp xỉ Yosida; dãy đơn điệu Fejér |
 | 5 | averaged operator; Krasnosel'skiĭ-Mann iteration; proximal point algorithm | toán tử trung bình hóa; phép lặp Krasnosel'skiĭ-Mann; thuật toán điểm gần kề |
 | 5 | Douglas-Rachford splitting; gradient flow of a convex function | phép tách Douglas-Rachford; dòng gradient của hàm lồi |
+| 5 | hemicontinuous; locally bounded; single-valued | hemi-liên tục; bị chặn địa phương; đơn trị |
+| 5 | coercive operator; coercive function; inclusion $0 \in A x$; zero of an operator | toán tử cưỡng bức; hàm bức; bao hàm thức $0 \in A x$; không điểm của toán tử |
+| 5 | reflected resolvent; governing sequence; shadow sequence; merged sequence | giải thức phản xạ; dãy chính; dãy bóng; dãy trộn |
+| 5 | weak cluster point; demiclosedness principle; element of least norm | điểm tụ yếu; nguyên lý nửa đóng; phần tử có chuẩn nhỏ nhất |
+| 5 | explicit step; implicit step; ramp; to credit to | bước hiện; bước ẩn; hàm dốc; ghi công cho |
 | 6 | generalized directional derivative; Clarke subdifferential; Fréchet normal cone | đạo hàm theo hướng suy rộng; dưới vi phân Clarke; nón pháp tuyến Fréchet |
 | 6 | limiting normal cone; limiting subdifferential; extremal principle for closed sets | nón pháp tuyến giới hạn; dưới vi phân giới hạn; nguyên lý cực trị cho các tập đóng |
 | 6 | metric regularity; Lyusternik-Graves theorem; coderivative; epi-convergence | tính chính quy mêtric; định lý Lyusternik-Graves; đối đạo hàm; hội tụ trên đồ thị |
@@ -7391,6 +7411,11 @@ Words that need a choice:
 | power object; membership relation; singleton map | vật tập lũy thừa; quan hệ thuộc; ánh xạ tập một phần tử. Vật lũy thừa is the exponential object of F6, and tập lũy thừa is the power set of F1 |
 | global element; global section | phần tử toàn cục; lát cắt toàn cục |
 | section (of a sheaf); section (of an epi) | lát cắt; nghịch đảo phải, as in F6, so that the two never have one word |
+| slice category; slice topos | phạm trù lát cắt; topos lát cắt. Write the full name each time: lát cắt without the noun means only a section |
+| stalk; fibre of a map | thớ; thớ. Write "thớ của bó" and "thớ của ánh xạ" where both occur |
+| pullback of two maps (the object); pullback of an arrow, a sieve or a subobject | tích thớ; kéo lùi, as in F6 |
+| to preserve (limits, order); to fix | bảo toàn; giữ cố định |
+| exactly for; if and only if | khi và chỉ khi. Do not write "đúng với" for "exactly for" |
 | frame; map of frames | khung; ánh xạ khung |
 | Heyting algebra; Heyting implication; regular element | đại số Heyting; phép kéo theo Heyting; phần tử chính quy |
 | excluded middle; Boolean topos | luật bài trung; topos Boole |
@@ -7425,6 +7450,47 @@ Words that need a choice:
 | assembly; modest set; partial equivalence relation | assembly, not translated; tập khiêm tốn; quan hệ tương đương bộ phận |
 | tripos; realizability topos; effective topos | tripos; topos hiện thực hóa; topos hữu hiệu |
 | milestone; stated without proof | cột mốc; chỉ phát biểu |
+| reflexive graph; discrete graph; ends of an edge | đồ thị phản xạ; đồ thị rời rạc; đầu mút |
+| meet; join; distributive lattice; down-set | giao; hợp; dàn phân phối; tập dưới |
+| maximal sieve; change of stages; disjoint union | sàng cực đại; đổi giai đoạn; hợp rời |
+| idempotent; split idempotent; retract; projective object | mũi tên lũy đẳng; mũi tên lũy đẳng chẻ; co rút; vật xạ ảnh |
+| generated sieve; trivial topology; largest topology; finest topology | sàng sinh bởi một họ; tôpô tầm thường; tôpô lớn nhất; tôpô mịn nhất |
+| maximality, stability, transitivity (the axioms) | tính cực đại, tính ổn định, tính bắc cầu |
+| open cover topology; join topology; dense below; condition on squares | tôpô phủ mở; tôpô hợp; trù mật dưới; điều kiện hình vuông |
+| locale | locale, not translated, as in the registry (topos locale) |
+| colimit sieve; colimit cocone | sàng đối giới hạn; đối nón đối giới hạn |
+| separated for $S$; sheaf for $S$ | tách đối với $S$; bó đối với $S$ |
+| jointly surjective | toàn ánh đồng thời, explained at the first use: the union of the images is the target |
+| Zariski cover; finitely presented ring; localization at $f$; inverting an element | phủ Zariski; vành có trình bày hữu hạn; địa phương hóa tại $f$; làm khả nghịch một phần tử |
+| unit (of a ring); unit ideal; zero ring; underlying set | phần tử khả nghịch; iđêan đơn vị; vành không; tập nền |
+| minimal element; countable cover; binary word; trace (of a cover on a smaller set) | phần tử tối tiểu; phủ đếm được; từ nhị phân; vết |
+| coverage (in the notes); method of descent; universes (of Grothendieck) | hệ phủ (coverage), no firm source; phương pháp hạ xuống; các vũ trụ Grothendieck, against vũ trụ kiểu of type theory |
+| the "not not" topology | tôpô phủ định kép, tôpô của “không không” |
+| preprint; seminar | bản tiền ấn phẩm; xêmina |
+| locally bounded; locally equal; local family; hypercovering | bị chặn địa phương; bằng nhau địa phương; họ địa phương; siêu phủ (hypercovering), no firm source |
+| unit (of the plus construction and of sheafification); comparison map | đơn vị, as the unit of an adjunction in F6; ánh xạ so sánh |
+| locally bijective; local isomorphism; image sieve | song ánh địa phương; đẳng cấu địa phương, after đơn ánh and toàn ánh địa phương; sàng ảnh |
+| exchange law (of finite limits and filtered colimits) | luật giao hoán, from "giao hoán với" for "commute with" |
+| continuous logarithm; principal logarithm | lôgarit liên tục; lôgarit chính, as in F6 Chapter 12 |
+| union of subsheaves at each stage; join of subsheaves | hợp theo từng giai đoạn; hợp, as in Chapter 1 for join |
+| induced topology; universal image | tôpô cảm sinh; ảnh phổ dụng |
+| site of orbits; fixed point; representative (of an orbit) | site các quỹ đạo; điểm bất động; đại diện |
+| separable closure; étale site | bao đóng tách được; site étale, as in the notes of Chapter 2 |
+| basic open set; common refinement; open and closed | tập mở cơ sở; phủ chung mịn hơn cả hai; vừa mở vừa đóng |
+| pattern of equalities; chain of generating steps | mẫu đẳng thức; xích các bước sinh |
+| the sieve on which two elements agree | sàng mà trên đó chúng trùng nhau, a phrase and no term |
+| sum (Giraud's word for a coproduct); summand; split the domain | tổng, as for the sum of sets; hạng tử; chia nguồn |
+| disjoint and stable; strict initial object | rời và ổn định, after ổn định qua kéo lùi; vật đầu ngặt, as in dừng ngặt and monoidal ngặt |
+| jointly epic; generator; generate; separating set | toàn cấu đồng thời, after toàn ánh đồng thời; vật sinh; sinh, after vật sinh xạ ảnh; tập tách, after tập đối tách |
+| subterminal object | vật dưới cuối (subterminal), no firm source, after dưới chính tắc |
+| presentation; present; relations (of a presentation) | phép trình bày; trình bày; các quan hệ |
+| test; pass; fail (a test); fail (a condition) | phép thử; đạt; không đạt; không thỏa mãn |
+| triple; tuple; structure map | bộ ba; bộ; ánh xạ cấu trúc |
+| gluing data; gluing rule; lift (of an arc) | dữ liệu dán; quy tắc dán; cung nâng |
+| one to one; test maps; equality relation | đơn ánh; các ánh xạ thử; quan hệ bằng nhau |
+| first half of (G4); sheaves are exact | nửa đầu của (G4); các bó là khớp |
+| finitary extensive category; universal (in the sense of SGA 4) | phạm trù mở rộng hữu hạn (finitary extensive), no firm source, after có tính mở rộng; phổ dụng |
+| non-examples; down-set | phản ví dụ; tập dưới, as in Chapter 2 |
 
 The concepts that F10 homes, by chapter:
 
@@ -7467,6 +7533,7 @@ Words that need a choice:
 | convex body | vật thể lồi, as in P8. T2 and T8 say vật lồi; G26 does not use it |
 | polytope; polyhedron; V-polytope; H-polytope | đa diện lồi; tập đa diện; V-đa diện; H-đa diện |
 | face; exposed face; facet; edge; vertex | mặt; mặt lộ; mặt tối đa; cạnh; đỉnh |
+| cross-polytope | đa diện chữ thập, with the English word in brackets at the first place in a chapter. No earlier page of the series has a word for it |
 | valuation (on convex bodies) | hàm định giá trên các vật thể lồi. The word định giá alone is for fields |
 | sum of sets (Minkowski sum); dilate | tổng Minkowski; ảnh vị tự |
 | width; mean width | bề rộng; bề rộng trung bình |
@@ -7484,6 +7551,7 @@ Terms that the plan homes, by chapter.
 
 | Chapter | English | Vietnamese |
 |---|---|---|
+| 1 | simplex | đơn hình |
 | 1 | Radon's theorem; Radon partition; Helly's theorem on convex sets | định lý Radon; phân hoạch Radon; định lý Helly về tập lồi |
 | 1 | centre point; Jung's theorem; Kirchberger's theorem | điểm trung tâm; định lý Jung; định lý Kirchberger |
 | 1 | Minkowski's theorem on extreme points; colourful Carathéodory theorem; Tverberg's theorem | định lý Minkowski về điểm cực biên; định lý Carathéodory tô màu; định lý Tverberg |
@@ -7660,3 +7728,114 @@ Terms that the plan homes, by chapter:
 | 11 | Dirichlet form of a chain; canonical path; congestion of paths | dạng Dirichlet của xích; đường chính tắc; độ tắc nghẽn của các đường |
 | 11 | monomer-dimer model; Jerrum-Sinclair chain; near-perfect matching; Broder chain | mô hình monome-đime; xích Jerrum-Sinclair; cặp ghép gần hoàn hảo; xích Broder |
 | 12 | edge activity; hole weight; annealing schedule; Jerrum-Sinclair-Vigoda algorithm | hoạt độ của cạnh; trọng số lỗ; lịch ủ; thuật toán Jerrum-Sinclair-Vigoda |
+
+### 5.60 Homotopy type theory (F11)
+
+These words were decided from the plan (docs/plan/97_f11.md) and compared with the registry and with the Vietnamese pages of F4, F6, F7, A2, A3, A10, G1, G4 and G5. They hold for the whole volume. The words of those volumes stay: kiểu đồng nhất (identity type), quy nạp đường (path induction), vận chuyển dọc một đường (transport along a path), tính duy nhất của chứng minh đồng nhất (uniqueness of identity proofs), tiên đề K (axiom K), mô hình grupoit (groupoid model), kiểu co rút được (contractible type), ánh xạ khả nghịch hai phía (bi-invertible map), tiên đề đơn trị (univalence axiom), lý thuyết kiểu đồng luân (homotopy type theory), hàm khử (eliminator), vũ trụ tích lũy (cumulative universe), tính ngoại diên của hàm (function extensionality), tính ngoại diên của mệnh đề (propositional extensionality), kiểu thương (quotient type), tiên đề chọn (axiom of choice), nhóm cơ bản (fundamental group), không gian phủ (covering space), phủ phổ dụng (universal cover), phép treo (suspension), tổng nêm (wedge sum), bó đường tròn (bouquet of circles), hình vuông tích thớ and hình vuông đối tích thớ (pullback and pushout square), bộ đối cân bằng (coequalizer), dãy khớp (exact sequence) and số vòng quấn (winding number).
+
+These words have no firm source and wait for a native reader (#2560): encode-decode method, whiskering, half adjoint equivalence, fibrewise equivalence, fundamental theorem of identity types, transport of structure, mere proposition, mere existence, propositional resizing, higher inductive type, flattening lemma, n-truncation, connected map, fibre sequence, wedge connectivity lemma, stable range, structure identity principle, Rezk completion.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| path; loop; path over a path | đường; vòng; đường nằm trên một đường. Đường đi is the word of graph theory, so it is not used here |
+| judgmental equality; equality up to a path | đẳng thức phán đoán, said once to be the đẳng thức định nghĩa of F4; bằng nhau sai khác một đường |
+| computation rule | quy tắc tính |
+| proposition (at most one element) | mệnh đề thuần for the concept, then mệnh đề with a note in each chapter that the universe Prop of Lean is another notion |
+| set (a 0-type) | tập hợp; the text says once that it is a type in which each path type is a mệnh đề |
+| n-type; level | n-kiểu; bậc |
+| truncation | phép chặt cụt. Ngắt is the word of N23 for an asymptotic series |
+| n-connected (type, map) | n-liên thông |
+| there merely exists | tồn tại thuần túy |
+| merely isomorphic | đẳng cấu theo nghĩa tồn tại thuần túy |
+| fibre | thớ |
+| pullback; pushout (of types) | tích thớ đồng luân; đối tích thớ đồng luân |
+| join; wedge; cofibre | phép nối; tổng nêm; đối thớ. Phép nối of dynamical systems in N16 is another thing |
+| pole; meridian | cực; kinh tuyến |
+| univalent (category) | đơn trị |
+| precategory | tiền phạm trù |
+| code; to encode; to decode | mã; mã hóa; giải mã |
+| retract | cái co rút |
+| axiom; scheme | tiên đề; lược đồ quy tắc, since lược đồ is a scheme of G13 |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | judgmental computation rule; based path induction; type-theoretic choice | quy tắc tính theo phán đoán; quy nạp đường có gốc; phép chọn trong lý thuyết kiểu |
+| 2 | path concatenation; path over a path; dependent action on paths | phép nối đường; đường nằm trên một đường; tác động phụ thuộc lên đường |
+| 2 | homotopy of functions; whiskering; encode-decode method | đồng luân giữa các hàm; phép ghép râu; phương pháp mã hóa và giải mã |
+| 2 | pointed type; pointed map; loop space of a type | kiểu có điểm gốc; ánh xạ bảo toàn điểm gốc; không gian vòng của một kiểu |
+| 3 | half adjoint equivalence; homotopy fibre of a map of types; contractible map | tương đương nửa liên hợp; thớ đồng luân của một ánh xạ giữa các kiểu; ánh xạ có thớ co rút được |
+| 3 | singleton type; fibrewise equivalence | kiểu một điểm có gốc; tương đương theo từng thớ |
+| 3 | fundamental theorem of identity types; homotopy pullback of types | định lý cơ bản về kiểu đồng nhất; tích thớ đồng luân của các kiểu |
+| 4 | equivalence induction; weak function extensionality | quy nạp tương đương; tính ngoại diên yếu của hàm |
+| 4 | classifying map of a family of types; transport of structure | ánh xạ phân loại của một họ kiểu; vận chuyển cấu trúc |
+| 5 | mere proposition; set in type theory; n-type | mệnh đề thuần; tập hợp trong lý thuyết kiểu; n-kiểu |
+| 5 | n-truncated map; embedding of types; subtype of a type | ánh xạ n-chặt cụt; phép nhúng giữa các kiểu; kiểu con của một kiểu |
+| 5 | Hedberg's theorem; excluded middle for propositions; propositional resizing | định lý Hedberg; luật bài trung cho mệnh đề; phép hạ bậc vũ trụ cho mệnh đề |
+| 6 | higher inductive type; point constructor; path constructor | kiểu quy nạp bậc cao; hàm dựng điểm; hàm dựng đường |
+| 6 | circle type; suspension of a type; sphere type | kiểu đường tròn; phép treo của một kiểu; kiểu mặt cầu |
+| 6 | homotopy pushout of types; join of types; wedge of pointed types | đối tích thớ đồng luân của các kiểu; phép nối hai kiểu; tổng nêm của các kiểu có điểm gốc |
+| 6 | cofibre of a map of types; flattening lemma | đối thớ của một ánh xạ giữa các kiểu; bổ đề làm phẳng |
+| 7 | propositional truncation; mere existence; n-truncation | phép chặt cụt mệnh đề; tồn tại thuần túy; phép n-chặt cụt |
+| 7 | n-connected type; n-connected map; n-image | kiểu n-liên thông; ánh xạ n-liên thông; n-ảnh |
+| 7 | surjective map of types; set quotient of a type | toàn ánh giữa các kiểu; thương tập hợp của một kiểu |
+| 8 | homotopy group of a type; universal cover of the circle type | nhóm đồng luân của một kiểu; phủ phổ dụng của kiểu đường tròn |
+| 8 | winding number of a loop of the circle type | số vòng quấn của một vòng trong kiểu đường tròn |
+| 9 | covering of a type; fibre sequence; long exact sequence of a fibre sequence | phủ của một kiểu; dãy thớ; dãy khớp dài của một dãy thớ |
+| 9 | H-space; Hopf construction; Hopf fibration of types | H-không gian; phép dựng Hopf; phân thớ Hopf của các kiểu |
+| 10 | wedge connectivity lemma; suspension unit map | bổ đề liên thông của tổng nêm; ánh xạ đơn vị của phép treo |
+| 10 | Freudenthal suspension theorem; stable range | định lý treo Freudenthal; miền ổn định |
+| 11 | precategory; univalent category; standard notion of structure | tiền phạm trù; phạm trù đơn trị; khái niệm cấu trúc chuẩn |
+| 11 | structure identity principle; Rezk completion; magma | nguyên lý đồng nhất cấu trúc; bổ sung đầy đủ Rezk; magma |
+| 12 | synthetic homotopy theory | lý thuyết đồng luân tổng hợp |
+
+### 5.61 History of mathematics (F12)
+
+These words were decided from the plan (docs/plan/98_f12.md) and compared with the registry and with the Vietnamese pages of A5, G2, N1, N3, F1, S12, S15, S16, S17, S24, C1, D1 and T1. They hold for the whole volume. The words of those volumes stay: phân số đơn vị (unit fraction), bộ ba Pythagore (Pythagorean triple), số vô tỉ (irrational number), đường cônic (conic section), parabol (parabola), đường elip (ellipse), đường hypebol (hyperbola), tiêu điểm (focus), đường chuẩn (directrix), đường xoắn ốc Archimedes (Archimedean spiral), nguyên lý Cavalieri (principle of Cavalieri), tiên đề song song (parallel postulate), tiên đề thứ năm của Euclid (Euclid's fifth postulate), tứ giác Saccheri (Saccheri quadrilateral), góc song song (angle of parallelism), đĩa Poincaré (Poincaré disc), thuật toán Euclid (Euclid's algorithm), số dựng được (constructible number), số nguyên tố Fermat (Fermat prime), công thức Cardano (Cardano's formula), giải thức bậc ba (resolvent cubic), giải thức Lagrange (Lagrange resolvent), nhóm Galois (Galois group), giải được bằng căn thức (solvable by radicals), định lý Abel-Ruffini (Abel-Ruffini theorem), số đại số (algebraic number), số siêu việt (transcendental number), tập đếm được (countable set), lập luận đường chéo (diagonal argument), lát cắt Dedekind (Dedekind cut), hội tụ đều (uniform convergence), chuỗi nhị thức (binomial series), phương pháp Newton (Newton's method), chuỗi Leibniz (Leibniz series), tích Euler (Euler product), hàm zeta Riemann (Riemann zeta function) and hàm Weierstrass (Weierstrass function).
+
+These words have no firm source and wait for a native reader (#2560): critical edition, conformal translation, application of areas, symptom of a conic, latus rectum, adequality, fluxion, Madhava's end correction, single false position, inverse-variance weighted mean.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| primary source; secondary source | nguồn sơ cấp; nguồn thứ cấp. Nguồn gốc means "origin" in the pages of N1 and D1, so it is not used for a source |
+| edition; translation; scan | ấn bản; bản dịch; bản quét |
+| opened; not opened (of a source) | đã mở; chưa mở. The text says once what the two words mean in this volume |
+| tablet; papyrus; manuscript; folio | tấm đất sét; cuộn giấy cói; bản chép tay; tờ (with recto and verso as mặt trước and mặt sau) |
+| scribe | người chép |
+| attributed to | được gán cho |
+| legend; tradition | truyền thuyết; truyền thống. Huyền thoại is not used, since it says that the story is false |
+| BCE; CE | trước Công nguyên; Công nguyên, as in the pages of S12 and S24 |
+| sexagesimal | cơ số 60. Lục thập phân is said once as the older word; the pages of S12 and S24 use both |
+| commensurable; incommensurable | thông ước; vô ước, as in the pages of S12 and F1 |
+| method of exhaustion | phương pháp vét cạn. Chứng minh vét cạn of F1 is a proof by cases, and the text says once that the two are different |
+| fangcheng rule | quy tắc fangcheng. Phương trình is the Vietnamese reading of the same two Chinese characters, but it means "equation", so it is said once and not used for the rule |
+| single false position | phương pháp giả định một lần. Phương pháp dây cung is the regula falsi of C1, another method |
+| irreducible case | trường hợp bất khả quy, with casus irreducibilis once, as in A5 |
+| height (Cantor) | độ cao của một phương trình đại số, with the name of Cantor each time, since độ cao is a common word |
+| "stated"; "open" (of a research claim) | "chỉ phát biểu"; "còn mở" with the date |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | primary source; critical edition; conformal translation | nguồn sơ cấp; ấn bản phê bình; bản dịch sát cấu trúc |
+| 1 | conventional radiocarbon age; inverse-variance weighted mean; legend (historical) | tuổi cacbon phóng xạ quy ước; trung bình có trọng số nghịch đảo phương sai; truyền thuyết (lịch sử) |
+| 2 | sexagesimal place-value notation; regular number (base sixty); table of reciprocals | cách ghi số theo vị trí cơ số 60; số chính quy (cơ số 60); bảng nghịch đảo |
+| 2 | cut-and-paste geometry; Egyptian fraction; 2/n table; single false position | hình học cắt và ghép; phân số Ai Cập; bảng 2/n; phương pháp giả định một lần |
+| 3 | incommensurable magnitudes; anthyphairesis; equal ratios (Eudoxus) | các đại lượng vô ước; anthyphairesis (phép trừ qua lại); tỉ số bằng nhau (Eudoxus) |
+| 3 | method of exhaustion; application of areas; side and diagonal numbers | phương pháp vét cạn; phép áp diện tích; số cạnh và số đường chéo |
+| 4 | mechanical method (Archimedes); symptom of a conic; latus rectum; neusis construction | phương pháp cơ học (Archimedes); tính chất đặc trưng của đường cônic; latus rectum (cạnh thẳng); phép dựng neusis |
+| 5 | fangcheng rule; kuttaka; bhavana (composition); Madhava's end correction | quy tắc fangcheng; kuttaka; bhavana (phép hợp); số hạng hiệu chỉnh cuối của Madhava |
+| 6 | al-jabr and al-muqabala; Khayyam's construction of a cubic | al-jabr và al-muqabala (phép bù và phép cân bằng); phép dựng phương trình bậc ba của Khayyam |
+| 7 | irreducible case (casus irreducibilis) | trường hợp bất khả quy (casus irreducibilis) |
+| 8 | Descartes' rule of signs; adequality; method of indivisibles | quy tắc dấu Descartes; adequality (phép gần bằng của Fermat); phương pháp các bất khả phân |
+| 8 | fluxion; characteristic triangle | fluxion (lưu số); tam giác đặc trưng |
+| 9 | Basel problem; Euler's sine product; problem of the bridges of Königsberg | bài toán Basel; tích sin của Euler; bài toán các cây cầu ở Königsberg |
+| 10 | Cauchy's sum theorem; arithmetization of analysis | định lý tổng của Cauchy; số học hóa giải tích |
+| 12 | non-Euclidean geometry; height of an algebraic equation (Cantor); Hilbert's problems | hình học phi Euclid; độ cao của một phương trình đại số (Cantor); các bài toán Hilbert |

@@ -1,0 +1,3 @@
+# The labels of figs/G26/g26-cbod-arc.py in Vietnamese.
+alt:
+  g26-cbod-arc: "Một dải nằm ngang giữa hai đường thẳng nét đứt <x,u> = 0 và <x,u> = d. Điểm q là gốc tọa độ trên đường dưới, p nằm phía trên q trên đường trên, và q' nằm bên phải, trong dải, cách p một khoảng w. Hai cung bán kính w nối q với q'. Cung trên nằm trong dải; cung dưới đi xuống dưới đường thẳng <x,u> = 0."

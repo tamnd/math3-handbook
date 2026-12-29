@@ -1,0 +1,6 @@
+# The labels of figs/F10/f10-pshf-representables.py in Vietnamese.
+'(a)~the chain $0 < 1 < 2$': '(a)~xích $0 < 1 < 2$'
+'(b)~graphs': '(b)~đồ thị'
+'(c)~the group $\mathbb{Z}/3$': '(c)~nhóm $\mathbb{Z}/3$'
+alt:
+  f10-pshf-representables: "Ba khung. Bên trái: một lưới với các hàng y(0), y(1), y(2) và các cột cho các giai đoạn 0, 1, 2; các chấm lấp đầy một tam giác, một chấm ở hàng 0, hai chấm ở hàng 1, ba chấm ở hàng 2, với các mũi tên hạn chế từ phải sang trái. Ở giữa: y(V) là một chấm duy nhất, và y(E) là hai chấm s và t với một cạnh từ s tới t. Bên phải: ba chấm 0, 1, 2 trên một đường tròn với các mũi tên cho tác động của g."

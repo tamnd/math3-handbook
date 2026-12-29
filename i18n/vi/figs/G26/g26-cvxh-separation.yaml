@@ -1,0 +1,3 @@
+# The labels of figs/G26/g26-cvxh-separation.py in Vietnamese.
+alt:
+  g26-cvxh-separation: "Hai hình vẽ. Bên trái: một hình elip được tô bóng, một điểm x nằm ngoài nó, điểm p gần x nhất trên biên của hình elip và đoạn thẳng từ p đến x. Hai đường thẳng song song cắt đoạn thẳng này theo góc vuông, một đường đi qua p và tiếp xúc với hình elip, và một đường đi qua trung điểm của đoạn thẳng. Bên phải: miền nằm trên nhánh của hypebol y = 1/x với x dương, và nửa mặt phẳng nằm dưới trục hoành. Hai miền này càng về bên phải càng gần nhau, nhưng không bao giờ cắt nhau."

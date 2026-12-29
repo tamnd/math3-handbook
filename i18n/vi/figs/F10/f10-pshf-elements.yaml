@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-pshf-elements.py in Vietnamese.
+'(a)~the graph $B$': '(a)~đồ thị $B$'
+'(c)~a graph over $B$': '(c)~một đồ thị trên $B$'
+alt:
+  f10-pshf-elements: "Ba khung. Bên trái: một chấm với hai khuyên, p nét liền và q nét đứt. Ở giữa: một chấm (V, dấu sao) với hai mũi tên s và t tới một chấm (E, p) và hai mũi tên s và t tới một chấm (E, q). Bên phải: một đồ thị có ba đỉnh và năm cạnh, ba cạnh nét liền và hai cạnh nét đứt, một trong số đó là một khuyên nét đứt."

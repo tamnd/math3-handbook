@@ -364,7 +364,7 @@ volumes:
     budget: 450
     prerequisites: [F7, G5]
     msc: ["03B", "55U"]
-    status: planned
+    status: writing
   - code: F12
     title: History of Mathematics
     slug: history-of-mathematics
@@ -373,7 +373,7 @@ volumes:
     budget: 450
     prerequisites: [A5, N5, G2]
     msc: ["01A"]
-    status: planned
+    status: writing
   - code: F13
     title: Proof Theory
     slug: proof-theory
@@ -2175,7 +2175,7 @@ volumes:
     slug: stochastic-calculus
     shelf: P
     level: graduate
-    budget: 450
+    budget: 415
     prerequisites: [P4, N7]
     msc: ["60H", "60J"]
     status: writing

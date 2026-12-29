@@ -1,0 +1,17 @@
+code: F10
+title: Lý thuyết topos
+slug: topos-theory
+level: graduate
+year: 5
+budget: 400
+prerequisites: [F2, F6]
+lean_lib: F10
+chapters:
+  - 01-presheaf-categories
+  - 02-topologies-sites
+  - 03-sheaves-sites
+  - 04-giraud
+source: content/F10-topos-theory/volume.yaml
+source_hash: "5ba07f03"
+translator: agent
+reviewed_by: ""
