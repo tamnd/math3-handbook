@@ -44,7 +44,7 @@ Phần 2. Nếu $rB \subseteq K$ với $r > 0$, thì $K^\circ \subseteq (rB)^\ci
 Phần 3. Cho $K \subseteq RB$. Khi đó $R^{-1} B \subseteq K^\circ$ theo phần 1 và phần 5 của @prop:plbd-polar-rules. Vậy $K^\circ$ đóng, lồi, bị chặn theo phần 2, và có $0$ là điểm trong. Phần 1 cho $K^{\circ\circ} = K$.
 :::
 
-Điều kiện $0 \in \operatorname{int} K$ là cần thiết. Tập cực của $[0, 1]$ trong $\mathbb{R}$ là $(-\infty, 1]$, và tập cực của một đoạn thẳng trong mặt phẳng là một dải.
+Điều kiện $0 \in \operatorname{int} K$ là cần thiết. Tập cực của $[0, 1]$ trong $\mathbb{R}$ là $(-\infty, 1]$, và tập cực của đoạn thẳng từ $-e_1$ đến $e_1$ trong mặt phẳng là một dải.
 
 ## Phiếm hàm Minkowski và hàm bán kính
 

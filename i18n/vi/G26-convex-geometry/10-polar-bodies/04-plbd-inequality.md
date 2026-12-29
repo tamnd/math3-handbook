@@ -20,7 +20,7 @@ Khi đó:
 :::
 
 ::: proof
-Với $0 < \tau < 1$, gọi $r(\tau) \in (0, a)$ và $s(\tau) \in (0, b)$ là các điểm thỏa mãn $\int_0^r f = \tau A$ và $\int_0^s g = \tau B$. Các hàm $\tau \mapsto \int_0^r f$ và $\int_0^s g$ có các đạo hàm dương $f(r)$ và $g(s)$, nên theo @thm:inverse-derivative, $r$ và $s$ khả vi liên tục với $r' = A/f(r)$ và $s' = B/g(s)$. Đặt
+Với $0 < \tau < 1$, gọi $r(\tau) \in (0, a)$ và $s(\tau) \in (0, b)$ là các điểm thỏa mãn $\int_0^r f = \tau A$ và $\int_0^s g = \tau B$. Các hàm $r \mapsto \int_0^r f$ và $s \mapsto \int_0^s g$ có các đạo hàm dương $f(r)$ và $g(s)$, nên theo @thm:inverse-derivative, $r$ và $s$ khả vi liên tục với $r' = A/f(r)$ và $s' = B/g(s)$. Đặt
 $$ w = \frac{2rs}{r + s} , \qquad \lambda = \frac{s}{r + s} , \qquad \mu = \frac{r}{r + s} . $$
 Khi đó $w' = 2(r' s^2 + s' r^2)/(r + s)^2 = 2(\lambda^2 A/f(r) + \mu^2 B/g(s)) > 0$. Theo @eq:plbd-three và bất đẳng thức $x^\lambda y^\mu \le \lambda x + \mu y$ của @lem:brmk-means,
 $$ F(w) \, w' \ge 2 f(r)^\lambda g(s)^\mu \Big( \lambda \frac{\lambda A}{f(r)} + \mu \frac{\mu B}{g(s)} \Big) \ge 2 f(r)^\lambda g(s)^\mu \Big( \frac{\lambda A}{f(r)} \Big)^\lambda \Big( \frac{\mu B}{g(s)} \Big)^\mu = 2 (\lambda A)^\lambda (\mu B)^\mu . $$

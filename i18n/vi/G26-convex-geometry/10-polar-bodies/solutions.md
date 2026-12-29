@@ -32,7 +32,7 @@ Ngược lại, trên hình elip này $y_1$ nằm giữa $-1/(1 - c)$ và $1/(1 
 :::
 
 ::: solution exr:plbd-rectangle
-Vật thể $R - z = [-s, a - s] \times [-t, b - t]$ có đa giác cực $\operatorname{conv}\{ (\frac{1}{a - s}, 0), (-\frac1s, 0), (0, \frac{1}{b - t}), (0, -\frac1t) \}$, theo các quy tắc trong lời giải của @exr:plbd-polygon-polars. Hai đường chéo của nó vuông góc và có độ dài $\frac{a}{s(a - s)}$ và $\frac{b}{t(b - t)}$, nên diện tích của nó là $\frac{ab}{2 s (a - s) t (b - t)}$. Vì $s(a - s) \le a^2/4$ với dấu bằng chỉ khi $s = a/2$, và với $t$ cũng vậy, điểm cực tiểu là tâm, và $\mathcal{P}(R) = ab \cdot \frac{ab \cdot 16}{2 a^2 b^2} = 8$.
+Vật thể $R - z = [-s, a - s] \times [-t, b - t]$ có đa giác cực $\operatorname{conv}\{ (\frac{1}{a - s}, 0), (-\frac1s, 0), (0, \frac{1}{b - t}), (0, -\frac1t) \}$, theo quy tắc thứ hai trong lời giải của @exr:plbd-polygon-polars. Hai đường chéo của nó vuông góc và có độ dài $\frac{a}{s(a - s)}$ và $\frac{b}{t(b - t)}$, nên diện tích của nó là $\frac{ab}{2 s (a - s) t (b - t)}$. Vì $s(a - s) \le a^2/4$ với dấu bằng chỉ khi $s = a/2$, và với $t$ cũng vậy, điểm cực tiểu là tâm, và $\mathcal{P}(R) = ab \cdot \frac{ab \cdot 16}{2 a^2 b^2} = 8$.
 :::
 
 ::: solution exr:plbd-translate
