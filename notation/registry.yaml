@@ -22435,3 +22435,16 @@ symbols:
     meaning: 'the average position of an element x over all linear extensions of a finite poset, as \overline{r}(x)'
     concept: linear-extension
     volume: D13
+  # F10 Topos Theory, Chapter 5
+  - latex: '\{\}_{.}'
+    meaning: 'the singleton map \{\}_B \colon B \to PB, the name of the diagonal of B'
+    concept: singleton-map
+    volume: F10
+  - latex: '\exists_{.}'
+    meaning: 'the direct image \exists_m \colon PA \to PX along a mono m \colon A \rightarrowtail X'
+    concept: beck-chevalley-condition
+    volume: F10
+  - latex: '\leq_N'
+    meaning: 'the order relation on a natural numbers object N'
+    concept: natural-numbers-object
+    volume: F10
