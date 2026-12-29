@@ -1,0 +1,12 @@
+key: friedgutkalai1996
+type: article
+authors: [Ehud Friedgut, Gil Kalai]
+title: "Every monotone graph property has a sharp threshold"
+journal: Proceedings of the American Mathematical Society
+volume: 124
+number: 10
+year: 1996
+pages: 2993-3002
+doi: 10.1090/S0002-9939-96-03732-X
+open: true
+note: "Proves sharp thresholds for monotone graph properties from bounds on influences, and asks whether the entropy of the Fourier weights is at most a constant times the total influence."
