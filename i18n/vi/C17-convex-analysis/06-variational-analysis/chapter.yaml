@@ -1,0 +1,9 @@
+title: "Giải tích không trơn và giải tích biến phân"
+budget: 40
+concepts: [clarke-directional-derivative, clarke-subdifferential, frechet-normal-cone, frechet-subdifferential, limiting-normal-cone, limiting-subdifferential, extremal-principle-variational, metric-regularity, lyusternik-graves-theorem, coderivative, epi-convergence]
+figures: [c17-vrnl-saddle, c17-vrnl-normals, c17-vrnl-extremal, c17-vrnl-regularity, c17-vrnl-epi, c17-vrnl-length]
+sources: [clarke1975, clarke1990, ioffe2016, graves1950, mordukhovich1993, wijsman1966, burkehoheisel2013, attouchboltesvaiter2013, attouchbolteredontsoubeyran2010, boltedaniilidislewis2007, kurdyka1998, absil2005, schonherrschuricht2026, rockafellar1998, mordukhovich2006, dontchevrockafellar2014]
+source: content/C17-convex-analysis/06-variational-analysis/chapter.yaml
+source_hash: "e1eee24f"
+translator: agent
+reviewed_by: ""

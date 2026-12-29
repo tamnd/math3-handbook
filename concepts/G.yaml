@@ -3350,6 +3350,7 @@
     vi: []
   home: G2/11-disc-half-plane/01-pdh-inversion
   prerequisites: [circle, tangent-line]
+  first_met: G24/03-radical-axis/04-rax-centre
 - id: inversive-group
   term:
     en: inversive group
@@ -14368,6 +14369,81 @@
     vi: [các góc định hướng]
   home: G24/01-directed-angles/02-dan-lines
   prerequisites: [line, angle-of-inclination]
+# G24 Olympiad Geometry, Chapter 2: Cyclic quadrilaterals and angle chasing.
+- id: orthic-triangle
+  term:
+    en: orthic triangle
+    vi: tam giác trực tâm
+  forms:
+    en: [orthic triangles]
+    vi: [tam giác tạo bởi ba chân đường cao]
+  home: G24/02-angle-chasing/01-cyq-altitudes
+  prerequisites: [altitude-of-triangle, orthocentre, triangle]
+- id: antiparallel-lines
+  term:
+    en: antiparallel lines
+    vi: hai đường thẳng đối song
+  forms:
+    en: [antiparallel, antiparallel line]
+    vi: [đối song, đường thẳng đối song]
+  home: G24/02-angle-chasing/02-cyq-antiparallel
+  prerequisites: [triangle, cyclic-quadrilateral, tangent-to-circle]
+- id: complete-quadrilateral
+  term:
+    en: complete quadrilateral
+    vi: tứ giác toàn phần
+  forms:
+    en: [complete quadrilaterals]
+    vi: []
+  home: G24/02-angle-chasing/04-cyq-miquel
+  prerequisites: [triangle]
+- id: miquel-point
+  term:
+    en: Miquel point
+    vi: điểm Miquel
+  forms:
+    en: [Miquel points]
+    vi: []
+  home: G24/02-angle-chasing/04-cyq-miquel
+  prerequisites: [complete-quadrilateral, circumcircle]
+
+# G24 Olympiad Geometry, Chapter 3: The power of a point and the radical axis.
+- id: directed-length
+  term:
+    en: directed length
+    vi: độ dài đại số
+  forms:
+    en: [directed lengths]
+    vi: []
+  home: G24/03-radical-axis/01-rax-directed-lengths
+  prerequisites: [line, line-segment]
+- id: radical-axis
+  term:
+    en: radical axis
+    vi: trục đẳng phương
+  forms:
+    en: [radical axes]
+    vi: []
+  home: G24/03-radical-axis/03-rax-axis
+  prerequisites: [power-of-a-point, circle]
+- id: radical-centre
+  term:
+    en: radical centre
+    vi: tâm đẳng phương
+  forms:
+    en: [radical centres]
+    vi: []
+  home: G24/03-radical-axis/04-rax-centre
+  prerequisites: [radical-axis]
+- id: coaxal-circles
+  term:
+    en: coaxal circles
+    vi: các đường tròn đồng trục
+  forms:
+    en: [coaxal, coaxal family, coaxal families]
+    vi: [đồng trục, họ đường tròn đồng trục]
+  home: G24/03-radical-axis/05-rax-coaxal
+  prerequisites: [radical-axis]
 
 # G26 Convex Geometry, Chapter 1: The theorems of Carathéodory, Radon and Helly.
 

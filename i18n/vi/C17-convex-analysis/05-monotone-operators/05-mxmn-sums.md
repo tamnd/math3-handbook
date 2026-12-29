@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hai hình tròn đóng trong $\mathbb{R}^2$ tiếp xúc nhau tại một điểm. Mỗi toán tử [[normal-cone|nón pháp tuyến]] là đơn điệu cực đại. Tổng của chúng có cực đại không? @ex:cvsd-sum-fails đã chứng tỏ rằng quy tắc tổng thất bại với hai tập tiếp xúc nhau. Mục này chứng tỏ rằng tổng của hai toán tử cực đại có thể không cực đại, và chứng minh rằng sự có mặt của một điểm trong khắc phục được điều này.
+Hai hình tròn đóng trong $\mathbb{R}^2$ tiếp xúc nhau tại một điểm. Mỗi toán tử [[normal-cone|nón pháp tuyến]] là đơn điệu cực đại. Tổng của chúng có cực đại không? @ex:cvsd-sum-fails đã chứng tỏ rằng quy tắc tổng không còn đúng với hai tập tiếp xúc nhau. Mục này chứng tỏ rằng tổng của hai toán tử cực đại có thể không cực đại, và chứng minh rằng sự có mặt của một điểm trong khắc phục được điều này.
 
 ## Tính bị chặn địa phương
 

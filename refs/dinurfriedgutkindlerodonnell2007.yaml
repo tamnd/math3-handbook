@@ -1,0 +1,11 @@
+key: dinurfriedgutkindlerodonnell2007
+type: article
+authors: [Irit Dinur, Ehud Friedgut, Guy Kindler, Ryan O'Donnell]
+title: On the Fourier tails of bounded functions over the discrete cube
+journal: Israel Journal of Mathematics
+volume: 160
+year: 2007
+pages: 389-412
+doi: 10.1007/s11856-007-0068-9
+open: false
+note: Proves that a function with values in [-1, 1] whose Fourier weight above degree k is very small is close to a junta of 2^O(k) coordinates, and that this is nearly tight.

@@ -1,0 +1,13 @@
+# The labels of figs/D13/d13-lnx-swaps.py in Vietnamese. They are words of letters and stay the same.
+'abcd': 'abcd'
+'acbd': 'acbd'
+'cabd': 'cabd'
+'acdb': 'acdb'
+'cadb': 'cadb'
+'cdab': 'cdab'
+'bc': 'bc'
+'bd': 'bd'
+'ac': 'ac'
+'ad': 'ad'
+alt:
+  d13-lnx-swaps: "Sáu từ trong các hộp, được nối bằng các đoạn thẳng: abcd, acbd, cabd, acdb, cadb và cdab. Đoạn thẳng từ abcd tới acbd đổi chỗ b và c. Từ acbd, một đoạn thẳng đi lên tới cabd (đổi chỗ a và c) và một đoạn thẳng đi xuống tới acdb (đổi chỗ b và d). Từ cabd và từ acdb, các đoạn thẳng đi tới cadb (lần lượt đổi chỗ b và d, và đổi chỗ a và c). Đoạn thẳng cuối cùng đi từ cadb tới cdab, một phép đổi chỗ a và d. Bốn từ ở giữa tạo thành một hình vuông."

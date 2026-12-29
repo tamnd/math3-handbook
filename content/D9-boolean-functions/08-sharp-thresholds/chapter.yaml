@@ -1,0 +1,5 @@
+title: "Sharp thresholds: Russo-Margulis and Friedgut-Kalai"
+budget: 28
+concepts: [p-biased-fourier-basis, margulis-russo-formula, friedgut-kalai-theorem, coarse-threshold]
+figures: [d9-shth-curves, d9-shth-window, d9-shth-russo, d9-shth-majority, d9-shth-factor, d9-shth-local]
+sources: [odonnell2014, russo1981, russo1982, talagrand1994, friedgutkalai1996, bollobasthomason1987, kahnkalai2007, friedgut1999, bourgainkalai1997, bourgainkalai1998, hatami2012, keevashlifshitzlongminzer2023, liumeng2026, parkpham2024, openai2026, mathlib2026]

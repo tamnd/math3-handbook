@@ -10,7 +10,9 @@ prerequisites: [S24]
 lean_lib: G24
 chapters:
   - 01-directed-angles
+  - 02-angle-chasing
+  - 03-radical-axis
 source: content/G24-olympiad-geometry/volume.yaml
-source_hash: "d320c873"
+source_hash: "d195b7ea"
 translator: agent
 reviewed_by: ""
