@@ -12,3 +12,4 @@ chapters:
   - 04-fenchel-rockafellar
   - 05-monotone-operators
   - 06-variational-analysis
+  - 07-polyhedra-complexity

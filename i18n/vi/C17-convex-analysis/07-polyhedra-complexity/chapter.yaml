@@ -1,0 +1,9 @@
+title: "Tập đa diện và độ phức tạp của quy hoạch tuyến tính"
+budget: 40
+concepts: [hirsch-conjecture, strict-complementarity, hoffman-bound, bit-length-linear-program, spindle-polytope, smoothed-analysis]
+figures: [c17-lpcx-cube, c17-lpcx-hoffman, c17-lpcx-half-ellipsoid, c17-lpcx-recursion, c17-lpcx-spindle, c17-lpcx-d-step]
+sources: [schrijver1986, hoffman1952, goldmantucker1957, khachiyan1979, grotschellovaszschrijver1988, dantzig1963, kleewalkup1967, kalaikleitman1992, todd2014, naddef1989, santos2012, santos2013, stephenyusun2015, klee1972, tardos1986, spielman2004, smale1998, openai2026stronglp, openai2026diameter]
+source: content/C17-convex-analysis/07-polyhedra-complexity/chapter.yaml
+source_hash: "83d74fc3"
+translator: agent
+reviewed_by: ""
