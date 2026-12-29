@@ -1,7 +1,7 @@
 ---
 title: "Ma trận hyperbolic"
 source: content/A20-kac-moody-algebras/01-generalized-cartan-matrices/08-gcmx-hyperbolic.md
-source_hash: "4a890eb1"
+source_hash: "ce32b52b"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,9 +41,13 @@ Các hiệu không đổi. Theo @prop:dynk-det, $\det E_7 = 2$ và $\det E_8 = 1
 
 Với phần 2, $\det E_{10} = -1$. Một ma trận kiểu hữu hạn có $\det > 0$ (@thm:gcmx-trichotomy), và một ma trận kiểu afin có $\det = 0$. Vậy $E_{10}$ có kiểu bất định. Bỏ đi một đỉnh $i$. Các thành phần còn lại là:
 
-| $i$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ | $10$ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| còn lại | $D_9$ | $A_9$ | $A_1, A_8$ | $A_2, A_1, A_6$ | $A_4, A_5$ | $D_5, A_4$ | $E_6, A_3$ | $E_7, A_2$ | $E_8, A_1$ | $E_8^{(1)}$ |
+| $i$ | còn lại | $i$ | còn lại |
+| --- | --- | --- | --- |
+| $1$ | $D_9$ | $6$ | $D_5, A_4$ |
+| $2$ | $A_9$ | $7$ | $E_6, A_3$ |
+| $3$ | $A_1, A_8$ | $8$ | $E_7, A_2$ |
+| $4$ | $A_2, A_1, A_6$ | $9$ | $E_8, A_1$ |
+| $5$ | $A_4, A_5$ | $10$ | $E_8^{(1)}$ |
 
 Chẳng hạn, khi không có đỉnh $1$, đỉnh $4$ có các nhánh $4, 3$ và $4, 2$ gồm hai đỉnh và nhánh $4, 5, \dots, 10$; đây là $T_{2,2,7} = D_9$. Mỗi thành phần có kiểu hữu hạn hoặc kiểu afin, nên $E_{10}$ là hyperbolic. Nó không compact, vì $E_8^{(1)}$ còn lại khi bỏ đỉnh $10$.
 

@@ -37,9 +37,13 @@ The differences are constant. By @prop:dynk-det, $\det E_7 = 2$ and $\det E_8 = 
 
 For part 2, $\det E_{10} = -1$. A matrix of finite type has $\det > 0$ (@thm:gcmx-trichotomy), and a matrix of affine type has $\det = 0$. So $E_{10}$ is of indefinite type. Remove one vertex $i$. The components that are left are:
 
-| $i$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ | $10$ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| left | $D_9$ | $A_9$ | $A_1, A_8$ | $A_2, A_1, A_6$ | $A_4, A_5$ | $D_5, A_4$ | $E_6, A_3$ | $E_7, A_2$ | $E_8, A_1$ | $E_8^{(1)}$ |
+| $i$ | left | $i$ | left |
+| --- | --- | --- | --- |
+| $1$ | $D_9$ | $6$ | $D_5, A_4$ |
+| $2$ | $A_9$ | $7$ | $E_6, A_3$ |
+| $3$ | $A_1, A_8$ | $8$ | $E_7, A_2$ |
+| $4$ | $A_2, A_1, A_6$ | $9$ | $E_8, A_1$ |
+| $5$ | $A_4, A_5$ | $10$ | $E_8^{(1)}$ |
 
 For example, without vertex $1$ the vertex $4$ has the arms $4, 3$ and $4, 2$ of two vertices and the arm $4, 5, \dots, 10$; this is $T_{2,2,7} = D_9$. Each component is of finite or affine type, so $E_{10}$ is hyperbolic. It is not compact, since $E_8^{(1)}$ is left when vertex $10$ goes.
 
