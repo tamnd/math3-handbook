@@ -1,0 +1,4 @@
+# The labels of figs/F11/f11-hits-flattening.py in Vietnamese.
+'$\mathrm{glue}(a)$': '$\mathrm{glue}(a)$'
+alt:
+  f11-hits-flattening: "Bên trái, hàng dưới là B, A, C với một mũi tên f từ A tới B và một mũi tên g từ A tới C. Hàng trên là ba kiểu Sigma ở phía trên chúng, với các mũi tên f ngã và g ngã, và các mũi tên nét đứt đi xuống từ mỗi kiểu tới kiểu ở bên dưới. Bên phải, hai đoạn ngắn B và C được nối bằng một đường glue của a từ f của a tới g của a. Phía trên mỗi đoạn là một hộp tô bóng gồm các thớ. Phía trên f của a và phía trên g của a có ba điểm mỗi bên, và ba sợi mang nhãn e_a đi từ các điểm ở phía trên f của a tới các điểm ở phía trên g của a theo thứ tự vòng quanh."

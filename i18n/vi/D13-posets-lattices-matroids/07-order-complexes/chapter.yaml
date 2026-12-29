@@ -1,0 +1,9 @@
+title: "Phức thứ tự và định lý Philip Hall"
+budget: 32
+concepts: [order-complex, reduced-euler-characteristic, face-poset, dismantlable-poset, shellable-complex, el-labelling, falling-chain]
+figures: [d13-ocx-hexagon, d13-ocx-sphere, d13-ocx-cone, d13-ocx-dismantle, d13-ocx-shelling, d13-ocx-labels, d13-ocx-ranks]
+sources: [hall1936, stanley2012, wachs2007, bjorner1980, bjornerwachs1983, rival1976, gargantiniottina2020, mathlib2026]
+source: content/D13-posets-lattices-matroids/07-order-complexes/chapter.yaml
+source_hash: "f9cc64d4"
+translator: agent
+reviewed_by: ""

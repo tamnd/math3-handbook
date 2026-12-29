@@ -2401,7 +2401,7 @@ volumes:
     budget: 400
     prerequisites: [P4, C1]
     msc: ["65C", "60J"]
-    status: planned
+    status: writing
   - code: C14
     title: Quantum Mechanics
     slug: quantum-mechanics

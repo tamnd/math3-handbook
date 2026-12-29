@@ -1,0 +1,15 @@
+key: wachs2007
+type: chapter
+authors: [Michelle L. Wachs]
+title: "Poset topology: tools and applications"
+booktitle: Geometric Combinatorics
+series: IAS/Park City Mathematics Series 13
+publisher: American Mathematical Society
+year: 2007
+pages: 497-615
+isbn: 978-0-8218-3736-8
+doi: 10.1090/pcms/013/09
+arxiv: math/0602226
+url: https://arxiv.org/abs/math/0602226
+open: true
+note: Lecture notes on the topology of posets. Section 1.2 has Philip Halls theorem and the Euler-Poincare formula, Section 1.3 states Folkmans theorem on geometric lattices, and Lecture 3 treats shellings and EL-labellings. We read version 2 of the arXiv text, of 11 February 2006.

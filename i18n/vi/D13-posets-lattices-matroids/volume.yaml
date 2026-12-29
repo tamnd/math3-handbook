@@ -12,7 +12,14 @@ chapters:
   - 04-distributive-modular-lattices
   - 05-birkhoff-representation
   - 06-mobius-functions-of-lattices
+  - 07-order-complexes
+  - 08-matroid-axioms
+  - 09-geometric-lattices
+  - 10-matroid-duality-minors
+  - 11-tutte-polynomial
+  - 12-hyperplane-arrangements
+  - 13-zaslavsky-theorem
 source: content/D13-posets-lattices-matroids/volume.yaml
-source_hash: "cc235049"
+source_hash: "7f9d9b5f"
 translator: agent
 reviewed_by: ""
