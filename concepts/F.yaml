@@ -5501,6 +5501,78 @@
     vi: lý thuyết kiểu đồng luân
   home: F7/11-identity-types/06-idty-homotopy
   prerequisites: [identity-type, univalence-axiom]
+- id: path-concatenation
+  term:
+    en: path concatenation
+    vi: phép nối đường
+  forms:
+    en: [concatenation of paths, concatenations of paths]
+    vi: [các phép nối đường]
+  home: F11/02-paths-and-groupoid-laws/02-pths-concatenation
+  prerequisites: [identity-type, path-induction]
+- id: dependent-action-on-paths
+  term:
+    en: dependent action on paths
+    vi: tác động phụ thuộc lên đường
+  home: F11/02-paths-and-groupoid-laws/03-pths-action
+  prerequisites: [dependent-function-type, transport-along-path]
+- id: homotopy-of-functions
+  term:
+    en: homotopy of functions
+    vi: đồng luân giữa các hàm
+  forms:
+    en: [homotopies of functions]
+  home: F11/02-paths-and-groupoid-laws/03-pths-action
+  prerequisites: [identity-type, dependent-function-type]
+- id: dependent-path
+  term:
+    en: path over a path
+    vi: đường nằm trên một đường
+  forms:
+    en: [paths over a path, paths over paths]
+    vi: [các đường nằm trên một đường]
+  home: F11/02-paths-and-groupoid-laws/04-pths-transport
+  prerequisites: [transport-along-path, identity-type]
+- id: pointed-type
+  term:
+    en: pointed type
+    vi: kiểu có điểm gốc
+  forms:
+    en: [pointed types]
+    vi: [các kiểu có điểm gốc]
+  home: F11/02-paths-and-groupoid-laws/06-pths-loops
+  prerequisites: [sigma-type, universe-of-types]
+- id: pointed-map
+  term:
+    en: pointed map
+    vi: ánh xạ bảo toàn điểm gốc
+  forms:
+    en: [pointed maps]
+    vi: [các ánh xạ bảo toàn điểm gốc]
+  home: F11/02-paths-and-groupoid-laws/06-pths-loops
+  prerequisites: [pointed-type, identity-type]
+- id: loop-space-of-type
+  term:
+    en: loop space of a type
+    vi: không gian vòng của một kiểu
+  forms:
+    en: [loop spaces of types]
+  home: F11/02-paths-and-groupoid-laws/06-pths-loops
+  prerequisites: [pointed-type, identity-type]
+- id: whiskering-of-paths
+  term:
+    en: whiskering
+    vi: phép ghép râu
+  forms:
+    en: [whiskerings]
+  home: F11/02-paths-and-groupoid-laws/06-pths-loops
+  prerequisites: [path-concatenation, path-induction]
+- id: encode-decode-method
+  term:
+    en: encode-decode method
+    vi: phương pháp mã hóa và giải mã
+  home: F11/02-paths-and-groupoid-laws/07-pths-codes
+  prerequisites: [identity-type, transport-along-path, bi-invertible-map]
 - id: kernel-expression
   term:
     en: kernel expression
@@ -9417,3 +9489,134 @@
     vi: [các tiền topos]
   home: F10/04-giraud/09-gira-non-examples
   prerequisites: [disjoint-coproduct, effective-equivalence-relation, effective-epimorphism]
+# F10 Topos Theory, Chapter 5
+- id: elementary-topos
+  term:
+    en: elementary topos
+    vi: topos sơ cấp
+  forms:
+    en: [elementary toposes]
+    vi: [các topos sơ cấp]
+  home: F10/05-elementary-toposes/02-etop-axioms
+  prerequisites: [power-object, subobject, terminal-object, equalizer]
+- id: classifying-map
+  term:
+    en: classifying map
+    vi: ánh xạ phân loại
+  forms:
+    en: [classifying maps]
+    vi: [các ánh xạ phân loại]
+  home: F10/05-elementary-toposes/02-etop-axioms
+  prerequisites: [subobject-classifier, monomorphism]
+  mathlib: CategoryTheory.HasSubobjectClassifier.χ
+- id: singleton-map
+  term:
+    en: singleton map
+    vi: ánh xạ tập một phần tử
+  forms:
+    en: [singleton maps]
+    vi: [các ánh xạ tập một phần tử]
+  home: F10/05-elementary-toposes/03-etop-exponentials
+  prerequisites: [power-object, monomorphism]
+- id: beck-chevalley-condition
+  term:
+    en: Beck-Chevalley condition
+    vi: điều kiện Beck-Chevalley
+  home: F10/05-elementary-toposes/04-etop-colimits
+  prerequisites: [power-object, monomorphism]
+- id: reflexive-pair
+  term:
+    en: reflexive pair
+    vi: cặp phản xạ
+  forms:
+    en: [reflexive pairs]
+    vi: [các cặp phản xạ]
+  home: F10/05-elementary-toposes/04-etop-colimits
+  prerequisites: [coequalizer]
+  mathlib: CategoryTheory.IsReflexivePair
+- id: slice-topos
+  term:
+    en: slice topos
+    vi: topos lát cắt
+  forms:
+    en: [slice toposes]
+    vi: [các topos lát cắt]
+  home: F10/05-elementary-toposes/05-etop-slices
+  prerequisites: [elementary-topos]
+- id: dependent-product
+  term:
+    en: dependent product
+    vi: tích phụ thuộc
+  forms:
+    en: [dependent products]
+    vi: [các tích phụ thuộc]
+  home: F10/05-elementary-toposes/05-etop-slices
+  prerequisites: [adjunction, slice-topos]
+- id: boolean-topos
+  term:
+    en: Boolean topos
+    vi: topos Boole
+  forms:
+    en: [Boolean toposes]
+    vi: [các topos Boole]
+  home: F10/05-elementary-toposes/07-etop-omega
+  prerequisites: [elementary-topos, boolean-algebra, heyting-algebra]
+- id: natural-numbers-object
+  term:
+    en: natural numbers object
+    vi: vật số tự nhiên
+  forms:
+    en: [natural numbers objects]
+    vi: [các vật số tự nhiên]
+  home: F10/05-elementary-toposes/08-etop-numbers
+  prerequisites: [terminal-object, natural-number]
+- id: well-pointed-topos
+  term:
+    en: well-pointed topos
+    vi: topos có đủ phần tử toàn cục
+  forms:
+    en: [well-pointed toposes]
+    vi: [các topos có đủ phần tử toàn cục]
+  home: F10/05-elementary-toposes/09-etop-etcs
+  prerequisites: [elementary-topos, terminal-object]
+- id: logical-functor
+  term:
+    en: logical functor
+    vi: hàm tử logic
+  forms:
+    en: [logical functors]
+    vi: [các hàm tử logic]
+  home: F10/05-elementary-toposes/09-etop-etcs
+  prerequisites: [elementary-topos, power-object]
+- id: etcs
+  term:
+    en: ETCS
+    vi: ETCS
+  home: F10/05-elementary-toposes/09-etop-etcs
+  prerequisites: [well-pointed-topos, natural-numbers-object, axiom-of-choice]
+# F11 Homotopy Type Theory, Chapter 1
+# F11 Homotopy Type Theory, Chapter 1
+- id: judgmental-computation-rule
+  term:
+    en: judgmental computation rule
+    vi: quy tắc tính theo phán đoán
+  forms:
+    en: [judgmental computation rules]
+    vi: [các quy tắc tính theo phán đoán]
+  home: F11/01-martin-lof-type-theory/02-mltt-judgements
+  prerequisites: [eliminator, definitional-equality]
+- id: based-path-induction
+  term:
+    en: based path induction
+    vi: quy nạp đường có gốc
+  home: F11/01-martin-lof-type-theory/06-mltt-identity
+  prerequisites: [path-induction, identity-type]
+- id: type-theoretic-choice
+  term:
+    en: type-theoretic choice
+    vi: phép chọn trong lý thuyết kiểu
+  forms:
+    en: [type-theoretic axiom of choice]
+    vi: [tiên đề chọn trong lý thuyết kiểu]
+  home: F11/01-martin-lof-type-theory/08-mltt-logic
+  prerequisites: [pi-type, sigma-type, axiom-of-choice]

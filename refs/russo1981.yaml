@@ -1,0 +1,12 @@
+key: russo1981
+type: article
+authors: [Lucio Russo]
+title: On the critical percolation probabilities
+journal: Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete
+volume: 56
+number: 2
+year: 1981
+pages: 229-237
+doi: 10.1007/bf00535742
+note: Gives the formula for the derivative of the probability of an increasing event in the parameter of a product measure, and uses it for percolation in the plane.
+open: false

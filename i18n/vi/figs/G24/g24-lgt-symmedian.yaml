@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-lgt-symmedian.py in Vietnamese.
+'(a)~$A$ acute': '(a)~góc $A$ nhọn'
+'(b)~$A$ obtuse': '(b)~góc $A$ tù'
+alt:
+  g24-lgt-symmedian: 'Hai hình, mỗi hình là một tam giác ABC trong đường tròn ngoại tiếp của nó, với đáy BC nằm ngang ở giữa hình. Hai tiếp tuyến của đường tròn tại B và C cắt nhau tại T. Một đoạn thẳng nét đứt nối A với trung điểm M của BC, và một đường thẳng được tô màu nối A với T và cắt BC tại S; hai dấu góc bằng nhau tại A cho thấy AS và AM tạo với AB và AC những góc bằng nhau. Trong (a), góc tại A nhọn, A nằm cao trên đường tròn, về bên trái, và T nằm phía dưới BC. Trong (b), góc tại A tù, A nằm gần BC, và T nằm phía trên A.'

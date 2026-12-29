@@ -1,0 +1,13 @@
+key: bourgainkalai1998
+type: incollection
+authors: [Jean Bourgain, Gil Kalai]
+title: Threshold intervals under group symmetries
+booktitle: Convex Geometric Analysis
+series: Mathematical Sciences Research Institute Publications
+volume: 34
+publisher: Cambridge University Press
+year: 1998
+pages: 59-63
+url: https://library.slmath.org/books/Book34/files/bourkalai.pdf
+open: true
+note: Announces, without full proofs, the length of threshold intervals for monotone properties that are invariant under a permutation group, with graph properties as the main example.

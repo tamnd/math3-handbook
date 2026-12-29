@@ -1,0 +1,9 @@
+# The labels of figs/F11/f11-mltt-judgements.py in Vietnamese.
+'a type': 'một kiểu'
+'the same type': 'cùng một kiểu'
+'an element': 'một phần tử'
+'the same element': 'cùng một phần tử'
+'$x : \mathbf{2} \vdash \mathrm{exch}(x) : \mathbf{2}$': '$x : \mathbf{2} \vdash \mathrm{exch}(x) : \mathbf{2}$'
+'$\vdash \mathrm{exch}(\mathrm{exch}(0_{\mathbf{2}})) \equiv 0_{\mathbf{2}} : \mathbf{2}$': '$\vdash \mathrm{exch}(\mathrm{exch}(0_{\mathbf{2}})) \equiv 0_{\mathbf{2}} : \mathbf{2}$'
+alt:
+  f11-mltt-judgements: "Bốn khung trong một hàng. Khung thứ nhất có dạng Gamma suy ra A type, với ví dụ 2 type. Khung thứ hai có dạng A ba gạch B type, với ví dụ từ 2 tới 2 ba gạch tích theo x thuộc 2 của 2. Khung thứ ba có dạng a thuộc kiểu A, với ví dụ exch của x thuộc kiểu 2 trong ngữ cảnh x thuộc kiểu 2. Khung thứ tư có dạng a ba gạch b thuộc kiểu A, với ví dụ exch của exch của 0 ba gạch 0."
