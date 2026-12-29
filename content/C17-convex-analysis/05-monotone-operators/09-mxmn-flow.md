@@ -27,13 +27,13 @@ The function $g_N$ is integrable, with $g_N \le M^2$. By @thm:ldiff-ftc, $\frac1
 ## Existence and uniqueness
 
 ::: theorem thm:mxmn-flow (Evolution equations for maximal operators) {lean="none: Mathlib has no set-valued monotone operators on a Hilbert space"}
-Let $A$ be maximally monotone on $H$, let $x \in \operatorname{dom} A$, and put $M = \lVert A^0 x \rVert$. There is exactly one $u \colon [0, \infty) \to H$ such that
+Let $A$ be maximally monotone on $H$, let $x \in \operatorname{dom} A$, and put $M = \lVert A^0 x \rVert$. There is exactly one Lipschitz curve $u \colon [0, \infty) \to H$ such that
 
-1. $u(0) = x$, and $u$ is $M$-Lipschitz;
+1. $u(0) = x$;
 2. $u(t) \in \operatorname{dom} A$ for every $t \ge 0$;
 3. for almost every $t$, $u$ is differentiable at $t$ and $-u'(t) \in A u(t)$.
 
-If $v$ is the solution from $y \in \operatorname{dom} A$, then $\lVert u(t) - v(t) \rVert \le \lVert x - y \rVert$ for all $t$. The solutions $u_\lambda$ of $u_\lambda' = -A_\lambda u_\lambda$, $u_\lambda(0) = x$, satisfy $\lVert u_\lambda(t) - u(t) \rVert^2 \le \lambda M^2 t/2$.
+This curve is $M$-Lipschitz. If $v$ is the solution from $y \in \operatorname{dom} A$, then $\lVert u(t) - v(t) \rVert \le \lVert x - y \rVert$ for all $t$. The solutions $u_\lambda$ of $u_\lambda' = -A_\lambda u_\lambda$, $u_\lambda(0) = x$, satisfy $\lVert u_\lambda(t) - u(t) \rVert^2 \le \lambda M^2 t/2$.
 :::
 
 The plan of the proof. The Yosida approximation $A_\lambda$ is Lipschitz, so $u_\lambda' = -A_\lambda u_\lambda$ has a solution by Banach's fixed point theorem. Monotonicity bounds $\lVert u_\lambda' \rVert$ by $M$, and it gives a Cauchy estimate as $\lambda \downarrow 0$. The limit $u$ is Lipschitz, so it is differentiable almost everywhere by @lem:mxmn-lipschitz-curve. An integrated inequality and maximality give $-u' \in A u$.
@@ -61,18 +61,18 @@ So $\frac{d}{dt} \frac12 \lVert u_\lambda - a \rVert^2 \le \langle b, a - u_\lam
 $$ \tfrac12 \lVert u(t) - a \rVert^2 - \tfrac12 \lVert u(s) - a \rVert^2 \le \int_s^t \langle b, a - u(r) \rangle \, dr \qquad (s < t) . $$ {#eq:mxmn-flow-integral}
 By @lem:mxmn-lipschitz-curve, $u$ is differentiable at almost every $s$. At such $s$, divide @eq:mxmn-flow-integral by $t - s$ and let $t \downarrow s$. This gives $\langle u'(s), u(s) - a \rangle \le \langle b, a - u(s) \rangle$, that is $\langle u(s) - a, -u'(s) - b \rangle \ge 0$. This holds for all $(a, b) \in \operatorname{gra} A$, so maximality gives $-u'(s) \in A u(s)$.
 
-*Step 6: uniqueness and contraction.* Let $u$ and $v$ satisfy (1) to (3) from $x$ and $y$. The function $\varphi(t) = \lVert u(t) - v(t) \rVert^2$ is Lipschitz on each $[0, T]$, so it is absolutely continuous. At almost every $t$, $\varphi'(t) = -2 \langle -u'(t) + v'(t), u(t) - v(t) \rangle \le 0$ by monotonicity. By @thm:ldiff-ftc, $\varphi(t) - \varphi(0) = \int_0^t \varphi' \le 0$. So $\lVert u(t) - v(t) \rVert \le \lVert x - y \rVert$, and $x = y$ gives $u = v$.
+*Step 6: uniqueness and contraction.* Let $u$ and $v$ be Lipschitz curves that satisfy (1) to (3) from $x$ and $y$. The function $\varphi(t) = \lVert u(t) - v(t) \rVert^2$ is Lipschitz on each $[0, T]$, so it is absolutely continuous. At almost every $t$, $\varphi'(t) = -2 \langle -u'(t) + v'(t), u(t) - v(t) \rangle \le 0$ by monotonicity. By @thm:ldiff-ftc, $\varphi(t) - \varphi(0) = \int_0^t \varphi' \le 0$. So $\lVert u(t) - v(t) \rVert \le \lVert x - y \rVert$, and $x = y$ gives $u = v$.
 :::
 
-Write $S_t x = u(t)$. If $u$ solves the problem from $x$, then $t \mapsto u(t + s)$ solves it from $u(s)$, so uniqueness gives $S_{t + s} = S_t S_s$. Each $S_t$ is nonexpansive on $\operatorname{dom} A$. So it extends to a nonexpansive map on the closure of $\operatorname{dom} A$, and the semigroup law persists by continuity.
+Write $S_t x = u(t)$. If $u$ is the solution from $x$, then the curve $t \mapsto u(t + s)$ is Lipschitz and satisfies (1) to (3) from $u(s)$. So uniqueness gives $S_{t + s} = S_t S_s$. Each $S_t$ is nonexpansive on $\operatorname{dom} A$. So it extends to a nonexpansive map on the closure of $\operatorname{dom} A$, and the semigroup law persists by continuity.
 
 ::: example ex:mxmn-abs-flow (The flow of the absolute value)
-For $A = \partial \lvert \cdot \rvert$ and $x > 0$, the curve $u(t) = \max(x - t, 0)$ satisfies (1) to (3) with $M = 1$. So it is the solution. The implicit Euler scheme $x_k = J_{h A} x_{k - 1}$ is the proximal point algorithm with constant steps. With $h = 0.25$ from $x_0 = 1$, soft thresholding gives $0.75, 0.5, 0.25, 0, 0$, which equals $u(k h)$ exactly. The Yosida flow with $\lambda = 0.1$ has $u_\lambda' = -1$ until $u_\lambda = 0.1$ at $t = 0.9$, and then $u_\lambda(t) = 0.1 e^{-(t - 0.9)/0.1}$. It never reaches $0$. At $t = 1$, $\lvert u_\lambda(1) - u(1) \rvert^2 = 0.00135$, well below the bound $\lambda M^2 t/2 = 0.05$.
+For $A = \partial \lvert \cdot \rvert$ and $x > 0$, the curve $u(t) = \max(x - t, 0)$ is $1$-Lipschitz and satisfies (1) to (3). So it is the solution. The implicit Euler scheme $x_k = J_{h A} x_{k - 1}$ is the proximal point algorithm with constant steps. With $h = 0.25$ from $x_0 = 1$, soft thresholding gives $0.75, 0.5, 0.25, 0, 0$, which equals $u(k h)$ exactly. The Yosida flow with $\lambda = 0.1$ has $u_\lambda' = -1$ until $u_\lambda = 0.1$ at $t = 0.9$, and then $u_\lambda(t) = 0.1 e^{-(t - 0.9)/0.1}$. It never reaches $0$. At $t = 1$, $\lvert u_\lambda(1) - u(1) \rvert^2 = 0.00135$, well below the bound $\lambda M^2 t/2 = 0.05$.
 :::
 
 The function `ImplicitEuler` in `examples/C17/splitting/` runs this scheme. It calls the proximal point listing of @sec:mxmn-splitting with the constant steps $\lambda_k = h$.
 
-Without maximality the problem can have no solution. Let $A$ be $\partial \lvert \cdot \rvert$ without the value at $0$, so $A x = \{ \operatorname{sign} x \}$ for $x \ne 0$. From $x = 1$, a solution would satisfy $u' = -1$ while $u > 0$. It reaches $0$ at $t = 1$, where $A 0 = \emptyset$. So no curve satisfies (2) on $[0, \infty)$.
+Without maximality the problem can have no solution. Let $A$ be $\partial \lvert \cdot \rvert$ without the value at $0$, so $A x = \{ \operatorname{sign} x \}$ for $x \ne 0$. From $x = 1$, a solution would satisfy $u' = -1$ while $u > 0$. It reaches $0$ at $t = 1$, where $A 0 = \emptyset$. So no Lipschitz curve satisfies (1) to (3) from $x = 1$.
 
 ## Gradient flows
 
@@ -110,9 +110,9 @@ Level sets of $f(x) = \lvert x_1 \rvert + \frac12 x_2^2$ and its gradient flow f
 Weak convergence in (2) cannot be improved to norm convergence in general.
 
 ::: theorem thm:mxmn-baillon (Baillon's example, stated) {lean="none: stated without proof"}
-There are a Hilbert space $H$, a function $f \in \Gamma_0(H)$ with a minimizer, and a point $x \in \operatorname{dom} f$, such that $S_t x$ converges weakly to a minimizer of $f$ but does not converge in norm as $t \to \infty$.
+There are a Hilbert space $H$, a function $f \in \Gamma_0(H)$ with a minimizer, and a point $x \in \operatorname{dom} f$ with this property. As $t \to \infty$, $S_t x$ converges weakly to a minimizer of $f$, and it does not converge in norm.
 
-This is stated from Bačák [@bacak2013, Section 1], who attributes the example to Baillon [@baillon1978]. It is not proved here.
+This is stated from Peypouquet and Sorin [@peypouquetsorin2009, Section 7], who describe the example of Baillon [@baillon1978] on $\ell^2$. It is not proved here.
 :::
 
 ::: check chk:mxmn-flow

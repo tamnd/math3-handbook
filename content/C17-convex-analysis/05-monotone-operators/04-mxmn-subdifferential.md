@@ -2,7 +2,7 @@
 title: Subdifferentials as monotone operators
 ---
 
-The ramp of @ex:mxmn-ramp is the subdifferential of $f(x) = \frac12 x^2 + \lvert x \rvert$. The rotation of @sec:mxmn-opening is maximally monotone too, and it is the subdifferential of no function. So which maximal operators are subdifferentials, and does $\partial f$ fix $f$? This section shows that $\partial f$ is maximal, that its resolvent is the proximal map of Chapter 4, and that $\partial f$ fixes $f$ up to a constant.
+The ramp of @ex:mxmn-ramp is the subdifferential of $f(x) = \frac12 x^2 + \lvert x \rvert$. The rotation of @sec:mxmn-opening is maximally monotone too, and it is the subdifferential of no function. So which maximal operators are subdifferentials, and does $\partial f$ fix $f$? This section shows that $\partial f$ is maximal, that its resolvent is the proximal map of C4, and that $\partial f$ fixes $f$ up to a constant.
 
 ## The subdifferential is maximal
 
@@ -34,7 +34,7 @@ $$ \bigl\lvert M_{\lambda f}(x') - M_{\lambda f}(x) - \langle g, x' - x \rangle 
 which is Fréchet differentiability at $x$ with gradient $g$.
 :::
 
-For the ramp $f(x) = \frac12 x^2 + \lvert x \rvert$, part (1) asks for $p$ with $y \in (1 + \lambda) p + \lambda \partial \lvert \cdot \rvert (p)$. So $\operatorname{prox}_{\lambda f} y$ is the soft thresholding of $y$ at level $\lambda$, divided by $1 + \lambda$.
+For $f(x) = \frac12 x^2 + \lvert x \rvert$, whose subdifferential is the ramp, part (1) asks for $p$ with $y \in (1 + \lambda) p + \lambda \partial \lvert \cdot \rvert (p)$. So $\operatorname{prox}_{\lambda f} y$ is the soft thresholding of $y$ at level $\lambda$, divided by $1 + \lambda$.
 
 ## The subdifferential fixes the function
 
@@ -52,7 +52,7 @@ For $\lambda \le 1$ this bounds $r_\lambda$ by some $R$, and then $r_\lambda^2 \
 The domain of the maximal operator $\partial f$ is nonempty. Take $x_0 \in \operatorname{dom} \partial f = \operatorname{dom} \partial g$. Then $f(x_0)$ and $g(x_0)$ are finite, and $c_\lambda = M_{\lambda f}(x_0) - M_{\lambda g}(x_0) \to f(x_0) - g(x_0) = c$. Let $\lambda \downarrow 0$ in $M_{\lambda f}(x) = M_{\lambda g}(x) + c_\lambda$. This gives $f(x) = g(x) + c$ for every $x$, where both sides can be $+\infty$.
 :::
 
-Lower semicontinuity is necessary. On $\mathbb{R}$ let $f$ be $0$ on $(0, 1)$ and $+\infty$ elsewhere. Let $g$ be $0$ on $(0, 1)$, $g(0) = 1$, and $+\infty$ elsewhere. Both are proper and convex, and neither is lower semicontinuous. Both have $\partial f(x) = \partial g(x) = \{ 0 \}$ for $x \in (0, 1)$. At $0$, a $u \in \partial g(0)$ would need $0 \ge 1 + u y$ for all $y \in (0, 1)$, which fails as $y \downarrow 0$. So $\partial g(0) = \emptyset = \partial f(0)$, and the two operators are equal. But $f(0) - g(0) = +\infty$, while $f - g = 0$ on $(0, 1)$.
+Lower semicontinuity cannot be dropped. On $\mathbb{R}$ let $f$ be $0$ on $(0, 1)$ and $+\infty$ elsewhere. Let $g$ be $0$ on $(0, 1)$, $g(0) = 1$, and $+\infty$ elsewhere. Both are proper and convex, and neither is lower semicontinuous. Both have $\partial f(x) = \partial g(x) = \{ 0 \}$ for $x \in (0, 1)$. At $0$, a $u \in \partial g(0)$ would need $0 \ge 1 + u y$ for all $y \in (0, 1)$, which fails as $y \downarrow 0$. So $\partial g(0) = \emptyset = \partial f(0)$, and the two operators are equal. But $f(0) - g(0) = +\infty$, while $f - g = 0$ on $(0, 1)$.
 
 ## Banach spaces
 
@@ -81,7 +81,7 @@ Let $M$ be a real $n \times n$ matrix with $\langle M x, x \rangle \ge 0$ for al
 :::
 
 ::: proof
-(1) $M$ is monotone because it is linear. If $(I + M) x = 0$, then $0 = \lVert x \rVert^2 + \langle M x, x \rangle \ge \lVert x \rVert^2$, so $x = 0$. Hence $I + M$ is invertible, its range is $\mathbb{R}^n$, and @thm:mxmn-minty applies.
+(1) As $M$ is linear, $\langle M x - M y, x - y \rangle = \langle M(x - y), x - y \rangle \ge 0$. So $M$ is monotone. If $(I + M) x = 0$, then $0 = \lVert x \rVert^2 + \langle M x, x \rangle \ge \lVert x \rVert^2$, so $x = 0$. Hence $I + M$ is invertible, its range is $\mathbb{R}^n$, and @thm:mxmn-minty applies.
 
 (2) Let $M$ be symmetric and $f(x) = \frac12 \langle M x, x \rangle$. Symmetry gives $f(y) - f(x) - \langle M x, y - x \rangle = \frac12 \langle M(y - x), y - x \rangle \ge 0$. So $f$ is convex, and $M x \in \partial f(x)$ for each $x$. The monotone graph of $\partial f$ contains the maximal graph of $M$, so the two are equal.
 

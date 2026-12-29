@@ -41,7 +41,7 @@ $$ t \langle z, A x_n \rangle \ge - K \lVert x_n - x \rVert + \langle x_n - x + 
 Let $n \to \infty$: $\liminf_n \langle z, A x_n \rangle \ge \langle z, A(x - t z) \rangle$. Let $t \downarrow 0$: $\liminf_n \langle z, A x_n \rangle \ge \langle z, A x \rangle$. With $-z$ in place of $z$ we get $\limsup_n \langle z, A x_n \rangle \le \langle z, A x \rangle$.
 :::
 
-The full domain is necessary in (1). On $\mathbb{R}$ the identity map restricted to $[0, 1]$ is monotone and continuous, and it is not maximal: the larger graph of $I + N_{[0, 1]}$ is monotone.
+The full domain cannot be dropped in (1). On $\mathbb{R}$ the identity map restricted to $[0, 1]$ is monotone and continuous, and it is not maximal: the larger graph of $I + N_{[0, 1]}$ is monotone.
 
 ## A Lipschitz perturbation
 

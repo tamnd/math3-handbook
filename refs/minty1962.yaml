@@ -9,4 +9,4 @@ year: 1962
 pages: 341-346
 doi: 10.1215/s0012-7094-62-02933-2
 open: false
-note: Proves that a monotone operator on a Hilbert space is maximal exactly when I + A is onto, the theorem that makes the resolvent defined on the whole space.
+note: Cited after the account of Svaiter 2018, who takes from it that for a maximal monotone T on a Hilbert space each z is x + y with y in T(x) in exactly one way. The paper itself was not opened.

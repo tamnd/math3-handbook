@@ -1,7 +1,7 @@
 ---
 title: Bó hóa
 source: content/F6-category-theory/12-sheaves/06-shv-sheafification.md
-source_hash: "b7f81d77"
+source_hash: "8ba4b316"
 translator: agent
 reviewed_by: ""
 ---
@@ -141,7 +141,7 @@ Trên $X = \mathbb{C} \setminus \{0\}$, dãy các bó nhóm abel $0 \to \underli
 :::
 
 ::: proof
-Ánh xạ này là một đồng cấu từ phép cộng sang phép nhân. Hạt nhân của nó gồm các hàm liên tục nhận giá trị trong $2 \pi i \mathbb{Z}$, tức là các hàm hằng địa phương. Trên các thớ nó là toàn ánh: với $g \in C(U, \mathbb{C}^\times)$ và $x \in U$, $g$ ánh xạ một đĩa nhỏ quanh $x$ vào đĩa tâm $g(x)$ bán kính $|g(x)|$. Trên đĩa đó, $w \mapsto \log g(x) + \operatorname{Log}(w / g(x))$ là một hàm lôgarit liên tục, với $\operatorname{Log}$ là lôgarit chính trên nửa mặt phẳng phải. Giả sử $\exp \circ f = z$ trên $X$. Khi đó $f(e^{it}) - it \in 2 \pi i \mathbb{Z}$ liên tục theo $t \in [0, 2 \pi]$, nên nó là hằng. Tại $t = 0$ và $t = 2 \pi$, điều này cho $f(1) = f(1) - 2 \pi i$, một mâu thuẫn.
+Ánh xạ này là một đồng cấu từ phép cộng sang phép nhân. Hạt nhân của nó gồm các hàm liên tục nhận giá trị trong $2 \pi i \mathbb{Z}$, tức là các hàm hằng địa phương. Trên các thớ nó là toàn ánh: với $g \in C(U, \mathbb{C}^\times)$ và $x \in U$, $g$ ánh xạ một đĩa nhỏ quanh $x$ vào đĩa tâm $g(x)$ bán kính $|g(x)|$. Chọn $c \in \mathbb{C}$ với $e^c = g(x)$. Trên đĩa đó, $\ell(w) = c + \operatorname{Log}(w / g(x))$ liên tục, với $\operatorname{Log}$ là lôgarit chính trên nửa mặt phẳng phải, và $\exp \circ \ell$ là ánh xạ đồng nhất. Vậy $\ell \circ g$ là một hàm lôgarit liên tục của $g$ gần $x$. Giả sử $\exp \circ f = z$ trên $X$. Khi đó $f(e^{it}) - it \in 2 \pi i \mathbb{Z}$ liên tục theo $t \in [0, 2 \pi]$, nên nó là hằng. Tại $t = 0$ và $t = 2 \pi$, điều này cho $f(1) = f(1) - 2 \pi i$, một mâu thuẫn.
 :::
 
 Vậy đối hạt nhân tiền bó bằng $0$ trên mỗi đĩa nhỏ và khác $0$ trên $X$. Bó hóa của nó bằng $0$, vì các thớ của nó bằng $0$, và dãy là khớp mặc dù $\exp$ không phải là toàn ánh trên các lát cắt toàn cục.

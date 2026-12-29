@@ -29,7 +29,7 @@ By (1) the left side converges, so $\langle x_k, y' - y \rangle$ converges to so
 Suppose $x_k \not\rightharpoonup y$. Then there are $v \in H$, $\varepsilon > 0$ and a subsequence with $\lvert \langle x_{k_j} - y, v \rangle \rvert \ge \varepsilon$. This subsequence is bounded, so it has a weakly convergent subsequence, whose limit is a weak cluster point different from $y$. This is a contradiction.
 :::
 
-The lemma uses two facts about $H$: Fejér sequences are bounded, and bounded sets are weakly sequentially compact. Condition (2) cannot be dropped. In $\mathbb{R}^2$ let $S = \{ (1, 0), (-1, 0) \}$ and let $x_k$ be $(0, 1)$ for even $k$ and $(0, -1)$ for odd $k$. All distances to points of $S$ equal $\sqrt 2$, and the sequence does not converge.
+The proof uses two facts about $H$. Bounded sequences have weakly convergent subsequences. The difference $\lVert x - y \rVert^2 - \lVert x - y' \rVert^2$ is a continuous affine function of $x$, so it converges along weakly convergent sequences. Condition (2) cannot be dropped. In $\mathbb{R}^2$ let $S = \{ (1, 0), (-1, 0) \}$ and let $x_k$ be $(0, 1)$ for even $k$ and $(0, -1)$ for odd $k$. All distances to points of $S$ equal $\sqrt 2$, and the sequence does not converge.
 
 ## Averaged maps
 
@@ -104,14 +104,14 @@ So the sequence is Fejér monotone. Adding over $k = 0, \dots, n$ gives $\frac{1
 (4) By (2), $x_k - N x_k = (x_k - T x_k)/\alpha \to 0$. Let $x$ be a weak cluster point. @lem:mxmn-demiclosed gives $x \in \operatorname{Fix} N = \operatorname{Fix} T$. With (1), @lem:mxmn-opial applies.
 :::
 
-The factor $\alpha < 1$ is necessary. The rotation $N$ by $90°$ in $\mathbb{R}^2$ is nonexpansive with $\operatorname{Fix} N = \{ 0 \}$, and $x_{k + 1} = N x_k$ returns to $x_0$ after four steps. With $\alpha = \frac12$ the map $T = \frac12 (I + N)$ multiplies lengths by $\lvert (1 + i)/2 \rvert = 1/\sqrt 2$. So $x_k \to 0$, with $\lVert x_k - T x_k \rVert = 2^{-(k + 1)/2} \lVert x_0 \rVert$. The bound in (3) is $(k + 1)^{-1/2} \lVert x_0 \rVert$, which is larger, as it must be.
+The condition $\alpha < 1$ cannot be dropped. The rotation $N$ by $90°$ in $\mathbb{R}^2$ is nonexpansive with $\operatorname{Fix} N = \{ 0 \}$, and $x_{k + 1} = N x_k$ returns to $x_0$ after four steps. With $\alpha = \frac12$ the map $T = \frac12 (I + N)$ multiplies lengths by $\lvert (1 + i)/2 \rvert = 1/\sqrt 2$. So $x_k \to 0$, with $\lVert x_k - T x_k \rVert = 2^{-(k + 1)/2} \lVert x_0 \rVert$. The bound in (3) is $(k + 1)^{-1/2} \lVert x_0 \rVert$, which is larger, as it must be.
 
 ::: example ex:mxmn-alternating (Alternating projections)
 Let $D$ be the closed unit disk about $0$ in $\mathbb{R}^2$, and let $E = \{ x : x_1 + x_2 \ge 1.2 \}$. The point $(0.6, 0.6)$ has norm $0.849 < 1$, so $D \cap E \ne \emptyset$. By @prop:mxmn-composition, $T = P_D P_E$ is $\frac23$-averaged. Its fixed points are the points of $D \cap E$. Indeed, let $T x = x$, $y = P_E x$ and $z \in D \cap E$. @eq:mxmn-averaged for the two $\frac12$-averaged projections gives $\lVert y - z \rVert^2 + \lVert x - y \rVert^2 \le \lVert x - z \rVert^2$ and $\lVert x - z \rVert^2 + \lVert y - x \rVert^2 \le \lVert y - z \rVert^2$. Adding gives $x = y$, so $x \in E$, and $x = P_D x \in D$. @thm:mxmn-krasnoselskii-mann shows that the iterates converge to a point of $D \cap E$, here in norm because the dimension is finite. @fig:mxmn-fejer shows the first iterates.
 :::
 
 ::: figure fig:mxmn-fejer {fig=c17-mxmn-fejer width=0.7}
-Alternating projections between the unit disk $D$ and the half-plane $E = \{ x_1 + x_2 \ge 1.2 \}$, from $x_0 = (2.2, -1)$. The dashed circles about the point $z = (0.6, 0.6)$ of $D \cap E$ pass through the iterates $x_0, x_1, x_2$, and their radii decrease.
+Alternating projections between the unit disk $D$ and the half-plane $E = \{ x_1 + x_2 \ge 1.2 \}$, with $x_{k + 1} = P_D P_E x_k$ and $x_0 = (1.6, -1.2)$. The dashed circles about the point $z = (0.6, 0.6)$ of $D \cap E$ pass through the iterates $x_0, x_1, x_2$, and their radii decrease.
 :::
 
 ::: check chk:mxmn-fejer

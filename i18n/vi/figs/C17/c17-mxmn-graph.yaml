@@ -1,0 +1,3 @@
+# The labels of figs/C17/c17-mxmn-graph.py in Vietnamese.
+alt:
+  c17-mxmn-graph: "Hai hình. Bên trái: đồ thị của A, gồm một đường thẳng có hệ số góc 1 kết thúc tại (0, -1) ở bên trái, một đoạn thẳng đứng từ (0, -1) đến (0, 1), và một đường thẳng có hệ số góc 1 bắt đầu tại (0, 1) ở bên phải. Bên phải: đồ thị của J_A, gồm một đường thẳng có hệ số góc một phần hai đi tới (-1, 0), một đoạn nằm ngang trên trục từ (-1, 0) đến (1, 0), và một đường thẳng có hệ số góc một phần hai sau (1, 0)."

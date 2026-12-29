@@ -116,10 +116,14 @@ $$ F_M(x, u) = \sup_a \bigl( \langle a, w \rangle - \langle S a, a \rangle \bigr
 (b) For the rotation $S = 0$, so $F_M(x, u) = \sup_a \langle a, w \rangle$. This is $0$ if $w = 0$ and $+\infty$ otherwise. As $M^\top = -M$, $w = 0$ means $u = M x$. So $F_M = \iota_{\operatorname{gra} M}$. On the graph $\langle x, M x \rangle = 0$, so this agrees with @prop:mxmn-fitzpatrick.
 :::
 
-::: solution exr:mxmn-zeros-convex
-$x \in \operatorname{zer} A$ means $(x, 0) \in \operatorname{gra} A$. If so, monotonicity gives $\langle x - a, 0 - b \rangle \ge 0$, that is $\langle x - a, b \rangle \le 0$, for all $(a, b) \in \operatorname{gra} A$. Conversely, if these inequalities hold, then maximality gives $(x, 0) \in \operatorname{gra} A$. Each set $\{ x : \langle x - a, b \rangle \le 0 \}$ is a closed half-space, or $H$ when $b = 0$. An intersection of closed convex sets is closed and convex.
+::: solution exr:mxmn-bounded-domain
+(a) Let $u \in H$ and $n \ge 1$. The operator $x \mapsto \{ n(v - u) : v \in A x \}$ is maximally monotone, since it multiplies the differences of the values of $A$ by $n$. By @thm:mxmn-minty there are $x_n$ and $v_n \in A x_n$ with $x_n + n(v_n - u) = 0$, that is $v_n = u - x_n/n$. The points $x_n$ lie in the bounded set $\operatorname{dom} A$, so $v_n \to u$ in norm. By @thm:wtop-reflexive-ball a subsequence converges weakly to some $x$, and @prop:mxmn-closed-graph gives $u \in A x$. On $\mathbb{R}$ the zero map $A x = \{ 0 \}$ is maximally monotone by @prop:mxmn-hemicontinuous, and its range is $\{ 0 \}$.
 
-The operator with $\operatorname{gra} A = \{ (0, 0), (1, 0) \}$ is monotone, and $\operatorname{zer} A = \{ 0, 1 \}$ is not convex.
+(b) $N_C$ is maximally monotone by @thm:mxmn-subdifferential, so $F + N_C$ is maximally monotone by @lem:mxmn-lipschitz-sum. Its domain is the bounded set $C$. By (a) there is $x$ with $0 \in F(x) + N_C(x)$, which is @eq:mxmn-vi.
+:::
+
+::: solution exr:mxmn-linear-bounded
+$\operatorname{dom} M = H$, so $0$ is an interior point of the domain. By @thm:mxmn-locally-bounded there are $\delta > 0$ and $K$ with $\lVert M x \rVert \le K$ for $\lVert x \rVert \le \delta$. By linearity $\lVert M x \rVert \le (K/\delta) \lVert x \rVert$ for all $x$.
 :::
 
 ::: solution exr:mxmn-strongly-monotone
@@ -157,10 +161,6 @@ $$ R_{A^\vee} R_{B^{-1}} z = R_A(-R_{B^{-1}} z) = R_A R_B z . $$
 So the method for $(A^\vee, B^{-1})$ has the same map $T$ and the same points $u_k$. Its shadow is $J_{B^{-1}} u_k = u_k - z_{k + 1} = w_{k + 1}$, the scaled multiplier.
 
 For $A = \partial f$, $A^\vee y = -\partial f^*(-y)$, which is $\partial (f^* \circ (-I))(y)$ by the definition of a subgradient. $B^{-1} = \partial g^*$ by @prop:cvsd-inverse. If $0 \in \partial (f^* \circ (-I))(y) + \partial g^*(y)$, then adding the two subgradient inequalities shows that $y$ minimizes $f^*(-y) + g^*(y)$. So ADMM is the Douglas-Rachford method for the dual problem.
-:::
-
-::: solution exr:mxmn-linear-bounded
-$\operatorname{dom} M = H$, so $0$ is an interior point of the domain. By @thm:mxmn-locally-bounded there are $\delta > 0$ and $K$ with $\lVert M x \rVert \le K$ for $\lVert x \rVert \le \delta$. By linearity $\lVert M x \rVert \le (K/\delta) \lVert x \rVert$ for all $x$.
 :::
 
 ::: solution exr:mxmn-odd

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="243.29pt" height="162.07pt" viewBox="0 0 243.29 162.07">
-<!-- figure c17-mxmn-disks from figs/C17/c17-mxmn-disks.py, function disks; no label -->
-<metadata id="m3-figure">{"name": "c17-mxmn-disks", "source": "figs/C17/c17-mxmn-disks.py", "function": "disks", "labels": [], "sha256": "7f96cf1632723664332fa31fbe85c9df951e8fc09c8b4204a51ae181ae96e88b", "alt": "Two shaded unit disks, labelled C_1 on the left and C_2 on the right, touch at the origin. From the origin an arrow points right, labelled N of C_1 at 0, and an arrow points left, labelled N of C_2 at 0. A dashed arrow points straight up from the origin, labelled (0, 1)."}</metadata>
+<!-- figure c17-mxmn-disks from figs/C17/c17-mxmn-disks.py, function disks; fig:mxmn-disks -->
+<metadata id="m3-figure">{"name": "c17-mxmn-disks", "source": "figs/C17/c17-mxmn-disks.py", "function": "disks", "labels": ["fig:mxmn-disks"], "sha256": "7f96cf1632723664332fa31fbe85c9df951e8fc09c8b4204a51ae181ae96e88b", "alt": "Two shaded unit disks, labelled C_1 on the left and C_2 on the right, touch at the origin. From the origin an arrow points right, labelled N of C_1 at 0, and an arrow points left, labelled N of C_2 at 0. A dashed arrow points straight up from the origin, labelled (0, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

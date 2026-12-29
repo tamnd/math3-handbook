@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.86pt" height="165.54pt" viewBox="0 0 246.86 165.54">
-<!-- figure c17-mxmn-yosida from figs/C17/c17-mxmn-yosida.py, function yosida_fig; no label -->
-<metadata id="m3-figure">{"name": "c17-mxmn-yosida", "source": "figs/C17/c17-mxmn-yosida.py", "function": "yosida_fig", "labels": [], "sha256": "51fd0d2efbba51b094cea6bbab5c4bf17de93477345b8e7625e63e239703348f", "alt": "A black step graph: the level -1 for negative x, a vertical segment at x = 0 from -1 to 1, and the level 1 for positive x. Three coloured ramps go through the origin and join the levels -1 and 1 at x = -lambda and x = lambda, for lambda = 1, 0.5 and 0.25. The steeper ramps lie closer to the vertical segment. A key in the upper left names the three colours."}</metadata>
+<!-- figure c17-mxmn-yosida from figs/C17/c17-mxmn-yosida.py, function yosida_fig; fig:mxmn-yosida -->
+<metadata id="m3-figure">{"name": "c17-mxmn-yosida", "source": "figs/C17/c17-mxmn-yosida.py", "function": "yosida_fig", "labels": ["fig:mxmn-yosida"], "sha256": "51fd0d2efbba51b094cea6bbab5c4bf17de93477345b8e7625e63e239703348f", "alt": "A black step graph: the level -1 for negative x, a vertical segment at x = 0 from -1 to 1, and the level 1 for positive x. Three coloured ramps go through the origin and join the levels -1 and 1 at x = -lambda and x = lambda, for lambda = 1, 0.5 and 0.25. The steeper ramps lie closer to the vertical segment. A key in the upper left names the three colours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

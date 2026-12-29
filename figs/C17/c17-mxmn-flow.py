@@ -54,7 +54,7 @@ def flow(c):
                 color="muted", width=0.5)
     for x, pts in zip(STARTS, PATHS):
         c.curve(pts, color="accent")
-        k = len(pts) // 6
+        k = round(240 * 0.45 * abs(x[0]) / (abs(x[0]) + 3.0))  # before the hit, where the curve is smooth
         c.arrow(pts[k], pts[k + 2], color="accent", width=1.0)
         c.point(x, r=1.6)
     c.point((0, 0), r=1.6, hollow=True)

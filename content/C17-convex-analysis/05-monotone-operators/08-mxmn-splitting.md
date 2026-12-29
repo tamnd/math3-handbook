@@ -10,7 +10,7 @@ You want a zero of $A + B$, where you can compute $J_{\lambda A}$ and $J_{\lambd
 Let $A$ be maximally monotone with $\operatorname{zer} A \ne \emptyset$, let $x_0 \in H$, and let $\lambda_k > 0$. The **proximal point algorithm** is $x_k = J_{\lambda_k A} x_{k - 1}$ for $k \ge 1$.
 
 1. If $\sum_k \lambda_k^2 = \infty$, then $(x_k)$ converges weakly to a point of $\operatorname{zer} A$.
-2. Let $A = \partial f$ with $f \in \Gamma_0(H)$, and let $z$ minimize $f$. Put $\sigma_k = \lambda_1 + \dots + \lambda_k$. Then $f(x_k)$ does not increase, and
+2. Let $A = \partial f$ with $f \in \Gamma_0(H)$, and let $z$ minimize $f$. Put $\sigma_k = \lambda_1 + \dots + \lambda_k$. Then $f(x_k)$ does not increase for $k \ge 1$, and for these $k$
 $$ f(x_k) - f(z) \le \frac{\lVert x_0 - z \rVert^2}{2 \sigma_k} . $$ {#eq:mxmn-ppa-rate}
 If $\sum_k \lambda_k = \infty$, then $(x_k)$ converges weakly to a minimizer of $f$.
 :::
@@ -40,7 +40,7 @@ The condition on the steps is needed in (1). For the rotation of @sec:mxmn-openi
 Weak convergence in (2) cannot be improved to norm convergence in general.
 
 ::: theorem thm:mxmn-guler (Güler's example, stated) {lean="none: stated without proof"}
-There are a Hilbert space $H$, a function $f \in \Gamma_0(H)$ with a minimizer, a point $x_0$ and steps $\lambda_k > 0$ with $\sum_k \lambda_k = \infty$, such that the proximal point sequence of @thm:mxmn-proximal-point does not converge in norm.
+There are a Hilbert space $H$, a function $f \in \Gamma_0(H)$ with a minimizer, a point $x_0$ and steps $\lambda_k > 0$ with two properties. The sum $\sum_k \lambda_k$ is infinite, and the proximal point sequence of @thm:mxmn-proximal-point does not converge in norm.
 
 This is stated from Bačák [@bacak2013, Section 1.1], who attributes it to Güler [@guler1991, Corollary 5.1]. It is not proved here.
 :::
@@ -76,7 +76,7 @@ for k := 0; k < n; k++ {
 }
 ```
 
-For $A = \partial f$ and $B = \nabla g$ this is the [[proximal-gradient-method|proximal gradient method]] of @def:prox-gradient-method, with steps up to $2/L$.
+For $A = \partial f$ and $B = \nabla g$ this is the [[proximal-gradient-method|proximal gradient method]] of @def:prox-gradient-method, with steps below $2/L$.
 
 ::: example ex:mxmn-forward-backward (Five steps on a disk)
 Minimize $g(x) = \frac12 (x_1 - 2)^2 + 2 (x_2 - 1)^2$ over the closed unit disk $D$. Here $\nabla g(x) = (x_1 - 2, 4(x_2 - 1))$ is $4$-Lipschitz, so $\beta = \frac14$. Take $A = N_D$, $J_{\gamma A} = P_D$, and $\gamma = 0.25 \in [\varepsilon, 2\beta - \varepsilon]$ with $\varepsilon = 0.25$. The solution lies on the circle, where $-\nabla g(x) = \mu x$ with $\mu \ge 0$. This gives $x = (2/(1 + \mu), 4/(4 + \mu))$ with $\lVert x \rVert = 1$, so $\mu = 1.7735$ and $x^\star = (0.7211, 0.6928)$. From $x_0 = 0$, the first step is $P_D(0.5, 1) = (0.4472, 0.8944)$. The program gives these iterates.
@@ -90,7 +90,7 @@ Minimize $g(x) = \frac12 (x_1 - 2)^2 + 2 (x_2 - 1)^2$ over the closed unit disk 
 | $4$ | $(0.7158, 0.6983)$ | $7.57 \times 10^{-3}$ |
 | $5$ | $(0.7198, 0.6942)$ | $1.90 \times 10^{-3}$ |
 
-In this run the ratio of two successive errors approaches $4$.
+In the last steps of this run, each step divides the error by a number close to $4$.
 :::
 
 ## The Douglas-Rachford method
@@ -137,7 +137,7 @@ and $J_B$ maps $\operatorname{Fix} T$ onto $\operatorname{zer}(A + B)$. In parti
 *The shadow.* The sequence $x_k = J_B z_k$ is bounded, because $J_B$ is nonexpansive. Put $b_k = z_k - x_k \in B x_k$ and $a_{k + 1} = 2 x_k - z_k - y_{k + 1} = x_k - b_k - y_{k + 1} \in A y_{k + 1}$. Then $a_{k + 1} + b_k = x_k - y_{k + 1} \to 0$. Let $x_{k_j} \rightharpoonup x$. Then $y_{k_j + 1} \rightharpoonup x$, $b_{k_j} \rightharpoonup \bar z - x =: b$ and $a_{k_j + 1} \rightharpoonup -b$. @lem:mxmn-weak-pairs gives $b \in B x$, so $\bar z = x + b \in x + B x$ and $x = J_B \bar z$. So the bounded sequence $(x_k)$ has the single weak cluster point $J_B \bar z$. As at the end of the proof of @lem:mxmn-opial, $x_k \rightharpoonup J_B \bar z$.
 :::
 
-The proof never uses weak continuity of $J_B$. Lions and Mercier [@lionsmercier1979] proved the weak convergence of $(z_k)$, and the weak convergence of the shadow sequence $(x_k)$ was proved by Svaiter [@svaiter2011]. The proof above follows the shorter argument of [@svaiter2018].
+The proof never uses weak continuity of $J_B$. Lions and Mercier [@lionsmercier1979] proved the weak convergence of $(z_k)$, and the weak convergence of the shadow sequence $(x_k)$ was proved by Svaiter [@svaiter2011]. A shorter proof is in [@svaiter2018]. We took from it @lem:mxmn-weak-pairs, which Svaiter credits to Bauschke. Where Svaiter shows a Fejér property of the pairs $(x_k, b_k)$, we use @thm:mxmn-krasnoselskii-mann for $z_k$.
 
 ::: example ex:mxmn-two-lines (Two lines)
 In $\mathbb{R}^2$ let $L_0$ be the $x_1$-axis and $L_\theta$ the line through $0$ at the angle $\theta \in (0, \pi/2)$. Take $B = N_{L_0}$ and $A = N_{L_\theta}$, so that $J_B = P_{L_0}$, $J_A = P_{L_\theta}$ and $\operatorname{zer}(A + B) = L_0 \cap L_\theta = \{ 0 \}$. The reflections are $R_B = \operatorname{diag}(1, -1)$ and the reflection $R_A$ in $L_\theta$. Their product $R_A R_B$ is the rotation by $2 \theta$. Hence $T = \frac12 (I + R_A R_B)$ acts on $\mathbb{C} = \mathbb{R}^2$ as multiplication by $\frac12 (1 + e^{2 i \theta}) = \cos \theta \, e^{i \theta}$. So $T$ is $\cos \theta$ times the rotation by $\theta$, and $\lVert z_k \rVert = \cos^k \theta \, \lVert z_0 \rVert$. For $\theta = \pi/6$ and $z_0 = (1, 1)$ the program gives:

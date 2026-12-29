@@ -2,7 +2,7 @@
 title: Monotone and maximally monotone operators
 ---
 
-On $\mathbb{R}$, take the sign function $s(x) = x / \lvert x \rvert$ for $x \ne 0$, with no value at $0$. Its graph rises, and the equation $x + s(x) = y$ has no solution for $\lvert y \rvert < 1$. Now add the vertical segment $\{ 0 \} \times [-1, 1]$ to the graph. The graph still rises, and the equation $x + s(x) \ni y$ has exactly one solution for each $y$. This section shows that the second graph has no room for a larger rising graph, and that this is the reason.
+On $\mathbb{R}$, take the sign function $s(x) = x / \lvert x \rvert$ for $x \ne 0$, with no value at $0$. Its graph rises, and the equation $x + s(x) = y$ has no solution for $\lvert y \rvert \le 1$. Now add the vertical segment $\{ 0 \} \times [-1, 1]$ to the graph. The graph still rises, and the equation $x + s(x) \ni y$ has exactly one solution for each $y$. This section shows that the second graph has no room for a larger rising graph, and that this is the reason.
 
 ## Operators and their graphs
 

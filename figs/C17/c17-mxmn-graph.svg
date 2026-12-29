@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.08pt" height="166.09pt" viewBox="0 0 337.08 166.09">
-<!-- figure c17-mxmn-graph from figs/C17/c17-mxmn-graph.py, function graph; no label -->
-<metadata id="m3-figure">{"name": "c17-mxmn-graph", "source": "figs/C17/c17-mxmn-graph.py", "function": "graph", "labels": [], "sha256": "f0fb5dec8464915613e6ffab01af1720b6bb5017545bdd26613d9daa49f6de8c", "alt": "Two panels. Left: the graph of A, a line of slope 1 that ends at (0, -1) on the left, a vertical segment from (0, -1) to (0, 1), and a line of slope 1 that starts at (0, 1) on the right. Right: the graph of J_A, a line of slope one half up to (-1, 0), a flat piece on the axis from (-1, 0) to (1, 0), and a line of slope one half after (1, 0)."}</metadata>
+<!-- figure c17-mxmn-graph from figs/C17/c17-mxmn-graph.py, function graph; fig:mxmn-graph -->
+<metadata id="m3-figure">{"name": "c17-mxmn-graph", "source": "figs/C17/c17-mxmn-graph.py", "function": "graph", "labels": ["fig:mxmn-graph"], "sha256": "f0fb5dec8464915613e6ffab01af1720b6bb5017545bdd26613d9daa49f6de8c", "alt": "Two panels. Left: the graph of A, a line of slope 1 that ends at (0, -1) on the left, a vertical segment from (0, -1) to (0, 1), and a line of slope 1 that starts at (0, 1) on the right. Right: the graph of J_A, a line of slope one half up to (-1, 0), a flat piece on the axis from (-1, 0) to (1, 0), and a line of slope one half after (1, 0)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

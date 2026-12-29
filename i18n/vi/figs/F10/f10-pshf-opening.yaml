@@ -1,0 +1,13 @@
+# The labels of figs/F10/f10-pshf-opening.py in Vietnamese.
+'Ann': 'Ann'
+'Bo': 'Bo'
+'Cy': 'Cy'
+'Dee': 'Dee'
+'Ann = Bo': 'Ann = Bo'
+'today': 'hôm nay'
+'tomorrow': 'ngày mai'
+'now': 'bây giờ'
+'never': 'không bao giờ'
+'member?': 'thành viên?'
+alt:
+  f10-pshf-opening: "Hai cột tên. Bên trái là hôm nay: Ann, Bo, Cy, Dee, với Ann và Bo được đánh dấu là thành viên. Bên phải là ngày mai: Ann = Bo, Cy, Dee, với Ann = Bo và Cy được đánh dấu. Các mũi tên đi từ Ann và Bo tới Ann = Bo, từ Cy tới Cy và từ Dee tới Dee. Bên cạnh mỗi tên của hôm nay là câu trả lời của nó: bây giờ, bây giờ, ngày mai, không bao giờ."

@@ -18,16 +18,16 @@ which contradicts the hypothesis.
 
 ## The theorem
 
-Let $V$ be a real [[reflexive-banach-space|reflexive Banach space]]. We do not assume that $V$ is separable. A map $A \colon V \to V^*$ is *coercive* when $\langle A u, u \rangle / \lVert u \rVert \to \infty$ as $\lVert u \rVert \to \infty$. Hemicontinuity is defined in @sec:mxmn-sums.
+Let $V$ be a real [[reflexive-banach-space|reflexive Banach space]]. We do not assume that $V$ is separable. A map $A \colon V \to V^*$ is *coercive* when $\langle u, A u \rangle / \lVert u \rVert \to \infty$ as $\lVert u \rVert \to \infty$. Hemicontinuity is defined in @sec:mxmn-sums.
 
 ::: theorem thm:mxmn-browder-minty (Browder-Minty theorem) {lean="none: Mathlib has no monotone operators from a Banach space to its dual"}
-Let $V$ be a real reflexive Banach space, and let $A \colon V \to V^*$ be monotone, hemicontinuous and coercive, with $\operatorname{dom} A = V$. Then for each $h \in V^*$ the equation $A u = h$ has a solution. If $A$ is strictly monotone, that is $\langle A u - A v, u - v \rangle > 0$ for $u \ne v$, then the solution is unique.
+Let $V$ be a real reflexive Banach space, and let $A \colon V \to V^*$ be monotone, hemicontinuous and coercive, with $\operatorname{dom} A = V$. Then for each $h \in V^*$ the equation $A u = h$ has a solution. If $A$ is strictly monotone, that is $\langle u - v, A u - A v \rangle > 0$ for $u \ne v$, then the solution is unique.
 :::
 
-The plan of the proof. On each finite-dimensional subspace $F$, @lem:mxmn-brouwer gives $u_F$ that solves the equation tested against $F$. Coercivity keeps all $u_F$ in one ball. Weak compactness and the finite intersection property give one point $u$ that every $u_F$ approaches, with no need for a sequence. Monotonicity passes to the limit, and @prop:mxmn-hemicontinuous gives $A u = h$.
+The plan of the proof. On each finite-dimensional subspace $F$, @lem:mxmn-brouwer gives $u_F$ that solves the equation tested against $F$. Coercivity keeps all $u_F$ in one ball. Weak compactness and the finite intersection property give a common weak cluster point $u$ of the points $u_F$, with no need for a sequence. Monotonicity passes to the limit, and @prop:mxmn-hemicontinuous gives $A u = h$.
 
 ::: proof
-*A bound.* By coercivity there is $R > 0$ with $\langle A u, u \rangle > \lVert h \rVert \lVert u \rVert$ for $\lVert u \rVert \ge R$. Then $\langle A u - h, u \rangle > 0$ for $\lVert u \rVert \ge R$.
+*A bound.* By coercivity there is $R > 0$ with $\langle u, A u \rangle > \lVert h \rVert \lVert u \rVert$ for $\lVert u \rVert \ge R$. Then $\langle u, A u - h \rangle > 0$ for $\lVert u \rVert \ge R$.
 
 *Finite dimension.* Let $F$ be a finite-dimensional subspace with basis $e_1, \dots, e_m$. Give $F$ the inner product in which this basis is orthonormal, with norm $\lvert \cdot \rvert$. Define $P_F \colon F \to F$ by
 $$ P_F(u) = \sum_{i = 1}^m \langle e_i, A u - h \rangle e_i . $$
@@ -41,7 +41,7 @@ With $v = u_F$ this gives $\langle u_F, A u_F - h \rangle = 0$, so $\lVert u_F \
 $$ \langle u_G - v, h - A v \rangle \ge 0 \qquad \text{for all } G \supseteq F . $$
 The set $\{ w : \langle w - v, h - A v \rangle \ge 0 \}$ is a weakly closed half-space, because $h - A v \in V^*$. It contains every $u_G$ with $G \supseteq F$, so it contains $W_F$ and $u$. This holds for every $v$, and @prop:mxmn-hemicontinuous gives $A u = h$.
 
-*Uniqueness.* If $A u = A v = h$, then $\langle A u - A v, u - v \rangle = 0$, so strict monotonicity gives $u = v$.
+*Uniqueness.* If $A u = A v = h$, then $\langle u - v, A u - A v \rangle = 0$, so strict monotonicity gives $u = v$.
 :::
 
 Coercivity cannot be dropped. On $\mathbb{R}$ the map $\arctan$ is monotone and continuous, and its range is $(-\pi/2, \pi/2)$. So $\arctan u = 2$ has no solution. Here $u \arctan u / \lvert u \rvert \to \pi/2$, which is finite.
@@ -55,7 +55,7 @@ for $h \in L^2(0, 1)$. The cubic term maps into the dual: $\bigl\lvert \int_0^1 
 
 Since $t \mapsto t^3$ is increasing, $(u^3 - w^3)(u - w) \ge 0$ pointwise, and $\langle u - w, A u - A w \rangle \ge \lVert u - w \rVert^2$. So $A$ is strictly monotone, and $\langle u, A u \rangle \ge \lVert u \rVert^2$ makes it coercive. For fixed $u, w, z$ the map $t \mapsto \langle z, A(u + t w) \rangle$ is a polynomial in $t$, so $A$ is hemicontinuous. @thm:mxmn-browder-minty gives exactly one $u \in V$ with $A u = \ell$. This is the weak form of $-u'' + u^3 = h$ with $u(0) = u(1) = 0$.
 
-The proof is constructive on each $F$. Take $h = 20$ and $F$ spanned by $\sin(k \pi x)$ for $k \le N$. For $N = 1$ and $u = c \sin(\pi x)$, @eq:mxmn-galerkin with $v = \sin(\pi x)$ reads
+On each $F$ the equation @eq:mxmn-galerkin is a finite system, and a computer can solve it. Take $h = 20$ and $F$ spanned by $\sin(k \pi x)$ for $k \le N$. For $N = 1$ and $u = c \sin(\pi x)$, @eq:mxmn-galerkin with $v = \sin(\pi x)$ reads
 $$ \frac{\pi^2}{2} c + \frac38 c^3 = \frac{40}{\pi} , $$
 since $\int_0^1 \sin^4(\pi x) \, dx = \frac38$. Its root is $c = 1.98541$. The program `Galerkin` in `examples/C17/splitting/` solves @eq:mxmn-galerkin by Newton's method.
 

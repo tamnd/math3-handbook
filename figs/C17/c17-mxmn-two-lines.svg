@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.01pt" height="169.27pt" viewBox="0 0 260.01 169.27">
-<!-- figure c17-mxmn-two-lines from figs/C17/c17-mxmn-two-lines.py, function two_lines; no label -->
-<metadata id="m3-figure">{"name": "c17-mxmn-two-lines", "source": "figs/C17/c17-mxmn-two-lines.py", "function": "two_lines", "labels": [], "sha256": "7a49ad444b332cf6231651caa52e112dc0970d1e70d682be65463df9e2fdc0a8", "alt": "The horizontal axis L_0 and a line L through the origin at 30 degrees. Five dots z_0 to z_4 start at (1, 1) and turn counterclockwise around the origin while they move closer to it. A dashed vertical line joins each z_k to its shadow x_k on the axis, drawn as a hollow dot."}</metadata>
+<!-- figure c17-mxmn-two-lines from figs/C17/c17-mxmn-two-lines.py, function two_lines; fig:mxmn-two-lines -->
+<metadata id="m3-figure">{"name": "c17-mxmn-two-lines", "source": "figs/C17/c17-mxmn-two-lines.py", "function": "two_lines", "labels": ["fig:mxmn-two-lines"], "sha256": "7a49ad444b332cf6231651caa52e112dc0970d1e70d682be65463df9e2fdc0a8", "alt": "The horizontal axis L_0 and a line L through the origin at 30 degrees. Five dots z_0 to z_4 start at (1, 1) and turn counterclockwise around the origin while they move closer to it. A dashed vertical line joins each z_k to its shadow x_k on the axis, drawn as a hollow dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

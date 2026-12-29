@@ -9,4 +9,4 @@ year: 1967
 pages: 591-597
 doi: 10.1090/s0002-9904-1967-11761-0
 open: false
-note: Proves the weak convergence of the iterates of averaged nonexpansive maps in Hilbert space, with the lemma on weak limits that now carries the name of the author.
+note: Cited after Svaiter 2018, who takes from it the lemma on the distances from a weakly convergent sequence to two points, and after Peypouquet and Sorin 2009, who cite it for the lemma on weak cluster points. The paper itself was not opened.

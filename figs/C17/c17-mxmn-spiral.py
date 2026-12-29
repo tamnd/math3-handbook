@@ -52,5 +52,5 @@ def spiral(c):
         c.point(tuple(p), r=1.0)
     c.point(tuple(X0), r=1.6)
     c.label(tuple(X0), "x_0", pos="above right", gap=3)
-    c.label(tuple(EXPL[10]), r"x_{10} \text{ explicit}", pos="left", color="accent", gap=4)
+    c.label(tuple(EXPL[10]), r"x_{10} \text{ explicit}", pos="above left", color="accent", gap=3)
     c.label((-0.75, 0.75), r"\text{implicit}", pos="center")

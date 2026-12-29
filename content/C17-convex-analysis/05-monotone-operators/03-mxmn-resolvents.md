@@ -12,7 +12,7 @@ $$ \operatorname{gra} J_{\lambda A} = \{ (x + \lambda u, x) : (x, u) \in \operat
 The *reflected resolvent* is $R_{\lambda A} = 2 J_{\lambda A} - I$. We write $J_A$ and $R_A$ for $\lambda = 1$.
 :::
 
-So $p \in J_{\lambda A} x$ means $x - p \in \lambda A p$. Chapter 4 defined firmly nonexpansive maps on $\mathbb{R}^n$ in @def:prox-firmly-nonexpansive. We use the same notion on $H$. A map $T \colon D \to H$ with $D \subseteq H$ is [[firmly-nonexpansive-map|firmly nonexpansive]] when $\lVert T x - T y \rVert^2 \le \langle T x - T y, x - y \rangle$ for all $x, y \in D$. Put $p = T x - T y$ and $q = (x - y) - p$. Then $\lVert x - y \rVert^2 = \lVert p \rVert^2 + 2 \langle p, q \rangle + \lVert q \rVert^2$ and $\langle p, x - y \rangle - \lVert p \rVert^2 = \langle p, q \rangle$. So the condition is equivalent to each of
+So $p \in J_{\lambda A} x$ means $x - p \in \lambda A p$. C4 defines firmly nonexpansive maps on $\mathbb{R}^n$ in @def:prox-firmly-nonexpansive. We use the same notion on $H$. A map $T \colon D \to H$ with $D \subseteq H$ is [[firmly-nonexpansive-map|firmly nonexpansive]] when $\lVert T x - T y \rVert^2 \le \langle T x - T y, x - y \rangle$ for all $x, y \in D$. Put $p = T x - T y$ and $q = (x - y) - p$. Then $\lVert x - y \rVert^2 = \lVert p \rVert^2 + 2 \langle p, q \rangle + \lVert q \rVert^2$ and $\langle p, x - y \rangle - \lVert p \rVert^2 = \langle p, q \rangle$. So the condition is equivalent to each of
 $$ \lVert T x - T y \rVert^2 + \lVert (I - T) x - (I - T) y \rVert^2 \le \lVert x - y \rVert^2 , \qquad \lVert (2T - I) x - (2T - I) y \rVert \le \lVert x - y \rVert , $$ {#eq:mxmn-firm}
 since $\lVert p - q \rVert^2 = \lVert x - y \rVert^2 - 4 \langle p, q \rangle$. A firmly nonexpansive map is $1$-Lipschitz.
 
@@ -34,7 +34,7 @@ If $A$ is monotone, the left side is at least $0$, which is $\lVert x - y \rVert
 (3) Let $T$ be firmly nonexpansive on $H$, and let $A$ have the graph $\{ (T x, x - T x) \}$. Then $(I + A)(T x) \ni x$, so $J_A x \ni T x$, and $\operatorname{gra} J_A = \{ (x, T x) \}$. By (1) applied to $J_A = T$, $A$ is monotone, and by (2) it is maximal. If $J_B = T$ for another $B$, then $\operatorname{gra} B = \{ (p, x - p) : p = J_B x \}$ is the same set.
 :::
 
-So the maximally monotone operators on $H$ and the firmly nonexpansive maps on $H$ are in one-to-one correspondence. The map $(x, u) \mapsto (x + u, x)$ sends one graph to the other. The map $(x, u) \mapsto (x + u, x - u)$ is $\sqrt 2$ times a rotation of $H \times H$. It sends $\operatorname{gra} A$ to the graph of $R_A$, which is nonexpansive by @eq:mxmn-firm. @fig:mxmn-graph shows the two graphs for one operator on $\mathbb{R}$.
+So the maximally monotone operators on $H$ and the firmly nonexpansive maps on $H$ are in one-to-one correspondence. The map $(x, u) \mapsto (x + u, x)$ sends one graph to the other. The map $(x, u) \mapsto (x + u, x - u)$ is $\sqrt 2$ times a linear isometry of $H \times H$. It sends $\operatorname{gra} A$ to the graph of $R_A$, which is nonexpansive by @eq:mxmn-firm. @fig:mxmn-graph shows the two graphs for one operator on $\mathbb{R}$.
 
 ::: figure fig:mxmn-graph {fig=c17-mxmn-graph width=0.9}
 Left: the graph of the maximally monotone operator $A$ on $\mathbb{R}$ with $A x = \{ x - 1 \}$ for $x < 0$, $A 0 = [-1, 1]$ and $A x = \{ x + 1 \}$ for $x > 0$. Right: the graph of $J_A$, from the pairs $(x + u, x)$. The vertical segment becomes the flat piece of $J_A$ on $[-1, 1]$, and the slope $1$ becomes the slope $\frac12$.
@@ -50,7 +50,7 @@ $$ u(x) = \frac{1}{\lambda} \int_0^x e^{-(x - s)/\lambda} f(s) \, ds . $$
 Then $u = e^{-x/\lambda} F(x)/\lambda$ with $F(x) = \int_0^x e^{s/\lambda} f(s) \, ds$. The function $F$ is absolutely continuous with $F' = e^{x/\lambda} f$ almost everywhere by @thm:ldiff-ftc, so $u$ is absolutely continuous with $u(0) = 0$ and $\lambda u' = -u + f$. Hence $u' \in L^2$, $u \in D$, and $\operatorname{ran}(I + \lambda A) = H$. By @thm:mxmn-minty, $A$ is maximally monotone, and $J_{\lambda A} f = u$. Without the condition $u(0) = 0$ the operator is not monotone: $u = 1 - x$ has $\langle u', u \rangle = -\frac12$.
 :::
 
-The sign function without its vertical segment shows that maximality is needed in part (2). Its $I + A$ misses $(-1, 1)$, so $J_A$ is defined only off $(-1, 1)$, where $J_A x = x - \operatorname{sign}(x)$.
+The sign function without its vertical segment shows that maximality is needed in part (2). Its $I + A$ misses $[-1, 1]$, so $J_A$ is defined only off $[-1, 1]$, where $J_A x = x - \operatorname{sign}(x)$.
 
 ## The Yosida approximation
 

@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:mxmn-five-maps {level=1}
-Decide for each operator on $\mathbb{R}$ below whether it is monotone, and whether it is maximally monotone. The operators are (a) $x \mapsto x + \sin x$, (b) the sign map with value $0$ at $0$, and (c) $x \mapsto -1/x$ on $(0, \infty)$, with empty values for $x \le 0$. Also take (d) $x \mapsto x^2$ and (e) $N_{[0, 1]}$.
+Decide for each operator on $\mathbb{R}$ below whether it is monotone, and whether it is maximally monotone. Operator (a) is $x \mapsto x + \sin x$, and (b) is the sign map with value $0$ at $0$. Operator (c) is $x \mapsto -1/x$ on $(0, \infty)$, with empty values for $x \le 0$. Operators (d) and (e) are $x \mapsto x^2$ and $N_{[0, 1]}$.
 :::
 
 ::: exercise exr:mxmn-matrix-resolvent {level=1}
@@ -34,8 +34,12 @@ Let $A$ be maximally monotone. Show that $J_A + J_{A^{-1}} = I$. Deduce that $\o
 Let $M \colon \mathbb{R}^n \to \mathbb{R}^n$ be linear and monotone, and let $S = \frac12 (M + M^\top)$. (a) If $S$ is invertible, show that $F_M(x, u) = \frac14 \langle S^{-1} (M^\top x + u), M^\top x + u \rangle$. (b) For the rotation $M x = (-x_2, x_1)$, show that $F_M$ is the indicator function of $\operatorname{gra} M$.
 :::
 
-::: exercise exr:mxmn-zeros-convex {level=2}
-Let $A$ be maximally monotone. Show that $\operatorname{zer} A = \bigcap_{(a, b) \in \operatorname{gra} A} \{ x : \langle x - a, b \rangle \le 0 \}$, so that $\operatorname{zer} A$ is closed and convex. Give a monotone operator on $\mathbb{R}$ whose set of zeros is not convex.
+::: exercise exr:mxmn-bounded-domain {level=2}
+(a) Let $A$ be maximally monotone, and let $\operatorname{dom} A$ be bounded. Show that $\operatorname{ran} A = H$. Begin with points $x_n$ that satisfy $u - x_n/n \in A x_n$. Find a maximally monotone operator on $\mathbb{R}$ that is not onto. (b) Let $C$ be nonempty, bounded, closed and convex, and let $F \colon H \to H$ be monotone and Lipschitz. Show that the variational inequality @eq:mxmn-vi has a solution.
+:::
+
+::: exercise exr:mxmn-linear-bounded {level=2}
+Let $M \colon H \to H$ be linear and monotone. Show that $M$ is bounded.
 :::
 
 ::: exercise exr:mxmn-strongly-monotone {level=2}
@@ -56,10 +60,6 @@ Let $V = H^1_0(0, 1)$ with $\langle u, v \rangle_V = \int_0^1 u' v'$, let $\psi(
 
 ::: exercise exr:mxmn-admm {level=2}
 Let $f, g \in \Gamma_0(H)$. The scaled form of [[admm|ADMM]] with parameter $1$ for the problem $\min f(x) + g(z)$ with $x = z$ has the steps $x_{k + 1} = \operatorname{prox}_f(z_k - w_k)$, $z_{k + 1} = \operatorname{prox}_g(x_{k + 1} + w_k)$ and $w_{k + 1} = w_k + x_{k + 1} - z_{k + 1}$. (a) Show that $u_k = x_{k + 1} + w_k$ is the sequence @eq:mxmn-dr for $B = \partial g$ and $A = \partial f$, with $x_k$ there equal to $z_{k + 1}$ here. (b) Put $A^\vee = (-I) A^{-1} (-I)$. Show that $R_{A^{-1}} = -R_A$, that $R_{A^\vee} R_{B^{-1}} = R_A R_B$, and that each point of $\operatorname{zer}(A^\vee + B^{-1})$ solves the dual problem $\min_y f^*(-y) + g^*(y)$.
-:::
-
-::: exercise exr:mxmn-linear-bounded {level=3}
-Let $M \colon H \to H$ be linear and monotone. Show that $M$ is bounded.
 :::
 
 ::: exercise exr:mxmn-odd {level=3}
