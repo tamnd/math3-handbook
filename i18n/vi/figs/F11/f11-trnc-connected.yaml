@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-trnc-connected.py in Vietnamese.
+'$\mathrm{fib}_f(b)$': '$\mathrm{fib}_f(b)$'
+'$\mathrm{fib}_f(b'')$': '$\mathrm{fib}_f(b'')$'
+alt:
+  f11-trnc-connected: "Hai khung. Trong mỗi khung có một hộp A ở phía trên một đoạn thẳng B, và một mũi tên f đi xuống từ A tới B. Ở phía trên ba điểm của B, hộp chứa các thớ của f dưới dạng các hình bầu dục. Bên trái, mỗi thớ là một hình bầu dục; hình ở giữa mang nhãn fib f của b. Bên phải, thớ trên điểm giữa b phẩy gồm hai hình bầu dục tách rời, hình này ở phía trên hình kia."

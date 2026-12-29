@@ -1,0 +1,9 @@
+key: rijke2017
+type: preprint
+authors: [Egbert Rijke]
+last_names: [Rijke]
+title: The join construction
+year: 2017
+arxiv: "1701.07538"
+open: true
+note: Defines the join of maps with a common codomain, proves a join connectivity theorem, and builds the image of a map as the colimit of its join powers. A modified construction gives set quotients and the n-truncations.

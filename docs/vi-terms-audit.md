@@ -8306,3 +8306,102 @@ Terms that the plan homes, by chapter:
 | 10 | annealed importance sampling; SMC sampler; pseudo-marginal chain; particle MCMC | lấy mẫu quan trọng có ủ; bộ lấy mẫu SMC; xích giả biên; MCMC hạt |
 | 11 | strong order of convergence; weak order of convergence; multilevel Monte Carlo estimator; complexity theorem of multilevel Monte Carlo | bậc hội tụ mạnh; bậc hội tụ yếu; ước lượng Monte Carlo đa mức; định lý độ phức tạp của Monte Carlo đa mức |
 | 11 | randomized multilevel estimator; multi-index Monte Carlo | ước lượng đa mức ngẫu nhiên hóa; Monte Carlo đa chỉ số |
+
+### 5.67 Game theory (C21)
+
+These words were decided from the plan (docs/plan/104_c21.md) and compared with the registry and with Sections 5.5 (P3), 5.36 (F9), 5.54 (C17) and 5.57 (G26), and with the registry terms of C4, C17, D1, D5, D9, D11, D14, N4, P5, P7 and S8. They hold for the whole volume. The words of those volumes stay: trò chơi ma trận (matrix game), định lý minimax (minimax theorem), định lý minimax Sion, điểm yên ngựa (saddle point), điểm yên ngựa của hàm Lagrange, quy hoạch tuyến tính (linear program), định lý đối ngẫu của quy hoạch tuyến tính, đối ngẫu mạnh (strong duality), điều kiện bù (complementary slackness), phương pháp đơn hình (simplex method), bổ đề Farkas về nón, siêu phẳng tách (separating hyperplane), siêu phẳng tựa (supporting hyperplane), tập lồi (convex set), bao lồi (convex hull), tổ hợp lồi (convex combination), điểm cực biên (extreme point), đa diện lồi (polytope), tập đa diện (polyhedron), tựa lồi (quasiconvex), lõm (concave), đơn hình chuẩn (standard simplex), điểm bất động (fixed point), định lý điểm bất động Brouwer, ánh xạ co (contraction), định lý Shapley-Folkman, tập compact (compact set), hàm nửa liên tục dưới (lower semicontinuous function, C17), cặp ghép (matching), cặp ghép ổn định (stable matching), đồ thị hai phía (bipartite graph), họ Sperner, trò chơi tổ hợp (combinatorial game), đánh cắp chiến lược (strategy stealing), trò chơi Nim, trò chơi Maker-Breaker, trò chơi vô hạn (infinite game), chiến lược thắng (winning strategy), trò chơi xác định (determined game), định lý Gale-Stewart, trò chơi, người chơi, nước đi, ván, thế (game, player, move, play, position, as in Section 5.36), quy nạp lùi (backward induction, as in Section 5.36), lớp TFNP (D14), nghịch lý Condorcet (Condorcet paradox), định lý Arrow cho ba ứng viên (D9), quan hệ (relation), thứ tự toàn phần (total order), điểm cân bằng (equilibrium, as in N4, for a rest point of a flow), điểm cân bằng ổn định tiệm cận, hàm Lyapunov, độ đo xác suất (probability measure), xác suất có điều kiện (conditional probability), kỳ vọng (expectation), tiên nghiệm, hậu nghiệm (prior, posterior), xích Markov (Markov chain), phân phối dừng (stationary distribution), martingale, martingale trên (supermartingale), bất đẳng thức Azuma-Hoeffding, entropy tương đối (relative entropy), quy tắc minimax (minimax rule, P7), độ hối tiếc (regret, as in P5). Words of other volumes that C21 writes in plain type keep their Vietnamese: độ thỏa dụng (utility, Section 5.39), phép lặp điểm bất động (fixed point iteration, Section 5.10). Cân bằng Nash, which Section 5.39 already writes for the mean field games of P6, is now homed by C21 with the same words.
+
+These words have no firm source and wait for a native reader (#2560): equalizing strategy, fictitious play, Kuhn cell, support enumeration, realization plan, one-shot deviation principle, trembling hand, centipede game, purification, global game, pooling equilibrium, grim trigger, enforceable payoff, self-generating set, concavification, swap regret, regret matching, approachability, imputation, marginal vector, nucleolus, top trading cycles, strategyproof, invasion barrier, replicator, endowment, gross substitutes, tâtonnement.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| game theory (the title of the volume) | Lý thuyết trò chơi |
+| payoff; payoff function; payoff matrix | lợi ích; hàm lợi ích; ma trận lợi ích. Khoản chi trả of Section 5.39 (the payoff of an option) stays there and is not used here |
+| utility (of a player, of a consumer); utility function | độ thỏa dụng; hàm thỏa dụng, as in Section 5.39. Lợi ích is kept for payoff, so that the two words never mix |
+| strategy; pure, mixed | chiến lược; thuần, hỗn hợp. Chiến lược hỗn hợp is a probability vector on the pure strategies |
+| profile (of strategies, of preferences) | bộ chiến lược; hồ sơ ưu tiên. Bộ chiến lược follows bộ (tuple); hồ sơ is kept for the votes of Chapter 10, where a profile is the list of all orders of the voters |
+| support (of a mixed strategy); support enumeration | giá, as giá của hàm in analysis; liệt kê giá. Giá is also price in Chapter 12, so Chapter 4 writes giá của chiến lược at the first use in each section, and Chapter 12 writes giá or vectơ giá only for prices |
+| best response; to respond | phản ứng tốt nhất; phản ứng |
+| dominated, strictly, weakly | bị trội, ngặt, yếu. Bị trội keeps the passive sense: the strategy is beaten by another |
+| correspondence; set-valued map | ánh xạ đa trị; hàm đa trị. Tương ứng stays for Galois correspondence and is not used for a set-valued map. C17 writes toán tử đa trị for a set-valued operator on a space; C21 keeps ánh xạ đa trị, since its correspondences go from one set of strategies to another |
+| upper hemicontinuous; lower hemicontinuous | nửa liên tục trên theo Berge; nửa liên tục dưới theo Berge. Without "theo Berge" the words stay for a function, as in hàm nửa liên tục dưới of C17 |
+| fixed point; approximate fixed point | điểm bất động; điểm bất động xấp xỉ. Điểm cố định is not used |
+| equilibrium (of a game, of an economy); equilibrium (rest point of a flow) | cân bằng, as in cân bằng Nash and cân bằng Walras; điểm cân bằng, as in N4. A rest point of the replicator equation in Chapter 11 is điểm cân bằng, and a Nash equilibrium is cân bằng Nash, so the two keep apart |
+| information set | tập thông tin, as in D5; each chapter writes tập thông tin của trò chơi at the first use, as the English text writes "information set of a game" |
+| core (of a game, of an economy) | lõi; lõi của nền kinh tế. Phần lặp of S8 is a different thing and is never written lõi |
+| characteristic function of a game | hàm đặc trưng của trò chơi, in full each time. Hàm đặc trưng alone stays for the characteristic function of P3 |
+| type (of a player) | kiểu, with kiểu của người chơi at the first use. Kiểu of F4 and F7 (the type of a term) is far away and does not meet it |
+| allocation; Pareto optimal | phân bổ; tối ưu Pareto. Phân phối is not used, since it is distribution in P1 and P3 |
+| imputation | phương án chia hợp lý. Phân bổ is kept for the allocations of Chapter 12 |
+| coalition; grand coalition | liên minh; liên minh lớn |
+| player $i$; opponent | người chơi $i$; đối thủ |
+| regret; external regret; swap regret | độ hối tiếc, as in P5; độ hối tiếc ngoài; độ hối tiếc hoán đổi |
+| no-regret | không hối tiếc |
+| approachable; approachability | tiếp cận được; tính tiếp cận được |
+| multiplicative weights | trọng số nhân, a form of thuật toán Hedge |
+| voter; candidate; alternative | cử tri; ứng viên, as in D9; phương án |
+| strategyproof; to manipulate | chống thao túng; thao túng |
+| preference; preference relation | ưu tiên; quan hệ ưu tiên. Thứ tự ưu tiên is written for a strict order of a voter |
+| good (in an economy); price; consumer; firm | hàng hóa; giá; người tiêu dùng; hãng |
+| demand; excess demand; supply | cầu; cầu dư; cung |
+| endowment | lượng hàng ban đầu |
+| tâtonnement | quá trình dò giá, with the French word in brackets at the first use |
+| replicator; replicator dynamics | nhân bản; động lực nhân bản. Phương trình nhân bản is the term |
+| population; fitness | quần thể; độ thích nghi |
+| folk theorem | định lý dân gian, with "folk theorem" in brackets at the first use |
+| prisoner's dilemma; hawk-dove game; rock, paper, scissors | thế lưỡng nan của người tù; trò chơi diều hâu-bồ câu; kéo, búa, bao |
+| forms: strategic-form game; normal-form game; game tree; extensive-form game | trò chơi dạng chiến lược; trò chơi dạng chuẩn tắc; cây trò chơi; trò chơi dạng mở rộng |
+| forms: exact potential; approximate Nash equilibrium; trembling-hand perfect equilibrium | thế năng chính xác; cân bằng Nash xấp xỉ; cân bằng hoàn hảo bàn tay run |
+| forms: coalitional game; game with transferable utility; bankruptcy problem | trò chơi liên minh; trò chơi có thỏa dụng chuyển nhượng được; bài toán phá sản |
+| forms: ESS; cav u; competitive equilibrium; social equilibrium | ESS; cav u; cân bằng cạnh tranh; cân bằng xã hội |
+| END-OF-LINE; PPAD | bài toán END-OF-LINE; lớp PPAD. The names stay in capitals |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Nash, Kakutani, Brouwer, Sperner, Lemke, Howson, Kuhn, Selten, Harsanyi, Aumann, Shapley, Shubik, Bondareva, Kalai, Smorodinsky, Blackwell, Hedge, Condorcet, Borda, Kemeny, Arrow, Gibbard, Satterthwaite, Walras, Debreu, Edgeworth, Pareto, Fisher, Eisenberg, Gale, Blotto | the names as in the English text, without Vietnamese spelling. Colonel Blotto is trò chơi Đại tá Blotto |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | game in strategic form; bimatrix game; pure strategy; mixed extension; strategy profile | trò chơi dạng chiến lược; trò chơi hai ma trận; chiến lược thuần; mở rộng hỗn hợp; bộ chiến lược |
+| 1 | best response; strictly dominated strategy; weakly dominated strategy; never-best response | phản ứng tốt nhất; chiến lược bị trội ngặt; chiến lược bị trội yếu; chiến lược không bao giờ là phản ứng tốt nhất |
+| 1 | iterated elimination of strictly dominated strategies; Nash equilibrium; prisoner's dilemma; potential game | loại bỏ lặp các chiến lược bị trội ngặt; cân bằng Nash; thế lưỡng nan của người tù; trò chơi thế năng |
+| 1 | congestion game; Braess's paradox; Cournot competition; rationalizable strategy | trò chơi tắc nghẽn; nghịch lý Braess; cạnh tranh Cournot; chiến lược hợp lý hóa được |
+| 2 | zero-sum game; saddle point of a game; lower value; upper value; value of a game | trò chơi tổng bằng không; điểm yên ngựa của trò chơi; giá trị dưới; giá trị trên; giá trị của trò chơi |
+| 2 | optimal strategy; equalizing strategy; game on the square; stochastic game | chiến lược tối ưu; chiến lược san bằng; trò chơi trên hình vuông; trò chơi ngẫu nhiên |
+| 2 | Shapley operator; stationary strategy; fictitious play; Colonel Blotto game | toán tử Shapley; chiến lược dừng; chơi giả tưởng; trò chơi Đại tá Blotto |
+| 3 | Nash map; Sperner labeling; Kuhn cell; fully labeled cell; Nash's theorem | ánh xạ Nash; phép gán nhãn Sperner; ô Kuhn; ô đủ nhãn; định lý Nash |
+| 3 | symmetric game; correspondence; closed graph; upper hemicontinuous; lower hemicontinuous | trò chơi đối xứng; ánh xạ đa trị; đồ thị đóng; nửa liên tục trên theo Berge; nửa liên tục dưới theo Berge |
+| 3 | best-response correspondence; maximum theorem; Kakutani's fixed point theorem; concave game; approximate fixed point | ánh xạ phản ứng tốt nhất; định lý cực đại; định lý điểm bất động Kakutani; trò chơi lõm; điểm bất động xấp xỉ |
+| 4 | nondegenerate bimatrix game; support enumeration; best-response polytope; completely labeled pair | trò chơi hai ma trận không suy biến; liệt kê giá; đa diện phản ứng tốt nhất; cặp đủ nhãn |
+| 4 | Lemke-Howson algorithm; END-OF-LINE; PPAD; ε-Nash equilibrium | thuật toán Lemke-Howson; bài toán END-OF-LINE; lớp PPAD; ε-cân bằng Nash |
+| 5 | extensive game; terminal history; game with perfect information; backward induction; subgame | trò chơi dạng mở rộng; lịch sử kết thúc; trò chơi thông tin hoàn hảo; quy nạp lùi; trò chơi con |
+| 5 | subgame perfect equilibrium; one-shot deviation principle; information set; perfect recall; behavior strategy | cân bằng hoàn hảo trò chơi con; nguyên lý lệch một bước; tập thông tin; nhớ hoàn hảo; chiến lược hành vi |
+| 5 | Kuhn's theorem; sequence form; realization plan; bargaining by alternating offers | định lý Kuhn; dạng dãy; kế hoạch hiện thực hóa; mặc cả bằng đề nghị luân phiên |
+| 5 | perfect equilibrium; sequential equilibrium; centipede game; ultimatum game | cân bằng hoàn hảo; cân bằng tuần tự; trò chơi con rết; trò chơi tối hậu thư |
+| 6 | Bayesian game; type; common prior; Bayes-Nash equilibrium; knowledge operator | trò chơi Bayes; kiểu; tiên nghiệm chung; cân bằng Bayes-Nash; toán tử tri thức |
+| 6 | common knowledge; agreement theorem; second-price auction; first-price auction; purification | tri thức chung; định lý đồng thuận; đấu giá giá thứ hai; đấu giá giá thứ nhất; phép làm thuần |
+| 6 | global game; signaling game; perfect Bayesian equilibrium; separating equilibrium; pooling equilibrium | trò chơi toàn cục; trò chơi phát tín hiệu; cân bằng Bayes hoàn hảo; cân bằng tách; cân bằng gộp |
+| 7 | repeated game; minmax payoff; individually rational payoff; feasible payoff; grim trigger | trò chơi lặp; lợi ích minmax; lợi ích hợp lý cá nhân; lợi ích khả thi; chiến lược trừng phạt vĩnh viễn |
+| 7 | tit for tat; public randomization; folk theorem; enforceable payoff | ăn miếng trả miếng; ngẫu nhiên hóa công khai; định lý dân gian; lợi ích cưỡng chế được |
+| 7 | self-generating set; game with incomplete information on one side; concavification; nonrevealing strategy | tập tự sinh; trò chơi thông tin không đầy đủ một phía; phép lõm hóa; chiến lược không tiết lộ |
+| 8 | correlated equilibrium; coarse correlated equilibrium; external regret; swap regret; Hedge | cân bằng tương quan; cân bằng tương quan thô; độ hối tiếc ngoài; độ hối tiếc hoán đổi; thuật toán Hedge |
+| 8 | no-regret algorithm; game with vector payoffs; approachable set; Blackwell's approachability theorem; regret matching | thuật toán không hối tiếc; trò chơi có lợi ích vectơ; tập tiếp cận được; định lý tiếp cận Blackwell; khớp hối tiếc |
+| 9 | cooperative game; characteristic function of a game; imputation; core; balanced collection | trò chơi hợp tác; hàm đặc trưng của trò chơi; phương án chia hợp lý; lõi; họ cân bằng |
+| 9 | Bondareva-Shapley theorem; convex game; marginal vector; Shapley value | định lý Bondareva-Shapley; trò chơi lồi; vectơ biên tế; giá trị Shapley |
+| 9 | unanimity game; simple game; Shapley-Shubik index; nucleolus | trò chơi nhất trí; trò chơi đơn giản; chỉ số Shapley-Shubik; hạch nhân |
+| 9 | estate problem; Nash bargaining solution; Kalai-Smorodinsky solution; assignment game | bài toán chia di sản; nghiệm mặc cả Nash; nghiệm Kalai-Smorodinsky; trò chơi phân công |
+| 9 | housing market; top trading cycles; proportional division; envy-free division | thị trường nhà ở; các chu trình trao đổi hàng đầu; phân chia tỉ lệ; phân chia không ghen tị |
+| 10 | preference profile; social welfare function; social choice function; majority rule; May's theorem | hồ sơ ưu tiên; hàm phúc lợi xã hội; hàm lựa chọn xã hội; quy tắc đa số; định lý May |
+| 10 | plurality rule; Borda count; Condorcet winner; Kemeny's rule | quy tắc đa số tương đối; phương pháp đếm Borda; người thắng Condorcet; quy tắc Kemeny |
+| 10 | independence of irrelevant alternatives; dictatorship; Arrow's impossibility theorem; single-peaked preferences | tính độc lập với các phương án không liên quan; chế độ độc tài; định lý bất khả Arrow; thứ tự ưu tiên một đỉnh |
+| 10 | median voter theorem; strategyproof; Gibbard-Satterthwaite theorem; Condorcet's jury theorem | định lý cử tri trung vị; chống thao túng; định lý Gibbard-Satterthwaite; định lý bồi thẩm đoàn Condorcet |
+| 11 | evolutionarily stable strategy; invasion barrier; replicator equation; folk theorem of evolutionary game theory; hawk-dove game | chiến lược ổn định tiến hóa; ngưỡng xâm nhập; phương trình nhân bản; định lý dân gian của lý thuyết trò chơi tiến hóa; trò chơi diều hâu-bồ câu |
+| 11 | rock, paper, scissors; two-population replicator equation; fundamental theorem of natural selection; best response dynamics; Brown-von Neumann-Nash dynamics | kéo, búa, bao; phương trình nhân bản hai quần thể; định lý cơ bản của chọn lọc tự nhiên; động lực phản ứng tốt nhất; động lực Brown-von Neumann-Nash |
+| 12 | exchange economy; endowment; preference relation; monotone preference; convex preference | nền kinh tế trao đổi; lượng hàng ban đầu; quan hệ ưu tiên; ưu tiên đơn điệu; ưu tiên lồi |
+| 12 | locally nonsatiated preference; utility function; budget set; demand correspondence; excess demand | ưu tiên không bão hòa địa phương; hàm thỏa dụng; tập ngân sách; ánh xạ cầu; cầu dư |
+| 12 | Walras's law; Walrasian equilibrium; Gale-Nikaido-Debreu lemma; Arrow-Debreu theorem | định luật Walras; cân bằng Walras; bổ đề Gale-Nikaido-Debreu; định lý Arrow-Debreu |
+| 12 | production economy; abstract economy; Pareto optimal allocation; first welfare theorem | nền kinh tế có sản xuất; nền kinh tế trừu tượng; phân bổ tối ưu Pareto; định lý phúc lợi thứ nhất |
+| 12 | second welfare theorem; core of an economy; gross substitutes; tâtonnement | định lý phúc lợi thứ hai; lõi của nền kinh tế; tính thay thế gộp; quá trình dò giá |
+| 12 | Sonnenschein-Mantel-Debreu theorem; Fisher market; Eisenberg-Gale program; Edgeworth box | định lý Sonnenschein-Mantel-Debreu; thị trường Fisher; bài toán quy hoạch Eisenberg-Gale; hộp Edgeworth |

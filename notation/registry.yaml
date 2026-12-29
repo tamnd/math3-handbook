@@ -1471,6 +1471,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the standard deviation of the i-th date, as \sigma_i'
         concept: inverse-variance-weighted-mean
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the map that adds the letter x to a reduced word and reduces, as \sigma_x'
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -3323,6 +3325,8 @@ symbols:
       - scope: G14/12-chow-groups
         meaning: 'the degree of a zero-cycle on a proper scheme over a field; for a subscheme of a projective space, the degree from its Hilbert polynomial'
         concept: degree-of-zero-cycle
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the degree of a map f of the circle type to itself, the winding number of the image of loop'
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -8232,6 +8236,8 @@ symbols:
         meaning: the velocity field of a transport equation
       - scope: P6/10-stochastic-control
         meaning: 'the drift of a controlled diffusion, as b(x, u), and the coefficient of the control in the regulator'
+      - scope: F12/02-mesopotamia-and-egypt
+        meaning: the short side of a row of Plimpton 322
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -12484,6 +12490,8 @@ symbols:
     local:
       - scope: P5/05-source-coding
         meaning: 'the length of the code word of the letter x, as \ell_x'
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the loop of the bouquet W_A for an element a of A, as \ell_a'
   # N6 Measure, Chapter 11
   - latex: 'S^{n-1}'
     meaning: the unit sphere of R^n, the vectors of length 1
@@ -15072,6 +15080,8 @@ symbols:
         meaning: 'the number of layers of the hypertree of SLH-DSA; also the number of low bits of t that ML-DSA drops'
       - scope: N24/11-index-theorems
         meaning: 'the function a - b of a singular integral equation'
+      - scope: F12/02-mesopotamia-and-egypt
+        meaning: the diagonal of a row of Plimpton 322
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -15466,6 +15476,8 @@ symbols:
         meaning: the length of a box
       - scope: P7/08-minimax-bounds
         meaning: 'the largest integer that is strictly smaller than \beta'
+      - scope: F12/02-mesopotamia-and-egypt
+        meaning: the long side of a row of Plimpton 322
   - latex: '\mathbb{I}'
     meaning: the inertia tensor of a rigid body about the fixed point, in the body frame
     concept: inertia-tensor
@@ -19270,6 +19282,8 @@ symbols:
       - scope: C17/11-self-concordant-barriers
         meaning: 'the Minkowski function of the set Q at the point x, as \pi_x(y), the infimum of the t > 0 with x + (y - x)/t in Q'
         concept: minkowski-functional
+      - scope: F11
+        meaning: 'the k-th homotopy group of a pointed type, the set truncation of its k-fold loop type, as \pi_k(A, a)'
   # F9 Forcing, Chapter 1
   - latex: '\varphi^M'
     meaning: the relativization of a formula \varphi to a class M, with all quantifiers bounded by M
@@ -19691,6 +19705,9 @@ symbols:
     meaning: the short formula for the input x
     concept: cook-levin-theorem
     volume: D14
+    local:
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the equivalence from x = x to \mathbb{Z} at a point x of the circle type'
   - latex: 'U_A'
     meaning: the tally set for the set A, the words 1^{m(x)} for x in A
     concept: tally-set
@@ -21821,6 +21838,9 @@ symbols:
     meaning: 'the Christoffel function of a measure, the least square norm of a polynomial of a degree less than n with the value 1 at a point'
     concept: christoffel-function
     volume: N23
+    local:
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the path from \Omega^{n+1}(A, a) to \Omega(\Omega^n(A, a)) in the type of pointed types'
   - latex: 'w_\varepsilon'
     meaning: 'the weights x^{-\ln x} (1 + \varepsilon \sin(2\pi \ln x)) of Stieltjes, which have the same moments'
     volume: N23
@@ -23681,3 +23701,76 @@ symbols:
     meaning: '1 if x = y and 0 otherwise, the equality function EQ(x, y) of two strings'
     concept: fingerprinting-for-equality
     volume: D15
+  # F12 History of Mathematics, Chapter 2
+  - latex: 'd_k, \dots, d_0; e_1, \dots, e_m'
+    meaning: 'a number in base sixty, with a semicolon after the units place'
+    concept: sexagesimal-place-value
+    volume: F12
+  # F11 Homotopy Type Theory, Chapter 7
+  - latex: '\lVert A \rVert_n'
+    meaning: 'the $n$-truncation of A'
+    concept: n-truncation
+    volume: F11
+  - latex: '\lvert a \rvert_n'
+    meaning: 'the point of \lVert A \rVert_n for a : A'
+    concept: n-truncation
+    volume: F11
+  - latex: '\exists_{x : A} P(x)'
+    meaning: 'there merely is an x : A with P(x), the type \lVert \sum_{x : A} P(x) \rVert'
+    concept: mere-existence
+    volume: F11
+  - latex: 'A \lor B'
+    meaning: 'merely A or B, the type \lVert A + B \rVert'
+    concept: propositional-truncation
+    volume: F11
+  - latex: '\mathrm{AC}_{i, j}'
+    meaning: 'the axiom of choice for sets of \mathcal{U}_i and families of sets of \mathcal{U}_j'
+    concept: axiom-of-choice
+    volume: F11
+  - latex: '\mathrm{isConn}_n(A)'
+    meaning: 'the proposition that A is n-connected, \mathrm{isContr}(\lVert A \rVert_n)'
+    concept: connected-type
+    volume: F11
+  - latex: '\mathrm{im}_n(f)'
+    meaning: 'the $n$-image of f, with the maps h_f : A \to \mathrm{im}_n(f) and g_f : \mathrm{im}_n(f) \to B'
+    concept: n-image
+    volume: F11
+  - latex: '\mathrm{im}(f)'
+    meaning: 'the image of f, the (-1)-image \mathrm{im}_{-1}(f)'
+    concept: n-image
+    volume: F11
+  - latex: '\mathrm{Fact}_n(f)'
+    meaning: 'the type of factorizations of f into an n-connected and an n-truncated map'
+    concept: connected-map
+    volume: F11
+  - latex: 'A / R'
+    meaning: 'the set quotient of A by R'
+    concept: set-quotient-of-type
+    volume: F11
+  # F11 Homotopy Type Theory, Chapter 8
+  - latex: '\mathrm{code}'
+    meaning: 'the universal cover of the circle type, the family over the circle with fiber Z and transport succ along loop'
+    concept: universal-cover-of-circle
+    volume: F11
+  - latex: '\mathrm{wind}(.)'
+    meaning: 'the winding number of a loop of the circle type'
+    concept: winding-number-of-loop
+    volume: F11
+  - latex: 'W_A'
+    meaning: 'the bouquet of circles on a type A, the coequalizer of two copies of the map from A to 1'
+    volume: F11
+  - latex: '\mathrm{Red}(.)'
+    meaning: 'the set of reduced words in the letters a^+ and a^- for a : A'
+    volume: F11
+  - latex: 'p^z'
+    meaning: 'the power of a loop p to an integer z'
+    volume: F11
+  - latex: '\mathrm{encode}'
+    meaning: 'the map from base = x to code(x) that transports zero along a path'
+    volume: F11
+  - latex: '\mathrm{decode}'
+    meaning: 'the map from code(x) to base = x that sends z at base to loop^z'
+    volume: F11
+  - latex: '\mathrm{pt}'
+    meaning: 'the point of the bouquet W_A'
+    volume: F11

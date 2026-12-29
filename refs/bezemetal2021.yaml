@@ -1,0 +1,14 @@
+key: bezemetal2021
+type: article
+authors: [Marc Bezem, Ulrik Buchholtz, Daniel R. Grayson, Michael Shulman]
+last_names: [Bezem, Buchholtz, Grayson, Shulman]
+title: Construction of the circle in UniMath
+venue: Journal of Pure and Applied Algebra
+volume: 225
+number: 10
+pages: "106687"
+year: 2021
+doi: 10.1016/j.jpaa.2021.106687
+url: https://arxiv.org/abs/1910.01856
+open: true
+note: Shows that the type of Z-torsors has the dependent universal property of the circle. The construction uses univalence and propositional truncation, and no higher inductive types.
