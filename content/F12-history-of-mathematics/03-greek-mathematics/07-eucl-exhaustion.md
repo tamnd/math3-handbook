@@ -51,6 +51,8 @@ Suppose that $C(r) < q\, C(s)$, and put $S = C(r)/q$, so $S < C(s)$. Choose $k$ 
 Suppose that $C(r) > q\, C(s)$. Then $C(s) < C(r)/q = (s^2/r^2)\, C(r)$. This is the first case with $r$ and $s$ exchanged, so it is also impossible. So $C(r) = q\, C(s)$, which is @eq:eucl-xii2.
 :::
 
+Heath calls this pattern of proof the **method of exhaustion**, and he names it as the main feature of Book XII [@heath1908, vol. III, p. 365]. The inscribed polygons exhaust the circle: X.1 makes the part left over less than any given area, and two contradictions exclude "less" and "greater". Heath adds that the discovery of the method is attributed to Eudoxus, mainly on the evidence of Archimedes.
+
 Euclid's proof has the same two cases. In the first he assumes an area $S$ with the square on one diameter to the square on the other as the first circle to $S$. Heath points out that this assumes a fourth proportional to three areas. He reports Simson's view that it is enough that such an area can exist, though no construction gives it. Euclid then reduces the second case to the first, as we did (p. 375).
 
 ::: example ex:eucl-polygons (The polygons for radius 1)

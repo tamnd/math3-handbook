@@ -519,6 +519,8 @@ symbols:
       - scope: F13/12-beyond-predicativity
         meaning: 'the set of the ordinals that are built for \alpha from 0 and \Omega with sums, powers of \omega and values of \psi, as C(\alpha)'
         concept: collapsing-function
+      - scope: F12/03-greek-mathematics
+        meaning: 'the area of a circle of radius r'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -2912,6 +2914,8 @@ symbols:
         meaning: 'the bound of a cheapest one-tree for the prices p of the vertices, as L(p)'
       - scope: C17/04-fenchel-rockafellar
         meaning: 'the Lagrangian of a problem with a cone constraint, as L(x, y) = f(x) + \langle G(x), y \rangle'
+      - scope: F12/03-greek-mathematics
+        meaning: 'the fractions m/n with mb < na'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -12844,6 +12848,8 @@ symbols:
         meaning: 'the least mean share of differing places over the couplings of two laws of blocks of length n, as d_n(\mu, \nu)'
       - scope: T8/03-liouville-e-pi
         meaning: 'the least common multiple of 1, ..., n'
+      - scope: F12/03-greek-mathematics
+        meaning: 'the diagonal numbers'
   - latex: 'h_T'
     meaning: the smoothing density
     volume: P3

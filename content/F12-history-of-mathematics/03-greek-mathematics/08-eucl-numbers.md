@@ -2,7 +2,7 @@
 title: Numbers in the Elements
 ---
 
-Books VII to IX of the Elements are about whole numbers. A number is a multitude of units, and one number "measures" another if it divides it. Book VII opens with anthyphairesis (@sec:eucl-anthyphairesis), and Book IX ends with two results that are still taught: there are more primes than any given list, and a rule that makes perfect numbers.
+Books VII to IX of the Elements are about whole numbers. A number is a multitude of units, and one number "measures" another if it divides it. Book VII opens with anthyphairesis (@sec:eucl-anthyphairesis). Book IX ends with two results that are still taught: there are more primes than any given list, and a rule makes perfect numbers.
 
 ## More primes than any given multitude
 
