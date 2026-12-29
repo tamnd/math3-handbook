@@ -1,0 +1,14 @@
+key: pataki2013
+type: chapter
+authors: [Gábor Pataki]
+title: "Strong Duality in Conic Linear Programming: Facial Reduction and Extended Duals"
+booktitle: Computational and Analytical Mathematics
+series: Springer Proceedings in Mathematics & Statistics
+publisher: Springer
+year: 2013
+pages: 613-634
+isbn: 9781461476207
+doi: 10.1007/978-1-4614-7621-4_28
+arxiv: "1301.7717"
+open: true
+note: "A short account of facial reduction and of extended duals for conic linear programs, with the bound on the number of steps by the longest chain of faces and the extended dual of Ramana type for semidefinite programs. Opened in the arXiv version."

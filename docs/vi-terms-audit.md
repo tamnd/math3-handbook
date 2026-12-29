@@ -7268,7 +7268,7 @@ Words that need a choice:
 | edge path; diameter of a polyhedron | đường đi theo cạnh; đường kính của tập đa diện |
 | bit size; relaxation | độ dài bit; nới lỏng |
 | slack; slack vector | phần bù; vectơ bù, as in C4 |
-| strict point (a feasible point in the interior) | điểm chấp nhận được ngặt |
+| strict point; strictly feasible point (of a program) | điểm ngặt; điểm chấp nhận được ngặt |
 | slice; shadow; lift | lát cắt; bóng; phép nâng |
 | weak infeasibility; strong infeasibility | vô nghiệm yếu; vô nghiệm mạnh |
 | certificate | chứng chỉ, as in C4 and D12 |
@@ -7344,8 +7344,13 @@ Terms that the plan homes, by chapter.
 | 8 | idempotent; spin factor; Jordan-isomorphic; spectral function | phần tử lũy đẳng; nhân tử spin; đẳng cấu Jordan; hàm phổ |
 | 9 | conic duality theorem; weakly infeasible system; minimal face; facially exposed cone | định lý đối ngẫu nón; hệ vô nghiệm yếu; mặt tối thiểu; nón có mọi mặt lộ |
 | 9 | nice cone; exposing vector; facial reduction; singularity degree | nón đẹp; vectơ làm lộ mặt; phép rút gọn mặt; bậc kỳ dị |
-| 10 | hyperbolic polynomial; hyperbolicity cone; derivative cone | đa thức hypebolic; nón hypebolic; nón đạo hàm |
-| 10 | determinantal representation; generalized Lax conjecture; hyperbolic program | biểu diễn định thức; giả thuyết Lax tổng quát; quy hoạch hypebolic |
+| 9 | duality gap; infeasible (a system); infeasible (a program) | khe đối ngẫu; vô nghiệm; không có điểm chấp nhận được |
+| 9 | value cone; reduced dual; extended dual; Ramana's dual | nón giá trị; quy hoạch đối ngẫu rút gọn; đối ngẫu mở rộng; đối ngẫu Ramana |
+| 9 | chain (of faces); chain system; error bound; residual | xích (các mặt); hệ xích; chặn sai số; phần dư |
+| 9 | partial matrix; matrix completion; chordal graph | ma trận bộ phận; hoàn thiện ma trận; đồ thị dây cung |
+| 9 | doubly exponential; semidefinite feasibility problem | mũ kép; bài toán quyết định tính chấp nhận được của hệ nửa xác định |
+| 10 | hyperbolic polynomial; hyperbolicity cone; derivative cone | đa thức hyperbolic; nón hyperbolic; nón đạo hàm |
+| 10 | determinantal representation; generalized Lax conjecture; hyperbolic program | biểu diễn định thức; giả thuyết Lax tổng quát; quy hoạch hyperbolic |
 | 11 | local norm; Dikin ellipsoid; self-concordant barrier; barrier parameter | chuẩn địa phương; ellipsoid Dikin; hàm chắn tự tương hợp; tham số của hàm chắn |
 | 11 | analytic centre; logarithmically homogeneous barrier; conjugate barrier | tâm giải tích; hàm chắn thuần nhất lôgarit; hàm chắn liên hợp |
 | 11 | universal barrier; entropic barrier | hàm chắn phổ dụng; hàm chắn entropy |

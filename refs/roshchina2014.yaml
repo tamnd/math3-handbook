@@ -1,0 +1,13 @@
+key: roshchina2014
+type: article
+authors: [Vera Roshchina]
+title: Facially Exposed Cones Are Not Always Nice
+journal: SIAM Journal on Optimization
+volume: 24
+number: 1
+year: 2014
+pages: 257-268
+doi: 10.1137/130922069
+arxiv: "1301.1000"
+open: true
+note: "Proves that each facially exposed closed convex cone in three dimensions is nice, and builds a facially exposed cone in four dimensions that is not nice. Opened in the arXiv version."

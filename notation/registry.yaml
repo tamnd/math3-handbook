@@ -11084,6 +11084,8 @@ symbols:
         meaning: 'the notations a such that all members of K(a) are in W'
       - scope: A15/11-cfsg-classification
         meaning: 'the Monster'
+      - scope: C17/09-conic-duality
+        meaning: 'the value cone of a conic program, the points (A x, \langle c, x \rangle + s) with x \in K and s \ge 0'
       - scope: D15/03-randomized-hashing
         meaning: 'the bound n + \varepsilon(u - n) on the size of Q(w)'
   - latex: '\hat{A}'
@@ -21556,6 +21558,9 @@ symbols:
   - latex: 'd_F'
     meaning: 'the code of a finite set F of points, the tuple of the coefficients of G_F'
     volume: F8
+    local:
+      - scope: C17/09-conic-duality
+        meaning: 'the value of the dual of a conic program over the dual of the minimal face'
   # F8 Model Theory, Chapter 7
   - latex: '\operatorname{tp}(.)'
     meaning: 'the complete type of a tuple b over a set A, as \operatorname{tp}(b/A)'
@@ -22785,6 +22790,18 @@ symbols:
   - latex: 'K_{\exp}'
     meaning: 'the exponential cone, the closure of the set of the (x, y, z) with y > 0 and y e^{x/y} \le z'
     concept: exponential-cone
+    volume: C17
+  # C17 Convex Analysis, Chapter 9
+  - latex: '\operatorname{face}(.)'
+    meaning: 'the minimal face of a cone K that contains a convex set S, as \operatorname{face}(S, K)'
+    concept: minimal-face-of-cone
+    volume: C17
+  - latex: '\mathcal{F}_L'
+    meaning: 'the face of the positive semidefinite cone of the matrices whose range lies in the subspace L'
+    concept: minimal-face-of-cone
+    volume: C17
+  - latex: 'd_R'
+    meaning: 'the value of the dual of Ramana of a semidefinite program'
     volume: C17
   # F10 Topos Theory, Chapter 1
   - latex: 'f_!'
