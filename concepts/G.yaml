@@ -1674,6 +1674,7 @@
     vi: []
   home: G2/08-projective-plane/05-rpp-desargues-pappus
   prerequisites: [projective-plane, field]
+  first_met: G24/12-pascal-feuerbach/01-pbf-pascal
 # G2 Classical Geometry, Chapter 10: The hyperboloid model and the Lorentz group.
 - id: lorentz-form
   term:
@@ -2158,6 +2159,7 @@
     vi: []
   home: G2/09-projective-maps/06-pmap-pascal
   prerequisites: [projective-conic]
+  first_met: G24/12-pascal-feuerbach/01-pbf-pascal
 
 # G2 Classical Geometry, Chapter 2: Isometries of the plane.
 # euclidean-isometry is the isometry of the Euclidean plane; N3 homes isometry of metric spaces, which is not in the closure of G2.
@@ -3340,6 +3342,7 @@
     en: [circle inversion]
     vi: []
   home: G2/11-disc-half-plane/01-pdh-inversion
+  first_met: G24/10-circle-inversion/01-ivc-map
   prerequisites: [circle, complex-plane]
 - id: generalized-circle
   term:
@@ -14622,6 +14625,25 @@
     vi: [các tứ giác điều hòa]
   home: G24/11-poles-polars/03-plh-quadrilateral
   prerequisites: [cyclic-quadrilateral, projective-cross-ratio, harmonic-quadruple]
+# G24 Olympiad Geometry, Chapter 12: Pascal, Brianchon and Feuerbach.
+- id: brianchon-theorem
+  term:
+    en: Brianchon's theorem
+    vi: định lý Brianchon
+  forms:
+    en: [theorem of Brianchon]
+    vi: []
+  home: G24/12-pascal-feuerbach/02-pbf-brianchon
+  prerequisites: [pascal-theorem, pole-and-polar, tangent-to-circle]
+- id: feuerbach-point
+  term:
+    en: Feuerbach point
+    vi: điểm Feuerbach
+  forms:
+    en: [Feuerbach points]
+    vi: []
+  home: G24/12-pascal-feuerbach/03-pbf-feuerbach
+  prerequisites: [nine-point-circle, incircle, excircle]
 
 # G26 Convex Geometry, Chapter 1: The theorems of Carathéodory, Radon and Helly.
 
@@ -15212,6 +15234,161 @@
   home: G26/06-mixed-volumes/09-mixv-smooth
   prerequisites: [determinant, mixed-volume]
   mathlib: none
+- id: alexandrov-fenchel-inequality
+  term:
+    en: Alexandrov-Fenchel inequality
+    vi: bất đẳng thức Alexandrov-Fenchel
+  forms:
+    en: [Alexandrov-Fenchel inequalities]
+    vi: [các bất đẳng thức Alexandrov-Fenchel]
+  home: G26/07-alexandrov-fenchel/01-alfe-opening
+  prerequisites: [mixed-volume, minkowski-first-inequality]
+  mathlib: none
+- id: hyperbolic-quadratic-form
+  term:
+    en: quadratic form with one positive direction
+    vi: dạng toàn phương có một hướng dương
+  forms:
+    en: [quadratic forms with one positive direction, form with one positive direction, forms with one positive direction]
+    vi: [các dạng toàn phương có một hướng dương]
+  home: G26/07-alexandrov-fenchel/02-alfe-forms
+  prerequisites: [bilinear-form, quadratic-form, eigenvalue]
+  mathlib: none
+- id: log-concave-sequence
+  term:
+    en: log-concave sequence
+    vi: dãy lõm loga
+  forms:
+    en: [log-concave sequences]
+    vi: [các dãy lõm loga]
+  home: G26/07-alexandrov-fenchel/05-alfe-general
+  prerequisites: [sequence, logarithm]
+  mathlib: none
+- id: surface-area-of-convex-body
+  term:
+    en: surface area of a convex body
+    vi: diện tích mặt của vật thể lồi
+  forms:
+    en: [surface areas of convex bodies]
+    vi: [các diện tích mặt của vật thể lồi]
+  home: G26/08-isoperimetric/02-isym-surface
+  prerequisites: [quermassintegral, minkowski-content, hausdorff-measure]
+  mathlib: none
+- id: isoperimetric-deficit
+  term:
+    en: isoperimetric deficit
+    vi: độ hụt đẳng chu
+  forms:
+    en: [isoperimetric deficits]
+    vi: [các độ hụt đẳng chu]
+  home: G26/08-isoperimetric/03-isym-theorem
+  prerequisites: [surface-area-of-convex-body, isoperimetric-inequality]
+  mathlib: none
+- id: inradius
+  term:
+    en: inradius
+    vi: bán kính nội tiếp
+  forms:
+    en: [inradii]
+    vi: [các bán kính nội tiếp]
+  home: G26/08-isoperimetric/04-isym-steiner
+  prerequisites: [convex-body]
+  mathlib: none
+- id: circumradius
+  term:
+    en: circumradius
+    vi: bán kính ngoại tiếp
+  forms:
+    en: [circumradii]
+    vi: [các bán kính ngoại tiếp]
+  home: G26/08-isoperimetric/04-isym-steiner
+  prerequisites: [convex-body]
+  mathlib: none
+- id: urysohn-inequality
+  term:
+    en: "Urysohn's inequality"
+    vi: bất đẳng thức Urysohn
+  home: G26/08-isoperimetric/05-isym-width
+  prerequisites: [mean-width, isoperimetric-inequality]
+  mathlib: none
+- id: bonnesen-inequality
+  term:
+    en: "Bonnesen's inequality"
+    vi: bất đẳng thức Bonnesen
+  home: G26/08-isoperimetric/06-isym-bonnesen
+  prerequisites: [isoperimetric-inequality, inradius, circumradius]
+  mathlib: none
+- id: fraenkel-asymmetry
+  term:
+    en: Fraenkel asymmetry
+    vi: độ bất đối xứng Fraenkel
+  home: G26/08-isoperimetric/08-isym-stability
+  prerequisites: [lebesgue-measure, isoperimetric-inequality]
+  mathlib: none
+# G26 Convex Geometry, Chapter 9: John's theorem.
+- id: john-ellipsoid
+  term:
+    en: John ellipsoid
+    vi: ellipsoid John
+  forms:
+    en: [John ellipsoids]
+    vi: [các ellipsoid John]
+  home: G26/09-john-ellipsoid/02-jhne-ellipsoid
+  prerequisites: [ellipsoid, convex-body, determinant]
+- id: lowner-ellipsoid
+  term:
+    en: Löwner ellipsoid
+    vi: ellipsoid Löwner
+  forms:
+    en: [Löwner ellipsoids]
+    vi: [các ellipsoid Löwner]
+  home: G26/09-john-ellipsoid/02-jhne-ellipsoid
+  prerequisites: [ellipsoid, convex-body, determinant]
+- id: john-decomposition
+  term:
+    en: John decomposition of the identity
+    vi: phân tích John của ánh xạ đồng nhất
+  forms:
+    en: [John decomposition, John decompositions]
+    vi: [phân tích John]
+  home: G26/09-john-ellipsoid/03-jhne-john
+  prerequisites: [john-ellipsoid, identity-matrix]
+- id: banach-mazur-distance
+  term:
+    en: Banach-Mazur distance
+    vi: khoảng cách Banach-Mazur
+  forms:
+    en: []
+    vi: []
+  home: G26/09-john-ellipsoid/04-jhne-distance
+  prerequisites: [convex-body, linear-map, normed-space]
+- id: brascamp-lieb-inequality
+  term:
+    en: geometric Brascamp-Lieb inequality
+    vi: bất đẳng thức Brascamp-Lieb hình học
+  forms:
+    en: [Brascamp-Lieb inequality]
+    vi: [bất đẳng thức Brascamp-Lieb]
+  home: G26/09-john-ellipsoid/05-jhne-brascamp-lieb
+  prerequisites: [john-decomposition, lebesgue-integral, holder-inequality]
+- id: volume-ratio
+  term:
+    en: volume ratio
+    vi: tỉ số thể tích
+  forms:
+    en: [volume ratios]
+    vi: []
+  home: G26/09-john-ellipsoid/06-jhne-ratio
+  prerequisites: [john-ellipsoid, volume]
+- id: reverse-isoperimetric-inequality
+  term:
+    en: reverse isoperimetric inequality
+    vi: bất đẳng thức đẳng chu ngược
+  forms:
+    en: []
+    vi: []
+  home: G26/09-john-ellipsoid/06-jhne-ratio
+  prerequisites: [isoperimetric-inequality, volume-ratio, surface-area]
 - id: surface-area-measure
   term:
     en: surface area measure

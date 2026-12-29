@@ -1,0 +1,5 @@
+title: "Boolean algebras and Stone duality"
+budget: 26
+concepts: [zero-dimensional-space, clopen-algebra, stone-space, stone-duality, free-boolean-algebra, extremally-disconnected-space]
+figures: [a14-stn-opening, a14-stn-quasi, a14-stn-cantor, a14-stn-basis, a14-stn-maps, a14-stn-square, a14-stn-free, a14-stn-back-and-forth, a14-stn-dictionary]
+sources: [burrissankappanavar1981, stone1938, gehrkegrigorieffpin2008, mathlib2026]

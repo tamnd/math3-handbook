@@ -1,0 +1,11 @@
+key: oeisa000372
+type: web
+authors: [The OEIS Foundation]
+last_names: [OEIS Foundation]
+title: "A000372: Dedekind numbers"
+publisher: The On-Line Encyclopedia of Integer Sequences
+year: 2026
+url: https://oeis.org/A000372
+accessed: 2026-12-29
+open: true
+note: Gives D(0) to D(9), from 2, 3, 6, 20, 168, 7581, 7828354, and names the other meanings, as monotone Boolean functions, antichains of subsets and the free distributive lattice.

@@ -1,0 +1,24 @@
+code: A14
+title: Dàn và đại số phổ dụng
+slug: lattices-universal-algebra
+level: graduate
+budget: 400
+prerequisites: [A4, F2, G1]
+lean_lib: A14
+chapters:
+  - 01-lattices-and-closure
+  - 02-modular-distributive-lattices
+  - 03-boolean-algebras-stone-duality
+  - 04-priestley-duality
+  - 05-ordered-groups-holder
+  - 06-algebras-and-congruences
+  - 07-free-algebras-hsp
+  - 08-malcev-conditions
+  - 09-congruence-distributivity-jonsson
+  - 10-clones-polymorphisms
+  - 11-pol-inv-galois
+  - 12-post-lattice
+source: content/A14-lattices-universal-algebra/volume.yaml
+source_hash: "ff0685c3"
+translator: agent
+reviewed_by: ""

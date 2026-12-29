@@ -9,7 +9,16 @@ chapters:
   - 01-martin-lof-type-theory
   - 02-paths-and-groupoid-laws
   - 03-equivalences-and-contractible-types
+  - 04-univalence-and-function-extensionality
+  - 05-n-types-hierarchy
+  - 06-higher-inductive-types
+  - 07-truncations-and-images
+  - 08-circle-fundamental-group
+  - 09-covering-types-hopf-fibration
+  - 10-freudenthal-suspension
+  - 11-structure-identity-principle
+  - 12-type-theory-and-lean
 source: content/F11-homotopy-type-theory/volume.yaml
-source_hash: "65563946"
+source_hash: "c2149407"
 translator: agent
 reviewed_by: ""

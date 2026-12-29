@@ -2,7 +2,7 @@ code: C17
 title: Giải tích lồi
 slug: convex-analysis
 level: graduate
-budget: 450
+budget: 477
 prerequisites: [C4, N7]
 lean_lib: C17
 chapters:
@@ -13,7 +13,12 @@ chapters:
   - 05-monotone-operators
   - 06-variational-analysis
   - 07-polyhedra-complexity
+  - 08-conic-programs
+  - 09-conic-duality
+  - 10-hyperbolic-polynomials
+  - 11-self-concordant-barriers
+  - 12-path-following
 source: content/C17-convex-analysis/volume.yaml
-source_hash: "34f8803c"
+source_hash: "a18ad70e"
 translator: agent
 reviewed_by: ""

@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-ocx-ranks.py in Vietnamese.
+alt:
+  d13-ocx-ranks: "Hai hàng, mỗi hàng bốn điểm. Hàng dưới gồm các tập 1, 2, 3 và 4, hàng trên gồm các tập 234, 134, 124 và 123, trong đó tập không chứa i nằm trên tập i. Mười hai đoạn thẳng nối mỗi tập ở hàng dưới với ba tập ở hàng trên chứa nó."

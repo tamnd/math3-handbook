@@ -1,0 +1,12 @@
+key: yetoddmizuno1994
+type: article
+authors: [Yinyu Ye, Michael J. Todd, Shinji Mizuno]
+title: An O(√nL)-iteration homogeneous and self-dual linear programming algorithm
+journal: Mathematics of Operations Research
+volume: 19
+number: 1
+year: 1994
+pages: 53-67
+doi: 10.1287/moor.19.1.53
+open: false
+note: Embeds a linear program and its dual in one self-dual program. The method needs no assumption about feasible or interior points, and it detects infeasibility of at least one of the two programs when there is no solution.

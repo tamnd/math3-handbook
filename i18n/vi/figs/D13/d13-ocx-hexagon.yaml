@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-ocx-hexagon.py in Vietnamese.
+alt:
+  d13-ocx-hexagon: "Hai hình. Bên trái: tám tập con của tập 1, 2, 3 xếp thành bốn hàng, từ tập rỗng ở dưới cùng tới toàn bộ tập ở trên cùng, với một đường nối cho mỗi quan hệ phủ trong 12 quan hệ phủ. Bên phải: sáu tập con khác tập rỗng và khác toàn bộ tập, đặt ở các đỉnh của một lục giác theo thứ tự 1, 12, 2, 23, 3, 13. Mỗi cạnh của lục giác nối một tập một phần tử với một tập hai phần tử chứa nó."

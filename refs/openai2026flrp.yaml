@@ -1,0 +1,11 @@
+key: openai2026flrp
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "A negative solution to the finite lattice representation problem"
+series: "Preprint of September 24, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/A-Negative-Solution-to-the-Finite-Lattice-Representation-Problem-September-24-2026/paper.pdf
+open: true
+note: "Claims a finite lattice that is not the congruence lattice of a finite algebra. Not refereed."

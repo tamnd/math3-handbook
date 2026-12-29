@@ -1,0 +1,12 @@
+key: birkhoff1935
+type: article
+authors: [Garrett Birkhoff]
+title: "Abstract Linear Dependence and Lattices"
+journal: American Journal of Mathematics
+volume: 57
+number: 4
+year: 1935
+pages: 800-804
+doi: 10.2307/2371015
+open: false
+note: Links abstract linear dependence with semimodular lattices in which each element is a join of atoms.

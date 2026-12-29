@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-hash-fks.py in Vietnamese.
+alt:
+  d15-hash-fks: "Một hàng gồm sáu ô của tầng thứ nhất, đánh số từ 0 đến 5. Các mũi tên đi xuống từ các ô 0, 2, 4 và 5 tới các bảng của tầng thứ hai. Các ô 0 và 2 có mỗi ô một ngăn, chứa 15 và 4. Ô 4 có bốn ngăn, từ ngăn 0 đến ngăn 3 từ trái sang phải, với 5 trong ngăn 1 và 2 trong ngăn 2, và nhãn a bằng 1. Ô 5 có bốn ngăn, với 30 trong ngăn 0 và 18 trong ngăn 3, và nhãn a bằng 3. Các ô 1 và 3 rỗng và không có bảng thứ hai."

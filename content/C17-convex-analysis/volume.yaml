@@ -2,7 +2,7 @@ code: C17
 title: Convex Analysis
 slug: convex-analysis
 level: graduate
-budget: 450
+budget: 477
 prerequisites: [C4, N7]
 lean_lib: C17
 chapters:
@@ -13,3 +13,8 @@ chapters:
   - 05-monotone-operators
   - 06-variational-analysis
   - 07-polyhedra-complexity
+  - 08-conic-programs
+  - 09-conic-duality
+  - 10-hyperbolic-polynomials
+  - 11-self-concordant-barriers
+  - 12-path-following

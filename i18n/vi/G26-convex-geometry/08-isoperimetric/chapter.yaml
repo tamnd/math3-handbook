@@ -1,0 +1,9 @@
+title: "Bất đẳng thức đẳng chu và phép đối xứng hóa"
+budget: 30
+concepts: [surface-area-of-convex-body, isoperimetric-deficit, inradius, circumradius, urysohn-inequality, bonnesen-inequality, fraenkel-asymmetry]
+figures: [g26-isym-dido, g26-isym-solids, g26-isym-steiner, g26-isym-sequence, g26-isym-diameter, g26-isym-bonnesen, g26-isym-prism]
+sources: [vergil2026, steiner1838, lindelof1869, hurwitz1902, gage2024, cicaleseleonardi2012, fuscomaggipratelli2008, hales2001, hugweil2011, mathlib2026]
+source: content/G26-convex-geometry/08-isoperimetric/chapter.yaml
+source_hash: "bf180a60"
+translator: agent
+reviewed_by: ""
