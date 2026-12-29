@@ -10,7 +10,7 @@ This book stated its models without proofs: the model of univalence in simplicia
 
 ## F10 Topos Theory
 
-A topos is a category that behaves like the category of sets. It has an object that classifies the subobjects. The planned book F10 builds the language of toposes and their internal logic. Section 4.7 of this book proves a theorem of the same kind for types: the families over a type $A$ are the maps into $A$, so the universe classifies maps. Read Section 4.7 again before you start F10.
+A topos is a category that behaves like the category of sets. It has an object that classifies the subobjects. The book F10 builds the language of toposes and their internal logic. Section 4.7 of this book proves a theorem of the same kind for types: the families over a type $A$ are the maps into $A$, so the universe classifies maps. Read Section 4.7 again before you start F10.
 
 ## G10 Homotopy Theory
 

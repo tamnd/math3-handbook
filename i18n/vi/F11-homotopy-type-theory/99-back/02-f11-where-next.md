@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/F11-homotopy-type-theory/99-back/02-f11-where-next.md
-source_hash: "65b68ffd"
+source_hash: "a63b840a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cuốn sách này đã phát biểu các mô hình của nó mà không chứng 
 
 ## F10 Lý thuyết topos
 
-Một topos là một phạm trù có nhiều tính chất giống phạm trù các tập hợp. Nó có một vật phân loại các vật con. Cuốn sách F10, hiện còn trong dự kiến, xây dựng ngôn ngữ của các topos và lôgic nội tại của chúng. Mục 4.7 của cuốn sách này chứng minh một định lý cùng loại cho các kiểu: các họ trên một kiểu $A$ là các ánh xạ vào $A$, nên vũ trụ phân loại các ánh xạ. Hãy đọc lại Mục 4.7 trước khi bạn bắt đầu F10.
+Một topos là một phạm trù có nhiều tính chất giống phạm trù các tập hợp. Nó có một vật phân loại các vật con. Cuốn sách F10 xây dựng ngôn ngữ của các topos và lôgic nội tại của chúng. Mục 4.7 của cuốn sách này chứng minh một định lý cùng loại cho các kiểu: các họ trên một kiểu $A$ là các ánh xạ vào $A$, nên vũ trụ phân loại các ánh xạ. Hãy đọc lại Mục 4.7 trước khi bạn bắt đầu F10.
 
 ## G10 Lý thuyết đồng luân
 
