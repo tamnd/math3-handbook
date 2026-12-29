@@ -1,0 +1,6 @@
+# The labels of figs/G26/g26-alfe-spectrum.py in Vietnamese.
+'square': 'hình vuông'
+'pentagon': 'ngũ giác'
+'cube': 'hình lập phương'
+alt:
+  g26-alfe-spectrum: "Ba trục số nằm ngang từ -2 đến 1.5, trục này dưới trục kia, có nhãn hình vuông, ngũ giác và hình lập phương. Một dải được tô màu phủ khoảng từ 0 đến 1 trên cả ba trục. Hình vuông: các chấm tại 1, 0 và -1, với một vạch kép tại 0. Ngũ giác: các chấm tại 1, 0 và khoảng -1.62, với vạch kép tại 0 và tại -1.62. Hình lập phương: các chấm tại 1, 0 và -0.5, với vạch bội ba tại 0 và vạch kép tại -0.5."
