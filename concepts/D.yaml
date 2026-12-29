@@ -7645,3 +7645,48 @@
     vi: định lý Greene-Kleitman
   home: D13/01-chains-and-antichains/08-dlw-families
   prerequisites: [dilworth-theorem, mirsky-theorem]
+- id: linear-extension
+  term:
+    en: linear extension
+    vi: mở rộng tuyến tính
+  forms:
+    en: [linear extensions]
+  home: D13/02-linear-extensions/02-lnx-extensions
+  prerequisites: [partial-order, total-order]
+  mathlib: LinearExtension
+- id: ordinal-sum
+  term:
+    en: ordinal sum of posets
+    vi: tổng thứ tự
+  forms:
+    en: [ordinal sum, ordinal sums]
+  home: D13/02-linear-extensions/03-lnx-counting
+  prerequisites: [partial-order]
+- id: order-polynomial
+  term:
+    en: order polynomial
+    vi: đa thức thứ tự
+  forms:
+    en: [order polynomials]
+  home: D13/02-linear-extensions/05-lnx-order-polynomial
+  prerequisites: [partial-order, linear-extension, binomial-coefficient]
+- id: balance-constant
+  term:
+    en: balance constant
+    vi: hằng số cân bằng
+  home: D13/02-linear-extensions/06-lnx-balance
+  prerequisites: [linear-extension]
+- id: balanced-pair
+  term:
+    en: balanced pair
+    vi: cặp cân bằng
+  forms:
+    en: [balanced pairs]
+  home: D13/02-linear-extensions/06-lnx-balance
+  prerequisites: [linear-extension]
+- id: one-third-two-thirds-conjecture
+  term:
+    en: 1/3-2/3 conjecture
+    vi: giả thuyết 1/3-2/3
+  home: D13/02-linear-extensions/07-lnx-width-two
+  prerequisites: [balanced-pair, balance-constant]

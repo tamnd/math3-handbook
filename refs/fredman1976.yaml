@@ -1,0 +1,12 @@
+key: fredman1976
+type: article
+authors: [Michael L. Fredman]
+title: How good is the information theory bound in sorting?
+journal: Theoretical Computer Science
+volume: 1
+number: 4
+year: 1976
+pages: 355-361
+doi: 10.1016/0304-3975(76)90078-5
+open: false
+note: A paper of 1976 on sorting when some comparisons are known in advance.
