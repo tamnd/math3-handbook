@@ -13,10 +13,10 @@ Với một vectơ $r$, vectơ $r_+$ có các thành phần $\max(r_i, 0)$. Vậ
 ::: definition def:lpcx-hoffman (Số Hoffman) {lean="none: Mathlib chưa xây dựng các giá trị kỳ dị của các ma trận con cho cách dùng này"}
 Với $A \ne 0$, số Hoffman là
 $$ H(A) = \max \Bigl\{ \frac{1}{\sigma_{\min}(A_J)} : J \subseteq [m] \text{ khác rỗng, các hàng của } A_J \text{ độc lập} \Bigr\} , $$
-và $H(0) = 0$. Cận dưới đây là **chặn sai số Hoffman**.
+và $H(0) = 0$. Cận trong định lý ngay sau đây là **chặn sai số Hoffman**.
 :::
 
-Một hàng không không nằm trong tập độc lập nào, nên nó không làm thay đổi $H(A)$. Số này chỉ phụ thuộc vào $A$, không phụ thuộc vào $b$.
+Không tập độc lập nào chứa một hàng bằng không, nên một hàng như vậy không làm thay đổi $H(A)$. Số này chỉ phụ thuộc vào $A$, không phụ thuộc vào $b$.
 
 ::: theorem thm:lpcx-hoffman (Chặn Hoffman) {lean="none: Mathlib chưa xây dựng các giá trị kỳ dị của các ma trận con cho cách dùng này"}
 Cho $P = \{ z : A z \le b \}$ khác rỗng. Khi đó với mỗi $x \in \mathbb{R}^n$

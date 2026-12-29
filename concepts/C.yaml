@@ -8426,8 +8426,8 @@
     en: weakly infeasible system
     vi: hệ vô nghiệm yếu
   forms:
-    en: [weakly infeasible, weak infeasibility, strongly infeasible, strong infeasibility]
-    vi: [vô nghiệm yếu, vô nghiệm mạnh]
+    en: [weakly infeasible, weak infeasibility]
+    vi: [vô nghiệm yếu]
   home: C17/09-conic-duality/03-cdfr-infeasible
   prerequisites: [dual-cone, theorem-of-the-alternative]
   mathlib: none

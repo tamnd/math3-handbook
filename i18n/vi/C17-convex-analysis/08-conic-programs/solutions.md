@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C17-convex-analysis/08-conic-programs/solutions.md
-source_hash: "5b5da41c"
+source_hash: "34c754a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:cprg-abs-square
-Trong $\mathbb{L}^2$, thành phần đầu nằm trong $\mathbb{R}^1$, nên $(x, t) \in \mathbb{L}^2$ nghĩa là $\lvert x \rvert \le t$. Ngoài ra, $t - x \ge 0$ và $t + x \ge 0$ nghĩa là $-t \le x \le t$. Với khẳng định cuối, $\lVert (2 x, t - 1) \rVert^2 = 4 x^2 + (t - 1)^2$, và số này nhiều nhất là $(t + 1)^2$ khi và chỉ khi $x^2 \le t$. Nếu $(2 x, t - 1, t + 1) \in \mathbb{L}^3$, thì bình phương hai vế cho $x^2 \le t$. Ngược lại, $x^2 \le t$ cho $t + 1 > 0$, nên bất đẳng thức giữa các bình phương cho điều kiện nón.
+Trong $\mathbb{L}^2$, thành phần đầu nằm trong $\mathbb{R}^1$, nên $(x, t) \in \mathbb{L}^2$ nghĩa là $\lvert x \rvert \le t$. Ngoài ra, $t - x \ge 0$ và $t + x \ge 0$ nghĩa là $-t \le x \le t$. Với khẳng định cuối, $\lVert (2 x, t - 1) \rVert^2 = 4 x^2 + (t - 1)^2$, và số này không vượt quá $(t + 1)^2$ khi và chỉ khi $x^2 \le t$. Nếu $(2 x, t - 1, t + 1) \in \mathbb{L}^3$, thì bình phương hai vế cho $x^2 \le t$. Ngược lại, $x^2 \le t$ cho $t + 1 > 0$, nên bất đẳng thức giữa các bình phương cho điều kiện nón.
 :::
 
 ::: solution exr:cprg-dual-product
@@ -79,7 +79,7 @@ $$ 2 s + \operatorname{tr} Z \ge s \operatorname{tr} U + \operatorname{tr}(U Z) 
 :::
 
 ::: solution exr:cprg-entropy
-Với $x > 0$, $(-t, x, y) \in K_{\exp}$ nghĩa là $x e^{-t/x} \le y$, tức là $-t/x \le \log (y/x)$, tức là $t \ge x \log (x/y)$. Với $x = 0$, các điểm bao đóng của @sec:cprg-cones cho $(-t, 0, y) \in K_{\exp}$ khi và chỉ khi $-t \le 0$, và $0 \log 0 = 0$. Quy hoạch là cực tiểu hóa $t_1 + \dots + t_n$ theo $(p, t)$ với $(-t_i, p_i, q_i) \in K_{\exp}$ và $\sum_i p_i = 1$; điều kiện thuộc nón đã cho $p_i \ge 0$. Điểm $p = q$ cho giá trị $0$. Về cận, $\log s \le s - 1$ cho
+Với $x > 0$, $(-t, x, y) \in K_{\exp}$ nghĩa là $x e^{-t/x} \le y$, tức là $-t/x \le \log (y/x)$, tức là $t \ge x \log (x/y)$. Với $x = 0$, các điểm mà phép lấy bao đóng thêm vào trong @sec:cprg-cones cho $(-t, 0, y) \in K_{\exp}$ khi và chỉ khi $-t \le 0$, và $0 \log 0 = 0$. Quy hoạch là cực tiểu hóa $t_1 + \dots + t_n$ theo $(p, t)$ với $(-t_i, p_i, q_i) \in K_{\exp}$ và $\sum_i p_i = 1$; điều kiện thuộc nón đã cho $p_i \ge 0$. Điểm $p = q$ cho giá trị $0$. Về cận, $\log s \le s - 1$ cho
 $$ \sum_{p_i > 0} p_i \log \frac{q_i}{p_i} \le \sum_{p_i > 0} (q_i - p_i) \le 1 - 1 = 0 . $$
 Vậy $\sum_i p_i \log(p_i/q_i) \ge 0$, và giá trị bằng $0$.
 :::
@@ -119,7 +119,7 @@ Cả hai hình tròn đều nằm trong $\{ y \le 1 \}$, và chúng chỉ gặp 
 
 Là một mặt: cho $(1, 1)$ nằm trên đoạn mở giữa $p, q \in S$. Khi đó $p_2, q_2 \le 1$ với trung bình bằng $1$, nên $p$ và $q$ nằm trên đoạn thẳng ở trên. Vì $(1, 1)$ là đầu mút của đoạn này, $p = q = (1, 1)$.
 
-Không phải mặt lộ: cho $\langle a, z \rangle \le \beta$ trên $S$ với dấu bằng tại $(1, 1)$. Các điểm $(1 - \tau, 1)$, $0 < \tau \le 2$, cho $a_1 \ge 0$. Các điểm $(1 + \sin \theta, \cos \theta)$ của hình tròn bên phải cho $a_1 \sin \theta + a_2 (\cos \theta - 1) \le 0$. Chia cho $\sin \theta > 0$ và cho $\theta \to 0$: $a_1 \le 0$. Vậy $a_1 = 0$, và $S \cap \{ a_2 y = a_2 \}$ là cả đoạn thẳng nếu $a_2 > 0$, và là $S$ nếu $a_2 = 0$. Không tập nào trong hai tập này là $\{ (1, 1) \}$. Theo @prop:cprg-faces-exposed, $S$ không phải là phổ diện.
+Không phải mặt lộ: cho $\langle a, z \rangle \le \beta$ trên $S$ với dấu bằng tại $(1, 1)$. Các điểm $(1 - \tau, 1)$, $0 < \tau \le 2$, cho $a_1 \ge 0$. Các điểm $(1 + \sin \theta, \cos \theta)$ của hình tròn bên phải cho $a_1 \sin \theta + a_2 (\cos \theta - 1) \le 0$. Chia cho $\sin \theta > 0$ và cho $\theta \to 0$: $a_1 \le 0$. Vậy $a_1 = 0$, và $S \cap \{ a_2 y = a_2 \}$ là cả đoạn thẳng nếu $a_2 > 0$, và là $S$ nếu $a_2 = 0$. Không tập nào trong hai tập này là $\{ (1, 1) \}$. Trường hợp $a_2 < 0$ không thể xảy ra, vì $S$ có các điểm với $y < 1$. Theo @prop:cprg-faces-exposed, $S$ không phải là phổ diện.
 :::
 
 ::: solution exr:cprg-nuclear
@@ -183,7 +183,7 @@ $B_\varphi$ giữ nguyên $t^2 - u_1^2$, và $B_{-\varphi}$ là nghịch đảo 
 ::: solution exr:cprg-lorentz-transitive
 Viết $c = \cosh \varphi$ và $\sigma = \sinh \varphi$, khi đó $c^2 - \sigma^2 = 1$. Ta có $(t c - u_1 \sigma)^2 - (u_1 c - t \sigma)^2 = (t^2 - u_1^2)(c^2 - \sigma^2) = t^2 - u_1^2$. Vậy $B_\varphi$ giữ nguyên $t^2 - \lVert u \rVert^2$. Với $(u, t) \in \mathbb{L}^{n+1}$ ta có $t \ge \lvert u_1 \rvert$, nên $t$ mới bằng $t c - u_1 \sigma \ge t (c - \lvert \sigma \rvert) = t e^{-\lvert \varphi \rvert} \ge 0$. Cùng với $t^2 - \lVert u \rVert^2 \ge 0$, điều này cho $B_\varphi (u, t) \in \mathbb{L}^{n+1}$. Nhân trực tiếp cho thấy $B_{-\varphi} B_\varphi = I$, và $B_{-\varphi}$ cũng giữ nguyên nón, nên $B_\varphi \in \operatorname{Aut}(\mathbb{L}^{n+1})$.
 
-Cho $s > \lVert u \rVert$. Một ma trận trực giao $Q$ với $Q u = \lVert u \rVert e_1$ cho ánh xạ $(u, t) \mapsto (Q u, t)$ thuộc $\operatorname{Aut}(\mathbb{L}^{n+1})$, và nó biến $(u, s)$ thành $(\lVert u \rVert e_1, s)$. Chọn $\varphi$ với $\tanh \varphi = \lVert u \rVert / s < 1$. Khi đó $c = s / \sqrt{s^2 - \lVert u \rVert^2}$, và $B_\varphi$ biến $(\lVert u \rVert e_1, s)$ thành $(c (\lVert u \rVert - s \tanh \varphi) e_1, \, c (s - \lVert u \rVert \tanh \varphi)) = (0, \sqrt{s^2 - \lVert u \rVert^2})$. Phép co giãn với hệ số $1/\sqrt{s^2 - \lVert u \rVert^2}$ cho $(0, 1)$. Với hai điểm trong, lấy ánh xạ của điểm thứ nhất rồi đến nghịch đảo của ánh xạ của điểm thứ hai.
+Cho $s > \lVert u \rVert$. Một ma trận trực giao $Q$ với $Q u = \lVert u \rVert e_1$ cho ánh xạ $(u, t) \mapsto (Q u, t)$ thuộc $\operatorname{Aut}(\mathbb{L}^{n+1})$, và nó biến $(u, s)$ thành $(\lVert u \rVert e_1, s)$. Chọn $\varphi$ với $\tanh \varphi = \lVert u \rVert / s < 1$. Khi đó $c = s / \sqrt{s^2 - \lVert u \rVert^2}$, và $B_\varphi$ biến $(\lVert u \rVert e_1, s)$ thành $(c (\lVert u \rVert - s \tanh \varphi) e_1, \, c (s - \lVert u \rVert \tanh \varphi)) = (0, \sqrt{s^2 - \lVert u \rVert^2})$. Phép co giãn với hệ số $1/\sqrt{s^2 - \lVert u \rVert^2}$ cho $(0, 1)$. Với hai điểm trong, thực hiện ánh xạ của điểm thứ nhất, rồi nghịch đảo của ánh xạ của điểm thứ hai.
 :::
 
 ::: hint exr:cprg-polyhedral-symmetric

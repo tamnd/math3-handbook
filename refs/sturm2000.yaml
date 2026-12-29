@@ -9,4 +9,4 @@ year: 2000
 pages: 1228-1248
 doi: 10.1137/s1052623498338606
 open: false
-note: "Proves that the distance to the solution set of a linear matrix inequality is of the order of the residual to the power 2 to the minus d, with d the degree of singularity. Described after its abstract and after Theorem 4.5.1 of drusvyatskiywolkowicz2017; the full text was not opened."
+note: "Proves that, for iterates converging to the solution set of a linear matrix inequality, the distance is of the order of the constraint violation to the power 2^(-d), with d the degree of singularity (Section 4). Described after its abstract, read through Crossref, and Theorem 4.5.1 of drusvyatskiywolkowicz2017; the full text was not opened."

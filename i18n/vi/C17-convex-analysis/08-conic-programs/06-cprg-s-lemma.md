@@ -68,7 +68,7 @@ $$ p = \min_{\lVert x \rVert \le 1} f(x) , \quad d = \max \Big\{ \gamma : \lambd
 
 ## Các quy hoạch tuyến tính bền vững
 
-Trong một quy hoạch tuyến tính, có thể ta chỉ biết dữ liệu sai khác một lượng nào đó. Một **quy hoạch tuyến tính bền vững** đòi hỏi mỗi ràng buộc đúng với mọi dữ liệu trong một tập:
+Trong một quy hoạch tuyến tính, có thể ta chỉ biết dữ liệu với một sai số nào đó. Một **quy hoạch tuyến tính bền vững** đòi hỏi mỗi ràng buộc đúng với mọi dữ liệu trong một tập:
 $$ \min \{ c^{\mathsf T} x : a_i^{\mathsf T} x \le \beta_i \text{ với mọi } a_i \in U_i , \ i = 1, \dots, m \} . $$
 Sai số trong $\beta_i$ có thể chuyển vào $a_i$ nhờ biến phụ $x_{n+1} = -1$.
 

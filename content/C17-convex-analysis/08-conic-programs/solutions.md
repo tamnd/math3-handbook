@@ -115,7 +115,7 @@ Both discs lie in $\{ y \le 1 \}$, and they meet the line $y = 1$ only at $(-1, 
 
 Face: let $(1, 1)$ lie in the open segment between $p, q \in S$. Then $p_2, q_2 \le 1$ with mean $1$, so $p$ and $q$ lie on the segment above. Since $(1, 1)$ is its end, $p = q = (1, 1)$.
 
-Not exposed: let $\langle a, z \rangle \le \beta$ on $S$ with equality at $(1, 1)$. The points $(1 - \tau, 1)$, $0 < \tau \le 2$, give $a_1 \ge 0$. The points $(1 + \sin \theta, \cos \theta)$ of the right disc give $a_1 \sin \theta + a_2 (\cos \theta - 1) \le 0$. Divide by $\sin \theta > 0$ and let $\theta \to 0$: $a_1 \le 0$. So $a_1 = 0$, and $S \cap \{ a_2 y = a_2 \}$ is the whole segment if $a_2 > 0$, and $S$ if $a_2 = 0$. Neither is $\{ (1, 1) \}$. By @prop:cprg-faces-exposed, $S$ is no spectrahedron.
+Not exposed: let $\langle a, z \rangle \le \beta$ on $S$ with equality at $(1, 1)$. The points $(1 - \tau, 1)$, $0 < \tau \le 2$, give $a_1 \ge 0$. The points $(1 + \sin \theta, \cos \theta)$ of the right disc give $a_1 \sin \theta + a_2 (\cos \theta - 1) \le 0$. Divide by $\sin \theta > 0$ and let $\theta \to 0$: $a_1 \le 0$. So $a_1 = 0$, and $S \cap \{ a_2 y = a_2 \}$ is the whole segment if $a_2 > 0$, and $S$ if $a_2 = 0$. Neither is $\{ (1, 1) \}$. The case $a_2 < 0$ is impossible, since $S$ has points with $y < 1$. By @prop:cprg-faces-exposed, $S$ is no spectrahedron.
 :::
 
 ::: solution exr:cprg-nuclear

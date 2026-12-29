@@ -12,13 +12,13 @@ Mỗi cạnh đổi một tọa độ, và cả $d$ tọa độ đều phải đ
 
 ## Vì sao khoảng cách quan trọng
 
-Ở mỗi phép xoay, phương pháp đơn hình đi từ một đỉnh sang một đỉnh kề. Nếu đỉnh xuất phát và đỉnh tối ưu cách nhau $k$ cạnh, thì mọi quy tắc xoay đều cần ít nhất $k$ phép xoay. Vậy khoảng cách lớn nhất giữa hai đỉnh là một cận dưới cho số phép xoay của quy tắc tốt nhất từ điểm xuất phát xấu nhất. Với khối lập phương, $n = 2d$ mặt tối đa trong số chiều $d$ cho khoảng cách $n - d$.
+Ở mỗi phép xoay, phương pháp đơn hình đi từ một đỉnh sang một đỉnh kề. Nếu đỉnh xuất phát và đỉnh tối ưu cách nhau $k$ cạnh, thì mọi quy tắc xoay đều cần ít nhất $k$ phép xoay. Vậy khoảng cách lớn nhất giữa hai đỉnh là một cận dưới cho số phép xoay của quy tắc tốt nhất từ điểm xuất phát xấu nhất. Khối lập phương có số chiều $d$ và $n = 2d$ mặt tối đa, và khoảng cách đó là $n - d$.
 
-**Giả thuyết Hirsch** phát biểu rằng mỗi hai đỉnh của một [[polytope|đa diện lồi]] số chiều $d$ có $n$ mặt tối đa được nối bởi một hành trình có nhiều nhất $n - d$ cạnh. Santos viết rằng Hirsch đã báo giả thuyết này cho Dantzig năm 1957 và đã kiểm tra nó với $n - d \le 4$. Dantzig đưa nó vào cuốn sách năm 1963 của mình [@santos2012, Section 1; @dantzig1963, p. 160].
+**Giả thuyết Hirsch** phát biểu rằng hai đỉnh bất kỳ của một [[polytope|đa diện lồi]] số chiều $d$ có $n$ mặt tối đa được nối bởi một hành trình có nhiều nhất $n - d$ cạnh. Santos viết rằng Hirsch đã báo giả thuyết này cho Dantzig năm 1957 và đã kiểm tra nó với $n - d \le 4$. Dantzig đưa nó vào cuốn sách năm 1963 của mình [@santos2012, Section 1; @dantzig1963, p. 160].
 
-Câu hỏi ban đầu không phân biệt các [[polyhedron-convex|tập đa diện]] bị chặn và không bị chặn. Klee và Walkup tìm ra một tập đa diện không bị chặn số chiều $4$ với $8$ mặt tối đa và hai đỉnh cách nhau một khoảng $5$ (@exr:lpcx-klee-walkup). Santos tìm ra một đa diện lồi vượt quá cận này (@sec:lpcx-spindles). Cận $n - d$ đúng trong số chiều $2$ (@thm:lpcx-diameter) và cho các đa diện lồi có các đỉnh trong $\{0, 1\}^d$ (@prop:lpcx-zero-one).
+Câu hỏi ban đầu không phân biệt các [[polyhedron-convex|tập đa diện]] bị chặn và không bị chặn. Klee và Walkup tìm ra một tập đa diện không bị chặn số chiều $4$ với $8$ mặt tối đa và hai đỉnh cách nhau một khoảng $5$ (@exr:lpcx-klee-walkup). Santos tìm ra một đa diện lồi vượt quá cận này (@sec:lpcx-spindles). Cận $n - d$ đúng khi số chiều bằng $2$ (@thm:lpcx-diameter) và đúng cho các đa diện lồi có các đỉnh trong $\{0, 1\}^d$ (@prop:lpcx-zero-one).
 
-Một hành trình theo các cạnh không giống một đường đi ngắn trong không gian. Trong khối lập phương, đoạn thẳng từ $0$ đến $\mathbf{1}$ nằm trong đa diện lồi, nhưng nó không là một cạnh: điểm $\frac12 \mathbf{1}$ thỏa mãn cả $2d$ bất đẳng thức một cách ngặt. Khoảng cách chỉ đếm các cạnh.
+Một hành trình theo các cạnh không giống một đường đi ngắn trong không gian. Trong khối lập phương, đoạn thẳng từ $0$ đến $\mathbf{1}$ nằm trong đa diện lồi, nhưng nó không phải là một cạnh: điểm $\frac12 \mathbf{1}$ thỏa mãn cả $2d$ bất đẳng thức một cách ngặt. Khoảng cách chỉ đếm các cạnh.
 
 ## Kế hoạch của chương
 

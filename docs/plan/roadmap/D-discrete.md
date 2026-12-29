@@ -14,7 +14,7 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 | D6 | Algebraic Combinatorics | graduate | | D2, A8 | 400 |
 | D7 | Extremal Combinatorics | graduate | | D4 | 518 |
 | D8 | Additive Combinatorics | graduate | | D7, N8, N16, A3, P5 | 400 |
-| D9 | Boolean Functions | graduate | | D4 | 350 |
+| D9 | Boolean Functions | graduate | | D4 | 366 |
 | D10 | Structural Graph Theory | research | | D7, G5 | 400 |
 | D11 | Olympiad Combinatorics | undergraduate | 1 | D1 | 350 |
 | D12 | Algorithms | undergraduate | 2 | P1 | 450 |
@@ -33,7 +33,7 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 | D25 | Probabilistically Checkable Proofs | research | | D9, D16 | 400 |
 | D26 | Fine-Grained Complexity | research | | D14, D15 | 350 |
 
-Totals: 26 volumes, 10,300 pages; by level: undergraduate 7 volumes and 2,800 pages (year 1: 2 volumes, 800 pages; year 2: 3 volumes, 1,250 pages; year 3: 1 volume, 400 pages; year 4: 1 volume, 350 pages), graduate 8 volumes and 3,350 pages, research 11 volumes and 4,150 pages.
+Totals: 26 volumes, 10,316 pages; by level: undergraduate 7 volumes and 2,800 pages (year 1: 2 volumes, 800 pages; year 2: 3 volumes, 1,250 pages; year 3: 1 volume, 400 pages; year 4: 1 volume, 350 pages), graduate 8 volumes and 3,366 pages, research 11 volumes and 4,150 pages.
 
 ## Undergraduate
 
@@ -290,7 +290,7 @@ title: Boolean Functions
 slug: boolean-functions
 level: graduate
 prereqs: [D4]
-pages: 350
+pages: 366
 msc: [06E, 68Q, 60C]
 status: writing
 ```

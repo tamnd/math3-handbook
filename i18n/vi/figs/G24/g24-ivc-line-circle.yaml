@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-ivc-line-circle.py in Vietnamese.
+'(a)~a line': '(a)~một đường thẳng'
+'(b)~a circle': '(b)~một đường tròn'
+alt:
+  g24-ivc-line-circle: 'Hai hình. (a) Một điểm O, một đường thẳng l ở bên phải của O, chân A của đường vuông góc kẻ từ O, và một điểm X của l. Đường tròn đường kính OA'' đi qua O, đi qua A'' nằm trên tia OA và xa O hơn A, và đi qua X'' trên đoạn thẳng OX, với góc vuông tại X''. (b) Một điểm O, một đường tròn omega có tâm P ở bên phải, và ảnh của nó, một đường tròn nhỏ hơn có tâm Q nằm giữa O và omega. Ảnh P'' của P là một điểm khác Q, nằm gần Q trên đường thẳng OP.'

@@ -8,4 +8,4 @@ year: 1984
 pages: 109-124
 doi: 10.1016/0024-3795(84)90207-6
 open: true
-note: "Proves that each partial positive semidefinite matrix with a given pattern has a positive semidefinite completion exactly when the graph of the pattern is chordal. Described after Theorem 5.1.1 of drusvyatskiywolkowicz2017; the paper was not opened."
+note: "Proves that each partial positive semidefinite matrix with a given pattern has a positive semidefinite completion exactly when the graph of the pattern is chordal. Described after Theorem 5.1.1 and Section 5.4 of drusvyatskiywolkowicz2017; the paper was not opened."

@@ -68,7 +68,7 @@ Write $\lambda_1(X) \ge \dots \ge \lambda_n(X)$ for the [[eigenvalue|eigenvalues
 $$ \begin{pmatrix} P & B \\ B^{\mathsf T} & C \end{pmatrix} \succeq 0 \iff P - B C^{-1} B^{\mathsf T} \succeq 0 . $$ {#eq:cprg-schur}
 To see it, multiply the block matrix on the left by $\begin{pmatrix} I & -B C^{-1} \\ 0 & I \end{pmatrix}$ and on the right by its transpose. The product is $\operatorname{diag}(P - B C^{-1} B^{\mathsf T}, C)$, and a congruence by an invertible matrix keeps $\succeq 0$. We also use: if $M \succeq 0$ and $M_{ii} = 0$, then row $i$ of $M$ is $0$, since $M_{ii} M_{jj} \ge M_{ij}^2$.
 
-::: proposition prop:cprg-eigenvalue-sums (Spectral functions as semidefinite shadows) {lean="none: Mathlib has no conic representations"}
+::: proposition prop:cprg-eigenvalue-sums (Spectral functions from semidefinite cones) {lean="none: Mathlib has no conic representations"}
 Let $X \in \mathbb{S}^n$ and $t \in \mathbb{R}$.
 
 1. $\lambda_1(X) \le t$ if and only if $t I - X \succeq 0$.
@@ -94,7 +94,7 @@ Part 4. Let $\Delta$ satisfy @eq:cprg-det. The block $\operatorname{Diag} \Delta
 Conversely, let $t \le (\det X)^{1/n}$. If $X$ is singular, then $t \le 0$, and $\Delta = 0$ works. If $X \succ 0$, take the [[cholesky-factorization|Cholesky factorization]] $X = L L^{\mathsf T}$ with $L$ lower triangular and $L_{ii} > 0$ (@thm:cholesky). Put $\Delta = L \operatorname{Diag} L$. It is lower triangular with $\Delta_{ii} = L_{ii}^2$, so $D = (\operatorname{Diag} L)^2$ and $\Delta D^{-1} \Delta^{\mathsf T} = L L^{\mathsf T} = X$. By @eq:cprg-schur the block matrix is $\succeq 0$, and $\prod_i \Delta_{ii} = (\det L)^2 = \det X$.
 :::
 
-So the epigraphs of $\lambda_1$, $s_k$ and $\sigma_1$ are semidefinite representable, with $Z$ and $s$ as extra variables for $s_k$. Part 3 with $m = 1$ gives $\lVert y \rVert \le t$, so each $\mathbb{L}^{n+1}$ is a semidefinite shadow, and so is each geometric mean. With part 4, the hypograph of $\det^{1/n}$ on $\mathbb{S}^n_+$ is semidefinite representable, with $\Delta$ and the variables of the geometric mean as extra variables.
+So the epigraphs of $\lambda_1$, $s_k$ and $\sigma_1$ are semidefinite representable, with $Z$ and $s$ as extra variables for $s_k$. Part 3 with $m = 1$ gives $\lVert y \rVert \le t$, so each $\mathbb{L}^{n+1}$ is semidefinite representable, and so is the hypograph of each geometric mean. With part 4, the hypograph of $\det^{1/n}$ on $\mathbb{S}^n_+$ is semidefinite representable, with $\Delta$ and the variables of the geometric mean as extra variables.
 
 Part 4 needs the triangular shape. Take the full matrix $\Delta = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$, so $\operatorname{Diag} \Delta = I$, and $X = \Delta \Delta^{\mathsf T} = \begin{pmatrix} 2 & 2 \\ 2 & 2 \end{pmatrix}$. The block matrix is $\succeq 0$ by @eq:cprg-schur, and $\Delta_{11} \Delta_{22} = 1$, but $\det X = 0$.
 

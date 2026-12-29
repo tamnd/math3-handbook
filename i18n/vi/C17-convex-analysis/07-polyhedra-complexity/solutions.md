@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C17-convex-analysis/07-polyhedra-complexity/solutions.md
-source_hash: "d55cbd5b"
+source_hash: "3b79d1da"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,13 +35,13 @@ reviewed_by: ""
 ::: answer chk:lpcx-ellipsoid
 1. $E = E(1, 4)$, nên $z = 1$ và $Q = 4$. Khi đó $b = 4/\sqrt 4 = 2$, $z' = 1 - 1 = 0$ và $Q' = 1$. Vậy $E' = [-1, 1]$, chính là nửa $\{ x \in E : x \le 1 \}$.
 2. Với $n = 2$, tỉ số là $\frac23 \sqrt{4/3} \approx 0.770$, nhỏ hơn $e^{-1/6} \approx 0.846$. Với $n = 3$, tỉ số là $\frac34 \cdot \frac98 = \frac{27}{32} \approx 0.844$, nhỏ hơn $e^{-1/8} \approx 0.882$.
-3. Đường thẳng có thể tích $0$. Chứng minh dừng lại vì tập mà nó giữ trong các ellipsoid có thể tích dương, còn các thể tích dần tới $0$. Không có $\varepsilon$ thì không quả cầu nào nằm trong tập nghiệm, nên lập luận này không cho cận nào cho số bước.
+3. Đường thẳng có thể tích $0$. Trong chứng minh, phương pháp phải dừng vì tập nằm trong mọi ellipsoid có thể tích dương, còn thể tích của các ellipsoid dần tới $0$. Không có $\varepsilon$ thì không hình cầu nào nằm trong tập nghiệm, nên lập luận này không cho cận nào cho số bước.
 :::
 
 ::: answer chk:lpcx-diameter
 1. Lấy $0 \le x_1 \le 3$, $x_2 \ge 0$, $x_2 \ge 2 - 2 x_1$ và $x_2 \ge 2 x_1 - 4$. Các đỉnh $(0, 2)$, $(1, 0)$, $(2, 0)$, $(3, 2)$ tạo thành một đường đi, và hai đầu mút cách nhau một khoảng $3 = n - 2$.
 2. Trong một đa giác, $R_k(u)$ có $2 + 2k$ cạnh chừng nào các cạnh này chưa gặp nhau. Vậy $\lvert R_2(u) \rvert = 6 \le 7$ và $\lvert R_3(u) \rvert = 8 > 7$, và $k_u = 2$.
-3. Mỗi hai đỉnh kề nhau, nên $\delta(P) = 1$. Ngoài ra $\dim P = d$, và $P$ có $n = d + 1$ mặt tối đa, nên $n - d = 1$. Cả hai cận của @prop:lpcx-zero-one đều đúng, và cận thứ hai đạt dấu bằng.
+3. Hai đỉnh bất kỳ đều kề nhau, nên $\delta(P) = 1$. Ngoài ra $\dim P = d$, và $P$ có $n = d + 1$ mặt tối đa, nên $n - d = 1$. Cả hai cận của @prop:lpcx-zero-one đều đúng, và cận thứ hai đạt dấu bằng.
 :::
 
 ::: answer chk:lpcx-spindles
@@ -76,7 +76,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lpcx-polygon
-1. Mỗi cạnh là một mặt tối đa và là một đoạn thẳng, nên nó có hai đỉnh. Mỗi đỉnh $v$ nằm trong ít nhất hai cạnh, vì các hàng chặt tại nó có hạng $2$ và mỗi hàng là một cạnh. Các cạnh khác nhau tại $v$ có các đầu kia khác nhau. Vậy $v$ có ít nhất hai đỉnh kề. Giả sử $v$ có ba đỉnh kề $w_1, w_2, w_3$, và đặt $r_k = w_k - v$. Không $r_k$ nào là bội dương của một $r_k$ khác, vì hai cạnh có chung một đoạn thẳng thì bằng nhau. Nếu có hai vectơ ngược hướng nhau, thì $v$ nằm bên trong một đoạn thẳng trong $P$. Nếu chúng không nằm trong nửa mặt phẳng đóng nào qua $0$, thì $v$ nằm bên trong một hình tròn trong $P$. Trong cả hai trường hợp, $v$ không là một đỉnh. Trong trường hợp còn lại, sau khi đổi tên, $r_3 = \alpha r_1 + \beta r_2$ với $\alpha, \beta > 0$. Với $\varepsilon > 0$ nhỏ, điểm $v + \varepsilon r_3$ là trung điểm của $v + 2 \varepsilon \alpha r_1$ và $v + 2 \varepsilon \beta r_2$, hai điểm nằm trong $P$. Cạnh $[v, w_3]$ là tập các điểm cực tiểu của một $c$ nào đó, nên cả hai điểm đều làm cực tiểu $c$. Nhưng $v + 2 \varepsilon \alpha r_1$ không nằm trên đường thẳng qua $v$ và $w_3$. Đây là một mâu thuẫn, nên mỗi đỉnh có đúng hai đỉnh kề. Đồ thị liên thông theo @lem:lpcx-connected, nên nó là một chu trình, và nó có $n$ cạnh, nên nó có $n$ nút. Trên một chu trình có $n$ nút, hai nút cách nhau $k$ bước dọc theo chu trình có khoảng cách $\min(k, n - k)$, và giá trị lớn nhất là $\lfloor n/2 \rfloor$.
+1. Mỗi cạnh là một mặt tối đa và là một đoạn thẳng, nên nó có hai đỉnh. Mỗi đỉnh $v$ nằm trong ít nhất hai cạnh, vì các hàng chặt tại nó có hạng $2$ và mỗi hàng là một cạnh. Các cạnh khác nhau tại $v$ có các đầu kia khác nhau. Vậy $v$ có ít nhất hai đỉnh kề. Giả sử $v$ có ba đỉnh kề $w_1, w_2, w_3$, và đặt $r_k = w_k - v$. Không $r_k$ nào là bội dương của một $r_k$ khác, vì hai cạnh có chung một đoạn thẳng thì bằng nhau. Nếu có hai vectơ ngược hướng nhau, thì $v$ nằm bên trong một đoạn thẳng trong $P$. Nếu chúng không nằm trong nửa mặt phẳng đóng nào qua $0$, thì $v$ nằm bên trong một hình tròn trong $P$. Trong cả hai trường hợp, $v$ không phải là một đỉnh. Trong trường hợp còn lại, sau khi đổi tên, $r_3 = \alpha r_1 + \beta r_2$ với $\alpha, \beta > 0$. Với $\varepsilon > 0$ nhỏ, điểm $v + \varepsilon r_3$ là trung điểm của $v + 2 \varepsilon \alpha r_1$ và $v + 2 \varepsilon \beta r_2$, hai điểm nằm trong $P$. Cạnh $[v, w_3]$ là tập các điểm cực tiểu của một $c$ nào đó, nên cả hai điểm đều làm cực tiểu $c$. Nhưng $v + 2 \varepsilon \alpha r_1$ không nằm trên đường thẳng qua $v$ và $w_3$. Đây là một mâu thuẫn, nên mỗi đỉnh có đúng hai đỉnh kề. Đồ thị liên thông theo @lem:lpcx-connected, nên nó là một chu trình, và nó có $n$ cạnh, nên nó có $n$ nút. Trên một chu trình có $n$ nút, hai nút cách nhau $k$ bước dọc theo chu trình có khoảng cách $\min(k, n - k)$, và giá trị lớn nhất là $\lfloor n/2 \rfloor$.
 2. $\lfloor n/2 \rfloor = n - 2$ chỉ đúng với $n = 3$ và $n = 4$, vì $\lfloor n/2 \rfloor < n - 2$ với $n \ge 5$. Vậy các đa giác bị chặn có $n \ge 5$ cạnh không đạt $\Delta(2, n) = n - 2$; đa giác không bị chặn của @chk:lpcx-diameter thì đạt.
 :::
 
@@ -87,7 +87,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lpcx-hoffman-box
-1. Các hàng $e_i$ và $-e_i$ phụ thuộc. Vậy một tập độc lập $J$ chứa nhiều nhất một trong hai hàng đó với mỗi $i$, và các hàng của $A_J$ là các vectơ trực chuẩn khác nhau. Khi đó $\lVert A_J^{\mathsf T} \mu \rVert = \lVert \mu \rVert$, nên $\sigma_{\min}(A_J) = 1$ với mỗi $J$, và $H(A) = 1$.
+1. Các hàng $e_i$ và $-e_i$ phụ thuộc tuyến tính. Vậy một tập độc lập $J$ chứa nhiều nhất một trong hai hàng đó với mỗi $i$, và các hàng của $A_J$ là các vectơ trực chuẩn khác nhau. Khi đó $\lVert A_J^{\mathsf T} \mu \rVert = \lVert \mu \rVert$, nên $\sigma_{\min}(A_J) = 1$ với mỗi $J$, và $H(A) = 1$.
 2. Điểm của $P$ gần $x$ nhất là điểm có các phần tử $\min(\max(x_i, l_i), u_i)$, vì bài toán tách thành $n$ bài toán một biến. Khoảng cách từ nó tới $x$ là căn bậc hai của $\sum_i ((x_i - u_i)_+^2 + (l_i - x_i)_+^2) = \lVert (A x - b)_+ \rVert^2$.
 :::
 
@@ -120,7 +120,7 @@ và đạo hàm này âm khi $z < 1/(n + 1)$ và dương sau đó. Vậy thể t
 1. Phép thử `TestRandomPolytopes` dựng các hệ với hạt giống của phép thử. Thêm một dòng `t.Logf` để in các số. $20$ đa diện lồi có từ $14$ đến $22$ đỉnh và từ $9$ đến $13$ mặt tối đa, vì một số trong $20$ hàng là thừa.
 2. Các đường kính nhỏ hơn nhiều so với $n - 3$:
 
-| $n$ | số đa diện | đường kính | $n - 3$ |
+| $n$ | số đa diện lồi | đường kính | $n - 3$ |
 | --- | --- | --- | --- |
 | $9$ | $2$ | $4, 4$ | $6$ |
 | $10$ | $3$ | $4, 4, 5$ | $7$ |
@@ -128,14 +128,14 @@ và đạo hàm này âm khi $z < 1/(n + 1)$ và dương sau đó. Vậy thể t
 | $12$ | $5$ | đều là $5$ | $9$ |
 | $13$ | $1$ | $5$ | $10$ |
 
-Điều này khớp với định lý của Klee rằng cận Hirsch đúng trong số chiều $3$ [@santos2012, Section 1].
+Điều này khớp với định lý của Klee rằng cận Hirsch đúng khi số chiều bằng $3$ [@santos2012, Section 1].
 
 3. `Distances` là một phép tìm kiếm theo chiều rộng. Nó lấy mỗi nút ra khỏi một hàng đợi một lần và xem các đỉnh kề của nút đó một lần, nên chi phí là $O(V + E)$. `Diameter` chạy nó từ mỗi nút, nên chi phí là $O(V (V + E))$.
 :::
 
 ::: solution exr:lpcx-transportation
 1. Các phương trình cho $x_{2 j} = 1 - x_{1 j}$, và khi đó tổng hàng thứ hai là $n - k$ khi tổng hàng thứ nhất là $k$. Các điều kiện $x_{1 j} \ge 0$ và $x_{2 j} \ge 0$ nói rằng $0 \le y_j \le 1$. Vậy ánh xạ là một song ánh lên $S$ với ánh xạ ngược afin $y \mapsto (y, \mathbf{1} - y)$, và nó giữ nguyên các mặt và đồ thị.
-2. Viết $S$ bằng các hàng $-y_j \le 0$, $y_j \le 1$, và $\sum_j y_j \le k$ và $-\sum_j y_j \le -k$. Nếu $y \in S$ có hai phần tử trong $(0, 1)$, chẳng hạn $y_i$ và $y_l$, thì các hàng chặt triệt tiêu trên $e_i - e_l$, nên chúng có hạng nhiều nhất là $n - 1$ và $y$ không là đỉnh. Nếu $y$ có đúng một phần tử như vậy, thì $\sum_j y_j$ không là số nguyên, điều này sai. Vậy mỗi đỉnh là một vectơ $0/1$ có $k$ phần tử bằng $1$. Ngược lại, tại $y_U$ các hàng $y_j \le 1$ với $j \in U$ và $-y_j \le 0$ với $j \notin U$ là chặt, và chúng có hạng $n$.
+2. Viết $S$ bằng các hàng $-y_j \le 0$, $y_j \le 1$, và $\sum_j y_j \le k$ và $-\sum_j y_j \le -k$. Nếu $y \in S$ có hai phần tử trong $(0, 1)$, chẳng hạn $y_i$ và $y_l$, thì các hàng chặt triệt tiêu trên $e_i - e_l$, nên chúng có hạng nhiều nhất là $n - 1$ và $y$ không phải là đỉnh. Nếu $y$ có đúng một phần tử như vậy, thì $\sum_j y_j$ không phải là số nguyên, trái với $\sum_j y_j = k$. Vậy mỗi đỉnh là một vectơ $0/1$ có $k$ phần tử bằng $1$. Ngược lại, tại $y_U$ các hàng $y_j \le 1$ với $j \in U$ và $-y_j \le 0$ với $j \notin U$ là chặt, và chúng có hạng $n$.
 3. Tại $y_U$ và $y_{U'}$, các hàng chặt chung là $y_j \le 1$ với $j \in U \cap U'$, $-y_j \le 0$ với $j \notin U \cup U'$, và hai hàng của tổng. Cho $r = \lvert U \setminus U' \rvert = \lvert U' \setminus U \rvert \ge 1$. Các hàng đơn vị bỏ sót $2r$ tọa độ của $U \triangle U'$, và hàng tổng thêm $1$ vào hạng. Vậy hạng là $n - 2r + 1$, và theo @prop:lpcx-faces, hạng này bằng $n - 1$ khi và chỉ khi $r = 1$.
 4. Mỗi cạnh đổi một phần tử của $U$ lấy một phần tử ở ngoài, nên nó thay đổi $\lvert U \setminus U' \rvert$ nhiều nhất $1$. Vậy $\delta(y_U, y_{U'}) \ge r$. Ở mỗi bước, đổi một phần tử của $U \setminus U'$ lấy một phần tử của $U' \setminus U$, ta đến $U'$ sau $r$ bước. Giá trị $r$ lớn nhất là $\min(k, n - k)$, nên $\delta(T) = \min(k, n - k)$.
 :::
@@ -172,7 +172,7 @@ Phần (2) và giả thiết quy nạp cho $\Delta(d, n) \le f(d, n) (1 - \frac2
 ::: solution exr:lpcx-klee-walkup
 Gợi ý. Điểm $\frac{1}{100} \mathbf{1}$ thỏa mãn ngặt mọi hàng, nên số chiều là $4$. Tại $0$, bốn hàng $x \ge 0$ là chặt, nên $0$ là một đỉnh. Cả bốn hàng còn lại đều chặt tại $(1, 1, 8, 8)$, nên điểm này cũng là một đỉnh, và không hàng nào chặt tại cả hai đỉnh. Hướng $e_3$ có $a_i^{\mathsf T} e_3 \le 0$ với mỗi hàng, nên tập đa diện không bị chặn. Với các mặt tối đa, tìm cho mỗi hàng một điểm mà tại đó nó là hàng chặt duy nhất, và dùng phần (2) của @prop:lpcx-facets.
 
-Lời giải bằng gói. `TestKleeWalkup` tìm ra $15$ đỉnh, $4$ tia cực biên $(0, 1, 6, 3)$, $(1, 0, 3, 6)$, $e_3$ và $e_4$, và $8$ mặt tối đa. Phép tìm kiếm theo chiều rộng cho đường kính $5$, và cặp duy nhất cách nhau một khoảng $5$ là $0$ và $(1, 1, 8, 8)$. Chứng minh rằng không hành trình nào gồm $4$ cạnh nối hai đỉnh này là phép tìm kiếm hữu hạn này trên đồ thị. Cận của @thm:lpcx-diameter là $(8 - 4)^{\log_2 4} = 16 \ge 5$. Tập đa diện chỉ vượt quá cận $n - d = 4$ cho các tập đa diện không bị chặn. Giả thuyết Hirsch cho các đa diện lồi không bị ảnh hưởng, vì tập đa diện này không bị chặn.
+Lời giải bằng gói. `TestKleeWalkup` tìm ra $15$ đỉnh, $4$ tia cực biên $(0, 1, 6, 3)$, $(1, 0, 3, 6)$, $e_3$ và $e_4$, và $8$ mặt tối đa. Phép tìm kiếm theo chiều rộng cho đường kính $5$, và cặp duy nhất cách nhau một khoảng $5$ là $0$ và $(1, 1, 8, 8)$. Chứng minh rằng không hành trình nào gồm $4$ cạnh nối hai đỉnh này là phép tìm kiếm hữu hạn này trên đồ thị. Cận của @thm:lpcx-diameter là $(8 - 4)^{\log_2 4} = 16 \ge 5$. Tập đa diện này chỉ bác bỏ cận $n - d = 4$ cho các tập đa diện không bị chặn. Giả thuyết Hirsch cho các đa diện lồi không bị ảnh hưởng, vì tập đa diện này không bị chặn.
 :::
 
 ::: solution exr:lpcx-lean-duality

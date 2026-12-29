@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:lpcx-ellipsoid
 1. $E = E(1, 4)$, so $z = 1$ and $Q = 4$. Then $b = 4/\sqrt 4 = 2$, $z' = 1 - 1 = 0$ and $Q' = 1$. So $E' = [-1, 1]$, which is the half $\{ x \in E : x \le 1 \}$.
 2. For $n = 2$ the ratio is $\frac23 \sqrt{4/3} \approx 0.770$, below $e^{-1/6} \approx 0.846$. For $n = 3$ it is $\frac34 \cdot \frac98 = \frac{27}{32} \approx 0.844$, below $e^{-1/8} \approx 0.882$.
-3. The line has volume $0$. The proof stops because the set that it keeps in the ellipsoids has a positive volume, and the volumes go to $0$. Without $\varepsilon$ no ball lies in the solution set, so this argument gives no bound on the number of steps.
+3. The line has volume $0$. In the proof, the method must stop because the set in all the ellipsoids has a positive volume, and the volumes of the ellipsoids go to $0$. Without $\varepsilon$ no ball lies in the solution set, so this argument gives no bound on the number of steps.
 :::
 
 ::: answer chk:lpcx-diameter

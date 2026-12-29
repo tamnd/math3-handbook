@@ -19,7 +19,7 @@ Cực đại hóa $x_1$ trên tập của @ex:lpcx-volume-program, với các bi
 
 1. Tìm mọi điểm tối ưu $x$ và mọi giá tối ưu $p$.
 2. Tìm phân hoạch tối ưu $B$, $N$ của năm biến $x_1, x_2, w_1, w_2, w_3$.
-3. Tìm một cặp bù chặt, và một cặp tối ưu không là cặp bù chặt.
+3. Tìm một cặp bù chặt, và một cặp tối ưu không phải là cặp bù chặt.
 :::
 
 ::: exercise exr:lpcx-size {level=1}
@@ -55,7 +55,7 @@ Cho $l \le u$ trong $\mathbb{R}^n$, và cho $P = \{ x : l \le x \le u \}$ với 
 Cho $A x \le b$ không có nghiệm. Khi đó $c^{\mathsf T} x \le \delta$ đúng trên tập nghiệm của nó với mọi $c$ và $\delta$.
 
 1. Chứng minh rằng có $y \ge 0$ với $A^{\mathsf T} y = c$ và $b^{\mathsf T} y \le \delta$ khi và chỉ khi $c = A^{\mathsf T} y$ với một $y \ge 0$ nào đó. Với những $c$ nào thì sự tương đương của @thm:lpcx-affine-farkas đúng?
-2. Hãy đưa ra một hệ trong $\mathbb{R}^2$ không có nghiệm mà sự tương đương đúng với mọi $c$ và $\delta$.
+2. Hãy đưa ra một hệ trong $\mathbb{R}^2$ không có nghiệm sao cho sự tương đương đúng với mọi $c$ và $\delta$.
 :::
 
 ::: exercise exr:lpcx-strict-pair {level=2}
@@ -73,7 +73,7 @@ Lấy $\min \, -x_1 - x_2$ với $x_1 + x_2 + w = 1$ và $x_1, x_2, w \ge 0$.
 :::
 
 ::: exercise exr:lpcx-half-ball {level=2}
-Cho $n \ge 2$, cho $B$ là quả cầu đơn vị của $\mathbb{R}^n$, và cho $B^+ = \{ x \in B : x_1 \ge 0 \}$.
+Cho $n \ge 2$, cho $B$ là hình cầu đơn vị của $\mathbb{R}^n$, và cho $B^+ = \{ x \in B : x_1 \ge 0 \}$.
 
 1. Tính $E(z', Q')$ của @lem:lpcx-half-ellipsoid với $E = B$ và $c = -e_1$. Tìm tâm và các bán trục của nó.
 2. Lấy các ellipsoid có tâm $z e_1$, $0 \le z < \frac12$, có các trục $e_1, \dots, e_n$, và có biên chứa $e_1$ và mặt cầu $\{ x : x_1 = 0, \ \lVert x \rVert = 1 \}$. Chứng minh rằng thể tích của một ellipsoid như vậy bằng một hằng số nhân với $(1 - z)^n (1 - 2z)^{-(n - 1)/2}$.
@@ -89,7 +89,7 @@ Dùng gói `examples/C17/polyhedra`. Tạo $20$ đa diện lồi ngẫu nhiên t
 :::
 
 ::: exercise exr:lpcx-transportation {level=2}
-Cho $1 \le k \le n - 1$. Đa diện vận tải $T$ là tập các ma trận $2 \times n$ $x \ge 0$ có tổng các cột $x_{1 j} + x_{2 j} = 1$ và tổng các hàng $\sum_j x_{1 j} = k$ và $\sum_j x_{2 j} = n - k$.
+Cho $1 \le k \le n - 1$. Đa diện vận tải $T$ là tập các ma trận $x \ge 0$ cỡ $2 \times n$ có các tổng cột $x_{1 j} + x_{2 j} = 1$ và các tổng hàng $\sum_j x_{1 j} = k$ và $\sum_j x_{2 j} = n - k$.
 
 1. Chứng minh rằng $x \mapsto (x_{1 1}, \dots, x_{1 n})$ biến $T$ lên $S = \{ y \in [0, 1]^n : \sum_j y_j = k \}$ bằng một song ánh afin.
 2. Chứng minh rằng các đỉnh của $S$ là các vectơ $y_U$ có giá trị $1$ trên một tập $U$ gồm $k$ tọa độ và $0$ ở các tọa độ khác.
@@ -113,19 +113,19 @@ Cho $P$ là một đa diện con thoi số chiều $3$ với các đỉnh mút $
 
 1. Chứng minh rằng mỗi đỉnh $x \notin \{ u, v \}$ kề với $u$ hoặc với $v$.
 2. Chứng minh rằng độ dài của $P$ nhiều nhất là $3$.
-3. Lập luận của phần (1) không còn đúng ở đâu với một đa diện con thoi số chiều $4$?
+3. Ở bước nào lập luận của phần (1) không còn đúng với một đa diện con thoi số chiều $4$?
 :::
 
 ::: exercise exr:lpcx-common-facet {level=3}
 Cho $P \subseteq \mathbb{R}^d$ là một tập đa diện số chiều $d$ có một đỉnh và $n$ mặt tối đa, với $n - d < d$.
 
-1. Chứng minh rằng mỗi hai đỉnh của $P$ nằm trong một mặt tối đa chung.
+1. Chứng minh rằng hai đỉnh bất kỳ của $P$ cùng nằm trong một mặt tối đa.
 2. Chứng minh rằng $\Delta(d, n) \le \Delta(n - d, 2n - 2d)$ với $d < n < 2d$.
 3. Chứng tỏ bằng một ví dụ rằng phần (1) không còn đúng với $n = 2d$.
 :::
 
 ::: exercise exr:lpcx-decision {level=3}
-Giả sử một thủ tục quyết định trong thời gian đa thức xem một hệ hữu tỉ có nghiệm hay không. Cho $P = \{ x : A x \le b \}$ là một đa diện lồi khác rỗng với dữ liệu hữu tỉ, và cho $c \in \mathbb{Q}^n$. Đặt $K = L_0 + \operatorname{size}(c)$.
+Giả sử có một thủ tục quyết định được trong thời gian đa thức một hệ hữu tỉ có nghiệm hay không. Cho $P = \{ x : A x \le b \}$ là một đa diện lồi khác rỗng với dữ liệu hữu tỉ, và cho $c \in \mathbb{Q}^n$. Đặt $K = L_0 + \operatorname{size}(c)$.
 
 1. Chứng minh rằng giá trị lớn nhất $w^*$ của $c^{\mathsf T} x$ trên $P$ thỏa mãn $\lvert w^* \rvert < 2^K$, và mỗi giá trị $c^{\mathsf T} v$ tại một đỉnh $v$ là một phân số có mẫu số trong $[1, 2^K)$.
 2. Dùng phép chia đôi theo $t$, với các phép thử trên $A x \le b$, $c^{\mathsf T} x \ge t$, để tìm $t_1 \le w^*$ sao cho $c^{\mathsf T} v < t_1$ với mỗi đỉnh $v$ có $c^{\mathsf T} v < w^*$.
@@ -139,7 +139,7 @@ và $x \ge 0$ [@stephenyusun2015]. Chứng minh rằng nó có số chiều $4$,
 :::
 
 ::: exercise exr:lpcx-lean-duality {level=2 lean=true}
-Mathlib viết `A *ᵥ x` cho tích của một ma trận và một vectơ, `Aᵀ` cho ma trận chuyển vị, và `v ⬝ᵥ w` cho tích vô hướng. Chứng minh đối ngẫu yếu cho $\min \{ c^{\mathsf T} x : A x = b, \ x \ge 0 \}$ và một điểm đối ngẫu $y$ với $A^{\mathsf T} y \le c$. Sau đó chứng minh rằng hai giá trị bằng nhau buộc $x_j = 0$ hoặc $s_j = 0$ với mỗi $j$, trong đó $s = c - A^{\mathsf T} y$. Đây là điều kiện nằm sau phân hoạch tối ưu. Trước hết chứng minh $(c - A^{\mathsf T} y)^{\mathsf T} x = c^{\mathsf T} x - b^{\mathsf T} y$.
+Mathlib viết `A *ᵥ x` cho tích của một ma trận và một vectơ, `Aᵀ` cho ma trận chuyển vị, và `v ⬝ᵥ w` cho tích vô hướng. Chứng minh đối ngẫu yếu cho $\min \{ c^{\mathsf T} x : A x = b, \ x \ge 0 \}$ và một điểm đối ngẫu $y$ với $A^{\mathsf T} y \le c$. Sau đó chứng minh rằng hai giá trị bằng nhau buộc $x_j = 0$ hoặc $s_j = 0$ với mỗi $j$, trong đó $s = c - A^{\mathsf T} y$. Đây là điều kiện làm cơ sở cho phân hoạch tối ưu. Trước hết chứng minh $(c - A^{\mathsf T} y)^{\mathsf T} x = c^{\mathsf T} x - b^{\mathsf T} y$.
 
 ```lean
 import Mathlib
@@ -165,7 +165,7 @@ theorem lpcx_slackness (A : Matrix m n ℝ) (b : m → ℝ) (c x : n → ℝ) (y
 
 ## Cùng trao đổi
 
-- Giả thuyết Hirsch đã mở trong hơn $50$ năm, và phản ví dụ đầu tiên có số chiều $43$. Điều đó có thay đổi cách người ta dùng phương pháp đơn hình không? Giả thuyết Hirsch dạng đa thức còn để mở câu hỏi nào?
+- Giả thuyết Hirsch đã là một bài toán mở trong hơn $50$ năm, và phản ví dụ đầu tiên có số chiều $43$. Điều đó có thay đổi cách người ta dùng phương pháp đơn hình không? Giả thuyết Hirsch dạng đa thức còn để mở câu hỏi nào?
 - Phương pháp ellipsoid là đa thức, còn phương pháp đơn hình với quy tắc Dantzig thì không. Hãy thảo luận xem một cận theo $L$ đo cái gì, và @thm:lpcx-smoothed thêm gì vào một cận cho trường hợp xấu nhất.
 - `TestSantos` kiểm tra $48$ mặt tối đa và độ dài $6$ của một đa diện con thoi. Người đọc phải tin vào điều gì để chấp nhận @cor:lpcx-hirsch-fails, và người đọc có thể kiểm tra nó như thế nào mà không cần chương trình?
-- Hai bản thảo của tháng 11 năm 2026 có tuyên bố về câu trả lời cho các câu hỏi cũ. Người đọc nên dùng một tuyên bố mà chưa người bình duyệt nào kiểm tra như thế nào?
+- Hai bản thảo tháng 11 năm 2026 tuyên bố đã trả lời các câu hỏi cũ. Người đọc nên dùng một tuyên bố chưa được người bình duyệt nào kiểm tra như thế nào?

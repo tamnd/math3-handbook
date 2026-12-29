@@ -1,0 +1,12 @@
+key: demosselneeman2013
+type: inproceedings
+authors: [Anindya De, Elchanan Mossel, Joe Neeman]
+title: "Majority is stablest: discrete and SoS"
+booktitle: 45th Annual ACM Symposium on Theory of Computing (STOC)
+publisher: ACM
+year: 2013
+pages: 477-486
+doi: 10.1145/2488608.2488668
+url: https://theoryofcomputing.org/articles/v012a004
+open: true
+note: A proof by induction on the cube that gives Borell's theorem and the majority is stablest theorem. The open journal version is in Theory of Computing 12 (2016), article 4, pages 1 to 50, doi 10.4086/toc.2016.v012a004.

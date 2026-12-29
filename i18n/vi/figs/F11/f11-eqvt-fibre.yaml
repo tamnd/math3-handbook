@@ -1,0 +1,3 @@
+# The alt text of figs/F11/f11-eqvt-fibre.py in Vietnamese.
+alt:
+  f11-eqvt-fibre: "Ba điểm 0, 1, 2 nằm trên một hàng ở phía dưới. Phía trên 0 là một khung chứa ba điểm có tên 0, 2 và 3, phía trên 1 là một khung rỗng, và phía trên 2 là một khung chứa một điểm có tên 1. Từ mỗi điểm trong một khung có một mũi tên đi xuống điểm nằm dưới khung đó."

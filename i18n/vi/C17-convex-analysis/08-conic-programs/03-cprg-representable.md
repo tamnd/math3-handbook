@@ -1,12 +1,12 @@
 ---
 title: "Những tập nào viết được"
 source: content/C17-convex-analysis/08-conic-programs/03-cprg-representable.md
-source_hash: "4dbd5207"
+source_hash: "de2b4c3b"
 translator: agent
 reviewed_by: ""
 ---
 
-Một quy hoạch nón có hàm mục tiêu tuyến tính và một nón. Thoạt nhìn, nhiều bài toán lồi không có cả hai thứ đó, nhưng các biến phụ có thể đưa chúng về dạng này. Chẳng hạn, $x^2 \le t$ khi và chỉ khi $\lVert (2 x, t - 1) \rVert \le t + 1$ (@exr:cprg-abs-square), vì $(t + 1)^2 - (t - 1)^2 = 4 t$. Vậy trên đồ thị của $x^2$ là nghịch ảnh của $\mathbb{L}^3$ qua một ánh xạ afin.
+Một quy hoạch nón có hàm mục tiêu tuyến tính và một nón. Thoạt nhìn, nhiều bài toán lồi không có thứ nào trong hai thứ đó, nhưng các biến phụ có thể đưa chúng về dạng này. Chẳng hạn, $x^2 \le t$ khi và chỉ khi $\lVert (2 x, t - 1) \rVert \le t + 1$ (@exr:cprg-abs-square), vì $(t + 1)^2 - (t - 1)^2 = 4 t$. Vậy trên đồ thị của $x^2$ là nghịch ảnh của $\mathbb{L}^3$ qua một ánh xạ afin.
 
 ## Các tập biểu diễn được
 
@@ -72,7 +72,7 @@ Viết $\lambda_1(X) \ge \dots \ge \lambda_n(X)$ cho các [[eigenvalue|trị ri�
 $$ \begin{pmatrix} P & B \\ B^{\mathsf T} & C \end{pmatrix} \succeq 0 \iff P - B C^{-1} B^{\mathsf T} \succeq 0 . $$ {#eq:cprg-schur}
 Để thấy điều này, nhân bên trái ma trận khối với $\begin{pmatrix} I & -B C^{-1} \\ 0 & I \end{pmatrix}$ và nhân bên phải với ma trận chuyển vị của nó. Tích là $\operatorname{diag}(P - B C^{-1} B^{\mathsf T}, C)$, và phép biến đổi tương đẳng bởi một ma trận khả nghịch giữ nguyên tính $\succeq 0$. Ta cũng dùng điều sau: nếu $M \succeq 0$ và $M_{ii} = 0$, thì hàng $i$ của $M$ bằng $0$, vì $M_{ii} M_{jj} \ge M_{ij}^2$.
 
-::: proposition prop:cprg-eigenvalue-sums (Các hàm phổ là bóng nửa xác định) {lean="none: Mathlib không có các biểu diễn nón"}
+::: proposition prop:cprg-eigenvalue-sums (Các hàm phổ từ nón nửa xác định) {lean="none: Mathlib không có các biểu diễn nón"}
 Cho $X \in \mathbb{S}^n$ và $t \in \mathbb{R}$.
 
 1. $\lambda_1(X) \le t$ khi và chỉ khi $t I - X \succeq 0$.
@@ -98,7 +98,7 @@ Phần 4. Cho $\Delta$ thỏa mãn @eq:cprg-det. Khối $\operatorname{Diag} \De
 Ngược lại, cho $t \le (\det X)^{1/n}$. Nếu $X$ suy biến, thì $t \le 0$, và $\Delta = 0$ thỏa mãn. Nếu $X \succ 0$, lấy [[cholesky-factorization|phân tích Cholesky]] $X = L L^{\mathsf T}$ với $L$ tam giác dưới và $L_{ii} > 0$ (@thm:cholesky). Đặt $\Delta = L \operatorname{Diag} L$. Nó là ma trận tam giác dưới với $\Delta_{ii} = L_{ii}^2$, nên $D = (\operatorname{Diag} L)^2$ và $\Delta D^{-1} \Delta^{\mathsf T} = L L^{\mathsf T} = X$. Theo @eq:cprg-schur, ma trận khối là $\succeq 0$, và $\prod_i \Delta_{ii} = (\det L)^2 = \det X$.
 :::
 
-Vậy trên đồ thị của $\lambda_1$, $s_k$ và $\sigma_1$ biểu diễn được bằng nón nửa xác định, với $Z$ và $s$ là các biến phụ cho $s_k$. Phần 3 với $m = 1$ cho $\lVert y \rVert \le t$, nên mỗi $\mathbb{L}^{n+1}$ là một bóng nửa xác định, và mỗi trung bình nhân cũng vậy. Với phần 4, dưới đồ thị của $\det^{1/n}$ trên $\mathbb{S}^n_+$ biểu diễn được bằng nón nửa xác định, với $\Delta$ và các biến của trung bình nhân là các biến phụ.
+Vậy trên đồ thị của $\lambda_1$, $s_k$ và $\sigma_1$ biểu diễn được bằng nón nửa xác định, với $Z$ và $s$ là các biến phụ cho $s_k$. Phần 3 với $m = 1$ cho $\lVert y \rVert \le t$, nên mỗi $\mathbb{L}^{n+1}$ biểu diễn được bằng nón nửa xác định, và dưới đồ thị của mỗi trung bình nhân cũng vậy. Với phần 4, dưới đồ thị của $\det^{1/n}$ trên $\mathbb{S}^n_+$ biểu diễn được bằng nón nửa xác định, với $\Delta$ và các biến của trung bình nhân là các biến phụ.
 
 Phần 4 cần dạng tam giác. Lấy ma trận đầy $\Delta = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$, nên $\operatorname{Diag} \Delta = I$, và $X = \Delta \Delta^{\mathsf T} = \begin{pmatrix} 2 & 2 \\ 2 & 2 \end{pmatrix}$. Theo @eq:cprg-schur, ma trận khối là $\succeq 0$, và $\Delta_{11} \Delta_{22} = 1$, nhưng $\det X = 0$.
 

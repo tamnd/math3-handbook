@@ -40,11 +40,11 @@ Ngược lại, lấy một nghiệm. Trước hết, $p_k = (\xi_k, \eta_k) \in
 
 Chứng minh cho thấy nhiều hơn thế. Viết $G_k(x)$ cho số $t \ge 0$ nhỏ nhất với $x \in t \Pi_N$. Theo bước hình chữ nhật, $G_k(x) \le G_k(y)$ mỗi khi $\lvert x_1 \rvert \le \lvert y_1 \rvert$ và $\lvert x_2 \rvert \le \lvert y_2 \rvert$. Và vì $\mathbb{B} \subseteq \Pi_N \subseteq \mathbb{B}/\cos(\pi/N)$,
 $$ G_k(x) \le \lVert x \rVert \le (1 + \delta(k)) \, G_k(x) , \qquad \delta(k) = \frac{1}{\cos(\pi/2^{k+1})} - 1 \le \frac{\pi^2}{4^{k+1}} . $$ {#eq:cprg-fold-error}
-Cận này đúng vì $1 - \cos \theta \le \theta^2/2$ và $\cos \theta \ge 1/\sqrt2$ với $\theta = \pi/N \le \pi/4$, nên $\delta(k) = (1 - \cos \theta)/\cos \theta \le \theta^2$. Thừa số $1 + \delta(k)$ là chính xác: đỉnh $(1/\cos(\pi/N), 0)$ của $\Pi_N$ có $G_k = 1$.
+Cận này đúng vì $1 - \cos \theta \le \theta^2/2$ và $\cos \theta \ge 1/\sqrt2$ với $\theta = \pi/N \le \pi/4$, nên $\delta(k) = (1 - \cos \theta)/\cos \theta \le \theta^2$. Thừa số $1 + \delta(k)$ là tốt nhất: đỉnh $(1/\cos(\pi/N), 0)$ của $\Pi_N$ có $G_k = 1$.
 
 Sau đây là một ví dụ tính tay với $k = 3$, tức là $N = 16$, năm biến và mười hai bất đẳng thức. Với $x = (1, 0)$, cách chọn dấu bằng cho
 $$ p_0 = (1, 0) , \quad p_1 = (\cos \tfrac{\pi}{4}, \sin \tfrac{\pi}{4}) , \quad p_2 = (\cos \tfrac{\pi}{8}, \sin \tfrac{\pi}{8}) , \quad p_3 = (\cos \tfrac{\pi}{16}, \sin \tfrac{\pi}{16}) . $$
-Chẳng hạn $\xi_3 = \cos \frac{\pi}{16} \cos \frac{\pi}{8} + \sin \frac{\pi}{16} \sin \frac{\pi}{8} = \cos \frac{\pi}{16}$, và $\eta_3 = \lvert \sin(\frac{\pi}{8} - \frac{\pi}{16}) \rvert$. Ở đây $\eta_3 = \tan \varphi_3 \, \xi_3$ xảy ra dấu bằng, và $G_3(1, 0) = \cos \frac{\pi}{16} \approx 0.98079$. Sai số là $\delta(3) = 1/\cos(\pi/16) - 1 \approx 0.019591$.
+Chẳng hạn $\xi_3 = \cos \frac{\pi}{16} \cos \frac{\pi}{8} + \sin \frac{\pi}{16} \sin \frac{\pi}{8} = \cos \frac{\pi}{16}$, và $\eta_3 = \lvert \sin(\frac{\pi}{8} - \frac{\pi}{16}) \rvert$. Ở đây dấu bằng xảy ra, $\eta_3 = \tan \varphi_3 \, \xi_3$, và $G_3(1, 0) = \cos \frac{\pi}{16} \approx 0.98079$. Sai số là $\delta(3) = 1/\cos(\pi/16) - 1 \approx 0.019591$.
 
 So sánh với @eq:cprg-polygon-bound cho $\varepsilon = \delta(k)$. Bất đẳng thức đó cho $m \ge \pi/(\pi/N) = N$, nên đa giác đều là đa giác tốt nhất, và trong mặt phẳng, nếu không có biến phụ thì cần $N$ bất đẳng thức. Các phép gấp dùng $2 k + 6 = 2 \log_2 N + 4$ bất đẳng thức.
 

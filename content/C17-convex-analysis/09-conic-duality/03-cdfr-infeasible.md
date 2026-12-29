@@ -7,7 +7,7 @@ $$ \begin{bmatrix} 0 & 1 \\ 1 & y \end{bmatrix} $$
 is never positive semidefinite, since it has a zero on the diagonal and a nonzero entry in the same row. But its eigenvalues are $\big( y \pm \sqrt{y^2 + 4} \big)/2$, and the negative one is $-2/\big( y + \sqrt{y^2 + 4} \big)$. This goes to $0$ as $y \to \infty$. So the distance of the matrix to $\mathbb{S}^2_+$ goes to $0$, and the line of these matrices comes as close to the cone as we like without meeting it (@fig:cdfr-weak). No certificate can show that a program has no feasible point if a small change of the data gives one. This section separates the two cases.
 
 ::: figure fig:cdfr-weak {fig=c17-cdfr-weak width=0.6}
-The plane of the matrices $\left[\begin{smallmatrix} a & 1 \\ 1 & c \end{smallmatrix}\right]$. The cone $\mathbb{S}^2_+$ meets it in the shaded region $a c \ge 1$, $a > 0$. The line $a = 0$ of the matrices of the opening paragraph does not meet the region, but its distance to it goes to $0$.
+The plane of the matrices $\left[\begin{smallmatrix} a & 1 \\ 1 & c \end{smallmatrix}\right]$. The cone $\mathbb{S}^2_+$ meets it in the shaded region $a c \ge 1$, $a > 0$. The line $a = 0$ of the matrices of the opening paragraph, with $c = y$, does not meet the region, but its distance to it goes to $0$.
 :::
 
 ::: theorem thm:cdfr-alternative (Conic Farkas lemma) {lean="none: Mathlib has ProperCone.hyperplane_separation' but no form with the closure of the image"}
@@ -38,7 +38,7 @@ If $v_j - k_j \to 0$ with $v_j \in V$ and $k_j \in K$, then $A k_j = b - A(v_j -
 We write $\operatorname{dist}(V, K)$ for this infimum, with $\operatorname{dist}(\emptyset, K) = +\infty$.
 
 ::: definition def:cdfr-weak-infeasibility (Weak and strong infeasibility) {lean="none: Mathlib has no conic programs"}
-Let the system (I) have no solution. It is **weakly infeasible** if $\operatorname{dist}(V, K) = 0$, and **strongly infeasible** if $\operatorname{dist}(V, K) > 0$, where $V = \{ x : A x = b \}$ may be empty. The program (P) has the same name as its system (I). The program (D) is weakly or strongly infeasible when $(c + \operatorname{range} A^*) \cap K^* = \emptyset$ and $\operatorname{dist}(c + \operatorname{range} A^*, K^*)$ is $0$ or positive.
+Let the system (I) have no solution. It is **weakly infeasible** if $\operatorname{dist}(V, K) = 0$, and *strongly infeasible* if $\operatorname{dist}(V, K) > 0$, where $V = \{ x : A x = b \}$ may be empty. The program (P) has the same name as its system (I). The program (D) is weakly or strongly infeasible when $(c + \operatorname{range} A^*) \cap K^* = \emptyset$ and $\operatorname{dist}(c + \operatorname{range} A^*, K^*)$ is $0$ or positive.
 :::
 
 If $V = \emptyset$, then $b \notin \operatorname{range} A$, and $\operatorname{range} A$ is closed and contains $A(K)$. With @lem:cdfr-distance, (I) is strongly infeasible exactly when $b \notin \operatorname{cl} A(K)$, and weakly infeasible exactly when $b \in \operatorname{cl} A(K) \setminus A(K)$. So weak infeasibility needs an image that is not closed.

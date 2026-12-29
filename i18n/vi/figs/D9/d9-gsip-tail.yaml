@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-gsip-tail.py in Vietnamese.
+alt:
+  d9-gsip-tail: "Hai hàng điểm trên các mức lẻ từ 1 đến 101, theo thang lôgarit từ 10 mũ -12 đến 1. Hàng trên là các trọng lượng của hàm đa số của 101 bit. Hàng này giảm từ khoảng 0.64 ở mức 1 xuống khoảng 0.0015 gần mức 77, rồi tăng lên khoảng 0.006 ở mức 101. Hàng dưới là các trọng lượng sau nhiễu. Hàng này giảm xuống khoảng 3 nhân 10 mũ -12 ở mức 99 và tăng lên một chút ở mức 101."

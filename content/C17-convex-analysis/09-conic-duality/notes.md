@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Duffin introduced conic linear programs in 1957 [@duffin1957; @pataki2013a, Section 1]. Borwein and Wolkowicz restricted a convex program to its minimal cone in 1981, which gives duality without a constraint qualification, and they named the method facial reduction [@borweinwolkowicz1981; @borweinwolkowicz1981f]. Grone, Johnson, Sá and Wolkowicz proved in 1984 that the chordal graphs are the patterns with a positive semidefinite completion for each partial positive semidefinite matrix [@gronejohnsonsawolkowicz1984; @drusvyatskiywolkowicz2017, Section 5.4].
+Duffin introduced conic linear programs in 1956 [@duffin1957; @pataki2013a, Section 1]. Borwein and Wolkowicz restricted a convex program to its minimal cone in 1981, which gives duality without a constraint qualification, and they named the method facial reduction [@borweinwolkowicz1981; @borweinwolkowicz1981f]. Grone, Johnson, Sá and Wolkowicz proved in 1984 that the chordal graphs are the patterns with a positive semidefinite completion for each partial positive semidefinite matrix [@gronejohnsonsawolkowicz1984; @drusvyatskiywolkowicz2017, Section 5.4].
 
 Ramana gave his exact dual for semidefinite programs in 1997 [@ramana1997]. In the same year Porkolab and Khachiyan bounded the cost of semidefinite feasibility for a fixed number of variables or a fixed size, and the sizes of the solutions [@porkolabkhachiyan1997]. Sturm proved his error bound in 2000 [@sturm2000].
 

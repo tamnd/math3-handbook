@@ -1,0 +1,12 @@
+key: bogart1973
+type: article
+authors: [Kenneth P. Bogart]
+title: "Maximal dimensional partially ordered sets I. Hiraguchi's theorem"
+journal: Discrete Mathematics
+volume: 5
+number: 1
+year: 1973
+pages: 21-31
+doi: 10.1016/0012-365x(73)90024-1
+open: false
+note: Gives a proof of Hiraguchi's bound on the dimension in terms of the number of elements.

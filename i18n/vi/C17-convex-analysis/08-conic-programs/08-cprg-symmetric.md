@@ -1,7 +1,7 @@
 ---
 title: "Các nón đối xứng"
 source: content/C17-convex-analysis/08-conic-programs/08-cprg-symmetric.md
-source_hash: "b766edf0"
+source_hash: "b6fe2cda"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,8 +120,8 @@ mâu thuẫn. Vậy $x \in K$.
 Bây giờ cố định $t > 0$, đặt $A = t T$ và $\alpha = \lVert A \rVert$, và cho $n > 2 \alpha$. Đặt $B = A/n$, $P = (I - B)^{-1}$ và $Q = e^{B}$. Vì $P = \frac{n}{t} (\frac{n}{t} I - T)^{-1}$ và $\frac{n}{t} > \lVert T \rVert$, bước thứ nhất cho $P K \subseteq K$, nên $P^n K \subseteq K$. Ta chứng minh $P^n \to e^A$.
 
 - Từ $\lVert (I - B) z \rVert \ge (1 - \lVert B \rVert) \lVert z \rVert$ ta được $\lVert P \rVert \le 1/(1 - \alpha/n) \le 2$. Chuỗi lũy thừa cho $\lVert Q \rVert \le e^{\alpha/n}$.
-- Chuỗi lũy thừa cho $I - (I - B) Q = \sum_{k \ge 2} \frac{k - 1}{k!} B^k$. Vì $\frac{k - 1}{k!} \le \frac{1}{2 (k - 2)!}$, chuẩn của nó nhiều nhất là $\frac12 (\alpha/n)^2 e^{1/2} \le (\alpha/n)^2$. Vậy $\lVert P - Q \rVert = \lVert P (I - (I - B) Q) \rVert \le 2 \alpha^2/n^2$.
-- $1 - r \ge e^{-2 r}$ với $0 \le r \le \frac12$, vì $\log(1 - r)$ lõm và bất đẳng thức đúng tại cả hai đầu mút. Vậy $\lVert P \rVert^{n-1}$ và $\lVert Q \rVert^{n-1}$ đều nhiều nhất là $e^{2 \alpha}$.
+- Chuỗi lũy thừa cho $I - (I - B) Q = \sum_{k \ge 2} \frac{k - 1}{k!} B^k$. Vì $\frac{k - 1}{k!} \le \frac{1}{2 (k - 2)!}$, chuẩn của nó không vượt quá $\frac12 (\alpha/n)^2 e^{1/2} \le (\alpha/n)^2$. Vậy $\lVert P - Q \rVert = \lVert P (I - (I - B) Q) \rVert \le 2 \alpha^2/n^2$.
+- $1 - r \ge e^{-2 r}$ với $0 \le r \le \frac12$, vì $\log(1 - r)$ lõm và bất đẳng thức đúng tại cả hai đầu mút. Vậy $\lVert P \rVert^{n-1}$ và $\lVert Q \rVert^{n-1}$ đều không vượt quá $e^{2 \alpha}$.
 
 Từ $P^n - Q^n = \sum_{k=0}^{n-1} P^k (P - Q) Q^{n-1-k}$ ta được $\lVert P^n - Q^n \rVert \le n e^{2 \alpha} \cdot 2 \alpha^2/n^2 \to 0$. Vì $B$ giao hoán với chính nó, $Q^n = e^{n B} = e^{A}$ (@pit:dyn-exp-sum). Do đó $P^n z \to e^{A} z$ với $z \in K$, và $e^{A} z \in K$ vì $K$ đóng.
 :::
@@ -148,7 +148,7 @@ Với $x = (3, 4, 6)$ trong nhân tử spin, ánh xạ $e^{L(a)}$ với $a = (\l
 
 ## Phân loại
 
-Tích của các nón đối xứng là nón đối xứng, với tổng của các tích trong. Các đại số khác nhau có thể cho cùng một nón, sai khác một song ánh tuyến tính. Chẳng hạn, $\begin{pmatrix} a & b \\ b & c \end{pmatrix} \mapsto (\frac{a - c}{2}, b, \frac{a + c}{2})$ biến $\mathbb{S}^2_+$ lên $\mathbb{L}^3$. Thật vậy, $X \succeq 0$ nghĩa là $a + c \ge 0$ và $a c - b^2 \ge 0$, và $a c = (\frac{a + c}{2})^2 - (\frac{a - c}{2})^2$. Một nón lồi là *bất khả quy* khi nó không phải là tổng trực tiếp của hai nón lồi không tầm thường. Hai nón các bình phương là *đẳng cấu Jordan* khi có một ánh xạ tuyến tính khả nghịch giữ nguyên phép nhân Jordan biến đại số này, và do đó nón này, lên đại số kia.
+Tích của các nón đối xứng là nón đối xứng, với tổng của các tích trong. Các đại số khác nhau có thể cho cùng một nón, sai khác một song ánh tuyến tính. Chẳng hạn, $\begin{pmatrix} a & b \\ b & c \end{pmatrix} \mapsto (\frac{a - c}{2}, b, \frac{a + c}{2})$ biến $\mathbb{S}^2_+$ lên $\mathbb{L}^3$. Thật vậy, $X \succeq 0$ nghĩa là $a + c \ge 0$ và $a c - b^2 \ge 0$, và $a c = (\frac{a + c}{2})^2 - (\frac{a - c}{2})^2$. Một nón lồi là *bất khả quy* khi nó không phải là tổng trực tiếp của hai nón lồi không tầm thường. Xét hai nón đối xứng là nón các bình phương của hai đại số Jordan Euclid. Chúng là *đẳng cấu Jordan* khi có một ánh xạ tuyến tính khả nghịch giữ nguyên phép nhân Jordan biến đại số này, và do đó nón này, lên đại số kia.
 
 ::: theorem thm:cprg-classification (Phân loại các nón đối xứng) {lean="none: Mathlib không có các nón đối xứng"}
 Mọi nón đối xứng đều là tổng trực tiếp trực giao duy nhất (sai khác thứ tự) của các nón đối xứng bất khả quy không tầm thường. Mọi nón đối xứng bất khả quy không tầm thường đều đẳng cấu Jordan với một thành viên của một trong năm họ:

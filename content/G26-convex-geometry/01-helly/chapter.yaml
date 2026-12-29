@@ -1,5 +1,5 @@
 title: "The theorems of Carathéodory, Radon and Helly"
-budget: 32
+budget: 30
 concepts: [simplex-rn, radon-theorem, radon-partition, helly-theorem, centerpoint, jung-theorem, kirchberger-theorem, minkowski-extreme-point-theorem, colourful-caratheodory-theorem, tverberg-theorem]
 figures: [g26-cvxh-discs, g26-cvxh-caratheodory, g26-cvxh-radon, g26-cvxh-helly, g26-cvxh-separation, g26-cvxh-colourful, g26-cvxh-tverberg]
 sources: [caratheodory1907, steinitz1913, radon1921, helly1923, jung1901, kirchberger1903, tverberg1966, barany1982, rockafellar1970, matousek2003, baranysoberon2018, deloera2019, limmccann2021, mathlib2026]

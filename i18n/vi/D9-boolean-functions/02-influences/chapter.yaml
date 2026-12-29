@@ -1,9 +1,9 @@
 title: "Độ ảnh hưởng và bất đẳng thức Poincaré"
-budget: 28
+budget: 26
 concepts: [influence-of-coordinate, pivotal-coordinate, total-influence, discrete-derivative-cube, poincare-inequality-cube, edge-isoperimetric-inequality-cube, tribes-function]
 figures: [d9-infl-committees, d9-infl-edges, d9-infl-lattice, d9-infl-path, d9-infl-total, d9-infl-isoperimetry, d9-infl-tribes]
 sources: [odonnell2014, garbansteif2014, harper1964, efronstein1981, steele1986, penrose1946, mathlib2026]
 source: content/D9-boolean-functions/02-influences/chapter.yaml
-source_hash: "d5ec91cd"
+source_hash: "539b6a6e"
 translator: agent
 reviewed_by: ""
