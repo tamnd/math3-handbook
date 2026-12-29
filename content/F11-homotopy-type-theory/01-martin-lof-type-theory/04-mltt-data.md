@@ -25,7 +25,7 @@ $$ \mathrm{ind}_{+}(C, f, g, \mathrm{inl}(a)) \equiv f(a), \qquad \mathrm{ind}_{
 We build the finite types from $\mathbf{0}$, $\mathbf{1}$ and sums, one new element at a time.
 
 ::: definition def:mltt-finite-types (Finite types) {lean="none: a definition of the type theory of the volume, which is not Lean"}
-The **finite type** $\mathrm{Fin}(n)$ for $n = 0, 1, 2, \dots$ is defined by recursion on $n$:
+The finite type $\mathrm{Fin}(n)$ for $n = 0, 1, 2, \dots$ is defined by recursion on $n$:
 
 $$ \mathrm{Fin}(0) := \mathbf{0}, \qquad \mathrm{Fin}(n + 1) := \mathrm{Fin}(n) + \mathbf{1}. $$
 
@@ -87,7 +87,7 @@ The eliminator itself satisfies the hypotheses with the paths $\mathrm{refl}$, b
 ## The integers
 
 ::: definition def:mltt-integers (Integers) {lean="none: the integers of Lean have two constructors, not the three of the volume"}
-The type $\mathbb{Z}$ of **integers** has three constructors,
+The type $\mathbb{Z}$ of integers has three constructors,
 
 $$ \mathrm{zero} : \mathbb{Z}, \qquad \mathrm{pos} : \mathbb{N} \to \mathbb{Z}, \qquad \mathrm{neg} : \mathbb{N} \to \mathbb{Z}. $$
 

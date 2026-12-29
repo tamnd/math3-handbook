@@ -50,7 +50,7 @@ In many proofs one end point is a fixed term, and the motive makes sense only fo
 Let $a : A$, let $C : \Pi(y : A)\, ((a = y) \to \mathcal{U})$, and let $c : C(a, \mathrm{refl}_a)$. Then there is a function $f : \Pi(y : A)\, \Pi(p : a = y)\, C(y, p)$ with $f(a, \mathrm{refl}_a) \equiv c$.
 :::
 
-The rule of the theorem is **[[based-path-induction|based path induction]]**. @fig:mltt-based draws it. Only the end $y$ moves, back along $p$ to $a$, and the path becomes $\mathrm{refl}_a$.
+The rule of the theorem is **based path induction**. @fig:mltt-based draws it. Only the end $y$ moves, back along $p$ to $a$, and the path becomes $\mathrm{refl}_a$.
 
 ::: figure fig:mltt-based {fig=f11-mltt-based width=1.0}
 Based path induction. The start point $a$ stays fixed. On the left, a path $p$ from $a$ to a free end $y$, with the motive $C(y, p)$. In the middle, $y$ slides back along $p$. On the right, $y$ has reached $a$, the path is $\mathrm{refl}_a$, and the case $c$ is an element of $C(a, \mathrm{refl}_a)$.
