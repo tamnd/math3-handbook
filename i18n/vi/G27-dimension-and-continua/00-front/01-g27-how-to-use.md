@@ -92,7 +92,7 @@ $\mathcal{U}$ và $\mathcal{V}$ là các phủ mở. Cấp $\operatorname{ord} \
 
 $C(X, Y)$ là không gian các ánh xạ liên tục từ một không gian mêtric compact $X$ vào một không gian mêtric $Y$, với mêtric sup $d_\infty$. $\operatorname{Aut}(X)$ là nhóm các phép đồng phôi của một không gian mêtric compact $X$. $\mathcal{D} = (D_1, \dots, D_m)$ là một xích với các mắt xích $D_i$, ở Chương 10.
 
-Một compactum là một không gian mêtric compact. Một continuum là một không gian mêtric compact liên thông khác rỗng, và nó không suy biến nếu nó có nhiều hơn một điểm. Một ánh xạ là một hàm liên tục, và một $\varepsilon$-ánh xạ là một ánh xạ $f$ với $\operatorname{diam} f^{-1}(y) < \varepsilon$ cho mỗi $y$. Một đa diện là không gian $|K|$ của một phức đơn hình $K$, và $K$ hữu hạn, trừ ở Mục 2.6 và 9.3. Một chỉ dẫn như “G5, Mục 7.4” trỏ tới một mục của G5.
+Một compactum là một không gian mêtric compact. Một continuum là một không gian mêtric compact liên thông khác rỗng, và nó không suy biến nếu nó có nhiều hơn một điểm. Một ánh xạ là một hàm liên tục, và một $\varepsilon$-ánh xạ là một ánh xạ $f$ sao cho $\operatorname{diam} f^{-1}(y) < \varepsilon$ với mỗi $y$. Một đa diện là không gian $|K|$ của một phức đơn hình $K$, và $K$ hữu hạn, trừ ở Mục 2.6 và 9.3. Một chỉ dẫn như “G5, Mục 7.4” trỏ tới một mục của G5.
 
 ## Bốn phần
 

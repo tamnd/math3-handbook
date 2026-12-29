@@ -1,7 +1,7 @@
 ---
 title: "Đường cong Hilbert"
 source: content/G27-dimension-and-continua/01-peano-curves/02-pean-hilbert.md
-source_hash: "9a16abc7"
+source_hash: "fcce3c5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Tại $t = \tfrac{i+1}{4}$, hai quy tắc cho $w_i(b)$ và $w_{i+1}(a)$, và hai
 
 $$ d_\infty(\Phi \gamma, \Phi \gamma') \le \tfrac12 \, d_\infty(\gamma, \gamma') . $$
 
-Theo định lý điểm bất động Banach (@thm:cmap-banach), $\Phi$ có đúng một điểm bất động, và các lặp $\Phi^n \gamma$ của mỗi $\gamma \in \mathcal{P}$ hội tụ đều tới điểm đó.
+Theo định lý điểm bất động Banach (@thm:cmap-banach), $\Phi$ có đúng một điểm bất động, và các ảnh lặp $\Phi^n \gamma$ của mỗi $\gamma \in \mathcal{P}$ hội tụ đều tới điểm đó.
 
 ::: definition def:pean-hilbert-curve (Đường cong Hilbert) {lean="none: Mathlib has no Hilbert curve; the tie waits for Math3/G27/Ch01Peano.lean"}
 **Đường cong Hilbert** là ánh xạ duy nhất $H \colon I \to I^2$ với $H(0) = (0, 0)$, $H(1) = (1, 0)$ và $\Phi H = H$.

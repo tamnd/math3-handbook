@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G27-dimension-and-continua/01-peano-curves/exercises.md
-source_hash: "c4b3319d"
+source_hash: "eb0db70b"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Cho $R(x, y) = (1 - x, y)$, phép đối xứng của $I^2$ qua đường thẳn
 :::
 
 ::: exercise exr:pean-centre-polygon {level=1}
-Cho $c_0, \dots, c_{4^n - 1}$ là tâm của các ô có độ dài $n$, theo thứ tự của các từ của chúng. Cho $\gamma_n \colon I \to I^2$ là đường đi bằng $c_0$ trên $[0, \tfrac12 4^{-n}]$, bằng $c_{4^n - 1}$ trên $[1 - \tfrac12 4^{-n}, 1]$, nhận giá trị $c_k$ tại thời điểm $(k + \tfrac12) 4^{-n}$, và tuyến tính giữa các thời điểm này. Chỉ ra rằng $\lvert \gamma_n(t) - H(t) \rvert \le \sqrt{2} \cdot 2^{-n}$ với mọi $t$. Vậy các đường gấp khúc của @fig:pean-hilbert hội tụ đều về $H$.
+Cho $c_0, \dots, c_{4^n - 1}$ là tâm của các ô của các từ có độ dài $n$, theo thứ tự của các từ. Cho $\gamma_n \colon I \to I^2$ là đường đi bằng $c_0$ trên $[0, \tfrac12 4^{-n}]$, bằng $c_{4^n - 1}$ trên $[1 - \tfrac12 4^{-n}, 1]$, nhận giá trị $c_k$ tại thời điểm $(k + \tfrac12) 4^{-n}$, và tuyến tính giữa các thời điểm này. Chỉ ra rằng $\lvert \gamma_n(t) - H(t) \rvert \le \sqrt{2} \cdot 2^{-n}$ với mọi $t$. Vậy các đường gấp khúc của @fig:pean-hilbert hội tụ đều về $H$.
 :::
 
 ::: exercise exr:pean-harmonic-comb {level=1}
@@ -19,7 +19,7 @@ Cái lược là hợp $K \subseteq \mathbb{R}^2$ của đoạn thẳng $I \time
 :::
 
 ::: exercise exr:pean-warsaw-circle {level=2}
-Cho $G = \{ (x, \sin(1/x)) : 0 < x \le 1/\pi \}$, cho $J = \{ 0 \} \times [-1, 1]$, và cho $A$ là cung gấp khúc đi qua $(0, -1)$, $(0, -2)$, $(1/\pi, -2)$ và $(1/\pi, 0)$. Hợp $W = G \cup J \cup A$ là đường tròn Warsaw. Chỉ ra rằng $W$ là một continuum, rằng nó liên thông cung, và rằng nó không liên thông địa phương. Vậy chiều ngược lại của @thm:pean-arcwise sai.
+Cho $G = \{ (x, \sin(1/x)) : 0 < x \le 1/\pi \}$, cho $J = \{ 0 \} \times [-1, 1]$, và cho $A$ là cung gấp khúc đi qua $(0, -1)$, $(0, -2)$, $(1/\pi, -2)$ và $(1/\pi, 0)$. Hợp $W = G \cup J \cup A$ là đường tròn Warsaw. Chỉ ra rằng $W$ là một continuum, rằng nó liên thông cung, và rằng nó không liên thông địa phương. Vậy mệnh đề đảo của @thm:pean-arcwise sai.
 :::
 
 ::: exercise exr:pean-peano-holder {level=2}
@@ -44,11 +44,11 @@ Trong chứng minh của @thm:pean-alexandroff-hausdorff, lặp lại một số
 
 ::: exercise exr:pean-three-sets {level=2}
 1. Cho $A_0, A_1, A_2$ là các tập đóng phủ $\Delta^2$, sao cho $A_i$ không gặp mặt tối đa $F_i$ với mỗi $i$. Chỉ ra rằng $A_0 \cap A_1 \cap A_2 \ne \varnothing$.
-2. Hãy cho ba tập đóng phủ $\Delta^2$, với $e_i \in A_i$ với mỗi $i$, có giao rỗng. Điều kiện nào của phần 1 không thỏa?
+2. Hãy cho ba tập đóng phủ $\Delta^2$, sao cho $e_i \in A_i$ với mỗi $i$ và giao của chúng rỗng. Điều kiện nào của phần 1 không thỏa?
 :::
 
 ::: exercise exr:pean-brouwer-sperner {level=2}
-Chứng minh @cor:pean-brouwer cho $\Delta^n$ từ @thm:pean-sperner, không dùng @lem:pean-kkm. Cho $f \colon \Delta^n \to \Delta^n$ liên tục, và gán cho mỗi đỉnh $v$ của một phép tam giác phân mịn một nhãn $i \in \chi(v)$ với $f(v)_i \le v_i$. Chỉ ra rằng có một $i$ như vậy, rồi cho các phép tam giác phân mịn dần.
+Chứng minh @cor:pean-brouwer cho $\Delta^n$ từ @thm:pean-sperner, không dùng @lem:pean-kkm. Cho $f \colon \Delta^n \to \Delta^n$ liên tục, và gán cho mỗi đỉnh $v$ của một phép tam giác phân mịn một nhãn $i \in \chi(v)$ sao cho $f(v)_i \le v_i$. Chỉ ra rằng có một $i$ như vậy, rồi cho các phép tam giác phân mịn dần.
 :::
 
 ::: exercise exr:pean-earring {level=2}
@@ -67,7 +67,7 @@ Chỉ ra rằng không có ánh xạ $\gamma \colon I \to Q$ lên khối lập p
 :::
 
 ::: exercise exr:pean-dendrite {level=3}
-Một đenđrit là một continuum Peano không chứa đường cong đóng đơn nào, tức là không chứa tập con nào đồng phôi với một đường tròn. Chỉ ra rằng trong một đenđrit, hai điểm phân biệt là các điểm đầu mút của đúng một cung tôpô.
+Một đenđrit (dendrite) là một continuum Peano không chứa đường cong đóng đơn nào, tức là không chứa tập con nào đồng phôi với một đường tròn. Chỉ ra rằng trong một đenđrit, hai điểm phân biệt là các điểm đầu mút của đúng một cung tôpô.
 :::
 
 ::: exercise exr:pean-four-values {level=3}

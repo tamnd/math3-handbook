@@ -32,14 +32,14 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pean-hahn-mazurkiewicz
-1. Trong @lem:pean-small-paths, bước 1 lấy các tập mở liên thông $V_x$ nằm trong các quả cầu nhỏ. Chứng minh chiều ngược lại dùng bổ đề này thông qua @lem:pean-small-arcs, và @thm:pean-arcwise dùng nó thông qua @cor:pean-locally-path-connected. Ánh xạ $\varphi$ từ tập Cantor chỉ cần tính compact.
+1. Trong @lem:pean-small-paths, bước 1 lấy các tập mở liên thông $V_x$ nằm trong các quả cầu nhỏ. Chứng minh điều ngược lại dùng bổ đề này thông qua @lem:pean-small-arcs, và @thm:pean-arcwise dùng nó thông qua @cor:pean-locally-path-connected. Ánh xạ $\varphi$ từ tập Cantor chỉ cần tính compact.
 2. Cận dưới đúng $\eta(a, b)$ không nhất thiết đạt được bởi một cung. Độ nới $b - a$ dương, nên có một cung với đường kính nhỏ hơn $\eta(a, b) + (b - a)$. Độ nới này dần tới $0$ cùng với độ dài của khe hở, nên các cung trên các khe hở ngắn vẫn nhỏ.
 3. Có. Hàm $u(x) = x \sin(1/x)$ với $x > 0$, cùng $u(0) = 0$, liên tục trên $I$, vì $\lvert u(x) \rvert \le x$. Bao đóng $G$ là đồ thị của $u$ trên $I$, và $x \mapsto (x, u(x))$ ánh xạ $I$ lên nó. Vậy $G$ thậm chí là một cung.
 :::
 
 ::: answer chk:pean-sperner
 1. Bây giờ các nhãn là $0, 1, 2$ tại $e_0, e_1, e_2$, và $0, 2, 0, 2$ tại $m_{01}, m_{12}, m_{02}, c$. Tam giác $e_1 m_{01} c$ có các nhãn $1, 0, 2$, và nó là tam giác đủ nhãn duy nhất: các tam giác khác có tập nhãn $\{0, 2\}$, $\{1, 2\}$ hoặc $\{2\}$. Số đếm $1$ là số lẻ.
-2. Giả sử có một đơn hình được đi vào hai lần, và cho $\sigma$ là đơn hình đầu tiên mà lần đi vào thứ hai của nó xảy ra. Ở lần thăm đầu tiên, cuộc đi vào $\sigma$ qua một cửa và rời nó qua cửa kia, và $\sigma$ không có cửa thứ ba. Cửa xuất phát nằm trên biên, không có đơn hình nào phía sau nó. Vậy lần đi vào thứ hai xảy ra qua một trong hai cửa này, từ đơn hình $\tau$ ở phía bên kia của cửa đó. Cuộc đi đã ở trong $\tau$ ngay trước hoặc ngay sau lần thăm đầu tiên của $\sigma$. Cuộc đi không bao giờ rời một đơn hình qua cửa mà nó đã đi vào, nên lúc này nó ở trong $\tau$ lần thứ hai. Điều này xảy ra trước lần đi vào thứ hai của $\sigma$, mâu thuẫn với cách chọn $\sigma$.
+2. Giả sử có một đơn hình được đi vào hai lần, và cho $\sigma$ là đơn hình đầu tiên mà lần đi vào thứ hai của nó xảy ra. Ở lần thăm đầu tiên, cuộc đi đã đi vào $\sigma$ qua một cửa và rời nó qua cửa kia, và $\sigma$ không có cửa thứ ba. Cửa xuất phát nằm trên biên, không có đơn hình nào phía sau nó. Vậy lần đi vào thứ hai xảy ra qua một trong hai cửa này, từ đơn hình $\tau$ ở phía bên kia của cửa đó. Cuộc đi đã ở trong $\tau$ ngay trước hoặc ngay sau lần thăm đầu tiên của $\sigma$. Cuộc đi không bao giờ rời một đơn hình qua cửa mà nó đã đi vào, nên lúc này nó ở trong $\tau$ lần thứ hai. Điều này xảy ra trước lần đi vào thứ hai của $\sigma$, mâu thuẫn với cách chọn $\sigma$.
 3. Ánh xạ $x \mapsto -x$ giữ cố định $0$, như định lý Brouwer đòi hỏi. Một phép quay của $S^1$ một góc không phải là bội của $2 \pi$ không có điểm bất động. Điều này không mâu thuẫn, vì $S^1$ không đồng phôi với một đĩa.
 :::
 
@@ -134,7 +134,7 @@ Các ô liên tiếp có chung một cạnh, như @prop:pean-hilbert-onto nói. 
 :::
 
 ::: solution exr:pean-cube-not-holder
-Giả sử $\gamma$ là một ánh xạ như vậy. Cho $k \ge 1$, và cho $P_k$ là tập các điểm đã cho. Tập này có $(2^k + 1)^k > 2^{k^2}$ điểm. Hai điểm phân biệt của $P_k$ khác nhau ở một vị trí $n \le k$ nào đó ít nhất $2^{-k}$, nên khoảng cách giữa chúng ít nhất là $2^{-n} 2^{-k} \ge 4^{-k}$. Cắt $I$ thành $N$ đoạn có độ dài $\tfrac1N$, với $N$ là số nguyên nhỏ nhất sao cho $M N^{-\alpha} < 4^{-k}$. Khi đó $N \le (M 4^k)^{1/\alpha} + 1$. Ảnh của mỗi đoạn có đường kính không quá $M N^{-\alpha} < 4^{-k}$, nên nó chứa nhiều nhất một điểm của $P_k$. Vì $\gamma$ là toàn ánh, $N$ ảnh này phủ $P_k$, nên
+Giả sử $\gamma$ là một ánh xạ như vậy. Cho $k \ge 1$, và cho $P_k$ là tập các điểm đã cho. Tập này có $(2^k + 1)^k > 2^{k^2}$ điểm. Hai điểm phân biệt của $P_k$ khác nhau ít nhất $2^{-k}$ ở một vị trí $n \le k$ nào đó, nên khoảng cách giữa chúng ít nhất là $2^{-n} 2^{-k} \ge 4^{-k}$. Cắt $I$ thành $N$ đoạn có độ dài $\tfrac1N$, với $N$ là số nguyên nhỏ nhất sao cho $M N^{-\alpha} < 4^{-k}$. Khi đó $N \le (M 4^k)^{1/\alpha} + 1$. Ảnh của mỗi đoạn có đường kính không quá $M N^{-\alpha} < 4^{-k}$, nên nó chứa nhiều nhất một điểm của $P_k$. Vì $\gamma$ là toàn ánh, $N$ ảnh này phủ $P_k$, nên
 
 $$ 2^{k^2} < N \le M^{1/\alpha} \, 2^{2k/\alpha} + 1 . $$
 

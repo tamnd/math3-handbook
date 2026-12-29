@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hahn [@hahn1914] và Mazurkiewicz [@mazurkiewicz1920] đã tìm ra những không gian nào là ảnh liên tục của $I$. Mục 1.4 đã chứng minh rằng một không gian như vậy là một continuum Peano. Ở đây ta chứng minh chiều ngược lại. Hai chiều cùng nhau tạo thành **định lý Hahn-Mazurkiewicz**. Chứng minh dùng ánh xạ từ tập Cantor ở Mục 1.3 và các cung nhỏ ở Mục 1.4. Ánh xạ đi theo $\varphi$ trên $C$ và băng qua mỗi khe hở của $C$ dọc theo một cung.
+Hahn [@hahn1914] và Mazurkiewicz [@mazurkiewicz1920] đã tìm ra những không gian nào là ảnh liên tục của $I$. Mục 1.4 đã chứng minh rằng một không gian như vậy là một continuum Peano. Ở đây ta chứng minh điều ngược lại. Hai phần này cùng nhau tạo thành **định lý Hahn-Mazurkiewicz**. Chứng minh dùng ánh xạ từ tập Cantor ở Mục 1.3 và các cung nhỏ ở Mục 1.4. Ánh xạ đi theo $\varphi$ trên $C$ và băng qua mỗi khe hở của $C$ dọc theo một cung.
 
 ::: theorem thm:pean-hahn-mazurkiewicz (Hahn-Mazurkiewicz) {lean="none: Mathlib has no Peano continua; the tie waits for Math3/G27/Ch01Peano.lean"}
 Một không gian Hausdorff $Y$ là một ảnh liên tục của $I$ khi và chỉ khi $Y$ là một continuum Peano.
@@ -15,9 +15,9 @@ Một không gian Hausdorff $Y$ là một ảnh liên tục của $I$ khi và ch
 ::: proof
 Nếu $Y$ là một ảnh của $I$, thì nó là một continuum Peano theo @prop:pean-hausdorff-image.
 
-Với chiều ngược lại, ta làm theo một kế hoạch ba bước. Trước hết ta lấy một ánh xạ $\varphi$ từ $C$ lên $X$. Rồi ta nối ảnh của hai điểm đầu mút của mỗi khe hở bằng một cung có đường kính nhỏ. Cuối cùng ta kiểm tra tính liên tục bên trong các khe hở, tại các điểm đầu mút của chúng và tại các điểm khác của $C$.
+Với điều ngược lại, ta làm theo một kế hoạch ba bước. Trước hết ta lấy một ánh xạ $\varphi$ từ $C$ lên $X$. Rồi ta nối ảnh của hai điểm đầu mút của mỗi khe hở bằng một cung có đường kính nhỏ. Cuối cùng ta kiểm tra tính liên tục bên trong các khe hở, tại các điểm đầu mút của chúng và tại các điểm khác của $C$.
 
-Cho $X$ là một continuum Peano. Theo @thm:pean-alexandroff-hausdorff, có một ánh xạ $\varphi$ từ $C$ lên $X$. Tập $I \setminus C$ là hợp của đếm được các khoảng mở rời nhau $(a, b)$ với $a, b \in C$, gọi là các khe hở của $C$. Tổng độ dài của chúng không quá $1$, nên với mỗi $\delta > 0$ chỉ có hữu hạn khe hở dài hơn $\delta$. Nếu $\varphi(a) = \varphi(b)$, cho $p_{ab}$ là đường đi hằng tại điểm này. Nếu không, theo @thm:pean-arcwise, có những cung tôpô trong $X$ có các điểm đầu mút $\varphi(a)$ và $\varphi(b)$. Cho $\eta(a, b)$ là cận dưới đúng của các đường kính của chúng, chọn một cung $A_{ab}$ như vậy có đường kính nhỏ hơn $\eta(a, b) + (b - a)$, và cho $p_{ab} \colon I \to A_{ab}$ là một phép đồng phôi với $p_{ab}(0) = \varphi(a)$ và $p_{ab}(1) = \varphi(b)$. Định nghĩa $F \colon I \to X$ bởi
+Cho $X$ là một continuum Peano. Theo @thm:pean-alexandroff-hausdorff, có một ánh xạ $\varphi$ từ $C$ lên $X$. Tập $I \setminus C$ là hợp của một họ đếm được các khoảng mở rời nhau $(a, b)$ với $a, b \in C$, gọi là các khe hở của $C$. Tổng độ dài của chúng không quá $1$, nên với mỗi $\delta > 0$ chỉ có hữu hạn khe hở dài hơn $\delta$. Nếu $\varphi(a) = \varphi(b)$, cho $p_{ab}$ là đường đi hằng tại điểm này. Nếu không, theo @thm:pean-arcwise, có những cung tôpô trong $X$ có các điểm đầu mút $\varphi(a)$ và $\varphi(b)$. Cho $\eta(a, b)$ là cận dưới đúng của các đường kính của chúng, chọn một cung $A_{ab}$ như vậy có đường kính nhỏ hơn $\eta(a, b) + (b - a)$, và cho $p_{ab} \colon I \to A_{ab}$ là một phép đồng phôi với $p_{ab}(0) = \varphi(a)$ và $p_{ab}(1) = \varphi(b)$. Định nghĩa $F \colon I \to X$ bởi
 
 $$ F(t) = \varphi(t) \ \text{ với } t \in C, \qquad F(t) = p_{ab} \Big( \frac{t - a}{b - a} \Big) \ \text{ với } t \in (a, b) . $$
 
@@ -51,7 +51,7 @@ $$ L(t) = \frac{b - t}{b - a} \, \lambda(a) + \frac{t - a}{b - a} \, \lambda(b) 
 :::
 
 ::: check chk:pean-hahn-mazurkiewicz
-1. Chứng minh chiều ngược lại dùng tính liên thông địa phương của $X$ ở đâu?
+1. Chứng minh điều ngược lại dùng tính liên thông địa phương của $X$ ở đâu?
 2. Vì sao ta cho phép độ nới $b - a$ khi chọn $p_{ab}$?
 3. Cho $G$ là bao đóng trong $\mathbb{R}^2$ của đồ thị của $x \sin(1/x)$ với $0 < x \le 1$. $G$ có phải là một ảnh liên tục của $I$ không?
 :::

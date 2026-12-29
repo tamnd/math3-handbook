@@ -26,7 +26,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 9. Cho $A$ và $B$ là hai tập đóng khác rỗng rời nhau của một không gian mêtric $X$. Viết ra một hàm liên tục $f \colon X \to [0, 1]$ với $f = 0$ trên $A$ và $f = 1$ trên $B$.
 10. Các khoảng $(-n, n)$ với $n \geq 1$ phủ $\mathbb{R}$. Tìm một phủ mở hữu hạn địa phương của $\mathbb{R}$ sao cho mỗi phần tử của nó nằm trong một trong các khoảng này.
 11. Cho $f \colon \mathbb{N} \to \{0, 1\}$ là hàm với $f(n) = 0$ khi $n$ chẵn và $f(n) = 1$ khi $n$ lẻ. Giải thích vì sao $f$ mở rộng được thành một ánh xạ liên tục $\beta f \colon \beta \mathbb{N} \to \{0, 1\}$. Chỉ ra rằng $\beta f$ nhận cả hai giá trị trên $\beta \mathbb{N} \setminus \mathbb{N}$.
-12. Cho $X$ là một không gian Hausdorff compact khác rỗng, và cho $X = F_1 \cup F_2 \cup \dots$ với mỗi $F_n$ là tập đóng. Chỉ ra rằng có một $F_n$ có điểm trong.
+12. Cho $X$ là một không gian Hausdorff compact khác rỗng, và cho $X = F_1 \cup F_2 \cup \dots$ với mỗi $F_n$ là tập đóng. Chỉ ra rằng một tập $F_n$ nào đó có điểm trong.
 13. Chỉ ra rằng khoảng mở $(0, 1)$ là một không gian Ba Lan, dù mêtric thông thường của nó không đầy đủ.
 14. Chỉ ra rằng tập các dãy $x \in I^{\mathbb{N}}$ với $x_1 \geq x_2 \geq x_3 \geq \dots$ là compact trong tôpô tích.
 

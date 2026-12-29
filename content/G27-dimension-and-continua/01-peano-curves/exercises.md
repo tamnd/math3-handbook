@@ -7,7 +7,7 @@ Let $R(x, y) = (1 - x, y)$, the reflection of $I^2$ in the line $x = \tfrac12$. 
 :::
 
 ::: exercise exr:pean-centre-polygon {level=1}
-Let $c_0, \dots, c_{4^n - 1}$ be the centres of the cells of length $n$, in the order of their words. Let $\gamma_n \colon I \to I^2$ be the path that is $c_0$ on $[0, \tfrac12 4^{-n}]$, is $c_{4^n - 1}$ on $[1 - \tfrac12 4^{-n}, 1]$, takes the value $c_k$ at the time $(k + \tfrac12) 4^{-n}$, and is linear between these times. Show that $\lvert \gamma_n(t) - H(t) \rvert \le \sqrt{2} \cdot 2^{-n}$ for all $t$. So the polygons of @fig:pean-hilbert converge uniformly to $H$.
+Let $c_0, \dots, c_{4^n - 1}$ be the centres of the cells of the words of length $n$, in the order of the words. Let $\gamma_n \colon I \to I^2$ be the path that is $c_0$ on $[0, \tfrac12 4^{-n}]$, is $c_{4^n - 1}$ on $[1 - \tfrac12 4^{-n}, 1]$, takes the value $c_k$ at the time $(k + \tfrac12) 4^{-n}$, and is linear between these times. Show that $\lvert \gamma_n(t) - H(t) \rvert \le \sqrt{2} \cdot 2^{-n}$ for all $t$. So the polygons of @fig:pean-hilbert converge uniformly to $H$.
 :::
 
 ::: exercise exr:pean-harmonic-comb {level=1}

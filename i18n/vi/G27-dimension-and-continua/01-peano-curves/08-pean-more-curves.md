@@ -24,5 +24,5 @@ Một kiểu trơn khác thì có thể có: đường cong Lebesgue của @ex:p
 
 ::: check chk:pean-more-curves
 1. Có ánh xạ Lipschitz nào từ $I$ lên $I^2$ không?
-2. @prop:pean-holder-limit có chỉ ra rằng ảnh của một đường cong Hölder với số mũ $\tfrac23$ có diện tích bằng không không?
+2. @prop:pean-holder-limit có chỉ ra rằng ảnh của một đường cong Hölder với số mũ $\tfrac23$ có diện tích bằng $0$ hay không?
 :::

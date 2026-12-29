@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Những không gian nào là ảnh liên tục của $I$? Mục này tìm các điều kiện cần và chứng minh công cụ chính cho chiều ngược lại: trong một không gian như vậy, hai điểm bất kỳ được nối bởi một cung.
+Những không gian nào là ảnh liên tục của $I$? Mục này tìm các điều kiện cần và chứng minh công cụ chính cho điều ngược lại: trong một không gian như vậy, hai điểm bất kỳ được nối bởi một cung.
 
 ::: definition def:pean-peano-continuum (Continuum Peano) {lean="none: Mathlib has no name for it; the tie waits for Math3/G27/Ch01Peano.lean"}
 Một **continuum Peano** là một continuum liên thông địa phương, tức là một không gian mêtric khác rỗng, compact, liên thông và liên thông địa phương.
@@ -16,7 +16,7 @@ Một **continuum Peano** là một continuum liên thông địa phương, tứ
 Một **cung tôpô** là một không gian $A$ đồng phôi với $I$. Nếu $h \colon I \to A$ là một phép đồng phôi, thì $h(0)$ và $h(1)$ là các điểm đầu mút của $A$. Một không gian $X$ là **liên thông cung** khi hai điểm phân biệt bất kỳ của $X$ là các điểm đầu mút của một cung tôpô trong $X$.
 :::
 
-Các điểm đầu mút không phụ thuộc vào $h$: chúng là các điểm $p$ của $A$ sao cho $A \setminus \{ p \}$ liên thông. Một cung tôpô là một đường đi có ánh xạ là đơn ánh, nên một không gian liên thông cung thì liên thông đường. Chiều ngược lại sai: đường thẳng có hai gốc (đường thẳng thực với điểm $0$ được nhân đôi) liên thông đường nhưng không liên thông cung, và nó không Hausdorff. Ta chỉ ra rằng chiều ngược lại đúng trong các continuum Peano.
+Các điểm đầu mút không phụ thuộc vào $h$: chúng là các điểm $p$ của $A$ sao cho $A \setminus \{ p \}$ liên thông. Một cung tôpô là một đường đi có ánh xạ là đơn ánh, nên một không gian liên thông cung thì liên thông đường. Điều ngược lại sai: đường thẳng có hai gốc (đường thẳng thực với điểm $0$ được nhân đôi) liên thông đường nhưng không liên thông cung, và nó không Hausdorff. Ta chỉ ra rằng điều ngược lại đúng trong các continuum Peano.
 
 ## Ảnh của các không gian mêtric compact
 
