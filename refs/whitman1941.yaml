@@ -1,0 +1,12 @@
+key: whitman1941
+type: article
+authors: [Philip M. Whitman]
+title: "Free lattices"
+journal: "Annals of Mathematics (2)"
+volume: 42
+number: 1
+year: 1941
+pages: 325-330
+doi: 10.2307/1969001
+open: false
+note: Not opened; read through the review by G. Köthe in the Jahrbuch über die Fortschritte der Mathematik, as zbMATH Open shows it. Gives a recursive rule that decides whether one lattice term lies below another in the free lattice, and shows that each element has a shortest term, unique up to the commutative and associative laws.

@@ -8802,6 +8802,60 @@
     vi: [các bổ sung đầy đủ Dedekind-MacNeille]
   home: A14/01-lattices-and-closure/08-ltc-polarities
   prerequisites: [polarity, complete-lattice, dedekind-cut]
+- id: prime-lattice-ideal
+  term:
+    en: prime ideal of a lattice
+    vi: iđêan nguyên tố của dàn
+  forms:
+    en: [prime ideals of a lattice]
+    vi: [các iđêan nguyên tố của dàn]
+  home: A14/02-modular-distributive-lattices/06-mdi-prime-ideals
+  prerequisites: [lattice-ideal]
+- id: prime-filter
+  term:
+    en: prime filter
+    vi: lọc nguyên tố
+  forms:
+    en: [prime filters]
+    vi: [các lọc nguyên tố]
+  home: A14/02-modular-distributive-lattices/06-mdi-prime-ideals
+  prerequisites: [lattice-filter]
+- id: distributive-prime-ideal-theorem
+  term:
+    en: prime ideal theorem for distributive lattices
+    vi: định lý iđêan nguyên tố cho dàn phân phối
+  forms:
+    en: [prime ideal theorems for distributive lattices]
+    vi: [các định lý iđêan nguyên tố cho dàn phân phối]
+  home: A14/02-modular-distributive-lattices/06-mdi-prime-ideals
+  prerequisites: [prime-lattice-ideal, prime-filter]
+- id: distributive-lattice-representation
+  term:
+    en: representation of distributive lattices
+    vi: biểu diễn dàn phân phối
+  forms:
+    en: [representations of distributive lattices]
+    vi: [các biểu diễn dàn phân phối]
+  home: A14/02-modular-distributive-lattices/07-mdi-representation
+  prerequisites: [prime-filter, distributive-prime-ideal-theorem]
+- id: monotone-boolean-function
+  term:
+    en: monotone Boolean function
+    vi: hàm Boole đơn điệu
+  forms:
+    en: [monotone Boolean functions]
+    vi: [các hàm Boole đơn điệu]
+  home: A14/02-modular-distributive-lattices/08-mdi-free-distributive
+  prerequisites: [boolean-function, order-preserving-map]
+- id: free-distributive-lattice
+  term:
+    en: free distributive lattice
+    vi: dàn phân phối tự do
+  forms:
+    en: [free distributive lattices]
+    vi: [các dàn phân phối tự do]
+  home: A14/02-modular-distributive-lattices/08-mdi-free-distributive
+  prerequisites: [lattice-order, monotone-boolean-function]
 - id: semiregular-action
   term:
     en: semiregular action

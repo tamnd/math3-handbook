@@ -1,0 +1,12 @@
+key: jakel2023
+type: article
+authors: [Christian Jäkel]
+title: "A computation of the ninth Dedekind number"
+journal: Journal of Computational Algebra
+volume: 6-7
+year: 2023
+pages: "100006"
+doi: 10.1016/j.jaca.2023.100006
+arxiv: "2304.00895"
+open: true
+note: Computes the ninth Dedekind number, 286386577668298411128469151667598498812366, with matrix multiplications and the symmetries of the free distributive lattice. The preprint appeared on arXiv on 3 April 2023, and the journal version later in 2023.
