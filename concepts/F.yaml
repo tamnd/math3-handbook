@@ -5518,10 +5518,10 @@
   prerequisites: [contractible-type, dependent-function-type, univalence-axiom]
 - id: type-family-classifier
   term:
-    en: classifying map of a family of types
+    en: classifying map of a type family
     vi: ánh xạ phân loại của một họ kiểu
   forms:
-    en: [classifying maps of families of types]
+    en: [classifying maps of type families]
     vi: [các ánh xạ phân loại của họ kiểu]
   home: F11/04-univalence-and-function-extensionality/07-uafe-families
   prerequisites: [universe-of-types, sigma-type, univalence-axiom, subobject-classifier]
