@@ -1,0 +1,4 @@
+# The labels of figs/F10/f10-intl-ivt.py in Vietnamese.
+'jump': 'nhảy'
+alt:
+  f10-intl-ivt: "Một hệ trục với beta theo chiều ngang và v theo chiều dọc. Một đường cong hình chữ S: một nhánh trên từ beta = -3, v khoảng 2,1 đến điểm ngoặt beta = 2, v = 1, một nhánh giữa từ đó trở lại beta = -2, v = -1, và một nhánh dưới từ đó đến beta = 3, v khoảng -2,1. Các đường thẳng đứng nét đứt tại beta = -2 và beta = 2. Tại beta = 2, một mũi tên đi xuống từ đầu mút của nhánh trên đến nhánh dưới tại v = -2, mang nhãn nhảy."
