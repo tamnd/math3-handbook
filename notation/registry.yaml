@@ -1209,6 +1209,8 @@ symbols:
         meaning: the annihilator of a subgroup H, the characters of the group that are 1 on H
       - scope: A15/09-classical-groups
         meaning: 'the subspace of the vectors that are orthogonal to a subset with respect to a form'
+      - scope: A14/03-boolean-algebras-stone-duality
+        meaning: 'the largest open set disjoint from an open set O, the complement of its closure, as O^\perp'
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -3114,6 +3116,8 @@ symbols:
         meaning: 'the length of a wire from the ground up to the height y, as S(y)'
       - scope: F8/08-omitting-types
         meaning: the Stirling number of the second kind, as S(n, k)
+      - scope: A14/03-boolean-algebras-stone-duality
+        meaning: 'the Stone space of a Boolean algebra A, the space of its ultrafilters, as S(A)'
       - scope: C17/07-polyhedra-complexity
         meaning: 'the points at distance at most \delta from a set K, as S(K, \delta)'
       - scope: G26/06-mixed-volumes
@@ -18490,6 +18494,8 @@ symbols:
         meaning: the sign of an element w of the Weyl group, its determinant on E, as \varepsilon(w)
       - scope: C7/04-flows-cuts
         meaning: 'the smallest \varepsilon with reduced costs of at least -\varepsilon in D_f, for a flow f, as \varepsilon(f)'
+      - scope: A14/03-boolean-algebras-stone-duality
+        meaning: 'the ultrafilter of the clopen sets that contain a point x of a space X, as \varepsilon(x)'
   # T5 Chapter 12
   - latex: '\varepsilon_{.}(.)'
     meaning: 'the Hasse invariant of a quadratic form over the rational numbers at the place v, as \varepsilon_v(Q)'
@@ -20142,6 +20148,9 @@ symbols:
   - latex: '[s]'
     meaning: 'the basic open set of the infinite sequences that begin with the finite sequence s'
     volume: F9
+    local:
+      - scope: A14/03-boolean-algebras-stone-duality
+        meaning: 'the cylinder of the points of a Cantor cube that agree with s on its finite domain'
   - latex: '\boldsymbol{\Sigma}^0_\alpha'
     meaning: 'the level $\alpha$ of the Borel hierarchy on the side of the unions; for $\alpha = 1$ the open sets'
     concept: borel-hierarchy
@@ -23240,6 +23249,26 @@ symbols:
     macro: '\operatorname{FD}()'
     meaning: 'the free distributive lattice on n generators, as \operatorname{FD}(n)'
     concept: free-distributive-lattice
+    volume: A14
+  # A14 Lattices and Universal Algebra, Chapter 3
+  - latex: '\operatorname{FC}(.)'
+    meaning: 'the algebra of the finite and the cofinite subsets of a set, as \operatorname{FC}(\mathbb{N})'
+    volume: A14
+  - latex: '\mathbb{N}^*'
+    meaning: 'the one-point compactification of the discrete space N, the set N together with a point at infinity'
+    concept: one-point-compactification
+    volume: A14
+  - latex: '\operatorname{Clop} .'
+    meaning: 'the Boolean algebra of the clopen subsets of a space X, as \operatorname{Clop} X'
+    concept: clopen-algebra
+    volume: A14
+  - latex: '\widehat{.}'
+    meaning: 'in A14 Chapter 3 only: the basic clopen set of the Stone space S(A) of a Boolean algebra A that consists of the ultrafilters containing the element a, as \widehat{a}; not the completion of N3'
+    concept: stone-space
+    volume: A14
+  - latex: 'h^*'
+    meaning: 'the dual map of a homomorphism h of Boolean algebras, U mapped to h^{-1}(U), as h^*'
+    concept: stone-duality
     volume: A14
   # D15 Randomized Algorithms, Chapter 2
   - latex: 'X_j'
