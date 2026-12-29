@@ -1,0 +1,12 @@
+key: sturm2000
+type: article
+authors: [Jos F. Sturm]
+title: Error Bounds for Linear Matrix Inequalities
+journal: SIAM Journal on Optimization
+volume: 10
+number: 4
+year: 2000
+pages: 1228-1248
+doi: 10.1137/s1052623498338606
+open: false
+note: "Proves that the distance to the solution set of a linear matrix inequality is of the order of the residual to the power 2 to the minus d, with d the degree of singularity. Described after its abstract and after Theorem 4.5.1 of drusvyatskiywolkowicz2017; the full text was not opened."

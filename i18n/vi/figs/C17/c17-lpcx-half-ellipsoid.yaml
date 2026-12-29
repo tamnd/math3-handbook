@@ -1,0 +1,5 @@
+# The labels of figs/C17/c17-lpcx-half-ellipsoid.py in Vietnamese.
+'(a)~$E_0$, the cut and $E_1$': '(a)~$E_0$, nhát cắt và $E_1$'
+'(b)~$E_1$, $E_2$, $E_3$ and $P$': '(b)~$E_1$, $E_2$, $E_3$ và $P$'
+alt:
+  c17-lpcx-half-ellipsoid: "Hai khung cùng một tỉ lệ. Trái: một đường tròn lớn bán kính 8 quanh gốc tọa độ, nhát cắt thẳng đứng qua tâm của nó, nửa hình tròn bên phải được tô màu và chứa tam giác nhỏ P, và ellipse thứ nhất, cao và bao quanh nửa hình tròn đó. Phải: các ellipse thứ nhất, thứ hai và thứ ba, mỗi ellipse nhỏ hơn ellipse trước, cùng với các tâm z_1, z_2, z_3 của chúng; tâm cuối cùng nằm trong tam giác P."

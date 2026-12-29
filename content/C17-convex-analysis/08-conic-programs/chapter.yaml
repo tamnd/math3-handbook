@@ -1,0 +1,5 @@
+title: Conic programs
+budget: 36
+concepts: [conic-program, lorentz-cone, exponential-cone, power-cone, linear-matrix-inequality, conic-representation, spectrahedron, spectrahedral-shadow, s-lemma, robust-linear-program, euclidean-jordan-algebra, symmetric-cone]
+figures: [c17-cprg-cones, c17-cprg-towns, c17-cprg-folds, c17-cprg-tv-screen, c17-cprg-elliptope, c17-cprg-dines, c17-cprg-robust]
+sources: [bentalnemirovski2001, bentalnemirovski2023, bentalnemirovski2001a, polikterlaky2007, hauser2013, dines1941, barvinok1995, pataki1998, scheiderer2018, farautkoranyi1994, orlitzkybarbarino2025, jordanvonneumannwigner1934, nesterov1994, goemanswilliamson1995]

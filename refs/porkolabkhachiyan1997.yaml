@@ -1,0 +1,12 @@
+key: porkolabkhachiyan1997
+type: article
+authors: [Lorant Porkolab, Leonid Khachiyan]
+title: On the Complexity of Semidefinite Programs
+journal: Journal of Global Optimization
+volume: 10
+number: 4
+year: 1997
+pages: 351-365
+doi: 10.1023/a:1008203903341
+open: false
+note: "Decides the feasibility of a semidefinite system in time polynomial in the size of the matrices when the number of variables is fixed, and the converse, and bounds the sizes of solutions. Described after tarasovvyalyi2008 and henrionnaldisafeyeldin2016, which were opened; the paper itself was not opened."
