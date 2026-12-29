@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-kmal-grid-hyperbolic.py in Vietnamese.
+alt:
+  a20-kmal-grid-hyperbolic: "Một lưới tam giác gồm các điểm (p, q) với p, q ít nhất bằng 0 và p + q không quá 8. Hai đường đứt nét xuất phát từ gốc tọa độ, q = 3p và q = p/3, giới hạn một hình quạt. Các vòng tròn nhỏ có số bên trong đánh dấu các nghiệm: các nghiệm đơn (1, 0) và (0, 1) với số 1, và bên trong hình quạt là (1, 1), (1, 2), (1, 3), (2, 2) với số 1, (2, 3) với số 2, (2, 4) và (2, 5) với số 1, (3, 3) với số 3, (3, 4) và (3, 5) với số 4, (4, 4) với số 6, cùng các ảnh đối xứng của chúng. Các chấm rỗng nhỏ đánh dấu các bậc khác, xa các trục."
