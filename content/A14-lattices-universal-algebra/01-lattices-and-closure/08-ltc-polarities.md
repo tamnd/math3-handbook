@@ -2,11 +2,11 @@
 title: Polarities and the Dedekind-MacNeille completion
 ---
 
-Many closure operators in mathematics come from a relation between two sets. A set of objects determines the set of the properties that all of them have, and a set of properties determines the set of the objects that have all of them. This section shows that the two steps together always give a closure operator, and it uses this to put each partially ordered set inside a complete lattice.
+Many closure operators in mathematics come from a relation between two sets. A set of objects determines the set of the properties that all of them have. A set of properties determines the set of the objects that have all of them. This section shows that the two steps together give a closure operator. It uses this to put each partially ordered set inside a complete lattice.
 
 ## Polarities
 
-::: definition def:ltc-polarity (Polarity) {lean="none: Mathlib has Concept.upperPolar and Concept.lowerPolar at commit fc4f59e577f; the tie waits for Math3/A14/Ch01Lattices.lean"}
+::: definition def:ltc-polarity (Polarity) {lean="none: Mathlib has upperPolar and lowerPolar at commit fc4f59e577f; the tie waits for Math3/A14/Ch01Lattices.lean"}
 Let $X$ and $Y$ be sets, and let $R \subseteq X \times Y$ be a relation. For $A \subseteq X$ and $B \subseteq Y$ let
 $$ \begin{aligned} A^{\to} &= \{y \in Y : x \mathrel{R} y \text{ for each } x \in A\}, \\ B^{\gets} &= \{x \in X : x \mathrel{R} y \text{ for each } y \in B\}. \end{aligned} $$ {#eq:ltc-polarity}
 The pair of maps $A \mapsto A^{\to}$ and $B \mapsto B^{\gets}$ is the **polarity** of $R$.
@@ -21,14 +21,16 @@ $$ p \le g(q) \iff q \le f(p) . $$ {#eq:ltc-galois}
 
 In this form both maps reverse order. Mathlib uses the form $l(p) \le q \iff p \le u(q)$, in which both maps preserve order. The two forms are the same thing: turn the order of $Q$ upside down.
 
-::: theorem thm:ltc-polarity (Polarities give closure operators) {lean="none: Mathlib has Concept.gc_upperPolar_lowerPolar and Concept.extentClosure at commit fc4f59e577f; the tie waits for Math3/A14/Ch01Lattices.lean"}
+::: theorem thm:ltc-polarity (Polarities give closure operators) {lean="none: Mathlib has gc_upperPolar_lowerPolar and extentClosure at commit fc4f59e577f; the tie waits for Math3/A14/Ch01Lattices.lean"}
 Let $R \subseteq X \times Y$ be a relation, with its polarity. Then for all $A, A' \subseteq X$ and $B, B' \subseteq Y$:
 
 1. $A \subseteq B^{\gets}$ if and only if $B \subseteq A^{\to}$, so the polarity is a Galois connection between $\mathcal{P}(X)$ and $\mathcal{P}(Y)$;
 2. if $A \subseteq A'$, then $A'^{\to} \subseteq A^{\to}$, and if $B \subseteq B'$, then $B'^{\gets} \subseteq B^{\gets}$;
 3. $A \subseteq A^{\to\gets}$ and $B \subseteq B^{\gets\to}$;
 4. $A^{\to\gets\to} = A^{\to}$ and $B^{\gets\to\gets} = B^{\gets}$;
-5. the maps $A \mapsto A^{\to\gets}$ and $B \mapsto B^{\gets\to}$ are closure operators on $X$ and on $Y$. The map $A \mapsto A^{\to}$ is a bijection from the closed sets of $X$ onto those of $Y$ that reverses inclusion, with inverse $B \mapsto B^{\gets}$.
+5. the maps $A \mapsto A^{\to\gets}$ and $B \mapsto B^{\gets\to}$ are closure operators on $X$ and on $Y$. The map $A \mapsto A^{\to}$ is a bijection from the closed sets of $X$ onto those of $Y$ that reverses inclusion, with inverse $B \mapsto B^{\gets}$;
+6. the closed sets of $X$, ordered by inclusion, form a complete lattice, and so do the closed sets of $Y$. The map $A \mapsto A^{\to}$ is an isomorphism from the first lattice onto the dual of the second;
+7. let $L$ be a complete lattice, and let $R$ be the relation $\le$ on $X = Y = L$. Then the closed sets of $X$ are the sets $\mathord{\downarrow} a$ with $a \in L$. The map $a \mapsto \mathord{\downarrow} a$ is an isomorphism from $L$ onto the lattice of these sets.
 :::
 
 ::: proof
@@ -41,12 +43,16 @@ Let $R \subseteq X \times Y$ be a relation, with its polarity. Then for all $A, 
 *Part 4.* Part 3 for the set $A^{\to}$ of $Y$ gives $A^{\to} \subseteq A^{\to\gets\to}$. Part 3 gives $A \subseteq A^{\to\gets}$, and part 2 then gives $A^{\to\gets\to} \subseteq A^{\to}$. The second claim has the same proof.
 
 *Part 5.* The map $A \mapsto A^{\to\gets}$ is extensive by part 3. It preserves inclusion, since it applies two maps that reverse inclusion. By part 4, $(A^{\to\gets})^{\to\gets} = (A^{\to\gets\to})^{\gets} = A^{\to\gets}$. So it is a closure operator, and the same argument works on $Y$. By part 4, $A^{\to}$ is closed in $Y$ for each $A \subseteq X$, and $B^{\gets}$ is closed in $X$ for each $B \subseteq Y$. If $A$ is closed, then $(A^{\to})^{\gets} = A$. If $B$ is closed, then $(B^{\gets})^{\to} = B$. So the two maps are inverse bijections between the closed sets, and both reverse inclusion by part 2.
+
+*Part 6.* By part 5 and part 4 of @thm:ltc-closure-correspondence, the closed sets on each side form a complete lattice. By part 5, $A \mapsto A^{\to}$ is a bijection between them, and it and its inverse reverse inclusion. So it is an isomorphism onto the dual by @prop:ltc-order-iso.
+
+*Part 7.* For $A \subseteq L$ let $a = \bigvee A$. The upper bounds of $A$ are the elements above $a$, so $A^{\to} = \mathord{\uparrow} a$. The elements below each element of $\mathord{\uparrow} a$ are the elements below $a$, so $A^{\to\gets} = \mathord{\downarrow} a$. So each closed set has the form $\mathord{\downarrow} a$. Conversely $\bigvee \mathord{\downarrow} a = a$, so $\mathord{\downarrow} a$ is closed. The map $a \mapsto \mathord{\downarrow} a$ is therefore onto the closed sets. Also $a \le b$ if and only if $\mathord{\downarrow} a \subseteq \mathord{\downarrow} b$, by transitivity and since $a \in \mathord{\downarrow} a$. So the map is an isomorphism by @prop:ltc-order-iso.
 :::
 
-By part 5 and @thm:ltc-closure-correspondence, the closed sets on each side form a complete lattice, and the lattice on one side is the lattice on the other side turned upside down. Chapter 7 uses the relation "the identity holds in the algebra" between identities and algebras, and its closed sets are the equational theories and the varieties. Chapter 11 uses the relation "the operation preserves the relation" between operations and relations on a finite set.
+Part 7 says that each complete lattice is the lattice of the closed sets of a polarity. Chapter 7 uses the relation "the identity holds in the algebra" between identities and algebras. Its closed sets are the equational theories and the varieties. Chapter 11 uses the relation "the operation preserves the relation" between operations and relations on a finite set.
 
 ::: example ex:ltc-divisibility-polarity (The polarity of divisibility)
-Let $X = Y = \{1, 2, 3, \dots\}$, and let $x \mathrel{R} y$ mean that $x$ divides $y$. For a set $A$ of positive integers, $A^{\to}$ is the set of the common multiples of $A$, and $B^{\gets}$ is the set of the common divisors of $B$. If $A$ is finite and not empty, with least common multiple $l$, then $A^{\to}$ is the set of the multiples of $l$, and $A^{\to\gets}$ is the set of the divisors of $l$. For example, the closure of $\{4, 6\}$ is the set of the divisors of $12$. If $A$ is infinite, then $A$ has no common multiple, so $A^{\to} = \varnothing$ and $A^{\to\gets} = X$. The closed subsets of $X$ are the sets of the divisors of each $l \ge 1$, and $X$ itself.
+Let $X = Y = \{1, 2, 3, \dots\}$, and let $x \mathrel{R} y$ mean that $x$ divides $y$. For a set $A$ of positive integers, $A^{\to}$ is the set of the common multiples of $A$, and $B^{\gets}$ is the set of the common divisors of $B$. Let $A$ be finite and not empty, with least common multiple $l$. Then $A^{\to}$ is the set of the multiples of $l$, and $A^{\to\gets}$ is the set of the divisors of $l$. For example, the closure of $\{4, 6\}$ is the set of the divisors of $12$. If $A$ is infinite, then $A$ has no common multiple, so $A^{\to} = \varnothing$ and $A^{\to\gets} = X$. The closed subsets of $X$ are the sets of the divisors of each $l \ge 1$, and $X$ itself.
 :::
 
 ## The Dedekind-MacNeille completion
@@ -72,20 +78,20 @@ Let $P$ be a partially ordered set, and let $\operatorname{DM}(P)$ be the set of
 
 *Part 4.* Let $A$ be a cut, and let $a \in A$. If $x \le a$, then $x$ is below each upper bound of $A$, so $x \in A^{ul} = A$. So $\mathord{\downarrow} a \subseteq A$, and $A = \bigcup_{a \in A} \mathord{\downarrow} a$. By part 1 the join of the cuts $\mathord{\downarrow} a$ is $A^{ul} = A$. For the meet, an element $x$ lies in $\mathord{\downarrow} b$ for each $b \in A^u$ if and only if $x \in A^{ul}$. So $\bigcap_{b \in A^u} \mathord{\downarrow} b = A^{ul} = A$. When $A^u$ is empty, both sides are $P$.
 
-*Part 5.* Let $P$ be a complete lattice, let $A$ be a cut, and let $a = \bigvee A$ in $P$. An element is an upper bound of $A$ if and only if it is above $a$, so $A^u = \mathord{\uparrow} a$. Then $A = A^{ul} = (\mathord{\uparrow} a)^l = \mathord{\downarrow} a$. So the map $p \mapsto \mathord{\downarrow} p$ is onto $\operatorname{DM}(P)$. By part 2 it is one-to-one and it preserves order in both directions. So it is an isomorphism by @prop:ltc-order-iso.
+*Part 5.* The cuts of $P$ are the closed sets of the polarity of $\le$ on $P$. So this is part 7 of @thm:ltc-polarity.
 :::
 
-Part 2 says that $P$ sits inside the complete lattice $\operatorname{DM}(P)$ as an ordered set, and part 3 says that this keeps each supremum and each infimum that exists in $P$. Part 4 says that the completion adds no more than it must: each new element is a join of old elements and a meet of old elements. Part 5 says that each complete lattice is the lattice of the closed sets of a polarity, the polarity of $\le$ on the lattice itself. MacNeille defined this completion for each partially ordered set [@macneille1937]. Burris and Sankappanavar state it as an exercise, and they ask for the completion of the rational numbers [@burrissankappanavar1981, Exercise I.5.4]. The next example gives the answer.
+Parts 2 and 3 put $P$ inside $\operatorname{DM}(P)$ and keep each supremum and each infimum that exists in $P$. By part 4, each new element is a join of old elements and a meet of old elements. The completion carries the name of MacNeille, from his paper of 1937 [@macneille1937]. Burris and Sankappanavar ask for the completion of $\mathbb{Q}$ [@burrissankappanavar1981, Exercise I.5.4]. The next example gives it.
 
 ::: example ex:ltc-rationals-completion (The completion of the rationals)
 Take $P = \mathbb{Q}$ with its usual order. The empty set is a cut, since $\varnothing^u = \mathbb{Q}$ and $\mathbb{Q}^l = \varnothing$. The set $\mathbb{Q}$ is a cut, since $\mathbb{Q}^u = \varnothing$ and $\varnothing^l = \mathbb{Q}$.
 
 Now let $A$ be a cut other than $\varnothing$ and $\mathbb{Q}$. If $A^u$ were empty, then $A = A^{ul} = \mathbb{Q}$. So $A$ is not empty and it has an upper bound, and $r = \sup A$ exists in $\mathbb{R}$ (@def:reals-complete-field). A rational $q$ is an upper bound of $A$ if and only if $q \ge r$. If $q \le r$, then $q$ is below each rational upper bound of $A$, so $q \in A^{ul}$. If $q > r$, there is a rational $s$ with $r < s < q$ (@thm:reals-rationals-dense). Then $s$ is an upper bound of $A$ and $q \not\le s$, so $q \notin A^{ul}$. So
 $$ A = \{q \in \mathbb{Q} : q \le r\} . $$ {#eq:ltc-rational-cut-r}
-Each real number $r$ gives a cut in this way. The set is not empty and not all of $\mathbb{Q}$ (@thm:reals-archimedean), and its supremum is $r$ by density. So different $r$ give different cuts, and $r \le r'$ if and only if the cut of $r$ lies inside the cut of $r'$. So $\operatorname{DM}(\mathbb{Q})$ is isomorphic to the extended real line $\overline{\mathbb{R}} = [-\infty, +\infty]$, with $\varnothing$ for $-\infty$ and $\mathbb{Q}$ for $+\infty$.
+Each real number $r$ gives a cut. The set $A_r = \{q \in \mathbb{Q} : q \le r\}$ is not empty and has a rational upper bound (@thm:reals-archimedean), and its supremum is $r$ by density. The computation of $A^{ul}$ above used only these facts, so $A_r^{ul} = A_r$. Different $r$ give different cuts, since $\sup A_r = r$, and $r \le r'$ if and only if $A_r \subseteq A_{r'}$. So $\operatorname{DM}(\mathbb{Q})$ is isomorphic to the extended real line $\overline{\mathbb{R}} = [-\infty, +\infty]$, with $\varnothing$ for $-\infty$ and $\mathbb{Q}$ for $+\infty$.
 :::
 
-N1 builds $\mathbb{R}$ from Dedekind cuts (@def:reals-dedekind-cut). Those cuts are not empty, not all of $\mathbb{Q}$, and have no largest element. So for a rational $r$, N1 uses the set of the $q < r$, and the cut above uses the set of the $q \le r$. Both give one cut for each real number.
+N1 builds $\mathbb{R}$ from Dedekind cuts (@def:reals-dedekind-cut), which use the sets of the $q < r$ in place of the sets of the $q \le r$.
 
 ## A finite completion
 
@@ -101,17 +107,7 @@ There are no more. Let $A$ be a cut other than $\varnothing$ and $P$. Then $A^u$
 Left: the six nonempty proper subsets of $\{1, 2, 3\}$, ordered by inclusion. This ordered set is not a lattice: $\{1\}$ and $\{2\}$ have no meet. Right: its Dedekind-MacNeille completion. The six cuts $\mathord{\downarrow} p$ keep their places, and the two new cuts $\varnothing$ and $P$ are a new least and a new largest element.
 :::
 
-The program tests each subset of $P$ and keeps those with $A^{ul} = A$. It finds the eight cuts of this example. For an antichain with $n \ge 2$ elements it finds $n + 2$ cuts, and for the divisors of $60$ it finds $12$ cuts, since that lattice is complete.
-
-```go file=examples/A14/lattices/completion.go region=cuts
-var out []uint
-for a := uint(0); a < 1<<p.N; a++ {
-    if p.Lower(p.Upper(a)) == a {
-        out = append(out, a)
-    }
-}
-return out
-```
+The program `completion.go` in `examples/A14/lattices/` tests each subset of $P$ and keeps those with $A^{ul} = A$. It finds the eight cuts of this example. It finds $n + 2$ cuts for an antichain with $n \ge 2$ elements, and $12$ cuts for the divisors of $60$, since that lattice is complete.
 
 ::: check chk:ltc-polarities
 

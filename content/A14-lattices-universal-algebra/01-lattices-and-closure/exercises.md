@@ -23,19 +23,11 @@ Let $T$ be a topological space. Show that its closed sets, ordered by inclusion,
 :::
 
 ::: exercise exr:ltc-equivalence-relations {level=2}
-Let $X$ be a set. Show that the equivalence relations on $X$, as subsets of $X \times X$, form a closure system on $X \times X$, so that they form a complete lattice. Show that the join of two equivalence relations $\theta$ and $\varphi$ is the set of the pairs $(x, y)$ for which there is a chain $x = z_0, z_1, \dots, z_n = y$ in which each pair $(z_{i-1}, z_i)$ lies in $\theta \cup \varphi$.
+Let $X$ be a set. Show that the equivalence relations on $X$, as subsets of $X \times X$, form a closure system on $X \times X$. So they form a complete lattice. Let $\theta$ and $\varphi$ be equivalence relations. Show that their join is the set of the pairs $(x, y)$ for which there is a chain $x = z_0, z_1, \dots, z_n = y$ in which each pair $(z_{i-1}, z_i)$ lies in $\theta \cup \varphi$.
 :::
 
 ::: exercise exr:ltc-fixed-not-sublattice {level=2}
 On $\mathcal{P}(\{1, 2, 3\})$ let $f(A) = A$ if $A$ has at least two elements, and $f(A) = \varnothing$ otherwise. Show that $f$ is order-preserving, find $\operatorname{Fix} f$, and show that $\operatorname{Fix} f$ is not a sublattice. Then let $g$ be an order-preserving map of a lattice $L$ with $x \le g(x)$ for each $x$. Show that $a \wedge b$ is a fixed point of $g$ when $a$ and $b$ are.
-:::
-
-::: exercise exr:ltc-schroder-bernstein {level=2}
-Let $f : A \to B$ and $g : B \to A$ be injective, and let $\Phi(X) = A \setminus g(B \setminus f(X))$ as in @eq:ltc-sb-map. Let $C_0 = A \setminus g(B)$ and $C_{n+1} = g(f(C_n))$. Show that $\Phi(X) = C_0 \cup g(f(X))$ for each $X \subseteq A$. Show that the least fixed point of $\Phi$ is $C = \bigcup_{n \ge 0} C_n$, the set that F1 uses in its proof (@thm:schroeder-bernstein).
-:::
-
-::: exercise exr:ltc-finite-algebraic {level=2}
-Show that each closure operator on a finite set is algebraic. Then let $L$ be a complete lattice. Show that each element of $L$ is compact if and only if $L$ has no infinite sequence $a_1 < a_2 < a_3 < \cdots$. You may use the axiom of dependent choice (@def:cho-dependent-choice).
 :::
 
 ::: exercise exr:ltc-compact-subgroups {level=2}
@@ -52,6 +44,14 @@ Write a program that lists the families of subsets of $\{1, \dots, n\}$ and keep
 
 ::: exercise exr:ltc-antichain-completion {level=2}
 Let $P$ be an antichain with $n$ elements. Show that $\operatorname{DM}(P)$ has $n + 2$ elements when $n \ge 2$. How many elements does it have when $n = 0$ and when $n = 1$?
+:::
+
+::: exercise exr:ltc-schroder-bernstein {level=3}
+Let $f : A \to B$ and $g : B \to A$ be injective, and let $\Phi(X) = A \setminus g(B \setminus f(X))$ as in @eq:ltc-sb-map. Let $C_0 = A \setminus g(B)$ and $C_{n+1} = g(f(C_n))$. Show that $\Phi(X) = C_0 \cup g(f(X))$ for each $X \subseteq A$. Show that the least fixed point of $\Phi$ is $C = \bigcup_{n \ge 0} C_n$, the set that F1 uses in its proof (@thm:schroeder-bernstein).
+:::
+
+::: exercise exr:ltc-finite-algebraic {level=3}
+Show that each closure operator on a finite set is algebraic. Then let $L$ be a complete lattice. Show that each element of $L$ is compact if and only if $L$ has no infinite sequence $a_1 < a_2 < a_3 < \cdots$. You may use the axiom of dependent choice (@def:cho-dependent-choice).
 :::
 
 ::: exercise exr:ltc-transfinite {level=3}
@@ -84,8 +84,8 @@ example {α : Type*} [CompleteLattice α] (f : α →o α) :
 
 ## Talk about it
 
-- In each of the four families of @sec:ltc-opening, the join of two members is not their union. Explain to a friend why the union fails in each family, and what the join is instead.
+- In three of the four families of @sec:ltc-opening, the join of two members is often not their union. Explain to a friend why the union fails in these three families, and what the join is instead. Why does it not fail for two closed sets?
 - The proof of @thm:ltc-knaster-tarski takes the meet of a set that contains the fixed point that it looks for. Some readers find this circular. Is it? Compare with the proof by iteration of @eq:ltc-kleene.
-- A closure operator is fixed by its closed sets, and a polarity is fixed by its relation. Which closure operators that you know come from a polarity? Try the subgroup operator and the topological closure.
+- A closure operator is determined by its closed sets, and a polarity is determined by its relation. Which closure operators that you know come from a polarity? Try the subgroup operator and the topological closure.
 - *Teach it.* Explain at a blackboard why the fixed points of the map of @ex:ltc-not-sublattice form a complete lattice that is not a sublattice. Ask your listener to find another map on the same lattice with the same property.
 - Project: Count the closure systems on a set with four elements by a program, and count them again up to a permutation of the four points. Compare the lattices of closed sets that you find with the lattices of Chapter 2.

@@ -30,7 +30,7 @@ Here is one test. In $S_3$, let $f(H) = (1\,2) H (1\,2)$, the conjugate of $H$ b
 
 A family with no largest member can have a map without a fixed point. The integers $\mathbb{Z}$ with their usual order have the map $n \mapsto n + 1$. It keeps the order, and it fixes no integer. In $\mathbb{Z}$ also each two elements have a least upper bound, their maximum. So the answer must use more than the bounds of pairs.
 
-@sec:ltc-two-definitions defines lattices in two ways and shows that the two ways agree. @sec:ltc-maps-ideals studies the maps between lattices and the ideals of a lattice. @sec:ltc-complete defines complete lattices, in which each subset has a least upper bound, and @sec:ltc-knaster-tarski proves that each order-preserving map of a complete lattice has a fixed point. @sec:ltc-closure-operators shows that families closed under a rule are the same thing as closure operators. @sec:ltc-algebraic finds the lattices that come from rules with finitely many inputs, and @sec:ltc-polarities builds lattices from a relation between two sets.
+@sec:ltc-two-definitions to @sec:ltc-knaster-tarski define lattices and complete lattices and prove the fixed point theorem, and @sec:ltc-closure-operators to @sec:ltc-polarities find complete lattices in closure operators and relations.
 
 ::: check chk:ltc-opening
 

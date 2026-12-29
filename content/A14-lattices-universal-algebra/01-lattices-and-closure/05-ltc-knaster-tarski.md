@@ -54,17 +54,7 @@ The map $f$ also has $f(x) \ge x$ and $f(f(x)) = f(x)$ for each $x$. @sec:ltc-cl
 
 There is a second way to find the least fixed point. Start at $0$ and apply $f$ again and again. Since $0 \le f(0)$ and $f$ keeps the order, induction gives the chain
 $$ 0 \le f(0) \le f(f(0)) \le \dots \le f^n(0) \le \dots $$ {#eq:ltc-kleene}
-Let $a$ be the least fixed point. Then $0 \le a$, and if $f^n(0) \le a$, then $f^{n+1}(0) \le f(a) = a$. So each $f^n(0)$ lies below $a$. If the chain stops, that is, if $f^{n+1}(0) = f^n(0)$ for some $n$, then $f^n(0)$ is a fixed point below $a$, so it is $a$. In a finite lattice the chain always stops. The program follows the chain.
-
-```go file=examples/A14/lattices/fixpoint.go region=kleene
-x, _ := p.Bottom()
-chain := []int{x}
-for f[x] != x {
-    x = f[x]
-    chain = append(chain, x)
-}
-return x, chain
-```
+Let $a$ be the least fixed point. Then $0 \le a$, and if $f^n(0) \le a$, then $f^{n+1}(0) \le f(a) = a$. So each $f^n(0)$ lies below $a$. If the chain stops, that is, if $f^{n+1}(0) = f^n(0)$ for some $n$, then $f^n(0)$ is a fixed point below $a$, so it is $a$. In a finite lattice the chain always stops. The program `fixpoint.go` in `examples/A14/lattices/` follows the chain.
 
 ::: example ex:ltc-even (The even numbers as a least fixed point)
 Let $L = \mathcal{P}(\mathbb{N})$, and let
@@ -75,8 +65,6 @@ The iteration from $\varnothing$ gives the same set. It gives $\varnothing$, $\{
 
 Here $E$ is also the largest fixed point. Let $f(X) = X$. Then $1 \notin X$, since $1 \ne 0$ and $1$ is not of the form $x + 2$. If $2k - 1 \notin X$, then $2k + 1 \notin X$, since $2k + 1 \in f(X)$ would need $2k - 1 \in X$. So $X$ has no odd number, and $X \supseteq E$, so $X = E$. The map has one fixed point.
 :::
-
-In @ex:ltc-even the union of the chain @eq:ltc-kleene is a fixed point, because $f$ keeps unions of chains. In general the chain can need more steps than the natural numbers. On the chain $L = \{0, 1, 2, \dots\} \cup \{\omega, \omega + 1\}$, with $n < \omega < \omega + 1$ for each $n$, let $f(n) = n + 1$, $f(\omega) = \omega + 1$ and $f(\omega + 1) = \omega + 1$. The chain @eq:ltc-kleene runs through all of $\mathbb{N}$, and its join is $\omega$. But $f(\omega) \ne \omega$; the least fixed point is $\omega + 1$. @exr:ltc-transfinite continues the iteration through the ordinals and reaches the least fixed point in each complete lattice.
 
 ## The theorem of Schröder and Bernstein
 
@@ -93,7 +81,7 @@ The map $\Phi$ of $\mathcal{P}(A)$ to itself keeps inclusion. If $X \subseteq Y$
 
 By @thm:ltc-knaster-tarski, $\Phi$ has a fixed point $X$. Then $A \setminus X = g(B \setminus f(X))$. Define $h(x) = f(x)$ for $x \in X$. For $x \in A \setminus X$, there is a unique $y \in B \setminus f(X)$ with $g(y) = x$, since $g$ is injective; define $h(x) = y$.
 
-The map $h$ sends $X$ onto $f(X)$ and $A \setminus X$ onto $B \setminus f(X)$. It is injective on $X$, since $f$ is injective. It is injective on $A \setminus X$, since $h(x) = h(x')$ gives $x = g(h(x)) = g(h(x')) = x'$. The two images $f(X)$ and $B \setminus f(X)$ are disjoint, and their union is $B$. So $h$ is a bijection.
+The map $h$ sends $X$ onto $f(X)$. It sends $A \setminus X$ onto $B \setminus f(X)$, because each $y \in B \setminus f(X)$ equals $h(g(y))$. It is injective on $X$, since $f$ is injective. It is injective on $A \setminus X$, since $h(x) = h(x')$ gives $x = g(h(x)) = g(h(x')) = x'$. The two images $f(X)$ and $B \setminus f(X)$ are disjoint, and their union is $B$. So $h$ is a bijection.
 :::
 
 @exr:ltc-schroder-bernstein finds the least fixed point of $\Phi$ and compares it with the chains of F1.

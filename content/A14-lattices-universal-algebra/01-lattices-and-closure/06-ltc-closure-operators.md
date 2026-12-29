@@ -66,24 +66,9 @@ Left: the eight subsets of $\{1, 2, 3\}$, ordered by inclusion. The closed sets 
 
 How many closure systems are there on a small set? On a set with two points, $X = \{1, 2\}$, a closure system contains $X$ and some of $\varnothing$, $\{1\}$, $\{2\}$. If it contains $\{1\}$ and $\{2\}$, it must contain $\{1\} \cap \{2\} = \varnothing$. This leaves seven families:
 $$ \begin{aligned} &\{X\}, \quad \{X, \varnothing\}, \quad \{X, \{1\}\}, \quad \{X, \{2\}\}, \\ &\{X, \{1\}, \varnothing\}, \quad \{X, \{2\}, \varnothing\}, \quad \{X, \{1\}, \{2\}, \varnothing\} . \end{aligned} $$ {#eq:ltc-seven}
-On a set with $n$ points, a family is a set of some of the $2^n$ subsets. For a finite set it is sufficient to test that the family contains $X$ and the intersection of each two members, since an intersection of finitely many members is reached two at a time. The program codes a subset as a bit mask and a family as a mask of masks.
+On a set with $n$ points, a family is a set of some of the $2^n$ subsets. For a finite set it is sufficient to test that the family contains $X$ and the intersection of each two members. An intersection of finitely many members is reached two at a time. The program `closure.go` in `examples/A14/lattices/` codes a subset as a bit mask and a family as a mask of masks.
 
-```go file=examples/A14/lattices/closure.go region=closure-system
-full := uint(1)<<n - 1
-if fam>>full&1 == 0 {
-    return false
-}
-for x := uint(0); x <= full; x++ {
-    for y := uint(0); y <= full; y++ {
-        if fam>>x&1 == 1 && fam>>y&1 == 1 && fam>>(x&y)&1 == 0 {
-            return false
-        }
-    }
-}
-return true
-```
-
-For $n = 0, 1, 2, 3$ the program finds $1$, $2$, $7$ and $61$ closure systems. For $n = 4$ it finds $2480$. For each closure system with $n \le 3$, the test builds the closure operator of part 2 and checks that it is a closure operator whose closed sets are the given family, as part 3 says.
+For $n = 0, 1, 2, 3$ the program finds $1$, $2$, $7$ and $61$ closure systems. For $n = 4$ it finds $2480$. For each closure system with $n \le 3$, the test builds the closure operator of part 2. It checks that this is a closure operator whose closed sets are the given family, as part 3 says.
 
 ::: check chk:ltc-closure-operators
 

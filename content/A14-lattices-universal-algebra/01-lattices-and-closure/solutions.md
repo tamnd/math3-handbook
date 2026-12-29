@@ -50,7 +50,7 @@ title: Solutions
 
 1. $\{0, 1, 2\}$ is finite, so it is compact. The set of the even numbers is infinite, so it is not compact.
 2. $12\mathbb{Z} \vee 18\mathbb{Z} = 6\mathbb{Z}$ and $12\mathbb{Z} \wedge 18\mathbb{Z} = 36\mathbb{Z}$.
-3. Each $n \in \mathbb{N}$ is compact: if $n \le \bigvee S$, then $S$ contains an element $s \ge n$, and $T = \{s\}$ works. The element $\infty$ is not compact: it is the join of $\mathbb{N}$, and each finite subset of $\mathbb{N}$ has a finite join. The lattice is algebraic: $n = \bigvee \{n\}$, and $\infty = \bigvee \mathbb{N}$.
+3. Each $n \in \mathbb{N}$ is compact. Let $n \le \bigvee S$. If $n = 0$, take $T = \varnothing$. If $n > 0$, then $S$ contains an element $s \ge n$, and $T = \{s\}$ works. The element $\infty$ is not compact: it is the join of $\mathbb{N}$, and each finite subset of $\mathbb{N}$ has a finite join. The lattice is algebraic: $n = \bigvee \{n\}$, and $\infty = \bigvee \mathbb{N}$.
 :::
 
 ::: answer chk:ltc-polarities
@@ -107,20 +107,6 @@ Let $A \subseteq B$. If $A$ has at least two elements, so does $B$, and $f(A) = 
 For the second part, let $g(a) = a$ and $g(b) = b$. Then $a \wedge b \le g(a \wedge b)$. Also $a \wedge b \le a$ gives $g(a \wedge b) \le g(a) = a$, and in the same way $g(a \wedge b) \le b$. So $g(a \wedge b) \le a \wedge b$, and $g(a \wedge b) = a \wedge b$.
 :::
 
-::: solution exr:ltc-schroder-bernstein
-Since $g$ is injective, $g(B \setminus f(X)) = g(B) \setminus g(f(X))$. For sets $A$, $P$, $Q$ we have $A \setminus (P \setminus Q) = (A \setminus P) \cup (A \cap Q)$. With $P = g(B)$ and $Q = g(f(X)) \subseteq A$ this gives $\Phi(X) = C_0 \cup g(f(X))$.
-
-Images preserve unions, so $\Phi(\bigcup_i X_i) = C_0 \cup \bigcup_i g(f(X_i))$ for each nonempty family. By induction, $\Phi^n(\varnothing) = C_0 \cup \dots \cup C_{n-1}$ for $n \ge 1$: the case $n = 1$ is $\Phi(\varnothing) = C_0$, and $\Phi(C_0 \cup \dots \cup C_{n-1}) = C_0 \cup C_1 \cup \dots \cup C_n$. As in @sec:ltc-knaster-tarski, each $\Phi^n(\varnothing)$ lies inside the least fixed point $M$, so $C \subseteq M$. Also $\Phi(C) = C_0 \cup \bigcup_{n \ge 0} C_{n+1} = C$, so $C$ is a fixed point, and $M \subseteq C$. So $M = C$. With $X = C$, the bijection of @prop:ltc-schroder-bernstein is $f$ on $C$ and $g^{-1}$ on $A \setminus C$, which is the bijection of F1.
-:::
-
-::: solution exr:ltc-finite-algebraic
-If $X$ is finite, each $A \subseteq X$ is finite, so $C(A)$ is one of the sets in the union of @eq:ltc-algebraic. So $C$ is algebraic.
-
-Let $L$ be a complete lattice with no infinite strictly increasing sequence, and let $k \le \bigvee S$. Let $J$ be the set of the joins $\bigvee T$ with $T \subseteq S$ finite; it contains $\bigvee \varnothing = 0$. Suppose $J$ has no maximal element. Then each $j \in J$ has some $j' \in J$ with $j < j'$, and dependent choice gives an infinite sequence $j_1 < j_2 < \cdots$, which is impossible. So $J$ has a maximal element $m = \bigvee T$. For $s \in S$, the element $m \vee s = \bigvee (T \cup \{s\})$ lies in $J$ and is above $m$, so it equals $m$, and $s \le m$. So $m$ is an upper bound of $S$, and $k \le \bigvee S \le m = \bigvee T$. So $k$ is compact.
-
-Conversely, let $a_1 < a_2 < \cdots$, and let $a = \bigvee_n a_n$. Suppose that $a$ is compact. Then $a \le \bigvee T$ for a finite set $T$ of the $a_n$. Let $m$ be the largest index in $T$, or $m = 1$ if $T$ is empty. Then $\bigvee T \le a_m$, so $a_{m+1} \le a \le a_m < a_{m+1}$, which is false. So $a$ is not compact.
-:::
-
 ::: solution exr:ltc-compact-subgroups
 The subgroup operator is algebraic, as @sec:ltc-algebraic shows. By part 1 of @thm:ltc-algebraic-lattice, the compact elements of $\operatorname{Sub}(G)$ are the subgroups $\langle F \rangle$ with $F$ finite, that is, the finitely generated subgroups.
 
@@ -134,7 +120,7 @@ The element $0$ is compact, as for each complete lattice. Let $0 < a \le 1$, and
 :::
 
 ::: solution exr:ltc-count-closure
-The package test does this with the program of @sec:ltc-closure-operators. It finds $1$, $2$, $7$ and $61$ closure systems for $n = 0, 1, 2, 3$, and $2480$ for $n = 4$. To count the closure operators directly, list the maps $C$ with $A \subseteq C(A)$; each $C(A)$ is $A$ with some of the other points added, so for $n = 3$ there are $2^{12} = 4096$ such maps. Testing the other two conditions leaves $1$, $2$, $7$ and $61$ maps for $n = 0, 1, 2, 3$, as part 3 of @thm:ltc-closure-correspondence predicts. For $n = 4$ the program tests $2^{16}$ families of subsets, and it takes less than a second.
+The package test does this with the program of @sec:ltc-closure-operators. It finds $1$, $2$, $7$ and $61$ closure systems for $n = 0, 1, 2, 3$, and $2480$ for $n = 4$. To count the closure operators directly, list the maps $C$ with $A \subseteq C(A)$. Each $C(A)$ is $A$ with some of the other points added, so for $n = 3$ there are $2^{12} = 4096$ such maps. Testing the other two conditions leaves $1$, $2$, $7$ and $61$ maps for $n = 0, 1, 2, 3$, as part 3 of @thm:ltc-closure-correspondence predicts. For $n = 4$ the program tests $2^{16}$ families of subsets, and it takes less than a second.
 :::
 
 ::: solution exr:ltc-antichain-completion
@@ -143,24 +129,20 @@ Let $n \ge 2$. In an antichain, $\varnothing^u = P$, $\{a\}^u = \{a\}$, and $A^u
 For $n = 1$, with $P = \{p\}$, the set $\varnothing$ has $\varnothing^{ul} = P^l = P$, so it is not a cut, and $\operatorname{DM}(P) = \{P\}$ has one element. For $n = 0$, the only subset is $\varnothing = P$, which is a cut, and $\operatorname{DM}(P)$ has one element.
 :::
 
-::: solution exr:ltc-transfinite
-1. We prove by transfinite induction on $\beta$ (@thm:tfr-induction) that $x_\alpha \le x_\beta$ for each $\alpha \le \beta$. For $\beta = 0$ there is nothing to prove. Let $\beta$ be a limit. Then $x_\alpha \le \bigvee_{\gamma < \beta} x_\gamma = x_\beta$ for each $\alpha < \beta$. Let $\beta = \gamma + 1$. By the hypothesis for $\gamma$ it is sufficient to show $x_\gamma \le x_{\gamma + 1}$. If $\gamma = 0$, then $x_0 = 0$. If $\gamma = \delta + 1$, then $x_\delta \le x_\gamma$ gives $x_\gamma = f(x_\delta) \le f(x_\gamma) = x_{\gamma + 1}$. If $\gamma$ is a limit, then for each $\delta < \gamma$ the hypothesis for $\delta + 1 < \beta$ gives $x_\delta \le x_{\delta + 1} = f(x_\delta)$, and $f(x_\delta) \le f(x_\gamma)$ since $x_\delta \le x_\gamma$. So $x_\gamma \le f(x_\gamma) = x_{\gamma + 1}$.
-
-   Let $a$ be a fixed point. Then $x_0 = 0 \le a$. If $x_\alpha \le a$, then $x_{\alpha + 1} = f(x_\alpha) \le f(a) = a$. At a limit, a join of elements below $a$ lies below $a$.
-2. Suppose that $x_{\alpha + 1} \ne x_\alpha$ for each $\alpha$. Then $\alpha < \beta$ gives $x_\alpha < x_{\alpha + 1} \le x_\beta$, so the map $\alpha \mapsto x_\alpha$ is injective. Its restriction to the Hartogs number $h(L)$ injects $h(L)$ into $L$, which is impossible by @def:crd-hartogs.
-3. Let $x_{\alpha + 1} = x_\alpha$. Then $f(x_\alpha) = x_\alpha$, so $x_\alpha$ is a fixed point, and by step 1 it lies below each fixed point.
+::: hint exr:ltc-schroder-bernstein
+Since $g$ is injective, $g(B \setminus f(X)) = g(B) \setminus g(f(X))$. For the least fixed point $M$, show by induction that $\Phi^n(\varnothing) = C_0 \cup \dots \cup C_{n-1}$ for $n \ge 1$. Each $\Phi^n(\varnothing)$ lies in $M$, as in @sec:ltc-knaster-tarski, so $C \subseteq M$. Then check that $\Phi(C) = C$.
 :::
 
-::: solution exr:ltc-davis
-1. By @thm:cho-well-ordering and @thm:wo-ordinal-type, write $S = \{s_\xi : \xi < \alpha\}$ for an ordinal $\alpha$, with different indices for different elements. Let $S_\xi = \{s_\eta : \eta < \xi\}$. We prove by transfinite induction that $S_\xi$ has a join $t_\xi$ for each $\xi \le \alpha$. The set $S_0$ is empty, and the empty chain has a join. If $S_\zeta$ has the join $t_\zeta$, then $t_\zeta \vee s_\zeta$ is the join of $S_{\zeta + 1}$. Let $\xi$ be a limit. For $\zeta \le \zeta' < \xi$ we have $S_\zeta \subseteq S_{\zeta'}$, so $t_\zeta \le t_{\zeta'}$. So the set $D = \{t_\zeta : \zeta < \xi\}$ is a chain, and a nonempty subset $\{t_\zeta : \zeta \in I\}$ has the least element $t_{\min I}$. So $D$ is a well-ordered chain, and it has a join $t$. Each $s_\eta$ with $\eta < \xi$ lies below $t_{\eta + 1} \le t$, since $\eta + 1 < \xi$. Each upper bound of $S_\xi$ lies above each $t_\zeta$, so above $t$. So $t$ is the join of $S_\xi$. For $\xi = \alpha$ this gives the join of $S$, and $L$ is complete by @prop:ltc-all-joins.
-2. If $u \in U$ and $u \le v$, then each $w \in W$ has $w \le u \le v$, so $v \in U$. If $a, b \in U$, then each $w \in W$ lies below $a$ and $b$, so below $a \wedge b$. A least element of $U$ would be the join of $W$, so $U$ has none.
-3. Let $\mathcal{V}$ be the set of the dually well-ordered chains $V \subseteq U$. Write $V \preceq V'$ when $V \subseteq V'$ and each element of $V' \setminus V$ lies below each element of $V$. This is a partial order on $\mathcal{V}$. Let $\mathcal{K}$ be a chain in $\mathcal{V}$, and let $V^* = \bigcup \mathcal{K}$, with $V^* = \varnothing$ when $\mathcal{K}$ is empty. Two elements of $V^*$ lie in one member of $\mathcal{K}$, so $V^*$ is a chain. Let $Y \subseteq V^*$ be nonempty, and take $V \in \mathcal{K}$ that meets $Y$. Let $m$ be the largest element of $Y \cap V$. Let $y \in Y$, with $y \in V' \in \mathcal{K}$. If $V' \preceq V$, then $y \in V$ and $y \le m$. If $V \preceq V'$ and $y \notin V$, then $y$ lies below each element of $V$, so $y \le m$. So $m$ is the largest element of $Y$, and $V^* \in \mathcal{V}$. The same argument shows $V \preceq V^*$ for each $V \in \mathcal{K}$. By Zorn's lemma $\mathcal{V}$ has a maximal element $V$.
+::: hint exr:ltc-finite-algebraic
+For the first part, each subset of a finite set is finite; use @eq:ltc-algebraic. For the second part, let $k \le \bigvee S$, and look at the joins of the finite subsets of $S$. Dependent choice gives a maximal join $m$ among them. Show that $m$ is above each element of $S$. For the converse, show that the join of a strictly increasing sequence is not compact.
+:::
 
-   Suppose $u \in U$ lies below each element of $V$. If $u \notin V$, then $V \cup \{u\} \in \mathcal{V}$ and $V \preceq V \cup \{u\}$, against the maximality of $V$. If $u \in V$, then $u$ is the least element of $V$. By step 2 there is $u' \in U$ with $u \not\le u'$. Then $u'' = u \wedge u'$ lies in $U$, and $u'' < u$. So $u'' \notin V$, and $V \cup \{u''\}$ contradicts the maximality of $V$ in the same way.
-4. For $x \notin U$, some $w \in W$ has $w \not\le x$, and $W$ is well-ordered, so the least such $w$ exists. For $x \in U$, step 3 gives some $v \in V$ with $x \not\le v$, and $V$ is dually well-ordered, so the largest such $v$ exists. So $f$ is well defined. If $x \notin U$, then $f(x) \not\le x$, so $f(x) \ne x$. If $x \in U$, then $x \not\le f(x)$, so $f(x) \ne x$. So $f$ has no fixed point.
+::: hint exr:ltc-transfinite
+1. Use transfinite induction on $\beta$ (@thm:tfr-induction). At a successor $\gamma + 1$, first show that $x_\gamma \le f(x_\gamma)$. The same induction shows that $x_\alpha \le a$ for a fixed point $a$. 2. If $x_{\alpha + 1} \ne x_\alpha$ for each $\alpha$, then $\alpha \mapsto x_\alpha$ is injective. Restrict it to the Hartogs number of $L$. 3. Combine steps 1 and 2.
+:::
 
-   Let $x \le y$. If $x, y \notin U$, then $w \not\le y$ gives $w \not\le x$. So the set for $y$ lies inside the set for $x$, and its least element is larger: $f(x) \le f(y)$. If $x, y \in U$, then $x \not\le v$ gives $y \not\le v$. So the set for $x$ lies inside the set for $y$, and its largest element is smaller: $f(x) \le f(y)$. If $x \notin U$ and $y \in U$, then $f(x) \in W$ and $f(y) \in V \subseteq U$, so $f(x) \le f(y)$. The case $x \in U$, $y \notin U$ does not occur, since $U$ is an up-set.
-5. If $L$ is complete, each order-preserving map has a fixed point by @thm:ltc-knaster-tarski. If $L$ is not complete, step 1 gives a well-ordered chain $W$ with no join, and steps 2 to 4 give an order-preserving map with no fixed point.
+::: hint exr:ltc-davis
+1. At a limit $\xi$, the joins of the earlier sets form a well-ordered chain. Its join is the join of $\{s_\eta : \eta < \xi\}$. 2. A least element of $U$ would be the join of $W$. 3. Order the dually well-ordered chains in $U$ by extension downward, and use Zorn's lemma. Step 2 shows that a maximal chain has no element of $U$ below it. 4. If $x \notin U$, then $f(x) \not\le x$. If $x \in U$, then $x \not\le f(x)$. 5. Use @thm:ltc-knaster-tarski. Davis gives the full proof [@davis1955, Theorem 2, p. 313].
 :::
 
 ::: solution exr:ltc-lean-lfp

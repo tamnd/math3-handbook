@@ -2,7 +2,7 @@
 title: Algebraic lattices
 ---
 
-The lattices of @sec:ltc-closure-operators are all complete, but they are not all alike. Take a family of subgroups $H_i$ of a group $G$. An element of the join $\bigvee H_i$ is a product of finitely many elements of the $H_i$, so it lies in the join of finitely many of them. The closed sets of the real line do not behave like this: the point $0$ is in the closure of $(0, 1)$, but it is not in the closure of any finite subset of $(0, 1)$. This section turns that difference into a property of lattices.
+The lattices of @sec:ltc-closure-operators are all complete, but they are not all alike. Take a family of subgroups $H_i$ of a group $G$. An element of the join $\bigvee H_i$ is a product of finitely many elements of the $H_i$. So it lies in the join of finitely many of them. The closed sets of the real line do not behave like this. The point $0$ is in the closure of $(0, 1)$, but it is not in the closure of any finite subset of $(0, 1)$. This section turns that difference into a property of lattices.
 
 ## Compact elements
 
@@ -10,7 +10,7 @@ The lattices of @sec:ltc-closure-operators are all complete, but they are not al
 Let $L$ be a complete lattice. An element $k \in L$ is a **compact element** when for each $S \subseteq L$ with $k \le \bigvee S$ there is a finite $T \subseteq S$ with $k \le \bigvee T$. We write $K(L)$ for the set of the compact elements of $L$. The lattice $L$ is an **algebraic lattice** when each element of $L$ is the join of a set of compact elements.
 :::
 
-The name comes from topology. A subset of a space is compact when each cover by open sets has a finite subcover (@def:tcpt-compact), and the definition above has the same shape. Mathlib states compactness with directed sets in place of finite subsets, and it proves the two forms equivalent in the lemma `isCompactElement_iff_exists_le_sSup_of_le_sSup`.
+Mathlib states compactness with directed sets in place of finite subsets, and it proves the two forms equivalent in the lemma `isCompactElement_iff_exists_le_sSup_of_le_sSup`.
 
 Some facts follow at once from the definition.
 
@@ -20,10 +20,9 @@ Some facts follow at once from the definition.
 
 In an algebraic lattice, each element $a$ is the join of the set $K(L) \cap \mathord{\downarrow} a$ of the compact elements below it. If $a = \bigvee A$ with $A \subseteq K(L)$, then $A \subseteq K(L) \cap \mathord{\downarrow} a$, so $a \le \bigvee (K(L) \cap \mathord{\downarrow} a) \le a$.
 
-::: example ex:ltc-compact-examples (Compact elements in three lattices)
+::: example ex:ltc-compact-examples (Compact elements in two lattices)
 1. *Power sets.* In $\mathcal{P}(X)$ the compact elements are the finite subsets. Let $A$ be finite, and let $A \subseteq \bigcup \mathcal{S}$. Each point of $A$ lies in some member of $\mathcal{S}$. Choose one member for each point; these finitely many members cover $A$. Now let $A$ be infinite. Then $A$ is the union of its one-point subsets, and the union of finitely many of them is finite, so it does not contain $A$. Each set is the union of its finite subsets, so $\mathcal{P}(X)$ is algebraic.
 2. *The unit interval.* In $[0, 1]$ the only compact element is $0$. For $0 < a \le 1$, the number $a$ is the join of the set $\{a - a/n : n \ge 1\}$, and the join of each finite part of this set is less than $a$. So $[0, 1]$ is not algebraic. @exr:ltc-unit-interval asks for the details.
-3. *Subgroups of $\mathbb{Q}$.* Let $H_n = \langle \{1/2^n\} \rangle$ in the group $\mathbb{Q}$. Then $H_0 \subseteq H_1 \subseteq H_2 \subseteq \cdots$, and the union $D$ of this chain is a subgroup. So $D = \bigvee_n H_n$ in $\operatorname{Sub}(\mathbb{Q})$. The join of finitely many $H_n$ is the one with the largest index $m$, and $1/2^{m+1} \notin H_m$. So $D$ is not compact.
 :::
 
 ## Algebraic closure operators
@@ -65,7 +64,7 @@ Now let $Z$ be compact. Then $Z \le \bigvee \mathcal{F}$ gives finitely many set
 *Step 4.* For $a \in L$, the set $\varphi(a)$ has join $a$, since $L$ is algebraic. So $C(\varphi(a)) = K \cap \mathord{\downarrow} a = \varphi(a)$, and $\varphi(a)$ is closed. Let $\psi(Z) = \bigvee Z$ for each closed set $Z$. Then $\psi(\varphi(a)) = a$. For a closed set $Z$, $\varphi(\psi(Z)) = \{k \in K : k \le \bigvee Z\} = C(Z) = Z$. So $\varphi$ is a bijection from $L$ onto $L_C$, with inverse $\psi$. If $a \le b$, then $\varphi(a) \subseteq \varphi(b)$. If $Z \subseteq Z'$, then $\bigvee Z \le \bigvee Z'$. So $\varphi$ and its inverse both preserve order, and $\varphi$ is a lattice isomorphism by @prop:ltc-order-iso.
 :::
 
-Burris and Sankappanavar give both parts with short proofs [@burrissankappanavar1981, Theorems I.5.5 and I.5.8]. The proof above follows their route and writes out the steps that they leave to the reader. By part 1, the lattice $\operatorname{Sub}(G)$ of the subgroups of each group $G$ is algebraic, since the subgroup operator is algebraic. @exr:ltc-compact-subgroups asks you to show that its compact elements are the finitely generated subgroups. The subgroup $D$ of $\mathbb{Q}$ in @ex:ltc-compact-examples is not finitely generated, and it is not compact.
+Burris and Sankappanavar give both parts with short proofs [@burrissankappanavar1981, Theorems I.5.5 and I.5.8]. By part 1, the lattice $\operatorname{Sub}(G)$ of the subgroups of a group $G$ is algebraic.
 
 ## The subgroups of the integers
 

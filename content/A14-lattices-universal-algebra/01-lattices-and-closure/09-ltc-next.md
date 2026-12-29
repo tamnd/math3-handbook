@@ -2,7 +2,7 @@
 title: Where lattices come from
 ---
 
-This chapter met lattices in four places: as families of closed sets, as ordered sets with joins and meets, as algebras with two operations, and as the sets of fixed points of order-preserving maps. This section says where these ideas lead, in mathematics, in computing and in Lean.
+This chapter met lattices in four places. They came as families of closed sets, as ordered sets with joins and meets, as algebras with two operations, and as the sets of fixed points of order-preserving maps. This section says where these ideas lead.
 
 ## Fixed points in computing
 
@@ -14,11 +14,7 @@ Greatest fixed points describe runs that never stop. Let $G(X) = \{s \in S : s \
 
 ## Continuous lattices and domains
 
-An algebraic lattice is a complete lattice in which each element is a join of compact elements, and a compact element is reached by finite means. Dana Scott defined a wider class, the continuous lattices, in 1972 [@scott1972]. These lattices and the related ordered sets called domains became a tool for the meaning of programs. In this theory a program denotes an element of a complete lattice or of a related ordered set, a domain, and a recursive definition denotes the least fixed point of an order-preserving map. This book does not go further into domain theory.
-
-## Lattices in Lean
-
-Mathlib has most of the objects of this chapter. A complete lattice is a type with the class `CompleteLattice`. An order-preserving map, with the proof that it preserves order, is a term of the structure `OrderHom`. `OrderHom.lfp` and `OrderHom.gfp` give the least and the greatest fixed point of a map of a complete lattice to itself. The instance `fixedPoints.completeLattice` says that the fixed points form a complete lattice, as part 3 of @thm:ltc-knaster-tarski does. The structure `ClosureOperator`, the predicate `IsCompactElement`, the class `IsCompactlyGenerated` and the type `DedekindCut` cover @sec:ltc-closure-operators, @sec:ltc-algebraic and @sec:ltc-polarities. @exr:ltc-lean-lfp asks you to state the least fixed point property in Lean.
+An algebraic lattice is a complete lattice in which each element is a join of compact elements. The continuous lattices form a wider class. They are the subject of a paper of Dana Scott of 1972 with that title [@scott1972]. In domain theory a program denotes an element of a complete lattice or of a related ordered set, a domain. A recursive definition denotes the least fixed point of an order-preserving map. This book does not go further into domain theory.
 
 ## The next chapter
 
