@@ -76,7 +76,7 @@ By Cayley's formula (@thm:cayley-formula), $K_4$ has $4^2 = 16$ spanning trees. 
 :::
 
 ::: solution exr:rwg-triangle
-From $u$, the walk must reach $v$ before it can go on from $v$. More precisely, $\tau_w \le \tau_v + \tau_w \circ \theta_{\tau_v}$, where $\theta_{\tau_v}$ starts the walk again at the time $\tau_v$. By the strong Markov property (@thm:mkv-strong-markov), $H(u, w) \le H(u, v) + H(v, w)$. In the same way, $H(w, u) \le H(w, v) + H(v, u)$. Add the two: $C(u, w) \le C(u, v) + C(v, w)$. Divide by $2m$ and use @thm:rwg-commute-time.
+Stop the walk from $u$ at its first visit to $v$ and start it again there. Then $\tau_w \le \tau_v + \tau_w \circ \theta_{\tau_v}$, where $\theta_{\tau_v}$ starts the walk again at the time $\tau_v$. By the strong Markov property (@thm:mkv-strong-markov), $H(u, w) \le H(u, v) + H(v, w)$. In the same way, $H(w, u) \le H(w, v) + H(v, u)$. Add the two: $C(u, w) \le C(u, v) + C(v, w)$. Divide by $2m$ and use @thm:rwg-commute-time.
 :::
 
 ::: solution exr:rwg-foster

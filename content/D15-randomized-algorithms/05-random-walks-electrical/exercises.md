@@ -99,5 +99,5 @@ theorem path_hitting_end (n : ℚ) :
 ## Talk about it
 
 - A friend says that a walk needs about $n^2$ steps to cross any graph with $n$ vertices. Use the complete graph, the path and the lollipop graph to answer.
-- @cor:rwg-rayleigh says that an edge never raises a resistance, while @exr:rwg-asymmetric shows an edge that raises a hitting time. Why is there no contradiction?
+- @cor:rwg-rayleigh says that an edge never raises a resistance, while @exr:rwg-asymmetric shows that added edges can raise a hitting time. Why is there no contradiction?
 - *Teach it.* Explain @thm:rwg-commute-time at a blackboard in ten minutes, with its currents $d(x)$ and the network of @ex:rwg-network.

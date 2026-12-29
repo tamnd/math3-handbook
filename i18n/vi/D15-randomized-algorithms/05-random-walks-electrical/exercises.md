@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/D15-randomized-algorithms/05-random-walks-electrical/exercises.md
-source_hash: "d1ab899e"
+source_hash: "29c5ace3"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Chạy thuật toán Wilson $10^5$ lần trên lưới $4 \times 4$ với gốc 
 :::
 
 ::: exercise exr:rwg-complete-cover {level=3}
-Chứng tỏ rằng cận trên của @thm:rwg-matthews là chặt với $K_n$. So sánh cận dưới $mR_{\max}$ với thời gian phủ, và giải thích cận dưới bị hụt ở đâu.
+Chứng tỏ rằng cận trên của @thm:rwg-matthews đạt dấu bằng với $K_n$. So sánh cận dưới $mR_{\max}$ với thời gian phủ, và giải thích cận dưới bị hụt ở đâu.
 :::
 
 ::: exercise exr:rwg-schoening-upper {level=3}
@@ -73,7 +73,7 @@ Cho $Y$ là bước ngẫu nhiên trên các số nguyên đi xuống với xác
 ::: exercise exr:rwg-paths {level=3}
 Cho $u$ và $v$ được nối bởi $k$ đường đi có $\ell_1, \dots, \ell_k$ cạnh và không có cạnh chung. Với các điện trở đơn vị, hãy chứng tỏ bằng @prop:rwg-thomson rằng
 $$ R(u, v) \le \Bigl(\frac{1}{\ell_1} + \dots + \frac{1}{\ell_k}\Bigr)^{-1} \le \frac{\ell}{k} , \qquad \ell = \max_i \ell_i . $$
-Chứng tỏ rằng cận thứ nhất là chặt khi đồ thị gồm đúng các đường đi này và chúng không có đỉnh trong nào chung.
+Chứng tỏ rằng cận thứ nhất đạt dấu bằng khi đồ thị gồm đúng các đường đi này và chúng không có đỉnh trong nào chung.
 :::
 
 ::: exercise exr:rwg-recurrence {level=4}
@@ -102,6 +102,6 @@ theorem path_hitting_end (n : ℚ) :
 
 ## Cùng trao đổi
 
-- Một người bạn nói rằng một bước ngẫu nhiên cần khoảng $n^2$ bước để đi qua mọi đồ thị có $n$ đỉnh. Hãy dùng đồ thị đầy đủ, đường đi và đồ thị kẹo mút để trả lời.
-- @cor:rwg-rayleigh nói rằng một cạnh thêm vào không bao giờ làm tăng một điện trở, còn @exr:rwg-asymmetric cho thấy một số cạnh thêm vào làm tăng một thời gian chạm. Vì sao không có mâu thuẫn?
+- Một người bạn nói rằng một bước ngẫu nhiên cần khoảng $n^2$ bước để đi hết một đồ thị bất kỳ có $n$ đỉnh. Hãy dùng đồ thị đầy đủ, đường đi và đồ thị kẹo mút để trả lời.
+- @cor:rwg-rayleigh nói rằng một cạnh thêm vào không bao giờ làm tăng một điện trở, còn @exr:rwg-asymmetric cho thấy các cạnh thêm vào có thể làm tăng một thời gian chạm. Vì sao không có mâu thuẫn?
 - *Dạy lại cho người khác.* Hãy giải thích @thm:rwg-commute-time trên bảng trong mười phút, với các dòng điện $d(x)$ của nó và mạng của @ex:rwg-network.

@@ -81,7 +81,7 @@ Let $T$ be a uniform spanning tree of a finite connected simple graph $G$, and l
 :::
 
 ::: proof
-Run Wilson's algorithm with the root $v$, and start with $u$. The path from $u$ to $v$ in $T$ is the loop-erasure of the walk from $u$ to $v$. It is the single edge $uv$ exactly when $uv \in T$, since the path in a tree between two vertices is unique. By the definition of $\operatorname{LE}$, this holds when the walk leaves $u$ for the last time along the edge to $v$. At each visit to $u$, the walk steps to $v$, and stops, with probability $1/d(u)$. Let $N$ be the number of visits to $u$ before $\tau_v$. The walk enters $v$ from $u$ exactly when some visit, necessarily the last, steps to $v$. So
+Run Wilson's algorithm with the root $v$, and start with $u$. The path from $u$ to $v$ in $T$ is the loop-erasure of the walk from $u$ to $v$. It is the single edge $uv$ exactly when $uv \in T$, since the path in a tree between two vertices is unique. By the definition of $\operatorname{LE}$, this holds exactly when the walk leaves $u$ for the last time along the edge to $v$. At each visit to $u$, the walk steps to $v$, and stops, with probability $1/d(u)$. Let $N$ be the number of visits to $u$ before $\tau_v$. The walk enters $v$ from $u$ exactly when some visit, necessarily the last, steps to $v$. So
 $$ \mathbb{P}(uv \in T) = \sum_{i \ge 1}\mathbb{P}(N \ge i)\cdot\frac{1}{d(u)} = \frac{\mathbb{E}N}{d(u)} = \frac{G_v(u, u)}{d(u)} = R(u, v) , $$
 where the step at the $i$-th visit is independent of $\{N \ge i\}$ by the strong Markov property, and the last equality is @prop:rwg-green.
 :::

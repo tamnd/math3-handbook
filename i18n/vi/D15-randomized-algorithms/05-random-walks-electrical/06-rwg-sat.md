@@ -21,7 +21,7 @@ Cho $F$ là một công thức 2-CNF thỏa được trên $n$ biến. Với m�
 :::
 
 ::: proof
-Gọi $a_t$ là phép gán sau $t$ nước đi, gọi $\tau$ là số nước đi cho tới khi bước ngẫu nhiên dừng, và gọi $X_t$ là số biến mà $a_t$ trùng với $a^*$. Mỗi nước đi thay đổi $X$ một lượng $+1$ hoặc $-1$. Nếu $X_t = n$ thì $a_t = a^*$ thỏa mãn $F$, nên $\tau \le t$. Gọi $\mathcal{F}_t$ là thông tin của $t$ nước đi đầu tiên. Khi đó $\tau$ là một [[stopping-time|thời điểm dừng]].
+Gọi $a_t$ là phép gán sau $t$ nước đi, gọi $\tau$ là số nước đi cho tới khi bước ngẫu nhiên dừng, và gọi $X_t$ là số biến mà trên đó $a_t$ trùng với $a^*$. Mỗi nước đi thay đổi $X$ một lượng $+1$ hoặc $-1$. Nếu $X_t = n$ thì $a_t = a^*$ thỏa mãn $F$, nên $\tau \le t$. Gọi $\mathcal{F}_t$ là thông tin của $t$ nước đi đầu tiên. Khi đó $\tau$ là một [[stopping-time|thời điểm dừng]].
 
 Trên biến cố $\tau > t$, mệnh đề tuyển được chọn có một hoặc hai literal, và ít nhất một literal nằm trên một biến mà $a_t$ và $a^*$ khác nhau. Một literal được chọn đều là một literal như vậy với xác suất ít nhất $\frac{1}{2}$. Vậy $p_t = \mathbb{P}(X_{t+1} = X_t + 1 \mid \mathcal{F}_t) \ge \frac{1}{2}$ trên $\{\tau > t\}$, và $p_t = 1$ khi $X_t = 0$.
 
@@ -29,17 +29,17 @@ Trên biến cố $\tau > t$, mệnh đề tuyển được chọn có một ho�
 $$ \mathbb{E}[h(X_{t+1}) \mid \mathcal{F}_t] = n^2 - \mathbb{E}[(k + \xi)^2 \mid \mathcal{F}_t] = n^2 - k^2 - 1 - 2k(2p_t - 1) \le h(k) - 1 , $$
 vì $\xi^2 = 1$, $\mathbb{E}[\xi \mid \mathcal{F}_t] = 2p_t - 1 \ge 0$ và $k \ge 0$. Cộng thêm $1$ của thời gian, ta được $\mathbb{E}[Z_{t+1} \mid \mathcal{F}_t] \le Z_t$.
 
-Ta dùng phần 2(a) của định lý dừng tùy chọn (@thm:mart-optional-stopping), ở dạng cho martingale trên, với thời điểm dừng $\tau$. Nó cần hai sự kiện. Thứ nhất, các bước của $Z$ bị chặn: $|h(k \pm 1) - h(k)| \le 2n - 1$, nên $|Z_{t+1} - Z_t| \le 2n$. Thứ hai, $\mathbb{E}\tau < \infty$. Quả vậy, từ mọi trạng thái tại một thời điểm $t < \tau$, $n$ nước đi tiếp theo đều đi lên với xác suất ít nhất $2^{-n}$, và khi đó $X$ đạt tới $n$. Vậy $\mathbb{P}(\tau > t + n \mid \mathcal{F}_t) \le 1 - 2^{-n}$, và $\mathbb{P}(\tau > jn) \le (1 - 2^{-n})^j$ bằng quy nạp theo $j$. Do đó $\mathbb{E}\tau = \sum_{t \ge 0}\mathbb{P}(\tau > t) \le n\sum_{j \ge 0}(1 - 2^{-n})^j = n2^n$. Định lý dừng tùy chọn cho $\mathbb{E}Z_\tau \le Z_0$, tức là $\mathbb{E}[h(X_\tau)] + \mathbb{E}\tau \le h(X_0)$. Vì $h \ge 0$ trên $\{0, \dots, n\}$, ta được $\mathbb{E}\tau \le n^2 - X_0^2 \le n^2$.
+Ta dùng phần 2(a) của định lý dừng tùy chọn (@thm:mart-optional-stopping), ở dạng cho martingale trên, với thời điểm dừng $\tau$. Nó cần hai điều kiện. Thứ nhất, các bước của $Z$ bị chặn: $|h(k \pm 1) - h(k)| \le 2n - 1$, nên $|Z_{t+1} - Z_t| \le 2n$. Thứ hai, $\mathbb{E}\tau < \infty$. Quả vậy, từ mọi trạng thái tại một thời điểm $t < \tau$, $n$ nước đi tiếp theo đều đi lên với xác suất ít nhất $2^{-n}$, và khi đó $X$ đạt tới $n$. Vậy $\mathbb{P}(\tau > t + n \mid \mathcal{F}_t) \le 1 - 2^{-n}$, và $\mathbb{P}(\tau > jn) \le (1 - 2^{-n})^j$ bằng quy nạp theo $j$. Do đó $\mathbb{E}\tau = \sum_{t \ge 0}\mathbb{P}(\tau > t) \le n\sum_{j \ge 0}(1 - 2^{-n})^j = n2^n$. Định lý dừng tùy chọn cho $\mathbb{E}Z_\tau \le Z_0$, tức là $\mathbb{E}[h(X_\tau)] + \mathbb{E}\tau \le h(X_0)$. Vì $h \ge 0$ trên $\{0, \dots, n\}$, ta được $\mathbb{E}\tau \le n^2 - X_0^2 \le n^2$.
 :::
 
-Chứng minh so sánh bước ngẫu nhiên này với bước ngẫu nhiên trên $\{0, \dots, n\}$ trong @fig:rwg-sat, mà các thời gian chạm $n$ của nó là $n^2 - k^2$ theo @ex:rwg-path.
+Chứng minh so sánh bước ngẫu nhiên này với bước ngẫu nhiên trên $\{0, \dots, n\}$ trong @fig:rwg-sat, mà thời gian chạm tới $n$ của nó là $n^2 - k^2$ theo @ex:rwg-path.
 
 ::: figure fig:rwg-sat {fig=d15-rwg-sat width=0.85}
-Số $X$ các biến mà bước ngẫu nhiên trùng với một nghiệm cố định, với $n = 5$. Từ $1, \dots, 4$, nó đi lên với xác suất ít nhất $\frac{1}{2}$. Dưới mỗi trạng thái $k$ là cận $n^2 - k^2$ của thời gian trung bình.
+Số $X$ các biến mà trên đó bước ngẫu nhiên trùng với một nghiệm cố định, với $n = 5$. Từ $1, \dots, 4$, nó đi lên với xác suất ít nhất $\frac{1}{2}$. Dưới mỗi trạng thái $k$ là cận $n^2 - k^2$ của thời gian trung bình.
 :::
 
 ::: example ex:rwg-two-sat-run (Một lần chạy)
-Chúng tôi giấu sẵn một phép gán ngẫu nhiên của $n = 30$ biến và rút $120$ mệnh đề tuyển có hai literal mà nó thỏa mãn, bằng bộ sinh `rand.NewPCG(2026, 11)` của Go. Trong $2000$ lần chạy từ phép gán có mọi biến sai, số nước đi trung bình là $106.79$ và số lớn nhất là $597$, cả hai đều dưới $n^2 = 900$.
+Chúng tôi cài sẵn một phép gán ngẫu nhiên của $n = 30$ biến và rút $120$ mệnh đề tuyển có hai literal mà nó thỏa mãn, bằng bộ sinh `rand.NewPCG(2026, 11)` của Go. Trong $2000$ lần chạy từ phép gán có mọi biến sai, số nước đi trung bình là $106.79$ và số lớn nhất là $597$, cả hai đều dưới $n^2 = 900$.
 :::
 
 Vậy bước ngẫu nhiên cho một thuật toán có sai số một phía cho 2-SAT: chạy nó $2n^2$ nước đi, và nói “không thỏa được” nếu nó không tìm được nghiệm. Theo bất đẳng thức Markov, một công thức thỏa được bị bác bỏ nhầm với xác suất nhiều nhất $\frac{1}{2}$. @exr:rwg-two-sat-stop lặp lại lần chạy để làm cho sai số nhỏ. Papadimitriou đã nghiên cứu bước ngẫu nhiên này [@papadimitriou1991].
@@ -47,7 +47,7 @@ Vậy bước ngẫu nhiên cho một thuật toán có sai số một phía cho
 Với 3-SAT, bước ngẫu nhiên này chậm. Một literal được chọn đều của một mệnh đề tuyển sai có ba literal sửa được một biến sai với xác suất ít nhất $\frac{1}{3}$, và có thể không hơn, nên khoảng cách tới $a^*$ có thể trôi lên. Schöning tìm ra cách chữa [@schoning1999]: bắt đầu nhiều lần, từ các phép gán ngẫu nhiên, và mỗi lần chỉ đi trong một thời gian ngắn. Đây là **thuật toán Schöning** cho một công thức $k$-CNF $F$ trên $n$ biến. Một lượt gồm:
 
 1. Rút ngẫu nhiên đều một phép gán $a$ của $n$ biến.
-2. Đi nhiều nhất $3n$ nước đi của bước ngẫu nhiên từ $a$. Nếu nó dừng, trả về phép gán của nó.
+2. Thực hiện nhiều nhất $3n$ nước đi của bước ngẫu nhiên từ $a$. Nếu nó dừng, trả về phép gán của nó.
 
 Thuật toán chạy $N$ lượt độc lập. Nó báo “không thỏa được” nếu không lượt nào tìm được nghiệm.
 
@@ -71,7 +71,7 @@ $$ \sum_{j=0}^n \binom{n}{j}2^{-n}(k - 1)^{-j} = 2^{-n}\Bigl(1 + \frac{1}{k - 1}
 Các lượt là độc lập, nên cả $N$ lượt đều thất bại với xác suất nhiều nhất $(1 - q)^N \le e^{-qN} \le \delta$, vì $1 - q \le e^{-q}$ và $qN \ge \ln(1/\delta)$. Một lượt có $3n$ nước đi, và mỗi nước đi tìm một mệnh đề tuyển sai trong thời gian $O(|F|)$ với $k$ cố định. Ngoài ra $1/q = (k - 1)^{k-3}(3n + 1)(2(k - 1)/k)^n$, và thừa số $(k - 1)^{k-3}$ là một hằng số.
 :::
 
-Các cơ số $2(k - 1)/k$ là $\frac{4}{3}$, $\frac{3}{2}$ và $\frac{8}{5}$ với $k = 3$, $4$ và $5$, như trong [@schoning1999], nơi thừa số đa thức tốt hơn.
+Các cơ số $2(k - 1)/k$ là $\frac{4}{3}$, $\frac{3}{2}$ và $\frac{8}{5}$ với $k = 3$, $4$ và $5$, như trong [@schoning1999], với thừa số đa thức tốt hơn.
 
 ::: check chk:rwg-sat
 

@@ -61,7 +61,7 @@ Lấy trung bình theo $s$: $\mathbb{E}_u[T_k - T_{k-1}] \le h_{\max}\mathbb{P}(
 Phần 2. Với mọi $x \ne y$, thời gian phủ từ $x$ ít nhất là $H(x, y)$, và thời gian phủ từ $y$ ít nhất là $H(y, x)$. Vậy theo @thm:rwg-commute-time, $t_{\mathrm{cov}}(G) \ge \max(H(x, y), H(y, x)) \ge \frac{1}{2}C(x, y) = mR(x, y)$. Hãy lấy $R(x, y)$ lớn nhất. Với cận trên, $h_{\max} \le \max_{x \ne y} C(x, y) = 2mR_{\max}$, rồi áp dụng phần 1.
 :::
 
-Trên $K_n$, ta có $h_{\max} = n - 1$, nên phần 1 cho đúng giá trị chính xác $(n - 1)H_{n-1}$ của @ex:rwg-complete.
+Trên $K_n$, ta có $h_{\max} = n - 1$, nên phần 1 cho giá trị chính xác $(n - 1)H_{n-1}$ của @ex:rwg-complete.
 
 ## Đồ thị kẹo mút
 
@@ -76,7 +76,7 @@ Xét $\operatorname{Lol}(6, 3)$ của @fig:rwg-lollipop, với clique $0, \dots,
 :::
 
 ::: figure fig:rwg-lollipop {fig=d15-rwg-lollipop width=0.75}
-Đồ thị kẹo mút $\operatorname{Lol}(6, 3)$: clique $K_6$ trên $0, \dots, 5$ và đường đi $5, 6, 7, 8$. Người đi bộ bắt đầu ở $0$. Mỗi cạnh của đường đi mang thời gian trung bình để đi qua nó từ trái sang phải, là $31$, $33$ và $35$; thời gian trung bình từ $0$ tới $8$ là $104$.
+Đồ thị kẹo mút $\operatorname{Lol}(6, 3)$: clique $K_6$ trên $0, \dots, 5$ và đường đi $5, 6, 7, 8$. Người đi bộ bắt đầu ở $0$. Trên mỗi cạnh của đường đi ghi thời gian trung bình để đi qua nó từ trái sang phải, là $31$, $33$ và $35$; thời gian trung bình từ $0$ tới $8$ là $104$.
 :::
 
 Tổng quát, cùng phép đếm đó cho, khi bắt đầu ở một đỉnh của clique khác $k - 1$,

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D15-randomized-algorithms/05-random-walks-electrical/solutions.md
-source_hash: "7fdf33c7"
+source_hash: "7b26b98d"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Theo công thức Cayley (@thm:cayley-formula), $K_4$ có $4^2 = 16$ cây khung.
 :::
 
 ::: solution exr:rwg-triangle
-Từ $u$, bước ngẫu nhiên có thể tới $v$ trước rồi đi tiếp từ $v$. Nói chính xác hơn, $\tau_w \le \tau_v + \tau_w \circ \theta_{\tau_v}$, trong đó $\theta_{\tau_v}$ cho bước ngẫu nhiên bắt đầu lại tại thời điểm $\tau_v$. Theo tính Markov mạnh (@thm:mkv-strong-markov), $H(u, w) \le H(u, v) + H(v, w)$. Tương tự, $H(w, u) \le H(w, v) + H(v, u)$. Cộng hai bất đẳng thức: $C(u, w) \le C(u, v) + C(v, w)$. Chia cho $2m$ và dùng @thm:rwg-commute-time.
+Dừng bước ngẫu nhiên từ $u$ ở lần đầu nó thăm $v$ rồi cho nó bắt đầu lại ở đó. Khi đó $\tau_w \le \tau_v + \tau_w \circ \theta_{\tau_v}$, trong đó $\theta_{\tau_v}$ cho bước ngẫu nhiên bắt đầu lại tại thời điểm $\tau_v$. Theo tính Markov mạnh (@thm:mkv-strong-markov), $H(u, w) \le H(u, v) + H(v, w)$. Tương tự, $H(w, u) \le H(w, v) + H(v, u)$. Cộng hai bất đẳng thức: $C(u, w) \le C(u, v) + C(v, w)$. Chia cho $2m$ và dùng @thm:rwg-commute-time.
 :::
 
 ::: solution exr:rwg-foster
@@ -104,7 +104,7 @@ Bước ngẫu nhiên chỉ dừng tại một phép gán thỏa mãn công th�
 :::
 
 ::: solution exr:rwg-max-hitting
-Chương trình giải chính xác các thời gian chạm trên các đồ thị liên thông có $n \le 8$ đỉnh, sai khác một đẳng cấu; có $11\,117$ đồ thị như vậy với $n = 8$. Các giá trị lớn nhất với $n = 1, \dots, 8$ là $0$, $1$, $4$, $9$, $18$, $31$, $48$ và $73$. Với $n \ge 3$, chỉ có các đồ thị kẹo mút đạt các giá trị này, với đích là đầu của đường đi. Đó là đường đi và $\operatorname{Lol}(3, 1)$ với $n = 4$, $\operatorname{Lol}(4, 3)$ và $\operatorname{Lol}(5, 2)$ với $n = 7$, và một đồ thị với mỗi $n$ khác, chẳng hạn $\operatorname{Lol}(5, 3)$ với $n = 8$. Mỗi giá trị khớp với @eq:rwg-lollipop tại cỡ clique $\lfloor (2n + 1)/3\rfloor$.
+Chương trình giải chính xác các thời gian chạm trên các đồ thị liên thông có $n \le 8$ đỉnh, sai khác một đẳng cấu; có $11\,117$ đồ thị như vậy với $n = 8$. Các giá trị lớn nhất với $n = 1, \dots, 8$ là $0$, $1$, $4$, $9$, $18$, $31$, $48$ và $73$. Với $n \ge 3$, chỉ có các đồ thị kẹo mút đạt các giá trị này, với đích là đầu xa của đường đi. Đó là đường đi và $\operatorname{Lol}(3, 1)$ với $n = 4$, $\operatorname{Lol}(4, 3)$ và $\operatorname{Lol}(5, 2)$ với $n = 7$, và một đồ thị với mỗi $n$ khác, chẳng hạn $\operatorname{Lol}(5, 3)$ với $n = 8$. Mỗi giá trị khớp với @eq:rwg-lollipop tại cỡ clique $\lfloor (2n + 1)/3\rfloor$.
 :::
 
 ::: solution exr:rwg-aldous-broder-cycle
@@ -120,7 +120,7 @@ Khi biết bước đầu tiên đi tới $1$, cạnh $03$ bị bỏ đi với x
 Đánh số các đỉnh là $4i + j$ và dùng gốc $0$. Do đối xứng, $24$ cạnh chia thành bốn lớp. Ma trận Laplace cho các điện trở sau:
 
 1. $\frac{157}{224}$ với $8$ cạnh ở một góc;
-2. $\frac{75}{112}$ với $4$ cạnh giữa của các cạnh biên;
+2. $\frac{75}{112}$ với $4$ cạnh, mỗi cạnh ở chính giữa một phía của lưới;
 3. $\frac{127}{224}$ với $8$ cạnh từ biên vào bên trong;
 4. $\frac{61}{112}$ với $4$ cạnh bên trong.
 

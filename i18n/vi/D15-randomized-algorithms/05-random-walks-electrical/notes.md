@@ -13,7 +13,7 @@ Kirchhoff viết ra các định luật về dòng điện vào năm 1847, và t
 ## Các phiên bản chúng tôi đã đọc
 
 - Với [@lyonsperes2016], chúng tôi đọc phiên bản trực tuyến của cuốn sách trên trang web của Lyons. Mục 4.1 của nó có các chồng của @sec:rwg-wilson, và phần Ghi chú cho Chương 4 của nó có chứng minh của @thm:rwg-aldous-broder mà chúng tôi theo, là Hệ quả 4.9. Hệ quả 2.21 của nó có đẳng thức của Chandra và các cộng sự, và Bài tập 2.108 của nó có công thức của Tetali.
-- Với [@levin2017], chúng tôi đọc lần xuất bản thứ hai. Chương 11 của nó và phần Ghi chú cho chương đó cho các sự kiện về thời gian phủ trong @sec:rwg-known.
+- Với [@levin2017], chúng tôi đọc lần xuất bản thứ hai. Chương 11 của nó và phần Ghi chú cho chương đó cho các kết quả về thời gian phủ trong @sec:rwg-known.
 - Với [@doylesnell1984], chúng tôi đọc phiên bản arXiv math/0001057.
 - Với [@schoning1999], chúng tôi đọc bài báo ở FOCS. Bài báo nêu bước ngẫu nhiên với $3n$ bước và các cơ số của @thm:rwg-schoening.
 - Với [@wilson1996], chúng tôi đọc bài báo ở STOC, trong đó thời gian trung bình được phát biểu là thời gian khứ hồi trung bình.

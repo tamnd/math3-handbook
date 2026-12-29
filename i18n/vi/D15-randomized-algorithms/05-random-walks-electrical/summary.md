@@ -12,7 +12,7 @@ reviewed_by: ""
 - Thời gian khứ hồi là $C(u, v) = 2mR(u, v)$ (@thm:rwg-commute-time), và $G_v(u, u) = d(u)R(u, v)$ (@prop:rwg-green). Thời gian phủ nằm giữa $mR_{\max}$ và $2mR_{\max}H_{n-1}$ (@thm:rwg-matthews).
 - Các đồ thị kẹo mút đạt các thời gian chạm lớn nhất, gần bằng $4n^3/27$.
 - Bước ngẫu nhiên cho 2-SAT dừng sau trung bình nhiều nhất $n^2$ nước đi (@prop:rwg-two-sat). Thuật toán Schöning tìm một nghiệm của một công thức $k$-CNF trong thời gian $(2(k - 1)/k)^n$ nhân với một đa thức (@thm:rwg-schoening).
-- Các cạnh mà một bước ngẫu nhiên phủ đồ thị theo để vào mỗi đỉnh lần đầu tạo thành một cây khung phân phối đều (@thm:rwg-aldous-broder). Thuật toán Wilson cũng cho một cây như vậy, trong thời gian bằng thời gian khứ hồi trung bình giữa gốc và một đỉnh được rút từ $\pi$ (@thm:rwg-wilson).
+- Cho một bước ngẫu nhiên đi tới khi phủ hết đồ thị; các cạnh nó theo để vào mỗi đỉnh lần đầu tạo thành một cây khung phân phối đều (@thm:rwg-aldous-broder). Thuật toán Wilson cũng cho một cây như vậy, với thời gian chạy trung bình bằng thời gian khứ hồi trung bình giữa gốc và một đỉnh được rút từ $\pi$ (@thm:rwg-wilson).
 - Một cạnh $uv$ nằm trong một cây khung phân phối đều với xác suất $R(u, v)$ (@cor:rwg-edge-resistance).
 
 ## Ký hiệu

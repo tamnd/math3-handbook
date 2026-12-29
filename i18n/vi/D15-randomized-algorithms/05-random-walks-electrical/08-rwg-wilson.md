@@ -1,12 +1,12 @@
 ---
 title: "Thuật toán Wilson"
 source: content/D15-randomized-algorithms/05-random-walks-electrical/08-rwg-wilson.md
-source_hash: "11a57e4f"
+source_hash: "98b2b2e9"
 translator: agent
 reviewed_by: ""
 ---
 
-Wilson tìm ra một cách thứ hai để rút một cây khung phân phối đều bằng các bước ngẫu nhiên [@wilson1996]. Thuật toán nuôi cây lớn dần từ một gốc. Mỗi nhánh mới là một bước ngẫu nhiên từ một đỉnh mới tới cây, với các vòng của nó đã bị xóa.
+Wilson tìm ra một cách thứ hai để rút một cây khung phân phối đều bằng các bước ngẫu nhiên [@wilson1996]. Thuật toán cho cây lớn dần từ một gốc. Mỗi nhánh mới là một bước ngẫu nhiên từ một đỉnh mới tới cây, với các vòng của nó đã bị xóa.
 
 ::: definition def:rwg-loop-erased (Bước ngẫu nhiên xóa vòng) {lean="none: planned for Math3/D15/Ch05RandomWalks.lean"}
 Cho $\gamma = (x_0, x_1, \dots, x_k)$ là một hành trình hữu hạn. Đường xóa vòng $\operatorname{LE}(\gamma)$ của nó là đường đi $(y_0, y_1, \dots, y_j)$ được dựng như sau. Đặt $y_0 = x_0$. Khi đã có $y_s$, gọi $i_s$ là chỉ số cuối cùng $i$ với $x_i = y_s$. Nếu $i_s = k$, dừng với $j = s$. Nếu không, đặt $y_{s+1} = x_{i_s + 1}$. Nếu $\gamma$ là bước ngẫu nhiên từ $x_0$ cho tới khi chạm một tập $A$ thì $\operatorname{LE}(\gamma)$ là **bước ngẫu nhiên xóa vòng** từ $x_0$ tới $A$.
@@ -14,7 +14,7 @@ Cho $\gamma = (x_0, x_1, \dots, x_k)$ là một hành trình hữu hạn. Đư�
 
 Các chỉ số $i_0 < i_1 < \dots$ tăng dần, nên đường đi dừng lại, và các đỉnh của nó khác nhau. Ta cũng có thể xóa các vòng theo thứ tự thời gian, như trong @fig:rwg-loop-erase: đi theo $\gamma$, và khi hành trình trở lại một đỉnh của đường đi đang được giữ, hãy xóa vòng mới.
 
-Hai quy tắc cho cùng một đường đi. Theo quy nạp theo $k$, hãy thêm bước $x_k$ vào đường đi $(y_0, \dots, y_j)$ mà cả hai quy tắc cho với $(x_0, \dots, x_{k-1})$. Nếu $x_k = y_s$ thì cả hai quy tắc cắt đường đi ngay sau $y_s$, vì chỉ số cuối cùng của $y_s$ trở thành $k$. Nếu không, cả hai quy tắc thêm $x_k$, vì $i_j = k - 1$ và không chỉ số cuối cùng nào khác thay đổi.
+Hai quy tắc cho cùng một đường đi. Quy nạp theo $k$: thêm bước $x_k$ vào đường đi $(y_0, \dots, y_j)$ mà cả hai quy tắc cho với $(x_0, \dots, x_{k-1})$. Nếu $x_k = y_s$ thì cả hai quy tắc cắt đường đi ngay sau $y_s$, vì chỉ số cuối cùng của $y_s$ trở thành $k$. Nếu không, cả hai quy tắc thêm $x_k$, vì $i_j = k - 1$ và không chỉ số cuối cùng nào khác thay đổi.
 
 ::: figure fig:rwg-loop-erase {fig=d15-rwg-loop-erase width=0.7}
 Một hành trình có $14$ bước trên lưới $4 \times 4$ từ góc $(0, 0)$ tới góc $(3, 3)$, màu xám, và đường xóa vòng của nó, màu đen. Đường xóa vòng là đường đi có $6$ bước qua $(1, 0)$, $(1, 1)$, $(2, 1)$, $(2, 2)$ và $(2, 3)$.
@@ -31,7 +31,7 @@ Một hành trình có $14$ bước trên lưới $4 \times 4$ từ góc $(0, 0)
 :::
 
 ::: example ex:rwg-wilson-grid (Thuật toán Wilson trên lưới $3 \times 3$)
-Đánh số các đỉnh của lưới $3 \times 3$ theo từng hàng, sao cho đỉnh $3i + j$ ở hàng $i$ và cột $j$, và lấy đỉnh trung tâm $4$ làm gốc. Với bộ sinh `rand.NewPCG(2026, 33)` của Go, thuật toán đi ba bước ngẫu nhiên của @fig:rwg-wilson:
+Đánh số các đỉnh của lưới $3 \times 3$ theo từng hàng, sao cho đỉnh $3i + j$ ở hàng $i$ và cột $j$, và lấy đỉnh trung tâm $4$ làm gốc. Với bộ sinh `rand.NewPCG(2026, 33)` của Go, thuật toán chạy ba bước ngẫu nhiên của @fig:rwg-wilson:
 
 1. Bước ngẫu nhiên $0, 3, 0, 1, 4$ từ $0$. Đường xóa vòng của nó là $0, 1, 4$.
 2. Bước ngẫu nhiên $2, 5, 8, 7, 4$ từ $2$, không có vòng nào.

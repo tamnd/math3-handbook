@@ -14,7 +14,7 @@ Một **mạng điện** là một đồ thị hữu hạn liên thông $G = (V,
 1. Mỗi cạnh $e$ có hai đầu $x$ và $y$ thì có hai hướng, $\vec e = (x, y)$ và $-\vec e = (y, x)$. Một luồng là một hàm $\theta$ trên các cạnh có hướng với $\theta(-\vec e) = -\theta(\vec e)$. Độ phân kỳ của nó tại $x$ là $\operatorname{div}\theta(x) = \sum \theta(\vec e)$, tổng lấy trên các cạnh có hướng bắt đầu ở $x$.
 2. Cho $u \ne v$ là hai đỉnh. Một luồng đơn vị từ $u$ tới $v$ là một luồng với $\operatorname{div}\theta(u) = 1$, $\operatorname{div}\theta(v) = -1$ và $\operatorname{div}\theta(x) = 0$ với mọi $x$ khác. Điều kiện cuối cùng là định luật nút.
 3. Năng lượng của một luồng là $\mathcal{E}(\theta) = \sum_{e \in E} r(e)\,\theta(\vec e)^2$, với một hướng cho mỗi cạnh.
-4. Một dòng điện đơn vị từ $u$ tới $v$ là một luồng đơn vị $i$ mà có một hàm $\varphi : V \to \mathbb{R}$, gọi là điện thế, với $i(\vec e) = c(e)(\varphi(x) - \varphi(y))$ cho mỗi cạnh $e$ được định hướng là $(x, y)$. Đây là định luật Ohm.
+4. Một dòng điện đơn vị từ $u$ tới $v$ là một luồng đơn vị $i$ sao cho tồn tại một hàm $\varphi : V \to \mathbb{R}$, gọi là điện thế, với $i(\vec e) = c(e)(\varphi(x) - \varphi(y))$ cho mỗi cạnh $e$ được định hướng là $(x, y)$. Đây là định luật Ohm.
 :::
 
 Ta viết $c(x, y)$ cho tổng các độ dẫn của các cạnh giữa $x$ và $y$, và $c(x) = \sum_y c(x, y)$. Với một điện thế $\varphi$, định luật nút tại $x$ là
@@ -46,7 +46,7 @@ Xét các điện trở đơn vị trên đồ thị với các đỉnh $0, \dot
 :::
 
 ::: figure fig:rwg-network {fig=d15-rwg-network width=0.75}
-Mạng của @ex:rwg-network, với một bộ pin $8$ vôn. Mỗi đỉnh mang điện thế của nó, và mỗi cạnh mang dòng điện của nó, với một mũi tên từ điện thế cao hơn tới điện thế thấp hơn.
+Mạng của @ex:rwg-network, với một bộ pin $8$ vôn. Mỗi đỉnh được ghi điện thế của nó, và mỗi cạnh được ghi dòng điện của nó, với một mũi tên từ điện thế cao hơn tới điện thế thấp hơn.
 :::
 
 Hai quy tắc làm cho nhiều mạng trở nên đơn giản; @fig:rwg-series cho thấy chúng.
