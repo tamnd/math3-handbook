@@ -2021,7 +2021,7 @@ volumes:
     budget: 400
     prerequisites: [D4, D12, P4]
     msc: ["68W", "68Q", "60J"]
-    status: planned
+    status: writing
   - code: D16
     title: Pseudorandomness
     slug: pseudorandomness

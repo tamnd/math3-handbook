@@ -1,0 +1,5 @@
+# The labels of figs/D9/d9-tlrn-cubes.py in Vietnamese.
+'light: $\hat{f}(S)^2$': 'nhạt: $\hat{f}(S)^2$'
+'dark: $\hat{f}(S)^3$': 'đậm: $\hat{f}(S)^3$'
+alt:
+  d9-tlrn-cubes: "Một biểu đồ cột với 32 cặp cột, mỗi tập S một cặp, xếp từ hệ số lớn nhất đến hệ số nhỏ nhất. Trong mỗi cặp, cột nhạt là bình phương của hệ số và cột đậm là lập phương của hệ số đó. Cặp thứ nhất, cho tập {1, 2}, có cột nhạt ở 0.5625 và cột đậm ở 0.42. Mọi cột khác đều thấp hơn 0.07. Phần lớn các cột đậm quá ngắn nên không nhìn thấy được, và ba cột trong số đó đi xuống thấp hơn 0 một chút."
