@@ -1,0 +1,12 @@
+key: kac1949
+type: article
+authors: [Mark Kac]
+title: On distributions of certain Wiener functionals
+journal: Transactions of the American Mathematical Society
+volume: 65
+number: 1
+year: 1949
+pages: 1-13
+doi: 10.1090/S0002-9947-1949-0027960-X
+open: true
+note: Finds the law of an integral of a function along a Brownian path from a differential equation, and derives the arcsine law of the time above zero.
