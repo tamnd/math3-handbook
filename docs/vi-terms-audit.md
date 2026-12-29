@@ -7844,3 +7844,68 @@ Terms that the plan homes, by chapter:
 | 9 | Basel problem; Euler's sine product; problem of the bridges of Königsberg | bài toán Basel; tích sin của Euler; bài toán các cây cầu ở Königsberg |
 | 10 | Cauchy's sum theorem; arithmetization of analysis | định lý tổng của Cauchy; số học hóa giải tích |
 | 12 | non-Euclidean geometry; height of an algebraic equation (Cantor); Hilbert's problems | hình học phi Euclid; độ cao của một phương trình đại số (Cantor); các bài toán Hilbert |
+
+### 5.62 Lattices and universal algebra (A14)
+
+These words were decided from the plan (docs/plan/99_a14.md) and compared with the registry and with the Vietnamese pages of D13, F2, F6, F8, F10, G1, A3 and A4. They hold for the whole volume. The words of those volumes stay: dàn (lattice), dàn môđula (modular lattice), dàn phân phối (distributive lattice), giao and hội (meet and join), bất khả quy đối với hội (join-irreducible), phần bù trong dàn (complement in a lattice), hệ tập đóng (closure system), bảo toàn thứ tự (order-preserving), dàn con (sublattice), đồng cấu dàn (lattice homomorphism), xích (chain), phản xích (antichain), tập dưới and tập trên (down-set and up-set), đại số Boole (Boolean algebra), nguyên tử (atom), lọc (filter), siêu lọc (ultrafilter), hàm Boole (Boolean function), đồng cấu đại số Boole (homomorphism of Boolean algebras), biểu diễn Stone (Stone representation), ngôn ngữ bậc nhất (first-order language), cấu trúc (structure), cấu trúc con (substructure), hạng thức (term), mô hình hạng thức (term model), siêu tích (ultraproduct), định lý Łoś (Łoś's theorem), liên thông Galois (Galois connection), toán tử bao đóng (closure operator), đại số Heyting (Heyting algebra), nhóm sắp thứ tự được (orderable group), vừa đóng vừa mở (clopen), tập Cantor (Cantor set), hoàn toàn không liên thông (totally disconnected), dàn các nhóm con (subgroup lattice), nhóm thương (quotient group), iđêan (ideal), iđêan nguyên tố (prime ideal), vành thương (quotient ring), đồng dư (congruence), tích trực tiếp (direct product), quan hệ tương đương (equivalence relation), tập thương (quotient set) and bổ đề Zorn (Zorn's lemma).
+
+These words have no firm source and wait for a native reader (#2560): polarity, extremally disconnected space, primal algebra, polymorphism, primitive positive formula, minion, height-one identity, near-unanimity term, discriminator term.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| algebra (universal algebra) | đại số, with "theo nghĩa đại số phổ dụng" at the first use in each chapter. An algebra over a field is đại số trên một trường |
+| variety (of algebras) | đa tạp các đại số, and đa tạp alone after the first use in a chapter. Đa tạp đại số is an algebraic variety of A4 and G13, so it is not used here |
+| identity (of algebras) | đồng nhất thức, written s ≈ t. Phần tử đơn vị is the identity element of a group |
+| congruence (of an algebra) | đồng dư, as in A3, A4 and F1; quan hệ đồng dư when the relation itself is meant |
+| simple algebra | đại số đơn (theo nghĩa đại số phổ dụng). Đại số đơn trên một trường of A6 is another notion, and the text says so once |
+| term; term operation; term algebra | hạng thức, as in F2; phép toán hạng thức; đại số hạng thức |
+| clone | clone, kept in English, with lớp đóng các phép toán in brackets at the first use in each chapter. Lớp đóng alone is too common a word |
+| projection (operation) | phép chiếu, with "phép toán" in front when a projection of linear algebra could be meant |
+| polymorphism; Pol | đa cấu; Pol. Đa thức (polynomial) is another thing, and the text says once that Pol never means a polynomial |
+| polynomial operation | phép toán đa thức, in Chapter 6 only |
+| primitive positive (pp) formula | công thức dương nguyên thủy (công thức pp). Công thức nguyên thủy of F8 is the primitive formula, another notion |
+| order-preserving map; monotone Boolean function | ánh xạ bảo toàn thứ tự; hàm Boole đơn điệu. Đơn điệu is used only for Boolean functions and for maps of chains |
+| ordered group; orderable group | nhóm sắp thứ tự (a group with a fixed order); nhóm sắp thứ tự được (F8: a group that has one) |
+| lattice-ordered group | nhóm sắp thứ tự dàn, with l-nhóm as the short form |
+| compact element (of a lattice); compact space | phần tử compact; không gian compact, as in G1 |
+| completion (Dedekind-MacNeille) | bổ sung đầy đủ Dedekind-MacNeille, as the word bổ sung đầy đủ of N1 and N3 |
+| prime filter; prime ideal (of a lattice) | lọc nguyên tố; iđêan nguyên tố của dàn |
+| Mal'cev; Jónsson; Hölder; Janov-Mučnik | the names as in the sources: Mal'cev, Jónsson, Hölder, Janov-Mučnik, without Vietnamese spelling |
+| "stated"; "open" (of a research problem) | "chỉ phát biểu"; "còn mở" with the date, as in D13 |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | complete lattice; order-preserving map; ideal of a lattice; filter of a lattice | dàn đầy đủ; ánh xạ bảo toàn thứ tự; iđêan của dàn; lọc của dàn |
+| 1 | Knaster-Tarski theorem; closure operator; compact element; algebraic closure operator | định lý Knaster-Tarski; toán tử bao đóng; phần tử compact; toán tử bao đóng đại số |
+| 1 | algebraic lattice; polarity; Dedekind-MacNeille completion | dàn đại số; phép đối cực; bổ sung đầy đủ Dedekind-MacNeille |
+| 2 | prime filter; prime ideal of a lattice; prime ideal theorem for distributive lattices | lọc nguyên tố; iđêan nguyên tố của dàn; định lý iđêan nguyên tố cho dàn phân phối |
+| 2 | representation of distributive lattices; monotone Boolean function; free distributive lattice | biểu diễn dàn phân phối; hàm Boole đơn điệu; dàn phân phối tự do |
+| 3 | zero-dimensional space; Stone space; algebra of clopen sets | không gian không chiều; không gian Stone; đại số các tập vừa đóng vừa mở |
+| 3 | Stone duality; free Boolean algebra; extremally disconnected space | đối ngẫu Stone; đại số Boole tự do; không gian cực kỳ không liên thông |
+| 4 | Priestley space; Priestley duality; spectral space | không gian Priestley; đối ngẫu Priestley; không gian phổ |
+| 5 | partially ordered group; positive cone; ordered group; lattice-ordered group | nhóm sắp thứ tự bộ phận; nón dương; nhóm sắp thứ tự; nhóm sắp thứ tự dàn |
+| 5 | Archimedean ordered group; Hölder's theorem; convex subgroup | nhóm sắp thứ tự Archimedes; định lý Hölder; nhóm con lồi |
+| 6 | algebra (universal algebra); homomorphism of algebras; direct product of algebras | đại số (theo nghĩa đại số phổ dụng); đồng cấu đại số; tích trực tiếp các đại số |
+| 6 | congruence of an algebra; quotient algebra; congruence lattice; principal congruence | đồng dư của đại số; đại số thương; dàn đồng dư; đồng dư chính |
+| 6 | Grätzer-Schmidt theorem; finite lattice representation problem; factor congruence | định lý Grätzer-Schmidt; bài toán biểu diễn dàn hữu hạn; đồng dư nhân tử |
+| 6 | subdirect product; subdirectly irreducible algebra; simple algebra (universal algebra); Birkhoff's subdirect representation theorem | tích trực tiếp con; đại số bất khả quy trực tiếp con; đại số đơn (theo nghĩa đại số phổ dụng); định lý biểu diễn trực tiếp con của Birkhoff |
+| 7 | variety (of algebras); term algebra; term operation; identity (of algebras); equational theory | đa tạp các đại số; đại số hạng thức; phép toán hạng thức; đồng nhất thức; lý thuyết đẳng thức |
+| 7 | free algebra of a class; Birkhoff's HSP theorem; fully invariant congruence | đại số tự do của một lớp; định lý HSP của Birkhoff; đồng dư bất biến hoàn toàn |
+| 7 | completeness of equational logic; locally finite variety | định lý đầy đủ của lôgic đẳng thức; đa tạp hữu hạn địa phương |
+| 8 | congruence permutable variety; Mal'cev term; Mal'cev's theorem; n-permutable variety | đa tạp có đồng dư giao hoán; hạng thức Mal'cev; định lý Mal'cev; đa tạp n-giao hoán |
+| 8 | Mal'cev condition; congruence modular variety; Day terms | điều kiện Mal'cev; đa tạp có đồng dư môđula; các hạng thức Day |
+| 9 | congruence distributive variety; Jónsson terms; majority term; Jónsson's lemma | đa tạp có đồng dư phân phối; các hạng thức Jónsson; hạng thức đa số; bổ đề Jónsson |
+| 9 | arithmetical variety; Pixley term; near-unanimity term; Baker-Pixley theorem | đa tạp số học; hạng thức Pixley; hạng thức gần nhất trí; định lý Baker-Pixley |
+| 9 | primal algebra; discriminator term | đại số nguyên thủy; hạng thức phân biệt |
+| 10 | clone; projection (operation); lattice of clones; clone of term operations | clone (lớp đóng các phép toán); phép chiếu; dàn các clone; clone các phép toán hạng thức |
+| 10 | polymorphism; invariant relation; relational clone; clone homomorphism | đa cấu; quan hệ bất biến; clone quan hệ; đồng cấu clone |
+| 10 | idempotent algebra; Taylor term; height-one identity; minion homomorphism | đại số lũy đẳng; hạng thức Taylor; đồng nhất thức độ cao một; đồng cấu minion |
+| 10 | Taylor's theorem (universal algebra); minimal clone; maximal clone; Rosenberg's theorem | định lý Taylor (đại số phổ dụng); clone tối tiểu; clone tối đại; định lý Rosenberg |
+| 11 | primitive positive formula; pp-definable relation; Geiger's theorem | công thức dương nguyên thủy; quan hệ định nghĩa được bởi công thức pp; định lý Geiger |
+| 11 | Galois connection Pol-Inv; local closure | liên thông Galois Pol-Inv; bao đóng địa phương |
+| 12 | self-dual Boolean function; affine Boolean function; Post's completeness theorem | hàm Boole tự đối ngẫu; hàm Boole afin; định lý đầy đủ của Post |
+| 12 | Post's lattice; Janov-Mučnik theorem | dàn Post; định lý Janov-Mučnik |
