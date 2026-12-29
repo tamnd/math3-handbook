@@ -62,7 +62,7 @@ The set $Z + tB$ is the union of $Z$, two discs of radius $r$ and thickness $t$,
 :::
 
 ::: solution exr:alfe-zeros
-If $\sigma(z) = i$, the $a$ elements below $z$ come before it and the $b$ elements above it come after it, so $a + 1 \le i \le n - b$. Conversely, let $D$ and $U$ be the sets below and above $z$, and let $R$ be the rest. Take a linear extension of $R$ alone, and let $R_1$ be its first $i - 1 - a$ elements. If $w < r$ with $r \in R_1$, then $w \notin U \cup \{z\}$, since otherwise $r \in U$. So $w \in D$ or $w \in R_1$. Thus $D \cup R_1$ is closed downward. List $D \cup R_1$ by a linear extension, then $z$, then the rest by a linear extension. Each block is closed downward in what remains, so this is a linear extension with $\sigma(z) = i$.
+If $\sigma(z) = i$, the $a$ elements below $z$ come before it and the $b$ elements above it come after it, so $a + 1 \le i \le n - b$. Conversely, let $D$ and $U$ be the sets below and above $z$, and let $R$ be the rest. Take a linear extension of the subposet $R$, and let $R_1$ be its first $i - 1 - a$ elements. If $w < r$ with $r \in R_1$, then $w \notin U \cup \{z\}$, since otherwise $r \in U$. So $w \in D$ or $w \in R_1$. Thus $D \cup R_1$ is closed downward. List $D \cup R_1$ by a linear extension, then $z$, then the rest by a linear extension. Each block is closed downward in what remains, so this is a linear extension with $\sigma(z) = i$.
 :::
 
 ::: solution exr:alfe-several

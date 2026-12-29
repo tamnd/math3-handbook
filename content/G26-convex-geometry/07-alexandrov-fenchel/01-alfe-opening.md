@@ -26,11 +26,7 @@ The right side makes sense for all vectors $x = (a, b)$ and $y = (c, d)$ of $\ma
 $$ M = \begin{bmatrix} 0 & 1/2 \\ 1/2 & 0 \end{bmatrix} , $$
 whose eigenvalues are $1/2$ and $-1/2$. In the coordinates $s = (a + b)/2$ and $d = (a - b)/2$ we get $Q(x, x) = ab = s^2 - d^2$. The form is positive on the line of $(1, 1)$ and negative on the line of $(1, -1)$.
 
-Panel (a) of @fig:alfe-rectangles shows the rectangles $K$, $L$ and $K + L$. Panel (b) shows the plane of the vectors $(a, b)$. The rectangles of area $2$ lie on the hyperbola $ab = 2$, and the rectangles of positive area fill the quadrant $a, b > 0$, which lies in the cone $Q(x, x) > 0$. The segment from $K$ to $L$ lies above the hyperbola: its midpoint $(3/2, 3/2)$ has the area $9/4 > 2$.
-
-::: figure fig:alfe-rectangles {fig=g26-alfe-rectangles width=0.9}
-(a) The rectangles $K = [0, 1] \times [0, 2]$ and $L = [0, 2] \times [0, 1]$ and their sum $K + L = [0, 3]^2$. (b) The plane of the side vectors $(a, b)$, with the hyperbola $ab = 2$ of the rectangles of area $2$, the points $K = (1, 2)$ and $L = (2, 1)$, and the segment between them, which lies above the hyperbola.
-:::
+Look again at @fig:alfe-rectangles. Its panel (b) shows the plane of the vectors $(a, b)$. The rectangles of area $2$ lie on the hyperbola $ab = 2$, and the rectangles of positive area fill the quadrant $a, b > 0$, which lies in the cone $Q(x, x) > 0$. The segment from $K$ to $L$ lies above the hyperbola: its midpoint $(3/2, 3/2)$ has the area $9/4 > 2$.
 
 ## Cauchy and Schwarz turned around
 

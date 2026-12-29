@@ -14593,6 +14593,8 @@ symbols:
         meaning: the snapshot before the step s
       - scope: A8/06-mackey-theory
         meaning: the intersection of K and sHs^{-1}
+      - scope: G26/07-alexandrov-fenchel
+        meaning: 'the section t_z = s of the order polytope of a poset'
   - latex: 'V_j'
     meaning: the entry j of the Fourier transform V of a word v over a finite field, V_j = v(alpha^j)
     concept: finite-field-fourier-transform
