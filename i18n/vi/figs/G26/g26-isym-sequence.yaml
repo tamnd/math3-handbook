@@ -1,0 +1,3 @@
+# The labels of figs/G26/g26-isym-sequence.py in Vietnamese.
+alt:
+  g26-isym-sequence: "Bốn hình vẽ với các đa giác có diện tích 1. Trong mỗi hình có một đường tròn nét đứt tâm tại gốc tọa độ, và hình tròn bên trong nó có diện tích 1. Sau một bước, đa giác là một tứ giác dài, phần lớn nằm ngoài đường tròn; sau hai bước, đó là một lục giác vẫn còn xa đường tròn; sau bốn bước, đó là một đa giác tròn hơn; sau tám bước, đó là một đa giác có nhiều đỉnh và gần như lấp đầy đường tròn."
