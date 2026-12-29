@@ -8,4 +8,4 @@ year: 1997
 isbn: 978-0-89871-382-4
 doi: 10.1137/1.9781611971453
 open: false
-note: The standard text on primal-dual methods for linear programs, with the short-step and long-step path-following methods, the analysis of the neighbourhoods, infeasible methods and Mehrotra's method.
+note: A book on primal-dual interior-point methods, mostly for linear programs. We did not open the book.

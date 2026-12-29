@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-kmal-tensor-module.py in Vietnamese.
+alt:
+  a20-kmal-tensor-module: "Một sơ đồ gồm bảy từ xếp thành ba hàng. Hàng trên cùng chứa từ 1. Hàng giữa chứa v1 ở bên trái và v2 ở bên phải. Hàng dưới cùng chứa v1 tensor v1, rồi v1 tensor v2 và v2 tensor v1 đặt bên cạnh nhau ở giữa, rồi v2 tensor v2. Các mũi tên liền nét f1 đi xuống về bên trái và thêm chữ v1 vào phía trước; các mũi tên liền nét f2 đi xuống về bên phải và thêm v2. Các mũi tên đứt nét e1 và e2 đi ngược lên một hàng."

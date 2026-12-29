@@ -1,0 +1,11 @@
+key: tutte1966
+type: article
+authors: [W. T. Tutte]
+title: Connectivity in matroids
+journal: Canadian Journal of Mathematics
+volume: 18
+year: 1966
+pages: 1301-1324
+doi: 10.4153/CJM-1966-129-2
+open: false
+note: Defines connectivity of matroids and shows that a connected matroid stays connected after deleting or contracting a suitable element.

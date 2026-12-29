@@ -1,0 +1,14 @@
+key: chewi2023
+type: incollection
+authors: [Sinho Chewi]
+title: The entropic barrier is n-self-concordant
+booktitle: "Geometric Aspects of Functional Analysis, Israel Seminar (GAFA) 2020-2022"
+series: Lecture Notes in Mathematics 2327
+publisher: Springer
+address: Cham
+year: 2023
+pages: 209-222
+doi: 10.1007/978-3-031-26300-2_6
+arxiv: "2112.10947"
+open: true
+note: Proves that the entropic barrier of each convex body in R^n is a barrier with parameter n. We read the arXiv abstract, which states this result.

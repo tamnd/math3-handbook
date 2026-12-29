@@ -1,0 +1,12 @@
+key: kac1968
+type: article
+authors: [V. G. Kac]
+title: "Simple irreducible graded Lie algebras of finite growth"
+journal: Mathematics of the USSR-Izvestiya
+volume: 2
+number: 6
+year: 1968
+pages: 1271-1311
+doi: 10.1070/IM1968v002n06ABEH000729
+open: false
+note: Translated from Izvestiya Akademii Nauk SSSR, Seriya Matematicheskaya 32 (1968) 1323-1367. Kac defines the Lie algebra G'(A) of an indecomposable integer matrix with 2 on the diagonal, nonpositive entries off it and a_ij = 0 exactly when a_ji = 0, and he finds the algebras of finite growth.

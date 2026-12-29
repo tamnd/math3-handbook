@@ -1,0 +1,9 @@
+title: "Nhóm cơ bản của đường tròn"
+budget: 30
+concepts: [homotopy-group-of-type, universal-cover-of-circle, winding-number-of-loop]
+figures: [f11-scir-spiral, f11-scir-double, f11-scir-encode, f11-scir-words, f11-scir-degree, f11-scir-two-circles, f11-scir-tree]
+sources: [hottbook2013, licatashulman2013, bezemetal2021, krausaltenkirch2018, warn2024, lumsdaineshulman2020, coquandhubermortberg2018, vezzosimortbergabel2021, rijke2025]
+source: content/F11-homotopy-type-theory/08-circle-fundamental-group/chapter.yaml
+source_hash: "fd79c4cb"
+translator: agent
+reviewed_by: ""

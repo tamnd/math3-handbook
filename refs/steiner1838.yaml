@@ -7,5 +7,6 @@ volume: 18
 year: 1838
 pages: 281-296
 doi: 10.1515/crll.1838.18.281
-open: false
-note: In German. Proofs for the isoperimetric problem. zbMATH ERAM 018.0600cj.
+url: https://archive.org/details/jacobsteinersge00steigoog
+open: true
+note: In German. Proofs for the isoperimetric problem. zbMATH ERAM 018.0600cj. Reprinted in Jacob Steiner's Gesammelte Werke, volume 2 (Berlin, 1882), pages 75 to 91, which the link holds. Sections 3 to 5 make a convex polygon or curve symmetric in one axis after another, with the same area and a smaller perimeter, and conclude that the circle has the least perimeter for its area.

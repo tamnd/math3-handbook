@@ -9,3 +9,12 @@ chapters:
   - 01-min-cut-contraction
   - 02-balls-into-bins
   - 03-randomized-hashing
+  - 04-fingerprints-identity-testing
+  - 05-random-walks-electrical
+  - 06-streaming-sketches
+  - 07-dimension-reduction-nns
+  - 08-algorithmic-local-lemma
+  - 09-markov-chain-monte-carlo
+  - 10-counting-and-sampling
+  - 11-canonical-paths-matchings
+  - 12-permanent-approximation

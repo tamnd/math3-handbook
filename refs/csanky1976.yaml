@@ -1,0 +1,12 @@
+key: csanky1976
+type: article
+authors: [L. Csanky]
+title: Fast parallel matrix inversion algorithms
+journal: SIAM Journal on Computing
+volume: 5
+number: 4
+year: 1976
+pages: 618-623
+doi: 10.1137/0205040
+open: false
+note: Computes the determinant and the inverse of an n by n matrix over a field of characteristic 0 in O(log^2 n) parallel steps with polynomially many processors.
