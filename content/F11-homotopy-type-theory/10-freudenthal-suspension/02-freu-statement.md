@@ -15,7 +15,7 @@ It is pointed by the path $\sigma_0 := \iota_{m_{x_0}} : \sigma(x_0) = \mathrm{r
 The loop $\sigma(x)$ goes from $\mathrm{N}$ to $\mathrm{S}$ along the meridian of $x$, and back along the meridian of $x_0$ (@fig:freu-sigma). This is the map $\sigma$ of @sec:hits-suspensions, with the same formula, so the definition only gives it a name and a pointing. The path $\sigma_0$ is an inverse law and not a judgement: $m_{x_0} \bullet m_{x_0}^{-1}$ does not compute, since concatenation computes only when its second path is $\mathrm{refl}$.
 
 ::: figure fig:freu-sigma {fig=f11-freu-sigma width=0.6}
-The suspension of $X$ with its two poles. The loop $\sigma(x)$ goes up the meridian $m_x$ to $\mathrm{S}$ and comes back down the meridian $m_{x_0}$ of the base point.
+The suspension of $X$ with its two poles. The loop $\sigma(x)$ goes along the meridian $m_x$ from $\mathrm{N}$ to $\mathrm{S}$, and comes back along the meridian $m_{x_0}$ of the base point.
 :::
 
 Why is $\sigma$ called a unit? By part 1 of @thm:hits-suspension-loops, a pointed map $(f, f_0) : \Sigma X \to_\bullet (B, b_0)$ corresponds to a pointed map $X \to_\bullet \Omega(B, b_0)$, whose first component is equal to $x \mapsto f_0^{-1} \bullet \mathrm{ap}_f(\sigma(x)) \bullet f_0$. Take $B := \Sigma X$, $b_0 := \mathrm{N}$ and $(f, f_0) := (\mathrm{id}, \mathrm{refl})$. Since $q \bullet \mathrm{refl} \equiv q$ and $\mathrm{refl}^{-1} \equiv \mathrm{refl}$, the formula gives $\mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(\sigma(x))$. This is equal to $\sigma(x)$ by $\mathrm{lu}$ and part 4 of @prop:pths-ap-laws. So $\sigma$ is the map that corresponds to the identity of $\Sigma X$.

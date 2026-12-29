@@ -5,7 +5,7 @@ title: The stable range and beyond
 Fix a stem $s \ge 0$ and follow the groups $\pi_{n+s}(S^n)$ for growing $n$. Part 1 of @thm:freu-spheres with $k := n + s$ applies when $n + s \le 2n - 2$, that is, when $n \ge s + 2$. So from $n = s + 2$ on, all groups of the stem are isomorphic. The places $(n, k)$ with $k \le 2n - 2$ form the **stable range** of the spheres (@fig:freu-range). The common group of a stem in this range is the stable stem $\pi^{\mathrm{s}}_s$.
 
 ::: figure fig:freu-range {fig=f11-freu-range width=0.7}
-The plane of $n$ and $k$. Below the line $k = n$ all groups $\pi_k(S^n)$ are trivial. The places on or below the line $k = 2n - 2$ form the stable range, where one step along a stem gives an isomorphism. The places between the two lines form the unstable range.
+The plane of $n$ and $k$. Below the line $k = n$ all groups $\pi_k(S^n)$ are trivial. The places on or below the line $k = 2n - 2$ form the stable range, where one step along a stem gives an isomorphism. The places above the line $k = 2n - 2$ form the unstable range.
 :::
 
 For types this book proves only part of the table. We have $\pi^{\mathrm{s}}_0 \cong \mathbb{Z}$ by part 2 of @thm:freu-spheres, and the trivial groups below the diagonal by @exr:freu-below. The row $n = 1$ is @cor:scir-circle-groups, and $\pi_3(S^2) \cong \mathbb{Z}$ is @cor:freu-dimension. The other entries of @fig:freu-table are cited facts about spaces [@toda1962], and the stable stems $\pi^{\mathrm{s}}_1 \cong \pi^{\mathrm{s}}_2 \cong \mathbb{Z}/2$ and $\pi^{\mathrm{s}}_3 \cong \mathbb{Z}/24$ among them. No proof in this book uses a cited entry.
