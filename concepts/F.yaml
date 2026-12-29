@@ -10092,3 +10092,101 @@
     vi: phép hạ bậc vũ trụ cho mệnh đề
   home: F11/05-n-types-hierarchy/08-ntyp-logic
   prerequisites: [mere-proposition, universe-level, bi-invertible-map]
+# F11 Homotopy Type Theory, Chapter 6
+# F11 Homotopy Type Theory, Chapter 6
+- id: higher-inductive-type
+  term:
+    en: higher inductive type
+    vi: kiểu quy nạp bậc cao
+  forms:
+    en: [higher inductive types]
+    vi: [các kiểu quy nạp bậc cao]
+  home: F11/06-higher-inductive-types/02-hits-circle
+  prerequisites: [inductive-type, identity-type, eliminator]
+- id: point-constructor
+  term:
+    en: point constructor
+    vi: hàm tạo điểm
+  forms:
+    en: [point constructors]
+    vi: [các hàm tạo điểm]
+  home: F11/06-higher-inductive-types/02-hits-circle
+  prerequisites: [higher-inductive-type]
+- id: path-constructor
+  term:
+    en: path constructor
+    vi: hàm tạo đường
+  forms:
+    en: [path constructors]
+    vi: [các hàm tạo đường]
+  home: F11/06-higher-inductive-types/02-hits-circle
+  prerequisites: [higher-inductive-type, identity-type]
+- id: circle-type
+  term:
+    en: circle type
+    vi: kiểu đường tròn
+  forms:
+    en: [circle types]
+    vi: []
+  home: F11/06-higher-inductive-types/02-hits-circle
+  prerequisites: [higher-inductive-type, point-constructor, path-constructor, circle]
+- id: homotopy-pushout-type
+  term:
+    en: homotopy pushout of types
+    vi: đối tích thớ đồng luân của các kiểu
+  forms:
+    en: [homotopy pushout, homotopy pushouts]
+    vi: [đối tích thớ đồng luân]
+  home: F11/06-higher-inductive-types/03-hits-pushouts
+  prerequisites: [higher-inductive-type, path-constructor, coproduct]
+- id: suspension-type
+  term:
+    en: suspension of a type
+    vi: phép treo của một kiểu
+  forms:
+    en: [suspension, suspensions of types]
+    vi: [phép treo]
+  home: F11/06-higher-inductive-types/04-hits-suspensions
+  prerequisites: [homotopy-pushout-type, suspension-of-space]
+- id: sphere-type
+  term:
+    en: sphere type
+    vi: kiểu mặt cầu
+  forms:
+    en: [sphere types]
+    vi: [các kiểu mặt cầu]
+  home: F11/06-higher-inductive-types/04-hits-suspensions
+  prerequisites: [suspension-type, circle-type, sphere]
+- id: join-of-types
+  term:
+    en: join of types
+    vi: phép nối hai kiểu
+  forms:
+    en: [join, joins of types]
+    vi: [phép nối]
+  home: F11/06-higher-inductive-types/05-hits-joins
+  prerequisites: [homotopy-pushout-type]
+- id: wedge-of-types
+  term:
+    en: wedge of pointed types
+    vi: tổng nêm của các kiểu có điểm gốc
+  forms:
+    en: [wedge, wedges of pointed types]
+    vi: [tổng nêm]
+  home: F11/06-higher-inductive-types/05-hits-joins
+  prerequisites: [homotopy-pushout-type, wedge-sum]
+- id: cofibre-type
+  term:
+    en: cofiber of a map of types
+    vi: đối thớ của một ánh xạ giữa các kiểu
+  forms:
+    en: [cofiber, cofibers of maps of types]
+    vi: [đối thớ]
+  home: F11/06-higher-inductive-types/05-hits-joins
+  prerequisites: [homotopy-pushout-type]
+- id: flattening-lemma
+  term:
+    en: flattening lemma
+    vi: bổ đề làm phẳng
+  home: F11/06-higher-inductive-types/07-hits-flattening
+  prerequisites: [homotopy-pushout-type, sigma-type, univalence-axiom]

@@ -1,0 +1,5 @@
+title: "Higher inductive types: the circle, suspensions, pushouts"
+budget: 38
+concepts: [higher-inductive-type, point-constructor, path-constructor, circle-type, homotopy-pushout-type, suspension-type, sphere-type, join-of-types, wedge-of-types, cofibre-type, flattening-lemma]
+figures: [f11-hits-sphere-tower, f11-hits-circle, f11-hits-pushout, f11-hits-suspension, f11-hits-join, f11-hits-flattening, f11-hits-mapping-torus]
+sources: [hottbook2013, rijke2025, lumsdaineshulman2020, coquandhubermortberg2018, cohen2018, vezzosimortbergabel2021, brunerie2016]

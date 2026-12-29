@@ -1,0 +1,12 @@
+key: chanpak2024
+type: article
+authors: [Swee Hong Chan, Igor Pak]
+title: "Equality cases of the Alexandrov-Fenchel inequality are not in the polynomial hierarchy"
+journal: Forum of Mathematics, Pi
+volume: 12
+year: 2024
+pages: e21
+doi: 10.1017/fmp.2024.20
+arxiv: "2309.05764"
+open: true
+note: Shows that the test for equality in the Alexandrov-Fenchel inequality and in Stanley's inequality is not in the polynomial hierarchy unless the hierarchy collapses.

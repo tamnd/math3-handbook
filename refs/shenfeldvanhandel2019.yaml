@@ -1,0 +1,13 @@
+key: shenfeldvanhandel2019
+type: article
+authors: [Yair Shenfeld, Ramon van Handel]
+title: "Mixed volumes and the Bochner method"
+journal: Proceedings of the American Mathematical Society
+volume: 147
+number: 12
+year: 2019
+pages: 5385-5402
+doi: 10.1090/proc/14651
+arxiv: "1811.08710"
+open: true
+note: Proves the Alexandrov-Fenchel inequality and Alexandrov's inequality for mixed discriminants with a short spectral argument, and sketches the same argument for polytopes in Section 5.

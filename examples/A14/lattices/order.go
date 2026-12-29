@@ -1,8 +1,10 @@
-// Package lattices has the programs of A14 Chapter 1. It stores a finite ordered set by its order relation, finds
-// joins and meets, and tests whether the set is a lattice. It builds the lattices of the chapter: the divisors of a
-// number, the partitions of a finite set and the subgroups of a small group of permutations. It counts the closure
-// systems on a small set, finds the fixed points of an order-preserving map, and computes the Dedekind-MacNeille
-// completion of a finite ordered set.
+// Package lattices has the programs of A14 Chapters 1 and 2. It stores a finite ordered set by its order relation,
+// finds joins and meets, and tests whether the set is a lattice. It builds the lattices of the chapters: the divisors
+// of a number, the partitions of a finite set and the subgroups of a small group of permutations. For Chapter 1 it
+// counts the closure systems on a small set, finds the fixed points of an order-preserving map, and computes the
+// Dedekind-MacNeille completion of a finite ordered set. For Chapter 2 it tests the modular and the distributive law,
+// searches for the pentagon and the diamond, counts the small lattices, finds the prime filters and the
+// representation by sets, and lists the monotone Boolean functions.
 package lattices
 
 import "errors"

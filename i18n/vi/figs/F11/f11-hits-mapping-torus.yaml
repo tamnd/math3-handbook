@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-hits-mapping-torus.py in Vietnamese.
+'$\mathrm{base}$': '$\mathrm{base}$'
+'$\mathrm{loop}$': '$\mathrm{loop}$'
+alt:
+  f11-hits-mapping-torus: "Ở dưới cùng là một đường nằm ngang từ base tới base, mang nhãn loop. Phía trên mỗi đầu là một cột năm điểm từ 0 tới 4. Các đoạn thẳng đi từ mỗi điểm x ở bên trái tới điểm sigma của x ở bên phải: 0 tới 1 và 1 tới 0 có một màu, 2 tới 3, 3 tới 4 và 4 tới 2 có một màu khác. Bên phải là một đường tròn nhỏ qua 0 và 1 và một đường tròn lớn hơn qua 2, 3 và 4, với cùng hai màu đó."
