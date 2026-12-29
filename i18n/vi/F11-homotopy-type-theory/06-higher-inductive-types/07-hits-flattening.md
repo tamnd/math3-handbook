@@ -14,7 +14,7 @@ Vũ trụ $\mathcal{U}_i$ là một kiểu của $\mathcal{U}_{i+1}$, nên đệ
 $$ P := \mathrm{rec}_{\sqcup}\bigl(P_B, P_C, \lambda a.\, \mathrm{ua}(e_a)\bigr) : B \sqcup^A C \to \mathcal{U}_i. $$
 Khi đó $P(\mathrm{inl}(b)) \equiv P_B(b)$ và $P(\mathrm{inr}(c)) \equiv P_C(c)$ theo các quy tắc trên các điểm. Quy tắc trên các đường là đường $\pi(a) := \beta'_{\sqcup}(a) : \mathrm{ap}_P(\mathrm{glue}(a)) = \mathrm{ua}(e_a)$.
 
-Phép vận chuyển trong $P$ dọc theo $\mathrm{glue}(a)$ là $e_a$, nhưng điều này chỉ đúng nhờ một đường. Với $u : P_B(f(a))$, có ba đường
+Phép vận chuyển trong $P$ dọc theo $\mathrm{glue}(a)$ là $e_a$, nhưng chỉ sai khác một đường. Với $u : P_B(f(a))$, có ba đường
 $$ \begin{aligned} \mathrm{transport}^P(\mathrm{glue}(a), u) &= \mathrm{transport}^{X \mapsto X}(\mathrm{ap}_P(\mathrm{glue}(a)), u) \\ &= \mathrm{transport}^{X \mapsto X}(\mathrm{ua}(e_a), u) = e_a(u). \end{aligned} $$
 Đường thứ nhất là phần 3 của @prop:pths-transport-laws. Đường thứ hai là $\mathrm{ap}$ của hàm $q \mapsto \mathrm{transport}^{X \mapsto X}(q, u)$ trên $\pi(a)$. Đường thứ ba là phần 1 của @lem:uafe-transport-ua. Gọi $\tau_a(u)$ là đường nối của ba đường này.
 
@@ -55,7 +55,7 @@ Viết $T$ cho vế trái và $Q$ cho vế phải. Chứng minh có bốn bướ
 
 1. Định nghĩa một kiểu dữ liệu $D(Y)$ với mỗi $Y : \mathcal{U}_i$: đó là một đối nón của span toàn phần đi vào $Y$, viết bằng các hàm đã curry hóa.
 2. Chỉ ra $(Q \to Y) \simeq D(Y)$ nhờ phần 2 của @thm:hits-pushout-universal.
-3. Chỉ ra $(T \to Y) \simeq D(Y)$ nhờ phép curry hóa, phần 1 của @thm:hits-pushout-universal, @lem:hits-over-functions và $\tau$.
+3. Chỉ ra $(T \to Y) \simeq D(Y)$ nhờ phép currying, phần 1 của @thm:hits-pushout-universal, @lem:hits-over-functions và $\tau$.
 4. Kiểm tra hai điều kiện về tính tự nhiên, và áp dụng @cor:hits-yoneda-data.
 
 ::: proof
@@ -63,7 +63,7 @@ Bước 1. Với $Y : \mathcal{U}_i$, gọi $D(Y)$ là kiểu của các bộ ba
 $$ \begin{aligned} &\varphi_B : \textstyle\prod_{b : B} (P_B(b) \to Y), \qquad \varphi_C : \textstyle\prod_{c : C} (P_C(c) \to Y), \\ &w : \textstyle\prod_{a : A} \prod_{u : P_B(f(a))} \bigl(\varphi_B(f(a))(u) = \varphi_C(g(a))(e_a(u))\bigr). \end{aligned} $$
 Với $h : Y \to Z$, đặt $D(h)(\varphi_B, \varphi_C, w) := (\lambda b.\, h \circ \varphi_B(b), \lambda c.\, h \circ \varphi_C(c), \lambda a.\, \lambda u.\, \mathrm{ap}_h(w(a)(u)))$.
 
-Bước 2. Gọi $\kappa$ là ánh xạ đưa một đối nón $(h_1, k_1, G)$ của span toàn phần tới dạng curry hóa của nó $(\lambda b.\, \lambda u.\, h_1((b, u)), \lambda c.\, \lambda v.\, k_1((c, v)), \lambda a.\, \lambda u.\, G((a, u)))$. Kiểu của thành phần thứ ba là đúng theo quy tắc tính. Phần 4 của @prop:uafe-universal biến đổi $h_1$ và $k_1$ qua các tương đương, và phần 4 của @cor:uafe-universal-dependent biến đổi $G$ qua một tương đương. Phần 1 của @prop:eqvt-type-formers, với @thm:eqvt-adjointify, dùng một lần cho $h_1$ và một lần cho $k_1$, cùng với @thm:eqvt-total cho thấy $\kappa$ là một tương đương. Đặt $\alpha'_Y := \kappa \circ \varphi$, với $\varphi$ lấy từ phần 2 của @thm:hits-pushout-universal cho $Q$. Với $t : Q \to Y$, ta được
+Bước 2. Gọi $\kappa$ là ánh xạ đưa một đối nón $(h_1, k_1, G)$ của span toàn phần tới dạng curry của nó $(\lambda b.\, \lambda u.\, h_1((b, u)), \lambda c.\, \lambda v.\, k_1((c, v)), \lambda a.\, \lambda u.\, G((a, u)))$. Kiểu của thành phần thứ ba là đúng theo quy tắc tính. Phần 4 của @prop:uafe-universal biến đổi $h_1$ và $k_1$ qua các tương đương, và phần 4 của @cor:uafe-universal-dependent biến đổi $G$ qua một tương đương. Phần 1 của @prop:eqvt-type-formers, với @thm:eqvt-adjointify, dùng một lần cho $h_1$ và một lần cho $k_1$, cùng với @thm:eqvt-total cho thấy $\kappa$ là một tương đương. Đặt $\alpha'_Y := \kappa \circ \varphi$, với $\varphi$ lấy từ phần 2 của @thm:hits-pushout-universal cho $Q$. Với $t : Q \to Y$, ta được
 $$ \alpha'_Y(t) \equiv \bigl(\lambda b.\, \lambda u.\, t(\mathrm{inl}((b, u))), \ \lambda c.\, \lambda v.\, t(\mathrm{inr}((c, v))), \ \lambda a.\, \lambda u.\, \mathrm{ap}_t(\mathrm{glue}((a, u)))\bigr). $$
 
 Bước 3. Với $t : T \to Y$, đặt $s_t := \lambda x.\, \lambda u.\, t((x, u))$, một phần tử của $\prod_x (P(x) \to Y)$. Ánh xạ $t \mapsto s_t$ là một tương đương theo phần 4 của @prop:uafe-universal. Họ $R(x) := P(x) \to Y$ nằm trong $\mathcal{U}_i$. Phần 1 của @thm:hits-pushout-universal, cho họ này, đưa $s_t$ tới bộ ba gồm $s_t \circ \mathrm{inl}$, $s_t \circ \mathrm{inr}$ và $\lambda a.\, \mathrm{apd}_{s_t}(\mathrm{glue}(a))$. Áp dụng $L_{\mathrm{glue}(a)}$ cho thành phần thứ ba. Sau đó nối với $\mathrm{ap}_{\varphi_C(g(a))}(\tau_a(u))$ tại mỗi $u$, trong đó $\varphi_C := s_t \circ \mathrm{inr}$. Việc này biến $\mathrm{transport}^P(\mathrm{glue}(a), u)$ thành $e_a(u)$. Thay đổi thứ nhất là một tương đương tại mỗi $a$, theo phần 1 của @lem:hits-over-functions. Thay đổi thứ hai là một tương đương tại mỗi $a$ và $u$, vì phép nối với đường nghịch đảo là một nghịch đảo của nó, theo các luật của @sec:pths-concatenation. Theo @cor:uafe-pi-fibrewise và @thm:eqvt-total, chúng cho các tương đương giữa các bộ ba. Hợp thành là một tương đương $\alpha_Y : (T \to Y) \simeq D(Y)$, với
@@ -85,7 +85,7 @@ với $\hat f((x, u)) := (f(x), u)$ và $\hat g((x, u)) := (g(x), e_x(u))$. Ch�
 :::
 
 ::: proof
-Áp dụng cách dựng ở trên cho span của @def:hits-coequalizer. Lấy $P_B := P_A$ và $P_C(x) := P_A(g(x))$. Ở phía trên $\mathrm{inl}(x)$ lấy tương đương $e_x$, và ở phía trên $\mathrm{inr}(x)$ lấy ánh xạ đồng nhất của $P_A(g(x))$. Ta được $P$ với $P(\iota(a)) \equiv P_A(a)$. Các phần 1 và 2 của @prop:pths-ap-laws cùng với $\beta'_{\sqcup}$ cho
+Áp dụng phép dựng ở trên cho span của @def:hits-coequalizer. Lấy $P_B := P_A$ và $P_C(x) := P_A(g(x))$. Ở phía trên $\mathrm{inl}(x)$ lấy tương đương $e_x$, và ở phía trên $\mathrm{inr}(x)$ lấy ánh xạ đồng nhất của $P_A(g(x))$. Ta được $P$ với $P(\iota(a)) \equiv P_A(a)$. Các phần 1 và 2 của @prop:pths-ap-laws cùng với $\beta'_{\sqcup}$ cho
 $$ \mathrm{ap}_P(\kappa(x)) = \mathrm{ua}(e_x) \bullet \mathrm{ua}(\mathrm{id})^{-1} = \mathrm{ua}(e_x). $$
 Đường thứ hai dùng $\mathrm{ua}(\mathrm{id}) = \mathrm{refl}$, phần 1 của @prop:uafe-ua-laws. Gọi $T$ là không gian toàn phần của $P$ và $Q$ là đối tích thớ của span toàn phần. Định lý cho $T \simeq Q$, và các bước 2 và 4 của chứng minh định lý cho các tương đương tự nhiên $\alpha'_Y : (Q \to Y) \simeq D(Y)$.
 
@@ -97,7 +97,7 @@ Gọi $D_0(Y)$ là kiểu của các cặp $(h, w_0)$ với $w_0(x)(u) : h(f(x))
 
 Ánh xạ $\rho$ là tự nhiên. Cho $t : Y \to Z$ và $d := (h, w_0)$. Hai thành phần đầu của $\rho_Z(D_0(t)(d))$ và của $D(t)(\rho_Y(d))$ trùng nhau theo quy tắc tính. Các thành phần thứ ba trùng nhau tại $\mathrm{inl}(x)$ theo quy tắc tính, và tại $\mathrm{inr}(x)$ vì $\mathrm{ap}_t(\mathrm{refl}) \equiv \mathrm{refl}$. Quy nạp trên $E + E$ cho một đồng luân, rồi tính ngoại diên của hàm và @thm:pths-sigma-paths cho một đường $\rho_Z(D_0(t)(d)) = D(t)(\rho_Y(d))$.
 
-Gọi $c_Y$ là ánh xạ có được bằng cách hợp thành ánh xạ $\chi$ của @prop:hits-coequalizer-universal cho $\mathrm{coeq}(\hat f, \hat g)$ với phép curry hóa. Ánh xạ này đưa $t$ tới cặp gồm $\lambda a.\, \lambda u.\, t(\iota((a, u)))$ và $\lambda x.\, \lambda u.\, \mathrm{ap}_t(\kappa((x, u)))$, một phần tử của $D_0(Y)$. Phép curry hóa là một tương đương theo phần 4 của @prop:uafe-universal và phần 4 của @cor:uafe-universal-dependent, như trong bước 2 của chứng minh định lý. Vậy $c_Y$ là một tương đương. Nó là tự nhiên theo phần 3 của @prop:pths-ap-laws, như trong bước 4.
+Gọi $c_Y$ là ánh xạ có được bằng cách hợp thành ánh xạ $\chi$ của @prop:hits-coequalizer-universal cho $\mathrm{coeq}(\hat f, \hat g)$ với phép currying. Ánh xạ này đưa $t$ tới cặp gồm $\lambda a.\, \lambda u.\, t(\iota((a, u)))$ và $\lambda x.\, \lambda u.\, \mathrm{ap}_t(\kappa((x, u)))$, một phần tử của $D_0(Y)$. Phép currying là một tương đương theo phần 4 của @prop:uafe-universal và phần 4 của @cor:uafe-universal-dependent, như trong bước 2 của chứng minh định lý. Vậy $c_Y$ là một tương đương. Nó là tự nhiên theo phần 3 của @prop:pths-ap-laws, như trong bước 4.
 
 Đặt $\alpha''_Y := \rho_Y \circ c_Y$, một tương đương $(\mathrm{coeq}(\hat f, \hat g) \to Y) \simeq D(Y)$. Với $t : \mathrm{coeq}(\hat f, \hat g) \to Y$ và $t' : Y \to Z$, có một dãy đường
 $$ \rho_Z(c_Z(t' \circ t)) = \rho_Z(D_0(t')(c_Y(t))) = D(t')(\rho_Y(c_Y(t))). $$

@@ -120,7 +120,7 @@ Bước thứ nhất là phần 1 với $A := S^n$, bước thứ hai là giả 
 
 ::: check chk:hits-suspensions
 
-1. Hãy viết ảnh của $\mathrm{merid}(a)$ dưới ánh xạ $\Sigma A \to \mathbf{1}$, và viết dữ liệu của ánh xạ này trong phần 2 của @prop:hits-suspension-maps.
+1. Hãy viết ảnh của $\mathrm{merid}(a)$ qua ánh xạ $\Sigma A \to \mathbf{1}$, và viết dữ liệu của ánh xạ này trong phần 2 của @prop:hits-suspension-maps.
 2. Trong chứng minh của @thm:hits-circle-suspension, vì sao trường hợp $t \equiv 1_{\mathbf{2}}$ cần $\mathrm{lu}$, còn trường hợp $t \equiv 0_{\mathbf{2}}$ cần luật kết hợp?
 3. Cho $(f, f_0) : \Sigma A \to_\bullet (B, b_0)$ với $f_0 \equiv \mathrm{refl}$. Hãy tính vòng mà @thm:hits-suspension-loops cho tại $a_0$, sai khác các đường.
 :::

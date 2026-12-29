@@ -28,7 +28,7 @@ Bây giờ cố định $A, B : \mathcal{U}_i$. Dữ liệu cho cả hai vế l�
 $$ n, s : Y, \quad m : A \to (n = s), \quad q : B \to (n = s), \quad r : \prod_{a : A} \prod_{b : B} \bigl(m(a) = q(b)\bigr). $$
 Ba thành phần cuối tạo thành một ánh xạ đi ra từ $A * B$ và đi vào $n = s$, theo phần 1 của @prop:hits-joins-maps. Không có điểm gốc nào: $n$ và $s$ là các điểm bất kỳ của $Y$. Với $h : Y \to Z$, đặt
 $$ D(h)(n, s, m, q, r) := \bigl(h(n), h(s), \mathrm{ap}_h \circ m, \mathrm{ap}_h \circ q, \lambda a.\, \lambda b.\, \mathrm{ap}_{\mathrm{ap}_h}(r(a)(b))\bigr). $$
-Để cho một đường giữa hai bộ mà $n$ và $s$ như nhau, chỉ cần đưa ra $H : m \sim m'$, $K : q \sim q'$ và các đường $r(a)(b) \bullet K(b) = H(a) \bullet r'(a)(b)$. Đó là @prop:hits-cocone-paths cho span $A \leftarrow A \times B \rightarrow B$, vì phép curry hóa biến các đối nón của span này thành các bộ ba như trên nhờ các phán đoán về các cặp.
+Để cho một đường giữa hai bộ mà $n$ và $s$ như nhau, chỉ cần đưa ra $H : m \sim m'$, $K : q \sim q'$ và các đường $r(a)(b) \bullet K(b) = H(a) \bullet r'(a)(b)$. Đó là @prop:hits-cocone-paths cho span $A \leftarrow A \times B \rightarrow B$, vì phép currying biến các đối nón của span này thành các bộ ba như trên nhờ các phán đoán về các cặp.
 
 ::: proposition prop:hits-join-suspension (Đưa một phép treo ra ngoài một phép nối) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
 Cho $A, B : \mathcal{U}_i$. Khi đó $(\Sigma A) * B \simeq \Sigma(A * B)$. Chứng minh dùng tính ngoại diên của hàm, và không dùng tính đơn trị.

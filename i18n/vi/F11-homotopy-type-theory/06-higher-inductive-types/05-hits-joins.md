@@ -6,19 +6,19 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ba cách dựng nữa của tô pô là các đối tích thớ. Phép nối hai kiểu nối mỗi điểm của kiểu thứ nhất với mỗi điểm của kiểu thứ hai bằng một đường. Tổng nêm của hai kiểu có điểm gốc dán chúng tại các điểm gốc. Đối thớ của một ánh xạ thu ảnh của ánh xạ đó về một điểm. Với mỗi cách dựng, ta cho span và các ánh xạ đi ra. Sau đó ta chứng minh rằng phép nối với $\mathbf{2}$ là phép treo.
+Ba phép dựng nữa của tôpô là các đối tích thớ. Phép nối hai kiểu nối mỗi điểm của kiểu thứ nhất với mỗi điểm của kiểu thứ hai bằng một đường. Tổng nêm của hai kiểu có điểm gốc dán chúng tại các điểm gốc. Đối thớ của một ánh xạ thu ảnh của ánh xạ đó về một điểm. Với mỗi phép dựng, ta cho span và các ánh xạ đi ra. Sau đó ta chứng minh rằng phép nối với $\mathbf{2}$ là phép treo.
 
 ## Ba đối tích thớ
 
 ::: definition def:hits-join-wedge-cofiber (Phép nối, tổng nêm và đối thớ) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
 Cho $A, B : \mathcal{U}_i$.
 
-1. **Phép nối** (join) $A * B$ là đối tích thớ của $A \xleftarrow{\mathrm{pr}_1} A \times B \xrightarrow{\mathrm{pr}_2} B$. Nó có các điểm $\mathrm{inl}(a)$ và $\mathrm{inr}(b)$, và một đường $\mathrm{glue}(a, b) : \mathrm{inl}(a) = \mathrm{inr}(b)$ với mỗi $a$ và $b$.
+1. **Phép nối** $A * B$ là đối tích thớ của $A \xleftarrow{\mathrm{pr}_1} A \times B \xrightarrow{\mathrm{pr}_2} B$. Nó có các điểm $\mathrm{inl}(a)$ và $\mathrm{inr}(b)$, và một đường $\mathrm{glue}(a, b) : \mathrm{inl}(a) = \mathrm{inr}(b)$ với mỗi $a$ và $b$.
 2. Cho $(A, a_0)$ và $(B, b_0)$ là các kiểu có điểm gốc. **Tổng nêm** $A \vee B$ của chúng là đối tích thớ của $A \leftarrow \mathbf{1} \rightarrow B$, với các ánh xạ $\star \mapsto a_0$ và $\star \mapsto b_0$. Điểm gốc của nó là $\mathrm{inl}(a_0)$, và $\mathrm{glue}(\star) : \mathrm{inl}(a_0) = \mathrm{inr}(b_0)$.
 3. Cho $f : A \to B$. **Đối thớ** $C_f$ là đối tích thớ của $\mathbf{1} \leftarrow A \xrightarrow{f} B$. Nó có điểm $\mathrm{inl}(\star)$, các điểm $\mathrm{inr}(b)$ và một đường $\mathrm{glue}(a) : \mathrm{inl}(\star) = \mathrm{inr}(f(a))$ với mỗi $a$.
 :::
 
-Cả ba là các kiểu của $\mathcal{U}_i$ theo @def:hits-pushout. Trong đối thớ, điểm $\mathrm{inl}(\star)$ là đỉnh của một hình nón trên $A$, và hình nón này được dán vào $B$ dọc theo $f$. Vậy $C_f$ là nón ánh xạ của tô pô.
+Cả ba là các kiểu của $\mathcal{U}_i$ theo @def:hits-pushout. Trong đối thớ, điểm $\mathrm{inl}(\star)$ là đỉnh của một nón trên $A$, và nón này được dán vào $B$ dọc theo $f$. Vậy $C_f$ là nón ánh xạ của tôpô.
 
 ::: proposition prop:hits-joins-maps (Các ánh xạ đi ra từ phép nối, tổng nêm và đối thớ) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
 Cho $Y : \mathcal{U}_j$. Các ánh xạ sau là tương đương, và mỗi phần dùng tính ngoại diên của hàm, có được từ tiên đề cho $\mathcal{U}_{\max(i, j)}$.
@@ -32,7 +32,7 @@ $$ \sum_{y : Y} \ \sum_{k : B \to Y} \ \prod_{a : A} \bigl( y = k(f(a)) \bigr). 
 :::
 
 ::: proof
-Mỗi ánh xạ có được bằng cách hợp thành ánh xạ $\varphi$ của phần 2 của @thm:hits-pushout-universal với một tương đương giữa các kiểu đối nón. Trong phần 1, tương đương đó là phép curry hóa (currying), $\prod_{z : A \times B} Q(z) \simeq \prod_{a : A} \prod_{b : B} Q((a, b))$, theo @cor:uafe-universal-dependent. Trong phần 2, đó là tương đương $\prod_{z : \mathbf{1}} Q(z) \simeq Q(\star)$ của cùng hệ quả ấy. Trong phần 3, đó là $h \mapsto h(\star)$ trên thành phần thứ nhất, với phần 2 của @prop:uafe-universal và phần 1 của @prop:eqvt-type-formers, như trong chứng minh của @prop:hits-suspension-maps.
+Mỗi ánh xạ có được bằng cách hợp thành ánh xạ $\varphi$ của phần 2 của @thm:hits-pushout-universal với một tương đương giữa các kiểu đối nón. Trong phần 1, tương đương đó là phép currying, $\prod_{z : A \times B} Q(z) \simeq \prod_{a : A} \prod_{b : B} Q((a, b))$, theo @cor:uafe-universal-dependent. Trong phần 2, đó là tương đương $\prod_{z : \mathbf{1}} Q(z) \simeq Q(\star)$ của cùng hệ quả ấy. Trong phần 3, đó là $h \mapsto h(\star)$ trên thành phần thứ nhất, với phần 2 của @prop:uafe-universal và phần 1 của @prop:eqvt-type-formers, như trong chứng minh của @prop:hits-suspension-maps.
 :::
 
 Các ánh xạ bảo toàn điểm gốc đi ra từ một tổng nêm là các cặp ánh xạ bảo toàn điểm gốc (@exr:hits-wedge-maps), và đối thớ của $A \to \mathbf{1}$ là phép treo (@exr:hits-cofiber-unit).

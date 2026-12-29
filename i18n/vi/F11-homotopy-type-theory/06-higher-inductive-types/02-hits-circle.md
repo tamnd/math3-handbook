@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Các quy tắc
 
-Một **kiểu quy nạp bậc cao** (higher inductive type) là một kiểu được cho bởi các hàm tạo thuộc hai loại. Một **hàm tạo điểm** (point constructor) cho các phần tử của kiểu, như $0$ và $\mathrm{succ}$ cho các phần tử của $\mathbb{N}$. Một **hàm tạo đường** (path constructor) cho các đường giữa các phần tử của kiểu. Quy tắc quy nạp của một kiểu như thế đi vào được mỗi họ trên kiểu đó, với giá trị trong một vũ trụ bất kỳ. Dữ liệu của nó là một phần tử cho mỗi hàm tạo điểm, và một đường nằm trên mỗi hàm tạo đường. Trên một hàm tạo điểm, nó tính được theo phán đoán, còn trên một hàm tạo đường, nó chỉ tính được sai khác một đường có tên. Ta thêm mỗi kiểu quy nạp bậc cao vào lý thuyết như một quy tắc mới. Không định lý nào dựng nó từ các quy tắc của Chương 1, và @sec:hits-known nêu tên các mô hình trong đó các quy tắc này đúng.
+Một **kiểu quy nạp bậc cao** (higher inductive type) là một kiểu được cho bởi các hàm tạo thuộc hai loại. Một **hàm tạo điểm** cho các phần tử của kiểu, như $0$ và $\mathrm{succ}$ cho các phần tử của $\mathbb{N}$. Một **hàm tạo đường** cho các đường giữa các phần tử của kiểu. Quy tắc quy nạp của một kiểu như thế áp dụng được cho mọi họ trên kiểu đó, với giá trị trong một vũ trụ bất kỳ. Dữ liệu của nó là một phần tử cho mỗi hàm tạo điểm, và một đường nằm trên mỗi hàm tạo đường. Trên một hàm tạo điểm, nó tính được theo phán đoán, còn trên một hàm tạo đường, nó chỉ tính được sai khác một đường có tên. Ta thêm mỗi kiểu quy nạp bậc cao vào lý thuyết như một quy tắc mới. Không định lý nào dựng nó từ các quy tắc của Chương 1, và @sec:hits-known nêu tên các mô hình trong đó các quy tắc này đúng.
 
 ::: definition def:hits-circle (Đường tròn) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
 **Kiểu đường tròn** $S^1$, hay gọn là đường tròn, là một kiểu của $\mathcal{U}_0$ với các quy tắc sau.
@@ -65,7 +65,7 @@ $$ \mathrm{transport}^{z \mapsto t(z) = s(z)}(p, u) = \mathrm{apd}_t(p)^{-1} \bu
 Vế phải có kiểu đúng: $\mathrm{apd}_t(p)^{-1} : t(y) = T_p(t(x))$, tiếp theo $\mathrm{ap}_{T_p}(u) : T_p(t(x)) = T_p(s(x))$, và $\mathrm{apd}_s(p) : T_p(s(x)) = s(y)$. Ta dùng quy nạp đường có gốc theo $p$, với mọi $u$. Với $p \equiv \mathrm{refl}_x$, vế trái là $u$. Ở vế phải, $\mathrm{apd}$ của $\mathrm{refl}$ là $\mathrm{refl}$, $\mathrm{refl}^{-1} \equiv \mathrm{refl}$, và $T_{\mathrm{refl}} \equiv \lambda v.\, v \equiv \mathrm{id}_{P(x)}$. Vậy vế phải là $\mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(u) \bullet \mathrm{refl} \equiv \mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(u)$. Đường $\mathrm{lu}$ của @sec:pths-concatenation và phần 4 của @prop:pths-ap-laws nối nó với $u$.
 :::
 
-Trong một phép nối ba đường, ta bỏ các dấu ngoặc. Chúng gộp về bên trái, và đường $\mathrm{assoc}$ về tính kết hợp của @sec:pths-concatenation cho phép đổi giữa hai cách gộp.
+Trong một phép nối ba đường, ta bỏ các dấu ngoặc. Chúng gộp về bên trái, và đường về tính kết hợp của @sec:pths-concatenation cho phép đổi giữa hai cách gộp.
 
 ::: theorem thm:hits-circle-universal (Các ánh xạ đi ra từ đường tròn) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
 Cho $P : S^1 \to \mathcal{U}_j$ và $A : \mathcal{U}_j$.
@@ -97,11 +97,11 @@ và các đường $\mathrm{pair}^=(\mathrm{refl}, \delta_f(\mathrm{loop}))$ cho
 
 Phần thứ nhất là dạng mà các mục sau dùng. Phần thứ hai nói rằng cặp gồm một điểm và một vòng xác định một ánh xạ đi ra từ đường tròn, và hai ánh xạ có các cặp bằng nhau thì bằng nhau.
 
-## Vòng này không phải là refl
+## Vòng loop không phải là refl
 
 Không quy tắc nào nói rằng $\mathrm{loop}$ khác $\mathrm{refl}_{\mathrm{base}}$. Ta chứng minh điều này nhờ một ánh xạ đi vào vũ trụ.
 
-::: proposition prop:hits-loop-nontrivial (Vòng này không phải là refl) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
+::: proposition prop:hits-loop-nontrivial (Vòng loop không phải là refl) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
 Có một hàm $(\mathrm{loop} = \mathrm{refl}_{\mathrm{base}}) \to \mathbf{0}$. Chứng minh dùng tiên đề cho $\mathcal{U}_0$ và phép đệ quy từ $S^1$ vào kiểu $\mathcal{U}_0$ của $\mathcal{U}_1$.
 :::
 
