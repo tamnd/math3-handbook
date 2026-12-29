@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.74pt" height="251.94pt" viewBox="0 0 310.74 251.94">
 <!-- figure a14-mdi-free3 from figs/A14/a14-mdi-free3.py, function free3; fig:mdi-free3 -->
-<metadata id="m3-figure">{"name": "a14-mdi-free3", "source": "figs/A14/a14-mdi-free3.py", "function": "free3", "labels": ["fig:mdi-free3"], "sha256": "00414f0c09b22836a2c86dfb9d53a2a9556187b016df8a3ed828e94a275b548a", "alt": "The 18 elements of the free distributive lattice on x, y, z in seven rows, joined by lines for the covers. From the bottom: xyz; then xy, xz, yz; then x(y or z), y(x or z), z(x or y); then x, y, z and the median m; then x or yz, y or xz, z or xy; then x or y, x or z, y or z; and x or y or z at the top."}</metadata>
+<metadata id="m3-figure">{"name": "a14-mdi-free3", "source": "figs/A14/a14-mdi-free3.py", "function": "free3", "labels": ["fig:mdi-free3"], "sha256": "cfe009d45bc15a69ea766cb6b0601f12b2d6f52a0125f5f908a479710e842741", "alt": "The 18 elements of the free distributive lattice on x, y, z in seven rows, joined by lines for the covers. From the bottom: xyz; then xy, xz, yz; then x(y join z), y(x join z), z(x join y); then x, y, z and the median m; then x join yz, y join xz, z join xy; then x join y, x join z, y join z; and x join y join z at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:mdi-modular-law
 
 1. Ánh xạ với $0 \mapsto 1$, $1 \mapsto 0$, $a \mapsto b$, $b \mapsto a$ và $c \mapsto c$ là một song ánh của $N_5$ đảo ngược thứ tự. Vậy nó là một đẳng cấu từ $N_5$ lên đối ngẫu của nó.
-2. Ba đường thẳng khác nhau qua $0$, chẳng hạn các đường thẳng sinh bởi $(1, 0)$, $(0, 1)$ và $(1, 1)$, cùng với $\{0\}$ và $\mathbb{R}^2$. Hai đường thẳng bất kỳ trong số đó giao nhau tại $\{0\}$ và sinh ra $\mathbb{R}^2$.
+2. Ba đường thẳng khác nhau qua $0$, chẳng hạn các đường thẳng sinh bởi $(1, 0)$, $(0, 1)$ và $(1, 1)$, cùng với $\{0\}$ và $\mathbb{R}^2$. Hai đường thẳng bất kỳ trong số đó có giao là $\{0\}$ và sinh ra $\mathbb{R}^2$.
 :::
 
 ::: answer chk:mdi-dedekind
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:mdi-representation
 
-1. Với $100 = 2^2 5^2$, các phần tử bất khả quy đối với hội là các lũy thừa của số nguyên tố $2, 4, 5, 25$, như trong @ex:mdi-seventy-two. Chúng lập thành hai xích $2 < 4$ và $5 < 25$. Một tập dưới lấy một đoạn đầu của mỗi xích, nên có $3 \cdot 3 = 9$ tập dưới, bằng số ước của $100$.
+1. Với $100 = 2^2 5^2$, các phần tử bất khả quy đối với hội là các lũy thừa nguyên tố $2, 4, 5, 25$, như trong @ex:mdi-seventy-two. Chúng lập thành hai xích $2 < 4$ và $5 < 25$. Một tập dưới lấy một đoạn đầu của mỗi xích, nên có $3 \cdot 3 = 9$ tập dưới, bằng số ước của $100$.
 2. Theo @prop:mdi-two-element, chúng tương ứng với các lọc nguyên tố. Theo @ex:mdi-n5-prime, các lọc nguyên tố là $\mathord{\uparrow} a = \{a, b, 1\}$ và $\mathord{\uparrow} c = \{c, 1\}$. Vậy có hai đồng cấu, $\chi_{\mathord{\uparrow} a}$ và $\chi_{\mathord{\uparrow} c}$.
 :::
 
@@ -85,7 +85,7 @@ Một dàn con có cùng các phép hội và giao, nên @eq:mdi-d1 vẫn đúng
 :::
 
 ::: solution exr:mdi-sub-s3
-Các nhóm con là $1$, ba nhóm con cấp $2$ sinh bởi các chuyển vị, $A_3$ cấp $3$, và $S_3$. Hai nhóm con khác nhau có cấp nguyên tố giao nhau tại $1$. Cho $H$ là nhóm con mà hai nhóm con như vậy sinh ra. Nó chứa hai nhóm con khác nhau có cấp nguyên tố, nên nó có ít nhất $3$ phần tử. Một trong hai nhóm con đó có cấp $2$, nên $H$ có một phần tử cấp $2$. Cấp của $H$ chia hết $6$ và ít nhất là $3$. Nó không là $3$, vì một nhóm cấp $3$ không có phần tử cấp $2$. Vậy cấp lớn hơn $3$, tức là bằng $6$; vậy $H = S_3$. Vậy dàn gồm $1$, rồi bốn phần tử đứng cạnh nhau, rồi $S_3$. Mỗi xích có độ dài nhiều nhất là $2$, còn $N_5$ có một xích độ dài $3$. Vậy không có ngũ giác, và theo @thm:mdi-dedekind, dàn là môđula. Dàn không phân phối: với $T_1$, $T_2$, $T_3$ là các nhóm con cấp $2$, ta có $T_1 \wedge (T_2 \vee T_3) = T_1$, còn $(T_1 \wedge T_2) \vee (T_1 \wedge T_3) = 1$.
+Các nhóm con là $1$, ba nhóm con cấp $2$ sinh bởi các phép chuyển vị, $A_3$ cấp $3$, và $S_3$. Hai nhóm con khác nhau có cấp nguyên tố có giao là $1$. Cho $H$ là nhóm con mà hai nhóm con như vậy sinh ra. Nó chứa hai nhóm con khác nhau có cấp nguyên tố, nên nó có ít nhất $3$ phần tử. Một trong hai nhóm con đó có cấp $2$, nên $H$ có một phần tử cấp $2$. Cấp của $H$ chia hết $6$ và ít nhất là $3$. Nó không là $3$, vì một nhóm cấp $3$ không có phần tử cấp $2$. Vậy cấp lớn hơn $3$, tức là bằng $6$; vậy $H = S_3$. Vậy dàn gồm $1$, rồi bốn phần tử đứng cạnh nhau, rồi $S_3$. Mỗi xích có độ dài nhiều nhất là $2$, còn $N_5$ có một xích độ dài $3$. Vậy không có ngũ giác, và theo @thm:mdi-dedekind, dàn là môđula. Dàn không phân phối: với $T_1$, $T_2$, $T_3$ là các nhóm con cấp $2$, ta có $T_1 \wedge (T_2 \vee T_3) = T_1$, còn $(T_1 \wedge T_2) \vee (T_1 \wedge T_3) = 1$.
 :::
 
 ::: solution exr:mdi-partitions
@@ -103,7 +103,7 @@ Theo @prop:mdi-cancellation, mỗi phần tử chỉ có đúng một phần bù
 ::: solution exr:mdi-median
 Theo luật phân phối thứ hai, $(x \vee y) \wedge (y \vee z) = y \vee (x \wedge z)$. Theo @eq:mdi-d1,
 $$ \begin{aligned} (y \vee (x \wedge z)) \wedge (z \vee x) &= (y \wedge (z \vee x)) \vee (x \wedge z) \\ &= (y \wedge z) \vee (y \wedge x) \vee (x \wedge z) , \end{aligned} $$
-vì $x \wedge z \le z \vee x$. Khi đó $m(x, x, y) = x \vee (x \wedge y) \vee (y \wedge x) = x$ theo luật hấp thu.
+vì $x \wedge z \le z \vee x$. Khi đó $m(x, x, y) = x \vee (x \wedge y) \vee (y \wedge x) = x$ theo luật hấp thụ.
 :::
 
 ::: solution exr:mdi-count
@@ -156,11 +156,11 @@ Cho $I \subseteq K$ và $J$ là các iđêan. Theo @eq:mdi-modular-inequality tr
 :::
 
 ::: solution exr:mdi-prime-embedding
-Nếu $F$ giao $I$ tại $a$ và giao $J$ tại $b$, thì $a \wedge b$ nằm trong $F$ và trong $I \cap J$. Vậy $\varphi(I \cap J) = \varphi(I) \cap \varphi(J)$; bao hàm kia đúng vì $\varphi$ bảo toàn thứ tự. Nếu $F$ giao $I \vee J$ tại $x$, thì theo @eq:ltc-ideal-join, $x \le i \vee j$, nên $i \vee j \in F$. Vì $F$ nguyên tố, $i \in F$ hoặc $j \in F$. Vậy $\varphi(I \vee J) \subseteq \varphi(I) \cup \varphi(J)$. Ngược lại, $I$ và $J$ nằm trong $I \vee J$, nên một lọc giao $I$ hoặc giao $J$ thì giao $I \vee J$. Vậy $\varphi(I \vee J) = \varphi(I) \cup \varphi(J)$.
+Nếu $F$ có giao khác rỗng với $I$, với một phần tử chung $a$, và có giao khác rỗng với $J$, với một phần tử chung $b$, thì $a \wedge b$ nằm trong $F$ và trong $I \cap J$. Vậy $\varphi(I \cap J) = \varphi(I) \cap \varphi(J)$; bao hàm kia đúng vì $\varphi$ bảo toàn thứ tự. Nếu $F$ có giao khác rỗng với $I \vee J$, với một phần tử chung $x$, thì theo @eq:ltc-ideal-join, $x \le i \vee j$, nên $i \vee j \in F$. Vì $F$ nguyên tố, $i \in F$ hoặc $j \in F$. Vậy $\varphi(I \vee J) \subseteq \varphi(I) \cup \varphi(J)$. Ngược lại, $I$ và $J$ nằm trong $I \vee J$, nên một lọc có giao khác rỗng với $I$ hoặc với $J$ thì có giao khác rỗng với $I \vee J$. Vậy $\varphi(I \vee J) = \varphi(I) \cup \varphi(J)$.
 
-Với tính đơn ánh, cho $I \ne J$, chẳng hạn $a \in I$ và $a \notin J$. Khi đó $\mathord{\uparrow} a$ không giao $J$, vì $J$ là một tập dưới. Theo @thm:mdi-prime-ideal, có một iđêan nguyên tố $P \supseteq J$ với $a \notin P$. Theo @lem:mdi-prime-complement, phần bù của nó là một lọc nguyên tố. Lọc này chứa $a$ và không giao $J$, nên nó nằm trong $\varphi(I)$ và không nằm trong $\varphi(J)$. Vậy $\mathcal{I}(L)$ đẳng cấu với một dàn con của một dàn các tập, và theo @exr:mdi-closure, nó là phân phối.
+Với tính đơn ánh, cho $I \ne J$, chẳng hạn $a \in I$ và $a \notin J$. Khi đó $\mathord{\uparrow} a$ rời nhau với $J$, vì $J$ là một tập dưới. Theo @thm:mdi-prime-ideal, có một iđêan nguyên tố $P \supseteq J$ với $a \notin P$. Theo @lem:mdi-prime-complement, phần bù của nó là một lọc nguyên tố. Lọc này chứa $a$ và rời nhau với $J$, nên nó nằm trong $\varphi(I)$ và không nằm trong $\varphi(J)$. Vậy $\mathcal{I}(L)$ đẳng cấu với một dàn con của một dàn các tập, và theo @exr:mdi-closure, nó là phân phối.
 
-Nếu $L$ hữu hạn, ta không cần tiên đề chọn. Cho $a \in I$ và $a \notin J$. Theo @prop:mdi-finite-birkhoff, $a$ là hội của các phần tử bất khả quy đối với hội nằm dưới nó, với $a$ là phần tử nhỏ nhất khi không có phần tử nào như vậy. Nếu mọi phần tử đó đều nằm trong $J$, thì $a$ sẽ nằm trong $J$. Vậy có một phần tử bất khả quy đối với hội $j \le a$ không nằm trong $J$. Theo chứng minh của @prop:mdi-finite-birkhoff, lọc $\mathord{\uparrow} j$ là nguyên tố. Nó chứa $a \in I$, và nó không giao $J$, vì $J$ là một tập dưới và $j \notin J$.
+Nếu $L$ hữu hạn, ta không cần tiên đề chọn. Cho $a \in I$ và $a \notin J$. Theo @prop:mdi-finite-birkhoff, $a$ là hội của các phần tử bất khả quy đối với hội nằm dưới nó, với $a$ là phần tử nhỏ nhất khi không có phần tử nào như vậy. Nếu mọi phần tử đó đều nằm trong $J$, thì $a$ sẽ nằm trong $J$. Vậy có một phần tử bất khả quy đối với hội $j \le a$ không nằm trong $J$. Theo chứng minh của @prop:mdi-finite-birkhoff, lọc $\mathord{\uparrow} j$ là nguyên tố. Nó chứa $a \in I$, và nó rời nhau với $J$, vì $J$ là một tập dưới và $j \notin J$.
 :::
 
 ::: solution exr:mdi-families
@@ -172,5 +172,5 @@ Với $n = 2$, các họ là $\{1\}$, $\{2\}$, $\{1, 2\}$ và cặp gồm $\{1\}
 ::: hint exr:mdi-two-chains
 Stanley nhắc lại rằng chứng minh của Birkhoff chỉ dùng luật môđula cho hai đồng nhất thức [@stanley1972, p. 203]. Với $a_1 \ge \dots \ge a_r$ trong một xích và $b_1 \le \dots \le b_r$ trong xích kia, hai đồng nhất thức đó là
 $$ \begin{aligned} (a_1 \wedge b_1) \vee \dots \vee (a_r \wedge b_r) &= a_1 \wedge (b_1 \vee a_2) \wedge \dots \\ &\quad \wedge (b_{r-1} \vee a_r) \wedge b_r , \\ (b_1 \vee a_1) \wedge \dots \wedge (b_r \vee a_r) &= b_1 \vee (a_1 \wedge b_2) \vee \dots \\ &\quad \vee (a_{r-1} \wedge b_r) \vee a_r . \end{aligned} $$
-Chứng minh chúng bằng quy nạp theo $r$. Sau đó đi theo chứng minh trong cuốn sách *Lattice Theory* của Birkhoff, các trang 65-66, mà Stanley dẫn.
+Chứng minh chúng bằng quy nạp theo $r$. Sau đó làm theo chứng minh trong cuốn sách *Lattice Theory* của Birkhoff, các trang 65-66, mà Stanley dẫn.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn bằng các tập"
 source: content/A14-lattices-universal-algebra/02-modular-distributive-lattices/07-mdi-representation.md
-source_hash: "8708cc03"
+source_hash: "11e2440b"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Cho $L$ là một dàn phân phối. Khi đó ánh xạ $\sigma$ của @eq:mdi-s
 
 Chứng minh có bốn bước.
 
-1. Một lọc chứa $a \wedge b$ khi và chỉ khi nó chứa $a$ và $b$, nên $\sigma$ biến giao thành phép giao tập hợp.
+1. Một lọc chứa $a \wedge b$ khi và chỉ khi nó chứa $a$ và $b$, nên $\sigma$ biến giao thành giao của các tập.
 2. Một lọc nguyên tố chứa $a \vee b$ khi và chỉ khi nó chứa $a$ hoặc $b$, nên $\sigma$ biến hội thành hợp.
 3. Với $a \ne b$, định lý iđêan nguyên tố cho một lọc nguyên tố chứa một trong hai phần tử và không chứa phần tử kia.
 4. Một dàn con của một tập lũy thừa là phân phối, và điều này cho chiều ngược lại.
@@ -36,10 +36,10 @@ Chứng minh có bốn bước.
 Bước 1 và bước 2 là hai phép tính trong chứng minh của @prop:mdi-two-element, áp dụng cho mỗi $F \in \operatorname{PF}(L)$: chúng cho $\sigma(a \wedge b) = \sigma(a) \cap \sigma(b)$ và $\sigma(a \vee b) = \sigma(a) \cup \sigma(b)$. Với bước 3, cho $a \ne b$, chẳng hạn $a \not\le b$. Theo nhận xét sau @thm:mdi-prime-ideal, có một lọc nguyên tố $F$ với $a \in F$ và $b \notin F$. Khi đó $F \in \sigma(a) \setminus \sigma(b)$, nên $\sigma$ là đơn ánh. Vậy $L$ đẳng cấu với dàn con $\sigma(L)$ của $\mathcal{P}(\operatorname{PF}(L))$. Nếu $L$ có một phần tử, thì nó không có lọc nguyên tố nào, và $\sigma$ ánh xạ nó lên dàn một phần tử $\mathcal{P}(\varnothing)$. Với bước 4, phép hợp và phép giao các tập thỏa mãn @eq:mdi-d1, và do đó mỗi dàn con của một tập lũy thừa cũng thỏa mãn.
 :::
 
-Đây là **biểu diễn dàn phân phối** bằng các tập. Stone chứng minh nó thành Định lý 13 của ông, và ông nói rằng Birkhoff đã tìm ra và công bố kết quả này trước ông [@stone1938, pp. 1-2 and Theorem 13].
+Đây là **biểu diễn dàn phân phối** bằng các tập. Stone chứng minh kết quả này ở Định lý 13 của ông, và ông nói rằng Birkhoff đã tìm ra và công bố kết quả này trước ông [@stone1938, pp. 1-2 and Theorem 13].
 
 ::: example ex:mdi-sixty-represent (Các ước của 60 như các tập)
-Các ước của $60$ lập thành một dàn phân phối (@exr:mdi-divisors). Các lọc nguyên tố của dàn là tập các bội của $2$, của $4$, của $3$ và của $5$; ta gọi tên chúng bằng bốn số này. Khi đó $\sigma(n)$ là tập các số trong $2, 4, 3, 5$ chia hết $n$. Ví dụ, $\sigma(12) = \{2, 4, 3\}$, $\sigma(10) = \{2, 5\}$, và $\sigma(60) = \sigma(12) \cup \sigma(10)$, còn $\sigma(2) = \sigma(12) \cap \sigma(10)$. @fig:mdi-representation vẽ ảnh của ánh xạ này.
+Các ước của $60$ lập thành một dàn phân phối (@exr:mdi-divisors). Các lọc nguyên tố của dàn là bốn tập gồm các bội của $2$, của $4$, của $3$ và của $5$; ta gọi tên chúng bằng bốn số này. Khi đó $\sigma(n)$ là tập các số trong $2, 4, 3, 5$ chia hết $n$. Ví dụ, $\sigma(12) = \{2, 4, 3\}$, $\sigma(10) = \{2, 5\}$, và $\sigma(60) = \sigma(12) \cup \sigma(10)$, còn $\sigma(2) = \sigma(12) \cap \sigma(10)$. @fig:mdi-representation vẽ ảnh của $\sigma$.
 :::
 
 ::: figure fig:mdi-representation {fig=a14-mdi-representation width=0.83}
@@ -92,11 +92,11 @@ Trong một dàn hữu hạn, mỗi iđêan là iđêan chính (@sec:ltc-maps-id
 Trong @ex:mdi-sixty-represent, $J(L) = \{2, 4, 3, 5\}$ với $2 < 4$ là quan hệ duy nhất, và các tập dưới của nó là mười hai tập của @fig:mdi-representation.
 
 ::: example ex:mdi-seventy-two (Các ước của 72)
-Cho $L$ là dàn các ước của $72 = 2^3 \cdot 3^2$. Một ước $n > 1$ là bất khả quy đối với hội khi và chỉ khi nó là một lũy thừa của một số nguyên tố. Thật vậy, cho $n = p^k$ với $p$ nguyên tố. Lũy thừa của $p$ trong $\operatorname{lcm}(a, b)$ là lũy thừa lớn hơn trong hai lũy thừa tương ứng của $a$ và $b$, nên $n = \operatorname{lcm}(a, b)$ kéo theo $n = a$ hoặc $n = b$. Nếu $n$ có hai thừa số nguyên tố, cho $p^k$ là lũy thừa đầy đủ của một trong hai thừa số đó trong $n$. Khi đó $n = \operatorname{lcm}(p^k, n/p^k)$, và cả hai số hạng đều nhỏ hơn $n$.
+Cho $L$ là dàn các ước của $72 = 2^3 \cdot 3^2$. Một ước $n > 1$ là bất khả quy đối với hội khi và chỉ khi nó là một lũy thừa nguyên tố. Thật vậy, cho $n = p^k$ với $p$ nguyên tố. Lũy thừa của $p$ trong $\operatorname{lcm}(a, b)$ là lũy thừa lớn hơn trong hai lũy thừa tương ứng của $a$ và $b$, nên $n = \operatorname{lcm}(a, b)$ kéo theo $n = a$ hoặc $n = b$. Nếu $n$ có hai ước nguyên tố khác nhau, cho $p^k$ là lũy thừa đầy đủ của một trong hai ước đó trong $n$. Khi đó $n = \operatorname{lcm}(p^k, n/p^k)$, và cả hai số hạng đều nhỏ hơn $n$.
 
 Vậy $J(L) = \{2, 4, 8, 3, 9\}$. Tập này gồm hai xích $2 < 4 < 8$ và $3 < 9$, không có quan hệ nào giữa hai xích. Một tập dưới của $J(L)$ lấy một đoạn đầu của mỗi xích. Từ xích thứ nhất nó lấy $\varnothing$, $\{2\}$, $\{2, 4\}$ hoặc $\{2, 4, 8\}$, và từ xích thứ hai nó lấy $\varnothing$, $\{3\}$ hoặc $\{3, 9\}$. Vậy có $4 \cdot 3 = 12$ tập dưới, mỗi tập ứng với một ước của $72$.
 
-Ánh xạ của @prop:mdi-finite-birkhoff biến $n = 2^\alpha 3^\beta$ thành tập các lũy thừa của số nguyên tố chia hết $n$. Tập này chứa $\alpha$ phần tử đầu của $2 < 4 < 8$ và $\beta$ phần tử đầu của $3 < 9$. Ví dụ, $12 \mapsto \{2, 4, 3\}$ và $18 \mapsto \{2, 3, 9\}$. Bội chung nhỏ nhất $36$ đi tới hợp $\{2, 4, 3, 9\}$, và ước chung lớn nhất $6$ đi tới giao $\{2, 3\}$.
+Ánh xạ của @prop:mdi-finite-birkhoff biến $n = 2^\alpha 3^\beta$ thành tập các lũy thừa nguyên tố chia hết $n$. Tập này chứa $\alpha$ phần tử đầu của $2 < 4 < 8$ và $\beta$ phần tử đầu của $3 < 9$. Ví dụ, $12 \mapsto \{2, 4, 3\}$ và $18 \mapsto \{2, 3, 9\}$. Bội chung nhỏ nhất $36$ có ảnh là hợp $\{2, 4, 3, 9\}$, và ước chung lớn nhất $6$ có ảnh là giao $\{2, 3\}$.
 :::
 
 ::: check chk:mdi-representation

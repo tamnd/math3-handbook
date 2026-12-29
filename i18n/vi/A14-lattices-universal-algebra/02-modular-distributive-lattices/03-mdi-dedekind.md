@@ -30,7 +30,7 @@ Với các nhóm con của $D_8$, lấy $x = \langle s \rangle$, $z = \langle s,
 
 ## Tìm ngũ giác
 
-Tiêu chuẩn cho một phép thử cho các dàn hữu hạn. Năm phần tử $o, a, b, c, i$ với $a < b$, $a \vee c = b \vee c = i$ và $a \wedge c = b \wedge c = o$ lập thành một ngũ giác khi có thêm $i \ne b$, $o \ne a$ và $c \notin \{o, i\}$. Khi đó $c$ không so sánh được với $a$ hay $b$: từ $c \le b$ ta sẽ có $i = b$, và từ $a \le c$ ta sẽ có $o = a$. Chương trình của gói tìm các phần tử như vậy trong các bảng của phép hội và phép giao.
+Tiêu chuẩn này cho ta một phép thử đối với các dàn hữu hạn. Năm phần tử $o, a, b, c, i$ với $a < b$, $a \vee c = b \vee c = i$ và $a \wedge c = b \wedge c = o$ lập thành một ngũ giác khi có thêm $i \ne b$, $o \ne a$ và $c \notin \{o, i\}$. Khi đó $c$ không so sánh được với $a$ hay $b$: từ $c \le b$ ta sẽ có $i = b$, và từ $a \le c$ ta sẽ có $o = a$. Chương trình của gói tìm các phần tử như vậy trong các bảng của phép hội và phép giao.
 
 ```go file=examples/A14/lattices/modular.go region=find-n5
 for a := range t.N {
@@ -54,5 +54,5 @@ Phép thử của gói chạy chương trình này trên các nhóm con của $D
 ::: check chk:mdi-dedekind
 
 1. Chạy chứng minh của @thm:mdi-dedekind trên chính $N_5$ với $x = a$, $z = b$ và $y = c$. Chứng minh cho năm phần tử nào?
-2. Các phân hoạch của một tập có ba điểm lập thành một dàn có năm phần tử. Tìm các phân hoạch đó bằng phương pháp của @ex:ltc-partitions, ví dụ này xét bốn điểm. Dàn đó có môđula không? Nó có phân phối không?
+2. Các phân hoạch của một tập có ba điểm lập thành một dàn có năm phần tử. Tìm các phân hoạch đó bằng phương pháp của @ex:ltc-partitions (ví dụ đó xét bốn điểm). Dàn đó có môđula không? Nó có phân phối không?
 :::

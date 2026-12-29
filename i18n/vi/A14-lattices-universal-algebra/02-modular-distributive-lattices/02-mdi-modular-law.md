@@ -1,12 +1,12 @@
 ---
 title: "Luật môđula"
 source: content/A14-lattices-universal-algebra/02-modular-distributive-lattices/02-mdi-modular-law.md
-source_hash: "bf2a5e7d"
+source_hash: "e8b28fdb"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục này đặt tên cho hai luật của chương. Mục chứng minh rằng các dàn của @sec:mdi-opening thỏa mãn luật yếu hơn. Sau đó mục giới thiệu hai dàn có năm phần tử phá vỡ các luật đó.
+Mục này đặt tên cho hai luật của chương. Mục chứng minh rằng các dàn của @sec:mdi-opening thỏa mãn luật yếu hơn. Sau đó mục giới thiệu hai dàn có năm phần tử không thỏa mãn các luật đó.
 
 ## Dàn môđula và dàn phân phối
 
@@ -75,7 +75,7 @@ Mỗi họ sau đây, sắp thứ tự theo quan hệ bao hàm, là một dàn m
 ::: proof
 Cho $G$ là một nhóm, và cho $\mathcal{S}$ là một tập các nhóm con của $G$ sao cho $H \cap K \in \mathcal{S}$ và $HK \in \mathcal{S}$ với mọi $H, K \in \mathcal{S}$. Mỗi nhóm con chứa $H$ và $K$ thì chứa $HK$. Vậy $HK$ là hội của $H$ và $K$ trong $\mathcal{S}$, và $H \cap K$ là giao của chúng. Vậy $\mathcal{S}$ là một dàn, và @eq:mdi-normal-law là luật môđula trong $\mathcal{S}$.
 
-Còn phải kiểm tra các điều kiện trên $\mathcal{S}$. Với phần 1, nếu $N$ và $M$ chuẩn tắc, thì $NM$ là một nhóm con, vì $nm \, n'm' = n (mn'm^{-1}) mm'$ và $(nm)^{-1} = m^{-1}n^{-1} = (m^{-1}n^{-1}m)m^{-1}$. Nhóm con này chuẩn tắc, vì $g \, nm \, g^{-1} = (gng^{-1})(gmg^{-1})$. Một giao của các nhóm con chuẩn tắc là chuẩn tắc. Phần 2 suy ra từ đó, vì mỗi nhóm con của một nhóm abel là chuẩn tắc. Với phần 3, các môđun con là các nhóm con của nhóm abel $(M, +)$, và $N + P$ và $N \cap P$ là các môđun con khi $N$ và $P$ là các môđun con. Với phần 4, các iđêan là các nhóm con của $(R, +)$, và tổng và giao của hai iđêan là các iđêan (@prop:rng-ideal-operations).
+Còn phải kiểm tra các điều kiện trên $\mathcal{S}$. Với phần 1, nếu $N$ và $K$ chuẩn tắc, thì $NK$ là một nhóm con, vì $nk \, n'k' = n (kn'k^{-1}) kk'$ và $(nk)^{-1} = k^{-1}n^{-1} = (k^{-1}n^{-1}k)k^{-1}$. Nhóm con này chuẩn tắc, vì $g \, nk \, g^{-1} = (gng^{-1})(gkg^{-1})$. Giao của các nhóm con chuẩn tắc là một nhóm con chuẩn tắc. Phần 2 suy ra từ đó, vì mỗi nhóm con của một nhóm abel là chuẩn tắc. Với phần 3, các môđun con là các nhóm con của nhóm abel $(M, +)$, và $N + P$ và $N \cap P$ là các môđun con khi $N$ và $P$ là các môđun con. Với phần 4, các iđêan là các nhóm con của $(R, +)$, và tổng và giao của hai iđêan là các iđêan (@prop:rng-ideal-operations).
 :::
 
 ::: check chk:mdi-modular-law

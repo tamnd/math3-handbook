@@ -85,8 +85,8 @@ def dist(p, a, b):
 assert all(dist(AT[d], AT[a], AT[b]) > 0.2 for a, b in COVERS for d in AT if d not in (a, b))
 
 ALT = ("The 18 elements of the free distributive lattice on x, y, z in seven rows, joined by lines for the covers. "
-       "From the bottom: xyz; then xy, xz, yz; then x(y or z), y(x or z), z(x or y); then x, y, z and the median m; "
-       "then x or yz, y or xz, z or xy; then x or y, x or z, y or z; and x or y or z at the top.")
+       "From the bottom: xyz; then xy, xz, yz; then x(y join z), y(x join z), z(x join y); then x, y, z and the median m; "
+       "then x join yz, y join xz, z join xy; then x join y, x join z, y join z; and x join y join z at the top.")
 
 
 @figure("a14-mdi-free3", size=(4.6, 3.6), alt=ALT)

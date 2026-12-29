@@ -77,7 +77,7 @@ Cho $L$ là một dàn phân phối. Với một iđêan $I$, cho $\varphi(I)$ l
 :::
 
 ::: exercise exr:mdi-families {level=3}
-Với $f \in A_n$, cho $M(f)$ là tập các thành viên tối tiểu của $U(f)$. Chứng minh rằng $f \mapsto M(f)$ là một song ánh từ $\operatorname{FD}(n)$ lên một tập các họ. Tập này gồm các họ khác rỗng các tập con khác rỗng của $\{1, \dots, n\}$ mà trong đó không thành viên nào chứa một thành viên khác. Kiểm tra các số đếm $4$ và $18$ với $n = 2$ và $n = 3$.
+Với $f \in A_n$, cho $M(f)$ là tập các thành viên tối tiểu của $U(f)$. Chứng minh rằng $f \mapsto M(f)$ là một song ánh từ $\operatorname{FD}(n)$ lên một tập các họ. Tập này gồm các họ khác rỗng gồm các tập con khác rỗng của $\{1, \dots, n\}$ mà trong đó không thành viên nào chứa một thành viên khác. Kiểm tra các số đếm $4$ và $18$ với $n = 2$ và $n = 3$.
 :::
 
 ::: exercise exr:mdi-two-chains {level=4 source=stanley1972}
@@ -87,6 +87,6 @@ Chứng minh rằng một dàn môđula sinh bởi hai xích là phân phối. S
 ## Cùng trao đổi
 
 - Luật môđula là một luật của các nhóm con chuẩn tắc, của các môđun con và của các không gian con. Hãy xem bốn phần của @prop:mdi-modular-examples. Chứng minh dùng tính chuẩn tắc ở chỗ nào, và điều gì thay thế nó với các môđun và các iđêan?
-- @thm:mdi-birkhoff-criterion tìm ra mọi chỗ luật phân phối không đúng trong một trong hai hình nhỏ. Hãy thảo luận vì sao ta có thể thử một luật về mọi bộ ba trên các dàn con có năm phần tử.
+- @thm:mdi-birkhoff-criterion quy mọi chỗ luật phân phối không đúng về một trong hai hình nhỏ. Hãy thảo luận vì sao ta có thể thử một luật về mọi bộ ba trên các dàn con có năm phần tử.
 - *Dạy lại cho người khác.* Giải thích trên bảng đen cách các ước của $60$ trở thành các tập gồm một số trong bốn số $2$, $4$, $3$, $5$. Giải thích cả vì sao $4$ phải được tính là một điểm riêng.
 - Dự án: Mở rộng gói để liệt kê các hàm Boole đơn điệu của $5$ biến, và kiểm tra giá trị $d(5) = 7581$ mà Jäkel đưa ra [@jakel2023]. Ước lượng thời gian cần để thử tất cả $2^{32}$ hàm Boole, và tìm một phương pháp nhanh hơn.

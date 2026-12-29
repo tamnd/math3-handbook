@@ -21,10 +21,10 @@ $$ NM \cap K = N(M \cap K) . $$ {#eq:mdi-normal-law}
 ::: example ex:mdi-dihedral (Một ngũ giác gồm các nhóm con)
 Cho $r$ là phép quay hình vuông một phần tư vòng, và cho $s$ là một phép đối xứng trục, nên $s^2 = 1$ và $srs = r^{-1}$. Nhóm $D_8$ có mười nhóm con. Đó là nhóm tầm thường $1$, năm nhóm con cấp $2$, ba nhóm con cấp $4$, và $D_8$. Các nhóm con cấp $2$ là các nhóm con sinh bởi $r^2$, $s$, $sr^2$, $rs$ và $r^3s$. Các nhóm con cấp $4$ là $\langle r \rangle$, $\langle s, r^2 \rangle = \{1, r^2, s, sr^2\}$ và $\langle rs, r^2 \rangle$. @fig:mdi-opening vẽ chúng.
 
-Đặt $N = \langle s \rangle$, $K = \langle s, r^2 \rangle$ và $M = \langle rs \rangle$. Khi đó $N \subseteq K$. Phần tử $rs = sr^{-1} = sr^3$ không thuộc $K$, nên $M \cap K = 1$ và $N \vee (M \wedge K) = N$. Hội $N \vee M$ chứa $s \cdot rs = srs = r^{-1}$ và $s$, nên nó là $D_8$, và $(N \vee M) \wedge K = K$. Vì $N \ne K$, luật môđula không đúng. Năm nhóm con $1$, $N$, $K$, $M$ và $D_8$ lập thành một ngũ giác: $N \subset K$, còn $M$ giao mỗi nhóm con đó tại $1$ và có hội với mỗi nhóm con đó là $D_8$.
+Đặt $N = \langle s \rangle$, $K = \langle s, r^2 \rangle$ và $M = \langle rs \rangle$. Khi đó $N \subseteq K$. Phần tử $rs = sr^{-1} = sr^3$ không thuộc $K$, nên $M \cap K = 1$ và $N \vee (M \wedge K) = N$. Hội $N \vee M$ chứa $s \cdot rs = srs = r^{-1}$ và $s$, nên nó là $D_8$, và $(N \vee M) \wedge K = K$. Vì $N \ne K$, luật môđula không đúng. Năm nhóm con $1$, $N$, $K$, $M$ và $D_8$ lập thành một ngũ giác: $N \subset K$, còn $M$ có giao là $1$ và có hội là $D_8$ với mỗi nhóm con đó.
 :::
 
-Bản thân đẳng thức @eq:mdi-normal-law vẫn đúng ở đây. Tập $NM = \{1, s, rs, r^3\}$ giao với $K$ bằng $N$, và $N(M \cap K) = N$. Điều không đúng là $NM$ bằng hội. Nó không là một nhóm con, vì $r^3 r^3 = r^2$ không thuộc nó, và hội $N \vee M$ là toàn bộ $D_8$. Gói `examples/A14/lattices` kiểm tra tất cả những điều này. Nó tìm được $10$ nhóm con của $D_8$, trong đó $6$ nhóm con chuẩn tắc, và một ngũ giác trong số các nhóm con. Các nhóm con chuẩn tắc thỏa mãn luật.
+Bản thân đẳng thức @eq:mdi-normal-law vẫn đúng ở đây. Tập $NM = \{1, s, rs, r^3\}$ có giao với $K$ là $N$, và $N(M \cap K) = N$. Điều không đúng là $NM$ bằng hội. Nó không là một nhóm con, vì $r^3 r^3 = r^2$ không thuộc nó, và hội $N \vee M$ là toàn bộ $D_8$. Gói `examples/A14/lattices` kiểm tra tất cả những điều này. Nó tìm được $10$ nhóm con của $D_8$, trong đó $6$ nhóm con chuẩn tắc, và một ngũ giác trong số các nhóm con. Các nhóm con chuẩn tắc thỏa mãn luật.
 
 ::: check chk:mdi-opening
 

@@ -9,12 +9,12 @@ reviewed_by: ""
 Lấy $n$ chữ cái và lập mọi biểu thức mà các phép hội và giao dựng được từ chúng. Trong một dàn phân phối, nhiều biểu thức trong số này chỉ cùng một phần tử, và chỉ còn lại hữu hạn phần tử. Mục này đếm các phần tử đó, với sự trợ giúp của các hàm Boole đơn điệu.
 
 ::: definition def:mdi-free-distributive (Dàn phân phối tự do) {lean="none: Mathlib at commit fc4f59e577f has no free distributive lattice; planned for Math3/A14/Ch02ModularDistributive.lean"}
-Cho $n \ge 1$. Một **dàn phân phối tự do** trên $n$ phần tử sinh là một dàn phân phối $\operatorname{FD}(n)$ với các phần tử $x_1, \dots, x_n$ có tính chất sau. Cho $D$ là một dàn phân phối, và cho $d_1, \dots, d_n \in D$. Khi đó chỉ có đúng một đồng cấu $h : \operatorname{FD}(n) \to D$ với $h(x_i) = d_i$ với mọi $i$.
+Cho $n \ge 1$. Một **dàn phân phối tự do** trên $n$ phần tử sinh là một dàn phân phối $\operatorname{FD}(n)$ với các phần tử $x_1, \dots, x_n$ có tính chất sau. Cho $D$ là một dàn phân phối, và cho $d_1, \dots, d_n \in D$. Khi đó chỉ có đúng một đồng cấu $h : \operatorname{FD}(n) \to D$ sao cho $h(x_i) = d_i$ với mỗi $i$.
 :::
 
-Các đồng cấu trong định nghĩa là các đồng cấu dàn (@def:ltc-homomorphism), và chúng không nhất thiết giữ phần tử nhỏ nhất hay phần tử lớn nhất. Vì lý do này, mô hình dưới đây bỏ ra hai hàm hằng. Vậy $\operatorname{FD}(n)$ có $d(n) - 2$ phần tử chứ không phải $d(n)$, trong đó $d(n)$ là số Dedekind được định nghĩa ở dưới.
+Các đồng cấu trong định nghĩa là các đồng cấu dàn (@def:ltc-homomorphism), và chúng không nhất thiết bảo toàn phần tử nhỏ nhất hay phần tử lớn nhất. Vì lý do này, mô hình dưới đây bỏ đi hai hàm hằng. Vậy $\operatorname{FD}(n)$ có $d(n) - 2$ phần tử chứ không phải $d(n)$, trong đó $d(n)$ là số Dedekind được định nghĩa ở dưới.
 
-Hai dàn phân phối tự do trên $n$ phần tử sinh thì đẳng cấu với nhau. Cho $E$ với $y_1, \dots, y_n$ là một dàn như vậy nữa. Khi đó có các đồng cấu $h : \operatorname{FD}(n) \to E$ và $k : E \to \operatorname{FD}(n)$ với $h(x_i) = y_i$ và $k(y_i) = x_i$. Cả ánh xạ $k \circ h$ và ánh xạ đồng nhất đều biến mỗi $x_i$ thành $x_i$, nên theo tính duy nhất, $k \circ h$ là ánh xạ đồng nhất. Tương tự, $h \circ k$ là ánh xạ đồng nhất. Còn phải tìm một mô hình.
+Hai dàn phân phối tự do trên $n$ phần tử sinh thì đẳng cấu với nhau. Cho $E$, với các phần tử $y_1, \dots, y_n$, là một dàn phân phối tự do khác. Khi đó có các đồng cấu $h : \operatorname{FD}(n) \to E$ và $k : E \to \operatorname{FD}(n)$ với $h(x_i) = y_i$ và $k(y_i) = x_i$. Cả ánh xạ $k \circ h$ và ánh xạ đồng nhất đều biến mỗi $x_i$ thành $x_i$, nên theo tính duy nhất, $k \circ h$ là ánh xạ đồng nhất. Tương tự, $h \circ k$ là ánh xạ đồng nhất. Còn phải tìm một mô hình.
 
 ::: definition def:mdi-monotone (Hàm Boole đơn điệu) {lean="none: Mathlib at commit fc4f59e577f has Monotone for functions on Fin n → Bool, not a named class of Boolean functions; the tie waits for Math3/A14/Ch02ModularDistributive.lean"}
 Một hàm Boole $f : \{0, 1\}^n \to \{0, 1\}$ (@def:bool-function) là một **hàm Boole đơn điệu** khi $u \le v$ theo mọi tọa độ kéo theo $f(u) \le f(v)$.
@@ -25,7 +25,7 @@ $$ U(f) = \{S \ne \varnothing : f(1_S) = 1\} . $$
 Vì $f$ đơn điệu, $S \in U(f)$ và $S \subseteq T$ kéo theo $T \in U(f)$.
 
 ::: proposition prop:mdi-free-distributive (Dàn phân phối tự do) {lean="none: Mathlib at commit fc4f59e577f has no free distributive lattice; planned for Math3/A14/Ch02ModularDistributive.lean"}
-Dàn $A_n$ với các phép chiếu $p_1, \dots, p_n$ là một dàn phân phối tự do trên $n$ phần tử sinh. Vậy số phần tử của $\operatorname{FD}(n)$ bằng số hàm Boole đơn điệu của $n$ biến khác hai hàm hằng.
+Dàn $A_n$ với các phép chiếu $p_1, \dots, p_n$ là một dàn phân phối tự do trên $n$ phần tử sinh. Vậy số phần tử của $\operatorname{FD}(n)$ bằng số hàm Boole đơn điệu của $n$ biến, không kể hai hàm hằng.
 :::
 
 ::: proof
@@ -57,7 +57,7 @@ Với $n = 3$, viết $x$, $y$, $z$ cho các phép chiếu và $xy$ cho $x \wedg
 :::
 
 ::: figure fig:mdi-free3 {fig=a14-mdi-free3 width=0.83}
-Dàn phân phối tự do trên ba phần tử sinh $x$, $y$, $z$, với $18$ phần tử. Viết liền nhau nghĩa là lấy giao, và $m$ là trung vị $xy \vee yz \vee zx$. Mỗi hàng chứa các phần tử có từ $1$ đến $7$ điểm nhận giá trị $1$.
+Dàn phân phối tự do trên ba phần tử sinh $x$, $y$, $z$, với $18$ phần tử. Viết liền nhau nghĩa là lấy giao, và $m$ là trung vị $xy \vee yz \vee zx$. Các hàng lần lượt chứa các phần tử có $1$ đến $7$ điểm nhận giá trị $1$.
 :::
 
 ::: check chk:mdi-free-distributive

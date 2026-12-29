@@ -14,7 +14,7 @@ Một dàn là phân phối khi và chỉ khi nó không có dàn con nào đẳ
 
 Chứng minh có bốn bước.
 
-1. Theo @thm:mdi-dedekind, ta có thể giả sử rằng $L$ môđula, và ta lấy $x, y, z$ phá vỡ @eq:mdi-d1.
+1. Theo @thm:mdi-dedekind, ta có thể giả sử rằng $L$ môđula, và ta lấy $x, y, z$ vi phạm @eq:mdi-d1.
 2. Lập hội $d$ của ba giao từng cặp và giao $e$ của ba hội từng cặp, và chứng minh $d < e$.
 3. Chuyển $x$, $y$ và $z$ vào đoạn $[d, e]$ bằng $t \mapsto (t \wedge e) \vee d$.
 4. Dùng luật môđula để chứng minh rằng ba phần tử mới có giao từng cặp là $d$ và hội từng cặp là $e$.
@@ -30,10 +30,10 @@ Vậy $x' \wedge y' = d \wedge e = d$. Tương tự, hai phần tử bất kỳ 
 
 Với các hội, ta dùng tính đối ngẫu. Dàn đối ngẫu là môđula, và trong đó $d$ và $e$ đổi vai trò cho nhau. Trong dàn đối ngẫu, công thức $(x \wedge e) \vee d$ cho $(x \vee d) \wedge e$, và đây là $x'$. Vậy đối ngẫu của phép tính ở trên cho thấy hai phần tử bất kỳ trong $x'$, $y'$, $z'$ có hội là $e$.
 
-Bây giờ năm phần tử là khác nhau. Nếu $x' = y'$, thì $d = x' \wedge y' = x' = x' \vee y' = e$, điều này sai. Nếu $x' = d$, thì $y' = x' \vee y' = e$ và tương tự $z' = e$, nên $y' = z'$, điều này sai; đối ngẫu, $x' \ne e$. Vậy $\{d, x', y', z', e\}$ là một dàn con đẳng cấu với $M_3$, trái với giả thiết.
+Bây giờ ta chứng minh năm phần tử này đôi một khác nhau. Nếu $x' = y'$, thì $d = x' \wedge y' = x' = x' \vee y' = e$, điều này sai. Nếu $x' = d$, thì $y' = x' \vee y' = e$ và tương tự $z' = e$, nên $y' = z'$, điều này sai; đối ngẫu, $x' \ne e$. Vậy $\{d, x', y', z', e\}$ là một dàn con đẳng cấu với $M_3$, trái với giả thiết.
 :::
 
-Chứng minh này theo Burris và Sankappanavar [@burrissankappanavar1981, Theorem I.3.6]. Trong các không gian con của $\mathbb{F}_2^3$ ở @ex:mdi-subspaces, lấy ba đường thẳng $x$, $y$, $z$ trong một mặt phẳng. Khi đó $d = 0$ và $e$ là mặt phẳng đó, và chứng minh trả lại ba đường thẳng. Ba đường thẳng sinh ra toàn bộ không gian thì thỏa mãn @eq:mdi-d1, nên chứng minh không áp dụng cho chúng.
+Chứng minh này theo cách của Burris và Sankappanavar [@burrissankappanavar1981, Theorem I.3.6]. Trong các không gian con của $\mathbb{F}_2^3$ ở @ex:mdi-subspaces, lấy ba đường thẳng $x$, $y$, $z$ trong một mặt phẳng. Khi đó $d = 0$ và $e$ là mặt phẳng đó, và chứng minh trả lại ba đường thẳng. Ba đường thẳng sinh ra toàn bộ không gian thì thỏa mãn @eq:mdi-d1, nên chứng minh không áp dụng cho chúng.
 
 ## Giản ước và phần bù
 
@@ -44,12 +44,12 @@ Một dàn $L$ là phân phối khi và chỉ khi, với mọi $x, y, z \in L$, 
 ::: proof
 Cho $L$ phân phối, với $x \wedge y = x \wedge z$ và $x \vee y = x \vee z$. Khi đó
 $$ y = y \wedge (x \vee y) = y \wedge (x \vee z) = (x \wedge y) \vee (y \wedge z) , $$
-và cùng phép tính đó với $y$ và $z$ đổi chỗ cho $z = (x \wedge z) \vee (y \wedge z)$. Hai vế phải bằng nhau, nên $y = z$. Ngược lại, luật giản ước không đúng trong $N_5$, vì $c \wedge a = c \wedge b$ và $c \vee a = c \vee b$ với $a \ne b$, và không đúng trong $M_3$, vì $a \wedge b = a \wedge c$ và $a \vee b = a \vee c$ với $b \ne c$. Nếu $L$ không phân phối, thì theo @thm:mdi-birkhoff-criterion nó có một trong hai dàn đó làm dàn con, và luật giản ước không đúng trong $L$.
+và cùng phép tính đó, với $y$ và $z$ đổi chỗ cho nhau, cho $z = (x \wedge z) \vee (y \wedge z)$. Hai vế phải bằng nhau, nên $y = z$. Ngược lại, luật giản ước không đúng trong $N_5$, vì $c \wedge a = c \wedge b$ và $c \vee a = c \vee b$ với $a \ne b$, và không đúng trong $M_3$, vì $a \wedge b = a \wedge c$ và $a \vee b = a \vee c$ với $b \ne c$. Nếu $L$ không phân phối, thì theo @thm:mdi-birkhoff-criterion nó có một trong hai dàn đó làm dàn con, và luật giản ước không đúng trong $L$.
 
 Trong một dàn bị chặn, một phần bù của $x$ là một phần tử $y$ với $x \wedge y = 0$ và $x \vee y = 1$. Hai phần bù $y$ và $z$ của $x$ thỏa mãn giả thiết của luật giản ước, nên $y = z$.
 :::
 
-Trong $M_3$, nguyên tử $a$ có hai phần bù $b$ và $c$. Chương 3 nghiên cứu các đại số Boole, và @exr:mdi-boolean nối các dàn phân phối bị chặn có phần bù với các đại số Boole của F2.
+Trong $M_3$, nguyên tử $a$ có hai phần bù $b$ và $c$. Chương 3 nghiên cứu các đại số Boole, và @exr:mdi-boolean liên hệ các dàn phân phối bị chặn có phần bù với các đại số Boole của F2.
 
 ::: check chk:mdi-birkhoff-criterion
 

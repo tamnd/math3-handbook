@@ -88,7 +88,7 @@ The map is onto. Let $D$ be a down-set, and let $a$ be the join of $D$, with $a$
 In @ex:mdi-sixty-represent, $J(L) = \{2, 4, 3, 5\}$ with $2 < 4$ as its only relation, and its down-sets are the twelve sets of @fig:mdi-representation.
 
 ::: example ex:mdi-seventy-two (The divisors of 72)
-Let $L$ be the lattice of the divisors of $72 = 2^3 \cdot 3^2$. A divisor $n > 1$ is join-irreducible exactly when it is a prime power. Indeed, let $n = p^k$ with $p$ prime. The power of $p$ in $\operatorname{lcm}(a, b)$ is the larger of its powers in $a$ and $b$, so $n = \operatorname{lcm}(a, b)$ gives $n = a$ or $n = b$. If $n$ has two prime factors, let $p^k$ be the full power of one of them in $n$. Then $n = \operatorname{lcm}(p^k, n/p^k)$, and both terms are less than $n$.
+Let $L$ be the lattice of the divisors of $72 = 2^3 \cdot 3^2$. A divisor $n > 1$ is join-irreducible exactly when it is a prime power. Indeed, let $n = p^k$ with $p$ prime. The power of $p$ in $\operatorname{lcm}(a, b)$ is the larger of its powers in $a$ and $b$, so $n = \operatorname{lcm}(a, b)$ gives $n = a$ or $n = b$. If $n$ has two different prime factors, let $p^k$ be the full power of one of them in $n$. Then $n = \operatorname{lcm}(p^k, n/p^k)$, and both terms are less than $n$.
 
 So $J(L) = \{2, 4, 8, 3, 9\}$. It consists of the two chains $2 < 4 < 8$ and $3 < 9$, with no relation between them. A down-set of $J(L)$ takes an initial part of each chain. From the first chain it takes $\varnothing$, $\{2\}$, $\{2, 4\}$ or $\{2, 4, 8\}$, and from the second $\varnothing$, $\{3\}$ or $\{3, 9\}$. So there are $4 \cdot 3 = 12$ down-sets, one for each divisor of $72$.
 
