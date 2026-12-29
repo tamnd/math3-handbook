@@ -7559,6 +7559,34 @@ Words that need a choice:
 | countable choice; choice function; external, internal axiom of choice | tiên đề chọn đếm được; hàm chọn; tiên đề chọn ngoại tại, nội tại |
 | Diaconescu's theorem; split (quotient map); complement; distributivity | định lý Diaconescu; chẻ, as in đơn cấu chẻ of F6; phần bù; tính phân phối |
 | indirect proof; correct (step of a proof); injections (of a sum) | chứng minh gián tiếp (F2 names the rule quy về vô lý); hợp lệ; phép nhúng |
+| lex (functor); tensor product (of a presheaf and a functor) | khớp trái, as in G14; the chapter uses lex without a definition, so its first use in Section 7.8 adds "tức là bảo toàn các giới hạn hữu hạn"; tích tensor, as in the registry and F14 (tích tensor của các hàm tử) |
+| cofiltered; filter (in a poset); the filtering conditions | đối lọc, after phạm trù lọc of F6; bộ lọc, as in F6 and G1; các điều kiện lọc, after hàm tử lọc |
+| continuous functor; continuous flat functor; map of locales | hàm tử liên tục; hàm tử phẳng liên tục; ánh xạ locale, after topos locale |
+| irreducible closed set; generic point; open point; closed point | tập đóng bất khả quy, as in G14; điểm tổng quát, as in G14, because the generic of F9 names a generic model or subobject and is another idea; điểm mở; điểm đóng |
+| separate maps; separating class (of points); least rank | tách các ánh xạ; lớp tách, after tập tách; hạng nhỏ nhất |
+| atom; without atoms (atomless); regular open set | nguyên tử, as in tôpô nguyên tử; không có nguyên tử; tập mở chính quy, after phần tử chính quy |
+| defect; good pair; round (of the construction of a point); step; stage | chỗ khuyết, a plain phrase for an element that a finite covering family does not yet reach; cặp tốt; lượt, kept apart from vòng (loop) and chu trình (cycle); bước; giai đoạn, as above |
+| realization (of a graph) | hiện thực, after hiện thực hình học of the registry; not hiện thực hóa, which Chapter 11 uses for realizers, and not thể hiện, which names a Lean instance in Chapters 4 and 5 |
+| étale geometric morphism; local homeomorphism; map over $\mathcal{E}$; left $G$-torsor; trivial torsor | cấu xạ hình học étale; đồng phôi địa phương; ánh xạ trên $\mathcal{E}$; $G$-torsor trái; torsor tầm thường |
+| conjugacy class; transposition; $3$-cycle | lớp liên hợp; phép chuyển vị; chu trình độ dài $3$, as in the registry (xích is a chain) |
+| item (of a list); part (of a proposition) | phần, as in Chapters 1 to 6, so that mục stays for a Section and for a clause |
+| edge point; vertex point; stalk point (at $x$) | điểm cạnh; điểm đỉnh; điểm thớ |
+| essential image; terminal category; pushout | ảnh cốt yếu; phạm trù cuối; đối tích thớ, after tích thớ |
+| span (two arrows with one source); conjugate (a transformation by an equivalence) | cặp mũi tên chung nguồn, a phrase and no term; hợp thành ở hai phía, a phrase, so that liên hợp stays for adjoints and for conjugacy |
+| cofinite topology; Sierpiński space; singleton (set) | tôpô đối hữu hạn; không gian Sierpiński; tập một phần tử |
+| operator (Lawvere-Tierney topology); local operator | toán tử, the alias in concepts/F.yaml; toán tử địa phương, in the notes of Chapter 8 |
+| $j$-sheaf; dense for $j$; closed for $k$ | $j$-bó, after $G$-tập; trù mật đối với $j$; đóng đối với $k$ |
+| dense truth value; universal closure; closure (of a subobject) | giá trị chân lý trù mật; bao đóng phổ dụng; bao đóng |
+| geometric embedding; geometric surjection; subtopos (trivial, dense) | phép nhúng hình học, short phép nhúng, verb nhúng; phép toàn ánh hình học, short phép toàn ánh; topos con (tầm thường, trù mật) |
+| factorization (of a geometric morphism) | phân tích, as for phân tích qua |
+| injections (of a sum) in Chapter 8 | các ánh xạ vào các hạng tử, a phrase, because phép nhúng names the geometric embeddings in this chapter |
+| regular hull; slit; slit disk | bao chính quy; khe; đĩa có khe |
+| the operators “$u$ or” and “$u$ implies” | toán tử “$u$ hoặc”; toán tử “$u$ kéo theo” |
+| inflationary (operator) | làm lớn mỗi vật con, a phrase |
+| separated quotient; closed diagonal | thương tách; đường chéo đóng |
+| complete graph; subterminal graph; sizes (of a graph) | đồ thị đầy đủ; đồ thị dưới cuối; kích thước |
+| measure zero; swap (map) | độ đo không; phép đổi chỗ |
+| proceedings (of a conference) | kỷ yếu hội nghị |
 
 The concepts that F10 homes, by chapter:
 
@@ -7825,6 +7853,10 @@ Words that need a choice:
 | precategory | tiền phạm trù |
 | code; to encode; to decode | mã; mã hóa; giải mã |
 | retract | cái co rút |
+| retraction | phép rút, in F11 only, since phép co rút is the contraction here. F6 and F10 say phép co rút for a retraction |
+| wild category | phạm trù hoang dã, as in phân nhánh hoang dã (wild ramification) of G14 |
+| strict and univalent universe | vũ trụ ngặt và đơn trị. Chặt is not used for strict |
+| object classifier (of higher category theory) | bộ phân loại vật, as bộ phân loại vật con (subobject classifier) of F10. Topos phân loại vật of F10 is another object |
 | axiom; scheme | tiên đề; lược đồ quy tắc, since lược đồ is a scheme of G13 |
 | "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
 

@@ -1,7 +1,7 @@
 ---
 title: "Các mặt của nón"
 source: content/C17-convex-analysis/09-conic-duality/05-cdfr-faces.md
-source_hash: "cc1ec3a2"
+source_hash: "b8839302"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Viết một ma trận của $\mathbb{S}^2$ dưới dạng $\left[\begin{smallma
 Nón $\mathbb{S}^2_+$ trong các tọa độ $(a, b, c)$, với mặt $\{ a E_{11} : a \ge 0 \}$, một tia. $E_{22}$ làm lộ mặt này: đó là tập các điểm của nón nằm trên mặt phẳng $c = 0$.
 :::
 
-Như ở @sec:cprg-spectrahedra, một mặt của một tập lồi $C$ là một tập lồi $F \subseteq C$ sao cho, khi một điểm của một đoạn mở giữa $y, z \in C$ nằm trong $F$, thì $y, z \in F$. Tập rỗng và $C$ là các mặt. Một mặt $F$ là [[exposed-face|mặt lộ]] nếu $F = C \cap \{ x : \langle a, x \rangle = \beta \}$ với $a$ và $\beta$ nào đó thỏa $\langle a, x \rangle \le \beta$ trên $C$. Với một nón lồi đóng $K$ và một mặt lộ khác rỗng, $0 \in K$ cho $\beta \ge 0$, phép co giãn cho $\langle a, x \rangle \le 0$ trên $K$, và do đó $\beta = 0$. Với $z = -a$, mặt đó là $K \cap z^\perp$ với $z \in K^*$. Một $z$ như vậy là một **vectơ làm lộ mặt** của mặt đó. Mỗi tập $K \cap z^\perp$ với $z \in K^*$ là một mặt: nếu hàm $\langle z, \cdot \rangle \ge 0$ triệt tiêu tại một điểm của một đoạn mở trong $K$, thì nó triệt tiêu tại cả hai đầu mút.
+Như ở @sec:cprg-spectrahedra, một mặt của một tập lồi $C$ là một tập lồi $F \subseteq C$ sao cho, khi một điểm của một đoạn mở giữa $y, z \in C$ nằm trong $F$, thì $y, z \in F$. Tập rỗng và $C$ là các mặt. Một mặt $F$ là mặt lộ nếu $F = C \cap \{ x : \langle a, x \rangle = \beta \}$ với $a$ và $\beta$ nào đó thỏa $\langle a, x \rangle \le \beta$ trên $C$. Với một nón lồi đóng $K$ và một mặt lộ khác rỗng, $0 \in K$ cho $\beta \ge 0$, phép co giãn cho $\langle a, x \rangle \le 0$ trên $K$, và do đó $\beta = 0$. Với $z = -a$, mặt đó là $K \cap z^\perp$ với $z \in K^*$. Một $z$ như vậy là một **vectơ làm lộ mặt** của mặt đó. Mỗi tập $K \cap z^\perp$ với $z \in K^*$ là một mặt: nếu hàm $\langle z, \cdot \rangle \ge 0$ triệt tiêu tại một điểm của một đoạn mở trong $K$, thì nó triệt tiêu tại cả hai đầu mút.
 
 ::: lemma lem:cdfr-face-facts (Các quy tắc về mặt) {lean="none: Mathlib có IsFaceOf cho các tập, nhưng không phát biểu các quy tắc này cho nón"}
 Cho $C \subseteq E$ lồi.
