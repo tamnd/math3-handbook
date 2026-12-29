@@ -1,0 +1,6 @@
+# The labels of figs/F10/f10-gtop-opening.py in Vietnamese.
+'(a)~a cover of $U$': '(a)~một phủ của $U$'
+'(b)~the cover restricts to $V$': '(b)~hạn chế của phủ về $V$'
+'(c)~covers of the members': '(c)~các phủ của các thành viên'
+alt:
+  f10-gtop-opening: "Ba hình gồm các khoảng mở, vẽ thành các thanh đậm có hai đầu rỗng. Bên trái: khoảng U từ 0 tới 4 ở dưới cùng và ba khoảng chồng lên nhau U 1, U 2, U 3 ở trên nó. Ở giữa: một khoảng V và ở trên nó là hai phần của U 1 và U 2 nằm trong V. Bên phải: U ở dưới cùng và sáu khoảng ngắn hơn ở trên nó, mỗi U i chứa hai khoảng."

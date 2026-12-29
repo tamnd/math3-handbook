@@ -2,7 +2,7 @@
 title: Fenchel duality
 ---
 
-Many problems are a sum of two convex functions, one for the data and one for the structure of the answer. Least squares with a penalty is an example. W. Fenchel gave a dual for such sums in 1949, with conjugates in place of a Lagrange function [@fenchel1949]. It is a special case of Lagrange duality, and the proof is one substitution.
+Many problems are a sum of two convex functions, one for the data and one for the structure of the answer. Least squares with a penalty is an example. W. Fenchel gave a dual for such sums in his lectures of 1951, with conjugates in place of a Lagrange function [@fenchel1953]. It is a special case of Lagrange duality, and the proof is one substitution.
 
 ## The theorem
 

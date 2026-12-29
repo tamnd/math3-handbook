@@ -1,0 +1,11 @@
+key: ziegler1995
+type: book
+authors: [Günter M. Ziegler]
+title: Lectures on Polytopes
+publisher: Springer
+series: Graduate Texts in Mathematics
+volume: 152
+year: 1995
+doi: 10.1007/978-1-4613-8431-1
+open: false
+note: A textbook on polytopes. The Handbook chapter of Henk, Richter-Gebert and Ziegler points to its Lecture 1 for the main theorem and to its Lecture 7 for zonotopes.

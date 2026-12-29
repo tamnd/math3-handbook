@@ -1,0 +1,12 @@
+key: komiya1988
+type: article
+authors: [Hidetoshi Komiya]
+title: Elementary proof for Sion's minimax theorem
+journal: Kodai Mathematical Journal
+volume: 11
+number: 1
+year: 1988
+pages: 5-7
+doi: 10.2996/kmj/1138038812
+open: true
+note: A short proof of Sion's minimax theorem by connectedness on a segment and induction on finite sets, the proof that Mathlib formalizes in Topology/Sion.lean. Title, pages and year verified through the Crossref record.

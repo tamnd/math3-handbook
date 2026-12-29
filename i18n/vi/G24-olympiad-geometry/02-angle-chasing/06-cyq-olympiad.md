@@ -1,7 +1,7 @@
 ---
 title: "Một bài toán Olympic"
 source: content/G24-olympiad-geometry/02-angle-chasing/06-cyq-olympiad.md
-source_hash: "1aa09024"
+source_hash: "3accd459"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $$ \frac{\lvert TQ \rvert}{\lvert TS \rvert} = \frac{\lvert TB \rvert}{\lvert TE
 *Các chiều.* Ta dùng @lem:dan-orientation. Các điểm $C$ và $Q$ nằm khác phía đối với đường thẳng $TB$, nên $T$, $B$, $Q$ và $T$, $B$, $C$ chạy ngược chiều nhau. Theo cùng cách đó, $T$, $E$, $S$ và $T$, $E$, $D$ chạy ngược chiều nhau. Đối với mỗi đường thẳng chứa một cạnh, điểm $T$ và các đỉnh còn lại nằm về cùng một phía. Vậy $B$, $C$, $T$ chạy cùng chiều với $B$, $C$, $D$, bộ này chạy cùng chiều với $C$, $D$, $E$, và bộ này chạy cùng chiều với $D$, $E$, $T$. Do đó $T$, $B$, $C$ chạy cùng chiều với $T$, $D$, $E$, và ngược chiều với $T$, $E$, $D$. Gộp lại, $T$, $B$, $Q$ và $T$, $E$, $S$ chạy ngược chiều nhau. Ngoài ra, $T$, $Q$, $S$ chạy ngược chiều với $T$, $C$, $S$, và bộ này chạy ngược chiều với $T$, $C$, $D$. Vậy $T$, $Q$, $S$ chạy cùng chiều với $T$, $C$, $D$, và ngược chiều với $T$, $D$, $C$.
 
 *Chuỗi biến đổi góc.* Theo @lem:cyq-sense, các góc thông thường bằng nhau cho
-$$ \measuredangle(AB, CT) = \measuredangle BQT \equiv -\measuredangle EST = \measuredangle(DT, AE), \qquad \measuredangle(CT, QS) = \measuredangle TQS \equiv -\measuredangle TDC = \measuredangle(CD, DT) . $$
+$$ \begin{aligned} \measuredangle(AB, CT) &= \measuredangle BQT \equiv -\measuredangle EST = \measuredangle(DT, AE) , \\ \measuredangle(CT, QS) &= \measuredangle TQS \equiv -\measuredangle TDC = \measuredangle(CD, DT) . \end{aligned} $$
 (Theo @thm:dan-concyclic, đẳng thức thứ hai nói rằng $C$, $D$, $Q$, $S$ cùng nằm trên một đường tròn.) Điểm $Q$ nằm trên đường thẳng $AB$ và $R$ nằm trên đường thẳng $CD$. Quy tắc cộng góc tách góc tại $P$ thành bốn số hạng, và ta thay hai số hạng đầu bằng vế phải của hai đẳng thức trên. Khi đó hai số hạng $\measuredangle(CD, DT)$ và $\measuredangle(DT, CD)$ triệt tiêu nhau, và quy tắc cộng góc ghép hai số hạng còn lại:
 $$ \begin{aligned} \measuredangle QPR = \measuredangle(AB, CD) &\equiv \measuredangle(AB, CT) + \measuredangle(CT, QS) + \measuredangle(QS, DT) + \measuredangle(DT, CD) \\ &\equiv \measuredangle(DT, AE) + \measuredangle(CD, DT) + \measuredangle(QS, DT) + \measuredangle(DT, CD) \\ &\equiv \measuredangle(QS, AE) = \measuredangle QSR . \end{aligned} $$
 Các điểm $P$ và $S$ không nằm trên đường thẳng $QR$. Thật vậy, nếu đường thẳng này chứa $P$ thì nó là đường thẳng $AB$, và $R = A$, điều mà thứ tự đã cho của các điểm loại trừ. Nếu nó chứa $S$ thì nó là đường thẳng $AE$, và $Q = A$, điều mà thứ tự đã cho của các điểm loại trừ. Theo @thm:dan-concyclic, $P$, $S$, $Q$, $R$ cùng nằm trên một đường tròn.

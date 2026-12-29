@@ -11,7 +11,8 @@ chapters:
   - 03-degree-and-sensitivity
   - 04-noise-stability
   - 05-testing-and-learning
+  - 06-hypercontractivity
 source: content/D9-boolean-functions/volume.yaml
-source_hash: "b2e96b9d"
+source_hash: "fd434486"
 translator: agent
 reviewed_by: ""

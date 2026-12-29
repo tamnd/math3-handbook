@@ -1,0 +1,12 @@
+key: harrell2002
+type: article
+authors: [Evans M. Harrell]
+title: "A direct proof of a theorem of Blaschke and Lebesgue"
+journal: Journal of Geometric Analysis
+volume: 12
+number: 1
+year: 2002
+pages: 81-88
+doi: 10.1007/BF02930861
+open: true
+note: Proves that the Reuleaux triangle has the least area among plane bodies of a given constant width, by a study of the variational problem for the radius of curvature. The proof also gives uniqueness up to rigid motions. A preprint is arXiv math/0009137.

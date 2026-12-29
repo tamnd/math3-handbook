@@ -1,0 +1,11 @@
+key: diestel2025
+type: book
+authors: [Reinhard Diestel]
+title: Graph Theory
+edition: 6
+publisher: Springer
+series: Graduate Texts in Mathematics 173
+year: 2025
+doi: 10.1007/978-3-662-70107-2
+open: false
+note: A graduate text. Section 2.5 proves the theorem of Gallai and Milgram on path covers of directed graphs (Theorem 2.5.1) and derives Dilworth's theorem from it (Corollary 2.5.2).

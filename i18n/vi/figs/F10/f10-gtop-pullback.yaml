@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-gtop-pullback.py in Vietnamese.
+'(a)~the sieve $S$ on $123$': '(a)~sàng $S$ trên $123$'
+'(b)~its pullback along $13 \le 123$': '(b)~kéo lùi của nó theo $13 \le 123$'
+alt:
+  f10-gtop-pullback: "Hai bản của biểu đồ Hasse của các tập con của {1, 2, 3}, là một hình lập phương với tập rỗng ở dưới cùng và 123 ở trên cùng. Bên trái: tập rỗng, 1, 2, 3 và 12 được đánh dấu là sàng S trên 123, còn 13, 23 và 123 không được đánh dấu. Bên phải: chỉ các tập nằm dưới 13 được vẽ đậm. Tập rỗng, 1 và 3 được đánh dấu là kéo lùi, và 13 không được đánh dấu. Các tập còn lại có màu xám."

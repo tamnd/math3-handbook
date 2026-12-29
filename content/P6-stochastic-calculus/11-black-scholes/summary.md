@@ -18,7 +18,7 @@ title: Summary
 | $S_t$ | the price of a stock at the time $t$ | @sec:bsm-market |
 | $\mu$ | the rate of return of the stock | @sec:bsm-market |
 | $r$ | the interest rate | @sec:bsm-market |
-| $\sigma$ | a stopping time in Chapters 1 to 4 and 7 to 9, the diffusion coefficient in Chapters 5, 6 and 12, and the volatility in Chapters 10 and 11 | @sec:bsm-market |
+| $\sigma$ | a stopping time in Chapters 1 to 4 and 7 to 9, the diffusion coefficient in Chapters 5, 6, 10 and 12, and the volatility in Chapters 10 and 11 | @sec:bsm-market |
 | $\theta$ | the market price of risk $(\mu - r)/\sigma$ | @sec:bsm-emm |
 | $V_t$ | the value of a self-financing portfolio at the time $t$ | @sec:bsm-market |
 | $\mathbb{Q}$ | a second probability measure on the same space, often equivalent to $\mathbb{P}$ | @sec:bsm-emm |
