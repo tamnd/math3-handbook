@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:pths-concatenation
-1. Only $p \bullet \mathrm{refl}_y$ computes, to $p$. The term $\mathrm{refl}_x \bullet p$ is stuck. The term $(p \bullet \mathrm{refl}_y)^{-1}$ computes to $p^{-1}$, which is stuck.
+1. The first and the third compute. The term $p \bullet \mathrm{refl}_y$ computes to $p$, and $(p \bullet \mathrm{refl}_y)^{-1}$ computes to $p^{-1}$, which is stuck. The term $\mathrm{refl}_x \bullet p$ is stuck at once.
 2. It is $\mathrm{refl}_{\mathrm{refl}_y}$. Its type must be $\mathrm{refl}_y \bullet \mathrm{refl}_y = \mathrm{refl}_y$, and the left side computes to $\mathrm{refl}_y$ by the rule $p \bullet \mathrm{refl} \equiv p$.
 3. First $\mathrm{assoc}_{p, q, q^{-1}}^{-1}$, moved by $\mathrm{ap}$ of $t \mapsto t \bullet p^{-1}$, gives a path to $(p \bullet (q \bullet q^{-1})) \bullet p^{-1}$. Then the inverse law $q \bullet q^{-1} = \mathrm{refl}_y$, moved by $\mathrm{ap}$ of $t \mapsto (p \bullet t) \bullet p^{-1}$, gives a path to $(p \bullet \mathrm{refl}) \bullet p^{-1} \equiv p \bullet p^{-1}$. At last the inverse law for $p$ gives $\mathrm{refl}_x$. The laws are $\mathrm{assoc}$, the inverse law twice and the right unit law by definition.
 :::
@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:pths-transport
 1. The result is $q$, by the computation rule of transport, $\mathrm{transport}^P(\mathrm{refl}_x, u) \equiv u$. It agrees with part 2 of @thm:pths-transport-paths, since $q \bullet \mathrm{refl}_x \equiv q$.
-2. It is $\mathrm{transport}^P(p, u) = v$, a path in $B$. It is not $u = v$ by definition, but @exr:pths-transport-const gives a path $\mathrm{transport}^P(p, u) = u$, so the two types are equivalent.
+2. It is $\mathrm{transport}^P(p, u) = v$, a path in $B$. It is not $u = v$ by definition, but @exr:pths-transport-const gives a path $c : \mathrm{transport}^P(p, u) = u$, so the two types are equivalent. The maps $t \mapsto c^{-1} \bullet t$ and $t \mapsto c \bullet t$ go in the two directions, and $\mathrm{assoc}$, the inverse laws and $\mathrm{lu}$ show that each is a left and a right inverse of the other.
 3. It gives $\mathrm{transport}^{z \mapsto z = z}(q, q) = (q^{-1} \bullet q) \bullet q$. With the inverse law and $\mathrm{lu}$, the right side is equal to $q$.
 :::
 
@@ -57,7 +57,7 @@ title: Solutions
 ::: solution exr:pths-left-unit
 We prove $\mathrm{refl}_x \bullet p = p$ for all $y$ and $p : x = y$. By based path induction on $p$ we take $y \equiv x$ and $p \equiv \mathrm{refl}_x$. The goal is then $\mathrm{refl}_x \bullet \mathrm{refl}_x = \mathrm{refl}_x$, and its left side computes to $\mathrm{refl}_x$ by the rule $q \bullet \mathrm{refl} \equiv q$. So $\mathrm{refl}_{\mathrm{refl}_x}$ proves the base case, and the path is $\mathrm{lu}_p$.
 
-By the same rule $p \bullet \mathrm{refl}_y \equiv p$, so $\mathrm{refl}_x \bullet (p \bullet \mathrm{refl}_y) \equiv \mathrm{refl}_x \bullet p$ by definition, and then $\mathrm{lu}_p$ gives a path to $p$. Also $(\mathrm{refl}_x \bullet p) \bullet \mathrm{refl}_y \equiv \mathrm{refl}_x \bullet p$ by definition, so $\mathrm{refl}$ is the second path. A checker looks at each use of the rule: it acts on the second path only.
+By the same rule $p \bullet \mathrm{refl}_y \equiv p$, so $\mathrm{refl}_x \bullet (p \bullet \mathrm{refl}_y) \equiv \mathrm{refl}_x \bullet p$ by definition, and then $\mathrm{lu}_p$ gives a path to $p$. Also $(\mathrm{refl}_x \bullet p) \bullet \mathrm{refl}_y \equiv \mathrm{refl}_x \bullet p$ by definition, so $\mathrm{refl}$ is the second path. The rule acts on the second path only.
 :::
 
 ::: solution exr:pths-inverse-concat
@@ -124,11 +124,11 @@ Take $a' := a$ and $b' := b$ in @exr:pths-product. Its map $E$ is an equivalence
 ::: solution exr:pths-interchange
 The plan: four inductions on the 2-paths reduce the claim to a statement on $\mathrm{refl}_p \star \mathrm{refl}_r$. We state it for all paths $p$ and $r$ with free ends, and two more inductions make it compute.
 
-By based path induction on $\alpha'$ we take $q' \equiv q$ and $\alpha' \equiv \mathrm{refl}_q$, and on $\beta'$ we take $s' \equiv s$ and $\beta' \equiv \mathrm{refl}_s$. By based path induction on $\alpha$ we take $q \equiv p$ and $\alpha \equiv \mathrm{refl}_p$, and on $\beta$ we take $s \equiv r$ and $\beta \equiv \mathrm{refl}_r$. Since $\mathrm{refl} \bullet \mathrm{refl} \equiv \mathrm{refl}$, the goal is $c = c \bullet c$ with $c := \mathrm{refl}_p \star \mathrm{refl}_r$, that is,
-$$c \equiv (\mathrm{refl}_p \bullet_r r) \bullet (p \bullet_l \mathrm{refl}_r).$$
-The term $c$ is stuck for variable $p$ and $r$. So we prove the goal for all $b$, $c'$, $p : a = b$ and $r : b = c'$. This is the general form. By based path induction on $r$ we take $r \equiv \mathrm{refl}_b$, and then $\mathrm{refl}_p \bullet_r \mathrm{refl}_b \equiv \mathrm{refl}_p$. By based path induction on $p$ we take $p \equiv \mathrm{refl}_a$, and then $\mathrm{refl}_a \bullet_l \mathrm{refl}_{\mathrm{refl}_a} \equiv (\mathrm{lu}_{\mathrm{refl}} \bullet \mathrm{refl}) \bullet \mathrm{lu}_{\mathrm{refl}}^{-1} \equiv \mathrm{refl}$. So $c \equiv \mathrm{refl} \bullet \mathrm{refl} \equiv \mathrm{refl}$, both sides of the goal are $\mathrm{refl}$, and $\mathrm{refl}$ proves it.
+By based path induction on $\alpha'$ we take $q' \equiv q$ and $\alpha' \equiv \mathrm{refl}_q$, and on $\beta'$ we take $s' \equiv s$ and $\beta' \equiv \mathrm{refl}_s$. By based path induction on $\alpha$ we take $q \equiv p$ and $\alpha \equiv \mathrm{refl}_p$, and on $\beta$ we take $s \equiv r$ and $\beta \equiv \mathrm{refl}_r$. Since $\mathrm{refl} \bullet \mathrm{refl} \equiv \mathrm{refl}$, the goal is $\omega = \omega \bullet \omega$ with $\omega := \mathrm{refl}_p \star \mathrm{refl}_r$, that is,
+$$\omega \equiv (\mathrm{refl}_p \bullet_r r) \bullet (p \bullet_l \mathrm{refl}_r).$$
+The term $\omega$ is stuck for variable $p$ and $r$. So we prove the goal for all $b$, $c$, $p : a = b$ and $r : b = c$. This is the general form. By based path induction on $r$ we take $r \equiv \mathrm{refl}_b$, and then $\mathrm{refl}_p \bullet_r \mathrm{refl}_b \equiv \mathrm{refl}_p$. By based path induction on $p$ we take $p \equiv \mathrm{refl}_a$, and then $\mathrm{refl}_a \bullet_l \mathrm{refl}_{\mathrm{refl}_a} \equiv (\mathrm{lu}_{\mathrm{refl}} \bullet \mathrm{refl}) \bullet \mathrm{lu}_{\mathrm{refl}}^{-1} \equiv \mathrm{refl}$. So $\omega \equiv \mathrm{refl} \bullet \mathrm{refl} \equiv \mathrm{refl}$, both sides of the goal are $\mathrm{refl}$, and $\mathrm{refl}$ proves it.
 
-A checker looks at the order of the inductions: $\alpha'$ before $\alpha$, since the type of $\alpha'$ mentions $q$, and $r$ before $p$, since the type of $r$ mentions $b$.
+The order of the inductions matters: $\alpha'$ comes before $\alpha$, since the type of $\alpha'$ mentions $q$, and $r$ before $p$, since the type of $r$ mentions $b$.
 :::
 
 ::: solution exr:pths-centralizers

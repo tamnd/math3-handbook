@@ -25,14 +25,14 @@ For $w, w' : S$ there are maps $\mathrm{split} : (w = w') \to \mathrm{Pair}(w, w
 So $\mathrm{pair}^{=}$ is a left inverse and a right inverse of $\mathrm{split}$, with the two families of paths built above. These are the data of @def:idty-equivalence.
 :::
 
-The first part of $\mathrm{split}(e)$ is $\mathrm{ap}_{\mathrm{pr}_1}(e)$ up to a path. The proof never needed this formula, and so every composite computed.
+The first part of $\mathrm{split}(e)$ is $\mathrm{ap}_{\mathrm{pr}_1}(e)$ up to a path. This is one path induction on $e$. The proof never needed this formula, and so every composite computed.
 
 A special case is the lift of a path. For $p : x = y$ and $u : P(x)$ the pair $(p, \mathrm{refl}_{p_*(u)})$ is an element of $\mathrm{Pair}((x, u), (y, p_*(u)))$. So
 $$\mathrm{pair}^{=}(p, \mathrm{refl}_{p_*(u)}) : (x, u) = (y, p_*(u))$$
-is a path in $S$ above $p$. In the picture of @fig:pths-over, it is the curve from $u$ to $p_*(u)$.
+is a path in $S$ above $p$. Here above $p$ means that $\mathrm{ap}_{\mathrm{pr}_1}$ sends the path to $p$ up to a path. This follows from the formula above and $\mathrm{split}(\mathrm{pair}^{=}(p, q)) = (p, q)$. In the picture of @fig:pths-over, it is the curve from $u$ to $p_*(u)$.
 
 ::: example ex:pths-constant-pair (The pair (p, refl) in a constant family)
-Let $P$ be the constant family with value $B$, so that $S$ is the product $A \times B$. Take $p : x = y$ and $b : B$. The lift of $p$ is a path $(x, b) = (y, p_*(b))$. Its end is not $(y, b)$, since $p_*(b)$ is stuck for a variable $p$, even though the family does not change. For $p \equiv \mathrm{refl}_x$ the end is $(x, b)$, since $(\mathrm{refl})_*(b) \equiv b$. @exr:pths-transport-const gives a path $p_*(b) = b$ for every $p$. With it, the pair of $p$ and this path is an element of $\mathrm{Pair}((x, b), (y, b))$, and $\mathrm{pair}^{=}$ gives a path $(x, b) = (y, b)$ above $p$.
+Let $P$ be the constant family with value $B$, so that $S$ is the product $A \times B$. Take $p : x = y$ and $b : B$. The lift of $p$ is a path $(x, b) = (y, p_*(b))$. Its end is not $(y, b)$ by definition, since $p_*(b)$ is stuck for a variable $p$, even though the family does not change. For $p \equiv \mathrm{refl}_x$ the end is $(x, b)$, since $(\mathrm{refl})_*(b) \equiv b$. @exr:pths-transport-const gives a path $p_*(b) = b$ for every $p$. With it, the pair of $p$ and this path is an element of $\mathrm{Pair}((x, b), (y, b))$, and $\mathrm{pair}^{=}$ gives a path $(x, b) = (y, b)$ above $p$.
 :::
 
 For a product the second part of a pair becomes a plain path, and $(a, b) = (a', b')$ is equivalent to $(a = a') \times (b = b')$. The two maps are $e \mapsto (\mathrm{ap}_{\mathrm{pr}_1}(e), \mathrm{ap}_{\mathrm{pr}_2}(e))$ and the pairing of two paths by induction on both. @exr:pths-product asks you to write out the proof.
@@ -54,6 +54,6 @@ The proof gives a path between two functions with no function extensionality, si
 
 ::: check chk:pths-sigma
 1. In @thm:pths-sigma-paths, what is $\mathrm{split}(\mathrm{refl}_{(x, u)})$?
-2. Let $P$ be a family over $\mathbf{2}$ and $p := \mathrm{refl}_{0_{\mathbf{2}}}$. What is the type of the second part of an element of $\mathrm{Pair}((0_{\mathbf{2}}, u), (0_{\mathbf{2}}, v))$?
+2. Let $P$ be a family over $\mathbf{2}$ and $p := \mathrm{refl}_{0_{\mathbf{2}}}$. What is the type of the second part of an element of $\mathrm{Pair}((0_{\mathbf{2}}, u), (0_{\mathbf{2}}, v))$ whose first part is $p$?
 3. In @prop:pths-transport-functions, take $Q$ to be the constant family with value $C$. Write the right side.
 :::

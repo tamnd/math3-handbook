@@ -9731,6 +9731,10 @@ symbols:
     meaning: 'the associativity path p • (q • r) = (p • q) • r'
     concept: path-concatenation
     volume: F11
+  - latex: '\mathrm{ap}_f(p)'
+    meaning: 'the action of the function f on the path p'
+    concept: path-induction
+    volume: F11
   - latex: '\mathrm{apd}_f(p)'
     meaning: 'the dependent action of f on the path p'
     concept: dependent-action-on-paths
@@ -9761,6 +9765,10 @@ symbols:
     volume: F11
   - latex: 'q \bullet_l \beta'
     meaning: 'the left whiskering of the 2-path β by the path q'
+    concept: whiskering-of-paths
+    volume: F11
+  - latex: '\alpha \star'' \beta'
+    meaning: 'the second horizontal composite of the 2-paths α and β'
     concept: whiskering-of-paths
     volume: F11
   - latex: 'X /\!\!/ G'
@@ -10199,6 +10207,8 @@ symbols:
     volume: F6
     local:
       - scope: F7
+        meaning: the type of equivalences from A to B
+      - scope: F11
         meaning: the type of equivalences from A to B
   - latex: '\mathsf{FinVect}_{.}'
     meaning: the category of the vector spaces of finite dimension over a field K and linear maps, as FinVect_K

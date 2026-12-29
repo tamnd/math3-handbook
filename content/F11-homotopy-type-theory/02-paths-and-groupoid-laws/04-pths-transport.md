@@ -2,7 +2,7 @@
 title: Transport and paths over a path
 ---
 
-A family $P : A \to \mathcal{U}$ is a space over $A$, with the fiber $P(x)$ above each point $x$. Transport moves an element of one fiber along a path in the base to another fiber (@def:idty-transport). We write $p_*(u)$ for $\mathrm{transport}^P(p, u)$ when $P$ is clear. The rule is $(\mathrm{refl}_x)_*(u) \equiv u$, and every law below follows from this rule by path induction.
+A family $P : A \to \mathcal{U}$ is a space over $A$, with the fiber $P(x)$ above each point $x$. [[transport-along-path|Transport]] moves an element of one fiber along a path in the base to another fiber (@def:idty-transport). We write $p_*(u)$ for $\mathrm{transport}^P(p, u)$ when $P$ is clear. The rule is $(\mathrm{refl}_x)_*(u) \equiv u$, and every law below follows from this rule by path induction.
 
 ## The laws of transport
 
@@ -18,7 +18,7 @@ $$\mathrm{transport}^Q(p, g(x, u)) = g(y, \mathrm{transport}^P(p, u)).$$
 :::
 
 ::: proof
-Parts 1 and 2 are in @prop:idty-transport. In part 1 we use based path induction on $q$. For $q \equiv \mathrm{refl}_y$ both sides compute to $p_*(u)$, since $p \bullet \mathrm{refl} \equiv p$, so $\mathrm{refl}$ proves it. In part 2, part 3 and part 4 we use path induction on $p$ or on $e$. For $\mathrm{refl}$, both sides compute to the same term: to $u$ and $v$ in part 2, since $\mathrm{refl}^{-1} \equiv \mathrm{refl}$, to $w$ in part 3, since $\mathrm{ap}_f(\mathrm{refl}) \equiv \mathrm{refl}$, and to $g(x, u)$ in part 4. So $\mathrm{refl}$ proves each of them.
+Parts 1 and 2 are in @prop:idty-transport. In part 1 we use based path induction on $q$. For $q \equiv \mathrm{refl}_y$ both sides compute to $p_*(u)$, since $p \bullet \mathrm{refl} \equiv p$, so $\mathrm{refl}$ proves it. In part 2, part 3 and part 4 we use path induction on $p$ or on $e$. In the second path of part 2 we prove the statement for all $v : P(y)$, since $y$ moves. For $\mathrm{refl}$, both sides compute to the same term: to $u$ and $v$ in part 2, since $\mathrm{refl}^{-1} \equiv \mathrm{refl}$. They compute to $w$ in part 3, since $\mathrm{ap}_f(\mathrm{refl}) \equiv \mathrm{refl}$, and to $g(x, u)$ in part 4. So $\mathrm{refl}$ proves each of them.
 :::
 
 By part 2, the map $p_* : P(x) \to P(y)$ has the two-sided inverse $(p^{-1})_*$. So it is an equivalence: the data of @def:idty-equivalence are $(p^{-1})_*$ as left inverse and as right inverse, with the two paths of part 2.
@@ -26,7 +26,7 @@ By part 2, the map $p_* : P(x) \to P(y)$ has the two-sided inverse $(p^{-1})_*$.
 ::: example ex:pths-vectors (Vectors along a path of lengths)
 Fix a type $B$. Define $\mathrm{Vec} : \mathbb{N} \to \mathcal{U}$ by recursion: $\mathrm{Vec}(0) := \mathbf{1}$ and $\mathrm{Vec}(\mathrm{succ}(n)) := B \times \mathrm{Vec}(n)$. Define $\mathrm{add}(m, n)$ by recursion on $n$: $\mathrm{add}(m, 0) := m$ and $\mathrm{add}(m, \mathrm{succ}(n)) := \mathrm{succ}(\mathrm{add}(m, n))$. Then $\mathrm{add}(m, 0) \equiv m$, but $\mathrm{add}(0, n)$ is stuck for a variable $n$.
 
-Induction on $n$ gives paths $z(n) : \mathrm{add}(0, n) = n$, with $z(0) := \mathrm{refl}_0$ and $z(\mathrm{succ}(n)) := \mathrm{ap}_{\mathrm{succ}}(z(n))$. So a vector $v : \mathrm{Vec}(\mathrm{add}(0, n))$ gives $z(n)_*(v) : \mathrm{Vec}(n)$. The two types are different for a variable $n$, and transport is the only way from one to the other.
+Induction on $n$ gives paths $z(n) : \mathrm{add}(0, n) = n$, with $z(0) := \mathrm{refl}_0$ and $z(\mathrm{succ}(n)) := \mathrm{ap}_{\mathrm{succ}}(z(n))$. So a vector $v : \mathrm{Vec}(\mathrm{add}(0, n))$ gives $z(n)_*(v) : \mathrm{Vec}(n)$. For a variable $n$ the two types are not judgmentally equal. So $v$ itself is not an element of $\mathrm{Vec}(n)$, and we transport it.
 
 For a numeral the transport computes. For $n \equiv 2$ we have $\mathrm{add}(0, 2) \equiv 2$ and $z(2) \equiv \mathrm{ap}_{\mathrm{succ}}(\mathrm{ap}_{\mathrm{succ}}(\mathrm{refl}_0)) \equiv \mathrm{refl}_2$. So $z(2)_*(v) \equiv v$. For $\mathrm{succ}(n)$ part 3 gives $z(\mathrm{succ}(n))_*(v) = \mathrm{transport}^{\mathrm{Vec} \circ \mathrm{succ}}(z(n), v)$, a transport along the shorter path $z(n)$.
 :::

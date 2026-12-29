@@ -63,6 +63,18 @@ By based path induction on $p$ we may take $y \equiv x$ and $p \equiv \mathrm{re
 
 The two sides are not symmetric here: the left side computes, and the right side needs $\mathrm{lu}$. With the concatenation of the book of 2013, both sides need a unit law.
 
+Chapter 3 uses the case in which $g$ is the identity.
+
+::: corollary cor:pths-homotopy-id (A homotopy to the identity) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
+Let $f : A \to A$ and $H : f \sim \mathrm{id}_A$. Then for each $x : A$ there is a path $H(f(x)) = \mathrm{ap}_f(H(x))$.
+:::
+
+::: proof
+Apply @prop:pths-naturality with $g := \mathrm{id}_A$ and the path $p := H(x) : f(x) = x$. It gives a path
+$$H(f(x)) \bullet \mathrm{ap}_{\mathrm{id}}(H(x)) = \mathrm{ap}_f(H(x)) \bullet H(x).$$
+By @prop:pths-ap-laws part 4 there is a path $\mathrm{ap}_{\mathrm{id}}(H(x)) = H(x)$, and $\mathrm{ap}$ of $t \mapsto H(f(x)) \bullet t$ on it turns the left side into $H(f(x)) \bullet H(x)$. Now both sides end with $H(x)$, and part 2 of @prop:pths-cancel gives $H(f(x)) = \mathrm{ap}_f(H(x))$.
+:::
+
 ::: check chk:pths-action
 1. Let $f : A \to B$ and $p : x = y$. What is the type of $\mathrm{ap}_f(p^{-1}) \bullet \mathrm{ap}_f(p)$?
 2. For $P$ the constant family with value $B$, what is the type of $\mathrm{apd}_f(p)$?

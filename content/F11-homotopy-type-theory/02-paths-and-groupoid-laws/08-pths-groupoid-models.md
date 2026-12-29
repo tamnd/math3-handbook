@@ -6,9 +6,9 @@ The laws of @sec:pths-concatenation hold up to paths. If we forget the higher pa
 
 ## The action groupoid
 
-The dictionary is short. A point of a type becomes an object, a path $x = y$ becomes an arrow from $x$ to $y$, $\mathrm{refl}_x$ becomes the identity arrow, and $p \bullet q$ becomes the composite "first $p$, then $q$". Two objects lie in the same component when there is an arrow between them. The loop group at $x$ is the set of arrows from $x$ to $x$, with composition.
+The dictionary is short. A point of a type becomes an object, a path $x = y$ becomes an arrow from $x$ to $y$. The path $\mathrm{refl}_x$ becomes the identity arrow, and $p \bullet q$ becomes the composite "first $p$, then $q$". Two objects lie in the same component when there is an arrow between them. The loop group at $x$ is the set of arrows from $x$ to $x$, with composition.
 
-Groups that act on sets give the main examples. We use the actions, orbits and stabilizers of A3 (@def:act-orbit, @def:act-stabilizer).
+Groups that act on sets give the main examples. We use the [[group-action|actions]], [[orbit|orbits]] and [[stabilizer|stabilizers]] of A3 (@def:act-orbit, @def:act-stabilizer).
 
 ::: definition def:pths-action-groupoid (Action groupoid) {lean="CategoryTheory.ActionCategory"}
 Let a group $G$ act on a set $X$. The action groupoid $X /\!\!/ G$ has the elements of $X$ as objects. An arrow from $x$ to $y$ is an element $g \in G$ with $g \cdot x = y$. The composite of $g$ from $x$ to $y$ and $h$ from $y$ to $z$ is $hg$, from $x$ to $z$. The identity arrow at $x$ is the unit $e$.
@@ -31,7 +31,7 @@ $$\sum_{C} \frac{1}{|G_{x_C}|} = \frac{|X|}{|G|}.$$
 4. By the orbit-stabilizer theorem (@thm:act-orbit-stabilizer), $|C| \cdot |G_x| = |G|$ for each $x$ in a component $C$. So $1 / |G_{x_C}| = |C| / |G|$. The orbits partition $X$ (@prop:act-orbits-partition), so the sum of the numbers $|C|$ is $|X|$.
 :::
 
-Two arrows from $x$ to $y$ can give different isomorphisms $G_x \to G_y$. In the same way, two paths $p, q : x = y$ give two equivalences $(x = x) \simeq (y = y)$ by the conjugation of @thm:pths-transport-paths part 4.
+Two arrows from $x$ to $y$ can give different isomorphisms $G_x \to G_y$. In the same way, two paths $p, q : x = y$ give two equivalences $(x = x) \simeq (y = y)$: the transports along $p$ and along $q$ in the family $z \mapsto z = z$, which are conjugations by @thm:pths-transport-paths part 4.
 
 ## Two actions of the symmetric group
 
@@ -71,9 +71,9 @@ Its tests compute the components and the loop groups of both actions of $S_3$. T
 
 ## Groupoids as models of types
 
-Hofmann and Streicher read each type as a groupoid and each identity type as a set of arrows [@hofmann1998]. This is the groupoid model of F7 (@thm:idty-hofmann-streicher). In it the type $x = y$ is a set, so two paths $p, q : x = y$ are equal or not, and there is nothing above them. Each law of this chapter becomes an equation between arrows, and each law between laws holds since there is nothing above the arrows. A groupoid with a loop group of more than one element gives a loop $\ell \ne \mathrm{refl}$, so uniqueness of identity proofs is not provable.
+Hofmann and Streicher read each type as a groupoid and each identity type as a set of arrows [@hofmann1998]. This is the [[groupoid-model]] of F7 (@thm:idty-hofmann-streicher). In it the type $x = y$ is a set, so two paths $p, q : x = y$ are equal or not, and there is nothing above them. Each law of this chapter becomes an equation between arrows, and each law between laws holds since there is nothing above the arrows. A groupoid with a loop group of more than one element gives a loop $\ell \ne \mathrm{refl}$, so uniqueness of identity proofs is not provable.
 
-The model loses the higher paths, and the type theory has them. Lumsdaine [@lumsdaine2010] and van den Berg and Garner [@vandenberg2011] proved that each type, with its identity types and their identity types at every level, carries the structure of a weak $\omega$-groupoid. No proof in this volume uses their theorem. For models with higher structure, Awodey and Warren read identity types as path objects in homotopy theory [@awodey2009]. Chapter 12 comes back to the models.
+The model loses the higher paths, and the type theory has them. Lumsdaine [@lumsdaine2010] and van den Berg and Garner [@vandenberg2011] proved that each type carries the structure of a weak $\omega$-groupoid. This uses the identity types at every level. No proof in this volume uses their theorem. For models with higher structure, Awodey and Warren read identity types as path objects in homotopy theory [@awodey2009]. Chapter 12 comes back to the models.
 
 ::: check chk:pths-groupoid-models
 1. In $X /\!\!/ S_3$ for the action on three points, how many arrows go from $2$ to $3$?

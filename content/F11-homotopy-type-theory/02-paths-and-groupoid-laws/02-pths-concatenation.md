@@ -15,7 +15,7 @@ We read $p \bullet q$ as "first $p$, then $q$". This is the opposite of the orde
 In particular $\mathrm{refl} \bullet \mathrm{refl} \equiv \mathrm{refl}$. But $\mathrm{refl}_x \bullet q$ is stuck for a variable $q$, since the rule fires only when the second path is $\mathrm{refl}$.
 
 ::: pitfall pit:pths-book-concatenation (The book of 2013 has a different concatenation)
-The book [@hottbook2013, Section 2.1] defines $p \bullet q$ by induction on both paths. Then only $\mathrm{refl} \bullet \mathrm{refl} \equiv \mathrm{refl}$ holds by definition, and both unit laws need a path. Here the right unit law holds by definition, and the left one needs a path. A formula that you copy from the book can have a correction path that is $\mathrm{refl}$ here, or it can need a correction path where the book has none. Check each step against the computation rule above.
+The book [@hottbook2013, Section 2.1] defines $p \bullet q$ by induction on both paths. Then only $\mathrm{refl} \bullet \mathrm{refl} \equiv \mathrm{refl}$ holds by definition, and both unit laws need a path. Here the right unit law holds by definition, and the left one needs a path. In a formula that you copy from the book, a correction path for the right unit law is $\mathrm{refl}$ here. One for the left unit law stays. Some texts define $\bullet$ by induction on the first path. Then $\mathrm{refl} \bullet q \equiv q$, and the two unit laws change roles.
 :::
 
 The laws of @thm:idty-groupoid are paths. We give names to the two that we use most. The left unit law is a path
@@ -44,7 +44,7 @@ Both are 2-paths from $p \bullet (q \bullet (r \bullet s))$ to $((p \bullet q) \
 The pentagon of @prop:pths-pentagon. The two steps along the top pass through $(p \bullet q) \bullet (r \bullet s)$. The three steps along the bottom pass through $p \bullet ((q \bullet r) \bullet s)$ and $(p \bullet (q \bullet r)) \bullet s$. Each arrow is one step of $\mathrm{assoc}$.
 :::
 
-The proof uses induction on two of the four paths. We do induction on $s$ first, since every $\mathrm{assoc}$ in the statement has $s$ or $r \bullet s$ as its last path, and these are the paths on which $\mathrm{assoc}$ computes.
+The proof uses induction on two of the four paths. We do induction on $s$ first. Four of the five $\mathrm{assoc}$ steps have $s$ or $r \bullet s$ as their last path, and $\mathrm{assoc}$ computes when its last path is $\mathrm{refl}$. The fifth step, $\mathrm{assoc}_{p,q,r}$, needs the induction on $r$.
 
 ::: proof
 Fix $p$ and $q$. We prove the statement for all $y$ and $r : x = y$, and for all $z$ and $s : y = z$. For fixed $y$ and $r$, based path induction on $s$ lets us take $z \equiv y$ and $s \equiv \mathrm{refl}_y$.
@@ -76,7 +76,7 @@ Let $x, y, z$ be elements of a type $A$.
 3. By @thm:idty-groupoid there is a path $c : p \bullet p^{-1} = \mathrm{refl}_x$. Then $h \bullet c^{-1} : p \bullet q = p \bullet p^{-1}$, and part 1 gives $q = p^{-1}$.
 :::
 
-The two parts of the proof are not mirror images, and the reason is the definition of $\bullet$. In part 2 the induction makes the path $p$ disappear by computation. In part 1 it leaves $\mathrm{refl} \bullet q$, and $\mathrm{lu}$ has to remove it.
+Parts 1 and 2 of the proof are not mirror images, and the reason is the definition of $\bullet$. In part 2 the induction makes the path $p$ disappear by computation. In part 1 it leaves $\mathrm{refl} \bullet q$, and $\mathrm{lu}$ has to remove it.
 
 ::: check chk:pths-concatenation
 1. Which of these terms compute to a shorter term for a variable path $p : x = y$: $p \bullet \mathrm{refl}_y$, $\mathrm{refl}_x \bullet p$, $(p \bullet \mathrm{refl}_y)^{-1}$?

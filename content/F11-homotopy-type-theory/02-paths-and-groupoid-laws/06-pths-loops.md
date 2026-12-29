@@ -30,7 +30,7 @@ To compose 2-paths side by side we need two operations that put a 2-path next to
 
 ::: definition def:pths-whiskering (Whiskering) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 1. Let $p, q : a = b$, $\alpha : p = q$ and $r : b = c$. The right **whiskering** $\alpha \bullet_r r : p \bullet r = q \bullet r$ is defined by based path induction on $r$, with $\alpha \bullet_r \mathrm{refl}_b := \alpha$.
-2. Let $q : a = b$, $r, s : b = c$ and $\beta : r = s$. The left whiskering $q \bullet_l \beta : q \bullet r = q \bullet s$ is defined by based path induction on $q$, with
+2. Let $q : a = b$, $r, s : b = c$ and $\beta : r = s$. The left whiskering $q \bullet_l \beta : q \bullet r = q \bullet s$ is defined by based path induction on $q$, for all $r$, $s$ and $\beta$, with
 $$\mathrm{refl}_a \bullet_l \beta := (\mathrm{lu}_r \bullet \beta) \bullet \mathrm{lu}_s^{-1}.$$
 :::
 
@@ -93,7 +93,7 @@ for all $a, b, c, d \in X$. Then $e = e'$, the two operations are equal, and the
 First $e = e \ast e = (e \circ e') \ast (e' \circ e) = (e \ast e') \circ (e' \ast e) = e' \circ e' = e'$, by the units and the interchange law. Then $a \ast b = (a \circ e) \ast (e \circ b) = (a \ast e) \circ (e \ast b) = a \circ b$. So the two operations are one operation, and we write it as juxtaposition. Then $ab = (ea)(be) = (eb)(ae) = ba$ by the interchange law with $(a, b, c, d) := (e, a, b, e)$. At last $(ab)c = (ab)(ec) = (ae)(bc) = a(bc)$.
 :::
 
-The proof of @thm:pths-eckmann-hilton has $\bullet$ and $\star$ as the two operations. @exr:pths-interchange proves the interchange law for 2-paths, and @exr:pths-interchange-count counts the pairs of operations on small sets.
+The tie `EckmannHilton.mul_comm` covers only the commutativity, and the same Mathlib file proves the other claims as `EckmannHilton.one`, `EckmannHilton.mul` and `EckmannHilton.mul_assoc`. The proof of @thm:pths-eckmann-hilton has $\bullet$ and $\star$ as the two operations. @exr:pths-interchange proves the interchange law for 2-paths, and @exr:pths-interchange-count counts the pairs of operations on small sets.
 
 ::: check chk:pths-loops
 1. Let $(f, f_0) : (A, a) \to (B, b)$ be pointed with $f_0 \equiv \mathrm{refl}_b$. Compute $\Omega(f)(\mathrm{refl}_a)$.

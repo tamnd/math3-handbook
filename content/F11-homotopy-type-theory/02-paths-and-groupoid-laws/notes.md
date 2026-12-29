@@ -12,4 +12,4 @@ Chapter 3 builds on the homotopies of @sec:pths-action and studies equivalences.
 
 ## Other books
 
-The book of 2013 [@hottbook2013, Sections 2.1 to 2.4, 2.6, 2.7, 2.12 and 2.13] treats the same material, with a concatenation defined by induction on both paths. Rijke [@rijke2025] is an introductory textbook that starts from the dependent type theory of Martin-Löf and has more than 200 exercises.
+The book of 2013 [@hottbook2013, Sections 2.1 to 2.4, 2.6, 2.7, 2.9 and 2.11 to 2.13] treats the same material, with a concatenation defined by induction on both paths. Rijke [@rijke2025] is an introductory textbook that starts from the dependent type theory of Martin-Löf and has more than 200 exercises.

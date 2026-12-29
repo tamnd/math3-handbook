@@ -2,7 +2,7 @@
 title: Paths in sums and in ℕ by codes
 ---
 
-Path induction lets us use a path, but it never shows that a type of paths is empty. For example, it gives no direct proof that $\mathrm{inl}(a) = \mathrm{inr}(b)$ has no element. The way out is to guess the identity type in advance, as a family of "codes" defined by recursion, and to prove that the guess is right. This section sets up the method in a fixed order of steps. Chapters 7, 8 and 10 use the same steps for truncations, the circle and the spheres.
+Path induction lets us use a path, but it does not tell us which paths there are. A family into a universe can show that a path type is empty, as in @prop:mltt-true-false. We want more: a full description of the path type. The method is to guess the identity type in advance, as a family of "codes" defined by recursion, and to prove that the guess is right. This section sets up the method in a fixed order of steps. Chapters 7, 8 and 10 use the same steps for truncations, the circle and the spheres.
 
 ## The method
 
@@ -21,7 +21,7 @@ The encode map is $\mathrm{encode}(x, p) := \mathrm{transport}^{\mathrm{code}}(p
 and concludes with @lem:pths-encode-decode.
 :::
 
-We choose the family, the center and $\mathrm{decode}$; transport then fixes $\mathrm{encode}$.
+We choose the family, the center and $\mathrm{decode}$. Then transport fixes $\mathrm{encode}$.
 
 ::: lemma lem:pths-encode-decode (Encode and decode are inverse) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 For a code family at $a_0$ with (E1) and (E2), the map $\mathrm{encode}(x, -) : (a_0 = x) \to \mathrm{code}(x)$ is an equivalence for each $x : A$, with $\mathrm{decode}(x, -)$ as left and right inverse.
@@ -51,7 +51,7 @@ In the same way, for $b_0 : B$ we have $(\mathrm{inr}(b_0) = \mathrm{inr}(b)) \s
 ::: proof
 We follow the six steps, with $A + B$ in place of $A$ and $\mathrm{inl}(a_0)$ as the base point.
 
-1. Define $\mathrm{code} : A + B \to \mathcal{U}$ by recursion on the sum (@def:mltt-finite-types): $\mathrm{code}(\mathrm{inl}(a)) := (a_0 = a)$ and $\mathrm{code}(\mathrm{inr}(b)) := \mathbf{0}$. Both values lie in $\mathcal{U}$, since $A : \mathcal{U}$.
+1. Define $\mathrm{code} : A + B \to \mathcal{U}$ by recursion on the sum (@sec:mltt-data): $\mathrm{code}(\mathrm{inl}(a)) := (a_0 = a)$ and $\mathrm{code}(\mathrm{inr}(b)) := \mathbf{0}$. Both values lie in $\mathcal{U}$, since $A : \mathcal{U}$.
 2. The center is $c_0 := \mathrm{refl}_{a_0} : \mathrm{code}(\mathrm{inl}(a_0))$.
 3. Define $\mathrm{decode}$ by induction on $x : A + B$. For $x \equiv \mathrm{inl}(a)$ and $c : a_0 = a$, set $\mathrm{decode}(\mathrm{inl}(a), c) := \mathrm{ap}_{\mathrm{inl}}(c)$. For $x \equiv \mathrm{inr}(b)$ we have $c : \mathbf{0}$, and the eliminator of $\mathbf{0}$ gives an element of any type.
 4. (E1) holds by $\mathrm{refl}$: $\mathrm{decode}(\mathrm{inl}(a_0), \mathrm{refl}_{a_0}) \equiv \mathrm{ap}_{\mathrm{inl}}(\mathrm{refl}) \equiv \mathrm{refl}$.
@@ -61,7 +61,7 @@ We follow the six steps, with $A + B$ in place of $A$ and $\mathrm{inl}(a_0)$ as
 The statements for $\mathrm{inr}(b_0)$ follow by the same steps, with the roles of $\mathrm{inl}$ and $\mathrm{inr}$ exchanged.
 :::
 
-By @thm:pths-coproduct, $\mathrm{inl}(a) \ne \mathrm{inr}(b)$, and $\mathrm{ap}_{\mathrm{inl}}$ is an equivalence $(a_0 = a) \simeq (\mathrm{inl}(a_0) = \mathrm{inl}(a))$: it is $\mathrm{decode}$, the inverse of $\mathrm{encode}$.
+By @thm:pths-coproduct, $\mathrm{inl}(a) \ne \mathrm{inr}(b)$, and $\mathrm{ap}_{\mathrm{inl}}$ is an equivalence $(a_0 = a) \simeq (\mathrm{inl}(a_0) = \mathrm{inl}(a))$: it is $\mathrm{decode}$, and $\mathrm{encode}$ is its left and right inverse, with the two paths of the proof of @lem:pths-encode-decode.
 
 ## Paths in the natural numbers
 
@@ -83,11 +83,11 @@ Fix $m$. We apply the method at $a_0 := m$ with the family $\mathrm{code}(m, -)$
 5. (E2) is a path $\mathrm{encode}_m(n, \mathrm{decode}(m, n, c)) = c$ for all $n$ and $c$. We prove it by induction on $m$, with the statement for all $n$ and $c$ as the motive, and inside each case by induction on $n$. For $(0, 0)$ we have $c : \mathbf{1}$, and by induction on $\mathbf{1}$ we take $c \equiv \star$. The left side is $\mathrm{encode}_0(0, \mathrm{refl}_0) \equiv r(0) \equiv \star$. In the mixed cases $c : \mathbf{0}$, and the eliminator of $\mathbf{0}$ proves the goal. For $(\mathrm{succ}(m), \mathrm{succ}(n))$ write $q := \mathrm{decode}(m, n, c) : m = n$. Then
 $$\begin{aligned} \mathrm{encode}_{\mathrm{succ}(m)}(\mathrm{succ}(n), \mathrm{ap}_{\mathrm{succ}}(q)) &\equiv \mathrm{transport}^{\mathrm{code}(\mathrm{succ}(m), -)}(\mathrm{ap}_{\mathrm{succ}}(q), r(m)) \\ &= \mathrm{transport}^{\mathrm{code}(\mathrm{succ}(m), \mathrm{succ}(-))}(q, r(m)) \\ &\equiv \mathrm{transport}^{\mathrm{code}(m, -)}(q, r(m)) \equiv \mathrm{encode}_m(n, q). \end{aligned}$$
 The middle step is part 3 of @prop:pths-transport-laws with $f := \mathrm{succ}$. The next step holds because the two families agree by the last clause of $\mathrm{code}$, under the $\lambda$. The induction hypothesis for $m$ gives $\mathrm{encode}_m(n, q) = c$.
-6. @lem:pths-encode-decode gives $(m = n) \simeq \mathrm{code}(m, n)$. For the special cases, $\mathrm{code}(\mathrm{succ}(m), \mathrm{succ}(n)) \equiv \mathrm{code}(m, n)$ and $\mathrm{code}(0, \mathrm{succ}(n)) \equiv \mathbf{0}$.
+6. @lem:pths-encode-decode gives $(m = n) \simeq \mathrm{code}(m, n)$. For the special cases, $\mathrm{code}(\mathrm{succ}(m), \mathrm{succ}(n)) \equiv \mathrm{code}(m, n)$ and $\mathrm{code}(0, \mathrm{succ}(n)) \equiv \mathbf{0}$. For the first case, go from $\mathrm{succ}(m) = \mathrm{succ}(n)$ to $\mathrm{code}(m, n)$ by $\mathrm{encode}$, and then to $m = n$ by $\mathrm{decode}$. The map back is the $\mathrm{encode}$ of $m = n$, followed by the $\mathrm{decode}$ of $\mathrm{succ}(m) = \mathrm{succ}(n)$. In both composites each pair of $\mathrm{encode}$ and $\mathrm{decode}$ cancels up to a path, so the two maps are inverse to each other.
 :::
 
 ::: example ex:pths-two-three (Codes show that 2 is not 3)
-The code of the pair $(2, 3)$ computes in three steps: $\mathrm{code}(2, 3) \equiv \mathrm{code}(1, 2) \equiv \mathrm{code}(0, 1) \equiv \mathbf{0}$. So $\mathrm{encode}_2(3, -)$ is a function $(2 = 3) \to \mathbf{0}$. A type checker accepts this type because the target reduces. For the pair $(3, 3)$ the code computes to $\mathbf{1}$, so $3 = 3$ is equivalent to $\mathbf{1}$, and every path $3 = 3$ is equal to $\mathrm{refl}_3$.
+The code of the pair $(2, 3)$ computes in three steps: $\mathrm{code}(2, 3) \equiv \mathrm{code}(1, 2) \equiv \mathrm{code}(0, 1) \equiv \mathbf{0}$. So $\mathrm{encode}_2(3, -)$ is a function $(2 = 3) \to \mathbf{0}$. A type checker accepts this type because the target reduces. For the pair $(3, 3)$ the code computes to $\mathbf{1}$, so $3 = 3$ is equivalent to $\mathbf{1}$, and every path $3 = 3$ is equal to $\mathrm{refl}_3$. For $p : 3 = 3$ we have $p = \mathrm{decode}(3, 3, \mathrm{encode}_3(3, p))$, the code $\mathrm{encode}_3(3, p)$ is $\star$ up to a path, and $\mathrm{decode}(3, 3, \star) = \mathrm{refl}_3$ by (E1).
 :::
 
 The same holds for every $n$, since $\mathrm{code}(n, n) \simeq \mathbf{1}$ by induction on $n$. Chapter 5 proves it for every type with decidable equality.
