@@ -1,0 +1,4 @@
+# The labels of figs/A14/a14-stn-opening.py in Vietnamese.
+'$\text{a neighbourhood of } \infty$': '$\text{một lân cận của } \infty$'
+alt:
+  a14-stn-opening: "Bên trái: một biểu đồ các tập sắp thứ tự theo quan hệ bao hàm. Từ dưới lên: tập rỗng; các tập {0}, {1}, {2}; các tập {0, 1}, {0, 2}, {1, 2}; các tập N trừ {2}, N trừ {1}, N trừ {0}; và N ở trên cùng. Các số chẵn đứng dưới biểu đồ, được đánh dấu là không phải một phần tử. Bên phải: các chấm cho 0, 1, 2, 3 và tiếp nữa, càng lúc càng gần một chấm cuối cho vô cực; một dấu ngoặc nhọn trên các chấm từ 3 trở đi và vô cực đánh dấu một lân cận của vô cực."

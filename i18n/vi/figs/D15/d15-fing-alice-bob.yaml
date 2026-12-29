@@ -1,0 +1,8 @@
+# The labels of figs/D15/d15-fing-alice-bob.py in Vietnamese.
+'Alice': 'Alice'
+'Bob': 'Bob'
+'$\text{file of } 10^6 \text{ bits}$': '$\text{tệp gồm } 10^6 \text{ bit}$'
+'$r,\ A(r) \bmod p \quad (\text{at most } 41 + 41 \text{ bits})$': '$r,\ A(r) \bmod p \quad (\text{nhiều nhất } 41 + 41 \text{ bit})$'
+'$\text{equal or not} \quad (1 \text{ bit})$': '$\text{bằng nhau hay không} \quad (1 \text{ bit})$'
+alt:
+  d15-fing-alice-bob: "Hai khung bo góc, Alice ở bên trái và Bob ở bên phải. Mỗi khung nói rằng chủ của nó giữ một tệp gồm 10 mũ 6 bit. Một mũi tên phía trên đi từ Alice tới Bob và mang điểm ngẫu nhiên r cùng giá trị A của r mod p, hai số có nhiều nhất 41 bit. Một mũi tên phía dưới đi ngược lại từ Bob tới Alice và mang một bit, bằng nhau hoặc không bằng nhau."

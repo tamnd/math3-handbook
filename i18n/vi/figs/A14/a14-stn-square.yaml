@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-stn-square.py in Vietnamese.
+alt:
+  a14-stn-square: "Một hình vuông gồm bốn đối tượng. Góc trên bên trái là X, góc trên bên phải là Y, với một mũi tên f từ X tới Y. Góc dưới bên trái là S của Clop X, góc dưới bên phải là S của Clop Y, với một mũi tên ghi ánh xạ đối ngẫu của f ngược. Hai mũi tên thẳng đứng đi xuống, epsilon X bên trái và epsilon Y bên phải."
