@@ -1,0 +1,5 @@
+title: Mixed volumes and Steiner's formula
+budget: 36
+concepts: [parallel-body, mixed-volume, minkowski-first-inequality, mixed-subdivision, mixed-area-measure, steiner-polynomial, quermassintegral, intrinsic-volume, kubota-formula, mixed-discriminant]
+figures: [g26-mixv-cube, g26-mixv-cones, g26-mixv-zonotope, g26-mixv-cells, g26-mixv-newton, g26-mixv-steiner, g26-mixv-shadow]
+sources: [hugweil2011, hugweil2020, mathlib2026, mondal2021, steiner1840, bonnesenfenchel1934, minkowski1896, henkrichtergebertziegler2017]
