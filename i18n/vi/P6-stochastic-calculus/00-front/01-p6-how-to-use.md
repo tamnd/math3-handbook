@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P6-stochastic-calculus/00-front/01-p6-how-to-use.md
-source_hash: "62bc2e10"
+source_hash: "1644fc30"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,6 +118,6 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Cột mốc: các Mục 1.2 đến 1.7, 2.2 đến 2.5, 3.2 đến 3.4, 5.2, 5.3 và 12.2 đến 12.4.
 - Một khóa học một học kỳ: các Chương 1, 2 và 3, và các Mục 4.1 đến 4.5 và 5.1 đến 5.6. Sau đó là các Mục 7.1 đến 7.4, 8.1 đến 8.3 và 12.1 đến 12.4.
 - Lộ trình tới quyển dự kiến C22 Toán tài chính: các Mục 1.1 đến 1.7, các Chương 2 và 3, và các Mục 4.1, 4.2, 4.5 và 5.1 đến 5.6. Sau đó là các Mục 7.1 đến 7.4, 7.7, 8.1 đến 8.3 và 10.1 đến 10.7, và Chương 11.
-- Quá trình khuếch tán và phương trình, cho quyển dự kiến P11 Phương trình đạo hàm riêng ngẫu nhiên và cho bạn đọc của N9: các Mục 1.2 đến 1.7 và 2.2 đến 2.6, và Chương 3. Sau đó là các Mục 4.2, 4.5, 5.1 đến 5.6, 5.8 và 5.9, và các Chương 6 và 12.
+- Quá trình khuếch tán và phương trình, cho quyển dự kiến P11 Phương trình đạo hàm riêng ngẫu nhiên và cho bạn đọc của N9: các Mục 1.2 đến 1.7 và 2.2 đến 2.6, và Chương 3. Sau đó là các Mục 4.2, 4.5 và 5.1 đến 5.9, và các Chương 6 và 12.
 - Lộ trình tới quyển dự kiến P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville: các Mục 1.2 đến 1.7, 2.2 đến 2.5 và 3.2 đến 3.6. Sau đó là các Mục 4.1 đến 4.5, 5.2, 6.1 đến 6.3 và 6.8, và Chương 9.
 - Lộ trình tới quyển dự kiến N35 Trò chơi trường trung bình: các Mục 1.2 đến 1.7, 2.2 đến 2.6 và 3.2 đến 3.5. Sau đó là các Mục 4.5, 5.1 đến 5.4 và 5.6, Chương 10, và các Mục 12.2 đến 12.4.

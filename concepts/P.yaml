@@ -7138,3 +7138,85 @@
     vi: []
   home: P6/11-black-scholes/07-bsm-implied
   prerequisites: [stochastic-differential-equation, implied-volatility]
+# P6 Stochastic Calculus, Chapter 12
+- id: ito-diffusion
+  term:
+    en: Itô diffusion
+    vi: khuếch tán Itô
+  forms:
+    en: [Itô diffusions]
+    vi: []
+  home: P6/12-feynman-kac/02-fkac-generator
+  prerequisites: [stochastic-differential-equation, strong-solution-sde, brownian-motion]
+- id: diffusion-generator
+  term:
+    en: generator of a diffusion
+    vi: toán tử sinh của một quá trình khuếch tán
+  forms:
+    en: [generators of diffusions]
+    vi: []
+  home: P6/12-feynman-kac/02-fkac-generator
+  prerequisites: [ito-diffusion, ito-formula]
+- id: feynman-kac-formula
+  term:
+    en: Feynman-Kac formula
+    vi: công thức Feynman-Kac
+  forms:
+    en: []
+    vi: []
+  home: P6/12-feynman-kac/04-fkac-feynman-kac
+  prerequisites: [diffusion-generator, ito-formula, heat-equation]
+- id: exit-time
+  term:
+    en: exit time
+    vi: thời điểm thoát
+  forms:
+    en: [exit times]
+    vi: []
+  home: P6/12-feynman-kac/06-fkac-dirichlet
+  prerequisites: [stopping-time, ito-diffusion]
+- id: feller-semigroup
+  term:
+    en: Feller semigroup
+    vi: nửa nhóm Feller
+  forms:
+    en: [Feller semigroups]
+    vi: []
+  home: P6/12-feynman-kac/07-fkac-semigroups
+  prerequisites: [ito-diffusion, diffusion-generator]
+- id: transition-density
+  term:
+    en: transition density
+    vi: mật độ chuyển tiếp
+  forms:
+    en: [transition densities]
+    vi: []
+  home: P6/12-feynman-kac/07-fkac-semigroups
+  prerequisites: [ito-diffusion, density]
+- id: langevin-diffusion
+  term:
+    en: Langevin diffusion
+    vi: khuếch tán Langevin
+  forms:
+    en: [Langevin diffusions]
+    vi: []
+  home: P6/12-feynman-kac/08-fkac-invariant
+  prerequisites: [ito-diffusion, gradient]
+- id: time-reversal-diffusion
+  term:
+    en: time reversal of a diffusion
+    vi: phép đảo thời gian của một quá trình khuếch tán
+  forms:
+    en: []
+    vi: []
+  home: P6/12-feynman-kac/08-fkac-invariant
+  prerequisites: [ito-diffusion, transition-density, weak-solution-sde]
+- id: score-based-diffusion-model
+  term:
+    en: score-based diffusion model
+    vi: mô hình khuếch tán dựa trên hàm điểm
+  forms:
+    en: [score-based diffusion models]
+    vi: []
+  home: P6/12-feynman-kac/08-fkac-invariant
+  prerequisites: [time-reversal-diffusion, ornstein-uhlenbeck-process]

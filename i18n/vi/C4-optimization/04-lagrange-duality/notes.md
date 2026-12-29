@@ -1,14 +1,14 @@
 ---
 title: "Ghi chú"
 source: content/C4-optimization/04-lagrange-duality/notes.md
-source_hash: "f813ed53"
+source_hash: "8109cc6b"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-J. Lagrange dùng các nhân tử của các phương trình trong cơ học của ông [@lagrange1788], và bài toán đối ngẫu nảy sinh từ chúng muộn hơn nhiều. J. von Neumann chứng minh định lý minimax cho trò chơi năm 1928 [@vonneumann1928a], và đối ngẫu của quy hoạch tuyến tính ra đời từ các cuộc trao đổi của ông với G. Dantzig năm 1947. W. Fenchel định nghĩa liên hợp và chứng minh định lý đối ngẫu cho $f + g$ năm 1949 [@fenchel1949]. R. T. Rockafellar xây dựng giải tích lồi dựa trên các liên hợp và hàm giá trị tối ưu, và cuốn sách của ông biến các nhiễu thành cách chuẩn để suy ra bài toán đối ngẫu [@rockafellar1970]. E. T. Jaynes đề xuất entropy cực đại như một quy tắc suy luận năm 1957 [@jaynes1957]. B. Boser, I. Guyon và V. Vapnik dùng hạt nhân cho dải rộng nhất năm 1992, C. Cortes và V. Vapnik thêm lề mềm năm 1995 [@cortes1995], và J. Platt đưa ra phương pháp theo từng cặp cho bài toán đối ngẫu của nó [@platt1998].
+J. Lagrange dùng các nhân tử của các phương trình trong cơ học của ông [@lagrange1788], và bài toán đối ngẫu nảy sinh từ chúng muộn hơn nhiều. J. von Neumann chứng minh định lý minimax cho trò chơi năm 1928 [@vonneumann1928a], và đối ngẫu của quy hoạch tuyến tính ra đời từ các cuộc trao đổi của ông với G. Dantzig năm 1947. W. Fenchel định nghĩa hàm liên hợp năm 1949 và chứng minh rằng liên hợp của liên hợp cho lại hàm lồi đóng ban đầu [@fenchel1949]. Đối ngẫu cho $f + g$ có trong bản ghi các bài giảng năm 1951 của ông ở Princeton [@fenchel1953]. R. T. Rockafellar xây dựng giải tích lồi dựa trên các liên hợp và hàm giá trị tối ưu, và cuốn sách của ông biến các nhiễu thành cách chuẩn để suy ra bài toán đối ngẫu [@rockafellar1970]. E. T. Jaynes đề xuất entropy cực đại như một quy tắc suy luận năm 1957 [@jaynes1957]. B. Boser, I. Guyon và V. Vapnik dùng hạt nhân cho dải rộng nhất năm 1992, C. Cortes và V. Vapnik thêm lề mềm năm 1995 [@cortes1995], và J. Platt đưa ra phương pháp theo từng cặp cho bài toán đối ngẫu của nó [@platt1998].
 
 ## Đi tiếp từ đây
 

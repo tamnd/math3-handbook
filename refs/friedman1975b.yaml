@@ -1,0 +1,10 @@
+key: friedman1975b
+type: book
+authors: [Avner Friedman]
+title: "Stochastic Differential Equations and Applications, Volume 1"
+publisher: Academic Press
+address: New York
+year: 1975
+isbn: 978-0-12-268201-8
+open: false
+note: Chapter 5 shows that the mean of a function of a diffusion with smooth coefficients is smooth in the start point and solves the backward equation, and the book treats the Feynman-Kac formula and the Dirichlet problem.
