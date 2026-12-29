@@ -4,10 +4,6 @@ title: A pattern in a table
 
 @fig:freu-table shows the groups $\pi_k(S^n)$ for $k \le 8$ and $n \le 6$. A few of them come from Chapters 8 and 9 and from this chapter. Most of them are classical facts about spaces, which we cite from Toda [@toda1962] and check against a second source [@hottbook2013, Table 8.1]. This book proves none of these cited entries.
 
-::: figure fig:freu-table {fig=f11-freu-table width=0.85}
-The groups $\pi_k(S^n)$ for $1 \le k \le 8$ and $1 \le n \le 6$. Below the diagonal $k = n$ all groups are $0$. Each diagonal stripe holds one stem $k - n$. The shaded places satisfy $k \le 2n - 2$, and there the group is equal to the next group down the stripe, when the table has it.
-:::
-
 Read the table along the stripes from top left to bottom right. One step down and one step to the right changes $(n, k)$ to $(n + 1, k + 1)$, so it keeps the stem $s := k - n$. The diagonal $s = 0$ holds $\mathbb{Z}$ at each place. The stripe $s = 1$ holds $0$, $\mathbb{Z}$, and then $\mathbb{Z}/2$ at each later place. The stripe $s = 3$ holds $0$, $\mathbb{Z}/2$, $\mathbb{Z}/12$, $\mathbb{Z} \times \mathbb{Z}/12$, and then $\mathbb{Z}/24$. Each stripe changes for a while and then stays the same, as far as the table goes.
 
 Where does a stripe settle? Mark the last change on each stripe. On the stripe $s = 1$ the last change is from $n = 2$ to $n = 3$, and on the stripe $s = 3$ it is from $n = 4$ to $n = 5$. In both cases the groups agree from $n = s + 2$ on, that is, for $k \le 2n - 2$. The Go program of @exr:freu-stable-table finds the change places in the data, and no stripe of the table breaks this rule.

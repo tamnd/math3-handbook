@@ -29,7 +29,7 @@ and a surjection for $k = 2n + 1$. Based path induction does not apply here, bec
 ::: example ex:freu-circle (The circle)
 Take $X := S^1$, pointed at $\mathrm{base}$. It is $0$-connected by @ex:trnc-circle-truncations, so the theorem gives a $0$-connected map $\sigma : S^1 \to \Omega \Sigma S^1$, and $\Sigma S^1 \equiv S^2$ by @def:hits-spheres. By part 2 of @prop:hfib-connected-map with $n = 0$, the homomorphism $\pi_1(\sigma) : \pi_1(S^1) \to \pi_2(S^2)$ is surjective. The groups agree with those of @prop:scir-groups, as @sec:freu-suspension shows.
 
-Both groups are isomorphic to $\mathbb{Z}$, by @cor:scir-circle-groups and @cor:hfib-sphere-groups. A surjective homomorphism $h : \mathbb{Z} \to \mathbb{Z}$ is multiplication by $h(1)$, and its image contains $1$ only if $h(1) = \pm 1$. So $\pi_1(\sigma)$ is an isomorphism. The theorem alone gives the surjection, and Chapter 9 gives the rest.
+Both groups are isomorphic to $\mathbb{Z}$, by @cor:scir-circle-groups and @cor:hfib-sphere-groups. A surjective homomorphism $h : \mathbb{Z} \to \mathbb{Z}$ is multiplication by $h(1)$, and its image contains $1$ only if $h(1) = \pm 1$. So $\pi_1(\sigma)$ is an isomorphism. The theorem gives only the surjection, and Chapter 9 gives the rest.
 
 The bound $2n = 0$ cannot be raised here. If $\sigma$ were $1$-connected, then $\pi_2(\sigma) : \pi_2(S^1) \to \pi_3(S^2)$ would be surjective. But $\pi_2(S^1)$ is trivial by @cor:scir-circle-groups, and $\pi_3(S^2) \cong \mathbb{Z}$ by @cor:freu-dimension, whose proof does not use this example.
 :::
