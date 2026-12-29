@@ -10,7 +10,8 @@ chapters:
   - 02-influences
   - 03-degree-and-sensitivity
   - 04-noise-stability
+  - 05-testing-and-learning
 source: content/D9-boolean-functions/volume.yaml
-source_hash: "50f859a7"
+source_hash: "b2e96b9d"
 translator: agent
 reviewed_by: ""
