@@ -2795,6 +2795,10 @@ symbols:
     meaning: infinity, in the limit of a sequence that tends to infinity; not a real number
     concept: tends-to-infinity
     volume: N1
+    local:
+      - scope: G24/11-poles-polars
+        meaning: the point at infinity of a line, a way of speaking in a cross ratio
+        concept: point-at-infinity
   # N1 Calculus, Chapter 3
   - latex: 'e'
     meaning: Euler's number, the limit of (1 + 1/n)^n, about 2.71828
@@ -12802,6 +12806,8 @@ symbols:
         meaning: 'the action of a loop x, the integral of \lambda along x minus the integral of K(x(t)), as \Phi(x)'
       - scope: N24/11-index-theorems
         meaning: 'the operator \mathcal{F}^{-1}U from H^2 onto L^2(0, \infty)'
+      - scope: G24/10-circle-inversion
+        meaning: 'the inversion at A with k^2 = bc, followed by the reflection in the bisector of the angle A'
       - scope: F10/04-giraud
         meaning: the functor X -> \mathcal{E}(-, X) from a topos into sheaves on the site of a generating set
   - latex: 'N_{.}'
@@ -21166,6 +21172,9 @@ symbols:
     meaning: 'the first closure of a polyhedron P, given by its Chvátal-Gomory cuts'
     concept: chvatal-gomory-cut
     volume: C7
+    local:
+      - scope: G24/10-circle-inversion
+        meaning: 'the image of the point P under an inversion'
   - latex: 'N_B'
     meaning: 'the matrix with a row for each vertex and a column for each arc in B'
     volume: C7

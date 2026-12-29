@@ -7224,8 +7224,15 @@ Terms that the plan homes, by chapter, with the other words that recur.
 | 9 | balance point; centre of gravity (mechanics) | điểm thăng bằng; khối tâm |
 | 9 | synthetic proof | chứng minh bằng hình học thuần túy (S16: chứng minh tổng hợp) |
 | 10 | centre and radius of inversion; inverse point; Steiner chain; arbelos | tâm và bán kính nghịch đảo (không dùng "cực", vì từ đó chỉ pole của Chương 11); điểm nghịch đảo; chuỗi Steiner; hình arbelos |
+| 10 | circle of inversion; inverse of A in ω; two inverse points | đường tròn nghịch đảo; điểm nghịch đảo của A đối với ω (dạng dài: khi lấy ω làm đường tròn nghịch đảo); hai điểm nghịch đảo của nhau |
+| 10 | fixed point; fixed line or circle | điểm đứng yên (được giữ nguyên); biến thành chính nó, là ảnh của chính nó |
+| 10 | twice is once; with O removed; curve | hai lần như không (chỉ là câu dễ nhớ), trong lời văn: mọi điểm trở về chỗ cũ; bỏ đi điểm O; đường cong |
+| 10 | closed chain; closes after m rounds; neighbouring circles; kind of tangency | chuỗi khép kín; khép kín sau đúng m vòng; hai đường tròn cạnh nhau; kiểu tiếp xúc |
 | 11 | pencil of lines; perspectivity; pole; polar; Apollonius circle; harmonic quadrilateral | chùm đường thẳng; phép phối cảnh; cực; đường đối cực; đường tròn Apollonius; tứ giác điều hòa |
 | 11 | Brocard's theorem; butterfly theorem; La Hire's theorem | định lý Brocard; định lý con bướm; định lý La Hire |
+| 11 | cross ratio; harmonic range; harmonic pencil; harmonic points on a circle | tỉ số kép; hàng điểm điều hòa; chùm đường thẳng điều hòa; bốn điểm điều hòa trên Γ |
+| 11 | harmonic conjugate; harmonic mean; point at infinity | điểm liên hợp điều hòa; trung bình điều hòa; điểm ở vô cực (một cách nói, không viết "vô tận") |
+| 11 | self-polar triangle; diagonal points; test with sides; with a ruler only | tam giác tự đối cực; điểm chéo; tiêu chuẩn khác phía; chỉ bằng thước thẳng (không chia vạch) |
 | 12 | Pascal's theorem; Brianchon's theorem; Feuerbach's theorem; Feuerbach point | định lý Pascal; định lý Brianchon; định lý Feuerbach; điểm Feuerbach |
 
 ### 5.54 Convex analysis (C17)
