@@ -25,13 +25,15 @@ The program below finds the same numbers in another way. It computes the volumes
 // corner at 0 cut off by the plane x + y + z = c, for 0 < c <= 1.
 func CutCube(c float64) (Q, L [][3]float64) {
     for i := 0; i < 8; i++ {
-        p := [3]float64{float64(i & 1), float64(i >> 1 & 1), float64(i >> 2 & 1)}
+        x, y, z := float64(i&1), float64(i>>1&1), float64(i>>2&1)
+        p := [3]float64{x, y, z}
         Q = append(Q, p)
         if i != 0 {
             L = append(L, p)
         }
     }
-    L = append(L, [3]float64{c, 0, 0}, [3]float64{0, c, 0}, [3]float64{0, 0, c})
+    L = append(L, [3]float64{c, 0, 0}, [3]float64{0, c, 0})
+    L = append(L, [3]float64{0, 0, c})
     return Q, L
 }
 
@@ -42,14 +44,19 @@ func MixedVolumes3(K, L [][3]float64) (vKKL, vKLL float64) {
         var S [][3]float64
         for _, p := range K {
             for _, q := range L {
-                S = append(S, [3]float64{a*p[0] + b*q[0], a*p[1] + b*q[1], a*p[2] + b*q[2]})
+                var v [3]float64
+                for k := range v {
+                    v[k] = a*p[k] + b*q[k]
+                }
+                S = append(S, v)
             }
         }
         return S
     }
     vK, vL := HullVolume3(K), HullVolume3(L)
-    s := HullVolume3(sum(1, 1)) - vK - vL   // 3B + 3C
-    r := HullVolume3(sum(2, 1)) - 8*vK - vL // 12B + 6C
+    // With B = V(K, K, L) and C = V(K, L, L): s = 3B + 3C, r = 12B + 6C.
+    s := HullVolume3(sum(1, 1)) - vK - vL
+    r := HullVolume3(sum(2, 1)) - 8*vK - vL
     vKKL = (r - 2*s) / 6
     vKLL = s/3 - vKKL
     return vKKL, vKLL
