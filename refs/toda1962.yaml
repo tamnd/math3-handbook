@@ -1,0 +1,11 @@
+key: toda1962
+type: book
+authors: [Hiroshi Toda]
+title: Composition Methods in Homotopy Groups of Spheres
+publisher: Princeton University Press
+series: Annals of Mathematics Studies 49
+year: 1962
+isbn: 978-1-4008-8262-5
+doi: 10.1515/9781400882625
+open: false
+note: Computes the groups π_{n+k}(S^n) for small stems k by composition methods. Its tables are the source of the classical groups in the table of Chapter 10 of F11.
