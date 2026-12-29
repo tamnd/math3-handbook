@@ -82,7 +82,7 @@ Ngược lại, cho $v = \sum_j \lambda_j v_j$ là một tổ hợp lồi của 
 ## Những gì định lý cho ta
 
 ::: corollary cor:pltp-operations (Các phép toán trên đa diện lồi) {lean="none: Mathlib không có định lý của Minkowski và Weyl"}
-Cho $P \subseteq \mathbb{R}^n$ và $Q \subseteq \mathbb{R}^k$ là các đa diện lồi. Khi đó các tập sau là đa diện lồi: $P \cap P'$ với một đa diện lồi $P' \subseteq \mathbb{R}^n$, $P \cap L$ với một không gian con afin $L$, ảnh $MP + c$ với một ma trận $M$ cỡ $k \times n$ và $c \in \mathbb{R}^k$, tổng $P + P'$ và tích $P \times Q$.
+Cho $P \subseteq \mathbb{R}^n$, $P' \subseteq \mathbb{R}^n$ và $Q \subseteq \mathbb{R}^k$ là các đa diện lồi. Cho $L$ là một không gian con afin, $M$ là một ma trận cỡ $k \times n$, và $c \in \mathbb{R}^k$. Khi đó các tập sau là đa diện lồi: $P \cap P'$, $P \cap L$, ảnh $MP + c$, tổng $P + P'$ và tích $P \times Q$.
 :::
 
 ::: proof
