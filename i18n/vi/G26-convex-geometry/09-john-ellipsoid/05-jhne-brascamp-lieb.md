@@ -84,11 +84,11 @@ Các hàm dưới dấu tích phân tăng theo $N$, và giới hạn của chún
 Ánh xạ $T$ của bước 1 cho $f(t) = e^{-t}$ trên $J = (0, \infty)$. Trên: mật độ $f$. Dưới: mật độ Gauss $e^{-\pi s^2}$. Điểm $t$ đi đến điểm $T(t)$ có cùng diện tích ở bên trái nó; hình vẽ cho thấy điều này với $t = 0.5$ và $t = 1.5$.
 :::
 
-Với $n = 1$ và mọi $u_i = 1$, điều kiện trở thành $\sum_i c_i = 1$, và định lý là bất đẳng thức Hölder (@exr:jhne-holder). Trong mặt phẳng, ba vectơ đơn vị $u_i$ cách nhau các góc $2\pi/3$ với $c_i = 2/3$ thỏa điều kiện, như trong Mục 9.1. Với $f_i = e^{-\pi t^2}$, định lý xảy ra dấu bằng, nên hằng số $1$ trong @eq:jhne-bl là tốt nhất. @exr:jhne-three-directions biến trường hợp này thành một bất đẳng thức tốt nhất cho tích chập.
+Với $n = 1$ và mọi $u_i = 1$, điều kiện trở thành $\sum_i c_i = 1$, và định lý là bất đẳng thức Hölder (@exr:jhne-holder). Trong mặt phẳng, ba vectơ đơn vị $u_i$ cách nhau các góc $2\pi/3$ với $c_i = 2/3$ thỏa điều kiện, như trong Mục 9.1. Với $f_i = e^{-\pi t^2}$, dấu bằng xảy ra trong định lý, nên hằng số $1$ trong @eq:jhne-bl là tốt nhất. @exr:jhne-three-directions biến trường hợp này thành một bất đẳng thức tốt nhất cho tích chập.
 
 ::: check chk:jhne-brascamp-lieb
 
 1. Kiểm tra @eq:jhne-cauchy-binet với $n = 1$.
 2. Tính $\sum_{I \ni 1} w_I$ cho phân tích của hình lập phương với $n = 2$: $u = \pm e_1, \pm e_2$, mọi $c_i = 1/2$.
-3. Vì sao @thm:jhne-brascamp-lieb cho một cơ sở trực chuẩn $u_i = e_i$, $c_i = 1$, suy ra từ định lý Tonelli?
+3. Vì sao, với một cơ sở trực chuẩn $u_i = e_i$ và $c_i = 1$, @thm:jhne-brascamp-lieb suy ra từ định lý Tonelli?
 :::
