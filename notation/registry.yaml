@@ -918,6 +918,8 @@ symbols:
         meaning: 'the inside of the ellipse with the foci 1 and -1 whose half axes have the sum \rho, as E_\rho'
       - scope: N24/11-index-theorems
         meaning: 'the projection of H^2 onto the constants, as E_0, or the operator that sends z^k to z^j, as E_{jk}'
+      - scope: G26/07-alexandrov-fenchel
+        meaning: 'the matrix e_i e_i^T with the entry 1 in place (i, i) and 0 elsewhere, as E_i'
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -1358,6 +1360,8 @@ symbols:
       - scope: A15/06-frobenius-groups
         meaning: 'a complement of a Frobenius group'
         concept: frobenius-complement
+      - scope: G26/07-alexandrov-fenchel
+        meaning: 'the open cone of the vectors h(K) of the polytopes K of a class'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -3709,6 +3713,8 @@ symbols:
       - scope: N24/12-numerical-methods
         meaning: 'the operator of a quadrature rule in place of the integral operator K, as K_n'
         concept: nystrom-method
+      - scope: G26/07-alexandrov-fenchel
+        meaning: 'the section t_z = s of the order polytope of a poset, as K_s'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -5878,6 +5884,8 @@ symbols:
         meaning: 'the Thompson subgroup of a p-group P'
       - scope: P6/10-stochastic-control
         meaning: 'the mean cost of a control u from the time t and the state x, as J(t, x; u)'
+      - scope: G26/07-alexandrov-fenchel
+        meaning: 'the set of the neighbours of facet i of a simple polytope, as J(i)'
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -7273,6 +7281,8 @@ symbols:
         meaning: 'the binary entropy function, the entropy in bits of a law with the two chances p and 1 - p, as h(p)'
       - scope: C7/04-flows-cuts
         meaning: 'the height of a vertex v in the push-relabel algorithm, as h(v)'
+      - scope: G26/07-alexandrov-fenchel
+        meaning: 'the vector of facet numbers (h_K(u_1), ..., h_K(u_m)) of a polytope K of a class, as h(K)'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -8841,6 +8851,8 @@ symbols:
         meaning: 'the left shift of a function on a group, (L_s\varphi)(g) = \varphi(sg)'
       - scope: F14/12-deligne-theorem
         meaning: 'the image of the Jordan block J_j in the Verlinde category, as L_j'
+      - scope: G26/07-alexandrov-fenchel
+        meaning: 'the linear map from the facet numbers of K to the facet numbers of the projected facet F_i(K) in u_i^\perp, as L_i'
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -9647,6 +9659,8 @@ symbols:
         meaning: the Carleson operator, the maximal partial sum of a Fourier series
       - scope: F9/11-descriptive-determinacy
         meaning: 'the Cantor space 2^\omega of the sequences of bits'
+      - scope: G26/07-alexandrov-fenchel
+        meaning: 'the class of a simple polytope P_0, the polytopes strongly isomorphic to P_0'
   - latex: '\mathrm{N}_0'
     meaning: the least reducibility candidate, the strongly normalizing terms with no reduction that ends in an abstraction
     concept: reducibility-candidate
@@ -10561,6 +10575,8 @@ symbols:
         meaning: 'the handlebody V_g of genus g, a 0-handle with g 1-handles'
       - scope: P6/11-black-scholes
         meaning: 'the value of a self-financing portfolio at the time t, as V_t'
+      - scope: G26/07-alexandrov-fenchel
+        meaning: 'the mixed volume in u_i^\perp of the class of the projected facets F_i, as V_i'
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -12664,6 +12680,8 @@ symbols:
         meaning: 'the multiplicities N_{ij}^l of irreducible representations in a tensor product, and their matrices N_i'
       - scope: N24/09-wiener-hopf
         meaning: 'the space of the functions P(x)e^{-x} with polynomials P of degree less than n, as N_n'
+      - scope: G26/07-alexandrov-fenchel
+        meaning: 'the number of linear extensions of a poset with the fixed element z in place i, as N_i'
   - latex: '. \ast_{.} .'
     meaning: the amalgamated free product G_1 *_H G_2 of two groups over H
     concept: amalgamated-free-product
@@ -21929,10 +21947,20 @@ symbols:
   - latex: '\operatorname{per}(K)'
     meaning: 'the perimeter of a plane convex body K'
     volume: G26
+    local:
+      - scope: G26/07-alexandrov-fenchel
+        meaning: 'the permanent of the matrix with the rows b_1, ..., b_k, as per(b_1, ..., b_k)'
   # G26 Convex Geometry, Chapter 5
   - latex: 'K - K'
     meaning: 'the difference body of a convex body K, the set of the differences x - y with x, y in K'
     concept: difference-body
+    volume: G26
+  # G26 Convex Geometry, Chapter 7
+  - latex: '\langle ., . \rangle_p'
+    meaning: 'the weighted inner product, the sum of the p_i x_i y_i with weights p_i > 0'
+    volume: G26
+  - latex: 'A^{(.)}'
+    meaning: 'the matrix A without row i and column i, as A^{(i)}'
     volume: G26
   # D9 Boolean Functions, Chapter 1
   - latex: '\{-1, 1\}^n'
