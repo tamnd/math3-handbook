@@ -18,7 +18,7 @@ Cho $X_1, X_2, \dots$ độc lập với phân phối $\pi$. *Ước lượng th
 
 Đây là [[monte-carlo-estimator|ước lượng Monte Carlo]] của P1 (@def:monte-carlo-estimator), với $h = f$ và $X \sim \pi$. P1 đòi $\pi(f^2) < \infty$ ngay từ đầu; ở đây ta chỉ đòi $\pi(\lvert f \rvert) < \infty$, và ta thêm mômen bậc hai khi một phát biểu cần đến nó. Một tích phân $\int_A g(x) \, dx$ trên một tập $A$ có thể tích hữu hạn $\lvert A \rvert$ có dạng này, với $\pi$ là phân phối đều trên $A$ và $f = \lvert A \rvert g$. Trong @sec:mcin-opening, $A$ là hình vuông đơn vị và $f$ là hàm chỉ thị của phần tư hình tròn.
 
-P1 đã chứng minh các sự kiện chính cho $f \in L^2(\pi)$ (@thm:monte-carlo-error): ước lượng không chệch, phương sai của nó là $\sigma^2/n$, và sai số chia cho $\sigma/\sqrt{n}$ tiến tới một phân phối chuẩn. Kết quả tiếp theo nói rằng mômen bậc nhất đủ cho sự hội tụ.
+P1 đã chứng minh các kết quả chính cho $f \in L^2(\pi)$ (@thm:monte-carlo-error): ước lượng không chệch, phương sai của nó là $\sigma^2/n$, và sai số chia cho $\sigma/\sqrt{n}$ tiến tới một phân phối chuẩn. Kết quả tiếp theo nói rằng mômen bậc nhất đủ cho sự hội tụ.
 
 ::: proposition prop:mcin-consistency (Tính vững và phương sai của ước lượng thô) {lean="none: part 1 is ProbabilityTheory.strong_law_ae and part 2 is ProbabilityTheory.IndepFun.variance_sum; the statement for the estimator is not in Mathlib"}
 Cho $\theta = \pi(f)$ và $\hat{\theta}_n$ như trong @def:mcin-integration-problem.
@@ -34,7 +34,7 @@ Cho $\theta = \pi(f)$ và $\hat{\theta}_n$ như trong @def:mcin-integration-prob
 2. Bây giờ $\mathbb{E} Y_1^2 = \pi(f^2) < \infty$, nên $\operatorname{Var} Y_1 = \pi(f^2) - \theta^2 = \sigma^2$. Theo tính tuyến tính, $\mathbb{E} \hat{\theta}_n = \theta$, nên sai số bình phương trung bình bằng phương sai. Phương sai của một tổng các biến độc lập là tổng các phương sai (@thm:variance-of-sum), nên $\operatorname{Var} \sum_{i \le n} Y_i = n \sigma^2$ và $\operatorname{Var} \hat{\theta}_n = n\sigma^2/n^2 = \sigma^2/n$.
 :::
 
-Căn sai số bình phương trung bình là $\sigma/\sqrt{n}$, [[standard-error|sai số chuẩn]] của ước lượng. Số chiều của $E$ chỉ đi vào qua $\sigma$. Đây là câu trả lời đầu tiên cho câu hỏi của @sec:mcin-opening. Với hàm dưới dấu tích phân @eq:mcin-exp-product, $\sigma_d^2 = (\pi(f_1^2))^d - 1$ với thừa số một biến $f_1(t) = e^t/(e - 1)$, vì các thừa số độc lập dưới phân phối đều. Điều này cho $\sigma_d^2 = 1.081977^d - 1$, hằng số của bảng trong @sec:mcin-opening.
+Căn sai số bình phương trung bình là $\sigma/\sqrt{n}$, [[standard-error|sai số chuẩn]] của ước lượng. Số chiều của $E$ chỉ ảnh hưởng qua $\sigma$. Đây là câu trả lời đầu tiên cho câu hỏi của @sec:mcin-opening. Với hàm dưới dấu tích phân @eq:mcin-exp-product, $\sigma_d^2 = (\pi(f_1^2))^d - 1$ với thừa số một biến $f_1(t) = e^t/(e - 1)$, vì các thừa số độc lập dưới phân phối đều. Điều này cho $\sigma_d^2 = 1.081977^d - 1$, hằng số của bảng trong @sec:mcin-opening.
 
 ## Một kỳ vọng không có phương sai
 
@@ -51,7 +51,7 @@ Vậy $\hat{\theta}_n \to 4$ hầu chắc chắn, nhưng $\sigma^2 = \infty$, v�
 
 Sai số giảm như $n^{-1/4}$, không phải như $n^{-1/2}$. Đây là một lý do trực quan. Điểm nhỏ nhất trong $n$ điểm đều có cỡ $1/n$, nên giá trị lớn nhất của $f$ có cỡ $n^{3/4}$. Riêng giá trị này đã làm trung bình dịch đi $n^{3/4}/n = n^{-1/4}$. Một điểm hiếm duy nhất điều khiển sai số.
 
-Tệ hơn, khoảng thông thường thất bại. Khoảng $\hat{\theta}_n \pm 1.96 s_n/\sqrt{n}$ dùng phương sai mẫu $s_n^2$ của @def:monte-carlo-estimator. Trong 10000 lần chạy với các hạt giống $(36, r)$, nó chứa giá trị 4 trong tỉ lệ $0.49$, $0.59$, $0.62$ và $0.65$ các lần chạy với $n = 10$, $10^2$, $10^3$ và $10^4$. Các số này còn xa $0.95$. Trong gần như mọi lần trượt, cả khoảng nằm dưới 4. Phần lớn các mẫu bỏ lỡ các giá trị lớn hiếm gặp, nên cả $\hat{\theta}_n$ và $s_n$ đều ra quá nhỏ.
+Tệ hơn, khoảng thông thường thất bại. Khoảng $\hat{\theta}_n \pm 1.96 s_n/\sqrt{n}$ dùng phương sai mẫu $s_n^2$ của @def:monte-carlo-estimator. Trong 10000 lần chạy với các hạt giống $(36, r)$, tỉ lệ các lần chạy mà khoảng chứa giá trị 4 là $0.49$, $0.59$, $0.62$ và $0.65$ với $n = 10$, $10^2$, $10^3$ và $10^4$. Các số này còn xa $0.95$. Trong gần như mọi lần trượt, cả khoảng nằm dưới 4. Phần lớn các mẫu bỏ lỡ các giá trị lớn hiếm gặp, nên cả $\hat{\theta}_n$ và $s_n$ đều ra quá nhỏ.
 
 Một lần chạy cho thấy dấu hiệu cảnh báo. Với hạt giống $(35, 0)$, chương trình tìm được $s_n = 6.4$, $21.6$ và $159.1$ với $n = 10^2$, $10^4$ và $10^6$. Một độ lệch chuẩn mẫu cứ tăng mãi theo $n$ gợi ý rằng $\sigma = \infty$.
 

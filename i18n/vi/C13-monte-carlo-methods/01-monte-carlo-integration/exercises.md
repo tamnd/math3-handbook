@@ -49,13 +49,13 @@ Chứng minh @eq:mcin-relative-error. Sau đó chỉ ra rằng $\mathbb{P}(\text
 ::: exercise exr:mcin-one-dimension {level=2}
 Cho $d = 1$.
 
-1. Chỉ ra rằng các hàm lều của @thm:mcin-bakhvalov-lower cho chặn $1/(16n)$.
+1. Chỉ ra rằng các hàm lều của @thm:mcin-bakhvalov-lower cho cận $1/(16n)$.
 2. Cho $x_1, \dots, x_n$ là các nút của một quy tắc, và gọi $g(x)$ là khoảng cách từ $x$ tới nút gần nhất. Chỉ ra rằng $g \in F_1$ và $\int_0^1 g \ge 1/(4n)$, nên $e(Q, F_1) \ge 1/(4n)$.
 3. Chỉ ra rằng công thức trung điểm với các nút $(2i - 1)/(2n)$ và các trọng số $1/n$ có $e(Q, F_1) \le 1/(4n)$.
 :::
 
 ::: exercise exr:mcin-t3-coverage {level=2 compute=true}
-Rút phân phối Student $t_3$ dưới dạng $Z/\sqrt{(G_1^2 + G_2^2 + G_3^2)/3}$ từ bốn số chuẩn tắc. Dùng `Welford` và `Interval` của examples/C13/mcint để ước lượng độ phủ của khoảng 95% cho kỳ vọng 0 tại $n = 10$, $100$ và $1000$, mỗi trường hợp với ít nhất $2 \cdot 10^4$ lần chạy có hạt giống. Định lý nào trong @thm:mcin-clt-interval và @prop:mcin-berry-esseen áp dụng được?
+Rút phân phối Student $t_3$ dưới dạng $Z/\sqrt{(G_1^2 + G_2^2 + G_3^2)/3}$ từ bốn số chuẩn tắc. Dùng `Welford` và `Interval` của examples/C13/mcint để ước lượng độ phủ của khoảng 95% cho kỳ vọng 0 tại $n = 10$, $100$ và $1000$, mỗi trường hợp với ít nhất $2 \cdot 10^4$ lần chạy có hạt giống. Kết quả nào trong @thm:mcin-clt-interval và @prop:mcin-berry-esseen áp dụng được?
 :::
 
 ::: exercise exr:mcin-midpoint-lipschitz {level=3}

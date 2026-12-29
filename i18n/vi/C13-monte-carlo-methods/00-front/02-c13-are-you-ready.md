@@ -14,9 +14,9 @@ Nếu bạn làm đúng 12 câu trở lên, hãy bắt đầu với Chương 1. 
 
 Các câu 1 đến 4 dùng một xích trên các trạng thái $0, 1, 2, \ldots$. Từ một trạng thái $k \ge 1$, xích chuyển tới $k + 1$ với xác suất $\frac13$ và tới $k - 1$ với xác suất $\frac23$. Từ trạng thái 0, xích chuyển tới 1 với xác suất $\frac13$ và ở lại 0 với xác suất $\frac23$.
 
-1. Hãy tìm phân phối bất biến $\pi$ của xích này. Đây là một xích sinh tử.
+1. Hãy tìm phân phối dừng $\pi$ của xích này. Đây là một xích sinh tử.
 2. Xích xuất phát tại 0. Hãy tìm giới hạn hầu chắc chắn của tỉ lệ các thời điểm $n < N$ có $X_n = 0$, khi $N \to \infty$. Hãy tìm giới hạn hầu chắc chắn của $\frac1N \sum_{n < N} X_n$. Định lý nào cho các giới hạn này?
-3. Dùng tiêu chuẩn Foster với hàm $V(k) = k$ và tập $F = \{0\}$ để chỉ ra rằng xích hồi quy dương. Chứng minh cho chặn nào cho thời gian trung bình để tới 0 từ $k$?
+3. Dùng tiêu chuẩn Foster với hàm $V(k) = k$ và tập $F = \{0\}$ để chỉ ra rằng xích hồi quy dương. Phép chứng minh cho ta cận nào cho thời gian trung bình để tới 0 từ $k$?
 4. Hãy tìm thời gian quay lại trung bình $m_0$ về trạng thái 0 bằng công thức Kac. Kiểm tra giá trị này bằng một phép tính trực tiếp từ bước đầu tiên.
 5. Người phục vụ của một hàng đợi lần lượt bận và rỗi. Các khoảng bận độc lập với trung bình 3 giờ, và các khoảng rỗi độc lập với trung bình 1 giờ. Người phục vụ kiếm được 20 cho mỗi giờ bận, và tốn 5 cho mỗi giờ, dù bận hay rỗi. Hãy tìm tỉ lệ dài hạn của thời gian người phục vụ bận, và lợi nhuận dài hạn trên mỗi giờ.
 6. Một xích trên các trạng thái $\{0, 1\}$ chuyển sang trạng thái kia với xác suất $\frac14$ và ở lại với xác suất $\frac34$. Đặt $f(x) = x$. Cắt quỹ đạo tại các lần quay lại 0, và dùng các chu trình để tìm phương sai $\sigma^2$ trong định lý giới hạn trung tâm cho $\frac{1}{\sqrt{n}} \sum_{k < n} (f(X_k) - \frac12)$. Hãy so sánh nó với phương sai cho các giá trị độc lập có phân phối $\pi$.
@@ -36,6 +36,6 @@ Các câu 1 đến 4 dùng một xích trên các trạng thái $0, 1, 2, \ldots
 
 ## Cầu phương, phương trình vi phân và tích phân
 
-14. Hãy tính quy tắc hình thang hợp $T_4$ với bốn khoảng cho $\int_0^1 e^x \, dx$, và sai số của nó. Hãy so sánh sai số với chặn từ công thức sai số của quy tắc. Bao nhiêu khoảng làm chặn không quá $10^{-6}$?
+14. Hãy tính công thức hình thang ghép $T_4$ với bốn khoảng cho $\int_0^1 e^x \, dx$, và sai số của nó. Hãy so sánh sai số với cận từ công thức sai số của công thức hình thang. Bao nhiêu khoảng làm cận không quá $10^{-6}$?
 15. Áp dụng phương pháp Euler với bước $h = 0.1$ cho $y' = -y$, $y(0) = 1$, đến thời điểm 1. Hãy so sánh $y_{10}$ với $e^{-1}$. Phương pháp có bậc bao nhiêu? Điều gì xảy ra với bước $h = 3$?
 16. Một cặp $(X, Y)$ có mật độ $4xy$ trên $[0, 1]^2$. Hãy tính $\mathbb{P}(X + Y \le 1)$ và $\mathbb{E}[XY^2]$ dưới dạng tích phân lặp, và nêu tên định lý cho phép từng bước.

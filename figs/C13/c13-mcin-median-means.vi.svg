@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="394.99pt" height="219.83pt" viewBox="0 0 394.99 219.83">
 <!-- figure c13-mcin-median-means from figs/C13/c13-mcin-median-means.py, function draw; fig:mcin-median-means -->
-<metadata id="m3-figure">{"name": "c13-mcin-median-means", "source": "figs/C13/c13-mcin-median-means.py", "function": "draw", "labels": ["fig:mcin-median-means"], "sha256": "2bb913f4cf38059eb110018c20105ef3fb4be5685e0f6124c1c033897b3ed7bd", "alt": "Bốn mươi chấm, mỗi hàng một chấm, từ hàng 1 đến hàng 40, đặt tại các trung bình nhóm của một mẫu Student t. Một dải tô màu từ âm 0.69 đến 0.69 chứa 38 chấm. Một đường thẳng đứng liền đánh dấu trung vị tại 0.01, gần một đường nét đứt màu xám, vẽ ở trên, tại kỳ vọng đúng 0."}</metadata>
+<metadata id="m3-figure">{"name": "c13-mcin-median-means", "source": "figs/C13/c13-mcin-median-means.py", "function": "draw", "labels": ["fig:mcin-median-means"], "sha256": "2bb913f4cf38059eb110018c20105ef3fb4be5685e0f6124c1c033897b3ed7bd", "alt": "Bốn mươi chấm, mỗi hàng một chấm, từ hàng 1 đến hàng 40, đặt tại các trung bình nhóm của một mẫu Student t. Một dải tô màu từ âm 0.69 đến 0.69 chứa 38 chấm. Một đường thẳng đứng liền đánh dấu trung vị tại 0.01, gần một đường nét đứt màu xám, vẽ đè lên trên, tại kỳ vọng đúng 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

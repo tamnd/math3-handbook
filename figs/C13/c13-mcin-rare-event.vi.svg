@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.51pt" height="236.26pt" viewBox="0 0 375.51 236.26">
 <!-- figure c13-mcin-rare-event from figs/C13/c13-mcin-rare-event.py, function draw; fig:mcin-rare-event -->
-<metadata id="m3-figure">{"name": "c13-mcin-rare-event", "source": "figs/C13/c13-mcin-rare-event.py", "function": "draw", "labels": ["fig:mcin-rare-event"], "sha256": "9b22becca2330af50f740679eb7ea6d7b59a9b69285d0f401762742e79e1e45c", "alt": "Một đồ thị của sai số tương đối trên thang lôgarit, từ 10 mũ âm 4 đến 10 mũ 3, theo a từ 0 đến 6. Ba đường cong đi lên ứng với n = 10 mũ 4, 10 mũ 6 và 10 mũ 8, mỗi đường thấp hơn đường trước một thừa số mười. Một đường nét đứt ở 0.1 bị cắt gần a = 2.3, 3.7 và 4.8."}</metadata>
+<metadata id="m3-figure">{"name": "c13-mcin-rare-event", "source": "figs/C13/c13-mcin-rare-event.py", "function": "draw", "labels": ["fig:mcin-rare-event"], "sha256": "9b22becca2330af50f740679eb7ea6d7b59a9b69285d0f401762742e79e1e45c", "alt": "Một đồ thị của sai số tương đối trên thang lôgarit, từ 10 mũ âm 4 đến 10 mũ 3, theo a từ 0 đến 6. Ba đường cong đi lên ứng với n = 10 mũ 4, 10 mũ 6 và 10 mũ 8, mỗi đường thấp hơn đường trước mười lần. Một đường nét đứt ở 0.1 bị cắt gần a = 2.3, 3.7 và 4.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -48,7 +48,7 @@ Lấy đuôi $p = \mathbb{P}(Z > a) = 1 - \Phi(a)$ của một biến chuẩn t�
 Với $a = 5$, $p = 2.86651572 \cdot 10^{-7}$, và sai số tương đối $0.1$ cần $n = 3.49 \cdot 10^8$ lần rút. Với $n = 10^6$ lần rút, kết quả dễ xảy ra nhất là không có lần trúng nào: xác suất không trúng lần nào là $(1 - p)^{10^6} \approx e^{-0.287} = 0.75$. Khi đó ước lượng bằng 0, phương sai mẫu của nó cũng bằng 0, nên khoảng của @sec:mcin-clt có độ dài 0. @fig:mcin-rare-event vẽ sai số tương đối theo $a$.
 
 ::: figure fig:mcin-rare-event {fig=c13-mcin-rare-event width=0.85}
-Căn sai số bình phương trung bình tương đối $\sqrt{(1 - p)/(np)}$ của ước lượng thô cho $p = \mathbb{P}(Z > a)$, trên thang lôgarit, theo $a$ từ 0 đến 6, với $n = 10^4$, $10^6$ và $10^8$. Đường nét đứt là sai số tương đối $0.1$. Mỗi lần $n$ tăng gấp mười, đường cong dịch xuống một thừa số $\sqrt{10}$, trong khi đường cong đi lên nhanh hơn mọi lũy thừa của $a$.
+Căn sai số bình phương trung bình tương đối $\sqrt{(1 - p)/(np)}$ của ước lượng thô cho $p = \mathbb{P}(Z > a)$, trên thang lôgarit, theo $a$ từ 0 đến 6, với $n = 10^4$, $10^6$ và $10^8$. Đường nét đứt là sai số tương đối $0.1$. Mỗi lần $n$ tăng gấp mười, đường cong dịch xuống $\sqrt{10}$ lần, trong khi đường cong đi lên nhanh hơn mọi lũy thừa của $a$.
 :::
 
 ::: pitfall pit:mcin-zero-hits (Không trúng lần nào không phải là sai số nhỏ)

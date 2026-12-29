@@ -33,14 +33,14 @@ Cho $\pi(f^2) < \infty$ và $\sigma^2 = \operatorname{Var}_\pi f > 0$. Khi đó,
 
    Các $Y_i^2$ độc lập, có cùng một phân phối, và $\mathbb{E} Y_1^2 = \pi(f^2) < \infty$. Theo luật mạnh số lớn (@prop:slaw-iid-truncation), $\frac{1}{n} \sum Y_i^2 \to \pi(f^2)$ hầu chắc chắn. Theo @prop:mcin-consistency, $\hat{\theta}_n \to \theta$ hầu chắc chắn. Ngoài ra $n/(n-1) \to 1$. Vậy $s_n^2 \to \pi(f^2) - \theta^2 = \sigma^2$ [[almost-sure-convergence|hầu chắc chắn]].
 2. Đặt $G_n = \sqrt{n}(\hat{\theta}_n - \theta)/\sigma$ và $R_n = s_n/\sigma$. Theo định lý giới hạn trung tâm (@thm:chf-clt), $G_n \Rightarrow Z$. Theo phần 1, $R_n \to 1$ hầu chắc chắn, nên cũng hội tụ theo xác suất. Bổ đề Slutsky (@thm:wconv-slutsky) cho $(G_n, R_n) \Rightarrow (Z, 1)$ trong $\mathbb{R}^2$. Cố định $x \in \mathbb{R}$ và đặt $B_x = \{(g, r) : r > 0, \ g \le x r\}$. Biên của nó nằm trong $\{r = 0\} \cup \{g = x r\}$, và phân phối của $(Z, 1)$ gán cho tập này khối lượng $\mathbb{P}(Z = x) = 0$. Vậy $B_x$ là một tập liên tục, và định lý portmanteau (@thm:wconv-portmanteau, dạng 5) cho $\mathbb{P}((G_n, R_n) \in B_x) \to \mathbb{P}(Z \le x)$. Mà $(G_n, R_n) \in B_x$ nghĩa là $s_n > 0$ và $T_n \le x$. Vì $\mathbb{P}(s_n = 0) \to 0$ theo phần 1, nên $\mathbb{P}(T_n \le x) \to \Phi(x)$ với mỗi $x$.
-3. Khoảng chứa $\theta$ đúng khi $\lvert \sqrt{n}(\hat{\theta}_n - \theta) \rvert \le z s_n$, tức là khi $(G_n, R_n)$ nằm trong tập đóng $C = \{(g, r) : \lvert g \rvert \le z r\}$. Biên của $C$ nằm trong $\{\lvert g \rvert = z r\}$, tập này có khối lượng $\mathbb{P}(\lvert Z \rvert = z) = 0$ dưới phân phối của $(Z, 1)$. Theo định lý portmanteau, $\mathbb{P}((G_n, R_n) \in C) \to \mathbb{P}(\lvert Z \rvert \le z) = 1 - a$.
+3. Khoảng chứa $\theta$ khi và chỉ khi $\lvert \sqrt{n}(\hat{\theta}_n - \theta) \rvert \le z s_n$, tức là khi $(G_n, R_n)$ nằm trong tập đóng $C = \{(g, r) : \lvert g \rvert \le z r\}$. Biên của $C$ nằm trong $\{\lvert g \rvert = z r\}$, tập này có khối lượng $\mathbb{P}(\lvert Z \rvert = z) = 0$ dưới phân phối của $(Z, 1)$. Theo định lý portmanteau, $\mathbb{P}((G_n, R_n) \in C) \to \mathbb{P}(\lvert Z \rvert \le z) = 1 - a$.
 :::
 
 Phần 3 không chia cho $s_n$, nên ở đó biến cố $s_n = 0$ không cần xử lý riêng. Với phần tư hình tròn, $s_n = 0$ xảy ra khi mọi điểm đều trúng hoặc mọi điểm đều trượt. Biến cố này có xác suất $p^n + (1 - p)^n$, và xác suất đó tiến tới 0.
 
 ## Độ phủ ổn định nhanh đến mức nào
 
-Định lý là một giới hạn. Nó không nói gì về $n = 100$. Định lý Berry và Esseen cho một chặn với mỗi $n$, nhưng cho khoảng dùng $\sigma$ đúng.
+Định lý là một giới hạn. Nó không nói gì về $n = 100$. Định lý Berry-Esseen cho một cận với mỗi $n$, nhưng cho khoảng dùng $\sigma$ đúng.
 
 ::: proposition prop:mcin-berry-esseen (Sai số của độ phủ khi biết phương sai) {lean="none: the Berry-Esseen theorem is not in Mathlib"}
 Cho $\sigma > 0$ và $\rho = \pi(\lvert f - \theta \rvert^3) < \infty$. Khi đó với mọi $z > 0$ và $n \ge 1$,
@@ -58,9 +58,9 @@ $$ \big\lvert \mathbb{P}(\lvert G_n \rvert \le z) - (\Phi(z) - \Phi(-z)) \big\rv
 Cuối cùng $\Phi(z) - \Phi(-z) = 2\Phi(z) - 1$, và $2\delta_n = 6\rho/(\sigma^3 \sqrt{n})$.
 :::
 
-Với $f(u) = e^u$ trên $[0, 1]$, chương trình tìm được $\sigma^2 = 0.242036$ và $\rho = 0.158480$, nên $6\rho/\sigma^3 = 7.99$. Chặn bằng $0.080$ tại $n = 10^4$, và nó chỉ xuống tới $0.01$ tại $n = 637\,696$. Với phần tư hình tròn, $\rho = p(1 - p)^3 + (1 - p)p^3 = 0.111731$ và $6\rho/\sigma^3 = 9.69$. Các chặn này an toàn nhưng bi quan. P1 phát biểu định lý với hằng số $0.4748$ thay cho 3 (@prop:berry-esseen), và điều đó làm chặn nhỏ đi hơn 6 lần.
+Với $f(u) = e^u$ trên $[0, 1]$, chương trình tìm được $\sigma^2 = 0.242036$ và $\rho = 0.158480$, nên $6\rho/\sigma^3 = 7.99$. Cận bằng $0.080$ tại $n = 10^4$, và nó chỉ xuống tới $0.01$ tại $n = 637\,696$. Với phần tư hình tròn, $\rho = p(1 - p)^3 + (1 - p)p^3 = 0.111731$ và $6\rho/\sigma^3 = 9.69$. Các cận này an toàn nhưng bi quan. P1 phát biểu định lý với hằng số $0.4748$ thay cho 3 (@prop:berry-esseen), và điều đó làm cận nhỏ đi hơn 6 lần.
 
-Khi $f$ có đuôi nhẹ, độ phủ thật của khoảng dùng $s_n$ gần $0.95$ hơn mức mà chặn gợi ý. Chương trình chạy 10000 khoảng cho mỗi $n$, với các hạt giống $(77, r)$. Mỗi độ phủ dưới đây có sai số chuẩn khoảng $\sqrt{0.95 \cdot 0.05/10^4} = 0.0022$.
+Khi $f$ có đuôi nhẹ, độ phủ thật của khoảng dùng $s_n$ gần $0.95$ hơn mức mà cận gợi ý. Chương trình chạy 10000 khoảng cho mỗi $n$, với các hạt giống $(77, r)$. Mỗi độ phủ dưới đây có sai số chuẩn khoảng $\sqrt{0.95 \cdot 0.05/10^4} = 0.0022$.
 
 | $f(U)$ | $n = 10$ | $n = 10^2$ | $n = 10^3$ | $n = 10^4$ |
 | --- | --- | --- | --- | --- |
@@ -81,5 +81,5 @@ Hàm dưới dấu tích phân thứ hai có $\pi(f^2) = \int_0^1 u^{-0.9} \, du
 
 1. Một lần chạy với $n = 400$ cho $\hat{\theta}_n = 2.31$ và $s_n = 1.2$. Hãy cho khoảng 95%.
 2. Vì sao chứng minh phần 3 dùng tập $C$ mà không dùng biến $T_n$?
-3. Với phần tư hình tròn, $n$ nào làm chặn của @prop:mcin-berry-esseen không quá $0.01$?
+3. Với phần tư hình tròn, $n$ nào làm cận của @prop:mcin-berry-esseen không quá $0.01$?
 :::

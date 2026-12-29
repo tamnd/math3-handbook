@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hãy ném ngẫu nhiên các điểm vào hình vuông đơn vị và đếm các điểm rơi vào phần tư hình tròn $x^2 + y^2 \le 1$. Tỉ lệ các lần trúng ước lượng diện tích của phần tư hình tròn. Đây là phương pháp Monte Carlo cổ nhất, và nó đã cho thấy hai sự kiện chi phối cả cuốn sách này. Sai số giảm chậm, như $n^{-1/2}$. Sai số không phụ thuộc vào số chiều.
+Hãy ném ngẫu nhiên các điểm vào hình vuông đơn vị và đếm các điểm rơi vào phần tư hình tròn $x^2 + y^2 \le 1$. Tỉ lệ các lần trúng ước lượng diện tích của phần tư hình tròn. Đây là phương pháp Monte Carlo cổ nhất, và nó đã cho thấy hai điều chi phối cả cuốn sách này. Sai số giảm chậm, như $n^{-1/2}$. Sai số không phụ thuộc vào số chiều.
 
 ## Các điểm trong một hình vuông
 
@@ -22,7 +22,7 @@ Cho $U = (U_1, U_2)$ có phân phối đều trên $[0, 1]^2$, và đặt $Y = 1
 | $10^4$ | $0.7860$ | $3.1440$ | $0.0024$ | $0.0164$ |
 | $10^6$ | $0.784976$ | $3.139904$ | $0.0017$ | $0.0016$ |
 
-Có hai điều nổi bật. Thứ nhất, sai số là ngẫu nhiên. Ở $n = 10^4$ ta gặp may: sai số chỉ bằng khoảng $0.15$ lần cỡ điển hình $4\sigma/\sqrt{n}$ của nó, và gần nhỏ bằng sai số ở $n = 10^6$. Thứ hai, sai số điển hình giảm 10 lần khi $n$ tăng 100 lần. Thêm một chữ số đúng tốn gấp 100 lần số điểm. Với một triệu điểm ta được khoảng ba chữ số của $\pi$, còn một máy tính có thể tính được nhiều chữ số hơn nữa bằng những cách khác.
+Có hai điều nổi bật. Thứ nhất, sai số là ngẫu nhiên. Ở $n = 10^4$ ta gặp may: sai số chỉ bằng khoảng $0.15$ lần cỡ điển hình $4\sigma/\sqrt{n}$ của nó, và gần bằng sai số ở $n = 10^6$. Thứ hai, sai số điển hình giảm 10 lần khi $n$ tăng 100 lần. Thêm một chữ số đúng tốn gấp 100 lần số điểm. Với một triệu điểm ta được khoảng ba chữ số của $\pi$, còn một máy tính có thể tính được nhiều chữ số hơn nữa bằng những cách khác.
 
 Vậy phương pháp này là một cách tồi để tính $\pi$. Sức mạnh của nó nằm ở chỗ khác.
 

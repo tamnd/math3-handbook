@@ -13,7 +13,7 @@ Cho $z > 0$, $\varepsilon > 0$ và một số nguyên $n_0 \ge 2$. *Quy tắc đ
 
 $$ N = \inf\{ n \ge n_0 : z s_n \le \varepsilon \sqrt{n} \} . $$
 
-*Quy tắc Chow và Robbins* dừng tại $N = \inf\{ n \ge n_0 : z^2 (s_n^2 + 1/n) \le n \varepsilon^2 \}$. Mỗi **quy tắc dừng tuần tự** báo cáo $\hat{\theta}_N$ và khoảng $\hat{\theta}_N \pm \varepsilon$.
+*Quy tắc Chow và Robbins* dừng tại $N = \inf\{ n \ge n_0 : z^2 (s_n^2 + 1/n) \le n \varepsilon^2 \}$. Mỗi **quy tắc dừng tuần tự** trả về $\hat{\theta}_N$ và khoảng $\hat{\theta}_N \pm \varepsilon$.
 :::
 
 Cả hai quy tắc dừng hầu chắc chắn khi $\pi(f^2) < \infty$. Thật vậy, $s_n^2 \to \sigma^2$ hầu chắc chắn: theo @thm:mcin-clt-interval nếu $\sigma > 0$, và vì $s_n = 0$ với mọi $n$ nếu $\sigma = 0$. Vậy $z^2 (s_n^2 + 1/n)/n \to 0$, và điều kiện đúng với mọi $n$ lớn. Biến cố $\{N = n\}$ chỉ phụ thuộc vào $Y_1, \dots, Y_n$. Theo ngôn ngữ của P3, $N$ là một [[stopping-time|thời điểm dừng]].
@@ -27,7 +27,7 @@ w.mean += d / float64(w.n)
 w.m2 += d * (x - w.mean)
 ```
 
-Để kiểm tra bước cập nhật $S_n$, đặt $\delta = x - m_{n-1}$. Khi đó $m_n - m_{n-1} = \delta/n$ và $x - m_n = \delta(n - 1)/n$. Dời tâm của $n - 1$ giá trị đầu từ $m_{n-1}$ sang $m_n$ thêm vào $(n - 1)(\delta/n)^2$, và giá trị mới thêm vào $(x - m_n)^2$. Tổng là $\delta^2 (n - 1)/n = (x - m_{n-1})(x - m_n)$. Công thức truy hồi tránh được sự mất chữ số trong $\sum Y_i^2 - n m_n^2$ khi kỳ vọng lớn so với $\sigma$. Vòng lặp của quy tắc ngắn; `extra` bằng 0 với quy tắc đơn giản và bằng 1 với quy tắc Chow và Robbins.
+Để kiểm tra bước cập nhật $S_n$, đặt $\delta = x - m_{n-1}$. Khi đó $m_n - m_{n-1} = \delta/n$ và $x - m_n = \delta(n - 1)/n$. Việc dời tâm của $n - 1$ giá trị đầu từ $m_{n-1}$ sang $m_n$ thêm vào $(n - 1)(\delta/n)^2$, và giá trị mới thêm vào $(x - m_n)^2$. Tổng là $\delta^2 (n - 1)/n = (x - m_{n-1})(x - m_n)$. Công thức truy hồi tránh được sự mất chữ số trong $\sum Y_i^2 - n m_n^2$ khi kỳ vọng lớn so với $\sigma$. Vòng lặp của quy tắc ngắn; `extra` bằng 0 với quy tắc đơn giản và bằng 1 với quy tắc Chow và Robbins.
 
 ```go file=examples/C13/mcint/mcint.go region=sequential
 for w.N() < nmax {
@@ -64,7 +64,7 @@ Lấy phần tư hình tròn, nên $Y_i$ là một hàm chỉ thị với $p = 0
 | Chow và Robbins, $n_0 = 2$ | $0.941$ | $263.5$ | $0.948$ | $6479$ |
 | biết $\sigma$, $n = C$ | | $259.0$ | | $6474.7$ |
 
-Quy tắc đơn giản với $n_0 = 2$ thất bại, và một $\varepsilon$ nhỏ hơn không giúp gì. Lý do nằm ở hai mẫu đầu tiên. Nếu chúng bằng nhau, thì $s_2 = 0$, và quy tắc dừng ngay với $\hat{\theta}_2 = 0$ hoặc $1$. Điều này xảy ra với xác suất $p^2 + (1 - p)^2 = 0.6629$, với mọi $\varepsilon$. Chương trình tìm được $N = 2$ trong tỉ lệ $0.6645$ các lần chạy, cách giá trị này không quá hai sai số chuẩn. Số hạng $1/n$ của Chow và Robbins buộc $n^2 \varepsilon^2 \ge z^2$, tức là $N \ge z/\varepsilon$, nên nó loại bỏ những lần dừng sớm này. Một $n_0$ lớn hơn cũng giúp ích, nhưng nó cần đoán đúng cỡ. @fig:mcin-sequential theo dõi một lần chạy của quy tắc Chow và Robbins.
+Quy tắc đơn giản với $n_0 = 2$ thất bại, và một $\varepsilon$ nhỏ hơn không giúp gì. Lý do nằm ở hai mẫu đầu tiên. Nếu chúng bằng nhau, thì $s_2 = 0$, và quy tắc dừng ngay với $\hat{\theta}_2 = 0$ hoặc $1$. Điều này xảy ra với xác suất $p^2 + (1 - p)^2 = 0.6629$, với mọi $\varepsilon$. Chương trình tìm được $N = 2$ ở một tỉ lệ $0.6645$ số lần chạy, cách giá trị này không quá hai sai số chuẩn. Số hạng $1/n$ của Chow và Robbins buộc $n^2 \varepsilon^2 \ge z^2$, tức là $N \ge z/\varepsilon$, nên nó loại bỏ những lần dừng sớm này. Một $n_0$ lớn hơn cũng giúp ích, nhưng nó cần đoán đúng cỡ. @fig:mcin-sequential theo dõi một lần chạy của quy tắc Chow và Robbins.
 
 ::: figure fig:mcin-sequential {fig=c13-mcin-sequential width=0.85}
 Một lần chạy của quy tắc Chow và Robbins trên phần tư hình tròn với $z = 1.96$ và $\varepsilon = 0.05$, với một hạt giống cố định. Đường cong là nửa độ rộng ước lượng $z\sqrt{s_n^2 + 1/n}/\sqrt{n}$ theo $n$, trên thang lôgarit. Đường nét đứt là $\varepsilon$, và quy tắc dừng ở chỗ đường cong gặp nó lần đầu, tại $N = 244$. Nếu biết $\sigma$, cỡ mẫu sẽ là $C = 259$. Đường cong mờ là $z\sigma/\sqrt{n}$ với $\sigma$ đúng.

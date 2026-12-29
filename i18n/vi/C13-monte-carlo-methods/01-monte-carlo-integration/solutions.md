@@ -12,7 +12,7 @@ reviewed_by: ""
 
 1. Căn sai số bình phương trung bình là $4\sigma/\sqrt{n} = 4\sqrt{0.168548}/100 = 0.0164$. Để có $10^{-4}$, ta cần $n = 16 \cdot 0.168548/10^{-8} = 2.70 \cdot 10^8$ điểm.
 2. $k^6 \le 10^6$ cho $k = 10$ điểm trên mỗi trục.
-3. Hàm này là tích của các hàm bậc 1, mỗi hàm theo một biến. Công thức trung điểm một biến đúng chính xác trên bậc 1, và cả tích phân lẫn quy tắc dạng tích đều tách thành tích của các thừa số một biến.
+3. Hàm này là tích của các hàm bậc 1, mỗi hàm theo một biến. Công thức trung điểm một biến đúng chính xác trên bậc 1, và cả tích phân lẫn công thức dạng tích đều tách thành tích của các thừa số một biến.
 :::
 
 ::: answer chk:mcin-crude
@@ -46,13 +46,13 @@ reviewed_by: ""
 ::: answer chk:mcin-dimension
 
 1. Một nút nằm trong phần trong của nhiều nhất một hình lập phương, nên nhiều nhất $n$ hình lập phương chứa nút. Vì $k^d \ge 2n$, ít nhất $k^d - n \ge k^d/2$ hình lập phương là trống.
-2. $5^3 = 125 < 200 \le 216 = 6^3$, nên $k = 6$. Khi đó $\lvert J \rvert \ge 116$ và chặn là $116/(8 \cdot 6^4) = 116/10368 = 0.011188$.
+2. $5^3 = 125 < 200 \le 216 = 6^3$, nên $k = 6$. Khi đó $\lvert J \rvert \ge 116$ và cận là $116/(8 \cdot 6^4) = 116/10368 = 0.011188$.
 3. Có. Chứng minh chỉ dùng $Q(f) = 0$, điều này đúng với mọi trọng số.
 :::
 
 ::: answer chk:mcin-sequential
 
-1. $s_2 = 0$ đúng khi $Y_1 = Y_2$, biến cố này có xác suất $p^2 + (1 - p)^2$. Khi đó $z s_2 = 0 \le \varepsilon\sqrt{2}$, và quy tắc dừng tại $n = 2$.
+1. $s_2 = 0$ khi và chỉ khi $Y_1 = Y_2$, biến cố này có xác suất $p^2 + (1 - p)^2$. Khi đó $z s_2 = 0 \le \varepsilon\sqrt{2}$, và quy tắc dừng tại $n = 2$.
 2. Quy tắc chỉ dừng khi $z^2(s_n^2 + 1/n) \le n\varepsilon^2$. Vì $s_n^2 \ge 0$, điều này cho $z^2/n \le n\varepsilon^2$, nên $n \ge z/\varepsilon$.
 3. Khoảng $C = 1.96^2 \cdot 4/10^{-4} = 153\,664$ mẫu.
 :::
@@ -130,7 +130,7 @@ Theo @prop:mcin-consistency, $\mathbb{E}(\hat{\theta}_n - p)^2 = p(1 - p)/n$. L�
 :::
 
 ::: solution exr:mcin-t3-coverage
-Với các hạt giống $(91, r)$, chương trình tìm được độ phủ $0.9297$ tại $n = 10$ và $0.9500$ tại $n = 100$, mỗi trường hợp từ $10^5$ lần chạy, và $0.9496$ tại $n = 1000$ từ $2 \cdot 10^4$ lần chạy. Phân phối $t_3$ có phương sai 3, nên @thm:mcin-clt-interval áp dụng được. Mômen tuyệt đối bậc ba của nó vô hạn, nên @prop:mcin-berry-esseen không áp dụng được. Các con số cho thấy độ phủ vẫn có thể gần $0.95$ từ $n = 100$ trở đi: chặn của @prop:mcin-berry-esseen là điều kiện đủ, không phải điều kiện cần.
+Với các hạt giống $(91, r)$, chương trình tìm được độ phủ $0.9297$ tại $n = 10$ và $0.9500$ tại $n = 100$, mỗi trường hợp từ $10^5$ lần chạy, và $0.9496$ tại $n = 1000$ từ $2 \cdot 10^4$ lần chạy. Phân phối $t_3$ có phương sai 3, nên @thm:mcin-clt-interval áp dụng được. Mômen tuyệt đối bậc ba của nó vô hạn, nên @prop:mcin-berry-esseen không áp dụng được. Các con số cho thấy độ phủ vẫn có thể gần $0.95$ từ $n = 100$ trở đi: cận của @prop:mcin-berry-esseen là điều kiện đủ, không phải điều kiện cần.
 :::
 
 ::: solution exr:mcin-midpoint-lipschitz
@@ -142,11 +142,11 @@ Các trọng số $1/n$ có tổng bằng 1, nên $Q$ đúng chính xác trên c
 :::
 
 ::: solution exr:mcin-randomized-lower
-*Kế hoạch.* Ta lấy trung bình sai số theo các mẫu dấu ngẫu nhiên của các hàm lều. Mọi mẫu dấu đều cho một hàm trong $F_d$, và các hình lập phương trống cho một chặn dưới với mỗi kết quả của quy tắc.
+*Kế hoạch.* Ta lấy trung bình sai số theo các bộ dấu ngẫu nhiên của các hàm lều. Mọi bộ dấu đều cho một hàm trong $F_d$, và các hình lập phương trống cho một cận dưới với mỗi kết quả của quy tắc.
 
 Gọi $k$ là số nguyên nhỏ nhất thỏa $k^d \ge 2n$, và gọi $b_c$ là hàm lều của @thm:mcin-bakhvalov-lower trên mỗi hình lập phương trong $k^d$ hình lập phương, với tích phân $I = 1/(2(d + 1)k^{d+1})$. Với các dấu $\epsilon_c$, đặt $f_\epsilon = \sum_c \epsilon_c b_c$.
 
-*$f_\epsilon \in F_d$.* Cho $x \in D$ và $y \in D'$. Nếu $D = D'$, chặn đúng vì $\pm b_c$ có hằng số Lipschitz 1. Nếu không, đoạn thẳng từ $x$ tới $y$ rời $D$ tại một điểm $u$ và đi vào $D'$ tại một điểm $v$, theo thứ tự $x, u, v, y$. Các hàm lều bằng 0 trên biên, nên $\lvert f_\epsilon(x) - f_\epsilon(y) \rvert \le b_D(x) + b_{D'}(y) \le \lVert x - u \rVert_\infty + \lVert v - y \rVert_\infty \le \lVert x - y \rVert_\infty$.
+*$f_\epsilon \in F_d$.* Cho $x \in D$ và $y \in D'$. Nếu $D = D'$, bất đẳng thức đúng vì $\pm b_c$ có hằng số Lipschitz 1. Nếu không, đoạn thẳng từ $x$ tới $y$ rời $D$ tại một điểm $u$ và đi vào $D'$ tại một điểm $v$, theo thứ tự $x, u, v, y$. Các hàm lều bằng 0 trên biên, nên $\lvert f_\epsilon(x) - f_\epsilon(y) \rvert \le b_D(x) + b_{D'}(y) \le \lVert x - u \rVert_\infty + \lVert v - y \rVert_\infty \le \lVert x - y \rVert_\infty$.
 
 *Trung bình.* Sai số tại $f_\epsilon$ là $\sum_c \epsilon_c (I - Q(b_c))$. Lấy trung bình theo các dấu đều độc lập, như trong @prop:mcin-randomized-error:
 
