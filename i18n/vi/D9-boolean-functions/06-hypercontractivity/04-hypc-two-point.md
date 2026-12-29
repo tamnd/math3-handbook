@@ -63,7 +63,7 @@ và hệ số của $\varepsilon^2$ dương khi $\rho > \rho^*$.
 @fig:hypc-two-point vẽ ba trường hợp với $p = 2$ và $q = 4$. Đường cong của $\rho^* = 1/\sqrt{3}$ bắt đầu nằm ngang ở độ cao $1$, vì các số hạng chứa $\varepsilon^2$ triệt tiêu nhau, như trong trường hợp $k = 1$ của Bước 2. Một $\rho$ lớn hơn không thỏa bất đẳng thức gần $\varepsilon = 0$, nơi $f$ gần một hằng số. Vậy các nhiễu loạn nhỏ của các hằng số quyết định miền chính xác của $\rho$.
 
 ::: figure fig:hypc-two-point {fig=d9-hypc-two-point width=0.85}
-Tỉ số $\lVert 1 + \rho \varepsilon x \rVert_4 / \lVert 1 + \varepsilon x \rVert_2$ như một hàm của $\varepsilon \ge 0$, với $\rho = 0.5$, $\rho = 1/\sqrt{3}$ và $\rho = 0.7$. Bất đẳng thức hai điểm nói rằng tỉ số này không vượt quá $1$. Với $\rho = 1/\sqrt{3}$, độ chênh so với $1$ có cấp $\varepsilon^4$ gần $\varepsilon = 0$. Với $\rho = 0.7$, tỉ số lớn hơn $1$ khi $\varepsilon > 0$ gần $0$. Khi $\varepsilon$ lớn, mỗi tỉ số dần tới $\rho$.
+Tỉ số $\lVert 1 + \rho \varepsilon x \rVert_4 / \lVert 1 + \varepsilon x \rVert_2$ như một hàm của $\varepsilon \ge 0$, với $\rho = 0.5$, $\rho = 1/\sqrt{3}$ và $\rho = 0.7$. Bất đẳng thức hai điểm nói rằng tỉ số này không vượt quá $1$. Với $\rho = 1/\sqrt{3}$, độ chênh so với $1$ có cỡ $\varepsilon^4$ gần $\varepsilon = 0$. Với $\rho = 0.7$, tỉ số lớn hơn $1$ khi $\varepsilon > 0$ gần $0$. Khi $\varepsilon$ lớn, mỗi tỉ số dần tới $\rho$.
 :::
 
 ::: remark rem:hypc-endpoints (Các điểm mút)

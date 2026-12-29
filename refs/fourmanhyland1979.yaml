@@ -1,0 +1,13 @@
+key: fourmanhyland1979
+type: incollection
+authors: [M. P. Fourman, J. M. E. Hyland]
+title: Sheaf models for analysis
+booktitle: Applications of Sheaves
+series: Lecture Notes in Mathematics
+volume: 753
+publisher: Springer
+year: 1979
+pages: 280-301
+doi: 10.1007/BFb0061823
+open: false
+note: Computes the real numbers in sheaves on a space and tests theorems of intuitionistic analysis in these models.

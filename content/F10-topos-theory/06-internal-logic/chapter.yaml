@@ -1,0 +1,5 @@
+title: Internal logic and Kripke-Joyal semantics
+budget: 38
+concepts: [internal-language-of-topos, formula-in-context, kripke-joyal-semantics, sequent-in-context, dedekind-real-numbers-object, external-axiom-of-choice, internal-axiom-of-choice, diaconescu-choice-theorem]
+figures: [f10-intl-opening, f10-intl-quantifiers, f10-intl-or, f10-intl-implies, f10-intl-clauses, f10-intl-mono-epi, f10-intl-cut, f10-intl-ivt, f10-intl-diaconescu]
+sources: [maclanemoerdijk1992, johnstone2002, barrwells1985, lambek1986, kripke1965, mitchell1972, osius1974, fourmanscott1979, fourmanhyland1979, diaconescu1975, goodmanmyhill1978, blechschmidt2021, troelstra1973, bishop1967]

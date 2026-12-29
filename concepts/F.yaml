@@ -9594,6 +9594,70 @@
     vi: ETCS
   home: F10/05-elementary-toposes/09-etop-etcs
   prerequisites: [well-pointed-topos, natural-numbers-object, axiom-of-choice]
+# F10 Topos Theory, Chapter 6
+- id: internal-language-of-topos
+  term:
+    en: internal language of a topos
+    vi: ngôn ngữ nội tại của topos
+  forms:
+    en: [internal language, internal languages]
+    vi: [ngôn ngữ nội tại]
+  home: F10/06-internal-logic/02-intl-language
+  prerequisites: [elementary-topos, subobject, first-order-formula, heyting-algebra]
+- id: formula-in-context
+  term:
+    en: formula in context
+    vi: công thức trong ngữ cảnh
+  forms:
+    en: [formulas in context]
+    vi: [các công thức trong ngữ cảnh]
+  home: F10/06-internal-logic/02-intl-language
+  prerequisites: [internal-language-of-topos, first-order-formula]
+- id: kripke-joyal-semantics
+  term:
+    en: Kripke-Joyal semantics
+    vi: ngữ nghĩa Kripke-Joyal
+  forms:
+    en: [Kripke-Joyal forcing]
+    vi: [cưỡng bức Kripke-Joyal]
+  home: F10/06-internal-logic/03-intl-kripke-joyal
+  prerequisites: [internal-language-of-topos, kripke-model, sieve, grothendieck-topos]
+- id: sequent-in-context
+  term:
+    en: sequent in context
+    vi: dãy suy diễn trong ngữ cảnh
+  forms:
+    en: [sequents in context]
+    vi: [các dãy suy diễn trong ngữ cảnh]
+  home: F10/06-internal-logic/04-intl-sequents
+  prerequisites: [formula-in-context, natural-deduction, intuitionistic-logic]
+- id: dedekind-real-numbers-object
+  term:
+    en: object of Dedekind real numbers
+    vi: vật các số thực Dedekind
+  forms:
+    en: [objects of Dedekind real numbers]
+    vi: [các vật số thực Dedekind]
+  home: F10/06-internal-logic/07-intl-reals
+  prerequisites: [natural-numbers-object, power-object, dedekind-cut, internal-language-of-topos]
+- id: external-axiom-of-choice
+  term:
+    en: external axiom of choice
+    vi: tiên đề chọn ngoại tại
+  home: F10/06-internal-logic/09-intl-choice
+  prerequisites: [elementary-topos, epimorphism, axiom-of-choice]
+- id: internal-axiom-of-choice
+  term:
+    en: internal axiom of choice
+    vi: tiên đề chọn nội tại
+  home: F10/06-internal-logic/09-intl-choice
+  prerequisites: [external-axiom-of-choice, exponential-object, epimorphism]
+- id: diaconescu-choice-theorem
+  term:
+    en: Diaconescu's theorem on choice
+    vi: định lý Diaconescu về tiên đề chọn
+  home: F10/06-internal-logic/09-intl-choice
+  prerequisites: [internal-axiom-of-choice, boolean-topos, power-object]
 # F11 Homotopy Type Theory, Chapter 1
 # F11 Homotopy Type Theory, Chapter 1
 - id: judgmental-computation-rule
