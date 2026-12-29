@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.47pt" height="162.33pt" viewBox="0 0 235.47 162.33">
 <!-- figure c21-sgam-dominance from figs/C21/c21-sgam-dominance.py, function dominance; fig:sgam-dominance -->
-<metadata id="m3-figure">{"name": "c21-sgam-dominance", "source": "figs/C21/c21-sgam-dominance.py", "function": "dominance", "labels": ["fig:sgam-dominance"], "sha256": "6e1ae7f67f2b86197e3a957c8e336445f98b4e3b32ba208381e0091834dd5560", "alt": "A graph over q from 0 to 1. A rising line T goes from 0 to 3, a falling line B goes from 3 to 0, and a horizontal line M lies at height 1. The two slanted lines cross at height 3/2, and a dashed horizontal line at height 3/2 is labeled with the mixture of T and B. The line M lies below the dashed line everywhere."}</metadata>
+<metadata id="m3-figure">{"name": "c21-sgam-dominance", "source": "figs/C21/c21-sgam-dominance.py", "function": "dominance", "labels": ["fig:sgam-dominance"], "sha256": "59738853aed0520036e2ac92552bce8bf48295710f07d4006b699af0e6db162b", "alt": "A graph over q from 0 to 1. A rising line T goes from 0 to 3, a falling line B goes from 3 to 0, and a horizontal line M lies at height 1. The two slanted lines cross at height 3/2, and a dashed horizontal line at height 3/2 is labeled with the mixture of T and B. The line M lies below the dashed line everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -43,7 +43,7 @@ $$ u_i(\sigma_i, c) - u_i(s_i, c) = \sum_{t \in T} y^*_t P_{t c} \ge v > 0 , $$
 since the weights $y^*_t$ sum to $1$. So $\sigma_i$ strictly dominates $s_i$.
 :::
 
-The proof follows [@osborne1994, Lemma 60.1], which uses a strictly competitive game in the same way; the result is due to [@pearce1984]. The proof is also an algorithm: the strategy $s_i$ is strictly dominated if and only if the value $v$ of the matrix game $P$ is positive. The function `Dominated` builds $P$ and computes its value and an optimal $y^*$ with a small simplex method, `Value`, in exact rational arithmetic. For the game of @fig:sgam-dominance it finds $v = \frac12$ and the dominator $(\frac12, 0, \frac12)$.
+The proof follows [@osborne1994, Lemma 60.1], which uses a strictly competitive game in the same way; Osborne and Rubinstein credit the result to [@pearce1984]. The proof is also an algorithm: the strategy $s_i$ is strictly dominated if and only if the value $v$ of the matrix game $P$ is positive. The function `Dominated` builds $P$ and computes its value and an optimal $y^*$ with a small simplex method, `Value`, in exact rational arithmetic. For the game of @fig:sgam-dominance it finds $v = \frac12$ and the dominator $(\frac12, 0, \frac12)$.
 
 ```go file=examples/C21/strategic/strategic.go region=dominated
 var P [][]*big.Rat // the zero-sum game M(t, c) = U[t][c] - U[s][c] for t ≠ s
@@ -98,7 +98,7 @@ Step 3. Let $Y^0 \supsetneq Y^1 \supsetneq \dots$ be any elimination sequence. W
 Step 4. Let $Z'$ be the last set of a second maximal sequence. By step 3, $Z \subseteq Z'$, and with the roles exchanged, $Z' \subseteq Z$. So $Z = Z'$.
 :::
 
-The theorem and its proof follow [@osborne1994, Proposition 61.2]. Here is a game in which the elimination needs a mixed dominator. The rows are $T$, $M$ and $B$, and the columns $L$, $C$ and $R$:
+The proof follows that of [@osborne1994, Proposition 61.2], and the remark after it there gives the order independence. Here is a game in which the elimination needs a mixed dominator. The rows are $T$, $M$ and $B$, and the columns $L$, $C$ and $R$:
 $$ A = \begin{pmatrix} 4 & 0 & 0 \\ 1 & 1 & 3 \\ 0 & 4 & 0 \end{pmatrix} , \qquad B = \begin{pmatrix} 2 & 3 & 1 \\ 3 & 0 & 2 \\ 1 & 2 & 0 \end{pmatrix} . $$ {#eq:sgam-elimination-game}
 No row is dominated at the start, since $M$ is the only good row against $R$. The column $R$ is strictly dominated by $L$. In the game that is left, the row $M$ has the payoffs $(1, 1)$, and the mixture $\frac12 T + \frac12 B$ gives $(2, 2)$; neither $T$ nor $B$ dominates $M$ by itself. Then $L$ is dominated by $C$, and last $T$ by $B$. The game ends at $(B, C)$, with the payoffs $(4, 2)$. The function `Eliminate` removes one strategy at a time, with the test `Dominated`, and it ends at $(B, C)$ whether it looks first at the rows or at the columns, as the theorem says.
 

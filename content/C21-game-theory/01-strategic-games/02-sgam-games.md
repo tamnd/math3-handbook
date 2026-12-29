@@ -61,7 +61,7 @@ $$ p \succsim q \iff \sum_{z \in Z} p(z) v(z) \ge \sum_{z \in Z} q(z) v(z) , $$
 and $v$ is unique up to a map $v \mapsto a v + b$ with $a > 0$.
 :::
 
-We state this result without proof. The axioms come from [@vonneumannmorgenstern2007], and [@vonstengel2021, Chapter 5] gives a proof. The payoffs of a game are utilities of this kind, and this has two consequences. A map $u_i \mapsto a u_i + b$ with $a > 0$ changes no comparison of player $i$, so it changes nothing in the game. And the payoffs of two players have no common unit, so a sum $u_1 + u_2$ has no meaning for the players. We add payoffs of different players only in @sec:sgam-potential, where the costs are travel times, and in Chapter 9.
+We state this result without proof. The theorem goes back to [@vonneumannmorgenstern2007], and [@vonstengel2021, Section 5.8] proves a form of it. The payoffs of a game are utilities of this kind, and this has two consequences. A map $u_i \mapsto a u_i + b$ with $a > 0$ changes no comparison of player $i$, so it changes nothing in the game. And the payoffs of two players have no common unit, so a sum $u_1 + u_2$ has no meaning for the players. We add payoffs of different players only in @sec:sgam-potential, where the costs are travel times, and in Chapter 9.
 
 ::: check chk:sgam-games
 1. In the prisoner's dilemma, let $x = (p, 1 - p)$ and $y = (q, 1 - q)$, with $C$ first. Compute $u_2(x, y)$.
