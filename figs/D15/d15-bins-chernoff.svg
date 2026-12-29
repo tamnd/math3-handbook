@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.22pt" height="208.41pt" viewBox="0 0 324.22 208.41">
-<!-- figure d15-bins-chernoff from figs/D15/d15-bins-chernoff.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-bins-chernoff", "source": "figs/D15/d15-bins-chernoff.py", "function": "draw", "labels": [], "sha256": "38379e89f0591d0c8c55eb992e2aecb0aee53b1218bd027bd4b8c0d7637bb784", "alt": "A plot of log10 of tail probabilities against the number a of heads from 50 to 100, for 100 fair coins. The solid curve of the exact tail falls fastest, to about minus 30 at 100 heads. The dash dot Hoeffding curve falls to about minus 22. The dashed curve of the Chernoff bound falls to about minus 8.4, and the dotted curve of the form with delta squared over 3 lies just above it and ends near minus 7.2. A thin vertical line marks 75 heads. A legend in the lower left names the four curves."}</metadata>
+<!-- figure d15-bins-chernoff from figs/D15/d15-bins-chernoff.py, function draw; fig:bins-chernoff -->
+<metadata id="m3-figure">{"name": "d15-bins-chernoff", "source": "figs/D15/d15-bins-chernoff.py", "function": "draw", "labels": ["fig:bins-chernoff"], "sha256": "38379e89f0591d0c8c55eb992e2aecb0aee53b1218bd027bd4b8c0d7637bb784", "alt": "A plot of log10 of tail probabilities against the number a of heads from 50 to 100, for 100 fair coins. The solid curve of the exact tail falls fastest, to about minus 30 at 100 heads. The dash dot Hoeffding curve falls to about minus 22. The dashed curve of the Chernoff bound falls to about minus 8.4, and the dotted curve of the form with delta squared over 3 lies just above it and ends near minus 7.2. A thin vertical line marks 75 heads. A legend in the lower left names the four curves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

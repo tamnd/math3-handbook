@@ -30,7 +30,7 @@ $$ \mathbb{P}(X \ge e \mu_H) \le e^{-\mu_H} . $$ {#eq:bins-chernoff-e}
 
 The number $\mu_H$ helps when only an upper bound on the mean is known. Let $N = 200$, and let each $p_i$ be at most $\frac{1}{10}$, so $\mu \le 20$. With $\mu_H = 20$ and $\delta = 1$, @eq:bins-chernoff gives $\mathbb{P}(X \ge 40) \le (e/4)^{20} = 4.41 \cdot 10^{-4}$, whatever the $p_i$ are. A lower bound on $\mu$ does not help in this way for the upper tail.
 
-The bound of @thm:bins-chernoff is exact in its exponent, but its form is hard to use. Three simpler forms follow.
+The bound of @thm:bins-chernoff has the best exponent that its proof gives, but its form is hard to use. Three simpler forms follow.
 
 ::: corollary cor:bins-chernoff-forms (Simple forms of the bound) {lean="none: planned for Math3/D15/Ch02BallsBins.lean, which is not written yet"}
 Let $X$ and $\mu$ be as in @thm:bins-chernoff, with $\mu > 0$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.54pt" height="162.62pt" viewBox="0 0 381.54 162.62">
-<!-- figure d15-bins-median from figs/D15/d15-bins-median.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-bins-median", "source": "figs/D15/d15-bins-median.py", "function": "draw", "labels": [], "sha256": "48286162add2d5083158c2bdf38bc9c90f5f31d49e9eee3d808045c9c34468d4", "alt": "Two panels. Left: a number line with a shaded interval from theta minus epsilon to theta plus epsilon, and five dots: two hollow dots outside the interval, one on each side, and three filled dots inside it. The middle dot of the five, inside the interval, is larger and is marked as the median. Right: log10 of probabilities against the number of copies from 1 to 121. A solid curve of the exact probability lies below a dashed straight line of the bound, and both fall, the exact curve to below minus 8.5 and the line to about minus 6.6."}</metadata>
+<!-- figure d15-bins-median from figs/D15/d15-bins-median.py, function draw; fig:bins-median -->
+<metadata id="m3-figure">{"name": "d15-bins-median", "source": "figs/D15/d15-bins-median.py", "function": "draw", "labels": ["fig:bins-median"], "sha256": "48286162add2d5083158c2bdf38bc9c90f5f31d49e9eee3d808045c9c34468d4", "alt": "Two panels. Left: a number line with a shaded interval from theta minus epsilon to theta plus epsilon, and five dots: two hollow dots outside the interval, one on each side, and three filled dots inside it. The middle dot of the five, inside the interval, is larger and is marked as the median. Right: log10 of probabilities against the number of copies from 1 to 121. A solid curve of the exact probability lies below a dashed straight line of the bound, and both fall, the exact curve to below minus 8.5 and the line to about minus 6.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

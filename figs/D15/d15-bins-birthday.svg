@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.58pt" height="179.57pt" viewBox="0 0 294.58 179.57">
-<!-- figure d15-bins-birthday from figs/D15/d15-bins-birthday.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-bins-birthday", "source": "figs/D15/d15-bins-birthday.py", "function": "draw", "labels": [], "sha256": "129de46ba58e5055aa956da7ba5970766d2e35505da5e90bdc1dba4a4759e82d", "alt": "A plot of the probability of a shared birthday against the number of people, from 1 to 60. The points rise slowly, then steeply, and pass one half at 23 people, where a dashed horizontal line at one half and a dashed vertical line at 23 meet. Near 60 people the points are close to 1. A thin dashed curve lies just below the points all the way."}</metadata>
+<!-- figure d15-bins-birthday from figs/D15/d15-bins-birthday.py, function draw; fig:bins-birthday -->
+<metadata id="m3-figure">{"name": "d15-bins-birthday", "source": "figs/D15/d15-bins-birthday.py", "function": "draw", "labels": ["fig:bins-birthday"], "sha256": "129de46ba58e5055aa956da7ba5970766d2e35505da5e90bdc1dba4a4759e82d", "alt": "A plot of the probability of a shared birthday against the number of people, from 1 to 60. The points rise slowly, then steeply, and pass one half at 23 people, where a dashed horizontal line at one half and a dashed vertical line at 23 meet. Near 60 people the points are close to 1. A thin dashed curve lies just below the points all the way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

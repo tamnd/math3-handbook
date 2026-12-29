@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.11pt" height="177.62pt" viewBox="0 0 308.11 177.62">
-<!-- figure d15-bins-loads from figs/D15/d15-bins-loads.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-bins-loads", "source": "figs/D15/d15-bins-loads.py", "function": "draw", "labels": [], "sha256": "c9e966417a423cfc4d65c1f7b7121b3268dbfb4fec1d04075ba1bc020c58121c", "alt": "A bar chart of the number of bins against the load, from 0 to 5, with two bars at each load. The bars of one choice fall from about 370 bins at loads 0 and 1 to 14 bins at load 4 and 3 bins at load 5. The bars of two choices are about 240 at load 0, above 500 at load 1, about 220 at load 2, and 10 at load 3, with none above 3."}</metadata>
+<!-- figure d15-bins-loads from figs/D15/d15-bins-loads.py, function draw; fig:bins-loads -->
+<metadata id="m3-figure">{"name": "d15-bins-loads", "source": "figs/D15/d15-bins-loads.py", "function": "draw", "labels": ["fig:bins-loads"], "sha256": "c9e966417a423cfc4d65c1f7b7121b3268dbfb4fec1d04075ba1bc020c58121c", "alt": "A bar chart of the number of bins against the load, from 0 to 5, with two bars at each load. The bars of one choice fall from about 370 bins at loads 0 and 1 to 14 bins at load 4 and 3 bins at load 5. The bars of two choices are about 240 at load 0, above 500 at load 1, about 220 at load 2, and 10 at load 3, with none above 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

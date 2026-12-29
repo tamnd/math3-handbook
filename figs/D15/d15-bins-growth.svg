@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.51pt" height="179.57pt" viewBox="0 0 301.51 179.57">
-<!-- figure d15-bins-growth from figs/D15/d15-bins-growth.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-bins-growth", "source": "figs/D15/d15-bins-growth.py", "function": "draw", "labels": [], "sha256": "6bf39723d31c7587d598d9e729b7a46b1f185ccb8376d7e094cc035ab53b35ce", "alt": "A plot against log10 n from 1.25 to 12 of two increasing curves. The solid upper curve, ln n over ln ln n, rises from about 2.7 to about 8.3. The dashed lower curve, ln ln n over ln 2, rises from about 1.5 to about 4.8 and flattens. Dots mark both curves at log10 n equal to 3, 6 and 9, with their values."}</metadata>
+<!-- figure d15-bins-growth from figs/D15/d15-bins-growth.py, function draw; fig:bins-growth -->
+<metadata id="m3-figure">{"name": "d15-bins-growth", "source": "figs/D15/d15-bins-growth.py", "function": "draw", "labels": ["fig:bins-growth"], "sha256": "6bf39723d31c7587d598d9e729b7a46b1f185ccb8376d7e094cc035ab53b35ce", "alt": "A plot against log10 n from 1.25 to 12 of two increasing curves. The solid upper curve, ln n over ln ln n, rises from about 2.7 to about 8.3. The dashed lower curve, ln ln n over ln 2, rises from about 1.5 to about 4.8 and flattens. Dots mark both curves at log10 n equal to 3, 6 and 9, with their values."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

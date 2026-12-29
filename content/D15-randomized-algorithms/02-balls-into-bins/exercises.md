@@ -41,7 +41,7 @@ Let $X_1, \dots, X_N$ be independent random variables with values in the interva
 :::
 
 ::: exercise exr:bins-heavy {level=2}
-Let $n \ge 3$, and let $m$ be an integer with $n\ln n \le m \le 2n\ln n$. Throw $m$ balls into $n$ bins as in @def:bins-model. Use part 2 of @cor:bins-chernoff-forms to show that the maximum load is less than $12\ln n$ with probability at least $1 - n^{-3}$. So with $m \ge n\ln n$ balls, the maximum load is at most a constant times the mean load $m/n$.
+Let $n \ge 3$, and let $m$ be an integer with $n\ln n \le m \le 2n\ln n$. Throw $m$ balls into $n$ bins as in @def:bins-model. Use part 2 of @cor:bins-chernoff-forms to show that the maximum load is less than $12\ln n$ with probability at least $1 - n^{-3}$. So for these $m$, the maximum load is at most a constant times the mean load $m/n$.
 :::
 
 ::: exercise exr:bins-coupon-lower {level=2}

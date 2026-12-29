@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.83pt" height="194.01pt" viewBox="0 0 323.83 194.01">
-<!-- figure d15-bins-layers from figs/D15/d15-bins-layers.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-bins-layers", "source": "figs/D15/d15-bins-layers.py", "function": "draw", "labels": [], "sha256": "b5419ecc002f986c91ff00ae970125cafcf639d7bf64c21594df96ad0bac5233", "alt": "A plot of log10 of the number of bins with load at least i against i from 1 to 10, for a million balls. Three stairs fall from left to right. The stair of one choice, dashed, falls slowly from near 6 at i equal to 1 to 0 near i equal to 9 or 10. The solid stair of two choices falls steeply and ends at i equal to 4. The dotted stair of the bounds of the proof starts at i equal to 6 near 5.3 and drops at each step, to about 3.2 at i equal to 9."}</metadata>
+<!-- figure d15-bins-layers from figs/D15/d15-bins-layers.py, function draw; fig:bins-layers -->
+<metadata id="m3-figure">{"name": "d15-bins-layers", "source": "figs/D15/d15-bins-layers.py", "function": "draw", "labels": ["fig:bins-layers"], "sha256": "b5419ecc002f986c91ff00ae970125cafcf639d7bf64c21594df96ad0bac5233", "alt": "A plot of log10 of the number of bins with load at least i against i from 1 to 10, for a million balls. Three stairs fall from left to right. The stair of one choice, dashed, falls slowly from near 6 at i equal to 1 to 0 near i equal to 9 or 10. The solid stair of two choices falls steeply and ends at i equal to 4. The dotted stair of the bounds of the proof starts at i equal to 6 near 5.3 and drops at each step, to about 3.2 at i equal to 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

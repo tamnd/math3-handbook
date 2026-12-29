@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.97pt" height="179.57pt" viewBox="0 0 308.97 179.57">
-<!-- figure d15-bins-poisson from figs/D15/d15-bins-poisson.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-bins-poisson", "source": "figs/D15/d15-bins-poisson.py", "function": "draw", "labels": [], "sha256": "91d52ce4529018d527dc62f8347bb69b85ff9c2548416f82c36faf9b3360621b", "alt": "A bar chart of probabilities against the load k from 0 to 5. At each k there are two bars, for 5 balls in 5 bins and for 50 balls in 50 bins, and a dot for the Poisson law with mean 1. The bars and dots lie between 0.32 and 0.41 at k equal to 0 and 1, near 0.19 at 2, near 0.06 at 3, and almost 0 at 4 and 5. The bar for 5 bins at k equal to 1 is visibly above its dot, and the bar for 50 bins almost touches its dot at every k."}</metadata>
+<!-- figure d15-bins-poisson from figs/D15/d15-bins-poisson.py, function draw; fig:bins-poisson -->
+<metadata id="m3-figure">{"name": "d15-bins-poisson", "source": "figs/D15/d15-bins-poisson.py", "function": "draw", "labels": ["fig:bins-poisson"], "sha256": "91d52ce4529018d527dc62f8347bb69b85ff9c2548416f82c36faf9b3360621b", "alt": "A bar chart of probabilities against the load k from 0 to 5. At each k there are two bars, for 5 balls in 5 bins and for 50 balls in 50 bins, and a dot for the Poisson law with mean 1. The bars and dots lie between 0.32 and 0.41 at k equal to 0 and 1, near 0.19 at 2, near 0.06 at 3, and almost 0 at 4 and 5. The bar for 5 bins at k equal to 1 is visibly above its dot, and the bar for 50 bins almost touches its dot at every k."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
