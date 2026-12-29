@@ -1,0 +1,3 @@
+# The alt text of figs/F11/f11-ntyp-loops.py in Vietnamese.
+alt:
+  f11-ntyp-loops: "Một lưới gồm chín ô trong ba cột, với các tiêu đề n bằng trừ 1, 0 và 1. Các hàng, từ dưới lên trên, chứa Omega 0, Omega 1 và Omega 2 của A tại a. Trong cột thứ nhất, cả ba ô đều được tô bóng. Trong cột thứ hai, hai ô trên cùng được tô bóng. Trong cột thứ ba, chỉ ô trên cùng được tô bóng."

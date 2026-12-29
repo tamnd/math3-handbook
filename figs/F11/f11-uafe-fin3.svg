@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.01pt" height="226.87pt" viewBox="0 0 310.01 226.87">
 <!-- figure f11-uafe-fin3 from figs/F11/f11-uafe-fin3.py, function fin3; fig:uafe-fin3 -->
-<metadata id="m3-figure">{"name": "f11-uafe-fin3", "source": "figs/F11/f11-uafe-fin3.py", "function": "fin3", "labels": ["fig:uafe-fin3"], "sha256": "dae39a8c1f088e6f5c8a361c172dc9bc70a7d21101b2f2a324a5f75d2a88e1c6", "alt": "A shaded oval labelled U zero with a point labelled Fin 3 in its middle. Six loops in the shape of petals start and end at the point and spread out in six directions, with a gap on the right for the label. They are labelled 0 1 2, 0 2 1, 1 0 2, 1 2 0, 2 0 1 and 2 1 0. The loop 0 1 2 of the identity is grey. The three loops 0 2 1, 1 0 2 and 2 1 0 of the transpositions have one color, and the two loops 1 2 0 and 2 0 1 of the 3-cycles have another color."}</metadata>
+<metadata id="m3-figure">{"name": "f11-uafe-fin3", "source": "figs/F11/f11-uafe-fin3.py", "function": "fin3", "labels": ["fig:uafe-fin3"], "sha256": "151edfde0d1537b3ace8cdd8d45ceb5382677beb627a4b97f1ff1b80caedc3c2", "alt": "A shaded oval labeled U zero with a point labeled Fin 3 in its middle. Six loops in the shape of petals start and end at the point and spread out in six directions, with a gap on the right for the label. They are labeled 0 1 2, 0 2 1, 1 0 2, 1 2 0, 2 0 1 and 2 1 0. The loop 0 1 2 of the identity is grey. The three loops 0 2 1, 1 0 2 and 2 1 0 of the transpositions have one color, and the two loops 1 2 0 and 2 0 1 of the 3-cycles have another color."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

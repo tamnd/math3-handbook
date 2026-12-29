@@ -1,0 +1,13 @@
+key: todd2014
+type: article
+authors: [Michael J. Todd]
+title: An improved Kalai-Kleitman bound for the diameter of a polyhedron
+journal: SIAM Journal on Discrete Mathematics
+volume: 28
+number: 4
+year: 2014
+pages: 1944-1947
+doi: 10.1137/140962310
+arxiv: "1402.3579"
+open: true
+note: Improves the bound of Kalai and Kleitman to (n - d) to the power log_2 d for 1 ≤ d ≤ n.

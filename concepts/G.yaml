@@ -1674,6 +1674,7 @@
     vi: []
   home: G2/08-projective-plane/05-rpp-desargues-pappus
   prerequisites: [projective-plane, field]
+  first_met: G24/12-pascal-feuerbach/01-pbf-pascal
 # G2 Classical Geometry, Chapter 10: The hyperboloid model and the Lorentz group.
 - id: lorentz-form
   term:
@@ -2158,6 +2159,7 @@
     vi: []
   home: G2/09-projective-maps/06-pmap-pascal
   prerequisites: [projective-conic]
+  first_met: G24/12-pascal-feuerbach/01-pbf-pascal
 
 # G2 Classical Geometry, Chapter 2: Isometries of the plane.
 # euclidean-isometry is the isometry of the Euclidean plane; N3 homes isometry of metric spaces, which is not in the closure of G2.
@@ -3340,6 +3342,7 @@
     en: [circle inversion]
     vi: []
   home: G2/11-disc-half-plane/01-pdh-inversion
+  first_met: G24/10-circle-inversion/01-ivc-map
   prerequisites: [circle, complex-plane]
 - id: generalized-circle
   term:
@@ -14622,6 +14625,25 @@
     vi: [các tứ giác điều hòa]
   home: G24/11-poles-polars/03-plh-quadrilateral
   prerequisites: [cyclic-quadrilateral, projective-cross-ratio, harmonic-quadruple]
+# G24 Olympiad Geometry, Chapter 12: Pascal, Brianchon and Feuerbach.
+- id: brianchon-theorem
+  term:
+    en: Brianchon's theorem
+    vi: định lý Brianchon
+  forms:
+    en: [theorem of Brianchon]
+    vi: []
+  home: G24/12-pascal-feuerbach/02-pbf-brianchon
+  prerequisites: [pascal-theorem, pole-and-polar, tangent-to-circle]
+- id: feuerbach-point
+  term:
+    en: Feuerbach point
+    vi: điểm Feuerbach
+  forms:
+    en: [Feuerbach points]
+    vi: []
+  home: G24/12-pascal-feuerbach/03-pbf-feuerbach
+  prerequisites: [nine-point-circle, incircle, excircle]
 
 # G26 Convex Geometry, Chapter 1: The theorems of Carathéodory, Radon and Helly.
 
@@ -14957,3 +14979,258 @@
   home: G26/03-polytopes/08-pltp-examples
   prerequisites: [doubly-stochastic-matrix, permutation-matrix, polytope]
   mathlib: doublyStochastic
+- id: face-lattice
+  term:
+    en: face lattice of a polytope
+    vi: dàn các mặt của đa diện
+  forms:
+    en: [face lattice, face lattices]
+    vi: [dàn các mặt]
+  home: G26/04-face-numbers/02-fltc-lattice
+  prerequisites: [polytope, exposed-face, lattice-order, graded-poset]
+- id: f-vector
+  term:
+    en: f-vector
+    vi: f-vectơ
+  forms:
+    en: [f-vectors]
+    vi: [các f-vectơ]
+  home: G26/04-face-numbers/01-fltc-opening
+  prerequisites: [polytope, exposed-face]
+- id: h-vector
+  term:
+    en: h-vector
+    vi: h-vectơ
+  forms:
+    en: [h-vectors]
+    vi: [các h-vectơ]
+  home: G26/04-face-numbers/05-fltc-h-vector
+  prerequisites: [simple-polytope, simplicial-polytope, f-vector]
+- id: shelling
+  term:
+    en: shelling
+    vi: thứ tự bóc vỏ
+  forms:
+    en: [shellings]
+    vi: [các thứ tự bóc vỏ]
+  home: G26/04-face-numbers/03-fltc-shelling
+  prerequisites: [polytope, exposed-face]
+- id: line-shelling
+  term:
+    en: line shelling
+    vi: thứ tự bóc vỏ theo đường thẳng
+  forms:
+    en: [line shellings]
+    vi: [các thứ tự bóc vỏ theo đường thẳng]
+  home: G26/04-face-numbers/03-fltc-shelling
+  prerequisites: [shelling, polar-polytope]
+- id: euler-poincare-relation
+  term:
+    en: Euler's relation for polytopes
+    vi: hệ thức Euler cho đa diện
+  forms:
+    en: [Euler's relation]
+    vi: [hệ thức Euler]
+  home: G26/04-face-numbers/04-fltc-euler
+  prerequisites: [f-vector, line-shelling]
+- id: dehn-sommerville-relations
+  term:
+    en: Dehn-Sommerville relations
+    vi: các hệ thức Dehn-Sommerville
+  forms:
+    en: [Dehn-Sommerville relation]
+    vi: [hệ thức Dehn-Sommerville]
+  home: G26/04-face-numbers/05-fltc-h-vector
+  prerequisites: [h-vector]
+- id: cyclic-polytope
+  term:
+    en: cyclic polytope
+    vi: đa diện cyclic
+  forms:
+    en: [cyclic polytopes]
+    vi: [các đa diện cyclic]
+  home: G26/04-face-numbers/07-fltc-cyclic
+  prerequisites: [moment-curve, simplicial-polytope]
+- id: moment-curve
+  term:
+    en: moment curve
+    vi: đường cong mômen
+  forms:
+    en: [moment curves]
+    vi: [các đường cong mômen]
+  home: G26/04-face-numbers/07-fltc-cyclic
+  prerequisites: [polytope]
+- id: gale-evenness-condition
+  term:
+    en: Gale's evenness condition
+    vi: điều kiện chẵn Gale
+  forms:
+    en: [evenness condition]
+    vi: [điều kiện chẵn]
+  home: G26/04-face-numbers/07-fltc-cyclic
+  prerequisites: [cyclic-polytope]
+- id: upper-bound-theorem
+  term:
+    en: upper bound theorem
+    vi: định lý chặn trên
+  forms:
+    en: [upper bound theorem for polytopes]
+    vi: [định lý chặn trên cho đa diện]
+  home: G26/04-face-numbers/08-fltc-upper-bound
+  prerequisites: [cyclic-polytope, h-vector, dehn-sommerville-relations]
+- id: polytope-graph
+  term:
+    en: graph of a polytope
+    vi: đồ thị của đa diện
+  forms:
+    en: [graphs of polytopes]
+    vi: [các đồ thị của đa diện]
+  home: G26/04-face-numbers/09-fltc-graphs
+  prerequisites: [polytope, simple-graph]
+- id: balinski-theorem
+  term:
+    en: Balinski's theorem
+    vi: định lý Balinski
+  forms:
+    en: [theorem of Balinski]
+    vi: [định lý của Balinski]
+  home: G26/04-face-numbers/09-fltc-graphs
+  prerequisites: [polytope-graph]
+- id: g-theorem
+  term:
+    en: g-theorem
+    vi: g-định lý
+  forms:
+    en: [g-theorem for polytopes]
+    vi: [g-định lý cho đa diện]
+  home: G26/04-face-numbers/08-fltc-upper-bound
+  prerequisites: [h-vector, simplicial-polytope]
+- id: brunn-theorem-sections
+  term:
+    en: Brunn's theorem on sections
+    vi: định lý Brunn về thiết diện
+  home: G26/05-brunn-minkowski/03-brmk-sections
+  prerequisites: [convex-body, minkowski-sum, lebesgue-measure]
+  mathlib: none
+- id: grunbaum-inequality
+  term:
+    en: Grünbaum's inequality
+    vi: bất đẳng thức Grünbaum
+  home: G26/05-brunn-minkowski/03-brmk-sections
+  prerequisites: [convex-body, brunn-theorem-sections]
+  mathlib: none
+- id: minkowski-content
+  term:
+    en: Minkowski content
+    vi: dung lượng Minkowski
+  home: G26/05-brunn-minkowski/05-brmk-content
+  prerequisites: [lebesgue-measure, minkowski-sum]
+  mathlib: none
+- id: difference-body
+  term:
+    en: difference body
+    vi: vật thể hiệu
+  forms:
+    en: [difference bodies]
+    vi: [các vật thể hiệu]
+  home: G26/05-brunn-minkowski/06-brmk-difference
+  prerequisites: [convex-body, minkowski-sum]
+  mathlib: none
+- id: rogers-shephard-inequality
+  term:
+    en: Rogers-Shephard inequality
+    vi: bất đẳng thức Rogers-Shephard
+  home: G26/05-brunn-minkowski/06-brmk-difference
+  prerequisites: [difference-body, lebesgue-measure]
+  mathlib: none
+- id: parallel-body
+  term:
+    en: parallel body
+    vi: vật thể song song
+  forms:
+    en: [parallel bodies]
+    vi: [các vật thể song song]
+  home: G26/06-mixed-volumes/01-mixv-opening
+  prerequisites: [convex-body, minkowski-sum]
+  mathlib: none
+- id: mixed-volume
+  term:
+    en: mixed volume
+    vi: thể tích hỗn hợp
+  forms:
+    en: [mixed volumes]
+    vi: [các thể tích hỗn hợp]
+  home: G26/06-mixed-volumes/03-mixv-polynomial
+  prerequisites: [convex-body, minkowski-sum, lebesgue-measure]
+  mathlib: none
+- id: minkowski-first-inequality
+  term:
+    en: "Minkowski's first inequality"
+    vi: bất đẳng thức thứ nhất của Minkowski
+  home: G26/06-mixed-volumes/04-mixv-rules
+  prerequisites: [mixed-volume, brunn-minkowski-inequality]
+  mathlib: none
+- id: mixed-subdivision
+  term:
+    en: mixed subdivision
+    vi: phân hoạch hỗn hợp
+  forms:
+    en: [mixed subdivisions]
+    vi: [các phân hoạch hỗn hợp]
+  home: G26/06-mixed-volumes/05-mixv-examples
+  prerequisites: [polytope, minkowski-sum]
+  mathlib: none
+- id: mixed-area-measure
+  term:
+    en: mixed area measure
+    vi: độ đo diện tích hỗn hợp
+  forms:
+    en: [mixed area measures]
+    vi: [các độ đo diện tích hỗn hợp]
+  home: G26/06-mixed-volumes/06-mixv-area
+  prerequisites: [mixed-volume, support-function-convex-body]
+  mathlib: none
+- id: steiner-polynomial
+  term:
+    en: Steiner polynomial
+    vi: đa thức Steiner
+  home: G26/06-mixed-volumes/07-mixv-steiner
+  prerequisites: [parallel-body, mixed-volume]
+  mathlib: none
+- id: quermassintegral
+  term:
+    en: quermassintegral
+    vi: tích phân quermass
+  forms:
+    en: [quermassintegrals]
+    vi: [các tích phân quermass]
+  home: G26/06-mixed-volumes/07-mixv-steiner
+  prerequisites: [mixed-volume]
+  mathlib: none
+- id: intrinsic-volume
+  term:
+    en: intrinsic volume
+    vi: thể tích nội tại
+  forms:
+    en: [intrinsic volumes]
+    vi: [các thể tích nội tại]
+  home: G26/06-mixed-volumes/07-mixv-steiner
+  prerequisites: [quermassintegral]
+  mathlib: none
+- id: kubota-formula
+  term:
+    en: "Kubota's formula"
+    vi: công thức Kubota
+  home: G26/06-mixed-volumes/08-mixv-projections
+  prerequisites: [intrinsic-volume, orthogonal-projection]
+  mathlib: none
+- id: mixed-discriminant
+  term:
+    en: mixed discriminant
+    vi: biệt thức hỗn hợp
+  forms:
+    en: [mixed discriminants]
+    vi: [các biệt thức hỗn hợp]
+  home: G26/06-mixed-volumes/09-mixv-smooth
+  prerequisites: [determinant, mixed-volume]
+  mathlib: none

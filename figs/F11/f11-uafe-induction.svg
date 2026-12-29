@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.01pt" height="183.67pt" viewBox="0 0 321.01 183.67">
 <!-- figure f11-uafe-induction from figs/F11/f11-uafe-induction.py, function induction; fig:uafe-induction -->
-<metadata id="m3-figure">{"name": "f11-uafe-induction", "source": "figs/F11/f11-uafe-induction.py", "function": "induction", "labels": ["fig:uafe-induction"], "sha256": "91c27cd904a5b699689448e255f90b32102db845e29a9cfb91405a485a56eea3", "alt": "A shaded blob labelled sum over B in U i of A equivalent to B. Near its middle is a point labelled A, id A, the center. Five other points in the blob are labelled B, e; B, e prime; C, f; A, g and D, h. From each of these five points a curved arrow goes to the center."}</metadata>
+<metadata id="m3-figure">{"name": "f11-uafe-induction", "source": "figs/F11/f11-uafe-induction.py", "function": "induction", "labels": ["fig:uafe-induction"], "sha256": "19c180ebb3c149381257428dc0ac4b93f22aba5127ea96a603d8369347727038", "alt": "A shaded blob labeled sum over B in U i of A equivalent to B. Near its middle is a point labeled A, id A, the center. Five other points in the blob are labeled B, e; B, e prime; C, f; A, g and D, h. From each of these five points a curved arrow goes to the center."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

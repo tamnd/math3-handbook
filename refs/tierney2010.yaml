@@ -1,0 +1,11 @@
+key: tierney2010
+type: chapter
+authors: [Myles Tierney]
+title: "Axiomatic sheaf theory: some constructions and applications"
+booktitle: Categories and Commutative Algebra
+publisher: Springer
+year: 2010
+pages: 249-326
+doi: 10.1007/978-3-642-10979-9_8
+open: false
+note: Lecture notes from a C.I.M.E. course, reprinted by Springer in 2010. They build sheaf theory inside an elementary topos from a topology on the object of truth values.

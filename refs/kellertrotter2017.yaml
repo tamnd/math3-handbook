@@ -1,0 +1,10 @@
+key: kellertrotter2017
+type: book
+authors: [Mitchel T. Keller, William T. Trotter]
+title: Applied Combinatorics
+edition: 2017
+publisher: Mitchel T. Keller and William T. Trotter
+year: 2017
+url: https://rellek.net/book/app-comb.html
+open: true
+note: An open textbook. Chapter 6 treats posets, Dilworth's theorem and interval orders, with Fishburn's theorem as Theorem 6.29.

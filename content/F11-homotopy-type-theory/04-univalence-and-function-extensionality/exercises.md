@@ -40,7 +40,7 @@ Let $A \simeq A'$ and $B \simeq B'$, with all four types in $\mathcal{U}$. Prove
 :::
 
 ::: exercise exr:uafe-w-nat {level=2}
-Add the W-types of F7 (@def:indt-w-type) to the rules. Let $W$ be the W-type with the shapes $\mathbf{2}$ and the places $B(0_{\mathbf{2}}) := \mathbf{0}$ and $B(1_{\mathbf{2}}) := \mathbf{1}$. Prove $W \simeq \mathbb{N}$. Say at which step you use function extensionality, and compare with @prop:indt-nat-w.
+Add the W-types of F7 (@def:indt-w-type) to the rules. Let $W$ be the W-type with the labels $\mathbf{2}$ and the branch types $B(0_{\mathbf{2}}) := \mathbf{0}$ and $B(1_{\mathbf{2}}) := \mathbf{1}$. Prove $W \simeq \mathbb{N}$. Say at which step you use function extensionality, and compare with @prop:indt-nat-w.
 :::
 
 ::: exercise exr:uafe-sigma-to-a {level=2}

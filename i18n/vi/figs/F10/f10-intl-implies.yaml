@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-intl-implies.py in Vietnamese.
+'none': 'không có'
+'$P \Rightarrow Q$ holds at $r$, and $\neg P$ fails at $r$': '$P \Rightarrow Q$ đúng tại $r$, còn $\neg P$ không đúng tại $r$'
+alt:
+  f10-intl-implies: "Một cây có bốn nút với gốc r ở dưới cùng, u và v ở trên nó, và w ở trên u. Nút r mang nhãn không có, u và w mang nhãn P, Q, và v mang nhãn Q. Dưới gốc: P kéo theo Q đúng tại r, còn không P không đúng tại r."

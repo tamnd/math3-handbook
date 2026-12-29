@@ -1,0 +1,11 @@
+key: isbell1972
+type: article
+authors: [John R. Isbell]
+title: Atomless parts of spaces
+journal: Mathematica Scandinavica
+volume: 31
+pages: 5-32
+year: 1972
+doi: 10.7146/math.scand.a-11409
+open: true
+note: Introduces the name locale for a complete lattice of open sets taken as a generalized space, and studies its sublocales. The introduction (pages 5-6) says that each locale has a smallest dense sublocale, and that the sublocales of the line given by the rationals and by the irrationals meet in a sublocale with no point.

@@ -53,7 +53,7 @@ Equivalence induction needs a statement about all pairs $(B, e)$, with $B$ free.
 :::
 
 ::: example ex:uafe-invariance (Properties move along equivalences)
-Let $Q : \mathcal{U}_i \to \mathcal{U}_k$ be any family, read as a property of types. We prove that for each $e : A \simeq B$ there is a map $Q(A) \to Q(B)$. Take $P(B, e) := Q(A) \to Q(B)$ and $d := \mathrm{id}_{Q(A)}$. @thm:uafe-equivalence-induction gives the maps, and the map for $\mathrm{id}_A$ is $\mathrm{id}_{Q(A)}$ up to a path. For instance, if $A$ has an element $a$ with $\prod_{x : A} (a = x)$, then so does $B$. Here $Q(X) := \mathrm{isContr}(X)$ (@def:idty-contractible).
+Let $Q : \mathcal{U}_i \to \mathcal{U}_k$ be any family, read as a property of types. For each $e : A \simeq B$ we construct a map $Q(A) \to Q(B)$. Take $P(B, e) := Q(A) \to Q(B)$ and $d := \mathrm{id}_{Q(A)}$. @thm:uafe-equivalence-induction gives the maps, and the map for $\mathrm{id}_A$ is $\mathrm{id}_{Q(A)}$ up to a path. For instance, if $A$ has an element $a$ with $\prod_{x : A} (a = x)$, then so does $B$. Here $Q(X) := \mathrm{isContr}(X)$ (@def:idty-contractible).
 :::
 
 The map of @ex:uafe-invariance can also be written as $\mathrm{transport}^Q(\mathrm{ua}(e), -)$. @sec:uafe-structure proves that the two maps agree up to a path, and it uses equivalence induction for this. The next section uses it to prove function extensionality.

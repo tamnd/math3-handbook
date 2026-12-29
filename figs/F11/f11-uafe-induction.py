@@ -45,8 +45,8 @@ assert inside(CENTER) and all(inside(p) for p, _ in PAIRS.values())
 for k, (p, _) in PAIRS.items():
     r = ROUTES[k]
     assert np.hypot(*(r[0] - p)) < 0.11 and np.hypot(*(r[-1] - CENTER)) < 0.13
-ALT = ("A shaded blob labelled sum over B in U i of A equivalent to B. Near its middle is a point labelled A, id A, "
-       "the center. Five other points in the blob are labelled B, e; B, e prime; C, f; A, g and D, h. From each "
+ALT = ("A shaded blob labeled sum over B in U i of A equivalent to B. Near its middle is a point labeled A, id A, "
+       "the center. Five other points in the blob are labeled B, e; B, e prime; C, f; A, g and D, h. From each "
        "of these five points a curved arrow goes to the center.")
 
 

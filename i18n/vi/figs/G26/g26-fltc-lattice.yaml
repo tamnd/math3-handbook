@@ -1,0 +1,3 @@
+# The labels of figs/G26/g26-fltc-lattice.py in Vietnamese.
+alt:
+  g26-fltc-lattice: "Một sơ đồ gồm năm hàng. Hàng dưới cùng chứa tập rỗng, hàng tiếp theo chứa năm đỉnh từ 1 đến 5, hàng giữa chứa tám cạnh 12, 23, 34, 14, 15, 25, 35, 45, hàng tiếp theo chứa năm mặt tối đa 1234, 125, 235, 345, 145, và hàng trên cùng chứa hình chóp P. Các đường nối mỗi mặt với các mặt ở hàng kế tiếp chứa nó. Đỉnh chóp 5, bốn cạnh và bốn tam giác chứa nó, hình chóp P, và các đường nối giữa chúng được vẽ có màu và đậm nét."

@@ -8,7 +8,7 @@ $$ \mathrm{isProp}(A) := \prod_{x, y : A} (x = y), \qquad \mathrm{isSet}(A) := \
 
 A type $A$ with an element of $\mathrm{isProp}(A)$ is a **mere proposition**, or a proposition for short. A type with an element of $\mathrm{isSet}(A)$ is a **set in type theory**, or a set for short. For $A : \mathcal{U}_i$ both types lie in $\mathcal{U}_i$. The word "mere" says that a proof of a proposition carries no information beyond the fact that there is one: any two proofs are equal. The types $\mathbf{0}$ and $\mathbf{1}$ are propositions, and $\mathbf{2}$ is not (@exr:ntyp-small-props).
 
-We never write $\mathrm{Prop}$ for the type of propositions. In Lean, `Prop` is a universe with proof irrelevance built into the rules, so every type in it is a proposition by a judgment. In this volume being a proposition is a property that needs a proof.
+We never write $\mathrm{Prop}$ for the type of propositions. In Lean, `Prop` is a universe with proof irrelevance built into the rules, so every type in it is a proposition by a judgement. In this volume being a proposition is a property that needs a proof.
 
 ## Three forms of one property
 
