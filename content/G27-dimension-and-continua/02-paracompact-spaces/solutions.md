@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:pcpt-opening
 1. The space $[0, \omega) = \{ 0, 1, 2, \ldots \}$ is discrete. The sets $\{ n \} \subseteq [0, n + 1)$ form an open refinement, and the neighbourhood $\{ n \}$ of $n$ meets only one of them. So the refinement is locally finite.
 2. The first step uses that $[0, \omega_1)$ is sequentially compact. G1 proves this with the fact: the supremum of a sequence of countable ordinals is countable, so it lies below $\omega_1$.
-3. Yes. Let $\beta$ be the least ordinal such that $[\beta, \omega_1]$ lies in the union of finitely many members of an open cover. If $\beta > 0$, a member that contains $\beta$ contains an interval $(\gamma, \beta]$ with $\gamma < \beta$, and then $[\gamma + 1, \omega_1]$ is covered by finitely many members, against the choice of $\beta$. So $\beta = 0$, the space is compact, and a compact space is paracompact.
+3. Yes. Let $\beta$ be the least ordinal such that $[\beta, \omega_1]$ lies in the union of finitely many members of an open cover. If $\beta > 0$, a member that contains $\beta$ contains an interval $(\gamma, \beta]$ with $\gamma < \beta$, and then $[\gamma, \omega_1]$ is covered by finitely many members, one more for the point $\gamma$, against the choice of $\beta$, since $\gamma < \beta$. So $\beta = 0$, the space is compact, and a compact space is paracompact.
 :::
 
 ::: answer chk:pcpt-recall
@@ -35,7 +35,7 @@ title: Solutions
 :::
 
 ::: answer chk:pcpt-nerves
-1. The intervals $(n - 1, n + 1)$ and $(m - 1, m + 1)$ meet exactly when $|n - m| \le 1$, and no three of them have a common point. So the nerve has the vertices $n \in \mathbb{Z}$ and the edges $\{ n, n + 1 \}$. Its space is a copy of $\mathbb{R}$ cut at the integers.
+1. The intervals $(n - 1, n + 1)$ and $(m - 1, m + 1)$ meet exactly when $|n - m| \le 1$, and no three of them have a common point. So the nerve has the vertices $n \in \mathbb{Z}$ and the edges $\{ n, n + 1 \}$. Its space is a copy of $\mathbb{R}$, with the vertices at the integers.
 2. If $U_s = \emptyset$, the set $\{ s \}$ is not a simplex, and a simplicial complex must contain each one point set.
 3. The point $\varphi(x)$ is the vertex $1$ when $\varphi_1(x) = 1$, that is, for $x \in [\tfrac23, \tfrac43]$. The set $\varphi^{-1}(\operatorname{St} 1) = \{ \varphi_1 > 0 \}$ is $(\tfrac13, \tfrac53)$, which lies in $U_1 = (0, 2)$.
 :::

@@ -361,8 +361,9 @@ func Homology(simplices [][]int) []Group {
 // Canonical returns the coordinates of the canonical map at the point x, as a map from the index of a member to its
 // coordinate. The partition of unity is phi_U = psi_U / (sum of all psi), where psi_U(x) is the product over the axes
 // of the distance from x_i to the complement of the interval of U. So phi_U(x) > 0 exactly when x lies in U, and
-// the support of phi_U is the closure of U. The keys of the result are the members that contain x. The function
-// returns nil if no member contains x.
+// the support of phi_U is the closure of U. So this partition is not dominated by the cover in the sense of
+// def:pcpt-canonical; it has phi_U > 0 exactly on U, which is all that the carrier and open-star properties need.
+// The keys of the result are the members that contain x. The function returns nil if no member contains x.
 func Canonical(s Space, cover []Box, x []float64) map[int]float64 {
 	w := map[int]float64{}
 	total := 0.0

@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The space $[0, \omega_1)$, the long line and the Sorgenfrey plane are not paracompact. A space with partitions of unity dominated by all open covers is paracompact (@prop:pcpt-omega-one).
+- The space $[0, \omega_1)$, the long line and the Sorgenfrey plane are not paracompact. A space with partitions of unity dominated by all open covers is paracompact (@sec:pcpt-opening).
 - A point-finite open cover of a normal space has an open shrinking (@prop:pcpt-shrinking).
 - For a regular space, paracompactness is the same as σ-locally finite open refinements, locally finite refinements, or locally finite closed refinements (@thm:pcpt-michael).
 - Two barycentric refinements in a row give a star refinement. A $T_1$ space is paracompact and Hausdorff exactly when each open cover has an open barycentric refinement, or an open star refinement (@lem:pcpt-bary-star, @thm:pcpt-stone-star).

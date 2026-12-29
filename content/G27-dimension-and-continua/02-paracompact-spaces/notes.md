@@ -14,4 +14,4 @@ In Mathlib [@mathlib2026], the file `Mathlib/Topology/Compactness/Paracompact.le
 
 ## Other books
 
-Engelking [@engelking1989, Chapter 5] proves the theorems of Michael and Stone, with many more conditions, and treats countable paracompactness. Munkres [@munkres2000, Section 41] gives Michael's theorem and partitions of unity at the level of a first course. Hatcher [@hatcher2002, Section 4.G] uses nerves and partitions of unity to prove that a paracompact space is homotopy equivalent to the nerve of an open cover whose finite intersections are empty or contractible.
+Engelking [@engelking1989, Chapter 5] proves the theorems of Michael and Stone, with many more conditions, and treats countable paracompactness. Munkres [@munkres2000, Section 41] gives Michael's theorem and partitions of unity at the level of a first course. Hatcher [@hatcher2002, Section 4.G] uses nerves and partitions of unity to prove that a paracompact Hausdorff space is homotopy equivalent to the nerve of an open cover whose finite intersections are empty or contractible.

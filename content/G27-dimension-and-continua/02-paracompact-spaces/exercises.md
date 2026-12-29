@@ -11,7 +11,7 @@ Show that a discrete family is locally finite, and that a locally finite family 
 :::
 
 ::: exercise exr:pcpt-two-sets {level=1}
-Let $\{ U, V \}$ be an open cover of $X$ by nonempty sets with $U \cap V \neq \emptyset$, and let $(\varphi_U, \varphi_V)$ be a partition of unity dominated by it. Describe $N(\mathcal{U})$. Identify $|N(\mathcal{U})|$ with $[0, 1]$ by $t \mapsto t_V$, and show that the canonical map becomes $\varphi_V$. What changes when $U \cap V = \emptyset$?
+Let $\mathcal{U} = \{ U, V \}$ be an open cover of $X$ by nonempty sets with $U \cap V \neq \emptyset$, and let $(\varphi_U, \varphi_V)$ be a partition of unity dominated by it. Describe $N(\mathcal{U})$. Identify $|N(\mathcal{U})|$ with $[0, 1]$ by $t \mapsto t_V$, and show that the canonical map becomes $\varphi_V$. What changes when $U \cap V = \emptyset$?
 :::
 
 ::: exercise exr:pcpt-bary-interval {level=1}
@@ -47,7 +47,7 @@ Let $X$ be paracompact and Hausdorff, and let $a, b \colon X \to \mathbb{R}$ wit
 
 1. Show that $\Phi(x) = [a(x), b(x)]$ is lower semicontinuous in the sense of Section 2.8.
 2. Let $\varepsilon > 0$. Use a partition of unity to find a continuous $f$ with $a - \varepsilon < f < b + \varepsilon$.
-3. Repeat step 2 with $\varepsilon = 2^{-n}$ for $\Phi_n(x) = [\max(a, f_n - 2^{-n}), \min(b, f_n + 2^{-n})]$ to find a continuous $f$ with $a \le f \le b$.
+3. Apply step 2 with $\varepsilon = 2^{-n-1}$ to $\Phi_n(x) = [\max(a, f_n - 2^{-n}), \min(b, f_n + 2^{-n})]$ to find $f_{n+1}$, and show that the $f_n$ converge uniformly to a continuous $f$ with $a \le f \le b$.
 :::
 
 ::: exercise exr:pcpt-torus-nerve {level=2 compute=true}

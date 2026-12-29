@@ -9,7 +9,7 @@ Michael's theorem gives paracompactness for the Lindelöf regular spaces. Produc
 Section 2.3 showed that a regular Lindelöf space is paracompact (@def:sax-lindelof). So are the regular spaces with a countable base, and the regular σ-compact spaces, since in both each open cover has a countable subcover.
 
 ::: example ex:pcpt-sorgenfrey (The Sorgenfrey line is paracompact)
-The Sorgenfrey line $\mathbb{R}_{\ell}$ is Lindelöf (@prop:sax-sorgenfrey) and regular (@prop:sax-sorgenfrey-plane). So it is paracompact by condition (2) of @thm:pcpt-michael. It is also Hausdorff, so it is normal, which G1 proved in another way.
+The Sorgenfrey line $\mathbb{R}_{\ell}$ is Lindelöf (@prop:sax-sorgenfrey) and regular (@sec:sax-normal). So it is paracompact by condition (2) of @thm:pcpt-michael. It is also Hausdorff, so it is normal, which G1 proved in another way.
 
 Its square $\mathbb{R}_{\ell}^2$ is Hausdorff and not normal (@prop:sax-sorgenfrey-plane). By Dieudonné's theorem it is not paracompact. So the product of two paracompact Hausdorff spaces need not be paracompact. Section 2.1 gave an explicit open cover of $\mathbb{R}_{\ell}^2$ without a locally finite open refinement.
 :::

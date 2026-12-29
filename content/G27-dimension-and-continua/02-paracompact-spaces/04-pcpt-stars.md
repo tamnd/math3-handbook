@@ -75,6 +75,14 @@ $$ S_{n+1}(y) \subseteq S_{n+1}(S_{n+1}(x)) \subseteq S_n(x) \subseteq U_\alpha 
 This gives $\alpha(y) \le \alpha < \beta$, a contradiction. So the refinement is σ-discrete, and $X$ is paracompact.
 :::
 
+::: corollary cor:pcpt-sigma-discrete (σ-discrete refinements) {lean="none: Mathlib has no σ-discrete families; the tie waits for Math3/G27/Ch02Paracompact.lean"}
+Each open cover of a paracompact Hausdorff space has a σ-discrete open refinement.
+:::
+
+::: proof
+By (1) ⇒ (3) of @thm:pcpt-stone-star, each open cover of the space has an open star refinement. From these, the proof of (3) ⇒ (1) builds a σ-discrete open refinement of the given cover.
+:::
+
 ::: check chk:pcpt-stars
 1. Compute $\operatorname{St}(0, \mathcal{V})$ for the cover $\mathcal{V}$ of @ex:pcpt-star-line.
 2. Show that the cofinite topology on $\mathbb{N}$ has an open cover with no open star refinement.
