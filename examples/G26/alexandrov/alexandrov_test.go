@@ -196,7 +196,7 @@ func TestPoset(t *testing.T) {
 		near(t, "poset: N_i for the element 1", float64(N1[i]), float64(w1[i]), 0)
 		near(t, "poset: N_i for the element 4", float64(N4[i]), float64(w4[i]), 0)
 	}
-	// Exercise exr:alfe-extensions: 0 < 2, 1 < 2, 1 < 3.
+	// Exercise exr:alfe-small-poset: 0 < 2, 1 < 2, 1 < 3.
 	total, N := ExtensionRows(4, [][2]int{{0, 2}, {1, 2}, {1, 3}}, 1)
 	near(t, "small poset: linear extensions", float64(total), 5, 0)
 	for i, w := range []int64{3, 2, 0, 0} {

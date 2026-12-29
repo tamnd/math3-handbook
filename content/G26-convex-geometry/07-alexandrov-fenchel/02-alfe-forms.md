@@ -41,7 +41,7 @@ is a binary quadratic form with a positive first coefficient and the negative di
 1 and 5 are equivalent. By @thm:spectral-real and @cor:principal-axes there is an orthonormal basis $q_1, \dots, q_N$ of eigenvectors with eigenvalues $\lambda_1 \ge \dots \ge \lambda_N$, and $Q(x, x) = \sum_k \lambda_k y_k^2$ with $y_k = q_k \cdot x$. If $\lambda_1 \le 0$, then $Q(x, x) \le 0$ for all $x$, so 1 fails. If $\lambda_2 > 0$, then $Q$ is positive definite on the span of $q_1$ and $q_2$, so 1 fails. So 1 implies $\lambda_1 > 0 \ge \lambda_2$, which is 5. Conversely let $\lambda_1 > 0 \ge \lambda_2$. Then $Q(q_1, q_1) > 0$. In a subspace $U$ of dimension $2$ there is a nonzero $x$ with $y_1 = q_1 \cdot x = 0$, and then $Q(x, x) = \sum_{k \ge 2} \lambda_k y_k^2 \le 0$.
 :::
 
-Conditions 1 and 5 do not mention $w$. So if 2, 3 or 4 holds for one $w$ with $Q(w, w) > 0$, all the conditions hold for every such $w$. In our proofs we check condition 3 for one well chosen $w$, and we use condition 4.
+Conditions 1, 4 and 5 do not mention $w$. So if 2 or 3 holds for one $w$ with $Q(w, w) > 0$, all the conditions hold for every such $w$. In our proofs we check condition 3 for one well chosen $w$, and we use condition 4.
 
 A change of variables does not change condition 1. If $T$ is an invertible linear map, then $Q$ has one positive direction exactly when $(x, y) \mapsto Q(Tx, Ty)$ has one, since $T$ maps planes to planes.
 
@@ -65,9 +65,9 @@ Let $M$ be a symmetric irreducible $N \times N$ matrix with $M_{ij} \ge 0$ for a
 :::
 
 ::: proof
-First we show that each eigenvector $x$ for $\lambda_1$ has $|x|$ positive. Let $x$ be such a vector with $|x| = 1$ in length, and let $z = |x|$. Then $x^{\mathsf T} M x = \lambda_1$, and
+First we show that each eigenvector $x$ for $\lambda_1$ has $|x|$ positive. Let $x$ be such a vector with $\lVert x \rVert = 1$, and let $z = |x|$. Then $x^{\mathsf T} M x = \lambda_1$, and
 $$ z^{\mathsf T} M z = \sum_i M_{ii} x_i^2 + \sum_{i \ne j} M_{ij} |x_i| |x_j| \ge \sum_{i, j} M_{ij} x_i x_j = \lambda_1 , $$
-since $M_{ij} \ge 0$ for $i \ne j$. By @thm:rayleigh, $z^{\mathsf T} M z \le \lambda_1$, so $z^{\mathsf T} M z = \lambda_1$. In the coordinates of @cor:principal-axes, $\sum_k (\lambda_1 - \lambda_k) y_k^2 = 0$, so $y_k = 0$ whenever $\lambda_k < \lambda_1$. So $z$ is an eigenvector for $\lambda_1$. Let $Z = \{k : z_k = 0\}$, and suppose that $Z$ is not empty. It is not all of $\{1, \dots, N\}$, since $|z| = 1$. The graph is connected, so there are $k \in Z$ and $l \notin Z$ with $M_{kl} > 0$. Then
+since $M_{ij} \ge 0$ for $i \ne j$. By @thm:rayleigh, $z^{\mathsf T} M z \le \lambda_1$, so $z^{\mathsf T} M z = \lambda_1$. In the coordinates of @cor:principal-axes, $\sum_k (\lambda_1 - \lambda_k) y_k^2 = 0$, so $y_k = 0$ whenever $\lambda_k < \lambda_1$. So $z$ is an eigenvector for $\lambda_1$. Let $Z = \{k : z_k = 0\}$, and suppose that $Z$ is not empty. It is not all of $\{1, \dots, N\}$, since $\lVert z \rVert = 1$. The graph is connected, so there are $k \in Z$ and $l \notin Z$ with $M_{kl} > 0$. Then
 $$ 0 = \lambda_1 z_k = (Mz)_k = \sum_{j \ne k} M_{kj} z_j \ge M_{kl} z_l > 0 , $$
 which is false. So $z$ is positive.
 

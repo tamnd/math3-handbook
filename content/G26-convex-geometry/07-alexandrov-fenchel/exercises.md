@@ -18,8 +18,8 @@ Let $P = \{0, 1, 2, 3\}$ with $0 < 2$, $1 < 2$ and $1 < 3$, and let $z = 1$. Lis
 Compute $D(\operatorname{diag}(1, 4), \operatorname{diag}(4, 1))$ in two ways: from the alternating sum and from @eq:alfe-per. Check @thm:alfe-mixed-discriminants.
 :::
 
-::: exercise exr:alfe-waerden {level=1}
-Show that each doubly stochastic $2 \times 2$ matrix has a permanent of at least $1/2$, with equality only when all entries are $1/2$.
+::: exercise exr:alfe-pascal {level=1}
+Fix $k \ge 1$ and $N > k$. Show that the numbers $a_m = \binom{m}{k}$, $m = k, k + 1, \dots, N$, in one column of Pascal's triangle form a log-concave sequence. Is the sequence $1, 2, 6, 20, \dots$ of the numbers $\binom{2m}{m}$ log-concave?
 :::
 
 ::: exercise exr:alfe-hexagon {level=2 compute=true}
@@ -46,12 +46,24 @@ Let $a_1, \dots, a_n > 0$, and let $e_j$ be the elementary symmetric polynomials
 Let $Z \subseteq \mathbb{R}^3$ be a solid cylinder of radius $r$ and height $h$. Show that $\operatorname{vol}(Z + tB) = \pi r^2 h + (2\pi r^2 + 2\pi r h) t + (\pi h + \pi^2 r) t^2 + \frac{4\pi}{3} t^3$. Show that $W_1^2 \ge W_0 W_2$ means $4r^2 + (8 - 3\pi) rh + h^2 \ge 0$, and check this directly.
 :::
 
+::: exercise exr:alfe-interlacing {level=2}
+Let $n \ge 2$, let $A$ be a symmetric $n \times n$ matrix with the eigenvalues $\lambda_1 \ge \dots \ge \lambda_n$, and let $Q(x, y) = x^{\mathsf T} A y$. Let $U \subseteq \mathbb{R}^n$ be a subspace of dimension $n - 1$, and let $\mu_1 \ge \dots \ge \mu_{n-1}$ be the eigenvalues of the matrix of $Q$ in an orthonormal basis of $U$. Show that $\lambda_i \ge \mu_i \ge \lambda_{i+1}$ for $1 \le i \le n - 1$. Use this to show again that condition 2 of @lem:alfe-hyperbolic implies condition 5.
+:::
+
 ::: exercise exr:alfe-zeros {level=2}
 Let $z$ have exactly $a$ elements below it and $b$ elements above it. Show without geometry that $N_i > 0$ exactly when $a + 1 \le i \le n - b$.
 :::
 
 ::: exercise exr:alfe-several {level=3}
 Let $1 \le m \le n$, and let $K_1, \dots, K_m, C_{m+1}, \dots, C_n$ be convex bodies in $\mathbb{R}^n$. Write $C = (C_{m+1}, \dots, C_n)$. Show that $V(K_1, \dots, K_m, C)^m \ge \prod_{i=1}^m V(K_i[m], C)$.
+:::
+
+::: exercise exr:alfe-plane-equality {level=3}
+Let $K$ and $L$ be convex bodies in the plane with interior points and $V(K, L)^2 = \operatorname{vol}(K) \operatorname{vol}(L)$. Prove that $K = aL + x$ with $a > 0$, but use only the inequality @eq:alfe-plane and not the case of equality in @thm:mixv-first. First show $V(K, M) = a V(L, M)$ for all convex bodies $M$, with $a = V(K, L)/\operatorname{vol}(L)$. Then take triangles for $M$.
+:::
+
+::: exercise exr:alfe-waerden {level=3}
+Let $A$ be a doubly stochastic $k \times k$ matrix. For $k = 2$ and $k = 3$ show that $\operatorname{per}(A) \ge k!/k^k$, with equality only when all entries are $1/k$.
 :::
 
 ::: exercise exr:alfe-h-vector {level=3}
@@ -64,6 +76,6 @@ Let $n \ge 3$, and let $K$ and $L$ be convex bodies with interior points. Show t
 
 ## Talk about it
 
-1. The proof in @sec:alfe-proof uses induction on the dimension, but it does not prove the inequality for the facets. What does it prove for them, and why is that enough?
+1. The proof in @sec:alfe-proof uses the inequality for the facets, but the induction step does not give the inequality in dimension $n$ directly. What does it give, and why is that enough?
 2. Minkowski's first inequality has the equality cases of homothetic bodies. Why can the third body in @ex:alfe-cut-cube hide the difference between $Q$ and $L$?
 3. Stanley's inequality is a statement about counting. Should a statement about counting have a proof by counting?

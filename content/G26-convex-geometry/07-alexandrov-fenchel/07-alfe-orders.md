@@ -62,7 +62,7 @@ func ExtensionRows(n int, less [][2]int, z int) (int64, []int64) {
 For $1 < i < n$, $N_i^2 \ge N_{i-1} N_{i+1}$. The sequence $N_1, \dots, N_n$ has no internal zeros.
 :::
 
-Stanley proved this theorem in 1981 [@stanley1981] with the method below. We take the statement from [@shenfeldvanhandel2023, Theorem 15.1] and give our own proof.
+Stanley proved this theorem in 1981 [@stanley1981] with the method below. The inequality is [@shenfeldvanhandel2023, Theorem 15.1], and the zeros are described in [@shenfeldvanhandel2023, Lemma 15.2]. We give our own proof.
 
 ## Sections of the order polytope
 

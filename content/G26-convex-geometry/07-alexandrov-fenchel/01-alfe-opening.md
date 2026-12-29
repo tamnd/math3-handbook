@@ -8,7 +8,7 @@ Let $K$ and $L$ be convex bodies in $\mathbb{R}^2$. By @eq:mixv-binomial the are
 $$ p(t) = \operatorname{vol}(K + tL) = \operatorname{vol}(K) + 2V(K, L) \, t + \operatorname{vol}(L) \, t^2 . $$
 By @thm:mixv-first with $n = 2$,
 $$ V(K, L)^2 \ge \operatorname{vol}(K) \operatorname{vol}(L) . $$ {#eq:alfe-plane}
-So the discriminant of $p$ is not negative, and the polynomial $p$, which is positive for $t \ge 0$, has two real roots, both $\le 0$. The roots tell us nothing about areas, since the parameter $t$ is negative there. The inequality is a statement about a quadratic form, and the rest of the chapter makes this precise.
+So the discriminant of $p$ is not negative. If $K$ and $L$ have interior points, then $\operatorname{vol}(K) > 0$ and $\operatorname{vol}(L) > 0$, so $p$ is a quadratic polynomial with positive coefficients, and it has two real roots (they can be equal), both negative. The roots tell us nothing about areas, since the parameter $t$ is negative there. The inequality is a statement about a quadratic form, and the rest of the chapter makes this precise.
 
 ::: example ex:alfe-rectangles (Two rectangles)
 Let $K = [0, 1] \times [0, 2]$ and $L = [0, 2] \times [0, 1]$. Then $K + tL = [0, 1 + 2t] \times [0, 2 + t]$, so
@@ -24,7 +24,7 @@ so the mixed area is
 $$ V\big( (a, b), (c, d) \big) = \frac{ad + bc}{2} . $$ {#eq:alfe-rectangle-form}
 The right side makes sense for all vectors $x = (a, b)$ and $y = (c, d)$ of $\mathbb{R}^2$. It is the symmetric bilinear form $Q(x, y) = x^{\mathsf T} M y$ with the matrix
 $$ M = \begin{bmatrix} 0 & 1/2 \\ 1/2 & 0 \end{bmatrix} , $$
-whose eigenvalues are $1/2$ and $-1/2$. In the coordinates $s = (a + b)/2$ and $d = (a - b)/2$ we get $Q(x, x) = ab = s^2 - d^2$. The form is positive on the line of $(1, 1)$ and negative on the line of $(1, -1)$.
+whose eigenvalues are $1/2$ and $-1/2$. In the coordinates $s = (a + b)/2$ and $r = (a - b)/2$ we get $Q(x, x) = ab = s^2 - r^2$. The form is positive on the line of $(1, 1)$ and negative on the line of $(1, -1)$.
 
 Look again at @fig:alfe-rectangles. Its panel (b) shows the plane of the vectors $(a, b)$. The rectangles of area $2$ lie on the hyperbola $ab = 2$, and the rectangles of positive area fill the quadrant $a, b > 0$, which lies in the cone $Q(x, x) > 0$. The segment from $K$ to $L$ lies above the hyperbola: its midpoint $(3/2, 3/2)$ has the area $9/4 > 2$.
 
@@ -36,7 +36,7 @@ So $q(x, y)^2 \ge q(x, x) q(y, y)$ for all $x, y \in \mathbb{R}^2$: the inequali
 
 In more variables the reversed inequality needs a condition. Take $q(x, y) = x_1 y_1 - x_2 y_2 - x_3 y_3$ on $\mathbb{R}^3$, and $x = e_2$, $y = e_3$. Then $q(x, y) = 0$ but $q(x, x) q(y, y) = (-1)(-1) = 1$. The reversed inequality fails, but in @sec:alfe-forms we prove that it holds whenever $q(y, y) \ge 0$.
 
-The title of this section describes the geometry. Fix $y$ with $q(y, y) > 0$ and any $x$. On the line through $y$ in the direction $x$,
+The title of Section 7.1 describes the geometry. Fix $y$ with $q(y, y) > 0$ and any $x$. On the line through $y$ in the direction $x$,
 $$ q(y + tx, y + tx) = q(y, y) + 2t \, q(x, y) + t^2 q(x, x) . $$
 The reversed inequality says that this quadratic polynomial in $t$ has real roots, so each such line leaves the cone $q > 0$. For the form $x_1^2 - x_2^2 - x_3^2$ the cone is the double cone of @fig:alfe-cone in @sec:alfe-forms. A line in a plane where $q$ is positive definite would stay in the cone, and a form with one positive direction has no such plane.
 

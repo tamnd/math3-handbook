@@ -63,12 +63,12 @@ We use induction on $n$, for all classes at once. Write $C = (C_3, \dots, C_n)$,
 
 *The case $n = 2$.* Here $C$ is empty. Let $x \in \mathbb{R}^m$ and $y \in H$. Since $H$ is open, $y + \varepsilon x \in H$ for a small $\varepsilon > 0$, so $y = h(K)$ and $y + \varepsilon x = h(L)$ with $K, L \in \mathcal{C}$. By @eq:alfe-plane, $V(y, y + \varepsilon x)^2 \ge V(y, y) \, V(y + \varepsilon x, y + \varepsilon x)$. By @eq:alfe-gram with $u = y$ and $v = y + \varepsilon x$, the difference of the two sides is $\varepsilon^2 (V(x, y)^2 - V(x, x) V(y, y))$. So this number is $\ge 0$.
 
-*Step 1.* Let $n \ge 3$, and assume the theorem in dimension $n - 1$. By @prop:alfe-multilinear we can move $C_3$ by a vector $z$ without a change of $Q$. So we may assume that $0$ is an interior point of $C_3$. Then $c = h(C_3)$ has all entries $c_i > 0$. For each facet $i$ write $F^i = (L_i h(C_4), \dots, L_i h(C_n))$, a list of $n - 3$ members of $\mathcal{C}_i$. Define the $m \times m$ matrix $M$ by
+*Step 1.* Let $n \ge 3$, and assume the theorem in dimension $n - 1$. By @prop:alfe-multilinear we can move $C_3$ by a vector $z$ without a change of $Q$. So we may assume that $0$ is an interior point of $C_3$. Then $c = h(C_3)$ has all entries $c_i > 0$. For each facet $i$ write $F^i = (L_i h(C_4), \dots, L_i h(C_n))$, the list of the vectors of facet numbers of the $n - 3$ members $\pi_i F_i(C_4), \dots, \pi_i F_i(C_n)$ of $\mathcal{C}_i$ (@lem:alfe-facets, part 3). Define the $m \times m$ matrix $M$ by
 $$ (Mx)_i = V_i(L_i x, L_i c, F^i) . $$
 By @eq:alfe-facet-formula with $x_n = y$, $y^{\mathsf T} M x = nV(x, c, C_4, \dots, C_n, y) = nQ(x, y)$. So $M$ is symmetric. The number $(Mc)_i$ is the mixed volume of the facets $F_i(C_3), F_i(C_3), F_i(C_4), \dots, F_i(C_n)$ in $u_i^\perp$. These facets have interior points in $u_i^\perp$, so $(Mc)_i > 0$ by @prop:mixv-positive. Let $p_i = (Mc)_i / c_i > 0$, let $P$ be diagonal with the entries $p_i$, and let $A = P^{-1} M$. Then
 $$ Ac = c , \qquad \langle x, Ay \rangle_p = x^{\mathsf T} M y = nQ(x, y) . $$ {#eq:alfe-matrix}
 
-*Step 2.* Let $x \in \mathbb{R}^m$. In the class $\mathcal{C}_i$ in $u_i^\perp$ we apply the theorem in dimension $n - 1$ to the vectors $L_i x$ and $L_i c \in H_i$ and to the list $F^i$:
+*Step 2.* Let $x \in \mathbb{R}^m$. In the class $\mathcal{C}_i$ in $u_i^\perp$ we apply the theorem in dimension $n - 1$ to the vectors $L_i x$ and $L_i c \in H_i$, where $H_i$ is the cone of the class $\mathcal{C}_i$ (@lem:alfe-strong-space), and to the list $F^i$:
 $$ (Mx)_i^2 = V_i(L_i x, L_i c, F^i)^2 \ge V_i(L_i x, L_i x, F^i) \, V_i(L_i c, L_i c, F^i) = V_i(L_i x, L_i x, F^i) \, p_i c_i . $$
 Divide by $p_i$, add over $i$, and use @eq:alfe-facet-formula with $x_n = c$:
 $$ \langle Ax, Ax \rangle_p = \sum_i \frac{(Mx)_i^2}{p_i} \ge \sum_i c_i V_i(L_i x, L_i x, F^i) = nV(x, x, C_4, \dots, C_n, c) = \langle x, Ax \rangle_p . $$
@@ -116,6 +116,6 @@ func ScaledForm(M [][]float64, h []float64) [][]float64 {
 ::: check chk:alfe-proof
 
 1. In the proof for $n = 2$, why do we need $y \in H$ and not only $Q(y, y) > 0$?
-2. For the class of the cube with $C_3 = [-1, 1]^3$, compute $(Mx)_1$ for $x = e_1$ and for $x = e_3$.
+2. For the class of the cube with $C_3 = [-1, 1]^3$, compute $(Mx)_1$ for $x$ the first and for $x$ the third unit vector of $\mathbb{R}^6$, with the normals in the order $e_1, -e_1, e_2, -e_2, e_3, -e_3$.
 3. Which step of the proof uses that the facet graph is connected, and what goes wrong without it?
 :::

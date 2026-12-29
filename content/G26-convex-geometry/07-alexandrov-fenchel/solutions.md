@@ -25,8 +25,10 @@ The elements $0$ and $1$ are the only minimal elements. After $0$ the next eleme
 Let $A = \operatorname{diag}(1, 4)$ and $C = \operatorname{diag}(4, 1)$. Then $2D(A, C) = \det(\operatorname{diag}(5, 5)) - 4 - 4 = 17$, so $D(A, C) = 17/2$. With @eq:alfe-per, $2D(A, C)$ is the permanent of the matrix with the rows $(1, 4)$ and $(4, 1)$, which is $1 + 16 = 17$. The theorem says $(17/2)^2 = 72.25 \ge \det A \det C = 16$.
 :::
 
-::: solution exr:alfe-waerden
-The row and column sums force the matrix to have the rows $(a, 1 - a)$ and $(1 - a, a)$ with $0 \le a \le 1$. Its permanent is $a^2 + (1 - a)^2 = \frac12 + 2 (a - \frac12)^2 \ge \frac12 = 2!/2^2$, with equality only for $a = \frac12$.
+::: solution exr:alfe-pascal
+Let $k < m < N$. Since $a_m/a_{m-1} = m/(m - k)$ and $a_{m+1}/a_m = (m + 1)/(m + 1 - k)$,
+$$ \frac{a_m^2}{a_{m-1} a_{m+1}} = \frac{m (m + 1 - k)}{(m - k)(m + 1)} . $$
+The numerator minus the denominator is $k > 0$, so $a_m^2 > a_{m-1} a_{m+1}$. The second sequence is not log-concave, since $2^2 = 4 < 1 \cdot 6$.
 :::
 
 ::: solution exr:alfe-hexagon
@@ -61,6 +63,14 @@ Let $K$ be the box with the sides $a_1, \dots, a_n$, and $C = [0, 1]^n$. In @pro
 The set $Z + tB$ is the union of $Z$, two discs of radius $r$ and thickness $t$, a tube of volume $\pi((r + t)^2 - r^2) h$, and a solid of revolution over the two circles of the edges. The cross-section of that solid is two quarter discs of radius $t$, with centroids at the distance $r + 4t/(3\pi)$ from the axis. By the rule of Pappus its volume is $2 \cdot \frac{\pi t^2}{4} \cdot 2\pi (r + \frac{4t}{3\pi}) = \pi^2 r t^2 + \frac{4\pi}{3} t^3$. The sum is the claimed polynomial. So $W_0 = \pi r^2 h$, $W_1 = \frac{2\pi}{3} r (r + h)$ and $W_2 = \frac{\pi}{3} (h + \pi r)$. Then $W_1^2 \ge W_0 W_2$ reads $\frac49 (r + h)^2 \ge \frac13 h (h + \pi r)$, that is, $4r^2 + (8 - 3\pi) rh + h^2 \ge 0$. Since $|8 - 3\pi| < 1.5 < 4$, this quadratic form in $r$ and $h$ has a negative discriminant, so it is positive.
 :::
 
+::: solution exr:alfe-interlacing
+By @thm:spectral-real there are an orthonormal basis $v_1, \dots, v_n$ of $\mathbb{R}^n$ with $Q(v_j, v_k) = 0$ for $j \ne k$ and $Q(v_j, v_j) = \lambda_j$, and an orthonormal basis $w_1, \dots, w_{n-1}$ of $U$ with $Q(w_j, w_k) = 0$ for $j \ne k$ and $Q(w_j, w_j) = \mu_j$.
+
+The span of $w_1, \dots, w_i$ has dimension $i$, and the span of $v_i, \dots, v_n$ has dimension $n + 1 - i$. The sum is $n + 1$, so the two spaces share a unit vector $x$. On the first space $Q(x, x) \ge \mu_i$, since $Q(x, x)$ is an average of $\mu_1, \dots, \mu_i$ with the squares of the coordinates as weights. On the second $Q(x, x) \le \lambda_i$ in the same way. So $\mu_i \le \lambda_i$. The span of $w_i, \dots, w_{n-1}$ has dimension $n - i$, and the span of $v_1, \dots, v_{i+1}$ has dimension $i + 1$. A common unit vector $x$ gives $\lambda_{i+1} \le Q(x, x) \le \mu_i$.
+
+Now let $Q(w, w) > 0$, and let $Q(x, x) \le 0$ whenever $Q(x, w) = 0$. The linear map $x \mapsto Q(x, w)$ is not $0$, so its kernel $U$ has dimension $n - 1$. Since $Q \le 0$ on $U$, $\mu_1 \le 0$, and so $\lambda_2 \le \mu_1 \le 0$. Since $Q(w, w) > 0$, $\lambda_1 > 0$. So exactly one eigenvalue is positive.
+:::
+
 ::: solution exr:alfe-zeros
 If $\sigma(z) = i$, the $a$ elements below $z$ come before it and the $b$ elements above it come after it, so $a + 1 \le i \le n - b$. Conversely, let $D$ and $U$ be the sets below and above $z$, and let $R$ be the rest. Take a linear extension of the subposet $R$, and let $R_1$ be its first $i - 1 - a$ elements. If $w < r$ with $r \in R_1$, then $w \notin U \cup \{z\}$, since otherwise $r \in U$. So $w \in D$ or $w \in R_1$. Thus $D \cup R_1$ is closed downward. List $D \cup R_1$ by a linear extension, then $z$, then the rest by a linear extension. Each block is closed downward in what remains, so this is a linear extension with $\sigma(z) = i$.
 :::
@@ -69,6 +79,28 @@ If $\sigma(z) = i$, the $a$ elements below $z$ come before it and the $b$ elemen
 Use induction on $m$. For $m = 1$ there is equality. Let $m \ge 2$. The claim for $m - 1$, with the list $(K_m, C)$ in place of $C$, gives
 $$ V(K_1, \dots, K_m, C)^{m-1} \ge \prod_{i < m} V(K_i[m - 1], K_m, C) . $$
 By @cor:alfe-log-concave for $K_i$ and $K_m$, with $a_j = V(K_i[m - j], K_m[j], C)$, and @eq:alfe-long with $(i, j, k) = (0, 1, m)$, we get $V(K_i[m - 1], K_m, C)^m \ge V(K_i[m], C)^{m-1} V(K_m[m], C)$. So the right side above is at least $\prod_{i < m} V(K_i[m], C)^{(m-1)/m} \cdot V(K_m[m], C)^{(m-1)/m}$. Raise both sides to the power $m/(m - 1)$.
+:::
+
+::: solution exr:alfe-plane-equality
+*Step 1.* Let $M$ be a convex body and $s \ge 0$. By @eq:alfe-plane for $K + sM$ and $L$,
+$$ f(s) = \big( V(K, L) + s V(M, L) \big)^2 - \big( \operatorname{vol}(K) + 2s V(K, M) + s^2 \operatorname{vol}(M) \big) \operatorname{vol}(L) \ge 0 . $$
+Also $f(0) = 0$, so $f'(0) \ge 0$. This says $V(K, L) V(M, L) \ge V(K, M) \operatorname{vol}(L)$, that is, $V(K, M) \le a V(L, M)$. With $K$ and $L$ exchanged we get $V(L, M) \le b V(K, M)$ with $b = V(K, L)/\operatorname{vol}(K)$. Here $ab = 1$, so $a V(L, M) \le V(K, M)$, and the two sides are equal. Since $V(K, L)^2 > 0$, $a > 0$.
+
+*Step 2.* Let $g = h_K - a h_L$ on $\mathbb{R}^2$. This function is continuous, and $g(tv) = t g(v)$ for $t \ge 0$. We show that
+$$ g(v_1) + g(v_2) + g(v_3) = 0 \quad \text{if } v_1 + v_2 + v_3 = 0 \text{ and } v_1, v_2 \text{ are independent.} $$
+Turn the three vectors by $90^\circ$ and put them end to end. They are the edges of a triangle $M$, and in a suitable order we go around $M$ counterclockwise. Then $v_j = l_j u_j$, where $l_j$ is the length of an edge and $u_j$ its outer unit normal. By @eq:mixv-area-measure and @eq:mixv-polytope-measure with $n = 2$, $2V(M, K) = \sum_j l_j h_K(u_j) = \sum_j h_K(v_j)$, and the same holds for $L$. So the sum is $2V(K, M) - 2a V(L, M) = 0$.
+
+*Step 3.* A translation of $K$ by $x$ adds the linear function $v \mapsto \langle x, v \rangle$ to $g$, and Step 2 stays true. So we may assume that $g(e_1) = g(e_2) = 0$. For $s, t > 0$ take $v_1 = s e_1$ and $v_2 = t e_2$ in Step 2. This gives $g(-s, -t) = 0$. By continuity $g(-e_1) = g(-e_2) = 0$. Now the pairs $-s e_1, -t e_2$ and $s e_1, -t e_2$ and $-s e_1, t e_2$ give $g = 0$ in the other three open quadrants. So $g = 0$, that is, $h_K = h_{aL}$, and $K = aL$ by part 4 of @prop:cbod-support-rules. Before the translation this reads $K = aL + x$.
+:::
+
+::: solution exr:alfe-waerden
+For $k = 2$ the row and column sums force the matrix to have the rows $(a, 1 - a)$ and $(1 - a, a)$ with $0 \le a \le 1$. Its permanent is $a^2 + (1 - a)^2 = \frac12 + 2 (a - \frac12)^2 \ge \frac12 = 2!/2^2$, with equality only for $a = \frac12$.
+
+Let $k = 3$. Each place $(i, j)$ lies on exactly one even permutation and on exactly one odd permutation. Let $S_1, S_2, S_3$ be the sums of the entries on the three even permutations, and $T_1, T_2, T_3$ those on the odd ones. Put $x_p = (S_p - 1)/3$ and $y_q = (T_q - 1)/3$. All entries together have the sum $3$, so $\sum_p x_p = \sum_q y_q = 0$. Let $(i, j)$ lie on the $p$-th even and the $q$-th odd permutation. The other two places of each of them are the four places outside row $i$ and column $j$, and the entries there have the sum $3 - 1 - 1 + a_{ij}$. So $S_p + T_q = 2a_{ij} + 1 + a_{ij}$, that is, $a_{ij} = \frac13 + x_p + y_q$.
+
+The $p$-th even permutation meets each odd one in one place. So its product is $\prod_q (c + y_q) = c^3 - \frac12 c \lVert y \rVert^2 + y_1 y_2 y_3$ with $c = \frac13 + x_p$, since $\sum_q y_q = 0$ gives $y_1 y_2 + y_2 y_3 + y_3 y_1 = -\frac12 \lVert y \rVert^2$. With $\sum_p x_p^3 = 3 x_1 x_2 x_3$ the sum over $p$ is $\frac19 + \lVert x \rVert^2 + 3 x_1 x_2 x_3 - \frac12 \lVert y \rVert^2 + 3 y_1 y_2 y_3$. Add the same for the odd permutations:
+$$ \operatorname{per}(A) = \tfrac29 + \big( \tfrac12 \lVert x \rVert^2 + 6 x_1 x_2 x_3 \big) + \big( \tfrac12 \lVert y \rVert^2 + 6 y_1 y_2 y_3 \big) . $$
+Let $x_1 = -\alpha$ be the least of the $x_p$, so $\alpha \ge 0$ and $x_2 + x_3 = \alpha$. Then $x_2 x_3 \le \alpha^2/4$, and the first bracket is $\alpha^2 - (1 + 6\alpha) x_2 x_3 \ge \frac34 \alpha^2 (1 - 2\alpha)$. In the same way the second bracket is at least $\frac34 \beta^2 (1 - 2\beta)$, where $-\beta$ is the least of the $y_q$. The entry $\frac13 - \alpha - \beta$ of $A$ is not negative, so $\alpha, \beta \le \frac13$. So $\operatorname{per}(A) \ge \frac29 = 3!/3^3$. Equality gives $\alpha = \beta = 0$. Then all $x_p$ and $y_q$ are $\ge 0$ with the sum $0$, so they are $0$, and all entries are $\frac13$.
 :::
 
 ::: solution exr:alfe-h-vector

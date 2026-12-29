@@ -63,7 +63,7 @@ func MixedVolumes3(K, L [][3]float64) (vKKL, vKLL float64) {
 }
 ```
 
-Here is the reason for the equality. The only new facet normal in the two sums is the normal of the triangle. It lies inside the normal cone of the vertex $0$ of $Q$, where $h_Q = 0$, so the triangle adds nothing to $3V(L, L, Q)$. The cut changes $L$ only in directions where $Q$ has a vertex.
+Here is the reason for the equality. The sum for $3V(Q, Q, L)$ uses only the normals of $Q$. In the sum for $3V(L, L, Q)$ the only new normal is the normal of the triangle. It lies inside the normal cone of the vertex $0$ of $Q$, where $h_Q = 0$, so the triangle adds nothing to $3V(L, L, Q)$. The cut changes $L$ only in directions where $Q$ has a vertex.
 
 ## What is known
 
@@ -75,7 +75,7 @@ Let $K$, $L$ and $M$ be convex bodies in $\mathbb{R}^3$, let $M$ have interior p
 
 For $M = Q$, the sums of three independent normals at a vertex are exactly the vectors in the eight open orthants. So a unit vector is a $1$-extreme normal of $Q$ exactly when one of its coordinates is $0$. In @ex:alfe-cut-cube, $h_L$ and $h_Q$ differ only in the open orthant where all coordinates are negative. So the theorem predicts the equality that we found.
 
-For general $n$ the same paper proves more. If $C_3, \dots, C_n$ are smooth, that is, each boundary point has only one unit normal, then equality with $V(K, L, C_3, \dots, C_n) > 0$ holds exactly when $K = aL + v$ [@shenfeldvanhandel2023, Theorem 14.6]. Alexandrov proved this case for bodies of class $C^2$ [@shenfeldvanhandel2019, Section 6.2]. For polytopes $C_3, \dots, C_n$ the answer is again a condition on supporting hyperplanes in finitely many directions, with extra terms when the bodies are flat [@shenfeldvanhandel2023, Theorem 2.13 and Corollary 2.16].
+For general $n$ the same paper proves more. If $C_3, \dots, C_n$ are smooth, that is, each boundary point has only one unit normal, then equality with $V(K, L, C_3, \dots, C_n) > 0$ holds exactly when $K = aL + v$ [@shenfeldvanhandel2023, Theorem 14.6]. Alexandrov proved this case for bodies of class $C^2_+$, that is, with a support function of class $C^2$ and positive curvature [@shenfeldvanhandel2019, Section 6.2]. For polytopes $C_3, \dots, C_n$ the answer is again a condition on supporting hyperplanes in the extreme normal directions of the polytopes, which can be infinitely many, as for $Q$ above. When some of the bodies have small dimension, extra terms appear [@shenfeldvanhandel2023, Theorem 2.13]; when all sums of $k$ of them have dimension at least $k + 2$, there are no extra terms [@shenfeldvanhandel2023, Corollary 2.16].
 
 For linear extensions, Shenfeld and van Handel prove that for $1 < i < n$ with $N_i > 0$, the equality $N_i^2 = N_{i-1} N_{i+1}$ holds if and only if $N_{i-1} = N_i = N_{i+1}$ [@shenfeldvanhandel2023, Theorem 15.3]. They also give a test in terms of the order, which a computer can run fast. Chan and Pak proved that for the general inequality there is probably no such test. Under a standard assumption on complexity classes, the equality in @thm:alfe-main for polytopes with integer data cannot be checked in polynomial time. The same holds for Stanley's inequality when two more elements have fixed places [@chanpak2024, Theorems 1.1 and 1.3].
 
