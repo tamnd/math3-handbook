@@ -1,0 +1,5 @@
+# The labels of figs/A18/a18-oreq-opening.py in Vietnamese.
+'end in $a$': 'tận cùng bằng $a$'
+'end in $b$': 'tận cùng bằng $b$'
+alt:
+  a18-oreq-opening: "Hai sơ đồ đặt cạnh nhau. Bên trái, với dòng chữ A 1 của k ở dưới, có hai chấm x và d. Một mũi tên mang nhãn x d trừ 1 đi lên từ x, và một mũi tên mang nhãn x bình phương đi lên từ d, tới một chấm mang nhãn x bình phương d bằng (x d trừ 1) x. Bên phải, với dòng chữ k ngoặc nhọn a, b ở dưới, có hai chấm a và b. Từ mỗi chấm, một mũi tên đi lên tới một ô riêng, R a và R b. Hai mũi tên ghi tận cùng bằng a và tận cùng bằng b, và dòng chữ R a giao R b bằng 0 đứng phía trên hai ô."

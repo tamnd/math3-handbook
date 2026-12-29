@@ -7805,6 +7805,10 @@ symbols:
     meaning: the ring of fractions of R with denominators in S
     concept: ring-of-fractions
     volume: A4
+    local:
+      - scope: A18
+        meaning: 'the ring of left fractions s^{-1}r of R with respect to a left denominator set S'
+        concept: ring-of-left-fractions
   - latex: '\mathbb{Z}_{(.)}'
     meaning: the ring of the fractions a/b with b prime to p
     concept: ring-of-fractions
@@ -23539,6 +23543,12 @@ symbols:
   - latex: 'x^a \partial^b'
     meaning: 'the monomial x_1^{a_1} \cdots x_n^{a_n} \partial_1^{b_1} \cdots \partial_n^{b_n} of A_n(k), with all x to the left'
     concept: higher-weyl-algebra
+    volume: A18
+  # A18 Noncommutative Rings, Chapter 2
+  - latex: 's^{-1}r'
+    macro: 's^{-1}r'
+    meaning: 'the left fraction with the denominator s in S and the numerator r in R'
+    concept: ring-of-left-fractions
     volume: A18
   # A14 Lattices and Universal Algebra, Chapter 1
   - latex: '\bigvee .'

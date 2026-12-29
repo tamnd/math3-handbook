@@ -8084,7 +8084,7 @@ Terms that the plan homes, by chapter:
 
 These words were decided from the plan (docs/plan/100_a18.md) and compared with the registry and with the Vietnamese pages of A3, A4, A6, A9 and A10. They hold for the whole volume. The words of those volumes stay: vành chia (division ring), vành đơn (simple ring), vành nửa đơn (semisimple ring), căn Jacobson (Jacobson radical), iđêan nil (nil ideal), iđêan lũy linh (nilpotent ideal), linh hóa tử (annihilator), vành đối (opposite ring), đại số nhóm (group algebra), đại số đơn tâm (central simple algebra), tập nhân (multiplicative set) and trường các thương (field of fractions).
 
-These words have no firm source and wait for a native reader (#2560): uniform dimension, singular ideal, m-system, symbol of an operator, noncrossed product, uniformly recurrent word, directly finite ring, unique product group, holonomic module.
+These words have no firm source and wait for a native reader (#2560): left reversible, uniform dimension, singular ideal, m-system, symbol of an operator, noncrossed product, uniformly recurrent word, directly finite ring, unique product group, holonomic module.
 
 Words that need a choice:
 
@@ -8096,6 +8096,7 @@ Words that need a choice:
 | division ring of fractions | vành chia các thương |
 | left denominator set | tập mẫu số trái |
 | regular element | phần tử chính quy (not a zero divisor on either side) |
+| left reversible; reversibility (of a multiplicative set) | thuận nghịch trái; tính thuận nghịch. Khả đảo and khả nghịch are only for invertible |
 | prime ring; semiprime ring | vành nguyên tố; vành nửa nguyên tố |
 | primitive ring; semiprimitive ring | vành nguyên thủy; vành nửa nguyên thủy. Phần tử nguyên thủy of a field extension is another notion |
 | prime radical; upper nilradical | căn nguyên tố; căn nil trên |

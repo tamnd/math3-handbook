@@ -1,0 +1,4 @@
+# The labels of figs/A18/a18-oreq-pairs.py in Vietnamese.
+'reversibility': 'tính thuận nghịch'
+alt:
+  a18-oreq-pairs: "Một cây gồm các chấm. Ở dưới cùng có ba chấm, là các cặp s 1 r 1, s 2 r 2 và s 3 r 3. Các mũi tên mang nhãn a 1 và b 1 nối hai chấm đầu với một chấm phía trên chúng, và các mũi tên mang nhãn a 2 và b 2 nối hai chấm sau với một chấm thứ hai. Các mũi tên mang nhãn c và d nối hai chấm này với một chấm ở giữa, và một mũi tên mang nhãn e, ghi tính thuận nghịch, đi lên từ chấm đó tới chấm trên cùng, là cặp chung của cả ba."
