@@ -1,0 +1,6 @@
+# The labels of figs/G24/g24-cev-ceva.py in Vietnamese.
+'(a)~meeting inside': '(a)~cắt nhau bên trong'
+'(b)~meeting outside': '(b)~cắt nhau bên ngoài'
+'(c)~parallel': '(c)~song song'
+alt:
+  g24-cev-ceva: 'Ba hình có cùng một tam giác ABC, với B và C nằm trên cạnh đáy nằm ngang. (a) Ba đường cevian AD, BE và CF cắt nhau tại một điểm P nằm bên trong tam giác; D, E và F nằm bên trong các cạnh. (b) Các đường cevian cắt nhau tại một điểm P ở phía dưới cạnh đáy BC. D nằm bên trong BC, nhưng E nằm trên đường thẳng CA ở phía bên kia C, và F nằm trên đường thẳng AB ở phía bên kia B; các đường nét đứt kéo dài các cạnh đến hai điểm này. (c) Ba đường cevian song song: D nằm trên đường thẳng BC ở phía bên kia C, E nằm trên đường thẳng CA ở phía bên kia C, và F là trung điểm của AB.'
