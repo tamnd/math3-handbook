@@ -7478,3 +7478,64 @@
     vi: [các hàm ngưỡng tuyến tính, nửa không gian, các nửa không gian]
   home: D9/04-noise-stability/07-nstb-peres
   prerequisites: [boolean-cube, noise-sensitivity]
+# D9 Chapter 5 Testing and learning
+- id: blr-test
+  term:
+    en: BLR test
+    vi: phép thử BLR
+  forms:
+    en: [BLR tests]
+  home: D9/05-testing-and-learning/02-tlrn-blr
+  prerequisites: [boolean-function, character-of-cube, randomized-algorithm]
+- id: self-correction
+  term:
+    en: self-correction
+    vi: phép tự sửa
+  home: D9/05-testing-and-learning/03-tlrn-correction
+  prerequisites: [blr-test]
+- id: dictator-test
+  term:
+    en: dictator test
+    vi: phép thử hàm độc tài
+  forms:
+    en: [dictator tests]
+  home: D9/05-testing-and-learning/04-tlrn-dictators
+  prerequisites: [blr-test, dictator-function]
+- id: spectral-concentration
+  term:
+    en: spectral concentration
+    vi: sự tập trung phổ
+  home: D9/05-testing-and-learning/05-tlrn-concentration
+  prerequisites: [fourier-weight]
+- id: uniform-distribution-learning
+  term:
+    en: learning under the uniform distribution
+    vi: học dưới phân phối đều
+  home: D9/05-testing-and-learning/06-tlrn-low-degree
+  prerequisites: [boolean-function, randomized-algorithm]
+- id: low-degree-algorithm
+  term:
+    en: low-degree algorithm
+    vi: thuật toán bậc thấp
+  home: D9/05-testing-and-learning/06-tlrn-low-degree
+  prerequisites: [uniform-distribution-learning, spectral-concentration]
+- id: dnf-width
+  term:
+    en: width of a DNF formula
+    vi: độ rộng của công thức DNF
+  forms:
+    en: [width of the DNF formula, DNF width]
+  home: D9/05-testing-and-learning/07-tlrn-classes
+  prerequisites: [boolean-function]
+- id: goldreich-levin-algorithm
+  term:
+    en: Goldreich-Levin algorithm
+    vi: thuật toán Goldreich-Levin
+  home: D9/05-testing-and-learning/08-tlrn-goldreich-levin
+  prerequisites: [fourier-weight, uniform-distribution-learning]
+- id: spectral-one-norm
+  term:
+    en: Fourier 1-norm
+    vi: 1-chuẩn Fourier
+  home: D9/05-testing-and-learning/09-tlrn-one-norm
+  prerequisites: [fourier-expansion-cube]
