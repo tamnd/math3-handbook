@@ -6,7 +6,7 @@ Chapters 1 and 3 built many pairs of maps whose composites were the identity up 
 
 ## The choice map
 
-::: proposition prop:uafe-choice (Choice is an equivalence) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: proposition prop:uafe-choice (Choice is an equivalence) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Let $A$ be a type, $B$ a family over $A$, and $R(x, y)$ a family over $x : A$ and $y : B(x)$. The maps $\mathrm{ac}$ and $\mathrm{back}$ of @thm:mltt-choice-map are inverse equivalences
 $$ \prod_{x : A} \sum_{y : B(x)} R(x, y) \ \simeq \ \sum_{f : \prod_{x : A} B(x)} \prod_{x : A} R(x, f(x)). $$
 :::
@@ -25,7 +25,7 @@ A family of columns $B(x)$ over the points $x$ of $A$. An element of $\prod_{x :
 
 The rules of a type former say how to build a map out of it. The next result says that each map out of it arises in this way, once and up to a path.
 
-::: proposition prop:uafe-universal (Maps out of the type formers) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: proposition prop:uafe-universal (Maps out of the type formers) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Let $A$, $B$ and $C$ be types, and let $D$ be a family over $A$.
 
 1. The type $\mathbf{0} \to C$ is contractible.
@@ -50,7 +50,7 @@ In part 1, an element of $\mathbf{0}$ is never needed: two maps out of $\mathbf{
 
 Later chapters need the same results for dependent functions, with a family $C$ over the type former. Two of the proofs above do not carry over. In part 4, $\psi(g)(w)$ lies in $C((\mathrm{pr}_1(w), \mathrm{pr}_2(w)))$, and not in $C(w)$. In part 2, $\lambda t.\, c$ has no type $\prod_{t : \mathbf{1}} C(t)$ when $C$ varies. So we take the eliminators themselves as the inverses.
 
-::: corollary cor:uafe-universal-dependent (Dependent maps out of the type formers) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: corollary cor:uafe-universal-dependent (Dependent maps out of the type formers) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Let $A$ and $B$ be types, and let $D$ be a family over $A$.
 
 1. For a family $C$ over $\mathbf{0}$, the type $\prod_{x : \mathbf{0}} C(x)$ is contractible.
@@ -83,7 +83,7 @@ For a constant family $C$ the corollary gives @prop:uafe-universal again, with t
 
 Let $f : A \to C$ and $g : B \to C$, with the pullback $A \times_C B$ and its maps $\pi_1$, $\pi_2$ and $\pi$ of @def:eqvt-pullback. A cone over a type $T$ is a triple $(p_1, p_2, K)$ with $p_1 : T \to A$, $p_2 : T \to B$ and $K : f \circ p_1 \sim g \circ p_2$. Chapter 3 announced that a pullback square has the universal property of F6 for maps into it. We prove it now.
 
-::: proposition prop:uafe-pullback-universal (Maps into a pullback) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: proposition prop:uafe-pullback-universal (Maps into a pullback) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Let $A$, $B$, $C$ and $T$ be types of one universe, with $f : A \to C$ and $g : B \to C$.
 
 1. The map $\varphi(h) := (\pi_1 \circ h, \pi_2 \circ h, \pi \circ h)$ is an equivalence

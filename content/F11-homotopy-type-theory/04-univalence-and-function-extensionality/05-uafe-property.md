@@ -8,7 +8,7 @@ Chapter 3 gave three kinds of data that make a map $f : A \to B$ an equivalence:
 
 ## Contractibility is a property
 
-::: proposition prop:uafe-contractible-property (Contractibility has at most one proof) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: proposition prop:uafe-contractible-property (Contractibility has at most one proof) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Let $A : \mathcal{U}$. If $\mathrm{isContr}(A)$ has an element, then $\mathrm{isContr}(A)$ is contractible. In particular, any two elements of $\mathrm{isContr}(A)$ are equal.
 :::
 
@@ -22,7 +22,7 @@ For $f : A \to B$ we split $\mathrm{biinv}(f) \equiv \mathrm{linv}(f) \times \ma
 
 $$ \mathrm{linv}(f) := \sum_{g : B \to A} (g \circ f \sim \mathrm{id}_A), \qquad \mathrm{rinv}(f) := \sum_{h : B \to A} (f \circ h \sim \mathrm{id}_B). $$
 
-::: theorem thm:uafe-equivalence-property (Being an equivalence is a property) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: theorem thm:uafe-equivalence-property (Being an equivalence is a property) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Let $f : A \to B$ with $A, B : \mathcal{U}$.
 
 1. If $\mathrm{isContrMap}(f)$ has an element, then it is contractible.
@@ -51,7 +51,7 @@ Part 4. Let $X$ and $Y$ be two of the three types, with maps $u : X \to Y$ and $
 
 So the maps between these three types in @sec:eqvt-adjoint are equivalences, as Chapter 3 announced. The type of inverses with two homotopies, which that section passes through, is not one of the three (@rem:uafe-qinv). Part 2 has a consequence that we use often: an equivalence is fixed by its values.
 
-::: corollary cor:uafe-equal-maps (Equivalences with the same values) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: corollary cor:uafe-equal-maps (Equivalences with the same values) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Let $e, e' : A \simeq B$ with a path $e(x) = e'(x)$ for each $x : A$. Then $e = e'$.
 :::
 

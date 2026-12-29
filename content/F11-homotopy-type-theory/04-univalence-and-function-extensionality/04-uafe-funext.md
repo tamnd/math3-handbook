@@ -94,7 +94,7 @@ We call the inverse of $\mathrm{happly}$ given by part 1 of @lem:eqvt-biinv-inve
 $$ \mathrm{funext} : (f \sim g) \to (f = g), $$
 with paths $\mathrm{happly}(\mathrm{funext}(H)) = H$ and $\mathrm{funext}(\mathrm{happly}(h)) = h$. So the named hypothesis of Chapters 1 to 3 is now discharged. In particular, part 3 of @prop:eqvt-type-formers gives an equivalence.
 
-::: corollary cor:uafe-precompose (Composition before an equivalence) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: corollary cor:uafe-precompose (Composition before an equivalence) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Let $e : A \to A'$ be an equivalence and $B : A' \to \mathcal{U}$. Then $\Phi(s) := s \circ e$ is an equivalence from $\prod_{y : A'} B(y)$ to $\prod_{x : A} B(e(x))$.
 :::
 
@@ -104,7 +104,7 @@ Let $e : A \to A'$ be an equivalence and $B : A' \to \mathcal{U}$. Then $\Phi(s)
 
 The same method changes the family inside a product, one fiber at a time.
 
-::: corollary cor:uafe-pi-fibrewise (A product of equivalences) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: corollary cor:uafe-pi-fibrewise (A product of equivalences) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Let $P, Q : A \to \mathcal{U}$, and let $e_x : P(x) \simeq Q(x)$ for each $x : A$. Then $\Phi(f) := \lambda x.\, e_x(f(x))$ is an equivalence from $\prod_{x : A} P(x)$ to $\prod_{x : A} Q(x)$.
 :::
 
