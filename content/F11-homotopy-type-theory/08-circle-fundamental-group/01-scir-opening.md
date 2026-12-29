@@ -4,7 +4,7 @@ title: Count the turns
 
 A tower has a spiral stair around a central post. You climb three full turns, then you go down five full turns, then you climb one turn. Where are you? You can count the turns, $3 - 5 + 1 = -1$, and you are one floor below the start. You can also look at the floor number on the wall. Both answers agree, and the floor number is easier to read.
 
-Now look at the stair from above. Its shadow on the ground is a circle, and your walk casts a loop in that circle. The loop goes three times around in one direction, five times in the other and once more in the first. From the shadow alone you cannot tell how far you went. But if you lift the loop back to the stair, step by step, the floor where you stop tells you the net number of turns. @fig:scir-spiral shows the stair over its shadow.
+Now look at the stair from above. Its shadow on the ground is a circle, and your walk casts a loop in that circle. The loop goes three times around in one direction, five times in the other and once more in the first. The shadow does not tell you how far you went. But if you lift the loop back to the stair, step by step, the floor where you stop tells you the net number of turns. @fig:scir-spiral shows the stair over its shadow.
 
 Two loops in the circle that differ by a back and forth step, such as one turn forward and one back, end on the same floor. A loop that turns forward once never ends on the start floor. So the floors count the loops up to deformation, and they show that the loop of one turn is not a deformation of the constant loop.
 

@@ -51,7 +51,7 @@ In this theory each step of the walk is a path, not a judgement. The univalence 
 Classical topology gives a winding number to each homotopy class of loops, and then proves that it is well defined. Here $\mathrm{wind}$ is defined on paths, and no quotient appears. The reason is @cor:scir-circle-groups: the type $\mathrm{base} = \mathrm{base}$ is already a set, so a path and its class carry the same information. For a type whose loop type is not a set, a map from its loops to $\mathbb{Z}$ still factors through the set truncation by @prop:trnc-universal, since $\mathbb{Z}$ is a set.
 :::
 
-The program in `examples/F11/winding` follows part 4. It reads a word as a list of signs and walks the floors. For a word in two letters it also computes reduced words and the action of a family of permutations, which @sec:scir-bouquet uses. @exr:scir-random-words compares its winding numbers with the total turning of a path drawn in the plane.
+The program in `examples/F11/winding` follows part 4. It reads a word as a list of exponents and walks the floors. For a word in two letters it also computes reduced words and the action of a family of permutations, which @sec:scir-bouquet uses. @exr:scir-random-words compares its winding numbers with the total turning of a path drawn in the plane.
 
 ::: check chk:scir-winding
 
