@@ -12,10 +12,7 @@ Let $P, Q : A \to \mathcal{U}$, $p : x = y$, $q : y = z$ and $u : P(x)$.
 1. Along a composite:
 $$\mathrm{transport}^P(p \bullet q, u) = \mathrm{transport}^P(q, \mathrm{transport}^P(p, u)).$$
 2. Back and forth: for $v : P(y)$,
-$$\begin{aligned}
-\mathrm{transport}^P(p^{-1}, \mathrm{transport}^P(p, u)) &= u, \\
-\mathrm{transport}^P(p, \mathrm{transport}^P(p^{-1}, v)) &= v.
-\end{aligned}$$
+$$\begin{aligned} \mathrm{transport}^P(p^{-1}, \mathrm{transport}^P(p, u)) &= u, \\ \mathrm{transport}^P(p, \mathrm{transport}^P(p^{-1}, v)) &= v. \end{aligned}$$
 3. In a composite family: for $f : B \to A$, $e : b = b'$ in $B$ and $w : P(f(b))$,
 $$\mathrm{transport}^{P \circ f}(e, w) = \mathrm{transport}^{P}(\mathrm{ap}_f(e), w).$$
 4. Along a family of maps: for $g : \prod_{x : A} \bigl(P(x) \to Q(x)\bigr)$,
