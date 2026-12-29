@@ -33,7 +33,7 @@ Với $n = -2$, kiểu $\mathcal{U}_i^{\leq -2}$ thậm chí co rút được. C
 :::
 
 ::: proof
-Ánh xạ $\mathrm{ap}_{\mathrm{pr}_1}$ là một tương đương từ $(X, u) = (Y, v)$ tới $X = Y$, theo @prop:ntyp-subtype-paths. Tiên đề cho $\mathcal{U}_i$ làm cho $\mathrm{idtoeqv}$ là một tương đương từ $X = Y$ tới $X \simeq Y$. Hợp thành của hai ánh xạ này là tương đương trong phát biểu (@prop:eqvt-two-of-three).
+Ánh xạ $\mathrm{ap}_{\mathrm{pr}_1}$ là một tương đương từ $(X, u) = (Y, v)$ tới $X = Y$, theo @prop:ntyp-subtype-paths. Tiên đề cho $\mathcal{U}_i$ làm cho $\mathrm{idtoeqv}$ thành một tương đương từ $X = Y$ tới $X \simeq Y$. Hợp thành của hai ánh xạ này là tương đương trong phát biểu (@prop:eqvt-two-of-three).
 
 Cho $n \ge -1$. Khi đó $X \simeq Y$ là một $n$-kiểu theo @lem:ntyp-equiv-level, vì $Y$ là một $n$-kiểu. Theo phần 2 của @thm:ntyp-closure, mỗi kiểu đường của $\mathcal{U}_i^{\leq n}$ là một $n$-kiểu, nên $\mathcal{U}_i^{\leq n}$ là một $(n + 1)$-kiểu.
 

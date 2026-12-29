@@ -26,7 +26,7 @@ Ta kiểm tra trực tiếp ba trường hợp thấp nhất.
 
 Các kiểu $\mathrm{isTrunc}_{-1}(A)$ và $\mathrm{isProp}(A)$ không phải là cùng một kiểu, nhưng chúng là hai mệnh đề kéo theo lẫn nhau (phần 5 của @thm:ntyp-closure, và @lem:ntyp-isprop-prop), nên chúng tương đương theo @lem:ntyp-logical-equivalence. Điều này cũng đúng cho $\mathrm{isTrunc}_0(A)$ và $\mathrm{isSet}(A)$.
 
-F7 đếm cũng chiếc thang này nhưng bắt đầu từ $0$, và gọi các nấc là các mức h (@def:idty-contractible). Một $n$-kiểu ở đây là một kiểu có mức h bằng $n + 2$ ở đó.
+F7 cũng đếm chiếc thang này nhưng bắt đầu từ $0$, và gọi các nấc là các mức h (@def:idty-contractible). Một $n$-kiểu ở đây là một kiểu có mức h bằng $n + 2$ ở đó.
 
 | Chương này | $n = -2$ | $n = -1$ | $n = 0$ | $n = 1$ | $n$ |
 | --- | --- | --- | --- | --- | --- |
@@ -129,6 +129,6 @@ func (g Groupoid) Level() int {
 ::: check chk:ntyp-hierarchy
 
 1. Một $1$-kiểu có mức h nào của F7, và một kiểu có mức h bằng $1$ ứng với $n$ nào?
-2. Trong chứng minh phần 1 của @thm:ntyp-closure, vì sao $t(\mathrm{refl}_{s(x)})$ chỉ bằng $\mathrm{refl}_x$ sai khác một đường?
+2. Trong chứng minh phần 1 của @thm:ntyp-closure, vì sao giữa $t(\mathrm{refl}_{s(x)})$ và $\mathrm{refl}_x$ chỉ có một đường, chứ không có đẳng thức theo phán đoán?
 3. Vì sao phần 4 của @thm:ntyp-closure không cần giả thiết nào về kiểu $A$?
 :::
