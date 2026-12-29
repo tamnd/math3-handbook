@@ -2,7 +2,7 @@
 title: Steiner symmetrization
 ---
 
-The proof in Section 8.3 rests on the Brunn-Minkowski inequality. This section gives a second route to the same inequality. It moves a body step by step towards a ball, and no step increases the surface area or changes the volume.
+The proof in @sec:isym-theorem rests on the Brunn-Minkowski inequality. This section gives a second route to the same inequality. It moves a body step by step towards a ball, and no step increases the surface area or changes the volume.
 
 ## The symmetral of a convex body
 
@@ -74,6 +74,42 @@ Two Steiner steps. Left: the triangle $T$ and its vertical chords. Middle: each 
 A program can do these steps for any convex polygon. The chord length is a linear function between the projections of the corners, so the symmetral of a polygon is a polygon whose corners lie over these projections.
 
 ```go file=examples/G26/isoperimetric/isoperimetric.go region=symmetrize
+// Symmetrize returns the Steiner symmetral of the convex polygon p in the
+// direction of the unit vector u. Write x = s v + t u with v orthogonal to u.
+// The chord of p over s has a length l(s) that is linear between the values
+// s of the corners, so the symmetral has the corners s v + l(s)/2 u and
+// s v - l(s)/2 u at these values s.
+func Symmetrize(p []Point, u Point) []Point {
+    v := Point{-u.Y, u.X}
+    var ss []float64
+    for _, c := range p {
+        ss = append(ss, c.Dot(v))
+    }
+    sort.Float64s(ss)
+    var upper, lower []Point
+    for i, s := range ss {
+        if i > 0 && s-ss[i-1] < 1e-12 {
+            continue
+        }
+        lo, hi := chord(p, u, v, s)
+        h := (hi - lo) / 2
+        upper = append(upper, v.Scale(s).Add(u.Scale(h)))
+        if h > 1e-12 {
+            lower = append(lower, v.Scale(s).Sub(u.Scale(h)))
+        }
+    }
+    // Run along the lower side for increasing s, then back along the upper side.
+    q := append([]Point{}, lower...)
+    for i := len(upper) - 1; i >= 0; i-- {
+        q = append(q, upper[i])
+    }
+    if Area(q) < 0 { // (v, u) is a left-handed frame, so turn the order
+        for i, j := 0, len(q)-1; i < j; i, j = i+1, j-1 {
+            q[i], q[j] = q[j], q[i]
+        }
+    }
+    return q
+}
 ```
 
 We applied it to $T$ with the directions at the angles $j \cdot \pi(\sqrt5 - 1)/2$, $j = 1, 2, \dots$, which do not repeat. In the plane $S(K)$ is the perimeter $L$, and the table gives the quotient $L^2/(4\pi A)$ of @eq:isym-isoperimetric and $\rho$. @fig:isym-sequence shows the polygons.

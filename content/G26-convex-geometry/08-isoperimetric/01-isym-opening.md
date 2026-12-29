@@ -38,7 +38,7 @@ The quotient falls as the number of faces grows, and the ball has the quotient $
 
 $$ \frac{S^3}{36\pi V^2} = \frac{27 V^3}{36 \pi r^3 V^2} = \frac{V}{\frac{4\pi}{3} r^3} , $$
 
-the volume of the solid divided by the volume of the ball inside it. Section 8.7 shows that this is no accident: a polytope that is circumscribed about a ball has the least surface among the polytopes with the same directions of facets.
+the volume of the solid divided by the volume of the ball inside it. @sec:isym-lindelof shows that this is no accident: a polytope that is circumscribed about a ball has the least surface among the polytopes with the same directions of facets.
 
 ::: figure fig:isym-solids {fig=g26-isym-solids width=0.95}
 The five regular solids and the ball, each with its quotient $S^3/(36\pi V^2)$: $3.3080$, $1.9099$, $1.6540$, $1.3250$, $1.2066$ and $1$.
@@ -48,7 +48,7 @@ The five regular solids and the ball, each with its quotient $S^3/(36\pi V^2)$: 
 
 For a convex body $K \subseteq \mathbb{R}^n$ the inequality reads $S(K)^n \ge n^n \kappa_n \operatorname{vol}(K)^{n-1}$, where $\kappa_n = \operatorname{vol}(B)$. For $n = 2$ the surface area $S(K)$ is the perimeter $L$ and $\kappa_2 = \pi$, so this is $L^2 \ge 4\pi A$. For $n = 3$ it is $S^3 \ge 27 \cdot \frac{4\pi}{3} V^2 = 36\pi V^2$.
 
-Section 8.2 shows that the surface area $S(K)$ of Chapter 6 measures the boundary of $K$. Section 8.3 proves the inequality and finds the case of equality. Section 8.4 brings each body near a ball by Steiner symmetrization and gives a second proof. Section 8.5 compares the volume with the diameter and with the mean width. Section 8.6 proves Bonnesen's inequality, which bounds the distance from a plane body to a disc by $L^2 - 4\pi A$. Section 8.7 answers Dido's question for polytopes with given directions of facets, and Section 8.8 states a sharp form for bodies near the ball.
+@sec:isym-surface shows that the surface area $S(K)$ of Chapter 6 measures the boundary of $K$. @sec:isym-theorem proves the inequality and finds the case of equality. @sec:isym-steiner brings each body near a ball by Steiner symmetrization and gives a second proof. @sec:isym-width compares the volume with the diameter and with the mean width. @sec:isym-bonnesen proves Bonnesen's inequality, which bounds the distance from a plane body to a disc by $L^2 - 4\pi A$. @sec:isym-lindelof answers Dido's question for polytopes with given directions of facets, and @sec:isym-stability states a sharp form for bodies near the ball.
 
 ::: check chk:isym-opening
 

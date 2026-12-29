@@ -2,7 +2,7 @@
 title: Polytopes with given facet normals
 ---
 
-Among all convex bodies the ball has the least surface area for its volume. A polytope cannot be a ball, so we ask a narrower question. Fix the outer normals of the facets. Which polytope with these normals has the least surface area for its volume? The table of Section 8.1 suggests the answer: the cube, the regular tetrahedron and the regular octahedron have an inscribed ball that touches all their facets, and each of them has $V = Sr/3$.
+Among all convex bodies the ball has the least surface area for its volume. A polytope cannot be a ball, so we ask a narrower question. Fix the outer normals of the facets. Which polytope with these normals has the least surface area for its volume? The table of @sec:isym-opening suggests the answer: each of the five solids there has an inscribed ball that touches all its facets, and $V = Sr/3$.
 
 ## Lindelöf's theorem
 
@@ -24,7 +24,7 @@ $$ n V(P[n-1], Q) = \sum_{i=1}^m h_Q(u_i) \, |F(P, u_i)|_{n-1} = \sum_{i=1}^m |F
 By @thm:mixv-first with $K = P$ and $L = Q$, $(S(P)/n)^n \ge \operatorname{vol}(P)^{n-1} \operatorname{vol}(Q)$, and equality holds if and only if $Q = \lambda P + x$, that is, $P = \lambda^{-1}(Q - x)$.
 :::
 
-The bound in @eq:isym-lindelof depends only on the normals. The polytopes that attain it are the sets $c + \rho Q$. These are the polytopes $\{x : \langle x - c, u_i \rangle \le \rho\}$, and each facet of such a polytope touches the ball $c + \rho B$. Conversely, if a ball $c + \rho B$ touches all the facets of $P$, then $h_P(u_i) = \langle c, u_i \rangle + \rho$, and $P = c + \rho Q$ by part 1 of @thm:pltp-facets. So a polytope has the least surface area among the polytopes with its facet normals and its volume if and only if a ball touches all its facets. With $P = Q$, equality in @eq:isym-lindelof gives $S(Q) = n \operatorname{vol}(Q)$. This is the formula $V = Sr/n$ of Section 8.1 for $r = 1$.
+The bound in @eq:isym-lindelof depends only on the normals. The polytopes that attain it are the sets $c + \rho Q$. These are the polytopes $\{x : \langle x - c, u_i \rangle \le \rho\}$, and each facet of such a polytope touches the ball $c + \rho B$. Conversely, if a ball $c + \rho B$ touches all the facets of $P$, then $h_P(u_i) = \langle c, u_i \rangle + \rho$, and $P = c + \rho Q$ by part 1 of @thm:pltp-facets. So a polytope has the least surface area among the polytopes with its facet normals and its volume if and only if a ball touches all its facets. With $P = Q$, equality in @eq:isym-lindelof gives $S(Q) = n \operatorname{vol}(Q)$. This is the formula $V = Sr/n$ of @sec:isym-opening for $r = 1$.
 
 L. Lindelöf proved this for polyhedra in space [@lindelof1869]. He showed that the polyhedron of largest volume for given face directions and a given surface area is "nécessairement circonscrit à une sphère", that is, it is circumscribed about a sphere.
 

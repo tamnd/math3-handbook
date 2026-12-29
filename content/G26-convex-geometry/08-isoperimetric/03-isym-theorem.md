@@ -60,6 +60,6 @@ The family of regions matters here. For a convex region that leans over the end 
 ::: check chk:isym-theorem
 
 1. Show that @eq:isym-isoperimetric for $n = 2$ reads $L^2 \ge 4\pi A$, and check it for the rectangle $[0, 2] \times [0, 1]$.
-2. Find the deficit $\delta$ of the regular tetrahedron from the table of Section 8.1.
+2. Find the deficit $\delta$ of the regular tetrahedron from the table of @sec:isym-opening.
 3. Which plane convex bodies without interior points give equality in @eq:isym-isoperimetric?
 :::
