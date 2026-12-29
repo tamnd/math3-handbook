@@ -1,0 +1,12 @@
+key: smale1998
+type: article
+authors: [Steve Smale]
+title: Mathematical problems for the next century
+journal: The Mathematical Intelligencer
+volume: 20
+number: 2
+year: 1998
+pages: 7-15
+doi: 10.1007/bf03025291
+open: false
+note: A list of eighteen problems; the ninth asks for a strongly polynomial algorithm for linear programming.

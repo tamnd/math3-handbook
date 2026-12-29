@@ -1022,6 +1022,8 @@ symbols:
         meaning: 'the inverse of I - K, and in the section on the fast method the last level of the tree'
       - scope: F10/04-giraud
         meaning: the left adjoint of Phi in Giraud's theorem, which glues a sheaf from generators
+      - scope: C17/07-polyhedra-complexity
+        meaning: 'the bit size of a system A x \le b'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -3047,6 +3049,8 @@ symbols:
         meaning: 'the length of a wire from the ground up to the height y, as S(y)'
       - scope: F8/08-omitting-types
         meaning: the Stirling number of the second kind, as S(n, k)
+      - scope: C17/07-polyhedra-complexity
+        meaning: 'the points at distance at most \delta from a set K, as S(K, \delta)'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -3663,6 +3667,8 @@ symbols:
         meaning: 'a set of primes; \pi'' is the set of all other primes'
       - scope: P6/12-feynman-kac
         meaning: 'the Gibbs law e^{-U}/Z of a Langevin diffusion'
+      - scope: C17/07-polyhedra-complexity
+        meaning: 'the projection (x, t) \mapsto x of a wedge to its base'
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -3922,6 +3928,8 @@ symbols:
       - scope: A15/07-fitting-subgroups
         meaning: 'the layer of a finite group G, the product of its components, as E(G)'
         concept: layer-of-group
+      - scope: C17/07-polyhedra-complexity
+        meaning: 'the ellipsoid \{ x : (x - z)^{\mathsf T} Q^{-1} (x - z) \le 1 \}, as E(z, Q)'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3948,6 +3956,8 @@ symbols:
         meaning: 'the largest exponent whose coefficients in two codes of ordinals differ, as \delta(\alpha, \beta)'
       - scope: C7/03-paths-trees
         meaning: 'the distance from the vertex s to the vertex v, as \delta(s, v); the set of the edges between different classes of a partition, as \delta(\mathcal{P}); the set of the edges with exactly one end in U, as \delta(U)'
+      - scope: C17/07-polyhedra-complexity
+        meaning: 'the distance \delta(u, w) of two vertices in the graph of a polyhedron P; the diameter of P, as \delta(P)'
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3975,6 +3985,8 @@ symbols:
         meaning: 'the diameter of a set A, as \Delta(A)'
       - scope: F14/04-hopf-algebras
         meaning: 'the coproduct of an element of a coalgebra'
+      - scope: C17/07-polyhedra-complexity
+        meaning: 'the largest diameter of a polyhedron of dimension d with a vertex and at most n facets, as \Delta(d, n)'
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -5994,6 +6006,8 @@ symbols:
         concept: ellipsoid-embedding-staircase
       - scope: N15/04-pseudoconvexity
         meaning: 'the signed distance to the boundary, as s(z)'
+      - scope: C17/07-polyhedra-complexity
+        meaning: 'the slack b_f - a_f^{\mathsf T} x of the row f of a wedge, as s(x)'
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
@@ -7177,6 +7191,8 @@ symbols:
         concept: hankel-operator
       - scope: P6/10-stochastic-control
         meaning: 'the Hamiltonian of a control problem, as H(x, p, A)'
+      - scope: C17/07-polyhedra-complexity
+        meaning: 'Hoffman''s number of a matrix A, as H(A)'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -8318,6 +8334,8 @@ symbols:
         meaning: 'the integral of e^{-xt} (t(1 + t))^{-1/2} over t > 0, as I(x)'
       - scope: F8
         meaning: 'the number of models of a theory T of size \kappa up to isomorphism, as I(T, \kappa)'
+      - scope: C17/07-polyhedra-complexity
+        meaning: 'the rows tight at a point x; for a set F, the rows tight on all of F, as I(F)'
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -10065,6 +10083,8 @@ symbols:
       - scope: N24/10-toeplitz-szego
         meaning: 'the geometric mean of a function a \ge 0 on the circle, the exponential of the mean of \log a, as G(a)'
         concept: szego-first-limit-theorem
+      - scope: C17/07-polyhedra-complexity
+        meaning: 'the graph of the vertices and edges of a polyhedron P, as G(P)'
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -17185,6 +17205,8 @@ symbols:
     local:
       - scope: T5/06-unramified-ramified
         meaning: the largest unramified extension of K in L
+      - scope: C17/07-polyhedra-complexity
+        meaning: 'the number L - 2 m (n + 1) for a system A x \le b'
   - latex: '\Sigma_\lambda'
     meaning: the cap of a ball or a domain where x_1 is larger than lambda, as Sigma_lambda
     concept: moving-planes-method
@@ -22394,6 +22416,11 @@ symbols:
   - latex: '\operatorname{reg} .(.)'
     meaning: 'the modulus of metric regularity of a set-valued map F at \bar x for \bar y, as \operatorname{reg} F(\bar x \mid \bar y)'
     concept: metric-regularity
+    volume: C17
+  # C17 Convex Analysis, Chapter 7
+  - latex: '\operatorname{size}(.)'
+    meaning: 'the bit size of a rational number, vector or matrix r, as \operatorname{size}(r)'
+    concept: bit-length-linear-program
     volume: C17
   # F10 Topos Theory, Chapter 1
   - latex: 'f_!'
