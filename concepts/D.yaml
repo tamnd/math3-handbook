@@ -7948,3 +7948,57 @@
     vi: quy nạp theo tầng
   home: D15/02-balls-into-bins/07-bins-two-choices
   prerequisites: [power-of-two-choices, multiplicative-chernoff-bound]
+- id: order-dimension
+  term:
+    en: dimension of a poset
+    vi: số chiều của tập sắp thứ tự
+  forms:
+    en: [order dimension]
+  home: D13/03-order-dimension/02-odm-realizers
+  prerequisites: [partial-order, linear-extension, realizer-of-poset]
+- id: realizer-of-poset
+  term:
+    en: realizer of a poset
+    vi: bộ hiện thực
+  forms:
+    en: [realizer, realizers]
+  home: D13/03-order-dimension/02-odm-realizers
+  prerequisites: [partial-order, linear-extension]
+- id: standard-example
+  term:
+    en: standard example
+    vi: ví dụ chuẩn
+  forms:
+    en: [standard examples]
+  home: D13/03-order-dimension/03-odm-standard
+  prerequisites: [partial-order, order-dimension]
+- id: critical-pair-of-poset
+  term:
+    en: critical pair of a poset
+    vi: cặp tới hạn
+  forms:
+    en: [critical pair, critical pairs]
+  home: D13/03-order-dimension/04-odm-critical
+  prerequisites: [partial-order, linear-extension]
+- id: alternating-cycle-of-poset
+  term:
+    en: alternating cycle of a poset
+    vi: chu trình xen kẽ
+  forms:
+    en: [alternating cycle, alternating cycles]
+  home: D13/03-order-dimension/04-odm-critical
+  prerequisites: [critical-pair-of-poset, linear-extension]
+- id: hiraguchi-theorem
+  term:
+    en: Hiraguchi's theorem
+    vi: định lý Hiraguchi
+  home: D13/03-order-dimension/06-odm-hiraguchi
+  prerequisites: [order-dimension, standard-example]
+- id: interval-order
+  term:
+    en: interval order
+    vi: thứ tự khoảng
+  forms:
+    en: [interval orders]
+  home: D13/03-order-dimension/08-odm-interval
+  prerequisites: [partial-order, interval-graph]

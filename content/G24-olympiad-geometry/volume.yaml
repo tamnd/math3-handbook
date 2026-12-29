@@ -3,7 +3,7 @@ title: Olympiad Geometry
 slug: olympiad-geometry
 level: high
 grades: [10, 11, 12]
-budget: 350
+budget: 354
 prerequisites: [S24]
 lean_lib: G24
 chapters:
@@ -18,3 +18,4 @@ chapters:
   - 09-barycentric
   - 10-circle-inversion
   - 11-poles-polars
+  - 12-pascal-feuerbach
