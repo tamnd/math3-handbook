@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:fing-matching-test
 
-1. Ma trận là $\begin{pmatrix} x_{11} & x_{12} \\ x_{21} & x_{22} \end{pmatrix}$, và định thức của nó là $x_{11} x_{22} - x_{12} x_{21}$. Định thức bằng $0$ đúng khi $x_{11} x_{22} = x_{12} x_{21}$.
+1. Ma trận là $\begin{pmatrix} x_{11} & x_{12} \\ x_{21} & x_{22} \end{pmatrix}$, và định thức của nó là $x_{11} x_{22} - x_{12} x_{21}$. Định thức bằng $0$ khi và chỉ khi $x_{11} x_{22} = x_{12} x_{21}$.
 2. Phép kiểm tra bỏ sót một cặp ghép hoàn hảo với xác suất nhiều nhất $n/p = 100/1000003 < 10^{-4}$.
 3. Bước nói rằng không có hai số hạng nào triệt tiêu nhau. Nếu hai hoán vị trái dấu cho cùng một đơn thức thì các số hạng của chúng có thể có tổng bằng $0$, và đa thức có thể bằng không dù $G$ có một cặp ghép hoàn hảo.
 :::
@@ -73,11 +73,11 @@ reviewed_by: ""
 3. $r = (0, 1)$: $Br = (1, 1)$, $A(Br) = (3, 7)$ và $Cr = (3, 6)$, bác bỏ.
 4. $r = (1, 1)$: $Br = (1, 2)$, $A(Br) = (5, 11)$ và $Cr = (5, 10)$, bác bỏ.
 
-Phép kiểm tra bác bỏ đúng khi $r_2 = 1$, nên một nửa số vectơ bác bỏ. Định lý nói rằng nhiều nhất một nửa số vectơ chấp nhận. Ở đây đúng một nửa chấp nhận, nên cận đạt được.
+Phép kiểm tra bác bỏ khi và chỉ khi $r_2 = 1$, nên một nửa số vectơ bác bỏ. Định lý nói rằng nhiều nhất một nửa số vectơ chấp nhận. Ở đây đúng một nửa chấp nhận, nên cận đạt được.
 :::
 
 ::: solution exr:fing-freivalds-sharp
-Cho $D = AB - C$ chỉ có một phần tử khác không là $d$ tại chỗ $(i, j)$. Khi đó $Dr$ có tọa độ $d r_j$ tại chỗ $i$ và $0$ tại mọi chỗ khác. Vậy $Dr = 0$ nếu $r_j = 0$. Nếu $r_j = 1$ thì $(Dr)_i = d \ne 0$. Phép kiểm tra chấp nhận đúng khi $Dr = 0$, nên nó chấp nhận đúng khi $r_j = 0$, biến cố có xác suất $\frac{1}{2}$. Bài tập trước là một ví dụ.
+Cho $D = AB - C$ chỉ có một phần tử khác không là $d$ tại chỗ $(i, j)$. Khi đó $Dr$ có tọa độ $d r_j$ tại chỗ $i$ và $0$ tại mọi chỗ khác. Vậy $Dr = 0$ nếu $r_j = 0$. Nếu $r_j = 1$ thì $(Dr)_i = d \ne 0$. Phép kiểm tra chấp nhận khi và chỉ khi $Dr = 0$, nên nó chấp nhận khi và chỉ khi $r_j = 0$, biến cố có xác suất $\frac{1}{2}$. Bài tập trước là một ví dụ.
 :::
 
 ::: solution exr:fing-ten-seven
@@ -137,7 +137,7 @@ Chẳng hạn $\det B^{(11)} = 2 \cdot 2 - 4 \cdot 8 = -28$. Trên đường ch�
 :::
 
 ::: solution exr:fing-compute
-Hàm `UniqueMinK33Brute` của gói Go trong examples/D15/fingerprint xét cả $N^9$ vectơ. Hàm `UniqueMinK33` đi theo đường tắt. Nó chạy qua $N^6$ bộ trọng số của hai hàng $u_1$ và $u_2$. Nếu $u_3$ lấy $v_j$ thì hai cặp ghép có các trọng số $P_j + c_j$ và $Q_j + c_j$, trong đó $c_j$ là trọng số của $u_3 v_j$, còn $P_j$, $Q_j$ đến từ hai hàng đầu. Cặp ghép có trọng số nhỏ nhất là duy nhất đúng khi $\min(P_j, Q_j) + c_j$ nhỏ nhất chỉ với một $j$, và $P_j \ne Q_j$ với $j$ này. Số các bộ ba tốt $(c_1, c_2, c_3)$ chỉ phụ thuộc vào các hiệu của ba giá trị nhỏ nhất và vào ba phép so sánh $P_j \ne Q_j$, nên một bảng lưu nó. Phép thử `TestComputeExercise` đối chiếu hai hàm với nhau với $N = 2, 3, 4$, và kiểm tra cách đếm trực tiếp với $N = 9$.
+Hàm `UniqueMinK33Brute` của gói Go trong examples/D15/fingerprint xét cả $N^9$ vectơ. Hàm `UniqueMinK33` đi theo đường tắt. Nó chạy qua $N^6$ bộ trọng số của hai hàng $u_1$ và $u_2$. Nếu $u_3$ lấy $v_j$ thì hai cặp ghép có các trọng số $P_j + c_j$ và $Q_j + c_j$, trong đó $c_j$ là trọng số của $u_3 v_j$, còn $P_j$, $Q_j$ đến từ hai hàng đầu. Cặp ghép có trọng số nhỏ nhất là duy nhất khi và chỉ khi $\min(P_j, Q_j) + c_j$ nhỏ nhất chỉ với một $j$, và $P_j \ne Q_j$ với $j$ này. Số các bộ ba tốt $(c_1, c_2, c_3)$ chỉ phụ thuộc vào các hiệu của ba giá trị nhỏ nhất và vào ba phép so sánh $P_j \ne Q_j$, nên một bảng lưu nó. Phép thử `TestComputeExercise` đối chiếu hai hàm với nhau với $N = 2, 3, 4$, và kiểm tra cách đếm trực tiếp với $N = 9$.
 
 | $N$ | số vectơ có giá trị nhỏ nhất duy nhất | tỷ lệ | cận $1 - 9/N$ |
 | --- | --- | --- | --- |
@@ -164,7 +164,7 @@ Vậy $\det B = 2^{2W}(1 + 2k)$ với một số nguyên $k$, và $2^{2W}$ là l
 :::
 
 ::: solution exr:fing-less-equal
-Viết $x = x_1 \cdots x_n$ và $y = y_1 \cdots y_n$ với bit cao nhất đứng đầu. Gọi $\ell$ là độ dài của tiền tố chung dài nhất. Nếu $\ell = n$ thì $x = y$. Nếu không, $x_{\ell+1} \ne y_{\ell+1}$, và $x \le y$ đúng khi $x_{\ell+1} = 0$.
+Viết $x = x_1 \cdots x_n$ và $y = y_1 \cdots y_n$ với bit cao nhất đứng đầu. Gọi $\ell$ là độ dài của tiền tố chung dài nhất. Nếu $\ell = n$ thì $x = y$. Nếu không, $x_{\ell+1} \ne y_{\ell+1}$, và $x \le y$ khi và chỉ khi $x_{\ell+1} = 0$.
 
 Cả hai người chơi biết một số nguyên tố $p$ với $n^3 < p \le 2n^3$. Nó tồn tại theo định đề Bertrand, mà ta dùng không chứng minh (nó được chứng minh trong T1, Chương 10). Họ giữ các số $lo \le \ell \le hi$, bắt đầu với $lo = 0$ và $hi = n$. Trong mỗi vòng, đặt $k = \lceil (lo + hi)/2 \rceil$. Alice chọn một $r$ mới trong $\mathbb{F}_p$, và gửi $r$ cùng dấu vân tay của $x_1 \cdots x_k$ tại $r$. Bob trả lời $1$ nếu tiền tố $y_1 \cdots y_k$ của anh có cùng dấu vân tay. Khi nhận $1$, họ đặt $lo = k$; khi nhận $0$, họ đặt $hi = k - 1$. Khi $lo = hi$, họ biết $\ell$. Nếu $\ell < n$, Alice gửi $x_{\ell+1}$, và cả hai biết câu trả lời.
 
@@ -175,7 +175,7 @@ Với $n = 10^6$ ta được $R = 20$, vì $2^{19} < 10^6 + 1 \le 2^{20}$. Một
 
 ::: solution exr:fing-private-coins
 
-1. Gọi $\alpha$ là các đồng xu của Alice và $\beta$ là các đồng xu của Bob. Cố định một lá $\ell$. Lần chạy kết thúc ở $\ell$ đúng khi, tại mỗi nút của đường đi từ gốc tới $\ell$, bit được gửi dẫn tới nút tiếp theo của đường đi. Tại một nút của Alice, đây là một điều kiện về $(x, \alpha)$, và tại một nút của Bob, đây là một điều kiện về $(y, \beta)$. Vậy biến cố là $\{\alpha \in A_\ell(x)\} \cap \{\beta \in B_\ell(y)\}$ với các tập $A_\ell(x)$ và $B_\ell(y)$ nào đó. Các đồng xu của hai người chơi độc lập, nên xác suất của nó là $a_\ell(x) \, b_\ell(y)$ với $a_\ell(x) = \mathbb{P}(\alpha \in A_\ell(x))$ và $b_\ell(y) = \mathbb{P}(\beta \in B_\ell(y))$.
+1. Gọi $\alpha$ là các đồng xu của Alice và $\beta$ là các đồng xu của Bob. Cố định một lá $\ell$. Lần chạy kết thúc ở $\ell$ khi và chỉ khi, tại mỗi nút của đường đi từ gốc tới $\ell$, bit được gửi dẫn tới nút tiếp theo của đường đi. Tại một nút của Alice, đây là một điều kiện về $(x, \alpha)$, và tại một nút của Bob, đây là một điều kiện về $(y, \beta)$. Vậy biến cố là $\{\alpha \in A_\ell(x)\} \cap \{\beta \in B_\ell(y)\}$ với các tập $A_\ell(x)$ và $B_\ell(y)$ nào đó. Các đồng xu của hai người chơi độc lập, nên xác suất của nó là $a_\ell(x) \, b_\ell(y)$ với $a_\ell(x) = \mathbb{P}(\alpha \in A_\ell(x))$ và $b_\ell(y) = \mathbb{P}(\beta \in B_\ell(y))$.
 2. Một cây nhị phân có độ sâu $c$ có $L \le 2^c$ lá. Cho $x \ne x'$ có cùng một vectơ làm tròn. Khi đó $|a_\ell(x) - a_\ell(x')| \le \frac{1}{6L}$ với mọi lá, vì cả hai số cách cùng một điểm của lưới không quá $\frac{1}{12L}$. Lấy tổng trên các lá $\ell$ với câu trả lời $1$. Trên $(x', x')$, đầu ra là $1$ với xác suất ít nhất $\frac{2}{3}$, nên
 $$ \sum_\ell a_\ell(x) b_\ell(x')
     \ge \sum_\ell a_\ell(x') b_\ell(x') - \sum_\ell \frac{b_\ell(x')}{6L}

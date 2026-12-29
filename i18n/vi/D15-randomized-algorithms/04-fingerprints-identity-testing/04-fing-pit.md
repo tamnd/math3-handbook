@@ -1,12 +1,12 @@
 ---
 title: "Kiểm tra đồng nhất thức đa thức"
 source: content/D15-randomized-algorithms/04-fingerprints-identity-testing/04-fing-pit.md
-source_hash: "6a0e1226"
+source_hash: "85aa4b68"
 translator: agent
 reviewed_by: ""
 ---
 
-Phép kiểm tra Freivalds và phép kiểm tra bằng dấu vân tay có cùng một kế hoạch. Mỗi phép hỏi một đa thức có bằng không hay không, và mỗi phép trả lời bằng một giá trị tại một điểm ngẫu nhiên. Trong mục này, đa thức được cho bởi một chương trình gồm các phép cộng, trừ và nhân. Một chương trình như vậy có thể ngắn trong khi đa thức của nó có nhiều số hạng hơn mức mà bất kỳ máy tính nào viết ra được.
+Phép kiểm tra Freivalds và phép kiểm tra bằng dấu vân tay có cùng một kế hoạch. Mỗi phép hỏi một đa thức có bằng $0$ hay không, và mỗi phép trả lời bằng một giá trị tại một điểm ngẫu nhiên. Trong mục này, đa thức được cho bởi một chương trình gồm các phép cộng, trừ và nhân. Một chương trình như vậy có thể ngắn trong khi đa thức của nó có nhiều số hạng hơn mức mà bất kỳ máy tính nào viết ra được.
 
 ## Mạch
 
@@ -26,7 +26,7 @@ Ta viết mạch dưới dạng danh sách của nó. Một cổng dạng 3 nêu
 Kiểm tra đồng nhất thức đa thức là bài toán sau. Đầu vào là một mạch số học $C$. Câu trả lời là “bằng không” nếu đa thức mà $C$ tính là đa thức không, tức là nếu mọi hệ số của nó bằng $0$ sau khi ta khai triển nó. Nếu không, câu trả lời là “khác không”.
 :::
 
-Số không của định nghĩa là phần tử không của vành $\mathbb{Z}[x_1, \dots, x_k]$, không phải là hàm hằng 0 trên một tập hữu hạn nào đó. Trên $\mathbb{F}_2$, đa thức $x^2 - x$ bằng $0$ tại cả hai điểm, nhưng nó không phải là đa thức không. Một đồng nhất thức $P = Q$ giữa hai mạch là câu hỏi mạch $P - Q$, với thêm một cổng, có tính ra không hay không.
+Số không của định nghĩa là phần tử không của vành $\mathbb{Z}[x_1, \dots, x_k]$, không phải là hàm hằng $0$ trên một tập hữu hạn nào đó. Trên $\mathbb{F}_2$, đa thức $x^2 - x$ bằng $0$ tại cả hai điểm, nhưng nó không phải là đa thức không. Một đồng nhất thức $P = Q$ giữa hai mạch là câu hỏi mạch $P - Q$, với thêm một cổng, có tính ra đa thức $0$ hay không.
 
 Hai cận cho ta biết một mạch cỡ $s$ có thể tính những gì. Với mỗi cổng $g_i$:
 
@@ -35,14 +35,14 @@ Hai cận cho ta biết một mạch cỡ $s$ có thể tính những gì. Với
 
 Cả hai được chứng minh bằng quy nạp theo $i$. Các đầu vào và các hằng số có bậc nhiều nhất $1 = 2^0$ và giá trị tuyệt đối nhiều nhất $K$. Với một cổng dạng 3, hai cổng trước nó có chỉ số nhiều nhất $i - 1$. Vậy bậc của chúng nhiều nhất là $2^{i-2}$, và giá trị của chúng nhiều nhất là $K^{2^{i-2}}$ về giá trị tuyệt đối. Một tích có bậc nhiều nhất $2 \cdot 2^{i-2} = 2^{i-1}$ và giá trị tuyệt đối nhiều nhất $K^{2^{i-1}}$. Một tổng hay một hiệu có bậc nhiều nhất $2^{i-2}$ và giá trị tuyệt đối nhiều nhất $2K^{2^{i-2}} \le K^{2^{i-1}}$, vì $K^{2^{i-2}} \ge 2$.
 
-Các cận này tăng đúng bậc. Mạch $g_1 = x$ và $g_i = g_{i-1} \cdot g_{i-1}$ tính $x^{2^{s-1}}$ với $s$ cổng. Vậy ta không thể khai triển đa thức của một mạch, và thậm chí không viết ra được giá trị của nó tại một điểm có các tọa độ nguyên: tại $x = 2$, giá trị này có $2^{s-1} + 1$ bit. Thay vào đó, ta tính giá trị theo môđun một số nguyên tố.
+Tốc độ tăng của các cận này là chặt. Mạch $g_1 = x$ và $g_i = g_{i-1} \cdot g_{i-1}$ tính $x^{2^{s-1}}$ với $s$ cổng. Vậy ta không thể khai triển đa thức của một mạch, và thậm chí không viết ra được giá trị của nó tại một điểm có các tọa độ nguyên: tại $x = 2$, giá trị này có $2^{s-1} + 1$ bit. Thay vào đó, ta tính giá trị theo môđun một số nguyên tố.
 
 ::: example ex:fing-circuit-eleven (Một mạch theo môđun 11)
 Lấy mạch cỡ $6$ với $g_1 = x$, $g_2 = y$, $g_3 = g_1 + g_2$, $g_4 = g_1 - g_2$, $g_5 = g_3 \cdot g_4$ và $g_6 = g_5 \cdot g_5$. Nó tính $(x^2 - y^2)^2$, có bậc $4$. Bậc của các cổng là $1, 1, 1, 1, 2, 4$, không vượt quá các cận $1, 2, 4, 8, 16, 32$. Tại điểm $(3, 5)$ theo môđun $11$, các cổng có các giá trị $3, 5, 8, 9, 6, 3$. Chẳng hạn $g_4 = 3 - 5 = -2 \equiv 9$ và $g_5 = 8 \cdot 9 = 72 \equiv 6$. @fig:fing-circuit cho thấy mạch với các giá trị này.
 
 Cổng $g_5$ tính $(x + y)(x - y)$. Đồng nhất thức $(x + y)(x - y) = x^2 - y^2$ đúng: tại $(3, 5)$, cả hai vế cho $6$ theo môđun $11$, vì $9 - 25 = -16 \equiv 6$. Chúng khớp nhau tại mọi điểm, vì hiệu của hai vế là đa thức không. Một điểm ngẫu nhiên không bao giờ bác bỏ được một đồng nhất thức đúng.
 
-Bây giờ kiểm tra đồng nhất thức sai $(x + y)^2 = x^2 + y^2$. Hiệu là $2xy$, có bậc $2$. Trên $\mathbb{F}_{11}$, nó bằng $0$ đúng khi $x = 0$ hoặc $y = 0$. Đó là $11 + 11 - 1 = 21$ trong $121$ điểm. @thm:gmx-schwartz-zippel cho cận $\frac{2}{11} = \frac{22}{121}$, nên ở đây nó gần như chính xác.
+Bây giờ kiểm tra đồng nhất thức sai $(x + y)^2 = x^2 + y^2$. Hiệu là $2xy$, có bậc $2$. Trên $\mathbb{F}_{11}$, nó bằng $0$ khi và chỉ khi $x = 0$ hoặc $y = 0$. Đó là $11 + 11 - 1 = 21$ trong $121$ điểm. @thm:gmx-schwartz-zippel cho cận $\frac{2}{11} = \frac{22}{121}$, nên ở đây nó gần như chính xác.
 :::
 
 ::: figure fig:fing-circuit {fig=d15-fing-circuit width=0.85}

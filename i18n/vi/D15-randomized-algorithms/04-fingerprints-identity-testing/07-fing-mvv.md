@@ -11,7 +11,7 @@ Bây giờ ta ráp các mảnh lại với nhau. Thuật toán của Mulmuley, V
 1. Gán cho mỗi cạnh một trọng số ngẫu nhiên từ $\{1, \dots, 2m\}$. Theo @thm:fing-isolation, với xác suất ít nhất $\frac{1}{2}$, một cặp ghép hoàn hảo $M$ nhẹ hơn mọi cặp ghép khác.
 2. Đặt $2^{w(e)}$ vào ma trận Edmonds ở chỗ của biến của mỗi cạnh $e$. Khi đó trong định thức, số hạng của $M$ là lũy thừa nhỏ nhất của $2$.
 3. Tính định thức và mọi định thức con của nó cùng một lúc, song song.
-4. Để mỗi cạnh tự quyết định, từ một định thức con, rằng nó có nằm trong $M$ không.
+4. Cho mỗi cạnh tự quyết định, từ một định thức con, xem nó có nằm trong $M$ không.
 
 ## Định lý
 

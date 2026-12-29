@@ -61,7 +61,7 @@ Giao thức gửi $2\lceil \log_2 p \rceil + 1 \le 2\lceil \log_2(2n^2) \rceil +
 ::: example ex:fing-protocol-small (Một lần chạy với bốn bit)
 Cho $n = 4$, nên $p = 17$, số nguyên tố nhỏ nhất lớn hơn $16$. Alice giữ $x = 1100$ và Bob giữ $y = 0011$. Khi đó $A(z) = z^3 + z^2$ và $B(z) = z + 1$, và
 $$ A(z) - B(z) = z^3 + z^2 - z - 1 = (z - 1)(z + 1)^2 . $$
-Theo môđun $17$, số này bằng $0$ chỉ khi $r = 1$ và $r = 16$, vì $-1 \equiv 16$. Vậy Bob gửi câu trả lời sai $1$ với xác suất $\frac{2}{17}$, dưới cận $\frac{3}{17}$ của @prop:fing-poly-fingerprint. Giả sử Alice rút được $r = 2$. Cô gửi $2$ và $A(2) = 12$, còn Bob tính được $B(2) = 3$, nên anh gửi $0$.
+Theo môđun $17$, đa thức này bằng $0$ chỉ tại $r = 1$ và $r = 16$, vì $-1 \equiv 16$. Vậy Bob gửi câu trả lời sai $1$ với xác suất $\frac{2}{17}$, dưới cận $\frac{3}{17}$ của @prop:fing-poly-fingerprint. Giả sử Alice rút được $r = 2$. Cô gửi $2$ và $A(2) = 12$, còn Bob tính được $B(2) = 3$, nên anh gửi $0$.
 
 Ở đây giao thức gửi $2 \cdot 5 + 1 = 11$ bit. Alice có thể gửi cả $x$ với $4$ bit, và Bob gửi câu trả lời với $1$ bit. Vậy với $n = 4$, dấu vân tay tốn hơn giao thức đơn giản. Phần lợi đến với $n$ lớn hơn. Với $n = 64$ ta có $4096 < p \le 8192$, nên $\lceil \log_2 p \rceil = 13$, và giao thức gửi $27$ bit, so với $65$ bit.
 :::
@@ -71,7 +71,7 @@ Theo môđun $17$, số này bằng $0$ chỉ khi $r = 1$ và $r = 16$, vì $-1 
 Một giao thức tất định không có bit ngẫu nhiên. Ta mô tả nó bằng một cây.
 
 ::: definition def:fing-protocol (Giao thức tất định) {lean="none: planned for Math3/D15/Ch04Fingerprints.lean, which is not written yet"}
-Một giao thức tất định cho các đầu vào $x \in \{0, 1\}^n$ của Alice và $y \in \{0, 1\}^n$ của Bob là một cây nhị phân có gốc hữu hạn với các nhãn sau. Mỗi nút trong thuộc về Alice hoặc Bob. Một nút $v$ của Alice mang một hàm $f_v : \{0, 1\}^n \to \{0, 1\}$, và một nút của Bob mang một hàm $g_v : \{0, 1\}^n \to \{0, 1\}$. Mỗi lá mang một câu trả lời $0$ hoặc $1$. Lần chạy trên $(x, y)$ bắt đầu ở gốc. Tại một nút của Alice, nó đi tới con trái nếu $f_v(x) = 0$ và tới con phải nếu $f_v(x) = 1$, và tại một nút của Bob, nó dùng $g_v(y)$ theo cùng cách đó. Đầu ra là câu trả lời của lá nơi lần chạy kết thúc. Chi phí là độ sâu của cây, tức số bit lớn nhất được gửi trong một lần chạy. Giao thức tính $\mathrm{EQ}$ nếu đầu ra của nó là $\mathrm{EQ}(x, y)$ với mọi $x$ và $y$.
+Một giao thức tất định cho các đầu vào $x \in \{0, 1\}^n$ của Alice và $y \in \{0, 1\}^n$ của Bob là một cây nhị phân hữu hạn có gốc với các nhãn sau. Mỗi nút trong thuộc về Alice hoặc Bob. Một nút $v$ của Alice mang một hàm $f_v : \{0, 1\}^n \to \{0, 1\}$, và một nút của Bob mang một hàm $g_v : \{0, 1\}^n \to \{0, 1\}$. Mỗi lá mang một câu trả lời $0$ hoặc $1$. Lần chạy trên $(x, y)$ bắt đầu ở gốc. Tại một nút của Alice, nó đi tới con trái nếu $f_v(x) = 0$ và tới con phải nếu $f_v(x) = 1$, và tại một nút của Bob, nó dùng $g_v(y)$ theo cùng cách đó. Đầu ra là câu trả lời của lá nơi lần chạy kết thúc. Chi phí là độ sâu của cây, tức số bit lớn nhất được gửi trong một lần chạy. Giao thức tính $\mathrm{EQ}$ nếu đầu ra của nó là $\mathrm{EQ}(x, y)$ với mọi $x$ và $y$.
 :::
 
 Mỗi bước của một lần chạy là một bit, do người chủ của nút gửi. Cả hai người chơi thấy mọi bit, nên cả hai biết lá và câu trả lời. Câu trả lời là một phần của chi phí: trong giao thức đơn giản, Alice gửi $n$ bit của cô, và Bob gửi câu trả lời bằng thêm một bit. Vậy giao thức này tốn $n + 1$.
@@ -81,7 +81,7 @@ Cho $n \ge 1$. Mọi giao thức tất định tính $\mathrm{EQ}$ trên các x�
 :::
 
 ::: proof
-Bước 1: các đầu vào tới được một nút tạo thành một hình chữ nhật. Với một nút $v$, gọi $S_v$ là tập các cặp $(x, y)$ mà lần chạy của chúng đi qua $v$. Ta chứng minh bằng quy nạp theo độ sâu của $v$ rằng $S_v = X_v \times Y_v$ với các tập $X_v$ và $Y_v$ nào đó. Với gốc, $S_v = \{0, 1\}^n \times \{0, 1\}^n$. Cho $v$ là một nút của Alice với $S_v = X_v \times Y_v$. Một lần chạy trong $S_v$ đi tới con trái đúng khi $f_v(x) = 0$. Vậy con trái có tập $\{x \in X_v : f_v(x) = 0\} \times Y_v$, và con phải có tập $\{x \in X_v : f_v(x) = 1\} \times Y_v$. Với một nút của Bob, điều tương tự đúng với $g_v(y)$ và thừa số thứ hai.
+Bước 1: các đầu vào tới được một nút tạo thành một hình chữ nhật. Với một nút $v$, gọi $S_v$ là tập các cặp $(x, y)$ mà lần chạy của chúng đi qua $v$. Ta chứng minh bằng quy nạp theo độ sâu của $v$ rằng $S_v = X_v \times Y_v$ với các tập $X_v$ và $Y_v$ nào đó. Với gốc, $S_v = \{0, 1\}^n \times \{0, 1\}^n$. Cho $v$ là một nút của Alice với $S_v = X_v \times Y_v$. Một lần chạy trong $S_v$ đi tới con trái khi và chỉ khi $f_v(x) = 0$. Vậy con trái có tập $\{x \in X_v : f_v(x) = 0\} \times Y_v$, và con phải có tập $\{x \in X_v : f_v(x) = 1\} \times Y_v$. Với một nút của Bob, điều tương tự đúng với $g_v(y)$ và thừa số thứ hai.
 
 Bước 2: $2^n$ cặp $(x, x)$ kết thúc ở $2^n$ lá khác nhau. Mỗi lần chạy trên một cặp $(x, x)$ kết thúc ở một lá với câu trả lời $1$. Giả sử các lần chạy trên $(x, x)$ và $(x', x')$ kết thúc ở cùng một lá $\ell$, với $x \ne x'$. Theo bước 1, $S_\ell = X_\ell \times Y_\ell$ với $x, x' \in X_\ell$ và $x, x' \in Y_\ell$. Vậy $(x, x') \in S_\ell$, và lần chạy trên $(x, x')$ cũng kết thúc ở $\ell$ và cho đầu ra $1$. Nhưng $\mathrm{EQ}(x, x') = 0$, nên giao thức sai. Đây là một mâu thuẫn.
 

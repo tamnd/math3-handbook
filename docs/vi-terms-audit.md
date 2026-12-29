@@ -7785,7 +7785,7 @@ Words that need a choice:
 | full run (in linear probing) | đoạn đầy |
 | identity testing | kiểm tra đồng nhất thức |
 | Freivalds test; Miller-Rabin test, primality test | phép kiểm tra Freivalds; phép thử Miller-Rabin, phép thử nguyên tố, as in T. Phép thử is also a test in Go |
-| zero; not zero (answers of an identity test); zero polynomial | bằng không; khác không; đa thức không |
+| zero; not zero (answers of an identity test); zero polynomial | bằng không; khác không; đa thức không (in a yes/no question: bằng $0$, khác $0$, đa thức $0$) |
 | arithmetic circuit; gate; size | mạch số học; cổng; cỡ |
 | deterministic protocol; cost; private coins | giao thức tất định; chi phí; đồng xu riêng, next to đồng xu công khai of D14 |
 | fooling set; rectangle (of a protocol) | tập đánh lừa; hình chữ nhật |

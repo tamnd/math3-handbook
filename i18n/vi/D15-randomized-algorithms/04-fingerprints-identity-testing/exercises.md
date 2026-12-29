@@ -19,7 +19,7 @@ Tính dấu vân tay của xâu $10110$ tại điểm $3$ theo môđun $7$ bằn
 :::
 
 ::: exercise exr:fing-edmonds-c6 {level=1}
-Cho $G$ là chu trình có độ dài $6$ với các cạnh $u_1 v_1$, $u_1 v_3$, $u_2 v_1$, $u_2 v_2$, $u_3 v_2$, $u_3 v_3$. Viết ma trận Edmonds của nó và $\det E(G)$. Định thức khi mọi giá trị là $1$ có khác không không? Giải thích vì sao điều này không mâu thuẫn với @pit:fing-all-ones.
+Cho $G$ là chu trình có độ dài $6$ với các cạnh $u_1 v_1$, $u_1 v_3$, $u_2 v_1$, $u_2 v_2$, $u_3 v_2$, $u_3 v_3$. Viết ma trận Edmonds của nó và $\det E(G)$. Định thức khi mọi giá trị là $1$ có khác $0$ không? Giải thích vì sao điều này không mâu thuẫn với @pit:fing-all-ones.
 :::
 
 ::: exercise exr:fing-fooling-le {level=1}
@@ -36,8 +36,8 @@ Alice có một danh sách $a_1, \dots, a_n$ và Bob có một danh sách $b_1, 
 
 ::: exercise exr:fing-double-exponent {level=2}
 
-1. Cho một mạch cỡ $s$ theo một biến có đa thức bậc đúng bằng $2^{s-1}$.
-2. Cho một mạch cỡ $s \ge 2$ không có biến có giá trị là $2^{2^{s-2}}$. Số này có bao nhiêu bit?
+1. Hãy nêu một mạch cỡ $s$ theo một biến có đa thức bậc đúng bằng $2^{s-1}$.
+2. Hãy nêu một mạch cỡ $s \ge 2$ không có biến có giá trị là $2^{2^{s-2}}$. Số này có bao nhiêu bit?
 3. Tính giá trị của mạch của bạn trong phần 2 với $s = 6$ theo môđun $7$, từng cổng một.
 :::
 
@@ -58,7 +58,7 @@ Viết một chương trình đếm các vectơ trọng số $w \in \{1, \dots, 
 :::
 
 ::: exercise exr:fing-three-matrices {level=2}
-Cho một phép kiểm tra theo kiểu của @alg:fing-freivalds để kiểm tra $ABC = D$ với các ma trận $n \times n$ trong $O(n^2)$ bước. Chứng minh rằng nó chấp nhận một $D$ sai với xác suất nhiều nhất $\frac{1}{2}$.
+Hãy đưa ra một phép kiểm tra theo kiểu của @alg:fing-freivalds để kiểm tra $ABC = D$ với các ma trận $n \times n$ trong $O(n^2)$ bước. Chứng minh rằng nó chấp nhận một $D$ sai với xác suất nhiều nhất $\frac{1}{2}$.
 :::
 
 ::: exercise exr:fing-tutte-mvv {level=3}
@@ -71,7 +71,7 @@ Cho $G$ là một đồ thị với các đỉnh $1, \dots, n$ và các trọng 
 :::
 
 ::: exercise exr:fing-less-equal {level=3}
-Alice có một số $x$ và Bob có một số $y$, cả hai có $n \ge 2$ bit. Cho một giao thức ngẫu nhiên hóa quyết định $x \le y$ có đúng không với $O(\log^2 n)$ bit và sai số nhiều nhất $\frac{1}{3}$. Gợi ý: tìm tiền tố chung dài nhất bằng tìm kiếm nhị phân, và kiểm tra mỗi tiền tố bằng một dấu vân tay theo môđun một số nguyên tố $p$ với $n^3 < p \le 2n^3$. Cho biết số vòng và số bit với $n = 10^6$.
+Alice có một số $x$ và Bob có một số $y$, cả hai có $n \ge 2$ bit. Hãy đưa ra một giao thức ngẫu nhiên hóa quyết định $x \le y$ có đúng không với $O(\log^2 n)$ bit và sai số nhiều nhất $\frac{1}{3}$. Gợi ý: tìm tiền tố chung dài nhất bằng tìm kiếm nhị phân, và kiểm tra mỗi tiền tố bằng một dấu vân tay theo môđun một số nguyên tố $p$ với $n^3 < p \le 2n^3$. Cho biết số vòng và số bit với $n = 10^6$.
 :::
 
 ::: exercise exr:fing-private-coins {level=3}

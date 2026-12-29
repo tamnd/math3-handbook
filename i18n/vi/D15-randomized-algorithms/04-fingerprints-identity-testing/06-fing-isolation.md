@@ -26,12 +26,12 @@ $$ \mathbb{P}(D) \le \sum_{x=1}^{m} \mathbb{P}(x \text{ nhập nhằng}) . $$
 
 Ta chứng minh rằng mỗi số hạng nhiều nhất là $\frac{1}{N}$.
 
-Cố định $x$, và cố định các trọng số của mọi phần tử khác $x$. Gọi $\lambda_0$ là trọng số nhỏ nhất của một tập $T \in \mathcal{F}$ với $x \notin T$, và gọi $\lambda_1$ là giá trị nhỏ nhất của $w(S \setminus \{x\})$ với một tập $S \in \mathcal{F}$ có $x \in S$. Nếu không có tập nào như vậy, đặt $\lambda_0 = \infty$ hoặc $\lambda_1 = \infty$. Cả $\lambda_0$ và $\lambda_1$ đều không phụ thuộc vào $w(x)$. Trọng số nhỏ nhất của một tập chứa $x$ là $\lambda_1 + w(x)$, và trọng số nhỏ nhất của một tập không chứa $x$ là $\lambda_0$. Vậy $x$ nhập nhằng đúng khi $\lambda_1 + w(x) = \lambda_0$, tức là khi $w(x)$ bằng ngưỡng
+Cố định $x$, và cố định các trọng số của mọi phần tử khác $x$. Gọi $\lambda_0$ là trọng số nhỏ nhất của một tập $T \in \mathcal{F}$ với $x \notin T$, và gọi $\lambda_1$ là giá trị nhỏ nhất của $w(S \setminus \{x\})$ với một tập $S \in \mathcal{F}$ có $x \in S$. Nếu không có tập nào như vậy, đặt $\lambda_0 = \infty$ hoặc $\lambda_1 = \infty$. Cả $\lambda_0$ và $\lambda_1$ đều không phụ thuộc vào $w(x)$. Trọng số nhỏ nhất của một tập chứa $x$ là $\lambda_1 + w(x)$, và trọng số nhỏ nhất của một tập không chứa $x$ là $\lambda_0$. Vậy $x$ nhập nhằng khi và chỉ khi $\lambda_1 + w(x) = \lambda_0$, tức là khi $w(x)$ bằng ngưỡng
 $$ \alpha_x = \lambda_0 - \lambda_1 . $$
-Nếu $w(x) < \alpha_x$ thì mọi tập có trọng số nhỏ nhất đều chứa $x$. Nếu $w(x) > \alpha_x$ thì không tập nào chứa $x$. Trọng số $w(x)$ độc lập với các trọng số khác, và do đó với $\alpha_x$, và nó nhận mỗi giá trị với xác suất $\frac{1}{N}$. Vậy $x$ nhập nhằng với xác suất nhiều nhất $\frac{1}{N}$, khi biết bất kỳ trọng số nào của các phần tử khác. Do đó cận này cũng đúng khi bỏ điều kiện.
+Nếu $w(x) < \alpha_x$ thì mọi tập có trọng số nhỏ nhất đều chứa $x$. Nếu $w(x) > \alpha_x$ thì không tập nào có trọng số nhỏ nhất chứa $x$. Trọng số $w(x)$ độc lập với các trọng số khác, và do đó với $\alpha_x$, và nó nhận mỗi giá trị với xác suất $\frac{1}{N}$. Vậy $x$ nhập nhằng với xác suất nhiều nhất $\frac{1}{N}$, với mọi cách cố định trọng số của các phần tử khác. Do đó cận này cũng đúng khi bỏ điều kiện.
 :::
 
-Chứng minh không bao giờ dùng cấu trúc của $\mathcal{F}$. Nó chỉ dùng điều là các trọng số độc lập và $w(x)$ không nhận giá trị nào với xác suất lớn hơn $\frac{1}{N}$. Với $N = 2m$, bổ đề cho một tập duy nhất có trọng số nhỏ nhất với xác suất ít nhất $\frac{1}{2}$. Mulmuley, Vazirani và Vazirani phát biểu nó dưới dạng này.
+Chứng minh không bao giờ dùng cấu trúc của $\mathcal{F}$. Nó chỉ dùng việc các trọng số độc lập và $w(x)$ không nhận giá trị nào với xác suất lớn hơn $\frac{1}{N}$. Với $N = 2m$, bổ đề cho một tập duy nhất có trọng số nhỏ nhất với xác suất ít nhất $\frac{1}{2}$. Mulmuley, Vazirani và Vazirani phát biểu nó dưới dạng này.
 
 ::: example ex:fing-isolation-k33 (Trọng số trên đồ thị ba nhân ba)
 Lấy $K_{3,3}$ với $m = 9$ cạnh của nó và $N = 2m = 18$. Viết trọng số của $u_i v_j$ vào ô $(i, j)$:
@@ -49,7 +49,7 @@ Hai trọng số nhỏ nhất của cạnh $u_1 v_1$ trong @ex:fing-isolation-k3
 Cận $1 - m/N$ thô với phần lớn các họ. Với $K_{4,4}$, có $m = 16$ cạnh và $24$ cặp ghép hoàn hảo, chúng tôi rút $100000$ vectơ trọng số cho mỗi $N$, với bộ sinh PCG có hạt giống $(2026, 4)$. Tỷ lệ các vectơ có một cặp ghép duy nhất có trọng số nhỏ nhất là $0.86271$ với $N = 16$, $0.92941$ với $N = 32$ và $0.96455$ với $N = 64$. Bổ đề cho $0$, $\frac{1}{2}$ và $\frac{3}{4}$. Một bài tập chỉ ra rằng với họ gồm $m$ tập $\{x\}$, xác suất thất bại vẫn ít nhất là $\frac{3m}{8N}$ khi $N \ge m$ và $m \ge 2$. Vậy không cận nào có dạng $1 - cm/N$ với $c < \frac{3}{8}$ đúng với mọi họ.
 
 ::: example ex:fing-isolation-pairs (Các cặp lấy từ ba phần tử)
-Cho $U = \{a, b, c\}$, nên $m = 3$, và cho $\mathcal{F}$ gồm ba tập $\{a, b\}$, $\{a, c\}$ và $\{b, c\}$. Mỗi tập là $U$ bỏ đi một phần tử, nên trọng số của nó là $w(U)$ trừ đi trọng số của phần tử bị thiếu. Một tập có trọng số nhỏ nhất bỏ ra một phần tử có trọng số lớn nhất. Vậy tập có trọng số nhỏ nhất là duy nhất đúng khi giá trị lớn nhất của $w(a), w(b), w(c)$ chỉ đạt được một lần.
+Cho $U = \{a, b, c\}$, nên $m = 3$, và cho $\mathcal{F}$ gồm ba tập $\{a, b\}$, $\{a, c\}$ và $\{b, c\}$. Mỗi tập là $U$ bỏ đi một phần tử, nên trọng số của nó là $w(U)$ trừ đi trọng số của phần tử bị thiếu. Một tập có trọng số nhỏ nhất bỏ đi một phần tử có trọng số lớn nhất. Vậy tập có trọng số nhỏ nhất là duy nhất khi và chỉ khi giá trị lớn nhất của $w(a), w(b), w(c)$ chỉ đạt được một lần.
 
 Ta đếm các vectơ trọng số trong $\{1, \dots, N\}^3$ có giá trị lớn nhất $k$ đạt được một lần. Có $3$ cách chọn phần tử có trọng số $k$, và $(k - 1)^2$ cách chọn hai trọng số còn lại. Với $N = 6$ điều này cho
 $$ \sum_{k=1}^{6} 3(k - 1)^2 = 3(0 + 1 + 4 + 9 + 16 + 25) = 165 $$
@@ -60,7 +60,7 @@ trong $216$ vectơ, tức là một tỷ lệ $\frac{55}{72} \approx 0.764$. B�
 
 Mục tiếp theo tìm cặp ghép bằng các định thức, tất cả được tính cùng một lúc. Ta nói rõ điều này nghĩa là gì. Lớp NC gồm các bài toán mà một máy song song giải trong thời gian đa thức theo $\log n$ trên $n^{O(1)}$ bộ xử lý, với $n$ là cỡ của đầu vào. D14 Độ phức tạp tính toán định nghĩa nó trong Chương 6 bằng các mạch. Phiên bản ngẫu nhiên hóa của nó, có các bit ngẫu nhiên, gọi là RNC.
 
-Định thức thuộc NC. Csanky chứng minh rằng định thức của một ma trận $n \times n$ trên một trường có đặc số $0$ tính được trong $O(\log^2 n)$ bước song song của số học trên trường với số bộ xử lý là đa thức [@csanky1976]. Mulmuley, Vazirani và Vazirani dùng một thuật toán của Pan. Nó tính $\det B$ và mọi phần bù đại số của một ma trận $n \times n$ $B$ có các phần tử là các số nguyên $\ell$ bit. Nó mất thời gian $O(\log^2 n)$ trên $O(n^{3.5} \ell)$ bộ xử lý [@mulmuley1987]. Ta dùng điều này như một sự kiện từ bên ngoài cuốn sách.
+Định thức thuộc NC. Csanky chứng minh rằng định thức của một ma trận $n \times n$ trên một trường có đặc số $0$ tính được trong $O(\log^2 n)$ bước song song của số học trên trường với số bộ xử lý là đa thức [@csanky1976]. Mulmuley, Vazirani và Vazirani dùng một thuật toán của Pan. Nó tính $\det B$ và mọi phần bù đại số của một ma trận $B$ cỡ $n \times n$ có các phần tử là các số nguyên $\ell$ bit. Nó mất thời gian $O(\log^2 n)$ trên $O(n^{3.5} \ell)$ bộ xử lý [@mulmuley1987]. Ta dùng điều này như một sự kiện từ bên ngoài cuốn sách.
 
 ::: check chk:fing-isolation
 

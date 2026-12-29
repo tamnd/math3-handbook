@@ -34,7 +34,7 @@ Both follow by induction on $i$. Inputs and constants have degree at most $1 = 2
 The bounds are sharp in their growth. The circuit $g_1 = x$ and $g_i = g_{i-1} \cdot g_{i-1}$ computes $x^{2^{s-1}}$ with $s$ gates. So we cannot expand the polynomial of a circuit, and we cannot even write its value at a point with integer entries: at $x = 2$ this value has $2^{s-1} + 1$ bits. We compute the value modulo a prime instead.
 
 ::: example ex:fing-circuit-eleven (A circuit modulo 11)
-Take the circuit of size $6$ with $g_1 = x$, $g_2 = y$, $g_3 = g_1 + g_2$, $g_4 = g_1 - g_2$, $g_5 = g_3 \cdot g_4$ and $g_6 = g_5 \cdot g_5$. It computes $(x^2 - y^2)^2$, of degree $4$. The degrees of the gates are $1, 1, 1, 1, 2, 4$, below the bounds $1, 2, 4, 8, 16, 32$. At the point $(3, 5)$ modulo $11$, the gates have the values $3, 5, 8, 9, 6, 3$. For example $g_4 = 3 - 5 = -2 \equiv 9$ and $g_5 = 8 \cdot 9 = 72 \equiv 6$. @fig:fing-circuit shows the circuit with these values.
+Take the circuit of size $6$ with $g_1 = x$, $g_2 = y$, $g_3 = g_1 + g_2$, $g_4 = g_1 - g_2$, $g_5 = g_3 \cdot g_4$ and $g_6 = g_5 \cdot g_5$. It computes $(x^2 - y^2)^2$, of degree $4$. The degrees of the gates are $1, 1, 1, 1, 2, 4$, at most the bounds $1, 2, 4, 8, 16, 32$. At the point $(3, 5)$ modulo $11$, the gates have the values $3, 5, 8, 9, 6, 3$. For example $g_4 = 3 - 5 = -2 \equiv 9$ and $g_5 = 8 \cdot 9 = 72 \equiv 6$. @fig:fing-circuit shows the circuit with these values.
 
 The gate $g_5$ computes $(x + y)(x - y)$. The identity $(x + y)(x - y) = x^2 - y^2$ is true: at $(3, 5)$ both sides give $6$ modulo $11$, since $9 - 25 = -16 \equiv 6$. They agree at every point, because the difference of the two sides is the zero polynomial. A random point can never refute a true identity.
 
