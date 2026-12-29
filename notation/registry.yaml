@@ -626,6 +626,8 @@ symbols:
     concept: subspace-sum
     volume: A1
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the disjoint union of two posets, with no relation between them, as P + Q'
       - scope: T4
         meaning: the sum O * (P * Q) of two points of a Weierstrass cubic
   - latex: '. \cap .'
@@ -640,6 +642,9 @@ symbols:
     concept: direct-sum
     volume: A1
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the ordinal sum of two posets, with all of P below all of Q, as P \oplus Q'
+        concept: ordinal-sum
       - scope: D11/12-games
         meaning: the nim-sum of two natural numbers, their binary digits added without carry
       - scope: F5/11-turing-degrees
@@ -3337,6 +3342,9 @@ symbols:
     concept: big-omega-notation
     volume: D1
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the order polynomial of a finite poset P, the number of order-preserving maps to a chain with m elements, as \Omega(P, m)'
+        concept: order-polynomial
       - scope: N12/12-scattering
         meaning: the operator e^{itH} e^{-itH_0}, as \Omega(t)
       - scope: T1
@@ -3885,6 +3893,9 @@ symbols:
     concept: vertex-degree
     volume: D1
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the balance constant of a finite poset P, the largest min(p(x, y), p(y, x)), as \delta(P)'
+        concept: balance-constant
       - scope: G9/08-cobordism
         meaning: 'the number modulo 2 of a framed link K with the frame v, as \delta(K, v)'
       - scope: T4/05-two-descent
@@ -3997,6 +4008,9 @@ symbols:
     concept: integer-partition
     volume: D1
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the share of the linear extensions of a poset with x before y, as p(x, y)'
+        concept: balance-constant
       - meaning: the p-value of a test as a function of the observed statistic, as p(t)
         scope: P2/06-hypothesis-tests
       - scope: A9
@@ -7125,6 +7139,9 @@ symbols:
     local:
       - scope: D9/02-influences
         meaning: 'the number of edges of the cube with both ends in the set A, as e(A)'
+      - scope: D13/02-linear-extensions
+        meaning: 'the number of linear extensions of a finite poset P, as e(P)'
+        concept: linear-extension
       - scope: G14/07-riemann-roch-surfaces
         meaning: 'the Euler number of a surface, the alternating sum of the numbers h^j(X, \Omega_X^i), as e(X)'
       - scope: D14/05-randomized-classes
@@ -8096,6 +8113,8 @@ symbols:
     concept: f-distribution
     volume: P2
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the quotient n! divided by the product of the sizes of the down-sets of the elements of a poset P, as F(P)'
       - scope: P5/05-source-coding
         meaning: 'the sum of the chances of the letters before x, as F(x)'
       - scope: T3/12-riemann-hypothesis
@@ -14003,6 +14022,9 @@ symbols:
     meaning: the sum of the k-th powers of the primitive n-th roots of unity, as r_n(k)
     volume: A8
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the position of an element x in a linear extension L, as r_L(x)'
+        concept: linear-extension
       - scope: N16/11-multiple-recurrence
         meaning: 'the largest size of a subset of {1, ..., N} with no arithmetic progression of k terms, as r_k(N)'
       - scope: D7/05-counting-removal
@@ -16243,6 +16265,9 @@ symbols:
     concept: dct-type-two
     volume: C6
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the number of order-preserving maps from a finite poset onto the chain [k], the coefficient in \Omega(P, m) = \sum_k c_k \binom{m}{k}'
+        concept: order-polynomial
       - scope: C3/11-gmres
         meaning: the cosine of the Givens rotation G_k
       - scope: N16/06-continued-fraction-digits
@@ -21631,6 +21656,8 @@ symbols:
     concept: calkin-algebra
     volume: N24
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the chain 1 < 2 < ... < m, as [m]'
       - scope: G14/12-chow-groups
         meaning: 'the cycle of a subvariety, of a closed subscheme or of a Cartier divisor, and its class in the Chow group; with an index k, the cycle of a coherent sheaf'
         concept: cycle-of-subscheme
@@ -22355,3 +22382,8 @@ symbols:
   - latex: '\mathsf{CHaus}'
     meaning: the category of the compact Hausdorff spaces and the continuous maps
     volume: F10
+  # D13 Posets, Lattices and Matroids, Chapter 2
+  - latex: '\overline{r}(.)'
+    meaning: 'the average position of an element x over all linear extensions of a finite poset, as \overline{r}(x)'
+    concept: linear-extension
+    volume: D13
