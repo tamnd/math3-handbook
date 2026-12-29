@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-dsen-tree.py in Vietnamese.
+alt:
+  d9-dsen-tree: "Một cây có gốc ở trên cùng, mang nhãn x 1. Hai cạnh đi xuống, cạnh bên trái mang nhãn 1 và cạnh bên phải mang nhãn trừ 1, đến hai đỉnh mang nhãn x 2 và x 3. Từ mỗi đỉnh này, hai cạnh mang nhãn 1 và trừ 1 đi xuống đến các lá. Các lá mang các giá trị 1, trừ 1, 1, trừ 1 từ trái sang phải."

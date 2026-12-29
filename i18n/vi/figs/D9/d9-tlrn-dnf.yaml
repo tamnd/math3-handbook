@@ -1,0 +1,5 @@
+# The labels of figs/D9/d9-tlrn-dnf.py in Vietnamese.
+'AND': 'AND'
+'OR': 'OR'
+alt:
+  d9-tlrn-dnf: "Một cây vẽ lộn ngược. Trên cùng là một nút OR, nối với ba nút AND. Mỗi nút AND nối với ba literal phía dưới nó: x1, x2, x3 dưới nút thứ nhất; phủ định của x1, x2, x4 dưới nút thứ hai; x4, x5, phủ định của x6 dưới nút thứ ba. Chấm tô kín là literal “đúng” và chấm rỗng là literal “sai”. Nút AND thứ nhất và nút OR được tô kín, và các đường nối chúng và ba literal đầu tiên là đường đậm. Các literal x2 và x3 dưới nút AND thứ nhất có vòng tròn bao quanh, vì chúng là then chốt. Nút AND thứ hai và nút AND thứ ba là chấm rỗng."

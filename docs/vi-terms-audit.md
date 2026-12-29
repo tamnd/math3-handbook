@@ -5194,6 +5194,16 @@ Words that need a choice:
 | invariant law | phân phối bất biến, which is độ đo bất biến of P4 Chapter 2 when it has mass one |
 | Langevin diffusion; time reversal of a diffusion | khuếch tán Langevin; phép đảo thời gian của một quá trình khuếch tán, as đảo thời gian của xích in P4 Chapter 6 |
 | score in x; score-based diffusion model | hàm điểm theo x, with the word hàm điểm of `score-function` in P2; the P6 score is ∇_x log p_t, the gradient in the state, not the P2 score in the parameter, and the text never links it to that concept; mô hình khuếch tán dựa trên hàm điểm |
+| killing (of a path), killed; rate of death; survive; potential; weight | cơ chế giết, bị giết; tốc độ chết; sống sót; thế; trọng số |
+| arcsine law; Kac's transform; polynomial growth | luật arcsin; phép biến đổi của Kac; độ tăng đa thức |
+| forward equation (Kolmogorov, Fokker-Planck); adjoint; dual | phương trình tiến; toán tử liên hợp; đối ngẫu |
+| positive maximum principle; strong continuity; Hille-Yosida theorem | nguyên lý cực đại dương; tính liên tục mạnh; định lý Hille-Yosida |
+| Gibbs law; double well; barrier; sampler | phân phối Gibbs; giếng thế đôi; rào thế; bộ lấy mẫu |
+| regular (boundary) point; Lebesgue's thorn; punctured disk | điểm chính quy; gai Lebesgue; hình tròn bỏ tâm |
+| implicit scheme; tridiagonal system; trapezoid rule; Simpson's rule | lược đồ ẩn; hệ ba đường chéo; công thức hình thang; công thức Simpson |
+| Trotter product formula; contraction semigroup; form sum; action (mechanics) | công thức tích Trotter; nửa nhóm co; tổng dạng; tác dụng |
+| generative model; neural network; particle; histogram | mô hình sinh; mạng nơ-ron; hạt; biểu đồ tần suất |
+| scaling (of Brownian motion) | tính co giãn; phép co giãn for the map, as in P4 Chapter 12 |
 | well posed, well-posedness (of a martingale problem) | đặt chỉnh, tính đặt chỉnh, as in N9 |
 | tight family, tightness; uniformly elliptic, ellipticity | họ chặt, tính chặt, as in P3; eliptic đều, tính eliptic, as in N11 |
 | path space; coordinate process; Wiener measure | không gian quỹ đạo; quá trình tọa độ; độ đo Wiener, as in P3 |
@@ -7251,6 +7261,14 @@ Words that need a choice:
 | cone order; conic linear system; absolute polar | thứ tự nón; hệ tuyến tính nón; tập cực tuyệt đối, the polar of N7 |
 | adjoint of a linear map; the alternative (Farkas) | toán tử liên hợp, as in N7; định lý luân phiên, as in C4 |
 | subreflexive; regularly convex; partially finite convex program (notes of Chapter 1) | dưới phản xạ; lồi chính quy; quy hoạch lồi hữu hạn một phần |
+| decomposable space; normal integrand (Chapter 2) | không gian phân tích được; hàm dưới dấu tích phân chuẩn tắc |
+| strict epigraph; Lipschitz envelope; affine minorant | trên đồ thị ngặt; bao Lipschitz; cận dưới afin, as in C4 |
+| well; bridge (the common tangent segment of a figure) | giếng; đoạn nối |
+| active piece, active function of a maximum | mảnh tích cực, hàm tích cực, as in C4 |
+| chain of pairs; truncated point | dãy cặp; điểm cắt cụt |
+| one-sided directional derivative; Fenchel-Young gap | đạo hàm một phía theo hướng; khe Fenchel-Young |
+| Šmulian's test; strong or weak differentiability space (Asplund's words) | tiêu chuẩn Šmulian; không gian khả vi mạnh hoặc yếu |
+| oriented area | diện tích có hướng |
 | variational analysis; integrand; filtering | giải tích biến phân; hàm dưới dấu tích phân; phép lọc |
 | short step; long step; predictor; corrector | bước ngắn; bước dài; bước dự báo; bước hiệu chỉnh |
 | scaling point | điểm co giãn |
@@ -7266,7 +7284,7 @@ Terms that the plan homes, by chapter.
 | 2 | proper convex function; lower semicontinuous function; Fenchel-Moreau theorem | hàm lồi chính thường; hàm nửa liên tục dưới; định lý Fenchel-Moreau |
 | 2 | infimal convolution; recession function; convex integral functional | tích chập infimum; hàm lùi xa; phiếm hàm tích phân lồi |
 | 3 | ε-subdifferential; Ekeland's variational principle; cyclically monotone set | ε-dưới vi phân; nguyên lý biến phân Ekeland; tập đơn điệu tuần hoàn |
-| 3 | Asplund space; duality mapping | không gian Asplund; ánh xạ đối ngẫu |
+| 3 | Asplund space; duality mapping | không gian Asplund; ánh xạ đối ngẫu chuẩn tắc, since ánh xạ đối ngẫu is the dual map of A2 |
 | 4 | perturbation function; Fenchel-Rockafellar duality; Robinson-Ursescu theorem | hàm nhiễu; đối ngẫu Fenchel-Rockafellar; định lý Robinson-Ursescu |
 | 4 | Attouch-Brezis condition; Sion's minimax theorem; Toland duality | điều kiện Attouch-Brezis; định lý minimax Sion; đối ngẫu Toland |
 | 5 | monotone operator; maximally monotone operator; Fitzpatrick function | toán tử đơn điệu; toán tử đơn điệu cực đại; hàm Fitzpatrick |
@@ -7604,3 +7622,137 @@ Terms that the plan homes, by chapter:
 | 12 | graphical, braid, Shi and Catalan arrangement | sắp xếp của đồ thị, sắp xếp bện, sắp xếp Shi, sắp xếp Catalan |
 | 13 | region; bounded region; face of an arrangement; Zaslavsky's theorem | miền; miền bị chặn; mặt của sắp xếp; định lý Zaslavsky |
 | 13 | beta invariant; parking function | bất biến beta; hàm đỗ xe |
+
+### 5.59 Randomized algorithms (D15)
+
+These words were decided from the plan (docs/plan/96_d15.md) and compared with the registry and with the Vietnamese pages of P1, P3, P4, D3, D4, D12, D14, C5, C7 and C9. They hold for the whole volume. The words of those volumes stay: xích Markov (Markov chain), thời gian trộn (mixing time), phân phối dừng (stationary distribution), phép ghép cặp (coupling), khe phổ (spectral gap), độ dẫn (conductance), thời gian chạm (hitting time), bước ngẫu nhiên (random walk), bước đi lười (lazy walk), khoảng cách biến phân toàn phần (total variation distance), thời điểm dừng (stopping time), cận Chernoff (Chernoff bound), bổ đề địa phương Lovász (Lovász local lemma), hàm băm (hash function), bảng băm (hash table), địa chỉ mở (open addressing), dấu vân tay (fingerprint), vĩnh thức (permanent), sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ (FPRAS), lấy mẫu (sampling), tự quy dẫn xuống dưới (downward self-reducible), lát cắt nhỏ nhất (minimum cut), phép co cạnh (edge contraction), phép chiếu ngẫu nhiên (random projection), bản phác (sketch), láng giềng gần nhất (nearest neighbour), cặp ghép (matching), cặp ghép hoàn hảo (perfect matching), mạng điện (electrical network), điện trở (resistance), ma trận Laplace (Laplacian matrix), hàm điều hòa (harmonic function), bộ lấy mẫu loại bỏ (rejection sampler), bổ đề Johnson-Lindenstrauss (Johnson-Lindenstrauss lemma), phép kiểm tra Freivalds (Freivalds test) and bổ đề Schwartz-Zippel (Schwartz-Zippel lemma).
+
+These words have no firm source and wait for a native reader (#2560): hardcore model, Glauber dynamics, canonical path, congestion, cuckoo hashing, cuckoo graph, Bloom filter, coupon collector, heavy hitter, loop-erased random walk, cycle popping, entropy compression, partial rejection sampling, sink-free orientation, coupling from the past, monomer-dimer model, hole weight, annealing schedule, lollipop graph, layered induction and the power of two choices.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Las Vegas algorithm; Monte Carlo algorithm | thuật toán Las Vegas; thuật toán Monte Carlo, with the names in Latin letters |
+| one-sided error; two-sided error | sai số một phía; sai số hai phía |
+| amplification (by repetition) | khuếch đại bằng lặp lại. Phép khuếch đại khoảng cách is the gap amplification of D14, which is another thing |
+| balls into bins; ball; bin | bỏ bi vào hộp; bi; hộp |
+| maximum load | tải lớn nhất, said once to be the largest number of balls in one bin |
+| universal; strongly universal (family of hash functions) | phổ dụng; phổ dụng mạnh, with the English word at the first use |
+| pairwise independent; k-wise independent | độc lập từng đôi; độc lập theo từng bộ k |
+| perfect hashing | băm hoàn hảo |
+| false positive | dương tính giả |
+| identity testing | kiểm tra đồng nhất thức |
+| isolation lemma | bổ đề cô lập |
+| cover time; commute time | thời gian phủ, as in P8; thời gian khứ hồi |
+| effective resistance | điện trở hiệu dụng. Điện trở tương đương is the word of school physics for the same number, and the text says once that the two agree |
+| stream; streaming algorithm; frequency moment | luồng dữ liệu; thuật toán luồng dữ liệu; mômen tần số |
+| median trick | mẹo trung vị |
+| dimension reduction | giảm số chiều |
+| locality-sensitive hashing | băm nhạy địa phương |
+| hardcore model | mô hình hạt cứng. Lõi cứng is the hard-core bit of C9, so it is not used here |
+| Ising model | mô hình Ising, as in the pages that name it |
+| path coupling; monotone coupling | ghép cặp theo đường; ghép cặp đơn điệu |
+| uniqueness threshold | ngưỡng duy nhất |
+| almost uniform sampler | bộ lấy mẫu gần đều |
+| canonical path; congestion | đường chính tắc; độ tắc nghẽn |
+| Dirichlet form (of a chain) | dạng Dirichlet của xích. Dạng Dirichlet of a boundary problem is another form, and the text says once which one it uses |
+| activity (of an edge, λ) | hoạt độ. Độ hoạt động is the activity of a basis in D13, which is another thing |
+| hole (of a near-perfect matching) | lỗ |
+| annealing | ủ, as in simulated annealing (mô phỏng ủ) |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Las Vegas algorithm; Monte Carlo algorithm; amplification by repetition | thuật toán Las Vegas; thuật toán Monte Carlo; khuếch đại bằng lặp lại |
+| 1 | contraction algorithm; near-minimum cut; Karger-Stein algorithm | thuật toán co cạnh; lát cắt gần nhỏ nhất; thuật toán Karger-Stein |
+| 2 | balls into bins; maximum load; multiplicative Chernoff bound | mô hình bỏ bi vào hộp; tải lớn nhất; cận Chernoff dạng nhân |
+| 2 | median trick; Poisson approximation for balls and bins | mẹo trung vị; xấp xỉ Poisson cho bi và hộp |
+| 2 | power of two choices; layered induction | sức mạnh của hai lựa chọn; quy nạp theo tầng |
+| 3 | strongly universal hashing; perfect hashing; FKS perfect hashing | băm phổ dụng mạnh; băm hoàn hảo; băm hoàn hảo FKS |
+| 3 | cuckoo graph; cuckoo hashing; Bloom filter | đồ thị chim cu; băm chim cu; bộ lọc Bloom |
+| 4 | Freivalds' algorithm; fingerprinting for equality | thuật toán Freivalds; dấu vân tay để kiểm tra bằng nhau |
+| 4 | Edmonds matrix; isolation lemma; RNC matching algorithm | ma trận Edmonds; bổ đề cô lập; thuật toán RNC tìm cặp ghép |
+| 5 | cover time; electrical network; effective resistance | thời gian phủ; mạng điện; điện trở hiệu dụng |
+| 5 | Thomson's principle; Rayleigh monotonicity; commute time | nguyên lý Thomson; tính đơn điệu Rayleigh; thời gian khứ hồi |
+| 5 | Matthews bound; lollipop graph; Schöning's algorithm | cận Matthews; đồ thị kẹo mút; thuật toán Schöning |
+| 5 | Aldous-Broder algorithm; loop-erased random walk; Wilson's algorithm | thuật toán Aldous-Broder; bước ngẫu nhiên xóa vòng; thuật toán Wilson |
+| 6 | streaming model; frequency moment; AMS sketch | mô hình luồng dữ liệu; mômen tần số; bản phác AMS |
+| 6 | Count-Min sketch; Count Sketch; heavy hitter | bản phác Count-Min; bản phác Count Sketch; phần tử xuất hiện nhiều |
+| 6 | Misra-Gries summary; distinct elements estimator; Morris counter | bản tóm tắt Misra-Gries; bộ ước lượng số phần tử phân biệt; bộ đếm Morris |
+| 7 | approximate near neighbour; locality-sensitive hashing; bit sampling | láng giềng gần xấp xỉ; băm nhạy địa phương; lấy mẫu bit |
+| 7 | Jaccard similarity; MinHash; SimHash | độ tương đồng Jaccard; MinHash; SimHash |
+| 8 | entropy compression; extremal instance of the local lemma | nén entropy; thể hiện cực biên của bổ đề địa phương |
+| 8 | partial rejection sampling; sink-free orientation | lấy mẫu loại bỏ từng phần; định hướng không có đỉnh hút |
+| 9 | Metropolis chain; Glauber dynamics; hardcore model; Ising model | xích Metropolis; động lực Glauber; mô hình hạt cứng; mô hình Ising |
+| 9 | path coupling; monotone coupling; coupling from the past; uniqueness threshold | ghép cặp theo đường; ghép cặp đơn điệu; ghép cặp từ quá khứ; ngưỡng duy nhất |
+| 10 | almost uniform sampler; self-reducible counting problem; product estimator | bộ lấy mẫu gần đều; bài toán đếm tự quy dẫn; bộ ước lượng tích |
+| 11 | Dirichlet form of a chain; canonical path; congestion of paths | dạng Dirichlet của xích; đường chính tắc; độ tắc nghẽn của các đường |
+| 11 | monomer-dimer model; Jerrum-Sinclair chain; near-perfect matching; Broder chain | mô hình monome-đime; xích Jerrum-Sinclair; cặp ghép gần hoàn hảo; xích Broder |
+| 12 | edge activity; hole weight; annealing schedule; Jerrum-Sinclair-Vigoda algorithm | hoạt độ của cạnh; trọng số lỗ; lịch ủ; thuật toán Jerrum-Sinclair-Vigoda |
+
+### 5.60 Homotopy type theory (F11)
+
+These words were decided from the plan (docs/plan/97_f11.md) and compared with the registry and with the Vietnamese pages of F4, F6, F7, A2, A3, A10, G1, G4 and G5. They hold for the whole volume. The words of those volumes stay: kiểu đồng nhất (identity type), quy nạp đường (path induction), vận chuyển dọc một đường (transport along a path), tính duy nhất của chứng minh đồng nhất (uniqueness of identity proofs), tiên đề K (axiom K), mô hình grupoit (groupoid model), kiểu co rút được (contractible type), ánh xạ khả nghịch hai phía (bi-invertible map), tiên đề đơn trị (univalence axiom), lý thuyết kiểu đồng luân (homotopy type theory), hàm khử (eliminator), vũ trụ tích lũy (cumulative universe), tính ngoại diên của hàm (function extensionality), tính ngoại diên của mệnh đề (propositional extensionality), kiểu thương (quotient type), tiên đề chọn (axiom of choice), nhóm cơ bản (fundamental group), không gian phủ (covering space), phủ phổ dụng (universal cover), phép treo (suspension), tổng nêm (wedge sum), bó đường tròn (bouquet of circles), hình vuông tích thớ and hình vuông đối tích thớ (pullback and pushout square), bộ đối cân bằng (coequalizer), dãy khớp (exact sequence) and số vòng quấn (winding number).
+
+These words have no firm source and wait for a native reader (#2560): encode-decode method, whiskering, half adjoint equivalence, fibrewise equivalence, fundamental theorem of identity types, transport of structure, mere proposition, mere existence, propositional resizing, higher inductive type, flattening lemma, n-truncation, connected map, fibre sequence, wedge connectivity lemma, stable range, structure identity principle, Rezk completion.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| path; loop; path over a path | đường; vòng; đường nằm trên một đường. Đường đi is the word of graph theory, so it is not used here |
+| judgmental equality; equality up to a path | đẳng thức phán đoán, said once to be the đẳng thức định nghĩa of F4; bằng nhau sai khác một đường |
+| computation rule | quy tắc tính |
+| proposition (at most one element) | mệnh đề thuần for the concept, then mệnh đề with a note in each chapter that the universe Prop of Lean is another notion |
+| set (a 0-type) | tập hợp; the text says once that it is a type in which each path type is a mệnh đề |
+| n-type; level | n-kiểu; bậc |
+| truncation | phép chặt cụt. Ngắt is the word of N23 for an asymptotic series |
+| n-connected (type, map) | n-liên thông |
+| there merely exists | tồn tại thuần túy |
+| merely isomorphic | đẳng cấu theo nghĩa tồn tại thuần túy |
+| fibre | thớ |
+| pullback; pushout (of types) | tích thớ đồng luân; đối tích thớ đồng luân |
+| join; wedge; cofibre | phép nối; tổng nêm; đối thớ. Phép nối of dynamical systems in N16 is another thing |
+| pole; meridian | cực; kinh tuyến |
+| univalent (category) | đơn trị |
+| precategory | tiền phạm trù |
+| code; to encode; to decode | mã; mã hóa; giải mã |
+| retract | cái co rút |
+| axiom; scheme | tiên đề; lược đồ quy tắc, since lược đồ is a scheme of G13 |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | judgmental computation rule; based path induction; type-theoretic choice | quy tắc tính theo phán đoán; quy nạp đường có gốc; phép chọn trong lý thuyết kiểu |
+| 2 | path concatenation; path over a path; dependent action on paths | phép nối đường; đường nằm trên một đường; tác động phụ thuộc lên đường |
+| 2 | homotopy of functions; whiskering; encode-decode method | đồng luân giữa các hàm; phép ghép râu; phương pháp mã hóa và giải mã |
+| 2 | pointed type; pointed map; loop space of a type | kiểu có điểm gốc; ánh xạ bảo toàn điểm gốc; không gian vòng của một kiểu |
+| 3 | half adjoint equivalence; homotopy fibre of a map of types; contractible map | tương đương nửa liên hợp; thớ đồng luân của một ánh xạ giữa các kiểu; ánh xạ có thớ co rút được |
+| 3 | singleton type; fibrewise equivalence | kiểu một điểm có gốc; tương đương theo từng thớ |
+| 3 | fundamental theorem of identity types; homotopy pullback of types | định lý cơ bản về kiểu đồng nhất; tích thớ đồng luân của các kiểu |
+| 4 | equivalence induction; weak function extensionality | quy nạp tương đương; tính ngoại diên yếu của hàm |
+| 4 | classifying map of a family of types; transport of structure | ánh xạ phân loại của một họ kiểu; vận chuyển cấu trúc |
+| 5 | mere proposition; set in type theory; n-type | mệnh đề thuần; tập hợp trong lý thuyết kiểu; n-kiểu |
+| 5 | n-truncated map; embedding of types; subtype of a type | ánh xạ n-chặt cụt; phép nhúng giữa các kiểu; kiểu con của một kiểu |
+| 5 | Hedberg's theorem; excluded middle for propositions; propositional resizing | định lý Hedberg; luật bài trung cho mệnh đề; phép hạ bậc vũ trụ cho mệnh đề |
+| 6 | higher inductive type; point constructor; path constructor | kiểu quy nạp bậc cao; hàm dựng điểm; hàm dựng đường |
+| 6 | circle type; suspension of a type; sphere type | kiểu đường tròn; phép treo của một kiểu; kiểu mặt cầu |
+| 6 | homotopy pushout of types; join of types; wedge of pointed types | đối tích thớ đồng luân của các kiểu; phép nối hai kiểu; tổng nêm của các kiểu có điểm gốc |
+| 6 | cofibre of a map of types; flattening lemma | đối thớ của một ánh xạ giữa các kiểu; bổ đề làm phẳng |
+| 7 | propositional truncation; mere existence; n-truncation | phép chặt cụt mệnh đề; tồn tại thuần túy; phép n-chặt cụt |
+| 7 | n-connected type; n-connected map; n-image | kiểu n-liên thông; ánh xạ n-liên thông; n-ảnh |
+| 7 | surjective map of types; set quotient of a type | toàn ánh giữa các kiểu; thương tập hợp của một kiểu |
+| 8 | homotopy group of a type; universal cover of the circle type | nhóm đồng luân của một kiểu; phủ phổ dụng của kiểu đường tròn |
+| 8 | winding number of a loop of the circle type | số vòng quấn của một vòng trong kiểu đường tròn |
+| 9 | covering of a type; fibre sequence; long exact sequence of a fibre sequence | phủ của một kiểu; dãy thớ; dãy khớp dài của một dãy thớ |
+| 9 | H-space; Hopf construction; Hopf fibration of types | H-không gian; phép dựng Hopf; phân thớ Hopf của các kiểu |
+| 10 | wedge connectivity lemma; suspension unit map | bổ đề liên thông của tổng nêm; ánh xạ đơn vị của phép treo |
+| 10 | Freudenthal suspension theorem; stable range | định lý treo Freudenthal; miền ổn định |
+| 11 | precategory; univalent category; standard notion of structure | tiền phạm trù; phạm trù đơn trị; khái niệm cấu trúc chuẩn |
+| 11 | structure identity principle; Rezk completion; magma | nguyên lý đồng nhất cấu trúc; bổ sung đầy đủ Rezk; magma |
+| 12 | synthetic homotopy theory | lý thuyết đồng luân tổng hợp |

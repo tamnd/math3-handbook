@@ -1,0 +1,9 @@
+title: "Bậc, độ nhạy và định lý Huang"
+budget: 33
+concepts: [boolean-decision-tree, certificate-complexity, sensitivity-of-function, block-sensitivity, fourier-degree, huang-sensitivity-theorem]
+figures: [d9-dsen-five, d9-dsen-tree, d9-dsen-blocks, d9-dsen-markov, d9-dsen-signs, d9-dsen-interlacing, d9-dsen-map]
+sources: [huang2019, buhrmandewolf2002, nisanszegedy1994, nisan1991, gotsmanlinial1992, chungetal1988, rubinstein1995, midrijanis2004, tal2013, chiarellihatamisaks2020, hatamikulkarnipankratov2011, vonzurgathenroche1997, odonnell2014, mathlib2026]
+source: content/D9-boolean-functions/03-degree-and-sensitivity/chapter.yaml
+source_hash: "31be8b28"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-fkac-backward.py in Vietnamese.
+alt:
+  p6-fkac-backward: "Bốn đường cong hình chữ S đi lên theo x từ -3 đến 3, tất cả đi qua độ cao 1/2 tại x = 0, và một đường bậc thang nét mảnh bằng 0 khi x âm và bằng 1 khi x dương. Đường cong của t = 0.05 gần như trùng với bậc thang; các đường cong của t = 0.25 và t = 1 rộng hơn; đường cong của t = 3 gần như phẳng, chỉ tăng từ 0.42 lên 0.58."
