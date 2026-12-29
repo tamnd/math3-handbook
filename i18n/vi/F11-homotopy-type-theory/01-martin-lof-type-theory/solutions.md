@@ -60,7 +60,7 @@ reviewed_by: ""
 
 ::: answer chk:mltt-logic
 
-1. Kiểu là $\Pi(n : \mathbb{N})\, \Sigma(m : \mathbb{N})\, ((m + m = n) + (m + m + 1 = n))$. Với mỗi $n$, một chứng minh cho một số $m$ và thông tin bên nào đúng. Vậy nó tính được một nửa của $n$, làm tròn xuống, và tính chẵn lẻ của $n$.
+1. Kiểu là $\Pi(n : \mathbb{N})\, \Sigma(m : \mathbb{N})\, ((m + m = n) + (m + m + 1 = n))$. Với mỗi $n$, từ một chứng minh ta lấy được một số $m$ và thông tin cho biết bên nào đúng. Vậy nó tính được một nửa của $n$, làm tròn xuống, và tính chẵn lẻ của $n$.
 2. $\lambda a.\, \lambda u.\, u(a) : A \to ((A \to \mathbf{0}) \to \mathbf{0})$. Với $a : A$ và $u : \neg A$, hạng thức $u(a)$ là một phần tử của $\mathbf{0}$.
 3. Quy tắc chuyển đổi cùng với β: $f_g(x) \equiv \mathrm{pr}_1(g(x))$, nên $\mathrm{pr}_2(g(x)) : R(x, f_g(x))$. Các đường đến từ quy tắc η của các cặp: $\mathrm{ac}(\mathrm{back}(w)) = w$ và $\mathrm{back}(\mathrm{ac}(g))(x) = g(x)$ chỉ đúng sai khác một đường.
 :::
@@ -222,7 +222,7 @@ Nó có kiểu đúng: $h(x, y, p)$ đi từ $(x, \mathrm{refl}_x)$ tới $(y, p
 :::
 
 ::: solution exr:mltt-lean-based
-Động cơ của `Eq.rec` là một họ trên điểm cuối và chứng minh, đúng như trong quy nạp đường có gốc:
+Động cơ của `Eq.rec` là một họ trên đầu mút và chứng minh, đúng như trong quy nạp đường có gốc:
 
 ```lean
 universe u v

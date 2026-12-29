@@ -28,12 +28,12 @@ Mười hai chương của cuốn sách này, với tên ngắn. Các khung củ
 
 Trong lý thuyết kiểu của F7, một đẳng thức $x = y$ là một kiểu, và các phần tử của nó là các chứng minh của đẳng thức. F7 đã chỉ ra rằng hai chứng minh của cùng một đẳng thức không nhất thiết bằng nhau: các quy tắc không nói như vậy. Lý thuyết kiểu đồng luân đọc kiểu $x = y$ như kiểu của các đường từ điểm $x$ tới điểm $y$ trong một không gian. Một đường giữa hai đường là một đồng luân, và cứ thế ở mỗi bậc. Với cách đọc này, các định lý về không gian trở thành các định lý về kiểu, và các quy tắc của lý thuyết kiểu chứng minh được chúng.
 
-Hai điều bổ sung làm cho cách đọc này mạnh. Tiên đề đơn trị nói rằng các kiểu tương đương thì bằng nhau. Vì vậy mỗi phát biểu về một kiểu đúng cho mỗi kiểu tương đương với nó, và một nhóm đẳng cấu với một nhóm khác thì có cùng các tính chất. Các kiểu quy nạp bậc cao dựng những không gian như đường tròn và các mặt cầu từ các điểm và các đường. Khi đó một chứng minh bằng quy nạp trên đường tròn tính ra nhóm cơ bản của nó. Trong chứng minh không có số thực nào và không có ánh xạ liên tục nào. Mỗi chứng minh trong cuốn sách này là một hạng thức của lý thuyết kiểu, và một máy tính có thể kiểm tra nó.
+Hai điều bổ sung làm cho cách đọc này mạnh. Tiên đề đơn trị nói rằng các kiểu tương đương thì bằng nhau. Vì vậy mỗi phát biểu về một kiểu cũng đúng cho mỗi kiểu tương đương với nó, và một nhóm đẳng cấu với một nhóm khác thì có cùng các tính chất. Các kiểu quy nạp bậc cao dựng những không gian như đường tròn và các mặt cầu từ các điểm và các đường. Khi đó một chứng minh bằng quy nạp trên đường tròn tính ra nhóm cơ bản của nó. Trong chứng minh không có số thực nào và không có ánh xạ liên tục nào. Mỗi chứng minh trong cuốn sách này là một hạng thức của lý thuyết kiểu, và một máy tính có thể kiểm tra nó.
 
 Khi học xong cuốn sách, bạn có thể:
 
 - nói mỗi quy tắc của lý thuyết kiểu Martin-Löf cho điều gì, và những đẳng thức nào đúng theo phán đoán;
-- tính với các đường, phép vận chuyển và các đường nằm trên một đường, và chứng minh rằng không gian vòng kép có tính giao hoán;
+- tính với các đường, phép vận chuyển và các đường nằm trên một đường, và chứng minh rằng không gian vòng bậc hai có tính giao hoán;
 - chứng minh rằng một ánh xạ là một tương đương nhờ các thớ của nó, nhờ một nghịch đảo, hoặc trên các không gian toàn phần;
 - dùng tiên đề đơn trị, và chứng minh tính ngoại diên của hàm từ tiên đề đó;
 - tìm bậc chặt cụt của một kiểu, và nhờ đó chứng minh rằng một kiểu là một tập hợp;
