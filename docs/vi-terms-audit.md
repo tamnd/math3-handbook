@@ -7816,6 +7816,18 @@ Words that need a choice:
 | hole (of a near-perfect matching) | lỗ |
 | annealing | ủ, as in simulated annealing (mô phỏng ủ) |
 | "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| walker; to cross (an edge) | người đi bộ, as in P1; đi qua |
+| flow; unit flow; unit current flow | luồng, as in D4; luồng đơn vị; dòng điện đơn vị |
+| voltage (a function on the vertices); law of Ohm; node law | điện thế, with độ sụt điện thế for the drop between two vertices; định luật Ohm; định luật nút |
+| resistor and resistance; conductance (of an edge of a network); pole; battery | điện trở; độ dẫn; cực; bộ pin |
+| divergence of a flow; energy of a flow | độ phân kỳ; năng lượng của luồng |
+| Green function | hàm Green |
+| cut edge; junction and far end (of the lollipop) | cầu, said once to be an edge whose removal splits the graph; chỗ nối; đầu xa |
+| loop-erasure (the path); to erase a loop | đường xóa vòng; xóa vòng |
+| stack (of arrows); to pop (a cycle); coloured cycle; visible | chồng; bóc; chu trình có màu; đang hiện, and làm hiện ra for "shows" |
+| rooted tree: parent; out-edge; branch; first-entrance tree | cha; cạnh ra; nhánh; cây vào lần đầu |
+| round; move (of the walk on assignments) | lượt; nước đi |
+| edge expansion; uniform spanning tree; spanning forest | độ giãn nở cạnh; cây khung phân phối đều; rừng khung |
 
 Terms that the plan homes, by chapter:
 

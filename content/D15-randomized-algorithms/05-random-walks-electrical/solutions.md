@@ -100,7 +100,7 @@ The walk stops only at an assignment that satisfies the formula, so it never sto
 :::
 
 ::: solution exr:rwg-max-hitting
-The program solves the hitting times exactly on the connected graphs with $n \le 8$ vertices up to isomorphism, $11\,117$ of them for $n = 8$. The largest values for $n = 1, \dots, 8$ are $0$, $1$, $4$, $9$, $18$, $31$, $48$ and $73$. Only lollipops reach them, with the end of the path as the target. They are the path and $\operatorname{Lol}(3, 1)$ for $n = 4$, $\operatorname{Lol}(4, 3)$ and $\operatorname{Lol}(5, 2)$ for $n = 7$, and one graph for each other $n$, such as $\operatorname{Lol}(5, 3)$ for $n = 8$. Each value agrees with @eq:rwg-lollipop at the clique size $\lfloor (2n + 1)/3\rfloor$.
+The program solves the hitting times exactly on the connected graphs with $n \le 8$ vertices up to isomorphism, $11\,117$ of them for $n = 8$. The largest values for $n = 1, \dots, 8$ are $0$, $1$, $4$, $9$, $18$, $31$, $48$ and $73$. For $n \ge 3$ only lollipops reach them, with the end of the path as the target. They are the path and $\operatorname{Lol}(3, 1)$ for $n = 4$, $\operatorname{Lol}(4, 3)$ and $\operatorname{Lol}(5, 2)$ for $n = 7$, and one graph for each other $n$, such as $\operatorname{Lol}(5, 3)$ for $n = 8$. Each value agrees with @eq:rwg-lollipop at the clique size $\lfloor (2n + 1)/3\rfloor$.
 :::
 
 ::: solution exr:rwg-aldous-broder-cycle
@@ -140,6 +140,7 @@ By @prop:rwg-thomson, $R(u, v) \le 1/S$, and $S \ge k/\ell$ gives $1/S \le \ell/
 :::
 
 ::: solution exr:rwg-recurrence
+
 1. Until the walk on $\mathbb{Z}^d$ reaches the distance $N$, it moves as the walk on $B_N$ until $z$. So $p_N$ is the probability that the walk on $B_N$ from $0$ hits $z$ before it returns to $0$. This is the number $p$ of @prop:rwg-green, $1/(d(0)R_N)$, and $d(0) = 2d$.
 2. A point at the distance $k \ge 1$ has $3$ edges outward if it is on an axis and $2$ otherwise. There are $4$ points on the axes and $4k - 4$ others, so $\lvert\Pi_k\rvert = 12 + 2(4k - 4) = 8k + 4$, and $\lvert\Pi_0\rvert = 4$. Let $i$ be the unit current from $0$ to $z$. Each step changes the distance by $1$, so $\Pi_k$ holds all edges out of the ball of radius $k$, and the current through it sums to $1$, the sum of the divergences inside. By Cauchy and Schwarz, $1 \le (\sum_{\Pi_k}\lvert i(e)\rvert)^2 \le \lvert\Pi_k\rvert\sum_{\Pi_k}i(e)^2$. The sets $\Pi_k$ are disjoint, so @eq:rwg-energy gives
 $$ R_N = \mathcal{E}(i) \ge \sum_{k=0}^{N-1}\frac{1}{8k + 4} \ge \frac{1}{8}\sum_{k=0}^{N-1}\frac{1}{k + 1} = \frac{H_N}{8} , $$
