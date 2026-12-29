@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-dan-two-cases.py in Vietnamese.
+'(a)~the same side': '(a)~cùng phía'
+'(b)~opposite sides': '(b)~khác phía'
+alt:
+  g24-dan-two-cases: 'Hai hình, mỗi hình có một đường tròn với dây cung AB nằm phía dưới tâm và các đoạn thẳng nối A và B với hai điểm X và Y của đường tròn. Trong (a), X và Y đều nằm trên cung phía trên, và các mũi tên tại X và tại Y quay từ đường thẳng đi đến A sang đường thẳng đi đến B qua các góc bằng nhau bên trong các tam giác. Trong (b), X nằm trên cung phía trên và Y nằm trên cung phía dưới; một nét mảnh kéo dài BY về phía Y, và mũi tên tại Y quay từ YA đến đường thẳng này, bên ngoài tam giác ABY, qua cùng một góc như mũi tên tại X.'

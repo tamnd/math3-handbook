@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-dan-opening.py in Vietnamese.
+'(a)~$A$ between $C$ and $D$': '(a)~$A$ nằm giữa $C$ và $D$'
+'(b)~$A$ not between $C$ and $D$': '(b)~$A$ không nằm giữa $C$ và $D$'
+alt:
+  g24-dan-opening: 'Hai hình, mỗi hình có hai đường tròn cắt nhau tại A ở phía trên và tại B ở phía dưới. Một đường thẳng màu xám đi qua A cắt lại đường tròn bên trái tại C và cắt lại đường tròn bên phải tại D; một đường thẳng màu xám đi qua B cắt lại chúng tại E và F. Các đoạn thẳng CE và DF được vẽ đậm, và chúng song song với nhau. Trong (a), A nằm giữa C và D. Trong (b), đường thẳng đi qua A chạy xuống phần chung của hai hình tròn, và C và D nằm cùng phía đối với A.'

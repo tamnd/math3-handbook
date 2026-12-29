@@ -7269,6 +7269,11 @@ Words that need a choice:
 | one-sided directional derivative; Fenchel-Young gap | đạo hàm một phía theo hướng; khe Fenchel-Young |
 | Šmulian's test; strong or weak differentiability space (Asplund's words) | tiêu chuẩn Šmulian; không gian khả vi mạnh hoặc yếu |
 | oriented area | diện tích có hướng |
+| exact at a point (infimal convolution, Chapter 4) | chính xác tại z |
+| transport plan; expected payment | kế hoạch vận tải; khoản trả kỳ vọng |
+| convexlike; concavelike (Fan's words) | kiểu lồi; kiểu lõm |
+| resolving multipliers (Kantorovich's words) | nhân tử giải |
+| polyhedral function; wall of a taut string | hàm đa diện; vách |
 | variational analysis; integrand; filtering | giải tích biến phân; hàm dưới dấu tích phân; phép lọc |
 | short step; long step; predictor; corrector | bước ngắn; bước dài; bước dự báo; bước hiệu chỉnh |
 | scaling point | điểm co giãn |
@@ -7401,6 +7406,11 @@ Words that need a choice:
 | power object; membership relation; singleton map | vật tập lũy thừa; quan hệ thuộc; ánh xạ tập một phần tử. Vật lũy thừa is the exponential object of F6, and tập lũy thừa is the power set of F1 |
 | global element; global section | phần tử toàn cục; lát cắt toàn cục |
 | section (of a sheaf); section (of an epi) | lát cắt; nghịch đảo phải, as in F6, so that the two never have one word |
+| slice category; slice topos | phạm trù lát cắt; topos lát cắt. Write the full name each time: lát cắt without the noun means only a section |
+| stalk; fibre of a map | thớ; thớ. Write "thớ của bó" and "thớ của ánh xạ" where both occur |
+| pullback of two maps (the object); pullback of an arrow, a sieve or a subobject | tích thớ; kéo lùi, as in F6 |
+| to preserve (limits, order); to fix | bảo toàn; giữ cố định |
+| exactly for; if and only if | khi và chỉ khi. Do not write "đúng với" for "exactly for" |
 | frame; map of frames | khung; ánh xạ khung |
 | Heyting algebra; Heyting implication; regular element | đại số Heyting; phép kéo theo Heyting; phần tử chính quy |
 | excluded middle; Boolean topos | luật bài trung; topos Boole |
@@ -7435,6 +7445,10 @@ Words that need a choice:
 | assembly; modest set; partial equivalence relation | assembly, not translated; tập khiêm tốn; quan hệ tương đương bộ phận |
 | tripos; realizability topos; effective topos | tripos; topos hiện thực hóa; topos hữu hiệu |
 | milestone; stated without proof | cột mốc; chỉ phát biểu |
+| reflexive graph; discrete graph; ends of an edge | đồ thị phản xạ; đồ thị rời rạc; đầu mút |
+| meet; join; distributive lattice; down-set | giao; hợp; dàn phân phối; tập dưới |
+| maximal sieve; change of stages; disjoint union | sàng cực đại; đổi giai đoạn; hợp rời |
+| idempotent; split idempotent; retract; projective object | mũi tên lũy đẳng; mũi tên lũy đẳng chẻ; co rút; vật xạ ảnh |
 
 The concepts that F10 homes, by chapter:
 
@@ -7477,6 +7491,7 @@ Words that need a choice:
 | convex body | vật thể lồi, as in P8. T2 and T8 say vật lồi; G26 does not use it |
 | polytope; polyhedron; V-polytope; H-polytope | đa diện lồi; tập đa diện; V-đa diện; H-đa diện |
 | face; exposed face; facet; edge; vertex | mặt; mặt lộ; mặt tối đa; cạnh; đỉnh |
+| cross-polytope | đa diện chữ thập, with the English word in brackets at the first place in a chapter. No earlier page of the series has a word for it |
 | valuation (on convex bodies) | hàm định giá trên các vật thể lồi. The word định giá alone is for fields |
 | sum of sets (Minkowski sum); dilate | tổng Minkowski; ảnh vị tự |
 | width; mean width | bề rộng; bề rộng trung bình |
@@ -7494,6 +7509,7 @@ Terms that the plan homes, by chapter.
 
 | Chapter | English | Vietnamese |
 |---|---|---|
+| 1 | simplex | đơn hình |
 | 1 | Radon's theorem; Radon partition; Helly's theorem on convex sets | định lý Radon; phân hoạch Radon; định lý Helly về tập lồi |
 | 1 | centre point; Jung's theorem; Kirchberger's theorem | điểm trung tâm; định lý Jung; định lý Kirchberger |
 | 1 | Minkowski's theorem on extreme points; colourful Carathéodory theorem; Tverberg's theorem | định lý Minkowski về điểm cực biên; định lý Carathéodory tô màu; định lý Tverberg |

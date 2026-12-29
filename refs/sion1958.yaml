@@ -1,0 +1,12 @@
+key: sion1958
+type: article
+authors: [Maurice Sion]
+title: On general minimax theorems
+journal: Pacific Journal of Mathematics
+volume: 8
+number: 1
+year: 1958
+pages: 171-176
+doi: 10.2140/pjm.1958.8.171
+open: true
+note: Proves the minimax equality for functions on convex sets of topological vector spaces, one of them compact, that are quasiconvex and lower semicontinuous in one variable and quasiconcave and upper semicontinuous in the other. A remark gives an example that fails without the semicontinuity.

@@ -1,0 +1,12 @@
+key: barany1982
+type: article
+authors: [Imre Bárány]
+title: "A generalization of Carathéodory's theorem"
+journal: Discrete Mathematics
+volume: 40
+number: 2-3
+year: 1982
+pages: 141-152
+doi: 10.1016/0012-365X(82)90115-7
+open: false
+note: Proves the colourful theorem of Carathéodory, and uses it to find a point that lies in many simplices with vertices in a given finite set.

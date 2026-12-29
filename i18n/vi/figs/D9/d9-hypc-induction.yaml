@@ -1,0 +1,5 @@
+# The labels of figs/D9/d9-hypc-induction.py in Vietnamese.
+'$T_2 \text{ in } y$': '$T_2 \text{ theo } y$'
+'$T_1 \text{ in } x$': '$T_1 \text{ theo } x$'
+alt:
+  d9-hypc-induction: "Một bảng gồm tám chấm trong bốn cột và hai hàng. Các cột là các điểm (1, 1), (1, -1), (-1, 1) và (-1, -1) của thừa số thứ nhất, và các hàng là y = 1 và y = -1. Một khung tô màu quanh cột thứ ba có nhãn T_2, tác động theo y. Một khung tô màu quanh hàng dưới có nhãn T_1, tác động theo x."

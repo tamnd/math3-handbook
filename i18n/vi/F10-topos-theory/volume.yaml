@@ -1,0 +1,14 @@
+code: F10
+title: Lý thuyết topos
+slug: topos-theory
+level: graduate
+year: 5
+budget: 400
+prerequisites: [F2, F6]
+lean_lib: F10
+chapters:
+  - 01-presheaf-categories
+source: content/F10-topos-theory/volume.yaml
+source_hash: "b39f3745"
+translator: agent
+reviewed_by: ""
