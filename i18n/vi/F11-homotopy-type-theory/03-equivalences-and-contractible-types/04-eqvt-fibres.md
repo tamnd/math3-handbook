@@ -73,7 +73,7 @@ giữa $\sum_{b : B} \mathrm{fib}_f(b)$ và $A$ thỏa mãn $\alpha(\beta(x)) \e
 Đẳng thức thứ nhất đúng theo quy tắc tính của phép chiếu. Với phát biểu thứ hai, ta cần $(f(x), (x, \mathrm{refl}_{f(x)})) = (b, (x, p))$ với mọi $b : B$, $x : A$ và $p : f(x) = b$. Ta cố định $x$ và dùng quy nạp đường có gốc theo $p$, đường xuất phát từ $f(x)$, với $b$ tự do. Động cơ là $C(b, p) := ((f(x), (x, \mathrm{refl}_{f(x)})) = (b, (x, p)))$. Trong trường hợp $b \equiv f(x)$ và $p \equiv \mathrm{refl}_{f(x)}$, hai vế trùng nhau, và $\mathrm{refl}$ chứng minh mục tiêu. Vậy $\beta$ cùng với hai đồng luân đó là một nghịch đảo kèm hai đồng luân của $\alpha$, và phần 2 của @lem:eqvt-biinv-inverse cho một phần tử của $\mathrm{biinv}(\alpha)$.
 :::
 
-Cả hai chứng minh dùng cùng một phương pháp. Một đường có một đầu cố định là một phần của một cặp có một đầu tự do, và quy nạp đường có gốc di chuyển đầu tự do đó.
+Cả hai chứng minh dùng cùng một phương pháp. Một đường có một đầu mút cố định là một phần của một cặp có một đầu mút tự do, và quy nạp đường có gốc di chuyển đầu mút tự do đó.
 
 ::: check chk:eqvt-fibres
 

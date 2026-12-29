@@ -18,11 +18,11 @@ Kiểu $\mathbf{0}$ không co rút được, vì một tâm sẽ là một phầ
 
 Cũng bước này dùng được trong mỗi kiểu co rút được. Với $x, y : A$, đường $K(x)^{-1} \bullet K(y)$ đi từ $x$ tới $y$. Vậy một kiểu co rút được là một mệnh đề theo nghĩa của @def:idty-contractible: giữa hai phần tử bất kỳ của nó có một đường.
 
-Các đường của một kiểu co rút được lại tạo thành những kiểu co rút được. Cho $(c, K)$ là một tâm và một phép co rút của $A$, và cho $x, y : A$. Đường $K(x)^{-1} \bullet K(y)$ là một tâm của $x = y$. Để có phép co rút, ta cần $K(x)^{-1} \bullet K(y) = p$ với mỗi $p : x = y$. Theo quy nạp đường có gốc theo $p$, ta lấy $y \equiv x$ và $p \equiv \mathrm{refl}_x$, và luật nghịch đảo $K(x)^{-1} \bullet K(x) = \mathrm{refl}$ của @def:pths-concatenation cho điều cần chứng minh. Chẳng hạn, kiểu $\star = \star$ trong $\mathbf{1}$ là co rút được.
+Các đường của một kiểu co rút được lại tạo thành những kiểu co rút được. Cho $(c, K)$ là một tâm và một phép co rút của $A$, và cho $x, y : A$. Đường $K(x)^{-1} \bullet K(y)$ là một tâm của $x = y$. Để có phép co rút, ta cần $K(x)^{-1} \bullet K(y) = p$ với mỗi $p : x = y$. Nhờ quy nạp đường có gốc theo $p$, ta lấy $y \equiv x$ và $p \equiv \mathrm{refl}_x$, và luật nghịch đảo $K(x)^{-1} \bullet K(x) = \mathrm{refl}$ của @def:pths-concatenation cho điều cần chứng minh. Chẳng hạn, kiểu $\star = \star$ trong $\mathbf{1}$ là co rút được.
 
-## Đường có một đầu tự do
+## Đường có một đầu mút tự do
 
-Cố định $a : A$. Một đường từ $a$ tới $a$ không nhất thiết là $\mathrm{refl}_a$, và các Chương 6 và 8 dựng một kiểu có một vòng khác $\mathrm{refl}$. Nhưng nếu điểm cuối của đường được tự do di chuyển, thì mỗi đường đều có thể kéo lùi về $\mathrm{refl}_a$, như @fig:eqvt-singleton cho thấy. Kiểu của các đường có một đầu tự do là **kiểu một điểm có gốc** $a$,
+Cố định $a : A$. Một đường từ $a$ tới $a$ không nhất thiết là $\mathrm{refl}_a$, và các Chương 6 và 8 dựng một kiểu có một vòng khác $\mathrm{refl}$. Nhưng nếu điểm cuối của đường được tự do di chuyển, thì mỗi đường đều có thể kéo lùi về $\mathrm{refl}_a$, như @fig:eqvt-singleton cho thấy. Kiểu của các đường có một đầu mút tự do là **kiểu một điểm có gốc** $a$,
 $$\mathrm{singl}(a) := \sum_{x : A} (a = x).$$
 Các phần tử của nó là các cặp $(x, p)$ gồm một điểm cuối $x$ và một đường $p : a = x$.
 
@@ -57,7 +57,7 @@ Với $x : A$, ta có $K(s(x)) : c = s(x)$ trong $B$, nên $\mathrm{ap}_r(K(s(x)
 
 Với các đường kết thúc tại $a$, đặt $s((x, p)) := (x, p^{-1})$ và $r((x, q)) := (x, q^{-1})$. Luật $(p^{-1})^{-1} = p$ của @def:pths-concatenation cho một đường $e_p$, và $\mathrm{ap}$ của $t \mapsto (x, t)$ trên $e_p$ là một đường $(x, (p^{-1})^{-1}) = (x, p)$. Đây là đồng luân $H$. Vậy $\sum_{x : A} (x = a)$ là co rút được, với tâm $(a, \mathrm{refl}_a^{-1}) \equiv (a, \mathrm{refl}_a)$.
 
-Mệnh đề này cũng chuyển tính co rút được dọc theo một tương đương. Cho $f : A \to B$ là khả nghịch hai phía với một nghịch đảo trái $(g, \eta)$, và cho $B$ là co rút được. Khi đó $(f, g, \eta)$ làm cho $A$ thành một cái co rút của $B$, nên $A$ là co rút được. Ta chỉ dùng nghịch đảo trái.
+Mệnh đề này cũng chuyển tính co rút được dọc theo một tương đương. Cho $f : A \to B$ là khả nghịch hai phía với một nghịch đảo trái $(g, \eta)$, và cho $B$ là co rút được. Khi đó $A$ là một cái co rút của $B$ qua $(f, g, \eta)$, nên $A$ là co rút được. Ta chỉ dùng nghịch đảo trái.
 
 ## Tổng trên một kiểu co rút được
 

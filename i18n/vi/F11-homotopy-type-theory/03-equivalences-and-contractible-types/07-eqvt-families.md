@@ -33,9 +33,9 @@ Nó có kiểu đúng, vì $p : g_x(u) = v$ cho $\mathrm{ap}_{\iota_x}(p) : (x, 
 
 Ánh xạ $\psi_w$ đi theo chiều ngược lại. Một phần tử của $\mathrm{fib}_{\mathrm{tot}(g)}(w)$ là một cặp gồm $(x', u)$ và một đường $e : (x', g_{x'}(u)) = w$. Ta cố định $(x', u)$ và dùng quy nạp đường có gốc theo $e$, với $w$ tự do, và động cơ $C(w, e) := \mathrm{fib}_{g_{\mathrm{pr}_1 w}}(\mathrm{pr}_2 w)$. Trong trường hợp $e \equiv \mathrm{refl}$, ta đặt $\psi(((x', u), \mathrm{refl})) := (u, \mathrm{refl}_{g_{x'}(u)})$.
 
-Đồng luân thứ nhất: $\psi(\varphi((u, p))) = (u, p)$ với $p : g_x(u) = v$. Theo quy nạp đường có gốc theo $p$, với $v$ tự do, ta lấy $p \equiv \mathrm{refl}$. Khi đó $\varphi((u, \mathrm{refl})) \equiv ((x, u), \mathrm{refl})$, vì $\mathrm{ap}$ của $\mathrm{refl}$ là $\mathrm{refl}$, và $\psi$ của phần tử này là $(u, \mathrm{refl})$ theo quy tắc tính. Vậy $\mathrm{refl}$ chứng minh mục tiêu.
+Đồng luân thứ nhất: $\psi(\varphi((u, p))) = (u, p)$ với $p : g_x(u) = v$. Nhờ quy nạp đường có gốc theo $p$, với $v$ tự do, ta lấy $p \equiv \mathrm{refl}$. Khi đó $\varphi((u, \mathrm{refl})) \equiv ((x, u), \mathrm{refl})$, vì $\mathrm{ap}$ của $\mathrm{refl}$ là $\mathrm{refl}$, và $\psi$ của phần tử này là $(u, \mathrm{refl})$ theo quy tắc tính. Vậy $\mathrm{refl}$ chứng minh mục tiêu.
 
-Đồng luân thứ hai: $\varphi(\psi(t)) = t$ với $t \equiv ((x', u), e)$. Theo quy nạp đường có gốc theo $e$, với $w$ tự do, ta lấy $e \equiv \mathrm{refl}$. Cả hai vế được tính thành $((x', u), \mathrm{refl})$, và $\mathrm{refl}$ chứng minh mục tiêu. Vậy $\varphi_w$ là một nghịch đảo kèm hai đồng luân của $\psi_w$, và @lem:eqvt-biinv-inverse cho tương đương cần tìm.
+Đồng luân thứ hai: $\varphi(\psi(t)) = t$ với $t \equiv ((x', u), e)$. Nhờ quy nạp đường có gốc theo $e$, với $w$ tự do, ta lấy $e \equiv \mathrm{refl}$. Cả hai vế được tính thành $((x', u), \mathrm{refl})$, và $\mathrm{refl}$ chứng minh mục tiêu. Vậy $\varphi_w$ là một nghịch đảo kèm hai đồng luân của $\psi_w$, và @lem:eqvt-biinv-inverse cho tương đương cần tìm.
 :::
 
 ::: theorem thm:eqvt-total (Tương đương theo từng thớ và trên không gian toàn phần) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}

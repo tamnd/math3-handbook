@@ -21,7 +21,7 @@ Ta viết $(g, \eta, \varepsilon, \tau)$ cho các phần tử của nó và gọ
 @fig:eqvt-triangle vẽ luật tam giác. Một tương đương liên hợp giữa các phạm trù có hai luật tam giác, còn ở đây ta chỉ đòi hỏi một trong hai, vì thế có từ “nửa”. Luật kia suy ra được từ luật này [@hottbook2013, Lemma 4.2.2].
 
 ::: figure fig:eqvt-triangle {fig=f11-eqvt-triangle width=0.75}
-Luật tam giác tại một điểm $x$. Bên trái, trong $A$, đường $\eta(x)$ đi từ $g(f(x))$ tới $x$. Bên phải, trong $B$, ảnh $\mathrm{ap}_f(\eta(x))$ của nó và đường $\varepsilon(f(x))$ đều đi từ $f(g(f(x)))$ tới $f(x)$. Miền tô đậm ở giữa là đường $\tau(x)$ giữa hai đường đó.
+Luật tam giác tại một điểm $x$. Bên trái, trong $A$, đường $\eta(x)$ đi từ $g(f(x))$ tới $x$. Bên phải, trong $B$, ảnh $\mathrm{ap}_f(\eta(x))$ của nó và đường $\varepsilon(f(x))$ đều đi từ $f(g(f(x)))$ tới $f(x)$. Miền tô bóng ở giữa là đường $\tau(x)$ giữa hai đường đó.
 :::
 
 ## Đổi một đồng luân
@@ -95,7 +95,7 @@ Bây giờ ta có một chu trình các ánh xạ, vẽ trong @fig:eqvt-three. M
 3. Từ một phần tử của $\mathrm{isHAE}(f)$, phần 1 của @thm:eqvt-contractible-fibres tạo ra $\mathrm{isContrMap}(f)$, với các tâm $(g(b), \varepsilon_1'(b))$.
 4. Từ một phần tử của $\mathrm{isContrMap}(f)$, phần 2 của @thm:eqvt-contractible-fibres tạo ra một nghịch đảo kèm hai đồng luân, và phần 2 của @lem:eqvt-biinv-inverse tạo ra $\mathrm{biinv}(f)$.
 
-Vậy từ bất kỳ kiểu nào trong $\mathrm{biinv}(f)$, $\mathrm{isHAE}(f)$ và $\mathrm{isContrMap}(f)$, ta được hai kiểu kia. Đây là một phát biểu về các ánh xạ giữa ba kiểu. Nó không nói rằng các ánh xạ ấy là nghịch đảo của nhau. Với kiểu các nghịch đảo kèm hai đồng luân, mà chu trình đi qua, chúng không nhất thiết là nghịch đảo của nhau, như @sec:eqvt-homotopies đã chỉ ra. Chương 4 chứng minh, với tính ngoại diên của hàm, rằng với một $f$ cố định, mỗi kiểu trong ba kiểu này có nhiều nhất một phần tử sai khác các đường. Khi đó các ánh xạ giữa ba kiểu này là các tương đương. Kiểu các nghịch đảo kèm hai đồng luân vẫn khác. Từ đây trở đi, để chứng minh một ánh xạ là một tương đương, ta dùng dạng nào thuận tiện nhất trong ba dạng.
+Vậy từ một phần tử của bất kỳ kiểu nào trong $\mathrm{biinv}(f)$, $\mathrm{isHAE}(f)$ và $\mathrm{isContrMap}(f)$, ta được phần tử của hai kiểu kia. Đây là một phát biểu về các ánh xạ giữa ba kiểu. Nó không nói rằng các ánh xạ ấy là nghịch đảo của nhau. Với kiểu các nghịch đảo kèm hai đồng luân, mà chu trình đi qua, chúng không nhất thiết là nghịch đảo của nhau, như @sec:eqvt-homotopies đã chỉ ra. Chương 4 chứng minh, với tính ngoại diên của hàm, rằng với một $f$ cố định, mỗi kiểu trong ba kiểu này có nhiều nhất một phần tử sai khác các đường. Khi đó các ánh xạ giữa ba kiểu này là các tương đương. Kiểu các nghịch đảo kèm hai đồng luân vẫn khác. Từ đây trở đi, để chứng minh một ánh xạ là một tương đương, ta dùng dạng nào thuận tiện nhất trong ba dạng.
 
 ::: figure fig:eqvt-three {fig=f11-eqvt-three width=0.8}
 Ba định nghĩa của tương đương tại các đỉnh của một tam giác, với một nghịch đảo kèm hai đồng luân ở giữa. Các mũi tên là các ánh xạ của mục này: một nghịch đảo từ hai, hai nghịch đảo từ một, phép đổi một đồng luân, các tâm $(g(b), \varepsilon(b))$ của các thớ, và nghịch đảo tạo ra từ các tâm. Hình không khẳng định mũi tên nào là nghịch đảo của một mũi tên khác.
