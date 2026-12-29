@@ -70,7 +70,7 @@ import Mathlib
 theorem polar_Icc (a b : ℝ) (ha : a < 0) (hb : 0 < b) :
     {y : ℝ | ∀ x ∈ Set.Icc a b, x * y ≤ 1} = Set.Icc (1 / a) (1 / b) := by
   ext y
-  simp only [Set.mem_setOf_eq, Set.mem_Icc]
+  simp only [Set.mem_ofPred_eq, Set.mem_Icc]
   constructor
   · intro h
     have h1 := h a ⟨le_refl a, by linarith⟩

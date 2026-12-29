@@ -70,7 +70,7 @@ Let $H$ be the half-disc of @ex:plbd-half-disc and $u = e_2$. The chord of $H$ o
 :::
 
 ::: figure fig:plbd-steiner {fig=g26-plbd-steiner width=0.8}
-The half-disc $H$ and $u = e_2$. The polar $L = (H - z)^\circ$, where $z = (0, 0.3582)$ halves its area by the axis $x_2 = 0$ (solid), and the polar $L'$ of the symmetral, an ellipse with the semi-axes $1$ and $2$ (dashed). The sections $L(t_1)$ at $t_1 = 1$ and $L(-t_2)$ at $t_2 = 0.5$, and their combination $\frac13 L(t_1) + \frac23 L(-t_2)$ at the height $\tau = \frac23$, which lies in $L'(\tau)$. The three segments have the half-lengths $0.9188$, $0.8210$ and $0.8536$, and $L'(\tau)$ has the half-length $0.9428$.
+The half-disc $H$ and $u = e_2$. The polar $L = (H - z)^\circ$, where $z = (0, 0.3582)$ halves its area by the axis $x_2 = 0$ (solid), and the polar $L'$ of the symmetral, an ellipse with the semi-axes $1$ and $2$ (dashed). The sections $L(t_1)$ at $t_1 = 1$ and $L(-t_2)$ at $t_2 = 0.5$, and their combination $\frac13 L(t_1) + \frac23 L(-t_2)$ at the height $\tau = \frac23$, which lies in $L'(\tau)$. The three segments have the half-lengths $0.9191$, $0.8209$ and $0.8536$, and $L'(\tau)$ has the half-length $0.9428$.
 :::
 
 ## The inequality
