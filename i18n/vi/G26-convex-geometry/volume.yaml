@@ -9,7 +9,8 @@ chapters:
   - 01-helly
   - 02-convex-bodies
   - 03-polytopes
+  - 04-face-numbers
 source: content/G26-convex-geometry/volume.yaml
-source_hash: "70017d52"
+source_hash: "6e3fa550"
 translator: agent
 reviewed_by: ""
