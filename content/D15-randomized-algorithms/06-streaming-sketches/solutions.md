@@ -167,7 +167,7 @@ Step 1. A halving keeps all $T$ items with probability $2^{-T}$. There is at mos
 
 Step 2. If the rate is $2^{-k}$ when an item arrives, let it enter $X$ exactly when its first $k$ coins are heads. At a halving from $2^{-k}$ to $2^{-k-1}$, let an item of $X$ stay exactly when its coin number $k + 1$ is heads. Each step has the right probability. By induction on $j$, if $p = 2^{-k}$ after item $j$, then $X = Y_{k,j}$. Last arrivals of different items use different coins, so the items are in $Y_{k,j}$ independently, each with probability $2^{-k}$.
 
-Step 3. Since $F_0 \ge T$, we have $\kappa \ge 2$ and $F_0/2^\kappa < T/2$. If $p$ first falls below $2^{-\kappa}$ at item $j$, then $p = 2^{-\kappa}$ and $|X| = T$ just before that halving, so $|Y_{\kappa,j}| = T$. Now $|Y_{\kappa,j}|$ is a sum of independent indicators with mean below $T/2$. By @thm:bins-chernoff with $\mu_H = T/2$ and $\delta = 1$,
+Step 3. Since $F_0 \ge T$, we have $\kappa \ge 2$ and $F_0/2^\kappa < T/2$. If $p$ first falls below $2^{-\kappa}$ at item $j$, then $p = 2^{-\kappa}$ and $|X| = T$ immediately before that halving, so $|Y_{\kappa,j}| = T$. Now $|Y_{\kappa,j}|$ is a sum of independent indicators with mean below $T/2$. By @thm:bins-chernoff with $\mu_H = T/2$ and $\delta = 1$,
 $$
 \mathbb{P}\bigl(|Y_{\kappa,j}| \ge T\bigr)
     \le \Bigl(\frac{e}{4}\Bigr)^{T/2} \le e^{-0.193\,T} .

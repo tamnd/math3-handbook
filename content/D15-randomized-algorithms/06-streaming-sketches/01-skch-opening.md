@@ -27,7 +27,7 @@ A table of exact counts needs one counter for each possible item. For five lette
 
 1. Without coins, the number $F_0$ needs memory linear in the number of possible items, even within a factor $1.1$ (@sec:skch-model).
 2. With random signs, a few counters estimate $F_2$ within a factor $1 \pm \varepsilon$ (@sec:skch-ams). With random hash functions, a small table estimates each count $f_i$ (@sec:skch-count-min).
-3. Without coins, $k$ counters find all items with more than $N/(k + 1)$ copies in a stream of length $N$ (@sec:skch-misra-gries). This does not contradict the first point, since it answers a different, weaker kind of question: the list may hold extra items, and it says nothing about $F_0$.
+3. Without coins, $k$ counters find all items with more than $N/(k + 1)$ copies in a stream of length $N$ (@sec:skch-misra-gries). This does not contradict the first point, since it answers a different, weaker question: the list may hold extra items, and it says nothing about $F_0$.
 4. With random values, the $k$ smallest of them estimate $F_0$ (@sec:skch-distinct), and a counter of about $\log_2 \log_2 N$ bits estimates the length $N$ of a stream (@sec:skch-morris).
 
 ::: check chk:skch-opening
