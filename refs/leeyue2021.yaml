@@ -1,0 +1,13 @@
+key: leeyue2021
+type: article
+authors: [Yin Tat Lee, Man-Chung Yue]
+title: Universal barrier is n-self-concordant
+journal: Mathematics of Operations Research
+volume: 46
+number: 3
+year: 2021
+pages: 1129-1148
+doi: 10.1287/moor.2020.1113
+arxiv: "1809.03011"
+open: true
+note: 'We read the arXiv abstract. It states that the parameter of the universal barrier of any n-dimensional proper convex domain is at most n, that this is tight, and that it improves the O(n) bound of Nesterov and Nemirovski.'

@@ -2434,7 +2434,7 @@ volumes:
     slug: convex-analysis
     shelf: C
     level: graduate
-    budget: 450
+    budget: 477
     prerequisites: [C4, N7]
     msc: ["90C", "49J", "52A", "65K"]
     status: writing
