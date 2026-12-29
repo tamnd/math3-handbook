@@ -39,7 +39,7 @@ $$ z = \frac{1}{1 + s} (s z) + \frac{s}{1 + s} \Big( \frac{z}{s} \Big) , $$
 with both points in $K$, so $s z \in F$; and $z = \frac12 \cdot 0 + \frac12 (2 z)$ gives $0 \in F$.
 
 ::: theorem thm:hpbl-exposed (Faces of hyperbolicity cones) {lean="none: Mathlib has no hyperbolic polynomials"}
-Let $p$ be hyperbolic in the direction $e$, of degree $m \ge 1$. Then every face of $\Lambda = \Lambda_+(p, e)$ is exposed.
+Let $p$ be hyperbolic in the direction $e$, of degree $m \ge 1$. Then every face of $\Lambda = \Lambda_+(p, e)$ is exposed [@renegar2006].
 :::
 
 ::: proof
@@ -55,7 +55,7 @@ So let $F \ne \emptyset$ be a face with $F \cap \Lambda_{++} = \emptyset$. Every
 
 So $t^r$ divides $p(\bar x + s y - t e)$ for $s \ge 0$: the coefficients of $1, t, \dots, t^{r-1}$ vanish. They are polynomials in $s$, so they vanish for all real $s$. Hence $\bar x - \varepsilon y$ has at least $r$ zero eigenvalues for every $\varepsilon$. If $r = m$, all its eigenvalues are $0$. If $r < m$, then $\lambda_{m-r}(\bar x) > 0$, and by continuity $\lambda_{m-r}(\bar x - \varepsilon y) > 0$ for small $\varepsilon > 0$; so the $r$ zero eigenvalues are the last $r$. In both cases $\bar x - \varepsilon y \in \Lambda$. Now
 $$ \bar x = \tfrac12 \cdot 2 (\bar x - \varepsilon y) + \tfrac12 \cdot 2 \varepsilon y , $$
-with both points in $\Lambda$. If $y \ne 0$ they differ, so $2 \varepsilon y \in F$, and $y \in F$ since $F$ is a cone. If $y = 0$, then $y \in F$ since $F$ is a nonempty face of a cone.
+with both points in $\Lambda$. If the two points are equal, then $2 \varepsilon y = \bar x \in F$. Otherwise $\bar x$ lies in the open segment between them, so $2 \varepsilon y \in F$. Since $F$ is a cone, $y \in F$.
 :::
 
 For spectrahedra the same fact is proved in @sec:cprg-spectrahedra. Spectrahedral cones are hyperbolicity cones (@sec:hpbl-lax), so for cones the theorem contains that case.

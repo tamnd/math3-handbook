@@ -19,7 +19,7 @@ Multiply by $(\prod_i (1 + \mu_i))^{1/m}$ and by $p(y)^{1/m}$; this is the inequ
 $$ g\big( (1 - \tau) x + \tau y \big) \ge g\big( (1 - \tau) x \big) + g(\tau y) = (1 - \tau) g(x) + \tau g(y) . $$
 :::
 
-For $\det$ this gives $\det(X + Y)^{1/d} \ge \det(X)^{1/d} + \det(Y)^{1/d}$ for $X, Y \in \mathbb{S}^d_+$; @exr:hpbl-minkowski finds the case of equality. For $x_1 \cdots x_n$ it says that the geometric mean is concave on $\mathbb{R}^n_+$. Since $\log$ is concave and increasing, $\log p = m \log p^{1/m}$ is concave on $\Lambda_{++}$, so $p$ is log-concave there (@def:cvxf-log-concave). @exr:hpbl-mixed proves Gårding's stronger inequality for the polarized form of $p$.
+For $\det$ this gives $\det(X + Y)^{1/d} \ge \det(X)^{1/d} + \det(Y)^{1/d}$ for $X, Y \in \mathbb{S}^d_+$; @exr:hpbl-minkowski finds the case of equality. For $x_1 \cdots x_n$ it says that the geometric mean is concave on $\mathbb{R}^n_+$. Since $\log$ is concave and increasing, $\log p = m \log p^{1/m}$ is concave on $\Lambda_{++}$. So the function equal to $p$ on $\Lambda_{++}$ and to $0$ elsewhere is log-concave (@def:cvxf-log-concave). @exr:hpbl-mixed proves Gårding's stronger inequality for the polarized form of $p$.
 
 ## Sums of the largest eigenvalues
 

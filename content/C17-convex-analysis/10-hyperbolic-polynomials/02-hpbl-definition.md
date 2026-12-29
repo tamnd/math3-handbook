@@ -8,7 +8,7 @@ A polynomial $p$ on $\mathbb{R}^n$ is *homogeneous of degree $m$* if it is a sum
 Let $p \ne 0$ be a homogeneous polynomial of degree $m \ge 0$ on $\mathbb{R}^n$, and let $e \in \mathbb{R}^n$. Then $p$ is a **hyperbolic polynomial** in the direction $e$ if $p(e) > 0$ and, for each $x \in \mathbb{R}^n$, every complex root of $t \mapsto p(x - t e)$ is real. We also say that $p$ is *hyperbolic* in the direction $e$.
 :::
 
-The sign condition costs nothing: if $p(e) < 0$, use $-p$. Fix $x$. By homogeneity, $p(x - t e) = (-t)^m p(e - x/t)$ for $t \ne 0$. As $t \to \infty$ the last factor tends to $p(e)$, so $t \mapsto p(x - t e)$ has degree exactly $m$ with leading coefficient $(-1)^m p(e)$. By the fundamental theorem of algebra it has $m$ complex roots, counted with multiplicity, and here all of them are real.
+The sign condition costs nothing: if $p(e) < 0$, use $-p$. Fix $x$. By homogeneity, $p(x - t e) = (-t)^m p(e - x/t)$ for $t \ne 0$. As $t \to \infty$ the last factor tends to $p(e)$, so $t \mapsto p(x - t e)$ has degree exactly $m$ with leading coefficient $(-1)^m p(e)$. By the [[fundamental-theorem-of-algebra|fundamental theorem of algebra]] it has $m$ complex roots, counted with multiplicity, and here all of them are real.
 
 ::: definition def:hpbl-eigenvalues (Eigenvalues) {lean="none: Mathlib has no hyperbolic polynomials"}
 Let $p$ be hyperbolic in the direction $e$, of degree $m$. The *eigenvalues* of $x \in \mathbb{R}^n$ are the roots $\lambda_1(x) \ge \lambda_2(x) \ge \dots \ge \lambda_m(x)$ of $t \mapsto p(x - t e)$, each listed as often as its multiplicity. We write $\lambda(x) = (\lambda_1(x), \dots, \lambda_m(x)) \in \mathbb{R}^m$.

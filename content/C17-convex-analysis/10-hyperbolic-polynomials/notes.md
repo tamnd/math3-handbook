@@ -8,7 +8,7 @@ Gårding studied hyperbolic polynomials in 1951 for linear partial differential 
 
 Güler brought hyperbolic polynomials to optimization in 1997. He showed that $-\log p$ is a self-concordant barrier for the hyperbolicity cone [@guler1997]. Bauschke, Güler, Lewis and Sendov proved in 2001 that convex symmetric functions of the eigenvalues are convex [@bauschkegulerlewissendov2001]. Renegar studied the derivative cones as relaxations in 2006 [@renegar2006; @branden2014].
 
-Lewis, Parrilo and Ramana showed in 2005 that the Lax conjecture follows from the work of Helton and Vinnikov on real zero polynomials [@lewisparriloramana2005; @heltonvinnikov2007]. Brändén found the Vámos counterexample in 2011 [@branden2011] and proved in 2014 that the cones of the elementary symmetric polynomials are spectrahedral [@branden2014]. Gurvits used hyperbolic polynomials to prove van der Waerden's bound on permanents [@gurvits2008].
+Lewis, Parrilo and Ramana showed in 2005 that the Lax conjecture follows from the work of Helton and Vinnikov on real zero polynomials [@lewisparriloramana2005; @heltonvinnikov2007]. In 2011 Brändén used the Vámos cube to find a real zero polynomial with no power of the form $\det(I + \sum_i x_i A_i)$ [@branden2011]. In 2014 he proved that the cones of the elementary symmetric polynomials are spectrahedral [@branden2014]. Gurvits used hyperbolic polynomials to prove van der Waerden's bound on permanents [@gurvits2008].
 
 ## Where it goes
 

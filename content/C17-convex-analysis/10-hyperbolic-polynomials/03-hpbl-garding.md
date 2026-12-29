@@ -82,7 +82,7 @@ Step 2 of the proof. The roots of $g_\tau(t) = p(x + i s e - t a_\tau)$ start at
 So in @sec:hpbl-opening the inner region is convex for a reason: it is $\Lambda_{++}$ of $P = \det(z I + x A + y B)$, cut by the plane $z = 1$. The region inside the outer oval is a union of pieces of $\{ P \ne 0 \}$ and is not a hyperbolicity cone.
 
 ::: remark rem:hpbl-lines (Lines in the cone)
-We have $x \in \Lambda_+ \cap (-\Lambda_+)$ exactly when $\lambda_m(x) \ge 0$ and $\lambda_m(-x) = -\lambda_1(x) \ge 0$, that is, when $\lambda(x) = 0$. A closed convex cone $K$ contains a line $\{ x + s v : s \in \mathbb{R} \}$ with $v \ne 0$ exactly when $K \cap (-K) \ne \{0\}$: the points $(x \pm s v)/s$ lie in $K$ and tend to $\pm v$. For $p = x_1^2 - x_2^2 = (x_1 - x_2)(x_1 + x_2)$ on $\mathbb{R}^3$ and $e = (1, 0, 0)$, the cone $\{ x_1 \ge \lvert x_2 \rvert \}$ contains the $x_3$-axis. @exr:hpbl-lineality shows that the set of $x$ with $\lambda(x) = 0$ is the subspace of the $v$ with $p(x + v) = p(x)$ for all $x$ [@garding1959, Theorem 3].
+We have $x \in \Lambda_+ \cap (-\Lambda_+)$ exactly when $\lambda_m(x) \ge 0$ and $\lambda_m(-x) = -\lambda_1(x) \ge 0$, that is, when $\lambda(x) = 0$. A closed convex cone $K$ contains a line $\{ x + s v : s \in \mathbb{R} \}$ with $v \ne 0$ exactly when $K \cap (-K) \ne \{0\}$: the points $(x \pm s v)/s$ lie in $K$ and tend to $\pm v$. For $p = x_1^2 - x_2^2 = (x_1 - x_2)(x_1 + x_2)$ on $\mathbb{R}^3$ and $e = (1, 0, 0)$, the cone $\{ x_1 \ge \lvert x_2 \rvert \}$ contains the $x_3$-axis. @exr:hpbl-lineality shows that the $v$ with $\lambda(v) = 0$ are the $v$ with $p(x + v) = p(x)$ for all $x$, and that they form a subspace [@garding1959, Theorem 3].
 :::
 
 ::: check chk:hpbl-garding

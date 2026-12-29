@@ -8702,6 +8702,106 @@
     vi: [các nâng cấp dg]
   home: A10/13-total-derived-functors/08-tdrf-beyond
   prerequisites: [triangulated-category, hom-complex]
+# A14 Lattices and Universal Algebra, Chapter 1: lattices, closure and fixed points.
+- id: order-preserving-map
+  term:
+    en: order-preserving map
+    vi: ánh xạ bảo toàn thứ tự
+  forms:
+    en: [order-preserving maps]
+    vi: [các ánh xạ bảo toàn thứ tự]
+  home: A14/01-lattices-and-closure/03-ltc-maps-ideals
+  prerequisites: [partial-order]
+- id: lattice-ideal
+  term:
+    en: ideal of a lattice
+    vi: iđêan của dàn
+  forms:
+    en: [ideals of a lattice, lattice ideal, lattice ideals]
+    vi: [các iđêan của dàn]
+  home: A14/01-lattices-and-closure/03-ltc-maps-ideals
+  prerequisites: [partial-order, least-upper-bound]
+- id: lattice-filter
+  term:
+    en: filter of a lattice
+    vi: lọc của dàn
+  forms:
+    en: [filters of a lattice, lattice filter, lattice filters]
+    vi: [các lọc của dàn]
+  home: A14/01-lattices-and-closure/03-ltc-maps-ideals
+  prerequisites: [lattice-ideal]
+- id: complete-lattice
+  term:
+    en: complete lattice
+    vi: dàn đầy đủ
+  forms:
+    en: [complete lattices]
+    vi: [các dàn đầy đủ]
+  home: A14/01-lattices-and-closure/04-ltc-complete
+  prerequisites: [partial-order, least-upper-bound]
+- id: knaster-tarski-theorem
+  term:
+    en: Knaster-Tarski theorem
+    vi: định lý Knaster-Tarski
+  forms:
+    en: [theorem of Knaster and Tarski]
+    vi: [các định lý Knaster-Tarski]
+  home: A14/01-lattices-and-closure/05-ltc-knaster-tarski
+  prerequisites: [complete-lattice, order-preserving-map, fixed-point]
+- id: closure-operator
+  term:
+    en: closure operator
+    vi: toán tử bao đóng
+  forms:
+    en: [closure operators]
+    vi: [các toán tử bao đóng]
+  home: A14/01-lattices-and-closure/06-ltc-closure-operators
+  prerequisites: [complete-lattice, kuratowski-closure-operator]
+- id: compact-element
+  term:
+    en: compact element
+    vi: phần tử compact
+  forms:
+    en: [compact elements]
+    vi: [các phần tử compact]
+  home: A14/01-lattices-and-closure/07-ltc-algebraic
+  prerequisites: [complete-lattice]
+- id: algebraic-lattice
+  term:
+    en: algebraic lattice
+    vi: dàn đại số
+  forms:
+    en: [algebraic lattices]
+    vi: [các dàn đại số]
+  home: A14/01-lattices-and-closure/07-ltc-algebraic
+  prerequisites: [compact-element]
+- id: algebraic-closure-operator
+  term:
+    en: algebraic closure operator
+    vi: toán tử bao đóng đại số
+  forms:
+    en: [algebraic closure operators]
+    vi: [các toán tử bao đóng đại số]
+  home: A14/01-lattices-and-closure/07-ltc-algebraic
+  prerequisites: [closure-operator, algebraic-lattice]
+- id: polarity
+  term:
+    en: polarity
+    vi: phép đối cực
+  forms:
+    en: [polarities]
+    vi: [các phép đối cực]
+  home: A14/01-lattices-and-closure/08-ltc-polarities
+  prerequisites: [closure-operator]
+- id: dedekind-macneille-completion
+  term:
+    en: Dedekind-MacNeille completion
+    vi: bổ sung đầy đủ Dedekind-MacNeille
+  forms:
+    en: [Dedekind-MacNeille completions]
+    vi: [các bổ sung đầy đủ Dedekind-MacNeille]
+  home: A14/01-lattices-and-closure/08-ltc-polarities
+  prerequisites: [polarity, complete-lattice, dedekind-cut]
 - id: semiregular-action
   term:
     en: semiregular action

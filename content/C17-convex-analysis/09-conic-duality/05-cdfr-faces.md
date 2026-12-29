@@ -98,7 +98,7 @@ For each subspace $L$ with $Q$ as in @thm:cdfr-faces-psd, $\mathbb{S}^n_+ + \mat
 :::
 
 ::: proof
-By @thm:cdfr-faces-psd, $\operatorname{span} \mathcal{F}_L = \{ Q W Q^{\mathsf T} : W \in \mathbb{S}^k \}$, so $H \in \mathcal{F}_L^\perp$ if and only if $Q^{\mathsf T} H Q = 0$. Hence $Q^{\mathsf T}(S + H) Q = Q^{\mathsf T} S Q \succeq 0$ for $S \succeq 0$ and $H \in \mathcal{F}_L^\perp$. Conversely, let $Q^{\mathsf T} Y Q \succeq 0$, and let $[Q \ P]$ be an orthogonal matrix. In this basis $Y = \left[\begin{smallmatrix} A & B \\ B^{\mathsf T} & D \end{smallmatrix}\right]$ with $A = Q^{\mathsf T} Y Q \succeq 0$. Then $S = \left[\begin{smallmatrix} A & 0 \\ 0 & 0 \end{smallmatrix}\right] \succeq 0$, and $H = Y - S$ has the block $0$ at the place of $A$, so $H \in \mathcal{F}_L^\perp$. The set $\{ Y : Q^{\mathsf T} Y Q \succeq 0 \}$ is closed.
+By @thm:cdfr-faces-psd, $\operatorname{span} \mathcal{F}_L = \{ Q W Q^{\mathsf T} : W \in \mathbb{S}^k \}$, so $H \in \mathcal{F}_L^\perp$ if and only if $Q^{\mathsf T} H Q = 0$. Hence $Q^{\mathsf T}(S + H) Q = Q^{\mathsf T} S Q \succeq 0$ for $S \succeq 0$ and $H \in \mathcal{F}_L^\perp$. Conversely, let $Q^{\mathsf T} Y Q \succeq 0$, and let $[Q \ P]$ be an orthogonal matrix. In this basis $Y = \left[\begin{smallmatrix} Y_1 & Y_2 \\ Y_2^{\mathsf T} & Y_3 \end{smallmatrix}\right]$ with $Y_1 = Q^{\mathsf T} Y Q \succeq 0$. Then $S = \left[\begin{smallmatrix} Y_1 & 0 \\ 0 & 0 \end{smallmatrix}\right] \succeq 0$, and $H = Y - S$ has the block $0$ at the place of $Y_1$, so $H \in \mathcal{F}_L^\perp$. The set $\{ Y : Q^{\mathsf T} Y Q \succeq 0 \}$ is closed.
 :::
 
 ::: proposition prop:cdfr-nice-exposed (Nice cones are facially exposed) {lean="none: Mathlib has IsFaceOf but no nice cones"}

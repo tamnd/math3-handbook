@@ -31,5 +31,5 @@ The inner oval is the boundary of the component of the origin in the set $p \ne 
 So the convexity came from matrices. But the argument used only one fact: every line through the origin meets the curve in real points only. Is that fact enough? This chapter shows that it is. Polynomials with this property are called hyperbolic. Gårding proved that the inner region is always convex, and much more. The chapter then asks whether every such region comes from matrices after all.
 
 ::: check chk:hpbl-opening
-(a) Check that $p(1, 0) = 0$ and $p(0, 0) = 1$. (b) Take $A = \operatorname{diag}(1, -1)$ and $B = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$. Find $\det(I + x A + y B)$ and its zero set. (c) For a symmetric $M$ with eigenvalues $2, 0, -1$, in how many points does the line $s \mapsto \det(I + s M)$ vanish?
+(a) Check that $p(1, 0) = 0$ and $p(0, 0) = 1$. (b) Take $A = \operatorname{diag}(1, -1)$ and $B = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$. Find $\det(I + x A + y B)$ and its zero set. (c) For a symmetric $M$ with eigenvalues $2, 0, -1$, for how many real $s$ is $\det(I + s M) = 0$?
 :::

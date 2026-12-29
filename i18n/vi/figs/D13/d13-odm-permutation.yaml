@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-odm-permutation.py in Vietnamese.
+alt:
+  d13-odm-permutation: "Một lưới sáu nhân sáu gồm các vị trí. Trục ngang là vị trí trong L_1 và trục đứng là vị trí trong L_2. Các ước của 12 nằm tại: 1 ở (1,1), 3 ở (2,4), 2 ở (3,2), 6 ở (4,5), 4 ở (5,3) và 12 ở (6,6). Các đoạn thẳng nối 1 với 2, 1 với 3, 2 với 4, 2 với 6, 3 với 6, 4 với 12 và 6 với 12, và mỗi đoạn thẳng đi lên và sang phải."

@@ -12,7 +12,7 @@ title: Summary
 - A hyperbolic program minimizes $\langle c, x \rangle$ subject to $A x = b$ and $x \in \Lambda_+(p, e)$ (@def:hpbl-program). Linear, second-order cone and semidefinite programs are hyperbolic programs.
 - Helton and Vinnikov (@thm:hpbl-helton-vinnikov). A polynomial $p$ on $\mathbb{R}^3$ is hyperbolic of degree $d$ in the direction $(1, 0, 0)$ with $p(1, 0, 0) = 1$ if and only if $p = \det(x I + y B + z C)$ for some $B, C \in \mathbb{S}^d$.
 - For $n \ge 2$, $e_{n-1}(x) = \det(\operatorname{diag}(x_1, \dots, x_{n-1}) + x_n J)$, so its cone is spectrahedral (@prop:hpbl-elementary-determinant). Neither $x_3^4 - x_1^4 - x_2^4$ nor its negative is hyperbolic in any direction (@ex:hpbl-quartic).
-- Brändén found a real zero polynomial $f$ in 8 variables, built from the Vámos cube, such that no power $f^N$ is $\det(I + \sum_i x_i A_i)$ with hermitian $A_i$ (@thm:hpbl-branden). The generalized Lax conjecture says that every hyperbolicity cone is spectrahedral. In the sources of this chapter it is open.
+- Brändén found a real zero polynomial $f$ in 8 variables with $f(0) = 1$, built from the Vámos cube, such that no power $f^N$ is $\det(I + \sum_i x_i A_i)$ with hermitian $A_i$ (@thm:hpbl-branden). The generalized Lax conjecture says that every hyperbolicity cone is spectrahedral. In the sources of this chapter it is open.
 
 ## Symbols
 

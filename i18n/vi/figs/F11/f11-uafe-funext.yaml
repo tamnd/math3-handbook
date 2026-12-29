@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-uafe-funext.py in Vietnamese.
+'$\mathrm{transport}$': '$\mathrm{transport}$'
+'$\mathrm{happly}(p)(x)$': '$\mathrm{happly}(p)(x)$'
+alt:
+  f11-uafe-funext: "Bên trái: một đường thẳng nằm ngang có nhãn A với năm cột thẳng đứng ở phía trên, cả năm cột có nhãn chung là Sigma P, và một mũi tên pr 1 từ các cột xuống A. Một đường cong đi qua một điểm của mỗi cột có nhãn x tới x, f của x. Trong cột phía trên một điểm có nhãn pr 1 của g của x, có một điểm có nhãn pr 2 của g của x. Một đường ngắn trong A, có nhãn happly của p tại x, đi từ điểm ở đáy đó tới điểm x, và một mũi tên đứt nét có nhãn transport đưa điểm trong cột sang cột phía trên x. Bên phải: tích của P, một mũi tên phi đi xuống F, một mũi tên psi đi xuống lại tích đó, và một mũi tên cong có nhãn id từ trên cùng xuống dưới cùng."

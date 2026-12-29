@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:hpbl-opening
-(a) In the displayed formula for $81 p$ at $(1, 0)$: $81 - 99 + 12 + 6 = 0$. At $(0, 0)$, $p = \det I = 1$. (b) $\det \begin{pmatrix} 1 + x & y \\ y & 1 - x \end{pmatrix} = 1 - x^2 - y^2$, and its zero set is the unit circle. (c) $\det(I + s M) = (1 + 2 s)(1 - s)$ vanishes at $s = -\frac12$ and $s = 1$ only. The degree drops to $2$, and the other two points lie on the line at infinity.
+(a) In the displayed formula for $81 p$ at $(1, 0)$: $81 - 99 + 12 + 6 = 0$. At $(0, 0)$, $p = \det I = 1$. (b) $\det \begin{pmatrix} 1 + x & y \\ y & 1 - x \end{pmatrix} = 1 - x^2 - y^2$, and its zero set is the unit circle. (c) $\det(I + s M) = (1 + 2 s)(1 - s)$ vanishes at $s = -\frac12$ and $s = 1$ only. The degree drops from $3$ to $2$, and the third point lies on the line at infinity.
 :::
 
 ::: answer chk:hpbl-definition
@@ -141,7 +141,7 @@ By the key inequality with $a = x^1$, the factor for $i$ is at least $p(x^1)^{1/
 
 (2) $h_M(\mathbf{1} + t \mathbf{1}_S) = \sum_B (1 + t)^{\lvert B \cap S \rvert}$. All terms have positive coefficients, so the degree is $\max_B \lvert B \cap S \rvert$, which is $r_M(S)$ by a basic fact on matroids [@branden2011, eq. (4)].
 
-(3) With $G = \sum_i B_i$ and $B_S = \sum_{i \in S} B_i$, $h_M(\mathbf{1} + t \mathbf{1}_S)^N = \det(G + t B_S)$. By (1) and (2), $N r_M(S) = \operatorname{rank} B_S$. If $B_S v = 0$, then $\sum_{i \in S} v^{\mathsf T} B_i v = 0$, each term is $0$, and $B_i v = 0$ since $\lVert B_i^{1/2} v \rVert^2 = 0$. So $\ker B_S = \bigcap_{i \in S} \ker B_i$. Taking orthogonal complements, $\operatorname{range} B_S = \sum_{i \in S} \operatorname{range} B_i$.
+(3) With $G = \sum_i B_i$ and $B_S = \sum_{i \in S} B_i$, $h_M(\mathbf{1} + t \mathbf{1}_S)^N = \det(G + t B_S)$. By (1) and (2), $N r_M(S) = \operatorname{rank} B_S$. If $B_S v = 0$, then $\sum_{i \in S} v^* B_i v = 0$, with $v^*$ the conjugate transpose of $v$. Each term is $0$, and $B_i v = 0$ since $\lVert B_i^{1/2} v \rVert^2 = 0$. So $\ker B_S = \bigcap_{i \in S} \ker B_i$. Taking orthogonal complements, $\operatorname{range} B_S = \sum_{i \in S} \operatorname{range} B_i$.
 
 (4) Let $W = A \cap B$, $I_C = d(AC) + d(BC) - d(ABC) - d(C)$ and $I_D = d(AD) + d(BD) - d(ABD) - d(D)$. Since $d(A) + d(B) - d(AB) = \dim(A \cap B)$ and $d(C) + d(D) - d(CD) = \dim(C \cap D)$, moving terms turns the inequality into
 $$ \dim W \le I_C + I_D + \dim(C \cap D) . $$
@@ -149,7 +149,11 @@ First, $I_C$ is $\dim((A + C) \cap (B + C)) - \dim C$. This intersection contain
 $$ \dim(W \cap C \cap D) = \dim(W \cap C) + \dim(W \cap D) - \dim\big( (W \cap C) + (W \cap D) \big) . $$
 The last space lies in $W$, so $\dim(C \cap D) \ge \dim(W \cap C) + \dim(W \cap D) - \dim W$. Adding the three bounds gives $\dim W$.
 
-(5) Let $V_i = \operatorname{range} B_i$ and put $A = \sum_{i \in S_3} V_i$, $B = \sum_{i \in S_4} V_i$, $C = \sum_{i \in S_1} V_i$, $D = \sum_{i \in S_2} V_i$. By (3), the dimension of a sum of these spaces is $N$ times the rank of the matching union. The left side of (4) is $N (2 + 2 + 4 + 4 + 4) = 16 N$, and the right side is $N (3 + 3 + 3 + 3 + 3) = 15 N$. This contradicts (4). So $h_{V_8}^N$ has no such representation. Brändén shows that a representation $f^N = \det(I + \sum_i x_i A_i)$ would give one, and this proves part 2 of @thm:hpbl-branden.
+(5) For $t \ge 0$, $h_{V_8}(\mathbf{1} + t \delta_i) > 0$, since $h_{V_8}$ is a sum of monomials with coefficient $1$. So $\det(I + t A_i) \ne 0$ for $t \ge 0$, and $A_i$ has no negative eigenvalue. Let $P = \sum_i A_i$. Since $h_{V_8}$ is homogeneous of degree 4, $\det(I + t P) = (1 + t)^{4 N}$. So $P$ has the eigenvalue $1$ with multiplicity $4 N$, and its other eigenvalues are $0$. Thus $P$ is the orthogonal projection onto a space $R$ of dimension $4 N$.
+
+From $0 \preceq A_i \preceq P$, $A_i$ is $0$ on $R^\perp$, and so it maps $R$ into $R$. Let $A_i'$ be the matrix of $A_i$ on $R$ in an orthonormal basis of $R$. Then $\sum_i A_i' = I$ and $\det(I + \sum_i x_i A_i) = \det(I + \sum_i x_i A_i') = \det(\sum_i (1 + x_i) A_i')$. With $y = x + \mathbf{1}$ this says $h_{V_8}(y)^N = h_{V_8}(\mathbf{1})^N \det(\sum_i y_i A_i')$. The matrices $A_i'$ have $4 N$ rows, so $B_i = h_{V_8}(\mathbf{1})^{1/4} A_i'$ gives $h_{V_8}(y)^N = \det(\sum_i y_i B_i)$. Here $B_i \succeq 0$ and $\sum_i B_i = h_{V_8}(\mathbf{1})^{1/4} I \succ 0$.
+
+(6) Suppose that $f^N$ has a representation as in (5), and take the $B_i$ of (5). Let $V_i = \operatorname{range} B_i$ and put $A = \sum_{i \in S_3} V_i$, $B = \sum_{i \in S_4} V_i$, $C = \sum_{i \in S_1} V_i$, $D = \sum_{i \in S_2} V_i$. By (3), the dimension of a sum of these spaces is $N$ times the rank of the matching union. The left side of (4) is $N (2 + 2 + 4 + 4 + 4) = 16 N$, and the right side is $N (3 + 3 + 3 + 3 + 3) = 15 N$. This contradicts (4), and it proves the second claim of @thm:hpbl-branden.
 :::
 
 ::: solution exr:hpbl-lean

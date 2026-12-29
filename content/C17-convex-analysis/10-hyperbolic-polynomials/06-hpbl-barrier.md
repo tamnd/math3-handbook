@@ -2,7 +2,7 @@
 title: A barrier for the cone
 ---
 
-Interior point methods for linear and semidefinite programs use the barriers $-\sum_i \log x_i$ and $-\log \det X$ (@prop:ipm-socp-barrier). Both have the form $-\log p$ for a hyperbolic polynomial $p$. This section shows that $-\log p$ is a good barrier for every hyperbolicity cone.
+Interior point methods for linear and semidefinite programs use the barriers $-\sum_i \log x_i$ (@def:ipm-log-barrier) and $-\log \det X$ (@prop:ipm-socp-barrier). Both have the form $-\log p$ for a hyperbolic polynomial $p$. This section shows that $-\log p$ is a good barrier for every hyperbolicity cone.
 
 ::: theorem thm:hpbl-barrier (The barrier of a hyperbolicity cone) {lean="none: Mathlib has no hyperbolic polynomials"}
 Let $p$ be hyperbolic in the direction $e$, of degree $m \ge 1$, and let $\varphi(x) = -\log p(x)$ on the open convex set $\Lambda_{++} = \Lambda_{++}(p, e)$.

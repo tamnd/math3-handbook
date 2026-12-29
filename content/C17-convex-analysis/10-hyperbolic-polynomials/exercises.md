@@ -11,7 +11,7 @@ Let $x = (3, 1, 0)$. Find the eigenvalues of $x$ for $e_3$, $e_2$ and $e_1$ on $
 :::
 
 ::: exercise exr:hpbl-intersection {level=1}
-Let $p$ and $q$ be hyperbolic in the direction $e$ on $\mathbb{R}^n$. Show that $p q$ is hyperbolic in the direction $e$, and that $\Lambda_+(p q, e) = \Lambda_+(p, e) \cap \Lambda_+(q, e)$.
+Let $p$ and $q$ be hyperbolic in the direction $e$ on $\mathbb{R}^n$, both of degree $\ge 1$. Show that $p q$ is hyperbolic in the direction $e$, and that $\Lambda_+(p q, e) = \Lambda_+(p, e) \cap \Lambda_+(q, e)$.
 :::
 
 ::: exercise exr:hpbl-curves {level=1}
@@ -78,14 +78,15 @@ Hint: show $\frac1m D_a p(y) \ge p(a)^{1/m} p(y)^{(m-1)/m}$ for $a, y \in \Lambd
 :::
 
 ::: exercise exr:hpbl-branden {level=4 source=branden2011}
-This exercise proves part 2 of @thm:hpbl-branden from the step that Brändén takes from his Theorem 2.2. Let $M$ be a matroid of rank $r$ on $\{ 1, \dots, n \}$ with rank function $r_M$ and basis generating polynomial $h_M(x) = \sum_B \prod_{i \in B} x_i$. Write $\mathbf{1}_S = \sum_{i \in S} \delta_i$.
+This exercise proves the second claim of @thm:hpbl-branden. Let $M$ be a matroid of rank $r$ on $\{ 1, \dots, n \}$ with rank function $r_M$ and basis generating polynomial $h_M(x) = \sum_B \prod_{i \in B} x_i$. Write $\mathbf{1}_S = \sum_{i \in S} \delta_i$ and $\mathbf{1} = (1, \dots, 1)$.
 
-1. For $G \succ 0$ and $B \succeq 0$ in $\mathbb{S}^d$, show that $t \mapsto \det(G + t B)$ has degree $\operatorname{rank} B$.
+1. For hermitian $d \times d$ matrices $G \succ 0$ and $B \succeq 0$, show that $t \mapsto \det(G + t B)$ has degree $\operatorname{rank} B$.
 2. Show that $t \mapsto h_M(\mathbf{1} + t \mathbf{1}_S)$ has degree $r_M(S)$.
-3. Suppose $h_M^N = \det(\sum_i x_i B_i)$ with $B_i \succeq 0$ and $\sum_i B_i \succ 0$. Show that $N r_M(S) = \dim \sum_{i \in S} \operatorname{range} B_i$ for all $S$.
+3. Suppose $h_M^N = \det(\sum_i x_i B_i)$ with hermitian $B_i \succeq 0$ and $\sum_i B_i \succ 0$. Show that $N r_M(S) = \dim \sum_{i \in S} \operatorname{range} B_i$ for all $S$.
 4. Prove Ingleton's inequality for subspaces $A, B, C, D$ of a vector space, with $\dim(A + B)$ written $d(AB)$ and so on:
 $$ d(A) + d(B) + d(ABC) + d(ABD) + d(CD) \le d(AB) + d(AC) + d(AD) + d(BC) + d(BD) . $$
-5. In the Vámos matroid $V_8$ of rank 4, the pairs $S_1 = \{ 5, 6 \}$, $S_2 = \{ 7, 8 \}$, $S_3 = \{ 1, 4 \}$, $S_4 = \{ 2, 3 \}$ have rank 2. The unions $S_1 \cup S_2$ and $S_i \cup S_j \cup S_k$ have rank 4, and the other unions of two pairs have rank 3. Conclude.
+5. Let $f^N = \det(I + \sum_i x_i A_i)$ with hermitian $A_i$, for the $f$ of @thm:hpbl-branden. Show that $A_i \succeq 0$, that $\sum_i A_i$ is an orthogonal projection of rank $4 N$, and that $h_{V_8}^N$ has a representation as in part 3. Hint: put $x = t \delta_i$ and $x = t \mathbf{1}$.
+6. In the Vámos matroid $V_8$ of rank 4, the pairs $S_1 = \{ 5, 6 \}$, $S_2 = \{ 7, 8 \}$, $S_3 = \{ 1, 4 \}$, $S_4 = \{ 2, 3 \}$ have rank 2. The unions $S_1 \cup S_2$ and $S_i \cup S_j \cup S_k$ have rank 4, and the other unions of two pairs have rank 3. Conclude. Hint: in part 4 let $A, B, C, D$ belong to $S_3, S_4, S_1, S_2$, in this order.
 :::
 
 ::: exercise exr:hpbl-lean {level=2 lean=true}
