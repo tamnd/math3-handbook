@@ -5629,6 +5629,37 @@
     vi: [các tích thớ đồng luân]
   home: F11/03-equivalences-and-contractible-types/08-eqvt-pullbacks
   prerequisites: [pullback-square, sigma-type, identity-type]
+# F11 Homotopy Type Theory, Chapter 4
+- id: equivalence-induction
+  term:
+    en: equivalence induction
+    vi: quy nạp tương đương
+  forms:
+    en: [induction on equivalences]
+    vi: [quy nạp theo tương đương]
+  home: F11/04-univalence-and-function-extensionality/03-uafe-induction
+  prerequisites: [univalence-axiom, bi-invertible-map, path-induction, contractible-type]
+- id: weak-function-extensionality
+  term:
+    en: weak function extensionality
+    vi: tính ngoại diên yếu của hàm
+  home: F11/04-univalence-and-function-extensionality/04-uafe-funext
+  prerequisites: [contractible-type, dependent-function-type, univalence-axiom]
+- id: type-family-classifier
+  term:
+    en: classifying map of a type family
+    vi: ánh xạ phân loại của một họ kiểu
+  forms:
+    en: [classifying maps of type families]
+    vi: [các ánh xạ phân loại của họ kiểu]
+  home: F11/04-univalence-and-function-extensionality/07-uafe-families
+  prerequisites: [universe-of-types, sigma-type, univalence-axiom, subobject-classifier]
+- id: transport-of-structure
+  term:
+    en: transport of structure
+    vi: vận chuyển cấu trúc
+  home: F11/04-univalence-and-function-extensionality/08-uafe-structure
+  prerequisites: [univalence-axiom, transport-along-path, monoid]
 - id: kernel-expression
   term:
     en: kernel expression
@@ -9908,7 +9939,6 @@
     vi: [các topos con đóng]
   home: F10/08-lawvere-tierney/09-lawt-subtoposes
   prerequisites: [subtopos, open-subtopos]
-# F11 Homotopy Type Theory, Chapter 1
 # F11 Homotopy Type Theory, Chapter 1
 - id: judgmental-computation-rule
   term:

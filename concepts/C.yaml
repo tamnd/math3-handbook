@@ -8410,3 +8410,84 @@
   home: C17/08-conic-programs/08-cprg-symmetric
   prerequisites: [self-dual-cone, euclidean-jordan-algebra]
   mathlib: none
+# C17 Convex Analysis, Chapter 9 Conic duality and facial reduction
+- id: conic-duality-theorem
+  term:
+    en: conic duality theorem
+    vi: định lý đối ngẫu nón
+  forms:
+    en: [duality theorem for conic programs]
+    vi: [định lý đối ngẫu cho quy hoạch nón]
+  home: C17/09-conic-duality/02-cdfr-duality
+  prerequisites: [dual-cone, relative-interior, strong-duality]
+  mathlib: none
+- id: weakly-infeasible-conic-program
+  term:
+    en: weakly infeasible system
+    vi: hệ vô nghiệm yếu
+  forms:
+    en: [weakly infeasible, weak infeasibility]
+    vi: [vô nghiệm yếu]
+  home: C17/09-conic-duality/03-cdfr-infeasible
+  prerequisites: [dual-cone, theorem-of-the-alternative]
+  mathlib: none
+- id: minimal-face-of-cone
+  term:
+    en: minimal face
+    vi: mặt tối thiểu
+  forms:
+    en: [minimal faces]
+    vi: [các mặt tối thiểu]
+  home: C17/09-conic-duality/05-cdfr-faces
+  prerequisites: [convex-cone, relative-interior]
+  mathlib: none
+- id: facially-exposed-cone
+  term:
+    en: facially exposed cone
+    vi: nón có mọi mặt lộ
+  forms:
+    en: [facially exposed]
+    vi: [có mọi mặt lộ]
+  home: C17/09-conic-duality/05-cdfr-faces
+  prerequisites: [exposed-face, convex-cone]
+  mathlib: none
+- id: nice-cone
+  term:
+    en: nice cone
+    vi: nón đẹp
+  forms:
+    en: [nice cones, nice]
+    vi: [các nón đẹp]
+  home: C17/09-conic-duality/05-cdfr-faces
+  prerequisites: [dual-cone, facially-exposed-cone]
+  mathlib: none
+- id: exposing-vector
+  term:
+    en: exposing vector
+    vi: vectơ làm lộ mặt
+  forms:
+    en: [exposing vectors]
+    vi: [các vectơ làm lộ mặt]
+  home: C17/09-conic-duality/05-cdfr-faces
+  prerequisites: [exposed-face, dual-cone]
+  mathlib: none
+- id: facial-reduction
+  term:
+    en: facial reduction
+    vi: phép rút gọn mặt
+  forms:
+    en: [facial reduction algorithm]
+    vi: [thuật toán rút gọn mặt]
+  home: C17/09-conic-duality/06-cdfr-reduction
+  prerequisites: [minimal-face-of-cone, exposing-vector, slater-condition]
+  mathlib: none
+- id: singularity-degree
+  term:
+    en: singularity degree
+    vi: bậc kỳ dị
+  forms:
+    en: [degree of singularity]
+    vi: [bậc suy biến]
+  home: C17/09-conic-duality/06-cdfr-reduction
+  prerequisites: [facial-reduction]
+  mathlib: none

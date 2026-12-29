@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-ltc-divisors.py in Vietnamese.
+alt:
+  a14-ltc-divisors: "Các ước của 60 dưới dạng các chấm trên năm hàng, với các đường cho các bước nhân với một số nguyên tố. Hàng dưới cùng có 1. Hàng tiếp theo có 2, 3 và 5. Sau đó là 4, 6, 10 và 15, rồi 12, 20 và 30, và 60 ở trên cùng. Các chấm của 12 và 20, của hội 60 của chúng và của giao 4 của chúng có màu."

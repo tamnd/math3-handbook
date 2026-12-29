@@ -1,0 +1,3 @@
+# The labels of figs/C17/c17-cdfr-gap.py in Vietnamese.
+alt:
+  c17-cdfr-gap: "Mặt phẳng của các biến đối ngẫu y_1 (trục ngang) và y_2 (trục đứng). Nửa mặt phẳng bên phải đường thẳng đứng y_1 = -1 được tô màu. Một tia đậm đi lên từ gốc tọa độ dọc theo trục y_2: đó là tập chấp nhận được của quy hoạch đối ngẫu, nơi -y_1 = 0. Đường thẳng y_1 = -1 được vẽ nét đứt và được ghi -y_1 = 1. Một mũi tên chỉ sang trái, hướng mà -y_1 tăng."
