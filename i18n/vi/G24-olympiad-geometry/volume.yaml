@@ -19,7 +19,9 @@ chapters:
   - 08-complex-coordinates
   - 09-barycentric
   - 10-circle-inversion
+  - 11-poles-polars
+  - 12-pascal-feuerbach
 source: content/G24-olympiad-geometry/volume.yaml
-source_hash: "a737702a"
+source_hash: "6e2e3105"
 translator: agent
 reviewed_by: ""

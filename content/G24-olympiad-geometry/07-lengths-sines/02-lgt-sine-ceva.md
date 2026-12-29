@@ -46,7 +46,7 @@ Solve the opening problem: find $x = \angle PBC$.
 The point $P$ is inside, so by @thm:lgt-sine-ceva,
 $$ \frac{\sin 10^\circ}{\sin 40^\circ} \cdot \frac{\sin x}{\sin 20^\circ} \cdot \frac{\sin 30^\circ}{\sin(80^\circ - x)} = 1 , \qquad \text{so} \qquad \frac{\sin x}{\sin(80^\circ - x)} = \frac{\sin 40^\circ \sin 20^\circ}{\sin 10^\circ \sin 30^\circ} . $$
 We show that $x = 60^\circ$ is a solution, that is, $\sin 40^\circ \sin^2 20^\circ = \sin 10^\circ \sin 30^\circ \sin 60^\circ$. By @eq:lgt-product, $2 \sin 20^\circ \sin 40^\circ = \cos 20^\circ - \tfrac12$. Multiply by $\sin 20^\circ$ and use @thm:dha-double:
-$$ 2 \sin 40^\circ \sin^2 20^\circ = \tfrac12 \sin 40^\circ - \tfrac12 \sin 20^\circ = \tfrac12 \bigl( \sin(30^\circ + 10^\circ) - \sin(30^\circ - 10^\circ) \bigr) = \cos 30^\circ \sin 10^\circ . $$
+$$ \begin{aligned} 2 \sin 40^\circ \sin^2 20^\circ &= \tfrac12 \sin 40^\circ - \tfrac12 \sin 20^\circ \\ &= \tfrac12 \bigl( \sin(30^\circ + 10^\circ) - \sin(30^\circ - 10^\circ) \bigr) = \cos 30^\circ \sin 10^\circ . \end{aligned} $$
 The last step is @eq:afm-addition. As $\cos 30^\circ = \sin 60^\circ$ and $\tfrac12 = \sin 30^\circ$, this is the identity. By @lem:lgt-one-angle with $\varphi = 80^\circ$ there is no other solution. So $\angle PBC = 60^\circ$ and $\angle PCB = 20^\circ$.
 :::
 

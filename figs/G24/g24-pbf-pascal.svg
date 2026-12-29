@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.76pt" height="185.5pt" viewBox="0 0 233.76 185.5">
-<!-- figure g24-pbf-pascal from figs/G24/g24-pbf-pascal.py, function pascal; no label -->
-<metadata id="m3-figure">{"name": "g24-pbf-pascal", "source": "figs/G24/g24-pbf-pascal.py", "function": "pascal", "labels": [], "sha256": "4ae9a7371407e17b6985f4344c711aaa4f0e84e197e9376eae712883d04a4d61", "alt": "A circle with six points A to F on it, joined by a closed path that crosses itself. The line AB carries the points U and X, and the line BC carries V and Y. Thin lines join D to A and to B. A dashed line through Z, X and Y, and a thin line from Z to B, form the pencil at Z."}</metadata>
+<!-- figure g24-pbf-pascal from figs/G24/g24-pbf-pascal.py, function pascal; fig:pbf-pascal -->
+<metadata id="m3-figure">{"name": "g24-pbf-pascal", "source": "figs/G24/g24-pbf-pascal.py", "function": "pascal", "labels": ["fig:pbf-pascal"], "sha256": "4ae9a7371407e17b6985f4344c711aaa4f0e84e197e9376eae712883d04a4d61", "alt": "A circle with six points A to F on it, joined by a closed path that crosses itself. The line AB carries the points U and X, and the line BC carries V and Y. Thin lines join D to A and to B. A dashed line through Z, X and Y, and a thin line from Z to B, form the pencil at Z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

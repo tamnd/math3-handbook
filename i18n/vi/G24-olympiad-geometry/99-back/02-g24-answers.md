@@ -1,7 +1,7 @@
 ---
 title: "Đáp án bài kiểm tra cột mốc"
 source: content/G24-olympiad-geometry/99-back/02-g24-answers.md
-source_hash: "ca412190"
+source_hash: "c23a6d9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 7. Gọi $a$ là cạnh của tam giác. Định lý Ptolemy cho $A$, $B$, $P$, $C$ cho $PA \cdot a = PB \cdot a + PC \cdot a$, nên $PA = 3 + 5 = 8$. Góc $BPC$ là $180^\circ - 60^\circ = 120^\circ$, nên $a^2 = 9 + 25 + 2 \cdot 3 \cdot 5 \cdot \frac{1}{2} = 49$ và $a = 7$. (Chương 7.)
 8. Đặt $A$ ở 0, và giả sử tam giác $ABC$ chạy ngược chiều kim đồng hồ. Nếu nó chạy theo chiều kim đồng hồ, hãy đổi tên $B$ và $C$ cho nhau, $D$ và $F$ cho nhau, và $E$ và $G$ cho nhau. Khi đó $BG$ và $CE$ chỉ đổi chỗ cho nhau. Hình vuông trên $AB$ nằm bên ngoài tam giác, nên phép quay quanh $A$ một góc $90^\circ$ theo chiều kim đồng hồ biến $B$ thành $E$, và $e = -ib$. Phép quay một góc $90^\circ$ ngược chiều kim đồng hồ biến $C$ thành $G$, và $g = ic$. Khi đó $e - c = -ib - c = i(ic - b) = i(g - b)$. Phép nhân với $i$ giữ nguyên độ dài và quay một góc $90^\circ$. Vậy $CE$ và $BG$ bằng nhau và vuông góc với nhau. (Chương 8.)
 9. Tọa độ chuẩn hóa là $\frac{1}{2s}(a, b, c)$ với $I$ và $\frac{1}{s}(s - a, s - b, s - c)$ với $N_a$, vì $(s - a) + (s - b) + (s - c) = s$. Tọa độ thứ nhất của $\frac{1}{3}(2I + N_a)$ là $\frac{1}{3} \left( \frac{a}{s} + \frac{s - a}{s} \right) = \frac{1}{3}$, và các tọa độ còn lại cũng vậy. Vậy $G = \frac{1}{3}(2I + N_a)$, tức là điểm của đoạn thẳng $IN_a$ thỏa mãn $IG : GN_a = 1 : 2$. (Chương 9.)
-10. $OP \cdot OP' = OQ \cdot OQ' = 36$, và $O$ không nằm trên đoạn thẳng nào trong hai đoạn $PP'$ và $QQ'$. Theo định lý đảo của định lý về phương tích của một điểm, $P$, $P'$, $Q$ và $Q'$ nằm trên một đường tròn. Ngoài ra $P'Q' = \frac{36 \cdot 2}{3 \cdot 4} = 6$. Đường thẳng $PQ$ không đi qua $O$, vì $3 + 2 \neq 4$, $4 + 2 \neq 3$ và $3 + 4 \neq 2$, nên ảnh của nó là đường tròn đi qua $O$, $P'$ và $Q'$, bỏ đi điểm $O$. (Chương 10.)
+10. Đường thẳng $PQ$ không đi qua $O$, vì $3 + 2 \neq 4$, $4 + 2 \neq 3$ và $3 + 4 \neq 2$. Ngoài ra $OP \cdot OP' = OQ \cdot OQ' = 36$, và $O$ không nằm trên đoạn thẳng nào trong hai đoạn $PP'$ và $QQ'$. Theo định lý đảo của định lý về phương tích của một điểm, $P$, $P'$, $Q$ và $Q'$ nằm trên một đường tròn. Công thức khoảng cách giữa hai ảnh cho $P'Q' = \frac{36 \cdot 2}{3 \cdot 4} = 6$. Ảnh của đường thẳng $PQ$ là đường tròn đi qua $O$, $P'$ và $Q'$, bỏ đi điểm $O$. (Chương 10.)
 11. $\overline{AC} : \overline{CB} = 4 : 8$, nên $D$ thỏa mãn $\overline{AD} : \overline{DB} = -1 : 2$. Với tọa độ $d$, điều này nói rằng $2d = -(12 - d)$, nên $d = -12$. Với $M$ ở 6, $\overline{MC} \cdot \overline{MD} = (-2) \cdot (-18) = 36 = |MA|^2$. Các điểm $X$ tạo thành đường tròn Apollonius có đường kính $CD$. Tâm của nó ở $-4$ và bán kính của nó là 8. (Chương 11.)
 12. Trên đường thẳng $BC$, chọn chiều từ $B$ đến $C$. (Chương 5, 10 và 12.)
     1. $\overline{BD} = s - b$ và $\overline{BD'} = s - c$. Vậy $\overline{MD} = s - b - \frac{a}{2} = \frac{c - b}{2}$ và $\overline{MD'} = \frac{b - c}{2}$.

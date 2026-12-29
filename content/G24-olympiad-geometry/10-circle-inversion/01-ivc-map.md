@@ -56,10 +56,8 @@ $$ [B', A'] = \frac{k^4}{a^2 b^2} [B, A] = -\frac{k^4}{a^2 b^2} [A, B] , $$
 so the two triples run in opposite senses. By @prop:dan-signed, $\measuredangle OAB \equiv \pm \angle OAB$ and $\measuredangle OB'A' \equiv \mp \angle OB'A'$, with the signs given by the two senses. The ordinary angles are equal, so the directed angles are opposite.
 :::
 
-The ratio of the similar triangles is the factor $k^2 / (\lvert OA \rvert \lvert OB \rvert)$ of @eq:ivc-distance. But (a) holds also when $O$, $A$, $B$ are on one line, where there is no triangle.
-
 ::: pitfall pit:ivc-centre (The centre of an image)
-The inversion is not a similarity, and it changes the shape of a figure. In @lem:ivc-similar (b) the angle at $A$ is kept, but it moves to the vertex $B'$ of the other triangle. An angle $ABC$ with no vertex at $O$ is in general not kept. In particular, @sec:ivc-circles shows that the image of a circle is often a circle, but its centre is not the image of the centre. Never write "the centre goes to the centre".
+The inversion is not a similarity, and it changes the shape of a figure. In @lem:ivc-similar (b) the angle at $A$ is kept, but it moves to the vertex $B'$ of the other triangle. An angle $ABC$, with $A$, $B$ and $C$ all different from $O$, is in general not kept. In particular, @sec:ivc-circles shows that the image of a circle is often a circle, but its centre is not the image of the centre. Never write "the centre goes to the centre".
 :::
 
 ::: check chk:ivc-map

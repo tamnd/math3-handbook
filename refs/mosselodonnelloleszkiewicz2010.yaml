@@ -1,0 +1,12 @@
+key: mosselodonnelloleszkiewicz2010
+type: article
+authors: [Elchanan Mossel, Ryan O'Donnell, Krzysztof Oleszkiewicz]
+title: "Noise stability of functions with low influences: invariance and optimality"
+journal: Annals of Mathematics
+volume: 171
+number: 1
+year: 2010
+pages: 295-341
+doi: 10.4007/annals.2010.171.295
+open: true
+note: Proves the invariance principle for multilinear polynomials of low degree with small influences, by the replacement method and hypercontractivity, and deduces that majority is stablest.

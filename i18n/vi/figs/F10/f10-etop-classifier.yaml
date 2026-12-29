@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-etop-classifier.py in Vietnamese.
+'(a)~a pullback square': '(a)~một hình vuông tích thớ'
+'(b)~$\chi_A$ for $A = \{1, 3\}$': '(b)~$\chi_A$ với $A = \{1, 3\}$'
+alt:
+  f10-etop-classifier: "Hai hình. Trong hình thứ nhất là một hình vuông: A ở góc trên bên trái với một mũi tên đến 1 ở góc trên bên phải, một mũi tên m đi xuống từ A đến X, một mũi tên top đi xuống từ 1 đến Omega, và một mũi tên chi m từ X đến Omega ở cạnh dưới. Trong hình thứ hai, bốn chấm 1 đến 4 xếp thành một cột ở bên trái, trong đó 1 và 3 được tô màu, và hai chấm top và bottom ở bên phải. Các mũi tên đi từ 1 và 3 đến top và từ 2 và 4 đến bottom."

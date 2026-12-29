@@ -35,13 +35,13 @@ The proof used the position of $P$ twice: for the senses of the triples, and to 
 ## IMO 2015, Problem 3
 
 ::: example ex:ivc-imo2015 (IMO 2015, Problem 3)
-Let $ABC$ be an acute triangle with $AB > AC$, with the circumcircle $\Gamma$, the orthocentre $H$, and the foot $F$ of the altitude from $A$. Let $M$ be the midpoint of $BC$. Let $Q$ be the point on $\Gamma$ with $\angle HQA = 90^\circ$, and $K$ the point on $\Gamma$ with $\angle HKQ = 90^\circ$. The points $A$, $B$, $C$, $K$, $Q$ are all different and lie on $\Gamma$ in this order. Prove that the circles $KQH$ and $FKM$ touch [@imo2015].
+Let $ABC$ be an acute triangle with $AB > AC$, with the circumcircle $\Gamma$, the orthocentre $H$, and the foot $F$ of the altitude from $A$. Let $M$ be the midpoint of $BC$. Let $Q$ be the point on $\Gamma$ with $\angle HQA = 90^\circ$, and $K$ the point on $\Gamma$ with $\angle HKQ = 90^\circ$. Assume that the points $A$, $B$, $C$, $K$, $Q$ are all different and lie on $\Gamma$ in this order. Prove that the circles $KQH$ and $FKM$ touch [@imo2015].
 :::
 
-*How the figure leads to the idea.* Two right angles at $Q$ and $K$ mean two circles through $H$, with the diameters $HA$ and $HQ$. An inversion at $H$ makes them lines. With the right radius it also takes $A$ to $F$ and $\Gamma$ to the nine-point circle.
+*How the figure leads to the idea.* Two right angles at $Q$ and $K$ mean two circles through $H$, with the diameters $HA$ and $HQ$. An inversion at $H$ makes them lines. With the right radius, and a half turn after it, it also takes $A$ to $F$ and $\Gamma$ to the nine-point circle.
 
 ::: proof
-*The map.* The triangle is acute, so $H$ is inside it and between $A$ and $F$. By @thm:cyq-reflect-orthocentre (a), the mirror image $H_a$ of $H$ in $BC$ is on $\Gamma$, and $\lvert HH_a \rvert = 2\lvert HF \rvert$. So @prop:rax-power gives $\operatorname{pow}(H, \Gamma) = -2\lvert HA \rvert \lvert HF \rvert$. Let $\Phi$ be the inversion with the centre $H$ and $k^2 = \lvert HA \rvert \lvert HF \rvert$, followed by the half turn about $H$. As in @prop:ivc-root-bc, $\Phi$ undoes itself, and it keeps touching at points other than $H$. Also $\Phi(A) = F$.
+*The map.* The triangle is acute, so $H$ is inside it and between $A$ and $F$. By @thm:cyq-reflect-orthocentre (a), the mirror image $H_a$ of $H$ in $BC$ is on $\Gamma$, and $\lvert HH_a \rvert = 2\lvert HF \rvert$. So @prop:rax-power gives $\operatorname{pow}(H, \Gamma) = -2\lvert HA \rvert \lvert HF \rvert$. In this proof let $\Phi$ be the inversion with the centre $H$ and $k^2 = \lvert HA \rvert \lvert HF \rvert$, followed by the half turn about $H$. As in @prop:ivc-root-bc, $\Phi$ undoes itself, and it keeps touching at points other than $H$. Also $\Phi(A) = F$.
 
 By @thm:ivc-line-circle (d), the inversion takes $\Gamma$ to its image under the homothety with the centre $H$ and the factor $-\tfrac12$. After the half turn the factor is $\tfrac12$. So $\Phi(\Gamma)$ has the centre $N$, the midpoint of $OH$, and the radius $\tfrac12 R$. It is the nine-point circle $\nu$ of @thm:tcc-nine-point.
 
@@ -49,7 +49,7 @@ By @thm:ivc-line-circle (d), the inversion takes $\Gamma$ to its image under the
 
 *The two circles.* The circle $KQH$ goes to the line through $K^*$ and $M$, which is $\ell$. The circle $FKM$ goes to a curve through $A$, $K^*$ and $Q$. Both $AQ$ and $\ell$ are perpendicular to $HM$. They are different lines, because $M$ is inside $\Gamma$ and so $M \ne Q$. So $A$, $Q$, $K^*$ are not on a line, and the curve is the circle $AQK^*$.
 
-We show that $K^*$ is on the perpendicular bisector of $AQ$. Let $X$ be the midpoint of $AH$. By @thm:tcc-nine-point, $XM$ is a diameter of $\nu$. So $XK^* \perp \ell$ by @cor:cir-semicircle, or $K^* = X$. Hence $K^*$ is on the line through $X$ parallel to $HM$. By @thm:cyq-reflect-orthocentre (b), $O$ is the midpoint of $AH'$, where $H'$ is the mirror image of $H$ in $M$. In the triangle $AHH'$ the midpoints give $XO \parallel HM$, or $X = O$. So $K^*$ is on the line through $O$ parallel to $HM$, which is the perpendicular bisector of $AQ$.
+We show that $K^*$ is on the perpendicular bisector of $AQ$. Let $X$ be the midpoint of $AH$. By @thm:tcc-nine-point, $XM$ is a diameter of $\nu$. So $XK^* \perp \ell$ by @cor:cir-semicircle, or $K^* = X$. Hence $K^*$ is on the line through $X$ parallel to $HM$. By @thm:cyq-reflect-orthocentre (b), $O$ is the midpoint of $AH'$, where $H'$ is the mirror image of $H$ in $M$. As $AB \ne AC$, the point $M$ is not on the line $AH$, so $AHH'$ is a triangle, and its midpoints give $XO \parallel HM$. So $K^*$ is on the line through $O$ parallel to $HM$, which is the perpendicular bisector of $AQ$.
 
 So the centre of the circle $AQK^*$ is on the line through $K^*$ perpendicular to $\ell$. By @thm:cir-tangent-radius, $\ell$ touches this circle at $K^*$. As $\Phi$ keeps touching, the circles $KQH$ and $FKM$ touch at $K$.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="145.4pt" height="251.66pt" viewBox="0 0 145.4 251.66">
 <!-- figure g24-ivc-vertex from figs/G24/g24-ivc-vertex.py, function vertex; fig:ivc-vertex -->
-<metadata id="m3-figure">{"name": "g24-ivc-vertex", "source": "figs/G24/g24-ivc-vertex.py", "function": "vertex", "labels": ["fig:ivc-vertex"], "sha256": "8436643b666365601a164d4014563bb90c45bbdaa2783f38d2d4b1b68734d850", "alt": "A triangle ABC with its circumcircle Gamma. A circle omega touches the side AB at K, the side AC at L, and Gamma from inside at T. The incentre I is the midpoint of KL. Below the side BC is the excircle opposite A, with the centre I_a on the bisector of the angle A, which passes through I. The excircle touches BC at D_a, and the lines AT and AD_a are drawn."}</metadata>
+<metadata id="m3-figure">{"name": "g24-ivc-vertex", "source": "figs/G24/g24-ivc-vertex.py", "function": "vertex", "labels": ["fig:ivc-vertex"], "sha256": "09467239fab13d84a63f775e0a95ebd68e3f02086bf211aa4efc0f949c6c82f0", "alt": "A triangle ABC with its circumcircle Gamma. A circle omega touches the side AB at K, the side AC at L, and Gamma from inside at T. The incentre I is the midpoint of KL. Below the side BC is the excircle opposite A, with the centre I_a on the bisector of the angle A, which passes through I. The excircle touches BC at D_a, and the lines AT and AD_a are drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -80,7 +80,7 @@
 <use xlink:href="#glyph-0-1" x="15.238" y="132.948"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="117.54" y="133.046"/>
+<use xlink:href="#glyph-0-2" x="117.964" y="127.021"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="16.151" y="104.876"/>
@@ -101,10 +101,10 @@
 <use xlink:href="#glyph-1-0" x="87.5" y="190.003"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="84.539" y="132.948"/>
+<use xlink:href="#glyph-0-7" x="66.17" y="119.81"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="90.54" y="134.823"/>
+<use xlink:href="#glyph-1-0" x="72.171" y="121.686"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-8" x="38.042" y="113.429"/>

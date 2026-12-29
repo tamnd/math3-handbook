@@ -1,0 +1,12 @@
+key: karger2000
+type: article
+authors: [David R. Karger]
+title: Minimum cuts in near-linear time
+journal: Journal of the ACM
+volume: 47
+number: 1
+year: 2000
+pages: 46-76
+doi: 10.1145/331605.331608
+open: false
+note: A Monte Carlo algorithm that finds a minimum cut of a graph with weights in time O(m log^3 n) with high probability, by tree packing.

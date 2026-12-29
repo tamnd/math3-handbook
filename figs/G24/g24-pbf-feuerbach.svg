@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="234.07pt" viewBox="0 0 310.41 234.07">
-<!-- figure g24-pbf-feuerbach from figs/G24/g24-pbf-feuerbach.py, function feuerbach; no label -->
-<metadata id="m3-figure">{"name": "g24-pbf-feuerbach", "source": "figs/G24/g24-pbf-feuerbach.py", "function": "feuerbach", "labels": [], "sha256": "6e8a35bb182495b407794a1507ce9d198a4376d4888ff6c1097284e11109dc4b", "alt": "A triangle ABC with the side lines drawn long. The incircle omega lies inside the nine-point circle nu and touches it at F. The three excircles lie outside nu and touch it at F_a, F_b and F_c."}</metadata>
+<!-- figure g24-pbf-feuerbach from figs/G24/g24-pbf-feuerbach.py, function feuerbach; fig:pbf-feuerbach -->
+<metadata id="m3-figure">{"name": "g24-pbf-feuerbach", "source": "figs/G24/g24-pbf-feuerbach.py", "function": "feuerbach", "labels": ["fig:pbf-feuerbach"], "sha256": "6e8a35bb182495b407794a1507ce9d198a4376d4888ff6c1097284e11109dc4b", "alt": "A triangle ABC with the side lines drawn long. The incircle omega lies inside the nine-point circle nu and touches it at F. The three excircles lie outside nu and touch it at F_a, F_b and F_c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

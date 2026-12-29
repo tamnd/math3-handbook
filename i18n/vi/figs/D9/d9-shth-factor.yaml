@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-shth-factor.py in Vietnamese.
+alt:
+  d9-shth-factor: "Hai đường cong theo p từ 0 đến 1. Đường cong liền nét p ln(1/p) tăng từ 0 lên điểm cao nhất 1/e tại p = 1/e, điểm này được đánh dấu, rồi giảm về 0 tại 1; điểm (1/2, ln 2 / 2) được đánh dấu trên đường cong đó. Đường cong nét đứt w nằm dưới đường cong liền nét đến khoảng p = 0.7 rồi nằm trên nó, đối xứng qua 1/2, và có hai bướu."

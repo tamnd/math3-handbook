@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.62pt" height="176.69pt" viewBox="0 0 376.62 176.69">
 <!-- figure g24-ivc-concentric from figs/G24/g24-ivc-concentric.py, function concentric; fig:ivc-concentric -->
-<metadata id="m3-figure">{"name": "g24-ivc-concentric", "source": "figs/G24/g24-ivc-concentric.py", "function": "concentric", "labels": ["fig:ivc-concentric"], "sha256": "b1c0beadea2a418dd109e301e209f48d818b9bd6a701f94f05b4511a6ff0bbcc", "alt": "Two panels. (a) A large circle omega_1 and a smaller circle omega_2 inside it, to the right of its centre, with no common point. Two dashed circles pass through the point L_1 inside omega_2 and the point L_2 far to the right, outside omega_1. They cross omega_1 and omega_2 at right angles. (b) The large circle omega_1 again, and inside it a circle omega_2' with the same centre L_1'. Two dashed lines through L_1' cross both circles at right angles."}</metadata>
+<metadata id="m3-figure">{"name": "g24-ivc-concentric", "source": "figs/G24/g24-ivc-concentric.py", "function": "concentric", "labels": ["fig:ivc-concentric"], "sha256": "fe318074d3cdcc5945564e880589488a2d1bafd97aa1d8057853bc44547903d5", "alt": "Two panels. (a) A large circle omega_1 and a smaller circle omega_2 inside it, to the right of its centre, with no common point. Two dashed circles pass through the point L_1 inside omega_2 and the point L_2 far to the right, outside omega_1. They cross omega_1 and omega_2 at right angles. (b) The large circle omega_1 again, and inside it a circle omega_2' with the same centre L_1'. Two dashed lines through L_1' cross both circles at right angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -82,10 +82,10 @@
 <path fill="#1f2328" d="M 106.53 66.5 C 106.53 65.56 105.78 64.8 104.84 64.8 C 103.91 64.8 103.15 65.56 103.15 66.5 C 103.15 67.43 103.91 68.19 104.84 68.19 C 105.78 68.19 106.53 67.43 106.53 66.5 Z M 106.53 66.5 "/>
 <path fill="#1f2328" d="M 202.6 66.5 C 202.6 65.56 201.84 64.8 200.91 64.8 C 199.98 64.8 199.22 65.56 199.22 66.5 C 199.22 67.43 199.98 68.19 200.91 68.19 C 201.84 68.19 202.6 67.43 202.6 66.5 Z M 202.6 66.5 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="93.205" y="76.667"/>
+<use xlink:href="#glyph-0-0" x="92.554" y="60.792"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="98.012" y="78.547"/>
+<use xlink:href="#glyph-1-0" x="97.361" y="62.672"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="205.29" y="61.018"/>

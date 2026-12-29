@@ -47,22 +47,22 @@ The right triangles $AFI$ and $AF_aI_a$ of the proof of @prop:tcc-exradius give 
 
 So $x = s$ or $x = s - a$. By @prop:rax-tangent-converse (b) and @prop:tcc-tangent-lengths, the circle is the excircle opposite $A$ or the incircle. Conversely, both circles touch the three lines. With $t = bc/x$ this proves (a), and $\Phi$ takes the circles to the excircle and the incircle.
 
-*The kind of touching.* Let $Z$ and $\rho$ be the centre and the radius of $\omega$. By @prop:hmt-tangent-circles, $\lvert OZ \rvert$ is $R + \rho$, $R - \rho$ or $\rho - R$. If $\lvert OZ \rvert = R + \rho$ or $\lvert OZ \rvert = \rho - R$, then each point $X$ of $\omega$ has $\lvert OX \rvert \ge R$ by the triangle inequality. If $\lvert OZ \rvert = R - \rho$, each $X$ has $\lvert OX \rvert \le R$.
+*The kind of touching.* Let $W$ and $\rho$ be the centre and the radius of $\omega$. By @prop:hmt-tangent-circles, $\lvert OW \rvert$ is $R + \rho$, $R - \rho$ or $\rho - R$. If $\lvert OW \rvert = R + \rho$ or $\lvert OW \rvert = \rho - R$, then each point $X$ of $\omega$ has $\lvert OX \rvert \ge R$ by the triangle inequality. If $\lvert OW \rvert = R - \rho$, each $X$ has $\lvert OX \rvert \le R$.
 
-For $t = bc/s$ we have $t < c$ and $t < b$, as $s > b$ and $s > c$. So $K$ and $L$ are inner points of the sides, and $K$ is inside $\Gamma$ by @lem:cir-inside. So $\lvert OZ \rvert = R - \rho$, and $\omega$ touches $\Gamma$ from inside. The midpoint of $KL$ is at the distance $bc \cos\frac{A}{2}/s = \lvert AI \rvert$ from $A$, so it is $I$. This proves (b).
+For $t = bc/s$ we have $t < c$ and $t < b$, as $s > b$ and $s > c$. So $K$ and $L$ are inner points of the sides, and $K$ is inside $\Gamma$ by @lem:cir-inside. So $\lvert OW \rvert = R - \rho$, and $\omega$ touches $\Gamma$ from inside. The midpoint of $KL$ is at the distance $bc \cos\frac{A}{2}/s = \lvert AI \rvert$ from $A$, so it is $I$. This proves (b).
 
-For $t = bc/(s - a)$ we have $t > c$ and $t > b$, as $s - a < b$ and $s - a < c$. So $K^*$ and $L^*$ lie beyond $B$ and $C$, and $K^*$ is outside $\Gamma$ by @lem:cir-inside. This excludes $\lvert OZ \rvert = R - \rho$. If $\lvert OZ \rvert = \rho - R$, then $\lvert AZ \rvert \le \lvert AO \rvert + \lvert OZ \rvert = \rho$. But $\lvert AZ \rvert^2 = \rho^2 + t^2$ in the right triangle $AK^*Z$. So $\lvert OZ \rvert = R + \rho$, and $\omega$ touches $\Gamma$ from outside. The midpoint of $K^* L^*$ is at the distance $bc\cos\frac{A}{2}/(s - a) = \lvert AI_a \rvert$, so it is $I_a$. This proves (c).
+For $t = bc/(s - a)$ we have $t > c$ and $t > b$, as $s - a < b$ and $s - a < c$. So $K^*$ and $L^*$ lie beyond $B$ and $C$, and $K^*$ is outside $\Gamma$ by @lem:cir-inside. This excludes $\lvert OW \rvert = R - \rho$. If $\lvert OW \rvert = \rho - R$, then $\lvert AW \rvert \le \lvert AO \rvert + \lvert OW \rvert = \rho$. But $\lvert AW \rvert^2 = \rho^2 + t^2$ in the right triangle $AK^*W$. So $\lvert OW \rvert = R + \rho$, and $\omega$ touches $\Gamma$ from outside. The midpoint of $K^* L^*$ is at the distance $bc\cos\frac{A}{2}/(s - a) = \lvert AI_a \rvert$, so it is $I_a$. This proves (c).
 :::
+
+The point $T$ where $\omega$ touches $\Gamma$ is on $\Gamma$ and on $\omega$. So $\Phi(T)$ is on the line $BC$ and on the excircle, and it is the touch point $D_a$ of the excircle and the line $BC$. The lines $AT$ and $AD_a$ are therefore mirror images in the bisector of the angle $A$, as @fig:ivc-vertex shows.
 
 ::: figure fig:ivc-vertex {fig=g24-ivc-vertex width=0.42}
 The triangle with $a = 4$, $b = 6$, $c = 5$, so $bc/s = 4$. The circle $\omega$ touches $AB$ at $K$, $AC$ at $L$ and $\Gamma$ at $T$, and $I$ is the midpoint of $KL$. The map $\Phi$ takes $\omega$ to the excircle and $T$ to $D_a$.
 :::
 
-The point $T$ where $\omega$ touches $\Gamma$ is on $\Gamma$ and on $\omega$. So $\Phi(T)$ is on the line $BC$ and on the excircle, and it is the touch point $D_a$. The lines $AT$ and $AD_a$ are therefore mirror images in the bisector of the angle $A$, as @fig:ivc-vertex shows.
-
 ::: check chk:ivc-vertex
 1. For $a = 4$, $b = 6$, $c = 5$, find $\lvert AK \rvert$ and $\lvert AK^* \rvert$.
 2. The bisector of the angle $A$ meets $BC$ at $D$ and $\Gamma$ again at $N$. What is $\Phi(N)$, and what does this give for $\lvert AD \rvert \lvert AN \rvert$?
-3. Why does the inversion with $k^2 = bc$, without the reflection, not take $B$ to $C$ when $b \ne c$?
+3. Why does the inversion with $k^2 = bc$, without the reflection, not take $B$ to $C$?
 4. In the proof of @thm:ivc-mixtilinear, why can the image circle not be the excircle opposite $B$?
 :::

@@ -29,7 +29,7 @@ title: Solutions
 1. Both sides are $2$: $\lvert AC \rvert \lvert BD \rvert = \sqrt2 \cdot \sqrt2$ and $\lvert AB \rvert \lvert CD \rvert + \lvert AD \rvert \lvert BC \rvert = 1 + 1$. The images are $A' = (1, 0)$, $B' = (\tfrac12, \tfrac12)$ and $C' = (0, 1)$, and $B'$ is the midpoint of $A'C'$.
 2. The point $D$ is the centre of the inversion, and it has no image. Also the proof divides by $\lvert DA \rvert$, $\lvert DB \rvert$ and $\lvert DC \rvert$.
 3. $\rho = (3 - 1)/2 = 1$, $d = (3 + 1)/2 = 2$, and $\sin \alpha = \tfrac12$, so $\alpha = 30^\circ$.
-4. We need $2n \cdot 72^\circ = 360^\circ m$, that is $2n = 5m$. The smallest solution is $n = 5$, $m = 2$: five circles that go twice round $O$.
+4. We need $2n \cdot 72^\circ = 360^\circ m$, that is $2n = 5m$. The circles of a chain are different, so $n$ is the smallest solution, $n = 5$ with $m = 2$: five circles that go twice round $O$.
 :::
 
 ::: answer chk:ivc-vertex
@@ -114,13 +114,17 @@ In the same way $B'$ and $C'$ are the midpoints of $FD$ and $DE$. The point $I$ 
 :::
 
 ::: solution exr:ivc-chain-touch-points
-Invert at the limit point $L$ as in the proof of @thm:ivc-steiner. The chain goes to a chain for two circles with one centre $Z$ and the radii $R > r$, and touching at points other than $L$ is kept. There the circles have the radius $\rho = (R - r)/2$, and their centres are at the distance $d = (R + r)/2$ from $Z$. Two neighbours have equal radii, so they touch at the midpoint $T$ of their centres. By @thm:pyt-similar in the triangle $Z T P_1$, $\lvert ZT \rvert^2 = d^2 - \rho^2 = Rr$.
+If the two given circles have one centre $Z$, do not invert, and read the next lines for the chain itself. Otherwise invert at the limit point $L$ as in the proof of @thm:ivc-steiner. The chain goes to a chain for two circles with one centre $Z$ and the radii $R > r$, and touching at points other than $L$ is kept. There the circles have the radius $\rho = (R - r)/2$, and their centres are at the distance $d = (R + r)/2$ from $Z$. Two neighbours have equal radii, so they touch at the midpoint $T$ of their centres. By @thm:pyt-similar in the triangle $Z T P_1$, $\lvert ZT \rvert^2 = d^2 - \rho^2 = Rr$.
 
-So all the touch points lie on the circle with the centre $Z$ and the radius $\sqrt{Rr}$. The inversion undoes itself, and the touch points of the given chain are the images of these points. By @thm:ivc-line-circle they lie on one circle, or on one line when this circle passes through $L$.
+So all the touch points lie on the circle with the centre $Z$ and the radius $\sqrt{Rr}$. The inversion undoes itself, and the touch points of the given chain are the images of these points. The point $L$ is outside the circle with the centre $Z$ and the radius $R$, and $\sqrt{Rr} < R$, so $L$ is not on the circle of the touch points. By @thm:ivc-line-circle (d) its image is a circle.
 :::
 
 ::: hint exr:ivc-arbelos
-Let $\alpha$ and $\beta$ be the circles with the diameters $AC$ and $AB$. They touch at $A$, with the tangent at $A$ perpendicular to $AC$. Invert at $A$ with $k^2 = \operatorname{pow}(A, \gamma_n)$. Then $\gamma_n$ stays (@prop:ivc-power-circle), and $\alpha'$ and $\beta'$ are two parallel lines perpendicular to $AC$ (@prop:ivc-tangent (b), @thm:ivc-line-circle (c)). Each $\gamma_j'$ touches both lines, so all have the radius $w$, half the distance of the lines, and $w = r_n$.
+Let $\alpha$ and $\beta$ be the circles with the diameters $AC$ and $AB$. They touch at $A$, with the tangent at $A$ perpendicular to $AC$.
+
+First invert at $A$ with any radius. Then $\alpha'$ and $\beta'$ are parallel lines on one side of $A$ (@prop:ivc-tangent (b)), and $\gamma_0'$ is a circle between them that touches both. Suppose that $\gamma_{j-1}'$ is a circle that touches both lines. If $\gamma_j$ passed through $A$, it would touch $\alpha$ and $\beta$ at $A$. Then $\gamma_j'$ would be a line parallel to $\alpha'$ that touches $\gamma_{j-1}'$, so it would be $\alpha'$ or $\beta'$, which is false. So each $\gamma_j'$ is a circle between the two lines, and $A$ is outside it. As in the proof of @thm:ivc-steiner, $A$ is then outside $\gamma_n$.
+
+Now invert at $A$ with $k^2 = \operatorname{pow}(A, \gamma_n)$. Then $\gamma_n$ stays (@prop:ivc-power-circle), and $\alpha'$ and $\beta'$ are two parallel lines perpendicular to $AC$ (@prop:ivc-tangent (b), @thm:ivc-line-circle (c)). Each $\gamma_j'$ touches both lines, so all have the radius $w$, half the distance of the lines, and $w = r_n$.
 
 The circle $\gamma_0$ is symmetric in the line $AC$, and the reflection in $AC$ commutes with the inversion at $A$. So $\gamma_0'$ has its centre on $AC$. The centres of the $\gamma_j'$ lie on the middle line between $\alpha'$ and $\beta'$, and neighbours have centres $2w$ apart. Two circles $\gamma_{j-1}'$ and $\gamma_{j+1}'$ are different, so the centres move in one direction. So the centre of $\gamma_n' = \gamma_n$ has the distance $2nw = 2nr_n$ from $AC$.
 :::
@@ -131,7 +135,9 @@ The official text prints $EBN$ in place of $KBN$ [@imo1985]. Let $\omega$ be the
 The circle $ABC$ goes to the line $KN$, and the circle $KBN$ goes to the line $AC$. These lines differ, as $K$ is not on $AC$. So $M' = P$ is the common point of $KN$ and $AC$, and $M$ and $P$ lie on one ray from $B$, with $\overline{BM} \cdot \overline{BP} = p$. The line $AC$ meets $\omega$ and the circle $ABC$ at $A$ and $C$, and the line $PB$ meets the circle $ABC$ at $B$ and $M$. By @prop:rax-power for both circles,
 $$ \operatorname{pow}(P, \omega) = \overline{PA} \cdot \overline{PC} = \overline{PM} \cdot \overline{PB} . $$
 
-Put a ruler on the line $BP$ with $B$ at $0$, $M$ at $m$ and $P$ at $t \ne 0$. Then $\operatorname{pow}(B, \omega) = mt$, so $\operatorname{pow}(P, \omega) - \operatorname{pow}(B, \omega) = (m - t)(-t) - mt = t^2 - 2mt$. Let the foot of the perpendicular from $O$ to $BP$ be at $f$. By Pythagoras, $\lvert OP \rvert^2 - \lvert OB \rvert^2 = (t - f)^2 - f^2 = t^2 - 2ft$. The left sides are equal, since $\operatorname{pow}(X, \omega) = \lvert OX \rvert^2 - \rho^2$. So $f = m$, and the foot is $M$. As the angle $OMB$ exists, $O \ne M$, and $\angle OMB = 90^\circ$.
+Put a ruler on the line $BP$ with $B$ at $0$, $M$ at $m$ and $P$ at $t \ne 0$. Then $\operatorname{pow}(B, \omega) = mt$, so $\operatorname{pow}(P, \omega) - \operatorname{pow}(B, \omega) = (m - t)(-t) - mt = t^2 - 2mt$. Let the foot of the perpendicular from $O$ to $BP$ be at $f$. By Pythagoras, $\lvert OP \rvert^2 - \lvert OB \rvert^2 = (t - f)^2 - f^2 = t^2 - 2ft$. The left sides are equal, since $\operatorname{pow}(X, \omega) = \lvert OX \rvert^2 - \rho^2$. So $f = m$, and the foot is $M$.
+
+It remains to show $O \ne M$. The points $K$ and $N$ are on the same side of $AC$, so $P$ is not between them, and $P$ is outside $\omega$ by @lem:cir-inside. So $t(t - m) = \operatorname{pow}(P, \omega) > 0$, and also $mt = p > 0$. If $O = M$, then $\rho^2 = \lvert OB \rvert^2 - p = m(m - t) > 0$. But $m$ and $t$ have the same sign, so $t(t - m)$ and $m(m - t)$ cannot both be positive. So $\angle OMB = 90^\circ$.
 :::
 
 ::: solution exr:ivc-imo1993

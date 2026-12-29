@@ -1,0 +1,19 @@
+# The labels of figs/D15/d15-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'1 Minimum cuts': '1 Lát cắt nhỏ nhất'
+'2 Balls and bins': '2 Bỏ bi vào hộp'
+'3 Hashing': '3 Phép băm'
+'4 Fingerprints': '4 Dấu vân tay'
+'5 Random walks': '5 Bước ngẫu nhiên'
+'6 Streams': '6 Luồng dữ liệu'
+'7 Dimension': '7 Số chiều'
+'8 Local lemma': '8 Bổ đề địa phương'
+'9 Markov chains': '9 Xích Markov'
+'10 Counting': '10 Phép đếm'
+'11 Canonical paths': '11 Đường chính tắc'
+'12 Permanent': '12 Vĩnh thức'
+alt:
+  d15-front-chapter-graph: "Mười hai khung, mỗi khung ứng với một chương của cuốn sách, có số chương, một tên ngắn và phần chứa nó. Các khung của cùng một phần có chung một màu. Chúng đứng thành bốn hàng. Hàng trên cùng có 5 và 8. Hàng thứ hai có 4, 1, 7, 3 và 6 từ trái sang phải, với 1 ở dưới 5 và 7 ở dưới 8. Hàng thứ ba có 9, 10 và 2, ở dưới 1, 7 và 3. Hàng dưới cùng có 11 và 12, ở dưới 10 và 2. Khung của Chương 12, chương có cột mốc, có viền dày. Từ Chương 1 các mũi tên đi sang trái tới 4, lên tới 5, sang phải tới 7 và xuống tới 9. Một mũi tên đi sang phải từ 5 tới 8. Từ Chương 3 các mũi tên đi sang trái tới 7 và sang phải tới 6. Từ Chương 2 các mũi tên đi lên tới 3 và sang trái tới 10. Một mũi tên đi sang phải từ 9 tới 10, một mũi tên đi xuống từ 10 tới 11, và một mũi tên đi sang phải từ 11 tới 12."

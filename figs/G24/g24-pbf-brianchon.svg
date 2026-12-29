@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192.33pt" height="208.48pt" viewBox="0 0 192.33 208.48">
-<!-- figure g24-pbf-brianchon from figs/G24/g24-pbf-brianchon.py, function brianchon; no label -->
-<metadata id="m3-figure">{"name": "g24-pbf-brianchon", "source": "figs/G24/g24-pbf-brianchon.py", "function": "brianchon", "labels": [], "sha256": "6233e2db55dba9ee05089215bf2bd07ded47539edcfd8e7334ef6d19e8c1ff5e", "alt": "A circle omega with six touch points A to F. The tangents at these points form a hexagon P_1 to P_6 around the circle. The three diagonals P_1P_4, P_2P_5 and P_3P_6 are drawn and pass through one point Q inside the circle."}</metadata>
+<!-- figure g24-pbf-brianchon from figs/G24/g24-pbf-brianchon.py, function brianchon; fig:pbf-brianchon -->
+<metadata id="m3-figure">{"name": "g24-pbf-brianchon", "source": "figs/G24/g24-pbf-brianchon.py", "function": "brianchon", "labels": ["fig:pbf-brianchon"], "sha256": "6233e2db55dba9ee05089215bf2bd07ded47539edcfd8e7334ef6d19e8c1ff5e", "alt": "A circle omega with six touch points A to F. The tangents at these points form a hexagon P_1 to P_6 around the circle. The three diagonals P_1P_4, P_2P_5 and P_3P_6 are drawn and pass through one point Q inside the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

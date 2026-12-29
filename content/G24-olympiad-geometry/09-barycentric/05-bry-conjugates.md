@@ -20,7 +20,7 @@ If $\angle A = 90^\circ$, the sum is $0$ and the two tangents are parallel.
 
 ## Isogonal conjugates
 
-By @eq:bry-foot, if $q + r \ne 0$, the line $AP$ for $P = (p : q : r)$ meets $BC$ at $(0 : q : r)$. The next proposition shows that if $b^2 r + c^2 q \ne 0$, its isogonal line (@def:lgt-isogonal) meets $BC$ at $(0 : b^2 r : c^2 q)$, with the inverse ratio times $c^2/b^2$.
+By @eq:bry-foot, if $q + r \ne 0$, the line $AP$ for $P = (p : q : r)$ meets $BC$ at $(0 : q : r)$. The next proposition shows that if $b^2 r + c^2 q \ne 0$, its isogonal line (@def:lgt-isogonal) meets $BC$ at $(0 : b^2 r : c^2 q)$, and the new ratio on $BC$ is $c^2/b^2$ times the inverse of the old one.
 
 ::: proposition prop:bry-isogonal (The isogonal conjugate) {lean="none: G24 writes no Lean; isogonal conjugates are not in Mathlib"}
 Let $P = (p : q : r)$ be a point off the side lines, so that $p$, $q$, $r$ are not $0$. The isogonal line of $AP$ at $A$ is $c^2 q\, y = b^2 r\, z$. Put

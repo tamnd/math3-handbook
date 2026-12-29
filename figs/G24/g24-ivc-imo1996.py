@@ -50,7 +50,7 @@ def imo1996(a, b):
     a.point(C, "C", pos=-30)
     a.point(P, "P", pos=-90)
     a.point(D, "D", pos=170)
-    a.point(E, "E", pos=60)
+    a.point(E, "E", pos=-110)
     a.point(U, "U", pos=10)
     a.caption = "the problem"
 

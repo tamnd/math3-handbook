@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.01pt" height="184.05pt" viewBox="0 0 349.01 184.05">
-<!-- figure g24-pbf-opening from figs/G24/g24-pbf-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "g24-pbf-opening", "source": "figs/G24/g24-pbf-opening.py", "function": "opening", "labels": [], "sha256": "0ff5ff7915846298357fbe9f84ccfbfd9f7d98054fb82fdb34523bc87a507833", "alt": "Two panels with the same circle and the same six points on it. In each panel the points are joined by a closed path of six segments, labelled A to F along the path; in the second panel the path crosses itself. The opposite sides are extended by thin lines to their meeting points X, Y and Z, and a dashed line passes through these three points."}</metadata>
+<!-- figure g24-pbf-opening from figs/G24/g24-pbf-opening.py, function opening; fig:pbf-opening -->
+<metadata id="m3-figure">{"name": "g24-pbf-opening", "source": "figs/G24/g24-pbf-opening.py", "function": "opening", "labels": ["fig:pbf-opening"], "sha256": "0ff5ff7915846298357fbe9f84ccfbfd9f7d98054fb82fdb34523bc87a507833", "alt": "Two panels with the same circle and the same six points on it. In each panel the points are joined by a closed path of six segments, labelled A to F along the path; in the second panel the path crosses itself. The opposite sides are extended by thin lines to their meeting points X, Y and Z, and a dashed line passes through these three points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

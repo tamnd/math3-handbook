@@ -60,8 +60,10 @@ def inversion(cv):
     L.span([M, F, T], color="muted", width=0.5, ext=0.0)
     L.span([M, Fa, Ta], color="muted", width=0.5, ext=0.0)
     L.seg(A, Ha, color="muted", width=0.5, dash="dotted")
-    for P, n in ((A, "A"), (B, "B"), (C, "C"), (M, "M"), (Ha, "H_a"), (S, "S"), (D, "D"), (Dp, "D'")):
+    for P, n in ((A, "A"), (B, "B"), (C, "C"), (S, "S")):
         cv.point(P, n, pos=L.free(P))
+    for P, n, at in ((M, "M", 40), (Ha, "H_a", 215), (D, "D", 225), (Dp, "D'", 140)):   # beside the circles
+        cv.point(P, n, pos=at)
     for P, n in ((T, "T"), (Ta, "T_a")):
         cv.point(P, n, pos=L.free(P))
     for P, n in ((F, "F"), (Fa, "F_a")):

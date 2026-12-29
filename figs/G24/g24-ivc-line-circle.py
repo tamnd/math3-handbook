@@ -30,7 +30,7 @@ assert np.allclose(foot(O, A, X), A)
 assert np.isclose(dist(C1, X1), dist(C1, O)) and abs(float((O - X1) @ (A1 - X1))) < 1e-9
 
 # (b)
-K2 = 1.0
+K2 = 1.05
 P, RHO = 2.0 * pt(np.cos(np.radians(12.0)), np.sin(np.radians(12.0))), 0.9
 POW = dist(O, P) ** 2 - RHO**2
 Q, RQ = O + (K2**2 / POW) * (P - O), K2**2 * RHO / POW
@@ -63,7 +63,7 @@ def line_circle(a, b):
     a.point(O, "O", pos=-150)
     a.point(A, "A", pos=-30)
     a.point(X, "X", pos=10)
-    a.point(A1, "A'", pos=-75)
+    a.point(A1, "A'", pos=20)
     a.point(X1, "X'", pos=120)
     a.label(A - 1.0 * W, "\\ell", pos=0)
     a.caption = "a line"
@@ -74,6 +74,6 @@ def line_circle(a, b):
     b.point(O, "O", pos=-150)
     b.point(P, "P", pos=90)
     b.point(Q, "Q", pos=80)
-    b.point(P1, "P'", pos=-100)
+    b.point(P1, "P'", pos=-70, gap=2)
     b.label(P + RHO * pt(np.cos(np.radians(-60)), np.sin(np.radians(-60))), "\\omega", pos=-60)
     b.caption = "a circle"

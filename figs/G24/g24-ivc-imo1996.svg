@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.94pt" height="173.14pt" viewBox="0 0 328.94 173.14">
 <!-- figure g24-ivc-imo1996 from figs/G24/g24-ivc-imo1996.py, function imo1996; fig:ivc-imo1996 -->
-<metadata id="m3-figure">{"name": "g24-ivc-imo1996", "source": "figs/G24/g24-ivc-imo1996.py", "function": "imo1996", "labels": ["fig:ivc-imo1996"], "sha256": "b88eb37e6d0146a63195b5a896da8e8eea2a73a6dcf948ad82c87ac36825dc20", "alt": "Two panels. (a) A triangle ABC with a point P inside it, the incentres D of APB and E of APC, and the lines AP, BD and CE meeting at a point U of the segment AP. (b) The images B', C', P' of B, C, P under an inversion at A, with the triangle A B' C' and the equal segments P'B' and P'C' marked."}</metadata>
+<metadata id="m3-figure">{"name": "g24-ivc-imo1996", "source": "figs/G24/g24-ivc-imo1996.py", "function": "imo1996", "labels": ["fig:ivc-imo1996"], "sha256": "96f2f390fcbd24ee085b951efa15f30578161c1173eb86ae76a4849b22de69f3", "alt": "Two panels. (a) A triangle ABC with a point P inside it, the incentres D of APB and E of APC, and the lines AP, BD and CE meeting at a point U of the segment AP. (b) The images B', C', P' of B, C, P under an inversion at A, with the triangle A B' C' and the equal segments P'B' and P'C' marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -115,7 +115,7 @@
 <use xlink:href="#glyph-0-4" x="42.875" y="75.722"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="88.107" y="65.473"/>
+<use xlink:href="#glyph-0-5" x="81.062" y="80.575"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="71.381" y="58.34"/>

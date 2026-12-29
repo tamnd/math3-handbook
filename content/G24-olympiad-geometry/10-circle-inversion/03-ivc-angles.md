@@ -36,7 +36,7 @@ The kind of touching may change. The circles $x^2 + y^2 = 1$ and $(x - 3)^2 + y^
 
 ## Angles are kept
 
-The *angle* of two curves at a common point $X$ is the angle between their tangents at $X$, a number from $0^\circ$ to $90^\circ$. The tangent of a line is the line itself. Let $\theta$ be the directed angle from one tangent to the other, taken from $0^\circ$ to $180^\circ$. Then the angle of the curves is the smaller of $\theta$ and $180^\circ - \theta$. So $\theta$ and $-\theta$ give the same angle.
+The *angle* of two curves at a common point $X$ is the angle between their tangents at $X$, a number from $0^\circ$ to $90^\circ$. The tangent of a line is the line itself. Let $\theta$ be the directed angle from one tangent to the other, taken from $0^\circ$ to $180^\circ$. Then the angle of the curves is the smaller of $\theta$ and $180^\circ - \theta$. So $\theta$ and $-\theta$ give the same angle. @fig:ivc-angle shows the proof of the next proposition.
 
 ::: proposition prop:ivc-angle (Angles of curves) {lean="none: G24 writes no Lean; Mathlib has the derivative of the inversion as EuclideanGeometry.hasFDerivAt_inversion in Mathlib/Geometry/Euclidean/Inversion/Calculus.lean"}
 Let $X \ne O$ be a point.
@@ -64,7 +64,7 @@ $$ \measuredangle(t_1', t_2') \equiv \measuredangle(OX, t_2') - \measuredangle(O
 By the remark before the proposition, the two angles of the curves are equal.
 :::
 
-Two circles that meet at two points $X$ and $Y$ have the same angle at both points. The reflection in the line of the centres takes each circle to itself and swaps $X$ and $Y$. So it takes the two tangents at $X$ to the two tangents at $Y$. Two circles meet at a right angle exactly when their tangents at a common point are perpendicular. As a tangent is perpendicular to the radius, this happens exactly when the radii are perpendicular there, so the circles are orthogonal (@def:rax-orthogonal). A line meets a circle at a right angle exactly when it passes through the centre. So an inversion takes orthogonal curves to orthogonal curves.
+Two circles are orthogonal (@def:rax-orthogonal) exactly when the radii at a common point are perpendicular, that is when their tangents there are perpendicular. A line meets a circle at a right angle exactly when it passes through the centre. So an inversion keeps right angles between curves at each common point other than $O$.
 
 ## Circles that do not move
 
@@ -82,7 +82,7 @@ Let $\omega \ne \Gamma$ be a circle.
 (b) The line $OX$ meets $\omega$ at the two different points $X$ and $X'$, which are on the same ray from $O$. By @prop:rax-power, $\operatorname{pow}(O, \omega) = \overline{OX} \cdot \overline{OX'} = \lvert OX \rvert \lvert OX' \rvert = k^2$. So $\omega$ is orthogonal to $\Gamma$ by @prop:rax-orthogonal.
 :::
 
-On a circle that is its own image, only the two common points with $\Gamma$ stay. A line is its own image exactly when it passes through $O$, and then it is orthogonal to $\Gamma$ too.
+On a circle $\omega \ne \Gamma$ that is its own image, only the two common points with $\Gamma$ stay. A line is its own image exactly when it passes through $O$, and then it is orthogonal to $\Gamma$ too.
 
 ::: proposition prop:ivc-power-circle (The inversion that keeps a circle) {lean="none: G24 writes no Lean; the proposition is the case lambda = 1 of thm:ivc-line-circle (d)"}
 Let $\omega$ be a circle, and let $P$ be a point outside $\omega$, with $p = \operatorname{pow}(P, \omega) > 0$. The inversion with the centre $P$ and the radius $\sqrt{p}$ takes $\omega$ to itself. For each point $X$ of $\omega$, the image $X'$ is the second point of the line $PX$ on $\omega$, and $X' = X$ when $PX$ touches $\omega$.
@@ -91,8 +91,6 @@ Let $\omega$ be a circle, and let $P$ be a point outside $\omega$, with $p = \op
 ::: proof
 The circle $\omega$ does not have the centre $P$, so $\omega \ne \Gamma$. As $\operatorname{pow}(P, \omega) = k^2$, the circle $\omega$ is orthogonal to $\Gamma$ (@prop:rax-orthogonal) and is its own image by @thm:ivc-orthogonal (a). In the proof of @thm:ivc-line-circle (d) we found $X' = h(Y)$, with $Y$ the second point of $PX$ on $\omega$. Here $\lambda = 1$, so $X' = Y$.
 :::
-
-If $P$ is inside $\omega$, then $p < 0$. Take the inversion with the centre $P$ and the radius $\sqrt{-p}$, and then the half turn about $P$. Now $\lambda = -1$, and the same proof shows that this map takes each point $X$ of $\omega$ to the second point of $PX$ on $\omega$.
 
 ## Two circles with one centre
 
@@ -108,11 +106,11 @@ Let $\mathcal{F}'$ be the set of the circles with the centre on $\ell$ and the p
 Now invert at $L_1$. The circles $\sigma_1$ and $\sigma_2$ pass through $L_1$, so $\sigma_1'$ and $\sigma_2'$ are lines (@thm:ivc-line-circle (c)). Both pass through $L_2'$, and they are different. The circles $\omega_1$ and $\omega_2$ do not pass through $L_1$, so $\omega_1'$ and $\omega_2'$ are circles. Orthogonal circles have common points, and these are not $L_1$. So by @prop:ivc-angle the circle $\omega_1'$ meets $\sigma_1'$ and $\sigma_2'$ at right angles. A line at right angles to a circle passes through its centre. So the centre of $\omega_1'$ is the common point $L_2'$ of the two lines, and the same holds for $\omega_2'$.
 :::
 
+In @fig:ivc-concentric the radical axis is $x = 5$, and the point $K = (5, 0)$ has the power $c = 9$, so $L_1 = (2, 0)$ and $L_2 = (8, 0)$. The inversion at $L_2$ with $k^2 = \operatorname{pow}(L_2, \omega_1) = 48$ keeps $\omega_1$ (@thm:ivc-orthogonal (a)). For $\omega_2$, $p = \tfrac{75}{2}$ and $\lambda = \tfrac{32}{25}$, so its image has the centre $(0, 0) = L_1'$ and the radius $\tfrac85$.
+
 ::: figure fig:ivc-concentric {fig=g24-ivc-concentric width=0.95}
 (a) The circle $\omega_1$ has the centre $(0, 0)$ and the radius $4$, and $\omega_2$ has the centre $(\tfrac74, 0)$ and the radius $\tfrac54$. Two dashed circles pass through their limit points $L_1$ and $L_2$. (b) The inversion with the centre $L_2$ and $k^2 = 48$ keeps $\omega_1$. The image of $\omega_2$ has the centre $L_1'$, and the dashed circles become lines through $L_1'$.
 :::
-
-In @fig:ivc-concentric the radical axis is $x = 5$, because the powers $x^2 + y^2 - 16$ and $x^2 - \tfrac72 x + y^2 + \tfrac32$ are equal there. The point $K = (5, 0)$ has the power $c = 9$, so $L_1 = (2, 0)$ and $L_2 = (8, 0)$. Invert at $L_2$ with $k^2 = \operatorname{pow}(L_2, \omega_1) = 48$. Then $\omega_1$ is its own image (@thm:ivc-orthogonal (a)). For $\omega_2$, $p = (\tfrac{25}{4})^2 - \tfrac{25}{16} = \tfrac{75}{2}$ and $\lambda = \tfrac{32}{25}$, so its image has the centre $(8, 0) + \tfrac{32}{25}(-\tfrac{25}{4}, 0) = (0, 0) = L_1'$ and the radius $\tfrac85$.
 
 ::: check chk:ivc-angles
 1. A circle and a line touch at $O$. What are their images?

@@ -63,7 +63,7 @@ def concentric(a, b):
         a.circle(s[0], s[1], color="accent", width=0.7, dash="dashed")
     a.circle(W1[0], W1[1], color="ink", width=0.9)
     a.circle(W2[0], W2[1], color="ink", width=0.9)
-    a.point(L1, "L_1", pos=-125)
+    a.point(L1, "L_1", pos=140)
     a.point(L2, "L_2", pos=35)
     a.label(W1[0] + 4.0 * pt(np.cos(np.radians(135)), np.sin(np.radians(135))), "\\omega_1", pos=135)
     a.label(W2[0] + 1.25 * pt(np.cos(np.radians(150)), np.sin(np.radians(150))), "\\omega_2", pos=150)
