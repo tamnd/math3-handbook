@@ -1,0 +1,10 @@
+key: bronkramsey2025
+type: web
+authors: [Christopher Bronk Ramsey]
+last_names: [Bronk Ramsey]
+title: "OxCal 4.4 manual: Specification of Information"
+year: 2025
+url: https://c14.arch.ox.ac.uk/oxcalhelp/hlp_analysis_inform.html
+accessed: 2026-12-29
+open: true
+note: A page of the online manual of OxCal, the program that Chivall et al. 2024 used in its version 4.4. Under C_Combine it gives the weighted mean of several determinations, its standard error and the statistic T, and it says that T has a chi-squared distribution on n - 1 degrees of freedom, as discussed in Ward and Wilson 1978; R_Combine combines radiocarbon determinations and performs the same chi-squared test. The year is the issue date of OxCal 4.4 that the web program showed on the day of access.

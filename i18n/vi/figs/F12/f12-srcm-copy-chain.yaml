@@ -1,0 +1,11 @@
+# The labels of figs/F12/f12-srcm-copy-chain.py in Vietnamese.
+'Euclid, about 300 BCE': 'Euclid, khoảng 300 TCN'
+'lost copies': 'bản sao đã mất'
+"Theon's edition, 4th c.": 'Ấn bản Theon, thế kỷ 4'
+'P: 10th c.': 'P: thế kỷ 10'
+'F: 10th c.': 'F: thế kỷ 10'
+'B: 888': 'B: 888'
+'V: 12th c.': 'V: thế kỷ 12'
+"Heiberg's edition, 1883-1888": 'Ấn bản Heiberg, 1883-1888'
+alt:
+  f12-srcm-copy-chain: "Một cây gồm các khung, đi từ trên xuống dưới. Ở trên cùng: Euclid, khoảng năm 300 trước Công nguyên. Hai mũi tên nét đứt dẫn tới hai khung nét đứt: các bản sao đã mất ở bên trái, và ấn bản của Theon, thế kỷ 4, ở bên phải. Một mũi tên nét đứt dẫn từ các bản sao đã mất tới khung P, thế kỷ 10. Các mũi tên nét đứt dẫn từ ấn bản của Theon tới F, thế kỷ 10, tới B, năm 888, và tới V, thế kỷ 12. Các mũi tên liền dẫn từ P, F, B và V tới khung dưới cùng: ấn bản của Heiberg, từ 1883 tới 1888."

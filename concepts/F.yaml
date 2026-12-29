@@ -9409,6 +9409,61 @@
     vi: site Zariski
   home: F10/02-topologies-sites/08-gtop-zariski
   prerequisites: [grothendieck-topology, commutative-ring, ring-localization]
+# F12 History of Mathematics, Chapter 1
+- id: primary-source
+  term:
+    en: primary source
+    vi: nguồn sơ cấp
+  forms:
+    en: [primary sources, secondary source, secondary sources, tertiary source, tertiary sources]
+    vi: [các nguồn sơ cấp, nguồn thứ cấp, các nguồn thứ cấp, nguồn tam cấp, các nguồn tam cấp]
+  home: F12/01-sources-and-methods/02-srcm-kinds
+  prerequisites: []
+- id: critical-edition
+  term:
+    en: critical edition
+    vi: ấn bản phê bình
+  forms:
+    en: [critical editions, apparatus]
+    vi: [các ấn bản phê bình, phần khảo dị]
+  home: F12/01-sources-and-methods/03-srcm-editions
+  prerequisites: [primary-source]
+- id: conformal-translation
+  term:
+    en: conformal translation
+    vi: bản dịch sát cấu trúc
+  forms:
+    en: [conformal translations]
+    vi: [các bản dịch sát cấu trúc]
+  home: F12/01-sources-and-methods/03-srcm-editions
+  prerequisites: [primary-source]
+- id: conventional-radiocarbon-age
+  term:
+    en: conventional radiocarbon age
+    vi: tuổi cacbon phóng xạ quy ước
+  forms:
+    en: [conventional radiocarbon ages, radiocarbon age, radiocarbon ages]
+    vi: [các tuổi cacbon phóng xạ quy ước, tuổi cacbon phóng xạ]
+  home: F12/01-sources-and-methods/04-srcm-dating
+  prerequisites: [half-life, natural-logarithm]
+- id: inverse-variance-weighted-mean
+  term:
+    en: inverse-variance weighted mean
+    vi: trung bình có trọng số nghịch đảo phương sai
+  forms:
+    en: [inverse-variance weighted means]
+    vi: [các trung bình có trọng số nghịch đảo phương sai]
+  home: F12/01-sources-and-methods/04-srcm-dating
+  prerequisites: [variance-school, expected-value]
+- id: historical-legend
+  term:
+    en: legend (historical)
+    vi: truyền thuyết (lịch sử)
+  forms:
+    en: [legend, legends]
+    vi: [truyền thuyết, các truyền thuyết]
+  home: F12/01-sources-and-methods/06-srcm-legends
+  prerequisites: [primary-source]
 - id: plus-construction
   term:
     en: plus construction

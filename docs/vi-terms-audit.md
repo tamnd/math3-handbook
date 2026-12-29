@@ -7910,7 +7910,7 @@ Words that need a choice:
 | scribe | người chép |
 | attributed to | được gán cho |
 | legend; tradition | truyền thuyết; truyền thống. Huyền thoại is not used, since it says that the story is false |
-| BCE; CE | trước Công nguyên; Công nguyên, as in the pages of S12 and S24 |
+| BCE; CE | trước Công nguyên; sau Công nguyên, as in the pages of S12, S16 and G2; TCN and CN in figures |
 | sexagesimal | cơ số 60. Lục thập phân is said once as the older word; the pages of S12 and S24 use both |
 | commensurable; incommensurable | thông ước; vô ước, as in the pages of S12 and F1 |
 | method of exhaustion | phương pháp vét cạn. Chứng minh vét cạn of F1 is a proof by cases, and the text says once that the two are different |
