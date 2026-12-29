@@ -1,0 +1,12 @@
+key: galvin1994
+type: article
+authors: [Fred Galvin]
+title: "A proof of Dilworth's chain decomposition theorem"
+journal: The American Mathematical Monthly
+volume: 101
+number: 4
+year: 1994
+pages: 352-353
+doi: 10.1080/00029890.1994.11996954
+open: false
+note: A short proof of Dilworth's theorem by induction on the number of elements.
