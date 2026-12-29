@@ -1,0 +1,5 @@
+title: "Distributive lattices and Priestley duality"
+budget: 26
+concepts: [priestley-space, priestley-duality, spectral-space]
+figures: [a14-prd-opening, a14-prd-ordered-space, a14-prd-dual-space, a14-prd-compactness, a14-prd-maps, a14-prd-free, a14-prd-not-esakia, a14-prd-spectral]
+sources: [stone1938, cornish1975, gehrkevangool2024, stacksproject2026, hochster1969, mathlib2026]

@@ -1,0 +1,9 @@
+title: "Ma trận Cartan suy rộng"
+budget: 32
+concepts: [generalized-cartan-matrix, symmetrizable-matrix, affine-cartan-matrix, indefinite-cartan-matrix, affine-dynkin-diagram, affine-marks, dual-coxeter-number, hyperbolic-cartan-matrix]
+figures: [a20-gcmx-opening, a20-gcmx-cycles, a20-gcmx-trichotomy, a20-gcmx-exclusion, a20-gcmx-untwisted, a20-gcmx-twisted, a20-gcmx-e10]
+sources: [kac1990, carter2005, vinberg1971, carbone2010, kac1968, moody1968, coxeter1934, killing1888, cartan1894, mathlib2026]
+source: content/A20-kac-moody-algebras/01-generalized-cartan-matrices/chapter.yaml
+source_hash: "807a31df"
+translator: agent
+reviewed_by: ""
