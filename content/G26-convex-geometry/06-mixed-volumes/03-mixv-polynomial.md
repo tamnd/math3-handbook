@@ -52,7 +52,7 @@ The coefficient $c(i_1, \dots, i_n)$ is defined with the help of all $m$ bodies.
 Let $c$ be the coefficients of @thm:mixv-polynomial for $K_1, \dots, K_m$.
 
 1. For bodies $L_1, \dots, L_n$ and their coefficients $c_L$,
-$$ n! \, c_L(1, 2, \dots, n) = \sum_{\varnothing \ne J \subseteq \{1, \dots, n\}} (-1)^{n - |J|} \operatorname{vol}\Big( \sum_{j \in J} L_j \Big) . $$ {#eq:mixv-alternating}
+   $$ n! \, c_L(1, 2, \dots, n) = \sum_{\varnothing \ne J \subseteq \{1, \dots, n\}} (-1)^{n - |J|} \operatorname{vol}\Big( \sum_{j \in J} L_j \Big) . $$ {#eq:mixv-alternating}
 2. For all indices, $c(i_1, \dots, i_n) = c_L(1, \dots, n)$ with $L_k = K_{i_k}$. So $c(i_1, \dots, i_n)$ depends only on $K_{i_1}, \dots, K_{i_n}$.
 3. $c(i, i, \dots, i) = \operatorname{vol}(K_i)$.
 :::

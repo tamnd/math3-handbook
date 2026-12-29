@@ -16,9 +16,9 @@ For $Q = T$ the values of $h_T$ are $0$, $0$ and $2/\sqrt{5}$, and the integral 
 Let $K_1, \dots, K_{n-1}$ be convex bodies in $\mathbb{R}^n$, $n \ge 2$.
 
 1. There is exactly one finite Borel measure $S(K_1, \dots, K_{n-1}, \cdot)$ on $S^{n-1}$ such that every convex body $L$ satisfies
-$$ n V(K_1, \dots, K_{n-1}, L) = \int_{S^{n-1}} h_L(u) \, dS(K_1, \dots, K_{n-1}, u) . $$ {#eq:mixv-area-measure}
+   $$ n V(K_1, \dots, K_{n-1}, L) = \int_{S^{n-1}} h_L(u) \, dS(K_1, \dots, K_{n-1}, u) . $$ {#eq:mixv-area-measure}
 2. For polytopes $P_1, \dots, P_{n-1}$,
-$$ S(P_1, \dots, P_{n-1}, \cdot) = \sum_{u \in U(P_1 + \dots + P_{n-1})} v(F(P_1, u), \dots, F(P_{n-1}, u)) \, \delta_u . $$ {#eq:mixv-polytope-measure}
+   $$ S(P_1, \dots, P_{n-1}, \cdot) = \sum_{u \in U(P_1 + \dots + P_{n-1})} v(F(P_1, u), \dots, F(P_{n-1}, u)) \, \delta_u . $$ {#eq:mixv-polytope-measure}
 3. The total mass is $nV(K_1, \dots, K_{n-1}, B)$, and $\int u \, dS(K_1, \dots, K_{n-1}, u) = 0$.
 4. The measure does not change under a permutation of $K_1, \dots, K_{n-1}$. It is linear in each body: $S(\alpha K_1 + \beta K_1', K_2, \dots) = \alpha S(K_1, K_2, \dots) + \beta S(K_1', K_2, \dots)$ for $\alpha, \beta \ge 0$.
 5. If $K_i^{(k)} \to K_i$ for each $i$, then $S(K_1^{(k)}, \dots, K_{n-1}^{(k)}, \cdot)$ converges weakly to $S(K_1, \dots, K_{n-1}, \cdot)$.

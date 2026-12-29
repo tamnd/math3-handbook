@@ -16,10 +16,10 @@ The unit cube and its shadows orthogonal to $e_3$, $(1, 1, 0)$ and $(1, 1, 1)$, 
 Let $K$ be a convex body in $\mathbb{R}^n$, $n \ge 2$.
 
 1. For each unit vector $u$,
-$$ |K | u^\perp|_{n-1} = n V(K, \dots, K, [0, u]) = \frac{1}{2} \int_{S^{n-1}} |\langle u, v \rangle| \, dS_K(v) . $$ {#eq:mixv-cauchy}
+   $$ |K | u^\perp|_{n-1} = n V(K, \dots, K, [0, u]) = \frac{1}{2} \int_{S^{n-1}} |\langle u, v \rangle| \, dS_K(v) . $$ {#eq:mixv-cauchy}
 2. For each unit vector $v$, $\int_{S^{n-1}} |\langle u, v \rangle| \, d\sigma(u) = 2\kappa_{n-1}$.
 3. The mean shadow is
-$$ \frac{1}{n \kappa_n} \int_{S^{n-1}} |K | u^\perp|_{n-1} \, d\sigma(u) = \frac{\kappa_{n-1}}{n \kappa_n} \, S(K) . $$ {#eq:mixv-mean-shadow}
+   $$ \frac{1}{n \kappa_n} \int_{S^{n-1}} |K | u^\perp|_{n-1} \, d\sigma(u) = \frac{\kappa_{n-1}}{n \kappa_n} \, S(K) . $$ {#eq:mixv-mean-shadow}
 :::
 
 ::: proof

@@ -27,7 +27,7 @@ $$ k! \, D(A_1, \dots, A_k) = \sum_{\varnothing \ne J \subseteq \{1, \dots, k\}}
 Let $n \ge 2$, and let $K$ be a convex body in $\mathbb{R}^n$ such that $h_K$ is of class $C^2$ on $\mathbb{R}^n \setminus \{0\}$.
 
 1. $S_K$ has the density $\det H_K$ with respect to $\sigma$. That is, every convex body $L$ satisfies
-$$ n V(K, \dots, K, L) = \int_{S^{n-1}} h_L(u) \det H_K(u) \, d\sigma(u) . $$ {#eq:mixv-smooth}
+   $$ n V(K, \dots, K, L) = \int_{S^{n-1}} h_L(u) \det H_K(u) \, d\sigma(u) . $$ {#eq:mixv-smooth}
 2. $\operatorname{vol}(K) = \frac{1}{n} \int_{S^{n-1}} h_K \det H_K \, d\sigma$.
 3. If $h_{K_1}, \dots, h_{K_{n-1}}$ are of class $C^2$ on $\mathbb{R}^n \setminus \{0\}$, then $S(K_1, \dots, K_{n-1}, \cdot)$ has the density $u \mapsto D(H_{K_1}(u), \dots, H_{K_{n-1}}(u))$ with respect to $\sigma$.
 :::
