@@ -879,6 +879,8 @@ symbols:
         meaning: the heat kernel of the operator div(A grad u), as p_t(x, y)
       - scope: G17/07-amenability
         meaning: 'the chance that the random walk is at x after n steps, as p_n(x)'
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the unique p with mu_p(A) = t for a nontrivial up-set A, as p_t(A)'
   - latex: '\operatorname{tr} .'
     meaning: the trace of a square matrix, the sum of its diagonal entries
     concept: trace
@@ -4766,6 +4768,8 @@ symbols:
       - scope: N15/12-ohsawa-takegoshi
         meaning: 'the approximation of a plurisubharmonic function \varphi by 1/m times the logarithm of the Bergman kernel for the weight m \varphi, as \varphi_m'
         concept: demailly-approximation
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the product of the normalised biased bits (x_i - p)/sigma over i in S, as \varphi_S'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -6778,6 +6782,8 @@ symbols:
         meaning: 'the statement that the walk of Hardy from \hat{\omega}^a ends for each number, as W(a)'
       - scope: A15/10-onan-scott
         meaning: 'the largest diagonal group, the normalizer of T^k in the symmetric group of the cosets of the standard diagonal, as W(T, k)'
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the threshold window p_{1 - eps} - p_eps of an up-set, as W(\varepsilon)'
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -6926,6 +6932,8 @@ symbols:
         meaning: 'the i-th successive minimum of a convex body for a lattice, as \lambda_i'
       - scope: F14
         meaning: 'the left unit map of a monoidal category, from $I \otimes A$ to $A$'
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the smaller of p_c(A) and 1 - p_c(A) for an up-set A, as \lambda_c'
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -6979,6 +6987,8 @@ symbols:
         meaning: 'the fraction of the graphs on {1, ..., n} in which a sentence \sigma holds, as \mu_n(\sigma)'
       - scope: N24/08-riemann-hilbert
         meaning: 'the moments of g/X^+, the integrals of g/X^+ \tau^m over \Gamma, as \mu_m'
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the product measure on {0, 1}^n in which each coordinate is 1 with probability p, as mu_p'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -7932,6 +7942,8 @@ symbols:
         meaning: the smallest probability of a value of a random variable with finitely many values
       - scope: P6/10-stochastic-control
         meaning: 'the rate in the value e^{\lambda (T - t)} \Psi(x) of the Merton problem'
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the smaller of p and 1 - p, for a biased bit with parameter p'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -13818,6 +13830,8 @@ symbols:
     local:
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the Fourier coefficient of a function f on a compact group at an irreducible representation V, a linear map of V, as hat f(V)'
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the biased coefficient of f at S, the mean of f times \varphi_S under mu_p, as \hat{f}(S)'
   # A8 Representations of Finite Groups, Chapter 4
   - latex: '\tilde{\chi}'
     meaning: the lift psi composed with the quotient map G -> G/N of a character psi of G/N
@@ -13910,6 +13924,9 @@ symbols:
     meaning: the critical probability of an up-set F, the p with mu_p(F) = 1/2, as p_c(F)
     concept: critical-probability
     volume: D4
+    local:
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the critical probability of an up-set A, the p with mu_p(A) = 1/2, as p_c(A)'
   - latex: 'q_f(.)'
     meaning: the fractional expectation threshold of an up-set F, as q_f(F)
     concept: fractional-expectation-threshold
@@ -22101,6 +22118,26 @@ symbols:
     volume: D9
   - latex: 'X^S'
     meaning: 'the product of the independent random variables X_i over the indices i in the set S'
+    volume: D9
+  # D9 Boolean Functions, Chapter 7
+  - latex: 'x \circ \pi'
+    meaning: 'the point x with its coordinates moved by the permutation pi, with the coordinate k equal to x_{pi(k)}'
+    concept: transitive-function
+    volume: D9
+  - latex: 'W_{\not\subseteq J}[f]'
+    meaning: 'the Fourier weight of f on the sets S that are not subsets of J'
+    volume: D9
+  # D9 Boolean Functions, Chapter 8
+  - latex: '\operatorname{Inf}_i^{(p)}[.]'
+    meaning: 'the p-biased influence of the coordinate i on an up-set A, the mu_p-probability that i is pivotal for A, as \operatorname{Inf}_i^{(p)}[A]'
+    concept: p-biased-fourier-basis
+    volume: D9
+  - latex: '\mathbf{I}^{(p)}[.]'
+    meaning: 'the p-biased total influence of a set A, the sum of its p-biased influences, as \mathbf{I}^{(p)}[A]'
+    concept: p-biased-fourier-basis
+    volume: D9
+  - latex: '\operatorname{logit}(.)'
+    meaning: 'the logit ln(u/(1 - u)) of a number u in (0, 1), as \operatorname{logit}(u)'
     volume: D9
   # C17 Convex Analysis, Chapter 2
   - latex: '\operatorname{cl} .'

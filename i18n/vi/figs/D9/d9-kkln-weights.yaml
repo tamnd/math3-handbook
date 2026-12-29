@@ -1,0 +1,4 @@
+# The labels of figs/D9/d9-kkln-weights.py in Vietnamese.
+'$\text{weight}$': '$\text{trọng lượng}$'
+alt:
+  d9-kkln-weights: "Một biểu đồ cột với các cặp cột tại các bậc từ 1 đến 10. Các cột nhạt tăng từ 0.021 tại bậc 1 đến giá trị lớn nhất 0.048 tại bậc 2, rồi giảm gần về 0 ở bậc 8. Các cột đậm bằng cột nhạt tại bậc 1, bằng 0.016 tại bậc 2, và gần 0 từ bậc 4 trở đi."
