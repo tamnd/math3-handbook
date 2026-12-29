@@ -1,0 +1,12 @@
+key: carberywright2001
+type: article
+authors: [Anthony Carbery, James Wright]
+title: Distributional and L^q norm inequalities for polynomials over convex bodies in R^n
+journal: Mathematical Research Letters
+volume: 8
+number: 3
+year: 2001
+pages: 233-248
+doi: 10.4310/mrl.2001.v8.n3.a1
+open: true
+note: Bounds the measure of the set where a polynomial of degree k is small, for log-concave measures; the Gaussian case gives anticoncentration of order epsilon^(1/k).

@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi nhanh và nguyên lý bất định"
 source: content/D9-boolean-functions/01-fourier-expansion/07-wcub-transform.md
-source_hash: "6d6932c4"
+source_hash: "88b3bad9"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ trong đó $(u, w)$ là điểm có $j$ tọa độ đầu là $u$ và $n - j$ t
 
 Bây giờ cho $j \ge 1$, $S \subseteq [j-1]$ và $w \in \{-1, 1\}^{n-j}$. Tách $u \in \{-1, 1\}^j$ thành $(u', b)$ với $u' \in \{-1, 1\}^{j-1}$ và $b = u_j$. Khi đó $\chi_S(u) = \chi_S(u')$ và $\chi_{S \cup \{j\}}(u) = \chi_S(u') \, b$. Lấy tổng theo $u'$ trước, rồi theo $b \in \{1, -1\}$:
 
-$$ a_j(S, w) = a_{j-1}\big(S, (1, w)\big) + a_{j-1}\big(S, (-1, w)\big) , \qquad a_j(S \cup \{j\}, w) = a_{j-1}\big(S, (1, w)\big) - a_{j-1}\big(S, (-1, w)\big) . $$
+$$ \begin{aligned} a_j(S, w) &= a_{j-1}\big(S, (1, w)\big) + a_{j-1}\big(S, (-1, w)\big) , \\ a_j(S \cup \{j\}, w) &= a_{j-1}\big(S, (1, w)\big) - a_{j-1}\big(S, (-1, w)\big) . \end{aligned} $$
 
 Vậy lượt $j$ thực hiện một phép cộng và một phép trừ cho mỗi cặp $(S, w)$ với $S \subseteq [j-1]$ và $w \in \{-1, 1\}^{n-j}$. Có $2^{j-1} \cdot 2^{n-j} = 2^{n-1}$ cặp như vậy. $n$ lượt thực hiện $n 2^{n-1}$ phép cộng và $n 2^{n-1}$ phép trừ.
 :::
