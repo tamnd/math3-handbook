@@ -1438,6 +1438,8 @@ symbols:
         concept: wiener-hopf-factorization
       - scope: C17
         meaning: 'the support function of a set C, as \sigma_C'
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the map that adds the letter x to a reduced word and reduces, as \sigma_x'
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -3231,6 +3233,8 @@ symbols:
       - scope: G14/12-chow-groups
         meaning: 'the degree of a zero-cycle on a proper scheme over a field; for a subscheme of a projective space, the degree from its Hilbert polynomial'
         concept: degree-of-zero-cycle
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the degree of a map f of the circle type to itself, the winding number of the image of loop'
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -12157,6 +12161,8 @@ symbols:
     local:
       - scope: P5/05-source-coding
         meaning: 'the length of the code word of the letter x, as \ell_x'
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the loop of the bouquet W_A for an element a of A, as \ell_a'
   # N6 Measure, Chapter 11
   - latex: 'S^{n-1}'
     meaning: the unit sphere of R^n, the vectors of length 1
@@ -18847,6 +18853,9 @@ symbols:
   - latex: '\pi_{.}(.)'
     meaning: 'the homotopy classes of maps from the n-sphere to a space X, as \pi_n(X)'
     volume: G9
+    local:
+      - scope: F11
+        meaning: 'the k-th homotopy group of a pointed type, the set truncation of its k-fold loop type, as \pi_k(A, a)'
   # F9 Forcing, Chapter 1
   - latex: '\varphi^M'
     meaning: the relativization of a formula \varphi to a class M, with all quantifiers bounded by M
@@ -19268,6 +19277,9 @@ symbols:
     meaning: the short formula for the input x
     concept: cook-levin-theorem
     volume: D14
+    local:
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the equivalence from x = x to \mathbb{Z} at a point x of the circle type'
   - latex: 'U_A'
     meaning: the tally set for the set A, the words 1^{m(x)} for x in A
     concept: tally-set
@@ -21384,6 +21396,9 @@ symbols:
     meaning: 'the Christoffel function of a measure, the least square norm of a polynomial of a degree less than n with the value 1 at a point'
     concept: christoffel-function
     volume: N23
+    local:
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the path from \Omega^{n+1}(A, a) to \Omega(\Omega^n(A, a)) in the type of pointed types'
   - latex: 'w_\varepsilon'
     meaning: 'the weights x^{-\ln x} (1 + \varepsilon \sin(2\pi \ln x)) of Stieltjes, which have the same moments'
     volume: N23
@@ -22832,4 +22847,19 @@ symbols:
     volume: F11
   - latex: '\mathrm{conv}_p'
     meaning: 'the equivalence from paths over p in a family of paths to a path in the base'
+    volume: F11
+  # F11 Homotopy Type Theory, Chapter 8
+  - latex: '\mathrm{code}'
+    meaning: 'the universal cover of the circle type, the family over the circle with fiber Z and transport succ along loop'
+    concept: universal-cover-of-circle
+    volume: F11
+  - latex: '\mathrm{wind}(.)'
+    meaning: 'the winding number of a loop of the circle type'
+    concept: winding-number-of-loop
+    volume: F11
+  - latex: 'W_A'
+    meaning: 'the bouquet of circles on a type A, the coequalizer of two copies of the map from A to 1'
+    volume: F11
+  - latex: '\mathrm{Red}(.)'
+    meaning: 'the set of reduced words in the letters a^+ and a^- for a : A'
     volume: F11

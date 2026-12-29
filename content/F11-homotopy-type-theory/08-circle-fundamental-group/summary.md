@@ -15,7 +15,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\Omega^k(A, a)$ | the $k$-fold loop type of a pointed type | @sec:scir-homotopy-groups |
 | $\lambda_n(A, a)$ | the path from $\Omega^{n+1}(A, a)$ to $\Omega(\Omega^n(A, a))$ in the type of pointed types | @sec:scir-homotopy-groups |
 | $\pi_k(A, a)$ | the $k$-th homotopy group of a pointed type, the set truncation of $\Omega^k(A, a)$ | @sec:scir-homotopy-groups |
 | $p^z$ | the power of a loop $p$ to an integer $z$ | @sec:scir-homotopy-groups |
