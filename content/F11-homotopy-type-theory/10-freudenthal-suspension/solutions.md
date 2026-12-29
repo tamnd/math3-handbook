@@ -158,6 +158,22 @@ For an empty case, take $A := B := S^1$ with $n = m = 0$, the family $P := W_{\m
 The test `TestRanges` prints the ends $0, 2, 4, 6, 8, 10, 12$ for $n = 1, \dots, 7$. The places $(n, k)$ with $1 \le k \le 2n - 2$, $k \le 7$ and $n \le 5$ are $2$ for $n = 2$, $4$ for $n = 3$, $6$ for $n = 4$, and $7$ for $n = 5$, where $k = 8$ is cut off. There is none for $n = 1$. So there are $19$ places, and the test `TestStablePlaces` finds that the two groups agree at each of them. The test `TestChanges` lists the places where a stripe changes, and each of them has $k \ge 2n - 1$. All tests pass on our test machine.
 
 ```go file=examples/F11/stable/stable.go region=agree
+// StablePlaces returns the places (n, k) with 1 <= k <= 2n - 2 for which both pi_k(S^n) and pi_{k+1}(S^{n+1}) are
+// in the table, and reports whether the two groups have the same name at each of them.
+func StablePlaces() (places []Place, agree bool) {
+    agree = true
+    for n := 1; n < MaxN; n++ {
+        for k := 1; k <= RangeEnd(n) && k < MaxK; k++ {
+            places = append(places, Place{n, k})
+            a, _ := Group(n, k)
+            b, _ := Group(n+1, k+1)
+            if a != b {
+                agree = false
+            }
+        }
+    }
+    return places, agree
+}
 ```
 :::
 
