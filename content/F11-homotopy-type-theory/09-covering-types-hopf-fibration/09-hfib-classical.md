@@ -35,7 +35,7 @@ Volume G5 gives a second proof that $h$ is not homotopic to a constant map. It w
 
 ## Two more fibrations
 
-The construction of @sec:hfib-hopf-construction needs an H-space. The $3$-sphere carries one in topology, from the product of unit quaternions. Buchholtz and Rijke build this H-space on the type $S^3$ by a Cayley-Dickson construction, and get a family of $3$-spheres over $S^4$ with total space $S^7$ [@buchholtzrijke2018]. Buchholtz and Rijke also define the real projective spaces as types, by a family over $\mathbb{R}P^n$ with fiber $S^0$ and total space $S^n$ [@buchholtzrijke2017]. We state these results and do not prove them in this volume.
+The construction of @sec:hfib-hopf-construction needs an H-space. The $3$-sphere carries one in topology, from the product of unit quaternions. Buchholtz and Rijke build this H-space on the type $S^3$ by a Cayley-Dickson construction, and get a family of $3$-spheres over $S^4$ with total space $S^7$ [@buchholtzrijke2018]. Buchholtz and Rijke also define the real projective spaces as types, together with a family over $\mathbb{R}P^n$ of sets with two elements whose total space is $S^n$ [@buchholtzrijke2017]. We state these results and do not prove them in this volume.
 
 ## Coverings, compared
 

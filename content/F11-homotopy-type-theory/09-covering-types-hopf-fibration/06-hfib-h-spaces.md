@@ -10,7 +10,7 @@ $$ l : \prod_{a : A} \mu(e, a) = a, \qquad r : \prod_{a : A} \mu(a, e) = a . $$
 We call $\mu$ the product and $e$ the unit. For $a : A$ the left translation is $\mu(a, -) : A \to A$ and the right translation is $\mu(-, a) : A \to A$.
 :::
 
-This is the definition of §8.5 of the book [@hottbook2013]. There are no laws for associativity or inverses, and no condition that links $l(e)$ with $r(e)$. Three examples follow.
+This is the definition in Section 8.5 of the book of 2013 [@hottbook2013]. There are no laws for associativity or inverses, and no condition that links $l(e)$ with $r(e)$. Three examples follow.
 
 1. The type $\mathbf{2}$ with the exclusive or and the unit $0_{\mathbf{2}}$ is an H-space. Each translation is the identity or the exchange, so it is an equivalence.
 2. The type $\mathbf{2}$ with the operation "and" and the unit $1_{\mathbf{2}}$ is an H-space. The translation by $0_{\mathbf{2}}$ is constant, so it is not an equivalence (@exr:hfib-and).
