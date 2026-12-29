@@ -10,7 +10,7 @@ Stanley found the link to linear extensions in 1981 [@stanley1981]. In the same 
 
 ## Where it goes
 
-Mathlib has `Matrix.permanent`, `Matrix.PosDef` and quadratic forms, but no mixed volumes, no mixed discriminants and no Perron-Frobenius theorem. So the only Lean tie of this chapter is @exr:alfe-lean-reversed.
+Mathlib has `Matrix.permanent`, `Matrix.PosDef`, quadratic forms and the type `LinearExtension` of a partial order, but no mixed volumes, no mixed discriminants and no Perron-Frobenius theorem. So the only Lean tie of this chapter is @exr:alfe-lean-reversed.
 
 The volume on matroids treats the log-concavity of the numbers of independent sets, which also has its roots in Stanley's paper. The volume on combinatorial Hodge theory treats Lorentzian polynomials, a common frame for this chapter and those results. The Hodge index theorem for algebraic surfaces is a cousin of @lem:alfe-hyperbolic: there the intersection form on curves has one positive direction. Brauner and Ortega-Moreno extend the inequality to the case where one body is replaced by a function whose Hessian satisfies a balance condition [@brauner2026]. Their paper is a preprint, and it was not refereed when we read it.
 
