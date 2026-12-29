@@ -4,7 +4,7 @@ title: The difference body
 
 ## An upper bound
 
-Let $K$ be a convex body in $\mathbb{R}^n$. Its **difference body** is $K - K = K + (-K) = \{ y - y' : y, y' \in K \}$. It is a convex body, and it is symmetric about $0$. By the inequality, $\operatorname{vol}(K - K)^{1/n} \ge 2 \operatorname{vol}(K)^{1/n}$, so $\operatorname{vol}(K - K) \ge 2^n \operatorname{vol}(K)$. @exr:brmk-difference-lower shows that equality holds exactly for bodies with a centre of symmetry. The inequality of Rogers and Shephard gives an upper bound.
+Let $K$ be a convex body in $\mathbb{R}^n$. Its **difference body** is $K - K = K + (-K) = \{ y - y' : y, y' \in K \}$. It is a convex body, and it is symmetric about $0$. By the inequality, $\operatorname{vol}(K - K)^{1/n} \ge 2 \operatorname{vol}(K)^{1/n}$, so $\operatorname{vol}(K - K) \ge 2^n \operatorname{vol}(K)$. @exr:brmk-difference-lower shows that, for a body with interior points, equality holds exactly when $K$ has a centre of symmetry. The inequality of Rogers and Shephard gives an upper bound.
 
 ::: example ex:brmk-triangle-difference (A triangle and a tetrahedron)
 For the triangle $T = \operatorname{conv}\{0, e_1, e_2\}$, @ex:cbod-triangle-hexagon shows that $T - T$ is a hexagon with the area $3 = 6 \operatorname{vol}(T)$. For the square $Q = [0, 1]^2$ we get $Q - Q = [-1, 1]^2$ and the factor $4$. For the tetrahedron $\operatorname{conv}\{0, e_1, e_2, e_3\}$ a grid count of $T - T$ in the Go package gives the factor $20$ to within $0.1$. The factors $6 = \binom{4}{2}$ and $20 = \binom{6}{3}$ are binomial numbers.
@@ -36,7 +36,7 @@ $$ \int f(x) \, dx = \int \mathbf{1}_K(y) \operatorname{vol}(y - K) \, dy = V^2 
 
 *Step 4.* Let $0 \le \tau < V$ and $s(\tau) = 1 - (\tau/V)^{1/n}$. For $s < s(\tau)$ step 2 gives $f > \tau$ on $sD$, and $\operatorname{vol}(sD) = s^n \operatorname{vol}(D)$ by @prop:omeas-dilation. So the set $\{ f > \tau \}$ contains $sD$ for each $s < s(\tau)$, and its volume is at least $s^n \operatorname{vol}(D)$ for each such $s$, so at least $s(\tau)^n \operatorname{vol}(D)$. The boundary of $s(\tau) D$ is not needed. Step 3 shows that $f$ is measurable. The layer cake formula (@prop:fub-layer-cake) and the substitution $\tau = V \sigma^n$ give
 $$ \int f \ge \int_0^V \big( 1 - (\tau/V)^{1/n} \big)^n \operatorname{vol}(D) \, d\tau = n V \operatorname{vol}(D) \int_0^1 (1 - \sigma)^n \sigma^{n-1} \, d\sigma . $$
-For integers $p, q \ge 0$ put $J(p, q) = \int_0^1 \sigma^p (1 - \sigma)^q \, d\sigma$. Integration by parts gives $J(p, q) = \frac{q}{p + 1} J(p + 1, q - 1)$ for $q \ge 1$, and $J(p + q, 0) = \frac{1}{p + q + 1}$. So $J(p, q) = \frac{p! \, q!}{(p + q + 1)!}$, and $n J(n - 1, n) = \frac{n! \, n!}{(2n)!}$. With step 3,
+For integers $p, q \ge 0$ put $J(p, q) = \int_0^1 \sigma^p (1 - \sigma)^q \, d\sigma$. Integration by parts (@thm:integration-by-parts) gives $J(p, q) = \frac{q}{p + 1} J(p + 1, q - 1)$ for $q \ge 1$, and $J(p + q, 0) = \frac{1}{p + q + 1}$. So $J(p, q) = \frac{p! \, q!}{(p + q + 1)!}$, and $n J(n - 1, n) = \frac{n! \, n!}{(2n)!}$. With step 3,
 $$ V^2 = \int f \ge V \operatorname{vol}(D) \binom{2n}{n}^{-1} . $$
 Divide by $V$.
 :::

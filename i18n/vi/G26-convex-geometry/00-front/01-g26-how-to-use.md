@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/G26-convex-geometry/00-front/01-g26-how-to-use.md
-source_hash: "67037006"
+source_hash: "fb44585d"
 translator: agent
 reviewed_by: ""
 ---
@@ -129,7 +129,7 @@ Phần IV, Chương 9 đến 12, có bốn chủ đề dùng đến các phần 
 
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các định nghĩa và chứng minh trong các mục của nó dùng đến, và chương trình của @fig:g26-chapter-graph kiểm tra điều này theo từng mục. Mọi mục đều có thể dùng các ký hiệu của Mục 1.2. Mục đầu tiên của mỗi chương là câu hỏi mở đầu của nó, và nó ngắn, nên hãy đọc cả mục đó.
 
-- Cột mốc: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7 và 3.2 đến 3.7. Sau đó đọc Mục 4.2 đến 4.4, 5.2 đến 5.5, 6.2 đến 6.4, 6.7 và 7.2 đến 7.5.
+- Cột mốc: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7 và 3.2 đến 3.7. Sau đó đọc Mục 4.2 đến 4.4, 5.2 đến 5.5, 6.2 đến 6.4, 6.6, 6.7 và 7.2 đến 7.5.
 - Các định lý Helly và Tverberg: Mục 1.1 đến 1.6 và 1.8.
 - Đa diện lồi và các mặt của chúng: Mục 1.2, 1.3, 1.6, 1.7, 3.2 đến 3.5 và 4.2 đến 4.9.
 - Bất đẳng thức đẳng chu: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7 và 3.2 đến 3.6. Sau đó đọc Mục 5.2 đến 5.5, 6.2 đến 6.4, 6.6, 6.7 và 8.2 đến 8.5.
@@ -137,5 +137,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Các vật thể cực: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7 và 3.2 đến 3.6. Sau đó đọc Mục 5.2 đến 5.5, 6.2 đến 6.4, 6.6, 6.7, 8.2, 8.4, 9.2 và 10.2 đến 10.6.
 - Bài toán Minkowski và các bóng: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7, 3.2 đến 3.6 và 3.8. Sau đó đọc Mục 5.2 đến 5.5, 6.2 đến 6.4, 6.6 đến 6.8, 8.2 và 11.2 đến 11.7.
 - Bài toán thứ ba của Hilbert: Mục 1.2, 1.3, 1.6, 1.7, 3.2 đến 3.4 và 12.3.
-- Định lý Hadwiger: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7, 3.2 đến 3.6 và 3.8. Sau đó đọc Mục 5.2 đến 5.5, 6.2 đến 6.4, 6.7, 11.6 và 12.2 đến 12.7.
+- Định lý Hadwiger: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7, 3.2 đến 3.6 và 3.8. Sau đó đọc Mục 5.2 đến 5.5, 6.2 đến 6.4, 6.6, 6.7, 11.6 và 12.2 đến 12.7.
 - Một khóa học một học kỳ: Mục 1.1 đến 1.7, 2.2 đến 2.7, 3.2 đến 3.7 và 4.2 đến 4.4. Sau đó đọc Mục 5.2 đến 5.5, 6.2 đến 6.4, 6.6, 6.7, 7.2 đến 7.5, 8.2 và 8.3.

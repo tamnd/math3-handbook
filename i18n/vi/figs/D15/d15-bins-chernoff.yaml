@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-bins-chernoff.py in Vietnamese.
+alt:
+  d15-bins-chernoff: "Đồ thị log10 của các xác suất đuôi theo số mặt ngửa a, từ 50 đến 100, với 100 đồng xu cân đối. Đường liền nét của đuôi chính xác giảm nhanh nhất, xuống khoảng trừ 30 tại 100 mặt ngửa. Đường chấm gạch của Hoeffding giảm xuống khoảng trừ 22. Đường gạch của cận Chernoff giảm xuống khoảng trừ 8.4, và đường chấm của dạng có delta bình phương chia cho 3 nằm ngay trên nó và kết thúc gần trừ 7.2. Một đường mảnh thẳng đứng đánh dấu 75 mặt ngửa. Một chú giải ở góc dưới bên trái ghi tên bốn đường."

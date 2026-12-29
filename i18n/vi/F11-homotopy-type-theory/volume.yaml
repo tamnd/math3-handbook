@@ -1,0 +1,17 @@
+code: F11
+title: Lý thuyết kiểu đồng luân
+slug: homotopy-type-theory
+level: graduate
+budget: 450
+prerequisites: [F7, G5]
+lean_lib: F11
+chapters:
+  - 01-martin-lof-type-theory
+  - 02-paths-and-groupoid-laws
+  - 03-equivalences-and-contractible-types
+  - 04-univalence-and-function-extensionality
+  - 05-n-types-hierarchy
+source: content/F11-homotopy-type-theory/volume.yaml
+source_hash: "ac8b7f83"
+translator: agent
+reviewed_by: ""

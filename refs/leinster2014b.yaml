@@ -1,0 +1,13 @@
+key: leinster2014b
+type: article
+authors: [Tom Leinster]
+title: Rethinking set theory
+journal: The American Mathematical Monthly
+volume: 121
+number: 5
+pages: 403-415
+year: 2014
+doi: 10.4169/amer.math.monthly.121.05.403
+url: https://arxiv.org/abs/1212.6543
+open: true
+note: States Lawvere's elementary theory of the category of sets as ten informal axioms about sets and functions, and compares it with the set theory of Zermelo and Fraenkel.

@@ -110,10 +110,10 @@ def cutfig(a, b, s):
     b.label((1.68, 0.5), "B^+", pos="center")
     s.view(-0.4, 5.4, -0.7, 5.2)
     for box in SL:
-        s.region(rect(box), color="muted")
+        s.region(rect(box), color="muted", edge="ink")
     for box in SH:
-        s.region(rect(box), color="accent")
+        s.region(rect(box), color="accent", edge="accent")
     s.segment((C + D, -0.3), (C + D, 5.1), dash="dashed")
     s.label((C + D, -0.3), "x = c + d", pos="below")
-    s.label((1.1, 1.5), "A^- + B^-", pos="center", halo=True)
-    s.label((3.6, 1.5), "A^+ + B^+", pos="center", halo=True)
+    s.label((1.1, 0.35), "A^- + B^-", pos="center", halo=True)
+    s.label((3.75, 1.0), "A^+ + B^+", pos="center", halo=True)

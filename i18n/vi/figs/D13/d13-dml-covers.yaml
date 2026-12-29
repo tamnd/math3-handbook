@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-dml-covers.py in Vietnamese.
+alt:
+  d13-dml-covers: "Hai biểu đồ. Bên trái: bốn chấm, x giao y ở dưới cùng, x ở bên trái, y ở bên phải và x hội y ở trên cùng. Một đường đôi nối x giao y với x, và một đường đôi nối y với x hội y. Hai cạnh kia là nét đứt. Bên phải: một cái thang có hai thanh dọc. Thanh bên trái đi lên từ y_0, bằng x giao y, đến y_3, bằng y. Thanh bên phải đi lên từ x_0, bằng x, đến x_3, bằng x hội y, cao hơn một bậc. Mỗi bậc thang từ y_i lên x_i là một đường đôi."

@@ -54,7 +54,8 @@ ALT = ("Two panels. Left: a tetrahedron in space with two horizontal edges, one 
        "at the top along the y-direction, cut by three horizontal planes; the sections are rectangles, wide near the "
        "bottom, square in the middle and tall near the top. Right: the wide rectangle of width three quarters and "
        "height one quarter, the tall rectangle of width one quarter and height three quarters, and the square of side "
-       "one half drawn on them; the square is half of the sum of the two rectangles.")
+       "one half drawn on them with a tint and a dashed outline, so that the outlines of both rectangles show "
+       "through; the square is half of the sum of the two rectangles.")
 
 
 @figure("g26-brmk-sections", size=(FULL, 2.6), panels=2, share=False, ratios=(1.2, 1.0), view=(-50.0, 18.0), alt=ALT)
@@ -68,9 +69,10 @@ def sections(a, b):
         a.label((1.0 - s, s, s), name, pos="right", gap=4, size="footnotesize")
     a.label(R, "T", pos="above", gap=4)
     b.view(-0.15, 0.95, -0.15, 0.9)
-    b.region(rect(lo), color="muted", edge="ink")
-    b.region(rect(hi), color="muted", edge="ink")
-    b.region(rect(mid), color="accent", edge="accent")
+    b.region(rect(mid), color="accent")
+    b.polygon(rect(lo), color="ink")
+    b.polygon(rect(hi), color="ink")
+    b.polygon(rect(mid), color="accent", dash="dashed")
     b.label((0.62, 0.125), r"T(\tfrac14)", pos="center", size="footnotesize")
     b.label((0.125, 0.66), r"T(\tfrac34)", pos="center", size="footnotesize")
     b.label((0.36, 0.38), r"T(\tfrac12)", pos="center", size="footnotesize", halo=True)

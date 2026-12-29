@@ -1,0 +1,11 @@
+key: mitzenmacherupfal2017
+type: book
+authors: [Michael Mitzenmacher, Eli Upfal]
+title: "Probability and Computing: Randomization and Probabilistic Techniques in Algorithms and Data Analysis"
+edition: 2
+publisher: Cambridge University Press
+year: 2017
+isbn: 978-1-107-15488-9
+url: https://www.cambridge.org/9781107154889
+open: false
+note: A textbook of probability for algorithms, from Chernoff bounds and balls in bins to hashing, streams and Markov chains. Crossref has a DOI only for the first edition of 2005, 10.1017/cbo9780511813603.

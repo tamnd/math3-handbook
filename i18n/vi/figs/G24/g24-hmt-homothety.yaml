@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-hmt-homothety.py in Vietnamese.
+'(a)~the factors $2$ and $-\tfrac12$': '(a)~các tỉ số $2$ và $-\tfrac12$'
+'(b)~parallel sides': '(b)~các cạnh song song'
+alt:
+  g24-hmt-homothety: 'Hai hình. (a) Một điểm O và một tam giác nhỏ ABC ở bên phải nó. Tam giác A''B''C'', cách O xa gấp đôi, có các cạnh song song với các cạnh của ABC và dài gấp đôi. Tam giác A''''B''''C'''' nằm ở phía bên kia của O, có kích thước bằng một nửa và bị quay nửa vòng. Các đường nét đứt từ O đi qua mỗi đỉnh và hai ảnh của nó. (b) Một tam giác ABC và một tam giác nhỏ hơn A''B''C'' có các cạnh song song, bị quay nửa vòng. Các đường thẳng AA'', BB'' và CC'' cắt nhau tại một điểm O nằm giữa hai tam giác.'

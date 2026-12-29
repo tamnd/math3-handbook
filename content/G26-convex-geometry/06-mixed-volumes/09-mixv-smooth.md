@@ -58,6 +58,20 @@ The two polynomials agree on an open set and have symmetric coefficients, so the
 
 Step 3 uses @eq:mixv-smooth for every body $L$, and not only the volume formula of part 2. Part 3 with $K_2 = \dots = K_{n-1} = B$ and $n = 3$ gives the density $D(H_K, I) = \frac{1}{2} \operatorname{tr} H_K$ for $S(K, B, \cdot)$.
 
+::: example ex:mixv-ellipse (The area of an ellipse)
+Let $a, b > 0$, let $A = \operatorname{diag}(a, b)$, and let $E = A(B)$, the ellipse with the half axes $a$ and $b$ on the coordinate axes. Since $A$ is symmetric, $h_E(x) = \max_{|y| \le 1} \langle Ay, x \rangle = \max_{|y| \le 1} \langle y, Ax \rangle = |Ax|$. So
+$$ h_E(x) = (a^2 x_1^2 + b^2 x_2^2)^{1/2} , \qquad \nabla h_E(x) = \frac{A^2 x}{|Ax|} , \qquad D^2 h_E(x) = \frac{A^2}{|Ax|} - \frac{(A^2 x)(A^2 x)^{\mathsf T}}{|Ax|^3} . $$
+The expression under the root is positive for $x \ne 0$, so $h_E$ is of class $C^\infty$ on $\mathbb{R}^2 \setminus \{0\}$, and @thm:mixv-smooth applies.
+
+Let $u = (c, s) = (\cos\theta, \sin\theta)$ and $u' = (-s, c)$. Then $g(\theta) = |Au| = (a^2 c^2 + b^2 s^2)^{1/2}$, $|Au'|^2 = a^2 s^2 + b^2 c^2$ and $\langle A^2 u, u' \rangle = (b^2 - a^2) sc$. By the paragraph after @thm:mixv-smooth, $\det H_E(u) = g + g'' = \langle D^2 h_E(u) u', u' \rangle$, so
+$$ g^3 \det H_E(u) = (a^2 s^2 + b^2 c^2)(a^2 c^2 + b^2 s^2) - (b^2 - a^2)^2 s^2 c^2 = a^2 b^2 (s^4 + 2 s^2 c^2 + c^4) = a^2 b^2 . $$
+Part 2 of @thm:mixv-smooth then gives
+$$ \operatorname{area}(E) = \frac{1}{2} \int_0^{2\pi} g \, \frac{a^2 b^2}{g^3} \, d\theta = \frac{a^2 b^2}{2} \int_0^{2\pi} \frac{d\theta}{a^2 \cos^2\theta + b^2 \sin^2\theta} . $$
+To find the last integral, let $F = A^{-1}(B) = \{x : |Ax| \le 1\}$. A point $r u$ with $r > 0$ lies in $F$ exactly when $r \le 1/g(\theta)$. So @thm:cvar-polar, applied to the indicator function of $F$, gives $\operatorname{area}(F) = \int_0^{2\pi} \int_0^{1/g} r \, dr \, d\theta = \frac{1}{2} \int_0^{2\pi} g^{-2} \, d\theta$. By @thm:cvar-linear, $\operatorname{area}(F) = \pi / (ab)$. So the integral is $2\pi/(ab)$, and $\operatorname{area}(E) = \pi ab$.
+
+This is also $|\det A| \operatorname{area}(B)$, the value that @thm:cvar-linear gives for $E$. So the example checks part 2 of @thm:mixv-smooth; it is not a new way to find the area. The density $\det H_E = a^2 b^2 / g^3$ is not constant, so $S_E$ is not a multiple of $\sigma$, unless $a = b$.
+:::
+
 ::: check chk:mixv-smooth
 
 1. Compute $D(A_1, A_2)$ for $A_1 = \operatorname{diag}(1, 2)$ and $A_2 = \operatorname{diag}(3, 5)$ with the formula of alternating sums.

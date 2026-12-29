@@ -86,8 +86,9 @@ for tau in TAUS:
 
 ALT = ("Three panels. Left: a triangle K with three horizontal chords that cut off one quarter, one half and three "
        "quarters of its area from below. Middle: a pentagon L of the same area with its three chords of the same "
-       "kind. Right: the body M, half of the sum of K and L, with three horizontal lines at the mean heights; on each "
-       "line a thick chord, half of the sum of the two matched chords, lies inside M.")
+       "kind. Right: the body M, half of the sum of K and L. At each of the three mean heights a thick chord, half of "
+       "the sum of the two matched chords, lies in the chord of M at that height; where the chord of M is longer, the "
+       "rest of it is drawn dashed, as at the lowest height.")
 
 
 @figure("g26-brmk-match", size=(FULL, 2.3), panels=3, cols=3, alt=ALT)
@@ -104,5 +105,5 @@ def matchfig(a, b, c):
         c.segment((inner[0], m), (inner[1], m), color="accent", width=1.4)
     tau, k, l, m, ck, cl, inner = LEVELS[1]
     a.label((ck[1], k), r"k(\tfrac12)", pos="right", size="footnotesize")
-    b.label((cl[1], l), r"l(\tfrac12)", pos="right", size="footnotesize")
-    c.label((chord(M0, m)[1], m), r"m(\tfrac12)", pos="right", size="footnotesize")
+    b.label((cl[1], l), r"l(\tfrac12)", pos="right", gap=7, size="footnotesize")
+    c.label((chord(M0, m)[1], m), r"m(\tfrac12)", pos="right", gap=7, size="footnotesize")

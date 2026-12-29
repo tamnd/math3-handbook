@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.44pt" height="178.84pt" viewBox="0 0 337.44 178.84">
 <!-- figure g26-brmk-sections from figs/G26/g26-brmk-sections.py, function sections; fig:brmk-sections -->
-<metadata id="m3-figure">{"name": "g26-brmk-sections", "source": "figs/G26/g26-brmk-sections.py", "function": "sections", "labels": ["fig:brmk-sections"], "sha256": "48e0086300bc4f9a4a70d5f07f6bfa1bff530bb4a3b25167c895cc6b39776d6a", "alt": "Two panels. Left: a tetrahedron in space with two horizontal edges, one at the bottom along the x-axis and one at the top along the y-direction, cut by three horizontal planes; the sections are rectangles, wide near the bottom, square in the middle and tall near the top. Right: the wide rectangle of width three quarters and height one quarter, the tall rectangle of width one quarter and height three quarters, and the square of side one half drawn on them; the square is half of the sum of the two rectangles."}</metadata>
+<metadata id="m3-figure">{"name": "g26-brmk-sections", "source": "figs/G26/g26-brmk-sections.py", "function": "sections", "labels": ["fig:brmk-sections"], "sha256": "700956e1927d55a3ce1b16c2db635b6a1e86700d379c02fc93994bdb088da136", "alt": "Two panels. Left: a tetrahedron in space with two horizontal edges, one at the bottom along the x-axis and one at the top along the y-direction, cut by three horizontal planes; the sections are rectangles, wide near the bottom, square in the middle and tall near the top. Right: the wide rectangle of width three quarters and height one quarter, the tall rectangle of width one quarter and height three quarters, and the square of side one half drawn on them with a tint and a dashed outline, so that the outlines of both rectangles show through; the square is half of the sum of the two rectangles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -158,9 +158,10 @@
 <use xlink:href="#glyph-3-1" x="55.552" y="171.484"/>
 <use xlink:href="#glyph-3-2" x="59.643" y="171.484"/>
 </g>
-<path fill="#e9eaec" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 240.61 -134.62 L 348.52 -134.62 L 348.52 -98.65 L 240.61 -98.65 Z M 240.61 -134.62 " transform="matrix(0.998, 0, 0, -0.998, -42.341, -2.475)"/>
-<path fill="#e9eaec" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 240.61 -134.62 L 276.58 -134.62 L 276.58 -26.7 L 240.61 -26.7 Z M 240.61 -134.62 " transform="matrix(0.998, 0, 0, -0.998, -42.341, -2.475)"/>
-<path fill="#e9efdf" stroke-width="0.797" stroke="#6e962c" stroke-miterlimit="10" d="M 240.61 -134.62 L 312.55 -134.62 L 312.55 -62.67 L 240.61 -62.67 Z M 240.61 -134.62 " transform="matrix(0.998, 0, 0, -0.998, -42.341, -2.475)"/>
+<path fill="#e9efdf" d="M 197.87 131.92 L 269.69 131.92 L 269.69 60.09 L 197.87 60.09 Z M 197.87 131.92 "/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 240.61 -134.62 L 348.52 -134.62 L 348.52 -98.65 L 240.61 -98.65 Z M 240.61 -134.62 " transform="matrix(0.998, 0, 0, -0.998, -42.341, -2.475)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 240.61 -134.62 L 276.58 -134.62 L 276.58 -26.7 L 240.61 -26.7 Z M 240.61 -134.62 " transform="matrix(0.998, 0, 0, -0.998, -42.341, -2.475)"/>
+<path fill="none" stroke-width="0.797" stroke="#6e962c" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 240.61 -134.62 L 312.55 -134.62 L 312.55 -62.67 L 240.61 -62.67 Z M 240.61 -134.62 " transform="matrix(0.998, 0, 0, -0.998, -42.341, -2.475)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 240.61 -134.62 L 370.09 -134.62 " transform="matrix(0.998, 0, 0, -0.998, -42.341, -2.475)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 240.61 -134.62 L 240.61 -12.3 " transform="matrix(0.998, 0, 0, -0.998, -42.341, -2.475)"/>
 <g fill="#1f2328">

@@ -1,0 +1,12 @@
+key: boltedaniilidislewis2007
+type: article
+authors: [Jérôme Bolte, Aris Daniilidis, Adrian Lewis]
+title: The Łojasiewicz inequality for nonsmooth subanalytic functions with applications to subgradient dynamical systems
+journal: SIAM Journal on Optimization
+volume: 17
+number: 4
+year: 2007
+pages: 1205-1223
+doi: 10.1137/050644641
+open: false
+note: Extends the inequality of Łojasiewicz to nonsmooth subanalytic functions, with limiting subgradients in place of the gradient.

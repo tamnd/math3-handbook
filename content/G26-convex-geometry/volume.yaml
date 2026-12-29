@@ -9,6 +9,12 @@ chapters:
   - 01-helly
   - 02-convex-bodies
   - 03-polytopes
+  - 04-face-numbers
   - 05-brunn-minkowski
   - 06-mixed-volumes
+  - 07-alexandrov-fenchel
   - 08-isoperimetric
+  - 09-john-ellipsoid
+  - 10-polar-bodies
+  - 11-minkowski-problem
+  - 12-valuations

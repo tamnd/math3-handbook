@@ -1,0 +1,7 @@
+# The labels of figs/F10/f10-lawt-three-forms.py in Vietnamese.
+'$\text{operators } j$': '$\text{các toán tử } j$'
+'$\text{universal closures}$': '$\text{các bao đóng phổ dụng}$'
+'$\text{dense truth values } J$': '$\text{các giá trị chân lý trù mật } J$'
+'8 operators on the chain': '$8$ toán tử trên xích'
+alt:
+  f10-lawt-three-forms: "Ba nhãn tại ba đỉnh của một tam giác: các toán tử j ở trên cùng, các bao đóng phổ dụng ở góc dưới bên phải, và các giá trị chân lý trù mật J ở góc dưới bên trái. Một mũi tên đi từ các toán tử đến các bao đóng với quy tắc chi của bao đóng của A bằng j chi A, một mũi tên đi từ các bao đóng đến J với quy tắc J là bao đóng của top, và một mũi tên đi từ J trở lại các toán tử với quy tắc j bằng chi J."

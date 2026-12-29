@@ -80,3 +80,41 @@ func TestMeanWidthTetrahedron(t *testing.T) {
 	}
 	near(t, "w(cube) = 3/2", MeanWidth(cube, 1000), 1.5, 1e-4)
 }
+
+// Section 6.8: the mean shadow of the unit cube is 3/2, and the mean shadow
+// of a convex body in space is a quarter of its surface area.
+func TestMeanShadow(t *testing.T) {
+	var cube []Facet
+	for i := 0; i < 3; i++ {
+		for _, s := range []float64{-1, 1} {
+			var n [3]float64
+			n[i] = s
+			cube = append(cube, Facet{1, n})
+		}
+	}
+	near(t, "mean shadow of the cube", MeanShadow(cube, 1000), 1.5, 1e-4)
+	// The regular tetrahedron with edge 1: the facet opposite v has the normal -v/|v|.
+	s := 1 / (2 * math.Sqrt2)
+	tet := [][3]float64{{s, s, s}, {s, -s, -s}, {-s, s, -s}, {-s, -s, s}}
+	var facets []Facet
+	for _, v := range tet {
+		r := math.Sqrt(v[0]*v[0] + v[1]*v[1] + v[2]*v[2])
+		facets = append(facets, Facet{math.Sqrt(3) / 4, [3]float64{-v[0] / r, -v[1] / r, -v[2] / r}})
+	}
+	near(t, "mean shadow of the tetrahedron", MeanShadow(facets, 1000), math.Sqrt(3)/4, 1e-4)
+}
+
+// Example ex:mixv-bernstein and exercise exr:mixv-two-equations: Newton's
+// method finds as many zeros in (C*)^2 as the bound 2V(P1, P2).
+func TestZeros(t *testing.T) {
+	p := Poly{{1, 1, 1}, {-6, 0, 0}}
+	q := Poly{{1, 1, 1}, {1, 1, 0}, {1, 0, 1}, {-11, 0, 0}}
+	z := Zeros(p, q)
+	near(t, "zeros of xy - 6, xy + x + y - 11", float64(len(z)), 2, 0)
+	for _, w := range z {
+		near(t, "x + y at a zero", real(w[0]+w[1]), 5, 1e-9)
+	}
+	p = Poly{{1, 2, 1}, {-4, 0, 0}}
+	q = Poly{{1, 1, 2}, {1, 1, 1}, {-4, 0, 0}}
+	near(t, "zeros of x^2 y - 4, x y^2 + x y - 4", float64(len(Zeros(p, q))), 3, 0)
+}

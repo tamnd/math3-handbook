@@ -213,7 +213,7 @@ Let $p > 1/n$, $0 \le \varepsilon < 1$, $Q = [0, 1]^n$, $K = \varepsilon Q$ and 
 Let $[a, b]$ be the interval of the heights of $K$, so $b - a = h_K(u) + h_K(-u) = w$. By @eq:brmk-cavalieri, $\operatorname{vol}(K) = \int_a^b v \le M w$. The section at the height $s$, moved by $-su$, lies in $K | u^\perp$, so $M \le \operatorname{vol}_{n-1}(K | u^\perp)$.
 
 By @thm:brmk-sections the function $v$ is continuous on $[a, b]$, so $v(s_0) = M$ for some $s_0 \in [a, b]$. The concave function $r = v^{1/(n-1)}$ satisfies $r \ge 0$. On $[a, s_0]$ it lies above the chord from $(a, r(a))$ to $(s_0, r(s_0))$, and so $r(s) \ge \frac{s - a}{s_0 - a} M^{1/(n-1)}$ there. In the same way $r(s) \ge \frac{b - s}{b - s_0} M^{1/(n-1)}$ on $[s_0, b]$. So
-$$ \operatorname{vol}(K) \ge M \int_a^{s_0} \Big( \frac{s - a}{s_0 - a} \Big)^{n-1} ds + M \int_{s_0}^b \Big( \frac{b - s}{b - s_0} \Big)^{n-1} ds = \frac{M (s_0 - a)}{n} + \frac{M (b - s_0)}{n} = \frac{M w}{n} , $$
+$$ \begin{aligned} \operatorname{vol}(K) &\ge M \int_a^{s_0} \Big( \frac{s - a}{s_0 - a} \Big)^{n-1} ds + M \int_{s_0}^b \Big( \frac{b - s}{b - s_0} \Big)^{n-1} ds \\ &= \frac{M (s_0 - a)}{n} + \frac{M (b - s_0)}{n} = \frac{M w}{n} , \end{aligned} $$
 where an integral over an interval of length $0$ is $0$.
 
 A cylinder $F \times [0, w]$ over an $(n - 1)$-dimensional convex body $F$ has $v = \operatorname{vol}_{n-1}(F) = M$ on $[0, w]$, so $\operatorname{vol}(K) = M w$. The cone of @exr:brmk-grunbaum-cones has $v(s) = M ((b - s)/w)^{n-1}$, so $\operatorname{vol}(K) = M w / n$.
@@ -233,7 +233,7 @@ Let $0 \le \tau < V$ and $s(\tau) = 1 - (\tau/V)^{1/n}$. Then $\{ f > \tau \} = 
 Step 2 of the proof gives $f \ge g$. The set $\{ g > \tau \}$ is $\{ q < s(\tau) \}$, the increasing union of the sets $sD$ with $s < s(\tau)$. So the computation of part 1 gives $\int g = V \operatorname{vol}(D) \binom{2n}{n}^{-1}$. Under equality this is $V^2 = \int f$ by step 3. So $f - g \ge 0$ has the integral $0$, and $f = g$ almost everywhere. On the interior of $D$ the function $f^{1/n}$ is concave by step 1, so $f$ is continuous there by @thm:cbod-lipschitz, and so is $g$. Two continuous functions that agree almost everywhere on an open set agree everywhere on it, since a point where they differ has a neighbourhood where they differ. So $f = g$ on the interior of $D$.
 
 Let $x$ be an interior point of $D$ and $s = q(x)$. Then $(1 + \delta)x \in D$ for some $\delta > 0$, so $s < 1$, and $K' = K \cap (K + x)$ has the volume $V(1 - s)^n > 0$. So the convex body $K'$ has interior points. For $0 < \theta < 1$, step 1 with the points $0$ and $x$ gives $(1 - \theta) K + \theta K' \subseteq K \cap (K + \theta x)$, and $q(\theta x) = \theta s$. Form 2 of @cor:brmk-measurable gives
-$$ (1 - \theta s) V^{1/n} = (1 - \theta) V^{1/n} + \theta (1 - s) V^{1/n} \le \operatorname{vol}\big( (1 - \theta) K + \theta K' \big)^{1/n} \le f(\theta x)^{1/n} = (1 - \theta s) V^{1/n} . $$
+$$ \begin{aligned} (1 - \theta s) V^{1/n} &= (1 - \theta) V^{1/n} + \theta (1 - s) V^{1/n} \\ &\le \operatorname{vol}\big( (1 - \theta) K + \theta K' \big)^{1/n} \le f(\theta x)^{1/n} = (1 - \theta s) V^{1/n} . \end{aligned} $$
 So equality holds in form 2, and @thm:brmk-equality gives $K' = \lambda K + z$ with $\lambda > 0$. The volumes give $\lambda = 1 - s$.
 
 The step from part 2 to "$K$ is a simplex" is not taken here.
@@ -270,7 +270,7 @@ The step from part 2 to "$K$ is a simplex" is not taken here.
 ::: answer chk:brmk-content
 
 1. $K + sL = [0, 1 + s] \times [0, 1]$, with area $1 + s$. So $D(K, L) = 1$, while @eq:brmk-first gives only $D(K, L) \ge 2 \cdot 1 \cdot 0 = 0$.
-2. $A + sB = sB$, so the quotient is $\kappa_n s^{n-1}$. For $n \ge 2$ it tends to $0$, so $\mathcal{M}(A) = 0$. For $n = 1$ it is $\kappa_1 = 2$, the number of end points.
+2. $A + sB = sB$, so the quotient is $\kappa_n s^{n-1}$. For $n \ge 2$ it tends to $0$, so $\mathcal{M}(A) = 0$. For $n = 1$ it is $\kappa_1 = 2$, the length of $[-1, 1]$.
 3. A segment has volume $0$ in the plane, so the bound says only $\mathcal{M} \ge 0$. In fact $\operatorname{vol}(S + sB) = 2 \ell s + \pi s^2$ for a segment of length $\ell$, and $\mathcal{M}(S) = 2\ell$.
 :::
 

@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-ivc-map.py in Vietnamese.
+'(a)~the construction': '(a)~cách dựng'
+'(b)~similar triangles': '(b)~hai tam giác đồng dạng'
+alt:
+  g24-ivc-map: 'Hai hình. (a) Một đường tròn có tâm O. Một điểm P nằm bên trong nó, đường vuông góc với OP tại P đi lên đến điểm T của đường tròn, và tiếp tuyến tại T cắt tia OP tại P'' nằm bên ngoài đường tròn. Có góc vuông tại P và tại T. (b) Một điểm O và hai tia gốc O. Trên tia ở dưới có A, và A'' ở xa O hơn; trên tia ở trên có B, và B'' ở xa O hơn. Hai tam giác OAB và OB''A'' có các góc bằng nhau tại A và B'', và các góc bằng nhau tại B và A''.'

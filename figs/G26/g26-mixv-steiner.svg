@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.64pt" height="140.75pt" viewBox="0 0 360.64 140.75">
-<!-- figure g26-mixv-steiner from figs/G26/g26-mixv-steiner.py, function steinerfig; no label -->
-<metadata id="m3-figure">{"name": "g26-mixv-steiner", "source": "figs/G26/g26-mixv-steiner.py", "function": "steinerfig", "labels": [], "sha256": "2eff3e7ff171550088bc54ec02f0bc5b3c2f25afc355d627a4800b551526e21d", "alt": "Two panels. Left: a right triangle with legs 2 and 1, surrounded by a band of width t: a rectangle on each edge and a circular sector at each corner. Right: the three sectors moved together, which fill a disc of radius t."}</metadata>
+<!-- figure g26-mixv-steiner from figs/G26/g26-mixv-steiner.py, function steinerfig; fig:mixv-steiner -->
+<metadata id="m3-figure">{"name": "g26-mixv-steiner", "source": "figs/G26/g26-mixv-steiner.py", "function": "steinerfig", "labels": ["fig:mixv-steiner"], "sha256": "2eff3e7ff171550088bc54ec02f0bc5b3c2f25afc355d627a4800b551526e21d", "alt": "Two panels. Left: a right triangle with legs 2 and 1, surrounded by a band of width t: a rectangle on each edge and a circular sector at each corner. Right: the three sectors moved together, which fill a disc of radius t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -3,7 +3,7 @@ title: Solutions
 ---
 
 ::: solution exr:mixv-perimeter
-By Steiner's formula with $n = 2$, $\operatorname{area}(K + tB) = \operatorname{vol}(K) + 2V(K, B) \, t + \pi t^2$, so $S(K) = 2W_1(K) = 2V(K, B)$. For a polygon $P$ with interior points, @eq:mixv-facet-formula with $Q = B$ gives $2V(P, B) = \sum_u h_B(u) \ell_u = \sum_u \ell_u$, the perimeter. For a segment of length $\ell$, the perimeter is $2\ell$, and $\operatorname{area}(K + tB) = 2\ell t + \pi t^2$ gives the same. For a general body, $S(K)$ is the limit of the perimeters of polygons $P_k \to K$ (@thm:cbod-polytopes and part 5 of @thm:mixv-rules). For the unit square, @eq:mixv-cube with $n = 2$ is $1 + 4t + \pi t^2$, so $V(Q, B) = 2$, half of $4$.
+By Steiner's formula with $n = 2$, $\operatorname{area}(K + tB) = \operatorname{vol}(K) + 2V(K, B) \, t + \pi t^2$, so $S(K) = 2W_1(K) = 2V(K, B)$. For a polygon $P$ with interior points, @eq:mixv-facet-formula with $Q = B$ gives $2V(P, B) = \sum_u h_B(u) \ell_u = \sum_u \ell_u$, the perimeter. For a segment of length $\ell$, the perimeter is $2\ell$, and $\operatorname{area}(K + tB) = 2\ell t + \pi t^2$ gives the same. For a general body, $S(K) = 2V(K, B) = \int_{S^1} h_K \, d\sigma = \pi w(K)$ by @eq:mixv-ball-measure, and this is $\operatorname{per}(K)$ by @prop:cbod-perimeter. For the unit square, @eq:mixv-cube with $n = 2$ is $1 + 4t + \pi t^2$, so $V(Q, B) = 2$, half of $4$.
 :::
 
 ::: solution exr:mixv-segments

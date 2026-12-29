@@ -1,0 +1,9 @@
+code: A14
+title: Lattices and Universal Algebra
+slug: lattices-universal-algebra
+level: graduate
+budget: 400
+prerequisites: [A4, F2, G1]
+lean_lib: A14
+chapters:
+  - 01-lattices-and-closure

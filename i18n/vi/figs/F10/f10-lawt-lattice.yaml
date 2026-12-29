@@ -1,0 +1,7 @@
+# The labels of figs/F10/f10-lawt-lattice.py in Vietnamese.
+'open, closed': 'mở, đóng'
+'open': 'mở'
+'neither': 'không mở, không đóng'
+'closed': 'đóng'
+alt:
+  f10-lawt-lattice: "Tám bản sao nhỏ theo chiều dọc của xích có ba chấm, đặt tại các đỉnh của một hình lập phương nhìn từ phía trước, với các đường cho quan hệ bao hàm. Bản sao trên cùng có cả ba chấm được tô, bản sao dưới cùng không có chấm nào được tô. Dưới mỗi bản sao có chữ cho biết nó mở, đóng, cả hai hay không cái nào; bản sao chỉ có chấm giữa được tô và bản sao có chấm dưới và chấm trên được tô ghi không mở, không đóng."

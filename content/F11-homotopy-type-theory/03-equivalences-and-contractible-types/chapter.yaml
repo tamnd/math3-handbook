@@ -1,0 +1,5 @@
+title: "Homotopies, equivalences and contractible types"
+budget: 30
+concepts: [singleton-type, homotopy-fibre-of-map, half-adjoint-equivalence, contractible-map, fibrewise-equivalence, fundamental-theorem-of-identity-types, homotopy-pullback-of-types]
+figures: [f11-eqvt-letters, f11-eqvt-singleton, f11-eqvt-fibre, f11-eqvt-triangle, f11-eqvt-three, f11-eqvt-total, f11-eqvt-pullback]
+sources: [hottbook2013, rijke2025, voevodsky2015]

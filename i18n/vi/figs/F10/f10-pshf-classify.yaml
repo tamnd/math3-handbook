@@ -1,0 +1,6 @@
+# The labels of figs/F10/f10-pshf-classify.py in Vietnamese.
+'(a)~the subgraph $A$ and the values of $\chi_A$': '(a)~đồ thị con $A$ và các giá trị của $\chi_A$'
+'$\text{all}$': '$\text{tất cả}$'
+'(b)~$\chi_A$ as a map to $\Omega$': '(b)~$\chi_A$ như một ánh xạ vào $\Omega$'
+alt:
+  f10-pshf-classify: "Bên trái: một tam giác với các đỉnh 0 và 1 được đánh dấu và đỉnh 2 không được đánh dấu. Mỗi phần tử mang giá trị chân lý của nó: ⊤ tại 0 và 1, ⊥ tại 2, s t trên cạnh a từ 0 tới 1, s trên cạnh b từ 1 tới 2, t trên cạnh c từ 2 tới 0. Bên phải: đồ thị Ω với hai đỉnh; khuyên s t tại ⊤ mang a, mũi tên s từ ⊤ tới ⊥ mang b, mũi tên t từ ⊥ tới ⊤ mang c. Hai khuyên màu xám, “tất cả” tại ⊤ và tập rỗng tại ⊥, không mang cạnh nào."

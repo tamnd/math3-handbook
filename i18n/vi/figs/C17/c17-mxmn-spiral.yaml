@@ -1,0 +1,5 @@
+# The labels of figs/C17/c17-mxmn-spiral.py in Vietnamese.
+'$x_{10} \text{ explicit}$': '$x_{10} \text{ hiện}$'
+'$\text{implicit}$': '$\text{ẩn}$'
+alt:
+  c17-mxmn-spiral: "Từ điểm (1, 0), hai đường gấp khúc quay quanh gốc tọa độ theo chiều kim đồng hồ. Đường màu nhấn đi xa dần sau mỗi bước và kết thúc sau mười bước gần (-0.23, 3.04), xa gốc tọa độ. Đường màu đen thu nhỏ dần sau mỗi bước và kết thúc gần gốc tọa độ, ở khoảng cách khoảng 0.33."

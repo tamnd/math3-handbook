@@ -14,7 +14,7 @@ $$ \operatorname{vol}(E + F)^{1/n} \ge \big( \operatorname{vol}(E)^{1/n} + \oper
 Equivalently, $A(E, F)^2 \le C_0(n) \, \beta(E, F) \, \sigma(E, F)^{1/n}$.
 :::
 
-We do not prove the theorem. It is Theorem 1 of [@figallimaggipratelli2009], with the definitions (3) and (4) and the form (6) there. Its proof uses mass transportation. Their earlier paper [@figallimaggipratelli2010] gives $C_0(n)$ of the order $n^7$ and examples that show that the exponent $2$ is sharp [@figallimaggipratelli2009, Section 1].
+We do not prove the theorem. It is Theorem 1 of [@figallimaggipratelli2009], with the definitions (3) and (4) and the form (6) there. Its proof uses mass transportation. Their earlier paper [@figallimaggipratelli2010] gives $C_0(n)$ of the order $n^7$, with explicit examples that prove the sharpness of the decay rate of $A(E, F)$ and $\sigma(E, F)$ in the regime $\beta(E, F) \to 0$ [@figallimaggipratelli2009, Section 1].
 
 ::: example ex:brmk-stability-rectangles (Two rectangles)
 Let $E = (0, 1) \times (0, 4)$ and $F = (0, 4) \times (0, 1)$, the open rectangles of @ex:brmk-rectangles. Both have the area $4$, so $\lambda = \sigma = 1$. The sum is $(0, 5) \times (0, 5)$, so $\beta = 5/4 - 1 = \frac14$. A translate of $F$ meets $E$ in a rectangle of width at most $1$ and height at most $1$. So the symmetric difference has an area of at least $4 + 4 - 2 = 6$, with equality for $x_0 = 0$, and $A = \frac32$. The theorem therefore needs $C_0(2) \ge A^2/\beta = 9$.

@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-shfs-opening.py in Vietnamese.
+'(a)~$x$ on $(-n, n)$, bound $n$': '(a)~$x$ trên $(-n, n)$, cận $n$'
+'(b)~the glued function $x$': '(b)~hàm $x$ được dán'
+alt:
+  f10-shfs-opening: "Hai hình có các trục. Trong hình thứ nhất, đường thẳng y bằng x được vẽ bằng ba màu trên các khoảng từ âm 1 tới 1, từ âm 2 tới 2 và từ âm 3 tới 3, và với mỗi khoảng, hai đường nằm ngang nét đứt ở độ cao n và âm n phía trên khoảng ấy chỉ ra cận của nó. Trong hình thứ hai, đường thẳng y bằng x chạy qua toàn bộ khung hình, với các mũi tên ở cả hai đầu."

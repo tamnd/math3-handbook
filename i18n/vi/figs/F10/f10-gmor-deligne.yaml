@@ -1,0 +1,6 @@
+# The labels of figs/F10/f10-gmor-deligne.py in Vietnamese.
+'round 0': 'lượt 0'
+'round 1': 'lượt 1'
+'round 2': 'lượt 2'
+alt:
+  f10-gmor-deligne: "Ba hàng, mỗi hàng bốn chấm. Trong mỗi hàng, các mũi tên đi từ trái sang phải, và chấm cuối của mỗi hàng được nối bởi một mũi tên xiên đến chấm đầu của hàng tiếp theo. Mỗi chấm mang một dấu nhỏ x. Ở bên phải, một chấm lớn A omega nhận các mũi tên nét đứt từ cuối của mọi hàng."

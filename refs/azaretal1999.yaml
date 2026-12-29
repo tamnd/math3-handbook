@@ -1,0 +1,12 @@
+key: azaretal1999
+type: article
+authors: [Yossi Azar, Andrei Z. Broder, Anna R. Karlin, Eli Upfal]
+title: Balanced Allocations
+journal: SIAM Journal on Computing
+volume: 29
+number: 1
+year: 1999
+pages: 180-200
+doi: 10.1137/s0097539795288490
+open: false
+note: n balls go one by one into n bins, each into the least full of d bins chosen at random. The maximum load is ln ln n/ln d + O(1) with high probability, against about ln n/ln ln n with one choice. A preliminary version is in the proceedings of STOC 1994, pages 593-602.

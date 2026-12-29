@@ -90,7 +90,7 @@ def tri(lo, hi):
 ALT = ("Two panels. Left: a convex pentagon K with its centroid marked at the origin and a horizontal dashed line "
        "through it; the part above the line is shaded in one colour and the part below in another. Right: a triangle "
        "with its apex at the top, shaded in the same way above and below the same horizontal line, so that the two "
-       "parts have the areas of the two parts of K; a second dashed line a little higher passes through the centroid "
+       "parts have the areas of the two parts of K; a dotted line a little higher passes through the centroid "
        "of the triangle at the height m.")
 
 

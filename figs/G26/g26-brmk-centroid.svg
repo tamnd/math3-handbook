@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.25pt" height="174.05pt" viewBox="0 0 368.25 174.05">
 <!-- figure g26-brmk-centroid from figs/G26/g26-brmk-centroid.py, function centroidfig; fig:brmk-centroid -->
-<metadata id="m3-figure">{"name": "g26-brmk-centroid", "source": "figs/G26/g26-brmk-centroid.py", "function": "centroidfig", "labels": ["fig:brmk-centroid"], "sha256": "f6a7882d89107a8f5beb511cff86245d94199299622c289210f640ac56f29298", "alt": "Two panels. Left: a convex pentagon K with its centroid marked at the origin and a horizontal dashed line through it; the part above the line is shaded in one colour and the part below in another. Right: a triangle with its apex at the top, shaded in the same way above and below the same horizontal line, so that the two parts have the areas of the two parts of K; a second dashed line a little higher passes through the centroid of the triangle at the height m."}</metadata>
+<metadata id="m3-figure">{"name": "g26-brmk-centroid", "source": "figs/G26/g26-brmk-centroid.py", "function": "centroidfig", "labels": ["fig:brmk-centroid"], "sha256": "bf7265a446844ed3dffd091243f7ed7e2649da5ff13dc3bead026812fbbf1ebf", "alt": "Two panels. Left: a convex pentagon K with its centroid marked at the origin and a horizontal dashed line through it; the part above the line is shaded in one colour and the part below in another. Right: a triangle with its apex at the top, shaded in the same way above and below the same horizontal line, so that the two parts have the areas of the two parts of K; a dotted line a little higher passes through the centroid of the triangle at the height m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

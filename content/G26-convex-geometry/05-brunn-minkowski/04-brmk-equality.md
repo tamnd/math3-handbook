@@ -6,10 +6,10 @@ title: When equality holds
 
 Two sets $A$ and $A'$ are *homothetic* if $A' = \lambda A + x$ or $A = \lambda A' + x$ for a number $\lambda \ge 0$ and a vector $x$. For homothetic convex bodies the inequality is an equality. Let $L = \lambda K + x$ with $\lambda > 0$. Then $(1 - t) K + t \lambda K = ((1 - t) + t \lambda) K$ by @exr:cbod-dilates. A translation keeps the volume (@prop:omeas-dilation), so
 $$ \operatorname{vol}((1 - t) K + t L)^{1/n} = ((1 - t) + t \lambda) \operatorname{vol}(K)^{1/n} = (1 - t) \operatorname{vol}(K)^{1/n} + t \operatorname{vol}(L)^{1/n} . $$
-In this section we prove the converse for bodies with interior points. The proof does not use the cut of @thm:brmk-compact. It matches the sections of $K$ and $L$ that cut off the same part of the volume, and it applies the inequality in $\mathbb{R}^{n-1}$ to the matched sections (@fig:brmk-match). So it also gives a second proof of the inequality for convex bodies, by induction on the dimension.
+In this section we prove the converse for bodies with interior points. The proof does not use the cut of @thm:brmk-compact. It matches the sections of $K$ and $L$ that cut off the same part of the volume, and it applies the inequality in $\mathbb{R}^{n-1}$ to the matched sections (@fig:brmk-match). So it also gives a second proof of the inequality for convex bodies, by induction on the dimension: the step needs the inequality only for the sections, which are convex bodies in $\mathbb{R}^{n-1}$.
 
 ::: figure fig:brmk-match {fig=g26-brmk-match width=0.95}
-(a) A triangle $K$ with the chords at the heights $k(\tau)$ below which it holds the part $\tau = \frac14, \frac12, \frac34$ of its area. (b) The same for a pentagon $L$. (c) The body $M = \frac12 K + \frac12 L$. At the height $m(\tau) = \frac12 k(\tau) + \frac12 l(\tau)$ it contains half of the sum of the two matched chords.
+(a) A triangle $K$ with the chords at the heights $k(\tau)$ below which it holds the part $\tau = \frac14, \frac12, \frac34$ of its area. (b) The same for a pentagon $L$. (c) The body $M = \frac12 K + \frac12 L$. At the height $m(\tau) = \frac12 k(\tau) + \frac12 l(\tau)$ it contains half of the sum of the two matched chords. The dashed piece is the rest of the chord of $M$ at that height.
 :::
 
 ::: lemma lem:brmk-match (Cutting off a part of the volume) {lean="none: Mathlib has no sections of a convex body"}
@@ -23,7 +23,7 @@ Let $K \subseteq \mathbb{R}^n$, $n \ge 2$, be a convex body with interior points
 ::: proof
 By @thm:brmk-sections, $v$ is continuous on $[a, b]$ and positive on $(a, b)$. On $[a, b]$ the Lebesgue integral of $v$ is its Riemann integral (@thm:lint-riemann). So @cor:ftc-continuous gives $F' = v$, and $F(b) = \operatorname{vol}(K) = 1$ by @eq:brmk-cavalieri. For $\beta < \beta'$ we have $F(\beta') - F(\beta) = \int_\beta^{\beta'} v > 0$.
 
-By @thm:continuous-inverse the inverse $k$ is continuous and strictly increasing. Each $\tau \in (0, 1)$ is $F(\beta)$ for some $\beta \in (a, b)$, where $F'(\beta) = v(\beta) > 0$. So @thm:inverse-derivative gives $k'(\tau) = 1/v(k(\tau))$, a continuous function of $\tau$. Also $k(1) = b = h_K(u)$.
+By @thm:continuous-inverse the inverse $k$ is continuous and strictly increasing. Each $\tau \in (0, 1)$ is $F(\beta)$ for some $\beta \in (a, b)$, where $F'(\beta) = v(\beta) > 0$. So @thm:inverse-derivative gives $k'(\tau) = 1/v(k(\tau))$, a continuous function of $\tau$. Also $k(1) = b$, the greatest value of $\langle x, u \rangle$ on $K$, and this is $h_K(u)$ (@def:cbod-support-function).
 
 For part 3 we use @thm:substitution with the substitution $\tau = F(s)$. Since $k(F(s)) = s$ and $F' = v$,
 $$ \int_0^1 k(\tau) \, d\tau = \int_a^b k(F(s)) \, F'(s) \, ds = \int_a^b s \, v(s) \, ds = \langle c(K), u \rangle $$
@@ -63,9 +63,9 @@ So $\int_{\delta_0}^{1 - \delta_0} (\Phi - 1) \le 2\delta$ for $0 < \delta < \de
 *Step 4.* Now $k' = 1/x^p = 1/y^p = l'$ on $(0, 1)$. So $k - l$ is constant on $(0, 1)$ by @cor:mvt-same-derivative, and on $[0, 1]$ since $k$ and $l$ are continuous. Part 3 of @lem:brmk-match gives $\int_0^1 (k - l) = \langle c(K) - c(L), u \rangle = 0$. So $k = l$, and $h_K(u) = k(1) = l(1) = h_L(u)$. This holds for every unit vector $u$, and support functions are positively homogeneous. So $h_K = h_L$, and $K = L$ by @thm:cbod-support.
 :::
 
-Without the scaling, step 1 says that $L$ is a translate of $(\operatorname{vol}(L)/\operatorname{vol}(K))^{1/n} K$. The proof also gives the inequality itself for convex bodies with interior points, since step 3 shows $\operatorname{vol}(M) \ge 1$ without the assumption of equality. The proof of @thm:brmk-compact passes to a limit, and a limit can turn strict inequalities into an equality. So that proof does not show when equality holds.
+Without the scaling, step 1 says that $L$ is a translate of $(\operatorname{vol}(L)/\operatorname{vol}(K))^{1/n} K$. The proof also gives the inequality itself for convex bodies with interior points, since step 3 shows $\operatorname{vol}(M) \ge 1$ without the assumption of equality. This is a proof by induction on the dimension: step 2 needs the inequality only for the sections, which are convex bodies in $\mathbb{R}^{n-1}$. The proof of @thm:brmk-compact passes to a limit, and a limit can turn strict inequalities into an equality. So that proof does not show when equality holds.
 
-If neither body has interior points, equality can hold without homothety. A triangle and a segment in the plane $x_3 = 0$ of $\mathbb{R}^3$ give $0 = 0 + 0$. The full statement for convex bodies is that equality holds if and only if $K$ and $L$ are homothetic or lie in parallel hyperplanes [@hugweil2020]. Here a point is homothetic to each body, with $\lambda = 0$. Our proof follows the proof there.
+If neither body has interior points, equality can hold without homothety. A triangle and a segment in the plane $x_3 = 0$ of $\mathbb{R}^3$ give $0 = 0 + 0$. The full statement for convex bodies is Theorem 3.4.2 of the course notes of Hug and Weil [@hugweil2011, Theorem 3.4.2]. It says that equality holds if and only if $K$ and $L$ are homothetic or lie in parallel hyperplanes. Here a point is homothetic to each body, with $\lambda = 0$. Our proof follows the proof there.
 
 ::: check chk:brmk-equality
 
