@@ -1,0 +1,4 @@
+# The labels of figs/F11/f11-scir-degree.py in Vietnamese.
+'$\mathrm{const}$': '$\mathrm{const}$'
+alt:
+  f11-scir-degree: "Bốn đường tròn trên một hàng. Trong hình thứ nhất chỉ có một chấm tại base, bậc 0. Trong hình thứ hai, một vòng quay một lần ngược chiều kim đồng hồ, bậc 1. Trong hình thứ ba, một vòng quay hai lần, bậc 2. Trong hình thứ tư, một vòng quay một lần cùng chiều kim đồng hồ, bậc âm 1."

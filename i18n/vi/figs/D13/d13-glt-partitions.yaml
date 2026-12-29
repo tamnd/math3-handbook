@@ -1,0 +1,5 @@
+# The labels of figs/D13/d13-glt-partitions.py in Vietnamese.
+'rank 1': 'hạng 1'
+'rank 2': 'hạng 2'
+alt:
+  d13-glt-partitions: "Mười ba bản nhỏ của K4, xếp thành hai hàng. Mỗi bản là một hình vuông với hai đường chéo, với đỉnh 1 ở góc dưới bên trái, đỉnh 2 ở góc dưới bên phải, đỉnh 3 ở góc trên bên phải và đỉnh 4 ở góc trên bên trái. Các cạnh của một phẳng được vẽ đậm, còn các cạnh khác mảnh và màu xám, và phân hoạch của tập đỉnh thành các thành phần của các cạnh đậm được ghi ở bên dưới. Hàng dưới, hạng 1: mỗi bản có một cạnh đậm, với các phân hoạch 12|3|4, 13|2|4, 14|2|3, 23|1|4, 24|1|3 và 34|1|2. Hàng trên, hạng 2: bốn tam giác với 123|4, 124|3, 134|2 và 234|1, rồi ba cặp cạnh đối nhau với 12|34, 13|24 và 14|23."

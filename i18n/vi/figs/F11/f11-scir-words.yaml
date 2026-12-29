@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-scir-words.py in Vietnamese.
+'$\mathrm{loop}^{-1} \bullet \mathrm{loop}^{-1} \bullet \mathrm{loop} \bullet \mathrm{loop}^{-1} \bullet \mathrm{loop}$': '$\mathrm{loop}^{-1} \bullet \mathrm{loop}^{-1} \bullet \mathrm{loop} \bullet \mathrm{loop}^{-1} \bullet \mathrm{loop}$'
+'$\mathrm{loop}^{3} \bullet \mathrm{loop}^{-5} \bullet \mathrm{loop}$': '$\mathrm{loop}^{3} \bullet \mathrm{loop}^{-5} \bullet \mathrm{loop}$'
+alt:
+  f11-scir-words: "Hai đồ thị đường gấp khúc của hai chuyến đi trên các tầng. Chuyến đi bên trái qua 0, âm 1, âm 2, âm 1, âm 2, âm 1. Chuyến đi bên phải lên tới 3, xuống tới âm 2 rồi lên tới âm 1. Cả hai kết thúc ở tầng âm 1."

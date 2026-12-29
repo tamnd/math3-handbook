@@ -1,0 +1,9 @@
+title: "Định lý John"
+budget: 30
+concepts: [john-ellipsoid, lowner-ellipsoid, john-decomposition, banach-mazur-distance, brascamp-lieb-inequality, volume-ratio, reverse-isoperimetric-inequality]
+figures: [g26-jhne-triangle, g26-jhne-two, g26-jhne-contact, g26-jhne-nested, g26-jhne-transport, g26-jhne-lift, g26-jhne-khachiyan]
+sources: [ball1991, ball1992, barthe1998, barvinok2010, john1948, khachiyan1996, taozhanglu2017]
+source: content/G26-convex-geometry/09-john-ellipsoid/chapter.yaml
+source_hash: "a62b4071"
+translator: agent
+reviewed_by: ""

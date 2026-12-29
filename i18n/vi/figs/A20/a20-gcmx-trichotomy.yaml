@@ -1,0 +1,6 @@
+# The labels of figs/A20/a20-gcmx-trichotomy.py in Vietnamese.
+'finite': 'hữu hạn'
+'affine': 'afin'
+'indefinite': 'bất định'
+alt:
+  a20-gcmx-trichotomy: "Một trục số từ 0 đến 3.2 với các vạch tại 0, 1, 2 và 3. Chín chấm nằm tại các căn bậc hai của 1 đến 9, mỗi chấm có ghi tích ab ở phía trên. Chấm tại 2, ứng với ab = 4, được tô màu. Các từ hữu hạn, afin và bất định được viết phía trên trục số: ở bên trái 2, tại 2 và ở bên phải 2."
