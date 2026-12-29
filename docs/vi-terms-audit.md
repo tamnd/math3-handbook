@@ -7590,3 +7590,73 @@ Terms that the plan homes, by chapter:
 | 12 | graphical, braid, Shi and Catalan arrangement | sắp xếp của đồ thị, sắp xếp bện, sắp xếp Shi, sắp xếp Catalan |
 | 13 | region; bounded region; face of an arrangement; Zaslavsky's theorem | miền; miền bị chặn; mặt của sắp xếp; định lý Zaslavsky |
 | 13 | beta invariant; parking function | bất biến beta; hàm đỗ xe |
+
+### 5.59 Randomized algorithms (D15)
+
+These words were decided from the plan (docs/plan/96_d15.md) and compared with the registry and with the Vietnamese pages of P1, P3, P4, D3, D4, D12, D14, C5, C7 and C9. They hold for the whole volume. The words of those volumes stay: xích Markov (Markov chain), thời gian trộn (mixing time), phân phối dừng (stationary distribution), phép ghép cặp (coupling), khe phổ (spectral gap), độ dẫn (conductance), thời gian chạm (hitting time), bước ngẫu nhiên (random walk), bước đi lười (lazy walk), khoảng cách biến phân toàn phần (total variation distance), thời điểm dừng (stopping time), cận Chernoff (Chernoff bound), bổ đề địa phương Lovász (Lovász local lemma), hàm băm (hash function), bảng băm (hash table), địa chỉ mở (open addressing), dấu vân tay (fingerprint), vĩnh thức (permanent), sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ (FPRAS), lấy mẫu (sampling), tự quy dẫn xuống dưới (downward self-reducible), lát cắt nhỏ nhất (minimum cut), phép co cạnh (edge contraction), phép chiếu ngẫu nhiên (random projection), bản phác (sketch), láng giềng gần nhất (nearest neighbour), cặp ghép (matching), cặp ghép hoàn hảo (perfect matching), mạng điện (electrical network), điện trở (resistance), ma trận Laplace (Laplacian matrix), hàm điều hòa (harmonic function), bộ lấy mẫu loại bỏ (rejection sampler), bổ đề Johnson-Lindenstrauss (Johnson-Lindenstrauss lemma), phép kiểm tra Freivalds (Freivalds test) and bổ đề Schwartz-Zippel (Schwartz-Zippel lemma).
+
+These words have no firm source and wait for a native reader (#2560): hardcore model, Glauber dynamics, canonical path, congestion, cuckoo hashing, cuckoo graph, Bloom filter, coupon collector, heavy hitter, loop-erased random walk, cycle popping, entropy compression, partial rejection sampling, sink-free orientation, coupling from the past, monomer-dimer model, hole weight, annealing schedule, lollipop graph, layered induction and the power of two choices.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Las Vegas algorithm; Monte Carlo algorithm | thuật toán Las Vegas; thuật toán Monte Carlo, with the names in Latin letters |
+| one-sided error; two-sided error | sai số một phía; sai số hai phía |
+| amplification (by repetition) | khuếch đại bằng lặp lại. Phép khuếch đại khoảng cách is the gap amplification of D14, which is another thing |
+| balls into bins; ball; bin | bỏ bi vào hộp; bi; hộp |
+| maximum load | tải lớn nhất, said once to be the largest number of balls in one bin |
+| universal; strongly universal (family of hash functions) | phổ dụng; phổ dụng mạnh, with the English word at the first use |
+| pairwise independent; k-wise independent | độc lập từng đôi; độc lập theo từng bộ k |
+| perfect hashing | băm hoàn hảo |
+| false positive | dương tính giả |
+| identity testing | kiểm tra đồng nhất thức |
+| isolation lemma | bổ đề cô lập |
+| cover time; commute time | thời gian phủ, as in P8; thời gian khứ hồi |
+| effective resistance | điện trở hiệu dụng. Điện trở tương đương is the word of school physics for the same number, and the text says once that the two agree |
+| stream; streaming algorithm; frequency moment | luồng dữ liệu; thuật toán luồng dữ liệu; mômen tần số |
+| median trick | mẹo trung vị |
+| dimension reduction | giảm số chiều |
+| locality-sensitive hashing | băm nhạy địa phương |
+| hardcore model | mô hình hạt cứng. Lõi cứng is the hard-core bit of C9, so it is not used here |
+| Ising model | mô hình Ising, as in the pages that name it |
+| path coupling; monotone coupling | ghép cặp theo đường; ghép cặp đơn điệu |
+| uniqueness threshold | ngưỡng duy nhất |
+| almost uniform sampler | bộ lấy mẫu gần đều |
+| canonical path; congestion | đường chính tắc; độ tắc nghẽn |
+| Dirichlet form (of a chain) | dạng Dirichlet của xích. Dạng Dirichlet of a boundary problem is another form, and the text says once which one it uses |
+| activity (of an edge, λ) | hoạt độ. Độ hoạt động is the activity of a basis in D13, which is another thing |
+| hole (of a near-perfect matching) | lỗ |
+| annealing | ủ, as in simulated annealing (mô phỏng ủ) |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Las Vegas algorithm; Monte Carlo algorithm; amplification by repetition | thuật toán Las Vegas; thuật toán Monte Carlo; khuếch đại bằng lặp lại |
+| 1 | contraction algorithm; near-minimum cut; Karger-Stein algorithm | thuật toán co cạnh; lát cắt gần nhỏ nhất; thuật toán Karger-Stein |
+| 2 | balls into bins; maximum load; multiplicative Chernoff bound | mô hình bỏ bi vào hộp; tải lớn nhất; cận Chernoff dạng nhân |
+| 2 | median trick; Poisson approximation for balls and bins | mẹo trung vị; xấp xỉ Poisson cho bi và hộp |
+| 2 | power of two choices; layered induction | sức mạnh của hai lựa chọn; quy nạp theo tầng |
+| 3 | strongly universal hashing; perfect hashing; FKS perfect hashing | băm phổ dụng mạnh; băm hoàn hảo; băm hoàn hảo FKS |
+| 3 | cuckoo graph; cuckoo hashing; Bloom filter | đồ thị chim cu; băm chim cu; bộ lọc Bloom |
+| 4 | Freivalds' algorithm; fingerprinting for equality | thuật toán Freivalds; dấu vân tay để kiểm tra bằng nhau |
+| 4 | Edmonds matrix; isolation lemma; RNC matching algorithm | ma trận Edmonds; bổ đề cô lập; thuật toán RNC tìm cặp ghép |
+| 5 | cover time; electrical network; effective resistance | thời gian phủ; mạng điện; điện trở hiệu dụng |
+| 5 | Thomson's principle; Rayleigh monotonicity; commute time | nguyên lý Thomson; tính đơn điệu Rayleigh; thời gian khứ hồi |
+| 5 | Matthews bound; lollipop graph; Schöning's algorithm | cận Matthews; đồ thị kẹo mút; thuật toán Schöning |
+| 5 | Aldous-Broder algorithm; loop-erased random walk; Wilson's algorithm | thuật toán Aldous-Broder; bước ngẫu nhiên xóa vòng; thuật toán Wilson |
+| 6 | streaming model; frequency moment; AMS sketch | mô hình luồng dữ liệu; mômen tần số; bản phác AMS |
+| 6 | Count-Min sketch; Count Sketch; heavy hitter | bản phác Count-Min; bản phác Count Sketch; phần tử xuất hiện nhiều |
+| 6 | Misra-Gries summary; distinct elements estimator; Morris counter | bản tóm tắt Misra-Gries; bộ ước lượng số phần tử phân biệt; bộ đếm Morris |
+| 7 | approximate near neighbour; locality-sensitive hashing; bit sampling | láng giềng gần xấp xỉ; băm nhạy địa phương; lấy mẫu bit |
+| 7 | Jaccard similarity; MinHash; SimHash | độ tương đồng Jaccard; MinHash; SimHash |
+| 8 | entropy compression; extremal instance of the local lemma | nén entropy; thể hiện cực biên của bổ đề địa phương |
+| 8 | partial rejection sampling; sink-free orientation | lấy mẫu loại bỏ từng phần; định hướng không có đỉnh hút |
+| 9 | Metropolis chain; Glauber dynamics; hardcore model; Ising model | xích Metropolis; động lực Glauber; mô hình hạt cứng; mô hình Ising |
+| 9 | path coupling; monotone coupling; coupling from the past; uniqueness threshold | ghép cặp theo đường; ghép cặp đơn điệu; ghép cặp từ quá khứ; ngưỡng duy nhất |
+| 10 | almost uniform sampler; self-reducible counting problem; product estimator | bộ lấy mẫu gần đều; bài toán đếm tự quy dẫn; bộ ước lượng tích |
+| 11 | Dirichlet form of a chain; canonical path; congestion of paths | dạng Dirichlet của xích; đường chính tắc; độ tắc nghẽn của các đường |
+| 11 | monomer-dimer model; Jerrum-Sinclair chain; near-perfect matching; Broder chain | mô hình monome-đime; xích Jerrum-Sinclair; cặp ghép gần hoàn hảo; xích Broder |
+| 12 | edge activity; hole weight; annealing schedule; Jerrum-Sinclair-Vigoda algorithm | hoạt độ của cạnh; trọng số lỗ; lịch ủ; thuật toán Jerrum-Sinclair-Vigoda |

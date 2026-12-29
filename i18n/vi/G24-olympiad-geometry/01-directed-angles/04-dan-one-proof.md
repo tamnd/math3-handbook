@@ -1,7 +1,7 @@
 ---
 title: "Một chứng minh cho mọi hình vẽ"
 source: content/G24-olympiad-geometry/01-directed-angles/04-dan-one-proof.md
-source_hash: "b7438e47"
+source_hash: "98e53b67"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ $$ \measuredangle(FG, CA) \equiv \measuredangle(t, AC) \equiv \measuredangle ABC
 
 *Các góc tại $F$ và $G$.* Theo @thm:dan-concyclic trong đường tròn $BDFK$, trong $\Gamma$ và trong đường tròn $CGEL$,
 $$ \measuredangle(FK, FG) \equiv \measuredangle KFD + \measuredangle DFG \equiv \measuredangle KBD + \measuredangle DFG = \measuredangle ABC + \measuredangle DFG , $$
-$$ \measuredangle(GF, GL) \equiv \measuredangle FGE + \measuredangle EGL \equiv \measuredangle FDE + \measuredangle ECL = \measuredangle(DF, BC) + \measuredangle(BC, CA) \equiv \measuredangle(DF, FG) + \measuredangle(FG, CA) . $$
+$$ \begin{aligned} \measuredangle(GF, GL) &\equiv \measuredangle FGE + \measuredangle EGL \equiv \measuredangle FDE + \measuredangle ECL \\ &= \measuredangle(DF, BC) + \measuredangle(BC, CA) \equiv \measuredangle(DF, FG) + \measuredangle(FG, CA) . \end{aligned} $$
 Tổng cuối cùng là $\measuredangle DFG + \measuredangle ABC$. Vậy $\measuredangle(FK, FG) \equiv \measuredangle(GF, GL)$.
 
 *Phép đối xứng.* Gọi $\sigma$ là phép đối xứng qua $AO$. Theo @def:mov-flip, nó đổi chỗ $F$ và $G$, nên nó biến đường thẳng $FG$ thành chính nó và biến đường thẳng $FK$ thành một đường thẳng $m$ đi qua $G$. Theo @prop:dan-reflection (b), $\measuredangle(m, GF) \equiv -\measuredangle(FK, FG) \equiv -\measuredangle(GF, GL) = \measuredangle(GL, GF)$. Vậy $\measuredangle(m, GL) \equiv 0$, và $m = GL$ theo quy tắc (iii), vì cả hai đường thẳng đi qua $G$. Thực hiện một phép đối xứng hai lần liên tiếp thì mọi điểm trở về chỗ cũ, nên $\sigma$ cũng biến $GL$ thành $FK$. Khi đó $\sigma(X)$ nằm trên cả hai đường thẳng, mà hai đường thẳng này chỉ cắt nhau tại $X$. Vậy $\sigma(X) = X$, và $X$ nằm trên trục đối xứng $AO$.
