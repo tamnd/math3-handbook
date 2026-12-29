@@ -42,7 +42,7 @@ def acute(c):
     angle_mark(c, E, H, D, n=2, r=9)
     angle_mark(c, F, D, H, n=3, r=9)
     angle_mark(c, F, H, E, n=3, r=9)
-    c.point(H, "H", pos=240)
+    c.point(H, "H", pos=5)
     for P, n in ((A, "A"), (B, "B"), (C, "C")):
         point_out(c, P, n, G)
     c.point(D, "D", pos=-90)
@@ -73,7 +73,7 @@ def obtuse(c):
     angle_mark(c, F, D, A, n=3, r=9)
     angle_mark(c, F, A, E, n=3, r=9)
     c.point(H, "H", pos=90)
-    c.point(A, "A", pos=-90)
+    c.point(A, "A", pos=-60, gap=5.0)
     point_out(c, B, "B", G)
     point_out(c, C, "C", G)
     c.point(D, "D", pos=-90)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.18pt" height="248.04pt" viewBox="0 0 259.18 248.04">
 <!-- figure g24-cyq-opening from figs/G24/g24-cyq-opening.py, function opening; fig:cyq-opening -->
-<metadata id="m3-figure">{"name": "g24-cyq-opening", "source": "figs/G24/g24-cyq-opening.py", "function": "opening", "labels": ["fig:cyq-opening"], "sha256": "d3ff1be6071174f753c432bfb5d3cbe73854c5d848cad756eabca642d4bbb056", "alt": "An acute triangle ABC with its three altitudes AD, BE and CF, which meet at the orthocentre H inside the triangle. Six circles are drawn: solid circles with the diameters BC, CA and AB, and dashed circles with the diameters AH, BH and CH. The solid and the dashed circle of one colour both pass through the same two feet: the pair through E and F, the pair through D and F, and the pair through D and E."}</metadata>
+<metadata id="m3-figure">{"name": "g24-cyq-opening", "source": "figs/G24/g24-cyq-opening.py", "function": "opening", "labels": ["fig:cyq-opening"], "sha256": "1458d888867d85045e78ac9f24e3473102dee54f9363d54471cb917eb7465ad7", "alt": "An acute triangle ABC with its three altitudes AD, BE and CF, which meet at the orthocentre H inside the triangle. Six circles are drawn: solid circles with the diameters BC, CA and AB, and dashed circles with the diameters AH, BH and CH. The solid and the dashed circle of one colour both pass through the same two feet: the pair through E and F, the pair through D and F, and the pair through D and E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,7 +60,7 @@
 <path fill="#1f2328" d="M 138.38 50.76 C 138.38 49.83 137.62 49.07 136.69 49.07 C 135.76 49.07 135.01 49.83 135.01 50.76 C 135.01 51.7 135.76 52.45 136.69 52.45 C 137.62 52.45 138.38 51.7 138.38 50.76 Z M 138.38 50.76 "/>
 <path fill="#1f2328" d="M 92.95 60.14 C 92.95 59.21 92.19 58.45 91.26 58.45 C 90.33 58.45 89.57 59.21 89.57 60.14 C 89.57 61.07 90.33 61.82 91.26 61.82 C 92.19 61.82 92.95 61.07 92.95 60.14 Z M 92.95 60.14 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="102.38" y="84.066"/>
+<use xlink:href="#glyph-0-0" x="117.767" y="76.347"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="109.156" y="21.018"/>

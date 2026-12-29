@@ -1,0 +1,12 @@
+key: brondstedrockafellar1965
+type: article
+authors: [A. Brøndsted, R. T. Rockafellar]
+title: On the subdifferentiability of convex functions
+journal: Proceedings of the American Mathematical Society
+volume: 16
+number: 4
+year: 1965
+pages: 605-611
+doi: 10.1090/S0002-9939-1965-0178103-8
+open: false
+note: Introduces the approximate subgradients and proves that a subgradient lies near each approximate subgradient. Verified through the Crossref record and through the account in Rockafellar's paper of 1966, which restates the lemma.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.42pt" height="169pt" viewBox="0 0 369.42 169">
-<!-- figure g24-cyq-orthic from figs/G24/g24-cyq-orthic.py, function orthic; no label -->
-<metadata id="m3-figure">{"name": "g24-cyq-orthic", "source": "figs/G24/g24-cyq-orthic.py", "function": "orthic", "labels": [], "sha256": "ba16fdb96f851572aab0731c7888f02b4a4157742c73b8fb36ee01653b843ee3", "alt": "Two panels. (a) An acute triangle ABC with grey altitudes AD, BE, CF through H and the orthic triangle DEF drawn thick. At each vertex of DEF two equal arcs show that the altitude halves the angle, so H is the centre of the circle inside DEF. (b) A triangle with an obtuse angle at A; the feet E and F lie beyond A and H is above A, outside. The orthic triangle DEF contains A, and the equal arcs at D, E and F show that AD, AE and AF halve its angles."}</metadata>
+<!-- figure g24-cyq-orthic from figs/G24/g24-cyq-orthic.py, function orthic; fig:cyq-orthic -->
+<metadata id="m3-figure">{"name": "g24-cyq-orthic", "source": "figs/G24/g24-cyq-orthic.py", "function": "orthic", "labels": ["fig:cyq-orthic"], "sha256": "36f000eec30874128ceabbf424dffb6a45e16d0ddbeb1e64c7b597918644769f", "alt": "Two panels. (a) An acute triangle ABC with grey altitudes AD, BE, CF through H and the orthic triangle DEF drawn thick. At each vertex of DEF two equal arcs show that the altitude halves the angle, so H is the centre of the circle inside DEF. (b) A triangle with an obtuse angle at A; the feet E and F lie beyond A and H is above A, outside. The orthic triangle DEF contains A, and the equal arcs at D, E and F show that AD, AE and AF halve its angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -100,7 +100,7 @@
 <path fill="#1f2328" d="M 92.83 45.9 C 92.83 44.96 92.07 44.21 91.14 44.21 C 90.2 44.21 89.45 44.96 89.45 45.9 C 89.45 46.83 90.2 47.59 91.14 47.59 C 92.07 47.59 92.83 46.83 92.83 45.9 Z M 92.83 45.9 "/>
 <path fill="#1f2328" d="M 57.76 53.14 C 57.76 52.21 57 51.45 56.07 51.45 C 55.14 51.45 54.38 52.21 54.38 53.14 C 54.38 54.08 55.14 54.83 56.07 54.83 C 57 54.83 57.76 54.08 57.76 53.14 Z M 57.76 53.14 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="62.236" y="73.984"/>
+<use xlink:href="#glyph-0-0" x="77.686" y="66.247"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="69.028" y="21.829"/>
@@ -191,7 +191,7 @@
 <use xlink:href="#glyph-0-0" x="267.568" y="9.404"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="267.993" y="100.857"/>
+<use xlink:href="#glyph-0-1" x="275.322" y="101.876"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="199.815" y="136.691"/>

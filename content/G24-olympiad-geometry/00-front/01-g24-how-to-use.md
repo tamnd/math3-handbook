@@ -4,11 +4,11 @@ title: How to use this book
 
 Draw a triangle with three different sides, as large as your paper allows. Mark the midpoints of the three sides and the feet of the three altitudes. S16 Euclidean Geometry showed that one circle goes through all six points, the nine-point circle. Now draw the incircle, which touches the three sides from inside. The two circles seem to touch each other. Draw another triangle, and they seem to touch again. Outside the triangle there are three more circles that touch its three side lines. The nine-point circle seems to touch these three too.
 
-Do the circles touch, or is there a small gap that a pencil hides? No drawing can decide. This is the theorem of Feuerbach, and the tools to prove it are the subject of this book. Chapter 12 proves it twice.
+Do the circles touch, or is there a small gap that a pencil hides? No drawing can decide. They do touch. This is the theorem of Feuerbach, and the tools to prove it are the subject of this book. Chapter 12 proves it twice.
 
 ## What you can do at the end
 
-A problem at a mathematical olympiad does not say which theorem to use. It gives a figure in words and asks you to prove one fact about it. At the end of this book you can draw such a figure, find the circles and the similar triangles in it, choose a tool, and write a solution that a judge accepts. You know the main circles and points of a triangle. You can move a figure with a homothety, a spiral similarity or an inversion, so that a hard question becomes an easy one. And you can compute with sines, complex numbers or barycentric coordinates when no idea comes.
+A problem at a mathematical olympiad does not say which theorem to use. It gives a figure in words and asks you to prove one fact about it. At the end of this book you can draw such a figure, and find the circles and the similar triangles in it. You can choose a tool, and write a solution that a judge accepts. You know the main circles and points of a triangle. You can move a figure with a homothety, a spiral similarity or an inversion, so that a hard question becomes an easy one. And you can compute with sines, complex numbers or barycentric coordinates when no idea comes.
 
 ## Who this book is for
 
@@ -40,7 +40,7 @@ You can take one of these paths through the book.
 
 ## How a chapter goes
 
-Each chapter opens with a problem, and one of its sections solves it. Try the problem before you read on, with a large figure. Each section then gives one tool, proves it, and uses it on one or two problems. The solution of such a problem has two parts. The first part tells the search: what the figure suggests, what we tried, and why one tool fits. The second part is the proof, in the form in which you would hand it in. The last section of each chapter has olympiad problems, the easier ones first.
+Each chapter opens with a problem, and one of its sections solves it. Try the problem before you read on, with a large figure. Each section then gives one tool, proves it, and uses it on one or two problems. The solution of such a problem has two parts. The first part tells the search: what the figure suggests, what we tried, and why one tool fits. The second part is the proof, in the form in which you would hand it in. Each chapter solves olympiad problems, most of them in its last section.
 
 At the end of each section there are short questions, with answers at the end of the chapter. Each chapter ends with notes on the history, a summary and about 16 exercises. One star (★) is a direct use of a section. Two stars (★★) need a choice of tool. Three stars (★★★) need an idea. Four stars (★★★★) are as hard as an olympiad problem. The solutions are at the end of the chapter. Harder exercises can have a hint, or a hint and a full solution.
 

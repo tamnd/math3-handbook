@@ -48,7 +48,7 @@ For part 3, each $B_i$ with $i \in S \cap T$ appears twice in $Y_S + Y_T$, so $Y
 
 The program checks part 2, and so part 1, by counting the seeds, for $k = 2, \ldots, 6$. It checks part 3 for one triple of masks with $k = 3$. For $k$ bits it uses the mask of $S$, a number from $1$ to $2^k - 1$, and the parity of the bits of $x$ in $S$.
 
-::: algorithm alg:indep-pairwise-bits (The pairwise independent bits)
+::: algorithm alg:indep-pairwise-bits (The pairwise independent bits) {lean="none: checked by the Go tests"}
 Input: a seed $x \in \{0, 1\}^k$, coded as a number from $0$ to $2^k - 1$, and a mask $s$ from $1$ to $2^k - 1$.
 
 1. Compute the bits of $x$ in the places of $s$: the bitwise AND of $x$ and $s$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.02pt" height="248.75pt" viewBox="0 0 239.02 248.75">
-<!-- figure g24-cyq-imo2022 from figs/G24/g24-cyq-imo2022.py, function imo2022; no label -->
-<metadata id="m3-figure">{"name": "g24-cyq-imo2022", "source": "figs/G24/g24-cyq-imo2022.py", "function": "imo2022", "labels": [], "sha256": "c2c3d03bde387e2295759c970be1fd196348cfaeae6351172c6323af802cd1f6", "alt": "A convex pentagon ABCDE with a point T inside. Equal tick marks show |BC| = |DE|, |TB| = |TD| and |TC| = |TE|, and equal arcs mark the angles ABT and TEA. The line AB meets the line CD at P and the line CT at Q beyond A; the line AE meets CD at R and DT at S beyond A. One circle passes through P, S, Q, R, and a dashed circle passes through C, D, Q, S."}</metadata>
+<!-- figure g24-cyq-imo2022 from figs/G24/g24-cyq-imo2022.py, function imo2022; fig:cyq-imo2022 -->
+<metadata id="m3-figure">{"name": "g24-cyq-imo2022", "source": "figs/G24/g24-cyq-imo2022.py", "function": "imo2022", "labels": ["fig:cyq-imo2022"], "sha256": "f082426b15c6fa328f4c9b4f0b920b8f3cada7fe2622286588a5c35e3524a6ce", "alt": "A convex pentagon ABCDE with a point T inside. Equal tick marks show |BC| = |DE|, |TB| = |TD| and |TC| = |TE|, and equal arcs mark the angles ABT and TEA. The line AB meets the line CD at P and the line CT at Q beyond A; the line AE meets CD at R and DT at S beyond A. One circle passes through P, S, Q, R, and a dashed circle passes through C, D, Q, S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,7 +75,7 @@
 <path fill="#1f2328" d="M 98.64 14.62 C 98.64 13.69 97.88 12.93 96.95 12.93 C 96.02 12.93 95.26 13.69 95.26 14.62 C 95.26 15.55 96.02 16.3 96.95 16.3 C 97.88 16.3 98.64 15.55 98.64 14.62 Z M 98.64 14.62 "/>
 <path fill="#1f2328" d="M 147.87 173.45 C 147.87 172.52 147.11 171.76 146.18 171.76 C 145.25 171.76 144.5 172.52 144.5 173.45 C 144.5 174.38 145.25 175.13 146.18 175.13 C 147.11 175.13 147.87 174.38 147.87 173.45 Z M 147.87 173.45 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="143.017" y="86.682"/>
+<use xlink:href="#glyph-0-0" x="151.145" y="94.59"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="105.302" y="145.487"/>

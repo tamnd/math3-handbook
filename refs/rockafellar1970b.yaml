@@ -1,0 +1,12 @@
+key: rockafellar1970b
+type: article
+authors: [R. T. Rockafellar]
+title: On the maximal monotonicity of subdifferential mappings
+journal: Pacific Journal of Mathematics
+volume: 33
+number: 1
+year: 1970
+pages: 209-216
+doi: 10.2140/pjm.1970.33.209
+open: true
+note: Proves that the subdifferential of a lower semicontinuous proper convex function on a Banach space is a maximal monotone operator, and closes a gap in the paper of 1966. Verified through the Crossref record and the text.

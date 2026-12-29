@@ -49,7 +49,7 @@ def opening(c):
     c.polygon([A, B, C], color="ink", width=1.1)
     for V, P in ((A, D), (B, E), (C, F)):
         c.segment(V, P, color="ink", width=0.7)
-    c.point(H, "H", pos=240)
+    c.point(H, "H", pos=5)
     point_out(c, A, "A", G)
     point_out(c, B, "B", G)
     point_out(c, C, "C", G)

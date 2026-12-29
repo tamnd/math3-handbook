@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-wcub-weights.py in Vietnamese.
+alt:
+  d9-wcub-weights: "Bốn biểu đồ cột nhỏ cạnh nhau, mỗi biểu đồ có các mức từ 0 đến 5 trên trục và một thang từ 0 đến 1. Hàm độc tài có một cột đầy ở mức 1, và hàm chẵn lẻ có một cột đầy ở mức 5. AND có một cột cao ở mức 0 và năm cột thấp. Hàm đa số có một cột cao ở mức 1 và hai cột thấp ở các mức 3 và 5."

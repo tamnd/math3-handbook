@@ -1,0 +1,11 @@
+key: odonnell2014
+type: book
+authors: [Ryan O'Donnell]
+title: Analysis of Boolean Functions
+publisher: Cambridge University Press
+year: 2014
+isbn: 978-1-107-03832-5
+doi: 10.1017/CBO9781139814782
+url: https://arxiv.org/abs/2105.10386
+open: true
+note: The standard graduate text on Fourier analysis of Boolean functions. Chapter 1 has the expansion and Parseval's identity, Chapter 3 restrictions, subspaces and the uncertainty principle, and Section 5.3 the coefficients of majority. A free version is on arXiv.

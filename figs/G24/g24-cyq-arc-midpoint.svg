@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.22pt" height="251.66pt" viewBox="0 0 190.22 251.66">
-<!-- figure g24-cyq-arc-midpoint from figs/G24/g24-cyq-arc-midpoint.py, function arc; no label -->
-<metadata id="m3-figure">{"name": "g24-cyq-arc-midpoint", "source": "figs/G24/g24-cyq-arc-midpoint.py", "function": "arc", "labels": [], "sha256": "5cd57078a6ac3a5e698432cf788a9a7b4b467bc8755cd52b8c8b3318757737df", "alt": "A triangle ABC with its circumcircle. The bisector of the angle at A passes through the incentre I and meets the circumcircle again at L below BC. A dashed circle with the centre L passes through B, I and C. A point P of the dashed circle inside the triangle is joined to A and to L; the segment AP is longer than AI."}</metadata>
+<!-- figure g24-cyq-arc-midpoint from figs/G24/g24-cyq-arc-midpoint.py, function arc; fig:cyq-arc-midpoint -->
+<metadata id="m3-figure">{"name": "g24-cyq-arc-midpoint", "source": "figs/G24/g24-cyq-arc-midpoint.py", "function": "arc", "labels": ["fig:cyq-arc-midpoint"], "sha256": "9412555e39a16c544e0f7127958b8e1c291b2d715896250f0bf2d0833c7fd449", "alt": "A triangle ABC with its circumcircle. The bisector of the angle at A passes through the incentre I and meets the circumcircle again at L below BC. A dashed circle with the centre L passes through B, I and C. A point P of the dashed circle inside the triangle is joined to A and to L; the segment AP is longer than AI."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -49,16 +49,16 @@
 <path fill="#1f2328" d="M 167.47 97.28 C 167.47 96.35 166.71 95.59 165.78 95.59 C 164.85 95.59 164.1 96.35 164.1 97.28 C 164.1 98.21 164.85 98.97 165.78 98.97 C 166.71 98.97 167.47 98.21 167.47 97.28 Z M 167.47 97.28 "/>
 <path fill="#1f2328" d="M 96.41 156.25 C 96.41 155.32 95.66 154.57 94.73 154.57 C 93.79 154.57 93.04 155.32 93.04 156.25 C 93.04 157.19 93.79 157.94 94.73 157.94 C 95.66 157.94 96.41 157.19 96.41 156.25 Z M 96.41 156.25 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="86.672" y="67.723"/>
+<use xlink:href="#glyph-0-0" x="85.712" y="60.823"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="49.841" y="73.541"/>
+<use xlink:href="#glyph-0-1" x="50.8" y="66.611"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="70.47" y="9.697"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="13.756" y="106.015"/>
+<use xlink:href="#glyph-0-3" x="13.53" y="99.595"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="170.547" y="101.275"/>

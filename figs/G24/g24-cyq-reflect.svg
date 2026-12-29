@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.75pt" height="246.23pt" viewBox="0 0 215.75 246.23">
-<!-- figure g24-cyq-reflect from figs/G24/g24-cyq-reflect.py, function picture; no label -->
-<metadata id="m3-figure">{"name": "g24-cyq-reflect", "source": "figs/G24/g24-cyq-reflect.py", "function": "picture", "labels": [], "sha256": "0feceb6ff5ee74c739242dba22ca034f94c3c23b15979280baf22e0797750f3a", "alt": "An acute triangle ABC inside its circumcircle with centre O. The orthocentre H is joined to its three mirror images in the side lines: H_a below BC, H_b beyond CA and H_c beyond AB, and all three lie on the circumcircle. The point H' is the mirror image of H in the midpoint M of BC; it lies on the circle opposite to A, and the diameter AH' passes through O. A dashed circle through B, H and C has the same size as the circumcircle."}</metadata>
+<!-- figure g24-cyq-reflect from figs/G24/g24-cyq-reflect.py, function picture; fig:cyq-reflect -->
+<metadata id="m3-figure">{"name": "g24-cyq-reflect", "source": "figs/G24/g24-cyq-reflect.py", "function": "picture", "labels": ["fig:cyq-reflect"], "sha256": "2ce618d8ef95bea4004c12c49fc462ca546d14a8afea573ecccf71ad0e1909fb", "alt": "An acute triangle ABC inside its circumcircle with centre O. The orthocentre H is joined to its three mirror images in the side lines: H_a below BC, H_b beyond CA and H_c beyond AB, and all three lie on the circumcircle. The point H' is the mirror image of H in the midpoint M of BC; it lies on the circle opposite to A, and the diameter AH' passes through O. A dashed circle through B, H and C has the same size as the circumcircle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -70,13 +70,13 @@
 <path fill="#1f2328" d="M 55.48 31.02 C 55.48 30.09 54.73 29.34 53.79 29.34 C 52.86 29.34 52.11 30.09 52.11 31.02 C 52.11 31.96 52.86 32.71 53.79 32.71 C 54.73 32.71 55.48 31.96 55.48 31.02 Z M 55.48 31.02 "/>
 <path fill="#1f2328" d="M 128.87 203.99 C 128.87 203.06 128.11 202.3 127.18 202.3 C 126.25 202.3 125.49 203.06 125.49 203.99 C 125.49 204.93 126.25 205.68 127.18 205.68 C 128.11 205.68 128.87 204.93 128.87 203.99 Z M 128.87 203.99 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="76.056" y="57.644"/>
+<use xlink:href="#glyph-0-0" x="92.472" y="62.769"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="112.535" y="113.157"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="110.896" y="139.123"/>
+<use xlink:href="#glyph-0-2" x="96.215" y="139.123"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="84.138" y="11.628"/>

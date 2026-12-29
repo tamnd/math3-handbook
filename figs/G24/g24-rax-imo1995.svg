@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.07pt" height="232.89pt" viewBox="0 0 212.07 232.89">
 <!-- figure g24-rax-imo1995 from figs/G24/g24-rax-imo1995.py, function imo1995_fig; fig:rax-imo1995 -->
-<metadata id="m3-figure">{"name": "g24-rax-imo1995", "source": "figs/G24/g24-rax-imo1995.py", "function": "imo1995_fig", "labels": ["fig:rax-imo1995"], "sha256": "f88ea759fe4585131863c89efe4f927871561c66d7516b51e385eda7d2da7909", "alt": "Four points A, B, C, D on a horizontal line, with the circles on the diameters AC and BD, which meet at X above and Y below the line. The common chord XY is dashed and meets the line at Z. A point P on XY between Z and X is joined to C and to B; these lines go on to meet the circles again at M and N. A dashed circle passes through A, M, N and D, and the lines AM, DN and XY meet at one point S."}</metadata>
+<metadata id="m3-figure">{"name": "g24-rax-imo1995", "source": "figs/G24/g24-rax-imo1995.py", "function": "imo1995_fig", "labels": ["fig:rax-imo1995"], "sha256": "329f3b09cbb284177fd5e691210de00a86d493013df86c8d056ade37203fcb90", "alt": "Four points A, B, C, D on a horizontal line, with the circles on the diameters AC and BD, which meet at X above and Y below the line. The common chord XY is dashed and meets the line at Z. A point P on XY between Z and X is joined to C and to B; these lines go on to meet the circles again at M and N. A dashed circle passes through A, M, N and D, and the lines AM, DN and XY meet at one point S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

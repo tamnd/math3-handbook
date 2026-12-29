@@ -55,6 +55,10 @@ def cq(c):
         c.segment(P1, Q1, color="ink", width=1.0)
         c.label(Q1, name, pos=math.degrees(math.atan2(Q1[1] - P1[1], Q1[0] - P1[0])))
     ctr = (A + B + C + D + E + F) / 6
+    fixed = {"A": 180, "C": 225, "F": 180, "D": -110}  # labels clear of the lines and circles
     for P, n in zip(V, "ABCDEF"):
-        point_out(c, P, n, ctr)
+        if n in fixed:
+            c.point(P, n, pos=fixed[n])
+        else:
+            point_out(c, P, n, ctr)
     point_out(c, M, "M", ctr)

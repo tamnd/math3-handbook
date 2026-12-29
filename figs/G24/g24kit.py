@@ -22,7 +22,7 @@ the centre of the nine-point circle.
     inverse(P, centre, k)               the inverse of P in the circle with this centre and radius k
     reflect(P, X, Y)                    the mirror image of P in the line XY
     dangle(A, B, C), dline(P, Q, R, S)  directed angles in degrees, in [0, 180)
-    angle_mark, equal_angles, equal_lengths, right_mark, turn_arrow     marks on a Canvas of mhb.figlib
+    point_out, angle_mark, equal_angles, equal_lengths, right_mark, turn_arrow     labels and marks on a Canvas
 
 Run `python3 g24kit.py` for the self-test: it checks the incidences to 1e-9 on random figures and on the triangle with
 the sides 13, 14 and 15.
@@ -254,6 +254,11 @@ def touch_points(centre, A, B, C):
 
 
 # ------------------------------------------------------------------------------------------------ marks
+def point_out(cv, P, name: str, centre, **kw):
+    """A dot at P with its label on the side away from the centre (of a circle or of the figure)."""
+    cv.point(P, name, pos=math.degrees(math.atan2(P[1] - centre[1], P[0] - centre[0])), **kw)
+
+
 def angle_mark(cv, V, P, Q, n: int = 1, r: float = 9.0, color="ink", label=None, step: float = 2.2):
     """n arcs (r in points) in the ordinary angle PVQ, which is less than 180 degrees."""
     a, b = (P, Q) if orient(V, P, Q) > 0 else (Q, P)

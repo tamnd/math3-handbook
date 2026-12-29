@@ -2,26 +2,20 @@
 title: Exercises
 ---
 
-Use directed angles where you can. In each proof, say which points may coincide, and check the positions where you pass to ordinary angles.
-
 ::: exercise exr:cyq-orthic-angles {level=1}
 An acute triangle $ABC$ has $\angle A = 40^\circ$, $\angle B = 65^\circ$ and $\angle C = 75^\circ$. Find the angles of its orthic triangle $DEF$ and the angle $\angle BHC$.
 :::
 
 ::: exercise exr:cyq-antiparallel-numbers {level=1}
-A triangle $ABC$ has $\angle B = 70^\circ$ and $\angle C = 40^\circ$. A circle through $B$ and $C$ meets the sides $AB$ and $AC$ again at inner points $P$ and $Q$. Find the angles of the triangle $APQ$, and the angle between the lines $PQ$ and $AO$. Which side of $APQ$ has the length $\lvert AP \rvert$?
+A triangle $ABC$ has $\angle B = 70^\circ$ and $\angle C = 40^\circ$. A circle through $B$ and $C$ meets the sides $AB$ and $AC$ again at inner points $P$ and $Q$. Find the angles of the triangle $APQ$, and the angle between the lines $PQ$ and $AO$. Which other side of $APQ$ is as long as $AP$?
 :::
 
 ::: exercise exr:cyq-touch-points {level=1}
 The incircle of a triangle $ABC$ touches $BC$, $CA$, $AB$ at $D$, $E$, $F$. Prove that the circles $AEF$, $BFD$ and $CDE$ pass through the incentre $I$, and find their radii in terms of $\lvert AI \rvert$, $\lvert BI \rvert$, $\lvert CI \rvert$.
 :::
 
-::: exercise exr:cyq-equal-radii {level=2}
-Let $ABC$ be a triangle with no right angle, with the orthocentre $H$ and the circumradius $R$.
-
-(a) Prove that $A$ is the orthocentre of the triangle $HBC$.
-
-(b) Use @thm:cyq-reflect-orthocentre to prove that the circle $BHC$ has the radius $R$. (@exr:dan-altitudes reached this by a chase.)
+::: exercise exr:cyq-no-other-circle {level=2}
+Let $ABC$ be a triangle with no right angle. Prove that the six groups of @prop:cyq-six-circles are the only groups of four of the points $A$, $B$, $C$, $D$, $E$, $F$, $H$ that lie on one circle.
 :::
 
 ::: exercise exr:cyq-area-orthic {level=2}
@@ -36,6 +30,12 @@ Let $L$ be the second point of the bisector at $A$ on the circumcircle $\Gamma$ 
 (a) Prove that the tangent to $\Gamma$ at $L$ is parallel to $BC$.
 
 (b) Prove that $\lvert LB \rvert^2 = \lvert LK \rvert \cdot \lvert LA \rvert$.
+:::
+
+::: exercise exr:cyq-pivot {level=2}
+Let $D$, $E$, $F$ and a common point $M$ of the three circles be as in @thm:cyq-miquel-triangle, and let $M$ be none of the points $D$, $E$, $F$. Prove that
+$$ \measuredangle(MD, BC) \equiv \measuredangle(ME, CA) \equiv \measuredangle(MF, AB) . $$
+Deduce that if $MF \perp AB$, then also $MD \perp BC$ and $ME \perp CA$.
 :::
 
 ::: exercise exr:cyq-outer-bisectors {level=3}
@@ -66,10 +66,6 @@ Prove that the Miquel point of a complete quadrilateral and the centres of its f
 Let $ABCD$ be a convex quadrilateral. The bisectors of the angles at $A$ and $B$ meet at $P$, at $B$ and $C$ at $Q$, at $C$ and $D$ at $R$, and at $D$ and $A$ at $S$. Assume that $P$, $Q$, $R$, $S$ are four different points, no three of them collinear. Prove that they lie on a circle.
 :::
 
-::: exercise exr:cyq-imo2013 {level=4 source=imo2013}
-Let $ABC$ be an acute triangle with the orthocentre $H$, and let $W$ be a point of the side $BC$ strictly between $B$ and $C$. Let $M$ and $N$ be the feet of the altitudes from $B$ and $C$. Let $\omega_1$ be the circle $BWN$, and let $X$ be the point of $\omega_1$ with $WX$ a diameter. In the same way let $\omega_2$ be the circle $CWM$, and let $WY$ be a diameter of $\omega_2$. Prove that $X$, $Y$, $H$ are collinear. (IMO 2013, Problem 4 [@imo2013].)
-:::
-
 ::: exercise exr:cyq-imo2014 {level=4 source=imo2014}
 The points $P$ and $Q$ lie on the side $BC$ of an acute triangle $ABC$, with $\angle PAB = \angle BCA$ and $\angle CAQ = \angle ABC$. The points $M$ and $N$ lie on the lines $AP$ and $AQ$, with $P$ the midpoint of $AM$ and $Q$ the midpoint of $AN$. Prove that the lines $BM$ and $CN$ meet on the circumcircle of $ABC$. (IMO 2014, Problem 4 [@imo2014].)
 :::
@@ -79,11 +75,10 @@ Let $\Gamma$ be the circumcircle of an acute triangle $ABC$. The points $D$ and 
 :::
 
 ::: exercise exr:cyq-imo2024 {level=4 source=imo2024}
-Let $ABC$ be a triangle with $\lvert AB \rvert < \lvert AC \rvert < \lvert BC \rvert$, with the incentre $I$ and the incircle $\omega$. Let $X$ be the point of the line $BC$, other than $C$, such that the line through $X$ parallel to $AC$ touches $\omega$. In the same way, let $Y \ne B$ be the point of $BC$ such that the line through $Y$ parallel to $AB$ touches $\omega$. The line $AI$ meets the circumcircle again at $P$. Let $K$ and $L$ be the midpoints of $AC$ and $AB$. Prove that $\angle KIL + \angle YPX = 180^\circ$. (IMO 2024, Problem 4 [@imo2024].)
+Let $ABC$ be a triangle with $\lvert AB \rvert < \lvert AC \rvert < \lvert BC \rvert$, with the incentre $I$ and the incircle $\omega$. Let $X$ be the point of the line $BC$, other than $C$, such that the line through $X$ parallel to $AC$ touches $\omega$. Also let $Y \ne B$ be the point of $BC$ such that the line through $Y$ parallel to $AB$ touches $\omega$. The line $AI$ meets the circumcircle again at $P$. Let $K$ and $L$ be the midpoints of $AC$ and $AB$. Prove that $\angle KIL + \angle YPX = 180^\circ$. (IMO 2024, Problem 4 [@imo2024].)
 :::
 
 ## Talk about it
 
 - In @ex:cyq-imo2022 the second circle $CDQS$ did all the work, and the statement did not mention it. Look back at the other problems of this chapter. Which fourth point or second circle did each one need, and how could you see it in a figure?
-- @exr:cyq-imo2014 has a short proof with similar triangles. Chapter 9 proves it again with coordinates. Before you read that, guess which proof is easier to find in a contest and which is easier to check.
 - Directed angles removed most cases from our proofs, but each solution still had a paragraph on positions. Find such a paragraph, and discuss whether a figure could replace it.

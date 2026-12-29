@@ -1,0 +1,16 @@
+code: D9
+title: Hàm Boole
+slug: boolean-functions
+level: graduate
+budget: 350
+prerequisites: [D4]
+lean_lib: D9
+chapters:
+  - 01-fourier-expansion
+  - 02-influences
+  - 03-degree-and-sensitivity
+  - 04-noise-stability
+source: content/D9-boolean-functions/volume.yaml
+source_hash: "50f859a7"
+translator: agent
+reviewed_by: ""

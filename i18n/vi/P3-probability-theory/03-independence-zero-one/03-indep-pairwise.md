@@ -1,7 +1,7 @@
 ---
 title: Độc lập từng đôi không phải là độc lập toàn phần
 source: content/P3-probability-theory/03-independence-zero-one/03-indep-pairwise.md
-source_hash: "cecc7461"
+source_hash: "2aadc89d"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Với phần 3, mỗi $B_i$ với $i \in S \cap T$ xuất hiện hai lần trong
 
 Chương trình kiểm tra phần 2, và do đó cả phần 1, bằng cách đếm các hạt giống, với $k = 2, \ldots, 6$. Nó kiểm tra phần 3 cho một bộ ba mặt nạ với $k = 3$. Với $k$ bit, nó dùng mặt nạ của $S$, một số từ $1$ đến $2^k - 1$, và tính chẵn lẻ của các bit của $x$ trong $S$.
 
-::: algorithm alg:indep-pairwise-bits (Các bit độc lập từng đôi)
+::: algorithm alg:indep-pairwise-bits (Các bit độc lập từng đôi) {lean="none: được các phép thử Go kiểm tra"}
 Đầu vào: một hạt giống $x \in \{0, 1\}^k$, được mã hóa thành một số từ $0$ đến $2^k - 1$, và một mặt nạ $s$ từ $1$ đến $2^k - 1$.
 
 1. Tính các bit của $x$ ở các vị trí của $s$: phép AND theo bit của $x$ và $s$.

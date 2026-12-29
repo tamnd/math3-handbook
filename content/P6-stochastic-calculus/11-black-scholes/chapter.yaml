@@ -1,0 +1,5 @@
+title: "The Black-Scholes model"
+budget: 28
+concepts: [self-financing-strategy, arbitrage-opportunity, european-option, equivalent-martingale-measure, complete-market, black-scholes-equation, black-scholes-formula, option-greeks, implied-volatility, local-volatility]
+figures: [p6-bsm-call, p6-bsm-paths, p6-bsm-densities, p6-bsm-surface, p6-bsm-greeks, p6-bsm-hedge, p6-bsm-hedging-error, p6-bsm-skew, p6-bsm-binomial]
+sources: [bachelier1900, blackscholes1973, merton1973, harrisonkreps1979, harrisonpliska1981, delbaenschachermayer1994, dupire1994, elkarouijeanblancshreve1998, gatheraljaissonrosenbaum2018, karatzasshreve1991, oksendal2003, shreve2004, mathlib2026, degenneledvinkamarionpfaffelhuber2025, coelho2026]

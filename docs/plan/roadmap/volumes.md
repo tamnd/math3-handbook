@@ -9,10 +9,10 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | elementary | 8 | 1,546 |
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
-| undergraduate | 54 | 23,020 |
+| undergraduate | 54 | 23,061 |
 | graduate | 86 | 38,260 |
 | research | 137 | 55,600 |
-| total | 302 | 123,676 |
+| total | 302 | 123,717 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | G Geometry and topology | 44 | 18,908 |
 | T Number theory | 22 | 9,350 |
 | D Discrete mathematics | 26 | 10,300 |
-| P Probability and statistics | 19 | 7,948 |
+| P Probability and statistics | 19 | 7,989 |
 | C Computation and applications | 42 | 17,718 |
 | X Frontiers | 15 | 6,250 |
 
@@ -109,7 +109,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G5](G-geometry.md#g5-algebraic-topology) | Algebraic Topology | 3 | G1, A4 | 500 |
 | [T4](T-number-theory.md#t4-elliptic-curves) | Elliptic Curves | 3 | T1, A5, N5 | 400 |
 | [D4](D-discrete.md#d4-probabilistic-method) | Probabilistic Method | 3 | D3, P3 | 400 |
-| [P3](P-probability.md#p3-probability-theory) | Probability Theory | 3 | P1, N6 | 466 |
+| [P3](P-probability.md#p3-probability-theory) | Probability Theory | 3 | P1, N6 | 507 |
 | [C3](C-computation.md#c3-numerical-linear-algebra) | Numerical Linear Algebra | 3 | C1 | 400 |
 | [C4](C-computation.md#c4-optimization) | Optimization | 3 | N2, N3, A2 | 450 |
 | [C5](C-computation.md#c5-data-analysis) | Data Analysis | 3 | P2, C3, C4, D3 | 400 |

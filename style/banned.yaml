@@ -70,7 +70,7 @@ entries:
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.
     use: main
-    allow: [pivotal category, pivotal categories, pivotal structure, pivotal structures]
+    allow: [pivotal category, pivotal categories, pivotal structure, pivotal structures, pivotal coordinate, pivotal coordinates]
   - phrase: key idea
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.

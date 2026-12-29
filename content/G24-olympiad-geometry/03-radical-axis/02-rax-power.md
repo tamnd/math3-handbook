@@ -15,6 +15,8 @@ Let $\Gamma$ be a circle, let $P$ be a point, and let $\ell$ be a line through $
 $$ \overline{PA} \cdot \overline{PB} = \operatorname{pow}(P, \Gamma) . $$
 :::
 
+@fig:rax-power shows a point $P$ inside the circle and a point $P$ outside.
+
 ::: figure fig:rax-power {fig=g24-rax-power width=0.9}
 (a) For $P$ inside, $P$ is between $A$ and $B$ and the product is negative. (b) For $P$ outside, the secant and the tangent give the same positive number. The foot $F$ of the perpendicular from $O$ is the midpoint of the chord.
 :::

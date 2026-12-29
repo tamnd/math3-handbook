@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.42pt" height="252.09pt" viewBox="0 0 244.42 252.09">
-<!-- figure g24-cyq-complete-quadrilateral from figs/G24/g24-cyq-complete-quadrilateral.py, function cq; no label -->
-<metadata id="m3-figure">{"name": "g24-cyq-complete-quadrilateral", "source": "figs/G24/g24-cyq-complete-quadrilateral.py", "function": "cq", "labels": [], "sha256": "6aba385e8977864a95c01f9177e95a9ac455f14900e703a5af332bc961adb480", "alt": "Four lines a, b, c, d in general position meet at six points A, B, C, D, E, F. The circumcircles of the four triangles ABC, AEF, BFD and CDE are drawn in four colours, and all four pass through one point M."}</metadata>
+<!-- figure g24-cyq-complete-quadrilateral from figs/G24/g24-cyq-complete-quadrilateral.py, function cq; fig:cyq-complete-quadrilateral -->
+<metadata id="m3-figure">{"name": "g24-cyq-complete-quadrilateral", "source": "figs/G24/g24-cyq-complete-quadrilateral.py", "function": "cq", "labels": ["fig:cyq-complete-quadrilateral"], "sha256": "fd947616e5980ed1029f5fefe847fcea426c6dc7d2d4b3204af416077b5996a7", "alt": "Four lines a, b, c, d in general position meet at six points A, B, C, D, E, F. The circumcircles of the four triangles ABC, AEF, BFD and CDE are drawn in four colours, and all four pass through one point M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -87,22 +87,22 @@
 <use xlink:href="#glyph-0-3" x="31.32" y="75.242"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="70.4" y="26.421"/>
+<use xlink:href="#glyph-0-4" x="63.285" y="34.164"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="21.906" y="188.513"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="147.168" y="189.402"/>
+<use xlink:href="#glyph-0-6" x="133.951" y="189.119"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="215.464" y="188.089"/>
+<use xlink:href="#glyph-0-7" x="206.474" y="189.784"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-8" x="122.595" y="121.324"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="48.416" y="85.114"/>
+<use xlink:href="#glyph-0-9" x="47.625" y="91.857"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="165.244" y="68.838"/>

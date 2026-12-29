@@ -1,0 +1,13 @@
+key: buhrmandewolf2002
+type: article
+authors: [Harry Buhrman, Ronald de Wolf]
+title: "Complexity measures and decision tree complexity: a survey"
+journal: Theoretical Computer Science
+volume: 288
+number: 1
+year: 2002
+pages: 21-43
+doi: 10.1016/s0304-3975(01)00144-x
+url: https://homepages.cwi.nl/~rdewolf/publ/qc/dectree.pdf
+open: true
+note: A survey of the depth, the certificates, the sensitivity, the block sensitivity and the degree of Boolean functions, with the known bounds between them and their quantum and randomized forms.

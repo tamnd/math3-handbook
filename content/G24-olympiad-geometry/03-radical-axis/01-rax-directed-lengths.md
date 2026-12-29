@@ -45,6 +45,8 @@ A point $P$ of the line $AB$ divides the segment $AB$ in two parts. The ratio of
 Let $A \ne B$ be points of a line $\ell$. For each point $P$ of $\ell$ other than $B$, put $r(P) = \overline{AP} / \overline{PB}$. Then $r$ takes every real value except $-1$, and each value at exactly one point. Also $r(P) > 0$ exactly when $P$ is between $A$ and $B$, and $r(P) < -1$ exactly when $B$ is between $A$ and $P$.
 :::
 
+@fig:rax-signed-ratio shows the sign of $r$ on the line, and the graph of $r$.
+
 ::: figure fig:rax-signed-ratio {fig=g24-rax-signed-ratio width=0.95}
 (a) The sign of $r(P)$ on the three pieces of the line $AB$. (b) The graph of $r$ for $A$ at $0$ and $B$ at $1$. It never meets the dashed line at the height $-1$.
 :::

@@ -72,7 +72,10 @@ def panel(c, A, B, C, D, E, F, wA, wB, wC, M, marks, ext=None):
             v = rotate(M, X, th) - X
             angle_mark(c, X, M, X + v / np.linalg.norm(v), r=8.0)
     for P, n in ((A, "A"), (B, "B"), (C, "C"), (D, "D"), (E, "E"), (F, "F")):
-        point_out(c, P, n, G)
+        if n == "D" and marks:
+            c.point(P, n, pos=45)  # panel (a): the label clear of the circles
+        else:
+            point_out(c, P, n, G)
     point_out(c, M, "M", G if not inside(M, A, B, C) else F)
 
 

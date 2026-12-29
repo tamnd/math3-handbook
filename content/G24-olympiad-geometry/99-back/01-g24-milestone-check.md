@@ -6,7 +6,7 @@ This check has twelve problems, one for each chapter of the book. Work with pape
 
 ## Angles and circles
 
-1. Two circles meet at $A$ and $B$. A line through $A$ meets the first circle again at $C$ and the second circle again at $D$. The line $CB$ meets the second circle again at $F$. Prove with directed angles that the tangent of the first circle at $C$ is parallel to $DF$. Why does the proof need no cases?
+1. Let $D$ be a point of the line $BC$ of a triangle $ABC$, other than $B$ and $C$. The circle through $A$, $B$ and $D$ meets the line $AC$ again at $E$, and the circle through $A$, $C$ and $D$ meets the line $AB$ again at $F$. Prove with directed angles that the reflection in the line $BC$ takes the line $DE$ to the line $DF$. Why does the proof need no cases?
 2. In an acute triangle $ABC$ with $\angle A = 60^\circ$, let $O$ be the circumcentre, $H$ the orthocentre and $I$ the incentre. Prove that $B$, $C$, $O$, $H$ and $I$ lie on one circle.
 3. Two circles meet at $P$ and $Q$. A line touches one circle at $A$ and the other at $B$. Prove that the line $PQ$ meets $AB$ at its midpoint $M$. Let $AB = 12$ and $PQ = 5$, with $P$ between $M$ and $Q$. Find $MP$.
 
@@ -20,7 +20,7 @@ This check has twelve problems, one for each chapter of the book. Work with pape
 
 7. The point $P$ lies on the circumcircle of an equilateral triangle $ABC$, on the arc $BC$ that does not contain $A$. Let $PB = 3$ and $PC = 5$. Find $PA$ and the side of the triangle.
 8. The squares $ABDE$ and $ACFG$ lie outside the triangle $ABC$. Prove with complex numbers that the segments $BG$ and $CE$ are equal and perpendicular.
-9. The incentre $I$ of a triangle has the barycentric coordinates $(a : b : c)$, and the Nagel point $N_a$ has the coordinates $(s - a : s - b : s - c)$. Prove that the centroid $G$ lies on the segment $IN_a$ and cuts it in the ratio $IG : GN_a = 1 : 2$.
+9. The incentre $I$ of a triangle that is not equilateral has the barycentric coordinates $(a : b : c)$, and the Nagel point $N_a$ has the coordinates $(s - a : s - b : s - c)$. Prove that the centroid $G$ lies on the segment $IN_a$ and cuts it in the ratio $IG : GN_a = 1 : 2$.
 
 ## Inversion and projective tools
 

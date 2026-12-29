@@ -77,5 +77,8 @@ def imo2022(c):
     equal_angles(c, [(B, A, T), (E, T, A)], n=1, r=10.0)
     ctr = (A + B + C + D + E) / 5
     for X, n in zip(poly + [P, Q, R, S], "ABCDEPQRS"):
-        point_out(c, X, n, ctr)
+        if n == "A":
+            c.point(X, n, pos=0)
+        else:
+            point_out(c, X, n, ctr)
     c.point(T, "T", pos=0)

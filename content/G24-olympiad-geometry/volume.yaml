@@ -8,3 +8,5 @@ prerequisites: [S24]
 lean_lib: G24
 chapters:
   - 01-directed-angles
+  - 02-angle-chasing
+  - 03-radical-axis

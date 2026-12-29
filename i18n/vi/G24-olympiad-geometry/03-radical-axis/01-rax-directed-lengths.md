@@ -1,7 +1,7 @@
 ---
 title: "Độ dài đại số"
 source: content/G24-olympiad-geometry/03-radical-axis/01-rax-directed-lengths.md
-source_hash: "bae836d0"
+source_hash: "3310151c"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,8 @@ Một điểm $P$ của đường thẳng $AB$ chia đoạn thẳng $AB$ thành 
 ::: proposition prop:rax-signed-ratio (Tỉ số đại số) {lean="none: G24 không viết Lean"}
 Cho $A \ne B$ là hai điểm của một đường thẳng $\ell$. Với mỗi điểm $P$ của $\ell$ khác $B$, đặt $r(P) = \overline{AP} / \overline{PB}$. Khi đó $r$ nhận mọi giá trị thực trừ $-1$, và nhận mỗi giá trị tại đúng một điểm. Ngoài ra, $r(P) > 0$ khi và chỉ khi $P$ nằm giữa $A$ và $B$, còn $r(P) < -1$ khi và chỉ khi $B$ nằm giữa $A$ và $P$.
 :::
+
+@fig:rax-signed-ratio cho thấy dấu của $r$ trên đường thẳng và đồ thị của $r$.
 
 ::: figure fig:rax-signed-ratio {fig=g24-rax-signed-ratio width=0.95}
 (a) Dấu của $r(P)$ trên ba phần của đường thẳng $AB$. (b) Đồ thị của $r$ với $A$ ở số $0$ và $B$ ở số $1$. Đồ thị không bao giờ gặp đường thẳng nét đứt ở độ cao $-1$.

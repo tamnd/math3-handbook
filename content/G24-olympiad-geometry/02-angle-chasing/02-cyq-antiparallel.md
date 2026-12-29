@@ -2,7 +2,7 @@
 title: Antiparallel lines
 ---
 
-Draw an acute triangle $ABC$ with its circumcentre $O$, and the line $EF$ through the feet of two altitudes. The line $AO$ seems to be perpendicular to $EF$. The two lines have nothing in common at first sight: one comes from the circumcircle and the other from the altitudes. The link is a third line, the tangent to the circumcircle at $A$. Equation (1) of @sec:cyq-altitudes says how $EF$ sits between the lines $AB$ and $AC$. This section gives that relation a name.
+Draw an acute triangle $ABC$ with its circumcentre $O$, and the line $EF$ through the feet of two altitudes. The line $AO$ seems to be perpendicular to $EF$. The link is a third line, the tangent to the circumcircle at $A$. Equation (1) of @sec:cyq-altitudes says how $EF$ sits between the lines $AB$ and $AC$. This section names that relation.
 
 ## Lines that are parallel in a mirror
 
@@ -27,8 +27,10 @@ Let $ABC$ be a triangle with the circumcircle $\Gamma$, and let $t$ be the tange
 (c) Let $\ell$ be a line different from $BC$ that meets the line $AB$ at $P$ and the line $AC$ at $Q$, with $P \ne A$ and $Q \ne A$. If $P \ne B$ and $Q \ne C$, then $\ell$ is antiparallel to $BC$ exactly when $B$, $C$, $P$, $Q$ lie on one circle. If $P = B$, then $\ell$ is antiparallel to $BC$ exactly when the circle $BCQ$ touches the line $AB$ at $B$. If $Q = C$, then it is antiparallel exactly when the circle $BCP$ touches the line $AC$ at $C$.
 :::
 
+@fig:cyq-antiparallel shows the tangent $t$ and an antiparallel $PQ$ with its circle.
+
 ::: figure fig:cyq-antiparallel {fig=g24-cyq-antiparallel width=0.6}
-A circle through $B$ and $C$ meets the side lines again at $P$ and $Q$. The line $PQ$ is antiparallel to $BC$: the marked angles $\angle APQ$ and $\angle ACB$ are equal, and $PQ$ is parallel to the tangent $t$ at $A$.
+A circle through $B$ and $C$ meets the side lines again at $P$ and $Q$. The line $PQ$ is antiparallel to $BC$: the single arcs show $\angle APQ = \angle ACB$, and $PQ$ is parallel to the tangent $t$ at $A$. The line $AO$ is perpendicular to $PQ$, and the double arcs show that $AO$ and the altitude $AD$ make equal angles with the sides at $A$.
 :::
 
 ::: proof
@@ -43,11 +45,11 @@ Suppose that $P \ne B$ and $Q \ne C$. The four points $B$, $C$, $P$, $Q$ are the
 Suppose that $P = B$. Then $Q \ne C$, since otherwise $\ell = BC$. The points $B$, $Q$, $C$ are not collinear, because the line $BC$ meets $AC$ only at $C$. By @prop:dan-tangent for the circle $BQC$, the line $AB$ through $B$ touches it exactly when $\measuredangle(AB, BQ) \equiv \measuredangle BCQ = \measuredangle(BC, CA)$. As $BQ = \ell$, this is the definition again. The case $Q = C$ is the same with the roles of $B$ and $C$ exchanged, and it uses the symmetric form $\measuredangle(\ell, AC) \equiv \measuredangle(AB, BC)$ of the condition.
 :::
 
-In ordinary angles, for $P$ inside the side $AB$ and $Q$ inside the side $AC$, the proposition says that $\angle APQ = \angle ACB$ and $\angle AQP = \angle ABC$. The triangle $APQ$ is then similar to $ABC$ with the vertices $P$ and $Q$ exchanged, by @thm:smr-aa. This is the school form of an antiparallel.
+In ordinary angles, for $P$ inside the side $AB$ and $Q$ inside the side $AC$, the proposition says that $\angle APQ = \angle ACB$ and $\angle AQP = \angle ABC$. Indeed, the definition and its symmetric form give $\measuredangle APQ \equiv \measuredangle BCA$ and $\measuredangle PQA \equiv \measuredangle ABC$. Write $P - A = s(B - A)$ and $Q - A = t(C - A)$. The number $pv - qu$ of @def:dan-orientation for $A$, $P$, $Q$ is $st$ times the number for $A$, $B$, $C$. If $st > 0$, then $A$, $P$, $Q$ runs in the sense of $A$, $B$, $C$, and so of $B$, $C$, $A$ and of $P$, $Q$, $A$ (@lem:dan-orientation (a)). By @prop:dan-signed the ordinary angles are then equal. So the equations hold when $P$ and $Q$ are on the rays $AB$ and $AC$, or both on the opposite rays. If $st < 0$, the senses are opposite, and $\angle APQ = 180^\circ - \angle ACB$. With equal angles, the triangle $APQ$ is similar to $ABC$ with the vertices $P$ and $Q$ exchanged, by @thm:smr-aa. This is the school form of an antiparallel.
 
 ## The circumradius and the altitude
 
-The tangent at $A$ is perpendicular to $AO$, and the antiparallels are parallel to the tangent. This answers the question of the opening.
+The tangent at $A$ is perpendicular to $AO$, and the antiparallels are parallel to the tangent. This answers the question of the opening, as @fig:cyq-antiparallel shows.
 
 ::: proposition prop:cyq-circumradius-altitude (The circumradius and the altitude) {lean="none: Mathlib has the circumcentre and the altitude but not this relation"}
 Let $ABC$ be a triangle with the circumcentre $O$, and let $D$ be the foot of the altitude from $A$.
@@ -55,10 +57,6 @@ Let $ABC$ be a triangle with the circumcentre $O$, and let $D$ be the foot of th
 (a) $\measuredangle(AB, AO) \equiv \measuredangle(AD, AC)$. So the reflection in the bisector of the angle at $A$ maps the line $AO$ to the line $AD$.
 
 (b) Every line antiparallel to $BC$ is perpendicular to $AO$. In particular, if the triangle has no right angle, then $AO \perp EF$.
-:::
-
-::: figure fig:cyq-ao-altitude {fig=g24-cyq-ao-altitude width=0.55}
-The lines $AO$ and $AD$ make equal angles with the sides $AB$ and $AC$, so they are mirror images in the dashed bisector at $A$. The line $EF$ of two feet is perpendicular to $AO$.
 :::
 
 ::: proof
@@ -71,9 +69,7 @@ Also $AD \perp BC$, so $\measuredangle(AD, AC) \equiv \measuredangle(AD, BC) + \
 *(b)* A line antiparallel to $BC$ is parallel or equal to $t$ by @prop:cyq-antiparallel (b), and $t \perp AO$. So the line is perpendicular to $AO$. The line $EF$ is antiparallel to $BC$ by (1).
 :::
 
-Part (a) holds for every triangle. If the angle at $B$ is a right angle, then $O$ is the midpoint of $AC$ and $D = B$, and both sides of (a) are $\measuredangle(AB, AC)$. Two lines through a vertex that are mirror images in the bisector are called isogonal. Chapter 7 studies them; here we need only this pair.
-
-@exr:cyq-area-orthic uses (b) to find the area of an acute triangle from its orthic triangle.
+Two lines through a vertex that are mirror images in the bisector are called isogonal.
 
 ::: check chk:cyq-antiparallel
 1. In a triangle with $\angle B = 50^\circ$ and $\angle C = 60^\circ$, a line meets the sides $AB$ and $AC$ at inner points $P$ and $Q$ with $\angle APQ = 60^\circ$. Is $PQ$ antiparallel to $BC$? Do $B$, $C$, $Q$, $P$ lie on one circle? Find $\angle AQP$.
