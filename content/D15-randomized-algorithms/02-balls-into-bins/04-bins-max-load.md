@@ -52,7 +52,7 @@ The same count works for any number $m$ of balls. The load $X_j$ is at least $M$
 
 $$ \mathbb{P}(X_j \ge M) \le \binom{m}{M} \frac{1}{n^M} \le \frac{1}{M!}\Bigl(\frac{m}{n}\Bigr)^{M} \le \Bigl(\frac{em}{nM}\Bigr)^{M} . $$ {#eq:bins-one-load-m}
 
-@exr:bins-heavy uses this bound for $m = n \ln n$ balls.
+For $n \ln n \le m \le 2n \ln n$ balls, @exr:bins-heavy bounds the maximum load with @cor:bins-chernoff-forms.
 
 ::: pitfall pit:bins-mean-max (The mean is not the maximum)
 The mean load $m/n$ says little about the maximum load when $m/n$ is small. For $m = n$ the mean is $1$ for every $n$, but the maximum load tends to infinity. A system that is sized for the mean load fails at the fullest bin.

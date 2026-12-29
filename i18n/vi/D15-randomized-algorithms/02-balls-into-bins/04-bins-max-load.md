@@ -1,7 +1,7 @@
 ---
 title: "Tải lớn nhất"
 source: content/D15-randomized-algorithms/02-balls-into-bins/04-bins-max-load.md
-source_hash: "49408be2"
+source_hash: "8be47dfb"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Cùng phép đếm này dùng được cho mọi số $m$ viên bi. Tải $X_j$ 
 
 $$ \mathbb{P}(X_j \ge M) \le \binom{m}{M} \frac{1}{n^M} \le \frac{1}{M!}\Bigl(\frac{m}{n}\Bigr)^{M} \le \Bigl(\frac{em}{nM}\Bigr)^{M} . $$ {#eq:bins-one-load-m}
 
-@exr:bins-heavy dùng cận này cho $m = n \ln n$ viên bi.
+Với $n \ln n \le m \le 2n \ln n$ viên bi, @exr:bins-heavy chặn tải lớn nhất bằng @cor:bins-chernoff-forms.
 
 ::: pitfall pit:bins-mean-max (Trung bình không phải là giá trị lớn nhất)
 Tải trung bình $m/n$ nói rất ít về tải lớn nhất khi $m/n$ nhỏ. Với $m = n$, trung bình là $1$ với mọi $n$, nhưng tải lớn nhất tiến ra vô cùng. Một hệ thống được thiết kế cho tải trung bình sẽ hỏng ở hộp đầy nhất.
