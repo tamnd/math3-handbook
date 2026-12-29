@@ -4,21 +4,21 @@ title: Metric regularity
 
 Solve $x^2 = y$ for $x$ near $1$ and $y$ near $1$. The solution $\sqrt y$ moves by about $\frac12 \lvert y' - y \rvert$ when $y$ moves to $y'$. A different question is more useful in practice: if $x^2$ is near $y$, is $x$ near a solution? Here $\lvert x - \sqrt y \rvert = \lvert x^2 - y \rvert / (x + \sqrt y)$, so the distance to the solutions is at most a constant times the residual. This estimate is metric regularity. It needs no inverse function, and it makes sense for set-valued maps.
 
-In this section $X$ and $Y$ are Banach spaces. A set-valued map $F \colon X \rightrightarrows Y$ assigns a set $F(x) \subseteq Y$ to each $x$. Its graph is $\operatorname{gph} F = \{ (x, y) : y \in F(x) \}$, and $F^{-1}(y) = \{ x : y \in F(x) \}$. We put $\operatorname{dist}(x, \varnothing) = +\infty$.
+In this section $X$ and $Y$ are Banach spaces. A set-valued map $F \colon X \rightrightarrows Y$ assigns a set $F(x) \subseteq Y$ to each $x$. Its graph is $\operatorname{gra} F = \{ (x, y) : y \in F(x) \}$, and $F^{-1}(y) = \{ x : y \in F(x) \}$. We put $\operatorname{dist}(x, \varnothing) = +\infty$.
 
 ## The definition
 
 ::: definition def:vrnl-metric-regularity (Metric regularity) {lean="none: Mathlib has no metric regularity of a set-valued map"}
-Let $F \colon X \rightrightarrows Y$ and $(\bar x, \bar y) \in \operatorname{gph} F$. The map $F$ is metrically regular at $\bar x$ for $\bar y$ with the constant $\kappa \ge 0$ if there are neighborhoods $U$ of $\bar x$ and $V$ of $\bar y$ with
+Let $F \colon X \rightrightarrows Y$ and $(\bar x, \bar y) \in \operatorname{gra} F$. The map $F$ is metrically regular at $\bar x$ for $\bar y$ with the constant $\kappa > 0$ if there are neighborhoods $U$ of $\bar x$ and $V$ of $\bar y$ with
 $$ \operatorname{dist}(x, F^{-1}(y)) \le \kappa \operatorname{dist}(y, F(x)) \qquad \text{for all } x \in U , \ y \in V . $$ {#eq:vrnl-regular}
 The infimum of these constants is the modulus $\operatorname{reg} F(\bar x \mid \bar y)$.
 :::
 
 This property is **metric regularity**. The left side of @eq:vrnl-regular is the distance across, from $x$ to the solutions of $y \in F(x')$. The right side is the residual, the distance up from $y$ to the values at $x$ (@fig:vrnl-regularity). The estimate also says that $F^{-1}(y) \ne \varnothing$ for $y \in V$ as soon as $F(x) \ne \varnothing$ for some $x \in U$.
 
-For $F(x) = x^2$ on $\mathbb{R}$ at $\bar x = 1$, $\bar y = 1$, take $U = V = [1 - \delta, 1 + \delta]$ with $0 < \delta < 1$. For $x, y \in U$ the nearest solution of $x'^2 = y$ is $\sqrt y$, and
+For $F(x) = x^2$ on $\mathbb{R}$ at $\bar x = 1$, $\bar y = 1$, take $U = V = [1 - \delta, 1 + \delta]$ with $0 < \delta < 1$. For $x, y \in U$ the nearest solution of $x'^2 = y$ is $\sqrt y$, and for $y \ne x^2$
 $$ \frac{\operatorname{dist}(x, F^{-1}(y))}{\lvert y - x^2 \rvert} = \frac{1}{x + \sqrt y} \le \kappa(\delta) = \frac{1}{(1 - \delta) + \sqrt{1 - \delta}} . $$
-The bound is attained at $x = y = 1 - \delta$ in the limit, so $\kappa(\delta)$ is the best constant for these neighborhoods. For $\delta = 0.1$ it is $0.540926$, and as $\delta \to 0$ it tends to $\frac12$. So $\operatorname{reg} F(1 \mid 1) = \frac12 = 1 / F'(1)$. The function `SquareKappa` checks $\kappa(\delta)$ on a grid.
+The bound is attained at $x = y = 1 - \delta$, so $\kappa(\delta)$ is the best constant for these neighborhoods. For $\delta = 0.1$ it is $0.540926$, and as $\delta \to 0$ it tends to $\frac12$. So $\operatorname{reg} F(1 \mid 1) = \frac12 = 1 / F'(1)$. The function `SquareKappa` checks $\kappa(\delta)$ on a grid.
 
 ```go file=examples/C17/variational/variational.go region=square
 for i := 0; i < n; i++ {
@@ -39,7 +39,7 @@ exact = 1 / ((1 - delta) + math.Sqrt(1-delta))
 At $\bar x = 0$, $\bar y = 0$ the same map is not metrically regular. For $y < 0$ the set $F^{-1}(y)$ is empty, so the left side of @eq:vrnl-regular is $+\infty$ while the right side is finite. Here $F'(0) = 0$ is not onto.
 
 ::: figure fig:vrnl-regularity {fig=c17-vrnl-regularity width=0.8}
-The graph of $F(x) = x^2$ near $(1, 1)$. For the point $(x, y)$, the residual $\lvert y - x^2 \rvert$ is the vertical distance up to the graph, and $\operatorname{dist}(x, F^{-1}(y)) = \lvert x - \sqrt y \rvert$ is the horizontal distance across to it. Their ratio is $1/(x + \sqrt y)$, near $\frac12$.
+The graph of $F(x) = x^2$ near $(1, 1)$. The axes cross at $(0.5, 0.45)$. For the point $(x, y)$, the residual $\lvert y - x^2 \rvert$ is the vertical distance up to the graph, and $\operatorname{dist}(x, F^{-1}(y)) = \lvert x - \sqrt y \rvert$ is the horizontal distance across to it. Their ratio is $1/(x + \sqrt y)$, near $\frac12$.
 :::
 
 ## The theorem of Lyusternik and Graves
@@ -57,7 +57,7 @@ Choose $\alpha, \beta > 0$ with $\alpha + \kappa \bigl( \beta + (\lVert A \rVert
 
 Let $x \in U$ and $y \in V$, and put $r_0 = \lVert y - F(x) \rVert$. By @eq:vrnl-strict with $u = x$ and $u' = \bar x$,
 $$ r_0 \le \lVert y - F(\bar x) \rVert + \lVert F(x) - F(\bar x) \rVert < \beta + (\lVert A \rVert + \varepsilon) \alpha . $$
-Put $x_0 = x$. Given $x_n$, choose $h_n$ with $A h_n = y - F(x_n)$ and $\lVert h_n \rVert \le c \lVert y - F(x_n) \rVert$, and put $x_{n+1} = x_n + h_n$. We show by induction that
+If $r_0 = 0$, then $x \in F^{-1}(y)$ and the estimate holds. So let $r_0 > 0$. Put $x_0 = x$. Given $x_n$, choose $h_n$ with $A h_n = y - F(x_n)$ and $\lVert h_n \rVert \le c \lVert y - F(x_n) \rVert$, and put $x_{n+1} = x_n + h_n$. We show by induction that
 $$ \lVert y - F(x_n) \rVert \le q^n r_0 \quad \text{and} \quad \lVert x_n - x \rVert \le c (1 + q + \cdots + q^{n-1}) r_0 . $$
 For $n = 0$ this holds. Assume it for $n$. Then $\lVert h_n \rVert \le c q^n r_0$, and $\lVert x_{n+1} - x \rVert \le c (1 + \cdots + q^n) r_0 < \kappa r_0$. So $x_n$ and $x_{n+1}$ lie in $B(\bar x, \delta)$, as $\alpha + \kappa r_0 < \delta$. Since $A h_n = y - F(x_n)$,
 $$ y - F(x_{n+1}) = - \bigl( F(x_{n+1}) - F(x_n) - A h_n \bigr) , $$

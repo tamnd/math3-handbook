@@ -1,0 +1,3 @@
+# The labels of figs/F10/f10-gtop-atomic.py in Vietnamese.
+alt:
+  f10-gtop-atomic: "Một hình vuông giao hoán vẽ thành hình thoi. Bên trái là tập {x}, ở trên là {x, y}, ở dưới là {x, z}, và bên phải là {x, y, z}. Các mũi tên i và j đi từ {x} tới tập ở trên và tập ở dưới, và các mũi tên i phẩy và j phẩy đi từ hai tập ấy tới {x, y, z}."

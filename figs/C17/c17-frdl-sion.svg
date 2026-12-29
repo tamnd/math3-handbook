@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.81pt" height="169.85pt" viewBox="0 0 375.81 169.85">
-<!-- figure c17-frdl-sion from figs/C17/c17-frdl-sion.py, function sion; no label -->
-<metadata id="m3-figure">{"name": "c17-frdl-sion", "source": "figs/C17/c17-frdl-sion.py", "function": "sion", "labels": [], "sha256": "999c5359ecf165d3e04d886f98e62aa7477b77b7802336effff514592cf0f226", "alt": "Two panels. (a) Two parabolas over the interval from 0 to 1 with their lowest points at 0.2 and 0.8, a dashed horizontal line at the level 0.06, and on the x axis two disjoint thick intervals A and B where the parabolas are below the line. (b) In the square of t and x, two shaded regions: one at the left with x inside A, one at the right with x inside B, and an empty band of t in between."}</metadata>
+<!-- figure c17-frdl-sion from figs/C17/c17-frdl-sion.py, function sion; fig:frdl-sion -->
+<metadata id="m3-figure">{"name": "c17-frdl-sion", "source": "figs/C17/c17-frdl-sion.py", "function": "sion", "labels": ["fig:frdl-sion"], "sha256": "999c5359ecf165d3e04d886f98e62aa7477b77b7802336effff514592cf0f226", "alt": "Two panels. (a) Two parabolas over the interval from 0 to 1 with their lowest points at 0.2 and 0.8, a dashed horizontal line at the level 0.06, and on the x axis two disjoint thick intervals A and B where the parabolas are below the line. (b) In the square of t and x, two shaded regions: one at the left with x inside A, one at the right with x inside B, and an empty band of t in between."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

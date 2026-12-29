@@ -29,7 +29,7 @@ Let $f$ be Lipschitz with the constant $L$ on an open set $U \subseteq X$, and l
 3. The set $\partial_C f(x)$ is nonempty, convex, weak-star compact, and lies in the ball of radius $L$ of $X^*$. For each $v$, $f^\circ(x; v) = \max_{\xi \in \partial_C f(x)} \langle v, \xi \rangle$.
 4. Let $(x_\alpha)$ be a net in $U$ with $x_\alpha \to x$ in norm, and let $\xi_\alpha \in \partial_C f(x_\alpha)$ with $\xi_\alpha \to \xi$ weak-star. Then $\xi \in \partial_C f(x)$.
 5. If $x$ is a local minimizer or a local maximizer of $f$, then $0 \in \partial_C f(x)$.
-6. If $U$ is convex and $f$ is convex on $U$, then $f^\circ(x; v) = f'(x; v)$ for all $v$, and $\partial_C f(x)$ is the subdifferential at $x$ of the function equal to $f$ on $U$ and to $+\infty$ off $U$.
+6. If $U$ is convex and $f$ is convex on $U$, then $f^\circ(x; v) = f'(x; v)$ for all $v$. In this case $\partial_C f(x)$ is the subdifferential at $x$ of the function equal to $f$ on $U$ and to $+\infty$ off $U$.
 7. If $f$ is [[strict-derivative|strictly differentiable]] at $x$ with the derivative $A \in X^*$, then $\partial_C f(x) = \{ A \}$.
 :::
 
@@ -93,7 +93,7 @@ $$ g_1^\circ(\tau; s) = \limsup_{\sigma \to \tau, \ t \downarrow 0} \frac{f(x_\s
 since the points $x_\sigma$ are a part of the points $y \to x_\tau$ of @def:vrnl-clarke-derivative. The map $\xi \mapsto \langle h, \xi \rangle$ is weak-star continuous, so it sends $\partial_C f(x_\tau)$ onto a compact interval $[\alpha, \beta]$. By part 3, $\beta = f^\circ(x_\tau; h)$ and $-\alpha = f^\circ(x_\tau; -h)$. Now $c \le g_1^\circ(\tau; 1) \le \beta$ and $-c \le g_1^\circ(\tau; -1) \le -\alpha$. So $c = \langle h, \xi \rangle$ for some $\xi \in \partial_C f(x_\tau)$, and $u = x_\tau$ works.
 :::
 
-For $f(x) = \lvert x \rvert$ on $\mathbb{R}$, $x = -1$ and $y = 2$, the theorem asks for $\xi \in \partial_C f(u)$ with $3 \xi = 1$. Off $0$ the set $\partial_C f(u)$ is $\{ \pm 1 \}$, so only $u = 0$ works, with $\xi = \frac13 \in [-1, 1]$.
+For $f(x) = \lvert x \rvert$ on $\mathbb{R}$, $x = -1$ and $y = 2$, the theorem asks for $\xi \in \partial_C f(u)$ with $3 \xi = 1$. Off $0$ the set $\partial_C f(u)$ is $\{ 1 \}$ or $\{ -1 \}$, so only $u = 0$ works, with $\xi = \frac13 \in [-1, 1]$.
 
 ## The formula by gradients
 
@@ -104,7 +104,7 @@ Let $f \colon \mathbb{R}^n \to \mathbb{R}$ be locally Lipschitz, let $x \in \mat
 $$ \partial_C f(x) = \operatorname{conv} \{ \lim_k \nabla f(x_k) : x_k \to x, \ x_k \in D_f \setminus N, \text{ the limit exists} \} . $$
 :::
 
-We state this theorem without proof. Schönherr and Schuricht state it in this form in their Theorem 7.2, and they cite Clarke's book for it [@schonherrschuricht2026; @clarke1990]. The set $N$ may be any null set, so the formula does not depend on the points of differentiability that we leave out. For the opening function it gives the hull of $(\pm 1, \pm 1)$, the square that we computed by hand. For $x^2 \sin(1/x)$ the limits of $f'(x_k)$ at $0$ fill $[-1, 1]$.
+We state this theorem without proof. Schönherr and Schuricht state it in this form in Theorem 7.2 of a preprint of 2026, and they cite Clarke's book for it [@schonherrschuricht2026; @clarke1990]. The set $N$ may be any null set, so the formula does not depend on the points of differentiability that we leave out. For the opening function it gives the hull of $(\pm 1, \pm 1)$, the square that we computed by hand. For $x^2 \sin(1/x)$ the limits of $f'(x_k)$ at $0$ fill $[-1, 1]$.
 
 ::: check chk:vrnl-clarke
 1. Compute $f^\circ(0; v)$ and $\partial_C f(0)$ for $f(x) = -\lvert x \rvert$ on $\mathbb{R}$.

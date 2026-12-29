@@ -24,7 +24,7 @@ Now let $x_0$ be as in the hypothesis. Then $p \le f(x_0) + g(A x_0) < +\infty$.
 
 The equality $d = p$ with an attained dual value is **Fenchel-Rockafellar duality**. Continuity of $g$ only makes $F(x_0, \cdot)$ bounded above near $0$, and no completeness or closedness is needed. The roles differ: $g$ must be continuous at $A x_0$, while $x_0$ is only in $\operatorname{dom} f$.
 
-With $A = I$ the theorem is the duality of Fenchel [@fenchel1949] on a normed space: $\inf (f + g) = \max_y (-f^*(y) - g^*(-y))$.
+With $A = I$ the theorem is [[fenchel-duality|Fenchel duality]] on a normed space: $\inf (f + g) = \max_y (-f^*(y) - g^*(-y))$.
 
 ::: corollary cor:frdl-optimality (Optimality conditions) {lean="none: Mathlib has no convex conjugate in the version that this library uses"}
 Let $f$ and $g$ be proper and convex, and let $\bar x \in X$ and $\bar y \in Z^*$. These are equivalent:
@@ -65,7 +65,7 @@ The dual maximum exists, but a nearest point may not. In $c_0$ let $a = (2^{-n})
 
 ## When the qualification fails
 
-Let $f(x) = -\sqrt{x}$ for $x \ge 0$ and $f = +\infty$ for $x < 0$, and let $g = \iota_{(-\infty, 0]}$, on $X = Z = \mathbb{R}$ with $A = I$. Only $x = 0$ is feasible, so $p = 0$. The function $g$ is continuous only on $(-\infty, 0)$, which misses $\operatorname{dom} f$, so the theorem does not apply. Here $f^*(y) = 1/(4 \lvert y \rvert)$ for $y < 0$, $f^* = +\infty$ for $y \ge 0$, and $g^*(z) = 0$ for $z \ge 0$, $+\infty$ for $z < 0$. So the dual value is $-1/(4 \lvert y \rvert)$ for $y < 0$ and $-\infty$ otherwise. Hence $d = 0 = p$, but no $y$ attains it. The value function $v(u) = \inf \{ -\sqrt{x} : 0 \le x \le u \} = -\sqrt{u}$ has an infinite slope at $0$, so $\partial v(0) = \emptyset$, as part 1 of @thm:frdl-stability predicts.
+Let $f(x) = -\sqrt{x}$ for $x \ge 0$ and $f = +\infty$ for $x < 0$, and let $g = \iota_{(-\infty, 0]}$, on $X = Z = \mathbb{R}$ with $A = I$. Only $x = 0$ is feasible, so $p = 0$. The function $g$ is finite and continuous only on $(-\infty, 0)$, which misses $\operatorname{dom} f$, so the theorem does not apply. Here $f^*(y) = 1/(4 \lvert y \rvert)$ for $y < 0$, $f^* = +\infty$ for $y \ge 0$, and $g^*(z) = 0$ for $z \ge 0$, $+\infty$ for $z < 0$. So the dual value is $-1/(4 \lvert y \rvert)$ for $y < 0$ and $-\infty$ otherwise. Hence $d = 0 = p$, but no $y$ attains it. The value function $v(u) = \inf \{ -\sqrt{x} : 0 \le x \le u \} = -\sqrt{u}$ has an infinite slope at $0$, so $\partial v(0) = \emptyset$, as part 1 of @thm:frdl-stability predicts.
 
 ::: check chk:frdl-theorem
 In the Euclidean plane let $C$ be the closed unit ball and $x_0 = (3, 4)$. (a) Compute $\operatorname{dist}(x_0, C)$ from @eq:frdl-distance, and find the maximizer $y$. (b) Check the relations of @cor:frdl-optimality at the nearest point.

@@ -35,8 +35,9 @@ for k in KS:
 assert all(abs(fk(k, 0.0) - 0.0) < 1e-12 for k in KS) and abs(fk(64, 0.0)) < 1e-12
 
 ALT = ("A dashed parabola, and two accent curves that follow it except for a narrow V-shaped well each. The well "
-       "of the first curve is at x = 1/2 and goes down to -0.75; the well of the second is at x = 1/4, thinner, and "
-       "goes down to about -0.94. A dot at the height -1 on the vertical axis marks the value of the epi-limit at 0.")
+       "of the first, thin curve is at x = 1/2 and goes down to -0.75; the well of the second, thick curve is at "
+       "x = 1/4, narrower, and goes down to about -0.94. An open circle marks the origin on the parabola, and a dot "
+       "at the height -1 on the vertical axis marks the value of the epi-limit at 0.")
 
 
 @figure("c17-vrnl-epi", size=(3.4, 2.5), alt=ALT)
@@ -45,11 +46,12 @@ def epi(c):
     c.axes(X0, X1, -1.15, 1.3, xlabel="x", ylabel="", xticks=[0.5], yticks=[-1, 1], over=0.0, zero="",
            halo=("x0.5",))
     xs = np.linspace(X0, X1, 400)
-    for k in KS:
+    for k, w in zip(KS, (0.6, 1.4)):                    # a thin line for f_2, a thick one for f_4
         s = samples(k)
-        c.curve(list(zip(s, fk(k, s))), color="accent", width=1.0)
+        c.curve(list(zip(s, fk(k, s))), color="accent", width=w)
     c.curve(list(zip(xs, xs * xs)), color="ink", width=0.6, dash="dashed")
     c.label((0.5, 0.25 - 1), "f_2", pos="right", size="footnotesize", color="accent", gap=4)
     c.label((0.25, 0.0625 - 1), "f_4", pos="below", size="footnotesize", color="accent", gap=4)
     c.label((1.1, 1.21), "x^2", pos="right", size="footnotesize", gap=3)
+    c.point((0, 0), r=1.8, hollow=True)
     c.point((0, -1), r=1.8)

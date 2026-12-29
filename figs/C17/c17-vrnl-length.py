@@ -51,8 +51,8 @@ ALT = ("Two panels. Left: a short broken path of marked points that starts at th
 
 @figure("c17-vrnl-length", size=(FULL, 2.4), panels=2, share=False, alt=ALT)
 def length(left, right):
-    left.view(-0.25, 1.35, -1.3, 0.3)
-    left.axes(-0.1, 1.15, -1.15, 0.1, xlabel="x_2", ylabel="x_3", xticks=[1], yticks=[-1], over=0.0, zero="")
+    left.view(-0.25, 1.55, -1.4, 0.3)
+    left.axes(-0.1, 1.35, -1.25, 0.1, xlabel="x_2", ylabel="x_3", xticks=[1], yticks=[-1], over=0.0, zero="")
     left.polyline(PATH, color="accent", width=1.0)
     for k in SHOWN:
         left.point(PATH[k], r=1.2, color="accent")

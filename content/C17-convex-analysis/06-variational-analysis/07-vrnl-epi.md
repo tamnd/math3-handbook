@@ -2,7 +2,7 @@
 title: Epi-convergence
 ---
 
-Let $f_k(x) = x^2 - \max(0, 1 - k^2 \lvert x - 1/k \rvert)$ on $\mathbb{R}$. The second term digs a well of depth $1$ and width $2/k^2$ at $1/k$. For fixed $x$ the well moves away from $x$, so $f_k(x) \to x^2$ for every $x$, and the minimum of the pointwise limit is $0$. But $\min f_k = 1/k^2 - 1 \to -1$, attained at $1/k \to 0$. The pointwise limit forgets the wells. The right notion of limit for minimization keeps them: it gives the value $-1$ at $0$ (@fig:vrnl-epi).
+Let $f_k(x) = x^2 - \max(0, 1 - k^2 \lvert x - 1/k \rvert)$ on $\mathbb{R}$. The second term digs a well of depth $1$ and width $2/k^2$ at $1/k$. For fixed $x$ the well moves away from $x$, so $f_k(x) \to x^2$ for every $x$, and the minimum of the pointwise limit is $0$. But for $k \ge 2$ we have $\min f_k = 1/k^2 - 1 \to -1$, attained at $1/k \to 0$. The pointwise limit forgets the wells. The right notion of limit for minimization keeps them: it gives the value $-1$ at $0$ (@fig:vrnl-epi).
 
 In this section all functions map $\mathbb{R}^n$ to $(-\infty, +\infty]$, and $\Gamma_0 = \Gamma_0(\mathbb{R}^n)$ is the class of @def:lcvf-gamma-zero.
 
@@ -20,7 +20,7 @@ This is **epi-convergence**. The sequence in part 2 is a recovery sequence, and 
 For the wells, let $f(x) = x^2$ for $x \ne 0$ and $f(0) = -1$. If $x_k \to x \ne 0$, then $x_k$ misses the wells for large $k$ and $f_k(x_k) = x_k^2 \to x^2$. If $x_k \to 0$, then $f_k(x_k) \ge x_k^2 - 1 \to -1$. The sequence $x_k = 1/k$ has $f_k(x_k) = 1/k^2 - 1 \to -1$. So $f_k \xrightarrow{e} f$, and $\min f = -1$ is the limit of $\min f_k$.
 
 ::: figure fig:vrnl-epi {fig=c17-vrnl-epi width=0.8}
-The functions $f_k(x) = x^2 - \max(0, 1 - k^2 \lvert x - 1/k \rvert)$ for $k = 2$ and $k = 4$, and their pointwise limit $x^2$. The wells move to $0$ and become thinner. The epi-limit has the value $-1$ at $0$ (dot), the limit of the minima.
+The functions $f_k(x) = x^2 - \max(0, 1 - k^2 \lvert x - 1/k \rvert)$ for $k = 2$ and $k = 4$, and their pointwise limit $x^2$ (dashed). The thin curve is $f_2$, and the thick one is $f_4$. The wells move to $0$ and become thinner. The pointwise limit has the value $0$ at $0$ (open circle). The epi-limit has the value $-1$ there (dot), the limit of the minima.
 :::
 
 ## Minima
@@ -34,13 +34,13 @@ Let $f_k \xrightarrow{e} f$ with $f$ proper. Let $\phi \colon [0, \infty) \to \m
 :::
 
 ::: proof
-Put $m_k = \inf f_k$ and $m = \inf f < +\infty$. For $u$ with $f(u) < \infty$, a recovery sequence $u_k$ gives $m_k \le f_k(u_k) \to f(u)$, so $\limsup m_k \le m$. Also $m_k \ge \phi(0)$, so $m_k$ is finite for large $k$, and $x_k$ exists in part 2.
+Put $m_k = \inf f_k$ and $m = \inf f < +\infty$. For $u$ with $f(u) < \infty$, a recovery sequence $u_k$ gives $m_k \le f_k(u_k) \to f(u)$, so $\limsup m_k \le m$. Also $m_k \ge \phi(0)$, so $m_k$ is finite for large $k$. So points $x_k$ as in part 2 exist for every choice of $\varepsilon_k$.
 
 For part 2, $\phi(\lVert x_k \rVert) \le m_k + \varepsilon_k$ is bounded above for large $k$, and $\phi(t) \to \infty$, so $(x_k)$ is bounded. If $x_{k_j} \to \tilde x$, part 1 of @def:vrnl-epi-convergence along the subsequence gives
-$$ f(\tilde x) \le \liminf_j f_{k_j}(x_{k_j}) \le \liminf_j m_{k_j} \le \limsup_k m_k \le m . $$
+$$ f(\tilde x) \le \liminf_j f_{k_j}(x_{k_j}) \le \liminf_j (m_{k_j} + \varepsilon_{k_j}) = \liminf_j m_{k_j} \le \limsup_k m_k \le m . $$
 So $f(\tilde x) = m$, which is finite since $f$ is proper, and $\tilde x$ minimizes $f$.
 
-For part 1, take a subsequence with $m_{k_j} \to \liminf m_k$, and a further subsequence on which $x_{k_j} \to \tilde x$. The same chain gives $m \le f(\tilde x) \le \liminf m_k$. With $\limsup m_k \le m$ this gives $m_k \to m$. Part 3 holds since a bounded sequence whose only limit point is $\bar x$ converges to $\bar x$.
+For part 1, choose $x_k$ with $f_k(x_k) \le m_k + 1/k$ for large $k$. By part 2 this sequence is bounded. Take a subsequence with $m_{k_j} \to \liminf m_k$, and a further subsequence on which $x_{k_j} \to \tilde x$. The same chain, with the first three terms for this subsequence, gives $m \le f(\tilde x) \le \liminf_j m_{k_j} = \liminf m_k$, and $\tilde x$ minimizes $f$. With $\limsup m_k \le m$ this gives $m_k \to m$. Part 3 holds since a bounded sequence whose only limit point is $\bar x$ converges to $\bar x$.
 :::
 
 The hypothesis with $\phi$ keeps the minimizers in a bounded set. Without it the minima can escape. Let $f_k(x) = \min(x^2, (x - k)^2 - 1)$. If $x_k \to x$, then $(x_k - k)^2 - 1 > x_k^2$ for large $k$, so $f_k(x_k) = x_k^2 \to x^2$. Thus $f_k \xrightarrow{e} x^2$, but $\inf f_k = -1$ at $x = k$, while $\inf x^2 = 0$.
@@ -87,7 +87,7 @@ $$ M_{2 \lambda f_k}(x) \le f_k(p_k^\lambda) + \frac{\lVert p_k^\lambda - x \rVe
 As $k \to \infty$, $\limsup_k f_k(p_k^\lambda) \le M_{\lambda f}(x) \le f(x)$ and $\limsup_k \lVert p_k^\lambda - x \rVert^2 \le 4 \lambda (f(x) - M_{2 \lambda f}(x))$. The last bound tends to $0$ as $\lambda \downarrow 0$, by @lem:vrnl-envelope-limit. Put $\lambda_j = 1/j$ and choose $K_1 < K_2 < \cdots$ with $f_k(p_k^{\lambda_j}) \le f(x) + 1/j$ and $\lVert p_k^{\lambda_j} - x \rVert^2 \le 4 \lambda_j (f(x) - M_{2 \lambda_j f}(x)) + 1/j$ for $k \ge K_j$. Put $x_k = p_k^{\lambda_j}$ for $K_j \le k < K_{j+1}$, and $x_k = x$ for $k < K_1$. Then $x_k \to x$ and $\limsup_k f_k(x_k) \le f(x)$.
 :::
 
-The envelopes of a function and of its conjugate are tied by an identity. By @thm:lcvf-inf-conv-conjugate the envelope $M_{\lambda f} = f \mathbin{\square} \frac{1}{2 \lambda} \lVert \cdot \rVert^2$ has the conjugate $f^* + \frac{\lambda}{2} \lVert \cdot \rVert^2$. It is finite and convex, hence continuous, so @thm:lcvf-fenchel-moreau gives $M_{\lambda f} = (f^* + \frac{\lambda}{2} \lVert \cdot \rVert^2)^*$. With $\langle x, y \rangle - \frac{\lambda}{2} \lVert y \rVert^2 = \frac{1}{2 \lambda} \lVert x \rVert^2 - \frac{\lambda}{2} \lVert y - x/\lambda \rVert^2$ this reads
+The envelopes of a function and of its conjugate are tied by an identity. Let $f \in \Gamma_0$ and $\lambda > 0$. By @thm:lcvf-inf-conv-conjugate the envelope $M_{\lambda f} = f \mathbin{\square} \frac{1}{2 \lambda} \lVert \cdot \rVert^2$ has the conjugate $f^* + \frac{\lambda}{2} \lVert \cdot \rVert^2$. It is finite and convex, hence continuous, so @thm:lcvf-fenchel-moreau gives $M_{\lambda f} = (f^* + \frac{\lambda}{2} \lVert \cdot \rVert^2)^*$. With $\langle x, y \rangle - \frac{\lambda}{2} \lVert y \rVert^2 = \frac{1}{2 \lambda} \lVert x \rVert^2 - \frac{\lambda}{2} \lVert y - x/\lambda \rVert^2$ this reads
 $$ M_{\lambda f}(x) + M_{\lambda^{-1} f^*}(x / \lambda) = \frac{\lVert x \rVert^2}{2 \lambda} . $$ {#eq:vrnl-moreau-identity}
 For $\lambda = 1$ the gradients of the two envelopes give the decomposition $x = \operatorname{prox}_f(x) + \operatorname{prox}_{f^*}(x)$ of @prop:prox-moreau-decomposition.
 
@@ -99,7 +99,7 @@ Let $f_k, f \in \Gamma_0$. Then $f_k \xrightarrow{e} f$ if and only if $f_k^* \x
 By @thm:lcvf-fenchel-moreau the conjugates lie in $\Gamma_0$. By @eq:vrnl-moreau-identity, $M_{\lambda f_k}(x) \to M_{\lambda f}(x)$ for all $x$ exactly when $M_{\mu f_k^*}(z) \to M_{\mu f^*}(z)$ for all $z$, with $\mu = 1/\lambda$ and $z = x/\lambda$. As $\lambda$ runs over $(0, \infty)$, so does $\mu$. Now apply @thm:vrnl-envelopes on both sides.
 :::
 
-Epi-convergence of convex functions goes back to R. A. Wijsman, who called it infimal convergence, and the corollary is due to him [@burkehoheisel2013; @wijsman1966].
+Burke and Hoheisel report that epi-convergence of convex functions goes back to R. A. Wijsman, who called it infimal convergence, and they credit the corollary to him [@burkehoheisel2013].
 
 ## Examples
 

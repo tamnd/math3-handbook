@@ -1,0 +1,7 @@
+# The labels of figs/D9/d9-tlrn-search.py in Vietnamese.
+'level 0': 'mức 0'
+'level 1': 'mức 1'
+'level 2': 'mức 2'
+'level 3': 'mức 3'
+alt:
+  d9-tlrn-search: "Một cây nhị phân có bốn mức: một gốc, rồi 2, 4 và 8 đỉnh. Mỗi đỉnh ghi một tập và trọng lượng của nó. Gốc là tập rỗng với trọng lượng 1. Mức 1 có tập rỗng với 3/4 và {1} với 1/4. Mức 2 có tập rỗng với 5/8, và {1}, {2} và {1, 2}, mỗi tập với 1/8. Mức 3 có {3} với 9/16 và bảy tập còn lại với 1/16. Các khung tô bóng bao quanh gốc, cả hai đỉnh của mức 1, tập rỗng của mức 2 và tập {3} của mức 3. Sáu đỉnh của mức 3 ở dưới {1}, {2} và {1, 2} có màu xám."

@@ -9,4 +9,4 @@ year: 2013
 pages: 91-129
 doi: 10.1007/s10107-011-0484-9
 open: false
-note: Proves that a sequence with a sufficient decrease and a relative error condition has finite length when the function has the Kurdyka-Łojasiewicz property, and applies this to proximal and forward-backward methods, among them projected gradients for sparse least squares.
+note: Proves that a sequence with a sufficient decrease and a relative error condition has finite length when the function has the Kurdyka-Łojasiewicz property, and applies this to proximal and forward-backward methods, among them projected gradients on closed sets and thresholding for λ‖x‖₀ + ½‖Ax - b‖².

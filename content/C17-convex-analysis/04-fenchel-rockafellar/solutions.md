@@ -123,7 +123,7 @@ A finite family. The sets $U_y = \{ x : f(x, y) > c \}$ are open and cover $X$. 
 
 Separation. Let $S$ be the set of $z \in \mathbb{R}^n$ such that some $x$ has $f(x, y_i) \le z_i$ for all $i$. Convexlikeness in $x$ makes $S$ convex. The open convex set $O = \{ w : w_i < c + \delta \text{ for all } i \}$ does not meet $S$, by the choice of $\delta$. By @thm:csep-separation there is a $\lambda \ne 0$ with $\langle \lambda, w \rangle \le \langle \lambda, z \rangle$ for $w \in O$ and $z \in S$. Since $O$ contains points with one entry tending to $-\infty$, each $\lambda_i \ge 0$, and we scale so that $\sum_i \lambda_i = 1$. Let $w$ tend to $(c + \delta, \ldots, c + \delta)$, and take $z_i = f(x, y_i)$: then $\sum_i \lambda_i f(x, y_i) \ge c + \delta$ for all $x$.
 
-Concavelikeness. By induction on $n$ there is a $y_0$ with $f(x, y_0) \ge \sum_i \lambda_i f(x, y_i)$ for all $x$: combine $y_1, \ldots, y_{n-1}$ with the weights $\lambda_i / (1 - \lambda_n)$ into one point, and then that point with $y_n$. Then $\min_x f(x, y_0) \ge c + \delta > \alpha$, which is impossible. So $\alpha = \beta$. The proof does not use the Hausdorff property that Fan assumes.
+Concavelikeness. By induction on $n$ there is a $y_0$ with $f(x, y_0) \ge \sum_i \lambda_i f(x, y_i)$ for all $x$. If $\lambda_n = 1$, take $y_0 = y_n$. Otherwise combine $y_1, \ldots, y_{n-1}$ with the weights $\lambda_i / (1 - \lambda_n)$ into one point, and then that point with $y_n$. Then $\min_x f(x, y_0) \ge c + \delta > \alpha$, which is impossible. So $\alpha = \beta$. The proof does not use the Hausdorff property that Fan assumes.
 :::
 
 ::: solution exr:frdl-lean

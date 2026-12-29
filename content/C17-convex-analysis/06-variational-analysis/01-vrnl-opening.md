@@ -24,7 +24,7 @@ two segments that do not contain $0$. @sec:vrnl-normals shows that $0 \in \parti
 
 ## The price
 
-The limiting set sees the descent, and the convex hull loses it. But $\partial_L f(0)$ is not convex, and it is not the set of slopes of a sublinear function. So the duality of Chapters 2 and 3 does not apply to it, and its rules need a new tool, the extremal principle of @sec:vrnl-extremal. Also $\partial_L(-f)(0) = \{ -1, 1 \} \times [-1, 1]$, which is not $-\partial_L f(0)$, while @exr:vrnl-clarke-minus shows $\partial_C(-f) = -\partial_C f$. The chapter builds both sets, proves their rules, and then uses them for metric regularity, for limits of functions and for descent methods.
+The limiting set sees the descent, and the convex hull loses it. But $\partial_L f(0)$ is not convex, and it is not the set of slopes of a sublinear function. So the duality of Chapters 2 and 3 does not apply to it, and its rules need a new tool, the penalty method of @sec:vrnl-extremal. Also $\partial_L(-f)(0) = \{ -1, 1 \} \times [-1, 1]$, which is not $-\partial_L f(0)$, while @exr:vrnl-clarke-minus shows $\partial_C(-f) = -\partial_C f$. The chapter builds both sets, proves their rules, and then uses them for metric regularity, for limits of functions and for descent methods.
 
 ::: check chk:vrnl-opening
 1. Find all Fréchet subgradients of $f$ at $(0, 2)$ and at $(3, 0)$.

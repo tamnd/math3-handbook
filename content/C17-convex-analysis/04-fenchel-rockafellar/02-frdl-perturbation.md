@@ -53,8 +53,10 @@ since $v^{**}$ is a supremum of continuous affine minorants of $v$.
 
 Part 2. Let $v$ be lower semicontinuous at $0$. Then $\operatorname{cl} v(0) = p$ is finite, so the closed convex function $\operatorname{cl} v$ never takes the value $-\infty$ (@prop:lcvf-improper). So $\operatorname{cl} v \in \Gamma_0(U)$, and the Fenchel-Moreau theorem (@thm:lcvf-fenchel-moreau) gives $v^{**} = (\operatorname{cl} v)^{**} = \operatorname{cl} v$. At $0$ this reads $d = p$. Conversely, if $d = p$, then @eq:frdl-closure-chain at $0$ gives $\operatorname{cl} v(0) = v(0)$.
 
-Part 3. Suppose that $d = +\infty$. Then $\operatorname{cl} v(0) = +\infty = v(0)$ by @eq:frdl-closure-chain. Also $v^*(y) < +\infty$ for some $y$, and $u \mapsto \langle u, y \rangle - v^*(y)$ is a continuous affine minorant of $v$ (any affine function if $v^*(y) = -\infty$, since then $v \equiv +\infty$). Conversely, let $v$ be lower semicontinuous at $0$ with a continuous affine minorant. By @cor:lcvf-closed-hull, $v^{**}$ is the largest lower semicontinuous convex minorant of $v$. This is $\operatorname{cl} v$, which is convex. So $d = \operatorname{cl} v(0) = v(0) = +\infty$.
+Part 3. Suppose that $d = +\infty$. Then $\operatorname{cl} v(0) = +\infty = v(0)$ by @eq:frdl-closure-chain. Also $v^*(y) < +\infty$ for some $y$, and $u \mapsto \langle u, y \rangle - v^*(y)$ is a continuous affine minorant of $v$ (any continuous affine function if $v^*(y) = -\infty$, since then $v \equiv +\infty$). Conversely, let $v$ be lower semicontinuous at $0$ with a continuous affine minorant. By @cor:lcvf-closed-hull, $v^{**}$ is the largest lower semicontinuous convex minorant of $v$. This is $\operatorname{cl} v$, which is convex. So $d = \operatorname{cl} v(0) = v(0) = +\infty$.
 :::
+
+Part 3 needs the affine minorant. Let $F(x, u) = x$ for $x \in \mathbb{R}$ and $u \ge 1$, and $F(x, u) = +\infty$ for $u < 1$. Then $v = -\infty$ on $[1, \infty)$ and $v = +\infty$ elsewhere. So $v$ is lower semicontinuous at $0$, but $p = +\infty$ and $d = -\infty$.
 
 The proposition asks for convex $F$, not $F \in \Gamma_0$. This chapter never uses $F^{**} = F$, which is needed to see the primal problem as the dual of the dual [@ekelandtemam1999, Chapter III]. @fig:frdl-value shows a gap from a closed convex $F$, so closedness of $F$ does not close the gap.
 

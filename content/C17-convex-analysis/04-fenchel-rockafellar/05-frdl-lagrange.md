@@ -24,7 +24,7 @@ Perturb the constraint: let $F(x, u) = f(x) + \iota_K(u - G(x))$ on $X \times Z$
 $F$ is convex. Let $u - G(x)$ and $u' - G(x')$ be in $K$, and let $\bar x$ and $\bar u$ be the points with the weights $1 - \theta$ and $\theta$. Then $\bar u - G(\bar x)$ is the sum of $(1 - \theta)(u - G(x)) + \theta (u' - G(x'))$ and $(1 - \theta) G(x) + \theta G(x') - G(\bar x)$, both in $K$. So the constraint set is convex in $(x, u)$.
 
 The dual. Put $u = G(x) + k$ with $k \in K$. Then
-$$ F^*(0, y) = \sup_{x} \Big( \langle G(x), y \rangle - f(x) + \sup_{k \in K} \langle k, y \rangle \Big) . $$
+$$ F^*(0, y) = \sup_{x \in \operatorname{dom} f} \Big( \langle G(x), y \rangle - f(x) + \sup_{k \in K} \langle k, y \rangle \Big) . $$
 Since $K$ is a cone, $\sup_{k \in K} \langle k, y \rangle$ is $0$ if $-y \in K^*$ and $+\infty$ otherwise. So $F^*(0, -y) = -\inf_x L(x, y)$ for $y \in K^*$, and $F^*(0, -y) = +\infty$ for $y \notin K^*$. The dual problem of @def:frdl-perturbation-function is to maximize $\inf_x L(x, y)$ over $y \in K^*$.
 
 No gap. Let $x_0$ be a Slater point, and take $r > 0$ with $B(-G(x_0), r) \subseteq K$. For $\lVert u \rVert < r$ we get $u - G(x_0) \in K$, so $F(x_0, u) = f(x_0)$. Also $p \le f(x_0) < +\infty$, so $p$ is finite. Part 2 of @thm:frdl-stability gives a dual solution $-\bar y$ with value $p$, and $\bar y \in K^*$. This is @eq:frdl-lagrange-duality.

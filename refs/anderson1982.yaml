@@ -1,0 +1,12 @@
+key: anderson1982
+type: article
+authors: [Brian D. O. Anderson]
+title: Reverse-time diffusion equation models
+journal: Stochastic Processes and their Applications
+volume: 12
+number: 3
+year: 1982
+pages: 313-326
+doi: 10.1016/0304-4149(82)90051-5
+open: true
+note: Shows that a diffusion run backward in time is again a diffusion, with a drift that contains the gradient of the log of the density.

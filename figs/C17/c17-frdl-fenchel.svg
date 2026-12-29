@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.08pt" viewBox="0 0 378.1 172.08">
-<!-- figure c17-frdl-fenchel from figs/C17/c17-frdl-fenchel.py, function fenchel; no label -->
-<metadata id="m3-figure">{"name": "c17-frdl-fenchel", "source": "figs/C17/c17-frdl-fenchel.py", "function": "fenchel", "labels": [], "sha256": "ca47a795e083e77f952cb5bd5b388767fa4b3ff73331803104176ba03a2c43d5", "alt": "Two panels with the same two curves: an upward parabola with its lowest point at x = 2, and an upside down V with its corner at the origin. (a) A tangent line of the parabola at x = 1 and a parallel line through the corner of the V, with a vertical bar of length 3/2 between the curves at x = 1. (b) Two parallel lines with a smaller slope, closer together."}</metadata>
+<!-- figure c17-frdl-fenchel from figs/C17/c17-frdl-fenchel.py, function fenchel; fig:frdl-fenchel -->
+<metadata id="m3-figure">{"name": "c17-frdl-fenchel", "source": "figs/C17/c17-frdl-fenchel.py", "function": "fenchel", "labels": ["fig:frdl-fenchel"], "sha256": "4298bf08d5ba13a9a917a541412e6d3e1530bbafbd20f2b3878a935350219ea3", "alt": "Two panels with the same two curves: an upward parabola with its lowest point at x = 2, and an upside down V with its corner at the origin. (a) A tangent line of the parabola at x = 1 and a parallel line through the corner of the V, with a vertical bar of length 3/2 between the curves at x = 1. (b) Two parallel lines with a smaller slope, closer together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -167,7 +167,7 @@
 <use xlink:href="#glyph-1-0" x="37.179" y="33.714"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="37.94" y="87.534"/>
+<use xlink:href="#glyph-1-4" x="48.633" y="75.612"/>
 </g>
 <g fill="#422c96">
 <use xlink:href="#glyph-0-1" x="157.019" y="50.583"/>
@@ -259,7 +259,6 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 335.06 -78.55 L 335.06 -75.57 " transform="matrix(0.995, 0, 0, -0.995, -1.182, 2.543)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 243.07 -125.24 L 246.05 -125.24 " transform="matrix(0.995, 0, 0, -0.995, -1.182, 2.543)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 243.07 -101.14 L 246.05 -101.14 " transform="matrix(0.995, 0, 0, -0.995, -1.182, 2.543)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 243.07 -52.98 L 246.05 -52.98 " transform="matrix(0.995, 0, 0, -0.995, -1.182, 2.543)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 243.07 -28.92 L 246.05 -28.92 " transform="matrix(0.995, 0, 0, -0.995, -1.182, 2.543)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="364.693" y="86.19"/>
@@ -279,13 +278,10 @@
 <use xlink:href="#glyph-1-3" x="234.128" y="105.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="234.128" y="57.644"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="234.128" y="33.714"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="234.89" y="87.534"/>
+<use xlink:href="#glyph-1-4" x="245.583" y="75.612"/>
 </g>
 <g fill="#422c96">
 <use xlink:href="#glyph-0-1" x="353.968" y="50.583"/>

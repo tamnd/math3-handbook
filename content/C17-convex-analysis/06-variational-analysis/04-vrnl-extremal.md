@@ -2,7 +2,7 @@
 title: The extremal principle and calculus
 ---
 
-Let $A$ and $B$ be the closed unit disks in $\mathbb{R}^2$ with the centers $(-1, 0)$ and $(1, 0)$. They touch at $0$, and a small push of $A$ to the left makes them disjoint. The vector $v = (1, 0)$ is normal to $A$ at $0$, and $-v$ is normal to $B$. The extremal principle says that this happens for all closed sets that a small push separates near a common point, with limiting normals in place of convex ones. From it we get the sum rule for limiting subgradients, a mean value inequality, and the link between $\partial_L f$ and $\partial_C f$.
+Let $A$ and $B$ be the closed unit disks in $\mathbb{R}^2$ with the centers $(-1, 0)$ and $(1, 0)$. They touch at $0$, and a small push of $A$ to the left makes them disjoint. The vector $v = (1, 0)$ is normal to $A$ at $0$, and $-v$ is normal to $B$. The extremal principle says that this happens for all closed sets that a small push separates near a common point, with limiting normals in place of convex ones. The same penalty method then gives a fuzzy sum rule. From that rule we get the sum rule for limiting subgradients, a mean value inequality, and the link between $\partial_L f$ and $\partial_C f$.
 
 We work in $\mathbb{R}^n$ as in @sec:vrnl-normals. A lower semicontinuous function attains its minimum on a nonempty compact set $K$ where it is finite somewhere. Let $m$ be the infimum on $K$ and $f(u_k) \to m$ with $u_k \in K$. By @thm:bolzano-weierstrass-rn a subsequence tends to some $u \in K$, and $f(u) \le \liminf f(u_k) = m$, so $m$ is finite and $f(u) = m$.
 
@@ -78,14 +78,14 @@ $$ \partial_L (f + g)(x) \subseteq \partial_L f(x) + \partial_L g(x) . $$
 :::
 
 ::: proof
-The function $f + g$ is lower semicontinuous, since $g$ is continuous. Let $g$ be $L$-Lipschitz on $\overline{B}(x, 2 \delta_0)$. Let $v \in \partial_L (f + g)(x)$. By part 1 of @prop:vrnl-limiting-subgradients there are $x_k \to x$ and $v^k \in \hat\partial (f + g)(x_k)$ with $v^k \to v$ and $(f + g)(x_k) \to (f + g)(x)$. As $g$ is continuous, $f(x_k) \to f(x)$. For large $k$, $g$ is $L$-Lipschitz on $\overline{B}(x_k, \delta_0)$, and @lem:vrnl-fuzzy-sum with $\varepsilon = 1/k$ gives $u_k, w_k \in B(x_k, 1/k)$, $v_1^k \in \hat\partial f(u_k)$ and $v_2^k \in \hat\partial g(w_k)$ with $\lvert f(u_k) - f(x_k) \rvert < 1/k$ and $\lVert v_1^k + v_2^k - v^k \rVert < 1/k$.
+The function $f + g$ is lower semicontinuous near $x$, since $g$ is continuous there. Let $g$ be $L$-Lipschitz on $\overline{B}(x, 2 \delta_0)$. Let $v \in \partial_L (f + g)(x)$. By part 1 of @prop:vrnl-limiting-subgradients there are $x_k \to x$ and $v^k \in \hat\partial (f + g)(x_k)$ with $v^k \to v$ and $(f + g)(x_k) \to (f + g)(x)$. As $g$ is continuous, $f(x_k) \to f(x)$. For large $k$, $g$ is $L$-Lipschitz on $\overline{B}(x_k, \delta_0)$, and @lem:vrnl-fuzzy-sum with $\varepsilon = 1/k$ gives $u_k, w_k \in B(x_k, 1/k)$, $v_1^k \in \hat\partial f(u_k)$ and $v_2^k \in \hat\partial g(w_k)$ with $\lvert f(u_k) - f(x_k) \rvert < 1/k$ and $\lVert v_1^k + v_2^k - v^k \rVert < 1/k$.
 
 The proof of part 6 of @prop:vrnl-limiting-subgradients gives $\lVert v_2^k \rVert \le L$. So a subsequence has $v_2^k \to v_2$. As $w_k \to x$ and $g(w_k) \to g(x)$, part 1 gives $v_2 \in \partial_L g(x)$. Along the subsequence $v_1^k \to v - v_2$, $u_k \to x$ and $f(u_k) \to f(x)$, so $v - v_2 \in \partial_L f(x)$.
 :::
 
-The bound $\lVert v_2^k \rVert \le L$ is the place where we use the Lipschitz property of $g$. Without it, $v_1^k$ and $v_2^k$ could grow in opposite directions, and their directions would tend to horizontal normals of the epigraphs. By the last paragraph of @sec:vrnl-normals, a Lipschitz function has no such normals. The rule fails for $f = \sqrt{\lvert \cdot \rvert}$ and $g = -\sqrt{\lvert \cdot \rvert}$ on $\mathbb{R}$, where $g$ is continuous but not Lipschitz. Here $f + g = 0$ has $\partial_L (f + g)(0) = \{ 0 \}$, while $\partial_L g(0) = \varnothing$ by @sec:vrnl-normals.
+The bound $\lVert v_2^k \rVert \le L$ is the place where we use the Lipschitz property of $g$. Without it, $v_1^k$ and $v_2^k$ could grow in opposite directions, and their directions would tend to horizontal normals of the epigraphs. By @sec:vrnl-normals, a Lipschitz function has no such normals. The rule fails for $f = \sqrt{\lvert \cdot \rvert}$ and $g = -\sqrt{\lvert \cdot \rvert}$ on $\mathbb{R}$, where $g$ is continuous but not Lipschitz. Here $f + g = 0$ has $\partial_L (f + g)(0) = \{ 0 \}$, while $\partial_L g(0) = \varnothing$ by @sec:vrnl-normals.
 
-For proper convex $f$ and a finite convex $g$, the function $g$ is locally Lipschitz by @thm:lcvf-lipschitz. Then part 5 of @prop:vrnl-limiting-subgradients turns the theorem into $\partial (f + g)(x) \subseteq \partial f(x) + \partial g(x)$, the hard half of @thm:cvsd-sum-rule.
+For proper lower semicontinuous convex $f$ and a finite convex $g$, the function $g$ is locally Lipschitz by @thm:lcvf-lipschitz. Then part 5 of @prop:vrnl-limiting-subgradients turns the theorem into $\partial (f + g)(x) \subseteq \partial f(x) + \partial g(x)$, the hard half of @thm:cvsd-sum-rule.
 
 ## Limiting and Clarke subgradients
 

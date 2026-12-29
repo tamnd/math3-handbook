@@ -26,13 +26,13 @@ The constant sequences give $\hat N_C(x) \subseteq N_C(x)$. For a closed convex 
 For $f \colon \mathbb{R}^n \to (-\infty, +\infty]$ the epigraph $\operatorname{epi} f$ is closed exactly when $f$ is [[lower-semicontinuous-function|lower semicontinuous]] (@prop:lcvf-closure).
 
 ::: definition def:vrnl-limiting-subdifferential (Fréchet and limiting subdifferentials) {lean="none: Mathlib has no limiting subdifferential"}
-Let $f \colon \mathbb{R}^n \to (-\infty, +\infty]$ and $x \in \operatorname{dom} f$. The set of the Fréchet subgradients of $f$ at $x$ is
+Let $f \colon \mathbb{R}^n \to (-\infty, +\infty]$ and $x \in \operatorname{dom} f$. The **Fréchet subdifferential** of $f$ at $x$, the set of its Fréchet subgradients, is
 $$ \hat\partial f(x) = \Big\{ v : \liminf_{u \to x, \ u \ne x} \frac{f(u) - f(x) - \langle v, u - x \rangle}{\lVert u - x \rVert} \ge 0 \Big\} . $$
-If $f$ is lower semicontinuous, the **limiting subdifferential** of $f$ at $x$ is
+If $f$ is lower semicontinuous on a neighborhood of $x$, the **limiting subdifferential** of $f$ at $x$ is
 $$ \partial_L f(x) = \{ v : (v, -1) \in N_{\operatorname{epi} f}(x, f(x)) \} . $$
 :::
 
-So $v \in \hat\partial f(x)$ exactly when $f(u) \ge f(x) + \langle v, u - x \rangle - o(\lVert u - x \rVert)$, as in @sec:vrnl-opening. The next lemma links the two definitions.
+So $v \in \hat\partial f(x)$ exactly when $f(u) \ge f(x) + \langle v, u - x \rangle - o(\lVert u - x \rVert)$, as in @sec:vrnl-opening. Both sets depend only on $f$ near $x$. So the results below for a lower semicontinuous $f$ also hold when $f$ is lower semicontinuous only near $x$. The next lemma links the two definitions.
 
 ::: lemma lem:vrnl-epigraph-normals (Fréchet normals to an epigraph) {lean="none: Mathlib has no Fréchet normal cone of a set"}
 Let $f \colon \mathbb{R}^n \to (-\infty, +\infty]$, $E = \operatorname{epi} f$ and $x \in \operatorname{dom} f$.

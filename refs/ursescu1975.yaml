@@ -9,4 +9,4 @@ year: 1975
 pages: 438-441
 doi: 10.21136/cmj.1975.101337
 open: true
-note: Proves that a multifunction with a closed convex graph from a Banach space to a Banach space is open at each point over the algebraic interior of its range, a common form of the open mapping and closed graph theorems.
+note: Proves that a multifunction with a closed convex graph is open over the algebraic interior of its range, for a complete semimetrizable locally convex space as the source and a barrelled space as the target. Banach spaces are a special case.

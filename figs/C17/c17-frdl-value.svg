@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.42pt" height="162.65pt" viewBox="0 0 377.42 162.65">
-<!-- figure c17-frdl-value from figs/C17/c17-frdl-value.py, function value; no label -->
-<metadata id="m3-figure">{"name": "c17-frdl-value", "source": "figs/C17/c17-frdl-value.py", "function": "value", "labels": [], "sha256": "3a0a677692dd899a9c46c8ada0e1893f660d1210b4d109291bb350f21acf44dd", "alt": "Two panels. (a) A function that is infinite for negative u, has a filled dot at height 1 above u = 0, an open dot at the origin and the value 0 for positive u; a thick line on the positive half axis is its biconjugate. (b) A convex curve that falls to 0 at u = 1 and stays 0, with a straight line that touches it at the point (0, 1)."}</metadata>
+<!-- figure c17-frdl-value from figs/C17/c17-frdl-value.py, function value; fig:frdl-value -->
+<metadata id="m3-figure">{"name": "c17-frdl-value", "source": "figs/C17/c17-frdl-value.py", "function": "value", "labels": ["fig:frdl-value"], "sha256": "3a0a677692dd899a9c46c8ada0e1893f660d1210b4d109291bb350f21acf44dd", "alt": "Two panels. (a) A function that is infinite for negative u, has a filled dot at height 1 above u = 0, an open dot at the origin and the value 0 for positive u; a thick line on the positive half axis is its biconjugate. (b) A convex curve that falls to 0 at u = 1 and stays 0, with a straight line that touches it at the point (0, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

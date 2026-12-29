@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.15pt" height="147.63pt" viewBox="0 0 373.15 147.63">
 <!-- figure p6-wsol-reflection from figs/P6/p6-wsol-reflection.py, function reflection; fig:wsol-reflection -->
-<metadata id="m3-figure">{"name": "p6-wsol-reflection", "source": "figs/P6/p6-wsol-reflection.py", "function": "reflection", "labels": ["fig:wsol-reflection"], "sha256": "c0ae1c443ce885ff098775660c73517b4bbf46b5ced2f61c77294a1e9a70f03d", "alt": "Two panels. The first one shows a ragged path X from 0 to about 0.43 and its mirror image -X, dashed, from 0 to about -0.43. The second one shows two paths that lie almost on top of each other, a solid one and a dashed one a little above it, ending near -0.38 and -0.33."}</metadata>
+<metadata id="m3-figure">{"name": "p6-wsol-reflection", "source": "figs/P6/p6-wsol-reflection.py", "function": "reflection", "labels": ["fig:wsol-reflection"], "sha256": "a755178eacb96c4bce717a83e34eb2bfe98a0deee7ea341364b3f46a2e5ba9f4", "alt": "Two panels. The first one shows a ragged path X from 0 to about 0.43 and its mirror image -X, dashed, from 0 to about -0.43. The second one shows two paths that lie almost on top of each other, a solid one and a dashed one a little above it, ending near -0.38 and -0.33."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

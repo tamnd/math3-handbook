@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.74pt" height="169.82pt" viewBox="0 0 382.74 169.82">
-<!-- figure c17-frdl-signal from figs/C17/c17-frdl-signal.py, function signal; no label -->
-<metadata id="m3-figure">{"name": "c17-frdl-signal", "source": "figs/C17/c17-frdl-signal.py", "function": "signal", "labels": [], "sha256": "ac2ba644909f1541331cdb7b2a59204933ad142f60aa5cee6d84b0f0be3853ed", "alt": "Two panels. (a) Four data values 0, 0, 3, 3 drawn as grey steps, and the smoothed values 1/2, 1/2, 5/2, 5/2 drawn as thick steps inside them. (b) Two dashed broken lines, the walls, from (0, 0) to (4, 6), and between them a thick path of two straight pieces that touches the upper wall at the middle point."}</metadata>
+<!-- figure c17-frdl-signal from figs/C17/c17-frdl-signal.py, function signal; fig:frdl-signal -->
+<metadata id="m3-figure">{"name": "c17-frdl-signal", "source": "figs/C17/c17-frdl-signal.py", "function": "signal", "labels": ["fig:frdl-signal"], "sha256": "ac2ba644909f1541331cdb7b2a59204933ad142f60aa5cee6d84b0f0be3853ed", "alt": "Two panels. (a) Four data values 0, 0, 3, 3 drawn as grey steps, and the smoothed values 1/2, 1/2, 5/2, 5/2 drawn as thick steps inside them. (b) Two dashed broken lines, the walls, from (0, 0) to (4, 6), and between them a thick path of two straight pieces that touches the upper wall at the middle point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

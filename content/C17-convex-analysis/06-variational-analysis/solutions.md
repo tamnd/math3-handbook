@@ -36,13 +36,13 @@ title: Solutions
 
 ::: answer chk:vrnl-coderivative
 1. By @exr:vrnl-smooth-coderivative, $D^* F(0 \mid 0)(w) = \{ F'(0) w \} = \{ 0 \}$. So $0 \in D^* F(0 \mid 0)(1)$, the test fails, and $F$ is not metrically regular at $0$ for $0$.
-2. The graph is the closed half plane $\{ y \ge x \}$, so $N_{\operatorname{gph} F}(0, 0) = \mathbb{R}_+ (1, -1)$. Then $D^* F(0 \mid 0)(w) = \{ w \}$ for $w \ge 0$ and $\varnothing$ for $w < 0$. From $0 \in D^* F(0 \mid 0)(w)$ we get $w = 0$, so $F$ is metrically regular. Directly, $\operatorname{dist}(x, F^{-1}(y)) = (x - y)_+ = \operatorname{dist}(y, F(x))$.
+2. The graph is the closed half plane $\{ y \ge x \}$, so $N_{\operatorname{gra} F}(0, 0) = \mathbb{R}_+ (1, -1)$. Then $D^* F(0 \mid 0)(w) = \{ w \}$ for $w \ge 0$ and $\varnothing$ for $w < 0$. From $0 \in D^* F(0 \mid 0)(w)$ we get $w = 0$, so $F$ is metrically regular. Directly, $\operatorname{dist}(x, F^{-1}(y)) = (x - y)_+ = \operatorname{dist}(y, F(x))$.
 3. The constraint is active, and $\nabla g(1, 1) = (2, 2)$. The direction $d = (-1, -1)$ has $\langle \nabla g(1, 1), d \rangle = -4 < 0$, so MFCQ holds.
 :::
 
 ::: answer chk:vrnl-epi
 1. For $x_k \to x$, $f_k(x_k) \ge (k - \lvert x_k \rvert)^2 \to \infty$. The epi-limit is the constant $+\infty$, which is not proper.
-2. For $x \in \pi \mathbb{Z}$ the values $\sin(k x)$ are $0$. For other $x$ the values $\sin(k x)$ have no limit, so the pointwise limit exists only on $\pi \mathbb{Z}$. Since $f_k \ge x^2 - 1$ and $x^2$ is continuous, the first condition holds for $x^2 - 1$. Some $x_k$ with $\lvert x_k - x \rvert \le 2 \pi/k$ has $\sin(k x_k) = -1$, and then $f_k(x_k) \to x^2 - 1$. So the epi-limit is $x^2 - 1$.
+2. For $x \in \pi \mathbb{Z}$ the values $\sin(k x)$ are $0$. For other $x$ the values $\sin(k x)$ have no limit. Suppose they tend to $s$. Then $\sin((k + 1) x) - \sin((k - 1) x) = 2 \cos(k x) \sin x$ gives $\cos(k x) \to 0$, and $\cos(2 k x) = 2 \cos^2(k x) - 1 \to -1$, which contradicts $\cos(k x) \to 0$. So the pointwise limit exists only on $\pi \mathbb{Z}$. Since $f_k \ge x^2 - 1$ and $x^2$ is continuous, the first condition holds for $x^2 - 1$. Some $x_k$ with $\lvert x_k - x \rvert \le 2 \pi/k$ has $\sin(k x_k) = -1$, and then $f_k(x_k) \to x^2 - 1$. So the epi-limit is $x^2 - 1$.
 3. $M_{\lambda f}(x) = x^2/(2 \lambda)$, and $f^* = 0$, so $M_{\lambda^{-1} f^*}(x/\lambda) = \min_u \frac{\lambda}{2} (u - x/\lambda)^2 = 0$. The sum is $x^2/(2 \lambda)$.
 :::
 
@@ -83,7 +83,7 @@ At $1$: $F$ is $C^1$, so it is strictly differentiable by @prop:bder-c1-strict, 
 ::: solution exr:vrnl-epi-intervals
 Let $x \notin [a, b]$ and $x_k \to x$. Then $\operatorname{dist}(x, [a, b]) > 0$, and since $a_k \to a$ and $b_k \to b$, $x_k \notin [a_k, b_k]$ for large $k$. So the values tend to $+\infty$, and both conditions hold at $x$. Let $x \in [a, b]$. The first condition holds since all values are at least $0$. The points $x_k = \min(\max(x, a_k), b_k) \in [a_k, b_k]$ tend to $\min(\max(x, a), b) = x$, and $\iota_{[a_k, b_k]}(x_k) = 0$.
 
-For $\iota_{(0, 1/k)}$ the limit is $\iota_{\{ 0 \}}$. At $x \ne 0$, each $x_k \to x$ lies outside $(0, 1/k)$ for large $k$. At $0$ the values are at least $0$, and $x_k = 1/(2 k)$ is a recovery sequence. The epi-limit is closed at $0$ although no $f_k$ is finite there.
+For $\iota_{(0, 1/k)}$ the limit is $\iota_{\{ 0 \}}$. At $x \ne 0$, each $x_k \to x$ lies outside $(0, 1/k)$ for large $k$. At $0$ the values are at least $0$, and $x_k = 1/(2 k)$ is a recovery sequence. So the epi-limit is finite at $0$, although every $\iota_{(0, 1/k)}$ has the value $+\infty$ at $0$.
 :::
 
 ::: solution exr:vrnl-clarke-minus
@@ -112,12 +112,6 @@ $$ \Psi'(\bar x, \bar y) = \begin{pmatrix} I & 0 \\ -F'(\bar x) & I \end{pmatrix
 @lem:vrnl-diffeo gives $N_G(\bar x, \bar y) = \{ (-F'(\bar x)^{\mathsf T} z, z) : z \in \mathbb{R}^m \}$. So $(v, -w) \in N_G(\bar x, \bar y)$ exactly when $z = -w$ and $v = F'(\bar x)^{\mathsf T} w$.
 :::
 
-::: solution exr:vrnl-everywhere-square
-The integrand has absolute value $1$, so $\lvert f(x) - f(y) \rvert \le \lvert x - y \rvert$. By the theorem of Lebesgue there is a null set $N$ such that outside $N$, $f$ is differentiable with $f' = 1$ on $E$ and $f' = -1$ off $E$. Fix $x$. Each interval $(x - 1/k, x + 1/k)$ meets $E \setminus N$ and $(\mathbb{R} \setminus E) \setminus N$, since these sets have positive measure there. So there are $x_k \to x$ outside $N$ with $f'(x_k) = 1$, and $x_k' \to x$ outside $N$ with $f'(x_k') = -1$. Every limit of derivatives outside $N$ lies in $\{ -1, 1 \}$. @thm:vrnl-gradient-formula gives $\partial_C f(x) = \operatorname{conv} \{ -1, 1 \} = [-1, 1]$.
-
-To build $E$, list the open intervals with rational end points as $I_1, I_2, \dots$. Suppose disjoint closed nowhere dense sets $A_1, B_1, \dots, A_{j-1}, B_{j-1}$ of positive measure are chosen. Their union is closed and nowhere dense, so $I_j$ minus the union contains an open interval $J$. Choose in $J$ two disjoint closed nowhere dense sets $A_j$, $B_j$ of positive measure, for example two Cantor sets of positive measure in the two halves of $J$. Put $E = \bigcup_j A_j$. Each open interval $I$ contains some $I_j$, and $E \cap I \supseteq A_j$ and $I \setminus E \supseteq B_j$ have positive measure.
-:::
-
 ::: solution exr:vrnl-kappa-compute
 For the first system, $g(x) \le y$ means $-y_1 \le x_2 \le x_1^2 + y_2$, so $\mathrm{Lo}(y, a) = -y_1$ and $\mathrm{Hi}(y, a) = a^2 + y_2$. For the second, put $q = 2 + y_1 - a^2$. The set is empty over $a$ when $q < 0$. Otherwise $\mathrm{Lo}(y, a) = -\sqrt q$ and $\mathrm{Hi}(y, a) = \min(\sqrt q, 2 + y_2 - a)$.
 
@@ -141,10 +135,16 @@ Put $f_k = f + k \operatorname{dist}(\cdot, C)^2$ and $g = f + \iota_C$. For the
 For the first condition let $x_k \to x$. If $x \in C$, then $f_k(x_k) \ge f(x_k)$, and lower semicontinuity gives $\liminf f_k(x_k) \ge f(x) = g(x)$. If $x \notin C$, then $\operatorname{dist}(x_k, C) \to \operatorname{dist}(x, C) > 0$, and $f$ is bounded below near $x$ since it is lower semicontinuous with values in $(-\infty, +\infty]$. So $f_k(x_k) \to +\infty = g(x)$.
 :::
 
-::: solution exr:vrnl-perturbation
-Put $\bar y = F(\bar x)$ and $G = F + g$. Fix $\kappa' > \kappa$ with $q = \kappa' \mu < 1$. Let $U \supseteq B(\bar x, \alpha)$ and $V \supseteq B(\bar y, \beta)$ be neighborhoods for @eq:vrnl-regular with $\kappa$, and let $g$ be Lipschitz with the constant $\mu$ on $B(\bar x, \alpha)$. By the continuity of $G$, choose $\varepsilon > 0$ so small that $\lVert x - \bar x \rVert < \varepsilon$ and $\lVert y - G(\bar x) \rVert < \varepsilon$ give $r_0 = \lVert G(x) - y \rVert$ with $\varepsilon + \kappa' r_0 / (1 - q) < \alpha$ and $\varepsilon + \mu \alpha < \beta$.
+::: solution exr:vrnl-everywhere-square
+The integrand has absolute value $1$, so $\lvert f(x) - f(y) \rvert \le \lvert x - y \rvert$. By the theorem of Lebesgue there is a null set $N$ such that outside $N$, $f$ is differentiable with $f' = 1$ on $E$ and $f' = -1$ off $E$. Fix $x$. Each interval $(x - 1/k, x + 1/k)$ meets $E \setminus N$ and $(\mathbb{R} \setminus E) \setminus N$, since these sets have positive measure there. So there are $x_k \to x$ outside $N$ with $f'(x_k) = 1$, and $x_k' \to x$ outside $N$ with $f'(x_k') = -1$. Every limit of derivatives outside $N$ lies in $\{ -1, 1 \}$. @thm:vrnl-gradient-formula gives $\partial_C f(x) = \operatorname{conv} \{ -1, 1 \} = [-1, 1]$.
 
-Fix such $x$, $y$, and put $x_0 = x$. Let $x_0, \dots, x_j$ lie in $B(\bar x, \alpha)$. Then $y_j = y - g(x_j)$ has $\lVert y_j - \bar y \rVert \le \lVert y - G(\bar x) \rVert + \lVert g(\bar x) - g(x_j) \rVert < \varepsilon + \mu \alpha < \beta$, so $y_j \in V$. The set $F^{-1}(y_j)$ is closed, since $F$ is continuous. If $x_j \in F^{-1}(y_j)$, then $G(x_j) = y$, and we stop. Otherwise @eq:vrnl-regular gives $x_{j+1} \in F^{-1}(y_j)$ with $\lVert x_{j+1} - x_j \rVert \le \kappa' \lVert F(x_j) - y_j \rVert = \kappa' \lVert G(x_j) - y \rVert$. For $j \ge 1$, $F(x_j) = y - g(x_{j-1})$, so
+To build $E$, list the open intervals with rational end points as $I_1, I_2, \dots$. Suppose disjoint closed nowhere dense sets $A_1, B_1, \dots, A_{j-1}, B_{j-1}$ of positive measure are chosen. Their union is closed and nowhere dense, so $I_j$ minus the union contains an open interval $J$. Choose in $J$ two disjoint closed nowhere dense sets $A_j$, $B_j$ of positive measure, for example two Cantor sets of positive measure in the two halves of $J$. Put $E = \bigcup_j A_j$. Each open interval $I$ contains some $I_j$, and $E \cap I \supseteq A_j$ and $I \setminus E \supseteq B_j$ have positive measure.
+:::
+
+::: solution exr:vrnl-perturbation
+Put $\bar y = F(\bar x)$ and $G = F + g$. Fix $\kappa' > \kappa$ with $q = \kappa' \mu < 1$. Let $U \supseteq B(\bar x, \alpha)$ and $V \supseteq B(\bar y, \beta)$ be neighborhoods for @eq:vrnl-regular with $\kappa$, and let $g$ be Lipschitz with the constant $\mu$ on $B(\bar x, \alpha)$. Shrink $\alpha$ so that $\mu \alpha < \beta$. By the continuity of $G$, choose $\varepsilon > 0$ so small that $\lVert x - \bar x \rVert < \varepsilon$ and $\lVert y - G(\bar x) \rVert < \varepsilon$ give $r_0 = \lVert G(x) - y \rVert$ with $\varepsilon + \kappa' r_0 / (1 - q) < \alpha$ and $\varepsilon + \mu \alpha < \beta$.
+
+Fix such $x$, $y$, and put $x_0 = x$. Let $x_0, \dots, x_j$ lie in $B(\bar x, \alpha)$. Then $y_j = y - g(x_j)$ has $\lVert y_j - \bar y \rVert \le \lVert y - G(\bar x) \rVert + \lVert g(\bar x) - g(x_j) \rVert < \varepsilon + \mu \alpha < \beta$, so $y_j \in V$. If $x_j \in F^{-1}(y_j)$, then $G(x_j) = y$, and we stop. Otherwise @eq:vrnl-regular gives $x_{j+1} \in F^{-1}(y_j)$ with $\lVert x_{j+1} - x_j \rVert \le \kappa' \lVert F(x_j) - y_j \rVert = \kappa' \lVert G(x_j) - y \rVert$. For $j \ge 1$, $F(x_j) = y - g(x_{j-1})$, so
 $$ \lVert G(x_j) - y \rVert = \lVert g(x_j) - g(x_{j-1}) \rVert \le \mu \lVert x_j - x_{j-1} \rVert , \qquad \lVert x_{j+1} - x_j \rVert \le q \lVert x_j - x_{j-1} \rVert . $$
 So $\lVert x_{j+1} - x_j \rVert \le q^j \kappa' r_0$, and $\lVert x_{j+1} - x \rVert \le \kappa' r_0 / (1 - q)$. Then $\lVert x_{j+1} - \bar x \rVert < \varepsilon + \kappa' r_0 / (1 - q) < \alpha$, and the induction goes on. The sequence is Cauchy, with a limit $z$ in $B(\bar x, \alpha)$. By continuity $F(z) = y - g(z)$, so $G(z) = y$, and
 $$ \operatorname{dist}(x, G^{-1}(y)) \le \lVert z - x \rVert \le \frac{\kappa'}{1 - \kappa' \mu} \lVert G(x) - y \rVert . $$
@@ -153,7 +153,7 @@ As $\kappa' \downarrow \kappa$, the constant $\kappa'/(1 - \kappa' \mu)$ decreas
 
 ::: solution exr:vrnl-product-set
 1. The set $C$ is the union of the closed quadrants $\{ x_1 \ge 0 \ge x_2 \}$ and $\{ x_1 \le 0 \le x_2 \}$. It contains $(\pm t, 0)$ and $(0, \pm t)$, so $\hat N_C(0) = \{ 0 \}$ as in @exr:vrnl-square-corner. At $(t, 0)$ with $t > 0$ the set is locally $\{ x_2 \le 0 \}$, with the normals $\mathbb{R}_+ (0, 1)$. At $(-t, 0)$ it is $\{ x_2 \ge 0 \}$, with $\mathbb{R}_+ (0, -1)$. At $(0, t)$ it is $\{ x_1 \le 0 \}$, with $\mathbb{R}_+ (1, 0)$, and at $(0, -t)$ it is $\{ x_1 \ge 0 \}$, with $\mathbb{R}_+ (-1, 0)$. At interior points the only normal is $0$. So $N_C(0) = \{ v : v_1 v_2 = 0 \}$, the two axes. It contains $(1, 0)$ and $(0, 1)$ but not their sum, so it is not convex.
-2. The graph is the epigraph of $h(x) = x_1 x_2$, a closed set. The map $\Psi(x, y) = (x, y - h(x))$ carries it onto $\mathbb{R}^2 \times [0, \infty)$, whose normal cone at $(0, 0)$ is $\{ 0 \} \times (-\infty, 0]$. As $\nabla h(0) = 0$, $\Psi'(0, 0) = I$, and @lem:vrnl-diffeo gives $N_{\operatorname{gph} F}(0, 0) = \{ 0 \} \times (-\infty, 0]$. So $(v, -w)$ is a normal exactly when $v = 0$ and $w \ge 0$, and $0 \in D^* F(0 \mid 0)(1)$. By @thm:vrnl-mordukhovich, $F$ is not metrically regular. Directly, $F^{-1}(-\varepsilon) = \{ x_1 x_2 \le -\varepsilon \}$, and $\lVert x \rVert^2 \ge 2 \lvert x_1 x_2 \rvert$ gives the distance $\sqrt{2 \varepsilon}$ from $0$, attained at $(\sqrt\varepsilon, -\sqrt\varepsilon)$. Since $\operatorname{dist}(-\varepsilon, F(0)) = \varepsilon$, the ratio $\sqrt{2/\varepsilon}$ is unbounded.
+2. The graph is the epigraph of $h(x) = x_1 x_2$, a closed set. The map $\Psi(x, y) = (x, y - h(x))$ carries it onto $\mathbb{R}^2 \times [0, \infty)$, whose normal cone at $(0, 0)$ is $\{ 0 \} \times (-\infty, 0]$. As $\nabla h(0) = 0$, $\Psi'(0, 0) = I$, and @lem:vrnl-diffeo gives $N_{\operatorname{gra} F}(0, 0) = \{ 0 \} \times (-\infty, 0]$. So $(v, -w)$ is a normal exactly when $v = 0$ and $w \ge 0$, and $0 \in D^* F(0 \mid 0)(1)$. By @thm:vrnl-mordukhovich, $F$ is not metrically regular. Directly, $F^{-1}(-\varepsilon) = \{ x_1 x_2 \le -\varepsilon \}$, and $\lVert x \rVert^2 \ge 2 \lvert x_1 x_2 \rvert$ gives the distance $\sqrt{2 \varepsilon}$ from $0$, attained at $(\sqrt\varepsilon, -\sqrt\varepsilon)$. Since $\operatorname{dist}(-\varepsilon, F(0)) = \varepsilon$, the ratio $\sqrt{2/\varepsilon}$ is unbounded.
 :::
 
 ::: solution exr:vrnl-distance
@@ -165,10 +165,10 @@ So $v \in \hat\partial d_C(x)$.
 :::
 
 ::: solution exr:vrnl-kl-rate
-We use the notation of the proof of @thm:vrnl-finite-length, in case B, for $k \ge N$.
+We use the notation of the proof of @thm:vrnl-finite-length. In case B, let $k \ge N$.
 
 1. Here $\varphi'(s) = c$, and @eq:vrnl-kl with condition 2 gives $1 \le c b \Delta_k$ for $k \ge N$. This contradicts $\Delta_k \to 0$. So case B is impossible, and case A says that the sequence is constant from some index on.
-2. Summing @eq:vrnl-length-step from $k$ on, with $\Phi_i \to 0$, gives $2 S_k \le \Delta_k + S_k + \frac{b}{a} \Phi_k$, so $S_k \le \Delta_k + \frac{b}{a} \Phi_k$. The KL inequality gives $1 \le c (1 - \theta) r_k^{-\theta} b \Delta_k$, so $r_k^\theta \le c (1 - \theta) b \Delta_k$. For $r_k < 1$ and $\theta \le \frac12$ we have $r_k^{1 - \theta} \le r_k^\theta$, so $\Phi_k = c r_k^{1 - \theta} \le c^2 (1 - \theta) b \Delta_k$. Hence $S_k \le M \Delta_k = M (S_{k-1} - S_k)$, which is $S_k \le \frac{M}{1 + M} S_{k-1}$. So $S_k \le C q^k$ with $q = M/(1 + M)$, and $\lVert x_k - \tilde x \rVert \le S_k$.
+2. In case A, $S_k = 0$ for large $k$. In case B, summing @eq:vrnl-length-step from $k$ on, with $\Phi_i \to 0$, gives $2 S_k \le \Delta_k + S_k + \frac{b}{a} \Phi_k$, so $S_k \le \Delta_k + \frac{b}{a} \Phi_k$. The KL inequality gives $1 \le c (1 - \theta) r_k^{-\theta} b \Delta_k$, so $r_k^\theta \le c (1 - \theta) b \Delta_k$. For $r_k < 1$ and $\theta \le \frac12$ we have $r_k^{1 - \theta} \le r_k^\theta$, so $\Phi_k = c r_k^{1 - \theta} \le c^2 (1 - \theta) b \Delta_k$. Hence $S_k \le M \Delta_k = M (S_{k-1} - S_k)$, which is $S_k \le \frac{M}{1 + M} S_{k-1}$. So $S_k \le C q^k$ with $q = M/(1 + M)$, and $\lVert x_k - \tilde x \rVert \le S_k$.
 :::
 
 ::: solution exr:vrnl-mexican-hat

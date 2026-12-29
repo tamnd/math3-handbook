@@ -47,7 +47,7 @@ $$ \operatorname{dist}(x, F^{-1}(y)) < (1 + \kappa') \tau \le \kappa' \frac{\gam
 since $\kappa' \ge 2$. So $F$ is metrically regular at $\bar x$ for $\bar y$ with the constant $\kappa + 2$.
 :::
 
-The theorem replaces the scan over a neighborhood in @def:vrnl-metric-regularity by one test at the point. The proof needs finite dimensions in step 1, where bounded sequences of normals have convergent subsequences. In infinite dimensions the limiting normal cone can be too small. A. D. Ioffe notes that the limiting Fréchet subdifferential of $-\lVert \cdot \rVert$ on $C[0, 1]$ is empty at every point [@ioffe2016]. Ioffe also reports that Mordukhovich announced the criterion in a somewhat different form in a book of 1988; see also [@mordukhovich1993].
+The theorem replaces the scan over a neighborhood in @def:vrnl-metric-regularity by one test at the point. The proof needs finite dimensions in step 1, where bounded sequences of normals have convergent subsequences. In infinite dimensions the limiting normal cone can be too small. A. D. Ioffe notes that the limiting Fréchet subdifferential of $-\lVert \cdot \rVert$ on $C[0, 1]$ is empty at every point [@ioffe2016]. Ioffe reports that Mordukhovich announced a form of this theorem in a book of 1988, and he points also to a paper of 1993 [@ioffe2016; @mordukhovich1993]. He adds that the main step, the lower estimate, is immediate from his own earlier work.
 
 ## Constraint systems
 
@@ -72,7 +72,7 @@ Let $g$, $h$ and $F$ be as above, and let $g(\bar x) \le 0$, $h(\bar x) = 0$. Th
 :::
 
 ::: proof
-Let $\mathcal A = \{ i : g_i(\bar x) = 0 \}$ be the set of the active indices of @def:kkt-active. The map $\Psi(x, y, z) = (x, y - g(x), z - h(x))$ is $C^1$ with the $C^1$ inverse $(x, a, b) \mapsto (x, a + g(x), b + h(x))$. It maps $G = \operatorname{gph} F$ onto the closed convex set $K = \mathbb{R}^n \times \mathbb{R}^p_+ \times \{ 0 \}$, and $p = (\bar x, 0, 0)$ to $(\bar x, -g(\bar x), 0)$. By part 5 of @prop:vrnl-limiting-subgradients, $N_K$ is the convex normal cone:
+Let $\mathcal A = \{ i : g_i(\bar x) = 0 \}$ be the set of the active indices of @def:kkt-active. The map $\Psi(x, y, z) = (x, y - g(x), z - h(x))$ is $C^1$ with the $C^1$ inverse $(x, a, b) \mapsto (x, a + g(x), b + h(x))$. It maps $G = \operatorname{gra} F$ onto the closed convex set $K = \mathbb{R}^n \times \mathbb{R}^p_+ \times \{ 0 \}$, and $p = (\bar x, 0, 0)$ to $(\bar x, -g(\bar x), 0)$. By part 5 of @prop:vrnl-limiting-subgradients, $N_K$ is the convex normal cone:
 $$ N_K(\bar x, -g(\bar x), 0) = \{ 0 \} \times \{ a \in \mathbb{R}^p : a \le 0 , \ a_i = 0 \text{ for } i \notin \mathcal A \} \times \mathbb{R}^q . $$
 The transpose of $\Psi'(p)$ maps $(0, a, b)$ to $(- g'(\bar x)^{\mathsf T} a - h'(\bar x)^{\mathsf T} b, a, b)$. By @lem:vrnl-diffeo,
 $$ N_G(p) = \{ (- g'(\bar x)^{\mathsf T} a - h'(\bar x)^{\mathsf T} b, a, b) : a \le 0 , \ a_i = 0 \text{ for } i \notin \mathcal A , \ b \in \mathbb{R}^q \} . $$
@@ -118,6 +118,6 @@ For the cusp the grid contains $x = (-r/3, 0)$ and $y = 0$, with the ratio $9 / 
 
 ::: check chk:vrnl-coderivative
 1. Compute $D^* F(0 \mid 0)$ for $F(x) = x^2$ on $\mathbb{R}$, and test @eq:vrnl-mordukhovich.
-2. Let $F(x) = [x, \infty)$ on $\mathbb{R}$, a map with a closed graph. Compute $N_{\operatorname{gph} F}(0, 0)$ and decide whether $F$ is metrically regular at $0$ for $0$.
+2. Let $F(x) = [x, \infty)$ on $\mathbb{R}$, a map with a closed graph. Compute $N_{\operatorname{gra} F}(0, 0)$ and decide whether $F$ is metrically regular at $0$ for $0$.
 3. Check MFCQ at $(1, 1)$ for the single constraint $g(x) = x_1^2 + x_2^2 - 2 \le 0$.
 :::

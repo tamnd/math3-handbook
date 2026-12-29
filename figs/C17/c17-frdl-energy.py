@@ -76,7 +76,7 @@ def energy_fig(p, q):
     p.label((0.7, 10 * float(v(0.7))), "v", pos="below left", size="footnotesize")
     p.caption = r"the solution $u$ and the hat $v$"
     q.view(-0.12, 1.2, -2.2, 9.6)
-    q.axes(0, 1.08, -1.6, 8.8, xlabel="t", ylabel="", xticks=[0.5, 1], yticks=[-1, 4, 8], over=0.12)
+    q.axes(0, 1.08, -1.6, 8.8, xlabel="t", ylabel="", xticks=[1], yticks=[-1, 4, 8], over=0.12)
     q.function(lambda t: 1000 * (1 - t) ** 2 * PGAP, 0, 1, n=200, color="accent")
     q.function(lambda t: -1000 * (1 - t) ** 2 * DGAP, 0, 1, n=200, color="ink")
     q.point((1, 0), r=1.5)

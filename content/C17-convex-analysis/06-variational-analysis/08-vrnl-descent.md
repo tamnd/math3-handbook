@@ -2,7 +2,7 @@
 title: Descent methods and finite length
 ---
 
-A descent method lowers $f$ at each step, and its steps tend to $0$. Still, the iterates may circle forever. On the hat of Absil, Mahony and Andrews, a smooth function that @sec:ncvx-stationary recalls, the gradient curves spiral toward the unit circle, and every point of the circle is a limit point [@absil2005]. The Kurdyka-Łojasiewicz inequality rules this out: it bounds the length of the path by the drop in value. This section proves the bound for nonsmooth functions, with the limiting subdifferential in place of the gradient.
+A descent method lowers $f$ at each step, and its steps tend to $0$. Still, the iterates may circle forever. @sec:ncvx-stationary recalls the hat of Absil, Mahony and Andrews, a smooth function. Some of its gradient curves spiral toward the unit circle, and every point of the circle is a limit point of them [@absil2005]. The Kurdyka-Łojasiewicz inequality rules this out: it bounds the length of the path by the drop in value. This section proves the bound for nonsmooth functions, with the limiting subdifferential in place of the gradient.
 
 We work in $\mathbb{R}^n$, and $f \colon \mathbb{R}^n \to (-\infty, +\infty]$ is proper and lower semicontinuous. A point $x$ is critical for $f$ if $0 \in \partial_L f(x)$.
 
@@ -53,11 +53,11 @@ A function $f \colon \mathbb{R}^n \to (-\infty, +\infty]$ is semialgebraic if it
 Let $f \colon \mathbb{R}^n \to (-\infty, +\infty]$ be proper, lower semicontinuous and semialgebraic. Then $f$ has the KL property at each point of $\operatorname{dom} \partial_L f$, with $\varphi(s) = c s^{1 - \theta}$ for some $c > 0$ and $\theta \in [0, 1) \cap \mathbb{Q}$.
 :::
 
-This theorem is stated, and we do not prove it here. Attouch, Bolte, Redont and Soubeyran state it in their Section 4.3, and they cite Bolte, Daniilidis and Lewis for it [@attouchbolteredontsoubeyran2010; @boltedaniilidislewis2007]. For the smooth case, Attouch, Bolte and Svaiter refer to Łojasiewicz and to Kurdyka, whose paper treats functions definable in o-minimal structures [@attouchboltesvaiter2013; @kurdyka1998].
+This theorem is stated, and we do not prove it here. Attouch, Bolte, Redont and Soubeyran state it in their Section 4.3, and they cite, among others, Bolte, Daniilidis and Lewis for it [@attouchbolteredontsoubeyran2010; @boltedaniilidislewis2007]. For the smooth case, Attouch, Bolte and Svaiter refer to Łojasiewicz and to Kurdyka, whose paper treats functions definable in o-minimal structures [@attouchboltesvaiter2013; @kurdyka1998].
 
 ## Sparse least squares
 
-Let $A$ be an $m \times n$ matrix, $b \in \mathbb{R}^m$, $h(x) = \frac12 \lVert A x - b \rVert^2$ and $S = \{ x : x \text{ has at most } s \text{ nonzero entries} \}$, a closed set. We minimize $f = h + \iota_S$ by the projected gradient method
+Let $A$ be an $m \times n$ matrix, $b \in \mathbb{R}^m$, $h(x) = \frac12 \lVert A x - b \rVert^2$ and $S = \{ x : x \text{ has at most } s \text{ nonzero entries} \}$, a closed set. We minimize $f = h + \iota_S$ by the projected gradient method, which starts at some $x_0 \in S$ and takes
 $$ x_{k+1} \in P_S(x_k - \gamma \nabla h(x_k)) , \qquad 0 < \gamma < 1/L , $$
 where $L$ is the largest eigenvalue of $A^{\mathsf T} A$ and $P_S(z)$ is the set of the points of $S$ nearest to $z$. A point of $P_S(z)$ keeps $s$ entries of $z$ of largest absolute value. On ties there are several, and any choice works below. Attouch, Bolte and Svaiter treat this method in their Theorem 5.3 [@attouchboltesvaiter2013]. We check the hypotheses of @thm:vrnl-finite-length.
 
@@ -91,7 +91,7 @@ for k := 0; k < steps; k++ {
 }
 ```
 
-The support $\{ 2, 3 \}$ is fixed from the first step on. The values $h(x_k)$ are $1.125$, $0.694454$, $0.500119$ for $k = 0, 1, 2$. After $200$ steps $x = (0, 0.975470, -1.048294, 0)$ with $h = 0.338061$, and this point is a fixed point of the method. Condition 1 holds at every step. The path has the length $1.433667$, while $\lVert x_{200} - x_0 \rVert = 1.431943$, so the path is nearly straight.
+The support $\{ 2, 3 \}$ is fixed from the first step on. The values $h(x_k)$ are $1.125$, $0.694454$, $0.500119$ for $k = 0, 1, 2$. After $200$ steps $x = (0, 0.975470, -1.048294, 0)$ with $h = 0.338061$, and this point is a fixed point of the method. It is critical, but it is not the global minimizer: with the support $\{ 1, 4 \}$ the least value of $h$ is $0.1875$. Condition 1 holds at every step. The path has the length $1.433667$, while $\lVert x_{200} - x_0 \rVert = 1.431943$, so the path is nearly straight.
 
 ::: check chk:vrnl-descent
 1. Show that $f(x) = \lvert x \rvert$ has the KL property at $0$, and find $\varphi$.

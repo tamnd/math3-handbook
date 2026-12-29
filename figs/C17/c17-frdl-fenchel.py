@@ -43,9 +43,10 @@ ALT = ("Two panels with the same two curves: an upward parabola with its lowest 
        "a smaller slope, closer together.")
 
 
-def base(p):
+def base(p, yticks):
     p.view(-1.4, 4.4, -2.9, 3.2)
-    p.axes(-1.0, 4.0, -2.4, 2.6, xlabel="x", ylabel="", xticks=[2, 3], yticks=[-2, -1, 1, 2])
+    p.axes(-1.0, 4.0, -2.4, 2.6, xlabel="x", ylabel="", xticks=[2, 3], yticks=yticks, zero="")
+    p.label((0, 0), "0", pos="above right", size="footnotesize", gap=2.6)
     p.function(f, -0.4, 4.0, n=300, ymax=2.6, color="accent")
     p.function(mg, -1.0, 2.4, n=300, color="accent")
     p.label((3.6, f(3.6)), "f", pos="right", color="accent")
@@ -54,7 +55,7 @@ def base(p):
 
 @figure("c17-frdl-fenchel", size=(FULL, 2.4), panels=2, share=False, aspect="auto", alt=ALT)
 def fenchel(a, b):
-    base(a)
+    base(a, [-2, -1, 1, 2])
     a.function(lambda x: U1 - x, -0.6, 3.4, n=2, color="ink", width=0.7)
     a.function(lambda x: O1 - x, -0.6, 2.6, n=2, color="ink", width=0.7, dash="dashed")
     a.segment((1.0, -1.0), (1.0, 0.5), color="ink", width=1.4)
@@ -62,7 +63,7 @@ def fenchel(a, b):
     a.point((1.0, -1.0), r=1.4)
     a.label((1.0, -0.55), r"\tfrac32", pos="right", size="footnotesize")
     a.caption = r"slope $-1$: the lines are $\frac32$ apart"
-    base(b)
+    base(b, [-2, -1, 2])
     b.function(lambda x: U2 - 0.5 * x, -0.6, 4.0, n=2, color="ink", width=0.7)
     b.function(lambda x: O2 - 0.5 * x, -0.6, 4.0, n=2, color="ink", width=0.7, dash="dashed")
     b.segment((1.5, -0.75), (1.5, U2 - 0.75), color="ink", width=1.4)

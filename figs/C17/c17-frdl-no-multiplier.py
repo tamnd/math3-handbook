@@ -25,7 +25,8 @@ ALT = ("Two panels. (a) Eight horizontal half-lines, one per row, that end on th
 @figure("c17-frdl-no-multiplier", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def no_multiplier(a, b):
     a.view(-1.25, 1.35, -0.2, ROWS + 1.3)
-    a.axes(-1.0, 1.1, 0, ROWS + 0.6, xlabel="x", ylabel="n", xticks=[0, 1], yticks=[1, 4, 8], origin=(-1.0, 0.0))
+    a.axes(-1.0, 1.1, 0, ROWS + 0.6, xlabel="x", ylabel="n", xticks=[0, 1], yticks=[1, 4, 8], origin=(-1.0, 0.0),
+           over=0.2)
     for n in range(1, ROWS + 1):
         a.segment((-0.92, n), (1 / n, n), color="accent", width=1.0)
         a.point((1 / n, n), r=1.3, color="accent")

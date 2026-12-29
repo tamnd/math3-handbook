@@ -42,12 +42,6 @@ Let $F \colon \mathbb{R}^n \to \mathbb{R}^m$ be $C^1$ near $\bar x$ and $\bar y 
 Hint: apply @lem:vrnl-diffeo to $\Psi(x, y) = (x, y - F(x))$.
 :::
 
-::: exercise exr:vrnl-everywhere-square {level=2}
-Let $E \subseteq \mathbb{R}$ be a measurable set such that $E \cap I$ and $I \setminus E$ have positive measure for each open interval $I$. Let $f(x) = \int_0^x (\mathbf 1_E - \mathbf 1_{\mathbb{R} \setminus E})$. Show that $f$ is Lipschitz and that $\partial_C f(x) = [-1, 1]$ for each $x$. Then build such a set $E$.
-
-Hint: use @thm:vrnl-gradient-formula and the theorem of Lebesgue on the derivative of an integral. For $E$, enumerate the intervals with rational end points, and place in each two disjoint closed nowhere dense sets of positive measure.
-:::
-
 ::: exercise exr:vrnl-kappa-compute {level=2 compute=true}
 Write two values of the type `System` of `examples/C17/variational`. The first is $g_1 = -x_2$, $g_2 = x_2 - x_1^2$ near $0$. The second is $g_1 = x_1^2 + x_2^2 - 2$, $g_2 = x_1 + x_2 - 2$ near $(1, 1)$. Compute `KappaGrid` with $n = 7$ and $r = 0.1$, $0.05$ for both. Explain the numbers with @cor:vrnl-mfcq. In the second system the two gradients at $(1, 1)$ are parallel. Is the system regular?
 :::
@@ -60,10 +54,16 @@ Let $X$, $Y$ be Banach spaces and $F \colon X \to Y$ continuous, with $F(\bar x)
 Let $f \colon \mathbb{R}^n \to (-\infty, +\infty]$ be lower semicontinuous and $C \subseteq \mathbb{R}^n$ closed. Show that $f + k \operatorname{dist}(\cdot, C)^2 \xrightarrow{e} f + \iota_C$.
 :::
 
+::: exercise exr:vrnl-everywhere-square {level=3}
+Let $E \subseteq \mathbb{R}$ be a measurable set such that $E \cap I$ and $I \setminus E$ have positive measure for each open interval $I$. Let $f(x) = \int_0^x (\mathbf 1_E - \mathbf 1_{\mathbb{R} \setminus E})$. Show that $f$ is Lipschitz and that $\partial_C f(x) = [-1, 1]$ for each $x$. Then build such a set $E$.
+
+Hint: use @thm:vrnl-gradient-formula and the theorem of Lebesgue on the derivative of an integral. For $E$, enumerate the intervals with rational end points, and place in each, one after the other, two disjoint closed nowhere dense sets of positive measure that do not meet the earlier ones.
+:::
+
 ::: exercise exr:vrnl-perturbation {level=3}
 Let $X$, $Y$ be Banach spaces and $F \colon X \to Y$ continuous and metrically regular at $\bar x$ for $F(\bar x)$ with the constant $\kappa$. Let $g \colon X \to Y$ be Lipschitz near $\bar x$ with the constant $\mu < 1/\kappa$. Show that $F + g$ is metrically regular at $\bar x$ for $F(\bar x) + g(\bar x)$ with every constant larger than $\kappa/(1 - \kappa \mu)$.
 
-Hint: from $x_0 = x$, choose $x_{j+1} \in F^{-1}(y - g(x_j))$ near $x_j$, and show that the steps shrink by the factor $\kappa' \mu$.
+Hint: take $\kappa' > \kappa$ with $\kappa' \mu < 1$. From $x_0 = x$, choose $x_{j+1} \in F^{-1}(y - g(x_j))$ near $x_j$, and show that the steps shrink by the factor $\kappa' \mu$.
 :::
 
 ::: exercise exr:vrnl-product-set {level=3}
@@ -108,4 +108,4 @@ In Lean with Mathlib, let $E$ be a real normed space. Say that a number $c$ boun
 - Clarke's subdifferential is convex and has a rich duality, and the limiting subdifferential is smaller and sees more. For which problems would you choose each?
 - The extremal principle replaces the separation theorem. What does the proof use in place of convexity, and where would it fail in an infinite-dimensional space?
 - Metric regularity asks for an estimate near a point, while the open mapping theorem gives one on the whole space. Which conclusions of this chapter need only the local estimate?
-- Each semialgebraic function has the KL property, but the hat of Absil, Mahony and Andrews does not. What does the proof of finite length need from the function, and what does a method need from the data?
+- Each proper lower semicontinuous semialgebraic function has the KL property, but the hat of Absil, Mahony and Andrews does not. What does the proof of finite length need from the function, and what does a method need from the data?
