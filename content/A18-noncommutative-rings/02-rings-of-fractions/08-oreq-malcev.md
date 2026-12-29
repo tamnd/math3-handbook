@@ -19,7 +19,7 @@ The nonzero elements of a division ring form a group. So if a domain $R$ is a su
 Let $\Sigma$ be the semigroup with the generators $a, b, c, d, x, y, u, v$ and the relations @eq:oreq-malcev-relations. Then $c u \neq d v$ in $\Sigma$, and the semigroup ring $\mathbb{Q}[\Sigma]$, the rational combinations of elements of $\Sigma$, is a domain. So $\mathbb{Q}[\Sigma]$ is a domain that is not a subring of any division ring.
 :::
 
-We do not prove the theorem here; see [@malcev1937]. Two parts of the proof are easy to describe. Each relation replaces a word of length $2$ by another word of length $2$, and no relation applies to the word $c u$, so $c u$ is equal only to itself, and $c u \neq d v$. The hard part is that $\mathbb{Q}[\Sigma]$ has no zero divisors. Given that, suppose that $\mathbb{Q}[\Sigma]$ is a subring of a division ring. The eight generators are nonzero and satisfy @eq:oreq-malcev-relations, so they satisfy $c u = d v$, which is false.
+We do not prove the theorem here; see [@malcev1937]. Two parts of the proof are easy to describe. Each relation replaces a word of length $2$ by another word of length $2$. No relation applies to the word $c u$, so $c u$ is equal only to itself, and $c u \neq d v$. The hard part is that $\mathbb{Q}[\Sigma]$ has no zero divisors. Given that, suppose that $\mathbb{Q}[\Sigma]$ is a subring of a division ring. The eight generators are nonzero and satisfy @eq:oreq-malcev-relations, so they satisfy $c u = d v$, which is false.
 
 By @thm:oreq-ore, the ring $\mathbb{Q}[\Sigma]$ is not left Ore, and by @thm:oreq-jategaonkar it contains a free algebra on two letters. So the free algebra is not the reason for the failure: $k\langle x, y \rangle$ does lie in a division ring (@thm:oreq-free-embeds).
 

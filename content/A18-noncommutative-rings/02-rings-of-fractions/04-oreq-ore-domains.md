@@ -10,7 +10,7 @@ A domain is a ring $R$ with $1 \neq 0$ and no [[zero-divisor|zero divisors]]: $a
 Let $R$ be a domain.
 
 1. $R$ is a left **Ore domain** if $R a \cap R b \neq 0$ for all nonzero $a, b \in R$. It is a right Ore domain if $a R \cap b R \neq 0$ for all nonzero $a, b$.
-2. A left **division ring of fractions** of $R$ is a division ring $D$ with a one to one ring homomorphism $\varphi : R \to D$ such that every element of $D$ is $\varphi(s)^{-1} \varphi(r)$ for some $r, s \in R$ with $s \neq 0$.
+2. A left **division ring of fractions** of $R$ is a division ring $D$ with a one to one ring homomorphism $\varphi : R \to D$. We ask that every element of $D$ is $\varphi(s)^{-1} \varphi(r)$ for some $r, s \in R$ with $s \neq 0$.
 :::
 
 So $R$ is left Ore when any two nonzero elements have a nonzero common left multiple $x a = y b$. A commutative domain is left and right Ore, since $b a = a b \neq 0$. The free algebra $k\langle a, b \rangle$ is not left Ore, by @eq:oreq-free-no-multiple.

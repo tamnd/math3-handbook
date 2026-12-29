@@ -2,7 +2,7 @@
 title: Order and symbols
 ---
 
-A polynomial ring has a degree, and the degree of a product is the sum of the degrees. The Weyl algebra has two such measures. Each one gives a filtration, and in each case the relation $[\partial_i, x_i] = 1$ only changes terms of lower degree. So the top parts of elements multiply as in a polynomial ring in $2n$ variables. This section makes that precise.
+The Weyl algebra has two measures of degree, and each gives a filtration. For both, the relation $[\partial_i, x_i] = 1$ changes only terms of lower degree, so the top parts of elements multiply as in a polynomial ring in $2n$ variables.
 
 ## Filtered rings
 
@@ -61,7 +61,7 @@ The map $\varphi$ is multiplicative on monomials. By @eq:weya-graded-product, th
 For the dimension, $B_m$ has a basis of the monomials of degree at most $m$ in $2n$ letters. A monomial $z_1^{e_1} \cdots z_N^{e_N}$ of degree at most $m$ in $N$ letters matches the monomial $z_1^{e_1} \cdots z_N^{e_N} z_{N+1}^{m - \sum e_i}$ of degree exactly $m$ in $N + 1$ letters. Those are counted by placing $N$ bars among $m + N$ places, so there are $\binom{m + N}{N}$ of them. Take $N = 2n$.
 :::
 
-So the letter $\xi_i$ is the symbol of $\partial_i$. The relation $\partial_i x_i - x_i \partial_i = 1$ becomes $\xi_i x_i - x_i \xi_i = 0$, since the $1$ has lower degree. The program `examples/A18/weyl` counts the monomials of $B_m$ and agrees with the binomial coefficient for $n \leq 3$ and $m \leq 5$.
+So the letter $\xi_i$ is the symbol of $\partial_i$. The relation $\partial_i x_i - x_i \partial_i = 1$ becomes $\xi_i x_i - x_i \xi_i = 0$, since the $1$ has lower degree.
 
 ::: example ex:weya-two-symbols (One operator, two symbols)
 Let $P = x \partial^2 + x^3 \partial$ in $A_1(k)$. For the order filtration, $x \partial^2$ has order $2$ and $x^3 \partial$ has order $1$. So $P$ has order $2$ and $\sigma(P) = x \xi^2$. For the Bernstein filtration, the two terms have degrees $3$ and $4$. So $P$ has degree $4$ and $\sigma(P) = x^3 \xi$. The two symbols keep different terms of $P$. In both filtrations $\partial x = x \partial + 1$ has symbol $x \xi$, the same as $x \partial$.

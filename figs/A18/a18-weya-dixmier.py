@@ -1,8 +1,8 @@
 """A18, Chapter 1, fig:weya-dixmier. The Dixmier conjectures DC_n (top row) and the Jacobian conjectures JC_n (bottom
 row) for n = 1, 2, 3, 4. A vertical arrow DC_n => JC_n is thm:weya-dixmier-jacobian; a slanted arrow JC_2n => DC_n
 (JC_2 => DC_1 and JC_4 => DC_2, the ones inside n <= 4) is the theorem of Tsuchimoto. Each box says what is known:
-JC_1 true (a thick frame), the statements for n >= 3 false (grey, dashed frame), JC_2, DC_1, DC_2 open (accent
-frame). Checked: the map F of thm:weya-keller-counterexample has det J_F = -2 as a polynomial identity over Q, and
+JC_1 true (a thick frame), the statements for n >= 3 false (grey, dashed frame), JC_2, DC_1, DC_2 open on 2026-12-29 (accent
+frame; DC_1 also says that a preprint claims a proof). Checked: the map F of prop:weya-alpoege-map has det J_F = -2 as a polynomial identity over Q, and
 sends (0, 0, -1/4), (1, -3/2, 13/2), (-1, 3/2, 13/2) to (-1/4, 0, 0); F^(4) = (F_1, F_2, F_3, x_4) has det -2 and the
 same three points (with 0 added) have one image; and from "JC_1 true" and "JC_3, JC_4 false" the arrows give "DC_3, DC_4
 false" and decide nothing else, so exactly JC_2, DC_1 and DC_2 stay open."""
@@ -113,7 +113,8 @@ assert [v for v in NODES if status.get(v) is True] == ["JC1"]
 ALT = ("Two rows of four boxes. The top row holds DC 1 to DC 4, the bottom row JC 1 to JC 4. From each DC n an arrow "
        "goes straight down to JC n. Two slanted arrows go up and to the left, from JC 2 to DC 1 and from JC 4 to DC 2. "
        "The box JC 1 has a thick frame and the word true. The boxes JC 3, JC 4, DC 3 and DC 4 are grey with dashed "
-       "frames and the word false. The boxes JC 2, DC 1 and DC 2 have frames in colour and the word open.")
+       "frames and the word false. The boxes JC 2, DC 1 and DC 2 have frames in colour and the word open, on "
+       "2026-12-29. The box DC 1 also says that a preprint claims a proof.")
 
 DX, DY = 1.7, 1.6          # the spacing of the columns and the height of the top row
 W, H = 0.42, 0.24          # half the width and half the height of a box
@@ -159,5 +160,10 @@ def draw(c):
             c.label((px, py), name, pos="center")
             word = "open"
         top = v.startswith("DC")
+        if v == "DC1":
+            # a preprint of Zheglov claims a proof of DC_1; it was not refereed on 2026-12-29
+            c.text((px, py + H), "claims a proof)", pos="above", size="footnotesize", gap=2.5)
+            c.text((px, py + H), "open (a preprint", pos="above", size="footnotesize", gap=12.5)
+            continue
         c.text((px, py + H if top else py - H), word, pos="above" if top else "below", size="footnotesize",
                color="muted" if st is False else "ink", gap=2.5)

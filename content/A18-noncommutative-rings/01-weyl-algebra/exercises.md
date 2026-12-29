@@ -51,10 +51,10 @@ Let $k$ be an algebraic closure of the field $\mathbb{F}_p$, and let $f(t) = t +
 :::
 
 ::: exercise exr:weya-alpoege-compute {level=2 compute=true}
-Let $F$ be the map of @thm:weya-keller-counterexample. Use the functions `Alpoege`, `Jacobian`, `Det3` and `Eval` of `examples/A18/weyl`, or any program with exact rational arithmetic.
+Let $F$ be the map of @prop:weya-alpoege-map. Use the functions `Alpoege`, `Jacobian`, `Det3` and `Eval` of `examples/A18/weyl`, or any program with exact rational arithmetic.
 
 1. Find the total degree of each $F_j$, and check that $\det J_F = -2$ as a polynomial.
-2. Check that $F$ sends the three points of @thm:weya-keller-counterexample to $(-\tfrac14, 0, 0)$.
+2. Check that $F$ sends the three points of @prop:weya-alpoege-map to $(-\tfrac14, 0, 0)$.
 3. With `Dual` and `ApplyDer`, find the derivations $D_1, D_2, D_3$ of @eq:weya-new-relation for this $F$. Check that $D_i(F_j) = \delta_{ij}$, and that $D_i$ applied to the coefficients of $D_j$ equals $D_j$ applied to the coefficients of $D_i$.
 :::
 

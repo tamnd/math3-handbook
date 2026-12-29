@@ -2,7 +2,7 @@
 title: The problem of Dixmier and the Jacobian conjecture
 ---
 
-When $k$ has characteristic $0$, the ring $A_n(k)$ is simple by @thm:weya-simple. The kernel of an endomorphism is a two-sided ideal that does not contain $1$, so every endomorphism of $A_n(k)$ is injective. Is every endomorphism also onto? Dixmier asked this for $A_1$ in 1968. We prove that a positive answer for $A_n$ would give the Jacobian conjecture in dimension $n$. Then we use a polynomial map in three variables, announced by Levent Alpöge in July 2026, to show that the answer is negative for every $n \geq 3$.
+When $k$ has characteristic $0$, the ring $A_n(k)$ is simple by @thm:weya-simple. The kernel of an endomorphism is a two-sided ideal that does not contain $1$, so every endomorphism of $A_n(k)$ is injective. Is every endomorphism also onto? Dixmier asked this for $A_1$ in 1968. We prove that a positive answer for $A_n$ would give the Jacobian conjecture in dimension $n$, and that the answer is negative for every $n \geq 3$.
 
 ## Two conjectures
 
@@ -64,20 +64,20 @@ Let $G = (G_1, \dots, G_n)$, and define endomorphisms of the ring $k[x_1, \dots,
 For the last claim, let $F$ satisfy the hypothesis of the Jacobian conjecture. If the Dixmier conjecture holds for $A_n(k)$, then $\varphi_F$ is an automorphism, so by (2) $F$ has a polynomial inverse.
 :::
 
-Part (1) does not use the Dixmier conjecture. So every polynomial map with constant nonzero Jacobian determinant gives an endomorphism $\varphi_F$ of $A_n(k)$, and a map with no polynomial inverse gives an endomorphism that is not onto.
+Part (1) does not use the Dixmier conjecture: every Keller map $F$ gives an endomorphism $\varphi_F$, and by (2) it is not onto when $F$ has no polynomial inverse.
 
 ## A counterexample in three variables
 
-Levent Alpöge announced the following map in July 2026 [@gao2026, Section 1; @ramoshulakdequeiroz2026]. We take it from Gao [@gao2026, Theorem 3.3], who also shows how it arises from the tangent lines of a plane curve and gives counterexamples of other degrees. Ramos, Hulak and de Queiroz checked the determinant and the three points below in the proof assistant Isabelle within days [@ramoshulakdequeiroz2026]. We checked them again in exact arithmetic, with a computer algebra system and with the programs of this chapter in `examples/A18/weyl/`.
+Levent Alpöge announced the following map in July 2026 [@gao2026, Section 1; @ramoshulakdequeiroz2026], and we take it from Gao [@gao2026, Theorem 3.3]. Ramos, Hulak and de Queiroz checked the determinant and the three points below in the proof assistant Isabelle within days [@ramoshulakdequeiroz2026]. We checked them again by hand, as below, and in exact arithmetic with the programs of this chapter in `examples/A18/weyl/`.
 
 We write $x, y, z$ for $x_1, x_2, x_3$.
 
-::: theorem thm:weya-keller-counterexample (A Keller map with no inverse) {lean="none: Mathlib has MvPolynomial.pderiv and Matrix.det but no Jacobian matrix of a polynomial map; the exercise of this chapter checks the three points"}
+::: proposition prop:weya-alpoege-map (A Keller map with no inverse) {lean="none: Mathlib has MvPolynomial.pderiv and Matrix.det but no Jacobian matrix of a polynomial map; the Compute exercise of this chapter checks the three points"}
 Let $k$ be a field of characteristic $0$, and let $F \colon k^3 \to k^3$ have the components
 
 $$
 \begin{aligned} F_1 &= (1+xy)^3 z + y^2 (1+xy)(4+3xy), \\ F_2 &= y + 3x(1+xy)^2 z + 3xy^2 (4+3xy), \\ F_3 &= 2x - 3x^2 y - x^3 z . \end{aligned}
-$$ {#eq:weya-keller-counterexample}
+$$ {#eq:weya-alpoege-map}
 
 Then $\det J_F = -2$, and
 
@@ -136,37 +136,31 @@ $$
 and $\det J_F = -2$. Both sides are polynomials, so the identity holds in $k[x, y, z]$.
 :::
 
-A computer algebra system confirms the determinant in a second: expand the $3 \times 3$ determinant of the partial derivatives of @eq:weya-keller-counterexample. Replacing $F_1$ by $-\frac12 F_1$ gives a map with $\det J_F = 1$ that is still not injective.
+Replacing $F_1$ by $-\frac12 F_1$ gives a map with $\det J_F = 1$ that is still not injective.
 
 ## The Dixmier conjecture fails for n at least 3
 
-::: corollary cor:weya-dixmier-fails (Counterexamples for every n at least 3) {lean="none: Mathlib has no Weyl algebra"}
-Let $k$ be a field of characteristic $0$ and $n \geq 3$. Let $F$ be the map of @thm:weya-keller-counterexample, and let $F^{(n)} = (F_1, F_2, F_3, x_4, \dots, x_n)$. Then:
+::: theorem thm:weya-dixmier-fails (Counterexamples for every n at least 3) {lean="none: Mathlib has no Weyl algebra"}
+Let $k$ be a field of characteristic $0$ and $n \geq 3$. Let $F$ be the map of @prop:weya-alpoege-map, and let $F^{(n)} = (F_1, F_2, F_3, x_4, \dots, x_n)$. Then:
 
 1. $F^{(n)}$ is a Keller map of $k^n$ with no polynomial inverse, so the Jacobian conjecture in dimension $n$ fails over $k$;
 2. the endomorphism $\varphi = \varphi_{F^{(n)}}$ of $A_n(k)$ is injective and not onto, and at least one of $x_1, x_2, x_3$ is not in its image. So the Dixmier conjecture for $A_n(k)$ fails.
 :::
 
 ::: proof
-The coefficients of $F$ are rational numbers, and $\mathbb{Q} \subseteq k$ since $k$ has characteristic $0$. So $F^{(n)}$ is a polynomial map of $k^n$. Its Jacobian matrix is block diagonal, with $J_F$ and the identity matrix of size $n - 3$ as blocks, so $\det J_{F^{(n)}} = -2$. The three points of @thm:weya-keller-counterexample, followed by $n - 3$ zeros, have the same image under $F^{(n)}$. So $F^{(n)}$ is not injective and has no polynomial inverse. This proves (1).
+The coefficients of $F$ are rational numbers, and $\mathbb{Q} \subseteq k$ since $k$ has characteristic $0$. So $F^{(n)}$ is a polynomial map of $k^n$. Its Jacobian matrix is block diagonal, with $J_F$ and the identity matrix of size $n - 3$ as blocks, so $\det J_{F^{(n)}} = -2$. The three points of @prop:weya-alpoege-map, followed by $n - 3$ zeros, have the same image under $F^{(n)}$. So $F^{(n)}$ is not injective and has no polynomial inverse. This proves (1).
 
 By @thm:weya-dixmier-jacobian, $\varphi$ exists and is not onto, and it is injective by @thm:weya-simple. For the last claim, note that $\varphi(x_l) = x_l$ for $l \geq 4$. Suppose that also $x_1, x_2, x_3$ lie in the image, so that $x_l = \varphi(G_l)$ with $G_l \in A_n(k)$ for every $l$. Then $\varphi([G_l, x_j]) = [x_l, F^{(n)}_j] = 0$ for all $j$, and $\varphi$ is injective, so $G_l$ commutes with every $x_j$. By the description of the centralizer in the proof of @thm:weya-dixmier-jacobian, $G_l$ is a polynomial, and $x_l = G_l(F^{(n)})$. The paragraph of that proof that defines $\alpha$ and $\beta$ now gives a polynomial inverse of $F^{(n)}$, which contradicts (1).
 :::
 
-The proof of @thm:weya-dixmier-jacobian works only from the polynomial side. It does not tell us which element of $A_3(k)$ is missing from the image, and no simple description of the image is known to us.
-
-## What remains open
-
-The converse of @thm:weya-dixmier-jacobian holds with a shift of dimension. Over a field of characteristic $0$, the Jacobian conjecture in dimension $2n$ implies the Dixmier conjecture for $A_n$. Tsuchimoto proved this [@tsuchimoto2005, Corollary 7.3], and Belov-Kanel and Kontsevich gave a second proof [@belovkanelkontsevich2007]. Both proofs reduce to fields of characteristic $p$, where $A_n$ has a large center. Before 2026 the two families of conjectures, taken over all $n$, were therefore equivalent.
-
-The counterexample changes the picture. For $n \geq 3$ both conjectures are false. For $n \geq 2$ the hypothesis of the converse, the Jacobian conjecture in dimension $2n \geq 4$, is false, so the converse says nothing about $A_2$. In December 2026 three questions are open [@kanelbelovfedorov2026, Section 1.1]: the Jacobian conjecture in dimension $2$, the Dixmier conjecture for $A_1$, and the Dixmier conjecture for $A_2$. They are linked: the Dixmier conjecture for $A_2$ implies the Jacobian conjecture in dimension $2$ by @thm:weya-dixmier-jacobian, and the Jacobian conjecture in dimension $2$ implies the Dixmier conjecture for $A_1$ by the result of Tsuchimoto. Kanel-Belov and Fedorov note that no counterexample for $A_2$ has been announced. Zheglov has posted a proof of the Dixmier conjecture for $A_1$ [@zheglov2024]; it was not refereed in December 2026. @fig:weya-dixmier shows these links.
+@fig:weya-dixmier shows how the two conjectures imply each other for small $n$. The converse of @thm:weya-dixmier-jacobian and the questions that are still open are in @sec:weya-next.
 
 ::: figure fig:weya-dixmier {fig=a18-weya-dixmier width=0.8}
-The Jacobian conjecture $\mathrm{JC}_n$ and the Dixmier conjecture $\mathrm{DC}_n$ for $n = 1, 2, 3, 4$. A vertical arrow $\mathrm{DC}_n \Rightarrow \mathrm{JC}_n$ is @thm:weya-dixmier-jacobian. A slanted arrow $\mathrm{JC}_{2n} \Rightarrow \mathrm{DC}_n$ is the theorem of Tsuchimoto. $\mathrm{JC}_1$ is true. The statements for $n \geq 3$ are false, by @cor:weya-dixmier-fails. $\mathrm{JC}_2$, $\mathrm{DC}_1$ and $\mathrm{DC}_2$ are open in December 2026.
+The Jacobian conjecture $\mathrm{JC}_n$ and the Dixmier conjecture $\mathrm{DC}_n$ for $n = 1, 2, 3, 4$, on 2026-12-29. A vertical arrow $\mathrm{DC}_n \Rightarrow \mathrm{JC}_n$ is @thm:weya-dixmier-jacobian. A slanted arrow $\mathrm{JC}_{2n} \Rightarrow \mathrm{DC}_n$ is the theorem of Tsuchimoto, stated in @sec:weya-next. $\mathrm{JC}_1$ is true. The statements for $n \geq 3$ are false, by @thm:weya-dixmier-fails. $\mathrm{JC}_2$, $\mathrm{DC}_1$ and $\mathrm{DC}_2$ are open on 2026-12-29; for $\mathrm{DC}_1$ a preprint claims a proof.
 :::
 
 ::: check chk:weya-dixmier
 1. Let $F(x, y) = (x, y + x^2)$, a map of $k^2$. Find $\det J_F$, the elements $D_1, D_2$ of $A_2(k)$, and the inverse of $F$. Check that $[D_1, F_2] = 0$.
-2. Show that the map $F$ of @thm:weya-keller-counterexample satisfies $F(-x, -y, z) = (F_1, -F_2, -F_3)(x, y, z)$.
+2. Show that the map $F$ of @prop:weya-alpoege-map satisfies $F(-x, -y, z) = (F_1, -F_2, -F_3)(x, y, z)$.
 3. Why does a counterexample to the Jacobian conjecture in dimension $3$ give one in dimension $4$, but not one in dimension $2$?
 :::

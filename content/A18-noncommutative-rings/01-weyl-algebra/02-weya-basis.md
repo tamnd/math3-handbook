@@ -62,7 +62,7 @@ Both maps are linear, so it is enough to treat one monomial. By @eq:weya-leibniz
 
 ## The basis theorem
 
-The monomials span. The question is whether the relations make some of them dependent. A representation in which they act independently answers it. The plain action on $k[x]$ fails in characteristic $p$, as we see below, so we use a larger space.
+The monomials span by @lem:weya-span, so we must show that they are independent. The action on $k[x]$ does not show this in characteristic $p$, by @prop:weya-operators below, so we use a larger space.
 
 ::: proposition prop:weya-basis (Basis of the Weyl algebra) {lean="none: Mathlib has no Weyl algebra by generators and relations"}
 For every field $k$ and every $n \geq 1$, the monomials $x^a \partial^b$, where $a$ and $b$ run over all multi-indices, form a basis of $A_n(k)$ over $k$.
@@ -105,10 +105,8 @@ Let $k$ be a field.
 (2) For every multi-index $c$, $\theta(\partial_i^p)(x^c) = c_i(c_i - 1) \cdots (c_i - p + 1)\, x^{c - p e_i}$. The product of $p$ consecutive integers is divisible by $p$, so it is $0$ in $k$. Hence $\theta(\partial_i^p) = 0$. But $\partial_i^p$ is a basis vector of $A_n(k)$ by @prop:weya-basis, so it is not $0$.
 :::
 
-For example, in characteristic $2$ the operator $\frac{d^2}{dx^2}$ sends $x^m$ to $m(m-1) x^{m-2}$, and $m(m-1)$ is even. So it is the zero map, though $\partial^2 \neq 0$ in $A_1(k)$.
-
 ::: pitfall pit:weya-two-definitions (Two rings with one name in characteristic p)
-In characteristic $0$ the ring of A6 and the ring of @def:weya-weyl-algebra are the same, by @prop:weya-operators. In characteristic $p$ they differ: the ring of A6 is the quotient of $A_1(k)$ by the kernel of $\theta$, and it contains no $\partial^p$. In this volume, $A_n(k)$ always means the ring of @def:weya-weyl-algebra.
+In characteristic $p$ the ring of A6 is not $A_1(k)$: it is the quotient of $A_1(k)$ by the kernel of $\theta$, and the image of $\partial^p$ in it is $0$. In this volume, $A_n(k)$ always means the ring of @def:weya-weyl-algebra.
 :::
 
 ::: check chk:weya-basis

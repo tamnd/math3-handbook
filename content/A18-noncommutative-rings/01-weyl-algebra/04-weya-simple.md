@@ -2,7 +2,7 @@
 title: A simple domain
 ---
 
-A6 proved that $A_1(k)$ is simple when $k$ has characteristic $0$ (@prop:artw-weyl-simple). Here we prove two facts for every $n$. The first, that $A_n(k)$ has no zero divisors, holds over every field and uses the symbols of @sec:weya-filtrations. The second, simplicity, uses brackets and needs characteristic $0$. In characteristic $p$ the ring has a large center, and the center gives proper ideals.
+A6 proved that $A_1(k)$ is simple when $k$ has characteristic $0$ (@prop:artw-weyl-simple). Here we prove, for every $n$, that $A_n(k)$ is a domain over every field and simple in characteristic $0$. In characteristic $p$ its large center gives proper ideals.
 
 ## Domain and simple ring
 
@@ -36,7 +36,7 @@ So $2 \in I$, and $I = A_1(k)$. @fig:weya-simple draws the path on the grid of m
 :::
 
 ::: figure fig:weya-simple {fig=a18-weya-simple width=0.7}
-The descent of @ex:weya-descent on the grid of monomials $x^a \partial^b$ of $A_1(k)$. A bracket with $\partial$ moves each point one step to the left, and a bracket with $x$ moves it one step down. The path ends at the origin, the constant $2$.
+The descent of @ex:weya-descent on the grid of monomials $x^a \partial^b$ of $A_1(k)$. A bracket with $\partial$ moves each point one step to the left, and a bracket with $x$ moves it one step down. The path ends at the origin, the constant $2$. The dashed arrow is the bracket of the term $x$ of $P$ with $\partial$: it gives $1$, which the next bracket kills.
 :::
 
 ## The center
@@ -66,7 +66,7 @@ $$
 Division with remainder makes the pair $((a', b'), (r, s))$ unique. So the products of a monomial of $Z$ with one of the $p^{2n}$ elements $x^r \partial^s$ run once over the basis of @prop:weya-basis. Hence every element of $A_n(k)$ is a unique combination $\sum z_{rs}\, x^r \partial^s$ with $z_{rs} \in Z$.
 :::
 
-In characteristic $p$, then, the ring $A_n(k)$ is not simple. The element $x_1^p$ is central, so $A_n x_1^p$ is a two-sided ideal, and @exr:weya-xp-ideal shows that it is proper. The descent of the proof fails at the same place: the bracket $[\partial, x^p] = p x^{p-1}$ is $0$. The center also explains @prop:weya-operators: $\partial^p$ is central and $\theta(\partial^p) = 0$. The program `examples/A18/weyl` checks that $x^p$ and $\partial^p$ are central for $p = 2, 3, 5, 7$.
+In characteristic $p$, then, the ring $A_n(k)$ is not simple. The element $x_1^p$ is central, so $A_n x_1^p$ is a two-sided ideal, and @exr:weya-xp-ideal shows that it is proper. The descent of the proof fails at the same place: the bracket $[\partial, x^p] = p x^{p-1}$ is $0$. The center also explains @prop:weya-operators: $\partial^p$ is central and $\theta(\partial^p) = 0$.
 
 ::: check chk:weya-simple
 1. Let $k$ have characteristic $0$. Lower $x \partial^2$ to a nonzero constant by brackets with $x$ and $\partial$.

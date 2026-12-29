@@ -2,7 +2,7 @@
 title: Chain conditions
 ---
 
-A commutative polynomial ring is Noetherian by the Hilbert basis theorem. The Weyl algebra inherits this property through its associated graded ring. The transfer works for every filtered ring, so we prove it in that form. We then see that the descending chain condition fails, in every characteristic.
+A commutative polynomial ring is Noetherian by the Hilbert basis theorem. The Weyl algebra inherits this property through its associated graded ring, by a transfer that works for every filtered ring. The descending chain condition fails in every characteristic.
 
 ## Left and right
 
@@ -15,7 +15,7 @@ The set $\operatorname{gr} L$ is a left ideal of $\operatorname{gr} R$. It is a 
 ## The filtered criterion
 
 ::: theorem thm:weya-noetherian (Noetherian through the associated graded ring) {lean="none: Mathlib has IsNoetherianRing, the left Noetherian property, but no filtered ring with its associated graded ring"}
-Let $R$ be a filtered ring with $F_{-1} R = 0$. If $\operatorname{gr} R$ is left Noetherian, then $R$ is left Noetherian. As a consequence, for every field $k$ and every $n \geq 1$, the Weyl algebra $A_n(k)$ is a Noetherian ring.
+Let $R$ be a filtered ring, with $F_{-1} R = 0$ as always. If $\operatorname{gr} R$ is left Noetherian, then $R$ is left Noetherian. As a consequence, for every field $k$ and every $n \geq 1$, the Weyl algebra $A_n(k)$ is a Noetherian ring.
 :::
 
 ::: proof
@@ -53,7 +53,7 @@ The left ideals $A_1 x \supsetneq A_1 x^2 \supsetneq A_1 x^3$ of $A_1(k)$, seen 
 :::
 
 ::: remark rem:weya-not-wedderburn (A simple ring that is not a matrix ring)
-By the theorem of Wedderburn and Artin in A6, a simple left Artinian ring is a ring of matrices over a division ring. When $k$ has characteristic $0$, the ring $A_n(k)$ is simple and Noetherian, but by @prop:weya-not-artinian it is not Artinian. It is also not a ring of matrices of size $s \geq 2$ over any ring, because such a ring has zero divisors and $A_n(k)$ is a domain. A matrix ring of size $1$ over a division ring is a division ring, and $x_1$ has no inverse in $A_n(k)$, as the proof above shows. So the Wedderburn picture does not extend to Noetherian rings. Chapter 4 gives a replacement: a theorem of Goldie that embeds such rings in Artinian rings of fractions.
+By the theorem of Wedderburn and Artin in A6, a simple left Artinian ring is a matrix ring $M_s(D)$ over a division ring $D$. In characteristic $0$, $A_n(k)$ is simple and Noetherian, but not Artinian (@prop:weya-not-artinian). It is not an $M_s(D)$ either: it is a domain, unlike $M_s(D)$ for $s \geq 2$, and it is not a division ring, since $x_1$ has no inverse by the proof of @prop:weya-not-artinian. Goldie's theorem in Chapter 4 replaces the Wedderburn picture for Noetherian rings.
 :::
 
 ::: check chk:weya-noetherian

@@ -140,6 +140,9 @@ func TestAnnihilator(t *testing.T) {
 	if Apply(Sub(Mul(x, d), Const(1, 0, 1)), NewPoly(0, r(1, 1), []int{0})).IsZero() {
 		t.Errorf("x d - 1 kills 1")
 	}
+	if Apply(Pow(d, 2), NewPoly(0, r(1, 1), []int{2})).IsZero() {
+		t.Errorf("d^2 kills x^2")
+	}
 }
 
 // The maps of Exercises 7 and 8 respect the relation: [-x, d] = 1 and [d + f(x), x] = 1.

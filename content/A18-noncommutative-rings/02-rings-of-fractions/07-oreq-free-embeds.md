@@ -55,7 +55,7 @@ The eight words of length $3$ in $t$ and $s t$. The word with the letters $s^{\v
 Three rings, each inside the next. The free algebra is not Ore. The ring $k(s)[t; \sigma]$ is left Ore but not right Ore, and it lies in its division ring of left fractions $D$.
 :::
 
-So a ring that is not Ore can still lie in a division ring. But then the division ring is not made of left fractions of the ring: by @thm:oreq-ore those exist only for Ore domains.
+So a ring that is not Ore can still lie in a division ring. But then the division ring is not made of left fractions of the ring: by @thm:oreq-ore those exist only for left Ore domains.
 
 ::: check chk:oreq-free-embeds
 

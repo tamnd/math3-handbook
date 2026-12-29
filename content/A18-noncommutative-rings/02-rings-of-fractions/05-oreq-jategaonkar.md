@@ -39,7 +39,7 @@ For the last sentence: if $R$ is not left Ore, then $R a \cap R b = 0$ for some 
 Mind the sides: part 1 starts from a failure of the left Ore condition, and part 2 from a failure of the right Ore condition. @sec:oreq-free-embeds needs part 2. @fig:oreq-dichotomy shows the two cases.
 
 ::: figure fig:oreq-dichotomy {fig=a18-oreq-dichotomy width=0.9}
-The two cases for a domain $R$ over a field $k$. Either every two nonzero elements have a nonzero common left multiple, and $R$ has a division ring of left fractions, or two elements $a, b$ have none, and then they generate a free algebra.
+The two cases for a domain $R$ over a field $k$. In the first case every two nonzero elements have a nonzero common left multiple, and $R$ has a division ring of left fractions. In the second case two elements $a, b$ have none, and then they generate a free algebra.
 :::
 
 The proof uses that $k$ is a field in Cases 1 and 3, where it divides by $c$, and that $k$ is central in Case 3. The converse of the theorem is false: a free algebra inside $R$ does not stop $R$ from being Ore. A division ring is Ore, and @thm:oreq-free-embeds puts a free algebra inside one.

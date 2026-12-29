@@ -22849,6 +22849,7 @@ symbols:
     volume: A18
   # A18 Noncommutative Rings, Chapter 2
   - latex: 's^{-1}r'
+    macro: 's^{-1}r'
     meaning: 'the left fraction with the denominator s in S and the numerator r in R'
     concept: ring-of-left-fractions
     volume: A18

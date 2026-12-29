@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from A6 Modules, A4 Rings, A3 Groups and A2 Advanced Linear Algebra. It has 16 questions. Do them with a pencil and no computer. Most people need about an hour. The answers are at the back of the book, in @sec:a18-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 12 and 13 are needed from Chapter 1 on, and questions 3 and 11 from Chapter 2 on. Questions 2, 5, 6, 7, 10 and 16 are needed for Chapters 3 to 5. Questions 4, 8 and 9 are needed for Chapters 5, 6 and 8. Questions 14 and 15 are needed only for Chapter 12.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 12 and 13 are needed from Chapter 1 on, and questions 3 and 11 from Chapter 2 on. Questions 2, 5, 6, 7, 10 and 16 are needed for Chapters 3 to 5. Questions 4, 8 and 9 are needed for Chapters 5, 6 and 8. Question 14 is needed for Chapter 12, and question 15 for Chapters 10 and 12.
 
 ## Modules and rings from A6
 

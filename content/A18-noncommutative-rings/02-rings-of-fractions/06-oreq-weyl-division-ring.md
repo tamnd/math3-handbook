@@ -45,7 +45,7 @@ In characteristic $p > 0$ the center of $D_1(k)$ is larger. From $\partial x^p =
 A division ring of right fractions of a domain $R$ is defined in the same way, with every element of the form $\varphi(r) \varphi(s)^{-1}$. It exists exactly when $R$ is right Ore, by @thm:oreq-ore for $R^{\mathrm{op}}$.
 
 ::: proposition prop:oreq-left-right (Left and right fractions agree) {lean="none: Mathlib has OreLocalization on one side only and no comparison of the two sides"}
-Let $R$ be a left and right Ore domain with division ring of left fractions $D$. Then every element of $D$ is a right fraction $r_1 s_1^{-1}$ with $r_1, s_1 \in R$ and $s_1 \neq 0$. So $D$ is also a division ring of right fractions, and any division ring of right fractions of $R$ is isomorphic to $D$ by exactly one isomorphism that is the identity on $R$.
+Let $R$ be a left and right Ore domain with division ring of left fractions $D$. Then every element of $D$ is a right fraction $r_1 s_1^{-1}$ with $r_1, s_1 \in R$ and $s_1 \neq 0$. So $D$ is also a division ring of right fractions. Any division ring of right fractions of $R$ is isomorphic to $D$ by exactly one isomorphism that is the identity on $R$.
 :::
 
 ::: proof

@@ -52,7 +52,7 @@ title: Solutions
 ::: answer chk:weya-dixmier
 1. $J_F$ has rows $(1, 0)$ and $(2x, 1)$, so $\det J_F = 1$, and $J_F^{-1}$ has rows $(1, 0)$ and $(-2x, 1)$. So $D_1 = \partial_1 - 2x \partial_2$ and $D_2 = \partial_2$. The inverse is $G(u, v) = (u, v - u^2)$. Last, $[D_1, y + x^2] = 2x - 2x = 0$.
 2. The products $xy$ and $y^2$ do not change when $x$ and $y$ change sign, so neither does $F_1$. Every term of $F_2$ and of $F_3$ has odd total degree in $x$ and $y$, so both change sign.
-3. The map $(F_1, F_2, F_3, x_4)$ is a counterexample in dimension $4$, as in @cor:weya-dixmier-fails. Adding variables goes up in dimension only. A counterexample in dimension $3$ says nothing about dimension $2$.
+3. The map $(F_1, F_2, F_3, x_4)$ is a counterexample in dimension $4$, as in @thm:weya-dixmier-fails. Adding variables goes up in dimension only. A counterexample in dimension $3$ says nothing about dimension $2$.
 :::
 
 ::: answer chk:weya-next
@@ -139,7 +139,7 @@ The test `TestAlpoegeIdentities` of `examples/A18/weyl` makes the checks of part
 1. On $\operatorname{End}_k(S)$ let $L(\psi) = s\psi$ and $R(\psi) = \psi s$. Then $LR = RL$, and $[\psi, s] = (R - L)(\psi)$. In $\mathbb{F}_p[t]$, $(1 + t)^q = 1 + t^q$ by the Frobenius map, so $p$ divides $\binom{q}{i}$ for $0 < i < q$. The binomial theorem for $R$ and $-L$ then gives $(R - L)^q = R^q - L^q$; for $p = 2$ note $-1 = 1$. So $(R - L)^q(\psi) = \psi s^q - s^q \psi = [\psi, s^q]$.
 2. For $\varphi \in D_m(S)$, $m$ brackets with $s$ give an element of $D_0(S) = S$, and one more gives $0$. If $q > m$, part 1 gives $[\varphi, s^q] = 0$. Take $s = x$.
 3. $[\partial^{(q)}, x^q](1) = \partial^{(q)}(x^q) - x^q \partial^{(q)}(1) = 1$.
-4. Suppose $g_1, \dots, g_N$ generate $D(S)$ as a $k$-algebra. They lie in some $D_m(S)$. Choose $r$ with $q = p^r > m$. The maps that commute with $x^q$ form a subalgebra of $\operatorname{End}_k(S)$. By part 2 it contains every $g_i$, so it contains $D(S)$. But $\partial^{(q)} \in D_q(S)$ by @exr:weya-hasse, and part 3 contradicts this. Generators as a ring would also generate as a $k$-algebra, so that case is covered.
+4. Suppose $g_1, \dots, g_N$ generate $D(S)$ as a $k$-algebra. They lie in some $D_m(S)$. Choose $r$ with $q = p^r > m$. The maps that commute with $x^q$ form a subalgebra of $\operatorname{End}_k(S)$. By part 2 it contains every $g_i$, so it contains $D(S)$. But $\partial^{(q)} \in D_q(S)$ by @exr:weya-hasse, and part 3 contradicts this. Generators as a ring would also generate as a $k$-algebra, so that case is covered. This exercise is ours.
 :::
 
 ::: solution exr:weya-lean

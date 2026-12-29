@@ -8,7 +8,7 @@ In this section $S$ is a left denominator set of $R$, and $\varphi : R \to Q$ is
 
 Let $M$ be a left $R$-module. On $S \times M$ put $(s_1, m_1) \sim (s_2, m_2)$ if there are $a, b \in R$ with $a s_1 = b s_2 \in S$ and $a m_1 = b m_2$. Write $[s, m]$ for the class of $(s, m)$ and $S^{-1} M$ for the set of classes. We think of $[s, m]$ as $s^{-1} m$.
 
-In the proof of @thm:oreq-localization, the numerators of Steps 2 to 8 are only multiplied on the left. So these steps hold word for word with $m \in M$ in place of the numerator. They give:
+In the proof of @thm:oreq-localization, Steps 2 to 8 multiply the numerator of the last factor only on the left. So these steps hold word for word with $m \in M$ in place of that numerator. They give:
 
 1. $\sim$ is an equivalence relation, and $(s, m) \sim (c s, c m)$ when $c s \in S$;
 2. finitely many classes have a common denominator, and $[w, m] = [w, m']$ if and only if $e m = e m'$ for some $e \in S$;

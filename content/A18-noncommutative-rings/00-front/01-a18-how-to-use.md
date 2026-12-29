@@ -2,7 +2,7 @@
 title: How to use this book
 ---
 
-A6 studied rings through their modules, and its main theorem said that a ring whose modules all split into simple pieces is a product of matrix rings over division rings. Most rings that occur in algebra and analysis are far from that case. The ring of differential operators with polynomial coefficients is simple, but it has no simple module of finite dimension and no minimal left ideal. A free algebra on two letters has left ideals that need infinitely many generators. This book studies such rings. It asks what survives of a ring in a simpler object: a ring of fractions, a primitive quotient, an associated graded ring, a centre, or the growth of the dimensions of its pieces. Its main theorem, Goldie's theorem, says that a ring has a semisimple ring of left fractions exactly when it is a semiprime left Goldie ring. So a prime Noetherian ring sits inside a ring $M_n(D)$, and the theorem of Artin and Wedderburn applies again one step away. @fig:a18-chapter-graph shows the twelve chapters and how they depend on each other.
+A6 studied rings through their modules, and its main theorem said that a ring whose modules all split into simple pieces is a product of matrix rings over division rings. Most rings that occur in algebra and analysis are far from that case. The ring of differential operators with polynomial coefficients is simple over a field of characteristic $0$, but it has no simple module of finite dimension and no minimal left ideal. A free algebra on two letters has left ideals that need infinitely many generators. This book studies such rings. It asks what survives of a ring in a simpler object: a ring of fractions, a primitive quotient, an associated graded ring, a centre, or the growth of the dimensions of its pieces. Its main theorem, Goldie's theorem, says that a ring has a semisimple ring of left fractions exactly when it is a semiprime left Goldie ring. So a prime Noetherian ring sits inside a ring $M_n(D)$, and the theorem of Artin and Wedderburn applies again one step away. @fig:a18-chapter-graph shows the twelve chapters and how they depend on each other.
 
 ::: figure fig:a18-chapter-graph {fig=a18-front-chapter-graph width=0.95}
 The twelve chapters of this book, with short titles. The colour of a box gives its part, as the key shows. An arrow from one chapter to another says that the second uses proofs of the first. Arrows that follow from others are left out, so Chapter 8 also uses Chapters 1 and 3 through Chapter 5. Chapter 4, with Goldie's theorem, is the milestone and has a heavy frame.
@@ -12,7 +12,7 @@ The twelve chapters of this book, with short titles. The colour of a box gives i
 
 Rings that do not commute are the language of much of modern mathematics. The Weyl algebra is the algebra of linear differential equations with polynomial coefficients, and the theory of D-modules starts from its modules. Quantum planes are the simplest spaces of noncommutative geometry, and quantum groups act on them. Rings with a polynomial identity are close to their centres, and the theorems of Kaplansky and Posner make them almost commutative. Growth measures the size of an algebra by one number. Each of these subjects has a small example that you can compute by hand, and the book starts each idea with one.
 
-The book also reaches problems that were open until 2026, and problems that are open in December 2026. In July 2026 an explicit polynomial map in three variables was announced. It disproves the Jacobian conjecture in dimension $3$ and, with a short argument of Chapter 1, the conjecture of Dixmier on the Weyl algebras $A_n$ for $n \geq 3$. Chapter 12 states the problems of Köthe and Kaplansky with what is proved, what is claimed and what is open.
+The book also reaches problems that were open until 2026, and problems that are open on 2026-12-29. In July 2026 an explicit polynomial map in three variables was announced. It disproves the Jacobian conjecture in dimension $3$ and, with a short argument of Chapter 1, the conjecture of Dixmier on the Weyl algebras $A_n$ for $n \geq 3$. Chapter 12 states the problems of Köthe and Kaplansky with what is proved, what is claimed and what is open.
 
 When you finish the book, you can:
 
@@ -27,7 +27,7 @@ When you finish the book, you can:
 - build a central polynomial, and prove the theorems of Rowen and Posner;
 - compute Gelfand-Kirillov dimensions, and prove that no dimension lies strictly between $1$ and $2$;
 - prove Bernstein's inequality, and find the Bernstein-Sato polynomials of simple polynomials;
-- say what is proved, what is claimed and what is open about the problems of Köthe and Kaplansky, and check Gardam's unit by hand or by computer.
+- say what is proved, what is claimed and what is open on 2026-12-29 about the problems of Köthe and Kaplansky, and check Gardam's unit by hand or by computer.
 
 ## Who this book is for
 
@@ -57,7 +57,7 @@ A theorem that the book uses and does not prove is marked **stated**, with its s
 
 A result from a preprint that is not refereed is written as "a preprint of X (month and year) claims". The text gives the words "not refereed" and the date on which we last checked the preprint. No theorem of the book rests on such a claim.
 
-The word **open** has a date. "Open on 2026-12-29" means that no proof and no counterexample was published on that day, as far as we know.
+The word **open** has a date. "Open on 2026-12-29" means that no proof and no counterexample had been published by that day, as far as we know.
 
 ## How to read
 
@@ -75,7 +75,7 @@ $A_n = A_n(k)$ is the $n$-th Weyl algebra, with generators $x_i$ and $\partial_i
 
 ## The four parts
 
-Part I, Fractions, has Chapters 1 to 4. It starts with the Weyl algebra and the rings of differential operators, and it ends with the problem of Dixmier. Then it builds rings of left fractions by Ore's condition, studies prime and semiprime rings, and proves Goldie's theorem. Part II, Structure, has Chapters 5 to 7. It proves Jacobson's density theorem and the structure of primitive rings. It builds division algebras as cyclic algebras and crossed products, and it studies skew polynomial rings and quantum planes. Part III, Identities and growth, has Chapters 8 to 10. It proves the main theorems on rings with a polynomial identity and on central polynomials, and it defines the Gelfand-Kirillov dimension. Part IV, Modules and conjectures, has Chapters 11 and 12. It proves Bernstein's inequality for modules over $A_n$ and studies holonomic modules. It ends with the problem of Köthe and the conjectures of Kaplansky on group rings.
+Part I, Fractions, has Chapters 1 to 4. Chapter 1 starts with the Weyl algebra and the rings of differential operators and ends with the problem of Dixmier. Chapters 2 to 4 build rings of left fractions by Ore's condition, study prime and semiprime rings, and prove Goldie's theorem. Part II, Structure, has Chapters 5 to 7. It proves Jacobson's density theorem and the structure of primitive rings. It builds division algebras as cyclic algebras and crossed products, and it studies skew polynomial rings and quantum planes. Part III, Identities and growth, has Chapters 8 to 10. It proves the main theorems on rings with a polynomial identity and on central polynomials, and it defines the Gelfand-Kirillov dimension. Part IV, Modules and conjectures, has Chapters 11 and 12. It proves Bernstein's inequality for modules over $A_n$ and studies holonomic modules. It ends with the problem of Köthe and the conjectures of Kaplansky on group rings.
 
 ## Reading paths
 

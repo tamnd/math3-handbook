@@ -80,7 +80,7 @@ If $u r = w \in S$, then $\varphi(w)^{-1} \varphi(u)$ is a left inverse of $\var
 :::
 
 ::: solution exr:oreq-plid
-Let $a, b \neq 0$ with $R a \cap R b = 0$, and write $R a + R b = R d$, with $a = u d$, $b = v d$ and $d = p a + q b$. If $x u = y v$, then $x a = y b \in R a \cap R b = 0$, so $x = 0$. Hence $R u \cap R v = 0$. From $d = (p u + q v) d$ we get $1 = p u + q v$. Put $e = p u$ and $f = q v$. Then $e f = e - e^2$ lies in $R v \cap R u = 0$, so $e^2 = e$ and $e \in \{0, 1\}$. If $e = 0$, then $1 = f \in R v$, so $u \in R u \cap R v$, a contradiction. If $e = 1$, then $v \in R u \cap R v$, also a contradiction.
+Let $a, b \neq 0$ with $R a \cap R b = 0$, and write $R a + R b = R d$, with $a = u d$, $b = v d$ and $d = p a + q b$. If $x u = y v$, then $x a = y b \in R a \cap R b = 0$, so $x = 0$. Hence $R u \cap R v = 0$. From $d = (p u + q v) d$ we get $1 = p u + q v$. Put $e = p u$ and $f = q v$. Then $e f = e - e^2$ lies in $R v \cap R u = 0$, so $e^2 = e$ and $e \in \{0, 1\}$. If $e = 0$, then $1 = f \in R v$, so $u \in R u \cap R v$, and $u \neq 0$ since $a = u d \neq 0$, a contradiction. If $e = 1$, then $1 = e \in R u$, so $v \in R u \cap R v$, and $v \neq 0$ since $b = v d \neq 0$, also a contradiction.
 :::
 
 ::: solution exr:oreq-left-not-right
