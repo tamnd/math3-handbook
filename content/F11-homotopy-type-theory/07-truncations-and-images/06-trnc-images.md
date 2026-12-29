@@ -97,7 +97,7 @@ Let $n \ge -2$ and $f : A \to B$.
 ::: proof
 Part 1. Let $b : B$. The fiber $\mathrm{fib}_f(b)$ is an $n$-type, so $\lvert \cdot \rvert_n : \mathrm{fib}_f(b) \simeq \lVert \mathrm{fib}_f(b) \rVert_n$ by @cor:trnc-of-ntype. The right side is contractible, so the fiber is contractible. Part 2 of @thm:eqvt-contractible-fibres gives the claim.
 
-Part 2. An embedding is $(-1)$-truncated: by @prop:ntyp-truncated-maps at $n = -1$, $f$ is $(-1)$-truncated exactly when each $\mathrm{ap}_f$ has contractible fibers, and this holds by @thm:eqvt-contractible-fibres. So each $\mathrm{fib}_f(b)$ is a proposition. Surjectivity gives an element of $\lVert \mathrm{fib}_f(b) \rVert$. @cor:trnc-recursion, applied to the identity of the proposition $\mathrm{fib}_f(b)$, takes it to an element of $\mathrm{fib}_f(b)$. A proposition with an element is contractible, and part 2 of @thm:eqvt-contractible-fibres ends the proof.
+Part 2. Each fiber $\mathrm{fib}_f(b)$ of the embedding $f$ is a proposition, by @cor:ntyp-embedding-fibres. Surjectivity gives an element of $\lVert \mathrm{fib}_f(b) \rVert$. @cor:trnc-recursion, applied to the identity of the proposition $\mathrm{fib}_f(b)$, takes it to an element of $\mathrm{fib}_f(b)$. A proposition with an element is contractible, and part 2 of @thm:eqvt-contractible-fibres ends the proof.
 :::
 
 In part 2 the data come out of $\lVert \mathrm{fib}_f(b) \rVert$ only because $\mathrm{fib}_f(b)$ is a proposition. For a surjection that is not an embedding, such as $\mathbf{2} \to \mathbf{1}$, the truncation gives no element of a fiber with a named first component.
