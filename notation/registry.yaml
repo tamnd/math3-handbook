@@ -3643,6 +3643,8 @@ symbols:
         meaning: 'a family of subsets of [n]; \mathcal{F}_a is the family of its members with a points'
       - scope: N24/11-index-theorems
         meaning: 'the unitary Fourier transform on the line'
+      - scope: F11/11-structure-identity-principle
+        meaning: 'the precategory with objects \mathbb{N} and maps \mathrm{Fin}(m) \to \mathrm{Fin}(n) as morphisms'
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -10710,6 +10712,9 @@ symbols:
     meaning: the category of finite sets and functions
     concept: full-subcategory
     volume: F6
+    local:
+      - scope: F11/11-structure-identity-principle
+        meaning: 'the precategory of the finite sets in \mathcal{U}_0 and all maps between them'
   - latex: '\mathsf{B}.'
     meaning: the category with one object of a monoid M, as B M
     concept: monoid
@@ -20647,6 +20652,9 @@ symbols:
     meaning: 'the underlying ordinary category of an enriched category \mathcal{A}'
     concept: enriched-category
     volume: F14
+    local:
+      - scope: F11/11-structure-identity-principle
+        meaning: 'the type of objects of a precategory \mathcal{A}'
   - latex: 'X \pitchfork b'
     meaning: 'the cotensor of an object b of an enriched category by an object X of the base'
     concept: cotensored-category
@@ -23887,4 +23895,56 @@ symbols:
   - latex: '\pi^{\mathrm{s}}_s'
     meaning: 'the stable stem s, the group \pi_{n+s}(S^n) for n \ge s + 2'
     concept: stable-range
+    volume: F11
+  # F11 Homotopy Type Theory, Chapter 11
+  - latex: '\mathrm{hom}(., .)'
+    meaning: 'the set of morphisms from a to b in a precategory'
+    concept: precategory
+    volume: F11
+  - latex: '\mathrm{isIso}(.)'
+    meaning: 'the type of inverses of a morphism f with the two paths, a proposition'
+    concept: precategory
+    volume: F11
+  - latex: '\mathsf{Set}_i'
+    meaning: 'the precategory of the sets in \mathcal{U}_i and the maps between them'
+    concept: precategory
+    volume: F11
+  - latex: '\mathbf{B}G'
+    meaning: 'the precategory with one object and the elements of a group G as morphisms'
+    concept: precategory
+    volume: F11
+  - latex: '\mathrm{idtoiso}'
+    meaning: 'the map (a = b) \to (a \cong b) that sends \mathrm{refl}_a to 1_a'
+    concept: univalent-category
+    volume: F11
+  - latex: '\mathrm{isotoid}'
+    meaning: 'the inverse (a \cong b) \to (a = b) of \mathrm{idtoiso} in a univalent category'
+    concept: univalent-category
+    volume: F11
+  - latex: '\mathrm{isUnivalent}(.)'
+    meaning: 'the proposition that \mathrm{idtoiso} is an equivalence for all objects of \mathcal{A}'
+    concept: univalent-category
+    volume: F11
+  - latex: 'H_{\alpha\beta}(.)'
+    meaning: 'the proposition that f preserves the structure from \alpha to \beta'
+    concept: standard-notion-of-structure
+    volume: F11
+  - latex: '\mathsf{Str}_{(P, H)}(.)'
+    meaning: 'the precategory of the objects of \mathcal{A} with structures of the notion (P, H)'
+    concept: structure-identity-principle
+    volume: F11
+  - latex: '\mathrm{Group}_4'
+    meaning: 'the type of groups in \mathcal{U}_0 whose carrier is merely equivalent to \mathrm{Fin}(4)'
+    volume: F11
+  - latex: '\mathrm{Fun}(., .)'
+    meaning: 'the precategory of functors from \mathcal{A} to \mathcal{B} and natural transformations'
+    concept: precategory
+    volume: F11
+  - latex: '\mathrm{PSh}(.)'
+    meaning: 'the precategory \mathrm{Fun}(\mathcal{A}^{\mathrm{op}}, \mathsf{Set}_i) of presheaves on \mathcal{A}'
+    concept: rezk-completion
+    volume: F11
+  - latex: '\widehat{\mathcal{A}}'
+    meaning: 'the Rezk completion of \mathcal{A}, made of presheaves merely isomorphic to representable ones'
+    concept: rezk-completion
     volume: F11
