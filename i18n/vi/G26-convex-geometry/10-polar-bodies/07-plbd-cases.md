@@ -1,7 +1,7 @@
 ---
 title: "Mặt phẳng và các zonoid"
 source: content/G26-convex-geometry/10-polar-bodies/07-plbd-cases.md
-source_hash: "a44cbfb7"
+source_hash: "ea3c52f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ Cho $Z$ là một zonoid có tâm $0$ và $rB \subseteq Z$, và cho các zonotop
 $$ \frac{4^n}{n!} \le \operatorname{vol}(Z_j) \operatorname{vol}(Z_j^\circ) \le \operatorname{vol}(Z_j) (1 - \delta_j/r)^{-n} \operatorname{vol}(Z^\circ) \to \operatorname{vol}(Z) \operatorname{vol}(Z^\circ) . $$
 :::
 
-Với hình lục giác $Z = [-a_1, a_1] + [-a_2, a_2] + [-a_3, a_3]$ có $a_1 = (\frac12, 0)$, $a_2 = (0, \frac12)$ và $a_3 = (\frac12, \frac12)$, công thức thể tích trong chứng minh cho $\operatorname{vol}(Z) = \frac12 \cdot 2 + \frac12 \cdot 2 + \frac{\sqrt2}{2} \cdot \sqrt2 = 3$. Đa giác cực của nó cũng có diện tích $3$, và tích $9$ nằm giữa $8$ và $\pi^2$. Giới hạn giữ được bất đẳng thức, nhưng không giữ được các trường hợp dấu bằng.
+Với hình lục giác $Z = [-a_1, a_1] + [-a_2, a_2] + [-a_3, a_3]$ có $a_1 = (\frac12, 0)$, $a_2 = (0, \frac12)$ và $a_3 = (\frac12, \frac12)$, công thức thể tích trong chứng minh cho $\operatorname{vol}(Z) = \frac12 \cdot 2 + \frac12 \cdot 2 + \frac{\sqrt2}{2} \cdot \sqrt2 = 3$. Đa giác cực của nó cũng có diện tích $3$, và tích $9$ nằm giữa $8$ và $\pi^2$. Giới hạn giữ được bất đẳng thức, nhưng không giữ được các trường hợp dấu bằng xảy ra.
 
 ::: check chk:plbd-cases
 

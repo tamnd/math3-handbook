@@ -83,7 +83,7 @@ $$ \mathcal{P}(K) = \operatorname{vol}(K) \operatorname{vol}((K - s(K))^\circ) \
 :::
 
 ::: proof
-For $n = 1$ let $K = [-p, q]$ with $p, q > 0$. Then $K^\circ = [-1/p, 1/q]$ has the length $(p + q)/(pq)$, which is least for $p = q$. So $M(K) = 4/(p + q)$ and $\mathcal{P}(K) = 4 = \kappa_1^2$.
+For $n = 1$ let $K = [-p, q]$ with $p, q > 0$. Then $K^\circ = [-1/p, 1/q]$ has the length $(p + q)/(pq)$. Among the translates of $K$, where $p + q$ is fixed, it is least for $p = q$. So $M(K) = 4/(p + q)$ and $\mathcal{P}(K) = 4 = \kappa_1^2$.
 
 Let $n \ge 2$. By @thm:isym-convergence there is one sequence $K_0 = K$, $K_j = \operatorname{St}_{u_j} K_{j-1}$ with $K_j \to r_K B$, where $\kappa_n r_K^n = \operatorname{vol}(K)$. By part 2 of @prop:isym-steiner, $\operatorname{vol}(K_j) = \operatorname{vol}(K)$, and by @prop:plbd-steiner-step, $M(K_j) \ge M(K)$ for all $j$. Let $0 < \varepsilon < r_K$. By @prop:cbod-metric, $h_{K_j} \to r_K$ uniformly on $S^{n-1}$, so $h_{K_j} \ge r_K - \varepsilon$ for large $j$, and $(r_K - \varepsilon) B \subseteq K_j$ by part 4 of @prop:cbod-support-rules. Then $0 \in \operatorname{int} K_j$, and with @prop:plbd-polar-rules,
 $$ M(K) \le M(K_j) \le \Phi_{K_j}(0) = \operatorname{vol}(K_j^\circ) \le \operatorname{vol}\big( (r_K - \varepsilon)^{-1} B \big) = \kappa_n (r_K - \varepsilon)^{-n} . $$

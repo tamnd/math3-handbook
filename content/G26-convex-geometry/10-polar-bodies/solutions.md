@@ -125,7 +125,7 @@ Extreme points. A linear bijection maps extreme points onto extreme points, so t
 
 So the counts multiply for $\times$ and add for $\oplus$.
 
-Classes. For linear maps $T$, $T'$ let $T \oplus T'$ act blockwise. Then $TH \times T'H' = (T \oplus T')(H \times H')$ and $TH \oplus T'H' = (T \oplus T')(H \oplus H')$, and exchanging the factors is a linear map. So the class of a product or of a free sum depends only on the classes of the two factors. By induction on the rules of @sec:plbd-mahler, each Hanner polytope in $\mathbb{R}^n$, $n \ge 2$, is $T(H \times H')$ or $T(H \oplus H')$ with Hanner polytopes $H$, $H'$ in the dimensions $k, l \ge 1$, $k + l = n$, and each Hanner polytope in $\mathbb{R}^1$ is $T[-1, 1]$. Let $I = [-1, 1]$, $C_n$ the cube and $O_n$ the cross-polytope.
+Classes. For linear maps $T$, $T'$ let $T \oplus T'$ act blockwise. Then $TH \times T'H' = (T \oplus T')(H \times H')$ and $TH \oplus T'H' = (T \oplus T')(H \oplus H')$, and exchanging the factors is a linear map. So the class of a product or of a sum $\oplus$ depends only on the classes of the two factors. By induction on the rules of @sec:plbd-mahler, each Hanner polytope in $\mathbb{R}^n$, $n \ge 2$, is $T(H \times H')$ or $T(H \oplus H')$ with Hanner polytopes $H$, $H'$ in the dimensions $k, l \ge 1$, $k + l = n$, and each Hanner polytope in $\mathbb{R}^1$ is $T[-1, 1]$. Let $I = [-1, 1]$, $C_n$ the cube and $O_n$ the cross-polytope.
 
 - $n = 1$: only the $T I$. One class.
 - $n = 2$: $I \times I = C_2$ and $I \oplus I = O_2$, and $(x_1, x_2) \mapsto \frac12 (x_1 + x_2, x_1 - x_2)$ maps $C_2$ onto $O_2$. One class.

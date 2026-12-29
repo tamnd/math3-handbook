@@ -1,7 +1,7 @@
 ---
 title: "Các cận dưới"
 source: content/G26-convex-geometry/10-polar-bodies/08-plbd-lower.md
-source_hash: "d505eccd"
+source_hash: "25dd70b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Ta không chứng minh định lý này ở đây. Đó là Định lý 1.1 củ
 
 Bài tổng quan của Fradelizi, Meyer và Zvavitch [@fradelizimeyerzvavitch2023] tập hợp các kết quả này trong các Mục 3.5 và 4 của nó. Với mọi vật thể lồi có điểm trong, Hệ quả 1.8 của Kuperberg [@kuperberg2008] cho $\mathcal{P}(K) \ge 4^n \kappa_n^2/\binom{2n}{n}^2$. Chứng minh của hệ quả này áp dụng trường hợp đối xứng cho vật thể hiệu $K - K$. Theo công thức Stirling, căn bậc $n$ của vế phải là $(\pi e/2 + o(1))/n$, và bài tổng quan nêu hằng số $\pi e/2$ này sau công thức (19) của nó. Ta không chứng minh điều này ở đây.
 
-Một bản thảo ngày 22 tháng 9 năm 2026 [@openai2026mahlersym] tuyên bố đã chứng minh giả thuyết đối xứng trong mọi số chiều, với dấu bằng xảy ra đúng cho các ảnh tuyến tính của các đa diện Hanner. Một bản thảo thứ hai cùng ngày [@openai2026mahlergen] tuyên bố đã chứng minh giả thuyết cho mọi vật thể lồi, với dấu bằng xảy ra đúng cho các đơn hình. Một bản thảo thứ ba [@openai2026cd] trình bày một con đường qua hình học symplectic. Các bản thảo này chưa được bình duyệt, và trong cuốn sách này hai khẳng định đó vẫn là giả thuyết. Kho lưu trữ còn có các tệp Lean cho bất đẳng thức đối xứng và bất đẳng thức tổng quát cùng với các trường hợp dấu bằng. Chúng tôi chưa kiểm tra các tệp này.
+Một bản thảo ngày 22 tháng 9 năm 2026 [@openai2026mahlersym] tuyên bố đã chứng minh giả thuyết đối xứng trong mọi số chiều, với dấu bằng xảy ra đúng cho các ảnh tuyến tính của các đa diện Hanner. Một bản thảo thứ hai cùng ngày [@openai2026mahlergen] tuyên bố đã chứng minh giả thuyết cho mọi vật thể lồi, với dấu bằng xảy ra đúng cho các đơn hình. Một bản thảo thứ ba [@openai2026cd] trình bày một con đường qua hình học symplectic. Các bản thảo này chưa được bình duyệt, và trong cuốn sách này hai khẳng định đó vẫn là giả thuyết. Kho lưu trữ của các bản thảo này còn có các tệp Lean cho bất đẳng thức đối xứng và bất đẳng thức tổng quát cùng với các trường hợp dấu bằng xảy ra. Chúng tôi chưa kiểm tra các tệp này.
 
 ::: check chk:plbd-lower
 

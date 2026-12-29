@@ -76,7 +76,7 @@ Chứng minh rằng, sai khác một ánh xạ tuyến tính khả nghịch, s�
 :::
 
 ::: exercise exr:plbd-meyer-plane {level=3}
-Cho $K \subseteq \mathbb{R}^2$ là một vật thể không điều kiện có điểm trong. Chứng minh rằng $\operatorname{vol}(K) \operatorname{vol}(K^\circ) = 8$ khi và chỉ khi $K$ là một hình chữ nhật $[-\alpha, \alpha] \times [-\beta, \beta]$ hoặc một hình thoi $\operatorname{conv}\{ (\pm \alpha, 0), (0, \pm \beta) \}$. Dùng các trường hợp dấu bằng trong chứng minh của @thm:plbd-unconditional.
+Cho $K \subseteq \mathbb{R}^2$ là một vật thể không điều kiện có điểm trong. Chứng minh rằng $\operatorname{vol}(K) \operatorname{vol}(K^\circ) = 8$ khi và chỉ khi $K$ là một hình chữ nhật $[-\alpha, \alpha] \times [-\beta, \beta]$ hoặc một hình thoi $\operatorname{conv}\{ (\pm \alpha, 0), (0, \pm \beta) \}$. Dùng các trường hợp dấu bằng xảy ra trong chứng minh của @thm:plbd-unconditional.
 :::
 
 ::: exercise exr:plbd-functional-line {level=3}

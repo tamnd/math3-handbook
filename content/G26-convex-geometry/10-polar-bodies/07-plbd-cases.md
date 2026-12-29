@@ -39,7 +39,7 @@ Let $K \subseteq \mathbb{R}^2$ be a convex body with interior points. Then $\mat
 Here is the plan of the proof.
 
 - For a polygon with at least $4$ vertices, we fix its Santaló point $z$ and move one vertex as in @lem:plbd-vertex, to the end where the area of the polar is not larger.
-- This lowers $\mathcal{P}$ and removes one vertex. We repeat until a triangle remains.
+- This does not raise $\mathcal{P}$ and removes one vertex. We repeat until a triangle remains.
 - For a symmetric polygon we move $v$ and $-v$ together, until a parallelogram remains.
 - A body is the limit of polygons that contain it, and only one inequality passes to the limit.
 

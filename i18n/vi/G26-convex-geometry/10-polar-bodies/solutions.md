@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G26-convex-geometry/10-polar-bodies/solutions.md
-source_hash: "733a433e"
+source_hash: "e74bddf4"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ $$ (k + l)! \operatorname{vol}(K \oplus L) = \int e^{-\|x\|_K} \, dx \int e^{-\|
 ::: solution exr:plbd-firey
 Đặt $f = h_K$, $g = h_L$ và $F = h_{K+L} = f + g$ (phần 1 của @prop:cbod-support-rules), và đặt $\mu = \sigma/n$. Các hàm này dương và liên tục trên $S^{n-1}$, vì $0$ là điểm trong của cả ba vật thể. Theo phần 4 của @prop:plbd-radial, $I = \operatorname{vol}((K + L)^\circ) = \int F^{-n} \, d\mu$, $A = \operatorname{vol}(K^\circ) = \int f^{-n} \, d\mu$ và $B = \operatorname{vol}(L^\circ) = \int g^{-n} \, d\mu$.
 
-Viết $F^{-n} = (F^{-n-1} f)^{n/(n+1)} (f^{-n})^{1/(n+1)}$. Bất đẳng thức Hölder (@thm:lsp-holder) với $p = (n + 1)/n$ và $q = n + 1$ cho $I \le X^{n/(n+1)} A^{1/(n+1)}$ với $X = \int F^{-n-1} f \, d\mu$, nên $X \ge I^{(n+1)/n} A^{-1/n}$. Cũng như vậy, $Y = \int F^{-n-1} g \, d\mu \ge I^{(n+1)/n} B^{-1/n}$. Vì $f + g = F$, $X + Y = I$. Vậy $I \ge I^{(n+1)/n} (A^{-1/n} + B^{-1/n})$, và phép chia cho $I^{(n+1)/n}$ cho khẳng định.
+Viết $F^{-n} = (F^{-n-1} f)^{n/(n+1)} (f^{-n})^{1/(n+1)}$. Bất đẳng thức Hölder (@thm:lsp-holder) với $p = (n + 1)/n$ và $q = n + 1$ cho $I \le X^{n/(n+1)} A^{1/(n+1)}$ với $X = \int F^{-n-1} f \, d\mu$, nên $X \ge I^{(n+1)/n} A^{-1/n}$. Cũng như vậy, $Y = \int F^{-n-1} g \, d\mu \ge I^{(n+1)/n} B^{-1/n}$. Vì $f + g = F$, $X + Y = I$. Vậy $I \ge I^{(n+1)/n} (A^{-1/n} + B^{-1/n})$, và chia hai vế cho $I^{(n+1)/n}$, ta được khẳng định.
 :::
 
 ::: solution exr:plbd-interval
@@ -100,7 +100,7 @@ Theo phần 3 của @thm:plbd-bipolar trong $E$, $C \cap E = (r P_6)^{\circ_E} =
 :::
 
 ::: solution exr:plbd-boundary-bound
-Vì $K$ compact, có $x_0 \in \partial K$ thỏa mãn $|x_0 - z| = \delta$, và hình cầu $z + \delta B$ nằm trong $K$. Phần 2 của @thm:cvxh-separation cho $\operatorname{int} K$ và $\{ x_0 \}$ cho một vectơ đơn vị $u$ thỏa mãn $\langle x, u \rangle \le \langle x_0, u \rangle$ trên $\operatorname{int} K$, và do đó trên $K$ theo phần 4 của @prop:cvxh-closure. Với $x = z + \delta u$, ta được $\delta \le \langle x_0 - z, u \rangle \le |x_0 - z| = \delta$. Vậy $u = (x_0 - z)/\delta$, và $h_{K - z}(u) = \delta$. Do đó $u/\delta \in (K - z)^\circ$. Vì $K - z \subseteq D B$, phần 1 và phần 5 của @prop:plbd-polar-rules cho $D^{-1} B \subseteq (K - z)^\circ$.
+Vì $K$ compact, có $x_0 \in \partial K$ thỏa mãn $|x_0 - z| = \delta$, và hình cầu $z + \delta B$ nằm trong $K$. Phần 2 của @thm:cvxh-separation, áp dụng cho $\operatorname{int} K$ và $\{ x_0 \}$, cho ta một vectơ đơn vị $u$ thỏa mãn $\langle x, u \rangle \le \langle x_0, u \rangle$ trên $\operatorname{int} K$, và do đó trên $K$ theo phần 4 của @prop:cvxh-closure. Với $x = z + \delta u$, ta được $\delta \le \langle x_0 - z, u \rangle \le |x_0 - z| = \delta$. Vậy $u = (x_0 - z)/\delta$, và $h_{K - z}(u) = \delta$. Do đó $u/\delta \in (K - z)^\circ$. Vì $K - z \subseteq D B$, phần 1 và phần 5 của @prop:plbd-polar-rules cho $D^{-1} B \subseteq (K - z)^\circ$.
 
 Vậy $(K - z)^\circ$ chứa hình nón có đỉnh $u/\delta$ và có đáy là hình cầu $(n-1)$ chiều $D^{-1} B \cap u^\perp$. Thiết diện của hình nón ở độ cao $s \in [0, 1/\delta]$ là một hình cầu $(n-1)$ chiều có bán kính $D^{-1}(1 - s\delta)$, và @thm:fub-tonelli cho thể tích
 $$ \int_0^{1/\delta} \kappa_{n-1} D^{-(n-1)} (1 - s\delta)^{n-1} \, ds = \frac{\kappa_{n-1}}{n D^{n-1} \delta} . $$
@@ -127,7 +127,7 @@ Các điểm cực biên. Một song ánh tuyến tính biến tập các điể
 - Một điểm $(x, y)$ của $H \times H'$ là điểm cực biên khi và chỉ khi $x$ và $y$ là điểm cực biên. Nếu $x = \frac12 (x_1 + x_2)$ với $x_1 \ne x_2$ trong $H$, thì $(x, y)$ là trung điểm của $(x_1, y)$ và $(x_2, y)$. Ngược lại, nếu $(x, y) = \frac12 (X + Y)$, thì các thành phần thứ nhất của $X$ và $Y$ có trung điểm $x$, nên chúng bằng $x$, và với các thành phần thứ hai cũng vậy.
 - Các điểm cực biên của $H \oplus H'$ là các $(p, 0)$ và các $(0, q)$ với $p$ và $q$ là điểm cực biên. Mỗi điểm của $H \oplus H'$ có dạng $(1 - t)(p, 0) + t(0, q)$, nên với $0 < t < 1$ nó không phải là điểm cực biên, trừ khi $p = q = 0$. Khi đó nó là $0$, trung điểm của $(p', 0)$ và $(-p', 0)$ với mỗi $p' \ne 0$ trong $H$, vì $H = -H$ theo phần 3 của @prop:plbd-hanner. Vậy một điểm cực biên là một $(p, 0)$ hoặc một $(0, q)$ nào đó, với $p$ là điểm cực biên của $H$ hoặc $q$ là điểm cực biên của $H'$. Ngược lại, cho $p$ là điểm cực biên của $H$ và $(p, 0) = \frac12 (X + Y)$ với $X = (x_1, x_2)$ và $Y = (y_1, y_2)$ trong $H \oplus H'$. Theo @exr:plbd-gauge-integral, $\|x_1\|_H + \|x_2\|_{H'} \le 1$, và với $Y$ cũng vậy. Vì $p$ không nằm trong $\operatorname{int} H$, $\|p\|_H = 1$, và phiếm hàm Minkowski dưới tuyến tính, nên $1 \le \frac12 (\|x_1\|_H + \|y_1\|_H) \le 1 - \frac12 (\|x_2\|_{H'} + \|y_2\|_{H'})$. Vậy $x_2 = y_2 = 0$, và $x_1 = y_1 = p$.
 
-Vậy số điểm cực biên được nhân với nhau cho $\times$ và được cộng với nhau cho $\oplus$.
+Vậy với $\times$, số điểm cực biên của hai thành phần nhân với nhau, còn với $\oplus$, chúng cộng với nhau.
 
 Các lớp. Với các ánh xạ tuyến tính $T$, $T'$, cho $T \oplus T'$ tác động theo từng khối. Khi đó $TH \times T'H' = (T \oplus T')(H \times H')$ và $TH \oplus T'H' = (T \oplus T')(H \oplus H')$, và phép đổi chỗ hai thành phần là một ánh xạ tuyến tính. Vậy lớp của một tích hay của một tổng $\oplus$ chỉ phụ thuộc vào lớp của hai thành phần. Bằng quy nạp theo các quy tắc trong @sec:plbd-mahler, mỗi đa diện Hanner trong $\mathbb{R}^n$, $n \ge 2$, là $T(H \times H')$ hoặc $T(H \oplus H')$ với các đa diện Hanner $H$, $H'$ trong các số chiều $k, l \ge 1$, $k + l = n$, và mỗi đa diện Hanner trong $\mathbb{R}^1$ là $T[-1, 1]$. Đặt $I = [-1, 1]$, và gọi $C_n$ là hình lập phương và $O_n$ là đa diện chữ thập.
 
@@ -217,7 +217,7 @@ Bước 3. Các nón $R^k C$, $k = 0, \dots, m - 1$, phủ mặt phẳng và ch�
 
 ::: answer chk:plbd-inequality
 
-1. Ở đây $a = b = 1$ và $A = B = 1$. Điểm $\frac{2st}{s + t}$ nằm trong $(0, 1)$, tại đó $F = 1 = f(s)^{t/(s+t)} g(t)^{s/(s+t)}$. Vậy @eq:plbd-three đúng, và $\int F = 1 = \frac{2AB}{A + B}$. Đây là trường hợp dấu bằng của phần 2, với $f = g$.
+1. Ở đây $a = b = 1$ và $A = B = 1$. Điểm $\frac{2st}{s + t}$ nằm trong $(0, 1)$, tại đó $F = 1 = f(s)^{t/(s+t)} g(t)^{s/(s+t)}$. Vậy @eq:plbd-three đúng, và $\int F = 1 = \frac{2AB}{A + B}$. Đây là trường hợp dấu bằng xảy ra của phần 2, với $f = g$.
 2. Dây cung phía trên $x_1 \in [0, 1]$ là $[0, 1 - x_1]$, nên $\operatorname{St}_u T$ là tập các $x$ có $0 \le x_1 \le 1$ và $|x_2| \le \frac12 (1 - x_1)$. Đó là tam giác có các đỉnh $(0, \pm\frac12)$, $(1, 0)$. Nó là một ảnh afin của $T$ và có cùng diện tích $\frac12$. Vậy $M(\operatorname{St}_u T) = \mathcal{P}(T)/\operatorname{vol}(T) = M(T)$, và bất đẳng thức của @prop:plbd-steiner-step ở đây là một đẳng thức.
 3. Điểm Santaló $y$ được dùng trong bước 1, để được $y \in u^\perp$, và ở cuối, khi $\operatorname{vol}(L') = M(\operatorname{St}_u K)$. Điểm $z$ được dùng trong bước 4: nó cho $A = B$, nên phần 1 của @lem:plbd-one-dimensional cho $2A = \operatorname{vol}(L)$ chứ không chỉ số nhỏ hơn $\frac{4AB}{A + B}$.
 :::
@@ -226,7 +226,7 @@ Bước 3. Các nón $R^k C$, $k = 0, \dots, m - 1$, phủ mặt phẳng và ch�
 
 1. $h_E(u_\theta) = |(2\cos\theta, \sin\theta)|$, nên $h_E(u_\theta)^2 = 4\cos^2\theta + \sin^2\theta = \frac52 + \frac32 \cos 2\theta$, với $\theta_0 = 0$.
 2. Trong mặt phẳng, thiết diện theo một đường thẳng là một đoạn thẳng, và mỗi đoạn thẳng đều đối xứng tâm. Vậy giả thiết đúng với mỗi $L = -L$, chẳng hạn với hình vuông, và hình vuông không phải là hình elip.
-3. $L'$ đối xứng qua $u^\perp$, nên $\operatorname{vol}(L') = 2 \int_0^\infty F$. Trong trường hợp dấu bằng, $\operatorname{vol}(L') = M(\operatorname{St}_u K) = M(K) = \operatorname{vol}(L)$, vì $z = s(K) = 0$.
+3. $L'$ đối xứng qua $u^\perp$, nên $\operatorname{vol}(L') = 2 \int_0^\infty F$. Trong trường hợp dấu bằng xảy ra, $\operatorname{vol}(L') = M(\operatorname{St}_u K) = M(K) = \operatorname{vol}(L)$, vì $z = s(K) = 0$.
 :::
 
 ::: answer chk:plbd-mahler

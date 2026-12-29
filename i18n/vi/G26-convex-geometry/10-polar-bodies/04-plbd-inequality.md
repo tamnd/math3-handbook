@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Blaschke-Santaló"
 source: content/G26-convex-geometry/10-polar-bodies/04-plbd-inequality.md
-source_hash: "70498c2b"
+source_hash: "49ae7b0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ Cho $\varepsilon \to 0$. Khi đó $M(K) \le \kappa_n r_K^{-n} = \kappa_n^2 / \op
 
 Khi qua giới hạn, chứng minh chỉ cần một bất đẳng thức: $M(K_j)$ không vượt quá thể tích của vật thể cực tại một điểm, và thể tích đó gần $\kappa_n r_K^{-n}$. Nó không cần tính liên tục của $M$.
 
-Với một vật thể có $K = -K$, định lý trở thành $\operatorname{vol}(K) \operatorname{vol}(K^\circ) \le \kappa_n^2$. Với hình lập phương $[-1, 1]^n$, vật thể cực là đa diện chữ thập (cross-polytope) $\{ y : |y_1| + \dots + |y_n| \le 1 \}$, có thể tích $2^n/n!$. Vậy $\mathcal{P} = 4^n/n!$, và $4^3/3! = 10.667 < 17.546 = (4\pi/3)^2$.
+Với một vật thể có $K = -K$, định lý trở thành $\operatorname{vol}(K) \operatorname{vol}(K^\circ) \le \kappa_n^2$. Với hình lập phương $[-1, 1]^n$, vật thể cực là đa diện chữ thập $\{ y : |y_1| + \dots + |y_n| \le 1 \}$, có thể tích $2^n/n!$. Vậy $\mathcal{P} = 4^n/n!$, và $4^3/3! = 10.667 < 17.546 = (4\pi/3)^2$.
 
 ::: check chk:plbd-inequality
 

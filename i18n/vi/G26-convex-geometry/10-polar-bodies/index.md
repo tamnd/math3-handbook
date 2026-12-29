@@ -10,7 +10,7 @@ Mỗi vật thể lồi $K$ có $0$ là điểm trong đều có một vật th�
 
 Tích này phụ thuộc vào vị trí của $0$. Với mỗi vật thể có đúng một điểm, gọi là điểm Santaló, mà tại đó thể tích của vật thể cực là nhỏ nhất, và khi đó vật thể cực có trọng tâm tại điểm này. Giá trị của tích tại điểm này là tích thể tích $\mathcal{P}(K)$.
 
-Bất đẳng thức Blaschke-Santaló nói rằng $\mathcal{P}(K) \le \kappa_n^2$, tức là giá trị của hình cầu, và dấu bằng xảy ra khi và chỉ khi $K$ là một ellipsoid. Chúng tôi chứng minh nó bằng phép đối xứng hóa Steiner của Chương 8. Một phép đối xứng hóa không làm giảm thể tích nhỏ nhất của vật thể cực, và chứng minh của bước này dùng bất đẳng thức Brunn-Minkowski trong số chiều nhỏ hơn một đơn vị. Trường hợp dấu bằng đòi hỏi nhiều công sức hơn. Trong mặt phẳng, nó đến từ một phương trình vi phân cho hàm tựa, còn trong số chiều cao hơn, nó đến từ một định lý về các vật thể có mọi thiết diện đối xứng tâm.
+Bất đẳng thức Blaschke-Santaló nói rằng $\mathcal{P}(K) \le \kappa_n^2$, tức là giá trị của hình cầu, và dấu bằng xảy ra khi và chỉ khi $K$ là một ellipsoid. Chúng tôi chứng minh nó bằng phép đối xứng hóa Steiner của Chương 8. Một phép đối xứng hóa không làm giảm thể tích nhỏ nhất của vật thể cực, và chứng minh của bước này dùng bất đẳng thức Brunn-Minkowski trong số chiều nhỏ hơn một đơn vị. Trường hợp dấu bằng xảy ra đòi hỏi nhiều công sức hơn. Trong mặt phẳng, nó đến từ một phương trình vi phân cho hàm tựa, còn trong số chiều cao hơn, nó đến từ một định lý về các vật thể có mọi thiết diện đối xứng tâm.
 
 Cận dưới là một bài toán nổi tiếng của Mahler. Các giả thuyết mang tên ông nói rằng tích nhỏ nhất thuộc về hình lập phương trong các vật thể có tâm, và thuộc về đơn hình trong mọi vật thể. Chúng tôi chứng minh các cận này cho các vật thể có các phép đối xứng của hình lập phương, cho các đa giác và cho các zonoid. Cận dưới tốt nhất trong số chiều tổng quát được phát biểu cùng với nguồn của nó, và trường hợp số chiều 3 cho các vật thể có tâm cũng vậy.
 
@@ -26,7 +26,7 @@ Sau chương này bạn có thể:
 - viết thể tích của một vật thể cực thành tích phân của $h_K^{-n}$ trên mặt cầu;
 - chứng minh rằng điểm Santaló tồn tại và duy nhất, và tìm nó cho các tam giác và cho những vật thể khác có tính đối xứng;
 - chứng minh bất đẳng thức Blaschke-Santaló bằng phép đối xứng hóa Steiner, và chứng minh rằng chỉ các ellipsoid cho dấu bằng;
-- tính tích thể tích của hình lập phương, đơn hình, đa diện chữ thập và đa diện Hanner;
+- tính tích thể tích của hình lập phương, đơn hình, đa diện chữ thập (cross-polytope) và đa diện Hanner;
 - chứng minh cận dưới của Mahler cho các vật thể có các phép đối xứng của hình lập phương, cho các đa giác và cho các zonoid.
 
 ## Kiến thức cần có

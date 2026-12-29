@@ -1,5 +1,5 @@
 ---
-title: "Trường hợp dấu bằng"
+title: "Trường hợp dấu bằng xảy ra"
 source: content/G26-convex-geometry/10-polar-bodies/05-plbd-equality.md
 source_hash: "429c1f48"
 translator: agent
@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Hình cầu đạt đến cận của @thm:plbd-blaschke-santalo, và theo phần 5 của @thm:plbd-santalo-point, mỗi ellipsoid cũng đạt đến cận này. Trong mục này ta chứng minh rằng không có vật thể nào khác đạt đến nó.
 
-Chứng minh của trường hợp dấu bằng có bốn phần.
+Chứng minh của trường hợp dấu bằng xảy ra có bốn phần.
 
-- Nếu $\mathcal{P}(K) = \kappa_n^2$, thì mỗi bước của @prop:plbd-steiner-step giữ nguyên $M$. Các trường hợp dấu bằng trong @lem:plbd-one-dimensional và trong bất đẳng thức Brunn-Minkowski làm cho $K$ đối xứng, và làm cho các thiết diện của $K^\circ$ đối xứng tâm.
+- Nếu $\mathcal{P}(K) = \kappa_n^2$, thì mỗi bước của @prop:plbd-steiner-step giữ nguyên $M$. Các trường hợp dấu bằng xảy ra trong @lem:plbd-one-dimensional và trong bất đẳng thức Brunn-Minkowski làm cho $K$ đối xứng, và làm cho các thiết diện của $K^\circ$ đối xứng tâm.
 - Trong mặt phẳng điều này không cho thông tin nào, vì mỗi thiết diện là một đoạn thẳng. Thay vào đó, một biến phân của $K$ cho một phương trình vi phân cho $h_K$, và các nghiệm của nó là các hình elip.
 - Với $n \ge 3$, một vật thể đối xứng có các thiết diện đối xứng tâm thì có một phép đối xứng tuyến tính cho mỗi hướng.
 - Các phép đối xứng này giữ nguyên ellipsoid John của vật thể, và điều đó buộc vật thể là một ellipsoid.
@@ -26,7 +26,7 @@ Cố định một vectơ đơn vị $u$, và dùng các ký hiệu trong chứn
 $$ M(\operatorname{St}_u K) \le \frac{\kappa_n^2}{\operatorname{vol}(\operatorname{St}_u K)} = \frac{\kappa_n^2}{\operatorname{vol}(K)} = M(K) . $$
 Vậy $\Phi_K(z) = M(K)$, và $z = s(K) = 0$ theo phần 3 của @thm:plbd-santalo-point. Do đó $L = K^\circ$ là vật thể trong bước 3 của chứng minh đó, và $\int_0^\infty F = \frac12 \operatorname{vol}(L') = \frac12 \operatorname{vol}(L) = A$. Phần 2 của @lem:plbd-one-dimensional cho $a_0 = b_0$ và $f = g$.
 
-Với $0 < t < a_0$, bước 3 với $t_1 = t_2 = t$ cho $D(t) \subseteq L'(t)$, trong đó $D(t) = \frac12 L(t) + \frac12 L(-t)$. Gọi $d(t)$ là thể tích $(n - 1)$ chiều của $D(t)$. Theo phần 2 của @cor:brmk-measurable và $f = g$, ta có $F(t) \ge d(t) \ge f(t)$. Vì $\int_0^\infty F = \int_0^\infty f$ hữu hạn, $F = f$ hầu khắp nơi, nên $d = f$ hầu khắp nơi trên $(0, a_0)$. Vì $L$ lồi, $D((1 - \lambda) t + \lambda t') \supseteq (1 - \lambda) D(t) + \lambda D(t')$. Vậy $d^{1/(n-1)}$ lõm theo bất đẳng thức Brunn-Minkowski, và $f^{1/(n-1)}$ lõm theo @thm:brmk-sections. Cả hai liên tục trên $(0, a_0)$ theo @thm:cbod-lipschitz, nên $d = f$ trên toàn bộ $(0, a_0)$. Đây là trường hợp dấu bằng của bất đẳng thức Brunn-Minkowski. Theo @thm:brmk-equality khi $n \ge 3$, và vì hai đoạn thẳng có cùng độ dài là ảnh tịnh tiến của nhau khi $n = 2$, ta có $L(-t) = L(t) + w(t)$ với một vectơ $w(t) \in u^\perp$.
+Với $0 < t < a_0$, bước 3 với $t_1 = t_2 = t$ cho $D(t) \subseteq L'(t)$, trong đó $D(t) = \frac12 L(t) + \frac12 L(-t)$. Gọi $d(t)$ là thể tích $(n - 1)$ chiều của $D(t)$. Theo phần 2 của @cor:brmk-measurable và $f = g$, ta có $F(t) \ge d(t) \ge f(t)$. Vì $\int_0^\infty F = \int_0^\infty f$ hữu hạn, $F = f$ hầu khắp nơi, nên $d = f$ hầu khắp nơi trên $(0, a_0)$. Vì $L$ lồi, $D((1 - \lambda) t + \lambda t') \supseteq (1 - \lambda) D(t) + \lambda D(t')$. Vậy $d^{1/(n-1)}$ lõm theo bất đẳng thức Brunn-Minkowski, và $f^{1/(n-1)}$ lõm theo @thm:brmk-sections. Cả hai liên tục trên $(0, a_0)$ theo @thm:cbod-lipschitz, nên $d = f$ trên toàn bộ $(0, a_0)$. Đây là trường hợp dấu bằng xảy ra của bất đẳng thức Brunn-Minkowski. Theo @thm:brmk-equality khi $n \ge 3$, và vì hai đoạn thẳng có cùng độ dài là ảnh tịnh tiến của nhau khi $n = 2$, ta có $L(-t) = L(t) + w(t)$ với một vectơ $w(t) \in u^\perp$.
 
 Tiếp theo ta chứng minh $L = -L$. Cho $k$ là một số lẻ. Theo @thm:fub-tonelli và $f = g$,
 $$ \int_L \langle x, u \rangle^k \, dx = \int_0^{a_0} t^k \big( f(t) - g(t) \big) \, dt = 0 . $$
@@ -81,7 +81,7 @@ Theo @thm:mixv-polynomial và phần 1 của @thm:mixv-area-measure, $\operatorn
 $$ \int h_N \, d\nu \ge 0 , \qquad \nu = c \, h^{-3} \, d\gamma - S_K , \quad c = \frac{\operatorname{vol}(K)}{\operatorname{vol}(K^\circ)} . $$
 Với $N = K$, tích phân này bằng $c \int h^{-2} \, d\gamma - \int h \, dS_K = 2c \operatorname{vol}(K^\circ) - 2 \operatorname{vol}(K) = 0$. Với đoạn thẳng $N = [-v, v]$ ta có $h_N(x) = |\langle x, v \rangle|$. Vậy $g(v) = \int |\langle x, v \rangle| \, d\nu(x) \ge 0$ với mọi $v$, và $g$ liên tục theo @thm:mct-dominated. Theo phần 1 của @lem:plbd-plane-segments và @thm:fub-tonelli cho hai phần của $\nu$,
 $$ 0 = \int h_K \, d\nu = \frac14 \int g(Jv) \, dS_K(v) . $$
-Vậy $g = 0$ trên $\Sigma = J(\operatorname{supp} S_K)$, trong đó $\operatorname{supp} S_K$ là tập đóng gồm các $v$ mà mọi lân cận của nó đều có độ đo dương.
+Vậy $g = 0$ trên $\Sigma = J(\operatorname{supp} S_K)$, trong đó $\operatorname{supp} S_K$ là tập đóng gồm các $v$ sao cho mọi lân cận của $v$ đều có độ đo dương.
 
 Bước 2. Quy tắc 4 của @thm:mixv-rules với $-I$ và tính duy nhất trong @thm:mixv-area-measure chứng tỏ $S_{-K}$ là ảnh của $S_K$ qua $v \mapsto -v$. Vì $K = -K$, các độ đo $S_K$ và $\nu$ là chẵn, và $\Sigma$ cũng đối xứng như vậy. Khối lượng của $S_K$ dương theo phần 3 của @thm:mixv-area-measure và quy tắc 6 của @thm:mixv-rules, vì $K$ chứa một hình tròn, nên $\Sigma \ne \varnothing$. Giả sử $\Sigma \ne S^1$, và gọi $I = (\alpha, \beta)$ là một cung của phần bù với $\alpha, \beta \in \Sigma$. Nếu $\beta - \alpha > \pi$, thì $\alpha + \pi \in I \cap \Sigma$, điều này không thể xảy ra, nên $\beta - \alpha \le \pi$. Trên các cung $I \pm \frac\pi2$, độ đo $S_K$ bằng $0$, nên ở đó $\nu = q \, d\gamma$ với $q = c \, h^{-3} > 0$. Theo phần 2 của @lem:plbd-plane-segments, $g'' + g = 2Q > 0$ trên $I$, và $g''$ bị chặn trên đó. Vậy $g'$ có giới hạn tại $\alpha$ và tại $\beta$, và lấy tích phân từng phần hai lần với $g(\alpha) = g(\beta) = 0$ ta được
 $$ 0 < \int_\alpha^\beta (g'' + g)(\theta) \sin(\theta - \alpha) \, d\theta = g'(\beta^-) \sin(\beta - \alpha) . $$
