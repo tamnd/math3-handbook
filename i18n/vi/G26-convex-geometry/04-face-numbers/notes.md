@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G26-convex-geometry/04-face-numbers/notes.md
-source_hash: "501611ca"
+source_hash: "fd349b79"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ Trong số chiều $4$ không có kết quả nào giống @thm:fltc-steinitz. �
 
 Chương 7 dùng @cor:fltc-facet-graph. Tập Lý thuyết đồ thị (D3) nghiên cứu đồ thị phẳng, là bối cảnh của @thm:fltc-steinitz. Tập Tôpô đại số (G5) nghiên cứu đặc trưng Euler, và @thm:fltc-euler là một trường hợp riêng của nó. Tập Giải tích lồi (C17) quay lại với các đường đi trên đa diện lồi và giả thuyết Hirsch. Tập Lý thuyết Hodge tổ hợp (X11) nghiên cứu các phương pháp đứng sau các chứng minh của g-định lý.
 
-Mathlib [@mathlib2026] có `Matrix.det_vandermonde`, các thứ tự phân bậc dưới dạng `GradeOrder` và các đồ thị liên thông dưới dạng `SimpleGraph.Connected`. Mathlib không có các mặt của đa diện lồi, nên chương này không có liên hệ nào với Lean ngoài @exr:fltc-lean-h-to-f.
+Mathlib [@mathlib2026] có `Matrix.det_vandermonde`, các thứ tự phân bậc dưới dạng `GradeOrder` và các đồ thị liên thông dưới dạng `SimpleGraph.Connected`. Với một nón chứa gốc tọa độ, Mathlib có các mặt dưới dạng `PointedCone.IsFaceOf` và dàn các mặt dưới dạng `PointedCone.Face`. Mathlib không có các mặt của đa diện lồi, nên chương này không có liên hệ nào với Lean ngoài @exr:fltc-lean-h-to-f.

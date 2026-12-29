@@ -16,4 +16,4 @@ Nothing like @thm:fltc-steinitz holds in dimension $4$. Richter-Gebert's univers
 
 Chapter 7 uses @cor:fltc-facet-graph. The volume Graph Theory (D3) treats planar graphs, the setting of @thm:fltc-steinitz. The volume Algebraic Topology (G5) treats the Euler characteristic, of which @thm:fltc-euler is a case. The volume Convex Analysis (C17) returns to paths on polytopes and the Hirsch conjecture. The volume Combinatorial Hodge Theory (X11) treats the methods behind the proofs of the g-theorem.
 
-Mathlib [@mathlib2026] has `Matrix.det_vandermonde`, graded orders as `GradeOrder` and connected graphs as `SimpleGraph.Connected`. It has no faces of polytopes, so this chapter has no Lean ties beyond @exr:fltc-lean-h-to-f.
+Mathlib [@mathlib2026] has `Matrix.det_vandermonde`, graded orders as `GradeOrder` and connected graphs as `SimpleGraph.Connected`. For a cone that contains the origin it has the faces as `PointedCone.IsFaceOf` and the face lattice as `PointedCone.Face`. It has no faces of polytopes, so this chapter has no Lean ties beyond @exr:fltc-lean-h-to-f.
