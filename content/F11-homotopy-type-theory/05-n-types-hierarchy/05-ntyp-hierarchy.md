@@ -2,7 +2,7 @@
 title: The hierarchy of n-types
 ---
 
-Contractible types, propositions and sets are the first three rungs of one ladder. A type is on the rung $n + 1$ when all its path types are on the rung $n$. This section defines the ladder, compares its numbers with those of F7, and proves that each rung is closed under the type formers.
+Contractible types, propositions and sets are the first three rungs of one ladder. A type is on the rung $n + 1$ when all its path types are on the rung $n$. This section defines the ladder, compares its numbers with those of F7, and proves that each rung is closed under retracts, $\Sigma$-types and $\Pi$-types.
 
 ## The index type
 
@@ -100,7 +100,7 @@ Four finite groupoids and their levels. One object with only the identity arrow 
 Let $G$ and $H$ be finite groupoids. The product $G \times H$ has the pairs of objects as objects and the pairs of arrows as arrows. Its components are the pairs of components, and its loop group at $(x, y)$ is the product of the loop groups at $x$ and at $y$. If both $G$ and $H$ have an object, then the level of $G \times H$ is the larger of the two levels. Indeed, the product of two groups is trivial exactly when both are, and a product of two nonempty sets of components has one element exactly when both have one. If one of them is empty, then so is $G \times H$, and its level is $-1$, whatever the level of the other factor. For example, the groupoid of level $1$ in @fig:ntyp-groupoids times the empty groupoid has level $-1$. Part 3 of @thm:ntyp-closure says only that the level of a product is at most the larger of the two levels. The example shows that it can be smaller.
 :::
 
-The program in examples/F11/levels computes these levels and checks the rule for products on random groupoids (@exr:ntyp-groupoid-levels). A finite model shows examples and proves no theorem.
+The program in `examples/F11/levels` computes these levels and checks the rule for products on random groupoids (@exr:ntyp-groupoid-levels). A finite model shows examples and proves no theorem.
 
 ```go file=examples/F11/levels/levels.go region=level
 // Level returns the level of the groupoid: -2 if it has one component and

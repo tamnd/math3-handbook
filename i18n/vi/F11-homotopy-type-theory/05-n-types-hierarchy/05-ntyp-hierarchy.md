@@ -1,12 +1,12 @@
 ---
 title: "Thứ bậc các n-kiểu"
 source: content/F11-homotopy-type-theory/05-n-types-hierarchy/05-ntyp-hierarchy.md
-source_hash: "69079967"
+source_hash: "b155d312"
 translator: agent
 reviewed_by: ""
 ---
 
-Các kiểu co rút được, các mệnh đề và các tập hợp là ba nấc đầu tiên của cùng một chiếc thang. Một kiểu ở nấc $n + 1$ khi mọi kiểu đường của nó ở nấc $n$. Mục này định nghĩa chiếc thang, so sánh cách đánh số của nó với cách đánh số của F7, và chứng minh rằng mỗi nấc đóng dưới các phép tạo kiểu.
+Các kiểu co rút được, các mệnh đề và các tập hợp là ba nấc đầu tiên của cùng một chiếc thang. Một kiểu ở nấc $n + 1$ khi mọi kiểu đường của nó ở nấc $n$. Mục này định nghĩa chiếc thang, so sánh cách đánh số của nó với cách đánh số của F7, và chứng minh rằng mỗi nấc đóng dưới việc lấy cái co rút, dưới kiểu $\Sigma$ và kiểu $\Pi$.
 
 ## Kiểu chỉ số
 
@@ -63,7 +63,7 @@ Cho $n \ge -2$.
 5. Với $A : \mathcal{U}_i$, kiểu $\mathrm{isTrunc}_n(A)$ là một mệnh đề. Chứng minh dùng tiên đề cho $\mathcal{U}_i$.
 :::
 
-Phần 3 cần mọi thớ là các $n$-kiểu, và cả kiểu đáy nữa. Phần 4 chỉ cần các giá trị: $A$ có thể là bất kỳ kiểu nào. @exr:ntyp-product-factor chỉ ra rằng chiều ngược lại của phần 3 cho các tích cần một phần tử.
+Phần 3 cần mọi thớ là các $n$-kiểu, và cả kiểu đáy nữa. Phần 4 chỉ cần các giá trị: $A$ có thể là bất kỳ kiểu nào. @exr:ntyp-product-factor chỉ ra rằng, với các tích, chiều ngược lại của phần 3 cần có một phần tử.
 
 ::: proof
 Mỗi phần được chứng minh nhờ quy nạp theo $n$, cho mọi kiểu cùng một lúc.
@@ -104,7 +104,7 @@ Bốn grupoit hữu hạn và các bậc của chúng. Một vật chỉ với m
 Cho $G$ và $H$ là hai grupoit hữu hạn. Tích $G \times H$ có các vật là các cặp vật và có các mũi tên là các cặp mũi tên. Các thành phần của nó là các cặp thành phần, và nhóm vòng của nó tại $(x, y)$ là tích của nhóm vòng tại $x$ và nhóm vòng tại $y$. Nếu cả $G$ và $H$ đều có một vật thì bậc của $G \times H$ là bậc lớn hơn trong hai bậc. Thật vậy, tích của hai nhóm là tầm thường khi và chỉ khi cả hai nhóm đều tầm thường, và tích của hai tập thành phần khác rỗng có một phần tử khi và chỉ khi cả hai tập đều có một phần tử. Nếu một trong hai grupoit rỗng thì $G \times H$ cũng rỗng, và bậc của nó là $-1$, dù bậc của nhân tử kia là bao nhiêu. Chẳng hạn, tích của grupoit bậc $1$ trong @fig:ntyp-groupoids với grupoit rỗng có bậc $-1$. Phần 3 của @thm:ntyp-closure chỉ nói rằng bậc của một tích không vượt quá bậc lớn hơn trong hai bậc. Ví dụ này cho thấy nó có thể nhỏ hơn.
 :::
 
-Chương trình trong examples/F11/levels tính các bậc này và kiểm tra quy tắc cho tích trên các grupoit ngẫu nhiên (@exr:ntyp-groupoid-levels). Một mô hình hữu hạn chỉ minh họa các ví dụ và không chứng minh định lý nào.
+Chương trình trong `examples/F11/levels` tính các bậc này và kiểm tra quy tắc cho tích trên các grupoit ngẫu nhiên (@exr:ntyp-groupoid-levels). Một mô hình hữu hạn chỉ minh họa các ví dụ và không chứng minh định lý nào.
 
 ```go file=examples/F11/levels/levels.go region=level
 // Level returns the level of the groupoid: -2 if it has one component and
@@ -129,6 +129,6 @@ func (g Groupoid) Level() int {
 ::: check chk:ntyp-hierarchy
 
 1. Một $1$-kiểu có mức h nào của F7, và một kiểu có mức h bằng $1$ ứng với $n$ nào?
-2. Trong chứng minh phần 1 của @thm:ntyp-closure, vì sao giữa $t(\mathrm{refl}_{s(x)})$ và $\mathrm{refl}_x$ chỉ có một đường, chứ không có đẳng thức theo phán đoán?
+2. Trong chứng minh phần 1 của @thm:ntyp-closure, vì sao $t(\mathrm{refl}_{s(x)})$ và $\mathrm{refl}_x$ chỉ bằng nhau nhờ một đường, chứ không bằng nhau theo phán đoán?
 3. Vì sao phần 4 của @thm:ntyp-closure không cần giả thiết nào về kiểu $A$?
 :::

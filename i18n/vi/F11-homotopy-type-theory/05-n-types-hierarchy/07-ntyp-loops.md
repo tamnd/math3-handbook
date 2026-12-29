@@ -18,7 +18,7 @@ Cho $n \ge -1$. Nếu $A \to \mathrm{isTrunc}_n(A)$ có một phần tử thì $
 Viết $n = m + 1$ và cho $h : A \to \mathrm{isTrunc}_{m+1}(A)$. Với $x, y : A$, hạng thức $h(x)(x, y)$ là một phần tử của $\mathrm{isTrunc}_m(x = y)$. Vậy $\lambda x\, y.\, h(x)(x, y)$ là một phần tử của $\mathrm{isTrunc}_{m+1}(A)$.
 :::
 
-Chặn này là cần thiết: $\mathbf{0} \to \mathrm{isContr}(\mathbf{0})$ có một phần tử, nhờ quy nạp trên $\mathbf{0}$, nhưng $\mathbf{0}$ không co rút được.
+Điều kiện này là cần thiết: $\mathbf{0} \to \mathrm{isContr}(\mathbf{0})$ có một phần tử, nhờ quy nạp trên $\mathbf{0}$, nhưng $\mathbf{0}$ không co rút được.
 
 ::: lemma lem:ntyp-loops-level (Lên một bậc nhờ các vòng) {lean="none: every type of Lean is a set, so both sides of the statement hold there, and math3-lean has no tie yet"}
 Cho $n \ge -1$. Một kiểu $A$ là một $(n + 1)$-kiểu khi và chỉ khi mỗi kiểu vòng $a = a$, với $a : A$, là một $n$-kiểu.
@@ -28,7 +28,7 @@ Cho $n \ge -1$. Một kiểu $A$ là một $(n + 1)$-kiểu khi và chỉ khi m�
 Nếu $A$ là một $(n + 1)$-kiểu thì các kiểu đường của nó là các $n$-kiểu theo định nghĩa, và $a = a$ là một trong số đó. Ngược lại, cho mỗi $a = a$ là một $n$-kiểu, và cho $y, z : A$. Ta đưa ra một ánh xạ $(y = z) \to \mathrm{isTrunc}_n(y = z)$, và khi đó @lem:ntyp-level-inhabited áp dụng được, vì $n \ge -1$. Cho $p : y = z$. Ánh xạ $q \mapsto q \bullet p^{-1}$ từ $y = z$ tới $y = y$ có nghịch đảo $q' \mapsto q' \bullet p$, với các đồng luân lấy từ các luật của @thm:idty-groupoid. Vậy $y = z$ tương đương với $n$-kiểu $y = y$, và nó là một $n$-kiểu theo phần 2 của @thm:ntyp-closure.
 :::
 
-Ở đây chặn này cũng là cần thiết. Trong $\mathbf{2}$, mỗi kiểu vòng co rút được, vì $\mathbf{2}$ là một tập hợp (@lem:ntyp-decidable-closure và @thm:ntyp-hedberg), nên mỗi kiểu vòng là một $(-2)$-kiểu. Nhưng $\mathbf{2}$ không phải là một $(-1)$-kiểu, vì $0_{\mathbf{2}} = 1_{\mathbf{2}}$ rỗng (@prop:mltt-true-false). Các vòng không nhìn thấy việc hai điểm không được nối với nhau.
+Ở đây điều kiện này cũng cần thiết. Trong $\mathbf{2}$, mỗi kiểu vòng co rút được, vì $\mathbf{2}$ là một tập hợp (@lem:ntyp-decidable-closure và @thm:ntyp-hedberg), nên mỗi kiểu vòng là một $(-2)$-kiểu. Nhưng $\mathbf{2}$ không phải là một $(-1)$-kiểu, vì $0_{\mathbf{2}} = 1_{\mathbf{2}}$ rỗng (@prop:mltt-true-false). Các vòng không nhìn thấy việc hai điểm không được nối với nhau.
 
 ## Mọi không gian vòng đều giống nhau
 
@@ -57,7 +57,7 @@ Với $n = -1$, ta có $\Omega^0(A, a) \equiv (A, a)$, và phát biểu nói r�
 
 Với $k = 0$, phát biểu chính là phát biểu của @prop:ntyp-prop-characterization rằng 1 và 2 kéo theo lẫn nhau.
 
-Với bước quy nạp, cho phát biểu đúng với $k$, cho mọi kiểu, và cho $A : \mathcal{U}_i$. Ở đây $k \ge 0$, nên $k$ là bậc $n + 1$ với $n \ge -1$. Theo @lem:ntyp-loops-level, $A$ là một $k$-kiểu khi và chỉ khi mỗi $a = a$ là một $n$-kiểu, với $n + 1 \equiv k$. Theo giả thiết quy nạp, áp dụng cho kiểu $a = a$, điều này đúng khi và chỉ khi kiểu nền của $\Omega^k(a = a, p)$ co rút được với mọi $p : a = a$. Theo @lem:ntyp-loops-homogeneous và nhận xét sau đó, kiểu này tương đương với kiểu nền của $\Omega^k(a = a, \mathrm{refl}_a) \equiv \Omega^{k+1}(A, a)$, với mọi $p$. Vậy điều kiện này đúng với mọi $p$ khi và chỉ khi $\Omega^{k+1}(A, a)$ co rút được, theo phần 2 của @thm:ntyp-closure. Đó là phát biểu cho $k + 1$.
+Với bước quy nạp, giả sử phát biểu đúng với $k$ và với mọi kiểu, và cho $A : \mathcal{U}_i$. Ở đây $k \ge 0$, nên $k$ là bậc $n + 1$ với $n \ge -1$. Theo @lem:ntyp-loops-level, $A$ là một $k$-kiểu khi và chỉ khi mỗi $a = a$ là một $n$-kiểu, với $n + 1 \equiv k$. Theo giả thiết quy nạp, áp dụng cho kiểu $a = a$, điều này đúng khi và chỉ khi kiểu nền của $\Omega^k(a = a, p)$ co rút được với mọi $p : a = a$. Theo @lem:ntyp-loops-homogeneous và nhận xét sau đó, kiểu này tương đương với kiểu nền của $\Omega^k(a = a, \mathrm{refl}_a) \equiv \Omega^{k+1}(A, a)$, với mọi $p$. Vậy điều kiện này đúng với mọi $p$ khi và chỉ khi $\Omega^{k+1}(A, a)$ co rút được, theo phần 2 của @thm:ntyp-closure. Đó là phát biểu cho $k + 1$.
 :::
 
 @fig:ntyp-loops vẽ tiêu chuẩn này theo từng bậc.

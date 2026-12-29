@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-@ex:ntyp-nat-codes đã chứng minh rằng $\mathbb{N}$ là một tập hợp bằng cách tính mọi kiểu đường của nó. Với phần lớn các kiểu, một phép tính như thế rất dài. Mục này đưa ra một cách ngắn hơn: tìm một quan hệ kéo theo đẳng thức và có giá trị là các mệnh đề. Một thủ tục quyết định đẳng thức cho một quan hệ như thế, và đó là định lý Hedberg.
+@ex:ntyp-nat-codes đã chứng minh rằng $\mathbb{N}$ là một tập hợp bằng cách tính mọi kiểu đường của nó. Với phần lớn các kiểu, một phép tính như thế rất dài. Mục này đưa ra một cách ngắn hơn: tìm một quan hệ kéo theo đẳng thức và có giá trị là các mệnh đề. Từ một thủ tục quyết định đẳng thức, ta thu được một quan hệ như thế, và đó là định lý Hedberg.
 
 ## Một quan hệ kéo theo đẳng thức
 
@@ -50,7 +50,7 @@ Kết quả này là **định lý Hedberg** [@hedberg1998]. Ta đưa ra hai ch�
 
 *Chứng minh thứ hai, không dùng tính ngoại diên của hàm.* Với $x, y : A$, ta định nghĩa $\kappa_{x, y} : (x = y) \to (x = y)$ theo các trường hợp của $d(x, y)$:
 $$ \kappa_{x, y}(p) := \begin{cases} q & \text{trong trường hợp } \mathrm{inl}(q) \text{ của } d(x, y), \\ \mathrm{ind}_{\mathbf{0}}(n(p)) & \text{trong trường hợp } \mathrm{inr}(n) \text{ của } d(x, y). \end{cases} $$
-Nói một cách hình thức, $\kappa_{x, y}(p)$ là hàm khử của tổng áp dụng cho $d(x, y)$. Thứ nhất, $\kappa_{x, y}$ là hàm hằng: $\kappa_{x, y}(p) = \kappa_{x, y}(p')$ với mọi $p, p' : x = y$. Ta chứng minh điều này nhờ quy nạp trên tổng, cho mỗi phần tử đặt vào chỗ của $d(x, y)$. Trong trường hợp $\mathrm{inl}(q)$, cả hai vế đều là $q$, và $\mathrm{refl}_q$ là đường cần tìm. Trong trường hợp $\mathrm{inr}(n)$, ta có $n(p) : \mathbf{0}$, và $\mathrm{ind}_{\mathbf{0}}$ cho một phần tử của bất kỳ kiểu nào, nói riêng cho đường cần tìm.
+Nói một cách hình thức, $\kappa_{x, y}(p)$ là hàm khử của tổng áp dụng cho $d(x, y)$. Thứ nhất, $\kappa_{x, y}$ là hàm hằng: $\kappa_{x, y}(p) = \kappa_{x, y}(p')$ với mọi $p, p' : x = y$. Ta chứng minh điều này nhờ quy nạp trên tổng, với mỗi phần tử đặt vào chỗ của $d(x, y)$. Trong trường hợp $\mathrm{inl}(q)$, cả hai vế đều là $q$, và $\mathrm{refl}_q$ là đường cần tìm. Trong trường hợp $\mathrm{inr}(n)$, ta có $n(p) : \mathbf{0}$, và $\mathrm{ind}_{\mathbf{0}}$ cho một phần tử của bất kỳ kiểu nào, nói riêng cho đường cần tìm.
 
 Thứ hai, với mọi $y$ và $p : x = y$, có một đường
 $$ p = \kappa_{x, x}(\mathrm{refl}_x)^{-1} \bullet \kappa_{x, y}(p). $$
@@ -61,10 +61,10 @@ $$ p = \kappa_{x, x}(\mathrm{refl}_x)^{-1} \bullet \kappa_{x, y}(p) = \kappa_{x,
 trong đó bước thứ hai có được từ tính hằng của $\kappa_{x, y}$, ghép râu nhờ $\mathrm{ap}$ của $s \mapsto \kappa_{x, x}(\mathrm{refl}_x)^{-1} \bullet s$. Vậy $x = y$ là một mệnh đề, và $A$ là một tập hợp.
 :::
 
-Chứng minh thứ hai chỉ dùng việc mỗi kiểu đường có một ánh xạ hằng tới chính nó. @fig:ntyp-hedberg cho thấy vì sao như thế là đủ. Mỗi đường là một đường cố định, rồi tới giá trị của $\kappa$, và giá trị ấy không phụ thuộc vào đường đã cho. Lập luận này cũng dùng được cho một điểm $a$ thay cho mọi $x$ (@exr:ntyp-local-hedberg). Với quan hệ $\neg\neg(x = y)$, chứng minh thứ nhất cho một phát biểu mạnh hơn: nếu mỗi $\neg\neg(x = y)$ cho $x = y$ thì $A$ là một tập hợp (@exr:ntyp-stable-set).
+Chứng minh thứ hai chỉ dùng việc mỗi kiểu đường có một ánh xạ hằng tới chính nó. @fig:ntyp-hedberg cho thấy vì sao như thế là đủ. Mỗi đường có được bằng cách nối một đường cố định với giá trị của $\kappa$ tại đường đó, và giá trị ấy không phụ thuộc vào đường đã cho. Lập luận này cũng dùng được cho một điểm $a$ thay cho mọi $x$ (@exr:ntyp-local-hedberg). Với quan hệ $\neg\neg(x = y)$, chứng minh thứ nhất cho một phát biểu mạnh hơn: nếu mỗi $\neg\neg(x = y)$ cho $x = y$ thì $A$ là một tập hợp (@exr:ntyp-stable-set).
 
 ::: figure fig:ntyp-hedberg {fig=f11-ntyp-hedberg width=0.8}
-Chứng minh thứ hai của @thm:ntyp-hedberg. Các đường $p$ và $p'$ từ $x$ tới $y$ đi tới cùng một đường $\kappa(p) = \kappa(p')$, vì $\kappa$ là hàm hằng. Mỗi đường là vòng cố định $\kappa(\mathrm{refl}_x)^{-1}$, rồi tới giá trị của nó qua $\kappa$. Vậy mọi đường từ $x$ tới $y$ đều bằng nhau, và mọi vòng tại $x$ co về $\mathrm{refl}_x$.
+Chứng minh thứ hai của @thm:ntyp-hedberg. Các đường $p$ và $p'$ từ $x$ tới $y$ đi tới cùng một đường $\kappa(p) = \kappa(p')$, vì $\kappa$ là hàm hằng. Mỗi đường có được bằng cách nối vòng cố định $\kappa(\mathrm{refl}_x)^{-1}$ với giá trị của $\kappa$ tại đường đó. Vậy mọi đường từ $x$ tới $y$ đều bằng nhau, và mọi vòng tại $x$ co về $\mathrm{refl}_x$.
 :::
 
 ## Ví dụ
@@ -78,7 +78,7 @@ Các kiểu $\mathbf{0}$, $\mathbf{1}$, $\mathbf{2}$ và $\mathbb{N}$ có đẳn
 ::: proof
 Với $\mathbf{0}$, không có gì phải quyết định. Với $\mathbf{1}$, mỗi kiểu đường có một phần tử. Với $\mathbf{2}$, ta dùng quy nạp trên $\mathbf{2}$ cho cả hai phần tử. Khi hai hàm tạo giống nhau, lấy $\mathrm{inl}(\mathrm{refl})$. Khi hai hàm tạo khác nhau, lấy $\mathrm{inr}$ của ánh xạ tới $\mathbf{0}$ trong @prop:mltt-true-false, sau khi đảo ngược đường nếu cần. Với $A + B$, ta dùng @thm:pths-coproduct: hai phần tử có cùng hàm tạo được đưa về số hạng tương ứng, còn hai phần tử có hàm tạo khác nhau cho $\mathbf{0}$. Với $\mathbb{N}$, @ex:ntyp-nat-hedberg dưới đây cho cách quyết định.
 
-Tích là một kiểu $\Sigma$ với các thớ không đổi, nên ta xét $\Sigma$. Cho $(x, u)$ và $(y, v)$, và quyết định $x = y$. Nếu $n : \neg(x = y)$ thì $\lambda e.\, n(\mathrm{ap}_{\mathrm{pr}_1}(e))$ bác bỏ $(x, u) = (y, v)$. Nếu $p : x = y$, ta quyết định $\mathrm{transport}^B(p, u) = v$ trong $B(y)$. Một đường $q$ cho $\mathrm{pair}^{=}(p, q)$ theo @thm:pths-sigma-paths. Một phép bác bỏ $m$ cho một phép bác bỏ của $(x, u) = (y, v)$, như sau. Cho $e : (x, u) = (y, v)$, và cho $\mathrm{split}(e) = (p', q')$ với $q' : \mathrm{transport}^B(p', u) = v$. Kiểu $A$ là một tập hợp theo @thm:ntyp-hedberg, nên có một đường $\theta : p' = p$. Phép vận chuyển $q'$ dọc theo $\theta$, trong họ $s \mapsto (\mathrm{transport}^B(s, u) = v)$, cho một đường $\mathrm{transport}^B(p, u) = v$, và $m$ áp dụng cho đường này là một phần tử của $\mathbf{0}$.
+Tích là một kiểu $\Sigma$ với các thớ không đổi, nên ta xét $\Sigma$. Cho $(x, u)$ và $(y, v)$. Ta quyết định $x = y$. Nếu $n : \neg(x = y)$ thì $\lambda e.\, n(\mathrm{ap}_{\mathrm{pr}_1}(e))$ bác bỏ $(x, u) = (y, v)$. Nếu $p : x = y$, ta quyết định $\mathrm{transport}^B(p, u) = v$ trong $B(y)$. Một đường $q$ cho $\mathrm{pair}^{=}(p, q)$ theo @thm:pths-sigma-paths. Một phép bác bỏ $m$ cho một phép bác bỏ của $(x, u) = (y, v)$, như sau. Cho $e : (x, u) = (y, v)$, và cho $\mathrm{split}(e) = (p', q')$ với $q' : \mathrm{transport}^B(p', u) = v$. Kiểu $A$ là một tập hợp theo @thm:ntyp-hedberg, nên có một đường $\theta : p' = p$. Phép vận chuyển $q'$ dọc theo $\theta$, trong họ $s \mapsto (\mathrm{transport}^B(s, u) = v)$, cho một đường $\mathrm{transport}^B(p, u) = v$, và $m$ áp dụng cho đường này là một phần tử của $\mathbf{0}$.
 :::
 
 ::: example ex:ntyp-nat-hedberg (Các số tự nhiên tạo thành một tập hợp, theo Hedberg)

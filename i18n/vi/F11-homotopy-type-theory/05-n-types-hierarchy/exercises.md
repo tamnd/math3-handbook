@@ -67,8 +67,8 @@ Chứng minh rằng $A$ là một tập hợp khi và chỉ khi kiểu $a = a$ c
 :::
 
 ::: exercise exr:ntyp-lem-two {level=2}
-1. Cho $\mathrm{LEM}_i$ có một phần tử. Chứng minh rằng $\mathrm{hProp}_{\mathcal{U}_i} \simeq \mathbf{2}$.
-2. Cho $\mathrm{LEM}_{i+1}$ có một phần tử. Chứng minh rằng $\mathrm{PR}_i$ có một phần tử.
+1. Giả sử $\mathrm{LEM}_i$ có một phần tử. Chứng minh rằng $\mathrm{hProp}_{\mathcal{U}_i} \simeq \mathbf{2}$.
+2. Giả sử $\mathrm{LEM}_{i+1}$ có một phần tử. Chứng minh rằng $\mathrm{PR}_i$ có một phần tử.
 3. Hãy nói rõ các chứng minh của bạn dùng tiên đề cho những vũ trụ nào.
 :::
 
@@ -85,7 +85,7 @@ Viết một chương trình tìm bậc của một grupoit hữu hạn, đượ
 :::
 
 ::: exercise exr:ntyp-lean-subsingleton {level=2 lean=true}
-Trong Lean, chứng minh rằng hai chứng minh bất kỳ của một đẳng thức đều bằng nhau. Sau đó hãy nói rõ điều này cho mỗi kiểu của Lean bậc nào theo @def:ntyp-n-type, và vì sao các bậc trên $0$ không có nội dung gì trong Lean.
+Trong Lean, chứng minh rằng hai chứng minh bất kỳ của một đẳng thức đều bằng nhau. Sau đó hãy nói rõ, theo @def:ntyp-n-type, từ đó mỗi kiểu của Lean có bậc nào, và vì sao các bậc trên $0$ không có nội dung gì trong Lean.
 
 ```lean
 universe u

@@ -1,12 +1,12 @@
 ---
 title: "Kiểu của các n-kiểu, và ánh xạ n-chặt cụt"
 source: content/F11-homotopy-type-theory/05-n-types-hierarchy/06-ntyp-universe.md
-source_hash: "2d913eac"
+source_hash: "468f2615"
 translator: agent
 reviewed_by: ""
 ---
 
-Các kiểu ở một bậc tạo thành một kiểu riêng, và đó là một kiểu con của vũ trụ. Các đường của kiểu này là các tương đương, theo tính đơn trị, nên bậc của nó lớn hơn bậc của các phần tử của nó một đơn vị. Sau đó ta chuyển từ các kiểu sang các ánh xạ: một ánh xạ có bậc $n$ khi các thớ của nó có bậc $n$.
+Các kiểu ở một bậc tạo thành một kiểu riêng, và đó là một kiểu con của vũ trụ. Các đường của kiểu này là các tương đương, theo tính đơn trị, nên bậc của nó lớn hơn bậc của các phần tử của nó nhiều nhất một đơn vị. Sau đó ta chuyển từ các kiểu sang các ánh xạ: một ánh xạ có bậc $n$ khi các thớ của nó có bậc $n$.
 
 ## Các tương đương giữa các n-kiểu
 
@@ -18,7 +18,7 @@ Cho $n \ge -1$, cho $A : \mathcal{U}_i$ là một kiểu và $B : \mathcal{U}_j$
 Theo định nghĩa, $A \simeq B \equiv \sum_{f : A \to B} \mathrm{biinv}(f)$. Kiểu đáy $A \to B$ là một $n$-kiểu theo phần 4 của @thm:ntyp-closure, áp dụng cho họ hằng $B$. Mỗi thớ $\mathrm{biinv}(f)$ co rút được ngay khi nó có một phần tử, theo phần 2 của @thm:uafe-equivalence-property, nên nó là một mệnh đề theo @prop:ntyp-prop-characterization. Vì $n \ge -1$, một mệnh đề là một $n$-kiểu, theo @prop:ntyp-cumulative. Phần 3 của @thm:ntyp-closure kết thúc chứng minh.
 :::
 
-Chặn $n \ge -1$ là cần thiết. Kiểu $\mathbf{1}$ là một $(-2)$-kiểu, nhưng $\mathbf{0} \simeq \mathbf{1}$ không co rút được: một tương đương có một ánh xạ nghịch đảo $\mathbf{1} \to \mathbf{0}$, và giá trị của ánh xạ này tại $\star$ sẽ là một phần tử của $\mathbf{0}$. Chứng minh hỏng ở các thớ. Mỗi $\mathrm{biinv}(f)$ là một mệnh đề, nhưng một mệnh đề không nhất thiết co rút được.
+Điều kiện $n \ge -1$ là cần thiết. Kiểu $\mathbf{1}$ là một $(-2)$-kiểu, nhưng $\mathbf{0} \simeq \mathbf{1}$ không co rút được: một tương đương có một ánh xạ nghịch đảo $\mathbf{1} \to \mathbf{0}$, và giá trị của ánh xạ này tại $\star$ sẽ là một phần tử của $\mathbf{0}$. Chứng minh hỏng ở các thớ. Mỗi $\mathrm{biinv}(f)$ là một mệnh đề, nhưng một mệnh đề không nhất thiết co rút được.
 
 ## Kiểu của các n-kiểu
 
@@ -27,7 +27,7 @@ $$ \mathcal{U}_i^{\leq n} := \sum_{X : \mathcal{U}_i} \mathrm{isTrunc}_n(X). $$
 Đó là một kiểu của $\mathcal{U}_{i+1}$ chứ không phải của $\mathcal{U}_i$, vì kiểu đáy của nó là $\mathcal{U}_i : \mathcal{U}_{i+1}$. Theo phần 5 của @thm:ntyp-closure, mỗi $\mathrm{isTrunc}_n(X)$ là một mệnh đề, nên $\mathcal{U}_i^{\leq n}$ là một kiểu con của $\mathcal{U}_i$ theo nghĩa của @def:ntyp-subtype. Kiểu $\mathrm{hProp}_{\mathcal{U}_i}$ của @sec:ntyp-propositions tương đương với $\mathcal{U}_i^{\leq -1}$, theo @thm:eqvt-total trên cùng một kiểu đáy, vì $\mathrm{isProp}(X) \simeq \mathrm{isTrunc}_{-1}(X)$ với mỗi $X$.
 
 ::: theorem thm:ntyp-type-of-types (Kiểu của các n-kiểu) {lean="none: the proof uses univalence, which contradicts proof irrelevance in Lean, and for n at least 0 the equivalence of the statement fails there"}
-Với mỗi $n \ge -2$, kiểu $\mathcal{U}_i^{\leq n}$ là một $(n + 1)$-kiểu. Với $(X, u), (Y, v) : \mathcal{U}_i^{\leq n}$ có một tương đương
+Với mỗi $n \ge -2$, kiểu $\mathcal{U}_i^{\leq n}$ là một $(n + 1)$-kiểu. Với $(X, u), (Y, v) : \mathcal{U}_i^{\leq n}$, có một tương đương
 $$ \bigl((X, u) = (Y, v)\bigr) \simeq (X \simeq Y). $$
 Với $n = -2$, kiểu $\mathcal{U}_i^{\leq -2}$ thậm chí co rút được. Chứng minh dùng tiên đề cho $\mathcal{U}_i$.
 :::
@@ -67,14 +67,14 @@ Kết quả tiếp theo hạ bậc của một ánh xạ xuống một đơn v�
 ::: lemma lem:ntyp-fibre-paths (Các đường trong các thớ của f và của ap) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 Cho $f : A \to B$ và $x, y : A$.
 
-1. Với $r : f(x) = f(y)$ có một tương đương $\mathrm{fib}_{\mathrm{ap}_f}(r) \simeq \bigl((x, r) = (y, \mathrm{refl}_{f(y)})\bigr)$, trong đó vế phải là một kiểu đường trong $\mathrm{fib}_f(f(y))$.
-2. Với $b : B$, $r : f(x) = b$ và $s : f(y) = b$ có một tương đương $\bigl((x, r) = (y, s)\bigr) \simeq \bigl((x, r \bullet s^{-1}) = (y, \mathrm{refl}_{f(y)})\bigr)$, từ một kiểu đường trong $\mathrm{fib}_f(b)$ tới một kiểu đường trong $\mathrm{fib}_f(f(y))$.
+1. Với $r : f(x) = f(y)$, có một tương đương $\mathrm{fib}_{\mathrm{ap}_f}(r) \simeq \bigl((x, r) = (y, \mathrm{refl}_{f(y)})\bigr)$, trong đó vế phải là một kiểu đường trong $\mathrm{fib}_f(f(y))$.
+2. Với $b : B$, $r : f(x) = b$ và $s : f(y) = b$, có một tương đương $\bigl((x, r) = (y, s)\bigr) \simeq \bigl((x, r \bullet s^{-1}) = (y, \mathrm{refl}_{f(y)})\bigr)$, từ một kiểu đường trong $\mathrm{fib}_f(b)$ tới một kiểu đường trong $\mathrm{fib}_f(f(y))$.
 :::
 
 ::: proof
 Phần 1. Theo @thm:pths-sigma-paths, vế phải tương đương với
 $$ \sum_{\gamma : x = y} \bigl(\mathrm{transport}^{P}(\gamma, r) = \mathrm{refl}_{f(y)}\bigr), \qquad P(z) := \bigl(f(z) = f(y)\bigr). $$
-Vế trái là $\sum_{\gamma : x = y} (\mathrm{ap}_f(\gamma) = r)$. Theo @thm:eqvt-total, chỉ cần đưa ra, với mỗi $\gamma$, một tương đương giữa $\mathrm{transport}^{P}(\gamma, r) = \mathrm{refl}_{f(y)}$ và $\mathrm{ap}_f(\gamma) = r$. Ta dựng tương đương này với mọi $y$, $\gamma : x = y$ và $r : f(x) = f(y)$, nhờ quy nạp đường có gốc theo $\gamma$. Với $\gamma \equiv \mathrm{refl}_x$, ta cần một tương đương từ $r = \mathrm{refl}_{f(x)}$ tới $\mathrm{refl}_{f(x)} = r$, vì phép vận chuyển dọc theo $\mathrm{refl}$ và $\mathrm{ap}_f(\mathrm{refl}_x)$ đều tính được. Phép nghịch đảo đường là một tương đương như thế: nó là nghịch đảo của chính nó, nhờ luật $(e^{-1})^{-1} = e$ của @thm:idty-groupoid.
+Vế trái là $\sum_{\gamma : x = y} (\mathrm{ap}_f(\gamma) = r)$. Theo @thm:eqvt-total, chỉ cần đưa ra, với mỗi $\gamma$, một tương đương giữa $\mathrm{transport}^{P}(\gamma, r) = \mathrm{refl}_{f(y)}$ và $\mathrm{ap}_f(\gamma) = r$. Ta dựng tương đương này với mọi $y$, $\gamma : x = y$ và $r : f(x) = f(y)$, nhờ quy nạp đường có gốc theo $\gamma$. Với $\gamma \equiv \mathrm{refl}_x$, ta cần một tương đương từ $r = \mathrm{refl}_{f(x)}$ tới $\mathrm{refl}_{f(x)} = r$, vì phép vận chuyển dọc theo $\mathrm{refl}$ và $\mathrm{ap}_f(\mathrm{refl}_x)$ đều tính được. Phép lấy nghịch đảo của một đường là một tương đương như thế: ánh xạ này là nghịch đảo của chính nó, nhờ luật $(e^{-1})^{-1} = e$ của @thm:idty-groupoid.
 
 Phần 2. Ta dựng tương đương này với mọi $b$, $s : f(y) = b$ và $r : f(x) = b$, nhờ quy nạp đường có gốc theo $s$, với điểm gốc $f(y)$. Với $s \equiv \mathrm{refl}_{f(y)}$, ta có $r \bullet \mathrm{refl}^{-1} \equiv r \bullet \mathrm{refl} \equiv r$, nên cả hai vế là cùng một kiểu, và ánh xạ đồng nhất là tương đương cần tìm.
 :::

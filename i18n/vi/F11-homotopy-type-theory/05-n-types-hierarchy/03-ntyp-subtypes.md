@@ -1,7 +1,7 @@
 ---
 title: "Kiểu con và phép nhúng"
 source: content/F11-homotopy-type-theory/05-n-types-hierarchy/03-ntyp-subtypes.md
-source_hash: "8eab5429"
+source_hash: "affc5bbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,10 +30,10 @@ Chứng minh không dùng tính ngoại diên của hàm. Nó chỉ dùng việc
 Cho $A$ là một kiểu và $P : A \to \mathcal{U}$ là một họ mà mỗi $P(x)$ là một mệnh đề. Kiểu $\sum_{x : A} P(x)$ là **kiểu con của một kiểu** $A$ do $P$ xác định. Ta cũng viết $\{x : A \mid P(x)\}$ cho kiểu này.
 :::
 
-Với mỗi $x$ cùng một chứng minh của $P(x)$, kiểu con chứa một phần tử, sai khác các đường, và nó giữ lại mọi đường của $A$ giữa các phần tử như thế. @fig:ntyp-subtype vẽ một kiểu con.
+Với mỗi $x$ mà ta có một chứng minh của $P(x)$, kiểu con chứa một phần tử, sai khác các đường, và nó giữ lại mọi đường của $A$ giữa các phần tử như thế. @fig:ntyp-subtype vẽ một kiểu con.
 
 ::: figure fig:ntyp-subtype {fig=f11-ntyp-subtype width=0.8}
-Một kiểu con của $A$, vẽ như một phần của $A$. Một điểm $x$ của $A$ thuộc phần này khi $P(x)$ có một phần tử, và khi đó $P(x)$ có một phần tử, sai khác các đường. Hai điểm của phần này được nối bằng chính các đường nối chúng trong $A$, nên ánh xạ $\mathrm{pr}_1$ giữ lại mọi đường và không thêm đường nào.
+Một kiểu con của $A$, vẽ như một phần của $A$. Một điểm $x$ của $A$ thuộc phần này khi $P(x)$ có một phần tử, và khi đó $P(x)$ có đúng một phần tử, sai khác các đường. Hai điểm của phần này được nối bằng chính các đường nối chúng trong $A$, nên ánh xạ $\mathrm{pr}_1$ giữ lại mọi đường và không thêm đường nào.
 :::
 
 ## Phép nhúng

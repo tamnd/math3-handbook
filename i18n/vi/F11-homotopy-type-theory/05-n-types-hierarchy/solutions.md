@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F11-homotopy-type-theory/05-n-types-hierarchy/solutions.md
-source_hash: "c80ea432"
+source_hash: "7855b982"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 1. Với $\mathbf{1}$, lấy $\lambda x.\, (\star, c)$, trong đó $c : \prod_{y : \mathbf{1}} \star = y$ được định nghĩa bằng quy nạp theo $y$ với $c(\star) := \mathrm{refl}_\star$. Với $\mathbf{0}$, lấy $\lambda z.\, \mathrm{ind}_{\mathbf{0}}(z)$.
 2. Chứng minh cần việc $A$ là một tập hợp để có một đường giữa hai đường $f(x, y)$ và $g(x, y)$. Đây là chỗ dùng @prop:ntyp-prop-characterization. Tính ngoại diên của hàm được dùng hai lần cho $\mathrm{isProp}(A)$, một lần cho biến $y$ và một lần cho $x$. Tiên đề được dùng là tiên đề cho $\mathcal{U}_i$.
-3. $\mathrm{hProp}_{\mathcal{U}_0}$ là một kiểu của $\mathcal{U}_1$, vì nó là một kiểu $\Sigma$ trên $\mathcal{U}_0 : \mathcal{U}_1$. Phần 2 cho một đường trong $\mathcal{U}_0$, và nó dùng tiên đề cho $\mathcal{U}_0$.
+3. $\mathrm{hProp}_{\mathcal{U}_0}$ là một kiểu của $\mathcal{U}_1$, vì nó là một kiểu $\Sigma$ trên $\mathcal{U}_0 : \mathcal{U}_1$. Phần 2 cho một đường trong $\mathcal{U}_0$, và phần này dùng tiên đề cho $\mathcal{U}_0$.
 :::
 
 ::: answer chk:ntyp-subtypes
@@ -32,7 +32,7 @@ reviewed_by: ""
 ::: answer chk:ntyp-hedberg
 
 1. Đó là giả thiết rằng mỗi $R(x, y)$ là một mệnh đề. Với $R(x, y) := (x = y)$, giả thiết này nói rằng $A$ là một tập hợp, và đó chính là kết luận. Với $A := \mathcal{U}_0$, giả thiết này sai, theo @prop:uafe-universe-not-set.
-2. Phép quyết định $d$ định nghĩa $\kappa_{x, y}$, và chứng minh rằng $\kappa_{x, y}$ là hàm hằng đi theo quy nạp theo phần tử $d(x, y)$ của tổng. Quy nạp đường có gốc dựng đường $p = \kappa_{x, x}(\mathrm{refl}_x)^{-1} \bullet \kappa_{x, y}(p)$.
+2. Phép quyết định $d$ định nghĩa $\kappa_{x, y}$, và ta chứng minh $\kappa_{x, y}$ là hàm hằng bằng quy nạp theo phần tử $d(x, y)$ của tổng. Quy nạp đường có gốc dựng đường $p = \kappa_{x, x}(\mathrm{refl}_x)^{-1} \bullet \kappa_{x, y}(p)$.
 3. Một đường $e : (x, u) = (y, v)$ cho một thành phần thứ nhất $p'$, và nó không nhất thiết là đường $p$ mà phép quyết định trên $A$ đã cho. Phép bác bỏ $m$ nói về $\mathrm{transport}^B(p, u) = v$. Để dùng $m$, ta phải chuyển $q'$ từ $p'$ sang $p$, và việc này cần một đường $p' = p$. Trong một tập hợp có một đường như thế.
 :::
 
@@ -79,7 +79,7 @@ Cho $(a, b)$ và $(a', b')$ là các phần tử của $A \times B$. Các giả 
 ::: solution exr:ntyp-sum-prop
 Cho $A + B$ là một mệnh đề, và cho $(a, b) : A \times B$. Khi đó có một đường $\mathrm{inl}(a) = \mathrm{inr}(b)$, và @thm:pths-coproduct đưa đường này tới một phần tử của $\mathbf{0}$.
 
-Ngược lại, cho $e : A \times B \to \mathbf{0}$. Ta chứng minh $x = y$ với $x, y : A + B$ theo từng trường hợp. Với $\mathrm{inl}(a)$ và $\mathrm{inl}(a')$, áp dụng $\mathrm{ap}_{\mathrm{inl}}$ cho một đường $a = a'$. Với $\mathrm{inr}(b)$ và $\mathrm{inr}(b')$, áp dụng $\mathrm{ap}_{\mathrm{inr}}$ cho một đường $b = b'$. Với $\mathrm{inl}(a)$ và $\mathrm{inr}(b)$, hoặc theo thứ tự ngược lại, từ $e(a, b) : \mathbf{0}$ ta được một phần tử của kiểu bất kỳ nhờ $\mathrm{ind}_{\mathbf{0}}$.
+Ngược lại, cho $e : A \times B \to \mathbf{0}$. Ta dựng một đường $x = y$ với $x, y : A + B$ theo từng trường hợp. Với $\mathrm{inl}(a)$ và $\mathrm{inl}(a')$, áp dụng $\mathrm{ap}_{\mathrm{inl}}$ cho một đường $a = a'$. Với $\mathrm{inr}(b)$ và $\mathrm{inr}(b')$, áp dụng $\mathrm{ap}_{\mathrm{inr}}$ cho một đường $b = b'$. Với $\mathrm{inl}(a)$ và $\mathrm{inr}(b)$, hoặc theo thứ tự ngược lại, từ $e(a, b) : \mathbf{0}$ ta được một phần tử của kiểu bất kỳ nhờ $\mathrm{ind}_{\mathbf{0}}$.
 :::
 
 ::: solution exr:ntyp-negation-prop
@@ -99,7 +99,7 @@ Trong ví dụ, một phần tử $(x, z)$ của $\mathbf{2} \times \mathbf{0}$ 
 :::
 
 ::: solution exr:ntyp-stable-set
-Cho $h$ là phần tử đã cho, và đặt $R(x, y) := \neg\neg(x = y)$. Đặt $\rho(x) := \lambda n.\, n(\mathrm{refl}_x)$ và $f := h$. Mỗi $R(x, y)$ là một mệnh đề theo @exr:ntyp-negation-prop, và bước này dùng @thm:uafe-funext. Bây giờ @thm:ntyp-relation-set chỉ ra rằng $A$ là một tập hợp.
+Gọi $h$ là phần tử đã cho, và đặt $R(x, y) := \neg\neg(x = y)$. Đặt $\rho(x) := \lambda n.\, n(\mathrm{refl}_x)$ và $f := h$. Mỗi $R(x, y)$ là một mệnh đề theo @exr:ntyp-negation-prop, và bước này dùng @thm:uafe-funext. Bây giờ @thm:ntyp-relation-set chỉ ra rằng $A$ là một tập hợp.
 :::
 
 ::: solution exr:ntyp-embedding-injective
@@ -130,21 +130,21 @@ Kiểu $\mathrm{isProp}(X)$ là một mệnh đề với mỗi $X : \mathcal{U}_
 ::: solution exr:ntyp-truncated-compose
 Định nghĩa các ánh xạ giữa $\mathrm{fib}_{g \circ f}(z)$ và $\sum_{w : \mathrm{fib}_g(z)} \mathrm{fib}_f(\mathrm{pr}_1(w))$:
 $$ \begin{aligned} \alpha(a, p) &:= ((f(a), p), (a, \mathrm{refl}_{f(a)})), \\ \beta((b, q), (a, r)) &:= (a, \mathrm{ap}_g(r) \bullet q). \end{aligned} $$
-Khi đó $\beta(\alpha(a, p)) \equiv (a, \mathrm{refl} \bullet p)$, và $\mathrm{ap}$ của $s \mapsto (a, s)$ áp dụng cho $\mathrm{lu}_p$ cho một đường tới $(a, p)$. Với phép hợp thành kia, ta cần $((f(a), \mathrm{ap}_g(r) \bullet q), (a, \mathrm{refl})) = ((b, q), (a, r))$ với mọi $b$, $q : g(b) = z$, $a$ và $r : f(a) = b$. Nhờ quy nạp đường có gốc theo $r$, ta có thể lấy $b \equiv f(a)$ và $r \equiv \mathrm{refl}$. Khi đó mục tiêu là $((f(a), \mathrm{refl} \bullet q), (a, \mathrm{refl})) = ((f(a), q), (a, \mathrm{refl}))$, và $\mathrm{lu}_q$ cho đường này. Theo phần 2 của @lem:eqvt-biinv-inverse, $\alpha$ là một tương đương.
+Khi đó $\beta(\alpha(a, p)) \equiv (a, \mathrm{refl} \bullet p)$, và áp dụng $\mathrm{ap}$ của $s \mapsto (a, s)$ cho $\mathrm{lu}_p$, ta được một đường tới $(a, p)$. Với phép hợp thành kia, ta cần $((f(a), \mathrm{ap}_g(r) \bullet q), (a, \mathrm{refl})) = ((b, q), (a, r))$ với mọi $b$, $q : g(b) = z$, $a$ và $r : f(a) = b$. Nhờ quy nạp đường có gốc theo $r$, ta có thể lấy $b \equiv f(a)$ và $r \equiv \mathrm{refl}$. Khi đó mục tiêu là $((f(a), \mathrm{refl} \bullet q), (a, \mathrm{refl})) = ((f(a), q), (a, \mathrm{refl}))$, và $\mathrm{lu}_q$ cho đường này. Theo phần 2 của @lem:eqvt-biinv-inverse, $\alpha$ là một tương đương.
 
 Bây giờ $\mathrm{fib}_g(z)$ là một $n$-kiểu, và mỗi $\mathrm{fib}_f(\mathrm{pr}_1(w))$ là một $n$-kiểu. Các phần 3 và 2 của @thm:ntyp-closure chỉ ra rằng $\mathrm{fib}_{g \circ f}(z)$ là một $n$-kiểu.
 :::
 
 ::: solution exr:ntyp-set-loop-spaces
-Cho $A$ là một tập hợp và $a : A$. Khi đó $a = a$ là một mệnh đề có phần tử $\mathrm{refl}_a$, nên nó co rút được theo @prop:ntyp-prop-characterization. Ngược lại, cho mỗi $a = a$ co rút được, với một tâm $c_a$ và một phép co rút $k_a : \prod_{p : a = a} c_a = p$. Với $p : a = a$, đường $k_a(p)^{-1} \bullet k_a(\mathrm{refl}_a)$ đi từ $p$ tới $\mathrm{refl}_a$. Theo @lem:ntyp-set-loops, $A$ là một tập hợp. Không bước nào dùng một tiên đề.
+Cho $A$ là một tập hợp và $a : A$. Khi đó $a = a$ là một mệnh đề có phần tử $\mathrm{refl}_a$, nên nó co rút được theo @prop:ntyp-prop-characterization. Ngược lại, giả sử mỗi $a = a$ co rút được, với một tâm $c_a$ và một phép co rút $k_a : \prod_{p : a = a} c_a = p$. Với $p : a = a$, đường $k_a(p)^{-1} \bullet k_a(\mathrm{refl}_a)$ đi từ $p$ tới $\mathrm{refl}_a$. Theo @lem:ntyp-set-loops, $A$ là một tập hợp. Không bước nào dùng đến tiên đề.
 
 Tiêu chuẩn vòng tại $n = 0$ là một trường hợp của một phát biểu chung cho mọi $n$, và chứng minh của nó bằng quy nạp dùng tiên đề ở các bước $n \ge 0$. Ở bậc của các tập hợp, lập luận trực tiếp ở trên là đủ.
 :::
 
 ::: solution exr:ntyp-lem-two
 
-1. Cho $l : \mathrm{LEM}_i$. Định nghĩa $\varphi : \mathrm{hProp}_{\mathcal{U}_i} \to \mathbf{2}$ theo từng trường hợp của $l(P, s)$: giá trị là $1_{\mathbf{2}}$ với $\mathrm{inl}$ và là $0_{\mathbf{2}}$ với $\mathrm{inr}$. Định nghĩa $\psi(0_{\mathbf{2}}) := (\mathbf{0}, s_0)$ và $\psi(1_{\mathbf{2}}) := (\mathbf{1}, s_1)$, với $s_0$ và $s_1$ lấy từ @exr:ntyp-small-props. Để có $\psi(\varphi(P, s)) = (P, s)$, ta dùng quy nạp theo phần tử $l(P, s)$. Nếu nó là $\mathrm{inl}(p)$ thì các ánh xạ $\lambda x.\, p : \mathbf{1} \to P$ và $\lambda x.\, \star$ đi theo hai chiều, và @prop:ntyp-prop-extensionality cho một đường $(\mathbf{1}, s_1) = (P, s)$. Nếu nó là $\mathrm{inr}(n)$ thì các ánh xạ $\mathrm{ind}_{\mathbf{0}}$ và $n$ đi theo hai chiều, và ta được $(\mathbf{0}, s_0) = (P, s)$. Để có $\varphi(\psi(c)) = c$, ta dùng quy nạp theo $c$ rồi theo $l$. Với $c \equiv 1_{\mathbf{2}}$, trường hợp $\mathrm{inl}$ cho $1_{\mathbf{2}}$, và trường hợp $\mathrm{inr}(n)$ cho $n(\star) : \mathbf{0}$. Với $c \equiv 0_{\mathbf{2}}$, trường hợp $\mathrm{inl}(z)$ cho $z : \mathbf{0}$, và trường hợp $\mathrm{inr}$ cho $0_{\mathbf{2}}$. Theo phần 2 của @lem:eqvt-biinv-inverse, $\varphi$ là một tương đương.
-2. Cho $l' : \mathrm{LEM}_{i+1}$. Khi đó $l(P, s) := l'(P, s)$ là một phần tử của $\mathrm{LEM}_i$, nhờ tính tích lũy. Phần 1 cho các tương đương $\varphi_i : \mathrm{hProp}_{\mathcal{U}_i} \simeq \mathbf{2}$ từ $l$ và $\varphi_{i+1} : \mathrm{hProp}_{\mathcal{U}_{i+1}} \simeq \mathbf{2}$ từ $l'$, với các nghịch đảo $\psi_i$ và $\psi_{i+1}$. Ta dựng một đồng luân $\iota_i \sim \psi_{i+1} \circ \varphi_i$. Cho $(P, s) : \mathrm{hProp}_{\mathcal{U}_i}$ và dùng quy nạp theo $l(P, s)$. Trong trường hợp $\mathrm{inl}(p)$, vế phải là $(\mathbf{1}, s_1)$, và các ánh xạ theo hai chiều giữa $P$ và $\mathbf{1}$ cho một đường $(P, s) = (\mathbf{1}, s_1)$ trong $\mathrm{hProp}_{\mathcal{U}_{i+1}}$. Trường hợp $\mathrm{inr}(n)$ cũng như vậy, với $\mathbf{0}$. Hợp thành của các tương đương là một tương đương (@prop:eqvt-two-of-three), nên theo @lem:eqvt-homotopic-equivalence, $\iota_i$ là một tương đương. Điều này cho một phần tử của $\mathrm{PR}_i$.
+1. Cho $l : \mathrm{LEM}_i$. Định nghĩa $\varphi : \mathrm{hProp}_{\mathcal{U}_i} \to \mathbf{2}$ theo từng trường hợp của $l(P, s)$: giá trị là $1_{\mathbf{2}}$ với $\mathrm{inl}$ và là $0_{\mathbf{2}}$ với $\mathrm{inr}$. Định nghĩa $\psi(0_{\mathbf{2}}) := (\mathbf{0}, s_0)$ và $\psi(1_{\mathbf{2}}) := (\mathbf{1}, s_1)$, với $s_0$ và $s_1$ lấy từ @exr:ntyp-small-props. Để có $\psi(\varphi(P, s)) = (P, s)$, ta dùng quy nạp theo phần tử $l(P, s)$. Nếu nó là $\mathrm{inl}(p)$ thì các ánh xạ $\lambda x.\, p : \mathbf{1} \to P$ và $\lambda x.\, \star$ đi theo hai chiều, và @prop:ntyp-prop-extensionality cho một đường $(\mathbf{1}, s_1) = (P, s)$. Nếu nó là $\mathrm{inr}(n)$ thì các ánh xạ $\mathrm{ind}_{\mathbf{0}}$ và $n$ đi theo hai chiều, và ta được $(\mathbf{0}, s_0) = (P, s)$. Để có $\varphi(\psi(c)) = c$, ta dùng quy nạp theo $c$ rồi theo giá trị của $l$ tại $\psi(c)$. Với $c \equiv 1_{\mathbf{2}}$, trường hợp $\mathrm{inl}$ cho $1_{\mathbf{2}}$, và trường hợp $\mathrm{inr}(n)$ cho $n(\star) : \mathbf{0}$. Với $c \equiv 0_{\mathbf{2}}$, trường hợp $\mathrm{inl}(z)$ cho $z : \mathbf{0}$, và trường hợp $\mathrm{inr}$ cho $0_{\mathbf{2}}$. Theo phần 2 của @lem:eqvt-biinv-inverse, $\varphi$ là một tương đương.
+2. Cho $l' : \mathrm{LEM}_{i+1}$. Khi đó $l(P, s) := l'(P, s)$ định nghĩa một phần tử $l$ của $\mathrm{LEM}_i$, nhờ tính tích lũy. Phần 1 cho các tương đương $\varphi_i : \mathrm{hProp}_{\mathcal{U}_i} \simeq \mathbf{2}$ từ $l$ và $\varphi_{i+1} : \mathrm{hProp}_{\mathcal{U}_{i+1}} \simeq \mathbf{2}$ từ $l'$, với các nghịch đảo $\psi_i$ và $\psi_{i+1}$. Ta dựng một đồng luân $\iota_i \sim \psi_{i+1} \circ \varphi_i$. Cho $(P, s) : \mathrm{hProp}_{\mathcal{U}_i}$ và dùng quy nạp theo $l(P, s)$. Trong trường hợp $\mathrm{inl}(p)$, vế phải là $(\mathbf{1}, s_1)$, và các ánh xạ theo hai chiều giữa $P$ và $\mathbf{1}$ cho một đường $(P, s) = (\mathbf{1}, s_1)$ trong $\mathrm{hProp}_{\mathcal{U}_{i+1}}$. Trường hợp $\mathrm{inr}(n)$ cũng như vậy, với $\mathbf{0}$. Hợp thành của các tương đương là một tương đương (@prop:eqvt-two-of-three), nên theo @lem:eqvt-homotopic-equivalence, $\iota_i$ là một tương đương. Điều này cho một phần tử của $\mathrm{PR}_i$.
 3. Phần 1 dùng tiên đề cho $\mathcal{U}_i$, qua @prop:ntyp-prop-extensionality. Phần 2 dùng các tiên đề cho $\mathcal{U}_i$ và $\mathcal{U}_{i+1}$, vì nó áp dụng phần 1 ở cả hai cấp vũ trụ và dựng các đường trong $\mathrm{hProp}_{\mathcal{U}_{i+1}}$.
 :::
 

@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong @sec:mltt-logic, một kiểu được hiểu là một phát biểu, và một phần tử của kiểu là một chứng minh của phát biểu đó. Khi có tính đơn trị, cách hiểu này cần được dùng cẩn thận. Một kiểu như $\mathbf{2}$ có hai chứng minh khác nhau, và một hàm trên mọi kiểu phải đối xử với hai chứng minh ấy như nhau. Mục này chỉ ra hệ quả của điều đó: không hàm nào chọn được một phần tử của $A$ từ một chứng minh của $\neg\neg A$, cho mọi kiểu $A$ cùng một lúc. Sau đó ta chỉ phát biểu luật bài trung và phép hạ bậc vũ trụ cho các mệnh đề, dưới dạng các giả thiết mà một định lý nêu tên.
+Trong @sec:mltt-logic, một kiểu được hiểu là một phát biểu, và một phần tử của kiểu là một chứng minh của phát biểu đó. Khi có tính đơn trị, cách hiểu này cần được dùng cẩn thận. Một kiểu như $\mathbf{2}$ có hai chứng minh khác nhau, và một hàm trên mọi kiểu phải đối xử với hai chứng minh ấy như nhau. Mục này chỉ ra hệ quả của điều đó: không hàm nào chọn được một phần tử của $A$ từ một chứng minh của $\neg\neg A$, cho mọi kiểu $A$ cùng một lúc. Sau đó ta phát biểu luật bài trung và phép hạ bậc vũ trụ chỉ cho các mệnh đề, dưới dạng các giả thiết mà một định lý nêu tên.
 
 ## Không thể chọn từ một phủ định kép
 
-Nhắc lại rằng $\neg B := B \to \mathbf{0}$. Với mỗi kiểu $A$ có một ánh xạ $A \to \neg\neg A$, đó là $a \mapsto \lambda n.\, n(a)$. Ánh xạ theo chiều kia mới là vấn đề.
+Nhắc lại rằng $\neg B := B \to \mathbf{0}$. Với mỗi kiểu $A$, có một ánh xạ $A \to \neg\neg A$, đó là $a \mapsto \lambda n.\, n(a)$. Ánh xạ theo chiều kia mới là vấn đề.
 
 ::: theorem thm:ntyp-no-naive-negation (Không có phép khử phủ định kép chung cho mọi kiểu) {lean="none: the proof uses univalence, which contradicts proof irrelevance in Lean, and the statement is false there, since classical logic gives such a function"}
 Kiểu
@@ -59,7 +59,7 @@ $$ \mathrm{LEM}_i := \prod_{P : \mathcal{U}_i} \mathrm{isProp}(P) \to P + \neg P
 
 $\mathrm{LEM}_i$ là một mệnh đề. Với một mệnh đề $P$, kiểu $P + \neg P$ là một mệnh đề theo @exr:ntyp-sum-prop, vì $\neg P$ là một mệnh đề và $P \times \neg P$ rỗng. Khi đó phần 4 của @thm:ntyp-closure, dùng hai lần, chỉ ra rằng tích trên $P$ là một mệnh đề. Bước này dùng tiên đề cho $\mathcal{U}_{i+1}$. Vậy $\mathrm{LEM}_i$ không đòi hỏi chọn dữ liệu nào: nó là một tính chất của vũ trụ $\mathcal{U}_i$.
 
-$\mathrm{LEM}_i$ không phải là một định lý của lý thuyết kiểu của chúng ta. Nhưng nó cũng không bị bác bỏ. Cuốn sách HoTT nói rằng nó “có thể được giả thiết như một tiên đề mà vẫn phi mâu thuẫn” (may be consistently assumed as an axiom) [@hottbook2013, Section 3.4], và cuốn sách nói thêm rằng dạng cho mọi kiểu thì không như vậy. Trong bộ sách này, $\mathrm{LEM}_i$ không bao giờ được dùng một cách lặng lẽ. Một kết quả cần đến nó thì mang nó như một giả thiết, chẳng hạn “nếu $\mathrm{LEM}_0$ có một phần tử thì ...”. Một kết quả như thế là một hàm đi ra từ $\mathrm{LEM}_0$, và nó không nói gì khi $\mathrm{LEM}_0$ rỗng.
+$\mathrm{LEM}_i$ không phải là một định lý của lý thuyết kiểu của chúng ta. Nhưng nó cũng không bị bác bỏ. Cuốn sách HoTT nói rằng nó “có thể được giả thiết như một tiên đề mà vẫn phi mâu thuẫn” (may be consistently assumed as an axiom) [@hottbook2013, Section 3.4], và cuốn sách nói thêm rằng dạng cho mọi kiểu thì không như vậy. Trong bộ sách này, $\mathrm{LEM}_i$ không bao giờ được dùng một cách lặng lẽ. Một kết quả cần đến nó thì nêu nó thành một giả thiết, chẳng hạn “nếu $\mathrm{LEM}_0$ có một phần tử thì ...”. Một kết quả như thế là một hàm đi ra từ $\mathrm{LEM}_0$, và nó không nói gì khi $\mathrm{LEM}_0$ rỗng.
 
 Vì $\mathrm{LEM}_{i+1}$ lượng hóa trên $\mathcal{U}_{i+1}$, và $\mathcal{U}_i$ là một phần của $\mathcal{U}_{i+1}$ nhờ tính tích lũy, một phần tử của $\mathrm{LEM}_{i+1}$ cho một phần tử của $\mathrm{LEM}_i$. Ta không bao giờ dùng một ánh xạ theo chiều kia.
 

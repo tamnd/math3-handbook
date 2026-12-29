@@ -2,7 +2,7 @@
 title: The type of n-types, and n-truncated maps
 ---
 
-The types of one level form a type of their own, a subtype of the universe. Its paths are equivalences, by univalence, so its level is one more than the level of its elements. Then we pass from types to maps: a map has level $n$ when its fibers have level $n$.
+The types of one level form a type of their own, a subtype of the universe. Its paths are equivalences, by univalence, so its level is at most one more than the level of its elements. Then we pass from types to maps: a map has level $n$ when its fibers have level $n$.
 
 ## Equivalences between n-types
 
@@ -58,7 +58,7 @@ Let $n \ge -2$. A map $f : A \to B$ is an **n-truncated map** if each fiber $\ma
 
 The $(-2)$-truncated maps are the contractible maps. Every contractible map is an equivalence by part 2 of @thm:eqvt-contractible-fibres. Conversely, an equivalence has an inverse with two homotopies by part 1 of @lem:eqvt-biinv-inverse. Then @thm:eqvt-adjointify makes it half adjoint, and part 1 of @thm:eqvt-contractible-fibres makes it a contractible map. A type $A$ is an $n$-type exactly when the map $A \to \mathbf{1}$ is $n$-truncated, since its fiber over $\star$ is equivalent to $A$.
 
-The next result moves the level of a map down by one, through $\mathrm{ap}_f$. It rests on two equivalences between path types in fibers. @lem:eqvt-fibre-paths gives only a map in one direction, from pairs of paths to paths in a fiber, so we prove the equivalences here.
+The next result moves the level of a map down by one, through $\mathrm{ap}_f$. It rests on two equivalences between path types in fibers. @lem:eqvt-fibre-paths gives only a map in one direction, from pairs of paths to paths in a fiber, so we construct the equivalences here.
 
 ::: lemma lem:ntyp-fibre-paths (Paths in the fibers of f and of ap) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 Let $f : A \to B$ and $x, y : A$.
@@ -70,9 +70,9 @@ Let $f : A \to B$ and $x, y : A$.
 ::: proof
 Part 1. By @thm:pths-sigma-paths the right side is equivalent to
 $$ \sum_{\gamma : x = y} \bigl(\mathrm{transport}^{P}(\gamma, r) = \mathrm{refl}_{f(y)}\bigr), \qquad P(z) := \bigl(f(z) = f(y)\bigr). $$
-The left side is $\sum_{\gamma : x = y} (\mathrm{ap}_f(\gamma) = r)$. By @thm:eqvt-total it is enough to give, for each $\gamma$, an equivalence between $\mathrm{transport}^{P}(\gamma, r) = \mathrm{refl}_{f(y)}$ and $\mathrm{ap}_f(\gamma) = r$. We prove this for all $y$, $\gamma : x = y$ and $r : f(x) = f(y)$, by based path induction on $\gamma$. For $\gamma \equiv \mathrm{refl}_x$ we need an equivalence from $r = \mathrm{refl}_{f(x)}$ to $\mathrm{refl}_{f(x)} = r$, since transport along $\mathrm{refl}$ and $\mathrm{ap}_f(\mathrm{refl}_x)$ compute. Path inversion is such an equivalence: it is its own inverse up to the law $(e^{-1})^{-1} = e$ of @thm:idty-groupoid.
+The left side is $\sum_{\gamma : x = y} (\mathrm{ap}_f(\gamma) = r)$. By @thm:eqvt-total it is enough to give, for each $\gamma$, an equivalence between $\mathrm{transport}^{P}(\gamma, r) = \mathrm{refl}_{f(y)}$ and $\mathrm{ap}_f(\gamma) = r$. We construct this equivalence for all $y$, $\gamma : x = y$ and $r : f(x) = f(y)$, by based path induction on $\gamma$. For $\gamma \equiv \mathrm{refl}_x$ we need an equivalence from $r = \mathrm{refl}_{f(x)}$ to $\mathrm{refl}_{f(x)} = r$, since transport along $\mathrm{refl}$ and $\mathrm{ap}_f(\mathrm{refl}_x)$ compute. Path inversion is such an equivalence: it is its own inverse up to the law $(e^{-1})^{-1} = e$ of @thm:idty-groupoid.
 
-Part 2. We prove it for all $b$, $s : f(y) = b$ and $r : f(x) = b$, by based path induction on $s$, with base point $f(y)$. For $s \equiv \mathrm{refl}_{f(y)}$ we have $r \bullet \mathrm{refl}^{-1} \equiv r \bullet \mathrm{refl} \equiv r$, so both sides are the same type, and the identity is the equivalence.
+Part 2. We construct it for all $b$, $s : f(y) = b$ and $r : f(x) = b$, by based path induction on $s$, with base point $f(y)$. For $s \equiv \mathrm{refl}_{f(y)}$ we have $r \bullet \mathrm{refl}^{-1} \equiv r \bullet \mathrm{refl} \equiv r$, so both sides are the same type, and the identity is the equivalence.
 :::
 
 ::: proposition prop:ntyp-truncated-maps (Truncated maps by ap) {lean="none: every type of Lean is a set, so only the levels below 0 say something there, and math3-lean has no tie yet"}
