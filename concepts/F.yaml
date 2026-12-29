@@ -5501,6 +5501,78 @@
     vi: lý thuyết kiểu đồng luân
   home: F7/11-identity-types/06-idty-homotopy
   prerequisites: [identity-type, univalence-axiom]
+- id: path-concatenation
+  term:
+    en: path concatenation
+    vi: phép nối đường
+  forms:
+    en: [concatenation of paths, concatenations of paths]
+    vi: [các phép nối đường]
+  home: F11/02-paths-and-groupoid-laws/02-pths-concatenation
+  prerequisites: [identity-type, path-induction]
+- id: dependent-action-on-paths
+  term:
+    en: dependent action on paths
+    vi: tác động phụ thuộc lên đường
+  home: F11/02-paths-and-groupoid-laws/03-pths-action
+  prerequisites: [dependent-function-type, transport-along-path]
+- id: homotopy-of-functions
+  term:
+    en: homotopy of functions
+    vi: đồng luân giữa các hàm
+  forms:
+    en: [homotopies of functions]
+  home: F11/02-paths-and-groupoid-laws/03-pths-action
+  prerequisites: [identity-type, dependent-function-type]
+- id: dependent-path
+  term:
+    en: path over a path
+    vi: đường nằm trên một đường
+  forms:
+    en: [paths over a path, paths over paths]
+    vi: [các đường nằm trên một đường]
+  home: F11/02-paths-and-groupoid-laws/04-pths-transport
+  prerequisites: [transport-along-path, identity-type]
+- id: pointed-type
+  term:
+    en: pointed type
+    vi: kiểu có điểm gốc
+  forms:
+    en: [pointed types]
+    vi: [các kiểu có điểm gốc]
+  home: F11/02-paths-and-groupoid-laws/06-pths-loops
+  prerequisites: [sigma-type, universe-of-types]
+- id: pointed-map
+  term:
+    en: pointed map
+    vi: ánh xạ bảo toàn điểm gốc
+  forms:
+    en: [pointed maps]
+    vi: [các ánh xạ bảo toàn điểm gốc]
+  home: F11/02-paths-and-groupoid-laws/06-pths-loops
+  prerequisites: [pointed-type, identity-type]
+- id: loop-space-of-type
+  term:
+    en: loop space of a type
+    vi: không gian vòng của một kiểu
+  forms:
+    en: [loop spaces of types]
+  home: F11/02-paths-and-groupoid-laws/06-pths-loops
+  prerequisites: [pointed-type, identity-type]
+- id: whiskering-of-paths
+  term:
+    en: whiskering
+    vi: phép ghép râu
+  forms:
+    en: [whiskerings]
+  home: F11/02-paths-and-groupoid-laws/06-pths-loops
+  prerequisites: [path-concatenation, path-induction]
+- id: encode-decode-method
+  term:
+    en: encode-decode method
+    vi: phương pháp mã hóa và giải mã
+  home: F11/02-paths-and-groupoid-laws/07-pths-codes
+  prerequisites: [identity-type, transport-along-path, bi-invertible-map]
 - id: kernel-expression
   term:
     en: kernel expression

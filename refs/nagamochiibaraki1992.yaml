@@ -1,0 +1,12 @@
+key: nagamochiibaraki1992
+type: article
+authors: [Hiroshi Nagamochi, Toshihide Ibaraki]
+title: Computing edge-connectivity in multigraphs and capacitated graphs
+journal: SIAM Journal on Discrete Mathematics
+volume: 5
+number: 1
+year: 1992
+pages: 54-66
+doi: 10.1137/0405004
+open: false
+note: A deterministic minimum cut without flows. Each phase finds edges that no minimum cut needs and contracts them; Chapter 1 of D15 cites it in its notes.

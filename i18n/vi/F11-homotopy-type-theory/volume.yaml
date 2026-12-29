@@ -7,7 +7,8 @@ prerequisites: [F7, G5]
 lean_lib: F11
 chapters:
   - 01-martin-lof-type-theory
+  - 02-paths-and-groupoid-laws
 source: content/F11-homotopy-type-theory/volume.yaml
-source_hash: "e9ec2a21"
+source_hash: "daa605d5"
 translator: agent
 reviewed_by: ""

@@ -7803,7 +7803,7 @@ Terms that the plan homes, by chapter:
 | 5 | mere proposition; set in type theory; n-type | mệnh đề thuần; tập hợp trong lý thuyết kiểu; n-kiểu |
 | 5 | n-truncated map; embedding of types; subtype of a type | ánh xạ n-chặt cụt; phép nhúng giữa các kiểu; kiểu con của một kiểu |
 | 5 | Hedberg's theorem; excluded middle for propositions; propositional resizing | định lý Hedberg; luật bài trung cho mệnh đề; phép hạ bậc vũ trụ cho mệnh đề |
-| 6 | higher inductive type; point constructor; path constructor | kiểu quy nạp bậc cao; hàm dựng điểm; hàm dựng đường |
+| 6 | higher inductive type; point constructor; path constructor | kiểu quy nạp bậc cao; hàm tạo điểm; hàm tạo đường. Hàm tạo is the word of the registry and of F7 for a constructor |
 | 6 | circle type; suspension of a type; sphere type | kiểu đường tròn; phép treo của một kiểu; kiểu mặt cầu |
 | 6 | homotopy pushout of types; join of types; wedge of pointed types | đối tích thớ đồng luân của các kiểu; phép nối hai kiểu; tổng nêm của các kiểu có điểm gốc |
 | 6 | cofibre of a map of types; flattening lemma | đối thớ của một ánh xạ giữa các kiểu; bổ đề làm phẳng |

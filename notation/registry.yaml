@@ -2621,6 +2621,8 @@ symbols:
         meaning: linear equivalence of divisors, the difference of the two divisors is principal
       - scope: N23/05-asymptotic-expansions
         meaning: 'a function and its asymptotic expansion in a scale, as f \sim \sum a_n \varphi_n'
+      - scope: F11
+        meaning: 'the type of homotopies from f to g'
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -3406,6 +3408,8 @@ symbols:
         meaning: the meromorphic differentials with divisor at least D, and 0, for a divisor D, as Omega(D); Omega(X) is the space of the holomorphic differentials
       - scope: G7/08-divisors-riemann-roch
         meaning: the linear forms on the repartitions that are 0 on R(D) and on the rational functions, for a divisor D
+      - scope: F11
+        meaning: 'the loop space of a pointed type, or the map of loop spaces of a pointed map'
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
@@ -6316,6 +6320,8 @@ symbols:
         meaning: 'the exponent of the approximation of the numbers alpha_1, ..., alpha_n with one common denominator, as lambda(alpha)'
       - scope: C7/04-flows-cuts
         meaning: 'the capacity of a smallest cut between x and y, as \lambda(x, y); the capacity of a global minimum cut of G, as \lambda(G)'
+      - scope: D15/01-min-cut-contraction
+        meaning: 'the size of a minimum cut of a multigraph G, the least number of edges between the two sides of a cut, as \lambda(G)'
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -6646,6 +6652,9 @@ symbols:
     meaning: the graph G/e that the contraction of the edge e of G gives
     concept: edge-contraction
     volume: D3
+    local:
+      - scope: D15/01-min-cut-contraction
+        meaning: the multigraph that the contraction of the edge e of G gives, with parallel edges kept and loops removed
   - latex: '\deg^{+}(.)'
     meaning: the out-degree of a vertex v of a directed graph, the number of arcs that leave v
     concept: out-degree
@@ -6756,6 +6765,9 @@ symbols:
     meaning: the labelled product A * B of two labelled classes, with the labels shared out in all ways
     concept: labelled-product
     volume: D2
+    local:
+      - scope: F11
+        meaning: 'the horizontal composite of the 2-paths α and β'
   - latex: '\operatorname{SET}(.)'
     meaning: the class SET(A) of the finite sets of objects of a labelled class A, with the labels shared out
     concept: set-construction
@@ -9884,6 +9896,67 @@ symbols:
     meaning: the inverse of idtoeqv given by univalence
     concept: univalence-axiom
     volume: F7
+  # F11 Homotopy Type Theory, Chapter 2
+  - latex: 'p \bullet q'
+    meaning: 'the concatenation of the paths p and q, first p then q'
+    concept: path-concatenation
+    volume: F11
+  - latex: 'p^{-1}'
+    meaning: 'the inverse of the path p'
+    concept: path-concatenation
+    volume: F11
+  - latex: '\mathrm{lu}_q'
+    meaning: 'the left unit law refl • q = q'
+    concept: path-concatenation
+    volume: F11
+  - latex: '\mathrm{assoc}_{p,q,r}'
+    meaning: 'the associativity path p • (q • r) = (p • q) • r'
+    concept: path-concatenation
+    volume: F11
+  - latex: '\mathrm{ap}_f(p)'
+    meaning: 'the action of the function f on the path p'
+    concept: path-induction
+    volume: F11
+  - latex: '\mathrm{apd}_f(p)'
+    meaning: 'the dependent action of f on the path p'
+    concept: dependent-action-on-paths
+    volume: F11
+  - latex: 'p_*(u)'
+    meaning: 'the transport of u along p'
+    concept: transport-along-path
+    volume: F11
+  - latex: '(u =^P_p v)'
+    meaning: 'the type of paths over p from u to v in the family P'
+    concept: dependent-path
+    volume: F11
+  - latex: '\mathrm{pair}^{=}'
+    meaning: 'the map from a path and a path over it to a path in a Σ-type'
+    concept: dependent-path
+    volume: F11
+  - latex: '\mathcal{U}_\bullet'
+    meaning: 'the type of pointed types'
+    concept: pointed-type
+    volume: F11
+  - latex: '\Omega^n(A, a)'
+    meaning: 'the n-th loop space of (A, a)'
+    concept: loop-space-of-type
+    volume: F11
+  - latex: '\alpha \bullet_r r'
+    meaning: 'the right whiskering of the 2-path α by the path r'
+    concept: whiskering-of-paths
+    volume: F11
+  - latex: 'q \bullet_l \beta'
+    meaning: 'the left whiskering of the 2-path β by the path q'
+    concept: whiskering-of-paths
+    volume: F11
+  - latex: '\alpha \star'' \beta'
+    meaning: 'the second horizontal composite of the 2-paths α and β'
+    concept: whiskering-of-paths
+    volume: F11
+  - latex: 'X /\!\!/ G'
+    meaning: 'the action groupoid of a group G that acts on a set X'
+    concept: group-action
+    volume: F11
   # F7 Type Theory, Chapter 12
   - latex: '\mathrm{bvar}\,i'
     meaning: the bound variable of a kernel expression with the de Bruijn index i
@@ -10329,6 +10402,8 @@ symbols:
     volume: F6
     local:
       - scope: F7
+        meaning: the type of equivalences from A to B
+      - scope: F11
         meaning: the type of equivalences from A to B
   - latex: '\mathsf{FinVect}_{.}'
     meaning: the category of the vector spaces of finite dimension over a field K and linear maps, as FinVect_K
