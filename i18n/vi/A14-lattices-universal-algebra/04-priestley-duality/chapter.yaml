@@ -1,0 +1,9 @@
+title: "Dàn phân phối và đối ngẫu Priestley"
+budget: 26
+concepts: [priestley-space, priestley-duality, spectral-space]
+figures: [a14-prd-opening, a14-prd-ordered-space, a14-prd-dual-space, a14-prd-compactness, a14-prd-maps, a14-prd-free, a14-prd-not-esakia, a14-prd-spectral]
+sources: [stone1938, cornish1975, gehrkevangool2024, stacksproject2026, hochster1969, mathlib2026]
+source: content/A14-lattices-universal-algebra/04-priestley-duality/chapter.yaml
+source_hash: "774aa724"
+translator: agent
+reviewed_by: ""
