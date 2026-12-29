@@ -1,0 +1,9 @@
+key: oxley2014
+type: notes
+authors: [James Oxley]
+title: What is a matroid?
+publisher: Louisiana State University
+year: 2014
+url: https://www.math.lsu.edu/~oxley/survey4.pdf
+open: true
+note: A short survey, revised October 31, 2014. It gives the definitions of a matroid by independent sets, circuits, rank and closure, with Whitney's examples from matrices and graphs and pictures of small matroids.
