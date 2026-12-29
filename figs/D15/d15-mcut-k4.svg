@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.06pt" height="118.39pt" viewBox="0 0 372.06 118.39">
-<!-- figure d15-mcut-k4 from figs/D15/d15-mcut-k4.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-mcut-k4", "source": "figs/D15/d15-mcut-k4.py", "function": "draw", "labels": [], "sha256": "d121212d85def599267c703224fdf4ab80a441cd00b1883166646e65bc8772c6", "alt": "Three drawings from left to right with arrows between them. The first is K 4 with the vertices a and b at the top and d and c at the bottom; the edge from a to b is thick and colored. In the second, a and b are one vertex ab at the top. Two edges join ab to c, two join ab to d, and one joins c to d, five edges in all. One edge from ab to c is thick and colored. In the third, abc is one vertex at the top and d is at the bottom, with three parallel edges between them, colored as the cut. The three drawings say 6 edges, 5 edges and 3 edges."}</metadata>
+<!-- figure d15-mcut-k4 from figs/D15/d15-mcut-k4.py, function draw; fig:mcut-k4 -->
+<metadata id="m3-figure">{"name": "d15-mcut-k4", "source": "figs/D15/d15-mcut-k4.py", "function": "draw", "labels": ["fig:mcut-k4"], "sha256": "d121212d85def599267c703224fdf4ab80a441cd00b1883166646e65bc8772c6", "alt": "Three drawings from left to right with arrows between them. The first is K 4 with the vertices a and b at the top and d and c at the bottom; the edge from a to b is thick and colored. In the second, a and b are one vertex ab at the top. Two edges join ab to c, two join ab to d, and one joins c to d, five edges in all. One edge from ab to c is thick and colored. In the third, abc is one vertex at the top and d is at the bottom, with three parallel edges between them, colored as the cut. The three drawings say 6 edges, 5 edges and 3 edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

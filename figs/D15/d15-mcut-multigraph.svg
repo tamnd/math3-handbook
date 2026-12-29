@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.9pt" height="104.14pt" viewBox="0 0 378.9 104.14">
-<!-- figure d15-mcut-multigraph from figs/D15/d15-mcut-multigraph.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-mcut-multigraph", "source": "figs/D15/d15-mcut-multigraph.py", "function": "draw", "labels": [], "sha256": "2d8d0eaa4c40dd95a34e411df78519893cc8af19225adee248f21830a40759c2", "alt": "Three drawings from left to right with arrows between them. The first has the vertices u and v at the top and w and x at the bottom right and left. Two parallel edges join u and v, and one of them is thick and colored. Single edges join u to w, v to w, v to x and w to x. In the second, u and v are one vertex uv; the other edge between them is now a dashed loop at uv, and two parallel edges join uv to w. In the third, the loop is gone, and four edges are left: two from uv to w, one from uv to x and one from w to x."}</metadata>
+<!-- figure d15-mcut-multigraph from figs/D15/d15-mcut-multigraph.py, function draw; fig:mcut-multigraph -->
+<metadata id="m3-figure">{"name": "d15-mcut-multigraph", "source": "figs/D15/d15-mcut-multigraph.py", "function": "draw", "labels": ["fig:mcut-multigraph"], "sha256": "2d8d0eaa4c40dd95a34e411df78519893cc8af19225adee248f21830a40759c2", "alt": "Three drawings from left to right with arrows between them. The first has the vertices u and v at the top and w and x at the bottom right and left. Two parallel edges join u and v, and one of them is thick and colored. Single edges join u to w, v to w, v to x and w to x. In the second, u and v are one vertex uv; the other edge between them is now a dashed loop at uv, and two parallel edges join uv to w. In the third, the loop is gone, and four edges are left: two from uv to w, one from uv to x and one from w to x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

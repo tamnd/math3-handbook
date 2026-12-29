@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.03pt" height="199.86pt" viewBox="0 0 363.03 199.86">
-<!-- figure d15-mcut-recursion from figs/D15/d15-mcut-recursion.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-mcut-recursion", "source": "figs/D15/d15-mcut-recursion.py", "function": "draw", "labels": [], "sha256": "a77858ad6062cc85a8859e0bf0ca088d9492392df9628b0d8b3873f3e0656ccf", "alt": "A binary tree drawn from the top down, with seven levels. The top level has one dot, and each dot has two children in the level below, so the levels have 1, 2, 4, 8, 16, 32 and 64 dots. At the left of each level is the number of vertices of the multigraphs at that level: 16, 13, 11, 9, 8, 7 and 6. At the right is the number of calls at that level. Below each of the 64 dots of the last level a short line goes down to the words: contract to 2 vertices."}</metadata>
+<!-- figure d15-mcut-recursion from figs/D15/d15-mcut-recursion.py, function draw; fig:mcut-recursion -->
+<metadata id="m3-figure">{"name": "d15-mcut-recursion", "source": "figs/D15/d15-mcut-recursion.py", "function": "draw", "labels": ["fig:mcut-recursion"], "sha256": "a77858ad6062cc85a8859e0bf0ca088d9492392df9628b0d8b3873f3e0656ccf", "alt": "A binary tree drawn from the top down, with seven levels. The top level has one dot, and each dot has two children in the level below, so the levels have 1, 2, 4, 8, 16, 32 and 64 dots. At the left of each level is the number of vertices of the multigraphs at that level: 16, 13, 11, 9, 8, 7 and 6. At the right is the number of calls at that level. Below each of the 64 dots of the last level a short line goes down to the words: contract to 2 vertices."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

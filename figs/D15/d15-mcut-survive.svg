@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.43pt" height="158.01pt" viewBox="0 0 295.43 158.01">
-<!-- figure d15-mcut-survive from figs/D15/d15-mcut-survive.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-mcut-survive", "source": "figs/D15/d15-mcut-survive.py", "function": "draw", "labels": [], "sha256": "afb9656f2bdcd69362030c2c72a771e8713deac41ee99f0f890bdfc47c0df9de", "alt": "A bar chart with eight pairs of bars, one pair for each contraction, labelled i = 10, 9, 8, 7, 6, 5, 4, 3 from left to right. The light bar of each pair is the factor 1 minus 2 over i; it falls from 0.8 at i = 10 to one third at i = 3. The dark bar is the product of the factors so far; it falls from 0.8 to 1/45, a bar so small that it almost sits on the axis, marked 1/45."}</metadata>
+<!-- figure d15-mcut-survive from figs/D15/d15-mcut-survive.py, function draw; fig:mcut-survive -->
+<metadata id="m3-figure">{"name": "d15-mcut-survive", "source": "figs/D15/d15-mcut-survive.py", "function": "draw", "labels": ["fig:mcut-survive"], "sha256": "afb9656f2bdcd69362030c2c72a771e8713deac41ee99f0f890bdfc47c0df9de", "alt": "A bar chart with eight pairs of bars, one pair for each contraction, labelled i = 10, 9, 8, 7, 6, 5, 4, 3 from left to right. The light bar of each pair is the factor 1 minus 2 over i; it falls from 0.8 at i = 10 to one third at i = 3. The dark bar is the product of the factors so far; it falls from 0.8 to 1/45, a bar so small that it almost sits on the axis, marked 1/45."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

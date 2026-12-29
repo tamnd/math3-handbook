@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.55pt" height="82.69pt" viewBox="0 0 230.55 82.69">
-<!-- figure d15-mcut-bridge from figs/D15/d15-mcut-bridge.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-mcut-bridge", "source": "figs/D15/d15-mcut-bridge.py", "function": "draw", "labels": [], "sha256": "1e825b416c30a420363b37f5e1298d63d5fa2e4a51a437e1a7e433a73cf671f4", "alt": "Two copies of K 4 side by side. Each is drawn as a triangle with a fourth vertex inside, joined to all three corners. The right corner of the left triangle and the left corner of the right triangle are joined by one thick colored edge, marked bridge."}</metadata>
+<!-- figure d15-mcut-bridge from figs/D15/d15-mcut-bridge.py, function draw; fig:mcut-bridge -->
+<metadata id="m3-figure">{"name": "d15-mcut-bridge", "source": "figs/D15/d15-mcut-bridge.py", "function": "draw", "labels": ["fig:mcut-bridge"], "sha256": "1e825b416c30a420363b37f5e1298d63d5fa2e4a51a437e1a7e433a73cf671f4", "alt": "Two copies of K 4 side by side. Each is drawn as a triangle with a fourth vertex inside, joined to all three corners. The right corner of the left triangle and the left corner of the right triangle are joined by one thick colored edge, marked bridge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

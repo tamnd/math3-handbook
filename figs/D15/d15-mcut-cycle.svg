@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325pt" height="186.62pt" viewBox="0 0 325 186.62">
-<!-- figure d15-mcut-cycle from figs/D15/d15-mcut-cycle.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-mcut-cycle", "source": "figs/D15/d15-mcut-cycle.py", "function": "draw", "labels": [], "sha256": "086cacb37ea28d2ee7e71fe28bb5a14ba9d6298884ac28ca676d9a56f1f150b0", "alt": "Fifteen small hexagons in three rows of five. Each is the cycle on six vertices, and in each two of its six edges are thick and colored; the fifteen hexagons show the fifteen ways to choose the two edges. The two colored edges cut the hexagon into two paths: the vertices of one path are filled dots and those of the other are hollow dots."}</metadata>
+<!-- figure d15-mcut-cycle from figs/D15/d15-mcut-cycle.py, function draw; fig:mcut-cycle -->
+<metadata id="m3-figure">{"name": "d15-mcut-cycle", "source": "figs/D15/d15-mcut-cycle.py", "function": "draw", "labels": ["fig:mcut-cycle"], "sha256": "086cacb37ea28d2ee7e71fe28bb5a14ba9d6298884ac28ca676d9a56f1f150b0", "alt": "Fifteen small hexagons in three rows of five. Each is the cycle on six vertices, and in each two of its six edges are thick and colored; the fifteen hexagons show the fifteen ways to choose the two edges. The two colored edges cut the hexagon into two paths: the vertices of one path are filled dots and those of the other are hollow dots."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.33 32 L 32 32 L 32 59 L 0.33 59 Z M 0.33 32 "/>
