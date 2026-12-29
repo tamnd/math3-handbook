@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.52pt" height="172.17pt" viewBox="0 0 229.52 172.17">
-<!-- figure f12-eucl-anthyphairesis from figs/F12/f12-eucl-anthyphairesis.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-eucl-anthyphairesis", "source": "figs/F12/f12-eucl-anthyphairesis.py", "function": "draw", "labels": [], "sha256": "29741299ff14e46132557eec00d22e44623c07c766df8cf6de2c7d6b2bd10d25", "alt": "A rectangle of width the square root of 2 and height 1, cut into squares. One square of side 1 fills the left part. The rest, a strip of width the square root of 2 minus 1, holds two squares of that side one above the other. The small rest holds two smaller squares, and the next rest two smaller still. Each square carries the step number, and a small rectangle is left over."}</metadata>
+<!-- figure f12-eucl-anthyphairesis from figs/F12/f12-eucl-anthyphairesis.py, function draw; fig:eucl-anthyphairesis -->
+<metadata id="m3-figure">{"name": "f12-eucl-anthyphairesis", "source": "figs/F12/f12-eucl-anthyphairesis.py", "function": "draw", "labels": ["fig:eucl-anthyphairesis"], "sha256": "29741299ff14e46132557eec00d22e44623c07c766df8cf6de2c7d6b2bd10d25", "alt": "A rectangle of width the square root of 2 and height 1, cut into squares. One square of side 1 fills the left part. The rest, a strip of width the square root of 2 minus 1, holds two squares of that side one above the other. The small rest holds two smaller squares, and the next rest two smaller still. Each square carries the step number, and a small rectangle is left over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
