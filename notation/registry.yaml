@@ -22765,6 +22765,7 @@ symbols:
   - latex: '\mathrm{PR}_i'
     meaning: 'propositional resizing from U_{i+1} to U_i'
     concept: propositional-resizing
+    volume: F11
   # F11 Homotopy Type Theory, Chapter 6
   - latex: '\mathrm{base}'
     meaning: 'the point constructor of the circle type'
