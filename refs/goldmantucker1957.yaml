@@ -1,0 +1,13 @@
+key: goldmantucker1957
+type: inproceedings
+authors: [A. J. Goldman, A. W. Tucker]
+title: Theory of linear programming
+booktitle: Linear Inequalities and Related Systems
+series: Annals of Mathematics Studies
+volume: 38
+publisher: Princeton University Press
+year: 1957
+pages: 53-98
+doi: 10.1515/9781400881987-005
+open: false
+note: Duality theory for linear programs, with the theorem that a feasible program with an optimum has a strictly complementary pair of optimal solutions. The year is that of the DOI record; the volume carries the date 1956.

@@ -7322,7 +7322,14 @@ Terms that the plan homes, by chapter.
 | 6 | descent sequence; descent path; first exit time; penalty method | dãy sinh bởi phương pháp giảm; đường giảm; thời điểm thoát đầu tiên; phương pháp phạt |
 | 6 | base point (of a normal cone or subgradient); horizontal normal; cusp | điểm cơ sở; pháp tuyến nằm ngang; điểm lùi |
 | 7 | strict complementarity; Hoffman's error bound; bit size of a linear program | tính bù chặt; chặn sai số Hoffman; độ dài bit của quy hoạch tuyến tính |
-| 7 | Hirsch conjecture; spindle; smoothed analysis | giả thuyết Hirsch; đa diện hình thoi; phân tích trơn hóa |
+| 7 | Hirsch conjecture; spindle; smoothed analysis | giả thuyết Hirsch; đa diện con thoi; phân tích trơn hóa |
+| 7 | walk (of edges); path; pivot; orthant | hành trình; đường đi; phép xoay; góc tọa độ không âm |
+| 7 | tight row; redundant, irredundant row; zero row | hàng chặt; hàng thừa, không thừa; hàng bằng không |
+| 7 | wedge (in the plane); wedge (construction); one-point suspension; tilt | miền góc; hình nêm; phép treo một điểm; phép nghiêng |
+| 7 | apex (of a spindle); apex (of a pyramid); prismatoid | đỉnh mút; đỉnh chóp; prismatoid, defined at the first use |
+| 7 | cut (of an ellipsoid); cut (by a half-space); improving neighbor; tie | nhát cắt; phép cắt; đỉnh kề tốt hơn; trường hợp hòa |
+| 7 | quasi-polynomial; 0/1 polytope; transportation polytope | tựa đa thức; đa diện lồi 0/1; đa diện vận tải |
+| 7 | shadow-vertex method; optimal partition; strictly complementary pair | phương pháp đơn hình đỉnh bóng; phân hoạch tối ưu; cặp bù chặt |
 | 8 | conic program; Lorentz cone; exponential cone; power cone | quy hoạch nón; nón Lorentz; nón mũ; nón lũy thừa |
 | 8 | conic representation; spectrahedron; spectrahedral shadow; linear matrix inequality | biểu diễn nón; phổ diện; bóng của phổ diện; bất đẳng thức ma trận tuyến tính |
 | 8 | S-lemma; robust linear program; symmetric cone; Euclidean Jordan algebra | S-bổ đề; quy hoạch tuyến tính bền vững; nón đối xứng; đại số Jordan Euclid |

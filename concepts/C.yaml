@@ -8228,3 +8228,64 @@
   home: C17/06-variational-analysis/07-vrnl-epi
   prerequisites: [epigraph, lower-semicontinuous-function, moreau-envelope]
   mathlib: none
+# C17 Convex Analysis, Chapter 7 Polyhedra and the complexity of linear programming
+- id: hirsch-conjecture
+  term:
+    en: Hirsch conjecture
+    vi: giả thuyết Hirsch
+  forms:
+    en: [Hirsch's conjecture]
+    vi: [giả thuyết của Hirsch]
+  home: C17/07-polyhedra-complexity/01-lpcx-opening
+  prerequisites: [polytope, facet, graph-distance]
+  mathlib: none
+- id: strict-complementarity
+  term:
+    en: strict complementarity
+    vi: tính bù chặt
+  forms:
+    en: [strictly complementary pair, strictly complementary pairs, strictly complementary]
+    vi: [cặp bù chặt, các cặp bù chặt]
+  home: C17/07-polyhedra-complexity/02-lpcx-faces
+  prerequisites: [linear-program, complementary-slackness, lp-duality-theorem]
+  mathlib: none
+- id: hoffman-bound
+  term:
+    en: Hoffman's error bound
+    vi: chặn sai số Hoffman
+  forms:
+    en: [Hoffman bound, Hoffman's bound]
+    vi: [chặn Hoffman]
+  home: C17/07-polyhedra-complexity/03-lpcx-hoffman
+  prerequisites: [polyhedron-convex, singular-value]
+  mathlib: none
+- id: bit-length-linear-program
+  term:
+    en: bit size of a linear program
+    vi: độ dài bit của quy hoạch tuyến tính
+  forms:
+    en: [bit size, bit length of a linear program]
+    vi: [độ dài bit]
+  home: C17/07-polyhedra-complexity/04-lpcx-bits
+  prerequisites: [linear-program, polynomial-time]
+  mathlib: none
+- id: spindle-polytope
+  term:
+    en: spindle
+    vi: đa diện con thoi
+  forms:
+    en: [spindles]
+    vi: [các đa diện con thoi]
+  home: C17/07-polyhedra-complexity/07-lpcx-spindles
+  prerequisites: [polytope, facet, hirsch-conjecture]
+  mathlib: none
+- id: smoothed-analysis
+  term:
+    en: smoothed analysis
+    vi: phân tích trơn hóa
+  forms:
+    en: [smoothed complexity]
+    vi: [độ phức tạp trơn hóa]
+  home: C17/07-polyhedra-complexity/08-lpcx-strongly-polynomial
+  prerequisites: [simplex-method, polynomial-time]
+  mathlib: none
