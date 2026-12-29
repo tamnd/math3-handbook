@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một đối tích thớ dán hai kiểu dọc theo một kiểu thứ ba. Đó là dạng cho các kiểu của trụ ánh xạ kép trong tô pô: lấy $B$ và $C$, và nối $f(a)$ với $g(a)$ bằng một đường cho mỗi $a : A$. Mục này phát biểu các quy tắc của nó, chứng minh tính chất phổ dụng của nó ở hai dạng, và chỉ ra rằng đối tích thớ chỉ phụ thuộc vào span, sai khác một tương đương. Phần cuối định nghĩa bộ đối cân bằng của hai ánh xạ như một đối tích thớ. Trước hết là hai công cụ về các kiểu Σ.
+Một đối tích thớ dán hai kiểu dọc theo một kiểu thứ ba. Đó là phiên bản trong lý thuyết kiểu của trụ ánh xạ kép trong tôpô: lấy $B$ và $C$, và nối $f(a)$ với $g(a)$ bằng một đường cho mỗi $a : A$. Mục này phát biểu các quy tắc của nó, chứng minh tính chất phổ dụng của nó ở hai dạng, và chỉ ra rằng đối tích thớ chỉ phụ thuộc vào span, sai khác một tương đương. Phần cuối định nghĩa bộ đối cân bằng của hai ánh xạ như một đối tích thớ. Trước hết là hai công cụ về các kiểu Σ.
 
 ## Hai công cụ về các kiểu Σ
 
@@ -28,7 +28,7 @@ Phần 2. Theo @prop:uafe-choice, kiểu này tương đương với $\prod_{e :
 Một *span* là một biểu đồ $B \xleftarrow{f} A \xrightarrow{g} C$ gồm các kiểu và các ánh xạ. Mục 1.7 đã viết nó với các chữ cái khác. Ở đây $A$ là kiểu mà ta dán dọc theo nó.
 
 ::: definition def:hits-pushout (Đối tích thớ) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
-Cho $A, B, C : \mathcal{U}_i$, $f : A \to B$ và $g : A \to C$. **Đối tích thớ đồng luân** (homotopy pushout) của span này là một kiểu $B \sqcup^A C$ của $\mathcal{U}_i$ với các quy tắc sau.
+Cho $A, B, C : \mathcal{U}_i$, $f : A \to B$ và $g : A \to C$. **Đối tích thớ đồng luân** của span này là một kiểu $B \sqcup^A C$ của $\mathcal{U}_i$ với các quy tắc sau.
 
 1. Các hàm tạo: các điểm $\mathrm{inl}(b)$ với $b : B$ và $\mathrm{inr}(c)$ với $c : C$, và một đường $\mathrm{glue}(a) : \mathrm{inl}(f(a)) = \mathrm{inr}(g(a))$ với mỗi $a : A$.
 2. Quy nạp: cho $P : B \sqcup^A C \to \mathcal{U}_j$ với một vũ trụ $\mathcal{U}_j$ bất kỳ. Cho $h : \prod_{b : B} P(\mathrm{inl}(b))$ và $k : \prod_{c : C} P(\mathrm{inr}(c))$, và cho $G(a) : h(f(a)) =^P_{\mathrm{glue}(a)} k(g(a))$ với mỗi $a : A$. Khi đó có một hàm $\mathrm{ind}_{\sqcup}(h, k, G) : \prod_{x : B \sqcup^A C} P(x)$.
@@ -37,7 +37,7 @@ Cho $A, B, C : \mathcal{U}_i$, $f : A \to B$ và $g : A \to C$. **Đối tích t
 
 Ta gọi gọn kiểu này là đối tích thớ. Khi cần chỉ rõ các ánh xạ, ta viết $B \sqcup^A_{f, g} C$. @fig:hits-pushout vẽ nó. Cũng như với đường tròn, họ hằng $P(x) := Y$ cho quy tắc về các ánh xạ đi vào $Y$. Một *đối nón* dưới span với đỉnh $Y$ là một phần tử của
 $$ \mathrm{cocone}(Y) := \sum_{h : B \to Y} \sum_{k : C \to Y} \prod_{a : A} \bigl(h(f(a)) = k(g(a))\bigr). $$
-Với mỗi đối nón $(h, k, G)$, có một ánh xạ $\mathrm{rec}_{\sqcup}(h, k, G) : B \sqcup^A C \to Y$ đưa $\mathrm{inl}(b)$ tới $h(b)$ và $\mathrm{inr}(c)$ tới $k(c)$ theo phán đoán, cùng với một đường $\beta'_{\sqcup}(a) : \mathrm{ap}_{\mathrm{rec}_{\sqcup}(h, k, G)}(\mathrm{glue}(a)) = G(a)$. Chứng minh là chứng minh của @lem:hits-circle-rec, với $c_{\mathrm{glue}(a)}$ thay cho $c_{\mathrm{loop}}$.
+Với mỗi đối nón $(h, k, G)$, có một ánh xạ $\mathrm{rec}_{\sqcup}(h, k, G) : B \sqcup^A C \to Y$ đưa $\mathrm{inl}(b)$ tới $h(b)$ và $\mathrm{inr}(c)$ tới $k(c)$ theo phán đoán, cùng với một đường $\beta'_{\sqcup}(a) : \mathrm{ap}_{\mathrm{rec}_{\sqcup}(h, k, G)}(\mathrm{glue}(a)) = G(a)$. Chứng minh giống như chứng minh của @lem:hits-circle-rec, với $c_{\mathrm{glue}(a)}$ thay cho $c_{\mathrm{loop}}$.
 
 ::: figure fig:hits-pushout {fig=f11-hits-pushout width=0.85}
 Đối tích thớ của $B \xleftarrow{f} A \xrightarrow{g} C$. Kiểu $B$ ở bên trái và kiểu $C$ ở bên phải. Với mỗi $a$ trong $A$, đường $\mathrm{glue}(a)$ đi từ $\mathrm{inl}(f(a))$ tới $\mathrm{inr}(g(a))$. Các đường này cùng nhau tạo thành một ống trên $A$, gắn hai kiểu với nhau.
@@ -109,7 +109,7 @@ Chứng minh này cho một tương đương, nhưng ta chỉ biết các giá t
 
 ## Bộ đối cân bằng
 
-Cho $f, g : E \to A$. Bộ đối cân bằng của chúng thêm vào $A$ một đường từ $f(e)$ tới $g(e)$ với mỗi $e : E$. Nó là một đối tích thớ. Gọi $[f, g] : E + E \to A$ là ánh xạ với $[f, g](\mathrm{inl}(e)) := f(e)$ và $[f, g](\mathrm{inr}(e)) := g(e)$, và gọi $\nabla : E + E \to E$ là ánh xạ gập (fold map), với $\nabla(\mathrm{inl}(e)) := e$ và $\nabla(\mathrm{inr}(e)) := e$.
+Cho $f, g : E \to A$. Bộ đối cân bằng của chúng thêm vào $A$ một đường từ $f(e)$ tới $g(e)$ với mỗi $e : E$. Nó là một đối tích thớ. Gọi $[f, g] : E + E \to A$ là ánh xạ với $[f, g](\mathrm{inl}(e)) := f(e)$ và $[f, g](\mathrm{inr}(e)) := g(e)$, và gọi $\nabla : E + E \to E$ là ánh xạ gập, với $\nabla(\mathrm{inl}(e)) := e$ và $\nabla(\mathrm{inr}(e)) := e$.
 
 ::: definition def:hits-coequalizer (Bộ đối cân bằng) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
 Bộ đối cân bằng của $f, g : E \to A$ là đối tích thớ của span

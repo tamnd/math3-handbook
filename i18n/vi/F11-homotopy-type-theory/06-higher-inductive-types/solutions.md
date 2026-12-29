@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:hits-joins
 1. Các điểm là $\mathrm{inl}(0_{\mathbf{2}})$, $\mathrm{inl}(1_{\mathbf{2}})$, $\mathrm{inr}(0_{\mathbf{2}})$ và $\mathrm{inr}(1_{\mathbf{2}})$. Bốn đường là $\mathrm{glue}(i, j) : \mathrm{inl}(i) = \mathrm{inr}(j)$. Đồ thị là một hình vuông: mỗi đỉnh $\mathrm{inl}$ được nối với cả hai đỉnh $\mathrm{inr}$.
 2. Đó là $\sum_{h : A \to Y} \sum_{k : B \to Y} \prod_{z : \mathbf{1}} (h(a_0) = k(b_0))$. Ở đây $h(f(z)) \equiv h(a_0)$, vì $f$ là ánh xạ hằng $\lambda z.\, a_0$.
-3. Các điểm là $\mathrm{inl}(\star)$ và $\mathrm{inr}(a)$ với $a : A$. Các đường là $\mathrm{glue}(a) : \mathrm{inl}(\star) = \mathrm{inr}(a)$. Đây là một hình nón trên $A$, và mỗi điểm được nối với đỉnh nón. Kiểu này co rút được, theo @exr:hits-cofiber-unit.
+3. Các điểm là $\mathrm{inl}(\star)$ và $\mathrm{inr}(a)$ với $a : A$. Các đường là $\mathrm{glue}(a) : \mathrm{inl}(\star) = \mathrm{inr}(a)$. Đây là một nón trên $A$, và mỗi điểm được nối với đỉnh nón. Kiểu này co rút được, theo @exr:hits-cofiber-unit.
 :::
 
 ::: answer chk:hits-yoneda
@@ -90,7 +90,7 @@ Bây giờ áp dụng @lem:hits-yoneda với $X' := B$ và $e_Y := \rho_Y$. Tín
 :::
 
 ::: solution exr:hits-join-small
-Phép nối $A * \mathbf{0}$ là đối tích thớ của $A \leftarrow A \times \mathbf{0} \rightarrow \mathbf{0}$. Định nghĩa $\varphi : A * \mathbf{0} \to A$ nhờ đệ quy, với $\mathrm{inl}(a) \mapsto a$. Các giá trị trên $\mathrm{inr}(z)$ và các đường trên $\mathrm{glue}(a, z)$ có được từ hàm khử của $\mathbf{0}$ tại $z$. Đặt $\psi := \mathrm{inl} : A \to A * \mathbf{0}$. Khi đó $\varphi(\psi(a)) \equiv a$. Với $\psi(\varphi(x)) = x$, ta dùng quy nạp trên phép nối: $\mathrm{refl}$ trên $\mathrm{inl}(a)$, và hàm khử của $\mathbf{0}$ trên $\mathrm{inr}(z)$ và ở phía trên $\mathrm{glue}(a, z)$. Vậy $A * \mathbf{0} \simeq A$.
+Phép nối $A * \mathbf{0}$ là đối tích thớ của $A \leftarrow A \times \mathbf{0} \rightarrow \mathbf{0}$. Định nghĩa $\varphi : A * \mathbf{0} \to A$ nhờ đệ quy, với $\mathrm{inl}(a) \mapsto a$. Các giá trị trên $\mathrm{inr}(z)$ và các đường nằm trên $\mathrm{glue}(a, z)$ có được từ hàm khử của $\mathbf{0}$ tại $z$. Đặt $\psi := \mathrm{inl} : A \to A * \mathbf{0}$. Khi đó $\varphi(\psi(a)) \equiv a$. Với $\psi(\varphi(x)) = x$, ta dùng quy nạp trên phép nối: $\mathrm{refl}$ trên $\mathrm{inl}(a)$, và hàm khử của $\mathbf{0}$ trên $\mathrm{inr}(z)$ và ở phía trên $\mathrm{glue}(a, z)$. Vậy $A * \mathbf{0} \simeq A$.
 
 Phép nối $A * \mathbf{1}$ có tâm $\mathrm{inr}(\star)$. Ta dựng $K : \prod_x (\mathrm{inr}(\star) = x)$ nhờ quy nạp. Đặt $K(\mathrm{inl}(a)) := \mathrm{glue}(a, \star)^{-1}$, và $K(\mathrm{inr}(u)) := \mathrm{refl}$ nhờ quy nạp theo $u : \mathbf{1}$. Ở phía trên $\mathrm{glue}(a, u)$, ta dùng quy nạp theo $u$, và ta cần
 $$ \mathrm{transport}^{x \mapsto \mathrm{inr}(\star) = x}(\mathrm{glue}(a, \star), \mathrm{glue}(a, \star)^{-1}) = \mathrm{refl}. $$
@@ -115,7 +115,7 @@ Khi đó $\nu(\mu(h, k, G, h_0)) \equiv (h, k, h_0 \bullet (G^{-1} \bullet h_0)^
 1. Kiểu $I$ là đối tích thớ của $\mathbf{1} \leftarrow \mathbf{1} \rightarrow \mathbf{1}$, tức là $\Sigma \mathbf{1}$ theo @def:hits-suspension, với $0 \equiv \mathrm{N}$, $1 \equiv \mathrm{S}$ và $\mathrm{seg} \equiv \mathrm{merid}(\star)$. Nó co rút được theo @exr:hits-suspension-small.
 2. Với $x : A$, đặt $k_x := \mathrm{rec}_{\sqcup}(\lambda u.\, f(x), \lambda u.\, g(x), \lambda u.\, H(x)) : I \to B$. Các quy tắc trên các điểm cho $k_x(0) \equiv f(x)$ và $k_x(1) \equiv g(x)$. Đặt $k(i) := \lambda x.\, k_x(i)$, một ánh xạ $I \to (A \to B)$. Khi đó $k(0) \equiv \lambda x.\, f(x) \equiv f$ theo quy tắc η, và $k(1) \equiv g$. Vậy $\mathrm{ap}_k(\mathrm{seg})$ là một đường $f = g$. Phép dựng chỉ dùng các quy tắc của $I$, nên nó không cần tính ngoại diên của hàm và không cần tính đơn trị.
 
-Ảnh của đường này dưới $\mathrm{happly}$ là $H$. Thật vậy, $\mathrm{happly}(q)(x) = \mathrm{ap}_{\lambda h.\, h(x)}(q)$ nhờ quy nạp đường theo $q$. Phần 3 của @prop:pths-ap-laws cho $\mathrm{ap}_{\lambda h.\, h(x)}(\mathrm{ap}_k(\mathrm{seg})) = \mathrm{ap}_{k_x}(\mathrm{seg})$, vì hợp thành của $k$ và $\lambda h.\, h(x)$ là $k_x$ theo các phán đoán. Khi đó $\beta'_{\sqcup}(\star)$ cho $H(x)$.
+Ảnh của đường này qua $\mathrm{happly}$ là $H$. Thật vậy, $\mathrm{happly}(q)(x) = \mathrm{ap}_{\lambda h.\, h(x)}(q)$ nhờ quy nạp đường theo $q$. Phần 3 của @prop:pths-ap-laws cho $\mathrm{ap}_{\lambda h.\, h(x)}(\mathrm{ap}_k(\mathrm{seg})) = \mathrm{ap}_{k_x}(\mathrm{seg})$, vì hợp thành của $k$ và $\lambda h.\, h(x)$ là $k_x$ theo các phán đoán. Khi đó $\beta'_{\sqcup}(\star)$ cho $H(x)$.
 :::
 
 ::: solution exr:hits-pushout-cobase
@@ -302,7 +302,7 @@ Gọi $a_k$, $b_k$ và $c_k$ là số các $k$-ô của $A$, $B$ và $C$. Trụ 
 $$ \chi(B \sqcup^A C) = \sum_k (-1)^k (b_k + c_k + a_{k-1}) = \chi(B) + \chi(C) - \chi(A). $$
 Với $\Sigma A$, lấy $B := C := \mathbf{1}$: khi đó $\chi(\Sigma A) = 2 - \chi(A)$. Tích của hai ô có số chiều $i$ và $j$ là một ô có số chiều $i + j$, nên $\chi(A \times B) = \chi(A) \chi(B)$. Phép nối là đối tích thớ của $A \leftarrow A \times B \rightarrow B$, nên
 $$ \chi(A * B) = \chi(A) + \chi(B) - \chi(A) \chi(B). $$
-Với các mặt cầu, $\chi(S^n) = 1 + (-1)^n$, và $2 - \chi(S^n) = 1 - (-1)^n = \chi(S^{n+1})$. Ngoài ra, $\chi(S^1 * S^1) = 0 = \chi(S^3)$. Phép kiểm thử kiểm tra cả hai công thức trên một số phức. Các công thức này nói về các phức tế bào hữu hạn. Chúng không chứng minh định lý nào của lý thuyết kiểu.
+Với các mặt cầu, $\chi(S^n) = 1 + (-1)^n$, và $2 - \chi(S^n) = 1 - (-1)^n = \chi(S^{n+1})$. Ngoài ra, $\chi(S^1 * S^1) = 0 = \chi(S^3)$. Phép kiểm thử kiểm tra cả hai công thức trên một vài phức tế bào. Các công thức này nói về các phức tế bào hữu hạn. Chúng không chứng minh định lý nào của lý thuyết kiểu.
 
 ```go file=examples/F11/pushouts/pushouts_test.go region=euler
 // Exercise exr:hits-euler: chi of a homotopy pushout, of a suspension and of a join.
@@ -347,7 +347,7 @@ Còn lại ba điều phải kiểm tra, và mỗi điều lặp lại một bư
 
 Để cho một đường giữa hai bộ của $D(Y)$ có cùng ba ánh xạ, chỉ cần đưa ra các đồng luân $H : p \sim p'$, $K : q \sim q'$, $M : r \sim r'$ và các đường
 $$ \theta(a, b, c) \bullet M(a, c) = \mathrm{hc}(H(a, b), K(b, c)) \bullet \theta'(a, b, c). $$
-Lý do như sau. Sau phép curry hóa (phần 4 của @cor:uafe-universal-dependent), phần 2 của @lem:hits-contract-base với $E := A \times B$ cho thấy kiểu của các cặp $(p', H)$ co rút được. Cũng như vậy, các cặp $(q', K)$ và các cặp $(r', M)$ tạo thành các kiểu co rút được. Vậy quy nạp theo các cặp này, như trong chứng minh của @prop:hits-pushout-equivalence, đưa khẳng định về trường hợp mà $H$, $K$ và $M$ là hằng tại $\mathrm{refl}$. Ở đó, các đường là $\theta(a, b, c) = \mathrm{refl} \bullet \theta'(a, b, c)$. Cùng với $\mathrm{lu}$ và tính ngoại diên của hàm, chúng cho $\theta = \theta'$, và do đó cho một đường giữa các bộ.
+Lý do như sau. Sau phép currying (phần 4 của @cor:uafe-universal-dependent), phần 2 của @lem:hits-contract-base với $E := A \times B$ cho thấy kiểu của các cặp $(p', H)$ co rút được. Cũng như vậy, các cặp $(q', K)$ và các cặp $(r', M)$ tạo thành các kiểu co rút được. Vậy quy nạp theo các cặp này, như trong chứng minh của @prop:hits-pushout-equivalence, đưa khẳng định về trường hợp mà $H$, $K$ và $M$ là hằng tại $\mathrm{refl}$. Ở đó, các đường là $\theta(a, b, c) = \mathrm{refl} \bullet \theta'(a, b, c)$. Cùng với $\mathrm{lu}$ và tính ngoại diên của hàm, chúng cho $\theta = \theta'$, và do đó cho một đường giữa các bộ.
 
 Thứ nhất, $D(t' \circ t)(d) = D(t')(D(t)(d))$. Ba ánh xạ trùng nhau theo quy tắc tính. Lấy $H := \lambda \circ p$, $K := \lambda \circ q$ và $M := \lambda \circ r$, với $t_1 := t$ và $t_2 := t'$. Hình vuông tại $a, b, c$ chỉ liên quan tới các đường $p(a, b)$, $q(b, c)$, $r(a, c)$ và $\theta(a, b, c)$, nên ta chứng minh nó cho mọi đường có các kiểu này. Quy nạp đường có gốc theo $\theta(a, b, c)$, với $r(a, c)$ tự do, cho $r(a, c) \equiv p(a, b) \bullet q(b, c)$ và $\theta(a, b, c) \equiv \mathrm{refl}$. Khi đó quy nạp đường có gốc theo $q(b, c)$ rồi theo $p(a, b)$, mỗi lần với đầu mút tự do, đưa cả hai vế về $\mathrm{refl}$. Như trong bước 2, điều này cho các điều kiện của @cor:hits-yoneda-data.
 
@@ -429,7 +429,7 @@ theorem allEq : ∀ p q : Quot r, p = q := by
 
 Lời giải này đã được kiểm tra bằng Lean 4.36.0 trên máy kiểm thử của chúng tôi.
 
-Quan hệ `r` liên hệ điểm bên trái với điểm bên phải một lần cho mỗi `b : Bool`, giống như span $\mathbf{1} \leftarrow \mathbf{2} \rightarrow \mathbf{1}$ dán một lần cho mỗi phần tử của $\mathbf{2}$. Trong Lean, `Quot.sound` cho một đẳng thức giữa hai lớp, và một đẳng thức là một mệnh đề. Vậy hai phép dán cho cùng một đẳng thức, và thương có đúng một phần tử. Trong lý thuyết kiểu, hai phép dán là các đường $\mathrm{glue}(0_{\mathbf{2}})$ và $\mathrm{glue}(1_{\mathbf{2}})$ của @ex:hits-two-poles. Vòng do chúng tạo thành là ảnh của $\mathrm{loop}$ dưới @thm:hits-circle-suspension, và @prop:hits-loop-nontrivial cho thấy vòng này không phải là $\mathrm{refl}$. Chương trình cho cùng sự tương phản đó: đối tích thớ của các tập hợp có một phần tử, còn đối tích thớ đồng luân có các số Betti $1, 1$.
+Quan hệ `r` liên hệ điểm bên trái với điểm bên phải một lần cho mỗi `b : Bool`, giống như span $\mathbf{1} \leftarrow \mathbf{2} \rightarrow \mathbf{1}$ dán một lần cho mỗi phần tử của $\mathbf{2}$. Trong Lean, `Quot.sound` cho một đẳng thức giữa hai lớp, và một đẳng thức là một mệnh đề. Vậy hai phép dán cho cùng một đẳng thức, và thương có đúng một phần tử. Trong lý thuyết kiểu, hai phép dán là các đường $\mathrm{glue}(0_{\mathbf{2}})$ và $\mathrm{glue}(1_{\mathbf{2}})$ của @ex:hits-two-poles. Vòng do chúng tạo thành là ảnh của $\mathrm{loop}$ qua @thm:hits-circle-suspension, và @prop:hits-loop-nontrivial cho thấy vòng này không phải là $\mathrm{refl}$. Chương trình cho cùng sự tương phản đó: đối tích thớ của các tập hợp có một phần tử, còn đối tích thớ đồng luân có các số Betti $1, 1$.
 
 ```go file=examples/F11/pushouts/pushouts.go region=sets
 // SetPushout returns the number of elements of the pushout of the finite sets {0..nb-1} <-f- {0..na-1} -g-> {0..nc-1},

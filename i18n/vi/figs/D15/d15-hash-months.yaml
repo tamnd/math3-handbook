@@ -1,0 +1,15 @@
+# The labels of figs/D15/d15-hash-months.py in Vietnamese. The rule adds the letters of the English names, so they stay.
+'jan': 'jan'
+'feb': 'feb'
+'mar': 'mar'
+'apr': 'apr'
+'may': 'may'
+'jun': 'jun'
+'jul': 'jul'
+'aug': 'aug'
+'sep': 'sep'
+'oct': 'oct'
+'nov': 'nov'
+'dec': 'dec'
+alt:
+  d15-hash-months: "Một hàng gồm 13 ô vuông, đánh số từ 0 đến 12 từ trái sang phải. Phía trên mỗi ô là ba chữ cái đầu của tên tiếng Anh của các tháng mà quy tắc đặt vào đó. Ô 0 chứa tháng Năm và tháng Mười, ô 3 chứa tháng Bảy, tháng Mười một và tháng Mười hai, ô 4 chứa tháng Ba và tháng Tư, ô 5 chứa tháng Hai, ô 11 chứa tháng Sáu và tháng Tám, và ô 12 chứa tháng Một và tháng Chín. Bảy ô còn lại rỗng và để trắng; sáu ô được dùng thì tô màu."
