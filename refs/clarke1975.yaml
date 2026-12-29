@@ -1,0 +1,11 @@
+key: clarke1975
+type: article
+authors: [Frank H. Clarke]
+title: Generalized gradients and applications
+journal: Transactions of the American Mathematical Society
+volume: 205
+year: 1975
+pages: 247-262
+doi: 10.1090/S0002-9947-1975-0367131-6
+open: false
+note: The first printed account of the generalized gradient of a locally Lipschitz function, which is now called the Clarke subdifferential.
