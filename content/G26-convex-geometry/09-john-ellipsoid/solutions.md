@@ -51,6 +51,7 @@ title: Solutions
 1. With $q_1 = (0, 0, 1)$, $q_2 = (1, 0, 1)$, $q_3 = (0, 1, 1)$ and $\alpha_i = 1/3$,
 $$ X = \frac{1}{3} \begin{pmatrix} 1 & 0 & 1 \\ 0 & 1 & 1 \\ 1 & 1 & 3 \end{pmatrix} , \qquad c = \Big( \frac{1}{3}, \frac{1}{3} \Big) , \qquad S = \frac{1}{9} \begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix} . $$
 Both determinants are $1/27$. Since $S^{-1} = 3 \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, @eq:jhne-lifted gives $\rho_i = 1 + 2 = 3$ for each corner. So $\rho = 3 = n + 1$.
+
 2. For the corners $(\pm 1, \pm 1)$ with equal weights, $c = 0$ and $S = \frac{1}{4} \sum_i p_i p_i^T = I$. So $\rho_i = 1 + |p_i|^2 = 3 = n + 1$ for all $i$, and the test $\rho \le (1 + \varepsilon)(n + 1)$ holds at once. Each square is an affine image of this one, and an affine map changes no $\rho_i$.
 3. The $n + 1$ vectors $q_i$ span $\mathbb{R}^{n+1}$, so the matrix $Q$ with the columns $q_i$ is invertible. Then $X = Q \operatorname{diag}(\alpha) Q^T$ and $X^{-1} = Q^{-T} \operatorname{diag}(1/\alpha) Q^{-1}$. Since $Q^{-1} q_i = e_i$, we get $\rho_i = 1/\alpha_i$. At the start $\alpha_i = 1/(n + 1)$, so all $\rho_i = n + 1$, and the method stops at once.
 :::
@@ -70,8 +71,9 @@ For $m \ge 3$ also $\omega^2 \ne 1$, so $\sum_k \omega^{2k} = 0$, and the sums o
 :::
 
 ::: solution exr:jhne-trace
+
 1. The image of $\sum_i c_i u_i u_i^T = I$ lies in the span of the $u_i$, so the $u_i$ span $\mathbb{R}^n$ and $m \ge n$. If $m = n$, the $u_i$ are a basis, and $\sum_i c_i u_i = 0$ with all $c_i > 0$ is impossible. So $m \ge n + 1$.
-2. Section 9.3 shows $\sum_i c_i = n$ and $c_j \le 1$ from the second identity alone. For $m = n$ this forces all $c_i = 1$. Then $1 = \sum_i \langle u_j, u_i \rangle^2 = 1 + \sum_{i \ne j} \langle u_j, u_i \rangle^2$, so $\langle u_j, u_i \rangle = 0$ for $i \ne j$, and the $u_i$ are orthonormal.
+2. Section 9.3 shows $\sum_i c_i = n$ and $c_j \le 1$ from the second identity only. For $m = n$ this forces all $c_i = 1$. Then $1 = \sum_i \langle u_j, u_i \rangle^2 = 1 + \sum_{i \ne j} \langle u_j, u_i \rangle^2$, so $\langle u_j, u_i \rangle = 0$ for $i \ne j$, and the $u_i$ are orthonormal.
 3. Let $w_i = \sqrt{c_i} (u_i, 1/\sqrt{n}) \in \mathbb{R}^{n+1}$, and let $W$ be the matrix with the columns $w_1, \dots, w_{n+1}$. Then
 $$ W W^T = \sum_i w_i w_i^T = \begin{pmatrix} \sum_i c_i u_i u_i^T & \sum_i c_i u_i / \sqrt{n} \\ \sum_i c_i u_i^T / \sqrt{n} & \sum_i c_i / n \end{pmatrix} = I . $$
 So the square matrix $W$ is orthogonal, and also $W^T W = I$, that is $\langle w_i, w_j \rangle = \delta_{ij}$. For $i = j$ this gives $c_i (1 + 1/n) = 1$, so $c_i = n/(n + 1)$. For $i \ne j$ it gives $\sqrt{c_i c_j} (\langle u_i, u_j \rangle + 1/n) = 0$, so $\langle u_i, u_j \rangle = -1/n$.
@@ -126,7 +128,29 @@ On the other side, the corners $\pm p$ and $\pm q$ of $TK$ lie in $\lambda B$. T
 ::: solution exr:jhne-lean-cube
 On paper this is the example of the cube in Section 9.3. In Lean the vector $e_i$ is `Pi.single i 1`, and $u u^T$ is `Matrix.vecMulVec u u`. The code below runs on our test machine with Mathlib.
 
-LEANCODE
+```lean
+import Mathlib
+
+open Matrix
+
+theorem cube_decomposition (n : ℕ) :
+    (∑ i : Fin n, (1 / 2 : ℝ) • (vecMulVec (Pi.single i 1) (Pi.single i 1) +
+      vecMulVec (-(Pi.single i 1 : Fin n → ℝ)) (-(Pi.single i 1)))
+        : Matrix (Fin n) (Fin n) ℝ) = 1 ∧
+    (∑ i : Fin n, (1 / 2 : ℝ) • ((Pi.single i 1 : Fin n → ℝ) + -(Pi.single i 1))) = 0 := by
+  constructor
+  · ext j k
+    simp only [Matrix.sum_apply, Matrix.smul_apply, Matrix.add_apply, vecMulVec_apply,
+      Pi.neg_apply, neg_mul_neg, smul_eq_mul]
+    rw [Finset.sum_eq_single j]
+    · by_cases h : j = k
+      · subst h; norm_num
+      · simp [h, Matrix.one_apply_ne h]
+    · intro b _ hb
+      simp [Pi.single_apply, Ne.symm hb]
+    · simp
+  · simp
+```
 :::
 
 ::: solution exr:jhne-holder
@@ -152,6 +176,7 @@ The cross-polytope $P$ of Section 9.3 is $\sqrt{n} C$ and has $\mathcal{E}_P = B
 :::
 
 ::: solution exr:jhne-few-points
+
 1. By @thm:jhne-john there are weights $a_j, b_j \ge 0$ on the contact points $u_j$ and $-u_j$ with $\sum_j (a_j + b_j) u_j u_j^T = I$. Let $c_j = a_j + b_j$. If some $c_j = 0$, the sum has fewer than $n$ terms and rank less than $n$, which is false. So $\sum_{j=1}^n c_j u_j u_j^T = I$ with all $c_j > 0$, and part 2 of @exr:jhne-trace shows that the $u_j$ are orthonormal. By @lem:jhne-contact, $|\langle x, u_j \rangle| \le 1$ for $x \in K$ and all $j$, that is $U^T x \in [-1, 1]^n$. So $K \subseteq U[-1, 1]^n$.
 2. By @exr:jhne-polygon the hexagon has the six contact points $u_k$ at the angles $k\pi/3$, so it has three pairs $\pm u_0$, $\pm u_1$, $\pm u_2$. A decomposition with two pairs uses at most two directions. As in part 1 the weights of each pair add to $c_j > 0$, so $c_j u_j u_j^T + c_l u_l u_l^T = I$, and the same argument shows $\langle u_j, u_l \rangle = 0$. But any two of $u_0, u_1, u_2$ make the angle $\pi/3$ or $2\pi/3$. So two pairs are not enough, and a decomposition needs all three.
 :::
@@ -165,6 +190,7 @@ Let $K = -K$. If $rB \subseteq K \subseteq RB$, then $R^{-1} B \subseteq K^\circ
 :::
 
 ::: solution exr:jhne-gaussian-equality
+
 1. The trace of $\sum_i c_i u_i u_i^T = I$ gives $\sum_i c_i = n$. By @thm:cvar-linear and @prop:cvar-gaussian, $\int_{\mathbb{R}} e^{-\lambda t^2} \, dt = \sqrt{\pi/\lambda}$, and so the right side is $(\pi/\lambda)^{n/2}$. Since $\sum_i c_i \langle x, u_i \rangle^2 = |x|^2$, the left side is $\int e^{-\lambda |x|^2} \, dx = (\pi/\lambda)^{n/2}$ too.
 2. Each $f_i$ has the integral $1$, so the right side is $1$. Let $z_0 = \sum_i c_i a_i u_i$. Since $\sum_i c_i \langle x, u_i \rangle u_i = x$,
 $$ \sum_i c_i (\langle x, u_i \rangle - a_i)^2 = |x|^2 - 2 \langle x, z_0 \rangle + \sum_i c_i a_i^2 = |x - z_0|^2 + D , $$
@@ -189,9 +215,11 @@ Let $u_i$ and $c_i$ be a John decomposition with contact points of $K$, given by
 1. Suppose that an open arc of length $2a > 2\pi/3$ misses all $u_i$. After a rotation its middle point is $-e_1$. Then each $u_i = (\cos \theta_i, \sin \theta_i)$ has $|\theta_i - \pi| \ge a$, so $x_i = \cos \theta_i \ge -\cos a$. Let $q(x) = (x + \cos a)(1 - x)$, which is $\ge 0$ on $[-\cos a, 1]$. The identities give $\sum_i c_i x_i = 0$ and $\sum_i c_i x_i^2 = \langle e_1, e_1 \rangle = 1$. Hence
 $$ 0 \le \sum_i c_i q(x_i) = (1 - \cos a) \sum_i c_i x_i - \sum_i c_i x_i^2 + \cos a \sum_i c_i = 2 \cos a - 1 . $$
 But $a > \pi/3$ gives $\cos a < 1/2$, which is a contradiction.
+
 2. Order the distinct points $u_1, \dots, u_m$ by their angles, and let $\varphi_1, \dots, \varphi_m > 0$ be the gaps between neighbours, with the sum $2\pi$. By part 1, each $\varphi_j \le 2\pi/3$. By @lem:jhne-contact, $K \subseteq Q = \{ x : \langle x, u_i \rangle \le 1 \text{ for all } i \}$. Since all gaps are less than $\pi$, $Q$ is the polygon whose edges touch $B$ at the $u_j$. The segments from $0$ to the $u_j$ and to the corners cut $Q$ into $m$ kites. The kite at a gap $\varphi$ consists of two right triangles with the legs $1$ and $\tan(\varphi/2)$, so its area is $\tan(\varphi/2)$. The function $\tan(\varphi/2)$ is strictly convex on $[0, \pi)$, so it lies below its chord on $[0, 2\pi/3]$: $\tan(\varphi/2) \le \frac{3\sqrt{3}}{2\pi} \varphi$, with equality only at the two ends. Hence
 $$ \operatorname{vol}(K) \le \operatorname{vol}(Q) = \sum_j \tan \frac{\varphi_j}{2} \le \frac{3\sqrt{3}}{2\pi} \sum_j \varphi_j = 3\sqrt{3} . $$
 If $\operatorname{vol}(K) = 3\sqrt{3}$, then all gaps equal $2\pi/3$, so $m = 3$, and $Q$ is a regular triangle around $B$, a rotation $RP$. Also $\operatorname{vol}(Q \setminus K) = 0$. If a point $x \in Q$ were not in $K$, a disc around $x$ would miss the closed set $K$ and meet the interior of $Q$ in an open set of positive area. So $K = Q = RP$. Conversely, $\operatorname{vol}(P) = 3\sqrt{3}$ by @eq:jhne-simplex-volume.
+
 3. Suppose that the claim fails for some $\varepsilon > 0$. Then there are bodies $K_j$ with $\mathcal{E}_{K_j} = B$, $\operatorname{vol}(K_j) \to 3\sqrt{3}$, and $d_H(K_j, RP) > \varepsilon$ for all rotations $R$. By @thm:jhne-bounds, $K_j \subseteq 2B$. By @thm:cbod-blaschke a subsequence converges to a convex body $K$, and by @prop:cbod-volume, $\operatorname{vol}(K) = 3\sqrt{3}$. Each point of $B$ lies in all $K_j$, so $B \subseteq K$.
 
 We show that $\mathcal{E}_K = B$. Suppose that an ellipsoid $E' \subseteq K$ has $\operatorname{vol}(E') > \pi$. Shrink it a little toward its center to an ellipsoid $E''$ with $\operatorname{vol}(E'') > \pi$ and $E'' + rB \subseteq E'$ for some $r > 0$. Take $j$ with $d_H(K_j, K) < r$. If a point $x \in E''$ were not in $K_j$, @thm:cvxh-separation would give a unit vector $u$ with $\langle x, u \rangle > h_{K_j}(u)$. Then $x + ru \in K$ gives $h_K(u) \ge \langle x, u \rangle + r > h_{K_j}(u) + r$. This contradicts @prop:cbod-metric. So $E'' \subseteq K_j$, which contradicts $\mathcal{E}_{K_j} = B$. Hence no ellipsoid in $K$ is larger than $B$, and by uniqueness $\mathcal{E}_K = B$.

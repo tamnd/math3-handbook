@@ -54,8 +54,6 @@ which is positive for small $t > 0$. Then $\lambda \mathcal{E}_t$ is an ellipsoi
 *Step 4.* The points $\varphi(u)$ lie in the affine hyperplane $\operatorname{tr} G = 1$ of $W$, of dimension $n(n + 3)/2 - 1$. By @thm:cvxh-caratheodory, $(I/n, 0)$ is a convex combination of at most $n(n + 3)/2$ points of $\varphi(C)$. If $K = -K$, then $C = -C$. The matrices $u u^T$ with $u \in C$ lie in the affine hyperplane $\operatorname{tr} G = 1$ of the symmetric matrices, of dimension $n(n + 1)/2 - 1$, and $I/n$ is in their hull. So $I = \sum_j c_j u_j u_j^T$ with at most $n(n + 1)/2$ points $u_j \in C$. The points $\pm u_j$ with the weights $c_j/2$ satisfy both identities of @eq:jhne-decomposition.
 :::
 
-Step 1 also proves uniqueness once more. If $\det A = 1$, then all eigenvalues of $A$ equal $1$, so $A = I$. Then $1 + \langle b, u_i \rangle \le 1$ for all $i$, and $\sum_i c_i \langle b, u_i \rangle = 0$, so $\langle b, u_i \rangle = 0$ for all $i$, and $b = \sum_i c_i \langle b, u_i \rangle u_i = 0$.
-
 The same computation works for the least ellipsoid around a body.
 
 ::: proposition prop:jhne-lowner-test (A test for the least ellipsoid) {lean="none: Mathlib has no Löwner ellipsoid"}

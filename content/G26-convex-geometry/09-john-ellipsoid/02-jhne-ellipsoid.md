@@ -76,7 +76,7 @@ Let $\mathcal{Q}$ be the set of pairs $(A, b)$, $A$ positive semidefinite, with 
 Let $(A_1, b_1)$ and $(A_2, b_2)$ both have $\det = D$. As in step 2 above, the midpoint and @lem:jhne-det-concave give $A_1 = A_2 = A$. Suppose that $b_1 \ne b_2$ and let $b = (b_1 + b_2)/2$. For $x \in K$ the vectors $p = Ax - b_1$ and $q = Ax - b_2$ are different with $|p|, |q| \le 1$. Then $|p + q|^2 = 2|p|^2 + 2|q|^2 - |p - q|^2 < 4$, so $|Ax - b| = |p + q|/2 < 1$. The continuous function $x \mapsto |Ax - b|$ has a largest value $\rho < 1$ on the compact set $K$, and $\rho > 0$. Then $(A/\rho, b/\rho) \in \mathcal{Q}$ with $\det = D/\rho^n > D$. This is impossible, so $b_1 = b_2$.
 :::
 
-The corollary is not the theorem for the polar body. Polarity needs a center, and for a body that is not symmetric no point serves both ellipsoids in general. For $K = -K$ both ellipsoids have the center $0$, and then they are polar to each other in a precise sense (@exr:jhne-polar-ellipsoids).
+For $K = -K$ both ellipsoids have the center $0$, and they are polar to each other in a precise sense (@exr:jhne-polar-ellipsoids).
 
 ::: check chk:jhne-ellipsoid
 

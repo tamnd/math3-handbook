@@ -14,7 +14,7 @@ Let $P$ be the regular $m$-gon, $m \ge 3$, whose edges touch the unit circle at 
 Let $u_1, \dots, u_m$ and $c_1, \dots, c_m$ form a John decomposition of the identity in $\mathbb{R}^n$.
 
 1. Show that $m \ge n + 1$.
-2. Show that $\sum_i c_i u_i u_i^T = I$ alone allows $m = n$ only if the $u_i$ form an orthonormal basis and all $c_i = 1$.
+2. Suppose that only $\sum_i c_i u_i u_i^T = I$ is known. Show that it allows $m = n$ only if the $u_i$ form an orthonormal basis and all $c_i = 1$.
 3. Let $m = n + 1$. Show that $c_i = n/(n + 1)$ and $\langle u_i, u_j \rangle = -1/n$ for $i \ne j$. Hint: look at the vectors $\sqrt{c_i} (u_i, 1/\sqrt{n})$ in $\mathbb{R}^{n+1}$.
 :::
 
@@ -57,6 +57,7 @@ Let $C = \operatorname{conv}\{\pm e_1, \dots, \pm e_n\}$. Show that the Löwner 
 :::
 
 ::: exercise exr:jhne-few-points {level=2}
+
 1. Let $K = -K$ with $\mathcal{E}_K = B$, and let the contact points of $K$ be exactly the $2n$ points $\pm u_1, \dots, \pm u_n$. Show that the $u_j$ are orthonormal and that $K \subseteq U [-1, 1]^n$ for the orthogonal matrix $U$ with the columns $u_j$.
 2. Let $K$ be the regular hexagon around $B$. Show that no two pairs of its contact points carry a John decomposition, so that a decomposition needs all three pairs.
 :::
