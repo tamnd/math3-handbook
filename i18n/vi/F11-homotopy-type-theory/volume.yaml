@@ -1,0 +1,13 @@
+code: F11
+title: Lý thuyết kiểu đồng luân
+slug: homotopy-type-theory
+level: graduate
+budget: 450
+prerequisites: [F7, G5]
+lean_lib: F11
+chapters:
+  - 01-martin-lof-type-theory
+source: content/F11-homotopy-type-theory/volume.yaml
+source_hash: "e9ec2a21"
+translator: agent
+reviewed_by: ""
