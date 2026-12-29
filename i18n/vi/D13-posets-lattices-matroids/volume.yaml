@@ -1,0 +1,13 @@
+code: D13
+title: Tập sắp thứ tự, dàn và matroid
+slug: posets-lattices-matroids
+level: graduate
+budget: 400
+prerequisites: [D2, D3]
+lean_lib: D13
+chapters:
+  - 01-chains-and-antichains
+source: content/D13-posets-lattices-matroids/volume.yaml
+source_hash: "94e46ce1"
+translator: agent
+reviewed_by: ""

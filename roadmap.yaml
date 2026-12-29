@@ -2175,7 +2175,7 @@ volumes:
     slug: stochastic-calculus
     shelf: P
     level: graduate
-    budget: 450
+    budget: 415
     prerequisites: [P4, N7]
     msc: ["60H", "60J"]
     status: writing

@@ -14368,3 +14368,226 @@
     vi: [các góc định hướng]
   home: G24/01-directed-angles/02-dan-lines
   prerequisites: [line, angle-of-inclination]
+
+# G26 Convex Geometry, Chapter 1: The theorems of Carathéodory, Radon and Helly.
+
+- id: simplex-rn
+  term:
+    en: simplex
+    vi: đơn hình
+  forms:
+    en: [simplices]
+    vi: []
+  home: G26/01-helly/02-cvxh-hulls
+  prerequisites: [convex-hull, affine-independence]
+  mathlib: Affine.Simplex
+
+- id: radon-partition
+  term:
+    en: Radon partition
+    vi: phân hoạch Radon
+  forms:
+    en: [Radon partitions]
+    vi: []
+  home: G26/01-helly/04-cvxh-radon-helly
+  prerequisites: [convex-hull]
+  mathlib: none
+
+- id: radon-theorem
+  term:
+    en: Radon's theorem
+    vi: định lý Radon
+  forms:
+    en: [theorem of Radon]
+    vi: []
+  home: G26/01-helly/04-cvxh-radon-helly
+  prerequisites: [radon-partition, affine-independence]
+  mathlib: Convex.radon_partition
+
+- id: helly-theorem
+  term:
+    en: Helly's theorem on convex sets
+    vi: định lý Helly về tập lồi
+  forms:
+    en: [Helly's theorem, theorem of Helly]
+    vi: [định lý Helly]
+  home: G26/01-helly/04-cvxh-radon-helly
+  prerequisites: [convex-set, radon-theorem]
+  mathlib: Convex.helly_theorem
+
+- id: centerpoint
+  term:
+    en: centre point
+    vi: điểm trung tâm
+  forms:
+    en: [centre points]
+    vi: []
+  home: G26/01-helly/05-cvxh-uses
+  prerequisites: [helly-theorem, hyperplane]
+  mathlib: none
+
+- id: jung-theorem
+  term:
+    en: Jung's theorem
+    vi: định lý Jung
+  forms:
+    en: [theorem of Jung]
+    vi: []
+  home: G26/01-helly/05-cvxh-uses
+  prerequisites: [helly-theorem, euclidean-distance]
+  mathlib: none
+
+- id: kirchberger-theorem
+  term:
+    en: Kirchberger's theorem
+    vi: định lý Kirchberger
+  forms:
+    en: [theorem of Kirchberger]
+    vi: []
+  home: G26/01-helly/05-cvxh-uses
+  prerequisites: [helly-theorem, hyperplane]
+  mathlib: none
+
+- id: minkowski-extreme-point-theorem
+  term:
+    en: Minkowski's theorem on extreme points
+    vi: định lý Minkowski về điểm cực biên
+  forms:
+    en: []
+    vi: []
+  home: G26/01-helly/07-cvxh-extreme
+  prerequisites: [convex-set, compact-set, hyperplane]
+  mathlib: closure_convexHull_extremePoints
+
+- id: colourful-caratheodory-theorem
+  term:
+    en: colourful Carathéodory theorem
+    vi: định lý Carathéodory tô màu
+  forms:
+    en: [colourful theorem of Carathéodory]
+    vi: []
+  home: G26/01-helly/08-cvxh-tverberg
+  prerequisites: [convex-hull, euclidean-distance]
+  mathlib: none
+
+- id: tverberg-theorem
+  term:
+    en: Tverberg's theorem
+    vi: định lý Tverberg
+  forms:
+    en: [theorem of Tverberg]
+    vi: []
+  home: G26/01-helly/08-cvxh-tverberg
+  prerequisites: [radon-theorem, colourful-caratheodory-theorem]
+# G26 Convex Geometry, Chapter 2: Convex bodies and support functions.
+- id: convex-body
+  term:
+    en: convex body
+    vi: vật thể lồi
+  forms:
+    en: [convex bodies]
+    vi: [các vật thể lồi]
+  home: G26/02-convex-bodies/01-cbod-opening
+  prerequisites: [convex-set, compact-set]
+  mathlib: ConvexBody
+- id: sublinear-function
+  term:
+    en: sublinear function on $\mathbb{R}^n$
+    vi: hàm dưới tuyến tính trên $\mathbb{R}^n$
+  forms:
+    en: ['sublinear functions on $\mathbb{R}^n$']
+    vi: ['các hàm dưới tuyến tính trên $\mathbb{R}^n$']
+  home: G26/02-convex-bodies/02-cbod-functions
+  prerequisites: [convex-function-rn]
+  mathlib: none
+- id: support-function-convex-body
+  term:
+    en: support function of a convex body
+    vi: hàm tựa của vật thể lồi
+  forms:
+    en: [support functions of convex bodies]
+    vi: [các hàm tựa của vật thể lồi]
+  home: G26/02-convex-bodies/03-cbod-support
+  prerequisites: [convex-body, sublinear-function]
+  mathlib: none
+- id: minkowski-sum
+  term:
+    en: Minkowski sum
+    vi: tổng Minkowski
+  forms:
+    en: [Minkowski sums]
+    vi: [các tổng Minkowski]
+  home: G26/02-convex-bodies/03-cbod-support
+  prerequisites: [convex-body]
+  mathlib: none
+- id: width-of-convex-body
+  term:
+    en: width of a convex body
+    vi: bề rộng của vật thể lồi
+  forms:
+    en: [widths of convex bodies]
+    vi: [các bề rộng của vật thể lồi]
+  home: G26/02-convex-bodies/03-cbod-support
+  prerequisites: [support-function-convex-body]
+  mathlib: none
+- id: mean-width
+  term:
+    en: mean width
+    vi: bề rộng trung bình
+  home: G26/02-convex-bodies/03-cbod-support
+  prerequisites: [width-of-convex-body]
+  mathlib: none
+- id: blaschke-selection-theorem
+  term:
+    en: Blaschke selection theorem
+    vi: định lý chọn Blaschke
+  forms:
+    en: [Blaschke's selection theorem]
+    vi: []
+  home: G26/02-convex-bodies/05-cbod-selection
+  prerequisites: [convex-body, hausdorff-distance]
+  mathlib: none
+- id: exposed-point
+  term:
+    en: exposed point
+    vi: điểm lộ
+  forms:
+    en: [exposed points]
+    vi: [các điểm lộ]
+  home: G26/02-convex-bodies/07-cbod-faces
+  prerequisites: [convex-body, support-function-convex-body]
+  mathlib: Set.exposedPoints
+- id: exposed-face
+  term:
+    en: exposed face
+    vi: mặt lộ
+  forms:
+    en: [exposed faces]
+    vi: [các mặt lộ]
+  home: G26/02-convex-bodies/07-cbod-faces
+  prerequisites: [convex-body, support-function-convex-body]
+  mathlib: IsExposed
+- id: straszewicz-theorem
+  term:
+    en: Straszewicz' theorem
+    vi: định lý Straszewicz
+  home: G26/02-convex-bodies/07-cbod-faces
+  prerequisites: [exposed-point]
+  mathlib: none
+- id: body-of-constant-width
+  term:
+    en: body of constant width
+    vi: vật thể có bề rộng không đổi
+  forms:
+    en: [bodies of constant width]
+    vi: [các vật thể có bề rộng không đổi]
+  home: G26/02-convex-bodies/08-cbod-width
+  prerequisites: [width-of-convex-body]
+  mathlib: none
+- id: shapley-folkman-theorem
+  term:
+    en: Shapley-Folkman theorem
+    vi: định lý Shapley-Folkman
+  home: G26/02-convex-bodies/08-cbod-width
+  prerequisites: [minkowski-sum]
+  mathlib: none
