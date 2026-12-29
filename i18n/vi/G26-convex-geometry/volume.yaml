@@ -9,7 +9,8 @@ chapters:
   - 01-helly
   - 02-convex-bodies
   - 03-polytopes
+  - 09-john-ellipsoid
 source: content/G26-convex-geometry/volume.yaml
-source_hash: "70017d52"
+source_hash: "227db7a2"
 translator: agent
 reviewed_by: ""
