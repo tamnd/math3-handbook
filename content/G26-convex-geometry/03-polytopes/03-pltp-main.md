@@ -11,7 +11,7 @@ A **polyhedral cone** is a set $\{ x \in \mathbb{R}^n : \langle a_i, x \rangle \
 $$ K^\circ = \{ y \in \mathbb{R}^n : \langle x, y \rangle \le 1 \text{ for all } x \in K \} . $$
 :::
 
-If $K$ is a cone, then $K^\circ = \{ y : \langle x, y \rangle \le 0 \text{ for all } x \in K \}$. Indeed, if $\langle x, y \rangle > 0$ for some $x \in K$, then $\langle tx, y \rangle > 1$ for a large $t$, and $tx \in K$. In the plane, the cone $\operatorname{pos}\{(1, 0), (1, 2)\}$ is the polyhedral cone of the rows $-x_2 \le 0$ and $x_2 - 2x_1 \le 0$. Its polar is the polyhedral cone $\{ y : y_1 \le 0, \ y_1 + 2y_2 \le 0 \}$, and this is $\operatorname{pos}\{(0, -1), (-2, 1)\}$. The generators of the polar are the normals of the rows of the cone. The proof below turns this into a method.
+If $K$ is a cone, then $K^\circ = \{ y : \langle x, y \rangle \le 0 \text{ for all } x \in K \}$. Indeed, if $\langle x, y \rangle > 0$ for some $x \in K$, then $\langle tx, y \rangle > 1$ for a large $t$, and $tx \in K$. In the plane, the cone $\operatorname{pos}\{(1, 0), (1, 2)\}$ is the polyhedral cone of the rows $-x_2 \le 0$ and $x_2 - 2x_1 \le 0$. Its polar is the polyhedral cone $\{ y : y_1 \le 0, \ y_1 + 2y_2 \le 0 \}$, and this is $\operatorname{pos}\{(0, -1), (-2, 1)\}$. The generators of the polar are the normals of the rows of the cone.
 
 ## Cones
 
@@ -70,7 +70,7 @@ Let $x \in P$, and write $(x, 1) = \sum_j \mu_j (z_j, s_j)$ with $\mu_j \ge 0$. 
 $$ x = \sum_{s_j > 0} \mu_j s_j \cdot \frac{z_j}{s_j} + \sum_{s_j = 0} \mu_j z_j \in \operatorname{conv} V + \operatorname{pos} W . $$
 Conversely, let $v = \sum_j \lambda_j v_j$ be a convex combination of points of $V$ and $w \in \operatorname{pos} W$. Then $\langle a_i, v + w \rangle \le \sum_j \lambda_j b_i + 0 = b_i$, so $v + w \in P$.
 
-For the other direction of part 1, let $V = \{v_1, \dots, v_k\} \ne \emptyset$ and $W = \{w_1, \dots, w_l\}$. By @thm:pltp-cone the cone $\operatorname{pos}\{(v_1, 1), \dots, (v_k, 1), (w_1, 0), \dots, (w_l, 0)\}$ has the form $\{ (x, t) : \langle a_i, x \rangle + c_i t \le 0, \ i = 1, \dots, m \}$. A point $(x, 1)$ lies in this cone if and only if $x = \sum_j \lambda_j v_j + \sum_l \mu_l w_l$ with $\lambda_j, \mu_l \ge 0$ and $\sum_j \lambda_j = 1$. So $\operatorname{conv} V + \operatorname{pos} W = \{ x : \langle a_i, x \rangle \le -c_i \text{ for all } i \}$.
+For the other direction of part 1, let $V = \{v_1, \dots, v_k\} \ne \emptyset$ and $W = \{w_1, \dots, w_l\}$. By @thm:pltp-cone the cone $\operatorname{pos}\{(v_1, 1), \dots, (v_k, 1), (w_1, 0), \dots, (w_l, 0)\}$ has the form $\{ (x, t) : \langle a_i, x \rangle + c_i t \le 0, \ i = 1, \dots, m \}$. A point $(x, 1)$ lies in this cone if and only if $x = \sum_j \lambda_j v_j + \sum_{r=1}^{l} \mu_r w_r$ with $\lambda_j, \mu_r \ge 0$ and $\sum_j \lambda_j = 1$. So $\operatorname{conv} V + \operatorname{pos} W = \{ x : \langle a_i, x \rangle \le -c_i \text{ for all } i \}$.
 
 For part 2, both kinds of sets include $\emptyset$. A nonempty V-polytope $\operatorname{conv} V$ is an H-polyhedron by part 1 with $W = \emptyset$, and it is bounded. Conversely, let $P$ be a nonempty H-polytope, and write $P = \operatorname{conv} V + \operatorname{pos} W$ by part 1. If $w \in W$ and $w \ne 0$, then $v + tw \in P$ for $v \in V$ and all $t \ge 0$, and $P$ is not bounded. So $\operatorname{pos} W = \{0\}$ and $P = \operatorname{conv} V$.
 :::

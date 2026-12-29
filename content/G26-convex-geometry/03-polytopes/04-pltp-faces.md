@@ -8,9 +8,9 @@ title: Faces and facets
 Let $P \subseteq \mathbb{R}^n$ be a nonempty polytope. For $u \in \mathbb{R}^n$ let $F(P, u) = \{ x \in P : \langle x, u \rangle = h_P(u) \}$. A *face* of $P$ is the empty set or a set $F(P, u)$ with $u \in \mathbb{R}^n$. The faces other than $P$ are *proper*. Let $d = \dim P$. The faces of dimension $0$, $1$, $d - 2$ and $d - 1$ are the *vertices*, *edges*, *ridges* and *facets* of $P$, and $\operatorname{vert} P$ is the set of vertices. The only face of $\varnothing$ is $\varnothing$.
 :::
 
-Since $h_P(0) = 0$, we get $F(P, 0) = P$, so $P$ is a face of itself. The empty face has dimension $-1$ (@def:cvxh-affine-hull), and Chapter 4 counts it with $f_{-1} = 1$. For $u \ne 0$ the set $F(P, u)$ is the face of @def:cbod-support-function. So the nonempty faces of $P$ are its exposed faces (@def:cbod-exposed) and $P$ itself.
+Since $h_P(0) = 0$, we get $F(P, 0) = P$, so $P$ is a face of itself. The empty face has dimension $-1$ (@def:cvxh-affine-hull). For $u \ne 0$ the set $F(P, u)$ is the face of @def:cbod-support-function. So the nonempty faces of $P$ are its exposed faces (@def:cbod-exposed) and $P$ itself.
 
-In this section $P = \{ x : \langle a_i, x \rangle \le b_i, \ i = 1, \dots, m \}$ is a nonempty polytope with a fixed list of rows, which exists by @thm:pltp-main. For $x \in P$ the *active set* is $I(x) = \{ i : \langle a_i, x \rangle = b_i \}$. For a set $J$ of rows let $P_J = \{ x \in P : \langle a_i, x \rangle = b_i \text{ for } i \in J \}$, so $P_\varnothing = P$. For the square $[-1, 1]^2$ with the rows $\pm x_1 \le 1$ and $\pm x_2 \le 1$, the corner $(1, 1)$ has two active rows with independent normals, and the point $(1, 0)$ has one.
+In this section $P = \{ x : \langle a_i, x \rangle \le b_i, \ i = 1, \dots, m \}$ is a nonempty polytope with a fixed list of rows, which exists by @thm:pltp-main. For $x \in P$ the *active set* is $I(x) = \{ i : \langle a_i, x \rangle = b_i \}$. For a set $J$ of rows let $P_J = \{ x \in P : \langle a_i, x \rangle = b_i \text{ for } i \in J \}$, so $P_\varnothing = P$.
 
 ::: lemma lem:pltp-normal-cone (Normal cones of a polytope) {lean="none: Mathlib has no normal cone of a convex set"}
 For $x \in P$, the normal cone of @def:cbod-normal-cone is $N(P, x) = \operatorname{pos}\{ a_i : i \in I(x) \}$.
@@ -42,15 +42,13 @@ Part 5 fails for convex bodies. In @ex:cbod-stadium, $F(F(K, e_2), e_1) = \{(1, 
 
 ## Facets
 
-In the square, the row $x_1 + x_2 \le 2$ is redundant. It holds with equality only at the corner $(1, 1)$, so it does not give a facet. The theorem says that the facets give the shortest list of rows.
-
 To find facets we may assume that $\dim P = n$. Indeed, an affine bijection from $\operatorname{aff} P$ onto $\mathbb{R}^d$ carries $P$ to a polytope with interior points. A linear function on $\mathbb{R}^n$ becomes an affine function on $\mathbb{R}^d$, and each affine function on $\mathbb{R}^d$ comes from a linear function on $\mathbb{R}^n$ plus a constant. So the faces and their dimensions correspond.
 
 ::: theorem thm:pltp-facets (Facets) {lean="none: Mathlib has no facets of polytopes"}
 Let $P$ be a polytope of dimension $d \ge 1$ and $A = \operatorname{aff} P$. For each facet $F$ choose $u_F$ with $F = F(P, u_F)$.
 
 1. $P = A \cap \{ x : \langle x, u_F \rangle \le h_P(u_F) \text{ for each facet } F \}$.
-2. Let $P = A \cap \{ x : \langle a_i, x \rangle \le b_i, \ i = 1, \dots, m \}$. Then each facet $F$ is $P_{\{i\}}$ for some $i$, so $m$ is at least the number of facets. If $d = n$, then this row $i$ is a positive multiple of the row $\langle x, u_F \rangle \le h_P(u_F)$.
+2. Let $P = A \cap \{ x : \langle a_i, x \rangle \le b_i, \ i = 1, \dots, m \}$. Then each facet $F$ is $P_{\{i\}}$ for some $i$, so $m$ is at least the number of facets. If $d = n$, then each row $i$ with $a_i \ne 0$ and $F \subseteq P_{\{i\}}$ is a positive multiple of the row $\langle x, u_F \rangle \le h_P(u_F)$, and $F = P_{\{i\}}$.
 3. Each proper face is the intersection of the facets that contain it.
 :::
 

@@ -321,7 +321,11 @@ func affineRank(pts []Vec) int {
 // A Dim-subset of points with independent differences spans a hyperplane of
 // R^Dim; if all points lie on one side, the points on it form a facet. The
 // other faces are the intersections of facets, as Section 3.4 proves.
+// The set pts must not be empty.
 func NewHull(pts []Vec) *Hull {
+	if len(pts) == 0 {
+		panic("NewHull: no points")
+	}
 	pts = dedupe(pts)
 	h := &Hull{Dim: affineRank(pts)}
 	var D []Vec
@@ -556,8 +560,9 @@ type Term struct {
 // Decompose writes a doubly stochastic matrix M as a mixture of permutation
 // matrices. At each step it takes the first permutation, in lexicographic
 // order, whose entries in the rest are all positive, gives it the least of
-// those entries as its weight, and subtracts. The proof in Section 3.8 shows
-// that such a permutation exists while the rest is not zero.
+// those entries as its weight, and subtracts. Such a permutation exists
+// while the rest is not zero: by part 1 of the Birkhoff theorem of Section
+// 3.8, the rest divided by its row sum is a mixture of permutation matrices.
 func Decompose(M [][]*big.Rat) []Term {
 	n := len(M)
 	rest := make([][]*big.Rat, n)

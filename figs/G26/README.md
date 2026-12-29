@@ -10,7 +10,7 @@ Written by `mhb figs --index --volume G26`; do not edit. Each picture is drawn f
 | <img src="g26-pltp-permutahedron.svg" width="220" alt="g26-pltp-permutahedron"><br>g26-pltp-permutahedron | [g26-pltp-permutahedron.py `permutahedron`](g26-pltp-permutahedron.py#L64) | fig:pltp-permutahedron | [G26-convex-geometry/03-polytopes/08-pltp-examples.md:43](../../content/G26-convex-geometry/03-polytopes/08-pltp-examples.md#L43) |
 | <img src="g26-pltp-polar.svg" width="220" alt="g26-pltp-polar"><br>g26-pltp-polar | [g26-pltp-polar.py `polar`](g26-pltp-polar.py#L55) | fig:pltp-polar | [G26-convex-geometry/03-polytopes/05-pltp-polar.md:34](../../content/G26-convex-geometry/03-polytopes/05-pltp-polar.md#L34) |
 | <img src="g26-pltp-shadow.svg" width="220" alt="g26-pltp-shadow"><br>g26-pltp-shadow | [g26-pltp-shadow.py `shadow`](g26-pltp-shadow.py#L50) | fig:pltp-shadow | [G26-convex-geometry/03-polytopes/index.md:7](../../content/G26-convex-geometry/03-polytopes/index.md#L7) |
-| <img src="g26-pltp-sum.svg" width="220" alt="g26-pltp-sum"><br>g26-pltp-sum | [g26-pltp-sum.py `sumfig`](g26-pltp-sum.py#L62) | fig:pltp-sum | [G26-convex-geometry/03-polytopes/06-pltp-fans.md:69](../../content/G26-convex-geometry/03-polytopes/06-pltp-fans.md#L69) |
+| <img src="g26-pltp-sum.svg" width="220" alt="g26-pltp-sum"><br>g26-pltp-sum | [g26-pltp-sum.py `sumfig`](g26-pltp-sum.py#L62) | fig:pltp-sum | [G26-convex-geometry/03-polytopes/06-pltp-fans.md:71](../../content/G26-convex-geometry/03-polytopes/06-pltp-fans.md#L71) |
 
 ## Figures no text uses
 

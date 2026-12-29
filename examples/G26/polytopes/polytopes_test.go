@@ -117,13 +117,13 @@ func TestPyramid(t *testing.T) {
 	moved[1] = Ineq{V(1, 0, 1), R(3, 5)}
 	vs := Vertices(moved, 3)
 	Q := NewHull(vs)
-	same(t, "f-vector after the move t = 2/5", Q.FVector(), "[6 9 5]")
+	same(t, "f-vector after the move t = -2/5", Q.FVector(), "[6 9 5]")
 	same(t, "moved pyramid simple", Q.Simple(), true)
 	t.Logf("%v", Q.Verts)
 	out := append([]Ineq{}, pyr...)
 	out[1] = Ineq{V(1, 0, 1), R(7, 5)}
 	O := NewHull(Vertices(out, 3))
-	same(t, "f-vector after the move t = -2/5", O.FVector(), "[6 9 5]")
+	same(t, "f-vector after the move t = 2/5", O.FVector(), "[6 9 5]")
 	t.Logf("%v", O.Verts)
 }
 

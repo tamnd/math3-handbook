@@ -12,7 +12,7 @@ with $m \ge 0$, $a_i \in \mathbb{R}^n$ and $b_i \in \mathbb{R}$. In matrix form 
 
 A polytope in the sense of Chapter 2 is a V-polytope, and from now on we use the word in this sense. A polyhedron is a set of solutions of finitely many linear inequalities, so it is an H-polyhedron.
 
-The definition covers some small cases. With $V = \emptyset$ we get $\operatorname{conv} \emptyset = \emptyset$, and the row $\langle 0, x \rangle \le -1$ gives $\emptyset$ as an H-polytope. With $m = 0$ there is no inequality and $P = \mathbb{R}^n$, which is not bounded for $n \ge 1$. In $\mathbb{R}^0 = \{0\}$ each row reads $0 \le b_i$, so the H-polyhedra are $\emptyset$ and $\{0\}$, and these are also the V-polytopes. In $\mathbb{R}$ the H-polyhedra are $\emptyset$, the closed intervals, the closed half-lines and $\mathbb{R}$. A nonempty V-polytope in $\mathbb{R}$ is the interval $[\min V, \max V]$, as @exr:pltp-lean-interval proves in Lean.
+The definition covers some small cases. With $V = \emptyset$ we get $\operatorname{conv} \emptyset = \emptyset$, and the row $\langle 0, x \rangle \le -1$ gives $\emptyset$ as an H-polytope. With $m = 0$ there is no inequality and $P = \mathbb{R}^n$, which is not bounded for $n \ge 1$. In $\mathbb{R}$ the H-polyhedra are $\emptyset$, the closed intervals, the closed half-lines and $\mathbb{R}$. A nonempty V-polytope in $\mathbb{R}$ is the interval $[\min V, \max V]$, as @exr:pltp-lean-interval proves in Lean.
 
 An H-polyhedron is closed and convex, since each half-space is. A V-polytope is convex. It is compact, since it is the image of the compact simplex $\{ \lambda \in \mathbb{R}^k : \lambda_j \ge 0, \sum_j \lambda_j = 1 \}$ under the continuous map $\lambda \mapsto \sum_j \lambda_j v_j$, by @prop:cvxh-combinations.
 
@@ -35,14 +35,12 @@ where a maximum over the empty set is $-\infty$ and a minimum over the empty set
 In @fig:pltp-elimination the variable $t$ has two lower bounds and two upper bounds. The four pairs give four rows for $x$, and two of them are redundant. Our program finds the same four rows.
 
 ::: figure fig:pltp-elimination {fig=g26-pltp-elimination width=0.7}
-The region $P$ of the rows $t \ge 0$, $t \ge x - 1$, $t \le 3 - x$ and $t \le 1 + x/2$, with the corners $(-2, 0)$, $(1, 0)$, $(2, 1)$ and $(4/3, 5/3)$. The four pairs of a lower and an upper bound give $x \le 3$, $x \le 2$, $x \ge -2$ and $x \le 4$. The projection of $P$ onto the $x$-axis is the segment $[-2, 2]$, drawn below $P$.
+The region $P$ of the rows $t \ge 0$, $t \ge x - 1$, $t \le 3 - x$ and $t \le 1 + x/2$, with the corners $(-2, 0)$, $(1, 0)$, $(2, 1)$ and $(4/3, 5/3)$. The four pairs of a lower and an upper bound give $x \le 3$, $x \le 2$, $x \ge -2$ and $x \le 4$ (not drawn). The projection of $P$ onto the $x$-axis is the segment $[-2, 2]$, drawn below $P$.
 :::
 
-The theorem has a cost. With $p = q = m/2$ and $r = 0$ one step turns $m$ rows into $m^2/4$ rows, and each further step can square the number again. Many of the new rows are redundant, but the method does not see which.
+The theorem has a cost. With $p = q = m/2$ and $r = 0$ one step turns $m$ rows into $m^2/4$ rows, so $k$ steps can give $4 (m/4)^{2^k}$ rows. Many of the new rows are redundant, but the method does not see which.
 
 ## Linear images
-
-The theorem applies to each variable, not only to the last one. So we may eliminate several variables, one after the other.
 
 ::: corollary cor:pltp-image (Images of H-polyhedra) {lean="none: Mathlib does not have Fourier-Motzkin elimination"}
 Let $Q = \{ x \in \mathbb{R}^n : Ax \le b \}$ and let $M$ be a real $k \times n$ matrix. Then $MQ = \{ Mx : x \in Q \}$ is an H-polyhedron in $\mathbb{R}^k$.

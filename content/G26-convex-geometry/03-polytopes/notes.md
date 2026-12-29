@@ -10,7 +10,7 @@ Barvinok calls @thm:pltp-main the Weyl-Minkowski theorem, and in Section 6 he na
 
 Chapter 4 counts the faces of polytopes with @thm:pltp-facets and @prop:pltp-polar-faces, and Chapter 7 uses @thm:pltp-common-perturbation.
 
-In Mathlib [@mathlib2026] the convex hull is `convexHull`, and a dual of a finite set is `PointedCone.DualFG`. Part 1 of @thm:pltp-birkhoff is `doublyStochastic_eq_convexHull_permMatrix`, with `extremePoints_doublyStochastic`. Mathlib has no facets or normal fans.
+In Mathlib [@mathlib2026] the convex hull is `convexHull`. Part 1 of @thm:pltp-birkhoff is `doublyStochastic_eq_convexHull_permMatrix`, with `extremePoints_doublyStochastic`. Mathlib has no facets or normal fans.
 
 ## Other books
 

@@ -59,7 +59,7 @@ Show that each polytope with interior points is the image under an injective aff
 :::
 
 ::: exercise exr:pltp-simplex-projection {level=3}
-Show that each polytope is a linear image of a simplex, and that each polytope $P = -P$ is a linear image of a cross-polytope.
+Show that each nonempty polytope is a linear image of a simplex, and that each nonempty polytope $P = -P$ is a linear image of a cross-polytope.
 :::
 
 ::: exercise exr:pltp-zonotope-three {level=3}
@@ -71,7 +71,7 @@ Show that a polytope has rational vertices if and only if it is $\{ \langle a_i,
 :::
 
 ::: exercise exr:pltp-mcmullen {level=4 source=henkrichtergebertziegler2017}
-The Handbook chapter of Henk, Richter-Gebert and Ziegler states that a polytope is a zonotope if and only if its 2-faces are centrally symmetric [@henkrichtergebertziegler2017, p. 393]. Prove it. Then let $C = \operatorname{conv}\{ \pm e_i \pm e_j : i < j \} \subseteq \mathbb{R}^4$, the 24-cell. Our program finds that all $24$ facets of $C$ are octahedra. Check this for $F(C, e_1)$ and $F(C, \mathbb{1})$, and show that $C$ is not a zonotope.
+The Handbook chapter of Henk, Richter-Gebert and Ziegler states that a nonempty polytope is a zonotope if and only if its 2-faces are centrally symmetric [@henkrichtergebertziegler2017, p. 393]. Prove it. Then let $C = \operatorname{conv}\{ \pm e_i \pm e_j : i < j \} \subseteq \mathbb{R}^4$, the 24-cell. Our program finds that all $24$ facets of $C$ are octahedra. Check this for $F(C, e_1)$ and $F(C, \mathbb{1})$, and show that $C$ is not a zonotope.
 :::
 
 ## Talk about it

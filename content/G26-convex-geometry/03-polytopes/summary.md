@@ -4,7 +4,7 @@ title: Summary
 
 - Elimination of one variable projects the solutions of finitely many inequalities (@thm:pltp-fourier-motzkin).
 - A set is a polytope if and only if it is a bounded H-polyhedron (@thm:pltp-main), with Farkas' lemma (@cor:pltp-farkas).
-- Faces are hulls of vertices, and the facets give the shortest list of rows (@prop:pltp-faces, @thm:pltp-facets).
+- Faces are hulls of vertices, and for a polytope with interior points the facets give the shortest list of rows (@prop:pltp-faces, @thm:pltp-facets).
 - Polarity reverses the faces (@prop:pltp-polar-faces). The normal fan of $P + Q$ refines both fans (@prop:pltp-sum).
 - Finitely many polytopes have a common simple perturbation (@thm:pltp-common-perturbation).
 - The permutahedron is a zonotope, and $B_n$ is the hull of the permutation matrices (@thm:pltp-birkhoff).

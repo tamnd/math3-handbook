@@ -12,7 +12,7 @@ Take the triangle $T = \operatorname{conv}\{(1, 0), (0, 1), (-1, -1)\}$. Its edg
 
 Let $P \subseteq \mathbb{R}^n$ be a nonempty polytope with a list of rows as in @sec:pltp-faces. For a nonempty face $F$ of $P$ let
 $$ N(P, F) = \{ u \in \mathbb{R}^n : F \subseteq F(P, u) \} . $$ {#eq:pltp-normal-cone-face}
-For $F = \{x\}$ this is the normal cone $N(P, x)$ of @def:cbod-normal-cone. We use one rule many times. If $w_1, \dots, w_k \in N(P, x)$ and $\mu_1, \dots, \mu_k > 0$, then for $y \in P$ we have $\langle y, \sum_i \mu_i w_i \rangle \le \sum_i \mu_i h_P(w_i)$, with equality at $x$. So
+For $F = \{x\}$ this is the normal cone $N(P, x)$ of @def:cbod-normal-cone. If $w_1, \dots, w_k \in N(P, x)$ and $\mu_1, \dots, \mu_k > 0$, then for $y \in P$ we have $\langle y, \sum_i \mu_i w_i \rangle \le \sum_i \mu_i h_P(w_i)$, with equality at $x$. So
 $$ F\Big(P, \sum_i \mu_i w_i\Big) = F(P, w_1) \cap \dots \cap F(P, w_k) . $$ {#eq:pltp-face-meet}
 
 ::: proposition prop:pltp-fan (Normal cones of faces) {lean="none: Mathlib has no normal fan"}
@@ -42,7 +42,7 @@ Let $P \subseteq \mathbb{R}^n$ be a polytope with interior points. Then $P$ is s
 ::: proof
 Use the facet rows. At a vertex $v$ let $F_1, \dots, F_k$ be the facets through $v$, with normals $u_1, \dots, u_k$. By @prop:pltp-fan, $N(P, v) = \operatorname{pos}\{u_1, \dots, u_k\}$, and it has dimension $n$. If $k = n$, the $u_j$ span $\mathbb{R}^n$, so they are independent.
 
-Conversely, let $N(P, v) = \operatorname{pos}\{w_1, \dots, w_n\}$ with independent $w_i$. Write $u_j = \sum_i \mu_i w_i$ with $\mu_i \ge 0$. If $\mu_1, \mu_2 > 0$, then by @eq:pltp-face-meet $F_j \subseteq F(P, w_1) \cap F(P, w_2)$. Each $F(P, w_i)$ is a proper face, so it has dimension at most $n - 1$, and it contains the facet $F_j$, so it equals $F_j$ by @prop:pltp-faces, part 3. Then $w_1, w_2 \in N(P, F_j) = \operatorname{pos}\{u_j\}$, and they are not independent. So each $u_j$ is a positive multiple of one $w_i$. Two facets with parallel outer normals are equal, so $k \le n$, and $k \ge n$ by the rank test.
+Conversely, let $N(P, v) = \operatorname{pos}\{w_1, \dots, w_n\}$ with independent $w_i$. Write $u_j = \sum_i \mu_i w_i$ with $\mu_i \ge 0$. If $\mu_1, \mu_2 > 0$, then by @eq:pltp-face-meet $F_j \subseteq F(P, w_1) \cap F(P, w_2)$. Each $F(P, w_i)$ is a proper face, so it has dimension at most $n - 1$, and it contains the facet $F_j = F(P, u_j)$, so $F_j = F(F(P, w_i), u_j)$. This face of $F(P, w_i)$ has the same dimension, so the two are equal by @prop:pltp-faces, part 3. Then $w_1, w_2 \in N(P, F_j) = \operatorname{pos}\{u_j\}$, and they are not independent. So each $u_j$ is a positive multiple of one $w_i$. Two facets with parallel outer normals are equal, so $k \le n$, and $k \ge n$ by the rank test.
 :::
 
 ## Sums
@@ -53,6 +53,7 @@ Let $P$ and $Q$ be nonempty polytopes in $\mathbb{R}^n$, and let $u, w \in \math
 1. $F(P + Q, u) = F(P, u) + F(Q, u)$, and $P + Q$ is a polytope.
 2. $F(P + Q, u) \subseteq F(P + Q, w)$ if and only if $F(P, u) \subseteq F(P, w)$ and $F(Q, u) \subseteq F(Q, w)$.
 3. $N(P + Q, F(P + Q, u)) = N(P, F(P, u)) \cap N(Q, F(Q, u))$. So the least cone of $\mathcal{N}(P + Q)$ that contains $u$ is the meet of the least cones of $\mathcal{N}(P)$ and $\mathcal{N}(Q)$ that contain $u$.
+4. For nonempty faces $F$ of $P$ and $G$ of $Q$, the meet $N(P, F) \cap N(Q, G)$ is a cone of $\mathcal{N}(P + Q)$.
 :::
 
 ::: proof
@@ -60,9 +61,10 @@ Let $P$ and $Q$ be nonempty polytopes in $\mathbb{R}^n$, and let $u, w \in \math
 1. For $u \ne 0$ this is @cor:cbod-face-sum, and for $u = 0$ both sides are $P + Q$. The sum is a polytope by @cor:pltp-operations.
 2. One direction follows from part 1. For the other, let $x \in F(P, u)$ and $y \in F(Q, u)$. Then $x + y \in F(P + Q, w)$, so $\langle x, w \rangle + \langle y, w \rangle = h_P(w) + h_Q(w)$ by @prop:cbod-support-rules. Since $\langle x, w \rangle \le h_P(w)$ and $\langle y, w \rangle \le h_Q(w)$, both are equalities, and $x \in F(P, w)$, $y \in F(Q, w)$.
 3. By part 2 and @eq:pltp-normal-cone-face, $w$ lies on the left if and only if it lies in both cones on the right. The last claim follows by @prop:pltp-fan, part 2.
+4. Let $C = N(P, F)$ and $D = N(Q, G)$. Choose $u$ in the relative interior of the cone $C \cap D$, which contains $0$ (@prop:cvxh-relative-interior). Then $N(P, F(P, u)) \subseteq C$ and $N(Q, F(Q, u)) \subseteq D$ by @prop:pltp-fan, part 2. Let $w \in C \cap D$. For a small $\varepsilon > 0$ the point $u' = u - \varepsilon (w - u)$ lies in $C \cap D$, and $(1 + \varepsilon) u = u' + \varepsilon w$. For $x \in F$ we have $u', w \in N(P, x)$, so $F(P, u) = F(P, u') \cap F(P, w)$ by @eq:pltp-face-meet, and $w \in N(P, F(P, u))$. In the same way $w \in N(Q, F(Q, u))$. So $C \cap D = N(P, F(P, u)) \cap N(Q, F(Q, u))$, which is a cone of $\mathcal{N}(P + Q)$ by part 3.
 :::
 
-So the fan of $P + Q$ depends only on the fans of $P$ and $Q$. Its cones are the meets of a cone of each fan, and we call it the *common refinement* of the two fans. For $\lambda > 0$ the polytope $\lambda P$ has the same fan as $P$, since $F(\lambda P, u) = \lambda F(P, u)$.
+By parts 3 and 4 the cones of $\mathcal{N}(P + Q)$ are the meets of a cone of each fan. So this fan depends only on the two fans, and we call it their *common refinement*. For $\lambda > 0$ the polytope $\lambda P$ has the same fan as $P$, since $F(\lambda P, u) = \lambda F(P, u)$.
 
 In @fig:pltp-sum the square $C = [-1, 1]^2$ has the rays of $\pm e_1$ and $\pm e_2$, and the triangle $T$ has the rays of $(1, 1)$, $(-2, 1)$ and $(1, -2)$. No two of these seven rays agree. So $\mathcal{N}(T + C)$ has seven rays and $T + C$ has seven edges. Its vertices are $(2, 1)$, $(1, 2)$, $(-1, 2)$, $(-2, 0)$, $(-2, -2)$, $(0, -2)$ and $(2, -1)$, and our program finds the same seven.
 
@@ -91,8 +93,6 @@ Now let $P$ and $Q$ be strongly isomorphic, and let $F(P, u) \subseteq F(P, w)$.
 
 So $F(P, u) \subseteq F(P, w)$ implies $F(Q, u) \subseteq F(Q, w)$, and the converse holds in the same way. By @eq:pltp-normal-cone-face this gives $N(P, F(P, u)) = N(Q, F(Q, u))$ for each $u$. Each nonempty face has the form $F(P, u)$, so the fans are equal.
 :::
-
-By @prop:pltp-sum, if $P$ and $P'$ are strongly isomorphic, then so are $P + Q$ and $P' + Q$ for each nonempty polytope $Q$.
 
 ::: check chk:pltp-fans
 

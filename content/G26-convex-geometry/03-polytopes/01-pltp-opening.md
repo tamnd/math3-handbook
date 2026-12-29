@@ -4,9 +4,9 @@ title: The shadow of a cube
 
 ## One hexagon, two lists
 
-Let $C = [-1, 1]^3$. The cube $C$ is the set of solutions of the six inequalities $-1 \le x_i \le 1$, and it is the convex hull of its eight corners $(\pm 1, \pm 1, \pm 1)$. Look at the cube along the diagonal $\mathbb{1} = (1, 1, 1)$. Its shadow is the orthogonal projection onto the plane $x_1 + x_2 + x_3 = 0$. The left part of @fig:pltp-shadow shows that this shadow is a regular hexagon.
+Let $C = [-1, 1]^3$. The cube $C$ is the set of solutions of the six inequalities $-1 \le x_i \le 1$, and it is the convex hull of its eight corners $(\pm 1, \pm 1, \pm 1)$. Look at the cube along the diagonal $\mathbb{1} = (1, 1, 1)$. Its shadow is the orthogonal projection onto the plane $x_1 + x_2 + x_3 = 0$. Part (a) of @fig:pltp-shadow shows that this shadow is a regular hexagon.
 
-For computation we use the linear map $\pi(x) = (x_1 - x_3, x_2 - x_3)$ from $\mathbb{R}^3$ to $\mathbb{R}^2$. Its kernel is the line $\mathbb{R}\mathbb{1}$, so $\pi$ maps the plane $x_1 + x_2 + x_3 = 0$ one to one onto $\mathbb{R}^2$, and $\pi(C)$ is a linear image of the shadow. The two descriptions of $C$ give two descriptions of $\pi(C)$.
+For computation we use the linear map $\pi(x) = (x_1 - x_3, x_2 - x_3)$ from $\mathbb{R}^3$ to $\mathbb{R}^2$. Its kernel is the line $\mathbb{R}\mathbb{1}$, so $\pi$ maps the plane $x_1 + x_2 + x_3 = 0$ one to one onto $\mathbb{R}^2$, and $\pi(C)$ is a linear image of the shadow.
 
 The corners give the points at once. A linear map keeps convex combinations, so by @prop:cvxh-combinations the image of a convex hull is the convex hull of the images. The corners $\pm \mathbb{1}$ go to $0$, and the other six corners go to
 $$ (2, 2), \ (2, 0), \ (0, -2), \ (-2, -2), \ (-2, 0), \ (0, 2) . $$
@@ -16,7 +16,7 @@ The inequalities need more work. A point $y$ lies in $\pi(C)$ if and only if som
 $$ -1 - y_1 \le t \le 1 - y_1 , \quad -1 - y_2 \le t \le 1 - y_2 , \quad -1 \le t \le 1 . $$
 Such a $t$ exists if and only if each lower bound is at most each upper bound. The $3 \cdot 3 = 9$ pairs give $9$ inequalities. Three of them say $0 \le 2$, and the other six say
 $$ |y_1| \le 2 , \quad |y_2| \le 2 , \quad |y_1 - y_2| \le 2 . $$
-These are the six edges of the hexagon in the right part of @fig:pltp-shadow. The method is called Fourier-Motzkin elimination of $t$. Section 3.2 makes it a theorem, and our program confirms the counts $9$, $3$ and $6$.
+These are the six edges of the hexagon in part (b) of @fig:pltp-shadow. The method is called Fourier-Motzkin elimination of $t$. Section 3.2 makes it a theorem, and our program confirms the counts $9$, $3$ and $6$.
 
 ## Points or inequalities
 
@@ -26,7 +26,7 @@ with $2^n$ inequalities. For the proof, the second equality holds because $\sum_
 $$ x = \sum_i |x_i| \, (\operatorname{sign} x_i) e_i + \tfrac{1 - s}{2} \, e_1 + \tfrac{1 - s}{2} \, (-e_1) $$
 is a convex combination of the points $\pm e_i$, where $\operatorname{sign} 0 = 1$.
 
-So one of the two lists can be exponentially longer than the other. No method that writes out the other list can be fast for all polytopes. But two questions remain. Does the hull of each finite set have a finite list of inequalities? Is each bounded set of solutions of finitely many linear inequalities the hull of finitely many points? Section 3.3 proves that both answers are yes.
+So one of the two lists can be exponentially longer than the other. But two questions remain. Does the hull of each finite set have a finite list of inequalities? Is each bounded set of solutions of finitely many linear inequalities the hull of finitely many points? Section 3.3 proves that both answers are yes.
 
 ::: check chk:pltp-opening
 
