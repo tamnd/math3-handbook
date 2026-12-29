@@ -2,7 +2,7 @@
 title: Kinematic and Crofton formulas
 ---
 
-Move a convex body $L$ at random and intersect it with a fixed body $K$. What is the mean of $V_j(K \cap gL)$? Hadwiger's theorem answers this question twice, once in $K$ and once in $L$, and balls give the constants. A limit then gives Crofton's formula for random planes, and Buffon's needle problem is its first case.
+Move a convex body $L$ at random and intersect it with a fixed body $K$. What is the mean of $V_j(K \cap gL)$? Hadwiger's theorem answers this question twice, once in $K$ and once in $L$, and balls give the constants. A limit then gives **Crofton's formula** for random planes, and the problem of **Buffon's needle** is its first case.
 
 ## The measure on the motions
 

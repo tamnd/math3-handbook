@@ -257,6 +257,9 @@ symbols:
     local:
       - scope: G17/11-cube-complexes
         meaning: 'swaps of neighbouring letters that commute lead from the word w to the word w'', as w \sim w'''
+      - scope: G26/12-valuations
+        meaning: A and B are scissors congruent
+        concept: scissors-congruence
   - latex: '\operatorname{rref}(.)'
     meaning: the reduced echelon form of a matrix
     concept: reduced-echelon-form
@@ -20129,8 +20132,6 @@ symbols:
     local:
       - scope: F11
         meaning: a universe, a type whose elements are types
-      - scope: G26/12-valuations
-        meaning: 'the finite unions of convex bodies in R^n, as \mathcal{U}^n'
   - latex: '(x_i)_{i : \alpha}'
     meaning: the tree with the index type \alpha and the branches x_i, which stands for a set
     concept: sets-as-trees
@@ -22538,6 +22539,9 @@ symbols:
     concept: difference-body
     volume: G26
   # G26 Convex Geometry, Chapter 12
+  - latex: '\mathcal{U}^n'
+    meaning: 'the finite unions of convex bodies in R^n'
+    volume: G26
   - latex: '\nu_+'
     meaning: 'the invariant probability measure on the rotation group SO(n)'
     volume: G26

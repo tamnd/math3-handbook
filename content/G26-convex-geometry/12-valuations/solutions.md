@@ -54,7 +54,9 @@ $$ \tau_0 = \operatorname{conv}\{0, \, e_1, \, (\tfrac12, \tfrac12, 0), \, (\tfr
 and $\tau_1$ has the six corners $e_1$, $(\frac12, \frac12, 0)$, $(\frac13, \frac13, \frac13)$, $(1, 1, 0)$, $(1, \frac12, \frac12)$, $(\frac23, \frac23, \frac23)$.
 
 (c) We have $\varphi^{-1}(y) = (y_2, y_3, y_1 - 1)$ and $\varphi^{-2}(y) = (y_3, y_1 - 1, y_2 - 1)$. So
-$$ \varphi^{-1} \tau_1 = \operatorname{conv}\{0, \, (\tfrac12, 0, -\tfrac12), \, (\tfrac13, \tfrac13, -\tfrac23), \, e_1, \, (\tfrac12, \tfrac12, 0), \, (\tfrac23, \tfrac23, -\tfrac13)\}, \qquad \varphi^{-2} \tau_2 = \operatorname{conv}\{0, \, e_1, \, (\tfrac12, 0, -\tfrac12), \, (\tfrac23, -\tfrac13, -\tfrac13)\} . $$
+$$ \varphi^{-1} \tau_1 = \operatorname{conv}\{0, \, (\tfrac12, 0, -\tfrac12), \, (\tfrac13, \tfrac13, -\tfrac23), \, e_1, \, (\tfrac12, \tfrac12, 0), \, (\tfrac23, \tfrac23, -\tfrac13)\} , $$
+and
+$$ \varphi^{-2} \tau_2 = \operatorname{conv}\{0, \, e_1, \, (\tfrac12, 0, -\tfrac12), \, (\tfrac23, -\tfrac13, -\tfrac13)\} . $$
 Let $W$ be the prism. Each of the corners above satisfies $x_1 \ge x_2 \ge x_3 \ge x_1 - 1$ and $0 \le s \le 1$, so the three pieces lie in $W$. Each corner of $\tau_0$ has $x_3 \ge 0$. Each corner of $\varphi^{-1}\tau_1$ has $x_3 \le 0$ and $x_2 \ge 0$. Each corner of $\varphi^{-2}\tau_2$ has $x_2 \le 0$ and $x_3 \le 0$. So the planes $x_3 = 0$ and $x_2 = 0$ separate the pieces, and no two have a common interior point.
 
 In the plane $s = 0$ the three inequalities of $W$ give the triangle with the corners $0$, $(\frac23, -\frac13, -\frac13)$ and $(\frac13, \frac13, -\frac23)$, equilateral with the side $\sqrt{2/3}$ and the area $\sqrt{3}/6$. The planes $s = 0$ and $s = 1$ have the distance $1/\sqrt{3}$, and the walls of $W$ contain the direction $(1, 1, 1)$. So $W$ is a right prism of volume $1/6 = \operatorname{vol}(O)$. The union $U$ of the pieces is closed, and $W \setminus U$ is open in $W$ with volume $0$. If $x \in W \setminus U$, then by @lem:cvxh-segment the points near $x$ on a segment to an interior point of $W$ are interior points of $W$ outside $U$, and a small ball around one of them misses $U$. This ball has positive volume, a contradiction. So the pieces cut $W$.
@@ -158,48 +160,56 @@ By (c), (b) and (a), each prism of volume $w$ is scissors congruent to $[0, 1]^2
 :::
 
 ::: answer chk:vltn-opening
+
 1. Let the triangle have the corners $a = (0, 0)$, $b = (4, 0)$ and $c = (1, 1)$. Step 2 cuts along the segment between the midpoints $M = (\frac12, \frac12)$ and $N = (\frac52, \frac12)$ and turns the top triangle by $\pi$ about $N$. The result is the parallelogram with the corners $(0, 0)$, $(4, 0)$, $(\frac92, \frac12)$, $(\frac12, \frac12)$. A vertical cut at $x = \frac12$ and a move of the left triangle by $(4, 0)$ give the rectangle $[\frac12, \frac92] \times [0, \frac12]$ with the sides $4$ and $\frac12$.
 2. No. Cut $[0, 1]^2$ along $x_2 = \frac12$ and put the upper half to the right of the lower half. The square with the perimeter $4$ becomes $[0, 2] \times [0, \frac12]$ with the perimeter $5$.
 3. $T = \operatorname{conv}\{(0, 0), (1, 1), (0, 1)\}$, $Q = \operatorname{conv}\{(0, 0), (1, 0), (1, 1)\}$ and $T + (1, 0) = \operatorname{conv}\{(1, 0), (2, 1), (1, 1)\}$. Then $Q \cup (T + (1, 0))$ is the parallelogram $P(1)$ with the corners $(0, 0)$, $(1, 0)$, $(2, 1)$, $(1, 1)$.
 :::
 
 ::: answer chk:vltn-valuations
+
 1. Each edge meets its two neighbours, and the two pairs of opposite edges are disjoint. Each triple contains an opposite pair. So $\chi = 4 - 4 = 0$.
 2. No. With $K = [0, 1]^2$ and $L = [1, 2] \times [0, 1]$, the left side of @eq:vltn-valuation is $2^2 + 0 = 4$ and the right side is $1 + 1 = 2$.
 3. The body $K_1$ lies in the interior of each half-space $\langle x, w_i \rangle \le h_{K_1}(w_i) + 1/k$, so Step 1 applies each time. Step 1 keeps a counterexample with $m$ members and the sum $1$. If a member became empty, there would be a counterexample with fewer than $m$ nonempty members, against the choice of $m$.
 :::
 
 ::: answer chk:vltn-dehn
+
 1. All $12$ edges have the angle $\pi/2$, and $f(\pi/2) = f(\pi)/2 = 0$. So $D_f = 0$.
 2. The plane through two opposite edges cuts the cube into two prisms. The diagonals of two faces become edges of both prisms, of length $\sqrt{2}$, with the angles $\pi/2$ and $\pi/2$. They are not edges of the cube. So @prop:vltn-dehn-invariant needs $2\sqrt{2} f(\pi/2) + 2\sqrt{2} f(\pi/2) = 2\sqrt{2} f(\pi) = 0$.
 3. $\cos(\pi - \theta) = -\cos\theta = -\frac13$ and $\pi - \theta \in [0, \pi]$. Adjacent faces of the octahedron with the corners $\pm e_i$ have the normals $(1, 1, 1)/\sqrt{3}$ and $(1, 1, -1)/\sqrt{3}$, with the inner product $\frac13$, so the angle is $\pi - \theta$. With edges of length $2$, $D_f = 12 \cdot 2 \cdot f(\pi - \theta) = -24 f(\theta)$.
 :::
 
 ::: answer chk:vltn-klain
+
 1. $\varphi(v_1, v_2) = |\det(v_1, v_2)| \, \mu([0, 1]^2) = 6 \mu([0, 1]^2)$, which is $0$ under the hypothesis of @thm:vltn-klain.
 2. The upper edges have $\langle u_F, v \rangle > 0$: the right edge, with $u_F = e_1$, and the top edge, with $u_F = e_2$. The shadow $\pi(P)$ on the line $v^\perp$ is the segment from $(\frac12, -\frac12)$ to $(-\frac12, \frac12)$, of length $\sqrt{2}$.
 3. Step 3 gives $\mu(P + [0, v]) = \mu(P)$ only when $\psi_v(\pi(P)) = 0$, and Step 2 gives this only for symmetric shadows. The example after the proof has $\psi_{e_3} = \frac34$ on a triangle. Also, $K + [0, v]$ must again be symmetric for the induction over the segments of a zonotope.
 :::
 
 ::: answer chk:vltn-volume
+
 1. The sides opposite to $(0, 0)$, $(4, 0)$ and $(0, 3)$ have the lengths $5$, $3$ and $4$. So $z = (5 \cdot (0, 0) + 3 \cdot (4, 0) + 4 \cdot (0, 3))/12 = (1, 1)$ and $\rho = 2 \cdot 6/12 = 1$. The feet are $(1, 0)$, $(0, 1)$ and $(1, 1) + \frac15 (3, 4) = (\frac85, \frac95)$.
 2. $M$ is the cube without the two corner tetrahedra at $0$ and at $(1, 1, 1)$. It has the six corners $e_i$ and $e_i + e_j$, and eight triangular faces: two in the cutting planes and one in each face of the cube. It is an octahedron, symmetric under $\lambda \mapsto (1, 1, 1) - \lambda$, with the volume $1 - 2 \cdot \frac16 = \frac23$.
 3. The map $x \mapsto v - x$ has the linear part $-I$ with $\det(-I) = (-1)^n$. For $n = 2$ it is a rotation, so $v - \Delta$ is a proper image of $\Delta$. For $n = 3$ it reverses the orientation, and a simplex need not have a mirror symmetry. So Step 1 cuts $\Delta$ into pieces that come in mirror pairs.
 :::
 
 ::: answer chk:vltn-hadwiger
+
 1. The constant $1$ is $1 \cdot V_0 + 0 \cdot V_1$, and the length is $0 \cdot V_0 + 1 \cdot V_1$.
 2. By @thm:mixv-steiner with $s = 1$, $\operatorname{area}(K + B) = \kappa_2 V_0 + \kappa_1 V_1 + V_2 = \pi V_0 + 2V_1 + V_2$.
 3. No. It is continuous, motion invariant and homogeneous of degree $2$. If it were a valuation, @cor:vltn-homogeneous would give $V_1^2 = c V_2$. A segment of length $1$ has $V_1^2 = 1$ and $V_2 = 0$.
 :::
 
 ::: answer chk:vltn-kinematic
+
 1. $2\pi(\pi + \pi) + 2\pi \cdot 2\pi = 8\pi^2$. Directly: the discs meet if and only if $|t| \le 2$, a disc of area $4\pi$, for each of the rotations of total measure $2\pi$.
 2. By @eq:vltn-crofton with $n = 3$, $q = 1$ and $j = 0$, the measure is $c_{302} V_2([0, 1]^3) = \frac12 \cdot 3 = \frac32$.
 3. The mean is $2\ell/(\pi d) = 4/\pi \approx 1.27$. It exceeds $1$, so it is not a probability: a needle of length $2d$ can meet two or three lines.
 :::
 
 ::: answer chk:vltn-beyond
+
 1. $K + [0, e_1]$ is the union of $K$ and the area that $K$ sweeps out when it moves by $e_1$, so $\operatorname{vol}(K + [0, e_1]) = \operatorname{vol}(K) + h_K(e_2) + h_K(-e_2)$. So $\mu_0 = 0$, $\mu_1(K) = h_K(e_2) + h_K(-e_2)$, the width in the direction $e_2$, and $\mu_2$ is the area.
 2. From $\operatorname{vol}(K + t[0, e_1]) = \operatorname{vol}(K) + 2t V(K, [0, e_1])$ we get $V(K, [0, e_1]) = \frac12 \mu_1(K)$. It is $0$ for $[0, e_1]$ and $\frac12$ for $[0, e_2]$, so it is not rotation invariant. It is even, since $h_{-K}(u) = h_K(-u)$.
 3. @thm:vltn-alesker gives only limits of combinations of mixed volumes, and these combinations need not be invariant under rotations. To get @thm:vltn-hadwiger one would still have to show that the invariant limits are combinations of the $V_j$, which is the content of that theorem.

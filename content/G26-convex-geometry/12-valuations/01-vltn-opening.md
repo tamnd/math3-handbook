@@ -9,7 +9,7 @@ Cut the rectangle $[0, 2] \times [0, 1]$ along the line $x = 1$, and put the rig
 In this chapter a polytope in $\mathbb{R}^n$ is the convex hull of finitely many points, and a polygon is a polytope in the plane. A proper rigid motion is a map $g(x) = \rho x + t$ with $\rho \in SO(n)$, a rotation, and $t \in \mathbb{R}^n$. It keeps lengths, angles and volumes, and it maps polytopes to polytopes.
 
 ::: definition def:vltn-scissors (Cut and scissors congruence) {lean="none: Mathlib has no scissors congruence"}
-A **cut** of a set $A \subseteq \mathbb{R}^n$ is a list of polytopes $A_1, \dots, A_m$ with interior points such that $A = A_1 \cup \dots \cup A_m$ and no two of the $A_i$ have a common interior point. Two sets $A$ and $B$ are **scissors congruent** if there are cuts $A_1, \dots, A_m$ of $A$ and $B_1, \dots, B_m$ of $B$ and proper rigid motions $g_1, \dots, g_m$ with $g_i A_i = B_i$ for each $i$. We write $A \sim B$.
+A *cut* of a set $A \subseteq \mathbb{R}^n$ is a list of polytopes $A_1, \dots, A_m$ with interior points such that $A = A_1 \cup \dots \cup A_m$ and no two of the $A_i$ have a common interior point. Two sets $A$ and $B$ are **scissors congruent** if there are cuts $A_1, \dots, A_m$ of $A$ and $B_1, \dots, B_m$ of $B$ and proper rigid motions $g_1, \dots, g_m$ with $g_i A_i = B_i$ for each $i$. We write $A \sim B$.
 :::
 
 A set with a cut is a finite union of polytopes with interior points. Such a set is a polyhedral set, or a polygonal set if $n = 2$. Scissors congruent sets have the same volume, because the boundary of a polytope has volume $0$, so the volume of $A$ is the sum of the volumes of the pieces.
@@ -46,17 +46,13 @@ Step 4: a rectangle with the sides $b$ and $a$ is scissors congruent to one with
 Now move the rectangles of all the triangles of $A$ on top of each other, as the rectangles $[0, 1] \times [y_{i-1}, y_i]$. By @lem:vltn-transitive, $A \sim [0, 1] \times [0, \operatorname{area}(A)]$.
 :::
 
-::: figure fig:vltn-cut {fig=g26-vltn-cut width=0.95}
-The steps of @thm:vltn-bolyai-gerwien. (a) A triangle cut through the midpoints $M$, $N$ of two sides; the top piece turns by $\pi$ about $N$. (b) The parallelogram $P(x)$ is $T \cup Q$, and $P(x + r)$ is $Q \cup (T + (b, 0))$. (c) A rectangle and the parallelogram with a side of length $1$.
-:::
-
 ::: example ex:vltn-rectangle-square (A rectangle becomes a square)
 The rectangle $R = [0, 3] \times [0, 1]$ and the square of side $\sqrt{3}$ are scissors congruent. The program `cut` of `examples/G26/valuations` follows Steps 3 and 4 and forms the common refinement of @lem:vltn-transitive. It finds a common cut into $6$ pieces and checks that the areas add up to $3$.
 :::
 
 ## The question in space
 
-For polyhedra the same theorem would make volume a matter of cutting and moving. Hilbert asked for a proof that this is impossible, in the third problem of his lecture of 1900 [@hilbert1902b]. In the English translation it asks for "two tetrahedra of equal bases and equal altitudes which can in no way be split up into congruent tetrahedra, and which cannot be combined with congruent tetrahedra to form two polyhedra which themselves could be split up into congruent tetrahedra." Such tetrahedra have the same volume. Dehn found them a year later [@dehn1901]. @sec:vltn-dehn gives his proof, and @ex:vltn-hilbert-pair gives two tetrahedra of the kind that Hilbert asked for.
+For polyhedra the same theorem would make volume a matter of cutting and moving. Hilbert asked for a proof that this is impossible, in the third problem of his lecture of 1900 [@hilbert1902b]. In the English translation it asks for "two tetrahedra of equal bases and equal altitudes which can in no way be split up into congruent tetrahedra". It also asks that the two stay so after we add congruent tetrahedra to both. Such tetrahedra have the same volume. Dehn found them a year later [@dehn1901]. @sec:vltn-dehn gives his proof, and @ex:vltn-hilbert-pair gives two tetrahedra of the kind that Hilbert asked for.
 
 The tool of Dehn is a function on polyhedra that adds up over the pieces of a cut. Volume is one such function. @sec:vltn-valuations studies the functions with this property on convex bodies, the valuations.
 

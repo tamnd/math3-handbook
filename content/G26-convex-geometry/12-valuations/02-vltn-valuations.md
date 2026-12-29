@@ -58,6 +58,8 @@ Step 2: let $w_1, w_2, \dots$ be dense in $S^{n-1}$, and let $Q_k$ be the inters
 Step 3: the family $K_i \cap K_1$ is again a counterexample with $m$ nonempty members. Apply Step 2 to it with $K_2$ in place of $K_1$, then with $K_3$, and so on. At the end, $K = K_1 \cap \dots \cap K_m$ is nonempty and $\big( \sum_i \alpha_i \big) \mu(K) = 1$. But at a point $x \in K$ the relation gives $\sum_i \alpha_i \mathbf{1}_{K_i}(x) = \sum_i \alpha_i = 0$. This contradiction proves the lemma.
 :::
 
+The lemma gives **Groemer's extension theorem**.
+
 ::: theorem thm:vltn-groemer (Groemer's extension theorem) {lean="none: Mathlib has no valuations on convex bodies"}
 Let $\mu$ be a continuous valuation on $\mathcal{K}^n$. Then $\mu$ has exactly one extension to $\mathcal{U}^n$ that satisfies @eq:vltn-valuation for all $K, L \in \mathcal{U}^n$. For $K_1, \dots, K_m \in \mathcal{K}^n$ it is given by the inclusion-exclusion formula
 $$ \mu(K_1 \cup \dots \cup K_m) = \sum_{\emptyset \ne I \subseteq \{1, \dots, m\}} (-1)^{|I| - 1} \mu(K_I) . $$ {#eq:vltn-inclusion-exclusion}
@@ -103,7 +105,7 @@ Apply @thm:vltn-groemer to the constant valuation $1$.
 The number $\chi(A)$ is the Euler characteristic of $A$. By @eq:vltn-nerve it does not depend on the space around $A$: a union of convex bodies in a hyperplane has the same $\chi$ in the hyperplane and in $\mathbb{R}^n$. Three discs that meet two by two, with no common point, enclose a hole, and $\chi = 3 - 3 + 0 = 0$, as in @fig:vltn-euler.
 
 ::: figure fig:vltn-euler {fig=g26-vltn-euler width=0.85}
-(a) Three discs $D_1, D_2, D_3$ that meet two by two, with no point in all three: $\chi = 3 - 3 = 0$. (b) The sweep of @prop:vltn-sweep: the number of pieces of the section by the line $x_2 = t$, and the jumps of this number from $t$ to just above $t$.
+(a) Three discs $D_1, D_2, D_3$ that meet two by two, with no point in all three: $\chi = 3 - 3 = 0$. (b) The sweep of @prop:vltn-sweep: the number of pieces of the section by the line $x_2 = t$, and the jumps of this number from $t$ to values a little above $t$.
 :::
 
 ::: proposition prop:vltn-sweep (The sweep formula) {lean="none: Mathlib has no Euler characteristic of unions of convex sets"}

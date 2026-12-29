@@ -11,7 +11,7 @@ Let $A = K \cup L$ with $K = [0, 2] \times [0, 1] \times [0, 1]$ and $L = [1, 3]
 :::
 
 ::: exercise exr:vltn-six-figures {level=1}
-Find $\chi$ of these six sets: (a) two points; (b) the boundary of a triangle; (c) the union of the six edges of a tetrahedron; (d) the boundary of a cube; (e) the frame $[0, 3]^2$ without the open square $(1, 2)^2$; (f) three discs in a row, where each disc meets only its neighbours.
+Find $\chi$ of these six sets. (a) Two points. (b) The boundary of a triangle. (c) The union of the six edges of a tetrahedron. (d) The boundary of a cube. (e) The frame $[0, 3]^2$ without the open square $(1, 2)^2$. (f) Three discs in a row, where each disc meets only its neighbours.
 :::
 
 ::: exercise exr:vltn-dehn-box {level=1}

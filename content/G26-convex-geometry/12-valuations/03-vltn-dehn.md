@@ -14,7 +14,7 @@ the sum over the edges of $P$. Rigid motions, also those that reverse the orient
 
 To compare $P$ with the pieces of a cut, we measure the angle of $P$ around a line at each point. Let $d$ be a unit vector, $D$ the unit disc in $d^\perp$, and $Z = D + [-1, 1] d$, a cylinder of volume $2\pi$. For a point $x$ put
 $$ \alpha_P(x) = r^{-3} \operatorname{vol}\big( P \cap (x + rZ) \big) \quad \text{for small } r > 0 . $$
-By @thm:pltp-facets, the inequalities of the facets that miss $x$ are strict at $x$, so near $x$ the set $P$ agrees with $x + T$, where $T$ is the cone of the inequalities of the facets through $x$. Since $T$ is a cone, the right side does not depend on $r$ once $r$ is small.
+By @thm:pltp-facets, the inequalities of the facets that miss $x$ are strict at $x$. So near $x$ the set $P$ agrees with $x + T$, where $T$ is the cone of the inequalities of the facets through $x$. Since $T$ is a cone, the right side does not depend on $r$ once $r$ is small.
 
 ::: proposition prop:vltn-dehn-invariant (The Dehn invariant adds up) {lean="none: Mathlib has no Dehn invariant"}
 Let $P_1, \dots, P_m$ be a cut of a polyhedron $P$, and let $V$ contain the angles of $P$ and of all $P_i$. Then $D_f(P) = D_f(P_1) + \dots + D_f(P_m)$.
@@ -34,7 +34,7 @@ A polyhedral set $A$ with a cut $A_1, \dots, A_m$ gets the value $D_f(A) = \sum_
 
 ## The theorem of Dehn
 
-For a right prism over a convex polygon with $k$ corners and the height $h$, the angles at the vertical edges are the angles of the polygon, with the sum $(k - 2)\pi$, and the other angles are $\pi/2$. So $D_f = h \, f((k - 2)\pi) + 2p \, f(\pi/2) = 0$, where $p$ is the perimeter of the polygon, since $f(\pi/2) = f(\pi)/2 = 0$. In particular $D_f = 0$ for each box.
+For a right prism over a convex polygon with $k$ corners and the height $h$, the angles at the vertical edges are the angles of the polygon, with the sum $(k - 2)\pi$. The other angles are $\pi/2$. So $D_f = h \, f((k - 2)\pi) + 2p \, f(\pi/2) = 0$, where $p$ is the perimeter of the polygon, since $f(\pi/2) = f(\pi)/2 = 0$. In particular $D_f = 0$ for each box.
 
 ::: lemma lem:vltn-arccos (An irrational angle) {lean="none: the proof is a short computation with integers"}
 The number $\arccos(1/3)/\pi$ is irrational.

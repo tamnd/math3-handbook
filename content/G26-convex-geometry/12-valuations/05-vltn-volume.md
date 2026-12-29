@@ -2,7 +2,7 @@
 title: The volume theorem
 ---
 
-Volume is a continuous simple valuation that does not change under rigid motions. This section shows that each such valuation is a multiple of the volume. With @thm:vltn-klain we know that the valuation vanishes on centrally symmetric bodies once it vanishes on the unit cube. A simplex is not symmetric, but it fits with its mirror image and a symmetric middle part into a parallelotope, and a cut shows that the mirror image has the same value.
+Volume is a continuous simple valuation that does not change under rigid motions. This section proves **Klain's volume theorem**: each such valuation is a multiple of the volume. With @thm:vltn-klain we know that the valuation vanishes on centrally symmetric bodies once it vanishes on the unit cube. A simplex is not symmetric, but it fits with its mirror image and a symmetric middle part into a parallelotope, and a cut shows that the mirror image has the same value.
 
 ## The mirror cut
 
@@ -46,7 +46,7 @@ For $n = 2$ the middle part is a segment and $\Pi = \Delta \cup (v - \Delta)$. H
 Step 3: by @lem:vltn-triangulation and @prop:vltn-simple-additive, $\nu(P) = 0$ for each polytope $P$ with interior points, and $\nu(P) = 0$ for the others since $\nu$ is simple. By @thm:cbod-polytopes each convex body is a limit of polytopes, and $\nu$ is continuous, so $\nu = 0$.
 :::
 
-The proof uses rotations only in Step 1 and in the case $n = 2$. Translation invariance alone does not suffice: @sec:vltn-klain gives a continuous simple translation invariant valuation on $\mathcal{K}^3$ that vanishes on the cube but not on a prism.
+The proof uses rotations only in Step 1 and in the case $n = 2$. Translation invariance by itself does not suffice: @sec:vltn-klain gives a continuous simple translation invariant valuation on $\mathcal{K}^3$ that vanishes on the cube but not on a prism.
 
 ::: check chk:vltn-volume
 
