@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G26-convex-geometry/01-helly/exercises.md
-source_hash: "6ccb4e4e"
+source_hash: "ea7cf0c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Cho $C_1, \dots, C_N$ là các tập lồi compact trong $\mathbb{R}^n$ với $N
 ## Cùng trao đổi
 
 1. Định lý Helly kiểm tra mỗi lần $n + 1$ tập. Những sự kiện nào trong chứng minh thay đổi nếu các tập không lồi?
-2. Định lý Carathéodory đếm số điểm, và định lý Steinitz đếm số điểm cho điểm trong. Tại sao số thứ hai tăng gấp đôi?
+2. Định lý Carathéodory đếm số điểm, và định lý Steinitz đếm số điểm cho điểm trong. Tại sao số thứ hai là $2n$ chứ không phải $n + 1$?
 3. Chương này có hai chứng minh cho điểm trung tâm. Chứng minh nào cho bạn biết nhiều hơn về điểm đó?
 
 Dự án: viết một chương trình tìm một phân hoạch Tverberg của $(r - 1)(n + 1) + 1$ điểm theo chứng minh của @thm:cvxh-tverberg. Dựng các điểm tensor, chạy một phép tìm kiếm tô màu để tìm một tập cầu vồng có bao lồi chứa $0$, rồi đọc ra các phần. So sánh tốc độ của chương trình này với phép tìm kiếm của chương.

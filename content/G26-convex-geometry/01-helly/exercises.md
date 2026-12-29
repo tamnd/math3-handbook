@@ -77,7 +77,7 @@ Let $C_1, \dots, C_N$ be compact convex sets in $\mathbb{R}^n$ with $N \ge n + 1
 ## Talk about it
 
 1. Helly's theorem tests $n + 1$ sets at a time. Which facts of the proof change if the sets are not convex?
-2. Carathéodory's theorem counts points, and Steinitz' theorem counts points for interior points. Why does the second number double?
+2. Carathéodory's theorem counts points, and Steinitz' theorem counts points for interior points. Why is the second number $2n$ and not $n + 1$?
 3. The centre point has two proofs in this chapter. Which one tells you more about the point?
 
 Project: write a program that finds a Tverberg partition of $(r - 1)(n + 1) + 1$ points by the proof of @thm:cvxh-tverberg. Build the tensor points, run a colourful search for a rainbow set whose hull contains $0$, and read off the parts. Compare its speed with the search of the chapter.
