@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-mjst-boundary.py in Vietnamese.
+alt:
+  d9-mjst-boundary: "Hai hình vuông từ -2.5 đến 2.5 theo cả hai tọa độ, với các đường tròn chấm chấm bán kính 1 và 2 quanh gốc tọa độ. Hình trái: nửa mặt phẳng bên trái đường thẳng đứng x_1 = -0.52 được tô nhạt, và một dải rộng 0.3 ở bên phải đường thẳng đó được tô đậm hơn. Hình phải: một hình tròn bán kính 0.84 quanh gốc tọa độ được tô nhạt, và một vành khuyên rộng 0.3 quanh nó được tô đậm hơn. Cả hai tập có độ đo Gauss 0.3; vành khuyên nằm ở nơi khối lượng dày đặc và có độ đo lớn hơn."
