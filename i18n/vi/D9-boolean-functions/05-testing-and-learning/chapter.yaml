@@ -1,9 +1,9 @@
 title: "Phép thử và việc học"
-budget: 39
+budget: 36
 concepts: [blr-test, self-correction, dictator-test, spectral-concentration, uniform-distribution-learning, low-degree-algorithm, dnf-width, goldreich-levin-algorithm, spectral-one-norm]
 figures: [d9-tlrn-three-points, d9-tlrn-cubes, d9-tlrn-dictator, d9-tlrn-tail, d9-tlrn-examples, d9-tlrn-dnf, d9-tlrn-search]
 sources: [odonnell2014, blumlubyrubinfeld1993, bellareetal1996, hastad2001, goldreichlevin1989, linialmansournisan1993, kushilevitzmansour1993, bshoutytamon1996, klivansodonnellservedio2004, mosselodonnellservedio2004, friedgutkalai1996, shmalo2026, potapov2026, gonzalez2026, hoeffding1963, mathlib2026]
 source: content/D9-boolean-functions/05-testing-and-learning/chapter.yaml
-source_hash: "1a95ac83"
+source_hash: "0580a0de"
 translator: agent
 reviewed_by: ""

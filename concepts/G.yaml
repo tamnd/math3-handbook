@@ -756,6 +756,7 @@
   home: G2/05-affine-geometry/01-afg-spaces
   prerequisites: [affine-combination, basis]
   mathlib: AffineBasis.coord
+  first_met: G24/09-barycentric/01-bry-areas
 - id: affine-subspace
   term:
     en: affine subspace
@@ -1571,6 +1572,7 @@
     vi: [các điểm ở vô cực]
   home: G2/08-projective-plane/01-rpp-perspective
   prerequisites: [incidence-geometry, finite-affine-plane]
+  first_met: G24/11-poles-polars/01-plh-cross-ratio
 - id: line-at-infinity
   term:
     en: line at infinity
@@ -1653,6 +1655,7 @@
     vi: []
   home: G2/08-projective-plane/05-rpp-desargues-pappus
   prerequisites: [projective-plane, determinant]
+  first_met: G24/04-ceva-menelaus/05-cev-lines
 - id: desarguesian-plane
   term:
     en: Desarguesian plane
@@ -1671,6 +1674,7 @@
     vi: []
   home: G2/08-projective-plane/05-rpp-desargues-pappus
   prerequisites: [projective-plane, field]
+  first_met: G24/12-pascal-feuerbach/01-pbf-pascal
 # G2 Classical Geometry, Chapter 10: The hyperboloid model and the Lorentz group.
 - id: lorentz-form
   term:
@@ -2088,6 +2092,7 @@
     vi: []
   home: G2/09-projective-maps/03-pmap-cross-ratio
   prerequisites: [projective-space, determinant]
+  first_met: G24/11-poles-polars/01-plh-cross-ratio
 - id: harmonic-quadruple
   term:
     en: harmonic quadruple
@@ -2097,6 +2102,7 @@
     vi: []
   home: G2/09-projective-maps/03-pmap-cross-ratio
   prerequisites: [projective-cross-ratio]
+  first_met: G24/11-poles-polars/02-plh-harmonic
 - id: complete-quadrangle
   term:
     en: complete quadrangle
@@ -2115,6 +2121,7 @@
     vi: []
   home: G2/09-projective-maps/04-pmap-perspectivities
   prerequisites: [projective-plane]
+  first_met: G24/11-poles-polars/01-plh-cross-ratio
 - id: projectivity
   term:
     en: projectivity
@@ -2142,6 +2149,7 @@
     vi: []
   home: G2/09-projective-maps/06-pmap-pascal
   prerequisites: [projective-conic, bilinear-form]
+  first_met: G24/11-poles-polars/04-plh-polar
 - id: pascal-theorem
   term:
     en: Pascal's theorem
@@ -2151,6 +2159,7 @@
     vi: []
   home: G2/09-projective-maps/06-pmap-pascal
   prerequisites: [projective-conic]
+  first_met: G24/12-pascal-feuerbach/01-pbf-pascal
 
 # G2 Classical Geometry, Chapter 2: Isometries of the plane.
 # euclidean-isometry is the isometry of the Euclidean plane; N3 homes isometry of metric spaces, which is not in the closure of G2.
@@ -2247,6 +2256,7 @@
     vi: []
   home: G2/02-plane-isometries/06-ipl-similarities
   prerequisites: [similarity-transformation]
+  first_met: G24/06-homothety-spiral/01-hmt-homothety
   mathlib: AffineMap.homothety
 - id: spiral-similarity
   term:
@@ -2257,6 +2267,7 @@
     vi: []
   home: G2/02-plane-isometries/06-ipl-similarities
   prerequisites: [similarity-transformation, dilation]
+  first_met: G24/06-homothety-spiral/04-hmt-spiral
 # G2 Classical Geometry, Chapter 3: Isometries of space.
 - id: screw-motion
   term:
@@ -3331,6 +3342,7 @@
     en: [circle inversion]
     vi: []
   home: G2/11-disc-half-plane/01-pdh-inversion
+  first_met: G24/10-circle-inversion/01-ivc-map
   prerequisites: [circle, complex-plane]
 - id: generalized-circle
   term:
@@ -3350,6 +3362,7 @@
     vi: []
   home: G2/11-disc-half-plane/01-pdh-inversion
   prerequisites: [circle, tangent-line]
+  first_met: G24/03-radical-axis/04-rax-centre
 - id: inversive-group
   term:
     en: inversive group
@@ -14368,6 +14381,269 @@
     vi: [các góc định hướng]
   home: G24/01-directed-angles/02-dan-lines
   prerequisites: [line, angle-of-inclination]
+# G24 Olympiad Geometry, Chapter 2: Cyclic quadrilaterals and angle chasing.
+- id: orthic-triangle
+  term:
+    en: orthic triangle
+    vi: tam giác trực tâm
+  forms:
+    en: [orthic triangles]
+    vi: [tam giác tạo bởi ba chân đường cao]
+  home: G24/02-angle-chasing/01-cyq-altitudes
+  prerequisites: [altitude-of-triangle, orthocentre, triangle]
+- id: antiparallel-lines
+  term:
+    en: antiparallel lines
+    vi: hai đường thẳng đối song
+  forms:
+    en: [antiparallel, antiparallel line]
+    vi: [đối song, đường thẳng đối song]
+  home: G24/02-angle-chasing/02-cyq-antiparallel
+  prerequisites: [triangle, cyclic-quadrilateral, tangent-to-circle]
+- id: complete-quadrilateral
+  term:
+    en: complete quadrilateral
+    vi: tứ giác toàn phần
+  forms:
+    en: [complete quadrilaterals]
+    vi: []
+  home: G24/02-angle-chasing/04-cyq-miquel
+  prerequisites: [triangle]
+- id: miquel-point
+  term:
+    en: Miquel point
+    vi: điểm Miquel
+  forms:
+    en: [Miquel points]
+    vi: []
+  home: G24/02-angle-chasing/04-cyq-miquel
+  prerequisites: [complete-quadrilateral, circumcircle]
+
+# G24 Olympiad Geometry, Chapter 3: The power of a point and the radical axis.
+- id: directed-length
+  term:
+    en: directed length
+    vi: độ dài đại số
+  forms:
+    en: [directed lengths]
+    vi: []
+  home: G24/03-radical-axis/01-rax-directed-lengths
+  prerequisites: [line, line-segment]
+- id: radical-axis
+  term:
+    en: radical axis
+    vi: trục đẳng phương
+  forms:
+    en: [radical axes]
+    vi: []
+  home: G24/03-radical-axis/03-rax-axis
+  prerequisites: [power-of-a-point, circle]
+- id: radical-centre
+  term:
+    en: radical centre
+    vi: tâm đẳng phương
+  forms:
+    en: [radical centres]
+    vi: []
+  home: G24/03-radical-axis/04-rax-centre
+  prerequisites: [radical-axis]
+- id: coaxal-circles
+  term:
+    en: coaxal circles
+    vi: các đường tròn đồng trục
+  forms:
+    en: [coaxal, coaxal family, coaxal families]
+    vi: [đồng trục, họ đường tròn đồng trục]
+  home: G24/03-radical-axis/05-rax-coaxal
+  prerequisites: [radical-axis]
+# G24 Olympiad Geometry, Chapter 4: Ceva and Menelaus.
+- id: cevian
+  term:
+    en: cevian
+    vi: đường cevian
+  forms:
+    en: [cevians]
+    vi: [các đường cevian]
+  home: G24/04-ceva-menelaus/01-cev-ratios
+  prerequisites: [triangle, line]
+- id: signed-area-of-triangle
+  term:
+    en: signed area of a triangle
+    vi: diện tích đại số của tam giác
+  forms:
+    en: [signed areas of triangles]
+    vi: []
+  home: G24/04-ceva-menelaus/01-cev-ratios
+  prerequisites: [triangle, area, signed-area]
+- id: ceva-theorem
+  term:
+    en: Ceva's theorem
+    vi: định lý Ceva
+  forms:
+    en: [theorem of Ceva]
+    vi: []
+  home: G24/04-ceva-menelaus/02-cev-ceva
+  prerequisites: [cevian, concurrent-lines, ratio]
+- id: menelaus-theorem
+  term:
+    en: Menelaus's theorem
+    vi: định lý Menelaus
+  forms:
+    en: [theorem of Menelaus]
+    vi: []
+  home: G24/04-ceva-menelaus/03-cev-menelaus
+  prerequisites: [collinear, ratio, triangle]
+- id: gergonne-point
+  term:
+    en: Gergonne point
+    vi: điểm Gergonne
+  forms:
+    en: [Gergonne points]
+    vi: []
+  home: G24/04-ceva-menelaus/04-cev-uses
+  prerequisites: [incircle, ceva-theorem, concurrent-lines]
+# G24 Olympiad Geometry, Chapter 5: The circles of a triangle.
+- id: medial-triangle
+  term:
+    en: medial triangle
+    vi: tam giác trung bình
+  forms:
+    en: [medial triangles]
+    vi: []
+  home: G24/05-triangle-circles/01-tcc-nine-point
+  prerequisites: [triangle, midpoint]
+- id: excircle
+  term:
+    en: excircle
+    vi: đường tròn bàng tiếp
+  forms:
+    en: [excircles, exradius, exradii]
+    vi: [bán kính đường tròn bàng tiếp]
+  home: G24/05-triangle-circles/02-tcc-excircles
+  prerequisites: [incircle, tangent-to-circle]
+- id: excentre
+  term:
+    en: excentre
+    vi: tâm đường tròn bàng tiếp
+  forms:
+    en: [excentres]
+    vi: []
+  home: G24/05-triangle-circles/02-tcc-excircles
+  prerequisites: [excircle, incentre]
+- id: nagel-point
+  term:
+    en: Nagel point
+    vi: điểm Nagel
+  forms:
+    en: []
+    vi: []
+  home: G24/05-triangle-circles/03-tcc-excentral
+  prerequisites: [excircle, concurrent-lines]
+- id: pedal-triangle
+  term:
+    en: pedal triangle
+    vi: tam giác thùy túc
+  forms:
+    en: [pedal triangles]
+    vi: []
+  home: G24/05-triangle-circles/05-tcc-simson
+  prerequisites: [triangle, foot-of-perpendicular]
+- id: simson-line
+  term:
+    en: Simson line
+    vi: đường thẳng Simson
+  forms:
+    en: [Simson lines]
+    vi: []
+  home: G24/05-triangle-circles/05-tcc-simson
+  prerequisites: [pedal-triangle, circumcircle]
+
+# G24 Olympiad Geometry, Chapter 6: Homothety and spiral similarity.
+- id: centre-of-similitude
+  term:
+    en: centre of similitude
+    vi: tâm vị tự của hai đường tròn
+  forms:
+    en: [centres of similitude, outer centre of similitude, inner centre of similitude]
+    vi: [tâm vị tự, tâm vị tự ngoài, tâm vị tự trong]
+  home: G24/06-homothety-spiral/02-hmt-two-circles
+  prerequisites: [enlargement, circle]
+# G24 Olympiad Geometry, Chapter 7: Lengths by trigonometry.
+- id: isogonal-conjugate
+  term:
+    en: isogonal conjugate
+    vi: điểm liên hợp đẳng giác
+  forms:
+    en: [isogonal conjugates]
+    vi: []
+  home: G24/07-lengths-sines/03-lgt-isogonal
+  prerequisites: [angle-bisector, reflection-in-a-line, concurrent-lines]
+- id: symmedian
+  term:
+    en: symmedian
+    vi: đường đối trung
+  forms:
+    en: [symmedians]
+    vi: [các đường đối trung]
+  home: G24/07-lengths-sines/03-lgt-isogonal
+  prerequisites: [median-of-triangle, angle-bisector, reflection-in-a-line]
+- id: stewart-theorem
+  term:
+    en: Stewart's theorem
+    vi: định lý Stewart
+  forms:
+    en: [theorem of Stewart]
+    vi: []
+  home: G24/07-lengths-sines/04-lgt-stewart
+  prerequisites: [cevian, law-of-cosines]
+- id: ptolemy-theorem
+  term:
+    en: Ptolemy's theorem
+    vi: định lý Ptolemy
+  forms:
+    en: [theorem of Ptolemy]
+    vi: []
+  home: G24/07-lengths-sines/05-lgt-ptolemy
+  prerequisites: [cyclic-quadrilateral, pedal-triangle, simson-line]
+
+# G24 Olympiad Geometry, Chapter 11: Poles, polars and harmonic division.
+- id: apollonius-circle
+  term:
+    en: circle of Apollonius
+    vi: đường tròn Apollonius
+  forms:
+    en: [Apollonius circle, circles of Apollonius]
+    vi: [các đường tròn Apollonius]
+  home: G24/11-poles-polars/02-plh-harmonic
+  prerequisites: [circle, harmonic-quadruple, inversion]
+- id: harmonic-quadrilateral
+  term:
+    en: harmonic quadrilateral
+    vi: tứ giác điều hòa
+  forms:
+    en: [harmonic quadrilaterals]
+    vi: [các tứ giác điều hòa]
+  home: G24/11-poles-polars/03-plh-quadrilateral
+  prerequisites: [cyclic-quadrilateral, projective-cross-ratio, harmonic-quadruple]
+# G24 Olympiad Geometry, Chapter 12: Pascal, Brianchon and Feuerbach.
+- id: brianchon-theorem
+  term:
+    en: Brianchon's theorem
+    vi: định lý Brianchon
+  forms:
+    en: [theorem of Brianchon]
+    vi: []
+  home: G24/12-pascal-feuerbach/02-pbf-brianchon
+  prerequisites: [pascal-theorem, pole-and-polar, tangent-to-circle]
+- id: feuerbach-point
+  term:
+    en: Feuerbach point
+    vi: điểm Feuerbach
+  forms:
+    en: [Feuerbach points]
+    vi: []
+  home: G24/12-pascal-feuerbach/03-pbf-feuerbach
+  prerequisites: [nine-point-circle, incircle, excircle]
 
 # G26 Convex Geometry, Chapter 1: The theorems of Carathéodory, Radon and Helly.
 
@@ -14703,6 +14979,352 @@
   home: G26/03-polytopes/08-pltp-examples
   prerequisites: [doubly-stochastic-matrix, permutation-matrix, polytope]
   mathlib: doublyStochastic
+- id: face-lattice
+  term:
+    en: face lattice of a polytope
+    vi: dàn các mặt của đa diện
+  forms:
+    en: [face lattice, face lattices]
+    vi: [dàn các mặt]
+  home: G26/04-face-numbers/02-fltc-lattice
+  prerequisites: [polytope, exposed-face, lattice-order, graded-poset]
+- id: f-vector
+  term:
+    en: f-vector
+    vi: f-vectơ
+  forms:
+    en: [f-vectors]
+    vi: [các f-vectơ]
+  home: G26/04-face-numbers/01-fltc-opening
+  prerequisites: [polytope, exposed-face]
+- id: h-vector
+  term:
+    en: h-vector
+    vi: h-vectơ
+  forms:
+    en: [h-vectors]
+    vi: [các h-vectơ]
+  home: G26/04-face-numbers/05-fltc-h-vector
+  prerequisites: [simple-polytope, simplicial-polytope, f-vector]
+- id: shelling
+  term:
+    en: shelling
+    vi: thứ tự bóc vỏ
+  forms:
+    en: [shellings]
+    vi: [các thứ tự bóc vỏ]
+  home: G26/04-face-numbers/03-fltc-shelling
+  prerequisites: [polytope, exposed-face]
+- id: line-shelling
+  term:
+    en: line shelling
+    vi: thứ tự bóc vỏ theo đường thẳng
+  forms:
+    en: [line shellings]
+    vi: [các thứ tự bóc vỏ theo đường thẳng]
+  home: G26/04-face-numbers/03-fltc-shelling
+  prerequisites: [shelling, polar-polytope]
+- id: euler-poincare-relation
+  term:
+    en: Euler's relation for polytopes
+    vi: hệ thức Euler cho đa diện
+  forms:
+    en: [Euler's relation]
+    vi: [hệ thức Euler]
+  home: G26/04-face-numbers/04-fltc-euler
+  prerequisites: [f-vector, line-shelling]
+- id: dehn-sommerville-relations
+  term:
+    en: Dehn-Sommerville relations
+    vi: các hệ thức Dehn-Sommerville
+  forms:
+    en: [Dehn-Sommerville relation]
+    vi: [hệ thức Dehn-Sommerville]
+  home: G26/04-face-numbers/05-fltc-h-vector
+  prerequisites: [h-vector]
+- id: cyclic-polytope
+  term:
+    en: cyclic polytope
+    vi: đa diện cyclic
+  forms:
+    en: [cyclic polytopes]
+    vi: [các đa diện cyclic]
+  home: G26/04-face-numbers/07-fltc-cyclic
+  prerequisites: [moment-curve, simplicial-polytope]
+- id: moment-curve
+  term:
+    en: moment curve
+    vi: đường cong mômen
+  forms:
+    en: [moment curves]
+    vi: [các đường cong mômen]
+  home: G26/04-face-numbers/07-fltc-cyclic
+  prerequisites: [polytope]
+- id: gale-evenness-condition
+  term:
+    en: Gale's evenness condition
+    vi: điều kiện chẵn Gale
+  forms:
+    en: [evenness condition]
+    vi: [điều kiện chẵn]
+  home: G26/04-face-numbers/07-fltc-cyclic
+  prerequisites: [cyclic-polytope]
+- id: upper-bound-theorem
+  term:
+    en: upper bound theorem
+    vi: định lý chặn trên
+  forms:
+    en: [upper bound theorem for polytopes]
+    vi: [định lý chặn trên cho đa diện]
+  home: G26/04-face-numbers/08-fltc-upper-bound
+  prerequisites: [cyclic-polytope, h-vector, dehn-sommerville-relations]
+- id: polytope-graph
+  term:
+    en: graph of a polytope
+    vi: đồ thị của đa diện
+  forms:
+    en: [graphs of polytopes]
+    vi: [các đồ thị của đa diện]
+  home: G26/04-face-numbers/09-fltc-graphs
+  prerequisites: [polytope, simple-graph]
+- id: balinski-theorem
+  term:
+    en: Balinski's theorem
+    vi: định lý Balinski
+  forms:
+    en: [theorem of Balinski]
+    vi: [định lý của Balinski]
+  home: G26/04-face-numbers/09-fltc-graphs
+  prerequisites: [polytope-graph]
+- id: g-theorem
+  term:
+    en: g-theorem
+    vi: g-định lý
+  forms:
+    en: [g-theorem for polytopes]
+    vi: [g-định lý cho đa diện]
+  home: G26/04-face-numbers/08-fltc-upper-bound
+  prerequisites: [h-vector, simplicial-polytope]
+- id: brunn-theorem-sections
+  term:
+    en: Brunn's theorem on sections
+    vi: định lý Brunn về thiết diện
+  home: G26/05-brunn-minkowski/03-brmk-sections
+  prerequisites: [convex-body, minkowski-sum, lebesgue-measure]
+  mathlib: none
+- id: grunbaum-inequality
+  term:
+    en: Grünbaum's inequality
+    vi: bất đẳng thức Grünbaum
+  home: G26/05-brunn-minkowski/03-brmk-sections
+  prerequisites: [convex-body, brunn-theorem-sections]
+  mathlib: none
+- id: minkowski-content
+  term:
+    en: Minkowski content
+    vi: dung lượng Minkowski
+  home: G26/05-brunn-minkowski/05-brmk-content
+  prerequisites: [lebesgue-measure, minkowski-sum]
+  mathlib: none
+- id: difference-body
+  term:
+    en: difference body
+    vi: vật thể hiệu
+  forms:
+    en: [difference bodies]
+    vi: [các vật thể hiệu]
+  home: G26/05-brunn-minkowski/06-brmk-difference
+  prerequisites: [convex-body, minkowski-sum]
+  mathlib: none
+- id: rogers-shephard-inequality
+  term:
+    en: Rogers-Shephard inequality
+    vi: bất đẳng thức Rogers-Shephard
+  home: G26/05-brunn-minkowski/06-brmk-difference
+  prerequisites: [difference-body, lebesgue-measure]
+  mathlib: none
+- id: parallel-body
+  term:
+    en: parallel body
+    vi: vật thể song song
+  forms:
+    en: [parallel bodies]
+    vi: [các vật thể song song]
+  home: G26/06-mixed-volumes/01-mixv-opening
+  prerequisites: [convex-body, minkowski-sum]
+  mathlib: none
+- id: mixed-volume
+  term:
+    en: mixed volume
+    vi: thể tích hỗn hợp
+  forms:
+    en: [mixed volumes]
+    vi: [các thể tích hỗn hợp]
+  home: G26/06-mixed-volumes/03-mixv-polynomial
+  prerequisites: [convex-body, minkowski-sum, lebesgue-measure]
+  mathlib: none
+- id: minkowski-first-inequality
+  term:
+    en: "Minkowski's first inequality"
+    vi: bất đẳng thức thứ nhất của Minkowski
+  home: G26/06-mixed-volumes/04-mixv-rules
+  prerequisites: [mixed-volume, brunn-minkowski-inequality]
+  mathlib: none
+- id: mixed-subdivision
+  term:
+    en: mixed subdivision
+    vi: phân hoạch hỗn hợp
+  forms:
+    en: [mixed subdivisions]
+    vi: [các phân hoạch hỗn hợp]
+  home: G26/06-mixed-volumes/05-mixv-examples
+  prerequisites: [polytope, minkowski-sum]
+  mathlib: none
+- id: mixed-area-measure
+  term:
+    en: mixed area measure
+    vi: độ đo diện tích hỗn hợp
+  forms:
+    en: [mixed area measures]
+    vi: [các độ đo diện tích hỗn hợp]
+  home: G26/06-mixed-volumes/06-mixv-area
+  prerequisites: [mixed-volume, support-function-convex-body]
+  mathlib: none
+- id: steiner-polynomial
+  term:
+    en: Steiner polynomial
+    vi: đa thức Steiner
+  home: G26/06-mixed-volumes/07-mixv-steiner
+  prerequisites: [parallel-body, mixed-volume]
+  mathlib: none
+- id: quermassintegral
+  term:
+    en: quermassintegral
+    vi: tích phân quermass
+  forms:
+    en: [quermassintegrals]
+    vi: [các tích phân quermass]
+  home: G26/06-mixed-volumes/07-mixv-steiner
+  prerequisites: [mixed-volume]
+  mathlib: none
+- id: intrinsic-volume
+  term:
+    en: intrinsic volume
+    vi: thể tích nội tại
+  forms:
+    en: [intrinsic volumes]
+    vi: [các thể tích nội tại]
+  home: G26/06-mixed-volumes/07-mixv-steiner
+  prerequisites: [quermassintegral]
+  mathlib: none
+- id: kubota-formula
+  term:
+    en: "Kubota's formula"
+    vi: công thức Kubota
+  home: G26/06-mixed-volumes/08-mixv-projections
+  prerequisites: [intrinsic-volume, orthogonal-projection]
+  mathlib: none
+- id: mixed-discriminant
+  term:
+    en: mixed discriminant
+    vi: biệt thức hỗn hợp
+  forms:
+    en: [mixed discriminants]
+    vi: [các biệt thức hỗn hợp]
+  home: G26/06-mixed-volumes/09-mixv-smooth
+  prerequisites: [determinant, mixed-volume]
+  mathlib: none
+- id: alexandrov-fenchel-inequality
+  term:
+    en: Alexandrov-Fenchel inequality
+    vi: bất đẳng thức Alexandrov-Fenchel
+  forms:
+    en: [Alexandrov-Fenchel inequalities]
+    vi: [các bất đẳng thức Alexandrov-Fenchel]
+  home: G26/07-alexandrov-fenchel/01-alfe-opening
+  prerequisites: [mixed-volume, minkowski-first-inequality]
+  mathlib: none
+- id: hyperbolic-quadratic-form
+  term:
+    en: quadratic form with one positive direction
+    vi: dạng toàn phương có một hướng dương
+  forms:
+    en: [quadratic forms with one positive direction, form with one positive direction, forms with one positive direction]
+    vi: [các dạng toàn phương có một hướng dương]
+  home: G26/07-alexandrov-fenchel/02-alfe-forms
+  prerequisites: [bilinear-form, quadratic-form, eigenvalue]
+  mathlib: none
+- id: log-concave-sequence
+  term:
+    en: log-concave sequence
+    vi: dãy lõm loga
+  forms:
+    en: [log-concave sequences]
+    vi: [các dãy lõm loga]
+  home: G26/07-alexandrov-fenchel/05-alfe-general
+  prerequisites: [sequence, logarithm]
+  mathlib: none
+- id: surface-area-of-convex-body
+  term:
+    en: surface area of a convex body
+    vi: diện tích mặt của vật thể lồi
+  forms:
+    en: [surface areas of convex bodies]
+    vi: [các diện tích mặt của vật thể lồi]
+  home: G26/08-isoperimetric/02-isym-surface
+  prerequisites: [quermassintegral, minkowski-content, hausdorff-measure]
+  mathlib: none
+- id: isoperimetric-deficit
+  term:
+    en: isoperimetric deficit
+    vi: độ hụt đẳng chu
+  forms:
+    en: [isoperimetric deficits]
+    vi: [các độ hụt đẳng chu]
+  home: G26/08-isoperimetric/03-isym-theorem
+  prerequisites: [surface-area-of-convex-body, isoperimetric-inequality]
+  mathlib: none
+- id: inradius
+  term:
+    en: inradius
+    vi: bán kính nội tiếp
+  forms:
+    en: [inradii]
+    vi: [các bán kính nội tiếp]
+  home: G26/08-isoperimetric/04-isym-steiner
+  prerequisites: [convex-body]
+  mathlib: none
+- id: circumradius
+  term:
+    en: circumradius
+    vi: bán kính ngoại tiếp
+  forms:
+    en: [circumradii]
+    vi: [các bán kính ngoại tiếp]
+  home: G26/08-isoperimetric/04-isym-steiner
+  prerequisites: [convex-body]
+  mathlib: none
+- id: urysohn-inequality
+  term:
+    en: "Urysohn's inequality"
+    vi: bất đẳng thức Urysohn
+  home: G26/08-isoperimetric/05-isym-width
+  prerequisites: [mean-width, isoperimetric-inequality]
+  mathlib: none
+- id: bonnesen-inequality
+  term:
+    en: "Bonnesen's inequality"
+    vi: bất đẳng thức Bonnesen
+  home: G26/08-isoperimetric/06-isym-bonnesen
+  prerequisites: [isoperimetric-inequality, inradius, circumradius]
+  mathlib: none
+- id: fraenkel-asymmetry
+  term:
+    en: Fraenkel asymmetry
+    vi: độ bất đối xứng Fraenkel
+  home: G26/08-isoperimetric/08-isym-stability
+  prerequisites: [lebesgue-measure, isoperimetric-inequality]
+  mathlib: none
 # G26 Convex Geometry, Chapter 9: John's theorem.
 - id: john-ellipsoid
   term:

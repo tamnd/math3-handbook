@@ -13,10 +13,10 @@ This file sets the order in which the 302 volumes are written. The phases 0 to 3
 | 4. Year two | v1.x, then v2.0.0 | the 17 year 2 volumes and D11 | 18 | 7,221 |
 | 5. Year three | v2.x, then v3.0.0 | the 17 year 3 volumes | 17 | 7,377 |
 | 6. Year four | v3.x, then v4.0.0 | the 12 year 4 volumes | 12 | 5,140 |
-| 7. Graduate | v4.x, then v5.0.0 | the 86 graduate volumes | 86 | 38,260 |
+| 7. Graduate | v4.x, then v5.0.0 | the 86 graduate volumes | 86 | 38,241 |
 | 8. Research | v5.x, then v6.0.0 | the 137 research volumes, with shelf X | 137 | 55,600 |
-| S. School track | beside phases 4 to 8 | G24, then high, middle and elementary | 25 | 6,796 |
-| Total | | | 302 | 123,717 |
+| S. School track | beside phases 4 to 8 | G24, then high, middle and elementary | 25 | 6,800 |
+| Total | | | 302 | 123,702 |
 
 The major release `vN.0.0` marks a stage of the university track that is complete and read by a second reader: v1.0.0 the first year, v2.0.0 the second year, v3.0.0 the third, v4.0.0 the fourth, v5.0.0 graduate and v6.0.0 research. The minor numbers assume one release for each volume; a split or a merge changes them. A school volume takes the next minor number of the series in which it is released, and the release notes mark the end of each school level ("high school complete").
 
@@ -71,7 +71,7 @@ The first track has 9 volumes and 3,417 pages; the second has 9 volumes and 3,80
 ## Phase 7: graduate
 
 1. **Wave 1a, the graduate spine (14 volumes, 6,425 pages):** A10 Homological Algebra, N11 Elliptic Equations, G8 Riemannian Geometry, G13 Schemes, N13 Harmonic Analysis, N12 Spectral Theory, T3 Analytic Number Theory, N16 Ergodic Theory, G12 Lie Groups, T5 Local Fields, P8 High-Dimensional Probability, G9 Differential Topology, G17 Geometric Group Theory, D7 Extremal Combinatorics. Each has at least 10 dependents; A10 has 58.
-2. **Wave 1b (35 volumes, 15,772 pages):** the other graduate volumes whose prerequisites are all undergraduate, N15, which also needs A10 of wave 1a, N20, which also needs N11 of wave 1a, and P7, which also needs P8 of wave 1a: D14, P6, N20, T8, P5, P7, F9, F14, N23, N24, G16, C7, F8, F13, A15, N15, G26, D9, D13, D15, C17, F10, F11, F12, A14, A18, A20, G27, C13, C21, C23, C24, A17, G25, D6.
+2. **Wave 1b (35 volumes, 15,753 pages):** the other graduate volumes whose prerequisites are all undergraduate, N15, which also needs A10 of wave 1a, N20, which also needs N11 of wave 1a, and P7, which also needs P8 of wave 1a: D14, P6, N20, T8, P5, P7, F9, F14, N23, N24, G16, C7, F8, F13, A15, N15, G26, D9, D13, D15, C17, F10, F11, F12, A14, A18, A20, G27, C13, C21, C23, C24, A17, G25, D6.
 3. **Wave 2 (25 volumes, 10,863 pages):** G14, G11, A11, G10, T6, T7, N17, C14, N14, N19, G18, N22, C18, C12, N27, N29, C10, D16, D8, A16, A19, N25, C15, C22, G29.
 4. **Wave 3 (11 volumes, 4,700 pages):** G19, G15, A21, C19, A13, T10, T16, C20, N28, N26, G28.
 5. **Wave 4 (1 volume, 500 pages):** T11 Automorphic Forms, which needs A21 and T7.
@@ -93,7 +93,7 @@ The school track starts with phase 4 and runs beside the university track to the
 
 | Order | Volumes | Count | Pages | Why in this order |
 | --- | --- | --- | --- | --- |
-| 1 | G24 Olympiad Geometry | 1 | 350 | G2 of phase 4 needs it, so it is first; it is a high-level volume for strong students in grades 10 to 12 |
+| 1 | G24 Olympiad Geometry | 1 | 354 | G2 of phase 4 needs it, so it is first; it is a high-level volume for strong students in grades 10 to 12 |
 | 2 | High school: S15 to S24 | 10 | 3,260 | Closest to the university volumes and to the readers that the first releases reach; S24 is the prerequisite of A1 and F1 |
 | 3 | Middle school: S9 to S14 | 6 | 1,640 | Written down from S15: the writers know what high school needs from middle school |
 | 4 | Elementary: S1 to S8 | 8 | 1,546 | Last, because a book for a child of six is the hardest craft of the project: it needs the notes for parents and teachers ([content-format.md](../../content-format.md), `note` blocks), the most figures per page, and testing with children |

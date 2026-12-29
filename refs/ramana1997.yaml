@@ -1,0 +1,12 @@
+key: ramana1997
+type: article
+authors: [Motakuri V. Ramana]
+title: An exact duality theory for semidefinite programming and its complexity implications
+journal: Mathematical Programming
+volume: 77
+number: 1
+year: 1997
+pages: 129-162
+doi: 10.1007/bf02614433
+open: false
+note: "Gives a dual of polynomial size for semidefinite programs that has no gap and is attained when the primal value is finite, according to the introduction and Section 5 of pataki2013 and the introduction of tarasovvyalyi2008, which were opened. Title, pages and year verified through the Crossref record; the paper was not opened."

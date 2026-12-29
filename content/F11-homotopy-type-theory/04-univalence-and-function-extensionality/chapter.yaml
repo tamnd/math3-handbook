@@ -1,0 +1,5 @@
+title: "The univalence axiom and function extensionality"
+budget: 32
+concepts: [equivalence-induction, weak-function-extensionality, type-family-classifier, transport-of-structure]
+figures: [f11-uafe-two-loops, f11-uafe-and-or, f11-uafe-fin3, f11-uafe-induction, f11-uafe-funext, f11-uafe-choice, f11-uafe-families]
+sources: [hottbook2013, rijke2025, voevodsky2015, kapulkin2021, cohen2018, shulman2019, cavallohofer2026, hofmann1998]

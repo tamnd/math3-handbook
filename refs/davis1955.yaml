@@ -1,0 +1,10 @@
+key: davis1955
+type: article
+authors: [Anne C. Davis]
+title: "A characterization of complete lattices"
+venue: "Pacific Journal of Mathematics, 5(2)"
+year: 1955
+pages: 311-319
+doi: 10.2140/pjm.1955.5.311
+open: true
+note: Theorem 2 on p. 313 proves the converse of the fixed point theorem of Tarski. A lattice in which each increasing function has a fixed point is complete.

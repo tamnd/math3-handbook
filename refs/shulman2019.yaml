@@ -1,0 +1,9 @@
+key: shulman2019
+type: preprint
+authors: [Michael Shulman]
+last_names: [Shulman]
+title: "All (∞,1)-toposes have strict univalent universes"
+year: 2019
+arxiv: "1904.07004"
+open: true
+note: Shows that each Grothendieck (∞,1)-topos is presented by a model category that interprets homotopy type theory with strict univalent universes. First version of 15 April 2019, second version of 26 April 2019. The arXiv page named no journal on 29 December 2026, so the result is not refereed.

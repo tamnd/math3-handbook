@@ -1,0 +1,5 @@
+title: Gaussian space and the invariance principle
+budget: 30
+concepts: [gaussian-space, gaussian-noise-operator, hermite-expansion, gaussian-hypercontractivity, multilinear-polynomial-influence, invariance-principle-low-degree]
+figures: [d9-gsip-histograms, d9-gsip-hermite, d9-gsip-smoothing, d9-gsip-replace, d9-gsip-step, d9-gsip-tail, d9-gsip-clip]
+sources: [odonnell2014, mosselodonnelloleszkiewicz2010, lindeberg1922, carberywright2001, chatterjee2006, rotar1979, mehler1866, nelson1973, gross1975, berry1941, esseen1942]

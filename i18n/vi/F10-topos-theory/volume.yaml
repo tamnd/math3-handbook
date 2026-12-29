@@ -8,7 +8,18 @@ prerequisites: [F2, F6]
 lean_lib: F10
 chapters:
   - 01-presheaf-categories
+  - 02-topologies-sites
+  - 03-sheaves-sites
+  - 04-giraud
+  - 05-elementary-toposes
+  - 06-internal-logic
+  - 07-geometric-morphisms
+  - 08-lawvere-tierney
+  - 09-cohen-topos
+  - 10-classifying-toposes
+  - 11-effective-topos
+  - 12-mathlib
 source: content/F10-topos-theory/volume.yaml
-source_hash: "b39f3745"
+source_hash: "65413d64"
 translator: agent
 reviewed_by: ""

@@ -1,0 +1,9 @@
+title: "Mệnh đề, tập hợp và thứ bậc các n-kiểu"
+budget: 32
+concepts: [mere-proposition, h-set, subtype-of-type, embedding-of-types, hedberg-theorem, n-type, n-truncated-map, excluded-middle-for-propositions, propositional-resizing]
+figures: [f11-ntyp-ladder, f11-ntyp-table, f11-ntyp-subtype, f11-ntyp-embedding, f11-ntyp-hedberg, f11-ntyp-groupoids, f11-ntyp-loops]
+sources: [hottbook2013, rijke2025, hedberg1998, voevodsky2015, kraussattler2015, coquanddanielsson2013]
+source: content/F11-homotopy-type-theory/05-n-types-hierarchy/chapter.yaml
+source_hash: "b0741089"
+translator: agent
+reviewed_by: ""

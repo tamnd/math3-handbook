@@ -1,0 +1,12 @@
+key: porkolabkhachiyan1997
+type: article
+authors: [Lorant Porkolab, Leonid Khachiyan]
+title: On the Complexity of Semidefinite Programs
+journal: Journal of Global Optimization
+volume: 10
+number: 4
+year: 1997
+pages: 351-365
+doi: 10.1023/a:1008203903341
+open: false
+note: "Decides whether the set of the x in R^n with A_0 + x_1 A_1 + ... + x_n A_n positive semidefinite, for m x m matrices, is empty in time O(n m^4) + m^O(min(n, m^2)), and gives doubly exponential bounds on solutions and on the distance of infeasible systems. Described after Section 1.3 of henrionnaldisafeyeldin2016 and the introduction of tarasovvyalyi2008, which were opened; the paper itself was not opened."

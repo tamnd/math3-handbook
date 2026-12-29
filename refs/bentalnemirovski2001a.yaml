@@ -1,0 +1,12 @@
+key: bentalnemirovski2001a
+type: article
+authors: [Aharon Ben-Tal, Arkadi Nemirovski]
+title: "On Polyhedral Approximations of the Second-Order Cone"
+journal: Mathematics of Operations Research
+volume: 26
+number: 2
+year: 2001
+pages: 193-205
+doi: 10.1287/moor.26.2.193.10561
+open: false
+note: "Reduces second-order cone programs to linear programs of polynomial size, for accuracy 0 < ε ≤ 1/2. Only the abstract was read, through Crossref; the count O(n log(1/ε)) and the construction follow the opened notes bentalnemirovski2023, Section 2.5."

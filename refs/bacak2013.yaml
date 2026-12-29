@@ -1,0 +1,13 @@
+key: bacak2013
+type: article
+authors: [Miroslav Bačák]
+title: The proximal point algorithm in metric spaces
+journal: Israel Journal of Mathematics
+volume: 194
+number: 2
+year: 2013
+pages: 689-701
+doi: 10.1007/s11856-012-0091-3
+arxiv: "1206.7074"
+open: true
+note: Proves the weak convergence of the proximal point algorithm for convex functions on complete CAT(0) spaces. The introduction surveys the Hilbert space case, with the results of Rockafellar, Güler and Baillon.

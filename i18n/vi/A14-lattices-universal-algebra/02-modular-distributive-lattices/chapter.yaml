@@ -1,0 +1,9 @@
+title: "Dàn môđula và dàn phân phối"
+budget: 26
+concepts: [prime-lattice-ideal, prime-filter, distributive-prime-ideal-theorem, distributive-lattice-representation, monotone-boolean-function, free-distributive-lattice]
+figures: [a14-mdi-opening, a14-mdi-n5-m3, a14-mdi-dedekind, a14-mdi-transposition, a14-mdi-prime-filter, a14-mdi-representation, a14-mdi-free3]
+sources: [burrissankappanavar1981, dedekind1900, birkhoff1933, stone1938, stanley1972, whitman1941, freese1980, halpernlevy1971, jakel2023, vanhirtum2023, mathlib2026]
+source: content/A14-lattices-universal-algebra/02-modular-distributive-lattices/chapter.yaml
+source_hash: "07a3b443"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-gira-functors.py in Vietnamese.
+'(a)~$\Phi$ and its left adjoint $L$': '(a)~$\Phi$ và hàm tử liên hợp trái $L$ của nó'
+'(b)~2 maps $\mathbb{Z}/2 \to \mathbb{Z}/2$, 0 maps $1 \to \mathbb{Z}/2$': '(b)~2 ánh xạ $\mathbb{Z}/2 \to \mathbb{Z}/2$, 0 ánh xạ $1 \to \mathbb{Z}/2$'
+alt:
+  f10-gira-functors: "Hai hình. Trong hình thứ nhất, một hộp lớn có góc tròn E chứa một hộp nhỏ C G. Bên phải nó là một hộp cho các bó trên C G với tôpô J G. Một mũi tên phía trên, phi, đi từ E đến các bó, và một mũi tên phía dưới, L, đi ngược lại. Trong hình thứ hai có hai chấm Z 2 và 1, một mũi tên pi từ Z 2 đến 1, và hai khuyên tại Z 2 được ghi 1 và sigma."

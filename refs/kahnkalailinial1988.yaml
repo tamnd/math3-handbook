@@ -1,0 +1,11 @@
+key: kahnkalailinial1988
+type: inproceedings
+authors: [Jeff Kahn, Gil Kalai, Nathan Linial]
+title: The influence of variables on Boolean functions
+booktitle: 29th Annual Symposium on Foundations of Computer Science (FOCS)
+publisher: IEEE
+year: 1988
+pages: 68-80
+doi: 10.1109/SFCS.1988.21923
+open: false
+note: Proves that every Boolean function has a variable of influence at least a constant times the variance times log n / n, with the hypercontractive inequality as the tool.

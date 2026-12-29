@@ -2,7 +2,7 @@ code: D9
 title: Hàm Boole
 slug: boolean-functions
 level: graduate
-budget: 350
+budget: 366
 prerequisites: [D4]
 lean_lib: D9
 chapters:
@@ -11,7 +11,12 @@ chapters:
   - 03-degree-and-sensitivity
   - 04-noise-stability
   - 05-testing-and-learning
+  - 06-hypercontractivity
+  - 07-influences-and-juntas
+  - 08-sharp-thresholds
+  - 09-invariance-principle
+  - 10-majority-is-stablest
 source: content/D9-boolean-functions/volume.yaml
-source_hash: "b2e96b9d"
+source_hash: "f5489a34"
 translator: agent
 reviewed_by: ""
