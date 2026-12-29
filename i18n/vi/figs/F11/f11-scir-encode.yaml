@@ -1,0 +1,4 @@
+# The labels of figs/F11/f11-scir-encode.py in Vietnamese.
+'$\mathrm{base}$': '$\mathrm{base}$'
+alt:
+  f11-scir-encode: "Hình elip ở dưới cùng là đường tròn, với base ở bên phải, và phía trên nó là một đường xoắn ốc với các tầng âm 1, 0, 1 và 2 trên một đường nét đứt đi lên từ base. Một đường có màu bắt đầu ở 0, đi lên hai vòng tới 2, rồi trở xuống một vòng tới 1, hơi ở phía ngoài đường xoắn ốc."
