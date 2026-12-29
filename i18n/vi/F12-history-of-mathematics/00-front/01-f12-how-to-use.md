@@ -85,7 +85,7 @@ Cuốn sách viết các số cổ và các từ cổ bằng các ký hiệu hi�
 
 | Ký hiệu | Ý nghĩa |
 | --- | --- |
-| $1;24,51,10$ | số cơ số 60 $1 + \frac{24}{60} + \frac{51}{60^2} + \frac{10}{60^3}$; dấu chấm phẩy tách phần nguyên, và các dấu phẩy tách các hàng |
+| $1;24,51,10$ | số cơ số 60 $1 + \frac{24}{60} + \frac{51}{60^2} + \frac{10}{60^3}$; dấu chấm phẩy tách phần nguyên, và các dấu phẩy tách các vị trí |
 | $1\,24\,51\,10$ | một số cơ số 60 như một tấm đất sét viết nó, không có dấu nào cho độ lớn của nó; chỉ dùng trong các bản chép lại |
 | $1/n$ | một phân số đơn vị; ký hiệu Ai Cập được mô tả bằng lời |
 | $a : b$ | tỉ số của hai đại lượng; ở Euclid một tỉ số không phải là một số |
