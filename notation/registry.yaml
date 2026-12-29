@@ -2922,6 +2922,8 @@ symbols:
         meaning: 'the loss of an action a when theta is the parameter, as L(\theta, a)'
       - scope: D14/02-np-revisited
         meaning: the number of steps in the first r rounds of the simulation, as L(r)
+      - scope: C17/08-conic-programs
+        meaning: 'the map y \mapsto x \circ y of a Jordan algebra, as L(x)'
       - scope: T5/10-positive-characteristic
         meaning: 'the L-function of the quadratic extension of F_q(t) by the square root of g, as L(u, g)'
       - scope: N2/03-curves
@@ -5808,6 +5810,8 @@ symbols:
         scope: D5/02-linear-codes
       - scope: G12/10-compact-classification
         meaning: 'the group of the automorphisms of a root datum R, as Aut(R)'
+      - scope: C17/08-conic-programs
+        meaning: 'the linear bijections g with g K = K of a cone K, as \operatorname{Aut}(K)'
   - latex: 'c_g'
     meaning: conjugation by g, the map x to g x g^(-1)
     concept: conjugate-element
@@ -6262,6 +6266,8 @@ symbols:
     concept: divisor-sum-function
     volume: T1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the sum of the k largest eigenvalues of x for a hyperbolic polynomial, as \sigma_k(x)'
       - scope: C6/09-sparse-representations
         meaning: the error of the best approximation of x by a vector with at most k nonzero entries
   - latex: '\mu(.)'
@@ -6332,6 +6338,8 @@ symbols:
     concept: liouville-function
     volume: T1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the vector (lambda_1(x), ..., lambda_m(x)) of the eigenvalues of x for a hyperbolic polynomial, as \lambda(x)'
       - scope: D14/11-pcp-theorem
         meaning: 'the largest absolute value of an eigenvalue of a regular graph G other than the first one, as \lambda(G)'
       - scope: D14/05-randomized-classes
@@ -10982,6 +10990,8 @@ symbols:
         meaning: 'the notations a such that all members of K(a) are in W'
       - scope: A15/11-cfsg-classification
         meaning: 'the Monster'
+      - scope: C17/09-conic-duality
+        meaning: 'the value cone of a conic program, the points (A x, \langle c, x \rangle + r) with x \in K and r \ge 0'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -12283,6 +12293,8 @@ symbols:
     concept: frobenius-endomorphism
     volume: T4
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the barrier -log p on the interior of the hyperbolicity cone of p'
       - scope: C4/09-interior-point
         meaning: the logarithmic barrier -sum_i log(-g_i)
       - meaning: the density of N(0, 1)
@@ -21420,6 +21432,9 @@ symbols:
   - latex: 'd_F'
     meaning: 'the code of a finite set F of points, the tuple of the coefficients of G_F'
     volume: F8
+    local:
+      - scope: C17/09-conic-duality
+        meaning: 'the value of the dual of a conic program over the dual of the minimal face'
   # F8 Model Theory, Chapter 7
   - latex: '\operatorname{tp}(.)'
     meaning: 'the complete type of a tuple b over a set A, as \operatorname{tp}(b/A)'
@@ -22638,6 +22653,32 @@ symbols:
   - latex: '\operatorname{size}(.)'
     meaning: 'the bit size of a rational number, vector or matrix r, as \operatorname{size}(r)'
     concept: bit-length-linear-program
+    volume: C17
+  # C17 Convex Analysis, Chapter 8
+  - latex: '\mathbb{L}^{.}'
+    meaning: 'the Lorentz cone of the pairs (x, t) in R^n x R with \lVert x \rVert \le t, as \mathbb{L}^{n+1}'
+    concept: lorentz-cone
+    volume: C17
+  - latex: 'K_{\exp}'
+    meaning: 'the exponential cone, the closure of the set of the (x, y, z) with y > 0 and y e^{x/y} \le z'
+    concept: exponential-cone
+    volume: C17
+  # C17 Convex Analysis, Chapter 9
+  - latex: '\operatorname{face}(.)'
+    meaning: 'the minimal face of a cone K that contains a convex set S, as \operatorname{face}(S, K)'
+    concept: minimal-face-of-cone
+    volume: C17
+  - latex: '\mathcal{F}_L'
+    meaning: 'the face of the positive semidefinite cone of the matrices whose range lies in the subspace L'
+    concept: minimal-face-of-cone
+    volume: C17
+  - latex: 'd_R'
+    meaning: 'the value of the dual of Ramana of a semidefinite program'
+    volume: C17
+  # C17 Convex Analysis, Chapter 10
+  - latex: '\operatorname{mult}_{.}(.)'
+    meaning: 'the number of zero eigenvalues of x for a hyperbolic polynomial p, as \operatorname{mult}_p(x)'
+    concept: hyperbolic-polynomial
     volume: C17
   # F10 Topos Theory, Chapter 1
   - latex: 'f_!'

@@ -1,0 +1,5 @@
+# The labels of figs/C17/c17-cprg-folds.py in Vietnamese.
+'(a)~polygons of $k$ folds': '(a)~đa giác của $k$ phép gấp'
+'(b)~one fold': '(b)~một phép gấp'
+alt:
+  c17-cprg-folds: "Hai khung. Trái: đường tròn đơn vị, một hình vuông bao quanh nó có các đỉnh nằm trên các trục, cách gốc tọa độ căn bậc hai của 2, và một hình bát giác bao quanh nó có các đỉnh nằm trên các trục và các đường chéo, cách gốc tọa độ khoảng 1.08. Cả hai đều tiếp xúc với đường tròn tại trung điểm các cạnh của chúng. Phải: một góc phần tư được tô màu và một hình nêm đậm hơn có góc 45 độ nằm phía trên nửa dương của trục ngang. Một điểm p trong góc phần tư được quay theo chiều kim đồng hồ một góc 45 độ đến một điểm R p nằm dưới trục, rồi được phản xạ lên điểm F của p trong hình nêm."

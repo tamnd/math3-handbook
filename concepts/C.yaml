@@ -8289,3 +8289,265 @@
   home: C17/07-polyhedra-complexity/08-lpcx-strongly-polynomial
   prerequisites: [simplex-method, polynomial-time]
   mathlib: none
+# C17 Convex Analysis, Chapter 8 Conic programs
+- id: conic-program
+  term:
+    en: conic program
+    vi: quy hoạch nón
+  forms:
+    en: [conic programs, conic optimization problem, conic linear program]
+    vi: [các quy hoạch nón, bài toán tối ưu nón]
+  home: C17/08-conic-programs/02-cprg-cones
+  prerequisites: [convex-cone, dual-cone, linear-program, weak-duality]
+  mathlib: none
+- id: lorentz-cone
+  term:
+    en: Lorentz cone
+    vi: nón Lorentz
+  forms:
+    en: [Lorentz cones, second-order cone, ice cream cone]
+    vi: [các nón Lorentz, nón bậc hai]
+  home: C17/08-conic-programs/02-cprg-cones
+  prerequisites: [convex-cone, self-dual-cone]
+  mathlib: none
+- id: exponential-cone
+  term:
+    en: exponential cone
+    vi: nón mũ
+  forms:
+    en: [exponential cones]
+    vi: [các nón mũ]
+  home: C17/08-conic-programs/02-cprg-cones
+  prerequisites: [convex-cone, epigraph, dual-cone]
+  mathlib: none
+- id: power-cone
+  term:
+    en: power cone
+    vi: nón lũy thừa
+  forms:
+    en: [power cones]
+    vi: [các nón lũy thừa]
+  home: C17/08-conic-programs/02-cprg-cones
+  prerequisites: [convex-cone, geometric-mean, dual-cone]
+  mathlib: none
+- id: linear-matrix-inequality
+  term:
+    en: linear matrix inequality
+    vi: bất đẳng thức ma trận tuyến tính
+  forms:
+    en: [linear matrix inequalities, LMI]
+    vi: [các bất đẳng thức ma trận tuyến tính]
+  home: C17/08-conic-programs/02-cprg-cones
+  prerequisites: [positive-semidefinite, semidefinite-program]
+  mathlib: none
+- id: conic-representation
+  term:
+    en: conic representation
+    vi: biểu diễn nón
+  forms:
+    en: [conic representations, representable set, cone-representable set]
+    vi: [các biểu diễn nón, tập biểu diễn được bằng nón]
+  home: C17/08-conic-programs/03-cprg-representable
+  prerequisites: [conic-program, convex-cone, affine-map]
+  mathlib: none
+- id: spectrahedron
+  term:
+    en: spectrahedron
+    vi: phổ diện
+  forms:
+    en: [spectrahedra]
+    vi: [các phổ diện]
+  home: C17/08-conic-programs/05-cprg-spectrahedra
+  prerequisites: [linear-matrix-inequality, positive-semidefinite]
+  mathlib: none
+- id: spectrahedral-shadow
+  term:
+    en: spectrahedral shadow
+    vi: bóng của phổ diện
+  forms:
+    en: [spectrahedral shadows, projected spectrahedron]
+    vi: [các bóng của phổ diện]
+  home: C17/08-conic-programs/05-cprg-spectrahedra
+  prerequisites: [spectrahedron, conic-representation]
+  mathlib: none
+- id: s-lemma
+  term:
+    en: S-lemma
+    vi: S-bổ đề
+  forms:
+    en: [S-procedure, S-lemma of Yakubovich]
+    vi: [thủ tục S]
+  home: C17/08-conic-programs/06-cprg-s-lemma
+  prerequisites: [quadratic-form, convex-cone, positive-semidefinite]
+  mathlib: none
+- id: robust-linear-program
+  term:
+    en: robust linear program
+    vi: quy hoạch tuyến tính bền vững
+  forms:
+    en: [robust linear programs, robust LP]
+    vi: [các quy hoạch tuyến tính bền vững]
+  home: C17/08-conic-programs/06-cprg-s-lemma
+  prerequisites: [linear-program, ellipsoid, lorentz-cone]
+  mathlib: none
+- id: euclidean-jordan-algebra
+  term:
+    en: Euclidean Jordan algebra
+    vi: đại số Jordan Euclid
+  forms:
+    en: [Euclidean Jordan algebras, formally real Jordan algebra]
+    vi: [các đại số Jordan Euclid]
+  home: C17/08-conic-programs/08-cprg-symmetric
+  prerequisites: [inner-product, self-adjoint-operator, idempotent-element]
+  mathlib: none
+- id: symmetric-cone
+  term:
+    en: symmetric cone
+    vi: nón đối xứng
+  forms:
+    en: [symmetric cones]
+    vi: [các nón đối xứng]
+  home: C17/08-conic-programs/08-cprg-symmetric
+  prerequisites: [self-dual-cone, euclidean-jordan-algebra]
+  mathlib: none
+# C17 Convex Analysis, Chapter 9 Conic duality and facial reduction
+- id: conic-duality-theorem
+  term:
+    en: conic duality theorem
+    vi: định lý đối ngẫu nón
+  forms:
+    en: [duality theorem for conic programs]
+    vi: [định lý đối ngẫu cho quy hoạch nón]
+  home: C17/09-conic-duality/02-cdfr-duality
+  prerequisites: [dual-cone, relative-interior, strong-duality]
+  mathlib: none
+- id: weakly-infeasible-conic-program
+  term:
+    en: weakly infeasible system
+    vi: hệ vô nghiệm yếu
+  forms:
+    en: [weakly infeasible, weak infeasibility, strongly infeasible, strong infeasibility]
+    vi: [vô nghiệm yếu, vô nghiệm mạnh]
+  home: C17/09-conic-duality/03-cdfr-infeasible
+  prerequisites: [dual-cone, theorem-of-the-alternative]
+  mathlib: none
+- id: minimal-face-of-cone
+  term:
+    en: minimal face
+    vi: mặt tối thiểu
+  forms:
+    en: [minimal faces]
+    vi: [các mặt tối thiểu]
+  home: C17/09-conic-duality/05-cdfr-faces
+  prerequisites: [convex-cone, relative-interior]
+  mathlib: none
+- id: facially-exposed-cone
+  term:
+    en: facially exposed cone
+    vi: nón có mọi mặt lộ
+  forms:
+    en: [facially exposed]
+    vi: [có mọi mặt lộ]
+  home: C17/09-conic-duality/05-cdfr-faces
+  prerequisites: [exposed-face, convex-cone]
+  mathlib: none
+- id: nice-cone
+  term:
+    en: nice cone
+    vi: nón đẹp
+  forms:
+    en: [nice cones, nice]
+    vi: [các nón đẹp]
+  home: C17/09-conic-duality/05-cdfr-faces
+  prerequisites: [dual-cone, facially-exposed-cone]
+  mathlib: none
+- id: exposing-vector
+  term:
+    en: exposing vector
+    vi: vectơ làm lộ mặt
+  forms:
+    en: [exposing vectors]
+    vi: [các vectơ làm lộ mặt]
+  home: C17/09-conic-duality/05-cdfr-faces
+  prerequisites: [exposed-face, dual-cone]
+  mathlib: none
+- id: facial-reduction
+  term:
+    en: facial reduction
+    vi: phép rút gọn mặt
+  forms:
+    en: [facial reduction algorithm]
+    vi: [thuật toán rút gọn mặt]
+  home: C17/09-conic-duality/06-cdfr-reduction
+  prerequisites: [minimal-face-of-cone, exposing-vector, slater-condition]
+  mathlib: none
+- id: singularity-degree
+  term:
+    en: singularity degree
+    vi: bậc kỳ dị
+  forms:
+    en: [degree of singularity]
+    vi: [bậc suy biến]
+  home: C17/09-conic-duality/06-cdfr-reduction
+  prerequisites: [facial-reduction]
+  mathlib: none
+- id: hyperbolic-polynomial
+  term:
+    en: hyperbolic polynomial
+    vi: đa thức hypebolic
+  forms:
+    en: [hyperbolic polynomials, hyperbolic in the direction]
+    vi: [các đa thức hypebolic]
+  home: C17/10-hyperbolic-polynomials/02-hpbl-definition
+  prerequisites: [homogeneous-polynomial, determinant]
+  mathlib: none
+- id: hyperbolicity-cone
+  term:
+    en: hyperbolicity cone
+    vi: nón hypebolic
+  forms:
+    en: [hyperbolicity cones]
+    vi: [các nón hypebolic]
+  home: C17/10-hyperbolic-polynomials/03-hpbl-garding
+  prerequisites: [hyperbolic-polynomial, convex-cone, connected-component]
+  mathlib: none
+- id: derivative-relaxation
+  term:
+    en: derivative cone
+    vi: nón đạo hàm
+  forms:
+    en: [derivative cones, derivative relaxation, derivative relaxations]
+    vi: [các nón đạo hàm]
+  home: C17/10-hyperbolic-polynomials/05-hpbl-relaxations
+  prerequisites: [hyperbolicity-cone, directional-derivative, elementary-symmetric-polynomial]
+  mathlib: none
+- id: determinantal-representation
+  term:
+    en: determinantal representation
+    vi: biểu diễn định thức
+  forms:
+    en: [determinantal representations]
+    vi: [các biểu diễn định thức]
+  home: C17/10-hyperbolic-polynomials/07-hpbl-lax
+  prerequisites: [hyperbolic-polynomial, symmetric-matrix, linear-matrix-inequality]
+  mathlib: none
+- id: generalized-lax-conjecture
+  term:
+    en: generalized Lax conjecture
+    vi: giả thuyết Lax tổng quát
+  forms:
+    en: [Lax conjecture]
+    vi: [giả thuyết Lax]
+  home: C17/10-hyperbolic-polynomials/07-hpbl-lax
+  prerequisites: [determinantal-representation, hyperbolicity-cone, spectrahedron]
+  mathlib: none
+- id: hyperbolic-program
+  term:
+    en: hyperbolic program
+    vi: quy hoạch hypebolic
+  forms:
+    en: [hyperbolic programs, hyperbolic programming]
+    vi: [các quy hoạch hypebolic]
+  home: C17/10-hyperbolic-polynomials/06-hpbl-barrier
+  prerequisites: [hyperbolicity-cone, conic-program, self-concordant-function]
+  mathlib: none
