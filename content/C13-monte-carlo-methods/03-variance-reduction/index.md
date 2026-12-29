@@ -4,6 +4,10 @@ title: Variance reduction
 
 The error of Monte Carlo is $\sigma/\sqrt{n}$. Chapter 1 showed that the rate $n^{-1/2}$ is hard to beat, but the constant $\sigma$ is ours to change. This chapter changes it. We pair points with their mirror images, subtract a function with a known mean, cut the space into strata, spread the points over each coordinate, and compute a part of the randomness exactly. For each method we prove when it helps, and we measure how much.
 
+::: figure fig:vred-opening {fig=c13-vred-opening width=0.95}
+Three hundred estimates of $\int_0^1 e^x \, dx$ by each of four methods, each estimate with four values of $f$. The dashed line is $e - 1$. The rows from the top are crude Monte Carlo, two antithetic pairs, four points with the control $x$, and one point in each of four strata. The seed of NumPy's generator is $3100$ plus the row number. The vertical jitter has no meaning.
+:::
+
 ## Goals
 
 After this chapter you can:

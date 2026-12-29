@@ -48,7 +48,7 @@ For $f \in F_d$ the proof above gives a sharper bound without the factor $\sqrt{
 
 $$ e_{\mathrm{ran}}(\hat{\theta}_{\mathrm{cube}}, F_d) \le \frac{1}{2} \, n^{-1/2 - 1/d} . $$
 
-This is the upper bound that @sec:mcin-randomized announced. For the lower bound, Chapter 1 does two different things. In @exr:mcin-randomized-lower it proves that every randomized rule of @def:mcin-randomized-rule has $e_{\mathrm{ran}}(Q, F_d) \ge n^{-1/2 - 1/d}/((d + 1) 2^{d + 3 + 1/d})$. These are the rules whose nodes do not depend on the values of $f$. For rules that choose their nodes after they see values of $f$, or that use the values in a nonlinear way, Chapter 1 only states the lower bound of the same order, with its source [@novak2016, Theorem 3]. So for the rules of @def:mcin-randomized-rule the order $n^{-1/2 - 1/d}$ is exact, with constants that differ by a factor that depends on $d$. The case $d = 1$ is @exr:mcin-stratified-one.
+This is the upper bound that @sec:mcin-randomized announced. For the lower bound, Chapter 1 does two different things. In @exr:mcin-randomized-lower it proves that every randomized rule of @def:mcin-randomized-rule has $e_{\mathrm{ran}}(Q, F_d) \ge n^{-1/2 - 1/d}/((d + 1) 2^{d + 3 + 1/d})$. These are the rules whose nodes do not depend on the values of $f$. Other rules choose their nodes after they see values of $f$, or use the values in a nonlinear way. For these rules, Chapter 1 only states the lower bound of the same order, with its source [@novak2016, Theorem 3]. So for the rules of @def:mcin-randomized-rule the order $n^{-1/2 - 1/d}$ is exact, with constants that differ by a factor that depends on $d$. The case $d = 1$ is @exr:mcin-stratified-one.
 
 ## A test of the bound
 

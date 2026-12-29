@@ -31,7 +31,7 @@ A pilot run, independent of the main run, gives numbers $s_k > 0$ in place of th
 :::
 
 ::: exercise exr:vred-post-stratification {level=2}
-Draw $X_1, \dots, X_n$ independent with the law $\pi$, let $N_k$ be the number of points in $A_k$, and on the event that all $N_k \ge 1$ let $\tilde{\theta} = \sum_k p_k \bar{f}_k$, with $\bar{f}_k$ the mean of $f$ over the points in $A_k$. Show that given $N_1, \dots, N_K$, the estimator is unbiased with the variance $\sum_k p_k^2 \sigma_k^2/N_k$. Use Jensen's inequality to show $\mathbb{E}[1/N_k \mid N_k \ge 1] \ge (1 - (1 - p_k)^n)/(n p_k)$, and compare with proportional allocation.
+Draw $X_1, \dots, X_n$ independent with the law $\pi$, and let $N_k$ be the number of points in $A_k$. On the event that all $N_k \ge 1$, let $\tilde{\theta} = \sum_k p_k \bar{f}_k$, with $\bar{f}_k$ the mean of $f$ over the points in $A_k$. Show that given $N_1, \dots, N_K$, the estimator is unbiased with the variance $\sum_k p_k^2 \sigma_k^2/N_k$. Use Jensen's inequality to show $\mathbb{E}[1/N_k \mid N_k \ge 1] \ge (1 - (1 - p_k)^n)/(n p_k)$, and compare with proportional allocation.
 :::
 
 ::: exercise exr:vred-max-normals {level=2}

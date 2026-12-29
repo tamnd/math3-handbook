@@ -30,10 +30,6 @@ The gain is the ratio of the work-normalized variances of @def:mcin-work-normali
 
 To check the formulas, the program ran each estimator with four values of $f$ $10^6$ times, with the seeds $(3, 1)$ to $(3, 4)$ of the PCG generator of Go. The sample variances of the $10^6$ estimates were $0.06038 \pm 0.00008$, $0.0019565 \pm 0.0000025$, $0.0009837 \pm 0.0000013$ and $0.0041345 \pm 0.0000053$. Here and below, $\pm$ gives one standard error. All four agree with the table within two standard errors. @fig:vred-opening shows 300 estimates of each kind.
 
-::: figure fig:vred-opening {fig=c13-vred-opening width=0.95}
-Three hundred estimates of $\int_0^1 e^x \, dx$ for each of the four methods, each estimate with four values of $f$. The dashed line is $e - 1$. The rows from the top are crude Monte Carlo, two antithetic pairs, four points with the control $x$, and one point in each of four strata. The seed of NumPy's generator is $3100$ plus the row number. The vertical jitter has no meaning.
-:::
-
 ## What made them work
 
 Each method used one fact about $e^x$.

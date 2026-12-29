@@ -9013,6 +9013,10 @@ symbols:
     meaning: the coefficient of determination 1 - RSS/TSS
     concept: coefficient-of-determination
     volume: P2
+    local:
+      - scope: C13/03-variance-reduction
+        meaning: 'the squared multiple correlation of $f$ with the controls'
+        concept: control-variate
   - latex: '\operatorname{VIF}_{.}'
     meaning: the variance inflation factor of regressor j
     concept: variance-inflation-factor
@@ -14842,6 +14846,10 @@ symbols:
     meaning: the true coefficients of a sparse linear model, with the support S of size k
     concept: lasso
     volume: C5
+    local:
+      - scope: C13/03-variance-reduction
+        meaning: 'the best control coefficient $\operatorname{Cov}(f, h)/\operatorname{Var} h$'
+        concept: control-variate
   # C5 Data Analysis, Chapter 5
   - latex: 'R^*'
     meaning: the Bayes error, the error rate of the Bayes classifier
@@ -24093,10 +24101,6 @@ symbols:
     volume: C13
   - latex: '\hat{\theta}_\beta'
     meaning: 'the control estimator $\bar{f} - \beta(\bar{h} - \mu_h)$ with the coefficient $\beta$'
-    concept: control-variate
-    volume: C13
-  - latex: '\beta^*'
-    meaning: 'the best control coefficient $\operatorname{Cov}(f, h)/\operatorname{Var} h$'
     concept: control-variate
     volume: C13
   - latex: 'S_{hh}'
