@@ -8910,6 +8910,32 @@
   home: A14/03-boolean-algebras-stone-duality/08-stn-complete
   prerequisites: [stone-space, complete-lattice]
   mathlib: ExtremallyDisconnected
+- id: priestley-space
+  term:
+    en: Priestley space
+    vi: không gian Priestley
+  forms:
+    en: [Priestley spaces]
+    vi: [các không gian Priestley]
+  home: A14/04-priestley-duality/02-prd-ordered-spaces
+  prerequisites: [partial-order, zero-dimensional-space, hausdorff-space, top-compact-space]
+  mathlib: PriestleySpace
+- id: priestley-duality
+  term:
+    en: Priestley duality
+    vi: đối ngẫu Priestley
+  home: A14/04-priestley-duality/05-prd-maps
+  prerequisites: [priestley-space, prime-filter, stone-duality]
+- id: spectral-space
+  term:
+    en: spectral space
+    vi: không gian phổ
+  forms:
+    en: [spectral spaces]
+    vi: [các không gian phổ]
+  home: A14/04-priestley-duality/08-prd-spectral
+  prerequisites: [priestley-space]
+  mathlib: SpectralSpace
 - id: semiregular-action
   term:
     en: semiregular action

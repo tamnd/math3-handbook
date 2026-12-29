@@ -8405,3 +8405,88 @@ Terms that the plan homes, by chapter:
 | 12 | production economy; abstract economy; Pareto optimal allocation; first welfare theorem | nền kinh tế có sản xuất; nền kinh tế trừu tượng; phân bổ tối ưu Pareto; định lý phúc lợi thứ nhất |
 | 12 | second welfare theorem; core of an economy; gross substitutes; tâtonnement | định lý phúc lợi thứ hai; lõi của nền kinh tế; tính thay thế gộp; quá trình dò giá |
 | 12 | Sonnenschein-Mantel-Debreu theorem; Fisher market; Eisenberg-Gale program; Edgeworth box | định lý Sonnenschein-Mantel-Debreu; thị trường Fisher; bài toán quy hoạch Eisenberg-Gale; hộp Edgeworth |
+
+### 5.68 Mathematical biology (C23)
+
+These words were decided from the plan `docs/plan/105_c23.md` before the first chapter, and compared with the registry and with the words of N4, N9, N10, N11, P1, P3, P4, D1 and C21 in this file. Words of those volumes stay: mô hình SIR, số sinh sản cơ bản, dịch bệnh, vật săn mồi, con mồi, quần thể, độ thích nghi, chu trình giới hạn, đường đẳng khuynh không, hàm Dulac, hiện tượng trễ, khóa pha, nghiệm Perron, ma trận nguyên thủy, quá trình phân nhánh, quá trình đổi mới, xích sinh tử, phân phối thiên lệch theo kích thước, dãy bậc, bùng nổ trong thời gian hữu hạn, nghiệm dưới, nghiệm trên, nguyên lý so sánh, điểm dị luân.
+
+For many of these words no firm Vietnamese source was found when the plan was written, so they wait for a native reader (#2560). The most doubtful are rải rủi ro (bet hedging), sóng lan được kéo and sóng lan được đẩy (pulled front, pushed front), sự vượt ngưỡng (overshoot), phiêu bạt di truyền (genetic drift, with trôi dạt di truyền as the other form), phát tán (dispersal) and hệ dễ kích thích (excitable system).
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Mathematical Biology (title of C23) | Toán sinh học |
+| population | quần thể, as in N9 and C21. Tổng thể of S13 is the statistical population and is not used here |
+| population size; density | cỡ quần thể; mật độ |
+| growth rate; per capita | tốc độ tăng trưởng; bình quân đầu cá thể |
+| carrying capacity | sức chứa của môi trường, then sức chứa. Dung lượng of P5 and dung tích of S7 are not used |
+| harvest; quota; effort; yield | khai thác; hạn ngạch; cường độ khai thác; sản lượng |
+| delay equation; delay | phương trình có trễ; độ trễ. Hiện tượng trễ stays for hysteresis |
+| extinction; to die out | tuyệt chủng, as in P1; bị tuyệt chủng |
+| competitive; cooperative (system) | cạnh tranh; hợp tác |
+| heteroclinic | dị luân, as in N10 |
+| consumer; resource; break-even level | loài tiêu thụ; tài nguyên; mức hòa vốn. Người tiêu dùng of C21 is not used |
+| age class; stage; survival rate; fertility | lớp tuổi; giai đoạn; tỉ lệ sống sót; độ mắn đẻ |
+| elasticity; sensitivity | độ co giãn; độ nhạy |
+| susceptible; infectious; removed; infected | nhạy cảm; đang lây nhiễm; đã loại khỏi quá trình lây; đã nhiễm. The letters S, I and R stay |
+| infection; transmission; contact | sự lây nhiễm; sự truyền bệnh; tiếp xúc |
+| epidemic; endemic; outbreak | dịch bệnh; lưu hành địa phương; đợt bùng phát. Bùng nổ stays for blow-up |
+| herd immunity; vaccination | miễn dịch cộng đồng; tiêm chủng |
+| final size; attack rate | quy mô cuối cùng; tỉ lệ mắc |
+| overshoot | sự vượt ngưỡng |
+| generation interval; generation (in time) | khoảng thế hệ; thế hệ |
+| next-generation matrix | ma trận thế hệ kế tiếp |
+| configuration model; half-edge | mô hình cấu hình; nửa cạnh, as in D4 where it occurs |
+| gene; allele; locus; genotype | gen; alen; lôcut; kiểu gen |
+| haploid; diploid; heterozygote; homozygote | đơn bội; lưỡng bội; thể dị hợp; thể đồng hợp |
+| selection; mutation; recombination; mating at random | chọn lọc; đột biến; tái tổ hợp; giao phối ngẫu nhiên |
+| fitness; mean fitness | độ thích nghi, as in C21; độ thích nghi trung bình |
+| genetic drift | phiêu bạt di truyền. Độ trôi of P4 is the drift of a function and is not used here |
+| fixation; to be fixed | sự cố định; được cố định |
+| neuron; membrane; axon; spike; to fire | nơron; màng; sợi trục; xung; phát xung |
+| voltage; current; conductance; channel | điện áp; dòng điện; độ dẫn; kênh ion. Kênh alone stays for P5 |
+| gating variable; refractory | biến cổng; trơ |
+| relaxation oscillation | dao động hồi phục. Nới lỏng of the C volumes and thời gian hồi phục of P4 stay as they are |
+| integrate-and-fire | tích phân và phát xung |
+| reaction; diffusion; dispersal | phản ứng; khuếch tán; phát tán |
+| patch; habitat; hostile surroundings | mảng môi trường sống; môi trường sống; vùng ngoài không sống được |
+| pattern; stripes; spots | hoa văn, not mẫu, which is a sample in S13 and a pattern of symbols in D2; sọc; đốm |
+| activator; inhibitor | chất hoạt hóa; chất ức chế |
+| instability; wave number; wavelength; growth rate of a mode | tính mất ổn định; số sóng; bước sóng; tốc độ tăng của một mode |
+| chemotaxis; cell; attractant | hóa hướng động; tế bào; chất dẫn dụ |
+| mass; critical mass; collapse | khối lượng; khối lượng tới hạn; sự sụp đổ |
+| travelling front; travelling wave; profile | sóng lan dạng bậc; sóng lan; biên dạng, as in N9 |
+| pulled; pushed | được kéo; được đẩy |
+| monostable; bistable | đơn ổn định; song ổn định |
+| forms: reproduction number of a vaccinated population; quasi-stationary distribution | số sinh sản của quần thể đã tiêm chủng; phân phối tựa dừng |
+| forms: canard; depolarization; resting state | canard; sự khử cực; trạng thái nghỉ |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Paramecium, Drosophila, Dictyostelium and other species | the Latin names in italics as in the English text |
+| Malthus, Verhulst, Allee, Ricker, Beverton, Holt, Hutchinson, Wright, Lotka, Volterra, Gause, Rosenzweig, MacArthur, May, Leonard, Leslie, Euler, Kermack, McKendrick, Sellke, Bartlett, Hardy, Weinberg, Fisher, Haldane, Moran, Kimura, Kingman, Hodgkin, Huxley, FitzHugh, Nagumo, Turing, Schnakenberg, Keller, Segel, Kolmogorov, Petrovsky, Piskunov, Skellam, McKean, Bramson | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | per capita growth rate; carrying capacity; Allee effect; maximum sustainable yield | tốc độ tăng trưởng bình quân đầu cá thể; sức chứa của môi trường; hiệu ứng Allee; sản lượng bền vững tối đa |
+| 1 | Ricker map; Beverton-Holt map; Hutchinson's delay equation; demographic stochasticity | ánh xạ Ricker; ánh xạ Beverton-Holt; phương trình có trễ Hutchinson; tính ngẫu nhiên nhân khẩu |
+| 2 | Lotka-Volterra competition model; competitive exclusion; competitive system; cooperative system; functional response | mô hình cạnh tranh Lotka-Volterra; loại trừ cạnh tranh; hệ cạnh tranh; hệ hợp tác; đáp ứng chức năng |
+| 2 | Rosenzweig-MacArthur model; paradox of enrichment; May-Leonard system; heteroclinic cycle | mô hình Rosenzweig-MacArthur; nghịch lý làm giàu; hệ May-Leonard; chu trình dị luân |
+| 3 | Leslie matrix; Euler-Lotka equation; population projection matrix; stable age distribution; reproductive value | ma trận Leslie; phương trình Euler-Lotka; ma trận dự phóng quần thể; phân bố tuổi ổn định; giá trị sinh sản |
+| 3 | elasticity of a growth rate; maternity function; general relative entropy; bet hedging | độ co giãn của tốc độ tăng trưởng; hàm sinh sản theo tuổi; entropy tương đối tổng quát; rải rủi ro |
+| 4 | final size equation; herd immunity threshold; generation interval; age-of-infection model | phương trình quy mô cuối cùng; ngưỡng miễn dịch cộng đồng; khoảng thế hệ; mô hình theo tuổi lây nhiễm |
+| 4 | endemic equilibrium; next-generation matrix; epidemic overshoot | điểm cân bằng lưu hành; ma trận thế hệ kế tiếp; sự vượt ngưỡng của dịch bệnh |
+| 5 | Sellke construction; standard stochastic epidemic; major outbreak; threshold theorem for epidemics | cách dựng Sellke; mô hình dịch bệnh ngẫu nhiên chuẩn; đợt bùng phát lớn; định lý ngưỡng cho dịch bệnh |
+| 5 | density-dependent Markov chain; SIS model; critical community size | xích Markov phụ thuộc mật độ; mô hình SIS; cỡ cộng đồng tới hạn |
+| 6 | friendship paradox; transmissibility along an edge; SIR model on a network | nghịch lý tình bạn; xác suất truyền bệnh qua một cạnh; mô hình SIR trên mạng |
+| 6 | edge-based epidemic equation; SIS model on a graph; acquaintance vaccination | phương trình dịch bệnh theo cạnh; mô hình SIS trên đồ thị; tiêm chủng cho người quen |
+| 7 | Hardy-Weinberg law; linkage disequilibrium; mean fitness; heterozygote advantage; mutation-selection balance | định luật Hardy-Weinberg; mất cân bằng liên kết; độ thích nghi trung bình; ưu thế của thể dị hợp; cân bằng đột biến và chọn lọc |
+| 7 | genetic drift; Wright-Fisher model; effective population size; Moran model; fixation probability; coalescence time | phiêu bạt di truyền; mô hình Wright-Fisher; cỡ quần thể hiệu dụng; mô hình Moran; xác suất cố định; thời gian hợp nhất |
+| 8 | Hodgkin-Huxley equations; FitzHugh-Nagumo equations; relaxation oscillation | hệ phương trình Hodgkin-Huxley; hệ phương trình FitzHugh-Nagumo; dao động hồi phục |
+| 8 | excitable system; integrate-and-fire neuron; cable equation | hệ dễ kích thích; nơron tích phân và phát xung; phương trình cáp |
+| 9 | reaction-diffusion system; critical patch size; invariant rectangle; homogenization by diffusion; evolution of slow dispersal | hệ phản ứng-khuếch tán; kích thước mảng tới hạn; hình chữ nhật bất biến; sự san đều do khuếch tán; sự tiến hóa của phát tán chậm |
+| 10 | Turing instability; Turing pattern; activator-inhibitor system; Schnakenberg kinetics | tính mất ổn định Turing; hoa văn Turing; hệ hoạt hóa-ức chế; động học Schnakenberg |
+| 11 | chemotaxis; Keller-Segel system; critical mass of the Keller-Segel system; chemotactic collapse | hóa hướng động; hệ Keller-Segel; khối lượng tới hạn của hệ Keller-Segel; sự sụp đổ do hóa hướng động |
+| 12 | Fisher-KPP equation; travelling front; minimal wave speed; spreading speed; branching Brownian motion | phương trình Fisher-KPP; sóng lan dạng bậc; tốc độ sóng nhỏ nhất; tốc độ lan truyền; chuyển động Brown phân nhánh |
+| 12 | bistable front; pulled front; pushed front; epidemic wave | sóng lan song ổn định; sóng lan được kéo; sóng lan được đẩy; sóng dịch bệnh |
