@@ -34,10 +34,6 @@ $$ S_{P(h)} = \sum_{i=1}^m f_i(h) \, \delta_{u_i}, \qquad h_{P(h)}(u_i) = h_i \t
 With @eq:mnkp-defining this gives, for $h \in \Omega$ and every convex body $Q$,
 $$ n V(P(h)[n-1], Q) = \sum_i f_i(h) \, h_Q(u_i), \qquad n V(h) = \sum_i f_i(h) \, h_i . $$ {#eq:mnkp-sum-formula}
 
-::: example ex:mnkp-square-volume (The square)
-Take $u_1 = e_1$, $u_2 = e_2$, $u_3 = -e_1$, $u_4 = -e_2$. Then $P(h) = [-h_3, h_1] \times [-h_4, h_2]$ and $V(h) = (h_1 + h_3)(h_2 + h_4)$ when $h_1 + h_3 \ge 0$ and $h_2 + h_4 \ge 0$. The partial derivative $\partial V / \partial h_1 = h_2 + h_4$ is the length of the right edge, $f_1(h)$. The next lemma says that this holds for all normals.
-:::
-
 ::: lemma lem:mnkp-volume-derivative (The derivative of the volume) {lean="none: Mathlib has no faces of polytopes and no mixed volumes"}
 The set $\Omega$ is open, $h \mapsto P(h)$ is continuous on $\Omega$ in the Hausdorff metric, and $V$ is of class $C^1$ on $\Omega$ with
 $$ \frac{\partial V}{\partial h_i}(h) = f_i(h) \qquad (i = 1, \dots, m) . $$

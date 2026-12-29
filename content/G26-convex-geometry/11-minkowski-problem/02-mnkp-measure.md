@@ -47,23 +47,11 @@ and uniqueness gives $S_{gK} = g_* S_K$.
 
 Parts 2 and 7 are the two necessary conditions of the Minkowski problem. A measure that is not concentrated on a great subsphere is also not concentrated on a closed half of the sphere when its centroid is $0$. Indeed, if $\mu$ is concentrated on $\{\langle u, v \rangle \ge 0\}$, then $0 = \int \langle u, v \rangle \, d\mu \ge 0$ forces $\langle u, v \rangle = 0$ $\mu$-almost everywhere, so $\mu$ is concentrated on $v^\perp$. For a finite set of normals $u_i$ with masses $a_i > 0$ the two conditions say this: $\sum_i a_i u_i = 0$, and the $u_i$ do not lie in a closed half of the sphere.
 
-## A body with a corner and a curve
+## Measures as limits
 
 The measure of a curved body is a limit of the measures of polytopes. By part 5 of @thm:mixv-area-measure, if $K_k \to K$ in the Hausdorff metric, then $S_{K_k} \to S_K$ weakly: $\int f \, dS_{K_k} \to \int f \, dS_K$ for every continuous function $f$ on the sphere (@def:rmk-weak-convergence).
 
-::: example ex:mnkp-half-disc (The half disc)
-Let $H = \{x \in \mathbb{R}^2 : |x| \le 1, \; x_2 \ge 0\}$. For a unit vector $u = (\cos\theta, \sin\theta)$ we write $u = u(\theta)$. We claim that
-$$ \int_{S^1} f \, dS_H = \int_0^\pi f(u(\theta)) \, d\theta + 2 f(-e_2) \quad \text{for } f \in C(S^1) . $$
-For $m \ge 1$ let $P_m$ be the polygon with the vertices $u(k\pi/m)$, $k = 0, \dots, m$. It has the base $[-e_1, e_1]$ of length $2$ with the normal $-e_2$, and $m$ chords of length $2 \sin(\pi/(2m))$ with the normals $u(\theta_k)$, $\theta_k = (k + \frac12)\pi/m$. So
-$$ \int f \, dS_{P_m} = 2 f(-e_2) + \frac{2 \sin(\pi/(2m))}{\pi/m} \sum_{k=0}^{m-1} f(u(\theta_k)) \, \frac{\pi}{m} . $$
-The fraction tends to $1$ and the sum is a Riemann sum of the continuous function $f(u(\theta))$ on $[0, \pi]$. So the right side tends to the claimed value. The polygon $P_m$ lies in $H$, and $H$ lies in $P_m + (1 - \cos(\pi/(2m))) B$, since each point of an arc lies within this distance of its chord. So $P_m \to H$, and $S_{P_m} \to S_H$ weakly. Two weak limits of one sequence agree on $C(S^1)$, and a finite measure on $S^1$ is fixed by its integrals of continuous functions (@thm:rmk-riesz, @thm:rmk-regular). This proves the claim.
-
-The total mass is $\pi + 2$, the perimeter of $H$. The centroid is
-$$ \int_0^\pi (\cos\theta, \sin\theta) \, d\theta + 2(0, -1) = (0, 2) + (0, -2) = 0 , $$
-as part 2 says. The measure has a density on the upper half of the circle and an atom at $-e_2$. The atom comes from the flat edge, and the density $1$ is the radius of the curved part.
-:::
-
-The same method gives the measure of other bodies made of flat and round pieces. @exr:mnkp-three-bodies asks for a box, a cylinder and a half ball. Section 11.8 gives the density for smooth bodies: it is the reciprocal of the Gauss curvature.
+So polytopes that converge to a body give its measure. Take polytopes $P_k \to K$ whose measures we can write down, and find a measure $\mu$ with $\int f \, dS_{P_k} \to \int f \, d\mu$ for all continuous $f$. Then $\int f \, dS_K = \int f \, d\mu$ for all $f$, and a finite Borel measure on the sphere is fixed by its integrals of continuous functions (@thm:rmk-riesz, @thm:rmk-regular). So $S_K = \mu$. @exr:mnkp-three-bodies uses prisms in this way for a cylinder, and asks for a box and a half ball. Section 11.8 gives the density for smooth bodies: it is the reciprocal of the Gauss curvature.
 
 ::: pitfall pit:mnkp-area-not-additive (The measure is not additive)
 For two bodies $K$ and $L$, the measure $S_{K + L}$ is in general not $S_K + S_L$. By part 4 of @thm:mixv-area-measure, $S_{K + L}$ is a sum of $2^{n-1}$ mixed area measures, and only in the plane, where $n - 1 = 1$, does it reduce to $S_K + S_L$. In $\mathbb{R}^3$, a square $Q$ in the plane $x_3 = 0$ and a segment $I$ along $e_3$ have $S_Q = |Q|(\delta_{e_3} + \delta_{-e_3})$ and $S_I = 0$, but the box $Q + I$ has four more facets. @exr:mnkp-plane-sum treats the plane.

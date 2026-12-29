@@ -131,7 +131,6 @@ func Cut(u []Vec, h []float64) (vol float64, areas []float64) {
 	return vol, areas
 }
 
-// region solve
 // Solve returns support numbers h with S_P(h) = sum a[i] delta_u[i], and the
 // volume of P(h). It climbs on the volume over the hyperplane <a, h> = 1 by
 // steps along the projected gradient f - (<f, a>/<a, a>) a, where f is the
@@ -149,6 +148,7 @@ func Solve(u []Vec, a []float64, steps int) (h []float64, vol float64) {
 	for i := range h {
 		h[i] = 1 / sa // P(h) is the polytope around the ball of radius 1/sa
 	}
+	// region solve
 	vol, f := Cut(u, h)
 	tau := 1.0
 	for s := 0; s < steps; s++ {
@@ -177,6 +177,7 @@ func Solve(u []Vec, a []float64, steps int) (h []float64, vol float64) {
 			}
 		}
 	}
+	// endregion
 	lambda := 3 * vol
 	r := 1 / math.Sqrt(lambda)
 	for i := range h {
@@ -184,8 +185,6 @@ func Solve(u []Vec, a []float64, steps int) (h []float64, vol float64) {
 	}
 	return h, vol * r * r * r
 }
-
-// endregion
 
 // Tetrahedron returns the outer unit normals and the areas of the four facets
 // of the tetrahedron with the corners p[0], ..., p[3]. Facet i is opposite p[i].

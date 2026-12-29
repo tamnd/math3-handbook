@@ -9,7 +9,7 @@ The atoms come in pairs of equal mass at $\pm e_i$, so the centroid is $0$.
 
 *The cylinder.* Let $Z$ be the cylinder, let $u(\theta) = (\cos\theta, \sin\theta, 0)$, and let $\lambda$ be the length measure on the great circle $S^2 \cap e_3^\perp$. For $m \ge 3$ let $P_m$ be the prism of height $t$ over the regular $m$-gon with the corners $r u(2\pi k/m)$. Its top and bottom have the area $\frac{m}{2} r^2 \sin(2\pi/m)$ and the normals $\pm e_3$. Its $m$ side facets are rectangles of the area $2 r t \sin(\pi/m)$ with the normals $u(\theta_k)$, $\theta_k = (2k + 1)\pi/m$. So for $f \in C(S^2)$,
 $$ \int f \, dS_{P_m} = \frac{m r^2 \sin(2\pi/m)}{2} \big( f(e_3) + f(-e_3) \big) + \frac{r t \sin(\pi/m)}{\pi/m} \sum_{k=0}^{m-1} f(u(\theta_k)) \, \frac{2\pi}{m} . $$
-The first factor tends to $\pi r^2$, the second factor tends to $rt$, and the sum is a Riemann sum of $\int_0^{2\pi} f(u(\theta)) \, d\theta$. The prism satisfies $P_m \subseteq Z$, and each point of $Z$ lies within $r(1 - \cos(\pi/m))$ of $P_m$. So $P_m \to Z$, and $S_{P_m} \to S_Z$ weakly by part 5 of @thm:mixv-area-measure. As in @ex:mnkp-half-disc, this gives
+The first factor tends to $\pi r^2$, the second factor tends to $rt$, and the sum is a Riemann sum of $\int_0^{2\pi} f(u(\theta)) \, d\theta$. The prism satisfies $P_m \subseteq Z$, and each point of $Z$ lies within $r(1 - \cos(\pi/m))$ of $P_m$. So $P_m \to Z$, and $S_{P_m} \to S_Z$ weakly by part 5 of @thm:mixv-area-measure. The map $\theta \mapsto u(\theta)$ runs once around the great circle with speed $1$, so $\int f \, d\lambda = \int_0^{2\pi} f(u(\theta)) \, d\theta$. So the right side tends to $\int f \, d\mu$ for the measure $\mu = \pi r^2 (\delta_{e_3} + \delta_{-e_3}) + r t \, \lambda$, and $\int f \, dS_Z = \int f \, d\mu$ for all $f \in C(S^2)$. A finite Borel measure on $S^2$ is fixed by these integrals (@thm:rmk-riesz, @thm:rmk-regular). So
 $$ S_Z = \pi r^2 (\delta_{e_3} + \delta_{-e_3}) + r t \, \lambda . $$
 The mass is $2\pi r^2 + 2\pi r t$, the area of the boundary. The centroid is $0$, since $\int_0^{2\pi} u(\theta) \, d\theta = 0$.
 
@@ -49,7 +49,7 @@ Let $\pi$ be the orthogonal projection onto $v^\perp$, and let $P = \{x : \langl
 
 *The top points.* Let $y \in \pi(P)$. The set $\{\tau : y + \tau v \in P\}$ is a compact interval $[s, t]$, and $x = y + t v$ is in $P$. If each $i$ with $\langle x, u_i \rangle = h_i$ had $\langle u_i, v \rangle \le 0$, then $x + \varepsilon v \in P$ for small $\varepsilon > 0$. So $x \in F_i$ for some $i \in I_+$, and $\pi(P) = \bigcup_{i \in I_+} \pi(F_i)$. Conversely, let $i \in I_+$ and $x \in F_i$. Then $\langle x + \varepsilon v, u_i \rangle > h_i$ for $\varepsilon > 0$, so $x$ is the top point over $\pi(x)$. So a point of $\pi(F_i) \cap \pi(F_j)$ with $i \ne j$ in $I_+$ is the image of a point of $F_i \cap F_j$. This is a face of dimension at most $n - 2$, and its image has the $(n-1)$-volume $0$.
 
-*The factor.* Let $c = \langle u_i, v \rangle$. If $c = \pm 1$, $\pi$ maps $u_i^\perp$ onto $v^\perp$ by an isometry. Otherwise, take an orthonormal basis $b_1, \dots, b_{n-2}$ of $u_i^\perp \cap v^\perp$ and the unit vector $b = (v - c u_i)/(1 - c^2)^{1/2}$ in $u_i^\perp$. The map $\pi$ fixes the $b_j$, and $\pi b = b - \langle b, v \rangle v$ is orthogonal to them, with $|\pi b|^2 = 1 - (1 - c^2) = c^2$. By @thm:cvar-linear in dimension $n - 1$, $|\pi(F_i)|_{n-1} = |c| \, a_i$.
+*The factor.* Let $c = \langle u_i, v \rangle$, and let $b$ be a unit vector of $u_i^\perp$ orthogonal to $E = u_i^\perp \cap v^\perp$, or any unit vector of $u_i^\perp$ if $c = \pm 1$. The map $\pi$ fixes $E$, and $v = \langle v, b \rangle b + c u_i$ gives $\pi b \perp E$ and $|\pi b|^2 = 1 - \langle v, b \rangle^2 = c^2$, so $|\pi(F_i)|_{n-1} = |c| \, a_i$ by @thm:cvar-linear in dimension $n - 1$.
 
 So $|P | v^\perp|_{n-1} = \sum_{i \in I_+} a_i \langle u_i, v \rangle$. The same argument for $-v$ gives the second sum. The difference of the two sums is $\langle \sum_i a_i u_i, v \rangle = 0$ for all unit vectors $v$, so $\sum_i a_i u_i = 0$. The measure $\delta_{e_1} + \delta_{e_2} + \delta_{-e_1}$ has the centroid $e_2 \ne 0$. So no polygon has it. In terms of shadows, a polygon would have the shadow $1$ on the $x_1$-axis from above and $0$ from below.
 :::
@@ -59,60 +59,36 @@ So $|P | v^\perp|_{n-1} = \sum_{i \in I_+} a_i \langle u_i, v \rangle$. The same
 
 *The exact body.* The normals $\pm e_1$ and four normals in $e_1^\perp$ suggest a prism of length $\ell$ along $e_1$ over a polygon $Q$ in the plane of $x_2$ and $x_3$. The facets $\pm e_1$ are copies of $Q$, so $\operatorname{area}(Q) = 2$. A side facet has the area $\ell$ times an edge of $Q$. So $Q$ has the edges $4/\ell$, $1/\ell$, $4/\ell$, $5/\ell$ with the normals $e_2$, $-e_2$, $e_3$ and $w = (-0.6, -0.8)$ in this plane. This is a right trapezoid. Its top has the width $4/\ell$, its sides have the heights $4/\ell$ and $1/\ell$, and its slanted bottom falls by $0.6 \cdot 5/\ell = 3/\ell$ over the width $0.8 \cdot 5/\ell = 4/\ell$. So $\operatorname{area}(Q) = \frac{4}{\ell} \cdot \frac12 \big( \frac{4}{\ell} + \frac{1}{\ell} \big) = 10/\ell^2$, and $\ell = \sqrt5$. The prism has all six facets with the right areas, and by @thm:mnkp-polytopes it is the solution, up to a translation. Its volume is $2\sqrt5 \approx 4.472135955$.
 
-*The program.* `Solve` starts at $h_i = 1 / \sum_j a_j$ and takes the steps of Section 11.4. It accepts a step if the volume grows, and halves the step if not. At the end it applies the dilation of the proof.
+*The program.* `Solve` starts at $h_i = 1 / \sum_j a_j$ and takes the steps of Section 11.4 along the projected gradient `g`. The main loop below accepts a step if the volume grows, and then makes the next step $1.5$ times longer. It halves the step if not. After the loop `Solve` applies the dilation of the proof.
 
 ```go file=examples/G26/minkowski/minkowski.go region=solve
-// Solve returns support numbers h with S_P(h) = sum a[i] delta_u[i], and the
-// volume of P(h). It climbs on the volume over the hyperplane <a, h> = 1 by
-// steps along the projected gradient f - (<f, a>/<a, a>) a, where f is the
-// vector of facet areas. A step that lowers the volume is halved. At the top
-// f = lambda a with lambda = 3 vol, and the scaling by lambda^(-1/2) gives
-// the areas a.
-func Solve(u []Vec, a []float64, steps int) (h []float64, vol float64) {
-    m := len(u)
-    aa, sa := 0.0, 0.0
-    for i := range a {
-        aa += a[i] * a[i]
-        sa += a[i]
+vol, f := Cut(u, h)
+tau := 1.0
+for s := 0; s < steps; s++ {
+    fa := 0.0
+    for i := range f {
+        fa += f[i] * a[i]
     }
-    h = make([]float64, m)
-    for i := range h {
-        h[i] = 1 / sa // P(h) is the polytope around the ball of radius 1/sa
+    g := make([]float64, m)
+    for i := range g {
+        g[i] = f[i] - fa/aa*a[i]
     }
-    vol, f := Cut(u, h)
-    tau := 1.0
-    for s := 0; s < steps; s++ {
-        fa := 0.0
-        for i := range f {
-            fa += f[i] * a[i]
+    for {
+        k := make([]float64, m)
+        for i := range k {
+            k[i] = h[i] + tau*g[i]
         }
-        g := make([]float64, m)
-        for i := range g {
-            g[i] = f[i] - fa/aa*a[i]
+        v, fk := Cut(u, k)
+        if v > vol {
+            h, vol, f = k, v, fk
+            tau *= 1.5
+            break
         }
-        for {
-            k := make([]float64, m)
-            for i := range k {
-                k[i] = h[i] + tau*g[i]
-            }
-            v, fk := Cut(u, k)
-            if v > vol {
-                h, vol, f = k, v, fk
-                tau *= 1.5
-                break
-            }
-            tau /= 2
-            if tau < 1e-14 {
-                break
-            }
+        tau /= 2
+        if tau < 1e-14 {
+            break
         }
     }
-    lambda := 3 * vol
-    r := 1 / math.Sqrt(lambda)
-    for i := range h {
-        h[i] *= r
-    }
-    return h, vol * r * r * r
 }
 ```
 
@@ -138,7 +114,7 @@ The tetrahedron $T$ lies in the box $[-p, p] \times [-q, q] \times [-r, r]$. It 
 $$ 2\sqrt{q^2 + r^2}, \qquad 2\sqrt{p^2 + r^2}, \qquad 2\sqrt{p^2 + q^2} . $$
 For $p = q = r = 1$ all sides are $2\sqrt2$, the facets have the area $\frac{\sqrt3}{4} \cdot 8 = 2\sqrt3$, and the volume is $\frac83$. For $p = q = \sqrt{3/2}$ and $r = \frac12$ the sides are $\sqrt7$, $\sqrt7$ and $2\sqrt3$. The height on the base $2\sqrt3$ is $\sqrt{7 - 3} = 2$, so the area is again $2\sqrt3$, and the volume is $\frac83 \cdot \frac32 \cdot \frac12 = 2$.
 
-The facet opposite the corner $(-p, -q, r)$ has the normal $(1/p, 1/q, -1/r)$, since its three corners give the value $1$. The other normals come from the sign changes. For the regular case the unit normals have the products $-\frac13$. For the second case $1/p^2 + 1/q^2 + 1/r^2 = \frac{16}{3}$, and the products are $-\frac34$, $-\frac34$ and $\frac12$. So the two bodies have the same facet areas, but at different normals. @thm:mnkp-polytopes fixes a polytope by the normals and the areas together, and it does not say that the areas without the normals fix the volume. The test `TestTwoTetrahedra` reproduces both bodies with `Solve`.
+The two measures differ. If they were equal, @thm:mnkp-uniqueness would make the two bodies translates, with the same volume, but the volumes are $\frac83$ and $2$. Both measures put the mass $2\sqrt3$ at four normals, so the two sets of normals differ. @thm:mnkp-polytopes fixes a polytope by the normals and the areas together, and it does not say that the areas without the normals fix the volume. The test `TestTwoTetrahedra` reproduces both bodies with `Solve`.
 :::
 
 ::: solution exr:mnkp-lean-triangle
@@ -251,7 +227,7 @@ For $p > n$ the exponent is positive, so $\operatorname{vol}(L) \le \operatornam
 
 So $L = K + t$, $S_L = S_K$, and $h_L(u) = h_K(u) + \langle t, u \rangle$. Then $h_K^{1-p} S_K = (h_K + \langle t, \cdot \rangle)^{1-p} S_K$. The map $s \mapsto s^{1-p}$ is injective on $(0, \infty)$, so $\langle t, u \rangle = 0$ for $S_K$-almost every $u$. If $t \ne 0$, part 5 of @prop:mnkp-area-measure with $v = t/|t|$ gives a set of positive measure where $\langle t, u \rangle > 0$. So $t = 0$ and $L = K$.
 
-The proof uses $p \ne n$ in the last display: for $p = n$ the exponent is $0$ and the display says nothing. The statement fails for $p = n$. In fact $S_p(\lambda K, \cdot) = \lambda^{1-p} \lambda^{n-1} S_p(K, \cdot) = \lambda^{n-p} S_p(K, \cdot)$, so for $p = n$ all the dilates $\lambda K$ have the same measure. For $p \ne n$ the same formula lets us remove a factor, and this is how [@huglutwakyangzhang2005] pass from the normalized problem of their Theorem 1.1 to Theorem 1.2.
+The proof uses $p \ne n$ in the last display: for $p = n$ the exponent is $0$ and the display says nothing. The statement fails for $p = n$. In fact $S_p(\lambda K, \cdot) = \lambda^{1-p} \lambda^{n-1} S_p(K, \cdot) = \lambda^{n-p} S_p(K, \cdot)$, so for $p = n$ all the dilates $\lambda K$ have the same measure.
 :::
 
 ::: answer chk:mnkp-opening
@@ -286,7 +262,7 @@ The proof uses $p \ne n$ in the last display: for $p = n$ the exponent is $0$ an
 
 1. Step 1 uses $\int u \, d\mu = 0$ to give the $\mu_k$ the centroid $0$, which @thm:mnkp-polytopes needs. The other condition gives $c > 0$ in @lem:mnkp-discrete. Step 2 uses $c$ to bound the $P_k$, and Step 4 uses the condition for the interior points.
 2. $S_{K \# K \# K} = 3 S_K = S_{\sqrt3 K}$, so $K \# K \# K$ is a translate of $\sqrt3 K$.
-3. The square $|x_2| + |x_3| \le \gamma - \alpha = 1/\sqrt2$ has the corners at the distance $1/\sqrt2$ from its centre on the axes, so its side is $\sqrt2 \cdot 1/\sqrt2 = 1$. The triangle has the side $\sqrt2 \gamma = \sqrt5$, and each cut corner has the side $\sqrt2(\gamma - \alpha) = 1$. So the hexagon has the sides $1$ and $\sqrt5 - 2$ in turn.
+3. $S_Q$ puts $1$ at each of $\pm e_1, \pm e_2, \pm e_3$, and $S_R$ puts $2$, $2$ and $1$ at $\pm e_1$, $\pm e_2$ and $\pm e_3$. So $S_Q + S_R$ puts $3$, $3$ and $2$ there. A box $[0, x] \times [0, y] \times [0, z]$ has this measure when $yz = 3$, $zx = 3$ and $xy = 2$. Then $(xyz)^2 = 18$, so $xyz = 3\sqrt2$, $x = y = \sqrt2$ and $z = 3/\sqrt2$. By @thm:mnkp-uniqueness, $Q \# R$ is a translate of $[0, \sqrt2]^2 \times [0, 3/\sqrt2]$, with the volume $3\sqrt2$. Then $\operatorname{vol}(Q \# R)^{2/3} = 18^{1/3} \approx 2.6207$, and $\operatorname{vol}(Q)^{2/3} + \operatorname{vol}(R)^{2/3} = 1 + 2^{2/3} \approx 2.5874$. The inequality is strict, as it must be, since $Q$ and $R$ are not homothetic.
 :::
 
 ::: answer chk:mnkp-cosine
@@ -306,6 +282,6 @@ The proof uses $p \ne n$ in the last display: for $p = n$ the exponent is $0$ an
 ::: answer chk:mnkp-smooth
 
 1. $S_{rB} = r^2 \sigma$ in $\mathbb{R}^3$, and $S_{rB} = r^{n-1} \sigma$ in general, so the density is $r^{n-1}$. By part 3 of @prop:mnkp-gauss-curvature, $\kappa = r^{1-n}$.
-2. The ellipse is $AB$ with $A = \operatorname{diag}(3, 2)$, and $(0, 2)$ has the normal $e_2$. By @ex:mnkp-ellipsoid-density, the density there is $\det(A)^2 / |A e_2|^3 = 36/8 = \frac92$, the radius of curvature.
+2. The ellipse is $AB$ with $A = \operatorname{diag}(3, 2)$, and $(0, 2)$ has the normal $e_2$, at the angle $\theta = \pi/2$. Since $A$ is symmetric, $h(y) = \max_{|x| \le 1} \langle x, A y \rangle = |A y|$, so $g(\theta) = (9 \cos^2\theta + 4 \sin^2\theta)^{1/2} = G^{1/2}$ with $G = 4 + 5 \cos^2\theta$. By the paragraph after @prop:mnkp-gauss-curvature, the radius of curvature is $g + g''$. Here $G' = -5 \sin 2\theta$, $G'' = -10 \cos 2\theta$ and $g'' = G''/(2g) - G'^2/(4g^3)$. At $\theta = \pi/2$ we have $G = 4$, $G' = 0$ and $G'' = 10$, so $g + g'' = 2 + \frac{10}{4} = \frac92$.
 3. A symmetric body with this measure has its mass only at $\pm e_1$ and $\pm e_2$, since $h_K > 0$. So it is a rectangle $[-a, a] \times [-b, b]$, with $S_K = 2b(\delta_{e_1} + \delta_{-e_1}) + 2a(\delta_{e_2} + \delta_{-e_2})$. Then $V_K = \frac12 h_K S_K$ puts $ab$ at each of the four points. So $\alpha = \beta$ is needed, and the boxes with $ab = \alpha$ are the bodies.
 :::

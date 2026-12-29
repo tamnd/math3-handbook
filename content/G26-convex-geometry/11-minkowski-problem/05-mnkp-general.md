@@ -69,7 +69,9 @@ $$ S_{K \# L} = S_K + S_L . $$
 It is defined up to a translation.
 :::
 
-The measure $S_K + S_L$ has the centroid $0$, and it is not concentrated on a great subsphere, since $S_K$ is not. So @thm:mnkp-general gives the body $K \# L$, and @thm:mnkp-uniqueness shows that it is unique up to a translation. The operation is commutative and associative, and $K \# K = 2^{1/(n-1)} K$ by part 4 of @prop:mnkp-area-measure. In the plane, $K \# L$ is a translate of $K + L$ (@exr:mnkp-blaschke-plane). In space the two sums differ, as the next example shows.
+The measure $S_K + S_L$ has the centroid $0$, and it is not concentrated on a great subsphere, since $S_K$ is not. So @thm:mnkp-general gives the body $K \# L$, and @thm:mnkp-uniqueness shows that it is unique up to a translation. The operation is commutative and associative, and $K \# K = 2^{1/(n-1)} K$ by part 4 of @prop:mnkp-area-measure. In the plane, $K \# L$ is a translate of $K + L$ (@exr:mnkp-blaschke-plane). In space the two sums differ. Let $K$ and $L$ be polytopes with interior points. The measure $S_K + S_L$ is a finite sum of positive point masses at the facet normals of $K$ and $L$. These normals span $\mathbb{R}^n$, and the centroid is $0$, so @thm:mnkp-polytopes gives a polytope $P$ with $S_P = S_K + S_L$, and $K \# L$ is a translate of $P$ by @thm:mnkp-uniqueness. So each facet normal of $K \# L$ is a facet normal of $K$ or of $L$.
+
+Now let $C = [0, 1]^3$, $O = \operatorname{conv}\{ \pm e_1, \pm e_2, \pm e_3 \}$ and $u = (0, 1, 1)/\sqrt2$. By @cor:cbod-face-sum, $F(C + O, u) = F(C, u) + F(O, u)$, the sum of the segment $\{ (t, 1, 1) : 0 \le t \le 1 \}$ and the segment $[e_2, e_3]$. The two segments have the independent directions $e_1$ and $e_3 - e_2$, so the sum is a parallelogram, and $u$ is a facet normal of $C + O$. It is not a facet normal of $C$ or of $O$. So $S_{C + O}$ has an atom at $u$ and $S_{C \# O}$ has none, and $C \# O$ is not a translate of $C + O$.
 
 ::: theorem thm:mnkp-kneser-suss (The Kneser-Süss inequality) {lean="none: Mathlib has no surface area measure"}
 Let $n \ge 2$ and let $K$ and $L$ be convex bodies in $\mathbb{R}^n$ with interior points. Then
@@ -86,23 +88,9 @@ By @thm:mixv-first, $V(K[n-1], M) \ge \operatorname{vol}(K)^{(n-1)/n} \operatorn
 $$ \operatorname{vol}(M)^{(n-1)/n} = s^{n-1} \operatorname{vol}(K)^{(n-1)/n} = \operatorname{vol}(K)^{(n-1)/n} + \operatorname{vol}(L)^{(n-1)/n} . $$
 :::
 
-::: example ex:mnkp-blaschke-cube (The Blaschke sum of a cube and an octahedron)
-Let $C = [0, 1]^3$ and $O = \operatorname{conv}\{ \pm e_1, \pm e_2, \pm e_3 \}$. The cube has the six facets of area $1$ with the normals $\pm e_i$. The octahedron has the volume $\frac43$ and eight facets, equilateral triangles with the side $\sqrt2$ and the area $\frac{\sqrt3}{2}$, with the normals $\varepsilon / \sqrt3$ for $\varepsilon \in \{\pm 1\}^3$. The measure $\mu = S_C + S_O$ is invariant under the $48$ maps that permute the coordinates and change their signs. By @ex:mnkp-symmetric-measure, $M = C \# O$ with $c(M) = 0$ is invariant under these maps. So we look for $M$ in the form
-$$ M = \{ x : |x_i| \le \alpha \text{ for all } i, \ |\langle \varepsilon, x \rangle| \le \gamma \text{ for all } \varepsilon \in \{\pm 1\}^3 \} \quad \text{with } \alpha < \gamma \le 2\alpha . $$
-On the plane $x_1 = \alpha$ the conditions $\langle \varepsilon, x \rangle \le \gamma$ with $\varepsilon_1 = 1$ give $|x_2| + |x_3| \le \gamma - \alpha$, and the others follow. Since $\gamma - \alpha \le \alpha$, the facet is the square $|x_2| + |x_3| \le \gamma - \alpha$, of area $2(\gamma - \alpha)^2$. On the plane $x_1 + x_2 + x_3 = \gamma$ the other conditions reduce to $0 \le x_i \le \alpha$. This is the triangle $x_i \ge 0$ of side $\sqrt2 \gamma$ with three corners of side $\sqrt2(\gamma - \alpha)$ cut off. Since $2(\gamma - \alpha) \le \gamma$, the corners do not overlap, and the facet is a hexagon of area $\frac{\sqrt3}{2}(\gamma^2 - 3(\gamma - \alpha)^2)$. The areas must be $1$ and $\frac{\sqrt3}{2}$:
-$$ 2(\gamma - \alpha)^2 = 1, \qquad \gamma^2 - 3(\gamma - \alpha)^2 = 1 . $$
-So $\gamma = \sqrt{5/2} \approx 1.5811$ and $\alpha = \gamma - 1/\sqrt2 = (\sqrt5 - 1)/\sqrt2 \approx 0.8740$, and indeed $\alpha < \gamma \le 2\alpha$. The polytope has these $14$ facets and no others (@thm:pltp-facets), so $S_M = \mu$, and by @thm:mnkp-uniqueness this $M$ is the Blaschke sum. It has the $24$ vertices $(\pm\alpha, \pm 1/\sqrt2, 0)$ with the coordinates permuted. Its volume is
-$$ \operatorname{vol}(M) = \frac13 \Big( 6 \alpha \cdot 1 + 8 \cdot \frac{\gamma}{\sqrt3} \cdot \frac{\sqrt3}{2} \Big) = 2\alpha + \frac43 \gamma = \frac53 \sqrt{10} - \sqrt2 \approx 3.8562 . $$
-Then $\operatorname{vol}(M)^{2/3} \approx 2.4591$, larger than $1 + (4/3)^{2/3} \approx 2.2114$, as @thm:mnkp-kneser-suss says. The Minkowski sum $C + O$ is different: it has $26$ facets, with the $12$ more normals $(0, \pm1, \pm1)/\sqrt2$ and their permutations. @fig:mnkp-blaschke shows the four bodies.
-:::
-
-::: figure fig:mnkp-blaschke {fig=g26-mnkp-blaschke width=0.95}
-(a) The cube $C$ and the octahedron $O$. (b) The Blaschke sum $C \# O$ of @ex:mnkp-blaschke-cube, with six square facets of area $1$ and eight hexagonal facets of area $\frac{\sqrt3}{2}$. (c) The Minkowski sum $C + O$, with $26$ facets.
-:::
-
 ::: check chk:mnkp-general
 
 1. Where does the proof of @thm:mnkp-general use the condition $\int u \, d\mu = 0$, and where the other condition?
 2. Find $K \# K \# K$ for a body $K$ in $\mathbb{R}^3$.
-3. Check that the square facet of @ex:mnkp-blaschke-cube has the side $1$ and the hexagon has the sides $1$ and $\sqrt5 - 2$.
+3. Let $Q = [0, 1]^3$ and $R = [0, 1]^2 \times [0, 2]$. Find $Q \# R$ and check @eq:mnkp-kneser-suss.
 :::

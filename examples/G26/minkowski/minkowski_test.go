@@ -23,7 +23,7 @@ func TestPolygons(t *testing.T) {
 	near(t, "area of the hexagon", Area(Polygon(hexagon)), 22, 1e-12)
 }
 
-// Example ex:mnkp-box: the areas 1, 4, 4 give the box with the sides 4, 1, 1.
+// Check chk:mnkp-uniqueness, item 1: the areas 1, 4, 4 give the box with the sides 4, 1, 1.
 func TestBox(t *testing.T) {
 	_, vol := Solve(axes, []float64{1, 1, 4, 4, 4, 4}, 400)
 	near(t, "volume of the box", vol, 4, 1e-6)

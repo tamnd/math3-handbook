@@ -32,24 +32,6 @@ Part 3. By part 1 of @thm:mixv-smooth, $S_K$ has the density $\det H_K(u)$, and 
 
 In the plane let $g(\theta) = h_K(\cos\theta, \sin\theta)$. After @thm:mixv-smooth we saw that $\det H_K(u) = g + g''$. So $g + g''$ is the radius of curvature of the boundary at the point with normal angle $\theta$.
 
-::: example ex:mnkp-ellipsoid-density
-Let $A$ be a symmetric positive definite matrix, and let $E = AB$, an ellipsoid. We find the density of $S_E$ and check the volume.
-
-By @prop:cbod-support-rules, $h_E(y) = h_B(A y) = |A y|$. Put $r = |A u|$ for a unit vector $u$, $w = A u / r$ and $z = A^{-1} u$. Then $\nabla h_E(y) = A^2 y / |A y|$, and
-$$ D^2 h_E(u) = \frac{1}{r} A (I - w w^{\mathsf T}) A . $$
-Since $D^2 h_E(u)$ maps $u^\perp$ into $u^\perp$ and sends $u$ to $0$, the determinant of $H_E(u)$ equals $\det(D^2 h_E(u) + u u^{\mathsf T})$. With $u u^{\mathsf T} = A z z^{\mathsf T} A$ this is
-$$ \det H_E(u) = \frac{\det(A)^2}{r^n} \det\big( I - w w^{\mathsf T} + r z z^{\mathsf T} \big) . $$
-The last matrix $M$ is the identity on the vectors orthogonal to $w$ and $z$. Since $r \langle z, w \rangle = 1$, it maps $w$ to $z$ and $z$ to $-w/r + (1 + r|z|^2) z$. On the plane of $w$ and $z$ its determinant is $1/r$, and if $w$ and $z$ are parallel, $M = I + (1/r - 1) w w^{\mathsf T}$ also has determinant $1/r$. So
-$$ \det H_E(u) = \frac{\det(A)^2}{|A u|^{n+1}}, \qquad \kappa(\nabla h_E(u)) = \frac{|A u|^{n+1}}{\det(A)^2} . $$
-For $A = \operatorname{diag}(2, 1)$ and $u = e_1$ this gives the radius of curvature $4/8 = 1/2$ at the vertex $(2, 0)$ of the ellipse $x^2/4 + y^2 \le 1$.
-
-Check of the volume. By a linear change of variables (@thm:cvar-linear), the Gaussian integral (@prop:cvar-gaussian) and polar coordinates (@thm:cvar-polar),
-$$ \frac{\pi^{n/2}}{\det A} = \int_{\mathbb{R}^n} e^{-|A y|^2} \, dy = \int_{S^{n-1}} \int_0^\infty t^{n-1} e^{-t^2 |A u|^2} \, dt \, d\sigma(u) = \frac{\Gamma(n/2)}{2} \int_{S^{n-1}} \frac{d\sigma(u)}{|A u|^n} . $$
-With $\sigma(S^{n-1}) = 2 \pi^{n/2} / \Gamma(n/2)$ (@prop:cvar-sphere-area) we get $\int |A u|^{-n} \, d\sigma = \sigma(S^{n-1}) / \det A$. Part 1 of @prop:mnkp-area-measure then gives
-$$ \operatorname{vol}(E) = \frac{1}{n} \int_{S^{n-1}} |A u| \, \frac{\det(A)^2}{|A u|^{n+1}} \, d\sigma(u) = \frac{\det(A) \, \sigma(S^{n-1})}{n} = \kappa_n \det A , $$
-which is right.
-:::
-
 ## The equation and its smooth solutions
 
 By part 3, the problem for a measure $f \sigma$ with a positive continuous $f$ asks for $h_K$ with $\det H_K = f$ on $S^{n-1}$. With the covariant second derivatives $h_{ij}$ of G3 this reads $\det(h_{ij} + h \delta_{ij}) = f$, an equation of Monge-Ampère type [@loftinwangyang2010, Section 11.6]. If $\int u f(u) \, d\sigma(u) = 0$, it has a weak solution by @thm:mnkp-general, unique up to a translation by @thm:mnkp-uniqueness. Is this solution smooth?
