@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.04pt" height="235.98pt" viewBox="0 0 377.04 235.98">
 <!-- figure c13-mcin-error-decay from figs/C13/c13-mcin-error-decay.py, function draw; fig:mcin-error-decay -->
-<metadata id="m3-figure">{"name": "c13-mcin-error-decay", "source": "figs/C13/c13-mcin-error-decay.py", "function": "draw", "labels": ["fig:mcin-error-decay"], "sha256": "c53c978e6d63e500d6b5432c98b5d80d11ca029227785bdbc90ef369fe5104b6", "alt": "Một đồ thị log-log của sai số theo n từ 1 đến một triệu. Ba đường thẳng song song có hệ số góc âm một phần hai là các sai số Monte Carlo với d = 1, 2 và 10, đường của d = 10 cao nhất. Các điểm được đánh dấu cho thấy công thức trung điểm: với d = 1 chúng giảm nhanh đến 10 mũ âm 13, với d = 2 chúng giảm với hệ số góc âm một, và với d = 10 chúng ở gần 10 mũ âm 1 và cắt lên trên đường Monte Carlo."}</metadata>
+<metadata id="m3-figure">{"name": "c13-mcin-error-decay", "source": "figs/C13/c13-mcin-error-decay.py", "function": "draw", "labels": ["fig:mcin-error-decay"], "sha256": "9066f1587660332f5ea23f040c01725af60e77cf409e92c3d814bf78849db3fe", "alt": "Một đồ thị log-log của sai số theo n từ 1 đến một triệu. Ba đường thẳng song song có hệ số góc âm một phần hai là các sai số Monte Carlo với d = 1, 2 và 10, đường của d = 10 cao nhất. Các điểm được đánh dấu cho thấy công thức trung điểm: với d = 1 chúng giảm nhanh đến 10 mũ âm 13, với d = 2 chúng giảm với hệ số góc âm một, và với d = 10 chúng ở gần 10 mũ âm 1 và cắt lên trên đường Monte Carlo."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

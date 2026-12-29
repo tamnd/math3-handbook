@@ -53,7 +53,7 @@ ALT = ("A log-log plot of the error against n from 1 to a million. Three paralle
 
 @figure("c13-mcin-error-decay", size=(FULL, 3.4), aspect="auto", alt=ALT)
 def draw(c):
-    c.axes(0, 6.2, -14, 0.5, xlabel="n", ylabel="error", xticks=range(7),
+    c.axes(0, 6.2, -14, 0.5, xlabel="n", ylabel=r"\text{error}", xticks=range(7),
            xticklabels=[f"10^{{{j}}}" for j in range(7)], yticks=range(-14, 1, 2),
            yticklabels=[f"10^{{{j}}}" for j in range(-14, 1, 2)], origin=(0, -14), over=0.2)
     for d in (1, 2, 10):

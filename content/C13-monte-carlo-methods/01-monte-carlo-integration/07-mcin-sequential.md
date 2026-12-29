@@ -51,7 +51,7 @@ The theorem is due to [@chowrobbins1965]. We state it in the form of [@mukhopadh
 
 ## A rule that stops too early
 
-Take the quarter disc, so $Y_i$ is an indicator with $p = 0.785398$ and $\sigma^2 = 0.168548$. Let $z = 1.96$. The program ran each rule $10^5$ times for $\varepsilon = 0.05$ and $2 \cdot 10^4$ times for $\varepsilon = 0.01$, with the seeds $(13, r)$. Coverage means $\lvert \hat{\theta}_N - p \rvert \le \varepsilon$.
+Take the quarter disc, so $Y_i$ is an indicator with $p = 0.785398$ and $\sigma^2 = 0.168548$. Let $z = 1.959964$. The program ran each rule $10^5$ times for $\varepsilon = 0.05$ and $2 \cdot 10^4$ times for $\varepsilon = 0.01$, with the seeds $(13, r)$. Coverage means $\lvert \hat{\theta}_N - p \rvert \le \varepsilon$.
 
 | rule | coverage, $\varepsilon = 0.05$ | mean of $N$ | coverage, $\varepsilon = 0.01$ | mean of $N$ |
 | --- | --- | --- | --- | --- |

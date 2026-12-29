@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="201.83pt" viewBox="0 0 373.2 201.83">
 <!-- figure c13-mcin-clt-coverage from figs/C13/c13-mcin-clt-coverage.py, function draw; fig:mcin-clt-coverage -->
-<metadata id="m3-figure">{"name": "c13-mcin-clt-coverage", "source": "figs/C13/c13-mcin-clt-coverage.py", "function": "draw", "labels": ["fig:mcin-clt-coverage"], "sha256": "b767dab2e478954b7a4dc01f1903b9fa79f195b5adf15ebd84c0fdc87156790c", "alt": "Một đồ thị của độ phủ từ 0.7 đến 1 theo n từ 10 đến 10000 trên thang lôgarit, với một đường nét đứt ở 0.95. Hàm dưới dấu tích phân có đuôi nhẹ bắt đầu ở 0.91 và ở gần đường nét đứt từ n = 30 trở đi. Hàm dưới dấu tích phân có đuôi nặng bắt đầu ở 0.74 và tăng chậm đến 0.93 tại n = 10000."}</metadata>
+<metadata id="m3-figure">{"name": "c13-mcin-clt-coverage", "source": "figs/C13/c13-mcin-clt-coverage.py", "function": "draw", "labels": ["fig:mcin-clt-coverage"], "sha256": "6159f151abc5243688b4f942c7c0abe7c37ad6a2303a24640e48aa86a2119038", "alt": "Một đồ thị của độ phủ từ 0.7 đến 1 theo n từ 10 đến 10000 trên thang lôgarit, với một đường nét đứt ở 0.95. Hàm dưới dấu tích phân có đuôi nhẹ bắt đầu ở 0.91 và ở gần đường nét đứt từ n = 30 trở đi. Hàm dưới dấu tích phân có đuôi nặng bắt đầu ở 0.74 và tăng chậm đến 0.93 tại n = 10000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

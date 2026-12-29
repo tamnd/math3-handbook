@@ -40,7 +40,7 @@ ALT = ("A plot of coverage from 0.7 to 1 against n from 10 to 10000 on a log sca
 
 @figure("c13-mcin-clt-coverage", size=(FULL, 2.9), aspect="auto", alt=ALT)
 def draw(c):
-    c.axes(1, 4.1, 0.7, 1.0, xlabel="n", ylabel="coverage", xticks=range(1, 5),
+    c.axes(1, 4.1, 0.7, 1.0, xlabel="n", ylabel=r"\text{coverage}", xticks=range(1, 5),
            xticklabels=[f"10^{{{j}}}" for j in range(1, 5)], yticks=[0.7, 0.8, 0.9, 0.95, 1.0],
            origin=(1, 0.7), over=0.1)
     c.segment((1, 0.95), (4.1, 0.95), color="muted", width=style.CTRL, dash="dashed")

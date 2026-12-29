@@ -1,7 +1,7 @@
 ---
 title: "Dừng khi khoảng đủ ngắn"
 source: content/C13-monte-carlo-methods/01-monte-carlo-integration/07-mcin-sequential.md
-source_hash: "12740443"
+source_hash: "864beb26"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Cho $Y_1, Y_2, \dots$ độc lập, có cùng một phân phối, kỳ vọng $\
 
 ## Một quy tắc dừng quá sớm
 
-Lấy phần tư hình tròn, nên $Y_i$ là một hàm chỉ thị với $p = 0.785398$ và $\sigma^2 = 0.168548$. Đặt $z = 1.96$. Chương trình chạy mỗi quy tắc $10^5$ lần với $\varepsilon = 0.05$ và $2 \cdot 10^4$ lần với $\varepsilon = 0.01$, với các hạt giống $(13, r)$. Độ phủ nghĩa là $\lvert \hat{\theta}_N - p \rvert \le \varepsilon$.
+Lấy phần tư hình tròn, nên $Y_i$ là một hàm chỉ thị với $p = 0.785398$ và $\sigma^2 = 0.168548$. Đặt $z = 1.959964$. Chương trình chạy mỗi quy tắc $10^5$ lần với $\varepsilon = 0.05$ và $2 \cdot 10^4$ lần với $\varepsilon = 0.01$, với các hạt giống $(13, r)$. Độ phủ nghĩa là $\lvert \hat{\theta}_N - p \rvert \le \varepsilon$.
 
 | quy tắc | độ phủ, $\varepsilon = 0.05$ | trung bình của $N$ | độ phủ, $\varepsilon = 0.01$ | trung bình của $N$ |
 | --- | --- | --- | --- | --- |
