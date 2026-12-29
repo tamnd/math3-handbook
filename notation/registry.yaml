@@ -2316,6 +2316,8 @@ symbols:
         scope: P3
       - scope: D4/08-correlation-inequalities
         meaning: the family of the intersections S \cap T of a set S of one family and a set T of another
+      - scope: A14
+        meaning: 'the meet of two elements a and b of a lattice, as a \wedge b'
   - latex: '. \vee .'
     meaning: or (inclusive), the disjunction of two statements
     concept: disjunction
@@ -2331,6 +2333,8 @@ symbols:
         meaning: 'the join of two partitions, as \xi \vee \eta, and the σ-algebra that two σ-algebras generate'
       - scope: C7/08-matroids
         meaning: 'the union of matroids, as M_1 \vee M_2'
+      - scope: A14
+        meaning: 'the join of two elements a and b of a lattice, as a \vee b'
   - latex: '. \Rightarrow .'
     meaning: if ... then, the implication between two statements
     concept: implication
@@ -6246,6 +6250,8 @@ symbols:
     local:
       - scope: C17
         meaning: 'the set of the fixed points of a map T, as \operatorname{Fix} T'
+      - scope: A14/01-lattices-and-closure
+        meaning: 'the set of the fixed points of a map f of a poset to itself, as \operatorname{Fix} f'
   # N3 Real Analysis, Chapter 3
   - latex: '\widehat{X}'
     meaning: the completion of a metric space X, a complete space in which X lies densely
@@ -6643,6 +6649,8 @@ symbols:
     local:
       - meaning: the subobjects of an object X
         scope: F6/07-adjoint-functor-theorems
+      - scope: A14/01-lattices-and-closure
+        meaning: 'the lattice of the subgroups of a group G, ordered by inclusion, as \operatorname{Sub}(G)'
   - latex: '\operatorname{var}(.)'
     meaning: the set of the variables that occur in a formula
     concept: propositional-variable
@@ -8573,6 +8581,8 @@ symbols:
         meaning: 'the complete elliptic integral of the first kind with the modulus k, as K(k)'
       - scope: F13/12-beyond-predicativity
         meaning: 'the set of the outer terms \psi(b) of a notation a, those that are not inside of another \psi, as K(a)'
+      - scope: A14/01-lattices-and-closure
+        meaning: 'the set of the compact elements of a complete lattice L, as K(L)'
       - scope: G26/05-brunn-minkowski
         meaning: 'the section of a body K at the height s in a fixed direction u, as K(s)'
   - latex: 'B_{.}'
@@ -18870,6 +18880,8 @@ symbols:
       - scope: N15/12-ohsawa-takegoshi
         meaning: 'the multiplier ideal sheaf of a plurisubharmonic function \varphi, as \mathcal{I}(\varphi)'
         concept: multiplier-ideal-sheaf
+      - scope: A14/01-lattices-and-closure
+        meaning: 'the lattice of the ideals of a lattice L, ordered by inclusion, as \mathcal{I}(L)'
   # D7 Extremal Combinatorics, Chapter 3
   - latex: '\mathbb{F}_p[\sqrt d]'
     meaning: 'the field with p^2 elements x + y \sqrt d, for an odd prime p and a number d that is not a square modulo p'
@@ -23035,6 +23047,31 @@ symbols:
     meaning: path induction with the motive C
     concept: path-induction
     volume: F11
+  # A14 Lattices and Universal Algebra, Chapter 1
+  - latex: '\bigvee .'
+    meaning: 'the join, the least upper bound, of a subset S of a complete lattice, as \bigvee S'
+    concept: complete-lattice
+    volume: A14
+  - latex: '\bigwedge .'
+    meaning: 'the meet, the greatest lower bound, of a subset S of a complete lattice, as \bigwedge S'
+    concept: complete-lattice
+    volume: A14
+  - latex: '\mathord{\uparrow} .'
+    meaning: 'the up-set of an element a of a poset, the set of the x with a <= x, as \mathord{\uparrow} a'
+    concept: partial-order
+    volume: A14
+  - latex: '.^{\to}'
+    meaning: 'the set of the y related to each element of a set A, for a relation R, as A^{\to}'
+    concept: polarity
+    volume: A14
+  - latex: '.^{\gets}'
+    meaning: 'the set of the x related to each element of a set B, for a relation R, as B^{\gets}'
+    concept: polarity
+    volume: A14
+  - latex: '\operatorname{DM}(.)'
+    meaning: 'the Dedekind-MacNeille completion of a poset P, the set of its cuts, as \operatorname{DM}(P)'
+    concept: dedekind-macneille-completion
+    volume: A14
   # D15 Randomized Algorithms, Chapter 2
   - latex: 'X_j'
     meaning: the load of the bin j
