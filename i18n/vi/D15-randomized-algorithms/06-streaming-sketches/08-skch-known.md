@@ -1,7 +1,7 @@
 ---
 title: "Những gì đã biết"
 source: content/D15-randomized-algorithms/06-streaming-sketches/08-skch-known.md
-source_hash: "9018bec0"
+source_hash: "609c6a38"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Với các mômen bậc cao, tính ngẫu nhiên và sự gần đúng cùng nha
 
 ## Đếm số phần tử phân biệt trong bộ nhớ tối ưu
 
-Các bản phác thảo của @sec:skch-distinct lưu $O(\varepsilon^{-2})$ giá trị băm, mỗi giá trị $O(\log n)$ bit. Kane, Nelson và Woodruff đưa ra một thuật toán ước lượng $F_0$ trong phạm vi thừa số $1 \pm \varepsilon$, với xác suất $2/3$, trong $O(\varepsilon^{-2} + \log n)$ bit, và với thời gian $O(1)$ cho một lần cập nhật và một lần báo [@kanenelsonwoodruff2010]. Vào ngày 2026-12-29, bộ nhớ của nó là tối ưu với một xác suất thất bại hằng số: nó khớp với các cận dưới mà bài báo trích dẫn, sai khác một thừa số hằng. Thuật toán này phức tạp hơn nhiều so với các bản phác thảo của chương này.
+Các bản phác thảo của @sec:skch-distinct lưu $O(\varepsilon^{-2})$ giá trị băm, mỗi giá trị $O(\log n)$ bit. Kane, Nelson và Woodruff đưa ra một thuật toán ước lượng $F_0$ trong phạm vi thừa số $1 \pm \varepsilon$, với xác suất ít nhất là $2/3$, trong $O(\varepsilon^{-2} + \log n)$ bit, và với thời gian $O(1)$ cho một lần cập nhật và một lần báo [@kanenelsonwoodruff2010]. Tính đến ngày 2026-12-29, bộ nhớ của nó là tối ưu với một xác suất thất bại hằng số: nó khớp với các cận dưới mà bài báo trích dẫn, sai khác một thừa số hằng. Thuật toán này phức tạp hơn nhiều so với các bản phác thảo của chương này.
 
 ## Lấy mẫu thay cho phép băm
 

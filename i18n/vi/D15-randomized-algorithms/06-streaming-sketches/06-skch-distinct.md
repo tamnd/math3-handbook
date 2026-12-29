@@ -35,7 +35,7 @@ $$
 :::
 
 ::: proof
-Cho $0 < x < 1$. Ta có $V_{(k)} \le x$ khi và chỉ khi ít nhất $k$ trong $m$ giá trị nhiều nhất là $x$. Số các giá trị như vậy có phân phối nhị thức với các tham số $m$ và $x$, nên
+Cho $0 < x < 1$. Ta có $V_{(k)} \le x$ khi và chỉ khi ít nhất $k$ trong $m$ giá trị không vượt quá $x$. Số các giá trị như vậy có phân phối nhị thức với các tham số $m$ và $x$, nên
 $$
 \mathbb{P}(V_{(k)} \le x) = \sum_{j=k}^{m} \binom{m}{j} x^j (1-x)^{m-j} .
 $$

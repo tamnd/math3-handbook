@@ -20,7 +20,7 @@ Lấy luồng của @sec:skch-opening, với $f = (9, 4, 3, 2, 2)$. Các dấu $
 Các số đếm $f = (9, 4, 3, 2, 2)$ với hai vectơ dấu. Một cột hướng lên với dấu $+1$ và hướng xuống với dấu $-1$. Bên trái: các dấu $(+, +, -, -, +)$ cho $Z = 10$. Bên phải: các dấu $(+, -, -, -, -)$ cho $Z = -2$. Trung bình của $Z^2$ trên mọi hạt giống của họ là $F_2 = 114$.
 :::
 
-Bổ đề sau tính phương sai. Nó cho thấy chính xác bốn dấu cùng một lúc xuất hiện ở đâu.
+Bổ đề sau tính phương sai. Nó chỉ ra chính xác chỗ nào cần đến bốn dấu cùng một lúc.
 
 ::: lemma lem:skch-ams-moments (Các mômen của bản phác thảo AMS) {lean="none: planned for Math3/D15/Ch06Streaming.lean, which is not written yet"}
 Cho các dấu $s_1, \dots, s_n$ độc lập 4-bộ (@def:drnd-k-wise), mỗi dấu phân phối đều trên $\{-1, +1\}$, và cho $Z = \sum_i s_i f_i$ với một vectơ cố định $f \in \mathbb{Z}^n$. Khi đó
@@ -74,7 +74,7 @@ Cho $0 < \varepsilon < 1$ và $0 < \delta < 1$, và cho trước một trường
 $$
 \mathbb{P}\bigl(|Y - F_2| > \varepsilon F_2\bigr) \le \delta .
 $$
-Với các luồng thường có độ dài nhiều nhất là $N$, bộ nhớ là $g\ell\,(4u + 1 + \lceil \log_2(N + 1) \rceil)$ bit. Nếu $u = \lceil \log_2 \max(n, 4) \rceil$ thì bộ nhớ này là $O(\varepsilon^{-2}\log(2/\delta)(\log n + \log N))$.
+Với các luồng đơn giản có độ dài nhiều nhất là $N$, bộ nhớ là $g\ell\,(4u + 1 + \lceil \log_2(N + 1) \rceil)$ bit. Nếu $u = \lceil \log_2 \max(n, 4) \rceil$ thì bộ nhớ này là $O(\varepsilon^{-2}\log(2/\delta)(\log n + \log N))$.
 :::
 
 ::: proof
@@ -91,10 +91,10 @@ Bất đẳng thức Chebyshev (@thm:chebyshev-inequality) cho $\mathbb{P}(|M_t 
 
 Bước 3. Các trung bình $M_1, \dots, M_g$ dùng các tập hạt giống rời nhau, nên chúng độc lập. Mỗi trung bình là tốt với xác suất ít nhất là $7/8 \ge 3/4$. Theo @prop:bins-median-trick với $\theta = F_2$, độ chính xác $\varepsilon F_2$ và $2k + 1 = g$, trung vị thất bại với xác suất nhiều nhất là $e^{-g/8}$. Số này nhiều nhất là $\delta$, vì $g \ge 8\ln(1/\delta)$.
 
-Bước 4. Mỗi bản phác thảo giữ một hạt giống $4u$ bit và bộ đếm $Z$. Với một luồng thường có độ dài nhiều nhất là $N$, ta có $|Z| \le N$, nên một bit dấu và $\lceil \log_2(N + 1) \rceil$ bit chứa được $Z$. Cuối cùng, $g \le 8\ln(1/\delta) + 2 \le 11\ln(2/\delta)$ và $\ell \le 17/\varepsilon^2$.
+Bước 4. Mỗi bản phác thảo giữ một hạt giống $4u$ bit và bộ đếm $Z$. Với một luồng đơn giản có độ dài nhiều nhất là $N$, ta có $|Z| \le N$, nên một bit dấu và $\lceil \log_2(N + 1) \rceil$ bit chứa được $Z$. Cuối cùng, $g \le 8\ln(1/\delta) + 2 \le 11\ln(2/\delta)$ và $\ell \le 17/\varepsilon^2$.
 :::
 
-Một trường có $2^u$ phần tử tồn tại với mọi $u \ge 1$: theo A4 Vành, $\mathbb{F}_2[x]$ có một đa thức bất khả quy bậc $u$, và các thặng dư theo môđun đa thức đó tạo thành một trường như vậy. Không chứng minh nào trong chương này dùng kết quả này. Với $u = 3$, $16$ và $31$, chương này nêu tên các đa thức $x^3 + x + 1$, $x^{16} + x^{12} + x^3 + x + 1$ và $x^{31} + x^3 + 1$. Các phép thử của chương kiểm tra bằng tiêu chuẩn Rabin rằng mỗi đa thức này là bất khả quy. Khi đó các thặng dư theo môđun đa thức ấy tạo thành một trường có $2^u$ phần tử. Thật vậy, phép chia có dư trong $\mathbb{F}_2[x]$ cho bổ đề Euclid với một đa thức bất khả quy. Vậy $2^u$ thặng dư tạo thành một vành hữu hạn không có ước của không. Trong một vành như vậy, phép nhân với một phần tử khác không là đơn ánh, do đó là toàn ánh, nên mọi phần tử khác không có nghịch đảo.
+Một trường có $2^u$ phần tử tồn tại với mọi $u \ge 1$: theo A4 Vành, $\mathbb{F}_2[x]$ có một đa thức bất khả quy bậc $u$, và các thặng dư theo môđun đa thức đó tạo thành một trường như vậy. Không chứng minh nào trong chương này dùng kết quả này. Với $u = 3$, $16$ và $31$, chương này nêu tên các đa thức $x^3 + x + 1$, $x^{16} + x^{12} + x^3 + x + 1$ và $x^{31} + x^3 + 1$. Các phép thử của chương kiểm tra bằng phép kiểm tra Rabin rằng mỗi đa thức này là bất khả quy. Khi đó các thặng dư theo môđun đa thức ấy tạo thành một trường có $2^u$ phần tử. Thật vậy, phép chia có dư trong $\mathbb{F}_2[x]$ cho bổ đề Euclid với một đa thức bất khả quy. Vậy $2^u$ thặng dư tạo thành một vành hữu hạn không có ước của không. Trong một vành như vậy, phép nhân với một phần tử khác không là đơn ánh, do đó là toàn ánh, nên mọi phần tử khác không có nghịch đảo.
 
 Bước 2 cho xác suất $7/8$, nhiều hơn mức mà mẹo trung vị cần. Hằng số $8$ thay cho $16$ sẽ cho $3/4$ và giảm một nửa bộ nhớ. Ta giữ $16$, hằng số của Alon, Matias và Szegedy. Với $\varepsilon = 0.1$ và $\delta = 0.01$, định lý đòi hỏi $\ell = 1600$ và $g = 37$, tức là $59\,200$ bộ đếm. @exr:skch-copies so sánh con số này với một trung bình duy nhất và bất đẳng thức Chebyshev.
 

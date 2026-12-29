@@ -9,12 +9,12 @@ reviewed_by: ""
 Trong cả chương, ta viết $[n] = \{1, \dots, n\}$ cho tập các phần tử có thể có.
 
 ::: definition def:skch-stream (Luồng và vectơ tần số) {lean="none: planned for Math3/D15/Ch06Streaming.lean, which is not written yet"}
-Một luồng trên $[n]$ là một dãy hữu hạn $\sigma = (a_1, \dots, a_N)$ với $a_j \in [n]$. Độ dài của nó là $N$. Vectơ tần số của $\sigma$ là $f = (f_1, \dots, f_n)$, trong đó $f_i = |\{j : a_j = i\}|$ là số lần xuất hiện của $i$.
+Một luồng dữ liệu trên $[n]$ là một dãy hữu hạn $\sigma = (a_1, \dots, a_N)$ với $a_j \in [n]$. Độ dài của nó là $N$. Vectơ tần số của $\sigma$ là $f = (f_1, \dots, f_n)$, trong đó $f_i = |\{j : a_j = i\}|$ là số lần xuất hiện của $i$.
 
-Tổng quát hơn, một luồng cập nhật là một dãy các cặp $(a_j, c_j)$ với $a_j \in [n]$ và $c_j \in \mathbb{Z}$. Vectơ tần số của nó có $f_i = \sum_{j : a_j = i} c_j$. Trong mô hình máy tính tiền, mọi $c_j$ đều dương. Trong mô hình cửa xoay, các $c_j$ có thể âm.
+Tổng quát hơn, một luồng cập nhật là một dãy các cặp $(a_j, c_j)$ với $a_j \in [n]$ và $c_j \in \mathbb{Z}$. Vectơ tần số của nó có $f_i = \sum_{j : a_j = i} c_j$. Trong mô hình máy tính tiền (cash register), mọi $c_j$ đều dương. Trong mô hình cửa xoay (turnstile), các $c_j$ có thể âm.
 :::
 
-Một luồng thường là mô hình máy tính tiền với mọi $c_j = 1$. Một thuật toán luồng dữ liệu đọc các phần tử một lần, theo thứ tự của chúng, và giữ một trạng thái giữa các lần đọc. Ta làm cho từ “bộ nhớ” có nghĩa chính xác như sau. Một thuật toán luồng dữ liệu tất định trên $[n]$ được cho bởi một tập $Q$ các trạng thái, một trạng thái bắt đầu $q_0 \in Q$, một ánh xạ bước $\tau \colon Q \times [n] \to Q$ và một ánh xạ đầu ra $\mathrm{out} \colon Q \to \mathbb{R}$. Trên luồng $(a_1, \dots, a_N)$, nó tính $q_j = \tau(q_{j - 1}, a_j)$ với $j = 1, \dots, N$ và cho đầu ra $\mathrm{out}(q_N)$. Nó dùng $s$ bit bộ nhớ nếu $|Q| \le 2^s$. Bản thân chương trình không được tính. Một thuật toán luồng dữ liệu ngẫu nhiên hóa rút một hạt giống ngẫu nhiên trước phần tử đầu tiên, và mỗi ánh xạ có thể phụ thuộc vào hạt giống đó. Đây là **mô hình luồng dữ liệu**.
+Một luồng đơn giản là mô hình máy tính tiền với mọi $c_j = 1$. Một thuật toán luồng dữ liệu đọc các phần tử một lần, theo thứ tự của chúng, và giữ một trạng thái giữa các lần đọc. Ta làm cho từ “bộ nhớ” có nghĩa chính xác như sau. Một thuật toán luồng dữ liệu tất định trên $[n]$ được cho bởi một tập $Q$ các trạng thái, một trạng thái bắt đầu $q_0 \in Q$, một ánh xạ bước $\tau \colon Q \times [n] \to Q$ và một ánh xạ đầu ra $\mathrm{out} \colon Q \to \mathbb{R}$. Trên luồng $(a_1, \dots, a_N)$, nó tính $q_j = \tau(q_{j - 1}, a_j)$ với $j = 1, \dots, N$ và cho đầu ra $\mathrm{out}(q_N)$. Nó dùng $s$ bit bộ nhớ nếu $|Q| \le 2^s$. Bản thân chương trình không được tính. Một thuật toán luồng dữ liệu ngẫu nhiên hóa rút một hạt giống ngẫu nhiên trước phần tử đầu tiên, và mỗi ánh xạ có thể phụ thuộc vào hạt giống đó. Đây là **mô hình luồng dữ liệu**.
 
 Máy tính là máy RAM theo từ của D12, Chương 1, với một đồng xu cân đối có chi phí đơn vị. Mọi thuật toán ngẫu nhiên hóa của chương này đều là thuật toán Monte Carlo: chúng luôn dừng, và câu trả lời của chúng là tốt với một xác suất được nêu rõ.
 
@@ -22,7 +22,7 @@ Máy tính là máy RAM theo từ của D12, Chương 1, với một đồng xu 
 Cho $f$ là vectơ tần số của một luồng. Với $k \ge 1$, **mômen tần số** thứ $k$ là $F_k = \sum_{i=1}^{n} f_i^k$. Mômen $F_0$ là số các chỉ số $i$ với $f_i \ne 0$, và $F_\infty = \max_i |f_i|$.
 :::
 
-Với một luồng thường, $F_0$ là số phần tử phân biệt và $F_1 = N$ là độ dài. Ta cũng viết $\lVert f \rVert_1 = \sum_i |f_i|$ và $\lVert f \rVert_2 = \sqrt{F_2}$. Một ước lượng $y$ của một số $F > 0$ nằm trong phạm vi thừa số $1.1$ nếu $F/1.1 \le y \le 1.1F$, và tương tự với các thừa số khác. Nó nằm trong phạm vi $1 \pm \varepsilon$ nếu $|y - F| \le \varepsilon F$.
+Với một luồng đơn giản, $F_0$ là số phần tử phân biệt và $F_1 = N$ là độ dài. Ta cũng viết $\lVert f \rVert_1 = \sum_i |f_i|$ và $\lVert f \rVert_2 = \sqrt{F_2}$. Một ước lượng $y$ của một số $F > 0$ nằm trong phạm vi thừa số $1.1$ nếu $F/1.1 \le y \le 1.1F$, và tương tự với các thừa số khác. Nó nằm trong phạm vi $1 \pm \varepsilon$ nếu $|y - F| \le \varepsilon F$.
 
 Một bộ đếm cộng $1$ cho mỗi phần tử tính $F_1$ chính xác trong $\lceil \log_2(N + 1) \rceil$ bit. Mệnh đề sau cho thấy $F_0$ thì khác. Chứng minh của nó dùng entropy nhị phân $H(\alpha) = -\alpha\log_2\alpha - (1 - \alpha)\log_2(1 - \alpha)$, và $H(1/4) = 0.811278$ tới sáu chữ số.
 

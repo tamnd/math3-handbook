@@ -75,7 +75,7 @@ Chỉ giữ giá trị băm nhỏ nhất $V_{(1)}$ của $m = F_0$ phần tử p
 ::: exercise exr:skch-cvm {level=4}
 Bài tập này chứng minh bộ ước lượng của @sec:skch-known. Cho $N \ge 1$, $0 < \varepsilon, \delta < 1$, và $T = \lceil (12/\varepsilon^2)\log_2(8N/\delta) \rceil$. Chạy thuật toán với cỡ bộ đệm $T$ trên một luồng gồm $N$ phần tử, trong đó có $F_0$ phần tử phân biệt. Nó báo thất bại nếu bộ đệm vẫn đầy sau một lần giảm một nửa.
 
-1. Chứng minh rằng một lần giảm một nửa để bộ đệm vẫn đầy với xác suất $2^{-T}$. Suy ra rằng thất bại có xác suất nhiều nhất là $N2^{-T} \le \delta/8$.
+1. Chứng minh rằng sau một lần giảm một nửa, bộ đệm vẫn đầy với xác suất $2^{-T}$. Suy ra rằng thất bại có xác suất nhiều nhất là $N2^{-T} \le \delta/8$.
 2. Từ đây trở đi, bỏ quy tắc thất bại. Cho mỗi lần đến một dãy đồng xu cân đối riêng. Cho $Y_{k,j}$ là tập các phần tử trong $a_1, \dots, a_j$ mà lần đến cuối cùng của chúng có $k$ đồng xu đầu tiên đều ngửa. Chứng minh rằng mỗi phần tử như vậy nằm trong $Y_{k,j}$ một cách độc lập với xác suất $2^{-k}$. Chứng minh rằng các đồng xu có thể điều khiển lần chạy sao cho $X = Y_{k,j}$ mỗi khi $p = 2^{-k}$ sau phần tử $j$.
 3. Nếu $F_0 < T$ thì bộ đệm không bao giờ đầy, và giá trị báo là chính xác. Cho $F_0 \ge T$, và cho $\kappa$ là số $k$ lớn nhất có $F_0/2^k \ge T/4$. Nếu $p$ xuống dưới $2^{-\kappa}$ tại phần tử $j$ thì $|Y_{\kappa,j}| = T$, trong khi $\mathbb{E}|Y_{\kappa,j}| < T/2$. Dùng @thm:bins-chernoff và cận hợp để chứng minh rằng điều này có xác suất nhiều nhất là $\delta/4$.
 4. Với $q \le \kappa$, dùng @cor:bins-chernoff-forms để chặn xác suất để $|2^q|Y_{q,N}| - F_0| > \varepsilon F_0$. Lấy tổng theo $q$, một tổng hình học, và được nhiều nhất là $\delta/2$.

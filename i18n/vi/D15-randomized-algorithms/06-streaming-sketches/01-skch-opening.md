@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Đây là một luồng gồm $20$ chữ cái. Hãy đọc nó một lần, từ trái sang phải, và không nhìn lại.
+Đây là một luồng dữ liệu gồm $20$ chữ cái. Hãy đọc nó một lần, từ trái sang phải, và không nhìn lại.
 $$
 \mathtt{a\ b\ a\ c\ a\ d\ b\ a\ e\ a\ b\ c\ a\ d\ a\ b\ a\ c\ a\ e}
 $$

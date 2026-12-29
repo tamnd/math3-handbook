@@ -12,7 +12,7 @@ For high moments, randomness and approximation together are not enough. For ever
 
 ## Distinct items in optimal space
 
-The sketches of @sec:skch-distinct store $O(\varepsilon^{-2})$ hash values of $O(\log n)$ bits each. Kane, Nelson and Woodruff gave an algorithm that estimates $F_0$ within a factor $1 \pm \varepsilon$, with probability $2/3$, in $O(\varepsilon^{-2} + \log n)$ bits, and with $O(1)$ time for an update and a report [@kanenelsonwoodruff2010]. As of 2026-12-29, its space is optimal for a constant failure probability: it matches the lower bounds that the paper cites, up to a constant factor. The algorithm is much more involved than the sketches of this chapter.
+The sketches of @sec:skch-distinct store $O(\varepsilon^{-2})$ hash values of $O(\log n)$ bits each. Kane, Nelson and Woodruff gave an algorithm that estimates $F_0$ within a factor $1 \pm \varepsilon$, with probability at least $2/3$, in $O(\varepsilon^{-2} + \log n)$ bits, and with $O(1)$ time for an update and a report [@kanenelsonwoodruff2010]. As of 2026-12-29, its space is optimal for a constant failure probability: it matches the lower bounds that the paper cites, up to a constant factor. The algorithm is much more involved than the sketches of this chapter.
 
 ## Sampling in place of hashing
 

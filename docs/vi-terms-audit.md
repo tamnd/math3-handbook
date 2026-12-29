@@ -7818,7 +7818,7 @@ Terms that the plan homes, by chapter:
 
 ### 5.59 Randomized algorithms (D15)
 
-These words were decided from the plan (docs/plan/96_d15.md) and compared with the registry and with the Vietnamese pages of P1, P3, P4, D3, D4, D12, D14, C5, C7 and C9. They hold for the whole volume. The words of those volumes stay: xích Markov (Markov chain), thời gian trộn (mixing time), phân phối dừng (stationary distribution), phép ghép cặp (coupling), khe phổ (spectral gap), độ dẫn (conductance), thời gian chạm (hitting time), bước ngẫu nhiên (random walk), bước đi lười (lazy walk), khoảng cách biến phân toàn phần (total variation distance), thời điểm dừng (stopping time), cận Chernoff (Chernoff bound), bổ đề địa phương Lovász (Lovász local lemma), hàm băm (hash function), bảng băm (hash table), địa chỉ mở (open addressing), dấu vân tay (fingerprint), vĩnh thức (permanent), sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ (FPRAS), lấy mẫu (sampling), tự quy dẫn xuống dưới (downward self-reducible), lát cắt nhỏ nhất (minimum cut), phép co cạnh (edge contraction), phép chiếu ngẫu nhiên (random projection), bản phác (sketch), láng giềng gần nhất (nearest neighbour), cặp ghép (matching), cặp ghép hoàn hảo (perfect matching), mạng điện (electrical network), điện trở (resistance), ma trận Laplace (Laplacian matrix), hàm điều hòa (harmonic function), bộ lấy mẫu loại bỏ (rejection sampler), bổ đề Johnson-Lindenstrauss (Johnson-Lindenstrauss lemma), phép kiểm tra Freivalds (Freivalds test) and bổ đề Schwartz-Zippel (Schwartz-Zippel lemma).
+These words were decided from the plan (docs/plan/96_d15.md) and compared with the registry and with the Vietnamese pages of P1, P3, P4, D3, D4, D12, D14, C5, C7 and C9. They hold for the whole volume. The words of those volumes stay: xích Markov (Markov chain), thời gian trộn (mixing time), phân phối dừng (stationary distribution), phép ghép cặp (coupling), khe phổ (spectral gap), độ dẫn (conductance), thời gian chạm (hitting time), bước ngẫu nhiên (random walk), bước đi lười (lazy walk), khoảng cách biến phân toàn phần (total variation distance), thời điểm dừng (stopping time), cận Chernoff (Chernoff bound), bổ đề địa phương Lovász (Lovász local lemma), hàm băm (hash function), bảng băm (hash table), địa chỉ mở (open addressing), dấu vân tay (fingerprint), vĩnh thức (permanent), sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ (FPRAS), lấy mẫu (sampling), tự quy dẫn xuống dưới (downward self-reducible), lát cắt nhỏ nhất (minimum cut), phép co cạnh (edge contraction), phép chiếu ngẫu nhiên (random projection), bản phác thảo (sketch), láng giềng gần nhất (nearest neighbour), cặp ghép (matching), cặp ghép hoàn hảo (perfect matching), mạng điện (electrical network), điện trở (resistance), ma trận Laplace (Laplacian matrix), hàm điều hòa (harmonic function), bộ lấy mẫu loại bỏ (rejection sampler), bổ đề Johnson-Lindenstrauss (Johnson-Lindenstrauss lemma), phép kiểm tra Freivalds (Freivalds test) and bổ đề Schwartz-Zippel (Schwartz-Zippel lemma).
 
 These words have no firm source and wait for a native reader (#2560): hardcore model, Glauber dynamics, canonical path, congestion, cuckoo hashing, cuckoo graph, Bloom filter, coupon collector, heavy hitter, loop-erased random walk, cycle popping, entropy compression, partial rejection sampling, sink-free orientation, coupling from the past, monomer-dimer model, hole weight, annealing schedule, lollipop graph, layered induction and the power of two choices.
 
@@ -7853,7 +7853,7 @@ Words that need a choice:
 | isolation lemma | bổ đề cô lập |
 | cover time; commute time | thời gian phủ, as in P8; thời gian khứ hồi |
 | effective resistance | điện trở hiệu dụng. Điện trở tương đương is the word of school physics for the same number, and the text says once that the two agree |
-| stream; streaming algorithm; frequency moment | luồng dữ liệu; thuật toán luồng dữ liệu; mômen tần số |
+| stream; streaming algorithm; frequency moment | luồng dữ liệu at first use in a chapter, then luồng; thuật toán luồng dữ liệu; mômen tần số |
 | median trick | mẹo trung vị |
 | dimension reduction | giảm số chiều |
 | locality-sensitive hashing | băm nhạy địa phương |
@@ -7869,7 +7869,7 @@ Words that need a choice:
 | annealing | ủ, as in simulated annealing (mô phỏng ủ) |
 | "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
 | sketch; copy of a sketch; occurrence of an item | bản phác thảo; bản sao; lần xuất hiện, and lần đến for an arrival |
-| stream; plain stream; stream of updates; update; item | luồng; luồng thường; luồng cập nhật; lần cập nhật; phần tử |
+| plain stream; stream of updates; update; item | luồng đơn giản; luồng cập nhật; lần cập nhật; phần tử |
 | cash register model; turnstile model | mô hình máy tính tiền; mô hình cửa xoay |
 | frequency vector; count; counter | vectơ tần số; số đếm; bộ đếm |
 | state; step map; output map; continuation | trạng thái; ánh xạ bước; ánh xạ đầu ra; phần nối tiếp |

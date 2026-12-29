@@ -52,7 +52,7 @@ Chạy bản tóm tắt với $k = 2$ trên luồng của @sec:skch-opening. Sau
 :::
 
 ::: figure fig:skch-misra-gries {fig=d15-skch-misra-gries width=0.85}
-Lần chạy của @ex:skch-misra-gries với $k = 2$. Trục ngang cho thấy vị trí $j = 1, \dots, 20$ trong luồng, và trục dọc cho thấy các bộ đếm sau phần tử $j$. Đường liền nét là bộ đếm của $\mathtt{a}$, và các chấm cho thấy bộ đếm của cặp thứ hai, được ghi tên phần tử của nó. Các dải màu xám đánh dấu $5$ bước giảm, tại các phần tử $4$, $7$, $11$, $14$ và $18$. Khi kết thúc, $\mathtt{a}$ có $4$ và $\mathtt{e}$ có $1$.
+Lần chạy của @ex:skch-misra-gries với $k = 2$. Trục ngang cho thấy vị trí $j = 1, \dots, 20$ trong luồng, và trục dọc cho thấy các bộ đếm sau phần tử $j$. Đường liền nét là bộ đếm của $\mathtt{a}$, và các chấm cho thấy bộ đếm của cặp thứ hai, được ghi tên phần tử của nó. Các thanh màu xám đánh dấu $5$ bước giảm, tại các phần tử $4$, $7$, $11$, $14$ và $18$. Khi kết thúc, $\mathtt{a}$ có $4$ và $\mathtt{e}$ có $1$.
 :::
 
 ::: proposition prop:skch-misra-gries (Cận Misra-Gries) {lean="none: planned for Math3/D15/Ch06Streaming.lean, which is not written yet"}
@@ -68,14 +68,14 @@ Một bộ đếm chỉ tăng ở các bước 3 và 4, khi phần tử của n�
 
 Cho $D$ là số bước giảm. Các bộ đếm bắt đầu ở $0$ và không bao giờ âm. Mỗi phần tử cộng $1$ vào tổng của chúng ở bước 3 hoặc bước 4, hoặc lấy đi $k$ khỏi tổng đó ở bước 5. Vậy khi kết thúc, tổng là $(N - D) - kD = N - (k+1)D \ge 0$, và $D \le N/(k+1)$.
 
-Cố định $x$. Mỗi lần đến của $x$, trong $f_x$ lần, cộng $1$ vào $\hat f_x$, trừ khi nó gây ra một bước giảm. Ngoài các lần đến này, $\hat f_x$ chỉ đi xuống trong các bước giảm, mỗi bước đi $1$. Trong một bước giảm do $x$ gây ra, phần tử $x$ không có bộ đếm, nên nó không mất thêm gì. Do đó mỗi bước giảm làm $\hat f_x$ mất nhiều nhất $1$, và $\hat f_x \ge f_x - D \ge f_x - N/(k+1)$.
+Cố định $x$. Mỗi lần trong $f_x$ lần $x$ đến đều cộng $1$ vào $\hat f_x$, trừ khi lần đến đó gây ra một bước giảm. Ngoài các lần đến này, $\hat f_x$ chỉ đi xuống trong các bước giảm, mỗi bước giảm $1$. Trong một bước giảm do $x$ gây ra, phần tử $x$ không có bộ đếm, nên nó không mất thêm gì. Do đó mỗi bước giảm làm $\hat f_x$ mất nhiều nhất $1$, và $\hat f_x \ge f_x - D \ge f_x - N/(k+1)$.
 
 Nếu $f_x > N/(k+1)$ thì $\hat f_x > 0$, nên $x$ có một cặp trong $T$.
 :::
 
 Cận này đúng cho mọi luồng, không có xác suất thất bại nào. Với $k = \lceil 1/\varepsilon \rceil - 1$ bộ đếm, sai số nhiều nhất là $\varepsilon N$, và với $k = \lceil 1/\varepsilon \rceil$, nó nhỏ hơn $\varepsilon N$. Một trạng thái gồm $k$ cặp chiếm $k(\lceil \log_2 n \rceil + \lceil \log_2(N+1) \rceil)$ bit. Với $\varepsilon = 0.1$, đó là $9$ cặp, so với $140$ bộ đếm của Count-Min trong @sec:skch-count-min. Misra và Gries tìm ra bản tóm tắt này vào năm 1982 [@misragries1982].
 
-Bản tóm tắt trả lời một câu hỏi yếu hơn câu “phần tử nào có $f_x > N/(k+1)$?” Nó trả về nhiều nhất $k$ phần tử, trong đó có mọi phần tử như vậy, nhưng danh sách cũng có thể chứa các phần tử có số đếm nhỏ hơn. Trong @ex:skch-misra-gries, ngưỡng là $20/3$, nên danh sách $\{\mathtt{a}, \mathtt{e}\}$ phải chứa $\mathtt{a}$, và nó cũng chứa $\mathtt{e}$ với $f_{\mathtt{e}} = 2$. Các bộ đếm không phân biệt được hai trường hợp này: một phần tử có $\hat f_x = 1$ có thể có số đếm bất kỳ từ $1$ tới $1 + N/(k+1)$. Một lượt đọc thứ hai qua luồng đếm chính xác các ứng viên, có nhiều nhất $k$ ứng viên. Bản tóm tắt cũng không nói gì về $F_0$ hay $F_2$. Nó không có bước nào cho phép xóa, nên nó cần một luồng mà trong đó các phần tử chỉ đến.
+Bản tóm tắt trả lời một câu hỏi yếu hơn câu “phần tử nào có $f_x > N/(k+1)$?” Nó trả về nhiều nhất $k$ phần tử, trong đó có mọi phần tử như vậy, nhưng danh sách cũng có thể chứa các phần tử có số đếm nhỏ hơn. Trong @ex:skch-misra-gries, ngưỡng là $20/3$, nên danh sách $\{\mathtt{a}, \mathtt{e}\}$ phải chứa $\mathtt{a}$, và nó cũng chứa $\mathtt{e}$ với $f_{\mathtt{e}} = 2$. Các bộ đếm không phân biệt được hai trường hợp này: một phần tử có $\hat f_x = 1$ có thể có số đếm bất kỳ từ $1$ tới $1 + N/(k+1)$. Một lượt đọc thứ hai qua luồng đếm chính xác nhiều nhất $k$ ứng viên đó. Bản tóm tắt cũng không nói gì về $F_0$ hay $F_2$. Nó không có bước nào cho phép xóa, nên nó cần một luồng mà trong đó các phần tử chỉ đến.
 
 Với $k = 1$, trạng thái là một ứng viên cùng một bộ đếm. Đây là phép bỏ phiếu đa số của Boyer và Moore: nếu một phần tử nào đó đến hơn $N/2$ lần thì nó là ứng viên khi kết thúc. Trên luồng của @sec:skch-opening, ở dạng của @alg:skch-misra-gries, bước giảm cuối cùng xóa cặp của $\mathtt{a}$, nên $T$ rỗng khi kết thúc. Theo @prop:skch-misra-gries, không phần tử nào đến hơn $10$ lần, và điều này phù hợp với $f_{\mathtt{a}} = 9$.
 

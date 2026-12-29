@@ -159,7 +159,7 @@ By Markov's inequality, $\mathbb{P}(b^{X_n} \ge b^\lambda(1 + an)) \le b^{-\lamb
 ::: solution exr:skch-least-hash
 By @prop:skch-kmv-mean with $k = 1$, $V_{(1)}$ has the density $m(1 - x)^{m-1}$, which is at least $m2^{1-m}$ on $(0, 1/2]$. So $\mathbb{E}[1/V_{(1)}] \ge \int_0^{1/2} m2^{1-m} x^{-1}\,dx = \infty$.
 
-All $m$ values exceed $t$ with probability $(1 - t)^m \le e^{-tm}$. So $\mathbb{P}(V_{(1)} \le 1/(2m)) = 1 - (1 - 1/(2m))^m \ge 1 - e^{-1/2} = 0.3935$. Also $\mathbb{P}(V_{(1)} \ge \lambda/m) \le e^{-\lambda}$ for $\lambda \le m$, and it is $0$ for $\lambda > m$. So one least value gives the order of size of $m$ with constant probability, but no estimate within $1 \pm \varepsilon$. Flajolet and Martin averaged many copies; @thm:skch-kmv uses the $k$-th value instead.
+All $m$ values exceed $t$ with probability $(1 - t)^m \le e^{-tm}$. So $\mathbb{P}(V_{(1)} \le 1/(2m)) = 1 - (1 - 1/(2m))^m \ge 1 - e^{-1/2} = 0.3935$. Also $\mathbb{P}(V_{(1)} \ge \lambda/m) \le e^{-\lambda}$ for $\lambda \le m$, and it is $0$ for $\lambda > m$. So one least value gives the order of magnitude of $m$ with constant probability, but no estimate within $1 \pm \varepsilon$. Flajolet and Martin averaged many copies; @thm:skch-kmv uses the $k$-th value instead.
 :::
 
 ::: solution exr:skch-cvm

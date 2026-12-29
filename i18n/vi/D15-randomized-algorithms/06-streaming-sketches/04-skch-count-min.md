@@ -15,7 +15,7 @@ $$
 $$
 :::
 
-Khi kết thúc, $C[r, v]$ là tổng của $f_j$ trên các phần tử $j$ có $h_r(j) = v$. Vậy trong mô hình máy tính tiền, nơi mọi số đếm đều ít nhất là $0$, mỗi hàng cho $C[r, h_r(i)] = f_i + E_r$, với phần thừa $E_r = \sum f_j$ lấy trên các phần tử $j \ne i$ trong cùng ô. Vì $E_r \ge 0$, ước lượng không bao giờ xuống dưới $f_i$. Các hàm băm chỉ quyết định phần thừa lớn đến đâu.
+Khi kết thúc, $C[r, v]$ là tổng của $f_j$ trên các phần tử $j$ có $h_r(j) = v$. Vậy trong mô hình máy tính tiền, trong đó mọi số đếm đều ít nhất là $0$, mỗi hàng cho $C[r, h_r(i)] = f_i + E_r$, với phần thừa $E_r = \sum f_j$ lấy trên các phần tử $j \ne i$ trong cùng ô. Vì $E_r \ge 0$, ước lượng không bao giờ xuống dưới $f_i$. Các hàm băm chỉ quyết định phần thừa lớn đến đâu.
 
 ::: example ex:skch-count-min (Một bảng có chiều rộng ba)
 Dùng $d = 2$, $w = 3$ và số nguyên tố $p = 7$. Đánh số các chữ cái $\mathtt{a}, \dots, \mathtt{e}$ là $1, \dots, 5$, và lấy $h_1(x) = ((2x + 1) \bmod 7) \bmod 3$ và $h_2(x) = ((3x + 2) \bmod 7) \bmod 3$. Các chữ cái đi vào các ô $(h_1, h_2)$ như sau: $\mathtt{a}$ vào $(0, 2)$, $\mathtt{b}$ vào $(2, 1)$, $\mathtt{c}$ vào $(0, 1)$, $\mathtt{d}$ vào $(2, 0)$ và $\mathtt{e}$ vào $(1, 0)$. Luồng của @sec:skch-opening điền vào bảng
@@ -55,13 +55,13 @@ Với $\varepsilon = 0.1$ và $\delta = 0.01$, bảng có $d = 5$ hàng gồm $w
 
 ## Các dấu và trung vị
 
-Count Sketch, của Charikar, Chen và Farach-Colton [@charikarchenfarachcolton2004], thêm một dấu ngẫu nhiên cho mỗi phần tử trong mỗi hàng. Các xung đột có dấu trung bình thì triệt tiêu nhau, nên phần thừa có trung bình $0$. Độ lớn của nó phụ thuộc vào chuẩn $\|f\|_2 = \sqrt{F_2}$ thay cho $F_1$.
+Count Sketch, của Charikar, Chen và Farach-Colton [@charikarchenfarachcolton2004], thêm một dấu ngẫu nhiên cho mỗi phần tử trong mỗi hàng. Tính trung bình, các xung đột có dấu triệt tiêu nhau, nên phần thừa có trung bình $0$. Độ lớn của nó phụ thuộc vào chuẩn $\|f\|_2 = \sqrt{F_2}$ thay cho $F_1$.
 
 ::: definition def:skch-count-sketch (Count Sketch) {lean="none: planned for Math3/D15/Ch06Streaming.lean, which is not written yet"}
 Cho $h_1, \dots, h_d$ là các hàm băm $[n] \to \{0, \dots, w - 1\}$, và cho $s_1, \dots, s_d$ là các hàm dấu $[n] \to \{-1, +1\}$. **Count Sketch** là một bảng $C$ gồm $d \times w$ bộ đếm, tất cả bằng $0$ lúc bắt đầu. Một lần cập nhật $(a, c)$ cộng $c\,s_r(a)$ vào $C[r, h_r(a)]$ với $r = 1, \dots, d$. Ước lượng của $f_i$ là trung vị theo $r$ của $X_r = s_r(i)\,C[r, h_r(i)]$.
 :::
 
-Về các dấu, ta dùng các bit của @prop:drnd-pairwise-bits. Cho $b$ là số nguyên nhỏ nhất thỏa mãn $2^b - 1 \ge n$, và rút $b$ bit cân đối. Cho phần tử $i$ ứng với tập $S_i \subseteq [b]$ gồm các vị trí của các số một trong dạng nhị phân của $i$, và đặt $s(i) = (-1)^{Y_{S_i}}$. Các dấu này phân phối đều và độc lập từng đôi, và chúng cần $b$ bit ngẫu nhiên.
+Về các dấu, ta dùng các bit của @prop:drnd-pairwise-bits. Cho $b$ là số nguyên nhỏ nhất thỏa mãn $2^b - 1 \ge n$, và rút $b$ bit cân đối. Cho phần tử $i$ ứng với tập $S_i \subseteq [b]$ gồm các vị trí của các bit $1$ trong dạng nhị phân của $i$, và đặt $s(i) = (-1)^{Y_{S_i}}$. Các dấu này phân phối đều và độc lập từng đôi, và chúng cần $b$ bit ngẫu nhiên.
 
 ::: proposition prop:skch-count-sketch (Cận Count Sketch) {lean="none: planned for Math3/D15/Ch06Streaming.lean, which is not written yet"}
 Cho $0 < \varepsilon < 1$ và $0 < \delta < 1$. Đặt $w = \lceil 4/\varepsilon^2 \rceil$, và cho $d$ là số nguyên lẻ nhỏ nhất thỏa mãn $d \ge 8\ln(1/\delta)$. Rút $h_1, \dots, h_d$ từ họ phổ quát và $s_1, \dots, s_d$ từ họ dấu ở trên, cả $2d$ lần rút độc lập. Khi đó với mọi vectơ $f \in \mathbb{Z}^n$ và mọi phần tử $i$, ước lượng $\hat f_i$ của Count Sketch thỏa mãn

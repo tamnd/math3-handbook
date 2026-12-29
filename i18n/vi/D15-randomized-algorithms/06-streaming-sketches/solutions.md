@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D15-randomized-algorithms/06-streaming-sketches/solutions.md
-source_hash: "94279e56"
+source_hash: "aac36228"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ reviewed_by: ""
 
 1. Ở hàng $1$ nó ở chung ô $0$ với $\mathtt{a}$, và ở hàng $2$ nó ở chung ô $1$ với $\mathtt{b}$.
 2. $w = \lceil 271.83 \rceil = 272$ và $d = \lceil 6.91 \rceil = 7$.
-3. Một phần tử va chạm cộng thêm $s(i)s(j)f_j$, số này có thể âm. Vậy một hàng có thể nhỏ hơn $f_i$, và trung vị cũng vậy.
+3. Một phần tử xung đột cộng thêm $s(i)s(j)f_j$, số này có thể âm. Vậy một hàng có thể nhỏ hơn $f_i$, và trung vị cũng vậy.
 :::
 
 ::: answer chk:skch-misra-gries
@@ -112,7 +112,7 @@ và trừ đi $(f \cdot g)^2$ thì được phương sai. Bất đẳng thức C
 ::: solution exr:skch-turnstile-cm
 Lấy $f_1 = 1$ và $f_2 = -K$ với $K \ge 1$, và cho hai phần tử này ở chung ô trong mọi hàng. Khi đó mọi hàng chứa $1 - K$, tức là $f_1 - \lVert f \rVert_1 + 1$.
 
-Với trung vị, đặt $X_r = C[r, h_r(i)] - f_i$, là tổng các $f_j$ với $j \ne i$ và $h_r(j) = h_r(i)$. Mỗi va chạm có xác suất nhiều nhất là $1/w$, nên $\mathbb{E}|X_r| \le \lVert f \rVert_1/w \le \varepsilon\lVert f \rVert_1/4$. Nếu $f = 0$ thì mọi thứ đều chính xác. Nếu không, bất đẳng thức Markov cho $\mathbb{P}(|X_r| > \varepsilon\lVert f \rVert_1) \le 1/4$. Các hàng độc lập, nên @prop:bins-median-trick, với $\theta = f_i$ và độ chính xác $\varepsilon\lVert f \rVert_1$, cho xác suất thất bại nhiều nhất là $e^{-d/8} \le \delta$.
+Với trung vị, đặt $X_r = C[r, h_r(i)] - f_i$, là tổng các $f_j$ với $j \ne i$ và $h_r(j) = h_r(i)$. Mỗi xung đột có xác suất nhiều nhất là $1/w$, nên $\mathbb{E}|X_r| \le \lVert f \rVert_1/w \le \varepsilon\lVert f \rVert_1/4$. Nếu $f = 0$ thì mọi thứ đều chính xác. Nếu không, bất đẳng thức Markov cho $\mathbb{P}(|X_r| > \varepsilon\lVert f \rVert_1) \le 1/4$. Các hàng độc lập, nên @prop:bins-median-trick, với $\theta = f_i$ và độ chính xác $\varepsilon\lVert f \rVert_1$, cho xác suất thất bại nhiều nhất là $e^{-d/8} \le \delta$.
 :::
 
 ::: solution exr:skch-beta-moments
@@ -163,13 +163,13 @@ Theo bất đẳng thức Markov, $\mathbb{P}(b^{X_n} \ge b^\lambda(1 + an)) \le
 ::: solution exr:skch-least-hash
 Theo @prop:skch-kmv-mean với $k = 1$, $V_{(1)}$ có mật độ $m(1 - x)^{m-1}$, ít nhất là $m2^{1-m}$ trên $(0, 1/2]$. Vậy $\mathbb{E}[1/V_{(1)}] \ge \int_0^{1/2} m2^{1-m} x^{-1}\,dx = \infty$.
 
-Tất cả $m$ giá trị vượt quá $t$ với xác suất $(1 - t)^m \le e^{-tm}$. Vậy $\mathbb{P}(V_{(1)} \le 1/(2m)) = 1 - (1 - 1/(2m))^m \ge 1 - e^{-1/2} = 0.3935$. Hơn nữa $\mathbb{P}(V_{(1)} \ge \lambda/m) \le e^{-\lambda}$ với $\lambda \le m$, và xác suất này là $0$ với $\lambda > m$. Vậy một giá trị nhỏ nhất cho biết cấp độ lớn của $m$ với xác suất hằng số, nhưng không cho một ước lượng trong phạm vi $1 \pm \varepsilon$. Flajolet và Martin lấy trung bình của nhiều bản sao; còn @thm:skch-kmv dùng giá trị thứ $k$.
+Tất cả $m$ giá trị vượt quá $t$ với xác suất $(1 - t)^m \le e^{-tm}$. Vậy $\mathbb{P}(V_{(1)} \le 1/(2m)) = 1 - (1 - 1/(2m))^m \ge 1 - e^{-1/2} = 0.3935$. Hơn nữa $\mathbb{P}(V_{(1)} \ge \lambda/m) \le e^{-\lambda}$ với $\lambda \le m$, và xác suất này là $0$ với $\lambda > m$. Vậy một giá trị nhỏ nhất cho biết bậc độ lớn của $m$ với xác suất hằng số, nhưng không cho một ước lượng trong phạm vi $1 \pm \varepsilon$. Flajolet và Martin lấy trung bình của nhiều bản sao; còn @thm:skch-kmv dùng giá trị thứ $k$.
 :::
 
 ::: solution exr:skch-cvm
 Bước 1. Một lần giảm một nửa giữ lại tất cả $T$ phần tử với xác suất $2^{-T}$. Có nhiều nhất một lần giảm một nửa cho mỗi phần tử, nên thất bại có xác suất nhiều nhất là $N2^{-T}$, và số này nhiều nhất là $\delta/8$ vì $T \ge \log_2(8N/\delta)$.
 
-Bước 2. Nếu tỷ lệ là $2^{-k}$ khi một phần tử đến, cho nó vào $X$ khi và chỉ khi $k$ đồng xu đầu tiên của nó đều ngửa. Tại một lần giảm một nửa từ $2^{-k}$ xuống $2^{-k-1}$, cho một phần tử của $X$ ở lại khi và chỉ khi đồng xu thứ $k + 1$ của nó ngửa. Mỗi bước có xác suất đúng. Bằng quy nạp theo $j$, nếu $p = 2^{-k}$ sau phần tử $j$ thì $X = Y_{k,j}$. Các lần đến cuối cùng của các phần tử khác nhau dùng các đồng xu khác nhau, nên các phần tử nằm trong $Y_{k,j}$ một cách độc lập, mỗi phần tử với xác suất $2^{-k}$.
+Bước 2. Nếu tỷ lệ là $2^{-k}$ khi một phần tử đến, cho nó vào $X$ khi và chỉ khi $k$ đồng xu đầu tiên của nó đều ngửa. Tại một lần giảm một nửa từ $2^{-k}$ xuống $2^{-k-1}$, cho một phần tử của $X$ ở lại khi và chỉ khi đồng xu thứ $k + 1$ của nó ngửa. Mỗi bước có đúng xác suất cần có. Bằng quy nạp theo $j$, nếu $p = 2^{-k}$ sau phần tử $j$ thì $X = Y_{k,j}$. Các lần đến cuối cùng của các phần tử khác nhau dùng các đồng xu khác nhau, nên các phần tử nằm trong $Y_{k,j}$ một cách độc lập, mỗi phần tử với xác suất $2^{-k}$.
 
 Bước 3. Vì $F_0 \ge T$, ta có $\kappa \ge 2$ và $F_0/2^\kappa < T/2$. Nếu $p$ lần đầu xuống dưới $2^{-\kappa}$ tại phần tử $j$ thì $p = 2^{-\kappa}$ và $|X| = T$ ngay trước lần giảm một nửa đó, nên $|Y_{\kappa,j}| = T$. Bây giờ $|Y_{\kappa,j}|$ là một tổng của các biến chỉ thị độc lập với trung bình dưới $T/2$. Theo @thm:bins-chernoff với $\mu_H = T/2$ và $\delta = 1$,
 $$

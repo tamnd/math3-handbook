@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một bộ định tuyến thấy hàng tỷ gói tin, và một máy tìm kiếm thấy hàng tỷ truy vấn. Mỗi phần tử chỉ đi qua một lần, và không có chỗ để giữ tất cả. Dù vậy, ta vẫn muốn có những con số về cả luồng: có bao nhiêu phần tử phân biệt, phần tử nào xuất hiện nhiều, các số đếm chênh lệch nhau đến đâu. Chương này chỉ ra rằng vài số ngẫu nhiên, được chọn trước khi luồng bắt đầu, trả lời các câu hỏi như vậy trong một bộ nhớ chỉ tăng như lôgarit của số phần tử có thể có. Chương cũng chỉ ra rằng nếu không có đồng xu thì cũng những câu hỏi đó có thể cần bộ nhớ tuyến tính theo số phần tử có thể có.
+Một bộ định tuyến thấy hàng tỷ gói tin, và một máy tìm kiếm thấy hàng tỷ truy vấn. Mỗi phần tử chỉ đi qua một lần, và không có chỗ để giữ tất cả. Dù vậy, ta vẫn muốn có những con số về cả luồng dữ liệu: có bao nhiêu phần tử phân biệt, phần tử nào xuất hiện nhiều, các số đếm chênh lệch nhau đến đâu. Chương này chỉ ra rằng vài số ngẫu nhiên, được chọn trước khi luồng bắt đầu, trả lời các câu hỏi như vậy trong một bộ nhớ chỉ tăng như lôgarit của số phần tử có thể có. Chương cũng chỉ ra rằng nếu không có đồng xu thì cũng những câu hỏi đó có thể cần bộ nhớ tuyến tính theo số phần tử có thể có.
 
 @fig:skch-space so sánh bộ nhớ của phép đếm chính xác với bộ nhớ của các phương pháp trong chương này. Bảng chính xác tăng như $n$, số phần tử có thể có. Các bản phác thảo tăng như $\log n$.
 
