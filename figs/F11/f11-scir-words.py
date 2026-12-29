@@ -32,7 +32,7 @@ assert OL[0] + DX * (len(LEFT) - 1) + 0.5 < OR[0]
 assert OR[0] + DX * (len(RIGHT) - 1) + 0.3 < W
 assert OL[1] + 3 * DY < H - 0.15 and OL[1] - 2 * DY > 0.25
 
-ALT = ("Two step plots of a walk on the floors. The left walk goes 0, minus 1, minus 2, minus 1, minus 2, minus 1. "
+ALT = ("Two line plots of walks on the floors. The left walk goes 0, minus 1, minus 2, minus 1, minus 2, minus 1. "
        "The right walk goes up to 3, down to minus 2 and up to minus 1. Both end on floor minus 1.")
 
 

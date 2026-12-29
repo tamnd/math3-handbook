@@ -12,7 +12,13 @@ chapters:
   - 04-face-numbers
   - 05-brunn-minkowski
   - 06-mixed-volumes
+  - 07-alexandrov-fenchel
+  - 08-isoperimetric
+  - 09-john-ellipsoid
+  - 10-polar-bodies
+  - 11-minkowski-problem
+  - 12-valuations
 source: content/G26-convex-geometry/volume.yaml
-source_hash: "282915b6"
+source_hash: "293e63e5"
 translator: agent
 reviewed_by: ""

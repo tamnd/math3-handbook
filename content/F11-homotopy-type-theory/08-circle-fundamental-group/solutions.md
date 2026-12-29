@@ -162,7 +162,7 @@ Part 2 of @thm:hits-suspension-loops with $n = 2$ gives $(S^2 \to_\bullet (S^1, 
 :::
 
 ::: solution exr:scir-not-retract
-Part 1. If $A$ is contractible, then $S^1$ is a retract of a contractible type, so it is contractible by @prop:eqvt-retract-contractible. Then any two paths in $S^1$ are equal, so $\mathrm{loop} = \mathrm{refl}$, against @prop:hits-loop-nontrivial.
+Part 1. If $A$ is contractible, then $S^1$ is a retract of a contractible type, so it is contractible by @prop:eqvt-retract-contractible. Then any two paths in $S^1$ with the same endpoints are equal, so $\mathrm{loop} = \mathrm{refl}$, against @prop:hits-loop-nontrivial.
 
 Part 2. If $A$ is a set, then $S^1$ is a set by part 1 of @thm:ntyp-closure with $n = 0$. Again $\mathrm{loop} = \mathrm{refl}$, against @prop:hits-loop-nontrivial.
 

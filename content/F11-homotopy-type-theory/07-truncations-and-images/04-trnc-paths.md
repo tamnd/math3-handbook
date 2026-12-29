@@ -56,7 +56,7 @@ For $k \ge 1$ it respects concatenation: $e_k(p \bullet q) = e_k(p) \bullet e_k(
 :::
 
 ::: proof
-First the concatenation on the right. Let $X$ be a type with $x : X$, and put $L := \lVert x = x \rVert_n$, an $n$-type. For $n = -2$ it is $\mathbf{1}$, and the operation is the identity of $\star$. For $n \ge -1$, induction for the constant family $L$, first on $s$ and then on $t$, gives $\lvert s \rvert_n \bullet \lvert t \rvert_n \equiv \lvert s \bullet t \rvert_n$.
+First the concatenation on the right. Let $X$ be a type with $x : X$, and put $L := \lVert x = x \rVert_n$, an $n$-type. For $n = -2$ it is $\mathbf{1}$, and the operation has the one value $\star$. For $n \ge -1$, induction for the constant family $L$, first on $s$ and then on $t$, gives $\lvert s \rvert_n \bullet \lvert t \rvert_n \equiv \lvert s \bullet t \rvert_n$.
 
 We prove the claim for all $n \ge -2$, all types $A$ and all $a : A$ at once, by induction on $k$.
 

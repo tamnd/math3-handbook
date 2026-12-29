@@ -198,7 +198,7 @@ Each $\tilde R(a, b)$ is a proposition by $\tau$. Since $\tilde R$ and the path 
 
 1. Reflexivity: $\lvert (0, \mathrm{refl}_a) \rvert$.
 2. Transitivity. A map $Z_k(a, b) \times Z_l(b, c) \to Z_{k + l}(a, c)$ comes from induction on $l$. For $l = 0$ transport along the path $b = c$. For $l + 1$ the element is $(c', z, w)$ with $z : Z_l(b, c')$ and $w$ a step from $c'$ to $c$. The hypothesis of induction applied to $z$ gives $Z_{k + l}(a, c')$, and $w$ extends it to $Z_{k + l + 1}(a, c)$.
-3. Symmetry. A map $Z_k(a, b) \to Z_k(b, a)$ comes from induction on $k$. For $k = 0$ invert the path. For $k + 1$ the element is $(c, z, w)$. The step $w$ with its two sides exchanged lies in $Z_1(b, c)$. The hypothesis gives $Z_k(c, a)$, and transitivity gives $Z_{1 + k}(b, a)$.
+3. Symmetry. A map $Z_k(a, b) \to Z_k(b, a)$ comes from induction on $k$. For $k = 0$ invert the path. For $k + 1$ the element is $(c, z, w)$. The step $w$ with its two sides exchanged lies in $Z_1(b, c)$. The hypothesis gives $Z_k(c, a)$, and transitivity gives $Z_{1 + k}(b, a)$. The path $1 + k = k + 1$ carries it to $Z_{k + 1}(b, a)$.
 
 Now the two quotients. The map $\alpha$ comes from part 2 of @prop:trnc-quotient-induction applied to $a \mapsto [a]_{\tilde R}$. It respects $R$, since $r : R(a, b)$ gives $\lvert (1, (a, \mathrm{refl}_a, \mathrm{inl}(r))) \rvert : \tilde R(a, b)$, and $q$ gives $[a]_{\tilde R} = [b]_{\tilde R}$. The map $\beta$ comes from $a \mapsto [a]_R$. It respects $\tilde R$: from $Z_k(a, b)$, induction on $k$ gives $[a]_R = [b]_R$. For $k = 0$ take $\mathrm{ap}$ of the path. For $k + 1$, follow the path $[a]_R = [c]_R$ from the hypothesis by $q(c, b, r)$ or by $q(b, c, r)^{-1}$.
 

@@ -53,7 +53,7 @@ The degree gives an equivalence $\lVert S^1 \to S^1 \rVert_0 \simeq \mathbb{Z}$ 
 :::
 
 ::: proof
-The type $\mathbb{Z}$ is a set, so $\deg$ factors through $\lVert S^1 \to S^1 \rVert_0$ by @prop:trnc-universal. Call the result $\overline{\deg}$. A map $n \mapsto \lvert m_n \rvert_0$ goes back, and $\overline{\deg}(\lvert m_n \rvert_0) = n$ by @ex:scir-degrees. It remains to show $\lvert m_{\deg(f)} \rvert_0 = t$ for each $t$ in the truncation. This is a path in a set, hence a proposition, so induction out of the truncation reduces it to $t \equiv \lvert f \rvert_0$.
+The type $\mathbb{Z}$ is a set, so $\deg$ factors through $\lVert S^1 \to S^1 \rVert_0$ by @prop:trnc-universal. Call the result $\overline{\deg}$. A map $n \mapsto \lvert m_n \rvert_0$ goes back, and $\overline{\deg}(\lvert m_n \rvert_0) = n$ by @ex:scir-degrees. It remains to show $\lvert m_{\overline{\deg}(t)} \rvert_0 = t$ for each $t$ in the truncation. This is a path in a set, hence a proposition, so induction out of the truncation reduces it to $t \equiv \lvert f \rvert_0$.
 
 The claim $\lvert m_{\deg(f)} \rvert_0 = \lvert f \rvert_0$ is a proposition, so we may use a path $r : f(\mathrm{base}) = \mathrm{base}$ if one merely exists. One merely exists by @ex:trnc-circle-truncations and @thm:trnc-paths at the level $-1$. Under the equivalence of @thm:scir-self-maps, $f$ goes to $(f(\mathrm{base}), \deg(f))$ and $m_{\deg(f)}$ goes to $(\mathrm{base}, \deg(f))$. The path $r$ gives a path between these pairs in $S^1 \times \mathbb{Z}$. An equivalence reflects paths by @thm:eqvt-ap-equivalence, so $f = m_{\deg(f)}$, and $\lvert \cdot \rvert_0$ of this path is the claim.
 :::
