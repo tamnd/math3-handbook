@@ -1,6 +1,6 @@
 // Package truncation has the program of F11 Chapter 7. It computes the classes of a relation on a finite set, the
-// table of the connectivity of joins of spheres, and the images of maps between finite sets. A finite model shows
-// examples. It proves no theorem of type theory.
+// table of the connectivity of joins of spheres, the first homology of finite models of these joins, and the images of
+// maps between finite sets. A finite model shows examples. It proves no theorem of type theory.
 package truncation
 
 // region quotient

@@ -17,7 +17,7 @@ Let $A : \mathcal{U}_i$. The **propositional truncation** of $A$ is a type $\lVe
 We call $\lvert a \rvert$ the truncation of $a$, and we say that $A$ is merely inhabited if we have an element of $\lVert A \rVert$.
 :::
 
-The rules are the case $n = -1$ of the scheme for $\lVert A \rVert_n$ in @sec:mltt-axioms, which @def:trnc-n states in full. We write $\lVert A \rVert$ for $\lVert A \rVert_{-1}$ and $\lvert a \rvert$ for $\lvert a \rvert_{-1}$, and the rules above are the rules of @def:trnc-n at $n = -1$, word for word. So the volume has one theory of truncations, not two.
+The rules belong to the case $n = -1$ of the scheme for $\lVert A \rVert_n$ in @sec:mltt-axioms, which @def:trnc-n states in full. We write $\lVert A \rVert$ for $\lVert A \rVert_{-1}$ and $\lvert a \rvert$ for $\lvert a \rvert_{-1}$, and the rules above come from the rules of @def:trnc-n at $n = -1$. The two forms differ in one point. The scheme uses $\mathrm{isTrunc}_{-1}$ where the rules above use $\mathrm{isProp}$. By @prop:ntyp-prop-characterization there are maps both ways between $\mathrm{isTrunc}_{-1}(X)$ and $\mathrm{isProp}(X)$ for each type $X$, with no axiom. So put $\tau_A(u, v) := \mathrm{pr}_1(\tau^{-1}_A(u, v))$, where $\tau^{-1}_A$ is the constructor of @def:trnc-n at level $-1$. For the induction, turn $\sigma$ into a proof that each $P(z)$ is a $(-1)$-type, and use the rule of the scheme. The computation rule stays a judgement. So the volume has one theory of truncations, not two.
 
 There is no computation rule for $\tau_A$. Its values are paths in $\lVert A \rVert$, and any two paths between two points of a proposition are equal, by @prop:ntyp-prop-characterization. So a rule for them would say nothing new. The proof $\sigma$ is part of the data of the induction rule. @sec:mltt-axioms shows that the rule fails without it: with the family $\mathbf{2}$ it would give $0_{\mathbf{2}} = 1_{\mathbf{2}}$.
 
@@ -69,10 +69,10 @@ For $d, n : \mathbb{N}$ put $(d \mid n) := \sum_{k : \mathbb{N}} (d \cdot k = n)
 $$ D := \sum_{d : \mathbb{N}} (d \mid 91) \times \neg(d = 1) \times \neg(d = 91). $$
 Since $91 = 7 \cdot 13$, the type $D$ has an element $w_7$ with first component $7$ and an element $w_{13}$ with first component $13$. A path $w_7 = w_{13}$ would give $7 = 13$ by $\mathrm{ap}_{\mathrm{pr}_1}$, and @prop:pths-nat-codes refutes this path. So $D$ is not a proposition. A proof of $D$ names a divisor.
 
-The mere statement is $\lVert D \rVert$. It has the points $\lvert w_7 \rvert$ and $\lvert w_{13} \rvert$, and $\tau_D$ makes them equal. A map $\lVert D \rVert \to \mathbb{N}$ that sends $\lvert w \rvert$ to $\mathrm{pr}_1(w)$ would send two equal points to $7$ and $13$. So @cor:trnc-recursion does not apply, and the divisor cannot be read off $\lVert D \rVert$. The statement "$91$ is not prime" is a proposition, and it follows from $\lVert D \rVert$.
+The mere statement is $\lVert D \rVert$. It has the points $\lvert w_7 \rvert$ and $\lvert w_{13} \rvert$, and $\tau_D$ makes them equal. A map $\lVert D \rVert \to \mathbb{N}$ that sends $\lvert w \rvert$ to $\mathrm{pr}_1(w)$ would send two equal points to $7$ and $13$. So @cor:trnc-recursion does not apply, and no map out of $\lVert D \rVert$ reads off the divisor of each $w$. The statement "$91$ is not prime" is a proposition, and it follows from $\lVert D \rVert$.
 :::
 
-The rule is general. Data leave a truncation only into a proposition. A proof that goes from $\lVert D \rVert$ to a goal must first check that the goal is a proposition. If the goal is a $\Sigma$-type with a unique witness, the next result applies.
+The rule of a truncation gives maps only into propositions. So a proof that uses this rule to go from $\lVert D \rVert$ to a goal must first check that the goal is a proposition. For another goal one needs more: a unique witness, as in @prop:trnc-unique-choice below, or the results of @sec:trnc-known.
 
 ## Unique choice
 
@@ -88,7 +88,7 @@ Fix $a : A$ and put $S(a) := \sum_{b : B} R(a, b)$. First, $S(a)$ is a propositi
 Now @cor:trnc-recursion with the identity of $S(a)$ gives a map $\lVert S(a) \rVert \to S(a)$. Apply it to $e(a)$ and call the result $c(a)$. Put $g(a) := \mathrm{pr}_1(c(a))$. Then $\mathrm{pr}_2(c(a)) : R(a, g(a))$, which is the second claim.
 :::
 
-Each hypothesis is needed. Without $u$, the type $S(a)$ can have two elements, as $D$ in @ex:trnc-ninety-one. The hypothesis that each $R(a, b)$ is a proposition is also needed. Let $A := \mathbf{1}$, $B := \mathbf{1}$ and $R(\star, \star) := Y$ for a type $Y$. Then $u$ exists, since $\mathbf{1}$ is contractible. The conclusion would give $Y$ from $\lVert Y \rVert$ for every type $Y$, and the next result refutes that.
+Each hypothesis is needed. Without $u$, let $A := \mathbf{1}$, let $B := Y$ for a type $Y$, and let $R(\star, y) := \mathbf{1}$. Then $e$ comes from an element of $\lVert Y \rVert$, and the conclusion would give $g(\star) : Y$. So we would have a map $\lVert Y \rVert \to Y$ for every type $Y$, and the next result refutes that. The hypothesis that each $R(a, b)$ is a proposition is also needed. Let $A := \mathbf{1}$, $B := \mathbf{1}$ and $R(\star, \star) := Y$ for a type $Y$. Then $u$ exists, since $\mathbf{1}$ is contractible. The conclusion would again give $Y$ from $\lVert Y \rVert$ for every type $Y$.
 
 ## No choice for all types
 
@@ -110,7 +110,7 @@ $$ \lambda v.\, \mathrm{transport}^{X \mapsto X}\bigl(p, f(\mathbf{2})(\mathrm{t
 With $\mathrm{apd}_f(p)$ we get a path $h$ from this function to $f(\mathbf{2})$.
 4. The transport of a point $\lvert x \rvert$. For every path $q : X = Y$ in $\mathcal{U}_i$ and $x : X$ there is a path
 $$ \mathrm{transport}^{X \mapsto \lVert X \rVert}(q, \lvert x \rvert) = \lvert \mathrm{transport}^{X \mapsto X}(q, x) \rvert, $$
-by based path induction on $q$: at $\mathrm{refl}$ both sides compute to $\lvert x \rvert$. With $q := p^{-1}$ and part 2 of @lem:uafe-transport-ua, the transport of $\lvert x \rvert$ along $p^{-1}$ is $\lvert \mathrm{exch}^{-1}(x) \rvert$. Here $\mathrm{exch}^{-1}(x) = \mathrm{exch}(x)$, which differs from $x$. But $\lVert \mathbf{2} \rVert$ is a proposition by $\tau_{\mathbf{2}}$, so $\lvert \mathrm{exch}(x) \rvert = \lvert x \rvert$, and the transport of $\lvert x \rvert$ along $p^{-1}$ is equal to $\lvert x \rvert$.
+by based path induction on $q$: at $\mathrm{refl}$ both sides compute to $\lvert x \rvert$. With $q := p^{-1}$ and part 2 of @lem:uafe-transport-ua, the transport of $\lvert x \rvert$ along $p^{-1}$ is $\lvert \mathrm{exch}^{-1}(x) \rvert$. Here $\mathrm{exch}^{-1}(x) = \mathrm{exch}(x)$, which differs from $x$. But $\lVert \mathbf{2} \rVert$ is a proposition by $\tau_{\mathbf{2}}$, so $\lvert \mathrm{exch}(x) \rvert = \lvert x \rvert$, and the transport of $\lvert x \rvert$ along $p^{-1}$ is equal to $\lvert x \rvert$. For this last path $\tau_{\mathbf{2}}$ is enough. The computation shows what the transport does.
 5. Put $u := \lvert 0_{\mathbf{2}} \rvert$ and $\mathrm{ev}_u(k) := k(u)$. Then $\mathrm{ap}_{\mathrm{ev}_u}(h)$ is a path
 $$ \mathrm{transport}^{X \mapsto X}\bigl(p, f(\mathbf{2})(\mathrm{transport}^{X \mapsto \lVert X \rVert}(p^{-1}, u))\bigr) = f(\mathbf{2})(u). $$
 This needs no function extensionality, since $\mathrm{ap}$ of an evaluation always exists. Step 4 and $\mathrm{ap}$ of $w \mapsto \mathrm{transport}^{X \mapsto X}(p, f(\mathbf{2})(w))$ replace the inner transport by $u$. With $b := f(\mathbf{2})(u)$ we get a path $\mathrm{transport}^{X \mapsto X}(p, b) = b$.
@@ -138,5 +138,5 @@ This chapter assumes neither $\mathrm{AC}_{i, j}$ nor $\mathrm{LEM}_i$ nor $\mat
 
 1. Let $B$ be a type that is not a proposition. Why does @cor:trnc-recursion not give a map $\lVert B \rVert \to B$ from the identity of $B$?
 2. In step 4 of the proof of @prop:trnc-no-global-choice, the transport of $\lvert 0_{\mathbf{2}} \rvert$ is $\lvert 1_{\mathbf{2}} \rvert$. Why is this equal to $\lvert 0_{\mathbf{2}} \rvert$?
-3. Is $\exists_{d : \mathbb{N}} (d \mid 91) \times \neg(d = 1) \times \neg(d = 91)$ a proposition? Does an element of it give a number?
+3. Is $\exists_{d : \mathbb{N}} (d \mid 91) \times \neg(d = 1) \times \neg(d = 91)$ a proposition? Is there a map from it to $\mathbb{N}$ that sends $\lvert w \rvert$ to the divisor $\mathrm{pr}_1(w)$ for each $w : D$?
 :::

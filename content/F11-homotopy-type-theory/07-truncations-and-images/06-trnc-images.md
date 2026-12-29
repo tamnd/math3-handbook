@@ -71,7 +71,11 @@ $$ \prod_{a : A} Q(f(a)) \simeq \sum_{h : A \to \sum_b Q(b)} (\mathrm{pr}_1 \cir
 Indeed, by @prop:uafe-choice the right side is $\prod_a \mathrm{fib}_{\mathrm{pr}_1}(f(a))$, and @prop:eqvt-fibre-projection with @cor:uafe-pi-fibrewise identifies this with the left side. The map $v \mapsto ((f(a), v), \mathrm{refl})$ of @prop:eqvt-fibre-projection makes the composite the stated map. The first tool gives
 $$ \mathrm{Fact}_n(f) \simeq \sum_{Q : B \to \mathcal{U}_k} \ \sum_{t} \ \sum_{d : \prod_a Q(f(a))} \mathrm{isConn}_n(h_d). $$
 
-Step 3. Fix $Q$, $t$ and $d$. Define $e_b : F_b \to Q(b)$ by induction into the $n$-type $Q(b)$, with $e_b(\lvert (a, p) \rvert_n) :\equiv \mathrm{transport}^Q(p, d(a))$. Put $\varphi_b := e_b \circ \lvert \cdot \rvert_n : \mathrm{fib}_f(b) \to Q(b)$. With $\beta$ as in the proof of @lem:trnc-image-parts,
+Step 3. Fix $Q$ and $t$.
+
+First let $n = -2$. Then $F_b \equiv \mathbf{1}$, and $t$ says that each $Q(b)$ is contractible. So $\prod_a Q(f(a))$ is contractible, by @thm:uafe-weak-funext. For each $d$ the type $\mathrm{isConn}_{-2}(h_d)$ is a proposition with an element, so it is contractible. By part 3 of @thm:ntyp-closure, $\sum_d \mathrm{isConn}_{-2}(h_d)$ is contractible. On the other side, $\mathbf{1} \to Q(b)$ is contractible by part 4 of @thm:ntyp-closure. For each $e : \mathbf{1} \to Q(b)$ the type $\mathrm{biinv}(e)$ is a proposition, by part 2 of @thm:uafe-equivalence-property. It has an element, since a map between contractible types is an equivalence. So $F_b \simeq Q(b)$ is contractible for each $b$, and so is $\prod_b (F_b \simeq Q(b))$. Two contractible types are equivalent, and this gives the display at the end of this step.
+
+From now on let $n \ge -1$, and fix $d$. Define $e_b : F_b \to Q(b)$ by induction into the $n$-type $Q(b)$, with $e_b(\lvert (a, p) \rvert_n) \equiv \mathrm{transport}^Q(p, d(a))$. Put $\varphi_b := e_b \circ \lvert \cdot \rvert_n : \mathrm{fib}_f(b) \to Q(b)$. With $\beta$ as in the proof of @lem:trnc-image-parts,
 $$ \mathrm{tot}(\varphi)(\beta(a)) \equiv (f(a), \mathrm{transport}^Q(\mathrm{refl}, d(a))) \equiv h_d(a). $$
 As in that proof, $\mathrm{fib}_{h_d}((b, v)) \simeq \mathrm{fib}_{\varphi_b}(v)$. So $h_d$ is $n$-connected exactly when each $\varphi_b$ is. By @lem:trnc-connected-to-ntype this holds exactly when each $e_b$ is an equivalence. Both $\mathrm{isConn}_n(h_d)$ and $\prod_b \mathrm{biinv}(e_b)$ are propositions, by @thm:ntyp-closure, part 2 of @thm:uafe-equivalence-property and @prop:ntyp-prop-characterization. So the second tool gives $\mathrm{isConn}_n(h_d) \simeq \prod_b \mathrm{biinv}(e_b)$.
 
@@ -83,7 +87,7 @@ $$ \mathrm{Fact}_n(f) \simeq \prod_{b : B} \ \sum_{Y : \mathcal{U}_k} \mathrm{is
 Fix $b$. If $F_b \simeq Y$, then $Y$ is an $n$-type by part 2 of @thm:ntyp-closure, so $\mathrm{isTrunc}_n(Y)$ is a proposition with an element, and it is contractible. So the projection that forgets $\mathrm{isTrunc}_n(Y)$ has contractible fibers, by @prop:eqvt-fibre-projection, and it is an equivalence by part 2 of @thm:eqvt-contractible-fibres. Now $\sum_{Y : \mathcal{U}_k} (F_b \simeq Y)$ is contractible by @lem:uafe-equivalences-contractible, with the axiom for $\mathcal{U}_k$, since $F_b : \mathcal{U}_k$. The product over $b$ of contractible types is contractible by @thm:uafe-weak-funext.
 :::
 
-So the image factorization is the only one, up to paths. If $f = g \circ h$ with $h$ $n$-connected and $g$ $n$-truncated, then the middle type $X$ is equal to $\mathrm{im}_n(f)$, by a path that carries $h$ to $h_f$ and $g$ to $g_f$. The middle type depends on the universe $\mathcal{U}_k$ only through the choice $k \ge \max(i, j)$.
+So the image factorization is the only one, up to paths. If $f = g \circ h$ with $h$ $n$-connected and $g$ $n$-truncated, then the middle type $X$ is equal to $\mathrm{im}_n(f)$, by a path that carries $h$ to $h_f$ and $g$ to $g_f$. For each $k \ge \max(i, j)$ the center has the same middle type $\mathrm{im}_n(f)$, which lies in $\mathcal{U}_{\max(i, j)}$.
 
 ## Two consequences
 
@@ -112,7 +116,7 @@ Let $f : \mathrm{Fin}(6) \to \mathrm{Fin}(4)$ have the values $0, 2, 0, 3, 2, 0$
 :::
 
 ::: figure fig:trnc-factorization {fig=f11-trnc-factorization width=0.9}
-The map $f : \mathrm{Fin}(6) \to \mathrm{Fin}(4)$ with the values $0, 2, 0, 3, 2, 0$. In the top row it factors through $\mathrm{im}(f)$, with three points: a surjection $h_f$, then an embedding $g_f$. In the bottom row it factors through $\mathrm{im}_0(f)$, with six points: the identity, then $f$.
+The map $f : \mathrm{Fin}(6) \to \mathrm{Fin}(4)$ with the values $0, 2, 0, 3, 2, 0$. In the top row it factors through $\mathrm{im}(f)$, with three points: a surjection $h_f$, then an embedding $g_f$. In the bottom row it factors through $\mathrm{im}_0(f)$, with six points: the identity, then $f$, up to the equivalence $\mathrm{im}_0(f) \simeq \mathrm{Fin}(6)$.
 :::
 
 ::: check chk:trnc-images

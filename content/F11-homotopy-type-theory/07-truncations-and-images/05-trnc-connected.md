@@ -79,6 +79,22 @@ By the low case 3 above, $A$ is $n$-connected exactly when $t : A \to \mathbf{1}
 
 For example, a $0$-connected type $A$ and a set $Y$ give $(A \to Y) \simeq Y$. Every map from $A$ into a set is constant, and @exr:trnc-constant-maps proves this without the theorem.
 
+The induction principle also shows what a connected map does to the truncations.
+
+::: corollary cor:trnc-connected-truncation (A connected map on truncations) {lean="none: Lean's types are sets up to the proof irrelevant equality of Prop, so the truncation at levels above 0 has no counterpart there"}
+Let $n \ge -2$, $A, B : \mathcal{U}_i$, and let $f : A \to B$ be $n$-connected. Then $\lVert f \rVert_n : \lVert A \rVert_n \to \lVert B \rVert_n$ is an equivalence. The proof uses function extensionality for $\mathcal{U}_i$.
+:::
+
+::: proof
+For $n = -2$ the map goes from $\mathbf{1}$ to $\mathbf{1}$, so it is an equivalence. Let $n \ge -1$. Part 1 of @thm:trnc-connected-induction, for the constant family $\lVert A \rVert_n$ over $B$, gives $s : B \to \lVert A \rVert_n$ with $K : \prod_{a : A} s(f(a)) = \lvert a \rvert_n$. Induction gives $r : \lVert B \rVert_n \to \lVert A \rVert_n$ with $r(\lvert b \rvert_n) \equiv s(b)$.
+
+For $r(\lVert f \rVert_n(z)) = z$ use induction into paths. At $z \equiv \lvert a \rvert_n$ the left side is $s(f(a))$ by judgements, and $K(a)$ is the path.
+
+For $\lVert f \rVert_n(r(z)) = z$, induction into paths reduces the claim to $C(b) := (\lVert f \rVert_n(s(b)) = \lvert b \rvert_n)$ for $b : B$. Each $C(b)$ is a path type of an $n$-type, so an $n$-type. By part 1 of @thm:trnc-connected-induction it is enough to give an element of $C(f(a))$ for each $a : A$. The path $\mathrm{ap}_{\lVert f \rVert_n}(K(a))$ goes from $\lVert f \rVert_n(s(f(a)))$ to $\lVert f \rVert_n(\lvert a \rvert_n) \equiv \lvert f(a) \rvert_n$, so it is one. Part 2 of @lem:eqvt-biinv-inverse gives the claim.
+:::
+
+The converse is false: @exr:trnc-base-point has a map that is an equivalence on $\lVert \cdot \rVert_0$ and is not $0$-connected.
+
 ## Three facts on connected maps
 
 ::: lemma lem:trnc-unit-connected (The unit is connected) {lean="none: Lean's types are sets up to the proof irrelevant equality of Prop, so the truncation at levels above 0 has no counterpart there"}

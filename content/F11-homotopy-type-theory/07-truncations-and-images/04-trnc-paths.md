@@ -24,7 +24,7 @@ Write $\mathrm{code}(u, v) := \mathrm{pr}_1(\mathrm{Code}(u, v))$. Each $\mathrm
 3. Encode. For $u, v : T$ and $q : u = v$ put
 $$ \mathrm{encode}(u, v, q) := \mathrm{transport}^{\mathrm{code}(u, -)}(q, r(u)) : \mathrm{code}(u, v). $$
 4. Decode. The type $u = v$ is an $n$-type, since $T$ is an $(n+1)$-type. So $\mathrm{code}(u, v) \to (u = v)$ is an $n$-type by part 4 of @thm:ntyp-closure, and an $(n+1)$-type by @prop:ntyp-cumulative. Induction on $u$ and then on $v$ reduces the definition to the points. There we need a map $\lVert x = y \rVert_n \to (\lvert x \rvert_{n+1} = \lvert y \rvert_{n+1})$ into an $n$-type, and induction for this constant family gives it with
-$$ \mathrm{decode}(\lvert x \rvert_{n+1}, \lvert y \rvert_{n+1}, \lvert p \rvert_n) :\equiv \mathrm{ap}_{\lvert \cdot \rvert_{n+1}}(p). $$
+$$ \mathrm{decode}(\lvert x \rvert_{n+1}, \lvert y \rvert_{n+1}, \lvert p \rvert_n) \equiv \mathrm{ap}_{\lvert \cdot \rvert_{n+1}}(p). $$
 5. Decode after encode. Let $q : u = v$. By based path induction on $q$, with $v$ free, we may take $v \equiv u$ and $q \equiv \mathrm{refl}_u$. Then $\mathrm{encode}(u, u, \mathrm{refl}_u) \equiv r(u)$, and we need $\mathrm{decode}(u, u, r(u)) = \mathrm{refl}_u$ for all $u : T$. This is a path in the $n$-type $u = u$, so its type is an $(n-1)$-type and an $(n+1)$-type. Induction on $u$ reduces it to $u \equiv \lvert x \rvert_{n+1}$. There the left side is $\mathrm{ap}_{\lvert \cdot \rvert_{n+1}}(\mathrm{refl}_x) \equiv \mathrm{refl}$, and $\mathrm{refl}$ is the path.
 6. Encode after decode. We need $\mathrm{encode}(u, v, \mathrm{decode}(u, v, c)) = c$ for all $u, v : T$ and $c : \mathrm{code}(u, v)$. This is a path in an $n$-type. So the type $\prod_{c} (\ldots)$ is an $(n-1)$-type by part 4 of @thm:ntyp-closure, and an $(n+1)$-type. Induction on $u$ and $v$ reduces the claim to $u \equiv \lvert x \rvert_{n+1}$ and $v \equiv \lvert y \rvert_{n+1}$. Then $c : \lVert x = y \rVert_n$, and the claim for $c$ is a path in an $n$-type, so it is an $n$-type. Induction on $c$ reduces it to $c \equiv \lvert p \rvert_n$ with $p : x = y$. We need
 $$ \mathrm{encode}\bigl(\lvert x \rvert_{n+1}, \lvert y \rvert_{n+1}, \mathrm{ap}_{\lvert \cdot \rvert_{n+1}}(p)\bigr) = \lvert p \rvert_n. $$
@@ -45,7 +45,7 @@ Codes over a truncation. The base line is $T = \lVert A \rVert_{n+1}$ with the p
 
 ## Loops in a truncation
 
-The theorem has a form for iterated loop spaces. For a pointed type $(X, x)$ and $n \ge -2$ we view $\lVert X \rVert_n$ as pointed at $\lvert x \rvert_n$. For $k \ge 0$ an induction on $k$ shows $\Omega^{k+1}(X, x) \equiv \Omega(\Omega^k(X, x))$, from @def:pths-loops. We also need loop spaces of equivalences.
+The theorem has a form for iterated loop spaces. For a pointed type $(X, x)$ and $n \ge -2$ we view $\lVert X \rVert_n$ as pointed at $\lvert x \rvert_n$. Here $k$ is a fixed numeral, like the level $n + k$. By @def:pths-loops, $\Omega^{k+1}(X, x) \equiv \Omega^k(\Omega(X, x))$. Unfolding this $k$ times gives $\Omega^{k+1}(X, x) \equiv \Omega(\Omega^k(X, x))$. So @cor:trnc-loops is a scheme in $n$ and $k$. We also need loop spaces of equivalences.
 
 Let $(f, f_0) : (X, x) \to (Y, y)$ be a pointed map with $f$ an equivalence. Then $\Omega(f)$ is an equivalence. Indeed $\mathrm{ap}_f$ is an equivalence by @thm:eqvt-ap-equivalence. The maps $q \mapsto f_0^{-1} \bullet q$ and $q \mapsto q \bullet f_0$ are equivalences, with the inverses $q \mapsto f_0 \bullet q$ and $q \mapsto q \bullet f_0^{-1}$ by @thm:idty-groupoid. So their composite $\Omega(f)$ is an equivalence by @prop:eqvt-two-of-three. Also $\Omega(f)(p \bullet q) = \Omega(f)(p) \bullet \Omega(f)(q)$, by part 1 of @prop:pths-ap-laws and the cancellation $f_0 \bullet f_0^{-1} = \mathrm{refl}$.
 
@@ -63,9 +63,9 @@ We prove the claim for all $n \ge -2$, all types $A$ and all $a : A$ at once, by
 1. Case $k = 0$. Both sides are $(\lVert A \rVert_n, \lvert a \rvert_n)$, and $e_0$ is the identity.
 2. Case $k + 1$. The induction hypothesis at level $n + 1$ gives a pointed equivalence $e_k : \Omega^k(\lVert A \rVert_{n+1+k}) \simeq \lVert \Omega^k(A, a) \rVert_{n+1}$. Apply $\Omega$ to it. Then apply @thm:trnc-paths to the type $\Omega^k(A, a)$, at its base point $c$ and at level $n$:
 $$ \Omega^{k+1}\bigl(\lVert A \rVert_{n+k+1}\bigr) \simeq \Omega\bigl(\lVert \Omega^k(A, a) \rVert_{n+1}, \lvert c \rvert_{n+1}\bigr) \simeq \bigl\lVert \Omega^{k+1}(A, a) \bigr\rVert_n. $$
-The first map is $\Omega(e_k)$, an equivalence by the remark above. The second map is $\mathrm{encode}$. It is pointed, since $\mathrm{encode}(\mathrm{refl}) \equiv r(\lvert c \rvert_{n+1}) \equiv \lvert \mathrm{refl}_c \rvert_n$ by step 3 of the proof of @thm:trnc-paths. So $e_{k+1}$, the composite, is a pointed equivalence.
+The first map is $\Omega(e_k)$, an equivalence by the remark above. If $n = -2$, the last type is $\mathbf{1}$. So the composite is pointed and respects concatenation, since any two elements of $\mathbf{1}$ are equal. Let $n \ge -1$. The second map is $\mathrm{encode}$. It is pointed, since $\mathrm{encode}(\mathrm{refl}) \equiv r(\lvert c \rvert_{n+1}) \equiv \lvert \mathrm{refl}_c \rvert_n$ by step 3 of the proof of @thm:trnc-paths. So $e_{k+1}$, the composite, is a pointed equivalence.
 
-For the concatenation, $\Omega(e_k)$ respects it by the remark above. For $\mathrm{encode}$ it is enough to show that its inverse $\mathrm{decode}$ respects it. A path $\mathrm{decode}(c_1 \bullet c_2) = \mathrm{decode}(c_1) \bullet \mathrm{decode}(c_2)$ lies in a path type of an $n$-type, so in an $n$-type. Induction on $c_1$ and $c_2$ reduces it to $c_1 \equiv \lvert s \rvert_n$ and $c_2 \equiv \lvert t \rvert_n$. Then the left side is $\mathrm{ap}_{\lvert \cdot \rvert}(s \bullet t)$, and part 1 of @prop:pths-ap-laws gives the path. Apply $\mathrm{encode}$ to both sides of this path, and use the homotopies of steps 5 and 6.
+For the concatenation let $n \ge -1$. The map $\Omega(e_k)$ respects it by the remark above. For $\mathrm{encode}$ it is enough to show that its inverse $\mathrm{decode}$ respects it. A path $\mathrm{decode}(c_1 \bullet c_2) = \mathrm{decode}(c_1) \bullet \mathrm{decode}(c_2)$ lies in a path type of an $n$-type, so in an $n$-type. Induction on $c_1$ and $c_2$ reduces it to $c_1 \equiv \lvert s \rvert_n$ and $c_2 \equiv \lvert t \rvert_n$. Then the left side is $\mathrm{ap}_{\lvert \cdot \rvert}(s \bullet t)$, and part 1 of @prop:pths-ap-laws gives the path. Apply $\mathrm{encode}$ to both sides of this path, and use the homotopies of steps 5 and 6.
 :::
 
 Chapter 8 uses the corollary for the homotopy groups. There $\pi_k(A, a)$ is the set $\lVert \Omega^k(A, a) \rVert_0$, and $e_k$ at $n = 0$ gives $\pi_k(A, a) \simeq \Omega^k(\lVert A \rVert_k, \lvert a \rvert_k)$ for $k \ge 1$, compatible with concatenation. Chapter 8 also needs that truncation above level $k$ does not change $\pi_k$. For this we compare two truncations.
@@ -81,11 +81,13 @@ For $n = -2$ both sides are $\mathbf{1}$. Let $n \ge -1$. An $n$-type is an $m$-
 ::: corollary cor:trnc-homotopy-groups (Truncation keeps low homotopy groups) {lean="none: univalence is false in Lean, and the proof needs thm:trnc-paths"}
 Let $0 \le k \le n$, $A : \mathcal{U}_i$ and $a : A$. Then
 $$ \bigl\lVert \Omega^k(\lVert A \rVert_n, \lvert a \rvert_n) \bigr\rVert_0 \simeq \bigl\lVert \Omega^k(A, a) \bigr\rVert_0. $$
-The proof uses the univalence axioms for $\mathcal{U}_i$ and $\mathcal{U}_{i+1}$.
+For $k \ge 1$ the equivalence respects concatenation, with $\lvert s \rvert_0 \bullet \lvert t \rvert_0 := \lvert s \bullet t \rvert_0$ on both sides. The proof uses the univalence axioms for $\mathcal{U}_i$ and $\mathcal{U}_{i+1}$.
 :::
 
 ::: proof
 Put $m := n - k \ge 0$. Then @cor:trnc-loops at level $m$ gives $\Omega^k(\lVert A \rVert_n) \simeq \lVert \Omega^k(A, a) \rVert_m$. Part 3 of @lem:trnc-functor gives $\lVert \Omega^k(\lVert A \rVert_n) \rVert_0 \simeq \lVert \lVert \Omega^k(A, a) \rVert_m \rVert_0$, and @lem:trnc-twice with $0 \le m$ removes the inner truncation.
+
+Let $k \ge 1$. The type in the middle has the operation with $\lvert c \rvert_0 \bullet \lvert c' \rvert_0 \equiv \lvert c \bullet c' \rvert_0$, where $c \bullet c'$ is the operation of @cor:trnc-loops on $\lVert \Omega^k(A, a) \rVert_m$. That corollary gives a path $e_k(p \bullet q) = e_k(p) \bullet e_k(q)$. So $\lVert e_k \rVert_0$ respects concatenation at the points $\lvert p \rvert_0$ and $\lvert q \rvert_0$, by its computation rule. It does so everywhere, by induction into the paths of a set. The map of @lem:trnc-twice sends $\lvert \lvert s \rvert_m \rvert_0$ to $\lvert s \rvert_0$, and $\lvert s \rvert_m \bullet \lvert t \rvert_m \equiv \lvert s \bullet t \rvert_m$. So it respects concatenation at the points. The paths of a set are propositions, so they are $m$-types and $0$-types. Induction at level $0$ and then at level $m$ gives the claim everywhere.
 :::
 
 ::: check chk:trnc-paths

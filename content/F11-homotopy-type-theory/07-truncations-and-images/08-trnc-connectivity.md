@@ -22,7 +22,7 @@ The first step is @thm:eqvt-ap-equivalence with part 1 of @thm:eqvt-total. The s
 ::: proof
 Part 1. Fix $n$ and $f$. We prove the claim for all families of $k$-types over $B$ in $\mathcal{U}_j$, by induction on $\ell \ge -2$, where $k = \ell + n + 2$.
 
-Let $\ell = -2$, so $k = n$. Then $\mathrm{pre}_f$ is an equivalence by part 1 of @thm:trnc-connected-induction. Its fibers are contractible by part 1 of @thm:eqvt-contractible-fibres, so it is $(-2)$-truncated.
+Let $\ell = -2$, so $k = n$. Then $\mathrm{pre}_f$ is an equivalence by part 1 of @thm:trnc-connected-induction. Its fibers are contractible by part 1 of @thm:eqvt-contractible-fibres with @thm:eqvt-adjointify, so it is $(-2)$-truncated.
 
 Let the claim hold for $\ell$, and let $P$ be a family of $(k+1)$-types. By @prop:ntyp-truncated-maps at level $\ell + 1 \ge -1$, it is enough to show that each map
 $$ \mathrm{ap}_{\mathrm{pre}_f} : (s = t) \to (s \circ f = t \circ f) $$
@@ -84,6 +84,8 @@ The case $n = 1$ repeats the first half of @ex:trnc-circle-truncations by anothe
 Let $0 \le m, n \le 3$. The sphere $S^m$ is $(m-1)$-connected and $S^n$ is $(n-1)$-connected, by @cor:trnc-spheres. All spheres lie in $\mathcal{U}_0$, so @thm:trnc-join-connectivity applies, and $S^m * S^n$ is $(m + n)$-connected. @fig:trnc-join shows the sixteen values. By @cor:hits-join-of-spheres, $S^m * S^n \simeq S^{m+n+1}$, and @cor:trnc-spheres says that $S^{m+n+1}$ is $(m+n)$-connected. So the two routes give the same value. For $m = n = 1$ both say that $S^1 * S^1 \simeq S^3$ is $2$-connected.
 
 The Go function `JoinTable` in `examples/F11/truncation` computes the table and compares each entry with the connectivity $m + n$ of $S^{m+n+1}$. This finite computation checks the arithmetic of the two routes. It says nothing about the types themselves, and it does not show that the bound is exact.
+
+The function `FirstHomology` computes with a space and not only with the bound. It takes a finite complex and returns the first degree in which its reduced homology mod 2 is not zero. The join of the boundaries of two simplices is a finite model of $S^m * S^n$. For it this degree is $m + n + 1$ in all sixteen cases, one more than the connectivity in the table. Homology alone does not give connectivity: in classical topology one also needs a trivial fundamental group. A finite model is an example, and it proves no theorem of type theory.
 :::
 
 ::: figure fig:trnc-join {fig=f11-trnc-join width=0.7}

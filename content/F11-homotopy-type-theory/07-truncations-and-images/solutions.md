@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:trnc-opening
-1. The number of socks does not depend on the sock that you take out. But it is not a question about $\lVert A \rVert$. That type has one point for each drawer with a sock in it, so it cannot tell two socks from six.
+1. The number of socks does not depend on the sock that you take out. But it is not a question about $\lVert A \rVert$. Up to paths, that type has one point as soon as the drawer has a sock in it, so it cannot tell two socks from six.
 2. Two points $\lvert x \rvert_0$ and $\lvert y \rvert_0$ are equal when there merely is a path $x = y$. The two socks of a pair are joined by a path, so they give one point. Socks of different pairs are not joined, so the pairs give three different points.
 3. None. The type $\mathbf{0}$ is a proposition and so an $n$-type for each $n \ge -1$. Induction for the constant family $\mathbf{0}$, with the empty map on $A$, gives maps $\lVert A \rVert_0 \to \mathbf{0}$ and $\lVert A \rVert \to \mathbf{0}$.
 :::
@@ -13,13 +13,13 @@ title: Solutions
 ::: answer chk:trnc-propositional
 1. The corollary needs a proof that $B$ is a proposition, and $B$ is not one. Indeed no map $\lVert B \rVert \to B$ can come from a uniform rule for all types, by @prop:trnc-no-global-choice.
 2. The type $\lVert \mathbf{2} \rVert$ is a proposition by the constructor $\tau_{\mathbf{2}}$. So any two of its points are equal, and $\tau_{\mathbf{2}}(\lvert 1_{\mathbf{2}} \rvert, \lvert 0_{\mathbf{2}} \rvert)$ is a path.
-3. It is a proposition, by $\tau$. An element of it gives no number. A map from it to $\mathbb{N}$ that reads off the divisor would send the equal points $\lvert w_7 \rvert$ and $\lvert w_{13} \rvert$ to $7$ and $13$.
+3. It is a proposition, by $\tau$. There is no such map. It would send the equal points $\lvert w_7 \rvert$ and $\lvert w_{13} \rvert$ to $7$ and $13$, and @prop:pths-nat-codes refutes $7 = 13$.
 :::
 
 ::: answer chk:trnc-n
 1. In step 1 the two functions agree by a judgement, and $\mathrm{refl}$ is a path between them. In step 2 induction into paths gives only a path at each point, that is, a homotopy. A path between the two functions needs function extensionality.
 2. $\lVert \mathbf{0} \rVert_{-2} \equiv \mathbf{1}$ by definition. The map $\mathbf{0} \to \mathbf{1}$ is not an equivalence: an inverse would send $\star$ to an element of $\mathbf{0}$.
-3. No. Each $\lVert \mathbf{1} \rVert_{-1}$ is contractible, so the sum is equivalent to $\mathbf{1} + \mathbf{1} \equiv \mathbf{2}$, and $0_{\mathbf{2}} \ne 1_{\mathbf{2}}$ by @prop:mltt-true-false.
+3. No. Each $\lVert \mathbf{1} \rVert_{-1}$ is contractible, so the sum is equivalent to $\mathbf{1} + \mathbf{1}$, and this to $\mathbf{2}$ by a case split. The type $\mathbf{2}$ is not a proposition, since $0_{\mathbf{2}} \ne 1_{\mathbf{2}}$ by @prop:mltt-true-false.
 :::
 
 ::: answer chk:trnc-paths
@@ -75,7 +75,7 @@ By @thm:pths-coproduct, used several times, a path type between two elements of 
 2. The map $g$ is not. Let $(a, p) : \mathrm{fib}_g(2)$. A case split on $a$ makes $p$ a path $0 = 2$ or $1 = 2$ in $\mathrm{Fin}(3)$, and each maps to $\mathbf{0}$. So there is a map $\mathrm{fib}_g(2) \to \mathbf{0}$, and @cor:trnc-recursion extends it to $\lVert \mathrm{fib}_g(2) \rVert \to \mathbf{0}$. An element of $\prod_b \lVert \mathrm{fib}_g(b) \rVert$ would give an element of $\mathbf{0}$ at $b = 2$.
 3. The comparison. Up to paths, $\mathrm{fib}_f(0)$ has one element $(0, \mathrm{refl})$ and $\mathrm{fib}_f(2)$ has one element $(2, \mathrm{refl})$. The fiber $\mathrm{fib}_f(1)$ has two, $(1, \mathrm{refl})$ and $(3, \mathrm{refl})$, and they differ, since $\mathrm{ap}_{\mathrm{pr}_1}$ would give $1 = 3$. A section $s$ of $\mathrm{fib}_f$ is fixed up to paths by $s(0)$, $s(1)$ and $s(2)$, by a case split on $\mathrm{Fin}(3)$ and function extensionality. So $\prod_b \mathrm{fib}_f(b)$ has two elements: the two sections of $f$. The type $\prod_b \lVert \mathrm{fib}_f(b) \rVert$ is a proposition by part 4 of @thm:ntyp-closure, so it has one element up to paths.
 
-The truncation forgets which of $1$ and $3$ goes to $1$. A surjection says that each fiber is merely inhabited, and it chooses no section.
+The truncation forgets which of the two points $1$ and $3$ a section picks over $1$. A surjection says that each fiber is merely inhabited, and it chooses no section.
 :::
 
 ::: solution exr:trnc-join-examples
@@ -147,7 +147,7 @@ For the last claim, let $g : S^1 \to \mathbf{1}$. It is $0$-connected, since $S^
 ::: solution exr:trnc-suspension-prop
 For $p : P$ let $e_p : \mathbf{1} \simeq P$ be the map $\star \mapsto p$. It is an equivalence, since both types are contractible.
 
-1. Codes. Define $\mathrm{code} : \Sigma P \to \mathcal{U}_i$ by the induction of @def:hits-pushout for the constant family $\mathcal{U}_i$, with $\mathrm{code}(\mathrm{N}) :\equiv \mathbf{1}$ and $\mathrm{code}(\mathrm{S}) :\equiv P$. Over $\mathrm{merid}(p)$ we need a path from the transport of $\mathbf{1}$ to $P$. Transport in a constant family is the identity up to a path, by based path induction, and we follow this path by $\mathrm{ua}(e_p)$.
+1. Codes. Define $\mathrm{code} : \Sigma P \to \mathcal{U}_i$ by the induction of @def:hits-pushout for the constant family $\mathcal{U}_i$, with $\mathrm{code}(\mathrm{N}) \equiv \mathbf{1}$ and $\mathrm{code}(\mathrm{S}) \equiv P$. Over $\mathrm{merid}(p)$ we need a path from the transport of $\mathbf{1}$ to $P$. Transport in a constant family is the identity up to a path, by based path induction, and we follow this path by $\mathrm{ua}(e_p)$.
 2. Each $\mathrm{code}(x)$ is a proposition. The family $x \mapsto \mathrm{isProp}(\mathrm{code}(x))$ is a family of propositions, by part 5 of @thm:ntyp-closure. Induction on $\Sigma P$ into it needs a value at $\mathrm{N}$ and at $\mathrm{S}$, since a path over $\mathrm{merid}(p)$ in a family of propositions always exists. Both $\mathbf{1}$ and $P$ are propositions.
 3. Encode. For $q : \mathrm{N} = x$ put $\mathrm{encode}_x(q) := \mathrm{transport}^{\mathrm{code}}(q, \star)$.
 4. Decode. Let $F(x) := (\mathrm{code}(x) \to (\mathrm{N} = x))$. Put $d_{\mathrm{N}}(c) := \mathrm{refl}_{\mathrm{N}}$ and $d_{\mathrm{S}}(v) := \mathrm{merid}(v)$. Over $\mathrm{merid}(p)$ we need $\mathrm{transport}^F(\mathrm{merid}(p), d_{\mathrm{N}}) = d_{\mathrm{S}}$. By @prop:pths-transport-functions the left side is $\lambda v.\, \mathrm{transport}^{\mathrm{N} = -}(\mathrm{merid}(p), \mathrm{refl}_{\mathrm{N}})$, since $d_{\mathrm{N}}$ is constant. By based path induction, $\mathrm{transport}^{\mathrm{N} = -}(r, \mathrm{refl}) = r$ for each path $r$ from $\mathrm{N}$. For $v : P$ we have $p = v$, since $P$ is a proposition, so $\mathrm{merid}(p) = \mathrm{merid}(v)$. Function extensionality gives the path. The induction gives $\mathrm{decode}_x : F(x)$ with $\mathrm{decode}_{\mathrm{N}} \equiv d_{\mathrm{N}}$.
@@ -155,7 +155,7 @@ For $p : P$ let $e_p : \mathbf{1} \simeq P$ be the map $\star \mapsto p$. It is 
 
 So $(\mathrm{N} = x) \simeq \mathrm{code}(x)$ for each $x$, by part 2 of @lem:eqvt-biinv-inverse. At $x \equiv \mathrm{S}$ this is $(\mathrm{N} = \mathrm{S}) \simeq P$.
 
-Now $\Sigma P$ is a set. The family $x \mapsto \prod_y \mathrm{isProp}(x = y)$ is a family of propositions, by parts 4 and 5 of @thm:ntyp-closure. So induction on $x$ reduces the claim to $x \equiv \mathrm{N}$ and $x \equiv \mathrm{S}$. For $\mathrm{N}$, each $\mathrm{N} = y$ is equivalent to the proposition $\mathrm{code}(y)$, so it is a proposition by part 2 of @thm:ntyp-closure. For $\mathrm{S}$, repeat the proof with $\mathrm{N}$ and $\mathrm{S}$ exchanged: use $\mathrm{code}'(\mathrm{N}) :\equiv P$, $\mathrm{code}'(\mathrm{S}) :\equiv \mathbf{1}$, the path $\mathrm{ua}(e_p)^{-1}$ over $\mathrm{merid}(p)$, and $\mathrm{merid}(v)^{-1}$ in place of $\mathrm{merid}(v)$. It gives $(\mathrm{S} = y) \simeq \mathrm{code}'(y)$. The proof uses the univalence axiom for $\mathcal{U}_i$.
+Now $\Sigma P$ is a set. The family $x \mapsto \prod_y \mathrm{isProp}(x = y)$ is a family of propositions, by parts 4 and 5 of @thm:ntyp-closure. So induction on $x$ reduces the claim to $x \equiv \mathrm{N}$ and $x \equiv \mathrm{S}$. For $\mathrm{N}$, each $\mathrm{N} = y$ is equivalent to the proposition $\mathrm{code}(y)$, so it is a proposition by part 2 of @thm:ntyp-closure. For $\mathrm{S}$, repeat the proof with $\mathrm{N}$ and $\mathrm{S}$ exchanged: use $\mathrm{code}'(\mathrm{N}) \equiv P$, $\mathrm{code}'(\mathrm{S}) \equiv \mathbf{1}$, the path $\mathrm{ua}(e_p)^{-1}$ over $\mathrm{merid}(p)$, and $\mathrm{merid}(v)^{-1}$ in place of $\mathrm{merid}(v)$. The new step is the path over $\mathrm{merid}(p)$ for decode. The transport of $v \mapsto \mathrm{merid}(v)^{-1}$ is a function on $\mathbf{1}$. It sends $c$ to $\mathrm{merid}(p')^{-1} \bullet \mathrm{merid}(p)$ for some $p' : P$. Since $p' = p$, this is equal to $\mathrm{refl}_{\mathrm{S}}$, the value of the decoding at $\mathrm{S}$. The proof gives $(\mathrm{S} = y) \simeq \mathrm{code}'(y)$. The proof uses the univalence axiom for $\mathcal{U}_i$.
 :::
 
 ::: solution exr:trnc-diaconescu
@@ -165,7 +165,7 @@ Assume $\mathrm{AC}_{i, i}$, and let $P : \mathcal{U}_i$ be a proposition. We pr
 2. The data. $X := \Sigma P$ is a set in $\mathcal{U}_i$, by @exr:trnc-suspension-prop. Put $Y(x) := \mathrm{fib}_f(x)$. Each $Y(x)$ is a set, by part 3 of @thm:ntyp-closure, since $\mathbf{2}$ and $\Sigma P$ are sets.
 3. $f$ is a surjection. The family $x \mapsto \lVert \mathrm{fib}_f(x) \rVert$ is a family of propositions. So induction on $\Sigma P$ needs only the values $\lvert (0_{\mathbf{2}}, \mathrm{refl}) \rvert$ at $\mathrm{N}$ and $\lvert (1_{\mathbf{2}}, \mathrm{refl}) \rvert$ at $\mathrm{S}$.
 4. Choice. $\mathrm{AC}_{i, i}$ gives an element of $\lVert \prod_x \mathrm{fib}_f(x) \rVert$. By step 1 and @cor:trnc-recursion we may assume a section $s : \prod_x \mathrm{fib}_f(x)$. Write $s(x) \equiv (g(x), w(x))$ with $w(x) : f(g(x)) = x$.
-5. Cases. Split on the values $g(\mathrm{N})$ and $g(\mathrm{S})$ in $\mathbf{2}$. If they are equal, then $w(\mathrm{N})^{-1} \bullet w(\mathrm{S})$ is a path $\mathrm{N} = \mathrm{S}$, and @exr:trnc-suspension-prop turns it into an element of $P$. If they differ, let $p : P$. Then $\mathrm{ap}_g(\mathrm{merid}(p)) : g(\mathrm{N}) = g(\mathrm{S})$ is a path $0_{\mathbf{2}} = 1_{\mathbf{2}}$ or $1_{\mathbf{2}} = 0_{\mathbf{2}}$, and @prop:mltt-true-false gives an element of $\mathbf{0}$. So we get $\neg P$.
+5. Cases. The type $\mathbf{2}$ has decidable equality, by @lem:ntyp-decidable-closure. So we have an element of $(g(\mathrm{N}) = g(\mathrm{S})) + \neg(g(\mathrm{N}) = g(\mathrm{S}))$. In the first case let $e : g(\mathrm{N}) = g(\mathrm{S})$. Then $w(\mathrm{N})^{-1} \bullet \mathrm{ap}_f(e) \bullet w(\mathrm{S})$ is a path $\mathrm{N} = \mathrm{S}$, and @exr:trnc-suspension-prop turns it into an element of $P$. In the second case let $m : \neg(g(\mathrm{N}) = g(\mathrm{S}))$. For $p : P$ we have $\mathrm{ap}_g(\mathrm{merid}(p)) : g(\mathrm{N}) = g(\mathrm{S})$, so $m(\mathrm{ap}_g(\mathrm{merid}(p))) : \mathbf{0}$. This gives $\neg P$.
 
 The proof uses the univalence axiom for $\mathcal{U}_i$, through @exr:trnc-suspension-prop, and function extensionality. The set $\Sigma P$ plays the part of the quotient of $\mathbf{2}$ that identifies $0_{\mathbf{2}}$ and $1_{\mathbf{2}}$ exactly when $P$ holds. F7 proves the same implication in the type theory of Lean (@thm:lkern-diaconescu). There choice is the axiom `Classical.choice`, which picks an element of any nonempty type, and the proof uses predicates on `Prop` in place of $\Sigma P$.
 :::

@@ -23209,6 +23209,6 @@ symbols:
     concept: connected-map
     volume: F11
   - latex: 'A / R'
-    meaning: 'the set quotient of A by R and the class of a'
+    meaning: 'the set quotient of A by R'
     concept: set-quotient-of-type
     volume: F11

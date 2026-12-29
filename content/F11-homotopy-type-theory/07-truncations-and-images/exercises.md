@@ -82,8 +82,6 @@ Count the maps $\mathrm{Fin}(3) \to \mathrm{Fin}(4)$ whose image has exactly $1$
 In Lean, the image of a function `f` is the set `Set.range f`. Prove that `f` factors as a surjection onto `Set.range f` followed by an injection into the codomain, and that `Set.range f` lies in every set through which `f` factors. Compare with @thm:trnc-image-factorization at $n = -1$ and with @exr:trnc-image-least.
 
 ```lean
-import Mathlib
-
 example {α β : Type} (f : α → β) :
     Function.Surjective (Set.rangeFactorization f) ∧
     Function.Injective (Subtype.val : Set.range f → β) ∧
