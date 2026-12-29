@@ -26,7 +26,7 @@ $$ \begin{aligned} \beta_{x_1} &:= \mathrm{lu}_{m_{x_1}}^{-1} \bullet \mathrm{ap
 
 @thm:freu-wedge-connectivity, với $A := B := X$ và bậc liên thông $n$ cho cả hai, bây giờ cho
 $$ e : \textstyle\prod_{x_1, x_2 : X} \mathrm{Code}_{\mathrm{S}}(\sigma(x_2) \bullet m_{x_1}) , \quad H_1 : \prod_{x_1} e(x_1, x_0) = f(x_1) , \quad H_2 : \prod_{x_2} e(x_0, x_2) = g(x_2) . $$
-Bậc $2n$ của các mã là bậc lớn nhất mà định lý dựng được $e$.
+Bậc $2n$ của các mã là bậc lớn nhất mà tại đó định lý dựng được $e$.
 
 ## Họ mã
 
@@ -58,7 +58,7 @@ Các hàm tạo điểm tính được theo phán đoán, nên $\mathrm{Code}(\m
 Về các tiên đề: Bước 4 dùng tính đơn trị cho $\mathcal{U}_i$ trong $\mathrm{ua}$, và tính ngoại diên của hàm cho $\mathcal{U}_{i+1}$ trong @lem:hits-over-functions. Các Bước 2 và 3 cùng lát cắt $e$ dùng các tiên đề đơn trị cho $\mathcal{U}_i$ và $\mathcal{U}_{i+1}$ và tính ngoại diên của hàm cho $\mathcal{U}_i$, thông qua các kết quả được dẫn.
 :::
 
-Hai cạnh của $e$ có hai nhiệm vụ khác nhau. Cạnh $g$ cùng với $H_2$ làm cho $E_{x_0, u}$ là một tương đương. Cạnh $f$ cùng với $H_1$ được dùng trong @sec:freu-proof, để tính một phép vận chuyển. Đường tại góc của hình vuông không được dùng đến.
+Hai cạnh của $e$ có hai nhiệm vụ khác nhau. Cạnh $g$ cùng với $H_2$ làm cho $E_{x_0, u}$ là một tương đương. Cạnh $f$ cùng với $H_1$ được dùng trong @sec:freu-proof, để tính một phép vận chuyển. Đường tại góc của hình vuông hoàn toàn không được dùng đến.
 
 ::: check chk:freu-codes
 

@@ -69,7 +69,7 @@ Chương trình trong `examples/F11/stable` chứa các nhóm của @fig:freu-ta
 :::
 
 ::: exercise exr:freu-lean-ranges {level=2 lean=true}
-Chứng minh phần số học của các miền trong Lean: $n \le 2n - 2$ với $n \ge 2$, và thân $s$ nằm trong miền ổn định từ $n = s + 2$ trở đi. Phép trừ trên $\mathbb{N}$ trong Lean bị chặn dưới tại $0$.
+Chứng minh phần số học của các miền trong Lean: $n \le 2n - 2$ với $n \ge 2$, và thân $s$ nằm trong miền ổn định từ $n = s + 2$ trở đi. Phép trừ trên $\mathbb{N}$ trong Lean bị cắt cụt tại $0$.
 
 ```lean
 import Mathlib.Data.Nat.Notation

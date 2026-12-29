@@ -13,7 +13,7 @@ Với một kiểu có điểm gốc $Y$ và $k \ge 0$, ta có $\Omega^k(\Omega 
 ::: corollary cor:freu-suspension-groups (Các nhóm đồng luân của một phép treo) {lean="none: Lean has no higher inductive types and no homotopy groups of types, so this statement has no counterpart there"}
 Cho $(X, x_0)$ là một kiểu có điểm gốc trong $\mathcal{U}_i$ và là $n$-liên thông, với $n \ge 0$. Với $k \ge 0$, cho
 $$ \pi_k(\sigma) : \pi_k(X) \to \pi_k(\Omega \Sigma X) \equiv \pi_{k+1}(\Sigma X) $$
-là ánh xạ của ánh xạ bảo toàn điểm gốc $(\sigma, \sigma_0)$.
+là ánh xạ cảm sinh bởi ánh xạ bảo toàn điểm gốc $(\sigma, \sigma_0)$.
 
 1. Với $0 \le k \le 2n$, ánh xạ $\pi_k(\sigma)$ là một song ánh, và với $1 \le k \le 2n$, nó là một đẳng cấu nhóm.
 2. Đồng cấu $\pi_{2n+1}(\sigma)$ là toàn ánh.
@@ -27,7 +27,7 @@ Theo @thm:freu-freudenthal, ánh xạ bảo toàn điểm gốc $(\sigma, \sigma
 
 Hãy kiểm tra trường hợp $n = 0$. Khi đó phần 1 chỉ nói rằng $\pi_0(\sigma) : \lVert X \rVert_0 \to \pi_1(\Sigma X)$ là một song ánh. Cả hai bên đều co rút được: bên thứ nhất vì $X$ là $0$-liên thông, bên thứ hai vì $\Sigma X$ là $1$-liên thông theo phần 1 của @cor:trnc-spheres và phần 2 của @prop:scir-vanishing. Phần 2 nói rằng $\pi_1(X) \to \pi_2(\Sigma X)$ là toàn ánh, như trong @ex:freu-circle.
 
-Với $n = 1$, hệ quả cho các đẳng cấu $\pi_1(X) \cong \pi_2(\Sigma X)$ và $\pi_2(X) \cong \pi_3(\Sigma X)$, và một toàn ánh $\pi_3(X) \to \pi_4(\Sigma X)$. Đẳng cấu thứ nhất là giữa các nhóm tầm thường. Với $X := S^2$, toàn ánh đó là $\pi_3(S^2) \to \pi_4(S^3)$, và @exr:freu-pi4-cyclic dùng nó.
+Với $n = 1$, hệ quả cho các đẳng cấu $\pi_1(X) \cong \pi_2(\Sigma X)$ và $\pi_2(X) \cong \pi_3(\Sigma X)$, và một toàn ánh $\pi_3(X) \to \pi_4(\Sigma X)$. Đẳng cấu thứ nhất là đẳng cấu giữa hai nhóm tầm thường. Với $X := S^2$, toàn ánh đó là $\pi_3(S^2) \to \pi_4(S^3)$, và @exr:freu-pi4-cyclic dùng nó.
 
 ::: check chk:freu-suspension
 

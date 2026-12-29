@@ -9,7 +9,7 @@ reviewed_by: ""
 Phép treo của một kiểu có điểm gốc $X$ có một vòng cho mỗi điểm của $X$. Vòng này xuất phát từ cực bắc, đi xuống dọc theo kinh tuyến của điểm đó, rồi đi ngược lên dọc theo kinh tuyến của điểm gốc. Định lý Freudenthal nói rằng ánh xạ $X \to \Omega \Sigma X$ này gần như là một tương đương khi $X$ có tính liên thông cao. Nếu $X$ là $n$-liên thông thì ánh xạ này là $2n$-liên thông, nên nó giữ nguyên các nhóm đồng luân cho tới khoảng gấp đôi bậc liên thông. Với các mặt cầu, điều này cho $\pi_k(S^n) \cong \pi_{k+1}(S^{n+1})$ với $k \le 2n - 2$, và do đó $\pi_n(S^n) \cong \mathbb{Z}$ với mọi $n \ge 1$. @fig:freu-table cho thấy quy luật trong các nhóm đã biết mà định lý này giải thích.
 
 ::: figure fig:freu-table {fig=f11-freu-table width=0.85}
-Các nhóm $\pi_k(S^n)$ với $1 \le k \le 8$ và $1 \le n \le 6$. Phía dưới đường chéo $k = n$, mọi nhóm đều là $0$. Mỗi dải chéo chứa một thân $k - n$. Các ô được tô màu thỏa mãn $k \le 2n - 2$. Tại các ô ấy, nhóm đẳng cấu với nhóm tiếp theo ở phía dưới trên cùng dải, khi bảng có nhóm đó.
+Các nhóm $\pi_k(S^n)$ với $1 \le k \le 8$ và $1 \le n \le 6$. Phía dưới đường chéo $k = n$, mọi nhóm đều là $0$. Mỗi dải chéo ứng với một thân, tức là các nhóm có cùng hiệu $k - n$. Các ô được tô màu thỏa mãn $k \le 2n - 2$. Tại các ô ấy, nhóm đẳng cấu với nhóm tiếp theo khi đi xuống dọc theo dải, nếu bảng có nhóm đó.
 :::
 
 ## Mục tiêu

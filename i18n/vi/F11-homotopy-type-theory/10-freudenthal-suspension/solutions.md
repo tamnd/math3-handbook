@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F11-homotopy-type-theory/10-freudenthal-suspension/solutions.md
-source_hash: "bb0fade6"
+source_hash: "716d19c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 1. Nhóm $\mathbb{Z}$ tại mỗi ô, tức là $\pi_n(S^n) \cong \mathbb{Z}$ với $1 \le n \le 6$.
 2. Từ $n = 2$ trở đi: dải này chứa $0$, rồi $\mathbb{Z}/2$ tại mỗi ô về sau. Quy luật chỉ bảo đảm điều đó từ $n = s + 2 = 4$ trở đi.
-3. Không. Ở đây $k = 7$ và $2n - 2 = 6$. Nhóm này là $\mathbb{Z} \times \mathbb{Z}/12$, và nhóm tiếp theo ở phía dưới trên cùng dải, $\pi_8(S^5) \cong \mathbb{Z}/24$, thì khác.
+3. Không. Ở đây $k = 7$ và $2n - 2 = 6$. Nhóm này là $\mathbb{Z} \times \mathbb{Z}/12$, và nhóm tiếp theo khi đi xuống dọc theo dải, $\pi_8(S^5) \cong \mathbb{Z}/24$, thì khác.
 :::
 
 ::: answer chk:freu-statement
@@ -111,7 +111,7 @@ Bước 1. Ta chỉ ra rằng $T_0 := \lVert \Sigma X \rVert_0$ co rút được
 
 Bước 2. Theo @thm:freu-freudenthal và @lem:trnc-connected-lower, $\sigma$ là $n$-liên thông. Theo @cor:trnc-connected-truncation, $\lVert X \rVert_n \simeq \lVert \Omega \Sigma X \rVert_n$. Vế trái co rút được, nên $\Omega \Sigma X$ là $n$-liên thông.
 
-Bước 3. Đặt $T := \lVert \Sigma X \rVert_{n+1}$ và $t_0 := \lvert \mathrm{N} \rvert_{n+1}$. Theo @cor:trnc-loops với $k = 1$, $(t_0 = t_0) \simeq \lVert \Omega \Sigma X \rVert_n$, và kiểu này co rút được theo Bước 2. Cho $t : T$. Tính co rút được là một mệnh đề, nên để chỉ ra rằng $t_0 = t$ co rút được, ta có thể dùng một đường $t_0 = t$ chỉ tồn tại thuần túy. Có một đường như vậy: theo @lem:trnc-twice, $\lVert T \rVert_0 \simeq T_0$ co rút được, và @thm:trnc-paths biến $\lvert t_0 \rvert_0 = \lvert t \rvert_0$ thành $\lVert t_0 = t \rVert_{-1}$. Quy nạp đường trên đường đó đưa khẳng định về $t \equiv t_0$, là điều ta đã có. Vậy $T$ co rút được với tâm $t_0$, và $\Sigma X$ là $(n + 1)$-liên thông.
+Bước 3. Đặt $T := \lVert \Sigma X \rVert_{n+1}$ và $t_0 := \lvert \mathrm{N} \rvert_{n+1}$. Theo @cor:trnc-loops với $k = 1$, $(t_0 = t_0) \simeq \lVert \Omega \Sigma X \rVert_n$, và kiểu này co rút được theo Bước 2. Cho $t : T$. Tính co rút được là một mệnh đề, nên để chỉ ra rằng $t_0 = t$ co rút được, ta có thể dùng một đường $t_0 = t$ chỉ tồn tại thuần túy. Một đường như vậy tồn tại thuần túy: theo @lem:trnc-twice, $\lVert T \rVert_0 \simeq T_0$ co rút được, và @thm:trnc-paths biến $\lvert t_0 \rvert_0 = \lvert t \rvert_0$ thành $\lVert t_0 = t \rVert_{-1}$. Quy nạp đường trên đường đó đưa khẳng định về trường hợp $t \equiv t_0$, mà ta đã có. Vậy $T$ co rút được với tâm $t_0$, và $\Sigma X$ là $(n + 1)$-liên thông.
 :::
 
 ::: solution exr:freu-false-bound
@@ -151,7 +151,7 @@ Giả thiết $n \ge 0$ không được thỏa mãn: $\lVert \mathbf{2} \rVert_0
 :::
 
 ::: solution exr:freu-extension-level
-Bước 2 của chứng minh của @thm:freu-wedge-connectivity, bây giờ với $k := n + m + r$, làm cho $\mathrm{ev}_a$ là một ánh xạ $(n + r - 1)$-chặt cụt. Vậy mỗi $Q(a)$ là một $(n + r - 1)$-kiểu, tức là một $((n - 1) + r)$-kiểu. Ánh xạ $\hat a_0 : \mathbf{1} \to A$ là $(n - 1)$-liên thông. Theo phần 1 của @lem:trnc-precompose với $k := (n - 1) + r$, ánh xạ $\mathrm{pre}_{\hat a_0} : \prod_{a} Q(a) \to (\mathbf{1} \to Q(a_0))$ là $(r - 2)$-chặt cụt. Kiểu các mở rộng tương đương với thớ của nó trên ánh xạ hằng nhận giá trị $(g, p^{-1})$, theo tính ngoại diên của hàm trên $\mathbf{1} \to Q(a_0)$. Vậy kiểu đó là một $(r - 2)$-kiểu.
+Bước 2 của chứng minh của @thm:freu-wedge-connectivity, bây giờ với $k := n + m + r$, làm cho $\mathrm{ev}_a$ là một ánh xạ $(n + r - 1)$-chặt cụt. Vậy mỗi $Q(a)$ là một $(n + r - 1)$-kiểu, tức là một $((n - 1) + r)$-kiểu. Ánh xạ $\hat a_0 : \mathbf{1} \to A$ là $(n - 1)$-liên thông. Theo phần 1 của @lem:trnc-precompose với $k := (n - 1) + r$, ánh xạ $\mathrm{pre}_{\hat a_0} : \prod_{a} Q(a) \to (\mathbf{1} \to Q(a_0))$ là $(r - 2)$-chặt cụt. Kiểu các mở rộng tương đương với thớ của ánh xạ này trên ánh xạ hằng nhận giá trị $(g, p^{-1})$, theo tính ngoại diên của hàm trên $\mathbf{1} \to Q(a_0)$. Vậy kiểu đó là một $(r - 2)$-kiểu.
 
 Với $r = 0$, nó là một $(-2)$-kiểu, nên co rút được. Với $r = 1$, nó là một $(-1)$-kiểu, tức là một mệnh đề.
 
@@ -182,7 +182,7 @@ func StablePlaces() (places []Place, agree bool) {
 :::
 
 ::: solution exr:freu-lean-ranges
-Cả hai khẳng định là số học tuyến tính trên $\mathbb{N}$, với phép trừ bị chặn dưới, và `omega` chứng minh chúng.
+Cả hai khẳng định là số học tuyến tính trên $\mathbb{N}$, với phép trừ cắt cụt, và `omega` chứng minh chúng.
 
 ```lean
 import Mathlib.Data.Nat.Notation

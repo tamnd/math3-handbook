@@ -18,7 +18,7 @@ Bảng cũng cho thấy cận này là chính xác. Trên các thân $s = 1$ và
 
 ## Định lý cổ điển
 
-Freudenthal chứng minh định lý cho các mặt cầu vào năm 1938, như một định lý về các ánh xạ giữa các mặt cầu [@freudenthal1938]. Theo dạng của [@hatcher2002, Section 4.2], định lý nói như sau. Cho $X$ là một phức CW $(n-1)$-liên thông. Khi đó ánh xạ treo $\pi_i(X) \to \pi_{i+1}(\Sigma X)$ là một đẳng cấu với $i < 2n - 1$ và là một toàn ánh với $i = 2n - 1$. Với $n$ thay cho $n - 1$, đây là miền của @cor:freu-suspension-groups.
+Freudenthal chứng minh định lý cho các mặt cầu vào năm 1938, dưới dạng một định lý về các ánh xạ giữa các mặt cầu [@freudenthal1938]. Ở dạng trong [@hatcher2002, Section 4.2], định lý nói như sau. Cho $X$ là một phức CW $(n-1)$-liên thông. Khi đó ánh xạ treo $\pi_i(X) \to \pi_{i+1}(\Sigma X)$ là một đẳng cấu với $i < 2n - 1$ và là một toàn ánh với $i = 2n - 1$. Với $n$ thay cho $n - 1$, đây là miền của @cor:freu-suspension-groups.
 
 Các sách cổ điển đếm bậc liên thông của một ánh xạ cao hơn một so với cuốn sách này. Một ánh xạ giữa các không gian cho các đẳng cấu trên $\pi_i$ với $i < N$ và một toàn ánh với $i = N$ được gọi là $N$-liên thông ở đó, và nó là $(N - 1)$-liên thông ở đây. Vậy theo cách đánh số cổ điển, $\sigma$ của một không gian $n$-liên thông là $(2n + 1)$-liên thông, như bảng sau @def:trnc-connected ghi lại. Tính liên thông của các kiểu và của các không gian có cùng chỉ số.
 
