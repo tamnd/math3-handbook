@@ -80,6 +80,31 @@ and by @eq:mixv-first-intrinsic the mean width is $w(P) = V_1(P)/2 = 0.9123$. Th
 :::
 
 ```go file=examples/G26/mixed/mixed.go region=meanwidth
+// MeanWidth returns the mean width (1/(4 pi)) * integral of h(u) + h(-u)
+// over the unit sphere, for the polytope with the given corners in space.
+// The rule uses k layers of equal area in z = cos(theta) and 2k angles phi.
+func MeanWidth(corners [][3]float64, k int) float64 {
+    h := func(u [3]float64) float64 {
+        m := math.Inf(-1)
+        for _, c := range corners {
+            m = math.Max(m, c[0]*u[0]+c[1]*u[1]+c[2]*u[2])
+        }
+        return m
+    }
+    sum := 0.0
+    for i := 0; i < k; i++ {
+        z := -1 + (float64(i)+0.5)*2/float64(k)
+        r := math.Sqrt(1 - z*z)
+        for j := 0; j < 2*k; j++ {
+            phi := (float64(j) + 0.5) * math.Pi / float64(k)
+            u := [3]float64{r * math.Cos(phi), r * math.Sin(phi), z}
+            v := [3]float64{-u[0], -u[1], -u[2]}
+            sum += h(u) + h(v)
+        }
+    }
+    // Each point carries the area 4 pi / (2 k^2), and the mean divides by 4 pi.
+    return sum / (2 * float64(k) * float64(k))
+}
 ```
 
 At the volume $1$ the regular tetrahedron has $V_1 = 3.7214$, the cube has $V_1 = 3$, and the ball has $V_1 = 4r = 2.4814$ with $r = (3/(4\pi))^{1/3}$. Urysohn's inequality in Section 8.5 says that among all convex bodies of a given volume the ball has the smallest mean width.

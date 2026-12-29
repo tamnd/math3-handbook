@@ -74,7 +74,7 @@ $$ M_j(K) = \frac{1}{c_{n-1,j}} \cdot \frac{(n - j) \kappa_{n-1} \kappa_{n-j}}{n
 Finally $c_{n-1,j} \cdot \frac{n \kappa_n \kappa_{n-1-j}}{(n - j) \kappa_{n-1} \kappa_{n-j}} = \binom{n-1}{j} \frac{n}{n - j} \cdot \frac{\kappa_n}{\kappa_j \kappa_{n-j}} = c_{n,j}$.
 :::
 
-The proof shows why two random steps give the invariant mean: a random hyperplane $(g e_n)^\perp$, and then a random subspace $ghE_0$ of dimension $j$ in it, is the same as one random $g$, because $\nu$ is also a right Haar measure.
+The proof shows why two random steps give the invariant mean. Take a random hyperplane $(g e_n)^\perp$, and then a random subspace $ghE_0$ of dimension $j$ in it. Since $\nu$ is also a right Haar measure, this is the same as one random $g$.
 
 ::: check chk:mixv-projections
 

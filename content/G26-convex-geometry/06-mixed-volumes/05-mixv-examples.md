@@ -37,7 +37,7 @@ The zonotope $[0, (1, 0)] + [0, (0, 1)] + [0, (1, 1)]$, a hexagon of area $3$, c
 
 ## Mixed cells of two polygons
 
-Let $P$ and $Q$ be polygons with interior points in the plane. A **mixed subdivision** of $P + Q$ is a cover of $P + Q$ by one translate of $P$, one translate of $Q$ and parallelograms $e + f$, where $e$ is an edge of $P$ and $f$ is an edge of $Q$, such that two of the pieces meet only in boundary points. The parallelograms are the mixed cells. The boundaries are null sets, so @eq:mixv-binomial gives
+Let $P$ and $Q$ be polygons with interior points in the plane. A **mixed subdivision** of $P + Q$ is a cover of $P + Q$ by one translate of $P$, one translate of $Q$ and parallelograms $e + f$, with an edge $e$ of $P$ and an edge $f$ of $Q$. Two of the pieces may meet only in boundary points. The parallelograms are the mixed cells. The boundaries are null sets, so @eq:mixv-binomial gives
 $$ \operatorname{vol}(P) + 2V(P, Q) + \operatorname{vol}(Q) = \operatorname{vol}(P + Q) = \operatorname{vol}(P) + \operatorname{vol}(Q) + \sum \operatorname{vol}(e + f) , $$
 and $2V(P, Q)$ is the total area of the mixed cells. The same holds when $P$ is a segment: its translate is then a piece of area $0$.
 

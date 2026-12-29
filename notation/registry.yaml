@@ -2933,6 +2933,8 @@ symbols:
         meaning: 'the confluent function of Tricomi, as U(a, c, z)'
       - scope: F13/05-provably-total
         meaning: 'the output of the run with the code s, as U(s)'
+      - scope: G26/06-mixed-volumes
+        meaning: 'the set of the outer unit normals of the facets of a polytope P, as U(P)'
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -2982,6 +2984,8 @@ symbols:
         meaning: 'the length of a wire from the ground up to the height y, as S(y)'
       - scope: F8/08-omitting-types
         meaning: the Stirling number of the second kind, as S(n, k)
+      - scope: G26/06-mixed-volumes
+        meaning: 'the mixed area measure of n - 1 convex bodies, as S(K_1, ..., K_{n-1}, .), and the surface area of a convex body K, as S(K) = nW_1(K)'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -3785,6 +3789,8 @@ symbols:
         meaning: 'the generating function of a small map, as V(x'', y)'
       - scope: P6/10-stochastic-control
         meaning: 'the value of a stopping problem, as V(x)'
+      - scope: G26/06-mixed-volumes
+        meaning: 'the mixed volume of n convex bodies, as V(K_1, ..., K_n), and the mixed volume with j copies of K and n - j copies of L, as V(K[j], L[n - j])'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -8263,6 +8269,8 @@ symbols:
         meaning: 'the strongly minimal set \varphi(\mathfrak{M}, a'') in the model \mathfrak{M}, as D(\mathfrak{M}, a'')'
       - scope: G26/05-brunn-minkowski
         meaning: 'the first variation of the volume of a convex body K in the direction of L, as D(K, L)'
+      - scope: G26/06-mixed-volumes
+        meaning: 'the mixed discriminant of k linear maps, as D(A_1, ..., A_k)'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -10037,6 +10045,8 @@ symbols:
     local:
       - scope: G26/05-brunn-minkowski
         meaning: the volume of the unit ball B of R^n
+      - scope: G26/06-mixed-volumes
+        meaning: 'the volume of the unit ball B of R^n'
   - latex: '\underline{\dim}_B .'
     meaning: the lower box-counting dimension of a bounded set
     concept: upper-box-counting-dimension

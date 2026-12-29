@@ -1,0 +1,11 @@
+key: mondal2021
+type: book
+authors: [Pinaki Mondal]
+title: "How Many Zeroes? Counting Solutions of Systems of Polynomials via Toric Geometry at Infinity"
+publisher: Springer
+series: CMS/CAIMS Books in Mathematics
+year: 2021
+doi: 10.1007/978-3-030-75174-6
+url: https://arxiv.org/abs/1806.05346
+open: true
+note: The DOI is that of the book. The URL is the open draft, arXiv:1806.05346v5 of 5 November 2021, and the numbers of theorems refer to it. Theorem VII.2 gives the mixed volume MV with MV(P, ..., P) = n! vol(P). Theorem VII.5, Bernstein's theorem, bounds the isolated zeros on the torus by MV of the Newton polytopes and gives equality for generic coefficients. The preface names Kushnirenko, Bernstein and Khovanskii as the pioneers of the 1970s, and the book proves the theorems over every algebraically closed field.
