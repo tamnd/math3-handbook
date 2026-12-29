@@ -1962,7 +1962,7 @@ volumes:
     slug: boolean-functions
     shelf: D
     level: graduate
-    budget: 350
+    budget: 366
     prerequisites: [D4]
     msc: ["06E", "68Q", "60C"]
     status: writing

@@ -1,0 +1,12 @@
+key: khot2019
+type: incollection
+authors: [Subhash Khot]
+title: On the proof of the 2-to-2 games conjecture
+booktitle: Current Developments in Mathematics 2019
+publisher: International Press
+year: 2019
+pages: 43-94
+doi: 10.4310/CDM.2019.v2019.n1.a2
+url: https://cs.nyu.edu/~khot/PCP-Spring-20/2-to-2-Exposition.pdf
+open: true
+note: A survey of the proof of the 2-to-2 games theorem and of the expansion of the Grassmann graph. Theorem 4.6 is the expansion theorem; the introduction states the theorem and its form for unique games.

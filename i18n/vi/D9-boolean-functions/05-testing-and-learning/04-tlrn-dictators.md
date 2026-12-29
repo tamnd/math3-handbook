@@ -89,7 +89,7 @@ Phần 2. Vì $\chi_S(-x) = (-1)^{\lvert S \rvert} \chi_S(x)$, một hàm lẻ $
 
 $$ 2\varepsilon \le \sum_S \rho^{\lvert S \rvert} \hat{f}(S) \cdot \hat{f}(S)^2 \le M \sum_S \hat{f}(S)^2 = M . $$
 
-Lấy $S$ có $\rho^{\lvert S \rvert} \hat{f}(S) = M \ge 2\varepsilon > 0$. Khi đó $\hat{f}(S) \ne 0$, nên $\lvert S \rvert$ là số lẻ. Vì $\rho^{\lvert S \rvert} \le 1$, ta có $\hat{f}(S) \ge 2\varepsilon$. Vì $\hat{f}(S) \le 1$, ta có $\rho^{\lvert S \rvert} \ge 2\varepsilon$. Lấy logarit: $\lvert S \rvert \ln \rho \ge \ln(2\varepsilon)$, rồi chia cho $\ln \rho < 0$.
+Lấy $S$ có $\rho^{\lvert S \rvert} \hat{f}(S) = M \ge 2\varepsilon > 0$. Khi đó $\hat{f}(S) \ne 0$, nên $\lvert S \rvert$ là số lẻ. Vì $\rho^{\lvert S \rvert} \le 1$, ta có $\hat{f}(S) \ge 2\varepsilon$. Vì $\hat{f}(S) \le 1$, ta có $\rho^{\lvert S \rvert} \ge 2\varepsilon$. Lấy lôgarit: $\lvert S \rvert \ln \rho \ge \ln(2\varepsilon)$, rồi chia cho $\ln \rho < 0$.
 :::
 
 Với $\rho = 0.9$, một hàm độc tài qua phép thử với xác suất $\frac{1}{2} + \frac{0.9}{2} = \frac{19}{20}$, và chương trình xác nhận giá trị này. Một hàm chẵn lẻ của $21$ bit qua phép thử với xác suất $\frac{1}{2} + \frac{1}{2} \cdot 0.9^{21} = 0.5547$, gần như một lần tung đồng xu cân đối. Với $\varepsilon = 0.05$ và $\rho = 0.9$, cận cho $\lvert S \rvert$ là $21.854$, nên $\lvert S \rvert \le 21$.
