@@ -20,14 +20,16 @@ func Numbers(a, b int64) (quotients []int64, gcd int64, err error) {
 	if a < b {
 		a, b = b, a
 	}
+	// region numbers
 	for {
-		quotients = append(quotients, a/b)
-		r := a % b
+		quotients = append(quotients, a/b) // how often b fits into a
+		r := a % b                         // what is left of a
 		if r == 0 {
-			return quotients, b, nil
+			return quotients, b, nil // b measures a: the last remainder is the common measure
 		}
-		a, b = b, r
+		a, b = b, r // go on with the less number and the remainder
 	}
+	// endregion
 }
 
 // Quadratic is the real number (P + Q*sqrt(N))/R. N is at least 2 and not a square, and R is not zero.

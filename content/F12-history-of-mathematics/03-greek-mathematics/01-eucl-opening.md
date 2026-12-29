@@ -10,7 +10,7 @@ Heath dates the discovery to the school of Pythagoras. He gives the proof that A
 
 Suppose that $u$ measures both, with $d = mu$ and $s = nu$ for whole numbers $m$ and $n$. Then $m^2u^2 = 2n^2u^2$, so $m^2 = 2n^2$. If $m$ and $n$ are both even, then $2u$ is also a common measure, with the numbers $m/2$ and $n/2$. The number $n$ cannot be halved forever, so we can choose $u$ with $m$ and $n$ not both even. Now $m^2 = 2n^2$ is even, so $m$ is even, and $n$ is odd. Write $m = 2k$. Then $4k^2 = 2n^2$, so $n^2 = 2k^2$, and $n$ is even. So $n$ is both odd and even, which is impossible.
 
-This is the proof of @thm:no-rational-square-two in F1, with lengths in place of fractions. No source tells us how the fact was first found, and we do not know whether this proof is the oldest. @sec:eucl-incommensurable gives a second proof, which works with the figure and uses no numbers at all.
+This is the proof of @thm:no-rational-square-two in F1, with lengths in place of fractions. No source tells us how the fact was first found, and we do not know whether this proof is the oldest. @sec:eucl-incommensurable gives a second proof, which works with the figure and needs no odd and even.
 
 ## What "measure" meant
 
