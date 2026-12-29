@@ -2470,6 +2470,8 @@ symbols:
     concept: euler-phi
     volume: F1
     local:
+      - scope: D15/02-balls-into-bins
+        meaning: 'the exponent (1 + \delta)\ln(1 + \delta) - \delta of the Chernoff bound, as \varphi(\delta)'
       - scope: P1
         meaning: the standard normal density, e^(-x^2/2) divided by the square root of 2 pi
       - scope: S22
@@ -7197,6 +7199,8 @@ symbols:
     concept: hartogs-number
     volume: F3
     local:
+      - scope: D15/02-balls-into-bins
+        meaning: 'the height of the ball t, the load of its bin just after it is placed, as h(t)'
       - scope: D9/03-degree-and-sensitivity
         meaning: 'the least largest degree of an induced subgraph of Q_n on 2^{n-1} + 1 vertices, as h(n)'
       - scope: F13/11-predicativity
@@ -7601,6 +7605,8 @@ symbols:
     concept: wy-representation
     volume: C3
     local:
+      - scope: D15/02-balls-into-bins
+        meaning: 'the number of balls until no bin is empty'
       - scope: P5/05-source-coding
         meaning: 'the sum of all counts of a model'
       - scope: T4/04-mordell
@@ -13251,6 +13257,8 @@ symbols:
     concept: standardized-data
     volume: C5
     local:
+      - scope: D15/02-balls-into-bins
+        meaning: 'the number of empty bins'
       - scope: C8/02-lagrangian-mechanics
         meaning: the vector field on TQ whose integral curves are the lifts of the motions
       - scope: C8/05-symmetry-noether
@@ -22000,3 +22008,16 @@ symbols:
     meaning: 'the one-sided directional derivative of a convex function f at x along d, as f''(x; d)'
     concept: directional-derivative
     volume: C17
+  # D15 Randomized Algorithms, Chapter 2
+  - latex: 'X_j'
+    meaning: the load of the bin j
+    concept: balls-into-bins
+    volume: D15
+  - latex: '\nu_i(t)'
+    meaning: the number of bins with load at least i after t balls
+    concept: layered-induction
+    volume: D15
+  - latex: '\beta_i'
+    meaning: the bound of the layer i on \nu_i
+    concept: layered-induction
+    volume: D15

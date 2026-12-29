@@ -7478,3 +7478,51 @@
     vi: [các hàm ngưỡng tuyến tính, nửa không gian, các nửa không gian]
   home: D9/04-noise-stability/07-nstb-peres
   prerequisites: [boolean-cube, noise-sensitivity]
+# D15 Randomized Algorithms, Chapter 2
+- id: balls-into-bins
+  term:
+    en: balls into bins
+    vi: mô hình bỏ bi vào hộp
+  home: D15/02-balls-into-bins/01-bins-opening
+  prerequisites: [binomial-distribution, hash-table]
+- id: maximum-load
+  term:
+    en: maximum load
+    vi: tải lớn nhất
+  forms:
+    en: [maximum loads]
+  home: D15/02-balls-into-bins/01-bins-opening
+  prerequisites: [balls-into-bins]
+- id: multiplicative-chernoff-bound
+  term:
+    en: multiplicative Chernoff bound
+    vi: cận Chernoff dạng nhân
+  forms:
+    en: [multiplicative Chernoff bounds]
+    vi: [các cận Chernoff dạng nhân]
+  home: D15/02-balls-into-bins/02-bins-chernoff
+  prerequisites: [moment-generating-function, binomial-distribution]
+- id: median-trick
+  term:
+    en: median trick
+    vi: mẹo trung vị
+  home: D15/02-balls-into-bins/03-bins-median
+  prerequisites: [median, randomized-algorithm]
+- id: poisson-approximation-balls
+  term:
+    en: Poisson approximation for balls and bins
+    vi: xấp xỉ Poisson cho bi và hộp
+  home: D15/02-balls-into-bins/05-bins-poisson
+  prerequisites: [balls-into-bins, poisson-distribution]
+- id: power-of-two-choices
+  term:
+    en: power of two choices
+    vi: sức mạnh của hai lựa chọn
+  home: D15/02-balls-into-bins/07-bins-two-choices
+  prerequisites: [balls-into-bins, maximum-load]
+- id: layered-induction
+  term:
+    en: layered induction
+    vi: quy nạp theo tầng
+  home: D15/02-balls-into-bins/07-bins-two-choices
+  prerequisites: [power-of-two-choices, multiplicative-chernoff-bound]

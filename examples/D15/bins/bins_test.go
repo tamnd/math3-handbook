@@ -338,3 +338,57 @@ func TestCompute(t *testing.T) {
 		}
 	}
 }
+
+// Numbers of the text that need no exact tails: the mean count of empty bins for 1000 balls, the least c
+// with (e/(1 + delta))-type bound at most 2^-R for R >= c mu (an exercise), the means n e^-1/k! of the
+// Poisson model for 1000 bins, and the growth rates phi_d of Section 2.8.
+func TestExtras(t *testing.T) {
+	near(t, "EZ 1000", EmptyMean(1000, 1000), 367.695, 5e-4)
+	near(t, "2e^-8", 2*math.Exp(-8), 0.000670925, 5e-10)
+	near(t, "n/e 20", 20/math.E, 7.357589, 5e-7)
+	// the bound exp(-mu phi(c - 1)) of thm:bins-chernoff is at most 2^-(c mu) exactly when
+	// c ln(c/2) - c + 1 >= 0, that is c >= 4.31107
+	g := func(c float64) float64 { return c*math.Log(c/2) - c + 1 }
+	lo, hi := 3.0, 2*math.E
+	for range 100 {
+		if mid := (lo + hi) / 2; g(mid) < 0 {
+			lo = mid
+		} else {
+			hi = mid
+		}
+	}
+	near(t, "least c", lo, 4.31107, 5e-6)
+	near(t, "g(2e)", g(2*math.E), 1, 1e-12)
+	for k, w := range []float64{367.879, 367.879, 183.940, 61.313, 15.328, 3.066} {
+		near(t, fmt.Sprintf("n e^-1/%d!", k), 1000*math.Exp(-1)/math.Gamma(float64(k+1)), w, 5e-4)
+	}
+	// phi_d is the root in (1, 2) of x^d = 1 + x + ... + x^(d-1)
+	for _, c := range []struct {
+		d           int
+		phi, dlnphi float64
+	}{{2, 1.618034, 0.962424}, {3, 1.839287, 1.828134}, {4, 1.927562, 2.625024}} {
+		h := func(x float64) float64 {
+			s := 0.0
+			for j := range c.d {
+				s += math.Pow(x, float64(j))
+			}
+			return math.Pow(x, float64(c.d)) - s
+		}
+		a, b := 1.0, 2.0
+		for range 100 {
+			if m := (a + b) / 2; h(m) < 0 {
+				a = m
+			} else {
+				b = m
+			}
+		}
+		near(t, "phi_d", a, c.phi, 5e-7)
+		near(t, "d ln phi_d", float64(c.d)*math.Log(a), c.dlnphi, 5e-7)
+	}
+	near(t, "e^2/27 exponent", 2*(2-3*math.Log(3)), -2.591674, 5e-7)
+	near(t, "log2 log2 n - ln ln n/ln 2", -math.Log(math.Ln2)/math.Ln2, 0.528766, 5e-7)
+	rel(t, "(e/4)^20", math.Pow(math.E/4, 20), 0.000441255)
+	near(t, "n/(2e ln n) at 10^6", 1e6/(2*math.E*math.Log(1e6)), 13314, 0.5)
+	near(t, "n/(2e ln n) at 5634", 5634/(2*math.E*math.Log(5634)), 119.9916, 5e-5)
+	near(t, "e^(e^3)", math.Exp(math.Exp(3)), 5.28491e8, 5e3)
+}
