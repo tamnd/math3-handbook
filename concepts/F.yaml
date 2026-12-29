@@ -10051,19 +10051,19 @@
 - id: point-constructor
   term:
     en: point constructor
-    vi: hàm dựng điểm
+    vi: hàm tạo điểm
   forms:
     en: [point constructors]
-    vi: [các hàm dựng điểm]
+    vi: [các hàm tạo điểm]
   home: F11/06-higher-inductive-types/02-hits-circle
   prerequisites: [higher-inductive-type]
 - id: path-constructor
   term:
     en: path constructor
-    vi: hàm dựng đường
+    vi: hàm tạo đường
   forms:
     en: [path constructors]
-    vi: [các hàm dựng đường]
+    vi: [các hàm tạo đường]
   home: F11/06-higher-inductive-types/02-hits-circle
   prerequisites: [higher-inductive-type, identity-type]
 - id: circle-type

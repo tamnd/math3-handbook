@@ -1,7 +1,7 @@
 ---
 title: "Phép nối, tổng nêm và đối thớ"
 source: content/F11-homotopy-type-theory/06-higher-inductive-types/05-hits-joins.md
-source_hash: "baacaee4"
+source_hash: "5940501f"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Chứng minh không dùng tiên đề nào.
 :::
 
 ::: proof
-Định nghĩa $\alpha$ nhờ đệ quy trên $\Sigma A$, với $\mathrm{N} \mapsto \mathrm{inl}(0_{\mathbf{2}})$, $\mathrm{S} \mapsto \mathrm{inl}(1_{\mathbf{2}})$ và các đường ở vế phải của phát biểu. Các đường $\beta'_{\sqcup}$ cho các đẳng thức trên $\mathrm{merid}(a)$. Định nghĩa $\beta$ nhờ đệ quy trên $\mathbf{2} * A$. Ánh xạ này đưa $\mathrm{inl}(t)$ tới $\mathrm{N}$ khi $t \equiv 0_{\mathbf{2}}$ và tới $\mathrm{S}$ khi $t \equiv 1_{\mathbf{2}}$, nhờ quy nạp theo $t$. Nó đưa $\mathrm{inr}(a)$ tới $\mathrm{N}$. Trên $\mathrm{glue}(t, a)$, nó lấy đường $G(0_{\mathbf{2}}, a) := \mathrm{refl}_{\mathrm{N}}$ hoặc $G(1_{\mathbf{2}}, a) := \mathrm{merid}(a)^{-1}$, nhờ quy nạp theo $t$. Ta đưa ra hai đồng luân. Mỗi đồng luân dùng dạng của phép quy nạp cho các đồng luân đã nêu trong @sec:hits-pushouts.
+Định nghĩa $\alpha$ nhờ đệ quy trên $\Sigma A$, với $\mathrm{N} \mapsto \mathrm{inl}(0_{\mathbf{2}})$, $\mathrm{S} \mapsto \mathrm{inl}(1_{\mathbf{2}})$ và các đường ở vế phải của phát biểu. Các đường $\beta'_{\sqcup}$ cho các đẳng thức trên $\mathrm{merid}(a)$. Định nghĩa $\beta$ nhờ đệ quy trên $\mathbf{2} * A$. Ánh xạ này đưa $\mathrm{inl}(t)$ tới $\mathrm{N}$ khi $t \equiv 0_{\mathbf{2}}$ và tới $\mathrm{S}$ khi $t \equiv 1_{\mathbf{2}}$, nhờ quy nạp theo $t$. Nó đưa $\mathrm{inr}(a)$ tới $\mathrm{N}$. Trên $\mathrm{glue}(t, a)$, nó lấy đường $G(0_{\mathbf{2}}, a) := \mathrm{refl}_{\mathrm{N}}$ hoặc $G(1_{\mathbf{2}}, a) := \mathrm{merid}(a)^{-1}$, nhờ quy nạp theo $t$. Ta đưa ra hai đồng luân. Mỗi đồng luân dùng dạng của phép quy nạp cho các đồng luân đã nêu sau @prop:hits-cocone-paths trong @sec:hits-pushouts.
 
 Thứ nhất, $\beta(\alpha(x)) = x$ với $x : \Sigma A$. Trên $\mathrm{N}$ và trên $\mathrm{S}$, hai vế trùng nhau theo phán đoán, và ta lấy $\mathrm{refl}$. Trên $\mathrm{merid}(a)$, ta cần một đường $\mathrm{ap}_{\beta \circ \alpha}(\mathrm{merid}(a)) \bullet \mathrm{refl} = \mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(\mathrm{merid}(a))$. Theo các phần 1 tới 3 của @prop:pths-ap-laws và các đường $\beta'_{\sqcup}$ cho $\alpha$ và $\beta$,
 $$ \mathrm{ap}_{\beta \circ \alpha}(\mathrm{merid}(a)) = \mathrm{refl} \bullet (\mathrm{merid}(a)^{-1})^{-1}, $$
