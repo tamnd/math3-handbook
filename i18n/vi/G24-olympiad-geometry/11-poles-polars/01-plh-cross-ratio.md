@@ -19,7 +19,7 @@ Có thể thay một trong bốn chữ cái bằng ký hiệu $\infty$, *điểm
 $$ (\infty, B; C, D) = \frac{\overline{BD}}{\overline{BC}}, \quad (A, \infty; C, D) = \frac{\overline{AC}}{\overline{AD}}, \quad (A, B; \infty, D) = \frac{\overline{BD}}{\overline{AD}}, \quad (A, B; C, \infty) = \frac{\overline{AC}}{\overline{BC}} . $$
 :::
 
-Nếu ta đổi chiều của đường thẳng thì cả bốn độ dài đại số đều đổi dấu, và giá trị của tỉ số kép không đổi. Khi $D \ne B$, tỉ số kép là thương $r(C)/r(D)$ của hai tỉ số $r(X) = \overline{AX}/\overline{XB}$ trong @prop:rax-signed-ratio. Với một tọa độ $x$ trên đường thẳng, ta có $\overline{XY} = y - x$.
+Nếu ta đổi chiều của đường thẳng thì cả bốn độ dài đại số đều đổi dấu, và giá trị của tỉ số kép không đổi. Khi có thêm $D \ne B$, tỉ số kép là thương $r(C)/r(D)$ của hai tỉ số $r(X) = \overline{AX}/\overline{XB}$ trong @prop:rax-signed-ratio. Với một tọa độ $x$ trên đường thẳng, ta có $\overline{XY} = y - x$.
 
 Ký hiệu $\infty$ không phải là một điểm của mặt phẳng, mà chỉ là một cách nói. Quy tắc trên có được từ một giới hạn. Cố định $A$, $B$, $C$ và cho $D$ chạy ra xa trên đường thẳng, theo chiều nào cũng được. Khi đó $\overline{BD}/\overline{AD} = 1 + \overline{BA}/\overline{AD}$ dần tới $1$, nên $(A, B; C, D)$ dần tới $\overline{AC}/\overline{BC} = (A, B; C, \infty)$. Với ba vị trí còn lại của $\infty$ cũng vậy.
 
@@ -29,7 +29,7 @@ Mỗi cách chỉ đổi chỗ các thừa số của @eq:plh-cross-ratio, và h
 
 ## Bốn đường thẳng đi qua một điểm
 
-Cho bốn đường thẳng đi qua một điểm $P$ và cắt một đường thẳng $m$ tại $A$, $B$, $C$, $D$. Ta muốn có một số, chỉ tính từ bốn đường thẳng, cho giá trị $(A, B; C, D)$ với mọi đường thẳng $m$ như thế. Số đó là một thương của các sin.
+Cho bốn đường thẳng đi qua một điểm $P$ và cắt một đường thẳng $m$ tại $A$, $B$, $C$, $D$. Ta muốn có một số, chỉ tính từ bốn đường thẳng, và bằng $(A, B; C, D)$ với mọi đường thẳng $m$ như thế. Số đó là một thương của các sin.
 
 ::: definition def:plh-pencil (Tỉ số kép của bốn đường thẳng) {lean="none: G24 không viết Lean; định nghĩa là một thương của sin của các hiệu góc nghiêng"}
 Cho $a$, $b$, $c$, $d$ là các đường thẳng cùng đi qua một điểm $P$, với $c \ne b$ và $d \ne a$, và gọi $\alpha$, $\beta$, $\gamma$, $\delta$ lần lượt là góc nghiêng của chúng (@def:uci-inclination). Tỉ số kép của chúng là
@@ -98,9 +98,9 @@ Cố định một điểm $P_0$ của $\Gamma$ không phải là điểm nào t
 
 Vậy ba góc định hướng từ $p_A$ đến $p_B$, $p_C$, $p_D$ tại $P$ bằng ba góc tương ứng tại $P_0$. Theo @eq:plh-pencil-angles, tỉ số kép cũng như nhau.
 
-(b) Lấy $P$ khác bốn điểm. Theo @eq:plh-pencil-angles và (a), mỗi sin trong tỉ số kép là sin của một góc định hướng $\measuredangle XPY$. Theo @prop:dan-signed, góc này bằng $\pm \angle XPY$ theo môđun $180^\circ$, nên sin này bằng $\pm \sin \angle XPY$. Tam giác $XPY$ có đường tròn ngoại tiếp $\Gamma$, bán kính $R$. Theo @thm:law-sines-circle, $\lvert XY \rvert = 2R \sin\angle XPY$. Thay vào bốn sin, và các thừa số $2R$ triệt tiêu.
+(b) Lấy $P$ khác bốn điểm. Theo @eq:plh-pencil-angles và (a), mỗi sin trong tỉ số kép là sin của một góc định hướng $\measuredangle XPY$. Theo @prop:dan-signed, góc này bằng $\pm \angle XPY$ theo môđun $180^\circ$, nên sin này bằng $\pm \sin \angle XPY$. Tam giác $XPY$ có đường tròn ngoại tiếp $\Gamma$, bán kính $R$. Theo @thm:law-sines-circle, $\lvert XY \rvert = 2R \sin\angle XPY$. Thay vào bốn sin thì các thừa số $2R$ triệt tiêu.
 
-(c) Hai đường thẳng đi qua $C$ và đi qua $D$, cùng song song với $AB$, cắt $\Gamma$ tại nhiều nhất bốn điểm. Chọn $P$ trên $\Gamma$ khác các điểm này và khác $A$, $B$, $C$, $D$. Khi đó $PC$ và $PD$ cắt đường thẳng $AB$ lần lượt tại $C'$ và $D'$. Theo @thm:plh-perspectivity, $(A, B; C, D)_\Gamma = (A, B; C', D')$. Điểm $C'$ khác $A$, vì nếu không thì đường thẳng $PA$ chứa $C$, là điểm thứ ba của $\Gamma$ trên đường thẳng này. Tương tự, $C' \ne B$, $D' \ne A$ và $D' \ne B$. Vậy giá trị là $r(C')/r(D')$, và $r(X) > 0$ khi và chỉ khi $X$ nằm giữa $A$ và $B$ (@prop:rax-signed-ratio).
+(c) Đường thẳng đi qua $C$ và đường thẳng đi qua $D$, cùng song song với $AB$, cắt $\Gamma$ tại tổng cộng nhiều nhất bốn điểm. Chọn $P$ trên $\Gamma$ khác các điểm này và khác $A$, $B$, $C$, $D$. Khi đó $PC$ và $PD$ cắt đường thẳng $AB$ lần lượt tại $C'$ và $D'$. Theo @thm:plh-perspectivity, $(A, B; C, D)_\Gamma = (A, B; C', D')$. Điểm $C'$ khác $A$, vì nếu không thì đường thẳng $PA$ chứa $C$, là điểm thứ ba của $\Gamma$ trên đường thẳng này. Tương tự, $C' \ne B$, $D' \ne A$ và $D' \ne B$. Vậy giá trị là $r(C')/r(D')$, và $r(X) > 0$ khi và chỉ khi $X$ nằm giữa $A$ và $B$ (@prop:rax-signed-ratio).
 
 Theo @prop:rax-power, $\overline{C'A} \cdot \overline{C'B} = \overline{C'P} \cdot \overline{C'C}$, vì cả hai đều là phương tích của $C'$. Theo @lem:rax-directed-rules (d), $C'$ nằm giữa $A$ và $B$ khi và chỉ khi $C'$ nằm giữa $P$ và $C$. Điều này xảy ra khi và chỉ khi $P$ và $C$ nằm khác phía đối với đường thẳng $AB$. Với $D'$ và $D$ cũng vậy.
 
@@ -126,7 +126,7 @@ Trong mỗi trường hợp, hai điểm hoặc hai đường thẳng có cùng 
 ::: proof
 (a) Nếu $D = B$ thì giá trị là $0$. Với $D \ne B$, giá trị là $r(C)/r(D)$, và $r(C) \ne 0$ vì $C \ne A$. Vậy ta cần $r(D) = r(C)/k$, với $k \ne 0$. Theo @prop:rax-signed-ratio, $r$ nhận mọi giá trị trừ $-1$, và nhận mỗi giá trị đúng một lần. Vậy có đúng một điểm $D$ như thế, trừ khi $r(C)/k = -1$, tức là $k = -r(C) = \overline{AC}/\overline{BC} = \lambda$. Giá trị $1$ ứng với $D = C$, và ta luôn có $D \ne A$.
 
-(b) Cho $m$ là một đường thẳng song song với $a$ và không đi qua $P$. Đường thẳng $m$ không song song với $b$ hoặc $c$, nên nó cắt $b$ và $c$ lần lượt tại $B$ và $C$, và $B \ne C$. Mỗi đường thẳng $d \ne a$ đi qua $P$ cắt $m$ tại một điểm $D$, và mỗi điểm của $m$ nằm trên đúng một đường thẳng như thế. Nếu $d$ khác $b$ và $c$ thì $(a, b; c, d) = (\infty, B; C, D) = \overline{BD}/\overline{BC}$ theo @thm:plh-perspectivity (b). Với $d = b$ và $d = c$, @eq:plh-pencil cho $0$ và $1$, và $\overline{BD}/\overline{BC}$ cũng có các giá trị đó. Với mỗi $k$, có đúng một điểm $D$ của $m$ sao cho $\overline{BD} = k \, \overline{BC}$. Giá trị $0$ ứng với $D = B$ và giá trị $1$ ứng với $D = C$.
+(b) Cho $m$ là một đường thẳng song song với $a$ và không đi qua $P$. Đường thẳng $m$ không song song với $b$ và cũng không song song với $c$, nên nó cắt $b$ và $c$ lần lượt tại $B$ và $C$, và $B \ne C$. Mỗi đường thẳng $d \ne a$ đi qua $P$ cắt $m$ tại một điểm $D$, và mỗi điểm của $m$ nằm trên đúng một đường thẳng như thế. Nếu $d$ khác $b$ và $c$ thì $(a, b; c, d) = (\infty, B; C, D) = \overline{BD}/\overline{BC}$ theo @thm:plh-perspectivity (b). Với $d = b$ và $d = c$, @eq:plh-pencil cho $0$ và $1$, và $\overline{BD}/\overline{BC}$ cũng có các giá trị đó. Với mỗi $k$, có đúng một điểm $D$ của $m$ sao cho $\overline{BD} = k \, \overline{BC}$. Giá trị $0$ ứng với $D = B$ và giá trị $1$ ứng với $D = C$.
 
 (c) Gọi $t_A$ là tiếp tuyến tại $A$, khi đó $(A, B; C, D)_\Gamma = (t_A, AB; AC, AD)$ với mỗi điểm thứ tư $D$. Theo (b), có đúng một đường thẳng $d \ne t_A$ đi qua $A$ sao cho $(t_A, AB; AC, d) = k$, và $d$ khác $AB$ và $AC$. Theo @thm:cir-tangent-radius (b), mọi tiếp tuyến tại $A$ đều vuông góc với $OA$, trong đó $O$ là tâm của $\Gamma$. Vậy $t_A$ là tiếp tuyến duy nhất tại $A$, nên $d$ không phải là tiếp tuyến, và $d$ cắt $\Gamma$ tại một điểm thứ hai $D$ (@def:cir-tangent). Điểm $D$ này khác $B$ và $C$, và có giá trị $k$. Nếu một điểm $D'$ cũng có giá trị $k$ thì đường thẳng $AD'$ có cùng tỉ số kép, nên $AD' = d$ và $D' = D$. Các giá trị $0$ và $1$ chỉ ứng với hai đường thẳng $AB$ và $AC$.
 :::

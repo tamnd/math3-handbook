@@ -9,11 +9,11 @@ reviewed_by: ""
 Trong mỗi chứng minh, hãy nói rõ những điểm nào có thể trùng nhau hoặc là $\infty$. Như trong @sec:plh-polar, $\omega$ là một đường tròn có tâm $O$ và bán kính $r$.
 
 ::: exercise exr:plh-harmonic-mean {level=1}
-Đặt $A$, $B$, $C$, $D$ trên một đường thẳng tại các tọa độ $0$, $b$, $c$, $d$, với $b$, $c$, $d$ khác $0$ và $c \ne b$. Chứng minh rằng $(A, B; C, D) = -1$ khi và chỉ khi $2/b = 1/c + 1/d$. Tìm $d$ khi $b = 10$ và $c = 4$.
+Cho $A$, $B$, $C$, $D$ là các điểm của một đường thẳng, có tọa độ lần lượt là $0$, $b$, $c$, $d$, với $b$, $c$, $d$ khác $0$ và $c \ne b$. Chứng minh rằng $(A, B; C, D) = -1$ khi và chỉ khi $2/b = 1/c + 1/d$. Tìm $d$ khi $b = 10$ và $c = 4$.
 :::
 
 ::: exercise exr:plh-six-values {level=1}
-Cho $A$, $B$, $C$, $D$ là bốn điểm khác nhau của một đường thẳng với $(A, B; C, D) = k$. Chứng minh rằng $(A, C; B, D) = 1 - k$. Từ đó suy ra rằng $24$ thứ tự của bốn điểm chỉ cho các giá trị $k$, $1/k$, $1 - k$, $1/(1 - k)$, $(k - 1)/k$, $k/(k - 1)$. Với một hàng điểm điều hòa, ta gặp những giá trị nào?
+Cho $A$, $B$, $C$, $D$ là bốn điểm khác nhau của một đường thẳng với $(A, B; C, D) = k$. Chứng minh rằng $(A, C; B, D) = 1 - k$. Từ đó suy ra rằng $24$ cách sắp thứ tự bốn điểm chỉ cho các giá trị $k$, $1/k$, $1 - k$, $1/(1 - k)$, $(k - 1)/k$, $k/(k - 1)$. Với một hàng điểm điều hòa, ta gặp những giá trị nào?
 :::
 
 ::: exercise exr:plh-apollonius-numbers {level=1}

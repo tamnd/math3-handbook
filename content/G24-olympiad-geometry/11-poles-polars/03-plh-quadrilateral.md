@@ -43,7 +43,7 @@ If $ABCD$ is a harmonic quadrilateral, the line $BD$ is the symmedian from $B$ o
 :::
 
 ::: proof
-By @cor:cir-semicircle (a), $\angle ABC = 90^\circ$ if $AC$ is a diameter. Conversely, if $\angle ABC = 90^\circ$, then $B$ lies on the circle with the diameter $AC$ (part (b)), and this circle is $\Gamma$ by @prop:cir-three-points. If $\angle ABC \ne 90^\circ$, the tangents at $A$ and $C$ meet at $T$, which lies on $BD$ by @prop:plh-harmonic-tangents (a) and on the symmedian from $B$ by @prop:lgt-symmedian-tangents. Since $T \ne B$, both lines are the line $BT$. If $\angle ABC = 90^\circ$, the line $BD$ and the symmedian pass through $B$ and are parallel to the tangents at $A$ and $C$, by the same two propositions. So they are equal.
+By @cor:cir-semicircle (a), $\angle ABC = 90^\circ$ if $AC$ is a diameter. Conversely, if $\angle ABC = 90^\circ$, then $B$ lies on the circle with the diameter $AC$ (part (b) of the same corollary), and this circle is $\Gamma$ by @prop:cir-three-points. If $\angle ABC \ne 90^\circ$, the tangents at $A$ and $C$ meet at $T$, which lies on $BD$ by @prop:plh-harmonic-tangents (a) and on the symmedian from $B$ by @prop:lgt-symmedian-tangents. Since $T \ne B$, both lines are the line $BT$. If $\angle ABC = 90^\circ$, the line $BD$ and the symmedian pass through $B$ and are parallel to the tangents at $A$ and $C$, by the same two propositions. So they are equal.
 :::
 
 By the symmetry of the definition, $DB$ is also the symmedian from $D$ of $ADC$. So the symmedian from $B$ of a triangle $ABC$ meets the circumcircle again at the one point $D$ that makes $ABCD$ harmonic.

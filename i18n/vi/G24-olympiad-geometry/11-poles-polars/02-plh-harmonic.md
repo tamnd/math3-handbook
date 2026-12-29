@@ -1,7 +1,7 @@
 ---
 title: "Hàng điểm điều hòa"
 source: content/G24-olympiad-geometry/11-poles-polars/02-plh-harmonic.md
-source_hash: "69e4b5f1"
+source_hash: "ad88721f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $P$ là một điểm không nằm trên đường thẳng $AB$, với $\lve
 Bốn điểm $A$, $B$, $C$, $D$ của một đường thẳng, trong đó có thể có một điểm là $\infty$, tạo thành một *hàng điểm điều hòa* khi $(A, B; C, D) = -1$. Khi đó $D$ được gọi là *điểm liên hợp điều hòa* của $C$ đối với $A$ và $B$. Tương tự, bốn đường thẳng đi qua một điểm tạo thành một chùm đường thẳng điều hòa khi $(a, b; c, d) = -1$, và bốn điểm của một đường tròn $\Gamma$ là bốn điểm điều hòa trên $\Gamma$ khi $(A, B; C, D)_\Gamma = -1$.
 :::
 
-Khi đổi chỗ $C$ và $D$, giá trị $k$ trở thành $1/k$, các cách đổi thứ tự trong @eq:plh-swaps giữ nguyên $k$, và $-1$ là nghịch đảo của chính nó. Vậy điều hòa là một quan hệ giữa hai cặp $\{A, B\}$ và $\{C, D\}$, không phụ thuộc vào thứ tự. Bốn điểm của một hàng điểm điều hòa đôi một khác nhau, vì $C = A$ hoặc $D = B$ cho giá trị $0$, còn $A = B$ hoặc $C = D$ cho giá trị $1$. Nếu $A$ và $B$ là hai điểm của mặt phẳng thì giá trị âm cho thấy đúng một trong hai điểm $C$ và $D$ nằm giữa $A$ và $B$.
+Khi đổi chỗ $C$ và $D$, giá trị $k$ trở thành $1/k$, các cách đổi thứ tự trong @eq:plh-swaps giữ nguyên $k$, và $-1$ là nghịch đảo của chính nó. Vậy tính điều hòa là một quan hệ giữa hai cặp $\{A, B\}$ và $\{C, D\}$, không phụ thuộc vào thứ tự. Bốn điểm của một hàng điểm điều hòa đôi một khác nhau, vì $C = A$ hoặc $D = B$ cho giá trị $0$, còn $A = B$ hoặc $C = D$ cho giá trị $1$. Nếu $A$ và $B$ là hai điểm của mặt phẳng thì giá trị âm cho thấy đúng một trong hai điểm $C$ và $D$ nằm giữa $A$ và $B$.
 
 Với trung điểm $M$ của $AB$, ta có $(A, B; M, \infty) = \overline{AM}/\overline{BM} = -1$. Cho $C$ là một điểm của đường thẳng với $C \notin \{A, B\}$. Theo @lem:plh-fourth-point (a), $C$ có đúng một điểm liên hợp điều hòa $D$ trên đường thẳng, trừ khi $-1$ là giá trị bị loại $\overline{AC}/\overline{BC}$, tức là trừ khi $C = M$. Vậy điểm liên hợp điều hòa của trung điểm là $\infty$.
 
@@ -32,7 +32,7 @@ Khi đó $cd > 0$, nên $C$ và $D$ nằm trên cùng một tia gốc $M$, và $
 
 ## Hai đường phân giác
 
-Kết quả của ví dụ ở đầu mục đúng với mọi tam giác. Trong trường hợp tam giác cân, $\infty$ thay cho $D$.
+Kết quả của ví dụ ở đầu mục đúng với mọi tam giác. Trong trường hợp tam giác cân tại $P$, $\infty$ thay cho $D$.
 
 ::: proposition prop:plh-bisectors (Hai đường phân giác) {lean="none: G24 không viết Lean; chứng minh tính tỉ số kép của bốn đường thẳng"}
 Cho $P$, $A$, $B$ là ba điểm không thẳng hàng. Gọi $c$ và $d$ lần lượt là đường phân giác của góc $APB$ và của góc kề bù với nó, và gọi $C$ là giao điểm của $c$ và đường thẳng $AB$.
@@ -108,7 +108,7 @@ Cho $A \ne B$, cho $k > 0$ với $k \ne 1$, và gọi $\omega$ là đường tr�
 
 (c) Theo @eq:plh-swaps, $(C, D; A, B) = (A, B; C, D) = -1$. Áp dụng @prop:plh-midpoint cho cặp $C$, $D$ và trung điểm $N$ của nó, ta thấy $A$ và $B$ là hai điểm nghịch đảo của nhau đối với đường tròn đường kính $CD$, tức là $\omega$.
 
-(a), phần thứ nhất. Cho $\lvert XA \rvert = k \lvert XB \rvert$. Nếu $X$ nằm trên đường thẳng $AB$ thì $\overline{AX}/\overline{XB} = \pm k$, nên $X$ là $C$ hoặc $D$ theo @prop:rax-signed-ratio. Nếu không, $XAB$ là một tam giác. Đường phân giác của góc $AXB$ cắt đoạn thẳng $AB$ tại một điểm $C'$ với $\lvert AC' \rvert / \lvert C'B \rvert = k$ (@thm:smr-angle-bisector). Vậy $\overline{AC'}/\overline{C'B} = k$, và $C' = C$. Bây giờ (i) và (iii) của @prop:plh-right-angle đúng, với $X$ thay cho $P$. Vậy $XC \perp XD$, và $X$ nằm trên đường tròn đường kính $CD$ theo @cor:cir-semicircle (b).
+(a), phần thứ nhất. Giả sử $\lvert XA \rvert = k \lvert XB \rvert$. Nếu $X$ nằm trên đường thẳng $AB$ thì $\overline{AX}/\overline{XB} = \pm k$, nên $X$ là $C$ hoặc $D$ theo @prop:rax-signed-ratio. Nếu không, $XAB$ là một tam giác. Đường phân giác của góc $AXB$ cắt đoạn thẳng $AB$ tại một điểm $C'$ với $\lvert AC' \rvert / \lvert C'B \rvert = k$ (@thm:smr-angle-bisector). Vậy $\overline{AC'}/\overline{C'B} = k$, và $C' = C$. Bây giờ (i) và (iii) của @prop:plh-right-angle đúng, với $X$ thay cho $P$. Vậy $XC \perp XD$, và $X$ nằm trên đường tròn đường kính $CD$ theo @cor:cir-semicircle (b).
 
 (d) Điểm $A$ không nằm trên $\sigma$, vì mỗi điểm của đường tròn nghịch đảo là ảnh của chính nó, mà $B \ne A$. Cho $X$ là một điểm của $\sigma$, khi đó $X$ là ảnh của chính nó. Áp dụng @lem:ivc-similar (a) cho $A$ và $X$, ta được
 $$ \lvert BX \rvert = \frac{r^2 \lvert AX \rvert}{\lvert SA \rvert \, \lvert SX \rvert} = \frac{r \lvert AX \rvert}{\lvert SA \rvert} . $$
@@ -140,13 +140,13 @@ Bốn đường thẳng (màu đen) cắt nhau tại sáu điểm. Đường ch�
 :::
 
 ::: proof
-Sáu điểm này khác nhau, vì không có ba đường thẳng nào cùng đi qua một điểm. Xét tam giác $FAC$. Điểm $B$ nằm trên đường thẳng chứa cạnh $FC$, điểm $D$ nằm trên đường thẳng chứa cạnh $FA$, và không điểm nào là đỉnh. Hai đường cevian $AB$ và $CD$ của tam giác này cắt nhau tại $E$. Đặt
+Sáu điểm này khác nhau, vì không có ba đường thẳng nào cùng đi qua một điểm. Xét tam giác $FAC$. Điểm $B$ nằm trên đường thẳng chứa cạnh $FC$, điểm $D$ nằm trên đường thẳng chứa cạnh $FA$, và cả hai điểm đều không phải là đỉnh. Hai đường cevian $AB$ và $CD$ của tam giác này cắt nhau tại $E$. Đặt
 $$ u = \frac{\overline{CB}}{\overline{BF}} \cdot \frac{\overline{FD}}{\overline{DA}} , $$
 là một số thực với $u \ne 0$. Với một điểm $Y$ của đường thẳng $AC$, viết $r(Y) = \overline{AY}/\overline{YC}$.
 
 Theo @thm:cev-menelaus (b) trong tam giác $FAC$, $BD \parallel AC$ khi và chỉ khi $u = 1$. Nếu $u \ne 1$ thì có điểm $X$ của $AC$ với $r(X) = -1/u$ (@prop:rax-signed-ratio), và theo @thm:cev-menelaus (a), các điểm $X$, $B$, $D$ thẳng hàng. Vậy $BD$ cắt $AC$ tại $X$.
 
-Đường thẳng $EF$ không đi qua $A$ hoặc $C$, vì $E$ không nằm trên $FA$ và không nằm trên $FC$. Nếu $u \ne -1$ thì có điểm $G$ của $AC$ với $r(G) = 1/u$. Theo @thm:cev-ceva, các đường thẳng $FG$, $AB$, $CD$ cùng đi qua một điểm hoặc song song với nhau. Hai đường sau cắt nhau tại $E$, nên $FG$ đi qua $E$, và $EF$ cắt $AC$ tại $G$. Nếu $u = -1$ mà $EF$ cắt $AC$ tại một điểm $G$ thì theo @thm:cev-ceva, $r(G) = 1/u = -1$, là giá trị mà không điểm nào có. Vậy $EF \parallel AC$ khi và chỉ khi $u = -1$.
+Đường thẳng $EF$ không đi qua $A$ và cũng không đi qua $C$, vì $E$ không nằm trên $FA$ và không nằm trên $FC$. Nếu $u \ne -1$ thì có điểm $G$ của $AC$ với $r(G) = 1/u$. Theo @thm:cev-ceva, các đường thẳng $FG$, $AB$, $CD$ cùng đi qua một điểm hoặc song song với nhau. Hai đường sau cắt nhau tại $E$, nên $FG$ đi qua $E$, và $EF$ cắt $AC$ tại $G$. Nếu $u = -1$ mà $EF$ cắt $AC$ tại một điểm $G$ thì theo @thm:cev-ceva, $r(G) = 1/u = -1$, là giá trị mà không điểm nào có. Vậy $EF \parallel AC$ khi và chỉ khi $u = -1$.
 
 Số $u$ không thể vừa bằng $1$ vừa bằng $-1$, và điều này chứng minh phần đầu của (b). Nếu $u \ne \pm 1$ thì $(A, C; X, G) = r(X)/r(G) = -1$. Nếu $u = 1$ thì $r(G) = 1$ và $G$ là trung điểm của $AC$. Nếu $u = -1$ thì $r(X) = 1$ và $X$ là trung điểm.
 
@@ -159,6 +159,6 @@ Theo @thm:plh-perspectivity, các đường thẳng $FA$, $FC$, $FX$, $FG$ cũng
 
 1. Trên một đường thẳng, $A = 0$, $B = 6$ và $C = 2$. Tìm điểm liên hợp điều hòa $D$ của $C$ đối với $A$ và $B$, và kiểm tra @eq:plh-midpoint.
 2. Trong tam giác $PAB$, $\lvert PA \rvert = 4$, $\lvert PB \rvert = 2$ và $\lvert AB \rvert = 3$. Tìm $\lvert CD \rvert$, trong đó $C$ và $D$ là giao điểm của hai đường phân giác tại $P$ với đường thẳng $AB$.
-3. Những điểm nào của một đường thẳng không có điểm liên hợp điều hòa đối với $A$ và $B$ là một điểm của đường thẳng đó?
+3. Cho hai điểm $A$ và $B$ của một đường thẳng. Với những điểm $C$ nào của đường thẳng này, không có điểm nào của đường thẳng là điểm liên hợp điều hòa của $C$ đối với $A$ và $B$?
 4. Bốn điểm $A$, $B$, $C$, $D$ của một đường thẳng thỏa mãn $\overline{MC} \cdot \overline{MD} = \lvert MA \rvert^2$, trong đó $M$ là trung điểm của $AB$. Hai điểm $C$ và $D$ có thể cùng nằm giữa $A$ và $B$ không?
 :::

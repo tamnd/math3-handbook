@@ -155,6 +155,6 @@ By @thm:plh-perspectivity, the lines $FA$, $FC$, $FX$, $FG$ are harmonic too. @e
 
 1. On a line, $A = 0$, $B = 6$ and $C = 2$. Find the harmonic conjugate $D$ of $C$ with respect to $A$ and $B$, and check @eq:plh-midpoint.
 2. In a triangle $PAB$, $\lvert PA \rvert = 4$, $\lvert PB \rvert = 2$ and $\lvert AB \rvert = 3$. Find $\lvert CD \rvert$, where $C$ and $D$ are the points where the two bisectors at $P$ meet the line $AB$.
-3. Which points of a line have no harmonic conjugate that is a point of the line, with respect to $A$ and $B$?
+3. For which points $C$ of the line $AB$ is no point of the line the harmonic conjugate of $C$ with respect to $A$ and $B$?
 4. Four points $A$, $B$, $C$, $D$ of a line satisfy $\overline{MC} \cdot \overline{MD} = \lvert MA \rvert^2$, where $M$ is the midpoint of $AB$. Can $C$ and $D$ both lie between $A$ and $B$?
 :::

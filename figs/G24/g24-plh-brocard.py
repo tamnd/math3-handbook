@@ -35,7 +35,7 @@ def span(cv, pts, **kw):
 
 ALT = ("A circle with the centre O and four points A, B, C, D on it. The lines AB and CD meet at P on the left, the "
        "lines AD and BC meet at Q above, and the diagonals AC and BD meet at R inside. The triangle PQR is "
-       "coloured. Grey dashed altitudes from P and Q pass through O.")
+       "coloured. Grey dashed segments of the altitudes from P and Q end at O.")
 
 
 @figure("g24-plh-brocard", size=(3.0, 2.9), alt=ALT)

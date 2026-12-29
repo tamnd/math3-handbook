@@ -24,6 +24,9 @@ symbols:
     meaning: is equal to, written between two numbers that are the same, as in 5 = 5
     concept: equal-sign
     volume: S1
+    local:
+      - scope: F11
+        meaning: the identity type at two elements of one type, whose elements are paths
   - latex: <
     macro: <
     meaning: is less than, as in 3 < 6
@@ -151,6 +154,8 @@ symbols:
     local:
       - scope: F5/11-turing-degrees
         meaning: the Turing degree of the decidable sets, the least degree
+      - scope: F11
+        meaning: the empty type, with no constructor
   - latex: '\operatorname{span}(.)'
     meaning: the span of a list of vectors
     concept: span
@@ -636,6 +641,8 @@ symbols:
         meaning: 'the disjoint union of two posets, with no relation between them, as P + Q'
       - scope: T4
         meaning: the sum O * (P * Q) of two points of a Weierstrass cubic
+      - scope: F11
+        meaning: the sum type A + B, with the constructors inl and inr
   - latex: '. \cap .'
     meaning: the intersection of two subspaces
     concept: subspace-sum
@@ -948,6 +955,9 @@ symbols:
     meaning: the vector whose entries are all 1
     concept: stochastic-matrix
     volume: A1
+    local:
+      - scope: F11
+        meaning: the unit type, with the one constructor \star
   - latex: 'L'
     meaning: the Laplacian matrix of a graph
     concept: graph-laplacian
@@ -2348,6 +2358,8 @@ symbols:
       - scope: G24
         meaning: 'equal up to a multiple of 180^\circ, between directed angles'
         concept: directed-angle
+      - scope: F11
+        meaning: 'judgmental equality: the two terms compute to the same term'
   - latex: '. \colon . \to .'
     meaning: a function from a domain to a codomain, as in f \colon A \to B
     concept: function
@@ -2442,6 +2454,9 @@ symbols:
     meaning: the set of the natural numbers 0, 1, 2, and so on
     concept: natural-number
     volume: F1
+    local:
+      - scope: F11
+        meaning: the type of the natural numbers, with the constructors 0 and succ
   - latex: '\sum_{i=.}^{.} .'
     meaning: the sum of the terms a_i for i from m to n, with the empty sum 0
     concept: sum-notation
@@ -2489,6 +2504,9 @@ symbols:
     meaning: the set of the integers
     concept: integer
     volume: F1
+    local:
+      - scope: F11
+        meaning: the type of the integers, with the constructors zero, pos and neg
   - latex: '. \mid .'
     meaning: a divides b
     concept: divides
@@ -6636,6 +6654,9 @@ symbols:
     meaning: the Boolean algebra with the two elements 0 and 1
     concept: boolean-algebra
     volume: F2
+    local:
+      - scope: F11
+        meaning: the type of booleans, with the constructors 0_{\mathbf{2}} and 1_{\mathbf{2}}
   - latex: '\mathcal{L}_{.}'
     meaning: the Lindenbaum algebra of the formulas in a set of variables, modulo logical equivalence
     concept: lindenbaum-algebra
@@ -11478,6 +11499,9 @@ symbols:
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
+    local:
+      - scope: F11
+        meaning: the finite type Fin(n) with n elements, by recursion on n
   - latex: '\mathrm{PCP}'
     meaning: the instances of Post's correspondence problem that have a match
     concept: post-correspondence-problem
@@ -19764,6 +19788,9 @@ symbols:
     meaning: a universe of types, whose members are the index types of trees
     concept: sets-as-trees
     volume: F9
+    local:
+      - scope: F11
+        meaning: a universe, a type whose elements are types
   - latex: '(x_i)_{i : \alpha}'
     meaning: the tree with the index type \alpha and the branches x_i, which stands for a set
     concept: sets-as-trees
@@ -22488,3 +22515,81 @@ symbols:
     meaning: 'the order relation on a natural numbers object N'
     concept: natural-numbers-object
     volume: F10
+  # F11 Homotopy Type Theory, Chapter 1
+  - latex: '. := .'
+    meaning: a is defined to be b, so that a \equiv b
+    concept: definitional-equality
+    volume: F11
+  - latex: '\mathcal{U}_i'
+    meaning: the universe at the level i
+    concept: cumulative-universe
+    volume: F11
+  - latex: '\prod_{x : A} B(x)'
+    meaning: 'the type of dependent functions f with f(x) : B(x) for each x : A, in a display'
+    concept: pi-type
+    volume: F11
+  - latex: '\Pi(x : A)\, B(x)'
+    meaning: 'the type of dependent functions f with f(x) : B(x) for each x : A, in a line of text'
+    concept: pi-type
+    volume: F11
+  - latex: '\sum_{x : A} B(x)'
+    meaning: 'the type of dependent pairs (a, b) with a : A and b : B(a), in a display'
+    concept: sigma-type
+    volume: F11
+  - latex: '\Sigma(x : A)\, B(x)'
+    meaning: 'the type of dependent pairs (a, b) with a : A and b : B(a), in a line of text'
+    concept: sigma-type
+    volume: F11
+  - latex: '\mathrm{pr}_1'
+    meaning: the first projection of a Σ-type
+    concept: sigma-type
+    volume: F11
+  - latex: '\mathrm{pr}_2'
+    meaning: the second projection of a Σ-type
+    concept: sigma-type
+    volume: F11
+  - latex: '\mathrm{ind}_T'
+    meaning: the eliminator of the type T
+    concept: eliminator
+    volume: F11
+  - latex: '\star'
+    meaning: the one constructor of the unit type
+    volume: F11
+  - latex: '0_{\mathbf{2}}'
+    meaning: the first constructor of the type of booleans
+    volume: F11
+  - latex: '1_{\mathbf{2}}'
+    meaning: the second constructor of the type of booleans
+    volume: F11
+  - latex: '\mathrm{inl}'
+    meaning: the left constructor of a sum type
+    concept: coproduct
+    volume: F11
+  - latex: '\mathrm{inr}'
+    meaning: the right constructor of a sum type
+    concept: coproduct
+    volume: F11
+  - latex: '\mathrm{succ}'
+    meaning: the successor, a constructor of the natural numbers and a function on the integers
+    concept: successor
+    volume: F11
+  - latex: '\mathrm{zero}'
+    meaning: the integer 0, a constructor of the integers
+    concept: integer
+    volume: F11
+  - latex: '\mathrm{pos}'
+    meaning: the constructor of the integers with pos(n) for n + 1
+    concept: integer
+    volume: F11
+  - latex: '\mathrm{neg}'
+    meaning: the constructor of the integers with neg(n) for -(n + 1)
+    concept: integer
+    volume: F11
+  - latex: '. =_A .'
+    meaning: the identity type of A at two elements, whose elements are paths
+    concept: identity-type
+    volume: F11
+  - latex: '\mathrm{J}_C'
+    meaning: path induction with the motive C
+    concept: path-induction
+    volume: F11

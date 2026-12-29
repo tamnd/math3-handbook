@@ -117,7 +117,7 @@ $$ \frac{EG}{EF} = \frac{\lvert MA \rvert}{\lvert MB \rvert} = \frac{t}{1 - t} .
 :::
 
 ::: solution exr:plh-brocard-parallel
-The reflection in the $y$-axis exchanges $A$ with $B$ and $C$ with $D$, so it exchanges the lines $AD$ and $BC$, and $AC$ and $BD$. Each pair meets on the axis. On $AD$, the point with $x = 0$ has the parameter $a/(a + c)$, and on $AC$ it has $a/(a - c)$. So
+The reflection in the $y$-axis exchanges $A$ with $B$ and $C$ with $D$, so it exchanges the lines $AD$ and $BC$, and $AC$ and $BD$. Each pair meets on the axis. On $AD$, the point with $x = 0$ has the parameter $a/(a + c)$ from $A$, and on $AC$ it has $a/(a - c)$ from $A$. So
 $$ Q = \left(0, \frac{hc + ak}{a + c}\right), \qquad R = \left(0, \frac{ak - hc}{a - c}\right) . $$
 With $a^2 = 1 - h^2$ and $c^2 = 1 - k^2$, $Q \cdot R = \dfrac{a^2 k^2 - h^2 c^2}{a^2 - c^2} = \dfrac{k^2 - h^2}{k^2 - h^2} = 1$. So $Q \ne O$, and $R$ is on the polar of $Q$ by @prop:plh-la-hire (a).
 :::

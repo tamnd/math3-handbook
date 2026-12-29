@@ -11,7 +11,7 @@ Trong ví dụ mở đầu chương, các tiếp tuyến kẻ từ $P$ tiếp x�
 Trong mục này, $\omega$ là một đường tròn có tâm $O$ và bán kính $r$. Ta lấy $O$ làm gốc tọa độ và đồng nhất mỗi điểm với vectơ vị trí của nó (@def:coord-position-vector), như trong Chương 10.
 
 ::: definition def:plh-polar (Đường đối cực của một điểm) {lean="none: G24 không viết Lean; định nghĩa là một đường thẳng đi qua điểm nghịch đảo"}
-Cho $P \ne O$, và gọi $P'$ là ảnh của $P$ qua phép nghịch đảo đối với $\omega$ (@def:ivc-inversion). *Đường đối cực* của $P$ đối với $\omega$ là đường thẳng đi qua $P'$ và vuông góc với $OP$. Điểm $P$ được gọi là *cực* của đường thẳng này.
+Cho $P \ne O$, và gọi $P'$ là điểm nghịch đảo của $P$ đối với $\omega$ (@def:ivc-inversion). *Đường đối cực* của $P$ đối với $\omega$ là đường thẳng đi qua $P'$ và vuông góc với $OP$. Điểm $P$ được gọi là *cực* của đường thẳng này.
 :::
 
 Mỗi đường thẳng không đi qua $O$ là đường đối cực của đúng một điểm. Thật vậy, chân $F$ của đường vuông góc hạ từ $O$ xuống đường thẳng đó phải là $P'$, nên $P$ là điểm nghịch đảo của $F$. Đường thẳng đi qua $O$ không có cực, và tâm $O$ không có đường đối cực.
@@ -42,14 +42,14 @@ Vậy đường đối cực của một điểm nằm bên ngoài $\omega$ là 
 
 ## Đường đối cực và hàng điểm điều hòa
 
-Định lý sau đây cho đường đối cực từ các hàng điểm điều hòa, không dùng đến tâm và điểm nghịch đảo.
+Định lý sau đây cho ta tìm đường đối cực từ các hàng điểm điều hòa mà không dùng đến tâm và điểm nghịch đảo.
 
 ::: theorem thm:plh-polar-harmonic (Đường đối cực từ hàng điểm điều hòa) {lean="none: G24 không viết Lean; chứng minh dùng trung điểm của dây cung và tích vô hướng"}
-Cho $P \ne O$ là một điểm không nằm trên $\omega$, và cho một đường thẳng $\ell$ đi qua $P$ cắt $\omega$ tại hai điểm $C$ và $D$. Điểm liên hợp điều hòa của $P$ đối với $C$ và $D$ là giao điểm $Q$ của $\ell$ và đường đối cực của $P$. Điểm này là $\infty$ khi và chỉ khi $\ell$ song song với đường đối cực, và khi đó $P$ là trung điểm của $CD$.
+Cho $P \ne O$ là một điểm không nằm trên $\omega$, và cho một đường thẳng $\ell$ đi qua $P$ cắt $\omega$ tại hai điểm $C$ và $D$. Điểm liên hợp điều hòa của $P$ đối với $C$ và $D$ là giao điểm $Q$ của $\ell$ và đường đối cực của $P$. Điểm liên hợp điều hòa này là $\infty$ khi và chỉ khi $\ell$ song song với đường đối cực, và khi đó $P$ là trung điểm của $CD$.
 :::
 
 ::: proof
-Gọi $N$ là trung điểm của $CD$. Tâm $O$ nằm trên đường trung trực của $CD$, nên $N = O$ hoặc $N \perp \ell$. Chọn một hướng trên $\ell$ với vectơ đơn vị $\mathbf{e}$. Với một điểm $X$ của $\ell$, $X = N + \overline{NX} \, \mathbf{e}$, và $P$ cũng có công thức tương tự. Vậy theo @prop:dot-rules,
+Gọi $N$ là trung điểm của $CD$. Tâm $O$ nằm trên đường trung trực của $CD$, nên $N = O$ hoặc $N \perp \ell$. Chọn một chiều trên $\ell$, với vectơ đơn vị $\mathbf{e}$ theo chiều đó. Với một điểm $X$ của $\ell$, $X = N + \overline{NX} \, \mathbf{e}$, và $P$ cũng có công thức tương tự. Vậy theo @prop:dot-rules,
 $$ P \cdot X = \lvert ON \rvert^2 + \overline{NP} \cdot \overline{NX} . $$
 Theo định lý Pythagoras, $\lvert ON \rvert^2 = r^2 - \lvert NC \rvert^2$, và điều này hiển nhiên đúng khi $N = O$. Kết hợp với định lý La Hire (a), $X$ nằm trên đường đối cực khi và chỉ khi $\overline{NP} \cdot \overline{NX} = \lvert NC \rvert^2$.
 
@@ -74,7 +74,7 @@ Theo @thm:plh-polar-harmonic, đường đối cực của $P$ cắt $AB$ và $C
 
 Bây giờ ta trả lời được câu hỏi ở đầu chương, kể cả trường hợp có các đường thẳng song song.
 
-::: algorithm alg:plh-ruler-tangent (Tiếp tuyến kẻ từ một điểm chỉ bằng thước thẳng) {lean="none: G24 không viết Lean; thuật toán là một phép dựng hình bằng thước thẳng"}
+::: algorithm alg:plh-ruler-tangent (Vẽ tiếp tuyến kẻ từ một điểm chỉ bằng thước thẳng) {lean="none: G24 không viết Lean; thuật toán là một phép dựng hình bằng thước thẳng"}
 Cho trước: một đường tròn $\omega$ và một điểm $P$ nằm bên ngoài $\omega$.
 
 1. Vẽ hai đường thẳng đi qua $P$ và cắt $\omega$, một đường tại $A$, $B$ và một đường tại $C$, $D$.
@@ -96,5 +96,5 @@ Cho $\omega$ có tâm $(0, 0)$ và bán kính $2$.
 1. Tìm đường đối cực của $P = (4, 0)$ và của $X = (1, 1)$.
 2. Tìm các tiếp điểm của các tiếp tuyến kẻ từ $(4, 0)$.
 3. Trục $x$ cắt $\omega$ tại $C = (2, 0)$ và $D = (-2, 0)$. Tìm điểm $Q$ của trục $x$ nằm trên đường đối cực của $P = (4, 0)$, và tính $(C, D; P, Q)$.
-4. Dùng định lý La Hire và câu 1 để quyết định xem $X = (1, 1)$ có nằm trên đường đối cực của $P = (4, 0)$ hay không.
+4. Dùng định lý La Hire và câu 1 để xác định xem $X = (1, 1)$ có nằm trên đường đối cực của $P = (4, 0)$ hay không.
 :::

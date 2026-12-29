@@ -15,7 +15,7 @@ Bài toán này lấy từ kỳ thi ở Đài Bắc [@imo1998]. Gọi $I$ là t�
 *Từ hình vẽ đến ý tưởng.* Các tiếp tuyến kẻ từ $B$ tiếp xúc với đường tròn nội tiếp $\omega$ tại $M$ và $K$. Vậy $MK$ là đường đối cực của $B$, và nó vuông góc với $IB$. Khi đó đường thẳng $\ell = RS$ vuông góc với $IB$ tại $B$. Khi lấy $I$ làm gốc tọa độ, tích vô hướng của vectơ vị trí của hai điểm trên $\ell$ tách thành $\lvert IB \rvert^2$ và một tích của các độ dài đại số tính từ $B$. Phương tích của $B$ là $\lvert BM \rvert^2$, nên ta thử chỉ ra $\lvert BR \rvert \lvert BS \rvert = \lvert BM \rvert^2$, với $B$ nằm giữa $R$ và $S$.
 
 ::: proof
-Gọi $r$ là bán kính của $\omega$, và lấy $I$ làm gốc tọa độ. Theo định lý La Hire (c), $MK$ là đường đối cực của $B$, nên $MK \perp IB$, và $\ell \perp IB$. Mọi điểm của $\ell$ cách $I$ một khoảng ít nhất là $\lvert IB \rvert > r$, nên không có điểm nào của $\omega$ nằm trên $\ell$. Điểm $R$ không phải là $B$, vì nếu $R = B$ thì tiếp tuyến $BM$ gặp $\omega$ tại cả $L$. Tương tự, $S \ne B$.
+Gọi $r$ là bán kính của $\omega$, và lấy $I$ làm gốc tọa độ. Theo định lý La Hire (c), $MK$ là đường đối cực của $B$, nên $MK \perp IB$, và $\ell \perp IB$. Mọi điểm của $\ell$ cách $I$ một khoảng ít nhất là $\lvert IB \rvert > r$, nên không có điểm nào của $\omega$ nằm trên $\ell$. Điểm $R$ không phải là $B$, vì nếu $R = B$ thì tiếp tuyến $BM$ còn gặp $\omega$ tại $L$. Tương tự, $S \ne B$.
 
 *Độ dài.* Hai đường thẳng $MB$ và $KB$ là tiếp tuyến, và $\ell \parallel MK$. Vậy @prop:dan-tangent và các quy tắc của @prop:dan-laws cho
 $$ \measuredangle BMR \equiv \measuredangle MKL \equiv \measuredangle BSK , \qquad \measuredangle BRM \equiv \measuredangle KML \equiv \measuredangle BKS . $$

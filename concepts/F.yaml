@@ -9522,3 +9522,29 @@
     vi: ETCS
   home: F10/05-elementary-toposes/09-etop-etcs
   prerequisites: [well-pointed-topos, natural-numbers-object, axiom-of-choice]
+# F11 Homotopy Type Theory, Chapter 1
+# F11 Homotopy Type Theory, Chapter 1
+- id: judgmental-computation-rule
+  term:
+    en: judgmental computation rule
+    vi: quy tắc tính theo phán đoán
+  forms:
+    en: [judgmental computation rules]
+    vi: [các quy tắc tính theo phán đoán]
+  home: F11/01-martin-lof-type-theory/02-mltt-judgements
+  prerequisites: [eliminator, definitional-equality]
+- id: based-path-induction
+  term:
+    en: based path induction
+    vi: quy nạp đường có gốc
+  home: F11/01-martin-lof-type-theory/06-mltt-identity
+  prerequisites: [path-induction, identity-type]
+- id: type-theoretic-choice
+  term:
+    en: type-theoretic choice
+    vi: phép chọn trong lý thuyết kiểu
+  forms:
+    en: [type-theoretic axiom of choice]
+    vi: [tiên đề chọn trong lý thuyết kiểu]
+  home: F11/01-martin-lof-type-theory/08-mltt-logic
+  prerequisites: [pi-type, sigma-type, axiom-of-choice]

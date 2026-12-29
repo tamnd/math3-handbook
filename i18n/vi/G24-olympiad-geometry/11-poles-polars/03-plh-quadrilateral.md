@@ -1,7 +1,7 @@
 ---
 title: "Tứ giác điều hòa"
 source: content/G24-olympiad-geometry/11-poles-polars/03-plh-quadrilateral.md
-source_hash: "f5f4eca4"
+source_hash: "a62b93c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Nếu $ABCD$ là một tứ giác điều hòa thì đường thẳng $BD$ là �
 :::
 
 ::: proof
-Theo @cor:cir-semicircle (a), $\angle ABC = 90^\circ$ nếu $AC$ là đường kính. Ngược lại, nếu $\angle ABC = 90^\circ$ thì $B$ nằm trên đường tròn đường kính $AC$ (phần (b)), và theo @prop:cir-three-points, đường tròn này là $\Gamma$. Nếu $\angle ABC \ne 90^\circ$ thì hai tiếp tuyến tại $A$ và $C$ cắt nhau tại $T$. Điểm $T$ nằm trên $BD$ theo @prop:plh-harmonic-tangents (a), và nằm trên đường đối trung kẻ từ $B$ theo @prop:lgt-symmedian-tangents. Vì $T \ne B$, cả hai đường này đều là đường thẳng $BT$. Nếu $\angle ABC = 90^\circ$ thì cũng theo hai mệnh đề đó, đường thẳng $BD$ và đường đối trung đều đi qua $B$ và song song với các tiếp tuyến tại $A$ và $C$. Vậy chúng trùng nhau.
+Theo @cor:cir-semicircle (a), $\angle ABC = 90^\circ$ nếu $AC$ là đường kính. Ngược lại, nếu $\angle ABC = 90^\circ$ thì $B$ nằm trên đường tròn đường kính $AC$ (phần (b) của hệ quả đó), và theo @prop:cir-three-points, đường tròn này là $\Gamma$. Nếu $\angle ABC \ne 90^\circ$ thì hai tiếp tuyến tại $A$ và $C$ cắt nhau tại $T$. Điểm $T$ nằm trên $BD$ theo @prop:plh-harmonic-tangents (a), và nằm trên đường đối trung kẻ từ $B$ theo @prop:lgt-symmedian-tangents. Vì $T \ne B$, cả hai đường này đều là đường thẳng $BT$. Nếu $\angle ABC = 90^\circ$ thì cũng theo hai mệnh đề đó, đường thẳng $BD$ và đường đối trung đều đi qua $B$ và song song với các tiếp tuyến tại $A$ và $C$. Vậy chúng trùng nhau.
 :::
 
 Vì định nghĩa có tính đối xứng, $DB$ cũng là đường đối trung kẻ từ $D$ của tam giác $ADC$. Vậy đường đối trung kẻ từ $B$ của tam giác $ABC$ cắt lại đường tròn ngoại tiếp tại đúng điểm $D$ làm cho $ABCD$ trở thành tứ giác điều hòa.

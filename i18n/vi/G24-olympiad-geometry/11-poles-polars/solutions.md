@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G24-olympiad-geometry/11-poles-polars/solutions.md
-source_hash: "e92a7c85"
+source_hash: "879417be"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:plh-harmonic
 1. Từ $(0, 6; 2, d) = \dfrac{2 (d - 6)}{-4 d} = -1$ ta được $d = -6$. Với $M = 3$, $\overline{MC} \cdot \overline{MD} = (-1)(-9) = 9 = \lvert MA \rvert^2$.
 2. Theo @prop:plh-bisectors và tỉ số $\lvert PA \rvert / \lvert PB \rvert = 2$, ta có $\lvert CA \rvert = 2$, $\lvert CB \rvert = 1$, $\lvert DA \rvert = 6$ và $\lvert DB \rvert = 3$. Vậy $\lvert CD \rvert = 1 + 3 = 4$.
-3. Đó là trung điểm $M$, có điểm liên hợp là $\infty$, và hai điểm $A$ và $B$, khi đó tỉ số kép bằng $0$ hoặc không xác định.
+3. Đó là trung điểm $M$, có điểm liên hợp là $\infty$, và hai điểm $A$ và $B$, vì với hai điểm này, tỉ số kép bằng $0$ hoặc không xác định.
 4. Không. Vì $\lvert MC \rvert \lvert MD \rvert = \lvert MA \rvert^2$ nên hai độ dài $\lvert MC \rvert$ và $\lvert MD \rvert$ không thể cùng nhỏ hơn $\lvert MA \rvert$.
 :::
 
@@ -50,7 +50,7 @@ reviewed_by: ""
 ## Lời giải các bài tập
 
 ::: solution exr:plh-harmonic-mean
-Theo định nghĩa, $(A, B; C, D) = \dfrac{c (d - b)}{(c - b) d}$. Giá trị này là $-1$ khi và chỉ khi $c(d - b) = -d(c - b)$, tức là $2cd = bc + bd$. Chia cho $bcd \ne 0$, ta được $2/b = 1/c + 1/d$. Vậy $b$ là trung bình điều hòa của $c$ và $d$.
+Theo định nghĩa, $(A, B; C, D) = \dfrac{c (d - b)}{(c - b) d}$. Giá trị này là $-1$ khi và chỉ khi $c(d - b) = -d(c - b)$, tức là $2cd = bc + bd$. Chia cho $bcd \ne 0$, ta thấy điều này tương đương với $2/b = 1/c + 1/d$. Vậy $b$ là trung bình điều hòa của $c$ và $d$.
 
 Với $b = 10$ và $c = 4$, $1/d = 1/5 - 1/4 = -1/20$, nên $d = -20$. Kiểm tra: $(0, 10; 4, -20) = \dfrac{4 \cdot (-30)}{(-6)(-20)} = -1$.
 :::
@@ -70,7 +70,7 @@ Với $X$, ta có $\lvert XN \rvert^2 = (\tfrac{9}{10})^2 + (\tfrac65)^2 = \tfra
 :::
 
 ::: solution exr:plh-fourth-harmonic
-Vì $AQ \nparallel FB$ và $BQ \nparallel FA$ nên hai điểm $U$ và $V$ tồn tại. Điểm $Q$ không nằm trên $FA$, $FB$ hoặc $\ell$, nên trong bốn đường thẳng $FA$, $FB$, $AQ$, $BQ$ không có ba đường nào cùng đi qua một điểm. Chúng cắt nhau tại $F$, $A$, $B$, $Q$, $U$, $V$, với các cặp điểm đối diện $\{F, Q\}$, $\{A, B\}$, $\{U, V\}$.
+Vì $AQ \nparallel FB$ và $BQ \nparallel FA$ nên hai điểm $U$ và $V$ tồn tại. Điểm $Q$ không nằm trên đường nào trong ba đường thẳng $FA$, $FB$ và $\ell$, nên trong bốn đường thẳng $FA$, $FB$, $AQ$, $BQ$ không có ba đường nào cùng đi qua một điểm. Chúng cắt nhau tại $F$, $A$, $B$, $Q$, $U$, $V$, với các cặp điểm đối diện $\{F, Q\}$, $\{A, B\}$, $\{U, V\}$.
 
 Áp dụng @thm:plh-quadrilateral với $A$, $U$, $B$, $V$, $Q$, $F$ lần lượt thay cho $A$, $B$, $C$, $D$, $E$, $F$. Đường chéo $AB$ cắt $UV$ tại $D$ và cắt $FQ$ tại $C$, nên $(A, B; D, C) = -1$, và $(A, B; C, D) = -1$. Theo phần (b), nếu $UV \parallel \ell$ thì $C$ là trung điểm, và trường hợp này đã bị loại.
 :::
@@ -114,28 +114,28 @@ Vì hai giá trị bằng nhau nên $(x + p)(y + p) = (x - p)(y - p)$, do đó $
 :::
 
 ::: solution exr:plh-imo1990
-Đường thẳng $EC$ là $ED$, và đường thẳng $ME$ cũng là $MA$ và $MB$. Theo @prop:dan-tangent cho đường tròn $DEM$, $\measuredangle(EG, EC) \equiv \measuredangle EMD = \measuredangle BMD = \measuredangle AMD$. Theo @thm:dan-concyclic, $\measuredangle ECG = \measuredangle DCA \equiv \measuredangle DBM$ và $\measuredangle ECF = \measuredangle DCB \equiv \measuredangle DAM$.
+Đường thẳng $EC$ cũng là $ED$, và đường thẳng $ME$ cũng là $MA$ và $MB$. Theo @prop:dan-tangent cho đường tròn $DEM$, $\measuredangle(EG, EC) \equiv \measuredangle EMD = \measuredangle BMD = \measuredangle AMD$. Theo @thm:dan-concyclic, $\measuredangle ECG = \measuredangle DCA \equiv \measuredangle DBM$ và $\measuredangle ECF = \measuredangle DCB \equiv \measuredangle DAM$.
 
 Vậy hai góc định hướng của tam giác $GEC$ là số đối của hai góc định hướng của tam giác $DMB$, và điều này cũng đúng với cặp góc thứ ba theo @prop:dan-triangle-sum. Theo @prop:dan-signed và @thm:law-sines, $\lvert EG \rvert / \lvert CE \rvert = \lvert MD \rvert / \lvert MB \rvert$. Tương tự, từ hai tam giác $FEC$ và $DMA$, $\lvert EF \rvert / \lvert CE \rvert = \lvert MD \rvert / \lvert MA \rvert$. Vậy
 $$ \frac{EG}{EF} = \frac{\lvert MA \rvert}{\lvert MB \rvert} = \frac{t}{1 - t} . $$
 :::
 
 ::: solution exr:plh-brocard-parallel
-Phép đối xứng qua trục $y$ đổi chỗ $A$ với $B$ và $C$ với $D$, nên nó đổi chỗ hai đường thẳng $AD$ và $BC$, và đổi chỗ $AC$ và $BD$. Vậy mỗi cặp đường thẳng cắt nhau trên trục này. Trên $AD$, điểm có $x = 0$ ứng với tham số $a/(a + c)$, và trên $AC$, điểm đó ứng với tham số $a/(a - c)$. Vậy
+Phép đối xứng qua trục $y$ đổi chỗ $A$ với $B$ và $C$ với $D$, nên nó đổi chỗ hai đường thẳng $AD$ và $BC$, và đổi chỗ $AC$ và $BD$. Vậy mỗi cặp đường thẳng cắt nhau trên trục này. Trên $AD$, điểm có $x = 0$ ứng với tham số $a/(a + c)$ tính từ $A$, và trên $AC$, điểm đó ứng với tham số $a/(a - c)$ tính từ $A$. Vậy
 $$ Q = \left(0, \frac{hc + ak}{a + c}\right), \qquad R = \left(0, \frac{ak - hc}{a - c}\right) . $$
 Với $a^2 = 1 - h^2$ và $c^2 = 1 - k^2$, $Q \cdot R = \dfrac{a^2 k^2 - h^2 c^2}{a^2 - c^2} = \dfrac{k^2 - h^2}{k^2 - h^2} = 1$. Vậy $Q \ne O$, và $R$ nằm trên đường đối cực của $Q$ theo @prop:plh-la-hire (a).
 :::
 
 ::: hint exr:plh-ruler-tangent-point
-Vẽ $A$, $B$, $C$, $D$ trên $\omega$. Theo @lem:plh-diagonal-polar cho $U$, $A$, $B$, $C$, đường đối cực của $UA \cap BC$ là đường thẳng $XY$, với $X = UC \cap AB$ và $Y = UB \cap AC$. Tương tự, $U$, $A$, $B$, $D$ cho một đường thẳng $X'Y'$. Cả hai cực đều nằm trên $UA$, nên cả hai đường thẳng đều đi qua cực $Z$ của $UA$ (@prop:plh-la-hire (b)). Khi đó $Z = XY \cap X'Y'$, và $UZ$ là tiếp tuyến tại $U$. Nếu hai đường thẳng cần cắt nhau lại song song, hãy chọn các điểm khác trên $\omega$.
+Vẽ $A$, $B$, $C$, $D$ trên $\omega$. Theo @lem:plh-diagonal-polar cho $U$, $A$, $B$, $C$, đường đối cực của $UA \cap BC$ là đường thẳng $XY$, với $X = UC \cap AB$ và $Y = UB \cap AC$. Tương tự, $U$, $A$, $B$, $D$ cho một đường thẳng $X'Y'$. Cực của hai đường thẳng này đều nằm trên $UA$, nên cả hai đường thẳng đều đi qua cực $Z$ của $UA$ (@prop:plh-la-hire (b)). Khi đó $Z = XY \cap X'Y'$, và $UZ$ là tiếp tuyến tại $U$. Nếu hai đường thẳng cần cắt nhau lại song song, hãy chọn các điểm khác trên $\omega$.
 :::
 
 ::: hint exr:plh-self-polar
-Đường đối cực của $P$ là $QR$, và đường này vuông góc với $OP$, nên $O$ nằm trên đường cao kẻ từ $P$. Theo @prop:plh-la-hire (a), $P \cdot Q = Q \cdot R = R \cdot P = r^2$. Vậy $(Q - P) \cdot (R - P) = \lvert OP \rvert^2 - r^2$: góc tại $P$ tù khi và chỉ khi $P$ nằm bên trong $\omega$. Nếu không có góc nào tù, hãy viết $O = \alpha P + \beta Q + \gamma R$ với $\alpha, \beta, \gamma \ge 0$ có tổng bằng $1$, và tính $O \cdot P = 0$ để có mâu thuẫn.
+Đường đối cực của $P$ là $QR$, và đường này vuông góc với $OP$, nên $O$ nằm trên đường cao kẻ từ $P$. Theo @prop:plh-la-hire (a), $P \cdot Q = Q \cdot R = R \cdot P = r^2$. Vậy $(Q - P) \cdot (R - P) = \lvert OP \rvert^2 - r^2$: góc tại $P$ tù khi và chỉ khi $P$ nằm bên trong $\omega$. Nếu không có góc nào tù, hãy viết $O = \alpha P + \beta Q + \gamma R$ với $\alpha, \beta, \gamma \ge 0$ có tổng bằng $1$, và tính $O \cdot P = 0$ để đi đến mâu thuẫn.
 :::
 
 ::: hint exr:plh-imo2017
-Trước hết, $\measuredangle(KR, KA) \equiv \measuredangle RSJ = \measuredangle TSJ \equiv \measuredangle(AT, AK)$, nên $KR \parallel AT$. Gọi $K^*$ là ảnh đối xứng của $K$ qua $S$. Khi đó $RKTK^*$ là hình bình hành, nên $K^*$ nằm trên $AT$ và $TK \parallel RK^*$. Theo @prop:dan-tangent, $\measuredangle RAK^* = \measuredangle(\ell, RK) \equiv \measuredangle RSK$, nên $A$, $R$, $S$, $K^*$ cùng nằm trên một đường tròn. Khi đó $\measuredangle(TK, TS) = \measuredangle K^*RS \equiv \measuredangle K^*AS = \measuredangle TAS \equiv \measuredangle TJS$. Kết thúc bằng @prop:dan-tangent.
+Trước hết, $\measuredangle(KR, KA) \equiv \measuredangle RSJ = \measuredangle TSJ \equiv \measuredangle(AT, AK)$, nên $KR \parallel AT$. Gọi $K^*$ là ảnh đối xứng của $K$ qua $S$. Khi đó $RKTK^*$ là hình bình hành, nên $K^*$ nằm trên $AT$ và $TK \parallel RK^*$. Theo @prop:dan-tangent, $\measuredangle RAK^* = \measuredangle(\ell, RK) \equiv \measuredangle RSK$, nên $A$, $R$, $S$, $K^*$ cùng nằm trên một đường tròn. Khi đó $\measuredangle(TK, TS) = \measuredangle K^*RS \equiv \measuredangle K^*AS = \measuredangle TAS \equiv \measuredangle TJS$. Cuối cùng, áp dụng @prop:dan-tangent.
 :::
 
 ::: solution exr:plh-imo2010
