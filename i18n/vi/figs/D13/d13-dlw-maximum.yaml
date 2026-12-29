@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-dlw-maximum.py in Vietnamese.
+alt:
+  d13-dlw-maximum: "Chín chấm trên một lưới vuông đứng trên một góc, với tập gồm a_1 và b_1 ở dưới cùng và tập gồm a_3 và b_3 ở trên cùng. Mỗi chấm được ghi tập của nó, gồm a_i và b_j. Đi lên và sang phải làm tăng i, và đi lên và sang trái làm tăng j. Các đoạn thẳng nối các chấm khác nhau một bước theo i hoặc theo j."
