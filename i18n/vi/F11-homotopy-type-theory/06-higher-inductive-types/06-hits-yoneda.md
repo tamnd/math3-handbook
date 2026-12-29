@@ -17,7 +17,7 @@ Khi đó $X \simeq X'$. Chứng minh không dùng tiên đề nào.
 Các đường $\nu(h, f)$ là điều kiện về tính tự nhiên. Đó là một đường cho mỗi $f$ và mỗi $h$, và không cần điều kiện nào trên các đường này. Vũ trụ $\mathcal{U}_i$ mà $Y$ chạy trên đó phải chứa $X$ và $X'$, vì chứng minh lấy $Y := X$ và $Y := X'$.
 
 ::: proof
-Đặt $r := e_X(\mathrm{id}_X) : X' \to X$. Cho $e'$ là một nghịch đảo của $e_{X'}$, với $\varepsilon(u) : e_{X'}(e'(u)) = u$, và đặt $s := e'(\mathrm{id}_{X'}) : X \to X'$. Khi đó $\varepsilon(\mathrm{id}_{X'}) : e_{X'}(s) = \mathrm{id}_{X'}$. Ta chỉ ra rằng cả hai hợp thành của $r$ và $s$ đều bằng ánh xạ đồng nhất.
+Đặt $r := e_X(\mathrm{id}_X) : X' \to X$. Gọi $e'$ là một nghịch đảo của $e_{X'}$, với $\varepsilon(u) : e_{X'}(e'(u)) = u$, và đặt $s := e'(\mathrm{id}_{X'}) : X \to X'$. Khi đó $\varepsilon(\mathrm{id}_{X'}) : e_{X'}(s) = \mathrm{id}_{X'}$. Ta chỉ ra rằng cả hai hợp thành của $r$ và $s$ đều bằng ánh xạ đồng nhất.
 
 Hợp thành $s \circ r$. Lấy $f := \mathrm{id}_X$ và $h := s$, với $Y := X$ và $Z := X'$. Vì $s \circ \mathrm{id}_X \equiv s$ theo quy tắc η, tính tự nhiên cho
 $$ s \circ r \equiv s \circ e_X(\mathrm{id}_X) = e_{X'}(s \circ \mathrm{id}_X) \equiv e_{X'}(s) = \mathrm{id}_{X'}, $$
@@ -37,7 +37,7 @@ với mọi $h : Y \to Z$, $f : X \to Y$ và $f' : X' \to Y$. Khi đó $X \simeq
 :::
 
 ::: proof
-Cho $\gamma_Y$ là một nghịch đảo của $\alpha'_Y$, với $\varepsilon_Y : \alpha'_Y \circ \gamma_Y \sim \mathrm{id}$, và đặt $e_Y := \gamma_Y \circ \alpha_Y$. Đó là một tương đương theo @prop:eqvt-two-of-three. Với $f : X \to Y$ và $h : Y \to Z$, có một dãy đường
+Gọi $\gamma_Y$ là một nghịch đảo của $\alpha'_Y$, với $\varepsilon_Y : \alpha'_Y \circ \gamma_Y \sim \mathrm{id}$, và đặt $e_Y := \gamma_Y \circ \alpha_Y$. Đó là một tương đương theo @prop:eqvt-two-of-three. Với $f : X \to Y$ và $h : Y \to Z$, có một dãy đường
 $$ \begin{aligned} \alpha'_Z(h \circ e_Y(f)) &= D(h)(\alpha'_Y(e_Y(f))) = D(h)(\alpha_Y(f)) \\ &= \alpha_Z(h \circ f) = \alpha'_Z(e_Z(h \circ f)). \end{aligned} $$
 Đường thứ nhất là điều kiện về $\alpha'$ với $f' := e_Y(f)$. Đường thứ hai là $\mathrm{ap}_{D(h)}$ trên $\varepsilon_Y(\alpha_Y(f))$. Đường thứ ba là nghịch đảo của điều kiện về $\alpha$. Đường thứ tư là nghịch đảo của $\varepsilon_Z(\alpha_Z(h \circ f))$. Vì $\alpha'_Z$ là một tương đương, @thm:eqvt-ap-equivalence biến dãy này thành một đường $\nu(h, f) : h \circ e_Y(f) = e_Z(h \circ f)$. Bây giờ ta áp dụng được @lem:hits-yoneda.
 :::
@@ -48,5 +48,5 @@ Hàm $D(h)$ không cần tôn trọng ánh xạ đồng nhất hay hợp thành,
 
 1. Trong chứng minh của @lem:hits-yoneda, hãy viết kiểu của $r$, $s$, $s \circ r$ và $r \circ s$.
 2. Vì sao vũ trụ của $Y$ không thể nhỏ hơn một vũ trụ chứa $X$ và $X'$?
-3. Cho $D(Y) := Y \times Y$ và $D(h)(y_1, y_2) := (h(y_1), h(y_2))$. Hãy tìm một kiểu $X$ với một tương đương $(X \to Y) \simeq D(Y)$ thỏa mãn điều kiện của @cor:hits-yoneda-data.
+3. Đặt $D(Y) := Y \times Y$ và $D(h)(y_1, y_2) := (h(y_1), h(y_2))$. Hãy tìm một kiểu $X$ với một tương đương $(X \to Y) \simeq D(Y)$ thỏa mãn điều kiện của @cor:hits-yoneda-data.
 :::

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:hits-circle-double {level=1}
-Định nghĩa $d : S^1 \to S^1$ bằng đệ quy, với $d(\mathrm{base}) \equiv \mathrm{base}$ và một đường $\mathrm{ap}_d(\mathrm{loop}) = \mathrm{loop} \bullet \mathrm{loop}$. Sau đó hãy tìm một đường từ $\mathrm{ap}_d(\mathrm{loop}^{-1})$ tới một phép nối các bản sao của $\mathrm{loop}^{-1}$.
+Định nghĩa $d : S^1 \to S^1$ nhờ đệ quy, với $d(\mathrm{base}) \equiv \mathrm{base}$ và một đường $\mathrm{ap}_d(\mathrm{loop}) = \mathrm{loop} \bullet \mathrm{loop}$. Sau đó hãy tìm một đường từ $\mathrm{ap}_d(\mathrm{loop}^{-1})$ tới một phép nối các bản sao của $\mathrm{loop}^{-1}$.
 :::
 
 ::: exercise exr:hits-suspension-small {level=1}
@@ -35,7 +35,7 @@ Cho $(A, a_0)$, $(B, b_0)$ và $(C, c_0)$ là các kiểu có điểm gốc. Ch�
 :::
 
 ::: exercise exr:hits-interval-funext {level=2}
-Cho $I$ là đối tích thớ của $\mathbf{1} \leftarrow \mathbf{1} \rightarrow \mathbf{1}$, với các điểm $0 := \mathrm{inl}(\star)$ và $1 := \mathrm{inr}(\star)$ và đường $\mathrm{seg} := \mathrm{glue}(\star)$.
+Gọi $I$ là đối tích thớ của $\mathbf{1} \leftarrow \mathbf{1} \rightarrow \mathbf{1}$, với các điểm $0 := \mathrm{inl}(\star)$ và $1 := \mathrm{inr}(\star)$ và đường $\mathrm{seg} := \mathrm{glue}(\star)$.
 
 1. Chứng minh rằng $I$ co rút được.
 2. Cho $f, g : A \to B$ và $H : f \sim g$. Hãy dùng đệ quy trên $I$ và các quy tắc của nó trên các điểm để dựng một đường $f = g$. Không dùng tính ngoại diên của hàm và không dùng tính đơn trị.
@@ -50,7 +50,7 @@ Chứng minh $(S^1 \to \mathcal{U}_i) \simeq \sum_{X : \mathcal{U}_i} (X \simeq 
 :::
 
 ::: exercise exr:hits-cycles {level=2 compute=true}
-Cho $\sigma$ là hoán vị của @ex:hits-two-cycles, và $T := \sum_{z : S^1} P_{(\mathrm{Fin}(5), \sigma)}(z)$. Chứng minh rằng với $x, y : \mathrm{Fin}(5)$, có một đường $(\mathrm{base}, x) = (\mathrm{base}, y)$ trong $T$ khi $x$ và $y$ nằm trong cùng một chu trình, và có một ánh xạ $((\mathrm{base}, x) = (\mathrm{base}, y)) \to \mathbf{0}$ khi chúng không nằm trong cùng một chu trình. Sau đó hãy dùng chương trình trong examples/F11/pushouts để đếm, với các hoán vị ngẫu nhiên, số chu trình và số thành phần liên thông của đồ thị của xuyến ánh xạ.
+Gọi $\sigma$ là hoán vị của @ex:hits-two-cycles, và $T := \sum_{z : S^1} P_{(\mathrm{Fin}(5), \sigma)}(z)$. Chứng minh rằng với $x, y : \mathrm{Fin}(5)$, có một đường $(\mathrm{base}, x) = (\mathrm{base}, y)$ trong $T$ khi $x$ và $y$ nằm trong cùng một chu trình, và có một ánh xạ $((\mathrm{base}, x) = (\mathrm{base}, y)) \to \mathbf{0}$ khi chúng không nằm trong cùng một chu trình. Sau đó hãy dùng chương trình trong examples/F11/pushouts để đếm, với các hoán vị ngẫu nhiên, số chu trình và số thành phần liên thông của đồ thị của xuyến ánh xạ.
 :::
 
 ::: exercise exr:hits-join-graph {level=2 compute=true}
@@ -58,7 +58,7 @@ Hãy vẽ $\mathrm{Fin}(m) * \mathrm{Fin}(n)$ như một đồ thị, giống nh
 :::
 
 ::: exercise exr:hits-euler {level=2 compute=true}
-Cho $A$, $B$ và $C$ là các phức tế bào hữu hạn, và cho hai ánh xạ là các ánh xạ tế bào. Trong tô pô, đối tích thớ đồng luân của $B \leftarrow A \rightarrow C$ là trụ ánh xạ kép. Chứng minh $\chi(B \sqcup^A C) = \chi(B) + \chi(C) - \chi(A)$ với đặc trưng Euler. Từ đó hãy tính $\chi(\Sigma A)$ và $\chi(A * B)$, và kiểm tra các giá trị cho các mặt cầu bằng chương trình. Đây là một phát biểu về các phức hữu hạn, và nó không chứng minh định lý nào của lý thuyết kiểu.
+Giả sử $A$, $B$ và $C$ là các phức tế bào hữu hạn, và hai ánh xạ là các ánh xạ tế bào. Trong tô pô, đối tích thớ đồng luân của $B \leftarrow A \rightarrow C$ là trụ ánh xạ kép. Chứng minh $\chi(B \sqcup^A C) = \chi(B) + \chi(C) - \chi(A)$ với đặc trưng Euler. Từ đó hãy tính $\chi(\Sigma A)$ và $\chi(A * B)$, và kiểm tra các giá trị cho các mặt cầu bằng chương trình. Đây là một phát biểu về các phức hữu hạn, và nó không chứng minh định lý nào của lý thuyết kiểu.
 :::
 
 ::: exercise exr:hits-join-assoc {level=3}

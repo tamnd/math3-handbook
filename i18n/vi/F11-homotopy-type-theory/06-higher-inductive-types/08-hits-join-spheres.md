@@ -14,17 +14,17 @@ Cho $j : W \to V$, $y : V$, $\gamma : \prod_{x : W} (j(x) = y)$ và $p : x = x'$
 1. Với $u : j(x) = y$ và $v : j(x') = y$, có một tương đương
 $$ \mathrm{conv}_p : \bigl(u =^{z \mapsto j(z) = y}_p v\bigr) \simeq \bigl(\mathrm{ap}_j(p) = u \bullet v^{-1}\bigr). $$
 Đặt $\omega(\gamma, p) := \mathrm{conv}_p(\mathrm{apd}_\gamma(p)) : \mathrm{ap}_j(p) = \gamma(x) \bullet \gamma(x')^{-1}$.
-2. Cho $t : V \to Y$, và viết $t\gamma := \lambda x.\, \mathrm{ap}_t(\gamma(x))$, một họ đường $t(j(x)) = t(y)$. Cho $H : \mathrm{ap}_{t \circ j}(p) = \mathrm{ap}_t(\mathrm{ap}_j(p))$ là nghịch đảo của đường trong phần 3 của @prop:pths-ap-laws, và cho $K : \mathrm{ap}_t(\gamma(x)) \bullet \mathrm{ap}_t(\gamma(x'))^{-1} = \mathrm{ap}_t(\gamma(x) \bullet \gamma(x')^{-1})$ là nghịch đảo của đường có được từ các phần 1 và 2. Khi đó có một đường
+2. Cho $t : V \to Y$, và viết $t\gamma := \lambda x.\, \mathrm{ap}_t(\gamma(x))$, một họ đường $t(j(x)) = t(y)$. Gọi $H : \mathrm{ap}_{t \circ j}(p) = \mathrm{ap}_t(\mathrm{ap}_j(p))$ là nghịch đảo của đường trong phần 3 của @prop:pths-ap-laws, và cho $K : \mathrm{ap}_t(\gamma(x)) \bullet \mathrm{ap}_t(\gamma(x'))^{-1} = \mathrm{ap}_t(\gamma(x) \bullet \gamma(x')^{-1})$ là nghịch đảo của đường có được từ các phần 1 và 2. Khi đó có một đường
 $$ \omega(t\gamma, p) \bullet K = H \bullet \mathrm{ap}_{\mathrm{ap}_t}(\omega(\gamma, p)). $$
 :::
 
 ::: proof
-Phần 1, bằng quy nạp đường có gốc theo $p$. Tại $\mathrm{refl}_x$, kiểu ở vế trái là $u = v$ và kiểu ở vế phải là $\mathrm{refl} = u \bullet v^{-1}$. Cho $\kappa_u : \mathrm{refl} = u \bullet u^{-1}$ là nghịch đảo của đường trong luật nghịch đảo, và đặt $\mathrm{conv}_{\mathrm{refl}}(e) := \kappa_u \bullet \mathrm{ap}_{w \mapsto u \bullet w^{-1}}(e)$. Ánh xạ $w \mapsto u \bullet w^{-1}$ có nghịch đảo là $w' \mapsto (u^{-1} \bullet w')^{-1}$, theo các luật grupoit của @sec:pths-concatenation. Vậy $\mathrm{ap}$ của nó là một tương đương theo @thm:eqvt-ap-equivalence. Phép nối với $\kappa_u$ cũng là một tương đương.
+Phần 1, bằng quy nạp đường có gốc theo $p$. Tại $\mathrm{refl}_x$, kiểu ở vế trái là $u = v$ và kiểu ở vế phải là $\mathrm{refl} = u \bullet v^{-1}$. Gọi $\kappa_u : \mathrm{refl} = u \bullet u^{-1}$ là nghịch đảo của đường trong luật nghịch đảo, và đặt $\mathrm{conv}_{\mathrm{refl}}(e) := \kappa_u \bullet \mathrm{ap}_{w \mapsto u \bullet w^{-1}}(e)$. Ánh xạ $w \mapsto u \bullet w^{-1}$ có nghịch đảo là $w' \mapsto (u^{-1} \bullet w')^{-1}$, theo các luật grupoit của @sec:pths-concatenation. Vậy $\mathrm{ap}$ của nó là một tương đương theo @thm:eqvt-ap-equivalence. Phép nối với $\kappa_u$ cũng là một tương đương.
 
 Phần 2, bằng quy nạp đường có gốc theo $p$. Tại $\mathrm{refl}_x$, cả hai hạng thức $\mathrm{apd}(\mathrm{refl})$ là $\mathrm{refl}$, nên đường cần dựng là $\kappa_{\mathrm{ap}_t(q)} \bullet K = \mathrm{refl} \bullet \mathrm{ap}_{\mathrm{ap}_t}(\kappa_q)$ với $q := \gamma(x)$. Ta dựng nó cho mọi $q : j(x) = y$ với $y$ tự do, bằng quy nạp đường có gốc theo $q$. Mỗi luật của @sec:pths-concatenation và của @prop:pths-ap-laws được định nghĩa bằng quy nạp đường, với $\mathrm{refl}$ trong trường hợp cơ sở. Vậy tại $q \equiv \mathrm{refl}$, cả hai vế đều tính ra $\mathrm{refl}$, và $\mathrm{refl}$ là đường cần tìm.
 :::
 
-Bây giờ cố định $A, B : \mathcal{U}_i$. Dữ liệu cho cả hai vế là một cặp điểm, hai họ đường, và một họ đường giữa các đường. Với $Y : \mathcal{U}_i$, cho $D(Y)$ là kiểu của các bộ $(n, s, m, q, r)$ với
+Bây giờ cố định $A, B : \mathcal{U}_i$. Dữ liệu cho cả hai vế là một cặp điểm, hai họ đường, và một họ đường giữa các đường. Với $Y : \mathcal{U}_i$, gọi $D(Y)$ là kiểu của các bộ $(n, s, m, q, r)$ với
 $$ n, s : Y, \quad m : A \to (n = s), \quad q : B \to (n = s), \quad r : \prod_{a : A} \prod_{b : B} \bigl(m(a) = q(b)\bigr). $$
 Ba thành phần cuối tạo thành một ánh xạ đi ra từ $A * B$ và đi vào $n = s$, theo phần 1 của @prop:hits-joins-maps. Không có điểm gốc nào: $n$ và $s$ là các điểm bất kỳ của $Y$. Với $h : Y \to Z$, đặt
 $$ D(h)(n, s, m, q, r) := \bigl(h(n), h(s), \mathrm{ap}_h \circ m, \mathrm{ap}_h \circ q, \lambda a.\, \lambda b.\, \mathrm{ap}_{\mathrm{ap}_h}(r(a)(b))\bigr). $$
@@ -42,7 +42,7 @@ Chứng minh có bốn bước.
 4. Chứng minh rằng ánh xạ cho $(\Sigma A) * B$ là một tương đương.
 
 ::: proof
-Bước 1. Cho $t : Y \to Y'$, $h : Y' \to Z$ và $d := (n, s, m, q, r)$. Cả hai vế có hai thành phần đầu là $h(t(n))$ và $h(t(s))$. Cho $\lambda(p) : \mathrm{ap}_{h \circ t}(p) = \mathrm{ap}_h(\mathrm{ap}_t(p))$ là nghịch đảo của đường trong phần 3 của @prop:pths-ap-laws. Lấy $H := \lambda \circ m$ và $K := \lambda \circ q$. Hình vuông tại $a, b$ đòi hỏi
+Bước 1. Cho $t : Y \to Y'$, $h : Y' \to Z$ và $d := (n, s, m, q, r)$. Cả hai vế có hai thành phần đầu là $h(t(n))$ và $h(t(s))$. Gọi $\lambda(p) : \mathrm{ap}_{h \circ t}(p) = \mathrm{ap}_h(\mathrm{ap}_t(p))$ là nghịch đảo của đường trong phần 3 của @prop:pths-ap-laws. Lấy $H := \lambda \circ m$ và $K := \lambda \circ q$. Hình vuông tại $a, b$ đòi hỏi
 $$ \mathrm{ap}_{\mathrm{ap}_{h \circ t}}(r(a)(b)) \bullet \lambda(q(b)) = \lambda(m(a)) \bullet \mathrm{ap}_{\mathrm{ap}_h}(\mathrm{ap}_{\mathrm{ap}_t}(r(a)(b))). $$
 Quy nạp đường có gốc theo $r(a)(b)$, với đầu mút $q(b)$ tự do, đưa điều này về $\mathrm{refl} \bullet \lambda(p) = \lambda(p)$, chính là $\mathrm{lu}$.
 
@@ -52,7 +52,7 @@ Trong $d'_0$, thành phần cuối có được từ phần 1 của @lem:hits-gl
 
 Bước 3. Cho $G : \Sigma(A * B) \to Y$ và đặt $M_G := \lambda z.\, \mathrm{ap}_G(\mathrm{merid}(z))$. Phần 2 của @prop:hits-suspension-maps đưa $G$ tới $(G(\mathrm{N}), G(\mathrm{S}), M_G)$. Phần 1 của @prop:hits-joins-maps, cho các ánh xạ đi vào $G(\mathrm{N}) = G(\mathrm{S})$, đưa $M_G$ tới $(M_G \circ \mathrm{inl}, M_G \circ \mathrm{inr}, \lambda a.\, \lambda b.\, \mathrm{ap}_{M_G}(\mathrm{glue}(a, b)))$. Cùng với @thm:eqvt-total, hợp thành là một tương đương $(\Sigma(A * B) \to Y) \simeq D(Y)$. Nó trùng với $\alpha_Y(G)$ trong bốn thành phần đầu theo quy tắc tính. Trong thành phần cuối, phần 3 của @prop:pths-ap-laws cho $\mathrm{ap}_{M_G}(\mathrm{glue}(a, b)) = \mathrm{ap}_{\mathrm{ap}_G}(\mathrm{ap}_{\mathrm{merid}}(\mathrm{glue}(a, b)))$, vì $M_G \equiv \mathrm{ap}_G \circ \mathrm{merid}$. Vậy $\alpha_Y$ đồng luân với một tương đương, và @lem:eqvt-homotopic-equivalence cho thấy chính nó là một tương đương.
 
-Bước 4. Cho $E(Y)$ là kiểu của các bộ $(n, s, m, k, u, v, c)$ với $n, s : Y$, $m : A \to (n = s)$, $k : B \to Y$ và
+Bước 4. Gọi $E(Y)$ là kiểu của các bộ $(n, s, m, k, u, v, c)$ với $n, s : Y$, $m : A \to (n = s)$, $k : B \to Y$ và
 $$ u : \prod_{b : B} n = k(b), \quad v : \prod_{b : B} s = k(b), \quad c : \prod_{a : A} \prod_{b : B} \bigl(m(a) = u(b) \bullet v(b)^{-1}\bigr). $$
 Với $t : (\Sigma A) * B \to Y$, đặt $k_1 := t \circ \mathrm{inl}$ và định nghĩa
 $$ \begin{aligned} F(t) := \bigl(&t(\mathrm{inl}(\mathrm{N})), t(\mathrm{inl}(\mathrm{S})), \lambda a.\, \mathrm{ap}_{k_1}(\mathrm{merid}(a)), t \circ \mathrm{inr}, \\ &\lambda b.\, \mathrm{ap}_t(\gamma_b(\mathrm{N})), \lambda b.\, \mathrm{ap}_t(\gamma_b(\mathrm{S})), \lambda a.\, \lambda b.\, \omega(t\gamma_b, \mathrm{merid}(a))\bigr). \end{aligned} $$

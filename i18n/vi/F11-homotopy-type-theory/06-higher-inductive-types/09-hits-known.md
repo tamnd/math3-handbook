@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương này thêm các kiểu quy nạp bậc cao vào các quy tắc của Chương 1 dưới dạng các lược đồ. Mỗi lược đồ có một quy tắc trên các điểm, đúng theo phán đoán, và một quy tắc trên các đường, chỉ đúng nhờ một đường có tên. Mục này nêu những gì các hệ khác và các mô hình cho ta. Ta trích dẫn các kết quả này. Không chứng minh nào của chương dùng chúng.
+Chương này thêm các kiểu quy nạp bậc cao vào các quy tắc của Chương 1 dưới dạng các lược đồ. Mỗi lược đồ có một quy tắc trên các điểm, đúng theo phán đoán, và một quy tắc trên các đường, đúng nhờ một đường có tên. Mục này nêu những gì các hệ khác và các mô hình cho ta. Ta trích dẫn các kết quả này. Không chứng minh nào của chương dùng chúng.
 
 **Các quy tắc lập phương.** Trong lý thuyết kiểu lập phương, một đường là một ánh xạ đi ra từ một đoạn trừu tượng, còn tính đơn trị và tính ngoại diên của hàm là các định lý [@cohen2018]. Coquand, Huber và Mörtberg đã mở rộng lý thuyết đó với các mặt cầu, xuyến, các phép treo, các phép chặt cụt và các đối tích thớ [@coquandhubermortberg2018]. Trong hệ của họ, mỗi hàm tạo đều có một quy tắc tính là một phán đoán, kể cả các hàm tạo đường. Vì vậy đường $\beta'_{S^1}(a, p)$ của @lem:hits-circle-rec trở thành một phán đoán ở đó, và nhiều đường của chương này trở thành $\mathrm{refl}$. Họ cũng chứng minh rằng các vũ trụ đóng dưới các kiểu này. Cubical Agda là một trợ lý chứng minh thực hiện các quy tắc ấy [@vezzosimortbergabel2021].
 
