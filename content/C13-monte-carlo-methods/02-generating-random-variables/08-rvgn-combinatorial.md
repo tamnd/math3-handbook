@@ -16,7 +16,7 @@ Let $a_0, \dots, a_{n-1}$ be distinct. For $i = n - 1, n - 2, \dots, 1$, draw $J
 The tuple $(J_{n-1}, \dots, J_1)$ takes $n (n - 1) \cdots 2 = n!$ values, each with the probability $1 / n!$. We show that different tuples give different orders. Position $n - 1$ is not touched after the first step, so the last item of the output is the item that stood at position $J_{n-1}$ at the start. So the output fixes $J_{n-1}$. The remaining steps shuffle the first $n - 1$ positions, and by induction on $n$ the output fixes $J_{n-2}, \dots, J_1$. An injective map between two sets of $n!$ elements is a bijection, so each order comes from exactly one tuple.
 :::
 
-This is the form of Durstenfeld [@durstenfeld1964]. It uses $n - 1$ random integers and $n - 1$ swaps. With seed $91$, our code turns $(1, 2, 3, 4, 5)$ into $(5, 2, 3, 1, 4)$.
+This is the **Fisher-Yates shuffle**, in the form of Durstenfeld [@durstenfeld1964]. It uses $n - 1$ random integers and $n - 1$ swaps. With seed $91$, our code turns $(1, 2, 3, 4, 5)$ into $(5, 2, 3, 1, 4)$.
 
 ```go file=examples/C13/rng/shuffle.go region=shuffle
 // Shuffle puts a in a uniform random order by the Fisher-Yates method in

@@ -1068,6 +1068,8 @@ symbols:
     concept: spectral-decomposition
     volume: A1
     local:
+      - scope: C13/02-generating-random-variables
+        meaning: 'the lattice of integer vectors c with c_1 + c_2 a + \dots + c_d a^{d-1} = 0 mod m, in the spectral test'
       - scope: F14/02-coherence
         meaning: 'the equivalence that sends an object A of a monoidal category to the module endofunctor $A \otimes -$'
       - scope: N6/12-riesz-representation
@@ -4188,6 +4190,8 @@ symbols:
     concept: golden-ratio
     volume: D1
     local:
+      - scope: C13/02-generating-random-variables
+        meaning: 'the integral of dx/(1 + x^2) over the real line, the half turn, used outside the normal density'
       - meaning: a contrast of the group means, a combination sum c_i mu_i with sum c_i = 0
         scope: P2/11-analysis-of-variance
       - meaning: the Cayley map z to i(1 + z)/(1 - z) from the disc to the upper half-plane
@@ -4580,6 +4584,8 @@ symbols:
     concept: standard-deviation
     volume: P1
     local:
+      - scope: C13/02-generating-random-variables
+        meaning: 'the uniform distribution on the sphere S^{d-1}'
       - scope: C4/09-interior-point
         meaning: the centering parameter, with the target sigma mu
       - scope: C3/12-conjugate-gradients
@@ -13680,6 +13686,8 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
+      - scope: C13/02-generating-random-variables
+        meaning: 'the rate of a Poisson process on the line'
       - scope: D14/12-hardness-of-approximation
         meaning: 'the approximation ratio'
       - scope: P7/05-m-estimators
@@ -24173,3 +24181,8 @@ symbols:
     meaning: the effective topos RT(K_1)
     concept: effective-topos
     volume: F10
+  # C13 Monte Carlo Methods, Chapter 2
+  - latex: 'C_h'
+    meaning: 'the region of points (u, v) with 0 < u \le \sqrt{h(v/u)} in the ratio of uniforms method'
+    concept: ratio-of-uniforms-method
+    volume: C13
