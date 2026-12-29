@@ -33,7 +33,7 @@ Heiberg dựng văn bản Hy Lạp của mình trên P và các bản chép tay 
 | ấn bản của Heiberg | 1883 tới 1888 | p. vii |
 | bản tiếng Anh của Heath | 1908 | trang tên sách |
 
-Ở mỗi lớp, các từ có thể thay đổi. Theon đã sửa văn bản ở một số chỗ (p. 46), và những người sao chép thêm các ghi chú ở lề, các *scholia*. Heiberg in các scholia trong tập thứ năm của ông [@heath1908, vol. II, p. 112]. Hai ghi chú trong số đó trở lại trong chương này: một ghi chú nêu tên Eudoxus (@sec:eucl-eudoxus) và một ghi chú về một vụ đắm tàu (@sec:eucl-incommensurable). Một scholium là một ghi chú muộn của một bàn tay không rõ là ai, nên nó thuật lại điều mà một người nào đó đã tin, không phải điều đã xảy ra.
+Ở mỗi lớp, các từ có thể thay đổi. Theon đã sửa văn bản ở một số chỗ (p. 46), và những người sao chép thêm các ghi chú ở lề, các *scholia*. Heiberg in các scholia trong tập thứ năm của ông [@heath1908, vol. II, p. 112]. Hai ghi chú trong số đó trở lại trong chương này: một ghi chú nêu tên Eudoxus (@sec:eucl-eudoxus) và một ghi chú về một vụ đắm tàu (@sec:eucl-incommensurable). Một scholium là một ghi chú muộn của một người viết không rõ là ai, nên nó thuật lại điều mà một người nào đó đã tin, không phải điều đã xảy ra.
 
 ::: check chk:eucl-elements
 

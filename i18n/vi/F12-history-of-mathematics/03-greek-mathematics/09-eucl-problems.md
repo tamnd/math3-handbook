@@ -56,7 +56,7 @@ Lời kể của Alexander tiếp tục: các hình trăng khuyết trên các c
 
 ## Các bài toán đã đi tới đâu
 
-Một hình trăng khuyết có thể cầu phương được, nhưng hình tròn thì không, bằng thước kẻ và compa. Cuốn A5 chứng minh ba điều không thể này. Hình lập phương là @thm:rcc-cube, góc 60 độ là @thm:rcc-trisection, và hình tròn là @prop:rcc-squaring. Tất cả dựa trên @thm:rcc-wantzel, và hình tròn còn cần định lý Lindemann rằng $\pi$ là số siêu việt, @prop:aclo-hermite-lindemann. Các lời giải Hy Lạp đã dùng những công cụ khác, chẳng hạn các đường cônic. Với các đường thẳng và các đường tròn, như trong bộ Elements, không có lời giải.
+Bằng thước kẻ và compa, một hình trăng khuyết có thể cầu phương được, nhưng hình tròn thì không. Cuốn A5 chứng minh ba điều không thể này. Hình lập phương là @thm:rcc-cube, góc 60 độ là @thm:rcc-trisection, và hình tròn là @prop:rcc-squaring. Tất cả dựa trên @thm:rcc-wantzel, và hình tròn còn cần định lý Lindemann rằng $\pi$ là số siêu việt, @prop:aclo-hermite-lindemann. Các lời giải Hy Lạp đã dùng những công cụ khác, chẳng hạn các đường cônic. Với các đường thẳng và các đường tròn, như trong bộ Elements, không có lời giải.
 
 ::: check chk:eucl-problems
 

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương 2 đã tìm thấy trên một tấm đất sét đường chéo của một hình vuông bằng $1;24,51,10$ lần cạnh (@sec:meso-ybc7289). Các nhà hình học Hy Lạp đặt một câu hỏi sắc hơn. Có một độ dài nào đặt vừa khít một số nguyên lần vào cạnh và cũng đặt vừa khít một số nguyên lần vào đường chéo không? Họ đã chứng minh rằng không có độ dài nào như thế. Chương này theo dõi ba điều đã nảy sinh từ chứng minh đó. Đó là một lý thuyết tỉ số không cần độ đo chung, phương pháp vét cạn cho diện tích, và trật tự của các định nghĩa, tiên đề và chứng minh trong bộ Elements của Euclid. @fig:eucl-descent cho thấy bước đầu tiên của chứng minh, ở đó một hình vuông cho một hình vuông nhỏ hơn với cùng bài toán.
+Ở Chương 2, trên một tấm đất sét, ta đã thấy đường chéo của một hình vuông được cho bằng $1;24,51,10$ lần cạnh (@sec:meso-ybc7289). Các nhà hình học Hy Lạp đặt một câu hỏi sắc hơn. Có một độ dài nào đặt vừa khít một số nguyên lần vào cạnh và cũng đặt vừa khít một số nguyên lần vào đường chéo không? Họ đã chứng minh rằng không có độ dài nào như thế. Chương này theo dõi ba điều đã nảy sinh từ chứng minh đó. Đó là một lý thuyết tỉ số không cần độ đo chung, phương pháp vét cạn cho diện tích, và trật tự của các định nghĩa, tiên đề và chứng minh trong bộ Elements của Euclid. @fig:eucl-descent cho thấy bước đầu tiên của chứng minh, ở đó một hình vuông cho một hình vuông nhỏ hơn với cùng bài toán.
 
 ::: figure fig:eucl-descent {fig=f12-eucl-descent width=0.55}
 Hình vuông $ABCD$ và đường chéo $AC$ của nó. Điểm $E$ trên $AC$ có $AE = AB$, và $EF$ vuông góc với $AC$. Khi đó $BF = FE = EC$, và hình vuông có màu $CEFG$ có cạnh $EC = AC - AB$ và đường chéo $CF = 2AB - AC$. Theo ghi chú của Heath về Elements X.2 [@heath1908, vol. III, pp. 19-20].
