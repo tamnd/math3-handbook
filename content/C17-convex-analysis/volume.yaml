@@ -2,7 +2,7 @@ code: C17
 title: Convex Analysis
 slug: convex-analysis
 level: graduate
-budget: 450
+budget: 477
 prerequisites: [C4, N7]
 lean_lib: C17
 chapters:

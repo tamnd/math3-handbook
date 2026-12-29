@@ -1717,6 +1717,8 @@ symbols:
     concept: normal-curve
     volume: S22
     local:
+      - scope: C17/12-path-following
+        meaning: 'the duality measure <X, S>/n of a primal-dual pair'
       - scope: C4/12-nonconvex
         meaning: the constant mu > 0 of the Polyak-Lojasiewicz inequality
       - scope: C4/09-interior-point
@@ -3741,6 +3743,8 @@ symbols:
     concept: pi
     volume: N1
     local:
+      - scope: C17/12-path-following
+        meaning: 'the gauge of Q - x_F at y_0 - x_F, for a starting point y_0'
       - scope: S7/08-around-a-circle
         meaning: the number pi, the circumference of a circle divided by its diameter, about 3.14
       - scope: P1/12-markov
@@ -12527,6 +12531,8 @@ symbols:
     concept: frobenius-endomorphism
     volume: T4
     local:
+      - scope: C17/12-path-following
+        meaning: 'a self-concordant barrier for a convex set Q or a proper cone K'
       - scope: C17/10-hyperbolic-polynomials
         meaning: 'the barrier -log p on the interior of the hyperbolicity cone of p'
       - scope: C4/09-interior-point
@@ -13395,6 +13401,8 @@ symbols:
     meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
+      - scope: C17/12-path-following
+        meaning: 'the scaling point of positive definite matrices X and S, with W S W = X'
       - scope: P5/10-gaussian-channel
         meaning: 'the width of a band of frequencies, in Hz'
       - scope: T8/07-siegels-lemma
@@ -15479,6 +15487,8 @@ symbols:
     meaning: the angular frequency of an oscillator
     volume: C8
     local:
+      - scope: C17/12-path-following
+        meaning: 'the parameter of a self-concordant barrier'
       - scope: P5/10-gaussian-channel
         meaning: 'the water level of the best shares of a power among several channels'
       - scope: C8/10-liouville-arnold
@@ -17688,6 +17698,9 @@ symbols:
     meaning: the mirror image of x in the plane x_1 = lambda, as x^lambda
     concept: moving-planes-method
     volume: N11
+    local:
+      - scope: C17/12-path-following
+        meaning: 'the point of the tropical central path for the parameter lambda'
   - latex: 'w_\lambda'
     meaning: the function u(x^lambda) - u(x) on the cap, as w_lambda
     concept: moving-planes-method
@@ -20504,6 +20517,9 @@ symbols:
   - latex: 'x(.)'
     meaning: 'the sum of the coordinates x_e of a vector x over the elements e of a set F, as x(F)'
     volume: C7
+    local:
+      - scope: C17/12-path-following
+        meaning: 'the point of the central path for the parameter t, as x(t)'
   - latex: 'A_j'
     meaning: 'column j of the matrix A of a linear system'
     volume: C7
@@ -23000,6 +23016,15 @@ symbols:
   - latex: '\phi_*'
     meaning: 'the conjugate barrier of a logarithmically homogeneous barrier \phi, as \phi_*(s), the supremum of -<s, x> - \phi(x) over the interior of the cone'
     concept: conjugate-barrier
+    volume: C17
+  # C17 Convex Analysis, Chapter 12
+  - latex: 'f_t'
+    meaning: 'the function t <c, x> + phi(x) whose minimizer is the point x(t) of the central path'
+    concept: central-path
+    volume: C17
+  - latex: 'x_F'
+    meaning: 'the analytic centre of Q for a barrier phi, the minimizer of phi'
+    concept: central-path
     volume: C17
   # F10 Topos Theory, Chapter 1
   - latex: 'f_!'

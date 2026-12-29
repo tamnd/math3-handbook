@@ -8637,3 +8637,44 @@
   home: C17/11-self-concordant-barriers/07-scbr-entropic
   prerequisites: [conjugate-barrier, log-concave-function]
   mathlib: none
+# C17 Convex Analysis, Chapter 12 Path-following interior point methods
+- id: conic-central-path
+  term:
+    en: central path of a conic program
+    vi: đường trung tâm của quy hoạch nón
+  forms:
+    en: [central paths of conic programs, primal-dual central path]
+    vi: [các đường trung tâm của quy hoạch nón]
+  home: C17/12-path-following/05-pfol-primal-dual
+  prerequisites: [central-path, conic-program, duality-gap]
+  mathlib: none
+- id: self-scaled-barrier
+  term:
+    en: self-scaled barrier
+    vi: hàm chắn tự co giãn
+  forms:
+    en: [self-scaled barriers]
+    vi: [các hàm chắn tự co giãn]
+  home: C17/12-path-following/06-pfol-scaling
+  prerequisites: [self-concordant-function, symmetric-cone]
+  mathlib: none
+- id: nesterov-todd-direction
+  term:
+    en: Nesterov-Todd direction
+    vi: hướng Nesterov-Todd
+  forms:
+    en: [Nesterov-Todd directions]
+    vi: [các hướng Nesterov-Todd]
+  home: C17/12-path-following/06-pfol-scaling
+  prerequisites: [self-scaled-barrier, primal-dual-interior-point-method, semidefinite-program]
+  mathlib: none
+- id: tropical-central-path
+  term:
+    en: tropical central path
+    vi: đường trung tâm nhiệt đới
+  forms:
+    en: [tropical central paths]
+    vi: [các đường trung tâm nhiệt đới]
+  home: C17/12-path-following/08-pfol-limits
+  prerequisites: [central-path, linear-program]
+  mathlib: none

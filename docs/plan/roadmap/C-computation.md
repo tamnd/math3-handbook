@@ -19,7 +19,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C13 | Monte Carlo Methods | graduate | | P4, C1 | 400 |
 | C14 | Quantum Mechanics | graduate | | N12, A9, C8 | 450 |
 | C15 | General Relativity | graduate | | G8, N9 | 400 |
-| C17 | Convex Analysis | graduate | | C4, N7 | 450 |
+| C17 | Convex Analysis | graduate | | C4, N7 | 477 |
 | C18 | Continuum Mechanics and Fields | graduate | | N11, C8 | 500 |
 | C19 | Statistical Mechanics | graduate | | P3, C14 | 450 |
 | C20 | Mathematics of the Earth and the Sky | graduate | | C18, N10 | 450 |
@@ -49,7 +49,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C43 | Celestial Mechanics | research | | C20, G16 | 400 |
 | C44 | Geophysical Fluid Dynamics | research | | C20, N22 | 400 |
 
-Totals: 42 volumes, 17,718 pages; by level: undergraduate 7 volumes, 2,918 pages (year 2: 1 volume, 400 pages; year 3: 3 volumes, 1,250 pages; year 4: 3 volumes, 1,268 pages); graduate 14 volumes, 6,200 pages; research 21 volumes, 8,600 pages.
+Totals: 42 volumes, 17,745 pages; by level: undergraduate 7 volumes, 2,918 pages (year 2: 1 volume, 400 pages; year 3: 3 volumes, 1,250 pages; year 4: 3 volumes, 1,268 pages); graduate 14 volumes, 6,227 pages; research 21 volumes, 8,600 pages.
 
 ## Undergraduate
 
@@ -381,7 +381,7 @@ title: Convex Analysis
 slug: convex-analysis
 level: graduate
 prereqs: [C4, N7]
-pages: 450
+pages: 477
 msc: [90C, 49J, 52A, 65K]
 status: writing
 ```

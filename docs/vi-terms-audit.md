@@ -7361,6 +7361,9 @@ Terms that the plan homes, by chapter.
 | 11 | log-concave; marginal; third moment; layer-cake formula; canonical barrier | lõm loga; phân phối biên; mômen bậc ba; công thức bánh nhiều tầng; hàm chắn chính tắc |
 | 12 | central path of a conic program; self-scaled barrier | đường trung tâm của quy hoạch nón; hàm chắn tự co giãn |
 | 12 | Nesterov-Todd direction; tropical central path | hướng Nesterov-Todd; đường trung tâm nhiệt đới |
+| 12 | auxiliary path; switch (of the path); self-dual embedding; homogeneous model | đường phụ; bước chuyển; phép nhúng tự đối ngẫu; mô hình thuần nhất |
+| 12 | purification; logarithmic glasses; proximity; scaled matrix; admissible | phép làm sạch; kính lôgarit; độ gần; ma trận đã co giãn; hợp lệ |
+| 12 | wide neighbourhood; duality measure; room (for longer steps); preprint | lân cận rộng; độ đo đối ngẫu; dư địa; bản thảo |
 
 ### 5.55 Boolean functions (D9)
 

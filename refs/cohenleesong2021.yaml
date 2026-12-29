@@ -1,0 +1,13 @@
+key: cohenleesong2021
+type: article
+authors: [Michael B. Cohen, Yin Tat Lee, Zhao Song]
+title: Solving linear programs in the current matrix multiplication time
+journal: Journal of the ACM
+volume: 68
+number: 1
+year: 2021
+pages: 1-39
+doi: 10.1145/3424305
+url: https://arxiv.org/abs/1810.07896
+open: true
+note: A stochastic central path method that solves linear programs to relative accuracy delta in time about n^omega log(n/delta), where omega is the exponent of matrix multiplication.
