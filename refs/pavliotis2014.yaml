@@ -1,0 +1,10 @@
+key: pavliotis2014
+type: book
+authors: [Grigorios A. Pavliotis]
+title: "Stochastic Processes and Applications: Diffusion Processes, the Fokker-Planck and Langevin Equations"
+publisher: Springer
+address: New York
+year: 2014
+doi: 10.1007/978-1-4939-1323-7
+open: false
+note: A text on diffusions for applications; Chapter 4 treats the Fokker-Planck equation, the Ornstein-Uhlenbeck process with its Hermite eigenfunctions and the Gibbs law of a gradient diffusion.
