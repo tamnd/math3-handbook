@@ -34,7 +34,7 @@ For $x \in I_k$ the term is at most $L (x - kh)$ in absolute value, and $\int_{I
 3. The largest point of $G$ is $1 - h$, and the smallest positive point is $h$. The point $0$ has the probability $h$ by part 1.
 :::
 
-So for smooth functions the uniform double is as good as an exact uniform number: the error $L \, 2^{-54} \approx 5.6 \cdot 10^{-17} L$ is far below any Monte Carlo error. The trouble sits at the ends. The function $-\log u$ is not Lipschitz near $0$, and $-\log U$ is infinite with the probability $2^{-53}$. This is why @sec:rvgn-opening used $-\log(1 - U)$: it is finite, and at most $53 \log 2 = 36.7368$. An exact exponential number exceeds $36.7368$ with the probability $2^{-53}$, so the cut-off is harmless. Where a method needs a number in $(0, 1]$, the code uses $1 - U$.
+So for Lipschitz functions the error $L \, 2^{-54} \approx 5.6 \cdot 10^{-17} L$ is far below any Monte Carlo error. The trouble sits at the ends: $-\log U$ is infinite with the probability $2^{-53}$. So @sec:rvgn-opening used $-\log(1 - U)$, which is at most $53 \log 2 = 36.7368$. Where a method needs a number in $(0, 1]$, the code uses $1 - U$.
 
 The generator of @sec:rvgn-opening is SplitMix64 of Steele, Lea and Flood [@steele2014]. Its state is one word $s$. Each step adds the odd constant $\gamma = \mathtt{9e3779b97f4a7c15}$ modulo $2^{64}$ and returns a mixed copy of the new state.
 
@@ -59,7 +59,7 @@ func Uniform(s Source) float64 {
 }
 ```
 
-Since $\gamma$ is odd, the states $s + j \gamma \bmod 2^{64}$ for $j = 1, \dots, 2^{64}$ run through all words once. Each line of Mix64 is a bijection of the words: the map $z \mapsto z \oplus (z \gg 30)$ is undone from the top bits down, and multiplication by an odd number is invertible modulo $2^{64}$. So in one period every word appears exactly once. The test file checks the code against a second program in exact integer arithmetic, and it fixes the first output $\mathtt{e220a8397b1dcdaf}$ for the seed $0$.
+Since $\gamma$ is odd, the states $s + j \gamma \bmod 2^{64}$ run through all words in one period. Each line of Mix64 is a bijection of the words, so every word appears once as an output. The test file fixes the first output $\mathtt{e220a8397b1dcdaf}$ for the seed $0$.
 
 ## Linear congruential generators
 
@@ -113,12 +113,12 @@ $$ \lambda(T_t) = \int_0^t \frac{(t - s)^{d-1}}{(d - 1)!} \, ds = \frac{t^d}{d!}
 The $2^d$ orthants meet only on the coordinate hyperplanes, which have measure zero, so $\lambda(K_t) = 2^d t^d / d!$. For $t = (d! \, m)^{1/d}$ this is $2^d m$, and @lem:rvgn-minkowski gives a nonzero $c \in \Lambda \cap K_t$. With part 1, the number of hyperplanes is at most $\sum_i \lvert c_i \rvert - 1 \le (d! \, m)^{1/d} - 1$.
 :::
 
-The theorem bounds the number of hyperplanes for every multiplier. For $m = 2^{31} - 1$ and $d = 3$ the bound is $(6 m)^{1/3} = 2344.37$. Our search finds the fewest planes for some multipliers of this modulus: $69621$ needs $2154$ planes, $48271$ needs $1975$, and $16807$ needs only $764$, with $c = (90, -44, 631)$. For an increment $b \ne 0$ we get $x_{k+i} \equiv a^i x_k + b (1 + a + \dots + a^{i-1}) \pmod m$. So $c \cdot P_k$ lies in $e/m + \mathbb{Z}$ for an integer $e$ that does not depend on $k$, and the points lie on at most $\sum_i \lvert c_i \rvert$ shifted hyperplanes.
+The theorem bounds the number of hyperplanes for every multiplier. For $m = 2^{31} - 1$ and $d = 3$ the bound is $(6 m)^{1/3} = 2344.37$. Our search finds that the multiplier $16807$ needs only $764$ planes, with $c = (90, -44, 631)$. For an increment $b \ne 0$ we get $x_{k+i} \equiv a^i x_k + b (1 + a + \dots + a^{i-1}) \pmod m$. So $c \cdot P_k$ lies in $e/m + \mathbb{Z}$ for an integer $e$ that does not depend on $k$, and the points lie on at most $\sum_i \lvert c_i \rvert$ shifted hyperplanes.
 
 ::: example ex:rvgn-randu (RANDU lies on 15 planes)
 RANDU (P1, @alg:randu) has $m = 2^{31}$ and $a = 65539 = 2^{16} + 3$. Then $a^2 = 2^{32} + 6 \cdot 2^{16} + 9 \equiv 6 a - 9 \pmod{2^{31}}$, so $c = (9, -6, 1)$ satisfies @eq:rvgn-lattice-congruence. P1 found from this the 15 planes of @eq:sim-randu-planes. @thm:rvgn-lcg-lattice gives the same count: $\sum_i \lvert c_i \rvert - 1 = 15$, namely
 $$ 9 u_k - 6 u_{k+1} + u_{k+2} \in \{-5, -4, \dots, 9\} . $$
-Our program checks the relation $9 x_k - 6 x_{k+1} + x_{k+2} \equiv 0 \pmod{2^{31}}$ over the whole period from the seed $1$. The period has $2^{29} = 536\,870\,912$ steps, and all 15 planes hold points. The planes $1$, $2$ and $3$ hold the largest share, $0.11111$ each, and the planes $-5$ and $9$ hold the smallest, $0.00926$ each. A search over all $c$ with $\lvert c_2 \rvert + \lvert c_3 \rvert \le 2345$ finds no vector with fewer than 15 planes. The neighbouring planes are $1 / \lvert c \rvert = 1/\sqrt{118} = 0.0921$ apart. For a good multiplier the fewest planes come close to the bound $2344.37$ of part 2, and RANDU is far from it.
+Our program checks the relation $9 x_k - 6 x_{k+1} + x_{k+2} \equiv 0 \pmod{2^{31}}$ over the whole period from the seed $1$. The period has $2^{29} = 536\,870\,912$ steps, and all 15 planes hold points. A search over all $c$ with $\lvert c_2 \rvert + \lvert c_3 \rvert \le 2345$ finds no vector with fewer than 15 planes. The neighbouring planes are $1 / \lvert c \rvert = 1/\sqrt{118} = 0.0921$ apart.
 :::
 
 @fig:rvgn-randu shows the planes. The search is the function MinPlanes of examples/C13/rng/lcg.go.
@@ -141,7 +141,7 @@ The Mersenne Twister MT19937 of Matsumoto and Nishimura is of this kind, with $s
 Let $A$ be an invertible $s \times s$ matrix over $\mathbb{F}_2$. The sequence $x_{k+1} = A x_k$ has the period $2^s - 1$ for every seed $x_0 \ne 0$ if and only if the characteristic polynomial of $A$ is primitive over $\mathbb{F}_2$.
 :::
 
-This volume does not prove @thm:rvgn-f2-period. Matsumoto and Nishimura state it and use it in [@matsumoto1998, Section 3.1 and Appendix A]. For MT19937 they prove the period $2^{19937} - 1$ and the equidistribution of 32-bit outputs in 623 dimensions. Linearity also has a cost. By the theorem of Cayley and Hamilton for $A$, each bit of the output satisfies a linear recursion of order $s$ over $\mathbb{F}_2$. A sequence of independent fair bits satisfies no fixed recursion of this kind, so a test that looks for short linear recursions can tell the two apart once it sees enough bits.
+This volume does not prove @thm:rvgn-f2-period. Matsumoto and Nishimura state it and use it in [@matsumoto1998, Section 3.1 and Appendix A]. For MT19937 they prove the period $2^{19937} - 1$. Linearity has a cost: by the theorem of Cayley and Hamilton, each output bit satisfies a linear recursion of order $s$ over $\mathbb{F}_2$. Fair independent bits satisfy no such recursion, so a test for linear recursions finds the defect.
 
 ## Counter-based generators
 
@@ -151,7 +151,7 @@ The generators so far run a recursion: to get the word number $k$ we must comput
 A **counter-based generator** has a key $\kappa$ and a function $f_\kappa$ of words. It returns the word $y_k = f_\kappa(k)$ for the counter $k = 0, 1, 2, \dots$
 :::
 
-Salmon, Moraes, Dror and Shaw proposed this design in 2011, with the functions Philox and Threefry built from a few rounds of a cipher. They report that their generators pass the battery BigCrush of the library TestU01 [@salmon2011]. SplitMix64 has the same form: its word number $k$ is $\mathrm{Mix64}(s_0 + k \gamma)$. Two features follow. A program can jump to any position at no cost. And a parallel program can give each thread its own key, so the threads need no shared state.
+Salmon, Moraes, Dror and Shaw proposed this design in 2011, with the functions Philox and Threefry built from a few rounds of a cipher. They report that their generators pass the battery BigCrush of the library TestU01 [@salmon2011]. SplitMix64 has the same form: its word number $k$ is $\mathrm{Mix64}(s_0 + k \gamma)$. So a program can jump to any position, and parallel threads can use separate keys with no shared state.
 
 ::: check chk:rvgn-uniform
 
