@@ -687,6 +687,9 @@ symbols:
         meaning: 'the sum of two maps in the category Ord of finite ordered sets, its tensor product'
       - scope: F13
         meaning: 'the natural sum of the codes alpha and beta, all terms of both in falling order'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the direct sum of two matroids on disjoint sets, as M_1 \oplus M_2'
+        concept: direct-sum-of-matroids
   - latex: '\mathbb{F}_2'
     meaning: the field with the two elements 0 and 1, where 1 + 1 = 0
     concept: field
@@ -1426,6 +1429,9 @@ symbols:
         concept: frobenius-complement
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the open cone of the vectors h(K) of the polytopes K of a class'
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the Hopf construction on an H-space A, a family over \Sigma A with the fiber A over both poles'
+        concept: hopf-construction
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1790,6 +1796,9 @@ symbols:
         meaning: 'a positive measure on the line with finite moments and an infinite support'
       - scope: N23/10-laplace-transform
         meaning: 'the positive measure on [0, \infty) in Bernstein''s theorem'
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the product \mu : A \times A \to A of an H-space'
+        concept: h-space
 
   # S22 Chapter 5
   - latex: 'z'
@@ -2179,6 +2188,8 @@ symbols:
     concept: discriminant
     volume: S15
     local:
+      - scope: A20/01-generalized-cartan-matrices
+        meaning: 'the diagonal factor of a symmetrization A = DB'
       - scope: P5/05-source-coding
         meaning: 'the number of digits of a code'
       - scope: C4/09-interior-point
@@ -2318,6 +2329,9 @@ symbols:
     local:
       - scope: C7/08-matroids
         meaning: 'the deletion of a set of elements of a matroid, as M \setminus S'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the deletion of a set T of elements of a matroid, as M \setminus T, and the graph without an edge e, as G \setminus e'
+        concept: matroid-minor
   - latex: '.^{c}'
     meaning: the complement of a set in the universal set
     concept: complement
@@ -2691,6 +2705,9 @@ symbols:
         meaning: 'a function and its asymptotic expansion in a scale, as f \sim \sum a_n \varphi_n'
       - scope: F11
         meaning: 'the type of homotopies from f to g'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'two elements of a matroid are equal or lie in a common circuit'
+        concept: connected-matroid
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -2866,6 +2883,8 @@ symbols:
     concept: limit-of-sequence
     volume: N1
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the largest c with a \wedge c <= b in a Heyting algebra, as a \to b'
       - meaning: the connective of implication inside a formula
         scope: F2
   - latex: '\infty'
@@ -3055,6 +3074,8 @@ symbols:
         concept: integer-partition
       - scope: D13/09-geometric-lattices
         meaning: 'the lattice of flats of a matroid M, ordered by inclusion, as L(M)'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the lattice of flats of a matroid M, as L(M)'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3950,6 +3971,8 @@ symbols:
     concept: graph-vertex
     volume: D1
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the set of the prime ideals of Z that contain an ideal I, as V(I)'
       - scope: F8/06-real-closed-fields
         meaning: 'the number of changes of sign in a Sturm chain at a point a, as V(a), and at the two ends of the line, as V(\pm\infty)'
         concept: sturm-theorem
@@ -4099,6 +4122,9 @@ symbols:
         meaning: 'the distance \delta(u, w) of two vertices in the graph of a polyhedron P; the diameter of P, as \delta(P)'
       - scope: G26/08-isoperimetric
         meaning: 'the isoperimetric deficit of a convex body K, as \delta(K)'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the set of the edges at a vertex v of a graph, as \delta(v)'
+        concept: graph-bond
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -4295,6 +4321,9 @@ symbols:
         concept: torsor-under-sheaf
       - scope: G26/05-brunn-minkowski
         meaning: 'the centroid of a body K with interior points, as c(K)'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the number of components of the graph (V, A), for a set A of edges, as c(A)'
+        concept: graph-bond
       - scope: D15/05-random-walks-electrical
         meaning: 'the conductance $1/r(e)$ of the edge $e$'
   - latex: 'x^{\overline{n}}'
@@ -4481,6 +4510,8 @@ symbols:
         meaning: 'the ordinal that is the value of the expression a, as o(a)'
       - scope: F13/04-gentzen
         meaning: 'the ordinal of the derivation with the name h, a code, as o(h)'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'a quantity f(n) with f(n)/n \to 0 as n \to \infty, as o(n)'
   - latex: 'O(.)'
     meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
     concept: little-o-at-point
@@ -5019,6 +5050,8 @@ symbols:
     concept: euler-method
     volume: N1
     local:
+      - scope: A20/01-generalized-cartan-matrices
+        meaning: 'the Coxeter number, the sum of the marks of an affine matrix'
       - scope: C1/08-iterative-methods
         meaning: the mesh width 1/(m + 1) of the model problem on the unit square
       - scope: C1/10-one-step-methods
@@ -5076,6 +5109,9 @@ symbols:
         concept: exchange-method
       - scope: N24/12-numerical-methods
         meaning: 'the step of the trapezoid rule'
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the classical map S^3 \to S^2 of Hopf, h(z, w) = (2 z \bar w, |z|^2 - |w|^2)'
+        concept: hopf-map
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -5629,6 +5665,10 @@ symbols:
     meaning: the conjugate transpose of a complex matrix A
     concept: conjugate-transpose
     volume: A2
+    local:
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'a matrix whose rows form a basis of the null space of a matrix A; it represents the dual of M[A]'
+        concept: representable-matroid
   # A2 Advanced Linear Algebra, Chapter 11
   - latex: '. \otimes .'
     meaning: the tensor product of two spaces, of two vectors or of two linear maps; for two matrices, the Kronecker product
@@ -6125,6 +6165,8 @@ symbols:
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the set of the join-irreducible elements of a finite lattice L, as J(L)'
       - scope: A14/02-modular-distributive-lattices
         meaning: 'the set of the join-irreducible elements of a lattice L, as J(L)'
       - scope: P7/07-empirical-processes
@@ -6203,6 +6245,8 @@ symbols:
     meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
     local:
+      - scope: A20/01-generalized-cartan-matrices
+        meaning: 'the symmetric factor of a symmetrization A = DB'
       - scope: C9/05-rsa-encryption
         meaning: the number 256^(k-2) for a modulus of k bytes, in the attack on the padding of PKCS
       - scope: D5/03-hamming-golay
@@ -6534,6 +6578,9 @@ symbols:
       - scope: C17/11-self-concordant-barriers
         meaning: 'the Newton decrement lambda(x) of a self-concordant function phi, the square root of \nabla \phi(x)^T \nabla^2 \phi(x)^{-1} \nabla \phi(x)'
         concept: newton-decrement
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'r(P) + r(E \setminus P) - r(E), which is 0 exactly when P is a union of components, as \lambda(P)'
+        concept: connected-matroid
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -6880,6 +6927,9 @@ symbols:
     local:
       - scope: D15/01-min-cut-contraction
         meaning: the multigraph that the contraction of the edge e of G gives, with parallel edges kept and loops removed
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the graph G with the edge e shrunk to a point, keeping all other edges, also new loops and parallel edges'
+        concept: edge-contraction
   - latex: '\deg^{+}(.)'
     meaning: the out-degree of a vertex v of a directed graph, the number of arcs that leave v
     concept: out-degree
@@ -7450,6 +7500,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the clopen up-set of the points x of the cube 2^S with x(s) = 1, as e(s)'
       - scope: D9/02-influences
         meaning: 'the number of edges of the cube with both ends in the set A, as e(A)'
       - scope: D13/02-linear-extensions
@@ -7977,6 +8029,9 @@ symbols:
         meaning: the homomorphism of G_i/G_{i+1} given by sigma -> sigma(Pi)/Pi, as \theta_i
       - scope: P6/06-martingale-problem
         meaning: 'the path t -> X_{\tau + t} after a stopping time tau, as \theta_\tau X; for a Brownian path the increments w(t + .) - w(t), as \theta_t w'
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the equivalence from \Omega^k of a fiber to the fiber of \Omega^k of the map, as \theta_k'
+        concept: long-exact-sequence-of-types
   # C3 Numerical Linear Algebra, Chapter 4
   - latex: '\beta'
     meaning: the number 2/(v^T v) stored with a Householder vector v
@@ -9739,6 +9794,8 @@ symbols:
     concept: polynomial-discriminant
     volume: A5
     local:
+      - scope: A20/01-generalized-cartan-matrices
+        meaning: 'the positive vector in the kernel of an affine matrix'
       - meaning: the connecting map of the Mayer-Vietoris sequence
         scope: G4/10-de-rham
       - scope: C5/09-spectral-clustering
@@ -9797,6 +9854,9 @@ symbols:
         meaning: 'the operator e^\varphi \partial e^{-\varphi} on functions of one complex variable'
       - scope: D9/09-invariance-principle
         meaning: '9^k times the sum of the squares of the influences of a multilinear polynomial'
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the map \Omega(B, b_0) \to \mathrm{fib}_f(b_0), q \mapsto (e_0, f_0 \bullet q), of a pointed map f'
+        concept: fibre-sequence
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -9973,6 +10033,9 @@ symbols:
     local:
       - scope: C7/08-matroids
         meaning: 'the dual matroid of a matroid M'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the dual matroid of a matroid M, as M^{*}; not the dual poset P^{*} or the dual lattice L^{*}'
+        concept: dual-matroid
   - latex: '\ulcorner . \urcorner'
     meaning: the translation of a named λ-term to de Bruijn indices
     concept: de-bruijn-index
@@ -10781,6 +10844,8 @@ symbols:
     concept: yoneda-embedding
     volume: F6
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the points of a poset below a point x or below some point of a set K, as \mathord{\downarrow} K'
       - scope: F9/04-forcing-posets
         meaning: the conditions below some element of D
   - latex: '\operatorname{el}(.)'
@@ -11960,6 +12025,9 @@ symbols:
       - scope: G16/12-generating-functions-arnold
         meaning: 'a function that is quadratic at infinity, E = Q + g'
         concept: generating-function-at-infinity
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the total space of the Hopf fibration of types, with its projection p : E \to S^2'
+        concept: hopf-fibration-type
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -12730,6 +12798,8 @@ symbols:
     concept: curve-conductor
     volume: T4
     local:
+      - scope: A20/01-generalized-cartan-matrices
+        meaning: 'the nonnegative matrix 2I - A whose Perron root decides the type'
       - scope: P5/10-gaussian-channel
         meaning: 'the power of the noise, the variance of the noise in one use'
         concept: gaussian-channel
@@ -14189,6 +14259,9 @@ symbols:
       - scope: C17/06-variational-analysis
         meaning: 'the Clarke subdifferential and the limiting subdifferential of a function f at x, as \partial_C f(x) and \partial_L f(x)'
         concept: clarke-subdifferential
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the connecting map \pi_{k+1}(B) \to \pi_k(F) of a pointed map, \partial_k := \pi_k(\delta)'
+        concept: long-exact-sequence-of-types
   - latex: '\mathcal{K}'
     meaning: a simplicial complex, a set of finite nonempty subsets of a vertex set that contains each nonempty subset of its members
     concept: simplicial-complex
@@ -16432,6 +16505,8 @@ symbols:
         meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
       - scope: C6
         meaning: 'the z-transform of the signal x, as X(z)'
+      - scope: A14/04-priestley-duality
+        meaning: 'the dual space of a bounded distributive lattice L, its prime filters ordered by inclusion, as X(L)'
       - scope: T3/02-zeta-critical-strip
         meaning: the factor of the functional equation of zeta, with zeta(s) = X(s) zeta(1 - s)
       - scope: D14/07-counting-complexity
@@ -18660,6 +18735,8 @@ symbols:
     concept: hasse-invariant
     volume: T5
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the prime filter of the clopen up-sets of a Priestley space that contain the point x, as \varepsilon(x)'
       - scope: A9/12-weyl-character-formula
         meaning: the sign of an element w of the Weyl group, its determinant on E, as \varepsilon(w)
       - scope: C7/04-flows-cuts
@@ -18727,6 +18804,8 @@ symbols:
     meaning: 'the group of the diagonal n x n matrices with positive entries and determinant 1'
     volume: G12
     local:
+      - scope: A20/01-generalized-cartan-matrices
+        meaning: 'a generalized Cartan matrix, with a_{ij} = \langle \alpha_i^\vee, \alpha_j \rangle'
       - scope: P5/05-source-coding
         meaning: 'the width register of an arithmetic coder, a whole number of w bits'
       - scope: G12/11-noncompact-groups
@@ -21760,6 +21839,10 @@ symbols:
   - latex: 'N_B'
     meaning: 'the matrix with a row for each vertex and a column for each arc in B'
     volume: C7
+    local:
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the matrix over F_2 of the fundamental circuits of a base B of a matroid'
+        concept: binary-matroid
   - latex: 'K_J'
     meaning: 'the 0/1 points of a knapsack with zeros outside J'
     volume: C7
@@ -23485,9 +23568,20 @@ symbols:
     meaning: 'in A14 Chapter 3 only: the basic clopen set of the Stone space S(A) of a Boolean algebra A that consists of the ultrafilters containing the element a, as \widehat{a}; not the completion of N3'
     concept: stone-space
     volume: A14
+    local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the set of the prime filters of a bounded distributive lattice that contain the element a, as \widehat{a}'
   - latex: 'h^*'
     meaning: 'the dual map of a homomorphism h of Boolean algebras, U mapped to h^{-1}(U), as h^*'
     concept: stone-duality
+    volume: A14
+    local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the dual map of a bounded homomorphism h, a prime filter G mapped to h^{-1}(G), as h^*'
+  # A14 Lattices and Universal Algebra, Chapter 4
+  - latex: '\operatorname{ClopUp} .'
+    meaning: 'the lattice of the clopen up-sets of a Priestley space X, as \operatorname{ClopUp} X'
+    concept: priestley-space
     volume: A14
   # D15 Randomized Algorithms, Chapter 2
   - latex: 'X_j'
@@ -23779,6 +23873,76 @@ symbols:
   - latex: '\mathrm{pt}'
     meaning: 'the point of the bouquet W_A'
     volume: F11
+  # A20 Kac-Moody Algebras, Chapter 1
+  - latex: 'X_\ell^{(k)}'
+    meaning: 'an affine diagram with the vertices 0, ..., l, untwisted for k = 1 and twisted for k = 2, 3'
+    concept: affine-dynkin-diagram
+    volume: A20
+  - latex: 'a_i'
+    meaning: 'the marks of an affine matrix, the entries of the positive vector delta in its kernel'
+    concept: affine-marks
+    volume: A20
+    local:
+      - scope: C7/02-polyhedra-duality
+        meaning: 'row i of the matrix A'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the number of chains with i elements in a poset'
+      - scope: G12/12-lattices
+        meaning: 'the diagonal entries of a in g = kan'
+  - latex: 'a_i^\vee'
+    meaning: 'the comarks of an affine matrix, the entries of the positive vector in the kernel of its transpose'
+    concept: affine-marks
+    volume: A20
+  - latex: 'h^\vee'
+    meaning: 'the dual Coxeter number, the sum of the comarks of an affine matrix'
+    concept: dual-coxeter-number
+    volume: A20
+  - latex: 'E_n'
+    meaning: 'the tree with the path 1, 3, 4, ..., n and the vertex 2 joined to 4, and its matrix'
+    concept: hyperbolic-cartan-matrix
+    volume: A20
+    local:
+      - scope: N23/03-summability
+        meaning: 'the sum of the first n terms of the Euler transform with q = 1'
+      - scope: T4/11-congruent-numbers
+        meaning: 'the congruent number curve y^2 = x^3 - n^2 x'
+  # F11 Homotopy Type Theory, Chapter 9
+  - latex: '\mathrm{Cov}(.)'
+    meaning: 'the type of coverings of a type A, the families A \to \mathcal{U}_i^{\leq 0}'
+    concept: covering-type
+    volume: F11
+  - latex: '\mathrm{Act}(.)'
+    meaning: 'the type of sets with an action of a group G'
+    concept: group-action
+    volume: F11
+  # D13 Posets, Lattices and Matroids, Chapter 10
+  - latex: 'e^{*}'
+    meaning: 'the edge of the dual graph G^{*} that crosses the edge e of a plane graph G'
+    concept: plane-dual-graph
+    volume: D13
+  - latex: '(I_r \mid D)'
+    meaning: 'a matrix whose first r columns form the identity matrix I_r, the standard form of a representation'
+    concept: representable-matroid
+    volume: D13
+  - latex: 'C^{*}(., .)'
+    meaning: 'the fundamental cocircuit of an element b of a base B, the cocircuit inside (E \setminus B) \cup \{b\}, as C^{*}(b, B)'
+    concept: cocircuit
+    volume: D13
+  - latex: 'U_X'
+    meaning: 'the span of the vectors of the elements of a set X, in a representation of a matroid'
+    concept: ingleton-inequality
+    volume: D13
+  - latex: 'F_7^{*}'
+    meaning: 'the dual of the Fano matroid'
+    volume: D13
+  - latex: 'r^{*}'
+    meaning: 'the rank function of the dual matroid M^{*}'
+    concept: dual-matroid
+    volume: D13
+  - latex: 'M / T'
+    meaning: 'the contraction of a set T of elements of a matroid M, with the rank r(A \cup T) - r(T)'
+    concept: matroid-minor
+    volume: D13
   # D15 Randomized Algorithms, Chapter 5
   - latex: '\operatorname{LE}(.)'
     meaning: 'the loop-erasure of a walk $\gamma$, as $\operatorname{LE}(\gamma)$'

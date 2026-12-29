@@ -10325,3 +10325,58 @@
     vi: []
   home: F11/08-circle-fundamental-group/05-scir-winding
   prerequisites: [circle-type, universal-cover-of-circle, encode-decode-method, winding-number]
+# F11 Homotopy Type Theory, Chapter 9
+- id: covering-type
+  term:
+    en: covering of a type
+    vi: phủ của một kiểu
+  forms:
+    en: [coverings of a type, covering of A, coverings]
+    vi: [các phủ của một kiểu]
+  home: F11/09-covering-types-hopf-fibration/02-hfib-coverings
+  prerequisites: [h-set, pointed-type, connected-type, group-action, covering-space]
+- id: fibre-sequence
+  term:
+    en: fiber sequence
+    vi: dãy thớ
+  forms:
+    en: [fiber sequences]
+    vi: [các dãy thớ]
+  home: F11/09-covering-types-hopf-fibration/04-hfib-fibres
+  prerequisites: [homotopy-fibre-of-map, pointed-map, loop-space-of-type]
+- id: long-exact-sequence-of-types
+  term:
+    en: long exact sequence of a map
+    vi: dãy khớp dài của một ánh xạ
+  forms:
+    en: [long exact sequence, long exact sequences]
+    vi: [dãy khớp dài, các dãy khớp dài]
+  home: F11/09-covering-types-hopf-fibration/05-hfib-long-exact
+  prerequisites: [fibre-sequence, homotopy-group-of-type, exact-sequence]
+- id: h-space
+  term:
+    en: H-space
+    vi: H-không gian
+  forms:
+    en: [H-spaces]
+    vi: [các H-không gian]
+  home: F11/09-covering-types-hopf-fibration/06-hfib-h-spaces
+  prerequisites: [pointed-type, connected-type]
+- id: hopf-construction
+  term:
+    en: Hopf construction
+    vi: phép dựng Hopf
+  forms:
+    en: [Hopf constructions]
+    vi: []
+  home: F11/09-covering-types-hopf-fibration/07-hfib-hopf-construction
+  prerequisites: [h-space, suspension-type, join-of-types, flattening-lemma, univalence-axiom]
+- id: hopf-fibration-type
+  term:
+    en: Hopf fibration of types
+    vi: phân thớ Hopf của các kiểu
+  forms:
+    en: [Hopf fibration]
+    vi: [phân thớ Hopf]
+  home: F11/09-covering-types-hopf-fibration/08-hfib-hopf
+  prerequisites: [hopf-construction, circle-type, sphere-type, long-exact-sequence-of-types, hopf-map]
