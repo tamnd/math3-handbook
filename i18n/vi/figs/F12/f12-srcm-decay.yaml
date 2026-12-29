@@ -1,0 +1,4 @@
+# The labels of figs/F12/f12-srcm-decay.py in Vietnamese.
+'$t\ (10^3\ \mathrm{yr})$': '$t\ (10^3\ \text{năm})$'
+alt:
+  f12-srcm-decay: "Đồ thị của F theo t, với t từ 0 tới 12 nghìn năm và F từ 0 tới 1. Một đường cong đi xuống bắt đầu tại F = 1 khi t = 0. Một đường nét đứt tại F = 0.87 gặp đường cong phía trên t = 1119 năm, và một đường nét đứt đi xuống từ đó tới trục t. Một cặp đường nét đứt thứ hai đánh dấu F = 1/2 tại t = 5568 năm."

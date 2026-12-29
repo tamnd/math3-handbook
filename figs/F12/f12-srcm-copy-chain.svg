@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.76pt" height="197.74pt" viewBox="0 0 313.76 197.74">
-<!-- figure f12-srcm-copy-chain from figs/F12/f12-srcm-copy-chain.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-srcm-copy-chain", "source": "figs/F12/f12-srcm-copy-chain.py", "function": "draw", "labels": [], "sha256": "cd300ff84605bc55f82b874645245978d583d9b3dedfce62b821aae435094028", "alt": "A tree of boxes from top to bottom. At the top: Euclid, about 300 BCE. Two dashed arrows lead to two dashed boxes: lost copies on the left, and Theon's edition, fourth century, on the right. A dashed arrow leads from lost copies to the box P, 10th century. Dashed arrows lead from Theon's edition to F, 10th century, B, 888, and V, 12th century. Solid arrows lead from P, F, B and V to the bottom box: Heiberg's edition, 1883 to 1888."}</metadata>
+<!-- figure f12-srcm-copy-chain from figs/F12/f12-srcm-copy-chain.py, function draw; fig:srcm-copy-chain -->
+<metadata id="m3-figure">{"name": "f12-srcm-copy-chain", "source": "figs/F12/f12-srcm-copy-chain.py", "function": "draw", "labels": ["fig:srcm-copy-chain"], "sha256": "cd300ff84605bc55f82b874645245978d583d9b3dedfce62b821aae435094028", "alt": "A tree of boxes from top to bottom. At the top: Euclid, about 300 BCE. Two dashed arrows lead to two dashed boxes: lost copies on the left, and Theon's edition, fourth century, on the right. A dashed arrow leads from lost copies to the box P, 10th century. Dashed arrows lead from Theon's edition to F, 10th century, B, 888, and V, 12th century. Solid arrows lead from P, F, B and V to the bottom box: Heiberg's edition, 1883 to 1888."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

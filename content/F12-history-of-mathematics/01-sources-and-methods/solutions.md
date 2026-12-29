@@ -49,7 +49,7 @@ title: Solutions
 
 ::: answer chk:srcm-recompute
 
-1. $1;15 = 1 + 15/60 = 5/4$, and $(5/4)^2 = 25/16 = 1 + 9/16$. Now $9/16 = 33/60 + 45/3600$, because $33 \cdot 60 + 45 = 2025 = 9 \cdot 3600/16$. So $(1;15)^2 = 1;33\,45$.
+1. $1;15 = 1 + 15/60 = 5/4$, and $(5/4)^2 = 25/16 = 1 + 9/16$. Now $9/16 = 33/60 + 45/3600$, because $33 \cdot 60 + 45 = 2025 = 9 \cdot 3600/16$. So $(1;15)^2 = 1;33,45$.
 2. It is most likely an error of copying, because 9 and 8 look alike in cuneiform. Recomputation shows only that 9 01 is wrong and that 8 01 is right. The same wrong number could come from a misread sign, a slip of the hand or a wrong step of the method. Only the form of the error and other evidence tell these apart.
 3. $28^2 + 45^2 = 784 + 2025 = 2809 = 53^2$. But $56^2 + 45^2 = 3136 + 2025 = 5161$, and $71^2 = 5041 < 5161 < 5184 = 72^2$, so $5161$ is not even a square.
 :::
@@ -178,7 +178,7 @@ Answers will differ. Here is a model answer for the story of Pythagoras and the 
 
 **The mathematics.** The ratios fit together: $2 = \frac{3}{2} \cdot \frac{4}{3}$, and the tone $9 : 8$ is $\frac{3}{2} / \frac{4}{3}$. This part of the story is true arithmetic. Its physical claim about weights is a claim that an experiment can test; this volume does not treat it.
 
-**The source and the gap.** Pythagoras lived about 572 to 497 BCE [@heath1921v1, p. 67]. Iamblichus belongs to the first half of the 4th century CE (p. 113). Take the latest date for the event, 497 BCE, and the earliest date for the source, 300 CE. Then the gap is $497 + 300 - 1 = 796$ years, about 800 years.
+**The source and the gap.** Pythagoras lived about 572 to 497 BCE [@heath1921v1, p. 67]. Iamblichus belongs to the first half of the 4th century CE (p. 113). Take the latest date for the event, 497 BCE, and the earliest date for the source, 301 CE, the first year of the 4th century. Then the gap is $497 + 301 - 1 = 797$ years, about 800 years.
 
 **An older source.** A note of Taylor says that Iamblichus took what he says about music in this chapter from Nicomachus [@taylor1818, p. 89]. Heath dates Nicomachus of Gerasa to about 100 CE [@heath1921v1, p. 97]. We did not open the work of Nicomachus. The gap to him is $497 + 100 - 1 = 596$ years, still about six centuries.
 

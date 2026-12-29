@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165.29pt" height="159.78pt" viewBox="0 0 165.29 159.78">
-<!-- figure f12-srcm-weights from figs/F12/f12-srcm-weights.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-srcm-weights", "source": "figs/F12/f12-srcm-weights.py", "function": "draw", "labels": [], "sha256": "25231af94e4d2b2d73d23f0cee43bbddf253da00ccd27f28349b171c6395e3c4", "alt": "A horizontal axis of years from 950 to 1150. Above 1000 stands a tall bar and above 1100 a bar a quarter as tall: the heights are the weights 1 over sigma squared. Below the axis, on two rows, intervals show one sigma, 20 years and 40 years. A third interval marks the weighted mean 1020 with its error 17.9 years, and a hollow mark shows the plain mean 1050."}</metadata>
+<!-- figure f12-srcm-weights from figs/F12/f12-srcm-weights.py, function draw; fig:srcm-weights -->
+<metadata id="m3-figure">{"name": "f12-srcm-weights", "source": "figs/F12/f12-srcm-weights.py", "function": "draw", "labels": ["fig:srcm-weights"], "sha256": "25231af94e4d2b2d73d23f0cee43bbddf253da00ccd27f28349b171c6395e3c4", "alt": "A horizontal axis of years from 950 to 1150. Above 1000 stands a tall bar and above 1100 a bar a quarter as tall: the heights are the weights 1 over sigma squared. Below the axis, on two rows, intervals show one sigma, 20 years and 40 years. A third interval marks the weighted mean 1020 with its error 17.9 years, and a hollow mark shows the plain mean 1050."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
