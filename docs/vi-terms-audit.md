@@ -8147,3 +8147,149 @@ Terms that the plan homes, by chapter:
 | 11 | Frenkel-Kac construction; boson-fermion correspondence; vertex algebra | cách dựng Frenkel-Kac; tương ứng boson-fermion; đại số đỉnh |
 | 12 | Borcherds algebra; imaginary simple root; moonshine module; McKay-Thompson series | đại số Borcherds; nghiệm đơn ảo; môđun moonshine; chuỗi McKay-Thompson |
 | 12 | monstrous moonshine; monster Lie algebra; umbral moonshine | moonshine quái vật; đại số Lie quái vật; moonshine umbral |
+
+### 5.65 Dimension and continua (G27)
+
+These words were decided from the plan (docs/plan/102_g27.md) and compared with the registry and with the Vietnamese pages of G5, G1 and N3. They hold for the whole volume. The words of those volumes stay: phủ mở (open cover), số Lebesgue (Lebesgue number), tập Cantor (Cantor set), khối lập phương Hilbert (Hilbert cube), khối lập phương Cantor (Cantor cube), ε-xích (ε-chain), điểm cắt (cut point), đường cong sin của nhà tôpô (topologist's sine curve), hoàn toàn không liên thông (totally disconnected), không gian Baire (Baire space), tập gầy (meagre set), không gian Ba Lan (Polish space), nhóm tôpô (topological group), đa tạp tôpô (topological manifold), không gian paracompact (paracompact space), họ hữu hạn địa phương (locally finite family), σ-hữu hạn địa phương (σ-locally finite), phân hoạch đơn vị (partition of unity), compact hóa một điểm (one-point compactification), compact hóa Stone-Čech (Stone-Čech compactification), phức đơn hình (simplicial complex), phép chia trọng tâm (barycentric subdivision), sao mở (open star), phép co rút lên một không gian con (retraction), phép co rút biến dạng (deformation retraction), không gian co rút được (contractible space), tính chất điểm bất động (fixed point property), định lý bất biến miền (invariance of domain), giới hạn thuận (direct limit), trụ ánh xạ (mapping cylinder), nón trên một không gian (cone on a space) and tính chất mở rộng đồng luân (homotopy extension property). The back matter of G5 already writes bông tai Hawaii (Hawaiian earring) and giả cung (pseudo-arc), and G27 keeps both.
+
+These words have no firm source and wait for a native reader (#2560): composant, crooked chain, span of a continuum, absolute extensor, Z-set, strongly universal, near homeomorphism, cell-like, fine homotopy equivalence, pseudo-interior, buckethandle, boundary bumping.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| dimension (of a space): covering dimension; small and large inductive dimension | chiều, as "X có chiều n"; chiều phủ; chiều quy nạp nhỏ và chiều quy nạp lớn. G5 writes số chiều for the invariance of dimension and A1 for vector spaces; G27 writes số chiều only when it recalls those results |
+| cohomological dimension; extension dimension | chiều đối đồng điều; chiều mở rộng |
+| zero-dimensional; n-dimensional; finite-dimensional, infinite-dimensional (of a space) | 0 chiều, as "không gian 0 chiều"; n chiều; hữu hạn chiều, vô hạn chiều. A page about spaces never links these words to the vector-space ids of A1 |
+| order (of a cover) | cấp của một phủ. Bậc stays the degree of a map |
+| refinement; star refinement; barycentric refinement | phủ mịn hơn, as in G1; phủ mịn hơn hình sao; phủ mịn hơn trọng tâm |
+| shrinking (of a cover) | phủ co của một phủ |
+| discrete family; point-finite family | họ rời rạc; họ hữu hạn điểm |
+| nerve (of a cover); canonical map into the nerve | thần kinh của một phủ; ánh xạ chính tắc vào thần kinh |
+| partition between two sets | vách ngăn giữa hai tập. Phân hoạch stays a partition of a set |
+| ε-map | ε-ánh xạ |
+| compactification; remainder | compact hóa; phần dư |
+| zero set; z-filter; z-ultrafilter | tập không điểm; z-bộ lọc; z-siêu lọc |
+| C*-embedded | nhúng C*, as "A nhúng C* trong X" |
+| general position | vị trí tổng quát |
+| universal space | không gian phổ dụng |
+| Čech cohomology of a compact pair | đối đồng điều Čech của cặp compact. G14 has the word for sheaves; this volume never drops "của cặp compact" in a definition |
+| inverse limit of spaces | giới hạn ngược của các không gian. Giới hạn ngược alone is A5's, for groups and modules |
+| absolute retract; absolute neighbourhood retract | co rút tuyệt đối; co rút lân cận tuyệt đối. A retract of X is một co rút của X, as in G5; "co rút được" stays contractible |
+| locally contractible | co rút được địa phương |
+| absolute extensor | không gian mở rộng tuyệt đối |
+| continuum, continua | continuum, số nhiều các continuum, not translated. Continuum of the continuum hypothesis stays lực lượng continuum |
+| arc (in topology); arcwise connected | cung; liên thông cung. A page that also has an arc of a circle writes cung tôpô once |
+| Peano continuum | continuum Peano |
+| decomposable; indecomposable; hereditarily indecomposable | phân tích được; không phân tích được; không phân tích được di truyền |
+| composant | composant, not translated |
+| chain (of open sets); chainable | xích, as ε-xích of N3; xích được |
+| crooked (chain) | xích gấp khúc |
+| pseudo-arc; pseudo-circle; circle of pseudo-arcs | giả cung; giả đường tròn; đường tròn các giả cung |
+| solenoid; buckethandle | solenoid; quai xô (continuum Knaster) |
+| span (of a continuum) | span của một continuum. Bao tuyến tính stays the span of vectors |
+| topologically homogeneous | thuần nhất tôpô. Không gian thuần nhất alone is G2's |
+| micro-transitive | vi bắc cầu |
+| Borel set; analytic set; Baire property | tập Borel; tập giải tích; tính chất Baire. Here they are defined in plain words, without links |
+| Z-set; strongly universal | Z-tập; phổ dụng mạnh |
+| cell-like set; cell-like map | tập dạng ô; ánh xạ dạng ô |
+| near homeomorphism; shrinking criterion | gần đồng phôi; tiêu chuẩn co của Bing |
+| fine homotopy equivalence | tương đương đồng luân mịn |
+| pseudo-interior | giả phần trong |
+| disjoint-cells property | tính chất ô rời nhau |
+| "stated"; "open"; "a preprint claims" | "chỉ phát biểu"; "còn mở" with the date; "một bản thảo ... khẳng định", with "chưa qua phản biện" and the date |
+| Peano, Hilbert, Hahn, Mazurkiewicz, Sperner, Menger, Nöbeling, Čech, Pontryagin, Dranishnikov, Borsuk, Dugundji, Bing, Effros, Toruńczyk | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | space-filling curve; Hilbert curve; Peano continuum; Hahn-Mazurkiewicz theorem | đường cong lấp đầy; đường cong Hilbert; continuum Peano; định lý Hahn-Mazurkiewicz |
+| 1 | arc; arcwise connected; Sperner's lemma; KKM lemma | cung; liên thông cung; bổ đề Sperner; bổ đề KKM |
+| 2 | star refinement; barycentric refinement; discrete family; σ-discrete family | phủ mịn hơn hình sao; phủ mịn hơn trọng tâm; họ rời rạc; họ σ-rời rạc |
+| 2 | point-finite family; shrinking; nerve of a cover; canonical map into the nerve | họ hữu hạn điểm; phủ co; thần kinh của một phủ; ánh xạ chính tắc vào thần kinh |
+| 3 | compactification; zero set; z-filter; z-ultrafilter | compact hóa; tập không điểm; z-bộ lọc; z-siêu lọc |
+| 3 | C*-embedded; Wallman compactification; remainder of the Stone-Čech compactification | nhúng C*; compact hóa Wallman; phần dư của compact hóa Stone-Čech |
+| 4 | order of a cover; covering dimension; ε-map | cấp của một phủ; chiều phủ; ε-ánh xạ |
+| 5 | small inductive dimension; large inductive dimension; partition between two sets; Erdős space | chiều quy nạp nhỏ; chiều quy nạp lớn; vách ngăn giữa hai tập; không gian Erdős |
+| 6 | Lebesgue's covering theorem; Cantor-manifold; countable-dimensional space; strongly infinite-dimensional space | định lý phủ Lebesgue; đa tạp Cantor; không gian chiều đếm được; không gian vô hạn chiều mạnh |
+| 7 | map in general position; Nöbeling space; Menger compactum; Menger curve | ánh xạ ở vị trí tổng quát; không gian Nöbeling; compactum Menger; đường cong Menger |
+| 7 | universal space; Menger-Nöbeling theorem; van Kampen-Flores theorem | không gian phổ dụng; định lý Menger-Nöbeling; định lý van Kampen-Flores |
+| 8 | Čech cohomology of a compact pair; inverse limit of spaces; cohomological dimension | đối đồng điều Čech của cặp compact; giới hạn ngược của các không gian; chiều đối đồng điều |
+| 8 | Hopf's extension theorem; Pontryagin surface; extension dimension | định lý mở rộng Hopf; mặt Pontryagin; chiều mở rộng |
+| 9 | absolute retract; absolute neighbourhood retract; absolute extensor; Dugundji's extension theorem | co rút tuyệt đối; co rút lân cận tuyệt đối; không gian mở rộng tuyệt đối; định lý mở rộng Dugundji |
+| 9 | Kuratowski-Wojdysławski embedding; Borsuk's homotopy extension theorem; locally contractible space; Hawaiian earring | phép nhúng Kuratowski-Wojdysławski; định lý mở rộng đồng luân Borsuk; không gian co rút được địa phương; bông tai Hawaii |
+| 10 | continuum; boundary bumping theorem; chainable continuum; indecomposable continuum; buckethandle | continuum; định lý chạm biên; continuum xích được; continuum không phân tích được; quai xô |
+| 10 | solenoid; composant; crooked chain; hereditarily indecomposable continuum; pseudo-arc | solenoid; composant; xích gấp khúc; continuum không phân tích được di truyền; giả cung |
+| 11 | topologically homogeneous space; Effros's theorem; micro-transitive action; span of a continuum | không gian thuần nhất tôpô; định lý Effros; tác động vi bắc cầu; span của một continuum |
+| 11 | weakly chainable continuum; circle of pseudo-arcs; pseudo-circle | continuum xích được yếu; đường tròn các giả cung; giả đường tròn |
+| 12 | pseudo-interior; Z-set; strongly universal space; near homeomorphism; Bing's shrinking criterion | giả phần trong; Z-tập; không gian phổ dụng mạnh; gần đồng phôi; tiêu chuẩn co của Bing |
+| 12 | cell-like set; cell-like map; fine homotopy equivalence; disjoint-cells property; Hilbert cube manifold | tập dạng ô; ánh xạ dạng ô; tương đương đồng luân mịn; tính chất ô rời nhau; đa tạp khối lập phương Hilbert |
+
+### 5.66 Monte Carlo methods (C13)
+
+These words were decided from the plan (docs/plan/103_c13.md) and compared with the registry and with the Vietnamese pages of P1, P3, P4, C1, D4 and D15. They hold for the whole volume. The words of those volumes stay: xích Markov (Markov chain), hạch Markov (Markov kernel), phân phối dừng (stationary distribution), độ đo bất biến của xích (invariant measure of a chain), khoảng cách biến phân toàn phần (total variation distance), ghép cặp (coupling), cân bằng chi tiết (detailed balance), xích khả nghịch (reversible chain), trạng thái hồi quy (recurrent state), tích phân Monte Carlo (Monte Carlo integration), ước lượng Monte Carlo (Monte Carlo estimator), bộ lấy mẫu loại bỏ (rejection sampler), bảng bí danh (alias table), bộ sinh số giả ngẫu nhiên (pseudorandom generator), hàm phân vị (quantile function), sai số chuẩn (standard error), khoảng tin cậy (confidence interval), martingale, bộ lọc (filtration), thời điểm dừng (stopping time), định lý ergodic cho xích Markov, độ trôi của hàm (drift of a function), tiêu chuẩn Foster-Lyapunov, thời gian trộn (mixing time), khe phổ (spectral gap), quá trình tái sinh (regenerative process), định lý giới hạn trung tâm cho xích Markov, chuyển động Brown, quá trình Poisson, phép nghiêng mũ (exponential tilting), entropy tương đối (relative entropy), vectơ Gauss (Gaussian vector), bổ đề Slutsky, định lý Berry-Esseen, phương pháp một bước (one-step method), bậc của phương pháp (order of a method), phân tích Cholesky, độ lệch (discrepancy, as in D4), tựa ngẫu nhiên (quasirandom). Words of volumes outside the closure that C13 writes in plain type keep the Vietnamese of their homes: giảm phương sai (variance reduction), lời nguyền của số chiều (curse of dimensionality), trung vị của các trung bình (median of means), khuếch tán Langevin (Langevin diffusion), phương pháp Störmer-Verlet, bất đẳng thức Harris, lõm loga (log-concave), lồi mạnh (strongly convex).
+
+These words have no firm source and wait for a native reader (#2560): squeeze, ziggurat, defensive mixture, balance heuristic, digital net, scrambled net, component-by-component construction, split chain, atom of a chain, slice sampler, data augmentation, no-U-turn sampler, piecewise deterministic process, annealed importance sampling, pseudo-marginal chain.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| target (law, density); proposal | phân phối mục tiêu, mật độ mục tiêu; phân phối đề xuất, as in the Vietnamese pages of P1 |
+| accept; reject; acceptance probability | chấp nhận; loại bỏ; xác suất chấp nhận |
+| sampler; to sample | bộ lấy mẫu; lấy mẫu |
+| quasi-Monte Carlo | tựa Monte Carlo, as tựa ngẫu nhiên |
+| importance sampling; importance weight | lấy mẫu quan trọng; trọng số quan trọng |
+| effective sample size | cỡ mẫu hiệu dụng |
+| control variate; antithetic variates | biến điều khiển; biến đối nghịch, as in P1 |
+| stratum, strata; stratified | tầng, các tầng; phân tầng, as mẫu phân tầng of S22 |
+| small set; minorization condition | tập nhỏ, as in P4; điều kiện chặn dưới. Minorant is not used |
+| drift condition; geometric ergodicity; uniform ergodicity | điều kiện trôi; tính ergodic hình học, as in P4; tính ergodic đều |
+| Harris recurrent | hồi quy Harris |
+| asymptotic variance (of a chain average) | phương sai tiệm cận |
+| batch means | trung bình theo lô |
+| scan (of a Gibbs sampler): systematic; random | quét tuần tự; quét ngẫu nhiên |
+| filter (Kalman, particle); filtering distribution | bộ lọc Kalman; bộ lọc hạt; phân phối lọc. A filtration is also bộ lọc in P3, so a section of Chapter 10 that needs both writes bộ lọc các σ-đại số for the filtration at its first use |
+| particle; resampling | hạt; lấy mẫu lại |
+| multinomial, residual, systematic resampling | lấy mẫu lại đa thức; lấy mẫu lại phần dư; lấy mẫu lại hệ thống |
+| tempering; annealing | tôi luyện; ủ. The two words keep apart as in English |
+| leapfrog (map, integrator) | ánh xạ nhảy cóc; bước nhảy cóc |
+| momentum (in HMC) | động lượng |
+| unadjusted; Metropolis-adjusted | không hiệu chỉnh; hiệu chỉnh Metropolis |
+| level (of a multilevel estimator); multilevel; multi-index | mức; đa mức; đa chỉ số |
+| strong order; weak order | bậc mạnh; bậc yếu. Bậc của phương pháp of C1 stays for ODE methods |
+| work-normalized variance | phương sai nhân chi phí |
+| worst-case error | sai số xấu nhất |
+| seed (of a generator) | hạt giống. A page that has particles writes hạt giống in full each time |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Monte Carlo, Metropolis, Hastings, Gibbs, Langevin, Hamilton, Kalman, Feynman, Kac, Harris, Doeblin, Nummelin, Peskun, Siegmund, Halton, Sobol', Koksma, Hlawka | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | work-normalized variance; worst-case error of a rule; randomized quadrature rule; sequential stopping rule | phương sai nhân chi phí; sai số xấu nhất của quy tắc; quy tắc cầu phương ngẫu nhiên hóa; quy tắc dừng tuần tự |
+| 2 | linear congruential generator; F₂-linear generator; counter-based generator | bộ sinh đồng dư tuyến tính; bộ sinh tuyến tính trên F₂; bộ sinh dựa trên bộ đếm |
+| 2 | squeeze; ratio of uniforms; composition method; ziggurat method | hàm kẹp; phương pháp tỉ số các biến đều; phương pháp hợp thành; phương pháp ziggurat |
+| 2 | uniform law on the sphere; Fisher-Yates shuffle | phân phối đều trên mặt cầu; phép xáo bài Fisher-Yates |
+| 3 | antithetic variates; control variate; regression estimator; stratified estimator | biến đối nghịch; biến điều khiển; ước lượng hồi quy; ước lượng phân tầng |
+| 3 | Neyman allocation; Latin hypercube sampling; conditional Monte Carlo; common random numbers | phân bổ Neyman; lấy mẫu siêu lập phương Latin; Monte Carlo có điều kiện; số ngẫu nhiên chung |
+| 4 | importance weight; importance sampling estimator; optimal importance density; self-normalized importance sampling; effective sample size | trọng số quan trọng; ước lượng lấy mẫu quan trọng; mật độ quan trọng tối ưu; lấy mẫu quan trọng tự chuẩn hóa; cỡ mẫu hiệu dụng |
+| 4 | bounded relative error; logarithmic efficiency; Siegmund's estimator; defensive mixture; multiple importance sampling | sai số tương đối bị chặn; hiệu quả lôgarit; ước lượng Siegmund; hỗn hợp phòng vệ; lấy mẫu quan trọng nhiều đề xuất |
+| 5 | star discrepancy; L² discrepancy; variation in the sense of Hardy and Krause; Koksma-Hlawka inequality | độ lệch sao; độ lệch L²; biến phân theo nghĩa Hardy và Krause; bất đẳng thức Koksma-Hlawka |
+| 5 | van der Corput sequence; Halton sequence; low-discrepancy sequence; digital net | dãy van der Corput; dãy Halton; dãy có độ lệch thấp; lưới chữ số |
+| 5 | rank-1 lattice rule; component-by-component construction; randomized quasi-Monte Carlo; random shift; scrambled net | quy tắc dàn hạng 1; cách dựng từng thành phần; tựa Monte Carlo ngẫu nhiên hóa; phép dịch ngẫu nhiên; lưới xáo trộn |
+| 6 | invariant measure of a kernel; φ-irreducible kernel; small set; minorization condition; split chain | độ đo bất biến của hạch; hạch φ-tối giản; tập nhỏ; điều kiện chặn dưới; xích tách |
+| 6 | atom; regeneration time; Harris recurrent chain; ergodic theorem for Harris chains; Doeblin's condition | nguyên tử; thời điểm tái sinh; xích hồi quy Harris; định lý ergodic cho xích Harris; điều kiện Doeblin |
+| 7 | proposal kernel; acceptance probability; Metropolis-Hastings chain; random walk Metropolis; independence sampler | hạch đề xuất; xác suất chấp nhận; xích Metropolis-Hastings; Metropolis bước ngẫu nhiên; bộ lấy mẫu độc lập |
+| 7 | Gibbs sampler; systematic scan; random scan; data augmentation; slice sampler; Peskun order | bộ lấy mẫu Gibbs; quét tuần tự; quét ngẫu nhiên; bổ sung dữ liệu; bộ lấy mẫu lát cắt; thứ tự Peskun |
+| 8 | geometric drift condition; weighted supremum norm; weighted total variation distance; geometric ergodicity; uniform ergodicity | điều kiện trôi hình học; chuẩn sup có trọng; khoảng cách biến phân toàn phần có trọng; tính ergodic hình học; tính ergodic đều |
+| 8 | Poisson equation of a chain; martingale difference sequence; martingale central limit theorem; asymptotic variance of a chain average; batch means estimator | phương trình Poisson của xích; dãy hiệu martingale; định lý giới hạn trung tâm cho martingale; phương sai tiệm cận của trung bình theo xích; ước lượng trung bình theo lô |
+| 9 | strongly log-concave density; unadjusted Langevin algorithm; synchronous coupling; Metropolis-adjusted Langevin algorithm | mật độ lõm loga mạnh; thuật toán Langevin không hiệu chỉnh; ghép cặp đồng bộ; thuật toán Langevin hiệu chỉnh Metropolis |
+| 9 | Hamiltonian Monte Carlo; no-U-turn sampler; piecewise deterministic Markov process | Monte Carlo Hamilton; bộ lấy mẫu không quay đầu; quá trình Markov tất định từng khúc |
+| 10 | state space model; hidden Markov model; Kalman filter; Feynman-Kac model; sequential importance sampling | mô hình không gian trạng thái; mô hình Markov ẩn; bộ lọc Kalman; mô hình Feynman-Kac; lấy mẫu quan trọng tuần tự |
+| 10 | resampling scheme; multinomial resampling; residual resampling; systematic resampling; particle filter; bootstrap particle filter | lược đồ lấy mẫu lại; lấy mẫu lại đa thức; lấy mẫu lại phần dư; lấy mẫu lại hệ thống; bộ lọc hạt; bộ lọc hạt bootstrap |
+| 10 | annealed importance sampling; SMC sampler; pseudo-marginal chain; particle MCMC | lấy mẫu quan trọng có ủ; bộ lấy mẫu SMC; xích giả biên; MCMC hạt |
+| 11 | strong order of convergence; weak order of convergence; multilevel Monte Carlo estimator; complexity theorem of multilevel Monte Carlo | bậc hội tụ mạnh; bậc hội tụ yếu; ước lượng Monte Carlo đa mức; định lý độ phức tạp của Monte Carlo đa mức |
+| 11 | randomized multilevel estimator; multi-index Monte Carlo | ước lượng đa mức ngẫu nhiên hóa; Monte Carlo đa chỉ số |

@@ -489,11 +489,17 @@ symbols:
         meaning: 'the twist of a coherent sheaf on a projective scheme by the twisting sheaf, as \mathcal{F}(m)'
       - scope: N15/09-coherent-sheaves
         meaning: 'the fiber \mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x of the sheaf \mathcal{F} at x, as \mathcal{F}(x)'
+      - scope: D13/07-order-complexes
+        meaning: 'the face poset of $\Delta$, its nonempty faces ordered by inclusion, as \mathcal{F}(\Delta)'
+        concept: face-poset
   - latex: 'C(.)'
     meaning: the column space of a matrix, the span of its columns
     concept: column-space
     volume: A1
     local:
+      - scope: D13/08-matroid-axioms
+        meaning: 'the unique circuit in I \cup \{e\}, for I independent and I \cup \{e\} dependent, as C(e, I)'
+        concept: fundamental-circuit
       - scope: D9/03-degree-and-sensitivity
         meaning: 'the certificate complexity of a Boolean function f, as C(f), and the smallest size of a certificate at x, as C(f, x)'
       - scope: G26/04-face-numbers
@@ -1855,6 +1861,8 @@ symbols:
         meaning: 'the planar matching with an upper and a lower arc at the places i and i + 1, a generator of the Temperley-Lieb algebra'
       - scope: G16/07-convexity-toric
         meaning: 'the self-intersection of the sphere over the side number i of a Delzant polygon'
+      - scope: D13/09-geometric-lattices
+        meaning: 'the number of atoms below x_i and not below x_{i-1} in a modular chain'
 
   # S22 Chapter 8
   - latex: '\hat{p}'
@@ -2033,6 +2041,9 @@ symbols:
       - scope: F10/08-lawvere-tierney
         meaning: 'the closure of a subobject A for an operator j, as \overline{A}'
         concept: universal-closure-operator
+      - scope: D13/07-order-complexes
+        meaning: 'the proper part of a bounded poset, without $\hat{0}$ and $\hat{1}$, as \overline{P}'
+        concept: partial-order
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -3028,6 +3039,8 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the lattice of the partitions in the box $a \times b$'
         concept: integer-partition
+      - scope: D13/09-geometric-lattices
+        meaning: 'the lattice of flats of a matroid M, ordered by inclusion, as L(M)'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3340,6 +3353,9 @@ symbols:
         meaning: 'the share of the elements with a cycle of prime length p, n/2 < p <= n - 3, as \beta(n)'
       - scope: F13/08-fragments
         meaning: 'the function that takes a member of a coded sequence of numbers, as \beta(c, d, i) for the member i of the code c, d'
+      - scope: D13/07-order-complexes
+        meaning: 'the alternating sum of the numbers $\alpha(T)$ over the subsets $T$ of $S$, as \beta(S)'
+        concept: graded-poset
   - latex: '\operatorname{odd}(.)'
     meaning: the number of components of H with an odd number of vertices
     concept: perfect-matching
@@ -3389,6 +3405,8 @@ symbols:
       - scope: G14/09-hilbert-polynomials
         meaning: 'the Euler characteristic of a coherent sheaf on a proper scheme over a field, as \chi(\mathcal{F}(m))'
         concept: euler-characteristic-of-sheaf
+      - scope: D13/09-geometric-lattices
+        meaning: 'the characteristic polynomial of a geometric lattice L or of a matroid M, as \chi(L, t) and \chi(M, t)'
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -3408,6 +3426,9 @@ symbols:
         meaning: 'the concentration function of a metric space with a probability measure'
       - scope: G17/08-property-t
         meaning: 'an affine isometric action of a group on a Hilbert space, as \alpha(g)'
+      - scope: D13/07-order-complexes
+        meaning: 'the number of maximal chains of the rank-selected poset $P_S$, as \alpha(S)'
+        concept: graded-poset
       - scope: G26/08-isoperimetric
         meaning: 'the Fraenkel asymmetry of a set E of finite volume, as \alpha(E)'
   # D1 Discrete Mathematics, Chapter 15
@@ -3623,6 +3644,8 @@ symbols:
     local:
       - scope: A14/02-modular-distributive-lattices
         meaning: 'the set of the prime filters that contain an element a of a distributive lattice, as \sigma(a)'
+      - scope: F11/06-higher-inductive-types
+        meaning: 'the loop $\mathrm{merid}(a) \bullet \mathrm{merid}(a_0)^{-1}$ at the north pole'
       - scope: G9/08-cobordism
         meaning: 'the signature of a closed oriented manifold M, as \sigma(M)'
       - scope: N7
@@ -4017,6 +4040,8 @@ symbols:
         concept: layer-of-group
       - scope: C17/07-polyhedra-complexity
         meaning: 'the ellipsoid \{ x : (x - z)^{\mathsf T} Q^{-1} (x - z) \le 1 \}, as E(z, Q)'
+      - scope: D13/09-geometric-lattices
+        meaning: 'the set of the edges whose two ends lie in one block of a partition, as E(\sigma)'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -4076,6 +4101,9 @@ symbols:
         meaning: 'the coproduct of an element of a coalgebra'
       - scope: C17/07-polyhedra-complexity
         meaning: 'the largest diameter of a polyhedron of dimension d with a vertex and at most n facets, as \Delta(d, n)'
+      - scope: D13/07-order-complexes
+        meaning: 'the order complex of a poset $P$, as \Delta(P), and of the open interval $(s, t)$, as \Delta(s, t)'
+        concept: order-complex
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -5279,6 +5307,9 @@ symbols:
         meaning: 'the matrix function G - I for a coefficient G near the unit matrix I'
       - scope: F10/01-presheaf-categories
         meaning: 'the functor that sends a set to the constant presheaf'
+      - scope: D13/07-order-complexes
+        meaning: 'a complex, a family of finite sets closed under subsets'
+        concept: reduced-euler-characteristic
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -5941,6 +5972,9 @@ symbols:
     concept: conjugacy-class
     volume: A3
     local:
+      - scope: D13/08-matroid-axioms
+        meaning: 'the closure of a set A in a matroid, the set of elements e with r(A \cup \{e\}) = r(A)'
+        concept: matroid-closure
       - scope: D3
         meaning: the closure of the graph G
       - scope: F8/01-structures-theories
@@ -6399,10 +6433,14 @@ symbols:
         concept: binet-function
       - scope: G16/01-linear-algebra
         meaning: 'the Maslov index of a loop of symplectic maps or of Lagrangian subspaces, as \mu(L)'
+      - scope: D13/09-geometric-lattices
+        meaning: 'the value \mu(\hat{0}, x) of the Möbius function of a finite lattice, as \mu(x)'
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
     local:
+      - scope: F11/06-higher-inductive-types
+        meaning: 'the path from $\mathrm{ap}_j(p)$ to $\gamma(x) \bullet \gamma(x'')^{-1}$ for a family of paths $\gamma$'
       - scope: P8/10-chaining
         meaning: 'the modulus of continuity of a path on a countable dense set, as \omega(\delta)'
       - meaning: the clique number of the graph G, the largest size of a clique
@@ -6451,6 +6489,9 @@ symbols:
         meaning: 'the capacity of a smallest cut between x and y, as \lambda(x, y); the capacity of a global minimum cut of G, as \lambda(G)'
       - scope: D15/01-min-cut-contraction
         meaning: 'the size of a minimum cut of a multigraph G, the least number of edges between the two sides of a cut, as \lambda(G)'
+      - scope: D13/07-order-complexes
+        meaning: 'the label of a cover $x \lessdot y$, as \lambda(x, y), and the word of a maximal chain $c$, as \lambda(c)'
+        concept: el-labelling
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -6553,6 +6594,8 @@ symbols:
         meaning: 'the Turán density of a graph H, as \pi(H)'
       - scope: C9/09-zero-knowledge
         meaning: the graph with the vertices of G renamed by the permutation pi
+      - scope: D13/09-geometric-lattices
+        meaning: 'the partition of the vertex set into the components of the graph with the edge set F, as \pi(F)'
   - latex: '\theta(.)'
     meaning: Chebyshev's function, the sum of log p over the primes p at most x
     concept: chebyshev-function
@@ -6834,6 +6877,9 @@ symbols:
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
     volume: F2
+    local:
+      - scope: D13/09-geometric-lattices
+        meaning: 'the set of the atoms of a finite lattice L, as \operatorname{At}(L)'
   - latex: '\operatorname{Ult}(.)'
     meaning: the set of the ultrafilters of a Boolean algebra
     concept: ultrafilter
@@ -7079,6 +7125,9 @@ symbols:
     concept: mycielskian
     volume: D3
     local:
+      - scope: D13/08-matroid-axioms
+        meaning: 'the cycle matroid of a multigraph G, whose independent sets are the forests, as M(G)'
+        concept: graphic-matroid
       - scope: G2/03-space-isometries
         meaning: the mixed group M(K, H) of a group K of rotations and a subgroup H of index 2, the set H \cup (-(K \setminus H))
       - meaning: the moment generating function \mathbb{E}[e^{\theta X}]
@@ -8253,6 +8302,8 @@ symbols:
         meaning: 'the differential C_i -> C_(i-1) of a chain complex'
       - scope: C7/11-semidefinite
         meaning: 'the weighted degree of the vertex i'
+      - scope: D13/09-geometric-lattices
+        meaning: 'the number of neighbours of v_i among v_{i+1}, ..., v_n in a perfect elimination order'
   - latex: 'f_i'
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
@@ -8264,6 +8315,9 @@ symbols:
         meaning: 'the auxiliary polynomial that belongs to the exponent \alpha_i'
       - scope: G26/04-face-numbers
         meaning: the number of faces of dimension i of a polytope, with f_{-1} = 1; the f-vector is (f_0, ..., f_{d-1})
+      - scope: D13/07-order-complexes
+        meaning: 'the number of faces of dimension $i$ of a complex'
+        concept: reduced-euler-characteristic
   - latex: 'A_k'
     meaning: the truncated SVD of rank k of a matrix A
     concept: truncated-svd
@@ -8458,6 +8512,8 @@ symbols:
         meaning: 'the product Landau kernel L_n(z) = Q_n(z_1) ... Q_n(z_m) on \mathbb{R}^m'
       - scope: N23/01-gamma-and-beta
         meaning: 'the quotient of Gauss, n^x n! divided by x(x + 1)...(x + n)'
+      - scope: D13/09-geometric-lattices
+        meaning: 'the lattice of the subspaces of F_p^n, as L_n(p)'
   - latex: '\ell_n(.)'
     meaning: the log-likelihood of a sample of size n, the logarithm of the likelihood
     concept: log-likelihood
@@ -8587,6 +8643,8 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the Dedekind number, the number of down-sets of $B_n$'
         concept: lattice-of-down-sets
+      - scope: D13/09-geometric-lattices
+        meaning: 'the set of the elements e with e in the closure of A_{>e}, as D(A)'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -8963,6 +9021,9 @@ symbols:
     concept: bayes-risk
     volume: P2
     local:
+      - scope: D13/08-matroid-axioms
+        meaning: 'the rank of a set A in a matroid, the size of a largest independent subset of A, as r(A); r(M) = r(E) is the rank of M'
+        concept: matroid-rank-function
       - scope: F14/02-coherence
         meaning: 'the normal form of a sequence p of letters, the word with all brackets on the right, as r(p)'
       - scope: P8/09-vc-dimension
@@ -9442,6 +9503,9 @@ symbols:
     concept: icosahedral-group
     volume: G2
     local:
+      - scope: D13/08-matroid-axioms
+        meaning: 'the family of the independent sets of a matroid'
+        concept: matroid
       - scope: N16
         meaning: 'the sigma-algebra of the invariant sets of a system'
   # P2 Statistics, Chapter 11
@@ -13738,6 +13802,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the mean life 5568/ln 2 of radiocarbon in the convention of the laboratories, about 8033 years'
         concept: conventional-radiocarbon-age
+      - scope: D13/09-geometric-lattices
+        meaning: 'a permutation of a geometric lattice with x \vee \tau(x) = \hat{1} for each x'
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -13855,6 +13921,8 @@ symbols:
         meaning: 'the function (a + b)X^+ = (a - b)X^- on \Gamma'
       - scope: D15/02-balls-into-bins
         meaning: 'the number of empty bins'
+      - scope: D13/09-geometric-lattices
+        meaning: 'the matrix with Z_{xy} = 1 if x \vee y = \hat{1} and Z_{xy} = 0 otherwise'
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -14933,6 +15001,8 @@ symbols:
       - scope: N23/13-jackson-and-bernstein
         meaning: 'the weights in the formula of M. Riesz for the derivative of a trigonometric polynomial'
         concept: riesz-interpolation-formula
+      - scope: D13/09-geometric-lattices
+        meaning: 'the Whitney number of the first kind, the sum of \mu(x) over the elements x of rank k'
   - latex: '\tilde P'
     meaning: the product chain of two copies of P
     volume: P4
@@ -15534,6 +15604,9 @@ symbols:
         meaning: 'a closed curve of class C^2 with its inside on the left, and in the section on arcs an arc of this class'
       - scope: F10/01-presheaf-categories
         meaning: 'the functor that sends a presheaf to the set of its global elements'
+      - scope: D13/07-order-complexes
+        meaning: 'a complex, a family of finite sets closed under subsets'
+        concept: reduced-euler-characteristic
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -23357,3 +23430,129 @@ symbols:
     meaning: 'the best real number of functions of a Bloom filter, k^* = c\ln 2'
     concept: bloom-filter
     volume: D15
+  # F11 Homotopy Type Theory, Chapter 6
+  - latex: '\mathrm{base}'
+    meaning: 'the point constructor of the circle type'
+    concept: point-constructor
+    volume: F11
+  - latex: '\mathrm{loop}'
+    meaning: 'the path constructor of the circle type, a path from base to base'
+    concept: path-constructor
+    volume: F11
+  - latex: '\mathrm{glue}(.)'
+    meaning: 'the path constructor of a pushout, from inl(f(a)) to inr(g(a))'
+    concept: homotopy-pushout-type
+    volume: F11
+  - latex: '\mathrm{merid}(.)'
+    meaning: 'the meridian of a suspension through a, a path from the north pole to the south pole'
+    concept: suspension-type
+    volume: F11
+  - latex: '\mathrm{cocone}(.)'
+    meaning: 'the type of cocones under a span with the vertex Y'
+    concept: homotopy-pushout-type
+    volume: F11
+  - latex: '\mathrm{coeq}(.)'
+    meaning: 'the coequalizer of two maps f, g : E \to A'
+    concept: coequalizer
+    volume: F11
+  - latex: 'S^1'
+    meaning: 'the circle type'
+    concept: circle-type
+    volume: F11
+  - latex: '\mathrm{ind}_{S^1}(.)'
+    meaning: 'the section of a family over the circle with the value b at base and the path l over loop'
+    concept: circle-type
+    volume: F11
+  - latex: '\beta_{S^1}(.)'
+    meaning: 'the path that computes the induction of the circle on loop'
+    concept: circle-type
+    volume: F11
+  - latex: '\mathrm{rec}_{S^1}(.)'
+    meaning: 'the map out of the circle that sends base to a and loop to p'
+    concept: circle-type
+    volume: F11
+  - latex: 'B \sqcup^A C'
+    meaning: 'the homotopy pushout of a span B <- A -> C of types'
+    concept: homotopy-pushout-type
+    volume: F11
+  - latex: '\mathrm{rec}_{\sqcup}(.)'
+    meaning: 'the map out of a pushout given by the cocone (h, k, G)'
+    concept: homotopy-pushout-type
+    volume: F11
+  - latex: '\Sigma A'
+    meaning: 'the suspension of the type A'
+    concept: suspension-type
+    volume: F11
+  - latex: '\mathrm{N}'
+    meaning: 'the north pole of a suspension'
+    concept: suspension-type
+    volume: F11
+  - latex: '\mathrm{S}'
+    meaning: 'the south pole of a suspension'
+    concept: suspension-type
+    volume: F11
+  - latex: 'S^n'
+    meaning: 'the sphere type of dimension n'
+    concept: sphere-type
+    volume: F11
+  - latex: '\mathrm{conv}_p'
+    meaning: 'the equivalence from paths over p in a family of paths to a path in the base'
+    volume: F11
+  # D13 Posets, Lattices and Matroids, Chapter 7
+  - latex: '\tilde{\chi}(.)'
+    meaning: 'the reduced Euler characteristic of a complex, as \tilde{\chi}(\Delta)'
+    concept: reduced-euler-characteristic
+    volume: D13
+  - latex: '2^{.}'
+    meaning: 'the simplex of all subsets of a finite set $F$, as 2^F'
+    concept: reduced-euler-characteristic
+    volume: D13
+  - latex: 'j_{.}'
+    meaning: 'the join-irreducible elements of a lattice in the order of a linear extension, as j_1, \dots, j_m'
+    concept: el-labelling
+    volume: D13
+  - latex: 'j_*'
+    meaning: 'the one element that a join-irreducible element $j$ of a finite lattice covers'
+    concept: el-labelling
+    volume: D13
+  # D13 Posets, Lattices and Matroids, Chapter 8
+  - latex: 'M[.]'
+    meaning: 'the matroid of the columns of a matrix A, as M[A]'
+    concept: matroid
+    volume: D13
+  - latex: 'M | .'
+    meaning: 'the restriction of a matroid M to a subset X, as M | X'
+    concept: matroid
+    volume: D13
+  - latex: 'N_t(.)'
+    meaning: 'the number of jobs in a set A with deadline at most t, as N_t(A)'
+    concept: matroid
+    volume: D13
+  - latex: 'U_{.,.}'
+    meaning: 'the uniform matroid of rank k on n elements, as U_{k,n}'
+    concept: uniform-matroid
+    volume: D13
+  - latex: 'F_7'
+    meaning: the Fano matroid
+    concept: fano-matroid
+    volume: D13
+  - latex: 'F_7^-'
+    meaning: the non-Fano matroid, the Fano matroid without one line
+    concept: fano-matroid
+    volume: D13
+  - latex: 'V_8'
+    meaning: the Vámos matroid
+    concept: vamos-matroid
+    volume: D13
+  # D13 Posets, Lattices and Matroids, Chapter 9
+  - latex: 'M_L'
+    meaning: 'the simple matroid on the atoms of a geometric lattice L, with the rank of the join of a set of atoms'
+    concept: geometric-lattice
+    volume: D13
+  - latex: 'L_G'
+    meaning: 'the bond lattice of a multigraph G, the partitions of the vertex set into connected blocks'
+    concept: bond-lattice
+    volume: D13
+  - latex: '\operatorname{At}_x'
+    meaning: 'the set of the atoms a of a finite lattice with a \le x'
+    volume: D13

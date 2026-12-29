@@ -1,0 +1,9 @@
+key: brunerie2016
+type: thesis
+authors: [Guillaume Brunerie]
+title: On the homotopy groups of spheres in homotopy type theory
+school: Université de Nice Sophia Antipolis
+year: 2016
+url: https://arxiv.org/abs/1606.05916
+open: true
+note: The PhD thesis that proves π_4(S^3) ≅ ℤ/2ℤ in homotopy type theory, by a constructive proof. Proposition 1.8.8 proves S^m * S^n ≃ S^(m+n+1), Section 1.9 states two cases of the flattening lemma without proof, and Proposition 2.5.5 uses S^1 * S^1 ≃ S^3 for the Hopf fibration.

@@ -1,0 +1,14 @@
+key: stanley2007
+type: chapter
+authors: [Richard P. Stanley]
+title: An introduction to hyperplane arrangements
+booktitle: Geometric Combinatorics
+series: IAS/Park City Mathematics Series 13
+publisher: American Mathematical Society
+year: 2007
+pages: 389-496
+isbn: 978-0-8218-3736-8
+doi: 10.1090/pcms/013/08
+url: https://www.cis.upenn.edu/~cis6100/sp06stanley.pdf
+open: true
+note: Lecture notes on arrangements of hyperplanes. Lecture 3 treats matroids and geometric lattices; Lecture 4 has the broken circuit theorem (Theorem 4.12), modular elements with the factorization theorem (Theorem 4.13, from Stanley 1971), supersolvable lattices (from Stanley 1972) and the supersolvable graphs, which are the chordal graphs (Corollary 4.10). The pages and the DOI are checked in Crossref.

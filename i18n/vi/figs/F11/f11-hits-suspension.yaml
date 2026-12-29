@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-hits-suspension.py in Vietnamese.
+'$\mathrm{merid}(a_1)$': '$\mathrm{merid}(a_1)$'
+'$\mathrm{merid}(a_2)$': '$\mathrm{merid}(a_2)$'
+alt:
+  f11-hits-suspension: "Một điểm N ở trên cùng và một điểm S ở dưới cùng. Một hình bầu dục nét đứt ở độ cao chính giữa là bản sao của A, với ba điểm a_1, a_2 và a_3. Ba đường cong đi từ N qua các điểm này xuống S. Các đường cong qua a_1 và a_2 được tô màu và mang nhãn merid của a_1 và merid của a_2; chúng cùng tạo thành một vòng tại N."

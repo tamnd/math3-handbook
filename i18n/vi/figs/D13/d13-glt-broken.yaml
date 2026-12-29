@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-glt-broken.py in Vietnamese.
+alt:
+  d13-glt-broken: "Bên trái: K4 vẽ thành một tam giác với đỉnh 1 ở góc dưới bên trái, đỉnh 2 ở góc dưới bên phải và đỉnh 3 ở trên cùng, còn đỉnh 4 ở giữa, nối với ba góc. Mỗi cạnh có ghi tên của nó; các cạnh được sắp thứ tự 12, 13, 14, 23, 24, 34. Bên phải: bốn bản nhỏ của cùng hình vẽ đó, mỗi bản ứng với một tam giác. Trong mỗi bản, cạnh nhỏ nhất của tam giác được vẽ nét đứt và hai cạnh kia được vẽ đậm; hai cạnh đậm tạo thành một mạch khuyết. Bốn mạch khuyết là 13 23, 14 24, 14 34 và 24 34."
