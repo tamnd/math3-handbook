@@ -1,7 +1,7 @@
 ---
 title: "Mệnh đề là kiểu"
 source: content/F11-homotopy-type-theory/01-martin-lof-type-theory/08-mltt-logic.md
-source_hash: "e918c820"
+source_hash: "77bfda35"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Chứng minh một phát biểu là đưa ra một phần tử của kiểu mà 
 
 $$ \neg A := (A \to \mathbf{0}). $$
 
-Vậy một chứng minh của $\neg A$ là một hàm biến mỗi phần tử của $A$ thành một phần tử của kiểu rỗng. Khi đó hàm khử của $\mathbf{0}$ cho một phần tử của kiểu bất kỳ, nên từ $a : A$ và $u : \neg A$ ta được mọi thứ.
+Vậy một chứng minh của $\neg A$ là một hàm biến mỗi phần tử của $A$ thành một phần tử của kiểu rỗng. Khi đó hàm khử của $\mathbf{0}$ cho một phần tử của một kiểu bất kỳ, nên từ $a : A$ và $u : \neg A$ ta suy ra được bất cứ điều gì.
 
 | Phát biểu | Kiểu |
 | --- | --- |
@@ -55,7 +55,7 @@ $$ \begin{aligned} \mathrm{ac} &: \textstyle\prod_{x : A} \sum_{y : B(x)} R(x, y
 cùng với một đường $\mathrm{ac}(\mathrm{back}(w)) = w$ với mỗi $w$, và một đường $\mathrm{back}(\mathrm{ac}(g))(x) = g(x)$ với mỗi $g$ và mỗi $x : A$. Chứng minh không dùng tiên đề nào.
 :::
 
-Kế hoạch chứng minh thì ngắn. Một hàm $g$ cho một cặp $g(x)$ tại mỗi $x$. Các phép chiếu thứ nhất của nó lập thành hàm chọn, và các phép chiếu thứ hai lập thành chứng minh rằng cách chọn đó là tốt. Ánh xạ kia ghép hai phần trở lại với nhau. Hai hợp thành tính được nhờ β, η và các phép chiếu, sai khác quy tắc η của các cặp, vốn là một đường.
+Chứng minh đi theo một kế hoạch ngắn. Một hàm $g$ cho một cặp $g(x)$ tại mỗi $x$. Các phép chiếu thứ nhất của nó lập thành hàm chọn, và các phép chiếu thứ hai lập thành chứng minh rằng cách chọn đó là tốt. Ánh xạ kia ghép hai phần trở lại với nhau. Hai hợp thành tính được nhờ β, η và các phép chiếu, sai khác quy tắc η của các cặp, vốn là một đường.
 
 ::: proof
 Với $g : \Pi(x : A)\, \Sigma(y : B(x))\, R(x, y)$, đặt $f_g := \lambda x.\, \mathrm{pr}_1(g(x))$ và $\mathrm{ac}(g) := (f_g, \lambda x.\, \mathrm{pr}_2(g(x)))$. Ta kiểm tra kiểu của phần thứ hai. Theo quy tắc của $\mathrm{pr}_2$, $\mathrm{pr}_2(g(x)) : R(x, \mathrm{pr}_1(g(x)))$. Theo β, $f_g(x) \equiv \mathrm{pr}_1(g(x))$. Vậy $\mathrm{pr}_2(g(x)) : R(x, f_g(x))$ theo quy tắc chuyển đổi, và $\lambda x.\, \mathrm{pr}_2(g(x)) : \Pi(x : A)\, R(x, f_g(x))$.
@@ -77,13 +77,13 @@ Theo @prop:mltt-sigma-eta cho phần tử $g(x)$, và theo tính đối xứng, 
 Mỗi bước là một quy tắc của @sec:mltt-pi-sigma, mệnh đề của @sec:mltt-identity, hoặc tính đối xứng, được chứng minh bằng J. Vậy không tiên đề nào được dùng.
 :::
 
-Hợp thành thứ hai trùng với ánh xạ đồng nhất tại mỗi điểm. Để biến điều này thành $\mathrm{back}(\mathrm{ac}(g)) = g$, ta cần tính ngoại diên của hàm. Mục 4.6 chứng minh đẳng thức đó và biến hai ánh xạ thành một tương đương giữa các kiểu.
+Hợp thành thứ hai trùng với ánh xạ đồng nhất tại mỗi điểm. Để biến điều này thành $\mathrm{back}(\mathrm{ac}(g)) = g$, ta cần tính ngoại diên của hàm. Mục 4.4 chứng minh tính ngoại diên của hàm, rồi Mục 4.6 biến hai ánh xạ thành một tương đương giữa các kiểu.
 
-Từ “chọn” có thể gây hiểu lầm. Tiên đề chọn của lý thuyết tập hợp cho một hàm chọn ở nơi ta chỉ biết rằng tồn tại một $y$ nào đó. Ở đây giả thiết $g$ đã cho sẵn một $y$ với mỗi $x$, nên không có gì phải chọn. Trong Lean, giả thiết sẽ là một chứng minh của một mệnh đề với lượng từ tồn tại, và mệnh đề đó giấu đi vật làm chứng của nó. Ở đó, cùng bước này cần tiên đề chọn của Lean, mà F7 đã nghiên cứu cùng với định lý [[diaconescu-theorem|Diaconescu]] (@thm:lkern-diaconescu).
+Từ “chọn” có thể gây hiểu lầm. Tiên đề chọn của lý thuyết tập hợp cho một hàm chọn ở nơi ta chỉ biết rằng tồn tại một $y$ nào đó. Ở đây giả thiết $g$ đã cho sẵn một $y$ với mỗi $x$, nên không có gì phải chọn. Trong Lean, giả thiết sẽ là một chứng minh của một mệnh đề với lượng từ tồn tại, và mệnh đề đó giấu đi nhân chứng của nó. Ở đó, cùng bước này cần tiên đề chọn của Lean, mà F7 đã nghiên cứu cùng với định lý [[diaconescu-theorem|Diaconescu]] (@thm:lkern-diaconescu).
 
 ## Phủ định kép của luật bài trung
 
-Luật bài trung cho một kiểu $A$ là kiểu $A + \neg A$. Bảng từ điển không chứng minh nó cho mọi kiểu cùng một lúc, và khi có tính đơn trị thì dạng tổng quát này sai (Mục 5.8). Nhưng với mỗi kiểu $A$ riêng lẻ, phủ định của nó là sai.
+Luật bài trung cho một kiểu $A$ là kiểu $A + \neg A$. Bảng từ điển không chứng minh nó cho mọi kiểu cùng một lúc, và khi có tính đơn trị thì dạng tổng quát này sai (Mục 5.8). Nhưng với mỗi kiểu $A$ riêng lẻ, phủ định của $A + \neg A$ là sai.
 
 ::: proposition prop:mltt-double-negation (Không thể bác bỏ luật bài trung) {lean="none: a statement about the type theory of the volume; the Lean file of the volume is not yet written"}
 Với mỗi kiểu $A$, kiểu $\neg \neg (A + \neg A)$ có một phần tử:
@@ -108,7 +108,7 @@ Bảng từ điển đọc mỗi kiểu như một mệnh đề, và điều nà
 - **Các chứng minh mang thông tin.** Kiểu $\mathbf{2}$ có hai phần tử, nên khi xem như một mệnh đề, nó có hai chứng minh khác nhau. Phát biểu “$A$ hoặc $B$” đúng nhờ một chứng minh nói rõ bên nào đúng. Phát biểu “có $x$” đúng nhờ một chứng minh gọi tên $x$. Một nhà toán học nói “có” thường muốn nói ít hơn thế.
 - **Một số phát biểu trở nên quá mạnh.** Lấy một hàm $f : A \to B$ và đọc “$f$ là toàn ánh” thành $\Pi(y : B)\, \Sigma(x : A)\, (f(x) = y)$. Theo @thm:mltt-choice-map, từ đó ta được một hàm $s : B \to A$ với $f(s(y)) = y$ với mỗi $y$, tức một nghịch đảo phải của $f$. Trong lý thuyết tập hợp, phát biểu rằng mỗi toàn ánh có một nghịch đảo phải là tiên đề chọn. Bảng từ điển đã khiến “toàn ánh” có nghĩa là “có nghịch đảo phải”.
 
-Chương 5 định nghĩa các kiểu cư xử như mệnh đề: hai phần tử bất kỳ của chúng bằng nhau. Sau đó Chương 7 thêm một từ thứ hai cho sự tồn tại. Phép chặt cụt mệnh đề $\lVert A \rVert$ quên đi phần tử nào của $A$ đã được cho. “Tồn tại thuần túy (mere existence) một $x$ với $P(x)$” là kiểu $\lVert \Sigma(x : A)\, P(x) \rVert$, và “$A$ hoặc $B$, theo nghĩa tồn tại thuần túy” là $\lVert A + B \rVert$. Với các từ này, tiên đề chọn là một giả thiết có nội dung thật sự, và cuốn sách không bao giờ lặng lẽ giả thiết nó (@sec:mltt-axioms).
+Chương 5 định nghĩa các kiểu có tính chất như mệnh đề: hai phần tử bất kỳ của chúng bằng nhau. Sau đó Chương 7 thêm một từ thứ hai cho sự tồn tại. Phép chặt cụt mệnh đề $\lVert A \rVert$ không còn giữ thông tin phần tử nào của $A$ đã được cho. “Tồn tại thuần túy (mere existence) một $x$ với $P(x)$” là kiểu $\lVert \Sigma(x : A)\, P(x) \rVert$, và “$A$ hoặc $B$, theo nghĩa tồn tại thuần túy” là $\lVert A + B \rVert$. Với các từ này, tiên đề chọn là một giả thiết có nội dung thật sự, và cuốn sách không bao giờ lặng lẽ giả thiết nó (@sec:mltt-axioms).
 
 ::: check chk:mltt-logic
 

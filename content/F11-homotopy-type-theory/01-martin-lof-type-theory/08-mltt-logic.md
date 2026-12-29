@@ -73,13 +73,13 @@ By @prop:mltt-sigma-eta for the element $g(x)$, and symmetry, this is equal to $
 Each step is a rule of @sec:mltt-pi-sigma, the proposition of @sec:mltt-identity, or symmetry, which J proves. So no axiom is used.
 :::
 
-The second composite agrees with the identity at each point. To turn this into $\mathrm{back}(\mathrm{ac}(g)) = g$ needs function extensionality. Section 4.6 proves it and makes the two maps an equivalence of types.
+The second composite agrees with the identity at each point. To turn this into $\mathrm{back}(\mathrm{ac}(g)) = g$ needs function extensionality. Section 4.4 proves function extensionality, and Section 4.6 then makes the two maps an equivalence of types.
 
 The name "choice" can mislead. The axiom of choice of set theory gives a choice function where only the existence of some $y$ is known. Here the hypothesis $g$ already gives a $y$ for each $x$, so nothing is chosen. In Lean the hypothesis would be a proof of a proposition with the existential quantifier, which hides its witness. There the same step needs the axiom of choice of Lean, which F7 studied with the theorem of [[diaconescu-theorem|Diaconescu]] (@thm:lkern-diaconescu).
 
 ## Double negation of excluded middle
 
-Excluded middle for a type $A$ is the type $A + \neg A$. The dictionary does not prove it for all types at once, and with univalence this general form is false (Section 5.8). But for each single type $A$, its negation is false.
+Excluded middle for a type $A$ is the type $A + \neg A$. The dictionary does not prove it for all types at once, and with univalence this general form is false (Section 5.8). But for each single type $A$, the negation of $A + \neg A$ is false.
 
 ::: proposition prop:mltt-double-negation (Excluded middle is not refutable) {lean="none: a statement about the type theory of the volume; the Lean file of the volume is not yet written"}
 For every type $A$, the type $\neg \neg (A + \neg A)$ has an element:

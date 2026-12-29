@@ -40,13 +40,13 @@ reviewed_by: ""
 ::: answer chk:mltt-universes
 
 1. $\mathbb{N} \to \mathcal{U}_0$ nằm trong $\mathcal{U}_1$: $\mathbb{N} : \mathcal{U}_1$ nhờ tính tích lũy và $\mathcal{U}_0 : \mathcal{U}_1$. Theo các quy tắc, nó không nằm trong $\mathcal{U}_0$, vì điều đó sẽ cần $\mathcal{U}_0 : \mathcal{U}_0$. Kiểu $\mathbb{N} \to \mathbb{N}$ nằm trong $\mathcal{U}_0$.
-2. $\mathrm{Fin}(2) \equiv \mathrm{Fin}(\mathrm{succ}(1))$ theo số hạng số; $\equiv \mathrm{Fin}(1) + \mathbf{1}$ theo quy tắc thứ hai của hàm khử và β; $\equiv (\mathrm{Fin}(0) + \mathbf{1}) + \mathbf{1}$ theo cũng hai bước ấy; $\equiv (\mathbf{0} + \mathbf{1}) + \mathbf{1}$ theo quy tắc thứ nhất.
+2. $\mathrm{Fin}(2) \equiv \mathrm{Fin}(\mathrm{succ}(1))$ theo định nghĩa của số hạng số; $\equiv \mathrm{Fin}(1) + \mathbf{1}$ theo quy tắc thứ hai của hàm khử và β; $\equiv (\mathrm{Fin}(0) + \mathbf{1}) + \mathbf{1}$ theo cũng hai bước ấy; $\equiv (\mathbf{0} + \mathbf{1}) + \mathbf{1}$ theo quy tắc thứ nhất.
 3. Đặt $Q := \mathrm{ind}_{\mathbb{N}}(\lambda n.\, \mathcal{U}_0,\ \mathbf{1},\ \lambda n\, X.\, \mathbf{0})$. Phép vận chuyển trong $Q$, được định nghĩa bằng J như trong chứng minh của @prop:mltt-true-false, cho $\lambda p.\, \mathrm{transport}^{Q}(p, \star) : (0 = \mathrm{succ}(n)) \to \mathbf{0}$, vì $\star : Q(0)$ và $Q(\mathrm{succ}(n)) \equiv \mathbf{0}$.
 :::
 
 ::: answer chk:mltt-identity
 
-1. Cố định $z$. Kiểu của $r : y = z$ phụ thuộc vào đầu mút $y$, nên $r$ đi vào động cơ. Lấy động cơ $C(x, y, p) := ((y = z) \to (x = z))$ và trường hợp $\lambda x.\, \lambda r.\, r$, trong đó kiểu $(x = z) \to (x = z)$ là $C(x, x, \mathrm{refl}_x)$. Khi đó $\mathrm{J}_C(\lambda x.\, \lambda r.\, r, x, y, p)(r) : x = z$, và trên $\mathrm{refl}_x$ nó cho $r$.
+1. Cố định $z$. Kiểu của $r : y = z$ phụ thuộc vào đầu mút $y$, nên ta đưa $r$ vào động cơ. Lấy động cơ $C(x, y, p) := ((y = z) \to (x = z))$ và trường hợp $\lambda x.\, \lambda r.\, r$, có kiểu $(x = z) \to (x = z)$, tức là $C(x, x, \mathrm{refl}_x)$. Khi đó $\mathrm{J}_C(\lambda x.\, \lambda r.\, r, x, y, p)(r) : x = z$, và trên $\mathrm{refl}_x$ nó cho $r$.
 2. $C'((a, \mathrm{refl}_a)) \equiv C(\mathrm{pr}_1((a, \mathrm{refl}_a)), \mathrm{pr}_2((a, \mathrm{refl}_a))) \equiv C(a, \mathrm{refl}_a)$ theo định nghĩa của $C'$ và các quy tắc của các phép chiếu. Khi đó quy tắc chuyển đổi cho $c : C'((a, \mathrm{refl}_a))$.
 3. Có: $p$ và $p$ đều là phần tử của $x = y$, nên $p =_{x = y} p$ là một kiểu. Trường hợp có kiểu $\Pi(x : A)\, (\mathrm{refl}_x = \mathrm{refl}_x)$, tức là $\Pi(x : A)\, C(x, x, \mathrm{refl}_x)$. J cho một phần tử của $p = p$ với mỗi $p$. Điều này không nói gì mới, vì $\mathrm{refl}_p$ đã là một phần tử như thế.
 :::
@@ -62,7 +62,7 @@ reviewed_by: ""
 
 1. Kiểu là $\Pi(n : \mathbb{N})\, \Sigma(m : \mathbb{N})\, ((m + m = n) + (m + m + 1 = n))$. Với mỗi $n$, từ một chứng minh ta lấy được một số $m$ và thông tin cho biết bên nào đúng. Vậy nó tính được một nửa của $n$, làm tròn xuống, và tính chẵn lẻ của $n$.
 2. $\lambda a.\, \lambda u.\, u(a) : A \to ((A \to \mathbf{0}) \to \mathbf{0})$. Với $a : A$ và $u : \neg A$, hạng thức $u(a)$ là một phần tử của $\mathbf{0}$.
-3. Quy tắc chuyển đổi cùng với β: $f_g(x) \equiv \mathrm{pr}_1(g(x))$, nên $\mathrm{pr}_2(g(x)) : R(x, f_g(x))$. Các đường đến từ quy tắc η của các cặp: $\mathrm{ac}(\mathrm{back}(w)) = w$ và $\mathrm{back}(\mathrm{ac}(g))(x) = g(x)$ chỉ đúng sai khác một đường.
+3. Quy tắc chuyển đổi cùng với β: $f_g(x) \equiv \mathrm{pr}_1(g(x))$, nên $\mathrm{pr}_2(g(x)) : R(x, f_g(x))$. Các đường đến từ quy tắc η của các cặp: $\mathrm{ac}(\mathrm{back}(w)) = w$ và $\mathrm{back}(\mathrm{ac}(g))(x) = g(x)$ chỉ đúng nhờ một đường.
 :::
 
 ## Bài tập
@@ -92,7 +92,7 @@ $$ \Psi(u) := \lambda x.\, \mathrm{ind}_{+}(\lambda x.\, C,\ \mathrm{pr}_1(u),\ 
 
 Hợp thành thứ nhất. Theo các quy tắc của $+$ và β, $\Phi(\Psi(u)) \equiv (\lambda a.\, \mathrm{pr}_1(u)(a),\ \lambda b.\, \mathrm{pr}_2(u)(b))$. Theo η cho Π, đây là $(\mathrm{pr}_1(u), \mathrm{pr}_2(u))$, và cặp này bằng $u$ theo @prop:mltt-sigma-eta. Trên một cặp $u \equiv (f, g)$, các phép chiếu tính được, và $\Phi(\Psi((f, g))) \equiv (f, g)$ là một phán đoán.
 
-Hợp thành thứ hai. Dùng hàm khử của $+$ trên $x$ với động cơ $\Psi(\Phi(h))(x) = h(x)$. Tại $\mathrm{inl}(a)$: $\Psi(\Phi(h))(\mathrm{inl}(a)) \equiv \mathrm{pr}_1(\Phi(h))(a) \equiv h(\mathrm{inl}(a))$, nên $\mathrm{refl}$ là trường hợp cần có. Trường hợp $\mathrm{inr}(b)$ cũng vậy. Hợp thành này trùng với $h$ tại mỗi điểm, và là một phán đoán tại mỗi hàm tạo. Với một biến $x$, đó là một đường, và $\Psi(\Phi(h)) = h$ như các hàm thì cần tính ngoại diên của hàm.
+Hợp thành thứ hai. Dùng hàm khử của $+$ trên $x$ với động cơ $\Psi(\Phi(h))(x) = h(x)$. Tại $\mathrm{inl}(a)$: $\Psi(\Phi(h))(\mathrm{inl}(a)) \equiv \mathrm{pr}_1(\Phi(h))(a) \equiv h(\mathrm{inl}(a))$, nên $\mathrm{refl}$ là trường hợp cần có. Trường hợp $\mathrm{inr}(b)$ cũng vậy. Hợp thành này trùng với $h$ tại mỗi điểm, và tại mỗi hàm tạo sự trùng nhau đó là một phán đoán. Với một biến $x$, đó là một đường, còn đẳng thức $\Psi(\Phi(h)) = h$ giữa hai hàm thì cần tính ngoại diên của hàm.
 :::
 
 ::: solution exr:mltt-swap-product
@@ -116,7 +116,7 @@ $$ f(\mathrm{inl}(\mathrm{inl}(a))) := \mathrm{inl}(a), \quad f(\mathrm{inl}(\ma
 
 Định nghĩa $g$ theo chiều ngược lại bằng các trường hợp đối xứng: $g(\mathrm{inl}(a)) := \mathrm{inl}(\mathrm{inl}(a))$, $g(\mathrm{inr}(\mathrm{inl}(b))) := \mathrm{inl}(\mathrm{inr}(b))$ và $g(\mathrm{inr}(\mathrm{inr}(c))) := \mathrm{inr}(c)$.
 
-Để chứng minh $g(f(x)) = x$, dùng hàm khử của $+$ trên $x$, rồi dùng lại nó trên trường hợp bên trái. Trong mỗi trường hợp trong số ba trường hợp, cả hai vế được tính thành cùng một hạng thức viết bằng hàm tạo, theo các quy tắc của $+$. Chẳng hạn $g(f(\mathrm{inl}(\mathrm{inr}(b)))) \equiv g(\mathrm{inr}(\mathrm{inl}(b))) \equiv \mathrm{inl}(\mathrm{inr}(b))$. Vậy lần nào $\mathrm{refl}$ cũng là trường hợp cần có. Chứng minh của $f(g(y)) = y$ cũng như vậy, với hàm khử trên $y$ và trên trường hợp bên phải của nó.
+Để chứng minh $g(f(x)) = x$, dùng hàm khử của $+$ trên $x$, rồi dùng lại nó trên trường hợp bên trái. Trong cả ba trường hợp, cả hai vế được tính thành cùng một hạng thức viết bằng hàm tạo, theo các quy tắc của $+$. Chẳng hạn $g(f(\mathrm{inl}(\mathrm{inr}(b)))) \equiv g(\mathrm{inr}(\mathrm{inl}(b))) \equiv \mathrm{inl}(\mathrm{inr}(b))$. Vậy lần nào $\mathrm{refl}$ cũng là trường hợp cần có. Chứng minh của $f(g(y)) = y$ cũng như vậy, với hàm khử trên $y$ và trên trường hợp bên phải của nó.
 :::
 
 ::: solution exr:mltt-two-sum
@@ -210,7 +210,7 @@ Còn $t$ có hai trường hợp. Với $t \equiv \mathrm{inr}(\star)$, cả hai
 :::
 
 ::: solution exr:mltt-loop-fails
-*Bước thất bại.* Chứng minh cần một động cơ $C(x, y, p)$ với mọi $x, y : A$ và $p : x = y$, sao cho $C(x, x, q)$ là kiểu $q = \mathrm{refl}_x$. Ứng viên $C(x, y, p) := (p = \mathrm{refl}_x)$ không phải là một kiểu: quy tắc hình thành của kiểu đồng nhất đòi hỏi hai phần tử của cùng một kiểu, mà $p : x = y$ còn $\mathrm{refl}_x : x = x$. Với các biến $x$ và $y$, hai kiểu này không bằng nhau theo phán đoán. Vậy chứng minh thất bại khi nó tạo ra động cơ, trước khi J được áp dụng. Đây là lập luận của @sec:mltt-identity.
+*Bước thất bại.* Chứng minh cần một động cơ $C(x, y, p)$ với mọi $x, y : A$ và $p : x = y$, sao cho $C(x, x, q)$ là kiểu $q = \mathrm{refl}_x$. Ứng viên $C(x, y, p) := (p = \mathrm{refl}_x)$ không phải là một kiểu: quy tắc hình thành của kiểu đồng nhất đòi hỏi hai phần tử của cùng một kiểu, mà $p : x = y$ còn $\mathrm{refl}_x : x = x$. Với các biến $x$ và $y$, hai kiểu này không bằng nhau theo phán đoán. Vậy chứng minh thất bại ngay ở bước lập động cơ, trước khi J được áp dụng. Đây là lập luận của @sec:mltt-identity.
 
 *Thành phần thứ nhất của $r$.* Với một đường $s : w = w'$ trong $\Sigma(z : A)\, (x = z)$, viết $s_1 : \mathrm{pr}_1(w) = \mathrm{pr}_1(w')$ cho ảnh của nó qua $\mathrm{pr}_1$ (@prop:idty-ap). Ta chứng minh rằng ảnh của $h(x, y, p)$ qua $\mathrm{pr}_1$ bằng $p$, với mọi $x$, $y$ và $p$, bằng J với động cơ
 
@@ -218,7 +218,7 @@ $$ D(x, y, p) := \big( h(x, y, p)_1 =_{x = y} p \big). $$
 
 Nó có kiểu đúng: $h(x, y, p)$ đi từ $(x, \mathrm{refl}_x)$ tới $(y, p)$, nên ảnh của nó qua $\mathrm{pr}_1$ là một đường $x = y$, giống như $p$. Tại $\mathrm{refl}_x$, @eq:mltt-h cho $h(x, x, \mathrm{refl}_x) \equiv \mathrm{refl}_{(x, \mathrm{refl}_x)}$, và ảnh của đường này là $\mathrm{refl}_x$ theo quy tắc của tác động lên các đường. Vậy $D(x, x, \mathrm{refl}_x) \equiv (\mathrm{refl}_x = \mathrm{refl}_x)$, với trường hợp $\mathrm{refl}_{\mathrm{refl}_x}$. Với $y := x$ và $p := q$ ta được $r_1 = q$.
 
-*Vì sao từ $r$ không suy ra $q = \mathrm{refl}_x$.* Đường $r$ di chuyển thành phần thứ nhất dọc theo chính $q$, không phải dọc theo $\mathrm{refl}_x$. Một đường giữa hai cặp chỉ liên hệ các thành phần thứ hai sau một phép vận chuyển dọc theo đường giữa các thành phần thứ nhất. Chương 2 nói chính xác điều này. Ở đây phép vận chuyển đi dọc theo $q$, và nó đưa $\mathrm{refl}_x$ tới chính $q$, như Chương 2 tính ra. Vậy $r$ chỉ liên hệ $q$ với $q$. Để có $q = \mathrm{refl}_x$, ta cần một đường từ $(x, \mathrm{refl}_x)$ tới $(x, q)$ có thành phần thứ nhất là $\mathrm{refl}_x$, và đó chính là phát biểu cần chứng minh. Cũng không thể có chứng minh nào khác: trong mô hình grupoit, một số kiểu có một vòng không bằng $\mathrm{refl}$ (@thm:idty-hofmann-streicher).
+*Vì sao từ $r$ không suy ra $q = \mathrm{refl}_x$.* Đường $r$ di chuyển thành phần thứ nhất dọc theo chính $q$, không phải dọc theo $\mathrm{refl}_x$. Với một đường giữa hai cặp, chỉ sau một phép vận chuyển dọc theo đường giữa các thành phần thứ nhất ta mới liên hệ được các thành phần thứ hai. Chương 2 phát biểu chính xác điều này. Ở đây phép vận chuyển đi dọc theo $q$, và nó đưa $\mathrm{refl}_x$ tới chính $q$, như Chương 2 tính ra. Vậy $r$ chỉ liên hệ $q$ với $q$. Để có $q = \mathrm{refl}_x$, ta cần một đường từ $(x, \mathrm{refl}_x)$ tới $(x, q)$ có thành phần thứ nhất là $\mathrm{refl}_x$, và đó chính là phát biểu cần chứng minh. Cũng không thể có chứng minh nào khác: trong mô hình grupoit, một số kiểu có một vòng không bằng $\mathrm{refl}$ (@thm:idty-hofmann-streicher).
 :::
 
 ::: solution exr:mltt-lean-based

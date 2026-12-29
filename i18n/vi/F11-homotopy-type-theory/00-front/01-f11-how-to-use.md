@@ -16,7 +16,7 @@ Hai vật có thể bằng nhau theo nhiều cách. Hãy lấy kiểu $\mathbf{2
 | Vòng hằng tại một điểm của mặt cầu $S^2$ và chính nó, sai khác một đường | mỗi số nguyên một đẳng thức | 9 |
 | Vòng hằng bậc $(n-1)$ tại một điểm của $S^n$ và chính nó, với $n \ge 1$, sai khác một đường (với $n = 1$, vòng này là chính điểm ấy) | mỗi số nguyên một đẳng thức | 10 |
 
-Hai dòng đầu đến từ tiên đề đơn trị của Chương 4: một đẳng thức giữa hai kiểu là một tương đương giữa chúng. Kiểu $\mathrm{Fin}(3)$ có ba phần tử, và nó có $3 \cdot 2 \cdot 1 = 6$ tương đương với chính nó. Các dòng khác là những định lý về các kiểu cư xử như các không gian. Ở dòng thứ ba, một vòng quanh đường tròn đếm số lần quấn của nó, và số đếm này có thể là số nguyên bất kỳ.
+Hai dòng đầu đến từ tiên đề đơn trị của Chương 4: một đẳng thức giữa hai kiểu là một tương đương giữa chúng. Kiểu $\mathrm{Fin}(3)$ có ba phần tử, và nó có $3 \cdot 2 \cdot 1 = 6$ tương đương với chính nó. Các dòng khác là những định lý về các kiểu có tính chất như những không gian. Ở dòng thứ ba, ta đếm số lần quấn của một vòng quanh đường tròn, và số đếm này có thể là số nguyên bất kỳ.
 
 Dòng cuối là cột mốc của cuốn sách này. Nó suy ra từ định lý treo Freudenthal. Hatcher chứng minh định lý này cho các không gian tôpô [@hatcher2002, Section 4.2]. Theo các ghi chú của cuốn sách năm 2013, Lumsdaine đã đưa ra chứng minh của nó trong lý thuyết kiểu [@hottbook2013, Section 8.6], và Chương 10 đi theo chứng minh này. Chương đó dùng các phần của cả chín chương đứng trước nó. @fig:f11-chapter-graph cho thấy mười hai chương và cách chúng phụ thuộc vào nhau.
 
@@ -26,9 +26,9 @@ Mười hai chương của cuốn sách này, với tên ngắn. Các khung củ
 
 ## Vì sao nên đọc
 
-Trong lý thuyết kiểu của F7, một đẳng thức $x = y$ là một kiểu, và các phần tử của nó là các chứng minh của đẳng thức. F7 đã chỉ ra rằng hai chứng minh của cùng một đẳng thức không nhất thiết bằng nhau: các quy tắc không nói như vậy. Lý thuyết kiểu đồng luân đọc kiểu $x = y$ như kiểu của các đường từ điểm $x$ tới điểm $y$ trong một không gian. Một đường giữa hai đường là một đồng luân, và cứ thế ở mỗi bậc. Với cách đọc này, các định lý về không gian trở thành các định lý về kiểu, và các quy tắc của lý thuyết kiểu chứng minh được chúng.
+Trong lý thuyết kiểu của F7, một đẳng thức $x = y$ là một kiểu, và các phần tử của nó là các chứng minh của đẳng thức. F7 đã chỉ ra rằng hai chứng minh của cùng một đẳng thức không nhất thiết bằng nhau: các quy tắc không khẳng định rằng chúng bằng nhau. Lý thuyết kiểu đồng luân đọc kiểu $x = y$ như kiểu của các đường từ điểm $x$ tới điểm $y$ trong một không gian. Một đường giữa hai đường là một đồng luân, và cứ thế ở mỗi bậc. Với cách đọc này, các định lý về không gian trở thành các định lý về kiểu, và các quy tắc của lý thuyết kiểu chứng minh được chúng.
 
-Hai điều bổ sung làm cho cách đọc này mạnh. Tiên đề đơn trị nói rằng các kiểu tương đương thì bằng nhau. Vì vậy mỗi phát biểu về một kiểu cũng đúng cho mỗi kiểu tương đương với nó, và một nhóm đẳng cấu với một nhóm khác thì có cùng các tính chất. Các kiểu quy nạp bậc cao dựng những không gian như đường tròn và các mặt cầu từ các điểm và các đường. Khi đó một chứng minh bằng quy nạp trên đường tròn tính ra nhóm cơ bản của nó. Trong chứng minh không có số thực nào và không có ánh xạ liên tục nào. Mỗi chứng minh trong cuốn sách này là một hạng thức của lý thuyết kiểu, và một máy tính có thể kiểm tra nó.
+Hai điều bổ sung làm cho cách đọc này có sức mạnh. Tiên đề đơn trị nói rằng các kiểu tương đương thì bằng nhau. Vì vậy mỗi phát biểu về một kiểu cũng đúng cho mỗi kiểu tương đương với nó, và một nhóm đẳng cấu với một nhóm khác thì có cùng các tính chất. Các kiểu quy nạp bậc cao dựng những không gian như đường tròn và các mặt cầu từ các điểm và các đường. Khi đó một chứng minh bằng quy nạp trên đường tròn tính ra nhóm cơ bản của nó. Trong chứng minh không có số thực nào và không có ánh xạ liên tục nào. Mỗi chứng minh trong cuốn sách này là một hạng thức của lý thuyết kiểu, và một máy tính có thể kiểm tra nó.
 
 Khi học xong cuốn sách, bạn có thể:
 
@@ -62,7 +62,7 @@ Hãy làm bài kiểm tra @sec:f11-are-you-ready trước. Bài này mất kho�
 
 Mỗi chương có cùng các phần.
 
-1. Một câu hỏi với các số nhỏ, chẳng hạn các cách ghép một tập hợp ba điểm với chính nó, hay số lần một sợi dây quấn quanh một chiếc cột. Bạn kiểm tra được các dữ kiện bằng tay hoặc bằng vài dòng chương trình. Chương giải thích câu trả lời.
+1. Một câu hỏi với các số nhỏ, chẳng hạn các cách ghép cặp một tập hợp ba điểm với chính nó, hay số lần một sợi dây quấn quanh một chiếc cột. Bạn kiểm tra được các dữ kiện bằng tay hoặc bằng vài dòng chương trình. Chương giải thích câu trả lời.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Các mục. Một khái niệm tổng quát được gặp lần đầu trên một kiểu mà bạn đã biết. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó trong bốn dòng.
 4. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
@@ -76,15 +76,15 @@ Mỗi chương có cùng các phần.
 
 Cuốn sách xếp các phát biểu của nó thành ba loại.
 
-- Phần lớn các định lý có chứng minh đầy đủ ở đây, hoặc trong một cuốn sách trước mà văn bản nêu tên. Mỗi chứng minh nói nó dùng những tiên đề nào. Cho đến hết Chương 3, không chứng minh nào dùng tiên đề. Một phát biểu của các Chương 1 đến 3 cần tính ngoại diên của hàm thì có nó làm một giả thiết được nêu tên.
+- Phần lớn các định lý có chứng minh đầy đủ ở đây, hoặc trong một cuốn sách trước mà văn bản nêu tên. Mỗi chứng minh nói nó dùng những tiên đề nào. Cho đến hết Chương 3, không chứng minh nào dùng tiên đề. Nếu một phát biểu của các Chương 1 đến 3 cần tính ngoại diên của hàm, thì tính chất này là một giả thiết được nêu tên trong phát biểu đó.
 - Một số định lý được phát biểu mà không chứng minh. Văn bản đánh dấu chúng bằng cụm từ “chỉ được phát biểu” và nêu nguồn. Không chứng minh nào của cuốn sách này dựa vào một định lý như vậy. Phần lớn chúng nói về các mô hình của lý thuyết kiểu, hoặc về các không gian.
 - Một số câu hỏi còn mở. Từ “mở” luôn đi kèm một ngày tháng, vì lĩnh vực này tiến nhanh. Một kết quả mới chỉ có dưới dạng bản thảo được gọi là một tuyên bố. Văn bản cho ngày tháng của nó, và không chứng minh nào dùng nó.
 
-Mục 1.7 phát biểu lý thuyết kiểu của cuốn sách một lần cho tất cả: các quy tắc của nó, tiên đề duy nhất của nó và các lược đồ quy tắc tạo ra các kiểu mới. Mọi chương sau đều dựa vào mục đó.
+Mục 1.7 phát biểu lý thuyết kiểu của cuốn sách một lần cho tất cả: các quy tắc của nó, tiên đề duy nhất của nó và các lược đồ quy tắc tạo ra các kiểu mới. Mọi chương sau đều dẫn về mục đó.
 
 ## Cách đọc
 
-Hãy thử mỗi định lý trên các kiểu nhỏ. Một vài kiểu trong số đó trở lại trong nhiều chương.
+Hãy thử mỗi định lý trên các kiểu nhỏ. Một vài kiểu trong số đó xuất hiện lại trong nhiều chương.
 
 - Các kiểu $\mathbf{2}$, $\mathrm{Fin}(3)$ và $\mathbb{N}$.
 - Nhóm $S_3$ các hoán vị của ba điểm, và tác động của nó lên ba điểm.
@@ -108,7 +108,7 @@ Bậc của các kiểu bắt đầu từ $-2$: một kiểu co rút được c�
 
 ## Năm phần
 
-Phần I, các Chương 1 đến 3, có lý thuyết kiểu và các đường của nó. Chương 1 nhắc lại lý thuyết kiểu Martin-Löf, và phát biểu các quy tắc cùng tiên đề của toàn bộ cuốn sách. Chương 2 hợp thành các đường và chuyển các phần tử dọc theo chúng, và tìm ra các luật grupoit. Chương 3 định nghĩa các tương đương, và chứng minh rằng chúng là các ánh xạ có các thớ co rút được.
+Phần I, các Chương 1 đến 3, trình bày lý thuyết kiểu và các đường của nó. Chương 1 nhắc lại lý thuyết kiểu Martin-Löf, và phát biểu các quy tắc cùng tiên đề của toàn bộ cuốn sách. Chương 2 hợp thành các đường và chuyển các phần tử dọc theo chúng, và tìm ra các luật grupoit. Chương 3 định nghĩa các tương đương, và chứng minh rằng chúng là các ánh xạ có các thớ co rút được.
 
 Phần II, các Chương 4 và 5, thêm tính đơn trị. Chương 4 phát biểu tiên đề, và chứng minh tính ngoại diên của hàm từ tiên đề đó. Chương 5 xếp các kiểu theo bậc: các kiểu co rút được, mệnh đề, tập hợp, grupoit và cứ thế tiếp tục. Nó chứng minh định lý Hedberg: một kiểu có đẳng thức quyết định được là một tập hợp.
 

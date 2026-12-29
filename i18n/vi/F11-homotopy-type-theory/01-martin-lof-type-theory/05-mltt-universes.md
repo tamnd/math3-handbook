@@ -20,7 +20,7 @@ Các phần tử của $\mathcal{U}_i$ là các kiểu, không có ánh xạ gi�
 2. nếu $A : \mathcal{U}_i$ và $B : A \to \mathcal{U}_i$, thì $\Pi(x : A)\, B(x)$ và $\Sigma(x : A)\, B(x)$ là các phần tử của $\mathcal{U}_i$;
 3. nếu $A, B : \mathcal{U}_i$, thì $A + B : \mathcal{U}_i$, và $a =_A b : \mathcal{U}_i$ với mọi $a, b : A$.
 
-Nhờ tính tích lũy, một kiểu Π trên $A : \mathcal{U}_i$ với giá trị trong $\mathcal{U}_j$ nằm trong $\mathcal{U}_{\max(i, j)}$. @fig:mltt-universes vẽ ba tầng đầu tiên.
+Nhờ tính tích lũy, một kiểu Π trên $A : \mathcal{U}_i$ với giá trị trong $\mathcal{U}_j$ nằm trong $\mathcal{U}_{\max(i, j)}$. @fig:mltt-universes vẽ ba cấp đầu tiên.
 
 ::: figure fig:mltt-universes {fig=f11-mltt-universes width=0.9}
 Ba vũ trụ đầu tiên, vẽ thành các miền lồng nhau. Các kiểu $\mathbf{0}$, $\mathbf{1}$, $\mathbf{2}$, $\mathbb{N}$, $\mathbb{Z}$ và $\mathrm{Fin}(3)$ nằm trong $\mathcal{U}_0$. Bản thân vũ trụ $\mathcal{U}_0$ và kiểu $\mathbb{N} \to \mathcal{U}_0$ nằm trong $\mathcal{U}_1$ nhưng không nằm trong $\mathcal{U}_0$. Kiểu $\mathcal{U}_1$ nằm trong $\mathcal{U}_2$. Mỗi miền chứa miền ở bên trong nó, vì tháp là tích lũy.
@@ -32,7 +32,7 @@ Ta hiếm khi viết cấp. Một phát biểu về một vũ trụ $\mathcal{U}
 
 ## Họ kiểu như hàm
 
-Giờ đây một họ kiểu trên $A$ với giá trị trong $\mathcal{U}$ là một hàm $B : A \to \mathcal{U}$, và họ $B(x)$ của @sec:mltt-judgements là phép áp dụng của hàm đó. Vì vậy ta có thể định nghĩa một họ bằng hàm khử của kiểu đáy của nó, với một vũ trụ làm đích. Nhờ đó các kiểu hữu hạn của @def:mltt-finite-types trở thành một hàm trong lý thuyết:
+Giờ đây một họ kiểu trên $A$ với giá trị trong $\mathcal{U}$ là một hàm $B : A \to \mathcal{U}$, và họ $B(x)$ của @sec:mltt-judgements là phép áp dụng của hàm đó. Vì vậy ta có thể định nghĩa một họ bằng hàm khử của kiểu đáy của nó, với một vũ trụ làm miền đích. Nhờ đó các kiểu hữu hạn của @def:mltt-finite-types trở thành một hàm trong lý thuyết:
 
 $$ \mathrm{Fin} := \mathrm{ind}_{\mathbb{N}}(\lambda n.\, \mathcal{U}_0,\ \mathbf{0},\ \lambda n\, X.\, X + \mathbf{1}) : \mathbb{N} \to \mathcal{U}_0. $$
 

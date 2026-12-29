@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách này dùng từ F7 Lý thuyết kiểu, F4 Toán học hình thức, G5 Tôpô đại số, A3 Nhóm và A2 Đại số tuyến tính nâng cao. Bài có 16 câu hỏi. Hãy làm với bút chì. Phần lớn mọi người cần khoảng 75 phút. Đáp án nằm ở cuối cuốn sách, trong @sec:f11-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương của cuốn sách này cần đến nó. Câu 1 đến 5 cần từ Chương 1 trở đi, và Câu 6 cần từ Mục 1.5 trở đi. Câu 7 và 8 cần cho các bài tập bằng Lean và cho Chương 12. Câu 9 đến 12 chỉ cần cho các chỗ so sánh với không gian và cho Phần IV. Câu 13 và 14 cần từ Mục 2.8 trở đi, Câu 15 cần cho Chương 8, và Câu 16 cần cho Chương 9.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương nào của cuốn sách này cần đến mục đó. Câu 1 đến 5 cần từ Chương 1 trở đi, và Câu 6 cần từ Mục 1.5 trở đi. Câu 7 và 8 cần cho các bài tập bằng Lean và cho Chương 12. Câu 9 đến 12 chỉ cần cho các chỗ so sánh với không gian và cho Phần IV. Câu 13 và 14 cần từ Mục 2.8 trở đi, Câu 15 cần cho Chương 8, và Câu 16 cần cho Chương 9.
 
 ## Kiểu và hạng thức
 
@@ -30,8 +30,8 @@ Trong các Câu 1 đến 6, $\mathrm{Fin}(n)$ là một kiểu có $n$ phần t�
 
 9. Cho $f, g : X \to \mathbb{R}^2$ là các ánh xạ liên tục từ một không gian $X$. Chứng minh rằng $f$ và $g$ đồng luân. Hãy đưa ra đồng luân đó.
 10. Nhóm cơ bản của đường tròn là $\mathbb{Z}$. Số nguyên nào ứng với vòng $t \mapsto e^{2\pi i \cdot 3t}$? Một sợi dây quấn ba lần quanh một chiếc cột, rồi năm lần theo chiều ngược lại, rồi một lần theo chiều ban đầu. Số nguyên nào ứng với vòng của sợi dây?
-11. Cho $p : S^1 \to S^1$ là ánh xạ phủ $z \mapsto z^3$. Thớ trên $1$ có bao nhiêu điểm? Hãy nâng vòng $t \mapsto e^{2 \pi i t}$ thành một đường bắt đầu tại $1$. Phép nâng này kết thúc ở đâu? Ảnh của ánh xạ mà $p$ cho trên các nhóm cơ bản là gì?
-12. Hãy tính đồng điều đơn hình của biên của một tam giác: ba đỉnh và ba cạnh. Sau đó thêm chính tam giác như một 2-đơn hình, và tính lại đồng điều.
+11. Cho $p : S^1 \to S^1$ là ánh xạ phủ $z \mapsto z^3$. Thớ trên $1$ có bao nhiêu điểm? Hãy nâng vòng $t \mapsto e^{2 \pi i t}$ thành một đường bắt đầu tại $1$. Đường nâng này kết thúc ở đâu? Ảnh của ánh xạ mà $p$ cho trên các nhóm cơ bản là gì?
+12. Hãy tính đồng điều đơn hình của biên của một tam giác: ba đỉnh và ba cạnh. Sau đó thêm chính tam giác đó, xem như một 2-đơn hình, và tính lại đồng điều.
 
 ## Nhóm và dãy khớp
 

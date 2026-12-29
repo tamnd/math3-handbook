@@ -18,7 +18,7 @@ Hai quy tắc tính là quy tắc β và quy tắc η:
 
 $$ (\lambda x.\, b)(a) \equiv b[x := a], \qquad f \equiv \lambda x.\, f(x). $$ {#eq:mltt-beta-eta}
 
-Quy tắc β nói một hàm được tạo ra bằng λ tính như thế nào. Quy tắc η nói rằng mỗi hàm đều được tạo ra bằng λ, sai khác đẳng thức phán đoán. F7 có quy tắc β nhưng không có quy tắc η (@def:dept-conversion). Ở đây cả hai đều là phán đoán, như trong cuốn sách năm 2013 [@hottbook2013, Section 1.4]. Khi $B$ không phụ thuộc vào $x$, ta viết $A \to B := \Pi(x : A)\, B$, và gọi đó là *kiểu hàm*. Một hàm hai đối số là một hàm trả về một hàm, và ta viết $f(a, b)$ thay cho $f(a)(b)$.
+Quy tắc β nói một hàm tạo ra bằng λ được tính như thế nào. Quy tắc η nói rằng mỗi hàm đều được tạo ra bằng λ, sai khác đẳng thức phán đoán. F7 có quy tắc β nhưng không có quy tắc η (@def:dept-conversion). Ở đây cả hai đều là phán đoán, như trong cuốn sách năm 2013 [@hottbook2013, Section 1.4]. Khi $B$ không phụ thuộc vào $x$, ta viết $A \to B := \Pi(x : A)\, B$, và gọi đó là *kiểu hàm*. Một hàm hai đối số là một hàm trả về một hàm, và ta viết $f(a, b)$ thay cho $f(a)(b)$.
 
 ## Cặp phụ thuộc
 
@@ -48,7 +48,7 @@ Khi $B$ không phụ thuộc vào $x$, ta viết $A \times B := \Sigma(x : A)\, 
 
 Vì sao lý thuyết lấy hàm khử làm quy tắc, mà không lấy hai phép chiếu? Hãy thử định nghĩa hàm khử từ các phép chiếu. Cách thử tự nhiên là $\lambda w.\, g(\mathrm{pr}_1(w), \mathrm{pr}_2(w))$. Kiểu của nó là $\Pi(w)\, C((\mathrm{pr}_1(w), \mathrm{pr}_2(w)))$, chứ không phải $\Pi(w)\, C(w)$. Hai kiểu này chỉ trùng nhau nếu $w \equiv (\mathrm{pr}_1(w), \mathrm{pr}_2(w))$ với một biến $w$. Phán đoán đó là quy tắc η của các kiểu Σ, và lý thuyết của ta không có nó.
 
-Thay vào đó, @sec:mltt-identity dùng hàm khử để chứng minh một đường $w = (\mathrm{pr}_1(w), \mathrm{pr}_2(w))$ (@prop:mltt-sigma-eta). Như vậy từ hàm khử ta được cả các phép chiếu lẫn quy tắc η, quy tắc này đúng sai khác một đường. Còn từ các phép chiếu, ta chỉ được hàm khử khi có thêm một dạng nào đó của quy tắc η. Cuốn sách năm 2013 gọi quy tắc η theo phán đoán cho các kiểu Σ là một lựa chọn hợp lý mà nó không theo [@hottbook2013, Chapter 1, Notes]. Ta làm theo cuốn sách đó.
+Thay vào đó, @sec:mltt-identity dùng hàm khử để chứng minh một đường $w = (\mathrm{pr}_1(w), \mathrm{pr}_2(w))$ (@prop:mltt-sigma-eta). Như vậy từ hàm khử ta được cả các phép chiếu lẫn quy tắc η, trong đó quy tắc η chỉ đúng nhờ một đường. Còn từ các phép chiếu, ta chỉ được hàm khử khi có thêm một dạng nào đó của quy tắc η. Cuốn sách năm 2013 gọi quy tắc η theo phán đoán cho các kiểu Σ là một lựa chọn hợp lý mà nó không theo [@hottbook2013, Chapter 1, Notes]. Ta làm theo cuốn sách đó.
 
 ## Phép Curry hóa
 
@@ -56,11 +56,11 @@ Một hàm trên các cặp cũng chính là một hàm hai đối số. Ta ki�
 
 $$ \begin{aligned} \mathrm{cur}(f) &:= \lambda x\, y.\, f((x, y)) \quad \text{với } f : \Pi(w : \Sigma)\, C(w), \\ \mathrm{unc}(g) &:= \mathrm{ind}_{\Sigma}(C, g) \quad \text{với } g : \Pi(x : A)\, \Pi(y : B(x))\, C((x, y)). \end{aligned} $$
 
-Hàm $\mathrm{unc}$ chính là hàm khử. Một hợp thành là ánh xạ đồng nhất chỉ nhờ phép tính. Với $g$ như trên,
+Hàm $\mathrm{unc}$ chính là hàm khử. Một trong hai hợp thành là ánh xạ đồng nhất chỉ nhờ phép tính. Với $g$ như trên,
 
 $$ \mathrm{cur}(\mathrm{unc}(g)) \equiv \lambda x\, y.\, \mathrm{ind}_{\Sigma}(C, g, (x, y)) \equiv \lambda x\, y.\, g(x, y) \equiv g. $$
 
-Bước thứ nhất là định nghĩa và quy tắc β, bước thứ hai là @eq:mltt-sigma-rule, và bước cuối là quy tắc η dùng hai lần. Với hợp thành kia, ta được $\mathrm{unc}(\mathrm{cur}(f))((a, b)) \equiv f((a, b))$ trên mỗi cặp. Với một biến $w$, ta chỉ được một đường $\mathrm{unc}(\mathrm{cur}(f))(w) = f(w)$, nhờ hàm khử của Σ với trường hợp $\lambda x\, y.\, \mathrm{refl}_{f((x, y))}$. Một đường giữa chính hai hàm này cần tính ngoại diên của hàm, một định lý của Chương 4. Khuôn mẫu này còn trở lại nhiều lần: một chiều đúng chỉ nhờ phép tính, chiều kia đúng nhờ một đường tại mỗi điểm.
+Bước thứ nhất là định nghĩa và quy tắc β, bước thứ hai là @eq:mltt-sigma-rule, và bước cuối là quy tắc η dùng hai lần. Với hợp thành kia, ta được $\mathrm{unc}(\mathrm{cur}(f))((a, b)) \equiv f((a, b))$ trên mỗi cặp. Với một biến $w$, ta chỉ được một đường $\mathrm{unc}(\mathrm{cur}(f))(w) = f(w)$, nhờ hàm khử của Σ với trường hợp $\lambda x\, y.\, \mathrm{refl}_{f((x, y))}$. Một đường giữa chính hai hàm này cần tính ngoại diên của hàm, một định lý của Chương 4. Ta còn gặp lại khuôn mẫu này nhiều lần: một chiều đúng chỉ nhờ phép tính, chiều kia đúng nhờ một đường tại mỗi điểm.
 
 ::: check chk:mltt-pi-sigma
 

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương này cố định lý thuyết kiểu của cuốn sách. Đó là lý thuyết của cuốn sách năm 2013 [@hottbook2013], thêm các số nguyên làm một kiểu cơ sở. Các bộ phận của nó là các hàm phụ thuộc và các cặp phụ thuộc, các kiểu hữu hạn, các số tự nhiên và các số nguyên, một tháp vũ trụ, và các kiểu đồng nhất. Phần lớn các quy tắc là quy tắc của F7 viết bằng ký hiệu mới. Những điểm mới là các quy tắc tính được phát biểu như phán đoán, quy nạp đường với một đầu mút cố định, và một cách đọc lôgic trong đó một chứng minh sự tồn tại cho ta một ví dụ. @fig:mltt-swap nêu câu hỏi mở đầu chương: một kiểu bằng chính nó theo bao nhiêu cách?
+Chương này cố định lý thuyết kiểu của cuốn sách. Đó là lý thuyết của cuốn sách năm 2013 [@hottbook2013], thêm các số nguyên làm một kiểu cơ sở. Lý thuyết này gồm các hàm phụ thuộc và các cặp phụ thuộc, các kiểu hữu hạn, các số tự nhiên và các số nguyên, một tháp vũ trụ, và các kiểu đồng nhất. Phần lớn các quy tắc là quy tắc của F7 viết bằng ký hiệu mới. Những điểm mới là các quy tắc tính được phát biểu như phán đoán, quy nạp đường với một đầu mút cố định, và một cách đọc lôgic trong đó một chứng minh sự tồn tại cho ta một ví dụ. @fig:mltt-swap nêu câu hỏi mở đầu chương: một kiểu bằng chính nó theo bao nhiêu cách?
 
 ::: figure fig:mltt-swap {fig=f11-mltt-swap width=0.8}
 Hai cách ghép kiểu $\mathbf{2}$ với chính nó. Bên trái, mỗi phần tử đi tới chính nó. Bên phải, phép đổi chỗ đưa $0_{\mathbf{2}}$ tới $1_{\mathbf{2}}$ và đưa $1_{\mathbf{2}}$ tới $0_{\mathbf{2}}$. Chương 4 chỉ ra rằng kiểu $\mathbf{2} = \mathbf{2}$ có một phần tử ứng với mỗi cách ghép.

@@ -44,7 +44,7 @@ Cả hai vế đều là phần tử của $\Sigma(z : A)\, (x = z)$: vế thứ
 
 $$ h(x, y, p) := \mathrm{J}_E(\lambda x.\, \mathrm{refl}_{(x, \mathrm{refl}_x)}, x, y, p), \qquad h(x, x, \mathrm{refl}_x) \equiv \mathrm{refl}_{(x, \mathrm{refl}_x)}. $$ {#eq:mltt-h}
 
-Chương 3 đọc điều này thành phát biểu rằng kiểu của các đường xuất phát từ $x$ là co rút được.
+Chương 3 diễn đạt điều này thành phát biểu rằng kiểu của các đường xuất phát từ $x$ là co rút được.
 
 ## Quy nạp đường có gốc
 
@@ -54,7 +54,7 @@ Trong nhiều chứng minh, một đầu mút là một hạng thức cố đị
 Cho $A : \mathcal{U}$ và $a : A$, cho $C : \Pi(y : A)\, ((a = y) \to \mathcal{U})$, và cho $c : C(a, \mathrm{refl}_a)$. Khi đó có một hàm $f : \Pi(y : A)\, \Pi(p : a = y)\, C(y, p)$ với $f(a, \mathrm{refl}_a) \equiv c$.
 :::
 
-Quy tắc của định lý này là **quy nạp đường có gốc**. @fig:mltt-based vẽ nó. Chỉ có đầu mút $y$ di chuyển, lùi trên $p$ về $a$, và đường trở thành $\mathrm{refl}_a$.
+Quy tắc của định lý này là **quy nạp đường có gốc**. @fig:mltt-based minh họa quy tắc này. Chỉ có đầu mút $y$ di chuyển, lùi trên $p$ về $a$, và đường trở thành $\mathrm{refl}_a$.
 
 ::: figure fig:mltt-based {fig=f11-mltt-based width=1.0}
 Quy nạp đường có gốc. Điểm đầu $a$ đứng yên. Bên trái là một đường $p$ từ $a$ tới một đầu mút tự do $y$, với động cơ $C(y, p)$. Ở giữa, $y$ trượt lùi trên $p$. Bên phải, $y$ đã tới $a$, đường là $\mathrm{refl}_a$, và trường hợp $c$ là một phần tử của $C(a, \mathrm{refl}_a)$.
@@ -100,7 +100,7 @@ $$ D(n, p) := \big( (m, m + k, k, \mathrm{refl}_{m + k}) =_S (m, n, k, p) \big).
 
 ## Một phát biểu mà quy nạp đường không chứng minh được
 
-Cho $x : A$ và $q : x = x$, một *vòng* tại $x$. Có phải $q = \mathrm{refl}_x$ không? Sau đây là cách thử bằng J, và đúng bước mà ở đó nó thất bại.
+Cho $x : A$ và $q : x = x$, một *vòng* tại $x$. Có phải $q = \mathrm{refl}_x$ không? Sau đây ta thử bằng J, và chỉ rõ cách này thất bại ở chính bước nào.
 
 J cần một động cơ $C(x, y, p)$ với mọi $x, y : A$ và mọi $p : x = y$, sao cho $C(x, x, q)$ là kiểu $q = \mathrm{refl}_x$. Lựa chọn tự nhiên là $C(x, y, p) := (p = \mathrm{refl}_x)$. Để tạo ra một kiểu đồng nhất, hai vế phải là phần tử của cùng một kiểu. Ở đây $p : x = y$ và $\mathrm{refl}_x : x = x$. Với các biến $x$ và $y$, hai kiểu $x = y$ và $x = x$ không bằng nhau theo phán đoán. Vậy $p = \mathrm{refl}_x$ không phải là một kiểu, và động cơ không được viết đúng quy tắc. Thất bại nằm ở quy tắc hình thành của kiểu đồng nhất, trước khi J được dùng tới.
 

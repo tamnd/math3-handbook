@@ -27,7 +27,7 @@ Dùng các quy tắc của @sec:mltt-universes, chỉ ra rằng $\Pi(A : \mathca
 :::
 
 ::: exercise exr:mltt-sum-assoc {level=2}
-Hãy định nghĩa các ánh xạ theo cả hai chiều giữa $(A + B) + C$ và $A + (B + C)$, và chứng minh rằng cả hai hợp thành bằng ánh xạ đồng nhất tại mỗi điểm.
+Hãy định nghĩa các ánh xạ theo cả hai chiều giữa $(A + B) + C$ và $A + (B + C)$, và chứng minh rằng cả hai hợp thành đều bằng ánh xạ đồng nhất tại mỗi điểm.
 :::
 
 ::: exercise exr:mltt-two-sum {level=2}
@@ -35,7 +35,7 @@ Hãy làm như vậy cho $\mathbf{2}$ và $\mathbf{1} + \mathbf{1}$. Một trong
 :::
 
 ::: exercise exr:mltt-sigma-swap {level=2}
-Cho $R(x, y)$ là một kiểu với $x : A$ và $y : B$. Hãy định nghĩa các ánh xạ theo cả hai chiều giữa $\Sigma(x : A)\, \Sigma(y : B)\, R(x, y)$ và $\Sigma(y : B)\, \Sigma(x : A)\, R(x, y)$, và chứng minh rằng cả hai hợp thành bằng ánh xạ đồng nhất tại mỗi điểm.
+Cho $R(x, y)$ là một kiểu với $x : A$ và $y : B$. Hãy định nghĩa các ánh xạ theo cả hai chiều giữa $\Sigma(x : A)\, \Sigma(y : B)\, R(x, y)$ và $\Sigma(y : B)\, \Sigma(x : A)\, R(x, y)$, và chứng minh rằng cả hai hợp thành đều bằng ánh xạ đồng nhất tại mỗi điểm.
 :::
 
 ::: exercise exr:mltt-add-laws {level=2}
@@ -47,7 +47,7 @@ Hãy định nghĩa phép cộng $z + w$ trên $\mathbb{Z}$ bằng đệ quy the
 :::
 
 ::: exercise exr:mltt-count-forms {level=2 compute=true}
-Trong bài tập này, một dạng chuẩn tắc đóng của $\Pi(x : \mathrm{Fin}(3))\, \mathrm{Fin}(2)$ là một bảng trường hợp. Đó là một phép xét trường hợp theo $x$, với một phần tử chuẩn tắc đóng của $\mathrm{Fin}(2)$ trong mỗi trường hợp. Một dạng chuẩn tắc đóng của một kiểu Σ là một cặp dạng chuẩn tắc đóng. Hãy đếm các dạng chuẩn tắc đóng của $\Pi(x : \mathrm{Fin}(3))\, \mathrm{Fin}(2)$ và của $\Sigma(x : \mathrm{Fin}(4))\, \mathrm{Fin}(x)$, trước hết bằng tay rồi bằng một chương trình. Ở đây $x$ trong $\mathrm{Fin}(x)$ chỉ tên của nó, một số từ 0 đến 3. Hai kết quả là 8 và 6.
+Trong bài tập này, một dạng chuẩn tắc đóng của $\Pi(x : \mathrm{Fin}(3))\, \mathrm{Fin}(2)$ là một bảng trường hợp. Đó là một phép xét trường hợp theo $x$, với một phần tử chuẩn tắc đóng của $\mathrm{Fin}(2)$ trong mỗi trường hợp. Một dạng chuẩn tắc đóng của một kiểu Σ là một cặp dạng chuẩn tắc đóng. Hãy đếm các dạng chuẩn tắc đóng của $\Pi(x : \mathrm{Fin}(3))\, \mathrm{Fin}(2)$ và của $\Sigma(x : \mathrm{Fin}(4))\, \mathrm{Fin}(x)$, trước hết bằng tay rồi bằng một chương trình. Ở đây $x$ trong $\mathrm{Fin}(x)$ được hiểu là tên của nó, một số từ 0 đến 3. Hai kết quả là 8 và 6.
 :::
 
 ::: exercise exr:mltt-j-from-based {level=2}
@@ -55,11 +55,11 @@ Hãy suy ra quy nạp đường từ quy nạp đường có gốc. Cho $C(x, y,
 :::
 
 ::: exercise exr:mltt-fin-sum {level=2}
-Hãy định nghĩa các ánh xạ theo cả hai chiều giữa $\mathrm{Fin}(m) + \mathrm{Fin}(n)$ và $\mathrm{Fin}(m + n)$ bằng đệ quy theo $n$. Chứng minh rằng cả hai hợp thành bằng ánh xạ đồng nhất tại mỗi điểm. Hãy kiểm tra rằng ánh xạ của bạn đưa phần tử có tên $i$ của $\mathrm{Fin}(m)$ tới $i$ và đưa phần tử có tên $j$ của $\mathrm{Fin}(n)$ tới $m + j$.
+Hãy định nghĩa các ánh xạ theo cả hai chiều giữa $\mathrm{Fin}(m) + \mathrm{Fin}(n)$ và $\mathrm{Fin}(m + n)$ bằng đệ quy theo $n$. Chứng minh rằng cả hai hợp thành đều bằng ánh xạ đồng nhất tại mỗi điểm. Hãy kiểm tra rằng ánh xạ của bạn đưa phần tử có tên $i$ của $\mathrm{Fin}(m)$ tới $i$ và đưa phần tử có tên $j$ của $\mathrm{Fin}(n)$ tới $m + j$.
 :::
 
 ::: exercise exr:mltt-loop-fails {level=3}
-Cho $x : A$ và $q : x = x$. Hãy tìm đúng bước mà ở đó một chứng minh $q = \mathrm{refl}_x$ bằng quy nạp đường thất bại. Sau đó đặt $r := h(x, x, q)$, đường $(x, \mathrm{refl}_x) = (x, q)$ trong $\Sigma(z : A)\, (x = z)$ lấy từ @eq:mltt-h. Chứng minh rằng ảnh của $r$ qua $\mathrm{pr}_1$ bằng $q$, và giải thích vì sao $r$ không cho một đường $q = \mathrm{refl}_x$.
+Cho $x : A$ và $q : x = x$. Hãy tìm chính xác bước mà tại đó một chứng minh $q = \mathrm{refl}_x$ bằng quy nạp đường thất bại. Sau đó đặt $r := h(x, x, q)$, đường $(x, \mathrm{refl}_x) = (x, q)$ trong $\Sigma(z : A)\, (x = z)$ lấy từ @eq:mltt-h. Chứng minh rằng ảnh của $r$ qua $\mathrm{pr}_1$ bằng $q$, và giải thích vì sao $r$ không cho một đường $q = \mathrm{refl}_x$.
 :::
 
 ::: exercise exr:mltt-lean-based {level=2 lean=true}
