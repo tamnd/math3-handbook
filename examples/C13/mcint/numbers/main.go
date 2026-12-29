@@ -264,4 +264,23 @@ func main() {
 		fmt.Printf("delta=1e-%.0f k=%.0f m=%.0f MoM radius=%.4f Chebyshev radius=%.4f\n", e, k, m, 2/math.Sqrt(m),
 			math.Sqrt(1/(1000*delta)))
 	}
+
+	// Answers to the check questions and the exercises.
+	fmt.Printf("answers: quarter disc typical error n=1e4: %.4f; n for 1e-4: %.4g\n", 4*math.Sqrt(pq/1e4), 16*pq/1e-8)
+	fmt.Printf("answers: d=6 n=1e6 points per axis: %d\n", mcint.IntRoot(1000000, 6))
+	fmt.Printf("answers: interval 2.31 +- 1.96*1.2/20: [%.4f, %.4f]\n", 2.31-1.96*1.2/20, 2.31+1.96*1.2/20)
+	fmt.Printf("answers: quarter disc Berry-Esseen n for 0.01: %.0f\n", math.Ceil(math.Pow(6*rq/math.Pow(pq, 1.5)/0.01, 2)))
+	fmt.Printf("answers: Hoeffding [0,4] eps=0.1 delta=0.01: n=%.0f\n", math.Ceil(16*math.Log(200)/(2*0.01)))
+	fmt.Printf("answers: relative error 0.1 at p=1e-3: n=%.0f\n", (1-1e-3)/(1e-3*0.01))
+	p5 := mcint.NormalTail(5)
+	fmt.Printf("answers: no hit a=5 n=1e6: %.4f; p=1e-6 n=1e5: %.6f\n", math.Pow(1-p5, 1e6), math.Pow(1-1e-6, 1e5))
+	k3 := mcint.TentGrid(3, 100)
+	fmt.Printf("answers: d=3 n=100: k=%d |J|>=%d bound=%.6f\n", k3, k3*k3*k3-100, mcint.TentBound(3, 100))
+	fmt.Printf("answers: Chow-Robbins sigma=2 eps=0.01 z=1.96: C=%.0f\n", 1.96*1.96*4/1e-4)
+	for _, delta := range []float64{0.05, 1e-6} {
+		zd := math.Sqrt2 * math.Erfinv(1-delta)
+		nh := math.Log(2/delta) / (2 * 1e-4)
+		nc := zd * zd / (4 * 1e-4)
+		fmt.Printf("answers: delta=%g z=%.4f Hoeffding n=%.0f CLT n=%.0f ratio=%.4f\n", delta, zd, math.Ceil(nh), math.Ceil(nc), nh/nc)
+	}
 }
