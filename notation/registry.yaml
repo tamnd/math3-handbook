@@ -1471,6 +1471,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the standard deviation of the i-th date, as \sigma_i'
         concept: inverse-variance-weighted-mean
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the map that adds the letter x to a reduced word and reduces, as \sigma_x'
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -2332,6 +2334,9 @@ symbols:
         concept: capacity-region
       - scope: P7/08-minimax-bounds
         meaning: 'the set of the probability densities in the Hölder class, as \mathcal{P}(\beta, L)'
+      - scope: G26/10-polar-bodies
+        meaning: 'the volume product vol(K) M(K) of a convex body K with interior points, as \mathcal{P}(K)'
+        concept: volume-product
   - latex: '\neg .'
     meaning: not, the negation of a statement
     concept: negation
@@ -2860,6 +2865,8 @@ symbols:
     concept: limit-of-sequence
     volume: N1
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the largest c with a \wedge c <= b in a Heyting algebra, as a \to b'
       - meaning: the connective of implication inside a formula
         scope: F2
   - latex: '\infty'
@@ -3323,6 +3330,8 @@ symbols:
       - scope: G14/12-chow-groups
         meaning: 'the degree of a zero-cycle on a proper scheme over a field; for a subscheme of a projective space, the degree from its Hilbert polynomial'
         concept: degree-of-zero-cycle
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the degree of a map f of the circle type to itself, the winding number of the image of loop'
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -3940,6 +3949,8 @@ symbols:
     concept: graph-vertex
     volume: D1
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the set of the prime ideals of Z that contain an ideal I, as V(I)'
       - scope: F8/06-real-closed-fields
         meaning: 'the number of changes of sign in a Sturm chain at a point a, as V(a), and at the two ends of the line, as V(\pm\infty)'
         concept: sturm-theorem
@@ -6113,6 +6124,8 @@ symbols:
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the set of the join-irreducible elements of a finite lattice L, as J(L)'
       - scope: A14/02-modular-distributive-lattices
         meaning: 'the set of the join-irreducible elements of a lattice L, as J(L)'
       - scope: P7/07-empirical-processes
@@ -6186,6 +6199,9 @@ symbols:
         meaning: 'the signed distance to the boundary, as s(z)'
       - scope: C17/07-polyhedra-complexity
         meaning: 'the slack b_f - a_f^{\mathsf T} x of the row f of a wedge, as s(x)'
+      - scope: G26/10-polar-bodies
+        meaning: 'the Santaló point of a convex body K, as s(K)'
+        concept: santalo-point
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
@@ -7197,6 +7213,8 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the partner of a proposer $p$ or of a receiver $r$ in a matching $M$'
         concept: stable-matching
+      - scope: G26/10-polar-bodies
+        meaning: 'the least value of vol((K - z)^\circ) over the interior points z of a convex body K, as M(K)'
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -7440,6 +7458,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the clopen up-set of the points x of the cube 2^S with x(s) = 1, as e(s)'
       - scope: D9/02-influences
         meaning: 'the number of edges of the cube with both ends in the set A, as e(A)'
       - scope: D13/02-linear-extensions
@@ -10603,6 +10623,8 @@ symbols:
         meaning: the volume of the unit ball B of R^n
       - scope: G26/06-mixed-volumes
         meaning: 'the volume of the unit ball B of R^n'
+      - scope: G26/10-polar-bodies
+        meaning: 'the volume of the unit ball B of R^n'
   - latex: '\underline{\dim}_B .'
     meaning: the lower box-counting dimension of a bounded set
     concept: upper-box-counting-dimension
@@ -10769,6 +10791,8 @@ symbols:
     concept: yoneda-embedding
     volume: F6
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the points of a poset below a point x or below some point of a set K, as \mathord{\downarrow} K'
       - scope: F9/04-forcing-posets
         meaning: the conditions below some element of D
   - latex: '\operatorname{el}(.)'
@@ -12494,6 +12518,8 @@ symbols:
     local:
       - scope: P5/05-source-coding
         meaning: 'the length of the code word of the letter x, as \ell_x'
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the loop of the bouquet W_A for an element a of A, as \ell_a'
   # N6 Measure, Chapter 11
   - latex: 'S^{n-1}'
     meaning: the unit sphere of R^n, the vectors of length 1
@@ -16416,6 +16442,8 @@ symbols:
         meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
       - scope: C6
         meaning: 'the z-transform of the signal x, as X(z)'
+      - scope: A14/04-priestley-duality
+        meaning: 'the dual space of a bounded distributive lattice L, its prime filters ordered by inclusion, as X(L)'
       - scope: T3/02-zeta-critical-strip
         meaning: the factor of the functional equation of zeta, with zeta(s) = X(s) zeta(1 - s)
       - scope: D14/07-counting-complexity
@@ -18644,6 +18672,8 @@ symbols:
     concept: hasse-invariant
     volume: T5
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the prime filter of the clopen up-sets of a Priestley space that contain the point x, as \varepsilon(x)'
       - scope: A9/12-weyl-character-formula
         meaning: the sign of an element w of the Weyl group, its determinant on E, as \varepsilon(w)
       - scope: C7/04-flows-cuts
@@ -19282,6 +19312,8 @@ symbols:
       - scope: C17/11-self-concordant-barriers
         meaning: 'the Minkowski function of the set Q at the point x, as \pi_x(y), the infimum of the t > 0 with x + (y - x)/t in Q'
         concept: minkowski-functional
+      - scope: F11
+        meaning: 'the k-th homotopy group of a pointed type, the set truncation of its k-fold loop type, as \pi_k(A, a)'
   # F9 Forcing, Chapter 1
   - latex: '\varphi^M'
     meaning: the relativization of a formula \varphi to a class M, with all quantifiers bounded by M
@@ -19703,6 +19735,9 @@ symbols:
     meaning: the short formula for the input x
     concept: cook-levin-theorem
     volume: D14
+    local:
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the equivalence from x = x to \mathbb{Z} at a point x of the circle type'
   - latex: 'U_A'
     meaning: the tally set for the set A, the words 1^{m(x)} for x in A
     concept: tally-set
@@ -21833,6 +21868,9 @@ symbols:
     meaning: 'the Christoffel function of a measure, the least square norm of a polynomial of a degree less than n with the value 1 at a point'
     concept: christoffel-function
     volume: N23
+    local:
+      - scope: F11/08-circle-fundamental-group
+        meaning: 'the path from \Omega^{n+1}(A, a) to \Omega(\Omega^n(A, a)) in the type of pointed types'
   - latex: 'w_\varepsilon'
     meaning: 'the weights x^{-\ln x} (1 + \varepsilon \sin(2\pi \ln x)) of Stieltjes, which have the same moments'
     volume: N23
@@ -22238,6 +22276,9 @@ symbols:
   - latex: 'K^\circ'
     meaning: 'the polar body of a convex body K that is symmetric about 0, the y with the scalar product at most 1 on K'
     volume: G16
+    local:
+      - scope: G26/10-polar-bodies
+        meaning: 'the polar body of a set K, the y with <x, y> <= 1 for all x in K; for a convex body with 0 in its interior it is again such a body'
   - latex: 'P^\circ'
     meaning: 'the polar polytope of a polytope P with 0 in its interior, the y with <x, y> <= 1 on P'
     concept: polar-polytope
@@ -22774,6 +22815,21 @@ symbols:
     volume: G26
   - latex: 'f^{O}'
     meaning: 'the sum of 2^{in(v)} over the vertices v of a polytope, for an orientation O of its graph'
+    volume: G26
+  # G26 Convex Geometry, Chapter 10
+  - latex: '\Phi_K(.)'
+    meaning: 'the volume of the polar body (K - z)^\circ as a function of an interior point z of a convex body K, as \Phi_K(z)'
+    volume: G26
+  - latex: '\operatorname{St}_u .'
+    meaning: 'the Steiner symmetral of a convex body K in the direction of a unit vector u, as \operatorname{St}_u K'
+    volume: G26
+  - latex: '\|.\|_K'
+    meaning: 'the gauge of a convex body K with 0 in its interior, the least t >= 0 with x in tK, as \|x\|_K'
+    concept: minkowski-functional
+    volume: G26
+  - latex: '\rho_K'
+    meaning: 'the radial function of a convex body K with 0 in its interior, the largest t with tu in K, as \rho_K(u)'
+    concept: radial-function
     volume: G26
   # G26 Convex Geometry, Chapter 5
   - latex: 'K - K'
@@ -23461,9 +23517,20 @@ symbols:
     meaning: 'in A14 Chapter 3 only: the basic clopen set of the Stone space S(A) of a Boolean algebra A that consists of the ultrafilters containing the element a, as \widehat{a}; not the completion of N3'
     concept: stone-space
     volume: A14
+    local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the set of the prime filters of a bounded distributive lattice that contain the element a, as \widehat{a}'
   - latex: 'h^*'
     meaning: 'the dual map of a homomorphism h of Boolean algebras, U mapped to h^{-1}(U), as h^*'
     concept: stone-duality
+    volume: A14
+    local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the dual map of a bounded homomorphism h, a prime filter G mapped to h^{-1}(G), as h^*'
+  # A14 Lattices and Universal Algebra, Chapter 4
+  - latex: '\operatorname{ClopUp} .'
+    meaning: 'the lattice of the clopen up-sets of a Priestley space X, as \operatorname{ClopUp} X'
+    concept: priestley-space
     volume: A14
   # D15 Randomized Algorithms, Chapter 2
   - latex: 'X_j'
@@ -23687,3 +23754,71 @@ symbols:
     meaning: 'a number in base sixty, with a semicolon after the units place'
     concept: sexagesimal-place-value
     volume: F12
+  # F11 Homotopy Type Theory, Chapter 7
+  - latex: '\lVert A \rVert_n'
+    meaning: 'the $n$-truncation of A'
+    concept: n-truncation
+    volume: F11
+  - latex: '\lvert a \rvert_n'
+    meaning: 'the point of \lVert A \rVert_n for a : A'
+    concept: n-truncation
+    volume: F11
+  - latex: '\exists_{x : A} P(x)'
+    meaning: 'there merely is an x : A with P(x), the type \lVert \sum_{x : A} P(x) \rVert'
+    concept: mere-existence
+    volume: F11
+  - latex: 'A \lor B'
+    meaning: 'merely A or B, the type \lVert A + B \rVert'
+    concept: propositional-truncation
+    volume: F11
+  - latex: '\mathrm{AC}_{i, j}'
+    meaning: 'the axiom of choice for sets of \mathcal{U}_i and families of sets of \mathcal{U}_j'
+    concept: axiom-of-choice
+    volume: F11
+  - latex: '\mathrm{isConn}_n(A)'
+    meaning: 'the proposition that A is n-connected, \mathrm{isContr}(\lVert A \rVert_n)'
+    concept: connected-type
+    volume: F11
+  - latex: '\mathrm{im}_n(f)'
+    meaning: 'the $n$-image of f, with the maps h_f : A \to \mathrm{im}_n(f) and g_f : \mathrm{im}_n(f) \to B'
+    concept: n-image
+    volume: F11
+  - latex: '\mathrm{im}(f)'
+    meaning: 'the image of f, the (-1)-image \mathrm{im}_{-1}(f)'
+    concept: n-image
+    volume: F11
+  - latex: '\mathrm{Fact}_n(f)'
+    meaning: 'the type of factorizations of f into an n-connected and an n-truncated map'
+    concept: connected-map
+    volume: F11
+  - latex: 'A / R'
+    meaning: 'the set quotient of A by R'
+    concept: set-quotient-of-type
+    volume: F11
+  # F11 Homotopy Type Theory, Chapter 8
+  - latex: '\mathrm{code}'
+    meaning: 'the universal cover of the circle type, the family over the circle with fiber Z and transport succ along loop'
+    concept: universal-cover-of-circle
+    volume: F11
+  - latex: '\mathrm{wind}(.)'
+    meaning: 'the winding number of a loop of the circle type'
+    concept: winding-number-of-loop
+    volume: F11
+  - latex: 'W_A'
+    meaning: 'the bouquet of circles on a type A, the coequalizer of two copies of the map from A to 1'
+    volume: F11
+  - latex: '\mathrm{Red}(.)'
+    meaning: 'the set of reduced words in the letters a^+ and a^- for a : A'
+    volume: F11
+  - latex: 'p^z'
+    meaning: 'the power of a loop p to an integer z'
+    volume: F11
+  - latex: '\mathrm{encode}'
+    meaning: 'the map from base = x to code(x) that transports zero along a path'
+    volume: F11
+  - latex: '\mathrm{decode}'
+    meaning: 'the map from code(x) to base = x that sends z at base to loop^z'
+    volume: F11
+  - latex: '\mathrm{pt}'
+    meaning: 'the point of the bouquet W_A'
+    volume: F11

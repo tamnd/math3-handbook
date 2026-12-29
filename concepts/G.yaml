@@ -15389,6 +15389,66 @@
     vi: []
   home: G26/09-john-ellipsoid/06-jhne-ratio
   prerequisites: [isoperimetric-inequality, volume-ratio, surface-area]
+- id: volume-product
+  term:
+    en: volume product
+    vi: tích thể tích
+  forms:
+    en: [volume products]
+    vi: [các tích thể tích]
+  home: G26/10-polar-bodies/03-plbd-santalo-point
+  prerequisites: [convex-body, polar-polytope, lebesgue-measure]
+  mathlib: none
+- id: santalo-point
+  term:
+    en: Santaló point
+    vi: điểm Santaló
+  forms:
+    en: [Santaló points]
+    vi: [các điểm Santaló]
+  home: G26/10-polar-bodies/03-plbd-santalo-point
+  prerequisites: [convex-body, polar-polytope, centre-of-mass]
+  mathlib: none
+- id: blaschke-santalo-inequality
+  term:
+    en: Blaschke-Santaló inequality
+    vi: bất đẳng thức Blaschke-Santaló
+  forms:
+    en: [Blaschke-Santaló inequalities]
+    vi: [các bất đẳng thức Blaschke-Santaló]
+  home: G26/10-polar-bodies/04-plbd-inequality
+  prerequisites: [volume-product, santalo-point, steiner-symmetrization]
+  mathlib: none
+- id: unconditional-body
+  term:
+    en: unconditional body
+    vi: vật thể không điều kiện
+  forms:
+    en: [unconditional bodies]
+    vi: [các vật thể không điều kiện]
+  home: G26/10-polar-bodies/06-plbd-mahler
+  prerequisites: [convex-body]
+  mathlib: none
+- id: hanner-polytope
+  term:
+    en: Hanner polytope
+    vi: đa diện Hanner
+  forms:
+    en: [Hanner polytopes]
+    vi: [các đa diện Hanner]
+  home: G26/10-polar-bodies/06-plbd-mahler
+  prerequisites: [polar-polytope, convex-body]
+  mathlib: none
+- id: zonoid
+  term:
+    en: zonoid
+    vi: zonoid
+  forms:
+    en: [zonoids]
+    vi: [các zonoid]
+  home: G26/10-polar-bodies/07-plbd-cases
+  prerequisites: [zonotope, hausdorff-distance]
+  mathlib: none
 - id: surface-area-measure
   term:
     en: surface area measure

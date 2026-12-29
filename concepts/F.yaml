@@ -10245,3 +10245,83 @@
     vi: phương pháp giả định một lần
   home: F12/02-mesopotamia-and-egypt/08-meso-false-position
   prerequisites: [linear-equation]
+# F11 Homotopy Type Theory, Chapter 7
+# F11 Homotopy Type Theory, Chapter 7
+# F11 Homotopy Type Theory, Chapter 7
+- id: propositional-truncation
+  term:
+    en: propositional truncation
+    vi: phép chặt cụt mệnh đề
+  home: F11/07-truncations-and-images/02-trnc-propositional
+  prerequisites: [mere-proposition, universe-of-types]
+- id: mere-existence
+  term:
+    en: mere existence
+    vi: tồn tại thuần túy
+  home: F11/07-truncations-and-images/02-trnc-propositional
+  prerequisites: [propositional-truncation, existential-quantifier]
+- id: n-truncation
+  term:
+    en: n-truncation
+    vi: phép n-chặt cụt
+  home: F11/07-truncations-and-images/03-trnc-n
+  prerequisites: [n-type, propositional-truncation]
+- id: connected-type
+  term:
+    en: n-connected type
+    vi: kiểu n-liên thông
+  home: F11/07-truncations-and-images/05-trnc-connected
+  prerequisites: [n-truncation]
+- id: connected-map
+  term:
+    en: n-connected map
+    vi: ánh xạ n-liên thông
+  home: F11/07-truncations-and-images/05-trnc-connected
+  prerequisites: [connected-type, homotopy-fibre-of-map]
+- id: n-image
+  term:
+    en: n-image
+    vi: n-ảnh
+  home: F11/07-truncations-and-images/06-trnc-images
+  prerequisites: [n-truncation, homotopy-fibre-of-map, n-truncated-map]
+- id: surjective-map-of-types
+  term:
+    en: surjective map of types
+    vi: toàn ánh giữa các kiểu
+  home: F11/07-truncations-and-images/06-trnc-images
+  prerequisites: [connected-map, mere-existence]
+- id: set-quotient-of-type
+  term:
+    en: set quotient of a type
+    vi: thương tập hợp của một kiểu
+  home: F11/07-truncations-and-images/07-trnc-quotients
+  prerequisites: [h-set, mere-proposition, equivalence-relation]
+# F11 Homotopy Type Theory, Chapter 8
+# F11 Homotopy Type Theory, Chapter 8
+- id: homotopy-group-of-type
+  term:
+    en: homotopy group of a type
+    vi: nhóm đồng luân của một kiểu
+  forms:
+    en: [homotopy groups of a type]
+    vi: [các nhóm đồng luân của một kiểu]
+  home: F11/08-circle-fundamental-group/02-scir-homotopy-groups
+  prerequisites: [loop-space-of-type, pointed-type, fundamental-group]
+- id: universal-cover-of-circle
+  term:
+    en: universal cover of the circle type
+    vi: phủ phổ dụng của kiểu đường tròn
+  forms:
+    en: [universal covers of the circle type]
+    vi: []
+  home: F11/08-circle-fundamental-group/03-scir-cover
+  prerequisites: [circle-type, flattening-lemma, univalence-axiom, universal-cover]
+- id: winding-number-of-loop
+  term:
+    en: winding number of a loop
+    vi: số vòng quấn của một vòng
+  forms:
+    en: [winding numbers of loops]
+    vi: []
+  home: F11/08-circle-fundamental-group/05-scir-winding
+  prerequisites: [circle-type, universal-cover-of-circle, encode-decode-method, winding-number]
