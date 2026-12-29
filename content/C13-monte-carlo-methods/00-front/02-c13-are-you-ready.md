@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from P4 Stochastic Processes, P3 Probability Theory, P1 Probability, C1 Numerical Analysis and N6 Measure. It has 16 questions. Do them with a pencil and a pocket calculator, with no program. Most people need about an hour. The answers are at the back of the book, in @sec:c13-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 8, 9, 10, 14 and 16 are needed for Chapter 1. Question 12 is needed for Chapter 2, Question 7 for Chapters 3 and 10, Question 11 for Chapter 4, and Question 14 again for Chapter 5. Questions 1, 2, 4 and 5 are needed for Chapter 6, and Question 13 for Chapter 7. Questions 3, 6 and 10 are needed for Chapter 8, and Question 15 for Chapter 11.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 8, 9, 14 and 16 are needed for Chapter 1. Question 12 is needed for Chapter 2, Question 7 for Chapters 3 and 10, Question 11 for Chapter 4, and Question 14 again for Chapter 5. Questions 1, 2, 4 and 5 are needed for Chapter 6, and Question 13 for Chapter 7. Questions 3, 6 and 10 are needed for Chapter 8, and Question 15 for Chapter 11.
 
 ## Chains on a countable set
 

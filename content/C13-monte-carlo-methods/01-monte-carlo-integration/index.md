@@ -2,7 +2,7 @@
 title: Monte Carlo integration and the central limit theorem
 ---
 
-To compute an integral, draw random points, evaluate the function at them, and take the mean. This chapter studies this crude estimator with care. We prove when it converges, how large its error is, how to give an interval with a known coverage, and when to stop. We also prove that no deterministic rule can match its rate on all Lipschitz functions in many dimensions, and that no linear random rule beats its rate on all functions of variance 1.
+To compute an integral, draw random points, evaluate the function at them, and take the mean. This chapter studies this crude estimator with care. We prove when it converges, how large its error is, how to give an interval with a known coverage, and when to stop. We also prove that no deterministic rule can match its rate on all Lipschitz functions in many dimensions. Last, we prove that no linear random rule beats its rate on all functions of variance 1.
 
 ::: figure fig:mcin-opening {fig=c13-mcin-opening width=0.5}
 One thousand uniform points in the unit square, drawn with a fixed seed. The points inside the quarter disc $x^2 + y^2 \le 1$ are filled, and the points outside are hollow. The fraction of filled points estimates the area of the quarter disc.
@@ -22,4 +22,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need the crude [[monte-carlo-estimator|Monte Carlo estimator]] and its error from P1 (@def:monte-carlo-estimator, @thm:monte-carlo-error), the [[variance|variance]] of a sum of independent variables (@thm:variance-of-sum), and the inequalities of Chebyshev and Hoeffding (@thm:chebyshev-inequality, @thm:hoeffding). From P3 you need the strong law of large numbers (@prop:slaw-iid-truncation), the central limit theorem (@thm:chf-clt), [[slutsky-lemma|Slutsky's lemma]] (@thm:wconv-slutsky), the portmanteau theorem (@thm:wconv-portmanteau) and the [[berry-esseen-theorem|theorem of Berry and Esseen]] (@thm:lind-berry-esseen). @sec:mcin-dimension compares with the quadrature rules of C1 Chapter 6, and it uses the [[midpoint-rule|midpoint rule]] of N1.
+From P1 you need the crude [[monte-carlo-estimator|Monte Carlo estimator]] and its error (@def:monte-carlo-estimator, @thm:monte-carlo-error). You also need the [[variance|variance]] of a sum of independent variables (@thm:variance-of-sum), and the inequalities of Chebyshev and Hoeffding (@thm:chebyshev-inequality, @thm:hoeffding). From P3 you need the strong law of large numbers (@prop:slaw-iid-truncation), the central limit theorem (@thm:chf-clt). You also need [[slutsky-lemma|Slutsky's lemma]] (@thm:wconv-slutsky), the portmanteau theorem (@thm:wconv-portmanteau) and the [[berry-esseen-theorem|theorem of Berry and Esseen]] (@thm:lind-berry-esseen). @sec:mcin-dimension compares with the quadrature rules of C1 Chapter 6, and it uses the [[midpoint-rule|midpoint rule]] of N1.

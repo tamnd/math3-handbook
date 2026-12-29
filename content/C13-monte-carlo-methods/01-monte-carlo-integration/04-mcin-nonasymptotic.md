@@ -16,7 +16,7 @@ If $f$ takes its values in $[b_1, b_2]$, we can do better for small $\delta$. Ap
 
 $$ \mathbb{P}(\lvert \hat{\theta}_n - \theta \rvert \ge \varepsilon) \le 2 \exp\Big( -\frac{2 n \varepsilon^2}{(b_2 - b_1)^2} \Big) , \qquad n \ge \frac{(b_2 - b_1)^2 \ln(2/\delta)}{2 \varepsilon^2} \ \text{ is enough.} $$ {#eq:mcin-hoeffding}
 
-For an indicator, $b_2 - b_1 = 1$. With $\varepsilon = 0.01$ and $\delta = 0.05$ this gives $n = 18\,445$. The central limit theorem with the largest variance $p(1 - p) \le 1/4$ suggests $n = 9604$. So the guarantee costs about a factor 2 here. The factor grows only like $\ln(1/\delta)$ as $\delta$ falls, while Chebyshev's $n$ grows like $1/\delta$.
+For an indicator, $b_2 - b_1 = 1$. With $\varepsilon = 0.01$ and $\delta = 0.05$ this gives $n = 18\,445$. The central limit theorem with the largest variance $p(1 - p) \le 1/4$ suggests $n = 9604$. So the guarantee costs about a factor 2 here. Hoeffding's $n$ grows only like $\ln(1/\delta)$ as $\delta$ falls, while Chebyshev's $n$ grows like $1/\delta$. The factor against the central limit theorem even falls toward 1 (@exr:mcin-hoeffding-clt).
 
 Hoeffding's bound needs a bounded $f$. Chebyshev's bound needs only a variance, but its $n$ grows like $1/\delta$. Can we have the variance as the only assumption and still pay only $\ln(1/\delta)$? Yes, if we change the estimator.
 
@@ -59,7 +59,7 @@ Is Chebyshev's radius only a weakness of the proof? No. [@catoni2012, Propositio
 The Student law $t_3$ has the mean 0, the variance 3, and an infinite third moment. So Hoeffding's bound and @prop:mcin-berry-esseen do not apply. Take $n = 1000$ in $k = 40$ groups of $m = 25$. The radius is $r = 2\sqrt{3}/5 = 0.6928$, and @eq:mcin-median-of-means bounds the chance of a larger error by $e^{-5} = 0.0067$. @fig:mcin-median-means shows one such sample.
 
 ::: figure fig:mcin-median-means {fig=c13-mcin-median-means width=0.9}
-One sample of $n = 1000$ values of the Student law $t_3$, in $k = 40$ groups of $m = 25$. Each dot is a group mean, at the height of its group number. The vertical line is the median of the 40 means, the dashed line is the true mean 0, and the band is $\pm 2\sigma/\sqrt{m} = \pm 0.6928$. The group means scatter, but the median stays near 0.
+One sample of $n = 1000$ values of the Student law $t_3$, in $k = 40$ groups of $m = 25$. Each dot is a group mean, at the height of its group number. The vertical line is the median of the 40 means, the grey dashed line is the true mean 0, and the band is $\pm 2\sigma/\sqrt{m} = \pm 0.6928$. The group means scatter, but the median stays near 0.
 :::
 
 The program ran $10^5$ such samples with the seeds $(55, r)$. The plain mean missed by more than $r$ in 2 runs, and the median of means in none. The plain mean was in fact better in the bulk. Its error had the quantiles $0.090$, $0.144$ and $0.197$ at the levels $0.9$, $0.99$ and $0.999$. For the median of means they were $0.103$, $0.162$ and $0.204$. The gain of the median of means is the guarantee, which holds for every law with the variance $\sigma^2$. For $t_3$ the plain mean behaves better than its guarantee, because the central limit theorem already acts at $n = 1000$.

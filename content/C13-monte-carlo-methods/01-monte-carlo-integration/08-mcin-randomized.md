@@ -5,7 +5,7 @@ title: Random rules and their worst cases
 @sec:mcin-dimension compared a worst case over $f$ with a mean over random points. Now we give random rules a worst case of their own. Then we can ask the question of @sec:mcin-opening in a sharp form: can a random rule beat the rate $n^{-1/2}$ on all functions of bounded variance?
 
 ::: definition def:mcin-randomized-rule (Randomized linear rule) {lean="none: a definition of this chapter with no counterpart in Mathlib"}
-A **randomized quadrature rule** with $n$ nodes on $[0, 1]^d$ is a family of random nodes $X_1, \dots, X_n$ in $[0, 1]^d$ and random real weights $W_1, \dots, W_n$ on a probability space, with $Q(f) = \sum_{i=1}^{n} W_i f(X_i)$ for each Borel function $f$. The nodes and weights do not depend on $f$. Its *worst-case error* on a class $F$ is
+A **randomized quadrature rule** with $n$ nodes on $[0, 1]^d$ is a family of random nodes $X_1, \dots, X_n$ in $[0, 1]^d$ and random real weights $W_1, \dots, W_n$ on a probability space. It gives $Q(f) = \sum_{i=1}^{n} W_i f(X_i)$ for each Borel function $f$. The nodes and weights do not depend on $f$. Its *worst-case error* on a class $F$ is
 
 $$ e_{\mathrm{ran}}(Q, F) = \sup_{f \in F} \Big( \mathbb{E} \Big\lvert \int_{[0,1]^d} f(x) \, dx - Q(f) \Big\rvert^2 \Big)^{1/2} . $$
 :::
@@ -38,7 +38,7 @@ Let $d, n \ge 1$.
 
 The class $G_d$ is large: it holds all constants and functions with steep jumps. On it, Monte Carlo is the best linear rule, and part 2 shows why the class needs the constants. On the unit ball $\{f : \int f^2 \le 1\}$, which holds only the constants with $\lvert c \rvert \le 1$, the shrunken rule $\frac{1}{n + \sqrt{n}} \sum_i f(X_i)$ does slightly better, with the error $1/(1 + \sqrt{n})$ [@novak2016, Section 2].
 
-The proposition covers only linear rules. A rule that treats the values in a nonlinear way, as the median of means does, or that picks its nodes after it sees earlier values, is not covered by this proof.
+The proposition covers only linear rules. This proof does not cover a rule that treats the values in a nonlinear way, as the median of means does. Nor does it cover a rule that picks its nodes after it sees earlier values.
 
 ## Smoother classes
 

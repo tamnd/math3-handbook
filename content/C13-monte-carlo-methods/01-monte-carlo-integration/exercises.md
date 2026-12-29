@@ -35,7 +35,7 @@ Let $\delta \in (0, 1)$, $k = \lceil 8\ln(1/\delta) \rceil$ and $n = km$. Show t
 :::
 
 ::: exercise exr:mcin-hit-or-miss {level=2}
-Let $p$ be the area of the quarter disc. The hit-or-miss estimator uses two uniform numbers per sample and the indicator of @sec:mcin-opening. The mean value estimator uses one uniform $U$ and the value $\sqrt{1 - U^2}$. Show that both are unbiased. Find both variances and both work-normalized variances, with the work counted in uniform numbers. Which wins, and by what factor in samples?
+Let $p$ be the area of the quarter disc. The hit-or-miss estimator uses two uniform numbers per sample and the indicator of @sec:mcin-opening. The mean value estimator uses one uniform $U$ and the value $\sqrt{1 - U^2}$. Show that both are unbiased. Find both variances and both work-normalized variances, with the work counted in uniform numbers. Which wins, and by what factor in uniform numbers?
 :::
 
 ::: exercise exr:mcin-relative-error {level=2}

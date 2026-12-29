@@ -10,7 +10,7 @@ This chapter assumed two things: that we can draw independent samples from $\pi$
 - Chapter 5 replaces random points by points that spread out evenly. For smooth integrands the error falls faster than $n^{-1/2}$.
 - Chapter 6 drops independence. When $\pi$ is known only up to a constant, a Markov chain with the invariant law $\pi$ gives the samples. The chapters after it prove a law of large numbers and a central limit theorem for chain averages.
 
-The tools of this chapter return in each of them: the work-normalized variance compares methods, the interval of @thm:mcin-clt-interval gives error bars, and a stopping rule decides the length of a run.
+The tools of this chapter return in each of them. The work-normalized variance compares methods, the interval of @thm:mcin-clt-interval gives error bars, and a stopping rule decides the length of a run.
 
 ::: check chk:mcin-next
 

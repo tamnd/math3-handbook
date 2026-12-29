@@ -11,7 +11,7 @@ Let an estimator be the mean of independent replicates $V_1, V_2, \dots$ with on
 For the crude estimator, $V_i = f(X_i)$ and $\sigma_V^2 = \sigma^2$. The later chapters build other replicates $V$ with the same mean, and this number decides whether they help.
 
 ::: proposition prop:mcin-efficiency (The smaller work-normalized variance wins) {lean="none: elementary limit of a floor function; not stated in Mathlib"}
-Let an estimator be as in @def:mcin-work-normalized-variance. For a budget $T \ge c$ of work, let $n(T) = \lfloor T/c \rfloor$, and let $\hat{\theta}_T$ be the mean of $V_1, \dots, V_{n(T)}$. Then
+Let an estimator be as in @def:mcin-work-normalized-variance. For a budget $T > c$ of work, let $n(T) = \lfloor T/c \rfloor$, and let $\hat{\theta}_T$ be the mean of $V_1, \dots, V_{n(T)}$. Then
 
 $$ T \cdot \mathbb{E}(\hat{\theta}_T - \theta)^2 \to c \, \sigma_V^2 \qquad (T \to \infty) . $$
 

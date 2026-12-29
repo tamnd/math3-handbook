@@ -47,7 +47,7 @@ So $\hat{\theta}_n \to 4$ almost surely, but $\sigma^2 = \infty$, and @thm:monte
 
 The error falls like $n^{-1/4}$, not like $n^{-1/2}$. Here is a heuristic reason. The smallest of $n$ uniform points is of order $1/n$, so the largest value of $f$ is of order $n^{3/4}$. This one value moves the mean by $n^{3/4}/n = n^{-1/4}$. A single rare point controls the error.
 
-Worse, the usual interval fails. The interval $\hat{\theta}_n \pm 1.96 s_n/\sqrt{n}$ uses the sample variance $s_n^2$ of @def:monte-carlo-estimator. In 10000 runs with the seeds $(36, r)$ it covered the value 4 in a fraction $0.49$, $0.59$, $0.62$ and $0.65$ of the runs for $n = 10$, $10^2$, $10^3$ and $10^4$, far from $0.95$. In almost all misses the whole interval lay below 4. Most samples miss the rare large values, so both $\hat{\theta}_n$ and $s_n$ come out too small.
+Worse, the usual interval fails. The interval $\hat{\theta}_n \pm 1.96 s_n/\sqrt{n}$ uses the sample variance $s_n^2$ of @def:monte-carlo-estimator. In 10000 runs with the seeds $(36, r)$ it covered the value 4 in a fraction $0.49$, $0.59$, $0.62$ and $0.65$ of the runs for $n = 10$, $10^2$, $10^3$ and $10^4$. These are far from $0.95$. In almost all misses the whole interval lay below 4. Most samples miss the rare large values, so both $\hat{\theta}_n$ and $s_n$ come out too small.
 
 One run shows the warning sign. With the seed $(35, 0)$ the program found $s_n = 6.4$, $21.6$ and $159.1$ for $n = 10^2$, $10^4$ and $10^6$. A sample standard deviation that keeps growing with $n$ suggests that $\sigma = \infty$.
 

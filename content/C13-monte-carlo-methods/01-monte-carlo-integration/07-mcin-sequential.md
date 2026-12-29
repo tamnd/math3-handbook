@@ -12,7 +12,7 @@ $$ N = \inf\{ n \ge n_0 : z s_n \le \varepsilon \sqrt{n} \} . $$
 The *rule of Chow and Robbins* stops at $N = \inf\{ n \ge n_0 : z^2 (s_n^2 + 1/n) \le n \varepsilon^2 \}$. Each **sequential stopping rule** reports $\hat{\theta}_N$ and the interval $\hat{\theta}_N \pm \varepsilon$.
 :::
 
-Both rules stop almost surely when $\pi(f^2) < \infty$. Indeed $s_n^2 \to \sigma^2$ almost surely by @thm:mcin-clt-interval, so $z^2 (s_n^2 + 1/n)/n \to 0$, and the condition holds for all large $n$. The event $\{N = n\}$ depends only on $Y_1, \dots, Y_n$. In the language of P3, $N$ is a [[stopping-time|stopping time]].
+Both rules stop almost surely when $\pi(f^2) < \infty$. Indeed $s_n^2 \to \sigma^2$ almost surely: by @thm:mcin-clt-interval if $\sigma > 0$, and because $s_n = 0$ for every $n$ if $\sigma = 0$. So $z^2 (s_n^2 + 1/n)/n \to 0$, and the condition holds for all large $n$. The event $\{N = n\}$ depends only on $Y_1, \dots, Y_n$. In the language of P3, $N$ is a [[stopping-time|stopping time]].
 
 To run such a rule, the program updates $\hat{\theta}_n$ and $s_n^2$ after each sample, in one pass, by Welford's recurrence. With $m_n = \hat{\theta}_n$ and $S_n = \sum_{i \le n} (Y_i - m_n)^2$, a new value $x = Y_n$ gives $m_n = m_{n-1} + (x - m_{n-1})/n$ and $S_n = S_{n-1} + (x - m_{n-1})(x - m_n)$, and then $s_n^2 = S_n/(n - 1)$.
 

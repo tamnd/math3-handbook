@@ -6,7 +6,7 @@ Throw points at random into the unit square and count the points that land in th
 
 ## Points in a square
 
-In this section, and only here, the letter $\pi$ is the number $3.14159\ldots$, the area of the unit disc; everywhere else in the volume $\pi$ names the law that we sample.
+In this section, and only here, the letter $\pi$ is the number $3.14159\ldots$, the area of the unit disc. Everywhere else in the volume $\pi$ names the law that we sample.
 
 Let $U = (U_1, U_2)$ be uniform on $[0, 1]^2$, and let $Y = 1$ if $U_1^2 + U_2^2 \le 1$ and $Y = 0$ otherwise. Then $\mathbb{E} Y = \mathbb{P}(Y = 1)$ is the area of the quarter disc, $p = \pi/4 = 0.785398$. Take $n$ independent copies $Y_1, \dots, Y_n$ and their [[sample-mean|sample mean]] $\bar{Y}_n$. Then $4 \bar{Y}_n$ estimates $\pi$.
 
@@ -18,7 +18,7 @@ Let $U = (U_1, U_2)$ be uniform on $[0, 1]^2$, and let $Y = 1$ if $U_1^2 + U_2^2
 | $10^4$ | $0.7860$ | $3.1440$ | $0.0024$ | $0.0164$ |
 | $10^6$ | $0.784976$ | $3.139904$ | $0.0017$ | $0.0016$ |
 
-Two things stand out. First, the error is random. At $n = 10^4$ we were lucky, and the error was smaller than at $n = 10^6$. Second, the typical error falls by a factor of 10 when $n$ grows by a factor of 100. One more correct digit costs 100 times more points. With a million points we get about three digits of $\pi$, and a computer can get many more digits in other ways.
+Two things stand out. First, the error is random. At $n = 10^4$ we were lucky: the error was about $0.15$ times its typical size $4\sigma/\sqrt{n}$, and nearly as small as at $n = 10^6$. Second, the typical error falls by a factor of 10 when $n$ grows by a factor of 100. One more correct digit costs 100 times more points. With a million points we get about three digits of $\pi$, and a computer can get many more digits in other ways.
 
 So the method is a poor way to compute $\pi$. Its power lies elsewhere.
 
@@ -28,7 +28,7 @@ Now let $d \ge 1$ and integrate over the cube $[0, 1]^d$ the function
 
 $$ f(x) = \prod_{j=1}^{d} \frac{e^{x_j}}{e - 1} , \qquad \theta = \int_{[0,1]^d} f(x) \, dx = 1 . $$ {#eq:mcin-exp-product}
 
-The integral is 1 because each factor has the integral $\int_0^1 e^{t} \, dt / (e - 1) = 1$. We compare two methods with about $n$ values of $f$ each.
+The integral is 1 because each factor has the integral $\int_0^1 e^{t} \, dt / (e - 1) = 1$. We give each method a budget of $n$ values of $f$. The midpoint rule uses $k^d \le n$ of them, with the largest such $k$.
 
 - Monte Carlo takes $n$ independent uniform points $U_1, \dots, U_n$ in the cube and returns $\frac{1}{n} \sum_i f(U_i)$.
 - The product [[midpoint-rule|midpoint rule]] cuts the cube into $k^d$ small cubes of side $1/k$, with $k$ the largest integer with $k^d \le n$. It returns the mean of $f$ at the $k^d$ centres.
