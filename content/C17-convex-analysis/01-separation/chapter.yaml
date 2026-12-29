@@ -1,5 +1,5 @@
 title: "Convex sets and separation in infinite dimension"
-budget: 32
+budget: 30
 concepts: [dual-pair, algebraic-interior, quasi-relative-interior, bipolar-theorem, polar-cone, recession-cone, support-point, bishop-phelps-theorem, krein-smulian-theorem]
 figures: [c17-csep-two-sets, c17-csep-core, c17-csep-polar, c17-csep-recession, c17-csep-cone-order, c17-csep-cone-image]
 sources: [mazur1933, kreinsmulian1940, bishopphelps1961, james1964, dieudonne1966, borweinlewis1992, zalinescu2002, barbuprecupanu2012, phelps1993, rockafellar1970, mathlib2026]

@@ -1,0 +1,5 @@
+title: Monte Carlo integration and the central limit theorem
+budget: 30
+concepts: [work-normalized-variance, worst-case-quadrature-error, randomized-quadrature-rule, sequential-stopping-rule]
+figures: [c13-mcin-opening, c13-mcin-error-decay, c13-mcin-clt-coverage, c13-mcin-median-means, c13-mcin-rare-event, c13-mcin-bumps, c13-mcin-sequential]
+sources: [owen2013, robert2004, buffon1777, metropolis1949, berry1941, esseen1942, hoeffding1963, catoni2012, devroye2016, lugosimendelson2019, chowrobbins1965, mukhopadhyaydatta1996, bakhvalov2015, novak1988, novak2016, mathlib2026]

@@ -1,0 +1,13 @@
+key: ball1991
+type: article
+authors: [Keith Ball]
+title: Volume Ratios and a Reverse Isoperimetric Inequality
+journal: Journal of the London Mathematical Society
+volume: s2-44
+number: 2
+year: 1991
+pages: 351-359
+doi: 10.1112/jlms/s2-44.2.351
+arxiv: "math/9201205"
+open: true
+note: Proves that each convex body has an affine image whose surface area is at most that of a regular simplex with the same volume, and a cube for symmetric bodies, by John's theorem and the inequality of Brascamp and Lieb. Also shows that among subspaces of L_p the space l_p^n has the largest volume ratio.
