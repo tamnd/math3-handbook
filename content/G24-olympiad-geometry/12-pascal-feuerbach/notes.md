@@ -8,7 +8,7 @@ Blaise Pascal stated the theorem of the hexagon in 1640, at the age of sixteen, 
 
 Brianchon and Jean-Victor Poncelet showed in 1821 that the nine points lie on one circle [@brianchon1821]. In 1822 Karl Wilhelm Feuerbach computed the distances of the centres with trigonometry [@feuerbach1822]. He found that the circle through the feet of the altitudes touches all four circles that touch the sides, the inner one from inside and the outer ones from outside.
 
-The problems of @sec:pbf-olympiad come from the papers of 2016 and 2023 [@imo2016; @imo2023]. @exr:pbf-imo2019, @exr:pbf-imo2021 and @exr:pbf-imo2011 come from the papers of 2019, 2021 and 2011 [@imo2019; @imo2021; @imo2011].
+@exr:pbf-imo2019, @exr:pbf-imo2021 and @exr:pbf-imo2011 come from the papers of 2019, 2021 and 2011 [@imo2019; @imo2021; @imo2011].
 
 ## Where it goes
 

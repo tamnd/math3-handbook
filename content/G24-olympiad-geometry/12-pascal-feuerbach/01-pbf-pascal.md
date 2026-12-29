@@ -31,7 +31,7 @@ The proof of Pascal's theorem. The lines through $D$ meet $AB$ at $A$, $B$, $U$,
 :::
 
 ::: proof
-*Points that are different.* The point $X$ is not on $\Gamma$. Otherwise, by (P1), it would be an end of $AB$ and an end of $DE$, but the six points are different. In the same way $Y$ and $Z$ are not on $\Gamma$. If $X = Y$, this point would lie on $AB$ and on $BC$, so it would be $B$ by (P1). So $X \ne Y$. In the same way $Y \ne Z$, with the end $C$, and $Z \ne X$, with the end $A$.
+*Points that are different.* The point $X$ is not on $\Gamma$. Otherwise, by (P1), it would be an end of $AB$ and an end of $DE$, but these two sides have no common end. In the same way $Y$ and $Z$ are not on $\Gamma$. If $X = Y$, this point would lie on $AB$ and on $BC$, so it would be $B$ by (P1). So $X \ne Y$. In the same way $Y \ne Z$, with the end $C$, and $Z \ne X$, with the end $A$.
 
 *The main step.* Assume that $CD$ and $FA$ meet at $Z$. Let $U$ be the meeting point of $AB$ and $CD$, and $V$ the meeting point of $BC$ and $FA$. Each of $U$, $V$, $X$, $Y$ is $\infty$ when its two lines are parallel. Put $k = D(A, B; C, E)$. The point $D$ is not on $AB$ by (P1), and the lines $DA$, $DB$, $DC$, $DE$ meet $AB$ at $A$, $B$, $U$, $X$. The point $F$ is not on $BC$, and the lines $FA$, $FB$, $FC$, $FE$ meet $BC$ at $V$, $B$, $C$, $Y$. So by @thm:plh-perspectivity and (P2),
 $$ (A, B; U, X) = k , \qquad (V, B; C, Y) = k . $$
@@ -68,7 +68,7 @@ Let $A$, $B$, $C$, $D$, $E$, $F$ be points of a circle $\Gamma$. Let one or two 
 :::
 
 ::: proof
-Two tangent sides have no common end, because three equal letters would give a second pair of equal letters. A change of the names as in the proof of @thm:pbf-pascal puts the tangent sides among $CD$, $DE$, $EF$, $FA$. One tangent side can go to any place. Two opposite tangent sides go to $CD$ and $FA$, and two tangent sides with one side between them go to $CD$ and $EF$. Then the only equal letters are $D = C$ or $D = E$, and $F = A$ or $F = E$. The points $A$, $B$, $C$, $E$ are different.
+Two tangent sides have no common end. For example, $A = B$ and $B = C$ would give $A = C$, but $A$ and $C$ are not neighbours. A change of the names as in the proof of @thm:pbf-pascal puts the tangent sides among $CD$, $DE$, $EF$, $FA$. One tangent side can go to any place. Two opposite tangent sides go to $CD$ and $FA$, and two tangent sides with one side between them go to $CD$ and $EF$. Then the only equal letters are $D = C$ or $D = E$, and $F = A$ or $F = E$. The points $A$, $B$, $C$, $E$ are different.
 
 (P1) holds: a tangent meets $\Gamma$ only at its point, and another side through this point is a different line. (P2) holds by @prop:plh-circle (a), because there the line $p_X$ from $P = X$ is the tangent at $X$. For $D = C$, the line $DC$ is the tangent at $C$, and the pencil at $D$ is $p_A$, $p_B$, $p_C$, $p_E$ at $C$. The other cases are the same. So the first step and the main step of the proof of @thm:pbf-pascal hold word for word, and so does (a).
 

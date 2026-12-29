@@ -10,7 +10,7 @@ The first problem has three solutions after one common part. The second falls to
 The triangle $BCF$ has a right angle at $B$. The point $A$ lies on the line $CF$ with $\lvert FA \rvert = \lvert FB \rvert$, and $F$ is between $A$ and $C$. The point $D$ has $\lvert DA \rvert = \lvert DC \rvert$, and $AC$ is the bisector of $\angle DAB$. The point $E$ has $\lvert EA \rvert = \lvert ED \rvert$, and $AD$ is the bisector of $\angle EAC$. Let $M$ be the midpoint of $CF$, and let $X$ complete the parallelogram $AMXE$, with $AM \parallel EX$ and $AE \parallel MX$. Prove that the lines $BD$, $FX$ and $ME$ pass through one point [@imo2016].
 :::
 
-This is the first problem of the olympiad in Hong Kong [@imo2016, Problem 1]. Three isosceles triangles with one base angle hide a triangle $DAB$ with the incentre $F$ and an excentre $C$, as @fig:pbf-imo2016 shows. The three solutions follow the shortlist [@imo2016sl, Problem G1].
+Three isosceles triangles with one base angle hide a triangle $DAB$ with the incentre $F$ and an excentre $C$, as @fig:pbf-imo2016 shows. The three solutions follow the shortlist [@imo2016sl, Problem G1].
 
 ::: figure fig:pbf-imo2016 {fig=g24-pbf-imo2016 width=0.85}
 The figure of IMO 2016, Problem 1. The circle $\Gamma_2$ passes through $A$, $E$, $D$, $M$, $B$, and the three lines meet at $Z$.
@@ -36,7 +36,7 @@ $$ D - E = M - F , \qquad \lvert EF \rvert = \lvert FM \rvert = \lvert MD \rvert
 
 *First solution: a reflection.* By (v), @eq:pbf-rhombus and (iv), $\lvert MB \rvert = \lvert MF \rvert = \lvert EF \rvert = \lvert EA \rvert = \lvert MX \rvert$. The incentre $F$ is inside $\Gamma_2$, so it is between $B$ and $E$, and $\lvert EB \rvert = \lvert EF \rvert + \lvert FB \rvert = \lvert FM \rvert + \lvert FA \rvert = \lvert AM \rvert = \lvert EX \rvert$. So $B$ and $X$ have the same distances from $E$ and from $M$. The point $X$ is on the line $ED$ and $B$ is not, so $X$ is the mirror image of $B$ in $EM$. The reflection $\sigma$ in $EM$ takes the ray $EB$ to the ray $EX$, which contains $D$ by (i). As $\lvert EF \rvert = \lvert ED \rvert$, $\sigma(F) = D$. So $\sigma$ takes the line $BD$ to the line $XF$, and it keeps the point $Z$ of $EM$. So $Z$ lies on $XF$.
 
-*Second solution: the radical centre.* By (iv), @eq:pbf-rhombus and (v), $\lvert MX \rvert = \lvert AE \rvert = \lvert EF \rvert = \lvert MF \rvert$, so $X \in \Gamma_1$. The lines $EX$ and $FM$ are parallel to $AC$, and the triangle $AEF$ is isosceles. So @prop:dan-isosceles gives
+*Second solution: the radical centre.* By (iv), @eq:pbf-rhombus and (v), $\lvert MX \rvert = \lvert AE \rvert = \lvert EF \rvert = \lvert MF \rvert$, so $X \in \Gamma_1$. The line $EX$ is parallel to $AC = FM$, and the triangle $AEF$ is isosceles. So @prop:dan-isosceles gives
 $$ \measuredangle FEX \equiv \measuredangle(FE, FA) \equiv \measuredangle(AF, AE) \equiv \measuredangle FMX . $$
 The line $FX$ meets $AC$ only at $F$ and $ED$ only at $X$, so it misses $E$ and $M$. So $E$, $F$, $M$, $X$ lie on a circle $\Gamma_3$ by @thm:dan-concyclic. The radical axes of $\Gamma_1$, $\Gamma_2$, $\Gamma_3$ are the lines $BD$, $FX$, $EM$. The centres are different, since $M$ is on $\Gamma_2$ and $\Gamma_3$, and $F$ is inside $\Gamma_2$ but on $\Gamma_3$. By (vii), $BD$ and $EM$ meet at one point. So @thm:rax-radical-centre (b) excludes collinear centres, and (a) puts $Z$ on $FX$.
 
@@ -49,14 +49,14 @@ The line $FX$ meets $AC$ only at $F$ and $ED$ only at $X$, so it misses $E$ and 
 The acute triangle $ABC$ has $\lvert AB \rvert < \lvert AC \rvert$ and the circumcircle $\Omega$. Let $S$ be the midpoint of the arc of $\Omega$ from $B$ to $C$ that contains $A$. The altitude from $A$ lies on a line that meets $BS$ at $D$ and meets $\Omega$ again at $E \ne A$. The parallel to $BC$ through $D$ meets the line $BE$ at $L$. The circle $\omega$ through $B$, $D$ and $L$ meets $\Omega$ again at $P \ne B$. Prove that the tangent to $\omega$ at $P$ and the line $BS$ meet on the inner bisector of $\angle BAC$ [@imo2023].
 :::
 
-This is the second problem of the olympiad in Chiba [@imo2023, Problem 2]. The tangent at $P$ asks for @cor:pbf-pascal-tangent with the double vertex $P$, and the work is to find four more points of $\omega$ [@imo2023sl, Problem G4, Solution 2]. @fig:pbf-imo2023 shows the hexagon $PPMBDT$.
+The tangent at $P$ asks for @cor:pbf-pascal-tangent with the double vertex $P$, and the work is to find four more points of $\omega$ [@imo2023sl, Problem G4, Solution 2]. @fig:pbf-imo2023 shows the hexagon $PPMBDT$.
 
 ::: figure fig:pbf-imo2023 {fig=g24-pbf-imo2023 width=0.85}
 The figure of IMO 2023, Problem 2. The hexagon $PPMBDT$ is inscribed in $\omega$, and its Pascal line is the bisector $AS'$.
 :::
 
 ::: proof
-*Positions.* Let $S'$ be the point of $\Omega$ opposite to $S$. It is the midpoint of the other arc $BC$, so $AS'$ is the bisector of $\angle BAC$ by @thm:cyq-arc-midpoint, and $SS' \perp BC$. Take $\Omega$ as the unit circle with $S = (0, 1)$ and $B = (-p, -q)$, $C = (p, -q)$. The triangle is acute, so its circumcentre is inside it, on the side of $A$ and $S$, and $q > 0$. Let $A = (x, y)$. Then $x < 0$ as $\lvert AB \rvert < \lvert AC \rvert$, and $x > -p$ as the angle at $B$ is acute, so $y > q$. Now $E = (x, -y)$, and $D$ is strictly between $B$ and $S$, inside $\Omega$. The point $L$ has the height of $D$, which is more than $-q$. So $L$ is on the line $EB$ beyond $B$, outside $\Omega$, and $L$ is to the left of $B$. In particular $L \ne D$, and $L$ is not on $AE$ or $SS'$.
+*Positions.* Let $S'$ be the point of $\Omega$ opposite to $S$. It is the midpoint of the other arc $BC$, so $AS'$ is the bisector of $\angle BAC$ by @thm:cyq-arc-midpoint, and $SS' \perp BC$. Take $\Omega$ as the unit circle with $S = (0, 1)$ and $B = (-p, -q)$, $C = (p, -q)$, where $p > 0$. The triangle is acute, so its circumcentre is inside it, on the side of $A$ and $S$, and $q > 0$. Let $A = (x, y)$. Then $x < 0$ as $\lvert AB \rvert < \lvert AC \rvert$, and $x > -p$ as the angle at $B$ is acute, so $y > q$. Now $E = (x, -y)$, and $D$ is strictly between $B$ and $S$, inside $\Omega$. The point $L$ has the height of $D$, which is more than $-q$. So $L$ is on the line $EB$ beyond $B$, outside $\Omega$, and $L$ is to the left of $B$. In particular $L \ne D$, and $L$ is not on $AE$ or $SS'$.
 
 *The point $P$.* The line $SL$ is not the tangent $y = 1$, so it meets $\Omega$ again at a point $P_0$. Here $P_0 \ne L$, $S'$, $E$, since $L$ is not on $\Omega$, $SS'$ or $SE$ (it is on $BE$, and $L \ne E$). Also $P_0 \ne B$, because the lines $SB$ and $DL$ meet only at $D \ne L$. The lines $SS'$, $S'B$ are perpendicular to $BC$, $BS$, and $DL \parallel BC$. So
 $$ \measuredangle LP_0B \equiv \measuredangle SP_0B \equiv \measuredangle SS'B \equiv \measuredangle(BC, BS) \equiv \measuredangle LDB . $$
@@ -66,14 +66,14 @@ Neither $P_0$ nor $D$ is on $LB = BE$, so $P_0 \in \omega$ by @thm:dan-concyclic
 
 *The point $M$.* The reflection in the line through the centre parallel to $BC$ swaps $A$ with $E$ and $S$ with $S'$. So @prop:dan-reflection (b) gives
 $$ \measuredangle LPA \equiv \measuredangle SPA \equiv \measuredangle SEA \equiv \measuredangle EAS' \equiv \measuredangle EBS' \equiv \measuredangle LBS' . $$
-If $PA \parallel BS'$, this gives $PL = BL$ and $P \in BE$, which is false. So $AP$ meets $BS'$ at a point $M$, which is not $B$ or $P$. If $M \ne L$, the points $P$ and $B$ are not on $LM$, and the same equation with @thm:dan-concyclic puts $M$ on $\omega$.
+If $PA \parallel BS'$, this gives $PL = BL$ and $P \in BE$, which is false. So $AP$ meets $BS'$ at a point $M$, which is not $B$ or $P$. The lines $AP$ and $BS'$ meet $SP$ and $BE$ only at $P$ and $B$, so neither contains $L$. Hence $M \ne L$, the points $P$ and $B$ are not on $LM$, and the same equation with @thm:dan-concyclic puts $M$ on $\omega$.
 
-*Pascal.* The five points $P$, $M$, $B$, $D$, $T$ of $\omega$ are different. Indeed, $D$ is inside $\Omega$, $B \notin AE$, $M \ne D$ as $BS'$ meets $BS$ only at $B$, and $M \ne T$ as $AP$ meets $AE$ only at $A \notin PS'$. In the hexagon $PPMBDT$, the tangent at $P$ meets $BD$ at $X$, the line $PM$ meets $DT$ at $A$, and $MB$ meets $TP$ at $S'$. By @cor:pbf-pascal-tangent, the point $X$ lies on $AS'$, the bisector of $\angle BAC$.
+*Pascal.* The five points $P$, $M$, $B$, $D$, $T$ of $\omega$ are different. Indeed, $D$ is inside $\Omega$, $B \notin AE$, $M \ne D$ as $BS'$ meets $BS$ only at $B$, and $M \ne T$ as $AP$ meets $AE$ only at $A \notin PS'$. In the hexagon $PPMBDT$, the line $PM$ meets $DT$ at $A$, and $MB$ meets $TP$ at $S'$. If the tangent at $P$ is parallel to $BD$, then $AS' \parallel BS$ by @cor:pbf-pascal-tangent (b). As $BS \perp BS'$, this gives $\angle AS'B = 90^\circ$. Then $AB$ is a diameter of $\Omega$ and $\angle ACB = 90^\circ$, which is false. So the tangent at $P$ meets $BD$ at a point $X$. By @cor:pbf-pascal-tangent (a), $X$ lies on $AS'$, the bisector of $\angle BAC$.
 :::
 
 ::: check chk:pbf-olympiad
 
 1. In @ex:pbf-imo2016, why is $X \ne B$, and why does the second solution need $X \ne F$?
 2. Which of the three solutions uses the order of the points on $\Gamma_2$, and where?
-3. In @ex:pbf-imo2023, which pair of opposite sides of $PPMBDT$ does the statement of the problem make meet?
+3. In @ex:pbf-imo2023, why is the tangent at $P$ not parallel to $BD$?
 :::

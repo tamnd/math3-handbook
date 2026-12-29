@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-In @exr:pbf-polar-pascal and @exr:pbf-four-tangents, $\omega$ is a circle with the centre $O$, as in @sec:pbf-brianchon. In the other exercises the letters are those of @sec:pbf-feuerbach, with the circumcircle $\Gamma$ and the orthocentre $H$. The last ten exercises are a mixed set, and they do not say which tool to use.
+In @exr:pbf-polar-pascal and @exr:pbf-four-tangents, $\omega$ is a circle with the centre $O$, as in @sec:pbf-brianchon. In the exercises on a triangle $ABC$ the letters are those of @sec:pbf-feuerbach, with the circumcircle $\Gamma$ and the orthocentre $H$. The last ten exercises are a mixed set, and they do not say which tool to use.
 
 ::: exercise exr:pbf-menelaus {level=3}
 Prove @thm:pbf-pascal (a) with Menelaus's theorem when the lines $AB$, $CD$, $EF$ form a triangle $PQR$, with $P = AB \cap CD$, $Q = CD \cap EF$ and $R = EF \cap AB$. Apply @thm:cev-menelaus to $PQR$ and each of the lines $DE$, $BC$, $FA$. Multiply the three products, and use the powers of $P$, $Q$, $R$.
@@ -84,6 +84,6 @@ Let $PP'$ be a diameter of $\Gamma$, with neither end a vertex. Prove that the S
 
 ## Talk about it
 
-- Pascal's theorem has three cases, but its proof treats them at once. Explain to a partner how the point $\infty$ makes this possible.
-- In Chapter 5 the figures showed that the nine-point circle touches four circles. How sure were you before the proof? Draw a figure in which two circles miss each other by a gap too small to see.
+- Pascal's theorem has three cases, but its proof treats them at once. How does the point $\infty$ make this possible?
+- In Chapter 5 the figures showed that the nine-point circle touches four circles. Draw a figure in which two circles miss each other by a gap too small to see.
 - Feuerbach's theorem has two proofs in this chapter. Which one tells you more, and which one would you use in a contest?

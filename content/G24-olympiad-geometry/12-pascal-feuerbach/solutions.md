@@ -34,7 +34,7 @@ title: Solutions
 ::: answer chk:pbf-olympiad
 1. The point $X$ is on the line $ED$ by (i). The three points $E$, $D$, $B$ of $\Gamma_2$ are not on one line, so $B$ is not on $ED$, and $X \ne B$. The second solution needs the line $FX$. The line $EF$ is $EB$ by (iv), so $F$ is not on $ED$, and $X \ne F$.
 2. All three solutions use (vii), which uses the order of $A$, $E$, $D$, $M$, $B$ on $\Gamma_2$. The first solution also uses that $F$ is between $B$ and $E$, the second uses (vii) to exclude collinear centres, and the third uses it to exclude a translation.
-3. The tangent at $P$ and the line $BD$, which is $BS$. The problem says that they meet.
+3. Otherwise @cor:pbf-pascal-tangent (b) gives $AS' \parallel BS$, so $\angle AS'B = 90^\circ$. Then $AB$ is a diameter of $\Omega$, and the angle at $C$ is right. But the triangle is acute.
 :::
 
 ## Exercises
@@ -139,7 +139,7 @@ Follow [@imo2019sl, Problem G3, Solution 2]. Let $PQ$ meet $AC$ and $BC$ at $E$ 
 :::
 
 ::: hint exr:pbf-imo2021
-Follow [@imo2021sl, Problem G2]. The line $CI$ is the outer bisector of the angle $TCZ$, so $I$ is the midpoint of the arc $TCZ$ of $\Omega$ and $\lvert IT \rvert = \lvert IZ \rvert$. In the same way $\lvert IX \rvert = \lvert IY \rvert$. The reflection in the line through $I$ and the centre of $\Omega$ swaps $X$ with $Y$ and $T$ with $Z$, so $\lvert XT \rvert = \lvert YZ \rvert$. Let $\Gamma$ touch $AB$, $BC$, $CD$, $DA$ at $P$, $Q$, $R$, $S$. Congruent right triangles give $\lvert XP \rvert = \lvert YS \rvert$ and $\lvert RT \rvert = \lvert QZ \rvert$. Add the tangent lengths.
+Follow [@imo2021sl, Problem G2]. The line $CI$ is the outer bisector of the angle $TCZ$, so $I$ is the midpoint of the arc $TCZ$ of $\Omega$ and $\lvert IT \rvert = \lvert IZ \rvert$. In the same way $\lvert IX \rvert = \lvert IY \rvert$. The reflection in the line through $I$ and the centre of $\Omega$ swaps $X$ with $Y$ and $T$ with $Z$, so $\lvert XT \rvert = \lvert YZ \rvert$. Let the incircle touch $AB$, $BC$, $CD$, $DA$ at $P$, $Q$, $R$, $S$. Congruent right triangles give $\lvert XP \rvert = \lvert YS \rvert$ and $\lvert RT \rvert = \lvert QZ \rvert$. Add the tangent lengths.
 :::
 
 ::: hint exr:pbf-imo2011

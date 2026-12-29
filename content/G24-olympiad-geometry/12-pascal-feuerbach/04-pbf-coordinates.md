@@ -27,11 +27,11 @@ $$ X^2 + Y^2 + Z^2 - 2XY - 2YZ - 2ZX = 0 . $$ {#eq:pbf-incircle}
 Thus a point of $L$ is on $\omega$ exactly when $\beta u = \alpha v$, that is $u = \alpha k$ and $v = \beta k$ for a number $k$, with $k \ne 0$ because $(0, 0, 0)$ is no point. Then $X : Y : Z = \alpha^2 : \beta^2 : -\gamma(\alpha + \beta) = \alpha^2 : \beta^2 : \gamma^2$. Divide by $s - a$, $s - b$, $s - c$ to get the triple of the proposition. Its sum is positive, so it is a point. A point of $L$ is on $\omega$ exactly when it is on $\nu$, and each common point of $\omega$ and $\nu$ is on $L$. So the two circles have exactly one common point. They touch there, and this point is $F$.
 :::
 
-For $a = 14$, $b = 15$, $c = 13$ we get $F = (28 : 6 : 8) = (14 : 3 : 4)$. The coordinates show that the circles touch, but not from which side. @thm:pbf-feuerbach answers this.
+For $a = 14$, $b = 15$, $c = 13$ we get $F = (28 : 6 : 8) = (14 : 3 : 4)$. The coordinates do not show from which side the circles touch.
 
 ## The excircles
 
-Each step of the proof is an identity between polynomials in $a$, $b$, $c$. Replace $a$ by $-a$. Then $s - a$, $s - b$, $s - c$ become $s$, $-(s - c)$, $-(s - b)$. So the triple of the incircle becomes $\bigl( s^2, (s - c)^2, (s - b)^2 \bigr)$, the powers of the vertices for $\omega_a$ (@prop:tcc-tangent-lengths). The powers for $\nu$ contain only $a^2$, so they do not change. Thus for $b \ne c$ the same proof shows that the radical axis of $\nu$ and $\omega_a$ meets $\omega_a$ only at the point with the triple below. The point where $\nu$ touches $\omega_a$ (@thm:pbf-feuerbach (b)) is on this line, so it is
+The formulas of the proof are identities in $a$, $b$, $c$, so they stay true with $-a$ in place of $a$. Then $s - a$, $s - b$, $s - c$ become $s$, $-(s - c)$, $-(s - b)$. So the triple of the incircle becomes $\bigl( s^2, (s - c)^2, (s - b)^2 \bigr)$, the powers of the vertices for $\omega_a$ (@prop:tcc-tangent-lengths). The powers for $\nu$ contain only $a^2$, so they do not change. The proof also needs that $\alpha$, $\beta$, $\gamma$ are not $0$. For $b \ne c$ this stays true, because $s$, $s - b$, $s - c$, $c + a$ and $a + b$ are positive. So the same proof shows that the radical axis of $\nu$ and $\omega_a$ meets $\omega_a$ only at the point with the triple below. The point where $\nu$ touches $\omega_a$ (@thm:pbf-feuerbach (b)) is on this line, so it is
 $$ F_a = \bigl( s(b - c)^2 : -(s - c)(c + a)^2 : -(s - b)(a + b)^2 \bigr) . $$
 
 ::: check chk:pbf-coordinates
