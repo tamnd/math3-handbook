@@ -24103,6 +24103,10 @@ symbols:
     meaning: 'the control estimator $\bar{f} - \beta(\bar{h} - \mu_h)$ with the coefficient $\beta$'
     concept: control-variate
     volume: C13
+  - latex: 'S_{fh}'
+    meaning: 'the sample covariance of the values $f(X_i)$ and the control values $h(X_i)$, with the divisor $n$'
+    concept: control-variate
+    volume: C13
   - latex: 'S_{hh}'
     meaning: 'the sample variance of the control values $h(X_1), \dots, h(X_n)$, with the divisor $n$'
     concept: control-variate

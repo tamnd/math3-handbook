@@ -38,12 +38,12 @@ Fubini's theorem (@thm:fub-fubini) for the bounded functions $fg$, $f$ and $g$ o
 $$ \mathbb{E}[f(U) g(U)] = \int H \, d\mu' \ge \int F G \, d\mu' \ge \int F \, d\mu' \int G \, d\mu' = \mathbb{E} f(U) \, \mathbb{E} g(U) . $$
 :::
 
-The lemma also holds when, for each $j$, both $f$ and $g$ are nonincreasing in $x_j$: replace $U_j$ by $-U_j$, which keeps the coordinates independent. It fails for dependent coordinates, and @exr:vred-dependent-harris gives an example.
+The lemma also holds when, for each $j$, $f$ and $g$ are both nondecreasing or both nonincreasing in $x_j$: replace $U_j$ by $-U_j$ for each $j$ of the second kind, which keeps the coordinates independent. It fails for dependent coordinates, and @exr:vred-dependent-harris gives an example.
 
 ## The antithetic theorem
 
 ::: theorem thm:vred-antithetic-monotone (Antithetic pairs for monotone functions) {lean="none: not in Mathlib"}
-Let $U$ be uniform on $[0, 1]^d$, and let $f : [0, 1]^d \to \mathbb{R}$ be Borel, nondecreasing in each coordinate, with $\sigma^2 = \operatorname{Var} f(U) < \infty$. Then $\operatorname{Cov}(f(U), f(1 - U)) \le 0$, and
+Let $U$ be uniform on $(0, 1)^d$, and let $f : (0, 1)^d \to \mathbb{R}$ be Borel, nondecreasing in each coordinate, with $\sigma^2 = \operatorname{Var} f(U) < \infty$. Then $\operatorname{Cov}(f(U), f(1 - U)) \le 0$, and
 
 $$ \operatorname{Var} \frac{f(U) + f(1 - U)}{2} = \frac{\sigma^2 + \operatorname{Cov}(f(U), f(1 - U))}{2} \le \frac{\sigma^2}{2} . $$
 :::
@@ -51,7 +51,7 @@ $$ \operatorname{Var} \frac{f(U) + f(1 - U)}{2} = \frac{\sigma^2 + \operatorname
 ::: proof
 The coordinates of $U$ are independent and uniform on $[0, 1]$ by @prop:indep-product-law, since Lebesgue measure on the cube is the product of its factors. The map $u \mapsto 1 - u$ keeps this law, so $f(1 - U)$ has the law of $f(U)$ and the variance $\sigma^2$.
 
-*Bounded $f$.* Let $g(u) = -f(1 - u)$. If $u_j \le v_j$ for all $j$, then $1 - u_j \ge 1 - v_j$, so $f(1 - u) \ge f(1 - v)$ and $g(u) \le g(v)$. Extend $f$ and $g$ to $\mathbb{R}^d$ by their values at the nearest point of the cube, which keeps them bounded, Borel and nondecreasing. @lem:vred-monotone-correlation gives $\operatorname{Cov}(f(U), -f(1 - U)) \ge 0$.
+*Bounded $f$.* Let $g(u) = -f(1 - u)$. If $u_j \le v_j$ for all $j$, then $1 - u_j \ge 1 - v_j$, so $f(1 - u) \ge f(1 - v)$ and $g(u) \le g(v)$. Let $\lvert f \rvert \le M$, so that also $\lvert g \rvert \le M$. Extend $f$ to $\mathbb{R}^d$ with the value $-M$ where some $x_j \le 0$, the value $M$ where no $x_j \le 0$ and some $x_j \ge 1$, and the old value on $(0, 1)^d$; extend $g$ in the same way. A check of the three cases for $x \le y$ shows that each extension is nondecreasing, and it is bounded and Borel. Since $U \in (0, 1)^d$, the extensions do not change $f(U)$ and $g(U)$. @lem:vred-monotone-correlation gives $\operatorname{Cov}(f(U), -f(1 - U)) \ge 0$.
 
 *Square-integrable $f$.* Let $f_M = \max(-M, \min(f, M))$. It is bounded, Borel and nondecreasing in each coordinate, so $\operatorname{Cov}(f_M(U), f_M(1 - U)) \le 0$. As $M \to \infty$, $f_M(U) \to f(U)$ pointwise with $\lvert f_M(U) - f(U) \rvert^2 \le f(U)^2$. Dominated convergence gives $f_M(U) \to f(U)$ in $L^2$, and $f_M(1 - U) \to f(1 - U)$ in $L^2$ for the same reason. The covariance is continuous in $L^2$ by the Cauchy-Schwarz inequality, so $\operatorname{Cov}(f(U), f(1 - U)) \le 0$.
 

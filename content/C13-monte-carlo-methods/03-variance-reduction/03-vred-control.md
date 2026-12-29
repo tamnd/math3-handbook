@@ -81,7 +81,7 @@ $$ \mathbb{P}(\lvert C_n B_n \rvert \ge \varepsilon) \le \mathbb{E}[1 - \varphi(
 
 The proof uses $\sigma^2 < \infty$ twice: for the central limit theorem of $A_n$, and for the integrability of $a_1 b_1$ in the strong law. It uses $\operatorname{Var} h > 0$ for the limit of $\hat{\beta}$; if $\operatorname{Var} h = 0$, then $h$ is constant almost surely and gives no information.
 
-For $m$ controls with an invertible $\Sigma_h$, let $\hat{\beta} = S_{hh}^{-1} S_{hf}$ with the sample covariance matrix $S_{hh}$, and $\hat{\beta} = 0$ when $S_{hh}$ is singular. Then $\sqrt{n}(\hat{\theta}_{\hat{\beta}} - \theta) \Rightarrow N(0, (1 - R^2)\sigma^2)$. We state this case without proof. Its proof follows the same steps, with the continuity of the matrix inverse at $\Sigma_h$ and the multivariate central limit theorem (@thm:lind-multivariate).
+For $m$ controls with an invertible $\Sigma_h$, let $\hat{\beta} = S_{hh}^{-1} S_{hf}$ with the sample covariance matrix $S_{hh}$, and $\hat{\beta} = 0$ when $S_{hh}$ is singular. Then $\sqrt{n}(\hat{\theta}_{\hat{\beta}} - \theta) \Rightarrow N(0, (1 - R^2)\sigma^2)$. The proof is the one above with vectors. The strong law and the continuity of the matrix inverse at $\Sigma_h$ give $\hat{\beta} \to \beta^*$ almost surely. The variables $a_i - \beta^{*\top} b_i$ have the mean 0 and the variance $(1 - R^2)\sigma^2$, so @thm:chf-clt gives the limit of $A_n$. The remainder is $\sum_j C_{n,j} B_{n,j}$. Each $B_{n,j} = \sqrt{n}\,\bar{b}_j$ converges in law by @thm:chf-clt, since $\Sigma_h$ is invertible and so $\operatorname{Var} h_j > 0$, and each $C_{n,j} \to 0$ almost surely. So each term goes to 0 in probability as above, and so does the sum.
 
 ## The bias for small n
 

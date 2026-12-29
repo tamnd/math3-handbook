@@ -105,7 +105,7 @@ Let $L_i$ be the stratum of $X_i$. For Borel sets $B_i$ and strata $l_i$,
 
 $$ \mathbb{P}(X_i \in B_i, L_i = l_i \text{ for all } i) = \prod_i \pi(B_i \cap A_{l_i}) = \prod_i p_{l_i} \pi_{l_i}(B_i) . $$
 
-So given the labels, the $X_i$ are independent with $X_i \sim \pi_{L_i}$, and the points in $A_k$ are $N_k$ independent samples of $\pi_k$. Given the labels, $\tilde{\theta}$ is the stratified estimator with the allocation $N_k$. It is unbiased, and @eq:vred-stratified-variance gives the variance. The function $x \mapsto 1/x$ is convex on $(0, \infty)$, and $\mathbb{E}[N_k \mid N_k \ge 1] = n p_k/\mathbb{P}(N_k \ge 1)$. Jensen's inequality gives $\mathbb{E}[1/N_k \mid N_k \ge 1] \ge \mathbb{P}(N_k \ge 1)/(n p_k) = (1 - (1 - p_k)^n)/(n p_k)$. So for large $n$ each stratum contributes at least about $p_k\sigma_k^2/n$, as under proportional allocation: post-stratification cannot do much better.
+So given the labels, the $X_i$ are independent with $X_i \sim \pi_{L_i}$, and the points in $A_k$ are $N_k$ independent samples of $\pi_k$. Given the labels, $\tilde{\theta}$ is the stratified estimator with the allocation $N_k$. It is unbiased, and @eq:vred-stratified-variance gives the variance. So given $E$, the variance is $\sum_k p_k^2 \sigma_k^2 \, \mathbb{E}[1/N_k \mid E]$. The function $x \mapsto 1/x$ is convex on $(0, \infty)$, so $\mathbb{E}[1/N_k \mid E] \ge 1/\mathbb{E}[N_k \mid E]$. Also $\mathbb{E}[N_k \mid E] = \mathbb{E}[N_k 1_E]/\mathbb{P}(E) \le n p_k/\mathbb{P}(E)$. So $\mathbb{E}[1/N_k \mid E] \ge \mathbb{P}(E)/(n p_k)$, and $\mathbb{P}(E) \to 1$. So for large $n$ each stratum contributes at least about $p_k\sigma_k^2/n$, as under proportional allocation: post-stratification cannot do much better.
 :::
 
 ::: solution exr:vred-max-normals
@@ -127,7 +127,7 @@ The exact values are $0.4828$ for crude sampling and $0.1443$ for antithetic pai
 :::
 
 ::: solution exr:vred-dependent-harris
-Let $V$ be uniform on $[0, 1]$, $U = (V, 1 - V)$, $f(x) = x_1$ and $g(x) = x_2$. Then $\operatorname{Cov}(f(U), g(U)) = -\operatorname{Var} V = -\frac{1}{12}$. The step that fails is the induction: the law of $U$ is not the product $\mu' \otimes \nu$, so Fubini's theorem does not split $\mathbb{E}[f(U)g(U)]$ into the inner integrals $F$, $G$ and $H$. If $U_2 = \phi(U_1)$ with $\phi$ nondecreasing and Borel, then $u \mapsto f(u, \phi(u))$ and $u \mapsto g(u, \phi(u))$ are bounded, Borel and nondecreasing, and the case $d = 1$ applies to them.
+Let $V$ be uniform on $[0, 1]$, $U = (V, 1 - V)$, $f(x) = x_1$ and $g(x) = x_2$. Then $\operatorname{Cov}(f(U), g(U)) = -\operatorname{Var} V = -\frac{1}{12}$. The step that fails is the induction: the law of $U$ is not the product $\mu' \otimes \nu$. So Fubini's theorem does not split $\mathbb{E}[f(U)g(U)]$ into the inner integrals $F$, $G$ and $H$. If $U_2 = \phi(U_1)$ with $\phi$ nondecreasing and Borel, then $u \mapsto f(u, \phi(u))$ and $u \mapsto g(u, \phi(u))$ are bounded, Borel and nondecreasing, and the case $d = 1$ applies to them.
 :::
 
 ::: solution exr:vred-latin-product
@@ -154,7 +154,7 @@ Finally, as in the previous solution, $\operatorname{Var}\hat{\theta}_{\mathrm{L
 :::
 
 ::: solution exr:vred-lean-total-variance
-Apply `variance_add` to $Y - G$ and $G$, cancel $Y - G + G = Y$, and use the hypothesis. The code was not compiled.
+Apply `variance_add` to $Y - G$ and $G$, cancel $Y - G + G = Y$, and use the hypothesis. The code was compiled with Lean 4 and Mathlib.
 
 ```lean
 import Mathlib

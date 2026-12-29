@@ -8733,7 +8733,7 @@
     en: control variate
     vi: biến điều khiển
   forms:
-    en: [control variates, control]
+    en: [control variates]
     vi: [các biến điều khiển]
   home: C13/03-variance-reduction/03-vred-control
   prerequisites: [monte-carlo-estimator, covariance]
@@ -8753,7 +8753,7 @@
     en: stratified estimator
     vi: ước lượng phân tầng
   forms:
-    en: [stratified estimators, stratification]
+    en: [stratified estimators]
     vi: [các ước lượng phân tầng]
   home: C13/03-variance-reduction/04-vred-stratified
   prerequisites: [monte-carlo-estimator, variance]

@@ -67,7 +67,7 @@ So on this event $\lvert \hat{\beta} - \beta^* \rvert \le \lvert \frac{1}{n}\sum
 
 $$ \mathbb{E}\big[(\hat{\beta} - \beta^*)^2 \mathbf{1}\{S_{hh} \ge \tau\}\big] \le \frac{2E_\infty^2 (B^2 + v)}{\tau^2 n} . $$
 
-*On the event $S_{hh} < \tau$.* Here $\hat{\beta} = 0$, so $(\hat{\beta} - \beta^*)^2 = \beta^{*2}$. Since $S_{hh} = \frac{1}{n}\sum_i b_i^2 - \bar{b}^2$, the event implies $\frac{1}{n}\sum_i b_i^2 - v \le -\frac{v - \tau}{2}$ or $\bar{b}^2 \ge \frac{v - \tau}{2}$. The variables $b_i^2$ have the mean $v$ and a variance at most $B^4$. Chebyshev's inequality (@thm:chebyshev-inequality) for the first event, and Markov's inequality for the second, give
+*On the event $S_{hh} < \tau$.* Here $\hat{\beta} = 0$, so $(\hat{\beta} - \beta^*)^2 = \beta^{*2}$. Since $S_{hh} = \frac{1}{n}\sum_i b_i^2 - \bar{b}^2$, the event implies $\frac{1}{n}\sum_i b_i^2 - v \le -\frac{v - \tau}{2}$ or $\bar{b}^2 \ge \frac{v - \tau}{2}$. The variables $b_i^2$ have the mean $v$ and a variance at most $B^4$. Chebyshev's inequality (@thm:chebyshev-inequality) for the first event, and Markov's inequality (@thm:markov-inequality) for the second, give
 
 $$ \mathbb{P}(S_{hh} < \tau) \le \frac{4B^4}{n(v - \tau)^2} + \frac{2v}{n(v - \tau)} = \frac{K}{n} . $$
 
@@ -80,7 +80,7 @@ So the bias is at most $\sqrt{D/n}\sqrt{v/n} = \sqrt{Dv}/n$.
 
 The constant is crude, but the order is the point. The proof needs the floor in one place: on $\{S_{hh} \ge \tau\}$ it divides by $\tau$. Without the floor, $\hat{\beta}$ can be huge when $S_{hh}$ is close to 0, and its mean need not exist.
 
-*An example.* Let $n = 2$, $\pi$ uniform on $[0, 1]$, $f(u) = u$ and $h(u) = (u - \frac{1}{2})^3$. With $a = U_1 - \frac{1}{2}$ and $b = U_2 - \frac{1}{2}$, we get $S_{hh} = \frac{1}{4}(a^3 - b^3)^2$ and $S_{fh} = \frac{1}{4}(a - b)(a^3 - b^3)$. So, without the floor, $\hat{\beta} = (a - b)/(a^3 - b^3) = 1/(a^2 + ab + b^2)$ when $a \ne b$. Since $ab \le \frac{1}{2}(a^2 + b^2)$, we have $\hat{\beta} \ge \frac{2}{3}(a^2 + b^2)^{-1}$. On the set $A_m = \{2^{-m-1} < \max(\lvert a \rvert, \lvert b \rvert) \le 2^{-m}\}$, of area $3 \cdot 2^{-2m}$, we have $a^2 + b^2 \le 2 \cdot 2^{-2m}$. So $\mathbb{E}[\hat{\beta}\,\mathbf{1}_{A_m}] \ge \frac{2}{3} \cdot \frac{3}{2} = 1$ for each $m \ge 1$, and $\mathbb{E}\hat{\beta} = \infty$.
+*An example.* Let $n = 2$, $\pi$ uniform on $[0, 1]$, $f(u) = u$ and $h(u) = (u - \frac{1}{2})^3$. With $s = U_1 - \frac{1}{2}$ and $t = U_2 - \frac{1}{2}$, we get $S_{hh} = \frac{1}{4}(s^3 - t^3)^2$ and $S_{fh} = \frac{1}{4}(s - t)(s^3 - t^3)$. So, without the floor, $\hat{\beta} = (s - t)/(s^3 - t^3) = 1/(s^2 + st + t^2)$ when $s \ne t$. Since $st \le \frac{1}{2}(s^2 + t^2)$, we have $\hat{\beta} \ge \frac{2}{3}(s^2 + t^2)^{-1}$. On the set $A_m = \{2^{-m-1} < \max(\lvert s \rvert, \lvert t \rvert) \le 2^{-m}\}$, of area $3 \cdot 2^{-2m}$, we have $s^2 + t^2 \le 2 \cdot 2^{-2m}$. So $\mathbb{E}[\hat{\beta}\,\mathbf{1}_{A_m}] \ge \frac{2}{3} \cdot \frac{3}{2} = 1$ for each $m \ge 1$, and $\mathbb{E}\hat{\beta} = \infty$.
 
 ::: check chk:vred-compare
 

@@ -31,7 +31,7 @@ A pilot run, independent of the main run, gives numbers $s_k > 0$ in place of th
 :::
 
 ::: exercise exr:vred-post-stratification {level=2}
-Draw $X_1, \dots, X_n$ independent with the law $\pi$, and let $N_k$ be the number of points in $A_k$. On the event that all $N_k \ge 1$, let $\tilde{\theta} = \sum_k p_k \bar{f}_k$, with $\bar{f}_k$ the mean of $f$ over the points in $A_k$. Show that given $N_1, \dots, N_K$, the estimator is unbiased with the variance $\sum_k p_k^2 \sigma_k^2/N_k$. Use Jensen's inequality to show $\mathbb{E}[1/N_k \mid N_k \ge 1] \ge (1 - (1 - p_k)^n)/(n p_k)$, and compare with proportional allocation.
+Draw $X_1, \dots, X_n$ independent with the law $\pi$, and let $N_k$ be the number of points in $A_k$. On the event that all $N_k \ge 1$, let $\tilde{\theta} = \sum_k p_k \bar{f}_k$, with $\bar{f}_k$ the mean of $f$ over the points in $A_k$. Show that given $N_1, \dots, N_K$, the estimator is unbiased with the variance $\sum_k p_k^2 \sigma_k^2/N_k$. Let $E$ be the event that all $N_j \ge 1$. Use Jensen's inequality and $\mathbb{E}[N_k 1_E] \le n p_k$ to show $\mathbb{E}[1/N_k \mid E] \ge \mathbb{P}(E)/(n p_k)$, and compare with proportional allocation.
 :::
 
 ::: exercise exr:vred-max-normals {level=2}
@@ -47,7 +47,7 @@ Let $f(x) = x_1$ on $[0, 1]^d$. Show that the root mean square error of $\hat{\t
 :::
 
 ::: exercise exr:vred-compute-table {level=2 compute=true}
-Use `Crude`, `Antithetic`, `Latin` and `ReplicateSE` of examples/C13/varred to repeat the rows for the product in $d = 5$ of the table in @sec:vred-compare, with $4000$ estimates and seeds of your own. Do your values agree with the table within three standard errors? Explain the formula of `ReplicateSE` for the standard error of a sample variance.
+Use `Crude`, `Antithetic`, `Latin` and `ReplicateSE` of examples/C13/varred to repeat the rows for the product in $d = 5$ of the table in @sec:vred-compare. Take $4000$ estimates and seeds of your own. Do your values agree with the table within three standard errors? Explain the formula of `ReplicateSE` for the standard error of a sample variance.
 :::
 
 ::: exercise exr:vred-dependent-harris {level=3}

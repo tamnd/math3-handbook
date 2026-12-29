@@ -41,7 +41,7 @@ Let $U_1, \dots, U_n$ be independent and uniform on $[0, 1]^d$, and let $f, g \i
 :::
 
 ::: proposition prop:vred-common-random-numbers (Common random numbers for monotone functions) {lean="none: not in Mathlib"}
-Let $f, g : [0, 1]^d \to \mathbb{R}$ be Borel, square-integrable and nondecreasing in each coordinate. Let $U$ and $U'$ be independent and uniform on $[0, 1]^d$. Then
+Let $f, g : (0, 1)^d \to \mathbb{R}$ be Borel, square-integrable and nondecreasing in each coordinate. Let $U$ and $U'$ be independent and uniform on $(0, 1)^d$. Then
 
 $$ \operatorname{Var}(f(U) - g(U)) \le \operatorname{Var}(f(U) - g(U')) = \operatorname{Var} f(U) + \operatorname{Var} g(U) . $$
 :::

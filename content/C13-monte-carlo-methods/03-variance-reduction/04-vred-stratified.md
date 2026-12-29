@@ -5,7 +5,7 @@ title: Stratification
 A crude sample may put too many points in one part of the space and too few in another. Stratification removes this chance. We cut the space into pieces of known probability, sample each piece on its own, and weight the pieces by their probabilities.
 
 ::: definition def:vred-stratified-estimator (Stratified estimator) {lean="none: a definition of this chapter with no counterpart in Mathlib"}
-Let $A_1, \dots, A_K$ be disjoint measurable sets that cover the space, with known $p_k = \pi(A_k) > 0$. They are the *strata*. Let $\pi_k = \pi(\cdot \mid A_k)$ be the law $\pi$ restricted to $A_k$ and divided by $p_k$. Choose integers $n_k \ge 1$ with $\sum_k n_k = n$, and let all $X_{k,i}$, $1 \le i \le n_k$, be independent with $X_{k,i} \sim \pi_k$. The **stratified estimator** is
+Let $A_1, \dots, A_K$ be disjoint measurable sets that cover the space, with known $p_k = \pi(A_k) > 0$. They are the *strata*. Let $f \in L^2(\pi)$, and let $\pi_k = \pi(\cdot \mid A_k)$ be the law $\pi$ restricted to $A_k$ and divided by $p_k$. Choose integers $n_k \ge 1$ with $\sum_k n_k = n$, and let all $X_{k,i}$, $1 \le i \le n_k$, be independent with $X_{k,i} \sim \pi_k$. The **stratified estimator** is
 
 $$ \hat{\theta}_{\mathrm{str}} = \sum_{k=1}^{K} p_k \, \frac{1}{n_k} \sum_{i=1}^{n_k} f(X_{k,i}) . $$
 
@@ -56,7 +56,7 @@ The allocation of the proposition is the **Neyman allocation**. Its variance is 
 
 $$ \frac{1}{n} \sum_k p_k \sigma_k^2 - \frac{1}{n} \Big( \sum_k p_k \sigma_k \Big)^2 = \frac{1}{n} \sum_k p_k (\sigma_k - \bar{\sigma})^2 \ge 0 , \qquad \bar{\sigma} = \sum_k p_k \sigma_k . $$
 
-So proportional allocation removes the variance between the strata, and Neyman allocation also removes the spread of the $\sigma_k$. If some $\sigma_k = 0$, the proposition with $n_k > 0$ has no minimum, but the infimum is still $(\sum_k p_k \sigma_k)^2/n$. In practice a stratum with $\sigma_k = 0$ gets one point, so that the estimator stays unbiased.
+So proportional allocation removes the variance between the strata, and Neyman allocation also removes the spread of the $\sigma_k$. If some, but not all, $\sigma_k = 0$, the proposition with $n_k > 0$ has no minimum, but the infimum is still $(\sum_k p_k \sigma_k)^2/n$. In practice a stratum with $\sigma_k = 0$ gets one point, so that the estimator stays unbiased.
 
 ## Two examples
 
