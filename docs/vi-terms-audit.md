@@ -7315,7 +7315,7 @@ Terms that the plan homes, by chapter.
 | 6 | descent sequence; descent path; first exit time; penalty method | dãy sinh bởi phương pháp giảm; đường giảm; thời điểm thoát đầu tiên; phương pháp phạt |
 | 6 | base point (of a normal cone or subgradient); horizontal normal; cusp | điểm cơ sở; pháp tuyến nằm ngang; điểm lùi |
 | 7 | strict complementarity; Hoffman's error bound; bit size of a linear program | tính bù chặt; chặn sai số Hoffman; độ dài bit của quy hoạch tuyến tính |
-| 7 | Hirsch conjecture; spindle; smoothed analysis | giả thuyết Hirsch; đa diện hình thoi; phân tích trơn hóa |
+| 7 | Hirsch conjecture; spindle; smoothed analysis | giả thuyết Hirsch; đa diện con thoi; phân tích trơn hóa |
 | 8 | conic program; Lorentz cone; exponential cone; power cone | quy hoạch nón; nón Lorentz; nón mũ; nón lũy thừa |
 | 8 | conic representation; spectrahedron; spectrahedral shadow; linear matrix inequality | biểu diễn nón; phổ diện; bóng của phổ diện; bất đẳng thức ma trận tuyến tính |
 | 8 | S-lemma; robust linear program; symmetric cone; Euclidean Jordan algebra | S-bổ đề; quy hoạch tuyến tính bền vững; nón đối xứng; đại số Jordan Euclid |

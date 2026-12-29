@@ -1,0 +1,12 @@
+key: bentalnemirovski2001a
+type: article
+authors: [Aharon Ben-Tal, Arkadi Nemirovski]
+title: "On Polyhedral Approximations of the Second-Order Cone"
+journal: Mathematics of Operations Research
+volume: 26
+number: 2
+year: 2001
+pages: 193-205
+doi: 10.1287/moor.26.2.193.10561
+open: false
+note: "Builds a polyhedral approximation of the Lorentz cone of accuracy epsilon with O(n log(1/epsilon)) inequalities and extra variables. Title, journal and pages verified through Crossref; the paper was not opened, and the construction in the text follows the opened notes bentalnemirovski2023."

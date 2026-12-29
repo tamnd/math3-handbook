@@ -1,0 +1,11 @@
+key: openai2026diameter
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Superpolynomial graph diameter of simple polytopes
+series: Preprint of November 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf
+open: true
+note: Claims bounded simple polytopes with rational data whose graph diameter grows faster than each power of the number of facets. Not refereed.
