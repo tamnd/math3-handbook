@@ -9,3 +9,4 @@ lean_lib: F10
 chapters:
   - 01-presheaf-categories
   - 02-topologies-sites
+  - 03-sheaves-sites

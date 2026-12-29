@@ -9250,3 +9250,87 @@
     vi: site Zariski
   home: F10/02-topologies-sites/08-gtop-zariski
   prerequisites: [grothendieck-topology, commutative-ring, ring-localization]
+- id: plus-construction
+  term:
+    en: plus construction
+    vi: phép dựng cộng
+  forms:
+    en: [plus constructions]
+    vi: [các phép dựng cộng]
+  home: F10/03-sheaves-sites/02-shfs-plus
+  prerequisites: [matching-family, covering-sieve, filtered-colimit]
+  mathlib: CategoryTheory.GrothendieckTopology.plusObj
+- id: associated-sheaf-on-site
+  term:
+    en: associated sheaf on a site
+    vi: bó liên kết trên site
+  forms:
+    en: [associated sheaf, associated sheaves, associated sheaf functor]
+    vi: [bó liên kết, các bó liên kết, hàm tử bó liên kết]
+  home: F10/03-sheaves-sites/03-shfs-sheafification
+  prerequisites: [plus-construction, sheafification, reflective-subcategory]
+  mathlib: CategoryTheory.presheafToSheaf
+- id: locally-surjective-map
+  term:
+    en: locally surjective map
+    vi: ánh xạ toàn ánh địa phương
+  forms:
+    en: [locally surjective, locally surjective maps, locally injective, locally injective map]
+    vi: [toàn ánh địa phương, các ánh xạ toàn ánh địa phương, đơn ánh địa phương]
+  home: F10/03-sheaves-sites/03-shfs-sheafification
+  prerequisites: [covering-sieve, presheaf]
+  mathlib: CategoryTheory.Presheaf.IsLocallySurjective
+- id: closed-sieve
+  term:
+    en: closed sieve
+    vi: sàng đóng
+  forms:
+    en: [closed sieves, closure of a sieve]
+    vi: [các sàng đóng, bao đóng của một sàng]
+  home: F10/03-sheaves-sites/06-shfs-classifier
+  prerequisites: [sieve, grothendieck-topology]
+  mathlib: CategoryTheory.GrothendieckTopology.IsClosed
+- id: subsheaf
+  term:
+    en: subsheaf
+    vi: bó con
+  forms:
+    en: [subsheaves]
+    vi: [các bó con]
+  home: F10/03-sheaves-sites/07-shfs-subsheaves
+  prerequisites: [subpresheaf, closed-sieve, heyting-algebra]
+- id: comparison-lemma
+  term:
+    en: comparison lemma
+    vi: bổ đề so sánh
+  home: F10/03-sheaves-sites/08-shfs-comparison
+  prerequisites: [dense-subsite, equivalence-of-categories]
+  mathlib: CategoryTheory.Functor.IsDenseSubsite.sheafEquiv
+- id: dense-subsite
+  term:
+    en: dense subsite
+    vi: site con trù mật
+  forms:
+    en: [dense subsites, dense full subcategory]
+    vi: [các site con trù mật, phạm trù con đầy trù mật]
+  home: F10/03-sheaves-sites/08-shfs-comparison
+  prerequisites: [site, full-subcategory, covering-sieve]
+  mathlib: CategoryTheory.Functor.IsDenseSubsite
+- id: grothendieck-topos
+  term:
+    en: Grothendieck topos
+    vi: topos Grothendieck
+  forms:
+    en: [Grothendieck toposes]
+    vi: [các topos Grothendieck]
+  home: F10/03-sheaves-sites/08-shfs-comparison
+  prerequisites: [site, sheaf, equivalence-of-categories]
+- id: continuous-group-set
+  term:
+    en: continuous $G$-set
+    vi: $G$-tập liên tục
+  forms:
+    en: [continuous $G$-sets, continuous G-set, continuous action]
+    vi: [các G-tập liên tục, tác động liên tục]
+  home: F10/03-sheaves-sites/09-shfs-continuous-actions
+  prerequisites: [topological-group, group-action, stabilizer]

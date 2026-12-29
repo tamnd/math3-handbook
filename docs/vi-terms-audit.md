@@ -7457,6 +7457,18 @@ Words that need a choice:
 | coverage (in the notes); method of descent; universes (of Grothendieck) | hệ phủ (coverage), no firm source; phương pháp hạ xuống; các vũ trụ Grothendieck, against vũ trụ kiểu of type theory |
 | the "not not" topology | tôpô phủ định kép, tôpô của “không không” |
 | preprint; seminar | bản tiền ấn phẩm; xêmina |
+| locally bounded; locally equal; local family; hypercovering | bị chặn địa phương; bằng nhau địa phương; họ địa phương; siêu phủ (hypercovering), no firm source |
+| unit (of the plus construction and of sheafification); comparison map | đơn vị, as the unit of an adjunction in F6; ánh xạ so sánh |
+| locally bijective; local isomorphism; image sieve | song ánh địa phương; đẳng cấu địa phương, after đơn ánh and toàn ánh địa phương; sàng ảnh |
+| exchange law (of finite limits and filtered colimits) | luật giao hoán, from "giao hoán với" for "commute with" |
+| continuous logarithm; principal logarithm | lôgarit liên tục; lôgarit chính, as in F6 Chapter 12 |
+| union of subsheaves at each stage; join of subsheaves | hợp theo từng giai đoạn; hợp, as in Chapter 1 for join |
+| induced topology; universal image | tôpô cảm sinh; ảnh phổ dụng |
+| site of orbits; fixed point; representative (of an orbit) | site các quỹ đạo; điểm bất động; đại diện |
+| separable closure; étale site | bao đóng tách được; site étale, as in the notes of Chapter 2 |
+| basic open set; common refinement; open and closed | tập mở cơ sở; phủ chung mịn hơn cả hai; vừa mở vừa đóng |
+| pattern of equalities; chain of generating steps | mẫu đẳng thức; xích các bước sinh |
+| the sieve on which two elements agree | sàng mà trên đó chúng trùng nhau, a phrase and no term |
 
 The concepts that F10 homes, by chapter:
 
