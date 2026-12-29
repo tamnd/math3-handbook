@@ -155,7 +155,7 @@ For an empty case, take $A := B := S^1$ with $n = m = 0$, the family $P := W_{\m
 :::
 
 ::: solution exr:freu-stable-table
-The test `TestRanges` prints the ends $0, 2, 4, 6, 8, 10, 12$ for $n = 1, \dots, 7$. The places $(n, k)$ with $1 \le k \le 2n - 2$, $k \le 7$ and $n \le 5$ are $2$ for $n = 2$, $4$ for $n = 3$, $6$ for $n = 4$, and $7$ for $n = 5$, where $k = 8$ is cut off. There is none for $n = 1$. So there are $19$ places, and the test `TestStableRange` finds that the two groups agree at each of them. The test `TestChanges` lists the places where a stripe changes, and each of them has $k \ge 2n - 1$. All tests pass on our test machine.
+The test `TestRanges` prints the ends $0, 2, 4, 6, 8, 10, 12$ for $n = 1, \dots, 7$. The places $(n, k)$ with $1 \le k \le 2n - 2$, $k \le 7$ and $n \le 5$ are $2$ for $n = 2$, $4$ for $n = 3$, $6$ for $n = 4$, and $7$ for $n = 5$, where $k = 8$ is cut off. There is none for $n = 1$. So there are $19$ places, and the test `TestStablePlaces` finds that the two groups agree at each of them. The test `TestChanges` lists the places where a stripe changes, and each of them has $k \ge 2n - 1$. All tests pass on our test machine.
 
 ```go file=examples/F11/stable/stable.go region=agree
 ```
