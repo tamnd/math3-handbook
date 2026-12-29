@@ -117,8 +117,6 @@ Let $A = K_1 \cup \dots \cup K_m$. The sections $K_i \cap E_t$ are convex bodies
 
 For a polytope $P$ of dimension $n \ge 1$, the boundary $\partial P$ is the union of the facets, so $\partial P \in \mathcal{U}^n$, and $\chi(\partial P) = 1 - (-1)^n$. For $n = 1$, $\partial P$ is two points. For $n \ge 2$, choose the coordinates so that $x_n$ takes the values $[a, b]$ on $P$. For $a < t < b$ the plane $E_t$ meets the interior of $P$, so $\partial P \cap E_t$ is the boundary of $P \cap E_t$ in $E_t$, and $f(t) = 1 - (-1)^{n-1}$ by induction. At $t = a$ and $t = b$ the section is a face, with $f = 1$. So @eq:vltn-sweep gives $\chi(\partial P) = (1 - (1 - (-1)^{n-1})) + 1 = 1 - (-1)^n$.
 
-This gives a second proof of Euler's relation @thm:fltc-euler. The relative interiors of the faces of $P$ cut $P$ into disjoint parts by @prop:pltp-faces, so $\mathbf{1}_P = \sum_F \mathbf{1}_{\operatorname{relint} F}$. Extend $\chi$ to the linear map $\varphi$ of the proof of @thm:vltn-groemer. A face of dimension $k$ has $\varphi(\mathbf{1}_{\operatorname{relint} F}) = \chi(F) - \chi(\partial F) = (-1)^k$, with $\partial F$ taken in the affine hull of $F$. So $1 = \chi(P) = \sum_{k=0}^n (-1)^k f_k$, where $f_k$ is the number of faces of dimension $k$ and $f_n = 1$.
-
 ::: check chk:vltn-valuations
 
 1. Find $\chi$ of the union of the four edges of a square, with @eq:vltn-nerve.

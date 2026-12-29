@@ -18,7 +18,7 @@ Let $r$ be the diagonal matrix with entries $-1, 1, \dots, 1$. Then $r\,SO(n) = 
 Let $h = (\sigma, s)$ and let $F \ge 0$ be a Borel function on $G_n$. Then $hg = (\sigma\rho, \sigma t + s)$, $gh = (\rho\sigma, \rho s + t)$ and $g^{-1} = (\rho^{-1}, -\rho^{-1} t)$. Lebesgue measure does not change under orthogonal maps and translations. So for fixed $\rho$ the inner integral $\int F \, dt$ does not change when we replace $t$ by $\sigma t + s$, $\rho s + t$ or $-\rho^{-1}t$. Then the invariance of $\nu_+$ and @thm:fub-tonelli give $\int F(hg)\, dg = \int F(gh)\, dg = \int F(g^{-1})\, dg = \int F(g)\, dg$.
 :::
 
-Thus $\nu_+$ is the Haar measure of $SO(n)$ with mass $1$. For $n = 1$ it is the unit mass at the identity. Let $n \ge 2$, let $u$ be a unit vector, and let $r$ be the reflection in a hyperplane that contains $u$. Then $SO(n)r = O(n) \setminus SO(n)$ and $\rho r u = \rho u$, so right invariance shows that $\nu_+$ and $\nu$ have the same image under $g \mapsto gu$. This image is invariant under $O(n)$, so it is $\sigma/(n\kappa_n)$ by @lem:mixv-invariant-measure. For $n = 2$ the map $\rho \mapsto \rho e_1$ is one to one onto the circle, so $\nu_+$ is the image of $d\theta/(2\pi)$ on $[0, 2\pi)$ under $\theta \mapsto$ the rotation by $\theta$.
+Thus $\nu_+$ is the Haar measure of $SO(n)$ with mass $1$. For $n = 1$ it is the unit mass at the identity.
 
 ::: lemma lem:vltn-sections (Random sections) {lean="none: Mathlib has no convex bodies of this kind"}
 Let $K, L, M \in \mathcal{K}^n$ and $0 \le j \le n$, and put $f(g) = V_j(K \cap gL)$, with $V_j(\varnothing) = 0$.
@@ -95,10 +95,6 @@ Put $D = K \cap \rho(E_0 + b)$. A point $\rho(x + b)$ with $x \in E_0$ lies in $
 :::
 
 For $j = 0$ and $q = n - 1$, the constant times $V_1$ is the mean width, by @eq:mixv-first-intrinsic: the measure of the hyperplanes that meet $K$ is $w(K)$. For $n = 2$ and $q = 1$, the measure of the lines that meet $K$ is $(2/\pi) V_1(K) = \operatorname{per}(K)/\pi$. Figure @fig:vltn-lines shows such lines.
-
-::: example ex:vltn-square-lines (Lines through a square)
-Let $K = [0,1]^2$. A line $\rho(E_0 + b)$ with $\rho$ the rotation by $\theta$ meets $K$ for $b$ in an interval of length $w_K(\rho e_2) = |\cos\theta| + |\sin\theta|$. So the measure of the lines that meet $K$ is $\frac{1}{2\pi} \int_0^{2\pi} (|\cos\theta| + |\sin\theta|) \, d\theta = 4/\pi$, which is the perimeter $4$ divided by $\pi$. For $j = 1$, @eq:vltn-crofton gives $\int V_1(K \cap E)\, d\mu_1(E) = c_{2,1,2} V_2(K) = 1$: the mean length of a chord, times the measure of the lines, is the area.
-:::
 
 ::: figure fig:vltn-lines {fig=g26-vltn-lines width=0.6}
 Random lines and a convex body. The measure of the lines that meet the body is its perimeter divided by $\pi$.

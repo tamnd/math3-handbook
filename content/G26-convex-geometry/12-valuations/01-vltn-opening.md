@@ -51,7 +51,7 @@ The steps of @thm:vltn-bolyai-gerwien. (a) A triangle cut through the midpoints 
 :::
 
 ::: example ex:vltn-rectangle-square (A rectangle becomes a square)
-Let $R = [0, 3] \times [0, 1]$, and let us cut it into a square of side $\sqrt{3}$. By Step 3 with $b = 3$, $h = 1$, $x = 0$ and $r = \sqrt{2}$, $R$ is scissors congruent to the parallelogram $P$ with the corners $(0, 0)$, $(3, 0)$, $(3 + \sqrt{2}, 1)$, $(\sqrt{2}, 1)$. Its side from $(0, 0)$ to $(\sqrt{2}, 1)$ has the length $\sqrt{3}$, and the height over this side is $3/\sqrt{3} = \sqrt{3}$. Along this side, the opposite side is shifted by $\langle (3, 0), (\sqrt{2}, 1) \rangle / \sqrt{3} = \sqrt{6} \approx 2.449$. So Step 3 applies with $b = h = \sqrt{3}$, in two steps with $r = \sqrt{6} - \sqrt{3}$ and $r = \sqrt{3}$. The program `cut` of `examples/G26/valuations` makes these three cuts and the common refinement of @lem:vltn-transitive. It finds that $R$ and the square have a common cut into $6$ pieces, and it checks that the areas add up to $3$.
+The rectangle $R = [0, 3] \times [0, 1]$ and the square of side $\sqrt{3}$ are scissors congruent. The program `cut` of `examples/G26/valuations` follows Steps 3 and 4 and forms the common refinement of @lem:vltn-transitive. It finds a common cut into $6$ pieces and checks that the areas add up to $3$.
 :::
 
 ## The question in space
