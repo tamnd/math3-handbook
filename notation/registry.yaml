@@ -2573,6 +2573,9 @@ symbols:
         concept: definable-set
       - scope: D15/02-balls-into-bins
         meaning: 'the exponent (1 + \delta)\ln(1 + \delta) - \delta of the Chernoff bound, as \varphi(\delta)'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the set of the join-irreducible elements below or equal to $x$'
+        concept: birkhoff-representation-theorem
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -2990,6 +2993,9 @@ symbols:
         meaning: 'the bound of a cheapest one-tree for the prices p of the vertices, as L(p)'
       - scope: C17/04-fenchel-rockafellar
         meaning: 'the Lagrangian of a problem with a cone constraint, as L(x, y) = f(x) + \langle G(x), y \rangle'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the lattice of the partitions in the box $a \times b$'
+        concept: integer-partition
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -6034,6 +6040,9 @@ symbols:
         meaning: 'the mean cost of a control u from the time t and the state x, as J(t, x; u)'
       - scope: F10
         meaning: 'the set of the covering sieves of an object c for a topology J, as J(c)'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the lattice of the down-sets of a finite poset $P$, ordered by inclusion'
+        concept: lattice-of-down-sets
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -6169,6 +6178,9 @@ symbols:
         meaning: 'the closed linear span of the images U^n f of a vector f under a unitary operator U, as Z(f)'
       - scope: G16
         meaning: 'the open cylinder of radius R over a disc in the plane of q_1 and p_1, as Z(R)'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the zeta polynomial: the number of multichains $x_1 \le \dots \le x_{m-1}$ in $P$'
+        concept: zeta-polynomial
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -6424,6 +6436,9 @@ symbols:
         meaning: the Gauss sum of a character chi modulo q, the sum of chi(n) e(n/q), as g(\chi)
       - scope: P6/10-stochastic-control
         meaning: 'the final cost of a control problem, as g(x)'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the numbers of elements of a down-set $D$ in the chains of a chain partition'
+        concept: chain-partition
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -7021,6 +7036,9 @@ symbols:
       - scope: A15/04-transfer
         meaning: 'the Schur multiplier of a perfect group G, as M(G)'
         concept: schur-multiplier
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the partner of a proposer $p$ or of a receiver $r$ in a matching $M$'
+        concept: stable-matching
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -8481,6 +8499,9 @@ symbols:
         meaning: 'the set of the elements strictly below x in a poset, as D(x)'
       - scope: G26/06-mixed-volumes
         meaning: 'the mixed discriminant of k linear maps, as D(A_1, ..., A_k)'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the Dedekind number, the number of down-sets of $B_n$'
+        concept: lattice-of-down-sets
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -11894,6 +11915,9 @@ symbols:
         meaning: 'the Mellin transform of f, the integral of f(x) x^{s - 1} over (0, \infty)'
       - scope: F10/01-presheaf-categories
         meaning: 'the pullback along f: of a sieve along an arrow, as f^* S, or of a presheaf along a functor, as f^* P'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the map $D \mapsto f^{-1}(D)$ from $J(Q)$ to $J(P)$ for an order-preserving map $f : P \to Q$'
+        concept: lattice-homomorphism
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -14133,6 +14157,9 @@ symbols:
     local:
       - scope: D13/04-distributive-modular-lattices
         meaning: 'the set of the join-irreducible elements of a lattice L, as \operatorname{Irr}(L)'
+        concept: join-irreducible-element
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the poset of the join-irreducible elements of a lattice $L$'
         concept: join-irreducible-element
   - latex: '\chi_{\mathrm{reg}}'
     meaning: the character of the regular representation, |G| at 1 and 0 elsewhere
@@ -20050,6 +20077,9 @@ symbols:
         concept: isogonal-conjugate
       - scope: D13/03-order-dimension
         meaning: 'the dual of a poset P, with each relation reversed'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the dual of a poset $P$, with the order reversed'
+        concept: partial-order
   - latex: 'P_\theta^T'
     meaning: 'the law of the statistic T under P_\theta'
     volume: P7
@@ -22947,4 +22977,9 @@ symbols:
   - latex: 'U_z'
     meaning: 'the elements of an antichain A strictly above an element z outside A, as U_z'
     concept: antichain
+    volume: D13
+  # D13 Posets, Lattices and Matroids, Chapter 5
+  - latex: '{\uparrow} .'
+    meaning: 'the set of the elements $y \ge x$ of a poset, as ${\uparrow} x$'
+    concept: partial-order
     volume: D13

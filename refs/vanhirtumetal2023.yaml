@@ -1,0 +1,9 @@
+key: vanhirtumetal2023
+type: preprint
+authors: [Lennart Van Hirtum, Patrick De Causmaecker, Jens Goemaere, Tobias Kenter, Heinrich Riebler, Michael Lass, Christian Plessl]
+last_names: [Van Hirtum, De Causmaecker, Goemaere, Kenter, Riebler, Lass, Plessl]
+title: A computation of D(9) using FPGA Supercomputing
+year: 2023
+arxiv: "2304.03039"
+open: true
+note: Version 3 of 18 April 2023. Claims the value of the ninth Dedekind number, and its Table 1 lists who found D(0) to D(8) and when. Section 8 notes a preprint of Christian Jäkel of 4 April 2023 with the same value.

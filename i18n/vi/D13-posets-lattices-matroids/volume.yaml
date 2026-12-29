@@ -10,7 +10,8 @@ chapters:
   - 02-linear-extensions
   - 03-order-dimension
   - 04-distributive-modular-lattices
+  - 05-birkhoff-representation
 source: content/D13-posets-lattices-matroids/volume.yaml
-source_hash: "fe662a57"
+source_hash: "aaeb2df9"
 translator: agent
 reviewed_by: ""
