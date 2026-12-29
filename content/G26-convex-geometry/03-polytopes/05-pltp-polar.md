@@ -8,7 +8,7 @@ The square $[-1, 1]^2$ has the rows $\pm x_1 \le 1$ and $\pm x_2 \le 1$. A vecto
 
 If $P$ is a polytope with $0 \in \operatorname{int} P$, we call $P^\circ$ the **polar polytope** of $P$. The name is justified by part 1 of the next theorem.
 
-::: theorem thm:pltp-polar (Polar of a polytope) {lean="none: Mathlib has no polar of a set in a Euclidean space"}
+::: theorem thm:pltp-polar (Polar of a polytope) {lean="none: Mathlib has LinearMap.polar with the absolute value of the pairing, and not this one-sided polar"}
 Let $P \subseteq \mathbb{R}^n$ be a polytope with $0 \in \operatorname{int} P$.
 
 1. If $P = \operatorname{conv}\{v_1, \dots, v_k\}$, then $P^\circ = \{ y : \langle v_j, y \rangle \le 1, \ j = 1, \dots, k \}$. This is a polytope with $0 \in \operatorname{int} P^\circ$.
@@ -35,7 +35,7 @@ For a face $G$ of $P^\circ$ we define $\widehat{G} \subseteq P^{\circ\circ} = P$
 (a) The octagon $P$ with the vertex $v = (1, 1/2)$ and the edge $F$ on the line $x_1 = 1$. (b) The polar $P^\circ = \operatorname{conv}\{(\pm 1, 0), (0, \pm 1), (\pm 2/3, \pm 2/3)\}$. The edge $\widehat{\{v\}}$, marked $\widehat{v}$, from $(1, 0)$ to $(2/3, 2/3)$ belongs to $v$, and the vertex $\widehat{F} = (1, 0)$ belongs to $F$.
 :::
 
-::: proposition prop:pltp-polar-faces (Faces of the polar) {lean="none: Mathlib has no polar of a set in a Euclidean space"}
+::: proposition prop:pltp-polar-faces (Faces of the polar) {lean="none: Mathlib has LinearMap.polar with the absolute value of the pairing, and not this one-sided polar"}
 Let $P \subseteq \mathbb{R}^n$ be a polytope with $0 \in \operatorname{int} P$. The map $F \mapsto \widehat{F}$ is a bijection from the faces of $P$ onto the faces of $P^\circ$, with the inverse $G \mapsto \widehat{G}$. It reverses inclusion, and $\dim \widehat{F} = n - 1 - \dim F$. In particular $\widehat{\varnothing} = P^\circ$ and $\widehat{P} = \varnothing$.
 :::
 

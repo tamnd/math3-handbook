@@ -1,7 +1,7 @@
 ---
 title: "Phép khử"
 source: content/G26-convex-geometry/03-polytopes/02-pltp-elimination.md
-source_hash: "311c3955"
+source_hash: "99cd73ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một H-tập đa diện là tập đóng và lồi, vì mỗi nửa không gian
 
 **Phép khử Fourier-Motzkin** loại một biến $t$ khỏi một hệ bất đẳng thức tuyến tính. Viết mỗi hàng dưới dạng $\langle a_i, x \rangle + c_i t \le b_i$, trong đó $x \in \mathbb{R}^n$ và $t \in \mathbb{R}$. Hàng này cho một cận trên của $t$ nếu $c_i > 0$ và một cận dưới nếu $c_i < 0$. Nếu $c_i = 0$, hàng này không chứa $t$.
 
-::: theorem thm:pltp-fourier-motzkin (Phép khử Fourier-Motzkin) {lean="none: Mathlib không có phép khử Fourier-Motzkin"}
+::: theorem thm:pltp-fourier-motzkin (Phép khử Fourier-Motzkin) {lean="none: Mathlib chỉ có phép khử Fourier-Motzkin bên trong tactic linarith, không có dưới dạng định lý"}
 Cho $P \subseteq \mathbb{R}^n \times \mathbb{R}$ là tập nghiệm của các hàng $\langle a_i, x \rangle + c_i t \le b_i$, $i = 1, \dots, m$. Gọi $I_+$, $I_-$ và $I_0$ lần lượt là tập các chỉ số $i$ có $c_i > 0$, $c_i < 0$ và $c_i = 0$, và gọi $p$, $q$ và $r$ là số phần tử của chúng. Khi đó hình chiếu $\{ x : (x, t) \in P \text{ với ít nhất một } t \}$ là tập nghiệm của các hàng
 $$ \langle a_k, x \rangle \le b_k \ (k \in I_0) , \qquad \langle |c_j| a_i + c_i a_j , x \rangle \le |c_j| b_i + c_i b_j \ (i \in I_+, \ j \in I_-) . $$
 Đó là $pq + r$ hàng. Nếu $p = 0$ hoặc $q = 0$, chỉ còn lại $r$ hàng với $k \in I_0$. Mỗi hàng mới là tổng của $|c_j|$ lần hàng $i$ và $c_i$ lần hàng $j$. Vậy nó là một tổ hợp của các hàng cũ với các hệ số $\ge 0$, trong đó $t$ bị triệt tiêu.
@@ -46,7 +46,7 @@ Miền $P$ của các hàng $t \ge 0$, $t \ge x - 1$, $t \le 3 - x$ và $t \le 1
 
 ## Ảnh tuyến tính
 
-::: corollary cor:pltp-image (Ảnh của các H-tập đa diện) {lean="none: Mathlib không có phép khử Fourier-Motzkin"}
+::: corollary cor:pltp-image (Ảnh của các H-tập đa diện) {lean="none: Mathlib chỉ có phép khử Fourier-Motzkin bên trong tactic linarith, không có dưới dạng định lý"}
 Cho $Q = \{ x \in \mathbb{R}^n : Ax \le b \}$ và cho $M$ là một ma trận thực cỡ $k \times n$. Khi đó $MQ = \{ Mx : x \in Q \}$ là một H-tập đa diện trong $\mathbb{R}^k$.
 :::
 

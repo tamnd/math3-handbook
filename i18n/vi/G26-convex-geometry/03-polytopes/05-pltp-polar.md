@@ -1,7 +1,7 @@
 ---
 title: "Phép lấy cực"
 source: content/G26-convex-geometry/03-polytopes/05-pltp-polar.md
-source_hash: "19a232f1"
+source_hash: "86a8be96"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hình vuông $[-1, 1]^2$ có các hàng $\pm x_1 \le 1$ và $\pm x_2 \le 1$. M�
 
 Nếu $P$ là một đa diện lồi với $0 \in \operatorname{int} P$, ta gọi $P^\circ$ là **đa diện cực** của $P$. Phần 1 của định lý tiếp theo cho thấy tên gọi này hợp lý.
 
-::: theorem thm:pltp-polar (Tập cực của một đa diện lồi) {lean="none: Mathlib không có tập cực của một tập trong không gian Euclid"}
+::: theorem thm:pltp-polar (Tập cực của một đa diện lồi) {lean="none: Mathlib có LinearMap.polar với giá trị tuyệt đối của phép ghép cặp, không có tập cực một phía này"}
 Cho $P \subseteq \mathbb{R}^n$ là một đa diện lồi với $0 \in \operatorname{int} P$.
 
 1. Nếu $P = \operatorname{conv}\{v_1, \dots, v_k\}$, thì $P^\circ = \{ y : \langle v_j, y \rangle \le 1, \ j = 1, \dots, k \}$. Đây là một đa diện lồi và $0 \in \operatorname{int} P^\circ$.
@@ -39,7 +39,7 @@ Với một mặt $G$ của $P^\circ$, ta định nghĩa $\widehat{G} \subseteq 
 (a) Hình bát giác $P$ với đỉnh $v = (1, 1/2)$ và cạnh $F$ nằm trên đường thẳng $x_1 = 1$. (b) Đa diện cực $P^\circ = \operatorname{conv}\{(\pm 1, 0), (0, \pm 1), (\pm 2/3, \pm 2/3)\}$. Cạnh $\widehat{\{v\}}$, có nhãn $\widehat{v}$, từ $(1, 0)$ đến $(2/3, 2/3)$ ứng với $v$, và đỉnh $\widehat{F} = (1, 0)$ ứng với $F$.
 :::
 
-::: proposition prop:pltp-polar-faces (Các mặt của đa diện cực) {lean="none: Mathlib không có tập cực của một tập trong không gian Euclid"}
+::: proposition prop:pltp-polar-faces (Các mặt của đa diện cực) {lean="none: Mathlib có LinearMap.polar với giá trị tuyệt đối của phép ghép cặp, không có tập cực một phía này"}
 Cho $P \subseteq \mathbb{R}^n$ là một đa diện lồi với $0 \in \operatorname{int} P$. Ánh xạ $F \mapsto \widehat{F}$ là một song ánh từ tập các mặt của $P$ lên tập các mặt của $P^\circ$, có ánh xạ ngược là $G \mapsto \widehat{G}$. Nó đảo ngược quan hệ bao hàm, và $\dim \widehat{F} = n - 1 - \dim F$. Nói riêng, $\widehat{\varnothing} = P^\circ$ và $\widehat{P} = \varnothing$.
 :::
 

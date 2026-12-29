@@ -20,7 +20,7 @@ An H-polyhedron is closed and convex, since each half-space is. A V-polytope is 
 
 **Fourier-Motzkin elimination** removes one variable $t$ from a system of linear inequalities. Write each row as $\langle a_i, x \rangle + c_i t \le b_i$ with $x \in \mathbb{R}^n$ and $t \in \mathbb{R}$. The row gives an upper bound for $t$ if $c_i > 0$ and a lower bound if $c_i < 0$. If $c_i = 0$ the row does not contain $t$.
 
-::: theorem thm:pltp-fourier-motzkin (Fourier-Motzkin elimination) {lean="none: Mathlib does not have Fourier-Motzkin elimination"}
+::: theorem thm:pltp-fourier-motzkin (Fourier-Motzkin elimination) {lean="none: Mathlib has Fourier-Motzkin elimination only inside the tactic linarith, not as a theorem"}
 Let $P \subseteq \mathbb{R}^n \times \mathbb{R}$ be the set of solutions of the rows $\langle a_i, x \rangle + c_i t \le b_i$, $i = 1, \dots, m$. Let $I_+$, $I_-$ and $I_0$ be the sets of $i$ with $c_i > 0$, $c_i < 0$ and $c_i = 0$, with $p$, $q$ and $r$ elements. Then the projection $\{ x : (x, t) \in P \text{ for some } t \}$ is the set of solutions of the rows
 $$ \langle a_k, x \rangle \le b_k \ (k \in I_0) , \qquad \langle |c_j| a_i + c_i a_j , x \rangle \le |c_j| b_i + c_i b_j \ (i \in I_+, \ j \in I_-) . $$
 These are $pq + r$ rows. If $p = 0$ or $q = 0$, only the $r$ rows with $k \in I_0$ remain. Each new row is the sum of $|c_j|$ times row $i$ and $c_i$ times row $j$, so it is a combination of the old rows with coefficients $\ge 0$ in which $t$ cancels.
@@ -42,7 +42,7 @@ The theorem has a cost. With $p = q = m/2$ and $r = 0$ one step turns $m$ rows i
 
 ## Linear images
 
-::: corollary cor:pltp-image (Images of H-polyhedra) {lean="none: Mathlib does not have Fourier-Motzkin elimination"}
+::: corollary cor:pltp-image (Images of H-polyhedra) {lean="none: Mathlib has Fourier-Motzkin elimination only inside the tactic linarith, not as a theorem"}
 Let $Q = \{ x \in \mathbb{R}^n : Ax \le b \}$ and let $M$ be a real $k \times n$ matrix. Then $MQ = \{ Mx : x \in Q \}$ is an H-polyhedron in $\mathbb{R}^k$.
 :::
 

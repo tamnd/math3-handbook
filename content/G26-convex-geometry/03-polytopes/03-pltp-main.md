@@ -6,7 +6,7 @@ title: The Minkowski-Weyl theorem
 
 A convex cone is a nonempty set $C$ with $\lambda x + \mu y \in C$ for all $x, y \in C$ and $\lambda, \mu \ge 0$. For a finite set $W$ the cone $\operatorname{pos} W$ of all combinations of points of $W$ with coefficients $\ge 0$ is such a cone, with $\operatorname{pos} \emptyset = \{0\}$ (@cor:cvxh-caratheodory-cone). We call a cone of this form *finitely generated*.
 
-::: definition def:pltp-polyhedral-cone (Polyhedral cone and polar) {lean="none: Mathlib has the dual of a finite set as PointedCone.DualFG and no polar of a set"}
+::: definition def:pltp-polyhedral-cone (Polyhedral cone and polar) {lean="none: Mathlib has the dual of a finite set as PointedCone.DualFG, and LinearMap.polar uses the absolute value of the pairing"}
 A **polyhedral cone** is a set $\{ x \in \mathbb{R}^n : \langle a_i, x \rangle \le 0 \text{ for } i = 1, \dots, m \}$ with $m \ge 0$. The *polar* of a set $K \subseteq \mathbb{R}^n$ is
 $$ K^\circ = \{ y \in \mathbb{R}^n : \langle x, y \rangle \le 1 \text{ for all } x \in K \} . $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Định lý Minkowski-Weyl"
 source: content/G26-convex-geometry/03-polytopes/03-pltp-main.md
-source_hash: "70ea674b"
+source_hash: "c624b3e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một nón lồi là một tập khác rỗng $C$ sao cho $\lambda x + \mu y \in C$ với mọi $x, y \in C$ và $\lambda, \mu \ge 0$. Với một tập hữu hạn $W$, nón $\operatorname{pos} W$ gồm mọi tổ hợp của các điểm của $W$ với các hệ số $\ge 0$ là một nón như vậy, và $\operatorname{pos} \emptyset = \{0\}$ (@cor:cvxh-caratheodory-cone). Ta gọi một nón có dạng này là *hữu hạn sinh*.
 
-::: definition def:pltp-polyhedral-cone (Nón đa diện và tập cực) {lean="none: Mathlib có đối ngẫu của một tập hữu hạn dưới tên PointedCone.DualFG và không có tập cực của một tập"}
+::: definition def:pltp-polyhedral-cone (Nón đa diện và tập cực) {lean="none: Mathlib có đối ngẫu của một tập hữu hạn dưới tên PointedCone.DualFG, còn LinearMap.polar dùng giá trị tuyệt đối của phép ghép cặp"}
 Một **nón đa diện** là một tập $\{ x \in \mathbb{R}^n : \langle a_i, x \rangle \le 0 \text{ với } i = 1, \dots, m \}$, trong đó $m \ge 0$. *Tập cực* của một tập $K \subseteq \mathbb{R}^n$ là
 $$ K^\circ = \{ y \in \mathbb{R}^n : \langle x, y \rangle \le 1 \text{ với mọi } x \in K \} . $$
 :::
