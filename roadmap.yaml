@@ -2473,7 +2473,7 @@ volumes:
     budget: 400
     prerequisites: [C4, P3]
     msc: ["91A", "91B"]
-    status: planned
+    status: writing
   - code: C22
     title: Mathematical Finance
     slug: mathematical-finance

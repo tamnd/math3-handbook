@@ -483,7 +483,7 @@ level: graduate
 prereqs: [C4, P3]
 pages: 400
 msc: [91A, 91B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Game theory is the mathematics of decisions that depend on the decisions of others, and it underlies modern economics. This volume proves the existence theorems for equilibria, studies their computation, and treats cooperative games, social choice and general equilibrium.
