@@ -1,0 +1,7 @@
+# The labels of figs/D13/d13-mtd-flats.py in Vietnamese.
+'rank 0': 'hạng 0'
+'rank 1': 'hạng 1'
+'rank 2': 'hạng 2'
+'rank 3': 'hạng 3'
+alt:
+  d13-mtd-flats: "Mười lăm bản nhỏ của K4, mỗi bản vẽ thành một hình vuông với hai đường chéo, xếp thành bốn hàng. Trong mỗi bản, các cạnh của một phẳng được vẽ đậm, còn các cạnh khác mảnh và màu xám. Hàng dưới cùng: một bản không có cạnh đậm nào. Hàng thứ hai: sáu bản, mỗi bản có một cạnh đậm. Hàng thứ ba: bảy bản, bốn bản có một tam giác đậm và ba bản có hai cạnh đối nhau đậm (hai cạnh đối nhau của hình vuông, hoặc hai đường chéo). Hàng trên cùng: một bản có cả sáu cạnh đậm. Các đường mảnh nối mỗi bản với các bản ở hàng ngay trên mà phẳng của chúng chứa phẳng của nó: bản dưới cùng nối với cả sáu bản, mỗi bản của hàng thứ hai nối với ba bản, và mỗi bản của hàng thứ ba nối với bản trên cùng."

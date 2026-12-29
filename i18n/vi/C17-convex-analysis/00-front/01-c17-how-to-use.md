@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C17-convex-analysis/00-front/01-c17-how-to-use.md
-source_hash: "cf7c3598"
+source_hash: "7e914501"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bạn cần C4 cho cả bốn phần. Từ C4 bạn cần Chương 1 về tập 
 
 Bạn cần N7 cho Phần I và II. Một số mục của Phần III và IV, như Mục 8.2 và 11.5, dùng các mục của Phần I, nên chúng cũng cần N7. Chương 4 của N7 cho định lý Hahn-Banach cùng phép tách trong một không gian định chuẩn. Chương 7 cho các tôpô yếu, với bổ đề Mazur, định lý Banach-Alaoglu và định lý Krein-Milman. Từ N7 bạn còn cần Mục 2.1, 2.4 và 2.7 về không gian Hilbert, và Chương 6 về các không gian đối ngẫu của $L^p$. Mục 5.2 và 5.3 cho định lý Banach-Steinhaus và định lý ánh xạ mở. Mục 12.2 của N7 cho các không gian lồi địa phương, còn Mục 9.2 và 9.8 cho các toán tử compact và định lý điểm bất động mà Mục 5.6 của cuốn sách này cần.
 
-Một số định lý đến từ các cuốn sách làm nền tảng cho hai cuốn đó. Từ F3 bạn cần bổ đề Zorn ở Mục 7.3, và từ N1 cần bất đẳng thức Grönwall ở Mục 17.6. Từ N2 bạn cần tập compact và giá trị cực trị ở Mục 2.3 và 2.5, công thức Taylor ở Mục 6.4, và ánh xạ co ở Mục 8.2. Từ N3 bạn cần định lý Baire ở Mục 9.2, ánh xạ co ở Chương 8, và các định lý hàm ngược và hàm ẩn ở Mục 11.6 và 11.7. Từ N6 bạn cần các định lý hội tụ ở Chương 6, định lý Fubini ở Chương 7, và Mục 8.5 về các dãy con hội tụ hầu khắp nơi. Bạn còn cần phép đổi biến tuyến tính ở Mục 11.1 của N6 và biểu diễn Riesz của các phiếm hàm trên $C(K)$ ở Mục 12.4. Từ G1 bạn cần các không gian compact ở Chương 5 và định lý Tychonoff ở Chương 9. Từ A1 bạn cần quy tắc Cramer ở Mục 7.7, định lý phổ ở Mục 12.2 và phân tích Cholesky ở Mục 12.5. Từ A2 bạn cần căn bậc hai dương ở Mục 9.6 và định lý Courant-Fischer ở Mục 13.5. Văn bản nhắc lại mỗi định lý này ở chỗ dùng đến nó.
+Một số định lý đến từ các cuốn sách làm nền tảng cho hai cuốn đó. Từ F3 bạn cần bổ đề Zorn ở Mục 7.3. Từ N2 bạn cần tập compact và giá trị cực trị ở Mục 2.3 và 2.5, công thức Taylor ở Mục 6.4, và ánh xạ co ở Mục 8.2. Từ N3 bạn cần định lý Baire ở Mục 9.2, ánh xạ co ở Chương 8, và các định lý hàm ngược và hàm ẩn ở Mục 11.6 và 11.7. Từ N6 bạn cần các định lý hội tụ ở Chương 6, định lý Fubini ở Chương 7, và Mục 8.5 về các dãy con hội tụ hầu khắp nơi. Bạn còn cần phép đổi biến tuyến tính ở Mục 11.1 của N6 và biểu diễn Riesz của các phiếm hàm trên $C(K)$ ở Mục 12.4. Từ G1 bạn cần các không gian compact ở Chương 5 và định lý Tychonoff ở Chương 9. Từ A1 bạn cần quy tắc Cramer ở Mục 7.7, định lý phổ ở Mục 12.2 và phân tích Cholesky ở Mục 12.5. Từ A2 bạn cần căn bậc hai dương ở Mục 9.6 và định lý Courant-Fischer ở Mục 13.5. Văn bản nhắc lại mỗi định lý này ở chỗ dùng đến nó.
 
 Bạn không cần tất cả những điều này ngay từ đầu. Mục 11.2 đến 11.4 và 12.2 đến 12.4 dẫn đến cột mốc. Chúng dùng C4 và giải tích của N2 và N3, và không dùng định lý nào của N7. Chương 7 chỉ dùng C4, đại số tuyến tính, và từ N6 là phép đổi biến tuyến tính. Hãy làm bài kiểm tra @sec:c17-are-you-ready trước. Bài mất khoảng 60 phút. Mỗi đáp án nêu tên mục của một cuốn sách trước dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 

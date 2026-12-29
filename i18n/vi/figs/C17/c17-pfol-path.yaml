@@ -1,0 +1,3 @@
+# The labels of figs/C17/c17-pfol-path.py in Vietnamese.
+alt:
+  c17-pfol-path: "Một tứ giác có các đỉnh (0, 0), (3, 0), (3, 1) và (0, 2) trong mặt phẳng x_1, x_2. Các đường song song mảnh cắt ngang nó: các đường mức của 3 x_1 + 2 x_2. Một đường cong đậm bắt đầu tại tâm giải tích gần (0.83, 0.71), chạy sang phải và hơi đi lên, rồi uốn lên đi vào đỉnh (3, 1), nơi giá trị bằng 11. Ba chấm trên đường cong đánh dấu t = 0.3, 1 và 3."

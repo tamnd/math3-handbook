@@ -1,0 +1,3 @@
+# The labels of figs/G26/g26-isym-steiner.py in Vietnamese.
+alt:
+  g26-isym-steiner: "Ba hình vẽ. Bên trái: một tam giác vuông có các đỉnh tại gốc tọa độ, tại (2, 0) và tại (0, 1), được cắt bởi các dây cung thẳng đứng. Ở giữa: cũng các dây cung đó, mỗi dây được dời lên hoặc xuống sao cho trung điểm của nó nằm trên trục nằm ngang; các dây cung này cùng nhau lấp đầy một tam giác có các đỉnh (0, -1/2), (0, 1/2) và (2, 0). Bên phải: một hình thoi có các đỉnh (-1, 0), (1, 0), (0, -1/2) và (0, 1/2), được cắt bởi các dây cung nằm ngang có trung điểm nằm trên trục thẳng đứng."

@@ -1,0 +1,5 @@
+title: "Self-concordant barriers"
+budget: 32
+concepts: [local-norm, dikin-ellipsoid, self-concordant-barrier, barrier-parameter, analytic-centre, logarithmically-homogeneous-barrier, conjugate-barrier, universal-barrier, entropic-barrier]
+figures: [c17-scbr-ruler, c17-scbr-dikin, c17-scbr-newton, c17-scbr-centre, c17-scbr-corner, c17-scbr-moment]
+sources: [nesterov1994, nesterov2018, renegar2001, guler1996, gulertuncel1998, bubeckeldan2015, chewi2023, leeyue2021, nemirovski1996]

@@ -8547,6 +8547,136 @@
     vi: [các quy hoạch hyperbolic]
   home: C17/10-hyperbolic-polynomials/06-hpbl-barrier
   prerequisites: [hyperbolicity-cone, conic-program, self-concordant-function]
+- id: local-norm
+  term:
+    en: local norm
+    vi: chuẩn địa phương
+  forms:
+    en: [local norms]
+    vi: [các chuẩn địa phương]
+  home: C17/11-self-concordant-barriers/02-scbr-functions
+  prerequisites: [self-concordant-function, hessian-matrix]
+  mathlib: none
+- id: dikin-ellipsoid
+  term:
+    en: Dikin ellipsoid
+    vi: ellipsoid Dikin
+  forms:
+    en: [Dikin ellipsoids, Dikin ellipse, Dikin ellipses]
+    vi: [các ellipsoid Dikin, elip Dikin]
+  home: C17/11-self-concordant-barriers/02-scbr-functions
+  prerequisites: [local-norm]
+  mathlib: none
+- id: self-concordant-barrier
+  term:
+    en: self-concordant barrier
+    vi: hàm chắn tự tương hợp
+  forms:
+    en: [self-concordant barriers]
+    vi: [các hàm chắn tự tương hợp]
+  home: C17/11-self-concordant-barriers/04-scbr-parameter
+  prerequisites: [self-concordant-function, logarithmic-barrier, local-norm]
+  mathlib: none
+- id: barrier-parameter
+  term:
+    en: barrier parameter
+    vi: tham số của hàm chắn
+  forms:
+    en: [parameter of a barrier, parameter of the barrier]
+    vi: [tham số hàm chắn]
+  home: C17/11-self-concordant-barriers/04-scbr-parameter
+  prerequisites: [self-concordant-barrier]
+  mathlib: none
+- id: analytic-centre
+  term:
+    en: analytic centre
+    vi: tâm giải tích
+  forms:
+    en: [analytic center, analytic centres]
+    vi: [các tâm giải tích]
+  home: C17/11-self-concordant-barriers/04-scbr-parameter
+  prerequisites: [self-concordant-barrier]
+  mathlib: none
+- id: logarithmically-homogeneous-barrier
+  term:
+    en: logarithmically homogeneous barrier
+    vi: hàm chắn thuần nhất lôgarit
+  forms:
+    en: [logarithmically homogeneous barriers]
+    vi: [các hàm chắn thuần nhất lôgarit]
+  home: C17/11-self-concordant-barriers/05-scbr-cones
+  prerequisites: [self-concordant-barrier, convex-cone, dual-cone]
+  mathlib: none
+- id: conjugate-barrier
+  term:
+    en: conjugate barrier
+    vi: hàm chắn liên hợp
+  forms:
+    en: [conjugate barriers]
+    vi: [các hàm chắn liên hợp]
+  home: C17/11-self-concordant-barriers/05-scbr-cones
+  prerequisites: [logarithmically-homogeneous-barrier, convex-conjugate]
+  mathlib: none
+- id: universal-barrier
+  term:
+    en: universal barrier
+    vi: hàm chắn phổ dụng
+  forms:
+    en: [universal barriers]
+    vi: [các hàm chắn phổ dụng]
+  home: C17/11-self-concordant-barriers/07-scbr-entropic
+  prerequisites: [self-concordant-barrier, polar-set]
+  mathlib: none
+- id: entropic-barrier
+  term:
+    en: entropic barrier
+    vi: hàm chắn entropy
+  forms:
+    en: [entropic barriers]
+    vi: [các hàm chắn entropy]
+  home: C17/11-self-concordant-barriers/07-scbr-entropic
+  prerequisites: [conjugate-barrier, log-concave-function]
+  mathlib: none
+# C17 Convex Analysis, Chapter 12 Path-following interior point methods
+- id: conic-central-path
+  term:
+    en: central path of a conic program
+    vi: đường trung tâm của quy hoạch nón
+  forms:
+    en: [central paths of conic programs, primal-dual central path]
+    vi: [các đường trung tâm của quy hoạch nón]
+  home: C17/12-path-following/05-pfol-primal-dual
+  prerequisites: [central-path, conic-program, duality-gap]
+  mathlib: none
+- id: self-scaled-barrier
+  term:
+    en: self-scaled barrier
+    vi: hàm chắn tự co giãn
+  forms:
+    en: [self-scaled barriers]
+    vi: [các hàm chắn tự co giãn]
+  home: C17/12-path-following/06-pfol-scaling
+  prerequisites: [self-concordant-function, symmetric-cone]
+  mathlib: none
+- id: nesterov-todd-direction
+  term:
+    en: Nesterov-Todd direction
+    vi: hướng Nesterov-Todd
+  forms:
+    en: [Nesterov-Todd directions]
+    vi: [các hướng Nesterov-Todd]
+  home: C17/12-path-following/06-pfol-scaling
+  prerequisites: [self-scaled-barrier, primal-dual-interior-point-method, semidefinite-program]
+  mathlib: none
+- id: tropical-central-path
+  term:
+    en: tropical central path
+    vi: đường trung tâm nhiệt đới
+  forms:
+    en: [tropical central paths]
+    vi: [các đường trung tâm nhiệt đới]
+  home: C17/12-path-following/08-pfol-limits
+  prerequisites: [central-path, linear-program]
   mathlib: none
 - id: work-normalized-variance
   term:
