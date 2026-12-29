@@ -1,0 +1,16 @@
+code: G24
+title: Hình học Olympic
+description: >-
+  Một bài toán Olympic yêu cầu bạn chứng minh rằng ba điểm nằm trên một đường thẳng, hoặc bốn điểm nằm trên một đường tròn, trong một hình mà không định lý nào ở phổ thông cho câu trả lời. Cuốn sách này đưa cho bạn những công cụ giải được các bài toán như thế, từ biến đổi góc đến phép nghịch đảo, và dạy bạn chọn đúng công cụ cho hình đang ở trước mắt.
+slug: olympiad-geometry
+level: high
+grades: [10, 11, 12]
+budget: 350
+prerequisites: [S24]
+lean_lib: G24
+chapters:
+  - 01-directed-angles
+source: content/G24-olympiad-geometry/volume.yaml
+source_hash: "d320c873"
+translator: agent
+reviewed_by: ""
