@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-fkac-kac.py in Vietnamese.
+alt:
+  p6-fkac-kac: "Một đường cong đi xuống theo lambda từ 0 đến 10, từ 1 tại lambda = 0 xuống khoảng 0.30 tại lambda = 10. Năm chấm tại lambda = 0.5, 1, 2, 4 và 8, mỗi chấm có một thanh dọc ngắn, nằm cao hơn đường cong một chút; đường cong đi qua ngay dưới đầu dưới của mỗi thanh hoặc cắt thanh đó."
