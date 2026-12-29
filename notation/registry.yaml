@@ -2860,6 +2860,8 @@ symbols:
     concept: limit-of-sequence
     volume: N1
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the largest c with a \wedge c <= b in a Heyting algebra, as a \to b'
       - meaning: the connective of implication inside a formula
         scope: F2
   - latex: '\infty'
@@ -3942,6 +3944,8 @@ symbols:
     concept: graph-vertex
     volume: D1
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the set of the prime ideals of Z that contain an ideal I, as V(I)'
       - scope: F8/06-real-closed-fields
         meaning: 'the number of changes of sign in a Sturm chain at a point a, as V(a), and at the two ends of the line, as V(\pm\infty)'
         concept: sturm-theorem
@@ -6111,6 +6115,8 @@ symbols:
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the set of the join-irreducible elements of a finite lattice L, as J(L)'
       - scope: A14/02-modular-distributive-lattices
         meaning: 'the set of the join-irreducible elements of a lattice L, as J(L)'
       - scope: P7/07-empirical-processes
@@ -7434,6 +7440,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the clopen up-set of the points x of the cube 2^S with x(s) = 1, as e(s)'
       - scope: D9/02-influences
         meaning: 'the number of edges of the cube with both ends in the set A, as e(A)'
       - scope: D13/02-linear-extensions
@@ -10759,6 +10767,8 @@ symbols:
     concept: yoneda-embedding
     volume: F6
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the points of a poset below a point x or below some point of a set K, as \mathord{\downarrow} K'
       - scope: F9/04-forcing-posets
         meaning: the conditions below some element of D
   - latex: '\operatorname{el}(.)'
@@ -16402,6 +16412,8 @@ symbols:
         meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
       - scope: C6
         meaning: 'the z-transform of the signal x, as X(z)'
+      - scope: A14/04-priestley-duality
+        meaning: 'the dual space of a bounded distributive lattice L, its prime filters ordered by inclusion, as X(L)'
       - scope: T3/02-zeta-critical-strip
         meaning: the factor of the functional equation of zeta, with zeta(s) = X(s) zeta(1 - s)
       - scope: D14/07-counting-complexity
@@ -18630,6 +18642,8 @@ symbols:
     concept: hasse-invariant
     volume: T5
     local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the prime filter of the clopen up-sets of a Priestley space that contain the point x, as \varepsilon(x)'
       - scope: A9/12-weyl-character-formula
         meaning: the sign of an element w of the Weyl group, its determinant on E, as \varepsilon(w)
       - scope: C7/04-flows-cuts
@@ -23455,9 +23469,20 @@ symbols:
     meaning: 'in A14 Chapter 3 only: the basic clopen set of the Stone space S(A) of a Boolean algebra A that consists of the ultrafilters containing the element a, as \widehat{a}; not the completion of N3'
     concept: stone-space
     volume: A14
+    local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the set of the prime filters of a bounded distributive lattice that contain the element a, as \widehat{a}'
   - latex: 'h^*'
     meaning: 'the dual map of a homomorphism h of Boolean algebras, U mapped to h^{-1}(U), as h^*'
     concept: stone-duality
+    volume: A14
+    local:
+      - scope: A14/04-priestley-duality
+        meaning: 'the dual map of a bounded homomorphism h, a prime filter G mapped to h^{-1}(G), as h^*'
+  # A14 Lattices and Universal Algebra, Chapter 4
+  - latex: '\operatorname{ClopUp} .'
+    meaning: 'the lattice of the clopen up-sets of a Priestley space X, as \operatorname{ClopUp} X'
+    concept: priestley-space
     volume: A14
   # D15 Randomized Algorithms, Chapter 2
   - latex: 'X_j'
