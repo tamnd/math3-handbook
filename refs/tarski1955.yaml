@@ -1,0 +1,10 @@
+key: tarski1955
+type: article
+authors: [Alfred Tarski]
+title: "A lattice-theoretical fixpoint theorem and its applications"
+venue: "Pacific Journal of Mathematics, 5(2)"
+year: 1955
+pages: 285-309
+doi: 10.2140/pjm.1955.5.285
+open: true
+note: Theorem 1 on p. 286 says that the fixed points of an increasing function on a complete lattice form a nonempty complete lattice. A footnote on the same page gives the history of the theorem.
