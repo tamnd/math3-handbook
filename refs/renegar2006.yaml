@@ -1,0 +1,12 @@
+key: renegar2006
+type: article
+authors: [James Renegar]
+title: Hyperbolic Programs, and Their Derivative Relaxations
+journal: Foundations of Computational Mathematics
+volume: 6
+number: 1
+year: 2006
+pages: 59-79
+doi: 10.1007/s10208-004-0136-z
+open: false
+note: "Develops hyperbolic programs and derivative cones. Opened as the free preprint of 2004 (Optimization Online 844): Proposition 11 (the lineality space is the set of the points of multiplicity m), Theorem 12 (multiplicities in the derivative cone), Proposition 18 (the derivatives as elementary symmetric functions of the eigenvalues), Theorem 23 (all boundary faces are exposed, proved through derivative cones). The numbers in the published version are not checked."

@@ -7351,6 +7351,8 @@ Terms that the plan homes, by chapter.
 | 9 | doubly exponential; semidefinite feasibility problem | mũ kép; bài toán quyết định tính chấp nhận được của hệ nửa xác định |
 | 10 | hyperbolic polynomial; hyperbolicity cone; derivative cone | đa thức hyperbolic; nón hyperbolic; nón đạo hàm |
 | 10 | determinantal representation; generalized Lax conjecture; hyperbolic program | biểu diễn định thức; giả thuyết Lax tổng quát; quy hoạch hyperbolic |
+| 10 | real zero polynomial; basis generating polynomial; interlacing | đa thức chỉ có không điểm thực; đa thức sinh theo cơ sở; xen kẽ |
+| 10 | polarization; majorization; symmetric pencil; spectrahedral cone | dạng phân cực; quan hệ trội (bị trội); chùm ma trận đối xứng; nón phổ diện |
 | 11 | local norm; Dikin ellipsoid; self-concordant barrier; barrier parameter | chuẩn địa phương; ellipsoid Dikin; hàm chắn tự tương hợp; tham số của hàm chắn |
 | 11 | analytic centre; logarithmically homogeneous barrier; conjugate barrier | tâm giải tích; hàm chắn thuần nhất lôgarit; hàm chắn liên hợp |
 | 11 | universal barrier; entropic barrier | hàm chắn phổ dụng; hàm chắn entropy |
