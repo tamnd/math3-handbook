@@ -65,7 +65,7 @@ Kiểm tra lớp trên cùng bằng tay: $x_1 (1 - f(x_1)) = 0.738369 \cdot 0.23
 :::
 
 ::: figure fig:rvgn-ziggurat {fig=c13-rvgn-ziggurat width=0.8}
-Ziggurat với $N = 8$ lớp cho $f(x) = e^{-x^2/2}$. Mỗi lớp và đáy có diện tích $v = 0.17617$. Phần sáng của một lớp nằm bên trái $x_{i-1}$ và dưới đường cong, nên một điểm ở đó được chấp nhận ngay. Đáy là hình chữ nhật $[0, r] \times [0, f(r)]$ cùng với đuôi nằm sau $r = 2.3384$.
+Ziggurat với $N = 8$ lớp cho $f(x) = e^{-x^2/2}$. Mỗi lớp và đáy có diện tích $v = 0.17617$. Phần màu nhạt của một lớp nằm bên trái $x_{i-1}$ và dưới đường cong, nên một điểm ở đó được chấp nhận ngay. Đáy là hình chữ nhật $[0, r] \times [0, f(r)]$ cùng với đuôi nằm sau $r = 2.3384$.
 :::
 
 Marsaglia và Tsang dùng $N = 128$ cho phân phối chuẩn. Mã nguồn của chúng tôi cho $r = 3.442619855896652$ và $v = 0.009912563035336455$. Bài báo của họ in $r = 3.442619855899$ và $v = 9.91256303526217 \cdot 10^{-3}$, là các giá trị khớp với giá trị của chúng tôi trong phạm vi $3 \cdot 10^{-12}$ và $10^{-13}$. Bài báo cho hiệu suất $98.78\%$, và chúng tôi tìm được $1/M = 0.987789$. Một vòng chấp nhận ngay với xác suất $0.972440$. Tệp kiểm thử kiểm tra các giá trị này.
