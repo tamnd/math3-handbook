@@ -1,5 +1,5 @@
 title: "Majority is stablest"
-budget: 32
+budget: 28
 concepts: [gaussian-stability-of-halfspace, borell-noise-stability-theorem, majority-is-stablest, low-degree-influence, max-cut-dictator-test]
 figures: [d9-mjst-table, d9-mjst-quadrant, d9-mjst-surface, d9-mjst-flow, d9-mjst-quotient, d9-mjst-boundary]
 sources: [odonnell2014, mosselodonnelloleszkiewicz2010, mosselneeman2015, demosselneeman2013, khotkindlermosselodonnell2007, goemanswilliamson1995, borell1985, borell1975, sudakovtsirelson1974, khot2002, khot2019, khotminzersafra2023, heilmanmosselneeman2016, heilman2023, heilman2026, lu2026a, openai2026av, openai2026ay]

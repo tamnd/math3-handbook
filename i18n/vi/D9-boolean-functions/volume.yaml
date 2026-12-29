@@ -2,7 +2,7 @@ code: D9
 title: Hàm Boole
 slug: boolean-functions
 level: graduate
-budget: 350
+budget: 366
 prerequisites: [D4]
 lean_lib: D9
 chapters:
@@ -17,6 +17,6 @@ chapters:
   - 09-invariance-principle
   - 10-majority-is-stablest
 source: content/D9-boolean-functions/volume.yaml
-source_hash: "05876981"
+source_hash: "f5489a34"
 translator: agent
 reviewed_by: ""

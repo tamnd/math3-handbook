@@ -2,7 +2,7 @@ code: D9
 title: Boolean Functions
 slug: boolean-functions
 level: graduate
-budget: 350
+budget: 366
 prerequisites: [D4]
 lean_lib: D9
 chapters:
