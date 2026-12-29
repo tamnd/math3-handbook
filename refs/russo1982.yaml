@@ -1,0 +1,12 @@
+key: russo1982
+type: article
+authors: [Lucio Russo]
+title: An approximate zero-one law
+journal: Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete
+volume: 61
+number: 1
+year: 1982
+pages: 129-139
+doi: 10.1007/bf00537230
+note: Proves that an increasing event whose influences are all small has a sharp threshold.
+open: false

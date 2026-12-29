@@ -1,0 +1,12 @@
+key: minty1962
+type: article
+authors: [George J. Minty]
+title: Monotone (nonlinear) operators in Hilbert space
+journal: Duke Mathematical Journal
+volume: 29
+number: 3
+year: 1962
+pages: 341-346
+doi: 10.1215/s0012-7094-62-02933-2
+open: false
+note: Cited after the account of Svaiter 2018, who takes from it that for a maximal monotone T on a Hilbert space each z is x + y with y in T(x) in exactly one way. The paper itself was not opened.

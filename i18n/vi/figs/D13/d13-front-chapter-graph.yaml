@@ -1,0 +1,20 @@
+# The labels of figs/D13/d13-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'1 Chains': '1 Xích'
+'2 Extensions': '2 Mở rộng'
+'3 Dimension': '3 Số chiều'
+'4 Lattices': '4 Dàn'
+'5 Birkhoff': '5 Birkhoff'
+'6 Möbius': '6 Möbius'
+'7 Complexes': '7 Phức'
+'8 Matroids': '8 Matroid'
+'9 Geometric': '9 Dàn hình học'
+'10 Minors': '10 Minor'
+'11 Tutte': '11 Tutte'
+'12 Arrangements': '12 Sắp xếp'
+'13 Zaslavsky': '13 Zaslavsky'
+alt:
+  d13-front-chapter-graph: "Mười ba khung, mỗi khung cho một chương của cuốn sách, có số chương, tên ngắn và phần của chương. Các khung của cùng một phần có chung một màu. Chúng nằm trên ba hàng. Hàng trên có 1, 2, 3 và 7 từ trái sang phải. Hàng giữa có 4 dưới 2, 5 dưới 3, 6 dưới 7, rồi 12 và 13. Hàng dưới có 8 dưới 4, rồi một chỗ trống, và 9 dưới 6, 10 dưới 12 và 11 dưới 13. Khung của Chương 13, chương có cột mốc, có viền dày. Ở hàng trên, các mũi tên đi sang phải từ 1 tới 2 và từ 2 tới 3. Các mũi tên đi xuống từ 3 tới 5, từ 4 tới 8 và từ 6 tới 9. Ở hàng giữa, các mũi tên đi sang phải từ 4 tới 5, từ 5 tới 6 và từ 12 tới 13. Một mũi tên đi lên và sang phải từ 5 tới 7. Ở hàng dưới, các mũi tên đi sang phải từ 8 qua chỗ trống tới 9, từ 9 tới 10 và từ 10 tới 11. Một mũi tên đi lên và sang phải từ 9 tới 12, và một mũi tên đi lên từ 11 tới 13."

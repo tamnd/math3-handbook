@@ -1,0 +1,12 @@
+key: kahnsaks1984
+type: article
+authors: [Jeff Kahn, Michael Saks]
+title: Balancing poset extensions
+journal: Order
+volume: 1
+number: 2
+year: 1984
+pages: 113-126
+doi: 10.1007/bf00565647
+open: false
+note: Proves that each finite poset that is not a chain has a pair of elements with a share between 3/11 and 8/11.

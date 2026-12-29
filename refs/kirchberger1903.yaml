@@ -1,0 +1,12 @@
+key: kirchberger1903
+type: article
+authors: [Paul Kirchberger]
+title: "Über Tchebychefsche Annäherungsmethoden"
+journal: Mathematische Annalen
+volume: 57
+number: 4
+year: 1903
+pages: 509-540
+doi: 10.1007/BF01445182
+open: false
+note: A study of the approximation methods of Chebyshev. As deloera2019 Section 1.1 tells, Kirchberger proves that two finite sets of points can be strictly separated by a hyperplane when each n + 2 of their points can be.

@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-gtop-dense.py in Vietnamese.
+'(a)~a dense sieve on $0$': '(a)~một sàng trù mật trên $0$'
+'(b)~a sieve on $0$ that is not dense': '(b)~một sàng trên $0$ không trù mật'
+alt:
+  f10-gtop-dense: "Hai bản của cây nhị phân các từ có độ dài đến 4, với từ rỗng ở trên cùng. Các từ bắt đầu bằng 1 có màu xám. Bên trái: các cây con bên dưới 00, 010 và 011 được đánh dấu, nên mỗi nhánh bên dưới 0 đều gặp tập được đánh dấu. Bên phải: chỉ các cây con bên dưới 00 và 010 được đánh dấu, còn cây con bên dưới 011 thì không."

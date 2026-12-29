@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-dlw-ten.py in Vietnamese.
+alt:
+  d13-dlw-ten: "Các số từ 1 đến 10 là các chấm trên bốn hàng, với các đoạn thẳng cho các quan hệ phủ. Hàng dưới cùng có 1, hàng tiếp theo có 2, hàng tiếp theo có 4, 3 và 5, và hàng trên cùng có 8, 6, 9, 10 và 7. Các đoạn thẳng nối 1 với 2, 3, 5 và 7, nối 2 với 4, 6 và 10, nối 3 với 6 và 9, nối 4 với 8, và nối 5 với 10. Năm màu đánh dấu các xích: 1, 2, 4, 8, rồi 3, 6, rồi 5, 10, rồi 7, rồi 9. Các đoạn thẳng bên trong một xích dày và có màu của xích đó; các đoạn thẳng khác mảnh và có màu xám."

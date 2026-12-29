@@ -1,0 +1,10 @@
+key: zhao2009cq
+type: web
+authors: [Yufei Zhao]
+title: "Cyclic Quadrilaterals: The Big Picture"
+publisher: Canadian Mathematical Olympiad Winter Camp 2009, lecture notes
+year: 2009
+url: https://yufeizhao.com/olympiad/cyclic_quad.pdf
+accessed: 2026-12-29
+open: true
+note: Lecture notes on one configuration of olympiad geometry. They prove Miquel's theorem, show that the Miquel point of a quadrilateral is the centre of two spiral similarities (Fact 7), and that for a cyclic quadrilateral with the centre O the Miquel point M lies on the line of the two other diagonal points, with OM perpendicular to it (Fact 8).

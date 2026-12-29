@@ -1,0 +1,10 @@
+# The labels of figs/F10/f10-gira-opening.py in Vietnamese.
+'sums': 'tổng'
+'quotients': 'thương'
+'sets': 'tập hợp'
+'graphs': 'đồ thị'
+'abelian groups': 'nhóm abel'
+'spaces': 'không gian'
+'sheaves on the line': 'bó trên $\mathbb{R}$'
+alt:
+  f10-gira-opening: "Một bảng có năm hàng và hai cột các dấu. Các hàng là tập hợp, đồ thị, nhóm abel, không gian và bó trên đường thẳng R. Các cột là phép thử về tổng và phép thử về thương. Mỗi ô có một chấm tô đặc cho đạt, hoặc một dấu chéo cho không đạt. Nhóm abel có một dấu chéo ở cột tổng, không gian có một dấu chéo ở cột thương, và mọi ô khác có chấm."

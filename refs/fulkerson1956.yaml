@@ -1,0 +1,12 @@
+key: fulkerson1956
+type: article
+authors: [D. R. Fulkerson]
+title: "Note on Dilworth's decomposition theorem for partially ordered sets"
+journal: Proceedings of the American Mathematical Society
+volume: 7
+number: 4
+year: 1956
+pages: 701-702
+doi: 10.1090/s0002-9939-1956-0078334-6
+open: false
+note: A note on Dilworth's theorem. Other sources cite it for the link between Dilworth's theorem and the theorem of Kőnig on matchings in bipartite graphs.

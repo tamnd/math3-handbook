@@ -8,3 +8,7 @@ prerequisites: [F2, F6]
 lean_lib: F10
 chapters:
   - 01-presheaf-categories
+  - 02-topologies-sites
+  - 03-sheaves-sites
+  - 04-giraud
+  - 05-elementary-toposes
