@@ -2173,6 +2173,8 @@ symbols:
     concept: discriminant
     volume: S15
     local:
+      - scope: A20/01-generalized-cartan-matrices
+        meaning: 'the diagonal factor of a symmetrization A = DB'
       - scope: P5/05-source-coding
         meaning: 'the number of digits of a code'
       - scope: C4/09-interior-point
@@ -5007,6 +5009,8 @@ symbols:
     concept: euler-method
     volume: N1
     local:
+      - scope: A20/01-generalized-cartan-matrices
+        meaning: 'the Coxeter number, the sum of the marks of an affine matrix'
       - scope: C1/08-iterative-methods
         meaning: the mesh width 1/(m + 1) of the model problem on the unit square
       - scope: C1/10-one-step-methods
@@ -6189,6 +6193,8 @@ symbols:
     meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
     local:
+      - scope: A20/01-generalized-cartan-matrices
+        meaning: 'the symmetric factor of a symmetrization A = DB'
       - scope: C9/05-rsa-encryption
         meaning: the number 256^(k-2) for a modulus of k bytes, in the attack on the padding of PKCS
       - scope: D5/03-hamming-golay
@@ -9717,6 +9723,8 @@ symbols:
     concept: polynomial-discriminant
     volume: A5
     local:
+      - scope: A20/01-generalized-cartan-matrices
+        meaning: 'the positive vector in the kernel of an affine matrix'
       - meaning: the connecting map of the Mayer-Vietoris sequence
         scope: G4/10-de-rham
       - scope: C5/09-spectral-clustering
@@ -12706,6 +12714,8 @@ symbols:
     concept: curve-conductor
     volume: T4
     local:
+      - scope: A20/01-generalized-cartan-matrices
+        meaning: 'the nonnegative matrix 2I - A whose Perron root decides the type'
       - scope: P5/10-gaussian-channel
         meaning: 'the power of the noise, the variance of the noise in one use'
         concept: gaussian-channel
@@ -18697,6 +18707,8 @@ symbols:
     meaning: 'the group of the diagonal n x n matrices with positive entries and determinant 1'
     volume: G12
     local:
+      - scope: A20/01-generalized-cartan-matrices
+        meaning: 'a generalized Cartan matrix, with a_{ij} = \langle \alpha_i^\vee, \alpha_j \rangle'
       - scope: P5/05-source-coding
         meaning: 'the width register of an arithmetic coder, a whole number of w bits'
       - scope: G12/11-noncompact-groups
@@ -23749,3 +23761,36 @@ symbols:
   - latex: '\mathrm{pt}'
     meaning: 'the point of the bouquet W_A'
     volume: F11
+  # A20 Kac-Moody Algebras, Chapter 1
+  - latex: 'X_\ell^{(k)}'
+    meaning: 'an affine diagram with the vertices 0, ..., l, untwisted for k = 1 and twisted for k = 2, 3'
+    concept: affine-dynkin-diagram
+    volume: A20
+  - latex: 'a_i'
+    meaning: 'the marks of an affine matrix, the entries of the positive vector delta in its kernel'
+    concept: affine-marks
+    volume: A20
+    local:
+      - scope: C7/02-polyhedra-duality
+        meaning: 'row i of the matrix A'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the number of chains with i elements in a poset'
+      - scope: G12/12-lattices
+        meaning: 'the diagonal entries of a in g = kan'
+  - latex: 'a_i^\vee'
+    meaning: 'the comarks of an affine matrix, the entries of the positive vector in the kernel of its transpose'
+    concept: affine-marks
+    volume: A20
+  - latex: 'h^\vee'
+    meaning: 'the dual Coxeter number, the sum of the comarks of an affine matrix'
+    concept: dual-coxeter-number
+    volume: A20
+  - latex: 'E_n'
+    meaning: 'the tree with the path 1, 3, 4, ..., n and the vertex 2 joined to 4, and its matrix'
+    concept: hyperbolic-cartan-matrix
+    volume: A20
+    local:
+      - scope: N23/03-summability
+        meaning: 'the sum of the first n terms of the Euler transform with q = 1'
+      - scope: T4/11-congruent-numbers
+        meaning: 'the congruent number curve y^2 = x^3 - n^2 x'

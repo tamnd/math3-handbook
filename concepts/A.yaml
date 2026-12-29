@@ -9792,3 +9792,77 @@
     vi: [các nhóm tựa mảnh]
   home: A15/11-cfsg-classification/05-cfsg-outline
   prerequisites: [characteristic-two-type-group]
+# A20 Kac-Moody Algebras, Chapter 1: generalized Cartan matrices.
+# generalized-cartan-matrix generalizes cartan-matrix (A9): each Cartan matrix of A9, transposed, is a generalized Cartan matrix of finite type.
+- id: generalized-cartan-matrix
+  term:
+    en: generalized Cartan matrix
+    vi: ma trận Cartan suy rộng
+  forms:
+    en: [generalized Cartan matrices, GCM]
+    vi: [các ma trận Cartan suy rộng]
+  home: A20/01-generalized-cartan-matrices/02-gcmx-matrices
+  prerequisites: [cartan-matrix, dynkin-diagram]
+- id: symmetrizable-matrix
+  term:
+    en: symmetrizable matrix
+    vi: ma trận đối xứng hóa được
+  forms:
+    en: [symmetrizable matrices, symmetrizable]
+    vi: [các ma trận đối xứng hóa được, đối xứng hóa được]
+  home: A20/01-generalized-cartan-matrices/03-gcmx-symmetrizable
+  prerequisites: [generalized-cartan-matrix, symmetric-matrix]
+- id: affine-cartan-matrix
+  term:
+    en: affine Cartan matrix
+    vi: ma trận Cartan afin
+  forms:
+    en: [affine Cartan matrices, affine type, matrix of affine type]
+    vi: [các ma trận Cartan afin, kiểu afin, ma trận kiểu afin]
+  home: A20/01-generalized-cartan-matrices/04-gcmx-trichotomy
+  prerequisites: [generalized-cartan-matrix, perron-root, irreducible-matrix]
+- id: indefinite-cartan-matrix
+  term:
+    en: indefinite type
+    vi: kiểu bất định
+  forms:
+    en: [matrix of indefinite type, indefinite Cartan matrix, indefinite Cartan matrices]
+    vi: [ma trận kiểu bất định]
+  home: A20/01-generalized-cartan-matrices/04-gcmx-trichotomy
+  prerequisites: [generalized-cartan-matrix, perron-root, irreducible-matrix]
+- id: affine-dynkin-diagram
+  term:
+    en: affine Dynkin diagram
+    vi: sơ đồ Dynkin afin
+  forms:
+    en: [affine Dynkin diagrams, affine diagram, affine diagrams]
+    vi: [các sơ đồ Dynkin afin]
+  home: A20/01-generalized-cartan-matrices/06-gcmx-classification
+  prerequisites: [affine-cartan-matrix, dynkin-diagram]
+- id: affine-marks
+  term:
+    en: marks and comarks
+    vi: các nhãn và các đối nhãn
+  forms:
+    en: [marks, comarks, mark, comark]
+    vi: [các nhãn, các đối nhãn, nhãn, đối nhãn]
+  home: A20/01-generalized-cartan-matrices/07-gcmx-marks
+  prerequisites: [affine-cartan-matrix, highest-root]
+- id: dual-coxeter-number
+  term:
+    en: dual Coxeter number
+    vi: số Coxeter đối ngẫu
+  forms:
+    en: [dual Coxeter numbers]
+    vi: [các số Coxeter đối ngẫu]
+  home: A20/01-generalized-cartan-matrices/07-gcmx-marks
+  prerequisites: [affine-marks, root-system-coxeter-number]
+- id: hyperbolic-cartan-matrix
+  term:
+    en: hyperbolic matrix
+    vi: ma trận hyperbolic
+  forms:
+    en: [hyperbolic matrices, hyperbolic Cartan matrix, hyperbolic diagram, hyperbolic diagrams]
+    vi: [các ma trận hyperbolic]
+  home: A20/01-generalized-cartan-matrices/08-gcmx-hyperbolic
+  prerequisites: [indefinite-cartan-matrix, affine-cartan-matrix]
