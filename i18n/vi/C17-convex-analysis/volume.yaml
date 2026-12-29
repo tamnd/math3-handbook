@@ -9,7 +9,8 @@ chapters:
   - 01-separation
   - 02-convex-functions-conjugates
   - 03-subdifferentials
+  - 04-fenchel-rockafellar
 source: content/C17-convex-analysis/volume.yaml
-source_hash: "36e27480"
+source_hash: "92404008"
 translator: agent
 reviewed_by: ""
