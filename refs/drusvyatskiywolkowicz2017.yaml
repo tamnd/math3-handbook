@@ -1,0 +1,13 @@
+key: drusvyatskiywolkowicz2017
+type: article
+authors: [Dmitriy Drusvyatskiy, Henry Wolkowicz]
+title: The Many Faces of Degeneracy in Conic Optimization
+journal: Foundations and Trends in Optimization
+volume: 3
+number: 2
+year: 2017
+pages: 77-170
+doi: 10.1561/2400000011
+arxiv: "1706.03705"
+open: true
+note: "A survey of facial reduction, with the singularity degree, Sturm's error bound for semidefinite systems, and matrix completion. Opened in the arXiv version."

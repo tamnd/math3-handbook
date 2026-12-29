@@ -1,0 +1,13 @@
+key: henrionnaldisafeyeldin2016
+type: article
+authors: [Didier Henrion, Simone Naldi, Mohab Safey El Din]
+title: Exact Algorithms for Linear Matrix Inequalities
+journal: SIAM Journal on Optimization
+volume: 26
+number: 4
+year: 2016
+pages: 2512-2539
+doi: 10.1137/15m1036543
+arxiv: "1508.03715"
+open: true
+note: "An exact algorithm that decides whether a linear matrix inequality has a solution and finds one, with a bound on its cost by the degrees of determinantal varieties. Opened in the arXiv version."

@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-ltc-partitions.py in Vietnamese.
+alt:
+  a14-ltc-partitions: "Mười lăm phân hoạch của 1, 2, 3, 4 trên bốn hàng, mỗi phân hoạch được viết bằng các khối của nó với các vạch đứng giữa các khối. Hàng dưới cùng có 1|2|3|4. Hàng thứ hai có sáu phân hoạch có một khối hai phần tử. Hàng thứ ba có bảy phân hoạch có hai khối: bốn phân hoạch có một khối ba phần tử và ba phân hoạch có hai khối hai phần tử. Hàng trên cùng có 1234. Các đường nối mỗi phân hoạch với các phân hoạch ở trên nó nhận được bằng cách gộp hai khối của nó. Các phân hoạch 12|34 và 13|24 và phân hoạch trên cùng 1234 có màu."
