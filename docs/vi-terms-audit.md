@@ -8159,7 +8159,7 @@ Words that need a choice:
 |---|---|
 | dimension (of a space): covering dimension; small and large inductive dimension | chiều, as "X có chiều n"; chiều phủ; chiều quy nạp nhỏ và chiều quy nạp lớn. G5 writes số chiều for the invariance of dimension and A1 for vector spaces; G27 writes số chiều only when it recalls those results |
 | cohomological dimension; extension dimension | chiều đối đồng điều; chiều mở rộng |
-| zero-dimensional; n-dimensional; finite-dimensional, infinite-dimensional (of a space) | không chiều; n chiều; hữu hạn chiều, vô hạn chiều. A page about spaces never links these words to the vector-space ids of A1 |
+| zero-dimensional; n-dimensional; finite-dimensional, infinite-dimensional (of a space) | 0 chiều, as "không gian 0 chiều"; n chiều; hữu hạn chiều, vô hạn chiều. A page about spaces never links these words to the vector-space ids of A1 |
 | order (of a cover) | cấp của một phủ. Bậc stays the degree of a map |
 | refinement; star refinement; barycentric refinement | phủ mịn hơn, as in G1; phủ mịn hơn hình sao; phủ mịn hơn trọng tâm |
 | shrinking (of a cover) | phủ co của một phủ |
