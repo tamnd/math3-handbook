@@ -1,0 +1,12 @@
+key: benjaminikalaischramm2003
+type: article
+authors: [Itai Benjamini, Gil Kalai, Oded Schramm]
+title: First passage percolation has sublinear distance variance
+journal: The Annals of Probability
+volume: 31
+year: 2003
+pages: 1970-1978
+doi: 10.1214/aop/1068646373
+arxiv: math/0203262
+open: true
+note: Proves that in first passage percolation on Z^d with two edge lengths, d > 1, the variance of the distance to v is at most C|v|/log|v|, with Talagrand's inequality.

@@ -1,0 +1,12 @@
+key: kellerkindler2013
+type: article
+authors: [Nathan Keller, Guy Kindler]
+title: Quantitative relation between noise sensitivity and influences
+journal: Combinatorica
+volume: 33
+year: 2013
+pages: 45-71
+doi: 10.1007/s00493-013-2719-2
+arxiv: "1003.1839"
+open: true
+note: Bounds the noise sensitivity of a function by the sum of the squares of its influences, with an explicit power. The statement used in Chapter 7 of D9 was checked in version 1 on arXiv.

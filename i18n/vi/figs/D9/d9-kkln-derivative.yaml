@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-kkln-derivative.py in Vietnamese.
+alt:
+  d9-kkln-derivative: "Hai lưới vuông đặt cạnh nhau, mỗi lưới có 16 hàng và 16 cột ô vuông nhỏ. Ở lưới bên trái, cho hàm đa số của 9 bit, có 70 trong 256 ô được tô đặc, rải thành các khối nhỏ trên khắp lưới. Ở lưới bên phải, cho hàm bộ lạc với ba bộ lạc ba bit, có 49 ô được tô đặc, tất cả nằm trong các hàng mà hai bit còn lại của bộ lạc thứ nhất là “đúng”. Mọi ô khác đều trống."

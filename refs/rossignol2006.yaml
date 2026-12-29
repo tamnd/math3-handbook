@@ -1,0 +1,11 @@
+key: rossignol2006
+type: article
+authors: [Raphaël Rossignol]
+title: Threshold for monotone symmetric properties through a logarithmic Sobolev inequality
+journal: The Annals of Probability
+volume: 34
+year: 2006
+pages: 1707-1725
+doi: 10.1214/009117906000000287
+open: false
+note: Proves bounds of the kind of Kahn, Kalai and Linial and of Talagrand from a logarithmic Sobolev inequality, and applies them to the thresholds of symmetric up-sets.

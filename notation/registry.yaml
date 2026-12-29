@@ -54,6 +54,9 @@ symbols:
         scope: N7/07-weak-topologies
       - scope: C17
         meaning: 'the one-sided polar of a set A of a dual pair, the y with <a, y> <= 1 for each a in A, as A^\circ'
+      - scope: C17/06-variational-analysis
+        meaning: 'the generalized directional derivative of Clarke of a function f at x in the direction v, as f^\circ(x; v)'
+        concept: clarke-directional-derivative
   # S9 Ratio and Rate
   - latex: ". : ."
     meaning: "the ratio of two quantities, read \"to\", as in 3 : 2 for 3 cups of flour to 2 eggs"
@@ -629,6 +632,8 @@ symbols:
     concept: subspace-sum
     volume: A1
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the disjoint union of two posets, with no relation between them, as P + Q'
       - scope: T4
         meaning: the sum O * (P * Q) of two points of a Weierstrass cubic
   - latex: '. \cap .'
@@ -643,6 +648,9 @@ symbols:
     concept: direct-sum
     volume: A1
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the ordinal sum of two posets, with all of P below all of Q, as P \oplus Q'
+        concept: ordinal-sum
       - scope: D11/12-games
         meaning: the nim-sum of two natural numbers, their binary digits added without carry
       - scope: F5/11-turing-degrees
@@ -890,6 +898,8 @@ symbols:
         meaning: the heat kernel of the operator div(A grad u), as p_t(x, y)
       - scope: G17/07-amenability
         meaning: 'the chance that the random walk is at x after n steps, as p_n(x)'
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the unique p with mu_p(A) = t for a nontrivial up-set A, as p_t(A)'
   - latex: '\operatorname{tr} .'
     meaning: the trace of a square matrix, the sum of its diagonal entries
     concept: trace
@@ -3343,6 +3353,9 @@ symbols:
     concept: big-omega-notation
     volume: D1
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the order polynomial of a finite poset P, the number of order-preserving maps to a chain with m elements, as \Omega(P, m)'
+        concept: order-polynomial
       - scope: N12/12-scattering
         meaning: the operator e^{itH} e^{-itH_0}, as \Omega(t)
       - scope: T1
@@ -3891,6 +3904,9 @@ symbols:
     concept: vertex-degree
     volume: D1
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the balance constant of a finite poset P, the largest min(p(x, y), p(y, x)), as \delta(P)'
+        concept: balance-constant
       - scope: G9/08-cobordism
         meaning: 'the number modulo 2 of a framed link K with the frame v, as \delta(K, v)'
       - scope: T4/05-two-descent
@@ -4003,6 +4019,9 @@ symbols:
     concept: integer-partition
     volume: D1
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the share of the linear extensions of a poset with x before y, as p(x, y)'
+        concept: balance-constant
       - meaning: the p-value of a test as a function of the observed statistic, as p(t)
         scope: P2/06-hypothesis-tests
       - scope: A9
@@ -4795,6 +4814,8 @@ symbols:
       - scope: N15/12-ohsawa-takegoshi
         meaning: 'the approximation of a plurisubharmonic function \varphi by 1/m times the logarithm of the Bergman kernel for the weight m \varphi, as \varphi_m'
         concept: demailly-approximation
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the product of the normalised biased bits (x_i - p)/sigma over i in S, as \varphi_S'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -6820,6 +6841,8 @@ symbols:
         meaning: 'the statement that the walk of Hardy from \hat{\omega}^a ends for each number, as W(a)'
       - scope: A15/10-onan-scott
         meaning: 'the largest diagonal group, the normalizer of T^k in the symmetric group of the cosets of the standard diagonal, as W(T, k)'
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the threshold window p_{1 - eps} - p_eps of an up-set, as W(\varepsilon)'
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -6968,6 +6991,8 @@ symbols:
         meaning: 'the i-th successive minimum of a convex body for a lattice, as \lambda_i'
       - scope: F14
         meaning: 'the left unit map of a monoidal category, from $I \otimes A$ to $A$'
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the smaller of p_c(A) and 1 - p_c(A) for an up-set A, as \lambda_c'
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -7021,6 +7046,8 @@ symbols:
         meaning: 'the fraction of the graphs on {1, ..., n} in which a sentence \sigma holds, as \mu_n(\sigma)'
       - scope: N24/08-riemann-hilbert
         meaning: 'the moments of g/X^+, the integrals of g/X^+ \tau^m over \Gamma, as \mu_m'
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the product measure on {0, 1}^n in which each coordinate is 1 with probability p, as mu_p'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -7131,6 +7158,9 @@ symbols:
     local:
       - scope: D9/02-influences
         meaning: 'the number of edges of the cube with both ends in the set A, as e(A)'
+      - scope: D13/02-linear-extensions
+        meaning: 'the number of linear extensions of a finite poset P, as e(P)'
+        concept: linear-extension
       - scope: G14/07-riemann-roch-surfaces
         meaning: 'the Euler number of a surface, the alternating sum of the numbers h^j(X, \Omega_X^i), as e(X)'
       - scope: D14/05-randomized-classes
@@ -7979,6 +8009,8 @@ symbols:
         meaning: the smallest probability of a value of a random variable with finitely many values
       - scope: P6/10-stochastic-control
         meaning: 'the rate in the value e^{\lambda (T - t)} \Psi(x) of the Merton problem'
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the smaller of p and 1 - p, for a biased bit with parameter p'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -8102,6 +8134,8 @@ symbols:
     concept: f-distribution
     volume: P2
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the quotient n! divided by the product of the sizes of the down-sets of the elements of a poset P, as F(P)'
       - scope: P5/05-source-coding
         meaning: 'the sum of the chances of the letters before x, as F(x)'
       - scope: T3/12-riemann-hypothesis
@@ -11695,6 +11729,10 @@ symbols:
     meaning: the normal cone of a convex set C at a point x
     concept: normal-cone
     volume: C4
+    local:
+      - scope: C17/06-variational-analysis
+        meaning: 'the limiting normal cone of a set C at a point x, as N_C(x)'
+        concept: limiting-normal-cone
   - latex: '\mathcal{A}(.)'
     meaning: the active set of a feasible point x, the indices i with g_i(x) = 0
     concept: active-constraint
@@ -12824,6 +12862,9 @@ symbols:
   - latex: 'F^{-1}(.)'
     meaning: the quantile function, the least x with F(x) \ge u
     volume: P3
+    local:
+      - scope: C17/06-variational-analysis
+        meaning: 'the inverse of a set-valued map F, as F^{-1}(y), the set of the x with y \in F(x)'
   # P3 Probability Theory, Chapter 2, symbol tables
   - latex: '\mathbf{1}_A'
     meaning: the indicator of the event A
@@ -13591,6 +13632,9 @@ symbols:
         meaning: 'the derivative of a kernel k(t, s) in t, as \partial_1 k'
       - scope: N15/01-holomorphic-functions
         meaning: 'the Wirtinger derivative in the complex variable z_j, as \partial_j f'
+      - scope: C17/06-variational-analysis
+        meaning: 'the Clarke subdifferential and the limiting subdifferential of a function f at x, as \partial_C f(x) and \partial_L f(x)'
+        concept: clarke-subdifferential
   - latex: '\mathcal{K}'
     meaning: a simplicial complex, a set of finite nonempty subsets of a vertex set that contains each nonempty subset of its members
     concept: simplicial-complex
@@ -13887,6 +13931,8 @@ symbols:
     local:
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the Fourier coefficient of a function f on a compact group at an irreducible representation V, a linear map of V, as hat f(V)'
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the biased coefficient of f at S, the mean of f times \varphi_S under mu_p, as \hat{f}(S)'
   # A8 Representations of Finite Groups, Chapter 4
   - latex: '\tilde{\chi}'
     meaning: the lift psi composed with the quotient map G -> G/N of a character psi of G/N
@@ -13979,6 +14025,9 @@ symbols:
     meaning: the critical probability of an up-set F, the p with mu_p(F) = 1/2, as p_c(F)
     concept: critical-probability
     volume: D4
+    local:
+      - scope: D9/08-sharp-thresholds
+        meaning: 'the critical probability of an up-set A, the p with mu_p(A) = 1/2, as p_c(A)'
   - latex: 'q_f(.)'
     meaning: the fractional expectation threshold of an up-set F, as q_f(F)
     concept: fractional-expectation-threshold
@@ -14005,6 +14054,9 @@ symbols:
     meaning: the sum of the k-th powers of the primitive n-th roots of unity, as r_n(k)
     volume: A8
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the position of an element x in a linear extension L, as r_L(x)'
+        concept: linear-extension
       - scope: N16/11-multiple-recurrence
         meaning: 'the largest size of a subset of {1, ..., N} with no arithmetic progression of k terms, as r_k(N)'
       - scope: D7/05-counting-removal
@@ -15069,6 +15121,10 @@ symbols:
     meaning: the point process of the points with their marks
     concept: marking-theorem
     volume: P4
+    local:
+      - scope: C17/06-variational-analysis
+        meaning: 'the Fréchet normal cone of a set C at a point x, as \hat N_C(x)'
+        concept: frechet-normal-cone
   - latex: '\hat\Lambda'
     meaning: the intensity measure of a marked Poisson process
     concept: marking-theorem
@@ -16241,6 +16297,9 @@ symbols:
     concept: dct-type-two
     volume: C6
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the number of order-preserving maps from a finite poset onto the chain [k], the coefficient in \Omega(P, m) = \sum_k c_k \binom{m}{k}'
+        concept: order-polynomial
       - scope: C3/11-gmres
         meaning: the cosine of the Givens rotation G_k
       - scope: N16/06-continued-fraction-digits
@@ -20846,6 +20905,10 @@ symbols:
   - latex: 'D^*'
     meaning: 'the least mean distortion that a channel with a given capacity allows for a source'
     volume: P5
+    local:
+      - scope: C17/06-variational-analysis
+        meaning: 'the coderivative of a set-valued map F at (\bar x, \bar y), as D^* F(\bar x \mid \bar y)(w)'
+        concept: coderivative
   # P7 Mathematical Statistics, Chapter 6
   - latex: 'o_P(.)'
     meaning: 'a sequence of random vectors that is small in probability in units of the argument'
@@ -21631,6 +21694,8 @@ symbols:
     concept: calkin-algebra
     volume: N24
     local:
+      - scope: D13/02-linear-extensions
+        meaning: 'the chain 1 < 2 < ... < m, as [m]'
       - scope: G14/12-chow-groups
         meaning: 'the cycle of a subvariety, of a closed subscheme or of a Cartier divisor, and its class in the Chow group; with an index k, the cycle of a coherent sheaf'
         concept: cycle-of-subscheme
@@ -22191,6 +22256,26 @@ symbols:
   - latex: 'X^S'
     meaning: 'the product of the independent random variables X_i over the indices i in the set S'
     volume: D9
+  # D9 Boolean Functions, Chapter 7
+  - latex: 'x \circ \pi'
+    meaning: 'the point x with its coordinates moved by the permutation pi, with the coordinate k equal to x_{pi(k)}'
+    concept: transitive-function
+    volume: D9
+  - latex: 'W_{\not\subseteq J}[f]'
+    meaning: 'the Fourier weight of f on the sets S that are not subsets of J'
+    volume: D9
+  # D9 Boolean Functions, Chapter 8
+  - latex: '\operatorname{Inf}_i^{(p)}[.]'
+    meaning: 'the p-biased influence of the coordinate i on an up-set A, the mu_p-probability that i is pivotal for A, as \operatorname{Inf}_i^{(p)}[A]'
+    concept: p-biased-fourier-basis
+    volume: D9
+  - latex: '\mathbf{I}^{(p)}[.]'
+    meaning: 'the p-biased total influence of a set A, the sum of its p-biased influences, as \mathbf{I}^{(p)}[A]'
+    concept: p-biased-fourier-basis
+    volume: D9
+  - latex: '\operatorname{logit}(.)'
+    meaning: 'the logit ln(u/(1 - u)) of a number u in (0, 1), as \operatorname{logit}(u)'
+    volume: D9
   # C17 Convex Analysis, Chapter 2
   - latex: '\operatorname{cl} .'
     meaning: the lower semicontinuous hull of a function f, as \operatorname{cl} f
@@ -22259,6 +22344,22 @@ symbols:
   - latex: 'M_{\lambda f}'
     meaning: 'the Moreau envelope of a function f with the parameter \lambda > 0'
     concept: moreau-envelope
+    volume: C17
+  # C17 Convex Analysis, Chapter 6
+  - latex: '\hat\partial .(.)'
+    meaning: 'the Fréchet subdifferential of a function f at a point x, as \hat\partial f(x)'
+    concept: frechet-subdifferential
+    volume: C17
+  - latex: '. \rightrightarrows .'
+    meaning: 'a set-valued map, as F \colon X \rightrightarrows Y, which gives to each x a subset F(x) of Y'
+    volume: C17
+  - latex: '. \xrightarrow{e} .'
+    meaning: 'the sequence of functions epi-converges, as f_k \xrightarrow{e} f'
+    concept: epi-convergence
+    volume: C17
+  - latex: '\operatorname{reg} .(.)'
+    meaning: 'the modulus of metric regularity of a set-valued map F at \bar x for \bar y, as \operatorname{reg} F(\bar x \mid \bar y)'
+    concept: metric-regularity
     volume: C17
   # F10 Topos Theory, Chapter 1
   - latex: 'f_!'
@@ -22343,4 +22444,22 @@ symbols:
     volume: F10
   - latex: '\mathsf{CHaus}'
     meaning: the category of the compact Hausdorff spaces and the continuous maps
+    volume: F10
+  # D13 Posets, Lattices and Matroids, Chapter 2
+  - latex: '\overline{r}(.)'
+    meaning: 'the average position of an element x over all linear extensions of a finite poset, as \overline{r}(x)'
+    concept: linear-extension
+    volume: D13
+  # F10 Topos Theory, Chapter 5
+  - latex: '\{\}_{.}'
+    meaning: 'the singleton map \{\}_B \colon B \to PB, the name of the diagonal of B'
+    concept: singleton-map
+    volume: F10
+  - latex: '\exists_{.}'
+    meaning: 'the direct image \exists_m \colon PA \to PX along a mono m \colon A \rightarrowtail X'
+    concept: beck-chevalley-condition
+    volume: F10
+  - latex: '\leq_N'
+    meaning: 'the order relation on a natural numbers object N'
+    concept: natural-numbers-object
     volume: F10
