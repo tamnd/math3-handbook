@@ -82,7 +82,7 @@ For all $n, m \ge 0$ there is an equivalence $S^n * S^m \simeq S^{n+m+1}$. The p
 :::
 
 ::: proof
-For each $k \ge 0$ there is an equivalence $\Sigma S^k \simeq S^{k+1}$. For $k = 0$ it is the inverse of @thm:hits-circle-suspension, and for $k \ge 1$ it is the identity, since $S^{k+1} \equiv \Sigma S^k$ by @def:hits-spheres. Fix $m$. We use induction on $n$.
+For each $k \ge 0$ there is an equivalence $\Sigma S^k \simeq S^{k+1}$. For $k = 0$ it is the inverse of @thm:hits-circle-suspension, and for $k \ge 1$ it is the identity, since $S^{k+1} \equiv \Sigma S^k$ by @def:hits-spheres. Fix $m$. We use induction on $n$. Some sums, such as $0 + m$ and $m$, are equal only by a path in $\mathbb{N}$. There, transport in the family $k \mapsto S^k$ gives the change of index.
 
 For $n = 0$ we have $S^0 \equiv \mathbf{2}$, and @prop:hits-join-two with $A := S^m$, inverted, gives $\mathbf{2} * S^m \simeq \Sigma S^m$. Then $\Sigma S^m \simeq S^{m+1}$.
 

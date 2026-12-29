@@ -5,12 +5,12 @@ title: Summary
 - A higher inductive type has point constructors and path constructors. Its induction rule computes on points by a judgement and on paths only by a named path (@def:hits-circle, @pit:hits-loop-rule).
 - A map out of the circle is a point with a loop, and a section is a point with a loop over $\mathrm{loop}$ (@thm:hits-circle-universal). The loop is not $\mathrm{refl}$, since the circle acts on $\mathbf{2}$ by the swap (@prop:hits-loop-nontrivial, @ex:hits-circle-swap).
 - The homotopy pushout of a span glues two types along a third (@def:hits-pushout). A map out of it is a cocone (@thm:hits-pushout-universal), and paths between cocones are squares (@prop:hits-cocone-paths). Equivalent spans have equivalent pushouts, by univalence (@prop:hits-pushout-equivalence).
-- The coequalizer of two maps is a pushout, and a map out of it is a map with a path between the two composites (@def:hits-coequalizer, @prop:hits-coequalizer-universal). A section over it is a section over $A$ with paths over $\kappa$ (@cor:hits-coequalizer-induction).
+- The coequalizer of two maps is a pushout, and a map out of it is a map with a path between the two composites (@def:hits-coequalizer, @prop:hits-coequalizer-universal). A section over $A$ with paths over $\kappa$ gives a section over it (@cor:hits-coequalizer-induction).
 - The suspension, the join, the wedge and the cofiber are pushouts (@def:hits-suspension, @def:hits-join-wedge-cofiber). The circle is the suspension of $\mathbf{2}$, and the join with $\mathbf{2}$ is the suspension (@thm:hits-circle-suspension, @prop:hits-join-two).
 - The spheres are $S^0 := \mathbf{2}$, the circle $S^1$, and $S^{n+1} := \Sigma S^n$ for $n \ge 1$ (@def:hits-spheres). Pointed maps out of $\Sigma A$ are pointed maps into a loop space, and pointed maps out of $S^n$ are the elements of $\Omega^n$ (@thm:hits-suspension-loops).
 - Two types with naturally equivalent maps out are equivalent (@lem:hits-yoneda). A type of data with a function $D(h)$ is enough for the comparison (@cor:hits-yoneda-data).
 - The total space of a family over a pushout is the pushout of the total span (@thm:hits-flattening). Over a coequalizer it is again a coequalizer, and over the circle it is a coequalizer (@cor:hits-flattening-coequalizer, @cor:hits-flattening-circle).
-- A suspension moves out of a join, and the join of two circles is $S^3$ (@prop:hits-join-suspension, @cor:hits-join-circles). The proof compares maps out and leaves the paths between paths to path induction (@lem:hits-glue-square).
+- A suspension moves out of a join, and the join of two circles is $S^3$ (@prop:hits-join-suspension, @cor:hits-join-circles). By induction, $S^n * S^m \simeq S^{n+m+1}$ for all $n, m \ge 0$ (@cor:hits-join-of-spheres). The proof compares maps out and leaves the paths between paths to path induction (@lem:hits-glue-square).
 
 ## Symbols
 
