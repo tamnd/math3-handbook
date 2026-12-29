@@ -9065,3 +9065,77 @@
     vi: [các tính chất thứ tự chặt]
   home: F8/12-stability-forking/08-stbl-map
   prerequisites: [complete-theory]
+# F10 Topos Theory, Chapter 1
+- id: subpresheaf
+  term:
+    en: subpresheaf
+    vi: tiền bó con
+  forms:
+    en: [subpresheaves]
+    vi: [các tiền bó con]
+  home: F10/01-presheaf-categories/03-pshf-by-stages
+  prerequisites: [presheaf]
+  mathlib: CategoryTheory.Subfunctor
+- id: global-element
+  term:
+    en: global element
+    vi: phần tử toàn cục
+  forms:
+    en: [global elements]
+    vi: [các phần tử toàn cục]
+  home: F10/01-presheaf-categories/03-pshf-by-stages
+  prerequisites: [presheaf, terminal-object]
+- id: sieve
+  term:
+    en: sieve
+    vi: sàng
+  forms:
+    en: [sieves]
+    vi: [các sàng]
+  home: F10/01-presheaf-categories/04-pshf-sieves
+  prerequisites: [presheaf, subpresheaf]
+  mathlib: CategoryTheory.Sieve
+- id: subobject-classifier
+  term:
+    en: subobject classifier
+    vi: bộ phân loại vật con
+  forms:
+    en: [subobject classifiers]
+    vi: [các bộ phân loại vật con]
+  home: F10/01-presheaf-categories/04-pshf-sieves
+  prerequisites: [subobject, terminal-object, monomorphism]
+  mathlib: CategoryTheory.Subobject.Classifier
+- id: truth-value-object
+  term:
+    en: object of truth values
+    vi: vật các giá trị chân lý
+  forms:
+    en: [objects of truth values]
+    vi: [các vật các giá trị chân lý]
+  home: F10/01-presheaf-categories/04-pshf-sieves
+  prerequisites: [subobject-classifier, truth-value]
+- id: power-object
+  term:
+    en: power object
+    vi: vật tập lũy thừa
+  forms:
+    en: [power objects]
+    vi: [các vật tập lũy thừa]
+  home: F10/01-presheaf-categories/06-pshf-exponentials
+  prerequisites: [subobject-classifier, exponential-object]
+- id: heyting-algebra
+  term:
+    en: Heyting algebra
+    vi: đại số Heyting
+  forms:
+    en: [Heyting algebras]
+    vi: [các đại số Heyting]
+  home: F10/01-presheaf-categories/07-pshf-heyting
+  prerequisites: [partial-order, boolean-algebra]
+  mathlib: HeytingAlgebra
+- id: heyting-implication
+  term:
+    en: Heyting implication
+    vi: phép kéo theo Heyting
+  home: F10/01-presheaf-categories/07-pshf-heyting
+  prerequisites: [heyting-algebra]
