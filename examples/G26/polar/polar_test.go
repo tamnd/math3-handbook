@@ -172,6 +172,10 @@ func TestQuadrilateral(t *testing.T) {
 	near(t, "moment of (Q - s)° at s, y", m.Y, 0, 1e-12)
 	t.Logf("s(Q) = (%.6f, %.6f), centroid = (%.6f, %.6f)", s.X, s.Y, c.X, c.Y)
 	t.Logf("area %.6f, M(Q) %.6f, P(Q) %.6f", Area(Q), PolarArea(Q, s), Product(Q))
+	near(t, "s(Q), first coordinate", s.X, 0.845299, 1e-6)
+	near(t, "s(Q), second coordinate", s.Y, 0.788675, 1e-6)
+	near(t, "M(Q)", PolarArea(Q, s), 2.598076, 1e-6)
+	near(t, "P(Q)", Product(Q), 7.794229, 1e-6)
 	for _, d := range []Point{{0.01, 0}, {0, 0.01}, {-0.01, 0.01}} {
 		if PolarArea(Q, s.Add(d)) <= PolarArea(Q, s) {
 			t.Errorf("s(Q) is not the least point")
