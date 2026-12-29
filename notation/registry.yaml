@@ -4361,7 +4361,7 @@ symbols:
       - scope: D7/10-flag-algebras
         meaning: 'a type, a graph with the vertices 1, ..., k'
       - scope: P6
-        meaning: 'a stopping time in Chapters 1 to 4 and 7 to 9, the diffusion coefficient in Chapters 5, 6 and 12, and the volatility in Chapters 10 and 11'
+        meaning: 'a stopping time in Chapters 1 to 4 and 7 to 9, the diffusion coefficient in Chapters 5, 6, 10 and 12, and the volatility in Chapters 10 and 11'
       - scope: C9/03-symmetric-encryption
         meaning: 'the number of blocks of all messages together'
       - scope: F14/04-hopf-algebras

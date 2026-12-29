@@ -3,7 +3,7 @@ title: Stochastic Calculus
 slug: stochastic-calculus
 level: graduate
 year: 5
-budget: 450
+budget: 415
 prerequisites: [P4, N7]
 lean_lib: P6
 chapters:
