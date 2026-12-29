@@ -713,6 +713,8 @@ symbols:
         meaning: the sign function on R, with the value -1 for x < 0, 0 for x = 0 and 1 for x > 0
       - scope: P6
         meaning: 'the sign function on R with the value -1 for x at most 0 and 1 for x > 0, as in Tanaka''s formula'
+      - scope: D9/05-testing-and-learning
+        meaning: 'the sign of a real number t, with the value 1 for t at least 0 and -1 for t < 0'
   - latex: 'M_{.}'
     meaning: the minor of a square matrix for row i and column j
     concept: minor
@@ -9971,6 +9973,8 @@ symbols:
     local:
       - scope: C9/10-learning-with-errors
         meaning: 'the least distance from $t$ to a point of $L$'
+      - scope: D9/05-testing-and-learning
+        meaning: 'the distance between two functions f and g on the cube, the fraction of the points x with f(x) \ne g(x)'
   - latex: '\mathcal{H}^{.}'
     meaning: the s-dimensional Hausdorff measure on a metric space
     concept: hausdorff-measure
@@ -21968,6 +21972,15 @@ symbols:
     meaning: the recession cone of a closed convex set C
     concept: recession-cone
     volume: C17
+  # D9 Boolean Functions, Chapter 5
+  - latex: 'W_{S \mid k}[f]'
+    meaning: 'the weight of the prefix S at level k, the sum of \hat{f}(U)^2 over the sets U with U \cap [k] = S'
+    concept: goldreich-levin-algorithm
+    volume: D9
+  - latex: '\lVert \hat{f} \rVert_1'
+    meaning: 'the Fourier 1-norm of f, the sum of \lvert \hat{f}(S) \rvert over all sets S'
+    concept: spectral-one-norm
+    volume: D9
   # C17 Convex Analysis, Chapter 2
   - latex: '\operatorname{cl} .'
     meaning: the lower semicontinuous hull of a function f, as \operatorname{cl} f
