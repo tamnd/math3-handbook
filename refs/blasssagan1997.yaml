@@ -1,0 +1,13 @@
+key: blasssagan1997
+type: article
+authors: [Andreas Blass, Bruce E. Sagan]
+title: "Möbius functions of lattices"
+journal: Advances in Mathematics
+volume: 127
+number: 1
+year: 1997
+pages: 94-123
+doi: 10.1006/aima.1997.1616
+arxiv: "math/9801009"
+open: true
+note: Introduces the sets of atoms that are bounded below, and writes the Möbius function of any finite lattice as a signed count of the sets of atoms without such a subset, for any partial order of the atoms.

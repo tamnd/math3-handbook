@@ -15,3 +15,7 @@ chapters:
   - 06-internal-logic
   - 07-geometric-morphisms
   - 08-lawvere-tierney
+  - 09-cohen-topos
+  - 10-classifying-toposes
+  - 11-effective-topos
+  - 12-mathlib

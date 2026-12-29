@@ -30,7 +30,7 @@ Khi học xong cuốn sách, bạn có thể:
 - nói những gì đã biết về đường kính của các tập đa diện, và từ các đa diện con thoi dài dựng những đa diện lồi vượt quá cận của Hirsch;
 - viết một bài toán thành một quy hoạch nón với nón Lorentz, nón mũ và nón nửa xác định dương;
 - sửa một quy hoạch nửa xác định có khe đối ngẫu, bằng phép rút gọn mặt;
-- kiểm tra một đa thức có hypebolic hay không, và viết ra nón và hàm chắn của nó;
+- kiểm tra một đa thức có hyperbolic hay không, và viết ra nón và hàm chắn của nó;
 - tính tham số của một hàm chắn, và chứng minh số bước của một phương pháp bám đường mà chỉ dựa vào hàm chắn đó.
 
 ## Cuốn sách này dành cho ai
@@ -95,7 +95,7 @@ Phần I, Chương 1 đến 4, là giải tích lồi trong không gian vô hạ
 
 Phần II, Chương 5 và 6, đi từ các hàm sang các toán tử, rồi bỏ giả thiết lồi. Chương 5 nghiên cứu các toán tử đơn điệu cực đại, các giải thức của chúng, và các phương pháp tách một bài toán thành hai bài toán dễ hơn. Chương 6 là giải tích biến phân: các nón pháp tuyến và các dưới gradient khi không có tính lồi, và tính chính quy mêtric.
 
-Phần III, Chương 7 đến 10, nói về quy hoạch tuyến tính và quy hoạch nón. Chương 7 trình bày các tập đa diện, độ lớn của các số trong một bài toán quy hoạch tuyến tính, phương pháp ellipsoid và đường kính. Chương 8 cho thấy những bài toán nào viết được bằng một nón. Chương 9 chứng minh đối ngẫu nón và sửa các khe đối ngẫu bằng phép rút gọn mặt. Chương 10 nói về các đa thức hypebolic. Định thức của một ma trận đối xứng là một đa thức như vậy, và nón của nó là nón các ma trận nửa xác định dương.
+Phần III, Chương 7 đến 10, nói về quy hoạch tuyến tính và quy hoạch nón. Chương 7 trình bày các tập đa diện, độ lớn của các số trong một bài toán quy hoạch tuyến tính, phương pháp ellipsoid và đường kính. Chương 8 cho thấy những bài toán nào viết được bằng một nón. Chương 9 chứng minh đối ngẫu nón và sửa các khe đối ngẫu bằng phép rút gọn mặt. Chương 10 nói về các đa thức hyperbolic. Định thức của một ma trận đối xứng là một đa thức như vậy, và nón của nó là nón các ma trận nửa xác định dương.
 
 Phần IV, Chương 11 và 12, nói về các phương pháp điểm trong. Chương 11 xây dựng các hàm chắn tự tương hợp và các quy tắc tính của chúng. Nó chứng minh rằng mỗi tập lồi đóng có số chiều $n$ và không chứa đường thẳng nào đều có một hàm chắn với tham số không quá $n + 1$. Chương 12 đi theo đường trung tâm và chứng minh cột mốc.
 
@@ -112,7 +112,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 | Dưới vi phân khi không có tính lồi | 1.2 đến 1.4, 2.2 đến 2.5, 3.2 đến 3.5 và 6.2 đến 6.8 |
 | Hình học của quy hoạch tuyến tính | 7.2 đến 7.7 |
 | Quy hoạch nón và phép rút gọn mặt | 1.2 đến 1.5, 1.7, 1.8, 2.2 đến 2.5, 3.2, 3.3, 4.2 đến 4.4, 8.2, 8.3, 8.5 đến 8.7, 9.2, 9.3 và 9.5 đến 9.7 |
-| Đa thức hypebolic | 1.2 đến 1.4, 2.2 đến 2.4, 3.2, 3.3, 4.2, 4.3, 8.2, 8.3, 8.5 và 10.2 đến 10.7 |
+| Đa thức hyperbolic | 1.2 đến 1.4, 2.2 đến 2.4, 3.2, 3.3, 4.2, 4.3, 8.2, 8.3, 8.5 và 10.2 đến 10.7 |
 | Một khóa học một học kỳ | 1.2 đến 1.8, 2.2 đến 2.7, 3.2 đến 3.5, 4.2 đến 4.5, 5.2 đến 5.4, 5.7, 5.8, 8.2, 9.2, 9.3, 9.5, 9.6, 11.2 đến 11.4 và 12.2 đến 12.4 |
 
 Lộ trình ngắn nhất đến cột mốc bắt đầu từ C4. Nó giả định rằng hàm chắn đã được cho sẵn. Lộ trình thứ hai còn xây dựng các hàm chắn cho các nón thường gặp và cho mỗi miền lồi không chứa đường thẳng nào.

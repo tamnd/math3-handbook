@@ -1,0 +1,9 @@
+title: "Dàn, bao đóng và điểm bất động"
+budget: 32
+concepts: [complete-lattice, order-preserving-map, lattice-ideal, lattice-filter, knaster-tarski-theorem, closure-operator, compact-element, algebraic-closure-operator, algebraic-lattice, polarity, dedekind-macneille-completion]
+figures: [a14-ltc-opening, a14-ltc-divisors, a14-ltc-partitions, a14-ltc-fixed-points, a14-ltc-closure, a14-ltc-compact, a14-ltc-polarity]
+sources: [burrissankappanavar1981, tarski1955, davis1955, macneille1937, scott1972, mathlib2026]
+source: content/A14-lattices-universal-algebra/01-lattices-and-closure/chapter.yaml
+source_hash: "d9452157"
+translator: agent
+reviewed_by: ""

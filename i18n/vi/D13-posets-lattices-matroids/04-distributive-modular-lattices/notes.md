@@ -18,7 +18,7 @@ Năm 1954, R. P. Dilworth chứng minh rằng trong một dàn môđula hữu h�
 
 Chương 5 chứng minh định lý Birkhoff: mỗi dàn phân phối hữu hạn là dàn các tập dưới của tập sắp thứ tự gồm các phần tử bất khả quy đối với hội của nó. Chương 6 tính các hàm Möbius của các dàn, với các định lý của Weisner và Crapo. Chương 8 định nghĩa các matroid, và Chương 9 chỉ ra rằng các dàn các phẳng của chúng chính là các dàn nửa môđula hữu hạn đồng thời là dàn nguyên tử. Dàn phân hoạch $\Pi_n$ và các không gian con của $\mathbb{F}_q^n$ là các ví dụ chính ở đó.
 
-Cuốn A14 xem các dàn là các đại số: các quan hệ tương đẳng, các đa tạp các đại số, các dàn tự do và các phép đối ngẫu của Stone và Priestley cho các dàn phân phối vô hạn.
+Cuốn A14 xem các dàn là các đại số: các quan hệ đồng dư, các đa tạp các đại số, các dàn tự do và các phép đối ngẫu của Stone và Priestley cho các dàn phân phối vô hạn.
 
 ## Sách khác
 
