@@ -9305,3 +9305,31 @@
     vi: [truyền thuyết, các truyền thuyết]
   home: F12/01-sources-and-methods/06-srcm-legends
   prerequisites: [primary-source]
+# F12 History of Mathematics, Chapter 2
+- id: sexagesimal-place-value
+  term:
+    en: sexagesimal place-value notation
+    vi: cách ghi số theo vị trí cơ số 60
+  forms:
+    en: [sexagesimal notation, base sixty]
+    vi: [cơ số 60]
+  home: F12/02-mesopotamia-and-egypt/02-meso-sexagesimal
+  prerequisites: [place-value]
+- id: regular-sexagesimal-number
+  term:
+    en: regular number (base sixty)
+    vi: số chính quy (cơ số 60)
+  forms:
+    en: [regular numbers (base sixty)]
+    vi: [các số chính quy (cơ số 60)]
+  home: F12/02-mesopotamia-and-egypt/02-meso-sexagesimal
+  prerequisites: [prime-factorization, sexagesimal-place-value]
+- id: reciprocal-table
+  term:
+    en: table of reciprocals
+    vi: bảng nghịch đảo
+  forms:
+    en: [tables of reciprocals]
+    vi: [các bảng nghịch đảo]
+  home: F12/02-mesopotamia-and-egypt/02-meso-sexagesimal
+  prerequisites: [reciprocal, sexagesimal-place-value]
