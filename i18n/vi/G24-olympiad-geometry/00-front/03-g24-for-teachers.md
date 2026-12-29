@@ -25,7 +25,7 @@ Nếu bạn chỉ có nửa năm, hãy dạy từ Chương 1 đến Chương 5 v
 Những cách mở đầu này dùng được với một nhóm mới, vì câu hỏi chỉ cần thước thẳng và compa.
 
 - Chương 2: vẽ ba đường cao của một tam giác. Có bao nhiêu đường tròn đi qua bốn trong bảy điểm?
-- Chương 3: vẽ ba đường tròn, trong đó hai đường tròn bất kỳ cắt nhau tại hai điểm, và vẽ ba dây chung.
+- Chương 3: vẽ ba đường tròn, trong đó hai đường tròn bất kỳ cắt nhau tại hai điểm, và vẽ ba dây cung chung.
 - Chương 10: vẽ một chuỗi đường tròn nằm giữa hai đường tròn. Chuỗi có khép kín không?
 - Chương 11: vẽ các tiếp tuyến của một đường tròn từ một điểm mà chỉ dùng thước thẳng.
 

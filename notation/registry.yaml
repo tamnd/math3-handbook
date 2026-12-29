@@ -1967,6 +1967,9 @@ symbols:
         meaning: the projective closure of an affine variety X, as \overline{X}
       - scope: N12
         meaning: the closure of a closable operator A
+      - scope: G24
+        meaning: 'the directed length from A to B on a line with a ruler, as \overline{AB}'
+        concept: directed-length
       - scope: F10/03-sheaves-sites
         meaning: 'the closure of a sieve S, or of a subpresheaf, for a Grothendieck topology, as \overline{S}'
   - latex: '\lvert . \rvert'
@@ -22318,6 +22321,11 @@ symbols:
     meaning: 'the power object Omega^X of a presheaf X'
     concept: power-object
     volume: F10
+  # G24 Olympiad Geometry, Chapter 3
+  - latex: '\operatorname{pow}(., .)'
+    meaning: 'the power |OP|^2 - \rho^2 of a point P with respect to a circle with centre O and radius \rho, as \operatorname{pow}(P, \Gamma)'
+    concept: power-of-a-point
+    volume: G24
   # D13 Posets, Lattices and Matroids, Chapter 1
   - latex: '. \lessdot .'
     meaning: 'y covers x in a partial order: x < y, and no z has x < z < y, as x \lessdot y'
