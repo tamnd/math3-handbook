@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G26-convex-geometry/02-convex-bodies/solutions.md
-source_hash: "x"
+source_hash: "ffc271af"
 translator: agent
 reviewed_by: ""
 ---

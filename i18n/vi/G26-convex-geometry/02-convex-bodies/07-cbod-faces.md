@@ -1,7 +1,7 @@
 ---
 title: "Mặt, pháp tuyến và điểm lộ"
 source: content/G26-convex-geometry/02-convex-bodies/07-cbod-faces.md
-source_hash: "x"
+source_hash: "3e3e31c3"
 translator: agent
 reviewed_by: ""
 ---
