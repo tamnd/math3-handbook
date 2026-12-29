@@ -1,0 +1,13 @@
+key: mimramoleon2026
+type: inproceedings
+authors: [Samuel Mimram, Émile Oleon]
+title: "Classifying covering types in homotopy type theory"
+booktitle: 34th EACSL Annual Conference on Computer Science Logic (CSL 2026)
+series: LIPIcs
+publisher: Schloss Dagstuhl, Leibniz-Zentrum für Informatik
+volume: 363
+year: 2026
+pages: "21:1-21:20"
+doi: 10.4230/LIPIcs.CSL.2026.21
+open: true
+note: Formalizes the Galois correspondence between coverings and subgroups of the fundamental group in homotopy type theory, with an n-dimensional generalization of coverings, and classifies the coverings of lens spaces.

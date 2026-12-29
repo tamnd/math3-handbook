@@ -15,8 +15,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{U}_i^{\le 0}$ | the type of sets in the universe $\mathcal{U}_i$ | @sec:hfib-coverings |
-| $\mathrm{Cov}(A)$ | the type of coverings of $A$, the families $A \to \mathcal{U}_i^{\le 0}$ | @sec:hfib-coverings |
+| $\mathcal{U}_i^{\leq 0}$ | the type of sets in the universe $\mathcal{U}_i$ | @sec:hfib-coverings |
+| $\mathrm{Cov}(A)$ | the type of coverings of $A$, the families $A \to \mathcal{U}_i^{\leq 0}$ | @sec:hfib-coverings |
 | $\mathrm{Act}(G)$ | the type of sets with an action of the group $G$ | @sec:hfib-coverings |
 | $g \cdot x$ | the action of $g$ on $x$ | @sec:hfib-coverings |
 | $\delta$ | the map $\Omega(B, b_0) \to \mathrm{fib}_f(b_0)$, $q \mapsto (e_0, f_0 \bullet q)$ | @sec:hfib-fibres |

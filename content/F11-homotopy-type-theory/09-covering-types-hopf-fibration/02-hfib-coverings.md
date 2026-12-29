@@ -6,10 +6,10 @@ In @ex:scir-double of Chapter 8 a family over $S^1$ has the fiber $\mathbf{2}$, 
 
 ## Coverings and actions
 
-Recall from @thm:ntyp-type-of-types that $\mathcal{U}_i^{\le 0} := \sum_{X : \mathcal{U}_i} \mathrm{isSet}(X)$ is the type of sets in $\mathcal{U}_i$. We write $X$ for an element $(X, \sigma)$.
+Recall from @thm:ntyp-type-of-types that $\mathcal{U}_i^{\leq 0} := \sum_{X : \mathcal{U}_i} \mathrm{isSet}(X)$ is the type of sets in $\mathcal{U}_i$. We write $X$ for an element $(X, \sigma)$.
 
 ::: definition def:hfib-covering (Covering of a type) {lean="none: Lean's types are sets up to the proof irrelevant equality of Prop, so a family of sets over a higher type has no counterpart there"}
-Let $A : \mathcal{U}_i$. A **covering of a type** $A$ is a family $P : A \to \mathcal{U}_i^{\le 0}$ of sets. The type of coverings of $A$ is $\mathrm{Cov}(A) := (A \to \mathcal{U}_i^{\le 0})$, a type of $\mathcal{U}_{i+1}$. A map of coverings $P \to P'$ is a family $h : \prod_{a : A} (P(a) \to P'(a))$.
+Let $A : \mathcal{U}_i$. A **covering of a type** $A$ is a family $P : A \to \mathcal{U}_i^{\leq 0}$ of sets. The type of coverings of $A$ is $\mathrm{Cov}(A) := (A \to \mathcal{U}_i^{\leq 0})$, a type of $\mathcal{U}_{i+1}$. A map of coverings $P \to P'$ is a family $h : \prod_{a : A} (P(a) \to P'(a))$.
 :::
 
 In Volume G5 a covering is a map $p : \tilde X \to X$ with a local condition (@def:covr-covering). Here no condition is needed: the total space $\sum_{a : A} P(a)$ with its first projection plays the part of $p$, and the fibers are sets.
@@ -75,7 +75,7 @@ Step 5. Let $P$ be a covering, $X := \Phi(P)$ and $Q := \Psi(X)$. For $a : A$ de
 $$ \mathrm{transport}^P(q, y) = \mathrm{transport}^P(p \bullet q^{-1} \bullet q, x) = \mathrm{transport}^P(p, x) . $$
 Over $a_0$, the map $\tau_{a_0}$ agrees with the map $v$ of Step 4: $v([(x, \lvert p \rvert_0)]) = \lvert p^{-1} \rvert_0 \cdot x \equiv \mathrm{transport}^P((p^{-1})^{-1}, x)$, and $(p^{-1})^{-1} = p$. A path in the set $P(a_0)$ is a proposition, so $\tau_{a_0} \sim v$ by quotient induction. By Step 4 and @lem:eqvt-homotopic-equivalence, $\tau_{a_0}$ is an equivalence.
 
-Now let $E(a) := \mathrm{biinv}(\tau_a)$, a family of propositions by part 2 of @thm:uafe-equivalence-property. The type $A$ is $0$-connected, so the map $\hat a_0 : \mathbf{1} \to A$ is $(-1)$-connected by @prop:trnc-point-connected. Part 1 of @thm:trnc-connected-induction with $n = -1$ turns the element of $E(a_0)$ into an element of $\prod_{a : A} E(a)$. So each $\tau_a$ is an equivalence. Univalence for $\mathcal{U}_i$ gives paths $Q(a) = P(a)$ in $\mathcal{U}_i$, @prop:ntyp-subtype-paths turns them into paths in $\mathcal{U}_i^{\le 0}$, and function extensionality gives $\Psi(\Phi(P)) = P$.
+Now let $E(a) := \mathrm{biinv}(\tau_a)$, a family of propositions by part 2 of @thm:uafe-equivalence-property. The type $A$ is $0$-connected, so the map $\hat a_0 : \mathbf{1} \to A$ is $(-1)$-connected by @prop:trnc-point-connected. Part 1 of @thm:trnc-connected-induction with $n = -1$ turns the element of $E(a_0)$ into an element of $\prod_{a : A} E(a)$. So each $\tau_a$ is an equivalence. Univalence for $\mathcal{U}_i$ gives paths $Q(a) = P(a)$ in $\mathcal{U}_i$, @prop:ntyp-subtype-paths turns them into paths in $\mathcal{U}_i^{\leq 0}$, and function extensionality gives $\Psi(\Phi(P)) = P$.
 
 Steps 4 and 5 show that $\Psi$ is an inverse of $\Phi$ with two homotopies, so $\Phi$ is an equivalence.
 :::

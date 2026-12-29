@@ -1408,6 +1408,9 @@ symbols:
       - scope: A15/06-frobenius-groups
         meaning: 'a complement of a Frobenius group'
         concept: frobenius-complement
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the Hopf construction on an H-space A, a family over \Sigma A with the fiber A over both poles'
+        concept: hopf-construction
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1768,6 +1771,9 @@ symbols:
         meaning: 'a positive measure on the line with finite moments and an infinite support'
       - scope: N23/10-laplace-transform
         meaning: 'the positive measure on [0, \infty) in Bernstein''s theorem'
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the product \mu : A \times A \to A of an H-space'
+        concept: h-space
 
   # S22 Chapter 5
   - latex: 'z'
@@ -7847,6 +7853,9 @@ symbols:
         meaning: the homomorphism of G_i/G_{i+1} given by sigma -> sigma(Pi)/Pi, as \theta_i
       - scope: P6/06-martingale-problem
         meaning: 'the path t -> X_{\tau + t} after a stopping time tau, as \theta_\tau X; for a Brownian path the increments w(t + .) - w(t), as \theta_t w'
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the equivalence from \Omega^k of a fiber to the fiber of \Omega^k of the map, as \theta_k'
+        concept: long-exact-sequence-of-types
   # C3 Numerical Linear Algebra, Chapter 4
   - latex: '\beta'
     meaning: the number 2/(v^T v) stored with a Householder vector v
@@ -9642,6 +9651,9 @@ symbols:
         meaning: 'the operator e^\varphi \partial e^{-\varphi} on functions of one complex variable'
       - scope: D9/09-invariance-principle
         meaning: '9^k times the sum of the squares of the influences of a multilinear polynomial'
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the map \Omega(B, b_0) \to \mathrm{fib}_f(b_0), q \mapsto (e_0, f_0 \bullet q), of a pointed map f'
+        concept: fibre-sequence
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -14010,6 +14022,9 @@ symbols:
       - scope: C17/06-variational-analysis
         meaning: 'the Clarke subdifferential and the limiting subdifferential of a function f at x, as \partial_C f(x) and \partial_L f(x)'
         concept: clarke-subdifferential
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the connecting map \pi_{k+1}(B) \to \pi_k(F) of a pointed map, \partial_k := \pi_k(\delta)'
+        concept: long-exact-sequence-of-types
   - latex: '\mathcal{K}'
     meaning: a simplicial complex, a set of finite nonempty subsets of a vertex set that contains each nonempty subset of its members
     concept: simplicial-complex
@@ -23414,4 +23429,13 @@ symbols:
     volume: F11
   - latex: '\mathrm{pt}'
     meaning: 'the point of the bouquet W_A'
+    volume: F11
+  # F11 Homotopy Type Theory, Chapter 9
+  - latex: '\mathrm{Cov}(.)'
+    meaning: 'the type of coverings of a type A, the families A \to \mathcal{U}_i^{\leq 0}'
+    concept: covering-type
+    volume: F11
+  - latex: '\mathrm{Act}(.)'
+    meaning: 'the type of sets with an action of a group G'
+    concept: group-action
     volume: F11

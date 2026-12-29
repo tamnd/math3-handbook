@@ -80,7 +80,7 @@ The groups of $\mathbf{1}$ are trivial. So for $k \ge 1$ exactness on both sides
 :::
 
 ::: solution exr:hfib-circle-route
-Let $m$ be an action of $\mathbb{Z}$ on a set $X$. Then $e := m(1, -)$ is an equivalence with the inverse $m(-1, -)$. Conversely, an equivalence $e$ gives the action $m(n, x) := e^n(x)$, and the laws hold by induction on the integers. By the product law, $m(n, -) = m(1, -)^n$ for each $n$, so the two maps are inverse. So $\mathrm{Act}(\mathbb{Z}) \simeq \sum_{X : \mathcal{U}_0^{\le 0}} (X \simeq X)$.
+Let $m$ be an action of $\mathbb{Z}$ on a set $X$. Then $e := m(1, -)$ is an equivalence with the inverse $m(-1, -)$. Conversely, an equivalence $e$ gives the action $m(n, x) := e^n(x)$, and the laws hold by induction on the integers. By the product law, $m(n, -) = m(1, -)^n$ for each $n$, so the two maps are inverse. So $\mathrm{Act}(\mathbb{Z}) \simeq \sum_{X : \mathcal{U}_0^{\leq 0}} (X \simeq X)$.
 
 The isomorphism $\pi_1(S^1) \cong \mathbb{Z}$ of @cor:scir-circle-groups gives $\mathrm{Act}(\pi_1(S^1)) \simeq \mathrm{Act}(\mathbb{Z})$, and @thm:hfib-coverings gives $\mathrm{Cov}(S^1) \simeq \mathrm{Act}(\pi_1(S^1))$. A three-sheeted covering is therefore merely a pair $(\mathrm{Fin}(3), \sigma)$, and as in @ex:hfib-circle-three two such pairs are merely equal exactly when the permutations are conjugate. So there are three classes.
 :::
