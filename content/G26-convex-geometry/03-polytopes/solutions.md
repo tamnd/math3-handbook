@@ -28,7 +28,7 @@ title: Solutions
 ::: answer chk:pltp-faces
 
 1. Number the rows $1$, $2$, $3$. The vertices $0$, $e_1$ and $e_2$ have the active sets $\{1, 2\}$, $\{2, 3\}$ and $\{1, 3\}$. The edges $[0, e_1]$, $[0, e_2]$ and $[e_1, e_2]$ are $P_{\{2\}}$, $P_{\{1\}}$ and $P_{\{3\}}$. The triangle is $P_\varnothing$, and the empty face is $P_{\{1, 2, 3\}}$.
-2. No. Only the row $x_1 \le 1$ is active at $(1, 0, 0)$. Its normal $e_1$ spans a space of rank $1 < 3$, so the point is not a vertex. It is the center of a facet.
+2. No. Only the row $x_1 \le 1$ is active at $(1, 0, 0)$. Its normal $e_1$ spans a space of dimension $1 < 3$, so the point is not a vertex. It is the center of a facet.
 3. The active rows at $(1, 1, 1)$ are $x_i \le 1$ for $i = 1, 2, 3$. By @lem:pltp-normal-cone the normal cone is $\operatorname{pos}\{e_1, e_2, e_3\}$, the set of $u$ with $u \ge 0$.
 :::
 
@@ -207,7 +207,7 @@ For $u = \sum_{i \in I(x)} a_i$ we get $\langle z, u \rangle \le \sum_{i \in I(x
 ::: solution exr:pltp-simplex-section
 Let $P \subseteq \mathbb{R}^n$ be a polytope with interior points. By @thm:pltp-main, $P = \{ x : \langle a_i, x \rangle \le b_i, \ i = 1, \dots, m \}$. A row with $a_i = 0$ is $0 \le b_i$, which holds, so we drop it and take all $a_i \ne 0$.
 
-Step 1: $\operatorname{pos}\{a_1, \dots, a_m\} = \mathbb{R}^n$. If some $b$ is not in this cone, @cor:pltp-farkas gives a $y$ with $\langle a_i, y \rangle \le 0$ for all $i$ and $\langle b, y \rangle > 0$. Then $y \ne 0$ and $x + t y \in P$ for $x \in P$ and all $t \ge 0$. This is false, since $P$ is bounded.
+Step 1: $\operatorname{pos}\{a_1, \dots, a_m\} = \mathbb{R}^n$. If some $q$ is not in this cone, @cor:pltp-farkas gives a $y$ with $\langle a_i, y \rangle \le 0$ for all $i$ and $\langle q, y \rangle > 0$. Then $y \ne 0$ and $x + t y \in P$ for $x \in P$ and all $t \ge 0$. This is false, since $P$ is bounded.
 
 Step 2: some $\lambda$ with all $\lambda_i > 0$ has $\sum_i \lambda_i a_i = 0$. By step 1, for each $j$ we have $-a_j = \sum_i \mu^{(j)}_i a_i$ with $\mu^{(j)} \ge 0$. The sum over $j$ gives $\sum_i (1 + \sum_j \mu^{(j)}_i) a_i = 0$.
 

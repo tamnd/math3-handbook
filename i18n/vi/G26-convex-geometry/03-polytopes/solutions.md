@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G26-convex-geometry/03-polytopes/solutions.md
-source_hash: "7ecbb557"
+source_hash: "2503cb2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ reviewed_by: ""
 ::: answer chk:pltp-faces
 
 1. Đánh số các hàng là $1$, $2$, $3$. Các đỉnh $0$, $e_1$ và $e_2$ có các tập tích cực $\{1, 2\}$, $\{2, 3\}$ và $\{1, 3\}$. Các cạnh $[0, e_1]$, $[0, e_2]$ và $[e_1, e_2]$ là $P_{\{2\}}$, $P_{\{1\}}$ và $P_{\{3\}}$. Tam giác là $P_\varnothing$, và mặt rỗng là $P_{\{1, 2, 3\}}$.
-2. Không. Tại $(1, 0, 0)$ chỉ hàng $x_1 \le 1$ là tích cực. Pháp tuyến $e_1$ của hàng này sinh ra một không gian có hạng $1 < 3$, nên điểm đó không phải là đỉnh. Nó là tâm của một mặt tối đa.
+2. Không. Tại $(1, 0, 0)$ chỉ hàng $x_1 \le 1$ là tích cực. Pháp tuyến $e_1$ của hàng này sinh ra một không gian có số chiều $1 < 3$, nên điểm đó không phải là đỉnh. Nó là tâm của một mặt tối đa.
 3. Các hàng tích cực tại $(1, 1, 1)$ là $x_i \le 1$, $i = 1, 2, 3$. Theo @lem:pltp-normal-cone, nón pháp tuyến là $\operatorname{pos}\{e_1, e_2, e_3\}$, tức là tập các $u$ sao cho $u \ge 0$.
 :::
 
@@ -73,7 +73,7 @@ $$ -y \le 0 , \qquad y - 3x \le 0 , \qquad 2x - y \le 4 , \qquad x + 2y \le 7 . 
 
 Bốn điểm thỏa mãn bốn hàng, nên $P \subseteq Q$. Trên $Q$ ta có $y \ge 0$, $x \ge y/3 \ge 0$ và $x \le 7$, nên $Q$ bị chặn. Theo @prop:pltp-faces, phần 4, một đỉnh của $Q$ có hai hàng tích cực độc lập. Sáu cặp hàng cắt nhau tại $(0, 0)$, $(2, 0)$, $(7, 0)$, $(-4, -12)$, $(1, 3)$ và $(3, 2)$. Các điểm $(7, 0)$ và $(-4, -12)$ vi phạm một hàng. Vậy các đỉnh của $Q$ nằm trong số bốn điểm kia, và $Q = \operatorname{conv} \operatorname{vert} Q \subseteq P$.
 
-Vậy $P = Q$. Các đỉnh của nó là $(0, 0)$, $(2, 0)$, $(3, 2)$ và $(1, 3)$, vì mỗi điểm này nằm trong $Q$ và có hai hàng tích cực độc lập. Mỗi hàng xảy ra dấu bằng tại hai đỉnh, nên nó cho một cạnh, tức là một mặt tối đa. Theo @thm:pltp-facets, phần 2, bốn hàng này là các bất đẳng thức của các mặt tối đa. Chương trình của chúng tôi tìm được cùng bốn hàng đó.
+Vậy $P = Q$. Các đỉnh của nó là $(0, 0)$, $(2, 0)$, $(3, 2)$ và $(1, 3)$, vì mỗi điểm này nằm trong $Q$ và có hai hàng tích cực độc lập. Mỗi hàng thỏa mãn với dấu bằng tại hai đỉnh, nên nó cho một cạnh, tức là một mặt tối đa. Theo @thm:pltp-facets, phần 2, bốn hàng này là các bất đẳng thức của các mặt tối đa. Chương trình của chúng tôi tìm được cùng bốn hàng đó.
 :::
 
 ::: solution exr:pltp-four-rows
@@ -122,9 +122,9 @@ $$ x \le 2 , \quad y \le 2 , \quad 2x + y \le 3 , \quad x + 2y \le 3 , \quad x \
 
 Bốn hàng đầu đến từ tổng của hàng 2 và hàng 1, hàng 3 và hàng 1, hàng 2 và hàng 4, hàng 3 và hàng 4.
 
-Hai hàng $2x + y \le 3$ và $y \ge 0$ cho $x \le \frac32$, nên có thể bỏ hàng $x \le 2$. Theo cùng cách, có thể bỏ hàng $y \le 2$. Bốn hàng còn lại xảy ra dấu bằng trên các cạnh từ $(0, 0)$ đến $(0, \frac32)$, từ $(0, 0)$ đến $(\frac32, 0)$, từ $(\frac32, 0)$ đến $(1, 1)$ và từ $(0, \frac32)$ đến $(1, 1)$. Theo @thm:pltp-facets, phần 2, mỗi hàng trong số đó đều cần thiết. Các đỉnh của hình chiếu là $(0, 0)$, $(0, \frac32)$, $(\frac32, 0)$ và $(1, 1)$. Chẳng hạn, $(1, 1)$ đến từ điểm $(1, 1, 1)$.
+Hai hàng $2x + y \le 3$ và $y \ge 0$ cho $x \le \frac32$, nên có thể bỏ hàng $x \le 2$. Theo cùng cách, có thể bỏ hàng $y \le 2$. Bốn hàng còn lại thỏa mãn với dấu bằng trên các cạnh từ $(0, 0)$ đến $(0, \frac32)$, từ $(0, 0)$ đến $(\frac32, 0)$, từ $(\frac32, 0)$ đến $(1, 1)$ và từ $(0, \frac32)$ đến $(1, 1)$. Theo @thm:pltp-facets, phần 2, mỗi hàng trong số đó đều cần thiết. Các đỉnh của hình chiếu là $(0, 0)$, $(0, \frac32)$, $(\frac32, 0)$ và $(1, 1)$. Chẳng hạn, $(1, 1)$ đến từ điểm $(1, 1, 1)$.
 
-Chương trình trong `examples/G26/polytopes` kiểm tra điều này trong phép thử `TestExercises` của nó. Chương trình khử $z$ bằng số học hữu tỉ chính xác, tìm được sáu hàng ở trên và bốn đỉnh, và tìm được cùng các đỉnh đó sau khi bỏ $x \le 2$ hoặc $y \le 2$.
+Chương trình trong `examples/G26/polytopes` kiểm tra điều này trong kiểm thử `TestExercises` của nó. Chương trình khử $z$ bằng số học hữu tỉ chính xác, tìm được sáu hàng ở trên và bốn đỉnh, và tìm được cùng các đỉnh đó sau khi bỏ $x \le 2$ hoặc $y \le 2$.
 :::
 
 ::: solution exr:pltp-farkas-rows
@@ -187,7 +187,7 @@ Mỗi hàng này đúng trên $P$, nên $P \subseteq T$. Vậy $P = T$ là một
 ::: solution exr:pltp-birkhoff-edges
 Viết $B_n$ với các hàng $-x_{ij} \le 0$, và viết mỗi phương trình trong $2n$ phương trình về các tổng thành hai hàng. Cho $\sigma \ne \tau$, đặt $M = \frac12 (P_\sigma + P_\tau)$, và gọi $S$ là tập các $(i, j)$ sao cho $j = \sigma(i)$ hoặc $j = \tau(i)$. Các hàng tích cực tại $M$ là các phương trình và các hàng $-x_{ij} \le 0$, trong đó $(i, j) \notin S$. Theo @prop:pltp-faces, phần 2, mặt $G = \{ X \in B_n : x_{ij} = 0 \text{ với } (i, j) \notin S \}$ chứa $M$ trong phần trong tương đối của nó. Mỗi mặt $F$ chứa $M$ thỏa mãn $I(F) \subseteq I(M)$, nên $F = P_{I(F)} \supseteq G$.
 
-Theo @thm:pltp-birkhoff, phần 1, và @prop:pltp-faces, phần 4, các đỉnh của $G$ là các $P_\rho$ sao cho $\rho(i) \in \{\sigma(i), \tau(i)\}$ với mọi $i$. Đặt $\pi = \sigma^{-1}\tau$. Nếu $\sigma(i) = \tau(i)$, thì hàng $i$ và cột $\sigma(i)$ chỉ có một phần tử thuộc $S$, nên $\rho(i) = \sigma(i)$. Các hàng và cột còn lại tạo thành một đồ thị mà các cạnh nằm trong $S$, và mỗi đỉnh của đồ thị có hai cạnh. Xuất phát từ hàng $i$, cạnh $(i, \tau(i))$ rồi cạnh của $\sigma$ trong cột $\tau(i)$ dẫn tới hàng $\sigma^{-1}\tau(i) = \pi(i)$. Vậy các chu trình của đồ thị tương ứng với các chu trình có độ dài ít nhất $2$ của $\pi$. Trong mỗi chu trình như vậy, $\rho$ lấy tất cả các cạnh của $\sigma$ hoặc tất cả các cạnh của $\tau$. Vậy $G$ có $2^r$ đỉnh, trong đó $r$ là số các chu trình như vậy của $\pi$.
+Theo @thm:pltp-birkhoff, phần 1, và @prop:pltp-faces, phần 4, các đỉnh của $G$ là các $P_\rho$ sao cho $\rho(i) \in \{\sigma(i), \tau(i)\}$ với mọi $i$. Đặt $\pi = \sigma^{-1}\tau$. Nếu $\sigma(i) = \tau(i)$, thì hàng $i$ và cột $\sigma(i)$ chỉ có một phần tử thuộc $S$, nên $\rho(i) = \sigma(i)$. Các hàng và cột còn lại tạo thành một đồ thị mà các cạnh nằm trong $S$, và mỗi nút của đồ thị có hai cạnh. Xuất phát từ hàng $i$, cạnh $(i, \tau(i))$ rồi cạnh của $\sigma$ trong cột $\tau(i)$ dẫn tới hàng $\sigma^{-1}\tau(i) = \pi(i)$. Vậy các chu trình của đồ thị tương ứng với các chu trình có độ dài ít nhất $2$ của $\pi$. Trong mỗi chu trình như vậy, $\rho$ lấy tất cả các cạnh của $\sigma$ hoặc tất cả các cạnh của $\tau$. Vậy $G$ có $2^r$ đỉnh, trong đó $r$ là số các chu trình như vậy của $\pi$.
 
 Nếu $r = 1$, thì $G$ chỉ có hai đỉnh $P_\sigma$ và $P_\tau$, nên $G = [P_\sigma, P_\tau]$ là một cạnh. Nếu $r \ge 2$, giả sử $[P_\sigma, P_\tau]$ là một mặt. Mặt này chứa $M$, nên nó chứa $G$ và $2^r \ge 4$ đỉnh của $G$. Nhưng mỗi điểm của đoạn thẳng khác $P_\sigma$ và $P_\tau$ không phải là điểm cực biên của $B_n$. Điều này mâu thuẫn, nên $[P_\sigma, P_\tau]$ không phải là một cạnh.
 
@@ -203,7 +203,7 @@ Ngược lại, $\Pi_n \subseteq H$ và theo @prop:pltp-permutahedron, phần 2,
 ::: solution exr:pltp-line-free
 Cho $P = \{ x : \langle a_i, x \rangle \le b_i, \ i = 1, \dots, m \}$ khác rỗng và không chứa đường thẳng nào. Chọn $x \in P$ sao cho hạng $k$ của $\{ a_i : i \in I(x) \}$ lớn nhất. Giả sử $k < n$. Theo @thm:rank-nullity, có một $w \ne 0$ sao cho $\langle a_i, w \rangle = 0$ với mọi $i \in I(x)$. Nếu $\langle a_j, w \rangle = 0$ với mọi $j$, thì đường thẳng $x + \mathbb{R} w$ nằm trong $P$, và điều này sai. Vậy, sau khi đổi $w$ thành $-w$ nếu cần, có một $j$ sao cho $\langle a_j, w \rangle > 0$.
 
-Gọi $t^*$ là số nhỏ nhất trong các số $(b_j - \langle a_j, x \rangle) / \langle a_j, w \rangle$, lấy trên các $j$ sao cho $\langle a_j, w \rangle > 0$. Các $j$ này không thuộc $I(x)$, nên $t^* > 0$. Điểm $y = x + t^* w$ thỏa mãn mọi hàng. Các hàng của $I(x)$ vẫn tích cực, và thêm một hàng $j$ thỏa mãn $\langle a_j, w \rangle \ne 0$ trở thành tích cực. Mỗi tổ hợp của các $a_i$, $i \in I(x)$, đều trực giao với $w$, nên $a_j$ không phải là một tổ hợp như vậy. Khi đó các hàng tích cực tại $y$ có hạng ít nhất $k + 1$, và điều này mâu thuẫn với cách chọn $x$. Vậy $k = n$.
+Gọi $t^*$ là số nhỏ nhất trong các số $(b_j - \langle a_j, x \rangle) / \langle a_j, w \rangle$, lấy trên các $j$ sao cho $\langle a_j, w \rangle > 0$. Các $j$ này không thuộc $I(x)$, nên $t^* > 0$. Điểm $y = x + t^* w$ thỏa mãn mọi hàng. Các hàng của $I(x)$ vẫn tích cực, và có thêm một hàng $j$, với $\langle a_j, w \rangle \ne 0$, trở thành tích cực. Mỗi tổ hợp của các $a_i$, $i \in I(x)$, đều trực giao với $w$, nên $a_j$ không phải là một tổ hợp như vậy. Khi đó các hàng tích cực tại $y$ có hạng ít nhất $k + 1$, và điều này mâu thuẫn với cách chọn $x$. Vậy $k = n$.
 
 Đặt $u = \sum_{i \in I(x)} a_i$. Khi đó $\langle z, u \rangle \le \sum_{i \in I(x)} b_i$ với $z \in P$, và dấu bằng chỉ xảy ra tại $z = x$, vì các pháp tuyến tích cực sinh ra $\mathbb{R}^n$. Vậy $F(P, u) = \{x\}$, và $P$ có một đỉnh.
 :::
@@ -211,7 +211,7 @@ Gọi $t^*$ là số nhỏ nhất trong các số $(b_j - \langle a_j, x \rangle
 ::: solution exr:pltp-simplex-section
 Cho $P \subseteq \mathbb{R}^n$ là một đa diện lồi có điểm trong. Theo @thm:pltp-main, $P = \{ x : \langle a_i, x \rangle \le b_i, \ i = 1, \dots, m \}$. Một hàng có $a_i = 0$ là $0 \le b_i$, và hàng này đúng. Vậy ta bỏ nó đi, và có thể coi mọi $a_i \ne 0$.
 
-Bước 1: $\operatorname{pos}\{a_1, \dots, a_m\} = \mathbb{R}^n$. Nếu một $b$ nào đó không nằm trong nón này, thì @cor:pltp-farkas cho một $y$ sao cho $\langle a_i, y \rangle \le 0$ với mọi $i$ và $\langle b, y \rangle > 0$. Khi đó $y \ne 0$ và $x + t y \in P$ khi $x \in P$ và $t \ge 0$. Điều này sai, vì $P$ bị chặn.
+Bước 1: $\operatorname{pos}\{a_1, \dots, a_m\} = \mathbb{R}^n$. Nếu một $q$ nào đó không nằm trong nón này, thì @cor:pltp-farkas cho một $y$ sao cho $\langle a_i, y \rangle \le 0$ với mọi $i$ và $\langle q, y \rangle > 0$. Khi đó $y \ne 0$ và $x + t y \in P$ với mọi $x \in P$ và mọi $t \ge 0$. Điều này sai, vì $P$ bị chặn.
 
 Bước 2: có một $\lambda$ sao cho mọi $\lambda_i > 0$ và $\sum_i \lambda_i a_i = 0$. Theo bước 1, với mỗi $j$ ta có $-a_j = \sum_i \mu^{(j)}_i a_i$, trong đó $\mu^{(j)} \ge 0$. Lấy tổng theo $j$, ta được $\sum_i (1 + \sum_j \mu^{(j)}_i) a_i = 0$.
 
@@ -231,11 +231,11 @@ Bây giờ cho $P = -P$. Khi đó ta cũng có $P = \operatorname{conv}\{-v_1, \
 ::: solution exr:pltp-zonotope-three
 Ta chứng minh một kết quả mạnh hơn: nếu $P \subseteq \mathbb{R}^n$ là một đa diện lồi khác rỗng và mỗi mặt có số chiều $2$ của $P$ đều đối xứng tâm, thì $P$ là một zonotope. Trong $\mathbb{R}^3$, khi $\dim P = 3$, các mặt có số chiều $2$ chính là các mặt tối đa. Một điểm và một đoạn thẳng cũng đối xứng tâm. Ta dùng (a) trong lời giải của @exr:pltp-simple-and-simplicial và ba sự kiện sau.
 
-(b) Với mỗi $u_0$, có một $\varepsilon > 0$ sao cho $F(P, u) \subseteq F(P, u_0)$ khi $|u - u_0| < \varepsilon$. Nếu $F(P, u_0) = P$, thì không có gì phải chứng minh. Trong trường hợp ngược lại, gọi $R > 0$ là một cận của $|v|$ trên các đỉnh, và gọi $\delta > 0$ là khoảng cách nhỏ nhất $h_P(u_0) - \langle v, u_0 \rangle$, lấy trên các đỉnh $v \notin F(P, u_0)$. Khi $|u - u_0| < \delta / (2R)$, một đỉnh $v$ như vậy thỏa mãn $\langle v, u \rangle < h_P(u_0) - \delta/2 < \langle w, u \rangle$ với mỗi đỉnh $w \in F(P, u_0)$. Vậy $F(P, u)$ không có đỉnh nào nằm ngoài $F(P, u_0)$, và @prop:pltp-faces, phần 4, cho khẳng định.
+(b) Với mỗi $u_0$, có một $\varepsilon > 0$ sao cho $F(P, u) \subseteq F(P, u_0)$ khi $|u - u_0| < \varepsilon$. Nếu $F(P, u_0) = P$, thì không có gì phải chứng minh. Trong trường hợp ngược lại, gọi $R > 0$ là một cận trên của $|v|$ khi $v$ chạy qua các đỉnh, và gọi $\delta > 0$ là hiệu nhỏ nhất $h_P(u_0) - \langle v, u_0 \rangle$, lấy trên các đỉnh $v \notin F(P, u_0)$. Khi $|u - u_0| < \delta / (2R)$, một đỉnh $v$ như vậy thỏa mãn $\langle v, u \rangle < h_P(u_0) - \delta/2 < \langle w, u \rangle$ với mỗi đỉnh $w \in F(P, u_0)$. Vậy $F(P, u)$ không có đỉnh nào nằm ngoài $F(P, u_0)$, và @prop:pltp-faces, phần 4, cho khẳng định.
 
 (c) Nếu mọi cạnh của một đa diện lồi $F$ đều song song với một không gian con tuyến tính $V$, thì $x - y \in V$ với mọi $x, y \in F$. Ta quy nạp theo $k = \dim F$. Khi $k \le 1$, $F$ là một điểm hoặc chính nó là một cạnh. Cho $k \ge 2$, đặt $A = \operatorname{aff} F$ và $D = A - A$. Nếu $F$ không có mặt tối đa nào, thì theo @thm:pltp-facets, phần 1, $F = A$, và điều này sai. Mỗi mặt tối đa $G$ là một đa diện lồi mà các cạnh đều là cạnh của $F$, nên theo giả thiết quy nạp, không gian $D_G = \operatorname{aff} G - \operatorname{aff} G$ của nó nằm trong $V$. Nếu các không gian $D_G$ sinh ra $D$, thì $D \subseteq V$. Nếu không, chúng nằm trong một siêu phẳng $W$ của $D$, nên mọi $D_G = W$, vì $\dim D_G = k - 1$. Lấy $w \in W$, $w \ne 0$. Vectơ $u_G$ của @thm:pltp-facets trực giao với $D_G$, nên phần 1 cho $F + t w \subseteq F$ với mọi $t$. Điều này sai, vì $F$ bị chặn.
 
-(d) Cho $H_1, \dots, H_k$ là các siêu phẳng đôi một khác nhau đi qua $0$ trong một không gian $E$ có số chiều $m$, và gọi $O$ là tập các điểm không nằm trên $H_j$ nào. Cho $\varphi$ là một hàm hằng địa phương trên $O$. Giả sử mỗi điểm $w$ nằm trên đúng một $H_j$ có một quả cầu $B$ tâm $w$ sao cho $\varphi$ là hằng trên $B \setminus H_j$. Khi đó $\varphi$ là hằng. Chứng minh: cho $u, u' \in O$. Mỗi không gian $H_j \cap H_l$, $j \ne l$, có số chiều $m - 2$, nên nó cùng với $u$ sinh ra một không gian $S_{jl}$ có số chiều nhiều nhất là $m - 1$. Chọn $y$ trong một quả cầu nhỏ tâm $u'$ nằm trong $O$, sao cho $y$ không nằm trên $S_{jl}$ nào. Đoạn thẳng $[u, y]$ cắt mỗi $H_j$ nhiều nhất một lần và không gặp $H_j \cap H_l$ nào. Trên một đoạn thẳng nằm trong $O$, tập các điểm nơi $\varphi$ nhận một giá trị cho trước vừa mở vừa đóng, nên $\varphi$ là hằng trên đoạn đó. Vậy $\varphi(u') = \varphi(y)$. Dọc theo $[u, y]$, điều kiện về quả cầu nối các giá trị ở hai phía của mỗi chỗ cắt. Vậy $\varphi(u) = \varphi(y)$.
+(d) Cho $H_1, \dots, H_k$ là các siêu phẳng đôi một khác nhau đi qua $0$ trong một không gian $E$ có số chiều $m$, và gọi $O$ là tập các điểm không nằm trên $H_j$ nào. Cho $\varphi$ là một hàm hằng địa phương trên $O$. Giả sử mỗi điểm $w$ nằm trên đúng một $H_j$ có một hình cầu $B$ tâm $w$ sao cho $\varphi$ là hằng trên $B \setminus H_j$. Khi đó $\varphi$ là hằng. Chứng minh: cho $u, u' \in O$. Mỗi không gian $H_j \cap H_l$, $j \ne l$, có số chiều $m - 2$, nên nó cùng với $u$ sinh ra một không gian $S_{jl}$ có số chiều nhiều nhất là $m - 1$. Lấy một hình cầu nhỏ tâm $u'$ nằm hoàn toàn trong $O$, và chọn $y$ trong hình cầu đó sao cho $y$ không nằm trên $S_{jl}$ nào. Đoạn thẳng $[u, y]$ cắt mỗi $H_j$ nhiều nhất một lần và không gặp $H_j \cap H_l$ nào. Trên một đoạn thẳng nằm trong $O$, tập các điểm nơi $\varphi$ nhận một giá trị cho trước vừa mở vừa đóng, nên $\varphi$ là hằng trên đoạn đó. Vậy $\varphi(u') = \varphi(y)$. Dọc theo $[u, y]$, điều kiện về hình cầu nối các giá trị ở hai phía của mỗi chỗ cắt. Vậy $\varphi(u) = \varphi(y)$.
 
 Bây giờ gọi $\ell_1, \dots, \ell_k$ là các đường thẳng đôi một khác nhau đi qua $0$ và song song với các cạnh của $P$. Nếu $k = 0$, thì theo (c), $P$ là một điểm. Đặt $H_i = \ell_i^\perp$, và gọi $U$ là tập các $u$ không nằm trên $H_i$ nào.
 
@@ -265,5 +265,5 @@ $$ F(C, e_1) = e_1 + \operatorname{conv}\{\pm e_2, \pm e_3, \pm e_4\} , $$
 
 đây là một ảnh tịnh tiến của khối bát diện trong không gian sinh bởi $e_2, e_3, e_4$. Giá trị của $\langle \cdot, \mathbb{1} \rangle$ nhiều nhất là $2$, và dấu bằng xảy ra tại đúng sáu điểm $e_i + e_j$. Đặt $w_1 = \frac12 (1, 1, -1, -1)$, $w_2 = \frac12 (1, -1, 1, -1)$ và $w_3 = \frac12 (1, -1, -1, 1)$. Các vectơ này đôi một trực giao và có độ dài $1$, và sáu điểm kia là $\frac12 \mathbb{1} \pm w_k$. Chẳng hạn, $e_1 + e_2 = \frac12 \mathbb{1} + w_1$ và $e_3 + e_4 = \frac12 \mathbb{1} - w_1$. Vậy $F(C, \mathbb{1}) = \frac12 \mathbb{1} + \operatorname{conv}\{\pm w_1, \pm w_2, \pm w_3\}$ là một khối bát diện đều.
 
-Bây giờ đặt $u = (1, 1, 1, 0)$. Giá trị lớn nhất $2$ của $\langle \cdot, u \rangle$ tại các điểm đạt được tại đúng $e_1 + e_2$, $e_1 + e_3$ và $e_2 + e_3$. Vậy $F(C, u)$ là một tam giác, tức là một mặt có số chiều $2$. Một đa giác đối xứng tâm $G = 2c - G$ có một số chẵn đỉnh, vì $v \mapsto 2c - v$ biến tập các đỉnh lên chính nó. Điểm bất động duy nhất của ánh xạ này là $c$, và $c$ là trung điểm của $[x, 2c - x]$ với mỗi $x \in G$, nên $c$ không phải là đỉnh. Vậy tam giác không đối xứng tâm, và theo phần đầu, $C$ không phải là zonotope. Phép thử `Test24Cell` trong `examples/G26/polytopes` tìm được f-vectơ $(24, 96, 96, 24)$, sáu đỉnh trên mỗi mặt tối đa và ba đỉnh trên mỗi mặt có số chiều $2$.
+Bây giờ đặt $u = (1, 1, 1, 0)$. Trên các điểm đó, giá trị lớn nhất của $\langle \cdot, u \rangle$ là $2$, và giá trị này chỉ đạt được tại $e_1 + e_2$, $e_1 + e_3$ và $e_2 + e_3$. Vậy $F(C, u)$ là một tam giác, tức là một mặt có số chiều $2$. Một đa giác đối xứng tâm $G = 2c - G$ có một số chẵn đỉnh, vì $v \mapsto 2c - v$ biến tập các đỉnh lên chính nó. Điểm bất động duy nhất của ánh xạ này là $c$, và $c$ là trung điểm của $[x, 2c - x]$ với mỗi $x \in G$, nên $c$ không phải là đỉnh. Vậy tam giác không đối xứng tâm, và theo phần đầu, $C$ không phải là zonotope. Kiểm thử `Test24Cell` trong `examples/G26/polytopes` tìm được f-vectơ $(24, 96, 96, 24)$, sáu đỉnh trên mỗi mặt tối đa và ba đỉnh trên mỗi mặt có số chiều $2$.
 :::

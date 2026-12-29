@@ -78,7 +78,7 @@ In @fig:pltp-sum the square $C = [-1, 1]^2$ has the rays of $\pm e_1$ and $\pm e
 Nonempty polytopes $P$ and $Q$ in $\mathbb{R}^n$ are **strongly isomorphic polytopes** if $\dim F(P, u) = \dim F(Q, u)$ for all $u \in \mathbb{R}^n$.
 :::
 
-The case $u = 0$ gives $\dim P = \dim Q$. A square and a rectangle are strongly isomorphic, and a square and a triangle are not.
+The case $u = 0$ gives $\dim P = \dim Q$. A square and a rectangle with parallel sides, such as $[0, 1]^2$ and $[0, 2] \times [0, 1]$, are strongly isomorphic, and a square and a triangle are not.
 
 ::: proposition prop:pltp-strong-fan (Strong isomorphism and fans) {lean="none: Mathlib has no normal fan"}
 Nonempty polytopes $P$ and $Q$ are strongly isomorphic if and only if $\mathcal{N}(P) = \mathcal{N}(Q)$.

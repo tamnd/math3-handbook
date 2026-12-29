@@ -14,7 +14,7 @@ Barvinok gọi @thm:pltp-main là định lý Weyl-Minkowski, và trong Mục 6 
 
 Chương 4 đếm các mặt của đa diện lồi bằng @thm:pltp-facets và @prop:pltp-polar-faces, và Chương 7 dùng @thm:pltp-common-perturbation.
 
-Trong Mathlib [@mathlib2026], bao lồi là `convexHull`. Phần 1 của @thm:pltp-birkhoff là `doublyStochastic_eq_convexHull_permMatrix`, cùng với `extremePoints_doublyStochastic`. Mathlib không có mặt tối đa và quạt pháp tuyến.
+Trong Mathlib [@mathlib2026], bao lồi là `convexHull`. Phần 1 của @thm:pltp-birkhoff là `doublyStochastic_eq_convexHull_permMatrix`, cùng với `extremePoints_doublyStochastic`. Mathlib không có mặt tối đa, cũng không có quạt pháp tuyến.
 
 ## Sách khác
 

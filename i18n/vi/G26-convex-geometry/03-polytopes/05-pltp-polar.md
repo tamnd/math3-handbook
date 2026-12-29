@@ -71,7 +71,7 @@ Cho $P \subseteq \mathbb{R}^n$ là một đa diện lồi với $0 \in \operator
 Theo @prop:pltp-polar-faces, một đỉnh $v$ của $P$ ứng với mặt tối đa $\widehat{\{v\}}$ của $P^\circ$, và các mặt tối đa của $P$ đi qua $v$ ứng với các đỉnh của $P^\circ$ nằm trong $\widehat{\{v\}}$. Theo @prop:pltp-faces, phần 5, đây chính là các đỉnh của mặt $\widehat{\{v\}}$. Vậy $v$ nằm trong đúng $n$ mặt tối đa khi và chỉ khi mặt tối đa $\widehat{\{v\}}$ có đúng $n$ đỉnh. Một đa diện lồi có số chiều $n - 1$ là bao lồi của các đỉnh của nó, nên nó có ít nhất $n$ đỉnh, và nó là một đơn hình khi và chỉ khi nó có đúng $n$ đỉnh. Khẳng định thứ hai suy ra từ khẳng định thứ nhất, áp dụng cho $P^\circ$, vì $P^{\circ\circ} = P$.
 :::
 
-Phép lấy cực còn cho một sự kiện về các gờ mà phần còn lại của cuốn sách dùng tới.
+Phép lấy cực còn cho một sự kiện về các gờ mà phần còn lại của tập sách dùng tới.
 
 ::: proposition prop:pltp-ridge (Mỗi gờ nằm trong hai mặt tối đa) {lean="none: Mathlib không có các mặt của đa diện lồi"}
 Cho $P$ là một đa diện lồi có số chiều $d \ge 1$. Mỗi gờ của $P$ nằm trong đúng hai mặt tối đa của $P$.

@@ -16,7 +16,7 @@ trong đó $m \ge 0$, $a_i \in \mathbb{R}^n$ và $b_i \in \mathbb{R}$. Ở dạn
 
 Một đa diện lồi theo nghĩa của Chương 2 là một V-đa diện, và từ nay ta dùng từ này theo nghĩa đó. Một tập đa diện là tập nghiệm của hữu hạn bất đẳng thức tuyến tính, nên nó là một H-tập đa diện.
 
-Định nghĩa bao gồm một số trường hợp nhỏ. Với $V = \emptyset$ ta được $\operatorname{conv} \emptyset = \emptyset$, và hàng $\langle 0, x \rangle \le -1$ cho thấy $\emptyset$ là một H-đa diện. Với $m = 0$, không có bất đẳng thức nào và $P = \mathbb{R}^n$, tập này không bị chặn khi $n \ge 1$. Trong $\mathbb{R}$, các H-tập đa diện là $\emptyset$, các đoạn đóng, các nửa đường thẳng đóng và $\mathbb{R}$. Một V-đa diện khác rỗng trong $\mathbb{R}$ là đoạn $[\min V, \max V]$, như @exr:pltp-lean-interval chứng minh trong Lean.
+Định nghĩa bao gồm một số trường hợp nhỏ. Với $V = \emptyset$ ta được $\operatorname{conv} \emptyset = \emptyset$, và hàng $\langle 0, x \rangle \le -1$ cho thấy $\emptyset$ là một H-đa diện. Với $m = 0$, không có bất đẳng thức nào và $P = \mathbb{R}^n$; tập này không bị chặn khi $n \ge 1$. Trong $\mathbb{R}$, các H-tập đa diện là $\emptyset$, các đoạn đóng, các nửa đường thẳng đóng và $\mathbb{R}$. Một V-đa diện khác rỗng trong $\mathbb{R}$ là đoạn $[\min V, \max V]$, như @exr:pltp-lean-interval chứng minh trong Lean.
 
 Một H-tập đa diện là tập đóng và lồi, vì mỗi nửa không gian là tập đóng và lồi. Một V-đa diện là tập lồi. Nó là tập compact, vì theo @prop:cvxh-combinations, nó là ảnh của đơn hình compact $\{ \lambda \in \mathbb{R}^k : \lambda_j \ge 0, \sum_j \lambda_j = 1 \}$ qua ánh xạ liên tục $\lambda \mapsto \sum_j \lambda_j v_j$.
 

@@ -46,7 +46,7 @@ The permutahedron $\Pi_4$, projected from the space $x_1 + x_2 + x_3 + x_4 = 10$
 
 ## The Birkhoff polytope
 
-A real $n \times n$ matrix is doubly stochastic if its entries are nonnegative and each row sum and each column sum is $1$. The **Birkhoff polytope** $B_n \subseteq \mathbb{R}^{n \times n}$ is the set of these matrices, with $\langle X, Y \rangle = \sum_{i,j} x_{ij} y_{ij}$. Its entries lie in $[0, 1]$, so it is a bounded H-polytope. The permutation matrix $P_\sigma$ has the entry $1$ at each $(i, \sigma(i))$ and $0$ elsewhere. We write $\sigma$ in one line as $(\sigma(1), \dots, \sigma(n))$, so $P_{(1, 2)}$ is the identity matrix of size $2$.
+A real $n \times n$ matrix is doubly stochastic if its entries are nonnegative and each row sum and each column sum is $1$. The **Birkhoff polytope** $B_n \subseteq \mathbb{R}^{n \times n}$ is the set of these matrices, with $\langle X, Y \rangle = \sum_{i,j} x_{ij} y_{ij}$. Its entries lie in $[0, 1]$, so it is a bounded H-polyhedron, that is, an H-polytope. The permutation matrix $P_\sigma$ has the entry $1$ at each $(i, \sigma(i))$ and $0$ elsewhere. We write $\sigma$ in one line as $(\sigma(1), \dots, \sigma(n))$, so $P_{(1, 2)}$ is the identity matrix of size $2$.
 
 For $n = 3$ we have
 $$ X = \frac{1}{6} \begin{pmatrix} 3 & 3 & 0 \\ 1 & 3 & 2 \\ 2 & 0 & 4 \end{pmatrix} = \frac{1}{2} P_{(1,2,3)} + \frac{1}{3} P_{(2,3,1)} + \frac{1}{6} P_{(2,1,3)} . $$

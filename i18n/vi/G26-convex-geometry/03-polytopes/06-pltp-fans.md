@@ -1,7 +1,7 @@
 ---
 title: "Quạt pháp tuyến và tổng"
 source: content/G26-convex-geometry/03-polytopes/06-pltp-fans.md
-source_hash: "53aa86fa"
+source_hash: "216499d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,12 +68,12 @@ Cho $P$ và $Q$ là các đa diện lồi khác rỗng trong $\mathbb{R}^n$, và
 4. Đặt $C = N(P, F)$ và $D = N(Q, G)$. Chọn $u$ trong phần trong tương đối của nón $C \cap D$, nón này chứa $0$ (@prop:cvxh-relative-interior). Khi đó theo @prop:pltp-fan, phần 2, $N(P, F(P, u)) \subseteq C$ và $N(Q, F(Q, u)) \subseteq D$. Cho $w \in C \cap D$. Với $\varepsilon > 0$ đủ nhỏ, điểm $u' = u - \varepsilon (w - u)$ nằm trong $C \cap D$, và $(1 + \varepsilon) u = u' + \varepsilon w$. Với $x \in F$ ta có $u', w \in N(P, x)$, nên theo @eq:pltp-face-meet, $F(P, u) = F(P, u') \cap F(P, w)$, và do đó $w \in N(P, F(P, u))$. Tương tự, $w \in N(Q, F(Q, u))$. Vậy $C \cap D = N(P, F(P, u)) \cap N(Q, F(Q, u))$, và theo phần 3, đây là một nón của $\mathcal{N}(P + Q)$.
 :::
 
-Theo phần 3 và phần 4, các nón của $\mathcal{N}(P + Q)$ chính là các giao của một nón của quạt này với một nón của quạt kia. Vậy quạt này chỉ phụ thuộc vào hai quạt đã cho, và ta gọi nó là *làm mịn chung* của chúng. Với $\lambda > 0$, đa diện lồi $\lambda P$ có cùng quạt với $P$, vì $F(\lambda P, u) = \lambda F(P, u)$.
+Theo phần 3 và phần 4, các nón của $\mathcal{N}(P + Q)$ chính là các giao của một nón của quạt này với một nón của quạt kia. Vậy quạt này chỉ phụ thuộc vào hai quạt đã cho, và ta gọi nó là *quạt mịn chung* của chúng. Với $\lambda > 0$, đa diện lồi $\lambda P$ có cùng quạt với $P$, vì $F(\lambda P, u) = \lambda F(P, u)$.
 
 Trong @fig:pltp-sum, hình vuông $C = [-1, 1]^2$ có các tia của $\pm e_1$ và $\pm e_2$, và tam giác $T$ có các tia của $(1, 1)$, $(-2, 1)$ và $(1, -2)$. Không có hai tia nào trong bảy tia này trùng nhau. Vậy $\mathcal{N}(T + C)$ có bảy tia và $T + C$ có bảy cạnh. Các đỉnh của nó là $(2, 1)$, $(1, 2)$, $(-1, 2)$, $(-2, 0)$, $(-2, -2)$, $(0, -2)$ và $(2, -1)$, và chương trình của chúng tôi tìm được đúng bảy đỉnh này.
 
 ::: figure fig:pltp-sum {fig=g26-pltp-sum}
-(a) Hình thất giác $T + C$ của tam giác $T$ và hình vuông $C = [-1, 1]^2$. Mỗi cạnh là một ảnh tịnh tiến của một cạnh của $T$ hoặc của $C$. (b) Làm mịn chung của hai quạt: bốn tia nét liền của $C$ và ba tia nét đứt của $T$.
+(a) Hình bảy cạnh $T + C$ của tam giác $T$ và hình vuông $C = [-1, 1]^2$. Mỗi cạnh là một ảnh tịnh tiến của một cạnh của $T$ hoặc của $C$. (b) Quạt mịn chung của hai quạt: bốn tia nét liền của $C$ và ba tia nét đứt của $T$.
 :::
 
 ## Đẳng cấu mạnh
@@ -82,7 +82,7 @@ Trong @fig:pltp-sum, hình vuông $C = [-1, 1]^2$ có các tia của $\pm e_1$ v
 Hai đa diện lồi khác rỗng $P$ và $Q$ trong $\mathbb{R}^n$ là **các đa diện đẳng cấu mạnh** nếu $\dim F(P, u) = \dim F(Q, u)$ với mọi $u \in \mathbb{R}^n$.
 :::
 
-Trường hợp $u = 0$ cho $\dim P = \dim Q$. Một hình vuông và một hình chữ nhật là đẳng cấu mạnh, còn một hình vuông và một tam giác thì không.
+Trường hợp $u = 0$ cho $\dim P = \dim Q$. Một hình vuông và một hình chữ nhật có các cạnh song song, chẳng hạn $[0, 1]^2$ và $[0, 2] \times [0, 1]$, là đẳng cấu mạnh, còn một hình vuông và một tam giác thì không.
 
 ::: proposition prop:pltp-strong-fan (Đẳng cấu mạnh và quạt) {lean="none: Mathlib không có quạt pháp tuyến"}
 Hai đa diện lồi khác rỗng $P$ và $Q$ là đẳng cấu mạnh khi và chỉ khi $\mathcal{N}(P) = \mathcal{N}(Q)$.
