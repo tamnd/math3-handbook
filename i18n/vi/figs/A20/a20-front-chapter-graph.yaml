@@ -1,0 +1,19 @@
+# The labels of figs/A20/a20-front-chapter-graph.py in Vietnamese.
+'1 Cartan matrices': '1 Ma trận Cartan'
+'2 Generators': '2 Phần tử sinh'
+'3 Invariant form': '3 Dạng bất biến'
+'4 Weyl group': '4 Nhóm Weyl'
+'5 Loop algebras': '5 Đại số vòng'
+'6 Integrable': '6 Khả tích'
+'7 Weyl-Kac': '7 Weyl-Kac'
+'8 Macdonald': '8 Macdonald'
+'9 Virasoro': '9 Virasoro'
+'10 Theta functions': '10 Hàm theta'
+'11 Vertex operators': '11 Toán tử đỉnh'
+'12 Moonshine': '12 Moonshine'
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+alt:
+  a20-front-chapter-graph: "Mười hai ô, mỗi ô cho một chương, xếp thành bốn hàng. Hàng trên cùng có các Chương 1, 2, 3 và 12, với các mũi tên từ 1 đến 2, từ 2 đến 3 và từ 3 đến 12. Chương 3 có các mũi tên đi xuống Chương 4 và Chương 5 ở hàng thứ hai. Cả hai chương này có mũi tên đi xuống Chương 6 ở hàng thứ ba, hàng này đi tiếp sang phải qua các Chương 7, 8 và 9. Chương 8 có một mũi tên đi xuống Chương 11, và Chương 9 có một mũi tên đi xuống Chương 10, ở hàng dưới cùng. Mỗi ô ghi tên phần của nó ở dòng thứ hai, và các ô của cùng một phần có chung một màu."

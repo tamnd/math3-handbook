@@ -1,0 +1,10 @@
+# The labels of figs/A20/a20-gcmx-exclusion.py in Vietnamese.
+'connected, no diagram of the affine lists inside': 'liên thông, không chứa sơ đồ afin nào'
+'(a), (b), (c): no $A_1^{(1)}$, $A_2^{(2)}$, $A_{k}^{(1)}$, $D_4^{(1)}$, $D_\ell^{(1)}$': '(a), (b), (c): không có $A_1^{(1)}$, $A_2^{(2)}$, $A_{k}^{(1)}$, $D_4^{(1)}$, $D_\ell^{(1)}$'
+'a tree with 1, 2 or 3 lines on each edge': 'một cây, mỗi cạnh có 1, 2 hoặc 3 nét'
+'and at most one vertex of degree 3': 'và có nhiều nhất một đỉnh bậc 3'
+'a triple edge': 'một cạnh ba'
+'a double edge, no triple': 'một cạnh kép, không cạnh ba'
+'single edges only': 'chỉ có cạnh đơn'
+alt:
+  a20-gcmx-exclusion: "Một cây gồm năm ô. Ô trên cùng ghi: liên thông, và không chứa sơ đồ nào của các danh sách afin. Một mũi tên, có ghi các bước (a), (b) và (c), các bước này dùng A1(1), A2(2), các chu trình, D4(1) và D(1), dẫn đến một ô ghi: một cây có một, hai hoặc ba nét trên mỗi cạnh, và có nhiều nhất một đỉnh bậc ba. Từ ô này có ba mũi tên đi xuống. Mũi tên bên trái dẫn đến: một cạnh ba, và còn lại sơ đồ G2; ô này có ghi bước (d), dùng G2(1) và D4(3). Mũi tên ở giữa dẫn đến: một cạnh kép, không có cạnh ba, và còn lại các sơ đồ B n, C n và F4; ô này có ghi các bước (e) và (f), dùng C(1), D(2), A chẵn(2), B(1), A lẻ(2), F4(1) và E6(2). Mũi tên bên phải dẫn đến: chỉ có cạnh đơn, và còn lại các sơ đồ A n, D n, E6, E7 và E8; ô này có ghi bước (g), dùng E6(1), E7(1) và E8(1)."
