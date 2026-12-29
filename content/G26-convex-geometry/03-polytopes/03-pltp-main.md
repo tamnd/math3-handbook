@@ -56,6 +56,7 @@ $$ -x_1 \le 0 , \quad -x_2 \le 0 , \quad t - x_1 - x_2 \le 0 , \quad -t \le 0 . 
 Then $x \in P$ if and only if $(x, 1) \in \hat C$. Our program finds the generators $(0, 1, 1)$ and $(1, 0, 1)$ at height $t = 1$ and $(1, 0, 0)$ and $(0, 1, 0)$ at height $0$. The theorem below reads off $P = \operatorname{conv}\{(0, 1), (1, 0)\} + \operatorname{pos}\{e_1, e_2\}$.
 
 ::: theorem thm:pltp-main (Minkowski-Weyl theorem) {lean="none: Mathlib does not have the theorem of Minkowski and Weyl"}
+
 1. A nonempty set $P \subseteq \mathbb{R}^n$ is an H-polyhedron if and only if $P = \operatorname{conv} V + \operatorname{pos} W$ for finite sets $V$ and $W$ with $V \ne \emptyset$.
 2. A set is a V-polytope if and only if it is an H-polytope.
 :::

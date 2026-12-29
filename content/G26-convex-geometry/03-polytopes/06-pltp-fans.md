@@ -23,6 +23,7 @@ $$ F\Big(P, \sum_i \mu_i w_i\Big) = F(P, w_1) \cap \dots \cap F(P, w_k) . $$ {#e
 :::
 
 ::: proof
+
 1. If $F \subseteq F(P, u)$, then $x \in F(P, u)$. Conversely, let $x \in F(P, u)$. The set $F \cap F(P, u) = F(F, u)$ is a face of $F$ that contains a point of $\operatorname{relint} F$, so it is $F$ by @prop:pltp-faces, part 3. So $N(P, F) = N(P, x)$. By @lem:pltp-normal-cone and @prop:pltp-faces, part 2, $N(P, x) = \operatorname{pos}\{ a_i : i \in I(F) \}$.
 2. If $F \subseteq G$, then $N(P, G) \subseteq N(P, F)$ by the definition. If $N(P, G) \subseteq N(P, F)$, write $G = F(P, w)$. Then $w \in N(P, G)$, so $F \subseteq F(P, w) = G$. The first claim follows with $G = F(P, u)$, since $u \in N(P, F)$ means $F \subseteq F(P, u)$.
 3. The span of a set $W$ is the affine hull of $\operatorname{pos} W$, since that hull contains $0$ and $W$. So by part 1 and @prop:pltp-faces, part 2, $\dim N(P, F) = \operatorname{rank}\{ a_i : i \in I(F) \} = n - \dim F$.
@@ -55,6 +56,7 @@ Let $P$ and $Q$ be nonempty polytopes in $\mathbb{R}^n$, and let $u, w \in \math
 :::
 
 ::: proof
+
 1. For $u \ne 0$ this is @cor:cbod-face-sum, and for $u = 0$ both sides are $P + Q$. The sum is a polytope by @cor:pltp-operations.
 2. One direction follows from part 1. For the other, let $x \in F(P, u)$ and $y \in F(Q, u)$. Then $x + y \in F(P + Q, w)$, so $\langle x, w \rangle + \langle y, w \rangle = h_P(w) + h_Q(w)$ by @prop:cbod-support-rules. Since $\langle x, w \rangle \le h_P(w)$ and $\langle y, w \rangle \le h_Q(w)$, both are equalities, and $x \in F(P, w)$, $y \in F(Q, w)$.
 3. By part 2 and @eq:pltp-normal-cone-face, $w$ lies on the left if and only if it lies in both cones on the right. The last claim follows by @prop:pltp-fan, part 2.

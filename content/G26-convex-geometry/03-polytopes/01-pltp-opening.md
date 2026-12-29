@@ -18,10 +18,6 @@ Such a $t$ exists if and only if each lower bound is at most each upper bound. T
 $$ |y_1| \le 2 , \quad |y_2| \le 2 , \quad |y_1 - y_2| \le 2 . $$
 These are the six edges of the hexagon in the right part of @fig:pltp-shadow. The method is called Fourier-Motzkin elimination of $t$. Section 3.2 makes it a theorem, and our program confirms the counts $9$, $3$ and $6$.
 
-::: figure fig:pltp-shadow {fig=g26-pltp-shadow width=0.85}
-Left: the cube $[-1, 1]^3$ seen along the diagonal $(1, 1, 1)$. Its outline is a regular hexagon, and the two corners $\pm(1, 1, 1)$ lie on the line of sight through the center. Right: the image of the cube under $\pi(x) = (x_1 - x_3, x_2 - x_3)$. It is the hexagon with the edges $|y_1| = 2$, $|y_2| = 2$ and $|y_1 - y_2| = 2$.
-:::
-
 ## Points or inequalities
 
 The cube $[-1, 1]^n$ has $2n$ inequalities and $2^n$ corners. The cross-polytope in $\mathbb{R}^n$ is the hull $\operatorname{conv}\{\pm e_1, \dots, \pm e_n\}$ of the $2n$ points $\pm e_i$. It is the set

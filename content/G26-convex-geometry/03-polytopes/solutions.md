@@ -121,17 +121,6 @@ These come from the sums of rows 2 and 1, 3 and 1, 2 and 4, and 3 and 4.
 The rows $2x + y \le 3$ and $y \ge 0$ give $x \le \frac32$, so the row $x \le 2$ can go. In the same way $y \le 2$ can go. The four other rows hold with equality on the edges from $(0, 0)$ to $(0, \frac32)$, from $(0, 0)$ to $(\frac32, 0)$, from $(\frac32, 0)$ to $(1, 1)$ and from $(0, \frac32)$ to $(1, 1)$. By @thm:pltp-facets, part 2, each of them is needed. The vertices of the projection are $(0, 0)$, $(0, \frac32)$, $(\frac32, 0)$ and $(1, 1)$. For example $(1, 1)$ comes from the point $(1, 1, 1)$.
 
 The program in `examples/G26/polytopes` checks this in its test `TestExercises`. It eliminates $z$ with exact rational arithmetic, finds the six rows above and the four vertices, and finds the same vertices after it drops $x \le 2$ or $y \le 2$.
-
-```go
-six := []Ineq{
-	ineq(0, 0, 0, -1), ineq(2, 1, 0, 1), ineq(2, 0, 1, 1),
-	ineq(1, 1, 1, -1), ineq(0, -1, 0, 0), ineq(0, 0, -1, 0),
-}
-out := Eliminate(six, 2)
-same(t, "exercise 6: vertices", Vertices(out, 2), "[(0, 0) (0, 3/2) (3/2, 0) (1, 1)]")
-```
-
-Here `ineq(b, a...)` is the row $\langle a, x \rangle \le b$, and the coordinate with the index $2$ is $z$.
 :::
 
 ::: solution exr:pltp-farkas-rows

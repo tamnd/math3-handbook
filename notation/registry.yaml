@@ -52,8 +52,6 @@ symbols:
     local:
       - meaning: the polar set of a set A of a normed space, the functionals f with |f(x)| <= 1 on A, as A^\circ
         scope: N7/07-weak-topologies
-      - scope: G26/03-polytopes
-        meaning: the polar polytope of a polytope P with 0 in its interior, the y with <x, y> <= 1 on P, as P^\circ
   # S9 Ratio and Rate
   - latex: ". : ."
     meaning: "the ratio of two quantities, read \"to\", as in 3 : 2 for 3 cups of flour to 2 eggs"
@@ -6035,9 +6033,6 @@ symbols:
     meaning: the completion of a metric space X, a complete space in which X lies densely
     concept: completion
     volume: N3
-    local:
-      - scope: G26/03-polytopes
-        meaning: 'the face of the polar polytope that belongs to a face F of P, as \widehat{F}'
   - latex: '[x_n]'
     meaning: the class of a Cauchy sequence x_n in the completion, the sequences at distance tending to 0 from it
     concept: completion
@@ -14568,6 +14563,8 @@ symbols:
     local:
       - scope: F14/08-coends-day-convolution
         meaning: 'the extension of a monoidal functor F on a category to its presheaves that keeps colimits'
+      - scope: G26/03-polytopes
+        meaning: 'the face of the polar polytope that belongs to a face F of P, as \widehat{F}'
   # A9 Lie Algebras, Chapter 5
   - latex: 'x_s'
     meaning: the semisimple part of an element x of a semisimple Lie algebra
@@ -21351,6 +21348,10 @@ symbols:
   - latex: 'K^\circ'
     meaning: 'the polar body of a convex body K that is symmetric about 0, the y with the scalar product at most 1 on K'
     volume: G16
+  - latex: 'P^\circ'
+    meaning: 'the polar polytope of a polytope P with 0 in its interior, the y with <x, y> <= 1 on P'
+    concept: polar-polytope
+    volume: G26
   # F8 Model Theory, Chapter 12
   - latex: 'R_\varphi(.)'
     meaning: 'the rank of a formula \theta for \varphi, the largest height of a φ-tree for \theta'

@@ -22,6 +22,7 @@ There is a $\delta > 0$ such that for all $t$ with $|t_i| < \delta$ for all $i$:
 :::
 
 ::: proof
+
 1. Let $x_0 \in \operatorname{int} P$. All rows hold strictly at $x_0$, so they do so in $P(t)$ for small $t$. Suppose that $P(t)$ is not bounded, with points $x_k$ and $|x_k| \to \infty$. A subsequence of $x_k / |x_k|$ tends to a unit vector $y$, and $\langle u_i, y \rangle \le 0$ for all $i$. Then $x_0 + s y \in P$ for all $s \ge 0$, which is false.
 2. For a set $J$ of $n$ rows with independent $u_j$, let $x_J(t)$ solve $\langle u_j, x \rangle = h_j + t_j$, $j \in J$. It depends continuously on $t$ by @cor:cramer. There are finitely many $J$. So for small $t$, a row that fails strictly at $x_J(0)$ fails at $x_J(t)$, and a row that holds strictly at $x_J(0)$ holds strictly at $x_J(t)$. Now let $w$ be a vertex of $P(t)$. By the rank test, $I_t(w)$ contains such a set $J$, and $w = x_J(t)$. So $v = x_J(0)$ lies in $P$, $J \subseteq I(v)$, so $v$ is a vertex, and $I_t(w) \subseteq I(v)$. The cones follow by @lem:pltp-normal-cone.
 3. Let $v$ be a vertex of $P$ and $u \in \operatorname{int} N(P, v)$. If $v' \in F(P, u)$ and $v' \ne v$, then $u + s(v' - v) \in N(P, v)$ for a small $s > 0$, so $\langle v - v', u \rangle \ge s |v' - v|^2 > 0$, which is false. So $F(P, u) = \{v\}$. The cones $N(P(t), w)$ cover $\mathbb{R}^n$ by @prop:pltp-fan, so $u \in N(P(t), w)$ for some $w$, and by part 2 $u \in N(P, v')$ with $v' \in F(P, u)$. So $v' = v$. Thus the union of the closed cones $N(P(t), w)$ that lie in $N(P, v)$ contains $\operatorname{int} N(P, v)$, and so it is $N(P, v)$. Now let $u \in N(P, v)$. Then $u \in N(P(t), w) \subseteq N(P, v)$ for some $w$, and $C_{P(t)}(u) \subseteq N(P(t), w)$ by @eq:pltp-least-cone. This holds for each $v$ with $u \in N(P, v)$, so @eq:pltp-least-cone for $P$ gives the claim.
@@ -44,6 +45,7 @@ Let $P_1, \dots, P_k$ be nonempty polytopes in $\mathbb{R}^n$. There is a simple
 :::
 
 ::: proof
+
 1. Let $P = P_1 + \dots + P_k$, and add a simplex with interior points if $P$ has none.
 2. Then $C_P(u) \subseteq C_{P_i}(u)$ for all $i$ and $u$, by @prop:pltp-sum.
 3. Move the facet numbers of $P$ along a general curve; this gives a simple $Q$ with $C_Q \subseteq C_P$.
