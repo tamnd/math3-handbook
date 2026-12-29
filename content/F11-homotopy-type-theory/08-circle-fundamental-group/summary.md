@@ -9,7 +9,7 @@ title: Summary
 - The winding number of a loop is its code. It sends a product of loops to a sum, and a word in $\mathrm{loop}$ and $\mathrm{loop}^{-1}$ to the end of its walk (@def:scir-winding, @prop:scir-winding). It is defined on paths, and needs no quotient, since the loops of the circle form a set (@pit:scir-wind-classes).
 - Each point of the circle has loops equivalent to $\mathbb{Z}$, but not by one family of paths (@lem:scir-loops-everywhere, @pit:scir-conjugation). A map of the circle to itself is a point with a degree (@thm:scir-self-maps), and the classes of maps are the integers (@cor:scir-classes).
 - The loops of a bouquet of circles on a type with decidable equality are the reduced words, and its fundamental group is the free group (@thm:scir-bouquet). The same proof with $A \equiv \mathbf{1}$ gives the integers again.
-- The proof has the shape of the proof by covering spaces in Volume G5. For an arbitrary set $A$ the fundamental group of the bouquet is still the free group. The book records as an open question whether the bouquet is then a $1$-type. A preprint, not refereed as of December 2026, gives a positive answer (@sec:scir-classical).
+- The proof has the shape of the proof by covering spaces in Volume G5. For an arbitrary set $A$ the fundamental group of the bouquet is still the free group. The book records as an open question whether the bouquet is then a $1$-type. A preprint, not refereed as of December 2026, gives a positive answer (@sec:scir-bouquet, @sec:scir-classical).
 
 ## Symbols
 
