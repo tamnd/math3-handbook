@@ -32,7 +32,7 @@ Part 2. Put $K = B$ in part 1. The shadow of $B$ is the unit ball of $u^\perp$, 
 Part 3. The function $(u, v) \mapsto |\langle u, v \rangle|$ is continuous and not negative. Integrate part 1 over $u$, and use @thm:fub-tonelli and part 2. The result is $\kappa_{n-1} S_K(S^{n-1}) = \kappa_{n-1} S(K)$.
 :::
 
-For $n = 3$ the factor is $\kappa_2/(3\kappa_3) = 1/4$. For the cube, @eq:mixv-cauchy has $S_Q$ with mass $1$ at each of $\pm e_i$, and it gives the area $|u_1| + |u_2| + |u_3|$ found above. The program of @fig:mixv-shadow checks the three shadows and the mean $3/2$ by a quadrature on the sphere. The function `MeanShadow` in `examples/G26/mixed` takes the facets of a polytope, computes its shadows by @eq:mixv-cauchy, and finds the mean $\sqrt{3}/4$ for the regular tetrahedron with edge $1$, a quarter of its surface area $\sqrt{3}$.
+For $n = 3$ the factor is $\kappa_2/(3\kappa_3) = 1/4$. For the cube, @eq:mixv-cauchy has $S_Q$ with mass $1$ at each of $\pm e_i$, and it gives the area $|u_1| + |u_2| + |u_3|$ found above. The program of @fig:mixv-shadow checks the three shadows and the mean $3/2$ by a quadrature on the sphere. The function `MeanShadow` in `examples/G26/mixed` takes the facets of a polytope, computes its shadows by @eq:mixv-cauchy, and finds the mean $\sqrt{3}/4$, by a quadrature to three decimal places, for the regular tetrahedron with edge $1$, a quarter of its surface area $\sqrt{3}$.
 
 ## Means over subspaces
 
