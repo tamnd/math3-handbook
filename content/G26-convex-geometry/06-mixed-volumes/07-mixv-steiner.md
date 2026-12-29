@@ -24,7 +24,7 @@ Here $W_0(K) = \operatorname{vol}(K)$ and $W_n(K) = \operatorname{vol}(B) = \kap
 @fig:mixv-steiner shows the plane case for the triangle $T = \operatorname{conv}\{0, (2, 0), (0, 1)\}$. The rectangles over the edges have the total area $(3 + \sqrt{5}) t$, and the sectors at the corners fill a disc of radius $t$. So the Steiner polynomial of $T$ is $1 + (3 + \sqrt{5}) t + \pi t^2$. The program of the figure checks it by counting the points of a fine grid.
 
 ::: figure fig:mixv-steiner {fig=g26-mixv-steiner width=0.85}
-The parallel body $T + tB$ of a triangle. Left: the triangle, a rectangle of height $t$ on each edge and a sector at each corner. Right: the three sectors make the disc $tB$.
+The parallel body $T + tB$ of a triangle. (a) The triangle, a rectangle of height $t$ on each edge and a sector at each corner. (b) The three sectors make the disc $tB$.
 :::
 
 The surface area is defined for every convex body, also for a body without interior points. By part 3 of @thm:mixv-area-measure, $S(K) = S_K(S^{n-1})$. For a polytope $P$ with interior points, @eq:mixv-polytope-measure gives $S(P) = \sum_{u \in U(P)} |F(P, u)|_{n-1}$, the sum of the areas of the facets. Steiner's formula gives $(\operatorname{vol}(K + sB) - \operatorname{vol}(K))/s \to nW_1(K)$ as $s \downarrow 0$. So $S(K)$ is the Minkowski content $\mathcal{M}(K)$ of @def:brmk-content, and @prop:brmk-content gives the isoperimetric inequality $S(K) \ge n \kappa_n^{1/n} \operatorname{vol}(K)^{(n-1)/n}$ for convex bodies. @thm:mixv-first with $L = B$ gives it too. Section 8.2 shows that $S(K)$ measures the boundary of $K$.

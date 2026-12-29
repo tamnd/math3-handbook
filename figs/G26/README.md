@@ -30,7 +30,7 @@ Written by `mhb figs --index --volume G26`; do not edit. Each picture is drawn f
 | <img src="g26-mixv-cones.svg" width="220" alt="g26-mixv-cones"><br>g26-mixv-cones | [g26-mixv-cones.py `conesfig`](g26-mixv-cones.py#L43) | fig:mixv-cones | [G26-convex-geometry/06-mixed-volumes/02-mixv-cones.md:41](../../content/G26-convex-geometry/06-mixed-volumes/02-mixv-cones.md#L41) |
 | <img src="g26-mixv-cube.svg" width="220" alt="g26-mixv-cube"><br>g26-mixv-cube | [g26-mixv-cube.py `cubefig`](g26-mixv-cube.py#L66) | fig:mixv-cube | [G26-convex-geometry/06-mixed-volumes/index.md:9](../../content/G26-convex-geometry/06-mixed-volumes/index.md#L9) |
 | <img src="g26-mixv-newton.svg" width="220" alt="g26-mixv-newton"><br>g26-mixv-newton | [g26-mixv-newton.py `newtonfig`](g26-mixv-newton.py#L32) | fig:mixv-newton | [G26-convex-geometry/06-mixed-volumes/05-mixv-examples.md:75](../../content/G26-convex-geometry/06-mixed-volumes/05-mixv-examples.md#L75) |
-| <img src="g26-mixv-shadow.svg" width="220" alt="g26-mixv-shadow"><br>g26-mixv-shadow | [g26-mixv-shadow.py `shadowfig`](g26-mixv-shadow.py#L94) |  |  |
+| <img src="g26-mixv-shadow.svg" width="220" alt="g26-mixv-shadow"><br>g26-mixv-shadow | [g26-mixv-shadow.py `shadowfig`](g26-mixv-shadow.py#L94) | fig:mixv-shadow | [G26-convex-geometry/06-mixed-volumes/08-mixv-projections.md:11](../../content/G26-convex-geometry/06-mixed-volumes/08-mixv-projections.md#L11) |
 | <img src="g26-mixv-steiner.svg" width="220" alt="g26-mixv-steiner"><br>g26-mixv-steiner | [g26-mixv-steiner.py `steinerfig`](g26-mixv-steiner.py#L77) | fig:mixv-steiner | [G26-convex-geometry/06-mixed-volumes/07-mixv-steiner.md:26](../../content/G26-convex-geometry/06-mixed-volumes/07-mixv-steiner.md#L26) |
 | <img src="g26-mixv-zonotope.svg" width="220" alt="g26-mixv-zonotope"><br>g26-mixv-zonotope | [g26-mixv-zonotope.py `zonofig`](g26-mixv-zonotope.py#L48) | fig:mixv-zonotope | [G26-convex-geometry/06-mixed-volumes/05-mixv-examples.md:34](../../content/G26-convex-geometry/06-mixed-volumes/05-mixv-examples.md#L34) |
 | <img src="g26-pltp-elimination.svg" width="220" alt="g26-pltp-elimination"><br>g26-pltp-elimination | [g26-pltp-elimination.py `elimination`](g26-pltp-elimination.py#L54) | fig:pltp-elimination | [G26-convex-geometry/03-polytopes/02-pltp-elimination.md:37](../../content/G26-convex-geometry/03-polytopes/02-pltp-elimination.md#L37) |
@@ -43,4 +43,4 @@ Written by `mhb figs --index --volume G26`; do not edit. Each picture is drawn f
 
 ## Figures no text uses
 
-- g26-mixv-shadow
+None.

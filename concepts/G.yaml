@@ -14809,7 +14809,7 @@
     en: "Kubota's formula"
     vi: công thức Kubota
   home: G26/06-mixed-volumes/08-mixv-projections
-  prerequisites: [intrinsic-volume, orthogonal-projection, haar-measure]
+  prerequisites: [intrinsic-volume, orthogonal-projection]
   mathlib: none
 - id: mixed-discriminant
   term:

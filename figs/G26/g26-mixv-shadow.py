@@ -91,13 +91,13 @@ def order(face):
     return sorted(face, key=lambda p: math.atan2(p[b] - c[b], p[a] - c[a]))
 
 
-@figure("g26-mixv-shadow", size=(FULL, 1.55), panels=4, share=False, ratios=(1.25, 0.9, 1.0, 1.0), view=(-58.0, 22.0), alt=ALT)
+@figure("g26-mixv-shadow", size=(FULL, 1.55), panels=4, share=False, ratios=(1.0, 1.0, 1.0, 1.0), view=(-58.0, 22.0), alt=ALT)
 def shadowfig(a, b, c, d):
     for f in FACES:
         a.polygon3(order(f), fill="light", k=0.6, opacity=0.6, edge="ink", width=0.6)
     a.arrow3((1.0, 1.0, 1.0), (1.55, 1.55, 1.55), color="accent", label="u", pos="right")
     labels = ["1", r"\sqrt{2}", r"\sqrt{3}"]
     for ax, s, lab in zip((b, c, d), SHADOWS, labels):
-        ax.view(-0.95, 0.95, -0.95, 0.95)
+        ax.view(-0.95, 0.95, -0.95, 0.95)  # one scale for the three shadows
         ax.region(s, color="accent", k=0.45, edge="ink")
         ax.label((0.0, 0.0), lab, pos="center", size="footnotesize")

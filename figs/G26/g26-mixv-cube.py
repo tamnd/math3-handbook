@@ -80,7 +80,7 @@ def cubefig(a, b):
         b.polygon3(f, fill="accent", k=0.35, opacity=0.45, edge="accent", width=0.3)
     for axis in ("x", "y", "z"):
         for f in cylinder(axis):
-            b.polygon3(f, fill="muted", k=0.35, opacity=0.55, edge=None)
+            b.polygon3(f, fill="muted", k=0.3, opacity=0.85, edge="muted", width=0.15)
     for f in ball():
         b.polygon3(f, fill="ink", k=0.35, opacity=0.85, edge=None)
-    b.label((0.5, 0.5, 0.0), "Q", pos="center")
+    b.label((1.0, 0.0, -0.3), "Q", pos="center")  # below the front edge, clear of all lines
