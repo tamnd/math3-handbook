@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D9-boolean-functions/09-invariance-principle/solutions.md
-source_hash: "26fd45c2"
+source_hash: "dad74d6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,22 @@ Phân phối chuẩn tắc có $\mathbb{E}[e^{c \lvert Z \rvert}] < \infty$ vớ
 :::
 
 ::: solution exr:gsip-lean-h2
-Trên giấy: $\mathbb{E}[Z^2] = 1$ và $\mathbb{E}[1] = 1$, nên theo tính tuyến tính $\mathbb{E}[(Z^2 - 1)/\sqrt{2}] = 0$. Trong Lean, tách tích phân theo tính tuyến tính. Cả hai phần đều khả tích, vì phân phối này có mọi mômen. Sau đó dùng hai điều: `gaussianReal 0 1` là một độ đo xác suất, và mômen bậc hai của nó bằng phương sai $1$ của nó, vì trung bình của nó bằng $0$.
+Trên giấy: $\mathbb{E}[Z^2] = 1$ và $\mathbb{E}[1] = 1$, nên theo tính tuyến tính $\mathbb{E}[(Z^2 - 1)/\sqrt{2}] = 0$. Trong Lean, mômen bậc hai `hsq` suy ra từ `variance_id_gaussianReal`, vì trung bình bằng $0$. Mathlib gán cho tích phân giá trị $0$ nếu hàm không khả tích. Vì thế `hsq` cũng cho thấy $x^2$ khả tích. Sau đó tách tích phân theo tính tuyến tính. Lean cùng Mathlib chấp nhận chứng minh này.
+
+```lean
+theorem hermite_two_orth_zero :
+    ∫ x, (x ^ 2 - 1) / Real.sqrt 2 ∂(gaussianReal 0 1) = 0 := by
+  have hsq : ∫ x, x ^ 2 ∂(gaussianReal 0 1) = 1 := by
+    have hv := variance_id_gaussianReal (μ := 0) (v := 1)
+    rw [variance_eq_integral measurable_id.aemeasurable] at hv
+    simpa [integral_id_gaussianReal] using hv
+  have hint : Integrable (fun x : ℝ => x ^ 2) (gaussianReal 0 1) := by
+    by_contra h
+    rw [integral_undef h] at hsq
+    exact zero_ne_one hsq
+  rw [integral_div, integral_sub hint (integrable_const 1), hsq]
+  simp
+```
 :::
 
 ::: solution exr:gsip-sharp

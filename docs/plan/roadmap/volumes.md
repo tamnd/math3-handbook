@@ -10,9 +10,9 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
 | undergraduate | 54 | 23,061 |
-| graduate | 86 | 38,225 |
+| graduate | 86 | 38,241 |
 | research | 137 | 55,600 |
-| total | 302 | 123,682 |
+| total | 302 | 123,698 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | N Analysis | 52 | 22,569 |
 | G Geometry and topology | 44 | 18,908 |
 | T Number theory | 22 | 9,350 |
-| D Discrete mathematics | 26 | 10,300 |
+| D Discrete mathematics | 26 | 10,316 |
 | P Probability and statistics | 19 | 7,954 |
 | C Computation and applications | 42 | 17,718 |
 | X Frontiers | 15 | 6,250 |
@@ -193,7 +193,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [D6](D-discrete.md#d6-algebraic-combinatorics) | Algebraic Combinatorics | D2, A8 | 400 |
 | [D7](D-discrete.md#d7-extremal-combinatorics) | Extremal Combinatorics | D4 | 518 |
 | [D8](D-discrete.md#d8-additive-combinatorics) | Additive Combinatorics | D7, N8, N16, A3, P5 | 400 |
-| [D9](D-discrete.md#d9-boolean-functions) | Boolean Functions | D4 | 350 |
+| [D9](D-discrete.md#d9-boolean-functions) | Boolean Functions | D4 | 366 |
 | [D13](D-discrete.md#d13-posets,-lattices-and-matroids) | Posets, Lattices and Matroids | D2, D3 | 400 |
 | [D14](D-discrete.md#d14-computational-complexity) | Computational Complexity | F5, D4, D12 | 482 |
 | [D15](D-discrete.md#d15-randomized-algorithms) | Randomized Algorithms | D4, D12, P4 | 400 |

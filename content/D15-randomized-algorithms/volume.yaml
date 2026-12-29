@@ -7,3 +7,4 @@ prerequisites: [D4, D12, P4]
 lean_lib: D15
 chapters:
   - 01-min-cut-contraction
+  - 02-balls-into-bins

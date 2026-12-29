@@ -1,7 +1,7 @@
 ---
 title: "Đổi loại này thành loại kia"
 source: content/D15-randomized-algorithms/01-min-cut-contraction/03-mcut-amplify.md
-source_hash: "cc13ce0c"
+source_hash: "bca84a8c"
 translator: agent
 reviewed_by: ""
 ---
