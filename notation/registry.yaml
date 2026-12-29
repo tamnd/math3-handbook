@@ -3359,6 +3359,8 @@ symbols:
         meaning: 'the norm of L^2 for the conditional measure \mu_x, as \lVert f \rVert_x'
       - scope: N15/05-l2-estimates
         meaning: 'the norm of a form in the L^2 space with the weight \varphi, as \lVert f \rVert_\varphi'
+      - scope: D9/06-hypercontractivity
+        meaning: 'the p-norm of a function on the cube for the uniform measure, as \lVert f \rVert_p = (E |f(x)|^p)^{1/p}'
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -7891,6 +7893,8 @@ symbols:
       - scope: N24/08-riemann-hilbert
         meaning: 'the direction in Hilbert''s boundary value problem, a function on the circle without zeros'
         concept: hilbert-boundary-problem
+      - scope: D9
+        meaning: the smallest probability of a value of a random variable with finitely many values
       - scope: P6/10-stochastic-control
         meaning: 'the rate in the value e^{\lambda (T - t)} \Psi(x) of the Merton problem'
   - latex: 'u_f'
@@ -21980,6 +21984,14 @@ symbols:
   - latex: '\lVert \hat{f} \rVert_1'
     meaning: 'the Fourier 1-norm of f, the sum of \lvert \hat{f}(S) \rvert over all sets S'
     concept: spectral-one-norm
+    volume: D9
+  # D9 Boolean Functions, Chapter 6
+  - latex: '\rho^*'
+    meaning: 'the largest correlation sqrt((p - 1)/(q - 1)) for which T_rho maps L^p into L^q on the cube'
+    concept: hypercontractive-inequality
+    volume: D9
+  - latex: 'X^S'
+    meaning: 'the product of the independent random variables X_i over the indices i in the set S'
     volume: D9
   # C17 Convex Analysis, Chapter 2
   - latex: '\operatorname{cl} .'

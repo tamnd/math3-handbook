@@ -7539,3 +7539,51 @@
     vi: 1-chuẩn Fourier
   home: D9/05-testing-and-learning/09-tlrn-one-norm
   prerequisites: [fourier-expansion-cube]
+- id: bonami-lemma
+  term:
+    en: lemma of Bonami
+    vi: bổ đề Bonami
+  forms:
+    en: [Bonami lemma, Bonami's lemma]
+    vi: [bổ đề của Bonami]
+  home: D9/06-hypercontractivity/02-hypc-bonami
+  prerequisites: [fourier-degree, lp-norm]
+- id: two-point-inequality
+  term:
+    en: two-point inequality
+    vi: bất đẳng thức hai điểm
+  home: D9/06-hypercontractivity/04-hypc-two-point
+  prerequisites: [noise-operator, lp-norm, minkowski-inequality, holder-inequality]
+- id: hypercontractive-inequality
+  term:
+    en: hypercontractive inequality
+    vi: bất đẳng thức siêu co
+  forms:
+    en: [hypercontractivity, hypercontractive inequalities]
+    vi: [tính siêu co]
+  home: D9/06-hypercontractivity/05-hypc-tensor
+  prerequisites: [two-point-inequality, noise-operator, correlated-inputs, minkowski-inequality]
+- id: small-set-expansion-cube
+  term:
+    en: small-set expansion
+    vi: tính nở của các tập nhỏ trên hình lập phương có nhiễu
+  forms:
+    en: [expansion of small sets, small-set expansion of the noisy cube]
+  home: D9/06-hypercontractivity/06-hypc-consequences
+  prerequisites: [hypercontractive-inequality, noise-stability, correlated-inputs]
+- id: level-k-inequality
+  term:
+    en: level-$k$ inequality
+    vi: bất đẳng thức mức k
+  forms:
+    en: [level-k inequality, level-$k$ inequalities, level-1 inequality]
+  home: D9/06-hypercontractivity/06-hypc-consequences
+  prerequisites: [small-set-expansion-cube, fourier-weight]
+- id: fkn-theorem
+  term:
+    en: theorem of Friedgut, Kalai and Naor
+    vi: định lý Friedgut-Kalai-Naor
+  forms:
+    en: [Friedgut-Kalai-Naor theorem, FKN theorem]
+  home: D9/06-hypercontractivity/07-hypc-fkn
+  prerequisites: [bonami-lemma, fourier-weight, dictator-function]
