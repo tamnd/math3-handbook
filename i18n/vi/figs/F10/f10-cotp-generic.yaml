@@ -1,0 +1,3 @@
+# The labels of figs/F10/f10-cotp-generic.py in Vietnamese.
+alt:
+  f10-cotp-generic: "Một bảng có bốn hàng ghi b0 đến b3 và mười cột ghi 0 đến 9. Một vài ô được điền: các ô tối chứa 1 và các ô trắng có khung chứa 0; các ô khác có màu xám nhạt và để trống. Ba ô nữa có khung nét đứt: ở cột 6, hàng b0 chứa 1 và hàng b1 chứa 0; ở cột 8, hàng b2 chứa 0 mặc dù 8 là số chẵn."

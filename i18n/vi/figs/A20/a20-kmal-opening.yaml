@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-kmal-opening.py in Vietnamese.
+alt:
+  a20-kmal-opening: "Hai lưới nhỏ gồm các điểm (k1, k2) có tọa độ từ 0 đến 3. Các mũi tên sang phải là ad e1, các mũi tên đi lên là ad e2. Trong lưới thứ nhất, ứng với sl3, các chấm nằm tại (1, 0), (0, 1) và (1, 1), và các mũi tên xuất phát từ (1, 1) kết thúc tại các dấu chéo ở (2, 1) và (1, 2). Trong lưới thứ hai, ứng với ma trận afin, các chấm nằm tại mọi điểm có |k1 - k2| không quá 1, dọc theo đường chéo cho tới (3, 3), và các dấu chéo nằm tại (3, 1) và (1, 3)."

@@ -1,0 +1,9 @@
+title: "Đại số Kac-Moody cho bởi các phần tử sinh và các hệ thức"
+budget: 24
+concepts: [realization-of-matrix, kac-moody-algebra, chevalley-generators, chevalley-involution, lie-triangular-decomposition, kac-moody-root-multiplicity, locally-nilpotent-operator]
+figures: [a20-kmal-opening, a20-kmal-realization, a20-kmal-tensor-module, a20-kmal-triangular, a20-kmal-ideals, a20-kmal-grid-affine, a20-kmal-grid-hyperbolic]
+sources: [kac1990, carter2005, kac1968, moody1968, petersonkac1983, serre1966, mathlib2026]
+source: content/A20-kac-moody-algebras/02-kac-moody-by-generators/chapter.yaml
+source_hash: "7970a962"
+translator: agent
+reviewed_by: ""

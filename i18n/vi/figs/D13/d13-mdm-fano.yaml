@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-mdm-fano.py in Vietnamese.
+alt:
+  d13-mdm-fano: "Một tam giác với các đỉnh 1 (1,0,0) ở dưới bên trái, 2 (0,1,0) ở dưới bên phải và 3 (0,0,1) ở trên cùng. Các trung điểm của các cạnh là 4 (1,1,0) ở cạnh dưới, 5 (1,0,1) ở cạnh trái và 6 (0,1,1) ở cạnh phải. Tâm 7 là (1,1,1). Ba cạnh và ba đường thẳng đi từ một đỉnh qua tâm được vẽ liền nét. Một đường tròn nét đứt đi qua 4, 5 và 6."

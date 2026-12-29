@@ -1,0 +1,4 @@
+# The labels of figs/C13/c13-mcin-rare-event.py in Vietnamese.
+'$\text{relative error}$': '$\text{sai số tương đối}$'
+alt:
+  c13-mcin-rare-event: "Một đồ thị của sai số tương đối trên thang lôgarit, từ 10 mũ âm 4 đến 10 mũ 3, theo a từ 0 đến 6. Ba đường cong đi lên ứng với n = 10 mũ 4, 10 mũ 6 và 10 mũ 8, mỗi đường thấp hơn đường trước mười lần. Một đường nét đứt ở 0.1 bị cắt gần a = 2.3, 3.7 và 4.8."
