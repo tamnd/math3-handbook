@@ -1,7 +1,7 @@
 ---
 title: Định lý ba chuỗi
 source: content/P3-probability-theory/04-strong-law/04-slaw-three-series.md
-source_hash: "95f148db"
+source_hash: "69f5da99"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Hàm mật độ của một phân phối đuôi nặng, phân phối Student v�
 
 ## Định lý
 
-::: theorem thm:slaw-three-series (Định lý ba chuỗi Kolmogorov)
+::: theorem thm:slaw-three-series (Định lý ba chuỗi Kolmogorov) {lean="none: thư viện này chỉ có một chiều, rằng tổng hội tụ hầu chắc chắn khi ba chuỗi hội tụ, chưa có chiều ngược lại"}
 Cho $X_1, X_2, \ldots$ độc lập, cho $c > 0$, và đặt $Y_n = X_n \mathbf{1}\{|X_n| \le c\}$. Khi đó $\sum_n X_n$ hội tụ hầu chắc chắn khi và chỉ khi ba chuỗi
 $$ \text{(i)} \ \sum_n \mathbb{P}(|X_n| > c) , \qquad \text{(ii)} \ \sum_n \mathbb{E}[Y_n] , \qquad \text{(iii)} \ \sum_n \operatorname{Var}(Y_n) $$
 đều hội tụ. Nếu một trong ba chuỗi phân kỳ thì $\sum_n X_n$ phân kỳ hầu chắc chắn.
@@ -67,7 +67,7 @@ $$ \sum_n \Big( \mathbb{P}(X_n > 1) + \mathbb{E}[X_n \mathbf{1}\{X_n \le 1\}] \B
 Tóm lại, $\sum_n X_n < \infty$ hầu chắc chắn khi và chỉ khi $\sum_n \mathbb{E}[\min(X_n, 1)] < \infty$.
 :::
 
-::: algorithm alg:slaw-three-series (Ba chuỗi của một phân phối rời rạc)
+::: algorithm alg:slaw-three-series (Ba chuỗi của một phân phối rời rạc) {lean="none: được các phép thử Go kiểm tra"}
 Với một phân phối cho bởi các giá trị và xác suất của chúng với mỗi $n$, chương trình cộng tới $N$ ba chuỗi của @thm:slaw-three-series tại mức $c$. Mỗi số hạng là chính xác, nên sai số duy nhất là phần đuôi sau $N$. Bài kiểm thử kiểm tra chương trình trên các số hạng $\pm 1/n$, khi đó hai chuỗi đầu bằng $0$ và chuỗi thứ ba là $\sum_n n^{-2} = \pi^2/6$.
 
 ```go file=examples/P3/series/series.go region=three

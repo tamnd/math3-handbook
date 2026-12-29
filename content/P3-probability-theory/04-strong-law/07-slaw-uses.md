@@ -31,6 +31,9 @@ $$ S_{N_t} \le t < S_{N_t + 1} , \quad \text{so} \quad \frac{S_{N_t}}{N_t} \le \
 for $N_t \ge 1$. Both ends tend to $\mu$, since $N_t \to \infty$ through the whole numbers. So $t / N_t \to \mu$.
 :::
 
+::: lean prop:slaw-renewal
+:::
+
 The rate $1/\mu$ needs no other property of the law of $T_1$. The study of $N_t$ beyond its rate is renewal theory, which P4 develops.
 
 ## The empirical distribution function
@@ -70,11 +73,14 @@ $$ F_n(x) - F(x) \ge F_n(x_j) - F(x_{j+1}-) \ge F_n(x_j) - F(x_j) - \frac1m . $$
 So $D_n \le R_{n,m} + 1/m$, where $R_{n,m}$ is the largest of the numbers $|F_n(x_j) - F(x_j)|$ and $|F_n(x_j-) - F(x_j-)|$ for $1 \le j \le m - 1$. The ends $j = 0$ and $j = m$ add nothing, since $F_n$ and $F$ agree there. These are finitely many points, so $R_{n,m} \to 0$ almost surely, and $\limsup_n D_n \le 1/m$ almost surely. Intersect the events for $m = 2, 3, \ldots$.
 :::
 
+::: lean prop:slaw-glivenko-cantelli
+:::
+
 The supremum in $D_n$ is over all real $x$, but it is easy to compute. For a continuous $F$ and the sorted values $X_{(1)} \le \cdots \le X_{(n)}$, the gap is largest at a jump of $F_n$ or immediately before it. So
 $$ D_n = \max_{1 \le i \le n} \max\Big( \frac{i}{n} - F(X_{(i)}), \; F(X_{(i)}) - \frac{i-1}{n} \Big) . $$
 @alg:slaw-glivenko computes this.
 
-::: algorithm alg:slaw-glivenko (The sup distance of an empirical law)
+::: algorithm alg:slaw-glivenko (The sup distance of an empirical law) {lean="none: checked by the Go tests"}
 Sort the sample, then take the largest gap before and after each jump.
 
 ```go file=examples/P3/series/series.go region=glivenko
@@ -122,7 +128,7 @@ The ratios stay between about $-1$ and $1$. One value, $-1.047$, is a little out
 The ratio $S_n / \sqrt{2 n \log \log n}$ for ten seeded paths of fair signs, against $\log_{10} n$ for $n$ from $10^2$ to $10^6$, with the lines $\pm 1$ (dashed). Most of the time the paths stay inside the band. Several cross $\pm 1$ for a while, which the theorem allows at finite $n$.
 :::
 
-::: proposition prop:slaw-lil (Law of the iterated logarithm)
+::: proposition prop:slaw-lil (Law of the iterated logarithm) {lean="none: the book states the law here without a proof, and Mathlib does not have it"}
 Let $X_1, X_2, \ldots$ be i.i.d. with the mean $0$ and the variance $\sigma^2 \in (0, \infty)$. Then, almost surely,
 $$ \limsup_{n \to \infty} \frac{S_n}{\sqrt{2 \sigma^2 n \log \log n}} = 1 , \qquad \liminf_{n \to \infty} \frac{S_n}{\sqrt{2 \sigma^2 n \log \log n}} = -1 . $$
 :::

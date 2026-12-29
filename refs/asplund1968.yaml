@@ -1,0 +1,11 @@
+key: asplund1968
+type: article
+authors: [Edgar Asplund]
+title: Fréchet differentiability of convex functions
+journal: Acta Mathematica
+volume: 121
+year: 1968
+pages: 31-47
+doi: 10.1007/BF02391908
+open: true
+note: Defines the strong and weak differentiability spaces and proves that each Banach space with a separable dual is a strong differentiability space. Verified through the Crossref record and the text.

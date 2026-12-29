@@ -37,9 +37,10 @@ for k, (c1, c2) in enumerate(CASES):
     AXES.append((K, pts))
 
 ALT = ("Three panels, each with two circles, their centres joined by a thin line, and the radical axis as a dashed "
-       "vertical line through the point K on the line of centres. (a) The circles meet at X and Y, and the axis "
+       "vertical line perpendicular to the line of centres. (a) The circles meet at X and Y, and the axis "
        "passes through X and Y. (b) The circles touch at T, and the axis is the common tangent at T. (c) The circles "
-       "have no common point, and the axis passes between them without meeting either circle.")
+       "have no common point, and the axis meets the line of centres at K and passes between them without meeting "
+       "either circle.")
 
 
 @figure("g24-rax-axis", size=(5.3, 2.2), panels=3, alt=ALT)
@@ -57,10 +58,10 @@ def axis_fig(a, b, c):
         cv.right_angle(K, O2, K + u)
         if len(pts) == 2:
             X, Y = sorted(pts, key=lambda P: -P[1])
-            cv.point(X, nm[0], pos=30)
-            cv.point(Y, nm[1], pos=-30)
+            cv.point(X, nm[0], pos=-8)
+            cv.point(Y, nm[1], pos=8)
         elif len(pts) == 1:
-            cv.point(pts[0], nm[0], pos=35)
+            cv.point(pts[0], nm[0], pos=135)
         else:
             cv.point(K, "K", pos=-45)
     a.caption = "two common points"

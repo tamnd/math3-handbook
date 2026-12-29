@@ -54,6 +54,8 @@ The name honours Robert Simson, but the line appears first in a paper of William
 
 ## The Simson line bisects $PH$
 
+In @fig:tcc-simson the Simson line of $P$ seems to cut $PH$ in the middle. The next result proves this.
+
 ::: figure fig:tcc-simson {fig=g24-tcc-simson width=0.55}
 The Simson line of a point $P$ of the circumcircle, with the feet $P_a$, $P_b$, $P_c$. It crosses the dashed segment $PH$ at its midpoint $X$.
 :::

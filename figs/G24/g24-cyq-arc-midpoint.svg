@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.22pt" height="251.66pt" viewBox="0 0 190.22 251.66">
 <!-- figure g24-cyq-arc-midpoint from figs/G24/g24-cyq-arc-midpoint.py, function arc; fig:cyq-arc-midpoint -->
-<metadata id="m3-figure">{"name": "g24-cyq-arc-midpoint", "source": "figs/G24/g24-cyq-arc-midpoint.py", "function": "arc", "labels": ["fig:cyq-arc-midpoint"], "sha256": "2ddfab186e495caa74b2ce0c0f9294eacdca36fac84883566ed5e370fb24498c", "alt": "A triangle ABC with its circumcircle. The bisector of the angle at A passes through the incentre I and meets the circumcircle again at L below BC. A dashed circle with the centre L passes through B, I and C. A point P of the dashed circle inside the triangle is joined to A and to L; the segment AP is longer than AI."}</metadata>
+<metadata id="m3-figure">{"name": "g24-cyq-arc-midpoint", "source": "figs/G24/g24-cyq-arc-midpoint.py", "function": "arc", "labels": ["fig:cyq-arc-midpoint"], "sha256": "9412555e39a16c544e0f7127958b8e1c291b2d715896250f0bf2d0833c7fd449", "alt": "A triangle ABC with its circumcircle. The bisector of the angle at A passes through the incentre I and meets the circumcircle again at L below BC. A dashed circle with the centre L passes through B, I and C. A point P of the dashed circle inside the triangle is joined to A and to L; the segment AP is longer than AI."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

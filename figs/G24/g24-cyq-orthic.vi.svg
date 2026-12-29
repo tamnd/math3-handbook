@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.42pt" height="169.31pt" viewBox="0 0 369.42 169.31">
 <!-- figure g24-cyq-orthic from figs/G24/g24-cyq-orthic.py, function orthic; fig:cyq-orthic -->
-<metadata id="m3-figure">{"name": "g24-cyq-orthic", "source": "figs/G24/g24-cyq-orthic.py", "function": "orthic", "labels": ["fig:cyq-orthic"], "sha256": "c0d021994e303bfb4a3e15454aefcc7f600a2da4596333ff118956cf009407f2", "alt": "Hai hình. (a) Một tam giác nhọn ABC với các đường cao AD, BE, CF màu xám đi qua H và tam giác trực tâm DEF được vẽ đậm. Tại mỗi đỉnh của DEF, hai cung bằng nhau cho thấy đường cao chia đôi góc, nên H là tâm của đường tròn nội tiếp DEF. (b) Một tam giác có góc tù tại A; các chân đường cao E và F nằm ở phía bên kia A, và H ở phía trên A, bên ngoài tam giác. Tam giác trực tâm DEF chứa A, và các cung bằng nhau tại D, E và F cho thấy AD, AE và AF chia đôi các góc của nó."}</metadata>
+<metadata id="m3-figure">{"name": "g24-cyq-orthic", "source": "figs/G24/g24-cyq-orthic.py", "function": "orthic", "labels": ["fig:cyq-orthic"], "sha256": "36f000eec30874128ceabbf424dffb6a45e16d0ddbeb1e64c7b597918644769f", "alt": "Hai hình. (a) Một tam giác nhọn ABC với các đường cao AD, BE, CF màu xám đi qua H và tam giác trực tâm DEF được vẽ đậm. Tại mỗi đỉnh của DEF, hai cung bằng nhau cho thấy đường cao chia đôi góc, nên H là tâm của đường tròn nội tiếp DEF. (b) Một tam giác có góc tù tại A; các chân đường cao E và F nằm ở phía bên kia A, và H ở phía trên A, bên ngoài tam giác. Tam giác trực tâm DEF chứa A, và các cung bằng nhau tại D, E và F cho thấy AD, AE và AF chia đôi các góc của nó."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

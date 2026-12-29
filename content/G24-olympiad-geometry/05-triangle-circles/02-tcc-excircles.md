@@ -57,6 +57,8 @@ $$ \lvert AE_a \rvert = \lvert AF_a \rvert = s , \qquad \lvert BF_a \rvert = \lv
 By @thm:ctr-incentre, the feet of the perpendiculars from $I$ to the side lines lie on the sides, at the distance $r$ from $I$. So by @thm:cir-tangent-radius (a) they are the points $D$, $E$, $F$. The foot $D$ is not $B$: otherwise the angle $IBC$ is $90^\circ$, but it is $\tfrac12 \angle B$, which is acute. So $\lvert IB \rvert^2 = r^2 + \lvert BD \rvert^2 > r^2$, and $B$ is outside the incircle. By @thm:cir-equal-tangents (a), $\lvert BF \rvert = \lvert BD \rvert$, and in the same way $\lvert AE \rvert = \lvert AF \rvert$ and $\lvert CD \rvert = \lvert CE \rvert$. Call these lengths $x$, $y$, $z$ for $A$, $B$, $C$. The points lie on the sides, so $y + z = a$, $z + x = b$ and $x + y = c$. The sum gives $x + y + z = s$, so $x = s - a$, $y = s - b$, $z = s - c$. The lengths for the excircle are @prop:tcc-excentres (a) and (b).
 :::
 
+@fig:tcc-touch-points shows the two circles and these lengths.
+
 ::: figure fig:tcc-touch-points {fig=g24-tcc-touch-points width=0.6}
 The incircle touches the sides at $D$, $E$, $F$, and the excircle opposite $A$ touches the side lines at $D'$, $E_a$, $F_a$. Equal strokes mark equal tangent lengths. The midpoint $M$ of $BC$ is half way between $D$ and $D'$.
 :::

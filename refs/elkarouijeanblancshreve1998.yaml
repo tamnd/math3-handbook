@@ -1,0 +1,12 @@
+key: elkarouijeanblancshreve1998
+type: article
+authors: [Nicole El Karoui, Monique Jeanblanc-Picqué, Steven E. Shreve]
+title: Robustness of the Black and Scholes Formula
+journal: Mathematical Finance
+volume: 8
+issue: 2
+year: 1998
+pages: 93-126
+doi: 10.1111/1467-9965.00047
+open: false
+note: Computes the profit or loss of a hedge made with a wrong volatility, and shows that for convex payoffs a volatility above the true one gives a superhedge.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.42pt" height="252.09pt" viewBox="0 0 244.42 252.09">
 <!-- figure g24-cyq-complete-quadrilateral from figs/G24/g24-cyq-complete-quadrilateral.py, function cq; fig:cyq-complete-quadrilateral -->
-<metadata id="m3-figure">{"name": "g24-cyq-complete-quadrilateral", "source": "figs/G24/g24-cyq-complete-quadrilateral.py", "function": "cq", "labels": ["fig:cyq-complete-quadrilateral"], "sha256": "d28522008213bea919d387811e5df4e5b92d77aca942d81089b9a6a6489be821", "alt": "Four lines a, b, c, d in general position meet at six points A, B, C, D, E, F. The circumcircles of the four triangles ABC, AEF, BFD and CDE are drawn in four colours, and all four pass through one point M."}</metadata>
+<metadata id="m3-figure">{"name": "g24-cyq-complete-quadrilateral", "source": "figs/G24/g24-cyq-complete-quadrilateral.py", "function": "cq", "labels": ["fig:cyq-complete-quadrilateral"], "sha256": "fd947616e5980ed1029f5fefe847fcea426c6dc7d2d4b3204af416077b5996a7", "alt": "Four lines a, b, c, d in general position meet at six points A, B, C, D, E, F. The circumcircles of the four triangles ABC, AEF, BFD and CDE are drawn in four colours, and all four pass through one point M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -40,9 +40,10 @@ def signed_ratio(a, b):
     a.text((2.3, 0.35), r"$r < -1$")
     a.view(-2.8, 3.8, -2.0, 2.0)
     a.caption = "the sign of $r(P)$"
-    b.axes(-4, 4, -6, 6, xlabel="x", ylabel="r", xticks=[1, 2, 3], yticks=[-4, -1, 2, 4], halo=True)
+    b.axes(-4, 4, -6, 6, xlabel="x", ylabel="r", xticks=[1, 2, 3], yticks=[-4, -1, 2, 4], halo=True, bare=("0", "y-1"))
     b.segment((1, -6), (1, 6), color="muted", width=0.6, dash="dashed")
     b.segment((-4, -1), (4, -1), color="muted", width=0.6, dash="dashed")
+    b.text((4.55, -1), r"$-1$")
     b.function(r, -4, 0.83, ymax=6, color="accent")
     b.function(r, 1.2, 4, ymax=6, color="accent")
     b.caption = "the graph of $r$"

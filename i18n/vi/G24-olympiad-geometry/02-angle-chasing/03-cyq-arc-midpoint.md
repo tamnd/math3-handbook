@@ -1,7 +1,7 @@
 ---
 title: "Điểm chính giữa của cung"
 source: content/G24-olympiad-geometry/02-angle-chasing/03-cyq-arc-midpoint.md
-source_hash: "941ce819"
+source_hash: "a0df866f"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,8 @@ Cho $ABC$ là một tam giác với đường tròn ngoại tiếp $\Gamma$ và 
 $$ \lvert LB \rvert = \lvert LC \rvert = \lvert LI \rvert . $$
 Đường thẳng $AI$ chỉ cắt $\Gamma$ tại $A$ và $L$.
 :::
+
+Trong @fig:cyq-arc-midpoint, ba độ dài bằng nhau này là bán kính của một đường tròn có tâm $L$.
 
 ::: figure fig:cyq-arc-midpoint {fig=g24-cyq-arc-midpoint width=0.55}
 Tia phân giác của góc tại $A$ cắt lại đường tròn ngoại tiếp tại $L$, điểm chính giữa của cung $BC$. Đường tròn tâm $L$ đi qua $B$, $I$ và $C$. Từ mỗi điểm $P$ của đường tròn này nằm bên trong tam giác, ta nhìn $BC$ dưới cùng một góc như từ $I$.
@@ -40,7 +42,7 @@ Từ mỗi điểm $X$ của đường tròn tâm $L$ đi qua $B$ và $C$, nằm
 
 ## Từ góc định hướng đến góc thông thường
 
-Một bài toán olympic thường cho các góc thông thường, còn một chuỗi biến đổi góc cho các góc định hướng. Ta dùng quy tắc dấu @prop:dan-signed và tính chất về hai phía của một đường thẳng (@lem:dan-orientation) ở dạng sau đây.
+Một bài toán Olympic thường cho các góc thông thường, còn một chuỗi góc cho các góc định hướng. Ta dùng quy tắc dấu @prop:dan-signed và tính chất về hai phía của một đường thẳng (@lem:dan-orientation) ở dạng sau đây.
 
 ::: lemma lem:cyq-sense (Góc bằng nhau và chiều) {lean="none: G24 không viết Lean; bổ đề suy ra từ quy tắc dấu của Chương 1"}
 Cho $X$, $Y$, $Z$ và $X'$, $Y'$, $Z'$ là hai bộ ba điểm, mỗi bộ không thẳng hàng, với $\angle X'Y'Z' = \angle XYZ$. Nếu hai bộ ba chạy cùng chiều thì $\measuredangle X'Y'Z' \equiv \measuredangle XYZ$. Nếu chúng chạy ngược chiều nhau thì $\measuredangle X'Y'Z' \equiv -\measuredangle XYZ$. Đặc biệt, nếu $P$ và $Q$ nằm cùng phía đối với một đường thẳng $XZ$ và $\angle XPZ = \angle XQZ$ thì $\measuredangle XPZ \equiv \measuredangle XQZ$.

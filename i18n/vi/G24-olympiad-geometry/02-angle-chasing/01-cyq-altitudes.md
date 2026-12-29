@@ -1,7 +1,7 @@
 ---
 title: "Góc vuông tạo ra đường tròn"
 source: content/G24-olympiad-geometry/02-angle-chasing/01-cyq-altitudes.md
-source_hash: "a469c0d4"
+source_hash: "208be1a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,8 @@ Cho $ABC$ là một tam giác với đường tròn ngoại tiếp $\Gamma$ và 
 
 (b) Gọi $M$ là trung điểm của $BC$. Ảnh đối xứng $H'$ của $H$ qua điểm $M$ nằm trên $\Gamma$, và $AH'$ là một đường kính của $\Gamma$. Điều tương tự đúng với các trung điểm của $CA$ và $AB$.
 :::
+
+@fig:cyq-reflect cho thấy các điểm $H_a$, $H_b$, $H_c$ và $H'$ trên đường tròn ngoại tiếp.
 
 ::: figure fig:cyq-reflect {fig=g24-cyq-reflect width=0.55}
 Các ảnh đối xứng $H_a$, $H_b$, $H_c$ của $H$ qua các đường thẳng chứa cạnh, và ảnh đối xứng $H'$ của $H$ qua trung điểm $M$ của $BC$, nằm trên đường tròn ngoại tiếp. Điểm $H'$ là điểm xuyên tâm đối của $A$. Đường tròn nét đứt $BHC$ có bán kính $R$ (@exr:dan-altitudes).

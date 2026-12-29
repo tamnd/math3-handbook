@@ -1,0 +1,12 @@
+key: merton1969
+type: article
+authors: [Robert C. Merton]
+title: "Lifetime portfolio selection under uncertainty: the continuous-time case"
+journal: The Review of Economics and Statistics
+volume: 51
+number: 3
+year: 1969
+pages: 247-257
+doi: 10.2307/1926560
+open: false
+note: Chooses consumption and the fractions of wealth in a bond and in stocks with geometric Brownian prices by dynamic programming in continuous time. For utilities with constant relative risk aversion the optimal fractions are constant.

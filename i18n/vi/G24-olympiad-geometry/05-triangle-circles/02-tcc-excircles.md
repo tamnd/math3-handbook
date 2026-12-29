@@ -1,7 +1,7 @@
 ---
 title: "Đường tròn nội tiếp và các đường tròn bàng tiếp"
 source: content/G24-olympiad-geometry/05-triangle-circles/02-tcc-excircles.md
-source_hash: "7e06e921"
+source_hash: "dcbc6d1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,8 @@ $$ \lvert AE_a \rvert = \lvert AF_a \rvert = s , \qquad \lvert BF_a \rvert = \lv
 ::: proof
 Theo @thm:ctr-incentre, chân các đường vuông góc kẻ từ $I$ đến các đường thẳng chứa cạnh nằm trên các cạnh và cách $I$ một khoảng $r$. Vì vậy theo @thm:cir-tangent-radius (a), chúng là các điểm $D$, $E$, $F$. Chân $D$ không phải là $B$: nếu không thì góc $IBC$ bằng $90^\circ$, nhưng góc này bằng $\tfrac12 \angle B$ nên là góc nhọn. Do đó $\lvert IB \rvert^2 = r^2 + \lvert BD \rvert^2 > r^2$, và $B$ nằm ngoài đường tròn nội tiếp. Theo @thm:cir-equal-tangents (a), $\lvert BF \rvert = \lvert BD \rvert$. Theo cùng cách đó, $\lvert AE \rvert = \lvert AF \rvert$ và $\lvert CD \rvert = \lvert CE \rvert$. Gọi các độ dài này là $x$, $y$, $z$, ứng với $A$, $B$, $C$. Các tiếp điểm nằm trên các cạnh, nên $y + z = a$, $z + x = b$ và $x + y = c$. Cộng lại, ta được $x + y + z = s$, nên $x = s - a$, $y = s - b$, $z = s - c$. Các độ dài ứng với đường tròn bàng tiếp đã có trong @prop:tcc-excentres (a) và (b).
 :::
+
+@fig:tcc-touch-points cho thấy hai đường tròn và các độ dài này.
 
 ::: figure fig:tcc-touch-points {fig=g24-tcc-touch-points width=0.6}
 Đường tròn nội tiếp tiếp xúc với các cạnh tại $D$, $E$, $F$, và đường tròn bàng tiếp góc $A$ tiếp xúc với các đường thẳng chứa cạnh tại $D'$, $E_a$, $F_a$. Các vạch giống nhau đánh dấu các đoạn tiếp tuyến dài bằng nhau. Trung điểm $M$ của $BC$ nằm chính giữa $D$ và $D'$.

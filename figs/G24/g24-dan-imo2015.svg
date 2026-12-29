@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="195.33pt" height="233.74pt" viewBox="0 0 195.33 233.74">
-<!-- figure g24-dan-imo2015 from figs/G24/g24-dan-imo2015.py, function imo2015; no label -->
-<metadata id="m3-figure">{"name": "g24-dan-imo2015", "source": "figs/G24/g24-dan-imo2015.py", "function": "imo2015", "labels": [], "sha256": "2821184545190e15607556013093542a4cabc069328cf1434235220c58244aff", "alt": "A triangle ABC with its circumcircle and centre O. A grey circle with centre A cuts BC at D and E and the circumcircle at F, on the arc AB, and G, on the arc CA. Two dashed circles go through B, D, F and through C, G, E; they meet AB again at K and CA again at L. The thick lines FK and GL meet at X, and X lies on the dashed line AO."}</metadata>
+<!-- figure g24-dan-imo2015 from figs/G24/g24-dan-imo2015.py, function imo2015; fig:dan-imo2015 -->
+<metadata id="m3-figure">{"name": "g24-dan-imo2015", "source": "figs/G24/g24-dan-imo2015.py", "function": "imo2015", "labels": ["fig:dan-imo2015"], "sha256": "2821184545190e15607556013093542a4cabc069328cf1434235220c58244aff", "alt": "A triangle ABC with its circumcircle and centre O. A grey circle with centre A cuts BC at D and E and the circumcircle at F, on the arc AB, and G, on the arc CA. Two dashed circles go through B, D, F and through C, G, E; they meet AB again at K and CA again at L. The thick lines FK and GL meet at X, and X lies on the dashed line AO."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

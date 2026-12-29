@@ -41,6 +41,8 @@ Let $\Gamma_1$ and $\Gamma_2$ be circles with different centres.
 (e) From a point of the radical axis outside the circles, the tangents to the two circles have equal lengths.
 :::
 
+@fig:rax-axis shows the three positions.
+
 ::: figure fig:rax-axis {fig=g24-rax-axis width=1.0}
 The radical axis, dashed, for two circles that meet, that touch, and that have no common point. In each panel it is perpendicular to the line of the centres. In the third panel it passes between the circles.
 :::
@@ -57,7 +59,7 @@ The radical axis, dashed, for two circles that meet, that touch, and that have n
 (e) By @prop:rax-power, the square of each tangent is the power of the point for its circle.
 :::
 
-Two circles with no common point have no chord to draw, but they still have a radical axis. The reason is @lem:rax-difference: the difference of the powers is a linear function of the position, and it is zero on a whole line. @exr:rax-construct-axis builds this line with ruler and compass.
+Two circles with different centres and no common point have no common chord, but they still have a radical axis. The reason is @lem:rax-difference: the difference of the powers is a linear function of the position, and it is zero on a whole line. @exr:rax-construct-axis builds this line with ruler and compass.
 
 ::: pitfall pit:rax-tangent-circles (Tangent circles)
 For two circles that touch at $T$, the phrase "the line through the common points" has no meaning, because there is only one common point. A proof that names the radical axis $XY$ must treat this case separately. By part (c) the axis is the common tangent at $T$, and a product $\overline{PX} \cdot \overline{PY}$ becomes $\lvert PT \rvert^2$.
@@ -75,7 +77,7 @@ Two circles $\Gamma_1$ and $\Gamma_2$ meet at two points $X$ and $Y$. A common t
 Let $M$ be the midpoint of $ST$. The line $MS$ touches $\Gamma_1$ at $S$, so @prop:rax-power gives $\operatorname{pow}(M, \Gamma_1) = \lvert MS \rvert^2$. In the same way $\operatorname{pow}(M, \Gamma_2) = \lvert MT \rvert^2$. These are equal, so $M$ is on the radical axis, which is the line $XY$ by @thm:rax-radical-axis (b).
 :::
 
-@exr:rax-tangent-midpoints treats two circles with four common tangents.
+@exr:rax-tangent-midpoints treats all common tangents of two circles.
 
 ::: check chk:rax-axis
 1. Find the radical axis of the circles $x^2 + y^2 = 9$ and $(x - 5)^2 + y^2 = 1$. Do the circles meet?

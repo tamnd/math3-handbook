@@ -1,0 +1,5 @@
+# The labels of figs/D9/d9-nstb-flip.py in Vietnamese.
+'votes': 'phiếu'
+'read': 'đọc được'
+alt:
+  d9-nstb-flip: "Hai hàng, mỗi hàng có chín chấm, đánh số từ 1 đến 9 ở phía trên hàng trên. Hàng trên có nhãn phiếu và hàng dưới có nhãn đọc được. Ở hàng trên, các chấm 1, 2, 4, 6 và 9 được tô kín. Hàng dưới giống hàng trên, trừ chấm 4 là chấm rỗng; chấm 4 có một vòng tròn bao quanh ở cả hai hàng. Bên phải, hàng trên có Maj_9 = -1 và hàng dưới có Maj_9 = 1."

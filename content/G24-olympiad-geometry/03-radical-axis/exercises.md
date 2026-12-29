@@ -33,7 +33,7 @@ The points $A$ and $B$ are on the same side of a line $t$, and the line $AB$ mee
 :::
 
 ::: exercise exr:rax-power-difference {level=2}
-Two circles have different centres, and $h$ is a number. Prove that the points $P$ with $\operatorname{pow}(P, \Gamma_1) - \operatorname{pow}(P, \Gamma_2) = h$ form a line parallel to the radical axis. Prove that for $h = d^2 - \rho_1^2 + \rho_2^2$, with $d = \lvert O_1 O_2 \rvert$, this line passes through $O_2$.
+Two circles have different centres, and $h$ is a number. Prove that the points $P$ with $\operatorname{pow}(P, \Gamma_1) - \operatorname{pow}(P, \Gamma_2) = h$ form a line parallel to the radical axis (for $h = 0$ it is the axis itself). Prove that for $h = d^2 - \rho_1^2 + \rho_2^2$, with $d = \lvert O_1 O_2 \rvert$, this line passes through $O_2$.
 :::
 
 ::: exercise exr:rax-construct-axis {level=3}
@@ -65,7 +65,7 @@ Four lines, no two parallel and no three through one point, meet at six points. 
 :::
 
 ::: exercise exr:rax-imo2000 {level=4 source=imo2000}
-(IMO 2000, Problem 1.) Two circles meet at $M$ and $N$. The line $AB$ touches the first circle at $A$ and the second at $B$, and $M$ is nearer to $AB$ than $N$. The line through $M$ parallel to $AB$ meets the first circle again at $C$ and the second again at $D$, with $M$ between $C$ and $D$. The lines $NA$ and $CM$ meet at $P$, the lines $NB$ and $MD$ meet at $Q$, and the rays $CA$ and $DB$ meet at $E$. Prove that $\lvert PE \rvert = \lvert QE \rvert$.
+(IMO 2000, Problem 1.) Two circles meet at $M$ and $N$. The line $AB$ touches the first circle at $A$ and the second at $B$. The line through $M$ parallel to $AB$ meets the first circle again at $C$ and the second again at $D$, with $M$ between $C$ and $D$. The lines $NA$ and $CM$ meet at $P$, the lines $NB$ and $MD$ meet at $Q$, and the rays $CA$ and $DB$ meet at $E$. Prove that $\lvert PE \rvert = \lvert QE \rvert$.
 :::
 
 ## Talk about it

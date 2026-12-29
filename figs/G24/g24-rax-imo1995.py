@@ -18,7 +18,7 @@ from g24rax import power, radical_centre  # noqa: E402
 
 from mhb.figlib import figure  # noqa: E402
 
-A, B, C, D = pt(-2.2, 0), pt(-0.6, 0), pt(1.0, 0), pt(2.4, 0)
+A, B, C, D = pt(-2.4, 0), pt(-0.3, 0), pt(0.9, 0), pt(2.6, 0)
 W1 = (midpoint(A, C), dist(A, C) / 2)
 W2 = (midpoint(B, D), dist(B, D) / 2)
 X, Y = sorted(circles_meet(W1, W2), key=lambda Q: -Q[1])
@@ -40,8 +40,8 @@ for U, V in ((A, M), (D, N), (X, Y)):
 
 ALT = ("Four points A, B, C, D on a horizontal line, with the circles on the diameters AC and BD, which meet at X above "
        "and Y below the line. The common chord XY is dashed and meets the line at Z. A point P on XY between Z and X is "
-       "joined to C and to B; these lines go on to meet the circles again at M and N. A dashed circle passes through A, M, N and D, "
-       "and the lines AM, DN and XY meet at one point S.")
+       "joined to C and to B; these lines go on to meet the circles again at M and N. A dashed circle passes "
+       "through A, M, N and D, and the lines AM, DN and XY meet at one point S.")
 
 
 @figure("g24-rax-imo1995", size=(3.0, 3.4), alt=ALT)
@@ -55,6 +55,6 @@ def imo1995_fig(cv):
     cv.segment(B, N, color="muted", width=0.6)
     cv.segment(A, S, color="accent", width=0.8)
     cv.segment(D, S, color="accent", width=0.8)
-    for Q, lab, pos in ((A, "A", -120), (B, "B", -120), (C, "C", -60), (D, "D", -60), (X, "X", 60), (Y, "Y", -30),
+    for Q, lab, pos in ((A, "A", -40), (B, "B", -120), (C, "C", -60), (D, "D", -140), (X, "X", -10), (Y, "Y", 12),
                         (Z, "Z", -45), (P, "P", 180), (M, "M", 150), (N, "N", 30), (S, "S", 0)):
         cv.point(Q, lab, pos=pos)

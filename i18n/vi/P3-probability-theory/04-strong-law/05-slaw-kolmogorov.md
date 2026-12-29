@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Kronecker và luật mạnh Kolmogorov
 source: content/P3-probability-theory/04-strong-law/05-slaw-kolmogorov.md
-source_hash: "57b8575e"
+source_hash: "f00bf7fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ \Big| \sum_{k \le n} w_k (u_{k-1} - u) \Big| \le \frac{b_K}{b_n} B + \varepsi
 và vế phải nhỏ hơn $2\varepsilon$ khi $n$ lớn, vì $b_n \to \infty$.
 :::
 
+::: lean lem:slaw-kronecker
+:::
+
 Chứng minh cho thấy một trung bình có trọng số với các trọng số $w_k$ giữ nguyên giới hạn, khi trọng số của mỗi số hạng cố định tiến tới $0$. Đây là **bổ đề Kronecker**. Các trọng số của @fig:slaw-kronecker là trường hợp $b_k = k$, với $w_k = 1/n$.
 
 ## Luật mạnh Kolmogorov
@@ -49,6 +52,9 @@ Khi đó $\frac1n \sum_{k \le n} (X_k - \mathbb{E}[X_k]) \to 0$ hầu chắc ch�
 
 ::: proof
 Các biến $(X_k - \mathbb{E}[X_k])/k$ độc lập, có kỳ vọng $0$ và phương sai $\operatorname{Var}(X_k)/k^2$. Tổng các phương sai này hữu hạn, nên $\sum_k (X_k - \mathbb{E}[X_k])/k$ hội tụ hầu chắc chắn theo @thm:slaw-variance-series. Trên biến cố này, @lem:slaw-kronecker với $b_k = k$ và $x_k = X_k - \mathbb{E}[X_k]$ cho kết luận.
+:::
+
+::: lean thm:slaw-kolmogorov
 :::
 
 Đây là **luật mạnh Kolmogorov**. Nó không cần một phân phối chung, và các phương sai có thể tăng.

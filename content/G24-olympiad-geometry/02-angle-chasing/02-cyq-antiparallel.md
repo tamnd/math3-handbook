@@ -27,6 +27,8 @@ Let $ABC$ be a triangle with the circumcircle $\Gamma$, and let $t$ be the tange
 (c) Let $\ell$ be a line different from $BC$ that meets the line $AB$ at $P$ and the line $AC$ at $Q$, with $P \ne A$ and $Q \ne A$. If $P \ne B$ and $Q \ne C$, then $\ell$ is antiparallel to $BC$ exactly when $B$, $C$, $P$, $Q$ lie on one circle. If $P = B$, then $\ell$ is antiparallel to $BC$ exactly when the circle $BCQ$ touches the line $AB$ at $B$. If $Q = C$, then it is antiparallel exactly when the circle $BCP$ touches the line $AC$ at $C$.
 :::
 
+@fig:cyq-antiparallel shows the tangent $t$ and an antiparallel $PQ$ with its circle.
+
 ::: figure fig:cyq-antiparallel {fig=g24-cyq-antiparallel width=0.6}
 A circle through $B$ and $C$ meets the side lines again at $P$ and $Q$. The line $PQ$ is antiparallel to $BC$: the single arcs show $\angle APQ = \angle ACB$, and $PQ$ is parallel to the tangent $t$ at $A$. The line $AO$ is perpendicular to $PQ$, and the double arcs show that $AO$ and the altitude $AD$ make equal angles with the sides at $A$.
 :::

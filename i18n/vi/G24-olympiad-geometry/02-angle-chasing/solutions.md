@@ -44,7 +44,7 @@ reviewed_by: ""
 3. Điểm $T$. Phép quay tâm $T$ biến $B$ thành $D$ biến tam giác $TBC$ thành một tam giác $TDC'$ bằng tam giác $TBC$ và chạy cùng chiều với nó. Chứng minh đã chỉ ra rằng $TDE$ cũng có hai tính chất này, nên $C' = E$. Tâm của một phép quay như thế luôn nằm trên các đường trung trực của $BD$ và $CE$, và $T$ nằm trên cả hai đường đó.
 :::
 
-## Bài tập
+## Lời giải các bài tập
 
 ::: solution exr:cyq-orthic-angles
 Đường tròn đường kính $CA$ đi qua $F$ và $D$ (@prop:cyq-six-circles). Tam giác nhọn, nên $F$ và $D$ nằm bên trong các cạnh $AB$ và $BC$ (@lem:dan-foot), và $AFDC$ là một tứ giác nội tiếp lồi. Theo @thm:cir-cyclic, $\angle BDF = 180^\circ - \angle FDC = \angle A$. Tương tự, đường tròn đường kính $AB$ cho $\angle CDE = \angle A$. Vậy $\angle EDF = 180^\circ - 2\angle A = 100^\circ$, và cũng như thế $\angle DEF = 180^\circ - 2\angle B = 50^\circ$, $\angle EFD = 180^\circ - 2\angle C = 30^\circ$. Tứ giác $AFHE$ có các góc vuông tại $E$ và $F$, nên $\angle FHE = 180^\circ - \angle A$, và $\angle BHC = \angle FHE = 140^\circ$ vì là hai góc đối đỉnh.

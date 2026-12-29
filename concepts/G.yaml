@@ -1653,6 +1653,7 @@
     vi: []
   home: G2/08-projective-plane/05-rpp-desargues-pappus
   prerequisites: [projective-plane, determinant]
+  first_met: G24/04-ceva-menelaus/05-cev-lines
 - id: desarguesian-plane
   term:
     en: Desarguesian plane
@@ -14444,6 +14445,52 @@
     vi: [đồng trục, họ đường tròn đồng trục]
   home: G24/03-radical-axis/05-rax-coaxal
   prerequisites: [radical-axis]
+# G24 Olympiad Geometry, Chapter 4: Ceva and Menelaus.
+- id: cevian
+  term:
+    en: cevian
+    vi: đường cevian
+  forms:
+    en: [cevians]
+    vi: [các đường cevian]
+  home: G24/04-ceva-menelaus/01-cev-ratios
+  prerequisites: [triangle, line]
+- id: signed-area-of-triangle
+  term:
+    en: signed area of a triangle
+    vi: diện tích đại số của tam giác
+  forms:
+    en: [signed areas of triangles]
+    vi: []
+  home: G24/04-ceva-menelaus/01-cev-ratios
+  prerequisites: [triangle, area, signed-area]
+- id: ceva-theorem
+  term:
+    en: Ceva's theorem
+    vi: định lý Ceva
+  forms:
+    en: [theorem of Ceva]
+    vi: []
+  home: G24/04-ceva-menelaus/02-cev-ceva
+  prerequisites: [cevian, concurrent-lines, ratio]
+- id: menelaus-theorem
+  term:
+    en: Menelaus's theorem
+    vi: định lý Menelaus
+  forms:
+    en: [theorem of Menelaus]
+    vi: []
+  home: G24/04-ceva-menelaus/03-cev-menelaus
+  prerequisites: [collinear, ratio, triangle]
+- id: gergonne-point
+  term:
+    en: Gergonne point
+    vi: điểm Gergonne
+  forms:
+    en: [Gergonne points]
+    vi: []
+  home: G24/04-ceva-menelaus/04-cev-uses
+  prerequisites: [incircle, ceva-theorem, concurrent-lines]
 # G24 Olympiad Geometry, Chapter 5: The circles of a triangle.
 - id: medial-triangle
   term:

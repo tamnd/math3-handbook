@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.18pt" height="248.04pt" viewBox="0 0 259.18 248.04">
 <!-- figure g24-cyq-opening from figs/G24/g24-cyq-opening.py, function opening; fig:cyq-opening -->
-<metadata id="m3-figure">{"name": "g24-cyq-opening", "source": "figs/G24/g24-cyq-opening.py", "function": "opening", "labels": ["fig:cyq-opening"], "sha256": "580f3eb74b7392b79bed99338f8f9724b409be0915e86a4ddff066ccb1d91c42", "alt": "An acute triangle ABC with its three altitudes AD, BE and CF, which meet at the orthocentre H inside the triangle. Six circles are drawn: solid circles with the diameters BC, CA and AB, and dashed circles with the diameters AH, BH and CH. The solid and the dashed circle of one colour both pass through the same two feet: the pair through E and F, the pair through D and F, and the pair through D and E."}</metadata>
+<metadata id="m3-figure">{"name": "g24-cyq-opening", "source": "figs/G24/g24-cyq-opening.py", "function": "opening", "labels": ["fig:cyq-opening"], "sha256": "1458d888867d85045e78ac9f24e3473102dee54f9363d54471cb917eb7465ad7", "alt": "An acute triangle ABC with its three altitudes AD, BE and CF, which meet at the orthocentre H inside the triangle. Six circles are drawn: solid circles with the diameters BC, CA and AB, and dashed circles with the diameters AH, BH and CH. The solid and the dashed circle of one colour both pass through the same two feet: the pair through E and F, the pair through D and F, and the pair through D and E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

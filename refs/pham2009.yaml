@@ -1,0 +1,11 @@
+key: pham2009
+type: book
+authors: [Huyên Pham]
+title: Continuous-time Stochastic Control and Optimization with Financial Applications
+publisher: Springer
+series: Stochastic Modelling and Applied Probability
+year: 2009
+isbn: 978-3-540-89499-5
+doi: 10.1007/978-3-540-89500-8
+open: false
+note: A graduate text on stochastic control with examples from finance. Chapter 3 is the classical approach to dynamic programming with verification and the problem of Merton, Chapter 4 the approach by viscosity solutions, and Chapter 5 optimal switching and free boundary problems, with optimal stopping.

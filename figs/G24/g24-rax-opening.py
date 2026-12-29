@@ -16,7 +16,8 @@ from g24rax import power, radical_centre  # noqa: E402
 
 from mhb.figlib import figure  # noqa: E402
 
-CIRCLES = [(pt(-0.76, 2.86), 1.83), (pt(-2.29, -0.96), 2.3), (pt(-2.26, 1.32), 2.13)]
+CIRCLES = [(pt(-1.45, -0.11), 1.99), (pt(-0.83, -2.14), 2.01), (pt(-0.74, 0.76), 1.34)]
+TANGENT_CHOICE = (1, 1, 0)
 R = radical_centre(*CIRCLES)
 PAIRS = [(0, 1), (1, 2), (0, 2)]
 CHORDS = []
@@ -27,8 +28,8 @@ for i, j in PAIRS:
 POW = [power(R, c) for c in CIRCLES]
 assert np.allclose(POW, POW[0]) and POW[0] > 0
 TANGENTS = []
-for c in CIRCLES:
-    T = max(tangent_points(R, c), key=lambda P: P[0])
+for c, k in zip(CIRCLES, TANGENT_CHOICE):
+    T = tangent_points(R, c)[k]
     assert np.isclose(dist(R, T) ** 2, POW[0])
     TANGENTS.append(T)
 
@@ -56,4 +57,4 @@ def opening(c):
         c.segment(R, T, color="muted", width=0.7)
         c.equal_marks(R, T, 1)
         c.point(T)
-    c.point(R, "R", pos=0)
+    c.point(R, "R", pos=60)

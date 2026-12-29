@@ -1,0 +1,11 @@
+key: cardaliaguetdelaruelasrylions2019
+type: book
+authors: [Pierre Cardaliaguet, François Delarue, Jean-Michel Lasry, Pierre-Louis Lions]
+title: The Master Equation and the Convergence Problem in Mean Field Games
+publisher: Princeton University Press
+series: Annals of Mathematics Studies 201
+year: 2019
+isbn: 978-0-691-19071-6
+doi: 10.23943/princeton/9780691190716.001.0001
+open: false
+note: Proves that the master equation, an equation on the space of probability measures, has a classical solution under a monotonicity condition, and uses it to prove that the Nash equilibria of games with N players converge to the mean field game as N grows.

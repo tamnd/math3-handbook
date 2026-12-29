@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.13pt" height="92.26pt" viewBox="0 0 371.13 92.26">
 <!-- figure g24-rax-axis from figs/G24/g24-rax-axis.py, function axis_fig; fig:rax-axis -->
-<metadata id="m3-figure">{"name": "g24-rax-axis", "source": "figs/G24/g24-rax-axis.py", "function": "axis_fig", "labels": ["fig:rax-axis"], "sha256": "320860094929ee48d02dd951f511749b4680aa1c9c4154a88e3159a248722f80", "alt": "Three panels, each with two circles, their centres joined by a thin line, and the radical axis as a dashed vertical line through the point K on the line of centres. (a) The circles meet at X and Y, and the axis passes through X and Y. (b) The circles touch at T, and the axis is the common tangent at T. (c) The circles have no common point, and the axis passes between them without meeting either circle."}</metadata>
+<metadata id="m3-figure">{"name": "g24-rax-axis", "source": "figs/G24/g24-rax-axis.py", "function": "axis_fig", "labels": ["fig:rax-axis"], "sha256": "06684fb6ff4bdb5b73305635ea589bf70c0d1f7f480fe627361b9e6f159467ea", "alt": "Three panels, each with two circles, their centres joined by a thin line, and the radical axis as a dashed vertical line perpendicular to the line of centres. (a) The circles meet at X and Y, and the axis passes through X and Y. (b) The circles touch at T, and the axis is the common tangent at T. (c) The circles have no common point, and the axis meets the line of centres at K and passes between them without meeting either circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,10 +99,10 @@
 <use xlink:href="#glyph-1-1" x="78.03" y="49.341"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="64.94" y="17.095"/>
+<use xlink:href="#glyph-0-1" x="65.333" y="23.742"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="64.94" y="62.392"/>
+<use xlink:href="#glyph-0-2" x="65.333" y="55.744"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="8.854" y="84.175"/>
@@ -157,7 +157,7 @@
 <use xlink:href="#glyph-1-1" x="212.562" y="49.341"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="194.55" y="33.321"/>
+<use xlink:href="#glyph-0-3" x="181.009" y="32.871"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="141.575" y="84.175"/>

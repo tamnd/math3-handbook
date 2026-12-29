@@ -14,7 +14,7 @@ Ta tập hợp những thói quen trong các lời giải đã gặp và dùng c
 
 *Tìm điểm thứ tư.* Một đường tròn đi qua ba điểm của hình chỉ trở thành công cụ khi có điểm thứ tư nằm trên nó. Điểm thứ tư thường gặp là chân của một đường cao, điểm chính giữa của một cung, một ảnh đối xứng của trực tâm, hoặc giao điểm thứ hai của một đường thẳng với một đường tròn.
 
-*Đặt tên cho một điểm giả định.* Giả sử ta phải chứng minh rằng một điểm có hai tính chất. Hãy đặt tên cho điểm có tính chất dễ thấy hơn, rồi chứng minh tính chất kia cho nó. Cuối cùng, hãy kiểm tra những điểm nào có thể trùng nhau, vì chuỗi biến đổi góc cần các điểm khác nhau.
+*Đặt tên cho một điểm giả định.* Giả sử ta phải chứng minh rằng một điểm có hai tính chất. Hãy đặt tên cho điểm có tính chất dễ thấy hơn, rồi chứng minh tính chất kia cho nó. Cuối cùng, hãy kiểm tra những điểm nào có thể trùng nhau, vì chuỗi góc cần các điểm khác nhau.
 
 ## Bài 1 năm 2004
 
@@ -33,6 +33,6 @@ $$ \measuredangle FRK = \measuredangle FRA \equiv \measuredangle FEA = \measured
 :::
 
 ::: check chk:cyq-method
-1. Trong lời giải trên, hãy tìm hai chỗ mà chuỗi biến đổi góc cần các điểm khác nhau.
+1. Trong lời giải trên, hãy tìm hai chỗ mà chuỗi góc cần các điểm khác nhau.
 2. Bạn phải chứng minh rằng một điểm $P$ nằm trên một đường tròn $\omega$. Hãy mô tả một cách bắt đầu với điểm thứ tư và một cách bắt đầu với một điểm giả định.
 :::

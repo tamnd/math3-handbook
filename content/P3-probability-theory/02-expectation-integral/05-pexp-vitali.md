@@ -64,6 +64,9 @@ $$ \sup_{A} |P_n(A) - P(A)| = \frac12 \int |f_n - f| \, d\mu \to 0 . $$ {#eq:pex
 2. The first claim is part 1 on the measure space $(S, \mu)$, with $\int f_n \, d\mu = \int f \, d\mu = 1$; the proof did not use $\mu(S) = 1$, only that $f$ is integrable. For an event $A$, $P_n(A) - P(A) = \int_A (f_n - f) \, d\mu$. This is largest for $A = \{f_n > f\}$, where it is $\int (f_n - f)^+ \, d\mu$. Since $\int (f_n - f) \, d\mu = 0$, the positive and negative parts have equal integrals, each $\frac12 \int |f_n - f| \, d\mu$. The same bound holds for $P(A) - P_n(A)$.
 :::
 
+::: lean prop:pexp-scheffe
+:::
+
 The left side of @eq:pexp-total-variation is the [[total-variation-distance]] of $P_n$ and $P$, as in P1, Chapter 12. It controls the probability of every event at once, so it is much stronger than convergence in distribution, which is all that the central limit theorem gives.
 
 ::: example ex:pexp-scheffe-normal (Two normal laws)

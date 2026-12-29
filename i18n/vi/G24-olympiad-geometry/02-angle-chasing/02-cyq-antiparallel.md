@@ -1,7 +1,7 @@
 ---
 title: "Hai đường thẳng đối song"
 source: content/G24-olympiad-geometry/02-angle-chasing/02-cyq-antiparallel.md
-source_hash: "f6e4962c"
+source_hash: "97520491"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,8 @@ Cho $ABC$ là một tam giác với đường tròn ngoại tiếp $\Gamma$, và
 
 (c) Cho $\ell$ là một đường thẳng khác $BC$, cắt đường thẳng $AB$ tại $P$ và đường thẳng $AC$ tại $Q$, với $P \ne A$ và $Q \ne A$. Nếu $P \ne B$ và $Q \ne C$ thì $\ell$ đối song với $BC$ khi và chỉ khi $B$, $C$, $P$, $Q$ cùng nằm trên một đường tròn. Nếu $P = B$ thì $\ell$ đối song với $BC$ khi và chỉ khi đường tròn $BCQ$ tiếp xúc với đường thẳng $AB$ tại $B$. Nếu $Q = C$ thì $\ell$ đối song với $BC$ khi và chỉ khi đường tròn $BCP$ tiếp xúc với đường thẳng $AC$ tại $C$.
 :::
+
+@fig:cyq-antiparallel cho thấy tiếp tuyến $t$ và một đường đối song $PQ$ cùng với đường tròn của nó.
 
 ::: figure fig:cyq-antiparallel {fig=g24-cyq-antiparallel width=0.6}
 Một đường tròn đi qua $B$ và $C$ cắt lại các đường thẳng chứa cạnh tại $P$ và $Q$. Đường thẳng $PQ$ đối song với $BC$: các cung đơn cho thấy $\angle APQ = \angle ACB$, và $PQ$ song song với tiếp tuyến $t$ tại $A$. Đường thẳng $AO$ vuông góc với $PQ$, và các cung kép cho thấy $AO$ và đường cao $AD$ tạo với hai cạnh kẻ từ $A$ những góc bằng nhau.
