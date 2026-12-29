@@ -32,10 +32,10 @@ Cận trong @eq:isym-lindelof chỉ phụ thuộc vào các pháp tuyến. Các 
 
 L. Lindelöf đã chứng minh kết quả này cho các khối đa diện trong không gian. Ông chỉ ra rằng khối đa diện có thể tích lớn nhất, khi các hướng của các mặt và diện tích mặt đã cho trước, thì "nécessairement circonscrit à une sphère", tức là nó ngoại tiếp một mặt cầu [@lindelof1869, p. 153].
 
-## Hình hộp và lăng trụ
+## Hộp và lăng trụ
 
-::: example ex:isym-box (Hình hộp)
-Một hình hộp trong $\mathbb{R}^n$ có các pháp tuyến của mặt tối đa là $\pm e_1, \dots, \pm e_n$. Ở đây $Q = [-1, 1]^n$ và $\operatorname{vol}(Q) = 2^n$. Vậy mọi hình hộp đều thỏa $S(P)^n \ge (2n)^n \operatorname{vol}(P)^{n-1}$, và chỉ các hình lập phương cho dấu bằng. Trong không gian, bất đẳng thức này là $S^3 \ge 216 V^2$. Với hình hộp có các cạnh $1$, $2$ và $3$, nó trở thành $22^3 = 10648 \ge 7776$.
+::: example ex:isym-box (Hộp)
+Một hộp trong $\mathbb{R}^n$ có các pháp tuyến của mặt tối đa là $\pm e_1, \dots, \pm e_n$. Ở đây $Q = [-1, 1]^n$ và $\operatorname{vol}(Q) = 2^n$. Vậy mọi hộp đều thỏa $S(P)^n \ge (2n)^n \operatorname{vol}(P)^{n-1}$, và chỉ các hình lập phương cho dấu bằng. Trong không gian, bất đẳng thức này là $S^3 \ge 216 V^2$. Với hộp có các cạnh $1$, $2$ và $3$, nó trở thành $22^3 = 10648 \ge 7776$.
 :::
 
 ::: example ex:isym-prism (Lăng trụ có đáy tam giác)
