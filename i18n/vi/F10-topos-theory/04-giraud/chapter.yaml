@@ -1,0 +1,9 @@
+title: "Định lý Giraud"
+budget: 36
+concepts: [disjoint-coproduct, kernel-pair, internal-equivalence-relation, effective-equivalence-relation, effective-epimorphism, generating-set-of-objects, giraud-theorem, localic-topos, pretopos]
+figures: [f10-gira-opening, f10-gira-split, f10-gira-kernel-pair, f10-gira-irrational, f10-gira-descent, f10-gira-presentation, f10-gira-functors, f10-gira-axioms, f10-gira-slice]
+sources: [maclanemoerdijk1992, johnstone2002, artingrothendieckverdier1972, borceux1994, giraud1964, mathlib2026]
+source: content/F10-topos-theory/04-giraud/chapter.yaml
+source_hash: "7321a419"
+translator: agent
+reviewed_by: ""

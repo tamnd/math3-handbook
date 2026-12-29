@@ -1,9 +1,9 @@
 title: "Điều khiển ngẫu nhiên và phương trình Hamilton-Jacobi-Bellman"
-budget: 30
+budget: 32
 concepts: [controlled-diffusion, value-function, dynamic-programming-principle, hamilton-jacobi-bellman-equation, verification-theorem, linear-quadratic-regulator, merton-problem, optimal-stopping, viscosity-solution]
 figures: [p6-hjb-fraction, p6-hjb-controlled, p6-hjb-dpp, p6-hjb-riccati, p6-hjb-lqr-paths, p6-hjb-merton-wealth, p6-hjb-put, p6-hjb-viscosity, p6-hjb-vanishing]
 sources: [bellman1957, kalman1960b, mckean1965, merton1969, crandalllions1983, crandallishiilions1992, huangmalhamecaines2006, lasrylions2007, cardaliaguetdelaruelasrylions2019, delaruefoguentchuendom2020, cecchindaiprafischerpelino2019, flemingsoner2006, pham2009, oksendal2003, karatzasshreve1991, hopf1950, cole1951, mathlib2026, degenneledvinkamarionpfaffelhuber2025, coelho2026]
 source: content/P6-stochastic-calculus/10-stochastic-control/chapter.yaml
-source_hash: "3925dd2e"
+source_hash: "57211fbb"
 translator: agent
 reviewed_by: ""

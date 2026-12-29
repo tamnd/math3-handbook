@@ -1,0 +1,12 @@
+key: jendrejoleszkiewiczwojtaszczyk2015
+type: article
+authors: [Jacek Jendrej, Krzysztof Oleszkiewicz, Jakub O. Wojtaszczyk]
+title: On some extensions of the FKN theorem
+journal: Theory of Computing
+volume: 11
+number: 18
+year: 2015
+pages: 445-469
+doi: 10.4086/toc.2015.v011a018
+open: true
+note: Proves a sharp form of the theorem of Friedgut, Kalai and Naor, with the closeness epsilon/4 + O(epsilon^2 log(2/epsilon)), and extends the theorem to sums of independent random variables.

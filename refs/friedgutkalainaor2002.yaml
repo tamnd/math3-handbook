@@ -1,0 +1,12 @@
+key: friedgutkalainaor2002
+type: article
+authors: [Ehud Friedgut, Gil Kalai, Assaf Naor]
+title: Boolean functions whose Fourier transform is concentrated on the first two levels
+journal: Advances in Applied Mathematics
+volume: 29
+number: 3
+year: 2002
+pages: 427-437
+doi: 10.1016/S0196-8858(02)00024-6
+open: false
+note: Proves that a Boolean function with almost all of its Fourier weight on the levels 0 and 1 is close to a dictator, its negation or a constant.
