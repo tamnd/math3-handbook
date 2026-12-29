@@ -20,7 +20,7 @@ def gap(event, source):
 # (story, event year, source year, words at the end of the bar)
 ROWS = [
     ("Hippasus drowned", -497, 325, "about 800 years"),
-    ("an ox for the theorem", -497, -50, "about 450 years"),
+    ("Pythagoras: a sacrifice", -497, -50, "about 450 years"),
     ("Archimedes: eureka", -212, -25, "about 200 years"),
     ("Galois: the last night", 1832, 1832, "months"),
 ]
@@ -33,8 +33,8 @@ assert G[3] == 0
 U = 260.0  # years per unit
 STEP = 0.42
 
-ALT = ("Four horizontal bars on an axis of years from 0 to 900. Hippasus drowned: a bar of about 800 years. An ox for "
-       "the theorem: about 450 years. Archimedes and eureka: about 200 years. Galois and the last night: a dot at 0, "
+ALT = ("Four horizontal bars on an axis of years from 0 to 900. Hippasus drowned: a bar of about 800 years. Pythagoras and "
+       "a sacrifice: about 450 years. Archimedes and eureka: about 200 years. Galois and the last night: a dot at 0, "
        "since the letter was printed within months.")
 
 
