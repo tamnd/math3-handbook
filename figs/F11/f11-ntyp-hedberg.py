@@ -1,7 +1,7 @@
 """F11, Chapter 5, fig:ntyp-hedberg. The second proof of Hedberg's theorem.
 
 Two points x and y with a path p above and a path p' below. The constant map kappa sends both to one path, drawn in
-the middle and labelled kappa(p) = kappa(p'). A loop at x carries the fixed path kappa(refl_x)^{-1}. The program
+the middle and labeled kappa(p) = kappa(p'). A loop at x carries the fixed path kappa(refl_x)^{-1}. The program
 checks that the three arcs run from x to y, that p lies above and p' below the middle path, and that the loop is
 closed at x and turns once.
 """
@@ -23,8 +23,8 @@ L = petal(X, 180, 0.8, 24)
 assert np.allclose(L[0], X) and np.allclose(L[-1], X) and abs(winding(L[:-1], X + np.array([-0.4, 0]))) == 1
 assert L[:, 0].min() > 0.3
 ALT = ("Two points x and y. A path p runs from x to y above, and a path p prime runs below. In the middle a third path "
-       "from x to y, in a third colour, is labelled kappa of p equals kappa of p prime. To the left of x a loop at x "
-       "is labelled kappa of refl x, inverse.")
+       "from x to y, in a third color, is labeled kappa of p equals kappa of p prime. To the left of x a loop at x "
+       "is labeled kappa of refl x, inverse.")
 
 
 @figure("f11-ntyp-hedberg", size=(W, H), alt=ALT)

@@ -8,7 +8,7 @@ title: Solutions
 
 1. A loop at a type $X$ in $\mathcal{U}_0$ is a path $X = X$, and by univalence these loops correspond to the equivalences $X \simeq X$. So the loops depend on $X$. At $\mathbf{2}$ there are two. At $\mathbf{2} \times \mathbf{2}$ the identity, the exchange in the first factor and the exchange in the second factor are three different equivalences, so they give three different loops. A row of the table describes one point, while the level is about all points.
 2. The entry counts the paths from a point to a point. From $0_{\mathbf{2}}$ to itself there is one path, and from $0_{\mathbf{2}}$ to $1_{\mathbf{2}}$ there is none. So the count depends on the pair of points.
-3. There is no path from $0_{\mathbf{2}}$ to $1_{\mathbf{2}}$, since this path type is equivalent to $\mathbf{0}$ by @thm:pths-coproduct. So there is no pair of such paths, and the claim "between two parallel paths there is one path" has no case to check here.
+3. There is no path from $0_{\mathbf{2}}$ to $1_{\mathbf{2}}$, by @prop:mltt-true-false. So there is no pair of such paths, and the claim "between two parallel paths there is one path" has no case to check here.
 :::
 
 ::: answer chk:ntyp-propositions
@@ -28,7 +28,7 @@ title: Solutions
 ::: answer chk:ntyp-hedberg
 
 1. The hypothesis that each $R(x, y)$ is a proposition. With $R(x, y) := (x = y)$ it says that $A$ is a set, which is the conclusion. For $A := \mathcal{U}_0$ it fails, by @prop:uafe-universe-not-set.
-2. The decision $d$ defines $\kappa_{x, y}$, and the proof that $\kappa_{x, y}$ is constant goes by induction on the element $d(x, y)$ of the sum. Based path induction proves the path $p = \kappa_{x, x}(\mathrm{refl}_x)^{-1} \bullet \kappa_{x, y}(p)$.
+2. The decision $d$ defines $\kappa_{x, y}$, and the proof that $\kappa_{x, y}$ is constant goes by induction on the element $d(x, y)$ of the sum. Based path induction gives the path $p = \kappa_{x, x}(\mathrm{refl}_x)^{-1} \bullet \kappa_{x, y}(p)$.
 3. A path $e : (x, u) = (y, v)$ gives a first component $p'$, which need not be the path $p$ that the decision on $A$ gave. The refutation $m$ is about $\mathrm{transport}^B(p, u) = v$. To use $m$, we must move $q'$ from $p'$ to $p$, and this needs a path $p' = p$. In a set such a path exists.
 :::
 
@@ -41,15 +41,15 @@ title: Solutions
 
 ::: answer chk:ntyp-universe
 
-1. $\mathcal{U}_0^{\le 1}$ is a type of $\mathcal{U}_1$, and @thm:ntyp-type-of-types makes it a $2$-type.
+1. $\mathcal{U}_0^{\leq 1}$ is a type of $\mathcal{U}_1$, and @thm:ntyp-type-of-types makes it a $2$-type.
 2. Each $f : \mathbf{1} \to \mathbf{1}$ is an equivalence, with itself as left and right inverse and homotopies by induction on $\mathbf{1}$. So each $\mathrm{biinv}(f)$ is contractible by part 2 of @thm:uafe-equivalence-property. The type $\mathbf{1} \to \mathbf{1}$ is contractible by @thm:uafe-weak-funext. So $\mathbf{1} \simeq \mathbf{1}$ is a $\Sigma$-type of contractible types, and it is contractible by @prop:eqvt-sigma-contractible. An element of $\mathbf{0} \simeq \mathbf{1}$ has an inverse $g : \mathbf{1} \to \mathbf{0}$, and $g(\star) : \mathbf{0}$. So $\mathbf{0} \simeq \mathbf{1}$ is empty, and it is not a $(-2)$-type, although $\mathbf{1}$ is.
-3. Let $f$ be an embedding. Each $\mathrm{ap}_f$ is an equivalence, so its fibers are contractible by part 1 of @thm:eqvt-contractible-fibres, and $\mathrm{ap}_f$ is $(-2)$-truncated. By @prop:ntyp-truncated-maps with $n = -1$, $f$ is $(-1)$-truncated.
+3. Let $f$ be an embedding. Each $\mathrm{ap}_f$ is an equivalence. Part 1 of @lem:eqvt-biinv-inverse and @thm:eqvt-adjointify make it a half adjoint equivalence, so its fibers are contractible by part 1 of @thm:eqvt-contractible-fibres, and $\mathrm{ap}_f$ is $(-2)$-truncated. By @prop:ntyp-truncated-maps with $n = -1$, $f$ is $(-1)$-truncated.
 :::
 
 ::: answer chk:ntyp-loops
 
 1. A type $A$ is a $1$-type exactly when, for every point $a$, the type of $2$-loops at $\mathrm{refl}_a$ is contractible. These are the paths $\mathrm{refl}_a = \mathrm{refl}_a$ in $a = a$.
-2. For $n = -2$ the lemma would say: $A$ is a proposition when each $a = a$ is contractible. The type $\mathbf{2}$ is a counterexample. Its loop types are contractible by @thm:pths-coproduct, but $0_{\mathbf{2}} = 1_{\mathbf{2}}$ is empty.
+2. For $n = -2$ the lemma would say: $A$ is a proposition when each $a = a$ is contractible. The type $\mathbf{2}$ is a counterexample. Its loop types are contractible, since $\mathbf{2}$ is a set (@lem:ntyp-decidable-closure and @thm:ntyp-hedberg), but $0_{\mathbf{2}} = 1_{\mathbf{2}}$ is empty (@prop:mltt-true-false).
 3. $\Omega^2(\mathcal{U}_0, \mathbf{2})$ is contractible, and $\Omega(\mathcal{U}_0, \mathbf{2})$ is not, since it has the two different elements $\mathrm{refl}_{\mathbf{2}}$ and $\mathrm{ua}(\mathrm{exch})$.
 :::
 
@@ -63,7 +63,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:ntyp-small-props
-For $\mathbf{0}$, $\mathrm{isProp}(\mathbf{0})$ has the element $\lambda x\, y.\, \mathrm{ind}_{\mathbf{0}}(x)$. For $\mathbf{1}$, induction on both arguments reduces the goal to $\star = \star$, and $\mathrm{refl}_\star$ proves it. If $\mathbf{2}$ were a proposition, we would get a path $0_{\mathbf{2}} = 1_{\mathbf{2}}$, and @prop:mltt-true-false would give an element of $\mathbf{0}$.
+For $\mathbf{0}$, $\mathrm{isProp}(\mathbf{0})$ has the element $\lambda x\, y.\, \mathrm{ind}_{\mathbf{0}}(x)$. For $\mathbf{1}$, induction on both arguments reduces the goal to $\star = \star$, and $\mathrm{refl}_\star$ is such a path. If $\mathbf{2}$ were a proposition, we would get a path $0_{\mathbf{2}} = 1_{\mathbf{2}}$, and @prop:mltt-true-false would give an element of $\mathbf{0}$.
 
 Only $\mathbf{1}$ is contractible. The type $\mathbf{0}$ has no center, and $\mathbf{2}$ is not a proposition, while every contractible type is one (@prop:ntyp-cumulative).
 :::
@@ -75,7 +75,7 @@ Let $(a, b)$ and $(a', b')$ be elements of $A \times B$. The hypotheses give $p 
 ::: solution exr:ntyp-sum-prop
 Let $A + B$ be a proposition, and let $(a, b) : A \times B$. Then there is a path $\mathrm{inl}(a) = \mathrm{inr}(b)$, and @thm:pths-coproduct maps it into $\mathbf{0}$.
 
-Conversely, let $e : A \times B \to \mathbf{0}$. We prove $x = y$ for $x, y : A + B$ by cases. For $\mathrm{inl}(a)$ and $\mathrm{inl}(a')$, apply $\mathrm{ap}_{\mathrm{inl}}$ to a path $a = a'$. For $\mathrm{inr}(b)$ and $\mathrm{inr}(b')$, apply $\mathrm{ap}_{\mathrm{inr}}$ to a path $b = b'$. For $\mathrm{inl}(a)$ and $\mathrm{inr}(b)$, or the other way round, $e(a, b) : \mathbf{0}$ gives any type by $\mathrm{ind}_{\mathbf{0}}$.
+Conversely, let $e : A \times B \to \mathbf{0}$. We construct a path $x = y$ for $x, y : A + B$ by cases. For $\mathrm{inl}(a)$ and $\mathrm{inl}(a')$, apply $\mathrm{ap}_{\mathrm{inl}}$ to a path $a = a'$. For $\mathrm{inr}(b)$ and $\mathrm{inr}(b')$, apply $\mathrm{ap}_{\mathrm{inr}}$ to a path $b = b'$. For $\mathrm{inl}(a)$ and $\mathrm{inr}(b)$, or the other way round, $e(a, b) : \mathbf{0}$ gives any type by $\mathrm{ind}_{\mathbf{0}}$.
 :::
 
 ::: solution exr:ntyp-negation-prop
@@ -108,7 +108,7 @@ Conversely, let $j : \mathrm{inj}(f)$. For $x, y : A$ the type $x = y$ is a prop
 
 1. By induction on $x$ and $y$ in $\mathbf{1}$, it is enough to give a map $(f(\star) = f(\star)) \to (\star = \star)$. The constant map with value $\mathrm{refl}_\star$ is one.
 2. Put $C := (\star = \star)$ and $Q(r) := (\mathrm{ap}_f(r) = q)$, so the fiber is $W := \sum_{r : C} Q(r)$. The type $C$ is contractible, since it is a path type of the proposition $\mathbf{1}$ (@prop:ntyp-prop-characterization). So each path type $r = \mathrm{refl}_\star$ in $C$ is contractible as well. The first projection from $\sum_{w : W} (\mathrm{pr}_1(w) = \mathrm{refl}_\star)$ to $W$ has these path types as fibers, by @prop:eqvt-fibre-projection. So it is an equivalence by part 2 of @thm:eqvt-contractible-fibres. Its domain is the fiber of $\mathrm{pr}_1 : W \to C$ over $\mathrm{refl}_\star$, which is equivalent to $Q(\mathrm{refl}_\star)$ by @prop:eqvt-fibre-projection. Since $\mathrm{ap}_f(\mathrm{refl}_\star) \equiv \mathrm{refl}_{\mathbf{2}}$, the fiber $W$ is equivalent to $\mathrm{refl}_{\mathbf{2}} = q$.
-3. The type $\mathbf{2} = \mathbf{2}$ is equivalent to $\mathbf{2}$ by @ex:uafe-two-matchings, so it is a set (part 2 of @thm:ntyp-closure). Over $\mathrm{refl}_{\mathbf{2}}$ the fiber is $\mathrm{refl}_{\mathbf{2}} = \mathrm{refl}_{\mathbf{2}}$, a path type in a set with an element, so it is contractible. Over $\mathrm{ua}(\mathrm{exch})$ the fiber is $\mathrm{refl}_{\mathbf{2}} = \mathrm{ua}(\mathrm{exch})$, which is empty by @prop:uafe-universe-not-set. An equivalence has contractible fibers (part 1 of @thm:eqvt-contractible-fibres), so $\mathrm{ap}_f$ is not an equivalence, and $f$ is not an embedding.
+3. The type $\mathbf{2} = \mathbf{2}$ is equivalent to $\mathbf{2}$ by @ex:uafe-two-matchings, so it is a set (part 2 of @thm:ntyp-closure). Over $\mathrm{refl}_{\mathbf{2}}$ the fiber is $\mathrm{refl}_{\mathbf{2}} = \mathrm{refl}_{\mathbf{2}}$, a path type in a set with an element, so it is contractible. Over $\mathrm{ua}(\mathrm{exch})$ the fiber is $\mathrm{refl}_{\mathbf{2}} = \mathrm{ua}(\mathrm{exch})$, which is empty by @prop:uafe-universe-not-set. An equivalence has contractible fibers (part 1 of @lem:eqvt-biinv-inverse, @thm:eqvt-adjointify and part 1 of @thm:eqvt-contractible-fibres), so $\mathrm{ap}_f$ is not an equivalence, and $f$ is not an embedding.
 :::
 
 ::: solution exr:ntyp-prop-type-set
@@ -134,24 +134,24 @@ Now $\mathrm{fib}_g(z)$ is an $n$-type, and each $\mathrm{fib}_f(\mathrm{pr}_1(w
 ::: solution exr:ntyp-set-loop-spaces
 Let $A$ be a set and $a : A$. Then $a = a$ is a proposition with the element $\mathrm{refl}_a$, so it is contractible by @prop:ntyp-prop-characterization. Conversely, let each $a = a$ be contractible with a center $c_a$ and a contraction $k_a : \prod_{p : a = a} c_a = p$. For $p : a = a$ the path $k_a(p)^{-1} \bullet k_a(\mathrm{refl}_a)$ goes from $p$ to $\mathrm{refl}_a$. By @lem:ntyp-set-loops, $A$ is a set. No step uses an axiom.
 
-The loop criterion at $n = 0$ is a general statement for all $n$, and its proof by induction uses the axiom at the steps $n \ge 0$. At the level of sets the direct argument above is enough.
+The loop criterion at $n = 0$ is one case of a general statement for all $n$, and the proof of that statement by induction uses the axiom at the steps $n \ge 0$. At the level of sets the direct argument above is enough.
 :::
 
 ::: solution exr:ntyp-lem-two
 
-1. Let $l : \mathrm{LEM}_i$. Define $\varphi : \mathrm{hProp}_{\mathcal{U}_i} \to \mathbf{2}$ by cases on $l(P, s)$: the value is $1_{\mathbf{2}}$ for $\mathrm{inl}$ and $0_{\mathbf{2}}$ for $\mathrm{inr}$. Define $\psi(0_{\mathbf{2}}) := (\mathbf{0}, s_0)$ and $\psi(1_{\mathbf{2}}) := (\mathbf{1}, s_1)$, with $s_0$ and $s_1$ from @exr:ntyp-small-props. For $\psi(\varphi(P, s)) = (P, s)$ we use induction on the element $l(P, s)$. If it is $\mathrm{inl}(p)$, the maps $\lambda x.\, p : \mathbf{1} \to P$ and $\lambda x.\, \star$ go both ways, and @prop:ntyp-prop-extensionality gives a path $(\mathbf{1}, s_1) = (P, s)$. If it is $\mathrm{inr}(n)$, the maps $\mathrm{ind}_{\mathbf{0}}$ and $n$ go both ways, and we get $(\mathbf{0}, s_0) = (P, s)$. For $\varphi(\psi(c)) = c$ we use induction on $c$ and then on $l$. For $c \equiv 1_{\mathbf{2}}$ the case $\mathrm{inl}$ gives $1_{\mathbf{2}}$, and the case $\mathrm{inr}(n)$ gives $n(\star) : \mathbf{0}$. For $c \equiv 0_{\mathbf{2}}$ the case $\mathrm{inl}(z)$ gives $z : \mathbf{0}$, and the case $\mathrm{inr}$ gives $0_{\mathbf{2}}$. By part 2 of @lem:eqvt-biinv-inverse, $\varphi$ is an equivalence.
-2. Let $l' : \mathrm{LEM}_{i+1}$. Then $l(P, s) := l'(P, s)$ is an element of $\mathrm{LEM}_i$, by cumulativity. Part 1 gives equivalences $\varphi_i : \mathrm{hProp}_{\mathcal{U}_i} \simeq \mathbf{2}$ from $l$ and $\varphi_{i+1} : \mathrm{hProp}_{\mathcal{U}_{i+1}} \simeq \mathbf{2}$ from $l'$, with inverses $\psi_i$ and $\psi_{i+1}$. We show $\iota_i \sim \psi_{i+1} \circ \varphi_i$. Let $(P, s) : \mathrm{hProp}_{\mathcal{U}_i}$ and use induction on $l(P, s)$. In the case $\mathrm{inl}(p)$, the right side is $(\mathbf{1}, s_1)$, and maps both ways between $P$ and $\mathbf{1}$ give a path $(P, s) = (\mathbf{1}, s_1)$ in $\mathrm{hProp}_{\mathcal{U}_{i+1}}$. The case $\mathrm{inr}(n)$ is the same with $\mathbf{0}$. A composite of equivalences is an equivalence (@prop:eqvt-two-of-three), so @lem:eqvt-homotopic-equivalence makes $\iota_i$ an equivalence. This is an element of $\mathrm{PR}_i$.
+1. Let $l : \mathrm{LEM}_i$. Define $\varphi : \mathrm{hProp}_{\mathcal{U}_i} \to \mathbf{2}$ by cases on $l(P, s)$: the value is $1_{\mathbf{2}}$ for $\mathrm{inl}$ and $0_{\mathbf{2}}$ for $\mathrm{inr}$. Define $\psi(0_{\mathbf{2}}) := (\mathbf{0}, s_0)$ and $\psi(1_{\mathbf{2}}) := (\mathbf{1}, s_1)$, with $s_0$ and $s_1$ from @exr:ntyp-small-props. For $\psi(\varphi(P, s)) = (P, s)$ we use induction on the element $l(P, s)$. If it is $\mathrm{inl}(p)$, the maps $\lambda x.\, p : \mathbf{1} \to P$ and $\lambda x.\, \star$ go both ways, and @prop:ntyp-prop-extensionality gives a path $(\mathbf{1}, s_1) = (P, s)$. If it is $\mathrm{inr}(n)$, the maps $\mathrm{ind}_{\mathbf{0}}$ and $n$ go both ways, and we get $(\mathbf{0}, s_0) = (P, s)$. For $\varphi(\psi(c)) = c$ we use induction on $c$ and then on the value of $l$ at $\psi(c)$. For $c \equiv 1_{\mathbf{2}}$ the case $\mathrm{inl}$ gives $1_{\mathbf{2}}$, and the case $\mathrm{inr}(n)$ gives $n(\star) : \mathbf{0}$. For $c \equiv 0_{\mathbf{2}}$ the case $\mathrm{inl}(z)$ gives $z : \mathbf{0}$, and the case $\mathrm{inr}$ gives $0_{\mathbf{2}}$. By part 2 of @lem:eqvt-biinv-inverse, $\varphi$ is an equivalence.
+2. Let $l' : \mathrm{LEM}_{i+1}$. Then $l(P, s) := l'(P, s)$ defines an element $l$ of $\mathrm{LEM}_i$, by cumulativity. Part 1 gives equivalences $\varphi_i : \mathrm{hProp}_{\mathcal{U}_i} \simeq \mathbf{2}$ from $l$ and $\varphi_{i+1} : \mathrm{hProp}_{\mathcal{U}_{i+1}} \simeq \mathbf{2}$ from $l'$, with inverses $\psi_i$ and $\psi_{i+1}$. We construct a homotopy $\iota_i \sim \psi_{i+1} \circ \varphi_i$. Let $(P, s) : \mathrm{hProp}_{\mathcal{U}_i}$ and use induction on $l(P, s)$. In the case $\mathrm{inl}(p)$, the right side is $(\mathbf{1}, s_1)$, and maps both ways between $P$ and $\mathbf{1}$ give a path $(P, s) = (\mathbf{1}, s_1)$ in $\mathrm{hProp}_{\mathcal{U}_{i+1}}$. The case $\mathrm{inr}(n)$ is the same with $\mathbf{0}$. A composite of equivalences is an equivalence (@prop:eqvt-two-of-three), so @lem:eqvt-homotopic-equivalence makes $\iota_i$ an equivalence. This is an element of $\mathrm{PR}_i$.
 3. Part 1 uses the axiom for $\mathcal{U}_i$, through @prop:ntyp-prop-extensionality. Part 2 uses the axioms for $\mathcal{U}_i$ and $\mathcal{U}_{i+1}$, since it applies part 1 at both levels and builds paths in $\mathrm{hProp}_{\mathcal{U}_{i+1}}$.
 :::
 
 ::: solution exr:ntyp-sets-groupoid
-By @thm:ntyp-type-of-types with $n = 0$ and $i = 0$, the type $\mathrm{Set}_{\mathcal{U}_0}$ is a $1$-type. The type $\mathbf{2}$ is a set (@lem:ntyp-decidable-closure and @thm:ntyp-hedberg), so it gives an element $(\mathbf{2}, s)$. Since each $\mathrm{isSet}(X)$ is a proposition (@lem:ntyp-isprop-prop), @prop:ntyp-subtype-paths gives
+By @thm:ntyp-type-of-types with $n = 0$ and $i = 0$, the type $\mathrm{Set}_{\mathcal{U}_0}$ is a $1$-type. The type $\mathbf{2}$ is a set (@lem:ntyp-decidable-closure and @thm:ntyp-hedberg), so it gives an element $(\mathbf{2}, s)$ with $s : \mathrm{isTrunc}_0(\mathbf{2})$. Since each $\mathrm{isTrunc}_0(X)$ is a proposition (part 5 of @thm:ntyp-closure), @prop:ntyp-subtype-paths gives
 $$ \bigl((\mathbf{2}, s) = (\mathbf{2}, s)\bigr) \simeq (\mathbf{2} = \mathbf{2}) \simeq \mathbf{2}, $$
 with the last step from @ex:uafe-two-matchings. The type $\mathbf{2}$ is not a proposition. So this path type is not a proposition, and $\mathrm{Set}_{\mathcal{U}_0}$ is not a set.
 :::
 
 ::: solution exr:ntyp-local-hedberg
-For $x : A$ define $\kappa_x : (a = x) \to (a = x)$ by cases on $d(x)$, as in the second proof of @thm:ntyp-hedberg: the value is $q$ if $d(x) \equiv \mathrm{inl}(q)$, and $\mathrm{ind}_{\mathbf{0}}(n(p))$ if $d(x) \equiv \mathrm{inr}(n)$. The same induction on $d(x)$ shows that $\kappa_x$ is constant. For $x : A$ and $p : a = x$ there is a path $p = \kappa_a(\mathrm{refl}_a)^{-1} \bullet \kappa_x(p)$. Based path induction at the fixed point $a$ proves it, since the case $p \equiv \mathrm{refl}_a$ is the law $s^{-1} \bullet s = \mathrm{refl}$. For $p, p' : a = x$ the constancy of $\kappa_x$ then gives $p = p'$. No step needs decisions at other base points, since based path induction keeps $a$ fixed.
+For $x : A$ define $\kappa_x : (a = x) \to (a = x)$ by cases on $d(x)$, as in the second proof of @thm:ntyp-hedberg. The value is $q$ in the case $\mathrm{inl}(q)$ of $d(x)$, and $\mathrm{ind}_{\mathbf{0}}(n(p))$ in the case $\mathrm{inr}(n)$. The same induction on $d(x)$ shows that $\kappa_x$ is constant. For $x : A$ and $p : a = x$ there is a path $p = \kappa_a(\mathrm{refl}_a)^{-1} \bullet \kappa_x(p)$. Based path induction at the fixed point $a$ gives it, since the case $p \equiv \mathrm{refl}_a$ is the law $s^{-1} \bullet s = \mathrm{refl}$. For $p, p' : a = x$ the constancy of $\kappa_x$ then gives $p = p'$. No step needs decisions at other base points, since based path induction keeps $a$ fixed.
 
 For an example take $A := \mathbf{1} + \mathcal{U}_0$ and $a := \mathrm{inl}(\star)$. By @thm:pths-coproduct, $\mathrm{inl}(\star) = \mathrm{inl}(\star)$ is equivalent to $\star = \star$, so it has an element. The type $\mathrm{inl}(\star) = \mathrm{inr}(X)$ is equivalent to $\mathbf{0}$, which gives a refutation. So $d$ exists. But $\mathrm{inr}(\mathbf{2}) = \mathrm{inr}(\mathbf{2})$ is equivalent to $\mathbf{2} = \mathbf{2}$, which is not a proposition. So $A$ is not a set.
 :::

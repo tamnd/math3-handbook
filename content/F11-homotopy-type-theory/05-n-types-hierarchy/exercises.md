@@ -69,7 +69,7 @@ Prove that $A$ is a set exactly when the type $a = a$ is contractible for every 
 :::
 
 ::: exercise exr:ntyp-sets-groupoid {level=2}
-Let $\mathrm{Set}_{\mathcal{U}_0} :\equiv \mathcal{U}_0^{\le 0}$ be the type of sets in $\mathcal{U}_0$. Prove that it is a $1$-type and that it is not a set.
+Let $\mathrm{Set}_{\mathcal{U}_0} := \mathcal{U}_0^{\leq 0}$ be the type of sets in $\mathcal{U}_0$. Prove that it is a $1$-type and that it is not a set.
 :::
 
 ::: exercise exr:ntyp-local-hedberg {level=3}

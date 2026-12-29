@@ -1,0 +1,15 @@
+# The labels of figs/F10/f10-intl-clauses.py in Vietnamese.
+'part': 'phần'
+'connectives': 'phép nối'
+'condition at $U$': 'điều kiện tại $U$'
+'picture': 'hình vẽ'
+'always; $U \cong 0$': 'luôn luôn; $U \cong 0$'
+'$[\![ \sigma ]\!] a = [\![ \tau ]\!] a$; a pair in $\in_B$': '$[\![ \sigma ]\!] a = [\![ \tau ]\!] a$; một cặp trong $\in_B$'
+'both hold at $U$': 'cả hai đúng tại $U$'
+'$V_1$, $V_2$ cover $U$; $\phi$ on $V_1$, $\psi$ on $V_2$': '$V_1$, $V_2$ phủ $U$; $\phi$ trên $V_1$, $\psi$ trên $V_2$'
+'each later $V$ with $\phi$ has $\psi$': 'mỗi $V$ sau có $\phi$ thì có $\psi$'
+'each later $V$ with $\phi$ is $0$': 'mỗi $V$ sau có $\phi$ là $0$'
+'an epi $V \twoheadrightarrow U$ and a witness $b$ on $V$': 'toàn cấu $V \twoheadrightarrow U$, nhân chứng $b$ trên $V$'
+'each later $V$ and each $b$ on $V$': 'mỗi $V$ sau và mỗi $b$ trên $V$'
+alt:
+  f10-intl-clauses: "Một bảng có tám hàng, mỗi hàng cho một phần của định lý Kripke-Joyal. Các cột là phần, các phép nối, điều kiện tại một giai đoạn U và một hình vẽ nhỏ. Các hàng 1 đến 3 (đỉnh và đáy, đẳng thức và quan hệ thuộc, và) cho thấy một hộp U. Các hàng 4 và 7 (hoặc, có) cho thấy một hộp U ở dưới hai hộp tô bóng V1 và V2 với các mũi tên đi xuống U. Các hàng 5, 6 và 8 (kéo theo, không, với mọi) cho thấy một hộp U với ba hộp V sau ở trên nó và các mũi tên đi xuống U."

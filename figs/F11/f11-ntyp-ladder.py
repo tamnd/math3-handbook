@@ -18,7 +18,7 @@ X0 = [0.1 + sum(WIDTH[:i]) + GAP * i for i in range(4)]
 BOX = [(x, Y0, x + w, Y0 + BH) for x, w in zip(X0, WIDTH)]
 assert BOX[-1][2] < W
 LEVEL = [-2, -1, 0, 1]
-TYPE = [r"\mathbf{1}", r"\mathbf{0}", r"\mathbb{N}", r"\mathcal{U}_0^{\le 0}"]
+TYPE = [r"\mathbf{1}", r"\mathbf{0}", r"\mathbb{N}", r"\mathcal{U}_0^{\leq 0}"]
 P = np.array([X0[3] + WIDTH[3] / 2, Y0 + 0.28])
 POINTS = [
     [((X0[0] + WIDTH[0] / 2 - 0.08, Y0 + BH / 2), r"\star")],

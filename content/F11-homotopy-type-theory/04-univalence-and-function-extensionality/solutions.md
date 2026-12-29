@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:uafe-univalence
-1. The term $\mathrm{ua}$ is a component of the element of $\mathrm{biinv}(\mathrm{idtoeqv})$ that the axiom gives. The axiom has no computation rule, so $\mathrm{ua}(\mathrm{id}_A)$ does not compute. The path $\theta_{\mathrm{refl}_A} : \mathrm{ua}(\mathrm{id}_A) = \mathrm{refl}_A$ replaces the judgment, since $\mathrm{idtoeqv}(\mathrm{refl}_A) \equiv \mathrm{id}_A$ (part 1 of @prop:uafe-ua-laws).
+1. The term $\mathrm{ua}$ is a component of the element of $\mathrm{biinv}(\mathrm{idtoeqv})$ that the axiom gives. The axiom has no computation rule, so $\mathrm{ua}(\mathrm{id}_A)$ does not compute. The path $\theta_{\mathrm{refl}_A} : \mathrm{ua}(\mathrm{id}_A) = \mathrm{refl}_A$ replaces the judgement, since $\mathrm{idtoeqv}(\mathrm{refl}_A) \equiv \mathrm{id}_A$ (part 1 of @prop:uafe-ua-laws).
 2. Part 1 of @prop:pths-transport-laws gives a path to $\mathrm{transport}(\mathrm{ua}(\mathrm{exch}), \mathrm{transport}(\mathrm{ua}(\mathrm{exch}), 0_{\mathbf{2}}))$. By @ex:uafe-exchange the inner transport is equal to $1_{\mathbf{2}}$, and then the outer one is equal to $0_{\mathbf{2}}$. So the result is $0_{\mathbf{2}}$ up to a path.
 3. Part 3 of @prop:uafe-ua-laws gives $\mathrm{ua}(\tau) \bullet \mathrm{ua}(\tau) = \mathrm{ua}(\tau \circ \tau)$. The map of $\tau \circ \tau$ is the identity at each point, so $\tau \circ \tau = \mathrm{id}$ by @cor:uafe-equal-maps. The loop is $\mathrm{ua}(\mathrm{id}) = \mathrm{refl}$, the permutation $(0, 1, 2)$.
 :::
@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:uafe-families
 1. The universe $\mathcal{U}_i$ is an element of $\mathcal{U}_{i+1}$ and not of $\mathcal{U}_i$. The rule for Π puts $A \to \mathcal{U}_i$ in the larger of the universes of $A$ and of $\mathcal{U}_i$, which is $\mathcal{U}_{i+1}$.
-2. The axiom for $\mathcal{U}_i$ turns each equivalence $\mathrm{fib}_{\mathrm{pr}_1}(a) \simeq P(a)$ into a path in $\mathcal{U}_i$. The axiom for $\mathcal{U}_{i+1}$ enters through @thm:uafe-funext, for the two functions $A \to \mathcal{U}_i$, whose values lie in $\mathcal{U}_{i+1}$.
+2. The axiom for $\mathcal{U}_i$ turns each equivalence $\mathrm{fib}_{\mathrm{pr}_1}(a) \simeq P(a)$ into a path in $\mathcal{U}_i$. The axiom for $\mathcal{U}_{i+1}$ enters through @thm:uafe-funext, for the two functions $A \to \mathcal{U}_i$, whose codomain $\mathcal{U}_i$ lies in $\mathcal{U}_{i+1}$.
 3. The family is $a \mapsto \sum_{x : \mathrm{Fin}(2)} (1 = a)$. At $a := 0$ and $a := 2$ the path type is empty by @thm:pths-coproduct, so these fibers are empty. At $a := 1$ the path type is contractible, so the fiber is equivalent to $\mathrm{Fin}(2)$. The sizes are $0, 2, 0$.
 :::
 
@@ -120,7 +120,7 @@ by $\eta'(u(g(f(x))))$ and $\mathrm{ap}_u(\eta(x))$. In the same way $F(G(v))(y)
 ::: solution exr:uafe-w-nat
 Write $\mathrm{sup}(a, k)$ with $k : B(a) \to W$. Define $\mathit{to} : \mathbb{N} \to W$ by
 $$ \mathit{to}(0) := \mathrm{sup}(0_{\mathbf{2}}, z), \qquad \mathit{to}(\mathrm{succ}(n)) := \mathrm{sup}(1_{\mathbf{2}}, \lambda t.\, \mathit{to}(n)), $$
-where $z : \mathbf{0} \to W$ comes from the eliminator of $\mathbf{0}$. Define $\mathit{from} : W \to \mathbb{N}$ by recursion on $W$ and cases on the shape: $\mathit{from}(\mathrm{sup}(0_{\mathbf{2}}, k)) := 0$ and $\mathit{from}(\mathrm{sup}(1_{\mathbf{2}}, k)) := \mathrm{succ}(\mathit{from}(k(\star)))$.
+where $z : \mathbf{0} \to W$ comes from the eliminator of $\mathbf{0}$. Define $\mathit{from} : W \to \mathbb{N}$ by recursion on $W$ and cases on the label: $\mathit{from}(\mathrm{sup}(0_{\mathbf{2}}, k)) := 0$ and $\mathit{from}(\mathrm{sup}(1_{\mathbf{2}}, k)) := \mathrm{succ}(\mathit{from}(k(\star)))$.
 
 Induction on $n$ gives $\mathit{from}(\mathit{to}(n)) = n$. At $0$ both sides compute to $0$. At $\mathrm{succ}(n)$ the left side computes to $\mathrm{succ}(\mathit{from}(\mathit{to}(n)))$, and $\mathrm{ap}_{\mathrm{succ}}$ of the hypothesis is the path.
 

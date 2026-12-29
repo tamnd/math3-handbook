@@ -1,0 +1,12 @@
+key: karger1999
+type: article
+authors: [David R. Karger]
+title: Random sampling in cut, flow, and network design problems
+journal: Mathematics of Operations Research
+volume: 24
+number: 2
+year: 1999
+pages: 383-413
+doi: 10.1287/moor.24.2.383
+open: false
+note: Sampling each edge of a graph with minimum cut c with probability p keeps every cut near p times its value when pc is a large multiple of log n, by a count of the small cuts and Chernoff bounds.

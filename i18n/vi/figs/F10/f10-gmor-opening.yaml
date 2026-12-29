@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-gmor-opening.py in Vietnamese.
+'(a)~a graph $X$ (4 maps $X \to X$)': '(a)~một đồ thị $X$ ($4$ ánh xạ $X \to X$)'
+'(b)~the edge point and the vertex point': '(b)~điểm cạnh và điểm đỉnh'
+alt:
+  f10-gmor-opening: "Hai hình. Trong hình thứ nhất là một đồ thị có ba chấm a, b, c: mũi tên e 1 từ a đến b, e 2 từ b đến c, e 3 từ a đến c, và một khuyên e 4 tại c. Trong hình thứ hai là một hộp X của E liệt kê bốn cạnh và một hộp X của V liệt kê ba đỉnh, với hai mũi tên sigma và tau đi từ hộp thứ nhất đến hộp thứ hai."

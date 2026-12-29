@@ -1,0 +1,10 @@
+key: motwaniraghavan1995
+type: book
+authors: [Rajeev Motwani, Prabhakar Raghavan]
+title: Randomized Algorithms
+publisher: Cambridge University Press
+year: 1995
+isbn: 978-0-521-47465-8
+doi: 10.1017/cbo9780511814075
+open: false
+note: The first textbook of randomized algorithms, with minimum cuts by contraction, hashing, fingerprints, random walks and approximate counting.

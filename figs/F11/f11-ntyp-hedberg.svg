@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.94pt" height="97.27pt" viewBox="0 0 307.94 97.27">
 <!-- figure f11-ntyp-hedberg from figs/F11/f11-ntyp-hedberg.py, function hedberg; fig:ntyp-hedberg -->
-<metadata id="m3-figure">{"name": "f11-ntyp-hedberg", "source": "figs/F11/f11-ntyp-hedberg.py", "function": "hedberg", "labels": ["fig:ntyp-hedberg"], "sha256": "37a9f6df0eaf3ae5395ccb8a3f5d80a3577994d873da18fd9ce634d16c4275b8", "alt": "Two points x and y. A path p runs from x to y above, and a path p prime runs below. In the middle a third path from x to y, in a third colour, is labelled kappa of p equals kappa of p prime. To the left of x a loop at x is labelled kappa of refl x, inverse."}</metadata>
+<metadata id="m3-figure">{"name": "f11-ntyp-hedberg", "source": "figs/F11/f11-ntyp-hedberg.py", "function": "hedberg", "labels": ["fig:ntyp-hedberg"], "sha256": "dbdf6cdf91ec76064cb8161194a9329cf33ec10d67a0ab221b28dec3a317af5b", "alt": "Two points x and y. A path p runs from x to y above, and a path p prime runs below. In the middle a third path from x to y, in a third color, is labeled kappa of p equals kappa of p prime. To the left of x a loop at x is labeled kappa of refl x, inverse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

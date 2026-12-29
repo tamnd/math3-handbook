@@ -11,7 +11,7 @@ title: Summary
 - A family of maps consists of equivalences exactly when its total map is an equivalence (@thm:eqvt-total).
 - A family over $A$ with a point over $a$ has a contractible total space exactly when the maps from $a = x$ are equivalences. It is contractible also exactly when the family has based path induction up to a path (@thm:eqvt-fundamental-identity).
 - A square is a pullback square exactly when its maps on fibers are equivalences (@prop:eqvt-pullback-fibres), and pullback squares paste (@prop:eqvt-pullback-paste).
-- No proof of this chapter uses function extensionality or univalence without saying so. Function extensionality occurs only as a named hypothesis, in the last part of @prop:eqvt-type-formers and in @exr:eqvt-qinv-id.
+- No proof of this chapter uses function extensionality or univalence without saying so. Function extensionality occurs only as a named hypothesis, in the remark after @prop:eqvt-type-formers and in @exr:eqvt-qinv-id.
 
 ## Symbols
 

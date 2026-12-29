@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-uafe-two-loops.py in Vietnamese.
+'$\mathrm{ref\mkern1mu l}_{\mathbf{2}}$': '$\mathrm{ref\mkern1mu l}_{\mathbf{2}}$'
+'$\mathrm{ua}(\mathrm{exch})$': '$\mathrm{ua}(\mathrm{exch})$'
+alt:
+  f11-uafe-two-loops: "Một hình bầu dục tô bóng có nhãn U không, với một điểm có nhãn 2 ở gần đáy của nó. Hai vòng hình cánh hoa xuất phát từ điểm đó và kết thúc tại đó: vòng bên trái có nhãn refl của 2, vòng bên phải có nhãn ua của exch. Ở ngoài cùng bên trái, một hình nhỏ có hai chấm 0 và 1 nối với hai chấm 0 và 1 bằng hai mũi tên song song. Ở ngoài cùng bên phải, cũng hình đó có các mũi tên cắt nhau, từ 0 tới 1 và từ 1 tới 0."

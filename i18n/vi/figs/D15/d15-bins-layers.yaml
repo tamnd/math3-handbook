@@ -1,0 +1,5 @@
+# The labels of figs/D15/d15-bins-layers.py in Vietnamese.
+'$\text{one choice}$': '$\text{một lựa chọn}$'
+'$\text{two choices}$': '$\text{hai lựa chọn}$'
+alt:
+  d15-bins-layers: "Đồ thị log10 của số hộp có tải ít nhất là i theo i, từ 1 đến 10, với một triệu viên bi. Ba đường bậc thang đi xuống từ trái sang phải. Đường của một lựa chọn, nét gạch, giảm chậm từ gần 6 tại i bằng 1 xuống 0 gần i bằng 9 hoặc 10. Đường liền nét của hai lựa chọn giảm dốc và kết thúc tại i bằng 4. Đường nét chấm của các cận trong chứng minh bắt đầu tại i bằng 6 gần 5.3 và hạ xuống ở mỗi bậc, đến khoảng 3.2 tại i bằng 9."

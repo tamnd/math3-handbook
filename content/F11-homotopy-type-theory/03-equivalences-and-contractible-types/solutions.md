@@ -144,7 +144,7 @@ The center is $(\mathrm{inl}(a_0), \mathrm{refl}_{a_0})$. For $(z, c)$ we use in
 
 Statement 1, applied to $\kappa$ with $\mathrm{refl}$, makes each $\kappa_z : (\mathrm{inl}(a_0) = z) \to \mathrm{code}(z)$ an equivalence.
 
-The proof of @thm:pths-coproduct defines encode and decode and proves two families of paths, (E1) and (E2). Here we prove one contraction, by one case analysis and one based path induction. The theorem builds the inverse.
+The proof of @thm:pths-coproduct defines encode and decode and proves two families of paths, (E1) and (E2). Here we give one contraction, by one case analysis and one based path induction. The theorem builds the inverse.
 :::
 
 ::: solution exr:eqvt-composite-fibre

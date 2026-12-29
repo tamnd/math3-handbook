@@ -1,7 +1,7 @@
 """F11, Chapter 4, fig:uafe-fin3. The six loops of the universe U_0 at Fin(3), one for each permutation.
 
 The universe is a shaded oval with the point Fin(3) in its middle. Six loops in the shape of petals start and end
-at the point, one for each permutation sigma of {0, 1, 2}, labelled (sigma(0), sigma(1), sigma(2)). The loop of the
+at the point, one for each permutation sigma of {0, 1, 2}, labeled (sigma(0), sigma(1), sigma(2)). The loop of the
 identity is muted, the three loops of transpositions are in one color and the two loops of 3-cycles in another. The
 program checks that there are six permutations, that the loops are closed at the point and do not leave the oval,
 and the two composites of the text: first the cycle and then the transposition, and the other way round.
@@ -37,9 +37,9 @@ for p, pts in LOOPS.items():
 T = np.linspace(0, 2 * np.pi, 120, endpoint=False)
 OVAL = np.stack([P[0] + 1.95 * np.cos(T), P[1] + 1.45 * np.sin(T)], axis=1)
 assert all(((x - P[0]) / 1.95) ** 2 + ((y - P[1]) / 1.45) ** 2 < 1 for pts in LOOPS.values() for x, y in pts)
-ALT = ("A shaded oval labelled U zero with a point labelled Fin 3 in its middle. Six loops in the shape of "
+ALT = ("A shaded oval labeled U zero with a point labeled Fin 3 in its middle. Six loops in the shape of "
        "petals start and end at the point and spread out in six directions, with a gap on the right for the "
-       "label. They are labelled 0 1 2, 0 2 1, 1 0 2, 1 2 0, 2 0 1 and 2 1 0. The loop 0 1 2 of the identity is "
+       "label. They are labeled 0 1 2, 0 2 1, 1 0 2, 1 2 0, 2 0 1 and 2 1 0. The loop 0 1 2 of the identity is "
        "grey. The three loops 0 2 1, 1 0 2 and 2 1 0 of the transpositions have one color, and the two loops 1 2"
        " 0 and 2 0 1 of the 3-cycles have another color.")
 

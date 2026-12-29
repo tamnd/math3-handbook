@@ -1,0 +1,11 @@
+key: daveypriestley2002
+type: book
+authors: [B. A. Davey, H. A. Priestley]
+title: "Introduction to Lattices and Order"
+edition: 2
+publisher: Cambridge University Press
+year: 2002
+isbn: 978-0-521-78451-1
+doi: 10.1017/cbo9780511809088
+open: false
+note: A textbook on orders and lattices. Chapter 4 treats modular, distributive and Boolean lattices.

@@ -1,0 +1,9 @@
+title: "Dàn các mặt và số các mặt"
+budget: 38
+concepts: [face-lattice, f-vector, h-vector, shelling, line-shelling, euler-poincare-relation, dehn-sommerville-relations, cyclic-polytope, moment-curve, gale-evenness-condition, upper-bound-theorem, polytope-graph, balinski-theorem, g-theorem]
+figures: [g26-fltc-lattice, g26-fltc-shelling, g26-fltc-line, g26-fltc-sweep, g26-fltc-region, g26-fltc-moment, g26-fltc-gale, g26-fltc-graph]
+sources: [barvinok2010, henkrichtergebertziegler2017, billerabjorner2017, kalai2017, santos2012, adiprasito2018, papadakispetrotou2020, mathlib2026]
+source: content/G26-convex-geometry/04-face-numbers/chapter.yaml
+source_hash: "20802e02"
+translator: agent
+reviewed_by: ""

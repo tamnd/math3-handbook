@@ -1,0 +1,13 @@
+key: billerabjorner2017
+type: incollection
+authors: [Louis J. Billera, Anders Björner]
+title: "Face numbers of polytopes and complexes"
+booktitle: "Handbook of Discrete and Computational Geometry, Third Edition"
+editors: [Jacob E. Goodman, Joseph O'Rourke, Csaba D. Tóth]
+publisher: Chapman and Hall/CRC
+year: 2017
+pages: 449-475
+doi: 10.1201/9781315119601
+url: https://www.csun.edu/~ctoth/Handbook/chap17.pdf
+open: true
+note: Chapter 17 of the Handbook. Theorem 17.3.7 is the g-theorem, Theorem 17.3.9 is Stanley's bound for centrally symmetric simplicial polytopes, and the comments to Section 17.3 tell the history of the upper bound theorem and the g-theorem. The DOI is that of the book; the URL is the preliminary version of August 6, 2017.

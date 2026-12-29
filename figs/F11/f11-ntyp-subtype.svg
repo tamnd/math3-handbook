@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.38pt" height="147.67pt" viewBox="0 0 317.38 147.67">
 <!-- figure f11-ntyp-subtype from figs/F11/f11-ntyp-subtype.py, function subtype; fig:ntyp-subtype -->
-<metadata id="m3-figure">{"name": "f11-ntyp-subtype", "source": "figs/F11/f11-ntyp-subtype.py", "function": "subtype", "labels": ["fig:ntyp-subtype"], "sha256": "a71016a467eb8a1586fb71a911205ae326ab89bf77de82165358a49f9e0f54ef", "alt": "Two ovals. The left oval is the type of pairs, the sum over x in A of P of x, with two points x comma u and y comma v joined by a path e. An arrow labelled pr one goes to the right oval, the type A. Inside A a shaded part contains the points x and y, joined by the path ap of pr one applied to e. A point z of A lies outside the shaded part."}</metadata>
+<metadata id="m3-figure">{"name": "f11-ntyp-subtype", "source": "figs/F11/f11-ntyp-subtype.py", "function": "subtype", "labels": ["fig:ntyp-subtype"], "sha256": "9941499892d930bc8dbf43bfc1b5f4805aa7ca1f2c601ea1fdb4bd07b9cfd9d7", "alt": "Two ovals. The left oval is the type of pairs, the sum over x in A of P of x, with two points x comma u and y comma v joined by a path e. An arrow labeled pr one goes to the right oval, the type A. Inside A a shaded part contains the points x and y, joined by the path ap of pr one applied to e. A point z of A lies outside the shaded part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
