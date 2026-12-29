@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F11-homotopy-type-theory/00-front/01-f11-how-to-use.md
-source_hash: "90b1e161"
+source_hash: "cf56bc04"
 translator: agent
 reviewed_by: ""
 ---

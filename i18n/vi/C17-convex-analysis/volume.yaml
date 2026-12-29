@@ -12,7 +12,8 @@ chapters:
   - 04-fenchel-rockafellar
   - 05-monotone-operators
   - 06-variational-analysis
+  - 07-polyhedra-complexity
 source: content/C17-convex-analysis/volume.yaml
-source_hash: "7fa6624c"
+source_hash: "34f8803c"
 translator: agent
 reviewed_by: ""

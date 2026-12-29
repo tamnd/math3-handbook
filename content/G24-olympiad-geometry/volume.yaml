@@ -3,7 +3,7 @@ title: Olympiad Geometry
 slug: olympiad-geometry
 level: high
 grades: [10, 11, 12]
-budget: 350
+budget: 354
 prerequisites: [S24]
 lean_lib: G24
 chapters:

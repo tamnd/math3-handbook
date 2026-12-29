@@ -1,0 +1,11 @@
+key: kleewalkup1967
+type: article
+authors: [Victor Klee, David W. Walkup]
+title: "The d-step conjecture for polyhedra of dimension d < 6"
+journal: Acta Mathematica
+volume: 117
+year: 1967
+pages: 53-78
+doi: 10.1007/bf02395040
+open: false
+note: Gives an unbounded polyhedron of dimension 4 with 8 facets and diameter 5, shows that the Hirsch bound for all n and d follows from the case n = 2d, and proves this case for d at most 5.

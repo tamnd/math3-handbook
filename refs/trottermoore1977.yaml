@@ -1,0 +1,12 @@
+key: trottermoore1977
+type: article
+authors: [William T. Trotter, John I. Moore]
+title: The dimension of planar posets
+journal: Journal of Combinatorial Theory, Series B
+volume: 22
+number: 1
+year: 1977
+pages: 54-67
+doi: 10.1016/0095-8956(77)90048-x
+open: false
+note: Proves that a planar poset with a least element has dimension at most 3, and that a poset whose Hasse diagram is a tree has dimension at most 3.

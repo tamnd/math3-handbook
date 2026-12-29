@@ -7900,3 +7900,105 @@
     en: [algorithm of Karger and Stein]
   home: D15/01-min-cut-contraction/06-mcut-karger-stein
   prerequisites: [edge-contraction, monte-carlo-algorithm, amplification-by-repetition]
+# Chapter 2 Balls into bins and the power of two choices
+- id: balls-into-bins
+  term:
+    en: balls into bins
+    vi: mô hình bỏ bi vào hộp
+  home: D15/02-balls-into-bins/01-bins-opening
+  prerequisites: [binomial-distribution, hash-table]
+- id: maximum-load
+  term:
+    en: maximum load
+    vi: tải lớn nhất
+  forms:
+    en: [maximum loads]
+  home: D15/02-balls-into-bins/01-bins-opening
+  prerequisites: [balls-into-bins]
+- id: multiplicative-chernoff-bound
+  term:
+    en: multiplicative Chernoff bound
+    vi: cận Chernoff dạng nhân
+  forms:
+    en: [multiplicative Chernoff bounds]
+    vi: [các cận Chernoff dạng nhân]
+  home: D15/02-balls-into-bins/02-bins-chernoff
+  prerequisites: [moment-generating-function, binomial-distribution]
+- id: median-trick
+  term:
+    en: median trick
+    vi: mẹo trung vị
+  home: D15/02-balls-into-bins/03-bins-median
+  prerequisites: [median, randomized-algorithm]
+- id: poisson-approximation-balls
+  term:
+    en: Poisson approximation for balls and bins
+    vi: xấp xỉ Poisson cho bi và hộp
+  home: D15/02-balls-into-bins/05-bins-poisson
+  prerequisites: [balls-into-bins, poisson-distribution]
+- id: power-of-two-choices
+  term:
+    en: power of two choices
+    vi: sức mạnh của hai lựa chọn
+  home: D15/02-balls-into-bins/07-bins-two-choices
+  prerequisites: [balls-into-bins, maximum-load]
+- id: layered-induction
+  term:
+    en: layered induction
+    vi: quy nạp theo tầng
+  home: D15/02-balls-into-bins/07-bins-two-choices
+  prerequisites: [power-of-two-choices, multiplicative-chernoff-bound]
+- id: order-dimension
+  term:
+    en: dimension of a poset
+    vi: số chiều của tập sắp thứ tự
+  forms:
+    en: [order dimension]
+  home: D13/03-order-dimension/02-odm-realizers
+  prerequisites: [partial-order, linear-extension, realizer-of-poset]
+- id: realizer-of-poset
+  term:
+    en: realizer of a poset
+    vi: bộ hiện thực
+  forms:
+    en: [realizer, realizers]
+  home: D13/03-order-dimension/02-odm-realizers
+  prerequisites: [partial-order, linear-extension]
+- id: standard-example
+  term:
+    en: standard example
+    vi: ví dụ chuẩn
+  forms:
+    en: [standard examples]
+  home: D13/03-order-dimension/03-odm-standard
+  prerequisites: [partial-order, order-dimension]
+- id: critical-pair-of-poset
+  term:
+    en: critical pair of a poset
+    vi: cặp tới hạn
+  forms:
+    en: [critical pair, critical pairs]
+  home: D13/03-order-dimension/04-odm-critical
+  prerequisites: [partial-order, linear-extension]
+- id: alternating-cycle-of-poset
+  term:
+    en: alternating cycle of a poset
+    vi: chu trình xen kẽ
+  forms:
+    en: [alternating cycle, alternating cycles]
+  home: D13/03-order-dimension/04-odm-critical
+  prerequisites: [critical-pair-of-poset, linear-extension]
+- id: hiraguchi-theorem
+  term:
+    en: Hiraguchi's theorem
+    vi: định lý Hiraguchi
+  home: D13/03-order-dimension/06-odm-hiraguchi
+  prerequisites: [order-dimension, standard-example]
+- id: interval-order
+  term:
+    en: interval order
+    vi: thứ tự khoảng
+  forms:
+    en: [interval orders]
+  home: D13/03-order-dimension/08-odm-interval
+  prerequisites: [partial-order, interval-graph]
