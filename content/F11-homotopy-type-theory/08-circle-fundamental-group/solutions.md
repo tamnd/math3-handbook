@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:scir-cover
 1. It is $\mathbb{Z}$, by a judgement, since the recursion of the circle computes on $\mathrm{base}$ by a judgement.
 2. $c(\mathrm{pos}(2)) \equiv (\kappa(\mathrm{zero}) \bullet \kappa(\mathrm{pos}(0))) \bullet \kappa(\mathrm{pos}(1))$, a path from $\iota(\mathrm{zero})$ to $\iota(\mathrm{pos}(2))$.
-3. The swap family has the loop $\kappa(0_{\mathbf{2}}) \bullet \kappa(1_{\mathbf{2}})$ in its total space, since the swap returns to its start after two steps. The successor never returns to its start, so the total space of $\mathrm{code}$ is a line with no loop, and step 2 of the proof contracts it.
+3. The swap family has the loop $\kappa(0_{\mathbf{2}}) \bullet \kappa(1_{\mathbf{2}})$ in its total space, since the swap returns to its start after two steps. The successor never returns to its start. So the total space of $\mathrm{code}$ is a line with no loop, and step 2 of the proof contracts it.
 :::
 
 ::: answer chk:scir-encode
@@ -62,11 +62,21 @@ with part 1 for each power. By @eq:scir-add, $\mathrm{pos}(2) + \mathrm{neg}(4)$
 By program. `Walk` lists the walk, and `Wind` takes its end. The test checks both:
 
 ```go file=examples/F11/winding/winding_test.go region=exone
+func TestExerciseOne(t *testing.T) {
+    word := []int{3, -5, 1} // loop^3 . loop^-5 . loop
+    if got := Wind(word); got != -1 {
+        t.Fatalf("Wind = %d, want -1", got)
+    }
+    want := []int{0, 1, 2, 3, 2, 1, 0, -1, -2, -1}
+    if got := Walk(word); !reflect.DeepEqual(got, want) {
+        t.Fatalf("Walk = %v, want %v", got, want)
+    }
+}
 ```
 :::
 
 ::: solution exr:scir-product-groups
-Part 1. The type $\lVert X \rVert_0 \times \lVert Y \rVert_0$ is a set by part 3 of @thm:ntyp-closure. Induction on $\lVert X \times Y \rVert_0$ gives $\alpha$ with $\alpha(\lvert (x, y) \rvert_0) \equiv (\lvert x \rvert_0, \lvert y \rvert_0)$. In the other direction, induction on the first factor into the set $\lVert Y \rVert_0 \to \lVert X \times Y \rVert_0$ (part 4 of @thm:ntyp-closure), and then on the second factor, gives $\beta$ with $\beta(\lvert x \rvert_0, \lvert y \rvert_0) \equiv \lvert (x, y) \rvert_0$. Both composites are homotopic to the identity by induction into paths, since the paths of a set are propositions. At the points both sides agree by a judgement. So $\alpha$ is an equivalence.
+Part 1. The type $\lVert X \rVert_0 \times \lVert Y \rVert_0$ is a set by part 3 of @thm:ntyp-closure. Induction on $\lVert X \times Y \rVert_0$ gives $\alpha$ with $\alpha(\lvert (x, y) \rvert_0) \equiv (\lvert x \rvert_0, \lvert y \rvert_0)$. The type $\lVert Y \rVert_0 \to \lVert X \times Y \rVert_0$ is a set by part 4 of @thm:ntyp-closure. Induction into it on the first factor, and then on the second factor, gives $\beta$ with $\beta(\lvert x \rvert_0, \lvert y \rvert_0) \equiv \lvert (x, y) \rvert_0$. Both composites are homotopic to the identity by induction into paths, since the paths of a set are propositions. At the points both sides agree by a judgement. So $\alpha$ is an equivalence.
 
 Part 2. By induction on $k$ we build equivalences $e_k : \Omega^k(A \times B, (a, b)) \simeq \Omega^k(A, a) \times \Omega^k(B, b)$ that send the point to the point by a judgement. For $k = 0$ take the identity. For the step, @lem:scir-loop-shift writes $\Omega^{k+1}$ as $\Omega(\Omega^k)$ for the three pointed types. By @thm:eqvt-ap-equivalence the map $\mathrm{ap}_{e_k}$ is an equivalence on loops at the point, and @exr:pths-loop-product splits loops at a pair into a pair of loops. Then part 1 gives
 $$ \pi_k(A \times B, (a, b)) \simeq \lVert \Omega^k(A, a) \times \Omega^k(B, b) \rVert_0 \simeq \pi_k(A, a) \times \pi_k(B, b) . $$
@@ -110,11 +120,11 @@ Naturality. For $h : Y \to Z$, part 3 of @prop:pths-ap-laws gives $\mathrm{ap}_{
 ::: solution exr:scir-cyclic
 Write the elements of $\mathrm{Fin}(n)$ by their names $0, \dots, n - 1$, so $c(k)$ has the name $k + 1$ for $k < n - 1$, and $c(n - 1) = 0$. By @cor:hits-flattening-circle the total space is $\mathrm{coeq}(\mathrm{id}, c)$. We compare maps out with @cor:hits-yoneda-data and $D(Y) := \sum_{y : Y} (y = y)$, with $D(h)(y, l) := (h(y), \mathrm{ap}_h(l))$. Part 2 of @thm:hits-circle-universal gives $\alpha'_Y : (S^1 \to Y) \simeq D(Y)$.
 
-By @prop:hits-coequalizer-universal and parts 2 and 3 of @prop:uafe-universal, applied along the recursion $\mathrm{Fin}(n+1) \equiv \mathrm{Fin}(n) + \mathbf{1}$, a map out of $\mathrm{coeq}(\mathrm{id}, c)$ is a list of points with paths
+We use @prop:hits-coequalizer-universal, and parts 2 and 3 of @prop:uafe-universal along the recursion $\mathrm{Fin}(n+1) \equiv \mathrm{Fin}(n) + \mathbf{1}$. So a map out of $\mathrm{coeq}(\mathrm{id}, c)$ is a list of points with paths
 $$ y_0, \dots, y_{n-1} : Y, \qquad p_k : y_k = y_{k+1} \ (k < n - 1), \qquad p_{n-1} : y_{n-1} = y_0 . $$
 The pair $(y_1, p_0)$ lies in the singleton type of $y_0$, which is contractible by @prop:eqvt-singleton. So we may replace it by $(y_0, \mathrm{refl})$, and $p_1$ becomes a path $y_0 = y_2$. After $n - 1$ such steps only $y_0$ and one loop remain. The composite $\alpha_Y$ sends the data to $(y_0, p_0 \bullet p_1 \bullet \cdots \bullet p_{n-1})$, up to a path. Both $\alpha$ and $\alpha'$ commute with $D(h)$ by part 1 and part 3 of @prop:pths-ap-laws. So the total space is equivalent to $S^1$.
 
-For $n = 4$ the total space is a square: four points, joined in a cycle by $\kappa(0), \dots, \kappa(3)$. If $c$ has two cycles, the type $\mathrm{Fin}(n)$ splits into two parts that $c$ preserves, and the total space is the sum of two circles, one for each cycle. The function `Components` of the program counts these parts.
+For $n = 4$ the total space is a square: four points, joined in a cycle by $\kappa(0), \dots, \kappa(3)$. If $c$ has two cycles, the type $\mathrm{Fin}(n)$ splits into two parts that $c$ preserves. Then the total space is the sum of two circles, one for each cycle. The function `Components` of the program counts these parts.
 :::
 
 ::: solution exr:scir-auto
@@ -138,7 +148,7 @@ The section that matches $1$ has the value $\mathrm{loop}$ at $\mathrm{base}$. A
 :::
 
 ::: solution exr:scir-sphere-maps
-Part 2 of @thm:hits-suspension-loops with $n = 2$ gives $(S^2 \to_\bullet (S^1, \mathrm{base})) \simeq \Omega^2(S^1, \mathrm{base})$. The underlying type of $\Omega^2(S^1, \mathrm{base})$ is $\mathrm{refl}_{\mathrm{base}} = \mathrm{refl}_{\mathrm{base}}$, a path type in the set $\mathrm{base} = \mathrm{base}$. So it is a proposition with the element $\mathrm{refl}$, and it is contractible. A type equivalent to a contractible type is contractible, by part 2 of @thm:ntyp-closure. This computes $\pi_2(S^1, \mathrm{base})$ as trivial, as in part 3 of @cor:scir-circle-groups, and it says more: the type of pointed maps itself is contractible, not only its set of components.
+Part 2 of @thm:hits-suspension-loops with $n = 2$ gives $(S^2 \to_\bullet (S^1, \mathrm{base})) \simeq \Omega^2(S^1, \mathrm{base})$. The underlying type of $\Omega^2(S^1, \mathrm{base})$ is $\mathrm{refl}_{\mathrm{base}} = \mathrm{refl}_{\mathrm{base}}$, a path type in the set $\mathrm{base} = \mathrm{base}$. So it is a proposition with the element $\mathrm{refl}$, and it is contractible. A type equivalent to a contractible type is contractible, by part 2 of @thm:ntyp-closure. This computes $\pi_2(S^1, \mathrm{base})$ as trivial, as in part 3 of @cor:scir-circle-groups. It says more: the type of pointed maps itself is contractible, not only its set of components.
 :::
 
 ::: solution exr:scir-not-retract
@@ -146,17 +156,29 @@ Part 1. If $A$ is contractible, then $S^1$ is a retract of a contractible type, 
 
 Part 2. If $A$ is a set, then $S^1$ is a set by part 1 of @thm:ntyp-closure with $n = 0$. Again $\mathrm{loop} = \mathrm{refl}$, against @prop:hits-loop-nontrivial.
 
-Part 3. Take $s(x) := (x, \mathrm{base})$ and $r := \mathrm{pr}_1$. Then $r \circ s \equiv \mathrm{id}$. This agrees with parts 1 and 2: by them, $S^1 \times S^1$ is neither contractible nor a set, and indeed it has the loop $(\mathrm{loop}, \mathrm{refl})$, which is not $\mathrm{refl}$.
+Part 3. Take $s(x) := (x, \mathrm{base})$ and $r := \mathrm{pr}_1$. Then $r \circ s \equiv \mathrm{id}$. This agrees with parts 1 and 2, by which $S^1 \times S^1$ is neither contractible nor a set. Indeed it has the loop $(\mathrm{loop}, \mathrm{refl})$, which is not $\mathrm{refl}$.
 :::
 
 ::: solution exr:scir-figure-eight
 By hand. Let $G : W_{\mathbf{2}} \to \mathcal{U}_0$ be the family from part 1 of @lem:scir-coeq-rules with $h(\star) := \mathrm{Fin}(3)$, $w(a) := \mathrm{ua}(t_a)$ and $w(b) := \mathrm{ua}(t_b)$. As for $\tau_x$ in @sec:scir-bouquet, transport along $\ell_a$ is $t_a$ and along $\ell_b$ is $t_b$, up to paths. By part 1 of @prop:pths-transport-laws,
-$$ \mathrm{transport}^G(\ell_a \bullet \ell_b, 0) = t_b(t_a(0)) = t_b(1) = 2, \qquad \mathrm{transport}^G(\ell_b \bullet \ell_a, 0) = t_a(t_b(0)) = t_a(0) = 1 . $$
+$$ \begin{aligned} \mathrm{transport}^G(\ell_a \bullet \ell_b, 0) &= t_b(t_a(0)) = t_b(1) = 2, \\ \mathrm{transport}^G(\ell_b \bullet \ell_a, 0) &= t_a(t_b(0)) = t_a(0) = 1 . \end{aligned} $$
 A path $\ell_a \bullet \ell_b = \ell_b \bullet \ell_a$ would give a path between the two transports, by $\mathrm{ap}$ of $q \mapsto \mathrm{transport}^G(q, 0)$, and so a path $2 = 1$ in $\mathrm{Fin}(3)$. The elements $1 \equiv \mathrm{inl}(\mathrm{inr}(\star))$ and $2 \equiv \mathrm{inr}(\star)$ differ by @thm:pths-coproduct. So the two loops differ. The proof uses univalence for $\mathcal{U}_0$ and no decidable equality.
 
 By program. `Transport` acts by permutations from left to right:
 
 ```go file=examples/F11/winding/winding_test.go region=transpositions
+func TestTranspositionsDoNotCommute(t *testing.T) {
+    perms := [][]int{{1, 0, 2}, {0, 2, 1}} // the transpositions (0 1) and (1 2) of Fin 3
+    a, b := Letter{0, false}, Letter{1, false}
+    ab := Transport(perms, []Letter{a, b}, 0)
+    ba := Transport(perms, []Letter{b, a}, 0)
+    if ab != 2 || ba != 1 {
+        t.Fatalf("0 goes to %d along ab and to %d along ba, want 2 and 1", ab, ba)
+    }
+    if Components(perms, 3) != 1 {
+        t.Fatalf("the total space should be connected")
+    }
+}
 ```
 :::
 
@@ -166,6 +188,33 @@ By hand. The first letter is one of the $4$ letters. Each later letter can be an
 By program. `CountReduced` lists the reduced words, and `Reduce` applies the maps $\sigma_x$ of @sec:scir-bouquet in turn:
 
 ```go file=examples/F11/winding/winding_test.go region=reduced
+func TestReduceExample(t *testing.T) {
+    a, b := Letter{0, false}, Letter{1, false}
+    word := []Letter{a, b, b.Partner(), a.Partner(), b} // a b b^-1 a^-1 b
+    got, steps := Reduce(word)
+    if !reflect.DeepEqual(got, []Letter{b}) {
+        t.Fatalf("Reduce = %v, want [b]", got)
+    }
+    lengths := []int{}
+    for _, s := range steps {
+        lengths = append(lengths, len(s))
+    }
+    if !reflect.DeepEqual(lengths, []int{0, 1, 2, 1, 0, 1}) {
+        t.Fatalf("step lengths %v", lengths)
+    }
+}
+
+func TestCountReduced(t *testing.T) {
+    want := []int{1, 4, 12, 36, 108}
+    for n, w := range want {
+        if got := CountReduced(2, n); got != w {
+            t.Fatalf("length %d: %d reduced words, want %d", n, got, w)
+        }
+    }
+    if got := CountReduced(1, 5); got != 2 {
+        t.Fatalf("one loop, length 5: %d, want 2", got)
+    }
+}
 ```
 :::
 
@@ -185,6 +234,23 @@ Part 3. For $n = 1$ we get $\Omega(\Sigma \mathbf{2}, \mathrm{N}) \simeq \mathrm
 Each letter becomes $7$ edges on the unit circle. Each edge turns by $2\pi/7$ around $0$, counterclockwise for $\mathrm{loop}$ and clockwise for $\mathrm{loop}^{-1}$. This angle is less than $\pi$, so the angle that `TurningNumber` takes in $(-\pi, \pi]$ is exactly $\pm 2\pi/7$. So each letter adds $\pm 1$ to the turning number, and the total is the end of the walk of part 4 of @prop:scir-winding. The same idea computes the degree of a polygon loop in @sec:fgrp-circle of Volume G5.
 
 ```go file=examples/F11/winding/winding_test.go region=random
+func TestRandomWordsAgainstAngles(t *testing.T) {
+    r := rand.New(rand.NewPCG(8, 2026))
+    for i := 0; i < 200; i++ {
+        word := make([]int, 1+r.IntN(12))
+        for j := range word {
+            e := 1 + r.IntN(4)
+            if r.IntN(2) == 0 {
+                e = -e
+            }
+            word[j] = e
+        }
+        turn := TurningNumber(Polygon(word, 7))
+        if math.Abs(turn-float64(Wind(word))) > 1e-9 {
+            t.Fatalf("word %v: angle sum %v, winding number %d", word, turn, Wind(word))
+        }
+    }
+}
 ```
 
 The test uses a fixed seed, so it draws the same $200$ words in each run. The words have up to $12$ powers, each of exponent at most $4$ in absolute value.
@@ -199,7 +265,7 @@ Only if. Let $T(X, e)$ be contractible with the center $(x_0, u_0)$. The goal is
 $$ G(\mathrm{succ}(z)) = \mathrm{transport}^P(\mathrm{loop}, G(z)) = e(G(z)) , $$
 where the second path is the computation of $P_{(X, e)}$ along $\mathrm{loop}$, as for $\tau$ in @eq:scir-tau. By @thm:pths-sigma-paths, a path $(\mathbb{Z}, \mathrm{succ}) = (X, e)$ is a path $\mathrm{ua}(G)$ with a path from the transport of $\mathrm{succ}$ to $e$. By @lem:uafe-transport-ua and @prop:pths-transport-functions the transport has the underlying map $G \circ \mathrm{succ} \circ G^{-1}$. The paths above give $G \circ \mathrm{succ} \circ G^{-1} \sim e$. Function extensionality and @thm:uafe-equivalence-property turn this into a path of equivalences.
 
-Why "merely". Let $C$ be the type of pairs $(X, e)$ with a contractible total space, and let $c_0$ be the pair $(\mathbb{Z}, \mathrm{succ})$. Suppose $k$ gives a path $(X, e) = (\mathbb{Z}, \mathrm{succ})$ for each element of $C$. Contractibility is a proposition, so $k$ lifts to paths in $C$, and $C$ is contractible with the center $c_0$. Then its loop type at $c_0$ is contractible. By the same remark it is equivalent to the loop type of $(\mathbb{Z}, \mathrm{succ})$ in $\sum_{Y} (Y \simeq Y)$. But the construction above with $G := \mathrm{succ}$ gives a loop there with the first component $\mathrm{ua}(\mathrm{succ})$. If it were $\mathrm{refl}$, transport along $\mathrm{ua}(\mathrm{succ})$ would be the identity, so $\mathrm{pos}(0) = \mathrm{zero}$. The map $\mathbb{Z} \to \mathbf{2}$ that sends $\mathrm{zero}$ to $0_{\mathbf{2}}$ and all other integers to $1_{\mathbf{2}}$ turns this into $1_{\mathbf{2}} = 0_{\mathbf{2}}$, against @prop:mltt-true-false. So the loop type is not contractible, and no such $k$ exists. The choice of $u$ in the proof is the reason: the pair $(X, e)$ has many paths to $(\mathbb{Z}, \mathrm{succ})$, one for each $u$, and none is better than the others.
+Why "merely". Let $C$ be the type of pairs $(X, e)$ with a contractible total space, and let $c_0$ be the pair $(\mathbb{Z}, \mathrm{succ})$. Suppose $k$ gives a path $(X, e) = (\mathbb{Z}, \mathrm{succ})$ for each element of $C$. Contractibility is a proposition, so $k$ lifts to paths in $C$, and $C$ is contractible with the center $c_0$. Then its loop type at $c_0$ is contractible. By the same remark it is equivalent to the loop type of $(\mathbb{Z}, \mathrm{succ})$ in $\sum_{Y} (Y \simeq Y)$. But the construction above with $G := \mathrm{succ}$ gives a loop there with the first component $\mathrm{ua}(\mathrm{succ})$. If it were $\mathrm{refl}$, transport along $\mathrm{ua}(\mathrm{succ})$ would be the identity, so $\mathrm{pos}(0) = \mathrm{zero}$. The map $\mathbb{Z} \to \mathbf{2}$ that sends $\mathrm{zero}$ to $0_{\mathbf{2}}$ and all other integers to $1_{\mathbf{2}}$ turns this into $1_{\mathbf{2}} = 0_{\mathbf{2}}$, against @prop:mltt-true-false. So the loop type is not contractible, and no such $k$ exists. The choice of $u$ in the proof is the reason. The pair $(X, e)$ has many paths to $(\mathbb{Z}, \mathrm{succ})$, one for each $u$, and none is better than the others.
 :::
 
 ::: solution exr:scir-free-hom

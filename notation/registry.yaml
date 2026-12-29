@@ -22863,3 +22863,15 @@ symbols:
   - latex: '\mathrm{Red}(.)'
     meaning: 'the set of reduced words in the letters a^+ and a^- for a : A'
     volume: F11
+  - latex: 'p^z'
+    meaning: 'the power of a loop p to an integer z'
+    volume: F11
+  - latex: '\mathrm{encode}'
+    meaning: 'the map from base = x to code(x) that transports zero along a path'
+    volume: F11
+  - latex: '\mathrm{decode}'
+    meaning: 'the map from code(x) to base = x that sends z at base to loop^z'
+    volume: F11
+  - latex: '\mathrm{pt}'
+    meaning: 'the point of the bouquet W_A'
+    volume: F11

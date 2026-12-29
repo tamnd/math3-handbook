@@ -37,10 +37,10 @@ Its fiber over $\mathrm{base}$ is $\mathrm{code}(\mathrm{base}) \equiv \mathbb{Z
 Transport along $\mathrm{loop}$ is the successor, up to a path. As in @ex:hits-circle-swap, for $z : \mathbb{Z}$ there are paths
 $$ \begin{aligned} \mathrm{transport}^{\mathrm{code}}(\mathrm{loop}, z) &= \mathrm{transport}^{X \mapsto X}(\mathrm{ap}_{\mathrm{code}}(\mathrm{loop}), z) \\ &= \mathrm{transport}^{X \mapsto X}(\mathrm{ua}(\mathrm{succ}), z) = \mathrm{succ}(z) . \end{aligned} $$
 They come from part 3 of @prop:pths-transport-laws, from $\beta'_{S^1}(\mathbb{Z}, \mathrm{ua}(\mathrm{succ}))$ and from @lem:uafe-transport-ua. Let $\tau(z)$ be their concatenation. For the inverse loop there is a path $\tau'(z)$:
-$$ \mathrm{transport}^{\mathrm{code}}(\mathrm{loop}^{-1}, z) = \mathrm{transport}^{\mathrm{code}}\bigl(\mathrm{loop}^{-1}, \mathrm{transport}^{\mathrm{code}}(\mathrm{loop}, \mathrm{pred}(z))\bigr) = \mathrm{pred}(z) . $$ {#eq:scir-tau}
+$$ \begin{aligned} & \mathrm{transport}^{\mathrm{code}}(\mathrm{loop}^{-1}, z) \\ &\quad = \mathrm{transport}^{\mathrm{code}}\bigl(\mathrm{loop}^{-1}, \mathrm{transport}^{\mathrm{code}}(\mathrm{loop}, \mathrm{pred}(z))\bigr) = \mathrm{pred}(z) . \end{aligned} $$ {#eq:scir-tau}
 The first step applies $\mathrm{transport}^{\mathrm{code}}(\mathrm{loop}^{-1}, -)$ to the path $z = \mathrm{succ}(\mathrm{pred}(z))$ of @prop:mltt-int-successor and to $\tau(\mathrm{pred}(z))^{-1}$. The second step is part 2 of @prop:pths-transport-laws.
 
-The name comes from topology. The map $\mathbb{R} \to S^1$ that wraps the line around the circle is the universal cover of the circle in Volume G5, and its fiber over a point is a copy of $\mathbb{Z}$. Moving once around the circle shifts the fiber by one. In type theory the cover is a family, not a map, and the total space plays the part of $\mathbb{R}$.
+The name comes from topology. In Volume G5 the universal cover of the circle is the map $\mathbb{R} \to S^1$ that wraps the line around the circle. Its fiber over a point is a copy of $\mathbb{Z}$. Moving once around the circle shifts the fiber by one. In type theory the cover is a family, not a map, and the total space plays the part of $\mathbb{R}$.
 
 ::: proposition prop:scir-cover-contractible (The total space is contractible) {lean="none: Lean has no higher inductive types and no univalence, so this family has no counterpart there"}
 The type $\sum_{x : S^1} \mathrm{code}(x)$ is contractible. The proof uses the univalence axiom for $\mathcal{U}_0$ and function extensionality.

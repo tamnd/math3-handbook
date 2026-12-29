@@ -5,7 +5,7 @@ title: Winding numbers
 The map $\mathrm{encode}(\mathrm{base}, -)$ counts how often a loop goes around the circle. This section gives it a name and its rules. With them we compute the winding number of a word in $\mathrm{loop}$ and $\mathrm{loop}^{-1}$ one letter at a time, as on the stair of @sec:scir-opening.
 
 ::: definition def:scir-winding (Winding number) {lean="none: Lean has no higher inductive types; Mathlib has a winding number for loops in the topological circle, used in the Lean exercise"}
-The **winding number of a loop of the circle type** $p : \mathrm{base} = \mathrm{base}$ is
+The **winding number of a loop** $p : \mathrm{base} = \mathrm{base}$ is
 $$ \mathrm{wind}(p) := \mathrm{encode}(\mathrm{base}, p) \equiv \mathrm{transport}^{\mathrm{code}}(p, \mathrm{zero}) : \mathbb{Z} . $$
 :::
 
@@ -48,7 +48,7 @@ Two walks on the floors. The horizontal axis counts the letters of a word, and t
 In this theory each step of the walk is a path, not a judgement. The univalence axiom has no computation rule, so the term $\mathrm{transport}^{\mathrm{code}}(\mathrm{loop}, \mathrm{zero})$ does not reduce to $\mathrm{pos}(0)$. We only have the path $\tau(\mathrm{zero})$. The integers $\mathrm{succ}(\mathrm{zero})$ and $\mathrm{pos}(0)$ themselves agree by a judgement, so the arithmetic of part 4 computes. In cubical type theory the computation rules hold by judgements also for path constructors, and transport along a path of the universe computes [@coquandhubermortberg2018; @vezzosimortbergabel2021]. We state this and do not use it.
 
 ::: pitfall pit:scir-wind-classes (A number for each path, not for each class)
-Classical topology gives a winding number to each homotopy class of loops, and then proves that it is well defined. Here $\mathrm{wind}$ is defined on paths, and no quotient appears. The reason is @cor:scir-circle-groups: the type $\mathrm{base} = \mathrm{base}$ is already a set, so a path and its class carry the same information. For a type whose loop type is not a set, a map from its loops to $\mathbb{Z}$ still factors through the set truncation by @prop:trnc-universal, since $\mathbb{Z}$ is a set.
+Classical topology gives a winding number to each homotopy class of loops, and then proves that it is well defined. Here $\mathrm{wind}$ is defined on paths, and no quotient appears. The reason is @cor:scir-circle-groups: the type $\mathrm{base} = \mathrm{base}$ is already a set, so a path and its class carry the same information. Take a type whose loop type is not a set. A map from its loops to $\mathbb{Z}$ still factors through the set truncation by @prop:trnc-universal, since $\mathbb{Z}$ is a set.
 :::
 
 The program in `examples/F11/winding` follows part 4. It reads a word as a list of exponents and walks the floors. For a word in two letters it also computes reduced words and the action of a family of permutations, which @sec:scir-bouquet uses. @exr:scir-random-words compares its winding numbers with the total turning of a path drawn in the plane.

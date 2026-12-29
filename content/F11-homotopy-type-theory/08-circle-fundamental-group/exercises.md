@@ -72,7 +72,7 @@ Let $A : \mathcal{U}_i$ be any type.
 :::
 
 ::: exercise exr:scir-random-words {level=2 compute=true}
-A word in $\mathrm{loop}$ and $\mathrm{loop}^{-1}$ can be drawn in the plane: each letter goes once around the unit circle, counterclockwise or clockwise, in $7$ straight steps. Write a program that draws $200$ random words this way. For each word compare the total turning angle around $0$, divided by $2\pi$, with the winding number of part 4 of @prop:scir-winding. Explain why they agree.
+We can draw a word in $\mathrm{loop}$ and $\mathrm{loop}^{-1}$ in the plane. Each letter goes once around the unit circle, counterclockwise or clockwise, in $7$ straight steps. Write a program that draws $200$ random words this way. For each word compare the total turning angle around $0$, divided by $2\pi$, with the winding number of part 4 of @prop:scir-winding. Explain why they agree.
 :::
 
 ::: exercise exr:scir-total-contractible {level=3}
@@ -86,7 +86,7 @@ for all loops $p, q$ at $\mathrm{pt}$. Conclude that $\pi_1(W_A, \mathrm{pt})$ i
 :::
 
 ::: exercise exr:scir-lean {level=2 lean=true}
-Mathlib has the topological circle `AddCircle 1`, a loop `AddCircle.zsmulLoop` that goes $n$ times around it, and a winding number `AddCircle.windingNumber` on its fundamental group. Prove that the loop that goes three times backward has the winding number $-3$, and that the winding number turns a product of classes into a sum. Compare with @prop:scir-winding.
+Mathlib has the topological circle `AddCircle 1`, a loop `AddCircle.zsmulLoop` that goes $n$ times around it, and a winding number `AddCircle.windingNumber` on its fundamental group. Prove that the loop that goes three times backward has the winding number $-3$. Then prove that the winding number turns a product of classes into a sum. Compare with @prop:scir-winding.
 
 ```lean
 import Mathlib.Topology.Covering.FundamentalGroupCircle
@@ -106,7 +106,7 @@ example (γ δ : FundamentalGroup (AddCircle (1 : ℝ)) ((0 : ℝ) : AddCircle (
 
 ## Talk about it
 
-- Tell a friend how the spiral stair of @fig:scir-spiral counts the turns of a walk around a pillar, and why the stair has no top floor and no bottom floor.
+- Tell a friend how the spiral stair of @fig:scir-spiral counts the turns of a walk around a pillar. Say why the stair has no top floor and no bottom floor.
 - The topological proof of @thm:fgrp-circle cuts a square into small squares, and the proof of @thm:scir-loops has no such step. Discuss where the work of the topological proof went.
 - *Teach it.* Explain @thm:scir-bouquet with @fig:scir-tree. Let your listener give a word in $a$ and $b$, and walk it on the tree together.
 - Project: extend the program in `examples/F11/winding` to a bouquet of $k$ circles with a family of permutations of $\mathrm{Fin}(m)$. Count the components of the total space, and list the words of length at most $4$ whose transport is the identity.

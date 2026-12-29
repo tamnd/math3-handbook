@@ -2,7 +2,7 @@
 title: "The fundamental group of the circle"
 ---
 
-The circle type has one point and one loop. This chapter proves that its loops are the integers: each loop goes some number of times around, and two loops with the same number are equal. The proof builds a family of types over the circle whose fiber is $\mathbb{Z}$, and lets the loop act on the fiber by the successor. A path then lifts to a walk on the integers, and the end of the walk is the winding number of the path. From this we get the homotopy groups of the circle, the maps of the circle to itself, and the loops of a bouquet of circles. @fig:scir-spiral shows the family as a spiral over the circle.
+The circle type has one point and one loop. This chapter proves that its loops are the integers. Each loop goes some number of times around, and two loops with the same number are equal. The proof builds a family of types over the circle whose fiber is $\mathbb{Z}$, and lets the loop act on the fiber by the successor. A path then lifts to a walk on the integers, and the end of the walk is the winding number of the path. From this we get the homotopy groups of the circle, the maps of the circle to itself, and the loops of a bouquet of circles. @fig:scir-spiral shows the family as a spiral over the circle.
 
 ::: figure fig:scir-spiral {fig=f11-scir-spiral width=0.9}
 The universal cover of the circle, drawn as a spiral. Over the point $\mathrm{base}$ the fiber is the column of integers. One trip around the circle moves a point of the fiber one floor up. A loop lifts to a path in the spiral, and the floor where the lift ends is the winding number of the loop.

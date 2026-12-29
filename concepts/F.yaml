@@ -9897,10 +9897,10 @@
   prerequisites: [circle-type, flattening-lemma, univalence-axiom, universal-cover]
 - id: winding-number-of-loop
   term:
-    en: winding number of a loop of the circle type
-    vi: số vòng quấn của một vòng trong kiểu đường tròn
+    en: winding number of a loop
+    vi: số vòng quấn của một vòng
   forms:
-    en: [winding numbers of loops of the circle type]
+    en: [winding numbers of loops]
     vi: []
   home: F11/08-circle-fundamental-group/05-scir-winding
   prerequisites: [circle-type, universal-cover-of-circle, encode-decode-method, winding-number]
