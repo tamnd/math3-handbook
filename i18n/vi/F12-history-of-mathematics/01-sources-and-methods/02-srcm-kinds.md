@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một phát biểu về quá khứ chỉ tốt bằng bằng chứng nằm dưới nó. Các nhà sử học phân loại bằng chứng đó theo khoảng cách của nó tới các sự kiện.
+Một phát biểu về quá khứ chỉ đáng tin ngang với bằng chứng nằm dưới nó. Các nhà sử học phân loại bằng chứng đó theo khoảng cách của nó tới các sự kiện.
 
 ::: definition def:srcm-primary-source (Nguồn sơ cấp) {lean="none: a term of historical method, not a mathematical object"}
-Một **nguồn sơ cấp** cho một phát biểu về quá khứ là một hiện vật hoặc một văn bản được làm ra vào thời điểm đó và bởi những người mà phát biểu nói tới. Bản sao cổ nhất còn lại của một văn bản như thế cũng là một nguồn sơ cấp. Một *nguồn thứ cấp* là một công trình nghiên cứu về sau dựa trên các nguồn sơ cấp. Một *nguồn tam cấp*, chẳng hạn một bộ bách khoa toàn thư hay một cuốn lịch sử tổng quát, tóm tắt các nguồn thứ cấp.
+Một **nguồn sơ cấp** cho một phát biểu về quá khứ là một hiện vật hoặc một văn bản được làm ra vào chính thời kỳ và bởi chính những người mà phát biểu nói tới. Bản sao cổ nhất còn lại của một văn bản như thế cũng là một nguồn sơ cấp. Một *nguồn thứ cấp* là một công trình nghiên cứu về sau dựa trên các nguồn sơ cấp. Một *nguồn tam cấp*, chẳng hạn một bộ bách khoa toàn thư hay một cuốn lịch sử tổng quát, tóm tắt các nguồn thứ cấp.
 :::
 
 Plimpton 322 là một nguồn sơ cấp cho toán học thời Babylon cổ. Bài báo năm 2001 của Robson là một nguồn thứ cấp về nó. Một cuốn lịch sử tổng quát nhắc lại các kết luận của bà là một nguồn tam cấp, và cuốn sách này chỉ dùng nó để tìm các nguồn đứng sau nó.

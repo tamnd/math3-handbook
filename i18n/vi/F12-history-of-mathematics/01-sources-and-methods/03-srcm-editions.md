@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Các ấn bản phê bình
 
 ::: definition def:srcm-critical-edition (Ấn bản phê bình) {lean="none: a term of textual scholarship, not a mathematical object"}
-Một **ấn bản phê bình** (critical edition) của một văn bản là một văn bản in mà một người biên tập dựng lên từ các bản sao còn lại. Người biên tập so sánh các bản sao, quyết định ở mỗi chỗ cách đọc nào là cổ nhất, và in cách đọc đó. Các cách đọc khác được đưa vào một danh sách, *phần khảo dị* (apparatus), thường ở cuối trang, để người đọc có thể kiểm tra mỗi quyết định.
+Một **ấn bản phê bình** (critical edition) của một văn bản là một văn bản in mà một người biên tập dựng lên từ các bản sao còn lại. Người biên tập so sánh các bản sao, quyết định ở mỗi chỗ cách đọc nào là cổ nhất, và in cách đọc đó. Các cách đọc khác được đưa vào một danh sách, *phần khảo dị*, thường ở cuối trang, để người đọc có thể kiểm tra mỗi quyết định.
 :::
 
 Ấn bản chuẩn của bộ Elements là ấn bản của Johan Ludvig Heiberg, xuất bản từ năm 1883 tới năm 1888 [@heath1908, vol. I, p. vii]. Nó dựa trên P và các bản chép tay Theon của @sec:srcm-kinds. Vì P đến từ một văn bản cổ hơn ấn bản của Theon, Heiberg có thể thấy nhiều thay đổi của Theon bằng cách so sánh P với các bản khác. Trước khi P được tìm thấy, những người biên tập chỉ có văn bản Theon và phải đoán Theon đã thay đổi nó ở đâu. Thomas Heath đã dịch văn bản của Heiberg sang tiếng Anh, cùng với lời kể của Heiberg về các bản chép tay [@heath1908, vol. I, p. 46]. Một ấn bản là một giả thuyết về một văn bản đã mất, và một ấn bản tốt cho thấy bằng chứng của nó.
@@ -38,7 +38,7 @@ Tấm đất sét thời Babylon cổ BM 13901 chứa một loạt bài toán. H
 
 > Bề mặt và sự đối mặt của tôi, tôi đã chất đống: 45′ là nó. 1, phần nhô, bạn đặt. Phần nửa của 1 bạn bẻ, 30′ và 30′ bạn cho giữ. 15′ vào 45′ bạn nối: theo 1, 1 là bằng. 30′ mà bạn đã cho giữ, từ bên trong của 1 bạn xé ra: 30′ sự đối mặt.
 
-Ở đây 45′ nghĩa là $45/60 = 3/4$, còn 30′ và 15′ nghĩa là $1/2$ và $1/4$. Høyrup đọc “sự đối mặt” là hình vuông được tham số hóa bởi cạnh của nó, và “bề mặt” là diện tích của hình vuông đó [@hoyrup2017, p. 39]. Bảng dưới đây đặt mỗi bước bên cạnh bản dịch thoát ý của nó sang đại số hiện đại, với $x$ là cạnh.
+Ở đây 45′ nghĩa là $45/60 = 3/4$, còn 30′ và 15′ nghĩa là $1/2$ và $1/4$. Høyrup đọc “sự đối mặt” là cấu hình hình vuông được tham số hóa bởi cạnh của nó, và “bề mặt” là diện tích của hình vuông đó [@hoyrup2017, p. 39]. Bảng dưới đây đặt mỗi bước bên cạnh bản dịch thoát ý của nó sang đại số hiện đại, với $x$ là cạnh.
 
 | Bước | Bản dịch sát cấu trúc | Đại số hiện đại |
 | --- | --- | --- |

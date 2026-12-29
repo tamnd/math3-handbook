@@ -44,7 +44,7 @@ Heath không tìm thấy bằng chứng đáng tin nào rằng Pythagoras đã k
 1. Plutarch (sinh khoảng năm 46 sau Công nguyên), Athenaeus (khoảng năm 200 sau Công nguyên) và Diogenes Laertius (năm 200 sau Công nguyên hoặc muộn hơn) trích các câu thơ của một Apollodorus nào đó. Các câu thơ kể về một lễ tế vì một khám phá nổi tiếng, nhưng không nói đó là định lý nào.
 2. Ngoài ra không ai biết gì về Apollodorus, và Heath cho rằng ông có thể sớm hơn Cicero. Cicero kể câu chuyện mà không có định lý, và ông không tin vào lễ tế, vì nghi lễ của phái Pythagoras cấm các lễ tế có đổ máu.
 3. Vitruvius, vào thế kỷ 1 trước Công nguyên, gắn lễ tế với tam giác có các cạnh 3, 4 và 5.
-4. Plutarch ngờ rằng khám phá đó là định lý về bình phương của cạnh huyền hay là một bài toán về diện tích. Athenaeus và Porphyry (từ năm 233 tới năm 304 sau Công nguyên) gắn lễ tế với định lý về cạnh huyền.
+4. Plutarch không chắc khám phá đó là định lý về bình phương của cạnh huyền hay là một bài toán về diện tích. Athenaeus và Porphyry (từ năm 233 tới năm 304 sau Công nguyên) gắn lễ tế với định lý về cạnh huyền.
 
 Chúng tôi chưa mở Cicero, Plutarch, Athenaeus, Diogenes Laertius hay Porphyry; ở đây chúng tôi biết họ qua Heath. Chúng tôi đã mở Vitruvius. Sau tam giác 3, 4, 5, bản dịch của Morgan nói [@morgan1914, p. 253]:
 
@@ -62,7 +62,7 @@ Niên đại của Vitruvius không chắc chắn. Lời tựa của người bi
 
 ## Đêm trước cuộc đấu súng
 
-Câu chuyện thứ tư thuộc một loại khác, vì các nguồn của nó là cùng thời. Galois mất sau một cuộc đấu súng vào tháng 5 năm 1832, khi chưa tròn hai mươi tuổi [@galois1846, p. 381]. Ngày 29 tháng 5 năm 1832, ông viết một bức thư dài cho người bạn Auguste Chevalier. Bức thư được in vào tháng 9 năm 1832. Năm 1846, Liouville viết rằng vào đêm trước khi mất, Galois đã vội vã phác ra một bản tóm tắt các ý tưởng lớn của mình (p. 383). Đọc vội, những câu này gợi ý rằng Galois đã tìm ra lý thuyết của mình trong đêm đó. Các tài liệu nói khác.
+Câu chuyện thứ tư thuộc một loại khác, vì các nguồn của nó là cùng thời. Galois mất sau một cuộc đấu súng vào tháng 5 năm 1832, khi vừa tròn hai mươi tuổi [@galois1846, p. 381]. Ngày 29 tháng 5 năm 1832, ông viết một bức thư dài cho người bạn Auguste Chevalier. Bức thư được in vào tháng 9 năm 1832. Năm 1846, Liouville viết rằng vào đêm trước khi mất, Galois đã vội vã phác ra một bản tóm tắt các ý tưởng lớn của mình (p. 383). Đọc vội, những câu này gợi ý rằng Galois đã tìm ra lý thuyết của mình trong đêm đó. Các tài liệu nói khác.
 
 1. Bức thư nói (p. 415): “tout ce que j'ai écrit là est depuis bientôt un an dans ma tête”. Dịch ra tiếng Việt: tất cả những gì tôi viết ở đây đã ở trong đầu tôi gần một năm.
 2. Bản luận văn về các điều kiện để giải phương trình bằng căn thức mang ngày 16 tháng 1 năm 1831 (p. 417), mười sáu tháng trước cuộc đấu súng.

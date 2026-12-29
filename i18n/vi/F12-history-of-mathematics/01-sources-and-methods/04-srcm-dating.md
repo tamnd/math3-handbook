@@ -10,7 +10,7 @@ Một nguồn không có niên đại cho bạn biết ai đó đã biết đi�
 
 ## Văn bản, nơi chốn và hình thức
 
-**Văn bản.** Một số nguồn tự ghi niên đại của mình. Một ghi chú của người chép ở cuối, một *lời ghi cuối sách* (colophon), có thể cho một cái tên và một năm. Bản chép tay B của bộ Elements có một ghi chú như vậy ở tờ cuối cùng. Một người tên là Stephen, viên thư lại, đã viết nó vào năm 6397 của thế giới, tức là năm 888 Công nguyên [@heath1908, vol. I, pp. 47-48].
+**Văn bản.** Một số nguồn tự ghi niên đại của mình. Một ghi chú của người chép ở cuối, một *lời ghi cuối sách*, có thể cho một cái tên và một năm. Bản chép tay B của bộ Elements có một ghi chú như vậy ở tờ cuối cùng. Một giáo sĩ tên là Stephen đã viết nó vào năm 6397 tính từ khi tạo dựng thế giới, tức là năm 888 sau Công nguyên [@heath1908, vol. I, pp. 47-48].
 
 **Nơi chốn.** Một tấm đất sét mà một cuộc khai quật tìm thấy trong một tầng có niên đại của một di chỉ nhận niên đại từ tầng đó. Nhiều tấm đất sét không có ghi chép như vậy. Plimpton 322 đã bị đào lên trái phép vào những năm 1920, và George Plimpton đã mua nó trên thị trường [@robson2001, pp. 171-172]. Nơi chốn của nó, thành phố cổ Larsa, đến từ bảng giá của một người buôn và từ hình thức chữ viết của nó (p. 172).
 
@@ -77,11 +77,11 @@ Một phòng thí nghiệm đưa mỗi tuổi kèm độ lệch chuẩn của n�
 Cho $t_1, \dots, t_k$ là các phép đo độc lập của một đại lượng $\theta$, với $E(t_i) = \theta$ và các độ lệch chuẩn $\sigma_1, \dots, \sigma_k$. Một *trung bình tuyến tính* là một tổng $\sum c_i t_i$ với $\sum c_i = 1$. Theo @thm:rvr-linearity và @prop:rvr-linear, trung bình của nó là $\sum c_i \theta = \theta$, với mọi cách chọn các $c_i$ như thế. Vì vậy ta so sánh các trung bình tuyến tính qua phương sai của chúng.
 
 ::: definition def:srcm-weighted-mean (Trung bình có trọng số nghịch đảo phương sai) {lean="none: a definition of statistics used for one worked example"}
-Cho $t_1, \dots, t_k$ có các độ lệch chuẩn $\sigma_1, \dots, \sigma_k$. Các *trọng số* của chúng là $w_i = 1/\sigma_i^2$, và $W = \sum w_i$. **Trung bình có trọng số nghịch đảo phương sai** (inverse-variance weighted mean) là $\bar{t} = \frac{1}{W} \sum_{i=1}^{k} w_i t_i$, và *thống kê phù hợp* là
+Cho $t_1, \dots, t_k$ có các độ lệch chuẩn $\sigma_1, \dots, \sigma_k$. Các *trọng số* của chúng là $w_i = 1/\sigma_i^2$, và $W = \sum w_i$. **Trung bình có trọng số nghịch đảo phương sai** (inverse-variance weighted mean) là $\bar{t} = \frac{1}{W} \sum_{i=1}^{k} w_i t_i$, và *thống kê về sự phù hợp* là
 $$ T = \sum_{i=1}^{k} w_i (t_i - \bar{t})^2 . $$ {#eq:srcm-test}
 :::
 
-Một niên đại chính xác có trọng số lớn. Hai niên đại có sai số 20 và 40 năm có các trọng số theo tỉ số $4 : 1$, nên trung bình nằm gần niên đại chính xác hơn gấp bốn lần, như @fig:srcm-weights cho thấy.
+Một niên đại chính xác có trọng số lớn. Hai niên đại có sai số 20 và 40 năm có các trọng số theo tỉ số $4 : 1$, nên khoảng cách từ trung bình tới niên đại chính xác hơn chỉ bằng một phần tư khoảng cách tới niên đại kia, như @fig:srcm-weights cho thấy.
 
 ::: figure fig:srcm-weights {fig=f12-srcm-weights width=0.8}
 Hai niên đại của một hiện vật, $1000 \pm 20$ và $1100 \pm 40$. Các thanh phía trên trục có chiều cao $w_i = 1/\sigma_i^2$. Phía dưới trục là các khoảng một độ lệch chuẩn, trung bình có trọng số $1020 \pm 17.9$, và trung bình thông thường 1050 dưới dạng một dấu rỗng.
@@ -140,7 +140,7 @@ Bản chép tay Bakhshali là một văn bản toán học trên vỏ cây bạc
 | 33 | $1108 \pm 26$ |
 | 55 | $1137 \pm 23$ |
 
-Phòng thí nghiệm định niên đại các tờ 16, 17 và 33 lần đầu năm 2017, và các tờ khác cùng một mẫu thứ hai của tờ 16 năm 2018 [@chivall2024, p. 3]. Báo cáo bỏ ra mẫu thứ nhất của tờ 16, vì mẫu thứ hai cho thấy nó không chính xác, và tờ 17, một giá trị ngoại lai. Cuốn sách này chỉ dùng năm tuổi của báo cáo.
+Phòng thí nghiệm định niên đại các tờ 16, 17 và 33 lần đầu năm 2017, và các tờ khác cùng một mẫu thứ hai của tờ 16 năm 2018 [@chivall2024, p. 3]. Báo cáo loại bỏ mẫu thứ nhất của tờ 16, vì mẫu thứ hai cho thấy nó không chính xác, và tờ 17, một giá trị ngoại lai. Cuốn sách này chỉ dùng năm tuổi của báo cáo.
 
 ::: example ex:srcm-bakhshali-five (Năm tờ)
 Các trọng số là $1/23^2$ với các tờ 15, 16 và 55, $1/24^2$ với tờ 23 và $1/26^2$ với tờ 33. Chương trình của chúng tôi cho $\bar{t} = 1106.7$, $1/\sqrt{W} = 10.6$ và $T = 11.45$. Với $k = 5$ có bốn bậc tự do, và $11.45 > 9.49$. Năm tuổi không qua được phép kiểm định: ở mức ý nghĩa 5 phần trăm chúng không có chung một giá trị. Các thương $(t_i - \bar{t})/\sigma_i$ cho thấy vấn đề nằm ở đâu. Chúng là $1.66$, $-2.60$, $-0.45$, $0.05$ và $1.32$, và tờ 16 ở xa nhất. @fig:srcm-bakhshali cho thấy năm tuổi cùng hai trung bình.
@@ -162,7 +162,7 @@ Một phép kiểm định không qua được không nói tờ nào sai, hay c�
 
 Một tuổi cacbon phóng xạ không phải là một năm dương lịch. Quy ước giả định một mức cacbon phóng xạ không đổi trong không khí, nhưng mức đó đã không phải là hằng số. Vì vậy một phòng thí nghiệm chuyển mỗi tuổi thành năm dương lịch bằng một *đường cong hiệu chuẩn* [@reimer2020, p. 726]. Một niên đại đã hiệu chuẩn là một khoảng năm, thường với xác suất 95.4 phần trăm [@chivall2024, p. 2]. Báo cáo về Bakhshali dùng đường cong IntCal20 (p. 3), được làm cho bắc bán cầu [@reimer2020, p. 727]. Đường cong là một bảng dài các điểm có sai số [@bronkramsey2025]. Cuốn sách này lấy các khoảng đã hiệu chuẩn từ các báo cáo.
 
-Với bốn tờ, báo cáo đưa ra khoảng đã hiệu chuẩn từ năm 889 tới năm 979 Công nguyên, với xác suất 95.4 phần trăm [@chivall2024, p. 7]. Ngay cả khoảng này cũng định niên đại vỏ cây, không phải chữ viết. Một người chép không thể viết trên vỏ cây chưa tồn tại. Vì vậy niên đại của vỏ cây là một *terminus post quem*, một niên đại mà sau đó chữ viết mới được viết (p. 7). Sau bao lâu là một câu hỏi mà cacbon phóng xạ không thể trả lời.
+Với bốn tờ, báo cáo đưa ra khoảng đã hiệu chuẩn từ năm 889 tới năm 979 sau Công nguyên, với xác suất 95.4 phần trăm [@chivall2024, p. 7]. Ngay cả khoảng này cũng định niên đại vỏ cây, không phải chữ viết. Một người chép không thể viết trên vỏ cây chưa tồn tại. Vì vậy niên đại của vỏ cây là một *terminus post quem*, một niên đại mà sau đó chữ viết mới được viết (p. 7). Sau bao lâu là một câu hỏi mà cacbon phóng xạ không thể trả lời.
 
 ::: check chk:srcm-dating
 

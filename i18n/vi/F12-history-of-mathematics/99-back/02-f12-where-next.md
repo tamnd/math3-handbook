@@ -34,7 +34,7 @@ Các Mục 3.9 và 12.9 đã phát biểu định lý Lindemann rằng $\pi$ là
 
 ## F3 Lý thuyết tập hợp
 
-Chương 12 đã đọc các bài báo của Cantor về vô hạn và bài toán thứ nhất của Hilbert, giả thuyết continuum. Bộ sách có một cuốn về lý thuyết tập hợp (F3), cho hệ tiên đề Zermelo-Fraenkel, các số thứ tự, các lực lượng và tiên đề chọn. Nó phát biểu các kết quả của Gödel và Cohen: nếu hệ tiên đề phi mâu thuẫn, thì nó không chứng minh được giả thuyết continuum cũng không chứng minh được phủ định của giả thuyết đó. Các Mục 12.6 đến 12.9 dẫn tới nó.
+Chương 12 đã đọc các bài báo của Cantor về vô hạn và bài toán thứ nhất của Hilbert, giả thuyết continuum. Bộ sách có một cuốn về lý thuyết tập hợp (F3), cho hệ tiên đề Zermelo-Fraenkel, các số thứ tự, các bản số và tiên đề chọn. Nó phát biểu các kết quả của Gödel và Cohen: nếu hệ tiên đề phi mâu thuẫn, thì nó không chứng minh được giả thuyết continuum cũng không chứng minh được phủ định của giả thuyết đó. Các Mục 12.6 đến 12.9 dẫn tới nó.
 
 ## Sách của các nhà sử học
 

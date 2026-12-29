@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mục này phát biểu các quy tắc đứng sau các trích dẫn của chương này, để bạn có thể kiểm tra từng trích dẫn. Một trích dẫn nêu tên một công trình trong thư mục và trang mà chúng tôi đã đọc. Một số trang đứng riêng trong ngoặc đơn, như (p. 383), chỉ tới công trình được dẫn gần nhất trong cùng đoạn văn.
+Mục này phát biểu các quy tắc đứng sau các trích dẫn của chương này, để bạn có thể kiểm tra từng trích dẫn. Một trích dẫn nêu tên một công trình trong thư mục và trang mà chúng tôi đã đọc. Một chỉ dẫn trang đứng riêng trong ngoặc đơn, như (p. 383), chỉ tới công trình được dẫn gần nhất trong cùng đoạn văn.
 
 ## Bảy quy tắc
 
@@ -14,7 +14,7 @@ Mục này phát biểu các quy tắc đứng sau các trích dẫn của chư�
 2. **Chưa mở.** Một nguồn mà chúng tôi chưa mở chỉ xuất hiện qua một nguồn đã mở có thuật lại nó, và bài viết nói rõ điều đó. Bài báo năm 1978 của Ward và Wilson tới @sec:srcm-dating qua sách hướng dẫn của OxCal, và bài báo năm 1975 của Unguru tới @sec:srcm-restatement qua Høyrup.
 3. **Đoạn trích.** Chúng tôi trích chính xác các đoạn ngắn, có ghi trang, từ các bản dịch thuộc phạm vi công cộng và từ các công trình có giấy phép mở. Trước khi trích từ một bản quét, chúng tôi so sánh văn bản do máy đọc với hình ảnh của trang. Chúng tôi đã kiểm tra các đoạn trích của Heath, Vitruvius, Taylor, Galois và Cardano theo cách này.
 4. **Bản quyền.** Một công trình còn bản quyền được kể lại bằng lời của chúng tôi, có ghi trang, và nhiều nhất là một cụm từ ngắn của nó được trích. Vì lý do này, các lời bình của Robson trong @sec:srcm-recompute được viết bằng lời của chúng tôi.
-5. **Trang web.** Một trang web thay đổi, nên chúng tôi ghi niên đại của trang và ngày chúng tôi mở nó. Trang của sách hướng dẫn OxCal mà chúng tôi dẫn không ghi niên đại riêng. Vì vậy chúng tôi ghi ngày phát hành của OxCal 4.4 mà chương trình web hiển thị, tháng 12 năm 2025, và chúng tôi đã mở trang đó ngày 29 tháng 12 năm 2026 [@bronkramsey2025].
+5. **Trang web.** Một trang web thay đổi, nên chúng tôi ghi ngày của trang và ngày chúng tôi mở nó. Trang của sách hướng dẫn OxCal mà chúng tôi dẫn không ghi ngày riêng. Vì vậy chúng tôi ghi ngày phát hành của OxCal 4.4 mà chương trình web hiển thị, tháng 12 năm 2025, và chúng tôi đã mở trang đó ngày 29 tháng 12 năm 2026 [@bronkramsey2025].
 6. **Bản tiền ấn phẩm.** Một bài báo mà chưa tạp chí nào bình duyệt được đánh dấu “bản tiền ấn phẩm, chưa được bình duyệt” ở mỗi lần dùng.
 7. **Nguồn tam cấp.** Một bộ bách khoa toàn thư hay một cuốn lịch sử tổng quát chỉ dẫn chúng tôi tới một nguồn sơ cấp hoặc một bài báo đã được bình duyệt, và chúng tôi dẫn nguồn đó.
 

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cuốn sách này theo một bài toán suốt chiều dài của nó: giải một phương trình đa thức. Mỗi bước của mạch này được đọc trong một nguồn sơ cấp, được phát biểu lại, và được chứng minh. @fig:srcm-milestone cho thấy sáu bước theo thứ tự của chúng, cùng các mục mà cuốn sách này đọc chúng.
+Cuốn sách này theo một bài toán suốt chiều dài của nó: giải một phương trình đa thức. Mỗi bước của mạch này được đọc trong một nguồn sơ cấp, được phát biểu lại, và được chứng minh. @fig:srcm-milestone cho thấy sáu bước theo thứ tự của chúng, cùng các mục nơi cuốn sách này đọc chúng.
 
 ::: figure fig:srcm-milestone {fig=f12-srcm-milestone width=0.95}
 Sáu bước của cột mốc của cuốn sách này, việc giải các phương trình đa thức. Mỗi khung cho bước, chủ đề của nó và các mục chính của nó. Các khung theo thứ tự thời gian, nhưng không theo một thang năm.

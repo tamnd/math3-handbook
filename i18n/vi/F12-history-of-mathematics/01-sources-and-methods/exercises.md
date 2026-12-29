@@ -13,7 +13,7 @@ Một mẫu vật giữ lại 75 phần trăm hoạt độ hiện đại, nên $
 :::
 
 ::: exercise exr:srcm-mean-life {level=1}
-Chứng minh rằng $\tau = 5568/\ln 2$ bằng 8033 khi làm tròn tới năm gần nhất. Sau đó chứng minh rằng sau $\tau$ năm phần còn lại là $1/e$, và rằng @eq:srcm-age cho tuổi 5568 với $F = 1/2$.
+Chỉ ra rằng $\tau = 5568/\ln 2$ bằng 8033 khi làm tròn tới năm gần nhất. Sau đó chỉ ra rằng sau $\tau$ năm phần còn lại là $1/e$, và rằng @eq:srcm-age cho tuổi 5568 với $F = 1/2$.
 :::
 
 ::: exercise exr:srcm-two-dates {level=1}
@@ -33,7 +33,7 @@ Chứng minh rằng với hai niên đại $T = (t_1 - t_2)^2/(\sigma_1^2 + \sig
 :::
 
 ::: exercise exr:srcm-cauchy-schwarz {level=2}
-Chứng minh phần 1 của @prop:srcm-weighted-mean theo một cách thứ hai. Áp dụng @thm:cauchy-schwarz cho các vectơ $(c_1 \sigma_1, \dots, c_k \sigma_k)$ và $(1/\sigma_1, \dots, 1/\sigma_k)$ của $\mathbb{R}^k$, và chứng minh rằng $\sum c_i^2 \sigma_i^2 \ge 1/W$ khi $\sum c_i = 1$. Tìm khi nào dấu bằng xảy ra.
+Chứng minh phần 1 của @prop:srcm-weighted-mean theo một cách thứ hai. Áp dụng @thm:cauchy-schwarz cho các vectơ $(c_1 \sigma_1, \dots, c_k \sigma_k)$ và $(1/\sigma_1, \dots, 1/\sigma_k)$ của $\mathbb{R}^k$, và chỉ ra rằng $\sum c_i^2 \sigma_i^2 \ge 1/W$ khi $\sum c_i = 1$. Tìm khi nào dấu bằng xảy ra.
 :::
 
 ::: exercise exr:srcm-two-forms {level=2}
@@ -61,7 +61,7 @@ Trong @ex:srcm-age-087 phòng thí nghiệm đo được $F = 0.87$. Tìm độ 
 Hàng 9 của Plimpton 322 có 9 01 ở cột II và 12 49 ở cột III. Trong Bảng 6 của Robson, số của nó là $x = 2;05$ [@robson2001, p. 186].
 
 1. Viết 9 01, 8 01 và 12 49 trong cơ số 10.
-2. Chứng minh rằng $12\,49^2 - 8\,01^2$ là bình phương của $10\,00$, và $12\,49^2 - 9\,01^2$ không phải là một số chính phương.
+2. Chỉ ra rằng $12\,49^2 - 8\,01^2$ là bình phương của $10\,00$, và $12\,49^2 - 9\,01^2$ không phải là một số chính phương.
 3. Viết $x$ dưới dạng một phân số tối giản $p/q$ và tính bộ ba $(p^2 - q^2, \, 2pq, \, p^2 + q^2)$.
 4. Quy tắc ủng hộ cách đọc nào trong hai cách đọc của cột II?
 :::

@@ -14,7 +14,7 @@ reviewed_by: ""
 | al-Khwarizmi, cuốn sách về al-jabr và al-muqabala, Baghdad, thế kỷ 9 | $x^2 + 10x = 39$ | $3$ |
 | Cardano, Ars Magna, Nuremberg, 1545, chương 11 | $x^3 + 6x = 20$ | $\sqrt[3]{\sqrt{108} + 10} - \sqrt[3]{\sqrt{108} - 10}$ |
 
-Hãy kiểm tra ba đáp số. Hai đáp số đầu chỉ mất một phút. Đáp số thứ ba trông như một số vô tỉ, nhưng máy tính cho $2.0000000000$, và Chương 7 cho thấy vì sao nó đúng bằng 2. Không nguồn nào trong ba nguồn viết ra một phương trình. Tấm đất sét bảo người học làm gì với các con số, từng bước một. Al-Khwarizmi viết bằng lời và chứng minh quy tắc của mình bằng một hình vẽ. Cardano viết bằng lời tiếng Latinh và đưa mỗi quy tắc kèm một trường hợp giải sẵn. Cột hiện đại là bản dịch của chúng tôi, và một bản dịch luôn mất đi một điều gì đó. Cuốn sách này đọc mỗi nguồn trong một ấn bản mà bạn có thể mở ra, rồi nói dạng hiện đại giữ lại gì và mất đi gì.
+Hãy kiểm tra ba đáp số. Hai đáp số đầu chỉ mất một phút. Đáp số thứ ba trông như một số vô tỉ, nhưng máy tính cho $2.0000000000$, và Chương 7 cho thấy vì sao nó đúng bằng 2. Không nguồn nào trong ba nguồn viết ra một phương trình. Tấm đất sét bảo người học làm gì với các con số, từng bước một. Al-Khwarizmi viết bằng lời và chứng minh quy tắc của mình bằng một hình vẽ. Cardano viết bằng lời tiếng Latinh và đưa mỗi quy tắc kèm một trường hợp giải sẵn. Cột hiện đại là bản dịch của chúng tôi, và một bản dịch mất đi một điều gì đó. Cuốn sách này đọc mỗi nguồn trong một ấn bản mà bạn có thể mở ra, rồi nói dạng hiện đại giữ lại gì và mất đi gì.
 
 Ba hàng này là ba trong sáu bước của cột mốc của cuốn sách: việc giải các phương trình đa thức qua bốn nghìn năm. Mạch này bắt đầu trên các tấm đất sét thời Babylon cổ, đi qua al-Khwarizmi, Khayyam và Cardano, và kết thúc với Abel và Galois, những người đã chỉ ra rằng phương trình tổng quát bậc năm không có công thức nào thuộc loại này. Mục 1.9 vẽ toàn bộ mạch trên một trục thời gian, và @fig:f12-chapter-graph cho thấy mười hai chương và cách chúng phụ thuộc vào nhau.
 
@@ -61,7 +61,7 @@ Mỗi chương có cùng các phần.
 3. Các mục. Một nguồn đến trước, trong một đoạn trích ngắn hoặc trong một bản tóm tắt có ghi chỗ của nó. Sau đó đến phát biểu lại của nó, gồm ba phần: nguồn nói gì, một phát biểu hiện đại với chứng minh, và phát biểu lại mất đi gì. Mục 1.5 giải thích ba phần này.
 4. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 5. Chương trình. Chúng được viết bằng ngôn ngữ Go, trong thư mục `examples/F12` của mã nguồn cuốn sách, với các phép thử kiểm tra các con số của bài viết. Các con số mà bài viết tính, và các con số của các nguồn mà bài viết kiểm tra, đều đến từ những chương trình như vậy. Chỗ nào một nguồn có lỗi, chương trình chỉ ra lỗi đó.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có nhiều dạng hiện đại của các định lý trong cuốn sách này, chẳng hạn phép phân loại các bộ ba Pythagore, tính vô tỉ của $\sqrt{2}$ và các chặn của $\pi$. Nó không có các phương pháp cổ. Một liên kết tới Lean luôn là liên kết tới dạng hiện đại của một phát biểu, không bao giờ tới nguồn.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có nhiều dạng hiện đại của các định lý trong cuốn sách này, chẳng hạn phép phân loại các bộ ba Pythagore, tính vô tỉ của $\sqrt{2}$ và các cận của $\pi$. Nó không có các phương pháp cổ. Một liên kết tới Lean luôn là liên kết tới dạng hiện đại của một phát biểu, không bao giờ tới nguồn.
 7. Ghi chú: các nguồn của chương, đã mở và chưa mở, các cuộc tranh luận của các nhà sử học, và các sách khác.
 8. Một bản tóm tắt.
 9. Khoảng 15 bài tập trên một thang bốn bậc. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần chọn một phương pháp hoặc dùng hai mục cùng nhau. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) đánh dấu một bài dài hơn, thường là một câu hỏi mở về một nguồn, trong đó câu trả lời của bạn là một báo cáo ngắn kèm các nguồn của nó. Mọi bài tập đều có lời giải.
@@ -92,7 +92,7 @@ Cuốn sách viết các số cổ và các từ cổ bằng các ký hiệu hi�
 | $x$, $x^2$, $x^3$ | ẩn, bình phương và lập phương của nó; mỗi lần bài viết đều cho từ của bản dịch, chẳng hạn “vật”, “bình phương” hay “lập phương” |
 | $\dot{x}$, $dx$ | fluxion của Newton và vi phân của Leibniz, chỉ trong Chương 8 |
 | $\pi$ | tỉ số giữa chu vi của một đường tròn và đường kính của nó; chữ cái này có từ thế kỷ 18, và trước đó bài viết nói “tỉ số” |
-| TCN, CN | trước Công nguyên, Công nguyên; bài viết viết đầy đủ, các hình viết tắt; một năm không có dấu là năm Công nguyên |
+| TCN, CN | trước Công nguyên, sau Công nguyên; trong bài viết ghi đầy đủ, trong hình ghi tắt; một năm không có dấu là năm sau Công nguyên |
 | I.47, X.2 | quyển và mệnh đề trong bộ Elements của Euclid, theo cách đánh số của Heath |
 
 Một tấm đất sét hay một cuộn giấy cói được gọi bằng số hiệu bảo tàng của nó, chẳng hạn Plimpton 322, BM 13901 hay YBC 7289, và bằng ấn bản mà bài viết dùng. Một mệnh đề của Euclid, Archimedes hay Apollonius được gọi bằng quyển và số của nó trong bản dịch của Heath. Một chỉ dẫn như “A5, Mục 8.1” chỉ tới một mục của A5.

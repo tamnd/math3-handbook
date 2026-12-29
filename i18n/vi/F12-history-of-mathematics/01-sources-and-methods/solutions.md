@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:srcm-kinds
 
 1. Ấn bản năm 1846 in các văn bản của Galois, nên nó là một nguồn sơ cấp cho những gì ông đã viết. Công trình nghiên cứu hiện đại về các bản chép tay của ông là một nguồn thứ cấp, và bài bách khoa toàn thư là một nguồn tam cấp.
-2. Các bản chép tay được viết trong khoảng từ năm 901 tới năm 1000 Công nguyên. Vì không có năm 0, khoảng cách ít nhất là $300 + 901 - 1 = 1200$ năm và nhiều nhất là $300 + 1000 - 1 = 1299$ năm.
+2. Các bản chép tay được viết trong khoảng từ năm 901 tới năm 1000 sau Công nguyên. Vì không có năm 0, khoảng cách ít nhất là $300 + 901 - 1 = 1200$ năm và nhiều nhất là $300 + 1000 - 1 = 1299$ năm.
 3. Sự phù hợp có thể che giấu một lỗi cổ mà mọi bản sao cùng có. Một chỗ không phù hợp cho thấy ít nhất một bản sao đã thay đổi văn bản ở đó, và nó cho người biên tập biết chỗ nào cần một quyết định.
 :::
 
@@ -125,7 +125,7 @@ Dấu bằng xảy ra khi và chỉ khi một vectơ là bội của vectơ kia.
 :::
 
 ::: solution exr:srcm-age-error
-Theo @prop:srcm-radiocarbon-age, độ lệch chuẩn là $\tau \sigma_F / F = 8032.93 \cdot 0.0025/0.87 = 23.1$, nên tuổi là $1119 \pm 23$ năm BP. Để có sai số 10 năm, bạn cần $\sigma_F = 10 \cdot 0.87/8032.93 = 0.00108$, một phép đo chính xác hơn gấp hai lần.
+Theo @prop:srcm-radiocarbon-age, độ lệch chuẩn là $\tau \sigma_F / F = 8032.93 \cdot 0.0025/0.87 = 23.1$, nên tuổi là $1119 \pm 23$ năm BP. Để có sai số 10 năm, bạn cần $\sigma_F = 10 \cdot 0.87/8032.93 = 0.00108$, một phép đo chính xác gấp hơn hai lần.
 :::
 
 ::: solution exr:srcm-copies
@@ -178,7 +178,7 @@ Phép thử TestExerciseBakhshaliT kiểm tra mọi con số, và nó kiểm tra
 ::: solution exr:srcm-open-legend
 Các câu trả lời sẽ khác nhau. Đây là một câu trả lời mẫu cho câu chuyện về Pythagoras và những chiếc búa.
 
-**Câu chuyện.** Iamblichus kể nó trong chương XXVI của Life of Pythagoras, mà chúng tôi đọc trong bản tiếng Anh năm 1818 của Taylor [@taylor1818, pp. 84-86]. Pythagoras muốn có một công cụ cho tai, như compa và thước là công cụ cho mắt. Ông đi ngang qua một lò rèn và nghe những chiếc búa đập trên đe vang lên quãng tám, quãng năm và quãng bốn. Ông nhận ra rằng âm thanh phụ thuộc vào khối lượng của những chiếc búa. Ở nhà, ông treo bốn sợi dây với các quả nặng 12, 9, 8 và 6 pound. Ông tìm thấy quãng tám với $12 : 6$, quãng năm với $12 : 8$ và quãng bốn với $12 : 9$ (pp. 85-86).
+**Câu chuyện.** Iamblichus kể nó trong chương XXVI của Life of Pythagoras, mà chúng tôi đọc trong bản tiếng Anh năm 1818 của Taylor [@taylor1818, pp. 84-86]. Pythagoras muốn có một công cụ cho tai, như compa và thước là công cụ cho mắt. Ông đi ngang qua một lò rèn và nghe những chiếc búa đập trên đe vang lên quãng tám, quãng năm và quãng bốn. Ông nhận ra rằng âm thanh phụ thuộc vào khối lượng của những chiếc búa. Ở nhà, ông treo bốn sợi dây với các quả nặng 12, 9, 8 và 6 pao. Ông tìm thấy quãng tám với $12 : 6$, quãng năm với $12 : 8$ và quãng bốn với $12 : 9$ (pp. 85-86).
 
 **Toán học.** Các tỉ số khớp với nhau: $2 = \frac{3}{2} \cdot \frac{4}{3}$, và cung $9 : 8$ là $\frac{3}{2} / \frac{4}{3}$. Phần này của câu chuyện là số học đúng. Khẳng định vật lý của nó về khối lượng là một khẳng định mà một thí nghiệm có thể kiểm tra; cuốn sách này không bàn tới nó.
 

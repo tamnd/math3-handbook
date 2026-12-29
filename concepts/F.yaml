@@ -9257,7 +9257,7 @@
     vi: nguồn sơ cấp
   forms:
     en: [primary sources, secondary source, secondary sources, tertiary source, tertiary sources]
-    vi: [các nguồn sơ cấp, nguồn thứ cấp, các nguồn thứ cấp]
+    vi: [các nguồn sơ cấp, nguồn thứ cấp, các nguồn thứ cấp, nguồn tam cấp, các nguồn tam cấp]
   home: F12/01-sources-and-methods/02-srcm-kinds
   prerequisites: []
 - id: critical-edition
@@ -9266,7 +9266,7 @@
     vi: ấn bản phê bình
   forms:
     en: [critical editions, apparatus]
-    vi: [các ấn bản phê bình]
+    vi: [các ấn bản phê bình, phần khảo dị]
   home: F12/01-sources-and-methods/03-srcm-editions
   prerequisites: [primary-source]
 - id: conformal-translation

@@ -9,7 +9,7 @@ reviewed_by: ""
 Mỗi chương của cuốn sách này nói ai đó đã tính hay chứng minh điều gì, khi nào và bằng cách nào. Chương này hỏi những phát biểu như thế đến từ đâu. Chúng tôi xem các nguồn như dữ liệu: chúng tôi phân loại chúng, theo dõi các bản sao của chúng, định niên đại chúng và tính lại các con số của chúng. Chúng tôi cũng tách riêng điều một nguồn nói và điều một câu chuyện về sau thêm vào. Hai công cụ của toán học làm việc thật sự ở đây: lôgarit định niên đại một mảnh vỏ cây, và một trung bình có trọng số cùng một phép kiểm định quyết định năm niên đại có phù hợp với nhau không.
 
 ::: figure fig:srcm-timeline {fig=f12-srcm-timeline width=0.95}
-Các nguồn của cuốn sách này trên một trục năm, từ năm 2000 trước Công nguyên tới năm 2000 Công nguyên. Mỗi dấu là một nguồn hoặc một người, ở niên đại hoặc khoảng niên đại mà một nguồn đã mở đưa ra. Các hàng chỉ để giữ các nhãn cách xa nhau.
+Các nguồn của cuốn sách này trên một trục năm, từ năm 2000 trước Công nguyên tới năm 2000 sau Công nguyên. Mỗi dấu là một nguồn hoặc một người, ở niên đại hoặc khoảng niên đại mà một nguồn đã mở đưa ra. Các hàng chỉ để giữ các nhãn cách xa nhau.
 :::
 
 ## Mục tiêu

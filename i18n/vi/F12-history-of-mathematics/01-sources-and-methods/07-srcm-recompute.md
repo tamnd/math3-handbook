@@ -78,5 +78,5 @@ Robson gạt sang một bên bốn lỗi đơn giản, có lẽ đã nảy sinh 
 
 1. Kiểm tra rằng $(1;15)^2 = 1;33,45$ bằng cách viết cả hai số dưới dạng phân số.
 2. Hàng 9 của cột II thuộc loại lỗi nào, và vì sao việc tính lại không thể cho bạn biết loại lỗi nếu không có thêm bằng chứng?
-3. Ở hàng 15, chứng minh rằng $28^2 + 45^2 = 53^2$, còn $56^2 + 45^2 \ne 53^2$.
+3. Ở hàng 15, chỉ ra rằng $28^2 + 45^2 = 53^2$, còn $56^2 + 45^2 \ne 53^2$.
 :::

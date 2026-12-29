@@ -16,7 +16,7 @@ Chúng tôi lấy từ “conformal” (“sát cấu trúc”), cho một bản
 
 ## Đi tiếp từ đây
 
-Plimpton 322 trở lại trong Mục 2.6, mục cân nhắc ba cách đọc của @sec:srcm-opening với tấm đất sét trong tay. Phương pháp của BM 13901, cắt và dán, có hình vẽ của nó trong Mục 2.4. Bản chép tay Bakhshali và số không của nó thuộc về Mục 5.7. Cuộc tranh luận về đại số hình học trở lại cùng các văn bản của Euclid trong Mục 3.6.
+Plimpton 322 trở lại trong Mục 2.6, mục cân nhắc ba cách đọc của @sec:srcm-opening với tấm đất sét trong tay. Phương pháp của BM 13901, cắt và ghép, có hình vẽ của nó trong Mục 2.4. Bản chép tay Bakhshali và số không của nó thuộc về Mục 5.7. Cuộc tranh luận về đại số hình học trở lại cùng các văn bản của Euclid trong Mục 3.6.
 
 Mạch của cột mốc trong @sec:srcm-milestone chạy qua các Chương 2, 6, 7 và 11. Mỗi niên đại ở đó đến từ một nguồn đã mở. Phân phối khi bình phương của $T$ thuộc về cuốn sách về thống kê của bộ sách này.
 

@@ -14,7 +14,7 @@ Cuốn sách này thường đặt một kết quả cổ vào lời lẽ hiện
 
 ## Một ví dụ: Elements II.5
 
-**Nguồn nói gì.** Quyển II của bộ Elements nói về các hình chữ nhật và các hình vuông dựng trên các đường thẳng. Mệnh đề 5 có một giả thiết và một kết luận. Heath dịch giả thiết là “Nếu một đường thẳng bị cắt thành các đoạn bằng nhau và không bằng nhau” [@heath1908, vol. I, p. 382]. Kết luận so sánh hai diện tích. Ở một bên là “hình chữ nhật được bao bởi các đoạn không bằng nhau của toàn bộ” cùng với “hình vuông dựng trên đường thẳng nằm giữa các điểm cắt”. Ở bên kia là “hình vuông dựng trên nửa” (p. 382).
+**Nguồn nói gì.** Quyển II của bộ Elements nói về các hình chữ nhật và các hình vuông dựng trên các đường thẳng. Mệnh đề 5 có một giả thiết và một kết luận. Heath dịch giả thiết là “Nếu một đường thẳng bị cắt thành các đoạn bằng nhau và không bằng nhau” [@heath1908, vol. I, p. 382]. Kết luận so sánh hai diện tích. Ở một bên là “hình chữ nhật được bao bởi các đoạn không bằng nhau của cả đường thẳng” cùng với “hình vuông dựng trên đường thẳng nằm giữa các điểm cắt”. Ở bên kia là “hình vuông dựng trên nửa” (p. 382).
 
 Euclid cho $C$ là trung điểm của một đường thẳng $AB$ và $D$ là một điểm khác của nó, nằm giữa $C$ và $B$. Ông dựng hình vuông trên $CB$ và cắt nó thành các mảnh bằng các đường thẳng song song với các cạnh của nó. Sau đó ông so sánh các hình chữ nhật có diện tích bằng nhau, và ông chứng minh rằng hình chữ nhật có các cạnh $AD$ và $DB$ bằng một hình dạng chữ L, một *gnomon*. Gnomon và hình vuông nhỏ trên $CD$ cùng nhau tạo thành hình vuông trên $CB$ (pp. 382-383).
 
@@ -31,7 +31,7 @@ Chứng minh chỉ có một dòng: $(a + b)(a - b) = a^2 - ab + ba - b^2 = a^2 
 
 ## Sự lệch thời đại và cuộc tranh luận về đại số hình học
 
-Một *sự lệch thời đại* (anachronism) là một điều được đặt vào một thời mà nó không thuộc về. Trong lịch sử toán học, mối nguy là đọc một ý tưởng về sau vào một văn bản cổ hơn, rồi gán ý tưởng về sau đó cho tác giả cổ hơn.
+Một *sự lệch thời đại* là một điều được đặt vào một thời mà nó không thuộc về. Trong lịch sử toán học, mối nguy là đọc một ý tưởng về sau vào một văn bản cổ hơn, rồi gán ý tưởng về sau đó cho tác giả cổ hơn.
 
 Với hình học Hy Lạp, mối nguy này đã dẫn tới một cuộc tranh luận nổi tiếng. Chúng tôi kể nó như Jens Høyrup kể trong bài tổng quan của ông, với các số trang của ông [@hoyrup2017aims]; chúng tôi chưa mở bốn bài báo đó. Năm 1975, Sabetai Unguru viết về ý tưởng một đại số hình học Hy Lạp, như một cách đọc các mệnh đề chẳng hạn như các mệnh đề của Quyển II. Ông lập luận rằng ý tưởng này “không thể chấp nhận về mặt lịch sử” (pp. 150 and 153). Năm 1976, Bartel van der Waerden đáp lại rằng không bài toán hình học nào dẫn tới các định lý như II.1 đến II.4, và rằng một nguồn gốc trong đại số giải thích chúng tốt (pp. 152-153). Năm 1977, Hans Freudenthal đáp lại rằng các mệnh đề như II.5 và VI.28 đã đóng vai trò công cụ đại số bên trong hình học Hy Lạp (pp. 154-155). Năm 1978, André Weil đáp lại (p. 155).
 

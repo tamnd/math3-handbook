@@ -28,4 +28,4 @@ reviewed_by: ""
 | $w_i$ | trọng số $1/\sigma_i^2$ của tuổi thứ $i$ | @sec:srcm-dating |
 | $W$ | tổng các trọng số | @sec:srcm-dating |
 | $\bar{t}$ | trung bình có trọng số nghịch đảo phương sai của các tuổi | @sec:srcm-dating |
-| $T$ | thống kê phù hợp $\sum w_i (t_i - \bar{t})^2$ | @sec:srcm-dating |
+| $T$ | thống kê về sự phù hợp $\sum w_i (t_i - \bar{t})^2$ | @sec:srcm-dating |

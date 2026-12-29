@@ -12,18 +12,18 @@ Nếu bạn làm đúng từ 13 câu trở lên, hãy bắt đầu với Chươn
 
 ## Lý thuyết Galois và nhóm
 
-1. Cho $\omega = e^{2\pi i/3}$. Chứng minh rằng trường phân rã của $x^3 - 2$ trên $\mathbb{Q}$ là $\mathbb{Q}(\sqrt[3]{2}, \omega)$. Tìm bậc của nó trên $\mathbb{Q}$, và gọi tên nhóm Galois của nó.
-2. Dùng công thức $\cos 3\theta = 4\cos^3\theta - 3\cos\theta$ để chứng minh rằng $c = \cos 20^\circ$ là một nghiệm của $8x^3 - 6x - 1$. Chứng minh rằng đa thức này không có nghiệm hữu tỉ. Vì sao từ đó suy ra rằng không thể chia ba góc $60^\circ$ bằng thước và compa?
+1. Cho $\omega = e^{2\pi i/3}$. Chỉ ra rằng trường phân rã của $x^3 - 2$ trên $\mathbb{Q}$ là $\mathbb{Q}(\sqrt[3]{2}, \omega)$. Tìm bậc của nó trên $\mathbb{Q}$, và gọi tên nhóm Galois của nó.
+2. Dùng công thức $\cos 3\theta = 4\cos^3\theta - 3\cos\theta$ để chỉ ra rằng $c = \cos 20^\circ$ là một nghiệm của $8x^3 - 6x - 1$. Chỉ ra rằng đa thức này không có nghiệm hữu tỉ. Vì sao từ đó suy ra rằng không thể chia ba góc $60^\circ$ bằng thước và compa?
 3. Giải $x^3 - 6x - 9 = 0$ bằng công thức Cardano cho $x^3 + px + q = 0$. Trước hết hãy tính $\frac{q^2}{4} + \frac{p^3}{27}$. Kiểm tra nghiệm mà bạn tìm được.
 4. Đa thức $x^5 - 4x + 2$ không giải được bằng căn thức trên $\mathbb{Q}$. Hãy nêu ba bước của chứng minh: vì sao đa thức là bất khả quy, nó có bao nhiêu nghiệm thực, và nhóm Galois của nó là gì.
-5. Chứng minh rằng $S_5$ không giải được. Dùng các nhóm con dẫn xuất $S_5'$ và $A_5'$.
+5. Chỉ ra rằng $S_5$ không giải được. Dùng các nhóm con dẫn xuất $S_5'$ và $A_5'$.
 
 ## Giải tích
 
 6. Cho $f_n(x) = x^n$ trên $[0, 1]$. Tìm giới hạn từng điểm $f$ của $(f_n)$. Dãy $(f_n)$ có hội tụ đều tới $f$ trên $[0, 1]$ không? Hãy nêu lý do.
 7. Viết chuỗi lũy thừa của $\arctan x$ tại $0$, và cho bán kính hội tụ của nó. Chuỗi cũng hội tụ tại $x = 1$. Định lý nào nói rằng tổng của nó tại đó là $\arctan 1$, và tổng đó bằng bao nhiêu?
-8. Mô tả lát cắt Dedekind của $\sqrt{2}$: cho tập dưới của nó như một tập các số hữu tỉ, không dùng $\sqrt{2}$. Chứng minh rằng tập dưới không có phần tử lớn nhất.
-9. Chứng minh rằng $\sum_{n \ge 1} 1/n$ phân kỳ.
+8. Mô tả lát cắt Dedekind của $\sqrt{2}$: cho tập dưới của nó như một tập các số hữu tỉ, không dùng $\sqrt{2}$. Chỉ ra rằng tập dưới không có phần tử lớn nhất.
+9. Chỉ ra rằng $\sum_{n \ge 1} 1/n$ phân kỳ.
 
 ## Giải tích phức
 
@@ -38,5 +38,5 @@ Nếu bạn làm đúng từ 13 câu trở lên, hãy bắt đầu với Chươn
 
 ## Tập hợp và số
 
-15. Chứng minh rằng $\mathbb{Q}$ đếm được và $\mathbb{R}$ không đếm được. Gọi tên lập luận cho $\mathbb{R}$.
+15. Chỉ ra rằng $\mathbb{Q}$ đếm được và $\mathbb{R}$ không đếm được. Gọi tên lập luận cho $\mathbb{R}$.
 16. Tìm $\gcd(1071, 462)$ bằng thuật toán Euclid. Viết ra từng bước.
