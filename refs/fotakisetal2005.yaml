@@ -1,0 +1,12 @@
+key: fotakisetal2005
+type: article
+authors: [Dimitris Fotakis, Rasmus Pagh, Peter Sanders, Paul Spirakis]
+title: Space efficient hash tables with worst case constant access time
+journal: Theory of Computing Systems
+volume: 38
+number: 2
+year: 2005
+pages: 229-248
+doi: 10.1007/s00224-004-1195-x
+open: false
+note: Generalizes cuckoo hashing to d cells for each key in one table of (1 + epsilon)n cells. With d of order ln(1/epsilon) choices, an insertion by breadth first search takes constant expected time for fixed epsilon.

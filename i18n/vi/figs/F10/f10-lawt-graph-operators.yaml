@@ -1,0 +1,3 @@
+# The labels of figs/F10/f10-lawt-graph-operators.py in Vietnamese.
+alt:
+  f10-lawt-graph-operators: "Bốn hình, mỗi hình có năm chấm trên một hàng, tên là 1, st, s, t và 0. Trong hình của ánh xạ đồng nhất không có mũi tên nào. Trong hình của not not, một mũi tên đi từ st đến 1. Trong hình của v hoặc trừ, các mũi tên đi từ s, t và 0 đến st. Trong hình của ánh xạ hằng, các mũi tên đi từ st, s, t và 0 đến 1."

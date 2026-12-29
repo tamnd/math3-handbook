@@ -1,0 +1,12 @@
+key: bauschkegulerlewissendov2001
+type: article
+authors: [Heinz H. Bauschke, Osman Güler, Adrian S. Lewis, Hristo S. Sendov]
+title: Hyperbolic Polynomials and Convex Analysis
+journal: Canadian Journal of Mathematics
+volume: 53
+number: 3
+year: 2001
+pages: 470-488
+doi: 10.4153/CJM-2001-020-6
+open: true
+note: "Theorem 3.1 builds a hyperbolic polynomial whose largest eigenvalue is the mean of the k largest eigenvalues, Corollary 3.3 makes their sum convex, and Theorem 3.9 shows that a convex symmetric function of the eigenvalues is convex."

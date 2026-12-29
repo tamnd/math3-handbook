@@ -14,3 +14,5 @@ chapters:
   - 06-variational-analysis
   - 07-polyhedra-complexity
   - 08-conic-programs
+  - 09-conic-duality
+  - 10-hyperbolic-polynomials

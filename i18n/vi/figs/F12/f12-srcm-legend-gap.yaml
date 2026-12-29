@@ -1,0 +1,12 @@
+# The labels of figs/F12/f12-srcm-legend-gap.py in Vietnamese.
+'years': 'năm'
+'Hippasus drowned': 'Hippasus chết đuối'
+'about 800 years': 'khoảng 800 năm'
+'Pythagoras: a sacrifice': 'Pythagoras: lễ tế'
+'about 470 years': 'khoảng 470 năm'
+'Archimedes: eureka': 'Archimedes: eureka'
+'about 200 years': 'khoảng 200 năm'
+'Galois: the last night': 'Galois: đêm cuối'
+'months': 'vài tháng'
+alt:
+  f12-srcm-legend-gap: "Bốn thanh nằm ngang trên một trục chỉ số năm từ 0 tới 900. Hippasus chết đuối: một thanh dài khoảng 800 năm. Pythagoras và một lễ tế: khoảng 470 năm. Archimedes và eureka: khoảng 200 năm. Galois và đêm cuối cùng: một chấm ở 0, vì bức thư được in ra trong vòng vài tháng."

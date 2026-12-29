@@ -1,0 +1,12 @@
+key: heltonvinnikov2007
+type: article
+authors: [J. William Helton, Victor Vinnikov]
+title: Linear matrix inequality representation of sets
+journal: Communications on Pure and Applied Mathematics
+volume: 60
+number: 5
+year: 2007
+pages: 654-674
+doi: 10.1002/cpa.20155
+open: true
+note: "Theorem 2.2: a set with an LMI representation is a convex algebraic interior whose minimal polynomial is a real zero polynomial; conversely, in two variables every real zero polynomial of degree d with p(0) > 0 gives a monic LMI representation of size d."

@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-ltc-polarity.py in Vietnamese.
+alt:
+  a14-ltc-polarity: "Hai biểu đồ Hasse. Bên trái, các tập {1}, {2}, {3} trên một hàng, và ở trên chúng là {1, 2}, {1, 3}, {2, 3}; mỗi tập một điểm được nối với hai tập hai điểm chứa nó, nên các đường tạo thành một đường zigzag. Bên phải, sáu tập đó ở cùng các vị trí, với một phần tử nhỏ nhất mới, lát cắt rỗng, ở dưới chúng và một phần tử lớn nhất mới P ở trên chúng, cả hai đều có màu và được nối với ba tập của hàng gần nhất."

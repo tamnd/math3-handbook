@@ -1,0 +1,4 @@
+# The labels of figs/D13/d13-mfl-crosscut.py in Vietnamese.
+'$\text{sum}\quad {-2}$': '$\text{tổng}\quad {-2}$'
+alt:
+  d13-mfl-crosscut: "Bên trái: một dàn có phần tử dưới cùng, bốn nguyên tử 1, 2, 3, 4 trên một hàng, bốn đường thẳng 123, 14, 24, 34 ở hàng trên, và phần tử trên cùng. Bên phải: bốn tập gồm các nguyên tử có hội là phần tử trên cùng, cụ thể là 124, 134 và 234 với dấu trừ 1 và 1234 với dấu cộng 1; tổng bằng trừ 2."
