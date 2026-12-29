@@ -63,7 +63,7 @@ Take the quarter disc, so $Y_i$ is an indicator with $p = 0.785398$ and $\sigma^
 The plain rule with $n_0 = 2$ fails, and a smaller $\varepsilon$ does not help. The reason is the first two samples. If they are equal, then $s_2 = 0$, and the rule stops at once with $\hat{\theta}_2 = 0$ or $1$. This happens with the probability $p^2 + (1 - p)^2 = 0.6629$, for every $\varepsilon$. The program found $N = 2$ in a fraction $0.6645$ of the runs, within two standard errors of this value. The term $1/n$ of Chow and Robbins forces $n^2 \varepsilon^2 \ge z^2$, that is $N \ge z/\varepsilon$, and so it rules out these early stops. A larger $n_0$ also helps, but it needs a guess of the right size. @fig:mcin-sequential follows one run of the rule of Chow and Robbins.
 
 ::: figure fig:mcin-sequential {fig=c13-mcin-sequential width=0.85}
-One run of the rule of Chow and Robbins on the quarter disc with $z = 1.96$ and $\varepsilon = 0.05$, with a fixed seed. The curve is the estimated half width $z\sqrt{s_n^2 + 1/n}/\sqrt{n}$ against $n$, on log scales. The dashed line is $\varepsilon$, and the rule stops where the curve first meets it, near $C = 259$. The faint curve is $z\sigma/\sqrt{n}$ with the true $\sigma$.
+One run of the rule of Chow and Robbins on the quarter disc with $z = 1.96$ and $\varepsilon = 0.05$, with a fixed seed. The curve is the estimated half width $z\sqrt{s_n^2 + 1/n}/\sqrt{n}$ against $n$, on log scales. The dashed line is $\varepsilon$, and the rule stops where the curve first meets it, at $N = 244$. With a known $\sigma$ the size would be $C = 259$. The faint curve is $z\sigma/\sqrt{n}$ with the true $\sigma$.
 :::
 
 ::: pitfall pit:mcin-peeking (Peeking changes the coverage)
