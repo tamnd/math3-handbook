@@ -26,8 +26,8 @@ $$ \mathbb{P}(V/U \in A) = \frac{\frac12 \int_A h(x) \, dx}{\frac12 \int h(x) \,
 :::
 
 ::: example ex:rvgn-normal-ratio (The normal law)
-Take $h(x) = e^{-x^2/2}$. Then $a = 1$, and $x e^{-x^2/4}$ has its largest value at $x = \sqrt 2$, so $b_\pm = \pm \sqrt{2/e} = \pm 0.8577638850$. The rectangle has the area $2 \sqrt{2/e} = 1.7155277699$, and by part 1 the region has the area $\frac12 \sqrt{2\pi} = 1.2533141373$. So a round accepts with the probability
-$$ \frac{\frac12 \sqrt{2\pi}}{2 \sqrt{2/e}} = 0.7305705913 . $$
+Take $h(x) = e^{-x^2/2}$. Then $a = 1$, and $x e^{-x^2/4}$ has its largest value at $x = \sqrt 2$, so $b_\pm = \pm \sqrt{2/e} = \pm 0.8577638850$. The rectangle has the area $2 \sqrt{2/e} = 1.7155277699$, and by part 1 the region has the area $\frac12 \int h = 1 / (2 \varphi(0)) = 1.2533141373$. So a round accepts with the probability
+$$ \frac{1 / (2 \varphi(0))}{2 \sqrt{2/e}} = 0.7305705913 . $$
 The test $(u, v) \in C_h$ reads $u^2 \le e^{-v^2/(2u^2)}$, that is $v^2 \le -4 u^2 \log u$. Our program drew $10^6$ samples from the seed $51$ and needed $1.36923 \pm 0.00071$ rounds per sample, so the rate of acceptance was $0.73034 \pm 0.00038$.
 :::
 
