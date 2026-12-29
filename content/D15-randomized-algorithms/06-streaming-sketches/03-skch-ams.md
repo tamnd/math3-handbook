@@ -98,5 +98,5 @@ Step 2 gives the probability $7/8$, more than the median trick needs. The consta
 
 1. Compute $Z$ for the signs $(-, +, +, +, -)$ and the counts $f = (9, 4, 3, 2, 2)$.
 2. Which terms of $\mathbb{E}Z^4$ need 4-wise independence, and which need only pairwise independence?
-3. Find $c$ and $g$ of @thm:skch-ams for $\varepsilon = 0.2$ and $\delta = 0.05$.
+3. Find $\ell$ and $g$ of @thm:skch-ams for $\varepsilon = 0.2$ and $\delta = 0.05$.
 :::

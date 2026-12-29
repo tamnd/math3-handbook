@@ -2,7 +2,7 @@
 title: Approximate counting
 ---
 
-The simplest stream question is its length $N$. An exact counter up to $N$ needs $\lceil \log_2(N+1) \rceil$ bits (@exr:skch-exact-count). In 1978 Robert Morris described an approximate counter with $O(\log\log N)$ bits [@morris1978]. This chapter uses its form with base $2$: the register grows by $1$ with a probability that halves at each step. In this section $n$ is the number of items counted so far, and $X_n$ is the state after $n$ items.
+The simplest stream question is its length $N$. An exact counter up to $N$ needs $\lceil \log_2(N+1) \rceil$ bits (@exr:skch-exact-count). In 1978 Robert Morris described an approximate counter with $O(\log\log N)$ bits [@morris1978]. This chapter uses its form with base $2$: the register grows by $1$ with a probability that halves each time the register grows. In this section $n$ is the number of items counted so far, and $X_n$ is the state after $n$ items.
 
 ::: algorithm alg:skch-morris (The Morris counter)
 The state is an integer $X \ge 0$.

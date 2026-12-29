@@ -10,7 +10,7 @@ In this section the hash function is fully random: the values $h(1), \dots, h(n)
 Let $k \ge 2$ and let $h : [n] \to (0, 1)$ be a hash function. The $k$ minimum values sketch keeps the $k$ smallest distinct values among $h(a_1), \dots, h(a_j)$, after each item $a_j$. At the end, if it holds fewer than $k$ values, it reports their number. Otherwise it reports $(k - 1)/V_{(k)}$, where $V_{(k)}$ is the largest value it holds.
 :::
 
-An update compares $h(a_j)$ with the stored values. If it is new and smaller than the largest stored value, it replaces that value. The sketch holds $k$ numbers. If $m < k$, it holds all the $m$ values, so it reports $m$ exactly. With probability $1$ the values of distinct items are distinct, so we may ignore ties.
+An update compares $h(a_j)$ with the stored values. While fewer than $k$ values are stored, a new value is added. After that, a new value that is smaller than the largest stored one replaces it. The sketch holds $k$ numbers. If $m < k$, it holds all the $m$ values, so it reports $m$ exactly. With probability $1$ the values of distinct items are distinct, so we may ignore ties.
 
 ::: example ex:skch-kmv (Forty items)
 Let a stream contain $40$ distinct items, and let $h$ be the function `SplitMix` of the chapter code with the key $6$, mapped into $(0, 1)$. The ten smallest values are $0.012$, $0.034$, $0.056$, $0.121$, $0.122$, $0.143$, $0.153$, $0.199$, $0.203$ and $0.205$. For $k = 8$ the sketch holds the first eight, with $V_{(8)} = 0.1988$, and it reports $7/0.1988 = 35.21$. @fig:skch-kmv shows the values. Forty uniform values have about $40x$ values below $x$, so the eighth is near $8/40 = 0.2$.

@@ -107,7 +107,7 @@ func (F Field) Eval(c []uint64, x uint64) uint64 {
 	return v
 }
 
-// Sign returns the sign (-1)^(lowest bit of h_c(x)) of the polynomial family with the seed c.
+// Sign returns the sign (-1)^(lowest bit of h_w(x)) of the polynomial family, for the seed w with the coefficients c.
 func (F Field) Sign(c []uint64, x uint64) int64 {
 	if F.Eval(c, x)&1 == 1 {
 		return -1
@@ -158,16 +158,16 @@ func Median(v []float64) float64 {
 	return w[len(w)/2]
 }
 
-// AMSEstimate returns the median of g means of c values Z^2, each with its own random seed.
-func AMSEstimate(F Field, f []int64, g, c int, r *rand.Rand) float64 {
+// AMSEstimate returns the median of g means of l values Z^2, each with its own random seed.
+func AMSEstimate(F Field, f []int64, g, l int, r *rand.Rand) float64 {
 	means := make([]float64, g)
 	for j := range means {
 		s := 0.0
-		for range c {
+		for range l {
 			z := float64(AMS(F, RandSeed(F, r), f))
 			s += z * z
 		}
-		means[j] = s / float64(c)
+		means[j] = s / float64(l)
 	}
 	return Median(means)
 }

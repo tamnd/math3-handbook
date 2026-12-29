@@ -42,7 +42,7 @@ Let the counts have both signs, and recall $\lVert f \rVert_1 = \sum_j |f_j|$. G
 Let $V_{(k)}$ be the $k$-th smallest of $m$ independent uniform values on $(0, 1)$. Use @prop:skch-kmv-mean and @prop:cl-beta-moments to find $\mathbb{E}V_{(k)}$ and $\mathrm{Var}V_{(k)}$. For $m = 5$ and $k = 2$, compute both and $\mathbb{P}(V_{(2)} \le 1/2)$.
 :::
 
-::: exercise exr:skch-zipf-compute {level=2}
+::: exercise exr:skch-zipf-compute {level=2 compute=true}
 Use `Zipf` of the chapter code to draw a stream of $N = 10^6$ items from the law $\mathbb{P}(i) \propto 1/i$ on $[10^4]$, with the generator `rand.NewPCG(2026, 6)`. For each run $r = 1, \dots, 100$, take a generator `rand.NewPCG(r, 6)` and use it in this order.
 
 1. AMS over $\mathbb{F}_{2^{16}}$: the median of $5$ means of $64$ copies. Report the relative errors of $F_2$.

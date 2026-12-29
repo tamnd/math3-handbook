@@ -60,7 +60,7 @@ In particular every item with $f_x > N/(k+1)$ has a pair in $T$ at the end.
 :::
 
 ::: proof
-A counter grows only in step 3, when its item arrives, so $\hat f_x \le f_x$.
+A counter grows only in steps 3 and 4, when its item arrives, so $\hat f_x \le f_x$.
 
 Let $D$ be the number of decrement steps. The counters start at $0$ and are never negative. Each item adds $1$ to their sum in step 3 or 4, or removes $k$ from it in step 5. So at the end the sum is $(N - D) - kD = N - (k+1)D \ge 0$, and $D \le N/(k+1)$.
 

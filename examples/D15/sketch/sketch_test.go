@@ -187,24 +187,24 @@ func TestAMSTable(t *testing.T) {
 	f := Freq(Items(Opening), 5)
 	wantBad := map[int]string{1: "0.630", 4: "0.285", 16: "0.044", 64: "0.000"}
 	wantCheb := map[int]string{1: "3.734", 4: "0.934", 16: "0.233", 64: "0.058"}
-	for _, c := range []int{1, 4, 16, 64} {
-		r := rand.New(rand.NewPCG(6, uint64(c)))
+	for _, l := range []int{1, 4, 16, 64} {
+		r := rand.New(rand.NewPCG(6, uint64(l)))
 		bad := 0
 		for range 1000 {
 			sm := 0.0
-			for range c {
+			for range l {
 				z := float64(AMS(GF8, RandSeed(GF8, r), f))
 				sm += z * z
 			}
-			if math.Abs(sm/float64(c)-114) > 57 {
+			if math.Abs(sm/float64(l)-114) > 57 {
 				bad++
 			}
 		}
-		if got := round(float64(bad)/1000, 3); got != wantBad[c] {
-			t.Errorf("c = %d: share %s, want %s", c, got, wantBad[c])
+		if got := round(float64(bad)/1000, 3); got != wantBad[l] {
+			t.Errorf("l = %d: share %s, want %s", l, got, wantBad[l])
 		}
-		if got := round(12132/(float64(c)*57*57), 3); got != wantCheb[c] {
-			t.Errorf("c = %d: Chebyshev %s, want %s", c, got, wantCheb[c])
+		if got := round(12132/(float64(l)*57*57), 3); got != wantCheb[l] {
+			t.Errorf("l = %d: Chebyshev %s, want %s", l, got, wantCheb[l])
 		}
 	}
 }
@@ -494,23 +494,23 @@ func TestMorrisLaws(t *testing.T) {
 		if v.Cmp(big.NewRat(int64(n*(n-1)), 2)) != 0 {
 			t.Fatalf("n = %d: variance %v", n, v)
 		}
-		// The tail: P(X_n >= log2(n+1) + c) <= 2^-c for c = 1, ..., 10; X_n >= t with t the least integer
-		// with 2^t >= 2^c (n+1).
-		for c := 1; c <= 10; c++ {
+		// The tail: P(X_n >= log2(n+1) + lambda) <= 2^-lambda for lambda = 1, ..., 10; X_n >= t with t the least integer
+		// with 2^t >= 2^lambda (n+1).
+		for lambda := 1; lambda <= 10; lambda++ {
 			tt := 0
-			for (1 << tt) < (1<<c)*(n+1) {
+			for (1 << tt) < (1<<lambda)*(n+1) {
 				tt++
 			}
 			s := new(big.Rat)
 			for x := tt; x < len(p); x++ {
 				s.Add(s, p[x])
 			}
-			if s.Cmp(big.NewRat(1, 1<<c)) > 0 {
-				t.Fatalf("n = %d, c = %d: tail %v", n, c, s)
+			if s.Cmp(big.NewRat(1, 1<<lambda)) > 0 {
+				t.Fatalf("n = %d, lambda = %d: tail %v", n, lambda, s)
 			}
 		}
 	}
-	// Bits for n = 2^32 and c = 10: ceil(log2(log2(n+1) + c + 1)) = 6.
+	// Bits for n = 2^32 and lambda = 10: ceil(log2(log2(n+1) + lambda + 1)) = 6.
 	b := math.Ceil(math.Log2(math.Log2(math.Pow(2, 32)+1) + 11))
 	if b != 6 {
 		t.Errorf("bits %v", b)
