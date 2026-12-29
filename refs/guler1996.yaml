@@ -1,0 +1,12 @@
+key: guler1996
+type: article
+authors: [Osman Güler]
+title: Barrier functions in interior point methods
+journal: Mathematics of Operations Research
+volume: 21
+number: 4
+year: 1996
+pages: 860-885
+doi: 10.1287/moor.21.4.860
+open: false
+note: By the report of Bubeck and Eldan, shows that on a proper cone the universal barrier is log n! plus the logarithm of the Laplace transform of the dual cone. We did not open the paper.

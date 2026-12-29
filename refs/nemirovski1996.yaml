@@ -1,0 +1,9 @@
+key: nemirovski1996
+type: report
+authors: [Arkadi Nemirovski]
+title: Interior point polynomial time methods in convex programming
+series: Lecture notes, spring semester 1996
+year: 1996
+url: https://www2.isye.gatech.edu/~nemirovs/Lect_IPM.pdf
+open: true
+note: Lecture notes on self-concordant functions and barriers, with the universal barrier of a convex domain and its parameter O(n) in Section 16.2.1.

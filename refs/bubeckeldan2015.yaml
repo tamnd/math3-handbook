@@ -1,0 +1,11 @@
+key: bubeckeldan2015
+type: report
+authors: [Sébastien Bubeck, Ronen Eldan]
+title: "The entropic barrier: a simple and optimal universal self-concordant barrier"
+series: "arXiv:1412.1587v3"
+publisher: arXiv
+year: 2015
+url: https://arxiv.org/abs/1412.1587v3
+doi: 10.48550/arXiv.1412.1587
+open: true
+note: Version 3 of April 12, 2015. Defines the entropic barrier as the conjugate of the logarithm of the Laplace transform of a convex body, proves that its parameter is at most (1 + o(1)) n, and bounds the third moment of an isotropic log-concave random variable by 2. A journal version appeared later; we read only version 3.

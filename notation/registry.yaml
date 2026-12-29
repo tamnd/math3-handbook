@@ -1703,6 +1703,8 @@ symbols:
     concept: normal-curve
     volume: S22
     local:
+      - scope: C17/12-path-following
+        meaning: 'the duality measure <X, S>/n of a primal-dual pair'
       - scope: C4/12-nonconvex
         meaning: the constant mu > 0 of the Polyak-Lojasiewicz inequality
       - scope: C4/09-interior-point
@@ -3502,6 +3504,9 @@ symbols:
         meaning: 'the norm of a form in the L^2 space with the weight \varphi, as \lVert f \rVert_\varphi'
       - scope: D9/06-hypercontractivity
         meaning: 'the p-norm of a function on the cube for the uniform measure, as \lVert f \rVert_p = (E |f(x)|^p)^{1/p}'
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the local norm of h at a point x for a self-concordant function phi, as \lVert h \rVert_x, the square root of h^T \nabla^2 \phi(x) h'
+        concept: local-norm
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -3697,6 +3702,8 @@ symbols:
     concept: pi
     volume: N1
     local:
+      - scope: C17/12-path-following
+        meaning: 'the gauge of Q - x_F at y_0 - x_F, for a starting point y_0'
       - scope: S7/08-around-a-circle
         meaning: the number pi, the circumference of a circle divided by its diameter, about 3.14
       - scope: P1/12-markov
@@ -6386,6 +6393,8 @@ symbols:
       - scope: N23/13-jackson-and-bernstein
         meaning: 'the modulus of continuity of a function f, as \omega(f, \delta)'
         concept: modulus-of-continuity
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the function omega(r) = r - log(1 + r) of the bounds for self-concordant functions, with omega_*(r) = -r - log(1 - r) for r < 1'
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -6407,6 +6416,9 @@ symbols:
         meaning: 'the capacity of a smallest cut between x and y, as \lambda(x, y); the capacity of a global minimum cut of G, as \lambda(G)'
       - scope: D15/01-min-cut-contraction
         meaning: 'the size of a minimum cut of a multigraph G, the least number of edges between the two sides of a cut, as \lambda(G)'
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the Newton decrement lambda(x) of a self-concordant function phi, the square root of \nabla \phi(x)^T \nabla^2 \phi(x)^{-1} \nabla \phi(x)'
+        concept: newton-decrement
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -6988,6 +7000,9 @@ symbols:
         meaning: 'the largest diagonal group, the normalizer of T^k in the symmetric group of the cosets of the standard diagonal, as W(T, k)'
       - scope: D9/08-sharp-thresholds
         meaning: 'the threshold window p_{1 - eps} - p_eps of an up-set, as W(\varepsilon)'
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the Dikin ellipsoid of a self-concordant function at x, the set of y with \lVert y - x \rVert_x < r, as W(x, r), with W(x) = W(x, 1)'
+        concept: dikin-ellipsoid
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -12404,6 +12419,8 @@ symbols:
     concept: frobenius-endomorphism
     volume: T4
     local:
+      - scope: C17/12-path-following
+        meaning: 'a self-concordant barrier for a convex set Q or a proper cone K'
       - scope: C17/10-hyperbolic-polynomials
         meaning: 'the barrier -log p on the interior of the hyperbolicity cone of p'
       - scope: C4/09-interior-point
@@ -13270,6 +13287,8 @@ symbols:
     meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
+      - scope: C17/12-path-following
+        meaning: 'the scaling point of positive definite matrices X and S, with W S W = X'
       - scope: P5/10-gaussian-channel
         meaning: 'the width of a band of frequencies, in Hz'
       - scope: T8/07-siegels-lemma
@@ -15336,6 +15355,8 @@ symbols:
     meaning: the angular frequency of an oscillator
     volume: C8
     local:
+      - scope: C17/12-path-following
+        meaning: 'the parameter of a self-concordant barrier'
       - scope: P5/10-gaussian-channel
         meaning: 'the water level of the best shares of a power among several channels'
       - scope: C8/10-liouville-arnold
@@ -15350,6 +15371,9 @@ symbols:
         meaning: 'the length of the nonce in counter mode'
       - scope: G16/10-non-squeezing
         meaning: 'the least of the numbers \varepsilon, 1/2 and (\pi + \varepsilon)/M^2'
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the parameter of a self-concordant barrier'
+        concept: barrier-parameter
   - latex: '\chi'
     meaning: the function whose gradient changes the vector potential of a magnetic field
     volume: C8
@@ -15863,6 +15887,8 @@ symbols:
     local:
       - scope: G9/06-morse-theory
         meaning: the sum of the weights of the paths of a discrete gradient from a critical cell sigma to a critical cell tau, as n(\sigma, \tau)
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the Newton step of a self-concordant function phi at x, as n(x) = -\nabla^2 \phi(x)^{-1} \nabla \phi(x)'
   - latex: 'w_0'
     meaning: the longest element of the Weyl group
     concept: longest-element
@@ -17535,6 +17561,9 @@ symbols:
     meaning: the mirror image of x in the plane x_1 = lambda, as x^lambda
     concept: moving-planes-method
     volume: N11
+    local:
+      - scope: C17/12-path-following
+        meaning: 'the point of the tropical central path for the parameter lambda'
   - latex: 'w_\lambda'
     meaning: the function u(x^lambda) - u(x) on the cap, as w_lambda
     concept: moving-planes-method
@@ -20347,6 +20376,9 @@ symbols:
   - latex: 'x(.)'
     meaning: 'the sum of the coordinates x_e of a vector x over the elements e of a set F, as x(F)'
     volume: C7
+    local:
+      - scope: C17/12-path-following
+        meaning: 'the point of the central path for the parameter t, as x(t)'
   - latex: 'A_j'
     meaning: 'column j of the matrix A of a linear system'
     volume: C7
@@ -22822,6 +22854,15 @@ symbols:
   - latex: '\operatorname{mult}_{.}(.)'
     meaning: 'the number of zero eigenvalues of x for a hyperbolic polynomial p, as \operatorname{mult}_p(x)'
     concept: hyperbolic-polynomial
+    volume: C17
+  # C17 Convex Analysis, Chapter 12
+  - latex: 'f_t'
+    meaning: 'the function t <c, x> + phi(x) whose minimizer is the point x(t) of the central path'
+    concept: central-path
+    volume: C17
+  - latex: 'x_F'
+    meaning: 'the analytic centre of Q for a barrier phi, the minimizer of phi'
+    concept: central-path
     volume: C17
   # F10 Topos Theory, Chapter 1
   - latex: 'f_!'
