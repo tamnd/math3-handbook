@@ -24086,3 +24086,36 @@ symbols:
     meaning: 'the injective tuples of a decidable object M indexed by the finite set c'
     concept: schanuel-topos
     volume: F10
+  # C13 Monte Carlo Methods, Chapter 3
+  - latex: '\hat{\theta}_{\mathrm{anti}}'
+    meaning: 'the antithetic estimator, the mean of $m$ pair means $\frac{1}{2}(f(U_i) + f(1 - U_i))$'
+    concept: antithetic-variates
+    volume: C13
+  - latex: '\hat{\theta}_\beta'
+    meaning: 'the control estimator $\bar{f} - \beta(\bar{h} - \mu_h)$ with the coefficient $\beta$'
+    concept: control-variate
+    volume: C13
+  - latex: '\beta^*'
+    meaning: 'the best control coefficient $\operatorname{Cov}(f, h)/\operatorname{Var} h$'
+    concept: control-variate
+    volume: C13
+  - latex: 'S_{hh}'
+    meaning: 'the sample variance of the control values $h(X_1), \dots, h(X_n)$, with the divisor $n$'
+    concept: control-variate
+    volume: C13
+  - latex: '\hat{\theta}_{\mathrm{reg}}'
+    meaning: 'the regression estimator, a control estimator whose coefficient is 0 when $S_{hh}$ is below a floor'
+    concept: regression-estimator
+    volume: C13
+  - latex: '\hat{\theta}_{\mathrm{str}}'
+    meaning: 'the stratified estimator $\sum_k p_k \bar{f}_k$'
+    concept: stratified-estimator
+    volume: C13
+  - latex: '\hat{\theta}_{\mathrm{cube}}'
+    meaning: 'the stratified estimator with one uniform point in each of $k^d$ small cubes'
+    concept: stratified-estimator
+    volume: C13
+  - latex: '\hat{\theta}_{\mathrm{LHS}}'
+    meaning: 'the Latin hypercube estimator, the mean of $f$ over a Latin hypercube sample'
+    concept: latin-hypercube-sampling
+    volume: C13
