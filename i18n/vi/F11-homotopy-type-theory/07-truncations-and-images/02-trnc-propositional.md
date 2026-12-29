@@ -21,7 +21,7 @@ Cho $A : \mathcal{U}_i$. **Phép chặt cụt mệnh đề** của $A$ là một
 Ta gọi $\lvert a \rvert$ là ảnh chặt cụt của $a$, và ta nói rằng $A$ có phần tử theo nghĩa tồn tại thuần túy nếu ta có một phần tử của $\lVert A \rVert$.
 :::
 
-Các quy tắc này thuộc trường hợp $n = -1$ của lược đồ cho $\lVert A \rVert_n$ ở @sec:mltt-axioms, mà @def:trnc-n phát biểu đầy đủ. Ta viết $\lVert A \rVert$ thay cho $\lVert A \rVert_{-1}$ và $\lvert a \rvert$ thay cho $\lvert a \rvert_{-1}$, và các quy tắc ở trên có được từ các quy tắc của @def:trnc-n tại $n = -1$. Hai dạng khác nhau ở một điểm. Lược đồ dùng $\mathrm{isTrunc}_{-1}$ ở chỗ các quy tắc trên dùng $\mathrm{isProp}$. Theo @prop:ntyp-prop-characterization, có các ánh xạ theo cả hai chiều giữa $\mathrm{isTrunc}_{-1}(X)$ và $\mathrm{isProp}(X)$ với mỗi kiểu $X$, không cần tiên đề nào. Vậy đặt $\tau_A(u, v) := \mathrm{pr}_1(\tau^{-1}_A(u, v))$, trong đó $\tau^{-1}_A$ là hàm tạo của @def:trnc-n ở bậc $-1$. Với phép quy nạp, hãy biến $\sigma$ thành một chứng minh rằng mỗi $P(z)$ là một $(-1)$-kiểu, rồi dùng quy tắc của lược đồ. Quy tắc tính vẫn là một phán đoán. Vậy cuốn sách này có một lý thuyết về các phép chặt cụt, không phải hai.
+Các quy tắc này thuộc trường hợp $n = -1$ của lược đồ cho $\lVert A \rVert_n$ ở @sec:mltt-axioms, mà @def:trnc-n phát biểu đầy đủ. Ta viết $\lVert A \rVert$ thay cho $\lVert A \rVert_{-1}$ và $\lvert a \rvert$ thay cho $\lvert a \rvert_{-1}$, và các quy tắc ở trên có được từ các quy tắc của @def:trnc-n tại $n = -1$. Hai dạng khác nhau ở một điểm. Lược đồ dùng $\mathrm{isTrunc}_{-1}$ ở chỗ các quy tắc trên dùng $\mathrm{isProp}$. Theo @prop:ntyp-prop-characterization, có các ánh xạ theo cả hai chiều giữa $\mathrm{isTrunc}_{-1}(X)$ và $\mathrm{isProp}(X)$ với mỗi kiểu $X$, không cần tiên đề nào. Vậy đặt $\tau_A(u, v) := \mathrm{pr}_1(\tau^{-1}_A(u, v))$, trong đó $\tau^{-1}_A$ là hàm tạo của @def:trnc-n ở bậc $-1$. Với phép quy nạp, hãy biến $\sigma$ thành một chứng minh rằng mỗi $P(z)$ là một $(-1)$-kiểu, rồi dùng quy tắc của lược đồ. Quy tắc tính vẫn là một phán đoán. Vậy cuốn sách này chỉ có một lý thuyết về các phép chặt cụt, không phải hai.
 
 Không có quy tắc tính nào cho $\tau_A$. Các giá trị của nó là các đường trong $\lVert A \rVert$, và hai đường bất kỳ giữa hai điểm của một mệnh đề đều bằng nhau, theo @prop:ntyp-prop-characterization. Vậy một quy tắc cho chúng sẽ không nói thêm điều gì mới. Chứng minh $\sigma$ là một phần trong dữ liệu của quy tắc quy nạp. @sec:mltt-axioms chỉ ra rằng quy tắc hỏng nếu thiếu nó: với họ $\mathbf{2}$, quy tắc sẽ cho $0_{\mathbf{2}} = 1_{\mathbf{2}}$.
 
@@ -96,7 +96,7 @@ Mỗi giả thiết đều cần thiết. Nếu không có $u$, cho $A := \mathb
 
 ## Không có phép chọn cho mọi kiểu
 
-Với một kiểu $A$ riêng lẻ, có thể có một ánh xạ $\lVert A \rVert \to A$. Có một ánh xạ như thế nếu $A$ có một phần tử $a$: hãy lấy ánh xạ hằng tại $a$. Có một ánh xạ như thế nếu $A$ là một mệnh đề, theo @cor:trnc-recursion. Điều không thể có là một hàm dùng được đồng loạt cho mọi kiểu. Chứng minh đi theo chứng minh của @thm:ntyp-no-naive-negation.
+Với một kiểu $A$ riêng lẻ, có thể có một ánh xạ $\lVert A \rVert \to A$. Có một ánh xạ như thế nếu $A$ có một phần tử $a$: hãy lấy ánh xạ hằng tại $a$. Có một ánh xạ như thế nếu $A$ là một mệnh đề, theo @cor:trnc-recursion. Điều không thể có là một hàm dùng được đồng loạt cho mọi kiểu. Chứng minh giống như chứng minh của @thm:ntyp-no-naive-negation.
 
 ::: proposition prop:trnc-no-global-choice (Không có phép chọn cho mọi kiểu) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
 Kiểu
@@ -141,6 +141,6 @@ Chương này không giả thiết $\mathrm{AC}_{i, j}$, không giả thiết $\
 ::: check chk:trnc-propositional
 
 1. Cho $B$ là một kiểu không phải là mệnh đề. Vì sao @cor:trnc-recursion không cho một ánh xạ $\lVert B \rVert \to B$ từ ánh xạ đồng nhất của $B$?
-2. Trong bước 4 của chứng minh của @prop:trnc-no-global-choice, phép vận chuyển đưa $\lvert 0_{\mathbf{2}} \rvert$ tới $\lvert 1_{\mathbf{2}} \rvert$. Vì sao phần tử này bằng $\lvert 0_{\mathbf{2}} \rvert$?
+2. Trong bước 4 của chứng minh @prop:trnc-no-global-choice, phép vận chuyển đưa $\lvert 0_{\mathbf{2}} \rvert$ tới $\lvert 1_{\mathbf{2}} \rvert$. Vì sao phần tử này bằng $\lvert 0_{\mathbf{2}} \rvert$?
 3. $\exists_{d : \mathbb{N}} (d \mid 91) \times \neg(d = 1) \times \neg(d = 91)$ có phải là một mệnh đề không? Có một ánh xạ nào từ nó tới $\mathbb{N}$ đưa $\lvert w \rvert$ tới ước $\mathrm{pr}_1(w)$ với mỗi $w : D$ không?
 :::

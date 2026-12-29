@@ -9,7 +9,7 @@ reviewed_by: ""
 Một chứng minh của “có một $x$ với $P(x)$” có thể nêu tên một $x$, hoặc chỉ nói rằng một $x$ nào đó tồn tại. Lý thuyết kiểu cần cả hai cách hiểu. Chương này thêm phép $n$-chặt cụt $\lVert A \rVert_n$, một kiểu giữ lại các đường của $A$ tới độ cao $n$ và quên phần còn lại. Ở bậc $-1$, nó cho logic với sự tồn tại thuần túy, và ở bậc $0$, nó cho các thương tập hợp. Ta tính các kiểu đường của một phép chặt cụt, và định nghĩa các kiểu liên thông và các ánh xạ liên thông. Nhờ chúng, mỗi ánh xạ được phân tích theo đúng một cách thành một ánh xạ $n$-liên thông và một ánh xạ $n$-chặt cụt. Ở cuối chương, ta chứng minh rằng phép nối của các kiểu liên thông thì liên thông tới một bậc cao hơn, và rằng mặt cầu $S^n$ là $(n-1)$-liên thông. @fig:trnc-levels vẽ một kiểu ở ba bậc chặt cụt.
 
 ::: figure fig:trnc-levels {fig=f11-trnc-levels width=0.9}
-Các phép chặt cụt của $X := S^1 + S^2$. Ở bên trái là $X$, gồm một đường tròn và một quả bóng rỗng. Tiếp theo là $\lVert X \rVert_1$, trong đó cái lỗ của đường tròn còn lại và quả bóng được lấp đầy, rồi $\lVert X \rVert_0$ với hai điểm, và $\lVert X \rVert_{-1}$ với một điểm.
+Các phép chặt cụt của $X := S^1 + S^2$. Ở bên trái là $X$, gồm một đường tròn và một quả bóng rỗng. Tiếp theo là $\lVert X \rVert_1$, trong đó cái lỗ của đường tròn vẫn còn và quả bóng được lấp đầy, rồi $\lVert X \rVert_0$ với hai điểm, và $\lVert X \rVert_{-1}$ với một điểm.
 :::
 
 ## Mục tiêu

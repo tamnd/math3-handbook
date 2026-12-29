@@ -127,5 +127,5 @@ Cho $f : \mathrm{Fin}(6) \to \mathrm{Fin}(4)$ có các giá trị $0, 2, 0, 3, 2
 
 1. Ánh xạ $\mathbf{2} \to \mathbf{1}$ có phải là một toàn ánh không? Nó có phải là một phép nhúng không?
 2. $\mathrm{im}_{-2}(f)$ và $h_f$ là gì với một ánh xạ $f : A \to B$? Vì sao $g_f$ là $(-2)$-chặt cụt khi và chỉ khi nó là một tương đương?
-3. Trong bước 4 của chứng minh của @thm:trnc-image-factorization, vì sao $\mathrm{isTrunc}_n(Y)$ co rút được một khi $F_b \simeq Y$?
+3. Trong bước 4 của chứng minh @thm:trnc-image-factorization, vì sao $\mathrm{isTrunc}_n(Y)$ co rút được một khi $F_b \simeq Y$?
 :::
