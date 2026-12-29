@@ -38,7 +38,7 @@ The word "geometric algebra" did not start with Heath. Høyrup traces it to Zeut
 
 > It is important however to bear in mind that the whole procedure of Book II. is geometrical; rectangles and squares are shown in the figures, and the equality of certain combinations to other combinations is proved by those figures.
 
-Earlier on the same page, Heath says that Book II gives geometrical proofs of algebraic formulas. Høyrup argues that Unguru read this sentence as a claim about Euclid's intention. In Høyrup's reading Heath claims only that the propositions can serve in this way (p. 151).
+Earlier in the same note, Heath says that Book II gives geometrical proofs of algebraic formulas. Høyrup argues that Unguru read this sentence as a claim about Euclid's intention. In Høyrup's reading Heath claims only that the propositions can serve in this way (p. 151).
 
 ## What each side explains
 
