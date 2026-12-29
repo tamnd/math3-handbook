@@ -1,7 +1,7 @@
 ---
 title: "Vật thể hình chiếu và định lý Alexandrov"
 source: content/G26-convex-geometry/11-minkowski-problem/07-mnkp-projections.md
-source_hash: "461d454f"
+source_hash: "d22c13c0"
 translator: agent
 reviewed_by: ""
 ---

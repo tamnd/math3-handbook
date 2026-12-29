@@ -53,7 +53,7 @@ The same proof shows more: for bodies with interior points, $\Pi K = \Pi L$ if a
 
 - In the plane the shadow of $K$ on the line $u^\perp$ has the length of the width of $K$ in the direction orthogonal to $u$. So two bodies of the same constant width, a Reuleaux triangle and a disc, have the same shadows (@fig:mnkp-shadow). A triangle $T$ and the hexagon $\frac12 (T - T)$ also have the same widths, so the same shadows.
 - In space, the tetrahedron of @ex:mnkp-projection-bodies has $(S_T)_e = \sqrt3 \sum_\varepsilon \delta_{\varepsilon / \sqrt3} = 2 S_O = S_{\sqrt2 O}$. So $T$ and $\sqrt2 \, O$ have the same projection body, but $\operatorname{vol}(T) = \frac83$ and $\operatorname{vol}(\sqrt2 O) = \frac{8\sqrt2}{3}$.
-- For flat bodies the theorem fails even with symmetry: a square of side $\sqrt\pi$ and a disc of radius $1$ in the plane $x_3 = 0$ of $\mathbb{R}^3$ have the same measure, so shadows of the same areas.
+- For flat bodies the theorem fails even with symmetry. Take a square of side $\sqrt\pi$ and a disc of radius $1$ in the plane $x_3 = 0$ of $\mathbb{R}^3$. They have the same measure, so shadows of the same areas.
 
 ::: figure fig:mnkp-shadow {fig=g26-mnkp-shadow width=0.85}
 A Reuleaux triangle and a disc of the same width $w$. In each direction their shadows on a line have the length $w$, so the shadows cannot tell the bodies apart. Alexandrov's theorem needs a centre of symmetry, and the Reuleaux triangle has none.
