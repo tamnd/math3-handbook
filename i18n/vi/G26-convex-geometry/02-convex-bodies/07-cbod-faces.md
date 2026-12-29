@@ -1,7 +1,7 @@
 ---
 title: "Mặt, pháp tuyến và điểm lộ"
 source: content/G26-convex-geometry/02-convex-bodies/07-cbod-faces.md
-source_hash: "3e3e31c3"
+source_hash: "x"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Theo @thm:cbod-differentiable-ae, phần 2, tập $N$ các điểm mà tại đ�
 
 Tập $N(K, x)$ là một nón lồi đóng. Nó bằng $\{0\}$ khi $x$ là một điểm trong. Tại một đỉnh của một đa giác, nó là góc giữa các pháp tuyến ngoài của hai cạnh tại đỉnh đó. Tại một điểm mà ở đó biên trơn, nó là một tia.
 
-::: example ex:cbod-ellipse-normals (Các pháp tuyến của một ellipse)
+::: example ex:cbod-ellipse-normals (Các pháp tuyến của một hình elip)
 Cho $K = \{ x : x_1^2/a^2 + x_2^2/b^2 \le 1 \}$. Theo @ex:cbod-support-examples, $h_K(u) = (a^2 u_1^2 + b^2 u_2^2)^{1/2}$, và hàm này có đạo hàm tại mọi $u \ne 0$. Theo @cor:cbod-gradient, $F(K, u)$ chỉ gồm một điểm $\nabla h_K(u) = (a^2 u_1, b^2 u_2)/h_K(u)$. Giải ra $u$: một điểm biên $x$ có nón pháp tuyến $N(K, x) = \{ \lambda (x_1/a^2, x_2/b^2) : \lambda \ge 0 \}$. Với $a \ne b$, đường pháp tuyến này chỉ đi qua tâm tại bốn đầu mút của các trục.
 :::
 

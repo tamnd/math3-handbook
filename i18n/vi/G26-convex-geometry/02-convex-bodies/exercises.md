@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G26-convex-geometry/02-convex-bodies/exercises.md
-source_hash: "418de9e1"
+source_hash: "x"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,11 +23,11 @@ Dùng @eq:cbod-metric, chứng minh rằng khoảng cách giữa hình vuông $[
 :::
 
 ::: exercise exr:cbod-ellipse-width {level=1}
-Chứng minh rằng ellipse $x_1^2/a^2 + x_2^2/b^2 \le 1$ có bề rộng $2(a^2 u_1^2 + b^2 u_2^2)^{1/2}$ theo hướng $u$. Tìm bề rộng nhỏ nhất và bề rộng lớn nhất của nó.
+Chứng minh rằng hình elip $x_1^2/a^2 + x_2^2/b^2 \le 1$ có bề rộng $2(a^2 u_1^2 + b^2 u_2^2)^{1/2}$ theo hướng $u$. Tìm bề rộng nhỏ nhất và bề rộng lớn nhất của nó.
 :::
 
 ::: exercise exr:cbod-ellipse-polygons {level=2 compute=true}
-Cho $E$ là ellipse $x_1^2/4 + x_2^2 \le 1$, và cho $P_m$ là đa giác có các đỉnh $(2\cos(2\pi k/m), \sin(2\pi k/m))$, $k = 0, \dots, m - 1$. Tính $d_H(P_m, E)$ từ các hàm tựa với $m = 8, 16, 32, 64, 128$. Đoán giới hạn của $m^2 d_H(P_m, E)$, và giải thích giới hạn đó.
+Cho $E$ là hình elip $x_1^2/4 + x_2^2 \le 1$, và cho $P_m$ là đa giác có các đỉnh $(2\cos(2\pi k/m), \sin(2\pi k/m))$, $k = 0, \dots, m - 1$. Tính $d_H(P_m, E)$ từ các hàm tựa với $m = 8, 16, 32, 64, 128$. Đoán giới hạn của $m^2 d_H(P_m, E)$, và giải thích giới hạn đó.
 :::
 
 ::: exercise exr:cbod-hull-union {level=2}
@@ -43,7 +43,7 @@ Trong Lean, lấy không gian `EuclideanSpace` trên tập số thực với ki�
 :::
 
 ::: exercise exr:cbod-area-h {level=2}
-Cho $K \subseteq \mathbb{R}^2$ có hàm tựa $h(\theta)$ thuộc lớp $C^2$ với $h + h'' > 0$. Chứng minh rằng $x(\theta) = h(\theta) u(\theta) + h'(\theta) u^\perp(\theta)$ là điểm của $F(K, u(\theta))$, và rằng $\operatorname{vol}(K) = \frac12 \int_0^{2\pi} (h^2 - h'^2) \, d\theta$. Kiểm tra công thức này với một ellipse.
+Cho $K \subseteq \mathbb{R}^2$ có hàm tựa $h(\theta)$ thuộc lớp $C^2$ với $h + h'' > 0$. Chứng minh rằng $x(\theta) = h(\theta) u(\theta) + h'(\theta) u^\perp(\theta)$ là điểm của $F(K, u(\theta))$, và rằng $\operatorname{vol}(K) = \frac12 \int_0^{2\pi} (h^2 - h'^2) \, d\theta$. Kiểm tra công thức này với một hình elip.
 :::
 
 ::: exercise exr:cbod-bounded-above {level=2}
@@ -73,7 +73,7 @@ Cho $A_1, \dots, A_m \subseteq \mathbb{R}^n$ là các tập compact. Chứng min
 :::
 
 ::: exercise exr:cbod-perimeter-width {level=3}
-Chứng minh rằng một vật thể lồi phẳng $K$ có nhiều hơn một điểm thỏa $\operatorname{per}(K) \ge \pi \min_u w_K(u)$, và dấu bằng chỉ xảy ra với các vật thể có bề rộng không đổi. Suy ra rằng một ellipse có cùng chu vi và cùng bề rộng nhỏ nhất với một hình tròn là một ảnh tịnh tiến của hình tròn này.
+Chứng minh rằng một vật thể lồi phẳng $K$ có nhiều hơn một điểm thỏa $\operatorname{per}(K) \ge \pi \min_u w_K(u)$, và dấu bằng chỉ xảy ra với các vật thể có bề rộng không đổi. Suy ra rằng một hình elip có cùng chu vi và cùng bề rộng nhỏ nhất với một hình tròn là một ảnh tịnh tiến của hình tròn này.
 :::
 
 ::: exercise exr:cbod-blaschke-lebesgue {level=4 source=harrell2002}

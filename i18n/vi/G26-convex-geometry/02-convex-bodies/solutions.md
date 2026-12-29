@@ -121,11 +121,11 @@ Các cột của $D\psi$ là $x$ và $s x'$, và $\det(h u + h' u^\perp, u^\perp
 $$ \operatorname{vol}(K) = \int_0^1 \int_0^{2\pi} s \, h (h + h'') \, d\theta \, ds = \frac12 \int_0^{2\pi} h (h + h'') \, d\theta = \frac12 \int_0^{2\pi} (h^2 - h'^2) \, d\theta . $$
 Bước cuối lấy tích phân từng phần của $h h''$, và các số hạng biên triệt tiêu nhau, vì $h$ tuần hoàn với chu kỳ $2\pi$.
 
-Ellipse. Đặt $D(\theta) = a^2 \cos^2\theta + b^2 \sin^2\theta$, nên $h = D^{1/2}$ và $h' = (b^2 - a^2) \sin\theta \cos\theta / h$. Cho $a \ne b$. Từ $(a^2 - b^2)\cos^2\theta = D - b^2$ và $(a^2 - b^2)\sin^2\theta = a^2 - D$,
+Hình elip. Đặt $D(\theta) = a^2 \cos^2\theta + b^2 \sin^2\theta$, nên $h = D^{1/2}$ và $h' = (b^2 - a^2) \sin\theta \cos\theta / h$. Cho $a \ne b$. Từ $(a^2 - b^2)\cos^2\theta = D - b^2$ và $(a^2 - b^2)\sin^2\theta = a^2 - D$,
 $$ h'^2 = \frac{(D - b^2)(a^2 - D)}{D} = -D + (a^2 + b^2) - \frac{a^2 b^2}{D} . $$
 Từ $D = h^2$ ta được $h h'' + h'^2 = \frac12 D'' = a^2 + b^2 - 2D$. Vậy $h + h'' = a^2 b^2 / h^3 > 0$, và giả thiết được thỏa. Ta có $\int_0^{2\pi} D \, d\theta = \pi(a^2 + b^2)$. Phép thế $t = \tan\theta$ trên mỗi phần tư cho $\int_0^{2\pi} D^{-1} \, d\theta = 4 \int_0^\infty (a^2 + b^2 t^2)^{-1} \, dt = 2\pi/(ab)$. Vậy $\int_0^{2\pi} h'^2 \, d\theta = \pi(a^2 + b^2) - 2\pi ab = \pi(a - b)^2$, và
 $$ \frac12 \Big( \pi(a^2 + b^2) - \pi(a - b)^2 \Big) = \pi a b , $$
-là diện tích của ellipse. Với $a = b$, công thức cho ngay $\pi a^2$.
+là diện tích của hình elip. Với $a = b$, công thức cho ngay $\pi a^2$.
 :::
 
 ::: solution exr:cbod-bounded-above
@@ -190,7 +190,7 @@ Vì $h_K(\theta + \pi) = h_K(-u(\theta))$, @eq:cbod-perimeter cho
 $$ \operatorname{per}(K) = \int_0^{\pi} \big( h_K(\theta) + h_K(\theta + \pi) \big) \, d\theta = \int_0^\pi w_K(u(\theta)) \, d\theta \ge \pi \min_u w_K(u) . $$
 Hàm $w_K - \min w_K$ liên tục và không âm, nên dấu bằng chỉ xảy ra khi hàm này bằng $0$ trên $[0, \pi]$, và khi đó nó cũng triệt tiêu trên toàn đường tròn, vì $w_K(-u) = w_K(u)$. Vậy dấu bằng xảy ra khi và chỉ khi vật thể có bề rộng không đổi.
 
-Cho một hình tròn bán kính $r$ và ellipse $x_1^2/a^2 + x_2^2/b^2 \le 1$ có cùng chu vi $2\pi r$ và cùng bề rộng nhỏ nhất $2r$. Khi đó dấu bằng xảy ra với ellipse, nên nó có bề rộng không đổi. Theo @exr:cbod-ellipse-width, điều này cho $a = b$, và bề rộng nhỏ nhất cho $a = r$. Vậy ellipse là hình tròn $B(0, r)$, một ảnh tịnh tiến của hình tròn đã cho.
+Cho một hình tròn bán kính $r$ và hình elip $x_1^2/a^2 + x_2^2/b^2 \le 1$ có cùng chu vi $2\pi r$ và cùng bề rộng nhỏ nhất $2r$. Khi đó dấu bằng xảy ra với hình elip, nên nó có bề rộng không đổi. Theo @exr:cbod-ellipse-width, điều này cho $a = b$, và bề rộng nhỏ nhất cho $a = r$. Vậy hình elip là hình tròn $B(0, r)$, một ảnh tịnh tiến của hình tròn đã cho.
 :::
 
 ::: solution exr:cbod-blaschke-lebesgue
