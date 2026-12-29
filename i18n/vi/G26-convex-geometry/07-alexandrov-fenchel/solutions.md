@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G26-convex-geometry/07-alexandrov-fenchel/solutions.md
-source_hash: "e8905a29"
+source_hash: "d132e3e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Cho $K$ là hộp có các cạnh $a_1, \dots, a_n$, và $C = [0, 1]^n$. Trong @
 :::
 
 ::: solution exr:alfe-cylinder
-Tập $Z + tB$ là hợp của $Z$, hai hình tròn bán kính $r$ có bề dày $t$, một ống có thể tích $\pi((r + t)^2 - r^2) h$, và một vật thể tròn xoay quanh hai đường tròn ở các mép. Thiết diện của vật thể đó gồm hai phần tư hình tròn bán kính $t$, có trọng tâm ở khoảng cách $r + 4t/(3\pi)$ tới trục. Theo quy tắc Pappus, thể tích của nó là $2 \cdot \frac{\pi t^2}{4} \cdot 2\pi (r + \frac{4t}{3\pi}) = \pi^2 r t^2 + \frac{4\pi}{3} t^3$. Tổng là đa thức đã cho. Vậy $W_0 = \pi r^2 h$, $W_1 = \frac{2\pi}{3} r (r + h)$ và $W_2 = \frac{\pi}{3} (h + \pi r)$. Khi đó $W_1^2 \ge W_0 W_2$ trở thành $\frac49 (r + h)^2 \ge \frac13 h (h + \pi r)$, tức là $4r^2 + (8 - 3\pi) rh + h^2 \ge 0$. Vì $|8 - 3\pi| < 1.5 < 4$, dạng toàn phương này theo $r$ và $h$ có biệt thức âm, nên nó dương.
+Tập $Z + tB$ là hợp của $Z$, hai hình tròn bán kính $r$ có bề dày $t$, một ống có thể tích $\pi((r + t)^2 - r^2) h$, và một vật thể tròn xoay dọc theo hai đường tròn ở các mép. Thiết diện của vật thể đó gồm hai phần tư hình tròn bán kính $t$, có trọng tâm ở khoảng cách $r + 4t/(3\pi)$ tới trục. Theo quy tắc Pappus, thể tích của nó là $2 \cdot \frac{\pi t^2}{4} \cdot 2\pi (r + \frac{4t}{3\pi}) = \pi^2 r t^2 + \frac{4\pi}{3} t^3$. Tổng là đa thức đã cho. Vậy $W_0 = \pi r^2 h$, $W_1 = \frac{2\pi}{3} r (r + h)$ và $W_2 = \frac{\pi}{3} (h + \pi r)$. Khi đó $W_1^2 \ge W_0 W_2$ trở thành $\frac49 (r + h)^2 \ge \frac13 h (h + \pi r)$, tức là $4r^2 + (8 - 3\pi) rh + h^2 \ge 0$. Vì $|8 - 3\pi| < 1.5 < 4$, dạng toàn phương này theo $r$ và $h$ có biệt thức âm, nên nó dương.
 :::
 
 ::: solution exr:alfe-interlacing
@@ -88,11 +88,11 @@ Theo @cor:alfe-log-concave cho $K_i$ và $K_m$, với $a_j = V(K_i[m - j], K_m[j
 ::: solution exr:alfe-plane-equality
 *Bước 1.* Cho $M$ là một vật thể lồi và $s \ge 0$. Theo @eq:alfe-plane cho $K + sM$ và $L$,
 $$ f(s) = \big( V(K, L) + s V(M, L) \big)^2 - \big( \operatorname{vol}(K) + 2s V(K, M) + s^2 \operatorname{vol}(M) \big) \operatorname{vol}(L) \ge 0 . $$
-Ngoài ra $f(0) = 0$, nên $f'(0) \ge 0$. Điều này nói rằng $V(K, L) V(M, L) \ge V(K, M) \operatorname{vol}(L)$, tức là $V(K, M) \le a V(L, M)$. Đổi vai trò của $K$ và $L$, ta được $V(L, M) \le b V(K, M)$ với $b = V(K, L)/\operatorname{vol}(K)$. Ở đây $ab = 1$, nên $a V(L, M) \le V(K, M)$, và hai vế bằng nhau. Vì $V(K, L)^2 > 0$, ta có $a > 0$.
+Ngoài ra $f(0) = 0$, nên $f'(0) \ge 0$. Điều này nói rằng $V(K, L) V(M, L) \ge V(K, M) \operatorname{vol}(L)$, tức là $V(K, M) \le a V(L, M)$. Đổi vai trò của $K$ và $L$, ta được $V(L, M) \le b V(K, M)$ với $b = V(K, L)/\operatorname{vol}(K)$. Vì $K$ và $L$ có điểm trong, theo @prop:mixv-positive, $V(K, L) > 0$, nên $a > 0$ và $b > 0$. Ở đây $ab = 1$, nên $a V(L, M) \le ab V(K, M) = V(K, M)$, và hai vế bằng nhau.
 
 *Bước 2.* Đặt $g = h_K - a h_L$ trên $\mathbb{R}^2$. Hàm này liên tục, và $g(tv) = t g(v)$ với $t \ge 0$. Ta chứng minh rằng
 $$ g(v_1) + g(v_2) + g(v_3) = 0 \quad \text{nếu } v_1 + v_2 + v_3 = 0 \text{ và } v_1, v_2 \text{ độc lập.} $$
-Quay ba vectơ một góc $90^\circ$ ngược chiều kim đồng hồ và đặt chúng nối tiếp nhau. Chúng là các cạnh của một tam giác $M$, và theo một thứ tự thích hợp, ta đi quanh $M$ ngược chiều kim đồng hồ. Khi đó $v_j = l_j u_j$, trong đó $l_j$ là độ dài của một cạnh và $u_j$ là pháp tuyến đơn vị ngoài của cạnh đó. Theo @eq:mixv-area-measure và @eq:mixv-polytope-measure với $n = 2$, ta có $2V(M, K) = \sum_j l_j h_K(u_j) = \sum_j h_K(v_j)$, và điều tương tự đúng với $L$. Vậy tổng bằng $2V(K, M) - 2a V(L, M) = 0$.
+Vì $v_1$ và $v_2$ độc lập, hai vectơ bất kỳ trong ba vectơ này độc lập. Quay ba vectơ một góc $90^\circ$ ngược chiều kim đồng hồ và đặt chúng nối tiếp nhau, theo thứ tự $v_1, v_2, v_3$ nếu $\det[v_1 \,|\, v_2] > 0$ và theo thứ tự $v_1, v_3, v_2$ nếu ngược lại. Chúng là các cạnh của một tam giác $M$, và vì $\det[v_1 \,|\, v_3] = -\det[v_1 \,|\, v_2]$, ta đi quanh $M$ ngược chiều kim đồng hồ. Khi đó $v_j = l_j u_j$, trong đó $l_j$ là độ dài của một cạnh và $u_j$ là pháp tuyến đơn vị ngoài của cạnh đó. Theo @eq:mixv-area-measure và @eq:mixv-polytope-measure với $n = 2$, ta có $2V(M, K) = \sum_j l_j h_K(u_j) = \sum_j h_K(v_j)$, và điều tương tự đúng với $L$. Vậy tổng bằng $2V(K, M) - 2a V(L, M) = 0$.
 
 *Bước 3.* Phép tịnh tiến $K$ theo $x$ cộng hàm tuyến tính $v \mapsto \langle x, v \rangle$ vào $g$, và Bước 2 vẫn đúng. Vậy ta có thể giả thiết $g(e_1) = g(e_2) = 0$. Với $s, t > 0$, lấy $v_1 = s e_1$ và $v_2 = t e_2$ trong Bước 2. Điều này cho $g(-s, -t) = 0$. Do tính liên tục, $g(-e_1) = g(-e_2) = 0$. Bây giờ cặp $-s e_1, -t e_2$, cặp $s e_1, -t e_2$ và cặp $-s e_1, t e_2$ cho $g = 0$ trong ba góc phần tư mở còn lại. Vậy $g = 0$, tức là $h_K = h_{aL}$, và theo phần 4 của @prop:cbod-support-rules, $K = aL$. Trước phép tịnh tiến, điều này có nghĩa là $K = aL - x$, một ảnh tịnh tiến của $aL$.
 :::
@@ -100,7 +100,7 @@ Quay ba vectơ một góc $90^\circ$ ngược chiều kim đồng hồ và đặ
 ::: solution exr:alfe-waerden
 Với $k = 2$, các tổng hàng và tổng cột buộc ma trận có các hàng $(a, 1 - a)$ và $(1 - a, a)$ với $0 \le a \le 1$. Vĩnh thức của nó là $a^2 + (1 - a)^2 = \frac12 + 2 (a - \frac12)^2 \ge \frac12 = 2!/2^2$, với dấu bằng chỉ khi $a = \frac12$.
 
-Cho $k = 3$. Mỗi vị trí $(i, j)$ nằm trên đúng một hoán vị chẵn và trên đúng một hoán vị lẻ. Gọi $S_1, S_2, S_3$ là tổng các phần tử trên ba hoán vị chẵn, và $T_1, T_2, T_3$ là các tổng trên ba hoán vị lẻ. Đặt $x_p = (S_p - 1)/3$ và $y_q = (T_q - 1)/3$. Tổng của mọi phần tử bằng $3$, nên $\sum_p x_p = \sum_q y_q = 0$. Cho vị trí $(i, j)$ nằm trên hoán vị chẵn thứ $p$ và hoán vị lẻ thứ $q$. Hai vị trí còn lại của mỗi hoán vị đó là bốn vị trí nằm ngoài hàng $i$ và cột $j$, và các phần tử ở đó có tổng $3 - 1 - 1 + a_{ij}$. Vậy $S_p + T_q = 2a_{ij} + 1 + a_{ij}$, tức là $a_{ij} = \frac13 + x_p + y_q$.
+Cho $k = 3$. Mỗi vị trí $(i, j)$ nằm trên đúng một hoán vị chẵn và trên đúng một hoán vị lẻ. Gọi $S_1, S_2, S_3$ là tổng các phần tử trên ba hoán vị chẵn, và $T_1, T_2, T_3$ là các tổng trên ba hoán vị lẻ. Đặt $x_p = (S_p - 1)/3$ và $y_q = (T_q - 1)/3$. Tổng của mọi phần tử bằng $3$, nên $\sum_p x_p = \sum_q y_q = 0$. Cho vị trí $(i, j)$ nằm trên hoán vị chẵn thứ $p$ và hoán vị lẻ thứ $q$. Hai hoán vị khác nhau của ba phần tử mà trùng nhau tại hai vị trí thì trùng nhau tại cả ba vị trí, nên hai hoán vị này chỉ có chung vị trí $(i, j)$. Vậy hai vị trí còn lại của mỗi hoán vị đó là bốn vị trí nằm ngoài hàng $i$ và cột $j$, và các phần tử ở đó có tổng $3 - 1 - 1 + a_{ij}$. Vậy $S_p + T_q = 2a_{ij} + 1 + a_{ij}$, tức là $a_{ij} = \frac13 + x_p + y_q$.
 
 Hoán vị chẵn thứ $p$ gặp mỗi hoán vị lẻ tại một vị trí. Vậy tích của nó là $\prod_q (c + y_q) = c^3 - \frac12 c \lVert y \rVert^2 + y_1 y_2 y_3$ với $c = \frac13 + x_p$, vì từ $\sum_q y_q = 0$ suy ra $y_1 y_2 + y_2 y_3 + y_3 y_1 = -\frac12 \lVert y \rVert^2$. Dùng đẳng thức $\sum_p x_p^3 = 3 x_1 x_2 x_3$, ta được tổng theo $p$ là $\frac19 + \lVert x \rVert^2 + 3 x_1 x_2 x_3 - \frac12 \lVert y \rVert^2 + 3 y_1 y_2 y_3$. Cộng thêm tổng tương tự cho các hoán vị lẻ:
 $$ \operatorname{per}(A) = \tfrac29 + \big( \tfrac12 \lVert x \rVert^2 + 6 x_1 x_2 x_3 \big) + \big( \tfrac12 \lVert y \rVert^2 + 6 y_1 y_2 y_3 \big) . $$

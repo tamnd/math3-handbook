@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.17pt" height="164.94pt" viewBox="0 0 339.17 164.94">
 <!-- figure g26-alfe-cut-cube from figs/G26/g26-alfe-cut-cube.py, function cutcube; fig:alfe-cut-cube -->
-<metadata id="m3-figure">{"name": "g26-alfe-cut-cube", "source": "figs/G26/g26-alfe-cut-cube.py", "function": "cutcube", "labels": ["fig:alfe-cut-cube"], "sha256": "a4c2d016e68003fee4d15d305c95591d67b26b808c6f366c34eebafd8c150eba", "alt": "Two panels, each a cube seen from above and in front. Left: the unit cube Q with its front top corner marked 0. Right: the same cube with this corner cut off by a plane; the cut is a shaded triangle, the removed corner is drawn with dashed edges, and an arrow from the triangle points out of it toward the removed corner."}</metadata>
+<metadata id="m3-figure">{"name": "g26-alfe-cut-cube", "source": "figs/G26/g26-alfe-cut-cube.py", "function": "cutcube", "labels": ["fig:alfe-cut-cube"], "sha256": "b14bc3ec130fb24154f73f5fed2ba5c341ebb5135ce380ea028b56fee5c793ab", "alt": "Two panels, each a cube seen from above and in front. Left: the unit cube Q with its front top corner marked 0. Right: the same cube with this corner cut off by a plane; the cut is a shaded triangle, the removed corner is drawn with dashed edges, and an arrow from the triangle points out of it toward the removed corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -116,7 +116,7 @@
 </g>
 <path fill="#1f2328" d="M 106.79 35.45 C 106.79 34.52 106.03 33.77 105.1 33.77 C 104.16 33.77 103.41 34.52 103.41 35.45 C 103.41 36.39 104.16 37.14 105.1 37.14 C 106.03 37.14 106.79 36.39 106.79 35.45 Z M 106.79 35.45 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="109.105" y="31.357"/>
+<use xlink:href="#glyph-0-0" x="110.066" y="38.138"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="9.258" y="69.36"/>
@@ -190,7 +190,7 @@
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 324.57 -104.85 L 324.57 -41.78 " transform="matrix(0.998, 0, 0, -0.998, -21.163, -1.872)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 326.26 -41.78 C 326.26 -40.85 325.51 -40.09 324.57 -40.09 C 323.64 -40.09 322.88 -40.85 322.88 -41.78 C 322.88 -42.72 323.64 -43.48 324.57 -43.48 C 325.51 -43.48 326.26 -42.72 326.26 -41.78 Z M 326.26 -41.78 " transform="matrix(0.998, 0, 0, -0.998, -21.163, -1.872)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="293.487" y="42.493"/>
+<use xlink:href="#glyph-0-0" x="306.624" y="49.274"/>
 </g>
 <g fill="#6e962c">
 <use xlink:href="#glyph-0-2" x="326.601" y="8.707"/>

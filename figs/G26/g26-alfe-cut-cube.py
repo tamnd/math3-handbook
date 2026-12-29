@@ -69,14 +69,14 @@ ALT = ("Two panels, each a cube seen from above and in front. Left: the unit cub
 def cutcube(a, b):
     for f in CUBE:
         a.polygon3([flip(p) for p in f], fill="light", k=0.7, opacity=0.5, edge="ink", width=0.7)
-    a.point(flip((0, 0, 0)), "0", pos="above right")
+    a.point(flip((0, 0, 0)), "0", pos="right")
     a.label(flip((0.5, 1.0, 0.5)), "Q", pos="left")
     for f in faces_L(C)[:-1]:
         b.polygon3([flip(p) for p in f], fill="light", k=0.7, opacity=0.5, edge="ink", width=0.7)
     b.polygon3([flip(p) for p in TRI], fill="accent", k=0.6, opacity=0.8, edge="accent", width=0.9)
     for p in TRI:
         b.segment3(flip(p), flip((0, 0, 0)), color="muted", width=0.6, dash="dashed")
-    b.point(flip((0, 0, 0)), "0", pos="left", hollow=True)
+    b.point(flip((0, 0, 0)), "0", pos="below right", hollow=True)
     tip = tuple(x - 1.0 / math.sqrt(3) for x in CENTER)
     b.arrow3(flip(CENTER), flip(tip), color="accent", label="u", pos="above")
     b.label(flip((0.5, 1.0, 0.5)), "L", pos="left")

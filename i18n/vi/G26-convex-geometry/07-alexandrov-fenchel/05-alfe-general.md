@@ -29,7 +29,7 @@ Bất đẳng thức có một dạng mà ta dùng được trong tổ hợp. Tr
 $$ abc + 2(ab + bc + ca) \, t + \pi(a + b + c) \, t^2 + \tfrac{4\pi}{3} t^3 , $$
 và @eq:mixv-steiner cho $W_0 = 6$, $W_1 = 22/3$, $W_2 = 2\pi$ và $W_3 = 4\pi/3$. Khi đó
 $$ W_1^2 = \tfrac{484}{9} \approx 53.8 \ge W_0 W_2 \approx 37.7 , \qquad W_2^2 \approx 39.5 \ge W_1 W_3 \approx 30.7 . $$
-Vậy mỗi số hạng ở giữa không nhỏ hơn trung bình nhân của hai số hạng láng giềng của nó. @fig:alfe-sequence vẽ bốn số này và các lôgarit của chúng. Các điểm ứng với các lôgarit nằm trên một đường gấp khúc lõm.
+Vậy mỗi số hạng ở giữa không nhỏ hơn trung bình nhân của hai số hạng kề nó. @fig:alfe-sequence vẽ bốn số này và các lôgarit của chúng. Các điểm ứng với các lôgarit nằm trên một đường gấp khúc lõm.
 
 ::: figure fig:alfe-sequence {fig=g26-alfe-sequence width=0.9}
 Các tích phân quermass của hộp có các cạnh $1$, $2$ và $3$. (a) Các số $W_0, \dots, W_3$. (b) Các số $\log W_j$, nối bằng một đường gấp khúc. Đường gấp khúc này lõm, nên dãy là dãy lõm loga.
@@ -76,7 +76,7 @@ Cho $K$ là một vật thể lồi trong $\mathbb{R}^n$, và cho $0 \le i < j <
 Áp dụng @cor:alfe-log-concave với $m = n$ và $L = B$. Khi đó $a_j = W_j(K)$.
 :::
 
-Với $i = 0$, $j = 1$ và $k = n$, hệ quả nói rằng $W_1^n \ge \operatorname{vol}(K)^{n-1} \kappa_n$. Đây là bất đẳng thức đẳng chu của @sec:mixv-steiner. Trường hợp này đã được suy ra từ @thm:mixv-first với $L = B$. Các trường hợp khác là mới. Với một hộp có các cạnh $a$, $b$ và $c$, đặt $e_1 = a + b + c$, $e_2 = ab + bc + ca$ và $e_3 = abc$. Khi đó $W_1 = 2e_2/3$ và $W_2 = \pi e_1 / 3$, và $W_1^2 \ge W_0 W_2$ trở thành $4 e_2^2 \ge 3\pi e_1 e_3$. Bất đẳng thức Newton $e_2^2 \ge 3 e_1 e_3$ mạnh hơn, vì $3\pi < 12$.
+Với $i = 0$, $j = 1$ và $k = n$, hệ quả nói rằng $W_1^n \ge \operatorname{vol}(K)^{n-1} \kappa_n$. Đây là bất đẳng thức đẳng chu của @sec:mixv-steiner. Trường hợp này đã suy ra được từ @thm:mixv-first với $L = B$. Các trường hợp khác là mới. Với một hộp có các cạnh $a$, $b$ và $c$, đặt $e_1 = a + b + c$, $e_2 = ab + bc + ca$ và $e_3 = abc$. Khi đó $W_1 = 2e_2/3$ và $W_2 = \pi e_1 / 3$, và $W_1^2 \ge W_0 W_2$ trở thành $4 e_2^2 \ge 3\pi e_1 e_3$. Bất đẳng thức Newton $e_2^2 \ge 3 e_1 e_3$ mạnh hơn, vì $3\pi < 12$.
 
 ## Bất đẳng thức Brunn-Minkowski tổng quát
 

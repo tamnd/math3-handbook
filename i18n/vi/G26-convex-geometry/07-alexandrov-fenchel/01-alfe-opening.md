@@ -30,7 +30,7 @@ Vế phải có nghĩa với mọi vectơ $x = (a, b)$ và $y = (c, d)$ của $\
 $$ M = \begin{bmatrix} 0 & 1/2 \\ 1/2 & 0 \end{bmatrix} , $$
 có các trị riêng $1/2$ và $-1/2$. Trong các tọa độ $s = (a + b)/2$ và $r = (a - b)/2$ ta có $Q(x, x) = ab = s^2 - r^2$. Dạng này dương trên đường thẳng chứa $(1, 1)$ và âm trên đường thẳng chứa $(1, -1)$.
 
-Hãy xem lại @fig:alfe-rectangles. Phần (b) của nó vẽ mặt phẳng của các vectơ $(a, b)$. Các hình chữ nhật có diện tích $2$ nằm trên hypebol $ab = 2$, và các hình chữ nhật có diện tích dương lấp đầy góc phần tư $a, b > 0$, nằm trong nón $Q(x, x) > 0$. Đoạn thẳng từ $K$ tới $L$ nằm phía trên hypebol: trung điểm $(3/2, 3/2)$ của nó có diện tích $9/4 > 2$.
+Hãy xem lại @fig:alfe-rectangles. Phần (b) của nó vẽ mặt phẳng của các vectơ $(a, b)$. Các hình chữ nhật có diện tích $2$ nằm trên đường hypebol $ab = 2$, và các hình chữ nhật có diện tích dương lấp đầy góc phần tư $a, b > 0$, nằm trong nón $Q(x, x) > 0$. Đoạn thẳng từ $K$ tới $L$ nằm phía trên hypebol: trung điểm $(3/2, 3/2)$ của nó có diện tích $9/4 > 2$.
 
 ## Bất đẳng thức Cauchy-Schwarz đảo chiều
 
