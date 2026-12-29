@@ -9333,3 +9333,9 @@
     vi: [các bảng nghịch đảo]
   home: F12/02-mesopotamia-and-egypt/02-meso-sexagesimal
   prerequisites: [reciprocal, sexagesimal-place-value]
+- id: cut-and-paste-geometry
+  term:
+    en: cut-and-paste geometry
+    vi: hình học cắt và ghép
+  home: F12/02-mesopotamia-and-egypt/04-meso-cut-and-paste
+  prerequisites: [completing-the-square]
