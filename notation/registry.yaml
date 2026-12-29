@@ -267,6 +267,9 @@ symbols:
     concept: identity-matrix
     volume: A1
     local:
+      - scope: G24/05-triangle-circles
+        meaning: 'the excentre opposite A, the centre of the excircle opposite A, as I_a; also I_b and I_c'
+        concept: excentre
       - scope: C8/10-liouville-arnold
         meaning: the action variable I_j, the integral of p dq over gamma_j, divided by 2 pi
       - scope: A7/13-groebner-bases
@@ -1949,6 +1952,9 @@ symbols:
         meaning: the projective closure of an affine variety X, as \overline{X}
       - scope: N12
         meaning: the closure of a closable operator A
+      - scope: G24
+        meaning: 'the directed length from A to B on a line with a ruler, as \overline{AB}'
+        concept: directed-length
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -2297,6 +2303,9 @@ symbols:
       - scope: F8
         meaning: 'elementary equivalence of two structures: they make the same sentences true'
         concept: elementary-equivalence
+      - scope: G24
+        meaning: 'equal up to a multiple of 180^\circ, between directed angles'
+        concept: directed-angle
   - latex: '. \colon . \to .'
     meaning: a function from a domain to a codomain, as in f \colon A \to B
     concept: function
@@ -8806,6 +8815,9 @@ symbols:
     concept: hyperbolic-reflection
     volume: G2
     local:
+      - scope: G24/05-triangle-circles
+        meaning: 'the radius of the excircle opposite A, as r_a; also r_b and r_c'
+        concept: excircle
       - meaning: the reflection x to x - 2 B(x, v)/B(v, v) v of a symmetric bilinear form B in an anisotropic vector v, as r_v
         scope: G2/12-erlangen
       - scope: G5/06-singular-homology
@@ -19256,6 +19268,9 @@ symbols:
     meaning: 'the oriented excess of a set E in the ball B(x, r) for the unit vector \nu, as \mathbf{e}(E; x, r, \nu)'
     concept: epsilon-regularity-theorem
     volume: N20
+    local:
+      - scope: G24/07-lengths-sines
+        meaning: 'the unit vector (\cos\theta, \sin\theta) at the angle \theta, as \mathbf{e}(\theta)'
   - latex: '\Theta_\infty(.)'
     meaning: 'the density at infinity of the boundary of a perimeter minimizer E in the whole space, as \Theta_\infty(E)'
     concept: minimizing-cone
@@ -19551,6 +19566,9 @@ symbols:
         meaning: 'the chance given the data, for draws from the empirical law'
       - scope: P7/07-empirical-processes
         meaning: 'the outer probability of an event, as P^*(A)'
+      - scope: G24/07-lengths-sines
+        meaning: 'the isogonal conjugate of a point P off the side lines of a triangle, as P^*'
+        concept: isogonal-conjugate
   - latex: 'P_\theta^T'
     meaning: 'the law of the statistic T under P_\theta'
     volume: P7
@@ -21855,6 +21873,15 @@ symbols:
   - latex: '\int_X'
     meaning: 'the degree of the part of dimension 0 of a cycle class on a proper scheme X over a field'
     volume: G14
+  # G24 Olympiad Geometry, Chapter 1
+  - latex: '\measuredangle(., .)'
+    meaning: 'the directed angle from the first line to the second, modulo 180^\circ'
+    concept: directed-angle
+    volume: G24
+  - latex: '\measuredangle .'
+    meaning: 'the directed angle \measuredangle ABC = \measuredangle(BA, BC) at the vertex B'
+    concept: directed-angle
+    volume: G24
   # D9 Boolean Functions, Chapter 1
   - latex: '\{-1, 1\}^n'
     meaning: 'the Boolean cube of dimension n with the uniform probability'
@@ -22000,3 +22027,22 @@ symbols:
     meaning: 'the one-sided directional derivative of a convex function f at x along d, as f''(x; d)'
     concept: directional-derivative
     volume: C17
+  # G24 Olympiad Geometry, Chapter 3
+  - latex: '\operatorname{pow}(., .)'
+    meaning: 'the power |OP|^2 - \rho^2 of a point P with respect to a circle with centre O and radius \rho, as \operatorname{pow}(P, \Gamma)'
+    concept: power-of-a-point
+    volume: G24
+  # G24 Olympiad Geometry, Chapter 4
+  - latex: '[ABC]'
+    meaning: 'the signed area of the triangle ABC, positive when A, B, C run counterclockwise'
+    concept: signed-area-of-triangle
+    volume: G24
+  # G24 Olympiad Geometry, Chapter 9
+  - latex: '(. : . : .)'
+    meaning: 'the point with barycentric coordinates x, y, z up to a common factor, as (x : y : z)'
+    concept: barycentric-coordinates
+    volume: G24
+  - latex: 'S_A'
+    meaning: 'the Conway number (b^2 + c^2 - a^2)/2 of a triangle ABC, and S_B, S_C in the same way'
+    concept: barycentric-coordinates
+    volume: G24
