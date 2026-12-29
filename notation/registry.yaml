@@ -1113,6 +1113,8 @@ symbols:
       - scope: A15/07-fitting-subgroups
         meaning: 'the solvable radical of a finite group G, its largest solvable normal subgroup, as R(G)'
         concept: solvable-radical
+      - scope: G26/08-isoperimetric
+        meaning: 'the circumradius of a convex body K, as R(K)'
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -2986,6 +2988,8 @@ symbols:
         meaning: the Stirling number of the second kind, as S(n, k)
       - scope: G26/06-mixed-volumes
         meaning: 'the mixed area measure of n - 1 convex bodies, as S(K_1, ..., K_{n-1}, .), and the surface area of a convex body K, as S(K) = nW_1(K)'
+      - scope: G26/08-isoperimetric
+        meaning: 'the surface area nV(K[n-1], B) of a convex body K, as S(K)'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -3266,6 +3270,8 @@ symbols:
         meaning: 'the concentration function of a metric space with a probability measure'
       - scope: G17/08-property-t
         meaning: 'an affine isometric action of a group on a Hilbert space, as \alpha(g)'
+      - scope: G26/08-isoperimetric
+        meaning: 'the Fraenkel asymmetry of a set E of finite volume, as \alpha(E)'
   # D1 Discrete Mathematics, Chapter 15
   - latex: 'H_{.}'
     meaning: the n-th harmonic number 1 + 1/2 + ... + 1/n
@@ -3873,6 +3879,8 @@ symbols:
         meaning: 'the largest exponent whose coefficients in two codes of ordinals differ, as \delta(\alpha, \beta)'
       - scope: C7/03-paths-trees
         meaning: 'the distance from the vertex s to the vertex v, as \delta(s, v); the set of the edges between different classes of a partition, as \delta(\mathcal{P}); the set of the edges with exactly one end in U, as \delta(U)'
+      - scope: G26/08-isoperimetric
+        meaning: 'the isoperimetric deficit of a convex body K, as \delta(K)'
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -4550,6 +4558,8 @@ symbols:
         meaning: 'the detection boundary for few weak effects, as \rho(\beta)'
       - scope: N23/10-laplace-transform
         meaning: 'the integral of e^{-s_0 u} f(u) over [t, \infty), as \rho(t)'
+      - scope: G26/08-isoperimetric
+        meaning: 'the largest norm of a point of a convex body K, as \rho(K)'
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -4613,6 +4623,8 @@ symbols:
         meaning: 'the vectors x with x(S) at most f(S) for all S, as P(f)'
       - scope: G16/11-capacities-hofer
         meaning: 'the polydisc of the z with \pi|z_j|^2 < a_j for all j, as P(a_1, ..., a_n)'
+      - scope: G26/08-isoperimetric
+        meaning: 'the perimeter of a Borel set E, as P(E)'
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -8674,6 +8686,8 @@ symbols:
         concept: matroid-rank-function
       - scope: N24/09-wiener-hopf
         meaning: 'the resolvent kernel of a Wiener-Hopf operator, as r(x, y)'
+      - scope: G26/08-isoperimetric
+        meaning: 'the inradius of a convex body K, as r(K)'
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -21933,6 +21947,10 @@ symbols:
   - latex: 'K - K'
     meaning: 'the difference body of a convex body K, the set of the differences x - y with x, y in K'
     concept: difference-body
+    volume: G26
+  # G26 Convex Geometry, Chapter 8
+  - latex: '\operatorname{St}_u K'
+    meaning: 'the Steiner symmetral of a convex body K in the direction of a unit vector u'
     volume: G26
   # D9 Boolean Functions, Chapter 1
   - latex: '\{-1, 1\}^n'
