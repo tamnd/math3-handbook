@@ -1,0 +1,12 @@
+key: rockafellar1968
+type: article
+authors: [R. T. Rockafellar]
+title: Integrals which are convex functionals
+journal: Pacific Journal of Mathematics
+volume: 24
+number: 3
+year: 1968
+pages: 525-539
+doi: 10.2140/pjm.1968.24.525
+open: true
+note: Introduces decomposable spaces of measurable functions. Theorem 2 shows that the conjugate of a convex integral functional on such a space is the integral functional of the conjugate integrand.

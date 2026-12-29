@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-bsm-hedging-error.py in Vietnamese.
+alt:
+  p6-bsm-hedging-error: "Ba khung vẽ các biểu đồ tần suất, (a) cho 12, (b) cho 52 và (c) cho 252 thời điểm tái cân bằng, với cùng một trục ngang từ -6 đến 6. Cả ba có tâm tại 0. Biểu đồ thứ nhất rộng và thấp, cao tới khoảng 0.27; biểu đồ thứ hai hẹp hơn và cao hơn, tới khoảng 0.54; biểu đồ thứ ba là một đỉnh nhọn cao và hẹp ở gần 0, cao hơn 1 một chút. Có 59 sai số của khung (a) và 2 sai số của khung (b) nằm ngoài đoạn từ -6 đến 6; chúng không được vẽ."

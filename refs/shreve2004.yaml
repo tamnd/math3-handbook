@@ -1,0 +1,10 @@
+key: shreve2004
+type: book
+authors: [Steven E. Shreve]
+title: "Stochastic Calculus for Finance II: Continuous-Time Models"
+publisher: Springer
+series: Springer Finance
+year: 2004
+isbn: 978-0-387-40101-0
+open: false
+note: A text on Brownian motion, the Itô integral and Girsanov's theorem for finance; Chapters 4 and 5 derive the equation and the formula of Black and Scholes, the martingale measure and the fundamental theorems of asset pricing.

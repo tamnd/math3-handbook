@@ -7,7 +7,11 @@ prerequisites: [D4]
 lean_lib: D9
 chapters:
   - 01-fourier-expansion
+  - 02-influences
+  - 03-degree-and-sensitivity
+  - 04-noise-stability
+  - 05-testing-and-learning
 source: content/D9-boolean-functions/volume.yaml
-source_hash: "6bf0cbdb"
+source_hash: "b2e96b9d"
 translator: agent
 reviewed_by: ""

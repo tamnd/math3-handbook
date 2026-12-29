@@ -2003,7 +2003,7 @@ volumes:
     budget: 400
     prerequisites: [D2, D3]
     msc: ["06A", "06B", "06C", "05B", "52C"]
-    status: planned
+    status: writing
   - code: D14
     title: Computational Complexity
     slug: computational-complexity
@@ -2021,7 +2021,7 @@ volumes:
     budget: 400
     prerequisites: [D4, D12, P4]
     msc: ["68W", "68Q", "60J"]
-    status: planned
+    status: writing
   - code: D16
     title: Pseudorandomness
     slug: pseudorandomness

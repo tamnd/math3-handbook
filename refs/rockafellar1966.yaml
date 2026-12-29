@@ -1,0 +1,12 @@
+key: rockafellar1966
+type: article
+authors: [R. T. Rockafellar]
+title: Characterization of the subdifferentials of convex functions
+journal: Pacific Journal of Mathematics
+volume: 17
+number: 3
+year: 1966
+pages: 497-510
+doi: 10.2140/pjm.1966.17.497
+open: true
+note: States that on a Banach space the subdifferentials of the lower semicontinuous proper convex functions are exactly the maximal cyclically monotone relations, and that the subdifferential determines the function up to a constant. The paper of 1970 (rockafellar1970b) closes a gap in the proof. Verified through the Crossref record and the text.

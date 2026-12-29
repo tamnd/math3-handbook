@@ -1,0 +1,6 @@
+# The labels of figs/D9/d9-nstb-circle.py in Vietnamese. The labels are short, since the columns are narrow.
+'voter 1': 'người 1'
+'voter 2': 'người 2'
+'voter 3': 'người 3'
+alt:
+  d9-nstb-circle: "Bên trái: ba cột với các tiêu đề người 1, người 2 và người 3, tức là ba người bỏ phiếu. Mỗi cột liệt kê ba ứng viên từ trên xuống dưới: a, b, c; rồi b, c, a; rồi c, a, b. Bên phải: một tam giác với ứng viên a ở đỉnh trên, b ở góc dưới bên phải và c ở góc dưới bên trái. Các mũi tên đi từ a đến b, từ b đến c và từ c đến a, và mỗi mũi tên có nhãn 2 : 1."

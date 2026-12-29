@@ -1,0 +1,12 @@
+key: blackscholes1973
+type: article
+authors: [Fischer Black, Myron Scholes]
+title: The Pricing of Options and Corporate Liabilities
+journal: Journal of Political Economy
+volume: 81
+issue: 3
+year: 1973
+pages: 637-654
+doi: 10.1086/260062
+open: false
+note: Prices a European call on a stock that follows geometric Brownian motion, by a portfolio of the stock and the option that carries no risk; derives the partial differential equation and its solution, the formula of Black and Scholes.

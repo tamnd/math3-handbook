@@ -1,0 +1,8 @@
+# The labels of figs/D9/d9-infl-total.py in Vietnamese.
+'parity': 'hàm chẵn lẻ'
+'majority': 'hàm đa số'
+'tribes': 'hàm bộ lạc'
+'dictator': 'hàm độc tài'
+'AND': 'AND'
+alt:
+  d9-infl-total: "Đồ thị của tổng độ ảnh hưởng theo n, với n từ 1 đến 40. Một đường thẳng của hàm chẵn lẻ đi lên dốc từ điểm (1, 1) và bị cắt ở độ cao 6, tại n = 6. Các chấm của hàm đa số tại các n lẻ đi lên chậm dọc theo một đường cong nét đứt, đến khoảng 5 tại n = 39. Ba chấm vuông của hàm bộ lạc tại n = 4, 15 và 40 đi lên chậm hơn, đến khoảng 2.8. Một đường nằm ngang ở độ cao 1 là hàm độc tài. Các chấm của AND giảm từ 1 về 0."

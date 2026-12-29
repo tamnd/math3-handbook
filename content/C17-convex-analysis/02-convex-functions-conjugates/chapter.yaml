@@ -1,0 +1,5 @@
+title: Convex functions and conjugates
+budget: 33
+concepts: [proper-convex-function, lower-semicontinuous-function, fenchel-moreau-theorem, infimal-convolution, recession-function, convex-integral-functional]
+figures: [c17-lcvf-partner, c17-lcvf-minorants, c17-lcvf-biconjugate, c17-lcvf-inf-conv, c17-lcvf-recession, c17-lcvf-strong-smooth]
+sources: [fenchel1949, rockafellar1968, rockafellar1974, ekelandtemam1999, zalinescu2002, bauschkecombettes2017, bauschkecombettes2009, rockafellar1998, baillonhaddad1977, lucet1997]

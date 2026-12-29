@@ -1,0 +1,12 @@
+key: delbaenschachermayer1994
+type: article
+authors: [Freddy Delbaen, Walter Schachermayer]
+title: A general version of the fundamental theorem of asset pricing
+journal: Mathematische Annalen
+volume: 300
+issue: 1
+year: 1994
+pages: 463-520
+doi: 10.1007/BF01450498
+open: false
+note: Proves that a locally bounded semimartingale price process satisfies no free lunch with vanishing risk if and only if there is an equivalent local martingale measure.

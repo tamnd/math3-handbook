@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-nstb-curves.py in Vietnamese.
+alt:
+  d9-nstb-curves: "Một đồ thị của độ ổn định với nhiễu theo rho, từ -1 đến 1, với năm đường cong lẻ đi qua gốc tọa độ và các điểm (-1, -1) và (1, 1). Hàm độc tài là đường chéo thẳng. Hàm chẵn lẻ của ba bit là đường bậc ba dẹt. Hàm đa số của 3 bit và hàm đa số của 9 bit nằm giữa hai đường này, và đường cong của hàm đa số của 9 bit nằm gần một đường arcsin nét đứt, đường này dốc ở hai đầu. Một bảng chú thích ở góc dưới bên phải gọi tên năm đường cong."
