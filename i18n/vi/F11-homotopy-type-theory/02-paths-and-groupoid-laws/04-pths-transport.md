@@ -25,7 +25,7 @@ $$\mathrm{transport}^Q(p, g(x, u)) = g(y, \mathrm{transport}^P(p, u)).$$
 Phần 1 và phần 2 có trong @prop:idty-transport. Ở phần 1, ta dùng quy nạp đường có gốc theo $q$. Khi $q \equiv \mathrm{refl}_y$, cả hai vế đều rút gọn về $p_*(u)$, vì $p \bullet \mathrm{refl} \equiv p$, nên $\mathrm{refl}$ chứng minh phần này. Ở các phần 2, 3 và 4, ta dùng quy nạp đường theo $p$ hoặc theo $e$. Với đường thứ hai của phần 2, ta chứng minh phát biểu cho mọi $v : P(y)$, vì $y$ thay đổi. Tại $\mathrm{refl}$, cả hai vế rút gọn về cùng một hạng thức: về $u$ và $v$ ở phần 2, vì $\mathrm{refl}^{-1} \equiv \mathrm{refl}$. Chúng rút gọn về $w$ ở phần 3, vì $\mathrm{ap}_f(\mathrm{refl}) \equiv \mathrm{refl}$, và về $g(x, u)$ ở phần 4. Vậy $\mathrm{refl}$ chứng minh từng phần.
 :::
 
-Theo phần 2, ánh xạ $p_* : P(x) \to P(y)$ có nghịch đảo hai phía $(p^{-1})_*$. Vậy nó là một tương đương: dữ liệu của @def:idty-equivalence là $(p^{-1})_*$, vừa làm nghịch đảo bên trái vừa làm nghịch đảo bên phải, cùng hai đường của phần 2.
+Theo phần 2, ánh xạ $p_* : P(x) \to P(y)$ có nghịch đảo hai phía $(p^{-1})_*$. Vậy nó là một tương đương: dữ liệu của @def:idty-equivalence là $(p^{-1})_*$, vừa làm nghịch đảo trái vừa làm nghịch đảo phải, cùng hai đường của phần 2.
 
 ::: example ex:pths-vectors (Các vectơ dọc theo một đường giữa các độ dài)
 Cố định một kiểu $B$. Định nghĩa $\mathrm{Vec} : \mathbb{N} \to \mathcal{U}$ bằng đệ quy: $\mathrm{Vec}(0) := \mathbf{1}$ và $\mathrm{Vec}(\mathrm{succ}(n)) := B \times \mathrm{Vec}(n)$. Định nghĩa $\mathrm{add}(m, n)$ bằng đệ quy theo $n$: $\mathrm{add}(m, 0) := m$ và $\mathrm{add}(m, \mathrm{succ}(n)) := \mathrm{succ}(\mathrm{add}(m, n))$. Khi đó $\mathrm{add}(m, 0) \equiv m$, nhưng $\mathrm{add}(0, n)$ bị kẹt khi $n$ là một biến.

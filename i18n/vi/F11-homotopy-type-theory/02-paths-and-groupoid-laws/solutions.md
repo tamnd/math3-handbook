@@ -32,7 +32,7 @@ reviewed_by: ""
 ::: answer chk:pths-transport
 
 1. Kết quả là $q$, theo quy tắc tính của phép vận chuyển, $\mathrm{transport}^P(\mathrm{refl}_x, u) \equiv u$. Nó khớp với phần 2 của @thm:pths-transport-paths, vì $q \bullet \mathrm{refl}_x \equiv q$.
-2. Nó là $\mathrm{transport}^P(p, u) = v$, một đường trong $B$. Kiểu này không bằng $u = v$ theo định nghĩa, nhưng @exr:pths-transport-const cho một đường $c : \mathrm{transport}^P(p, u) = u$, nên hai kiểu tương đương với nhau. Các ánh xạ $t \mapsto c^{-1} \bullet t$ và $t \mapsto c \bullet t$ đi theo hai chiều, và $\mathrm{assoc}$, các luật nghịch đảo và $\mathrm{lu}$ chỉ ra rằng mỗi ánh xạ là nghịch đảo bên trái và cũng là nghịch đảo bên phải của ánh xạ kia.
+2. Nó là $\mathrm{transport}^P(p, u) = v$, một đường trong $B$. Kiểu này không bằng $u = v$ theo định nghĩa, nhưng @exr:pths-transport-const cho một đường $c : \mathrm{transport}^P(p, u) = u$, nên hai kiểu tương đương với nhau. Các ánh xạ $t \mapsto c^{-1} \bullet t$ và $t \mapsto c \bullet t$ đi theo hai chiều, và $\mathrm{assoc}$, các luật nghịch đảo và $\mathrm{lu}$ chỉ ra rằng mỗi ánh xạ là nghịch đảo trái và cũng là nghịch đảo phải của ánh xạ kia.
 3. Nó cho $\mathrm{transport}^{z \mapsto z = z}(q, q) = (q^{-1} \bullet q) \bullet q$. Nhờ luật nghịch đảo và $\mathrm{lu}$, vế phải bằng $q$.
 :::
 
@@ -94,7 +94,7 @@ Ta chứng minh khẳng định cho mọi $w, w' : A \times B$, với hai nhân 
 3. $D(E(e)) = e$. Theo quy nạp đường có gốc theo $e$, ta lấy $e \equiv \mathrm{refl}_w$. Nhờ hàm khử của $\Sigma$ áp dụng cho $w$, ta lấy $w \equiv (a, b)$. Khi đó $E(\mathrm{refl}) \equiv (\mathrm{refl}_a, \mathrm{refl}_b)$, và $D$ của cặp này là $\mathrm{refl}_{(a, b)}$. Vậy $\mathrm{refl}$ chứng minh phần này.
 4. $E(D(s, t)) = (s, t)$. Với các phép quy về như ở bước 2, $D(\mathrm{refl}, \mathrm{refl}) \equiv \mathrm{refl}$ và $E(\mathrm{refl}) \equiv (\mathrm{refl}, \mathrm{refl})$. Vậy $\mathrm{refl}$ chứng minh phần này.
 
-Do đó $D$ vừa là nghịch đảo bên trái vừa là nghịch đảo bên phải của $E$, với các họ đường của bước 3 và bước 4. Đó là dữ liệu của @def:idty-equivalence.
+Do đó $D$ vừa là nghịch đảo trái vừa là nghịch đảo phải của $E$, với các họ đường của bước 3 và bước 4. Đó là dữ liệu của @def:idty-equivalence.
 :::
 
 ::: solution exr:pths-transport-fixed-end

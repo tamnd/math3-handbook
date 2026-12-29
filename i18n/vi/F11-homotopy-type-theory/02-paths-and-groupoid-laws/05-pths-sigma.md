@@ -26,7 +26,7 @@ Với $w, w' : S$, có các ánh xạ $\mathrm{split} : (w = w') \to \mathrm{Pai
 
 *Hợp thành thứ hai.* Ta chỉ ra rằng $\mathrm{split}(\mathrm{pair}^{=}(r)) = r$ với $r : \mathrm{Pair}(w, w')$. Như trong định nghĩa của $\mathrm{pair}^{=}$, ta có thể lấy $w \equiv (x, u)$, $w' \equiv (y, v)$ và $r \equiv (p, q)$, rồi $p \equiv \mathrm{refl}_x$ và $q \equiv \mathrm{refl}_u$. Vế trái là $\mathrm{split}(\mathrm{refl}_{(x, u)}) \equiv (\mathrm{refl}_x, \mathrm{refl}_u)$, chính là vế phải. Vậy $\mathrm{refl}$ chứng minh mục tiêu.
 
-Do đó $\mathrm{pair}^{=}$ vừa là nghịch đảo bên trái vừa là nghịch đảo bên phải của $\mathrm{split}$, với hai họ đường đã dựng ở trên. Đó là dữ liệu của @def:idty-equivalence.
+Do đó $\mathrm{pair}^{=}$ vừa là nghịch đảo trái vừa là nghịch đảo phải của $\mathrm{split}$, với hai họ đường đã dựng ở trên. Đó là dữ liệu của @def:idty-equivalence.
 :::
 
 Thành phần thứ nhất của $\mathrm{split}(e)$ là $\mathrm{ap}_{\mathrm{pr}_1}(e)$ sai khác một đường. Để thấy điều này, chỉ cần một lần quy nạp đường theo $e$. Chứng minh trên không hề cần tới công thức này, và nhờ vậy mọi hợp thành trong đó đều tính được.
