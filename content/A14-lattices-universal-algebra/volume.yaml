@@ -7,3 +7,4 @@ prerequisites: [A4, F2, G1]
 lean_lib: A14
 chapters:
   - 01-lattices-and-closure
+  - 02-modular-distributive-lattices

@@ -2771,6 +2771,8 @@ symbols:
     concept: interval
     volume: N1
     local:
+      - scope: A14/02-modular-distributive-lattices
+        meaning: 'the interval of the x with u <= x <= v in a lattice, as [u, v]'
       - scope: F6/10-monoidal-closed
         meaning: the internal hom of two objects A and B of a closed monoidal category
       - scope: A3
@@ -3008,6 +3010,8 @@ symbols:
     concept: upper-sum
     volume: N1
     local:
+      - scope: A14/02-modular-distributive-lattices
+        meaning: 'the family of the nonempty sets S with f(1_S) = 1, for a monotone Boolean function f, as U(f)'
       - scope: A3
         meaning: the units modulo n under multiplication, the group of units
       - scope: F5/04-partial-recursive
@@ -3590,6 +3594,8 @@ symbols:
     concept: sigma-algebra
     volume: P1
     local:
+      - scope: A14/02-modular-distributive-lattices
+        meaning: 'the set of the prime filters that contain an element a of a distributive lattice, as \sigma(a)'
       - scope: G9/08-cobordism
         meaning: 'the signature of a closed oriented manifold M, as \sigma(M)'
       - scope: N7
@@ -4776,6 +4782,8 @@ symbols:
     concept: euclidean-distance
     volume: N2
     local:
+      - scope: A14/02-modular-distributive-lattices
+        meaning: 'the Dedekind number, the number of monotone Boolean functions of n variables, as d(n)'
       - scope: P5/03-entropy-inequalities
         meaning: 'the entropic Ruzsa distance of two variables X and Y, as d(X, Y)'
       - scope: P5/02-divergence-information
@@ -5939,6 +5947,8 @@ symbols:
     concept: alternating-group
     volume: A3
     local:
+      - scope: A14/02-modular-distributive-lattices
+        meaning: 'the lattice of the monotone Boolean functions of n variables that are not constant'
       - scope: D9/03-degree-and-sensitivity
         meaning: 'Huang''s signed matrix of size 2^n on the cube Q_n'
       - meaning: the compensator in the Doob decomposition
@@ -6009,6 +6019,8 @@ symbols:
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
     local:
+      - scope: A14/02-modular-distributive-lattices
+        meaning: 'the set of the join-irreducible elements of a lattice L, as J(L)'
       - scope: P7/07-empirical-processes
         meaning: 'the entropy integral up to a, the integral of \sqrt{H(e)} over 0 < e < a, as J(a)'
       - scope: P5/05-source-coding
@@ -7443,6 +7455,8 @@ symbols:
     concept: hartogs-number
     volume: F3
     local:
+      - scope: A14/02-modular-distributive-lattices
+        meaning: 'the height of an element a of a lattice of finite length, as h(a)'
       - scope: D9/03-degree-and-sensitivity
         meaning: 'the least largest degree of an induced subgraph of Q_n on 2^{n-1} + 1 vertices, as h(n)'
       - scope: D13/01-chains-and-antichains
@@ -16857,6 +16871,8 @@ symbols:
     concept: algebraic-line-bundle
     volume: G7
     local:
+      - scope: A14/02-modular-distributive-lattices
+        meaning: 'the lattice of the down-sets of a partially ordered set P, as \mathcal{O}(P)'
       - scope: G13/08-quasi-coherent-sheaves
         meaning: 'the twisting sheaf on projective space over any ring'
       - scope: G13/09-line-bundles-and-divisors
@@ -23088,6 +23104,23 @@ symbols:
   - latex: '\operatorname{DM}(.)'
     meaning: 'the Dedekind-MacNeille completion of a poset P, the set of its cuts, as \operatorname{DM}(P)'
     concept: dedekind-macneille-completion
+    volume: A14
+  # A14 Lattices and Universal Algebra, Chapter 2
+  - latex: 'N_5'
+    meaning: 'the pentagon, the lattice with five elements 0 < a < b < 1 and a side element c, with a and b meeting c in 0 and joining c to 1'
+    volume: A14
+  - latex: 'M_3'
+    meaning: 'the diamond, the lattice with five elements 0, a, b, c, 1 and a, b, c pairwise incomparable'
+    volume: A14
+  - latex: '\operatorname{PF}(.)'
+    macro: '\operatorname{PF}()'
+    meaning: 'the set of the prime filters of a lattice L, as \operatorname{PF}(L)'
+    concept: prime-filter
+    volume: A14
+  - latex: '\operatorname{FD}(.)'
+    macro: '\operatorname{FD}()'
+    meaning: 'the free distributive lattice on n generators, as \operatorname{FD}(n)'
+    concept: free-distributive-lattice
     volume: A14
   # D15 Randomized Algorithms, Chapter 2
   - latex: 'X_j'
