@@ -5,7 +5,7 @@ title: Propositions, sets and the hierarchy of n-types
 Some types have at most one element up to paths, some have at most one path between two elements, and some have more structure. This chapter sorts types by the height at which their paths stop carrying information. A type is contractible at level $-2$, a proposition at level $-1$, a set at level $0$, and so on up. We prove that each level is closed under the type formers, that a type with decidable equality is a set (the theorem of Hedberg), and that the types of a fixed level form a type of the next level. Then we read the level off loop spaces, and we show that univalence forbids a choice of an element of $A$ from $\neg\neg A$ for all types $A$. @fig:ntyp-ladder shows the first rungs of the ladder.
 
 ::: figure fig:ntyp-ladder {fig=f11-ntyp-ladder width=0.8}
-The levels $-2$, $-1$, $0$ and $1$ with one example each. At level $-2$ the type $\mathbf{1}$ has one point. At level $-1$ the type $\mathbf{0}$ has no point. At level $0$ the type $\mathbb{N}$ has many points and at most one path between two of them. At level $1$ the universe near $\mathbf{2}$ has two loops and at most one path between two loops. Each step up allows one more height of paths.
+The levels $-2$, $-1$, $0$ and $1$ with one example each. At level $-2$ the type $\mathbf{1}$ has one point. At level $-1$ the type $\mathbf{0}$ has no point. At level $0$ the type $\mathbb{N}$ has many points and at most one path between two of them. At level $1$ the type of sets $\mathcal{U}_0^{\le 0}$ has the point $\mathbf{2}$ with two loops, $\mathrm{refl}$ and $\mathrm{ua}(\mathrm{exch})$, and at most one path between two loops. Each step up allows one more height of paths.
 :::
 
 ## Goals

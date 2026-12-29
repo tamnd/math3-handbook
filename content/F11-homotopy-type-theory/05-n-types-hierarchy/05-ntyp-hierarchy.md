@@ -93,7 +93,7 @@ So "$A$ is an $n$-type" carries no data beyond $A$, as "$f$ is an equivalence" c
 The level of $G$ is the least $n$ that applies. @fig:ntyp-groupoids shows one groupoid at each level.
 
 ::: figure fig:ntyp-groupoids {fig=f11-ntyp-groupoids width=0.85}
-Four finite groupoids and their levels. One object with only the identity arrow has level $-2$. The empty groupoid has level $-1$. Three objects in two components, with one arrow between the two objects of the first component and trivial loops, have level $0$. One object with the loop group $\mathbb{Z}/2$ has level $1$.
+Four finite groupoids and their levels. One object with only the identity arrow has level $-2$. The empty groupoid has level $-1$. Three objects in two components, with an arrow $h$ and its inverse between the two objects of the first component and trivial loops, have level $0$. One object with the loop group $\mathbb{Z}/2$ has level $1$.
 :::
 
 ::: example ex:ntyp-groupoid-product (The level of a product of groupoids)

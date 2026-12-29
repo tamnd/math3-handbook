@@ -59,7 +59,7 @@ For the step, let the statement hold for $k$, for all types, and let $A : \mathc
 @fig:ntyp-loops draws the criterion level by level.
 
 ::: figure fig:ntyp-loops {fig=f11-ntyp-loops width=0.85}
-The loop criterion for the first levels. A proposition becomes contractible at each of its points. A set has a contractible type of loops at each point. A $1$-type has loops at a point, as on the circle, but its loops between loops are contractible. Each column goes up one dimension of loops and one level.
+The loop criterion for the first levels. Column $n$ shows the types $\Omega^k(A, a)$ for a point $a$ of an $n$-type $A$. Shaded boxes are contractible, which is the case $k \ge n + 1$. A proposition is contractible at each of its points. A set has contractible types of loops. A $1$-type can have loops, as the circle has, but its loops between loops are contractible.
 :::
 
 ::: example ex:ntyp-universe-not-set (The universe is not a set)
