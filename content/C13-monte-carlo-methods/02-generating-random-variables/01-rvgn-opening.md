@@ -31,7 +31,7 @@ $$ V \le e^{-(E - 1)^2 / 2} . $$
 
 The word $B_2$ gives $V = 0.471627383941457$ by step 1, and the bound is $e^{-(E-1)^2/2} = 0.636285797827559$. So the round accepts, and $\lvert Z \rvert = E$. The density $\varphi$ is even, so a fair sign that is independent of $\lvert Z \rvert$ turns the half-normal law into $\mathcal{N}(0, 1)$.
 
-With the seed $2027$ the first round gives $E = 0.428036614650994$ and $V = 0.880$, above the bound $0.849$, so the sampler throws $E$ away and starts again with the next two words. By @thm:rejection-correct the number of rounds is geometric with the mean $M$. Each round uses two words and the sign uses one, so a normal value costs $2M + 1 = 3.63$ words on average.
+With the seed $2027$ the first round gives $E = 0.428036614650994$ and $V = 0.880$, above the bound $0.849$. So the sampler throws $E$ away and starts again with the next two words. By @thm:rejection-correct the number of rounds is geometric with the mean $M$. Each round uses two words and the sign uses one, so a normal value costs $2M + 1 = 3.63$ words on average.
 
 Each step is exact: if the words are independent and uniform, then $Z$ has exactly the law $\mathcal{N}(0, 1)$. Two questions stay open. In what sense are the words of a deterministic program independent and uniform? And how far is the law of $U$, with only $2^{53}$ values, from the uniform law? @sec:rvgn-uniform answers both as far as mathematics can.
 

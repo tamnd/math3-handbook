@@ -71,11 +71,11 @@ $$ x_{k+1} = (a x_k + b) \bmod m , \qquad u_k = x_k / m . $$
 It is multiplicative when $b = 0$.
 :::
 
-For $d \ge 1$, the points $(u_k, u_{k+1}, \dots, u_{k+d-1})$ lie in the cube $[0, 1)^d$. For a multiplicative generator they lie on few parallel hyperplanes. Marsaglia proved this in 1968 for the multiplicative generators with $0 < x_k < m$ for all $k$ [@marsaglia1968, Theorem 1]. Marsaglia proved part 2 below with the theorem of Minkowski on convex bodies. That theorem is not in this series, so we prove the case that we need. Fix $d \ge 1$ and the multiplier $a$. The proof uses the integer vectors $c = (c_1, \dots, c_d)$ with
+For $d \ge 1$, the points $(u_k, u_{k+1}, \dots, u_{k+d-1})$ lie in the cube $[0, 1)^d$. For a multiplicative generator they lie on few parallel hyperplanes. Marsaglia proved this in 1968 for the multiplicative generators with $0 < x_k < m$ for all $k$ [@marsaglia1968, Theorem 1]. Marsaglia proved part 2 below with the theorem of Minkowski on convex bodies. T2, Chapter 5, proves Blichfeldt's lemma and the corollary on compact bodies for every lattice of $\mathbb{R}^d$. Here we prove the case that we need, for the lattice $\Lambda$ below. Fix $d \ge 1$ and the multiplier $a$. The proof uses the integer vectors $c = (c_1, \dots, c_d)$ with
 $$ c_1 + c_2 a + c_3 a^2 + \dots + c_d a^{d-1} \equiv 0 \pmod m . $$ {#eq:rvgn-lattice-congruence}
 They form a set $\Lambda \subseteq \mathbb{Z}^d$. It is the kernel of the homomorphism $c \mapsto c_1 + c_2 a + \dots + c_d a^{d-1} \bmod m$ from $\mathbb{Z}^d$ onto $\mathbb{Z}/m\mathbb{Z}$. The map is onto because the vector $(j, 0, \dots, 0)$ goes to $j \bmod m$. So $\Lambda$ is a subgroup, and $\mathbb{Z}^d$ is the union of exactly $m$ disjoint cosets $z + \Lambda$. We write $\lambda$ for Lebesgue measure on $\mathbb{R}^d$.
 
-::: lemma lem:rvgn-blichfeldt (Two points that differ by a vector of the lattice) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
+::: lemma lem:rvgn-blichfeldt (Blichfeldt's lemma) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
 Let $S \subseteq \mathbb{R}^d$ be measurable with $\lambda(S) > m$. Then there are $s \ne s'$ in $S$ with $s - s' \in \Lambda$.
 :::
 
@@ -83,7 +83,7 @@ Let $S \subseteq \mathbb{R}^d$ be measurable with $\lambda(S) > m$. Then there a
 Let $Q = [0, 1)^d$. For $z \in \mathbb{Z}^d$ put $S_z = (S \cap (z + Q)) - z$, a subset of $Q$. The cubes $z + Q$ are disjoint and cover $\mathbb{R}^d$, and $\lambda$ is invariant under translations (N6, @prop:omeas-dilation). So $\sum_z \lambda(S_z) = \lambda(S) > m$. Sort the $z$ into the $m$ cosets of $\Lambda$. For at least one coset $C$ we get $\sum_{z \in C} \lambda(S_z) > 1$. By monotone convergence, the function $\phi = \sum_{z \in C} \mathbf{1}_{S_z}$ has the integral $\int_Q \phi \, d\lambda = \sum_{z \in C} \lambda(S_z) > 1 = \lambda(Q)$. So $\phi(y) \ge 2$ for some $y \in Q$: there are $z \ne z'$ in $C$ with $y \in S_z \cap S_{z'}$. Then $s = y + z$ and $s' = y + z'$ lie in $S$, and $s - s' = z - z'$ is a nonzero vector of $\Lambda$, since $z$ and $z'$ lie in the same coset.
 :::
 
-::: lemma lem:rvgn-minkowski (A convex body holds a point of the lattice) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
+::: lemma lem:rvgn-minkowski (Minkowski's theorem for compact bodies) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
 Let $K \subseteq \mathbb{R}^d$ be compact and convex, with $-x \in K$ for every $x \in K$, and with $\lambda(K) \ge 2^d m$. Then $K$ contains a nonzero vector of $\Lambda$.
 :::
 
@@ -141,6 +141,8 @@ The Mersenne Twister MT19937 of Matsumoto and Nishimura is of this kind, with $s
 Let $A$ be an invertible $s \times s$ matrix over $\mathbb{F}_2$. The sequence $x_{k+1} = A x_k$ has the period $2^s - 1$ for every seed $x_0 \ne 0$ if and only if the characteristic polynomial of $A$ is primitive over $\mathbb{F}_2$.
 :::
 
+Here a polynomial $p$ of degree $s$ over $\mathbb{F}_2$ is primitive when $p(0) = 1$ and the smallest $n \ge 1$ such that $p$ divides $x^n - 1$ is $n = 2^s - 1$.
+
 This volume does not prove @thm:rvgn-f2-period. Matsumoto and Nishimura state it and use it in [@matsumoto1998, Section 3.1 and Appendix A]. For MT19937 they prove the period $2^{19937} - 1$. Linearity has a cost: by the theorem of Cayley and Hamilton, each output bit satisfies a linear recursion of order $s$ over $\mathbb{F}_2$. Fair independent bits satisfy no such recursion, so a test for linear recursions finds the defect.
 
 ## Counter-based generators
@@ -151,7 +153,7 @@ The generators so far run a recursion: to get the word number $k$ we must comput
 A **counter-based generator** has a key $\kappa$ and a function $f_\kappa$ of words. It returns the word $y_k = f_\kappa(k)$ for the counter $k = 0, 1, 2, \dots$
 :::
 
-Salmon, Moraes, Dror and Shaw proposed this design in 2011, with the functions Philox and Threefry built from a few rounds of a cipher. They report that their generators pass the battery BigCrush of the library TestU01 [@salmon2011]. SplitMix64 has the same form: its word number $k$ is $\mathrm{Mix64}(s_0 + k \gamma)$. So a program can jump to any position, and parallel threads can use separate keys with no shared state.
+Salmon, Moraes, Dror and Shaw proposed this design in 2011, with Threefry, built from a few rounds of the block cipher Threefish, and Philox, a new design of the same kind. They report that their generators pass the battery BigCrush of the library TestU01 [@salmon2011]. SplitMix64 has the same form: its word number $k = 1, 2, \dots$ is $\mathrm{Mix64}(s_0 + k \gamma)$. So a program can jump to any position, and parallel threads can use separate keys with no shared state.
 
 ::: check chk:rvgn-uniform
 

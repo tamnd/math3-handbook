@@ -9,7 +9,7 @@ The [[rejection-sampler|rejection sampler]] of P1 (@def:rejection-sampler) needs
 Each round evaluates $f(Y)$, and $f$ often costs more than the rest of the round. A lower bound for $f$ that is cheap to compute can decide most rounds.
 
 ::: definition def:rvgn-squeeze (Squeeze) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
-Let $f \le M g$ as in @eq:sim-envelope. A **squeeze** is a measurable function $s$ with $0 \le s \le f$. The rejection sampler with the squeeze $s$ runs each round as follows: draw $Y$ and $V$; if $V M g(Y) \le s(Y)$, accept $Y$ without evaluating $f$; otherwise evaluate $f(Y)$, and accept $Y$ when $V M g(Y) \le f(Y)$.
+Let $f \le M g$ as in @eq:sim-envelope. A **squeeze** is a measurable function $s$ with $0 \le s \le f$. The rejection sampler with the squeeze $s$ runs each round as follows: draw $Y$ and $V$; if $V M g(Y) \le s(Y)$, accept $Y$ without evaluating $f$. Otherwise it evaluates $f(Y)$, and accepts $Y$ when $V M g(Y) \le f(Y)$.
 :::
 
 ::: proposition prop:rvgn-squeeze (A squeeze changes only the cost) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}

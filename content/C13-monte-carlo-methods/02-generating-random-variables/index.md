@@ -5,7 +5,7 @@ title: Generating random variables
 A Monte Carlo method needs samples from a law. A computer gives words of 64 bits. This chapter turns the words into uniform numbers, the uniform numbers into numbers with a given law, and these numbers into vectors, points on a sphere, permutations and point processes. For each method we prove that the output has the right law if the input words are independent and uniform, and we count the work.
 
 ::: figure fig:rvgn-opening {fig=c13-rvgn-opening width=1.0 panels=2}
-(a) The chain of @sec:rvgn-opening for the seed $2026$. A word $B_1$ becomes the uniform $U$, then the exponential $E$. The word $B_2$ decides the rejection test, and the word $B_3$ gives the sign of $Z$. (b) Histograms of $10^5$ normal values from three methods of this chapter, each from SplitMix64 with the seed $2026$: rejection from the exponential law, the method of Box and Muller, and the ratio of uniforms. The curve is the normal density.
+(a) The chain of @sec:rvgn-opening for the seed $2026$. A word $B_1$ becomes the uniform $U$, then the exponential $E$. The word $B_2$ decides the rejection test, and the word $B_3$ gives the sign of $Z$. (b) Histograms of $10^5$ normal values from three methods of this chapter, each from SplitMix64 with the seed $2026$. The methods are rejection from the exponential law, the method of Box and Muller, and the ratio of uniforms. The three histograms almost coincide. The curve is the normal density.
 :::
 
 ## Goals

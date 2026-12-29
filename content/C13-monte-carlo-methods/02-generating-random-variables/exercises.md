@@ -63,11 +63,13 @@ Let $f$ be as in @eq:rvgn-ziggurat-layers with $f(0) = 1$. For $r > 0$ let $v(r)
 :::
 
 ::: exercise exr:rvgn-lean-uniform {level=2 lean=true}
-Show on paper that the uniform law on $\{0, \dots, n - 1\}$ has the mean $(n - 1)/2$. Then prove in Lean that it gives each point the mass $1/n$, with `PMF.uniformOfFinset`.
+Show on paper that the uniform law on $\{0, \dots, n - 1\}$ has the mean $(n - 1)/2$. Then prove in Lean that it gives each point the mass $1/n$, with `MeasureTheory.Measure.uniformOfFinset`.
 
 ```lean
-example (n : ℕ) (hn : (Finset.range n).Nonempty) {k : ℕ} (hk : k ∈ Finset.range n) :
-    PMF.uniformOfFinset (Finset.range n) hn k = (n : ENNReal)⁻¹ := by
+open MeasureTheory
+
+example (n : ℕ) {k : ℕ} (hk : k ∈ Finset.range n) :
+    Measure.uniformOfFinset (Finset.range n) {k} = (n : ENNReal)⁻¹ := by
   sorry
 ```
 :::

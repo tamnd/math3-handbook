@@ -6,7 +6,7 @@ Some targets are not numbers. A test may need a random order of $n$ items, a ran
 
 ## Random integers and shuffles
 
-Every combinatorial sampler needs an integer uniform on $\{0, \dots, n - 1\}$. The function Below of our package takes words $B$ and keeps the first one with $B \ge t$, where $t = 2^{64} \bmod n$. It returns $B \bmod n$. The kept words form the set $\{t, \dots, 2^{64} - 1\}$, whose size $2^{64} - t$ is a multiple of $n$. So each residue holds the same number of kept words, and the result is exactly uniform by @thm:rejection-correct. A word is kept with a probability above $\frac12$.
+Every combinatorial sampler needs an integer uniform on $\{0, \dots, n - 1\}$. The function Below of our package takes words $B$ and keeps the first one with $B \ge t$, where $t = 2^{64} \bmod n$. It returns $B \bmod n$. The kept words form the set $\{t, \dots, 2^{64} - 1\}$, whose size $2^{64} - t$ is a multiple of $n$. The words are independent and uniform, so the kept word is uniform on this set. Each residue holds the same number of kept words, so the result is exactly uniform. A word is kept with a probability above $\frac12$.
 
 ::: proposition prop:rvgn-fisher-yates (The Fisher-Yates shuffle) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
 Let $a_0, \dots, a_{n-1}$ be distinct. For $i = n - 1, n - 2, \dots, 1$, draw $J_i$ uniform on $\{0, \dots, i\}$, independent of the earlier draws, and swap $a_i$ with $a_{J_i}$. Then each of the $n!$ orders of the items comes out with the probability $1 / n!$.

@@ -168,13 +168,15 @@ So $G$ is continuous and strictly decreasing on an open half line, from $+\infty
 ::: solution exr:rvgn-lean-uniform
 On paper: $\sum_{k=0}^{n-1} k \cdot \frac1n = \frac1n \cdot \frac{(n - 1) n}{2} = \frac{n - 1}{2}$.
 
-In Lean, rewrite with the value of the uniform law at a point of the set, and then with the size of `Finset.range n`. The code was not compiled.
+In Lean, rewrite with the value of the uniform law at a point of the set, and then with the size of `Finset.range n`. The code was compiled with Lean 4 and Mathlib.
 
 ```lean
 import Mathlib
 
-example (n : ℕ) (hn : (Finset.range n).Nonempty) {k : ℕ} (hk : k ∈ Finset.range n) :
-    PMF.uniformOfFinset (Finset.range n) hn k = (n : ENNReal)⁻¹ := by
-  rw [PMF.uniformOfFinset_apply_of_mem hk, Finset.card_range]
+open MeasureTheory
+
+example (n : ℕ) {k : ℕ} (hk : k ∈ Finset.range n) :
+    Measure.uniformOfFinset (Finset.range n) {k} = (n : ENNReal)⁻¹ := by
+  rw [Measure.uniformOfFinset_apply_singleton_of_mem hk, Finset.card_range]
 ```
 :::

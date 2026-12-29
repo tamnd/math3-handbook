@@ -37,7 +37,7 @@ The function NormalRatio of ratio.go implements the example, and @fig:rvgn-ratio
 The region $C_h$ for $h(x) = e^{-x^2/2}$, bounded by the curves $v = \pm 2u \sqrt{-\log u}$, inside the rectangle $(0, 1] \times [-\sqrt{2/e}, \sqrt{2/e}]$. The region fills the share $0.7306$ of the rectangle. The rays from the origin are the lines $v/u = x$ for $x = \pm 1, \pm 2$: a point on such a ray returns the value $x$.
 :::
 
-The test needs a logarithm in each round. Squeezes in the manner of @sec:rvgn-rejection can skip it in most rounds. @sec:rvgn-opening found the plain method to be about twice as slow as the ziggurat on our test machine.
+The test needs a logarithm in each round. Squeezes in the manner of @sec:rvgn-rejection can skip it in most rounds. @sec:rvgn-opening found the plain method to be about $1.8$ times as slow as the ziggurat on our test machine.
 
 ::: check chk:rvgn-ratio
 

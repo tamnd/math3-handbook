@@ -2,7 +2,7 @@
 title: Gamma variables, Gaussian vectors and the sphere
 ---
 
-This section builds three samplers on a normal sampler: the gamma law by a transformed rejection, Gaussian vectors by a linear map, and uniform points on a sphere by a normalisation. We write $\operatorname{Gamma}(a)$ for the gamma law of @def:gamma-law with the shape $a > 0$ and the rate $1$. Its density is $x^{a-1} e^{-x} / \Gamma(a)$ on $(0, \infty)$.
+This section builds three samplers on a normal sampler. They give the gamma law by a transformed rejection, Gaussian vectors by a linear map, and uniform points on a sphere by a normalisation. We write $\operatorname{Gamma}(a)$ for the gamma law of @def:gamma-law with the shape $a > 0$ and the rate $1$. Its density is $x^{a-1} e^{-x} / \Gamma(a)$ on $(0, \infty)$.
 
 ## The method of Marsaglia and Tsang
 
@@ -18,7 +18,7 @@ Since $z = (w - 1) / c$, the last term of $k$ equals $z^2 / 2$.
 :::
 
 ::: proof
-Plan: show $k \le 0$, so the test is the test of a rejection sampler with a normal proposal; @thm:rejection-correct gives the law of the accepted $Z$; a change of variables carries it to $X$. Part 2 is a computation with Tonelli.
+Plan: show $k \le 0$, so the test is the test of a rejection sampler with a normal proposal. Then @thm:rejection-correct gives the law of the accepted $Z$, and a change of variables carries it to $X$. Part 2 is a computation with Tonelli.
 
 Part 1. We have $k(1) = 0$, and
 $$ k'(w) = \frac{3d}{w} - 3 d w^2 + 9 d (w - 1) = \frac{3 d}{w} \big( 1 - 3w + 3w^2 - w^3 \big) = \frac{3 d (1 - w)^3}{w} . $$
@@ -88,7 +88,7 @@ On $S^2$ the height $\Theta_3$ is uniform on $[-1, 1]$ (@exr:rvgn-sphere-angles)
 :::
 
 ::: figure fig:rvgn-sphere {fig=c13-rvgn-sphere width=0.8}
-Histograms of the height $\Theta_3$ of $10^5$ points on $S^2$, seed $81$. (a) Normalised normal vectors, against the flat density $\frac{1}{2}$. (b) Uniform polar angle and longitude, against the density $1 / (\psi \sqrt{1 - t^2})$; the poles get too much mass.
+Histograms of the height $\Theta_3$ of $10^5$ points on $S^2$, seed $81$. The normal values come from the method of Box and Muller, so this is not the run of @ex:rvgn-sphere-caps. (a) Normalised normal vectors, against the flat density $\frac{1}{2}$. (b) Uniform polar angle and longitude, against the density $1 / (\psi \sqrt{1 - t^2})$; the poles get too much mass.
 :::
 
 ::: check chk:rvgn-gamma-vectors

@@ -36,7 +36,7 @@ Under @eq:rvgn-ziggurat-layers the ziggurat method returns $X$ with the density 
 ::: proof
 Plan: a round draws a point $P$ uniform on the union $Z$ of the layers. It returns $X$ exactly when $P$ lies under the graph of $f$. So the round is a round of a rejection sampler. Then @thm:rejection-correct gives the law and the cost.
 
-Step 1. Let a round draw $Y$ also when step 2 or 3 does not need it: uniform on $[0, f(r)]$ when $I = 0$ and $X < r$, and uniform on $[0, f(X)]$ in the tail. Put $P = (X, Y)$. Given $I = i \ge 1$, $P$ is uniform on $L_i$. Given $I = 0$, the event $X < r$ has the probability $r f(r) / v$, and then $P$ is uniform on the rectangle. The tail has the probability $\int_r^\infty f / v$, and there $P$ has the density $1 / \int_r^\infty f$ on $T$. By @prop:rvgn-composition, $P$ is uniform on $L_0$. The layers have equal areas and overlap only in segments, so by @prop:rvgn-composition again $P$ is uniform on $Z$, of area $N v$.
+Step 1. Let a round draw $Y$ also when step 2 or 3 does not need it. When $I \ge 1$, draw $Y$ as in step 2 also when $X < x_{I-1}$. When $I = 0$ and $X < r$, draw $Y$ uniform on $[0, f(r)]$. In the tail, let $X$ be the returned tail sample, and draw $Y$ uniform on $[0, f(X)]$. Put $P = (X, Y)$. Given $I = i \ge 1$, $P$ is uniform on $L_i$. Given $I = 0$, the event $X < r$ has the probability $r f(r) / v$, and then $P$ is uniform on the rectangle. The tail has the probability $\int_r^\infty f / v$, and there $P$ has the density $1 / \int_r^\infty f$ on $T$. By @prop:rvgn-composition, $P$ is uniform on $L_0$. The layers have equal areas and overlap only in segments, so by @prop:rvgn-composition again $P$ is uniform on $Z$, of area $N v$.
 
 Step 2. Let $A_f = \{ (x, y) : x \ge 0, \ 0 \le y \le f(x) \}$. If $I \ge 1$ and $X < x_{I-1}$, then $Y \le f(x_{I-1}) < f(X)$. If $I = 0$ and $X < r$, then $Y \le f(r) < f(X)$. In the tail, $P \in A_f$. So in every case the round returns $X$ exactly when $P \in A_f$, up to the event $Y = f(X)$ of probability zero.
 
@@ -45,7 +45,7 @@ $$ P \in A_f \iff V H(X) \le f(X) \iff V M g(X) \le \bar f(X) . $$
 This is the test of @def:rejection-sampler for the proposal $g$. The rounds use fresh draws, so they are independent, and @thm:rejection-correct gives the density $\bar f$ and the geometric number of rounds with the mean $M$.
 :::
 
-For the normal law, $f(x) = e^{-x^2/2}$ gives the half-normal law, and a random sign gives $\mathcal{N}(0, 1)$. The tail needs an exact sampler. Marsaglia's method [@marsaglia2000] draws $t = E / r$ and accepts it when $2 E' \ge t^2$, for independent $E, E' \sim \operatorname{Exp}(1)$, and returns $r + t$. This is rejection from the density $r e^{-r t}$ for the density proportional to $e^{-(r + t)^2/2} = e^{-r^2/2} e^{-r t} e^{-t^2/2}$, with the test $e^{-E'} \le e^{-t^2/2}$.
+For the normal law, $f(x) = e^{-x^2/2}$ gives the half-normal law, and a random sign gives $\mathcal{N}(0, 1)$. The tail needs an exact sampler. Marsaglia's method of 1964, as given in [@marsaglia2000], takes independent $E, E' \sim \operatorname{Exp}(1)$ and puts $t = E / r$. It returns $r + t$ when $2 E' \ge t^2$, and otherwise starts again. This is rejection from the density $r e^{-r t}$ for the density proportional to $e^{-(r + t)^2/2} = e^{-r^2/2} e^{-r t} e^{-t^2/2}$, with the test $e^{-E'} \le e^{-t^2/2}$.
 
 To build the table, fix $r$, compute $v$ from the second equation of @eq:rvgn-ziggurat-layers, and solve the first equations downward for $x_{N-2}, \dots, x_1$. The value $f(x_1) + v / x_1$ must equal $f(0) = 1$. Our code finds $r$ by bisection on this condition.
 
@@ -92,7 +92,7 @@ func (z *Ziggurat) HalfNormal(s Source) float64 {
 
 ::: check chk:rvgn-ziggurat
 
-1. What is the probability that a round of the ziggurat with $N = 8$ needs the exponential?
+1. What is the probability that a round of the ziggurat with $N = 8$ needs the tail sampler?
 2. Why must $f$ be decreasing for the squeeze $X < x_{I-1}$?
 3. Find the tail sampler for $f(x) = e^{-x}$.
 :::

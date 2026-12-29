@@ -20,7 +20,7 @@ The gap test watches one interval $[\alpha, \beta)$ with $p = \beta - \alpha$. T
 
 ## Batteries of tests
 
-L'Ecuyer and Simard collect many such tests in the library TestU01, with predefined batteries for uniform numbers and for bits, and they apply the batteries to a long list of widely used generators [@lecuyer2007]. Salmon and his coauthors report that Philox and Threefry pass the battery BigCrush of TestU01 [@salmon2011]. These are empirical reports. This volume does not prove them, and a pass is evidence, not a theorem.
+L'Ecuyer and Simard collect many such tests in the library TestU01, with predefined batteries for uniform numbers and for bits. They apply the batteries to a long list of widely used generators [@lecuyer2007]. Salmon and his coauthors report that Philox and Threefry pass the battery BigCrush of TestU01 [@salmon2011]. These are empirical reports. This volume does not prove them, and a pass is evidence, not a theorem.
 
 ## What comes next
 

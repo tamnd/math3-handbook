@@ -8737,7 +8737,7 @@
     en: ['$\mathbb{F}_2$-linear generators', F2-linear generator]
     vi: ['các bộ sinh tuyến tính trên $\mathbb{F}_2$']
   home: C13/02-generating-random-variables/02-rvgn-uniform
-  prerequisites: [pseudorandom-generator, finite-field, primitive-polynomial]
+  prerequisites: [pseudorandom-generator]
   mathlib: none
 - id: counter-based-generator
   term:
