@@ -120,7 +120,7 @@ Apply @thm:alfe-mixed-discriminants to $X = \operatorname{diag}(b_1)$, $Y = \ope
 
 If also the entries of $b_1$ are $\ge 0$, the corollary follows from @thm:alfe-main for the boxes of @prop:mixv-boxes. For the rows $a_1 = (1, 2, 0)$, $a_2 = (3, 1, 1)$ and $a_3 = (2, 0, 5)$ we get $\operatorname{per}(a_1, a_2, a_3) = 39$, $\operatorname{per}(a_1, a_1, a_3) = 20$ and $\operatorname{per}(a_2, a_2, a_3) = 34$, and $39^2 = 1521 \ge 680$. The program finds $39$ and $D(\operatorname{diag}(a_1), \operatorname{diag}(a_2), \operatorname{diag}(a_3)) = 13/2 = 39/3!$.
 
-A matrix with entries $\ge 0$ is doubly stochastic if each row and each column has the sum $1$. Van der Waerden asked in 1926 whether each doubly stochastic $k \times k$ matrix has a permanent of at least $k!/k^k$, with equality only for the matrix with all entries $1/k$. Falikman proved the bound in 1981 [@falikman1981]. In the same year Egorychev gave a proof of the bound and of the case of equality with Alexandrov's inequality [@egorychev1981]. We take these facts from [@chanpak2024, Section 10.6] and did not open the two papers. @exr:alfe-waerden proves the bound for $k \le 3$.
+A matrix with entries $\ge 0$ is doubly stochastic if each row and each column has the sum $1$. Van der Waerden asked whether each doubly stochastic $k \times k$ matrix has a permanent of at least $k!/k^k$, with equality only for the matrix with all entries $1/k$. Falikman proved the bound in 1981 [@falikman1981]. In the same year Egorychev gave a proof of the bound and of the case of equality with Alexandrov's inequality [@egorychev1981]. We take these facts from [@chanpak2024, Section 10.6] and did not open the two papers. @exr:alfe-waerden checks the case $k = 2$.
 
 ::: check chk:alfe-discriminants
 
