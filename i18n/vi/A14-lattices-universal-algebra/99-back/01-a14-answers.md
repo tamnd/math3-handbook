@@ -1,0 +1,28 @@
+---
+title: "Đáp án bài kiểm tra"
+source: content/A14-lattices-universal-algebra/99-back/01-a14-answers.md
+source_hash: "87d57e62"
+translator: agent
+reviewed_by: ""
+---
+
+## Bạn đã sẵn sàng chưa?
+
+Đây là đáp án của @sec:a14-are-you-ready ở đầu cuốn sách. Sau mỗi đáp án, phần trong ngoặc nêu tên mục của một cuốn sách trước dạy kỹ năng đó. Nếu bạn làm sai một câu, hãy đọc mục đó, rồi làm lại câu ấy.
+
+1. Nhóm con $A_3$ có chỉ số 2, và một nhóm con có chỉ số 2 là chuẩn tắc, vì các lớp kề trái và các lớp kề phải của nó đều là $A_3$ và ba phần tử còn lại. Nhóm con $H$ không chuẩn tắc: $(1\,3)(1\,2)(1\,3) = (2\,3)$ không thuộc $H$. Thương $S_3 / A_3$ có $6 / 3 = 2$ phần tử, nên nó là nhóm cyclic cấp 2. (A3, Mục 3.3 và 3.4.)
+2. Chia $f$ cho đa thức monic $x - 2$: $f = (x - 2) q + r$ với một số nguyên $r$, và $r = f(2)$. Vậy $f(2) = 0$ khi và chỉ khi $x - 2$ chia hết $f$, và hạt nhân là iđêan $(x - 2)$. Ánh xạ là toàn ánh, vì nó biến hằng số $n$ thành $n$. Định lý đẳng cấu thứ nhất cho $\mathbb{Z}[x] / (x - 2) \cong \mathbb{Z}$. (A4, Mục 2.2.)
+3. Iđêan chứa $(2, 3)(1, 0) = (2, 0)$ và $(2, 3)(0, 1) = (0, 3)$, nên nó chứa $2\mathbb{Z} \times 3\mathbb{Z}$. Tập này là một iđêan chứa $(2, 3)$, nên nó là iđêan sinh bởi $(2, 3)$. Trong trường hợp tổng quát, cho $I$ là một iđêan, và cho $I_1$ là tập các $a$ với $(a, 0) \in I$. Định nghĩa $I_2$ theo cùng cách với $(0, b)$. Cả hai là iđêan của $\mathbb{Z}$, nên $I_1 = m\mathbb{Z}$ và $I_2 = n\mathbb{Z}$. Nếu $(a, b) \in I$, thì $(a, 0) = (a, b)(1, 0) \in I$ và $(0, b) \in I$. Vậy $I = I_1 \times I_2$. (A4, Mục 1.6 và 7.3.)
+4. Các số $x \equiv 2 \pmod 3$ đến 15 là 2, 5, 8, 11 và 14, và chỉ có 8 cho số dư 3 khi chia cho 5. Vậy đáp số là mọi $x$ với $x \equiv 8 \pmod{15}$. Định lý cho đẳng cấu vành $\mathbb{Z}/15\mathbb{Z} \cong \mathbb{Z}/3\mathbb{Z} \times \mathbb{Z}/5\mathbb{Z}$, biến lớp của $x$ thành cặp các lớp của nó. (A4, Mục 7.2.)
+5. Theo luật phân phối, $a \wedge (a' \vee b) = (a \wedge a') \vee (a \wedge b) = 0 \vee (a \wedge b) = a \wedge b$. Bước cuối dùng $c \vee 0 = c$ và luật giao hoán. (F2, Mục 2.3.)
+6. Cho $U$ là một siêu lọc của $\mathcal{P}(X)$. Giao $A$ của mọi thành viên của $U$ là một giao hữu hạn, nên nó thuộc $U$, và nó khác rỗng vì $U$ thực sự. Chọn $x \in A$. Mỗi thành viên của $U$ chứa $x$, nên $U$ nằm trong lọc gồm các tập chứa $x$. Lọc này thực sự, nên nó bằng $U$ theo tính tối đại. Mỗi $x$ cho một siêu lọc, nên $\mathcal{P}(\{1, 2, 3\})$ có 3 siêu lọc. (F2, Mục 2.5.)
+7. Có: $c$ và $y$ là hạng thức, nên $f(c, y)$ là một hạng thức, và $f(x, f(c, y))$ cũng vậy. Giá trị của nó là $2 + (1 + 5) = 8$. (F2, Mục 5.2 và 5.5.)
+8. Có, với ngôn ngữ thứ nhất: $\mathbb{N}$ chứa 0 và đóng đối với $+$. Không, với ngôn ngữ thứ hai: $-1$ không thuộc $\mathbb{N}$, nên $\mathbb{N}$ không đóng đối với $-$. (F2, Mục 5.8.)
+9. Có. Câu này đúng trong $\mathbb{Z}/2\mathbb{Z}$ và sai trong $\mathbb{Z}/3\mathbb{Z}$, nơi $1 + 1 \neq 0$. Vậy tập các $n$ mà tại đó câu đúng là tập các số chẵn, và tập này thuộc $U$. Theo định lý Łoś, câu đúng trong siêu tích. (F2, Mục 8.3.)
+10. Cho $K$ compact trong một không gian Hausdorff $X$, và cho $x \notin K$. Với mỗi $y \in K$, chọn các tập mở rời nhau $U_y \ni x$ và $V_y \ni y$. Hữu hạn tập $V_y$ phủ $K$, và giao của các $U_y$ tương ứng là một tập mở chứa $x$ không gặp $K$. Vậy phần bù của $K$ là mở. Tập $(0, 1]$ không đóng trong $\mathbb{R}$, vì 0 là giới hạn của các điểm của nó, nên nó không compact. (G1, Mục 5.2.)
+11. Không. Ánh xạ ngược không liên tục tại điểm $(1, 0)$: các điểm của đường tròn hơi thấp hơn $(1, 0)$ đến từ các $t$ gần 1, còn $(1, 0)$ đến từ $t = 0$. Định lý cần một miền xác định compact, và $[0, 1)$ không compact. (G1, Mục 5.2.)
+12. Nó là một tích của các không gian compact, nên nó compact theo định lý Tychonoff. Tập với $a_0 = 1$ là nghịch ảnh của tập mở $\{1\}$ qua phép chiếu lên tọa độ 0, nên nó mở. Phần bù của nó là tập với $a_0 = 0$, và tập này mở vì cùng lý do. (G1, Mục 9.1 và 9.4.)
+13. Các tập trụ lập thành một cơ sở của tôpô. Cho $W$ vừa mở vừa đóng. Nó đóng trong một không gian compact, nên nó compact. Nó mở, nên nó là một hợp các tập trụ, và hữu hạn tập trong số đó phủ nó. Cho $n$ là độ dài lớn nhất trong số các tập này. Một tập trụ có độ dài $k \le n$ là hợp của $2^{n - k}$ tập trụ có độ dài $n$ mở rộng nó. Vậy $W$ là một hợp hữu hạn các tập trụ có độ dài $n$. (G1, Mục 3.2, 5.1 và 5.2.)
+14. Các lớp là $\{1, 4\}$, $\{2, 5\}$ và $\{3, 6\}$. Các quan hệ tương đương trên một tập có ba phần tử tương ứng với các phân hoạch của nó. Có một phân hoạch với một khối, ba phân hoạch với hai khối và một phân hoạch với ba khối, nên có 5 quan hệ. (F1, Mục 6.3 và 6.4.)
+15. Cho $\mathcal{F}$ là tập các iđêan $J$ với $I \subseteq J$ và $1 \notin J$, sắp thứ tự theo quan hệ bao hàm. Nó chứa $I$. Hợp của một xích khác rỗng trong $\mathcal{F}$ là một iđêan, vì hai phần tử của hợp nằm trong một thành viên của xích. Hợp không chứa 1, nên nó thuộc $\mathcal{F}$. Theo bổ đề Zorn, $\mathcal{F}$ có một phần tử tối đại $M$. Một iđêan là thực sự khi và chỉ khi nó không chứa 1, nên $M$ là một iđêan tối đại. Chứng minh dùng $1 \notin I$ để thấy rằng $I \in \mathcal{F}$, nên $\mathcal{F}$ khác rỗng. (F3, Mục 7.3, và A4, Mục 2.5.)
+16. Cận trên đúng là $\sqrt 2$. Mỗi $q \in S$ có $q < \sqrt 2$. Giữa $\sqrt 2 - \varepsilon$ và $\sqrt 2$ có một số hữu tỉ, theo tính trù mật của tập số hữu tỉ, và nó thuộc $S$ khi nó dương. Không có cận trên đúng trong $\mathbb{Q}$. Một cận trên hữu tỉ $u$ của $S$ thỏa mãn $u \ge \sqrt 2$, và $u \neq \sqrt 2$ vì $\sqrt 2$ vô tỉ. Vậy $u > \sqrt 2$, và một số hữu tỉ giữa $\sqrt 2$ và $u$ là một cận trên nhỏ hơn. (N1, Mục 1.1, 1.3 và 1.4.)
