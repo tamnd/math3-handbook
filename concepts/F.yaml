@@ -10245,3 +10245,103 @@
     vi: [các thương của topos theo bộ lọc]
   home: F10/09-cohen-topos/08-cotp-filterquotient
   prerequisites: [elementary-topos, logical-functor, boolean-filter]
+# F10 Topos Theory, Chapter 10
+- id: object-classifier
+  term:
+    en: object classifier
+    vi: topos phân loại vật
+  home: F10/10-classifying-toposes/01-clto-opening
+  prerequisites: [grothendieck-topos, geometric-morphism, functor-category]
+- id: geometric-formula
+  term:
+    en: geometric formula
+    vi: công thức hình học
+  forms:
+    en: [geometric formulas]
+    vi: [các công thức hình học]
+  home: F10/10-classifying-toposes/02-clto-theories
+  prerequisites: [first-order-language, formula-in-context, disjunction, existential-quantifier]
+- id: geometric-theory
+  term:
+    en: geometric theory
+    vi: lý thuyết hình học
+  forms:
+    en: [geometric theories]
+    vi: [các lý thuyết hình học]
+  home: F10/10-classifying-toposes/02-clto-theories
+  prerequisites: [geometric-formula, sequent-in-context]
+- id: coherent-theory
+  term:
+    en: coherent theory
+    vi: lý thuyết mạch lạc
+  forms:
+    en: [coherent theories]
+    vi: [các lý thuyết mạch lạc]
+  home: F10/10-classifying-toposes/02-clto-theories
+  prerequisites: [geometric-theory]
+- id: model-in-topos
+  term:
+    en: model in a topos
+    vi: mô hình trong một topos
+  forms:
+    en: [models in a topos, 'model of $\mathbb{T}$ in $\mathcal{E}$']
+    vi: [các mô hình trong một topos]
+  home: F10/10-classifying-toposes/02-clto-theories
+  prerequisites: [geometric-theory, grothendieck-topos, first-order-structure, internal-language-of-topos]
+- id: syntactic-category
+  term:
+    en: syntactic category
+    vi: phạm trù cú pháp
+  forms:
+    en: [syntactic categories]
+    vi: [các phạm trù cú pháp]
+  home: F10/10-classifying-toposes/04-clto-syntactic
+  prerequisites: [geometric-theory, formula-in-context, category]
+- id: syntactic-site
+  term:
+    en: syntactic site
+    vi: site cú pháp
+  forms:
+    en: [syntactic sites]
+    vi: [các site cú pháp]
+  home: F10/10-classifying-toposes/05-clto-site
+  prerequisites: [syntactic-category, site, subcanonical-topology]
+- id: classifying-topos
+  term:
+    en: classifying topos
+    vi: topos phân loại
+  forms:
+    en: [classifying toposes]
+    vi: [các topos phân loại]
+  home: F10/10-classifying-toposes/06-clto-classifying-topos
+  prerequisites: [syntactic-site, model-in-topos, geometric-morphism, equivalence-of-categories]
+- id: generic-model-of-theory
+  term:
+    en: generic model
+    vi: mô hình generic
+  forms:
+    en: [generic models]
+    vi: [các mô hình generic]
+  home: F10/10-classifying-toposes/06-clto-classifying-topos
+  prerequisites: [classifying-topos, model-in-topos]
+- id: zariski-topos
+  term:
+    en: Zariski topos
+    vi: topos Zariski
+  home: F10/10-classifying-toposes/07-clto-examples
+  prerequisites: [zariski-site, classifying-topos, commutative-ring]
+- id: morita-equivalence-of-theories
+  term:
+    en: Morita equivalence of theories
+    vi: tương đương Morita của các lý thuyết
+  forms:
+    en: [Morita equivalences of theories]
+    vi: [các tương đương Morita của các lý thuyết]
+  home: F10/10-classifying-toposes/09-clto-bridges
+  prerequisites: [geometric-theory, model-in-topos, classifying-topos, equivalence-of-categories]
+- id: schanuel-topos
+  term:
+    en: Schanuel topos
+    vi: topos Schanuel
+  home: F10/10-classifying-toposes/09-clto-bridges
+  prerequisites: [atomic-topology, symmetric-group, classifying-topos]

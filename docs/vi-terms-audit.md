@@ -7608,11 +7608,27 @@ Words that need a choice:
 | map of Heyting algebras; Heyting identity | đồng cấu đại số Heyting, after đồng cấu đại số Boole; đẳng thức Heyting |
 | numeral | hạng thức số, after hạng thức (term) |
 | ultraproduct; proper (filter) | siêu tích, as in A14 and F8; thực sự, as lọc thực sự |
-| Tarski reading; sort (of a language); full subcategory | cách đọc Tarski; loại; phạm trù con đầy đủ |
+| Tarski reading; sort (of a language); full subcategory | cách đọc Tarski; loại; phạm trù con đầy |
 | forcing (the method); iterated forcing; Boolean-valued model | phương pháp forcing; forcing lặp; mô hình giá trị Boole, as in F9, while cưỡng bức stays for the verb and the relation |
 | independent of; dictionary (a table) | độc lập với; bảng đối chiếu |
 | set with an endomap; reverse inclusion; definable | tập có một ánh xạ vào chính nó, a phrase; phép bao hàm ngược; định nghĩa được |
 | measurable (set of reals) | đo được |
+| signature; many-sorted; function symbol; relation symbol; constant | bộ ký hiệu (signature), the list of symbols of a language, kept apart from ngôn ngữ (language); nhiều loại, after loại (sort); ký hiệu hàm; ký hiệu quan hệ; hằng |
+| $\Sigma$-structure; substructure; homomorphism (of structures); carrier | $\Sigma$-cấu trúc; cấu trúc con; đồng cấu, as for groups and rings; tập nền, as above |
+| atomic formula; regular formula; coherent formula; join (of formulas); meet | công thức nguyên tử, after nguyên tử above; công thức chính quy; công thức mạch lạc, after lý thuyết mạch lạc; phép hợp; phép giao, as for the joins and meets of a frame |
+| fragment (of logic); provably equivalent; regular normal form | mảnh, a plain word for a part of a logic; tương đương chứng minh được, after chứng minh được; dạng chuẩn tắc chính quy, after dạng chuẩn tắc of F7 |
+| geometric sequent; premise; rule with a double line | dãy suy diễn hình học, after dãy suy diễn; tiền đề, as in F7; quy tắc có vạch kép, a phrase for a rule that reads both ways |
+| distributive law; Frobenius law; cut rule | luật phân phối; luật Frobenius; quy tắc cắt, after phép cắt above |
+| well-founded tree; infinite branching; finite branching | cây có cơ sở (well-founded), after đệ quy có cơ sở of F7; F13 has cây bị chặn dưới tốt for bar induction, which reads as an order word; phân nhánh vô hạn; phân nhánh hữu hạn |
+| total (arrow); single-valued (arrow); inclusion (of a subobject) | toàn phần and đơn trị, as for relations above; phép bao hàm, after phép bao hàm ngược above |
+| directed union; complete linear order; torsion group; onto map | hợp định hướng, after tập định hướng; thứ tự tuyến tính đầy đủ; nhóm xoắn, as in A6; ánh xạ lên, as in Chapter 9 |
+| algebraic theory; free model; congruence; finitely presented model; presentation | lý thuyết đại số; mô hình tự do; quan hệ tương đẳng; mô hình có trình bày hữu hạn, after vành có trình bày hữu hạn above; phép trình bày |
+| coherence laws; consistent (theory); classify | luật nhất quán, kept apart from mạch lạc (coherent); phi mâu thuẫn, as in F7; phân loại, after topos phân loại |
+| generic object; proposition letter; decidable object; inequality relation $\#$ | vật generic, after mô hình generic; chữ mệnh đề, kept apart from biến (variable); vật quyết định được; quan hệ khác nhau, read $x \# y$ as “$x$ khác $y$” |
+| partial matching; irreflexive; injective tuple; stabilizer | phép ghép cặp bộ phận, after phép ghép cặp above; không phản xạ; bộ đơn ánh; nhóm con ổn định, as in Chapter 3 |
+| germ; maximal ideal; strictly increasing; dense order without ends | mầm, after mầm hàm of G4; iđêan cực đại; tăng ngặt; thứ tự trù mật không có đầu mút, after đầu mút above |
+| König's lemma; Barr's theorem; Sierpiński topos; topological groupoid; ringed topos | bổ đề König; định lý Barr; topos Sierpiński, after không gian Sierpiński; grupoit tôpô, after grupoit of F6; topos có vành, and topos có vành là vành địa phương for a topos ringed in local rings |
+| existential closure; trichotomy; antisymmetry | bao đóng tồn tại; tính tam phân; tính phản đối xứng, as in G4 |
 
 The concepts that F10 homes, by chapter:
 

@@ -1,0 +1,11 @@
+# The labels of figs/F10/f10-clto-fragments.py in Vietnamese.
+'algebraic: equations': 'đại số: phương trình'
+'regular: $\top$, $\wedge$, $\exists$': 'chính quy: $\top$, $\wedge$, $\exists$'
+'coherent: finite $\bigvee$, $\bot$': 'mạch lạc: $\bigvee$ hữu hạn, $\bot$'
+'geometric: $\bigvee$ over any set': 'hình học: $\bigvee$ trên tập bất kỳ'
+'$\text{groups: } m(x, i(x)) = e$': '$\text{nhóm: } m(x, i(x)) = e$'
+'$\text{onto maps: } \top \vdash_{y} \exists x \, (f(x) = y)$': '$\text{ánh xạ lên: } \top \vdash_{y} \exists x \, (f(x) = y)$'
+'$\text{local rings: } 0 = 1 \vdash \bot$': '$\text{vành địa phương: } 0 = 1 \vdash \bot$'
+'$\text{torsion groups: } \top \vdash_{x} \bigvee_{n \ge 1} x^n = e$': '$\text{nhóm xoắn: } \top \vdash_{x} \bigvee_{n \ge 1} x^n = e$'
+alt:
+  f10-clto-fragments: "Bốn hộp bo góc lồng nhau. Hộp trong cùng là logic đại số, với các phương trình, và một tiên đề nhóm. Bao quanh nó, logic chính quy thêm đúng, và, tồn tại, với tiên đề của một ánh xạ lên. Tiếp theo, logic mạch lạc thêm hoặc hữu hạn và sai, với một tiên đề của vành địa phương. Hộp ngoài cùng, logic hình học, thêm hoặc trên một tập bất kỳ, với tiên đề của nhóm xoắn."

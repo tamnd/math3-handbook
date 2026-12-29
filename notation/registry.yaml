@@ -5809,6 +5809,8 @@ symbols:
         meaning: 'the unit circle in \mathbb{C}, with the measure d\theta/2\pi'
       - scope: N24/11-index-theorems
         meaning: 'the unit circle of the complex plane, with the measure d\theta/2\pi'
+      - scope: F10/10-classifying-toposes
+        meaning: 'a geometric theory'
   - latex: 'V_4'
     meaning: the Klein four-group
     concept: klein-four-group
@@ -23515,4 +23517,48 @@ symbols:
   - latex: '\sigma_{\mathsf{ICH}}'
     meaning: 'the first-order sentence about a model of ETCS that reads \mathsf{ICH} over global elements'
     concept: internal-continuum-hypothesis
+    volume: F10
+  # F10 Topos Theory, Chapter 10
+  - latex: '\mathsf{Mod}_{.}(.)'
+    meaning: 'the category of models of a geometric theory \mathbb{T} in a topos \mathcal{E}, as \mathsf{Mod}_{\mathbb{T}}(\mathcal{E})'
+    concept: model-in-topos
+    volume: F10
+  - latex: '\mathcal{C}_{\mathbb{T}}'
+    meaning: 'the syntactic category of a geometric theory \mathbb{T}'
+    concept: syntactic-category
+    volume: F10
+  - latex: 'J_{\mathbb{T}}'
+    meaning: 'the syntactic topology on \mathcal{C}_{\mathbb{T}}'
+    concept: syntactic-site
+    volume: F10
+  - latex: '\mathsf{Set}[.]'
+    meaning: 'the classifying topos of a geometric theory \mathbb{T}, as \mathsf{Set}[\mathbb{T}]'
+    concept: classifying-topos
+    volume: F10
+  - latex: 'G_{\mathbb{T}}'
+    meaning: 'the generic model of a geometric theory \mathbb{T}'
+    concept: generic-model-of-theory
+    volume: F10
+  - latex: '\mathbb{T}\text{-}\mathsf{mod}_{\mathrm{fp}}'
+    meaning: 'the finitely presented models of an algebraic theory \mathbb{T}'
+    volume: F10
+  - latex: '\mathbb{T}_{\mathcal{C}, J}'
+    meaning: 'the theory of continuous flat functors on a site (\mathcal{C}, J)'
+    concept: geometric-theory
+    volume: F10
+  - latex: '\mathcal{C}^{\mathrm{coh}}_{\mathbb{T}}'
+    meaning: 'the coherent syntactic category of a coherent theory \mathbb{T}'
+    concept: syntactic-category
+    volume: F10
+  - latex: 'J^{\mathrm{coh}}_{\mathbb{T}}'
+    meaning: 'the topology of the finite covering families on \mathcal{C}^{\mathrm{coh}}_{\mathbb{T}}'
+    concept: syntactic-site
+    volume: F10
+  - latex: '\mathbb{T}_\infty'
+    meaning: 'the theory of infinite decidable objects'
+    concept: schanuel-topos
+    volume: F10
+  - latex: 'M^{(c)}'
+    meaning: 'the injective tuples of a decidable object M indexed by the finite set c'
+    concept: schanuel-topos
     volume: F10
