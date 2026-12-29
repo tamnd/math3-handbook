@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F11-homotopy-type-theory/04-univalence-and-function-extensionality/solutions.md
-source_hash: "25d50f64"
+source_hash: "6f1143bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:uafe-families
 1. Vũ trụ $\mathcal{U}_i$ là một phần tử của $\mathcal{U}_{i+1}$ chứ không phải của $\mathcal{U}_i$. Quy tắc cho Π đặt $A \to \mathcal{U}_i$ vào vũ trụ lớn hơn trong hai vũ trụ của $A$ và của $\mathcal{U}_i$, đó là $\mathcal{U}_{i+1}$.
-2. Tiên đề cho $\mathcal{U}_i$ biến mỗi tương đương $\mathrm{fib}_{\mathrm{pr}_1}(a) \simeq P(a)$ thành một đường trong $\mathcal{U}_i$. Tiên đề cho $\mathcal{U}_{i+1}$ được dùng qua @thm:uafe-funext, cho hai hàm $A \to \mathcal{U}_i$, có các giá trị nằm trong $\mathcal{U}_{i+1}$.
+2. Tiên đề cho $\mathcal{U}_i$ biến mỗi tương đương $\mathrm{fib}_{\mathrm{pr}_1}(a) \simeq P(a)$ thành một đường trong $\mathcal{U}_i$. Tiên đề cho $\mathcal{U}_{i+1}$ được dùng qua @thm:uafe-funext, cho hai hàm $A \to \mathcal{U}_i$, với miền đích $\mathcal{U}_i$ nằm trong $\mathcal{U}_{i+1}$.
 3. Đó là họ $a \mapsto \sum_{x : \mathrm{Fin}(2)} (1 = a)$. Tại $a := 0$ và $a := 2$, kiểu đường là rỗng theo @thm:pths-coproduct, nên các thớ này rỗng. Tại $a := 1$, kiểu đường co rút được, nên thớ này tương đương với $\mathrm{Fin}(2)$. Các cỡ là $0, 2, 0$.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.76pt" height="162.07pt" viewBox="0 0 291.76 162.07">
 <!-- figure f11-uafe-and-or from figs/F11/f11-uafe-and-or.py, function and_or; fig:uafe-and-or -->
-<metadata id="m3-figure">{"name": "f11-uafe-and-or", "source": "figs/F11/f11-uafe-and-or.py", "function": "and_or", "labels": ["fig:uafe-and-or"], "sha256": "e0e42b4e6d0091625339771bbf04df74a401658266305d65d48eb8c573a6a045", "alt": "Two columns of four entries. The left column, headed and, lists (0, 0) to 0, (0, 1) to 0, (1, 0) to 0 and (1, 1) to 1. The right column, headed or, lists (0, 0) to 0, (0, 1) to 1, (1, 0) to 1 and (1, 1) to 1. Four arrows in four colors go from left to right: the first entry to the last, the second to the third, the third to the second and the last to the first. Below the columns are the monoids (2, and, 1) and (2, or, 0)."}</metadata>
+<metadata id="m3-figure">{"name": "f11-uafe-and-or", "source": "figs/F11/f11-uafe-and-or.py", "function": "and_or", "labels": ["fig:uafe-and-or"], "sha256": "64520e3eb6eef8e82ef84be96902092eacce873bd91d95d9174db12d298d4dbb", "alt": "Two columns of four entries. The left column, headed and, lists (0, 0) to 0, (0, 1) to 0, (1, 0) to 0 and (1, 1) to 1. The right column, headed or, lists (0, 0) to 0, (0, 1) to 1, (1, 0) to 1 and (1, 1) to 1. Four arrows in four colors go from left to right: the first entry to the last, the second to the third, the third to the second and the last to the first. Below the columns are the monoids (2, and, 1) and (2, or, 0), joined by an arrow labeled exch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

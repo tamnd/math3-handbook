@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure f11-uafe-funext from figs/F11/f11-uafe-funext.py, function funext; fig:uafe-funext -->
-<metadata id="m3-figure">{"name": "f11-uafe-funext", "source": "figs/F11/f11-uafe-funext.py", "function": "funext", "labels": ["fig:uafe-funext"], "sha256": "21f5c00165882824fbc40f77601e77ff874d1c127872ca25bb5e88f4f4a78294", "alt": "Bên trái: một đường thẳng nằm ngang có nhãn A với năm cột thẳng đứng ở phía trên, cả năm cột có nhãn chung là Sigma P, và một mũi tên pr 1 từ các cột xuống A. Một đường cong đi qua một điểm của mỗi cột có nhãn x tới x, f của x. Trong cột phía trên một điểm có nhãn pr 1 của g của x, có một điểm có nhãn pr 2 của g của x. Một đường ngắn trong A, có nhãn happly của p tại x, đi từ điểm ở đáy đó tới điểm x, và một mũi tên đứt nét có nhãn transport đưa điểm trong cột sang cột phía trên x. Bên phải: tích của P, một mũi tên phi đi xuống F, một mũi tên psi đi xuống lại tích đó, và một mũi tên cong có nhãn id từ trên cùng xuống dưới cùng."}</metadata>
+<metadata id="m3-figure">{"name": "f11-uafe-funext", "source": "figs/F11/f11-uafe-funext.py", "function": "funext", "labels": ["fig:uafe-funext"], "sha256": "98d3cfe7be87aa6d6faa19484432351c5aba7feea38f1c9fa86878d54775efea", "alt": "Bên trái: một đường thẳng nằm ngang có nhãn A với năm cột thẳng đứng ở phía trên, cả năm cột có nhãn chung là Sigma P, và một mũi tên pr 1 từ các cột xuống A. Một đường cong đi qua một điểm của mỗi cột có nhãn x tới x, f của x. Trong cột phía trên một điểm có nhãn pr 1 của g của x, có một điểm có nhãn pr 2 của g của x. Một đường ngắn trong A, có nhãn happly của p tại x, đi từ điểm ở đáy đó tới điểm x, và một mũi tên đứt nét có nhãn transport đưa điểm trong cột sang cột phía trên x. Bên phải: tích của P, một mũi tên phi đi xuống F, một mũi tên psi đi xuống lại tích đó, và một mũi tên cong có nhãn id từ trên cùng xuống dưới cùng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -213,7 +213,6 @@
 <use xlink:href="#glyph-1-3" x="200.028" y="100.136"/>
 <use xlink:href="#glyph-1-3" x="202.505" y="100.136"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 170.36 97.48 L 143.02 97.48 C 142.47 97.48 142.02 97.93 142.02 98.48 L 142.02 105.14 C 142.02 105.7 142.47 106.14 143.02 106.14 L 170.36 106.14 C 170.91 106.14 171.36 105.7 171.36 105.14 L 171.36 98.48 C 171.36 97.93 170.91 97.48 170.36 97.48 Z M 170.36 97.48 "/>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-2" x="143.515" y="103.021"/>
 <use xlink:href="#glyph-2-1" x="145.714" y="103.021"/>

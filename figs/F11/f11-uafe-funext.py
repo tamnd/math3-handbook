@@ -54,7 +54,7 @@ def funext(c):
     a, b = shorten(G, MOVED, 0.06)
     c.arrow(a, b, color="series2", width=0.7, dash="dashed")
     c.point(MOVED, color="series2", r=1.5)
-    c.label((a + b) / 2, r"\mathrm{transport}", pos="below", color="series2", size="scriptsize", halo=True)
+    c.label((a + b) / 2, r"\mathrm{transport}", pos="below", color="series2", size="scriptsize")
     c.curve(BASEPATH, color="series2", width=0.8)
     c.path([BASEPATH[-2], BASEPATH[-1]], color="series2", width=0.8, arrow="->")
     c.point((X, BASE), "x", pos="above left", size="scriptsize")

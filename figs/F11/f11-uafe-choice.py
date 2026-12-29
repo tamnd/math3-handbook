@@ -54,6 +54,6 @@ def choice(c):
     for p in MARKS:
         c.point(p, color="series1", r=1.8)
     x, y = MARKS[3]
-    c.segment((x + 0.08, y - 0.06), (x + 0.2, y - 0.06), color="series1", width=1.2)
-    c.label((x + 0.2, y - 0.06), "R(x, y)", pos="right", color="series1", size="scriptsize")
+    c.segment((x + 0.08, y + 0.08), (x + 0.2, y + 0.08), color="series1", width=1.2)
+    c.label((x + 0.2, y + 0.08), "R(x, y)", pos="right", color="series1", size="scriptsize")
     c.label(MARKS[3], "y", pos="above left", color="series1", size="scriptsize")

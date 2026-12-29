@@ -25,7 +25,7 @@ with $\mathrm{ev}_x(k) := k(x)$. Since $\mathrm{ap}$ computes on $\mathrm{refl}$
 
 ## Composition with an equivalence
 
-::: lemma lem:uafe-postcompose (Composition after an equivalence) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: lemma lem:uafe-postcompose (Composing with an equivalence afterwards) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
 Let $A, B : \mathcal{U}_i$, $X : \mathcal{U}_j$ and $e : A \simeq B$. Then the map
 $$ e \circ - : (X \to A) \to (X \to B), \qquad h \mapsto \lambda x.\, e(h(x)), $$
 is an equivalence. The proof uses the axiom for $\mathcal{U}_i$.
@@ -46,7 +46,7 @@ Let $A : \mathcal{U}_i$ and $P : A \to \mathcal{U}_j$, and let each $P(x)$ be co
 This statement is **weak function extensionality**. A product of one-point types has one point. The plan of the proof has four lines.
 
 1. The projection $\mathrm{pr}_1 : \sum_{x : A} P(x) \to A$ is an equivalence.
-2. So composition after it, $\alpha : (A \to \sum_{x : A} P(x)) \to (A \to A)$, is an equivalence.
+2. So composing with it afterwards, $\alpha : (A \to \sum_{x : A} P(x)) \to (A \to A)$, is an equivalence.
 3. So the fiber of $\alpha$ over $\mathrm{id}_A$ is contractible.
 4. The product $\prod_{x : A} P(x)$ is a retract of this fiber, so it is contractible.
 
@@ -94,7 +94,7 @@ We call the inverse of $\mathrm{happly}$ given by part 1 of @lem:eqvt-biinv-inve
 $$ \mathrm{funext} : (f \sim g) \to (f = g), $$
 with paths $\mathrm{happly}(\mathrm{funext}(H)) = H$ and $\mathrm{funext}(\mathrm{happly}(h)) = h$. So the named hypothesis of Chapters 1 to 3 is now discharged. In particular, part 3 of @prop:eqvt-type-formers gives an equivalence.
 
-::: corollary cor:uafe-precompose (Composition before an equivalence) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
+::: corollary cor:uafe-precompose (Composing with an equivalence first) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Let $e : A \to A'$ be an equivalence and $B : A' \to \mathcal{U}$. Then $\Phi(s) := s \circ e$ is an equivalence from $\prod_{y : A'} B(y)$ to $\prod_{x : A} B(e(x))$.
 :::
 

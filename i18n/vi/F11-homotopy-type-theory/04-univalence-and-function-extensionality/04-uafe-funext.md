@@ -1,7 +1,7 @@
 ---
 title: "Tính ngoại diên của hàm"
 source: content/F11-homotopy-type-theory/04-univalence-and-function-extensionality/04-uafe-funext.md
-source_hash: "b5abc81e"
+source_hash: "da258f93"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.76pt" height="162.07pt" viewBox="0 0 291.76 162.07">
 <!-- figure f11-uafe-and-or from figs/F11/f11-uafe-and-or.py, function and_or; fig:uafe-and-or -->
-<metadata id="m3-figure">{"name": "f11-uafe-and-or", "source": "figs/F11/f11-uafe-and-or.py", "function": "and_or", "labels": ["fig:uafe-and-or"], "sha256": "e0e42b4e6d0091625339771bbf04df74a401658266305d65d48eb8c573a6a045", "alt": "Hai cột, mỗi cột bốn dòng. Cột bên trái, có tên and, ghi (0, 0) tới 0, (0, 1) tới 0, (1, 0) tới 0 và (1, 1) tới 1. Cột bên phải, có tên or, ghi (0, 0) tới 0, (0, 1) tới 1, (1, 0) tới 1 và (1, 1) tới 1. Bốn mũi tên bốn màu đi từ trái sang phải: dòng thứ nhất tới dòng cuối, dòng thứ hai tới dòng thứ ba, dòng thứ ba tới dòng thứ hai và dòng cuối tới dòng thứ nhất. Dưới các cột là các vị nhóm (2, and, 1) và (2, or, 0)."}</metadata>
+<metadata id="m3-figure">{"name": "f11-uafe-and-or", "source": "figs/F11/f11-uafe-and-or.py", "function": "and_or", "labels": ["fig:uafe-and-or"], "sha256": "64520e3eb6eef8e82ef84be96902092eacce873bd91d95d9174db12d298d4dbb", "alt": "Hai cột, mỗi cột bốn dòng. Cột bên trái, có tên and, ghi (0, 0) tới 0, (0, 1) tới 0, (1, 0) tới 0 và (1, 1) tới 1. Cột bên phải, có tên or, ghi (0, 0) tới 0, (0, 1) tới 1, (1, 0) tới 1 và (1, 1) tới 1. Bốn mũi tên bốn màu đi từ trái sang phải: dòng thứ nhất tới dòng cuối, dòng thứ hai tới dòng thứ ba, dòng thứ ba tới dòng thứ hai và dòng cuối tới dòng thứ nhất. Dưới các cột là các vị nhóm (2, and, 1) và (2, or, 0), nối với nhau bằng một mũi tên có nhãn exch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

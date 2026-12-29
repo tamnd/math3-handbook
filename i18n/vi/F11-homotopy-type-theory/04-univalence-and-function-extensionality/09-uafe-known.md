@@ -1,7 +1,7 @@
 ---
 title: "Những gì đã biết"
 source: content/F11-homotopy-type-theory/04-univalence-and-function-extensionality/09-uafe-known.md
-source_hash: "4274e1ba"
+source_hash: "db306d6a"
 translator: agent
 reviewed_by: ""
 ---

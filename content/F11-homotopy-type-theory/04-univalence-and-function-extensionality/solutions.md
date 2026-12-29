@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:uafe-families
 1. The universe $\mathcal{U}_i$ is an element of $\mathcal{U}_{i+1}$ and not of $\mathcal{U}_i$. The rule for Π puts $A \to \mathcal{U}_i$ in the larger of the universes of $A$ and of $\mathcal{U}_i$, which is $\mathcal{U}_{i+1}$.
-2. The axiom for $\mathcal{U}_i$ turns each equivalence $\mathrm{fib}_{\mathrm{pr}_1}(a) \simeq P(a)$ into a path in $\mathcal{U}_i$. The axiom for $\mathcal{U}_{i+1}$ enters through @thm:uafe-funext, for the two functions $A \to \mathcal{U}_i$, whose values lie in $\mathcal{U}_{i+1}$.
+2. The axiom for $\mathcal{U}_i$ turns each equivalence $\mathrm{fib}_{\mathrm{pr}_1}(a) \simeq P(a)$ into a path in $\mathcal{U}_i$. The axiom for $\mathcal{U}_{i+1}$ enters through @thm:uafe-funext, for the two functions $A \to \mathcal{U}_i$, whose codomain $\mathcal{U}_i$ lies in $\mathcal{U}_{i+1}$.
 3. The family is $a \mapsto \sum_{x : \mathrm{Fin}(2)} (1 = a)$. At $a := 0$ and $a := 2$ the path type is empty by @thm:pths-coproduct, so these fibers are empty. At $a := 1$ the path type is contractible, so the fiber is equivalent to $\mathrm{Fin}(2)$. The sizes are $0, 2, 0$.
 :::
 

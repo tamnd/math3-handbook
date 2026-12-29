@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/F11-homotopy-type-theory/04-univalence-and-function-extensionality/summary.md
-source_hash: "6b6aebbc"
+source_hash: "0187c1e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 - Tiên đề, mỗi vũ trụ một hằng, làm cho $\mathrm{idtoeqv}$ là một tương đương với nghịch đảo $\mathrm{ua}$. Phép vận chuyển dọc theo $\mathrm{ua}(e)$ là $e$, sai khác một đường, không bao giờ nhờ phép tính, và phép vận chuyển ngược lại là $e^{-1}$, sai khác một đường (@lem:uafe-transport-ua, @ex:uafe-exchange).
 - $\mathrm{ua}(\mathrm{id}_A) = \mathrm{refl}_A$, và $\mathrm{ua}(e) \bullet \mathrm{ua}(e') = \mathrm{ua}(e' \circ e)$, trước hết là $e$ rồi tới $e'$ (@prop:uafe-ua-laws). Vòng $\mathrm{ua}(\mathrm{exch})$ của $\mathcal{U}_0$ không phải là $\mathrm{refl}$ (@prop:uafe-universe-not-set, @fig:uafe-two-loops).
 - Các tương đương xuất phát từ $A$ tạo thành một kiểu co rút được, nên một phát biểu về mọi $e : A \simeq B$ suy ra từ trường hợp $\mathrm{id}_A$ của nó (@thm:uafe-equivalence-induction).
-- Phép hợp thành với một tương đương áp dụng sau là một tương đương (@lem:uafe-postcompose). Một tích của các kiểu co rút được là co rút được (@thm:uafe-weak-funext), và $\mathrm{happly} : (f = g) \to (f \sim g)$ là một tương đương (@thm:uafe-funext). Không bước nào dùng tính ngoại diên. Phép hợp thành với một tương đương áp dụng trước, và một tương đương tại mỗi điểm của một tích, cho các tương đương (@cor:uafe-precompose, @cor:uafe-pi-fibrewise).
+- Phép hợp thành với một tương đương áp dụng sau là một tương đương giữa các kiểu hàm (@lem:uafe-postcompose). Một tích của các kiểu co rút được là co rút được (@thm:uafe-weak-funext), và $\mathrm{happly} : (f = g) \to (f \sim g)$ là một tương đương (@thm:uafe-funext). Không bước nào dùng tính ngoại diên. Phép hợp thành với một tương đương áp dụng trước, và một tương đương tại mỗi điểm của một tích, cho các tương đương (@cor:uafe-precompose, @cor:uafe-pi-fibrewise).
 - Với một ánh xạ cố định, $\mathrm{biinv}(f)$, $\mathrm{isHAE}(f)$ và $\mathrm{isContrMap}(f)$ co rút được ngay khi chúng có một phần tử, và các ánh xạ giữa chúng là các tương đương (@thm:uafe-equivalence-property). Hai tương đương có cùng các giá trị thì bằng nhau (@cor:uafe-equal-maps). Các nghịch đảo kèm hai đồng luân thì khác (@rem:uafe-qinv).
 - Ánh xạ chọn là một tương đương (@prop:uafe-choice). Các ánh xạ đi ra từ $\mathbf{0}$, $\mathbf{1}$, $A + B$ và các kiểu $\Sigma$, và các ánh xạ đi vào một tích thớ, có các tính chất phổ dụng của chúng (@prop:uafe-universal, @prop:uafe-pullback-universal). Điều tương tự đúng cho các ánh xạ phụ thuộc đi ra từ các phép tạo kiểu (@cor:uafe-universal-dependent).
 - Các họ trên $A$ và các ánh xạ đi vào $A$ tương ứng với nhau, qua các thớ và các không gian toàn phần (@thm:uafe-families-maps).

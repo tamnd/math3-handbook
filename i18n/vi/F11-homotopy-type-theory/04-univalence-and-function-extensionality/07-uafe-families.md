@@ -1,7 +1,7 @@
 ---
 title: "Họ là ánh xạ"
 source: content/F11-homotopy-type-theory/04-univalence-and-function-extensionality/07-uafe-families.md
-source_hash: "28dda78a"
+source_hash: "e3cbdccb"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Chứng minh dùng tiên đề cho $\mathcal{U}_i$ và cho $\mathcal{U}_{i+1}$.
 Kế hoạch có hai phần, mỗi hợp thành một phần. Với $\chi \circ \psi$, ta so sánh hai họ trên $A$ tại từng điểm, dùng tính đơn trị cho mỗi thớ rồi dùng tính ngoại diên cho các họ. Với $\psi \circ \chi$, ta so sánh hai cặp $(Y, k)$ và $(X, f)$. Một đường giữa chúng là một đường $Y = X$, ở đây là $\mathrm{ua}$ của một tương đương, cùng với một đường nằm trên nó. Phép tính phép vận chuyển dọc theo $\mathrm{ua}$ cho phần thứ hai.
 
 ::: proof
-Phần 1. Cho $P : A \to \mathcal{U}_i$. Khi đó $\chi(\psi(P)) \equiv \lambda a.\, \mathrm{fib}_{\mathrm{pr}_1}(a)$. @prop:eqvt-fibre-projection cho một tương đương $\mathrm{fib}_{\mathrm{pr}_1}(a) \simeq P(a)$ với mỗi $a$. Tiên đề cho $\mathcal{U}_i$ biến nó thành một đường $\mathrm{fib}_{\mathrm{pr}_1}(a) = P(a)$ trong $\mathcal{U}_i$. Các đường này tạo thành một đồng luân giữa hai hàm $A \to \mathcal{U}_i$. Hai hàm này nằm trong $\mathcal{U}_{i+1}$, nên @thm:uafe-funext, với tiên đề cho $\mathcal{U}_{i+1}$, cho một đường $\chi(\psi(P)) = P$.
+Phần 1. Cho $P : A \to \mathcal{U}_i$. Khi đó $\chi(\psi(P)) \equiv \lambda a.\, \mathrm{fib}_{\mathrm{pr}_1}(a)$. @prop:eqvt-fibre-projection cho một tương đương $\mathrm{fib}_{\mathrm{pr}_1}(a) \simeq P(a)$ với mỗi $a$. Tiên đề cho $\mathcal{U}_i$ biến nó thành một đường $\mathrm{fib}_{\mathrm{pr}_1}(a) = P(a)$ trong $\mathcal{U}_i$. Các đường này tạo thành một đồng luân giữa hai hàm $A \to \mathcal{U}_i$. Các kiểu $A$ và $\mathcal{U}_i$ đều nằm trong $\mathcal{U}_{i+1}$, nên @thm:uafe-funext, với tiên đề cho $\mathcal{U}_{i+1}$, cho một đường $\chi(\psi(P)) = P$.
 
 Phần 2. Cho $f : X \to A$, và đặt $Y := \sum_{a : A} \mathrm{fib}_f(a)$. Khi đó $\psi(\chi(X, f)) \equiv (Y, \mathrm{pr}_1)$. Gọi $e : Y \simeq X$ là tương đương của @prop:eqvt-total-fibres, với $e((a, (x, q))) := x$, và đặt $p := \mathrm{ua}(e) : Y = X$. Theo @thm:pths-sigma-paths, chỉ cần đưa ra một đường
 $$ \mathrm{transport}^{Z \mapsto (Z \to A)}(p, \mathrm{pr}_1) = f. $$
