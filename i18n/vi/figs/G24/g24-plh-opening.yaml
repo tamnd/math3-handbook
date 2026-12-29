@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-plh-opening.py in Vietnamese.
+'(a)~tangents with a ruler': '(a)~tiếp tuyến vẽ bằng thước thẳng'
+'(b)~a polar and La Hire': '(b)~đường đối cực và định lý La Hire'
+alt:
+  g24-plh-opening: 'Hai hình. (a) Một đường tròn không vẽ tâm và một điểm P ở bên phải đường tròn. Hai đường thẳng kẻ từ P cắt đường tròn tại A, B và tại C, D. Hai đường thẳng AD và BC cắt nhau tại X, và hai đường thẳng AC và BD cắt nhau tại Y. Một đường thẳng được tô màu đi qua X và Y cắt đường tròn tại U và V, và hai đoạn thẳng PU và PV tiếp xúc với đường tròn. (b) Một đường tròn có tâm O và một điểm P ở bên phải đường tròn. Một đường thẳng được tô màu, vuông góc với OP, đi qua điểm nghịch đảo P'' nằm giữa O và P. Một điểm Q trên đường thẳng này có đường đối cực riêng, là một đường thẳng màu xám đi qua P.'

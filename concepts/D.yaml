@@ -7666,6 +7666,55 @@
     en: [coarse thresholds]
   home: D9/08-sharp-thresholds/05-shth-friedgut-kalai
   prerequisites: [sharp-threshold, critical-probability, up-set]
+# D9 Chapter 9 Gaussian space and the invariance principle
+- id: gaussian-space
+  term:
+    en: Gaussian space
+    vi: không gian Gauss
+  forms:
+    en: [Gauss space]
+  home: D9/09-invariance-principle/02-gsip-space
+  prerequisites: [multivariate-normal-distribution, lp-norm]
+- id: gaussian-noise-operator
+  term:
+    en: Gaussian noise operator
+    vi: toán tử nhiễu Gauss
+  forms:
+    en: [Gaussian noise operators]
+  home: D9/09-invariance-principle/02-gsip-space
+  prerequisites: [gaussian-space, noise-operator, gaussian-random-vector]
+- id: hermite-expansion
+  term:
+    en: Hermite expansion
+    vi: khai triển Hermite
+  forms:
+    en: [Hermite expansions, Hermite coefficient, Hermite coefficients]
+  home: D9/09-invariance-principle/03-gsip-hermite
+  prerequisites: [gaussian-space, orthonormal-basis, characteristic-function]
+- id: gaussian-hypercontractivity
+  term:
+    en: Gaussian hypercontractivity
+    vi: tính siêu co Gauss
+  forms:
+    en: [hypercontractive inequality in Gaussian space]
+  home: D9/09-invariance-principle/04-gsip-hypercontractive
+  prerequisites: [gaussian-noise-operator, hypercontractive-inequality, lindeberg-feller-theorem, weak-convergence-of-measures]
+- id: multilinear-polynomial-influence
+  term:
+    en: influence in a multilinear polynomial
+    vi: độ ảnh hưởng trong một đa thức đa tuyến tính
+  forms:
+    en: [influences in a multilinear polynomial]
+  home: D9/09-invariance-principle/06-gsip-invariance
+  prerequisites: [influence-of-coordinate, fourier-weight]
+- id: invariance-principle-low-degree
+  term:
+    en: invariance principle for multilinear polynomials
+    vi: nguyên lý bất biến cho đa thức đa tuyến tính
+  forms:
+    en: [invariance principle, Mossel-O'Donnell-Oleszkiewicz invariance principle]
+  home: D9/09-invariance-principle/06-gsip-invariance
+  prerequisites: [multilinear-polynomial-influence, bonami-lemma, lindeberg-feller-theorem, berry-esseen-theorem, standard-normal-distribution]
 - id: poset-width
   term:
     en: width of a poset

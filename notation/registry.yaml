@@ -2618,6 +2618,8 @@ symbols:
         meaning: linear equivalence of divisors, the difference of the two divisors is principal
       - scope: N23/05-asymptotic-expansions
         meaning: 'a function and its asymptotic expansion in a scale, as f \sim \sum a_n \varphi_n'
+      - scope: F11
+        meaning: 'the type of homotopies from f to g'
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -2795,6 +2797,10 @@ symbols:
     meaning: infinity, in the limit of a sequence that tends to infinity; not a real number
     concept: tends-to-infinity
     volume: N1
+    local:
+      - scope: G24/11-poles-polars
+        meaning: the point at infinity of a line, a way of speaking in a cross ratio
+        concept: point-at-infinity
   # N1 Calculus, Chapter 3
   - latex: 'e'
     meaning: Euler's number, the limit of (1 + 1/n)^n, about 2.71828
@@ -3109,6 +3115,8 @@ symbols:
         concept: strong-uniqueness
       - scope: P6/10-stochastic-control
         meaning: 'the relative risk aversion in Section 10.6, and 2 r / \sigma^2 in Section 10.7'
+      - scope: D9/09-invariance-principle
+        meaning: 'the noise rate in T_{1 - gamma} f'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -3370,6 +3378,8 @@ symbols:
       - scope: G14/09-hilbert-polynomials
         meaning: 'the Hilbert function of a closed subscheme X of a projective space or of a homogeneous ideal I, as H_X and H_I'
         concept: hilbert-function
+      - scope: D9/09-invariance-principle
+        meaning: 'the probabilists'' Hermite polynomial of degree j, as H_j'
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -3393,6 +3403,8 @@ symbols:
         meaning: the meromorphic differentials with divisor at least D, and 0, for a divisor D, as Omega(D); Omega(X) is the space of the holomorphic differentials
       - scope: G7/08-divisors-riemann-roch
         meaning: the linear forms on the repartitions that are 0 on R(D) and on the rational functions, for a divisor D
+      - scope: F11
+        meaning: 'the loop space of a pointed type, or the map of loop spaces of a pointed map'
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
@@ -6743,6 +6755,9 @@ symbols:
     meaning: the labelled product A * B of two labelled classes, with the labels shared out in all ways
     concept: labelled-product
     volume: D2
+    local:
+      - scope: F11
+        meaning: 'the horizontal composite of the 2-paths α and β'
   - latex: '\operatorname{SET}(.)'
     meaning: the class SET(A) of the finite sets of objects of a labelled class A, with the labels shared out
     concept: set-construction
@@ -7665,6 +7680,8 @@ symbols:
       - scope: N24/09-wiener-hopf
         meaning: 'the functions on the half-line that belong to 1/\sigma_+ and 1/\sigma_-, as \gamma_+ and \gamma_-'
         concept: wiener-hopf-factorization
+      - scope: D9/09-invariance-principle
+        meaning: 'the standard Gaussian measure on R^n, as \gamma_n'
   - latex: '\kappa_{.}(.)'
     meaning: the relative condition number kappa_f(x) of a function f at x
     concept: relative-condition-number
@@ -9464,6 +9481,8 @@ symbols:
         meaning: 'a radius with H = m for |z| < \delta'
       - scope: N15/05-l2-estimates
         meaning: 'the operator e^\varphi \partial e^{-\varphi} on functions of one complex variable'
+      - scope: D9/09-invariance-principle
+        meaning: '9^k times the sum of the squares of the influences of a multilinear polynomial'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -9865,6 +9884,105 @@ symbols:
     meaning: the inverse of idtoeqv given by univalence
     concept: univalence-axiom
     volume: F7
+  # F11 Homotopy Type Theory, Chapter 2
+  - latex: 'p \bullet q'
+    meaning: 'the concatenation of the paths p and q, first p then q'
+    concept: path-concatenation
+    volume: F11
+  - latex: 'p^{-1}'
+    meaning: 'the inverse of the path p'
+    concept: path-concatenation
+    volume: F11
+  - latex: '\mathrm{lu}_q'
+    meaning: 'the left unit law refl • q = q'
+    concept: path-concatenation
+    volume: F11
+  - latex: '\mathrm{assoc}_{p,q,r}'
+    meaning: 'the associativity path p • (q • r) = (p • q) • r'
+    concept: path-concatenation
+    volume: F11
+  - latex: '\mathrm{ap}_f(p)'
+    meaning: 'the action of the function f on the path p'
+    concept: path-induction
+    volume: F11
+  - latex: '\mathrm{apd}_f(p)'
+    meaning: 'the dependent action of f on the path p'
+    concept: dependent-action-on-paths
+    volume: F11
+  - latex: 'p_*(u)'
+    meaning: 'the transport of u along p'
+    concept: transport-along-path
+    volume: F11
+  - latex: '(u =^P_p v)'
+    meaning: 'the type of paths over p from u to v in the family P'
+    concept: dependent-path
+    volume: F11
+  - latex: '\mathrm{pair}^{=}'
+    meaning: 'the map from a path and a path over it to a path in a Σ-type'
+    concept: dependent-path
+    volume: F11
+  - latex: '\mathcal{U}_\bullet'
+    meaning: 'the type of pointed types'
+    concept: pointed-type
+    volume: F11
+  - latex: '\Omega^n(A, a)'
+    meaning: 'the n-th loop space of (A, a)'
+    concept: loop-space-of-type
+    volume: F11
+  - latex: '\alpha \bullet_r r'
+    meaning: 'the right whiskering of the 2-path α by the path r'
+    concept: whiskering-of-paths
+    volume: F11
+  - latex: 'q \bullet_l \beta'
+    meaning: 'the left whiskering of the 2-path β by the path q'
+    concept: whiskering-of-paths
+    volume: F11
+  - latex: '\alpha \star'' \beta'
+    meaning: 'the second horizontal composite of the 2-paths α and β'
+    concept: whiskering-of-paths
+    volume: F11
+  - latex: 'X /\!\!/ G'
+    meaning: 'the action groupoid of a group G that acts on a set X'
+    concept: group-action
+    volume: F11
+  # F11 Homotopy Type Theory, Chapter 3
+  - latex: '\mathrm{singl}(a)'
+    meaning: 'the singleton type of a, the type of pairs of a point x and a path from a to x'
+    concept: singleton-type
+    volume: F11
+  - latex: '\mathrm{fib}_f(b)'
+    meaning: 'the homotopy fiber of the map f over the point b'
+    concept: homotopy-fibre-of-map
+    volume: F11
+  - latex: '\mathrm{isHAE}(f)'
+    meaning: 'the type of half adjoint equivalence data on the map f'
+    concept: half-adjoint-equivalence
+    volume: F11
+  - latex: '\mathrm{isContrMap}(f)'
+    meaning: 'the type of contractions of all homotopy fibers of the map f'
+    concept: contractible-map
+    volume: F11
+  - latex: '\mathrm{tot}(g)'
+    meaning: 'the total map of a family g of maps between the fibers of two families'
+    concept: fibrewise-equivalence
+    volume: F11
+  # F11 Homotopy Type Theory, Chapter 4
+  - latex: '\mathrm{happly}'
+    meaning: 'the map from paths f = g between dependent functions to homotopies f ~ g'
+    concept: function-extensionality
+    volume: F11
+  - latex: '\mathrm{funext}'
+    meaning: 'the inverse of happly that univalence gives, from homotopies to paths between functions'
+    concept: function-extensionality
+    volume: F11
+  - latex: '\mathrm{linv}(f)'
+    meaning: 'the type of left inverses of the map f, each with its homotopy'
+    concept: bi-invertible-map
+    volume: F11
+  - latex: '\mathrm{rinv}(f)'
+    meaning: 'the type of right inverses of the map f, each with its homotopy'
+    concept: bi-invertible-map
+    volume: F11
   # F7 Type Theory, Chapter 12
   - latex: '\mathrm{bvar}\,i'
     meaning: the bound variable of a kernel expression with the de Bruijn index i
@@ -10308,6 +10426,8 @@ symbols:
     local:
       - scope: F7
         meaning: the type of equivalences from A to B
+      - scope: F11
+        meaning: the type of equivalences from A to B
   - latex: '\mathsf{FinVect}_{.}'
     meaning: the category of the vector spaces of finite dimension over a field K and linear maps, as FinVect_K
     concept: equivalence-of-categories
@@ -10341,6 +10461,9 @@ symbols:
     meaning: the fibre product of two maps f from X to Z and g from Y to Z, the apex of a pullback square
     concept: pullback-square
     volume: F6
+    local:
+      - scope: F11
+        meaning: 'the homotopy pullback of two maps of types, the type of triples of two points and a path'
   - latex: 'B \sqcup_A C'
     meaning: the pushout of two maps f from A to B and g from A to C, the gluing of B and C along A
     concept: pushout-square
@@ -10732,6 +10855,8 @@ symbols:
         concept: constant-symbol
       - scope: N15/02-hartogs-extension
         meaning: 'the Laurent coefficient of a function on a Reinhardt domain for \nu \in \mathbb{Z}^n, as c_\nu'
+      - scope: D9/09-invariance-principle
+        meaning: 'the constant c_4 = E|Z^3 - 3Z| = 1.5100'
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -12086,6 +12211,8 @@ symbols:
         meaning: 'the inverse branch of G^n for the word w of n digits, as \psi_w'
       - scope: F14
         meaning: 'the map $F(A \otimes B) \to F(A) \otimes F(B)$ of an oplax monoidal functor F, as \psi_{A, B}'
+      - scope: D9/09-invariance-principle
+        meaning: 'the Gaussian smoothing of a test function psi, as \psi_\eta'
   - latex: '\phi_{.}'
     meaning: the polynomial phi_n = x psi_n^2 - psi_{n+1} psi_{n-1}, the numerator of x(nP)
     concept: division-polynomial
@@ -12790,6 +12917,8 @@ symbols:
         meaning: 'the action of a loop x, the integral of \lambda along x minus the integral of K(x(t)), as \Phi(x)'
       - scope: N24/11-index-theorems
         meaning: 'the operator \mathcal{F}^{-1}U from H^2 onto L^2(0, \infty)'
+      - scope: G24/10-circle-inversion
+        meaning: 'the inversion at A with k^2 = bc, followed by the reflection in the bisector of the angle A'
       - scope: F10/04-giraud
         meaning: the functor X -> \mathcal{E}(-, X) from a topos into sheaves on the site of a generating set
   - latex: 'N_{.}'
@@ -13962,6 +14091,8 @@ symbols:
         meaning: 'the Fourier coefficient of a function f on a compact group at an irreducible representation V, a linear map of V, as hat f(V)'
       - scope: D9/08-sharp-thresholds
         meaning: 'the biased coefficient of f at S, the mean of f times \varphi_S under mu_p, as \hat{f}(S)'
+      - scope: D9/09-invariance-principle
+        meaning: 'the Hermite coefficient $\langle f, h_\alpha \rangle$'
   # A8 Representations of Finite Groups, Chapter 4
   - latex: '\tilde{\chi}'
     meaning: the lift psi composed with the quotient map G -> G/N of a character psi of G/N
@@ -13984,6 +14115,8 @@ symbols:
         meaning: 'the U-statistic of n data, as U_n'
       - scope: N23/12-best-uniform-approximation
         meaning: 'the Chebyshev polynomial of the second kind of degree n, as U_n'
+      - scope: D9/09-invariance-principle
+        meaning: 'the Gaussian noise operator, as U_\rho'
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -14326,6 +14459,8 @@ symbols:
         meaning: 'the height of tower n of Chacon''s map, as h_n'
       - scope: G13/12-functor-of-points
         meaning: the functor of points of a scheme X, which sends T to the set of the morphisms from T to X, as h_X
+      - scope: D9/09-invariance-principle
+        meaning: 'the normalized Hermite polynomial H_j/sqrt(j!), and the product of them for a multi-index, as h_j and h_\alpha'
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -15357,6 +15492,8 @@ symbols:
         meaning: 'a finite or countable partition'
       - scope: N23/06-steepest-descent
         meaning: 'the variable \frac23 x^{3/2} of the Airy functions'
+      - scope: D9/09-invariance-principle
+        meaning: 'the squared distance to $[a, b]$'
       - scope: G24/08-complex-coordinates
         meaning: 'the root of unity e^{i360^\circ/n} in an exercise on a regular polygon'
   - latex: '\partial'
@@ -16266,6 +16403,8 @@ symbols:
     local:
       - scope: P7/03-unbiased-estimation
         meaning: 'the variance of the mean of the kernel of a U-statistic when c arguments are known, as \zeta_c'
+      - scope: D9/09-invariance-principle
+        meaning: 'the Gaussian smoothing of the squared distance to [a, b], as \zeta_\eta'
   # T2 Algebraic Number Theory, Chapter 11
   - latex: '|x|_\infty'
     meaning: the usual absolute value of a rational number x, beside the p-adic ones
@@ -21144,6 +21283,9 @@ symbols:
     meaning: 'the first closure of a polyhedron P, given by its Chvátal-Gomory cuts'
     concept: chvatal-gomory-cut
     volume: C7
+    local:
+      - scope: G24/10-circle-inversion
+        meaning: 'the image of the point P under an inversion'
   - latex: 'N_B'
     meaning: 'the matrix with a row for each vertex and a column for each arc in B'
     volume: C7
@@ -22248,6 +22390,9 @@ symbols:
     meaning: 'the noise stability of f at correlation rho, the expectation of f(x) f(y) over a rho-correlated pair'
     concept: noise-stability
     volume: D9
+    local:
+      - scope: D9/09-invariance-principle
+        meaning: '$\mathbb{E}[f(G) f(G'')]$ for a $\rho$-correlated pair'
   - latex: '\operatorname{NS}_\delta[f]'
     meaning: 'the noise sensitivity of f at noise rate delta, the chance that f(x) and f(y) differ'
     concept: noise-sensitivity

@@ -85,4 +85,4 @@ Cho hai tam giác $ABC$ và $A'B'C'$ phối cảnh từ một đường thẳng,
 ## Cùng trao đổi
 
 - Tích của Ceva bằng $1$ còn tích của Menelaus bằng $-1$. Hãy giải thích hai dấu này bằng vị trí của các điểm, và cho biết lỗi nêu ở @pit:cev-sign sẽ làm hỏng điều gì trong một chứng minh của bạn.
-- Các trường hợp song song chiếm nhiều dòng trong @thm:cev-ceva và @thm:cev-desargues. Hãy bàn xem một điểm ở vô tận sẽ giúp bớt được điều gì, và sẽ che mất điều gì.
+- Các trường hợp song song chiếm nhiều dòng trong @thm:cev-ceva và @thm:cev-desargues. Hãy bàn xem một điểm ở vô cực sẽ giúp bớt được điều gì, và sẽ che mất điều gì.
