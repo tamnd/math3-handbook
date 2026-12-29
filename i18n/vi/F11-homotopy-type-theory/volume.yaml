@@ -12,7 +12,8 @@ chapters:
   - 04-univalence-and-function-extensionality
   - 05-n-types-hierarchy
   - 06-higher-inductive-types
+  - 07-truncations-and-images
 source: content/F11-homotopy-type-theory/volume.yaml
-source_hash: "2f6c964f"
+source_hash: "f0b33de3"
 translator: agent
 reviewed_by: ""
