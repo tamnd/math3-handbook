@@ -61,7 +61,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:prd-chain
-Let $L$ be $c_1 < c_2 < \dots < c_n$. Each filter of a chain is prime, as in @ex:prd-omega-dual, and each filter of a finite lattice is some $\mathord{\uparrow} c_k$. It is proper exactly when $k \ge 2$, so there are $n - 1$ prime filters. Since $\mathord{\uparrow} c_k \subseteq \mathord{\uparrow} c_l$ exactly when $l \le k$, they form a chain.
+Let $L$ be $c_1 < c_2 < \dots < c_n$. Each proper filter of a chain is prime, as in @ex:prd-omega-dual, and each filter of a finite lattice is some $\mathord{\uparrow} c_k$. It is proper exactly when $k \ge 2$, so there are $n - 1$ prime filters. Since $\mathord{\uparrow} c_k \subseteq \mathord{\uparrow} c_l$ exactly when $l \le k$, they form a chain.
 :::
 
 ::: solution exr:prd-square

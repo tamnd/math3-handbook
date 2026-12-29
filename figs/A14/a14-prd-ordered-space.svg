@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.13pt" height="69.2pt" viewBox="0 0 269.13 69.2">
 <!-- figure a14-prd-ordered-space from figs/A14/a14-prd-ordered-space.py, function ordered_space; fig:prd-ordered-space -->
-<metadata id="m3-figure">{"name": "a14-prd-ordered-space", "source": "figs/A14/a14-prd-ordered-space.py", "function": "ordered_space", "labels": ["fig:prd-ordered-space"], "sha256": "175acb14cd06e94307977c333b557055446ec336094acbe34fe1c5a3c98df0c7", "alt": "Dots on a line labelled 0, 1, 2, 3 and more, closer and closer together, ending at a last dot labelled omega. A lower brace spans the dots from 4 to omega and is labelled [4, omega]. A higher brace spans the dots from 2 to omega and is labelled [2, omega]."}</metadata>
+<metadata id="m3-figure">{"name": "a14-prd-ordered-space", "source": "figs/A14/a14-prd-ordered-space.py", "function": "ordered_space", "labels": ["fig:prd-ordered-space"], "sha256": "bdfd7e1aa63ea7c1a26fb5fc8cd0973c35ae0330a345fcc5c03086f00551b63e", "alt": "Dots on a line, the first six labelled 0 to 5, closer and closer together, ending at a last dot labelled omega. A lower brace spans the dots from 4 to omega and is labelled [4, omega]. A higher brace spans the dots from 2 to omega and is labelled [2, omega]."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

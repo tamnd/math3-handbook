@@ -63,7 +63,7 @@ The space $X$ is compact, and $X(\operatorname{ClopUp} X)$ is Hausdorff by @thm:
 
 So, up to isomorphism, the bounded distributive lattices are the lattices $\operatorname{ClopUp} X$ of the Priestley spaces. The Priestley spaces are the dual spaces $X(L)$.
 
-The proofs use choice in two ways. The prime ideal theorem (@thm:mdi-prime-ideal) gives prime filters in part 1, in @thm:prd-maps (4), @prop:prd-filters and @thm:prd-esakia. Tychonoff's theorem makes $2^L$ and $2^S$ compact in @thm:prd-dual-space and @ex:prd-cube. For Hausdorff factors its proof uses only the ultrafilter lemma (@sec:tych-proof), and G1 notes that this lemma is weaker than the axiom of choice (@sec:tych-choice). Cornish notes that his proof of the isomorphism of parts 1 and 2 rests on two applications of the axiom of choice [@cornish1975, p. 331].
+The proofs use choice in two ways. The prime ideal theorem (@thm:mdi-prime-ideal) gives prime filters in part 1, in @thm:prd-maps (4), @prop:prd-filters and @thm:prd-esakia. Tychonoff's theorem makes $2^L$ and $2^S$ compact in @thm:prd-dual-space and @ex:prd-cube. For Hausdorff factors its proof uses only the ultrafilter lemma (@sec:tych-proof), and G1 notes that this lemma is weaker than the axiom of choice (@sec:tych-choice). Cornish remarks that his proof of the isomorphism of categories, his Theorem 2.3, rests on two applications of the axiom of choice [@cornish1975, p. 331].
 
 ::: check chk:prd-recover
 

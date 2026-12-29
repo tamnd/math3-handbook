@@ -8,7 +8,7 @@ from mhb.figlib import figure
 XS = [4 * n / (n + 1) for n in range(16)]
 assert all(a < b for a, b in zip(XS, XS[1:])) and XS[-1] < 4
 
-ALT = ("Dots on a line labelled 0, 1, 2, 3 and more, closer and closer together, ending at a last dot labelled "
+ALT = ("Dots on a line, the first six labelled 0 to 5, closer and closer together, ending at a last dot labelled "
        "omega. A lower brace spans the dots from 4 to omega and is labelled [4, omega]. A higher brace spans the "
        "dots from 2 to omega and is labelled [2, omega].")
 
