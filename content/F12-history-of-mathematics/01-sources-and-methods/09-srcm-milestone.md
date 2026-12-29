@@ -2,7 +2,7 @@
 title: Four thousand years of one problem
 ---
 
-This volume follows one problem through its whole length: to solve a polynomial equation. The problem gives the volume a thread, and each step of the thread is read in a primary source, restated, and proved. @fig:srcm-milestone shows the six steps in their order, with the sections where this book reads them.
+This volume follows one problem through its whole length: to solve a polynomial equation. Each step of this thread is read in a primary source, restated, and proved. @fig:srcm-milestone shows the six steps in their order, with the sections where this book reads them.
 
 ::: figure fig:srcm-milestone {fig=f12-srcm-milestone width=0.95}
 The six steps of the milestone of this volume, the solution of polynomial equations. Each box gives the step, its topic and its home sections. The boxes follow the order of time, but not a scale of years.
@@ -23,22 +23,15 @@ The dates come from opened sources. Høyrup gives the Old Babylonian date of BM 
 
 ## The question that each step answers
 
-Each step answers a question that the step before it leaves open.
+Each step answers a question that the step before it leaves open. The scribe of BM 13901 solves one problem with numbers: "The surface and my confrontation I have heaped: 45′ is it" [@hoyrup2017, p. 39]. He gives a procedure but no general rule, and al-Khwarizmi turns such procedures into rules. Cardano's rules for the cubic need square roots of negative numbers (Chapter 7), and Lagrange asks why the rules work. Abel opens his paper with a question: can equations of degree above four be solved in general? Unless he is mistaken, he says, nobody has answered it well [@abel1826b, p. 65].
 
-1. The scribe of BM 13901 solves one problem with numbers: "The surface and my confrontation I have heaped: 45′ is it" [@hoyrup2017, p. 39]. He gives a procedure but no general rule.
-2. Al-Khwarizmi turns such procedures into rules for all equations of the second degree, sorted into six cases.
-3. Khayyam solves cubic equations with conic sections, where the rules for the second degree no longer reach.
-4. Cardano prints rules in numbers for the cubic and the quartic. Chapter 7 shows where his rules need square roots of negative numbers.
-5. In Chapter 11, Lagrange asks why these rules work, and whether a rule of the same kind exists for degree 5.
-6. Abel opens his paper with a question: can equations of degree above four be solved in general? Unless he is mistaken, he says, nobody has answered it well [@abel1826b, p. 65]. He proves that the general equation of degree 5 has no such rule. Galois says which equations have one.
-
-Each home section gives the three parts of @sec:srcm-restatement: what the source says, a modern statement with proof, and what the restatement loses. The modern proofs are not repeated here. The criterion of Galois is @thm:kumm-criterion, and the theorem of Abel and Ruffini is @thm:quin-abel-ruffini.
+Each home section gives the three parts of @sec:srcm-restatement: what the source says, a modern statement with proof, and what the restatement loses. The criterion of Galois is @thm:kumm-criterion, and the theorem of Abel and Ruffini is @thm:quin-abel-ruffini.
 
 ## A reading path
 
 If you want only this thread, read Sections 2.4, 6.3 to 6.6, 7.3 to 7.7 and 11.2 to 11.6, in this order.
 
-The thread also shows the subject of this chapter. Cardano closed his book with a wish for it: "Quinquies exscriptus, maneat tot millibus annis" [@cardano1545, fol. 81]. In English: written out five times, may it last as many thousands of years. His book lasted in printed copies, and we read one of them in the scan of a library. The tablet BM 13901 lasted as one object of clay. The chapters that follow ask, for each source, how it reached us and what it can show.
+The thread also shows the subject of this chapter. Cardano closed his book with a wish for it: "Quinquies exscriptus, maneat tot millibus annis" [@cardano1545, fol. 81]. In English: written out five times, may it last as many thousands of years. His book lasted in printed copies, and the tablet BM 13901 lasted as one object of clay. The chapters that follow ask, for each source, how it reached us.
 
 ::: check chk:srcm-milestone
 

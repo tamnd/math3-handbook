@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-The exercises go from routine to open. Exercises 1 to 5 use the formulas of @sec:srcm-dating with numbers. Exercises 6 to 8 prove facts about the weighted mean in other ways than the text does. Exercises 9 to 14 apply the methods to real data, and Exercise 15 asks you to test a legend yourself.
+Exercises 1 to 5 use the formulas of @sec:srcm-dating with numbers, and Exercises 6 to 8 prove facts about the weighted mean in new ways. Exercises 9 to 14 use real data, and Exercise 15 tests a legend.
 
 ::: exercise exr:srcm-age-075 {level=1}
 A sample keeps 75 percent of the modern activity, so $F = 0.75$. Find its conventional radiocarbon age to the nearest year, with $\tau = 8032.93$.
@@ -17,19 +17,15 @@ Two dates of one object are $1000 \pm 20$ and $1100 \pm 40$. Find the weights, t
 :::
 
 ::: exercise exr:srcm-two-dates-t {level=1}
-For the two dates of @exr:srcm-two-dates, compute $T$ from @eq:srcm-T. Do the two dates pass the test at the 5 percent level, with one degree of freedom?
+For the two dates of @exr:srcm-two-dates, compute $T$ from @eq:srcm-test. Do the two dates pass the test at the 5 percent level, with one degree of freedom?
 :::
 
 ::: exercise exr:srcm-two-formula {level=1}
-Prove that for two dates
-$$ T = \frac{(t_1 - t_2)^2}{\sigma_1^2 + \sigma_2^2} . $$
-Check the formula with the numbers of @exr:srcm-two-dates-t.
+Prove that for two dates $T = (t_1 - t_2)^2/(\sigma_1^2 + \sigma_2^2)$. Check the formula with the numbers of @exr:srcm-two-dates-t.
 :::
 
 ::: exercise exr:srcm-least-squares {level=2}
-Let $S(\theta) = \sum w_i (t_i - \theta)^2$ for a real number $\theta$. Prove that
-$$ S(\theta) = T + W (\bar{t} - \theta)^2 . $$
-Conclude that $\bar{t}$ is the only number that makes $S$ least, and that the least value of $S$ is $T$.
+Let $S(\theta) = \sum w_i (t_i - \theta)^2$ for a real number $\theta$. Prove that $S(\theta) = T + W (\bar{t} - \theta)^2$. Conclude that $\bar{t}$ is the only number that makes $S$ least, and that the least value of $S$ is $T$.
 :::
 
 ::: exercise exr:srcm-cauchy-schwarz {level=2}

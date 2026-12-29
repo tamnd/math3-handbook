@@ -8,7 +8,7 @@ A statement about the past is only as good as the evidence under it. Historians 
 A **primary source** for a statement about the past is an object or a text made at the time and by the people that the statement is about. The oldest surviving copy of such a text is a primary source too. A *secondary source* is a later study that rests on primary sources. A *tertiary source*, such as an encyclopedia or a general history, sums up secondary sources.
 :::
 
-Plimpton 322 is a primary source for Old Babylonian mathematics. Robson's paper of 2001 is a secondary source on it. A general history that repeats her conclusions is a tertiary source. In this book a tertiary source never carries a statement by itself. We use it only to find the primary and secondary sources behind it.
+Plimpton 322 is a primary source for Old Babylonian mathematics. Robson's paper of 2001 is a secondary source on it. A general history that repeats her conclusions is a tertiary source, and this book uses it only to find the sources behind it.
 
 ## Six kinds of primary source
 
@@ -23,7 +23,7 @@ The primary sources of this volume come in six kinds. Each kind can show some th
 | a printed first edition | Cardano's Ars Magna of 1545 | the text that readers had from that year on | the drafts and the letters behind it |
 | a letter | Galois to Auguste Chevalier, on the day before his death | what the writer knew and wanted on that day | whether the writer's claims are proved |
 
-The examples come from the sources of this chapter. The Bakhshali manuscript has 70 folios of birch bark and was found in 1881 at Bakhshālī [@chivall2024, p. 1]. The Bodleian manuscript of the Elements of 888 has many scholia [@heath1908, vol. I, p. 47]. Cardano's book appeared at Nuremberg in 1545 [@cardano1545, fol. 81]. The letter of Galois was printed in September 1832, and Liouville reprinted it in 1846 [@galois1846, p. 383].
+The Bakhshali manuscript has 70 folios of birch bark [@chivall2024, p. 1]. The Bodleian manuscript of the Elements of 888 has many scholia [@heath1908, vol. I, p. 47]. Cardano's book appeared in 1545 [@cardano1545, fol. 81], and the letter of Galois in 1832 [@galois1846, p. 383].
 
 ## The age of the copy and the age of the text
 
@@ -40,9 +40,9 @@ So about $300 + 888 - 1 = 1187$ years lie between Euclid and the oldest dated co
 How the Elements reached the printed edition. Dashed boxes and arrows are lost texts and lost steps of copying, of unknown number; solid arrows show the use of a surviving manuscript in Heiberg's edition. V is probably of the 12th century. Schematic drawing after Heath's account of Heiberg's edition [@heath1908, vol. I, pp. 46-48], not to scale.
 :::
 
-A gap of many centuries does not make a text worthless. It means that each word of it is a claim about copies, and that the claim needs evidence. When the copies agree, as P and the Theonine manuscripts do in most places, the agreement is evidence that the common text is old. When they disagree, an editor must decide, and @sec:srcm-editions shows how.
+A gap of many centuries does not make a text worthless, but each word of it is then a claim about copies. When the copies agree, as P and the Theonine manuscripts do in most places, the agreement is evidence that the common text is old. When they disagree, an editor must decide, and @sec:srcm-editions shows how.
 
-The same question has a different answer for other kinds of source. Plimpton 322 has no copies at all: the object is the text, and its date is the date of the clay. A report has two dates, the date of the event and the date of the report. @sec:srcm-legends measures the gap between them.
+Plimpton 322 has no copies at all: the object is the text. A report has two dates, of the event and of the report, and @sec:srcm-legends measures the gap between them.
 
 ::: check chk:srcm-kinds
 

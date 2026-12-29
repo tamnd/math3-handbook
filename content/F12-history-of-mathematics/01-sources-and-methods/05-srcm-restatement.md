@@ -10,9 +10,7 @@ This book often puts an old result into modern words and then proves it. Such a 
 
 ## An example: Elements II.5
 
-**What the source says.** Book II of the Elements is about rectangles and squares on straight lines. Here is Proposition 5 in Heath's translation [@heath1908, vol. I, p. 382]:
-
-> If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.
+**What the source says.** Book II of the Elements is about rectangles and squares on straight lines. Proposition 5 has a hypothesis and a conclusion. Heath translates the hypothesis as "If a straight line be cut into equal and unequal segments" [@heath1908, vol. I, p. 382]. The conclusion compares two areas. On one side is "the rectangle contained by the unequal segments of the whole" together with "the square on the straight line between the points of section". On the other side is "the square on the half" (p. 382).
 
 Euclid lets $C$ be the midpoint of a line $AB$ and $D$ another point of it, between $C$ and $B$. He builds the square on $CB$ and cuts it into pieces with lines parallel to its sides. Then he compares rectangles of equal area, and he shows that the rectangle with sides $AD$ and $DB$ is equal to an L-shaped figure, a *gnomon*. The gnomon and the small square on $CD$ together make the square on $CB$ (pp. 382-383).
 
@@ -31,11 +29,11 @@ The proof is one line: $(a + b)(a - b) = a^2 - ab + ba - b^2 = a^2 - b^2$. Heath
 
 An *anachronism* is a thing put into a time where it does not belong. In history of mathematics, the danger is to read a later idea into an older text, and then to credit the older author with the later idea.
 
-For Greek geometry this danger led to a famous debate. We tell it as Jens Høyrup tells it in his survey, with his pages [@hoyrup2017aims]; we did not open the four papers. In 1975 Sabetai Unguru wrote on the idea of a Greek geometric algebra, as a reading of propositions such as those of Book II. He argued that this idea is "historically inadmissible" (pp. 150 and 153). Bartel van der Waerden replied in 1976. He said that he and his predecessors had studied the wording of the theorems. They had found no geometric problem that would lead to theorems like II.1 to II.4, and an origin in algebra explained them well (pp. 152-153). Hans Freudenthal replied in 1977. He asked what propositions like II.5 and VI.28 were used for, and he saw them used as algebraic tools inside Greek geometry. He also said that nobody ever claimed II.5 to be the solution of a quadratic equation (pp. 154-155). André Weil replied in 1978 (p. 155).
+For Greek geometry this danger led to a famous debate. We tell it as Jens Høyrup tells it in his survey, with his pages [@hoyrup2017aims]; we did not open the four papers. In 1975 Sabetai Unguru wrote on the idea of a Greek geometric algebra, as a reading of propositions such as those of Book II. He argued that this idea is "historically inadmissible" (pp. 150 and 153). Bartel van der Waerden replied in 1976 that no geometric problem leads to theorems like II.1 to II.4, and that an origin in algebra explains them well (pp. 152-153). Hans Freudenthal replied in 1977 that propositions like II.5 and VI.28 served as algebraic tools inside Greek geometry (pp. 154-155). André Weil replied in 1978 (p. 155).
 
-The two sides still differ. David Rowe wrote in 2012 that most historians of mathematics now accept Unguru's central claim, as Høyrup quotes him (p. 155). Høyrup himself argues that many historians took Unguru's paper as a standard reference without reading it as carefully as they read their sources (p. 155). @sec:eucl-geometric-algebra returns to the debate with the texts.
+The two sides still differ. David Rowe wrote in 2012 that most historians of mathematics now accept Unguru's central claim, as Høyrup quotes him (p. 155). Høyrup himself argues that many historians took Unguru's paper as a standard reference without reading it as carefully as they read their sources (p. 155). Section 3.6 returns to the debate with the texts.
 
-This book does not settle the debate. It avoids the danger in a practical way. The three parts of a restatement keep the source and the modern statement apart, so that you can see which words are whose.
+This book does not settle the debate. The three parts of a restatement keep the source and the modern statement apart, so that you can see which words are whose.
 
 ::: check chk:srcm-restatement
 

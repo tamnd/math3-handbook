@@ -116,7 +116,7 @@ Equality holds exactly when one vector is a multiple of the other. Here $\mathbf
 
 ::: solution exr:srcm-two-forms
 1. By the definition, $T = 5$ (@exr:srcm-two-dates-t). In the second form, $\sum w_i t_i^2 = 1000^2/400 + 1100^2/1600 = 2500 + 756.25 = 3256.25$, and $(\sum w_i t_i)^2/W = 3.1875^2 \cdot 320 = 3251.25$. The difference is 5.
-2. Put $t_i' = t_i + c$. Then $\sum w_i t_i'/W = \bar{t} + c$, so each $t_i' - \bar{t}'$ equals $t_i - \bar{t}$. The definition @eq:srcm-T then gives the same $T$.
+2. Put $t_i' = t_i + c$. Then $\sum w_i t_i'/W = \bar{t} + c$, so each $t_i' - \bar{t}'$ equals $t_i - \bar{t}$. The definition @eq:srcm-test then gives the same $T$.
 3. For the five Bakhshali ages our program finds the two terms $10895.85$ and $10884.40$. The rounding error of each term is about $10^4 \cdot 10^{-16} = 10^{-12}$. The difference $11.45$ is a thousand times smaller than the terms, so about 3 of the 16 digits are lost and about 13 remain. Now subtract a rough mean, such as 1100, from every age. By part 2, $T$ does not change, but the terms become small and fewer digits are lost. Our program computes $T$ from the definition and uses the second form only as a check.
 :::
 

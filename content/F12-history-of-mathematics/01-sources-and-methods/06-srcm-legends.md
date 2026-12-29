@@ -2,13 +2,13 @@
 title: Legends
 ---
 
-Some stories about mathematicians are old and famous, but no text of their time tells them. This book keeps such stories, because they show how later readers remembered mathematics. It marks them as legends and gives their sources.
+Some stories about mathematicians are old and famous, but no text of their time tells them. This book keeps such stories as legends, with their sources, because they show how later readers remembered mathematics.
 
 ::: definition def:srcm-legend (Legend) {lean="none: a term of historical method, not a mathematical object"}
-A **legend** is a story about a person that no source of the person's time supports. Either the oldest surviving source is much later than the events, or the sources of the time say less than the story. The **gap** of a legend is the number of years from the events to the oldest dated source of the story.
+A **legend** is a story about a person that no source of the person's time supports. Either the oldest surviving source is much later than the events, or the sources of the time say less than the story. The *gap* of a legend is the number of years from the events to the oldest dated source of the story.
 :::
 
-The rule of this volume is that a legend is told only as a legend, with its oldest source and the gap. Count the gap with care when the events are BCE and the source is CE. There is no year 0, so from 500 BCE to 300 CE there are $500 + 300 - 1 = 799$ years. The table gives the four legends of this section, and @fig:srcm-legend-gap draws their gaps.
+Count the gap with care when the events are BCE and the source is CE. There is no year 0, so from 500 BCE to 300 CE there are $500 + 300 - 1 = 799$ years. The table gives the four legends of this section, and @fig:srcm-legend-gap draws their gaps.
 
 | Story | Oldest source that we found | Date of that source | Gap |
 | --- | --- | --- | --- |
@@ -44,9 +44,11 @@ Heath finds no trustworthy evidence that Pythagoras discovered the theorem of El
 
 We did not open Cicero, Plutarch, Athenaeus, Diogenes Laertius or Porphyry; we know them here through Heath. We did open Vitruvius. After the triangle 3, 4, 5, Morgan's translation says [@morgan1914, p. 253]:
 
-> When Pythagoras discovered this fact, he had no doubt that the Muses had guided him in the discovery, and it is said that he very gratefully offered sacrifice to them.
+> When Pythagoras discovered this fact, he had no doubt that the Muses had guided him in the discovery
 
-There is no ox in this English sentence, and "this fact" is the triangle 3, 4, 5, not the general theorem. Vitruvius himself marks the sacrifice with "it is said". From about 500 BCE to Vitruvius the gap is about 450 years. The first source that we know to tie an ox to the general theorem is Athenaeus, about 200 CE. For that form of the story the gap is $497 + 200 - 1 = 696$ years.
+The sentence goes on: "it is said" that he offered sacrifice to the Muses in thanks.
+
+There is no ox in this English sentence, and "this fact" is the triangle 3, 4, 5, not the general theorem. From about 500 BCE to Vitruvius the gap is about 450 years. The first source that we know to tie an ox to the general theorem is Athenaeus, about 200 CE. For that form of the story the gap is $497 + 200 - 1 = 696$ years.
 
 ## Archimedes in the bath
 
@@ -60,11 +62,11 @@ The fourth story is of another kind, because its sources are of the time. Galois
 
 1. The letter says (p. 415): "tout ce que j'ai écrit là est depuis bientôt un an dans ma tête". In English: all that I wrote here has been in my head for nearly a year.
 2. The memoir on the conditions for solving equations by radicals carries the date 16 January 1831 (p. 417), sixteen months before the duel.
-3. On a field of further work the letter says (p. 415): "Mais je n'ai pas le temps, et mes idées ne sont pas encore bien développées sur ce terrain, qui est immense." In English: but I do not have the time, and my ideas on this ground are not yet well developed; it is immense.
+3. On a field of further work the letter says (p. 415): "Mais je n'ai pas le temps". In English: but I do not have the time. The same sentence adds that his ideas on this ground are not yet well developed, and that the ground is "immense".
 
-The words "I do not have the time" also stand in the margin of the memoir, next to its Proposition II. The note reads "Il y a quelque chose à compléter dans cette démonstration. Je n'ai pas le temps." That is: something in this proof needs completing; I do not have the time. Chevalier prints this note with a comment (p. 423). He says that the line was written in great haste. This makes him think that Galois reread his memoir to correct it before he went to the duel. That is a guess, and Chevalier gives it as his own opinion.
+The words "Je n'ai pas le temps" also stand in a note in the margin of the memoir, next to its Proposition II: something in this proof needs completing. Chevalier prints the note (p. 423). He thinks, from its haste, that Galois reread the memoir before the duel, and he gives this as his own opinion.
 
-So the gap of this legend is months, but the legend is not in the gap. It is in a reading that makes a summary of a year's work into the work of one night. Both tests matter: how late is the oldest source, and does the source say what the story says?
+So the legend is not in the gap of months. It is in a reading that makes a summary of a year's work into the work of one night. Both tests matter: how late is the oldest source, and does it say what the story says?
 
 ::: check chk:srcm-legends
 

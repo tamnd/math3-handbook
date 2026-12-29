@@ -2,7 +2,7 @@
 title: Editions and translations
 ---
 
-Few readers of this book will read cuneiform or medieval Greek. They read an edition, and usually a translation of it. Both stand between the reader and the source, and both make choices.
+Few readers of this book read cuneiform or medieval Greek. They read an edition and a translation, and both make choices.
 
 ## Critical editions
 
@@ -10,9 +10,7 @@ Few readers of this book will read cuneiform or medieval Greek. They read an edi
 A **critical edition** of a text is a printed text that an editor builds from the surviving copies. The editor compares the copies, decides at each place which reading is the oldest, and prints it. The other readings go into a list, the *apparatus*, usually at the foot of the page, so that a reader can check each decision.
 :::
 
-The standard edition of the Elements is that of Johan Ludvig Heiberg, published from 1883 to 1888 [@heath1908, vol. I, preface]. It rests on P and the Theonine manuscripts of @sec:srcm-kinds. Since P comes from a text older than Theon's edition, Heiberg could see many of Theon's changes by comparing P with the others. Thomas Heath translated Heiberg's text into English, and he took his account of the manuscripts from Heiberg's introduction [@heath1908, vol. I, p. 46].
-
-An edition is a hypothesis about a lost text, and a good edition shows its evidence. Before Heiberg, editors had only the Theonine text and had to guess where Theon changed it. With P they had a document to compare [@heath1908, vol. I, p. 46].
+The standard edition of the Elements is that of Johan Ludvig Heiberg, published from 1883 to 1888 [@heath1908, vol. I, preface]. It rests on P and the Theonine manuscripts of @sec:srcm-kinds. Since P comes from a text older than Theon's edition, Heiberg could see many of Theon's changes by comparing P with the others. Before P was found, editors had only the Theonine text and had to guess where Theon changed it. Thomas Heath translated Heiberg's text into English, with Heiberg's account of the manuscripts [@heath1908, vol. I, p. 46]. An edition is a hypothesis about a lost text, and a good edition shows its evidence.
 
 ## Three ways to translate
 
@@ -26,11 +24,9 @@ A translation of a mathematical text can aim at three different things.
 A **conformal translation** renders each word of the original by one fixed word of the target language, and different words by different words. It keeps the order and the structure of the sentences.
 :::
 
-The term is Jens Høyrup's. He describes his translations of Old Babylonian texts as follows [@hoyrup2017, p. 24]:
+The term is Jens Høyrup's. He calls his translations of Old Babylonian texts "faithful to the original" in two ways [@hoyrup2017, p. 24]. They keep the structure of the phrases. They use the same translation for the same word every time it occurs, and distinct translations for words that are different in the original.
 
-> they are faithful to the original, in the structure of phrases as well as by using always distinct translations for words that are different in the original and the same translation for the same word every time it occurs
-
-His book is under the licence CC BY-NC-SA 4.0. He also admits the cost: "the conformal translations are far from elegant" [@hoyrup2017, p. 25].
+His book is under the licence CC BY-NC-SA 4.0. He also admits the cost: the conformal translations do not read as smooth English [@hoyrup2017, p. 25].
 
 ## One problem in two languages
 
@@ -51,7 +47,7 @@ Here 45′ means $45/60 = 3/4$, and 30′ and 15′ mean $1/2$ and $1/4$. Høyru
 The right column is the formula for a root of $x^2 + bx = c$, namely $x = \sqrt{(b/2)^2 + c} - b/2$, with $b = 1$ and $c = 3/4$ (@thm:qf-formula). It is correct, and it is shorter. But it loses five things that the left column shows.
 
 1. The words are words of a figure. To "heap" is the addition that the texts use for magnitudes of different kinds, here an area and a side [@hoyrup2017, p. 39]. The "projection" of 1 puts a rectangle of width 1 beside the square, so that the sum becomes an area (p. 40).
-2. To "break" the moiety and to "make hold" are moves of cutting a rectangle in two and placing the halves to make a square. @sec:meso-cut-and-paste shows the figure.
+2. To "break" the moiety and to "make hold" are moves of cutting a rectangle in two and placing the halves to make a square. Section 2.4 shows the figure.
 3. There is one number in each step and no letter. The text solves this problem, not a class of problems.
 4. Only one answer appears, as a length. The negative root $-\frac{3}{2}$ of the modern equation has no place in the text. Høyrup notes that a negative solution makes no sense in this concrete setting [@hoyrup2017, p. 42].
 5. The place value floats. The sign 45 could mean $45/60$ or 45 or $45 \cdot 60$, and the tablet does not say which [@hoyrup2017, p. 14]. Høyrup marks the order of magnitude with a prime, as in 45′. The mark is a convention of the translator, not a sign of the tablet (p. 14).

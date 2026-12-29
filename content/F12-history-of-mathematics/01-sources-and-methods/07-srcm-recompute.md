@@ -2,7 +2,7 @@
 title: Numbers as evidence
 ---
 
-A mathematical source has one advantage over most other sources: you can check it. Each number of a table was made by some rule. If you find the rule, you can make the number again and compare. Where the two differ, the source has an error. The kind of error tells you something about how the source was made.
+A mathematical source has one advantage over most other sources: you can check it. Each number of a table was made by some rule. If you find the rule, you can make each number again, and each difference is an error of the source.
 
 We sort the errors of a source into three kinds.
 
@@ -24,7 +24,7 @@ Take $x = 2$, so $1/x = 0;30$. Then $b/l = (2 - 0;30)/2 = 0;45$ and $d/l = (2 + 
 
 ## The program
 
-The program `examples/F12/sources/plimpton.go` does this for all fifteen rows, with exact fractions. For each row it takes the number $x$ of Robson's table and writes $x = p/q$ in lowest terms. It forms the triple $(p^2 - q^2, p^2 + q^2, 2pq)$ and divides it by its greatest common divisor, which gives the smallest whole numbers in the ratio $b : d : l$. Then it compares the tablet with the recomputation. A row is right in columns II and III when both are the same multiple of the triple. When the two multiples differ, it trusts the column whose multiple is regular, that is, has no prime factor other than 2, 3 and 5.
+The program `examples/F12/sources/plimpton.go` does this for all fifteen rows, with exact fractions. For each row it takes the number $x$ of Robson's table and writes $x = p/q$ in lowest terms. It forms the triple $(p^2 - q^2, p^2 + q^2, 2pq)$ and divides it by its greatest common divisor, which gives the smallest whole numbers in the ratio $b : d : l$. A row is right in columns II and III when both are the same multiple of the triple. When the two multiples differ, it trusts the column whose multiple is regular, that is, has no prime factor other than 2, 3 and 5.
 
 ```go file=examples/F12/sources/plimpton.go region=recompute
 x := ParseSexagesimal(r.X)
@@ -68,7 +68,7 @@ Run on the tablet as the scribe wrote it, the program prints seven disagreements
 
 Each error is a small fact about the making of the tablet. In row 13 the tablet has $7\,12\,01$ where the triple needs $2\,41$. Now $2\,41 = 161$ and $161^2 = 25921 = 7 \cdot 3600 + 12 \cdot 60 + 1$. So the scribe wrote a square in place of its side, and the squares were in his hands while he worked. In row 15 one column is twice or half its right value, and halving is a step of the rule above.
 
-Robson sets aside four simple mistakes, which probably arose when the scribe copied rough work onto the clean tablet [@robson2001, p. 178]. A reading of the tablet must then explain how the three other errors arose (p. 178). The error in row 2 of column III has no simple relation to the right value. Robson reports that some earlier writers make it the crux of their argument (pp. 178-179). @sec:meso-plimpton-readings takes up that argument.
+Robson sets aside four simple mistakes, which probably arose when the scribe copied rough work onto the clean tablet [@robson2001, p. 178]. A reading of the tablet must then explain how the three other errors arose (p. 178). The error in row 2 of column III has no simple relation to the right value. Robson reports that some earlier writers make it the crux of their argument (pp. 178-179). Section 2.6 takes up that argument.
 
 ::: check chk:srcm-recompute
 
