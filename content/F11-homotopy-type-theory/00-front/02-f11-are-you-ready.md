@@ -26,7 +26,7 @@ In Questions 1 to 6, $\mathrm{Fin}(n)$ is a type with the $n$ elements $0, 1, \l
 
 9. Let $f, g : X \to \mathbb{R}^2$ be continuous maps from a space $X$. Prove that $f$ and $g$ are homotopic. Give the homotopy.
 10. The fundamental group of the circle is $\mathbb{Z}$. Which integer belongs to the loop $t \mapsto e^{2\pi i \cdot 3t}$? A string goes three times around a post, then five times back, and then once forward. Which integer belongs to the loop of the string?
-11. Let $p : S^1 \to S^1$ be the covering $z \mapsto z^3$. How many points has the fibre over $1$? Lift the loop $t \mapsto e^{2 \pi i t}$ to a path that starts at $1$. Where does the lift end? What is the image of the map that $p$ gives on fundamental groups?
+11. Let $p : S^1 \to S^1$ be the covering $z \mapsto z^3$. How many points has the fiber over $1$? Lift the loop $t \mapsto e^{2 \pi i t}$ to a path that starts at $1$. Where does the lift end? What is the image of the map that $p$ gives on fundamental groups?
 12. Compute the simplicial homology of the boundary of a triangle: three vertices and three edges. Then add the triangle itself as a 2-simplex, and compute the homology again.
 
 ## Groups and exact sequences

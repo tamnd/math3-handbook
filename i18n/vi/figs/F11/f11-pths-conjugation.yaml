@@ -1,0 +1,3 @@
+# The alt text of figs/F11/f11-pths-conjugation.py in Vietnamese.
+alt:
+  f11-pths-conjugation: "Một điểm x với một vòng q đi quanh một đường tròn ở bên trái nó, và một đường p từ x tới một điểm y ở bên phải. Một đường cong nét đứt xuất phát từ y, đi ngược về x ở phía trên p, vòng quanh một đường tròn rộng hơn q một chút, rồi đi xuôi tới y ở phía dưới p; nhãn của nó là (p⁻¹ • q) • p."
