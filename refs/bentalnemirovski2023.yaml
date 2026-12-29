@@ -1,0 +1,8 @@
+key: bentalnemirovski2023
+type: notes
+authors: [Aharon Ben-Tal, Arkadi Nemirovski]
+title: Lectures on Modern Convex Optimization
+year: 2023
+url: https://www2.isye.gatech.edu/~nemirovs/LMCOLN2023Spring.pdf
+open: true
+note: "Free lecture notes, revised from the 2001 book. Lecture 2 builds second-order cone representations; Theorem 2.5.1 in Section 2.5 states that the Lorentz cone has a polyhedral approximation of accuracy epsilon with O(n ln(1/epsilon)) inequalities and extra variables, and proves it by repeated folds of the plane."

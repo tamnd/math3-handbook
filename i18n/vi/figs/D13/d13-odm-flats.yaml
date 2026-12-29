@@ -1,0 +1,5 @@
+# The labels of figs/D13/d13-odm-flats.py in Vietnamese.
+'$\text{rent}$': '$\text{giá thuê}$'
+'$\text{area}$': '$\text{diện tích}$'
+alt:
+  d13-odm-flats: "Hai trục với giá thuê từ 400 đến 950 euro về bên phải và diện tích từ 20 đến 80 mét vuông lên trên. Mười chấm mang các chữ cái từ A đến J: A tại (410, 37), B tại (450, 28), C tại (520, 52), D tại (560, 33), E tại (610, 46), F tại (680, 70), G tại (720, 41), H tại (790, 63), I tại (850, 76) và J tại (930, 58). Chín đoạn thẳng, mỗi đoạn đi lên và sang trái từ một căn hộ đến một căn hộ tốt hơn: B đến A, D đến A, D đến C, E đến C, G đến E, G đến F, H đến F, J đến H và J đến I."

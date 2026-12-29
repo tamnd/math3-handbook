@@ -5573,6 +5573,62 @@
     vi: phương pháp mã hóa và giải mã
   home: F11/02-paths-and-groupoid-laws/07-pths-codes
   prerequisites: [identity-type, transport-along-path, bi-invertible-map]
+- id: singleton-type
+  term:
+    en: singleton type
+    vi: kiểu một điểm có gốc
+  forms:
+    en: [singleton types]
+  home: F11/03-equivalences-and-contractible-types/03-eqvt-contractible
+  prerequisites: [identity-type, sigma-type, contractible-type]
+- id: homotopy-fibre-of-map
+  term:
+    en: homotopy fiber of a map of types
+    vi: thớ đồng luân của một ánh xạ
+  forms:
+    en: [homotopy fiber, homotopy fibers]
+    vi: [thớ đồng luân, các thớ đồng luân]
+  home: F11/03-equivalences-and-contractible-types/04-eqvt-fibres
+  prerequisites: [identity-type, sigma-type]
+- id: half-adjoint-equivalence
+  term:
+    en: half adjoint equivalence
+    vi: tương đương nửa liên hợp
+  forms:
+    en: [half adjoint equivalences]
+  home: F11/03-equivalences-and-contractible-types/05-eqvt-adjoint
+  prerequisites: [bi-invertible-map, identity-type, dependent-function-type]
+- id: contractible-map
+  term:
+    en: contractible map
+    vi: ánh xạ có thớ co rút được
+  forms:
+    en: [contractible maps]
+  home: F11/03-equivalences-and-contractible-types/05-eqvt-adjoint
+  prerequisites: [contractible-type, homotopy-fibre-of-map]
+- id: fibrewise-equivalence
+  term:
+    en: fiberwise equivalence
+    vi: tương đương theo từng thớ
+  forms:
+    en: [fiberwise equivalences]
+  home: F11/03-equivalences-and-contractible-types/07-eqvt-families
+  prerequisites: [bi-invertible-map, sigma-type, dependent-function-type]
+- id: fundamental-theorem-of-identity-types
+  term:
+    en: fundamental theorem of identity types
+    vi: định lý cơ bản về kiểu đồng nhất
+  home: F11/03-equivalences-and-contractible-types/07-eqvt-families
+  prerequisites: [identity-type, contractible-type, singleton-type, fibrewise-equivalence]
+- id: homotopy-pullback-of-types
+  term:
+    en: homotopy pullback of types
+    vi: tích thớ đồng luân
+  forms:
+    en: [homotopy pullback, homotopy pullbacks]
+    vi: [các tích thớ đồng luân]
+  home: F11/03-equivalences-and-contractible-types/08-eqvt-pullbacks
+  prerequisites: [pullback-square, sigma-type, identity-type]
 - id: kernel-expression
   term:
     en: kernel expression
@@ -9594,6 +9650,173 @@
     vi: ETCS
   home: F10/05-elementary-toposes/09-etop-etcs
   prerequisites: [well-pointed-topos, natural-numbers-object, axiom-of-choice]
+# F10 Topos Theory, Chapter 6
+- id: internal-language-of-topos
+  term:
+    en: internal language of a topos
+    vi: ngôn ngữ nội tại của topos
+  forms:
+    en: [internal language, internal languages]
+    vi: [ngôn ngữ nội tại]
+  home: F10/06-internal-logic/02-intl-language
+  prerequisites: [elementary-topos, subobject, first-order-formula, heyting-algebra]
+- id: formula-in-context
+  term:
+    en: formula in context
+    vi: công thức trong ngữ cảnh
+  forms:
+    en: [formulas in context]
+    vi: [các công thức trong ngữ cảnh]
+  home: F10/06-internal-logic/02-intl-language
+  prerequisites: [internal-language-of-topos, first-order-formula]
+- id: kripke-joyal-semantics
+  term:
+    en: Kripke-Joyal semantics
+    vi: ngữ nghĩa Kripke-Joyal
+  forms:
+    en: [Kripke-Joyal forcing]
+    vi: [cưỡng bức Kripke-Joyal]
+  home: F10/06-internal-logic/03-intl-kripke-joyal
+  prerequisites: [internal-language-of-topos, kripke-model, sieve, grothendieck-topos]
+- id: sequent-in-context
+  term:
+    en: sequent in context
+    vi: dãy suy diễn trong ngữ cảnh
+  forms:
+    en: [sequents in context]
+    vi: [các dãy suy diễn trong ngữ cảnh]
+  home: F10/06-internal-logic/04-intl-sequents
+  prerequisites: [formula-in-context, natural-deduction, intuitionistic-logic]
+- id: dedekind-real-numbers-object
+  term:
+    en: object of Dedekind real numbers
+    vi: vật các số thực Dedekind
+  forms:
+    en: [objects of Dedekind real numbers]
+    vi: [các vật số thực Dedekind]
+  home: F10/06-internal-logic/07-intl-reals
+  prerequisites: [natural-numbers-object, power-object, dedekind-cut, internal-language-of-topos]
+- id: external-axiom-of-choice
+  term:
+    en: external axiom of choice
+    vi: tiên đề chọn ngoại tại
+  home: F10/06-internal-logic/09-intl-choice
+  prerequisites: [elementary-topos, epimorphism, axiom-of-choice]
+- id: internal-axiom-of-choice
+  term:
+    en: internal axiom of choice
+    vi: tiên đề chọn nội tại
+  home: F10/06-internal-logic/09-intl-choice
+  prerequisites: [external-axiom-of-choice, exponential-object, epimorphism]
+- id: diaconescu-choice-theorem
+  term:
+    en: Diaconescu's theorem on choice
+    vi: định lý Diaconescu về tiên đề chọn
+  home: F10/06-internal-logic/09-intl-choice
+  prerequisites: [internal-axiom-of-choice, boolean-topos, power-object]
+# F10 Topos Theory, Chapter 7
+- id: geometric-morphism
+  term:
+    en: geometric morphism
+    vi: cấu xạ hình học
+  forms:
+    en: [geometric morphisms]
+    vi: [các cấu xạ hình học]
+  home: F10/07-geometric-morphisms/02-gmor-definition
+  prerequisites: [grothendieck-topos, adjunction, left-exact-functor]
+- id: inverse-image-functor-of-toposes
+  term:
+    en: inverse image functor
+    vi: hàm tử ảnh ngược
+  forms:
+    en: [inverse image functors, inverse image]
+    vi: [các hàm tử ảnh ngược]
+  home: F10/07-geometric-morphisms/02-gmor-definition
+  prerequisites: [geometric-morphism]
+- id: flat-functor
+  term:
+    en: flat functor
+    vi: hàm tử phẳng
+  forms:
+    en: [flat functors]
+    vi: [các hàm tử phẳng]
+  home: F10/07-geometric-morphisms/03-gmor-flat
+  prerequisites: [tensor-product-of-functors, left-exact-functor, category-of-elements, grothendieck-topos]
+- id: filtering-functor
+  term:
+    en: filtering functor
+    vi: hàm tử lọc
+  forms:
+    en: [filtering functors]
+    vi: [các hàm tử lọc]
+  home: F10/07-geometric-morphisms/04-gmor-filtering
+  prerequisites: [flat-functor, epimorphism, filtered-category]
+- id: morphism-of-sites
+  term:
+    en: morphism of sites
+    vi: cấu xạ site
+  forms:
+    en: [morphisms of sites]
+    vi: [các cấu xạ site]
+  home: F10/07-geometric-morphisms/05-gmor-continuous
+  prerequisites: [site, flat-functor, sheafification]
+- id: point-of-topos
+  term:
+    en: point of a topos
+    vi: điểm của topos
+  forms:
+    en: [points of a topos, point]
+    vi: [các điểm của topos]
+  home: F10/07-geometric-morphisms/06-gmor-points
+  prerequisites: [geometric-morphism, flat-functor, stalk]
+- id: sober-space
+  term:
+    en: sober space
+    vi: không gian sober
+  forms:
+    en: [sober spaces, sober]
+    vi: [các không gian sober]
+  home: F10/07-geometric-morphisms/06-gmor-points
+  prerequisites: [topological-space, closed-set, irreducible-space]
+- id: enough-points
+  term:
+    en: enough points
+    vi: đủ điểm
+  home: F10/07-geometric-morphisms/07-gmor-enough-points
+  prerequisites: [point-of-topos, grothendieck-topology]
+- id: coherent-site
+  term:
+    en: coherent site
+    vi: site mạch lạc
+  forms:
+    en: [coherent sites]
+    vi: [các site mạch lạc]
+  home: F10/07-geometric-morphisms/08-gmor-deligne
+  prerequisites: [site, grothendieck-topology, left-exact-functor]
+- id: deligne-theorem-on-points
+  term:
+    en: Deligne's theorem on points
+    vi: định lý Deligne về điểm
+  home: F10/07-geometric-morphisms/08-gmor-deligne
+  prerequisites: [coherent-site, enough-points, filtered-colimit]
+- id: torsor-in-topos
+  term:
+    en: torsor in a topos
+    vi: torsor trong topos
+  forms:
+    en: [torsors in a topos, torsor, torsors]
+    vi: [các torsor trong topos]
+  home: F10/07-geometric-morphisms/09-gmor-torsors
+  prerequisites: [group-action, grothendieck-topos, epimorphism]
+- id: etale-geometric-morphism
+  term:
+    en: étale geometric morphism
+    vi: cấu xạ hình học étale
+  forms:
+    en: [étale geometric morphisms]
+    vi: [các cấu xạ hình học étale]
+  home: F10/07-geometric-morphisms/09-gmor-torsors
+  prerequisites: [geometric-morphism, slice-category]
 # F11 Homotopy Type Theory, Chapter 1
 # F11 Homotopy Type Theory, Chapter 1
 - id: judgmental-computation-rule

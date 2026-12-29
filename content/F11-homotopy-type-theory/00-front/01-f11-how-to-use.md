@@ -30,7 +30,7 @@ When you finish the book, you can:
 
 - say what each rule of Martin-Löf type theory gives, and which equalities hold judgmentally;
 - compute with paths, transport and paths over a path, and prove that the double loop space is commutative;
-- prove that a map is an equivalence by its fibres, by an inverse, or on total spaces;
+- prove that a map is an equivalence by its fibers, by an inverse, or on total spaces;
 - use the univalence axiom, and prove function extensionality from it;
 - find the truncation level of a type, and prove with it that a type is a set;
 - define a space by a higher inductive type, and find the total space of a family over a pushout;
@@ -104,7 +104,7 @@ The levels of types start at $-2$: a contractible type has level $-2$, a proposi
 
 ## The five parts
 
-Part I, Chapters 1 to 3, has the type theory and its paths. Chapter 1 recalls Martin-Löf type theory, and states the rules and the axiom of the whole book. Chapter 2 composes paths and moves elements along them, and finds the groupoid laws. Chapter 3 defines equivalences, and proves that they are the maps with contractible fibres.
+Part I, Chapters 1 to 3, has the type theory and its paths. Chapter 1 recalls Martin-Löf type theory, and states the rules and the axiom of the whole book. Chapter 2 composes paths and moves elements along them, and finds the groupoid laws. Chapter 3 defines equivalences, and proves that they are the maps with contractible fibers.
 
 Part II, Chapters 4 and 5, adds univalence. Chapter 4 states the axiom, and proves function extensionality from it. Chapter 5 sorts types into levels: contractible types, propositions, sets, groupoids and so on. It proves the theorem of Hedberg: a type with decidable equality is a set.
 

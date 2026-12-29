@@ -1,0 +1,8 @@
+key: orlitzkybarbarino2025
+type: preprint
+authors: [Michael Orlitzky, Giovanni Barbarino]
+title: The uniqueness of Lyapunov rank among symmetric cones
+year: 2025
+arxiv: "2503.06143"
+open: true
+note: "Not yet refereed. Theorem 1 restates, from Faraut and Korányi, that every symmetric cone is an orthogonal sum of irreducible ones, each isomorphic to a Lorentz cone, to a cone of positive semidefinite Hermitian matrices over the reals, the complex numbers or the quaternions, or to the cone of the Albert algebra."

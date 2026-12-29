@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-brk-irreducible.py in Vietnamese.
+alt:
+  d13-brk-irreducible: "Bên trái: bốn chấm a, b, c, d xếp theo đường zigzag, với các đoạn thẳng đi lên từ a tới b, từ c tới b và từ c tới d. Bên phải: tám chấm, tập rỗng ở dưới cùng và {a, b, c, d} ở trên cùng. Ở giữa có hai cột, mỗi cột ba chấm: {a}, {a, c}, {a, b, c} ở bên trái và {c}, {c, d}, {a, c, d} ở bên phải, nối với nhau bằng các đoạn thẳng đứng và bằng hai đoạn thẳng chéo, từ {c} tới {a, c} và từ {a, c} tới {a, c, d}. Các chấm {a}, {c}, {c, d} và {a, b, c} được tô màu."

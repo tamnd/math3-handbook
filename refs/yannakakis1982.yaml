@@ -1,0 +1,12 @@
+key: yannakakis1982
+type: article
+authors: [Mihalis Yannakakis]
+title: The complexity of the partial order dimension problem
+journal: SIAM Journal on Algebraic and Discrete Methods
+volume: 3
+number: 3
+year: 1982
+pages: 351-358
+doi: 10.1137/0603036
+open: false
+note: Proves that deciding whether a poset has dimension at most 3 is NP-complete.

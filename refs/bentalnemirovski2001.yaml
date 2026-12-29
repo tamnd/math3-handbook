@@ -1,0 +1,11 @@
+key: bentalnemirovski2001
+type: book
+authors: [Aharon Ben-Tal, Arkadi Nemirovski]
+title: "Lectures on Modern Convex Optimization: Analysis, Algorithms, and Engineering Applications"
+publisher: SIAM
+address: Philadelphia
+series: MPS-SIAM Series on Optimization
+year: 2001
+doi: 10.1137/1.9780898718829
+open: false
+note: "Treats linear, second-order cone and semidefinite programs, conic duality, representable sets and functions, polyhedral approximation of the Lorentz cone, the S-lemma and robust programs. The book was not opened; the free lecture notes bentalnemirovski2023 follow it and were opened."
