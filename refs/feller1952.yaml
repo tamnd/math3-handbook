@@ -1,0 +1,12 @@
+key: feller1952
+type: article
+authors: [William Feller]
+title: The parabolic differential equations and the associated semi-groups of transformations
+journal: Annals of Mathematics
+volume: 55
+number: 3
+year: 1952
+pages: 468-519
+doi: 10.2307/1969644
+open: false
+note: Finds all the semigroups of a diffusion on an interval by their generators, with the boundary conditions that the generator allows.

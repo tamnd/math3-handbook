@@ -1,0 +1,13 @@
+key: henkrichtergebertziegler2017
+type: incollection
+authors: [Martin Henk, Jürgen Richter-Gebert, Günter M. Ziegler]
+title: "Basic properties of convex polytopes"
+booktitle: "Handbook of Discrete and Computational Geometry, Third Edition"
+editors: [Jacob E. Goodman, Joseph O'Rourke, Csaba D. Tóth]
+publisher: Chapman and Hall/CRC
+year: 2017
+pages: 383-413
+doi: 10.1201/9781315119601
+url: https://www.csun.edu/~ctoth/Handbook/chap15.pdf
+open: true
+note: Chapter 15 of the Handbook. Theorem 15.1.1 on p. 384 is the main theorem of polytope theory, and pp. 392 and 393 state that a polytope is a zonotope if and only if its 2-faces are centrally symmetric. The DOI is that of the book; the URL is the preliminary version of August 10, 2017.

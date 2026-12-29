@@ -1,0 +1,12 @@
+key: attouchboltesvaiter2013
+type: article
+authors: [Hedy Attouch, Jérôme Bolte, Benar Fux Svaiter]
+title: "Convergence of descent methods for semi-algebraic and tame problems: proximal algorithms, forward-backward splitting, and regularized Gauss-Seidel methods"
+journal: Mathematical Programming
+volume: 137
+number: 1-2
+year: 2013
+pages: 91-129
+doi: 10.1007/s10107-011-0484-9
+open: false
+note: Proves that a sequence with a sufficient decrease and a relative error condition has finite length when the function has the Kurdyka-Łojasiewicz property, and applies this to proximal and forward-backward methods, among them projected gradients on closed sets and thresholding for λ‖x‖₀ + ½‖Ax - b‖².

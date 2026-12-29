@@ -1,0 +1,9 @@
+title: "Tôpô Grothendieck và site"
+budget: 34
+concepts: [matching-family, grothendieck-topology, site, covering-sieve, dense-topology, atomic-topology, grothendieck-pretopology, frame-lattice, separated-presheaf, canonical-topology, subcanonical-topology, zariski-site]
+figures: [f10-gtop-opening, f10-gtop-pullback, f10-gtop-transitivity, f10-gtop-dense, f10-gtop-atomic, f10-gtop-regular, f10-gtop-matching, f10-gtop-ring, f10-gtop-lattice]
+sources: [maclanemoerdijk1992, artingrothendieckverdier1972, johnstone2002, lindenhovius2014, leray1946, cartan1951, giraud1964, mathlib2026]
+source: content/F10-topos-theory/02-topologies-sites/chapter.yaml
+source_hash: "9027465f"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,7 @@
+# The labels of figs/F10/f10-gtop-matching.py in Vietnamese.
+'(a)~$s_1$ on $U_1$': '(a)~$s_1$ trên $U_1$'
+'(b)~$s_2$ on $U_2$': '(b)~$s_2$ trên $U_2$'
+'(c)~$s_3$ on $U_3$': '(c)~$s_3$ trên $U_3$'
+'(d)~$s$ on $U$': '(d)~$s$ trên $U$'
+alt:
+  f10-gtop-matching: "Bốn hình nhỏ có cùng các trục. Trong ba hình đầu, một đường cong được vẽ trên một trong các khoảng U 1, U 2, U 3, và khoảng ấy được vẽ thành một thanh bên dưới đường cong. Các phần giao với những khoảng khác được tô bóng. Hình thứ tư cho thấy một đường cong trên toàn bộ khoảng U, là hàm được dán từ ba hàm kia."
