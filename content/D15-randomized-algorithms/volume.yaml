@@ -6,4 +6,4 @@ budget: 400
 prerequisites: [D4, D12, P4]
 lean_lib: D15
 chapters:
-  - 01-min-cut-contraction
+  - 03-randomized-hashing

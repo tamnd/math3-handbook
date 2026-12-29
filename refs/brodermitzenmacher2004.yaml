@@ -1,0 +1,13 @@
+key: brodermitzenmacher2004
+type: article
+authors: [Andrei Broder, Michael Mitzenmacher]
+title: "Network applications of Bloom filters: a survey"
+journal: Internet Mathematics
+volume: 1
+number: 4
+year: 2004
+pages: 485-509
+doi: 10.1080/15427951.2004.10129096
+url: https://www.eecs.harvard.edu/~michaelm/postscripts/im2005b.pdf
+open: true
+note: Surveys Bloom filters, the choice of the number of functions, the lower bound on space, counting filters with deletions and the uses of filters in networks. A copy is free on the web page of Mitzenmacher.

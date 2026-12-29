@@ -923,6 +923,8 @@ symbols:
     concept: graph-laplacian
     volume: A1
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the bound 3\lceil 2\log_{1+\varepsilon} r \rceil + 3 on the placements of one insertion'
       - scope: P5/05-source-coding
         meaning: 'the mean length of a code; L_n is the least one for blocks of n letters'
       - scope: C4/12-nonconvex
@@ -1464,6 +1466,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the set of keys to store'
       - scope: P7/05-m-estimators
         meaning: 'the matrix P \psi \psi^T at the target \theta_0, the covariance matrix of the estimating function'
       - scope: P7/02-decision-theory
@@ -1729,6 +1733,8 @@ symbols:
     concept: data-correlation-coefficient
     volume: S22
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the number of cells of each cuckoo table'
       - scope: T4
         meaning: the rank of the group E(Q) of an elliptic curve over Q
       - meaning: the essential infimum of X_1
@@ -1826,6 +1832,8 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the load factor \alpha = n/m'
       - scope: D14/12-hardness-of-approximation
         meaning: 'the ratio 0.878567... of the random plane for MAX-CUT'
       - scope: T4/06-curves-finite-fields
@@ -5881,6 +5889,8 @@ symbols:
     meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the number of bits that a filter writes'
       - scope: C9/05-rsa-encryption
         meaning: the number 256^(k-2) for a modulus of k bytes, in the attack on the padding of PKCS
       - scope: D5/03-hamming-golay
@@ -7659,6 +7669,8 @@ symbols:
     concept: givens-rotation
     volume: C3
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the number c = m/n of bits per key'
       - scope: P8
         meaning: a small universal constant, which can change from line to line
       - scope: N7/01-banach-spaces
@@ -7964,6 +7976,8 @@ symbols:
     meaning: the regularized upper incomplete gamma function Q(a, x) = 1 - P(a, x)
     volume: P2
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the set of keys with the answer "yes" for the string w, as Q(w)'
       - scope: P5/04-equipartition
         meaning: 'the chance that a standard normal variable exceeds t, as Q(t)'
       - scope: P4/04-mixing-first-look
@@ -10221,6 +10235,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the margin in r \ge (1 + \varepsilon)n, or the false positive rate of a filter'
       - scope: P8/01-sub-gaussian
         meaning: with an index, independent random signs
       - scope: G13/02-spectrum-of-a-ring
@@ -10595,6 +10611,8 @@ symbols:
     concept: preconditioner
     volume: C3
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the bound n + \varepsilon(u - n) on the size of Q(w)'
       - scope: P7/02-decision-theory
         meaning: 'the law of the data when the parameter is drawn from the prior'
       - scope: C8/01-newton-two-body
@@ -12858,6 +12876,8 @@ symbols:
     meaning: the probability 1 - p of a failure
     volume: P3
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the ratio q = n/r of keys to cells of one table'
       - scope: G14/07-riemann-roch-surfaces
         meaning: 'the irregularity h^1(X, \mathcal{O}_X) of a surface, and in Section 7.8 the number of elements of a finite field'
         concept: irregularity-of-surface
@@ -12900,6 +12920,8 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the probability that a query for a fixed y \notin S gets the answer "yes"'
       - scope: D14/12-hardness-of-approximation
         meaning: 'the approximation ratio'
       - scope: P7/05-m-estimators
@@ -13001,6 +13023,8 @@ symbols:
     meaning: the mean of a law
     volume: P3
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the number of cells of a table, or of bits of a Bloom filter'
       - meaning: the mean number of children
         scope: P3/11-martingale-convergence
       - scope: C8/01-newton-two-body
@@ -14212,6 +14236,8 @@ symbols:
     concept: kepler-problem
     volume: C8
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the number of functions of a Bloom filter'
       - scope: C8/05-symmetry-noether
         meaning: the degree of a homogeneous potential energy; also the constant of the Kepler potential
       - scope: T5
@@ -14684,6 +14710,8 @@ symbols:
     meaning: a vector field on the configuration space, the generator of a one-parameter group
     volume: C8
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the number of bits of a Bloom filter that remain 0'
       - scope: P4/13-donsker
         meaning: 'a random element of C[0, 1]'
       - scope: N16/06-continued-fraction-digits
@@ -21687,6 +21715,8 @@ symbols:
     meaning: 'the group of the upper triangular matrices with ones on the diagonal in \mathrm{GL}_n(q)'
     volume: A15
     local:
+      - scope: D15/03-randomized-hashing
+        meaning: 'the set of all keys'
       - scope: P6/10-stochastic-control
         meaning: 'the control set, a closed subset of \mathbb{R}^k'
   - latex: '\mathrm{P}\Gamma\mathrm{L}_2(.)'
@@ -22000,3 +22030,16 @@ symbols:
     meaning: 'the one-sided directional derivative of a convex function f at x along d, as f''(x; d)'
     concept: directional-derivative
     volume: C17
+  # D15 Randomized Algorithms, Chapter 3
+  - latex: 'g_{a,b}'
+    meaning: 'the affine map g_{a,b}(x) = ax + b in \mathbb{F}_p'
+    concept: strongly-universal-hashing
+    volume: D15
+  - latex: 'n_c'
+    meaning: 'the number of y in \mathbb{F}_p with y \equiv c \pmod{m}'
+    concept: strongly-universal-hashing
+    volume: D15
+  - latex: 'k^*'
+    meaning: 'the best real number of functions of a Bloom filter, k^* = c\ln 2'
+    concept: bloom-filter
+    volume: D15
