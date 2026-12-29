@@ -14,7 +14,7 @@ Một đa diện lồi là bao lồi của hữu hạn điểm, như trong Chư�
 
 Chứng minh dựa trên phép khử Fourier-Motzkin. Phép khử này loại một biến khỏi một hệ bất đẳng thức tuyến tính, và nhờ đó mô tả một bóng. Phép khử và phép lấy cực của nón cho ta toàn bộ định lý và bổ đề Farkas.
 
-Sau đó ta nghiên cứu các mặt. Mỗi mặt là bao lồi của một số đỉnh, và với một đa diện lồi có điểm trong, các mặt tối đa cho danh sách bất đẳng thức ngắn nhất. Phép lấy cực đảo ngược thứ tự của các mặt. Quạt pháp tuyến xếp các hướng theo mặt của chúng, và quạt của một tổng là phép làm mịn chung của hai quạt.
+Sau đó ta nghiên cứu các mặt. Mỗi mặt là bao lồi của một số đỉnh, và với một đa diện lồi có điểm trong, các mặt tối đa cho danh sách bất đẳng thức ngắn nhất. Phép lấy cực đảo ngược thứ tự của các mặt. Quạt pháp tuyến xếp các hướng theo mặt của chúng, và quạt của một tổng là làm mịn chung của hai quạt.
 
 Mục 3.7 chứng minh một công cụ cho các chương sau. Với hữu hạn đa diện lồi $P_i$, có một đa diện đơn $Q$ sao cho mọi $P_i + \varepsilon Q$ với $\varepsilon > 0$ là đa diện đơn và có chung một quạt pháp tuyến. Chương này kết thúc với các zonotope, đa diện hoán vị và đa diện Birkhoff của các ma trận ngẫu nhiên kép.
 

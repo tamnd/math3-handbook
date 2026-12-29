@@ -16,14 +16,14 @@ Nếu $P$ là một đa diện lồi với $0 \in \operatorname{int} P$, ta gọ
 Cho $P \subseteq \mathbb{R}^n$ là một đa diện lồi với $0 \in \operatorname{int} P$.
 
 1. Nếu $P = \operatorname{conv}\{v_1, \dots, v_k\}$, thì $P^\circ = \{ y : \langle v_j, y \rangle \le 1, \ j = 1, \dots, k \}$. Đây là một đa diện lồi và $0 \in \operatorname{int} P^\circ$.
-2. Ta có $P^{\circ\circ} = P$. Tổng quát hơn, $K^{\circ\circ} = K$ với mỗi vật thể lồi $K$ chứa $0$.
+2. Ta có $P^{\circ\circ} = P$. Tổng quát hơn, $K^{\circ\circ} = K$ với mỗi vật thể lồi $K$ thỏa mãn $0 \in K$.
 3. Đa diện lồi $P$ có dạng $\{ x : \langle a_i, x \rangle \le 1, \ i = 1, \dots, m \}$, và khi đó $P^\circ = \operatorname{conv}\{a_1, \dots, a_m\}$.
 :::
 
 ::: proof
 
 1. Nếu $\langle v_j, y \rangle \le 1$ với mọi $j$, thì $\langle \sum_j \lambda_j v_j, y \rangle \le 1$ với mỗi tổ hợp lồi, nên $y \in P^\circ$. Điều ngược lại đúng vì $v_j \in P$. Chọn $r, R > 0$ sao cho $B(0, r) \subseteq P \subseteq B(0, R)$. Nếu $y \in P^\circ$ và $y \ne 0$, thì $x = r y / |y| \in P$ cho $r |y| = \langle x, y \rangle \le 1$, nên $P^\circ \subseteq B(0, 1/r)$. Nếu $|y| < 1/R$, thì $\langle x, y \rangle < 1$ với mọi $x \in P$, nên $B(0, 1/R) \subseteq P^\circ$. Vậy $P^\circ$ là một H-tập đa diện bị chặn có $0$ là điểm trong, và nó là một đa diện lồi theo @thm:pltp-main.
-2. Cho $K$ là một vật thể lồi chứa $0$. Nếu $x \in K$ và $y \in K^\circ$, thì $\langle x, y \rangle \le 1$, nên $K \subseteq K^{\circ\circ}$. Cho $z \notin K$. Theo @thm:cvxh-separation, áp dụng cho $\{z\}$ và $K$, có một $u$ sao cho $h_K(u) < \langle z, u \rangle$, và $h_K(u) \ge 0$ vì $0 \in K$. Nếu $h_K(u) > 0$, thì $y = u / h_K(u) \in K^\circ$ và $\langle z, y \rangle > 1$. Nếu $h_K(u) = 0$, thì $t u \in K^\circ$ với mọi $t > 0$, và $\langle z, t u \rangle > 1$ với $t$ đủ lớn. Trong cả hai trường hợp, $z \notin K^{\circ\circ}$.
+2. Cho $K$ là một vật thể lồi sao cho $0 \in K$. Nếu $x \in K$ và $y \in K^\circ$, thì $\langle x, y \rangle \le 1$, nên $K \subseteq K^{\circ\circ}$. Cho $z \notin K$. Theo @thm:cvxh-separation, áp dụng cho $\{z\}$ và $K$, có một $u$ sao cho $h_K(u) < \langle z, u \rangle$, và $h_K(u) \ge 0$ vì $0 \in K$. Nếu $h_K(u) > 0$, thì $y = u / h_K(u) \in K^\circ$ và $\langle z, y \rangle > 1$. Nếu $h_K(u) = 0$, thì $t u \in K^\circ$ với mọi $t > 0$, và $\langle z, t u \rangle > 1$ với $t$ đủ lớn. Trong cả hai trường hợp, $z \notin K^{\circ\circ}$.
 3. Viết $P = \{ x : \langle a_i, x \rangle \le b_i \}$ theo @thm:pltp-main. Trước hết bỏ các hàng có $a_i = 0$, vì $P \ne \varnothing$ nên các hàng này thỏa mãn ở mọi nơi. Vẫn còn ít nhất một hàng, vì $P$ bị chặn. Chọn $\varepsilon > 0$ sao cho $B(0, \varepsilon) \subseteq P$. Điểm $\varepsilon a_i / |a_i|$ nằm trong $P$, nên $b_i \ge \varepsilon |a_i| > 0$, và ta chia hàng $i$ cho $b_i$. Đặt $Q = \operatorname{conv}\{a_1, \dots, a_m\}$. Theo lập luận của phần 1, $Q^\circ = P$. Nếu $0 \notin Q$, thì @thm:cvxh-separation cho một $u$ sao cho $\langle a_i, u \rangle < 0$ với mọi $i$, và khi đó $t u \in P$ với mọi $t \ge 0$, điều này sai. Vậy $0 \in Q$, và phần 2 cho $P^\circ = Q^{\circ\circ} = Q$.
 :::
 
