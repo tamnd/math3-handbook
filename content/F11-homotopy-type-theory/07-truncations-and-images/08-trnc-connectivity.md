@@ -91,6 +91,31 @@ The connectivity of $S^m * S^n$ for $0 \le m, n \le 3$, from @thm:trnc-join-conn
 :::
 
 ```go file=examples/F11/truncation/truncation.go region=join
+// SphereConnectivity returns n-1, the connectivity of the sphere S^n by
+// cor:trnc-spheres.
+func SphereConnectivity(n int) int { return n - 1 }
+
+// JoinBound returns n+m+2, the connectivity of a join of an n-connected
+// and an m-connected type by thm:trnc-join-connectivity.
+func JoinBound(n, m int) int { return n + m + 2 }
+
+// JoinTable returns the connectivity of S^m * S^n from the join theorem,
+// for 0 <= m, n < size. It also reports whether each entry equals the
+// connectivity of S^(m+n+1).
+func JoinTable(size int) ([][]int, bool) {
+    t := make([][]int, size)
+    agree := true
+    for m := range size {
+        t[m] = make([]int, size)
+        for n := range size {
+            t[m][n] = JoinBound(SphereConnectivity(m), SphereConnectivity(n))
+            if t[m][n] != SphereConnectivity(m+n+1) {
+                agree = false
+            }
+        }
+    }
+    return t, agree
+}
 ```
 
 ::: check chk:trnc-connectivity

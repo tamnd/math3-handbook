@@ -74,12 +74,53 @@ Let $m : \mathrm{Fin}(6) \to \mathrm{Fin}(3)$ send $k$ to the remainder of $k$ m
 :::
 
 ::: figure fig:trnc-quotient {fig=f11-trnc-quotient width=0.85}
-The six points of $\mathrm{Fin}(6)$, with a line between $a$ and $b$ for each element of $R(a, b)$ with $a \ne b$. The three classes $\{0, 3\}$, $\{1, 4\}$ and $\{2, 5\}$ become the three points $[0]$, $[1]$, $[2]$ of $\mathrm{Fin}(6) / R \simeq \mathrm{Fin}(3)$.
+The six points of $\mathrm{Fin}(6)$, with a line between $a$ and $b$ when $R(a, b)$ has an element and $a \ne b$. The three classes $\{0, 3\}$, $\{1, 4\}$ and $\{2, 5\}$ become the three points $[0]$, $[1]$, $[2]$ of $\mathrm{Fin}(6) / R \simeq \mathrm{Fin}(3)$.
 :::
 
 The Go function `Quotient` in `examples/F11/truncation` computes the classes of a relation on a finite set. For this relation it returns the three classes of the figure. Such a computation checks the partition of a finite set. It does not check the type theory: the universal property and the paths of $A / R$ come from the proofs above.
 
 ```go file=examples/F11/truncation/truncation.go region=quotient
+// Quotient returns the classes of the equivalence relation that r generates
+// on the points 0 to n-1. Each class is sorted, and the classes are sorted
+// by their least element.
+func Quotient(n int, r func(a, b int) bool) [][]int {
+    parent := make([]int, n)
+    for i := range parent {
+        parent[i] = i
+    }
+    find := func(a int) int {
+        for parent[a] != a {
+            a = parent[a]
+        }
+        return a
+    }
+    for a := range n {
+        for b := range n {
+            if !r(a, b) {
+                continue
+            }
+            pa, pb := find(a), find(b)
+            if pa < pb {
+                parent[pb] = pa
+            } else if pb < pa {
+                parent[pa] = pb
+            }
+        }
+    }
+    index := map[int]int{}
+    var classes [][]int
+    for a := range n {
+        root := find(a)
+        k, ok := index[root]
+        if !ok {
+            k = len(classes)
+            index[root] = k
+            classes = append(classes, nil)
+        }
+        classes[k] = append(classes[k], a)
+    }
+    return classes
+}
 ```
 
 The integers are a second example. They are the quotient of $\mathbb{N} \times \mathbb{N}$ by $R((a, b), (c, d)) := (a + d = c + b)$, and @exr:trnc-integers compares this quotient with the integers of @def:mltt-integers.

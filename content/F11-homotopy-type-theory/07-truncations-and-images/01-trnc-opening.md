@@ -11,7 +11,7 @@ A map out of $\lVert A \rVert$ answers a question about the drawer. It must give
 The idea works at each level. The $0$-truncation $\lVert A \rVert_0$ keeps the elements of $A$ but makes $A$ a set. Suppose that two paths in $A$ join the two socks of a pair. In $\lVert A \rVert_0$ the two socks stay equal, but the two paths become one. In the drawer of @fig:trnc-drawer the socks form three pairs, one for each color. Then $\lVert A \rVert_0$ has three points, one for each pair, and $\lVert A \rVert$ has one point. In general the $n$-truncation $\lVert A \rVert_n$ keeps all paths up to height $n$ and forgets the rest.
 
 ::: figure fig:trnc-drawer {fig=f11-trnc-drawer width=0.85}
-Three truncations of one type. On the left is a type $A$ of six socks in three pairs. The two socks of a pair are joined by two different paths. In the middle, $\lVert A \rVert_0$ has one point for each pair, and the two paths are gone. On the right, $\lVert A \rVert_{-1}$ has one point. Each arrow sends a sock $a$ to $\lvert a \rvert_0$ or $\lvert a \rvert_{-1}$.
+Three truncations of one type. In the middle is a type $A$ of six socks in three pairs. The two socks of a pair are joined by two different paths. On the left, $\lVert A \rVert_0$ has one point for each pair, and the two paths are gone. On the right, $\lVert A \rVert_{-1}$ has one point. Each arrow sends a sock $a$ to $\lvert a \rvert_0$ or $\lvert a \rvert_{-1}$.
 :::
 
 Three things follow from the truncations, and they fill the rest of the chapter.
