@@ -1,0 +1,8 @@
+key: vanhirtum2023
+type: preprint
+authors: [Lennart Van Hirtum, Patrick De Causmaecker, Jens Goemaere, Tobias Kenter, Heinrich Riebler, Michael Lass, Christian Plessl]
+title: "A computation of D(9) using FPGA supercomputing"
+year: 2023
+arxiv: "2304.03039"
+open: true
+note: Computes the ninth Dedekind number on the Noctua 2 cluster with special hardware and finds the same value as Jäkel. The preprint appeared on 6 April 2023. A longer version appeared in ACM Transactions on Reconfigurable Technology and Systems 17 (2024), doi 10.1145/3674147.
