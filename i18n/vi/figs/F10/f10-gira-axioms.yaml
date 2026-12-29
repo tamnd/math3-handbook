@@ -1,0 +1,13 @@
+# The labels of figs/F10/f10-gira-axioms.py in Vietnamese.
+'small site': 'site nhỏ'
+'topology': 'tôpô'
+'images': 'các ảnh'
+'gluing rule': 'quy tắc dán'
+'$\Phi$ fully faithful': '$\Phi$ đầy đủ, trung thành'
+'relation': 'quan hệ'
+'left adjoint $L$': 'liên hợp trái $L$'
+'unit': 'đơn vị'
+'counit': 'đối đơn vị'
+'no condition': 'không có điều kiện'
+alt:
+  f10-gira-axioms: "Chín hộp xếp thành hai hàng, nối với nhau bằng các mũi tên. Hàng trên là site nhỏ, tôpô, quy tắc dán và phi đầy đủ và trung thành. Hàng dưới là các ảnh, quan hệ, liên hợp trái L và đơn vị. Hộp thứ chín, đối đơn vị, nằm ở bên phải, giữa hai hàng. Các mũi tên chạy từ trái sang phải dọc theo mỗi hàng, từ tôpô đến phi, từ phi xuống đơn vị, và từ phi và từ đơn vị đến đối đơn vị. Mỗi hộp liệt kê các điều kiện trong G 1 đến G 5 mà bước của nó dùng."

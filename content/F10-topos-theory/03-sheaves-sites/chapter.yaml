@@ -1,0 +1,5 @@
+title: Sheaves on a site and sheafification
+budget: 36
+concepts: [plus-construction, associated-sheaf-on-site, locally-surjective-map, closed-sieve, subsheaf, comparison-lemma, dense-subsite, grothendieck-topos, continuous-group-set]
+figures: [f10-shfs-opening, f10-shfs-plus, f10-shfs-two-steps, f10-shfs-colimit, f10-shfs-exponential-map, f10-shfs-closed-sieve, f10-shfs-union, f10-shfs-comparison, f10-shfs-orbits]
+sources: [maclanemoerdijk1992, johnstone2002, kashiwaraschapira2006, artingrothendieckverdier1972, godement1958, stacksproject2026, mathlib2026]
