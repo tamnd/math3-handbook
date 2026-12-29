@@ -22,7 +22,7 @@ Các văn bản Lưỡng Hà của chương này đến từ thời Babylon cổ
 | Cuộn giấy cói Rhind | bản sao của một tài liệu cổ hơn | năm thứ 33 của vua Apophis, giữa năm 1788 và năm 1580 trước Công nguyên theo niên đại của Peet | [@peet1923, p. 3] |
 | Cuộn giấy cói Moscow | cuộn giấy cói gồm 19 bài toán | cuối thời Trung Vương quốc, theo lời của Touraeff | [@touraeff1917, p. 100] |
 
-Cuộn giấy cói Rhind mang năm trị vì của một vị vua. Với bốn nguồn còn lại, các niên đại là ước tính của các học giả ở cột cuối. Các năm mà Peet cho các vua Ai Cập là các năm của năm 1923, và các công trình về sau có thể dời chúng.
+Cuộn giấy cói Rhind mang năm trị vì của một vị vua. Với bốn nguồn còn lại, các niên đại là ước tính của các học giả ở cột cuối. Các năm mà Peet cho các vua Ai Cập là các niên đại của năm 1923, và các công trình về sau có thể dời chúng.
 
 ## Thủ tục và chứng minh
 
