@@ -8,10 +8,10 @@ reviewed_by: ""
 
 ## Các cạnh đi xuống
 
-Cho $P$ là lăng trụ trên ngũ giác của @fig:fltc-line, với đáy dưới ở độ cao $x_3 = 0$ và đáy trên ở độ cao $x_3 = 1$. Đó là một đa diện đơn với $f = (10, 15, 7)$. Lấy hàm tuyến tính $\ell(x) = x_1 + 2 x_2 + 50 x_3$, và tại mỗi đỉnh hãy đếm các cạnh mà dọc theo chúng $\ell$ đi xuống. @fig:fltc-sweep cho thấy các số đếm này. Các số $0, 1, 2, 3$ xuất hiện lần lượt $1, 4, 4, 1$ lần. Hình lập phương với $\ell(x) = x_1 + 2x_2 + 5x_3$ cho các số đếm $1, 3, 3, 1$. Chương trình của chúng tôi tìm được cùng các số đếm đó với các hàm tuyến tính khác, và trong mỗi trường hợp, danh sách đọc từ hai đầu đều như nhau. Mục này giải thích cả hai sự kiện đó.
+Cho $P$ là hình lăng trụ trên ngũ giác của @fig:fltc-line, với đáy dưới ở độ cao $x_3 = 0$ và đáy trên ở độ cao $x_3 = 1$. Đó là một đa diện đơn với $f = (10, 15, 7)$. Lấy hàm tuyến tính $\ell(x) = x_1 + 2 x_2 + 50 x_3$, và tại mỗi đỉnh hãy đếm các cạnh mà dọc theo chúng $\ell$ đi xuống. @fig:fltc-sweep cho thấy các số đếm này. Các số $0, 1, 2, 3$ xuất hiện lần lượt $1, 4, 4, 1$ lần. Hình lập phương với $\ell(x) = x_1 + 2x_2 + 5x_3$ cho các số đếm $1, 3, 3, 1$. Chương trình của chúng tôi tìm được cùng các số đếm đó với các hàm tuyến tính khác, và trong mỗi trường hợp, danh sách đọc từ hai đầu đều như nhau. Mục này giải thích cả hai sự kiện đó.
 
 ::: figure fig:fltc-sweep {fig=g26-fltc-sweep width=0.75}
-Lăng trụ trên một ngũ giác, vẽ sao cho hàm $\ell(x) = x_1 + 2 x_2 + 50 x_3$ tăng theo chiều đi lên. Số tại mỗi đỉnh là số các cạnh đi xuống tại đỉnh đó. Các số $0$, $1$, $2$ và $3$ xuất hiện lần lượt $1$, $4$, $4$ và $1$ lần, nên $h = (1, 4, 4, 1)$.
+Hình lăng trụ trên một ngũ giác, vẽ sao cho hàm $\ell(x) = x_1 + 2 x_2 + 50 x_3$ tăng theo chiều đi lên. Số tại mỗi đỉnh là số các cạnh đi xuống tại đỉnh đó. Các số $0$, $1$, $2$ và $3$ xuất hiện lần lượt $1$, $4$, $4$ và $1$ lần, nên $h = (1, 4, 4, 1)$.
 :::
 
 Trong mục này, $P \subseteq \mathbb{R}^d$ là một đa diện đơn có số chiều $d \ge 1$, với một hàng $\langle a_i, x \rangle \le b_i$ cho mỗi mặt tối đa $F_i$ (@thm:pltp-facets, phần 1). Một đỉnh $v$ nằm trong $F_i$ khi và chỉ khi hàng $i$ tích cực tại $v$.
@@ -68,7 +68,7 @@ Trong phương trình ứng với $k = d - j$, hệ số của $h_i$ bằng $0$ 
 Cho $P$ là một đa diện đơn có số chiều $d \ge 1$. **h-vectơ** của nó là $h(P) = (h_0, \dots, h_d)$ với $h_i = h_i(P, \ell)$ cho một hàm tuyến tính tổng quát $\ell$.
 :::
 
-Theo @thm:binomial-theorem, các phương trình của @thm:fltc-h-vector có nghĩa là $\sum_k f_k y^k = \sum_i h_i (1 + y)^{d - i}$. Với lăng trụ trên một ngũ giác, $h = (1, 4, 4, 1)$ cho $f_0 = 10$, $f_1 = 3 + 8 + 4 = 15$ và $f_2 = 3 + 4 = 7$, đúng như phải có.
+Theo @thm:binomial-theorem, các phương trình của @thm:fltc-h-vector có nghĩa là $\sum_k f_k y^k = \sum_i h_i (1 + y)^{d - i}$. Với hình lăng trụ trên một ngũ giác, $h = (1, 4, 4, 1)$ cho $f_0 = 10$, $f_1 = 3 + 8 + 4 = 15$ và $f_2 = 3 + 4 = 7$, đúng như phải có.
 
 ::: theorem thm:fltc-dehn-sommerville (Các hệ thức Dehn-Sommerville) {lean="none: Mathlib không có các mặt của đa diện lồi"}
 Cho $P$ là một đa diện đơn có số chiều $d \ge 1$. Khi đó $h_i(P) \ge 0$, $h_0(P) = h_d(P) = 1$, và **các hệ thức Dehn-Sommerville** $h_i(P) = h_{d-i}(P)$ đúng với $0 \le i \le d$.
@@ -92,7 +92,7 @@ Với $d = 3$, công thức này là $h_1 = f_0 - 3$, $h_2 = f_1 - 2 f_0 + 3$ v�
 
 ::: check chk:fltc-h-vector
 
-1. Tìm $h$ của lăng trụ tam giác, với $f = (6, 9, 5)$, từ các phương trình của @thm:fltc-h-vector.
+1. Tìm $h$ của hình lăng trụ tam giác, với $f = (6, 9, 5)$, từ các phương trình của @thm:fltc-h-vector.
 2. Với hình lập phương $[0, 1]^3$ và $\ell(x) = x_1 + 2 x_2 + 4 x_3$, đỉnh nào có ba cạnh đi xuống?
 3. Một đa diện đơn hình có số chiều $4$ có $h = (1, 2, 3, 2, 1)$. Tìm $f_0$ và $f_3$.
 :::

@@ -77,11 +77,11 @@ Với một đa giác, đồ thị các mặt tối đa là chu trình các cạ
 
 ## Không có hệ thức tuyến tính nào khác
 
-Hệ thức Euler là một phương trình tuyến tính cho f-vectơ. Bây giờ ta chứng minh rằng các f-vectơ của các đa diện lồi có số chiều $d$ không thỏa mãn phương trình afin nào khác. Với $d = 3$, tứ diện, hình chóp đáy vuông và lăng trụ tam giác có các f-vectơ $(4, 6, 4)$, $(5, 8, 5)$ và $(6, 9, 5)$. Các hiệu $(1, 2, 1)$ và $(2, 3, 1)$ độc lập tuyến tính, nên ba điểm này sinh ra một mặt phẳng trong $\mathbb{R}^3$, và mặt phẳng đó là $V - E + F = 2$. Trong trường hợp tổng quát, ta so sánh một hình chóp và một lăng trụ trên cùng một đáy.
+Hệ thức Euler là một phương trình tuyến tính cho f-vectơ. Bây giờ ta chứng minh rằng các f-vectơ của các đa diện lồi có số chiều $d$ không thỏa mãn phương trình afin nào khác. Với $d = 3$, tứ diện, hình chóp đáy vuông và hình lăng trụ tam giác có các f-vectơ $(4, 6, 4)$, $(5, 8, 5)$ và $(6, 9, 5)$. Các hiệu $(1, 2, 1)$ và $(2, 3, 1)$ độc lập tuyến tính, nên ba điểm này sinh ra một mặt phẳng trong $\mathbb{R}^3$, và mặt phẳng đó là $V - E + F = 2$. Trong trường hợp tổng quát, ta so sánh một hình chóp và một hình lăng trụ trên cùng một đáy.
 
-Với một đa diện lồi $Q \subseteq \mathbb{R}^{e}$ có số chiều $e \ge 0$, *hình chóp* trên $Q$ là $\operatorname{pyr} Q = \operatorname{conv}(Q \times \{0\} \cup \{(0, 1)\}) \subseteq \mathbb{R}^{e+1}$, và *lăng trụ* trên $Q$ là $Q \times [0, 1]$. Cả hai đều có số chiều $e + 1$.
+Với một đa diện lồi $Q \subseteq \mathbb{R}^{e}$ có số chiều $e \ge 0$, *hình chóp* trên $Q$ là $\operatorname{pyr} Q = \operatorname{conv}(Q \times \{0\} \cup \{(0, 1)\}) \subseteq \mathbb{R}^{e+1}$, và *hình lăng trụ* trên $Q$ là $Q \times [0, 1]$. Cả hai đều có số chiều $e + 1$.
 
-::: lemma lem:fltc-pyramid-prism (Các mặt của hình chóp và lăng trụ) {lean="none: Mathlib không có các mặt của đa diện lồi"}
+::: lemma lem:fltc-pyramid-prism (Các mặt của hình chóp và hình lăng trụ) {lean="none: Mathlib không có các mặt của đa diện lồi"}
 Cho $Q \subseteq \mathbb{R}^e$ là một đa diện lồi có số chiều $e \ge 0$, và đặt $f_{-1}(Q) = f_e(Q) = 1$.
 
 1. Các mặt khác rỗng của $\operatorname{pyr} Q$ là các tập $F \times \{0\}$ với $F$ là mặt khác rỗng của $Q$, đỉnh chóp $\{(0, 1)\}$, và các tập $\operatorname{conv}(F \times \{0\} \cup \{(0, 1)\})$ có số chiều $\dim F + 1$ với $F$ là mặt khác rỗng. Vậy $f_k(\operatorname{pyr} Q) = f_k(Q) + f_{k-1}(Q)$ với $0 \le k \le e$.
@@ -91,7 +91,7 @@ Cho $Q \subseteq \mathbb{R}^e$ là một đa diện lồi có số chiều $e \g
 ::: proof
 Cho $w = (u, \lambda)$ với $u \in \mathbb{R}^e$ và $\lambda \in \mathbb{R}$. Các điểm của $\operatorname{pyr} Q$ có dạng $(1 - \theta)(q, 0) + \theta (0, 1)$ với $q \in Q$ và $0 \le \theta \le 1$ (@prop:cvxh-combinations), và tại điểm đó $w$ nhận giá trị $(1 - \theta) \langle u, q \rangle + \theta \lambda$. Vậy $h(w) = \max(h_Q(u), \lambda)$. Nếu $h_Q(u) > \lambda$, thì $F(\operatorname{pyr} Q, w) = F(Q, u) \times \{0\}$. Nếu $h_Q(u) < \lambda$, thì mặt này là đỉnh chóp. Nếu hai số bằng nhau, thì nó là bao lồi của $F(Q, u) \times \{0\}$ và đỉnh chóp. Mỗi mặt khác rỗng $F$ của $Q$ có dạng $F(Q, u)$, và ta có thể chọn $\lambda$ trong mỗi trường hợp của ba trường hợp trên, nên mọi tập này đều xuất hiện. Chúng đôi một khác nhau, và bao lồi của $F \times \{0\}$ và đỉnh chóp có số chiều $\dim F + 1$, vì đỉnh chóp không thuộc $\operatorname{aff}(F \times \{0\})$. Ta đếm theo số chiều.
 
-Với lăng trụ, $\langle w, (q, s) \rangle = \langle u, q \rangle + \lambda s$, và hai số hạng không phụ thuộc vào nhau. Vậy $F(Q \times [0, 1], w) = F(Q, u) \times F([0, 1], \lambda)$, và các mặt của $[0, 1]$ là $\{0\}$, $\{1\}$ và $[0, 1]$. Ta đếm theo số chiều.
+Với hình lăng trụ, $\langle w, (q, s) \rangle = \langle u, q \rangle + \lambda s$, và hai số hạng không phụ thuộc vào nhau. Vậy $F(Q \times [0, 1], w) = F(Q, u) \times F([0, 1], \lambda)$, và các mặt của $[0, 1]$ là $\{0\}$, $\{1\}$ và $[0, 1]$. Ta đếm theo số chiều.
 :::
 
 ::: proposition prop:fltc-only-relation (Hệ thức Euler là hệ thức duy nhất) {lean="none: Mathlib không có các mặt của đa diện lồi"}
