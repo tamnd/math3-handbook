@@ -85,7 +85,7 @@ Let $0 \le m, n \le 3$. The sphere $S^m$ is $(m-1)$-connected and $S^n$ is $(n-1
 
 The Go function `JoinTable` in `examples/F11/truncation` computes the table and compares each entry with the connectivity $m + n$ of $S^{m+n+1}$. This finite computation checks the arithmetic of the two routes. It says nothing about the types themselves, and it does not show that the bound is exact.
 
-The function `FirstHomology` computes with a space and not only with the bound. It takes a finite complex and returns the first degree in which its reduced homology mod 2 is not zero. The join of the boundaries of two simplices is a finite model of $S^m * S^n$. For it this degree is $m + n + 1$ in all sixteen cases, one more than the connectivity in the table. Homology alone does not give connectivity: in classical topology one also needs a trivial fundamental group. A finite model is an example, and it proves no theorem of type theory.
+The function `FirstHomology` computes with a space and not only with the bound. It takes a finite complex and returns the first degree in which its reduced homology mod 2 is not zero. The join of the boundaries of two simplices is a finite model of $S^m * S^n$. For it this degree is $m + n + 1$ in all sixteen cases, one more than the connectivity in the table. Homology does not give connectivity by itself: in classical topology one also needs a trivial fundamental group. A finite model is an example, and it proves no theorem of type theory.
 :::
 
 ::: figure fig:trnc-join {fig=f11-trnc-join width=0.7}
