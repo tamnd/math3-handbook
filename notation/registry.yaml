@@ -1038,6 +1038,8 @@ symbols:
         meaning: 'the bit size of a system A x \le b'
       - scope: D15/03-randomized-hashing
         meaning: 'the bound 3\lceil 2\log_{1+\varepsilon} r \rceil + 3 on the placements of one insertion'
+      - scope: G27/01-peano-curves
+        meaning: Lebesgue's curve, the map lambda extended linearly over the gaps of C
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -1412,6 +1414,8 @@ symbols:
         concept: frobenius-complement
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the open cone of the vectors h(K) of the polytopes K of a class'
+      - scope: G27/01-peano-curves
+        meaning: the Hilbert curve, the map of I onto the square that is the uniform limit of the polygons H_n
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -3385,6 +3389,8 @@ symbols:
       - scope: G14/09-hilbert-polynomials
         meaning: 'the Euler characteristic of a coherent sheaf on a proper scheme over a field, as \chi(\mathcal{F}(m))'
         concept: euler-characteristic-of-sheaf
+      - scope: G27/01-peano-curves
+        meaning: 'the carrier of a point x of the simplex, the set of the indices i with x_i > 0'
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -8021,6 +8027,8 @@ symbols:
         meaning: 'the coefficient of x^{p-1} in f(x)^{(p-1)/2} for a cubic curve y^2 = f(x), the Hasse coefficient'
       - scope: D15/03-randomized-hashing
         meaning: 'the number c = m/n of bits per key'
+      - scope: G27/01-peano-curves
+        meaning: the binary map of the Cantor set C onto I
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -8212,6 +8220,8 @@ symbols:
         meaning: 'the rate in the value e^{\lambda (T - t)} \Psi(x) of the Merton problem'
       - scope: D9/08-sharp-thresholds
         meaning: 'the smaller of p and 1 - p, for a biased bit with parameter p'
+      - scope: G27/01-peano-curves
+        meaning: Lebesgue's map of the Cantor set C onto the square
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -13988,6 +13998,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the weight 1/\sigma_i^2 of the i-th date in an inverse-variance weighted mean'
         concept: inverse-variance-weighted-mean
+      - scope: G27/01-peano-curves
+        meaning: the four similarities w_0, ..., w_3 of the Hilbert curve
   - latex: '\varepsilon^*'
     meaning: the finite-sample breakdown point of an estimator
     concept: breakdown-point
@@ -23395,3 +23407,8 @@ symbols:
   - latex: '\mathrm{conv}_p'
     meaning: 'the equivalence from paths over p in a family of paths to a path in the base'
     volume: F11
+  # G27 Dimension and Continua, Chapter 1
+  - latex: 'J_w'
+    meaning: 'the time interval of a word w of the Hilbert curve, the closed interval of length 4^{-n} that H maps onto the cell Q_w'
+    concept: hilbert-curve
+    volume: G27
