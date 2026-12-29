@@ -12,7 +12,7 @@ Proposition I.44 constructs, on a given straight line and with a given angle, a 
 
 ## Falling short by a square
 
-Elements VI.28 applies to a given line a parallelogram that falls short by a figure similar to a given one. It adds a condition: the given area must not be greater than the figure of that shape on the half of the line [@heath1908, vol. II, p. 261]. Heath singles out the case in which the defect is a square. It "corresponds to the equation" $ax - x^2 = b^2$, and it can be solved without Book VI by II.5 (p. 265).
+Elements VI.28 applies to a given line a parallelogram that falls short by a figure similar to a given one. It adds a condition: the given area must not be greater than the figure of that shape on the half of the line [@heath1908, vol. II, p. 260]. Heath singles out the case in which the defect is a square. It "corresponds to the equation" $ax - x^2 = b^2$, and it can be solved without Book VI by II.5 (p. 265).
 
 In this case the problem reads as follows. Given a line $AB$ of length $a$ and a square of side $c$, find a point $D$ on $AB$ such that the rectangle with sides $AD$ and $DB$ equals the square. The rectangle then falls short of the whole line by the square on $DB$.
 
@@ -38,7 +38,7 @@ The word "geometric algebra" did not start with Heath. Høyrup traces it to Zeut
 
 > It is important however to bear in mind that the whole procedure of Book II. is geometrical; rectangles and squares are shown in the figures, and the equality of certain combinations to other combinations is proved by those figures.
 
-Earlier in the same note, Heath says that Book II gives geometrical proofs of algebraic formulas. Høyrup argues that Unguru read this sentence as a claim about Euclid's intention. In Høyrup's reading Heath claims only that the propositions can serve in this way (p. 151).
+Earlier in the same note, Heath says that Book II gives geometrical proofs of algebraic formulas. Høyrup argues that Unguru read this sentence as a claim about Euclid's intention. In Høyrup's reading Heath claims only that the propositions can serve in this way [@hoyrup2017aims, p. 151].
 
 ## What each side explains
 

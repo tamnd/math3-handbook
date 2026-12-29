@@ -2,7 +2,7 @@
 title: Anthyphairesis
 ---
 
-Book VII of the Elements finds the greatest common measure of two numbers by taking the less from the greater, in turn, until one number measures the one before it (VII.1-2) [@heath1908, vol. II, p. 296]. Book X does the same with two magnitudes (X.2-3) [@heath1908, vol. III, p. 17]. Modern writers call this process **anthyphairesis**, a Greek word for taking away in turn. For numbers it is Euclid's algorithm of F1 (@alg:euclid).
+Book VII of the Elements finds the greatest common measure of two numbers by taking the less from the greater, in turn, until one number measures the one before it (VII.1-2) [@heath1908, vol. II, pp. 296-298]. Book X does the same with two magnitudes (X.2-3) [@heath1908, vol. III, p. 17]. Modern writers call this process **anthyphairesis**, a Greek word for taking away in turn. For numbers it is Euclid's algorithm of F1 (@alg:euclid).
 
 ## The process
 
