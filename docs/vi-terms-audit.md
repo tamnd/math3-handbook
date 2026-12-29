@@ -7772,10 +7772,17 @@ Words that need a choice:
 | amplification (by repetition) | khuếch đại bằng lặp lại. Phép khuếch đại khoảng cách is the gap amplification of D14, which is another thing |
 | balls into bins; ball; bin | bỏ bi vào hộp; bi; hộp |
 | maximum load | tải lớn nhất, said once to be the largest number of balls in one bin |
-| universal; strongly universal (family of hash functions) | phổ dụng; phổ dụng mạnh, with the English word at the first use |
-| pairwise independent; k-wise independent | độc lập từng đôi; độc lập theo từng bộ k |
+| universal; strongly universal (family of hash functions) | phổ quát; phổ quát mạnh, with the English word at the first use |
+| pairwise independent; k-wise independent | độc lập từng đôi; độc lập k-bộ |
 | perfect hashing | băm hoàn hảo |
 | false positive | dương tính giả |
+| false negative; counting filter; fingerprint (of a key) | âm tính giả; bộ lọc đếm; dấu vân tay |
+| cell; slot (of a second-level table) | ô; ngăn |
+| rehash; placement; push out (of a cell) | băm lại; lần đặt; đẩy ra |
+| witness (of a failure); theta graph; dumbbell | đồ thị chứng kiến; đồ thị theta; đồ thị quả tạ |
+| stash; funnel hashing | kho phụ; băm phễu, with the English word at the first use |
+| excess (of a cuckoo graph) | độ dư |
+| full run (in linear probing) | đoạn đầy |
 | identity testing | kiểm tra đồng nhất thức |
 | isolation lemma | bổ đề cô lập |
 | cover time; commute time | thời gian phủ, as in P8; thời gian khứ hồi |
@@ -7805,7 +7812,7 @@ Terms that the plan homes, by chapter:
 | 2 | balls into bins; maximum load; multiplicative Chernoff bound | mô hình bỏ bi vào hộp; tải lớn nhất; cận Chernoff dạng nhân |
 | 2 | median trick; Poisson approximation for balls and bins | mẹo trung vị; xấp xỉ Poisson cho bi và hộp |
 | 2 | power of two choices; layered induction | sức mạnh của hai lựa chọn; quy nạp theo tầng |
-| 3 | strongly universal hashing; perfect hashing; FKS perfect hashing | băm phổ dụng mạnh; băm hoàn hảo; băm hoàn hảo FKS |
+| 3 | strongly universal hashing; perfect hashing; FKS perfect hashing | băm phổ quát mạnh; băm hoàn hảo; băm hoàn hảo FKS |
 | 3 | cuckoo graph; cuckoo hashing; Bloom filter | đồ thị chim cu; băm chim cu; bộ lọc Bloom |
 | 4 | Freivalds' algorithm; fingerprinting for equality | thuật toán Freivalds; dấu vân tay để kiểm tra bằng nhau |
 | 4 | Edmonds matrix; isolation lemma; RNC matching algorithm | ma trận Edmonds; bổ đề cô lập; thuật toán RNC tìm cặp ghép |

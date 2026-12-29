@@ -8,3 +8,4 @@ lean_lib: D15
 chapters:
   - 01-min-cut-contraction
   - 02-balls-into-bins
+  - 03-randomized-hashing

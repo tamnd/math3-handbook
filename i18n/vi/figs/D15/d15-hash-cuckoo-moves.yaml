@@ -1,0 +1,5 @@
+# The labels of figs/D15/d15-hash-cuckoo-moves.py in Vietnamese.
+'before': 'lúc trước'
+'after': 'lúc sau'
+alt:
+  d15-hash-cuckoo-moves: "Hai hình, mỗi hình có hai cột gồm năm ô, T_1 ở bên trái và T_2 ở bên phải, ô 0 ở trên cùng. Lúc trước: T_1 chứa B trong ô 0 và C trong ô 1, và T_2 chứa A trong ô 1. Lúc sau: T_1 chứa A trong ô 0 và D trong ô 1, và T_2 chứa C trong ô 1 và B trong ô 2. Ở hình bên phải, bốn mũi tên có đánh số cho thấy các lần chuyển: 1, D đi vào ô 1 của T_1; 2, C đi từ đó tới ô 1 của T_2; 3, A đi từ đó tới ô 0 của T_1; 4, B đi từ đó tới ô 2 của T_2."

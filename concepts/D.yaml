@@ -8153,3 +8153,58 @@
     en: [interval orders]
   home: D13/03-order-dimension/08-odm-interval
   prerequisites: [partial-order, interval-graph]
+# D15 Randomized Algorithms, Chapter 3
+- id: strongly-universal-hashing
+  term:
+    en: strongly universal hashing
+    vi: băm phổ quát mạnh
+  forms:
+    en: [strongly universal, strongly universal family, strongly universal families, pairwise independent hashing]
+    vi: [phổ quát mạnh, họ băm phổ quát mạnh]
+  home: D15/03-randomized-hashing/02-hash-families
+  prerequisites: [universal-hashing, finite-field]
+- id: perfect-hashing
+  term:
+    en: perfect hashing
+    vi: băm hoàn hảo
+  forms:
+    en: [perfect hash function, perfect hash functions, perfect hash table]
+    vi: [hàm băm hoàn hảo, bảng băm hoàn hảo]
+  home: D15/03-randomized-hashing/03-hash-fks
+  prerequisites: [hash-function, hash-table]
+- id: fks-perfect-hashing
+  term:
+    en: FKS perfect hashing
+    vi: băm hoàn hảo FKS
+  forms:
+    en: [FKS hashing, two-level hashing]
+    vi: [băm FKS, băm hai tầng]
+  home: D15/03-randomized-hashing/03-hash-fks
+  prerequisites: [perfect-hashing, universal-hashing]
+- id: cuckoo-graph
+  term:
+    en: cuckoo graph
+    vi: đồ thị chim cu
+  forms:
+    en: [cuckoo graphs]
+    vi: [các đồ thị chim cu]
+  home: D15/03-randomized-hashing/04-hash-cuckoo-graph
+  prerequisites: [bipartite-graph, multigraph, hash-function]
+- id: cuckoo-hashing
+  term:
+    en: cuckoo hashing
+    vi: băm chim cu
+  forms:
+    en: [cuckoo table, cuckoo tables]
+    vi: [bảng băm chim cu]
+  home: D15/03-randomized-hashing/05-hash-cuckoo
+  prerequisites: [cuckoo-graph, hash-table]
+- id: bloom-filter
+  term:
+    en: Bloom filter
+    vi: bộ lọc Bloom
+  forms:
+    en: [Bloom filters]
+    vi: [các bộ lọc Bloom]
+  home: D15/03-randomized-hashing/06-hash-bloom
+  prerequisites: [hash-function, false-positive]

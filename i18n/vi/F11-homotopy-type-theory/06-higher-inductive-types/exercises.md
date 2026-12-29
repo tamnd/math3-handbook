@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:hits-circle-double {level=1}
-Định nghĩa $d : S^1 \to S^1$ nhờ đệ quy, với $d(\mathrm{base}) \equiv \mathrm{base}$ và một đường $\mathrm{ap}_d(\mathrm{loop}) = \mathrm{loop} \bullet \mathrm{loop}$. Sau đó hãy tìm một đường từ $\mathrm{ap}_d(\mathrm{loop}^{-1})$ tới một phép nối các bản sao của $\mathrm{loop}^{-1}$.
+Định nghĩa $d : S^1 \to S^1$ nhờ đệ quy, với $d(\mathrm{base}) \equiv \mathrm{base}$ và một đường $\mathrm{ap}_d(\mathrm{loop}) = \mathrm{loop} \bullet \mathrm{loop}$. Sau đó hãy tìm một đường từ $\mathrm{ap}_d(\mathrm{loop}^{-1})$ tới một đường có được bằng cách nối các bản sao của $\mathrm{loop}^{-1}$.
 :::
 
 ::: exercise exr:hits-suspension-small {level=1}
@@ -58,7 +58,7 @@ Hãy vẽ $\mathrm{Fin}(m) * \mathrm{Fin}(n)$ như một đồ thị, giống nh
 :::
 
 ::: exercise exr:hits-euler {level=2 compute=true}
-Giả sử $A$, $B$ và $C$ là các phức tế bào hữu hạn, và hai ánh xạ là các ánh xạ tế bào. Trong tô pô, đối tích thớ đồng luân của $B \leftarrow A \rightarrow C$ là trụ ánh xạ kép. Chứng minh $\chi(B \sqcup^A C) = \chi(B) + \chi(C) - \chi(A)$ với đặc trưng Euler. Từ đó hãy tính $\chi(\Sigma A)$ và $\chi(A * B)$, và kiểm tra các giá trị cho các mặt cầu bằng chương trình. Đây là một phát biểu về các phức hữu hạn, và nó không chứng minh định lý nào của lý thuyết kiểu.
+Giả sử $A$, $B$ và $C$ là các phức tế bào hữu hạn, và hai ánh xạ là các ánh xạ tế bào. Trong tôpô, đối tích thớ đồng luân của $B \leftarrow A \rightarrow C$ là trụ ánh xạ kép. Chứng minh $\chi(B \sqcup^A C) = \chi(B) + \chi(C) - \chi(A)$ với đặc trưng Euler. Từ đó hãy tính $\chi(\Sigma A)$ và $\chi(A * B)$, và kiểm tra các giá trị cho các mặt cầu bằng chương trình. Đây là một phát biểu về các phức hữu hạn, và nó không chứng minh định lý nào của lý thuyết kiểu.
 :::
 
 ::: exercise exr:hits-join-assoc {level=3}
