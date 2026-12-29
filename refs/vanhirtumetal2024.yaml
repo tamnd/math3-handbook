@@ -1,0 +1,13 @@
+key: vanhirtumetal2024
+type: article
+authors: [Lennart Van Hirtum, Patrick De Causmaecker, Jens Goemaere, Tobias Kenter, Heinrich Riebler, Michael Lass, Christian Plessl]
+last_names: [Van Hirtum, De Causmaecker, Goemaere, Kenter, Riebler, Lass, Plessl]
+title: A Computation of the Ninth Dedekind Number Using FPGA Supercomputing
+journal: ACM Transactions on Reconfigurable Technology and Systems
+volume: 17
+number: 3
+year: 2024
+pages: 1-28
+doi: 10.1145/3674147
+open: false
+note: The journal version of the computation of D(9). Its metadata at Crossref and its abstract were checked; the abstract gives a total compute time of 47,000 FPGA hours.

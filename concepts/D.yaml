@@ -1983,6 +1983,32 @@
   home: D13/04-distributive-modular-lattices/07-dml-decompositions
   prerequisites: [lattice-order, lattice-complement]
   mathlib: IsAtomistic
+- id: lattice-of-down-sets
+  term:
+    en: lattice of down-sets
+    vi: dàn các tập dưới
+  forms:
+    en: [lattices of down-sets]
+    vi: [các dàn các tập dưới]
+  home: D13/05-birkhoff-representation/02-brk-down-sets
+  prerequisites: [distributive-lattice, partial-order]
+  mathlib: LowerSet
+- id: birkhoff-representation-theorem
+  term:
+    en: Birkhoff's representation theorem
+    vi: định lý biểu diễn Birkhoff
+  home: D13/05-birkhoff-representation/03-brk-theorem
+  prerequisites: [lattice-of-down-sets, join-irreducible-element]
+  mathlib: OrderIso.lowerSetSupIrred
+- id: zeta-polynomial
+  term:
+    en: zeta polynomial
+    vi: đa thức zeta
+  forms:
+    en: [zeta polynomials]
+    vi: [các đa thức zeta]
+  home: D13/05-birkhoff-representation/06-brk-zeta-polynomial
+  prerequisites: [poset-chain, binomial-coefficient]
 - id: incidence-algebra
   term:
     en: incidence algebra
