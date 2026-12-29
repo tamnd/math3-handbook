@@ -63,7 +63,7 @@ Chạy thuật toán Wilson $10^5$ lần trên lưới $4 \times 4$ với gốc 
 :::
 
 ::: exercise exr:rwg-complete-cover {level=3}
-Chứng tỏ rằng cận trên của @thm:rwg-matthews là chính xác với $K_n$. So sánh cận dưới $mR_{\max}$ với thời gian phủ, và giải thích cận dưới bị hụt ở đâu.
+Chứng tỏ rằng cận trên của @thm:rwg-matthews là chặt với $K_n$. So sánh cận dưới $mR_{\max}$ với thời gian phủ, và giải thích cận dưới bị hụt ở đâu.
 :::
 
 ::: exercise exr:rwg-schoening-upper {level=3}
@@ -73,7 +73,7 @@ Cho $Y$ là bước ngẫu nhiên trên các số nguyên đi xuống với xác
 ::: exercise exr:rwg-paths {level=3}
 Cho $u$ và $v$ được nối bởi $k$ đường đi có $\ell_1, \dots, \ell_k$ cạnh và không có cạnh chung. Với các điện trở đơn vị, hãy chứng tỏ bằng @prop:rwg-thomson rằng
 $$ R(u, v) \le \Bigl(\frac{1}{\ell_1} + \dots + \frac{1}{\ell_k}\Bigr)^{-1} \le \frac{\ell}{k} , \qquad \ell = \max_i \ell_i . $$
-Chứng tỏ rằng cận thứ nhất là chính xác khi đồ thị gồm đúng các đường đi này và chúng không có đỉnh trong nào chung.
+Chứng tỏ rằng cận thứ nhất là chặt khi đồ thị gồm đúng các đường đi này và chúng không có đỉnh trong nào chung.
 :::
 
 ::: exercise exr:rwg-recurrence {level=4}

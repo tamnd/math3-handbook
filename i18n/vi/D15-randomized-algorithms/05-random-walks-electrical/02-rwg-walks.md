@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong chương này, một đồ thị $G = (V, E)$ là hữu hạn, đơn và liên thông, có $n \ge 2$ đỉnh và $m \ge 1$ cạnh, trừ khi chúng tôi nói khác đi. Bậc $d(v)$ là số đỉnh kề của $v$, nên $d(v) \ge 1$ và $\sum_v d(v) = 2m$. Ta viết $x \sim y$ khi $xy$ là một cạnh.
+Trong chương này, một đồ thị $G = (V, E)$ là hữu hạn, đơn và liên thông, có $n \ge 2$ đỉnh và $m \ge 1$ cạnh, trừ khi có nói khác đi. Bậc $d(v)$ là số đỉnh kề của $v$, nên $d(v) \ge 1$ và $\sum_v d(v) = 2m$. Ta viết $x \sim y$ khi $xy$ là một cạnh.
 
 [[simple-random-walk|Bước ngẫu nhiên đơn giản]] trên $G$ là xích Markov $(X_t)_{t \ge 0}$ trên $V$ có ma trận chuyển
 $$ P(x, y) = \frac{1}{d(x)} \quad \text{nếu } x \sim y , \qquad P(x, y) = 0 \quad \text{nếu không} . $$ {#eq:rwg-walk}
