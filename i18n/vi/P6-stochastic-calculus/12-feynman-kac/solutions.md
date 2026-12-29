@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P6-stochastic-calculus/12-feynman-kac/solutions.md
-source_hash: "8924edb4"
+source_hash: "d661015b"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,12 +25,12 @@ reviewed_by: ""
 
 ::: answer chk:fkac-feynman-kac
 1. Nếu $\partial_t w = \mathcal{L} w$ thì $\partial_t (e^{-rt} w) = \mathcal{L}(e^{-rt} w) - r e^{-rt} w$, và $e^{-rt} w(0) = f$. Trung bình @eq:fkac-fk là $\mathbb{E}_x[e^{-rt} f(X_t)] = e^{-rt} P_t f(x)$.
-2. $u(t, x)$ xấp xỉ $\sqrt 2 \, e^{-\kappa t/2} e^{-\kappa x^2/2}$ khi $t$ lớn và dần tới $0$. Một quỹ đạo bị giết với tốc độ $\lambda B_s^2$, và một quỹ đạo Brown không thể ở gần $0$ lâu, nên xác suất sống sót giảm với tốc độ $\kappa/2$.
+2. $u(t, x)$ xấp xỉ $\sqrt 2 \, e^{-\kappa t/2} e^{-\kappa x^2/2}$ khi $t$ lớn và dần tới $0$. Một quỹ đạo bị giết với tốc độ $\lambda (x + B_s)^2$, và một quỹ đạo Brown không thể ở gần $0$ lâu, nên xác suất sống sót giảm với tốc độ $\kappa/2$.
 :::
 
 ::: answer chk:fkac-arcsine
 1. $A e^{-\beta x} \to 0$ khi $x \to \infty$ và $C e^{\gamma x} \to 0$ khi $x \to -\infty$. Khi xuất phát từ xa về bên phải, $A_t \approx t$ trong một thời gian dài, và phép biến đổi gần với $1/(\alpha + \lambda)$. Khi xuất phát từ xa về bên trái, $A_t \approx 0$ và phép biến đổi gần với $1/\alpha$.
-2. $(1 + \lambda)^{-1/2} = 1 - \frac\lambda2 + O(\lambda^2)$. Ở vế trái, $(1 - e^{-\lambda A_t})/\lambda \to A_t$ và không vượt quá $t$, nên số hạng bậc nhất là $-\lambda \int_0^\infty e^{-t} \, \mathbb{E} A_t \, dt = -\lambda \, \mathbb{E} A_1$, nhờ tính tỉ lệ $\mathbb{E} A_t = t \, \mathbb{E} A_1$. Vậy $\mathbb{E} A_1 = \frac12$.
+2. $(1 + \lambda)^{-1/2} = 1 - \frac\lambda2 + O(\lambda^2)$. Ở vế trái, $(1 - e^{-\lambda A_t})/\lambda \to A_t$ và không vượt quá $t$, nên số hạng bậc nhất là $-\lambda \int_0^\infty e^{-t} \, \mathbb{E} A_t \, dt = -\lambda \, \mathbb{E} A_1$, nhờ tính co giãn $\mathbb{E} A_t = t \, \mathbb{E} A_1$. Vậy $\mathbb{E} A_1 = \frac12$.
 :::
 
 ::: answer chk:fkac-dirichlet
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fkac-semigroups
-1. Với $Z$ chuẩn có trung bình $0$ và phương sai $t$, phép làm đầy bình phương cho $\lvert \mathbb{E} e^{i(x + Z)^2} \rvert = (1 + 4t^2)^{-1/4} \exp(-2t x^2/(1 + 4t^2))$, và biểu thức này dần tới $0$ khi $\lvert x \rvert \to \infty$, trong khi $f = 1$ tại các điểm $\sqrt{2\pi k}$. Vậy $\lVert P_t f - f \rVert \ge 1$ với mọi $t > 0$.
+1. Với $Z$ có phân phối chuẩn với trung bình $0$ và phương sai $t$, phép đưa về bình phương đủ cho $\lvert \mathbb{E} e^{i(x + Z)^2} \rvert = (1 + 4t^2)^{-1/4} \exp(-2t x^2/(1 + 4t^2))$, và biểu thức này dần tới $0$ khi $\lvert x \rvert \to \infty$, trong khi $f = 1$ tại các điểm $\sqrt{2\pi k}$. Vậy $\lVert P_t f - f \rVert \ge 1$ với mọi $t > 0$.
 2. $b = \mu y$ và $a = \sigma^2 y^2$, nên $\mathcal{L}^* q = -(\mu y q)' + \frac12 (\sigma^2 y^2 q)''$.
 :::
 
@@ -67,7 +67,7 @@ $X_t = 1 - \int_0^t X_s \, ds + B_t$. Các mômen hữu hạn theo @prop:ssde-mo
 :::
 
 ::: solution exr:fkac-exit-laplace
-Đặt $\kappa = \sqrt{2\lambda}$ và $v(y) = \cosh(\kappa y)/\cosh \kappa$, nên $\frac12 v'' = \lambda v$ và $v(\pm 1) = 1$. Như trong @ex:fkac-exit-laplace, phần 2 của @thm:fkac-dynkin cho hàm $e^{-\lambda s} \psi(y) v(y)$ tại $\tau \wedge n$ cho ta $\mathbb{E}_x e^{-\lambda (\tau \wedge n)} v(B_{\tau \wedge n}) = v(x)$. Định lý hội tụ bị chặn và $v(B_\tau) = 1$ cho $\mathbb{E}_x e^{-\lambda \tau} = v(x)$.
+Đặt $\kappa = \sqrt{2\lambda}$ và $v(y) = \cosh(\kappa y)/\cosh \kappa$, khi đó $\frac12 v'' = \lambda v$ và $v(\pm 1) = 1$. Như trong @ex:fkac-exit-laplace, áp dụng phần 2 của @thm:fkac-dynkin cho hàm $e^{-\lambda s} \psi(y) v(y)$ tại $\tau \wedge n$, ta được $\mathbb{E}_x e^{-\lambda (\tau \wedge n)} v(B_{\tau \wedge n}) = v(x)$. Định lý hội tụ bị chặn và $v(B_\tau) = 1$ cho $\mathbb{E}_x e^{-\lambda \tau} = v(x)$.
 :::
 
 ::: solution exr:fkac-constant-potential

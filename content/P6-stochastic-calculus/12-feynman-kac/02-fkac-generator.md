@@ -40,7 +40,7 @@ The derivatives of $f$ vanish for $\lvert y \rvert \ge R$, so they are bounded o
 
 *Part 1.* Apply part 2 to the function $f$, which does not depend on $s$, and the bounded time $\tau \wedge n$:
 $$ \begin{aligned} \mathbb{E}_x f(X_{\tau \wedge n}) &= f(x) \\ &\quad + \mathbb{E}_x \int_0^{\tau \wedge n} \mathcal{L} f(X_s) \, ds . \end{aligned} $$
-The $ds$ integral is at most $\tau \sup \lvert \mathcal{L} f \rvert$, which has a finite mean. As $\tau < \infty$ almost surely, $X_{\tau \wedge n} \to X_\tau$, and dominated convergence (@thm:mct-dominated) as $n \to \infty$ gives @eq:fkac-dynkin.
+The absolute value of the $ds$ integral is at most $\tau \sup \lvert \mathcal{L} f \rvert$, which has a finite mean. As $\tau < \infty$ almost surely, $X_{\tau \wedge n} \to X_\tau$, and dominated convergence (@thm:mct-dominated) as $n \to \infty$ gives @eq:fkac-dynkin.
 :::
 
 For $b = 0$ and $\sigma = I$ the generator is $\frac12 \Delta$, and part 1 is Dynkin's formula for Brownian motion (@thm:ctm-dynkin), which P4 proved with the heat semigroup.

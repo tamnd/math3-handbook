@@ -21,7 +21,7 @@ title: Solutions
 
 ::: answer chk:fkac-feynman-kac
 1. If $\partial_t w = \mathcal{L} w$, then $\partial_t (e^{-rt} w) = \mathcal{L}(e^{-rt} w) - r e^{-rt} w$, and $e^{-rt} w(0) = f$. The mean @eq:fkac-fk is $\mathbb{E}_x[e^{-rt} f(X_t)] = e^{-rt} P_t f(x)$.
-2. $u(t, x)$ behaves like $\sqrt 2 \, e^{-\kappa t/2} e^{-\kappa x^2/2}$ and tends to $0$. A path is killed at the rate $\lambda B_s^2$, and a Brownian path cannot stay near $0$ for long, so the chance to survive falls at the rate $\kappa/2$.
+2. $u(t, x)$ behaves like $\sqrt 2 \, e^{-\kappa t/2} e^{-\kappa x^2/2}$ and tends to $0$. A path is killed at the rate $\lambda (x + B_s)^2$, and a Brownian path cannot stay near $0$ for long, so the chance to survive falls at the rate $\kappa/2$.
 :::
 
 ::: answer chk:fkac-arcsine

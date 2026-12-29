@@ -15,7 +15,7 @@ Một **nửa nhóm Feller** (Feller semigroup) là một họ $(P_t)_{t \ge 0}$
 2. nếu $0 \le f \le 1$ thì $0 \le P_t f \le 1$;
 3. $\lVert P_t f - f \rVert \to 0$ khi $t \downarrow 0$, với mỗi $f \in C_0$.
 
-Toán tử sinh của nó là $A f = \lim_{t \downarrow 0} (P_t f - f)/t$, một giới hạn trong $C_0$, trên miền xác định $D(A)$ gồm các $f$ mà giới hạn này tồn tại.
+Toán tử sinh của nó là $A f = \lim_{t \downarrow 0} (P_t f - f)/t$, một giới hạn trong $C_0$, trên miền xác định $D(A)$ gồm các $f$ sao cho giới hạn này tồn tại.
 :::
 
 Phần 2, áp dụng cho phần dương và phần âm của $f$, cho $\lVert P_t f \rVert \le \lVert f \rVert$.
@@ -34,7 +34,7 @@ $$ \mathbb{P}_x(\lvert X_t \rvert < R) \le \frac{(1 + R^2) e^{Ct}}{1 + \lvert x 
 
 *Bước 3: luật nửa nhóm.* Ta có $P_0 f = f$, và $P_{t + s} = P_t P_s$ suy ra từ @thm:ssde-markov, như Mục 5.5 đã chỉ ra.
 
-*Bước 4: tính liên tục mạnh.* Lấy $f$, $\varepsilon$ và $R$ như trong Bước 2, và $t \le 1$. Theo @eq:fkac-tail, có một $R' \ge R$ với $\mathbb{P}_x(\lvert X_t \rvert < R) \le \varepsilon$ khi $\lvert x \rvert \ge R'$, và với các $x$ này, $\lvert P_t f(x) - f(x) \rvert \le (2 + \lVert f \rVert) \varepsilon$. Lấy $\delta$ sao cho $\lvert f(y) - f(z) \rvert \le \varepsilon$ khi $\lvert y - z \rvert < \delta$. Với $\lvert x \rvert < R'$, phần 3 của @prop:ssde-moments với $p = 2$ cho $\mathbb{E}_x \lvert X_t - x \rvert^2 \le C' (1 + R'^2) \, t$, và bất đẳng thức Chebyshev cho
+*Bước 4: tính liên tục mạnh.* Lấy $f$, $\varepsilon$ và $R$ như trong Bước 2, và $t \le 1$. Theo @eq:fkac-tail, có một $R' \ge R$ sao cho $\mathbb{P}_x(\lvert X_t \rvert < R) \le \varepsilon$ khi $\lvert x \rvert \ge R'$, và với các $x$ này, $\lvert P_t f(x) - f(x) \rvert \le (2 + \lVert f \rVert) \varepsilon$. Lấy $\delta$ sao cho $\lvert f(y) - f(z) \rvert \le \varepsilon$ khi $\lvert y - z \rvert < \delta$. Với $\lvert x \rvert < R'$, phần 3 của @prop:ssde-moments với $p = 2$ cho $\mathbb{E}_x \lvert X_t - x \rvert^2 \le C' (1 + R'^2) \, t$, và bất đẳng thức Chebyshev cho
 $$ \begin{aligned} &\lvert P_t f(x) - f(x) \rvert \\ &\quad \le \varepsilon + 2 \lVert f \rVert \mathbb{P}_x(\lvert X_t - x \rvert \ge \delta) \\ &\quad \le \varepsilon + 2 \lVert f \rVert \, C' (1 + R'^2) \, t / \delta^2 , \end{aligned} $$
 với hằng số $C'$ của mệnh đề đó khi $T = 1$. Vậy $\limsup_{t \downarrow 0} \lVert P_t f - f \rVert \le (2 + \lVert f \rVert) \varepsilon$.
 :::
@@ -59,7 +59,7 @@ Những toán tử nào là toán tử sinh? Định lý Hille-Yosida ở đây 
 
 Khi đó nửa nhóm được xác định bởi $A$. Trên $C_0$, nguyên lý cực đại dương có thể thay cho cận của chuẩn trong điều kiện 3, và khi đó nửa nhóm là dương [@ethierkurtz1986, Chapter 4]. Lý thuyết này thuộc về quyển dự kiến N22 Phương trình tiến hóa. Bài toán martingale của các Mục 6.4 và 6.7 đòi hỏi cùng toán tử sinh đó trên cùng các hàm $C^2_c$.
 
-Nửa nhóm làm các hàm chuyển động. Đối ngẫu của nó làm các phân phối chuyển động.
+Nửa nhóm biến đổi các hàm. Đối ngẫu của nó biến đổi các phân phối.
 
 ::: definition def:fkac-transition-density (Mật độ chuyển tiếp)
 Một khuếch tán Itô có **mật độ chuyển tiếp** (transition density) $p$ nếu $p : (0, \infty) \times \mathbb{R}^d \times \mathbb{R}^d \to [0, \infty)$ là hàm Borel và $\mathbb{P}_x(X_t \in E) = \int_E p(t, x, y) \, dy$ với mọi $t > 0$, mọi $x$ và mọi tập Borel $E$.
@@ -88,10 +88,10 @@ Cho $dX = -X \, dt + dB$ với $X_0 = 1$. Theo @prop:ssde-ou, $X_t$ có phân ph
 :::
 
 ::: figure fig:fkac-forward {fig=p6-fkac-forward width=0.75}
-Mật độ của quá trình Ornstein-Uhlenbeck $dX = -X \, dt + dB$ xuất phát từ $1$ tại $t = 0.1$, $0.5$, $1$ và $3$. Đỉnh dời từ gần $1$ về phía $0$, và đường cong rộng dần ra về phía mật độ của $N(0, \frac12)$. Biểu đồ tần suất màu xám cho thấy $10000$ giá trị mô phỏng của @ex:fkac-ou-density tại $t = 1$.
+Mật độ của quá trình Ornstein-Uhlenbeck $dX = -X \, dt + dB$ xuất phát từ $1$ tại $t = 0.1$, $0.5$, $1$ và $3$. Đỉnh dời từ gần $1$ về phía $0$, và đường cong rộng dần ra, tiến tới mật độ của $N(0, \frac12)$. Biểu đồ tần suất màu xám cho thấy $10000$ giá trị mô phỏng của @ex:fkac-ou-density tại $t = 1$.
 :::
 
 ::: check chk:fkac-semigroups
 1. Cho $X = x + B$ trong một chiều và $f(y) = \cos(y^2)$, một hàm liên tục bị chặn không thuộc $C_0$. Chứng minh rằng $\lVert P_t f - f \rVert$ không dần tới $0$ khi $t \downarrow 0$.
-2. Tìm $\mathcal{L}^*$ cho chuyển động Brown hình học $dX = \mu X \, dt + \sigma X \, dB$.
+2. Tìm $\mathcal{L}^*$ của chuyển động Brown hình học $dX = \mu X \, dt + \sigma X \, dB$.
 :::

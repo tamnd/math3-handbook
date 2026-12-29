@@ -10,12 +10,12 @@ Cho $B$ là một chuyển động Brown xuất phát từ $0$ và gọi
 $$ A_t = \int_0^t \mathbf{1}\{B_s > 0\} \, ds $$ {#eq:fkac-time-above}
 là thời gian mà nó ở phía trên $0$ tính đến $t$. Do tính đối xứng, $A_1$ có trung bình $\frac12$, và một phỏng đoán theo luật số lớn sẽ đặt phần lớn khối lượng của nó ở gần $\frac12$. Sự thật thì ngược lại: $A_1$ có luật arcsin, với mật độ và hàm phân phối
 $$ \begin{gathered} \frac{1}{\pi \sqrt{a (1 - a)}} , \\ \mathbb{P}(A_1 \le a) = \frac{2}{\pi} \arcsin \sqrt a , \qquad 0 \le a \le 1 . \end{gathered} $$ {#eq:fkac-arcsine}
-Vậy $\mathbb{P}(A_1 \le 0.1) = 0.2048$: cứ năm quỹ đạo thì có một quỹ đạo ở phía trên $0$ nhiều nhất trong một phần mười thời gian. Phần mười ở giữa thì hiếm: $\mathbb{P}(0.45 \le A_1 \le 0.55) = 0.0638$ (@fig:fkac-arcsine).
+Vậy $\mathbb{P}(A_1 \le 0.1) = 0.2048$: cứ năm quỹ đạo thì có một quỹ đạo ở phía trên $0$ nhiều nhất trong một phần mười thời gian. Các giá trị trong một phần mười ở giữa thì hiếm gặp: $\mathbb{P}(0.45 \le A_1 \le 0.55) = 0.0638$ (@fig:fkac-arcsine).
 
 P4 đã chứng minh luật arcsin bằng các bước ngẫu nhiên và định lý Donsker (@prop:dnsk-arcsine).
 
 ::: example ex:fkac-arcsine-fraction (Tỉ lệ bằng mô phỏng)
-Hàm `ArcsineFraction` của `examples/P6/feynmankac` sinh $10000$ quỹ đạo trên $[0, 1]$, mỗi quỹ đạo có $2^{14}$ bước chuẩn, với hạt giống $121$, và với mỗi quỹ đạo, đếm các điểm lưới $k/n$ mà tại đó quỹ đạo ở phía trên $0$. Tỉ lệ các quỹ đạo có nhiều nhất một phần mười số điểm ở phía trên $0$ là $0.2083$, với sai số chuẩn $0.0041$, so với $0.2048$.
+Hàm `ArcsineFraction` của `examples/P6/feynmankac` sinh $10000$ quỹ đạo trên $[0, 1]$, mỗi quỹ đạo có $2^{14}$ bước có phân phối chuẩn, với hạt giống $121$, và với mỗi quỹ đạo, đếm các điểm lưới $k/n$ mà tại đó quỹ đạo ở phía trên $0$. Tỉ lệ các quỹ đạo có nhiều nhất một phần mười số điểm ở phía trên $0$ là $0.2083$, với sai số chuẩn $0.0041$, so với $0.2048$.
 :::
 
 ::: algorithm alg:fkac-time-above (Thời gian ở phía trên số không trên một lưới)

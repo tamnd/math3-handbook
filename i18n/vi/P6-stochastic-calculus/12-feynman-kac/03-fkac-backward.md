@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Cho $X$ là một khuếch tán Itô với toán tử sinh $\mathcal{L}$. Với một hàm Borel bị chặn $f$, đặt
 $$ P_t f(x) = \mathbb{E}_x f(X_t) = \mathbb{E} f(X^x_t) , \qquad t \ge 0 , $$
-như trong @eq:ssde-semigroup. Chương 5 đã chứng tỏ rằng $P_t f$ bị chặn và liên tục khi $f$ như vậy (@prop:ssde-feller), và rằng $P_{t + s} = P_t P_s$ (@thm:ssde-markov).
+như trong @eq:ssde-semigroup. Chương 5 đã chứng tỏ rằng $P_t f$ bị chặn và liên tục khi $f$ cũng vậy (@prop:ssde-feller), và rằng $P_{t + s} = P_t P_s$ (@thm:ssde-markov).
 
 ::: proposition prop:fkac-backward-derivative (Đạo hàm của nửa nhóm)
 Giả sử $f \in C^2_c(\mathbb{R}^d)$. Với mọi $x$, hàm $t \mapsto P_t f(x)$ thuộc $C^1[0, \infty)$, và
@@ -21,7 +21,7 @@ Phần 1 của @thm:fkac-dynkin với $\tau = t$ cho $\mathbb{E}_x f(X_t) = f(x)
 
 Đạo hàm trong @eq:fkac-backward-derivative đặt $\mathcal{L}$ lên $f$. Phương trình lùi (backward equation) đặt nó lên $u(t, \cdot) = P_t f$:
 $$ \partial_t u = \mathcal{L} u , \qquad u(0, \cdot) = f . $$ {#eq:fkac-backward}
-Về hình thức, hai cách này trùng nhau, vì $P_h P_t f = P_t P_h f$, nhưng một chứng minh cần có $P_t f \in C^2$. Định lý tiếp theo đi theo chiều ngược lại: một nghiệm của @eq:fkac-backward là trung bình $P_t f$.
+Về hình thức, hai cách này trùng nhau, vì $P_h P_t f = P_t P_h f$, nhưng để chứng minh thì cần $P_t f \in C^2$. Định lý tiếp theo đi theo chiều ngược lại: một nghiệm của @eq:fkac-backward là trung bình $P_t f$.
 
 ::: theorem thm:fkac-backward (Phương trình lùi)
 Giả sử $f$ bị chặn và liên tục trên $\mathbb{R}^d$. Giả sử $u$ bị chặn và liên tục trên $[0, \infty) \times \mathbb{R}^d$, thuộc $C^{1,2}((0, \infty) \times \mathbb{R}^d)$, với $\partial_t u = \mathcal{L} u$ trên $(0, \infty) \times \mathbb{R}^d$ và $u(0, \cdot) = f$. Khi đó $u(t, x) = \mathbb{E}_x f(X_t)$ với mọi $t \ge 0$ và $x \in \mathbb{R}^d$.
@@ -40,7 +40,7 @@ Vậy @eq:fkac-backward có nhiều nhất một nghiệm bị chặn trong lớ
 Chứng minh của định lý này lấy đạo hàm hai lần theo $x$ của luồng trong @thm:ssde-flow. Mục 12.4 chứng minh trường hợp $X = B$ có một thế.
 
 ::: example ex:fkac-ou-backward (Một hàm bậc thang được quá trình Ornstein-Uhlenbeck làm trơn)
-Cho $dX = -X \, dt + dB$ trong một chiều, nên $\mathcal{L} = -x \partial_x + \frac12 \partial_{xx}$. Theo @prop:ssde-ou, ta có $X^x_t = x e^{-t} + s_t Z$ theo phân phối, với $Z$ chuẩn tắc và $s_t^2 = (1 - e^{-2t})/2$. Với hàm bậc thang $f = \mathbf{1}_{(0, \infty)}$,
+Xét $dX = -X \, dt + dB$ trong một chiều, khi đó $\mathcal{L} = -x \partial_x + \frac12 \partial_{xx}$. Theo @prop:ssde-ou, ta có $X^x_t = x e^{-t} + s_t Z$ theo phân phối, với $Z$ chuẩn tắc và $s_t^2 = (1 - e^{-2t})/2$. Với hàm bậc thang $f = \mathbf{1}_{(0, \infty)}$, ta có
 $$ \begin{aligned} u(t, x) &= \mathbb{P}(x e^{-t} + s_t Z > 0) = \Phi(g_t x) , \\ g_t &= \frac{e^{-t}}{s_t} , \qquad g_t^2 = \frac{2}{e^{2t} - 1} . \end{aligned} $$
 Đặt $z = g_t x$. Khi đó $\partial_x u = g_t \varphi(z)$ và $\partial_{xx} u = -z g_t^2 \varphi(z)$, nên
 $$ \begin{aligned} -x \partial_x u + \tfrac12 \partial_{xx} u &= -x g_t \varphi(z) \, (1 + \tfrac12 g_t^2) \\ &= -x g_t \varphi(z) \frac{e^{2t}}{e^{2t} - 1} . \end{aligned} $$

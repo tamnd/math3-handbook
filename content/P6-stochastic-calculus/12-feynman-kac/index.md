@@ -2,7 +2,7 @@
 title: "Diffusions, generators and the Feynman-Kac formula"
 ---
 
-A Brownian path on $[0, 1]$ spends a random fraction $A_1$ of its time above $0$, and $A_1$ has the arcsine law. In 1949 Mark Kac found this law by solving an ordinary differential equation. His idea: a mean over the paths of a diffusion solves a partial differential equation, and a solution of the equation is a mean over the paths. This chapter proves that idea in its main forms.
+A Brownian path on $[0, 1]$ spends a random fraction $A_1$ of its time above $0$, and $A_1$ has the arcsine law. In 1949 Mark Kac derived this law by solving an ordinary differential equation. His idea: a mean over the paths of a diffusion solves a partial differential equation, and a solution of the equation is a mean over the paths. This chapter proves that idea in its main forms.
 
 ::: figure fig:fkac-arcsine {fig=p6-fkac-arcsine width=0.75}
 The arcsine density $1/(\pi \sqrt{a(1 - a)})$ on $(0, 1)$, with its least value $2/\pi$ at $a = \frac12$. The mass $0.2048$ on $[0, 0.1]$ is shaded dark, and the mass $0.0638$ on $[0.45, 0.55]$ is shaded light.

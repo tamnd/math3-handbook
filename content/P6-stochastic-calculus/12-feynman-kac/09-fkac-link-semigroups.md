@@ -17,7 +17,7 @@ and as $n \to \infty$ this tends to $u(t, x) = \mathbb{E} \big[ \exp \big( -\int
 ::: proof
 *The mean.* For $n = 1$ this is the definition. If @eq:fkac-trotter holds for $n - 1$ with the right side $g(y)$ for the start $y$, then $(P_h M_h)^n f(x) = \mathbb{E}[e^{-h V(x + B_h)} g(x + B_h)]$. As $B'_s = B_{h + s} - B_h$ is a Brownian motion independent of $B_h$ (@prop:brown-increments), Fubini's theorem (@thm:fub-fubini) gives @eq:fkac-trotter for $n$, since $x + B_h + B'_{kh} = x + B_{(k + 1) h}$.
 
-*The limit.* Both exponents are at least $-t \lVert V \rVert$, and $\lvert e^{-\alpha} - e^{-\beta} \rvert \le e^{t \lVert V \rVert} \lvert \alpha - \beta \rvert$ for such $\alpha$ and $\beta$. With $v_s = V(x + B_s)$, the difference of the exponents is
+*The limit.* Both exponents are at least $-t \lVert V \rVert$, and $\lvert e^{-\alpha} - e^{-\beta} \rvert \le e^{t \lVert V \rVert} \lvert \alpha - \beta \rvert$ for such $\alpha$ and $\beta$. With $v_s = V(x + B_s)$, the difference of the exponents satisfies
 $$ \begin{aligned} &\Big\lvert h \sum_{k = 1}^n v_{kh} - \int_0^t v_s \, ds \Big\rvert \\ &\qquad \le \sum_{k = 1}^n \int_{(k - 1) h}^{kh} \lvert v_{kh} - v_s \rvert \, ds . \end{aligned} $$
 For each path, $s \mapsto v_s$ is uniformly continuous on $[0, t]$, so the right side tends to $0$, and dominated convergence (@thm:mct-dominated) gives the limit for each $x$. If $V$ is uniformly continuous with the modulus $\omega$, let $\rho_h = \sup \{ \lvert B_s - B_r \rvert : r, s \le t, \ \lvert s - r \rvert \le h \}$. The right side above is at most $t \, \omega(\rho_h)$, so
 $$ \begin{aligned} &\lvert (P_h M_h)^n f(x) - u(t, x) \rvert \\ &\qquad \le \lVert f \rVert \, e^{t \lVert V \rVert} \, t \, \mathbb{E} \, \omega(\rho_h) \end{aligned} $$

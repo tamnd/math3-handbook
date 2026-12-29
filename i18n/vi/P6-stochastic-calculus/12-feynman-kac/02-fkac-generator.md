@@ -1,7 +1,7 @@
 ---
 title: Khuếch tán Itô và toán tử sinh
 source: content/P6-stochastic-calculus/12-feynman-kac/02-fkac-generator.md
-source_hash: "99b5ad27"
+source_hash: "eca9a44d"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Các đạo hàm của $f$ bằng không khi $\lvert y \rvert \ge R$, nên chún
 
 *Phần 1.* Áp dụng phần 2 cho hàm $f$, vốn không phụ thuộc vào $s$, và cho thời điểm bị chặn $\tau \wedge n$:
 $$ \begin{aligned} \mathbb{E}_x f(X_{\tau \wedge n}) &= f(x) \\ &\quad + \mathbb{E}_x \int_0^{\tau \wedge n} \mathcal{L} f(X_s) \, ds . \end{aligned} $$
-Tích phân theo $ds$ không vượt quá $\tau \sup \lvert \mathcal{L} f \rvert$, một biến có trung bình hữu hạn. Vì $\tau < \infty$ hầu chắc chắn nên $X_{\tau \wedge n} \to X_\tau$, và định lý hội tụ bị trội (@thm:mct-dominated) khi $n \to \infty$ cho @eq:fkac-dynkin.
+Giá trị tuyệt đối của tích phân theo $ds$ không vượt quá $\tau \sup \lvert \mathcal{L} f \rvert$, một biến có trung bình hữu hạn. Vì $\tau < \infty$ hầu chắc chắn nên $X_{\tau \wedge n} \to X_\tau$, và định lý hội tụ bị trội (@thm:mct-dominated) khi $n \to \infty$ cho @eq:fkac-dynkin.
 :::
 
 Với $b = 0$ và $\sigma = I$, toán tử sinh là $\frac12 \Delta$, và phần 1 là công thức Dynkin cho chuyển động Brown (@thm:ctm-dynkin), mà P4 đã chứng minh bằng nửa nhóm nhiệt.

@@ -1,7 +1,7 @@
 ---
 title: Công thức Feynman-Kac
 source: content/P6-stochastic-calculus/12-feynman-kac/04-fkac-feynman-kac.md
-source_hash: "88d0a71b"
+source_hash: "327039ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Quá trình này liên tục, thích nghi và có biến phân hữu hạn, vớ
 ::: theorem thm:fkac-feynman-kac (Công thức Feynman-Kac)
 Giả sử $V$ liên tục với $V \ge -c$, trong đó $c \ge 0$ là một hằng số, và $f$ liên tục với độ tăng đa thức. Giả sử $u$ liên tục trên $[0, \infty) \times \mathbb{R}^d$, thuộc $C^{1,2}((0, \infty) \times \mathbb{R}^d)$, với
 $$ \begin{gathered} \partial_t u = \mathcal{L} u - V u \quad \text{trên } (0, \infty) \times \mathbb{R}^d , \\ u(0, \cdot) = f , \end{gathered} $$ {#eq:fkac-fk-equation}
-và với mỗi $T$ có $C_T$ và $p$ sao cho $\lvert u(t, x) \rvert \le C_T (1 + \lvert x \rvert^p)$ trên $[0, T] \times \mathbb{R}^d$. Khi đó
+và giả sử với mỗi $T$, có $C_T$ và $p$ sao cho $\lvert u(t, x) \rvert \le C_T (1 + \lvert x \rvert^p)$ trên $[0, T] \times \mathbb{R}^d$. Khi đó
 $$ u(t, x) = \mathbb{E}_x \Big[ \exp\Big( -\int_0^t V(X_s) \, ds \Big) f(X_t) \Big] . $$ {#eq:fkac-fk}
 :::
 
@@ -28,21 +28,21 @@ Còn phải cho $R \to \infty$ rồi $\varepsilon \to 0$, và để làm việc 
 $$ \nabla^2 h = 2p H^{p - 1} I + 4p (p - 1) H^{p - 2} \, y y^T . $$
 Gọi $K$ là hằng số của @eq:ssde-lipschitz. Khi đó $\lvert b(y) \rvert \lvert y \rvert \le 2K H(y)$, $\operatorname{tr} a = \lvert \sigma \rvert^2 \le 2K^2 H$ và $y^T a y \le \lvert \sigma \rvert^2 \lvert y \rvert^2 \le 2K^2 H^2$. Vậy
 $$ \begin{aligned} \mathcal{L} h &= 2p H^{p - 1} \, b \cdot y + p H^{p - 1} \operatorname{tr} a \\ &\quad + 2p (p - 1) H^{p - 2} \, y^T a y \le C h , \end{aligned} $$
-với $C = 4pK + 2pK^2 + 4p(p - 1) K^2$. Theo @cor:itof-time, ta có $d(e^{-Cs} h(X_s)) = e^{-Cs} (\mathcal{L} h - C h)(X_s) \, ds + e^{-Cs} \nabla h(X_s) \, \sigma(X_s) \, dB_s$. Cho đến $\tau_R$, hàm dưới dấu tích phân theo $dB$ bị chặn, nên tích phân được dừng là một martingale (@thm:itoi-integral), và số hạng theo $ds$ không vượt quá $0$. Vì $e^{-C(s \wedge \tau_R)} \ge e^{-Cs}$, ta được $\mathbb{E}_x h(X_{s \wedge \tau_R}) \le e^{Cs} h(x)$ với $s \ge 0$, và theo bổ đề Fatou, $\mathbb{E}_x h(X_s) \le e^{Cs} h(x)$. Cùng lập luận đó, với phép dừng tùy chọn tại một thời điểm dừng $\sigma \le t \wedge \tau_R$, cho $\mathbb{E}_x h(X_\sigma) \le e^{Ct} h(x)$ với mọi $\sigma$ như vậy.
+với $C = 4pK + 2pK^2 + 4p(p - 1) K^2$. Theo @cor:itof-time, ta có $d(e^{-Cs} h(X_s)) = e^{-Cs} (\mathcal{L} h - C h)(X_s) \, ds + e^{-Cs} \nabla h(X_s) \, \sigma(X_s) \, dB_s$. Cho đến $\tau_R$, hàm dưới dấu tích phân theo $dB$ bị chặn, nên tích phân được dừng là một martingale (@thm:itoi-integral), và số hạng theo $ds$ không vượt quá $0$. Vì $e^{-C(s \wedge \tau_R)} \ge e^{-Cs}$, ta được $\mathbb{E}_x h(X_{s \wedge \tau_R}) \le e^{Cs} h(x)$ với $s \ge 0$, và theo bổ đề Fatou, $\mathbb{E}_x h(X_s) \le e^{Cs} h(x)$. Cùng lập luận đó, với phép dừng tùy chọn tại một thời điểm dừng $\rho \le t \wedge \tau_R$, cho $\mathbb{E}_x h(X_\rho) \le e^{Ct} h(x)$ với mọi $\rho$ như vậy.
 
-Lấy $R = n$ và $\tau = (t - \varepsilon) \wedge \tau_n$. Vì $1 + \lvert y \rvert^p \le 2 h(y)^{1/2}$, các biến $Y_n = Z_\tau v(\tau, X_\tau)$ thỏa mãn $\lvert Y_n \rvert \le 2 e^{ct} C_t \, h(X_\tau)^{1/2}$, nên $\mathbb{E}_x Y_n^2 \le 4 e^{2ct} C_t^2 \, e^{Ct} h(x)$ với mọi $n$, nhờ cận của $\mathbb{E}_x h(X_\sigma)$ với $\sigma = \tau$. Một dãy bị chặn trong $L^2$ thì khả tích đều, vì $\mathbb{E}[\lvert Y \rvert ; \lvert Y \rvert > M] \le \mathbb{E} Y^2 / M$. Các quỹ đạo liên tục nên $\tau = t - \varepsilon$ với $n$ lớn, và định lý Vitali (@thm:mct-vitali) cho $u(t, x) = \mathbb{E}_x [Z_{t - \varepsilon} \, u(\varepsilon, X_{t - \varepsilon})]$. Bây giờ cho $\varepsilon = 1/n \to 0$. Biến dưới dấu kỳ vọng dần tới $Z_t f(X_t)$, vì $u$ liên tục, và nó bị chặn trong $L^2$ nhờ cùng ước lượng đó với $\mathbb{E}_x h(X_{t - \varepsilon}) \le e^{Ct} h(x)$. Áp dụng định lý Vitali một lần nữa, ta được @eq:fkac-fk.
+Lấy $R = n$ và $\tau = (t - \varepsilon) \wedge \tau_n$. Vì $1 + \lvert y \rvert^p \le 2 h(y)^{1/2}$, các biến $Y_n = Z_\tau v(\tau, X_\tau)$ thỏa mãn $\lvert Y_n \rvert \le 2 e^{ct} C_t \, h(X_\tau)^{1/2}$, nên $\mathbb{E}_x Y_n^2 \le 4 e^{2ct} C_t^2 \, e^{Ct} h(x)$ với mọi $n$, nhờ cận của $\mathbb{E}_x h(X_\rho)$ với $\rho = \tau$. Một dãy bị chặn trong $L^2$ thì khả tích đều, vì $\mathbb{E}[\lvert Y \rvert ; \lvert Y \rvert > M] \le \mathbb{E} Y^2 / M$. Các quỹ đạo liên tục nên $\tau = t - \varepsilon$ với $n$ lớn, và định lý Vitali (@thm:mct-vitali) cho $u(t, x) = \mathbb{E}_x [Z_{t - \varepsilon} \, u(\varepsilon, X_{t - \varepsilon})]$. Bây giờ cho $\varepsilon = 1/n \to 0$. Biến dưới dấu kỳ vọng dần tới $Z_t f(X_t)$, vì $u$ liên tục, và nó bị chặn trong $L^2$ nhờ cùng ước lượng đó với $\mathbb{E}_x h(X_{t - \varepsilon}) \le e^{Ct} h(x)$. Áp dụng định lý Vitali một lần nữa, ta được @eq:fkac-fk.
 :::
 
 Với $V \ge 0$, có thể đọc công thức như một cơ chế giết quỹ đạo (killing). Cho quỹ đạo chết tại $\zeta = \inf\{s : \int_0^s V(X_r) \, dr > e\}$, trong đó $e$ là một thời gian có phân phối mũ với trung bình $1$, độc lập với $B$. Khi đó $\mathbb{P}(\zeta > t \mid X) = Z_t$, và @eq:fkac-fk là $\mathbb{E}_x[f(X_t) ; \zeta > t]$, trung bình trên các quỹ đạo còn sống tại $t$ (@fig:fkac-killing). Với một hằng số $V = r$, trọng số là hệ số chiết khấu $e^{-rt}$, dạng mà Chương 11 dùng cho phương trình Black-Scholes.
 
 ::: figure fig:fkac-killing {fig=p6-fkac-killing width=0.95 panels=2}
-(a) $20$ quỹ đạo đầu tiên của @ex:fkac-quadratic, là các quỹ đạo Brown xuất phát từ $0$ trên $[0, 1]$, mỗi quỹ đạo có độ đậm bằng trọng số $\exp(-\int_0^1 B_s^2 \, ds)$ của nó. Các quỹ đạo ở gần $0$ thì đậm, và các quỹ đạo đi ra xa thì mờ. (b) Biểu đồ tần suất của $10000$ trọng số, với trung bình đúng $0.6776$ là một đường nét đứt.
+(a) $20$ quỹ đạo đầu tiên của @ex:fkac-quadratic, là các quỹ đạo Brown xuất phát từ $0$ trên $[0, 1]$, mỗi quỹ đạo có độ đậm bằng trọng số $\exp(-\int_0^1 B_s^2 \, ds)$ của nó. Các quỹ đạo ở gần $0$ thì đậm, và các quỹ đạo đi ra xa thì mờ. (b) Biểu đồ tần suất của $10000$ trọng số, với trung bình đúng $0.6776$ được vẽ bằng một đường nét đứt.
 :::
 
 @thm:fkac-feynman-kac giả thiết đã có một nghiệm. Với chuyển động Brown và các dữ liệu trơn bị chặn, trung bình chính là một nghiệm.
 
 ::: theorem thm:fkac-existence (Trung bình là nghiệm của phương trình)
-Cho $X = x + B$ với $B$ là một chuyển động Brown trong $\mathbb{R}^d$, nên $\mathcal{L} = \frac12 \Delta$. Giả sử $V, f \in C^2_b(\mathbb{R}^d)$. Khi đó
+Cho $X = x + B$ với $B$ là một chuyển động Brown trong $\mathbb{R}^d$, khi đó $\mathcal{L} = \frac12 \Delta$. Giả sử $V, f \in C^2_b(\mathbb{R}^d)$. Khi đó
 $$ u(t, x) = \mathbb{E} \Big[ \exp\Big( -\int_0^t V(x + B_s) \, ds \Big) f(x + B_t) \Big] $$
 bị chặn, thuộc $C^{1,2}([0, \infty) \times \mathbb{R}^d)$, và là nghiệm của $\partial_t u = \frac12 \Delta u - V u$ với $u(0, \cdot) = f$.
 :::
@@ -52,7 +52,7 @@ Cố định $T > 0$, và viết $I(t, x) = \int_0^t V(x + B_s) \, ds$ và $F(t,
 
 *Bước 1: các đạo hàm theo $x$.* Lấy đạo hàm dưới dấu tích phân (@thm:mct-parameter-derivative), ta được $\partial_i I = \int_0^t \partial_i V(x + B_s) \, ds$ và $\partial_{ij} I = \int_0^t \partial_{ij} V(x + B_s) \, ds$. Theo quy tắc tích và quy tắc dây chuyền, $F$, $\partial_i F$ và $\partial_{ij} F$ là các tổng của những tích gồm $e^{-I}$, các tích phân này, cùng $f$ và các đạo hàm của nó tại $x + B_t$. Vậy chúng bị chặn bởi cùng một hằng số với $t \le T$, mọi $x$ và mọi quỹ đạo, và liên tục theo $(t, x)$. Dùng thêm hai lần @thm:mct-parameter-derivative và định lý hội tụ bị trội, ta được $u(t, \cdot) \in C^2$, với $\partial_{ij} u = \mathbb{E} \, \partial_{ij} F$ bị chặn và liên tục theo $(t, x)$.
 
-*Bước 2: một bước của tính Markov.* Lấy $h > 0$ và đặt $Z_h = e^{-I(h, x)}$. Theo @thm:ctm-strong-markov tại thời điểm $h$, $W_s = B_{h + s} - B_h$ là một chuyển động Brown độc lập với $\mathcal{F}_h$, và $F(t + h, x) = Z_h \, G(x + B_h, W)$ với
+*Bước 2: một bước của tính Markov.* Lấy $h > 0$ và đặt $Z_h = e^{-I(h, x)}$. Theo @thm:ctm-strong-markov tại thời điểm $h$, quá trình $W_s = B_{h + s} - B_h$ là một chuyển động Brown độc lập với $\mathcal{F}_h$, và $F(t + h, x) = Z_h \, G(x + B_h, W)$ với
 $$ G(y, w) = \exp\Big( -\int_0^t V(y + w_s) \, ds \Big) f(y + w_t) . $$
 Vì $(Z_h, B_h)$ đo được đối với $\mathcal{F}_h$, định lý Fubini cho phép ta giữ cố định $y$, và $\mathbb{E} \, G(y, W) = u(t, y)$. Vậy
 $$ u(t + h, x) = \mathbb{E} \big[ Z_h \, u(t, x + B_h) \big] . $$ {#eq:fkac-markov-step}
@@ -120,9 +120,9 @@ for j := m - 1; j >= 1; j-- {
 ```
 :::
 
-Với $V \ge 0$, quy tắc ẩn ổn định với mọi $\Delta t$: tại một điểm $j$ mà ở đó $\lvert u^{\text{mới}}_j \rvert$ lớn nhất, hàng $j$ cho $(1 + 2r) \lvert u^{\text{mới}}_j \rvert \le \lvert u^{\text{cũ}}_j \rvert + 2r \lvert u^{\text{mới}}_j \rvert$, nên $\max_j \lvert u^{\text{mới}}_j \rvert \le \max_j \lvert u^{\text{cũ}}_j \rvert$. Phép mô phỏng dùng được trong mọi số chiều, với sai số cỡ $n^{-1/2}$ theo số quỹ đạo $n$. Lưới thì lớn lên nhanh theo số chiều.
+Với $V \ge 0$, quy tắc ẩn ổn định với mọi $\Delta t$: tại một điểm $j$ mà ở đó $\lvert u^{\text{mới}}_j \rvert$ lớn nhất, hàng $j$ cho $(1 + 2r) \lvert u^{\text{mới}}_j \rvert \le \lvert u^{\text{cũ}}_j \rvert + 2r \lvert u^{\text{mới}}_j \rvert$, nên $\max_j \lvert u^{\text{mới}}_j \rvert \le \max_j \lvert u^{\text{cũ}}_j \rvert$. Phép mô phỏng dùng được với mọi số chiều, với sai số cỡ $n^{-1/2}$ theo số quỹ đạo $n$. Lưới thì lớn lên nhanh theo số chiều.
 
 ::: check chk:fkac-feynman-kac
 1. Cho $V = r$ là một hằng số. Kiểm tra rằng $u(t, x) = e^{-rt} P_t f(x)$ là nghiệm của @eq:fkac-fk-equation khi $P_t f$ là nghiệm của @eq:fkac-backward, và rằng @eq:fkac-fk cho cùng hàm đó.
-2. Trong @ex:fkac-quadratic, $u(t, x)$ dần tới đâu khi $t \to \infty$? Giải thích giới hạn này bằng cách đọc với cơ chế giết.
+2. Trong @ex:fkac-quadratic, $u(t, x)$ dần tới đâu khi $t \to \infty$? Giải thích giới hạn này bằng cách đọc công thức theo cơ chế giết.
 :::

@@ -31,7 +31,7 @@ Lấy $X = x + B$ trong một chiều, $V = c$ là một hằng số, và $f(y) 
 :::
 
 ::: exercise exr:fkac-quadratic-lambda {level=2}
-Cho $\lambda > 0$, $\beta \ge 0$ và $\kappa = \sqrt{2\lambda}$. Lặp lại dự đoán Gauss của @ex:fkac-quadratic với $f(y) = e^{-\beta y^2}$, và chứng tỏ rằng
+Cho $\lambda > 0$, $\beta \ge 0$ và $\kappa = \sqrt{2\lambda}$. Lặp lại cách dự đoán nghiệm dạng Gauss trong @ex:fkac-quadratic với $f(y) = e^{-\beta y^2}$, và chứng tỏ rằng
 $$ \begin{aligned} &\mathbb{E} \exp\Big( -\lambda \int_0^1 B_s^2 \, ds - \beta B_1^2 \Big) \\ &\qquad = \Big( \cosh \kappa + \frac{2\beta}{\kappa} \sinh \kappa \Big)^{-1/2} . \end{aligned} $$
 Với $\beta = 0$, đây là @eq:fkac-quadratic.
 :::
@@ -82,7 +82,7 @@ Chứng minh trong Lean với Mathlib rằng với $t > 0$, hạch $p(t, x) = (2
 
 ## Cùng trao đổi
 
-- Cách đọc với cơ chế giết biến một thế thành một tốc độ chết. Những phương trình nào khác của vật lý hay tài chính có thể đọc một cách tự nhiên như một trung bình trên các quỹ đạo có thể chết?
+- Cách đọc theo cơ chế giết biến một thế thành một tốc độ chết. Những phương trình nào khác của vật lý hay tài chính có thể đọc một cách tự nhiên như một trung bình trên các quỹ đạo có thể chết?
 - Kac giải một phương trình để tìm phân phối của một phiếm hàm của quỹ đạo. Định lý Girsanov của Chương 7 tìm ra $(\cosh 1)^{-1/2}$ bằng một phép đổi độ đo. Bạn sẽ dùng phương pháp nào cho $\int_0^1 \lvert B_s \rvert \, ds$?
-- Bài toán Dirichlet không giải được tại các điểm không chính quy, nhưng trung bình trên các quỹ đạo thì luôn xác định. Trung bình có phải là một nghiệm tốt hơn phương trình không?
-- Dự án: với `Reverse` của `examples/P6/feynmankac`, thay hàm điểm theo $x$ đúng bằng hàm điểm theo $x$ của một phân phối Gauss có cùng trung bình và phương sai với $p_t$. Các hạt đạt tới phân phối nào?
+- Bài toán Dirichlet không giải được tại các điểm không chính quy, nhưng trung bình trên các quỹ đạo thì luôn xác định. Trung bình có phải là một lời giải tốt hơn phương trình không?
+- Dự án: với `Reverse` của `examples/P6/feynmankac`, thay hàm điểm chính xác theo $x$ bằng hàm điểm theo $x$ của một phân phối Gauss có cùng trung bình và phương sai với $p_t$. Các hạt đạt tới phân phối nào?

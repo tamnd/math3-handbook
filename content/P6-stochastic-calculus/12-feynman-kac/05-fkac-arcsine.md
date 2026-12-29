@@ -17,7 +17,7 @@ $$ \begin{gathered} A = \frac{\lambda \gamma}{\alpha (\alpha + \lambda)(\beta + 
 Then $\phi \in C^1(\mathbb{R})$, and $\phi''$ is bounded and continuous off $0$. With $\alpha = \gamma^2/2$ and $\alpha + \lambda = \beta^2/2$,
 $$ \begin{aligned} \phi(0) &= \frac{2}{\beta^2} + \frac{2 (\beta - \gamma)}{\gamma \beta^2} \\ &= \frac{2}{\beta \gamma} = \frac{1}{\sqrt{\alpha (\alpha + \lambda)}} . \end{aligned} $$
 
-*Step 2: smoothing.* Let $\rho_n(y) = n \rho(n y)$ with $\rho \in C^\infty_c$, $\rho \ge 0$, support in $[-1, 1]$ and $\int \rho = 1$, and let $\phi_n = \phi * \rho_n$. Then $\phi_n' = \phi' * \rho_n$, and $\phi_n'' = \phi'' * \rho_n$ with $\phi''$ taken off $0$, since $\phi'$ is continuous and an integration by parts on the two sides of the jump has no boundary terms. So $\phi_n$, $\phi_n'$, $\phi_n''$ are bounded uniformly in $n$, and $\phi_n \to \phi$ uniformly. Let
+*Step 2: smoothing.* Let $\rho_n(y) = n \rho(n y)$ with $\rho \in C^\infty_c$, $\rho \ge 0$, support in $[-1, 1]$ and $\int \rho = 1$, and let $\phi_n = \phi * \rho_n$. Then $\phi_n' = \phi' * \rho_n$, and $\phi_n'' = \phi'' * \rho_n$ with $\phi''$ taken off $0$, since in an integration by parts on the two sides of the jump the boundary terms cancel, as $\phi'$ is continuous. So $\phi_n$, $\phi_n'$, $\phi_n''$ are bounded uniformly in $n$, and $\phi_n \to \phi$ uniformly. Let
 $$ \begin{aligned} e_n &= \tfrac12 \phi_n'' - W \phi_n + 1 \\ &= \tfrac12 (\phi'' * \rho_n - \phi'') - W (\phi_n - \phi) \quad \text{off } 0 . \end{aligned} $$
 Then $e_n$ is bounded uniformly in $n$, and $e_n(x) \to 0$ for $x \ne 0$.
 
