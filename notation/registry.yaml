@@ -9739,6 +9739,27 @@ symbols:
     meaning: the inverse of idtoeqv given by univalence
     concept: univalence-axiom
     volume: F7
+  # F11 Homotopy Type Theory, Chapter 3
+  - latex: '\mathrm{singl}(a)'
+    meaning: 'the singleton type of a, the type of pairs of a point x and a path from a to x'
+    concept: singleton-type
+    volume: F11
+  - latex: '\mathrm{fib}_f(b)'
+    meaning: 'the homotopy fiber of the map f over the point b'
+    concept: homotopy-fibre-of-map
+    volume: F11
+  - latex: '\mathrm{isHAE}(f)'
+    meaning: 'the type of half adjoint equivalence data on the map f'
+    concept: half-adjoint-equivalence
+    volume: F11
+  - latex: '\mathrm{isContrMap}(f)'
+    meaning: 'the type of contractions of all homotopy fibers of the map f'
+    concept: contractible-map
+    volume: F11
+  - latex: '\mathrm{tot}(g)'
+    meaning: 'the total map of a family g of maps between the fibers of two families'
+    concept: fibrewise-equivalence
+    volume: F11
   # F7 Type Theory, Chapter 12
   - latex: '\mathrm{bvar}\,i'
     meaning: the bound variable of a kernel expression with the de Bruijn index i
@@ -10208,6 +10229,9 @@ symbols:
     meaning: the fibre product of two maps f from X to Z and g from Y to Z, the apex of a pullback square
     concept: pullback-square
     volume: F6
+    local:
+      - scope: F11
+        meaning: 'the homotopy pullback of two maps of types, the type of triples of two points and a path'
   - latex: 'B \sqcup_A C'
     meaning: the pushout of two maps f from A to B and g from A to C, the gluing of B and C along A
     concept: pushout-square
