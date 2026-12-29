@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.98pt" height="103.01pt" viewBox="0 0 296.98 103.01">
 <!-- figure f12-eucl-exhaustion from figs/F12/f12-eucl-exhaustion.py, function draw; fig:eucl-exhaustion -->
-<metadata id="m3-figure">{"name": "f12-eucl-exhaustion", "source": "figs/F12/f12-eucl-exhaustion.py", "function": "draw", "labels": ["fig:eucl-exhaustion"], "sha256": "862949dbd98b9d5f391956bd18e0e9b1be5669f1d3f8531927654ccfbe366491", "alt": "Ba bản sao của một hình tròn nằm cạnh nhau. Trong hình thứ nhất có một hình vuông nội tiếp, trong hình thứ hai có một hình tám cạnh và trong hình thứ ba có một đa giác 16 cạnh, mỗi đa giác được tô màu. Các phần của hình tròn nằm ngoài đa giác, mà bước tiếp theo cắt bớt, vẫn để trắng, và chúng nhỏ dần từ trái sang phải."}</metadata>
+<metadata id="m3-figure">{"name": "f12-eucl-exhaustion", "source": "figs/F12/f12-eucl-exhaustion.py", "function": "draw", "labels": ["fig:eucl-exhaustion"], "sha256": "862949dbd98b9d5f391956bd18e0e9b1be5669f1d3f8531927654ccfbe366491", "alt": "Ba bản sao của một hình tròn nằm cạnh nhau. Trong hình thứ nhất có một hình vuông nội tiếp, trong hình thứ hai có một hình bát giác và trong hình thứ ba có một hình 16 cạnh, mỗi đa giác được tô màu. Các phần của hình tròn nằm ngoài đa giác, mà bước tiếp theo cắt bớt, vẫn để trắng, và chúng nhỏ dần từ trái sang phải."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

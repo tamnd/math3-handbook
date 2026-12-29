@@ -8,13 +8,13 @@ reviewed_by: ""
 
 Bộ Elements có mười ba quyển. Heath đặt Euclid vào khoảng năm 300 trước Công nguyên. Ông suy ra niên đại này từ Proclus, người không biết năm sinh cũng không biết năm mất của Euclid [@heath1908, vol. I, pp. 1-2].
 
-## Tiên đề và mệnh đề
+## Định đề và mệnh đề
 
-Quyển I mở đầu bằng các định nghĩa, các tiên đề và các khái niệm chung. Một tiên đề là một khẳng định về các hình mà người đọc chấp nhận. Một khái niệm chung là một khẳng định về các đại lượng thuộc loại bất kỳ, chẳng hạn những vật cùng bằng một vật thì bằng nhau (p. 155). Sau đó là các mệnh đề, và mỗi chứng minh chỉ dẫn những gì đứng trước nó. Tiên đề thứ năm như sau (p. 155).
+Quyển I mở đầu bằng các định nghĩa, các định đề và các khái niệm chung. Một định đề là một khẳng định về các hình mà người đọc chấp nhận. Một khái niệm chung là một khẳng định về các đại lượng thuộc loại bất kỳ, chẳng hạn những vật cùng bằng một vật thì bằng nhau (p. 155). Sau đó là các mệnh đề, và mỗi chứng minh chỉ viện dẫn những gì đứng trước nó. Định đề thứ năm như sau (p. 155).
 
-> “Rằng, nếu một đường thẳng cắt hai đường thẳng làm cho các góc trong cùng một phía nhỏ hơn hai góc vuông, thì hai đường thẳng đó, nếu kéo dài vô hạn, gặp nhau ở phía có các góc nhỏ hơn hai góc vuông.”
+> “Nếu một đường thẳng cắt hai đường thẳng làm cho các góc trong cùng một phía nhỏ hơn hai góc vuông, thì hai đường thẳng đó, nếu kéo dài vô hạn, gặp nhau ở phía có các góc nhỏ hơn hai góc vuông.”
 
-Tiên đề nói khi nào hai đường thẳng gặp nhau, và gặp nhau ở phía nào. Cuốn sách phổ thông S16 lấy một tiên đề khác: qua một điểm nằm ngoài một đường thẳng có nhiều nhất một đường thẳng song song với nó (@def:pll-axiom-parallel). Sau đó nó chứng minh dạng của Euclid như một định lý (@thm:pll-euclid-fifth). Dạng của Euclid nói về các góc và về một giao điểm, còn dạng kia nói về các đường song song.
+Định đề nói khi nào hai đường thẳng gặp nhau, và gặp nhau ở phía nào. Cuốn sách phổ thông S16 lấy một tiên đề khác: qua một điểm nằm ngoài một đường thẳng có nhiều nhất một đường thẳng song song với nó (@def:pll-axiom-parallel). Sau đó nó chứng minh dạng của Euclid như một định lý (@thm:pll-euclid-fifth). Dạng của Euclid nói về các góc và về một giao điểm, còn dạng kia nói về các đường song song.
 
 Quyển I kết thúc bằng định lý Pythagore. Mệnh đề I.47 viết: “Trong các tam giác vuông, hình vuông trên cạnh đối diện góc vuông bằng các hình vuông trên các cạnh bao góc vuông” (p. 349). Dạng hiện đại là $a^2 + b^2 = c^2$ (@thm:pyth-theorem). “Hình vuông trên” một cạnh của Euclid là một hình, và “bằng” nghĩa là bằng nhau về diện tích. Vậy I.47 so sánh các hình, còn $a^2 + b^2 = c^2$ so sánh các số.
 
@@ -37,7 +37,7 @@ Heiberg dựng văn bản Hy Lạp của mình trên P và các bản chép tay 
 
 ::: check chk:eucl-elements
 
-1. Phát biểu tiên đề song song của S16 và tiên đề thứ năm của Euclid. Tiên đề nào trong hai tiên đề nói về các góc?
+1. Phát biểu tiên đề song song của S16 và định đề thứ năm của Euclid. Phát biểu nào trong hai phát biểu nói về các góc?
 2. Nhận xét của Theon về VI.33 giúp phân loại các bản chép tay như thế nào?
 3. Một người đọc Heath gặp một lập luận trong Quyển X. Hãy nêu các lớp văn bản nằm giữa Euclid và người đọc đó.
 :::

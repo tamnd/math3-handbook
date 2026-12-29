@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:eucl-elements
 
-1. S16: qua một điểm nằm ngoài một đường thẳng có nhiều nhất một đường thẳng song song với nó. Euclid: nếu một đường thẳng cắt hai đường thẳng và làm cho các góc trong ở một phía nhỏ hơn hai góc vuông thì hai đường thẳng đó gặp nhau ở phía đó. Tiên đề thứ năm nói về các góc.
+1. S16: qua một điểm nằm ngoài một đường thẳng có nhiều nhất một đường thẳng song song với nó. Euclid: nếu một đường thẳng cắt hai đường thẳng và làm cho các góc trong ở một phía nhỏ hơn hai góc vuông thì hai đường thẳng đó gặp nhau ở phía đó. Định đề thứ năm nói về các góc.
 2. Theon nói rằng ông đã chứng minh một phần của VI.33 trong ấn bản của mình. Một bản chép tay có phần này đến từ ấn bản của Theon. Vat. 190 không có phần đó, nên nó đến từ một ấn bản cổ hơn.
 3. Văn bản của Euclid, ấn bản của Theon ở thế kỷ 4, bản chép tay P và các bản chép tay của ấn bản Theon, ấn bản của Peyrard, văn bản Hy Lạp của Heiberg và bản tiếng Anh của Heath. Ghi chú của những người sao chép có thể đi vào ở mỗi lần sao chép.
 :::
@@ -141,5 +141,5 @@ Một chứng minh làm việc với lẻ và chẵn, và với số dư khi chi
 
 Với các $n$ không chính phương từ 2 đến 15, $m$ là 2, 3, 5, 6, 7, 10, 11, 13, 14 hoặc 15. Không số lẻ nào trong chúng chia cho 8 dư 1, nên chứng minh dùng được. Với $n = 17$, $m = 17 = 2 \cdot 8 + 1$, và chứng minh không cho mâu thuẫn nào.
 
-Đây chỉ là một giả thuyết. Plato không thuật lại chứng minh nào, và ông không nói 17 là trường hợp cuối cùng được chỉ ra hay là trường hợp đầu tiên còn bỏ ngỏ. Những chứng minh khác, chẳng hạn chứng minh bằng anthyphairesis mà Zeuthen đề xuất, cũng phù hợp với văn bản. Heath phản bác một số chứng minh bằng lẻ và chẵn rằng chúng quá dễ để giải thích việc dừng lại ở 17.
+Đây chỉ là một giả thuyết. Plato không thuật lại chứng minh nào, và ông không nói 17 là trường hợp cuối cùng được chỉ ra hay là trường hợp đầu tiên còn bỏ ngỏ. Những chứng minh khác, chẳng hạn chứng minh bằng anthyphairesis mà Zeuthen đề xuất, cũng phù hợp với văn bản. Heath phản bác một số chứng minh bằng lẻ và chẵn với lý do chúng quá dễ, nên không giải thích được việc dừng lại ở 17.
 :::

@@ -41,7 +41,7 @@ Chứng minh rằng nếu anthyphairesis của hai số kết thúc thì phần 
 :::
 
 ::: exercise exr:eucl-ratio-tests {level=2}
-Dùng V Định nghĩa 5 (@eq:eucl-def5). Chứng minh rằng $2 : 1 = 6 : 3$ với các số. Sau đó chứng minh rằng cạnh và đường chéo của một hình vuông không theo tỉ số $m : n$ của hai số nào cả.
+Dùng Định nghĩa 5 của Quyển V (@eq:eucl-def5). Chứng minh rằng $2 : 1 = 6 : 3$ với các số. Sau đó chứng minh rằng cạnh và đường chéo của một hình vuông không theo tỉ số $m : n$ của hai số nào cả.
 :::
 
 ::: exercise exr:eucl-ii5-solution {level=2}
@@ -57,7 +57,7 @@ Trong lời giải khác của mình, Menaechmus cho parabol $y^2 = bx$ cắt đ
 :::
 
 ::: exercise exr:eucl-def5-equivalence {level=3}
-Cho các đại lượng cùng một loại thỏa mãn các sự kiện của @sec:eucl-eudoxus. Chứng minh rằng “$a : b = c : d$” theo nghĩa của V Định nghĩa 5 là một quan hệ tương đương trên các cặp. Sau đó chứng minh rằng với các số thực dương, nó đúng khi và chỉ khi $a/b = c/d$.
+Cho các đại lượng cùng một loại thỏa mãn các sự kiện của @sec:eucl-eudoxus. Chứng minh rằng “$a : b = c : d$” theo nghĩa của Định nghĩa 5 của Quyển V là một quan hệ tương đương trên các cặp. Sau đó chứng minh rằng với các số thực dương, nó đúng khi và chỉ khi $a/b = c/d$.
 :::
 
 ::: exercise exr:eucl-pentagon {level=3}

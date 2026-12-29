@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Quyển XII của bộ Elements so sánh các hình cong, và công cụ đầu tiên của nó đến từ Quyển X. Elements X.1 cho phép một nhà hình học làm một phần còn lại nhỏ hơn mọi đại lượng cho trước, mà không bao giờ đạt tới không. Với nó, XII.2 chứng minh rằng các hình tròn tỉ lệ với nhau như các hình vuông trên các đường kính của chúng. Phương pháp của chứng minh là chủ đề của mục này.
+Quyển XII của bộ Elements so sánh các hình cong, và công cụ đầu tiên của nó đến từ Quyển X. Elements X.1 cho phép một nhà hình học làm một phần còn lại nhỏ hơn mọi đại lượng cho trước, mà không bao giờ bằng 0. Với nó, XII.2 chứng minh rằng các hình tròn tỉ lệ với nhau như các hình vuông trên các đường kính của chúng. Phương pháp của chứng minh là chủ đề của mục này.
 
 ## Elements X.1
 

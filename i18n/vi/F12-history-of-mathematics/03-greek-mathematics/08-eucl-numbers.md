@@ -6,15 +6,15 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các Quyển VII tới IX của bộ Elements nói về các số nguyên. Một số là một lượng gồm các đơn vị, và một số “đo” một số khác nếu nó chia hết số đó. Quyển VII mở đầu bằng anthyphairesis (@sec:eucl-anthyphairesis). Quyển IX kết thúc bằng hai kết quả vẫn còn được dạy: có nhiều số nguyên tố hơn mọi danh sách cho trước, và một quy tắc tạo ra các số hoàn hảo.
+Các Quyển VII tới IX của bộ Elements nói về các số nguyên. Một số là một số lượng gồm các đơn vị, và một số “đo” một số khác nếu nó chia hết số đó. Quyển VII mở đầu bằng anthyphairesis (@sec:eucl-anthyphairesis). Quyển IX kết thúc bằng hai kết quả vẫn còn được dạy: có nhiều số nguyên tố hơn mọi danh sách cho trước, và một quy tắc tạo ra các số hoàn hảo.
 
-## Nhiều số nguyên tố hơn mọi lượng cho trước
+## Nhiều số nguyên tố hơn mọi số lượng cho trước
 
 Heath dịch IX.20 như sau [@heath1908, vol. II, p. 412]:
 
-> “Các số nguyên tố nhiều hơn mọi lượng số nguyên tố được ấn định.”
+> “Các số nguyên tố nhiều hơn mọi số lượng các số nguyên tố cho trước.”
 
-Euclid lấy ba số nguyên tố $A$, $B$, $C$ làm lượng được ấn định. Ông lấy số nhỏ nhất $DE$ mà chúng đo được và cộng thêm đơn vị $DF$. Số $EF$ hoặc là số nguyên tố, hoặc có một số nguyên tố $G$ đo được nó. Trong trường hợp thứ hai, $G$ không phải là $A$, $B$ hay $C$, vì nếu không thì $G$ sẽ đo được $DE$ và $EF$, và do đó đo được đơn vị. Trong cả hai trường hợp đều có một số nguyên tố không nằm trong danh sách (p. 412). Bằng lời hiện đại, không danh sách hữu hạn nào chứa mọi số nguyên tố. Đây là @thm:infinitely-many-primes trong F1, với cùng chứng minh.
+Euclid lấy ba số nguyên tố $A$, $B$, $C$ làm số lượng cho trước. Ông lấy số nhỏ nhất $DE$ mà chúng đo được và cộng thêm đơn vị $DF$. Số $EF$ hoặc là số nguyên tố, hoặc có một số nguyên tố $G$ đo được nó. Trong trường hợp thứ hai, $G$ không phải là $A$, $B$ hay $C$, vì nếu không thì $G$ sẽ đo được $DE$ và $EF$, và do đó đo được đơn vị. Trong cả hai trường hợp đều có một số nguyên tố không nằm trong danh sách (p. 412). Bằng lời hiện đại, không danh sách hữu hạn nào chứa mọi số nguyên tố. Đây là @thm:infinitely-many-primes trong F1, với cùng chứng minh.
 
 Phát biểu lại làm mất hai điều. Euclid không bao giờ nói về tập hợp mọi số nguyên tố, hay về một tập hợp vô hạn. Ông chỉ ra rằng mọi danh sách cho trước đều có thể làm dài thêm, và ông chỉ ra điều đó cho một danh sách gồm ba số, như một mẫu cho mọi danh sách. Và Euclid dùng số nhỏ nhất mà các số nguyên tố đo được, còn chứng minh hiện đại dùng tích của chúng. Cả hai đều dùng được, vì chứng minh chỉ cần một số mà mỗi số nguyên tố đã cho đều đo được.
 

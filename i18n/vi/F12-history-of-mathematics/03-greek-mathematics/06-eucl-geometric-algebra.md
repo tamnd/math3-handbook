@@ -10,7 +10,7 @@ Chương 1 đã phát biểu lại Elements II.5 thành ba phần và kể cuộ
 
 ## Phép áp diện tích
 
-Mệnh đề I.44 dựng, trên một đường thẳng cho trước và với một góc cho trước, một hình bình hành có diện tích bằng một tam giác cho trước. Trong ghi chú của mình về mệnh đề này, Heath đưa ra một đoạn văn của Proclus thuật lại lời Eudemus [@heath1908, vol. I, p. 343]. Theo Eudemus, những điều này “là cổ xưa và là những phát hiện của Nàng thơ của phái Pythagoras, ý tôi là phép áp diện tích”. Đoạn văn tiếp tục nêu tên hai biến thể, dạng vượt quá và dạng thiếu hụt. Nó nói rằng các nhà hình học về sau đã lấy ba tên gọi này cho ba [[conic-section|đường cônic]], parabol, đường hypebol và đường elip (p. 343). Nguồn này muộn. Proclus sống từ năm 410 tới năm 485 sau Công nguyên, còn Eudemus là một học trò của Aristotle, sớm hơn hơn bảy thế kỷ [@heath1908, vol. I, p. 29].
+Mệnh đề I.44 dựng, trên một đường thẳng cho trước và với một góc cho trước, một hình bình hành có diện tích bằng một tam giác cho trước. Trong ghi chú của mình về mệnh đề này, Heath đưa ra một đoạn văn của Proclus thuật lại lời Eudemus [@heath1908, vol. I, p. 343]. Theo Eudemus, những điều này “là cổ xưa và là những phát hiện của Nàng thơ của phái Pythagoras, ý tôi là phép áp diện tích”. Đoạn văn tiếp tục nêu tên hai biến thể, dạng vượt quá và dạng thiếu hụt. Nó nói rằng các nhà hình học về sau đã lấy ba tên gọi này cho ba [[conic-section|đường cônic]], parabol, đường hypebol và đường elip (p. 343). Nguồn này muộn. Proclus sống từ năm 410 tới năm 485 sau Công nguyên, còn Eudemus là một học trò của Aristotle, sớm hơn trên bảy thế kỷ [@heath1908, vol. I, p. 29].
 
 **Phép áp diện tích** là phép dựng, trên một đường thẳng cho trước, một hình chữ nhật hoặc một hình bình hành bằng một diện tích cho trước. Hình đó cũng có thể vượt quá đường thẳng, hoặc thiếu hụt so với nó, một hình có dạng cho trước. Heath đặt phương pháp này vào trong “điều mà người ta đã gọi một cách xác đáng là đại số hình học của người Hy Lạp”. Ông nói rằng việc áp một hình chữ nhật bằng một diện tích cho trước lên một đường thẳng cho trước “là cái tương đương hình học của phép chia đại số tích của hai đại lượng cho một đại lượng thứ ba” [@heath1908, vol. I, p. 347].
 
@@ -31,7 +31,7 @@ Vậy $x = a/2 \pm \sqrt{(a/2)^2 - c^2}$. Với $a = 4$ và $c^2 = 3$, các nghi
 @fig:eucl-ii5 vẽ hình của II.5 cho các độ dài này. Phép dựng cần một tam giác vuông có cạnh huyền $a/2$ và cạnh góc vuông $c$, nên nó cần $c \le a/2$. Đây là điều kiện của VI.28 cho trường hợp một hình vuông. Trong công thức hiện đại, đó là điều kiện để số dưới dấu căn không âm. Hình vẽ cho một điểm $D$ ở một phía của $C$, còn công thức cho hai nghiệm. Khi $c > a/2$, công thức cho hai nghiệm phức, còn văn bản không cho phép dựng nào cả.
 
 ::: figure fig:eucl-ii5 {fig=f12-eucl-ii5 width=0.7}
-Hình của II.5 với $AB = 4$ và $AD = 3$. $C$ là trung điểm của $AB$, và $CEFB$ là hình vuông trên $CB$ cùng với đường chéo $BE$ của nó. Hình chữ nhật $AKHD$ (viền nét đứt) có các cạnh $AD$ và $DH = DB$. Nó bằng gnomon có màu, và gnomon cùng với hình vuông nhỏ trên $LH = CD$ tạo nên hình vuông trên $CB$. Theo Heath [@heath1908, vol. I, p. 382].
+Hình của II.5 với $AB = 4$ và $AD = 3$. $C$ là trung điểm của $AB$, và $CEFB$ là hình vuông trên $CB$ cùng với đường chéo $BE$ của nó. Hình chữ nhật $AKHD$ (viền nét đứt) có các cạnh $AD$ và $DH = DB$. Nó bằng gnomon tô màu, và gnomon cùng với hình vuông nhỏ trên $LH = CD$ tạo nên hình vuông trên $CB$. Theo Heath [@heath1908, vol. I, p. 382].
 :::
 
 Các bước là các bước của [[completing-the-square|phương pháp hoàn thành bình phương]], và chúng là các bước của người chép trong @prop:meso-cut-and-paste. Sự giống nhau này đến từ một sự kế thừa hay từ một bài toán chung là một phần của cuộc tranh luận.
@@ -46,7 +46,7 @@ Trước đó, trong cùng ghi chú, Heath nói rằng Quyển II đưa ra các 
 
 ## Mỗi phía giải thích được gì
 
-Cách đọc như đại số giải thích một số sự kiện về các văn bản. Van der Waerden viết rằng ông không tìm được bài toán hình học thú vị nào dẫn tới các mệnh đề như II.1 tới II.4 (p. 153). Freudenthal gọi II.5 và VI.28 là được tạo động cơ kém nếu xét như hình học, và coi chúng là những công cụ đại số bên trong hình học Hy Lạp (p. 154). Ông cũng chỉ ra rằng VI.28 được phát biểu như một bài toán cần giải, một bài toán bậc hai cho một đại lượng chứ không cho một số (p. 155).
+Cách đọc như đại số giải thích một số sự kiện về các văn bản. Van der Waerden viết rằng ông không tìm được bài toán hình học thú vị nào dẫn tới các mệnh đề như II.1 tới II.4 (p. 153). Freudenthal cho rằng, xét như hình học, II.5 và VI.28 có động cơ kém, và coi chúng là những công cụ đại số bên trong hình học Hy Lạp (p. 154). Ông cũng chỉ ra rằng VI.28 được phát biểu như một bài toán cần giải, một bài toán bậc hai cho một đại lượng chứ không cho một số (p. 155).
 
 Cách đọc như hình học giải thích những sự kiện khác. Các văn bản nói về các đường thẳng, các hình chữ nhật và các hình vuông, và chứng minh các khẳng định của chúng bằng hình vẽ, như chính Heath nói. Chúng không viết một phương trình. Một bài toán như VI.28 đi kèm một điều kiện để có thể giải và cho một hình, không cho một danh sách nghiệm. Unguru cho rằng đọc những văn bản như thế như đại số là “không thể chấp nhận được về mặt lịch sử” (p. 153).
 
