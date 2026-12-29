@@ -1,0 +1,11 @@
+key: butzjohnstone1997
+type: report
+authors: [Carsten Butz, Peter T. Johnstone]
+title: Classifying toposes for first order theories
+series: BRICS Report Series RS-97-20
+publisher: BRICS, University of Aarhus
+year: 1997
+doi: 10.7146/brics.v4i20.18946
+url: https://doi.org/10.7146/brics.v4i20.18946
+open: true
+note: Shows which theories in full first-order logic have a classifying topos, and builds it for them. Example 6.2 on page 28 finds the Sierpiński topos as the classifying topos of the empty theory on one proposition letter.

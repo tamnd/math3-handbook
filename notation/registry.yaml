@@ -2494,6 +2494,8 @@ symbols:
     concept: graph-of-function
     volume: F1
     local:
+      - scope: F10/11-effective-topos
+        meaning: 'the element of the graph model that computes the function f'
       - scope: G14/07-riemann-roch-surfaces
         meaning: 'the graph of a morphism of curves, a curve on their product, as \Gamma_f'
       - scope: N9/05-heat-equation
@@ -5902,6 +5904,8 @@ symbols:
         meaning: 'the unit circle in \mathbb{C}, with the measure d\theta/2\pi'
       - scope: N24/11-index-theorems
         meaning: 'the unit circle of the complex plane, with the measure d\theta/2\pi'
+      - scope: F10/10-classifying-toposes
+        meaning: 'a geometric theory'
   - latex: 'V_4'
     meaning: the Klein four-group
     concept: klein-four-group
@@ -24046,3 +24050,165 @@ symbols:
     meaning: 'the span of the simple coroots in h'
     concept: realization-of-matrix
     volume: A20
+  # F10 Topos Theory, Chapter 9
+  - latex: '\mathrm{Sv}(R)'
+    meaning: 'the formula that says that R, of type P(Y \times Z), is single-valued'
+    concept: internal-continuum-hypothesis
+    volume: F10
+  - latex: '\mathrm{C}(X)'
+    meaning: 'the formula that says that X, of type PPN, is the image of a partial map from N; \mathrm{D}(X) says that X \times N maps onto PN'
+    concept: internal-continuum-hypothesis
+    volume: F10
+  - latex: '\mathsf{ICH}'
+    meaning: 'the continuum hypothesis in a topos, \forall X \colon PPN \, (\mathrm{C}(X) \vee \mathrm{D}(X))'
+    concept: internal-continuum-hypothesis
+    volume: F10
+  - latex: '\mathsf{Sh}_{\neg\neg}(P)'
+    meaning: 'the sheaves on a poset P for the dense topology'
+    concept: cohen-topos
+    volume: F10
+  - latex: '\hat{S}'
+    meaning: 'the constant sheaf L(S) = \mathbf{a} \Delta S on a poset with the dense topology; \hat{s} is its global element at s \in S'
+    concept: constant-sheaf-on-site
+    volume: F10
+  - latex: '\mathcal{E}_{\mathcal{F}}'
+    meaning: 'the filterquotient of a topos \mathcal{E} by a filter \mathcal{F} of \operatorname{Sub}(1)'
+    concept: filterquotient
+    volume: F10
+  - latex: '[U, f]'
+    meaning: 'the class of a map f \colon U \times X \to Y with U \in \mathcal{F}, a map X \to Y of \mathcal{E}_{\mathcal{F}}'
+    concept: filterquotient
+    volume: F10
+  - latex: '\sigma_{\mathsf{ICH}}'
+    meaning: 'the first-order sentence about a model of ETCS that reads \mathsf{ICH} over global elements'
+    concept: internal-continuum-hypothesis
+    volume: F10
+  # F10 Topos Theory, Chapter 10
+  - latex: '\mathsf{Mod}_{.}(.)'
+    meaning: 'the category of models of a geometric theory \mathbb{T} in a topos \mathcal{E}, as \mathsf{Mod}_{\mathbb{T}}(\mathcal{E})'
+    concept: model-in-topos
+    volume: F10
+  - latex: '\mathcal{C}_{\mathbb{T}}'
+    meaning: 'the syntactic category of a geometric theory \mathbb{T}'
+    concept: syntactic-category
+    volume: F10
+  - latex: 'J_{\mathbb{T}}'
+    meaning: 'the syntactic topology on \mathcal{C}_{\mathbb{T}}'
+    concept: syntactic-site
+    volume: F10
+  - latex: '\mathsf{Set}[.]'
+    meaning: 'the classifying topos of a geometric theory \mathbb{T}, as \mathsf{Set}[\mathbb{T}]'
+    concept: classifying-topos
+    volume: F10
+  - latex: 'G_{\mathbb{T}}'
+    meaning: 'the generic model of a geometric theory \mathbb{T}'
+    concept: generic-model-of-theory
+    volume: F10
+  - latex: '\mathbb{T}\text{-}\mathsf{mod}_{\mathrm{fp}}'
+    meaning: 'the finitely presented models of an algebraic theory \mathbb{T}'
+    volume: F10
+  - latex: '\mathbb{T}_{\mathcal{C}, J}'
+    meaning: 'the theory of continuous flat functors on a site (\mathcal{C}, J)'
+    concept: geometric-theory
+    volume: F10
+  - latex: '\mathcal{C}^{\mathrm{coh}}_{\mathbb{T}}'
+    meaning: 'the coherent syntactic category of a coherent theory \mathbb{T}'
+    concept: syntactic-category
+    volume: F10
+  - latex: 'J^{\mathrm{coh}}_{\mathbb{T}}'
+    meaning: 'the topology of the finite covering families on \mathcal{C}^{\mathrm{coh}}_{\mathbb{T}}'
+    concept: syntactic-site
+    volume: F10
+  - latex: '\mathbb{T}_\infty'
+    meaning: 'the theory of infinite decidable objects'
+    concept: schanuel-topos
+    volume: F10
+  - latex: 'M^{(c)}'
+    meaning: 'the injective tuples of a decidable object M indexed by the finite set c'
+    concept: schanuel-topos
+    volume: F10
+  # F10 Topos Theory, Chapter 11
+  - latex: '\mathbb{A}'
+    meaning: a partial combinatory algebra
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: 'e \simeq e'''
+    meaning: 'Kleene equality: one side has a value exactly when the other has, and then they are equal'
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{k}'
+    meaning: a basic combinator, with k a b = a
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{s}'
+    meaning: a basic combinator, with s a b c = a c (b c)
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{i}'
+    meaning: the basic combinator s k k, which acts as the identity
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{tt}'
+    meaning: the truth value k of an algebra
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{ff}'
+    meaning: the truth value k i of an algebra
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\lambda^*'
+    meaning: 'abstraction, as in \lambda^* x . \, e'
+    concept: combinatory-completeness
+    volume: F10
+  - latex: '\mathsf{p}'
+    meaning: pairing in a partial combinatory algebra
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{p}_0'
+    meaning: the first projection of a pair in a partial combinatory algebra
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{p}_1'
+    meaning: the second projection of a pair in a partial combinatory algebra
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\overline{n}'
+    meaning: the numeral of n
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{z}'
+    meaning: the fixed point element
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{r}'
+    meaning: the recursion element
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathcal{K}_1'
+    meaning: Kleene's first algebra
+    concept: kleene-first-algebra
+    volume: F10
+  - latex: '\operatorname{cp}(m, n)'
+    meaning: the Cantor code of a pair of numbers
+    concept: graph-model
+    volume: F10
+  - latex: '\mathsf{Asm}(\mathbb{A})'
+    meaning: the category of assemblies
+    concept: assembly-over-pca
+    volume: F10
+  - latex: '\nabla Y'
+    meaning: the assembly on Y in which each element of the algebra realizes each point
+    concept: assembly-over-pca
+    volume: F10
+  - latex: '\phi \vdash \psi'
+    meaning: 'one element realizes \phi(x) \Rightarrow \psi(x) for all x'
+    concept: tripos
+    volume: F10
+  - latex: '\mathsf{RT}(\mathbb{A})'
+    meaning: the realizability topos
+    concept: realizability-topos
+    volume: F10
+  - latex: '\mathsf{Eff}'
+    meaning: the effective topos RT(K_1)
+    concept: effective-topos
+    volume: F10

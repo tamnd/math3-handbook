@@ -1,0 +1,3 @@
+# The labels of figs/F10/f10-cotp-counting.py in Vietnamese.
+alt:
+  f10-cotp-counting: "Tám cột, mỗi cột ba ô, là tám hàm từ các vị trí 0, 1, 2 vào 0 và 1, với các giá trị được ghi trong các ô. Các cột đi thành bốn cặp. Một dấu ngoặc dưới mỗi cặp ghi điều kiện mà cả hai cột mở rộng: 0 ứng với 1 và 1 ứng với 1; 0 ứng với 1 và 1 ứng với 0; 0 ứng với 0 và 2 ứng với 1; 0 ứng với 0 và 2 ứng với 0. Trong mỗi cột, hai ô mà điều kiện cố định được vẽ đầy đủ, tối cho 1 và trắng cho 0, còn ô tự do có màu xám."

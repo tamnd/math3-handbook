@@ -1,0 +1,6 @@
+# The labels of figs/F10/f10-clto-functional.py in Vietnamese.
+'a function': 'một hàm'
+'not total': 'không toàn phần'
+'not single-valued': 'không đơn trị'
+alt:
+  f10-clto-functional: "Ba ô. Trong mỗi ô, bốn điểm x 1 đến x 4 ở bên trái và ba điểm y 1 đến y 3 ở bên phải, với các đường nối cho các cặp của quan hệ. Quan hệ thứ nhất là một hàm. Trong quan hệ thứ hai, điểm x 4 không có đường nối nào. Trong quan hệ thứ ba, điểm x 2 có đường nối đến y 1 và y 3."
