@@ -30,7 +30,7 @@ by @eq:mixv-polytope-measure. So the measure $\sum_k |e_k| \delta_{u_k}$ comes f
 
 ## A tetrahedron from its normals
 
-Let $T = \operatorname{conv}\{0, \sqrt2 e_1, \sqrt2 e_2, \sqrt2 e_3\}$ in $\mathbb{R}^3$. Three facets lie in the planes of the coordinates. They are right triangles with legs $\sqrt2$, of area $1$, and their outer normals are $-e_1$, $-e_2$ and $-e_3$. The fourth facet is an equilateral triangle with side $2$, of area $\sqrt3$, and its outer normal is $(1, 1, 1)/\sqrt3$. The facets are balanced, as @prop:mixv-closed says:
+Let $T = \operatorname{conv}\{0, \sqrt2 e_1, \sqrt2 e_2, \sqrt2 e_3\}$ in $\mathbb{R}^3$ (@fig:mnkp-normals). Three facets lie in the planes of the coordinates. They are right triangles with legs $\sqrt2$, of area $1$, and their outer normals are $-e_1$, $-e_2$ and $-e_3$. The fourth facet is an equilateral triangle with side $2$, of area $\sqrt3$, and its outer normal is $(1, 1, 1)/\sqrt3$. The facets are balanced, as @prop:mixv-closed says:
 $$ 1 \cdot (-e_1) + 1 \cdot (-e_2) + 1 \cdot (-e_3) + \sqrt3 \cdot \frac{(1, 1, 1)}{\sqrt3} = 0 . $$
 
 ::: figure fig:mnkp-normals {fig=g26-mnkp-normals width=0.6}

@@ -93,7 +93,7 @@ On the plane $x_1 = \alpha$ the conditions $\langle \varepsilon, x \rangle \le \
 $$ 2(\gamma - \alpha)^2 = 1, \qquad \gamma^2 - 3(\gamma - \alpha)^2 = 1 . $$
 So $\gamma = \sqrt{5/2} \approx 1.5811$ and $\alpha = \gamma - 1/\sqrt2 = (\sqrt5 - 1)/\sqrt2 \approx 0.8740$, and indeed $\alpha < \gamma \le 2\alpha$. The polytope has these $14$ facets and no others (@thm:pltp-facets), so $S_M = \mu$, and by @thm:mnkp-uniqueness this $M$ is the Blaschke sum. It has the $24$ vertices $(\pm\alpha, \pm 1/\sqrt2, 0)$ with the coordinates permuted. Its volume is
 $$ \operatorname{vol}(M) = \frac13 \Big( 6 \alpha \cdot 1 + 8 \cdot \frac{\gamma}{\sqrt3} \cdot \frac{\sqrt3}{2} \Big) = 2\alpha + \frac43 \gamma = \frac53 \sqrt{10} - \sqrt2 \approx 3.8562 . $$
-Then $\operatorname{vol}(M)^{2/3} \approx 2.4591$, larger than $1 + (4/3)^{2/3} \approx 2.2114$, as @thm:mnkp-kneser-suss says. The Minkowski sum $C + O$ is different: it has $26$ facets, with the $12$ more normals $(0, \pm1, \pm1)/\sqrt2$ and their permutations.
+Then $\operatorname{vol}(M)^{2/3} \approx 2.4591$, larger than $1 + (4/3)^{2/3} \approx 2.2114$, as @thm:mnkp-kneser-suss says. The Minkowski sum $C + O$ is different: it has $26$ facets, with the $12$ more normals $(0, \pm1, \pm1)/\sqrt2$ and their permutations. @fig:mnkp-blaschke shows the four bodies.
 :::
 
 ::: figure fig:mnkp-blaschke {fig=g26-mnkp-blaschke width=0.95}

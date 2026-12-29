@@ -30,7 +30,7 @@ The function $x \mapsto \frac12 \int |\langle x, v \rangle| \, dS_K(v)$ is posit
 $$ h_{\Pi O}(x) = \frac12 \sum_{\varepsilon} \frac{\sqrt3}{2} \cdot \frac{|\langle x, \varepsilon \rangle|}{\sqrt3} = \sum_{\varepsilon_1 = 1} \Big| \Big\langle x, \frac{\varepsilon}{2} \Big\rangle \Big| , $$
 and $\Pi O = \sum_{\varepsilon_1 = 1} [-\varepsilon/2, \varepsilon/2]$ is a zonotope of four segments, a rhombic dodecahedron. Each three of the four vectors $\varepsilon$ have $|\det| = 4$, so $\operatorname{vol}(\Pi O) = 4 \cdot 4 = 16$ by @thm:mixv-zonotope.
 
-*The regular tetrahedron.* Let $T$ have the vertices $w_1 = (1, 1, 1)$, $w_2 = (1, -1, -1)$, $w_3 = (-1, 1, -1)$ and $w_4 = (-1, -1, 1)$. Its edges have the length $2\sqrt2$, its facets the area $2\sqrt3$, and its volume is $\frac83$. The facet opposite $w_i$ has the outer normal $-w_i / \sqrt3$. So $h_{\Pi T}(x) = \sum_i |\langle x, w_i \rangle|$ and $\Pi T = \sum_i [-w_i, w_i] = 2 \Pi O$, with the volume $128$.
+*The regular tetrahedron.* Let $T$ have the vertices $w_1 = (1, 1, 1)$, $w_2 = (1, -1, -1)$, $w_3 = (-1, 1, -1)$ and $w_4 = (-1, -1, 1)$. Its edges have the length $2\sqrt2$, its facets the area $2\sqrt3$, and its volume is $\frac83$. The facet opposite $w_i$ has the outer normal $-w_i / \sqrt3$. So $h_{\Pi T}(x) = \sum_i |\langle x, w_i \rangle|$ and $\Pi T = \sum_i [-w_i, w_i] = 2 \Pi O$, with the volume $128$. @fig:mnkp-projection shows the three bodies in their projection bodies.
 :::
 
 ::: figure fig:mnkp-projection {fig=g26-mnkp-projection width=0.95}
