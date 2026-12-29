@@ -57,7 +57,7 @@ Cho $c$ là các hệ số của @thm:mixv-polynomial cho $K_1, \dots, K_m$.
 
 1. Với các vật thể $L_1, \dots, L_n$ và các hệ số $c_L$ của chúng,
    $$ n! \, c_L(1, 2, \dots, n) = \sum_{\varnothing \ne J \subseteq \{1, \dots, n\}} (-1)^{n - |J|} \operatorname{vol}\Big( \sum_{j \in J} L_j \Big) . $$ {#eq:mixv-alternating}
-2. Với mọi chỉ số, $c(i_1, \dots, i_n) = c_L(1, \dots, n)$ với $L_k = K_{i_k}$. Vậy $c(i_1, \dots, i_n)$ chỉ phụ thuộc vào $K_{i_1}, \dots, K_{i_n}$.
+2. Với mọi chỉ số, ta có $c(i_1, \dots, i_n) = c_L(1, \dots, n)$, trong đó $L_k = K_{i_k}$. Vậy $c(i_1, \dots, i_n)$ chỉ phụ thuộc vào $K_{i_1}, \dots, K_{i_n}$.
 3. $c(i, i, \dots, i) = \operatorname{vol}(K_i)$.
 :::
 

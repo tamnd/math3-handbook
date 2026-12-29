@@ -41,7 +41,7 @@ Zonotope $[0, v_1] + [0, v_2] + [0, v_3]$ với $v_1 = (1, 0)$, $v_2 = (0, 1)$ v
 
 ## Các ô hỗn hợp của hai đa giác
 
-Cho $P$ và $Q$ là các đa giác lồi trong mặt phẳng. Một trong hai có thể là một đoạn thẳng, và một đoạn thẳng có một cạnh, chính là đoạn thẳng đó. Một **phân hoạch hỗn hợp** của $P + Q$ là một cách phủ $P + Q$ bằng một ảnh tịnh tiến của $P$, một ảnh tịnh tiến của $Q$ và các hình bình hành $e + f$, với $e$ là một cạnh của $P$ và $f$ là một cạnh của $Q$. Hai mảnh chỉ được gặp nhau tại các điểm biên. Các hình bình hành là các ô hỗn hợp. Các biên là các tập có độ đo không, nên @eq:mixv-binomial cho
+Cho $P$ và $Q$ là các đa giác lồi trong mặt phẳng. Một trong hai có thể là một đoạn thẳng, và một đoạn thẳng có một cạnh, là chính đoạn thẳng đó. Một **phân hoạch hỗn hợp** của $P + Q$ là một cách phủ $P + Q$ bằng một ảnh tịnh tiến của $P$, một ảnh tịnh tiến của $Q$ và các hình bình hành $e + f$, với $e$ là một cạnh của $P$ và $f$ là một cạnh của $Q$. Hai mảnh chỉ được gặp nhau tại các điểm biên. Các hình bình hành là các ô hỗn hợp. Các biên là các tập có độ đo không, nên @eq:mixv-binomial cho
 $$ \operatorname{vol}(P) + 2V(P, Q) + \operatorname{vol}(Q) = \operatorname{vol}(P + Q) = \operatorname{vol}(P) + \operatorname{vol}(Q) + \sum \operatorname{vol}(e + f) , $$
 và $2V(P, Q)$ là tổng diện tích các ô hỗn hợp. Lập luận này không cần điểm trong. Khi $P$ là một đoạn thẳng, ảnh tịnh tiến của nó là một mảnh có diện tích $0$, và công thức vẫn đúng.
 

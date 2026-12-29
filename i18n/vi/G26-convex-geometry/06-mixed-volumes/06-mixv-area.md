@@ -54,7 +54,7 @@ $$ T(h_L - h_M) = n V(\bar K, L) - n V(\bar K, M) $$
 
 Cho $f \in C(S^{n-1})$, và cho $f_k \in D$ với $\lVert f - f_k \rVert_\infty \to 0$. Theo Bước 2, $|T f_k - T f_l| \le T(1) \lVert f_k - f_l \rVert_\infty$, nên $T f_k$ là một dãy Cauchy. Giới hạn $\bar T f$ của nó không phụ thuộc vào dãy, $\bar T$ tuyến tính, và $|\bar T f| \le T(1) \lVert f \rVert_\infty$. Nếu $f \ge 0$, thì $f_k + \lVert f - f_k \rVert_\infty$ nằm trong $D$ và không âm. Vậy $T f_k + T(1) \lVert f - f_k \rVert_\infty \ge 0$, và khi qua giới hạn, $\bar T f \ge 0$.
 
-*Bước 4.* Mặt cầu là một không gian mêtric compact, nên $C_c(S^{n-1}) = C(S^{n-1})$. Theo @thm:rmk-riesz, có một độ đo Radon $S$ với $\bar T f = \int f \, dS$ với mọi $f \in C(S^{n-1})$. Với $f = h_L$, đây là @eq:mixv-area-measure. Khối lượng của nó là $\bar T(1) = nV(\bar K, B)$.
+*Bước 4.* Mặt cầu là một không gian mêtric compact, nên $C_c(S^{n-1}) = C(S^{n-1})$. Theo @thm:rmk-riesz, có một độ đo Radon $S$ thỏa mãn $\bar T f = \int f \, dS$ với mọi $f \in C(S^{n-1})$. Với $f = h_L$, đây là @eq:mixv-area-measure. Khối lượng của nó là $\bar T(1) = nV(\bar K, B)$.
 
 Tính duy nhất: cho $\mu$ là một độ đo Borel hữu hạn thỏa mãn @eq:mixv-area-measure. Mỗi tập mở của $S^{n-1}$ là một hợp đếm được của các tập compact, nên $\mu$ là một độ đo Radon theo @thm:rmk-regular. Các tích phân theo $\mu$ và theo $S$ bằng nhau trên $D$. Vì $|\int f \, d\mu - \int g \, d\mu| \le \mu(S^{n-1}) \lVert f - g \rVert_\infty$, chúng bằng nhau trên $C(S^{n-1})$, và tính duy nhất trong @thm:rmk-riesz cho $\mu = S$.
 
@@ -76,11 +76,11 @@ Phần 3 chứa lại @prop:mixv-closed: với một đa diện lồi $P$ có đ
 Hình cầu cần thêm một sự kiện: một độ đo trên mặt cầu không đổi dưới các phép quay là một bội của $\sigma$. Ở đây $O(n)$ là nhóm các ánh xạ tuyến tính $g$ của $\mathbb{R}^n$ có $|gx| = |x|$ với mọi $x$. Xem như một tập ma trận, nó đóng và bị chặn, nên nó là một nhóm compact. Với $g \in O(n)$ và $E \subseteq O(n)$, ta viết $gE$ và $Eg$ cho các tập gồm các tích $gk$ và $kg$ với $k \in E$. Phép nhân với $g$ là một phép đồng phôi của $O(n)$, nên $gE$ và $Eg$ là các tập Borel khi $E$ là tập Borel. N6 phát biểu sự tồn tại của độ đo Haar mà không chứng minh, nên ta xây dựng độ đo trên $O(n)$ mà ta cần.
 
 ::: lemma lem:mixv-rotation-measure (Độ đo bất biến trên các phép quay) {lean="none: Mathlib có haarMeasure, nhưng không có cách xây dựng này"}
-Cho $n \ge 1$ và $G = O(n)$. Có đúng một độ đo xác suất Borel $\nu$ trên $G$ với $\nu(gE) = \nu(E)$ với mọi $g \in G$ và mọi tập Borel $E \subseteq G$. Độ đo này cũng thỏa mãn $\nu(Eg) = \nu(E)$.
+Cho $n \ge 1$ và $G = O(n)$. Có đúng một độ đo xác suất Borel $\nu$ trên $G$ thỏa mãn $\nu(gE) = \nu(E)$ với mọi $g \in G$ và mọi tập Borel $E \subseteq G$. Độ đo này cũng thỏa mãn $\nu(Eg) = \nu(E)$.
 :::
 
 ::: proof
-*Sự tồn tại.* Đồng nhất các ma trận thực $n \times n$ với $\mathbb{R}^{n^2}$, với chuẩn Euclid $|X|_F$, căn bậc hai của tổng bình phương các phần tử. Gọi $D$ là hình cầu đơn vị đóng của chuẩn này, và đặt $\gamma(A) = \operatorname{vol}(A \cap D) / \operatorname{vol}(D)$ với mỗi tập Borel $A \subseteq \mathbb{R}^{n^2}$. Khi đó $\gamma$ là một độ đo xác suất Borel.
+*Sự tồn tại.* Đồng nhất các ma trận thực $n \times n$ với $\mathbb{R}^{n^2}$, có chuẩn Euclid $|X|_F$, căn bậc hai của tổng bình phương các phần tử. Gọi $D$ là hình cầu đơn vị đóng của chuẩn này, và đặt $\gamma(A) = \operatorname{vol}(A \cap D) / \operatorname{vol}(D)$ với mỗi tập Borel $A \subseteq \mathbb{R}^{n^2}$. Khi đó $\gamma$ là một độ đo xác suất Borel.
 
 Cho $g \in G$. Ánh xạ $X \mapsto gX$ tác động lên từng cột, nên nó là một ánh xạ tuyến tính của $\mathbb{R}^{n^2}$ có định thức $(\det g)^n = \pm 1$. Nó bảo toàn $|X|_F$, vì $|gx| = |x|$ với mỗi cột $x$, nên nó biến $D$ lên $D$. Theo @thm:cvar-linear, $\gamma(gA) = \operatorname{vol}(g(A \cap D)) / \operatorname{vol}(D) = \gamma(A)$ với mỗi tập Borel $A$.
 
@@ -98,11 +98,11 @@ Cả hai độ đo đều là độ đo Radon theo @thm:rmk-regular, nên $\mu =
 
 *Tính bất biến phải.* Với một tập Borel $E$, gọi $E^{-1}$ là tập các nghịch đảo của các phần tử của nó, và đặt $\tilde\nu(E) = \nu(E^{-1})$. Phép lấy nghịch đảo là một phép đồng phôi của $G$, nên $\tilde\nu$ là một độ đo xác suất Borel. Nó thỏa mãn $\tilde\nu(Eg) = \nu(g^{-1} E^{-1}) = \nu(E^{-1}) = \tilde\nu(E)$. Phép so sánh với $\mu = \nu$ và $\lambda = \tilde\nu$ cho $\nu = \tilde\nu$. Vậy $\nu(Eg) = \tilde\nu(Eg) = \tilde\nu(E) = \nu(E)$.
 
-*Tính duy nhất.* Cho $\mu$ là một độ đo xác suất Borel trên $G$ với $\mu(gE) = \mu(E)$ với mọi $g$ và $E$. Phép so sánh với $\lambda = \nu$ cho $\mu = \nu$.
+*Tính duy nhất.* Cho $\mu$ là một độ đo xác suất Borel trên $G$ thỏa mãn $\mu(gE) = \mu(E)$ với mọi $g$ và $E$. Phép so sánh với $\lambda = \nu$ cho $\mu = \nu$.
 :::
 
 ::: lemma lem:mixv-invariant-measure (Các độ đo bất biến trên mặt cầu) {lean="none: Mathlib không có phát biểu này"}
-Cho $n \ge 2$, và cho $\mu$ là một độ đo Borel hữu hạn trên $S^{n-1}$ với $\mu(gA) = \mu(A)$ với mọi $g \in O(n)$ và mọi tập Borel $A$. Khi đó $\mu = \dfrac{\mu(S^{n-1})}{n \kappa_n} \, \sigma$.
+Cho $n \ge 2$, và cho $\mu$ là một độ đo Borel hữu hạn trên $S^{n-1}$ thỏa mãn $\mu(gA) = \mu(A)$ với mọi $g \in O(n)$ và mọi tập Borel $A$. Khi đó $\mu = \dfrac{\mu(S^{n-1})}{n \kappa_n} \, \sigma$.
 :::
 
 ::: proof
@@ -116,7 +116,7 @@ Theo @thm:cvar-polar, độ đo $\sigma$ thỏa mãn cùng giả thiết, và $\
 :::
 
 ::: proposition prop:mixv-ball-measure (Độ đo của hình cầu) {lean="none: Mathlib không có thể tích hỗn hợp"}
-$S_B = \sigma$. Do đó, với mọi vật thể lồi $L$,
+Ta có $S_B = \sigma$. Do đó, với mọi vật thể lồi $L$,
 $$ n V(B, \dots, B, L) = \int_{S^{n-1}} h_L \, d\sigma = \frac{n \kappa_n}{2} \, w(L) . $$ {#eq:mixv-ball-measure}
 :::
 
