@@ -10,7 +10,7 @@ Ball proved the bounds of Section 9.6 in his paper on volume ratios [@ball1991].
 
 At the end of his Section 1, Ball remarks that a reverse form of the inequality of Brascamp and Lieb gives bounds for the volume of the least ellipsoid around a body. Among symmetric bodies the cross-polytope is the extreme body, and among all bodies the simplex. Barthe proved this reverse form [@barthe1998]. His Theorem 5 contains both @thm:jhne-brascamp-lieb and the inequality of @exr:jhne-barthe-reverse, and his Proposition 9 is part 1 of @lem:jhne-determinant. He writes that his method also gives a new proof of the inequality of Brascamp and Lieb. In dimension one it uses monotone maps, as Section 9.5 does, and for subspaces it uses the maps of Brenier and McCann. His Proposition 10 settles the cases of equality: a symmetric body with the volume ratio of the cube is a parallelotope, and a body with the volume ratio of the regular simplex is a simplex.
 
-Khachiyan's paper of 1996 on the rounding of polytopes has the title *Rounding of polytopes in the real number model of computation* [@khachiyan1996]. Tao, Zhang and Lu call the method of Section 9.7, with the start $\alpha_i = 1/m$ and the same step size, Khachiyan's algorithm [@taozhanglu2017]. Section 9.7 writes out the proof in full, with its own constants.
+Khachiyan's paper of 1996 on the rounding of polytopes has the title *Rounding of polytopes in the real number model of computation* [@khachiyan1996]. Tao, Zhang and Lu describe the method of Section 9.7, with the start $\alpha_i = 1/m$ and the same step size, as the Frank-Wolfe method with Khachiyan's start [@taozhanglu2017]. Section 9.7 writes out the proof in full, with its own constants.
 
 ## Where it goes
 

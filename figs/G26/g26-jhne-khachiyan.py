@@ -124,4 +124,6 @@ def khachiyan(c):
     for p, pos in zip(P, ("above right", "above left", "center", "below right")):
         c.point(p)
         at = p + np.array([-0.5, -0.35]) if pos == "center" else p      # (5,3): inside the corner, off both sides
+        if not p.any():      # (0,0): off the side to (1,2)
+            at = p + np.array([0.18, 0.0])
         c.label(at, "(%d,%d)" % tuple(p), pos=pos)

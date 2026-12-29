@@ -16,7 +16,7 @@ Hence all points lie in the ellipsoid $E = \{ x : (x - c)^T S^{-1} (x - c) \le \
 
 The method starts with $\alpha_i = 1/m$ and repeats one step. Let $j$ be an index with $\rho_j = \rho$. If $\rho \le (1 + \varepsilon)(n + 1)$, stop and return $E$. If not, let
 $$ \varepsilon' = \frac{\rho}{n + 1} - 1 , \qquad \beta = \frac{\varepsilon'}{\rho - 1} , \qquad \alpha \leftarrow (1 - \beta) \alpha + \beta e_j . $$
-The step moves weight to a point that lies far out in the present ellipsoid. Since $\varepsilon' > 0$ and $\rho - 1 = n + (n+1)\varepsilon'$, we have $0 < \beta < 1$, and the weights stay positive. Tao, Zhang and Lu call a method with this start and this step size Khachiyan's algorithm [@taozhanglu2017], and we call it Khachiyan's method.
+The step moves weight to a point that lies far out in the present ellipsoid. Since $\varepsilon' > 0$ and $\rho - 1 = n + (n+1)\varepsilon'$, we have $0 < \beta < 1$, and the weights stay positive. Tao, Zhang and Lu describe it as the Frank-Wolfe method with Khachiyan's start, and they find this step size in Khachiyan's algorithm [@taozhanglu2017]. We call it Khachiyan's method.
 
 ::: theorem thm:jhne-khachiyan (Khachiyan's method) {lean="none: Mathlib has Matrix.det and no ellipsoids"}
 Let $0 < \varepsilon \le 1$. Khachiyan's method stops after at most $8(n+1) \log m + 64(n+1)/\varepsilon$ steps. The ellipsoid $E$ that it returns contains $p_1, \dots, p_m$, and

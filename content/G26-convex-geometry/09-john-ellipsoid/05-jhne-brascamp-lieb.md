@@ -30,7 +30,7 @@ $$ |z|^2 = \sum_i c_i t_i \langle z, u_i \rangle \le \Big( \sum_i c_i t_i^2 \Big
 
 ## The inequality
 
-For a function $f$ on $\mathbb{R}$ and a unit vector $u$, the function $x \mapsto f(\langle x, u \rangle)$ is constant on the hyperplanes orthogonal to $u$. Let $g$ be a Borel function with $f = g$ outside a null set $Z$ (@prop:mfn-borel-version). Then $x \mapsto g(\langle x, u \rangle)$ is Borel. The next lemma shows that the set of $x$ with $\langle x, u \rangle \in Z$ is null. So $x \mapsto f(\langle x, u \rangle)$ is measurable too, and the integrals below do not depend on the version.
+For a Lebesgue measurable function $f$ on $\mathbb{R}$ and a unit vector $u$, the function $x \mapsto f(\langle x, u \rangle)$ is constant on the hyperplanes orthogonal to $u$. Let $g$ be a Borel function with $f = g$ outside a null set $Z$ (@prop:mfn-borel-version). Then $x \mapsto g(\langle x, u \rangle)$ is Borel. The next lemma shows that the set of $x$ with $\langle x, u \rangle \in Z$ is null. So $x \mapsto f(\langle x, u \rangle)$ is measurable too, and the integrals below do not depend on the version.
 
 ::: lemma lem:jhne-slab (Null slabs) {lean="none: a small lemma about Lebesgue measure that only this proof uses"}
 Let $Z \subseteq \mathbb{R}$ be a null set and let $u$ be a unit vector. Then $\{ x \in \mathbb{R}^n : \langle x, u \rangle \in Z \}$ is a null set.

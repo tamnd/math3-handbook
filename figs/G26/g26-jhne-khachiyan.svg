@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.08pt" height="211.21pt" viewBox="0 0 378.08 211.21">
 <!-- figure g26-jhne-khachiyan from figs/G26/g26-jhne-khachiyan.py, function khachiyan; fig:jhne-khachiyan -->
-<metadata id="m3-figure">{"name": "g26-jhne-khachiyan", "source": "figs/G26/g26-jhne-khachiyan.py", "function": "khachiyan", "labels": ["fig:jhne-khachiyan"], "sha256": "1fd38cbb7201c5ca08e3cb6015c209c1c5353ce84bdfa42d99c717a4326d5e11", "alt": "Four points in the plane with the corners (0, 0), (4, 0), (5, 3) and (1, 2) of their convex hull. Around them lie four ellipses: the dashed ellipse after 0 steps, the ellipse after 2 steps, the ellipse after 8 steps, and the thick Löwner ellipse that passes through all four points. The ellipses are not nested: they cross each other, and on the right, near the side from (4, 0) to (5, 3), the later ellipses reach out beyond the dashed one."}</metadata>
+<metadata id="m3-figure">{"name": "g26-jhne-khachiyan", "source": "figs/G26/g26-jhne-khachiyan.py", "function": "khachiyan", "labels": ["fig:jhne-khachiyan"], "sha256": "4399b379b50d5b02a4a3c38f592394a4c285c57380ef08f7a40ba20a5193035d", "alt": "Four points in the plane with the corners (0, 0), (4, 0), (5, 3) and (1, 2) of their convex hull. Around them lie four ellipses: the dashed ellipse after 0 steps, the ellipse after 2 steps, the ellipse after 8 steps, and the thick Löwner ellipse that passes through all four points. The ellipses are not nested: they cross each other, and on the right, near the side from (4, 0) to (5, 3), the later ellipses reach out beyond the dashed one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,13 +91,13 @@
 <use xlink:href="#glyph-1-0" x="364.593" y="52.944"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="49.704" y="163.173"/>
-<use xlink:href="#glyph-1-2" x="52.884" y="163.173"/>
-<use xlink:href="#glyph-1-3" x="57.038" y="163.173"/>
+<use xlink:href="#glyph-1-1" x="58.769" y="163.173"/>
+<use xlink:href="#glyph-1-2" x="61.949" y="163.173"/>
+<use xlink:href="#glyph-1-3" x="66.103" y="163.173"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="60.486" y="163.173"/>
-<use xlink:href="#glyph-1-4" x="64.64" y="163.173"/>
+<use xlink:href="#glyph-1-2" x="69.551" y="163.173"/>
+<use xlink:href="#glyph-1-4" x="73.705" y="163.173"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="226.234" y="163.173"/>
