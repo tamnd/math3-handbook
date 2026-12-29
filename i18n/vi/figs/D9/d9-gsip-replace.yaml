@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-gsip-replace.py in Vietnamese.
+alt:
+  d9-gsip-replace: "Sáu hàng, mỗi hàng có năm ô. Hàng trên cùng gồm các ô X_1 đến X_5, và hàng dưới cùng gồm các ô Y_1 đến Y_5. Mỗi lần đi xuống một hàng, thêm một ô ở bên trái trở thành ô Y, và ô đó có khung đậm. Các hàng được đặt tên Z^(0) đến Z^(5) ở bên trái."

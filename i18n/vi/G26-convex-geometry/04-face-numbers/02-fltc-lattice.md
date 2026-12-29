@@ -12,7 +12,7 @@ Cho $T = \operatorname{conv}\{a, b, c\}$ là một tam giác. Các mặt của n
 $$ P = \operatorname{conv}\{(\pm 1, \pm 1, 0), (0, 0, 1)\} $$
 có $f = (5, 8, 5)$, nên nó có $1 + 5 + 8 + 5 + 1 = 20$ mặt. @fig:fltc-lattice vẽ các mặt này thành các hàng theo số chiều, với một đường nối từ mỗi mặt tới mỗi mặt ở hàng kế tiếp chứa nó.
 
-Một *tập sắp thứ tự* là một tập cùng với một quan hệ $\le$ có tính phản xạ, phản đối xứng và bắc cầu. Tập đó là một *dàn* nếu mỗi hai phần tử $x, y$ có một cận trên nhỏ nhất $x \vee y$, gọi là hợp, và một cận dưới lớn nhất $x \wedge y$, gọi là giao. Quan hệ bao hàm giữa các tập là một quan hệ như vậy, và định nghĩa sau dùng quan hệ này.
+Một *tập sắp thứ tự* là một tập cùng với một quan hệ $\le$ có tính phản xạ, phản đối xứng và bắc cầu. Tập đó là một *dàn* nếu mỗi hai phần tử $x, y$ có một cận trên nhỏ nhất $x \vee y$, gọi là hội, và một cận dưới lớn nhất $x \wedge y$, gọi là giao. Quan hệ bao hàm giữa các tập là một quan hệ như vậy, và định nghĩa sau dùng quan hệ này.
 
 ::: definition def:fltc-face-lattice (Dàn các mặt) {lean="none: Mathlib không có các mặt của đa diện lồi"}
 Cho $P$ là một đa diện lồi. **Dàn các mặt của đa diện** $L(P)$ là tập mọi mặt của $P$, kể cả $\varnothing$ và $P$, sắp theo quan hệ bao hàm. Với các mặt $F \subseteq G$, *đoạn* $[F, G]$ là tập các mặt $H$ có $F \subseteq H \subseteq G$. *Độ dài* của đoạn này là $\dim G - \dim F$.
@@ -39,7 +39,7 @@ Hình chóp cho thấy các đặc điểm chính. Các mặt xếp thành các 
 ::: theorem thm:fltc-lattice (Dàn các mặt) {lean="none: Mathlib không có các mặt của đa diện lồi"}
 Cho $P$ là một đa diện lồi khác rỗng có số chiều $d$.
 
-1. Tập $L(P)$ là một dàn hữu hạn. Giao của hai mặt là $F \wedge G = F \cap G$, và hợp $F \vee G$ là giao của mọi mặt chứa $F \cup G$. Hợp này là mặt nhỏ nhất chứa cả $F$ và $G$.
+1. Tập $L(P)$ là một dàn hữu hạn. Giao của hai mặt là $F \wedge G = F \cap G$, và hội $F \vee G$ là giao của mọi mặt chứa $F \cup G$. Hội này là mặt nhỏ nhất chứa cả $F$ và $G$.
 2. Nếu $F \subsetneq G$ là các mặt, thì $\dim F < \dim G$. Nếu $F \subseteq G$ và $\dim G - \dim F \ge 2$, thì có một mặt $H$ với $F \subsetneq H \subsetneq G$.
 3. Do đó, mỗi xích các mặt $\varnothing = F_{-1} \subsetneq F_0 \subsetneq \dots \subsetneq F_d = P$ mà không mặt nào có thể làm dài thêm đều có $\dim F_i = i$ với mọi $i$.
 4. Mỗi đoạn $[F, G]$ có độ dài $2$ có đúng bốn phần tử: $F$, $G$ và hai mặt có số chiều $\dim F + 1$.
@@ -70,7 +70,7 @@ Ta dùng phép lấy cực hai lần. Nếu $F = G$, lấy $Q = \varnothing$, c�
 
 Một song ánh afin từ $\operatorname{aff} G$ lên $\mathbb{R}^e$ bảo toàn các mặt, các quan hệ bao hàm và số chiều, như trong @sec:pltp-faces. Vậy theo @prop:cvxh-relative-interior và một phép tịnh tiến, ta có thể giả thiết $G \subseteq \mathbb{R}^e$ và $0 \in \operatorname{int} G$. Theo @lem:fltc-faces-of-face, đoạn $[F, G]$ trong $L(P)$ là đoạn $[F, G]$ trong $L(G)$. Theo @prop:pltp-polar-faces, ánh xạ $H \mapsto \widehat{H}$ biến đoạn này lên đoạn $[\widehat{G}, \widehat{F}] = [\varnothing, \widehat{F}]$ trong $L(G^\circ)$, và nó đảo ngược quan hệ bao hàm. Ở đây $\widehat{F}$ là một mặt của $G^\circ$ với $\dim \widehat{F} = e - 1 - \dim F = \dim G - \dim F - 1 =: r$, và $r \ge 0$. Theo @lem:fltc-faces-of-face, $[\varnothing, \widehat{F}] = L(\widehat{F})$.
 
-Vậy $[F, G]$ là $L(\widehat{F})$ lật ngược. Nếu $r = 0$, thì $\widehat{F}$ là một điểm, $L(\widehat{F})$ là một xích hai phần tử, và xích này trùng với xích đảo ngược của nó, nên $Q = \widehat{F}$ thỏa mãn. Nếu $r \ge 1$, ta chuyển $\widehat{F}$ vào $\mathbb{R}^r$ sao cho $0$ nằm trong phần trong của nó, như trên. Theo @prop:pltp-polar-faces, $L(\widehat{F})$ lật ngược là $L(\widehat{F}^{\,\circ})$. Vậy $Q = \widehat{F}^{\,\circ}$ có số chiều $r$, và hợp của hai song ánh đảo ngược bảo toàn quan hệ bao hàm.
+Vậy $[F, G]$ là $L(\widehat{F})$ lật ngược. Nếu $r = 0$, thì $\widehat{F}$ là một điểm, $L(\widehat{F})$ là một xích hai phần tử, và xích này trùng với xích đảo ngược của nó, nên $Q = \widehat{F}$ thỏa mãn. Nếu $r \ge 1$, ta chuyển $\widehat{F}$ vào $\mathbb{R}^r$ sao cho $0$ nằm trong phần trong của nó, như trên. Theo @prop:pltp-polar-faces, $L(\widehat{F})$ lật ngược là $L(\widehat{F}^{\,\circ})$. Vậy $Q = \widehat{F}^{\,\circ}$ có số chiều $r$, và ánh xạ hợp thành của hai song ánh đảo ngược bảo toàn quan hệ bao hàm.
 :::
 
 Với một đỉnh $v$ của $P$, đa diện lồi $Q$ của @prop:fltc-intervals cho đoạn $[\{v\}, P]$ là một *hình đỉnh* (vertex figure) của $P$ tại $v$. Nó có số chiều $d - 1$. Các đỉnh của nó ứng với các cạnh của $P$ tại $v$, và các mặt tối đa của nó ứng với các mặt tối đa của $P$ chứa $v$. Với hình lập phương, một hình đỉnh là một tam giác, và với đỉnh chóp của hình chóp đáy vuông, hình đỉnh là một hình vuông. Vì $L(Q)$ là phân bậc, @thm:fltc-lattice cũng áp dụng được cho mỗi đoạn.

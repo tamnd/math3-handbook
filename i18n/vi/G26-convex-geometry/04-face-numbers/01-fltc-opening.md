@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Năm khối và ba con số
 
-Hãy đếm các đỉnh, các cạnh và các mặt phẳng bao quanh một khối. Gọi ba số này là $V$, $E$ và $F$. Với năm khối đều của không gian, các số đếm nằm trong bảng sau.
+Hãy đếm các đỉnh, các cạnh và các mặt bên phẳng của một khối. Gọi ba số này là $V$, $E$ và $F$. Với năm khối đều của không gian, các số đếm nằm trong bảng sau.
 
 | Khối | $V$ | $E$ | $F$ | $V - E + F$ |
 | --- | --- | --- | --- | --- |

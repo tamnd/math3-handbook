@@ -1,0 +1,4 @@
+# The labels of figs/D9/d9-kkln-bits.py in Vietnamese.
+'$\text{rank}$': '$\text{thứ hạng}$'
+alt:
+  d9-kkln-bits: "Mười bảy chấm trên các thứ hạng từ 1 đến 17, với một trục đứng lôgarit từ 10 mũ trừ 10 đến 1. Hai chấm nằm ở mức một nửa và mười lăm chấm nằm ở mức khoảng 0.073. Một đường ngang nét đứt gần 3 nhân 10 mũ trừ 9 đánh dấu ngưỡng cắt tau của chứng minh, nằm rất xa bên dưới mọi chấm."

@@ -8117,3 +8117,114 @@
   home: C17/05-monotone-operators/09-mxmn-flow
   prerequisites: [subdifferential, proper-convex-function, absolutely-continuous-function, maximally-monotone-operator]
   mathlib: none
+# C17 Convex Analysis, Chapter 6 Nonsmooth and variational analysis
+- id: clarke-directional-derivative
+  term:
+    en: generalized directional derivative
+    vi: đạo hàm theo hướng suy rộng
+  forms:
+    en: [Clarke directional derivative, Clarke generalized directional derivative]
+    vi: [đạo hàm theo hướng Clarke]
+  home: C17/06-variational-analysis/02-vrnl-clarke
+  prerequisites: [locally-lipschitz, directional-derivative]
+  mathlib: none
+- id: clarke-subdifferential
+  term:
+    en: Clarke subdifferential
+    vi: dưới vi phân Clarke
+  forms:
+    en: [generalized gradient, Clarke generalized gradient, Clarke subgradient]
+    vi: [gradient suy rộng, dưới gradient Clarke]
+  home: C17/06-variational-analysis/02-vrnl-clarke
+  prerequisites: [clarke-directional-derivative, hahn-banach-theorem, subdifferential]
+  mathlib: none
+- id: frechet-normal-cone
+  term:
+    en: Fréchet normal cone
+    vi: nón pháp tuyến Fréchet
+  forms:
+    en: [regular normal cone, Fréchet normal]
+    vi: [pháp tuyến Fréchet]
+  home: C17/06-variational-analysis/03-vrnl-normals
+  prerequisites: [normal-cone, closed-set]
+  mathlib: none
+- id: frechet-subdifferential
+  term:
+    en: Fréchet subdifferential
+    vi: dưới vi phân Fréchet
+  forms:
+    en: [Fréchet subgradient, regular subdifferential]
+    vi: [dưới gradient Fréchet]
+  home: C17/06-variational-analysis/03-vrnl-normals
+  prerequisites: [frechet-normal-cone, epigraph]
+  mathlib: none
+- id: limiting-normal-cone
+  term:
+    en: limiting normal cone
+    vi: nón pháp tuyến giới hạn
+  forms:
+    en: [Mordukhovich normal cone, limiting normal]
+    vi: [nón pháp tuyến Mordukhovich, pháp tuyến giới hạn]
+  home: C17/06-variational-analysis/03-vrnl-normals
+  prerequisites: [frechet-normal-cone]
+  mathlib: none
+- id: limiting-subdifferential
+  term:
+    en: limiting subdifferential
+    vi: dưới vi phân giới hạn
+  forms:
+    en: [Mordukhovich subdifferential, limiting subgradient]
+    vi: [dưới vi phân Mordukhovich, dưới gradient giới hạn]
+  home: C17/06-variational-analysis/03-vrnl-normals
+  prerequisites: [limiting-normal-cone, epigraph, lower-semicontinuous-function]
+  mathlib: none
+- id: extremal-principle-variational
+  term:
+    en: extremal principle for closed sets
+    vi: nguyên lý cực trị cho các tập đóng
+  forms:
+    en: [extremal principle of Mordukhovich, locally extremal point]
+    vi: [nguyên lý cực trị Mordukhovich, điểm cực trị địa phương]
+  home: C17/06-variational-analysis/04-vrnl-extremal
+  prerequisites: [limiting-normal-cone, separating-hyperplane]
+  mathlib: none
+- id: metric-regularity
+  term:
+    en: metric regularity
+    vi: tính chính quy mêtric
+  forms:
+    en: [metrically regular, modulus of metric regularity]
+    vi: [chính quy mêtric, môđun chính quy mêtric]
+  home: C17/06-variational-analysis/05-vrnl-regularity
+  prerequisites: [metric-space, banach-open-mapping-theorem]
+  mathlib: none
+- id: lyusternik-graves-theorem
+  term:
+    en: Lyusternik-Graves theorem
+    vi: định lý Lyusternik-Graves
+  forms:
+    en: [theorem of Lyusternik and Graves, Lyusternik's tangent space theorem]
+    vi: [định lý Lyusternik và Graves, định lý không gian tiếp xúc của Lyusternik]
+  home: C17/06-variational-analysis/05-vrnl-regularity
+  prerequisites: [metric-regularity, strict-derivative, banach-open-mapping-theorem]
+  mathlib: none
+- id: coderivative
+  term:
+    en: coderivative
+    vi: đối đạo hàm
+  forms:
+    en: [Mordukhovich coderivative, Mordukhovich criterion]
+    vi: [đối đạo hàm Mordukhovich, tiêu chuẩn Mordukhovich]
+  home: C17/06-variational-analysis/06-vrnl-coderivative
+  prerequisites: [limiting-normal-cone, metric-regularity]
+  mathlib: none
+- id: epi-convergence
+  term:
+    en: epi-convergence
+    vi: hội tụ epi
+  forms:
+    en: [epi-limit, epi-converge, epi-converges, Wijsman's theorem]
+    vi: [giới hạn epi, định lý Wijsman]
+  home: C17/06-variational-analysis/07-vrnl-epi
+  prerequisites: [epigraph, lower-semicontinuous-function, moreau-envelope]
+  mathlib: none

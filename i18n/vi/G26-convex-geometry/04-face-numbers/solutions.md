@@ -109,7 +109,7 @@ Vậy $C(6, 3)$ có $8$ mặt tối đa nêu trên, phù hợp với $f(C(6, 3))
 :::
 
 ::: solution exr:fltc-compute-gale
-Một chương trình duyệt qua $\binom{n}{d}$ tập $S$. Với mỗi cặp $i < j$ các số nằm ngoài $S$, chương trình đếm các phần tử của $S$ nằm giữa chúng, và giữ lại $S$ nếu mọi số đếm đều chẵn. Hàm `Gale` dưới đây đi qua $1, \dots, n$ một lần, và đếm các phần tử của $S$ kể từ số cuối cùng nằm ngoài $S$. Chỉ cần kiểm tra các cặp số liền nhau nằm ngoài $S$, vì mỗi số đếm giữa hai số ngoài $S$ là tổng của các số đếm như vậy.
+Một chương trình duyệt qua $\binom{n}{d}$ tập $S$. Với mỗi cặp $i < j$ các số nằm ngoài $S$, chương trình đếm các phần tử của $S$ nằm giữa chúng, và giữ lại $S$ nếu mọi số đếm đều chẵn. Hàm `Gale` dưới đây đi qua $1, \dots, n$ một lần, và đếm các phần tử của $S$ kể từ số cuối cùng nằm ngoài $S$. Chỉ cần kiểm tra mỗi cặp gồm hai số ngoài $S$ đứng kế tiếp nhau, tức là giữa chúng không có số nào khác nằm ngoài $S$, vì mỗi số đếm giữa hai số ngoài $S$ là tổng của các số đếm như vậy.
 
 ```go file=examples/G26/faces/faces.go region=gale
 // Gale reports whether the set S of numbers in 1, ..., n satisfies Gale's
@@ -147,7 +147,7 @@ func GaleFacets(n, d int) []Set {
 }
 ```
 
-Theo công thức trong @thm:fltc-upper-bound với $j = d$, tổng các thành phần của $H$ là $f_{d-1}(C(n, d))$. Phép thử `TestGaleCounts` trong `examples/G26/faces` dùng `UpperBoundF` cho công thức đó và so sánh hai số với $2 \le d \le 8$ và $d + 1 \le n \le 14$. Hai số bằng nhau trong cả $63$ trường hợp. Chẳng hạn, $C(12, 6)$ có $112$ mặt tối đa và $C(11, 5)$ có $56$ mặt tối đa. Cả hai số đếm này cũng khớp với các công thức tường minh của @exr:fltc-facet-count.
+Theo công thức trong @thm:fltc-upper-bound với $j = d$, tổng các thành phần của $H$ là $f_{d-1}(C(n, d))$. Kiểm thử `TestGaleCounts` trong `examples/G26/faces` dùng `UpperBoundF` cho công thức đó và so sánh hai số với $2 \le d \le 8$ và $d + 1 \le n \le 14$. Hai số bằng nhau trong cả $63$ trường hợp. Chẳng hạn, $C(12, 6)$ có $112$ mặt tối đa và $C(11, 5)$ có $56$ mặt tối đa. Cả hai số đếm này cũng khớp với các công thức tường minh của @exr:fltc-facet-count.
 :::
 
 ::: solution exr:fltc-small-facet
@@ -199,7 +199,7 @@ Mỗi mặt tối đa là một đơn hình có số chiều $3$ với $4$ mặt
 ::: solution exr:fltc-permutahedron-h
 Theo @prop:pltp-permutahedron, phần 2, một đỉnh $x$ là phân hoạch có thứ tự thành các tập một phần tử $\{p_1\}, \dots, \{p_n\}$, trong đó $p_k$ là vị trí của giá trị $k$ trong $x$. Mặt của $(B_1, \dots, B_r)$ chứa $x$ khi và chỉ khi $B_k = \{ p_j : s_{k-1} < j \le s_k \}$ với mọi $k$. Các mặt tối đa tại $x$ là $(\{p_1, \dots, p_s\}, \{p_{s+1}, \dots, p_n\})$ với $s = 1, \dots, n - 1$. Vậy $x$ nằm trong đúng $n - 1 = \dim \Pi_n$ mặt tối đa, và $\Pi_n$ là đa diện đơn. Các cạnh tại $x$ có một khối $\{p_k, p_{k+1}\}$, nên cạnh tại $x$ ứng với $k$ đi tới đỉnh $x'$ có được từ $x$ bằng cách đổi chỗ hai giá trị $k$ và $k + 1$.
 
-Như trong Mục 4.3, ánh xạ $\operatorname{aff} \Pi_n$ lên $\mathbb{R}^{n-1}$ bằng một song ánh afin $\varphi$. Song ánh này giữ nguyên các mặt, và $\ell \circ \varphi^{-1}$ là một hàm tuyến tính cộng với một hằng số, có cùng các hiệu dọc theo các cạnh. Lấy $\ell(x) = \sum_i i x_i$. Khi đó $\ell(x') - \ell(x) = p_k (k + 1) + p_{k+1} k - p_k k - p_{k+1} (k + 1) = p_k - p_{k+1}$. Hiệu này khác $0$, nên $\ell$ là hàm tổng quát, và cạnh đó đi xuống khi và chỉ khi $p_k < p_{k+1}$. Vậy $\delta(x)$ là số vị trí tăng của từ $p_1 \dots p_n$. Khi $x$ chạy qua mọi hoán vị, từ này cũng chạy qua mọi hoán vị, và việc đảo ngược từ biến các vị trí tăng thành các vị trí giảm. Do đó $h_i$ là số các hoán vị có $i$ vị trí giảm.
+Như trong Mục 4.3, hãy chuyển $\operatorname{aff} \Pi_n$ lên $\mathbb{R}^{n-1}$ bằng một song ánh afin $\varphi$. Song ánh này giữ nguyên các mặt, và $\ell \circ \varphi^{-1}$ là một hàm tuyến tính cộng với một hằng số, có các hiệu dọc theo các cạnh giống như của $\ell$. Lấy $\ell(x) = \sum_i i x_i$. Khi đó $\ell(x') - \ell(x) = p_k (k + 1) + p_{k+1} k - p_k k - p_{k+1} (k + 1) = p_k - p_{k+1}$. Hiệu này khác $0$, nên $\ell$ là hàm tổng quát, và cạnh đó đi xuống khi và chỉ khi $p_k < p_{k+1}$. Vậy $\delta(x)$ là số vị trí tăng của từ $p_1 \dots p_n$. Khi $x$ chạy qua mọi hoán vị, từ này cũng chạy qua mọi hoán vị, và việc đảo ngược từ biến các vị trí tăng thành các vị trí giảm. Do đó $h_i$ là số các hoán vị có $i$ vị trí giảm.
 
 Với $n = 4$, chỉ có $1234$ không có vị trí giảm nào, và chỉ có $4321$ có $3$ vị trí giảm. Theo @thm:fltc-dehn-sommerville, $h_1 = h_2$, và tổng bằng $24$, nên $h = (1, 11, 11, 1)$. Chương trình của chúng tôi tìm được $h(\Pi_5) = (1, 26, 66, 26, 1)$ bằng cách đếm, và kiểm tra rằng khi đó @thm:fltc-h-vector cho f-vectơ của các phân hoạch có thứ tự.
 :::
@@ -258,5 +258,5 @@ Lời giải này chỉ là một phác thảo. Nó lấy bất đẳng thức $
 
 Với $1 \le i \le \lfloor d/2 \rfloor$, các số hạng của tổng triệt tiêu lẫn nhau:
 $$ h_i = h_0 + \sum_{j=1}^{i} g_j \ge 1 + \sum_{j=1}^{i} \Bigl( \binom{d}{j} - \binom{d}{j - 1} \Bigr) = \binom{d}{i}. $$
-Với $i > d/2$, @thm:fltc-dehn-sommerville áp dụng cho đa diện cực cho $h_i = h_{d - i} \ge \binom{d}{d - i} = \binom{d}{i}$. Theo @thm:binomial-theorem, số các mặt tối đa là $h_0 + \dots + h_d \ge \sum_i \binom{d}{i} = 2^d$. Đa diện chữ thập $\operatorname{conv}\{ \pm e_1, \dots, \pm e_d \}$ đối xứng tâm, là đa diện đơn hình và có $2^d$ mặt tối đa (@exr:pltp-cross-facets), nên cận này không thể làm tốt hơn. Chương trình của chúng tôi tìm được $h = \binom{d}{i}$ cho đa diện chữ thập trong số chiều $3$ và $4$.
+Với $i > d/2$, @thm:fltc-dehn-sommerville áp dụng cho đa diện cực cho $h_i = h_{d - i} \ge \binom{d}{d - i} = \binom{d}{i}$. Theo @thm:binomial-theorem, số các mặt tối đa là $h_0 + \dots + h_d \ge \sum_i \binom{d}{i} = 2^d$. Đa diện chữ thập $\operatorname{conv}\{ \pm e_1, \dots, \pm e_d \}$ đối xứng tâm, là đa diện đơn hình và có $2^d$ mặt tối đa (@exr:pltp-cross-facets), nên cận này là tốt nhất có thể. Chương trình của chúng tôi tìm được $h = \binom{d}{i}$ cho đa diện chữ thập trong số chiều $3$ và $4$.
 :::

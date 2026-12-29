@@ -1,0 +1,5 @@
+# The labels of figs/C17/c17-vrnl-saddle.py in Vietnamese.
+'(a)~level lines and gradients of $f$': '(a)~các đường mức và gradient của $f$'
+'(b)~slopes at $0$': '(b)~các độ dốc tại $0$'
+alt:
+  c17-vrnl-saddle: "Hai khung. Trái: một hình vuông với hai trục cắt nhau và hai đường chéo. Tam giác trên và tam giác dưới được tô màu. Các đường mức hình chữ V mở về bốn phía. Trong mỗi góc phần tư, một mũi tên cắt đường chéo, đi ra xa trục đứng và về phía trục ngang. Phải: một mặt phẳng các độ dốc với một hình vuông tô màu quanh gốc tọa độ, có cạnh trên và cạnh dưới vẽ nét dày; gốc tọa độ nằm trong hình vuông và không nằm trên hai cạnh đó."

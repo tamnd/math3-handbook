@@ -1,0 +1,12 @@
+# The labels of figs/F10/f10-etop-opening.py in Vietnamese.
+'finite limits': 'giới hạn hữu hạn'
+'power objects': 'vật tập lũy thừa'
+'classifier': 'bộ phân loại'
+'exponentials': 'vật lũy thừa'
+'colimits': 'đối giới hạn'
+'numbers': 'các số'
+'slices': 'phạm trù lát cắt'
+'images': 'các ảnh'
+'Heyting algebra': 'đại số Heyting'
+alt:
+  f10-etop-opening: "Chín hộp có góc tròn nối với nhau bằng các mũi tên. Ở trên cùng có hai hộp tô bóng: giới hạn hữu hạn và vật tập lũy thừa. Bên dưới là một hàng ba hộp: bộ phân loại, vật lũy thừa và đối giới hạn. Dưới nữa là các số, phạm trù lát cắt và các ảnh, và dưới các ảnh là đại số Heyting. Các mũi tên đi xuống, mỗi mũi tên mang một số mục từ 5.2 đến 5.8: cả hai tiên đề chỉ đến bộ phân loại và đến vật lũy thừa, vật tập lũy thừa chỉ đến đối giới hạn, vật lũy thừa chỉ đến các số và đến phạm trù lát cắt, đối giới hạn chỉ đến các ảnh, và các ảnh chỉ đến đại số Heyting."

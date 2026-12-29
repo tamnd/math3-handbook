@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Các cạnh đi xuống
 
-Cho $P$ là hình lăng trụ trên ngũ giác của @fig:fltc-line, với đáy dưới ở độ cao $x_3 = 0$ và đáy trên ở độ cao $x_3 = 1$. Đó là một đa diện đơn với $f = (10, 15, 7)$. Lấy hàm tuyến tính $\ell(x) = x_1 + 2 x_2 + 50 x_3$, và tại mỗi đỉnh hãy đếm các cạnh mà dọc theo chúng $\ell$ đi xuống. @fig:fltc-sweep cho thấy các số đếm này. Các số $0, 1, 2, 3$ xuất hiện lần lượt $1, 4, 4, 1$ lần. Hình lập phương với $\ell(x) = x_1 + 2x_2 + 5x_3$ cho các số đếm $1, 3, 3, 1$. Chương trình của chúng tôi tìm được cùng các số đếm đó với các hàm tuyến tính khác, và trong mỗi trường hợp, danh sách đọc từ hai đầu đều như nhau. Mục này giải thích cả hai sự kiện đó.
+Cho $P$ là hình lăng trụ trên ngũ giác của @fig:fltc-line, với đáy dưới ở độ cao $x_3 = 0$ và đáy trên ở độ cao $x_3 = 1$. Đó là một đa diện đơn với $f = (10, 15, 7)$. Lấy hàm tuyến tính $\ell(x) = x_1 + 2 x_2 + 50 x_3$, và tại mỗi đỉnh hãy đếm các cạnh mà dọc theo chúng $\ell$ đi xuống. @fig:fltc-sweep cho thấy các số đếm này. Các số $0, 1, 2, 3$ xuất hiện lần lượt $1, 4, 4, 1$ lần. Hình lập phương với $\ell(x) = x_1 + 2x_2 + 5x_3$ cho các số đếm $1, 3, 3, 1$. Chương trình của chúng tôi tìm được đúng các số đếm đó với các hàm tuyến tính khác, và trong mỗi trường hợp, danh sách đọc từ hai đầu đều như nhau. Mục này giải thích cả hai sự kiện đó.
 
 ::: figure fig:fltc-sweep {fig=g26-fltc-sweep width=0.75}
 Hình lăng trụ trên một ngũ giác, vẽ sao cho hàm $\ell(x) = x_1 + 2 x_2 + 50 x_3$ tăng theo chiều đi lên. Số tại mỗi đỉnh là số các cạnh đi xuống tại đỉnh đó. Các số $0$, $1$, $2$ và $3$ xuất hiện lần lượt $1$, $4$, $4$ và $1$ lần, nên $h = (1, 4, 4, 1)$.

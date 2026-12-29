@@ -1,0 +1,20 @@
+# The labels of figs/F11/f11-front-chapter-graph.py in Vietnamese.
+'1 Type theory': '1 Lý thuyết kiểu'
+'2 Paths': '2 Đường'
+'3 Equivalences': '3 Tương đương'
+'4 Univalence': '4 Tính đơn trị'
+'5 n-types': '5 n-kiểu'
+'6 Pushouts': '6 Đối tích thớ'
+'7 Truncations': '7 Phép chặt cụt'
+'8 The circle': '8 Đường tròn'
+'9 Hopf fibration': '9 Phân thớ Hopf'
+'10 Freudenthal': '10 Freudenthal'
+'11 Structures': '11 Cấu trúc'
+'12 Lean': '12 Lean'
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'Part V': 'Phần V'
+alt:
+  f11-front-chapter-graph: "Mười hai khung, mỗi khung cho một chương của cuốn sách, với số chương, một tên ngắn và phần của chương. Các khung của cùng một phần có chung một màu. Chúng đứng thành ba hàng và năm cột. Hàng trên có 2, 3 và 4 tính từ bên trái. Hàng giữa có 1, 5, 12, 6 và 10. Hàng dưới có 11, 7, 8 và 9, bắt đầu từ cột thứ hai. Khung của Chương 10, chương có cột mốc, có viền dày. Một mũi tên đi lên từ 1 tới 2, và các mũi tên đi sang bên phải từ 2 tới 3 và từ 3 tới 4. Từ 4 có hai mũi tên đi chéo xuống, tới 5 và tới 6. Các mũi tên đi từ 5 và từ 6 tới 12, khung đứng giữa chúng, và từ 5 và từ 6 đi chéo xuống tới 7. Từ 7 một mũi tên đi sang bên trái tới 11 và một mũi tên đi sang bên phải tới 8. Sau đó các mũi tên đi sang bên phải từ 8 tới 9, và đi lên từ 9 tới 10."

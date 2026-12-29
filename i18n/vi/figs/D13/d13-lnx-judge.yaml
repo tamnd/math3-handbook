@@ -1,0 +1,5 @@
+# The labels of figs/D13/d13-lnx-judge.py in Vietnamese.
+'c before a': 'c trước a'
+'a before c': 'a trước c'
+alt:
+  d13-lnx-judge: "Bên trái: tập sắp thứ tự 2 + 1, một chấm a với một đoạn thẳng đi lên tới một chấm b, và một chấm c đứng riêng. Bên phải: ba cột, mỗi cột có ba chấm, là các mở rộng tuyến tính đọc từ dưới lên trên: c, a, b; rồi a, c, b; rồi a, b, c. Cột thứ nhất có một màu và có nhãn c trước a. Hai cột kia có màu thứ hai, với một dấu ngoặc nhọn và nhãn a trước c."

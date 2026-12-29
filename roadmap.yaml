@@ -625,7 +625,7 @@ volumes:
     budget: 400
     prerequisites: [A4, F2, G1]
     msc: ["06B", "06D", "06E", "06F", "08A", "08B"]
-    status: planned
+    status: writing
   - code: A15
     title: Finite Group Theory
     slug: finite-group-theory

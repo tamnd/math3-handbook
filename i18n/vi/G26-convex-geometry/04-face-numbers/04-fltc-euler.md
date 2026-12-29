@@ -77,7 +77,7 @@ Với một đa giác, đồ thị các mặt tối đa là chu trình các cạ
 
 ## Không có hệ thức tuyến tính nào khác
 
-Hệ thức Euler là một phương trình tuyến tính cho f-vectơ. Bây giờ ta chứng minh rằng các f-vectơ của các đa diện lồi có số chiều $d$ không thỏa mãn phương trình afin nào khác. Với $d = 3$, tứ diện, hình chóp đáy vuông và hình lăng trụ tam giác có các f-vectơ $(4, 6, 4)$, $(5, 8, 5)$ và $(6, 9, 5)$. Các hiệu $(1, 2, 1)$ và $(2, 3, 1)$ độc lập tuyến tính, nên ba điểm này sinh ra một mặt phẳng trong $\mathbb{R}^3$, và mặt phẳng đó là $V - E + F = 2$. Trong trường hợp tổng quát, ta so sánh một hình chóp và một hình lăng trụ trên cùng một đáy.
+Hệ thức Euler là một phương trình tuyến tính cho f-vectơ. Bây giờ ta chứng minh rằng các f-vectơ của các đa diện lồi có số chiều $d$ không thỏa mãn phương trình afin nào khác. Với $d = 3$, tứ diện, hình chóp đáy vuông và hình lăng trụ tam giác có các f-vectơ $(4, 6, 4)$, $(5, 8, 5)$ và $(6, 9, 5)$. Các hiệu $(1, 2, 1)$ và $(2, 3, 1)$ độc lập tuyến tính, nên ba điểm này sinh ra một mặt phẳng trong $\mathbb{R}^3$, và mặt phẳng đó là $V - E + F = 2$. Trong trường hợp tổng quát, ta so sánh một hình chóp và một hình lăng trụ có chung một đáy.
 
 Với một đa diện lồi $Q \subseteq \mathbb{R}^{e}$ có số chiều $e \ge 0$, *hình chóp* trên $Q$ là $\operatorname{pyr} Q = \operatorname{conv}(Q \times \{0\} \cup \{(0, 1)\}) \subseteq \mathbb{R}^{e+1}$, và *hình lăng trụ* trên $Q$ là $Q \times [0, 1]$. Cả hai đều có số chiều $e + 1$.
 

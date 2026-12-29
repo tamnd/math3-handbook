@@ -65,7 +65,7 @@ Hình chóp đáy vuông là trường hợp $V = F = 5$, với $m = 4$ và khô
 
 Một đa diện lồi có số chiều $3$ có *kiểu đều* $(p, q)$ nếu mỗi mặt tối đa có $p$ cạnh và mỗi đỉnh nằm trên $q$ cạnh. Khi đó $pF = 2E = qV$, và hệ thức Euler cho $2E/q - E + 2E/p = 2$, tức là
 $$ \frac{1}{p} + \frac{1}{q} = \frac{1}{2} + \frac{1}{E} > \frac{1}{2}. $$
-Ở đây $p, q \ge 3$. Nếu $p, q \ge 4$, thì vế trái không lớn hơn $1/2$, nên một trong hai số bằng $3$ và số kia không lớn hơn $5$. Các nghiệm là $(3, 3)$, $(3, 4)$, $(4, 3)$, $(3, 5)$ và $(5, 3)$, với $E = 6, 12, 12, 30, 30$. Đây là các kiểu của tứ diện, khối bát diện, hình lập phương, khối hai mươi mặt và khối mười hai mặt trong Mục 4.1. Vậy có tối đa năm kiểu đều.
+Ở đây $p, q \ge 3$. Nếu $p, q \ge 4$, thì vế trái không lớn hơn $1/2$, nên một trong hai số bằng $3$ và số kia không lớn hơn $5$. Các nghiệm là $(3, 3)$, $(3, 4)$, $(4, 3)$, $(3, 5)$ và $(5, 3)$, với $E = 6, 12, 12, 30, 30$. Đây là các kiểu của tứ diện, khối bát diện, hình lập phương, khối hai mươi mặt và khối mười hai mặt trong Mục 4.1. Vậy có nhiều nhất năm kiểu đều.
 
 ## Định lý Steinitz
 
@@ -75,7 +75,7 @@ Các đỉnh và các cạnh của một đa diện lồi $P$ tạo thành một
 Một đồ thị là đồ thị của một đa diện lồi có số chiều $3$ khi và chỉ khi nó phẳng và $3$-liên thông.
 :::
 
-Ta không chứng minh định lý này ở đây. Đó là Định lý 15.1.3 trong [@henkrichtergebertziegler2017], sách này dẫn định lý 43 (Satz 43) ở trang 77 trong bài báo năm 1922 của Steinitz, và là Định lý 19.1.2 trong [@kalai2017]. Mục 4.9 chứng minh một phần: đồ thị của mỗi đa diện lồi có số chiều $d$ vẫn liên thông sau khi bỏ đi $d - 1$ đỉnh bất kỳ.
+Ta không chứng minh định lý này ở đây. Đó là Định lý 15.1.3 trong [@henkrichtergebertziegler2017], sách này dẫn Định lý 43 (Satz 43) ở trang 77 trong bài báo năm 1922 của Steinitz, và là Định lý 19.1.2 trong [@kalai2017]. Mục 4.9 chứng minh một phần: đồ thị của mỗi đa diện lồi có số chiều $d$ vẫn liên thông sau khi bỏ đi $d - 1$ đỉnh bất kỳ.
 
 ::: check chk:fltc-steinitz
 

@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-lgt-ratio.py in Vietnamese.
+'(a)~$D$ inside $BC$': '(a)~$D$ nằm bên trong cạnh $BC$'
+'(b)~$D$ beyond $C$': '(b)~$D$ ở phía bên kia $C$'
+alt:
+  g24-lgt-ratio: 'Hai hình, mỗi hình là một tam giác ABC có đáy BC ở phía dưới và đường cao nét đứt có độ dài h kẻ từ A đến đường thẳng BC. Trong (a), điểm D nằm trên cạnh BC, và đoạn thẳng AD được tô màu chia góc tại A thành hai góc BAD và DAC. Trong (b), cạnh BC được kéo dài qua C đến điểm D, đoạn thẳng AD được tô màu nằm ngoài tam giác, và hai góc được đánh dấu là góc BAD và góc nhỏ CAD.'
