@@ -3692,6 +3692,8 @@ symbols:
         meaning: 'the Gibbs law e^{-U}/Z of a Langevin diffusion'
       - scope: C17/07-polyhedra-complexity
         meaning: 'the projection (x, t) \mapsto x of a wedge to its base'
+      - scope: D13/03-order-dimension
+        meaning: 'the sequence of the places in the second list of a realizer, read in the order of the first list'
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -4118,6 +4120,8 @@ symbols:
         meaning: 'the unit ball of \mathbb{C}^n'
       - scope: G26/03-polytopes
         meaning: the Birkhoff polytope of the doubly stochastic n x n matrices
+      - scope: D13/03-order-dimension
+        meaning: 'the subsets of {1, ..., n}, ordered by inclusion'
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -5388,6 +5392,8 @@ symbols:
         meaning: 'the difference between the kernel of a closed curve \Gamma and \frac12 \cot \frac{\sigma - s}{2}, as w(s, \sigma)'
       - scope: G26/02-convex-bodies
         meaning: 'the mean width of a convex body K, as w(K)'
+      - scope: D13/03-order-dimension
+        meaning: 'the width of a poset P, the largest size of an antichain, as w(P)'
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -5748,6 +5754,8 @@ symbols:
         meaning: 'with the upper index k, the sum of A_{n-j}^k a_j over j <= n for a series with the terms a_j'
       - scope: P7/12-convolution-theorem
         meaning: 'the scaled error \sqrt n (T_n - \psi(\theta_0)) of an estimator with the target at \theta_0'
+      - scope: D13/03-order-dimension
+        meaning: 'the standard example with 2n elements: a_i < b_j exactly when i != j'
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -8450,6 +8458,8 @@ symbols:
         meaning: 'the strongly minimal set \varphi(\mathfrak{M}, a'') in the model \mathfrak{M}, as D(\mathfrak{M}, a'')'
       - scope: G26/05-brunn-minkowski
         meaning: 'the first variation of the volume of a convex body K in the direction of L, as D(K, L)'
+      - scope: D13/03-order-dimension
+        meaning: 'the set of the elements strictly below x in a poset, as D(x)'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -17770,6 +17780,8 @@ symbols:
     local:
       - scope: N20/02-lipschitz-functions
         meaning: the cube with the center of the cube Q and 5/4 times its side
+      - scope: D13/03-order-dimension
+        meaning: 'the reverse of a linear order Q'
   - latex: 'NF'
     meaning: the nontangential maximal function of a function F on the half-space
     concept: carleson-measure
@@ -20006,6 +20018,8 @@ symbols:
       - scope: G24/07-lengths-sines
         meaning: 'the isogonal conjugate of a point P off the side lines of a triangle, as P^*'
         concept: isogonal-conjugate
+      - scope: D13/03-order-dimension
+        meaning: 'the dual of a poset P, with each relation reversed'
   - latex: 'P_\theta^T'
     meaning: 'the law of the statistic T under P_\theta'
     volume: P7
@@ -22882,3 +22896,16 @@ symbols:
     meaning: the bound of the layer i on \nu_i
     concept: layered-induction
     volume: D15
+  # D13 Posets, Lattices and Matroids, Chapter 3
+  - latex: 'P - x'
+    meaning: 'the subposet of a poset P on the elements other than x, as P - x'
+    concept: partial-order
+    volume: D13
+  - latex: 'D_z'
+    meaning: 'the elements of an antichain A strictly below an element z outside A, as D_z'
+    concept: antichain
+    volume: D13
+  - latex: 'U_z'
+    meaning: 'the elements of an antichain A strictly above an element z outside A, as U_z'
+    concept: antichain
+    volume: D13

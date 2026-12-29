@@ -8,3 +8,4 @@ lean_lib: D13
 chapters:
   - 01-chains-and-antichains
   - 02-linear-extensions
+  - 03-order-dimension
