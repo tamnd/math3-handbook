@@ -18,9 +18,9 @@ $$ h_{F(K, u)}(v) = h_K'(u; v) = \lim_{t \downarrow 0} \frac{h_K(u + tv) - h_K(u
 ::: proof
 Giới hạn này tồn tại theo @prop:cbod-directional. Viết $h = h_K$. Nếu $x \in F(K, u)$ và $t > 0$, thì $h(u + tv) \ge \langle x, u + tv \rangle = h(u) + t\langle x, v \rangle$. Vậy $h'(u; v) \ge \langle x, v \rangle$, và lấy giá trị lớn nhất theo $x$ ta được $h'(u; v) \ge h_{F(K, u)}(v)$.
 
-Với bất đẳng thức kia, lấy $t > 0$ đủ nhỏ để $u + tv \ne 0$, và lấy một điểm $x_t \in F(K, u + tv)$. Khi đó
+Để chứng minh bất đẳng thức kia, lấy $t > 0$ đủ nhỏ để $u + tv \ne 0$, và lấy một điểm $x_t \in F(K, u + tv)$. Khi đó
 $$ h(u + tv) = \langle x_t, u \rangle + t \langle x_t, v \rangle \le h(u) + t \langle x_t, v \rangle . $$
-Lấy $t_k \downarrow 0$ sao cho $x_{t_k}$ hội tụ tới một điểm $x \in K$. Khi đó $\langle x, u \rangle = \lim h(u + t_k v) = h(u)$, vì $h$ liên tục, nên $x \in F(K, u)$. Công thức hiển thị cuối cùng cho $h'(u; v) \le \langle x, v \rangle \le h_{F(K, u)}(v)$.
+Lấy $t_k \downarrow 0$ sao cho $x_{t_k}$ hội tụ tới một điểm $x \in K$. Khi đó $\langle x, u \rangle = \lim h(u + t_k v) = h(u)$, vì $h$ liên tục, nên $x \in F(K, u)$. Bất đẳng thức ở trên cho $h'(u; v) \le \langle x, v \rangle \le h_{F(K, u)}(v)$.
 :::
 
 ::: corollary cor:cbod-face-sum (Các mặt của một tổng) {lean="none: Mathlib không có hàm tựa của vật thể lồi"}
@@ -28,7 +28,7 @@ Với các vật thể lồi $K$ và $L$ và $u \ne 0$, $F(K + L, u) = F(K, u) +
 :::
 
 ::: proof
-Theo @prop:cbod-support-rules, $h_{K + L} = h_K + h_L$, nên các đạo hàm theo hướng cộng lại với nhau. Theo @eq:cbod-face-support, hai vế có cùng một hàm tựa, và @thm:cbod-support cho dấu bằng.
+Theo @prop:cbod-support-rules, $h_{K + L} = h_K + h_L$, nên các đạo hàm theo hướng cộng lại với nhau. Theo @eq:cbod-face-support, hai vế có cùng một hàm tựa, và @thm:cbod-support cho thấy hai vế bằng nhau.
 :::
 
 Trong mặt phẳng, đây là quy tắc của @ex:cbod-triangle-hexagon. Một cạnh của $K + L$ có pháp tuyến ngoài $u$ là tổng của các mặt theo hướng $u$, và mỗi mặt là một cạnh hoặc một đỉnh.
@@ -70,7 +70,7 @@ Một mặt lộ của một mặt lộ không nhất thiết là một mặt l�
 :::
 
 ::: figure fig:cbod-exposed {fig=g26-cbod-exposed width=0.75}
-Hình sân vận động $[-1, 1] \times \{0\} + B$. Bốn chấm rỗng $(\pm 1, \pm 1)$, nơi một đoạn thẳng gặp một nửa đường tròn, là điểm cực biên nhưng không phải là điểm lộ. Đường thẳng tựa duy nhất đi qua $(1, 1)$ là đường thẳng $x_2 = 1$, và nó chạm vào toàn bộ đoạn thẳng trên. Mỗi điểm khác của các nửa đường tròn là điểm lộ.
+Hình sân vận động $[-1, 1] \times \{0\} + B$. Bốn chấm rỗng $(\pm 1, \pm 1)$, nơi một đoạn thẳng gặp một nửa đường tròn, là điểm cực biên nhưng không phải là điểm lộ. Đường thẳng tựa duy nhất đi qua $(1, 1)$ là đường thẳng $x_2 = 1$, và nó chạm vào toàn bộ đoạn thẳng phía trên. Mỗi điểm khác của các nửa đường tròn là điểm lộ.
 :::
 
 ::: pitfall pit:cbod-faces-exposed

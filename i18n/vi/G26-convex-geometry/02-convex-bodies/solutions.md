@@ -68,7 +68,7 @@ Khi $m \to \infty$, $m^2 (1 - \cos(\pi/m)) \to \pi^2/2$, và $u \to e_1$ cho $h_
 ::: solution exr:cbod-hull-union
 Tập $K \cup L$ compact, nên $M = \operatorname{conv}(K \cup L)$ là một vật thể lồi theo @cor:cvxh-hull-compact. Mỗi điểm của $M$ là một tổ hợp $\sum_i \lambda_i y_i$ của các điểm $y_i \in K \cup L$ với các trọng số có tổng bằng $1$. Vậy $\langle \sum_i \lambda_i y_i, x \rangle \le \max_i \langle y_i, x \rangle \le \max(h_K(x), h_L(x))$. Vì $K \cup L \subseteq M$, ta cũng có $h_M \ge \max(h_K, h_L)$.
 
-Giá trị nhỏ nhất không nhất thiết là một hàm tựa. Cho $K = \{e_1\}$ và $L = \{-e_1\}$. Khi đó $p = \min(h_K, h_L)$ là $p(x) = -|x_1|$, và $p(e_1) + p(-e_1) = -2 < 0 = p(0)$. Vậy $p$ không phải là hàm dưới tuyến tính. Nếu $K \subseteq L$, thì $\min(h_K, h_L) = h_K$ là một hàm tựa.
+Hàm $\min(h_K, h_L)$ không nhất thiết là một hàm tựa. Cho $K = \{e_1\}$ và $L = \{-e_1\}$. Khi đó $p = \min(h_K, h_L)$ là $p(x) = -|x_1|$, và $p(e_1) + p(-e_1) = -2 < 0 = p(0)$. Vậy $p$ không phải là hàm dưới tuyến tính. Nếu $K \subseteq L$, thì $\min(h_K, h_L) = h_K$ là một hàm tựa.
 :::
 
 ::: solution exr:cbod-abc
@@ -84,7 +84,7 @@ Vậy $h$ là một hàm tựa khi và chỉ khi $a, b, c \ge 0$.
 :::
 
 ::: solution exr:cbod-lean-sum
-Trên giấy: có $x \in A$ với $\langle x, u \rangle = a$ và $y \in C$ với $\langle y, u \rangle = b$. Khi đó $x + y \in A + C$ có giá trị $a + b$. Mỗi điểm của $A + C$ có dạng $x' + y'$ với $x' \in A$ và $y' \in C$, và giá trị của nó là $\langle x', u \rangle + \langle y', u \rangle \le a + b$. Chứng minh Lean đi theo các bước này.
+Trên giấy: có $x \in A$ sao cho $\langle x, u \rangle = a$ và có $y \in C$ sao cho $\langle y, u \rangle = b$. Khi đó $x + y \in A + C$ có giá trị $a + b$. Mỗi điểm của $A + C$ có dạng $x' + y'$ với $x' \in A$ và $y' \in C$, và giá trị của nó là $\langle x', u \rangle + \langle y', u \rangle \le a + b$. Chứng minh Lean đi theo các bước này.
 
 ```lean
 import Mathlib
@@ -145,7 +145,7 @@ và $f$ liên tục, nên khi qua giới hạn, $f(y) \ge f(x) + \langle g, y - 
 ::: solution exr:cbod-square-summand
 Nếu $M = Q + K$, thì $F(M, e_1) = F(Q, e_1) + F(K, e_1)$ theo @cor:cbod-face-sum. Tập thứ nhất là đoạn thẳng $\{1\} \times [0, 1]$, nên $F(M, e_1)$ là một đoạn thẳng có độ dài ít nhất $1$. Điều tương tự đúng với $-e_1$ và $\pm e_2$.
 
-Ngược lại, cho bốn mặt là các đoạn thẳng có độ dài ít nhất $1$. Ta bỏ đoạn thẳng $[0, e_1]$ trước. Cho $x_2$ chạy trên khoảng $[\alpha, \beta]$ các tọa độ thứ hai của $M$, và gọi $\ell(x_2)$ là độ dài của dây cung $M \cap \{y : y_2 = x_2\}$. Hàm $\ell$ lõm, vì $M$ lồi, và $\ell(\alpha)$ và $\ell(\beta)$ là các độ dài của $F(M, -e_2)$ và $F(M, e_2)$. Vậy $\ell \ge 1$ trên $[\alpha, \beta]$.
+Ngược lại, cho bốn mặt là các đoạn thẳng có độ dài ít nhất $1$. Ta bỏ đoạn thẳng $[0, e_1]$ trước. Cho $x_2$ chạy trên khoảng $[\alpha, \beta]$ gồm các tọa độ thứ hai của các điểm của $M$, và gọi $\ell(x_2)$ là độ dài của dây cung $M \cap \{y : y_2 = x_2\}$. Hàm $\ell$ lõm, vì $M$ lồi, và $\ell(\alpha)$ và $\ell(\beta)$ là các độ dài của $F(M, -e_2)$ và $F(M, e_2)$. Vậy $\ell \ge 1$ trên $[\alpha, \beta]$.
 
 Đặt $K_1 = M \cap (M - e_1)$, tập các điểm $x$ với $x \in M$ và $x + e_1 \in M$. Đây là một vật thể lồi. Vì $M$ lồi, $K_1 + [0, e_1] \subseteq M$. Ngược lại, cho $y \in M$ nằm trên dây cung từ $(p, y_2)$ đến $(q, y_2)$, với $q - p \ge 1$. Đặt $s = (y_1 - p)/(q - p)$, $x = (p + s(q - p - 1), y_2)$ và $t = s$. Khi đó $x$ và $x + e_1$ nằm trên dây cung, và $y = x + t e_1$. Vậy $M = K_1 + [0, e_1]$.
 
@@ -159,7 +159,7 @@ Vậy $2t \langle y_t - x, u \rangle \ge -|y_t - x|^2 \ge -D^2$, và $\langle y_
 
 Cho $y$ là giới hạn của một dãy con của $y_t$ khi $t \to \infty$. Khi đó $y \in K$ và $\langle y, u \rangle \ge h_K(u)$, nên $y \in F(K, u) = \{x\}$. Mỗi dãy con có một dãy con của nó với giới hạn $x$, nên $y_t \to x$.
 
-Gọi $A \subseteq K$ là tập các điểm của $K$ là điểm xa nhất tính từ một điểm nào đó của $\mathbb{R}^n$. Mỗi điểm lộ là một giới hạn của các điểm của $A$, nên $\operatorname{exp} K \subseteq \overline{A}$. Theo @thm:cbod-straszewicz, $K = \operatorname{conv}(\overline{\operatorname{exp} K}) \subseteq \operatorname{conv} \overline{A} \subseteq K$. Vậy $K = \operatorname{conv} \overline{A}$.
+Gọi $A \subseteq K$ là tập gồm những điểm của $K$ mà mỗi điểm là điểm xa nhất của $K$ tính từ một điểm nào đó của $\mathbb{R}^n$. Mỗi điểm lộ là một giới hạn của các điểm của $A$, nên $\operatorname{exp} K \subseteq \overline{A}$. Theo @thm:cbod-straszewicz, $K = \operatorname{conv}(\overline{\operatorname{exp} K}) \subseteq \operatorname{conv} \overline{A} \subseteq K$. Vậy $K = \operatorname{conv} \overline{A}$.
 :::
 
 ::: solution exr:cbod-reuleaux-polygons
@@ -180,7 +180,7 @@ Cho $x = y_1 + \dots + y_m$ với $y_i \in \operatorname{conv} A_i$. Theo @prop:
 $$ (x, 1, \dots, 1) = \sum_{i, j} \lambda_{ij} z_{ij} $$
 nằm trong nón sinh bởi các vectơ $z_{ij}$. Theo @cor:cvxh-caratheodory-cone, vectơ này bằng $\sum_{i, j} \mu_{ij} z_{ij}$ với $\mu_{ij} \ge 0$, và nhiều nhất $n + m$ số $\mu_{ij}$ khác $0$.
 
-Các tọa độ cuối, gồm $m$ tọa độ, cho $\sum_j \mu_{ij} = 1$ với mỗi $i$. Đặt $x_i = \sum_j \mu_{ij} a_{ij} \in \operatorname{conv} A_i$. Các tọa độ đầu, gồm $n$ tọa độ, cho $x_1 + \dots + x_m = x$. Mỗi $i$ có ít nhất một $j$ với $\mu_{ij} > 0$. Vậy nhiều nhất $n$ chỉ số $i$ có từ hai số $\mu_{ij} \ne 0$ trở lên. Với mỗi chỉ số còn lại, một số $\mu_{ij}$ bằng $1$ và $x_i = a_{ij} \in A_i$. Chứng minh không dùng kết quả nào của @sec:cbod-width.
+Các tọa độ cuối, gồm $m$ tọa độ, cho $\sum_j \mu_{ij} = 1$ với mỗi $i$. Đặt $x_i = \sum_j \mu_{ij} a_{ij} \in \operatorname{conv} A_i$. Các tọa độ đầu, gồm $n$ tọa độ, cho $x_1 + \dots + x_m = x$. Với mỗi $i$ có ít nhất một $j$ sao cho $\mu_{ij} > 0$. Vậy nhiều nhất $n$ chỉ số $i$ có từ hai số $\mu_{ij} \ne 0$ trở lên. Với mỗi chỉ số còn lại, một số $\mu_{ij}$ bằng $1$ và $x_i = a_{ij} \in A_i$. Chứng minh không dùng kết quả nào của @sec:cbod-width.
 
 Cho $m = n$, $A_i = \{0, e_i\} \subseteq \mathbb{R}^n$ và $x = \frac12 (e_1 + \dots + e_n)$. Khi đó $x$ nằm trong $\operatorname{conv} A_1 + \dots + \operatorname{conv} A_n$. Mỗi tổng $x = x_1 + \dots + x_n$ với $x_i \in [0, e_i]$ có $x_i = t_i e_i$, nên $t_i = 1/2$ và $x_i \notin A_i$ với cả $n$ chỉ số. Vậy $n - 1$ chỉ số ngoại lệ là không đủ.
 :::

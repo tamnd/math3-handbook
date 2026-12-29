@@ -1,7 +1,7 @@
 ---
 title: Hàm lồi trên $\mathbb{R}^n$
 source: content/G26-convex-geometry/02-convex-bodies/02-cbod-functions.md
-source_hash: "ae03dac8"
+source_hash: "b88bb4f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Hàm tựa của một vật thể là một hàm lồi trên $\mathbb{R}^n$. Tr
 ## Lipschitz trên các tập compact
 
 ::: theorem thm:cbod-lipschitz (Hàm lồi là Lipschitz địa phương) {lean="none: Mathlib có kết quả này dưới tên ConvexOn.locallyLipschitzOn"}
-Cho $f$ là một hàm lồi trên một tập lồi mở $U \subseteq \mathbb{R}^n$, và cho $C \subseteq U$ là một tập compact. Khi đó có một số $L$ với $|f(y) - f(z)| \le L |y - z|$ với mọi $y, z \in C$. Nói riêng, $f$ liên tục trên $U$.
+Cho $f$ là một hàm lồi trên một tập lồi mở $U \subseteq \mathbb{R}^n$, và cho $C \subseteq U$ là một tập compact. Khi đó có một số $L$ sao cho $|f(y) - f(z)| \le L |y - z|$ với mọi $y, z \in C$. Nói riêng, $f$ liên tục trên $U$.
 :::
 
 ::: proof
@@ -60,7 +60,7 @@ Cho $f$ lồi trên tập lồi mở $U$, cho $x \in U$ và $v \in \mathbb{R}^n$
 ## Dưới gradient
 
 ::: theorem thm:cbod-subgradient (Dưới gradient tồn tại) {lean="none: Mathlib không có dưới gradient"}
-Cho $f$ lồi trên tập lồi mở $U$ và cho $x \in U$. Khi đó có một vectơ $a \in \mathbb{R}^n$ với
+Cho $f$ lồi trên tập lồi mở $U$ và cho $x \in U$. Khi đó có một vectơ $a \in \mathbb{R}^n$ sao cho
 $$ f(y) \ge f(x) + \langle a, y - x \rangle \quad \text{với mọi } y \in U . $$ {#eq:cbod-subgradient}
 Mỗi vectơ như vậy thỏa $\langle a, v \rangle \le f'(x; v)$ với mọi $v$.
 :::
@@ -68,9 +68,9 @@ Mỗi vectơ như vậy thỏa $\langle a, v \rangle \le f'(x; v)$ với mọi $
 Một vectơ $a$ như trong @eq:cbod-subgradient là một *dưới gradient* của $f$ tại $x$: đồ thị của hàm afin $y \mapsto f(x) + \langle a, y - x \rangle$ chạm vào đồ thị của $f$ tại $x$ và nằm phía dưới nó. Với $f(x) = |x|$ và $x = 0$, các dưới gradient là các vectơ $a$ với $|a| \le 1$. Điều ngược lại của khẳng định cuối cũng đúng. Nếu $\langle a, v \rangle \le f'(x; v)$ với mọi $v$, thì $f(y) - f(x) \ge f'(x; y - x) \ge \langle a, y - x \rangle$ theo @prop:cbod-directional.
 
 ::: proof
-Đặt $E = \{(y, s) \in U \times \mathbb{R} : s \ge f(y)\}$, tập phía trên đồ thị. Nó là tập lồi. Điểm $(x, f(x))$ nằm trong $E$, nhưng các điểm $(x, f(x) - \epsilon)$ với $\epsilon > 0$ thì không, nên nó không phải là một điểm trong. Theo @thm:cvxh-support có $(b, \beta) \ne (0, 0)$ trong $\mathbb{R}^n \times \mathbb{R}$ với
+Đặt $E = \{(y, s) \in U \times \mathbb{R} : s \ge f(y)\}$, tập phía trên đồ thị. Nó là tập lồi. Điểm $(x, f(x))$ nằm trong $E$, nhưng các điểm $(x, f(x) - \epsilon)$ với $\epsilon > 0$ thì không, nên nó không phải là một điểm trong. Theo @thm:cvxh-support có $(b, \beta) \ne (0, 0)$ trong $\mathbb{R}^n \times \mathbb{R}$ sao cho
 $$ \langle b, y \rangle + \beta s \le \langle b, x \rangle + \beta f(x) \quad \text{với mọi } (y, s) \in E . $$
-Vì $s$ được phép lớn tùy ý, nên $\beta \le 0$. Nếu $\beta = 0$, thì $\langle b, y - x \rangle \le 0$ với mọi $y$ trong tập mở $U$, nên $b = 0$, điều này sai. Vậy $\beta < 0$. Ta lấy $s = f(y)$ và chia cho $-\beta$. Với $a = b/(-\beta)$, đây là @eq:cbod-subgradient. Với khẳng định cuối, thay $y = x + tv$ vào @eq:cbod-subgradient, chia cho $t > 0$ và cho $t \downarrow 0$.
+Vì $s$ được phép lớn tùy ý, nên $\beta \le 0$. Nếu $\beta = 0$, thì $\langle b, y - x \rangle \le 0$ với mọi $y$ trong tập mở $U$, nên $b = 0$, điều này sai. Vậy $\beta < 0$. Ta lấy $s = f(y)$ và chia cho $-\beta$. Với $a = b/(-\beta)$, đây là @eq:cbod-subgradient. Để chứng minh khẳng định cuối, thay $y = x + tv$ vào @eq:cbod-subgradient, chia cho $t > 0$ và cho $t \downarrow 0$.
 :::
 
 ## Đạo hàm hầu khắp nơi
@@ -100,15 +100,15 @@ là tập mở, và $D^+$ và $D^-$ là các hàm Borel. Theo @prop:cbod-directi
 $$ N_i = \{D^- < D^+\} = \bigcup_{c \in \mathbb{Q}} \big(\{D^- < c\} \cap \{D^+ > c\}\big) , $$
 một tập Borel.
 
-*Bước 2.* Cho $\ell$ là một đường thẳng song song với $e_i$ và cắt $U$. Khi đó $U \cap \ell$ là một khoảng mở, và $g(t) = f(y + t e_i)$ lồi trên đó. Theo bổ đề về ba dây cung, $g'_+(s) \le g'_-(t) \le g'_+(t)$ với $s < t$. Vậy các khoảng mở $(g'_-(t), g'_+(t))$ với các $t$ khác nhau rời nhau. Mỗi khoảng khác rỗng trong số đó chứa một số hữu tỉ, nên chỉ có đếm được khoảng khác rỗng. Do đó $N_i \cap \ell$ đếm được, và nó có độ dài $0$. Ta viết các điểm của $\mathbb{R}^n$ dưới dạng $(y, t)$ với $t$ là tọa độ thứ $i$. Theo định lý Tonelli (@thm:fub-tonelli) áp dụng cho hàm chỉ thị của $N_i$, độ đo của $N_i$ là tích phân theo $y$ của độ dài lát cắt của $N_i$. Mọi độ dài này đều bằng $0$, nên $N_i$ là một tập có độ đo không.
+*Bước 2.* Cho $\ell$ là một đường thẳng song song với $e_i$ và cắt $U$. Khi đó $U \cap \ell$ là một khoảng mở, và $g(t) = f(y + t e_i)$ lồi trên đó. Theo bổ đề về ba dây cung, $g'_+(s) \le g'_-(t) \le g'_+(t)$ với $s < t$. Vậy các khoảng mở $(g'_-(t), g'_+(t))$ với các $t$ khác nhau rời nhau. Mỗi khoảng khác rỗng trong số đó chứa một số hữu tỉ, nên chỉ có đếm được các khoảng khác rỗng. Do đó $N_i \cap \ell$ đếm được, và nó có độ dài $0$. Ta viết các điểm của $\mathbb{R}^n$ dưới dạng $(y, t)$ với $t$ là tọa độ thứ $i$. Theo định lý Tonelli (@thm:fub-tonelli) áp dụng cho hàm chỉ thị của $N_i$, độ đo của $N_i$ là tích phân theo $y$ của độ dài lát cắt của $N_i$. Mọi độ dài này đều bằng $0$, nên $N_i$ là một tập có độ đo không.
 
 *Bước 3.* Giả sử mọi đạo hàm riêng tồn tại tại $x$, và đặt $g = (\partial_1 f(x), \dots, \partial_n f(x))$ và $p = f'(x; \cdot)$. Khi đó $p(e_i) = g_i$ và $p(-e_i) = -g_i$, nên $p(v_i e_i) = v_i g_i$ với mỗi số thực $v_i$. Tính dưới cộng tính cho $p(v) \le \sum_i p(v_i e_i) = \langle g, v \rangle$, và cũng cho $p(-v) \le -\langle g, v \rangle$. Cùng với $p(v) + p(-v) \ge 0$ ta được $p(v) \ge \langle g, v \rangle$. Vậy $p(v) = \langle g, v \rangle$ với mọi $v$.
 
-*Bước 4.* Giả sử $f$ là Lipschitz với hằng số $L > 0$ trên một hình cầu $B(x, 2r) \subseteq U$ (@thm:cbod-lipschitz). Với $0 < t < r$ và $w \in S^{n-1}$ đặt $q_t(w) = (f(x + tw) - f(x))/t$. Khi đó $|q_t(w) - q_t(w')| \le L |w - w'|$, và $q_t(w) \ge \langle g, w \rangle$ theo @prop:cbod-directional và Bước 3. Cho $\epsilon > 0$. Do tính compact, có hữu hạn điểm $w_1, \dots, w_m$ của mặt cầu sao cho mỗi điểm của mặt cầu cách một $w_j$ nào đó một khoảng nhỏ hơn $\epsilon / L$. Vì $q_t(w_j)$ giảm tới $\langle g, w_j \rangle$, có $t_0 > 0$ với $q_t(w_j) < \langle g, w_j \rangle + \epsilon$ với mọi $j$ và mọi $t < t_0$. Cho $w \in S^{n-1}$ và chọn $j$ với $|w - w_j| < \epsilon/L$. Ta có $|g| \le L$ theo @prop:cbod-directional. Vậy với $t < t_0$
+*Bước 4.* Theo @thm:cbod-lipschitz, $f$ là Lipschitz với một hằng số $L > 0$ trên một hình cầu $B(x, 2r) \subseteq U$ nào đó. Với $0 < t < r$ và $w \in S^{n-1}$ đặt $q_t(w) = (f(x + tw) - f(x))/t$. Khi đó $|q_t(w) - q_t(w')| \le L |w - w'|$, và $q_t(w) \ge \langle g, w \rangle$ theo @prop:cbod-directional và Bước 3. Cho $\epsilon > 0$. Do tính compact, có hữu hạn điểm $w_1, \dots, w_m$ của mặt cầu sao cho mỗi điểm của mặt cầu cách một $w_j$ nào đó một khoảng nhỏ hơn $\epsilon / L$. Vì $q_t(w_j)$ giảm tới $\langle g, w_j \rangle$, có $t_0 \in (0, r]$ sao cho $q_t(w_j) < \langle g, w_j \rangle + \epsilon$ với mọi $j$ và mọi $0 < t < t_0$. Cho $w \in S^{n-1}$ và chọn $j$ với $|w - w_j| < \epsilon/L$. Ta có $|g| \le L$ theo @prop:cbod-directional. Vậy với $t < t_0$
 $$ 0 \le q_t(w) - \langle g, w \rangle \le |q_t(w) - q_t(w_j)| + \big(q_t(w_j) - \langle g, w_j \rangle\big) + |\langle g, w_j - w \rangle| < 3\epsilon . $$
 Với $v = tw$, điều này nói rằng $|f(x + v) - f(x) - \langle g, v \rangle| < 3\epsilon |v|$ với $0 < |v| < t_0$. Vậy $f$ có đạo hàm $g$ tại $x$. Điều này chứng minh phần 1.
 
-Với phần 2, một hàm có đạo hàm tại $x$ thì có mọi đạo hàm riêng tại đó. Cùng với phần 1, tập các điểm không có đạo hàm là $N_1 \cup \dots \cup N_n$. Theo Bước 1 và Bước 2, nó là một tập Borel có độ đo không.
+Để chứng minh phần 2, một hàm có đạo hàm tại $x$ thì có mọi đạo hàm riêng tại đó. Cùng với phần 1, tập các điểm không có đạo hàm là $N_1 \cup \dots \cup N_n$. Theo Bước 1 và Bước 2, nó là một tập Borel có độ đo không.
 :::
 
 Với $n = 1$, Bước 2 cho thấy một hàm lồi trên một khoảng mở có đạo hàm ở ngoài một tập đếm được. Theo @exr:cbod-c1, đạo hàm liên tục trên mỗi tập mở nơi nó tồn tại.

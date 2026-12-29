@@ -33,7 +33,7 @@ Nếu $K_j \to K$ trong $\mathcal{K}^n$, thì $\operatorname{vol}(K_j) \to \oper
 ::: proof
 Mỗi vật thể là tập compact, nên nó là một tập Borel. Cho $\varepsilon > 0$. Với $j$ lớn ta có $K_j \subseteq K + \varepsilon B$. Các tập $K + B/k$ giảm tới $K$ khi $k \to \infty$, vì $K$ đóng. Các hàm chỉ thị của chúng không vượt quá hàm chỉ thị của $K + B$. Vậy theo @thm:mct-dominated, $\operatorname{vol}(K + B/k) \to \operatorname{vol}(K)$. Do đó $\limsup_j \operatorname{vol}(K_j) \le \operatorname{vol}(K)$.
 
-Nếu $\operatorname{vol}(K) = 0$, thì ta đã xong. Giả sử $\operatorname{vol}(K) > 0$. Khi đó $K$ không nằm trong một siêu phẳng, nên phần trong tương đối của nó theo @prop:cvxh-relative-interior là một phần trong. Sau một phép tịnh tiến, $\rho B \subseteq K$ với $\rho > 0$, nên $h_K(u) \ge \rho$ với $u$ đơn vị. Cho $0 < \delta < \rho$, và lấy $j$ đủ lớn để $d_H(K_j, K) \le \delta$. Với $u$ đơn vị,
+Nếu $\operatorname{vol}(K) = 0$, thì ta đã xong. Giả sử $\operatorname{vol}(K) > 0$. Khi đó $K$ không nằm trong một siêu phẳng, nên phần trong tương đối của nó (@prop:cvxh-relative-interior) chính là phần trong của nó. Sau một phép tịnh tiến, $\rho B \subseteq K$ với $\rho > 0$, nên $h_K(u) \ge \rho$ với $u$ đơn vị. Cho $0 < \delta < \rho$, và lấy $j$ đủ lớn để $d_H(K_j, K) \le \delta$. Với $u$ đơn vị,
 $$ \Big( 1 - \frac{\delta}{\rho} \Big) h_K(u) = h_K(u) - \frac{\delta}{\rho} h_K(u) \le h_K(u) - \delta \le h_{K_j}(u) . $$
 Theo tính thuần nhất và @prop:cbod-support-rules, $(1 - \delta/\rho) K \subseteq K_j$. Theo @thm:cvar-linear, $\operatorname{vol}(K_j) \ge (1 - \delta/\rho)^n \operatorname{vol}(K)$. Điều này đúng với mỗi $\delta$, nên $\liminf_j \operatorname{vol}(K_j) \ge \operatorname{vol}(K)$.
 :::
@@ -45,11 +45,11 @@ Một giới hạn của các vật thể có điểm trong có thể là một 
 ## Vật thể có một tính chất cực trị
 
 ::: example ex:cbod-largest-triangle (Một tam giác lớn nhất trong một vật thể)
-Cho $K$ là một vật thể lồi trong mặt phẳng có điểm trong. Diện tích của tam giác $\operatorname{conv}\{a, b, c\}$ là $\frac12 |\det(b - a, c - a)|$, một hàm liên tục trên tập compact $K \times K \times K$. Theo @thm:extreme-value-rn, hàm này đạt giá trị lớn nhất, nên $K$ chứa một tam giác có diện tích lớn nhất.
+Cho $K$ là một vật thể lồi phẳng có điểm trong. Diện tích của tam giác $\operatorname{conv}\{a, b, c\}$ là $\frac12 |\det(b - a, c - a)|$, một hàm liên tục trên tập compact $K \times K \times K$. Theo @thm:extreme-value-rn, hàm này đạt giá trị lớn nhất, nên $K$ chứa một tam giác có diện tích lớn nhất.
 :::
 
 ::: example ex:cbod-least-triangle (Một tam giác nhỏ nhất bao quanh một vật thể)
-Cho $K$ là một vật thể phẳng với $B(z, \rho) \subseteq K$ với một $\rho > 0$ nào đó, và gọi $A_0$ là cận dưới đúng của diện tích các tam giác chứa $K$. Mỗi tam giác như vậy có diện tích không nhỏ hơn $\operatorname{vol}(K) > 0$. Lấy các tam giác $T_j \supseteq K$ có diện tích $a_j \to A_0$ và $a_j \le A_0 + 1$.
+Cho $K$ là một vật thể phẳng chứa một hình tròn $B(z, \rho)$ với $\rho > 0$, và gọi $A_0$ là cận dưới đúng của diện tích các tam giác chứa $K$. Mỗi tam giác như vậy có diện tích không nhỏ hơn $\operatorname{vol}(K) > 0$. Lấy các tam giác $T_j \supseteq K$ có diện tích $a_j \to A_0$ và $a_j \le A_0 + 1$.
 
 Các đỉnh luôn bị chặn. Nếu $x \in T_j$, thì $T_j$ chứa tam giác có đỉnh $x$ và có đáy là đường kính của $B(z, \rho)$ vuông góc với $x - z$. Tam giác này có diện tích $\rho |x - z|$, nên $|x - z| \le (A_0 + 1)/\rho$. Theo @thm:bolzano-weierstrass-rn, các đỉnh của một dãy con hội tụ tới ba điểm, và bao lồi của ba điểm này là tam giác $T$. Khi đó $T_j \to T$ theo $d_H$, và $K \subseteq T_j \subseteq T + \varepsilon_j B$ với $\varepsilon_j \to 0$ cho $K \subseteq T$. Diện tích liên tục theo các đỉnh, nên $T$ có diện tích $A_0$.
 :::
@@ -57,7 +57,7 @@ Các đỉnh luôn bị chặn. Nếu $x \in T_j$, thì $T_j$ chứa tam giác c
 Trong ví dụ tiếp theo, mọi bề rộng đều bằng $1$. @sec:cbod-width nghiên cứu các vật thể như vậy.
 
 ::: example ex:cbod-least-constant-width (Một vật thể nhỏ nhất có bề rộng không đổi)
-Gọi $\mathcal{W}$ là tập các vật thể phẳng $K$ với $0 \in K$ và $w_K(u) = 1$ với mọi $u$ đơn vị. Với $x, y \in K$ và $u = (x - y)/|x - y|$, ta có $|x - y| = \langle x - y, u \rangle \le w_K(u) = 1$, nên $K \subseteq B$. Theo @eq:cbod-metric, bề rộng $w_K(u)$ liên tục theo $K$, và một giới hạn của các tập chứa $0$ thì chứa $0$. Vậy $\mathcal{W}$ đóng. Theo @thm:cbod-blaschke nó là tập compact, và theo @prop:cbod-volume diện tích đạt giá trị nhỏ nhất trên $\mathcal{W}$. Định lý Blaschke-Lebesgue nói rằng tam giác Reuleaux có bề rộng $1$ cho giá trị nhỏ nhất này. Ta không chứng minh định lý này ở đây, và @exr:cbod-blaschke-lebesgue phác thảo một chứng minh.
+Gọi $\mathcal{W}$ là tập các vật thể phẳng $K$ sao cho $0 \in K$ và $w_K(u) = 1$ với mọi $u$ đơn vị. Với $x, y \in K$ và $u = (x - y)/|x - y|$, ta có $|x - y| = \langle x - y, u \rangle \le w_K(u) = 1$, nên $K \subseteq B$. Theo @eq:cbod-metric, bề rộng $w_K(u)$ liên tục theo $K$, và một giới hạn của các tập chứa $0$ thì chứa $0$. Vậy $\mathcal{W}$ đóng. Theo @thm:cbod-blaschke nó là tập compact, và theo @prop:cbod-volume diện tích đạt giá trị nhỏ nhất trên $\mathcal{W}$. Định lý Blaschke-Lebesgue nói rằng tam giác Reuleaux có bề rộng $1$ cho giá trị nhỏ nhất này. Ta không chứng minh định lý này ở đây, và @exr:cbod-blaschke-lebesgue phác thảo một chứng minh.
 :::
 
 ::: check chk:cbod-selection

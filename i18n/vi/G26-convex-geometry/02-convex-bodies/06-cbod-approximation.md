@@ -20,7 +20,7 @@ Cho $K$ là một vật thể lồi và $\varepsilon > 0$.
 ::: proof
 
 1. Các hình cầu mở bán kính $\varepsilon$ tâm tại các điểm của $K$ phủ $K$, nên hữu hạn hình cầu trong số đó phủ $K$, chẳng hạn các hình cầu tâm $x_1, \dots, x_k$. Đặt $P = \operatorname{conv}\{x_1, \dots, x_k\}$. Khi đó $P \subseteq K$, và $K \subseteq \{x_1, \dots, x_k\} + \varepsilon B \subseteq P + \varepsilon B$.
-2. Giả sử $\rho B \subseteq K$ với $\rho > 0$, nên $h_K(u) \ge \rho$ với $u$ đơn vị. Đặt $\delta = \varepsilon\rho/(1 + \varepsilon)$, và lấy $P$ từ phần 1 với $d_H(P, K) \le \delta$. Với $u$ đơn vị, @eq:cbod-metric cho
+2. Chọn $\rho > 0$ sao cho $\rho B \subseteq K$; khi đó $h_K(u) \ge \rho$ với $u$ đơn vị. Đặt $\delta = \varepsilon\rho/(1 + \varepsilon)$, và lấy $P$ từ phần 1 với $d_H(P, K) \le \delta$. Với $u$ đơn vị, @eq:cbod-metric cho
 $$ h_K(u) \le h_P(u) + \delta \le h_P(u) + \frac{\delta}{\rho} h_K(u) . $$
 Vì $1 - \delta/\rho = 1/(1 + \varepsilon)$, điều này nói rằng $h_K(u) \le (1 + \varepsilon) h_P(u)$. Theo tính thuần nhất và @prop:cbod-support-rules, $K \subseteq (1 + \varepsilon)P$.
 :::
@@ -28,7 +28,7 @@ Vì $1 - \delta/\rho = 1/(1 + \varepsilon)$, điều này nói rằng $h_K(u) \l
 @fig:cbod-polygons cho thấy cả hai bao hàm của phần 2 với một vật thể phẳng.
 
 ::: figure fig:cbod-polygons {fig=g26-cbod-polygons width=0.75}
-Một vật thể hình bầu dục $K$, một hình bảy cạnh $P$ có các đỉnh nằm trên biên của $K$, và ảnh vị tự $\lambda P$ với $\lambda \approx 1.14$, hệ số nhỏ nhất với $K \subseteq \lambda P$. Chấm là gốc tọa độ.
+Một vật thể hình bầu dục $K$, một hình bảy cạnh $P$ có các đỉnh nằm trên biên của $K$, và ảnh vị tự $\lambda P$ với $\lambda \approx 1.14$, hệ số nhỏ nhất sao cho $K \subseteq \lambda P$. Dấu chấm là gốc tọa độ.
 :::
 
 ::: example ex:cbod-regular-polygons (Các đa giác trong một hình tròn)
@@ -39,7 +39,7 @@ Với $m = 3, 4, 6, 8, 12$, khoảng cách là $0.5$, $0.2929$, $0.1340$, $0.076
 
 ## Hàm tựa trơn
 
-Với $x \ne 0$ ta có $h(x) = |x| \, h(x/|x|)$, nên một hàm tựa được xác định bởi các giá trị của nó trên mặt cầu. Ngược lại, mỗi hàm $f$ trên $S^{n-1}$ có mở rộng $\bar f(x) = |x| \, f(x/|x|)$ với $x \ne 0$, với $\bar f(0) = 0$. Ta nói $f$ thuộc lớp $C^k$ nếu $\bar f$ thuộc lớp $C^k$ trên $\mathbb{R}^n \setminus \{0\}$.
+Với $x \ne 0$ ta có $h(x) = |x| \, h(x/|x|)$, nên một hàm tựa được xác định bởi các giá trị của nó trên mặt cầu. Ngược lại, mỗi hàm $f$ trên $S^{n-1}$ có mở rộng $\bar f(x) = |x| \, f(x/|x|)$ với $x \ne 0$ và $\bar f(0) = 0$. Ta nói $f$ thuộc lớp $C^k$ nếu $\bar f$ thuộc lớp $C^k$ trên $\mathbb{R}^n \setminus \{0\}$.
 
 ::: definition def:cbod-smooth-body (Vật thể trơn có độ cong dương) {lean="none: Mathlib không có hàm tựa của vật thể lồi"}
 Một vật thể lồi $L$ *thuộc lớp $C^\infty_+$* nếu $h_L$ thuộc lớp $C^\infty$ trên $\mathbb{R}^n \setminus \{0\}$ và, với mỗi vectơ đơn vị $u$, ma trận các đạo hàm cấp hai $D^2 h_L(u)$ xác định dương trên $u^\perp$. Tức là $\langle D^2 h_L(u) v, v \rangle > 0$ với mọi $v \ne 0$ có $\langle v, u \rangle = 0$. Với $n = 1$, điều kiện thứ hai không đòi hỏi gì.
@@ -63,7 +63,7 @@ Cho $K \subseteq RB$ và $0 < \delta < 1/2$. Hàm $g(s) = e^{-1/s}$ với $s > 0
 
 Tính thuần nhất và khoảng cách. Với $\lambda \ge 0$ ta có $h(\lambda x + |\lambda x| z) = \lambda h(x + |x|z)$, nên $Th(\lambda x) = \lambda \, Th(x)$. Theo @eq:cbod-support-lipschitz, $|h(x + |x|z) - h(x)| \le R\delta|x|$ với $|z| \le \delta$, nên $|Th(x) - h(x)| \le R\delta |x|$.
 
-Tính dưới cộng tính. Cố định $x$ và $y$, và đặt $G(r) = \int h(x + y + rz) \, \varphi(|z|) \, dz$ với $r \in \mathbb{R}$. Là một trung bình của các hàm lồi theo $r$, $G$ là hàm lồi. Phép thế $z \mapsto -z$ cho thấy $G$ là hàm chẵn. Với $0 \le r < s$, ta có thể viết $r$ thành một tổ hợp lồi của $s$ và $-s$, nên $G(r) \le G(s)$. Với $|x + y| \le |x| + |y|$ và tính dưới cộng tính của $h$,
+Tính dưới cộng tính. Cố định $x$ và $y$, và đặt $G(r) = \int h(x + y + rz) \, \varphi(|z|) \, dz$ với $r \in \mathbb{R}$. Hàm $G$ lồi vì nó là một trung bình của các hàm lồi theo $r$. Phép thế $z \mapsto -z$ cho thấy $G$ là hàm chẵn. Với $0 \le r < s$, ta có thể viết $r$ thành một tổ hợp lồi của $s$ và $-s$, nên $G(r) \le G(s)$. Với $|x + y| \le |x| + |y|$ và tính dưới cộng tính của $h$,
 $$ Th(x + y) = G(|x + y|) \le G(|x| + |y|) \le \int \big( h(x + |x|z) + h(y + |y|z) \big) \varphi(|z|) \, dz = Th(x) + Th(y) . $$
 Theo @thm:cbod-support, $Th = h_{K'}$ với một vật thể lồi $K'$, và $d_H(K, K') \le R\delta$ theo @prop:cbod-metric.
 
@@ -77,7 +77,7 @@ với $\Phi(z) = \varphi(|z|)$. Hạch $k$ trơn trên $(\mathbb{R}^n \setminus 
 ## Hiệu của các hàm tựa
 
 ::: proposition prop:cbod-differences (Hiệu của các hàm tựa) {lean="none: Mathlib không có hàm tựa của vật thể lồi"}
-Cho $f$ là một hàm thuộc lớp $C^2$ trên $S^{n-1}$. Khi đó có một vật thể lồi $K$ và một số $r \ge 0$ với $f = h_K - r h_B$ trên $S^{n-1}$.
+Cho $f$ là một hàm thuộc lớp $C^2$ trên $S^{n-1}$. Khi đó có một vật thể lồi $K$ và một số $r \ge 0$ sao cho $f = h_K - r h_B$ trên $S^{n-1}$.
 :::
 
 ::: proof

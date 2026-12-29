@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Khoảng cách là một giá trị lớn nhất tính từ các hàm tựa
 
-N3 đo khoảng cách giữa hai tập compact khác rỗng $A$ và $C$ bằng @def:cmap-hausdorff-distance. Với $A_\varepsilon = \{ x : d(x, A) \le \varepsilon \}$, ta có $d_H(A, C) \le \varepsilon$ đúng khi $A \subseteq C_\varepsilon$ và $C \subseteq A_\varepsilon$ (@fig:cbod-hausdorff). N3 viết $\mathcal{K}(X)$ cho không gian mọi tập con compact khác rỗng của $X$, nên $\mathcal{K}^n$ là một tập con của $\mathcal{K}(\mathbb{R}^n)$. Với một tập compact $A$, mỗi điểm có một điểm gần nhất trong $A$, nên $A_\varepsilon = A + \varepsilon B$.
+N3 đo khoảng cách giữa hai tập compact khác rỗng $A$ và $C$ bằng @def:cmap-hausdorff-distance. Với $A_\varepsilon = \{ x : d(x, A) \le \varepsilon \}$, ta có $d_H(A, C) \le \varepsilon$ khi và chỉ khi $A \subseteq C_\varepsilon$ và $C \subseteq A_\varepsilon$ (@fig:cbod-hausdorff). N3 viết $\mathcal{K}(X)$ cho không gian mọi tập con compact khác rỗng của $X$, nên $\mathcal{K}^n$ là một tập con của $\mathcal{K}(\mathbb{R}^n)$. Với một tập compact $A$, mỗi điểm có một điểm gần nhất trong $A$, nên $A_\varepsilon = A + \varepsilon B$.
 
 ::: figure fig:cbod-hausdorff {fig=g26-cbod-hausdorff width=0.9}
 Một hình tròn $K$ và một tam giác $L$ với $\varepsilon = d_H(K, L)$. Trái: $L$ nằm trong vật thể song song $K + \varepsilon B$, và chạm vào nó tại một đỉnh. Phải: $K$ nằm trong $L + \varepsilon B$.
@@ -50,7 +50,7 @@ Cho các vật thể lồi $K, K', L, L'$, một số $\lambda \ge 0$ và một 
 :::
 
 ::: proof
-Phần 1 suy ra từ @eq:cbod-metric, vì các hàm tựa cộng được với nhau và $h_{\lambda K} = \lambda h_K$. Với phần 2, gọi $\varepsilon$ là vế phải. Khi đó $K \cup L \subseteq (K' \cup L') + \varepsilon B \subseteq \operatorname{conv}(K' \cup L') + \varepsilon B$. Tập cuối là tập lồi, nên nó chứa $\operatorname{conv}(K \cup L)$. Bao hàm kia chứng minh tương tự. Với phần 3, đặt $\varepsilon = d_H(K, K')$. Khi đó $AK \subseteq A(K' + \varepsilon B) = AK' + \varepsilon AB \subseteq AK' + \varepsilon \|A\| B$, và điều tương tự đúng khi đổi vai trò của $K$ và $K'$. Một phép chiếu trực giao có chuẩn không quá $1$.
+Phần 1 suy ra từ @eq:cbod-metric, vì hàm tựa của một tổng là tổng các hàm tựa và $h_{\lambda K} = \lambda h_K$. Với phần 2, gọi $\varepsilon$ là vế phải. Khi đó $K \cup L \subseteq (K' \cup L') + \varepsilon B \subseteq \operatorname{conv}(K' \cup L') + \varepsilon B$. Tập cuối là tập lồi, nên nó chứa $\operatorname{conv}(K \cup L)$. Bao hàm kia chứng minh tương tự. Với phần 3, đặt $\varepsilon = d_H(K, K')$. Khi đó $AK \subseteq A(K' + \varepsilon B) = AK' + \varepsilon AB \subseteq AK' + \varepsilon \|A\| B$, và điều tương tự đúng khi đổi vai trò của $K$ và $K'$. Một phép chiếu trực giao có chuẩn không quá $1$.
 :::
 
 ## Giao
@@ -74,7 +74,7 @@ Bước 2. Nếu $\delta = 0$, thì $K_j = K$ và $L_j = L$, và bao hàm ở cu
 $$ y = (1 - \lambda)x = (1 - \lambda) a + \lambda \Big( \frac{1 - \lambda}{\lambda} \, b \Big) , $$
 và vectơ cuối có độ dài không quá $(\rho/\delta) \, \delta = \rho$. Vậy $y$ là một tổ hợp lồi của hai điểm của $K_j$, và $y \in K_j$. Tương tự, $y \in L_j$. Vì $|x - y| = \lambda |x| \le R\delta / \rho$, ta được $K \cap L \subseteq (K_j \cap L_j) + (R \delta_j / \rho) B$.
 
-Bước 3. Cho $\varepsilon > 0$. Nếu $K_j \cap L_j \subseteq (K \cap L) + \varepsilon B$ sai với vô hạn chỉ số $j$, thì có các điểm $y_j \in K_j \cap L_j$ với $d(y_j, K \cap L) > \varepsilon$ với các $j$ này. Theo @thm:bolzano-weierstrass-rn, một dãy con hội tụ tới một điểm $y$. Từ $d(y_j, K) \le \delta_j$ ta được $y \in K$, và tương tự $y \in L$. Điều này mâu thuẫn với $d(y_j, K \cap L) > \varepsilon$ với các $y_j$ gần $y$. Vậy Bước 2 và Bước 3 cho $d_H(K_j \cap L_j, K \cap L) \to 0$.
+Bước 3. Cho $\varepsilon > 0$. Nếu $K_j \cap L_j \subseteq (K \cap L) + \varepsilon B$ sai với vô hạn chỉ số $j$, thì với các $j$ này có các điểm $y_j \in K_j \cap L_j$ sao cho $d(y_j, K \cap L) > \varepsilon$. Theo @thm:bolzano-weierstrass-rn, một dãy con hội tụ tới một điểm $y$. Từ $d(y_j, K) \le \delta_j$ ta được $y \in K$, và tương tự $y \in L$. Điều này mâu thuẫn với $d(y_j, K \cap L) > \varepsilon$ đối với các $y_j$ gần $y$. Vậy Bước 2 và Bước 3 cho $d_H(K_j \cap L_j, K \cap L) \to 0$.
 :::
 
 ::: check chk:cbod-metric

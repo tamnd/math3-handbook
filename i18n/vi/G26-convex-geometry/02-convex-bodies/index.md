@@ -6,17 +6,17 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một vật thể lồi là một tập lồi compact, chẳng hạn một hình tròn, một tam giác, một hình lập phương hay một đoạn thẳng. Chương này mô tả một vật thể bằng một hàm của hướng. Với mỗi hướng $u$, vật thể có hai đường thẳng tựa hoặc hai mặt phẳng tựa song song, và hàm tựa $h_K(u)$ cho biết cái thứ nhất trong hai cái đó cách gốc tọa độ bao xa. Vật thể là tập các điểm nằm phía sau mọi mặt phẳng này. Vậy hàm này chứa toàn bộ vật thể.
+Một vật thể lồi là một tập lồi compact, chẳng hạn một hình tròn, một tam giác, một hình lập phương hay một đoạn thẳng. Chương này mô tả một vật thể bằng một hàm của hướng. Với mỗi hướng $u$, vật thể có hai đường thẳng tựa hoặc hai mặt phẳng tựa song song, và hàm tựa $h_K(u)$ cho biết đường (hoặc mặt phẳng) thứ nhất cách gốc tọa độ bao xa. Vật thể là tập các điểm nằm phía sau mọi mặt phẳng này. Vậy hàm này chứa toàn bộ vật thể.
 
 Bề rộng theo một hướng $u$ là khoảng cách giữa hai đường thẳng tựa. Một vật thể có thể có cùng một bề rộng theo mọi hướng mà vẫn không phải là một hình tròn. Tam giác Reuleaux trong @fig:cbod-reuleaux là một vật thể như vậy.
 
 ::: figure fig:cbod-reuleaux {fig=g26-cbod-reuleaux width=0.9}
-Tam giác Reuleaux có bề rộng $1$ ở ba vị trí, quay một góc $0^\circ$, $20^\circ$ và $45^\circ$. Ở mỗi vị trí nó nằm giữa hai đường thẳng $y = 0$ và $y = 1$ và chạm vào cả hai. Một đường thẳng chạm vào một đỉnh, và đường thẳng kia chạm vào cung tròn có tâm tại đỉnh này.
+Tam giác Reuleaux có bề rộng $1$ ở ba vị trí, lần lượt quay các góc $0^\circ$, $20^\circ$ và $45^\circ$. Ở mỗi vị trí nó nằm giữa hai đường thẳng $y = 0$ và $y = 1$ và chạm vào cả hai. Một đường thẳng chạm vào một đỉnh, và đường thẳng kia chạm vào cung tròn có tâm tại đỉnh này.
 :::
 
 Tổng của hai vật thể có hàm tựa là tổng của hai hàm tựa. Khoảng cách giữa hai vật thể là hiệu lớn nhất giữa các hàm tựa của chúng. Với khoảng cách này, các vật thể nằm trong một hình cầu lập thành một không gian compact, và đây là định lý chọn Blaschke. Định lý này cho ta các vật thể có tính chất cực trị, chẳng hạn một vật thể có diện tích nhỏ nhất trong mọi vật thể có một bề rộng cho trước.
 
-Hàm tựa là một hàm lồi, và phần đầu của chương nghiên cứu các hàm lồi trên $\mathbb{R}^n$. Các đạo hàm của một hàm tựa mô tả các mặt của vật thể. Cuối chương ta nghiên cứu các vật thể có bề rộng không đổi. Trong mặt phẳng, chu vi của chúng chỉ phụ thuộc vào bề rộng. Trong mỗi số chiều, chúng đúng là các tập không thể lớn thêm mà không có đường kính lớn hơn.
+Hàm tựa là một hàm lồi, và phần đầu của chương nghiên cứu các hàm lồi trên $\mathbb{R}^n$. Các đạo hàm của một hàm tựa mô tả các mặt của vật thể. Cuối chương ta nghiên cứu các vật thể có bề rộng không đổi. Trong mặt phẳng, chu vi của chúng chỉ phụ thuộc vào bề rộng. Trong mỗi số chiều, chúng chính là các tập không thể lớn thêm mà không có đường kính lớn hơn.
 
 ## Mục tiêu
 

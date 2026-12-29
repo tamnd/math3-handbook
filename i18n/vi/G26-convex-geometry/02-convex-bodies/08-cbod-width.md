@@ -21,10 +21,10 @@ và một vật thể có bề rộng không đổi $w$ có đường kính $w$.
 ## Chu vi
 
 ::: definition def:cbod-perimeter (Chu vi) {lean="none: Mathlib không có chu vi của một tập lồi"}
-Một đa giác lồi $P$ là bao lồi của một tập hữu hạn $V \subseteq \mathbb{R}^2$. Với một vectơ đơn vị $u$, mặt $F(P, u)$ là bao lồi của các điểm của $V$ nằm trong nó. Mặt này nằm trên đường thẳng $\langle x, u \rangle = h_P(u)$, nên nó là một điểm hoặc một đoạn thẳng. Nó chỉ là một đoạn thẳng khi $u$ trực giao với $x - y$ với hai điểm khác nhau $x, y \in V$ nào đó, nên điều này chỉ xảy ra với hữu hạn $u$. Chu vi $\operatorname{per}(P)$ là tổng các độ dài của $F(P, u)$ trên hữu hạn $u$ này. Chu vi của một vật thể lồi $K \subseteq \mathbb{R}^2$ là cận trên đúng của $\operatorname{per}(P)$ trên mọi đa giác lồi $P \subseteq K$.
+Một đa giác lồi $P$ là bao lồi của một tập hữu hạn $V \subseteq \mathbb{R}^2$. Với một vectơ đơn vị $u$, mặt $F(P, u)$ là bao lồi của các điểm của $V$ nằm trong nó. Mặt này nằm trên đường thẳng $\langle x, u \rangle = h_P(u)$, nên nó là một điểm hoặc một đoạn thẳng. Nó chỉ là một đoạn thẳng khi có hai điểm khác nhau $x, y \in V$ sao cho $u$ trực giao với $x - y$, nên điều này chỉ xảy ra với hữu hạn $u$. Chu vi $\operatorname{per}(P)$ là tổng các độ dài của $F(P, u)$ trên hữu hạn $u$ này. Chu vi của một vật thể lồi $K \subseteq \mathbb{R}^2$ là cận trên đúng của $\operatorname{per}(P)$ trên mọi đa giác lồi $P \subseteq K$.
 :::
 
-Vậy chu vi cộng các độ dài của các cạnh, và một điểm có chu vi $0$. Một đoạn thẳng có độ dài $l$ có chu vi $2l$, vì nó là mặt của chính nó với hai vectơ đơn vị $u$ và $-u$.
+Vậy chu vi là tổng các độ dài của các cạnh, và một điểm có chu vi $0$. Một đoạn thẳng dài $l$ có chu vi $2l$, vì nó là mặt của chính nó với hai vectơ đơn vị $u$ và $-u$.
 
 ::: proposition prop:cbod-perimeter (Chu vi tính từ hàm tựa) {lean="none: Mathlib không có chu vi của một tập lồi"}
 Với mỗi vật thể lồi $K \subseteq \mathbb{R}^2$,
@@ -44,7 +44,7 @@ $$ \int_0^{2\pi} h_P \, d\theta = \sum_{i=1}^m \langle v_i, u^\perp(\theta_{i-1}
 :::
 
 ::: corollary cor:cbod-barbier (Chu vi của một vật thể có bề rộng không đổi) {lean="none: Mathlib không có chu vi của một tập lồi"}
-Mỗi vật thể phẳng có bề rộng không đổi $w$ có chu vi $\pi w$.
+Chu vi của mỗi vật thể phẳng có bề rộng không đổi $w$ bằng $\pi w$.
 :::
 
 ::: proof
@@ -52,7 +52,7 @@ Bề rộng trung bình của vật thể là $w$, nên @eq:cbod-perimeter cho $
 :::
 
 ::: example ex:cbod-reuleaux-support (Hàm tựa của tam giác Reuleaux)
-Đặt tâm của tam giác Reuleaux $R$ có bề rộng $1$ tại $0$, với các đỉnh $p_k = u(\pi/2 + 2\pi k/3)/\sqrt{3}$ với $k = 1, 2, 3$. Khi đó $R = B(p_1, 1) \cap B(p_2, 1) \cap B(p_3, 1)$ có bề rộng không đổi $1$ (@exr:cbod-reuleaux-polygons với $m = 1$), và
+Cho $R$ là tam giác Reuleaux có bề rộng $1$, đặt sao cho tâm của nó là $0$ và các đỉnh của nó là $p_k = u(\pi/2 + 2\pi k/3)/\sqrt{3}$, $k = 1, 2, 3$. Khi đó $R = B(p_1, 1) \cap B(p_2, 1) \cap B(p_3, 1)$ có bề rộng không đổi $1$ (@exr:cbod-reuleaux-polygons với $m = 1$), và
 $$ h_R(u) = \begin{cases} \langle p_k, u \rangle & \text{nếu góc giữa } u \text{ và } p_k \text{ không lớn hơn } \pi/6, \\ 1 + \langle p_k, u \rangle & \text{nếu góc giữa } u \text{ và } -p_k \text{ không lớn hơn } \pi/6. \end{cases} $$
 Sáu cung có góc $\pi/3$ phủ đường tròn. Với dòng thứ hai, $R \subseteq B(p_k, 1)$ cho $h_R(u) \le 1 + \langle p_k, u \rangle$. Nhìn từ $p_k$, hai đỉnh kia nằm theo các hướng lệch $\pm\pi/6$ so với $-p_k$, nên $p_k + u$ nằm trên cung của $R$ có tâm $p_k$, và dấu bằng xảy ra. Với dòng thứ nhất, góc giữa $-u$ và $-p_k$ không lớn hơn $\pi/6$, và $h_R(u) = 1 - h_R(-u) = \langle p_k, u \rangle$, vì $R$ có bề rộng không đổi $1$. Tích phân của $h_R$ trên $[0, 2\pi]$ là $\pi$, đúng như @cor:cbod-barbier nói. Kiểm thử `TestReuleauxPerimeter` kiểm tra điều này bằng tích phân số.
 :::
@@ -75,7 +75,7 @@ Viết $\langle x - c, v(t) \rangle = \rho \cos(t - t_0)$ với $\rho \ge 0$. V�
 Trên $[-\pi/2, \pi/2]$, các nghiệm của $\cos s \ge \kappa$ tạo thành một khoảng, và khoảng này chứa $-t_0$ và $\varphi - t_0$. Vậy nó chứa $t - t_0$ với mọi $t \in [0, \varphi]$, và $\gamma \subseteq B(x, w)$.
 :::
 
-@fig:cbod-arc vẽ chứng minh của phần 2 ở dưới.
+@fig:cbod-arc minh họa chứng minh phần 2 của định lý dưới đây.
 
 ::: figure fig:cbod-arc {fig=g26-cbod-arc width=0.9}
 Chứng minh của phần 2 của @thm:cbod-complete-width với $w = 1$ và $d = 0.5$. Vật thể nằm trong dải, nó chứa $q$, $p$ và $q'$, và nó chứa cả hai cung ngắn từ $q$ đến $q'$. Cung dưới ra khỏi dải.
@@ -106,15 +106,15 @@ vì $w - d > 0$ và $w + d - 2s \ge w - d > 0$.
 
 *Hai cung trong $K$.* Đặt $r = |q'|$, nên $0 < r \le w$. Đặt $e = q'/r$, và cho $f \in E$ là một vectơ đơn vị trực giao với $e$. Các điểm $c_\pm = (r/2) e \pm h f$ với $h = \sqrt{w^2 - r^2/4} > 0$ cách $0$ và cách $q'$ một khoảng $w$. Gọi $\gamma_\pm$ là cung ngắn từ $0$ đến $q'$ trên đường tròn trong $E$ có tâm $c_\pm$ và bán kính $w$. Mỗi $x \in K$ thỏa $|x| \le w$ và $|x - q'| \le w$. Vậy $\gamma_\pm \subseteq B(x, w)$ theo @lem:cbod-short-arc, và $\gamma_\pm \subseteq K \subseteq S$ theo @eq:cbod-ball-intersection.
 
-*Các cung ra khỏi dải.* Theo ký hiệu của bổ đề, $\gamma_\pm$ là $y(t) = c_\pm + w(-\cos t \, c_\pm / w + \sin t \, \tau)$ với $0 \le t \le \varphi$, với một vectơ đơn vị $\tau \perp c_\pm$ trong $E$, và $\langle q', \tau \rangle = \langle y(\varphi), \tau \rangle = w \sin\varphi > 0$. Các vectơ đơn vị của $E$ trực giao với $c_\pm$ là $\pm(he \mp (r/2) f)/w$, nên $\tau_\pm = (he \mp (r/2) f)/w$. Vì $y(t) \in S$, ta có $0 \le \langle y(t), u \rangle / t \to w \langle \tau_\pm, u \rangle$ khi $t \downarrow 0$. Viết $u = \alpha e + \beta f$ với $\alpha^2 + \beta^2 = 1$. Hai bất đẳng thức $\langle \tau_\pm, u \rangle \ge 0$ nói rằng $h\alpha \ge (r/2)|\beta|$. Vậy $\alpha \ge 0$ và $h^2 \alpha^2 \ge (r^2/4)(1 - \alpha^2)$, tức là $w^2 \alpha^2 \ge r^2/4$ và $\alpha \ge r/(2w)$. Khi đó $|q' - wu|^2 = r^2 - 2w\alpha r + w^2 \le w^2$, trái với @eq:cbod-far. Vậy $d = w$, và $K$ có bề rộng không đổi $w$.
+*Các cung ra khỏi dải.* Theo ký hiệu của bổ đề, $\gamma_\pm$ là $y(t) = c_\pm + w(-\cos t \, c_\pm / w + \sin t \, \tau)$ trong đó $0 \le t \le \varphi$ và $\tau$ là một vectơ đơn vị trong $E$ với $\tau \perp c_\pm$, và $\langle q', \tau \rangle = \langle y(\varphi), \tau \rangle = w \sin\varphi > 0$. Các vectơ đơn vị của $E$ trực giao với $c_\pm$ là $\pm(he \mp (r/2) f)/w$, nên $\tau_\pm = (he \mp (r/2) f)/w$. Vì $y(t) \in S$, ta có $0 \le \langle y(t), u \rangle / t \to w \langle \tau_\pm, u \rangle$ khi $t \downarrow 0$. Viết $u = \alpha e + \beta f$ với $\alpha^2 + \beta^2 = 1$. Hai bất đẳng thức $\langle \tau_\pm, u \rangle \ge 0$ nói rằng $h\alpha \ge (r/2)|\beta|$. Vậy $\alpha \ge 0$ và $h^2 \alpha^2 \ge (r^2/4)(1 - \alpha^2)$, tức là $w^2 \alpha^2 \ge r^2/4$ và $\alpha \ge r/(2w)$. Khi đó $|q' - wu|^2 = r^2 - 2w\alpha r + w^2 \le w^2$, trái với @eq:cbod-far. Vậy $d = w$, và $K$ có bề rộng không đổi $w$.
 
 *Phần 3.* Một vật thể chứa $\operatorname{conv} \overline{A}$ thì chứa $A$, nên ta có thể giả sử $A$ là một vật thể lồi. Gọi $\mathcal{M}$ là tập các vật thể lồi $M \supseteq A$ với $\operatorname{diam} M = w$.
 
 Theo @thm:cvxh-jung, $A$ nằm trong một hình cầu $B(c, R)$ với $R \le w\sqrt{n/(2n + 2)} < w$. Ngoài ra $w \le 2R$. Đặt $M_0 = \operatorname{conv}(A \cup B(c, w - R))$. Với $a \in A$ và $b \in B(c, w - R)$ ta có $|a - b| \le w$, và khoảng cách giữa hai điểm của hình cầu không lớn hơn $2(w - R) \le w$. Vậy $M_0 \in \mathcal{M}$, và $\operatorname{vol}(M_0) > 0$.
 
-Mỗi $M \in \mathcal{M}$ nằm trong $B(a, w)$ với một $a \in A$ cố định. Cho $M_j \in \mathcal{M}$ hội tụ tới $M$. Khoảng cách từ mỗi điểm của $A$ đến $M$ không lớn hơn $d_H(M_j, M)$, nên $A \subseteq M$. Ngoài ra $|\operatorname{diam} M - \operatorname{diam} M_j| \le 2 d_H(M_j, M)$, nên $M \in \mathcal{M}$. Theo @thm:cbod-blaschke và @prop:cbod-volume, thể tích đạt giá trị lớn nhất trên $\mathcal{M}$, tại một $M^*$ nào đó với $\operatorname{vol}(M^*) \ge \operatorname{vol}(M_0) > 0$.
+Cố định một điểm $a \in A$; khi đó mỗi $M \in \mathcal{M}$ nằm trong $B(a, w)$. Cho $M_j \in \mathcal{M}$ hội tụ tới $M$. Khoảng cách từ mỗi điểm của $A$ đến $M$ không lớn hơn $d_H(M_j, M)$, nên $A \subseteq M$. Ngoài ra $|\operatorname{diam} M - \operatorname{diam} M_j| \le 2 d_H(M_j, M)$, nên $M \in \mathcal{M}$. Theo @thm:cbod-blaschke và @prop:cbod-volume, thể tích đạt giá trị lớn nhất trên $\mathcal{M}$, tại một $M^*$ nào đó với $\operatorname{vol}(M^*) \ge \operatorname{vol}(M_0) > 0$.
 
-Ta chứng minh rằng $M^*$ là tập đầy đủ. Cho $y \notin M^*$ với $\operatorname{diam}(M^* \cup \{y\}) = w$. Khi đó $M' = \operatorname{conv}(M^* \cup \{y\}) \in \mathcal{M}$. Một vật thể lồi không có điểm trong thì nằm trong một siêu phẳng theo @prop:cvxh-relative-interior, và nó có thể tích $0$. Vậy $M^*$ chứa một hình cầu $B(z, \varepsilon)$. Chọn $\eta > 0$ với $B(y, \eta) \cap M^* = \emptyset$. Với $s > 0$ nhỏ, hình cầu $(1 - s) y + s B(z, \varepsilon)$ nằm trong $M'$ và trong $B(y, \eta)$. Vậy $\operatorname{vol}(M') > \operatorname{vol}(M^*)$, và điều này sai. Theo phần 2, $M^*$ là một vật thể có bề rộng không đổi $w$, và nó chứa $A$.
+Ta chứng minh rằng $M^*$ là tập đầy đủ. Cho $y \notin M^*$ với $\operatorname{diam}(M^* \cup \{y\}) = w$. Khi đó $M' = \operatorname{conv}(M^* \cup \{y\}) \in \mathcal{M}$. Một vật thể lồi không có điểm trong thì nằm trong một siêu phẳng theo @prop:cvxh-relative-interior, và nó có thể tích $0$. Vậy $M^*$ chứa một hình cầu $B(z, \varepsilon)$. Chọn $\eta > 0$ sao cho $B(y, \eta) \cap M^* = \emptyset$. Với $s > 0$ nhỏ, hình cầu $(1 - s) y + s B(z, \varepsilon)$ nằm trong $M'$ và trong $B(y, \eta)$. Vậy $\operatorname{vol}(M') > \operatorname{vol}(M^*)$, và điều này sai. Theo phần 2, $M^*$ là một vật thể có bề rộng không đổi $w$, và nó chứa $A$.
 :::
 
 ## Tổng của nhiều tập
@@ -122,7 +122,7 @@ Ta chứng minh rằng $M^*$ là tập đầy đủ. Cho $y \notin M^*$ với $\
 Tổng của các tập không lồi thì gần như lồi. Cho $A = \{0, 1\} \subseteq \mathbb{R}$. Tổng của $m$ bản sao của $A$ là $\{0, 1, \dots, m\}$. Sau khi chia cho $m$, tập này cách mỗi điểm của $[0, 1] = \operatorname{conv} A$ không quá $1/(2m)$.
 
 ::: example ex:cbod-shapley-folkman (Bổ đề của Shapley và Folkman trong mặt phẳng)
-Cho $A_1, \dots, A_m \subseteq \mathbb{R}^2$ là các tập compact có đường kính không lớn hơn $D$. Bổ đề của Shapley và Folkman trong mặt phẳng nói rằng mỗi $x \in \operatorname{conv} A_1 + \dots + \operatorname{conv} A_m$ là một tổng $x_1 + \dots + x_m$ với $x_i \in \operatorname{conv} A_i$ với mọi $i$ và $x_i \in A_i$ với mọi $i$ trừ nhiều nhất hai chỉ số. Lời giải của @exr:cbod-shapley-folkman chứng minh điều này trong $\mathbb{R}^n$, với $n$ thay cho hai.
+Cho $A_1, \dots, A_m \subseteq \mathbb{R}^2$ là các tập compact có đường kính không lớn hơn $D$. Bổ đề của Shapley và Folkman trong mặt phẳng nói rằng mỗi $x \in \operatorname{conv} A_1 + \dots + \operatorname{conv} A_m$ là một tổng $x_1 + \dots + x_m$, trong đó $x_i \in \operatorname{conv} A_i$ với mọi $i$, và $x_i \in A_i$ với mọi $i$ trừ nhiều nhất hai chỉ số. Lời giải của @exr:cbod-shapley-folkman chứng minh điều này trong $\mathbb{R}^n$, với $n$ thay cho hai.
 
 Mỗi điểm của $\operatorname{conv} A_i$ cách mỗi điểm của $A_i$ không quá $D$. Ta thay hai điểm ngoại lệ $x_i$ bằng các điểm của $A_i$. Vậy mỗi điểm của $\operatorname{conv}(A_1 + \dots + A_m) \subseteq \operatorname{conv} A_1 + \dots + \operatorname{conv} A_m$ cách $A_1 + \dots + A_m$ không quá $2D$. Sau khi chia cho $m$, tổng cách bao lồi của nó một khoảng $d_H \le 2D/m$. Phát biểu trong $\mathbb{R}^n$, với nhiều nhất $n$ chỉ số ngoại lệ, là **định lý Shapley-Folkman** (@exr:cbod-shapley-folkman).
 :::

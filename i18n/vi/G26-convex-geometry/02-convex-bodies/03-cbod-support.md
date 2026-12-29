@@ -22,7 +22,7 @@ Với một vectơ đơn vị $u$, siêu phẳng $\{ y : \langle y, u \rangle = 
 Một vật thể phẳng $K$, một vectơ đơn vị $u$ và hai đường thẳng tựa vuông góc với $u$. Đường thẳng trên là $\langle y, u \rangle = h_K(u)$ và chạm vào $K$ theo mặt $F(K, u)$. Đường thẳng dưới là $\langle y, u \rangle = -h_K(-u)$. Khoảng cách giữa hai đường thẳng là bề rộng $w_K(u)$.
 :::
 
-Với mỗi $y$, hàm $x \mapsto \langle y, x \rangle$ là tuyến tính. Giá trị lớn nhất của các hàm như vậy có hai tính chất. Với $\lambda \ge 0$ ta có $h_K(\lambda x) = \lambda h_K(x)$. Với mọi $x$ và $z$ ta có $\langle y, x + z \rangle \le h_K(x) + h_K(z)$ với mỗi $y \in K$, nên $h_K(x + z) \le h_K(x) + h_K(z)$. Vậy $h_K$ là hàm dưới tuyến tính (@def:cbod-sublinear). Nếu $K \subseteq RB$, thì $\langle y, x \rangle \le \langle y, z \rangle + R|x - z|$ với $y \in K$, nên
+Với mỗi $y$, hàm $x \mapsto \langle y, x \rangle$ là tuyến tính. Hàm bằng giá trị lớn nhất của các hàm như vậy tại từng điểm có hai tính chất. Với $\lambda \ge 0$ ta có $h_K(\lambda x) = \lambda h_K(x)$. Với mọi $x$, $z$ và mỗi $y \in K$ ta có $\langle y, x + z \rangle \le h_K(x) + h_K(z)$, nên $h_K(x + z) \le h_K(x) + h_K(z)$. Vậy $h_K$ là hàm dưới tuyến tính (@def:cbod-sublinear). Nếu $K \subseteq RB$, thì $\langle y, x \rangle \le \langle y, z \rangle + R|x - z|$ với $y \in K$, nên
 $$ |h_K(x) - h_K(z)| \le R \, |x - z| \qquad \text{với mọi } x, z \in \mathbb{R}^n . $$ {#eq:cbod-support-lipschitz}
 
 ::: definition def:cbod-minkowski-sum (Tổng Minkowski) {lean="none: Mathlib viết nó là A + B với phép cộng từng điểm của các tập"}
@@ -37,7 +37,7 @@ $$ w(K) = \frac{1}{\omega_n} \int_{S^{n-1}} w_K \, d\sigma = \frac{2}{\omega_n} 
 với độ đo mặt $\sigma$ của @def:cvar-surface-measure.
 :::
 
-Dạng thứ hai trong @eq:cbod-mean-width đúng vì $u \mapsto -u$ giữ nguyên $\sigma$. Một hình cầu bán kính $r$ có bề rộng $2r$ theo mọi hướng, nên bề rộng trung bình của nó là $2r$. Trong mặt phẳng $\omega_2 = 2\pi$, và ta viết $h_K(\theta)$ cho $h_K(\cos\theta, \sin\theta)$. Khi đó $w(K) = \frac{1}{\pi} \int_0^{2\pi} h_K(\theta) \, d\theta$, và @sec:cbod-width chứng minh rằng đây là chu vi của $K$ chia cho $\pi$.
+Dạng thứ hai trong @eq:cbod-mean-width đúng vì $u \mapsto -u$ giữ nguyên $\sigma$. Một hình cầu bán kính $r$ có bề rộng $2r$ theo mọi hướng, nên bề rộng trung bình của nó là $2r$. Trong mặt phẳng, $\omega_2 = 2\pi$, và ta viết $h_K(\theta)$ cho $h_K(\cos\theta, \sin\theta)$. Khi đó $w(K) = \frac{1}{\pi} \int_0^{2\pi} h_K(\theta) \, d\theta$, và @sec:cbod-width chứng minh rằng đây là chu vi của $K$ chia cho $\pi$.
 
 ## Hàm tựa của một số vật thể
 
@@ -47,7 +47,7 @@ Dạng thứ hai trong @eq:cbod-mean-width đúng vì $u \mapsto -u$ giữ nguy�
 2. Một đoạn thẳng $[-a, a]$: giá trị lớn nhất của $\langle ta, x \rangle$ với $-1 \le t \le 1$ là $|\langle a, x \rangle|$.
 3. Hình lập phương $C = [-1, 1]^n$: $\langle y, x \rangle = \sum_i y_i x_i$ lớn nhất khi $y_i$ là dấu của $x_i$, nên $h_C(x) = \sum_i |x_i|$.
 4. Đa diện chữ thập (cross-polytope) $O = \operatorname{conv}\{\pm e_1, \dots, \pm e_n\}$: một hàm tuyến tính có cùng giá trị lớn nhất trên một tập hữu hạn và trên bao lồi của tập đó. Vậy $h_O(x) = \max_i |x_i|$.
-5. Ellipsoid $E = \{ y : \sum_i y_i^2 / a_i^2 \le 1 \}$ với $a_i > 0$: nó là $AB$ với ma trận đường chéo $A$ có các phần tử $a_i$, và @prop:cbod-support-rules ở dưới cho $h_E(x) = h_B(Ax) = \big(\sum_i a_i^2 x_i^2\big)^{1/2}$.
+5. Ellipsoid $E = \{ y : \sum_i y_i^2 / a_i^2 \le 1 \}$ với $a_i > 0$: nó là $AB$ với ma trận chéo $A$ có các phần tử $a_i$, và @prop:cbod-support-rules ở dưới cho $h_E(x) = h_B(Ax) = \big(\sum_i a_i^2 x_i^2\big)^{1/2}$.
 6. Nửa hình tròn $D^+ = \{ y \in \mathbb{R}^2 : |y| \le 1, \ y_2 \ge 0 \}$: nếu $u_2 \ge 0$ và $u \ne 0$, thì $u / |u| \in D^+$ cho giá trị lớn nhất $|u|$ của $\langle y, u \rangle$ trên hình tròn. Nếu $u_2 < 0$, thì $\langle y, u \rangle \le y_1 u_1 \le |u_1|$ trên $D^+$, với dấu bằng tại $y = (\pm 1, 0)$. Vậy $h_{D^+}(u) = |u|$ với $u_2 \ge 0$ và $h_{D^+}(u) = |u_1|$ với $u_2 < 0$.
 :::
 
@@ -65,7 +65,7 @@ $$ K = \{ x \in \mathbb{R}^n : \langle x, v \rangle \le h(v) \text{ với mọi 
 
 Tập $K$ là một giao của các nửa không gian đóng, nên nó đóng và lồi. Với $x \in K$ và $x \ne 0$ ta có $|x| = \langle x, x/|x| \rangle \le h(x/|x|) \le M$. Vậy $K \subseteq MB$, và $K$ bị chặn.
 
-Cố định $u \in \mathbb{R}^n$. Theo @thm:cbod-subgradient có một vectơ $a$ với $h(y) \ge h(u) + \langle a, y - u \rangle$ với mọi $y$. Với $y = 0$, điều này cho $\langle a, u \rangle \ge h(u)$. Với $y = 2u$, nó cho $2h(u) \ge h(u) + \langle a, u \rangle$, nên $\langle a, u \rangle \le h(u)$. Vậy $\langle a, u \rangle = h(u)$, và bất đẳng thức trở thành $h(y) \ge \langle a, y \rangle$ với mọi $y$. Vậy $a \in K$. Do đó $K$ khác rỗng, $K$ là một vật thể lồi, và $h_K(u) \ge \langle a, u \rangle = h(u)$. Định nghĩa của $K$ cho $h_K(u) \le h(u)$, nên $h_K = h$.
+Cố định $u \in \mathbb{R}^n$. Theo @thm:cbod-subgradient có một vectơ $a$ sao cho $h(y) \ge h(u) + \langle a, y - u \rangle$ với mọi $y$. Với $y = 0$, điều này cho $\langle a, u \rangle \ge h(u)$. Với $y = 2u$, nó cho $2h(u) \ge h(u) + \langle a, u \rangle$, nên $\langle a, u \rangle \le h(u)$. Vậy $\langle a, u \rangle = h(u)$, và bất đẳng thức trở thành $h(y) \ge \langle a, y \rangle$ với mọi $y$. Vậy $a \in K$. Do đó $K$ khác rỗng, $K$ là một vật thể lồi, và $h_K(u) \ge \langle a, u \rangle = h(u)$. Định nghĩa của $K$ cho $h_K(u) \le h(u)$, nên $h_K = h$.
 
 Về tính duy nhất, cho $L$ là một vật thể lồi với $h_L = h$. Mỗi điểm $x \in L$ thỏa $\langle x, v \rangle \le h_L(v)$ với mọi $v$, nên $L \subseteq K$. Nếu $x \notin L$, thì theo @thm:cvxh-separation có một siêu phẳng tách ngặt $x$ khỏi $L$. Vậy có một vectơ $v$ với $\langle x, v \rangle > h_L(v)$, và $x \notin K$. Do đó $L = K$.
 :::
