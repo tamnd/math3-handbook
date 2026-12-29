@@ -492,6 +492,9 @@ symbols:
     local:
       - scope: D9/03-degree-and-sensitivity
         meaning: 'the certificate complexity of a Boolean function f, as C(f), and the smallest size of a certificate at x, as C(f, x)'
+      - scope: G26/04-face-numbers
+        meaning: 'the cyclic polytope, the hull of n points on the moment curve in R^d, as C(n, d)'
+        concept: cyclic-polytope
       - scope: P5/07-channel-capacity
         meaning: 'the capacity of a channel W, as C(W), in bits for each use'
         concept: channel-capacity
@@ -2923,6 +2926,8 @@ symbols:
         scope: P3/05-weak-convergence
       - scope: G5/04-covering-spaces
         meaning: the lens space L(m, r), the orbit space of S^3 by Z/m
+      - scope: G26/04-face-numbers
+        meaning: the face lattice of a polytope P, its faces with the empty set and P, ordered by inclusion
       - scope: T4/12-bsd-modularity
         meaning: the L-function L(E, s) of an elliptic curve E over Q
       - scope: G5/12-lefschetz
@@ -6315,6 +6320,8 @@ symbols:
         meaning: 'the exponent of the approximation of the numbers alpha_1, ..., alpha_n with one common denominator, as lambda(alpha)'
       - scope: C7/04-flows-cuts
         meaning: 'the capacity of a smallest cut between x and y, as \lambda(x, y); the capacity of a global minimum cut of G, as \lambda(G)'
+      - scope: D15/01-min-cut-contraction
+        meaning: 'the size of a minimum cut of a multigraph G, the least number of edges between the two sides of a cut, as \lambda(G)'
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -6645,6 +6652,9 @@ symbols:
     meaning: the graph G/e that the contraction of the edge e of G gives
     concept: edge-contraction
     volume: D3
+    local:
+      - scope: D15/01-min-cut-contraction
+        meaning: the multigraph that the contraction of the edge e of G gives, with parallel edges kept and loops removed
   - latex: '\deg^{+}(.)'
     meaning: the out-degree of a vertex v of a directed graph, the number of arcs that leave v
     concept: out-degree
@@ -8094,6 +8104,8 @@ symbols:
         meaning: 'the term $f_i$ of a finite sum $f = \frac1n \sum_i f_i$'
       - scope: T8/04-lindemann-weierstrass
         meaning: 'the auxiliary polynomial that belongs to the exponent \alpha_i'
+      - scope: G26/04-face-numbers
+        meaning: the number of faces of dimension i of a polytope, with f_{-1} = 1; the f-vector is (f_0, ..., f_{d-1})
   - latex: 'A_k'
     meaning: the truncated SVD of rank k of a matrix A
     concept: truncated-svd
@@ -10166,6 +10178,9 @@ symbols:
       - scope: N24/10-toeplitz-szego
         meaning: 'the geometric mean of a function a \ge 0 on the circle, the exponential of the mean of \log a, as G(a)'
         concept: szego-first-limit-theorem
+      - scope: G26/04-face-numbers
+        meaning: the graph of a polytope P, with the vertices as nodes and the edges as links
+        concept: polytope-graph
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -15157,6 +15172,8 @@ symbols:
         meaning: 'the parameter of a curve of the family BLS12'
       - scope: C9/09-zero-knowledge
         meaning: a 3-coloring of a graph
+      - scope: G26/04-face-numbers
+        meaning: the alternating count of a union U of faces of a polytope, the sum of (-1)^dim H over the nonempty faces H in U
   - latex: 'U_M'
     meaning: the effective potential energy M^2/(2 m r^2) + U(r) of a central field for the angular momentum M
     concept: hamiltonian-function
@@ -22284,6 +22301,21 @@ symbols:
     volume: G26
   - latex: '\operatorname{per}(K)'
     meaning: 'the perimeter of a plane convex body K'
+    volume: G26
+  # G26 Convex Geometry, Chapter 4
+  - latex: 'h_i(P)'
+    meaning: 'the entry i of the h-vector of a simple or simplicial polytope P; for a simple P the number of vertices with i edges that go down'
+    concept: h-vector
+    volume: G26
+    local:
+      - scope: A15/04-transfer
+        meaning: 'the correction of the cosets in g t_i = t_{\sigma_g(i)} h_i(g), as h_i(g)'
+  - latex: 'g_i(P)'
+    meaning: 'the difference h_i - h_{i-1} of a simplicial polytope, with g_0 = 1'
+    concept: g-theorem
+    volume: G26
+  - latex: 'f^{O}'
+    meaning: 'the sum of 2^{in(v)} over the vertices v of a polytope, for an orientation O of its graph'
     volume: G26
   # D9 Boolean Functions, Chapter 1
   - latex: '\{-1, 1\}^n'

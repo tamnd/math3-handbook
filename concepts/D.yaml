@@ -7818,3 +7818,43 @@
     vi: giả thuyết 1/3-2/3
   home: D13/02-linear-extensions/07-lnx-width-two
   prerequisites: [balanced-pair, balance-constant]
+# D15 Randomized Algorithms
+# Chapter 1 Las Vegas and Monte Carlo: minimum cuts by contraction
+- id: las-vegas-algorithm
+  term:
+    en: Las Vegas algorithm
+    vi: thuật toán Las Vegas
+  forms:
+    en: [Las Vegas algorithms]
+  home: D15/01-min-cut-contraction/02-mcut-kinds
+  prerequisites: [randomized-algorithm, word-ram]
+- id: monte-carlo-algorithm
+  term:
+    en: Monte Carlo algorithm
+    vi: thuật toán Monte Carlo
+  forms:
+    en: [Monte Carlo algorithms]
+  home: D15/01-min-cut-contraction/02-mcut-kinds
+  prerequisites: [randomized-algorithm, word-ram]
+- id: amplification-by-repetition
+  term:
+    en: amplification by repetition
+    vi: khuếch đại bằng lặp lại
+  home: D15/01-min-cut-contraction/03-mcut-amplify
+  prerequisites: [monte-carlo-algorithm, independent-events]
+- id: near-minimum-cut
+  term:
+    en: near-minimum cut
+    vi: lát cắt gần nhỏ nhất
+  forms:
+    en: [near-minimum cuts]
+  home: D15/01-min-cut-contraction/05-mcut-count
+  prerequisites: [graph-cut, multigraph]
+- id: karger-stein-algorithm
+  term:
+    en: Karger-Stein algorithm
+    vi: thuật toán Karger-Stein
+  forms:
+    en: [algorithm of Karger and Stein]
+  home: D15/01-min-cut-contraction/06-mcut-karger-stein
+  prerequisites: [edge-contraction, monte-carlo-algorithm, amplification-by-repetition]
