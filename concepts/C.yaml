@@ -8006,3 +8006,114 @@
   home: C17/04-fenchel-rockafellar/08-frdl-toland
   prerequisites: [convex-conjugate, fenchel-moreau-theorem]
   mathlib: none
+# C17 Convex Analysis, Chapter 5 Monotone operators and proximal maps
+- id: monotone-operator
+  term:
+    en: monotone operator
+    vi: toán tử đơn điệu
+  forms:
+    en: [monotone operators]
+    vi: [các toán tử đơn điệu]
+  home: C17/05-monotone-operators/02-mxmn-monotone
+  prerequisites: [hilbert-space]
+  mathlib: none
+- id: maximally-monotone-operator
+  term:
+    en: maximally monotone operator
+    vi: toán tử đơn điệu cực đại
+  forms:
+    en: [maximally monotone operators, maximally monotone, maximal monotone operator]
+    vi: [các toán tử đơn điệu cực đại, đơn điệu cực đại]
+  home: C17/05-monotone-operators/02-mxmn-monotone
+  prerequisites: [monotone-operator]
+  mathlib: none
+- id: fitzpatrick-function
+  term:
+    en: Fitzpatrick function
+    vi: hàm Fitzpatrick
+  forms:
+    en: [Fitzpatrick functions]
+    vi: [các hàm Fitzpatrick]
+  home: C17/05-monotone-operators/02-mxmn-monotone
+  prerequisites: [monotone-operator, lower-semicontinuous-function, convex-conjugate, fenchel-young-inequality]
+  mathlib: none
+- id: resolvent-monotone-operator
+  term:
+    en: resolvent of a monotone operator
+    vi: giải thức của toán tử đơn điệu
+  forms:
+    en: [resolvent, resolvents]
+    vi: [giải thức, các giải thức]
+  home: C17/05-monotone-operators/03-mxmn-resolvents
+  prerequisites: [maximally-monotone-operator, firmly-nonexpansive-map, proximal-operator]
+  mathlib: none
+- id: yosida-approximation
+  term:
+    en: Yosida approximation
+    vi: xấp xỉ Yosida
+  forms:
+    en: [Yosida approximations]
+    vi: [các xấp xỉ Yosida]
+  home: C17/05-monotone-operators/03-mxmn-resolvents
+  prerequisites: [resolvent-monotone-operator, lipschitz-map, moreau-envelope]
+  mathlib: none
+- id: fejer-monotone-sequence
+  term:
+    en: Fejér monotone sequence
+    vi: dãy đơn điệu Fejér
+  forms:
+    en: [Fejér monotone sequences, Fejér monotone]
+    vi: [các dãy đơn điệu Fejér, đơn điệu Fejér]
+  home: C17/05-monotone-operators/07-mxmn-fejer
+  prerequisites: [hilbert-space, weak-convergence-normed]
+  mathlib: none
+- id: averaged-operator
+  term:
+    en: averaged operator
+    vi: toán tử trung bình hóa
+  forms:
+    en: [averaged operators, averaged]
+    vi: [các toán tử trung bình hóa, trung bình hóa]
+  home: C17/05-monotone-operators/07-mxmn-fejer
+  prerequisites: [nonexpansive-map, firmly-nonexpansive-map]
+  mathlib: none
+- id: krasnoselskii-mann-iteration
+  term:
+    en: Krasnosel'skiĭ-Mann iteration
+    vi: phép lặp Krasnosel'skiĭ-Mann
+  forms:
+    en: [Krasnosel'skiĭ-Mann iterations]
+    vi: [các phép lặp Krasnosel'skiĭ-Mann]
+  home: C17/05-monotone-operators/07-mxmn-fejer
+  prerequisites: [averaged-operator, fixed-point, fejer-monotone-sequence]
+  mathlib: none
+- id: proximal-point-algorithm
+  term:
+    en: proximal point algorithm
+    vi: thuật toán điểm gần kề
+  forms:
+    en: [proximal point method, proximal point algorithms]
+    vi: [phương pháp điểm gần kề]
+  home: C17/05-monotone-operators/08-mxmn-splitting
+  prerequisites: [resolvent-monotone-operator, proximal-operator, fejer-monotone-sequence]
+  mathlib: none
+- id: douglas-rachford-splitting
+  term:
+    en: Douglas-Rachford splitting
+    vi: phép tách Douglas-Rachford
+  forms:
+    en: [Douglas-Rachford method, Douglas-Rachford algorithm]
+    vi: [phương pháp Douglas-Rachford, thuật toán Douglas-Rachford]
+  home: C17/05-monotone-operators/08-mxmn-splitting
+  prerequisites: [resolvent-monotone-operator, krasnoselskii-mann-iteration, maximally-monotone-operator]
+  mathlib: none
+- id: convex-gradient-flow
+  term:
+    en: convex gradient flow
+    vi: dòng gradient của hàm lồi
+  forms:
+    en: [convex gradient flows, gradient flow of a convex function]
+    vi: [các dòng gradient của hàm lồi]
+  home: C17/05-monotone-operators/09-mxmn-flow
+  prerequisites: [subdifferential, proper-convex-function, absolutely-continuous-function, maximally-monotone-operator]
+  mathlib: none

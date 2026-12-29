@@ -1,7 +1,7 @@
 ---
 title: "Định lý Ceva dạng sin"
 source: content/G24-olympiad-geometry/07-lengths-sines/02-lgt-sine-ceva.md
-source_hash: "7806484e"
+source_hash: "fbb27948"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Giải bài toán mở đầu: tìm $x = \angle PBC$.
 Điểm $P$ nằm bên trong tam giác, nên theo @thm:lgt-sine-ceva, ta có
 $$ \frac{\sin 10^\circ}{\sin 40^\circ} \cdot \frac{\sin x}{\sin 20^\circ} \cdot \frac{\sin 30^\circ}{\sin(80^\circ - x)} = 1 , \qquad \text{nên} \qquad \frac{\sin x}{\sin(80^\circ - x)} = \frac{\sin 40^\circ \sin 20^\circ}{\sin 10^\circ \sin 30^\circ} . $$
 Ta chỉ ra rằng $x = 60^\circ$ là một nghiệm, tức là $\sin 40^\circ \sin^2 20^\circ = \sin 10^\circ \sin 30^\circ \sin 60^\circ$. Theo @eq:lgt-product, $2 \sin 20^\circ \sin 40^\circ = \cos 20^\circ - \tfrac12$. Nhân hai vế với $\sin 20^\circ$ và dùng @thm:dha-double, ta được
-$$ 2 \sin 40^\circ \sin^2 20^\circ = \tfrac12 \sin 40^\circ - \tfrac12 \sin 20^\circ = \tfrac12 \bigl( \sin(30^\circ + 10^\circ) - \sin(30^\circ - 10^\circ) \bigr) = \cos 30^\circ \sin 10^\circ . $$
+$$ \begin{aligned} 2 \sin 40^\circ \sin^2 20^\circ &= \tfrac12 \sin 40^\circ - \tfrac12 \sin 20^\circ \\ &= \tfrac12 \bigl( \sin(30^\circ + 10^\circ) - \sin(30^\circ - 10^\circ) \bigr) = \cos 30^\circ \sin 10^\circ . \end{aligned} $$
 Bước cuối là @eq:afm-addition. Vì $\cos 30^\circ = \sin 60^\circ$ và $\tfrac12 = \sin 30^\circ$, đây chính là đẳng thức cần chứng minh. Theo @lem:lgt-one-angle với $\varphi = 80^\circ$, không có nghiệm nào khác. Vậy $\angle PBC = 60^\circ$ và $\angle PCB = 20^\circ$.
 :::
 

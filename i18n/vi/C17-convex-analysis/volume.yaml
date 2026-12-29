@@ -10,7 +10,8 @@ chapters:
   - 02-convex-functions-conjugates
   - 03-subdifferentials
   - 04-fenchel-rockafellar
+  - 05-monotone-operators
 source: content/C17-convex-analysis/volume.yaml
-source_hash: "92404008"
+source_hash: "e128ee26"
 translator: agent
 reviewed_by: ""

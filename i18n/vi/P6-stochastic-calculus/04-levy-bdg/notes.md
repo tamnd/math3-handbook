@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P6-stochastic-calculus/04-levy-bdg/notes.md
-source_hash: "43126d94"
+source_hash: "a3c5e089"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Lévy phát biểu đặc trưng của chuyển động Brown bằng các tính 
 
 ## Đi tiếp từ đây
 
-Chương 5 dùng @thm:bdg-bdg với $p > 2$ để chặn các mômen của hiệu hai nghiệm của một phương trình vi phân ngẫu nhiên, và từ đó chứng minh rằng nghiệm phụ thuộc liên tục vào điểm xuất phát. Chương 7 dùng @thm:bdg-levy để chứng tỏ rằng một chuyển động Brown có độ trôi trở thành một chuyển động Brown dưới một độ đo mới. Chương 9 dùng các bất đẳng thức này cùng với phép đổi thời gian để chứng minh rằng thời gian địa phương có một bản sửa đổi liên tục theo biến không gian. Phương pháp λ tốt của Mục 4.5 cũng là một công cụ cơ bản của quyển dự kiến N13 Giải tích điều hòa, ở đó nó so sánh hàm cực đại với các tích phân kỳ dị.
+Chương 5 dùng @thm:bdg-bdg với $p > 2$ để chặn các mômen của hiệu hai nghiệm của một phương trình vi phân ngẫu nhiên, và từ đó chứng minh rằng nghiệm phụ thuộc liên tục vào điểm xuất phát. Chương 7 dùng @thm:bdg-levy để chứng tỏ rằng một chuyển động Brown có độ trôi trở thành một chuyển động Brown dưới một độ đo mới. Chương 9 dùng các bất đẳng thức này để chặn các mômen của hiệu các thời gian địa phương, và từ đó chứng minh rằng thời gian địa phương có một bản sửa đổi liên tục theo biến không gian. Phương pháp λ tốt của Mục 4.5 cũng là một công cụ cơ bản của N13 Giải tích điều hòa, ở đó nó so sánh hàm cực đại với các tích phân kỳ dị.
 
 ## Sách khác
 

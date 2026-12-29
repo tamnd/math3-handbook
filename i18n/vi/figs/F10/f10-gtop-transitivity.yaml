@@ -1,0 +1,6 @@
+# The labels of figs/F10/f10-gtop-transitivity.py in Vietnamese.
+'(a)~$S$ covers $U$': '(a)~$S$ phủ $U$'
+'(b)~the pullback of $R$ to $U_1$': '(b)~kéo lùi của $R$ về $U_1$'
+'(c)~the pullback of $R$ to $U_2$': '(c)~kéo lùi của $R$ về $U_2$'
+alt:
+  f10-gtop-transitivity: "Ba hình gồm các khoảng mở, vẽ thành các thanh đậm. Bên trái: U từ 0 tới 4 với hai khoảng chồng lên nhau U 1 và U 2 ở trên nó. Ở giữa: U 1 với các phần của V 1, V 2 và V 3 nằm trong nó. Bên phải: U 2 với các phần của V 2, V 3 và V 4 nằm trong nó."
