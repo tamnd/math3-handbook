@@ -260,7 +260,8 @@ func Fibre(c complex128, t float64, m int) [][3]float64 {
 }
 
 // Linking returns the double sum of Gauss for two closed polygons p and q in R^3, with the midpoints and the edge
-// vectors of the polygons. For smooth closed curves sampled at equal steps it converges fast to the linking number.
+// vectors of the polygons. For the fibers in the test the error falls by a factor of about 4 when the number of
+// points doubles.
 func Linking(p, q [][3]float64) float64 {
 	sum := 0.0
 	for i := range p {

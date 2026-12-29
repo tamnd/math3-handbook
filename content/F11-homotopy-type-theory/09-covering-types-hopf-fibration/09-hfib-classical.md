@@ -18,13 +18,13 @@ For $|\lambda| = 1$ we have $h(\lambda z, \lambda w) = h(z, w)$, since $\lambda 
 
 Two disjoint closed curves in $\mathbb{R}^3$ have a linking number: the signed number of times one curve winds around the other. One formula for it is the double integral of Gauss over the two curves. This is the linking number of Volume G9 in words. To see fibers of $h$ in $\mathbb{R}^3$, remove the point $(0, i)$ from $S^3$ and use the stereographic projection
 $$ (z, w) \mapsto \frac{(\operatorname{Re} z, \ \operatorname{Im} z, \ \operatorname{Re} w)}{1 - \operatorname{Im} w} . $$
-The fiber over $(0, 1)$ becomes the unit circle in the plane of the first two coordinates. The fiber over $(1, 0)$ becomes a circle through that plane, once inside and once outside the unit circle. The two circles link once, as in @fig:hfib-linking. Each two fibers of $h$ link once in this sense, and Hopf used this to show that $h$ is not homotopic to a constant map.
+The fiber over $(0, 1)$ becomes the unit circle in the plane of the first two coordinates. The fiber over $(1, 0)$ becomes a circle through that plane, once inside and once outside the unit circle. The two circles link once, as in @fig:hfib-linking. Each two fibers of $h$ that avoid the removed point link once in this sense, and Hopf used the linking to show that $h$ is not homotopic to a constant map.
 
 ::: figure fig:hfib-linking {fig=f11-hfib-linking width=0.8}
 Two fibers of the map of Hopf under the stereographic projection. The fiber over $(0, 1)$ is the unit circle in the horizontal plane. The fiber over $(1, 0)$ is a tilted circle that passes once through the disk of the first circle. Their linking number is $1$.
 :::
 
-The program below computes the sum of Gauss for polygons with $400$ points on the two fibers over $(0, 1)$ and $(1, 0)$. On our test machine it gives $1.000049495$. With one fiber reversed it gives a value near $-1$, and for other pairs of fibers a value within $0.001$ of $1$. Like the other finite models in this chapter, this computation shows an example and proves no theorem, neither of type theory nor of topology.
+The program below computes the sum of Gauss for polygons with $400$ points on the two fibers over $(0, 1)$ and $(1, 0)$. On our test machine it gives $1.000049495$. With one fiber reversed it gives a value near $-1$, and for the other pair in the test a value within $0.001$ of $1$. Two fibers that lie close together need more points. Like the other finite models in this chapter, this computation shows an example and proves no theorem, neither of type theory nor of topology.
 
 ```go file=examples/F11/coverings/coverings.go region=hopf
 // Fibre returns m points of the fiber of h over (c, t), the points (e^(is) z, e^(is) w) for s = 2 pi j / m, sent to
@@ -42,7 +42,8 @@ func Fibre(c complex128, t float64, m int) [][3]float64 {
 }
 
 // Linking returns the double sum of Gauss for two closed polygons p and q in R^3, with the midpoints and the edge
-// vectors of the polygons. For smooth closed curves sampled at equal steps it converges fast to the linking number.
+// vectors of the polygons. For the fibers in the test the error falls by a factor of about 4 when the number of
+// points doubles.
 func Linking(p, q [][3]float64) float64 {
     sum := 0.0
     for i := range p {

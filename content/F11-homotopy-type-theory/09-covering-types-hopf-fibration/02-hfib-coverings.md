@@ -57,7 +57,7 @@ The proof uses the univalence axioms for $\mathcal{U}_i$ and $\mathcal{U}_{i+1}$
 ::: proof
 The plan has five steps. Steps 1 and 2 show that $\Phi$ and $\Psi$ are well defined. Step 3 computes transport in $\Psi(X)$. Step 4 gives a path $\Phi(\Psi(X)) = X$ by @lem:hfib-action-paths. Step 5 gives a path $\Psi(\Phi(P)) = P$: we build a map of coverings, check that it is an equivalence over $a_0$, and use that $A$ is $0$-connected.
 
-Step 1. The map $p \mapsto \mathrm{transport}^P(p^{-1}, -)$ goes from $a_0 = a_0$ to $P(a_0) \to P(a_0)$, a set by part 4 of @thm:ntyp-closure. So it factors through $\lvert \cdot \rvert_0$ by part 2 of @prop:trnc-universal, and the action is defined. The unit law holds by a judgement, since $\mathrm{refl}^{-1} \equiv \mathrm{refl}$. For the product law, the laws of inverses and part 1 of @prop:pths-transport-laws give
+Step 1. The map $p \mapsto \mathrm{transport}^P(p^{-1}, -)$ goes from $a_0 = a_0$ to $P(a_0) \to P(a_0)$, a set by part 4 of @thm:ntyp-closure. So recursion out of the truncation (@def:trnc-n) defines the action, with $\lvert p \rvert_0 \cdot x \equiv \mathrm{transport}^P(p^{-1}, x)$. The unit law holds by a judgement, since $\mathrm{refl}^{-1} \equiv \mathrm{refl}$. For the product law, the laws of inverses and part 1 of @prop:pths-transport-laws give
 $$ \mathrm{transport}^P\bigl((p \bullet q)^{-1}, x\bigr) = \mathrm{transport}^P\bigl(p^{-1}, \mathrm{transport}^P(q^{-1}, x)\bigr) . $$
 A law for all elements of $G$ is a proposition, so the case $g \equiv \lvert p \rvert_0$, $h \equiv \lvert q \rvert_0$ is enough, by the induction rule of @def:trnc-n.
 
@@ -80,7 +80,7 @@ Now let $E(a) := \mathrm{biinv}(\tau_a)$, a family of propositions by part 2 of 
 Steps 4 and 5 show that $\Psi$ is an inverse of $\Phi$ with two homotopies, so $\Phi$ is an equivalence.
 :::
 
-Paths between coverings are therefore equivariant equivalences of their fibers over $a_0$, by the theorem and @lem:hfib-action-paths. In particular two coverings are merely equal exactly when their fibers are merely isomorphic as $G$-sets, by @thm:trnc-paths with $n = -1$. The set of coverings up to this relation is $\lVert \mathrm{Cov}(A) \rVert_0$.
+Paths between coverings are therefore equivariant equivalences of their fibers over $a_0$, by the theorem and @lem:hfib-action-paths. In particular two coverings are merely equal exactly when their fibers are merely isomorphic as $G$-sets. The set of coverings up to this relation is $\lVert \mathrm{Cov}(A) \rVert_0$, by @thm:trnc-paths with $n = -1$.
 
 ::: check chk:hfib-coverings
 

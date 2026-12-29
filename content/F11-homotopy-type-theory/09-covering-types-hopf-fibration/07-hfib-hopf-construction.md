@@ -21,7 +21,7 @@ The plan has two steps. The data for the flattening lemma give $H$ and part 1. T
 
 Step 1 (the data for flattening). The suspension is the pushout of $\mathbf{1} \leftarrow A \rightarrow \mathbf{1}$ (@def:hits-suspension). Put $P_B(\star) := A$ and $P_C(\star) := A$. For $a : A$ let $e_a : A \simeq A$ be the left translation $\mu(a, -)$ with its proof of equivalence. As in @thm:hits-flattening, put
 $$ H := \mathrm{rec}(P_B, P_C, \lambda a.\, \mathrm{ua}(e_a)) : \Sigma A \to \mathcal{U}_i . $$
-Recursion out of a pushout gives $H(\mathrm{N}) \equiv P_B(\star) \equiv A$ and $H(\mathrm{S}) \equiv A$. Transport along $\mathrm{glue}(a) \equiv \mathrm{merid}(a)$ is $e_a$ up to a path, by @thm:hits-flattening. This is part 1.
+Recursion out of a pushout gives $H(\mathrm{N}) \equiv P_B(\star) \equiv A$ and $H(\mathrm{S}) \equiv A$. Transport along $\mathrm{glue}(a) \equiv \mathrm{merid}(a)$ is $e_a$ up to the path $\tau_a$ of @sec:hits-flattening. This is part 1.
 
 Step 2 (the shear map). The flattening lemma gives an equivalence from $\sum_x H(x)$ to the pushout of the total span
 $$ \textstyle \sum_{t : \mathbf{1}} A \xleftarrow{\ \tilde f\ } \sum_{a : A} A \xrightarrow{\ \tilde g\ } \sum_{t : \mathbf{1}} A, \qquad \tilde f(a, u) := (\star, u), \quad \tilde g(a, u) := (\star, \mu(a, u)) . $$

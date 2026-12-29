@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Hopf described his map from $S^3$ to $S^2$ in 1931, and he used the linking of its fibers to show that it is not homotopic to a constant map [@hopf1931]. The name H-space also comes from him. According to the notes of [@hottbook2013, Chapter 8], Voevodsky constructed the long exact sequence of homotopy groups in type theory. The same notes say that Lumsdaine constructed the Hopf fibration, and that Brunerie proved that its total space is $S^3$, which gives $\pi_2(S^2)$. They also credit Hou with the theory of covering spaces and its formalization. Hou published a short account of covering spaces in type theory [@hou2015].
+Hopf described his map from $S^3$ to $S^2$ in 1931, and he used the linking of its fibers to show that it is not homotopic to a constant map [@hopf1931]. The letter H in the name H-space stands for Hopf [@hatcher2002, Section 3.C]. According to the notes of [@hottbook2013, Chapter 8], Voevodsky constructed the long exact sequence of homotopy groups in type theory. The same notes say that Lumsdaine constructed the Hopf fibration, and that Brunerie proved that its total space is $S^3$, which gives $\pi_2(S^2)$. They also credit Hou with the theory of covering spaces and its formalization. Hou published a short account of covering spaces in type theory [@hou2015].
 
 ## Where it goes
 

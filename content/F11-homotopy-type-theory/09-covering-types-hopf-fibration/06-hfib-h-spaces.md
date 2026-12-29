@@ -30,7 +30,7 @@ $$ \prod_{a : A} P(a) \to \prod_{t : \mathbf{1}} P(\hat e(t)) $$
 an equivalence. So it is enough to give an element of $P(\hat e(\star)) \equiv P(e)$. The homotopy $l$ goes from $\mu(e, -)$ to the identity map, which is an equivalence. So $\mu(e, -)$ is an equivalence by @lem:eqvt-homotopic-equivalence.
 :::
 
-The proof uses only the fact that $P(e)$ has an element. So the conclusion holds for each family of propositions over a $0$-connected type that has an element over the base point. We use this pattern again in @sec:hfib-hopf.
+The proof uses only the fact that $P(e)$ has an element. So the conclusion holds for each family of propositions over a $0$-connected type that has an element over the base point. Step 5 of @thm:hfib-coverings used this pattern, and @exr:hfib-two-torsors uses it again.
 
 ::: proposition prop:hfib-circle-h-space (The circle is an H-space) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
 There is a map $\mu : S^1 \times S^1 \to S^1$ with $\mu(\mathrm{base}, y) \equiv y$ and a homotopy $r : \prod_x \mu(x, \mathrm{base}) = x$. So $(S^1, \mathrm{base}, \mu, \lambda y.\, \mathrm{refl}_y, r)$ is an H-space, and its translations are equivalences. The construction of $\mu$ and $r$ uses function extensionality from the axiom for $\mathcal{U}_0$. The last claim uses the univalence axioms for $\mathcal{U}_0$ and $\mathcal{U}_1$.
@@ -48,6 +48,12 @@ $$ \mathrm{transport}^R(\mathrm{loop}, \mathrm{refl}) = \mathrm{ap}_g(\mathrm{lo
 By @prop:pths-ap-laws, $\mathrm{ap}_{\mathrm{id}}(\mathrm{loop}) = \mathrm{loop}$ and $\mathrm{ap}_g(\mathrm{loop}) = \mathrm{ap}_{\mathrm{ev}_{\mathrm{base}}}(\mathrm{ap}_m(\mathrm{loop}))$. The path $\beta'_{S^1}$ of @lem:hits-circle-rec turns the second one into $\mathrm{ap}_{\mathrm{ev}_{\mathrm{base}}}(\mathrm{funext}(\ell))$. This is $\mathrm{happly}(\mathrm{funext}(\ell))(\mathrm{base})$ by the definition of $\mathrm{happly}$, so it equals $\ell(\mathrm{base}) \equiv \mathrm{loop}$. The right side is now $\mathrm{loop}^{-1} \bullet \mathrm{refl} \bullet \mathrm{loop}$, which equals $\mathrm{refl}$ by the groupoid laws. Circle induction gives $r$.
 
 The circle is $0$-connected by @cor:trnc-spheres. So its translations are equivalences by @prop:hfib-translations.
+:::
+
+::: example ex:hfib-circle-product (The product on base and loop)
+On points, $\mu(\mathrm{base}, \mathrm{base}) \equiv \mathrm{base}$. The map $\mu(\mathrm{base}, -)$ is the identity by a judgement, so it sends $\mathrm{loop}$ to $\mathrm{loop}$ up to a path. Step 3 above shows $\mathrm{ap}_{\mu(-, \mathrm{base})}(\mathrm{loop}) = \mathrm{loop}$. Now let both variables move, and put $s(x) := \mu(x, x)$. For $t : x = y$, path induction gives
+$$ \mathrm{ap}_s(t) = \mathrm{ap}_{\mu(-, x)}(t) \bullet \mathrm{ap}_{\mu(y, -)}(t) , $$
+since both sides are $\mathrm{refl}$ for $t \equiv \mathrm{refl}$. For $t \equiv \mathrm{loop}$ this is $\mathrm{ap}_s(\mathrm{loop}) = \mathrm{loop} \bullet \mathrm{loop}$. So $s$ winds the circle twice around itself, like $z \mapsto z^2$ on the unit complex numbers.
 :::
 
 Compare the topological circle, the unit complex numbers with their product: there $\mu(x, -)$ turns the circle by the angle of $x$. In the type, $\ell$ plays the part of a full turn at each point, and $\mu(x, -)$ is built from it by circle recursion.

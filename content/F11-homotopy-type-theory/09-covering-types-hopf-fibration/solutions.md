@@ -35,7 +35,7 @@ title: Solutions
 ::: answer chk:hfib-long-exact
 
 1. The total space $R$ is contractible, so its groups on both sides of $\partial_1$ are trivial. And $\partial_1$ is a homomorphism, so a trivial kernel makes it injective.
-2. The map $\partial_0$ goes to the pointed set $\pi_0(\mathbb{Z})$ and is not a homomorphism. A trivial kernel then does not give an injective map (@pit:hfib-degree-zero).
+2. The map $\partial_0$ goes to the pointed set $\pi_0(\mathbb{Z})$ and is not a homomorphism. For such a map, exactness and a trivial kernel do not show injectivity (@pit:hfib-degree-zero).
 3. In degrees $0$ and $1$. In degree $2$ it gives a surjection.
 :::
 
@@ -114,7 +114,7 @@ Look at $\pi_1(E) \to \pi_1(B) \to \pi_0(F)$. The fiber $F$ is $0$-connected, so
 :::
 
 ::: solution exr:hfib-connecting
-The fiber $\mathrm{fib}_p(\mathrm{N})$ is equivalent to $S^1$ by part 1 of @thm:hfib-hopf, so $\pi_0$ of it is contractible. The groups $\pi_1(E)$ and $\pi_2(E)$ are trivial, by part 2 of @prop:scir-vanishing. Exactness at $\pi_1(S^2)$: the image of $\pi_1(p)$ is the kernel of $\partial_0$, which is all of $\pi_1(S^2)$, since the target of $\partial_0$ is contractible. The image of the trivial group $\pi_1(E)$ is trivial, so $\pi_1(S^2)$ is trivial. For $\partial_1$, see the proof of part 3 of @thm:hfib-hopf: its kernel is the image of $\pi_2(E)$, and its image is the kernel of the map to $\pi_1(E)$.
+The fiber $\mathrm{fib}_p(\mathrm{N})$ is equivalent to $S^1$ by part 1 of @thm:hfib-hopf, so $\pi_0$ of it is contractible. The groups $\pi_1(E)$ and $\pi_2(E)$ are trivial, by part 2 of @prop:scir-vanishing. Exactness at $\pi_1(S^2)$: the image of $\pi_1(p)$ is the kernel of $\partial_0$, which is all of $\pi_1(S^2)$, since the target of $\partial_0$ is contractible. The image of the trivial group $\pi_1(E)$ is trivial, so $\pi_1(S^2)$ is trivial. For $\partial_1$, see the proof of part 3 of @thm:hfib-hopf: its kernel is the image of $\pi_2(E)$, and its image is the kernel of the map to $\pi_1(E)$. Both groups are trivial and $\partial_1$ is a homomorphism, so it is injective and surjective.
 
 The map $\partial_0$ goes into a set with one point. Each such map is constant, and its kernel is the whole source. So $\partial_0$ carries no information. It only lets exactness at $\pi_1(S^2)$ make $\pi_1(p)$ surjective.
 :::
@@ -126,7 +126,7 @@ By @exr:scir-product-groups, $\pi_n(S^3 \times \lVert S^2 \rVert_2) \cong \pi_n(
 ::: solution exr:hfib-torus
 By @thm:pths-sigma-paths, $(t_0 = t_0) \simeq \Omega(S^1) \times \Omega(S^1)$, and @thm:scir-loops gives $\Omega(S^1) \simeq \mathbb{Z}$. The type $\mathbb{Z} \times \mathbb{Z}$ is a set, so $U(t_0) \equiv \lVert t_0 = t_0 \rVert_0 \simeq \mathbb{Z} \times \mathbb{Z}$.
 
-Let $W := \sum_t U(t)$. It is $1$-connected by part 1 of @prop:hfib-universal. The circle is a $1$-type by part 1 of @cor:scir-circle-groups, so $T$ is a $1$-type, and $W$ is a $1$-type by @thm:ntyp-closure, since its fibers are sets. For a $1$-type the map $\lvert \cdot \rvert_1 : W \to \lVert W \rVert_1$ is an equivalence, by @prop:trnc-universal. So $W \simeq \lVert W \rVert_1$, which is contractible.
+Let $W := \sum_t U(t)$. It is $1$-connected by part 1 of @prop:hfib-universal. The circle is a $1$-type by part 1 of @cor:scir-circle-groups, so $T$ is a $1$-type, and $W$ is a $1$-type by @thm:ntyp-closure, since its fibers are sets. For a $1$-type the map $\lvert \cdot \rvert_1 : W \to \lVert W \rVert_1$ is an equivalence, by @cor:trnc-of-ntype. So $W \simeq \lVert W \rVert_1$, which is contractible.
 :::
 
 ::: solution exr:hfib-count

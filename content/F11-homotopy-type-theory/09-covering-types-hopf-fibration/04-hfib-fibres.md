@@ -17,7 +17,7 @@ Let $(g, g_0) : (X, x_0) \to (Y, y_0)$ and $(h, h_0) : (Y, y_0) \to (Z, z_0)$ be
 2. There is a path $\Omega(h \circ g) = \Omega(h) \circ \Omega(g)$ of pointed maps.
 3. If $g$ is an equivalence, then $\Omega(g)$ is an equivalence.
 
-Part 1 uses function extensionality.
+Parts 1 and 2 use function extensionality.
 :::
 
 ::: proof
@@ -28,7 +28,7 @@ Part 2. Reduce to $g_0 \equiv \mathrm{refl}$ and $h_0 \equiv \mathrm{refl}$. The
 Part 3. $\Omega(g)$ is $\mathrm{ap}_g$ followed by concatenation with $g_0^{-1}$ on the left and with $g_0$ on the right. The first map is an equivalence by @thm:eqvt-ap-equivalence. Each concatenation is an equivalence, with concatenation by the inverse path as its inverse.
 :::
 
-By induction on $k$, with $\Omega^{k+1}(g) \equiv \Omega^k(\Omega(g))$, the three parts hold for $\Omega^k$ in place of $\Omega$.
+By induction on $k$, with $\Omega^{k+1}(g) \equiv \Omega^k(\Omega(g))$, parts 2 and 3 hold for $\Omega^k$ in place of $\Omega$. By part 1, $\Omega^k$ sends pointed homotopic maps to equal maps.
 
 ## The fiber of the fiber inclusion
 
@@ -57,7 +57,7 @@ $$ \alpha^{-1}\bigl(j'(\alpha'(r))\bigr) = f_0^{-1} \bullet \mathrm{ap}_f(\mathr
 by the groupoid laws and @def:pths-loops. Apply $\alpha$ to both sides and use $\alpha \circ \alpha^{-1} \sim \mathrm{id}$. This gives the homotopy. It is pointed: reduce to $f_0 \equiv \mathrm{refl}$, and then at $r \equiv \mathrm{refl}$ every path in the chain is $\mathrm{refl}$, and both composites are pointed by $\mathrm{refl}$. By part 1 of @lem:hfib-pointed-maps the two pointed maps are equal. Finally, since $j \circ \alpha \equiv \delta$, part 1 of @prop:eqvt-type-formers gives an equivalence $\mathrm{fib}_\delta(y) \simeq \mathrm{fib}_j(y)$, $(q, u) \mapsto (\alpha(q), u)$. Composed with $\alpha'$ it gives the fiber sequence $\Omega E \to \Omega B \to F$, and its first map is $\alpha^{-1} \circ j' \circ \alpha' = \mathrm{inv} \circ \Omega(f)$.
 :::
 
-The result gives the sequence of @fig:hfib-sequence. Each map in it is, up to pointed equivalences, the fiber inclusion of the map to its right. The sign is not an accident of the proof: the map from $\Omega E$ to $\mathrm{fib}_i(e_0)$ that comes out is $\alpha \circ \mathrm{inv} \circ \Omega(f)$, and in general it is not $\alpha \circ \Omega(f)$. For $f := \mathrm{id}_{S^1}$ the two would agree only if $\mathrm{loop}^{-1} = \mathrm{loop}$, which is false by @thm:scir-loops. In @sec:hfib-long-exact the sign does no harm, since $\mathrm{inv}$ is an equivalence and does not change images.
+The result gives the sequence of @fig:hfib-sequence. Each map in it is, up to pointed equivalences, the fiber inclusion of the map to its right. The sign is not an accident of the proof: the map from $\Omega E$ to $\mathrm{fib}_i(e_0)$ that comes out is $\alpha \circ \mathrm{inv} \circ \Omega(f)$, and in general it is not $\alpha \circ \Omega(f)$. For $f := \mathrm{id}_{S^1}$ the two would agree only if $\mathrm{loop}^{-1} = \mathrm{loop}$, which is false by @thm:scir-loops. In @sec:hfib-long-exact the sign does no harm, since $\Omega(f)$ sends inverses to inverses, so $\Omega(f)$ and $\mathrm{inv} \circ \Omega(f)$ have the same image.
 
 ::: figure fig:hfib-sequence {fig=f11-hfib-sequence width=0.95}
 The fiber sequence of a pointed map $f : E \to B$, read from right to left. Each bracket joins three consecutive types $X \to Y \to Z$ in which $X$ is the fiber of the map $Y \to Z$, up to a pointed equivalence. The map $\Omega E \to \Omega B$ is $\mathrm{inv} \circ \Omega(f)$, with the sign.

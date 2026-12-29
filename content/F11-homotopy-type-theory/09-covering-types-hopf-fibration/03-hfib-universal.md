@@ -2,7 +2,7 @@
 title: The universal covering
 ---
 
-The covering of the circle in Chapter 8 has the fiber $\mathbb{Z}$ and a contractible total space. It is the largest covering of $S^1$: every other covering receives a map from it. For a pointed type $(A, a_0)$ the same part is played by the family of path classes $a \mapsto \lVert a_0 = a \rVert_0$. Over $a_0$ its fiber is the group $\pi_1(A, a_0)$.
+The covering of the circle in Chapter 8 has the fiber $\mathbb{Z}$ and a contractible total space. It is the largest covering of $S^1$ in this sense: every covering with a chosen point over $\mathrm{base}$ receives a map from it. For a pointed type $(A, a_0)$ the same part is played by the family of path classes $a \mapsto \lVert a_0 = a \rVert_0$. Over $a_0$ its fiber is the group $\pi_1(A, a_0)$.
 
 ::: proposition prop:hfib-universal (The universal covering) {lean="none: Mathlib has no universal cover, and univalence is false in Lean, so this family has no counterpart there"}
 Let $A : \mathcal{U}_i$ and $a_0 : A$, and let $U(a) := \lVert a_0 = a \rVert_0$, a covering of $A$.
@@ -11,7 +11,7 @@ Let $A : \mathcal{U}_i$ and $a_0 : A$, and let $U(a) := \lVert a_0 = a \rVert_0$
 2. Let $P$ be a covering of $A$ and $x_0 : P(a_0)$. The type of maps of coverings $h : \prod_{a : A} (U(a) \to P(a))$ with a path $h_{a_0}(\lvert \mathrm{refl} \rvert_0) = x_0$ is contractible. Its center is $h_a(\lvert p \rvert_0) := \mathrm{transport}^P(p, x_0)$.
 3. If $A$ is $0$-connected, then $\Phi(U)$ is the group $G := \pi_1(A, a_0)$ with the action $g \cdot k := k g^{-1}$.
 
-Parts 1 and 3 use the univalence axioms for $\mathcal{U}_i$ and $\mathcal{U}_{i+1}$. Part 2 uses function extensionality.
+Part 1 uses the univalence axioms for $\mathcal{U}_i$ and $\mathcal{U}_{i+1}$. Parts 2 and 3 use function extensionality.
 :::
 
 ::: proof
@@ -26,7 +26,7 @@ Part 2. Each $P(a)$ is a set, so part 2 of @prop:trnc-universal and function ext
 Part 3. For $g \equiv \lvert p \rvert_0$ and $k \equiv \lvert q \rvert_0$, $(\ast)$ gives $g \cdot k \equiv \mathrm{transport}^U(p^{-1}, \lvert q \rvert_0) = \lvert q \bullet p^{-1} \rvert_0 = k g^{-1}$. Truncation induction gives it for all $g$ and $k$.
 :::
 
-In topology, @thm:covr-universal of Volume G5 builds a simply connected covering space for each connected, locally path connected and semilocally simply connected space. Here no such condition is needed, and part 1 is stronger than simply connected: the total space is $1$-connected, so it is $0$-connected and its $\pi_1$ is trivial. Part 3 is the action of @pit:act-right-multiplication of Volume A3. It is transitive and free, so the universal covering corresponds to the group acting on itself. By part 2, the universal covering maps to each covering with a chosen point over $a_0$, in exactly one way.
+In topology, @thm:covr-universal of Volume G5 builds a simply connected covering space for each connected, locally path connected and semilocally simply connected space. Here no such condition is needed. By part 1 the total space is simply connected in the sense of types: it is $1$-connected, so it is $0$-connected (@lem:trnc-connected-lower) and its $\pi_1$ is trivial (@prop:scir-vanishing). Part 3 is the action of @pit:act-right-multiplication of Volume A3. It is transitive and free, so the universal covering corresponds to the group acting on itself. By part 2, for each covering with a chosen point $x_0$ over $a_0$, exactly one map from the universal covering sends $\lvert \mathrm{refl} \rvert_0$ to $x_0$.
 
 ## Finite coverings
 
