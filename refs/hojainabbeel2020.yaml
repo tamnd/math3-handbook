@@ -1,0 +1,11 @@
+key: hojainabbeel2020
+type: inproceedings
+authors: [Jonathan Ho, Ajay Jain, Pieter Abbeel]
+title: Denoising diffusion probabilistic models
+venue: Advances in Neural Information Processing Systems 33 (NeurIPS 2020)
+publisher: Curran Associates
+year: 2020
+pages: 6840-6851
+arxiv: "2006.11239"
+open: true
+note: Builds a generative model for images from a Markov chain that adds Gaussian noise step by step and a learned chain that removes it.
