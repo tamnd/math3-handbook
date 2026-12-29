@@ -7933,3 +7933,65 @@ Terms that the plan homes, by chapter:
 | 11 | Galois connection Pol-Inv; local closure | liên thông Galois Pol-Inv; bao đóng địa phương |
 | 12 | self-dual Boolean function; affine Boolean function; Post's completeness theorem | hàm Boole tự đối ngẫu; hàm Boole afin; định lý đầy đủ của Post |
 | 12 | Post's lattice; Janov-Mučnik theorem | dàn Post; định lý Janov-Mučnik |
+
+### 5.63 Noncommutative rings (A18)
+
+These words were decided from the plan (docs/plan/100_a18.md) and compared with the registry and with the Vietnamese pages of A3, A4, A6, A9 and A10. They hold for the whole volume. The words of those volumes stay: vành chia (division ring), vành đơn (simple ring), vành nửa đơn (semisimple ring), căn Jacobson (Jacobson radical), iđêan nil (nil ideal), iđêan lũy linh (nilpotent ideal), linh hóa tử (annihilator), vành đối (opposite ring), đại số nhóm (group algebra), đại số đơn tâm (central simple algebra), tập nhân (multiplicative set) and trường các thương (field of fractions).
+
+These words have no firm source and wait for a native reader (#2560): uniform dimension, singular ideal, m-system, symbol of an operator, noncrossed product, uniformly recurrent word, directly finite ring, unique product group, holonomic module.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| left ideal; right ideal; ideal | iđêan trái; iđêan phải; iđêan (two-sided, hai phía is added only where a reader could doubt) |
+| left Noetherian; left Artinian; left Ore; left Goldie | Noether trái; Artin trái; Ore trái; Goldie trái. The side comes after the name |
+| ring of left fractions | vành các thương trái. Vành thương is the quotient ring R/I and is never used for fractions |
+| division ring of fractions | vành chia các thương |
+| left denominator set | tập mẫu số trái |
+| regular element | phần tử chính quy (not a zero divisor on either side) |
+| prime ring; semiprime ring | vành nguyên tố; vành nửa nguyên tố |
+| primitive ring; semiprimitive ring | vành nguyên thủy; vành nửa nguyên thủy. Phần tử nguyên thủy of a field extension is another notion |
+| prime radical; upper nilradical | căn nguyên tố; căn nil trên |
+| essential submodule | môđun con cốt yếu, as mở rộng cốt yếu of A10 |
+| uniform module; uniform dimension | môđun đều; chiều đều. Hội tụ đều has the same word and no confusion is possible |
+| density (Jacobson) | tính trù mật; định lý trù mật Jacobson |
+| crossed product; factor set | tích chéo; hệ nhân tử, as in A10 |
+| skew polynomial ring; skew derivation | vành đa thức xoắn; đạo hàm xoắn. "Twisted" is xoắn too, and the notation tells the two apart |
+| normal form; normal element | dạng chuẩn; phần tử chuẩn tắc |
+| quantum plane; quantum torus | mặt phẳng lượng tử; hình xuyến lượng tử |
+| polynomial identity; algebra with an identity | đồng nhất thức đa thức; đại số thỏa một đồng nhất thức đa thức, PI-đại số in short. An algebra with a unit element is đại số có đơn vị |
+| central polynomial | đa thức tâm |
+| growth (of an algebra) | sự tăng trưởng; hàm tăng trưởng, as in the words of N1 on functions |
+| filtration; graded | lọc; phân bậc, as in A9 |
+| holonomic | holonom |
+| unit (of a ring); trivial unit | phần tử khả nghịch; phần tử khả nghịch tầm thường. Đơn vị alone is the element 1 |
+| trace on a group ring; matrix trace | vết trên đại số nhóm (tr); vết của ma trận (Tr) |
+| "stated"; "open"; "a preprint claims" | "chỉ phát biểu"; "còn mở" with the date; "một bản thảo ... khẳng định", with "chưa qua phản biện" and the date |
+| Ore, Goldie, Levitzki, Köthe, Shirshov, Malcev, Gelfand-Kirillov | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Weyl algebra in n variables; filtered ring; symbol of a differential operator; Bernstein filtration | đại số Weyl n biến; vành lọc; ký hiệu của toán tử vi phân; lọc Bernstein |
+| 1 | ring of differential operators; Dixmier conjecture; Jacobian conjecture; Stafford's theorem | vành các toán tử vi phân; giả thuyết Dixmier; giả thuyết Jacobi; định lý Stafford |
+| 2 | Ore condition; left denominator set; ring of left fractions; Ore domain; division ring of fractions | điều kiện Ore; tập mẫu số trái; vành các thương trái; miền Ore; vành chia các thương |
+| 3 | prime ideal of a noncommutative ring; prime ring; semiprime ring | iđêan nguyên tố của vành không giao hoán; vành nguyên tố; vành nửa nguyên tố |
+| 3 | m-system; prime radical; Levitzki's theorem | m-hệ; căn nguyên tố; định lý Levitzki |
+| 4 | essential submodule; uniform module; uniform dimension; left annihilator of a set | môđun con cốt yếu; môđun đều; chiều đều; linh hóa tử trái của một tập |
+| 4 | singular ideal; Goldie ring; Goldie's theorem; Goldie rank | iđêan suy biến; vành Goldie; định lý Goldie; hạng Goldie |
+| 5 | primitive ring; primitive ideal; semiprimitive ring | vành nguyên thủy; iđêan nguyên thủy; vành nửa nguyên thủy |
+| 5 | Jacobson density theorem; Jacobson's commutativity theorem | định lý trù mật Jacobson; định lý Jacobson về tính giao hoán |
+| 6 | cyclic algebra; twisted Laurent series; noncrossed product; relative Brauer group | đại số cyclic; chuỗi Laurent xoắn; đại số không phải tích chéo; nhóm Brauer tương đối |
+| 7 | skew polynomial ring; skew derivation; quantum plane; quantum torus; quantum Weyl algebra | vành đa thức xoắn; đạo hàm xoắn; mặt phẳng lượng tử; hình xuyến lượng tử; đại số Weyl lượng tử |
+| 8 | polynomial identity of a ring; PI-algebra; standard identity; Amitsur-Levitzki theorem | đồng nhất thức đa thức của vành; PI-đại số; đồng nhất thức chuẩn; định lý Amitsur-Levitzki |
+| 8 | Kaplansky's theorem on PI-algebras; Shirshov's theorem; uniformly recurrent word; Kurosh problem | định lý Kaplansky về PI-đại số; định lý Shirshov; từ hồi quy đều; bài toán Kurosh |
+| 9 | central polynomial; Formanek polynomial; Rowen's theorem | đa thức tâm; đa thức Formanek; định lý Rowen |
+| 9 | Posner's theorem; PI-degree; ring of generic matrices | định lý Posner; PI-bậc; vành các ma trận tổng quát |
+| 10 | growth of an algebra; Gelfand-Kirillov dimension; monomial algebra; Bergman gap theorem | sự tăng trưởng của đại số; chiều Gelfand-Kirillov; đại số đơn thức; định lý khoảng trống Bergman |
+| 11 | good filtration; multiplicity of a module over the Weyl algebra; holonomic module | lọc tốt; bội của môđun trên đại số Weyl; môđun holonom |
+| 11 | Bernstein's inequality for modules over the Weyl algebra; Bernstein-Sato polynomial | bất đẳng thức Bernstein cho môđun trên đại số Weyl; đa thức Bernstein-Sato |
+| 12 | upper nilradical; Köthe problem; unique product group | căn nil trên; bài toán Köthe; nhóm có tích duy nhất |
+| 12 | zero divisor conjecture; unit conjecture; trivial unit; direct finiteness conjecture | giả thuyết ước của không; giả thuyết phần tử khả nghịch; phần tử khả nghịch tầm thường; giả thuyết hữu hạn trực tiếp |
+| 12 | directly finite ring; trace on a group ring; Promislow group | vành hữu hạn trực tiếp; vết trên vành nhóm; nhóm Promislow |

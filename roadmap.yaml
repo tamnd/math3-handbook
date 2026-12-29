@@ -661,7 +661,7 @@ volumes:
     budget: 400
     prerequisites: [A6]
     msc: ["16P", "16N", "16R", "16S", "16K"]
-    status: planned
+    status: writing
   - code: A19
     title: Quiver Representations
     slug: quiver-representations
