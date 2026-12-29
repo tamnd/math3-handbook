@@ -1,0 +1,13 @@
+key: baranysoberon2018
+type: article
+authors: [Imre Bárány, Pablo Soberón]
+title: "Tverberg's theorem is 50 years old: A survey"
+journal: Bulletin of the American Mathematical Society
+volume: 55
+number: 4
+year: 2018
+pages: 459-492
+doi: 10.1090/bull/1634
+arxiv: "1712.06119"
+open: true
+note: A survey of Tverberg's theorem. Section 1.1 gives its history, Section 1.2 gives the proof of Sarkaria by tensors, and Theorem 2.2 states the topological form with the results that follow it.

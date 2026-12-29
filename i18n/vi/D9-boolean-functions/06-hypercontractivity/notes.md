@@ -1,0 +1,27 @@
+---
+title: "Ghi chú"
+source: content/D9-boolean-functions/06-hypercontractivity/notes.md
+source_hash: "d8d6c2c4"
+translator: agent
+reviewed_by: ""
+---
+
+## Lịch sử
+
+Lịch sử của bất đẳng thức này dài, và ghi chú này theo phần ghi chú của Chương 9 trong [@odonnell2014]. Theo phần ghi chú đó, những gốc rễ sớm nhất của nó nằm trong công trình năm 1932 của Paley về các hàm của dấu [@paley1932]. Năm 1968, Bonami phát biểu các cận cho chuẩn của các đa thức thuần nhất của dấu, và năm 1969, Kiener và Schreiber tìm ra các cận có liên quan. Trong luận án năm 1970 của mình, Bonami chứng minh bất đẳng thức siêu co đầy đủ trên hình lập phương [@bonami1970]. Chứng minh của bà có dạng như trong chương này: một chứng minh cho một bit, rồi một phép quy nạp theo $n$. Công trình này viết bằng tiếng Pháp, và phần lớn độc giả đọc tiếng Anh không biết đến nó trong khoảng mười năm, cũng theo phần ghi chú đó.
+
+Cùng thời gian đó, những người nghiên cứu lý thuyết trường lượng tử xét dạng Gauss của toán tử nhiễu. Theo phần ghi chú của [@odonnell2014], Nelson chứng minh một cận đầu tiên năm 1966 và bất đẳng thức Gauss đầy đủ năm 1973. Segal thấy rằng có thể chứng minh các cận như vậy bằng quy nạp theo số chiều. Năm 1975, Gross dùng một phương pháp khác [@gross1975]. Ông chứng minh một bất đẳng thức giữa entropy và năng lượng cho một bit, rồi chuyển nó sang $n$ bit bằng quy nạp và sau đó sang không gian Gauss. Từ bất đẳng thức đó, ông suy ra bất đẳng thức siêu co. Cuốn sách này không chứng minh bất đẳng thức của ông. Cùng năm đó, Beckner chứng minh các bất đẳng thức chặt trong giải tích Fourier, trong đó có một dạng chặt của bất đẳng thức siêu co với $\rho$ thuần ảo [@beckner1975]. Theo phần ghi chú của [@odonnell2014], tên gọi “tính siêu co” đến từ Simon và Høegh-Krohn năm 1972. Chứng minh quy nạp ngắn của @lem:hypc-bonami có lẽ xuất hiện lần đầu trong một bài báo của Mossel, O'Donnell và Oleszkiewicz.
+
+Cũng phần ghi chú đó ghi công tính nở của các tập nhỏ cho Ahlswede và Gács [@ahlswedegacs1976], và các bất đẳng thức mức $k$, xuất hiện ở nhiều nơi, cho Kahn, Kalai và Linial. Bất đẳng thức mức $1$ của @exr:hypc-level-one-sharp có lẽ từ lâu đã được nhiều người biết mà không rõ ai tìm ra đầu tiên; theo phần ghi chú của Chương 5 trong [@odonnell2014], có lẽ Talagrand công bố nó lần đầu năm 1996. Định lý của @sec:hypc-fkn là của Friedgut, Kalai và Naor [@friedgutkalainaor2002]. Định lý của họ chặn trọng lượng ở các mức $2$ trở lên, nên nó cũng cho phép $f$ gần một hằng số, và hằng số của nó là tuyệt đối nhưng không được cho cụ thể. Các nguồn không thống nhất về việc ai là người đầu tiên có được độ gần $\varepsilon/2$, sai khác các số hạng nhỏ hơn. Theo phần ghi chú của Chương 5 trong [@odonnell2014], kết quả này là của bài báo của Friedgut, Kalai và Naor, còn Kindler và Safra đưa ra một chứng minh chỉ dùng cận Hoeffding. Theo bài báo [@jendrejoleszkiewiczwojtaszczyk2015], $O(\varepsilon)$ là của bài báo của Friedgut, Kalai và Naor, còn $\varepsilon/2$ là của Kindler và Safra. Giá trị tốt nhất $\varepsilon/4 + O(\varepsilon^2 \log(2/\varepsilon))$ do O'Donnell tìm ra, và độc lập với ông, do Jendrej, Oleszkiewicz và Wojtaszczyk tìm ra [@jendrejoleszkiewiczwojtaszczyk2015]. Theo phần ghi chú của Chương 10 trong [@odonnell2014], giá trị $\rho$ tốt nhất cho các bit lệch trong @sec:hypc-biased là của Latała và Oleszkiewicz với hai giá trị và của Wolff trong trường hợp tổng quát. Cũng phần ghi chú đó ghi công bất đẳng thức ngược của @exr:hypc-reverse cho Borell.
+
+## Đi tiếp từ đây
+
+Chương 7 là chương dùng chương này nhiều nhất. Nó áp dụng @thm:hypc-two-four và @thm:hypc-main cho các đạo hàm $D_i f$ của một hàm Boole $f$, các đạo hàm này bằng $0$ trên một tập lớn. Với chúng, Chương 7 chứng minh các định lý của Kahn, Kalai và Linial và của Friedgut. Chương 8 dùng @prop:hypc-biased-noise với $\lambda = \min(p, 1 - p)$ cho định lý Kahn-Kalai-Linial trên hình lập phương lệch. Chương 9 chuyển @thm:hypc-main sang không gian Gauss, như một giới hạn của các tổng chuẩn hóa của dấu. Nguyên lý bất biến của chương đó cần bổ đề Bonami cho các biến có mômen bậc ba bằng $0$ và mômen bậc bốn không quá $9$, tức là phần 2 của @prop:hypc-biased. Chương 10 dựa trên nguyên lý bất biến.
+
+Định lý Friedgut-Kalai-Naor hoàn tất kết quả của Chương 4 về các quy tắc bỏ phiếu có ít vòng quẩn, kết quả mà Chương 4 chỉ nhắc đến bằng lời. Về bước đi từ $W^1[f]$ gần $1$ tới một hàm độc tài, @sec:nstb-robust và một lời giải của Chương 4 dẫn bạn đọc tới chương này. Phương pháp của Gross, với bất đẳng thức Sobolev lôgarit giữa entropy và năng lượng, thuộc về tập P8 về sự tập trung và các bất đẳng thức hàm. Không có chứng minh nào trong cuốn sách này dùng nó.
+
+## Sách khác
+
+[@odonnell2014] bàn về bổ đề Bonami, trường hợp $(2, 4)$ và định lý Friedgut-Kalai-Naor trong Chương 9 của sách. Sách đó bàn về bất đẳng thức tổng quát, bất đẳng thức hai điểm và các bit lệch trong Chương 10. Định lý 5.33 của sách cho hằng số tốt nhất trong định lý Friedgut-Kalai-Naor, và các Bài tập 10.6 đến 10.9 của sách bàn về bất đẳng thức ngược. Cuốn sách có miễn phí trên arXiv.
+
+Mathlib có tính đơn điệu của các chuẩn $L^p$ theo $p$ với một độ đo xác suất, `MeasureTheory.eLpNorm_le_eLpNorm_of_exponent_le`, và bất đẳng thức Hölder cho các tổng hữu hạn, `Real.inner_le_Lp_mul_Lq` và `Real.inner_le_Lp_mul_Lq_of_nonneg` [@mathlib2026]. Nó có bất đẳng thức Minkowski cho các hàm $L^p$, dưới dạng bất đẳng thức tam giác `MeasureTheory.eLpNorm_add_le`. Bổ đề Bonami, bất đẳng thức hai điểm và bất đẳng thức siêu co không có trong Mathlib.

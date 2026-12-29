@@ -1,0 +1,12 @@
+key: guler1991
+type: article
+authors: [Osman Güler]
+title: On the Convergence of the Proximal Point Algorithm for Convex Minimization
+journal: SIAM Journal on Control and Optimization
+volume: 29
+number: 2
+year: 1991
+pages: 403-419
+doi: 10.1137/0329022
+open: false
+note: Described after the abstract in the Crossref record and the account of Bačák 2013. It gives rates for the values of the proximal point algorithm for a convex function on a Hilbert space, and an example that converges weakly but not strongly. The paper itself was not opened.

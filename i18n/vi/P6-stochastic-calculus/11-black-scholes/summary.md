@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P6-stochastic-calculus/11-black-scholes/summary.md
-source_hash: "43f8c0ee"
+source_hash: "ce217eea"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 | $S_t$ | giá của một cổ phiếu tại thời điểm $t$ | @sec:bsm-market |
 | $\mu$ | tỉ suất sinh lợi của cổ phiếu | @sec:bsm-market |
 | $r$ | lãi suất | @sec:bsm-market |
-| $\sigma$ | một thời điểm dừng trong các Chương 1 đến 4 và 7 đến 9, hệ số khuếch tán trong các Chương 5, 6 và 12, và độ biến động trong các Chương 10 và 11 | @sec:bsm-market |
+| $\sigma$ | một thời điểm dừng trong các Chương 1 đến 4 và 7 đến 9, hệ số khuếch tán trong các Chương 5, 6, 10 và 12, và độ biến động trong các Chương 10 và 11 | @sec:bsm-market |
 | $\theta$ | giá thị trường của rủi ro $(\mu - r)/\sigma$ | @sec:bsm-emm |
 | $V_t$ | giá trị của một danh mục đầu tư tự tài trợ tại thời điểm $t$ | @sec:bsm-market |
 | $\mathbb{Q}$ | một độ đo xác suất thứ hai trên cùng một không gian, thường tương đương với $\mathbb{P}$ | @sec:bsm-emm |

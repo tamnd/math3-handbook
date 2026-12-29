@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-shfs-colimit.py in Vietnamese.
+'(a)~by stages': '(a)~theo từng giai đoạn'
+'(b)~as sheaves': '(b)~trong các bó'
+alt:
+  f10-shfs-colimit: "Hai hình thoi, mỗi hình gồm bốn ô cho các tập mở: tập rỗng ở dưới cùng, p và q ở giữa, X ở trên cùng. Hai bản sao có hai màu. Bên trái: mỗi ô có một chấm của mỗi màu, và tại X mỗi phần tử là một cặp chấm cùng một màu. Bên phải: tập rỗng có một chấm màu xám, p và q mỗi ô có một chấm của mỗi màu, và X có bốn cặp chấm: hai cặp cùng một màu, và hai cặp mới, mỗi cặp có một chấm của mỗi màu."

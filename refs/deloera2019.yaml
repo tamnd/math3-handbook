@@ -1,0 +1,12 @@
+key: deloera2019
+type: article
+authors: [Jesús A. De Loera, Xavier Goaoc, Frédéric Meunier, Nabil H. Mustafa]
+title: "The discrete yet ubiquitous theorems of Carathéodory, Helly, Sperner, Tucker, and Tverberg"
+journal: Bulletin of the American Mathematical Society
+volume: 56
+number: 3
+year: 2019
+pages: 415-511
+doi: 10.1090/bull/1653
+open: true
+note: A survey of the five theorems and their links. Section 1.1 reduces Kirchberger's theorem to Helly's theorem, Section 3.1 treats Carathéodory's theorem with the colourful form and its proof by least distance, Section 3.2 treats Helly's theorem with the fractional form, and Section 7.4 treats centre points.
