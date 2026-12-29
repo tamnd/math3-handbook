@@ -32,7 +32,7 @@ The derivative $\partial^\alpha$ at $s = 0$ removes all terms but one and gives 
 
 Let $L \subseteq RB$. The polynomials form a subalgebra of $C(RB)$ that separates points and contains the constants. By @thm:sw-stone-weierstrass they are dense, so $\int_L \psi = \int_{-L} \psi$ for each continuous $\psi$ on $RB$. Suppose that some $x \in L$ is not in $-L$. By part 4 of @prop:cvxh-closure, points of $\operatorname{int} L$ come arbitrarily near $x$, so some open ball $U \subseteq \operatorname{int} L$ misses the closed set $-L$. A continuous $\psi \ge 0$ that is positive at the centre of $U$ and $0$ outside $U$ gives $\int_L \psi > 0 = \int_{-L} \psi$. This is false, so $L = -L$.
 
-Finally, $K = L^\circ = (-L)^\circ = -K$ by @thm:plbd-bipolar and @prop:plbd-polar-rules. A hyperplane $\{ \langle x, u \rangle = t \}$ with $t \ge 0$ that meets $\operatorname{int} L$ has $t < h_L(u) = a_0$. Since $L(-t) = -L(t)$, we get $-L(t) = L(t) + w(t)$, so $L(t)$ is symmetric about the point $-w(t)/2$.
+Finally, $K = L^\circ = (-L)^\circ = -K$ by @thm:plbd-bipolar and @prop:plbd-polar-rules. A hyperplane $\{ \langle x, u \rangle = t \}$ with $t \ge 0$ that meets $\operatorname{int} L$ has $t < h_L(u) = a_0$. For $t = 0$, $L(0) = -L(0)$ is symmetric about $0$. For $0 < t < a_0$, $L(-t) = -L(t)$ gives $-L(t) = L(t) + w(t)$, so $L(t)$ is symmetric about the point $-w(t)/2$.
 :::
 
 ## The plane
@@ -65,17 +65,17 @@ Let $K = -K$ be a convex body in $\mathbb{R}^2$ with interior points and $\opera
 
 Here is the plan of the proof.
 
-- A variation $K + \varepsilon M$ gives a signed measure $\nu$ with $\int h_M \, d\nu \ge 0$ for each symmetric $M$.
-- With segments $M$ and part 1 of @lem:plbd-plane-segments we get $\int |\cos(\theta - \gamma)| \, d\nu(\gamma) = 0$ for all $\theta$.
+- A variation $K + \varepsilon N$ gives a signed measure $\nu$ with $\int h_N \, d\nu \ge 0$ for each symmetric $N$.
+- With segments $N$ and part 1 of @lem:plbd-plane-segments we get $\int |\cos(\theta - \gamma)| \, d\nu(\gamma) = 0$ for all $\theta$.
 - Fourier coefficients then give $\nu = 0$, that is, $S_K = c \, h^{-3} \, d\gamma$.
 - Part 2 of @lem:plbd-plane-segments turns this into $h'' + h = c \, h^{-3}$, and we solve this equation.
 
 ::: proof
-Step 1. Let $M = -M$ be a convex body and $\varepsilon > 0$. The body $K + \varepsilon M$ is symmetric, so its Santaló point is $0$, and @thm:plbd-blaschke-santalo gives
-$$ E(\varepsilon) = \operatorname{vol}(K + \varepsilon M) \operatorname{vol}((K + \varepsilon M)^\circ) \le \pi^2 = E(0) . $$
-By @thm:mixv-polynomial and part 1 of @thm:mixv-area-measure, $\operatorname{vol}(K + \varepsilon M) = \operatorname{vol}(K) + \varepsilon \int h_M \, dS_K + \varepsilon^2 \operatorname{vol}(M)$. By part 4 of @prop:plbd-radial, $\operatorname{vol}((K + \varepsilon M)^\circ) = \frac12 \int_0^{2\pi} (h + \varepsilon h_M)^{-2} \, d\gamma$, and @thm:mct-parameter-derivative gives the derivative $-\int h_M h^{-3} \, d\gamma$ at $\varepsilon = 0$, since $h$ has a positive lower bound. So $E'(0) \le 0$ gives
-$$ \int h_M \, d\nu \ge 0 , \qquad \nu = c \, h^{-3} \, d\gamma - S_K , \quad c = \frac{\operatorname{vol}(K)}{\operatorname{vol}(K^\circ)} . $$
-For $M = K$ the integral is $c \int h^{-2} \, d\gamma - \int h \, dS_K = 2c \operatorname{vol}(K^\circ) - 2 \operatorname{vol}(K) = 0$. For the segment $M = [-v, v]$ we have $h_M(x) = |\langle x, v \rangle|$. So $g(v) = \int |\langle x, v \rangle| \, d\nu(x) \ge 0$ for all $v$, and $g$ is continuous by @thm:mct-dominated. By part 1 of @lem:plbd-plane-segments and @thm:fub-tonelli for the two parts of $\nu$,
+Step 1. Let $N = -N$ be a convex body and $\varepsilon > 0$. The body $K + \varepsilon N$ is symmetric, so its Santaló point is $0$, and @thm:plbd-blaschke-santalo gives
+$$ E(\varepsilon) = \operatorname{vol}(K + \varepsilon N) \operatorname{vol}((K + \varepsilon N)^\circ) \le \pi^2 = E(0) . $$
+By @thm:mixv-polynomial and part 1 of @thm:mixv-area-measure, $\operatorname{vol}(K + \varepsilon N) = \operatorname{vol}(K) + \varepsilon \int h_N \, dS_K + \varepsilon^2 \operatorname{vol}(N)$. By part 4 of @prop:plbd-radial, $\operatorname{vol}((K + \varepsilon N)^\circ) = \frac12 \int_0^{2\pi} (h + \varepsilon h_N)^{-2} \, d\gamma$, and @thm:mct-parameter-derivative gives the derivative $-\int h_N h^{-3} \, d\gamma$ at $\varepsilon = 0$, since $h$ has a positive lower bound. So $E'(0) \le 0$ gives
+$$ \int h_N \, d\nu \ge 0 , \qquad \nu = c \, h^{-3} \, d\gamma - S_K , \quad c = \frac{\operatorname{vol}(K)}{\operatorname{vol}(K^\circ)} . $$
+For $N = K$ the integral is $c \int h^{-2} \, d\gamma - \int h \, dS_K = 2c \operatorname{vol}(K^\circ) - 2 \operatorname{vol}(K) = 0$. For the segment $N = [-v, v]$ we have $h_N(x) = |\langle x, v \rangle|$. So $g(v) = \int |\langle x, v \rangle| \, d\nu(x) \ge 0$ for all $v$, and $g$ is continuous by @thm:mct-dominated. By part 1 of @lem:plbd-plane-segments and @thm:fub-tonelli for the two parts of $\nu$,
 $$ 0 = \int h_K \, d\nu = \frac14 \int g(Jv) \, dS_K(v) . $$
 So $g = 0$ on $\Sigma = J(\operatorname{supp} S_K)$, where $\operatorname{supp} S_K$ is the closed set of the $v$ whose neighbourhoods all have positive measure.
 
@@ -107,9 +107,13 @@ Let $n \ge 3$, and let $L = -L$ be a convex body in $\mathbb{R}^n$ with interior
 Here is the plan of the proof.
 
 - Step 1: the sections of $L$ by affine subspaces of each dimension $j \ge 2$ are centrally symmetric.
-- Step 2: for $n = 3$ and each direction $v$, the midpoints of the chords of $L$ parallel to $v$ lie in a plane through $0$.
+- Step 2: for $n = 3$ and each direction $v$, the midpoints of the chords of $L$ parallel to $v$ lie in a plane through $0$. @fig:plbd-contact shows the last part of this step.
 - Step 3: the same holds for $n \ge 4$, by sections of dimension $3$.
 - Step 4: then $L$ has a linear reflection for each direction, and its John ellipsoid makes all of them orthogonal.
+
+::: figure fig:plbd-contact {fig=g26-plbd-contact width=0.6}
+The end of Step 2 in the plane $v^\perp$. The triangle $T$ has its vertices in the contact set on the boundary of $P$. The point $y$ lies on the boundaries of $T$ and of the dashed triangle $-T$.
+:::
 
 ::: proof
 A body that is symmetric about a point $c$ has its centroid at $c$, by the substitution $x \mapsto 2c - x$. So the centre of a centrally symmetric body is its centroid, and it is unique.

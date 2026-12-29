@@ -140,7 +140,7 @@ Conversely, let the product be $8$, so $V \operatorname{vol}(K^\circ_+) = \frac1
 $$ \operatorname{vol}(K^\circ_+) \ge \operatorname{vol}(C'_1) + \operatorname{vol}(C'_2) = \frac{1}{4V} (a_1 b_1 + a_2 b_2) = \frac{1}{2V} , $$
 where $C'_1 = \operatorname{conv}\{ 0, y, (0, 1/\beta) \}$ and $C'_2 = \operatorname{conv}\{ 0, y, (1/\alpha, 0) \}$ are the cones from $y$. So the first inequality is an equality.
 
-We use a fact twice: if $S$ is a closed subset of a convex body $M$ in the plane with $\operatorname{vol}(S) = \operatorname{vol}(M)$, then $S = M$. Indeed, a point $p$ of $M \setminus S$ has an open disc $U$ that misses $S$. Since $p$ is in the closure of $\operatorname{int} M$ (part 4 of @prop:cvxh-closure), $U \cap \operatorname{int} M$ is a nonempty open subset of $M \setminus S$, so $\operatorname{vol}(M) > \operatorname{vol}(S)$.
+We use a fact twice: if $S$ is a closed subset of a convex body $N$ in the plane with $\operatorname{vol}(S) = \operatorname{vol}(N)$, then $S = N$. Indeed, a point $p$ of $N \setminus S$ has an open disc $U$ that misses $S$. Since $p$ is in the closure of $\operatorname{int} N$ (part 4 of @prop:cvxh-closure), $U \cap \operatorname{int} N$ is a nonempty open subset of $N \setminus S$, so $\operatorname{vol}(N) > \operatorname{vol}(S)$.
 
 So $K^\circ_+ = C'_1 \cup C'_2$. The two triangles have the common side $[0, y]$, so this convex set is $\operatorname{conv}\{ 0, (1/\alpha, 0), y, (0, 1/\beta) \}$. Now apply @eq:plbd-plus to the unconditional body $K^\circ$, whose polar is $K$ by part 3 of @thm:plbd-bipolar. It shows that $K_+$ is the set of the $x \ge 0$ with $\langle x, v \rangle \le 1$ at the four vertices $v$, that is, with $x_1 \le \alpha$, $x_2 \le \beta$ and $\langle x, y \rangle \le 1$.
 
@@ -152,7 +152,7 @@ Division by $V$ gives $1 = r - 2(r - 1)^2/r$, that is, $r^2 - 3r + 2 = 0$. So $r
 :::
 
 ::: solution exr:plbd-functional-line
-Step 1, a case of Prékopa and Leindler. Let $f, g \ge 0$ be continuous and bounded on $\mathbb{R}$, not $0$, and let $H \ge 0$ be measurable with $H(\frac{s + t}{2})^2 \ge f(s) g(t)$ for all $s, t$. We show $\int H \ge (\int f \int g)^{1/2}$. Section 5.7 states the general inequality without proof, so we prove this case.
+Step 1, a case of Prékopa and Leindler. Let $f, g \ge 0$ be continuous and bounded on $\mathbb{R}$, not $0$, and let $H \ge 0$ be measurable with $H(\frac{s + t}{2})^2 \ge f(s) g(t)$ for all $s, t$. We show $\int H \ge (\int f \int g)^{1/2}$. @sec:brmk-stability states the general inequality without proof, so we prove this case.
 
 Divide $f$ by $\sup f$, $g$ by $\sup g$ and $H$ by $(\sup f \sup g)^{1/2}$. This keeps the hypothesis, so we may take $\sup f = \sup g = 1$. Let $0 < r < 1$. The sets $A_k = \{ s \in [-k, k] : f(s) \ge r + 1/k \}$ are compact, they increase with $k$, and their union is $\{ f > r \}$, which is not empty. Define $B_k$ for $g$ in the same way. For $s \in A_k$ and $t \in B_k$ we have $H(\frac{s + t}{2}) > r$, so $\frac12 (A_k + B_k) \subseteq \{ H > r \}$. For large $k$ the sets $A_k$ and $B_k$ are not empty, since they increase and their unions are not empty. Then @thm:brmk-compact with $n = 1$ gives $|A_k + B_k| \ge |A_k| + |B_k|$, so $|\{ H > r \}| \ge \frac12 |A_k + B_k| \ge \frac12 (|A_k| + |B_k|)$. As $k \to \infty$, $|\{ H > r \}| \ge \frac12 (|\{ f > r \}| + |\{ g > r \}|)$. By @prop:fub-layer-cake, and since $f, g \le 1$,
 $$ \int H \ge \int_0^1 |\{ H > r \}| \, dr \ge \frac12 \Big( \int f + \int g \Big) \ge \Big( \int f \int g \Big)^{1/2} . $$

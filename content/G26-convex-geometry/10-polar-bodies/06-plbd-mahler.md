@@ -2,9 +2,15 @@
 title: Mahler's conjectures
 ---
 
-The Blaschke-Santaló inequality is an upper bound. Mahler asked for the least value of $\mathcal{P}$. He conjectured two lower bounds:
+The Blaschke-Santaló inequality is an upper bound. Mahler asked for the least value of $\mathcal{P}$. Two lower bounds carry his name:
 $$ \operatorname{vol}(K) \operatorname{vol}(K^\circ) \ge \frac{4^n}{n!} \quad \text{if } K = -K , \qquad \mathcal{P}(K) \ge \frac{(n + 1)^{n+1}}{(n!)^2} \quad \text{for all } K . $$
 The cube reaches the first bound and the simplex reaches the second. In space our program gives $\mathcal{P} = 10.666667$ for the cube, $7.111111 = 64/9$ for the simplex and $17.545963$ for the ball. In this section we prove the first bound for bodies with the symmetries of the cube, and we show that many bodies other than the cube reach it.
+
+The value of the simplex has a short proof. Let $S$ be a regular simplex with the vertices $v_0, \dots, v_n$ on the unit sphere and with the centroid $0$. Then $\sum_i v_i = 0$. All edges have the same length, so all $\langle v_i, v_j \rangle$ with $i \ne j$ are equal, and $0 = \langle v_i, \sum_j v_j \rangle$ gives $\langle v_i, v_j \rangle = -1/n$. The affine function $\lambda_j(x) = (1 + n \langle v_j, x \rangle)/(n + 1)$ is $1$ at $v_j$ and $0$ at the other vertices, so it is the $j$-th barycentric coordinate. Thus $S = A^\circ$ for $A = \{ -n v_0, \dots, -n v_n \}$. The point $0$ is in $\operatorname{conv} A$, so part 1 of @thm:plbd-bipolar gives $S^\circ = \operatorname{conv} A = -nS$.
+
+The Santaló point of $S$ is its centroid $0$ (@sec:plbd-santalo-point), so $\mathcal{P}(S) = \operatorname{vol}(S) \operatorname{vol}(-nS) = n^n \operatorname{vol}(S)^2$. The edge vectors $v_i - v_0$ for $1 \le i \le n$ have the Gram matrix with the entries $(1 + \frac1n)(1 + \delta_{ij})$, and its determinant is $(1 + \frac1n)^n (n + 1)$. The volume of $S$ is $|\det(v_1 - v_0, \dots, v_n - v_0)|/n!$, so
+$$ \operatorname{vol}(S)^2 = \frac{(n + 1)^{n+1}}{n^n (n!)^2} , \qquad \mathcal{P}(S) = \frac{(n + 1)^{n+1}}{(n!)^2} . $$
+Each simplex in $\mathbb{R}^n$ is the image of $S$ under an invertible affine map, so part 5 of @thm:plbd-santalo-point gives the same value for each simplex.
 
 ## Unconditional bodies
 
@@ -42,7 +48,7 @@ $$ \operatorname{vol}(K_+) \operatorname{vol}(K^\circ_+) \ge \frac{1}{n^2} \cdot
 @fig:plbd-cones shows the cones for a body in the plane and for its polar.
 
 ::: figure fig:plbd-cones {fig=g26-plbd-cones width=0.8}
-Left: the quarter $K_+$ of an unconditional body, a point $x$ and the two cones from $x$ over the faces on the axes. Right: the quarter of the polar, the point $y$ of face lengths and its two cones. The cones do not overlap.
+Left: the quarter $K_+$ of an unconditional body, a point $x$ and the two cones from $x$ over the faces on the axes. Right: the quarter of the polar, the point $y$ with $y_i = a_i/(2 \operatorname{vol}(K_+))$ and its two cones. The cones do not overlap.
 :::
 
 For the cube $[-1, 1]^n$ each $a_i$ is $1$, and $y = (1/n, \dots, 1/n)$ lies on the boundary of the simplex $K^\circ_+$. All inequalities in the proof are equalities.

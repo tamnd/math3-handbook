@@ -11,7 +11,7 @@ The square in @eq:plbd-square has $\Phi_Q(a, b) = 2/((1 - a^2)(1 - b^2))$. This 
 First a fact on the sphere. Near a point $u_0$ the function $|u - u_0|^{-n}$ is too large to be integrable, because the sphere has only dimension $n - 1$.
 
 ::: lemma lem:plbd-divergent (A divergent integral on the sphere) {lean="none: Mathlib has no surface measure on the sphere in this form"}
-Let $u_0 \in S^{n-1}$ and let $N \subseteq S^{n-1}$ contain all $u$ with $|u - u_0| < \varepsilon$, for some $\varepsilon > 0$. Then $\int_N |u - u_0|^{-n} \, d\sigma(u) = \infty$.
+Let $u_0 \in S^{n-1}$ and let $N \subseteq S^{n-1}$ be a Borel set that contains all $u$ with $|u - u_0| < \varepsilon$, for some $\varepsilon > 0$. Then $\int_N |u - u_0|^{-n} \, d\sigma(u) = \infty$.
 :::
 
 ::: proof
@@ -73,7 +73,7 @@ By part 5 of @thm:plbd-santalo-point, $s(TK) = T s(K)$ and $\mathcal{P}(TK) = \m
 
 ## Examples
 
-Symmetry can fix the Santaló point. If an invertible affine map $A$ satisfies $AK = K$, then part 5 of @thm:plbd-santalo-point gives $A s(K) = s(AK) = s(K)$. Let $S$ be a simplex in $\mathbb{R}^n$. Each permutation of its vertices extends to an invertible affine map $A$ with $AS = S$, and $A$ permutes the barycentric coordinates of each point. The only point that all these maps fix has equal barycentric coordinates, so it is the centroid. Thus the Santaló point of a simplex is its centroid. For a body with less symmetry the Santaló point and the centroid differ.
+Symmetry can fix the Santaló point. If an invertible affine map $A$ satisfies $AK = K$, then part 5 of @thm:plbd-santalo-point gives $A s(K) = s(AK) = s(K)$. Let $S$ be a simplex in $\mathbb{R}^n$. Each permutation of its vertices extends to an invertible affine map $A$ with $AS = S$, and $A$ permutes the barycentric coordinates of each point. The only point that all these maps fix has equal barycentric coordinates, so it is the centroid. Thus the Santaló point of a simplex is its centroid. For other bodies the two points can differ.
 
 ::: example ex:plbd-half-disc (The half-disc)
 Let $H = \{ x \in B : x_2 \ge 0 \}$ in the plane. The reflection $x_1 \mapsto -x_1$ keeps $H$, so as above $s(H) = (0, t)$ for some $t \in (0, 1)$. For $u = (\cos \theta, \sin \theta)$ we have $h_H(u) = 1$ for $0 \le \theta \le \pi$ and $h_H(u) = |\cos \theta|$ for $\pi < \theta < 2\pi$. By part 1 of @thm:plbd-santalo-point, $t$ is the zero of

@@ -89,7 +89,7 @@ Part 1. Let $y \in E$. Then $\langle \pi x, y \rangle \le 1$ for all $x \in K$ i
 Part 2. The body $K^\circ$ has $0$ in its interior (@thm:plbd-bipolar), so part 1 applies to it: $(K^\circ|E)^{\circ_E} = K^{\circ\circ} \cap E = K \cap E$. The set $K^\circ|E$ is a convex body in $E$, and it contains $rB \cap E$ if $rB \subseteq K^\circ$. So part 3 of @thm:plbd-bipolar in $E$ gives $K^\circ|E = (K^\circ|E)^{\circ_E \circ_E} = (K \cap E)^{\circ_E}$.
 :::
 
-For the cube $K = [-1, 1]^3$ and the plane $E = \{ x_3 = 0 \}$, the section $K \cap E$ and the projection $K|E$ are the same square. The polar $K^\circ$ is the octahedron with the vertices $\pm e_i$, and $K^\circ \cap E$ and $K^\circ|E$ are both the square with the vertices $\pm e_1$, $\pm e_2$. For a plane in another position the section and the projection of the cube differ, and so do the two sets in the octahedron.
+For the cube $K = [-1, 1]^3$ and the plane $E = \{ x_3 = 0 \}$, the section $K \cap E$ and the projection $K|E$ are the same square. The polar $K^\circ$ is the octahedron with the vertices $\pm e_i$, and $K^\circ \cap E$ and $K^\circ|E$ are both the square with the vertices $\pm e_1$, $\pm e_2$. For the plane $x_1 + x_2 + x_3 = 0$ they differ: the section of the cube is a regular hexagon of area $3\sqrt3$ and its projection one of area $4\sqrt3$. For the octahedron the areas are $\frac{3\sqrt3}{4}$ and $\sqrt3$.
 
 ::: check chk:plbd-polar
 

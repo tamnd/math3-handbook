@@ -8,7 +8,7 @@ Fradelizi, Meyer and Zvavitch give the history of the volume product in their su
 
 Meyer and Pajor proved the inequality with Steiner symmetrization [@meyerpajor1990], and Section 2.1 of the survey sketches their proof. @sec:plbd-inequality follows this route, with @lem:plbd-one-dimensional as the step in one variable.
 
-The survey says that Mahler found the two lower bounds in the plane. He worked with polygons, so he could not find the cases of equality. The survey gives the case of equality to Meyer for general bodies in the plane and to Reisner for symmetric bodies. Mahler stated the conjecture for general bodies explicitly, but not the symmetric one [@fradelizimeyerzvavitch2023, Section 3].
+The survey says that Mahler found the two lower bounds in the plane. He worked with polygons, so he could not find the cases of equality. The survey gives the case of equality to Meyer for general bodies in the plane and to Reisner for symmetric bodies. The survey says that Mahler stated the conjecture for general bodies explicitly, but not the symmetric one [@fradelizimeyerzvavitch2023, Section 3]. Iriyeh and Shibata give the symmetric one to his paper of 1939 [@mahler1939].
 
 For unconditional bodies, the survey gives the first proof to Saint Raymond and follows the proof of Meyer [@meyer1986], as @sec:plbd-mahler does [@fradelizimeyerzvavitch2023, Section 3.4]. Reisner proved the bound for zonoids [@reisner1986], and Gordon, Meyer and Reisner gave a second proof by induction on the dimension [@gordonmeyerreisner1988]. The survey reports both [@fradelizimeyerzvavitch2023, Section 3.3].
 

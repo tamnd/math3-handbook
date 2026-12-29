@@ -40,6 +40,7 @@ func TestSquareAndDisc(t *testing.T) {
 		near(t, "vol(D°) for the disc B + a e_1", SupportIntegral(hd, 0, 2*math.Pi, 20000),
 			math.Pi/math.Pow(1-a*a, 1.5), 1e-9)
 	}
+	// A value that checks the code; the text does not print it.
 	hd := func(th float64) float64 { return 1 + 0.5*math.Cos(th) }
 	near(t, "vol(D°) at a = 0.5", SupportIntegral(hd, 0, 2*math.Pi, 20000), 4.836798, 1e-6)
 }
@@ -69,6 +70,7 @@ func TestSantaloPoint(t *testing.T) {
 // The unit balls of the p-norms in the plane, and the formula of exercise
 // exr:plbd-lp-gamma for n = 2.
 func TestLpBalls(t *testing.T) {
+	// Values that check the code; the text does not print them.
 	want := map[float64]float64{1: 8, 1.5: 9.673597, 2: 9.869604, 3: 9.673597, 4: 9.424778, 10: 8.701945}
 	for p, w := range want {
 		if p == 1 {
@@ -135,6 +137,7 @@ func TestMovingVertex(t *testing.T) {
 	near(t, "area of the pentagon", Area(P), 2.377641, 1e-6)
 	near(t, "P(pentagon)", Product(P), 8.637288, 1e-6)
 	tm := 0.618034
+	// Values that check the code; the text does not print them.
 	want := []float64{3.355198, 3.571213, 3.632713, 3.571213, 3.355198}
 	for k, tt := range []float64{-tm, -tm / 2, 0, tm / 2, tm} {
 		Q := MoveVertex(P, 0, tt)
@@ -142,7 +145,7 @@ func TestMovingVertex(t *testing.T) {
 		near(t, "vol(P_t°)", PolarArea(Q, Point{}), want[k], 2e-6)
 	}
 	near(t, "eq:plbd-vertex at t = 0.1", VertexFormula(P, 0, 0.1), PolarArea(MoveVertex(P, 0, 0.1), Point{}), 1e-12)
-	near(t, "  as printed", VertexFormula(P, 0, 0.1), 3.626483, 1e-6)
+	near(t, "  value at t = 0.1", VertexFormula(P, 0, 0.1), 3.626483, 1e-6)
 	tp := (math.Sqrt(5) - 1) / 2
 	E := MoveVertex(P, 0, tp)
 	E = []Point{E[0], E[2], E[3], E[4]}

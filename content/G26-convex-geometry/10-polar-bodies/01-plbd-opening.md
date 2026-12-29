@@ -37,7 +37,7 @@ So a fair comparison needs a choice of the point $0$. For each body $K$ with int
 The polygons suggest two questions. Which bodies have the largest product, and which bodies have the smallest? The answers in this chapter are as follows.
 
 - The product is at most $\kappa_n^2$, the product of the ball. This is the Blaschke-Santaló inequality (@sec:plbd-inequality), and equality holds exactly for ellipsoids (@sec:plbd-equality).
-- Mahler conjectured that the product is at least $4^n/n!$ for bodies with a centre, the value of the cube, and at least $(n + 1)^{n+1}/(n!)^2$ for all bodies, the value of the simplex. In the plane these are the values $8$ of the square and $6.75$ of the triangle. In general they are still conjectures (@sec:plbd-mahler, @sec:plbd-lower).
+- The conjectures of Mahler say that the product is at least $4^n/n!$ for bodies with a centre, the value of the cube, and at least $(n + 1)^{n+1}/(n!)^2$ for all bodies, the value of the simplex. In the plane these are the values $8$ of the square and $6.75$ of the triangle. In this book they stay conjectures in general (@sec:plbd-mahler), and @sec:plbd-lower names preprints that claim proofs.
 - The conjectures hold for bodies with the symmetries of the cube (@sec:plbd-mahler), in the plane and for zonoids (@sec:plbd-cases). The best general lower bound is stated in @sec:plbd-lower.
 
 The tools are the polar body and its volume as an integral over the sphere (@sec:plbd-polar), Steiner symmetrization from Chapter 8 and the inequality of Brunn and Minkowski from Chapter 5.

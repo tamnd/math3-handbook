@@ -12,7 +12,7 @@ $$ F \Big( \frac{2 s t}{s + t} \Big) \ge f(s)^{t/(s + t)} \, g(t)^{s/(s + t)} \q
 Then:
 
 1. $\int_0^\infty F \ge \dfrac{2AB}{A + B}$.
-2. If $A = B$ and $\int_0^\infty F = A$, then $a = b$ and $f = g$.
+2. If $A = B$ and $\int_0^\infty F = A$, then $a = b$ and $f(t) = g(t)$ for all $t \ne a$.
 :::
 
 ::: proof

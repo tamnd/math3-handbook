@@ -8,6 +8,12 @@ In this section we prove both conjectures of Mahler in the plane, and the symmet
 
 Let $P$ be a convex polygon with $0 \in \operatorname{int} P$ and with the vertices in counterclockwise order. We write $\det(x, y) = x_1 y_2 - x_2 y_1$. Let $a$, $v$, $b$ be three consecutive vertices, and let $a'$ be the vertex before $a$ and $b'$ the vertex after $b$. For $t \in \mathbb{R}$ let $v_t = v + t(b - a)$, and let $P_t$ be the polygon with $v_t$ in the place of $v$. Let $J$ be the set of the $t$ with $\det(a - a', v_t - a) > 0$ and $\det(b - v_t, b' - b) > 0$. These conditions say that $P_t$ is convex with the vertices $a$ and $b$. They are linear in $t$, and $\det(a - a', b - a) > 0$ and $\det(b - a, b' - b) > 0$ if $P$ has at least $4$ vertices, so $J = (t_-, t_+)$ is a bounded open interval that contains $0$. At $t_-$ the point $v_t$ lies on the line through $a'$ and $a$, and at $t_+$ on the line through $b$ and $b'$. So $P_{t_\pm}$ has one vertex less than $P$. Let $P'$ be the polygon $P$ without the vertex $v$.
 
+@fig:plbd-vertex shows these points for a regular pentagon, together with the polar of $P_t$ and the triangle that the proof of @lem:plbd-vertex cuts off.
+
+::: figure fig:plbd-vertex {fig=g26-plbd-vertex width=0.9}
+Left: a regular pentagon $P$, the line of the points $v_t$, the point $v_t$ for $t = 0.3$ and the two end positions $P_{t_-}$ and $P_{t_+}$ (dashed). Right: the polar of $P_t$ for $t = 0.3$ (shaded), the polar of $P'$ (dashed) and the triangle that the line $\langle y, v_t \rangle = 1$ cuts off.
+:::
+
 ::: lemma lem:plbd-vertex (Moving one vertex) {lean="none: Mathlib has no polar of a polygon"}
 Let $P$ have at least $4$ vertices, and suppose that $0$ does not lie in the open triangle with the vertices $a$, $v$, $b$. Then $\operatorname{vol}(P_t) = \operatorname{vol}(P)$ for $t \in [t_-, t_+]$, and $t \mapsto \operatorname{vol}(P_t^\circ)$ is concave on $[t_-, t_+]$. If $\det(a, b) > 0$, then with the area $\Delta$ of the triangle $a v b$,
 $$ \operatorname{vol}(P_t^\circ) = \operatorname{vol}(P'^\circ) - \frac{2 \Delta^2}{\det(a, b) \, \det(v_t, b) \, \det(a, v_t)} , $$ {#eq:plbd-vertex}
