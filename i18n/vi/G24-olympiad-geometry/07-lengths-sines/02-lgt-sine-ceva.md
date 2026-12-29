@@ -1,7 +1,7 @@
 ---
 title: "Định lý Ceva dạng sin"
 source: content/G24-olympiad-geometry/07-lengths-sines/02-lgt-sine-ceva.md
-source_hash: "991c4dca"
+source_hash: "7806484e"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cho $0^\circ < \varphi < 180^\circ$. Trên khoảng $0^\circ < x < \varphi$, hà
 
 ::: proof
 Cho $0^\circ < x < y < \varphi$. Các góc $x$, $y$, $\varphi - x$, $\varphi - y$ nằm giữa $0^\circ$ và $180^\circ$, nên sin của chúng đều dương. Khi đó $f(y) - f(x)$ có mẫu số dương $\sin(\varphi - y) \sin(\varphi - x)$ và tử số $N = \sin y \sin(\varphi - x) - \sin x \sin(\varphi - y)$. Theo @eq:lgt-product, ta có
-$$ 2N = \bigl( \cos(\varphi - x - y) - \cos(\varphi - x + y) \bigr) - \bigl( \cos(\varphi - x - y) - \cos(\varphi + x - y) \bigr) = 2 \sin \varphi \sin(y - x) , $$
+$$ \begin{aligned} 2N &= \bigl( \cos(\varphi - x - y) - \cos(\varphi - x + y) \bigr) - \bigl( \cos(\varphi - x - y) - \cos(\varphi + x - y) \bigr) \\ &= 2 \sin \varphi \sin(y - x) , \end{aligned} $$
 trong đó bước cuối là @eq:lgt-product với $a = \varphi$ và $b = y - x$. Ở đây $\sin \varphi > 0$ và $\sin(y - x) > 0$, nên $N > 0$ và $f(y) > f(x)$.
 :::
 

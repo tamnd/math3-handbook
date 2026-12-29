@@ -1,7 +1,7 @@
 ---
 title: "Định lý Ptolemy"
 source: content/G24-olympiad-geometry/07-lengths-sines/05-lgt-ptolemy.md
-source_hash: "518c763f"
+source_hash: "dd024845"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Vậy @eq:lgt-ptolemy đúng, và dấu bằng xảy ra khi và chỉ khi hai t�
 *Bốn điểm của một đường tròn theo thứ tự.* Giả sử thứ tự là $A, B, C, D$, và đặt $2u = \theta_B - \theta_A$, $2v = \theta_C - \theta_B$, $2w = \theta_D - \theta_C$. Khi đó $u$, $v$, $w$ dương và $u + v + w < 180^\circ$. Theo @thm:afm-addition và @thm:dha-double, hai điểm của đường tròn ứng với các góc $x$ và $y$ cách nhau một khoảng $2R \lvert \sin \tfrac12(x - y) \rvert$, vì
 $$ \lvert R\,\mathbf{e}(x) - R\,\mathbf{e}(y) \rvert^2 = 2R^2 - 2R^2 \cos(x - y) = 4R^2 \sin^2 \tfrac12 (x - y) . $$
 Vậy sáu khoảng cách bằng $2R$ nhân với $\sin u$, $\sin v$, $\sin w$, $\sin(u + v + w)$ cho các cạnh, và nhân với $\sin(u + v)$, $\sin(v + w)$ cho các đường chéo. Theo @eq:lgt-product, ta có
-$$ 2\sin u \sin w + 2\sin v \sin(u + v + w) = \cos(u - w) - \cos(u + w) + \cos(u + w) - \cos(u + 2v + w) = 2 \sin(u + v) \sin(v + w) . $$
+$$ \begin{aligned} 2\sin u \sin w + 2\sin v \sin(u + v + w) &= \cos(u - w) - \cos(u + w) + \cos(u + w) - \cos(u + 2v + w) \\ &= 2 \sin(u + v) \sin(v + w) . \end{aligned} $$
 Đây chính là trường hợp dấu bằng trong @eq:lgt-ptolemy.
 
 *Trường hợp dấu bằng.* Nếu bốn điểm nằm trên một đường thẳng thì bước thứ hai đã trả lời câu hỏi. Nếu không, theo bước thứ nhất, dấu bằng buộc bốn điểm cùng nằm trên một đường tròn. Viết chúng theo thứ tự các góc của chúng, bắt đầu từ $A$. Nếu $C$ không phải là điểm thứ ba thì thứ tự là $A, C, B, D$ hoặc $A, C, D, B$, hoặc một trong hai thứ tự này đọc ngược lại. Áp dụng bước thứ ba cho thứ tự đó, ta được một đẳng thức thứ hai. Ta cộng đẳng thức này với đẳng thức trong @eq:lgt-ptolemy. Với thứ tự $A, C, B, D$, ta được $2 \lvert BC \rvert \lvert DA \rvert = 0$, và với thứ tự $A, C, D, B$, ta được $2 \lvert AB \rvert \lvert CD \rvert = 0$. Cả hai điều đều sai, nên $C$ là điểm thứ ba, và do đó $A$ và $C$ tách $B$ và $D$. Ngược lại, bước thứ ba cho dấu bằng trên một đường tròn, và bước thứ hai cho dấu bằng trên một đường thẳng.
