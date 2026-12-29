@@ -1,7 +1,7 @@
 ---
 title: "Dàn nửa môđula"
 source: content/D13-posets-lattices-matroids/04-distributive-modular-lattices/06-dml-semimodular.md
-source_hash: "30803595"
+source_hash: "dd7f6b27"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Với một dàn hữu hạn $L$, ba phát biểu sau là tương đương.
 ::: proof
 Từ 1 đến 2. Một dàn môđula là dàn nửa môđula theo @thm:dml-transposition, như ta đã thấy ở cuối @sec:dml-modular. Đối ngẫu của một dàn môđula là dàn môđula, nên nó cũng là dàn nửa môđula.
 
-Từ 2 đến 3. Theo @thm:dml-semimodular, $L$ phân bậc, giả sử có hạng $n$, và @eq:dml-rank-inequality đúng. Đối ngẫu $L^{\mathrm{d}}$ có cùng các xích tối đại, nên nó phân bậc với hạng $n$, và hàm hạng của nó là $\rho^{\mathrm{d}}(x) = n - \rho(x)$. Hội của $L^{\mathrm{d}}$ là giao của $L$. Vậy @eq:dml-rank-inequality trong $L^{\mathrm{d}}$ có dạng
+Từ 2 đến 3. Theo @thm:dml-semimodular, $L$ phân bậc, giả sử có hạng $n$, và @eq:dml-rank-inequality đúng. Đối ngẫu $L^*$ có cùng các xích tối đại, nên nó phân bậc với hạng $n$, và hàm hạng của nó là $\rho^*(x) = n - \rho(x)$. Hội của $L^*$ là giao của $L$. Vậy @eq:dml-rank-inequality trong $L^*$ có dạng
 
 $$ (n - \rho(x)) + (n - \rho(y)) \ge (n - \rho(x \wedge y)) + (n - \rho(x \vee y)) , $$
 

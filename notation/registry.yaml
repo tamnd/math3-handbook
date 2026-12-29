@@ -6693,6 +6693,8 @@ symbols:
     concept: eulerian-number
     volume: D2
     local:
+      - scope: D13/06-mobius-functions-of-lattices
+        meaning: the Möbius algebra of a finite lattice L, with the product x . y = x meet y
       - scope: P7
         meaning: 'the log-normalizer of an exponential family in natural form, as A(\eta)'
       - scope: F5/03-primitive-recursion
@@ -10338,6 +10340,9 @@ symbols:
     meaning: the section y ↦ f(x, y) at x of a function f on a product X × Y
     concept: section-of-set
     volume: N6
+    local:
+      - scope: D13/06-mobius-functions-of-lattices
+        meaning: the idempotent of the dual Möbius algebra of a finite lattice, the sum of mu(x, y) y over all y >= x
   - latex: 'f^y'
     meaning: the section x ↦ f(x, y) at y of a function f on a product X × Y
     concept: section-of-set
@@ -10611,6 +10616,8 @@ symbols:
     concept: adjunction-unit
     volume: F6
     local:
+      - scope: D13/06-mobius-functions-of-lattices
+        meaning: the function zeta - delta of an incidence algebra
       - scope: P5/02-divergence-information
         meaning: 'the number (1 - 2p)^2 for a coin of noise p, the factor of the contraction'
       - scope: F5/12-kolmogorov-complexity
@@ -23119,4 +23126,13 @@ symbols:
   - latex: '{\uparrow} .'
     meaning: 'the set of the elements $y \ge x$ of a poset, as ${\uparrow} x$'
     concept: partial-order
+    volume: D13
+  # D13 Posets, Lattices and Matroids, Chapter 6
+  - latex: 'L^{*}'
+    meaning: 'the dual lattice of a lattice L, the set L with the order reversed'
+    concept: lattice-order
+    volume: D13
+  - latex: '\operatorname{comp}(.)'
+    meaning: 'the set of the complements of an element a of a lattice, as \operatorname{comp}(a)'
+    concept: crapo-complementation-theorem
     volume: D13
