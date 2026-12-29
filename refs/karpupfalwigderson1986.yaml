@@ -1,0 +1,12 @@
+key: karpupfalwigderson1986
+type: article
+authors: [Richard M. Karp, Eli Upfal, Avi Wigderson]
+title: Constructing a perfect matching is in random NC
+journal: Combinatorica
+volume: 6
+number: 1
+year: 1986
+pages: 35-48
+doi: 10.1007/BF02579407
+open: false
+note: The first RNC algorithm that finds a perfect matching.

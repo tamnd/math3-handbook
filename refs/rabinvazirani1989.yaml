@@ -1,0 +1,12 @@
+key: rabinvazirani1989
+type: article
+authors: [Michael O. Rabin, Vijay V. Vazirani]
+title: Maximum matchings in general graphs through randomization
+journal: Journal of Algorithms
+volume: 10
+number: 4
+year: 1989
+pages: 557-567
+doi: 10.1016/0196-6774(89)90005-9
+open: false
+note: Finds a perfect matching with random values in the Tutte matrix by inverting about n/2 matrices one after the other.

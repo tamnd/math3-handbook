@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-ocx-shelling.py in Vietnamese.
+alt:
+  d13-ocx-shelling: "Một tam giác lớn có đỉnh S ở trên, đỉnh 4 ở dưới bên trái và đỉnh 1 ở dưới bên phải. Bên trong nó là một tam giác nhỏ quay đỉnh xuống dưới, có đỉnh N ở dưới, đỉnh 2 ở trên bên phải và đỉnh 3 ở trên bên trái. Các đoạn thẳng nối N với 4 và 1, nối 2 với S và 1, và nối 3 với S và 4. Các đoạn thẳng này chia tam giác lớn thành bảy tam giác, mang các nhãn từ F1 tới F7: N12 là F1, N23 là F2, N34 là F3, N41 là F4, S12 là F5, S23 là F6 và S34 là F7. Nhãn F8, ứng với S41, nằm bên dưới tam giác lớn."

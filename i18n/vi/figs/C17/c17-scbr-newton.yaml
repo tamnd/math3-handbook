@@ -1,0 +1,3 @@
+# The labels of figs/C17/c17-scbr-newton.py in Vietnamese.
+alt:
+  c17-scbr-newton: "Một đồ thị với k từ 0 đến 5 theo chiều ngang và log10 của lambda theo chiều đứng, từ trừ 16 đến 0. Sáu chấm tô đầy được nối bằng một đường đánh dấu độ giảm: gần 0 tại k = 0 và 1, rồi trừ 1.2, trừ 3.5, trừ 7.3 và trừ 15. Đường này đi xuống ngày càng dốc. Ba chấm rỗng tại k = 3, 4 và 5 đánh dấu các cận của các bước đầy đủ, mỗi chấm nằm cao hơn chấm tô đầy một chút."

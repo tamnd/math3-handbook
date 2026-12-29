@@ -1,0 +1,12 @@
+key: ball1992
+type: article
+authors: [Keith Ball]
+title: Ellipsoids of maximal volume in convex bodies
+journal: Geometriae Dedicata
+volume: 41
+number: 2
+year: 1992
+doi: 10.1007/bf00182424
+arxiv: "math/9201217"
+open: true
+note: States John's theorem on the ellipsoid of largest volume with contact points and weights, and proves that the largest discs in a regular tetrahedron lie in its faces, by a proof closely related to John's theorem.
