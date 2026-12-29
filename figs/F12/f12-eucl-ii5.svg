@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.95pt" height="135.56pt" viewBox="0 0 245.95 135.56">
-<!-- figure f12-eucl-ii5 from figs/F12/f12-eucl-ii5.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-eucl-ii5", "source": "figs/F12/f12-eucl-ii5.py", "function": "draw", "labels": [], "sha256": "3b21cfd9e249a8b48dd6ca5f15d932b5378c826c18fdd7338cc83b942218a775", "alt": "A segment AB with its midpoint C and a point D between C and B. Below CB stands a square CEFB with the diagonal BE. A vertical line from D meets BE at H and the lower side at G. A horizontal line through H runs from K below A to M on BF and meets CE at L. The rectangle AKHD has a dashed colored outline. The gnomon, the square CEFB without the small square LEGH, is tinted."}</metadata>
+<!-- figure f12-eucl-ii5 from figs/F12/f12-eucl-ii5.py, function draw; fig:eucl-ii5 -->
+<metadata id="m3-figure">{"name": "f12-eucl-ii5", "source": "figs/F12/f12-eucl-ii5.py", "function": "draw", "labels": ["fig:eucl-ii5"], "sha256": "06e3cbcb3f5c72532ba64cf357730ea2a07b08eb4ce69def014eb388a531acf6", "alt": "A segment AB with its midpoint C and a point D between C and B. Below CB stands a square CEFB with the diagonal BE. A vertical line from D meets BE at H and the lower side at G. A horizontal line through H runs from K below A to M on BF and meets CE at L. The rectangle AKHD has a dashed colored outline. The gnomon, the square CEFB without the small square LEGH, is tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -86,7 +86,7 @@
 <use xlink:href="#glyph-0-8" x="113.794" y="63.908"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="179.553" y="63.908"/>
+<use xlink:href="#glyph-0-9" x="179.553" y="77.012"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="234.029" y="70.428"/>
