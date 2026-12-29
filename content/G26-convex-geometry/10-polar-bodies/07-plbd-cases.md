@@ -31,7 +31,7 @@ Let $P$ be the regular pentagon with the vertices $(\cos\theta_k, \sin\theta_k)$
 | --- | --- | --- | --- | --- | --- |
 | $\operatorname{vol}(P_t^\circ)$ | $3.355198$ | $3.571213$ | $3.632713$ | $3.571213$ | $3.355198$ |
 
-At $t = 0.1$, @eq:plbd-vertex gives $3.626483$, the same value as a direct computation. At the ends $P_t$ is a quadrilateral with the product $7.977458$, less than $8.637288$ for the pentagon. @fig:plbd-shadow shows the motion.
+At $t = 0.1$, @eq:plbd-vertex gives $3.626483$, the same value as a direct computation. At the ends $P_t$ is a quadrilateral $E$ with $\operatorname{vol}(E) \operatorname{vol}(E^\circ) = 7.977458$. The Santaló point of $E$ is not $0$, and $\mathcal{P}(E) = 7.785812$. Both numbers are less than $8.637288$ for the pentagon. @fig:plbd-shadow shows the motion.
 :::
 
 ::: figure fig:plbd-shadow {fig=g26-plbd-shadow width=0.85}
