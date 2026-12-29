@@ -159,7 +159,7 @@ Với $r = 0$, nó là một $(-2)$-kiểu, nên co rút được. Với $r = 1$
 :::
 
 ::: solution exr:freu-stable-table
-Bài kiểm thử `TestRanges` in ra các điểm cuối $0, 2, 4, 6, 8, 10, 12$ với $n = 1, \dots, 7$. Lấy các chỗ $(n, k)$ với $1 \le k \le 2n - 2$, $k \le 7$ và $n \le 5$. Có $2$ chỗ với $n = 2$, $4$ chỗ với $n = 3$, $6$ chỗ với $n = 4$, và $7$ chỗ với $n = 5$, trong đó $k = 8$ bị loại ra. Không có chỗ nào với $n = 1$. Vậy có $19$ chỗ, và bài kiểm thử `TestStablePlaces` thấy rằng hai nhóm trùng nhau tại mỗi chỗ đó. Bài kiểm thử `TestChanges` liệt kê các chỗ mà một dải thay đổi, và mỗi chỗ đó đều có $k \ge 2n - 1$. Mọi bài kiểm thử đều đạt trên máy kiểm thử của chúng tôi.
+Bài kiểm thử `TestRanges` in ra các điểm cuối $0, 2, 4, 6, 8, 10, 12$ với $n = 1, \dots, 7$. Lấy các chỗ $(n, k)$ với $1 \le k \le 2n - 2$, $k \le 7$ và $n \le 5$. Có $2$ chỗ với $n = 2$, $4$ chỗ với $n = 3$, $6$ chỗ với $n = 4$, và $7$ chỗ với $n = 5$, vì ở đó $k = 8$ bị loại ra. Không có chỗ nào với $n = 1$. Vậy có $19$ chỗ, và bài kiểm thử `TestStablePlaces` thấy rằng hai nhóm trùng nhau tại mỗi chỗ đó. Bài kiểm thử `TestChanges` liệt kê các chỗ mà một dải thay đổi, và mỗi chỗ đó đều có $k \ge 2n - 1$. Mọi bài kiểm thử đều đạt trên máy kiểm thử của chúng tôi.
 
 ```go file=examples/F11/stable/stable.go region=agree
 // StablePlaces returns the places (n, k) with 1 <= k <= 2n - 2 for which both pi_k(S^n) and pi_{k+1}(S^{n+1}) are
