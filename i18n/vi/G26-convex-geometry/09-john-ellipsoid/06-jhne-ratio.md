@@ -1,7 +1,7 @@
 ---
 title: "Tỉ số thể tích"
 source: content/G26-convex-geometry/09-john-ellipsoid/06-jhne-ratio.md
-source_hash: "ac59df88"
+source_hash: "8cbd447e"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Vậy @thm:jhne-brascamp-lieb trong $\mathbb{R}^{n+1}$ và @thm:fub-tonelli cho
 $$ 1 \ge \int_0^\infty e^{-\sqrt{n+1} \, r} \operatorname{vol}\Big( \frac{r}{\sqrt{n}} K \Big) dr = \frac{\operatorname{vol}(K)}{n^{n/2}} \int_0^\infty r^n e^{-\sqrt{n+1} \, r} \, dr = \frac{\operatorname{vol}(K) \, n!}{n^{n/2} (n+1)^{(n+1)/2}} , $$
 vì $\int_0^\infty r^n e^{-ar} dr = n!/a^{n+1}$ theo phép tích phân từng phần. Đây là @eq:jhne-simplex-volume.
 
-Bây giờ cho $u_0, \dots, u_n$ là các đỉnh của một đơn hình đều nằm trên mặt cầu đơn vị, khi đó $\langle u_i, u_j \rangle = -1/n$ với $i \ne j$. Theo Mục 9.3, $P = \{ x : \langle x, u_j \rangle \le 1 \}$ có $\mathcal{E}_P = B$ và có các đỉnh $w_j = -n u_j$. Ma trận Gram của $w_1 - w_0, \dots, w_n - w_0$ có các phần tử $n^2 (\langle u_i, u_j \rangle + 2/n + 1)$, tức là ma trận này bằng $n(n+1)(I + J)$, với $J$ là ma trận gồm toàn số $1$. Vì $\det(I + J) = n + 1$, ma trận $A$ có các cột này thỏa $(\det A)^2 = (n(n+1))^n (n+1)$ theo @thm:det-product. Ta có $P = w_0 + A(\Delta)$ với đơn hình $\Delta = \{ t : t_j \ge 0, \ \sum_j t_j \le 1 \}$, và đơn hình này có thể tích $1/n!$ theo @thm:fub-tonelli và quy nạp theo $n$. Vậy @thm:det-volume cho $\operatorname{vol}(P) = |\det A| / n!$, và đây là vế phải của @eq:jhne-simplex-volume.
+Bây giờ cho $u_0, \dots, u_n$ là các đỉnh của một đơn hình đều mà mọi đỉnh nằm trên mặt cầu đơn vị, khi đó $\langle u_i, u_j \rangle = -1/n$ với $i \ne j$. Theo Mục 9.3, $P = \{ x : \langle x, u_j \rangle \le 1 \}$ có $\mathcal{E}_P = B$ và có các đỉnh $w_j = -n u_j$. Ma trận Gram của $w_1 - w_0, \dots, w_n - w_0$ có các phần tử $n^2 (\langle u_i, u_j \rangle + 2/n + 1)$, tức là ma trận này bằng $n(n+1)(I + J)$, với $J$ là ma trận gồm toàn số $1$. Vì $\det(I + J) = n + 1$, ma trận $A$ có các cột này thỏa $(\det A)^2 = (n(n+1))^n (n+1)$ theo @thm:det-product. Ta có $P = w_0 + A(\Delta)$ với đơn hình $\Delta = \{ t : t_j \ge 0, \ \sum_j t_j \le 1 \}$, và đơn hình này có thể tích $1/n!$ theo @thm:fub-tonelli và quy nạp theo $n$. Vậy @thm:det-volume cho $\operatorname{vol}(P) = |\det A| / n!$, và đây là vế phải của @eq:jhne-simplex-volume.
 :::
 
 ::: figure fig:jhne-lift {fig=g26-jhne-lift width=0.8}
@@ -81,7 +81,7 @@ func Ratios(n int) (cube, simplex float64) {
 
 ## Diện tích mặt
 
-Gọi $S(K) = n V(K[n-1], B)$ là diện tích mặt của $K$ (@def:mixv-quermassintegral). Thương $S(K)^n / \operatorname{vol}(K)^{n-1}$ không đổi khi co giãn. Bất đẳng thức đẳng chu của Chương 8 nói rằng các hình cầu làm thương này nhỏ nhất. Không có vật thể nào làm nó lớn nhất, vì các hộp dẹt làm nó lớn tùy ý. Theo kết quả tiếp theo, một ảnh afin của vật thể luôn có thể làm nó nhỏ.
+Gọi $S(K) = n V(K[n-1], B)$ là diện tích mặt của $K$ (@def:mixv-quermassintegral). Thương $S(K)^n / \operatorname{vol}(K)^{n-1}$ không đổi khi co giãn. Bất đẳng thức đẳng chu của Chương 8 nói rằng các hình cầu làm thương này nhỏ nhất. Không có vật thể nào làm nó lớn nhất, vì các hình hộp dẹt làm nó lớn tùy ý. Theo kết quả tiếp theo, ta luôn có thể làm thương này nhỏ bằng cách thay vật thể bằng một ảnh afin thích hợp của nó.
 
 ::: corollary cor:jhne-reverse (Bất đẳng thức đẳng chu ngược) {lean="none: Mathlib không có thể tích hỗn hợp"}
 Cho $K$ là một vật thể lồi với $\mathcal{E}_K = B$. Khi đó $S(K) \le n \operatorname{vol}(K)$, và do đó

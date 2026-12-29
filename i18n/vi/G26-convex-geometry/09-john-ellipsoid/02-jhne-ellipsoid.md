@@ -56,13 +56,13 @@ $$ h_{FB}(u)^2 = |Fu|^2 = (1 + s)^2 a^2 + 1 - a^2 \le (1 + sa)^2 = h_{B + [-w, w
 vì hiệu của hai vế là $2s(a - a^2) \ge 0$. Vậy $FB \subseteq B + [-w, w]$ (@prop:cbod-support-rules), và $L^{-1}(FB) = AFB + m$ là một ellipsoid trong $K$ có thể tích $\kappa_n (1 + s) \det A > \kappa_n D$. Điều này không thể xảy ra, nên $b_1 = b_2$.
 :::
 
-Bước 3 là cần thiết: hai ma trận trùng nhau, và hai vị trí vẫn có vẻ đều có thể xảy ra. Trong mặt phẳng, lấy $A = I$ và $b_{1,2} = (\mp 1/2, 0)$. Bao lồi của hai hình tròn là một hình có dạng sân vận động, và nó chứa hình elip $x^2/(3/2)^2 + y^2 \le 1$ của bước này với $s = 1/2$. Diện tích $3\pi/2$ của hình elip lớn hơn diện tích $\pi$ của mỗi hình tròn, như @fig:jhne-two cho thấy.
+Bước 3 là cần thiết: hai ma trận trùng nhau, và hai vị trí vẫn có vẻ đều có thể xảy ra. Trong mặt phẳng, lấy $A = I$ và $b_{1,2} = (\mp 1/2, 0)$. Bao lồi của hai hình tròn là một hình sân vận động, và nó chứa hình elip $x^2/(3/2)^2 + y^2 \le 1$ của bước này với $s = 1/2$. Diện tích $3\pi/2$ của hình elip lớn hơn diện tích $\pi$ của mỗi hình tròn, như @fig:jhne-two cho thấy.
 
 ::: figure fig:jhne-two {fig=g26-jhne-two width=0.85}
 Hai hình tròn đơn vị có tâm $(\pm 1/2, 0)$, bao lồi của chúng, và hình elip có các bán trục $3/2$ và $1$ nằm trong bao lồi. Hình elip có diện tích lớn hơn, bằng $3\pi/2$.
 :::
 
-Định lý có hai hệ quả nhanh. Cho $T$ là một ánh xạ afin khả nghịch. Nó mang các ellipsoid trong $K$ lên các ellipsoid trong $TK$ và nhân mỗi thể tích với $|\det T|$, nên
+Định lý có hai hệ quả trực tiếp. Cho $T$ là một ánh xạ afin khả nghịch. Nó mang các ellipsoid trong $K$ lên các ellipsoid trong $TK$ và nhân mỗi thể tích với $|\det T|$, nên
 $$ \mathcal{E}_{TK} = T \mathcal{E}_K . $$ {#eq:jhne-affine}
 Vậy có một ảnh afin của $K$ với $\mathcal{E}_K = B$: lấy $T(x) = A^{-1}(x - b)$ cho $\mathcal{E}_K = AB + b$. Nếu $K = -K$, thì $-\mathcal{E}_K$ là một ellipsoid trong $K$ có cùng thể tích, nên $-\mathcal{E}_K = \mathcal{E}_K$, và tâm của $\mathcal{E}_K$ là $0$.
 
@@ -80,7 +80,7 @@ Gọi $\mathcal{Q}$ là tập các cặp $(A, b)$, với $A$ nửa xác định 
 Cho $(A_1, b_1)$ và $(A_2, b_2)$ cùng có $\det = D$. Như trong bước 2 ở trên, trung điểm và @lem:jhne-det-concave cho $A_1 = A_2 = A$. Giả sử $b_1 \ne b_2$ và đặt $b = (b_1 + b_2)/2$. Với $x \in K$, các vectơ $p = Ax - b_1$ và $q = Ax - b_2$ khác nhau và $|p|, |q| \le 1$. Khi đó $|p + q|^2 = 2|p|^2 + 2|q|^2 - |p - q|^2 < 4$, nên $|Ax - b| = |p + q|/2 < 1$. Hàm liên tục $x \mapsto |Ax - b|$ có một giá trị lớn nhất $\rho < 1$ trên tập compact $K$, và $\rho > 0$. Khi đó $(A/\rho, b/\rho) \in \mathcal{Q}$ với $\det = D/\rho^n > D$. Điều này không thể xảy ra, nên $b_1 = b_2$.
 :::
 
-Khi $K = -K$, cả hai ellipsoid có tâm $0$, và chúng là đối cực của nhau theo một nghĩa chính xác (@exr:jhne-polar-ellipsoids).
+Khi $K = -K$, cả hai ellipsoid có tâm $0$, và chúng gắn với nhau qua phép lấy tập cực, theo một nghĩa chính xác (@exr:jhne-polar-ellipsoids).
 
 ::: check chk:jhne-ellipsoid
 

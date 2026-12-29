@@ -97,7 +97,7 @@ For the square $[-1, 1]^2$ the quotient is $8^2/4 = 16 = 2^2 \cdot 2^2$, and for
 
 ::: check chk:jhne-ratio
 
-1. Compute the volume ratio of the disc and of the square $[0, 2] \times [0, 1]$.
+1. Compute the volume ratio of the disc and of the rectangle $[0, 2] \times [0, 1]$.
 2. Check @eq:jhne-simplex-volume for $n = 1$.
 3. Why is $\sum_i d_i = n + 1$ in the proof of @thm:jhne-ball-general?
 :::

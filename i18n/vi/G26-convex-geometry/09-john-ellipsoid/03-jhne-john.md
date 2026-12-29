@@ -37,7 +37,7 @@ Kế hoạch của chứng minh:
 
 1. Một phân tích cho $\operatorname{tr} A \le n$ với mỗi ellipsoid $AB + b$ trong $K$, nên $\det A \le 1$.
 2. Nếu không có phân tích nào, sự tách trong không gian các cặp $(G, w)$ cho một ma trận $H$ với $\operatorname{tr} H = 0$ và một vectơ $v$ với $\langle Hu, u \rangle + \langle v, u \rangle < 0$ tại mọi điểm tiếp xúc.
-3. Khi đó các ellipsoid $(I + tH)B + tv$, phóng to thêm một hệ số $1 + O(t)$, nằm trong $K$ và có thể tích lớn hơn $B$ với $t > 0$ nhỏ.
+3. Khi đó các ellipsoid $(I + tH)B + tv$, phóng to theo hệ số $1 + O(t)$, nằm trong $K$ và có thể tích lớn hơn $B$ với $t > 0$ nhỏ.
 4. Định lý Carathéodory chặn số điểm.
 
 ::: proof
@@ -70,7 +70,7 @@ Cho $\{ x : |Ax - b| \le 1 \}$ chứa $K$, với $A$ xác định dương. Khi �
 
 ## Ví dụ
 
-@fig:jhne-contact cho thấy một vật thể với $\mathcal{E}_K = B$: một tam giác đều bao quanh $B$, bị cắt đi một đỉnh ở xa $B$. Ba điểm tiếp xúc là trung điểm của ba cạnh của tam giác, và các trọng số $2/3$ của Mục 9.1 lập thành một phân tích.
+@fig:jhne-contact cho thấy một vật thể với $\mathcal{E}_K = B$: một tam giác đều bao quanh $B$, bị cắt đi một đỉnh bằng một đường thẳng không chạm $B$. Ba điểm tiếp xúc là trung điểm của ba cạnh của tam giác, và các trọng số $2/3$ của Mục 9.1 lập thành một phân tích.
 
 ::: figure fig:jhne-contact {fig=g26-jhne-contact width=0.7}
 Một tam giác đều bao quanh đường tròn đơn vị, bị cắt đi một đỉnh. Đường tròn là hình elip lớn nhất của nó. Ba điểm tiếp xúc $u_1, u_2, u_3$ với các tiếp tuyến $\langle x, u_i \rangle = 1$ mang các trọng số $2/3$.
@@ -82,7 +82,7 @@ Một tam giác đều bao quanh đường tròn đơn vị, bị cắt đi mộ
 $$ M u_j = \sum_i \langle u_i, u_j \rangle u_i = u_j - \frac{1}{n} \sum_{i \ne j} u_i = \Big(1 + \frac{1}{n}\Big) u_j . $$
 Các vectơ $u_1, \dots, u_n$ có ma trận Gram $\frac{n+1}{n} I - \frac{1}{n} J$, với $J$ là ma trận gồm toàn số $1$, và các trị riêng $1/n$ và $(n + 1)/n$ của nó dương. Vậy các $u_j$ sinh ra $\mathbb{R}^n$, và $M = \frac{n+1}{n} I$. Các trọng số $c_i = n/(n + 1)$ cho một phân tích. Tập $P = \{ x : \langle x, u_i \rangle \le 1 \text{ với mọi } i \}$ chứa $B$, và mỗi $u_i$ là một điểm tiếp xúc của $P$. Vậy $\mathcal{E}_P = B$. Thực ra $P$ là đơn hình đều có các đỉnh $-nu_j$. Các điểm này nằm trong $P$, vì $\langle -nu_j, u_i \rangle$ bằng $1$ khi $i \ne j$ và bằng $-n$ khi $i = j$. Ngược lại, với $x \in P$, đặt $t_j = (1 - \langle x, u_j \rangle)/(n + 1) \ge 0$. Khi đó $\sum_j t_j = 1$, và $\sum_j t_j (-nu_j) = \frac{n}{n+1} \sum_j \langle x, u_j \rangle u_j = \frac{n}{n+1} M x = x$.
 
-*Đa diện chữ thập.* Cho $P = \{ x : \sum_i |x_i| \le \sqrt{n} \}$. Khi đó $h_P(u) = \sqrt{n} \max_i |u_i|$, và với một vectơ đơn vị, giá trị này chỉ bằng $1$ khi mọi $|u_i| = 1/\sqrt{n}$. Vậy các điểm tiếp xúc là $2^n$ điểm $\varepsilon/\sqrt{n}$ với $\varepsilon \in \{-1, 1\}^n$. Với các trọng số $n/2^n$,
+*Đa diện chữ thập (cross-polytope).* Cho $P = \{ x : \sum_i |x_i| \le \sqrt{n} \}$. Khi đó $h_P(u) = \sqrt{n} \max_i |u_i|$, và với một vectơ đơn vị, giá trị này chỉ bằng $1$ khi mọi $|u_i| = 1/\sqrt{n}$. Vậy các điểm tiếp xúc là $2^n$ điểm $\varepsilon/\sqrt{n}$ với $\varepsilon \in \{-1, 1\}^n$. Với các trọng số $n/2^n$,
 $$ \sum_\varepsilon \frac{n}{2^n} \frac{\varepsilon \varepsilon^T}{n} = \frac{1}{2^n} \sum_\varepsilon \varepsilon \varepsilon^T = I , $$
 vì trung bình của $\varepsilon_j \varepsilon_k$ trên mọi bộ dấu bằng $1$ khi $j = k$ và bằng $0$ khi $j \ne k$. Tổng của các $\varepsilon$ bằng $0$. Vậy $\mathcal{E}_P = B$.
 
