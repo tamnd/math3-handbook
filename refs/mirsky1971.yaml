@@ -1,0 +1,12 @@
+key: mirsky1971
+type: article
+authors: [L. Mirsky]
+title: "A dual of Dilworth's decomposition theorem"
+journal: The American Mathematical Monthly
+volume: 78
+number: 8
+year: 1971
+pages: 876-877
+doi: 10.1080/00029890.1971.11992886
+open: false
+note: Proves that the largest size of a chain in a finite poset equals the smallest number of antichains that cover it.

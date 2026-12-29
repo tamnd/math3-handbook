@@ -1,0 +1,12 @@
+key: tverberg1966
+type: article
+authors: [Helge Tverberg]
+title: "A Generalization of Radon's Theorem"
+journal: Journal of the London Mathematical Society
+volume: s1-41
+number: 1
+year: 1966
+pages: 123-128
+doi: 10.1112/jlms/s1-41.1.123
+open: false
+note: Tverberg proves that (r - 1)(d + 1) + 1 points of d-dimensional space split into r parts whose convex hulls have a common point.

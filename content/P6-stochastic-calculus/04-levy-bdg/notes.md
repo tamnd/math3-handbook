@@ -8,7 +8,7 @@ Lévy stated the characterization of Brownian motion by its martingale propertie
 
 ## Where it goes
 
-Chapter 5 uses @thm:bdg-bdg with $p > 2$ to bound the moments of the difference of two solutions of a stochastic differential equation, and from there to prove that the solutions depend continuously on the initial point. Chapter 7 uses @thm:bdg-levy to show that a Brownian motion with a drift becomes a Brownian motion under a new measure. Chapter 9 uses the inequalities with the time change to prove that local time has a continuous version in the space variable. The good-λ method of Section 4.5 is also a basic tool of the planned volume N13 Harmonic Analysis, where it compares the maximal function with singular integrals.
+Chapter 5 uses @thm:bdg-bdg with $p > 2$ to bound the moments of the difference of two solutions of a stochastic differential equation, and from there to prove that the solutions depend continuously on the initial point. Chapter 7 uses @thm:bdg-levy to show that a Brownian motion with a drift becomes a Brownian motion under a new measure. Chapter 9 uses the inequalities to bound the moments of the differences of local times, and so proves that local time has a continuous version in the space variable. The good-λ method of Section 4.5 is also a basic tool of N13 Harmonic Analysis, where it compares the maximal function with singular integrals.
 
 ## Other books
 

@@ -7269,6 +7269,11 @@ Words that need a choice:
 | one-sided directional derivative; Fenchel-Young gap | đạo hàm một phía theo hướng; khe Fenchel-Young |
 | Šmulian's test; strong or weak differentiability space (Asplund's words) | tiêu chuẩn Šmulian; không gian khả vi mạnh hoặc yếu |
 | oriented area | diện tích có hướng |
+| exact at a point (infimal convolution, Chapter 4) | chính xác tại z |
+| transport plan; expected payment | kế hoạch vận tải; khoản trả kỳ vọng |
+| convexlike; concavelike (Fan's words) | kiểu lồi; kiểu lõm |
+| resolving multipliers (Kantorovich's words) | nhân tử giải |
+| polyhedral function; wall of a taut string | hàm đa diện; vách |
 | variational analysis; integrand; filtering | giải tích biến phân; hàm dưới dấu tích phân; phép lọc |
 | short step; long step; predictor; corrector | bước ngắn; bước dài; bước dự báo; bước hiệu chỉnh |
 | scaling point | điểm co giãn |
@@ -7499,6 +7504,7 @@ Words that need a choice:
 | convex body | vật thể lồi, as in P8. T2 and T8 say vật lồi; G26 does not use it |
 | polytope; polyhedron; V-polytope; H-polytope | đa diện lồi; tập đa diện; V-đa diện; H-đa diện |
 | face; exposed face; facet; edge; vertex | mặt; mặt lộ; mặt tối đa; cạnh; đỉnh |
+| cross-polytope | đa diện chữ thập, with the English word in brackets at the first place in a chapter. No earlier page of the series has a word for it |
 | valuation (on convex bodies) | hàm định giá trên các vật thể lồi. The word định giá alone is for fields |
 | sum of sets (Minkowski sum); dilate | tổng Minkowski; ảnh vị tự |
 | width; mean width | bề rộng; bề rộng trung bình |
@@ -7516,6 +7522,7 @@ Terms that the plan homes, by chapter.
 
 | Chapter | English | Vietnamese |
 |---|---|---|
+| 1 | simplex | đơn hình |
 | 1 | Radon's theorem; Radon partition; Helly's theorem on convex sets | định lý Radon; phân hoạch Radon; định lý Helly về tập lồi |
 | 1 | centre point; Jung's theorem; Kirchberger's theorem | điểm trung tâm; định lý Jung; định lý Kirchberger |
 | 1 | Minkowski's theorem on extreme points; colourful Carathéodory theorem; Tverberg's theorem | định lý Minkowski về điểm cực biên; định lý Carathéodory tô màu; định lý Tverberg |

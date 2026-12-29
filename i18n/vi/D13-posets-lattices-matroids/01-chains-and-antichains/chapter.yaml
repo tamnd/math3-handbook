@@ -1,0 +1,9 @@
+title: "Xích và phản xích: các định lý Dilworth và Mirsky"
+budget: 28
+concepts: [poset-width, poset-height, chain-partition, mirsky-theorem, dilworth-theorem, lattice-of-maximum-antichains, comparability-graph, greene-kleitman-theorem]
+figures: [d13-dlw-ten, d13-dlw-levels, d13-dlw-galvin, d13-dlw-points, d13-dlw-split, d13-dlw-swap, d13-dlw-maximum]
+sources: [dilworth1950, mirsky1971, galvin1994, fulkerson1956, dilworth1960, freese1974, greenekleitman1976b, saks1979, lovasz1972b, sperner1928, stanley2012, diestel2025, mathlib2026]
+source: content/D13-posets-lattices-matroids/01-chains-and-antichains/chapter.yaml
+source_hash: "8b1c1c16"
+translator: agent
+reviewed_by: ""

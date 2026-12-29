@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P6-stochastic-calculus/00-front/01-p6-how-to-use.md
-source_hash: "1644fc30"
+source_hash: "94487000"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,8 +51,8 @@ Bạn không cần N4 Phương trình vi phân thường, N9 Phương trình đ�
 - Từ P4: các Chương 1, 5 và 9 đến 13, như lộ trình đọc hướng tới P6 của nó ghi. Được dùng nhiều nhất là các quá trình Gauss, cách dựng chuyển động Brown và các quỹ đạo của nó, martingale trong thời gian liên tục với phép dừng tùy chọn và các bất đẳng thức Doob, tính Markov mạnh và nguyên lý phản xạ. Công thức Dynkin trong Mục 12.7 của P4 là ví dụ đầu tiên về một toán tử sinh.
 - Từ P3: các Chương 2, 5, 6 và 9 đến 13. Được dùng nhiều nhất là phép đổi độ đo bằng một mật độ, kỳ vọng có điều kiện, martingale trong thời gian rời rạc và sự hội tụ của chúng, hàm đặc trưng, sự hội tụ yếu và chuyển động Brown.
 - Từ N7: các Chương 1, 2, 5, 6 và 7, chủ yếu là Chương 2 về không gian Hilbert, với định lý hình chiếu và định lý Riesz-Fréchet. Các chương khác cho phép làm đầy một không gian định chuẩn, nguyên lý bị chặn đều, đối ngẫu của $L^p$ và định lý Banach-Alaoglu.
-- Từ N6: tích phân, các định lý hội tụ, các không gian $L^p$, định lý Fubini và định lý Radon-Nikodym.
-- Từ N3: Chương 12 về các hàm có biến phân bị chặn và tích phân Riemann-Stieltjes.
+- Từ N6: định lý π-λ, tích phân, các định lý hội tụ, các không gian $L^p$, định lý Fubini và định lý Radon-Nikodym.
+- Từ N3: Chương 12 về các hàm có biến phân bị chặn và tích phân Riemann-Stieltjes, và Chương 14 về định lý Weierstrass cùng các nhân của nó.
 
 Bao đóng các kiến thức cần có của cuốn sách này còn chứa P1, N1, N2, A1, A2, D1, G1, F1 và F3, cùng các cuốn sách phổ thông. Hãy làm bài kiểm tra @sec:p6-are-you-ready trước. Bài mất khoảng 60 phút. Mỗi đáp án ghi tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -64,14 +64,14 @@ Mỗi chương có cùng các phần.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng.
 4. Các mục. Chúng có các định nghĩa, các định lý với chứng minh đầy đủ, và các ví dụ giải sẵn với số cụ thể. Một chứng minh dài bắt đầu bằng kế hoạch của nó, viết bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
-5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình bằng ngôn ngữ Go. Ví dụ là lược đồ Euler-Maruyama, phép lấy mẫu với các trọng số Girsanov, giá và các hệ số Hy Lạp của một quyền chọn, và công thức Feynman-Kac bằng mô phỏng. Các chương trình nằm trong thư mục `examples/P6` của mã nguồn cuốn sách, với các phép thử kiểm tra các con số của chúng.
+5. Thuật toán. Mỗi chương có các chương trình bằng ngôn ngữ Go, và mọi chương trừ các Chương 2 và 10 viết các thuật toán của mình ra từng bước. Ví dụ là lược đồ Euler-Maruyama, phép lấy mẫu với các trọng số Girsanov, giá và các hệ số Hy Lạp của một quyền chọn, và công thức Feynman-Kac bằng mô phỏng. Các chương trình nằm trong thư mục `examples/P6` của mã nguồn cuốn sách, với các phép thử kiểm tra các con số của chúng.
 6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó, tại commit fc4f59e ngày 2026-11-16, có chuyển động Brown trên đường thẳng, các quá trình Gauss, các thời điểm dừng, martingale trong thời gian rời rạc và sự hội tụ của chúng, và các dãy địa phương hóa (localizing sequence). Trong commit đó chúng tôi không tìm thấy tích phân ngẫu nhiên, biến phân bậc hai của một quá trình hay công thức Itô, nên phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh trong Mathlib. Bên ngoài Mathlib, có các dự án Lean kiểm tra chuyển động Brown [@degenneledvinkamarionpfaffelhuber2025] và một số phần của giải tích Itô, trong đó có tích phân Itô theo chuyển động Brown và công thức Itô cho các hàm có đạo hàm bị chặn [@coelho2026]; vào ngày 2026-12-24 cả hai đều là bản thảo chưa được bình duyệt. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.
 10. Bài tập trên một thang bốn bậc. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần chọn một phương pháp hay dùng hai mục cùng nhau. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một số định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần cả một cuốn sách riêng. Ba định lý trong số đó là định lý Stroock-Varadhan về bài toán martingale, nguyên lý quy hoạch động và nguyên lý so sánh cho nghiệm nhớt. Hai định lý nữa là định lý Hille-Yosida và định lý Delbaen-Schachermayer. Văn bản đánh dấu từng định lý đó bằng cụm từ “được phát biểu” và ghi tên nguồn của nó. Không kết quả nào có chứng minh đầy đủ lại dựa trên một định lý như vậy. Có vài kết quả dựa trên một định lý như thế, chẳng hạn cách suy ra phương trình Hamilton-Jacobi-Bellman trong Mục 10.3. Mỗi kết quả này nêu tên định lý được phát biểu ngay ở những từ đầu tiên.
+Một số định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần cả một cuốn sách riêng. Ba định lý trong số đó là định lý Stroock-Varadhan về bài toán martingale, nguyên lý quy hoạch động và nguyên lý so sánh cho nghiệm nhớt. Hai định lý nữa là định lý Hille-Yosida và định lý Delbaen-Schachermayer. Với từng định lý đó, văn bản nói rằng nó được phát biểu không kèm chứng minh, và ghi tên nguồn của nó. Không kết quả nào có chứng minh đầy đủ lại dựa trên một định lý như vậy. Có vài kết quả dựa trên một định lý như thế, chẳng hạn cách suy ra phương trình Hamilton-Jacobi-Bellman trong Mục 10.3. Mỗi kết quả này nêu tên định lý được phát biểu ngay ở những từ đầu tiên.
 
 Các Chương 5, 7, 10, 11 và 12 kết thúc bằng một mục có tên bắt đầu bằng “Liên kết”. Mục đó cho thấy chỗ chương gặp C1 Giải tích số, P2 Thống kê, N9 Phương trình đạo hàm riêng, C4 Tối ưu hóa và N12 Lý thuyết phổ. Không mục nào về sau của cuốn sách này dùng một mục Liên kết.
 
@@ -97,7 +97,7 @@ Một bộ lọc $(\mathcal{F}_t)$ được cố định trong mỗi chương, v
 
 Chữ $B$ chỉ một chuyển động Brown, và $W$ chỉ chuyển động Brown thứ hai khi cần đến hai. Một martingale địa phương liên tục được ký hiệu là $M$ hoặc $N$, một quá trình thích nghi liên tục có biến phân hữu hạn là $A$, và một semimartingale liên tục là $X = X_0 + M + A$. Biến phân bậc hai là $\langle M \rangle_t$ và biến phân bậc hai chéo là $\langle M, N \rangle_t$. P3 viết $[B]_t$ cho giới hạn của các tổng bình phương, và với một martingale địa phương liên tục thì hai đại lượng trùng nhau. Tích phân Itô là $(H \cdot X)_t = \int_0^t H_s \, dX_s$, và $X \circ dY$ là tích phân Stratonovich. Không gian các martingale liên tục bị chặn trong $L^2$ là $\mathbb{H}^2$, và hàm mũ ngẫu nhiên của $X$ là $\mathcal{E}(X)$.
 
-Một phương trình $dX_t = b(X_t)\, dt + \sigma(X_t)\, dB_t$ có độ trôi $b$, hệ số khuếch tán $\sigma$ và ma trận khuếch tán $a = \sigma\sigma^\top$. Trong các Chương 5, 6 và 12, chữ $\sigma$ là hệ số này, và các thời điểm dừng là $\tau$ và $\rho$. Toán tử sinh là $\mathcal{L}$, nửa nhóm chuyển tiếp là $P_t$, còn $\mathbb{P}_x$ và $\mathbb{E}_x$ là phân phối và trung bình khi xuất phát tại $x$. Một độ đo xác suất thứ hai là $\mathbb{Q}$. Thời gian địa phương tại $a$ là $L^a_t$, và $\operatorname{sgn}(x)$ bằng $-1$ với $x \le 0$ và bằng $1$ với $x > 0$. Một hàm thuộc $C^{1,2}$ có một đạo hàm liên tục theo $t$ và hai đạo hàm liên tục theo $x$. Hàm phân phối chuẩn tắc là $\Phi$ và mật độ của nó là $\varphi$, như trong P3.
+Một phương trình $dX_t = b(X_t)\, dt + \sigma(X_t)\, dB_t$ có độ trôi $b$, hệ số khuếch tán $\sigma$ và ma trận khuếch tán $a = \sigma\sigma^\top$. Trong các Chương 5, 6, 10 và 12, chữ $\sigma$ là hệ số này, và các thời điểm dừng là $\tau$ và $\rho$. Toán tử sinh là $\mathcal{L}$, nửa nhóm chuyển tiếp là $P_t$, còn $\mathbb{P}_x$ và $\mathbb{E}_x$ là phân phối và trung bình khi xuất phát tại $x$. Một độ đo xác suất thứ hai là $\mathbb{Q}$. Thời gian địa phương tại $a$ là $L^a_t$, và $\operatorname{sgn}(x)$ bằng $-1$ với $x \le 0$ và bằng $1$ với $x > 0$. Một hàm thuộc $C^{1,2}$ có một đạo hàm liên tục theo $t$ và hai đạo hàm liên tục theo $x$. Hàm phân phối chuẩn tắc là $\Phi$ và mật độ của nó là $\varphi$, như trong P3.
 
 Trong Chương 11, $S_t$ là giá của một cổ phiếu, $r$ là lãi suất, $\mu$ là tỉ suất sinh lợi và $\sigma$ là độ biến động. Ở đó $\Delta$, $\Gamma$, $\nu$ và $\Theta$ là các hệ số Hy Lạp, và $\Delta$ không bao giờ là toán tử Laplace. Một tham chiếu như “P4, Mục 12.6” chỉ đến một mục của P4.
 
