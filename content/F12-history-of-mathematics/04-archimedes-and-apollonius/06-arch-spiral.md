@@ -19,11 +19,11 @@ A third of the segment $OQ$ is found with ruler and compass, by parallel lines. 
 @fig:arch-spiral shows the example below.
 
 ::: figure fig:arch-spiral {fig=f12-arch-spiral width=0.6}
-The first half turn of a spiral. The ray $OQ$ is at $90°$ from the starting line. The circle of radius $OQ/3$ meets the spiral at $R$, and $OR$ is at $30°$.
+The first half turn of a spiral. The ray $OQ$ is at $90^\circ$ from the starting line. The circle of radius $OQ/3$ meets the spiral at $R$, and $OR$ is at $30^\circ$.
 :::
 
 ::: example ex:arch-spiral-90 (Trisecting a right angle)
-Take $a = 1/\pi$, so that half a turn reaches $r = 1$. The arm at $90°$ meets the spiral at $Q$ with $OQ = \frac1\pi \cdot \frac\pi2 = \frac12$. The circle of radius $\frac16$ meets the spiral where $\theta/\pi = \frac16$, that is, at $\theta = \pi/6$, which is $30°$.
+Take $a = 1/\pi$, so that half a turn reaches $r = 1$. The arm at $90^\circ$ meets the spiral at $Q$ with $OQ = \frac1\pi \cdot \frac\pi2 = \frac12$. The circle of radius $\frac16$ meets the spiral where $\theta/\pi = \frac16$, that is, at $\theta = \pi/6$, which is $30^\circ$.
 :::
 
 ## The neusis of the Book of Lemmas
@@ -44,21 +44,21 @@ Let $O$ be the centre of a circle of radius $r$, and let $A$ and $B$ be points o
 Put $x = \angle BCO$. The triangle $BCO$ has $BC = BO = r$, so $\angle BOC = x$. The angle $OBA$ is an exterior angle of this triangle, so $\angle OBA = 2x$. The triangle $OAB$ has $OA = OB$, so $\angle OAB = 2x$. Now $\angle AOE$ is the exterior angle at $O$ of the triangle $AOC$, because $C$, $O$ and $E$ lie on one line. So $\angle AOE = \angle OAC + \angle OCA = 2x + x = 3x$.
 :::
 
-To trisect a given angle $AOE$, draw the circle about $O$ through $A$ and the diameter through $E$. Then lay a line through $A$ so that the part $BC$ between the circle and the line $DE$ is equal to the radius. This is a neusis. The angle at $C$ is then a third of $AOE$. In @prop:arch-neusis-trisect the point $C$ has $OC = 2r\cos x$, so $C$ lies outside the circle for every angle $AOE$ less than $180°$.
+To trisect a given angle $AOE$, draw the circle about $O$ through $A$ and the diameter through $E$. Then lay a line through $A$ so that the part $BC$ between the circle and the line $DE$ is equal to the radius. This is a neusis. The angle at $C$ is then a third of $AOE$. In @prop:arch-neusis-trisect the point $C$ has $OC = 2r\cos x$, so $C$ lies outside the circle for every angle $AOE$ less than $180^\circ$.
 
 ## Neither is a construction with ruler and compass
 
-A5 proves that no construction with ruler and compass trisects the angle of $60°$ (@thm:rcc-trisection). A ruler and compass construct only [[constructible-number|constructible numbers]], and $\cos 20°$ is not one. So both tools above go beyond ruler and compass. The marked ruler is a new tool. The spiral is a new curve, and ruler and compass give only some of its points, not the whole curve. @sec:arch-tools shows how Pappus sorted problems by the curves that they need.
+A5 proves that no construction with ruler and compass trisects the angle of $60^\circ$ (@thm:rcc-trisection). A ruler and compass construct only [[constructible-number|constructible numbers]], and $\cos 20^\circ$ is not one. So both tools above go beyond ruler and compass. The marked ruler is a new tool. The spiral is a new curve, and ruler and compass give only some of its points, not the whole curve. @sec:arch-tools shows how Pappus sorted problems by the curves that they need.
 
 ## What the restatement loses
 
 The equation $r = a\theta$ treats the angle as a number, the length of an arc of the unit circle. Archimedes has no such number. His spiral joins two motions, and the radius is to the radius as the turn is to the turn. The restatement makes the trisection a matter of solving $\theta = \rho/a$, which hides the motion.
 
-The proof that a tool fails is also modern. A5 needs fields and degrees of extensions to show that ruler and compass cannot trisect $60°$. None of the Greek texts of this chapter proves that a plane solution is impossible. They give solutions with other tools.
+The proof that a tool fails is also modern. A5 needs fields and degrees of extensions to show that ruler and compass cannot trisect $60^\circ$. None of the Greek texts of this chapter proves that a plane solution is impossible. They give solutions with other tools.
 
 ::: check chk:arch-spiral
 
 1. With $a = 1/\pi$, where does the circle of radius $\frac13$ meet the first turn of the spiral, and which angle does that give?
-2. In @prop:arch-neusis-trisect, take $\angle AOE = 90°$. Find $\angle BCO$ and $OC$ in terms of $r$.
+2. In @prop:arch-neusis-trisect, take $\angle AOE = 90^\circ$. Find $\angle BCO$ and $OC$ in terms of $r$.
 3. Why does a third of the segment $OQ$ need no new tool?
 :::

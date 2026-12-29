@@ -14321,6 +14321,8 @@ symbols:
         meaning: 'the length of the interval on which the slope of f grows to \pi + \varepsilon'
       - scope: N24/09-wiener-hopf
         meaning: 'the function whose transform is \log \sigma'
+      - scope: F12/04-archimedes-and-apollonius
+        meaning: 'the latus rectum of a conic, the parameter of its symptom'
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
