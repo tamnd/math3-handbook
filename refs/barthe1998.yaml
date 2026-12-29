@@ -1,0 +1,13 @@
+key: barthe1998
+type: article
+authors: [Franck Barthe]
+title: On a reverse form of the Brascamp-Lieb inequality
+journal: Inventiones Mathematicae
+volume: 134
+number: 2
+year: 1998
+pages: 335-361
+doi: 10.1007/s002220050267
+arxiv: "math/9705210"
+open: true
+note: Proves a reverse form of the Brascamp-Lieb inequality and gives a new proof of the inequality itself by measure preserving maps. Theorem 5 is the geometric form with unit vectors, and Proposition 10 gives the cases of equality for the volume ratio.
