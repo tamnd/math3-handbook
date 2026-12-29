@@ -1,0 +1,7 @@
+# The labels of figs/F11/f11-ntyp-table.py in Vietnamese.
+'$\mathrm{ua}(\mathrm{exch})$': '$\mathrm{ua}(\mathrm{exch})$'
+'$\mathrm{base}$': '$\mathrm{base}$'
+'$\mathrm{loop}$': '$\mathrm{loop}$'
+'$\mathrm{loop}^{-1}$': '$\mathrm{loop}^{-1}$'
+alt:
+  f11-ntyp-table: "Năm hàng, với các kiểu 1, 2, N, U không và S một ở bên trái. Ở giữa là các điểm của mỗi kiểu mà không có đường nào nối chúng với nhau: điểm sao; 0 và 1 của 2; 0, 1, 2 và 3 của N; các kiểu 0, 1 và 2 trong U không; và base. Bên phải là một điểm của mỗi kiểu với các vòng khác refl tại điểm đó. Ba hàng đầu không có vòng nào. Hàng của U không có vòng ua của exch tại điểm 2. Hàng của đường tròn có vòng loop ở bên phải và nghịch đảo của nó ở bên trái."

@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-mfl-partitions.py in Vietnamese.
+alt:
+  d13-mfl-partitions: "15 phân hoạch của tập 1, 2, 3, 4 xếp thành bốn hàng theo hạng, nối với nhau bằng các đoạn thẳng khi một phân hoạch mịn hơn phân hoạch kia sau một bước. Hàng dưới cùng chứa phân hoạch thành các điểm đơn, hàng thứ hai chứa sáu phân hoạch có một cặp, hàng thứ ba chứa bốn phân hoạch có một khối ba phần tử và ba phân hoạch có hai cặp, và hàng trên cùng chứa phân hoạch có một khối. Cặp 12 là một chấm rỗng. Năm chấm lớn: phần tử trên cùng và các phân hoạch 134, 234, 13|24 và 14|23."

@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-mfl-signs.py in Vietnamese.
+alt:
+  d13-mfl-signs: "Bên trái: dàn các phân hoạch của bốn điểm xếp thành bốn hàng, mang các giá trị của hàm Möbius tính từ phần tử dưới cùng: 1 tại phần tử dưới cùng, trừ 1 tại sáu phân hoạch của hàng thứ hai, 2 tại bốn phân hoạch có một khối ba phần tử và 1 tại ba phân hoạch có hai cặp ở hàng thứ ba, và trừ 6 tại phần tử trên cùng. Bên phải: các ước của 12 xếp thành một lưới, với các giá trị 1 tại 1, trừ 1 tại 2 và tại 3, 0 tại 4, 1 tại 6 và 0 tại 12."

@@ -1,0 +1,12 @@
+key: smith1875b
+type: article
+authors: [Henry J. Stephen Smith]
+title: "On the value of a certain arithmetical determinant"
+journal: Proceedings of the London Mathematical Society
+volume: s1-7
+number: 1
+year: 1875
+pages: 208-213
+doi: 10.1112/plms/s1-7.1.208
+open: false
+note: Evaluates the determinant of the matrix of the greatest common divisors gcd(i, j) for 1 ≤ i, j ≤ n as the product of the values of Euler's function.

@@ -1,0 +1,14 @@
+# The labels of figs/C17/c17-hpbl-lax.py in Vietnamese.
+"hyperbolicity cones": "nón hyperbolic"
+"spectrahedral cones": "nón phổ diện"
+"polyhedral cones": "nón đa diện"
+"2014: derivative cones of polyhedral": "2014: nón đạo hàm của nón đa diện"
+"cones are spectrahedral.": "là nón phổ diện."
+"2007: in three variables the two outer": "2007: trong ba biến, hai lớp ngoài"
+"classes agree (asked by Lax in 1958).": "bằng nhau (Lax hỏi năm 1958)."
+"2011: powers of hyperbolic polynomials": "2011: lũy thừa của đa thức hyperbolic"
+"need not be determinants.": "không nhất thiết là định thức."
+"Open: do the two outer classes agree": "Còn mở: hai lớp ngoài có luôn bằng nhau"
+"in general? (generalized Lax conjecture)": "không? (giả thuyết Lax tổng quát)"
+alt:
+  c17-hpbl-lax: "Ba hộp bo góc lồng nhau: nón đa diện nằm trong nón phổ diện, nón phổ diện nằm trong nón hyperbolic. Bên cạnh là bốn ghi chú ngắn: 2014, các nón đạo hàm của nón đa diện là nón phổ diện; 2007, trong ba biến hai lớp ngoài bằng nhau, như Lax hỏi năm 1958; 2011, lũy thừa của đa thức hyperbolic không nhất thiết là định thức; còn mở, giả thuyết Lax tổng quát, hai lớp ngoài có luôn bằng nhau hay không."

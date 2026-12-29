@@ -10,7 +10,8 @@ chapters:
   - 02-paths-and-groupoid-laws
   - 03-equivalences-and-contractible-types
   - 04-univalence-and-function-extensionality
+  - 05-n-types-hierarchy
 source: content/F11-homotopy-type-theory/volume.yaml
-source_hash: "e4bd0254"
+source_hash: "ac8b7f83"
 translator: agent
 reviewed_by: ""

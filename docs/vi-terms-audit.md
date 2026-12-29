@@ -7351,6 +7351,8 @@ Terms that the plan homes, by chapter.
 | 9 | doubly exponential; semidefinite feasibility problem | mũ kép; bài toán quyết định tính chấp nhận được của hệ nửa xác định |
 | 10 | hyperbolic polynomial; hyperbolicity cone; derivative cone | đa thức hyperbolic; nón hyperbolic; nón đạo hàm |
 | 10 | determinantal representation; generalized Lax conjecture; hyperbolic program | biểu diễn định thức; giả thuyết Lax tổng quát; quy hoạch hyperbolic |
+| 10 | real zero polynomial; basis generating polynomial; interlacing | đa thức chỉ có không điểm thực; đa thức sinh theo cơ sở; xen kẽ |
+| 10 | polarization; majorization; symmetric pencil; spectrahedral cone | dạng phân cực; quan hệ trội (bị trội); chùm ma trận đối xứng; nón phổ diện |
 | 11 | local norm; Dikin ellipsoid; self-concordant barrier; barrier parameter | chuẩn địa phương; ellipsoid Dikin; hàm chắn tự tương hợp; tham số của hàm chắn |
 | 11 | analytic centre; logarithmically homogeneous barrier; conjugate barrier | tâm giải tích; hàm chắn thuần nhất lôgarit; hàm chắn liên hợp |
 | 11 | universal barrier; entropic barrier | hàm chắn phổ dụng; hàm chắn entropy |
@@ -7917,7 +7919,7 @@ Words that need a choice:
 | scribe | người chép |
 | attributed to | được gán cho |
 | legend; tradition | truyền thuyết; truyền thống. Huyền thoại is not used, since it says that the story is false |
-| BCE; CE | trước Công nguyên; Công nguyên, as in the pages of S12 and S24 |
+| BCE; CE | trước Công nguyên; sau Công nguyên, as in the pages of S12, S16 and G2; TCN and CN in figures |
 | sexagesimal | cơ số 60. Lục thập phân is said once as the older word; the pages of S12 and S24 use both |
 | commensurable; incommensurable | thông ước; vô ước, as in the pages of S12 and F1 |
 | method of exhaustion | phương pháp vét cạn. Chứng minh vét cạn of F1 is a proof by cases, and the text says once that the two are different |

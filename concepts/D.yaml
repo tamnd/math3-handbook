@@ -2009,6 +2009,42 @@
     vi: [các đa thức zeta]
   home: D13/05-birkhoff-representation/06-brk-zeta-polynomial
   prerequisites: [poset-chain, binomial-coefficient]
+- id: mobius-algebra
+  term:
+    en: Möbius algebra
+    vi: đại số Möbius
+  forms:
+    en: [Möbius algebras]
+    vi: [các đại số Möbius]
+  home: D13/06-mobius-functions-of-lattices/02-mfl-mobius-algebra
+  prerequisites: [lattice-order, mobius-function-poset]
+- id: weisner-theorem
+  term:
+    en: Weisner's theorem
+    vi: định lý Weisner
+  home: D13/06-mobius-functions-of-lattices/03-mfl-weisner
+  prerequisites: [lattice-order, mobius-function-poset]
+- id: crosscut
+  term:
+    en: crosscut
+    vi: nhát cắt ngang
+  forms:
+    en: [crosscuts]
+    vi: [các nhát cắt ngang]
+  home: D13/06-mobius-functions-of-lattices/05-mfl-crosscuts
+  prerequisites: [lattice-order, antichain]
+- id: crosscut-theorem
+  term:
+    en: crosscut theorem
+    vi: định lý nhát cắt ngang
+  home: D13/06-mobius-functions-of-lattices/05-mfl-crosscuts
+  prerequisites: [crosscut, mobius-function-poset]
+- id: crapo-complementation-theorem
+  term:
+    en: Crapo's complementation theorem
+    vi: định lý phần bù của Crapo
+  home: D13/06-mobius-functions-of-lattices/06-mfl-crapo
+  prerequisites: [lattice-complement, mobius-function-poset]
 - id: incidence-algebra
   term:
     en: incidence algebra

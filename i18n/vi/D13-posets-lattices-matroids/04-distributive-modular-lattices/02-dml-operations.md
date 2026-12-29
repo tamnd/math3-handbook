@@ -1,7 +1,7 @@
 ---
 title: "Thứ tự và phép toán"
 source: content/D13-posets-lattices-matroids/04-distributive-modular-lattices/02-dml-operations.md
-source_hash: "834131ae"
+source_hash: "b7dbb14a"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Phần tử $x \vee y$ là một cận trên của $x$, vì $x \vee (x \vee y) =
 
 Hai cách dựng này ngược nhau. Từ một dàn ta được các phép toán có các luật trên, và theo phần “hơn nữa”, thứ tự của các phép toán này là thứ tự cũ. Từ các phép toán có các luật trên ta được một thứ tự, và hội và giao của thứ tự đó là các phép toán cũ. Vậy bạn có thể xem một dàn như một thứ tự hoặc như một đại số, và dùng cách nào dễ hơn.
 
-Các luật đi theo từng cặp: mỗi luật cho $\vee$ có một luật song sinh cho $\wedge$. Điều này cho *nguyên lý đối ngẫu*. *Đối ngẫu* của một dàn $L$ là cùng tập đó với thứ tự đảo ngược: $x \le^{\mathrm{d}} y$ khi $y \le x$. Nó lại là một dàn, với hội của $L$ là giao của nó và giao của $L$ là hội của nó. Vậy khi một phát biểu đúng trong mọi dàn, thì phát biểu nhận được bằng cách đổi chỗ $\le$ với $\ge$ và đổi chỗ $\vee$ với $\wedge$ cũng đúng trong mọi dàn.
+Các luật đi theo từng cặp: mỗi luật cho $\vee$ có một luật song sinh cho $\wedge$. Điều này cho *nguyên lý đối ngẫu*. *Đối ngẫu* $L^*$ của một dàn $L$ là cùng tập đó với thứ tự đảo ngược: $x \le y$ trong $L^*$ khi $y \le x$ trong $L$. Nó lại là một dàn, với hội của $L$ là giao của nó và giao của $L$ là hội của nó. Vậy khi một phát biểu đúng trong mọi dàn, thì phát biểu nhận được bằng cách đổi chỗ $\le$ với $\ge$ và đổi chỗ $\vee$ với $\wedge$ cũng đúng trong mọi dàn.
 
 ## Một nửa số phép toán là đủ
 

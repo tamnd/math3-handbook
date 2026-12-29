@@ -419,6 +419,8 @@ symbols:
     concept: elementary-matrix
     volume: A1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the elementary symmetric function of degree j on R^m, as E_j(u)'
       - scope: P5/09-channel-coding
         meaning: 'Gallager''s function E_0(\rho, p), and the random coding exponent E_r(R)'
         concept: random-coding-exponent
@@ -1452,6 +1454,9 @@ symbols:
         concept: wiener-hopf-factorization
       - scope: C17
         meaning: 'the support function of a set C, as \sigma_C'
+      - scope: F12/01-sources-and-methods
+        meaning: 'the standard deviation of the i-th date, as \sigma_i'
+        concept: inverse-variance-weighted-mean
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -2711,6 +2716,8 @@ symbols:
     concept: partial-order
     volume: F1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'majorization, u \prec v: the sums of the k largest entries of u are at most those of v, and the full sums are equal'
       - meaning: is smaller than, as in A \prec B when A \preceq B and A is not equinumerous to B
         scope: F1/10-cardinality
       - meaning: K \prec f when f is in C_c(X), 0 <= f <= 1 and f = 1 on K; f \prec U when f is in C_c(X), 0 <= f <= 1 and supp f lies in U
@@ -2917,6 +2924,8 @@ symbols:
     concept: higher-derivative
     volume: N1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the k-th derivative D_e^k p of a polynomial in the direction e, as p^{(k)}'
       - scope: A7/04-primary-decomposition
         meaning: the n-th symbolic power of a prime p, as \mathfrak{p}^{(n)}
       - scope: F13/05-provably-total
@@ -6320,6 +6329,8 @@ symbols:
     concept: divisor-sum-function
     volume: T1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the sum of the k largest eigenvalues of x for a hyperbolic polynomial, as \sigma_k(x)'
       - scope: C6/09-sparse-representations
         meaning: the error of the best approximation of x by a vector with at most k nonzero entries
   - latex: '\mu(.)'
@@ -6390,6 +6401,8 @@ symbols:
     concept: liouville-function
     volume: T1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the vector (lambda_1(x), ..., lambda_m(x)) of the eigenvalues of x for a hyperbolic polynomial, as \lambda(x)'
       - scope: D14/11-pcp-theorem
         meaning: 'the largest absolute value of an eigenvalue of a regular graph G other than the first one, as \lambda(G)'
       - scope: D14/05-randomized-classes
@@ -6703,6 +6716,8 @@ symbols:
     concept: eulerian-number
     volume: D2
     local:
+      - scope: D13/06-mobius-functions-of-lattices
+        meaning: the Möbius algebra of a finite lattice L, with the product x . y = x meet y
       - scope: P7
         meaning: 'the log-normalizer of an exponential family in natural form, as A(\eta)'
       - scope: F5/03-primitive-recursion
@@ -7103,6 +7118,8 @@ symbols:
     concept: graph-spectrum
     volume: D3
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the j-th largest eigenvalue of x for a hyperbolic polynomial, as \lambda_j(x)'
       - scope: P5/08-fano-converse
         meaning: 'the chance that a code decodes the message m wrongly, as \lambda_m'
         concept: channel-code
@@ -7919,6 +7936,9 @@ symbols:
         meaning: 'a nonabelian simple group, one of the k isomorphic factors of the socle'
       - scope: A15/08-projective-special-linear
         meaning: 'the group of the invertible diagonal matrices in \mathrm{GL}_n(q)'
+      - scope: F12/01-sources-and-methods
+        meaning: 'the statistic of agreement of k dates, the sum of w_i (t_i - \bar{t})^2'
+        concept: inverse-variance-weighted-mean
       - scope: D15/02-balls-into-bins
         meaning: 'the number of balls until no bin is empty'
   - latex: 'c'
@@ -8374,6 +8394,8 @@ symbols:
     concept: lebesgue-constant
     volume: C1
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the hyperbolicity cone of p in the direction e, as \Lambda_+(p, e), and its interior \Lambda_{++}(p, e)'
       - scope: T5/10-positive-characteristic
         meaning: 'the set of the zeros of the polynomial C_P(x) of Carlitz, as \Lambda_P'
       - meaning: the likelihood ratio statistic Lambda_n of a sample of size n
@@ -10352,6 +10374,9 @@ symbols:
     meaning: the section y ↦ f(x, y) at x of a function f on a product X × Y
     concept: section-of-set
     volume: N6
+    local:
+      - scope: D13/06-mobius-functions-of-lattices
+        meaning: the idempotent of the dual Möbius algebra of a finite lattice, the sum of mu(x, y) y over all y >= x
   - latex: 'f^y'
     meaning: the section x ↦ f(x, y) at y of a function f on a product X × Y
     concept: section-of-set
@@ -10625,6 +10650,8 @@ symbols:
     concept: adjunction-unit
     volume: F6
     local:
+      - scope: D13/06-mobius-functions-of-lattices
+        meaning: the function zeta - delta of an incidence algebra
       - scope: P5/02-divergence-information
         meaning: 'the number (1 - 2p)^2 for a coin of noise p, the factor of the contraction'
       - scope: F5/12-kolmogorov-complexity
@@ -12251,6 +12278,9 @@ symbols:
       - scope: G14/11-characteristic-p
         meaning: "the relative Frobenius morphism X -> X' of a scheme over a field of characteristic p"
         concept: relative-frobenius
+      - scope: F12/01-sources-and-methods
+        meaning: 'the ratio of the radiocarbon activity of a sample to the modern standard'
+        concept: conventional-radiocarbon-age
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -12392,6 +12422,8 @@ symbols:
     concept: frobenius-endomorphism
     volume: T4
     local:
+      - scope: C17/10-hyperbolic-polynomials
+        meaning: 'the barrier -log p on the interior of the hyperbolicity cone of p'
       - scope: C4/09-interior-point
         meaning: the logarithmic barrier -sum_i log(-g_i)
       - meaning: the density of N(0, 1)
@@ -13325,6 +13357,9 @@ symbols:
         meaning: 'the group that the setwise stabilizer of a frame induces on the frame'
       - scope: G14/11-characteristic-p
         meaning: "the projection of the twist X' to X, along the map c -> c^p of the field"
+      - scope: F12/01-sources-and-methods
+        meaning: 'the sum of the weights w_i of k dates'
+        concept: inverse-variance-weighted-mean
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -13650,6 +13685,9 @@ symbols:
         meaning: 'a linear form on an algebra whose kernel contains no left ideal except 0, a Frobenius form'
       - scope: C9/09-zero-knowledge
         meaning: a renaming of the three colors
+      - scope: F12/01-sources-and-methods
+        meaning: 'the mean life 5568/ln 2 of radiocarbon in the convention of the laboratories, about 8033 years'
+        concept: conventional-radiocarbon-age
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -13910,6 +13948,10 @@ symbols:
     meaning: the weight min(1, c/|r_i|) of observation i in a step of iteratively reweighted least squares
     concept: iteratively-reweighted-least-squares
     volume: C5
+    local:
+      - scope: F12/01-sources-and-methods
+        meaning: 'the weight 1/\sigma_i^2 of the i-th date in an inverse-variance weighted mean'
+        concept: inverse-variance-weighted-mean
   - latex: '\varepsilon^*'
     meaning: the finite-sample breakdown point of an estimator
     concept: breakdown-point
@@ -15812,6 +15854,9 @@ symbols:
         concept: trace-map-cohomology
       - scope: A15/11-cfsg-classification
         meaning: 'the number of involutions of a finite group G'
+      - scope: F12/01-sources-and-methods
+        meaning: 'the conventional radiocarbon age of a sample, in years before 1950'
+        concept: conventional-radiocarbon-age
   - latex: 'w'
     meaning: the number of errors
     concept: bounded-distance-decoding
@@ -22803,6 +22848,11 @@ symbols:
   - latex: 'd_R'
     meaning: 'the value of the dual of Ramana of a semidefinite program'
     volume: C17
+  # C17 Convex Analysis, Chapter 10
+  - latex: '\operatorname{mult}_{.}(.)'
+    meaning: 'the number of zero eigenvalues of x for a hyperbolic polynomial p, as \operatorname{mult}_p(x)'
+    concept: hyperbolic-polynomial
+    volume: C17
   # F10 Topos Theory, Chapter 1
   - latex: 'f_!'
     meaning: 'the left adjoint of f^* for a functor f between small categories'
@@ -22875,6 +22925,11 @@ symbols:
     meaning: 'the topology on a poset in which a sieve on p covers if it contains X \cap {\downarrow} p'
     concept: grothendieck-topology
     volume: F10
+  # F12 History of Mathematics, Chapter 1
+  - latex: '\bar{t}'
+    meaning: 'the inverse-variance weighted mean of dates t_1, ..., t_k, the sum of w_i t_i divided by W'
+    concept: inverse-variance-weighted-mean
+    volume: F12
   # F10 Topos Theory, Chapter 3
   - latex: '\operatorname{Match}(., .)'
     meaning: 'the set of the matching families for a presheaf P on a sieve S, as \operatorname{Match}(S, P)'
@@ -23150,6 +23205,48 @@ symbols:
     meaning: 'the set of the elements $y \ge x$ of a poset, as ${\uparrow} x$'
     concept: partial-order
     volume: D13
+  # D13 Posets, Lattices and Matroids, Chapter 6
+  - latex: 'L^{*}'
+    meaning: 'the dual lattice of a lattice L, the set L with the order reversed'
+    concept: lattice-order
+    volume: D13
+  - latex: '\operatorname{comp}(.)'
+    meaning: 'the set of the complements of an element a of a lattice, as \operatorname{comp}(a)'
+    concept: crapo-complementation-theorem
+    volume: D13
+  # F11 Homotopy Type Theory, Chapter 5
+  - latex: '\mathbb{N}_{-2}'
+    meaning: 'the type of levels, with the bottom level -2 and a successor'
+    concept: n-type
+    volume: F11
+  - latex: '\mathrm{isTrunc}_n(A)'
+    meaning: 'the type that says that A is an n-type'
+    concept: n-type
+    volume: F11
+  - latex: '\mathcal{U}_i^{\leq n}'
+    meaning: 'the type of n-types of the universe U_i, a type of U_{i+1}'
+    concept: n-type
+    volume: F11
+  - latex: '\mathrm{hProp}_{\mathcal{U}_i}'
+    meaning: 'the type of propositions of the universe U_i'
+    concept: mere-proposition
+    volume: F11
+  - latex: '\mathrm{isEmb}(f)'
+    meaning: 'the type that says that each ap_f is an equivalence'
+    concept: embedding-of-types
+    volume: F11
+  - latex: '\mathrm{inj}(f)'
+    meaning: 'the type of maps from f(x) = f(y) to x = y for all x and y'
+    concept: injective
+    volume: F11
+  - latex: '\mathrm{LEM}_i'
+    meaning: 'excluded middle for the propositions of the universe U_i'
+    concept: excluded-middle-for-propositions
+    volume: F11
+  - latex: '\mathrm{PR}_i'
+    meaning: 'propositional resizing from U_{i+1} to U_i'
+    concept: propositional-resizing
+    volume: F11
   # D15 Randomized Algorithms, Chapter 3
   - latex: 'g_{a,b}'
     meaning: 'the affine map g_{a,b}(x) = ax + b in \mathbb{F}_p'

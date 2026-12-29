@@ -1,0 +1,4 @@
+# The labels of figs/D13/d13-mfl-complements.py in Vietnamese.
+'$\text{sum}\quad {1}$': '$\text{tổng}\quad {1}$'
+alt:
+  d13-mfl-complements: "Bên trái: hình ngũ giác với phần tử dưới cùng, phần tử trên cùng, một xích a nằm dưới c ở bên trái và b đứng riêng ở bên phải; b là một chấm rỗng, còn a và c là các chấm lớn. Bên phải: cặp (a, a) với tích trừ 1 nhân 0 bằng 0, cặp (a, c) với tích trừ 1 nhân trừ 1 bằng 1, và cặp (c, c) với tích 0 nhân trừ 1 bằng 0; tổng bằng 1."

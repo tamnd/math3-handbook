@@ -1,0 +1,12 @@
+key: stuiver1977
+type: article
+authors: [Minze Stuiver, Henry A. Polach]
+title: "Discussion: Reporting of 14C Data"
+journal: Radiocarbon
+volume: 19
+number: 3
+year: 1977
+pages: 355-363
+doi: 10.1017/S0033822200003672
+open: true
+note: Fixes the conventions for reporting radiocarbon ages. A conventional age in years BP uses the Libby half-life 5568 years, the oxalic acid standard, a correction of the isotope ratio to -25 per mil and the year 1950 as the present, with the formula t = -8033 ln of the ratio of activities.
