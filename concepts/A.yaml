@@ -8961,7 +8961,7 @@
     vi: nhóm sắp thứ tự
   forms:
     en: [ordered groups, totally ordered group, totally ordered groups]
-    vi: [các nhóm sắp thứ tự]
+    vi: [các nhóm sắp thứ tự, nhóm sắp thứ tự toàn phần, các nhóm sắp thứ tự toàn phần]
   home: A14/05-ordered-groups-holder/02-ogh-po-groups
   prerequisites: [partially-ordered-group, total-order]
 - id: lattice-ordered-group
@@ -8970,7 +8970,7 @@
     vi: nhóm sắp thứ tự dàn
   forms:
     en: [lattice-ordered groups, l-group, l-groups]
-    vi: [các nhóm sắp thứ tự dàn]
+    vi: [các nhóm sắp thứ tự dàn, nhóm-l, các nhóm-l]
   home: A14/05-ordered-groups-holder/03-ogh-l-groups
   prerequisites: [partially-ordered-group, lattice-order]
 - id: archimedean-ordered-group
@@ -8979,7 +8979,7 @@
     vi: nhóm sắp thứ tự Archimedes
   forms:
     en: [Archimedean ordered groups, Archimedean group, Archimedean groups]
-    vi: [các nhóm sắp thứ tự Archimedes]
+    vi: [các nhóm sắp thứ tự Archimedes, nhóm Archimedes, các nhóm Archimedes]
   home: A14/05-ordered-groups-holder/04-ogh-archimedean
   prerequisites: [ordered-group, archimedean-property]
   mathlib: MulArchimedean
