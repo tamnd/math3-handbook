@@ -1,0 +1,10 @@
+key: unimath2026
+type: software
+authors: [The UniMath developers]
+last_names: [The UniMath developers]
+title: "UniMath: a library of univalent mathematics in Rocq"
+commit: 02269a501883e7bfc2a03d76eb028d99c7fcf5c5
+year: 2026
+url: https://github.com/UniMath/UniMath
+open: true
+note: Looked at on 29 December 2026. The file UniMath/CategoryTheory/RezkCompletions/Construction.v builds the Rezk completion of a precategory as a univalent category, with its universal property.

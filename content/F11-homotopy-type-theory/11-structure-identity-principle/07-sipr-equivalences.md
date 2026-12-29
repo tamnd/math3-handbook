@@ -13,7 +13,7 @@ Let $F : \mathcal{A} \to \mathcal{B}$ be a functor between precategories.
 
 A fully faithful functor also reflects isomorphisms. If $F(f)$ has the inverse $k$, then $F_{a,a'}^{-1}(k)$ is an inverse of $f$, since $F$ maps both composites to identities and $F_{a,a}$ is injective. So $F$ gives an equivalence $(a \cong a') \simeq (F(a) \cong F(a'))$.
 
-::: theorem thm:sipr-fully-faithful (Fully faithful and essentially surjective functors) {lean="none: in Lean the statement holds only with choice, as CategoryTheory.Functor.asEquivalence with the instance Functor.IsEquivalence built from choice; the version without choice needs univalent categories; no tie in math3-lean yet"}
+::: theorem thm:sipr-fully-faithful (Fully faithful and essentially surjective functors) {lean="none: Mathlib has the class CategoryTheory.Functor.IsEquivalence and the noncomputable Functor.asEquivalence, which picks a preimage of each object by choice; the version without choice needs univalent categories; no tie in math3-lean yet"}
 Let $\mathcal{A}$ be a univalent category, $\mathcal{B}$ a precategory and $F : \mathcal{A} \to \mathcal{B}$ a fully faithful and essentially surjective functor. Then $F$ is an equivalence of precategories (@def:sipr-functor). The proof uses no axiom of choice and no axiom beyond the univalence of $\mathcal{A}$.
 :::
 
@@ -39,7 +39,7 @@ The proof never chooses. Step 1 is the place where univalence acts: two preimage
 
 Let $\mathsf{FinSet}$ be the precategory whose objects are the sets $X$ in $\mathcal{U}_0$ with an element of $\| \sum_{n : \mathbb{N}} (X \simeq \mathrm{Fin}(n)) \|$, with all maps as morphisms. It is univalent, by the next lemma and @thm:sipr-sets-univalent.
 
-::: lemma lem:sipr-full-subcategory (Full subcategories) {lean="none: Mathlib has CategoryTheory.FullSubcategory, whose objects carry proofs of a Prop; the univalence part has no counterpart; no tie in math3-lean yet"}
+::: lemma lem:sipr-full-subcategory (Full subcategories) {lean="none: Mathlib has CategoryTheory.ObjectProperty.FullSubcategory, whose objects carry proofs of a Prop; the univalence part has no counterpart; no tie in math3-lean yet"}
 Let $\mathcal{A}$ be a univalent category and $Q : \mathcal{A}_0 \to \mathcal{U}$ a family of propositions. Let $\mathcal{A}_Q$ have the objects $\sum_{a} Q(a)$ and the morphisms, identities and composites of $\mathcal{A}$. Then $\mathcal{A}_Q$ is a univalent category. The proof uses no axiom.
 :::
 
@@ -67,7 +67,7 @@ So each finite set merely has a size and an ordering, but the orderings cannot b
 
 ::: check chk:sipr-equivalences
 
-1. In Step 1 of the proof of @thm:sipr-fully-faithful, why is $g$ an isomorphism and not just a morphism?
+1. In Step 1 of the proof of @thm:sipr-fully-faithful, why is $g$ an isomorphism and not only a morphism?
 2. Which object of $\mathsf{FinSet}$ has a loop that is not $\mathrm{refl}$, and which has none?
 3. Does the proof of @prop:sipr-skeleton use the naturality of $\varepsilon$?
 :::
