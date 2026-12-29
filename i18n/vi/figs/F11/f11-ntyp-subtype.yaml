@@ -1,0 +1,4 @@
+# The labels of figs/F11/f11-ntyp-subtype.py in Vietnamese.
+'$\mathrm{ap}_{\mathrm{pr}_1}(e)$': '$\mathrm{ap}_{\mathrm{pr}_1}(e)$'
+alt:
+  f11-ntyp-subtype: "Hai hình bầu dục. Hình bên trái là kiểu của các cặp, tổng trên x thuộc A của P của x, với hai điểm x phẩy u và y phẩy v được nối bằng một đường e. Một mũi tên mang nhãn pr một đi tới hình bên phải, kiểu A. Bên trong A, một phần tô bóng chứa các điểm x và y, được nối bằng đường ap của pr một áp dụng cho e. Một điểm z của A nằm ngoài phần tô bóng."
