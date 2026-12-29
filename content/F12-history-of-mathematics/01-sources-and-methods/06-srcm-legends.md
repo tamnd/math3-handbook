@@ -18,7 +18,7 @@ Count the gap with care when the events are BCE and the source is CE. There is n
 | Galois writes his theory in the night before his duel | the letter of 29 May 1832; Liouville and Chevalier in 1846 | 1832 and 1846 | months, but the story says more |
 
 ::: figure fig:srcm-legend-gap {fig=f12-srcm-legend-gap width=0.85}
-The gap of each legend in the table, from the events to the oldest dated source, in years. For Pythagoras we count from his death, about 497 BCE, and we take the middle of the century of each source. The dot for Galois stands for a gap of months.
+The gap of each legend in the table, from the events to the oldest dated source, in years. For Pythagoras we count from his death, about 497 BCE. For Iamblichus we take 325 CE, the middle of the first half of the 4th century. For Vitruvius we take 50 BCE, the middle of the 1st century BCE, and for his story of Archimedes 25 BCE, in the time of Augustus. The dot for Galois stands for a gap of months.
 :::
 
 ## Hippasus
@@ -54,7 +54,7 @@ There is no ox in this English sentence, and "this fact" is the triangle 3, 4, 5
 
 Archimedes lived from 287 to 212 BCE [@heath1921v1, p. 354]. In the same preface of Book IX, Vitruvius tells the story of a golden crown [@morgan1914, pp. 253-254]. King Hiero of Syracuse suspected that the goldsmith had mixed silver into it, and he asked Archimedes to find out. In the bath, Archimedes saw that the deeper his body sank, the more water ran over. Then "he jumped out of the tub and rushed home naked", and he cried that he had found what he was seeking (p. 254). He shouted the Greek word *heurēka*, "I have found".
 
-The date of Vitruvius is not certain. The editor's preface of the translation says that scholars place him from the time of Augustus to the early centuries CE [@morgan1914, pp. iii-iv]. Morgan held the time of Augustus. With that date, the gap from the death of Archimedes is about 200 years.
+The date of Vitruvius is not certain. The editor's preface of the translation says that scholars place him from the time of Augustus to the early centuries CE [@morgan1914, p. iv]. Morgan held the time of Augustus. With that date, the gap from the death of Archimedes is about 200 years.
 
 ## The night before the duel
 

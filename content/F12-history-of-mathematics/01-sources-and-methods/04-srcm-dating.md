@@ -55,7 +55,7 @@ The fraction $F = 2^{-t/5568}$ of the modern activity against the conventional a
 :::
 
 ::: remark
-The half-life that physicists measure today is about 5730 years [@chivall2024, p. 2]. For chronology, Stuiver and Polach still recommend the conventional age with 5568 years [@stuiver1977, pp. 359 and 362-363]. With 5730 years, 1119 would become 1152. The convention does no harm, because the curve of calibration at the end of this section is made of conventional ages too.
+The half-life that physicists measure today is about 5730 years [@chivall2024, p. 2]. For chronology, Stuiver and Polach still recommend the conventional age with 5568 years [@stuiver1977, pp. 359 and 362-363]. With 5730 years, the age 1119 for $F = 0.87$ would become 1151. The convention does no harm, because the curve of calibration at the end of this section is made of conventional ages too.
 :::
 
 The program in examples/F12/sources computes @eq:srcm-age and its error. Here `LibbyHalfLife` is 5568, `f` is $F$ and `sf` is $\sigma_F$.
@@ -126,7 +126,7 @@ for i := range t {
 
 ## The Bakhshali manuscript
 
-The Bakhshali manuscript is a mathematical text on birch bark, found in 1881 at Bakhshālī, a village near Peshawar in what is now Pakistan [@chivall2024, p. 1]. Its history belongs to Section 5.7; here we use its dates. The radiocarbon laboratory of Oxford dated five folios and published the ages in years BP [@chivall2024, p. 4].
+The Bakhshali manuscript is a mathematical text on birch bark, found in 1881 at Bakhshālī, a village near Peshawar in what is now Pakistan [@chivall2024, p. 1]. Its history belongs to Section 5.7; here we use its dates. The radiocarbon laboratory of Oxford published the ages of five folios in years BP [@chivall2024, p. 4].
 
 | Folio | Age (years BP) |
 | --- | --- |
@@ -136,7 +136,7 @@ The Bakhshali manuscript is a mathematical text on birch bark, found in 1881 at 
 | 33 | $1108 \pm 26$ |
 | 55 | $1137 \pm 23$ |
 
-The laboratory first dated folios 16, 17 and 33 in 2017, and the other folios and a second sample of folio 16 in 2018 [@chivall2024, p. 3]. The report leaves out the first sample of folio 16, which was wrong, and folio 17, an outlier. This volume uses only the five ages of the report.
+The laboratory first dated folios 16, 17 and 33 in 2017, and the other folios and a second sample of folio 16 in 2018 [@chivall2024, p. 3]. The report leaves out the first sample of folio 16, because the second sample showed that it was not accurate, and folio 17, an outlier. This volume uses only the five ages of the report.
 
 ::: example ex:srcm-bakhshali-five (Five folios)
 The weights are $1/23^2$ for folios 15, 16 and 55, $1/24^2$ for folio 23 and $1/26^2$ for folio 33. Our program gives $\bar{t} = 1106.7$, $1/\sqrt{W} = 10.6$ and $T = 11.45$. With $k = 5$ there are four degrees of freedom, and $11.45 > 9.49$. The five ages fail the test: at the 5 percent level they do not share one value. The quotients $(t_i - \bar{t})/\sigma_i$ show where the trouble lies. They are $1.66$, $-2.60$, $-0.45$, $0.05$ and $1.32$, and folio 16 is the farthest. @fig:srcm-bakhshali shows the five ages with the two means.
