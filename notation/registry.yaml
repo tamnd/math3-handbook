@@ -755,6 +755,9 @@ symbols:
     concept: minor
     volume: A1
     local:
+      - scope: D13/04-distributive-modular-lattices
+        meaning: 'the diamond, the lattice with a least element, a greatest element and three incomparable elements between them, as M_3'
+        concept: distributive-lattice
       - scope: G14/13-chern-classes
         meaning: 'the deformation space of a closed subscheme Z of X, as M_ZX; its fibre at 0 is the normal cone'
         concept: deformation-to-normal-cone
@@ -1961,6 +1964,9 @@ symbols:
     concept: complex-conjugate
     volume: S23
     local:
+      - scope: D13/04-distributive-modular-lattices
+        meaning: 'the closure of a set X in a closure system, the smallest closed set that contains X, as \overline{X}'
+        concept: closure-system
       - scope: P5/09-channel-coding
         meaning: 'the entropy rate of a stationary source, as \overline H'
       - scope: P5/04-equipartition
@@ -4645,6 +4651,9 @@ symbols:
     concept: correlation
     volume: P1
     local:
+      - scope: D13/04-distributive-modular-lattices
+        meaning: 'the rank of an element x of a graded lattice, the length of each maximal chain of [\hat{0}, x], as \rho(x)'
+        concept: graded-poset
       - scope: P7/04-optimal-tests
         meaning: 'the affinity of two laws, the integral of \sqrt{pq} for their densities p and q, as \rho(P, Q)'
       - scope: P7/02-decision-theory
@@ -12985,6 +12994,9 @@ symbols:
       - scope: G24/06-homothety-spiral
         meaning: 'the Nagel point of a triangle ABC, as N_a'
         concept: nagel-point
+      - scope: D13/04-distributive-modular-lattices
+        meaning: 'the pentagon, the lattice with the elements \hat{0} < a < c < \hat{1} and b, with b incomparable to a and c, as N_5'
+        concept: modular-lattice
       - scope: C5/08-mixture-models
         meaning: the soft count N_j of component j, the sum of its responsibilities
       - scope: N11/09-de-giorgi-nash-moser
@@ -14108,6 +14120,10 @@ symbols:
     meaning: the set of the irreducible characters of a finite group G; with a bar, as \operatorname{Irr}(G \mid \theta), those whose restriction to a normal subgroup N contains theta (Chapter 6)
     concept: irreducible-character
     volume: A8
+    local:
+      - scope: D13/04-distributive-modular-lattices
+        meaning: 'the set of the join-irreducible elements of a lattice L, as \operatorname{Irr}(L)'
+        concept: join-irreducible-element
   - latex: '\chi_{\mathrm{reg}}'
     meaning: the character of the regular representation, |G| at 1 and 0 elsewhere
     concept: regular-character
