@@ -5194,6 +5194,15 @@ Words that need a choice:
 | invariant law | phân phối bất biến, which is độ đo bất biến of P4 Chapter 2 when it has mass one |
 | Langevin diffusion; time reversal of a diffusion | khuếch tán Langevin; phép đảo thời gian của một quá trình khuếch tán, as đảo thời gian của xích in P4 Chapter 6 |
 | score in x; score-based diffusion model | hàm điểm theo x, with the word hàm điểm of `score-function` in P2; the P6 score is ∇_x log p_t, the gradient in the state, not the P2 score in the parameter, and the text never links it to that concept; mô hình khuếch tán dựa trên hàm điểm |
+| killing (of a path), killed; rate of death; survive; potential; weight | cơ chế giết, bị giết; tốc độ chết; sống sót; thế; trọng số |
+| arcsine law; Kac's transform; polynomial growth | luật arcsin; phép biến đổi của Kac; độ tăng đa thức |
+| forward equation (Kolmogorov, Fokker-Planck); adjoint; dual | phương trình tiến; toán tử liên hợp; đối ngẫu |
+| positive maximum principle; strong continuity; Hille-Yosida theorem | nguyên lý cực đại dương; tính liên tục mạnh; định lý Hille-Yosida |
+| Gibbs law; double well; barrier; sampler | phân phối Gibbs; giếng thế đôi; rào thế; bộ lấy mẫu |
+| regular (boundary) point; Lebesgue's thorn; punctured disk | điểm chính quy; gai Lebesgue; hình tròn bỏ tâm |
+| implicit scheme; tridiagonal system; trapezoid rule; Simpson's rule | lược đồ ẩn; hệ ba đường chéo; công thức hình thang; công thức Simpson |
+| Trotter product formula; contraction semigroup; form sum; action (mechanics) | công thức tích Trotter; nửa nhóm co; tổng dạng; tác dụng |
+| generative model; neural network; particle; histogram | mô hình sinh; mạng nơ-ron; hạt; biểu đồ tần suất |
 | well posed, well-posedness (of a martingale problem) | đặt chỉnh, tính đặt chỉnh, as in N9 |
 | tight family, tightness; uniformly elliptic, ellipticity | họ chặt, tính chặt, as in P3; eliptic đều, tính eliptic, as in N11 |
 | path space; coordinate process; Wiener measure | không gian quỹ đạo; quá trình tọa độ; độ đo Wiener, as in P3 |
