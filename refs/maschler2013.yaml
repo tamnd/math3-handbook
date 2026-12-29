@@ -1,0 +1,11 @@
+key: maschler2013
+type: book
+authors: [Michael Maschler, Eilon Solan, Shmuel Zamir]
+title: Game Theory
+publisher: Cambridge University Press
+address: Cambridge
+year: 2013
+isbn: 978-1-107-00548-8
+doi: 10.1017/CBO9780511794216
+open: false
+note: A long graduate text, translated from the Hebrew by Ziv Hellman. It covers strategic and extensive games, utility theory, mixed strategies, zero-sum games, Bayesian and repeated games, and cooperative games. Verified through the DOI record of Crossref.

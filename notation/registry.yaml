@@ -1224,6 +1224,8 @@ symbols:
     concept: projection-matrix
     volume: A1
     local:
+      - scope: C21/01-strategic-games
+        meaning: 'Rosenthal''s potential of a congestion game'
       - scope: P5/10-gaussian-channel
         meaning: 'the power of the signal, the limit for the mean square of the letters of a word'
         concept: power-constraint
@@ -1541,6 +1543,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: C21
+        meaning: 'the pure profiles of a game, the product of the sets S_i of pure strategies'
       - scope: P7/05-m-estimators
         meaning: 'the matrix P \psi \psi^T at the target \theta_0, the covariance matrix of the estimating function'
       - scope: P7/02-decision-theory
@@ -1855,6 +1859,8 @@ symbols:
     volume: S22
     concept: data-residual
     local:
+      - scope: C21/01-strategic-games
+        meaning: 'the payoff difference of player i against the first strategy of the other player in a 2 x 2 game'
       - scope: D14/01-time-hierarchy
         meaning: the excess of the zone i, in the simulation of Hennie and Stearns
       - meaning: the element that is 1 modulo I_i and 0 modulo the other ideals, in the proof of the Chinese remainder theorem
@@ -4096,6 +4102,8 @@ symbols:
     concept: vertex-degree
     volume: D1
     local:
+      - scope: C21
+        meaning: 'the mixed strategies on a finite set, the probability vectors on it, as \Delta(S_i)'
       - scope: P8/10-chaining
         meaning: 'the diameter of the set T for the distance d, as \Delta(T)'
       - scope: N12/08-essential-spectrum
@@ -4541,6 +4549,8 @@ symbols:
     concept: standard-deviation
     volume: P1
     local:
+      - scope: C21
+        meaning: 'a mixed profile and a mixed strategy of a game, as \sigma and \sigma_i'
       - scope: C4/09-interior-point
         meaning: the centering parameter, with the target sigma mu
       - scope: C3/12-conjugate-gradients
@@ -8344,6 +8354,8 @@ symbols:
     concept: bidiagonal-matrix
     volume: C3
     local:
+      - scope: C21/01-strategic-games
+        meaning: 'the payoff difference of player i against the second strategy of the other player in a 2 x 2 game'
       - scope: C4/11-stochastic-gradient
         meaning: 'the term $f_i$ of a finite sum $f = \frac1n \sum_i f_i$'
       - scope: T8/04-lindemann-weierstrass
@@ -12706,6 +12718,8 @@ symbols:
     concept: curve-conductor
     volume: T4
     local:
+      - scope: C21
+        meaning: 'the players of a game, a finite set'
       - scope: P5/10-gaussian-channel
         meaning: 'the power of the noise, the variance of the noise in one use'
         concept: gaussian-channel
@@ -13200,6 +13214,8 @@ symbols:
     concept: seifert-van-kampen-theorem
     volume: G5
     local:
+      - scope: C21
+        meaning: 'an exact potential of a game'
       - meaning: the distribution function of N(0, 1)
         scope: P3
       - scope: G5/07-exact-sequences-excision
@@ -23749,3 +23765,15 @@ symbols:
   - latex: '\mathrm{pt}'
     meaning: 'the point of the bouquet W_A'
     volume: F11
+  # C21 Game Theory, Chapter 1
+  - latex: '\mathrm{BR}_i'
+    meaning: 'the best responses of player i to the strategies of the others'
+    concept: best-response
+    volume: C21
+  - latex: 'G_X'
+    meaning: 'the game restricted to a product X of sets of pure strategies'
+    volume: C21
+  - latex: 'X^\infty'
+    meaning: 'the strategies that survive iterated elimination of strictly dominated strategies'
+    concept: iterated-strict-dominance
+    volume: C21
