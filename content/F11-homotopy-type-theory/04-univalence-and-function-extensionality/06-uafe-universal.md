@@ -2,7 +2,7 @@
 title: Choice and universal properties
 ---
 
-Chapter 1 and Chapter 3 built many pairs of maps whose two composites were the identity up to a homotopy, but not up to a path. Function extensionality turns each such pair into an equivalence. This section does it for the choice map and for the universal properties of the type formers and of pullbacks. In each proof we give both maps and say at which composite extensionality enters.
+Chapters 1 and 3 built many pairs of maps whose composites were the identity up to a homotopy, not up to a path. Function extensionality turns each such pair into an equivalence. This section does it for the choice map and for the universal properties of the type formers and of pullbacks. In each proof we give both maps and say at which composite extensionality enters.
 
 ## The choice map
 
@@ -68,7 +68,7 @@ $$ \varphi(\mathrm{gap}_L \circ k) \equiv (\lambda t.\, q_1(k(t)), \lambda t.\, 
 which is the map of the statement. A composite of two equivalences is an equivalence (@sec:eqvt-calculus).
 :::
 
-In F6 a cone is a commuting square, with an equation $f \circ p_1 = g \circ p_2$. With @thm:uafe-funext the homotopy $K$ is the same as a path $f \circ p_1 = g \circ p_2$, so part 2 is the universal property of F6, with the data of paths kept. For $T := \mathbf{1}$, part 2 and part 2 of @prop:uafe-universal say that the points of $X$ are the triples $(a, b, r)$ with $r : f(a) = g(b)$, up to an equivalence.
+In F6 a cone is a commuting square, with an equation $f \circ p_1 = g \circ p_2$. With @thm:uafe-funext the homotopy $K$ is the same as a path $f \circ p_1 = g \circ p_2$. So part 2 is the universal property of F6, with the data of paths kept. For $T := \mathbf{1}$, part 2 and part 2 of @prop:uafe-universal say that the points of $X$ are the triples $(a, b, r)$ with $r : f(a) = g(b)$, up to an equivalence.
 
 ::: check chk:uafe-universal
 

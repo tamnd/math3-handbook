@@ -15,7 +15,7 @@ For $A : \mathcal{U}_i$ the type $\sum_{B : \mathcal{U}_i} (A \simeq B)$ is cont
 ::: proof
 The maps $\mathrm{idtoeqv} : (A = B) \to (A \simeq B)$ form a family over $B : \mathcal{U}_i$. By the axiom for $\mathcal{U}_i$ each of them is an equivalence. Part 1 of @thm:eqvt-total gives that the total map
 $$ \mathrm{tot}(\mathrm{idtoeqv}) : \sum_{B : \mathcal{U}_i} (A = B) \to \sum_{B : \mathcal{U}_i} (A \simeq B), \qquad (B, p) \mapsto (B, \mathrm{idtoeqv}(p)), $$
-is an equivalence. Its domain is $\mathrm{singl}(A)$, which is contractible with center $(A, \mathrm{refl}_A)$ by @prop:eqvt-singleton. A right inverse $(k, \varepsilon)$ of $\mathrm{tot}(\mathrm{idtoeqv})$ shows that the codomain is a retract of $\mathrm{singl}(A)$: the section is $k$, the retraction is $\mathrm{tot}(\mathrm{idtoeqv})$, and $\varepsilon$ is the homotopy. By @prop:eqvt-retract-contractible the codomain is contractible, with center $\mathrm{tot}(\mathrm{idtoeqv})(A, \mathrm{refl}_A) \equiv (A, \mathrm{id}_A)$.
+is an equivalence. Its domain is $\mathrm{singl}(A)$, which is contractible with center $(A, \mathrm{refl}_A)$ by @prop:eqvt-singleton. A right inverse $(k, \varepsilon)$ of $\mathrm{tot}(\mathrm{idtoeqv})$ shows that the codomain is a retract of $\mathrm{singl}(A)$. The section is $k$, the retraction is $\mathrm{tot}(\mathrm{idtoeqv})$, and $\varepsilon$ is the homotopy. By @prop:eqvt-retract-contractible the codomain is contractible, with center $\mathrm{tot}(\mathrm{idtoeqv})(A, \mathrm{refl}_A) \equiv (A, \mathrm{id}_A)$.
 :::
 
 @fig:uafe-induction draws the contraction. Each pair $(B, e)$ has a path to $(A, \mathrm{id}_A)$. Along this path the type $B$ moves back to $A$ and the equivalence $e$ moves to the identity.
