@@ -98,7 +98,7 @@ for name, path in PATHS.items():
     assert not missing, (name, missing)
 
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box, in five columns and four rows.
-W, H = 4.3, 1.3
+W, H = 4.6, 1.3
 XS = [2.2, 7.25, 12.3, 17.35, 22.4]
 YS = [1.0, 3.3, 5.6, 7.9]
 AT = {5: (XS[1], YS[3]), 8: (XS[2], YS[3]),

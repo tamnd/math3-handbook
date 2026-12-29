@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-mcut-kruskal.py in Vietnamese.
+alt:
+  d15-mcut-kruskal: "Một đồ thị có bảy đỉnh. Bên trái là một tam giác trên các đỉnh 0, 1 và 4; bên phải là bốn đỉnh 2, 3, 5 và 6 với cả sáu cạnh giữa chúng. Các cạnh 1 2 và 4 5 nối hai phần. Mỗi cạnh mang vị trí của nó trong thứ tự ngẫu nhiên, từ 1 đến 11. Các cạnh ở các vị trí 1, 4 bên trái và 2, 3, 7 bên phải được vẽ dày và tạo thành hai cây, với hai màu. Các cạnh ở các vị trí 5 và 6 là nét đứt: chúng đã được xét và bị bỏ. Các cạnh ở các vị trí 8 và 9 mảnh và có màu xám. Các cạnh ở các vị trí 10 và 11, giữa hai cây, có màu của lát cắt."
