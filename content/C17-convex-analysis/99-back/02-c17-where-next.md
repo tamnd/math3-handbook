@@ -45,6 +45,6 @@ Each of these books covers a part of the ground of this one, or goes further.
 - H. H. Bauschke and P. L. Combettes, *Convex Analysis and Monotone Operator Theory in Hilbert Spaces*, continues Chapter 5, with many splitting methods and their proofs.
 - Yu. Nesterov, *Lectures on Convex Optimization*, has both sides of the subject, the first-order methods with their lower bounds and the self-concordant barriers of Chapter 11.
 - A. Ben-Tal and A. Nemirovski, *Lectures on Modern Convex Optimization*, shows with many examples from engineering which problems are conic programs, and continues Chapter 8 with programs whose data are not known exactly.
-- J. Renegar, *A Mathematical View of Interior-Point Methods in Convex Optimization*, is short and tells the story of Chapters 11 and 12 with an inner product that changes from point to point.
+- J. Renegar, *A Mathematical View of Interior-Point Methods in Convex Optimization*, treats the subject of Chapters 11 and 12 for general convex programs.
 
 Reread your own notes with one question in mind. For each duality theorem, which set must be closed, and which hypothesis makes it closed?
