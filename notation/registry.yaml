@@ -23439,3 +23439,36 @@ symbols:
     meaning: 'the one element that a join-irreducible element $j$ of a finite lattice covers'
     concept: el-labelling
     volume: D13
+  # C13 Monte Carlo Methods, Chapter 1
+  - latex: '\hat{\theta}_n'
+    meaning: 'the crude Monte Carlo estimator of $\theta = \pi(f)$ from $n$ independent samples'
+    concept: monte-carlo-estimator
+    volume: C13
+  - latex: 's_n^2'
+    meaning: 'the sample variance of the values $f(X_1), \dots, f(X_n)$'
+    volume: C13
+  - latex: 'c \sigma_V^2'
+    meaning: 'the work-normalized variance, the cost per replicate times the variance of one replicate'
+    concept: work-normalized-variance
+    volume: C13
+  - latex: 'F_d'
+    meaning: 'the functions on $[0, 1]^d$ with the Lipschitz constant 1 for the sup norm'
+    volume: C13
+  - latex: 'e(Q, F)'
+    meaning: 'the worst-case error of a quadrature rule $Q$ on a class $F$'
+    concept: worst-case-quadrature-error
+    volume: C13
+  - latex: 'c_d'
+    meaning: 'the constant $2^{-3-1/d}/(d + 1)$ of the lower bound for deterministic rules'
+    volume: C13
+  - latex: 'e_{\mathrm{ran}}(Q, F)'
+    meaning: 'the worst-case root mean square error of a randomized rule $Q$ on a class $F$'
+    concept: randomized-quadrature-rule
+    volume: C13
+  - latex: 'G_d'
+    meaning: 'the square integrable functions on $[0, 1]^d$ with variance at most 1'
+    volume: C13
+  - latex: 'C_\varepsilon'
+    meaning: 'the sample size $z^2 \sigma^2/\varepsilon^2$ that a known $\sigma$ would give'
+    concept: sequential-stopping-rule
+    volume: C13
