@@ -14,7 +14,7 @@ $$ \mathrm{transport}^H(\mathrm{merid}(a), u) = \mu(a, u) . $$
 The proof uses the univalence axiom for $\mathcal{U}_i$, and function extensionality.
 :::
 
-The family $H$ is the **Hopf construction** on $A$. The total space $\sum_x H(x)$ comes with the projection $\mathrm{pr}_1$ to $\Sigma A$, and its fiber over each pole is $A$ by @prop:eqvt-fibre-projection.
+The family $H$ is the **Hopf construction** on $A$. The total space $\sum_x H(x)$ comes with the projection $\mathrm{pr}_1$ to $\Sigma A$, and its fiber over each pole is $A$ by @prop:eqvt-fibre-projection. @fig:hfib-construction shows the family and its total space.
 
 ::: proof
 The plan has two steps. The data for the flattening lemma give $H$ and part 1. Then an equivalence of spans, with a shear map in the middle, turns the pushout of the flattening lemma into the join.
@@ -45,6 +45,19 @@ Over $\mathrm{merid}(a)$ lie the paths $\mathrm{glue}(u, \mathrm{xor}(a, u))$, t
 :::
 
 ```go file=examples/F11/coverings/coverings.go region=xor
+// XorJoin returns the join 2 * 2 with the map to the suspension of 2 from the Hopf construction of (2, xor, 0), as
+// a graph. The vertices are inl(u) = u and inr(v) = 2 + v, and the edge glue(a, u) joins inl(u) to inr(xor(a, u)),
+// after the shear (a, u) -> (u, xor(a, u)). The suspension has the vertices N = 0 and S = 1 and the edges merid(a).
+// The map sends inl(u) to N, inr(v) to S, and the edge glue(a, u) to merid(a).
+func XorJoin() (edges [][2]int, overEdge []int) {
+    for a := range 2 {
+        for u := range 2 {
+            edges = append(edges, [2]int{u, 2 + (a ^ u)})
+            overEdge = append(overEdge, a)
+        }
+    }
+    return edges, overEdge
+}
 ```
 
 ::: check chk:hfib-hopf-construction

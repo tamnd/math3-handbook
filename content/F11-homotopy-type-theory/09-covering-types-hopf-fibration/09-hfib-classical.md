@@ -27,6 +27,41 @@ Two fibers of the map of Hopf under the stereographic projection. The fiber over
 The program below computes the sum of Gauss for polygons with $400$ points on the two fibers over $(0, 1)$ and $(1, 0)$. On our test machine it gives $1.000049495$. With one fiber reversed it gives a value near $-1$, and for other pairs of fibers a value within $0.001$ of $1$. Like the other finite models in this chapter, this computation shows an example and proves no theorem, neither of type theory nor of topology.
 
 ```go file=examples/F11/coverings/coverings.go region=hopf
+// Fibre returns m points of the fiber of h over (c, t), the points (e^(is) z, e^(is) w) for s = 2 pi j / m, sent to
+// R^3 by the stereographic projection from the point (0, i) of the 3-sphere.
+func Fibre(c complex128, t float64, m int) [][3]float64 {
+    z, w := FibrePoint(c, t)
+    out := make([][3]float64, m)
+    for j := range m {
+        l := cmplx.Exp(complex(0, 2*math.Pi*float64(j)/float64(m)))
+        a, b := l*z, l*w
+        d := 1 - imag(b)
+        out[j] = [3]float64{real(a) / d, imag(a) / d, real(b) / d}
+    }
+    return out
+}
+
+// Linking returns the double sum of Gauss for two closed polygons p and q in R^3, with the midpoints and the edge
+// vectors of the polygons. For smooth closed curves sampled at equal steps it converges fast to the linking number.
+func Linking(p, q [][3]float64) float64 {
+    sum := 0.0
+    for i := range p {
+        a0, a1 := p[i], p[(i+1)%len(p)]
+        for j := range q {
+            b0, b1 := q[j], q[(j+1)%len(q)]
+            var r, da, db [3]float64
+            for k := range 3 {
+                r[k] = (a0[k]+a1[k])/2 - (b0[k]+b1[k])/2
+                da[k] = a1[k] - a0[k]
+                db[k] = b1[k] - b0[k]
+            }
+            cross := [3]float64{da[1]*db[2] - da[2]*db[1], da[2]*db[0] - da[0]*db[2], da[0]*db[1] - da[1]*db[0]}
+            n := math.Sqrt(r[0]*r[0] + r[1]*r[1] + r[2]*r[2])
+            sum += (r[0]*cross[0] + r[1]*cross[1] + r[2]*cross[2]) / (n * n * n)
+        }
+    }
+    return sum / (4 * math.Pi)
+}
 ```
 
 ## The Hopf invariant

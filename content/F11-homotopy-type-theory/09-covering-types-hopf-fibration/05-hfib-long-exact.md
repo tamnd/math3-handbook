@@ -41,7 +41,7 @@ Fix $(f, f_0) : (E, e_0) \to (B, b_0)$ with $F$, $i$ and $\delta$ as in @sec:hfi
 ::: theorem thm:hfib-long-exact (The long exact sequence) {lean="none: Mathlib has exactness of maps as Function.Exact, but no homotopy groups of types; univalence is false in Lean"}
 The **long exact sequence of a map** $f$ is the sequence
 $$ \begin{aligned} \cdots & \to \pi_{k+1}(E) \to \pi_{k+1}(B) \to \pi_k(F) \to \pi_k(E) \to \pi_k(B) \to \cdots \\ \cdots & \to \pi_1(B) \to \pi_0(F) \to \pi_0(E) \to \pi_0(B) \end{aligned} $$
-with the maps $\pi_k(f)$, $\partial_k$ and $\pi_k(i)$. It is exact at each place except $\pi_0(B)$. For $k \ge 1$ the maps $\pi_k(f)$, $\pi_k(i)$ and $\partial_k$ are homomorphisms of groups. The proof uses the univalence axioms for the universe of $E$ and $B$ and the next one, and function extensionality.
+with the maps $\pi_k(f)$, $\partial_k$ and $\pi_k(i)$ (@fig:hfib-long-exact). It is exact at each place except $\pi_0(B)$. For $k \ge 1$ the maps $\pi_k(f)$, $\pi_k(i)$ and $\partial_k$ are homomorphisms of groups. The proof uses the univalence axioms for the universe of $E$ and $B$ and the next one, and function extensionality.
 :::
 
 ::: proof

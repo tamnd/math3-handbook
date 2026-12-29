@@ -5001,6 +5001,9 @@ symbols:
         concept: exchange-method
       - scope: N24/12-numerical-methods
         meaning: 'the step of the trapezoid rule'
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the classical map S^3 \to S^2 of Hopf, h(z, w) = (2 z \bar w, |z|^2 - |w|^2)'
+        concept: hopf-map
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -11811,6 +11814,9 @@ symbols:
       - scope: G16/12-generating-functions-arnold
         meaning: 'a function that is quadratic at infinity, E = Q + g'
         concept: generating-function-at-infinity
+      - scope: F11/09-covering-types-hopf-fibration
+        meaning: 'the total space of the Hopf fibration of types, with its projection p : E \to S^2'
+        concept: hopf-fibration-type
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5

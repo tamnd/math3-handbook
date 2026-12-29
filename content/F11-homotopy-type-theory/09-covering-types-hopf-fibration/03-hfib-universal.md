@@ -37,7 +37,7 @@ By part 2 of @thm:hits-circle-universal with the type $\mathcal{U}_0^{\leq 0}$ o
 
 Each pair $(X, e)$ with $f : X \simeq \mathrm{Fin}(3)$ is equal to $(\mathrm{Fin}(3), f \circ e \circ f^{-1})$, by the lemma. A three-sheeted covering has such an $f$ merely, so it is merely equal to $(\mathrm{Fin}(3), \sigma)$ for a permutation $\sigma$. Two pairs $(\mathrm{Fin}(3), \sigma)$ and $(\mathrm{Fin}(3), \sigma')$ are merely equal exactly when merely $f \sigma = \sigma' f$ for some permutation $f$, that is, when $\sigma$ and $\sigma'$ are conjugate (@def:act-conjugacy-class). So the classes of three-sheeted coverings correspond to the conjugacy classes of $S_3$. There are three: the identity, the class of $(0\ 1)$, and the class of $(0\ 1\ 2)$, with $1$, $3$ and $2$ elements.
 
-@fig:hfib-coverings draws one total space from each class. For the identity it is three circles. For $(0\ 1)$ it is one circle that goes twice around and one that goes once. For $(0\ 1\ 2)$ it is one circle that goes three times around, and only this total space is $0$-connected. The region `classes` of the package below lists the six permutations and sorts them into classes. The program counts a finite model and proves no theorem of type theory.
+@fig:hfib-coverings draws one total space from each class. For the identity it is three circles. For $(0\ 1)$ it is one circle that goes twice around and one that goes once. For $(0\ 1\ 2)$ it is one circle that goes three times around, and only this total space is $0$-connected. The region `classes` of the package below sorts tuples of permutations into classes under conjugation; the test applies it to the six permutations. The program counts a finite model and proves no theorem of type theory.
 :::
 
 ::: figure fig:hfib-coverings {fig=f11-hfib-coverings width=0.95}
@@ -45,6 +45,27 @@ The three classes of three-sheeted coverings of the circle. Each panel draws the
 :::
 
 ```go file=examples/F11/coverings/coverings.go region=classes
+// Orbits returns the number of orbits of the tuples ts under the conjugation of all entries by one permutation of
+// the group conj. With conj the full symmetric group these are the classes of coverings without a chosen sheet;
+// with the permutations that fix 0 they are the classes of coverings with the sheet 0 chosen.
+func Orbits(ts [][]Perm, conj []Perm) int {
+    seen := map[string]bool{}
+    orbits := 0
+    for _, t := range ts {
+        if seen[key(t)] {
+            continue
+        }
+        orbits++
+        for _, c := range conj {
+            u := make([]Perm, len(t))
+            for i, p := range t {
+                u[i] = Conj(c, p)
+            }
+            seen[key(u)] = true
+        }
+    }
+    return orbits
+}
 ```
 
 ::: example ex:hfib-figure-eight-three (Three-sheeted coverings of the figure eight)

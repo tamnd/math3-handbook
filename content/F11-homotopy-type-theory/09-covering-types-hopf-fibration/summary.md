@@ -15,7 +15,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{U}_i^{\leq 0}$ | the type of sets in the universe $\mathcal{U}_i$ | @sec:hfib-coverings |
+| $\mathcal{U}_i^{\leq n}$ | the type of $n$-types of the universe $\mathcal{U}_i$; this chapter uses $n = 0$, the sets | @sec:hfib-coverings |
 | $\mathrm{Cov}(A)$ | the type of coverings of $A$, the families $A \to \mathcal{U}_i^{\leq 0}$ | @sec:hfib-coverings |
 | $\mathrm{Act}(G)$ | the type of sets with an action of the group $G$ | @sec:hfib-coverings |
 | $g \cdot x$ | the action of $g$ on $x$ | @sec:hfib-coverings |

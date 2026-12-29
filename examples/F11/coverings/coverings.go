@@ -67,7 +67,6 @@ func Tuples(n, k int) [][]Perm {
 
 // endregion
 
-// region classes
 // Transitive reports whether the group that the permutations of t generate moves the point 0 to every point. For
 // k = 0 or n = 0 it reports whether n <= 1.
 func Transitive(t []Perm, n int) bool {
@@ -104,6 +103,7 @@ func key(t []Perm) string {
 	return string(b)
 }
 
+// region classes
 // Orbits returns the number of orbits of the tuples ts under the conjugation of all entries by one permutation of
 // the group conj. With conj the full symmetric group these are the classes of coverings without a chosen sheet;
 // with the permutations that fix 0 they are the classes of coverings with the sheet 0 chosen.
@@ -125,6 +125,8 @@ func Orbits(ts [][]Perm, conj []Perm) int {
 	}
 	return orbits
 }
+
+// endregion
 
 // FixingZero returns the permutations of n points that fix the point 0.
 func FixingZero(n int) []Perm {
@@ -177,8 +179,6 @@ func Hall(k, m int) []int {
 	return s[1:]
 }
 
-// endregion
-
 // region xor
 // XorJoin returns the join 2 * 2 with the map to the suspension of 2 from the Hopf construction of (2, xor, 0), as
 // a graph. The vertices are inl(u) = u and inr(v) = 2 + v, and the edge glue(a, u) joins inl(u) to inr(xor(a, u)),
@@ -193,6 +193,8 @@ func XorJoin() (edges [][2]int, overEdge []int) {
 	}
 	return edges, overEdge
 }
+
+// endregion
 
 // IsCycle reports whether the graph with v vertices and these edges is one cycle through all vertices.
 func IsCycle(v int, edges [][2]int) bool {
@@ -230,9 +232,6 @@ func IsCycle(v int, edges [][2]int) bool {
 	return count == v
 }
 
-// endregion
-
-// region hopf
 // Hopf returns h(z, w) = (2 z conj(w), |z|^2 - |w|^2), a point of C x R.
 func Hopf(z, w complex128) (complex128, float64) {
 	return 2 * z * cmplx.Conj(w), real(z*cmplx.Conj(z)) - real(w*cmplx.Conj(w))
@@ -245,6 +244,7 @@ func FibrePoint(c complex128, t float64) (complex128, complex128) {
 	return z, cmplx.Conj(c) / (2 * z)
 }
 
+// region hopf
 // Fibre returns m points of the fiber of h over (c, t), the points (e^(is) z, e^(is) w) for s = 2 pi j / m, sent to
 // R^3 by the stereographic projection from the point (0, i) of the 3-sphere.
 func Fibre(c complex128, t float64, m int) [][3]float64 {
