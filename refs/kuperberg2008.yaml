@@ -1,0 +1,13 @@
+key: kuperberg2008
+type: article
+authors: [Greg Kuperberg]
+title: "From the Mahler Conjecture to Gauss Linking Integrals"
+journal: Geometric and Functional Analysis
+volume: 18
+number: 3
+year: 2008
+pages: 870-892
+doi: 10.1007/s00039-008-0669-4
+arxiv: "math/0610904"
+open: true
+note: Gives a lower bound for the volume product of a convex body and its polar with Gauss linking integrals, and uses the Rogers-Shephard inequality for bodies that need not be symmetric.

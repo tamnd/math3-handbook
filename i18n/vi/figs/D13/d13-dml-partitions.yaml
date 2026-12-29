@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-dml-partitions.py in Vietnamese.
+alt:
+  d13-dml-partitions: "15 phân hoạch của tập 1, 2, 3, 4, xếp thành bốn hàng theo hạng. Hàng dưới cùng chứa phân hoạch thành các điểm riêng lẻ. Hàng thứ hai chứa sáu phân hoạch có một khối gồm hai điểm: 12, 13, 14, 23, 24 và 34. Hàng thứ ba chứa bảy phân hoạch: bốn phân hoạch có một khối gồm ba điểm và ba phân hoạch có hai khối, mỗi khối gồm hai điểm, 12|34, 13|24 và 14|23. Hàng trên cùng chứa phân hoạch có một khối. Các đường thẳng nối mỗi phân hoạch với các phân hoạch mà nó làm mịn trong một bước. Phân hoạch dưới cùng, phân hoạch trên cùng, 12|34 và 13|24 được đánh dấu."

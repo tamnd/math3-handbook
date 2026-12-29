@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-intl-opening.py in Vietnamese.
+'$x$ invertible': '$x$ khả nghịch'
+'neither zero nor invertible': 'không bằng không, cũng không khả nghịch'
+alt:
+  f10-intl-opening: "Một hệ trục với đường thẳng y = x đi qua gốc tọa độ. Một chấm đánh dấu không điểm tại gốc tọa độ. Dưới trục, một khoảng đậm từ 0,7 đến 1,8 mang nhãn x khả nghịch. Thấp hơn nữa, một khoảng đậm từ -0,5 đến 0,6 bao quanh gốc tọa độ có nhãn không bằng không, cũng không khả nghịch ở bên phải."

@@ -1,0 +1,5 @@
+# The labels of figs/G26/g26-brmk-rectangles.py in Vietnamese.
+'area 4 each': 'đều có diện tích 4'
+'area 25': 'diện tích 25'
+alt:
+  g26-brmk-rectangles: "Hai hình vẽ. Bên trái: một hình chữ nhật cao A có chiều rộng 1 và chiều cao 4 và một hình chữ nhật rộng B có chiều rộng 4 và chiều cao 1, cả hai có một đỉnh tại gốc tọa độ, nên chúng cắt nhau theo một hình vuông đơn vị. Bên phải: tổng A + B, một hình vuông cạnh 5, với A ở góc dưới bên trái và một bản sao của B dọc theo cạnh trên."

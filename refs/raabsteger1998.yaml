@@ -1,0 +1,12 @@
+key: raabsteger1998
+type: inproceedings
+authors: [Martin Raab, Angelika Steger]
+title: "\"Balls into Bins\": A Simple and Tight Analysis"
+booktitle: "Randomization and Approximation Techniques in Computer Science (RANDOM 98)"
+series: Lecture Notes in Computer Science 1518
+publisher: Springer
+year: 1998
+pages: 159-170
+doi: 10.1007/3-540-49543-6_13
+open: false
+note: The maximum load of m balls thrown into n bins, with the first and second terms, for every range of m from n/polylog(n) up.

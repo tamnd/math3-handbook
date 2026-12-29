@@ -23,8 +23,8 @@ OVAL = np.stack([2.7 + 1.35 * np.cos(T), 1.0 + 0.92 * np.sin(T)], axis=1)
 assert all(((x - 2.7) / 1.35) ** 2 + ((y - 1.0) / 0.92) ** 2 < 1 for x, y in np.vstack([L, R]))
 MATCH = {"refl": (0, 1), "exch": (1, 0)}
 assert all(MATCH["refl"][b] == b for b in (0, 1)) and all(MATCH["exch"][b] != b for b in (0, 1))
-ALT = ("A shaded oval labelled U zero with a point labelled 2 near its bottom. Two loops in the shape of "
-       "petals start and end at the point: the left one is labelled refl of 2, the right one ua of exch. At the far "
+ALT = ("A shaded oval labeled U zero with a point labeled 2 near its bottom. Two loops in the shape of "
+       "petals start and end at the point: the left one is labeled refl of 2, the right one ua of exch. At the far "
        "left, a small picture has two dots 0 and 1 joined by two parallel arrows to two dots 0 and 1. At the far "
        "right, the same picture has crossed arrows, from 0 to 1 and from 1 to 0.")
 

@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-brk-width.py in Vietnamese.
+alt:
+  d13-brk-width: "Một lưới vuông ba nhân ba điểm. Trục ngang đếm các phần tử của một tập dưới trong số a và b, trục đứng đếm các phần tử của nó trong số c và d. Tám điểm được tô đặc và ghi nhãn bằng các tập dưới: tập rỗng tại (0, 0), {a} tại (1, 0), {c} tại (0, 1), {a, c} tại (1, 1), {c, d} tại (0, 2), {a, c, d} tại (1, 2), {a, b, c} tại (2, 1) và {a, b, c, d} tại (2, 2). Điểm (2, 0) là một hình tròn rỗng."
