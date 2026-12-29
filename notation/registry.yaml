@@ -3539,6 +3539,9 @@ symbols:
         meaning: 'the norm of a form in the L^2 space with the weight \varphi, as \lVert f \rVert_\varphi'
       - scope: D9/06-hypercontractivity
         meaning: 'the p-norm of a function on the cube for the uniform measure, as \lVert f \rVert_p = (E |f(x)|^p)^{1/p}'
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the local norm of h at a point x for a self-concordant function phi, as \lVert h \rVert_x, the square root of h^T \nabla^2 \phi(x) h'
+        concept: local-norm
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -6454,6 +6457,8 @@ symbols:
       - scope: N23/13-jackson-and-bernstein
         meaning: 'the modulus of continuity of a function f, as \omega(f, \delta)'
         concept: modulus-of-continuity
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the function omega(r) = r - log(1 + r) of the bounds for self-concordant functions, with omega_*(r) = -r - log(1 - r) for r < 1'
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -6478,6 +6483,9 @@ symbols:
       - scope: D13/07-order-complexes
         meaning: 'the label of a cover $x \lessdot y$, as \lambda(x, y), and the word of a maximal chain $c$, as \lambda(c)'
         concept: el-labelling
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the Newton decrement lambda(x) of a self-concordant function phi, the square root of \nabla \phi(x)^T \nabla^2 \phi(x)^{-1} \nabla \phi(x)'
+        concept: newton-decrement
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -7064,6 +7072,9 @@ symbols:
         meaning: 'the largest diagonal group, the normalizer of T^k in the symmetric group of the cosets of the standard diagonal, as W(T, k)'
       - scope: D9/08-sharp-thresholds
         meaning: 'the threshold window p_{1 - eps} - p_eps of an up-set, as W(\varepsilon)'
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the Dikin ellipsoid of a self-concordant function at x, the set of y with \lVert y - x \rVert_x < r, as W(x, r), with W(x) = W(x, 1)'
+        concept: dikin-ellipsoid
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -15482,6 +15493,9 @@ symbols:
         meaning: 'the length of the nonce in counter mode'
       - scope: G16/10-non-squeezing
         meaning: 'the least of the numbers \varepsilon, 1/2 and (\pi + \varepsilon)/M^2'
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the parameter of a self-concordant barrier'
+        concept: barrier-parameter
   - latex: '\chi'
     meaning: the function whose gradient changes the vector potential of a magnetic field
     volume: C8
@@ -15998,6 +16012,8 @@ symbols:
     local:
       - scope: G9/06-morse-theory
         meaning: the sum of the weights of the paths of a discrete gradient from a critical cell sigma to a critical cell tau, as n(\sigma, \tau)
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the Newton step of a self-concordant function phi at x, as n(x) = -\nabla^2 \phi(x)^{-1} \nabla \phi(x)'
   - latex: 'w_0'
     meaning: the longest element of the Weyl group
     concept: longest-element
@@ -19187,6 +19203,10 @@ symbols:
   - latex: '\pi_{.}(.)'
     meaning: 'the homotopy classes of maps from the n-sphere to a space X, as \pi_n(X)'
     volume: G9
+    local:
+      - scope: C17/11-self-concordant-barriers
+        meaning: 'the Minkowski function of the set Q at the point x, as \pi_x(y), the infimum of the t > 0 with x + (y - x)/t in Q'
+        concept: minkowski-functional
   # F9 Forcing, Chapter 1
   - latex: '\varphi^M'
     meaning: the relativization of a formula \varphi to a class M, with all quantifiers bounded by M
@@ -22971,6 +22991,15 @@ symbols:
   - latex: '\operatorname{mult}_{.}(.)'
     meaning: 'the number of zero eigenvalues of x for a hyperbolic polynomial p, as \operatorname{mult}_p(x)'
     concept: hyperbolic-polynomial
+    volume: C17
+  # C17 Convex Analysis, Chapter 11
+  - latex: 'x_\phi'
+    meaning: 'the analytic centre of a bounded open convex set for the self-concordant barrier \phi, the minimizer of \phi'
+    concept: analytic-centre
+    volume: C17
+  - latex: '\phi_*'
+    meaning: 'the conjugate barrier of a logarithmically homogeneous barrier \phi, as \phi_*(s), the supremum of -<s, x> - \phi(x) over the interior of the cone'
+    concept: conjugate-barrier
     volume: C17
   # F10 Topos Theory, Chapter 1
   - latex: 'f_!'

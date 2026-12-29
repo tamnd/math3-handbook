@@ -1,0 +1,9 @@
+key: nemirovski1996
+type: report
+authors: [Arkadi Nemirovski]
+title: Interior point polynomial time methods in convex programming
+series: Lecture notes, spring semester 1996
+year: 1996
+url: https://www2.isye.gatech.edu/~nemirovs/Lect_IPM.pdf
+open: true
+note: 'Lecture notes of spring 1996 that follow the book of Nesterov and Nemirovski. They state without proof that a closed convex domain in R^n without lines has the universal barrier, a constant times the logarithm of the volume of the polar, with parameter O(n) (Chapter 3, item VIII; Section 16.2.1).'

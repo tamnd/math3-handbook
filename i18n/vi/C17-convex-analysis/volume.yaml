@@ -16,7 +16,9 @@ chapters:
   - 08-conic-programs
   - 09-conic-duality
   - 10-hyperbolic-polynomials
+  - 11-self-concordant-barriers
+  - 12-path-following
 source: content/C17-convex-analysis/volume.yaml
-source_hash: "13dfdfbc"
+source_hash: "2189dc34"
 translator: agent
 reviewed_by: ""
