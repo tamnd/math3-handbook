@@ -1,7 +1,7 @@
 ---
 title: "Sự tách"
 source: content/G26-convex-geometry/01-helly/06-cvxh-separation.md
-source_hash: "bc8a9dfe"
+source_hash: "8339851a"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Với các tập $X$ và $Y$, viết $X - Y$ cho tập các hiệu $x - y$. Nế
 2. Các tập rời nhau có các phần trong tương đối rời nhau, nên phần 3 dưới đây áp dụng được.
 3. Đặt $A' = \operatorname{relint} A$ và $B' = \operatorname{relint} B$. Chúng là tập lồi theo @lem:cvxh-segment, và khác rỗng theo @prop:cvxh-relative-interior. Vậy $D = A' - B'$ là tập lồi, và $0 \notin D$. Gọi $V$ là bao tuyến tính của $D$. Tập $D + V^\perp$ là tập lồi và không chứa $0$: nếu $d + w = 0$ với $d \in D$ và $w \in V^\perp$, thì $d = -w \in V \cap V^\perp = \{0\}$. Theo @lem:cvxh-point-separation có $u \ne 0$ với $\langle u, d + w \rangle \ge 0$ với mọi $d \in D$ và $w \in V^\perp$. Vì có thể thay $w$ bằng $tw$ với mọi $t \in \mathbb{R}$, ta được $\langle u, w \rangle = 0$, nên $u \in (V^\perp)^\perp = V$ theo @thm:complement. Nếu $\langle u, d \rangle = 0$ với mọi $d \in D$, thì $u \perp V$, nên $u = 0$. Do đó $\langle u, a \rangle \ge \langle u, b \rangle$ với mọi $a \in A'$ và $b \in B'$, với bất đẳng thức ngặt cho một cặp nào đó. Chọn $c$ với $\inf_{A'} \langle u, a \rangle \ge c \ge \sup_{B'} \langle u, b \rangle$. Các bất đẳng thức được giữ khi chuyển sang bao đóng, và theo @prop:cvxh-closure các bao đóng chứa $A$ và $B$. Hai điểm của một cặp có bất đẳng thức ngặt không cùng nằm trong $H$.
 
-Với chiều ngược lại, cho $H$ tách thực sự $A$ và $B$, và giả sử $z \in \operatorname{relint} A \cap \operatorname{relint} B$. Khi đó $\langle u, z \rangle = c$. Cho $a \in A$. Với $\varepsilon > 0$ nhỏ, điểm $z - \varepsilon(a - z)$ nằm trong $A$, nên $c - \varepsilon(\langle u, a \rangle - c) \ge c$. Vậy $\langle u, a \rangle \le c$, và do đó $a \in H$. Tương tự $B \subseteq H$, trái với tính thực sự của sự tách.
+Với chiều ngược lại, cho $H$ tách thực sự $A$ và $B$, và giả sử $z \in \operatorname{relint} A \cap \operatorname{relint} B$. Khi đó $\langle u, z \rangle = c$. Cho $a \in A$. Với $\varepsilon > 0$ nhỏ, điểm $z - \varepsilon(a - z)$ nằm trong $A$, nên $c - \varepsilon(\langle u, a \rangle - c) \ge c$. Vậy $\langle u, a \rangle \le c$, và do đó $a \in H$. Tương tự $B \subseteq H$, trái với giả thiết rằng $H$ tách thực sự $A$ và $B$.
 :::
 
 Phần 3 cho phép $A$ và $B$ cùng nằm trong một siêu phẳng $H_0$. Khi đó $H_0$ không tách thực sự chúng, nhưng một siêu phẳng khác có thể làm được. Các đoạn thẳng $[0, 1] \times \{0\}$ và $[1, 2] \times \{0\}$ nằm trên trục $x$, và đường thẳng $x = 1$ tách thực sự chúng.

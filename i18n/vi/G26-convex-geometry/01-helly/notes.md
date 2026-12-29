@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G26-convex-geometry/01-helly/notes.md
-source_hash: "5ad290ae"
+source_hash: "d98174d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Carathéodory chứng minh rằng một điểm của bao lồi của một tậ
 
 ## Định lý Tverberg tôpô
 
-Bárány và Soberón phát biểu nó như sau, với các ký hiệu của họ [@baranysoberon2018, Theorem 2.2]. Cho $N = (r - 1)(d + 1)$, cho $r$ là một lũy thừa của số nguyên tố, và cho $f$ là một ánh xạ liên tục từ khung $d$ chiều của đơn hình $\Delta_N$ vào $\mathbb{R}^d$. Khi đó có các mặt rời nhau $F_1, \dots, F_r$ của $\Delta_N$ có các ảnh $f(F_j)$ có một điểm chung. Sau định lý, họ thuật lại những điều sau. Bárány, Shlosman và Szűcs chứng minh trường hợp $r$ nguyên tố vào năm 1981, và Özaydin chứng minh trường hợp lũy thừa của số nguyên tố vào năm 1987. Frick tìm được các phản ví dụ cho mỗi $r$ không phải là lũy thừa của số nguyên tố. Ví dụ của ông có $r = 6$ và $d = 19$.
+Bárány và Soberón phát biểu nó như sau, với các ký hiệu của họ [@baranysoberon2018, Theorem 2.2]. Cho $N = (r - 1)(d + 1)$, cho $r$ là một lũy thừa của số nguyên tố, và cho $f$ là một ánh xạ liên tục từ khung $d$ chiều của đơn hình $\Delta_N$ có số chiều $N$ vào $\mathbb{R}^d$. Khi đó có các mặt rời nhau $F_1, \dots, F_r$ của $\Delta_N$ sao cho các ảnh $f(F_j)$ có một điểm chung. Sau định lý, họ thuật lại những điều sau. Bárány, Shlosman và Szűcs chứng minh trường hợp $r$ nguyên tố vào năm 1981, và Özaydin chứng minh trường hợp lũy thừa của số nguyên tố vào năm 1987. Frick tìm được các phản ví dụ cho mỗi $r$ không phải là lũy thừa của số nguyên tố. Ví dụ của ông có $r = 6$ và $d = 19$.
 
 ## Đi tiếp từ đây
 

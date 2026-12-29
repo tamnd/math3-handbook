@@ -178,7 +178,7 @@ Cho $r \ge 2$, và cho $v_0, \dots, v_n$ độc lập afin. Lấy mỗi $v_k$ đ
 :::
 
 ::: solution exr:cvxh-kirchberger-sharp
-Đặt $v_0 = -(e_1 + \dots + e_n)$ và $v_k = e_k$ với $k = 1, \dots, n$. Như với các vectơ $w_j$ trong @sec:cvxh-tverberg, các hệ thức tuyến tính duy nhất của chúng có các hệ số bằng nhau, nên chúng độc lập afin, và $\sum_k v_k = 0$. Đặt $P = \{0\}$ và $Q = \{v_0, \dots, v_n\}$.
+Đặt $v_0 = -(e_1 + \dots + e_n)$ và $v_k = e_k$ với $k = 1, \dots, n$. Như với các vectơ $w_j$ trong @sec:cvxh-tverberg, mọi hệ thức tuyến tính của chúng đều có các hệ số bằng nhau, nên chúng độc lập afin, và $\sum_k v_k = 0$. Đặt $P = \{0\}$ và $Q = \{v_0, \dots, v_n\}$.
 
 Không tách ngặt được hai tập này. Nếu $\langle u, 0 \rangle < c < \langle u, v_k \rangle$ với mọi $k$, thì trung bình $\langle u, 0 \rangle$ của các giá trị $\langle u, v_k \rangle$ lớn hơn $c$, mâu thuẫn.
 
@@ -202,7 +202,7 @@ Viết $x <_{\mathrm{lex}} y$ nếu tọa độ đầu tiên mà tại đó $x$ 
 
 Bước 1. Với mỗi $m$, tập $L_m = \{x : x <_{\mathrm{lex}} m\}$ là tập lồi. Cho $x, y \in L_m$ và $z = (1 - t)x + ty$ với $0 < t < 1$. Gọi $i$ là tọa độ đầu tiên mà tại đó $x$ hoặc $y$ khác $m$. Trước $i$, các tọa độ của $z$ và $m$ bằng nhau. Tại $i$ ta có $x_i \le m_i$ và $y_i \le m_i$, vì cả hai điểm đều nhỏ hơn $m$, và một trong hai bất đẳng thức là ngặt. Vậy $z_i < m_i$ và $z <_{\mathrm{lex}} m$.
 
-Bước 2. Cho $S$ là một họ gồm $n + 1$ tập trong số các tập đã cho có một điểm chung, và gọi $m$ là điểm nhỏ nhất của $\bigcap S$. Họ gồm $n + 2$ tập lồi là các tập của $S$ và $L_m$ không có điểm chung. Theo @thm:cvxh-helly, có $n + 1$ tập trong số đó không có điểm chung. Các tập này gồm cả $L_m$, vì các tập của $S$ có điểm chung. Vậy có $n$ tập của $S$ tạo thành một họ $T$ với $\bigcap T \cap L_m = \varnothing$. Vì $m \in \bigcap T$, điểm $m$ cũng là điểm nhỏ nhất của $\bigcap T$. Vậy $S = T \cup \{C_i\}$, trong đó $C_i$ chứa điểm nhỏ nhất của $\bigcap T$.
+Bước 2. Cho $S$ là một họ gồm $n + 1$ tập trong số các tập đã cho, sao cho các tập của $S$ có một điểm chung, và gọi $m$ là điểm nhỏ nhất của $\bigcap S$. Họ gồm $n + 2$ tập lồi là các tập của $S$ và $L_m$ không có điểm chung. Theo @thm:cvxh-helly, có $n + 1$ tập trong số đó không có điểm chung. Các tập này gồm cả $L_m$, vì các tập của $S$ có điểm chung. Vậy có $n$ tập của $S$ tạo thành một họ $T$ với $\bigcap T \cap L_m = \varnothing$. Vì $m \in \bigcap T$, điểm $m$ cũng là điểm nhỏ nhất của $\bigcap T$. Vậy $S = T \cup \{C_i\}$, trong đó $C_i$ chứa điểm nhỏ nhất của $\bigcap T$.
 
 Bước 3. Gán cho mỗi họ $S$ trong số ít nhất $\alpha\binom{N}{n + 1}$ họ một họ $T$ như vậy. Có $\binom{N}{n}$ họ $T$, nên có một họ $T$ được gán cho ít nhất
 $$\alpha\binom{N}{n + 1}\Big/\binom{N}{n} = \frac{\alpha(N - n)}{n + 1}$$

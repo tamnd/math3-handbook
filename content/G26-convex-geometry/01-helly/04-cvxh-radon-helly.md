@@ -70,7 +70,7 @@ For the square it finds the point $(1, 1)$ again, and for the triangle with its 
 Look at four convex sets $C_1, \dots, C_4$ in the plane, of which each three meet. For each $i$ choose a point $x_i$ in the three sets $C_j$ with $j \ne i$. The four points have a Radon partition, say $\{x_1, x_3\}$ and $\{x_2, x_4\}$, and a Radon point $p$ (@fig:cvxh-helly). Both $x_1$ and $x_3$ lie in $C_2$ and in $C_4$, so the segment between them lies there too, and $p \in C_2 \cap C_4$. In the same way $p \in C_1 \cap C_3$. So $p$ lies in all four sets.
 
 ::: figure fig:cvxh-helly {fig=g26-cvxh-helly width=0.6}
-The proof of Helly's theorem for four sets in the plane. The point $x_i$ lies in each set except perhaps $C_i$. The four triangles are the sets $\operatorname{conv}\{x_j : j \ne i\}$, the least convex sets that the proof allows. Their edges are drawn a little inside, so that all of them can be seen. The Radon point $p$ of the four points lies in all four.
+The proof of Helly's theorem for four sets in the plane. The point $x_i$ lies in each set except perhaps $C_i$. The four triangles are the sets $C_i = \operatorname{conv}\{x_j : j \ne i\}$, the least convex sets that the proof allows. Their edges are drawn a little inside, so that all of them can be seen. The Radon point $p$ of the four points lies in all four.
 :::
 
 ::: theorem thm:cvxh-helly (Helly's theorem) {lean="none: Mathlib has it as Convex.helly_theorem"}

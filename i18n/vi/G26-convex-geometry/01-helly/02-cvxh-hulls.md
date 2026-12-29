@@ -38,16 +38,16 @@ Tập $x_0 + W$ là tập đóng. Theo @thm:complement ta có $W = (W^\perp)^\pe
 
 Số chiều $\dim A$ của một tập khác rỗng $A$ là $\dim W$. Ta đặt $\dim \varnothing = -1$. Trong chương này ta dùng nó chủ yếu cho một tập lồi $C$, và khi đó $\dim C$ là số chiều của bao afin của $C$. Một đoạn thẳng trong $\mathbb{R}^3$ có số chiều $1$, và một tam giác có số chiều $2$.
 
-Các điểm $x_0, \dots, x_k$ là độc lập afin nếu các số $\mu_0, \dots, \mu_k$ duy nhất thỏa
+Các điểm $x_0, \dots, x_k$ là độc lập afin nếu các số $\mu_0, \dots, \mu_k$ thỏa
 $$\sum_{i=0}^{k} \mu_i x_i = 0 \quad \text{và} \quad \sum_{i=0}^{k} \mu_i = 0$$
-là $\mu_0 = \dots = \mu_k = 0$. Một họ $(\mu_i)$ có hai tổng này bằng $0$ là một hệ thức afin của các điểm. Vì $\sum_i \mu_i (x_i, 1) = (\sum_i \mu_i x_i, \sum_i \mu_i)$, các điểm độc lập afin khi và chỉ khi các vectơ $(x_i, 1) \in \mathbb{R}^{n+1}$ độc lập tuyến tính. Chúng cũng độc lập afin khi và chỉ khi $x_1 - x_0, \dots, x_k - x_0$ độc lập tuyến tính: một hệ thức $\sum_{i \ge 1} \mu_i (x_i - x_0) = 0$ chính là hệ thức afin với $\mu_0 = -\sum_{i \ge 1} \mu_i$. Chẳng hạn, $(0, 0)$, $(1, 0)$ và $(0, 1)$ độc lập afin, nhưng $(0, 0)$, $(1, 1)$ và $(2, 2)$ thì không.
+chỉ có thể là $\mu_0 = \dots = \mu_k = 0$. Một họ $(\mu_i)$ có hai tổng này bằng $0$ là một hệ thức afin của các điểm. Vì $\sum_i \mu_i (x_i, 1) = (\sum_i \mu_i x_i, \sum_i \mu_i)$, các điểm độc lập afin khi và chỉ khi các vectơ $(x_i, 1) \in \mathbb{R}^{n+1}$ độc lập tuyến tính. Chúng cũng độc lập afin khi và chỉ khi $x_1 - x_0, \dots, x_k - x_0$ độc lập tuyến tính: một hệ thức $\sum_{i \ge 1} \mu_i (x_i - x_0) = 0$ chính là hệ thức afin với $\mu_0 = -\sum_{i \ge 1} \mu_i$. Chẳng hạn, $(0, 0)$, $(1, 0)$ và $(0, 1)$ độc lập afin, nhưng $(0, 0)$, $(1, 1)$ và $(2, 2)$ thì không.
 
 ::: lemma lem:cvxh-affine-relation (Quá nhiều điểm thì có một hệ thức afin) {lean="none: một bước ngắn của đại số tuyến tính"}
 Cho $x_1, \dots, x_m$ nằm trong một không gian con afin $x_0 + W$ của $\mathbb{R}^n$ với $\dim W = d$, và cho $m \ge d + 2$. Khi đó các điểm có một hệ thức afin $(\mu_i)$ trong đó không phải mọi $\mu_i$ đều bằng $0$. Nói riêng, mỗi $m \ge n + 2$ điểm của $\mathbb{R}^n$ có một hệ thức như vậy.
 :::
 
 ::: proof
-$m - 1 \ge d + 1$ vectơ $x_2 - x_1, \dots, x_m - x_1$ nằm trong $W$. Theo @thm:exchange, một không gian có số chiều $d$ không có $d + 1$ vectơ độc lập tuyến tính. Vậy các vectơ này phụ thuộc tuyến tính, và theo nhận xét ở trên, các điểm không độc lập afin.
+Có $m - 1 \ge d + 1$ vectơ $x_2 - x_1, \dots, x_m - x_1$, và chúng nằm trong $W$. Theo @thm:exchange, một không gian có số chiều $d$ không có $d + 1$ vectơ độc lập tuyến tính. Vậy các vectơ này phụ thuộc tuyến tính, và theo nhận xét ở trên, các điểm không độc lập afin.
 :::
 
 Bây giờ cho $A$ khác rỗng với $\dim A = k$, và cố định $x_0 \in A$. Chọn các điểm $x_1, \dots, x_j \in A$ sao cho $x_1 - x_0, \dots, x_j - x_0$ độc lập tuyến tính và $j$ lớn nhất có thể. Theo @thm:exchange ta có $j \le k$. Mỗi $a - x_0$ với $a \in A$ nằm trong bao tuyến tính của các vectơ này, vì nếu không thì @prop:add-vector sẽ cho một danh sách dài hơn. Vậy các vectơ này sinh ra $W$, chúng là một cơ sở, và $j = k$. Do đó $A$ chứa $k + 1$ điểm độc lập afin, và $\operatorname{aff}\{x_0, \dots, x_k\} = x_0 + W = \operatorname{aff} A$.

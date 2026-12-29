@@ -1,7 +1,7 @@
 ---
 title: "Màu sắc và định lý Tverberg"
 source: content/G26-convex-geometry/01-helly/08-cvxh-tverberg.md
-source_hash: "b9b6edaa"
+source_hash: "68b877fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Cho $A_0, \dots, A_n \subseteq \mathbb{R}^n$, và cho $q \in \operatorname{conv}
 ::: proof
 Dời $q$ về $0$. Theo @thm:cvxh-caratheodory có các tập hữu hạn $B_i \subseteq A_i$ với $0 \in \operatorname{conv} B_i$. Có hữu hạn cách chọn $b_0 \in B_0, \dots, b_n \in B_n$. Mỗi cách chọn cho một tập cầu vồng $R = \{b_0, \dots, b_n\}$, và một số $b_i$ có thể trùng nhau. Mỗi $\operatorname{conv} R$ là tập compact theo @cor:cvxh-hull-compact. Lấy một cách chọn có khoảng cách $\delta$ từ $0$ đến $\operatorname{conv} R$ nhỏ nhất, và giả sử $\delta > 0$.
 
-Gọi $p$ là điểm của $\operatorname{conv} R$ gần $0$ nhất. Theo @prop:cvxh-nearest, $\langle p, y \rangle \ge |p|^2$ với mọi $y \in \operatorname{conv} R$. Viết $p = \sum_i \lambda_i b_i$ với $\lambda_i \ge 0$. Trung bình của các số $\langle p, b_i \rangle$ với các trọng số $\lambda_i$ là $|p|^2$, và không số nào nhỏ hơn $|p|^2$. Vậy mỗi $b_i$ với $\lambda_i > 0$ nằm trong siêu phẳng $H = \{x : \langle p, x \rangle = |p|^2\}$. Khi đó $p \in \operatorname{conv}(R \cap H)$, và $\operatorname{aff}(R \cap H)$ có số chiều nhiều nhất là $n - 1$. Theo @thm:cvxh-caratheodory, $p$ là một tổ hợp lồi của nhiều nhất $n$ điểm của $R$. Với mỗi điểm trong số này, ta cố định một chỉ số $i$ với $b_i$ bằng điểm đó. Còn lại ít nhất một chỉ số $j$, và $p \in \operatorname{conv}\{b_i : i \ne j\}$.
+Gọi $p$ là điểm của $\operatorname{conv} R$ gần $0$ nhất. Theo @prop:cvxh-nearest, $\langle p, y \rangle \ge |p|^2$ với mọi $y \in \operatorname{conv} R$. Viết $p = \sum_i \lambda_i b_i$ với $\lambda_i \ge 0$ và $\sum_i \lambda_i = 1$. Trung bình của các số $\langle p, b_i \rangle$ với các trọng số $\lambda_i$ là $|p|^2$, và không số nào nhỏ hơn $|p|^2$. Vậy mỗi $b_i$ với $\lambda_i > 0$ nằm trong siêu phẳng $H = \{x : \langle p, x \rangle = |p|^2\}$. Khi đó $p \in \operatorname{conv}(R \cap H)$, và $\operatorname{aff}(R \cap H)$ có số chiều nhiều nhất là $n - 1$. Theo @thm:cvxh-caratheodory, $p$ là một tổ hợp lồi của nhiều nhất $n$ điểm của $R$. Với mỗi điểm trong số này, ta cố định một chỉ số $i$ với $b_i$ bằng điểm đó. Còn lại ít nhất một chỉ số $j$, và $p \in \operatorname{conv}\{b_i : i \ne j\}$.
 
 Vì $0 \in \operatorname{conv} B_j$ và $\langle p, 0 \rangle = 0$, có một $b \in B_j$ với $\langle p, b \rangle \le 0$. Đặt $b$ vào chỗ của $b_j$. Bao lồi của tập cầu vồng mới chứa $p$ và $b$. Với $0 < t \le 1$,
 $$|p + t(b - p)|^2 = |p|^2 + 2t\langle p, b - p \rangle + t^2|b - p|^2,$$

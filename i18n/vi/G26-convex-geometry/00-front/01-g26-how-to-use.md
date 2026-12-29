@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/G26-convex-geometry/00-front/01-g26-how-to-use.md
-source_hash: "5ca7c766"
+source_hash: "67037006"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong cả hai trường hợp, kết quả là một đa thức theo $r$. Hệ 
 
 Bây giờ hãy chia mỗi hệ số cho hệ số nhị thức ở vị trí của nó. Hình vuông cho các số $1, 2, \pi$, và hình lập phương cho $1, 2, \pi, \frac{4\pi}{3}$. Hãy nhìn ba số đứng cạnh nhau trong một dãy như vậy. Bình phương của số ở giữa ít nhất bằng tích của hai số kia:
 $$ 2^2 \ge 1 \cdot \pi , \qquad \pi^2 \ge 2 \cdot \frac{4\pi}{3} . $$
-Bất đẳng thức thứ hai nói rằng $9.87 \ge 8.38$. Đây không phải là sự tình cờ. Lấy một vật thể lồi $K$ bất kỳ có điểm trong ở trong không gian, và gọi $c_0, c_1, c_2, c_3$ là bốn số của nó. Khi đó $c_1^2 \ge c_0 c_2$ và $c_2^2 \ge c_1 c_3$.
+Bất đẳng thức thứ hai nói rằng $9.87 \ge 8.38$. Đây không phải là sự tình cờ. Lấy một vật thể lồi $K$ bất kỳ trong không gian có điểm trong, và gọi $c_0, c_1, c_2, c_3$ là bốn số của nó. Khi đó $c_1^2 \ge c_0 c_2$ và $c_2^2 \ge c_1 c_3$.
 
 Điều này dùng để làm gì? Ở đây $c_0$ là thể tích $V$, $c_1$ là một phần ba diện tích mặt $S$, và $c_3 = \frac{4\pi}{3}$. Hai bất đẳng thức cho
 $$ c_1^4 \ge c_0^2 c_2^2 \ge c_0^2 c_1 c_3 , \qquad \text{nên} \qquad S^3 \ge 36 \pi V^2 . $$
@@ -23,12 +23,12 @@ Với hình cầu, hai vế bằng nhau. Vậy trong mọi vật thể lồi có
 Bất đẳng thức $c_j^2 \ge c_{j-1} c_{j+1}$ là một trường hợp của bất đẳng thức Alexandrov-Fenchel. Dạng tổng quát có $n$ vật thể khác nhau trong $\mathbb{R}^n$, chứ không chỉ có $K$ và một hình cầu. Đó là cột mốc của cuốn sách. @fig:g26-chapter-graph cho thấy con đường dẫn tới nó và những gì theo sau.
 
 ::: figure fig:g26-chapter-graph {fig=g26-front-chapter-graph width=0.95}
-Mười hai chương của cuốn sách này, với tiêu đề ngắn, trong các khung của bốn phần. Các Chương 1 đến 7, được tô đậm, có những mục nằm trên lộ trình ngắn nhất tới cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng những chương mà từ đó có một chuỗi mũi tên dẫn tới nó. Hình chỉ vẽ những mũi tên không suy ra được từ một chuỗi các mũi tên khác. Thường chỉ cần một vài mục của chương trước. Chẳng hạn, Chương 7 chỉ dùng Mục 4.4 của Chương 4.
+Mười hai chương của cuốn sách này, với tiêu đề ngắn, trong các khung của bốn phần. Các Chương 1 đến 7, được tô bóng, có những mục nằm trên lộ trình ngắn nhất tới cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng những chương mà từ đó có một chuỗi mũi tên dẫn tới nó. Hình chỉ vẽ những mũi tên không suy ra được từ một chuỗi các mũi tên khác. Thường chỉ cần một vài mục của chương trước. Chẳng hạn, Chương 7 chỉ dùng Mục 4.4 của Chương 4.
 :::
 
 ## Vì sao nên đọc
 
-Tập lồi rất dễ định nghĩa: cùng với hai điểm, nó chứa cả đoạn thẳng nối chúng. Chỉ một điều kiện này đã có những hệ quả mạnh. Cho bốn hình tròn trong mặt phẳng sao cho ba hình bất kỳ có một điểm chung. Khi đó cả bốn có một điểm chung. Bây giờ lấy hai mươi vectơ đơn vị cùng với hai mươi số dương. Chúng là các pháp tuyến và diện tích của các mặt tối đa của một đa diện lồi, ngay khi một tổng vectơ bằng 0 và các vectơ sinh ra cả không gian. Không có đa diện lồi nào khác có cùng danh sách, trừ các ảnh tịnh tiến của nó.
+Tập lồi rất dễ định nghĩa: cùng với hai điểm, nó chứa cả đoạn thẳng nối chúng. Chỉ một điều kiện này đã có những hệ quả mạnh. Cho bốn hình tròn trong mặt phẳng sao cho ba hình bất kỳ có một điểm chung. Khi đó cả bốn có một điểm chung. Bây giờ lấy hai mươi vectơ đơn vị cùng với hai mươi số dương. Chúng là các pháp tuyến và diện tích của các mặt tối đa của một đa diện lồi, miễn là một tổng vectơ bằng 0 và các vectơ sinh ra cả không gian. Không có đa diện lồi nào khác có cùng danh sách, trừ các ảnh tịnh tiến của nó.
 
 Phương pháp luôn như nhau. Ta thay một vật thể bằng một hàm trên mặt cầu, hàm tựa của nó. Hàm này cho giá trị lớn nhất của một hàm tuyến tính trên vật thể. Tổng của hai vật thể trở thành tổng của hai hàm. Khi đó thể tích có dáng điệu như một đa thức, và ta tính toán với các vật thể như tính toán với các số.
 
@@ -45,7 +45,7 @@ Khi học xong cuốn sách, bạn có thể:
 - chứng minh rằng một dãy số là lõm loga, bằng cách viết nó qua các thể tích hỗn hợp;
 - chứng minh bất đẳng thức đẳng chu theo hai cách, và tìm trường hợp dấu bằng xảy ra;
 - tìm ellipsoid lớn nhất trong một vật thể, và kiểm tra nó bằng các điểm tiếp xúc;
-- tìm tâm tốt nhất cho một vật thể cực, và chặn một tích thể tích từ phía trên và, với một số vật thể, từ phía dưới;
+- tìm tâm tốt nhất cho một vật thể cực, và chặn trên một tích thể tích và, với một số vật thể, chặn dưới nó;
 - dựng một đa diện lồi từ các pháp tuyến và diện tích của các mặt tối đa của nó;
 - chứng minh rằng không tứ diện đều nào có thể được cắt thành những mảnh ghép lại thành một hình lập phương;
 - tính một trung bình trên mọi vị trí của một vật thể từ một vài con số.
@@ -81,7 +81,7 @@ Mỗi chương có cùng các phần.
 
 Cuốn sách phát biểu một số định lý mà không chứng minh, vì chứng minh của chúng cần những công cụ mà nó không có. Hai ví dụ là định lý Steinitz về đồ thị của các đa diện lồi trong không gian, và nghiệm trơn của bài toán Minkowski do Cheng và Yau tìm ra. Văn bản đánh dấu mỗi định lý như vậy bằng cụm từ “chỉ phát biểu”, nêu nguồn của nó, và nói rằng ở đây không có chứng minh. Không kết quả nào có chứng minh đầy đủ lại dựa vào một định lý chỉ được phát biểu.
 
-Khi văn bản nói rằng một câu hỏi còn mở, nó cho biết ngày tháng. Một bản thảo mà chưa phản biện nào đọc được nêu tên cùng ngày của nó, và không chứng minh nào của cuốn sách dùng nó.
+Khi văn bản nói rằng một câu hỏi còn mở, nó cho biết ngày tháng. Một bản thảo chưa được người phản biện nào đọc thì được nêu tên cùng với ngày của nó, và không chứng minh nào của cuốn sách dùng nó.
 
 ## Cách đọc
 

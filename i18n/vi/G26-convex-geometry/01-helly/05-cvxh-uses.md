@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Trung vị của $N$ số có ít nhất $N/2$ số ở mỗi phía, nếu ta đếm các số bằng nó ở cả hai phía. Trong $\mathbb{R}^n$ ta hỏi điều tương tự với các nửa không gian. Một nửa không gian đóng là một tập $\{x : \langle u, x \rangle \ge a\}$ với $u \ne 0$, và một nửa không gian mở là một tập $\{x : \langle u, x \rangle > a\}$ với $u \ne 0$. Phần bù của một nửa không gian đóng là một nửa không gian mở.
 
-Cho $x_1, \dots, x_N$ là các điểm của $\mathbb{R}^n$, trong đó cho phép các điểm trùng nhau và mỗi điểm được đếm theo số lần nó xuất hiện. Độ sâu của một điểm $q$ là số nhỏ nhất các chỉ số $i$ với $x_i \in H$, lấy trên mọi nửa không gian đóng $H$ chứa $q$. Một **điểm trung tâm** của các điểm là một điểm có độ sâu ít nhất $N/(n + 1)$.
+Cho $x_1, \dots, x_N$ là các điểm của $\mathbb{R}^n$, trong đó cho phép các điểm trùng nhau và mỗi điểm được đếm theo số lần nó xuất hiện. Độ sâu của một điểm $q$ là giá trị nhỏ nhất của số các chỉ số $i$ với $x_i \in H$, lấy trên mọi nửa không gian đóng $H$ chứa $q$. Một **điểm trung tâm** của các điểm là một điểm có độ sâu ít nhất $N/(n + 1)$.
 
 Lấy các đỉnh $x_1 = (0, 0)$, $x_2 = (2, 0)$, $x_3 = (0, 2)$ và $x_4 = (2, 2)$ của một hình vuông. Tâm $(1, 1)$ của nó là trung điểm của $x_1 x_4$ và của $x_2 x_3$. Nếu một nửa không gian đóng $H$ chứa trung điểm của hai điểm, thì nó chứa một trong hai điểm đó. Vậy $H$ chứa ít nhất hai đỉnh, và nửa mặt phẳng $\{(x, y) : x \ge 1\}$ chứa đúng hai đỉnh. Độ sâu của tâm là $2 \ge 4/3$.
 
@@ -23,7 +23,7 @@ Cho $x_1, \dots, x_N$ là các điểm của $\mathbb{R}^n$ với $N \ge 1$, và
 ::: proof
 Với một tập $U \subseteq \mathbb{R}^n$, gọi $m(U)$ là số các chỉ số $i$ với $x_i \in U$, và đặt $C_U = \operatorname{conv}\{x_i : x_i \in U\}$. Gọi $\mathcal{U}$ là họ gồm $\mathbb{R}^n$ và mọi nửa không gian mở $U$ với $m(U) > nN/(n + 1)$. Tập $C_U$ chỉ phụ thuộc vào các chỉ số trong $U$, nên chỉ có hữu hạn tập $C_U$ với $U \in \mathcal{U}$, nhiều nhất $2^N$ tập. Ta liệt kê chúng là $C_1, \dots, C_k$ và thêm các bản sao của $C_{\mathbb{R}^n}$ cho đến khi $k \ge n + 1$.
 
-$n + 1$ tập bất kỳ trong số này có điểm chung. Cho $U_1, \dots, U_{n+1} \in \mathcal{U}$. Mỗi $U_j$ bỏ sót ít hơn $N - nN/(n + 1) = N/(n + 1)$ chỉ số. Vậy ít hơn $N$ chỉ số bị một $U_j$ nào đó bỏ sót, và có một chỉ số $i$ với $x_i$ nằm trong mọi $U_j$. Khi đó $x_i$ nằm trong mọi $C_{U_j}$. Theo @thm:cvxh-helly có một điểm $c$ nằm trong mọi tập $C_U$. Nói riêng, $c \in C_{\mathbb{R}^n} = \operatorname{conv}\{x_1, \dots, x_N\}$.
+Bất kỳ $n + 1$ tập nào trong số này cũng có điểm chung. Cho $U_1, \dots, U_{n+1} \in \mathcal{U}$. Mỗi $U_j$ bỏ sót ít hơn $N - nN/(n + 1) = N/(n + 1)$ chỉ số. Vậy ít hơn $N$ chỉ số bị một $U_j$ nào đó bỏ sót, và có một chỉ số $i$ với $x_i$ nằm trong mọi $U_j$. Khi đó $x_i$ nằm trong mọi $C_{U_j}$. Theo @thm:cvxh-helly có một điểm $c$ nằm trong mọi tập $C_U$. Nói riêng, $c \in C_{\mathbb{R}^n} = \operatorname{conv}\{x_1, \dots, x_N\}$.
 
 Cho $H$ là một nửa không gian đóng với $c \in H$, và gọi $U$ là phần bù của nó, một nửa không gian mở. Giả sử $m(U) > nN/(n + 1)$. Khi đó $U \in \mathcal{U}$, và $c \in C_U \subseteq U$, vì $U$ là tập lồi. Điều này sai, nên $m(U) \le nN/(n + 1)$. Do đó $H$ chứa $x_i$ với ít nhất $N - nN/(n + 1) = N/(n + 1)$ chỉ số.
 :::
@@ -71,9 +71,9 @@ Kế hoạch có bốn bước.
 1. Một tập hữu hạn có một hình cầu nhỏ nhất chứa nó.
 2. Tâm của hình cầu này nằm trong bao lồi của các điểm trên biên của nó.
 3. Một tổng các bình phương cho cận đối với một tập hữu hạn.
-4. Định lý Helly cho các hình cầu cho cận đối với $A$.
+4. Áp dụng định lý Helly cho các hình cầu để có cận đối với $A$.
 
-Bước 1 đến 3. Cho $F = \{x_1, \dots, x_m\}$ là một tập hữu hạn với $|x_i - x_j| \le D$ với mọi $i, j$. Đặt $r(z) = \max_i |z - x_i|$, một hàm liên tục. Theo @thm:extreme-value-rn, hàm này có một giá trị nhỏ nhất trên hình cầu đóng tâm $x_1$ bán kính $D$, tại một điểm $c$. Bên ngoài hình cầu này $r(z) \ge |z - x_1| > D \ge r(x_1)$, nên $R = r(c)$ là giá trị nhỏ nhất của $r$ trên $\mathbb{R}^n$. Gọi $S$ là tập các $i$ với $|c - x_i| = R$, và $K = \operatorname{conv}\{x_i : i \in S\}$.
+Bước 1 đến 3. Cho $F = \{x_1, \dots, x_m\}$ là một tập hữu hạn sao cho $|x_i - x_j| \le D$ với mọi $i, j$. Đặt $r(z) = \max_i |z - x_i|$, một hàm liên tục. Theo @thm:extreme-value-rn, hàm này có một giá trị nhỏ nhất trên hình cầu đóng tâm $x_1$ bán kính $D$, tại một điểm $c$. Bên ngoài hình cầu này $r(z) \ge |z - x_1| > D \ge r(x_1)$, nên $R = r(c)$ là giá trị nhỏ nhất của $r$ trên $\mathbb{R}^n$. Gọi $S$ là tập các $i$ với $|c - x_i| = R$, và $K = \operatorname{conv}\{x_i : i \in S\}$.
 
 Ta chứng minh rằng $c \in K$. Giả sử không phải vậy. Tập $K$ compact theo @cor:cvxh-hull-compact, nên theo @thm:extreme-value-rn nó có một điểm $p$ gần $c$ nhất. Cho $y \in K$ và $t \in (0, 1]$. Điểm $p + t(y - p)$ nằm trong $K$, nên
 $$|c - p|^2 \le |c - p - t(y - p)|^2 = |c - p|^2 - 2t\langle c - p, y - p \rangle + t^2 |y - p|^2.$$

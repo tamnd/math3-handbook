@@ -65,7 +65,7 @@ A closed convex set $C \subseteq \mathbb{R}^n$ is the intersection of the closed
 :::
 
 ::: proof
-For $C = \mathbb{R}^n$ the intersection is empty, and we read it as $\mathbb{R}^n$. For $C = \varnothing$ the two half-spaces $x_1 \ge 1$ and $x_1 \le 0$ have an empty intersection. Otherwise let $z \notin C$. Part 1 of @thm:cvxh-separation with $A = C$ and $B = \{z\}$ gives a closed half-space that contains $C$ and misses $z$.
+For $C = \mathbb{R}^n$ no closed half-space contains $C$, so the family is empty, and we read its intersection as $\mathbb{R}^n$. For $C = \varnothing$ the two half-spaces $x_1 \ge 1$ and $x_1 \le 0$ have an empty intersection. Otherwise let $z \notin C$. Part 1 of @thm:cvxh-separation with $A = C$ and $B = \{z\}$ gives a closed half-space that contains $C$ and misses $z$.
 :::
 
 A supporting hyperplane of a set $C$ at a point $z$ is a hyperplane through $z$ with $C$ on one of its closed sides.

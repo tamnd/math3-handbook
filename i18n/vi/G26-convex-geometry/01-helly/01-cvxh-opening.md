@@ -22,7 +22,7 @@ Chứng minh cần các khoảng đóng. Các khoảng mở $(0, 2)$ và $(1, 3)
 
 Trong mặt phẳng, cùng câu hỏi đó có một câu trả lời mới. Đặt ba hình tròn đóng bán kính $1$ có tâm tại các đỉnh $c_1, c_2, c_3$ của một tam giác đều cạnh $1.8$ (@fig:cvxh-discs, trái). Hai hình tròn bất kỳ cắt nhau, vì khoảng cách giữa hai tâm là $1.8 < 2$. Nhưng ba hình tròn không có điểm chung. Gọi $g$ là tâm của tam giác. Khi đó $|c_i - g|^2 = 1.8^2/3 = 1.08$, và $\sum_i (c_i - g) = 0$. Với mỗi điểm $p$, ta khai triển các bình phương:
 $$\sum_{i=1}^{3} |p - c_i|^2 = 3|p - g|^2 + 2\Big\langle p - g, \sum_{i=1}^{3} (g - c_i)\Big\rangle + \sum_{i=1}^{3} |c_i - g|^2 \ge 3.24.$$
-Vậy $|p - c_i|^2 > 1$ với một $i$ nào đó, và $p$ không nằm trong hình tròn đó. Ba hình tròn bao quanh một lỗ hổng ở quanh $g$.
+Vậy $|p - c_i|^2 > 1$ với một $i$ nào đó, và $p$ không nằm trong hình tròn đó. Ba hình tròn bao quanh một lỗ hổng chứa $g$.
 
 Bây giờ lấy bốn hình tròn đơn vị có tâm tại các điểm $(\pm 0.65, \pm 0.65)$ (@fig:cvxh-discs, phải). Khoảng cách từ gốc tọa độ đến mỗi tâm là $0.65\sqrt{2} \approx 0.9192 < 1$, nên gốc tọa độ nằm trong cả bốn hình tròn. Hình vẽ gợi ý một quy tắc: trong mặt phẳng, nếu ba tập bất kỳ trong hữu hạn tập lồi có điểm chung, thì tất cả các tập đó có điểm chung. Quy tắc này là định lý Helly với $n = 2$ (@thm:cvxh-helly).
 

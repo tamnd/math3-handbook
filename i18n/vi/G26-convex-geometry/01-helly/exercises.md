@@ -75,7 +75,7 @@ Cho $0 \in \operatorname{int}\operatorname{conv} A$ với một tập $A \subset
 :::
 
 ::: exercise exr:cvxh-fractional-helly {level=4}
-Cho $C_1, \dots, C_N$ là các tập lồi compact trong $\mathbb{R}^n$ với $N \ge n + 1$, và cho $0 < \alpha \le 1$. Có ít nhất $\alpha\binom{N}{n + 1}$ họ gồm $n + 1$ tập có điểm chung. Chứng minh rằng có một điểm nằm trong ít nhất $\alpha N/(n + 1)$ tập. Dùng điểm nhỏ nhất theo thứ tự từ điển của một giao.
+Cho $C_1, \dots, C_N$ là các tập lồi compact trong $\mathbb{R}^n$ với $N \ge n + 1$, và cho $0 < \alpha \le 1$. Giả sử có ít nhất $\alpha\binom{N}{n + 1}$ họ gồm $n + 1$ tập có điểm chung. Chứng minh rằng có một điểm nằm trong ít nhất $\alpha N/(n + 1)$ tập. Dùng điểm nhỏ nhất theo thứ tự từ điển của một giao.
 :::
 
 ## Cùng trao đổi

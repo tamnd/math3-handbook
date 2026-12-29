@@ -20,7 +20,7 @@ Mục 6.5 phát biểu định lý Bernstein: lấy $n$ đa thức tổng quát 
 
 C4 Tối ưu hóa dùng các định lý của Chương 1 và 3 để tìm giá trị nhỏ nhất của một hàm lồi. Cột mốc của nó là đối ngẫu mạnh cùng các điều kiện Karush-Kuhn-Tucker. Cuốn C17 đi tiếp với các hàm liên hợp và với các tập lồi trong không gian vô hạn chiều. Cột mốc của nó là một cận cho số bước của một phương pháp điểm trong. C17 cần C4 và N7, và C4 cần A2. Không cuốn nào trong số đó cần cuốn sách này.
 
-C7 Tối ưu tổ hợp nghiên cứu các đa diện lồi mà các đỉnh là những ghép cặp, cây hay hành trình. Sau nó, cuốn C33 hỏi về các điểm nguyên của một đa diện lồi.
+C7 Tối ưu tổ hợp nghiên cứu các đa diện lồi mà các đỉnh là những cặp ghép, cây hay hành trình. Sau nó, cuốn C33 hỏi về các điểm nguyên của một đa diện lồi.
 
 ## Điểm nguyên và các con số
 
@@ -47,7 +47,7 @@ Matroid cũng có các dãy lõm loga. Định lý năm 2018 của Adiprasito, H
 Mỗi cuốn sách sau đây bàn về một phần nội dung của cuốn này, hoặc đi xa hơn.
 
 - R. Schneider, *Convex Bodies: The Brunn-Minkowski Theory*, là tài liệu tham khảo về thể tích hỗn hợp, các bất đẳng thức của chúng và bài toán Minkowski.
-- P. M. Gruber, *Convex and Discrete Geometry*, có các vật thể lồi, các đa diện lồi và hình học của các số trong một cuốn, với nhiều lịch sử.
+- P. M. Gruber, *Convex and Discrete Geometry*, có các vật thể lồi, các đa diện lồi và hình học của các số trong một cuốn, kèm nhiều chi tiết lịch sử.
 - G. M. Ziegler, *Lectures on Polytopes*, đi tiếp từ Chương 3 và 4, với nhiều ví dụ từ 4 chiều trở lên.
 - B. Grünbaum, *Convex Polytopes*, là cuốn sách kinh điển về số mặt. Lần xuất bản thứ hai của nó có các ghi chú về những nghiên cứu sau này.
 - A. Barvinok, *A Course in Convexity*, cho thấy tính lồi được dùng trong tối ưu hóa, tổ hợp và lý thuyết số, với nhiều bài tập.

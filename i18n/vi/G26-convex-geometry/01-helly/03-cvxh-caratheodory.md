@@ -60,7 +60,7 @@ Các điểm $(1, 1/k)$ nằm trong tập này, nhưng giới hạn $(1, 0)$ c�
 
 ## Bước này trong một chương trình
 
-Chứng minh cho ta một thuật toán: tìm một hệ thức afin, trừ đi đúng bội của nó, và lặp lại. Hàm `Caratheodory` trong `examples/G26/helly/helly.go` làm việc này với các số hữu tỉ chính xác. Nó tìm một hệ thức afin dưới dạng một vectơ trong hạt nhân của một ma trận có một hàng cho mỗi tọa độ và một hàng cuối gồm toàn số một. Mỗi bước bỏ đi ít nhất một điểm, nên vòng lặp dừng.
+Chứng minh cho ta một thuật toán: tìm một hệ thức afin, trừ đi một bội thích hợp của nó, và lặp lại. Hàm `Caratheodory` trong `examples/G26/helly/helly.go` làm việc này với các số hữu tỉ chính xác. Nó tìm một hệ thức afin dưới dạng một vectơ trong hạt nhân của một ma trận có một hàng cho mỗi tọa độ và một hàng cuối gồm toàn số một. Mỗi bước bỏ đi ít nhất một điểm, nên vòng lặp dừng.
 
 Với lục giác có mọi trọng số bằng $\frac16$, chương trình in ra `[0 3] [1/2 1/2]`. Hệ thức đầu tiên của nó không phải là hệ thức ở trên, và nó kết thúc với $0 = \frac12 x_1 + \frac12 x_4$. Vậy kết quả của định lý không duy nhất, và đôi khi ít hơn $\dim A + 1$ điểm là đủ.
 

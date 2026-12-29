@@ -1,7 +1,7 @@
 ---
 title: "Radon và Helly"
 source: content/G26-convex-geometry/01-helly/04-cvxh-radon-helly.md
-source_hash: "d2025fb8"
+source_hash: "f6ca598a"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Theo @lem:cvxh-affine-relation các điểm có một hệ thức afin $(\mu_i)$
 $$p = \sum_{i \in I} \frac{\mu_i}{s} x_i = \sum_{j \in J} \frac{-\mu_j}{s} x_j$$
 nằm trong cả hai bao lồi.
 
-Bây giờ cho $m = n + 2$ với giả thiết về $n + 1$ điểm. Ánh xạ $\mu \mapsto \sum_i \mu_i (x_i, 1)$ từ $\mathbb{R}^{n+2}$ vào $\mathbb{R}^{n+1}$ là tuyến tính. Ảnh của nó chứa $n + 1$ vectơ độc lập tuyến tính, nên hạt nhân của nó có số chiều $1$ theo @thm:rank-nullity-maps. Hạt nhân là tập các hệ thức afin. Một hệ thức $\mu \ne 0$ có mọi $\mu_i \ne 0$, vì nếu không thì $n + 1$ trong số các điểm sẽ có một hệ thức. Cho $\{I', J'\}$ là một phân hoạch Radon với một điểm chung $q = \sum_{I'} \alpha_i x_i = \sum_{J'} \beta_j x_j$, hai tổ hợp lồi. Đặt $\nu_i = \alpha_i$ với $i \in I'$ và $\nu_j = -\beta_j$ với $j \in J'$. Khi đó $\nu$ là một hệ thức afin, và $\nu \ne 0$, nên $\nu = c\mu$ với $c \ne 0$. Do đó mọi $\nu_i \ne 0$, và $I'$ là tập các chỉ số tại đó $c\mu_i > 0$. Vậy $I' = I$ hoặc $I' = J$, và các hệ số $\alpha_i$ là $\mu_i/s$ hoặc $-\mu_j/s$. Vậy $q = p$.
+Bây giờ cho $m = n + 2$ với giả thiết về $n + 1$ điểm. Ánh xạ $\mu \mapsto \sum_i \mu_i (x_i, 1)$ từ $\mathbb{R}^{n+2}$ vào $\mathbb{R}^{n+1}$ là tuyến tính. Ảnh của nó chứa $n + 1$ vectơ độc lập tuyến tính, nên hạt nhân của nó có số chiều $1$ theo @thm:rank-nullity-maps. Hạt nhân là tập các hệ thức afin. Một hệ thức $\mu \ne 0$ có mọi $\mu_i \ne 0$, vì nếu không thì $n + 1$ trong số các điểm sẽ có một hệ thức. Cho $\{I', J'\}$ là một phân hoạch Radon với một điểm chung $q = \sum_{I'} \alpha_i x_i = \sum_{J'} \beta_j x_j$, hai tổ hợp lồi. Đặt $\nu_i = \alpha_i$ với $i \in I'$ và $\nu_j = -\beta_j$ với $j \in J'$. Khi đó $\nu$ là một hệ thức afin, và $\nu \ne 0$, nên $\nu = c\mu$ với $c \ne 0$. Do đó mọi $\nu_i \ne 0$, và $I'$ là tập các chỉ số tại đó $c\mu_i > 0$. Vậy $I' = I$ hoặc $I' = J$, và các hệ số $\alpha_i$ là $\mu_i/s$ hoặc $-\mu_j/s$. Do đó $q = p$.
 :::
 
 Không có giả thiết về $n + 1$ điểm, phân hoạch không nhất thiết duy nhất. Ba điểm $x_1 = 0$, $x_2 = 0$ và $x_3 = 1$ trên một đường thẳng cho phép các phân hoạch $\{x_1\} \cup \{x_2, x_3\}$ và $\{x_2\} \cup \{x_1, x_3\}$.
@@ -74,7 +74,7 @@ Với hình vuông, nó lại tìm được điểm $(1, 1)$, và với tam giá
 Xét bốn tập lồi $C_1, \dots, C_4$ trong mặt phẳng, mà ba tập bất kỳ trong số chúng có điểm chung. Với mỗi $i$, chọn một điểm $x_i$ trong ba tập $C_j$ với $j \ne i$. Bốn điểm có một phân hoạch Radon, chẳng hạn $\{x_1, x_3\}$ và $\{x_2, x_4\}$, và một điểm Radon $p$ (@fig:cvxh-helly). Cả $x_1$ và $x_3$ đều nằm trong $C_2$ và trong $C_4$, nên đoạn thẳng nối chúng cũng nằm ở đó, và $p \in C_2 \cap C_4$. Tương tự, $p \in C_1 \cap C_3$. Vậy $p$ nằm trong cả bốn tập.
 
 ::: figure fig:cvxh-helly {fig=g26-cvxh-helly width=0.6}
-Chứng minh định lý Helly cho bốn tập trong mặt phẳng. Điểm $x_i$ nằm trong mọi tập, có thể trừ $C_i$. Bốn tam giác là các tập $\operatorname{conv}\{x_j : j \ne i\}$, các tập lồi nhỏ nhất mà chứng minh cho phép. Các cạnh của chúng được vẽ lùi vào trong một chút, để có thể thấy được tất cả. Điểm Radon $p$ của bốn điểm nằm trong cả bốn tam giác.
+Chứng minh định lý Helly cho bốn tập trong mặt phẳng. Điểm $x_i$ nằm trong mọi tập, có thể trừ $C_i$. Bốn tam giác là các tập $C_i = \operatorname{conv}\{x_j : j \ne i\}$, các tập lồi nhỏ nhất mà chứng minh cho phép. Các cạnh của chúng được vẽ lùi vào trong một chút, để có thể thấy được tất cả. Điểm Radon $p$ của bốn điểm nằm trong cả bốn tam giác.
 :::
 
 ::: theorem thm:cvxh-helly (Định lý Helly) {lean="none: Mathlib có kết quả này dưới tên Convex.helly_theorem"}
@@ -97,7 +97,7 @@ Mỗi giả thiết đều cần thiết.
 Với các họ vô hạn, chỉ cần một tập compact và các tập còn lại đóng.
 
 ::: corollary cor:cvxh-helly-infinite (Định lý Helly cho họ vô hạn) {lean="none: Mathlib có dạng compact dưới tên Convex.helly_theorem_compact"}
-Cho $\mathcal{F}$ là một họ các tập lồi đóng trong $\mathbb{R}^n$ có ít nhất $n + 1$ phần tử, và giả sử một phần tử $K$ là tập compact. Giả sử $n + 1$ phần tử bất kỳ của $\mathcal{F}$ có một điểm chung. Khi đó mọi phần tử của $\mathcal{F}$ có một điểm chung.
+Cho $\mathcal{F}$ là một họ các tập lồi đóng trong $\mathbb{R}^n$ có ít nhất $n + 1$ phần tử, và cho một phần tử $K$ của họ là tập compact. Giả sử $n + 1$ phần tử bất kỳ của $\mathcal{F}$ có một điểm chung. Khi đó mọi phần tử của $\mathcal{F}$ có một điểm chung.
 :::
 
 ::: proof

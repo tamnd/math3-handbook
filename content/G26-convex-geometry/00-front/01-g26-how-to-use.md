@@ -28,7 +28,7 @@ A convex set is easy to define: with two points it contains the segment between 
 
 The method is always the same. You replace a body by a function on the sphere, its support function, which gives the largest value of a linear function on the body. The sum of two bodies becomes the sum of two functions. Volume then behaves like a polynomial, and you can compute with bodies as you compute with numbers.
 
-Some answers go against a first guess. A coin can have the same width in all directions and not be round. A tetrahedron and a cube of the same volume cannot be cut into the same pieces, but each two polygons of the same area can. A body in $\mathbb{R}^{100}$ can be far from a ball, and yet some ellipsoid inside it, made 100 times as large, contains it.
+Some answers go against a first guess. A coin can have the same width in all directions and not be round. A regular tetrahedron and a cube of the same volume cannot be cut into the same pieces, but each two polygons of the same area can. A body in $\mathbb{R}^{100}$ can be far from a ball, and yet some ellipsoid inside it, made 100 times as large, contains it.
 
 When you finish the book, you can:
 
