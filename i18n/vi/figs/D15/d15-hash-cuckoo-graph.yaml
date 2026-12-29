@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-hash-cuckoo-graph.py in Vietnamese.
+alt:
+  d15-hash-cuckoo-graph: "Hai cột, mỗi cột năm chấm, là các ô từ 0 đến 4 của bảng thứ nhất ở bên trái và của bảng thứ hai ở bên phải, ô 0 ở trên cùng. Các đường nối các chấm: A và E là hai đường cong từ ô trái 0 tới ô phải 1, B nối ô trái 0 với ô phải 2, C nối ô trái 1 với ô phải 1, D nối ô trái 1 với ô phải 3, và một đường nét đứt F nối ô trái 1 với ô phải 2. Các ô trái 2, 3, 4 và các ô phải 0 và 4 là các vòng tròn rỗng và không có đường nào."
