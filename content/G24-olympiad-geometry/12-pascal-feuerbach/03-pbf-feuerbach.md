@@ -59,7 +59,7 @@ Let two circles $\omega_1$, $\omega_2$ with the centres $O_1$, $O_2$ and the rad
 :::
 
 ::: figure fig:pbf-feuerbach {fig=g24-pbf-feuerbach width=0.9}
-The nine-point circle $\nu$ touches the incircle $\omega$ from inside at the Feuerbach point $F$, and it touches the three excircles from outside.
+The incircle $\omega$ touches the nine-point circle $\nu$ from inside at the Feuerbach point $F$, and the three excircles touch $\nu$ from outside.
 :::
 
 ::: proof

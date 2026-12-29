@@ -9,7 +9,9 @@ chapters:
   - 01-helly
   - 02-convex-bodies
   - 03-polytopes
+  - 04-face-numbers
+  - 05-brunn-minkowski
 source: content/G26-convex-geometry/volume.yaml
-source_hash: "70017d52"
+source_hash: "1a1f689e"
 translator: agent
 reviewed_by: ""

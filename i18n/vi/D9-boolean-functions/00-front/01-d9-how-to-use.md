@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D9-boolean-functions/00-front/01-d9-how-to-use.md
-source_hash: "f4c45f59"
+source_hash: "39eacd86"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Mỗi chương có cùng các phần.
 6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có các đặc trưng của nhóm hữu hạn, các độ đo Gauss và định lý giới hạn trung tâm. Vào tháng 12 năm 2026 chúng tôi không tìm thấy ở đó độ ảnh hưởng, toán tử nhiễu hay tính siêu co, nên phần lớn các định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean. F1 dạy cách đọc Lean, từ Mục 1.6 trở đi.
 7. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 8. Một bản tóm tắt.
-9. Từ 15 đến 18 bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) đánh dấu một bài toán dài hơn, đi từng bước tới một định lý nằm ngoài văn bản. Mỗi bài tập đều có lời giải.
+9. Từ 15 đến 20 bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) đánh dấu một bài toán dài hơn, đi từng bước tới một định lý nằm ngoài văn bản. Mỗi bài tập đều có lời giải.
 
 ## Ba loại phát biểu
 
@@ -124,12 +124,12 @@ Phần IV, các Chương 9 và 10, đi tới giới hạn. Chương 9 chỉ ra r
 
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các chứng minh trong các mục của nó dùng đến, và chương trình của @fig:d9-chapter-graph kiểm tra điều này theo từng mục. Các lộ trình bỏ qua mục đầu tiên của mỗi chương, mục có câu hỏi mở đầu. Bạn cũng nên đọc mục đó: nó không cần gì trước, và nó nói vì sao có chương ấy.
 
-- Lộ trình ngắn nhất tới cột mốc: Mục 1.2 đến 1.6, 2.2, 2.3, 4.2 và 4.3. Tiếp theo là Mục 6.2, 6.3, 6.8, 9.2, 9.3, 9.5 đến 9.8 và 10.2 đến 10.5.
+- Lộ trình ngắn nhất tới cột mốc: Mục 1.2 đến 1.6, 2.2 đến 2.4, 2.8, 4.2 và 4.3. Tiếp theo là Mục 6.2, 6.3, 6.8, 9.2, 9.3, 9.5 đến 9.8 và 10.2 đến 10.5.
 - Định lý Huang và các số đo của một hàm: Mục 1.2 đến 1.5, 2.2, 2.3 và 3.2 đến 3.8.
-- Bầu cử: Mục 1.2 đến 1.6, 2.2, 2.3 và 4.2 đến 4.6. Tiếp theo là Mục 6.2, 6.3, 6.7, 6.8, 9.2, 9.3, 9.5 đến 9.8 và 10.2 đến 10.6.
+- Bầu cử: Mục 1.2 đến 1.6, 2.2 đến 2.5, 2.8 và 4.2 đến 4.6. Tiếp theo là Mục 6.2, 6.3, 6.7, 6.8, 9.2, 9.3, 9.5 đến 9.8 và 10.2 đến 10.6.
 - Phép thử và việc học: Mục 1.2 đến 1.6, 2.2, 2.3, 2.5 và 3.2. Tiếp theo là Mục 4.2 đến 4.4, 4.7 và 5.2 đến 5.9.
 - Độ ảnh hưởng và junta: Mục 1.2 đến 1.5, 2.2 đến 2.4, 2.6, 2.7, 3.2, 3.4 và 4.2. Tiếp theo là Mục 5.5, 6.2 đến 6.5, 7.2, 7.3 và 7.5 đến 7.7.
 - Ngưỡng sắc: Mục 1.2 đến 1.5, 2.2 đến 2.4, 2.8 và 4.2. Tiếp theo là Mục 6.2, 6.3, 6.8, 7.2 và 8.2 đến 8.6.
 - Độ nhạy với nhiễu: Mục 1.2 đến 1.6, 2.2, 2.3, 2.7, 4.2, 4.3 và 4.8. Tiếp theo là Mục 6.2 đến 6.5, 7.3 và 7.4.
 - Lát cắt cực đại: lộ trình ngắn nhất tới cột mốc, rồi Mục 10.7.
-- Một khóa học một học kỳ: Mục 1.2 đến 1.6, 2.2 đến 2.4, 2.6 đến 2.8, 3.2, 3.3 và 3.5 đến 3.8. Tiếp theo là Mục 4.2 đến 4.6, 5.2, 5.3, 5.5 và 5.6. Cuối cùng là Mục 6.2, 6.3, 6.7, 6.8, 7.2, 7.5, 7.6 và 8.2 đến 8.5.
+- Một khóa học một học kỳ: Mục 1.2 đến 1.6, 2.2 đến 2.8, 3.2, 3.3 và 3.5 đến 3.8. Tiếp theo là Mục 4.2 đến 4.6, 5.2, 5.3, 5.5 và 5.6. Cuối cùng là Mục 6.2, 6.3, 6.7, 6.8, 7.2, 7.5, 7.6 và 8.2 đến 8.5.

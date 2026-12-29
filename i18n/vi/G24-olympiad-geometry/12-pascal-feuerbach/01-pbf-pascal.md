@@ -74,7 +74,7 @@ Cho $A$, $B$, $C$, $D$, $E$, $F$ là các điểm của một đường tròn $\
 ::: proof
 Hai cạnh tiếp tuyến không có đầu mút chung. Chẳng hạn, nếu $A = B$ và $B = C$ thì $A = C$, nhưng $A$ và $C$ không kề nhau. Bằng cách đổi tên các điểm như trong chứng minh của @thm:pbf-pascal, ta đưa các cạnh tiếp tuyến vào trong số các cạnh $CD$, $DE$, $EF$, $FA$. Một cạnh tiếp tuyến có thể được đưa vào vị trí bất kỳ. Hai cạnh tiếp tuyến đối nhau được đưa vào vị trí của $CD$ và $FA$, và hai cạnh tiếp tuyến có một cạnh ở giữa được đưa vào vị trí của $CD$ và $EF$. Khi đó các chữ cái trùng nhau chỉ có thể là $D = C$ hoặc $D = E$, và $F = A$ hoặc $F = E$. Các điểm $A$, $B$, $C$, $E$ khác nhau.
 
-(P1) đúng: một tiếp tuyến chỉ có tiếp điểm chung với $\Gamma$, và một cạnh khác đi qua tiếp điểm này là một đường thẳng khác. (P2) đúng theo @prop:plh-circle (a), vì ở đó đường thẳng $p_X$ kẻ từ $P = X$ là tiếp tuyến tại $X$. Với $D = C$, đường thẳng $DC$ là tiếp tuyến tại $C$, và chùm đường thẳng tại $D$ là $p_A$, $p_B$, $p_C$, $p_E$ tại $C$. Các trường hợp khác cũng tương tự. Vậy bước đầu tiên và bước chính trong chứng minh của @thm:pbf-pascal vẫn đúng nguyên văn, và (a) cũng đúng.
+(P1) đúng: một tiếp tuyến chỉ có tiếp điểm chung với $\Gamma$, và một cạnh khác đi qua tiếp điểm này là một đường thẳng khác. (P2) đúng theo @prop:plh-circle (a), vì ở đó đường thẳng $p_X$ kẻ từ $P = X$ là tiếp tuyến tại $X$. Với $D = C$, đường thẳng $DC$ là tiếp tuyến tại $C$, và chùm đường thẳng tại $D$ là $p_A$, $p_B$, $p_C$, $p_E$ tại $C$. Các trường hợp khác cũng tương tự. Vậy bước đầu tiên và bước chính trong chứng minh của @thm:pbf-pascal vẫn dùng được nguyên văn, và (a) cũng đúng.
 
 Với (b) và (c) khi có một cạnh tiếp tuyến, chứng minh còn đổi tên thêm một lần. Một cặp cạnh đối nhau tùy chọn phải được đưa đến vị trí của $CD$ và $FA$. Trong các phép quay vòng tên đi $0, 1, \ldots, 5$ vị trí, có bốn phép liên tiếp đưa cạnh tiếp tuyến vào trong số các cạnh $CD$, $DE$, $EF$, $FA$. Mỗi cặp cạnh trở lại vị trí của nó sau ba lần quay một vị trí, nên trong bốn phép liên tiếp, mỗi cặp đến vị trí của $CD$ và $FA$ ít nhất một lần.
 :::
@@ -98,7 +98,7 @@ Cho $\ell_0$ và $m_0$ là hai đường thẳng khác nhau, cắt nhau tại m�
 ::: proof
 Ta kiểm tra (P1) và (P2) với cặp đường thẳng $\ell_0$, $m_0$ thay cho $\Gamma$. Mỗi cạnh nối một điểm của $\ell_0$ với một điểm của $m_0$. Chẳng hạn, $AB$ khác $\ell_0$, vì $B$ không nằm trên $\ell_0$. Vậy $AB$ chỉ cắt $\ell_0$ tại $A$ và chỉ cắt $m_0$ tại $B$. Đây là (P1), và với các cạnh khác cũng vậy.
 
-Với (P2), đường thẳng $DB$ là $m_0$, và $D$ không nằm trên $\ell_0$. Các đường thẳng $DA$, $DB$, $DC$, $DE$ cắt $\ell_0$ tại $A$, $O$, $C$, $E$, với $O = \infty$ khi $\ell_0 \parallel m_0$. Bốn phần tử này khác nhau, nên bốn đường thẳng khác nhau, và theo @thm:plh-perspectivity, $D(A, B; C, E) = (A, O; C, E)$. Điều tương tự đúng tại $F$, nên $D(A, B; C, E) = F(A, B; C, E)$. Bây giờ chứng minh của @thm:pbf-pascal đúng nguyên văn.
+Với (P2), đường thẳng $DB$ là $m_0$, và $D$ không nằm trên $\ell_0$. Các đường thẳng $DA$, $DB$, $DC$, $DE$ cắt $\ell_0$ tại $A$, $O$, $C$, $E$, với $O = \infty$ khi $\ell_0 \parallel m_0$. Bốn phần tử này khác nhau, nên bốn đường thẳng khác nhau, và theo @thm:plh-perspectivity, $D(A, B; C, E) = (A, O; C, E)$. Điều tương tự đúng tại $F$, nên $D(A, B; C, E) = F(A, B; C, E)$. Bây giờ chứng minh của @thm:pbf-pascal dùng được nguyên văn.
 :::
 
 @exr:pbf-pappus-ratios chứng minh lại (c) bằng tỉ số độ dài, với hai đường thẳng cắt nhau.

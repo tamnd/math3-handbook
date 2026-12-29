@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:pbf-pascal
 1. Không. Trong @fig:pbf-opening, hai đường thẳng này khác nhau. Chúng có một điểm chung, vì hai đường thẳng $CD$ và $FA$ của hình thứ nhất là hai cạnh đối nhau $AB$ và $DE$ của hình thứ hai.
-2. Ở bước chính. Phép phối cảnh từ $D$ đến đường thẳng $AB$ cần $D \notin AB$, và chứng minh rằng $U \ne X$ cũng vậy: một điểm chung $U = X$ sẽ là $D$.
+2. Ở bước chính. Phép phối cảnh từ $D$ đến đường thẳng $AB$ cần $D \notin AB$, và phần chứng minh $U \ne X$ cũng cần điều này: một điểm chung $U = X$ sẽ là $D$.
 3. Lục giác $BBCDDA$. Các cặp cạnh đối nhau của nó là $t_B$ và $t_D$, $BC$ và $DA$, $CD$ và $AB$. Ta cần $t_B \nparallel t_D$, tức là $BD$ không phải là đường kính.
 4. Điểm $O$, hoặc $\infty$ khi $\ell_0 \parallel m_0$.
 :::
@@ -32,13 +32,13 @@ reviewed_by: ""
 ::: answer chk:pbf-coordinates
 1. Cả ba tọa độ dương, nên điểm này nằm bên trong tam giác.
 2. Mỗi số hạng $(s - a)(b - c)^2$ bằng $0$ hoặc dương. Nếu có một hiệu của hai cạnh khác $0$ thì có ít nhất hai hiệu khác $0$. Vậy với một tam giác không đều, tổng này dương.
-3. Ở bước “Các chữ mới”: $\alpha$, $\beta$, $\gamma$ khác $0$, và phương trình của $L$ có phép chia cho chúng. Trường hợp hai cạnh bằng nhau được xét trước.
+3. Ở bước “Ký hiệu mới”: $\alpha$, $\beta$, $\gamma$ khác $0$, và phương trình của $L$ có phép chia cho chúng. Trường hợp hai cạnh bằng nhau được xét trước.
 :::
 
 ::: answer chk:pbf-olympiad
 1. Theo (i), điểm $X$ nằm trên đường thẳng $ED$. Ba điểm $E$, $D$, $B$ của $\Gamma_2$ không nằm trên một đường thẳng, nên $B$ không nằm trên $ED$, và $X \ne B$. Lời giải thứ hai cần có đường thẳng $FX$. Theo (iv), đường thẳng $EF$ là $EB$, nên $F$ không nằm trên $ED$, và $X \ne F$.
-2. Cả ba lời giải dùng (vii), mà (vii) dùng thứ tự của $A$, $E$, $D$, $M$, $B$ trên $\Gamma_2$. Lời giải thứ nhất còn dùng việc $F$ nằm giữa $B$ và $E$, lời giải thứ hai dùng (vii) để loại trừ trường hợp ba tâm thẳng hàng, và lời giải thứ ba dùng (vii) để loại trừ phép tịnh tiến.
-3. Nếu không thì theo @cor:pbf-pascal-tangent (b), $AS' \parallel BS$, nên $\angle AS'B = 90^\circ$. Khi đó $AB$ là một đường kính của $\Omega$, và góc tại $C$ vuông. Nhưng tam giác này nhọn.
+2. Cả ba lời giải đều dùng (vii), mà (vii) dùng thứ tự của $A$, $E$, $D$, $M$, $B$ trên $\Gamma_2$. Lời giải thứ nhất còn dùng việc $F$ nằm giữa $B$ và $E$, lời giải thứ hai dùng (vii) để loại trừ trường hợp ba tâm thẳng hàng, và lời giải thứ ba dùng (vii) để loại trừ phép tịnh tiến.
+3. Nếu hai đường thẳng này song song thì theo @cor:pbf-pascal-tangent (b), $AS' \parallel BS$, nên $\angle AS'B = 90^\circ$. Khi đó $AB$ là một đường kính của $\Omega$, và góc tại $C$ vuông. Nhưng tam giác này nhọn.
 :::
 
 ## Lời giải các bài tập
@@ -113,11 +113,11 @@ Chứng minh: lục giác $AABCDE$ có các cạnh $t_A$, $AB$, $BC$, $CD$, $DE$
 ::: solution exr:pbf-common-tangent
 Theo @prop:pbf-feuerbach-coordinates, tiếp tuyến chung tại $F$ là trục đẳng phương $L$ của @prop:bry-incircle-nine-point. Một điểm với $x = 0$ nằm trên $L$ khi và chỉ khi $(b - c) \bigl( (b - a) y - (c - a) z \bigr) = 0$, tức là $(b - a) y = (c - a) z$. Nếu $b + c \ne 2a$ thì bộ ba $(0 : c - a : b - a)$ có tổng khác $0$, và nó là giao điểm cần tìm. Nếu $b + c = 2a$ thì $c - a = -(b - a)$. Khi đó một điểm của $L$ với $x = 0$, viết bằng tọa độ chuẩn hóa, thỏa mãn $(b - a)(y + z) = 0$, vô lý. Vậy $L$ không cắt $BC$, và $L \parallel BC$.
 
-Với $a = 14$, $b = 15$, $c = 13$, ta có $b + c = 28 = 2a$, nên tiếp tuyến này song song với $BC$. Phương trình của nó là $-x + 2y + 2z = 0$, và $F = (14 : 3 : 4)$ thỏa mãn phương trình này. Trong tọa độ chuẩn hóa, phương trình là $x = \tfrac23$. Đường thẳng này cách $BC$ một khoảng $\tfrac23 h_a = 8 = 2r$, nên $F$ là điểm của $\omega$ đối diện với $D$ trên đường kính đi qua $D$.
+Với $a = 14$, $b = 15$, $c = 13$, ta có $b + c = 28 = 2a$, nên tiếp tuyến này song song với $BC$. Phương trình của nó là $-x + 2y + 2z = 0$, và $F = (14 : 3 : 4)$ thỏa mãn phương trình này. Trong tọa độ chuẩn hóa, phương trình là $x = \tfrac23$. Đường thẳng này cách $BC$ một khoảng $\tfrac23 h_a = 8 = 2r$, nên $F$ là điểm xuyên tâm đối của $D$ trên $\omega$.
 :::
 
 ::: solution exr:pbf-feuerbach-line
-Gọi $\sigma$ là phép đối xứng qua $AI$. Nó giữ nguyên $\omega$ và biến $BC$ thành $t$, nên $T = \sigma(D)$ là tiếp điểm của $t$ và $\omega$. Theo nhận xét sau @def:pbf-feuerbach-point, $F = \iota(T)$. Vậy $F$ nằm trên tia $MT$, với $\overline{MT} \cdot \overline{MF} = \delta^2 = \tfrac14 (b - c)^2$.
+Gọi $\sigma$ là phép đối xứng qua $AI$. Nó biến $\omega$ thành chính nó và biến $BC$ thành $t$, nên $T = \sigma(D)$ là tiếp điểm của $t$ và $\omega$. Theo nhận xét sau @def:pbf-feuerbach-point, $F = \iota(T)$. Vậy $F$ nằm trên tia $MT$, với $\overline{MT} \cdot \overline{MF} = \delta^2 = \tfrac14 (b - c)^2$.
 
 Điểm $T$ không nằm trên $BC$. Nếu không, nó thuộc $t \cap BC = \{S\}$, nên $S \in \omega \cap BC = \{D\}$, nhưng $\lvert MS \rvert < \lvert MD \rvert$ theo @lem:pbf-foot-bisector (c). Vậy $S$, $H_a$, $T$ không nằm trên một đường thẳng. Nếu $F = T$ thì ba điểm này nằm trên một đường tròn, và khẳng định đúng. Nếu $F \ne T$ thì hai đường thẳng $BC$ và $MT$ khác nhau và cắt nhau tại $M$. Các điểm $S$, $H_a$, $T$, $F$ đều khác $M$, và $\overline{MS} \cdot \overline{MH_a} = \delta^2 = \overline{MT} \cdot \overline{MF}$ theo @lem:pbf-foot-bisector (b). Vậy theo @thm:rax-power-converse, bốn điểm này nằm trên một đường tròn.
 :::

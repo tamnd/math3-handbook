@@ -1,0 +1,13 @@
+key: heilmanmosselneeman2016
+type: article
+authors: [Steven Heilman, Elchanan Mossel, Joe Neeman]
+title: Standard simplices and pluralities are not the most noise stable
+journal: Israel Journal of Mathematics
+volume: 213
+number: 1
+year: 2016
+pages: 33-53
+doi: 10.1007/s11856-016-1320-y
+arxiv: "1403.0885"
+open: true
+note: For k parts with k at least 3, each correlation other than 0, and part measures not all equal to 1/k, the simplex partition in Gaussian space and the plurality on the cube are not the most noise stable. The conjectures for equal measures remain open there.

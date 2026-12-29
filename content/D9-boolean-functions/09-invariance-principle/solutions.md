@@ -99,7 +99,22 @@ The standard normal law has $\mathbb{E}[e^{c \lvert Z \rvert}] < \infty$ for all
 :::
 
 ::: solution exr:gsip-lean-h2
-On paper: $\mathbb{E}[Z^2] = 1$ and $\mathbb{E}[1] = 1$, so $\mathbb{E}[(Z^2 - 1)/\sqrt{2}] = 0$ by linearity. In Lean, split the integral by linearity. Both parts are integrable, since the law has all moments. Then use that `gaussianReal 0 1` is a probability measure, and that its second moment is its variance $1$, since its mean is $0$.
+On paper: $\mathbb{E}[Z^2] = 1$ and $\mathbb{E}[1] = 1$, so $\mathbb{E}[(Z^2 - 1)/\sqrt{2}] = 0$ by linearity. In Lean, the second moment `hsq` comes from `variance_id_gaussianReal`, since the mean is $0$. Mathlib gives an integral the value $0$ if the function is not integrable. So `hsq` also shows that $x^2$ is integrable. Then split the integral by linearity. Lean with Mathlib accepts this proof.
+
+```lean
+theorem hermite_two_orth_zero :
+    ∫ x, (x ^ 2 - 1) / Real.sqrt 2 ∂(gaussianReal 0 1) = 0 := by
+  have hsq : ∫ x, x ^ 2 ∂(gaussianReal 0 1) = 1 := by
+    have hv := variance_id_gaussianReal (μ := 0) (v := 1)
+    rw [variance_eq_integral measurable_id.aemeasurable] at hv
+    simpa [integral_id_gaussianReal] using hv
+  have hint : Integrable (fun x : ℝ => x ^ 2) (gaussianReal 0 1) := by
+    by_contra h
+    rw [integral_undef h] at hsq
+    exact zero_ne_one hsq
+  rw [integral_div, integral_sub hint (integrable_const 1), hsq]
+  simp
+```
 :::
 
 ::: solution exr:gsip-sharp

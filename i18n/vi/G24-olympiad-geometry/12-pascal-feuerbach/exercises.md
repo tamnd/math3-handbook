@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong @exr:pbf-polar-pascal và @exr:pbf-four-tangents, $\omega$ là một đường tròn có tâm $O$, như trong @sec:pbf-brianchon. Trong các bài tập về một tam giác $ABC$, các chữ cái là những chữ của @sec:pbf-feuerbach, với đường tròn ngoại tiếp $\Gamma$ và trực tâm $H$. Mười bài tập cuối thuộc nhiều dạng trộn lẫn, và đề bài không nói cần dùng công cụ nào.
+Trong @exr:pbf-polar-pascal và @exr:pbf-four-tangents, $\omega$ là một đường tròn có tâm $O$, như trong @sec:pbf-brianchon. Trong các bài tập về một tam giác $ABC$, các chữ cái có nghĩa như trong @sec:pbf-feuerbach, với đường tròn ngoại tiếp $\Gamma$ và trực tâm $H$. Mười bài tập cuối thuộc nhiều dạng trộn lẫn, và đề bài không nói cần dùng công cụ nào.
 
 ::: exercise exr:pbf-menelaus {level=3}
 Chứng minh @thm:pbf-pascal (a) bằng định lý Menelaus khi các đường thẳng $AB$, $CD$, $EF$ tạo thành một tam giác $PQR$, với $P = AB \cap CD$, $Q = CD \cap EF$ và $R = EF \cap AB$. Áp dụng @thm:cev-menelaus cho $PQR$ và lần lượt từng đường thẳng $DE$, $BC$, $FA$. Nhân ba tích với nhau, và dùng phương tích của $P$, $Q$, $R$.
@@ -43,7 +43,7 @@ Cho $a = 14$, $b = 15$, $c = 13$. Tìm $F_a$, và các điểm $F_b$ và $F_c$ m
 :::
 
 ::: exercise exr:pbf-simson {level=2}
-Cho $ABC$ là một tam giác không đều, và đặt $P = 2F - H$, nên $F$ là trung điểm của $HP$. Chứng minh rằng $P$ nằm trên $\Gamma$. Nếu $P$ không phải là đỉnh, chứng minh rằng đường thẳng Simson của $P$ đi qua $F$. Chỉ ra điều tương tự với $F_a$.
+Cho $ABC$ là một tam giác không đều, và đặt $P = 2F - H$, nên $F$ là trung điểm của $HP$. Chứng minh rằng $P$ nằm trên $\Gamma$. Nếu $P$ không phải là đỉnh, chứng minh rằng đường thẳng Simson của $P$ đi qua $F$. Chứng minh điều tương tự cho $F_a$.
 :::
 
 ::: exercise exr:pbf-pappus-ratios {level=2}
@@ -71,7 +71,7 @@ Cho $ABC$ là một tam giác không đều, và đặt $M_a = M$. Chứng minh 
 :::
 
 ::: exercise exr:pbf-simson-antipodes {level=3}
-Cho $PP'$ là một đường kính của $\Gamma$, có hai đầu mút đều không phải là đỉnh. Chứng minh rằng hai đường thẳng Simson của $P$ và $P'$ vuông góc với nhau và cắt nhau trên $\nu$.
+Cho $PP'$ là một đường kính của $\Gamma$, trong đó $P$ và $P'$ đều không phải là đỉnh của tam giác. Chứng minh rằng hai đường thẳng Simson của $P$ và $P'$ vuông góc với nhau và cắt nhau trên $\nu$.
 :::
 
 ::: exercise exr:pbf-imo2019 {level=4 source=imo2019}

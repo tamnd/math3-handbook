@@ -17,7 +17,7 @@ Nếu $a$, $b$, $c$ là ba số khác nhau thì trục đẳng phương của $\
 ::: proof
 *Hai cạnh bằng nhau.* Giả sử $b = c$, nên $a \ne b$ và $s - b = s - c$. Bộ ba này bằng $(0 : 1 : 1)$ nhân với $(s - b)(a - b)^2$, nên nó là điểm $M$, và $F = M$ theo @sec:pbf-feuerbach. Các trường hợp $c = a$ và $a = b$ cũng vậy.
 
-*Các chữ mới.* Bây giờ giả sử $a$, $b$, $c$ khác nhau. Đặt
+*Ký hiệu mới.* Bây giờ giả sử $a$, $b$, $c$ khác nhau. Đặt
 $$ \alpha = (s - a)(b - c) , \qquad \beta = (s - b)(c - a) , \qquad \gamma = (s - c)(a - b) . $$
 Các số này khác $0$, và $\alpha + \beta + \gamma = s \cdot 0 - \bigl( a(b - c) + b(c - a) + c(a - b) \bigr) = 0$. Với một điểm $(x : y : z)$, đặt $X = (s - a)x$, $Y = (s - b)y$, $Z = (s - c)z$.
 

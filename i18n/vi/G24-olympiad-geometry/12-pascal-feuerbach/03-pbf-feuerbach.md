@@ -1,7 +1,7 @@
 ---
 title: "Định lý Feuerbach"
 source: content/G24-olympiad-geometry/12-pascal-feuerbach/03-pbf-feuerbach.md
-source_hash: "4b8ddf25"
+source_hash: "0e569604"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Gọi $t$ là ảnh đối xứng của đường thẳng $BC$ qua đường th�
 :::
 
 ::: proof
-(a) Gọi $\sigma$ là phép đối xứng qua $AI$. Hai tâm $I$ và $I_a$ nằm trên $AI$ (@thm:ctr-incentre, @def:tcc-excircle), nên $\sigma$ giữ nguyên $\omega$ và $\omega_a$. Đường thẳng $BC$ tiếp xúc với cả hai đường tròn, nên ảnh $t$ của nó cũng tiếp xúc với cả hai. Điểm $S$ nằm trên $AI$ và trên $BC$, nên $S = \sigma(S)$ nằm trên $t$.
+(a) Gọi $\sigma$ là phép đối xứng qua $AI$. Hai tâm $I$ và $I_a$ nằm trên $AI$ (@thm:ctr-incentre, @def:tcc-excircle), nên $\sigma$ biến mỗi đường tròn $\omega$ và $\omega_a$ thành chính nó. Đường thẳng $BC$ tiếp xúc với cả hai đường tròn, nên ảnh $t$ của nó cũng tiếp xúc với cả hai. Điểm $S$ nằm trên $AI$ và trên $BC$, nên $S = \sigma(S)$ nằm trên $t$.
 
 (b) Các điểm $M$, $M_b$, $M_c$ là ba điểm khác nhau của $\nu$. Theo @prop:dan-tangent, $\measuredangle(\tau, MM_b) \equiv \measuredangle M M_c M_b$. Theo @thm:pgm-midpoint, $MM_b \parallel AB$, $M_cM \parallel AC$ và $M_cM_b \parallel BC$, nên $\measuredangle(\tau, AB) \equiv \measuredangle(AC, BC)$. Đường thẳng $AI$ là đường phân giác của góc $BAC$, nên $\sigma$ đổi chỗ hai đường thẳng $AB$ và $AC$. Theo @prop:dan-reflection (b),
 $$ \measuredangle(t, AB) = \measuredangle\bigl(\sigma(BC), \sigma(AC)\bigr) \equiv -\measuredangle(BC, AC) \equiv \measuredangle(AC, BC) . $$
@@ -49,7 +49,7 @@ Hiệu của hai kết quả là $\measuredangle(t, \tau) \equiv 0$ (@prop:dan-l
 :::
 
 ::: figure fig:pbf-inversion {fig=g24-pbf-inversion width=0.85}
-Phép nghịch đảo có tâm $M$ và bán kính $\lvert MD \rvert$ (đường tròn nét đứt) giữ nguyên $\omega$ và $\omega_a$ và biến $H_a$ thành $S$. Nó biến đường tròn chín điểm $\nu$ thành đường thẳng $t$, ảnh đối xứng của $BC$ qua $AI$. Các tiếp điểm $T$ và $T_a$ trên $t$ có ảnh lần lượt là các tiếp điểm $F$ và $F_a$ trên $\nu$.
+Phép nghịch đảo có tâm $M$ và bán kính $\lvert MD \rvert$ (đường tròn nét đứt) biến mỗi đường tròn $\omega$ và $\omega_a$ thành chính nó, và biến $H_a$ thành $S$. Nó biến đường tròn chín điểm $\nu$ thành đường thẳng $t$, ảnh đối xứng của $BC$ qua $AI$. Các tiếp điểm $T$ và $T_a$ trên $t$ có ảnh lần lượt là các tiếp điểm $F$ và $F_a$ trên $\nu$.
 :::
 
 ## Định lý
@@ -67,7 +67,7 @@ Cho hai đường tròn $\omega_1$, $\omega_2$ có tâm lần lượt là $O_1$,
 :::
 
 ::: proof
-*Phép nghịch đảo.* Giả sử $b \ne c$, và đặt $\delta = \tfrac12 \lvert b - c \rvert > 0$. Đường thẳng $BC$ tiếp xúc với $\omega$ tại $D$, nên theo @prop:rax-power, $\operatorname{pow}(M, \omega) = \lvert MD \rvert^2 = \delta^2$, và tương tự, $\operatorname{pow}(M, \omega_a) = \lvert MD' \rvert^2 = \delta^2$. Gọi $\iota$ là phép nghịch đảo có tâm $M$ và bán kính $\delta$. Theo @prop:ivc-power-circle, $\iota$ giữ nguyên $\omega$ và $\omega_a$.
+*Phép nghịch đảo.* Giả sử $b \ne c$, và đặt $\delta = \tfrac12 \lvert b - c \rvert > 0$. Đường thẳng $BC$ tiếp xúc với $\omega$ tại $D$, nên theo @prop:rax-power, $\operatorname{pow}(M, \omega) = \lvert MD \rvert^2 = \delta^2$, và tương tự, $\operatorname{pow}(M, \omega_a) = \lvert MD' \rvert^2 = \delta^2$. Gọi $\iota$ là phép nghịch đảo có tâm $M$ và bán kính $\delta$. Theo @prop:ivc-power-circle, $\iota$ biến mỗi đường tròn $\omega$ và $\omega_a$ thành chính nó.
 
 *Ảnh của $\nu$.* Đường tròn $\nu$ đi qua $M$. Vậy theo @thm:ivc-line-circle (c), ảnh của nó là một đường thẳng $\nu'$ song song với $\tau$, và $M$ không nằm trên $\nu'$. Chân đường cao $H_a$ nằm trên $\nu$, và theo @lem:pbf-foot-bisector, điểm $S$ nằm trên tia $MH_a$ với $\lvert MS \rvert \cdot \lvert MH_a \rvert = \delta^2$. Vậy $\iota(H_a) = S$, và $\nu'$ là đường thẳng đi qua $S$ và song song với $\tau$. Theo @lem:pbf-fourth-tangent, $t$ cũng đi qua $S$, và $\measuredangle(t, \tau) \equiv 0$. Vậy $\nu' = t$ theo quy tắc (iii) của @prop:dan-laws.
 

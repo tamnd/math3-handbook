@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G24-olympiad-geometry/12-pascal-feuerbach/notes.md
-source_hash: "30634c58"
+source_hash: "8417cbbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Blaise Pascal phát biểu định lý về lục giác năm 1640, khi mới mười sáu tuổi, trên một tờ giấy in [@pascal1640]. Ông chứng minh định lý cho một đường tròn và chuyển nó sang các đường cônic khác bằng phép chiếu. Năm 1806, Charles-Julien Brianchon tìm ra định lý về sáu tiếp tuyến từ cực và đường đối cực của các điểm trong định lý Pascal [@brianchon1806], như trong @sec:pbf-brianchon.
 
-Năm 1821, Brianchon và Jean-Victor Poncelet chỉ ra rằng chín điểm nằm trên một đường tròn [@brianchon1821]. Năm 1822, Karl Wilhelm Feuerbach tính khoảng cách giữa các tâm bằng lượng giác [@feuerbach1822]. Ông thấy rằng đường tròn đi qua chân các đường cao tiếp xúc với cả bốn đường tròn tiếp xúc với các cạnh, tiếp xúc trong với đường tròn ở bên trong tam giác và tiếp xúc ngoài với các đường tròn ở bên ngoài.
+Năm 1821, Brianchon và Jean-Victor Poncelet chỉ ra rằng chín điểm nằm trên một đường tròn [@brianchon1821]. Năm 1822, Karl Wilhelm Feuerbach tính khoảng cách giữa các tâm bằng lượng giác [@feuerbach1822]. Ông thấy rằng đường tròn đi qua chân các đường cao tiếp xúc với cả bốn đường tròn tiếp xúc với các cạnh, trong đó đường tròn ở bên trong tam giác tiếp xúc trong với nó, còn các đường tròn ở bên ngoài tiếp xúc ngoài với nó.
 
 @exr:pbf-imo2019, @exr:pbf-imo2021 và @exr:pbf-imo2011 lấy từ các đề thi chính thức năm 2019, 2021 và 2011 [@imo2019; @imo2021; @imo2011].
 
