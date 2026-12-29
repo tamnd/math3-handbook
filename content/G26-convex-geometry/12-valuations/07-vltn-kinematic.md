@@ -94,7 +94,7 @@ $$ \Phi(K, sB_0) = \int_{SO(n)} \int_{E_0^\perp} \int_{E_0} V_j(K \cap \rho(sB_0
 Put $D = K \cap \rho(E_0 + b)$. A point $\rho(x + b)$ with $x \in E_0$ lies in $RB$ only if $|x| \le R$, so $D \subseteq \rho(RB_0 + b)$. If $|a| \le s - R$, the integrand is $V_j(D)$; if $|a| > s + R$, it is $0$; and it is never above $V_j(D)$. So the inner integral lies between $\kappa_q (s - R)^q V_j(D)$ and $\kappa_q (s+R)^q V_j(D)$. By @thm:vltn-kinematic, $\Phi(K, sB_0) = \sum_k c_{njk} V_k(K) V_{n+j-k}(B_0) s^{n+j-k}$, and the terms with $n + j - k > q$ vanish. Divide by $\kappa_q s^q$ and let $s \to \infty$. Since $V_q(B_0) = \kappa_q$, only $k = n + j - q$ remains.
 :::
 
-For $j = 0$ and $q = n - 1$, the constant times $V_1$ is the mean width, by @eq:mixv-first-intrinsic: the measure of the hyperplanes that meet $K$ is $w(K)$. For $n = 2$ and $q = 1$, the measure of the lines that meet $K$ is $(2/\pi) V_1(K) = \operatorname{per}(K)/\pi$. Figure @fig:vltn-lines shows such lines.
+For $j = 0$ and $q = n - 1$, the constant times $V_1$ is the mean width, by @eq:mixv-first-intrinsic: the measure of the hyperplanes that meet $K$ is $w(K)$. For $n = 2$ and $q = 1$, the measure of the lines that meet $K$ is $(2/\pi) V_1(K) = \operatorname{per}(K)/\pi$. @fig:vltn-lines shows such lines.
 
 ::: figure fig:vltn-lines {fig=g26-vltn-lines width=0.6}
 Random lines and a convex body. The measure of the lines that meet the body is its perimeter divided by $\pi$.
@@ -112,9 +112,27 @@ $$ \mathbb{E} X = \frac{1}{d} \int_{SO(2)} \int_{\mathbb{R}} \mathbf{1}[(\rho N 
 Now $\rho N + se_2$ meets $\mathbb{R}e_1$ if and only if $N$ meets $\rho^{-1}(E_0 - se_2)$. Since $\nu_+$ does not change under $\rho \mapsto \rho^{-1}$, $\mathbb{E}X$ is $1/d$ times the $\mu_1$-measure of the lines that meet $N$. By @eq:vltn-crofton this is $c_{2,0,1} V_1(N)/d = 2\ell/(\pi d)$. If $\ell \le d$ and $X \ge 2$, then $\ell = d$ and $\rho N$ is vertical. This happens for two rotations only, a null set, since the invariant measure $\nu_+$ gives the same mass to infinitely many disjoint points. So $X \in \{0, 1\}$ almost surely, and $\mathbb{P}(X = 1) = \mathbb{E}X$.
 :::
 
-For $\ell = d$ the probability is $2/\pi \approx 0.6366$. Our program throws $10^6$ needles with a fixed seed and finds $0.636699$; for $\ell = 3d$ it finds the mean $1.910182$, against $6/\pi \approx 1.909859$. Figure @fig:vltn-buffon shows a few throws.
+For $\ell = d$ the probability is $2/\pi \approx 0.6366$. Our program throws $10^6$ needles with a fixed seed and finds $0.636699$; for $\ell = 3d$ it finds the mean $1.910182$, against $6/\pi \approx 1.909859$. @fig:vltn-buffon shows a few throws.
 
 ```go file=examples/G26/valuations/valuations.go region=needle
+// Needle throws n needles of length l on lines at distance d, with a fixed
+// seed. It returns the share of needles that meet a line and the mean
+// number of crossings.
+func Needle(n int, l, d float64, seed int64) (hit, mean float64) {
+    rng := rand.New(rand.NewSource(seed))
+    hits, total := 0, 0
+    for i := 0; i < n; i++ {
+        y := rng.Float64() * d        // height of one end
+        th := rng.Float64() * math.Pi // direction
+        y2 := y + l*math.Sin(th)      // height of the other end
+        c := int(math.Floor(y2 / d))  // lines y = kd crossed, k = 1..c
+        if c > 0 {
+            hits++
+        }
+        total += c
+    }
+    return float64(hits) / float64(n), float64(total) / float64(n)
+}
 ```
 
 ::: figure fig:vltn-buffon {fig=g26-vltn-buffon width=0.75}
