@@ -94,7 +94,7 @@ We now have a cycle of maps, drawn in @fig:eqvt-three. Each arrow names the data
 So from any one of $\mathrm{biinv}(f)$, $\mathrm{isHAE}(f)$ and $\mathrm{isContrMap}(f)$ we get the other two. This is a statement about maps between the three types. It does not say that the maps are inverse to each other, and they are not, as @sec:eqvt-homotopies showed for the round trip through an inverse with two homotopies. Chapter 4 proves, with function extensionality, that for a fixed $f$ each of the three types has at most one element up to paths. Then the maps of the cycle are equivalences. From now on we prove that a map is an equivalence with whichever of the three forms is the most convenient.
 
 ::: figure fig:eqvt-three {fig=f11-eqvt-three width=0.8}
-The three definitions of an equivalence at the corners of a triangle, with an inverse with two homotopies in the middle. The arrows are the maps of this section: one inverse from two, the change of one homotopy, the centers $(g(b), \varepsilon(b))$ of the fibers, and the inverse made from the centers. No arrow is claimed to be an inverse of another.
+The three definitions of an equivalence at the corners of a triangle, with an inverse with two homotopies in the middle. The arrows are the maps of this section: one inverse from two, two inverses from one, the change of one homotopy, the centers $(g(b), \varepsilon(b))$ of the fibers, and the inverse made from the centers. No arrow is claimed to be an inverse of another.
 :::
 
 ::: check chk:eqvt-adjoint

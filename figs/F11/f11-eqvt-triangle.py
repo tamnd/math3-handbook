@@ -55,5 +55,5 @@ def triangle(c):
     c.label((3.8, 0.9), r"\tau(x)", pos="center", size="footnotesize")
     c.arrow((2.0, 1.25), (2.45, 1.25), color="muted", width=0.7)
     c.label((2.225, 1.25), "f", pos="above", color="muted", size="footnotesize")
-    c.text((0.1, 1.75), "A", pos="right", size="footnotesize", color="muted")
-    c.text((2.75, 1.75), "B", pos="right", size="footnotesize", color="muted")
+    c.label((0.1, 1.75), "A", pos="right", size="footnotesize", color="muted")
+    c.label((2.75, 1.75), "B", pos="right", size="footnotesize", color="muted")

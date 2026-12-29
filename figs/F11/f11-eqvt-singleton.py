@@ -55,4 +55,4 @@ def singleton(c):
         c.label(p[len(p) // 3], f"p_{k + 1}", pos="above" if k < 2 else "below", color="series1",
                 size="footnotesize")
     c.label(LOOP[len(LOOP) // 2], r"\ell", pos="left", color="series2", size="footnotesize")
-    c.point(A, "a", pos="right", color="ink")
+    c.point(A, "a", pos="below", color="ink")

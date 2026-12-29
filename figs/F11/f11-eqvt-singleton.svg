@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.5pt" height="169.02pt" viewBox="0 0 311.5 169.02">
 <!-- figure f11-eqvt-singleton from figs/F11/f11-eqvt-singleton.py, function singleton; fig:eqvt-singleton -->
-<metadata id="m3-figure">{"name": "f11-eqvt-singleton", "source": "figs/F11/f11-eqvt-singleton.py", "function": "singleton", "labels": ["fig:eqvt-singleton"], "sha256": "fe8b3ce87987eab72aa44cf524979bb0e9464fa8c449bd76890ecb7ac6db23fc", "alt": "A point a on the left. Three curved paths labelled p_1, p_2 and p_3 go from a to end points x_1, x_2 and x_3 on the right, and a loop labelled l leaves a and comes back to a on the left. On each path and on the loop an arrow head points back toward a."}</metadata>
+<metadata id="m3-figure">{"name": "f11-eqvt-singleton", "source": "figs/F11/f11-eqvt-singleton.py", "function": "singleton", "labels": ["fig:eqvt-singleton"], "sha256": "29908a7709a08cb741927385594918a111a90d3b9fe8a20dd23952b39e71c606", "alt": "A point a on the left. Three curved paths labelled p_1, p_2 and p_3 go from a to end points x_1, x_2 and x_3 on the right, and a loop labelled l leaves a and comes back to a on the left. On each path and on the loop an arrow head points back toward a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,6 +99,6 @@
 <use xlink:href="#glyph-2-1" x="4.116" y="82.005"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="81.884" y="85.937"/>
+<use xlink:href="#glyph-0-1" x="74.908" y="92.892"/>
 </g>
 </svg>

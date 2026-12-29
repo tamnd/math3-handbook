@@ -9,7 +9,7 @@ are exactly the marked points of B.
 
 from mhb.figlib import figure, tint
 
-W, H = 3.6, 3.0
+W, H = 3.1, 3.1
 F, G = [0, 1, 1], [1, 1, 0]
 PAIRS = [(a, b) for a in range(3) for b in range(3) if F[a] == G[b]]
 assert PAIRS == [(0, 2), (1, 0), (1, 1), (2, 0), (2, 1)]
@@ -17,7 +17,7 @@ assert len(PAIRS) == sum(F.count(c) * G.count(c) for c in range(2))
 COL = 1
 FIBG = [b for b in range(3) if G[b] == F[COL]]
 assert FIBG == [0, 1] and [b for (a, b) in PAIRS if a == COL] == FIBG
-X0, Y0, D = 1.0, 0.75, 0.8
+X0, Y0, D = 1.0, 0.95, 0.8
 
 
 def pos(a, b):
@@ -48,5 +48,5 @@ def pullback(c):
                 c.point(pos(a, b), color="ink")
             else:
                 c.point(pos(a, b), color="muted", hollow=True)
-    c.label((X0 + D + 0.1, Y0 - 0.95), "A", pos="center", size="footnotesize", math=True)
-    c.label((X0 - 0.95, Y0 + D), "B", pos="center", size="footnotesize", math=True)
+    c.label((X0 + D, Y0 - 0.85), "A", pos="center", size="footnotesize", math=True)
+    c.label((X0 - 0.9, Y0 + D), "B", pos="center", size="footnotesize", math=True)

@@ -11,7 +11,7 @@ $$\mathrm{tot}(g) : \sum_{x : A} P(x) \to \sum_{x : A} Q(x), \qquad \mathrm{tot}
 It keeps the point $x$ of the base and applies $g_x$ in the column above it, as @fig:eqvt-total shows. The family $g$ is a **fiberwise equivalence** if each $g_x$ is an equivalence.
 
 ::: figure fig:eqvt-total {fig=f11-eqvt-total width=0.85}
-A family of maps over a base with three points. On the left the columns $P(x)$, on the right the columns $Q(x)$, with the same base below both. Each map $g_x$ sends the column $P(x)$ to the column $Q(x)$, and together they form the map $\mathrm{tot}(g)$ of the total spaces. The fiber of $\mathrm{tot}(g)$ over a point $(x, v)$ is marked, and it has the same size as the fiber of $g_x$ over $v$.
+A family of maps over a base with three points. Above each point $x$ of the base stand the column $P(x)$ on the left and the column $Q(x)$ on the right. The arrows between them draw the map $g_x$, and together they form the map $\mathrm{tot}(g)$ of the total spaces. The fiber of $\mathrm{tot}(g)$ over the point $(1, 0)$ is marked. It has two points, as the fiber of $g_1$ over $0$ has.
 :::
 
 For finite sets the picture says that $\mathrm{tot}(g)$ is a bijection exactly when each $g_x$ is one. Take $A := \mathbf{2}$, $P(0_2) := Q(0_2) := \mathrm{Fin}(2)$, $P(1_2) := Q(1_2) := \mathrm{Fin}(1)$, the swap as $g_{0_2}$ and the identity as $g_{1_2}$. Then $\mathrm{tot}(g)$ exchanges $(0_2, 0)$ and $(0_2, 1)$ and fixes $(1_2, 0)$. The fiber of $\mathrm{tot}(g)$ over a point $(x, v)$ consists of pairs with first component $x$, so it is a copy of the fiber of $g_x$ over $v$. The next lemma proves this in type theory.

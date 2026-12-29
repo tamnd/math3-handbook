@@ -11,7 +11,7 @@ import numpy as np
 
 from mhb.figlib import figure
 
-W, H = 5.3, 2.0
+W, H = 5.3, 1.7
 N = 13                                                    # samples on each arc
 
 
@@ -92,7 +92,7 @@ SCALE = 0.2                                               # a letter is 0.2 wide
 STEP = 0.32
 ROW0 = [GROUPS[0][:10], GROUPS[0][10:]]
 X0, X1, X2 = 0.15, 3.6, 4.85
-TOPS = [1.75, 1.2]
+TOPS = [1.45, 0.9]
 SEPS = [3.4, 4.6]
 assert X0 + 9 * STEP + 0.2 < SEPS[0] < X1 and X1 + 2 * STEP + 0.2 < SEPS[1] < X2
 ALT = ("The 26 capital letters drawn as thin lines in three groups. On the left, in two rows, the 19 letters "
@@ -115,8 +115,8 @@ def letters(c):
     for k, ch in enumerate(GROUPS[1]):
         draw(c, ch, X1 + STEP * (k % 3), TOPS[k // 3] - 0.28, "series2")
     draw(c, "B", X2, TOPS[0] - 0.28, "series3")
-    c.text((X0 + 4.5 * STEP + 0.1, 0.6), "no hole", size="footnotesize")
-    c.text((X1 + STEP + 0.1, 0.6), "one hole", size="footnotesize")
-    c.text((X2 + 0.1, 0.6), "two holes", size="footnotesize")
+    c.text((X0 + 4.5 * STEP + 0.1, 0.3), "no hole", size="footnotesize")
+    c.text((X1 + STEP + 0.1, 0.3), "one hole", size="footnotesize")
+    c.text((X2 + 0.1, 0.3), "two holes", size="footnotesize")
     for x in SEPS:
-        c.segment((x, 0.45), (x, 1.85), color="light", width=0.6)
+        c.segment((x, 0.15), (x, 1.55), color="light", width=0.6)
