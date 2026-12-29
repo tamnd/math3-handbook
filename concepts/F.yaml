@@ -10345,3 +10345,91 @@
     vi: topos Schanuel
   home: F10/10-classifying-toposes/09-clto-bridges
   prerequisites: [atomic-topology, symmetric-group, classifying-topos]
+# F10 Topos Theory, Chapter 11
+- id: partial-combinatory-algebra
+  term:
+    en: partial combinatory algebra
+    vi: đại số tổ hợp tử bộ phận
+  forms:
+    en: [partial combinatory algebras]
+    vi: [các đại số tổ hợp tử bộ phận]
+  home: F10/11-effective-topos/02-eftp-pca
+  prerequisites: [partial-function]
+- id: combinatory-completeness
+  term:
+    en: combinatory completeness
+    vi: tính đầy đủ tổ hợp
+  home: F10/11-effective-topos/02-eftp-pca
+  prerequisites: [partial-combinatory-algebra]
+- id: kleene-first-algebra
+  term:
+    en: Kleene's first algebra
+    vi: đại số thứ nhất của Kleene
+  home: F10/11-effective-topos/03-eftp-algebras
+  prerequisites: [partial-combinatory-algebra, partial-recursive-function]
+- id: graph-model
+  term:
+    en: graph model
+    vi: mô hình đồ thị
+  home: F10/11-effective-topos/03-eftp-algebras
+  prerequisites: [partial-combinatory-algebra]
+- id: realizer
+  term:
+    en: realizer
+    vi: phần tử hiện thực hóa
+  forms:
+    en: [realizers]
+    vi: [các phần tử hiện thực hóa]
+  home: F10/11-effective-topos/04-eftp-assemblies
+  prerequisites: [partial-combinatory-algebra]
+- id: assembly-over-pca
+  term:
+    en: assembly
+    vi: assembly
+  forms:
+    en: [assemblies]
+    vi: [các assembly]
+  home: F10/11-effective-topos/04-eftp-assemblies
+  prerequisites: [realizer]
+- id: modest-set
+  term:
+    en: modest set
+    vi: tập khiêm tốn
+  forms:
+    en: [modest sets]
+    vi: [các tập khiêm tốn]
+  home: F10/11-effective-topos/04-eftp-assemblies
+  prerequisites: [assembly-over-pca]
+- id: partial-equivalence-relation
+  term:
+    en: partial equivalence relation
+    vi: quan hệ tương đương bộ phận
+  forms:
+    en: [partial equivalence relations]
+    vi: [các quan hệ tương đương bộ phận]
+  home: F10/11-effective-topos/04-eftp-assemblies
+  prerequisites: [equivalence-relation]
+- id: tripos
+  term:
+    en: tripos
+    vi: tripos
+  forms:
+    en: [triposes]
+    vi: [các tripos]
+  home: F10/11-effective-topos/05-eftp-tripos
+  prerequisites: [heyting-algebra]
+- id: realizability-topos
+  term:
+    en: realizability topos
+    vi: topos hiện thực hóa
+  forms:
+    en: [realizability toposes]
+    vi: [các topos hiện thực hóa]
+  home: F10/11-effective-topos/06-eftp-objects
+  prerequisites: [tripos, elementary-topos]
+- id: effective-topos
+  term:
+    en: effective topos
+    vi: topos hữu hiệu
+  home: F10/11-effective-topos/06-eftp-objects
+  prerequisites: [realizability-topos, kleene-first-algebra]
