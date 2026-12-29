@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G26-convex-geometry/07-alexandrov-fenchel/solutions.md
-source_hash: "4b11a67d"
+source_hash: "e8905a29"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,9 +92,9 @@ Ngoài ra $f(0) = 0$, nên $f'(0) \ge 0$. Điều này nói rằng $V(K, L) V(M,
 
 *Bước 2.* Đặt $g = h_K - a h_L$ trên $\mathbb{R}^2$. Hàm này liên tục, và $g(tv) = t g(v)$ với $t \ge 0$. Ta chứng minh rằng
 $$ g(v_1) + g(v_2) + g(v_3) = 0 \quad \text{nếu } v_1 + v_2 + v_3 = 0 \text{ và } v_1, v_2 \text{ độc lập.} $$
-Quay ba vectơ một góc $90^\circ$ và đặt chúng nối tiếp nhau. Chúng là các cạnh của một tam giác $M$, và theo một thứ tự thích hợp, ta đi quanh $M$ ngược chiều kim đồng hồ. Khi đó $v_j = l_j u_j$, trong đó $l_j$ là độ dài của một cạnh và $u_j$ là pháp tuyến đơn vị ngoài của cạnh đó. Theo @eq:mixv-area-measure và @eq:mixv-polytope-measure với $n = 2$, ta có $2V(M, K) = \sum_j l_j h_K(u_j) = \sum_j h_K(v_j)$, và điều tương tự đúng với $L$. Vậy tổng bằng $2V(K, M) - 2a V(L, M) = 0$.
+Quay ba vectơ một góc $90^\circ$ ngược chiều kim đồng hồ và đặt chúng nối tiếp nhau. Chúng là các cạnh của một tam giác $M$, và theo một thứ tự thích hợp, ta đi quanh $M$ ngược chiều kim đồng hồ. Khi đó $v_j = l_j u_j$, trong đó $l_j$ là độ dài của một cạnh và $u_j$ là pháp tuyến đơn vị ngoài của cạnh đó. Theo @eq:mixv-area-measure và @eq:mixv-polytope-measure với $n = 2$, ta có $2V(M, K) = \sum_j l_j h_K(u_j) = \sum_j h_K(v_j)$, và điều tương tự đúng với $L$. Vậy tổng bằng $2V(K, M) - 2a V(L, M) = 0$.
 
-*Bước 3.* Phép tịnh tiến $K$ theo $x$ cộng hàm tuyến tính $v \mapsto \langle x, v \rangle$ vào $g$, và Bước 2 vẫn đúng. Vậy ta có thể giả thiết $g(e_1) = g(e_2) = 0$. Với $s, t > 0$, lấy $v_1 = s e_1$ và $v_2 = t e_2$ trong Bước 2. Điều này cho $g(-s, -t) = 0$. Do tính liên tục, $g(-e_1) = g(-e_2) = 0$. Bây giờ cặp $-s e_1, -t e_2$, cặp $s e_1, -t e_2$ và cặp $-s e_1, t e_2$ cho $g = 0$ trong ba góc phần tư mở còn lại. Vậy $g = 0$, tức là $h_K = h_{aL}$, và theo phần 4 của @prop:cbod-support-rules, $K = aL$. Trước phép tịnh tiến, điều này có nghĩa là $K = aL + x$.
+*Bước 3.* Phép tịnh tiến $K$ theo $x$ cộng hàm tuyến tính $v \mapsto \langle x, v \rangle$ vào $g$, và Bước 2 vẫn đúng. Vậy ta có thể giả thiết $g(e_1) = g(e_2) = 0$. Với $s, t > 0$, lấy $v_1 = s e_1$ và $v_2 = t e_2$ trong Bước 2. Điều này cho $g(-s, -t) = 0$. Do tính liên tục, $g(-e_1) = g(-e_2) = 0$. Bây giờ cặp $-s e_1, -t e_2$, cặp $s e_1, -t e_2$ và cặp $-s e_1, t e_2$ cho $g = 0$ trong ba góc phần tư mở còn lại. Vậy $g = 0$, tức là $h_K = h_{aL}$, và theo phần 4 của @prop:cbod-support-rules, $K = aL$. Trước phép tịnh tiến, điều này có nghĩa là $K = aL - x$, một ảnh tịnh tiến của $aL$.
 :::
 
 ::: solution exr:alfe-waerden
