@@ -14,7 +14,7 @@ from mhb.figlib import FULL, figure, tint
 TITLES = {1: ("1 Peano curves",), 2: ("2 Paracompact", "spaces"), 3: ("3 Stone-Čech",),
           4: ("4 Covering", "dimension"), 5: ("5 Inductive", "dimensions"), 6: (r"6 $\mathbb{R}^n$ has", "dimension $n$"),
           7: ("7 Menger-Nöbeling",), 8: ("8 Cohomological", "dimension"), 9: ("9 Absolute", "retracts"),
-          10: ("10 Indecomposable", "continua"), 11: ("11 Homogeneous", "continua"), 12: ("12 Hilbert cube",)}
+          10: ("10 Continua and", "the pseudo-arc"), 11: ("11 Homogeneous", "continua"), 12: ("12 Hilbert cube",)}
 PARTS = {"I": [1, 2, 3], "II": [4, 5, 6, 7], "III": [8, 9], "IV": [10, 11, 12]}
 SEMESTER = {1, 2, 4, 5, 6, 7}   # the course of one semester, the shaded boxes
 # The chapters that each chapter uses, from docs/plan/102_g27.md, Section 4.

@@ -1,0 +1,3 @@
+# The alt text of figs/G27/g27-pean-kkm.py in Vietnamese.
+alt:
+  g27-pean-kkm: "Một tam giác với các đỉnh e 0, e 1, e 2. Gần mỗi đỉnh có một miền tứ giác có màu, được đánh dấu C 0, C 1 hoặc C 2. Trên mỗi cạnh, giữa hai miền có một tam giác nhỏ màu xám, nơi hai tập chồng lên nhau. Ba tập chỉ gặp nhau tại tâm, được đánh dấu bằng một chấm."

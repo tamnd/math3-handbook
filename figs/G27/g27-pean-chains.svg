@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.95pt" height="91.59pt" viewBox="0 0 339.95 91.59">
 <!-- figure g27-pean-chains from figs/G27/g27-pean-chains.py, function plot; fig:pean-chains -->
-<metadata id="m3-figure">{"name": "g27-pean-chains", "source": "figs/G27/g27-pean-chains.py", "function": "plot", "labels": ["fig:pean-chains"], "sha256": "c23a9fb63185b23ba09d53c7762b40c71670705e5c83674c2b1c4c4127e2d5b3", "alt": "Three panels. In each, a grey oval set and two points x and y. The first panel joins x and y by a segment. The second puts three more points between them inside the grey set and joins the five points by a polygon. The third puts four small grey sets around consecutive points and a finer polygon of seventeen points inside them."}</metadata>
+<metadata id="m3-figure">{"name": "g27-pean-chains", "source": "figs/G27/g27-pean-chains.py", "function": "plot", "labels": ["fig:pean-chains"], "sha256": "2396df71e037a2aa9f017c8610986b9e0cbe8cdf2daaf934977fea57a197ca20", "alt": "Three panels, each with two points x and y. In the first two panels a grey oval set contains them. The first panel joins x and y by a segment. The second puts three more points between them inside the grey set and joins the five points by a polygon. The third puts four small grey sets around consecutive points and a finer polygon of seventeen points inside them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

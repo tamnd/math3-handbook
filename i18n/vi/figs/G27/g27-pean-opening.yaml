@@ -1,0 +1,3 @@
+# The alt text of figs/G27/g27-pean-opening.py in Vietnamese.
+alt:
+  g27-pean-opening: "Ba hình vuông đơn vị đặt bên cạnh nhau. Trong mỗi hình vuông có một lưới màu xám, gồm 3 nhân 3 hình vuông ở hình thứ nhất và 9 nhân 9 hình vuông ở hai hình còn lại, và một đường gấp khúc nối tâm của các hình vuông cạnh 1/3, 1/9 và 1/27. Đường gấp khúc bắt đầu ở góc dưới bên trái, chạy lên, xuống rồi lại lên theo các cột, và kết thúc ở góc trên bên phải, với một mẫu cùng kiểu nhưng mịn hơn ở mỗi bước."

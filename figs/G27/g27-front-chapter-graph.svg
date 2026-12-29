@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="164.5pt" viewBox="0 0 377.47 164.5">
 <!-- figure g27-front-chapter-graph from figs/G27/g27-front-chapter-graph.py, function chapter_graph; fig:g27-chapter-graph -->
-<metadata id="m3-figure">{"name": "g27-front-chapter-graph", "source": "figs/G27/g27-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:g27-chapter-graph"], "sha256": "e5e2c59bf2cbe7067948e2877b5ef1d60dbbc71ced30515e38aec9ab38612a28", "alt": "Twelve boxes, one for each chapter of the book, with its number and a short title, in four labelled frames for the four parts. Chapters 1, 2, 4, 5, 6 and 7 are shaded. Part I runs along the bottom, with Chapters 1, 3 and 2 from left to right. Part II is above it in two rows: Chapter 4 stands above the gap between 3 and 2, with arrows up from 3 and from 2, and Chapter 5 is to its left, with an arrow from 4 to 5. In the upper row Chapter 6 stands above 5, with arrows up from 5 and from 1, and Chapter 7 is to its right, with an arrow from 6 to 7. Part III is at the right: Chapter 9 is in the bottom row, with an arrow from 2, and Chapter 8 is above it, with an arrow from 4 along the row. Part IV runs along the top, with Chapters 10, 11 and 12. A long arrow goes up from 1 to 10 at the left edge, an arrow goes from 10 to 11, and a long arrow goes up from 9 to 12 at the right edge."}</metadata>
+<metadata id="m3-figure">{"name": "g27-front-chapter-graph", "source": "figs/G27/g27-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:g27-chapter-graph"], "sha256": "750da9b0b1800e8a0eccd9b427e43d88f95f09af230af2ff5b82ce9a40cf5e7f", "alt": "Twelve boxes, one for each chapter of the book, with its number and a short title, in four labelled frames for the four parts. Chapters 1, 2, 4, 5, 6 and 7 are shaded. Part I runs along the bottom, with Chapters 1, 3 and 2 from left to right. Part II is above it in two rows: Chapter 4 stands above the gap between 3 and 2, with arrows up from 3 and from 2, and Chapter 5 is to its left, with an arrow from 4 to 5. In the upper row Chapter 6 stands above 5, with arrows up from 5 and from 1, and Chapter 7 is to its right, with an arrow from 6 to 7. Part III is at the right: Chapter 9 is in the bottom row, with an arrow from 2, and Chapter 8 is above it, with an arrow from 4 along the row. Part IV runs along the top, with Chapters 10, 11 and 12. A long arrow goes up from 1 to 10 at the left edge, an arrow goes from 10 to 11, and a long arrow goes up from 9 to 12 at the right edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -497,38 +497,42 @@
 <use xlink:href="#glyph-0-13" x="343.266" y="154.66"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="9.219" y="22.142"/>
-<use xlink:href="#glyph-0-38" x="13.375" y="22.142"/>
+<use xlink:href="#glyph-0-6" x="13.858" y="23.13"/>
+<use xlink:href="#glyph-0-38" x="18.015" y="23.13"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="19.767" y="22.142"/>
-<use xlink:href="#glyph-0-8" x="22.422" y="22.142"/>
-<use xlink:href="#glyph-0-26" x="27.267" y="22.142"/>
-<use xlink:href="#glyph-0-7" x="31.79" y="22.142"/>
+<use xlink:href="#glyph-0-23" x="24.407" y="23.13"/>
+<use xlink:href="#glyph-0-9" x="30.181" y="23.13"/>
+<use xlink:href="#glyph-0-8" x="34.687" y="23.13"/>
+<use xlink:href="#glyph-0-3" x="39.532" y="23.13"/>
+<use xlink:href="#glyph-0-24" x="42.356" y="23.13"/>
+<use xlink:href="#glyph-0-8" x="44.779" y="23.13"/>
+<use xlink:href="#glyph-0-11" x="49.624" y="23.13"/>
+<use xlink:href="#glyph-0-1" x="54.371" y="23.13"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="35.849" y="22.142"/>
-<use xlink:href="#glyph-0-9" x="39.675" y="22.142"/>
-<use xlink:href="#glyph-0-20" x="44.18" y="22.142"/>
-<use xlink:href="#glyph-0-21" x="51.242" y="22.142"/>
+<use xlink:href="#glyph-0-1" x="60.691" y="23.13"/>
+<use xlink:href="#glyph-0-8" x="64.776" y="23.13"/>
+<use xlink:href="#glyph-0-26" x="69.621" y="23.13"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="55.944" y="22.142"/>
-<use xlink:href="#glyph-0-13" x="60.449" y="22.142"/>
-<use xlink:href="#glyph-0-1" x="63.936" y="22.142"/>
-<use xlink:href="#glyph-0-33" x="68.021" y="22.142"/>
-<use xlink:href="#glyph-0-34" x="72.428" y="22.142"/>
-<use xlink:href="#glyph-0-7" x="74.788" y="22.142"/>
+<use xlink:href="#glyph-0-3" x="17.027" y="31.695"/>
+<use xlink:href="#glyph-0-18" x="19.852" y="31.695"/>
+<use xlink:href="#glyph-0-7" x="24.661" y="31.695"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="27.951" y="32.455"/>
-<use xlink:href="#glyph-0-9" x="31.777" y="32.455"/>
-<use xlink:href="#glyph-0-8" x="36.282" y="32.455"/>
-<use xlink:href="#glyph-0-3" x="41.127" y="32.455"/>
-<use xlink:href="#glyph-0-24" x="43.952" y="32.455"/>
-<use xlink:href="#glyph-0-8" x="46.375" y="32.455"/>
-<use xlink:href="#glyph-0-11" x="51.22" y="32.455"/>
-<use xlink:href="#glyph-0-1" x="55.967" y="32.455"/>
+<use xlink:href="#glyph-0-21" x="30.892" y="31.695"/>
+<use xlink:href="#glyph-0-13" x="35.531" y="31.695"/>
+<use xlink:href="#glyph-0-7" x="39.018" y="31.695"/>
+<use xlink:href="#glyph-0-11" x="43.013" y="31.695"/>
+<use xlink:href="#glyph-0-26" x="47.76" y="31.695"/>
+<use xlink:href="#glyph-0-9" x="52.283" y="31.695"/>
+<use xlink:href="#glyph-0-16" x="56.789" y="31.695"/>
+<use xlink:href="#glyph-0-1" x="59.81" y="31.695"/>
+<use xlink:href="#glyph-0-2" x="63.895" y="31.695"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-10" x="67.158" y="31.695"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="100.322" y="21.896"/>
