@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D15-randomized-algorithms/00-front/01-d15-how-to-use.md
-source_hash: "c153ca93"
+source_hash: "733ec996"
 translator: agent
 reviewed_by: ""
 ---

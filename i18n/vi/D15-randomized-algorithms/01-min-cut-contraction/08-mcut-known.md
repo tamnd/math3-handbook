@@ -1,7 +1,7 @@
 ---
 title: "Những gì đã biết"
 source: content/D15-randomized-algorithms/01-min-cut-contraction/08-mcut-known.md
-source_hash: "2e89d10e"
+source_hash: "cb4ffc14"
 translator: agent
 reviewed_by: ""
 ---
