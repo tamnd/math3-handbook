@@ -1,7 +1,7 @@
 ---
 title: "Phép chọn và các tính chất phổ dụng"
 source: content/F11-homotopy-type-theory/04-univalence-and-function-extensionality/06-uafe-universal.md
-source_hash: "22aa0b1b"
+source_hash: "c9df45ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một họ các cột $B(x)$ trên các điểm $x$ của $A$. Một phần tử
 
 ## Các ánh xạ đi ra từ các phép tạo kiểu
 
-Các quy tắc của một phép tạo kiểu nói cách dựng một ánh xạ đi ra từ nó. Kết quả tiếp theo nói rằng mỗi ánh xạ đi ra từ nó có được theo cách này, một lần duy nhất và sai khác một đường.
+Các quy tắc của một phép tạo kiểu nói cách dựng một ánh xạ đi ra từ nó. Kết quả tiếp theo nói rằng mỗi ánh xạ đi ra từ nó có được theo cách này đúng một lần, sai khác một đường.
 
 ::: proposition prop:uafe-universal (Các ánh xạ đi ra từ các phép tạo kiểu) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Cho $A$, $B$ và $C$ là các kiểu, và cho $D$ là một họ trên $A$.
@@ -39,7 +39,7 @@ Cho $A$, $B$ và $C$ là các kiểu, và cho $D$ là một họ trên $A$.
 :::
 
 ::: proof
-Trong mỗi phần, ta gọi ánh xạ là $\varphi$ và nghịch đảo của nó là $\psi$. Một hợp thành là ánh xạ đồng nhất theo phép tính. Với hợp thành kia, ta chứng minh một đường tại mỗi điểm nhờ nguyên lý quy nạp của phép tạo kiểu, và @thm:uafe-funext biến nó thành một đường. Khi đó phần 2 của @lem:eqvt-biinv-inverse cho $\mathrm{biinv}(\varphi)$.
+Trong mỗi phần, ta gọi ánh xạ là $\varphi$ và nghịch đảo của nó là $\psi$. Một hợp thành là ánh xạ đồng nhất theo phép tính. Với hợp thành kia, ta dựng một đường tại mỗi điểm nhờ nguyên lý quy nạp của phép tạo kiểu, và @thm:uafe-funext biến nó thành một đường. Khi đó phần 2 của @lem:eqvt-biinv-inverse cho $\mathrm{biinv}(\varphi)$.
 
 Phần 1. Hàm khử của $\mathbf{0}$ cho $a : \mathbf{0} \to C$, đó là tâm. Với $f : \mathbf{0} \to C$, hàm khử của $\mathbf{0}$ cũng cho một phần tử của $\prod_{x : \mathbf{0}} (a(x) = f(x))$, vì không có trường hợp nào cần xét. Ở đây ta dùng tính ngoại diên: @thm:uafe-funext cho một đường $a = f$, và đó là phép co rút.
 
@@ -52,7 +52,7 @@ Phần 4. Đặt $\psi(g) := \lambda w.\, g(\mathrm{pr}_1(w))(\mathrm{pr}_2(w))$
 
 Trong phần 1, ta không bao giờ cần một phần tử của $\mathbf{0}$: hai ánh xạ đi ra từ $\mathbf{0}$ có cùng giá trị tại mỗi điểm vì một lý do tầm thường. Phần 3 là quy tắc “một ánh xạ đi ra từ một tổng là một cặp ánh xạ”. Với $A := B := \mathbf{1}$, nó cho $(\mathbf{1} + \mathbf{1} \to C) \simeq C \times C$, và @exr:uafe-two-maps hỏi về dạng với $\mathbf{2}$.
 
-Các chương sau cần cùng các kết quả này cho các hàm phụ thuộc, với một họ $C$ trên phép tạo kiểu. Hai trong các chứng minh ở trên không chuyển sang được. Trong phần 4, $\psi(g)(w)$ nằm trong $C((\mathrm{pr}_1(w), \mathrm{pr}_2(w)))$, chứ không nằm trong $C(w)$. Trong phần 2, $\lambda t.\, c$ không có kiểu $\prod_{t : \mathbf{1}} C(t)$ khi $C$ thay đổi. Vì vậy ta lấy chính các hàm khử làm các nghịch đảo.
+Các chương sau cần chính các kết quả này cho các hàm phụ thuộc, với một họ $C$ trên phép tạo kiểu. Hai trong số các chứng minh ở trên không chuyển sang được. Trong phần 4, $\psi(g)(w)$ nằm trong $C((\mathrm{pr}_1(w), \mathrm{pr}_2(w)))$, chứ không nằm trong $C(w)$. Trong phần 2, $\lambda t.\, c$ không có kiểu $\prod_{t : \mathbf{1}} C(t)$ khi $C$ thay đổi. Vì vậy ta lấy chính các hàm khử làm các nghịch đảo.
 
 ::: corollary cor:uafe-universal-dependent (Các ánh xạ phụ thuộc đi ra từ các phép tạo kiểu) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Cho $A$ và $B$ là các kiểu, và cho $D$ là một họ trên $A$.
@@ -66,7 +66,7 @@ $$ \prod_{w : \sum_{x : A} D(x)} C(w) \simeq \prod_{x : A} \prod_{u : D(x)} C((x
 :::
 
 ::: proof
-Trong các phần 2 đến 4, nghịch đảo $\psi$ là hàm khử của phép tạo kiểu với động cơ $C$ (@sec:mltt-data, @sec:mltt-pi-sigma). Hợp thành $\varphi \circ \psi$ là ánh xạ đồng nhất theo các quy tắc tính, ít nhất là trên mỗi hàm tạo. Hợp thành $\psi \circ \varphi$ chỉ có cùng giá trị với ánh xạ đồng nhất tại mỗi điểm. Ta lại dùng hàm khử để chứng minh đường tại mỗi điểm này, và @thm:uafe-funext biến nó thành một đường. Khi đó phần 2 của @lem:eqvt-biinv-inverse cho $\mathrm{biinv}(\varphi)$.
+Trong các phần 2 đến 4, nghịch đảo $\psi$ là hàm khử của phép tạo kiểu với động cơ $C$ (@sec:mltt-data, @sec:mltt-pi-sigma). Hợp thành $\varphi \circ \psi$ là ánh xạ đồng nhất theo các quy tắc tính, ít nhất là trên mỗi hàm tạo. Hợp thành $\psi \circ \varphi$ chỉ có cùng giá trị với ánh xạ đồng nhất tại mỗi điểm. Ta lại dùng hàm khử để dựng đường tại mỗi điểm này, và @thm:uafe-funext biến nó thành một đường. Khi đó phần 2 của @lem:eqvt-biinv-inverse cho $\mathrm{biinv}(\varphi)$.
 
 Phần 1. Đặt $c := \mathrm{ind}_{\mathbf{0}}(C)$, đó là tâm. Cho $f : \prod_{x : \mathbf{0}} C(x)$. Hàm khử của $\mathbf{0}$ với động cơ $x \mapsto (c(x) = f(x))$ cho một phần tử của $\prod_{x : \mathbf{0}} (c(x) = f(x))$, không có trường hợp nào cần xét. @thm:uafe-funext biến nó thành một đường $c = f$, và đó là phép co rút. Ở đây không dùng phán đoán nào, vì $\mathbf{0}$ không có quy tắc tính.
 
@@ -88,7 +88,7 @@ Với một họ hằng $C$, hệ quả này cho lại @prop:uafe-universal, v�
 Cho $f : A \to C$ và $g : B \to C$, với tích thớ $A \times_C B$ và các ánh xạ $\pi_1$, $\pi_2$ và $\pi$ của @def:eqvt-pullback. Một nón trên một kiểu $T$ là một bộ ba $(p_1, p_2, K)$ với $p_1 : T \to A$, $p_2 : T \to B$ và $K : f \circ p_1 \sim g \circ p_2$. Chương 3 đã báo trước rằng một hình vuông tích thớ có tính chất phổ dụng của F6 đối với các ánh xạ đi vào nó. Bây giờ ta chứng minh điều đó.
 
 ::: proposition prop:uafe-pullback-universal (Các ánh xạ đi vào một tích thớ) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
-Cho $A$, $B$, $C$ và $T$ là các kiểu của một vũ trụ, với $f : A \to C$ và $g : B \to C$.
+Cho $A$, $B$, $C$ và $T$ là các kiểu của cùng một vũ trụ, với $f : A \to C$ và $g : B \to C$.
 
 1. Ánh xạ $\varphi(h) := (\pi_1 \circ h, \pi_2 \circ h, \pi \circ h)$ là một tương đương
 $$ (T \to A \times_C B) \simeq \sum_{p_1 : T \to A} \ \sum_{p_2 : T \to B} \ (f \circ p_1 \sim g \circ p_2). $$
@@ -109,5 +109,5 @@ Trong F6, một nón là một hình vuông giao hoán, với một phương tr�
 
 1. Hợp thành nào trong phần 3 của @prop:uafe-universal là ánh xạ đồng nhất theo phép tính, và hợp thành nào cần @thm:uafe-funext?
 2. Hãy viết ra tâm của $\mathbf{0} \to C$ với $C := \mathbb{N}$. Vì sao không có gì để chọn?
-3. Trong @prop:uafe-choice, lấy $R(x, y) := \mathbf{1}$. Bạn được tương đương nào?
+3. Trong @prop:uafe-choice, lấy $R(x, y) := \mathbf{1}$. Bạn thu được tương đương nào?
 :::

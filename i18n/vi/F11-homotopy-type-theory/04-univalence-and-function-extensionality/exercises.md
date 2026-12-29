@@ -1,13 +1,13 @@
 ---
 title: "Bài tập"
 source: content/F11-homotopy-type-theory/04-univalence-and-function-extensionality/exercises.md
-source_hash: "5e5c274a"
+source_hash: "72425117"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: exercise exr:uafe-ua-id {level=1}
-Cho $((g, \eta), (h, \varepsilon))$ là dữ liệu mà tiên đề cho với $\mathrm{idtoeqv} : (A = A) \to (A \simeq A)$. Giả sử ta đã định nghĩa $\mathrm{ua}$ là nghịch đảo phải $h$ chứ không phải là $g$. Hãy đưa ra một đường $h(\mathrm{id}_A) = \mathrm{refl}_A$. Dùng đồng luân $\gamma : g \sim h$ của @lem:eqvt-biinv-inverse.
+Gọi $((g, \eta), (h, \varepsilon))$ là dữ liệu mà tiên đề cung cấp cho $\mathrm{idtoeqv} : (A = A) \to (A \simeq A)$. Giả sử ta đã định nghĩa $\mathrm{ua}$ là nghịch đảo phải $h$ chứ không phải là $g$. Hãy đưa ra một đường $h(\mathrm{id}_A) = \mathrm{refl}_A$. Dùng đồng luân $\gamma : g \sim h$ của @lem:eqvt-biinv-inverse.
 :::
 
 ::: exercise exr:uafe-ua-inverse {level=1}
@@ -44,7 +44,7 @@ Cho $A \simeq A'$ và $B \simeq B'$, với cả bốn kiểu trong $\mathcal{U}$
 :::
 
 ::: exercise exr:uafe-w-nat {level=2}
-Hãy thêm các kiểu W của F7 (@def:indt-w-type) vào các quy tắc. Cho $W$ là kiểu W với các hình dạng $\mathbf{2}$ và các vị trí $B(0_{\mathbf{2}}) := \mathbf{0}$ và $B(1_{\mathbf{2}}) := \mathbf{1}$. Chứng minh $W \simeq \mathbb{N}$. Hãy nói rõ bạn dùng tính ngoại diên của hàm ở bước nào, và so sánh với @prop:indt-nat-w.
+Hãy thêm các kiểu W của F7 (@def:indt-w-type) vào các quy tắc. Cho $W$ là kiểu W với các nhãn $\mathbf{2}$ và các kiểu nhánh $B(0_{\mathbf{2}}) := \mathbf{0}$ và $B(1_{\mathbf{2}}) := \mathbf{1}$. Chứng minh $W \simeq \mathbb{N}$. Hãy nói rõ bạn dùng tính ngoại diên của hàm ở bước nào, và so sánh với @prop:indt-nat-w.
 :::
 
 ::: exercise exr:uafe-sigma-to-a {level=2}
@@ -66,7 +66,7 @@ Hãy đếm các ánh xạ $f : \mathrm{Fin}(3) \to \mathrm{Fin}(2)$ theo cỡ $
 :::
 
 ::: exercise exr:uafe-lean-group {level=2 lean=true}
-Trong Lean, `Equiv.group` chuyển một cấu trúc nhóm dọc theo một tương đương. Cho `e : α ≃ β` và cho `β` là một nhóm. Chứng minh rằng `e` đưa tích đã được chuyển tới tích ban đầu. Sau đó hãy nói rõ những phát biểu nào về nhóm mới bạn có ngay, và những phát biểu nào bạn phải tự chuyển. Ở đây tiên đề đơn trị sẽ cho điều gì?
+Trong Lean, `Equiv.group` chuyển một cấu trúc nhóm dọc theo một tương đương. Cho `e : α ≃ β` và cho `β` là một nhóm. Chứng minh rằng `e` biến tích trên `α`, có được nhờ phép chuyển này, thành tích trên `β`. Sau đó hãy nói rõ những phát biểu nào về nhóm mới bạn có ngay, và những phát biểu nào bạn phải tự chuyển. Ở đây tiên đề đơn trị sẽ cho điều gì?
 
 ```lean
 example {α β : Type} [Group β] (e : α ≃ β) :
@@ -93,4 +93,4 @@ Giả sử $P + \neg P$ có một phần tử với mỗi $P : \mathcal{U}_0$ m�
 - @sec:uafe-funext chứng minh tính ngoại diên của hàm mà không dùng chính nó. Hãy thảo luận cách kiểm tra một khẳng định như thế: chứng minh trích dẫn những kết quả nào, và điều gì có thể sai?
 - Một tương đương mang dữ liệu, nhưng “$f$ là một tương đương” thì không. Hãy thảo luận vì sao kiểu của các nghịch đảo kèm hai đồng luân không qua được phép thử này, và luật nửa liên hợp thêm điều gì.
 - *Dạy lại cho người khác.* Hãy giải thích trên bảng cách phép “và” trở thành phép “hoặc” dọc theo phép đổi chỗ. Viết hai bảng, ánh xạ $T_e$ của @sec:uafe-structure, và phép kiểm tra duy nhất tại ánh xạ đồng nhất.
-- Dự án: Mở rộng chương trình trong `examples/F11/univalence` cho các cấu trúc nhóm trên $\mathrm{Fin}(4)$. Chuyển phép cộng của $\mathbb{Z}/4$ dọc theo mỗi hoán vị trong $24$ hoán vị, và đếm các bảng khác nhau mà bạn được. So sánh số đếm được với $24$ chia cho số tự đẳng cấu của $\mathbb{Z}/4$.
+- Dự án: Mở rộng chương trình trong `examples/F11/univalence` cho các cấu trúc nhóm trên $\mathrm{Fin}(4)$. Chuyển phép cộng của $\mathbb{Z}/4$ dọc theo mỗi hoán vị trong $24$ hoán vị, và đếm các bảng khác nhau mà bạn thu được. So sánh số đếm được với $24$ chia cho số tự đẳng cấu của $\mathbb{Z}/4$.

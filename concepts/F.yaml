@@ -9746,7 +9746,6 @@
   home: F10/06-internal-logic/09-intl-choice
   prerequisites: [internal-axiom-of-choice, boolean-topos, power-object]
 # F11 Homotopy Type Theory, Chapter 1
-# F11 Homotopy Type Theory, Chapter 1
 - id: judgmental-computation-rule
   term:
     en: judgmental computation rule

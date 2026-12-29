@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F11-homotopy-type-theory/04-univalence-and-function-extensionality/solutions.md
-source_hash: "6f1143bb"
+source_hash: "c9b1ccff"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:uafe-property
-1. Nếu chỉ có một nghịch đảo phải thì kiểu $\mathrm{rinv}(f)$ có thể có hai phần tử khác nhau. Lấy $f : \mathbf{2} \to \mathbf{1}$. Với mỗi $h : \mathbf{1} \to \mathbf{2}$, kiểu $\prod_{t : \mathbf{1}} (f(h(t)) = t)$ có một phần tử, vì các đường trong $\mathbf{1}$ có được từ quy nạp trên $\mathbf{1}$. Vậy $h := \lambda t.\, 0_{\mathbf{2}}$ và $h := \lambda t.\, 1_{\mathbf{2}}$ cho hai nghịch đảo phải, và chúng khác nhau, vì các giá trị của chúng tại $\star$ khác nhau. Chứng minh cần sự kiện $f \circ -$ là một tương đương, và @lem:uafe-postcompose chỉ cho điều này với một tương đương $f$.
+1. Nếu chỉ giả thiết rằng $f$ có một nghịch đảo phải thì kiểu $\mathrm{rinv}(f)$ có thể có hai phần tử khác nhau. Lấy $f : \mathbf{2} \to \mathbf{1}$. Với mỗi $h : \mathbf{1} \to \mathbf{2}$, kiểu $\prod_{t : \mathbf{1}} (f(h(t)) = t)$ có một phần tử, vì các đường trong $\mathbf{1}$ có được từ quy nạp trên $\mathbf{1}$. Vậy $h := \lambda t.\, 0_{\mathbf{2}}$ và $h := \lambda t.\, 1_{\mathbf{2}}$ cho hai nghịch đảo phải, và chúng khác nhau, vì các giá trị của chúng tại $\star$ khác nhau. Chứng minh cần sự kiện $f \circ -$ là một tương đương, và @lem:uafe-postcompose chỉ cho điều này với một tương đương $f$.
 2. Khi $(g, \varepsilon)$ cố định, cặp $(\eta(x), \tau(x))$ là một điểm của thớ của $\mathrm{ap}_f$ trên đường cố định $\varepsilon(f(x))$. Vậy phần còn lại của dữ liệu là một tích của các thớ, và ánh xạ chọn áp dụng được. Nếu $\eta$ đứng trước thì $\varepsilon$ sẽ là một hàm trên $B$, còn $\tau$ lại lấy chỉ số $x : A$. Khi đó dữ liệu không tách được thành một tích trên $A$.
 3. Hai phần tử là $\lambda x.\, \mathrm{refl}_x$ và hàm $k$ với $k(0_{\mathbf{2}}) := \mathrm{refl}$ và $k(1_{\mathbf{2}}) := \mathrm{refl}$, định nghĩa bằng quy nạp trên $\mathbf{2}$. Chúng bằng nhau: quy nạp trên $\mathbf{2}$ cho một đường giữa chúng tại mỗi điểm, với $\mathrm{refl}$ trong mỗi trường hợp, và @thm:uafe-funext cho một đường giữa hai hàm. Thật ra kiểu này co rút được. Nhờ tương đương $\mathbf{2} \simeq \mathbf{1} + \mathbf{1}$ của @sec:uafe-known, @thm:eqvt-ap-equivalence và @thm:pths-coproduct, mỗi $x = x$ tương đương với một kiểu đường trong $\mathbf{1}$. Vậy mỗi kiểu đường đó co rút được, và khi đó @thm:uafe-weak-funext áp dụng được.
 :::
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:uafe-structure
-1. Quy nạp đường chứng minh một phát biểu về một đường là biến, với một đầu tự do. Hạng thức $\mathrm{ua}(e)$ không phải là một biến, và mục tiêu có nhắc tới $e$, vốn không phải là một hàm của đường này. Để dùng quy nạp đường, trước hết ta phải viết $e$ là $\mathrm{idtoeqv}$ của một đường, nhờ $\omega_e$. Quy nạp tương đương làm bước này cho ta.
+1. Quy nạp đường dùng để chứng minh một phát biểu về một đường là biến, với một đầu tự do. Hạng thức $\mathrm{ua}(e)$ không phải là một biến, và mục tiêu có nhắc tới $e$, vốn không phải là một hàm của đường này. Để dùng quy nạp đường, trước hết ta phải viết $e$ là $\mathrm{idtoeqv}$ của một đường, nhờ $\omega_e$. Quy nạp tương đương làm bước này cho ta.
 2. Đặt $T_{B, e}(u) := \lambda b.\, e(u(e^{-1}(b)))$. Tại ánh xạ đồng nhất, $T_{A, \mathrm{id}_A}(u) \equiv \lambda b.\, u(b) \equiv u$ theo β và η, nên $t(u) := \mathrm{refl}_u$.
 3. Ở đây $T(m) \equiv \lambda b.\, \lambda b'.\, \mathrm{exch}(0_{\mathbf{2}}) \equiv \lambda b.\, \lambda b'.\, 1_{\mathbf{2}}$. Vậy kết quả của phép vận chuyển bằng phép toán hằng với giá trị $1_{\mathbf{2}}$.
 :::
@@ -70,7 +70,7 @@ reviewed_by: ""
 
 ::: solution exr:uafe-ua-inverse
 1. Ánh xạ của $\mathrm{id}_A^{-1}$ là ánh xạ nghịch đảo trái của $\mathrm{id}_A$, tức là $\lambda x.\, x$. Vậy $\mathrm{id}_A^{-1}$ và $\mathrm{id}_A$ có cùng ánh xạ. Theo @cor:uafe-equal-maps, hai tương đương có cùng ánh xạ thì bằng nhau.
-2. Dùng quy nạp đường có gốc theo $p$, với $B$ tự do. Với $p \equiv \mathrm{refl}_A$, ta có $\mathrm{refl}_A^{-1} \equiv \mathrm{refl}_A$, nên vế trái là $\mathrm{idtoeqv}(\mathrm{refl}_A) \equiv \mathrm{id}_A$ và vế phải là $\mathrm{id}_A^{-1}$. Nghịch đảo của đường ở phần 1 chứng minh mục tiêu.
+2. Dùng quy nạp đường có gốc theo $p$, với $B$ tự do. Với $p \equiv \mathrm{refl}_A$, ta có $\mathrm{refl}_A^{-1} \equiv \mathrm{refl}_A$, nên vế trái là $\mathrm{idtoeqv}(\mathrm{refl}_A) \equiv \mathrm{id}_A$ và vế phải là $\mathrm{id}_A^{-1}$. Nghịch đảo của đường ở phần 1 là đường cần tìm.
 3. Lấy $p := \mathrm{ua}(e)$ trong phần 2. Sau đó áp dụng $k \mapsto k^{-1}$ cho $\omega_e : \mathrm{idtoeqv}(\mathrm{ua}(e)) = e$. Gộp lại, ta được một đường $\mathrm{idtoeqv}(\mathrm{ua}(e)^{-1}) = e^{-1}$. Áp dụng $\mathrm{ua}$ cho đường này, và đặt $\theta_{\mathrm{ua}(e)^{-1}}^{-1}$ ở phía trước:
 $$ \mathrm{ua}(e)^{-1} = \mathrm{ua}\bigl(\mathrm{idtoeqv}(\mathrm{ua}(e)^{-1})\bigr) = \mathrm{ua}(e^{-1}). $$
 Nghịch đảo của đường này là đường cần tìm.
@@ -108,7 +108,7 @@ nhờ $\theta_p^{-1}$ và $\mathrm{ap}_{\mathrm{ua}}$. @ex:uafe-fin3 chỉ ra r�
 ::: solution exr:uafe-weak-from-pointwise
 Viết $H$ cho ánh xạ đã cho. Cho mỗi $P(x)$ có tâm $c_x$ và phép co rút $k_x$. Đặt $c := \lambda x.\, c_x$. Với $f : \prod_{x : A} P(x)$, đồng luân $x \mapsto k_x(f(x))$ đi từ $c$ tới $f$, nên $H(c, f)$ của đồng luân này là một đường $c = f$. Vậy tích co rút được với tâm $c$. Ta không dùng luật nào của $H$.
 
-Chứng minh của @thm:uafe-funext trích dẫn @thm:uafe-weak-funext, @thm:mltt-choice-map, @prop:eqvt-singleton, @prop:eqvt-retract-contractible và @thm:eqvt-fundamental-identity. Chỉ kết quả đầu tiên dùng tiên đề. Thay nó bằng kết quả của đoạn thứ nhất, và chính chứng minh đó chỉ ra rằng mỗi $\mathrm{happly}$ là một tương đương. Vậy một ánh xạ theo chiều từ các đồng luân tới các đường, không kèm luật nào, đã cho tính ngoại diên của hàm ở dạng đầy đủ.
+Chứng minh của @thm:uafe-funext trích dẫn @thm:uafe-weak-funext, @thm:mltt-choice-map, @prop:eqvt-singleton, @prop:eqvt-retract-contractible và @thm:eqvt-fundamental-identity. Chỉ kết quả đầu tiên dùng tiên đề. Thay nó bằng kết quả của đoạn thứ nhất, và chính chứng minh đó chỉ ra rằng mỗi $\mathrm{happly}$ là một tương đương. Vậy một ánh xạ theo chiều từ các đồng luân tới các đường, không kèm luật nào, đã đủ để suy ra tính ngoại diên của hàm ở dạng đầy đủ.
 :::
 
 ::: solution exr:uafe-function-types
@@ -124,7 +124,7 @@ nhờ $\eta'(u(g(f(x))))$ và $\mathrm{ap}_u(\eta(x))$. Tương tự, $F(G(v))(y
 ::: solution exr:uafe-w-nat
 Viết $\mathrm{sup}(a, k)$ với $k : B(a) \to W$. Định nghĩa $\mathit{to} : \mathbb{N} \to W$ là
 $$ \mathit{to}(0) := \mathrm{sup}(0_{\mathbf{2}}, z), \qquad \mathit{to}(\mathrm{succ}(n)) := \mathrm{sup}(1_{\mathbf{2}}, \lambda t.\, \mathit{to}(n)), $$
-trong đó $z : \mathbf{0} \to W$ có được từ hàm khử của $\mathbf{0}$. Định nghĩa $\mathit{from} : W \to \mathbb{N}$ bằng đệ quy trên $W$ và theo từng trường hợp của hình dạng: $\mathit{from}(\mathrm{sup}(0_{\mathbf{2}}, k)) := 0$ và $\mathit{from}(\mathrm{sup}(1_{\mathbf{2}}, k)) := \mathrm{succ}(\mathit{from}(k(\star)))$.
+trong đó $z : \mathbf{0} \to W$ có được từ hàm khử của $\mathbf{0}$. Định nghĩa $\mathit{from} : W \to \mathbb{N}$ bằng đệ quy trên $W$ và theo từng trường hợp của nhãn: $\mathit{from}(\mathrm{sup}(0_{\mathbf{2}}, k)) := 0$ và $\mathit{from}(\mathrm{sup}(1_{\mathbf{2}}, k)) := \mathrm{succ}(\mathit{from}(k(\star)))$.
 
 Quy nạp theo $n$ cho $\mathit{from}(\mathit{to}(n)) = n$. Tại $0$, cả hai vế đều được tính thành $0$. Tại $\mathrm{succ}(n)$, vế trái được tính thành $\mathrm{succ}(\mathit{from}(\mathit{to}(n)))$, và $\mathrm{ap}_{\mathrm{succ}}$ của giả thiết quy nạp là đường cần tìm.
 
@@ -182,13 +182,13 @@ example {α β : Type} [Group β] (e : α ≃ β) :
   exact e.apply_symm_apply _
 ```
 
-Mỗi định lý về mọi nhóm áp dụng ngay được cho nhóm mới, vì nhóm đó là một thể hiện của `Group`. Một phát biểu nối `α` với `β` thì phải được chứng minh bằng tay. Chẳng hạn, đó là phát biểu rằng `e` đưa `1` tới `1`, và phát biểu rằng `e` là một đẳng cấu nhóm. Một tính chất của riêng nhóm `β` cũng phải được chuyển bằng tay. Chẳng hạn, tính giao hoán của `β` cần được chuyển riêng sang `α`. Với tiên đề đơn trị, @prop:uafe-transport-structure sẽ mang mỗi phát biểu về `(β, *)` sang `α` dọc theo một đường. Trong Lean điều này không làm được: ở đó tính đơn trị sai (@thm:idty-not-lean).
+Mỗi định lý về mọi nhóm áp dụng ngay được cho nhóm mới, vì nhóm đó là một thể hiện của `Group`. Một phát biểu nối `α` với `β` thì phải được chứng minh bằng tay. Chẳng hạn, đó là phát biểu rằng `e` đưa `1` tới `1`, và phát biểu rằng `e` là một đẳng cấu nhóm. Một tính chất của riêng nhóm `β` cũng phải được chuyển bằng tay. Chẳng hạn, tính giao hoán của `β` cần được chuyển riêng sang `α`. Với tiên đề đơn trị, @prop:uafe-transport-structure sẽ chuyển mỗi phát biểu về `(β, *)` sang `α` dọc theo một đường. Trong Lean điều này không làm được: ở đó tính đơn trị sai (@thm:idty-not-lean).
 :::
 
 ::: solution exr:uafe-induction-gives-ua
 1. Cố định $A$. Áp dụng giả thiết với $P(B, e) := (A = B)$ và $d := \mathrm{refl}_A$. Ta được $j : \prod_{B} \prod_{e : A \simeq B} (A = B)$ cùng với một đường $c : j(A, \mathrm{id}_A) = \mathrm{refl}_A$. Ta chỉ ra rằng $j_B$ là một nghịch đảo của $\mathrm{idtoeqv}$ kèm hai đồng luân.
 
-    - Với $p : A = B$, quy nạp đường có gốc theo $p$ đưa $j(B, \mathrm{idtoeqv}(p)) = p$ về $j(A, \mathrm{id}_A) = \mathrm{refl}_A$, vì $\mathrm{idtoeqv}(\mathrm{refl}_A) \equiv \mathrm{id}_A$. Đường $c$ chứng minh điều này.
+    - Với $p : A = B$, quy nạp đường có gốc theo $p$ đưa $j(B, \mathrm{idtoeqv}(p)) = p$ về $j(A, \mathrm{id}_A) = \mathrm{refl}_A$, vì $\mathrm{idtoeqv}(\mathrm{refl}_A) \equiv \mathrm{id}_A$. Đường $c$ là đường cần tìm.
     - Với $e : A \simeq B$, áp dụng giả thiết lần nữa, với $P(B, e) := (\mathrm{idtoeqv}(j(B, e)) = e)$. Tại tâm, ta cần $\mathrm{idtoeqv}(j(A, \mathrm{id}_A)) = \mathrm{id}_A$, và $\mathrm{ap}_{\mathrm{idtoeqv}}(c)$ là một đường như thế.
 
     Phần 2 của @lem:eqvt-biinv-inverse cho $\mathrm{biinv}(\mathrm{idtoeqv})$.
@@ -198,7 +198,7 @@ Cùng với @lem:uafe-equivalences-contractible và @thm:uafe-equivalence-induct
 :::
 
 ::: solution exr:uafe-lem-exch
-Viết $\mathrm{lem}(P, w) : P + \neg P$ cho giả thiết, trong đó $w$ chứng minh rằng hai phần tử bất kỳ của $P$ đều bằng nhau. Với $X : \mathcal{U}_0$, đặt
+Viết $\mathrm{lem}(P, w) : P + \neg P$ cho giả thiết, trong đó $w$ là một chứng minh rằng hai phần tử bất kỳ của $P$ đều bằng nhau. Với $X : \mathcal{U}_0$, đặt
 $$ F(X) := \sum_{f : X \to X} \ \prod_{x : X} \neg\bigl(f(x) = x\bigr), \qquad Q(X) := \mathrm{isContr}(F(X)). $$
 Cả hai đều nằm trong $\mathcal{U}_0$. Hai phần tử bất kỳ của $Q(X)$ đều bằng nhau theo @prop:uafe-contractible-property: phần tử thứ nhất làm cho $Q(X)$ co rút được. Gọi chứng minh này là $w_X$. Định nghĩa $g(X)$ theo từng trường hợp của $\mathrm{lem}(Q(X), w_X)$. Tại $\mathrm{inl}(c)$, đặt $g(X) := \mathrm{pr}_1(\mathrm{pr}_1(c))$, đó là ánh xạ của tâm. Tại $\mathrm{inr}(n)$, đặt $g(X) := \mathrm{id}_X$. Với mỗi $X$, định nghĩa này quyết định xem $F(X)$ có co rút được hay không.
 

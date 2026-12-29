@@ -22,7 +22,7 @@ Thứ tự của chương như sau. @sec:uafe-univalence phát biểu tiên đ�
 
 ::: check chk:uafe-opening
 
-1. Hãy viết bảng của phép “và” thành bốn giá trị tại $(0_{\mathbf{2}}, 0_{\mathbf{2}})$, $(0_{\mathbf{2}}, 1_{\mathbf{2}})$, $(1_{\mathbf{2}}, 0_{\mathbf{2}})$ và $(1_{\mathbf{2}}, 1_{\mathbf{2}})$. Đổi tên theo phép đổi chỗ và kiểm tra rằng bạn được phép “hoặc”.
-2. Hãy đổi tên bảng của phép “hoặc” theo cách ghép đồng nhất. Bạn được bảng nào?
-3. Hàm $x \mapsto 0_{\mathbf{2}}$ là một hàm hằng. Hãy đổi tên nó theo phép đổi chỗ, ở đối số và ở giá trị. Bạn được hàm nào?
+1. Hãy viết bảng của phép “và” thành bốn giá trị tại $(0_{\mathbf{2}}, 0_{\mathbf{2}})$, $(0_{\mathbf{2}}, 1_{\mathbf{2}})$, $(1_{\mathbf{2}}, 0_{\mathbf{2}})$ và $(1_{\mathbf{2}}, 1_{\mathbf{2}})$. Đổi tên theo phép đổi chỗ và kiểm tra rằng bạn thu được phép “hoặc”.
+2. Hãy đổi tên bảng của phép “hoặc” theo cách ghép đồng nhất. Bạn thu được bảng nào?
+3. Hàm $x \mapsto 0_{\mathbf{2}}$ là một hàm hằng. Hãy đổi tên nó theo phép đổi chỗ, ở đối số và ở giá trị. Bạn thu được hàm nào?
 :::

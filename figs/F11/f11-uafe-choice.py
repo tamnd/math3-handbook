@@ -33,9 +33,9 @@ CURVE = f_curve()
 for x, y in MARKS:
     k = np.argmin(abs(CURVE[:, 0] - x))
     assert abs(CURVE[k, 0] - x) < 1e-9 and abs(CURVE[k, 1] - y) < 1e-9
-ALT = ("A horizontal line labelled A with five points on it. Over each point stands a vertical column; one "
-       "column is labelled B of x, over the point x. Each column has one marked point. In the column B of x it "
-       "is labelled y, and a short tick beside it is labelled R of x, y. A smooth curve labelled f runs through "
+ALT = ("A horizontal line labeled A with five points on it. Over each point stands a vertical column; one "
+       "column is labeled B of x, over the point x. Each column has one marked point. In the column B of x it "
+       "is labeled y, and a short tick beside it is labeled R of x, y. A smooth curve labeled f runs through "
        "the five marked points.")
 
 

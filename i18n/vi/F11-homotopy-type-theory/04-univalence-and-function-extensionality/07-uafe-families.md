@@ -24,7 +24,7 @@ $$ \Bigl(\sum_{X : \mathcal{U}_i} (X \to A)\Bigr) \simeq (A \to \mathcal{U}_i). 
 Chứng minh dùng tiên đề cho $\mathcal{U}_i$ và cho $\mathcal{U}_{i+1}$.
 :::
 
-Kế hoạch có hai phần, mỗi hợp thành một phần. Với $\chi \circ \psi$, ta so sánh hai họ trên $A$ tại từng điểm, dùng tính đơn trị cho mỗi thớ rồi dùng tính ngoại diên cho các họ. Với $\psi \circ \chi$, ta so sánh hai cặp $(Y, k)$ và $(X, f)$. Một đường giữa chúng là một đường $Y = X$, ở đây là $\mathrm{ua}$ của một tương đương, cùng với một đường nằm trên nó. Phép tính phép vận chuyển dọc theo $\mathrm{ua}$ cho phần thứ hai.
+Kế hoạch có hai phần, mỗi hợp thành một phần. Với $\chi \circ \psi$, ta so sánh hai họ trên $A$ tại từng điểm, dùng tính đơn trị cho mỗi thớ rồi dùng tính ngoại diên cho các họ. Với $\psi \circ \chi$, ta so sánh hai cặp $(Y, k)$ và $(X, f)$. Một đường giữa chúng là một đường $Y = X$, ở đây là $\mathrm{ua}$ của một tương đương, cùng với một đường nằm trên nó. Kết quả tính phép vận chuyển dọc theo $\mathrm{ua}$ cho phần thứ hai.
 
 ::: proof
 Phần 1. Cho $P : A \to \mathcal{U}_i$. Khi đó $\chi(\psi(P)) \equiv \lambda a.\, \mathrm{fib}_{\mathrm{pr}_1}(a)$. @prop:eqvt-fibre-projection cho một tương đương $\mathrm{fib}_{\mathrm{pr}_1}(a) \simeq P(a)$ với mỗi $a$. Tiên đề cho $\mathcal{U}_i$ biến nó thành một đường $\mathrm{fib}_{\mathrm{pr}_1}(a) = P(a)$ trong $\mathcal{U}_i$. Các đường này tạo thành một đồng luân giữa hai hàm $A \to \mathcal{U}_i$. Các kiểu $A$ và $\mathcal{U}_i$ đều nằm trong $\mathcal{U}_{i+1}$, nên @thm:uafe-funext, với tiên đề cho $\mathcal{U}_{i+1}$, cho một đường $\chi(\psi(P)) = P$.
@@ -56,13 +56,13 @@ Cho $f : \mathrm{Fin}(5) \to \mathrm{Fin}(3)$ có các giá trị $0, 0, 1, 2, 2
 
 ## Họ phổ dụng
 
-Kiểu $\mathcal{U}_\bullet := \sum_{X : \mathcal{U}_i} X$ của các kiểu có điểm gốc (@def:pths-pointed) có phép chiếu $\mathrm{pr}_1 : \mathcal{U}_\bullet \to \mathcal{U}_i$. Thớ của nó trên $X$ là chính $X$, sai khác một tương đương, theo @prop:eqvt-fibre-projection cho họ $X \mapsto X$. Áp dụng @thm:uafe-families-maps ở cao hơn một vũ trụ, với $A := \mathcal{U}_i : \mathcal{U}_{i+1}$. Khi đó $\mathrm{pr}_1$ tương ứng với họ $X \mapsto X$ trên $\mathcal{U}_i$.
+Kiểu $\mathcal{U}_\bullet := \sum_{X : \mathcal{U}_i} X$ của các kiểu có điểm gốc (@def:pths-pointed) có phép chiếu $\mathrm{pr}_1 : \mathcal{U}_\bullet \to \mathcal{U}_i$. Thớ của nó trên $X$ là chính $X$, sai khác một tương đương, theo @prop:eqvt-fibre-projection cho họ $X \mapsto X$. Áp dụng @thm:uafe-families-maps ở vũ trụ cao hơn một bậc, với $A := \mathcal{U}_i : \mathcal{U}_{i+1}$. Khi đó $\mathrm{pr}_1$ tương ứng với họ $X \mapsto X$ trên $\mathcal{U}_i$.
 
-::: remark rem:uafe-object-classifier (Ánh xạ phân loại các họ)
+::: remark rem:uafe-object-classifier (Bộ phân loại các họ)
 Với mỗi họ $P : A \to \mathcal{U}$, phép chiếu $\sum_{a : A} P(a) \to A$ là một tích thớ của $\mathrm{pr}_1 : \mathcal{U}_\bullet \to \mathcal{U}$ dọc theo $P$, theo nghĩa của @def:eqvt-pullback [@hottbook2013, Section 4.8]. Ta phát biểu điều này mà không chứng minh. Vậy mỗi ánh xạ đi vào $A$ với các thớ trong $\mathcal{U}$ là một tích thớ của cùng một ánh xạ $\mathrm{pr}_1$, dọc theo một ánh xạ $A \to \mathcal{U}$. Theo @thm:uafe-families-maps, ánh xạ này là duy nhất, sai khác một đường. Ánh xạ $P : A \to \mathcal{U}$ là **ánh xạ phân loại của một họ kiểu**. Với một ánh xạ $f$ đi vào $A$, ánh xạ phân loại là $a \mapsto \mathrm{fib}_f(a)$. F10 có cùng bức tranh cho một topos: ở đó, bộ phân loại vật con giữ vai trò của $\mathcal{U}_\bullet \to \mathcal{U}$ đối với các ánh xạ một-một.
 :::
 
-Họ và ánh xạ là hai cách nhìn của cùng một thứ. Chương 3 thường đi từ cách nhìn này sang cách nhìn kia bằng tay, còn từ đây ta có thể tự do đi lại giữa chúng.
+Họ và ánh xạ là hai cách nhìn của cùng một thứ. Chương 3 thường phải tự chuyển từ cách nhìn này sang cách nhìn kia, còn từ đây ta có thể tự do đi lại giữa chúng.
 
 ::: check chk:uafe-families
 

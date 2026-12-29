@@ -35,7 +35,7 @@ Let $A$, $B$ and $C$ be types, and let $D$ be a family over $A$.
 :::
 
 ::: proof
-In each part we name the map $\varphi$ and its inverse $\psi$. One composite is the identity by computation. For the other one we prove a pointwise path by the induction principle of the type former, and @thm:uafe-funext turns it into a path. Part 2 of @lem:eqvt-biinv-inverse then gives $\mathrm{biinv}(\varphi)$.
+In each part we name the map $\varphi$ and its inverse $\psi$. One composite is the identity by computation. For the other one we construct a pointwise path by the induction principle of the type former, and @thm:uafe-funext turns it into a path. Part 2 of @lem:eqvt-biinv-inverse then gives $\mathrm{biinv}(\varphi)$.
 
 Part 1. The eliminator of $\mathbf{0}$ gives $a : \mathbf{0} \to C$, the center. For $f : \mathbf{0} \to C$ the eliminator of $\mathbf{0}$ also gives an element of $\prod_{x : \mathbf{0}} (a(x) = f(x))$, since there is no case to treat. Extensionality enters here: @thm:uafe-funext gives a path $a = f$, and this is the contraction.
 
@@ -62,7 +62,7 @@ $$ \prod_{w : \sum_{x : A} D(x)} C(w) \simeq \prod_{x : A} \prod_{u : D(x)} C((x
 :::
 
 ::: proof
-In parts 2 to 4 the inverse $\psi$ is the eliminator of the type former with the motive $C$ (@sec:mltt-data, @sec:mltt-pi-sigma). The composite $\varphi \circ \psi$ is the identity by the computation rules, at least on each constructor. The composite $\psi \circ \varphi$ agrees with the identity only at each point. We prove this pointwise path with the eliminator again, and @thm:uafe-funext turns it into a path. Part 2 of @lem:eqvt-biinv-inverse then gives $\mathrm{biinv}(\varphi)$.
+In parts 2 to 4 the inverse $\psi$ is the eliminator of the type former with the motive $C$ (@sec:mltt-data, @sec:mltt-pi-sigma). The composite $\varphi \circ \psi$ is the identity by the computation rules, at least on each constructor. The composite $\psi \circ \varphi$ agrees with the identity only at each point. We construct this pointwise path with the eliminator again, and @thm:uafe-funext turns it into a path. Part 2 of @lem:eqvt-biinv-inverse then gives $\mathrm{biinv}(\varphi)$.
 
 Part 1. Put $c := \mathrm{ind}_{\mathbf{0}}(C)$, the center. Let $f : \prod_{x : \mathbf{0}} C(x)$. The eliminator of $\mathbf{0}$ with the motive $x \mapsto (c(x) = f(x))$ gives an element of $\prod_{x : \mathbf{0}} (c(x) = f(x))$, with no case to treat. @thm:uafe-funext turns it into a path $c = f$, and this is the contraction. No judgment enters, since $\mathbf{0}$ has no computation rule.
 

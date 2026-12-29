@@ -7804,6 +7804,10 @@ Words that need a choice:
 | precategory | tiền phạm trù |
 | code; to encode; to decode | mã; mã hóa; giải mã |
 | retract | cái co rút |
+| retraction | phép rút, in F11 only, since phép co rút is the contraction here. F6 and F10 say phép co rút for a retraction |
+| wild category | phạm trù hoang dã, as in phân nhánh hoang dã (wild ramification) of G14 |
+| strict and univalent universe | vũ trụ ngặt và đơn trị. Chặt is not used for strict |
+| object classifier (of higher category theory) | bộ phân loại vật, as bộ phân loại vật con (subobject classifier) of F10. Topos phân loại vật of F10 is another object |
 | axiom; scheme | tiên đề; lược đồ quy tắc, since lược đồ is a scheme of G13 |
 | "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
 

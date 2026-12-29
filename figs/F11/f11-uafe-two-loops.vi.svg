@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.73pt" height="126.07pt" viewBox="0 0 331.73 126.07">
 <!-- figure f11-uafe-two-loops from figs/F11/f11-uafe-two-loops.py, function two_loops; fig:uafe-two-loops -->
-<metadata id="m3-figure">{"name": "f11-uafe-two-loops", "source": "figs/F11/f11-uafe-two-loops.py", "function": "two_loops", "labels": ["fig:uafe-two-loops"], "sha256": "a4bd344afecec27ae52c135512e93b64f86c3bec75131aaad6173fc1205d4c31", "alt": "Một hình bầu dục tô bóng có nhãn U không, với một điểm có nhãn 2 ở gần đáy của nó. Hai vòng hình cánh hoa xuất phát từ điểm đó và kết thúc tại đó: vòng bên trái có nhãn refl của 2, vòng bên phải có nhãn ua của exch. Ở ngoài cùng bên trái, một hình nhỏ có hai chấm 0 và 1 nối với hai chấm 0 và 1 bằng hai mũi tên song song. Ở ngoài cùng bên phải, cũng hình đó có các mũi tên cắt nhau, từ 0 tới 1 và từ 1 tới 0."}</metadata>
+<metadata id="m3-figure">{"name": "f11-uafe-two-loops", "source": "figs/F11/f11-uafe-two-loops.py", "function": "two_loops", "labels": ["fig:uafe-two-loops"], "sha256": "60bc8fcb17752b22d4463f12a644c8b51787cf3b44806a970924103329df67ae", "alt": "Một hình bầu dục tô bóng có nhãn U không, với một điểm có nhãn 2 ở gần đáy của nó. Hai vòng hình cánh hoa xuất phát từ điểm đó và kết thúc tại đó: vòng bên trái có nhãn refl của 2, vòng bên phải có nhãn ua của exch. Ở ngoài cùng bên trái, một hình nhỏ có hai chấm 0 và 1 nối với hai chấm 0 và 1 bằng hai mũi tên song song. Ở ngoài cùng bên phải, cũng hình đó có các mũi tên cắt nhau, từ 0 tới 1 và từ 1 tới 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Quy nạp tương đương"
 source: content/F11-homotopy-type-theory/04-univalence-and-function-extensionality/03-uafe-induction.md
-source_hash: "b98212ad"
+source_hash: "d522a569"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $$ s : \prod_{B : \mathcal{U}_i} \prod_{e : A \simeq B} P(B, e) $$
 cùng với một đường $s(A, \mathrm{id}_A) = d$.
 :::
 
-Kế hoạch là chứng minh $2 \Rightarrow 3$ trong @thm:eqvt-fundamental-identity, viết lại cho trường hợp này. Ta chuyển $d$ từ tâm tới mỗi cặp dọc theo một đường của phép co rút. Ta sửa phép co rút để đường của nó tại tâm là $\mathrm{refl}$. Khi đó kết quả tại tâm là $d$, sai khác một đường.
+Kế hoạch chính là cách chứng minh chiều $2 \Rightarrow 3$ trong @thm:eqvt-fundamental-identity, viết lại cho trường hợp này. Ta chuyển $d$ từ tâm tới mỗi cặp dọc theo một đường của phép co rút. Ta sửa phép co rút để đường của nó tại tâm là $\mathrm{refl}$. Khi đó kết quả tại tâm là $d$, sai khác một đường.
 
 ::: proof
 Viết $E := \sum_{B : \mathcal{U}_i} (A \simeq B)$ và $c := (A, \mathrm{id}_A)$. Gọi $K : \prod_{w : E} (c = w)$ là phép co rút của @lem:uafe-equivalences-contractible.
@@ -57,7 +57,7 @@ Quy nạp tương đương cần một phát biểu về mọi cặp $(B, e)$, v
 :::
 
 ::: example ex:uafe-invariance (Các tính chất chuyển được dọc theo các tương đương)
-Cho $Q : \mathcal{U}_i \to \mathcal{U}_k$ là một họ bất kỳ, đọc như một tính chất của các kiểu. Ta chứng minh rằng với mỗi $e : A \simeq B$ có một ánh xạ $Q(A) \to Q(B)$. Lấy $P(B, e) := Q(A) \to Q(B)$ và $d := \mathrm{id}_{Q(A)}$. @thm:uafe-equivalence-induction cho các ánh xạ này, và ánh xạ ứng với $\mathrm{id}_A$ là $\mathrm{id}_{Q(A)}$, sai khác một đường. Chẳng hạn, nếu $A$ có một phần tử $a$ với $\prod_{x : A} (a = x)$ thì $B$ cũng có một phần tử như thế. Ở đây $Q(X) := \mathrm{isContr}(X)$ (@def:idty-contractible).
+Cho $Q : \mathcal{U}_i \to \mathcal{U}_k$ là một họ bất kỳ, đọc như một tính chất của các kiểu. Với mỗi $e : A \simeq B$, ta dựng một ánh xạ $Q(A) \to Q(B)$. Lấy $P(B, e) := Q(A) \to Q(B)$ và $d := \mathrm{id}_{Q(A)}$. @thm:uafe-equivalence-induction cho các ánh xạ này, và ánh xạ ứng với $\mathrm{id}_A$ là $\mathrm{id}_{Q(A)}$, sai khác một đường. Chẳng hạn, nếu $A$ có một phần tử $a$ với $\prod_{x : A} (a = x)$ thì $B$ cũng có một phần tử như thế. Ở đây $Q(X) := \mathrm{isContr}(X)$ (@def:idty-contractible).
 :::
 
 Ánh xạ của @ex:uafe-invariance cũng có thể viết là $\mathrm{transport}^Q(\mathrm{ua}(e), -)$. @sec:uafe-structure chứng minh rằng hai ánh xạ này bằng nhau sai khác một đường, và dùng quy nạp tương đương cho việc đó. Mục tiếp theo dùng quy nạp tương đương để chứng minh tính ngoại diên của hàm.
@@ -66,5 +66,5 @@ Cho $Q : \mathcal{U}_i \to \mathcal{U}_k$ là một họ bất kỳ, đọc như
 
 1. Chứng minh của @lem:uafe-equivalences-contractible dùng tiên đề ở đâu, và cho vũ trụ nào?
 2. Trong chứng minh của @thm:uafe-equivalence-induction, vì sao ta thay $K$ bằng $K'$?
-3. Hãy dùng quy nạp tương đương để đưa ra, với mỗi $e : A \simeq B$, một ánh xạ $(A \to A) \to (B \to B)$. Với $\mathrm{id}_A$, bạn được ánh xạ nào, sai khác một đường?
+3. Hãy dùng quy nạp tương đương để đưa ra, với mỗi $e : A \simeq B$, một ánh xạ $(A \to A) \to (B \to B)$. Với $\mathrm{id}_A$, bạn thu được ánh xạ nào, sai khác một đường?
 :::

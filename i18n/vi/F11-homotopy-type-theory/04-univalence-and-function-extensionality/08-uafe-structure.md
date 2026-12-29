@@ -16,7 +16,7 @@ Với một họ $S$ thay đổi, không có công thức nào cho $\mathrm{tran
 Cho $S : \mathcal{U}_i \to \mathcal{U}_j$, $A, B : \mathcal{U}_i$ và $e : A \simeq B$.
 
 1. Ánh xạ $\mathrm{transport}^S(\mathrm{ua}(e), -) : S(A) \to S(B)$ là một tương đương, với nghịch đảo $\mathrm{transport}^S(\mathrm{ua}(e)^{-1}, -)$.
-2. Cho $T_{B, e} : S(A) \to S(B)$ với mọi $B : \mathcal{U}_i$ và $e : A \simeq B$, cùng với một đường $t(s) : T_{A, \mathrm{id}_A}(s) = s$ cho mỗi $s : S(A)$. Khi đó với mỗi $s : S(A)$ có một đường $\mathrm{transport}^S(\mathrm{ua}(e), s) = T_{B, e}(s)$.
+2. Cho $T_{B, e} : S(A) \to S(B)$ với mọi $B : \mathcal{U}_i$ và $e : A \simeq B$, cùng với một đường $t(s) : T_{A, \mathrm{id}_A}(s) = s$ với mỗi $s : S(A)$. Khi đó với mỗi $s : S(A)$ có một đường $\mathrm{transport}^S(\mathrm{ua}(e), s) = T_{B, e}(s)$.
 :::
 
 ::: proof
@@ -53,7 +53,7 @@ Lấy $e := \mathrm{exch}$ của @ex:uafe-exchange. Ánh xạ nghịch đảo tr
 
 Vậy quy nạp trên $\mathbf{2}$, dùng hai lần, cho các đường $T(\mathrm{and})(b, b') = \mathrm{or}(b, b')$, và @thm:uafe-funext, dùng hai lần, cho một đường $T(\mathrm{and}) = \mathrm{or}$. Ngoài ra $\mathrm{exch}(1_{\mathbf{2}}) \equiv 0_{\mathbf{2}}$. Với cấu trúc gồm một phép toán và một phần tử được chọn, phép vận chuyển dọc theo $\mathrm{ua}(\mathrm{exch})$ cho
 $$ \mathrm{transport}^{S}(\mathrm{ua}(\mathrm{exch}), (\mathrm{and}, 1_{\mathbf{2}})) = (\mathrm{or}, 0_{\mathbf{2}}). $$
-Khi đó @thm:pths-sigma-paths cho một đường $(\mathbf{2}, \mathrm{and}, 1_{\mathbf{2}}) = (\mathbf{2}, \mathrm{or}, 0_{\mathbf{2}})$ trong $\sum_{X : \mathcal{U}_0} S(X)$. Chương trình của `examples/F11/univalence` chuyển bảng của $\mathrm{and}$ theo phép đổi chỗ và được bảng của $\mathrm{or}$. Một mô hình hữu hạn minh họa ví dụ này. Mô hình đó không chứng minh định lý nào của lý thuyết kiểu.
+Khi đó @thm:pths-sigma-paths cho một đường $(\mathbf{2}, \mathrm{and}, 1_{\mathbf{2}}) = (\mathbf{2}, \mathrm{or}, 0_{\mathbf{2}})$ trong $\sum_{X : \mathcal{U}_0} S(X)$. Chương trình của `examples/F11/univalence` chuyển bảng của $\mathrm{and}$ theo phép đổi chỗ và thu được bảng của $\mathrm{or}$. Một mô hình hữu hạn minh họa ví dụ này. Mô hình đó không chứng minh định lý nào của lý thuyết kiểu.
 :::
 
 Bây giờ cho $Q$ là một tính chất bất kỳ của các phép toán cùng với một phần tử được chọn, tức là một họ trên $\sum_{X : \mathcal{U}_0} S(X)$. Phép vận chuyển dọc theo đường của @ex:uafe-and-or biến mỗi phần tử của $Q(\mathbf{2}, \mathrm{and}, 1_{\mathbf{2}})$ thành một phần tử của $Q(\mathbf{2}, \mathrm{or}, 0_{\mathbf{2}})$. Trong lý thuyết tập hợp, người ta kiểm tra riêng cho từng tính chất rằng một đẳng cấu bảo toàn nó. Ở đây một đường làm việc đó cho mọi tính chất cùng một lúc. @exr:uafe-monoids thêm các luật vị nhóm vào cấu trúc.
@@ -62,5 +62,5 @@ Bây giờ cho $Q$ là một tính chất bất kỳ của các phép toán cùn
 
 1. Vì sao ta không thể tính $\mathrm{transport}^S(\mathrm{ua}(e), s)$ bằng quy nạp đường theo $\mathrm{ua}(e)$?
 2. Với $S(X) := X \to X$, hãy đưa ra $T_{B, e}$ và kiểm tra nó tại ánh xạ đồng nhất.
-3. Hãy chuyển phép toán hằng $m(b, b') := 0_{\mathbf{2}}$ dọc theo $\mathrm{ua}(\mathrm{exch})$. Bạn được phép toán nào?
+3. Hãy chuyển phép toán hằng $m(b, b') := 0_{\mathbf{2}}$ dọc theo $\mathrm{ua}(\mathrm{exch})$. Bạn thu được phép toán nào?
 :::

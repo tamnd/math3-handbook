@@ -26,12 +26,12 @@ assert G[0] == XP and MOVED[0] == X and Y0 < G[1] < Y1 and Y0 < MOVED[1] < Y1
 BASEPATH = bezier((XP, BASE), ((X + XP) / 2, BASE - 0.22), (X, BASE))
 RIGHT = 4.3
 NODES = {"top": (RIGHT, 2.15), "mid": (RIGHT, 1.35), "bot": (RIGHT, 0.55)}
-ALT = ("Left: a horizontal line labelled A with five vertical columns above it, together labelled Sigma P, and an "
-       "arrow pr 1 from the columns down to A. A curve through one point of each column is labelled x maps to x, "
-       "f of x. In the column over a point labelled pr 1 of g of x lies a point labelled pr 2 of g of x. A short "
-       "path in A, labelled happly of p at x, goes from that point to the point x, and a dashed arrow labelled "
+ALT = ("Left: a horizontal line labeled A with five vertical columns above it, together labeled Sigma P, and an "
+       "arrow pr 1 from the columns down to A. A curve through one point of each column is labeled x maps to x, "
+       "f of x. In the column over a point labeled pr 1 of g of x lies a point labeled pr 2 of g of x. A short "
+       "path in A, labeled happly of p at x, goes from that point to the point x, and a dashed arrow labeled "
        "transport moves the point into the column over x. Right: the product of P, an arrow phi down to F, an "
-       "arrow psi down to the product again, and a curved arrow labelled id from the top to the bottom.")
+       "arrow psi down to the product again, and a curved arrow labeled id from the top to the bottom.")
 
 
 @figure("f11-uafe-funext", size=(W, H), alt=ALT)

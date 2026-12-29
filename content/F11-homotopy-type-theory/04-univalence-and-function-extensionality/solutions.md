@@ -120,7 +120,7 @@ by $\eta'(u(g(f(x))))$ and $\mathrm{ap}_u(\eta(x))$. In the same way $F(G(v))(y)
 ::: solution exr:uafe-w-nat
 Write $\mathrm{sup}(a, k)$ with $k : B(a) \to W$. Define $\mathit{to} : \mathbb{N} \to W$ by
 $$ \mathit{to}(0) := \mathrm{sup}(0_{\mathbf{2}}, z), \qquad \mathit{to}(\mathrm{succ}(n)) := \mathrm{sup}(1_{\mathbf{2}}, \lambda t.\, \mathit{to}(n)), $$
-where $z : \mathbf{0} \to W$ comes from the eliminator of $\mathbf{0}$. Define $\mathit{from} : W \to \mathbb{N}$ by recursion on $W$ and cases on the shape: $\mathit{from}(\mathrm{sup}(0_{\mathbf{2}}, k)) := 0$ and $\mathit{from}(\mathrm{sup}(1_{\mathbf{2}}, k)) := \mathrm{succ}(\mathit{from}(k(\star)))$.
+where $z : \mathbf{0} \to W$ comes from the eliminator of $\mathbf{0}$. Define $\mathit{from} : W \to \mathbb{N}$ by recursion on $W$ and cases on the label: $\mathit{from}(\mathrm{sup}(0_{\mathbf{2}}, k)) := 0$ and $\mathit{from}(\mathrm{sup}(1_{\mathbf{2}}, k)) := \mathrm{succ}(\mathit{from}(k(\star)))$.
 
 Induction on $n$ gives $\mathit{from}(\mathit{to}(n)) = n$. At $0$ both sides compute to $0$. At $\mathrm{succ}(n)$ the left side computes to $\mathrm{succ}(\mathit{from}(\mathit{to}(n)))$, and $\mathrm{ap}_{\mathrm{succ}}$ of the hypothesis is the path.
 

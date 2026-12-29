@@ -23,12 +23,12 @@ TGT = {a: np.array([1.55, 1.7 - 0.4 * a]) for a in range(3)}
 XB = {a: 3.35 + 0.6 * a for a in range(3)}
 BASE = 0.5
 UP = {x: np.array([XB[a], BASE + 0.5 + 0.4 * FIB[a].index(x)]) for a, x in TOTAL}
-ALT = ("Left: a column of five points 0 to 4, labelled Fin 5, with arrows to a column of three points 0 to 2, "
-       "labelled Fin 3. The points 0 and 1 go to 0, the point 2 goes to 1, and the points 3 and 4 go to 2. "
-       "Middle: an arrow to the right labelled fibers and an arrow to the left labelled total space and first "
-       "projection. Right: the three points 0, 1 and 2 on a line, labelled Fin 3. Above 0 stands a column with "
-       "the points 0 and 1, above 1 a column with the point 2, and above 2 a column with the points 3 and 4. "
-       "Each point of Fin 3 and the points over it share one color.")
+ALT = ("Left: a column of five points 0 to 4, labeled Fin 5, with arrows to a column of three points 0 to 2, "
+       "labeled Fin 3. The points 0 and 1 go to 0, the point 2 goes to 1, and the points 3 and 4 go to 2. "
+       "Middle: an arrow to the right labeled fibers and an arrow to the left labeled Sigma, pr 1, for the total "
+       "space and the first projection. Right: the three points 0, 1 and 2 on a line, labeled Fin 3. "
+       "Above 0 stands a column with the points 0 and 1, above 1 a column with the point 2, and above 2 a "
+       "column with the points 3 and 4. Each point of Fin 3 and the points over it share one color.")
 
 
 @figure("f11-uafe-families", size=(W, H), alt=ALT)

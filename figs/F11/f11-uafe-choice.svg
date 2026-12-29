@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.72pt" height="176.47pt" viewBox="0 0 306.72 176.47">
 <!-- figure f11-uafe-choice from figs/F11/f11-uafe-choice.py, function choice; fig:uafe-choice -->
-<metadata id="m3-figure">{"name": "f11-uafe-choice", "source": "figs/F11/f11-uafe-choice.py", "function": "choice", "labels": ["fig:uafe-choice"], "sha256": "b3cce1472d6fc6de86130bd884f5bc6a51e2b8cc91faef4fff6d41dfef3c869b", "alt": "A horizontal line labelled A with five points on it. Over each point stands a vertical column; one column is labelled B of x, over the point x. Each column has one marked point. In the column B of x it is labelled y, and a short tick beside it is labelled R of x, y. A smooth curve labelled f runs through the five marked points."}</metadata>
+<metadata id="m3-figure">{"name": "f11-uafe-choice", "source": "figs/F11/f11-uafe-choice.py", "function": "choice", "labels": ["fig:uafe-choice"], "sha256": "6b504bfc11982eb3b54e3bd60fd5d1fe2da2056bc7579f97ebb067943c604535", "alt": "A horizontal line labeled A with five points on it. Over each point stands a vertical column; one column is labeled B of x, over the point x. Each column has one marked point. In the column B of x it is labeled y, and a short tick beside it is labeled R of x, y. A smooth curve labeled f runs through the five marked points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
