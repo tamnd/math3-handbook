@@ -1,0 +1,12 @@
+key: branden2014
+type: article
+authors: [Petter Brändén]
+title: Hyperbolicity cones of elementary symmetric polynomials are spectrahedral
+journal: Optimization Letters
+volume: 8
+number: 5
+year: 2014
+pages: 1773-1782
+doi: 10.1007/s11590-013-0694-6
+open: true
+note: "States the generalized Lax conjecture (Conjecture 1.1), with the cases known then: three variables and quadratic polynomials. Theorem 1.2: the cones of all elementary symmetric polynomials are spectrahedral; Corollary 1.3: so are the derivative cones of polyhedral cones. Credits Sanyal with the case of e_{n-1}."

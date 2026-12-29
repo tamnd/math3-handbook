@@ -10092,3 +10092,291 @@
     vi: phép hạ bậc vũ trụ cho mệnh đề
   home: F11/05-n-types-hierarchy/08-ntyp-logic
   prerequisites: [mere-proposition, universe-level, bi-invertible-map]
+# F11 Homotopy Type Theory, Chapter 6
+# F11 Homotopy Type Theory, Chapter 6
+- id: higher-inductive-type
+  term:
+    en: higher inductive type
+    vi: kiểu quy nạp bậc cao
+  forms:
+    en: [higher inductive types]
+    vi: [các kiểu quy nạp bậc cao]
+  home: F11/06-higher-inductive-types/02-hits-circle
+  prerequisites: [inductive-type, identity-type, eliminator]
+- id: point-constructor
+  term:
+    en: point constructor
+    vi: hàm tạo điểm
+  forms:
+    en: [point constructors]
+    vi: [các hàm tạo điểm]
+  home: F11/06-higher-inductive-types/02-hits-circle
+  prerequisites: [higher-inductive-type]
+- id: path-constructor
+  term:
+    en: path constructor
+    vi: hàm tạo đường
+  forms:
+    en: [path constructors]
+    vi: [các hàm tạo đường]
+  home: F11/06-higher-inductive-types/02-hits-circle
+  prerequisites: [higher-inductive-type, identity-type]
+- id: circle-type
+  term:
+    en: circle type
+    vi: kiểu đường tròn
+  forms:
+    en: [circle types]
+    vi: []
+  home: F11/06-higher-inductive-types/02-hits-circle
+  prerequisites: [higher-inductive-type, point-constructor, path-constructor, circle]
+- id: homotopy-pushout-type
+  term:
+    en: homotopy pushout of types
+    vi: đối tích thớ đồng luân của các kiểu
+  forms:
+    en: [homotopy pushout, homotopy pushouts]
+    vi: [đối tích thớ đồng luân]
+  home: F11/06-higher-inductive-types/03-hits-pushouts
+  prerequisites: [higher-inductive-type, path-constructor, coproduct]
+- id: suspension-type
+  term:
+    en: suspension of a type
+    vi: phép treo của một kiểu
+  forms:
+    en: [suspension, suspensions of types]
+    vi: [phép treo]
+  home: F11/06-higher-inductive-types/04-hits-suspensions
+  prerequisites: [homotopy-pushout-type, suspension-of-space]
+- id: sphere-type
+  term:
+    en: sphere type
+    vi: kiểu mặt cầu
+  forms:
+    en: [sphere types]
+    vi: [các kiểu mặt cầu]
+  home: F11/06-higher-inductive-types/04-hits-suspensions
+  prerequisites: [suspension-type, circle-type, sphere]
+- id: join-of-types
+  term:
+    en: join of types
+    vi: phép nối hai kiểu
+  forms:
+    en: [join, joins of types]
+    vi: [phép nối]
+  home: F11/06-higher-inductive-types/05-hits-joins
+  prerequisites: [homotopy-pushout-type]
+- id: wedge-of-types
+  term:
+    en: wedge of pointed types
+    vi: tổng nêm của các kiểu có điểm gốc
+  forms:
+    en: [wedge, wedges of pointed types]
+    vi: [tổng nêm]
+  home: F11/06-higher-inductive-types/05-hits-joins
+  prerequisites: [homotopy-pushout-type, wedge-sum]
+- id: cofibre-type
+  term:
+    en: cofiber of a map of types
+    vi: đối thớ của một ánh xạ giữa các kiểu
+  forms:
+    en: [cofiber, cofibers of maps of types]
+    vi: [đối thớ]
+  home: F11/06-higher-inductive-types/05-hits-joins
+  prerequisites: [homotopy-pushout-type]
+- id: flattening-lemma
+  term:
+    en: flattening lemma
+    vi: bổ đề làm phẳng
+  home: F11/06-higher-inductive-types/07-hits-flattening
+  prerequisites: [homotopy-pushout-type, sigma-type, univalence-axiom]
+# F12 History of Mathematics, Chapter 2
+- id: sexagesimal-place-value
+  term:
+    en: sexagesimal place-value notation
+    vi: cách ghi số theo vị trí cơ số 60
+  forms:
+    en: [sexagesimal notation, base sixty]
+    vi: [cơ số 60]
+  home: F12/02-mesopotamia-and-egypt/02-meso-sexagesimal
+  prerequisites: [place-value]
+- id: regular-sexagesimal-number
+  term:
+    en: regular number (base sixty)
+    vi: số chính quy (cơ số 60)
+  forms:
+    en: [regular numbers (base sixty)]
+    vi: [các số chính quy (cơ số 60)]
+  home: F12/02-mesopotamia-and-egypt/02-meso-sexagesimal
+  prerequisites: [prime-factorization, sexagesimal-place-value]
+- id: reciprocal-table
+  term:
+    en: table of reciprocals
+    vi: bảng nghịch đảo
+  forms:
+    en: [tables of reciprocals]
+    vi: [các bảng nghịch đảo]
+  home: F12/02-mesopotamia-and-egypt/02-meso-sexagesimal
+  prerequisites: [reciprocal, sexagesimal-place-value]
+- id: cut-and-paste-geometry
+  term:
+    en: cut-and-paste geometry
+    vi: hình học cắt và ghép
+  home: F12/02-mesopotamia-and-egypt/04-meso-cut-and-paste
+  prerequisites: [completing-the-square]
+- id: egyptian-fraction
+  term:
+    en: Egyptian fraction
+    vi: phân số Ai Cập
+  forms:
+    en: [Egyptian fractions]
+    vi: [các phân số Ai Cập]
+  home: F12/02-mesopotamia-and-egypt/07-meso-unit-fractions
+  prerequisites: [unit-fraction]
+- id: two-over-n-table
+  term:
+    en: 2/n table
+    vi: bảng 2/n
+  home: F12/02-mesopotamia-and-egypt/07-meso-unit-fractions
+  prerequisites: [egyptian-fraction]
+- id: single-false-position
+  term:
+    en: single false position
+    vi: phương pháp giả định một lần
+  home: F12/02-mesopotamia-and-egypt/08-meso-false-position
+  prerequisites: [linear-equation]
+# F11 Homotopy Type Theory, Chapter 7
+# F11 Homotopy Type Theory, Chapter 7
+# F11 Homotopy Type Theory, Chapter 7
+- id: propositional-truncation
+  term:
+    en: propositional truncation
+    vi: phép chặt cụt mệnh đề
+  home: F11/07-truncations-and-images/02-trnc-propositional
+  prerequisites: [mere-proposition, universe-of-types]
+- id: mere-existence
+  term:
+    en: mere existence
+    vi: tồn tại thuần túy
+  home: F11/07-truncations-and-images/02-trnc-propositional
+  prerequisites: [propositional-truncation, existential-quantifier]
+- id: n-truncation
+  term:
+    en: n-truncation
+    vi: phép n-chặt cụt
+  home: F11/07-truncations-and-images/03-trnc-n
+  prerequisites: [n-type, propositional-truncation]
+- id: connected-type
+  term:
+    en: n-connected type
+    vi: kiểu n-liên thông
+  home: F11/07-truncations-and-images/05-trnc-connected
+  prerequisites: [n-truncation]
+- id: connected-map
+  term:
+    en: n-connected map
+    vi: ánh xạ n-liên thông
+  home: F11/07-truncations-and-images/05-trnc-connected
+  prerequisites: [connected-type, homotopy-fibre-of-map]
+- id: n-image
+  term:
+    en: n-image
+    vi: n-ảnh
+  home: F11/07-truncations-and-images/06-trnc-images
+  prerequisites: [n-truncation, homotopy-fibre-of-map, n-truncated-map]
+- id: surjective-map-of-types
+  term:
+    en: surjective map of types
+    vi: toàn ánh giữa các kiểu
+  home: F11/07-truncations-and-images/06-trnc-images
+  prerequisites: [connected-map, mere-existence]
+- id: set-quotient-of-type
+  term:
+    en: set quotient of a type
+    vi: thương tập hợp của một kiểu
+  home: F11/07-truncations-and-images/07-trnc-quotients
+  prerequisites: [h-set, mere-proposition, equivalence-relation]
+# F11 Homotopy Type Theory, Chapter 8
+# F11 Homotopy Type Theory, Chapter 8
+- id: homotopy-group-of-type
+  term:
+    en: homotopy group of a type
+    vi: nhóm đồng luân của một kiểu
+  forms:
+    en: [homotopy groups of a type]
+    vi: [các nhóm đồng luân của một kiểu]
+  home: F11/08-circle-fundamental-group/02-scir-homotopy-groups
+  prerequisites: [loop-space-of-type, pointed-type, fundamental-group]
+- id: universal-cover-of-circle
+  term:
+    en: universal cover of the circle type
+    vi: phủ phổ dụng của kiểu đường tròn
+  forms:
+    en: [universal covers of the circle type]
+    vi: []
+  home: F11/08-circle-fundamental-group/03-scir-cover
+  prerequisites: [circle-type, flattening-lemma, univalence-axiom, universal-cover]
+- id: winding-number-of-loop
+  term:
+    en: winding number of a loop
+    vi: số vòng quấn của một vòng
+  forms:
+    en: [winding numbers of loops]
+    vi: []
+  home: F11/08-circle-fundamental-group/05-scir-winding
+  prerequisites: [circle-type, universal-cover-of-circle, encode-decode-method, winding-number]
+# F11 Homotopy Type Theory, Chapter 9
+- id: covering-type
+  term:
+    en: covering of a type
+    vi: phủ của một kiểu
+  forms:
+    en: [coverings of a type, covering of A, coverings]
+    vi: [các phủ của một kiểu]
+  home: F11/09-covering-types-hopf-fibration/02-hfib-coverings
+  prerequisites: [h-set, pointed-type, connected-type, group-action, covering-space]
+- id: fibre-sequence
+  term:
+    en: fiber sequence
+    vi: dãy thớ
+  forms:
+    en: [fiber sequences]
+    vi: [các dãy thớ]
+  home: F11/09-covering-types-hopf-fibration/04-hfib-fibres
+  prerequisites: [homotopy-fibre-of-map, pointed-map, loop-space-of-type]
+- id: long-exact-sequence-of-types
+  term:
+    en: long exact sequence of a map
+    vi: dãy khớp dài của một ánh xạ
+  forms:
+    en: [long exact sequence, long exact sequences]
+    vi: [dãy khớp dài, các dãy khớp dài]
+  home: F11/09-covering-types-hopf-fibration/05-hfib-long-exact
+  prerequisites: [fibre-sequence, homotopy-group-of-type, exact-sequence]
+- id: h-space
+  term:
+    en: H-space
+    vi: H-không gian
+  forms:
+    en: [H-spaces]
+    vi: [các H-không gian]
+  home: F11/09-covering-types-hopf-fibration/06-hfib-h-spaces
+  prerequisites: [pointed-type, connected-type]
+- id: hopf-construction
+  term:
+    en: Hopf construction
+    vi: phép dựng Hopf
+  forms:
+    en: [Hopf constructions]
+    vi: []
+  home: F11/09-covering-types-hopf-fibration/07-hfib-hopf-construction
+  prerequisites: [h-space, suspension-type, join-of-types, flattening-lemma, univalence-axiom]
+- id: hopf-fibration-type
+  term:
+    en: Hopf fibration of types
+    vi: phân thớ Hopf của các kiểu
+  forms:
+    en: [Hopf fibration]
+    vi: [phân thớ Hopf]
+  home: F11/09-covering-types-hopf-fibration/08-hfib-hopf
+  prerequisites: [hopf-construction, circle-type, sphere-type, long-exact-sequence-of-types, hopf-map]

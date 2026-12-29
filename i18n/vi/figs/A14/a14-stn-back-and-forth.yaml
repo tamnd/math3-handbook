@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-stn-back-and-forth.py in Vietnamese.
+alt:
+  a14-stn-back-and-forth: "Ba hàng, cho h_0, h_1 và h_2. Trong mỗi hàng, một đường phía trên cho các đoạn của tập Cantor và một đường phía dưới cho các trụ, và các đường mảnh nối mỗi đoạn với ảnh của nó. Hàng h_0: C được biến thành toàn bộ không gian. Hàng h_1: C[0, 1/3] được biến thành [0] và C[2/3, 1] được biến thành [1]. Hàng h_2: C[0, 1/9] được biến thành [01], C[2/9, 1/3] thành [00], C[2/3, 7/9] thành [11] và C[8/9, 1] thành [10], nên hai trong các đường cắt nhau."

@@ -1,0 +1,5 @@
+# The labels of figs/D13/d13-mtd-fano.py in Vietnamese.
+'(a)~$F_7$ over $\mathbb{F}_2$': '(a)~$F_7$ trên $\mathbb{F}_2$'
+'(b)~$F_7^-$ over $\mathbb{Q}$': '(b)~$F_7^-$ trên $\mathbb{Q}$'
+alt:
+  d13-mtd-fano: "Hai ô. Bên trái: một tam giác đều có các đỉnh 100 (dưới bên trái), 010 (dưới bên phải) và 001 (trên cùng), các trung điểm 110 (cạnh dưới), 101 (cạnh trái) và 011 (cạnh phải), và tâm 111. Từ mỗi đỉnh, một đoạn thẳng đi qua tâm đến trung điểm của cạnh đối diện, và một đường tròn đi qua ba trung điểm. Bên phải: cùng bảy điểm đó và sáu đường thẳng, không có đường tròn."

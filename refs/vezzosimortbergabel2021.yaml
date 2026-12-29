@@ -1,0 +1,12 @@
+key: vezzosimortbergabel2021
+type: article
+authors: [Andrea Vezzosi, Anders Mörtberg, Andreas Abel]
+last_names: [Vezzosi, Mörtberg, Abel]
+title: "Cubical Agda: a dependently typed programming language with univalence and higher inductive types"
+journal: Journal of Functional Programming
+volume: 31
+pages: e8
+year: 2021
+doi: 10.1017/S0956796821000034
+open: true
+note: Describes Cubical Agda, an extension of the proof assistant Agda that implements cubical type theory with higher inductive types, so that univalence is a theorem and transport computes.

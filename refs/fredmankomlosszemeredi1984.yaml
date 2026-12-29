@@ -1,0 +1,12 @@
+key: fredmankomlosszemeredi1984
+type: article
+authors: [Michael L. Fredman, János Komlós, Endre Szemerédi]
+title: Storing a sparse table with O(1) worst case access time
+journal: Journal of the ACM
+volume: 31
+number: 3
+year: 1984
+pages: 538-544
+doi: 10.1145/828.1884
+open: false
+note: Stores n keys from a universe of size u in a table of O(n) cells with two levels of hash functions, so that a lookup takes constant time in the worst case. The functions are k x mod p mod s, and a random choice of k works with probability at least one half.

@@ -1,0 +1,12 @@
+key: buchholtzrijke2017
+type: inproceedings
+authors: [Ulrik Buchholtz, Egbert Rijke]
+title: "The real projective spaces in homotopy type theory"
+booktitle: 32nd Annual ACM/IEEE Symposium on Logic in Computer Science (LICS 2017)
+publisher: IEEE
+year: 2017
+pages: 1-8
+doi: 10.1109/LICS.2017.8005146
+arxiv: "1704.05770"
+open: true
+note: Defines RP^n by induction on n together with its tautological family of sets with two elements, whose total space is S^n, and shows that the infinite real projective space is the type of types with two elements.

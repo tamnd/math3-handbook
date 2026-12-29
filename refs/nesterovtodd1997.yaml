@@ -1,0 +1,12 @@
+key: nesterovtodd1997
+type: article
+authors: [Yurii E. Nesterov, Michael J. Todd]
+title: Self-scaled barriers and interior-point methods for convex programming
+journal: Mathematics of Operations Research
+volume: 22
+number: 1
+year: 1997
+pages: 1-42
+doi: 10.1287/moor.22.1.1
+open: false
+note: Develops primal-dual methods for conic programs whose cone has a self-scaled barrier, with long steps and a direction that treats the primal and dual programs alike.

@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-mtd-circuits.py in Vietnamese.
+alt:
+  d13-mtd-circuits: "Ba ô, mỗi ô là cùng một đồ thị: một đỉnh u ở dưới cùng và v ở trên cùng, được nối bởi một cạnh thẳng đứng e, bởi một đường đi ba cạnh vòng sang trái, và bởi một đường đi hai cạnh vòng sang phải. Cạnh giữa của đường đi bên trái có nhãn f. (a) C1: cạnh e và đường đi bên trái được vẽ đậm. (b) C2: cạnh e và đường đi bên phải được vẽ đậm. (c) C3: đường đi bên trái và đường đi bên phải được vẽ đậm, còn e được vẽ nét đứt."

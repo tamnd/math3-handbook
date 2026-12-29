@@ -1,0 +1,13 @@
+key: gonzaga1989
+type: incollection
+authors: [Clovis C. Gonzaga]
+title: An algorithm for solving linear programming problems in O(n^3 L) operations
+booktitle: Progress in Mathematical Programming
+publisher: Springer
+address: New York
+year: 1989
+pages: 1-28
+isbn: 978-1-4613-9617-8
+doi: 10.1007/978-1-4613-9617-8_1
+open: false
+note: A path-following method for linear programs with a polynomial bound. The survey of Nemirovski and Todd (2008) names it beside Renegar (1988). We did not open the paper.

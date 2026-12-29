@@ -1,0 +1,9 @@
+title: "Matroid: tính độc lập, hạng, mạch và bao đóng"
+budget: 34
+concepts: [matroid-loop, fundamental-circuit, matroid-closure, matroid-flat, matroid-hyperplane, transversal-matroid, uniform-matroid, fano-matroid, vamos-matroid, simple-matroid]
+figures: [d13-mtd-two-lists, d13-mtd-exchange, d13-mtd-circuits, d13-mtd-flats, d13-mtd-greedy, d13-mtd-fano, d13-mtd-vamos]
+sources: [whitney1935, oxley2011, oxley2014, rado1957, edmonds1971, edmondsfulkerson1965, mayhewroyle2008, rado1942, gale1968, kruskal1956, kortevygen2018, mathlib2026]
+source: content/D13-posets-lattices-matroids/08-matroid-axioms/chapter.yaml
+source_hash: "03a95eb0"
+translator: agent
+reviewed_by: ""
