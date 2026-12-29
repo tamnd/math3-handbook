@@ -10,7 +10,7 @@ The dictionary is short. A point of a type becomes an object, a path $x = y$ bec
 
 Groups that act on sets give the main examples. We use the [[group-action|actions]], [[orbit|orbits]] and [[stabilizer|stabilizers]] of A3 (@def:act-orbit, @def:act-stabilizer).
 
-::: definition def:pths-action-groupoid (Action groupoid) {lean="CategoryTheory.ActionCategory"}
+::: definition def:pths-action-groupoid (Action groupoid) {lean="none: Mathlib has it as CategoryTheory.ActionCategory; no tie in math3-lean yet"}
 Let a group $G$ act on a set $X$. The action groupoid $X /\!\!/ G$ has the elements of $X$ as objects. An arrow from $x$ to $y$ is an element $g \in G$ with $g \cdot x = y$. The composite of $g$ from $x$ to $y$ and $h$ from $y$ to $z$ is $hg$, from $x$ to $z$. The identity arrow at $x$ is the unit $e$.
 :::
 

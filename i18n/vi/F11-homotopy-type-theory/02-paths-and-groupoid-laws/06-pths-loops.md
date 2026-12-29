@@ -1,7 +1,7 @@
 ---
 title: "Kiểu có điểm gốc và không gian vòng"
 source: content/F11-homotopy-type-theory/02-paths-and-groupoid-laws/06-pths-loops.md
-source_hash: "78a53de4"
+source_hash: "ecf86b21"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Vậy cả hai vế đều là $\mathrm{refl}$, và $\mathrm{refl}$ chứng minh
 
 Trong $\Omega^2(A, a)$, cả bốn đường $p, q, r, s$ đều là $\mathrm{refl}_a$. Khi đó hai hợp thành ngang trở thành hai hợp thành dọc với thứ tự ngược nhau, sai khác luật đơn vị. @fig:pths-eckmann-hilton vẽ các bước.
 
-::: theorem thm:pths-eckmann-hilton (Eckmann-Hilton) {lean="none: a synthetic statement on 2-loops; the algebraic form in this section has a tie"}
+::: theorem thm:pths-eckmann-hilton (Eckmann-Hilton) {lean="none: a synthetic statement on 2-loops; Mathlib has the algebraic form of this section as EckmannHilton.mul_comm"}
 Với $\alpha, \beta : \Omega^2(A, a)$, có một đường $\alpha \bullet \beta = \beta \bullet \alpha$.
 :::
 
@@ -88,7 +88,7 @@ Chứng minh cần $\Omega^2$: một vòng chỉ có chỗ theo một chiều, c
 
 Phần đại số đằng sau chứng minh này có trước lý thuyết kiểu. Nó cần hai phép toán trên một tập thỏa mãn một luật hoán đổi, và các đơn vị của chúng có thể khác nhau.
 
-::: proposition prop:pths-eckmann-hilton-sets (Eckmann-Hilton cho hai phép toán trên một tập) {lean="EckmannHilton.mul_comm"}
+::: proposition prop:pths-eckmann-hilton-sets (Eckmann-Hilton cho hai phép toán trên một tập) {lean="none: Mathlib has the commutativity as EckmannHilton.mul_comm; no tie in math3-lean yet"}
 Cho $X$ là một tập với hai phép toán $\ast$ và $\circ$. Cho $e$ là một đơn vị hai phía của $\ast$, và $e'$ là một đơn vị hai phía của $\circ$. Giả sử
 $$(a \circ b) \ast (c \circ d) = (a \ast c) \circ (b \ast d)$$
 với mọi $a, b, c, d \in X$. Khi đó $e = e'$, hai phép toán bằng nhau, và chúng có tính giao hoán và tính kết hợp.
@@ -98,7 +98,7 @@ với mọi $a, b, c, d \in X$. Khi đó $e = e'$, hai phép toán bằng nhau, 
 Trước hết $e = e \ast e = (e \circ e') \ast (e' \circ e) = (e \ast e') \circ (e' \ast e) = e' \circ e' = e'$, theo tính chất của các đơn vị và luật hoán đổi. Tiếp theo $a \ast b = (a \circ e) \ast (e \circ b) = (a \ast e) \circ (e \ast b) = a \circ b$. Vậy hai phép toán là một, và ta viết phép toán đó bằng cách đặt hai phần tử cạnh nhau. Khi đó $ab = (ea)(be) = (eb)(ae) = ba$ theo luật hoán đổi với $(a, b, c, d) := (e, a, b, e)$. Cuối cùng $(ab)c = (ab)(ec) = (ae)(bc) = a(bc)$.
 :::
 
-Định lý `EckmannHilton.mul_comm` gắn với mệnh đề này chỉ nói về tính giao hoán, và cũng tệp Mathlib đó chứng minh các khẳng định còn lại dưới các tên `EckmannHilton.one`, `EckmannHilton.mul` và `EckmannHilton.mul_assoc`. Trong chứng minh của @thm:pths-eckmann-hilton, hai phép toán là $\bullet$ và $\star$. @exr:pths-interchange chứng minh luật hoán đổi cho các 2-đường, và @exr:pths-interchange-count đếm các cặp phép toán trên những tập nhỏ.
+Trong Mathlib, định lý `EckmannHilton.mul_comm` chỉ nói về tính giao hoán, và cũng tệp đó chứng minh các khẳng định còn lại dưới các tên `EckmannHilton.one`, `EckmannHilton.mul` và `EckmannHilton.mul_assoc`. Trong chứng minh của @thm:pths-eckmann-hilton, hai phép toán là $\bullet$ và $\star$. @exr:pths-interchange chứng minh luật hoán đổi cho các 2-đường, và @exr:pths-interchange-count đếm các cặp phép toán trên những tập nhỏ.
 
 ::: check chk:pths-loops
 

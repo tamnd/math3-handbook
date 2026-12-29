@@ -58,7 +58,7 @@ So both sides are $\mathrm{refl}$, and $\mathrm{refl}$ proves the goal.
 
 In $\Omega^2(A, a)$ all four paths $p, q, r, s$ are $\mathrm{refl}_a$. Then the horizontal composites become the two orders of the vertical composite, up to the unit law. @fig:pths-eckmann-hilton draws the steps.
 
-::: theorem thm:pths-eckmann-hilton (Eckmann-Hilton) {lean="none: a synthetic statement on 2-loops; the algebraic form in this section has a tie"}
+::: theorem thm:pths-eckmann-hilton (Eckmann-Hilton) {lean="none: a synthetic statement on 2-loops; Mathlib has the algebraic form of this section as EckmannHilton.mul_comm"}
 For $\alpha, \beta : \Omega^2(A, a)$ there is a path $\alpha \bullet \beta = \beta \bullet \alpha$.
 :::
 
@@ -83,7 +83,7 @@ The proof needs $\Omega^2$: a loop has room in one direction only, and a 2-loop 
 
 The algebra behind the proof is older than type theory. It needs two operations on a set with an interchange law, and units that may differ.
 
-::: proposition prop:pths-eckmann-hilton-sets (Eckmann-Hilton for two operations on a set) {lean="EckmannHilton.mul_comm"}
+::: proposition prop:pths-eckmann-hilton-sets (Eckmann-Hilton for two operations on a set) {lean="none: Mathlib has the commutativity as EckmannHilton.mul_comm; no tie in math3-lean yet"}
 Let $X$ be a set with two operations $\ast$ and $\circ$. Let $e$ be a two-sided unit of $\ast$, and $e'$ a two-sided unit of $\circ$. Suppose that
 $$(a \circ b) \ast (c \circ d) = (a \ast c) \circ (b \ast d)$$
 for all $a, b, c, d \in X$. Then $e = e'$, the two operations are equal, and they are commutative and associative.
@@ -93,7 +93,7 @@ for all $a, b, c, d \in X$. Then $e = e'$, the two operations are equal, and the
 First $e = e \ast e = (e \circ e') \ast (e' \circ e) = (e \ast e') \circ (e' \ast e) = e' \circ e' = e'$, by the units and the interchange law. Then $a \ast b = (a \circ e) \ast (e \circ b) = (a \ast e) \circ (e \ast b) = a \circ b$. So the two operations are one operation, and we write it as juxtaposition. Then $ab = (ea)(be) = (eb)(ae) = ba$ by the interchange law with $(a, b, c, d) := (e, a, b, e)$. At last $(ab)c = (ab)(ec) = (ae)(bc) = a(bc)$.
 :::
 
-The tie `EckmannHilton.mul_comm` covers only the commutativity, and the same Mathlib file proves the other claims as `EckmannHilton.one`, `EckmannHilton.mul` and `EckmannHilton.mul_assoc`. The proof of @thm:pths-eckmann-hilton has $\bullet$ and $\star$ as the two operations. @exr:pths-interchange proves the interchange law for 2-paths, and @exr:pths-interchange-count counts the pairs of operations on small sets.
+In Mathlib, `EckmannHilton.mul_comm` covers only the commutativity, and the same file proves the other claims as `EckmannHilton.one`, `EckmannHilton.mul` and `EckmannHilton.mul_assoc`. The proof of @thm:pths-eckmann-hilton has $\bullet$ and $\star$ as the two operations. @exr:pths-interchange proves the interchange law for 2-paths, and @exr:pths-interchange-count counts the pairs of operations on small sets.
 
 ::: check chk:pths-loops
 1. Let $(f, f_0) : (A, a) \to (B, b)$ be pointed with $f_0 \equiv \mathrm{refl}_b$. Compute $\Omega(f)(\mathrm{refl}_a)$.

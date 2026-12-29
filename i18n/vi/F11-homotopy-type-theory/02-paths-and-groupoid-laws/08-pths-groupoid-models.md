@@ -1,7 +1,7 @@
 ---
 title: "Các grupoit nhỏ làm ví dụ"
 source: content/F11-homotopy-type-theory/02-paths-and-groupoid-laws/08-pths-groupoid-models.md
-source_hash: "6298eb1f"
+source_hash: "d20440ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bảng tương ứng thật ngắn gọn. Một điểm của một kiểu trở
 
 Các nhóm tác động lên các tập hợp cho những ví dụ chính. Ta dùng các [[group-action|tác động]], [[orbit|quỹ đạo]] và [[stabilizer|nhóm con ổn định]] của A3 (@def:act-orbit, @def:act-stabilizer).
 
-::: definition def:pths-action-groupoid (Grupoit tác động) {lean="CategoryTheory.ActionCategory"}
+::: definition def:pths-action-groupoid (Grupoit tác động) {lean="none: Mathlib has it as CategoryTheory.ActionCategory; no tie in math3-lean yet"}
 Cho một nhóm $G$ tác động lên một tập $X$. Grupoit tác động $X /\!\!/ G$ có các vật là các phần tử của $X$. Một mũi tên từ $x$ tới $y$ là một phần tử $g \in G$ với $g \cdot x = y$. Hợp thành của $g$ từ $x$ tới $y$ và $h$ từ $y$ tới $z$ là $hg$, từ $x$ tới $z$. Mũi tên đồng nhất tại $x$ là đơn vị $e$.
 :::
 
