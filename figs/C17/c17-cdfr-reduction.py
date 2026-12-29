@@ -41,7 +41,7 @@ assert SK.faces_eye(np.array([0.0, 0.0, 1.0]))
 EDGES = [((0, 0, 0), c) for c in CORNERS] + [(CORNERS[i], CORNERS[(i + 1) % 4]) for i in range(4)]
 assert len(set(itertools.chain.from_iterable((tuple(p), tuple(q)) for p, q in EDGES))) == 5
 ALT = ("A pyramid with its tip at the bottom and a square top, the cone K cut off at height 1, with tinted faces and "
-       "dashed hidden edges. The front right face F_1 has a darker tint. Its right edge F_2, a ray from the tip, is "
+       "dashed hidden edges. The front left face F_1 has a darker tint. Its right edge F_2, a ray from the tip, is "
        "drawn in the accent colour, and a thick accent segment on it stands for the feasible set. Labels say that "
        "F_1 is K cap z_1 perp and F_2 is F_1 cap z_2 perp.")
 
@@ -62,6 +62,10 @@ def reduction(cv):
     cv.path([P(o), P(CORNERS[0])], color="accent", width=0.9)
     cv.path([P(FEAS[0]), P(FEAS[1])], color="accent", width=2.0)
     cv.point(P(o), r=1.4)
-    cv.label(P(CORNERS[0]), r"F_2 = F_1 \cap z_2^{\perp}", pos="above right", gap=3)
-    cv.label(P((0.6, -0.15, 0.6)), r"F_1 = K \cap z_1^{\perp}", pos="right", gap=10, halo=True)
+    x, y = P(o)
+    h = P(CORNERS[0])[1] - y      # the height of the edge F_2 in the picture; the labels stand beside the pyramid
+    cv.segment(P((0.62, 0.62, 0.62)), (x + 0.95 * h, y + 0.2 * h), color="muted", width=0.5)
+    cv.label((x + 0.95 * h, y + 0.2 * h), r"F_2 = F_1 \cap z_2^{\perp}", pos="right", gap=2)
+    cv.segment((x - 0.5 * h, y + 0.75 * h), (x - 0.95 * h, y + 0.2 * h), color="muted", width=0.5)
+    cv.label((x - 0.95 * h, y + 0.2 * h), r"F_1 = K \cap z_1^{\perp}", pos="left", gap=2)
     cv.label(P((-1.0, 1.0, 1.0)), "K", pos="above left", gap=3)

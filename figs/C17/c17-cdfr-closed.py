@@ -63,16 +63,16 @@ def closed(left, right):
     left.path([P(p) for p in RIM], color="ink", width=0.6)
     for k, lab in ((0, "x_1"), (1, "x_2"), (2, "x_3")):
         e = np.zeros(3)
-        e[k] = 2.3 if k == 2 else 1.9
+        e[k] = 2.75 if k == 2 else 1.9
         SK.segment(left, (0, 0, 0), 0.95 * e, color="muted", width=0.5, hidden=0.4)
         left.arrow(P(0.95 * e), P(e), color="muted", width=0.5)
-        left.label(P(e), lab, pos="above" if k == 2 else "right", gap=2)
+        left.label(P(e), lab, pos=("below", "right", "above")[k], gap=2)
     left.segment(P((-0.8, 0, -0.8)), P((0, 0, 0)), color="accent", width=0.8, dash="dashed")
     SK.segment(left, (0, 0, 0), (H, 0, H), color="accent", width=1.6, hidden=0.8)
     left.label(P((0.75 * H, 0, 0.75 * H)), r"\ker A \cap L", pos="below right", gap=3, color="accent", halo=True)
     for x in XS:
         left.point(P(x), r=1.3)
-    left.label(P(XS[-1]), "x(s)", pos="right", gap=3)
+    left.label(P(XS[0]), "x(s)", pos="right", gap=4)
     left.point(P((0, 0, 0)), r=1.4)
     left.caption = r"the cone $L$ and the ray $\ker A \cap L$"
     right.view(-0.9, 2.1, -1.3, 1.7)
@@ -80,7 +80,7 @@ def closed(left, right):
     right.segment((0, -1.3), (0, 1.7), color="ink", width=0.7, dash="dashed")
     right.arrow((-0.9, 0), (2.05, 0), color="muted", width=0.4)
     right.label((2.05, 0), "u", pos="below", gap=3)
-    right.label((0, 1.7), "v", pos="right", gap=3)
+    right.label((0, 1.52), "v", pos="right", gap=3)
     for q in IMG:
         right.point(q, r=1.3, color="accent")
     right.point((0, 1), r=1.7, hollow=True)

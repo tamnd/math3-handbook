@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.1pt" height="96.43pt" viewBox="0 0 234.1 96.43">
 <!-- figure c17-cdfr-exponential from figs/C17/c17-cdfr-exponential.py, function exponential; fig:cdfr-exponential -->
-<metadata id="m3-figure">{"name": "c17-cdfr-exponential", "source": "figs/C17/c17-cdfr-exponential.py", "function": "exponential", "labels": ["fig:cdfr-exponential"], "sha256": "094a84b22229ce615fc246f40ed431b450acf5b776eef7afd18cecd9b5efe106", "alt": "Axes x across and y up, in the plane y + z = 1. The shaded region lies to the left of a curve that starts at the origin, bulges a little to the right, and runs off to the left as y approaches 1. Its lower edge is the thick ray along the negative x axis, the cut of the face F_2. The origin, the cut of R_2, is a dot; the curve leaves it tangent to the x axis. A dashed line touches the curve at one other point, the cut of a ray R_s."}</metadata>
+<metadata id="m3-figure">{"name": "c17-cdfr-exponential", "source": "figs/C17/c17-cdfr-exponential.py", "function": "exponential", "labels": ["fig:cdfr-exponential"], "sha256": "79b7b88d2fcfc904468920cd34a845960c5c7b9f02b8e62dfb0b5ed4719fe89e", "alt": "Axes x across and y up, in the plane y + z = 1. The shaded region lies to the left of a curve that starts at the origin, bulges a little to the right, and runs off to the left as y approaches 1. Its lower edge is the thick ray along the negative x axis, the cut of the face F_2. The origin, the cut of R_2, is a dot; the curve leaves it tangent to the x axis. A dashed line touches the curve at one other point, the cut of a ray R_s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -94,10 +94,10 @@
 <use xlink:href="#glyph-1-3" x="161.144" y="83.549"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="136.155" y="39.331"/>
+<use xlink:href="#glyph-0-2" x="133.59" y="32.386"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="141.405" y="41.203"/>
+<use xlink:href="#glyph-2-0" x="138.84" y="34.258"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="172.113" y="84.827"/>
@@ -106,10 +106,10 @@
 <use xlink:href="#glyph-2-1" x="177.363" y="86.699"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-0-3" x="50.822" y="86.642"/>
+<use xlink:href="#glyph-0-3" x="35.295" y="86.642"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-2-1" x="54.967" y="88.514"/>
+<use xlink:href="#glyph-2-1" x="39.439" y="88.514"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="83.318" y="53.176"/>

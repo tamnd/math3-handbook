@@ -37,9 +37,9 @@ def weak(p):
     p.region(HYP + [(3.2, C1)], color="accent")
     p.curve(HYP, color="ink", width=0.8)
     p.axes(-0.5, 3.0, -0.5, 4.4, xlabel="a", ylabel="c", xticks=(1, 2), yticks=(1, 2, 3, 4), over=0.25)
-    p.segment((0, -0.5), (0, 4.6), color="accent", width=1.6)
+    p.segment((0, -0.5), (0, 4.4), color="accent", width=1.6)
     for c in (1.5, 2.5, 3.8):
         p.segment((0, c), (1 / c, c), color="ink", width=0.6, dash="dashed")
     p.label((2.1, 3.2), r"\mathbb{S}^2_+", pos="center")
-    p.label((2.4, 1 / 2.4), "a c = 1", pos="above right", gap=3)
-    p.label((0, 4.2), "a = 0", pos="left", gap=4, color="accent")
+    p.label((1.8, 1 / 1.8), "a c = 1", pos="above right", gap=3)
+    p.label((0, 3.5), "a = 0", pos="left", gap=4, color="accent")

@@ -22434,12 +22434,12 @@ symbols:
   # C17 Convex Analysis, Chapter 8
   - latex: '\mathbb{L}^{.}'
     meaning: 'the Lorentz cone of the pairs (x, t) in R^n x R with \lVert x \rVert \le t, as \mathbb{L}^{n+1}'
-    volume: C17
     concept: lorentz-cone
     volume: C17
   - latex: 'K_{\exp}'
     meaning: 'the exponential cone, the closure of the set of the (x, y, z) with y > 0 and y e^{x/y} \le z'
     concept: exponential-cone
+    volume: C17
   # C17 Convex Analysis, Chapter 9
   - latex: '\operatorname{face}(.)'
     meaning: 'the minimal face of a cone K that contains a convex set S, as \operatorname{face}(S, K)'

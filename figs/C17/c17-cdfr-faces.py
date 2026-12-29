@@ -70,5 +70,5 @@ def faces(cv):
     cv.path([P((0, 0, 0)), P((2.0, 0, 0))], color="accent", width=1.6, layer=2.7)
     cv.point(P((0, 0, 0)), r=1.4)
     cv.label(P((1.0, 0, 0)), "a E_{11}", pos="below", gap=4, color="accent")
-    cv.label(P((-0.2, -1.0, 0)), "c = 0", pos="center", size="small")
+    cv.label(P((2.25, 0.55, 0)), "c = 0", pos="center", size="small")
     cv.label(P((1.3, 0.0, 1.3)), r"\mathbb{S}^2_+", pos="center")

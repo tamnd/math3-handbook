@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.97pt" height="104.41pt" viewBox="0 0 211.97 104.41">
 <!-- figure c17-cdfr-reduction from figs/C17/c17-cdfr-reduction.py, function reduction; fig:cdfr-reduction -->
-<metadata id="m3-figure">{"name": "c17-cdfr-reduction", "source": "figs/C17/c17-cdfr-reduction.py", "function": "reduction", "labels": ["fig:cdfr-reduction"], "sha256": "3bac9e6f45890362eed48aa107b4733172342598af7c8bc902a403e47d4a7ff4", "alt": "A pyramid with its tip at the bottom and a square top, the cone K cut off at height 1, with tinted faces and dashed hidden edges. The front right face F_1 has a darker tint. Its right edge F_2, a ray from the tip, is drawn in the accent colour, and a thick accent segment on it stands for the feasible set. Labels say that F_1 is K cap z_1 perp and F_2 is F_1 cap z_2 perp."}</metadata>
+<metadata id="m3-figure">{"name": "c17-cdfr-reduction", "source": "figs/C17/c17-cdfr-reduction.py", "function": "reduction", "labels": ["fig:cdfr-reduction"], "sha256": "52728c518210f9370455bb6781fc6df421573b5f221027ef19e4ca10f4e98355", "alt": "A pyramid with its tip at the bottom and a square top, the cone K cut off at height 1, with tinted faces and dashed hidden edges. The front left face F_1 has a darker tint. Its right edge F_2, a ray from the tip, is drawn in the accent colour, and a thick accent segment on it stands for the feasible set. Labels say that F_1 is K cap z_1 perp and F_2 is F_1 cap z_2 perp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,58 +99,59 @@
 <g clip-path="url(#clip-10)">
 <path fill="none" stroke-width="1.993" stroke="#422c96" stroke-miterlimit="10" d="M 113.47 -85.21 L 122.63 -62.67 " transform="matrix(0.994, 0, 0, -0.994, -1.425, 2.279)"/>
 </g>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 119.34 -70.78 L 150.84 -89.72 " transform="matrix(0.994, 0, 0, -0.994, -1.425, 2.279)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 85.46 -64.91 L 65.17 -89.72 " transform="matrix(0.994, 0, 0, -0.994, -1.425, 2.279)"/>
 <path fill="#1f2328" d="M 107.36 100.46 C 107.36 99.69 106.73 99.07 105.97 99.07 C 105.2 99.07 104.58 99.69 104.58 100.46 C 104.58 101.22 105.2 101.84 105.97 101.84 C 106.73 101.84 107.36 101.22 107.36 100.46 Z M 107.36 100.46 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="127.921" y="49.956"/>
+<use xlink:href="#glyph-0-0" x="152.218" y="93.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="132.066" y="51.828"/>
+<use xlink:href="#glyph-1-0" x="156.364" y="95.813"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="137.803" y="49.956"/>
+<use xlink:href="#glyph-0-1" x="162.1" y="93.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="146.05" y="49.956"/>
+<use xlink:href="#glyph-0-0" x="170.348" y="93.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="150.203" y="51.828"/>
+<use xlink:href="#glyph-1-1" x="174.501" y="95.813"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="155.444" y="49.956"/>
+<use xlink:href="#glyph-0-2" x="179.741" y="93.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="161.783" y="49.956"/>
+<use xlink:href="#glyph-0-3" x="186.081" y="93.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="165.824" y="46.612"/>
+<use xlink:href="#glyph-1-2" x="190.122" y="90.597"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="165.37" y="51.828"/>
-</g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 124.84 59.52 L 82.49 59.52 C 81.95 59.52 81.5 59.96 81.5 60.51 L 81.5 70.16 C 81.5 70.71 81.95 71.15 82.49 71.15 L 124.84 71.15 C 125.39 71.15 125.83 70.71 125.83 70.16 L 125.83 60.51 C 125.83 59.96 125.39 59.52 124.84 59.52 Z M 124.84 59.52 "/>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="82.989" y="67.782"/>
+<use xlink:href="#glyph-1-0" x="189.667" y="95.813"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="87.135" y="69.655"/>
+<use xlink:href="#glyph-0-0" x="18.363" y="93.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="92.871" y="67.782"/>
+<use xlink:href="#glyph-1-1" x="22.509" y="95.813"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="101.119" y="67.782"/>
+<use xlink:href="#glyph-0-1" x="28.245" y="93.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="109.732" y="67.782"/>
+<use xlink:href="#glyph-0-4" x="36.493" y="93.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="116.071" y="67.782"/>
+<use xlink:href="#glyph-0-2" x="45.105" y="93.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="120.112" y="64.438"/>
+<use xlink:href="#glyph-0-3" x="51.445" y="93.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="119.658" y="69.655"/>
+<use xlink:href="#glyph-1-2" x="55.486" y="90.597"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="55.031" y="95.813"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="198.657" y="20.449"/>

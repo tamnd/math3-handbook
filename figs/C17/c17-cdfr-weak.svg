@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="135.08pt" height="180.04pt" viewBox="0 0 135.08 180.04">
 <!-- figure c17-cdfr-weak from figs/C17/c17-cdfr-weak.py, function weak; fig:cdfr-weak -->
-<metadata id="m3-figure">{"name": "c17-cdfr-weak", "source": "figs/C17/c17-cdfr-weak.py", "function": "weak", "labels": ["fig:cdfr-weak"], "sha256": "6e691bf878c74c2219dbe8313cb972d30a3ecaba428344e1a6a7165672e6973d", "alt": "Axes a across and c up. The region above the branch of the hyperbola a c = 1 in the first quadrant is shaded and marked S^2_+. The c axis, the line a = 0, is drawn thick. Three short dashed segments join points of this line to the hyperbola, and they get shorter as c grows."}</metadata>
+<metadata id="m3-figure">{"name": "c17-cdfr-weak", "source": "figs/C17/c17-cdfr-weak.py", "function": "weak", "labels": ["fig:cdfr-weak"], "sha256": "40bfdb7df82cf48f30d9f349bdf0ac7a4ab4b248b5e30a53714080af9212ced0", "alt": "Axes a across and c up. The region above the branch of the hyperbola a c = 1 in the first quadrant is shaded and marked S^2_+. The c axis, the line a = 0, is drawn thick. Three short dashed segments join points of this line to the hyperbola, and they get shorter as c grows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -62,7 +62,7 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 75.09 -15.93 L 75.12 -16.61 L 75.17 -17.92 L 75.21 -18.6 L 75.23 -19.25 L 75.29 -19.9 L 75.32 -20.58 L 75.35 -21.23 L 75.37 -21.88 L 75.4 -22.56 L 75.43 -23.22 L 75.49 -23.87 L 75.52 -24.55 L 75.57 -25.85 L 75.63 -26.53 L 75.69 -27.84 L 75.74 -28.49 L 75.77 -29.17 L 75.8 -29.82 L 75.85 -30.47 L 75.89 -31.15 L 75.94 -31.81 L 75.97 -32.46 L 76 -33.14 L 76.05 -33.79 L 76.08 -34.44 L 76.14 -35.12 L 76.17 -35.77 L 76.22 -36.42 L 76.25 -37.1 L 76.31 -37.76 L 76.34 -38.41 L 76.39 -39.09 L 76.42 -39.74 L 76.48 -40.4 L 76.53 -41.08 L 76.57 -41.73 L 76.62 -42.38 L 76.68 -43.06 L 76.71 -43.71 L 76.76 -44.36 L 76.82 -45.04 L 76.88 -45.69 L 76.9 -46.35 L 76.96 -47.03 L 77.07 -48.33 L 77.13 -49.01 L 77.19 -49.66 L 77.22 -50.31 L 77.27 -51 L 77.33 -51.65 L 77.39 -52.3 L 77.44 -52.95 L 77.5 -53.63 L 77.56 -54.28 L 77.64 -54.94 L 77.7 -55.62 L 77.75 -56.27 L 77.81 -56.92 L 77.87 -57.6 L 77.93 -58.25 L 78.01 -58.9 L 78.07 -59.58 L 78.12 -60.24 L 78.21 -60.89 L 78.27 -61.57 L 78.35 -62.22 L 78.41 -62.87 L 78.47 -63.55 L 78.55 -64.21 L 78.63 -64.86 L 78.69 -65.54 L 78.78 -66.19 L 78.83 -66.84 L 78.92 -67.52 L 79 -68.17 L 79.09 -68.83 L 79.17 -69.51 L 79.23 -70.16 L 79.32 -70.81 L 79.4 -71.49 L 79.57 -72.79 L 79.68 -73.48 L 79.77 -74.13 L 79.85 -74.78 L 79.94 -75.46 L 80.05 -76.11 L 80.14 -76.76 L 80.22 -77.44 L 80.33 -78.1 L 80.42 -78.75 L 80.53 -79.4 L 80.65 -80.08 L 80.73 -80.73 L 80.85 -81.38 L 80.96 -82.06 L 81.07 -82.72 L 81.18 -83.37 L 81.3 -84.05 L 81.53 -85.35 L 81.67 -86.03 L 81.78 -86.69 L 81.92 -87.34 L 82.04 -88.02 L 82.32 -89.32 L 82.43 -90 L 82.72 -91.31 L 82.86 -91.99 L 83.03 -92.64 L 83.17 -93.29 L 83.31 -93.97 L 83.48 -94.62 L 83.65 -95.28 L 83.82 -95.96 L 83.96 -96.6 L 84.16 -97.26 L 84.33 -97.94 L 84.5 -98.59 L 84.7 -99.24 L 84.87 -99.92 L 85.07 -100.58 L 85.27 -101.23 L 85.47 -101.91 L 85.66 -102.56 L 86.12 -103.86 L 86.32 -104.54 L 86.54 -105.19 L 86.8 -105.85 L 87.02 -106.53 L 87.53 -107.83 L 87.79 -108.51 L 88.05 -109.16 L 88.33 -109.81 L 88.61 -110.5 L 88.9 -111.15 L 89.21 -111.8 L 89.52 -112.48 L 89.83 -113.13 L 90.14 -113.78 L 90.48 -114.46 L 90.85 -115.12 L 91.19 -115.77 L 91.56 -116.45 L 91.96 -117.1 L 92.35 -117.75 L 92.75 -118.43 L 93.17 -119.08 L 93.63 -119.74 L 94.08 -120.42 L 94.54 -121.07 L 95.02 -121.72 L 95.53 -122.4 L 96.61 -123.71 L 97.17 -124.39 L 97.77 -125.04 L 98.39 -125.69 L 99.04 -126.37 L 99.72 -127.02 L 100.4 -127.67 L 101.14 -128.33 L 101.93 -129.01 L 102.73 -129.66 L 103.58 -130.31 L 104.46 -130.99 L 105.39 -131.64 L 106.39 -132.3 L 107.44 -132.98 L 108.54 -133.63 L 109.7 -134.28 L 110.92 -134.96 L 112.23 -135.61 L 113.61 -136.26 L 115.12 -136.94 L 116.68 -137.6 L 118.38 -138.25 L 120.19 -138.93 L 122.15 -139.58 L 124.24 -140.23 L 126.54 -140.91 L 129.01 -141.56 L 131.7 -142.22 L 134.65 -142.9 L 137.88 -143.55 L 141.45 -144.2 L 145.39 -144.88 L 149.78 -145.53 L 154.72 -146.19 L 160.27 -146.87 L 166.62 -147.52 " transform="matrix(0.993, 0, 0, -0.993, -39.947, -0.963)"/>
 </g>
-<path fill="none" stroke-width="1.594" stroke="#422c96" stroke-miterlimit="10" d="M 68.4 -172.43 L 68.4 -15.93 " transform="matrix(0.993, 0, 0, -0.993, -39.947, -0.963)"/>
+<path fill="none" stroke-width="1.594" stroke="#422c96" stroke-miterlimit="10" d="M 68.4 -172.43 L 68.4 -22.08 " transform="matrix(0.993, 0, 0, -0.993, -39.947, -0.963)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 68.4 -111.06 L 88.87 -111.06 " transform="matrix(0.993, 0, 0, -0.993, -39.947, -0.963)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 68.4 -80.39 L 80.68 -80.39 " transform="matrix(0.993, 0, 0, -0.993, -39.947, -0.963)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 68.4 -40.48 L 76.48 -40.48 " transform="matrix(0.993, 0, 0, -0.993, -39.947, -0.963)"/>
@@ -109,24 +109,24 @@
 <use xlink:href="#glyph-2-1" x="92.005" y="61.909"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="104.932" y="138.52"/>
+<use xlink:href="#glyph-0-0" x="86.659" y="134.269"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="108.975" y="138.52"/>
+<use xlink:href="#glyph-0-1" x="90.703" y="134.269"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="114.826" y="138.52"/>
+<use xlink:href="#glyph-0-3" x="96.554" y="134.269"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="123.073" y="138.52"/>
+<use xlink:href="#glyph-0-4" x="104.8" y="134.269"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-0-0" x="3.464" y="29.724"/>
+<use xlink:href="#glyph-0-0" x="3.464" y="51.065"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-0-3" x="9.974" y="29.724"/>
+<use xlink:href="#glyph-0-3" x="9.974" y="51.065"/>
 </g>
 <g fill="#422c96">
-<use xlink:href="#glyph-0-5" x="18.221" y="29.724"/>
+<use xlink:href="#glyph-0-5" x="18.221" y="51.065"/>
 </g>
 </svg>

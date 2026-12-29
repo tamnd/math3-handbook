@@ -5,7 +5,7 @@ title: When is the image of a cone closed?
 Let $L = \mathbb{L}^3$ and $A x = (x_3 - x_1, x_2)$, as in @ex:csep-image-not-closed. The image $A(L)$ is the open half plane $u > 0$ together with the origin, and it is not closed (@fig:cdfr-closed). The kernel of $A$ is the line through $(1, 0, 1)$, and it meets $L$ in a ray on the boundary of $L$. Points of $L$ far out along this ray map close to the line $u = 0$, but no point maps onto it except the origin. This section shows that such a ray is the only thing that can go wrong, and it links the closedness of a related cone with the gap.
 
 ::: figure fig:cdfr-closed {fig=c17-cdfr-closed width=0.85}
-Left: the Lorentz cone $L$ with the ray $\ker A \cap L$ on its boundary. Right: the image $A(L)$, the open half plane $u > 0$ with the origin. The dashed axis $u = 0$ lies in the closure of $A(L)$, and only its point $0$ lies in $A(L)$.
+Left: the Lorentz cone $L$ with the ray $\ker A \cap L$ on its boundary, and points $x(s) = (s, 1, \sqrt{s^2 + 1})$ of $L$, whose images tend to $(0, 1)$ as $s$ grows. Right: the image $A(L)$, the open half plane $u > 0$ with the origin. The dashed axis $u = 0$ lies in the closure of $A(L)$, and only its point $0$ lies in $A(L)$.
 :::
 
 ::: proposition prop:cdfr-closed-image (A closed image) {lean="none: Mathlib has PointedCone.map but no closedness criterion for images of cones"}

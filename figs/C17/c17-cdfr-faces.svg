@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.17pt" height="173.33pt" viewBox="0 0 226.17 173.33">
 <!-- figure c17-cdfr-faces from figs/C17/c17-cdfr-faces.py, function faces; fig:cdfr-faces -->
-<metadata id="m3-figure">{"name": "c17-cdfr-faces", "source": "figs/C17/c17-cdfr-faces.py", "function": "faces", "labels": ["fig:cdfr-faces"], "sha256": "8a29ebf58684c111edb543160708bb7a2d2d229082614fe66703b34c7c473c8a", "alt": "A cone in space with its tip at the origin, cut off by a slanted plane so that its top is an oval, both tinted. It stands on a thin translucent plane c = 0, seen a little from below, and touches it along one ray, the a axis, drawn thick and marked a E_11. Axes a, b and c with arrows start at the origin; their hidden parts are dashed. An arrow E_22 stands up from the plane, normal to it."}</metadata>
+<metadata id="m3-figure">{"name": "c17-cdfr-faces", "source": "figs/C17/c17-cdfr-faces.py", "function": "faces", "labels": ["fig:cdfr-faces"], "sha256": "978523d55d2ae8f6fb247b7af56fded5d96f5f1fa9eca279b0af17ab4f52b097", "alt": "A cone in space with its tip at the origin, cut off by a slanted plane so that its top is an oval, both tinted. It stands on a thin translucent plane c = 0, seen a little from below, and touches it along one ray, the a axis, drawn thick and marked a E_11. Axes a, b and c with arrows start at the origin; their hidden parts are dashed. An arrow E_22 stands up from the plane, normal to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -114,13 +114,13 @@
 <use xlink:href="#glyph-1-1" x="107.211" y="157.995"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="10.395" y="143.718"/>
+<use xlink:href="#glyph-0-2" x="168.243" y="146.203"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="16.263" y="143.718"/>
+<use xlink:href="#glyph-0-4" x="174.111" y="146.203"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="24.534" y="143.718"/>
+<use xlink:href="#glyph-0-5" x="182.382" y="146.203"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="113.157" y="76.138"/>

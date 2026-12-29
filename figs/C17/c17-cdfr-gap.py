@@ -36,12 +36,13 @@ ALT = ("The plane of the dual variables y_1 (across) and y_2 (up). The half plan
 
 @figure("c17-cdfr-gap", size=(3.3, 2.3), alt=ALT)
 def gap(a):
-    a.view(-2.1, 1.6, -0.9, 2.3)
-    a.region([(-1, -0.9), (1.6, -0.9), (1.6, 2.3), (-1, 2.3)], color="accent")
-    a.axes(-1.8, 1.2, -0.6, 1.9, xlabel="y_1", ylabel="y_2", xticks=(-1, 1), yticks=(1,), over=0.25)
-    a.segment((-1, -0.9), (-1, 2.3), color="ink", width=0.8, dash="dashed")
-    a.segment((0, 0), (0, 2.2), color="accent", width=1.6)
+    a.view(-2.1, 1.6, -0.9, 2.6)
+    a.region([(-1, -0.9), (1.6, -0.9), (1.6, 2.6), (-1, 2.6)], color="accent")
+    a.axes(-1.8, 1.2, -0.6, 1.9, xlabel="y_1", ylabel="y_2", xticks=(1,), yticks=(1,), over=0.25)
+    a.segment((-1, -0.9), (-1, 2.6), color="ink", width=0.8, dash="dashed")
+    a.segment((0, 0), (0, 1.9), color="accent", width=1.6)
     a.point((0, 0), color="accent")
+    a.label((-1, 0), "-1", pos="below left", gap=3, size="small")
     a.label((0, 1.45), "d = 0", pos="right", gap=4)
     a.label((-1, 1.45), "-y_1 = 1 = p", pos="left", gap=4, halo=True)
     a.arrow((-0.25, -0.45), (-0.95, -0.45), color="ink", width=0.6)
