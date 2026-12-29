@@ -48,7 +48,7 @@ Let $g : \prod_{A : \mathcal{U}_i} A + \neg A$. For $A : \mathcal{U}_i$ and $w :
 The trouble in the proof came from a type with two different elements. For a proposition, any two elements are equal, so the transport of step 5 does no harm. This is why excluded middle is stated for propositions only.
 
 ::: definition def:ntyp-lem (Excluded middle for propositions) {lean="none: Lean's Classical.em is a statement about its Prop, which is another notion; no tie in math3-lean yet"}
-**Excluded middle for propositions** in the universe $\mathcal{U}_i$ is the type
+In the universe $\mathcal{U}_i$, **excluded middle for propositions** is the type
 $$ \mathrm{LEM}_i :\equiv \prod_{P : \mathcal{U}_i} \mathrm{isProp}(P) \to P + \neg P. $$
 It is a type of $\mathcal{U}_{i+1}$, since it quantifies over $\mathcal{U}_i$.
 :::
@@ -65,7 +65,7 @@ Write $\mathrm{hProp}_{\mathcal{U}_i} :\equiv \sum_{P : \mathcal{U}_i} \mathrm{i
 $$ \iota_i : \mathrm{hProp}_{\mathcal{U}_i} \to \mathrm{hProp}_{\mathcal{U}_{i+1}}, \qquad \iota_i(P, s) := (P, s). $$
 
 ::: definition def:ntyp-resizing (Propositional resizing) {lean="none: Lean's Prop is impredicative by a rule of its kernel, which is another notion; no tie in math3-lean yet"}
-**Propositional resizing** for $\mathcal{U}_i$ is the type $\mathrm{PR}_i :\equiv \mathrm{biinv}(\iota_i)$, which says that the inclusion $\iota_i$ is an equivalence. It is a type of $\mathcal{U}_{i+2}$.
+For the universe $\mathcal{U}_i$, **propositional resizing** is the type $\mathrm{PR}_i :\equiv \mathrm{biinv}(\iota_i)$, which says that the inclusion $\iota_i$ is an equivalence. It is a type of $\mathcal{U}_{i+2}$.
 :::
 
 Each part of an element of $\mathrm{PR}_i$ is plain data: a map back from $\mathrm{hProp}_{\mathcal{U}_{i+1}}$ and two homotopies. By part 2 of @thm:uafe-equivalence-property, $\mathrm{biinv}(\iota_i)$ is contractible as soon as it has an element. A contractible type is a proposition (@prop:ntyp-cumulative), so @lem:ntyp-level-inhabited with $n = -1$ makes $\mathrm{biinv}(\iota_i)$ a proposition. So $\mathrm{PR}_i$ is again a property. With $\mathrm{PR}_i$, every proposition of $\mathcal{U}_{i+1}$ is equal to one of $\mathcal{U}_i$. For example the type $\mathrm{LEM}_i$, which lives in $\mathcal{U}_{i+1}$, then has a copy in $\mathcal{U}_i$. The HoTT book says that it "is consistent to suppose" this [@hottbook2013, Section 3.5]. We treat $\mathrm{PR}_i$ as we treat $\mathrm{LEM}_i$: as a named hypothesis, at an exact universe level. @exr:ntyp-lem-two shows that $\mathrm{LEM}_{i+1}$ gives $\mathrm{PR}_i$.

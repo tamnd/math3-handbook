@@ -22584,3 +22584,36 @@ symbols:
     meaning: path induction with the motive C
     concept: path-induction
     volume: F11
+  # F11 Homotopy Type Theory, Chapter 5
+  - latex: '\mathbb{N}_{-2}'
+    meaning: 'the type of levels, with the bottom level -2 and a successor'
+    concept: n-type
+    volume: F11
+  - latex: '\mathrm{isTrunc}_n(A)'
+    meaning: 'the type that says that A is an n-type'
+    concept: n-type
+    volume: F11
+  - latex: '\mathcal{U}_i^{\le n}'
+    meaning: 'the type of n-types of the universe U_i, a type of U_{i+1}'
+    concept: n-type
+    volume: F11
+  - latex: '\mathrm{hProp}_{\mathcal{U}_i}'
+    meaning: 'the type of propositions of the universe U_i'
+    concept: mere-proposition
+    volume: F11
+  - latex: '\mathrm{isEmb}(f)'
+    meaning: 'the type that says that each ap_f is an equivalence'
+    concept: embedding-of-types
+    volume: F11
+  - latex: '\mathrm{inj}(f)'
+    meaning: 'the type of maps from f(x) = f(y) to x = y for all x and y'
+    concept: injective
+    volume: F11
+  - latex: '\mathrm{LEM}_i'
+    meaning: 'excluded middle for the propositions of the universe U_i'
+    concept: excluded-middle-for-propositions
+    volume: F11
+  - latex: '\mathrm{PR}_i'
+    meaning: 'propositional resizing from U_{i+1} to U_i'
+    concept: propositional-resizing
+    volume: F11
