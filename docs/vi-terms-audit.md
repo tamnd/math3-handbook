@@ -7406,6 +7406,8 @@ Terms that the plan homes, by chapter.
 | 9 | influence in a multilinear polynomial | độ ảnh hưởng trong một đa thức đa tuyến tính |
 | 10 | Gaussian noise stability of a halfspace; Borell's noise stability theorem | độ ổn định với nhiễu Gauss của một nửa không gian; định lý Borell về độ ổn định với nhiễu |
 | 10 | majority is stablest theorem; low-degree influence; dictator test for maximum cut | định lý "hàm đa số là ổn định nhất"; độ ảnh hưởng bậc thấp; phép thử hàm độc tài cho lát cắt cực đại |
+| 7 | first-passage percolation; read-once formula | mô hình thấm với thời gian đi qua đầu tiên; công thức đọc một lần |
+| 10 | quadrant function | hàm góc phần tư |
 
 ### 5.56 Topos theory (F10)
 

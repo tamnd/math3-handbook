@@ -7715,6 +7715,48 @@
     en: [invariance principle, Mossel-O'Donnell-Oleszkiewicz invariance principle]
   home: D9/09-invariance-principle/06-gsip-invariance
   prerequisites: [multilinear-polynomial-influence, bonami-lemma, lindeberg-feller-theorem, berry-esseen-theorem, standard-normal-distribution]
+# D9 Chapter 10 Majority is stablest
+- id: gaussian-stability-of-halfspace
+  term:
+    en: Gaussian noise stability of a halfspace
+    vi: độ ổn định với nhiễu Gauss của một nửa không gian
+  forms:
+    en: [Gaussian noise stability of halfspaces, quadrant function]
+    vi: [hàm góc phần tư]
+  home: D9/10-majority-is-stablest/02-mjst-halfspaces
+  prerequisites: [bivariate-normal-distribution, gaussian-random-vector, noise-stability]
+- id: borell-noise-stability-theorem
+  term:
+    en: Borell's noise stability theorem
+    vi: định lý Borell về độ ổn định với nhiễu
+  forms:
+    en: [Borell's theorem, theorem of Borell]
+  home: D9/10-majority-is-stablest/04-mjst-borell
+  prerequisites: [gaussian-stability-of-halfspace, noise-operator, normal-distribution]
+- id: majority-is-stablest
+  term:
+    en: majority is stablest theorem
+    vi: định lý "hàm đa số là ổn định nhất"
+  forms:
+    en: [majority is stablest]
+  home: D9/10-majority-is-stablest/05-mjst-theorem
+  prerequisites: [borell-noise-stability-theorem, noise-stability, influence-of-coordinate, low-degree-influence]
+- id: low-degree-influence
+  term:
+    en: low-degree influence
+    vi: độ ảnh hưởng bậc thấp
+  forms:
+    en: [low-degree influences]
+  home: D9/10-majority-is-stablest/05-mjst-theorem
+  prerequisites: [influence-of-coordinate]
+- id: max-cut-dictator-test
+  term:
+    en: dictator test for maximum cut
+    vi: phép thử hàm độc tài cho lát cắt cực đại
+  forms:
+    en: [dictator tests for maximum cut, dictator test for the maximum cut]
+  home: D9/10-majority-is-stablest/07-mjst-max-cut
+  prerequisites: [max-cut, dictator-test, noise-stability, semidefinite-program]
 - id: poset-width
   term:
     en: width of a poset

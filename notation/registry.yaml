@@ -315,6 +315,8 @@ symbols:
         meaning: 'the unit object of a monoidal category'
       - scope: P7/06-delta-method
         meaning: 'the information matrix at the true parameter'
+      - scope: D9/10-majority-is-stablest
+        meaning: 'the Gaussian isoperimetric function, phi composed with the inverse of Phi, as I(a)'
   - latex: 'A^{-1}'
     meaning: the inverse of a square matrix A
     concept: inverse-matrix
@@ -6466,6 +6468,8 @@ symbols:
       - scope: F13/12-beyond-predicativity
         meaning: 'the ordinal collapsing function, the least ordinal that is not in C(\alpha), as \psi(\alpha)'
         concept: collapsing-function
+      - scope: D9/10-majority-is-stablest
+        meaning: 'the rate (\ln\ln(1/\varepsilon))/\ln(1/\varepsilon) of the majority is stablest theorem, as \psi(\varepsilon)'
   - latex: 's_p(.)'
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
@@ -12271,6 +12275,8 @@ symbols:
         meaning: 'the function of Ramanujan''s master theorem, with the values \varphi(k) in the coefficients'
       - scope: G14/11-characteristic-p
         meaning: 'the map from 1-forms on the twist to cocycles, made of the maps f_\lambda and h_{\lambda\mu}'
+      - scope: D9/10-majority-is-stablest
+        meaning: 'the density of N(0, 1)'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -13211,6 +13217,8 @@ symbols:
       - scope: N24/09-wiener-hopf
         meaning: 'Hopf''s constant, the limit of J(x) - x, about 0.7104; q(x) is Hopf''s function J(x) - x, and in the section on the Wiener-Hopf technique the flux'
         concept: hopf-constant
+      - scope: D9/10-majority-is-stablest
+        meaning: 'the quotient of Goemans and Williamson, the cut probability arccos(rho)/pi over (1 - rho)/2, as q(rho)'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -14237,6 +14245,8 @@ symbols:
         meaning: the field of the formal Laurent series over a field k, as k((t))
       - scope: T8
         meaning: 'the approximation constant of a real number \xi, the lower limit of q \lVert q\xi \rVert for q to infinity, as k(\xi)'
+      - scope: D9/10-majority-is-stablest
+        meaning: 'the degree floor(ln(1/epsilon)/ln 81) of the low-degree influences in the majority is stablest theorem, as k(\varepsilon)'
   - latex: '\mathcal{H}_{.}'
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
@@ -16327,6 +16337,8 @@ symbols:
         meaning: 'the law that chooses the count first, equal to the mean of all $p_\theta$'
       - scope: P5/07-channel-capacity
         meaning: 'the output law of all best input laws of a channel'
+      - scope: D9/10-majority-is-stablest
+        meaning: 'the minimum 0.87857 of the quotient of Goemans and Williamson over -1 < rho < 1'
   # T2 Algebraic Number Theory, Chapter 8
   - latex: '\operatorname{Cl}^+(.)'
     meaning: the narrow class group of a quadratic field K, the nonzero fractional ideals modulo the principal ideals with a generator of positive norm
@@ -22463,6 +22475,23 @@ symbols:
     volume: D9
   - latex: '\operatorname{logit}(.)'
     meaning: 'the logit ln(u/(1 - u)) of a number u in (0, 1), as \operatorname{logit}(u)'
+    volume: D9
+  # D9 Boolean Functions, Chapter 10
+  - latex: '\Lambda_\rho'
+    meaning: 'the quadrant function, the probability that two rho-correlated standard normal variables lie below Phi^{-1}(a) and Phi^{-1}(b), as \Lambda_\rho(a, b)'
+    concept: gaussian-stability-of-halfspace
+    volume: D9
+  - latex: '\varphi_\rho'
+    meaning: 'the bivariate normal density with the means 0, the variances 1 and the correlation rho'
+    concept: bivariate-normal-distribution
+    volume: D9
+  - latex: 'C_\rho'
+    meaning: 'the constant 9 + 3/(1 - rho) of the majority is stablest theorem'
+    concept: majority-is-stablest
+    volume: D9
+  - latex: '\gamma_n^+'
+    meaning: 'the Gaussian boundary measure of a set in R^n, the limit of gamma_n of its r-neighbourhood minus its measure, over r, as \gamma_n^+(A)'
+    concept: isoperimetric-inequality
     volume: D9
   # C17 Convex Analysis, Chapter 2
   - latex: '\operatorname{cl} .'
