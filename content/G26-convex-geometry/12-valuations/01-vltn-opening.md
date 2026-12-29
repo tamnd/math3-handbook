@@ -6,7 +6,7 @@ Cut the rectangle $[0, 2] \times [0, 1]$ along the line $x = 1$, and put the rig
 
 ## Cuts
 
-In this chapter a **polytope** in $\mathbb{R}^n$ is the convex hull of finitely many points, and a polygon is a polytope in the plane. A proper rigid motion is a map $g(x) = \rho x + t$ with $\rho \in SO(n)$, a rotation, and $t \in \mathbb{R}^n$. It keeps lengths, angles and volumes, and it maps polytopes to polytopes.
+In this chapter a polytope in $\mathbb{R}^n$ is the convex hull of finitely many points, and a polygon is a polytope in the plane. A proper rigid motion is a map $g(x) = \rho x + t$ with $\rho \in SO(n)$, a rotation, and $t \in \mathbb{R}^n$. It keeps lengths, angles and volumes, and it maps polytopes to polytopes.
 
 ::: definition def:vltn-scissors (Cut and scissors congruence) {lean="none: Mathlib has no scissors congruence"}
 A **cut** of a set $A \subseteq \mathbb{R}^n$ is a list of polytopes $A_1, \dots, A_m$ with interior points such that $A = A_1 \cup \dots \cup A_m$ and no two of the $A_i$ have a common interior point. Two sets $A$ and $B$ are **scissors congruent** if there are cuts $A_1, \dots, A_m$ of $A$ and $B_1, \dots, B_m$ of $B$ and proper rigid motions $g_1, \dots, g_m$ with $g_i A_i = B_i$ for each $i$. We write $A \sim B$.

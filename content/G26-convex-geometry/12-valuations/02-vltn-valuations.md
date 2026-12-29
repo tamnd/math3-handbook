@@ -11,7 +11,7 @@ Let $\mathcal{K}^n$ be the set of convex bodies in $\mathbb{R}^n$, the nonempty 
 ::: definition def:vltn-valuation (Valuation) {lean="none: Mathlib has valuations on rings only, not on convex bodies"}
 A function $\mu: \mathcal{K}^n \to \mathbb{R}$ is a **valuation** if
 $$ \mu(K \cup L) + \mu(K \cap L) = \mu(K) + \mu(L) $$ {#eq:vltn-valuation}
-for all $K, L \in \mathcal{K}^n$ with $K \cup L \in \mathcal{K}^n$. We put $\mu(\emptyset) = 0$. The valuation is continuous if it is continuous for $d_H$, translation invariant if $\mu(K + t) = \mu(K)$ for all $t$, and motion invariant if $\mu(gK) = \mu(K)$ for all proper rigid motions $g$. It is **simple** if $\mu(K) = 0$ for each $K$ without interior points.
+for all $K, L \in \mathcal{K}^n$ with $K \cup L \in \mathcal{K}^n$. We put $\mu(\emptyset) = 0$. The valuation is continuous if it is continuous for $d_H$, translation invariant if $\mu(K + t) = \mu(K)$ for all $t$, and motion invariant if $\mu(gK) = \mu(K)$ for all proper rigid motions $g$. It is a **simple valuation** if $\mu(K) = 0$ for each $K$ without interior points.
 :::
 
 If $K \cup L$ is convex, then $K \cap L \ne \emptyset$, since a convex set is connected and two disjoint compact sets are not. The function $\mu \equiv 1$ is a valuation, and so is the volume.
@@ -100,7 +100,7 @@ $$ \chi(K_1 \cup \dots \cup K_m) = \sum_{\emptyset \ne I, \ K_I \ne \emptyset} (
 Apply @thm:vltn-groemer to the constant valuation $1$.
 :::
 
-The number $\chi(A)$ is the **Euler characteristic** of $A$. By @eq:vltn-nerve it does not depend on the space around $A$: a union of convex bodies in a hyperplane has the same $\chi$ in the hyperplane and in $\mathbb{R}^n$. Three discs that meet two by two, with no common point, enclose a hole, and $\chi = 3 - 3 + 0 = 0$, as in @fig:vltn-euler.
+The number $\chi(A)$ is the Euler characteristic of $A$. By @eq:vltn-nerve it does not depend on the space around $A$: a union of convex bodies in a hyperplane has the same $\chi$ in the hyperplane and in $\mathbb{R}^n$. Three discs that meet two by two, with no common point, enclose a hole, and $\chi = 3 - 3 + 0 = 0$, as in @fig:vltn-euler.
 
 ::: figure fig:vltn-euler {fig=g26-vltn-euler width=0.85}
 (a) Three discs $D_1, D_2, D_3$ that meet two by two, with no point in all three: $\chi = 3 - 3 = 0$. (b) The sweep of @prop:vltn-sweep: the number of pieces of the section by the line $x_2 = t$, and the jumps of this number from $t$ to just above $t$.

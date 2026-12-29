@@ -15234,3 +15234,103 @@
   home: G26/06-mixed-volumes/09-mixv-smooth
   prerequisites: [determinant, mixed-volume]
   mathlib: none
+- id: scissors-congruence
+  term:
+    en: scissors congruence
+    vi: đồng dư cắt ghép
+  forms:
+    en: [scissors congruent]
+    vi: []
+  home: G26/12-valuations/01-vltn-opening
+  prerequisites: []
+  mathlib: none
+- id: valuation-on-convex-bodies
+  term:
+    en: valuation on convex bodies
+    vi: hàm định giá trên các vật thể lồi
+  forms:
+    en: [valuation, valuations, valuations on convex bodies]
+    vi: [các hàm định giá trên các vật thể lồi]
+  home: G26/12-valuations/02-vltn-valuations
+  prerequisites: [convex-body]
+  mathlib: none
+- id: simple-valuation
+  term:
+    en: simple valuation
+    vi: hàm định giá đơn
+  forms:
+    en: [simple valuations]
+    vi: [các hàm định giá đơn]
+  home: G26/12-valuations/02-vltn-valuations
+  prerequisites: [valuation-on-convex-bodies]
+  mathlib: none
+- id: groemer-extension-theorem
+  term:
+    en: "Groemer's extension theorem"
+    vi: định lý mở rộng Groemer
+  forms:
+    en: []
+    vi: []
+  home: G26/12-valuations/02-vltn-valuations
+  prerequisites: [valuation-on-convex-bodies]
+  mathlib: none
+- id: dehn-invariant
+  term:
+    en: Dehn invariant
+    vi: bất biến Dehn
+  forms:
+    en: [Dehn invariants]
+    vi: [các bất biến Dehn]
+  home: G26/12-valuations/03-vltn-dehn
+  prerequisites: [scissors-congruence]
+  mathlib: none
+- id: klain-volume-theorem
+  term:
+    en: "Klain's volume theorem"
+    vi: định lý thể tích Klain
+  forms:
+    en: [volume theorem]
+    vi: []
+  home: G26/12-valuations/05-vltn-volume
+  prerequisites: [simple-valuation]
+  mathlib: none
+- id: hadwiger-characterization-theorem
+  term:
+    en: "Hadwiger's characterization theorem"
+    vi: định lý đặc trưng Hadwiger
+  forms:
+    en: ["Hadwiger's theorem"]
+    vi: [định lý Hadwiger]
+  home: G26/12-valuations/06-vltn-hadwiger
+  prerequisites: [valuation-on-convex-bodies, intrinsic-volume]
+  mathlib: none
+- id: principal-kinematic-formula
+  term:
+    en: principal kinematic formula
+    vi: công thức động học chính
+  forms:
+    en: [kinematic formula]
+    vi: [công thức động học]
+  home: G26/12-valuations/07-vltn-kinematic
+  prerequisites: [hadwiger-characterization-theorem]
+  mathlib: none
+- id: crofton-formula
+  term:
+    en: "Crofton's formula"
+    vi: công thức Crofton
+  forms:
+    en: []
+    vi: []
+  home: G26/12-valuations/07-vltn-kinematic
+  prerequisites: [principal-kinematic-formula]
+  mathlib: none
+- id: buffon-needle
+  term:
+    en: "Buffon's needle"
+    vi: bài toán cái kim Buffon
+  forms:
+    en: []
+    vi: []
+  home: G26/12-valuations/07-vltn-kinematic
+  prerequisites: [crofton-formula]
+  mathlib: none
