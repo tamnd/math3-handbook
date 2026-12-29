@@ -15,7 +15,8 @@ chapters:
   - 07-polyhedra-complexity
   - 08-conic-programs
   - 09-conic-duality
+  - 10-hyperbolic-polynomials
 source: content/C17-convex-analysis/volume.yaml
-source_hash: "fa2b8d13"
+source_hash: "13dfdfbc"
 translator: agent
 reviewed_by: ""
