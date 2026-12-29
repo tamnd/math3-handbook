@@ -5629,6 +5629,37 @@
     vi: [các tích thớ đồng luân]
   home: F11/03-equivalences-and-contractible-types/08-eqvt-pullbacks
   prerequisites: [pullback-square, sigma-type, identity-type]
+# F11 Homotopy Type Theory, Chapter 4
+- id: equivalence-induction
+  term:
+    en: equivalence induction
+    vi: quy nạp tương đương
+  forms:
+    en: [induction on equivalences]
+    vi: [quy nạp theo tương đương]
+  home: F11/04-univalence-and-function-extensionality/03-uafe-induction
+  prerequisites: [univalence-axiom, bi-invertible-map, path-induction, contractible-type]
+- id: weak-function-extensionality
+  term:
+    en: weak function extensionality
+    vi: tính ngoại diên yếu của hàm
+  home: F11/04-univalence-and-function-extensionality/04-uafe-funext
+  prerequisites: [contractible-type, dependent-function-type, univalence-axiom]
+- id: type-family-classifier
+  term:
+    en: classifying map of a type family
+    vi: ánh xạ phân loại của một họ kiểu
+  forms:
+    en: [classifying maps of type families]
+    vi: [các ánh xạ phân loại của họ kiểu]
+  home: F11/04-univalence-and-function-extensionality/07-uafe-families
+  prerequisites: [universe-of-types, sigma-type, univalence-axiom, subobject-classifier]
+- id: transport-of-structure
+  term:
+    en: transport of structure
+    vi: vận chuyển cấu trúc
+  home: F11/04-univalence-and-function-extensionality/08-uafe-structure
+  prerequisites: [univalence-axiom, transport-along-path, monoid]
 - id: kernel-expression
   term:
     en: kernel expression
@@ -9817,7 +9848,97 @@
     vi: [các cấu xạ hình học étale]
   home: F10/07-geometric-morphisms/09-gmor-torsors
   prerequisites: [geometric-morphism, slice-category]
-# F11 Homotopy Type Theory, Chapter 1
+# F10 Topos Theory, Chapter 8
+- id: lawvere-tierney-topology
+  term:
+    en: Lawvere-Tierney topology
+    vi: tôpô Lawvere-Tierney
+  forms:
+    en: [Lawvere-Tierney topologies, operator, operators, local operator]
+    vi: [các tôpô Lawvere-Tierney, toán tử, các toán tử, toán tử địa phương]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [elementary-topos, subobject-classifier, heyting-algebra]
+- id: universal-closure-operator
+  term:
+    en: universal closure operator
+    vi: toán tử bao đóng phổ dụng
+  forms:
+    en: [universal closure operators]
+    vi: [các toán tử bao đóng phổ dụng]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [elementary-topos, subobject]
+- id: dense-subobject
+  term:
+    en: dense subobject
+    vi: vật con trù mật
+  forms:
+    en: [dense subobjects, dense mono, dense monos]
+    vi: [các vật con trù mật, đơn cấu trù mật, các đơn cấu trù mật]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [lawvere-tierney-topology, subobject]
+- id: closed-subobject
+  term:
+    en: closed subobject
+    vi: vật con đóng
+  forms:
+    en: [closed subobjects]
+    vi: [các vật con đóng]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [lawvere-tierney-topology, subobject]
+- id: geometric-embedding
+  term:
+    en: geometric embedding
+    vi: phép nhúng hình học
+  forms:
+    en: [geometric embeddings, embedding of toposes]
+    vi: [các phép nhúng hình học]
+  home: F10/08-lawvere-tierney/06-lawt-sheaf-topos
+  prerequisites: [geometric-morphism, fully-faithful-functor]
+- id: subtopos
+  term:
+    en: subtopos
+    vi: topos con
+  forms:
+    en: [subtoposes]
+    vi: [các topos con]
+  home: F10/08-lawvere-tierney/06-lawt-sheaf-topos
+  prerequisites: [geometric-embedding, lawvere-tierney-topology]
+- id: geometric-surjection
+  term:
+    en: geometric surjection
+    vi: phép toàn ánh hình học
+  forms:
+    en: [geometric surjections, surjection of toposes]
+    vi: [các phép toàn ánh hình học]
+  home: F10/08-lawvere-tierney/07-lawt-factorization
+  prerequisites: [geometric-morphism, faithful-functor]
+- id: double-negation-topology
+  term:
+    en: double negation topology
+    vi: tôpô phủ định kép
+  forms:
+    en: [double negation topologies]
+    vi: [các tôpô phủ định kép]
+  home: F10/08-lawvere-tierney/08-lawt-double-negation
+  prerequisites: [lawvere-tierney-topology, boolean-topos, regular-open-set]
+- id: open-subtopos
+  term:
+    en: open subtopos
+    vi: topos con mở
+  forms:
+    en: [open subtoposes]
+    vi: [các topos con mở]
+  home: F10/08-lawvere-tierney/09-lawt-subtoposes
+  prerequisites: [subtopos, slice-category]
+- id: closed-subtopos
+  term:
+    en: closed subtopos
+    vi: topos con đóng
+  forms:
+    en: [closed subtoposes]
+    vi: [các topos con đóng]
+  home: F10/08-lawvere-tierney/09-lawt-subtoposes
+  prerequisites: [subtopos, open-subtopos]
 # F11 Homotopy Type Theory, Chapter 1
 - id: judgmental-computation-rule
   term:

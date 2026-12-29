@@ -1,0 +1,8 @@
+# The labels of figs/F11/f11-uafe-and-or.py in Vietnamese.
+'$\mathrm{and}$': '$\mathrm{and}$'
+'$\mathrm{or}$': '$\mathrm{or}$'
+'$(\mathbf{2}, \mathrm{and}, 1_{\mathbf{2}})$': '$(\mathbf{2}, \mathrm{and}, 1_{\mathbf{2}})$'
+'$(\mathbf{2}, \mathrm{or}, 0_{\mathbf{2}})$': '$(\mathbf{2}, \mathrm{or}, 0_{\mathbf{2}})$'
+'$\mathrm{exch}$': '$\mathrm{exch}$'
+alt:
+  f11-uafe-and-or: "Hai cột, mỗi cột bốn dòng. Cột bên trái, có tên and, ghi (0, 0) tới 0, (0, 1) tới 0, (1, 0) tới 0 và (1, 1) tới 1. Cột bên phải, có tên or, ghi (0, 0) tới 0, (0, 1) tới 1, (1, 0) tới 1 và (1, 1) tới 1. Bốn mũi tên bốn màu đi từ trái sang phải: dòng thứ nhất tới dòng cuối, dòng thứ hai tới dòng thứ ba, dòng thứ ba tới dòng thứ hai và dòng cuối tới dòng thứ nhất. Dưới các cột là các vị nhóm (2, and, 1) và (2, or, 0), nối với nhau bằng một mũi tên có nhãn exch."
