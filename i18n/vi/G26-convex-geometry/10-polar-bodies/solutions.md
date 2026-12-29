@@ -144,7 +144,7 @@ Ngược lại, cho tích bằng $8$, khi đó $V \operatorname{vol}(K^\circ_+) 
 $$ \operatorname{vol}(K^\circ_+) \ge \operatorname{vol}(C'_1) + \operatorname{vol}(C'_2) = \frac{1}{4V} (a_1 b_1 + a_2 b_2) = \frac{1}{2V} , $$
 trong đó $C'_1 = \operatorname{conv}\{ 0, y, (0, 1/\beta) \}$ và $C'_2 = \operatorname{conv}\{ 0, y, (1/\alpha, 0) \}$ là các nón từ $y$. Vậy bất đẳng thức đầu tiên là một đẳng thức.
 
-Ta dùng hai lần một nhận xét: nếu $S$ là một tập con đóng của một vật thể lồi $N$ có điểm trong trong mặt phẳng và $\operatorname{vol}(S) = \operatorname{vol}(N)$, thì $S = N$. Thật vậy, quanh một điểm $p$ của $N \setminus S$ có một hình tròn mở $U$ không gặp $S$. Vì $p$ nằm trong bao đóng của $\operatorname{int} N$ (phần 4 của @prop:cvxh-closure), $U \cap \operatorname{int} N$ là một tập con mở khác rỗng của $N \setminus S$, nên $\operatorname{vol}(N) > \operatorname{vol}(S)$.
+Ta dùng hai lần một nhận xét: nếu $S$ là một tập con đóng của một vật thể lồi $N$ trong mặt phẳng, $N$ có điểm trong, và $\operatorname{vol}(S) = \operatorname{vol}(N)$, thì $S = N$. Thật vậy, quanh một điểm $p$ của $N \setminus S$ có một hình tròn mở $U$ không gặp $S$. Vì $p$ nằm trong bao đóng của $\operatorname{int} N$ (phần 4 của @prop:cvxh-closure), $U \cap \operatorname{int} N$ là một tập con mở khác rỗng của $N \setminus S$, nên $\operatorname{vol}(N) > \operatorname{vol}(S)$.
 
 Vậy $K^\circ_+ = C'_1 \cup C'_2$. Hai tam giác có chung cạnh $[0, y]$, nên tập lồi này là $\operatorname{conv}\{ 0, (1/\alpha, 0), y, (0, 1/\beta) \}$. Bây giờ, áp dụng @eq:plbd-plus cho vật thể không điều kiện $K^\circ$, có vật thể cực là $K$ theo phần 3 của @thm:plbd-bipolar. Kết quả này cho thấy $K_+$ là tập các $x \ge 0$ có $\langle x, v \rangle \le 1$ tại bốn đỉnh $v$, tức là có $x_1 \le \alpha$, $x_2 \le \beta$ và $\langle x, y \rangle \le 1$.
 
@@ -191,7 +191,7 @@ Bây giờ, cho $x \in K \setminus C$ với $x_1 > 0$. Khi đó $\det(u_0, x) < 
 Các tam giác $\operatorname{conv}\{ 0, u_0, y_0 \}$ và $\operatorname{conv}\{ 0, y_0, u_1 \}$ nằm trong $K^\circ \cap C$, nên
 $$ \operatorname{vol}(K^\circ \cap C) \ge \frac12 \ell(y_0) = \frac{s^2}{A} , \qquad \operatorname{vol}(K \cap C) \operatorname{vol}(K^\circ \cap C) \ge \sin^2 \frac{\pi}{m} . $$
 
-Bước 3. Các nón $R^k C$, $k = 0, \dots, m - 1$, phủ mặt phẳng và chỉ gặp nhau theo các tia. Theo phần 4 của @prop:plbd-polar-rules, $R K^\circ = (RK)^\circ = K^\circ$. Vậy mỗi nón trong $m$ nón cắt $K$ theo một phần có diện tích $\operatorname{vol}(K)/m$ và cắt $K^\circ$ theo một phần có diện tích $\operatorname{vol}(K^\circ)/m$, và Bước 2 cho $\operatorname{vol}(K) \operatorname{vol}(K^\circ) \ge m^2 \sin^2(\pi/m)$. Đa giác đều $m$ cạnh $P_m$ thỏa mãn $R P_m = P_m$ và đạt giá trị này theo @eq:plbd-polygons.
+Bước 3. Các nón $R^k C$, $k = 0, \dots, m - 1$, phủ mặt phẳng và chỉ gặp nhau theo các tia. Theo phần 4 của @prop:plbd-polar-rules, $R K^\circ = (RK)^\circ = K^\circ$. Vậy mỗi nón trong $m$ nón cắt $K$ theo một phần có diện tích $\operatorname{vol}(K)/m$ và cắt $K^\circ$ theo một phần có diện tích $\operatorname{vol}(K^\circ)/m$, và bước 2 cho $\operatorname{vol}(K) \operatorname{vol}(K^\circ) \ge m^2 \sin^2(\pi/m)$. Đa giác đều $m$ cạnh $P_m$ thỏa mãn $R P_m = P_m$ và đạt giá trị này theo @eq:plbd-polygons.
 :::
 
 ::: answer chk:plbd-opening
@@ -219,7 +219,7 @@ Bước 3. Các nón $R^k C$, $k = 0, \dots, m - 1$, phủ mặt phẳng và ch�
 
 1. Ở đây $a = b = 1$ và $A = B = 1$. Điểm $\frac{2st}{s + t}$ nằm trong $(0, 1)$, tại đó $F = 1 = f(s)^{t/(s+t)} g(t)^{s/(s+t)}$. Vậy @eq:plbd-three đúng, và $\int F = 1 = \frac{2AB}{A + B}$. Đây là trường hợp dấu bằng của phần 2, với $f = g$.
 2. Dây cung phía trên $x_1 \in [0, 1]$ là $[0, 1 - x_1]$, nên $\operatorname{St}_u T$ là tập các $x$ có $0 \le x_1 \le 1$ và $|x_2| \le \frac12 (1 - x_1)$. Đó là tam giác có các đỉnh $(0, \pm\frac12)$, $(1, 0)$. Nó là một ảnh afin của $T$ và có cùng diện tích $\frac12$. Vậy $M(\operatorname{St}_u T) = \mathcal{P}(T)/\operatorname{vol}(T) = M(T)$, và bất đẳng thức của @prop:plbd-steiner-step ở đây là một đẳng thức.
-3. Điểm Santaló $y$ được dùng trong Bước 1, để được $y \in u^\perp$, và ở cuối, khi $\operatorname{vol}(L') = M(\operatorname{St}_u K)$. Điểm $z$ được dùng trong Bước 4: nó cho $A = B$, nên phần 1 của @lem:plbd-one-dimensional cho $2A = \operatorname{vol}(L)$ chứ không chỉ số nhỏ hơn $\frac{4AB}{A + B}$.
+3. Điểm Santaló $y$ được dùng trong bước 1, để được $y \in u^\perp$, và ở cuối, khi $\operatorname{vol}(L') = M(\operatorname{St}_u K)$. Điểm $z$ được dùng trong bước 4: nó cho $A = B$, nên phần 1 của @lem:plbd-one-dimensional cho $2A = \operatorname{vol}(L)$ chứ không chỉ số nhỏ hơn $\frac{4AB}{A + B}$.
 :::
 
 ::: answer chk:plbd-equality

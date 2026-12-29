@@ -45,7 +45,7 @@ $$ \operatorname{vol}(K_+) \ge \sum_{i \in I} \operatorname{vol}(C_i) = \frac1n 
 
 Gọi $b_i$ là thể tích $(n - 1)$ chiều của $K^\circ_+ \cap e_i^\perp$. Cùng lập luận đó cho vật thể không điều kiện $K^\circ$ tại điểm $y \in K^\circ_+$ cho
 $$ \operatorname{vol}(K^\circ_+) \ge \frac1n \sum_{i=1}^n y_i b_i = \frac{1}{n^2 \operatorname{vol}(K_+)} \sum_{i=1}^n a_i b_i . $$
-Bây giờ, $K \cap e_i^\perp$ là một vật thể không điều kiện có điểm trong trong $E = e_i^\perp$. Vì nó bằng $K | e_i^\perp$, phần 1 của @prop:plbd-sections cho $(K \cap E)^{\circ_E} = K^\circ \cap E$. Phần dương của hai vật thể này là $F_i$ và $K^\circ_+ \cap e_i^\perp$. Vậy giả thiết quy nạp cho $a_i b_i \ge 1/(n - 1)!$, và
+Bây giờ, $K \cap e_i^\perp$ là một vật thể không điều kiện trong $E = e_i^\perp$ và có điểm trong. Vì nó bằng $K | e_i^\perp$, phần 1 của @prop:plbd-sections cho $(K \cap E)^{\circ_E} = K^\circ \cap E$. Phần dương của hai vật thể này là $F_i$ và $K^\circ_+ \cap e_i^\perp$. Vậy giả thiết quy nạp cho $a_i b_i \ge 1/(n - 1)!$, và
 $$ \operatorname{vol}(K_+) \operatorname{vol}(K^\circ_+) \ge \frac{1}{n^2} \cdot \frac{n}{(n - 1)!} = \frac{1}{n!} . $$
 :::
 
