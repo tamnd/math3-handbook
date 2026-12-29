@@ -100,17 +100,17 @@ Do đó $D$ vừa là nghịch đảo trái vừa là nghịch đảo phải c�
 ::: solution exr:pths-transport-fixed-end
 Bằng quy nạp: ta chứng minh khẳng định cho mọi $y$ và $p : x = y$, và lấy $p \equiv \mathrm{refl}_x$. Vế trái là $u$. Vế phải là $\mathrm{refl}^{-1} \bullet u \equiv \mathrm{refl} \bullet u$. Vậy $\mathrm{lu}_u^{-1}$ chứng minh khẳng định.
 
-Từ phần 1: lấy $g := c_b$, ánh xạ hằng với giá trị $b$. Họ $z \mapsto f(z) = c_b(z)$ là $z \mapsto f(z) = b$, vì $c_b(z) \equiv b$ ở bên trong dấu $\lambda$. Phần 1 cho một đường từ kết quả vận chuyển tới $(\mathrm{ap}_f(p)^{-1} \bullet u) \bullet \mathrm{ap}_{c_b}(p)$. Cho $\kappa : \mathrm{ap}_{c_b}(p) = \mathrm{refl}_b$ là đường của @exr:pths-ap-const. Ánh xạ $t \mapsto (\mathrm{ap}_f(p)^{-1} \bullet u) \bullet t$ chuyển $\kappa$ thành một đường tới $(\mathrm{ap}_f(p)^{-1} \bullet u) \bullet \mathrm{refl} \equiv \mathrm{ap}_f(p)^{-1} \bullet u$. Hợp thành của hai đường này là đường cần tìm.
+Từ phần 1: lấy $g := c_b$, ánh xạ hằng với giá trị $b$. Họ $z \mapsto f(z) = c_b(z)$ là $z \mapsto f(z) = b$, vì $c_b(z) \equiv b$ ở bên trong dấu $\lambda$. Phần 1 cho một đường từ kết quả vận chuyển tới $(\mathrm{ap}_f(p)^{-1} \bullet u) \bullet \mathrm{ap}_{c_b}(p)$. Gọi $\kappa : \mathrm{ap}_{c_b}(p) = \mathrm{refl}_b$ là đường của @exr:pths-ap-const. Ánh xạ $t \mapsto (\mathrm{ap}_f(p)^{-1} \bullet u) \bullet t$ chuyển $\kappa$ thành một đường tới $(\mathrm{ap}_f(p)^{-1} \bullet u) \bullet \mathrm{refl} \equiv \mathrm{ap}_f(p)^{-1} \bullet u$. Hợp thành của hai đường này là đường cần tìm.
 :::
 
 ::: solution exr:pths-transport-function-value
 Bằng quy nạp: lấy $p \equiv \mathrm{refl}_x$. Khi đó $F \equiv f$ và $p_*(u) \equiv u$, nên cả hai vế đều là $f(u)$, và $\mathrm{refl}$ chứng minh khẳng định.
 
-Từ mệnh đề: cho $h$ là đường $F = \lambda v.\, p_*(f((p^{-1})_*(v)))$ của mệnh đề đó. Ánh xạ $k \mapsto k(p_*(u))$ chuyển $h$ thành một đường $F(p_*(u)) = p_*(f((p^{-1})_*(p_*(u))))$, theo quy tắc $\beta$. Phần 2 của @prop:pths-transport-laws cho $(p^{-1})_*(p_*(u)) = u$, và ánh xạ $t \mapsto p_*(f(t))$ chuyển đường này thành một đường tới $p_*(f(u))$. Hợp thành của hai đường này là đường cần tìm.
+Từ mệnh đề: gọi $h$ là đường $F = \lambda v.\, p_*(f((p^{-1})_*(v)))$ của mệnh đề đó. Ánh xạ $k \mapsto k(p_*(u))$ chuyển $h$ thành một đường $F(p_*(u)) = p_*(f((p^{-1})_*(p_*(u))))$, theo quy tắc $\beta$. Phần 2 của @prop:pths-transport-laws cho $(p^{-1})_*(p_*(u)) = u$, và ánh xạ $t \mapsto p_*(f(t))$ chuyển đường này thành một đường tới $p_*(f(u))$. Hợp thành của hai đường này là đường cần tìm.
 :::
 
 ::: solution exr:pths-over-concat
-Cho $\tau : (p \bullet q)_*(u) = q_*(p_*(u))$ là đường của phần 1 trong @prop:pths-transport-laws. Khi đó
+Gọi $\tau : (p \bullet q)_*(u) = q_*(p_*(u))$ là đường của phần 1 trong @prop:pths-transport-laws. Khi đó
 $$\bigl(\tau \bullet \mathrm{ap}_{q_*}(\alpha)\bigr) \bullet \beta : (p \bullet q)_*(u) = w,$$
 vì $\mathrm{ap}_{q_*}(\alpha) : q_*(p_*(u)) = q_*(v)$ và $\beta : q_*(v) = w$. Khi $p \equiv q \equiv \mathrm{refl}_x$, chứng minh của phần 1 cho $\tau \equiv \mathrm{refl}$, và $q_* \equiv \lambda t.\, t \equiv \mathrm{id}$. Vậy phần tử này là $(\mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(\alpha)) \bullet \beta$, một đường $u = w$. Nó bằng $\alpha \bullet \beta$ nhờ $\mathrm{lu}$ và @prop:pths-ap-laws phần 4.
 :::
@@ -196,7 +196,7 @@ Nó tìm thấy $1$, $4$ và $27$ cặp với $n = 1, 2, 3$, trong số $1$, $16
 :::
 
 ::: solution exr:pths-pentagon-one
-Cho $\iota : \mathrm{ap}_{\mathrm{id}}(e) = e$ là đường của @prop:pths-ap-laws phần 4, và cho $\mu := \mathrm{lu}_{\mathrm{ap}_{\mathrm{id}}(e)} : \mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(e) = \mathrm{ap}_{\mathrm{id}}(e)$. Khi đó $\iota^{-1} \bullet \mu^{-1} : e = \mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(e)$ chứng minh mục tiêu. Cùng với các phép tính trong chứng minh của @prop:pths-pentagon, điều này cho ngũ giác với $s \equiv \mathrm{refl}$, và do đó với mọi $s$ nhờ phép quy nạp theo $s$.
+Gọi $\iota : \mathrm{ap}_{\mathrm{id}}(e) = e$ là đường của @prop:pths-ap-laws phần 4, và đặt $\mu := \mathrm{lu}_{\mathrm{ap}_{\mathrm{id}}(e)} : \mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(e) = \mathrm{ap}_{\mathrm{id}}(e)$. Khi đó $\iota^{-1} \bullet \mu^{-1} : e = \mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(e)$ chứng minh mục tiêu. Cùng với các phép tính trong chứng minh của @prop:pths-pentagon, điều này cho ngũ giác với $s \equiv \mathrm{refl}$, và do đó với mọi $s$ nhờ phép quy nạp theo $s$.
 
 Quy nạp đường có gốc (@thm:mltt-based-induction) chứng minh các phát biểu có dạng $\prod_{z : A} \prod_{s : y = z} C(z, s)$. Ngũ giác cho một $s$ cố định không có dạng này, vì đầu cuối $z$ của $s$ đã cố định. Vì vậy ta phát biểu ngũ giác cho mọi $z$ và $s$, với $p$, $q$ và $r$ cố định. Động cơ này đúng kiểu, vì các kiểu của $p$, $q$ và $r$ không nhắc tới $z$.
 :::

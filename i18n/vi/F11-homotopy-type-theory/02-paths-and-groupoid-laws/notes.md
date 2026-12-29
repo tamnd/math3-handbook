@@ -12,7 +12,7 @@ Hurewicz định nghĩa các nhóm đồng luân bậc cao của một không gi
 
 ## Đi tiếp từ đây
 
-Chương 3 dựa trên các đồng luân của @sec:pths-action và nghiên cứu các tương đương. Chương 4 thêm tính ngoại diên của hàm và tính đơn trị, hai điều biến các đồng luân thành các đường và biến các tương đương giữa các kiểu thành các đường của vũ trụ. Chương 5 chứng minh rằng $\mathbb{N}$ là một tập hợp, một lần bằng các mã của @sec:pths-codes và một lần bằng định lý Hedberg. Các Chương 7, 8 và 10 dùng phương pháp mã hóa và giải mã cho các phép chặt cụt, đường tròn và các mặt cầu, và Chương 8 tìm ra một vòng $\ell$ với $\ell \bullet \ell \ne \mathrm{refl}$. Phép đổi điểm gốc trong nhóm cơ bản của G5 (@thm:fgrp-basepoint) chính là phép vận chuyển của @thm:pths-transport-paths phần 4. Các quỹ đạo và nhóm con ổn định của A3 trở lại trong @sec:pths-groupoid-models.
+Chương 3 dựa trên các đồng luân của @sec:pths-action và nghiên cứu các tương đương. Chương 4 thêm tính ngoại diên của hàm và tính đơn trị. Tính chất thứ nhất biến các đồng luân thành các đường, còn tính chất thứ hai biến các tương đương giữa các kiểu thành các đường của vũ trụ. Chương 5 chứng minh rằng $\mathbb{N}$ là một tập hợp, một lần bằng các mã của @sec:pths-codes và một lần bằng định lý Hedberg. Các Chương 7, 8 và 10 dùng phương pháp mã hóa và giải mã cho các phép chặt cụt, đường tròn và các mặt cầu, và Chương 8 tìm ra một vòng $\ell$ với $\ell \bullet \ell \ne \mathrm{refl}$. Phép đổi điểm gốc trong nhóm cơ bản của G5 (@thm:fgrp-basepoint) chính là phép vận chuyển của @thm:pths-transport-paths phần 4. Các quỹ đạo và nhóm con ổn định của A3 trở lại trong @sec:pths-groupoid-models.
 
 ## Sách khác
 

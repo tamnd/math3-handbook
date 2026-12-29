@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các luật của @sec:pths-concatenation đúng sai khác các đường. Nếu ta quên đi các đường ở những tầng cao hơn và chỉ giữ lại các luật ở dạng đẳng thức, ta được một cấu trúc của đại số. Một phạm trù gồm các vật, một tập các mũi tên từ mỗi vật tới mỗi vật, và một phép hợp thành có tính kết hợp với một mũi tên đồng nhất tại mỗi vật. Một grupoit là một phạm trù trong đó mỗi mũi tên có một nghịch đảo. Mục này dựng các grupoit hữu hạn trong các tập hợp và tính toán với chúng, như những hình ảnh của các kiểu. Một mô hình hữu hạn không chứng minh được định lý nào của lý thuyết kiểu.
+Các luật của @sec:pths-concatenation đúng nhờ các đường. Nếu ta quên đi các đường ở những tầng cao hơn và chỉ giữ lại các luật ở dạng đẳng thức, ta được một cấu trúc của đại số. Một phạm trù gồm các vật, một tập các mũi tên từ mỗi vật tới mỗi vật, và một phép hợp thành có tính kết hợp với một mũi tên đồng nhất tại mỗi vật. Một grupoit là một phạm trù trong đó mỗi mũi tên có một nghịch đảo. Mục này dựng các grupoit hữu hạn trong các tập hợp và tính toán với chúng, như những hình ảnh của các kiểu. Một mô hình hữu hạn không chứng minh được định lý nào của lý thuyết kiểu.
 
 ## Grupoit tác động
 
@@ -76,7 +76,7 @@ Các phép kiểm thử của nó tính các thành phần và các nhóm vòng 
 
 ## Grupoit làm mô hình của các kiểu
 
-Hofmann và Streicher đọc mỗi kiểu như một grupoit và mỗi kiểu đồng nhất như một tập các mũi tên [@hofmann1998]. Đó là [[groupoid-model]] của F7 (@thm:idty-hofmann-streicher). Trong mô hình này, kiểu $x = y$ là một tập, nên hai đường $p, q : x = y$ hoặc bằng nhau hoặc không, và không có gì ở phía trên chúng. Mỗi luật của chương này trở thành một đẳng thức giữa các mũi tên, và mỗi luật giữa các luật đều đúng vì không có gì ở phía trên các mũi tên. Một grupoit có một nhóm vòng nhiều hơn một phần tử cho một vòng $\ell \ne \mathrm{refl}$, nên tính duy nhất của chứng minh đồng nhất không chứng minh được.
+Hofmann và Streicher đọc mỗi kiểu như một grupoit và mỗi kiểu đồng nhất như một tập các mũi tên [@hofmann1998]. Đó là [[groupoid-model]] của F7 (@thm:idty-hofmann-streicher). Trong mô hình này, kiểu $x = y$ là một tập, nên hai đường $p, q : x = y$ hoặc bằng nhau hoặc không, và không có gì ở phía trên chúng. Mỗi luật của chương này trở thành một đẳng thức giữa các mũi tên, và mỗi luật giữa các luật đều đúng, vì không có gì ở phía trên các mũi tên. Một grupoit có một nhóm vòng với nhiều hơn một phần tử cho ta một vòng $\ell \ne \mathrm{refl}$, nên tính duy nhất của chứng minh đồng nhất không chứng minh được.
 
 Mô hình này đánh mất các đường ở những tầng cao hơn, còn lý thuyết kiểu thì có chúng. Lumsdaine [@lumsdaine2010], cùng van den Berg và Garner [@vandenberg2011], đã chứng minh rằng mỗi kiểu mang cấu trúc của một $\omega$-grupoit yếu. Cấu trúc này dùng các kiểu đồng nhất ở mọi tầng. Không chứng minh nào trong cuốn này dùng định lý của họ. Với các mô hình có cấu trúc ở những tầng cao hơn, Awodey và Warren đọc các kiểu đồng nhất như các vật đường trong lý thuyết đồng luân [@awodey2009]. Chương 12 trở lại với các mô hình.
 

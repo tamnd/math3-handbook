@@ -32,7 +32,7 @@ Cố định một kiểu $B$. Định nghĩa $\mathrm{Vec} : \mathbb{N} \to \ma
 
 Quy nạp theo $n$ cho các đường $z(n) : \mathrm{add}(0, n) = n$, với $z(0) := \mathrm{refl}_0$ và $z(\mathrm{succ}(n)) := \mathrm{ap}_{\mathrm{succ}}(z(n))$. Vậy một vectơ $v : \mathrm{Vec}(\mathrm{add}(0, n))$ cho $z(n)_*(v) : \mathrm{Vec}(n)$. Khi $n$ là một biến, hai kiểu này không bằng nhau theo phán đoán. Vì vậy bản thân $v$ không phải là một phần tử của $\mathrm{Vec}(n)$, và ta phải vận chuyển nó.
 
-Với một số hạng số, phép vận chuyển tính được. Khi $n \equiv 2$, ta có $\mathrm{add}(0, 2) \equiv 2$ và $z(2) \equiv \mathrm{ap}_{\mathrm{succ}}(\mathrm{ap}_{\mathrm{succ}}(\mathrm{refl}_0)) \equiv \mathrm{refl}_2$. Vậy $z(2)_*(v) \equiv v$. Với $\mathrm{succ}(n)$, phần 3 cho $z(\mathrm{succ}(n))_*(v) = \mathrm{transport}^{\mathrm{Vec} \circ \mathrm{succ}}(z(n), v)$, một phép vận chuyển dọc theo đường ngắn hơn $z(n)$.
+Với mỗi số hạng số, phép vận chuyển tính được. Khi $n \equiv 2$, ta có $\mathrm{add}(0, 2) \equiv 2$ và $z(2) \equiv \mathrm{ap}_{\mathrm{succ}}(\mathrm{ap}_{\mathrm{succ}}(\mathrm{refl}_0)) \equiv \mathrm{refl}_2$. Vậy $z(2)_*(v) \equiv v$. Với $\mathrm{succ}(n)$, phần 3 cho $z(\mathrm{succ}(n))_*(v) = \mathrm{transport}^{\mathrm{Vec} \circ \mathrm{succ}}(z(n), v)$, một phép vận chuyển dọc theo đường ngắn hơn $z(n)$.
 :::
 
 ## Các đường nằm trên một đường
