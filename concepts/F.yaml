@@ -9407,8 +9407,8 @@
   prerequisites: [archimedes-axiom]
 - id: mechanical-method
   term:
-    en: mechanical method (Archimedes)
-    vi: phương pháp cơ học (Archimedes)
+    en: mechanical method
+    vi: phương pháp cơ học
   home: F12/04-archimedes-and-apollonius/05-arch-method
   prerequisites: [method-of-exhaustion, centre-of-mass]
 - id: neusis-construction

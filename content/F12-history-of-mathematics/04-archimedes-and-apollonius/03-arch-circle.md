@@ -2,7 +2,7 @@
 title: The measurement of the circle
 ---
 
-Measurement of a Circle is a short work with three propositions. The first gives the area, and the third bounds the ratio of the circumference to the diameter.
+Measurement of a Circle has three propositions. The first gives the area, and the third bounds the ratio of the circumference to the diameter.
 
 ## The area
 
@@ -28,7 +28,7 @@ Put $K = rL/2$. Cut an inscribed regular polygon from the center into triangles.
 Suppose $C > K$. By fact 3 there is an inscribed polygon with area greater than $C - (C - K) = K$. This is impossible. Suppose $C < K$. By fact 3 there is a circumscribed polygon with area less than $C + (K - C) = K$. This is also impossible. So $C = K$.
 :::
 
-Fact 3 is the method of exhaustion of @sec:eucl-exhaustion. Doubling the sides of an inscribed polygon removes more than half of what is left of the circle, and @lem:eucl-x1 makes the rest small. Archimedes argues in the same way for the circumscribed polygons. Unlike Euclid in XII.2, he uses both kinds of polygon, one for each of the two cases. With the modern $L = 2\pi r$ the theorem says $C = \pi r^2$, but Archimedes writes no such formula.
+Fact 3 is the method of exhaustion of @sec:eucl-exhaustion: doubling the sides removes more than half of what is left, and @lem:eucl-x1 makes the rest small. Unlike Euclid in XII.2, Archimedes uses both kinds of polygon, one for each case. With the modern $L = 2\pi r$ the theorem says $C = \pi r^2$, but Archimedes writes no such formula.
 
 ## Doubling the polygons
 
@@ -40,7 +40,7 @@ A circle with the circumscribed hexagon and 12-gon and the inscribed hexagon. $C
 
 By Elements VI.3 the bisector cuts $AC$ in the ratio of the sides, $CD : DA = OC : OA$. Hence $OA : AD = (OC + OA) : CA$. With $OA = 1$ and the angle $AOC = \theta$, this is the rule
 $$ \cot\tfrac{\theta}{2} = \cot\theta + \csc\theta, \qquad \csc^2\tfrac{\theta}{2} = \cot^2\tfrac{\theta}{2} + 1. $$ {#eq:arch-bisector}
-Archimedes uses the rule in this form, with lengths in place of cotangents. For a modern reader it gives two recurrences for the perimeters. Take a circle of diameter 1, and let $P_n$ and $p_n$ be the perimeters of the circumscribed and the inscribed regular $n$-gon. A side of the outer $n$-gon is $\tan(\pi/n)$ and a side of the inner one is $\sin(\pi/n)$, so $P_n = n\tan(\pi/n)$ and $p_n = n\sin(\pi/n)$.
+Archimedes uses it with lengths in place of cotangents. For a modern reader it gives two recurrences. Take a circle of diameter 1, and let $P_n$ and $p_n$ be the perimeters of the circumscribed and the inscribed regular $n$-gon. A side of the outer $n$-gon is $\tan(\pi/n)$ and a side of the inner one is $\sin(\pi/n)$, so $P_n = n\tan(\pi/n)$ and $p_n = n\sin(\pi/n)$.
 
 ::: proposition prop:arch-doubling (The doubling of the polygons) {lean="none: two identities of trigonometry, and the text proves them in three lines from the half-angle formulas"}
 For every $n \ge 3$,
@@ -104,11 +104,11 @@ $$ p_{96} = \frac{96}{\csc(\pi/96)} \ge \frac{96 \cdot 66}{2017\tfrac14} = \frac
 because $71 \cdot 6336 = 449856 > 449846\tfrac34 = 223 \cdot 2017\tfrac14$. With $p_{96} < \pi < P_{96}$ this proves the theorem.
 :::
 
-The program in examples/F12/archimedes checks every square of the table with exact fractions. It also checks that a chain with one wrong rounding fails.
+The program in examples/F12/archimedes checks every square of the table with exact fractions.
 
 ## What the restatement loses
 
-Archimedes bounds a ratio of two lengths, the circumference to the diameter. He has no number $\pi$ and no function $\sin$. Each bound is a ratio of two lines in one figure, and the margin of the last step, 1 in 102817, shows how closely he worked. The modern proof hides this work in the inequality $\sin x < x < \tan x$. Archimedes takes the comparison of each perimeter with the circumference as known, and he proves nothing about the length of a curve. The recurrences of @prop:arch-doubling are a modern summary. Archimedes does four steps with numbers and states no rule for $n$ sides.
+Archimedes bounds a ratio of two lengths, the circumference to the diameter. He has no number $\pi$ and no function $\sin$. Each bound is a ratio of two lines in one figure, and the last margin is 1 in 102817. Archimedes takes the comparison of each perimeter with the circumference as known, and he proves nothing about the length of a curve. The recurrences of @prop:arch-doubling are a modern summary: Archimedes does four steps with numbers and states no rule for $n$ sides.
 
 ::: check chk:arch-circle
 

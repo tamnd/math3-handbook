@@ -44,7 +44,11 @@ The moment $cb^4/6$ is the area $cb^3/2$ times $b/3$, and $b/3$ is the horizonta
 
 ## The sphere
 
-The preface to Sphere and Cylinder I states a result about the sphere. It says that the cylinder with a great circle of the sphere as base and the diameter as height "is itself [*i.e.* in content] half as large again as the sphere, and its surface also [including its bases] is half as large again as the surface of the sphere" [@heath1897, p. 1]. Proposition 34 proves that a sphere is four times the cone with a great circle as base and the radius as height (p. 41). In modern terms these are the formulas of @thm:cone-sphere-volume.
+The preface to Sphere and Cylinder I takes the cylinder with a great circle of the sphere as base and the diameter as height. This cylinder [@heath1897, p. 1]
+
+> is itself [*i.e.* in content] half as large again as the sphere, and its surface also [including its bases] is half as large again as the surface of the sphere.
+
+Proposition 34 proves that a sphere is four times the cone with a great circle as base and the radius as height (p. 41). In modern terms these are the formulas of @thm:cone-sphere-volume.
 
 @fig:arch-sphere-cylinder shows the three solids of radius $r$. The cylinder has the volume $2\pi r^3$ and the sphere $\frac43\pi r^3$. The cone with the same base and height has $\frac23\pi r^3$. So sphere, cylinder and cone are as $2 : 3 : 1$. The surfaces are $4\pi r^2$ and $2\pi r \cdot 2r + 2\pi r^2 = 6\pi r^2$.
 
