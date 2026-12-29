@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.57pt" height="155.15pt" viewBox="0 0 329.57 155.15">
 <!-- figure g26-vltn-segment from figs/G26/g26-vltn-segment.py, function segfig; fig:vltn-segment -->
-<metadata id="m3-figure">{"name": "g26-vltn-segment", "source": "figs/G26/g26-vltn-segment.py", "function": "segfig", "labels": ["fig:vltn-segment"], "sha256": "0c835a6458373f5a3346a4e1748dd5295e6c894b7406ee603c4783b8c94b47db", "alt": "Two panels. Left: a pentagon P and, above its three upper edges, three parallelograms of height one that together with P form P plus a vertical segment. Right: one of these parallelograms, cut by a horizontal line; the triangle above the line, drawn dashed, moves down by v into the gap under the edge F, and the two parts form a rectangle over the shadow of F."}</metadata>
+<metadata id="m3-figure">{"name": "g26-vltn-segment", "source": "figs/G26/g26-vltn-segment.py", "function": "segfig", "labels": ["fig:vltn-segment"], "sha256": "4968ed84b506e88a15f69453a580e8a617e7370ff431f27ae9b71cc239dceed8", "alt": "Two panels. Left: a pentagon P and, above its three upper edges, three parallelograms of height one that together with P form P plus a vertical segment. Right: one of these parallelograms, cut by a horizontal line; the triangle above the line, drawn dashed, moves down by v into the gap under the edge F, and the two parts form a rectangle over the shadow of F."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -77,7 +77,7 @@
 <path fill="none" stroke-width="0.598" stroke="#6e962c" stroke-miterlimit="10" d="M 266.09 -38.16 L 266.09 -75.63 " transform="matrix(0.995, 0, 0, -0.995, -28.571, 2.548)"/>
 <path fill="#6e962c" stroke-width="0.598" stroke="#6e962c" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0, 0.995, 0.995, 0, 236.07, 76.115)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="244.243" y="94.744"/>
+<use xlink:href="#glyph-2-0" x="257.264" y="81.168"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="295.831" y="62.616"/>

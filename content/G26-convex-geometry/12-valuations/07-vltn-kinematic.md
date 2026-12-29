@@ -46,7 +46,7 @@ $$ \int_{G_n} V_j(K \cap gL) \, dg = \sum_{k=j}^{n} c_{njk} V_k(K) V_{n+j-k}(L),
 ::: proof
 Let $\Phi(K, L)$ be the left side, which is finite by @lem:vltn-sections.
 
-Step 1: two uses of Hadwiger's theorem. If $K \cup K'$ is convex, then so is $(K \cup K') \cap gL = (K \cap gL) \cup (K' \cap gL)$, and $(K \cap K') \cap gL = (K \cap gL) \cap (K' \cap gL)$. So $\Phi$ is a valuation in $K$ and, in the same way, in $L$. Since $V_j(hK \cap gL) = V_j(K \cap h^{-1}gL)$, @lem:vltn-motion-measure gives $\Phi(hK, L) = \Phi(K, L) = \Phi(K, hL)$. Let $\operatorname{int} L \ne \varnothing$ and $K_i \to K$. If $K \cap gL = \varnothing$, then $K_i \cap gL = \varnothing$ for large $i$, since disjoint compact sets have a positive distance. If $K \cap \operatorname{int}(gL) \ne \varnothing$, then $V_j(K_i \cap gL) \to V_j(K \cap gL)$ by part 2 of @lem:vltn-sections. The other $g$ form a null set by part 3 and @thm:fub-tonelli. For large $i$ we have $K_i \subseteq K + B$, so $V_j(K_i \cap gL)$ is at most $V_j(K + B)$ times the indicator of $\{g : (K + B) \cap gL \ne \varnothing\}$. By @thm:mct-dominated, $\Phi(K_i, L) \to \Phi(K, L)$. So @thm:vltn-hadwiger gives numbers $a_k(L)$ with $\Phi(K, L) = \sum_k a_k(L) V_k(K)$ for all $K$. In the same way, with $M = K$ in part 2, for each $K$ with interior points there are numbers $b_m(K)$ with $\Phi(K, L) = \sum_m b_m(K) V_m(L)$ for all $L$.
+Step 1: two uses of Hadwiger's theorem. If $K \cup K'$ is convex, then so is $(K \cup K') \cap gL = (K \cap gL) \cup (K' \cap gL)$, and $(K \cap K') \cap gL = (K \cap gL) \cap (K' \cap gL)$. So $\Phi$ is a valuation in $K$ and, in the same way, in $L$. Since $V_j(hK \cap gL) = V_j(K \cap h^{-1}gL)$, @lem:vltn-motion-measure gives $\Phi(hK, L) = \Phi(K, L) = \Phi(K, hL)$. Let $\operatorname{int} L \ne \varnothing$ and $K_i \to K$. If $K \cap gL = \varnothing$, then $K_i \cap gL = \varnothing$ for large $i$, since disjoint compact sets have a positive distance. If $K \cap \operatorname{int}(gL) \ne \varnothing$, then $V_j(K_i \cap gL) \to V_j(K \cap gL)$ by part 2 of @lem:vltn-sections. The other $g$ with $K \cap gL \ne \varnothing$ form a Borel set, a closed set minus an open set, and it is a null set by part 3 and @thm:fub-tonelli. For large $i$ we have $K_i \subseteq K + B$, so $V_j(K_i \cap gL)$ is at most $V_j(K + B)$ times the indicator of $\{g : (K + B) \cap gL \ne \varnothing\}$. By @thm:mct-dominated, $\Phi(K_i, L) \to \Phi(K, L)$. So @thm:vltn-hadwiger gives numbers $a_k(L)$ with $\Phi(K, L) = \sum_k a_k(L) V_k(K)$ for all $K$. In the same way, with $M = K$ in part 2, for each $K$ with interior points there are numbers $b_m(K)$ with $\Phi(K, L) = \sum_m b_m(K) V_m(L)$ for all $L$.
 
 Step 2: a polynomial in both bodies. Fix radii $0 < r_0 < \dots < r_n$. The matrix $(r_i^k V_k(B))_{i,k}$ is invertible, because it is a Vandermonde matrix times a diagonal matrix with positive entries. Let $(w_{ki})$ be its inverse. For $\operatorname{int} L \ne \varnothing$, Step 1 gives $a_k(L) = \sum_i w_{ki} \Phi(r_iB, L) = \sum_m c_{km} V_m(L)$ with $c_{km} = \sum_i w_{ki} b_m(r_iB)$. So $\Phi(K, L) = \sum_{k,m} c_{km} V_k(K) V_m(L)$. For a general $L$, the bodies $K \cap g(L + \varepsilon B)$ decrease to $K \cap gL$ as $\varepsilon \downarrow 0$. If $K \cap gL = \varnothing$, they are empty for small $\varepsilon$, by compactness. Otherwise they tend to $K \cap gL$, since points of them at distance at least $\delta$ from $K \cap gL$ would have a limit point in every one of them, and so in $K \cap gL$. With the bound $V_j(K)$ on the set $\{g : K \cap g(L + B) \ne \varnothing\}$, @thm:mct-dominated gives $\Phi(K, L + \varepsilon B) \to \Phi(K, L)$, and $V_m(L + \varepsilon B) \to V_m(L)$. So the formula holds for all $K$ and $L$.
 
@@ -81,7 +81,7 @@ Put $j = 0$ in @eq:vltn-kinematic. In the plane, @eq:mixv-first-intrinsic and @e
 
 Let $0 \le q \le n - 1$, let $E_0 = \mathbb{R}^q \times \{0\}$, and let $E_0^\perp = \{0\} \times \mathbb{R}^{n-q}$. Each affine subspace $E$ of dimension $q$ has the form $\rho(E_0 + b)$ with $\rho \in SO(n)$ and $b \in E_0^\perp$. For a function $F \ge 0$ of $E$, put
 $$ \int F(E) \, d\mu_q(E) = \int_{SO(n)} \int_{E_0^\perp} F(\rho(E_0 + b)) \, db \, d\nu_+(\rho) . $$
-So $\mu_q$ is the image of $\nu_+$ times Lebesgue measure under $(\rho, b) \mapsto \rho(E_0 + b)$.
+So $\mu_q$ is the image of $\nu_+$ times Lebesgue measure under $(\rho, b) \mapsto \rho(E_0 + b)$. The measure $\mu_q$ is motion invariant. For $g(x) = \sigma x + t$ we have $g(\rho(E_0 + b)) = \sigma\rho(E_0 + b + b')$, where $b'$ is the projection of $(\sigma\rho)^{-1} t$ to $E_0^\perp$. For fixed $\rho$, the shift by $b'$ keeps Lebesgue measure on $E_0^\perp$, and $\nu_+$ is invariant under $\rho \mapsto \sigma\rho$.
 
 ::: theorem thm:vltn-crofton (Crofton's formula) {lean="none: Mathlib has no intrinsic volumes"}
 Let $K \in \mathcal{K}^n$ and $0 \le j \le q \le n - 1$. Then
@@ -97,7 +97,7 @@ Put $D = K \cap \rho(E_0 + b)$. A point $\rho(x + b)$ with $x \in E_0$ lies in $
 For $j = 0$ and $q = n - 1$, the constant times $V_1$ is the mean width, by @eq:mixv-first-intrinsic: the measure of the hyperplanes that meet $K$ is $w(K)$. For $n = 2$ and $q = 1$, the measure of the lines that meet $K$ is $(2/\pi) V_1(K) = \operatorname{per}(K)/\pi$. @fig:vltn-lines shows such lines.
 
 ::: figure fig:vltn-lines {fig=g26-vltn-lines width=0.6}
-Random lines and a convex body. The measure of the lines that meet the body is its perimeter divided by $\pi$.
+Random lines and a convex body. Sixteen lines that meet a disc (dashed); those that meet the body are in colour. The measure of the lines that meet the body is its perimeter divided by $\pi$.
 :::
 
 ## Buffon's needle
@@ -136,7 +136,7 @@ func Needle(n int, l, d float64, seed int64) (hit, mean float64) {
 ```
 
 ::: figure fig:vltn-buffon {fig=g26-vltn-buffon width=0.75}
-Needles of length $\ell = d$ on lines with distance $d$. The fraction of needles that meet a line tends to $2/\pi$.
+Forty needles of length $\ell = d$, thrown at random on lines with distance $d$. The needles that meet a line are green, and the others are grey. We chose the seed of the random numbers for legibility, so that no needle ends close to a line. Here $26$ of $40$ needles meet a line; in the long run the fraction tends to $2/\pi$.
 :::
 
 ::: check chk:vltn-kinematic

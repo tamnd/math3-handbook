@@ -35,7 +35,7 @@ Two polygonal sets in the plane are scissors congruent if and only if they have 
 ::: proof
 Equal area is necessary, as noted after @def:vltn-scissors. For the converse, we show that each polygonal set $A$ is scissors congruent to the rectangle $[0, 1] \times [0, \operatorname{area}(A)]$. Then @lem:vltn-transitive gives the claim. We use four steps, shown in @fig:vltn-cut.
 
-Step 1: $A$ is cut into triangles. Let $A = P_1 \cup \dots \cup P_k$ with polygons $P_i$. The lines through all edges of all $P_i$ cut the plane into finitely many convex cells, each an intersection of closed half-planes. By @thm:pltp-facets each $P_i$ is the intersection of the half-planes of its edges. A cell with an interior point in $P_i$ lies on the same side of each of these lines, so it lies in $P_i$. So the bounded cells in $A$ cut $A$. Cut each cell into triangles by the diagonals from one corner.
+Step 1: $A$ is cut into triangles. Let $A = P_1 \cup \dots \cup P_k$ with polygons $P_i$. The lines through all edges of all $P_i$ cut the plane into finitely many convex cells, each an intersection of closed half-planes. By @thm:pltp-facets each $P_i$ is the intersection of the half-planes of its edges. A cell with an interior point in $P_i$ lies on the same side of each of these lines, so it lies in $P_i$. Each other cell meets $P_i$ only in the lines. So the cells in $P_i$ cover the points of $P_i$ off the lines, which are dense in $P_i$, and their union is closed, so it is $P_i$. Thus the bounded cells in $A$ cut $A$. Cut each cell into triangles by the diagonals from one corner.
 
 Step 2: a triangle is scissors congruent to a parallelogram. Let the triangle have the corners $a$, $b$, $c$, and let $M$ and $N$ be the midpoints of $ac$ and $bc$. The rotation by $\pi$ about $N$ maps $c$ to $b$ and $M$ to $M' = 2N - M = b + (M - a)$. So the triangle $MNc$ goes to $M'Nb$, and the trapezoid $abNM$ together with $M'Nb$ is the parallelogram $abM'M$.
 
@@ -47,12 +47,12 @@ Now move the rectangles of all the triangles of $A$ on top of each other, as the
 :::
 
 ::: example ex:vltn-rectangle-square (A rectangle becomes a square)
-The rectangle $R = [0, 3] \times [0, 1]$ and the square of side $\sqrt{3}$ are scissors congruent. The program `cut` of `examples/G26/valuations` follows Steps 3 and 4 and forms the common refinement of @lem:vltn-transitive. It finds a common cut into $6$ pieces and checks that the areas add up to $3$.
+The rectangle $R = [0, 3] \times [0, 1]$ and the square of side $\sqrt{3}$ are scissors congruent. The part `cut` of the program in `examples/G26/valuations` follows Steps 3 and 4 and forms the common refinement of @lem:vltn-transitive. It finds a common cut into $6$ pieces and checks that the areas add up to $3$.
 :::
 
 ## The question in space
 
-For polyhedra the same theorem would make volume a matter of cutting and moving. Hilbert asked for a proof that this is impossible, in the third problem of his lecture of 1900 [@hilbert1902b]. In the English translation it asks for "two tetrahedra of equal bases and equal altitudes which can in no way be split up into congruent tetrahedra". It also asks that the two stay so after we add congruent tetrahedra to both. Such tetrahedra have the same volume. Dehn found them a year later [@dehn1901]. @sec:vltn-dehn gives his proof, and @ex:vltn-hilbert-pair gives two tetrahedra of the kind that Hilbert asked for.
+For polyhedra the same theorem would make volume a matter of cutting and moving. Hilbert asked for a proof that this is impossible, in the third problem of his lecture of 1900 [@hilbert1902b]. In the English translation it asks for "two tetrahedra of equal bases and equal altitudes which can in no way be split up into congruent tetrahedra". It also asks that the two stay so after we add congruent tetrahedra to both. Such tetrahedra have the same volume. Dehn found such tetrahedra and published his proof in 1901 [@dehn1901]. @sec:vltn-dehn gives a proof along Dehn's lines, and @ex:vltn-hilbert-pair gives two tetrahedra of the kind that Hilbert asked for.
 
 The tool of Dehn is a function on polyhedra that adds up over the pieces of a cut. Volume is one such function. @sec:vltn-valuations studies the functions with this property on convex bodies, the valuations.
 

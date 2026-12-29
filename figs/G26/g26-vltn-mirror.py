@@ -69,7 +69,8 @@ def mirrorfig(a):
         a.segment(Z, X[i], color="ink", width=0.6)
         a.segment(Z, PF[i], color="ink", width=0.6)
     a.segment(Z - 0.55 * (X[0] - Z), X[0] + 0.12 * (X[0] - Z), color="muted", width=0.5, dash="dashed")
-    a.point(Z, "z", pos="above")
+    a.point(Z)
+    a.label((1.02, 1.22), "z", pos="center")  # between the lines to (0, 3) and to p_2
     a.point(PF[0], "p_0", pos="left")
     a.point(PF[1], "p_1", pos="below")
     a.point(PF[2], "p_2", pos="above right")

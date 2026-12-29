@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.54pt" height="169.27pt" viewBox="0 0 229.54 169.27">
 <!-- figure g26-vltn-mirror from figs/G26/g26-vltn-mirror.py, function mirrorfig; fig:vltn-mirror -->
-<metadata id="m3-figure">{"name": "g26-vltn-mirror", "source": "figs/G26/g26-vltn-mirror.py", "function": "mirrorfig", "labels": ["fig:vltn-mirror"], "sha256": "0d01409946ee54e752864c5d0af594321530da72d823ea322a1a184f59620af3", "alt": "A right triangle with the centre z of its inscribed circle. Segments from z to the three corners and to the three feet p0, p1, p2 on the sides cut it into six small triangles. A dashed line through z and the corner at the right is the mirror line; the two pieces P12 and P21 on its two sides are tinted."}</metadata>
+<metadata id="m3-figure">{"name": "g26-vltn-mirror", "source": "figs/G26/g26-vltn-mirror.py", "function": "mirrorfig", "labels": ["fig:vltn-mirror"], "sha256": "ec857b66d54e433513fb73198294aa386b5a70c0644788151b8bab20b1285d1f", "alt": "A right triangle with the centre z of its inscribed circle. Segments from z to the three corners and to the three feet p0, p1, p2 on the sides cut it into six small triangles. A dashed line through z and the corner at the right is the mirror line; the two pieces P12 and P21 on its two sides are tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -48,7 +48,7 @@
 <path fill="#1f2328" d="M 95.53 68.76 C 95.53 67.83 94.77 67.07 93.84 67.07 C 92.91 67.07 92.15 67.83 92.15 68.76 C 92.15 69.69 92.91 70.45 93.84 70.45 C 94.77 70.45 95.53 69.69 95.53 68.76 Z M 95.53 68.76 "/>
 <path fill="#1f2328" d="M 194.85 143.25 C 194.85 142.32 194.09 141.56 193.16 141.56 C 192.23 141.56 191.48 142.32 191.48 143.25 C 191.48 144.18 192.23 144.93 193.16 144.93 C 194.09 144.93 194.85 144.18 194.85 143.25 Z M 194.85 143.25 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="67.007" y="96.802"/>
+<use xlink:href="#glyph-0-0" x="67.825" y="94.681"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="14.713" y="102.999"/>

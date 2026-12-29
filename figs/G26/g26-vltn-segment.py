@@ -86,7 +86,7 @@ def segfig(a, b):
     b.region(MOVED, color="accent", k=0.75, edge="accent")
     b.polygon(UPPER, color="accent", dash="dashed")
     b.segment(F0, F1, color="ink", width=1.2)
-    b.label((1.8, 1.4), "F", pos="below left", size="footnotesize", gap=5.0)
+    b.label((1.8, 1.4), "F", pos="above right", size="footnotesize")
     b.segment((2.5, TOP), (2.75, TOP), color="muted", width=0.4)
     b.label((2.75, TOP), "m + |v|", pos="right", size="footnotesize")
     b.segment((2.5, M), (2.75, M), color="muted", width=0.4)

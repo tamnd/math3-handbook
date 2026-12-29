@@ -23,7 +23,7 @@ Is the diameter a valuation on $\mathcal{K}^2$? Test @eq:vltn-valuation with two
 :::
 
 ::: exercise exr:vltn-buffon-test {level=2 compute=true}
-Change the program `needle` so that it throws $10^6$ needles of length $\ell = d/2$ with a fixed seed. Compare the share of hits with $1/\pi$ in units of the standard error $\sqrt{p(1 - p)/N}$, and find the estimate of $\pi$ that it gives. How many throws make three standard errors of this estimate smaller than $10^{-4}$?
+Use the function `Needle` of the program to throw $10^6$ needles of length $\ell = d/2$ with a fixed seed. Compare the share of hits with $1/\pi$ in units of the standard error $\sqrt{p(1 - p)/N}$, and find the estimate of $\pi$ that it gives. How many throws make three standard errors of this estimate smaller than $10^{-4}$?
 :::
 
 ::: exercise exr:vltn-inclusion-exclusion {level=2}
@@ -31,7 +31,7 @@ Change the program `needle` so that it throws $10^6$ needles of length $\ell = d
 :::
 
 ::: exercise exr:vltn-hill {level=2}
-Let $O = \operatorname{conv}\{0, e_1, e_1 + e_2, e_1 + e_2 + e_3\}$ as in @ex:vltn-hilbert-pair, and let $\varphi(x) = (x_3 + 1, x_1, x_2)$. (a) Show that $\varphi$ is a proper rigid motion. (b) The planes $x_1 + x_2 + x_3 = 1$ and $= 2$ cut $O$ into $\tau_0, \tau_1, \tau_2$. Find their corners. (c) Show that $\tau_0$, $\varphi^{-1} \tau_1$ and $\varphi^{-2} \tau_2$ cut the prism $\{x : x_1 \ge x_2 \ge x_3 \ge x_1 - 1, \ 0 \le x_1 + x_2 + x_3 \le 1\}$. (d) Show that $O$ is scissors congruent to a cube. These three pieces are those of Schöbi, as in [@sloanevaishampayan2009, Theorem 2].
+Let $O = \operatorname{conv}\{0, e_1, e_1 + e_2, e_1 + e_2 + e_3\}$ as in @ex:vltn-hilbert-pair, and let $\varphi(x) = (x_3 + 1, x_1, x_2)$. (a) Show that $\varphi$ is a proper rigid motion. (b) The planes $x_1 + x_2 + x_3 = 1$ and $= 2$ cut $O$ into $\tau_0, \tau_1, \tau_2$. Find their corners. (c) Show that $\tau_0$, $\varphi^{-1} \tau_1$ and $\varphi^{-2} \tau_2$ cut the prism $\{x : x_1 \ge x_2 \ge x_3 \ge x_1 - 1, \ 0 \le x_1 + x_2 + x_3 \le 1\}$. (d) Show that $O$ is scissors congruent to a cube. Use @thm:vltn-bolyai-gerwien on a base of a box, times an interval. These three pieces are those of Schöbi, as in [@sloanevaishampayan2009, Theorem 2].
 :::
 
 ::: exercise exr:vltn-lean-interval {level=2 lean=true}

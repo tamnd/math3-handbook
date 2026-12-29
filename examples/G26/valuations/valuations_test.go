@@ -106,7 +106,7 @@ func solid(name string) []Vec {
 	return nil
 }
 
-// Section 12.3, Example ex:vltn-hilbert-pair and exercise exr:vltn-platonic.
+// Section 12.3, Example ex:vltn-hilbert-pair and exercise exr:vltn-regular-solids.
 func TestDehn(t *testing.T) {
 	counts := map[string]int{"tetrahedron": 6, "cube": 12, "octahedron": 12, "icosahedron": 30, "dodecahedron": 30}
 	cosines := map[string]float64{"tetrahedron": 1.0 / 3, "cube": 0, "octahedron": -1.0 / 3,
@@ -156,7 +156,7 @@ func TestDehn(t *testing.T) {
 	}
 }
 
-// Corollary cor:vltn-buffon and exercise exr:vltn-buffon-compute.
+// Corollary cor:vltn-buffon and exercise exr:vltn-buffon-test.
 func TestNeedle(t *testing.T) {
 	hit, mean := Needle(1000000, 1, 1, 12)
 	near(t, "share of hits, l = d = 1", hit, 2/math.Pi, 0.003)

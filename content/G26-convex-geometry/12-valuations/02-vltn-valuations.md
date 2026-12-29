@@ -105,7 +105,7 @@ Apply @thm:vltn-groemer to the constant valuation $1$.
 The number $\chi(A)$ is the Euler characteristic of $A$. By @eq:vltn-nerve it does not depend on the space around $A$: a union of convex bodies in a hyperplane has the same $\chi$ in the hyperplane and in $\mathbb{R}^n$. Three discs that meet two by two, with no common point, enclose a hole, and $\chi = 3 - 3 + 0 = 0$, as in @fig:vltn-euler.
 
 ::: figure fig:vltn-euler {fig=g26-vltn-euler width=0.85}
-(a) Three discs $D_1, D_2, D_3$ that meet two by two, with no point in all three: $\chi = 3 - 3 = 0$. (b) The sweep of @prop:vltn-sweep: the number of pieces of the section by the line $x_2 = t$, and the jumps of this number from $t$ to values a little above $t$.
+(a) Three discs $D_1, D_2, D_3$ that meet two by two, with no point in all three: $\chi = 3 - 3 = 0$. (b) The sweep of @prop:vltn-sweep for the union of $K_1$ and $K_2$. It shows the number of pieces of the section by the line $x_2 = t$, and the jumps of this number from $t$ to values a little above $t$.
 :::
 
 ::: proposition prop:vltn-sweep (The sweep formula) {lean="none: Mathlib has no Euler characteristic of unions of convex sets"}
@@ -117,7 +117,7 @@ $$ \chi(A) = \sum_{t \in \mathbb{R}} \big( f(t) - f(t+) \big) . $$ {#eq:vltn-swe
 Let $A = K_1 \cup \dots \cup K_m$. The sections $K_i \cap E_t$ are convex bodies or empty, and their union is $A \cap E_t$. By @eq:vltn-nerve, $f(t) = \sum_I (-1)^{|I| - 1} g_I(t)$, where $g_I(t) = 1$ if $K_I \cap E_t \ne \emptyset$ and $0$ otherwise. For a nonempty $K_I$ the values of $x_n$ on $K_I$ form an interval $[a, b]$, and $g_I$ is its indicator. Then $g_I(t) - g_I(t+)$ is $1$ for $t = b$ and $0$ for all other $t$. So $f$ is a finite sum of such indicators, and summing over $I$ gives @eq:vltn-sweep.
 :::
 
-For a polytope $P$ of dimension $n \ge 1$, the boundary $\partial P$ is the union of the facets, so $\partial P \in \mathcal{U}^n$, and $\chi(\partial P) = 1 - (-1)^n$. For $n = 1$, $\partial P$ is two points. For $n \ge 2$, choose the coordinates so that $x_n$ takes the values $[a, b]$ on $P$. For $a < t < b$ the plane $E_t$ meets the interior of $P$, so $\partial P \cap E_t$ is the boundary of $P \cap E_t$ in $E_t$, and $f(t) = 1 - (-1)^{n-1}$ by induction. At $t = a$ and $t = b$ the section is a face, with $f = 1$. So @eq:vltn-sweep gives $\chi(\partial P) = (1 - (1 - (-1)^{n-1})) + 1 = 1 - (-1)^n$.
+For a polytope $P$ of dimension $n \ge 1$, the boundary $\partial P$ is the union of the facets, so $\partial P \in \mathcal{U}^n$, and $\chi(\partial P) = 1 - (-1)^n$. For $n = 1$, $\partial P$ is two points. For $n \ge 2$, choose the coordinates so that $x_n$ takes the values $[a, b]$ on $P$. For $a < t < b$ the hyperplane $E_t$ meets the interior of $P$, so $\partial P \cap E_t$ is the boundary of $P \cap E_t$ in $E_t$, and $f(t) = 1 - (-1)^{n-1}$ by induction. At $t = a$ and $t = b$ the section is a face, with $f = 1$. So @eq:vltn-sweep gives $\chi(\partial P) = (1 - (1 - (-1)^{n-1})) + 1 = 1 - (-1)^n$.
 
 ::: check chk:vltn-valuations
 
