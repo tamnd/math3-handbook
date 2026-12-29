@@ -7660,3 +7660,67 @@ Terms that the plan homes, by chapter:
 | 11 | Dirichlet form of a chain; canonical path; congestion of paths | dạng Dirichlet của xích; đường chính tắc; độ tắc nghẽn của các đường |
 | 11 | monomer-dimer model; Jerrum-Sinclair chain; near-perfect matching; Broder chain | mô hình monome-đime; xích Jerrum-Sinclair; cặp ghép gần hoàn hảo; xích Broder |
 | 12 | edge activity; hole weight; annealing schedule; Jerrum-Sinclair-Vigoda algorithm | hoạt độ của cạnh; trọng số lỗ; lịch ủ; thuật toán Jerrum-Sinclair-Vigoda |
+
+### 5.60 Homotopy type theory (F11)
+
+These words were decided from the plan (docs/plan/97_f11.md) and compared with the registry and with the Vietnamese pages of F4, F6, F7, A2, A3, A10, G1, G4 and G5. They hold for the whole volume. The words of those volumes stay: kiểu đồng nhất (identity type), quy nạp đường (path induction), vận chuyển dọc một đường (transport along a path), tính duy nhất của chứng minh đồng nhất (uniqueness of identity proofs), tiên đề K (axiom K), mô hình grupoit (groupoid model), kiểu co rút được (contractible type), ánh xạ khả nghịch hai phía (bi-invertible map), tiên đề đơn trị (univalence axiom), lý thuyết kiểu đồng luân (homotopy type theory), hàm khử (eliminator), vũ trụ tích lũy (cumulative universe), tính ngoại diên của hàm (function extensionality), tính ngoại diên của mệnh đề (propositional extensionality), kiểu thương (quotient type), tiên đề chọn (axiom of choice), nhóm cơ bản (fundamental group), không gian phủ (covering space), phủ phổ dụng (universal cover), phép treo (suspension), tổng nêm (wedge sum), bó đường tròn (bouquet of circles), hình vuông tích thớ and hình vuông đối tích thớ (pullback and pushout square), bộ đối cân bằng (coequalizer), dãy khớp (exact sequence) and số vòng quấn (winding number).
+
+These words have no firm source and wait for a native reader (#2560): encode-decode method, whiskering, half adjoint equivalence, fibrewise equivalence, fundamental theorem of identity types, transport of structure, mere proposition, mere existence, propositional resizing, higher inductive type, flattening lemma, n-truncation, connected map, fibre sequence, wedge connectivity lemma, stable range, structure identity principle, Rezk completion.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| path; loop; path over a path | đường; vòng; đường nằm trên một đường. Đường đi is the word of graph theory, so it is not used here |
+| judgmental equality; equality up to a path | đẳng thức phán đoán, said once to be the đẳng thức định nghĩa of F4; bằng nhau sai khác một đường |
+| computation rule | quy tắc tính |
+| proposition (at most one element) | mệnh đề thuần for the concept, then mệnh đề with a note in each chapter that the universe Prop of Lean is another notion |
+| set (a 0-type) | tập hợp; the text says once that it is a type in which each path type is a mệnh đề |
+| n-type; level | n-kiểu; bậc |
+| truncation | phép chặt cụt. Ngắt is the word of N23 for an asymptotic series |
+| n-connected (type, map) | n-liên thông |
+| there merely exists | tồn tại thuần túy |
+| merely isomorphic | đẳng cấu theo nghĩa tồn tại thuần túy |
+| fibre | thớ |
+| pullback; pushout (of types) | tích thớ đồng luân; đối tích thớ đồng luân |
+| join; wedge; cofibre | phép nối; tổng nêm; đối thớ. Phép nối of dynamical systems in N16 is another thing |
+| pole; meridian | cực; kinh tuyến |
+| univalent (category) | đơn trị |
+| precategory | tiền phạm trù |
+| code; to encode; to decode | mã; mã hóa; giải mã |
+| retract | cái co rút |
+| axiom; scheme | tiên đề; lược đồ quy tắc, since lược đồ is a scheme of G13 |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | judgmental computation rule; based path induction; type-theoretic choice | quy tắc tính theo phán đoán; quy nạp đường có gốc; phép chọn trong lý thuyết kiểu |
+| 2 | path concatenation; path over a path; dependent action on paths | phép nối đường; đường nằm trên một đường; tác động phụ thuộc lên đường |
+| 2 | homotopy of functions; whiskering; encode-decode method | đồng luân giữa các hàm; phép ghép râu; phương pháp mã hóa và giải mã |
+| 2 | pointed type; pointed map; loop space of a type | kiểu có điểm gốc; ánh xạ bảo toàn điểm gốc; không gian vòng của một kiểu |
+| 3 | half adjoint equivalence; homotopy fibre of a map of types; contractible map | tương đương nửa liên hợp; thớ đồng luân của một ánh xạ giữa các kiểu; ánh xạ có thớ co rút được |
+| 3 | singleton type; fibrewise equivalence | kiểu một điểm có gốc; tương đương theo từng thớ |
+| 3 | fundamental theorem of identity types; homotopy pullback of types | định lý cơ bản về kiểu đồng nhất; tích thớ đồng luân của các kiểu |
+| 4 | equivalence induction; weak function extensionality | quy nạp tương đương; tính ngoại diên yếu của hàm |
+| 4 | classifying map of a family of types; transport of structure | ánh xạ phân loại của một họ kiểu; vận chuyển cấu trúc |
+| 5 | mere proposition; set in type theory; n-type | mệnh đề thuần; tập hợp trong lý thuyết kiểu; n-kiểu |
+| 5 | n-truncated map; embedding of types; subtype of a type | ánh xạ n-chặt cụt; phép nhúng giữa các kiểu; kiểu con của một kiểu |
+| 5 | Hedberg's theorem; excluded middle for propositions; propositional resizing | định lý Hedberg; luật bài trung cho mệnh đề; phép hạ bậc vũ trụ cho mệnh đề |
+| 6 | higher inductive type; point constructor; path constructor | kiểu quy nạp bậc cao; hàm dựng điểm; hàm dựng đường |
+| 6 | circle type; suspension of a type; sphere type | kiểu đường tròn; phép treo của một kiểu; kiểu mặt cầu |
+| 6 | homotopy pushout of types; join of types; wedge of pointed types | đối tích thớ đồng luân của các kiểu; phép nối hai kiểu; tổng nêm của các kiểu có điểm gốc |
+| 6 | cofibre of a map of types; flattening lemma | đối thớ của một ánh xạ giữa các kiểu; bổ đề làm phẳng |
+| 7 | propositional truncation; mere existence; n-truncation | phép chặt cụt mệnh đề; tồn tại thuần túy; phép n-chặt cụt |
+| 7 | n-connected type; n-connected map; n-image | kiểu n-liên thông; ánh xạ n-liên thông; n-ảnh |
+| 7 | surjective map of types; set quotient of a type | toàn ánh giữa các kiểu; thương tập hợp của một kiểu |
+| 8 | homotopy group of a type; universal cover of the circle type | nhóm đồng luân của một kiểu; phủ phổ dụng của kiểu đường tròn |
+| 8 | winding number of a loop of the circle type | số vòng quấn của một vòng trong kiểu đường tròn |
+| 9 | covering of a type; fibre sequence; long exact sequence of a fibre sequence | phủ của một kiểu; dãy thớ; dãy khớp dài của một dãy thớ |
+| 9 | H-space; Hopf construction; Hopf fibration of types | H-không gian; phép dựng Hopf; phân thớ Hopf của các kiểu |
+| 10 | wedge connectivity lemma; suspension unit map | bổ đề liên thông của tổng nêm; ánh xạ đơn vị của phép treo |
+| 10 | Freudenthal suspension theorem; stable range | định lý treo Freudenthal; miền ổn định |
+| 11 | precategory; univalent category; standard notion of structure | tiền phạm trù; phạm trù đơn trị; khái niệm cấu trúc chuẩn |
+| 11 | structure identity principle; Rezk completion; magma | nguyên lý đồng nhất cấu trúc; bổ sung đầy đủ Rezk; magma |
+| 12 | synthetic homotopy theory | lý thuyết đồng luân tổng hợp |
