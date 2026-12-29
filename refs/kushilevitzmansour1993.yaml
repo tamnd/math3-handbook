@@ -1,0 +1,12 @@
+key: kushilevitzmansour1993
+type: article
+authors: [Eyal Kushilevitz, Yishay Mansour]
+title: "Learning decision trees using the Fourier spectrum"
+journal: SIAM Journal on Computing
+volume: 22
+number: 6
+year: 1993
+pages: 1331-1348
+doi: 10.1137/0222080
+open: false
+note: "Learns decision trees and functions with a small Fourier 1-norm with queries, by a search for the large Fourier coefficients."

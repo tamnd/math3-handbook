@@ -13,7 +13,7 @@ Let $O$ be a point, $k > 0$ a real number and $\theta$ an angle, and put $w = k(
 $$ z' = o + w(z - o) . $$
 :::
 
-By @prop:polar-rotate-about, this map is the rotation about $O$ through $\theta$, followed by the homothety with the centre $O$ and the factor $k$. G2 uses the name only for $k \ne 1$ (@thm:ipl-similarity-fixed-point). We allow $k = 1$, so rotations other than the identity count too. For $\theta = 0^\circ$ and $\theta = 180^\circ$ we get the homotheties with the factors $k$ and $-k$. The centre is the only point that stays, because $z' = z$ means $(w - 1)(z - o) = 0$.
+By @prop:polar-rotate-about, this map is the rotation about $O$ through $\theta$, followed by the homothety with the centre $O$ and the factor $k$. G2 uses the name only for $k \ne 1$, in the text after @thm:ipl-similarity-fixed-point. We allow $k = 1$, so rotations other than the identity count too. For $\theta = 0^\circ$ and $\theta = 180^\circ$ we get the homotheties with the factors $k$ and $-k$. The centre is the only point that stays, because $z' = z$ means $(w - 1)(z - o) = 0$.
 
 From the formula, $z' - y' = w(z - y)$ for all points $Y$ and $Z$. So the map multiplies each length by $k$ and turns each segment through $\theta$.
 
@@ -78,7 +78,7 @@ The Miquel point $M$ of the lines $AB$, $CD$, $AC$, $BD$ lies on the circles $XA
 :::
 
 ::: proposition prop:hmt-miquel-spiral (The Miquel point is the centre) {lean="none: G24 writes no Lean; Miquel's theorem is not in Mathlib"}
-Let $A$, $B$, $C$, $D$ be four points, no three of them on a line. Let the lines $AB$ and $CD$ meet at $X$, and let the lines $AC$ and $BD$ meet at $Y$. Then the lines $AB$, $CD$, $AC$, $BD$ form a complete quadrilateral. Its Miquel point $M$ is the centre of the spiral similarity that takes $A$ to $C$ and $B$ to $D$, and of the one that takes $A$ to $B$ and $C$ to $D$.
+Let $A$, $B$, $C$, $D$ be four points, no three of them on a line. Let the lines $AB$ and $CD$ meet at $X$, and let the lines $AC$ and $BD$ meet at $Y$. Then the lines $AB$, $CD$, $AC$, $BD$ form a complete quadrilateral. Its Miquel point $M$ is the centre of two spiral similarities. One takes $A$ to $C$ and $B$ to $D$, and the other takes $A$ to $B$ and $C$ to $D$.
 :::
 
 ::: proof

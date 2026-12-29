@@ -25,9 +25,9 @@ and the factor of its homothety is $-r_2/r_1$.
 $$ E = \frac{r_1\,O_2 - r_2\,O_1}{r_1 - r_2} , $$
 and the factor of its homothety is $r_2/r_1$. If $r_1 = r_2$, they have no outer centre of similitude.
 
-(c) If $O_1 \ne O_2$, then $I$ and $E$ lie on the line $O_1 O_2$, and
+(c) If $O_1 \ne O_2$, then $I$ lies on the line $O_1 O_2$, and so does $E$ when $r_1 \ne r_2$, and
 $$ \frac{\overline{O_1 I}}{\overline{I O_2}} = \frac{r_1}{r_2} , \qquad \frac{\overline{O_1 E}}{\overline{E O_2}} = -\frac{r_1}{r_2} . $$
-If $O_1 = O_2$, then $I = E = O_1$.
+If $O_1 = O_2$, then $r_1 \ne r_2$ and $I = E = O_1$.
 :::
 
 ::: proof
@@ -36,7 +36,7 @@ If $O_1 = O_2$, then $I = E = O_1$.
 (c) Use the ruler $x$ with $X = O_1 + x(X)\,u$ on the line $O_1 O_2$, where $u = (O_2 - O_1)/d$ (@def:rax-directed-length). The formulas give $I - O_1 = r_1 d\,u/(r_1 + r_2)$, $O_2 - I = r_2 d\,u/(r_1 + r_2)$, $E - O_1 = r_1 d\,u/(r_1 - r_2)$ and $O_2 - E = -r_2 d\,u/(r_1 - r_2)$. If $O_1 = O_2$, both formulas give $O_1$.
 :::
 
-So $I$ divides $O_1 O_2$ inside in the ratio $r_1 : r_2$, and $E$ divides it outside in the same ratio. Two different circles with equal radii have only the inner centre, the midpoint of $O_1 O_2$.
+So $I$ divides $O_1 O_2$ inside in the ratio $r_1 : r_2$, and $E$ divides it outside in the same ratio.
 
 ## Common tangents
 
@@ -62,7 +62,7 @@ Write the line $t$ as the set of points with $g(X) = 0$, where $g(X) = n \cdot X
 (c) Let $h$ be the homothety of @prop:hmt-two-circles with the centre $I$ or $E$. A line $t$ through the centre touches $\omega_1$ at exactly one point $P$. By @prop:hmt-image (b), $h$ takes $t$ to $t$, so $t$ meets $\omega_2 = h(\omega_1)$ exactly at $h(P)$.
 :::
 
-A line through a point $Q$ at the angle $\varphi \le 90^\circ$ to $QO_1$ is at the distance $\lvert QO_1 \rvert \sin\varphi$ from $O_1$. So by (c) and @prop:cir-line-distance, common tangents through $I$ exist exactly when $\lvert O_1 I \rvert \ge r_1$. As $\lvert O_1 I \rvert = r_1 d/(r_1 + r_2)$, this means $d \ge r_1 + r_2$. In the same way, for $r_1 \ne r_2$ common tangents through $E$ exist exactly when $d \ge \lvert r_1 - r_2 \rvert$. @fig:hmt-two-circles shows two circles with four common tangents.
+@fig:hmt-two-circles shows two circles with four common tangents.
 
 ::: figure fig:hmt-two-circles {fig=g24-hmt-two-circles width=0.8}
 Two circles with no common point. The two outer common tangents meet at the outer centre of similitude $E$, and the two inner common tangents meet at the inner centre $I$. Both centres are on the line $O_1 O_2$.
@@ -112,7 +112,7 @@ In (b) it is $(r_1/r_2)(r_2/r_3)(-r_3/r_1) = -1$. In both cases @thm:cev-menelau
 Now let the centres lie on one line $m$. Each of the three points has the form $aO_i + bO_j$ with $a + b = 1$, so it lies on $m$ by @lem:dan-direction (a). If all three centres are equal, the three points are this centre.
 :::
 
-In (b), two inner centres and one outer centre lie on a line. If the centres form a triangle, the three inner centres never lie on one line, since the product of their ratios is $+1$. @fig:hmt-monge shows (a), and @exr:hmt-monge-again gives a proof by @prop:hmt-composition.
+In (b), two inner centres and one outer centre lie on a line. @fig:hmt-monge shows (a), and @exr:hmt-monge-again gives a proof by @prop:hmt-composition.
 
 ::: figure fig:hmt-monge {fig=g24-hmt-monge width=0.75}
 Three circles with different radii. For each pair, the two outer common tangents meet at the outer centre of similitude. The three points lie on one dashed line.

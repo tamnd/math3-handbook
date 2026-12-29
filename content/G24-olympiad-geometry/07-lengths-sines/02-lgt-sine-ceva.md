@@ -32,7 +32,7 @@ Let $0^\circ < \varphi < 180^\circ$. On the interval $0^\circ < x < \varphi$ the
 
 ::: proof
 Let $0^\circ < x < y < \varphi$. The angles $x$, $y$, $\varphi - x$, $\varphi - y$ lie between $0^\circ$ and $180^\circ$, so their sines are positive. Then $f(y) - f(x)$ has the positive denominator $\sin(\varphi - y) \sin(\varphi - x)$ and the numerator $N = \sin y \sin(\varphi - x) - \sin x \sin(\varphi - y)$. By @eq:lgt-product,
-$$ 2N = \bigl( \cos(\varphi - x - y) - \cos(\varphi - x + y) \bigr) - \bigl( \cos(\varphi - x - y) - \cos(\varphi + x - y) \bigr) = 2 \sin \varphi \sin(y - x) , $$
+$$ \begin{aligned} 2N &= \bigl( \cos(\varphi - x - y) - \cos(\varphi - x + y) \bigr) - \bigl( \cos(\varphi - x - y) - \cos(\varphi + x - y) \bigr) \\ &= 2 \sin \varphi \sin(y - x) , \end{aligned} $$
 where the last step is @eq:lgt-product with $a = \varphi$ and $b = y - x$. Here $\sin \varphi > 0$ and $\sin(y - x) > 0$, so $N > 0$ and $f(y) > f(x)$.
 :::
 

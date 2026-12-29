@@ -20,7 +20,7 @@ Let $ABC$ and $A'B'C'$ be triangles that are similar with the same sense, and le
 For each point $Z$, $(1 - t)z + t(wz + v) = \lambda z + tv$ with $\lambda = 1 + t(w - 1)$. So the map $g(z) = \lambda z + tv$ takes $A$, $B$, $C$ to $A_t$, $B_t$, $C_t$. If $\lambda \ne 0$, then $(c_t - a_t)/(b_t - a_t) = (c - a)/(b - a)$, and this number is not real because $A$, $B$, $C$ are not collinear. So $A_t$, $B_t$, $C_t$ are not collinear (@eq:hmt-arg), and they form a triangle similar to $ABC$ with the same sense. Now $\lambda = 0$ exactly when $t(w - 1) = -1$. Since $t$ is real, this needs a real $w \ne 1$ and $t = 1/(1 - w)$. Then $g$ is the constant map with the value $tv = v/(1 - w) = o$.
 :::
 
-For $t = \tfrac12$ we get the midpoints of $AA'$, $BB'$, $CC'$. They form a triangle similar to $ABC$ with the same sense, except when $w = -1$. Then $f$ is the half turn about $O$, and all three midpoints are $O$. In general $A_t$ divides $AA'$ in the ratio $t : (1 - t)$, so the theorem covers each ratio.
+For $t = \tfrac12$ we get the midpoints of $AA'$, $BB'$, $CC'$. They form a triangle similar to $ABC$ with the same sense, except when $w = -1$. Then $f$ is the half turn about $O$, and all three midpoints are $O$.
 
 ::: check chk:hmt-same-sense
 1. Let $A = 0$, $B = 1$, $C = i$, and let $f(z) = 2iz + 4$. Find $A'$, $B'$, $C'$ and the midpoints of $AA'$, $BB'$, $CC'$. Check @eq:hmt-same-sense for the triangle of the midpoints.

@@ -54,4 +54,4 @@ def two_circles(cv):
     cv.point(E, "E", pos=-90)
     cv.point(I, "I", pos=-90)
     cv.label(O1 + r1 * np.array([-0.72, 0.72]), r"\omega_1", pos=135)
-    cv.label(O2 + r2 * np.array([0.91, 0.42]), r"\omega_2", pos=25)
+    cv.label(O2 + r2 * np.array([0.98, 0.2]), r"\omega_2", pos=12)

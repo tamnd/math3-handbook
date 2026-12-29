@@ -4,7 +4,7 @@ title: Distances and right angles
 
 Many problems ask for a length or a right angle. In Cartesian coordinates, a length comes from the dot product. Here the vectors $B - A$ and $C - A$ are the axes, and the dot products of the axes are the squares of the sides and $S_A$.
 
-::: theorem thm:bry-distance (Distance) {lean="none: G24 writes no Lean; the formula is not in Mathlib"}
+::: theorem thm:bry-distance (Distance) {lean="none: G24 writes no Lean; Mathlib has the general formula, EuclideanGeometry.dist_affineCombination"}
 Let $\mathbf{d} = d_1 A + d_2 B + d_3 C$ be a displacement, with $d_1 + d_2 + d_3 = 0$. Then
 $$ \lvert \mathbf{d} \rvert^2 = -a^2 d_2 d_3 - b^2 d_3 d_1 - c^2 d_1 d_2 . $$
 For normalized points $P$ and $Q$, the squared distance $\lvert PQ \rvert^2$ is this value for the displacement $Q - P$.
@@ -16,9 +16,9 @@ $$ \lvert \mathbf{d} \rvert^2 = c^2 d_2^2 + b^2 d_3^2 + (b^2 + c^2 - a^2) d_2 d_
 Put $d_1 = -d_2 - d_3$ into the right side of the theorem. It becomes $-a^2 d_2 d_3 + b^2 d_3 (d_2 + d_3) + c^2 d_2 (d_2 + d_3)$, which is the same value.
 :::
 
-The formula is symmetric in the three vertices, although the proof is not. All three terms are needed: for the displacement $B - A = (-1, 1, 0)$, only the term with $c^2$ is not $0$, and it gives $c^2$.
+The formula is symmetric in the three vertices, although the proof is not. For the displacement $B - A = (-1, 1, 0)$ it gives $c^2$, as it must.
 
-::: proposition prop:bry-perpendicular (Right angles) {lean="none: G24 writes no Lean; the proof is the polarization of the distance formula"}
+::: proposition prop:bry-perpendicular (Right angles) {lean="none: G24 writes no Lean; Mathlib has the general form, EuclideanGeometry.inner_weightedVSub"}
 For two displacements $\mathbf{d}$ and $\mathbf{e}$,
 $$ -2\, \mathbf{d} \cdot \mathbf{e} = a^2 (d_2 e_3 + d_3 e_2) + b^2 (d_3 e_1 + d_1 e_3) + c^2 (d_1 e_2 + d_2 e_1) . $$
 If $\mathbf{d}$ and $\mathbf{e}$ are not $\mathbf{0}$, they are perpendicular exactly when the right side is $0$. The direction of the line $px + qy + rz = 0$ is $(r - q, p - r, q - p)$, so two lines can be tested in this way.

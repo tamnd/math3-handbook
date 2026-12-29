@@ -24,8 +24,8 @@ func check(t *testing.T, name string, got, want *big.Rat) {
 }
 
 func TestDet(t *testing.T) {
-	// The midpoints of AB and AC and the centroid of the side BC give
-	// the midline parallel to BC: here three collinear points.
+	// The midpoints of AB and AC and the midpoint of the median from A
+	// are collinear: they lie on the midline.
 	mAB := T(n(1), n(1), n(0))
 	mAC := T(n(1), n(0), n(1))
 	mid := T(n(2), n(1), n(1))
@@ -125,5 +125,110 @@ func TestCircles(t *testing.T) {
 	check(t, "incircle w", w, n(64))
 	if _, _, _, err := tri.Circle(vA, vB, T(n(1), n(1), n(0))); err != ErrSingular {
 		t.Error("three collinear points gave a circle")
+	}
+}
+
+// norm returns the normalized triple of p and stops the test if its sum is 0.
+func norm(t *testing.T, p Triple) Triple {
+	t.Helper()
+	q, err := Normalize(p)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return q
+}
+
+// diff returns the displacement q - p of two normalized triples.
+func diff(p, q Triple) Triple { return T(sub(q[0], p[0]), sub(q[1], p[1]), sub(q[2], p[2])) }
+
+// along returns the normalized point p + k d.
+func along(p Triple, k *big.Rat, d Triple) Triple {
+	return T(add(p[0], mul(k, d[0])), add(p[1], mul(k, d[1])), add(p[2], mul(k, d[2])))
+}
+
+// dot returns the dot product of two displacements (Right angles).
+func (tr Triangle) dot(d, e Triple) *big.Rat { return new(big.Rat).Neg(tr.form(d, e)) }
+
+// proj returns k with X - P = k (Q - P) + a vector perpendicular to PQ.
+func (tr Triangle) proj(t *testing.T, X, P, Q Triple) (k *big.Rat, x, p, d Triple) {
+	t.Helper()
+	x, p = norm(t, X), norm(t, P)
+	d = diff(p, norm(t, Q))
+	k = new(big.Rat).Quo(tr.dot(diff(p, x), d), tr.dot(d, d))
+	return k, x, p, d
+}
+
+// foot returns the foot of the perpendicular from X to the line PQ.
+func (tr Triangle) foot(t *testing.T, X, P, Q Triple) Triple {
+	k, _, p, d := tr.proj(t, X, P, Q)
+	return along(p, k, d)
+}
+
+// reflect returns the reflection of X in the line PQ.
+func (tr Triangle) reflect(t *testing.T, X, P, Q Triple) Triple {
+	k, x, p, d := tr.proj(t, X, P, Q)
+	f := along(p, k, d)
+	return along(f, n(-1), diff(f, x))
+}
+
+// TestTableRows checks the other rows of the table of centres on the
+// triangle 14, 15, 13, each from the definition of its point.
+func TestTableRows(t *testing.T) {
+	sides := [3][2]Triple{{vB, vC}, {vC, vA}, {vA, vB}}
+	mA, mB := T(n(0), n(1), n(1)), T(n(1), n(0), n(1))
+	// The centroid is the common point of the medians AM_a and BM_b.
+	if !Equal(Cross(Cross(vA, mA), Cross(vB, mB)), T(n(1), n(1), n(1))) {
+		t.Error("the medians do not meet at (1 : 1 : 1)")
+	}
+	// The incentre and the excentres have equal distances r, r_a, r_b, r_c
+	// from the three side lines, and the signs of the table.
+	I := T(n(14), n(15), n(13))
+	Ia, Ib, Ic := T(n(-14), n(15), n(13)), T(n(14), n(-15), n(13)), T(n(14), n(15), n(-13))
+	centres := []struct {
+		name  string
+		P     Triple
+		r2    *big.Rat
+		signs [3]int
+	}{
+		{"I", I, n(16), [3]int{1, 1, 1}},
+		{"I_a", Ia, n(144), [3]int{-1, 1, 1}},
+		{"I_b", Ib, n(196), [3]int{1, -1, 1}},
+		{"I_c", Ic, R(441, 4), [3]int{1, 1, -1}},
+	}
+	for _, c := range centres {
+		p := norm(t, c.P)
+		for i := range p {
+			if p[i].Sign() != c.signs[i] {
+				t.Errorf("%s: the sign of coordinate %d is wrong", c.name, i)
+			}
+		}
+		for _, s := range sides {
+			d2, err := tri.Dist2(c.P, tri.foot(t, c.P, s[0], s[1]))
+			if err != nil {
+				t.Fatal(err)
+			}
+			check(t, c.name+": squared distance to a side line", d2, c.r2)
+		}
+	}
+	// The Gergonne point: AD, BE, CF for the touch points of the incircle.
+	D, E, F := tri.foot(t, I, vB, vC), tri.foot(t, I, vC, vA), tri.foot(t, I, vA, vB)
+	g := Cross(Cross(vA, D), Cross(vB, E))
+	if !Equal(g, T(R(1, 7), R(1, 6), R(1, 8))) || !Collinear(vC, F, g) {
+		t.Error("the Gergonne point is not (1/(s-a) : 1/(s-b) : 1/(s-c))")
+	}
+	// The Nagel point: AD', BE', CF' for the touch points of the excircles.
+	D, E, F = tri.foot(t, Ia, vB, vC), tri.foot(t, Ib, vC, vA), tri.foot(t, Ic, vA, vB)
+	na := Cross(Cross(vA, D), Cross(vB, E))
+	if !Equal(na, T(n(7), n(6), n(8))) || !Collinear(vC, F, na) {
+		t.Error("the Nagel point is not (s-a : s-b : s-c)")
+	}
+	// The symmedian point: the reflection of each median in the bisector
+	// through the same vertex passes through (a² : b² : c²).
+	K := tri.Symmedian()
+	mids := []Triple{mA, mB, T(n(1), n(1), n(0))}
+	for i, V := range []Triple{vA, vB, vC} {
+		if !Collinear(V, tri.reflect(t, mids[i], V, I), K) {
+			t.Errorf("the symmedian from vertex %d misses (a² : b² : c²)", i)
+		}
 	}
 }

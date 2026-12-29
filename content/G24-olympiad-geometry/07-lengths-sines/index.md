@@ -8,13 +8,13 @@ A point $P$ lies inside the triangle $ABC$, with $\angle PAB = 10^\circ$, $\angl
 The point $P$ inside the triangle $ABC$ with the four given angles. The two angles $x = \angle PBC$ and $y = \angle PCB$ have the sum $80^\circ$, and the problem asks for $x$.
 :::
 
-The law of sines turns angles into ratios of lengths. In this chapter each line through a vertex cuts the opposite side in a ratio of two sines. Ceva's theorem of Chapter 4 then becomes an equation in sines, and the opening problem becomes one equation in one unknown angle. The same tools give the isogonal conjugate and the symmedian, the length of a cevian, and Ptolemy's theorem on four points of a circle.
+The law of sines turns angles into ratios of lengths. In this chapter the ratio in which a line through a vertex cuts the opposite side is written with two sides and two sines. Ceva's theorem of Chapter 4 then becomes an equation in sines, and the opening problem becomes one equation in one unknown angle. The same tools give the isogonal conjugate and the symmedian, the length of a cevian, and Ptolemy's theorem on four points of a circle.
 
 ## Goals
 
 After this chapter you can:
 
-1. write the ratio in which a cevian cuts a side as a ratio of two sines;
+1. write the ratio in which a cevian cuts a side with two sides and two sines;
 2. use Ceva's theorem in sines, and prove that an angle that it gives is the only one;
 3. reflect three lines in the bisectors of the angles, and find the isogonal conjugate of a point;
 4. find the symmedian of a triangle, its ratio, and its point on the two tangents;

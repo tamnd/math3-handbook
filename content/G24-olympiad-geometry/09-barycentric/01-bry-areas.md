@@ -12,7 +12,7 @@ $$ P = \frac{xA + yB + zC}{x + y + z} , $$
 and we write $P = (x : y : z)$. The triple is *normalized* if $x + y + z = 1$. Then $P = xA + yB + zC$, and we write $P = (x, y, z)$.
 :::
 
-The colons allow any factor: $(2 : 4 : 6)$ and $(1 : 2 : 3)$ are the same point. The commas mean that the sum is $1$. Lines and the centres of the triangle need only colons, but the formulas for distances and circles in @sec:bry-distance and @sec:bry-circles need commas.
+The colons allow any factor: $(2 : 4 : 6)$ and $(1 : 2 : 3)$ are the same point. If we write a point $P = (x, y, z)$ with commas, the sum is $1$. Lines and the centres of the triangle need only colons, but the formulas for distances and circles in @sec:bry-distance and @sec:bry-circles need commas.
 
 A triple with the sum $0$ is no point. For it, $xA + yB + zC = y(B - A) + z(C - A)$ is a vector, the same for each origin. We call such a vector a *displacement*. For two normalized points $P$ and $Q$, the vector $Q - P$ is the displacement with the triple of the differences.
 
@@ -48,13 +48,13 @@ The sign of $x$ tells the side of $BC$. Along the segment from $A$ to $P$, the a
 
 ## Feet of cevians
 
-Let $P = (x : y : z)$ with $y + z \ne 0$ and $P \ne A$. Then the line $AP$ meets $BC$ at
+Let $P = (x : y : z)$ with $y + z \ne 0$. Then the line $AP$ meets $BC$ at
 $$ D = (0 : y : z) , \qquad \text{and} \qquad \frac{\overline{BD}}{\overline{DC}} = \frac{z}{y} \quad (y \ne 0) . $$ {#eq:bry-foot}
-For the proof, take the triple of $P$ normalized. The point $D = (yB + zC)/(y + z)$ is on $BC$, and $P = xA + (1 - x)D$ is on the line $AD$. For the normalized $D = (0, y, z)$, we get $D - B = z(C - B)$ and $C - D = y(C - B)$.
+For the proof, take the triple of $P$ normalized. The point $D = (yB + zC)/(y + z)$ is on $BC$, and $P = xA + (1 - x)D$ is on the line $AD$. If we write $D = (0, y', z')$ normalized, then $D - B = z'(C - B)$ and $C - D = y'(C - B)$, and $z'/y' = z/y$. If $y + z = 0$ and $P \ne A$, then $P - A$ is a multiple of $B - C$, and $AP$ is parallel to $BC$.
 
 ## The centres of the triangle
 
-We use the numbers of Conway,
+We use the Conway numbers,
 $$ S_A = \tfrac12 (b^2 + c^2 - a^2) , \qquad S_B = \tfrac12 (c^2 + a^2 - b^2) , \qquad S_C = \tfrac12 (a^2 + b^2 - c^2) . $$
 From $a^2 = \lvert \mathbf{u} - \mathbf{v} \rvert^2 = c^2 + b^2 - 2\,\mathbf{u} \cdot \mathbf{v}$ we get $S_A = \mathbf{u} \cdot \mathbf{v}$. So $S_A$ has the sign of $\cos A$, and $S_A = 0$ exactly when $\angle A = 90^\circ$. Also $a^2 = S_B + S_C$, $b^2 = S_C + S_A$ and $c^2 = S_A + S_B$. For $\mathbf{u} = (u_1, u_2)$ and $\mathbf{v} = (v_1, v_2)$, expand both sides to get $(u_1 v_2 - u_2 v_1)^2 + (\mathbf{u} \cdot \mathbf{v})^2 = \lvert \mathbf{u} \rvert^2 \lvert \mathbf{v} \rvert^2$. This says $4K^2 + S_A^2 = (S_A + S_B)(S_A + S_C)$, so
 $$ S_A S_B + S_B S_C + S_C S_A = 4K^2 > 0 . $$ {#eq:bry-conway}
@@ -83,16 +83,16 @@ By @eq:bry-conway and $a^2 = S_B + S_C$, no sum is $0$, also for a right or an o
 
 *Excentre.* The excircle touches the three side lines, so $I_a$ has the distance $r_a$ from each. The normalized coordinates are $\pm a r_a / 2K$, $\pm b r_a / 2K$, $\pm c r_a / 2K$. By @prop:tcc-excentres, $I_a$ is on the bisector ray of the angle $A$, so its last two coordinates are positive. The sum is $1$, and $r_a(s - a) = K$ (@prop:tcc-exradius (c)), so $\pm a + b + c = 2(s - a)$. The sign is minus.
 
-*Gergonne point, Nagel point, symmedian point.* By @prop:tcc-tangent-lengths the incircle touches $BC$ at $D = (0 : s - c : s - b)$, and by @prop:tcc-touch-points the excircle touches it at $D' = (0 : s - b : s - c)$. By @prop:lgt-symmedian-ratio the symmedian from $A$ meets $BC$ at $(0 : b^2 : c^2)$. By @eq:bry-foot, the lines from $A$ through the three points of the table meet $BC$ at $D$, $D'$ and $(0 : b^2 : c^2)$. The same holds at $B$ and $C$. So each point of the table lies on the three lines through the vertices that define it.
+*Gergonne point, Nagel point, symmedian point.* The Gergonne point is the common point of $AD$, $BE$, $CF$ for the touch points $D$, $E$, $F$ of the incircle (@prop:cev-centres (d)). The Nagel point is that of $AD'$, $BE'$, $CF'$ for the touch points of the excircles (@def:tcc-nagel). The symmedian point is the common point of the three symmedians of Chapter 7. By @prop:tcc-tangent-lengths the incircle touches $BC$ at $D = (0 : s - c : s - b)$, and by @prop:tcc-touch-points the excircle opposite $A$ touches it at $D' = (0 : s - b : s - c)$. By @prop:lgt-symmedian-ratio the symmedian from $A$ meets $BC$ at $(0 : b^2 : c^2)$. By @eq:bry-foot, the lines from $A$ through the three points of the table meet $BC$ at $D$, $D'$ and $(0 : b^2 : c^2)$. The same holds at $B$ and $C$. So each point of the table lies on the three lines through the vertices that define it.
 
 *Orthocentre.* Let $4K^2 H = S_A(S_C \mathbf{u} + S_B \mathbf{v}) + 4K^2 A$, the point of the table by @eq:bry-conway. Then
 $$ 4K^2 (H - A) \cdot (\mathbf{v} - \mathbf{u}) = S_A \bigl( S_C (S_A - c^2) + S_B (b^2 - S_A) \bigr) = S_A (-S_C S_B + S_B S_C) = 0 . $$
 So $H$ is on the line through $A$ perpendicular to $BC$, and in the same way on the line through $B$ perpendicular to $CA$. Two such lines meet in one point, the orthocentre.
 
-*Circumcentre.* Now $8K^2 (O - A) = b^2 S_B \mathbf{u} + c^2 S_C \mathbf{v}$. Its dot product with $\mathbf{u}$ is $c^2 (b^2 S_B + S_C S_A)$. As $b^2 S_B = S_A S_B + S_B S_C$, this is $c^2 \cdot 4K^2$. So $(O - A) \cdot \mathbf{u} = \tfrac12 c^2$, which says $\lvert OA \rvert = \lvert OB \rvert$. In the same way $\lvert OA \rvert = \lvert OC \rvert$.
+*Circumcentre.* Now $8K^2 (O - A) = b^2 S_B \mathbf{u} + c^2 S_C \mathbf{v}$. Its dot product with $\mathbf{u}$ is $c^2 (b^2 S_B + S_C S_A)$. As $b^2 S_B = S_A S_B + S_B S_C$, this is $c^2 \cdot 4K^2$. So $(O - A) \cdot \mathbf{u} = \tfrac12 c^2$, and $\lvert O - B \rvert^2 = \lvert O - A \rvert^2 - 2(O - A) \cdot \mathbf{u} + c^2 = \lvert O - A \rvert^2$. In the same way $\lvert OA \rvert = \lvert OC \rvert$.
 :::
 
-For the triangle with $a = 14$, $b = 15$, $c = 13$ we have $S_A = 99$, $S_B = 70$, $S_C = 126$ and $K = 84$. The table gives $H = (\tfrac{5}{16}, \tfrac{99}{224}, \tfrac{55}{224})$ and $O = (\tfrac{11}{32}, \tfrac{125}{448}, \tfrac{169}{448})$. The program of @sec:bry-lines checks each row on this triangle.
+For the triangle with $a = 14$, $b = 15$, $c = 13$ we have $S_A = 99$, $S_B = 70$, $S_C = 126$ and $K = 84$. The table gives $H = (\tfrac{5}{16}, \tfrac{99}{224}, \tfrac{55}{224})$ and $O = (\tfrac{11}{32}, \tfrac{125}{448}, \tfrac{169}{448})$. The tests in `examples/G24/bary` check each row on this triangle.
 
 ::: check chk:bry-areas
 1. Find the normalized triple of the midpoint of $AB$ and of the point $(3 : -1 : 2)$. In which region of @fig:bry-areas (b) is the second point?

@@ -23,7 +23,7 @@ def hom(O, k, X):
 
 
 O = pt(0.0, 0.0)
-A, B, C = pt(1.3, 1.05), pt(1.1, 0.4), pt(1.85, 0.55)
+A, B, C = pt(1.1, 0.95), pt(0.95, 0.35), pt(1.6, 0.5)
 T1 = [hom(O, 2.0, X) for X in (A, B, C)]
 T2 = [hom(O, -0.5, X) for X in (A, B, C)]
 for X, X1, X2 in zip((A, B, C), T1, T2):
@@ -48,7 +48,7 @@ ALT = ("Two panels. (a) A point O and a small triangle ABC to its right. The tri
        "BB' and CC' meet at one point O between them.")
 
 
-@figure("g24-hmt-homothety", size=(5.2, 2.4), panels=2, share=False, ratios=(1.3, 1.0), alt=ALT)
+@figure("g24-hmt-homothety", size=(5.3, 2.5), panels=2, share=False, ratios=(1.45, 1.0), alt=ALT)
 def homothety(a, b):
     for X, X1, X2 in zip((A, B, C), T1, T2):
         a.segment(X2, X1, color="muted", width=0.5, dash="dashed")
@@ -58,7 +58,7 @@ def homothety(a, b):
     a.point(O, "O", pos=-60)
     for X, n, p in zip((A, B, C), "ABC", (160, -110, -40)):
         a.point(X, n, pos=p)
-    for X, n, p in zip(T1, ("A'", "B'", "C'"), (90, -90, 0)):
+    for X, n, p in zip(T1, ("A'", "B'", "C'"), (90, 150, 0)):
         a.point(X, n, pos=p)
     for X, n, p in zip(T2, ("A''", "B''", "C''"), (-90, 120, 180)):
         a.point(X, n, pos=p)

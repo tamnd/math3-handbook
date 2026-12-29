@@ -20,22 +20,7 @@ For fixed $Y$ and $Z$, the function $P \mapsto [PYZ]$ is affine, by the argument
 A term with two equal vertices is $0$ by @lem:cev-signed-rules (a). The six other terms have $[V_1 V_2 V_3] = \pm [ABC]$ by @lem:cev-signed-rules (b), with plus for $ABC$, $BCA$, $CAB$. These six terms are the six products of the determinant. A factor $1/t_i$ comes out of row $i$. By @lem:cev-signed-rules (a), the area is $0$ exactly when the points are collinear.
 :::
 
-A row may be multiplied by any number that is not $0$, so the test for collinear points needs no normalization. Our program does it with exact fractions.
-
-```go file=examples/G24/bary/bary.go region=det
-// Det returns the determinant of the rows p, q, r, expanded along p.
-// Three points are collinear exactly when it is 0.
-func Det(p, q, r Triple) *big.Rat {
-    d := mul(p[0], minor(q[1], q[2], r[1], r[2]))
-    d.Sub(d, mul(p[1], minor(q[0], q[2], r[0], r[2])))
-    return d.Add(d, mul(p[2], minor(q[0], q[1], r[0], r[1])))
-}
-
-// Collinear reports whether the points p, q, r lie on one line.
-func Collinear(p, q, r Triple) bool { return Det(p, q, r).Sign() == 0 }
-```
-
-The tests of the program check the table of @prop:bry-centres on the triangle $14$, $15$, $13$, and that $G$, $H$, $O$ are collinear.
+A row may be multiplied by any number that is not $0$, so the test for collinear points needs no normalization.
 
 ## Equations of lines
 
@@ -64,9 +49,9 @@ A displacement $\mathbf{d} = d_1 A + d_2 B + d_3 C$ with $d_1 + d_2 + d_3 = 0$ i
 ::: proposition prop:bry-parallel (Two lines) {lean="none: G24 writes no Lean; the proof is a computation with determinants"}
 Let $p_1 x + q_1 y + r_1 z = 0$ and $p_2 x + q_2 y + r_2 z = 0$ be two different lines, and put
 $$ \mathbf{w} = (q_1 r_2 - q_2 r_1 ,\; r_1 p_2 - r_2 p_1 ,\; p_1 q_2 - p_2 q_1) . $$
-(a) The sum of $\mathbf{w}$ is the determinant with the rows $(1, 1, 1)$, $(p_1, q_1, r_1)$, $(p_2, q_2, r_2)$. If this sum is not $0$, the lines meet at the point $\mathbf{w}$. If it is $0$, the lines are parallel.
+(a) The sum of $\mathbf{w}$ is the determinant with the rows $(1, 1, 1)$, $(p_1, q_1, r_1)$, $(p_2, q_2, r_2)$. If this sum is not $0$, the lines meet at the point $(w_1 : w_2 : w_3)$, where $\mathbf{w} = (w_1, w_2, w_3)$. If it is $0$, the lines are parallel.
 
-(b) A third line $p_3 x + q_3 y + r_3 z = 0$ passes through the meeting point, or is parallel to the two lines, exactly when the determinant with the rows $(p_i, q_i, r_i)$ for $i = 3, 1, 2$ is $0$.
+(b) A third line $p_3 x + q_3 y + r_3 z = 0$, different from both, passes through their common point, or is parallel to them, exactly when the determinant with the rows $(p_i, q_i, r_i)$ for $i = 3, 1, 2$ is $0$.
 :::
 
 ::: proof
@@ -86,9 +71,9 @@ Let $D = (0 : 1 : d)$, $E = (e : 0 : 1)$ and $F = (1 : f : 0)$ be points of the 
 *How the figure leads to the idea.* Each theorem asks whether three lines meet or three points lie on a line. With coordinates, each question is a determinant, and the vertices give rows with two zeros.
 
 ::: proof
-By @prop:bry-line (c), the line $AD$ is $-dy + z = 0$, the line $BE$ is $x - ez = 0$, and the line $CF$ is $-fx + y = 0$. The lines $AD$ and $BE$ are different, because a common line would contain $A$ and $B$, and then $D = B$. By @prop:bry-parallel (b), the three lines pass through one point or are parallel exactly when
+By @prop:bry-line (c), the line $AD$ is $-dy + z = 0$, the line $BE$ is $x - ez = 0$, and the line $CF$ is $-fx + y = 0$. The lines $AD$ and $BE$ are different, because a common line would contain $A$ and $B$, and then $D = B$. In the same way $CF$ is different from $AD$ and from $BE$. By @prop:bry-parallel (b), the three lines pass through one point or are parallel exactly when
 $$ \begin{vmatrix} 0 & -d & 1 \\ 1 & 0 & -e \\ -f & 1 & 0 \end{vmatrix} = 0 + d(0 - ef) + 1 \cdot (1 - 0) = 1 - def $$
-is $0$. This is @thm:cev-ceva. When $def = 1$, the common point is $(ed : 1 : d)$, unless $ed + 1 + d = 0$ and the lines are parallel.
+is $0$. This is @thm:cev-ceva. When $def = 1$ and $ed + 1 + d \ne 0$, the common point is $(ed : 1 : d)$. When $def = 1$ and $ed + 1 + d = 0$, the lines are parallel.
 
 For Menelaus, the determinant of the rows $D$, $E$, $F$ is $0 \cdot (0 - f) - 1 \cdot (0 - 1) + d(ef - 0) = 1 + def$. By @prop:bry-area-formula the three points are collinear exactly when $def = -1$. This is @thm:cev-menelaus (a).
 :::

@@ -7,7 +7,7 @@ We use the names of Chapter 5. $O$, $G$, $H$ and $R$ are the circumcentre, the c
 ## The circumcircle and the nine-point circle
 
 ::: proposition prop:hmt-euler-nine (The two homotheties of the nine-point circle) {lean="none: G24 writes no Lean; the proof is a computation with position vectors"}
-(a) The homothety with the centre $G$ and the factor $-\tfrac12$ takes $A$, $B$, $C$ to $M_a$, $M_b$, $M_c$, takes $H$ to $O$ and $O$ to $N$, and takes $\Gamma$ to the nine-point circle.
+(a) The homothety with the centre $G$ and the factor $-\tfrac12$ takes $A$, $B$, $C$ to $M_a$, $M_b$, $M_c$. It takes $H$ to $O$, $O$ to $N$, and $\Gamma$ to the nine-point circle.
 
 (b) The homothety with the centre $H$ and the factor $\tfrac12$ takes $O$ to $N$ and $\Gamma$ to the nine-point circle.
 :::
@@ -20,17 +20,11 @@ Take $O$ as the origin. By @prop:tcc-ah-om, $H = A + B + C = 3G$, and $N = \tfra
 (b) The image of $X$ is $\tfrac12 (H + X)$, so $O$ goes to $N$, and @prop:hmt-image (c) gives the circle with the centre $N$ and the radius $\tfrac12 R$.
 :::
 
-Part (a) gives the Euler line of S16 (@thm:ctr-euler-line) once more: the image of $H$ is $O$, so $O - G = -\tfrac12 (H - G)$, and $G$ divides $HO$ in the ratio $2 : 1$. The radii $R$ and $\tfrac12 R$ differ, so by @prop:hmt-two-circles, $G$ and $H$ are the inner and the outer centre of similitude of the two circles.
-
-@fig:hmt-euler shows a triangle with all its angles acute.
-
-::: figure fig:hmt-euler {fig=g24-hmt-euler width=0.55}
-The circumcircle $\Gamma$ and the nine-point circle. The homothety with the centre $G$ and the factor $-\tfrac12$ takes $ABC$ to the medial triangle $M_a M_b M_c$ and $H$ to $O$. The points $O$, $G$, $N$, $H$ lie on the Euler line.
-:::
+The radii $R$ and $\tfrac12 R$ differ, so by @prop:hmt-two-circles, $G$ and $H$ are the inner and the outer centre of similitude of the two circles.
 
 ## The incircle and an excircle
 
-Let the incircle, with the centre $I$ and the radius $r$, touch $BC$ at $D$, and let $D^*$ be the other end of the diameter of the incircle through $D$. Let the excircle opposite $A$ touch $BC$ at $D'$ (@def:tcc-excircle).
+Let the incircle, with the centre $I$ and the radius $r$, touch $BC$ at $D$, and let $D^*$ be the other end of the diameter of the incircle through $D$. Let the excircle opposite $A$ touch $BC$ at $D'$ (@def:tcc-excircle). In this section $I$ is the incentre, not an inner centre of similitude. As in Chapter 5, $s$ is half the perimeter, $K$ is the area, and $I_a$ and $r_a$ are the centre and the radius of the excircle opposite $A$.
 
 ::: proposition prop:hmt-diameter (The diameter of the incircle) {lean="none: G24 writes no Lean; the proof is one homothety and one area formula"}
 (a) The homothety with the centre $A$ and the factor $s/(s - a)$ takes the incircle to the excircle opposite $A$ and $D^*$ to $D'$. So $A$, $D^*$, $D'$ lie on one line, and $D^*$ lies between $A$ and $D'$.
@@ -55,12 +49,12 @@ The homothety with the centre $G$ and the factor $-\tfrac12$ takes the Nagel poi
 :::
 
 ::: proof
-Let $h$ be the homothety. It takes $A$ to $M_a$ (@prop:hmt-euler-nine (a)), so it takes the line $AD'$ to the line through $M_a$ parallel to $AD'$ or equal to it (@prop:hmt-image (b)). By @prop:hmt-diameter (b), this line passes through $I$. The same holds at $B$ and $C$. The three lines $AD'$, $BE'$, $CF'$ are different, since $D'$ is an inner point of $BC$, and they meet only at $N_a$. So their images are three different lines through $I$, and they meet only at $h(N_a)$. Thus $h(N_a) = I$, that is, $I - G = -\tfrac12 (N_a - G)$.
+Let $h$ be the homothety. It takes $A$ to $M_a$ (@prop:hmt-euler-nine (a)), so it takes the line $AD'$ to the line through $M_a$ parallel to $AD'$ or equal to it (@prop:hmt-image (b)). By @prop:hmt-diameter (b), this line passes through $I$. The same holds at $B$ and $C$. The three lines $AD'$, $BE'$, $CF'$ are different. Indeed, $D'$ is an inner point of $BC$, so the line $AD'$ contains neither $B$ nor $C$, and the same holds for the other two. They meet only at $N_a$. So their images are three different lines through $I$, and they meet only at $h(N_a)$. Thus $h(N_a) = I$, that is, $I - G = -\tfrac12 (N_a - G)$.
 
 If $I = G$, the bisector from $A$ is the median, so it meets $BC$ at $M_a$, and the angle bisector theorem (@thm:smr-angle-bisector) gives $c/b = 1$. In the same way $a = c$, so the triangle is equilateral. In an equilateral triangle each bisector is a median, so $I = G$. If $I \ne G$, the formula gives three different points of the line $IG$; if $I = G$, then $N_a = G$ too.
 :::
 
-The line of $I$, $G$ and $N_a$ is the *Nagel line*. On it, $G$ divides $IN_a$ in the ratio $1 : 2$, as $G$ divides $OH$ on the Euler line. @fig:hmt-nagel shows both steps.
+The line of $I$, $G$ and $N_a$ is the *Nagel line*. @fig:hmt-nagel shows both steps.
 
 ::: figure fig:hmt-nagel {fig=g24-hmt-nagel width=0.95}
 (a) The incircle, its diameter $DD^*$, and the excircle opposite $A$. The line $AD^*$ passes through $D'$, and the dashed line $IM_a$ is parallel to it. (b) The lines $AD'$, $BE'$, $CF'$ meet at the Nagel point $N_a$. The points $I$, $G$, $N_a$ lie on one line, with $\lvert GN_a \rvert = 2 \lvert GI \rvert$.

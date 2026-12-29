@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.29pt" height="120.7pt" viewBox="0 0 327.29 120.7">
 <!-- figure g24-hmt-two-circles from figs/G24/g24-hmt-two-circles.py, function two_circles; fig:hmt-two-circles -->
-<metadata id="m3-figure">{"name": "g24-hmt-two-circles", "source": "figs/G24/g24-hmt-two-circles.py", "function": "two_circles", "labels": ["fig:hmt-two-circles"], "sha256": "90213d685dbf6fc69bc8f3e9c43a4e5678fa69e0978eb4a3b6b88617a611901f", "alt": "Two circles side by side, the larger on the left with the centre O_1, the smaller on the right with the centre O_2, and the line of the centres. Two outer common tangents, touching both circles on the same side, meet at the point E on the line of the centres, beyond the smaller circle. Two inner common tangents cross between the circles at the point I on the segment O_1O_2."}</metadata>
+<metadata id="m3-figure">{"name": "g24-hmt-two-circles", "source": "figs/G24/g24-hmt-two-circles.py", "function": "two_circles", "labels": ["fig:hmt-two-circles"], "sha256": "39d4cae04339780a41817197083f73ffb345d706cd489d91775156a2b68de2bb", "alt": "Two circles side by side, the larger on the left with the centre O_1, the smaller on the right with the centre O_2, and the line of the centres. Two outer common tangents, touching both circles on the same side, meet at the point E on the line of the centres, beyond the smaller circle. Two inner common tangents cross between the circles at the point I on the segment O_1O_2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -88,9 +88,9 @@
 <use xlink:href="#glyph-1-0" x="10.365" y="20.027"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="214.129" y="44.926"/>
+<use xlink:href="#glyph-0-3" x="216.08" y="55.646"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="219.37" y="46.805"/>
+<use xlink:href="#glyph-1-1" x="221.321" y="57.524"/>
 </g>
 </svg>

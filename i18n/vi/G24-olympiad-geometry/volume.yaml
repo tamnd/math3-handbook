@@ -15,7 +15,10 @@ chapters:
   - 04-ceva-menelaus
   - 05-triangle-circles
   - 06-homothety-spiral
+  - 07-lengths-sines
+  - 08-complex-coordinates
+  - 09-barycentric
 source: content/G24-olympiad-geometry/volume.yaml
-source_hash: "dfecdad6"
+source_hash: "b6248cb1"
 translator: agent
 reviewed_by: ""

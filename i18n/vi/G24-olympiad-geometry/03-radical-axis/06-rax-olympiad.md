@@ -1,7 +1,7 @@
 ---
 title: "Các bài toán Olympic"
 source: content/G24-olympiad-geometry/03-radical-axis/06-rax-olympiad.md
-source_hash: "0a2fce22"
+source_hash: "df37ea61"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ IMO 1995, Bài 1. Nhờ đường tròn nét đứt đi qua $A$, $M$, $N$, $D$, 
 *Trục đẳng phương.* Theo @thm:rax-radical-axis (b), $XY$ là trục đẳng phương, vuông góc với $AD$ tại $Z$, nên $P$ không nằm trên $AD$. Vì $B$ nằm bên trong $\omega_1$ và nằm trên $\omega_2$, hai phương tích của nó khác nhau, và $Z \ne B$. Theo cùng cách đó, $Z \ne C$. Vậy $CP$ không vuông góc với $AC$, nó không phải là tiếp tuyến, và $M \ne C$. Ta cũng có $M \ne A$, vì $P$ không nằm trên $CA$. Vậy $M$ không nằm trên $AD$, và theo cùng cách đó, $N \ne B$ và $N$ không nằm trên $AD$. Nếu $M = N$ thì điểm này nằm trên cả hai đường tròn, nên nó là $X$ hoặc $Y$. Nó nằm trên $CP$ và trên $XY$, và hai đường thẳng này khác nhau vì $Z \ne C$. Vậy nó là $P$, điều này sai. Do đó $M \ne N$.
 
 *Hai đường tròn đi qua bốn điểm.* Hai đường thẳng $CM$ và $BN$ cắt nhau tại $P$, và $\overline{PC} \cdot \overline{PM} = \operatorname{pow}(P, \omega_1) = \operatorname{pow}(P, \omega_2) = \overline{PB} \cdot \overline{PN}$. Theo @thm:rax-power-converse, $B$, $C$, $M$, $N$ cùng nằm trên một đường tròn. Theo @cor:cir-semicircle, $MA \perp MC$ và $NB \perp ND$. Dùng @thm:dan-concyclic cho đường tròn này, ta được
-$$ \measuredangle AMN \equiv \measuredangle(MA, MC) + \measuredangle CMN \equiv 90^\circ + \measuredangle CBN , \qquad \measuredangle ADN \equiv \measuredangle(DB, BN) + \measuredangle(BN, DN) \equiv \measuredangle CBN + 90^\circ . $$
+$$ \begin{aligned} \measuredangle AMN &\equiv \measuredangle(MA, MC) + \measuredangle CMN \equiv 90^\circ + \measuredangle CBN , \\ \measuredangle ADN &\equiv \measuredangle(DB, BN) + \measuredangle(BN, DN) \equiv \measuredangle CBN + 90^\circ . \end{aligned} $$
 Nếu $M$ nằm trên $AN$ thì $\measuredangle ADN \equiv \measuredangle AMN \equiv 0^\circ$, và $N$ sẽ nằm trên $AD$. Điểm $D$ cũng không nằm trên $AN$, vì $N$ không nằm trên $AD$. Vậy @thm:dan-concyclic cho một đường tròn $\omega_3$ đi qua $A$, $M$, $N$, $D$.
 
 *Tâm đẳng phương.* Các tâm của $\omega_1$ và $\omega_2$ nằm trên $AD$. Nếu tâm của $\omega_3$ cũng nằm trên $AD$ thì nó là trung điểm của $AD$, và $MD \perp MA$ theo @cor:cir-semicircle. Khi đó $MD$ và $MC$ là cùng một đường thẳng, và $C = D$. Vậy ba tâm không thẳng hàng. Các trục đẳng phương của ba cặp đường tròn là $XY$, $AM$ và $DN$, theo @thm:rax-radical-axis (b), và chúng cắt nhau tại một điểm theo @thm:rax-radical-centre (a).

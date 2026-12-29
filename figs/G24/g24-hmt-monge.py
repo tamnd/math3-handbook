@@ -41,7 +41,7 @@ u = (s[-1] - s[0]) / dist(s[0], s[-1])
 
 ALT = ("Three circles of different sizes: a large one at the lower left, a middle one at the right, a small one "
        "at the top. For each pair, two thin lines touch both circles on the same side and meet at a point beyond "
-       "the smaller circle. The circles are named omega_1, omega_2, omega_3. The three meeting points E_12, E_23 and E_31 lie on one dashed line at the upper right.")
+       "the smaller circle. The circles are named omega_1, omega_2, omega_3. The three meeting points E_12, E_23 and E_31 lie on one dashed line that falls from the upper left to the right.")
 
 
 @figure("g24-hmt-monge", size=(3.6, 3.0), alt=ALT)
@@ -53,6 +53,6 @@ def monge(cv):
         cv.label(O + r * np.array([np.cos(np.radians(LAB[k])), np.sin(np.radians(LAB[k]))]), f"\\omega_{k + 1}",
                  pos=LAB[k])
     for X, P in TANG:
-        cv.segment(P - 0.1 * (X - P), X, color="muted", width=0.5)
+        cv.segment(P - 0.03 * (X - P), X, color="muted", width=0.5)
     for X, n, p in zip(CENTRES, ("E_{12}", "E_{23}", "E_{31}"), (0, 90, 45)):
         cv.point(X, n, pos=p)

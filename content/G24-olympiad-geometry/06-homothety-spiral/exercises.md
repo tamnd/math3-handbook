@@ -7,7 +7,7 @@ The homothety $h$ has the centre $(2, 1)$ and the factor $3$. Find $h(4, -1)$, t
 :::
 
 ::: exercise exr:hmt-two-homotheties {level=1}
-On the complex line, $h_1$ has the centre $0$ and the factor $2$, and $h_2$ has the centre $3$ and the factor $-\tfrac12$. Find $h_2 \circ h_1$ and $h_1 \circ h_2$. Then do the same with the factor $\tfrac12$ for $h_2$.
+In the complex plane, $h_1$ has the centre $0$ and the factor $2$, and $h_2$ has the centre $3$ and the factor $-\tfrac12$. Find $h_2 \circ h_1$ and $h_1 \circ h_2$. Then do the same with the factor $\tfrac12$ for $h_2$.
 :::
 
 ::: exercise exr:hmt-centres-numbers {level=1}
@@ -50,8 +50,8 @@ Prove both parts of @thm:hmt-monge with @prop:hmt-composition and no Menelaus.
 Two circles $\omega_1$ and $\omega_2$ with the centres $O_1 \ne O_2$ meet at $A$ and $B$. A line through $A$, not the line $AB$ and not a tangent, meets $\omega_1$ again at $P$ and $\omega_2$ again at $Q$. Prove that the spiral similarity $f$ with the centre $B$ that takes $O_1$ to $O_2$ takes $P$ to $Q$. Deduce that $\lvert PQ \rvert \le 2 \lvert O_1 O_2 \rvert$.
 :::
 
-::: exercise exr:hmt-quadrilateral {level=3}
-On the sides of a counterclockwise quadrilateral $ABCD$, draw squares outward, with the centres $P$ on $AB$, $Q$ on $BC$, $R$ on $CD$ and $S$ on $DA$. Prove that $s - q = i(r - p)$. So $PR$ and $QS$ have the same length, and they are perpendicular when $P \ne R$.
+::: exercise exr:hmt-triangle-squares {level=3}
+On the sides $AB$ and $AC$ of a triangle $ABC$, draw the squares $ABDE$ and $ACFG$ outside the triangle. Prove that a quarter turn about $A$ takes the segment $EC$ to the segment $BG$, so that $\lvert CE \rvert = \lvert BG \rvert$ and $CE \perp BG$. Prove that the lines $BG$ and $CE$ meet on the circumcircles of both squares. Where do they meet when the angle at $A$ is right?
 :::
 
 ::: exercise exr:hmt-cyclic-miquel {level=4}
@@ -59,14 +59,14 @@ The quadrilateral $ABCD$ has a circumcircle with the centre $O$ and no two paral
 :::
 
 ::: exercise exr:hmt-imo1981 {level=4 source=imo1981}
-(IMO 1981, Problem 5.) Three congruent circles have a common point $O$ and lie inside a given triangle. Each circle touches a pair of sides of the triangle. Prove that the incenter and the circumcenter of the triangle and the point $O$ are collinear.
+(IMO 1981, Problem 5.) Three different circles with equal radii lie inside a triangle and pass through one point $O$. Each of them touches two sides of the triangle. Prove that $O$, the incentre and the circumcentre of the triangle lie on one line.
 :::
 
 ::: exercise exr:hmt-imo1983 {level=4 source=imo1983}
-(IMO 1983, Problem 2.) Let $A$ be one of the two distinct points of intersection of two unequal coplanar circles $C_1$ and $C_2$ with centers $O_1$ and $O_2$, respectively. One of the common tangents to the circles touches $C_1$ at $P_1$ and $C_2$ at $P_2$, while the other touches $C_1$ at $Q_1$ and $C_2$ at $Q_2$. Let $M_1$ be the midpoint of $P_1Q_1$, and $M_2$ be the midpoint of $P_2Q_2$. Prove that $\angle O_1AO_2 = \angle M_1AM_2$.
+(IMO 1983, Problem 2.) The circles $C_1$ and $C_2$ have the centres $O_1$ and $O_2$ and different radii. They meet at two points, and $A$ is one of them. One common tangent touches $C_1$ at $P_1$ and $C_2$ at $P_2$. The other touches $C_1$ at $Q_1$ and $C_2$ at $Q_2$. Let $M_1$ and $M_2$ be the midpoints of $P_1Q_1$ and $P_2Q_2$. Prove that $\angle O_1AO_2 = \angle M_1AM_2$.
 :::
 
 ## Talk about it
 
 - A homothety keeps each direction, and a spiral similarity turns each direction by one angle. Which problems of this chapter had parallel lines, and which had equal angles at a point?
-- @thm:hmt-spiral-centre needs cases for touching circles. Would a figure ever show them? Discuss what a proof loses when it draws only the usual case.
+- Would a figure ever show the touching circles of @thm:hmt-spiral-centre? Discuss what a proof loses when it draws only the usual case.

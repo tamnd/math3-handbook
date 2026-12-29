@@ -5,10 +5,7 @@ title: Summary
 1. The normalized coordinates of $P$ are the area ratios $[PBC]/[ABC]$, $[APC]/[ABC]$, $[ABP]/[ABC]$. Their signs tell the sides of the side lines. A triple $(x : y : z)$ with a sum that is not $0$ names the same point after division by the sum.
 2. The centres of the triangle have short triples, and the Conway numbers $S_A$, $S_B$, $S_C$ make $H$ and $O$ short.
 3. Three points are collinear, or three lines meet or are parallel, exactly when a determinant is $0$. Ceva's theorem and Menelaus's theorem become one determinant each.
-4. A displacement has the sum $0$, and its squared length is $-a^2 d_2 d_3 - b^2 d_3 d_1 - c^2 d_1 d_2$.
-5. A circle is fixed by the powers $u$, $v$, $w$ of the vertices, and the radical axis of two circles is linear.
-6. The isogonal conjugate of $(p : q : r)$ is $(a^2/p : b^2/q : c^2/r)$, and it fails exactly on the circumcircle.
-7. Coordinates work best when most points are vertices, centres or points of the side lines.
+4. Coordinates work best when most points are vertices, centres or points of the side lines.
 
 ## Theorems of this chapter
 
@@ -24,7 +21,7 @@ title: Summary
 | circles | a circle is @eq:bry-circle, with the powers of the vertices | @thm:bry-circle |
 | named circles | the powers for the circumcircle, the incircle and the nine-point circle | @cor:bry-circles-named |
 | radical axis | $(u - u')x + (v - v')y + (w - w')z = 0$ | @cor:bry-radical-axis |
-| isogonal conjugate | $P^* = (a^2/p : b^2/q : c^2/r)$ for $P$ off $\Gamma$ | @prop:bry-isogonal |
+| isogonal conjugate | $P^* = (a^2/p : b^2/q : c^2/r)$ for $P$ off the side lines and off $\Gamma$ | @prop:bry-isogonal |
 | incircle and nine-point circle | the radical axis is $\sum (a - b)(a - c)\, x = 0$ | @prop:bry-incircle-nine-point |
 
 ## Symbols

@@ -25,7 +25,7 @@ Show that $O$, $G$, $H$ are collinear: the row of $O$ in the determinant is $\si
 :::
 
 ::: exercise exr:bry-nagel-line {level=2}
-Show that $N_a = 3G - 2I$ for the normalized triples. Compare with @thm:hmt-nagel-line.
+Show that $N_a = 3G - 2I$ for the normalized triples. If you have read Chapter 6, compare with @thm:hmt-nagel-line.
 :::
 
 ::: exercise exr:bry-bisector-length {level=2}
@@ -65,7 +65,7 @@ Prove @thm:cev-newton-line by coordinates. Take three of the four lines as the s
 :::
 
 ::: exercise exr:bry-imo1991 {level=4 source=imo1991}
-(IMO 1991, Problem 1 [@imo1991].) Let $I$ be the incentre of the triangle $ABC$, and let the bisectors of the angles $A$, $B$, $C$ meet the opposite sides at $A'$, $B'$, $C'$. Prove that
+(IMO 1991, Problem 1 [@imo1991].) Let $I$ be the incentre of the triangle $ABC$. The bisectors of the angles $A$, $B$, $C$ meet the opposite sides at $A'$, $B'$, $C'$. Prove that
 $$ \frac14 < \frac{\lvert AI \rvert \cdot \lvert BI \rvert \cdot \lvert CI \rvert}{\lvert AA' \rvert \cdot \lvert BB' \rvert \cdot \lvert CC' \rvert} \le \frac{8}{27} . $$
 :::
 

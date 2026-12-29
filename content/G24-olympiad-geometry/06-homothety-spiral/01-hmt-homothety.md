@@ -38,10 +38,8 @@ Let $h$ be the homothety with the centre $O$ and the factor $k$, and write $X'$ 
 
 (c) By (a), $\lvert P'X' \rvert = \lvert k \rvert \rho$ exactly when $\lvert PX \rvert = \rho$, and every point is an image.
 
-(d) By (a), the bracket of @lem:dan-orientation gives $[Y' - X', Z' - X'] = k^2 [Y - X, Z - X]$, and $k^2 > 0$. By (b) and @thm:ppl-parallel, the lines $Y'X'$ and $Y'Z'$ have the inclinations of $YX$ and $YZ$. The sides are proportional by (a), so @thm:smr-sss gives the equal angles.
+(d) Let $[U, V] = U_x V_y - U_y V_x$ be the bracket from the proof of @lem:dan-orientation. By (a), $[Y' - X', Z' - X'] = k^2 [Y - X, Z - X]$, and $k^2 > 0$. By (b), the lines $Y'X'$ and $Y'Z'$ are parallel or equal to $YX$ and $YZ$, so they have the same inclinations (@prop:dan-laws (iii)). The sides are proportional by (a), so @thm:smr-sss gives the equal angles.
 :::
-
-By (d), the factor $-1$ turns a triangle through a half turn and does not reflect it.
 
 ## Two homotheties in a row
 
@@ -65,11 +63,11 @@ Expand: $f(X) = O_2 + k_2\big(O_1 + k_1(X - O_1) - O_2\big) = k_1 k_2 X + k_2(1 
 (b) Now $k_2(1 - k_1) = k_2 - 1$, so $f(X) = X + (1 - k_2)(O_2 - O_1)$, and $k_2 = 1$ exactly when $k_1 = 1$.
 :::
 
-For example, two half turns about $O_1$ and $O_2$ give the translation by $2(O_2 - O_1)$. @exr:hmt-monge-again uses (a) for three circles.
+@exr:hmt-monge-again uses (a) for three circles.
 
 ## Two triangles with parallel sides
 
-A homothety or a translation takes a triangle to a triangle with parallel sides. The converse holds with no exception.
+A homothety or a translation takes a triangle to a triangle whose side lines are parallel or equal to its own.
 
 ::: theorem thm:hmt-parallel-triangles (Triangles with parallel sides) {lean="none: G24 writes no Lean; the proof is linear algebra in the plane"}
 Let $ABC$ and $A'B'C'$ be triangles, and let each side line $A'B'$, $B'C'$, $C'A'$ be parallel to or equal to the side line $AB$, $BC$, $CA$. Then there is a number $k \ne 0$ with
@@ -82,14 +80,12 @@ and exactly one homothety or translation $f$ takes $A$, $B$, $C$ to $A'$, $B'$, 
 :::
 
 ::: proof
-By @thm:ppl-parallel and @lem:dan-direction (a), $B' - A' = \lambda (B - A)$, $C' - B' = \mu (C - B)$ and $A' - C' = \nu (A - C)$, with $\lambda$, $\mu$, $\nu$ not $0$. Add the three equations and put $u = B - A$, $v = C - A$:
+Parallel or equal lines have the same inclination (@prop:dan-laws (iii)), so by @lem:dan-direction (a), $B' - A' = \lambda (B - A)$, $C' - B' = \mu (C - B)$ and $A' - C' = \nu (A - C)$, with $\lambda$, $\mu$, $\nu$ not $0$. Add the three equations and put $u = B - A$, $v = C - A$:
 $$ 0 = \lambda u + \mu (v - u) - \nu v = (\lambda - \mu)\,u + (\mu - \nu)\,v . $$
 As $ABC$ is a triangle, $u$ and $v$ are not parallel, so $\lambda = \mu = \nu = k$.
 
 Let $f(X) = A' + k(X - A)$. Then $f(A) = A'$, $f(B) = B'$ and $f(C) = A' - (A' - C') = C'$. For $k = 1$ this is (a). For $k \ne 1$, $(1 - k)O + kX = f(X)$, so $f$ is the homothety of (b), and $X' - O = k(X - O)$ puts $O$ on the line $XX'$. A homothety or a translation has the form $X \mapsto kX + c$; the images of $A$ and $B$ fix $k$ and then $c = A' - kA$. So $f$ is unique.
 :::
-
-No special position needs a separate proof. If $A = A'$, the centre is $A$. If $A'$ and $B'$ are on the line $AB$, the lines $AB$ and $A'B'$ are equal, and the proof does not change.
 
 ::: check chk:hmt-homothety
 1. The homothety with the centre $(1, 0)$ and the factor $-2$ takes $(2, 3)$ to which point?

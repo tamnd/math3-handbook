@@ -10,4 +10,4 @@ The two problems of @sec:bry-choice come from the papers of 2014 and 2013 [@imo2
 
 ## Where it goes
 
-G2 Chapter 5 defines barycentric coordinates in an affine space of any dimension and over other fields. There the theorems of Ceva and Menelaus come from affine maps, without areas. Chapter 12 proves Feuerbach's theorem twice. The second proof starts from the radical axis of @prop:bry-incircle-nine-point and finds the point where it touches the incircle.
+G2 Chapter 5 defines barycentric coordinates in an affine space of any dimension and over other fields. There the theorems of Ceva and Menelaus are also proved with these coordinates, but without areas. Chapter 12 proves Feuerbach's theorem twice. The second proof starts from the radical axis of @prop:bry-incircle-nine-point and finds the point where it touches the incircle.

@@ -6,7 +6,7 @@ A line has an equation of degree $1$. A circle needs degree $2$, and the distanc
 
 ## The equation of a circle
 
-::: theorem thm:bry-circle (The equation of a circle) {lean="none: G24 writes no Lean; the equation of a circle in barycentric coordinates is not in Mathlib"}
+::: theorem thm:bry-circle (The equation of a circle) {lean="none: G24 writes no Lean; Mathlib has eq:bry-leibniz as EuclideanGeometry.dist_affineCombination_const_sq, but not this equation"}
 (a) Let $\Gamma$ be a circle, and let $u$, $v$, $w$ be the powers of $A$, $B$, $C$ with respect to $\Gamma$. For each normalized point $P = (x, y, z)$,
 $$ \operatorname{pow}(P, \Gamma) = ux + vy + wz - (a^2 yz + b^2 zx + c^2 xy) . $$
 So a point $(x : y : z)$ is on $\Gamma$ exactly when
@@ -60,7 +60,7 @@ No case is needed for a right or an obtuse triangle. If $\angle A = 90^\circ$, t
 @fig:bry-circles shows the three circles.
 
 ::: figure fig:bry-circles {fig=g24-bry-circles width=0.6}
-The circumcircle, the incircle and the nine-point circle of a triangle. The tangent segment $AE$ to the incircle has the length $s - a$, so the power of $A$ is $(s - a)^2$.
+The circumcircle, the incircle and the nine-point circle of a triangle. The tangent segment $AE$ to the incircle has the length $s - a$, so the power of $A$ is $(s - a)^2$. The nine-point circle is the green one, through the midpoints of the sides.
 :::
 
 ## The radical axis

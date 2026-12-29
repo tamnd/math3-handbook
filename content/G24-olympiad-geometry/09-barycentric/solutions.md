@@ -27,13 +27,13 @@ title: Solutions
 
 ::: answer chk:bry-conjugates
 1. The Gergonne point is inside, so it is off the side lines and off $\Gamma$. Its conjugate is $\bigl( a^2 (s - a) : b^2 (s - b) : c^2 (s - c) \bigr)$.
-2. With $x = 0$, the equation $c^2 y + b^2 z = 0$ gives $(0 : b^2 : -c^2)$, with the sum $b^2 - c^2$. For $b = c$ the sum is $0$, and the tangent is parallel to $BC$.
-3. The coefficients are $(a - b)^2$, $0$, $0$, so the axis is $x = 0$, the line $BC$. Both circles pass through $M_a$: the incircle touches $BC$ at $D = M_a$ (@prop:tcc-touch-points), and $M_a$ is one of the nine points.
+2. With $x = 0$, the equation $c^2 y + b^2 z = 0$ gives the triple $(0, b^2, -c^2)$, with the sum $b^2 - c^2$. If $b \ne c$, the point is $(0 : b^2 : -c^2)$. For $b = c$ the sum is $0$, and the tangent is parallel to $BC$.
+3. The coefficients are $(a - b)^2$, $0$, $0$, so the axis is $x = 0$, the line $BC$. Both circles pass through $M_a$: the incircle touches $BC$ at $D = M_a$ (@prop:tcc-touch-points), and $M_a$ is one of the nine points. Both centres are on the axis of symmetry, which is perpendicular to $BC$ at $M_a$. So both circles touch $BC$ at $M_a$, and $BC$ is the radical axis.
 :::
 
 ::: answer chk:bry-choice
 1. The triple $(-196, 450, 338)$ has the sum $592$, so $S = (-\tfrac{49}{148}, \tfrac{225}{296}, \tfrac{169}{296})$.
-2. With $y = 0$, the equation $2c^2 x + a^2 z = 0$ gives $(a^2 : 0 : -2c^2)$. The sum $a^2 - 2c^2$ is $0$ exactly when $a^2 = 2c^2$, and then $BM$ is parallel to $AC$.
+2. With $y = 0$, the equation $2c^2 x + a^2 z = 0$ gives the triple $(a^2, 0, -2c^2)$. If $a^2 \ne 2c^2$, its sum is not $0$, and the point is $(a^2 : 0 : -2c^2)$. If $a^2 = 2c^2$, the sum is $0$, and $BM$ is parallel to $AC$.
 :::
 
 ## Solutions to the exercises
@@ -61,7 +61,7 @@ As $a^2 = S_B + S_C$, the first entry of $O$ is $S_A S_B + S_A S_C = \sigma - S_
 :::
 
 ::: solution exr:bry-nagel-line
-The normalized triple of $N_a$ is $\tfrac1s (s - a, s - b, s - c) = (1, 1, 1) - \tfrac1s (a, b, c)$. This is $3G - 2I$, since $G = \tfrac13 (1, 1, 1)$ and $I = \tfrac{1}{2s} (a, b, c)$. So $N_a - G = -2(I - G)$, as in @thm:hmt-nagel-line.
+The normalized triple of $N_a$ is $\tfrac1s (s - a, s - b, s - c) = (1, 1, 1) - \tfrac1s (a, b, c)$. This is $3G - 2I$, since $G = \tfrac13 (1, 1, 1)$ and $I = \tfrac{1}{2s} (a, b, c)$. So $N_a - G = -2(I - G)$. If you have read Chapter 6, compare with @thm:hmt-nagel-line.
 :::
 
 ::: solution exr:bry-bisector-length
@@ -77,11 +77,11 @@ With $x = 0$ the equation is $-a^2 yz + \bigl( (s - b)^2 y + (s - c)^2 z \bigr)(
 :::
 
 ::: solution exr:bry-excircle
-Let $E_a$, $F_a$, $D_a$ be the touch points on the lines $CA$, $AB$, $BC$. As in the proof of @cor:bry-circles-named (b), the power of a vertex is the square of its tangent length. By @prop:tcc-tangent-lengths these are $\lvert AE_a \rvert = s$, $\lvert BD_a \rvert = s - c$, $\lvert CD_a \rvert = s - b$.
+Let $E_a$ and $D'$ be the touch points on the lines $CA$ and $BC$. As in the proof of @cor:bry-circles-named (b), the power of a vertex is the square of its tangent length. By @prop:tcc-tangent-lengths these are $\lvert AE_a \rvert = s$, $\lvert BD' \rvert = s - c$, $\lvert CD' \rvert = s - b$.
 :::
 
 ::: solution exr:bry-line-oi
-By @prop:bry-line (c), the first coefficient of the line through $I = (a : b : c)$ and $O = (a^2 S_A : b^2 S_B : c^2 S_C)$ is $bc(c S_C - b S_B)$. Now
+The points $O$ and $I$ are different, since the triangle is not equilateral (@thm:tcc-euler-relation (c)). By @prop:bry-line (c), the first coefficient of the line through $I = (a : b : c)$ and $O = (a^2 S_A : b^2 S_B : c^2 S_C)$ is $bc(c S_C - b S_B)$. Now
 $$ 2(c S_C - b S_B) = (c - b) a^2 + b^3 - c^3 + bc(b - c) = (b - c) \bigl( (b + c)^2 - a^2 \bigr) , $$
 and $(b + c)^2 - a^2 = 4s(s - a)$. So the coefficient is $2s \cdot bc(b - c)(s - a)$. The other two follow by the cyclic shift. For $b = c \ne a$ the line is $ab(a - b)(s - b)(z - y) = 0$, that is $y = z$, the axis of the triangle.
 :::
@@ -97,15 +97,15 @@ $D = (0 : s - c : s - b)$, $E = (s - c : 0 : s - a)$, $F = (s - b : s - a : 0)$,
 :::
 
 ::: solution exr:bry-symmedian-squares
-By @thm:bry-areas and the sign rule, $d_a = 2Kx/a$, $d_b = 2Ky/b$, $d_c = 2Kz/c$ for the normalized $(x, y, z)$. So $a d_a + b d_b + c d_c = 2K(x + y + z) = 2K$. Then the Lagrange identity gives
+By @thm:bry-areas and the sign rule, $d_a = 2Kx/a$, $d_b = 2Ky/b$, $d_c = 2Kz/c$ for the normalized $(x, y, z)$. So $a d_a + b d_b + c d_c = 2K(x + y + z) = 2K$. Expand both sides to check that
 $$ \begin{aligned} &(a^2 + b^2 + c^2)(d_a^2 + d_b^2 + d_c^2) - (a d_a + b d_b + c d_c)^2 \\ &\quad = (a d_b - b d_a)^2 + (b d_c - c d_b)^2 + (c d_a - a d_c)^2 . \end{aligned} $$
 The right side is at least $0$, so $d_a^2 + d_b^2 + d_c^2 \ge 4K^2/(a^2 + b^2 + c^2)$. Equality holds exactly when $d_a : d_b : d_c = a : b : c$, that is when $x : y : z = a^2 : b^2 : c^2$. This is the symmedian point (@prop:bry-centres).
 :::
 
 ::: solution exr:bry-newton-line
-The fourth line meets $BC$, $CA$, $AB$ at $(0 : r : -q)$, $(-r : 0 : p)$, $(q : -p : 0)$. It passes through no vertex and is parallel to no side, so $p$, $q$, $r$ are different and not $0$. The midpoints of the diagonals are $(r - q : r : -q)$, $(-r : p - r : p)$, $(q : -p : q - p)$. The three rows add up to $(0, 0, 0)$. So the rows are linearly dependent, the determinant is $0$, and the midpoints are collinear by @prop:bry-area-formula.
+The fourth line passes through no vertex and is parallel to no side, so $p$, $q$, $r$ are different and not $0$. It meets $BC$, $CA$, $AB$ at $(0 : r : -q)$, $(-r : 0 : p)$, $(q : -p : 0)$. The midpoints of the diagonals are $(r - q : r : -q)$, $(-r : p - r : p)$, $(q : -p : q - p)$. The three rows add up to $(0, 0, 0)$. So the first row is minus the sum of the two others. As in @exr:bry-euler-line, the determinant splits into two determinants with two equal rows. So it is $0$, and the midpoints are collinear by @prop:bry-area-formula.
 :::
 
 ::: hint exr:bry-imo1991
-By @eq:bry-foot, $A' = (0 : b : c)$, and $I = (aA + (b + c)A')/(a + b + c)$. So $\lvert AI \rvert / \lvert AA' \rvert = (b + c)/(2s)$. The three ratios add up to $2$, and each is more than $\tfrac12$ by the triangle inequality. The AM-GM inequality gives the upper bound. For the lower bound, write the ratios as $\tfrac12 + \alpha$, $\tfrac12 + \beta$, $\tfrac12 + \gamma$ with $\alpha + \beta + \gamma = \tfrac12$, and expand the product. Equality on the right holds for the equilateral triangle.
+By @eq:bry-foot, $A' = (0 : b : c)$, and $I = (aA + (b + c)A')/(a + b + c)$. So $\lvert AI \rvert / \lvert AA' \rvert = (b + c)/(2s)$. The three ratios add up to $2$, and each is more than $\tfrac12$ by the triangle inequality. The mean inequality for three numbers (@thm:ieq-mean-three) gives the upper bound. For the lower bound, write the ratios as $\tfrac12 + \alpha$, $\tfrac12 + \beta$, $\tfrac12 + \gamma$ with $\alpha + \beta + \gamma = \tfrac12$, and expand the product. Equality on the right holds for the equilateral triangle.
 :::

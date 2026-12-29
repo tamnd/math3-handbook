@@ -17,7 +17,7 @@ from g24kit import centroid, orient, pt, reflect  # noqa: E402
 from mhb.figlib import figure  # noqa: E402
 
 A, B, C = pt(1.05, 1.7), pt(0.0, 0.0), pt(2.5, 0.0)
-P = pt(1.3, 0.62)
+P = pt(0.95, 0.6)
 G = centroid(A, B, C)
 
 
@@ -53,19 +53,20 @@ ALT = ("Two panels. (a) A triangle ABC with a point P inside it, joined to the t
 
 @figure("g24-bry-areas", size=(4.8, 2.2), panels=2, alt=ALT)
 def areas(a, b):
-    a.region([P, B, C], color="series1")
-    a.region([A, P, C], color="series2")
-    a.region([A, B, P], color="series3")
-    a.polygon([A, B, C], color="ink", width=1.1)
-    for V in (A, B, C):
-        a.segment(P, V, color="ink", width=0.6)
-    a.label(0.3 * P + 0.35 * (B + C), "xK", pos="center")
-    a.label(0.3 * P + 0.35 * (A + C), "yK", pos="center")
-    a.label(0.3 * P + 0.35 * (A + B), "zK", pos="center")
-    a.point(A, "A", pos=90)
-    a.point(B, "B", pos=200)
-    a.point(C, "C", pos=-20)
-    a.point(P, "P", pos=180)
+    A1, B1, C1, P1 = (1.6 * V for V in (A, B, C, P))
+    a.region([P1, B1, C1], color="series1")
+    a.region([A1, P1, C1], color="series2")
+    a.region([A1, B1, P1], color="series3")
+    a.polygon([A1, B1, C1], color="ink", width=1.1)
+    for V in (A1, B1, C1):
+        a.segment(P1, V, color="ink", width=0.6)
+    a.label(0.3 * P1 + 0.35 * (B1 + C1), "xK", pos="center")
+    a.label(0.3 * P1 + 0.35 * (A1 + C1), "yK", pos="center")
+    a.label(0.3 * P1 + 0.35 * (A1 + B1), "zK", pos="center")
+    a.point(A1, "A", pos=90)
+    a.point(B1, "B", pos=200)
+    a.point(C1, "C", pos=-20)
+    a.point(P1, "P", pos=35)
     a.caption = "three areas"
     b.view(-1.15, 3.65, -0.95, 2.75)
     for X, Y in ((B, C), (C, A), (A, B)):

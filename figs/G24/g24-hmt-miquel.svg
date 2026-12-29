@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.54pt" height="233.54pt" viewBox="0 0 233.54 233.54">
 <!-- figure g24-hmt-miquel from figs/G24/g24-hmt-miquel.py, function miquel; fig:hmt-miquel -->
-<metadata id="m3-figure">{"name": "g24-hmt-miquel", "source": "figs/G24/g24-hmt-miquel.py", "function": "miquel", "labels": ["fig:hmt-miquel"], "sha256": "a0d2a187af03b7846d5b2e1e265b613258d7316d9a7038bf26efc038f1bba407", "alt": "Four points A, B, C, D. The lines AB and CD meet at X on the right, and the lines AC and BD meet at Y at the top. Four circles are drawn, through X, A, C, through X, B, D, through Y, A, B and through Y, C, D. All four pass through one point M at the upper right, the Miquel point."}</metadata>
+<metadata id="m3-figure">{"name": "g24-hmt-miquel", "source": "figs/G24/g24-hmt-miquel.py", "function": "miquel", "labels": ["fig:hmt-miquel"], "sha256": "d0131fa45724659f207782c5a6386e65253c620b898e6376c483befeb577e1ef", "alt": "Four points A, B, C, D. The lines AB and CD meet at X on the right, and the lines AC and BD meet at Y at the top. Four circles are drawn, through X, A, C, through X, B, D, through Y, A, B and through Y, C, D. All four pass through one point M at the upper right, the Miquel point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -42,9 +42,9 @@
 <path fill="none" stroke-width="0.598" stroke="#6e962c" stroke-miterlimit="10" d="M 178.27 -103.01 C 178.27 -54.98 139.34 -16.05 91.3 -16.05 C 43.28 -16.05 4.34 -54.98 4.34 -103.01 C 4.34 -151.04 43.28 -189.98 91.3 -189.98 C 139.34 -189.98 178.27 -151.04 178.27 -103.01 Z M 178.27 -103.01 " transform="matrix(0.998, 0, 0, -0.998, -2.042, 2.29)"/>
 <path fill="none" stroke-width="0.598" stroke="#6e962c" stroke-miterlimit="10" d="M 169.26 -58.48 C 169.26 -26.18 143.08 0 110.78 0 C 78.48 0 52.3 -26.18 52.3 -58.48 C 52.3 -90.78 78.48 -116.96 110.78 -116.96 C 143.08 -116.96 169.26 -90.78 169.26 -58.48 Z M 169.26 -58.48 " transform="matrix(0.998, 0, 0, -0.998, -2.042, 2.29)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 26.56 -175.24 L 221.95 -175.24 " transform="matrix(0.998, 0, 0, -0.998, -2.042, 2.29)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 35.15 -68.43 L 220.51 -184.54 " transform="matrix(0.998, 0, 0, -0.998, -2.042, 2.29)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 35.15 -68.43 L 210.13 -178.02 " transform="matrix(0.998, 0, 0, -0.998, -2.042, 2.29)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 40.42 -190.83 L 69.67 -3.85 " transform="matrix(0.998, 0, 0, -0.998, -2.042, 2.29)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 146.98 -190.83 L 59.98 -3.85 " transform="matrix(0.998, 0, 0, -0.998, -2.042, 2.29)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 141.19 -178.36 L 59.98 -3.85 " transform="matrix(0.998, 0, 0, -0.998, -2.042, 2.29)"/>
 <path fill="#1f2328" d="M 42.43 177.18 C 42.43 176.25 41.67 175.5 40.73 175.5 C 39.8 175.5 39.04 176.25 39.04 177.18 C 39.04 178.12 39.8 178.88 40.73 178.88 C 41.67 178.88 42.43 178.12 42.43 177.18 Z M 42.43 177.18 "/>
 <path fill="#1f2328" d="M 139.12 177.18 C 139.12 176.25 138.37 175.5 137.43 175.5 C 136.5 175.5 135.74 176.25 135.74 177.18 C 135.74 178.12 136.5 178.88 137.43 178.88 C 138.37 178.88 139.12 178.12 139.12 177.18 Z M 139.12 177.18 "/>
 <path fill="#1f2328" d="M 56.91 84.5 C 56.91 83.57 56.15 82.81 55.22 82.81 C 54.29 82.81 53.53 83.57 53.53 84.5 C 53.53 85.44 54.29 86.2 55.22 86.2 C 56.15 86.2 56.91 85.44 56.91 84.5 Z M 56.91 84.5 "/>
@@ -59,16 +59,16 @@
 <use xlink:href="#glyph-0-1" x="134.811" y="187.947"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="45.002" y="93.469"/>
+<use xlink:href="#glyph-0-2" x="44.718" y="87.799"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="99.386" y="128.14"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="206.57" y="187.495"/>
+<use xlink:href="#glyph-0-4" x="200.646" y="187.834"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="55.318" y="18.348"/>
+<use xlink:href="#glyph-0-5" x="55.006" y="23.735"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="170.668" y="62.079"/>

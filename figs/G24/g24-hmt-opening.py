@@ -53,7 +53,7 @@ def opening(cv):
     cv.point(T, "T", pos=125)
     cv.point(P, "P", pos=-80)
     cv.point(A, "A", pos=180)
-    cv.point(B, "B", pos=0)
+    cv.point(B, "B", pos=60)
     cv.point(M, "M", pos=-60)
     cv.label(on_circle((O, R), 40.0), r"\Gamma", pos=40)
     cv.label(on_circle((Q, r), 230.0), r"\omega", pos=230)

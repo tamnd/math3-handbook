@@ -1,0 +1,12 @@
+key: klivansodonnellservedio2004
+type: article
+authors: [Adam R. Klivans, Ryan O'Donnell, Rocco A. Servedio]
+title: "Learning intersections and thresholds of halfspaces"
+journal: Journal of Computer and System Sciences
+volume: 68
+number: 4
+year: 2004
+pages: 808-840
+doi: 10.1016/j.jcss.2003.11.002
+open: false
+note: "Uses bounds on noise sensitivity to learn functions of a few halfspaces under the uniform distribution."

@@ -26,7 +26,7 @@ $$ S = (-a^2 : 2b^2 : 2c^2) , $$
 because the sum $2b^2 + 2c^2 - a^2$ is positive: $a < b + c$ gives $a^2 < (b + c)^2 \le 2(b^2 + c^2)$. Finally, $a^2 \cdot 4b^2 c^2 + b^2 \cdot 2c^2 \cdot (-a^2) + c^2 \cdot (-a^2) \cdot 2b^2 = 0$, so $S$ is on the circumcircle.
 :::
 
-The proof used only $c < a$ and $b < a$, so that $P$ and $Q$ are on the side. It holds also when $\angle A \ge 90^\circ$; for $\angle A = 90^\circ$ we have $P = Q$. It gives more than the claim: $S$ is on the line through $A$ and $(0 : b^2 : c^2)$, the symmedian from $A$.
+The proof used only $c \le a$ and $b \le a$, so that $P$ and $Q$ are on the side. It holds also when $\angle A \ge 90^\circ$; for $\angle A = 90^\circ$ we have $P = Q$. It gives more than the claim: $S$ is on the line through $A$ and $(0 : b^2 : c^2)$, the symmedian from $A$.
 
 Compare this with the solution of @exr:cyq-imo2014 in Chapter 2. There two pairs of similar triangles give the angles at $B$ and $C$, and directed angles handle the position of $S$. That proof explains why $\angle BSC = 180^\circ - \angle A$. The coordinates needed the figure only once, for the similar triangles.
 
@@ -43,7 +43,7 @@ The circles $\omega_1$ through $B$, $W$, $N$ and $\omega_2$ through $C$, $W$, $M
 :::
 
 ::: proof
-Put $W = (0, 1 - t, t)$ with $0 < t < 1$, and $\sigma = S_A S_B + S_B S_C + S_C S_A$. By @ex:bry-feet-circle, $N = (S_B : S_A : 0)$ and $M = (S_C : 0 : S_A)$. For $\omega_1$ the power of $B$ is $0$. The power of $A$ is $S_A$, since $\omega_1$ and the circle on the diameter $BC$ meet the line $AB$ at $B$ and $N$ (@prop:rax-power). The power of $C$ comes from $W$: $w t = a^2 (1 - t) t$. So $\omega_1$ is $(S_A, 0, (1 - t) a^2)$, and $\omega_2$ is $(S_A, t a^2, 0)$ in the same way.
+Put $W = (0, 1 - t, t)$ with $0 < t < 1$, and $\sigma = S_A S_B + S_B S_C + S_C S_A$. By @ex:bry-feet-circle, $N = (S_B : S_A : 0)$ and $M = (S_C : 0 : S_A)$. For $\omega_1$ the power of $B$ is $0$. The power of $A$ is $S_A$, since $\omega_1$ and the circle on the diameter $BC$ meet the line $AB$ at $B$ and $N$ (@prop:rax-power). Let $w$ be the power of $C$. The equation at $W$ gives $w t = a^2 (1 - t) t$, so $w = (1 - t) a^2$. Thus $\omega_1$ is $(S_A, 0, (1 - t) a^2)$, and $\omega_2$ is $(S_A, t a^2, 0)$ in the same way.
 
 As $W$ is not $B$, $\angle WBX = 90^\circ$ or $X = B$ (@cor:cir-semicircle (a)). If $X = B$, then $\angle WNB = 90^\circ$, so $W$ would be on the altitude $CN$ and $W = C$. So $X \ne B$ is on the line through $B$ parallel to the altitude from $A$. By @sec:bry-distance this altitude has the direction $(a^2, -S_C, -S_B)$, so
 $$ X = (a^2 k ,\; 1 - S_C k ,\; -S_B k) $$
@@ -54,7 +54,7 @@ $$ H = \frac{S_C X + S_B Y}{S_B + S_C} . $$
 As $S_B$ and $S_C$ are positive, $H$ lies on the segment $XY$, with $\lvert XH \rvert : \lvert HY \rvert = S_B : S_C$.
 :::
 
-The coordinates gave the ratio $S_B : S_C$, which does not depend on $W$. A synthetic proof is shorter. The difference of the powers, $a^2 \bigl( (1 - t) z - t y \bigr)$, is not constant, so by @cor:bry-radical-axis the radical axis of the two circles is $(1 - t) z = t y$, the line $AW$. So the second common point $Z$ of the circles is on $AW$. With the foot $L$ of the altitude from $A$, the powers give $\lvert AH \rvert \lvert AL \rvert = \lvert AN \rvert \lvert AB \rvert = \lvert AZ \rvert \lvert AW \rvert$. So $H$, $L$, $W$, $Z$ are concyclic, and $\angle HZW = 90^\circ$. The diameters give $\angle XZW = \angle YZW = 90^\circ$, so $X$, $Y$, $H$ are on one line through $Z$. That proof must treat the case of circles that touch at $W$; the coordinates have no cases.
+The coordinates gave the ratio $S_B : S_C$, which does not depend on $W$. A synthetic proof uses the second common point $Z$ of the circles. By @cor:bry-radical-axis it is on the line $(1 - t) z = t y$, that is on $AW$. That proof must show that $Z \ne W$, so that the circles do not touch at $W$. If $W$ is not the foot $L$ of the altitude from $A$, then $ZX$, $ZY$ and $ZH$ are perpendicular to $AW$. If $W = L$, then $Z = H$, and this case needs its own sentence. The computation has one special case, $X = B$.
 
 ## Signs for the choice
 
@@ -64,7 +64,7 @@ Coordinates are a good choice when:
 - the circles pass through vertices, so that two or three powers are $0$ or known;
 - the claim is a line, a point of three lines, or a point on a circle.
 
-They are a bad choice when the points come from angles that do not belong to the triangle. Many circles through no vertex and inequalities are also bad signs. Then the triples reach degree four or more. A test on the triangle $13$, $14$, $15$ with exact fractions finds an error fast.
+They are a bad choice when the points come from angles that do not belong to the triangle. Many circles through no vertex are also a bad sign, because then no power is $0$. A test on the triangle $13$, $14$, $15$ with exact fractions finds an error fast.
 
 ::: check chk:bry-choice
 1. In @ex:bry-imo2014, find the normalized triple of $S$ for $a = 14$, $b = 15$, $c = 13$.
