@@ -67,7 +67,7 @@ The exact values for $n = 12$ are $P_{12} = 12(2 - \sqrt3)$ and $p_{12} = 3(\sqr
 | $48$ | $3.146086$ | $3.146193$ | $3.139350$ | $3.139224$ |
 | $96$ | $3.142715$ | $3.142827$ | $3.141032$ | $3.140910$ |
 
-Each fraction of Archimedes lies on the safe side of the exact value: above it for the outer polygons, below it for the inner ones.
+Each fraction lies on the safe side of the exact value.
 :::
 
 ## The bounds

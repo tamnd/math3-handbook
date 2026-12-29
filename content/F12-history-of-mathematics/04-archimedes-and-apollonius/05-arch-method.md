@@ -6,7 +6,7 @@ The Method is a letter to Eratosthenes [@heath1912, p. 12]. In it Archimedes tel
 
 > certain things first became clear to me by a mechanical method, although they had to be demonstrated by geometry afterwards because their investigation by the said method did not furnish an actual demonstration.
 
-On the same page he says that Eudoxus first proved that a cone is a third of its cylinder, but Democritus first stated it, and deserves a share of the credit. The first theorem that Archimedes found by mechanics is the one of @sec:arch-opening: a segment of a parabola is four thirds of its triangle (p. 14).
+The first theorem that Archimedes found by mechanics is the one of @sec:arch-opening: a segment of a parabola is four thirds of its triangle (p. 14).
 
 ## Proposition 1 of the Method
 

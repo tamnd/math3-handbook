@@ -1549,6 +1549,8 @@ symbols:
         concept: singular-cauchy-operator
       - scope: A15/08-projective-special-linear
         meaning: 'the set of the nonzero squares of \mathbb{F}_q'
+      - scope: F12/04-archimedes-and-apollonius
+        meaning: 'the area of a segment of a parabola'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -7715,6 +7717,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the statistic of agreement of k dates, the sum of w_i (t_i - \bar{t})^2'
         concept: inverse-variance-weighted-mean
+      - scope: F12/04-archimedes-and-apollonius
+        meaning: 'the area of the triangle inscribed in a segment of a parabola'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -14454,6 +14458,8 @@ symbols:
         meaning: 'the function a - b of a singular integral equation'
       - scope: F12/02-mesopotamia-and-egypt
         meaning: the diagonal of a row of Plimpton 322
+      - scope: F12/04-archimedes-and-apollonius
+        meaning: 'the length of the diameter PP'' of an ellipse or a hyperbola'
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N

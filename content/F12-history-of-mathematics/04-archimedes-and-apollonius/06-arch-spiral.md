@@ -14,7 +14,7 @@ Let the first turn of the spiral $r = a\theta$, $0 \le \theta \le 2\pi$, be draw
 On the first turn the radius $r = a\theta$ increases strictly with $\theta$. So the circle of radius $\rho$ with $0 < \rho < 2\pi a$ meets the first turn at one point, the point with $\theta = \rho/a$. Here $OQ = a\theta_0$ and $\rho = a\theta_0/3$, so $\theta = \theta_0/3$.
 :::
 
-A third of the segment $OQ$ is found with ruler and compass, by parallel lines. So ruler, compass and the drawn spiral together trisect every angle. They also divide an angle in any given ratio of whole numbers. We do not claim that Archimedes used the spiral in this way; the property follows from his definition.
+A third of the segment $OQ$ is found with ruler and compass, by parallel lines. So ruler, compass and the drawn spiral together trisect every angle. We do not claim that Archimedes used the spiral in this way; the property follows from his definition.
 
 @fig:arch-spiral shows the example below.
 
@@ -44,7 +44,7 @@ Let $O$ be the centre of a circle of radius $r$, and let $A$ and $B$ be points o
 Put $x = \angle BCO$. The triangle $BCO$ has $BC = BO = r$, so $\angle BOC = x$. The angle $OBA$ is an exterior angle of this triangle, so $\angle OBA = 2x$. The triangle $OAB$ has $OA = OB$, so $\angle OAB = 2x$. Now $\angle AOE$ is the exterior angle at $O$ of the triangle $AOC$, because $C$, $O$ and $E$ lie on one line. So $\angle AOE = \angle OAC + \angle OCA = 2x + x = 3x$.
 :::
 
-To trisect a given angle $AOE$, draw the circle about $O$ through $A$ and the diameter through $E$. Then lay a line through $A$ so that the part $BC$ between the circle and the line $DE$ is equal to the radius. This is a neusis. The angle at $C$ is then a third of $AOE$. In @prop:arch-neusis-trisect the point $C$ has $OC = 2r\cos x$, so $C$ lies outside the circle for every angle $AOE$ less than $180^\circ$.
+To trisect a given angle $AOE$, draw the circle about $O$ through $A$ and the diameter through $E$. Then lay a line through $A$ so that the part $BC$ between the circle and the line $DE$ is equal to the radius. This is a neusis. The angle at $C$ is then a third of $AOE$. A line with $B$ between $A$ and $C$ exists if $\angle AOE < 135^\circ$, and then $OC = 2r\cos x$ (see the exercises). For a larger angle, trisect half of it and double the result.
 
 ## Neither is a construction with ruler and compass
 
