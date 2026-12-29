@@ -7672,6 +7672,7 @@ Terms that the plan homes, by chapter.
 | 6 | Kubota's formula; Minkowski's first inequality | công thức Kubota; bất đẳng thức thứ nhất của Minkowski |
 | 7 | Alexandrov-Fenchel inequality; quadratic form with one positive direction; log-concave sequence | bất đẳng thức Alexandrov-Fenchel; dạng toàn phương có một hướng dương; dãy lõm loga |
 | 8 | surface area of a convex body; isoperimetric deficit; Bonnesen's inequality; Urysohn's inequality | diện tích mặt của vật thể lồi; độ hụt đẳng chu; bất đẳng thức Bonnesen; bất đẳng thức Urysohn |
+| 8 | inradius; circumradius; Fraenkel asymmetry | bán kính nội tiếp; bán kính ngoại tiếp; độ bất đối xứng Fraenkel |
 | 9 | John ellipsoid; John decomposition of the identity; Löwner ellipsoid; Banach-Mazur distance | ellipsoid John; phân tích John của ánh xạ đồng nhất; ellipsoid Löwner; khoảng cách Banach-Mazur |
 | 9 | geometric Brascamp-Lieb inequality; volume ratio; reverse isoperimetric inequality | bất đẳng thức Brascamp-Lieb hình học; tỉ số thể tích; bất đẳng thức đẳng chu ngược |
 | 10 | volume product; Santaló point; Blaschke-Santaló inequality | tích thể tích; điểm Santaló; bất đẳng thức Blaschke-Santaló |
@@ -7787,6 +7788,13 @@ Words that need a choice:
 | excess (of a cuckoo graph) | độ dư |
 | full run (in linear probing) | đoạn đầy |
 | identity testing | kiểm tra đồng nhất thức |
+| Freivalds test; Miller-Rabin test, primality test | phép kiểm tra Freivalds; phép thử Miller-Rabin, phép thử nguyên tố, as in T. Phép thử is also a test in Go |
+| zero; not zero (answers of an identity test); zero polynomial | bằng không; khác không; đa thức không (in a yes/no question: bằng $0$, khác $0$, đa thức $0$) |
+| arithmetic circuit; gate; size | mạch số học; cổng; cỡ |
+| deterministic protocol; cost; private coins | giao thức tất định; chi phí; đồng xu riêng, next to đồng xu công khai of D14 |
+| fooling set; rectangle (of a protocol) | tập đánh lừa; hình chữ nhật |
+| least weight; threshold; ambiguous (element); tie | trọng số nhỏ nhất; ngưỡng; nhập nhằng; hòa |
+| quasi-NC | quasi-NC, as in English |
 | isolation lemma | bổ đề cô lập |
 | cover time; commute time | thời gian phủ, as in P8; thời gian khứ hồi |
 | effective resistance | điện trở hiệu dụng. Điện trở tương đương is the word of school physics for the same number, and the text says once that the two agree |
@@ -7817,7 +7825,7 @@ Terms that the plan homes, by chapter:
 | 2 | power of two choices; layered induction | sức mạnh của hai lựa chọn; quy nạp theo tầng |
 | 3 | strongly universal hashing; perfect hashing; FKS perfect hashing | băm phổ quát mạnh; băm hoàn hảo; băm hoàn hảo FKS |
 | 3 | cuckoo graph; cuckoo hashing; Bloom filter | đồ thị chim cu; băm chim cu; bộ lọc Bloom |
-| 4 | Freivalds' algorithm; fingerprinting for equality | thuật toán Freivalds; dấu vân tay để kiểm tra bằng nhau |
+| 4 | Freivalds' algorithm; fingerprinting for equality | thuật toán Freivalds; dấu vân tay kiểm tra tính bằng nhau |
 | 4 | Edmonds matrix; isolation lemma; RNC matching algorithm | ma trận Edmonds; bổ đề cô lập; thuật toán RNC tìm cặp ghép |
 | 5 | cover time; electrical network; effective resistance | thời gian phủ; mạng điện; điện trở hiệu dụng |
 | 5 | Thomson's principle; Rayleigh monotonicity; commute time | nguyên lý Thomson; tính đơn điệu Rayleigh; thời gian khứ hồi |

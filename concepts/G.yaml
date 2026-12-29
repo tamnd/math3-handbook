@@ -15264,3 +15264,64 @@
   home: G26/07-alexandrov-fenchel/05-alfe-general
   prerequisites: [sequence, logarithm]
   mathlib: none
+- id: surface-area-of-convex-body
+  term:
+    en: surface area of a convex body
+    vi: diện tích mặt của vật thể lồi
+  forms:
+    en: [surface areas of convex bodies]
+    vi: [các diện tích mặt của vật thể lồi]
+  home: G26/08-isoperimetric/02-isym-surface
+  prerequisites: [quermassintegral, minkowski-content, hausdorff-measure]
+  mathlib: none
+- id: isoperimetric-deficit
+  term:
+    en: isoperimetric deficit
+    vi: độ hụt đẳng chu
+  forms:
+    en: [isoperimetric deficits]
+    vi: [các độ hụt đẳng chu]
+  home: G26/08-isoperimetric/03-isym-theorem
+  prerequisites: [surface-area-of-convex-body, isoperimetric-inequality]
+  mathlib: none
+- id: inradius
+  term:
+    en: inradius
+    vi: bán kính nội tiếp
+  forms:
+    en: [inradii]
+    vi: [các bán kính nội tiếp]
+  home: G26/08-isoperimetric/04-isym-steiner
+  prerequisites: [convex-body]
+  mathlib: none
+- id: circumradius
+  term:
+    en: circumradius
+    vi: bán kính ngoại tiếp
+  forms:
+    en: [circumradii]
+    vi: [các bán kính ngoại tiếp]
+  home: G26/08-isoperimetric/04-isym-steiner
+  prerequisites: [convex-body]
+  mathlib: none
+- id: urysohn-inequality
+  term:
+    en: "Urysohn's inequality"
+    vi: bất đẳng thức Urysohn
+  home: G26/08-isoperimetric/05-isym-width
+  prerequisites: [mean-width, isoperimetric-inequality]
+  mathlib: none
+- id: bonnesen-inequality
+  term:
+    en: "Bonnesen's inequality"
+    vi: bất đẳng thức Bonnesen
+  home: G26/08-isoperimetric/06-isym-bonnesen
+  prerequisites: [isoperimetric-inequality, inradius, circumradius]
+  mathlib: none
+- id: fraenkel-asymmetry
+  term:
+    en: Fraenkel asymmetry
+    vi: độ bất đối xứng Fraenkel
+  home: G26/08-isoperimetric/08-isym-stability
+  prerequisites: [lebesgue-measure, isoperimetric-inequality]
+  mathlib: none
