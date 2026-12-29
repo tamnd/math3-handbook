@@ -21,30 +21,21 @@ Now let the random walk start at $u$. Let $S_0 = 0$, and for $i = 1, \dots, 2n -
 $$ t_{\mathrm{cov}}(u) \le \sum_{i=1}^{2n-2} H(v_{i-1}, v_i) = \sum_{xy \in T} C(x, y) \le (n - 1) \cdot 2m . $$
 :::
 
-Two examples show how good the bound is.
-
 ::: example ex:rwg-path (The path)
-Take the path with the vertices $0, 1, \dots, n$, so it has $n + 1$ vertices. Let $h(k) = H(k, n)$. By @eq:rwg-first-step, $h(n) = 0$, $h(0) = 1 + h(1)$, and
-$$ h(k) = 1 + \tfrac{1}{2}\bigl(h(k - 1) + h(k + 1)\bigr) \qquad (0 < k < n) . $$
-The function $h(k) = n^2 - k^2$ satisfies these equations. Indeed $(k - 1)^2 + (k + 1)^2 = 2k^2 + 2$, so the right side is $1 + n^2 - k^2 - 1$. Also $1 + h(1) = 1 + n^2 - 1 = n^2 = h(0)$. By @lem:rwg-maximum the solution is unique, so $H(k, n) = n^2 - k^2$.
+Take the path with the vertices $0, 1, \dots, n$, so it has $n + 1$ vertices. Let $h(k) = H(k, n)$. By @eq:rwg-first-step, $h(n) = 0$, $h(0) = 1 + h(1)$, and $h(k) = 1 + \frac{1}{2}(h(k - 1) + h(k + 1))$ for $0 < k < n$. The function $h(k) = n^2 - k^2$ satisfies these equations. Indeed $(k - 1)^2 + (k + 1)^2 = 2k^2 + 2$, so the right side is $1 + n^2 - k^2 - 1$. Also $1 + h(1) = 1 + n^2 - 1 = n^2 = h(0)$. By @lem:rwg-maximum the solution is unique, so $H(k, n) = n^2 - k^2$.
 
 A walk from $k$ to $n$ must pass $k + 1$, so the strong Markov property gives $H(k, k + 1) = h(k) - h(k + 1) = 2k + 1$. The cover time from an end is $H(0, n) = n^2$, half of the bound $2n^2$ of @prop:rwg-cover-upper.
 :::
 
-On the complete graph $K_n$ every step goes to a uniform vertex other than the current one. Then the cover time is a coupon collector problem (@prop:coupon-collector). Write $H_k = 1 + \frac{1}{2} + \dots + \frac{1}{k}$ for the harmonic numbers.
+On the complete graph $K_n$ the cover time is a coupon collector problem (@prop:coupon-collector). Write $H_k = 1 + \frac{1}{2} + \dots + \frac{1}{k}$ for the harmonic numbers.
 
 ::: example ex:rwg-complete (The complete graph)
-Let $n \ge 2$. While exactly $i$ vertices have been visited, with $1 \le i \le n - 1$, the walker stands on one of them. Its next step goes to one of the $n - 1$ other vertices, uniformly, and $n - i$ of them are new. So, given the past, each step finds a new vertex with probability $(n - i)/(n - 1)$. The number of steps until a new vertex is found has a geometric law with the mean $(n - 1)/(n - i)$. Sum over $i$:
-$$ t_{\mathrm{cov}}(K_n) = \sum_{i=1}^{n-1} \frac{n - 1}{n - i} = (n - 1) H_{n-1} . $$
-For $n = 5$ this is $4 \cdot \frac{25}{12} = \frac{25}{3}$, and for $n = 10$ it is $9 \cdot \frac{7129}{2520} = \frac{7129}{280} = 25.46$. @thm:rwg-matthews gives a bound that is exact here.
+Let $n \ge 2$. While exactly $i$ vertices have been visited, with $1 \le i \le n - 1$, the walker stands on one of them. Its next step goes to one of the $n - 1$ other vertices, uniformly, and $n - i$ of them are new. So, given the past, each step finds a new vertex with probability $(n - i)/(n - 1)$. The number of steps until a new vertex is found has a geometric law with the mean $(n - 1)/(n - i)$. Sum over $i$: $t_{\mathrm{cov}}(K_n) = \sum_{i=1}^{n-1}(n - 1)/(n - i) = (n - 1)H_{n-1}$. For $n = 5$ this is $4 \cdot \frac{25}{12} = \frac{25}{3}$, and for $n = 10$ it is $\frac{7129}{280} \approx 25.46$.
 :::
 
-The program computes cover times exactly by first steps on the pairs of a visited set and a position. The tests check @ex:rwg-complete for $n \le 9$.
-
-The cycle $C_n$ lies between the two examples. It has $m = n$, and its cover time is $n(n - 1)/2$ (@exr:rwg-cycle-cover). So the cover time can be of order $n\log n$, of order $n^2$ or, as we see in @sec:rwg-commute, of order $n^3$.
+The cycle $C_n$ has $m = n$, and its cover time is $n(n - 1)/2$ (@exr:rwg-cycle-cover). So the cover time can be of order $n\ln n$, of order $n^2$ or, as we see in @sec:rwg-commute, of order $n^3$.
 
 ::: check chk:rwg-cover
 
-1. On the path $0, 1, 2, 3$, find $H(1, 3)$ and $H(3, 0)$ from @ex:rwg-path.
-2. In the proof of @prop:rwg-cover-upper, write down the closed walk for the star with the centre $u$ and the leaves $a$, $b$ and $c$.
+1. In the proof of @prop:rwg-cover-upper, write down the closed walk for the star with the centre $u$ and the leaves $a$, $b$ and $c$.
 :::

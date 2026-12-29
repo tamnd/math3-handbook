@@ -6,50 +6,45 @@ title: Solutions
 
 ::: answer chk:rwg-opening
 
-1. $H(1, 2) = 3$. The walk goes to $2$ in one step only with probability $\frac{1}{2}$. Otherwise it goes to $0$, and from there it needs more steps.
-2. The two paths from $0$ to $1$ have the resistances $1$ and $3$ in parallel, so $R(0, 1) = \frac{3}{4}$. The guess $2mR = 2 \cdot 4 \cdot \frac{3}{4} = 6$ is right: $H(0, 1) = H(1, 0) = 3$.
+1. The two paths from $0$ to $1$ have the resistances $1$ and $3$ in parallel, so $R(0, 1) = \frac{3}{4}$. The guess $2mR = 2 \cdot 4 \cdot \frac{3}{4} = 6$ is right: $H(0, 1) = H(1, 0) = 3$.
 :::
 
 ::: answer chk:rwg-walks
 
-1. The degrees are $5$ at the centre and $1$ at each leaf, and $2m = 10$. So $\pi(0) = \frac{5}{10} = \frac{1}{2}$, each leaf has $\pi = \frac{1}{10}$, and the mean return time to a leaf is $10$.
-2. $C_4$ has $m = 4$, so $H(0, 1) + H(1, 0) \le 8$, and $H(0, 1) \le 7$ since $H(1, 0) \ge 1$. The exact value is $H(0, 1) = 1 \cdot 3 = 3$.
+1. $C_4$ has $m = 4$, so $H(0, 1) + H(1, 0) \le 8$, and $H(0, 1) \le 7$ since $H(1, 0) \ge 1$. The exact value is $H(0, 1) = 1 \cdot 3 = 3$.
 :::
 
 ::: answer chk:rwg-cover
 
-1. With $n = 3$ in @ex:rwg-path, $H(1, 3) = 9 - 1 = 8$. By the symmetry $k \mapsto 3 - k$, $H(3, 0) = H(0, 3) = 9$.
-2. The closed walk is $u, a, u, b, u, c, u$. It has $6 = 2(n - 1)$ steps and crosses each edge twice.
+1. The closed walk is $u, a, u, b, u, c, u$. It has $6 = 2(n - 1)$ steps and crosses each edge twice.
 :::
 
 ::: answer chk:rwg-electrical
 
-1. The edge $01$ has the resistance $1$, and the other path $0, 3, 2, 1$ has $3$ in series. In parallel, $R(0, 1) = (1 + \frac{1}{3})^{-1} = \frac{3}{4}$.
-2. The neighbours of $3$ are $1$, $2$ and $4$, with the voltages $5$, $4$ and $0$, and $\varphi(3) = 3$. The currents out of $3$ sum to $(3 - 5) + (3 - 4) + (3 - 0) = 0$.
+1. The neighbours of $3$ are $1$, $2$ and $4$, with the voltages $5$, $4$ and $0$, and $\varphi(3) = 3$. The currents out of $3$ sum to $(3 - 5) + (3 - 4) + (3 - 0) = 0$.
 :::
 
 ::: answer chk:rwg-commute
 
 1. The network has $m = 7$ and $R(0, 4) = \frac{8}{7}$, so $C(0, 4) = 2 \cdot 7 \cdot \frac{8}{7} = 16$.
-2. For $L(4, 3)$: $3 + 3 \cdot 4 \cdot 3 + 9 = 48$. For $L(5, 2)$: $4 + 2 \cdot 5 \cdot 4 + 4 = 48$. Both are $48$.
+
 :::
 
 ::: answer chk:rwg-sat
 
-1. If $X_t = n$, the assignment $a_t$ is $a^*$, which satisfies $F$, so the walk has stopped at the time $t$ or before. If it finds another solution first, it stops earlier, and $\tau$ is only smaller. The proof bounds the time until the walk stops, so either event ends it.
-2. For $k = 3$ the factor $(k - 1)^{k-3}$ is $1$, so $1/q = 31 \cdot (\frac{4}{3})^{10} = \frac{32\,505\,856}{59\,049} \approx 550.5$.
+1. For $k = 3$ the factor $(k - 1)^{k-3}$ is $1$, so $1/q = 31 \cdot (\frac{4}{3})^{10} = \frac{32\,505\,856}{59\,049} \approx 550.5$.
 :::
 
 ::: answer chk:rwg-aldous-broder
 
 1. The vertex $1$ is entered first from $0$, then $3$ from $0$, then $2$ from $3$. The tree has the edges $01$, $03$ and $32$.
-2. The tree $F_t$ is made from the walk after the time $t$, and its root is $X_t$. So $F_t$ is a function of $F_{t+1}$ and the earlier vertex $X_t$, and the chain of trees runs from the future to the past.
+
 :::
 
 ::: answer chk:rwg-wilson
 
 1. The last visit to $0$ is at the time $4$, and the next vertex is $3$. The last visit to $3$ is at the time $5$, and the next vertex is $4$, the end. So the loop-erasure is $0, 3, 4$.
-2. On $C_n$ an edge has $R = 1 \cdot (n - 1)/n$, by the parallel rule for the edge and the path of $n - 1$ edges. The spanning trees of $C_n$ are the $n$ paths that leave out one edge, and $n - 1$ of them contain a given edge.
+
 :::
 
 ## Exercises
@@ -63,7 +58,7 @@ By @prop:rwg-stationary the mean return time to the centre is $1/\pi(\text{centr
 :::
 
 ::: solution exr:rwg-cube
-Put the battery between $u = 000$ and $v = 111$. By symmetry the three vertices at distance $1$ from $u$ have one voltage, and so do the three at distance $2$. Vertices with the same voltage can be joined without a change of the currents. So the network is three groups in series: $3$ edges in parallel, $6$ edges in parallel and $3$ edges in parallel. Thus $R(u, v) = \frac{1}{3} + \frac{1}{6} + \frac{1}{3} = \frac{5}{6}$. The cube has $m = 12$, so $C(u, v) = 2 \cdot 12 \cdot \frac{5}{6} = 20$.
+Put the battery between $u = 000$ and $v = 111$. By symmetry the three vertices at distance $1$ from $u$ have one voltage, and so do the three at distance $2$. Join the vertices with the same voltage. In the joined network the old voltages still satisfy the law of Ohm and the node law, since the joined vertices carry no current between them. So by @lem:rwg-current they are its voltages, and $R(u, v)$ does not change. The network is three groups in series: $3$ edges in parallel, $6$ edges in parallel and $3$ edges in parallel. Thus $R(u, v) = \frac{1}{3} + \frac{1}{6} + \frac{1}{3} = \frac{5}{6}$. The cube has $m = 12$, so $C(u, v) = 2 \cdot 12 \cdot \frac{5}{6} = 20$.
 :::
 
 ::: solution exr:rwg-path-commute
@@ -95,17 +90,17 @@ The visited vertices always form an arc, since each new vertex is next to the ar
 :::
 
 ::: solution exr:rwg-asymmetric
-On the path $0, \dots, 8$ we have $H(0, 8) = H(8, 0) = 64$ by @ex:rwg-path. In $L(6, 3)$, @eq:rwg-lollipop gives $H(0, 8) = 5 + 3 \cdot 6 \cdot 5 + 9 = 104$. For $H(8, 0)$, the walk first goes from $8$ to the junction $5$, which takes $3^2 = 9$ steps by @ex:rwg-path. Let $h_5 = H(5, 0)$ and let $h_c$ be the time to $0$ from one of $1, \dots, 4$. The time from $6$ to $5$ is $9 - 4 = 5$. First steps give
+On the path $0, \dots, 8$ we have $H(0, 8) = H(8, 0) = 64$ by @ex:rwg-path. In $\operatorname{Lol}(6, 3)$, @eq:rwg-lollipop gives $H(0, 8) = 5 + 3 \cdot 6 \cdot 5 + 9 = 104$. For $H(8, 0)$, the walk first goes from $8$ to the junction $5$, which takes $3^2 = 9$ steps by @ex:rwg-path. Let $h_5 = H(5, 0)$ and let $h_c$ be the time to $0$ from one of $1, \dots, 4$. The time from $6$ to $5$ is $9 - 4 = 5$. First steps give
 $$ h_c = 1 + \tfrac{3}{5}h_c + \tfrac{1}{5}h_5 , \qquad h_5 = 1 + \tfrac{4}{6}h_c + \tfrac{1}{6}(5 + h_5) . $$
 So $h_c = \frac{5}{2} + \frac{h_5}{2}$, then $h_5 = \frac{7}{2} + \frac{h_5}{2}$, and $h_5 = 7$. Thus $H(8, 0) = 9 + 7 = 16$. The $10$ added edges raise $H(0, 8)$ from $64$ to $104$, and they lower $H(8, 0)$ from $64$ to $16$. The commute time drops from $128$ to $120 = 2 \cdot 18 \cdot \frac{10}{3}$. The tests check all these values.
 :::
 
 ::: solution exr:rwg-two-sat-stop
-The walk stops only at an assignment that satisfies the formula, so it never stops on a formula with no solution. The algorithm runs the walk for at most $r$ blocks of $2n^2$ moves. It returns the assignment if the walk stops, and says "unsatisfiable" after the last block. On a formula with no solution it is always right. Now let the formula be satisfiable. @prop:rwg-two-sat holds for every start and every rule, and a rule may depend on the past. So, given the first $j$ blocks, the walk stops in the next block with probability at least $\frac{1}{2}$, by Markov's inequality $\mathbb{P}(\tau > 2n^2) \le n^2/(2n^2)$. So all $r$ blocks fail with probability at most $2^{-r}$. The test with `rand.NewPCG(2026, 12)`, $n = 20$, $60$ clauses and $4000$ runs found that at most half of the runs from a random start needed more than one block.
+The walk stops only at an assignment that satisfies the formula, so it never stops on a formula with no solution. The algorithm runs the walk for at most $r$ blocks of $2n^2$ moves. It returns the assignment if the walk stops, and says "unsatisfiable" after the last block. On a formula with no solution it is always right. Now let the formula be satisfiable. @prop:rwg-two-sat holds for every start and every rule, and a rule may depend on the past. So, given the first $j$ blocks, the walk stops in the next block with probability at least $\frac{1}{2}$, by Markov's inequality $\mathbb{P}(\tau > 2n^2) \le n^2/(2n^2)$. So all $r$ blocks fail with probability at most $2^{-r}$.
 :::
 
 ::: solution exr:rwg-max-hitting
-The program lists the connected graphs with $n \le 8$ vertices up to isomorphism, $11\,117$ of them for $n = 8$, and solves the hitting times exactly. The largest values for $n = 1, \dots, 8$ are $0$, $1$, $4$, $9$, $18$, $31$, $48$ and $73$. In every case only lollipop graphs reach the maximum, with the end of the path as the target. For $n = 4$ both the path and $L(3, 1)$ reach $9$. For $n = 7$ both $L(4, 3)$ and $L(5, 2)$ reach $48$. For all other $n \le 8$ one graph reaches it, for example $L(5, 3)$ with $73$ for $n = 8$. Each value agrees with @eq:rwg-lollipop at the best size of the clique, and $\lfloor (2n + 1)/3\rfloor$ is a best size, as Brightwell and Winkler state.
+The program solves the hitting times exactly on the connected graphs with $n \le 8$ vertices up to isomorphism, $11\,117$ of them for $n = 8$. The largest values for $n = 1, \dots, 8$ are $0$, $1$, $4$, $9$, $18$, $31$, $48$ and $73$. Only lollipops reach them, with the end of the path as the target. They are the path and $\operatorname{Lol}(3, 1)$ for $n = 4$, $\operatorname{Lol}(4, 3)$ and $\operatorname{Lol}(5, 2)$ for $n = 7$, and one graph for each other $n$, such as $\operatorname{Lol}(5, 3)$ for $n = 8$. Each value agrees with @eq:rwg-lollipop at the clique size $\lfloor (2n + 1)/3\rfloor$.
 :::
 
 ::: solution exr:rwg-aldous-broder-cycle
@@ -118,14 +113,18 @@ Given the first step to $1$, the edge $03$ is left out with probability $\frac{2
 :::
 
 ::: solution exr:rwg-wilson-grid
-Number the vertices $4i + j$ and use the root $0$. By symmetry the $24$ edges fall into four classes, and the Laplacian gives
-$$ R = \tfrac{157}{224} \text{ at the } 8 \text{ edges at a corner}, \quad R = \tfrac{75}{112} \text{ at the } 4 \text{ middle edges of the sides}, $$
-$$ R = \tfrac{127}{224} \text{ at the } 8 \text{ edges from the side to the inside}, \quad R = \tfrac{61}{112} \text{ at the } 4 \text{ inner edges} . $$
-In $10^5$ runs the share of each edge differs from its $R$ by at most $0.0020$, about the size of the standard error $\sqrt{R(1 - R)/10^5} \approx 0.0016$. The sum is $8 \cdot \frac{157}{224} + 4 \cdot \frac{75}{112} + 8 \cdot \frac{127}{224} + 4 \cdot \frac{61}{112} = 15 = n - 1$, as Foster's theorem says. An edge at a corner has the largest $R$: a corner has only two edges, so a tree must often use both. The inner edges have the smallest $R$, since many other paths join their ends.
+Number the vertices $4i + j$ and use the root $0$. By symmetry the $24$ edges fall into four classes. The Laplacian gives these resistances:
+
+1. $\frac{157}{224}$ for the $8$ edges at a corner;
+2. $\frac{75}{112}$ for the $4$ middle edges of the sides;
+3. $\frac{127}{224}$ for the $8$ edges from a side to the inside;
+4. $\frac{61}{112}$ for the $4$ inner edges.
+
+In $10^5$ runs the share of each edge differs from its $R$ by at most $0.0020$; the standard error is about $0.0016$. The sum of $R$ is $15 = n - 1$, as Foster's theorem says. A corner has only two edges, so a tree often uses both, and their $R$ is the largest. Many paths join the ends of an inner edge, so its $R$ is the smallest.
 :::
 
 ::: solution exr:rwg-complete-cover
-On $K_n$ every hitting time is $H(u, v) = n - 1$, since the walk hits $v$ at each step with probability $1/(n - 1)$. So $h_{\max} = n - 1$, and part 1 of @thm:rwg-matthews gives $t_{\mathrm{cov}}(u) \le (n - 1)H_{n-1}$. This is the exact cover time of @ex:rwg-complete. The lower bound is $mR_{\max} = \binom{n}{2} \cdot \frac{2}{n} = n - 1$, which is smaller by the factor $H_{n-1} \approx \ln n$. It sees only the time to reach one far vertex, while the walk must reach all of them, and the last ones are found slowly, as in the coupon collector (@prop:coupon-collector).
+On $K_n$ every hitting time is $H(u, v) = n - 1$, since the walk hits $v$ at each step with probability $1/(n - 1)$. So $h_{\max} = n - 1$, and part 1 of @thm:rwg-matthews gives $t_{\mathrm{cov}}(u) \le (n - 1)H_{n-1}$. This is the exact cover time of @ex:rwg-complete. The lower bound is $mR_{\max} = \binom{n}{2} \cdot \frac{2}{n} = n - 1$, smaller by the factor $H_{n-1} \approx \ln n$. It sees the time to reach one vertex, while the walk must reach all of them.
 :::
 
 ::: solution exr:rwg-schoening-upper
@@ -153,7 +152,7 @@ Doyle and Snell give these arguments with the shorting law of Nash-Williams and 
 :::
 
 ::: solution exr:rwg-lean
-Both sides are polynomials in $n$ and $k$, so `ring` proves both statements. Our test machine checked this proof with the Mathlib of the handbook.
+Both sides are polynomials in $n$ and $k$, so `ring` proves both statements. We checked this proof with Mathlib at the commit of [@mathlib2026].
 
 ```lean
 import Mathlib

@@ -7596,6 +7596,8 @@ symbols:
     concept: hartogs-number
     volume: F3
     local:
+      - scope: D15/05-random-walks-electrical
+        meaning: 'the edge expansion of $G$, as $h(G)$'
       - scope: A14/02-modular-distributive-lattices
         meaning: 'the height of an element a of a lattice of finite length, as h(a)'
       - scope: D9/03-degree-and-sensitivity
@@ -8132,6 +8134,8 @@ symbols:
     concept: least-squares-solution
     volume: C3
     local:
+      - scope: D15/05-random-walks-electrical
+        meaning: 'a flow, a function on the oriented edges'
       - scope: P8/02-random-vectors
         meaning: 'a random point of the sphere S^{n-1} with the uniform law'
       - scope: C4/12-nonconvex
@@ -23670,6 +23674,10 @@ symbols:
   - latex: '\operatorname{LE}(.)'
     meaning: 'the loop-erasure of a walk $\gamma$, as $\operatorname{LE}(\gamma)$'
     concept: loop-erased-random-walk
+    volume: D15
+  - latex: '\vec{e}'
+    meaning: 'the edge $e$ with an orientation'
+    concept: electrical-network
     volume: D15
   - latex: '\operatorname{Lol}(., .)'
     meaning: 'the lollipop graph with a clique of $k$ vertices and a path of $l$ edges, as $\operatorname{Lol}(k, l)$'

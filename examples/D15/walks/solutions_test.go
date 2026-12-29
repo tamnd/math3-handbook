@@ -354,7 +354,8 @@ func TestLollipopAll(t *testing.T) {
 		g := Lollipop(c[0], c[1])
 		want(t, "junction value", Hitting(g, c[0]-1, g.N-1), ri(int64(c[2])))
 	}
-	// check-yourself values: L(4, 3) and L(5, 2) give 48; the network of Section 5.4 has C(0, 4) = 16
+	// the exercise on the largest hitting times: Lol(4, 3) and Lol(5, 2) give 48 for n = 7;
+	// the check of Section 5.5: the network of Section 5.4 has C(0, 4) = 16
 	wantInt(t, "L(4,3)", LollipopHitting(4, 3), 48)
 	wantInt(t, "L(5,2)", LollipopHitting(5, 2), 48)
 	net := NewGraph(5, [][2]int{{0, 1}, {0, 2}, {1, 2}, {1, 3}, {2, 3}, {2, 4}, {3, 4}})
@@ -363,13 +364,13 @@ func TestLollipopAll(t *testing.T) {
 	want(t, "network without 12", Resistance(net.Without(1, 2), 0, 4), rq(13, 11))
 	want(t, "C_4 neighbours", Resistance(Cycle(4), 0, 1), rq(3, 4))
 	want(t, "C_4 neighbours commute", Commute(Cycle(4), 0, 1), rq(6, 1))
-	// the path 0..8 inside L(6, 3): H(0, 8) = 64 and H(8, 0) = 64 on the path
+	// the path 0..8 inside Lol(6, 3): H(0, 8) = 64 and H(8, 0) = 64 on the path
 	want(t, "path 9", Hitting(Path(9), 0, 8), rq(64, 1))
 	want(t, "lollipop R", Resistance(Lollipop(6, 3), 0, 8), rq(10, 3))
 }
 
-// The runs of Section 5.6: the 2-SAT walk of TestSAT, and the mean number of rounds of Schöning's algorithm on one
-// planted 3-CNF formula with 20 variables and 240 clauses, over 200 repetitions.
+// The run of Section 5.6: the 2-SAT walk of TestSAT. The test also runs Schöning's algorithm 200 times on one
+// planted 3-CNF formula with 20 variables and 240 clauses, as a check of the code; the text does not use this run.
 func TestSATExample(t *testing.T) {
 	r := rand.New(rand.NewPCG(2026, 11))
 	const n = 30

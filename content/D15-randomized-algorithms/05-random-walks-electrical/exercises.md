@@ -39,7 +39,7 @@ Show that the cover time of $C_n$ is $n(n - 1)/2$ from every vertex. Hint: the v
 :::
 
 ::: exercise exr:rwg-asymmetric {level=2}
-The lollipop graph $L(6, 3)$ of @ex:rwg-lollipop is the path $0, 1, \dots, 8$ with $10$ more edges in the clique. Compare $H(0, 8)$ and $H(8, 0)$ in $L(6, 3)$ with the values on the path. Show that adding edges to a graph can raise one hitting time while it lowers the commute time.
+The lollipop graph $\operatorname{Lol}(6, 3)$ of @ex:rwg-lollipop is the path $0, 1, \dots, 8$ with $10$ more edges in the clique. Compare $H(0, 8)$ and $H(8, 0)$ with the values on the path. Show that adding edges can raise one hitting time while it lowers the commute time.
 :::
 
 ::: exercise exr:rwg-two-sat-stop {level=2}
@@ -73,10 +73,10 @@ Show that the first bound is exact when the graph consists of the paths and they
 :::
 
 ::: exercise exr:rwg-recurrence {level=4}
-This exercise follows Doyle and Snell [@doylesnell1984]. Let $B_N$ be the graph of the points of $\mathbb{Z}^d$ with $\lvert x_1\rvert + \dots + \lvert x_d\rvert \le N$, in which all points with $\lvert x_1\rvert + \dots + \lvert x_d\rvert = N$ are glued into one vertex $z$. Take for granted that @eq:rwg-energy, @prop:rwg-thomson and @prop:rwg-green hold for graphs with multiple edges, with the same proofs. Let $R_N = R(0, z)$, and let $p_N$ be the probability that the walk on $\mathbb{Z}^d$ from $0$ reaches distance $N$ before it returns to $0$.
+This exercise follows Doyle and Snell [@doylesnell1984]. Let $B_N$ be the graph of the points of $\mathbb{Z}^d$ with $|x_1| + \dots + |x_d| \le N$, in which all points with $|x_1| + \dots + |x_d| = N$ are glued into one vertex $z$. Take for granted that @eq:rwg-energy, @prop:rwg-thomson and @prop:rwg-green hold for graphs with multiple edges, with the same proofs. Let $R_N = R(0, z)$, and let $p_N$ be the probability that the walk on $\mathbb{Z}^d$ from $0$ reaches distance $N$ before it returns to $0$.
 
 1. Show that $p_N = 1/(2dR_N)$.
-2. For $d = 2$, let $\Pi_k$ be the set of edges between the distances $k$ and $k + 1$. Show that $\lvert \Pi_k\rvert = 8k + 4$ and that $R_N \ge \sum_{k<N}1/\lvert\Pi_k\rvert$. Conclude that the walk on $\mathbb{Z}^2$ returns to $0$ with probability $1$.
+2. For $d = 2$, let $\Pi_k$ be the set of edges between the distances $k$ and $k + 1$. Show that $|\Pi_k| = 8k + 4$ and that $R_N \ge \sum_{k<N}1/|\Pi_k|$. Conclude that the walk on $\mathbb{Z}^2$ returns to $0$ with probability $1$.
 3. For $d = 3$, send the flow $2(a + 1)/((n + 1)(n + 2)(n + 3))$ from the point $(a, b, c)$ with $a, b, c \ge 0$ and $a + b + c = n$ to $(a + 1, b, c)$, and the same with the roles of the coordinates exchanged. Show that this is a unit flow from $0$ to $z$ with energy less than $1$. Conclude that the walk on $\mathbb{Z}^3$ returns to $0$ with probability at most $\frac{5}{6}$.
 :::
 

@@ -16,9 +16,10 @@ assert 2 * H02 == 2 * 5 * R02
 
 ALT = ("Three small pictures side by side. Left: a wire with two resistors, r1 and r2, one after the other, and below "
        "it the sum r1 + r2. Middle: two wires side by side between the same two ends, one with the resistor r1 and "
-       "one with r2, and below them 1/r1 + 1/r2. Right: the cycle on the vertices 0, 1, 2, 3 with a colored chord "
-       "from 0 to 2. The path through 1 is marked 2, the path through 3 is marked 2, the chord is marked 1, and "
-       "below is R(0, 2) = 1/2.")
+       "one with r2, and below them (1/r1 + 1/r2)^(-1). Right: the cycle on the vertices 0, 1, 2, 3 with a colored "
+       "chord from 0 to 2. The path through 1 and the path through 3 are drawn in a second color and marked 2 ohm, "
+       "the chord is marked 1 ohm, and below is R(0, 2) = 1/2.")
+
 
 W, H = 0.36, 0.16
 
@@ -61,16 +62,16 @@ def draw(c):
     resistor(c, (a + b) / 2, -0.35, "r_2", "below")
     for x in (a, b):
         c.point((x, 0.0), r=1.9)
-    c.label(((a + b) / 2, -0.98), r"\tfrac{1}{r_1} + \tfrac{1}{r_2}", pos="center", size="footnotesize")
+    c.label(((a + b) / 2, -0.98), r"\bigl(\tfrac{1}{r_1} + \tfrac{1}{r_2}\bigr)^{-1}", pos="center", size="footnotesize")
     # Right: the cycle C_4 with the chord 02.
     P = [(4.8, 0.0), (5.45, 0.55), (6.1, 0.0), (5.45, -0.55)]
     for i in range(4):
-        c.segment(P[i], P[(i + 1) % 4], width=style.VECTOR)
+        c.segment(P[i], P[(i + 1) % 4], color="series2", width=style.CURVE)
     c.segment(P[0], P[2], color="series1", width=style.CURVE)
     for v, pos in zip(range(4), ["left", "above", "right", "below"]):
         c.point(P[v], r=2.2)
         c.label(P[v], str(v), pos=pos, size="footnotesize", gap=4.0)
-    c.label((5.45, 0.55), "2", pos="above right", color="series2", size="footnotesize", gap=9.0)
-    c.label((5.45, -0.55), "2", pos="below right", color="series2", size="footnotesize", gap=9.0)
-    c.label((5.62, 0.0), "1", pos="above", color="series1", size="footnotesize", gap=3.0)
+    c.label((5.125, 0.275), r"2\,\Omega", pos="above left", color="series2", size="footnotesize", gap=3.0)
+    c.label((5.125, -0.275), r"2\,\Omega", pos="below left", color="series2", size="footnotesize", gap=3.0)
+    c.label((5.62, 0.0), r"1\,\Omega", pos="above", color="series1", size="footnotesize", gap=3.0)
     c.label((5.45, -0.98), r"R(0, 2) = \tfrac{1}{2}", pos="center", size="footnotesize")
