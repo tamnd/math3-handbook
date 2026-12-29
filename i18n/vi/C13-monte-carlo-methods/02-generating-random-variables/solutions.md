@@ -144,7 +144,7 @@ Phương pháp Box-Muller không có phép loại bỏ: một cặp biến đề
 ::: solution exr:rvgn-planes-2d
 Với $d = 2$, phần 2 của @thm:rvgn-lcg-lattice cho ít hơn $(2m)^{1/2}$ đường thẳng. Vì $2m = 2^{32} - 2 < 2^{32}$, số này nhỏ hơn $2^{16} = 65536$.
 
-Với $a = 16807$, vectơ $c = (-16807, 1)$ có $c_1 + c_2 a = 0$ và $\lvert c_1 \rvert + \lvert c_2 \rvert = 16808$. Cho $c \ne 0$ thỏa mãn đồng dư thức. Nếu $c_2 = 0$, thì $m$ chia hết $c_1 \ne 0$, nên $\lvert c_1 \rvert \ge m$. Nếu $\lvert c_2 \rvert \ge 16808$, tổng ít nhất bằng $16808$. Trong trường hợp còn lại, $1 \le \lvert c_2 \rvert \le 16807$, và $c_1 = -16807 c_2 + j m$ với một số nguyên $j$. Ở đây $16807 \lvert c_2 \rvert \le 16807^2 = 282\,475\,249 < m/2$. Nếu $j \ne 0$, thì $\lvert c_1 \rvert > m/2$. Nếu $j = 0$, thì $\lvert c_1 \rvert = 16807 \lvert c_2 \rvert \ge 16807$, và tổng ít nhất bằng $16808$. Vậy giá trị nhỏ nhất là $16808$.
+Với $a = 16807$, vectơ $c = (-16807, 1)$ có $c_1 + c_2 a = 0$ và $\lvert c_1 \rvert + \lvert c_2 \rvert = 16808$. Cho $c \ne 0$ thỏa mãn đồng dư thức. Nếu $c_2 = 0$, thì $c_1 \ne 0$ chia hết cho $m$, nên $\lvert c_1 \rvert \ge m$. Nếu $\lvert c_2 \rvert \ge 16808$, tổng ít nhất bằng $16808$. Trong trường hợp còn lại, $1 \le \lvert c_2 \rvert \le 16807$, và $c_1 = -16807 c_2 + j m$ với một số nguyên $j$. Ở đây $16807 \lvert c_2 \rvert \le 16807^2 = 282\,475\,249 < m/2$. Nếu $j \ne 0$, thì $\lvert c_1 \rvert > m/2$. Nếu $j = 0$, thì $\lvert c_1 \rvert = 16807 \lvert c_2 \rvert \ge 16807$, và tổng ít nhất bằng $16808$. Vậy giá trị nhỏ nhất là $16808$.
 :::
 
 ::: solution exr:rvgn-ppp-disc

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một [[pseudorandom-generator|bộ sinh số giả ngẫu nhiên]] (P1, @def:pseudorandom-generator) là một ánh xạ tất định từ một trạng thái đến trạng thái tiếp theo, với một đầu ra cho mỗi trạng thái. Từ đó trở đi, P1 giả sử rằng một chương trình lấy được các số đều độc lập trên $(0, 1)$ (@rem:sim-ideal). Mục này nhìn xuống bên dưới giả thiết đó. Trước hết, ta xem một số đều của máy tính là gì. Sau đó, ta nghiên cứu ba loại bộ sinh: các bộ sinh đồng dư tuyến tính, các bộ sinh tuyến tính trên trường $\mathbb{F}_2$ có hai phần tử, và các bộ sinh dựa trên bộ đếm.
+Một [[pseudorandom-generator|bộ sinh số giả ngẫu nhiên]] (P1, @def:pseudorandom-generator) là một ánh xạ tất định từ một trạng thái đến trạng thái tiếp theo, với một đầu ra cho mỗi trạng thái. Từ đó trở đi, P1 giả sử rằng một chương trình lấy được các số đều độc lập trên $(0, 1)$ (@rem:sim-ideal). Mục này xem xét những gì nằm bên dưới giả thiết đó. Trước hết, ta xem một số đều của máy tính là gì. Sau đó, ta nghiên cứu ba loại bộ sinh: các bộ sinh đồng dư tuyến tính, các bộ sinh tuyến tính trên trường $\mathbb{F}_2$ có hai phần tử, và các bộ sinh dựa trên bộ đếm.
 
 ## Số thực kép đều
 
@@ -111,10 +111,10 @@ Kế hoạch: phần 1 đúng vì $c \cdot P_k$ là một số nguyên và khố
 
 1. Bằng quy nạp, $x_{k+i} \equiv a^i x_k \pmod m$. Vậy
 $$ c_1 x_k + c_2 x_{k+1} + \dots + c_d x_{k+d-1} \equiv x_k (c_1 + c_2 a + \dots + c_d a^{d-1}) \equiv 0 \pmod m , $$
-và $c \cdot P_k = (c_1 x_k + \dots + c_d x_{k+d-1}) / m$ là một số nguyên $j$. Gọi $p$ là tổng các $c_i$ dương và $q$ là tổng các $\lvert c_i \rvert$ theo các $c_i$ âm, sao cho $p + q = \sum_i \lvert c_i \rvert$. Với $x$ trong khối lập phương mở, $-q < c \cdot x < p$: cả hai bất đẳng thức đều chặt, vì $c \ne 0$ và mỗi $x_i$ nằm ngặt giữa $0$ và $1$. Vậy $j$ là một trong $p + q - 1$ số nguyên của khoảng mở $(-q, p)$.
+và $c \cdot P_k = (c_1 x_k + \dots + c_d x_{k+d-1}) / m$ là một số nguyên $j$. Gọi $p$ là tổng các $c_i$ dương và $q$ là tổng các $\lvert c_i \rvert$ theo các $c_i$ âm, sao cho $p + q = \sum_i \lvert c_i \rvert$. Với $x$ trong khối lập phương mở, $-q < c \cdot x < p$: cả hai bất đẳng thức đều chặt, vì $c \ne 0$ và mỗi $x_i$ nằm thực sự giữa $0$ và $1$. Vậy $j$ là một trong $p + q - 1$ số nguyên của khoảng mở $(-q, p)$.
 2. Cho $t > 0$ và $K_t = \{ x : \lvert x_1 \rvert + \dots + \lvert x_d \rvert \le t \}$. Tập này compact, lồi và đối xứng. Phần của nó trong góc tọa độ $x_i \ge 0$ là đơn hình $T_t = \{ x \ge 0 : x_1 + \dots + x_d \le t \}$. Theo định lý Tonelli (N6, @thm:fub-tonelli) và quy nạp theo $d$,
 $$ \lambda(T_t) = \int_0^t \frac{(t - s)^{d-1}}{(d - 1)!} \, ds = \frac{t^d}{d!} . $$
-$2^d$ góc tọa độ chỉ gặp nhau trên các siêu phẳng tọa độ, là các tập có độ đo không, nên $\lambda(K_t) = 2^d t^d / d!$. Với $t = (d! \, m)^{1/d}$, số này bằng $2^d m$, và @lem:rvgn-minkowski cho một $c \in \Lambda \cap K_t$ khác không. Cùng với phần 1, số siêu phẳng không vượt quá $\sum_i \lvert c_i \rvert - 1 \le (d! \, m)^{1/d} - 1$.
+Các $2^d$ góc tọa độ chỉ gặp nhau trên các siêu phẳng tọa độ, là các tập có độ đo không, nên $\lambda(K_t) = 2^d t^d / d!$. Với $t = (d! \, m)^{1/d}$, số này bằng $2^d m$, và @lem:rvgn-minkowski cho một $c \in \Lambda \cap K_t$ khác không. Cùng với phần 1, số siêu phẳng không vượt quá $\sum_i \lvert c_i \rvert - 1 \le (d! \, m)^{1/d} - 1$.
 :::
 
 Định lý chặn số siêu phẳng với mọi hệ số nhân. Với $m = 2^{31} - 1$ và $d = 3$, cận là $(6 m)^{1/3} = 2344.37$. Với một số gia $b \ne 0$, $c \cdot P_k$ nằm trong $e/m + \mathbb{Z}$ với một số nguyên $e$ không phụ thuộc vào $k$, nên các điểm nằm trên nhiều nhất $\sum_i \lvert c_i \rvert$ siêu phẳng đã tịnh tiến.
@@ -146,13 +146,13 @@ Mersenne Twister MT19937 của Matsumoto và Nishimura thuộc loại này, vớ
 Cho $A$ là một ma trận khả nghịch cỡ $s \times s$ trên $\mathbb{F}_2$. Dãy $x_{k+1} = A x_k$ có chu kỳ $2^s - 1$ với mọi hạt giống $x_0 \ne 0$ khi và chỉ khi đa thức đặc trưng của $A$ là nguyên thủy trên $\mathbb{F}_2$.
 :::
 
-Ở đây, một đa thức $p$ bậc $s$ trên $\mathbb{F}_2$ là nguyên thủy khi $p(0) = 1$ và số $n \ge 1$ nhỏ nhất sao cho $p$ chia hết $x^n - 1$ là $n = 2^s - 1$.
+Ở đây, một đa thức $p$ bậc $s$ trên $\mathbb{F}_2$ là nguyên thủy khi $p(0) = 1$ và số $n \ge 1$ nhỏ nhất sao cho $x^n - 1$ chia hết cho $p$ là $n = 2^s - 1$.
 
 Cuốn sách này không chứng minh @thm:rvgn-f2-period. Matsumoto và Nishimura phát biểu và dùng nó trong [@matsumoto1998, Section 3.1 and Appendix A]. Với MT19937, họ chứng minh chu kỳ $2^{19937} - 1$. Tính tuyến tính có cái giá của nó: theo định lý Cayley-Hamilton, mỗi bit đầu ra thỏa mãn một hệ thức truy hồi tuyến tính cấp $s$ trên $\mathbb{F}_2$. Các bit công bằng độc lập không thỏa mãn hệ thức truy hồi nào như vậy, nên một phép kiểm định tìm hệ thức truy hồi tuyến tính sẽ phát hiện khuyết điểm này.
 
 ## Các bộ sinh dựa trên bộ đếm
 
-Các bộ sinh cho đến giờ đều chạy một hệ thức truy hồi: để có từ số $k$, ta phải tính mọi từ trước nó. Một thiết kế thứ hai tính mỗi từ từ số thứ tự của nó.
+Các bộ sinh cho đến giờ đều chạy một hệ thức truy hồi: để có từ số $k$, ta phải tính mọi từ trước nó. Một thiết kế thứ hai tính mỗi từ dựa vào số thứ tự của nó.
 
 ::: definition def:rvgn-counter-based (Bộ sinh dựa trên bộ đếm) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
 Một **bộ sinh dựa trên bộ đếm** có một khóa $\kappa$ và một hàm $f_\kappa$ trên các từ. Nó trả về từ $y_k = f_\kappa(k)$ cho bộ đếm $k = 0, 1, 2, \dots$

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:rvgn-weibull {level=1}
-Phân phối Weibull với tham số hình dạng $k > 0$ có hàm phân phối $F(x) = 1 - e^{-x^k}$ với $x \ge 0$. Hãy tìm $F^{-1}$, và cho mẫu ứng với $u = 0.5$ và $k = 2$.
+Phân phối Weibull với tham số hình dạng $k > 0$ có hàm phân phối $F(x) = 1 - e^{-x^k}$ với $x \ge 0$. Hãy tìm $F^{-1}$, và tính mẫu ứng với $u = 0.5$ và $k = 2$.
 :::
 
 ::: exercise exr:rvgn-geometric {level=1}
@@ -47,7 +47,7 @@ Cho $\Theta$ đều trên $S^2$. Dùng @exr:rvgn-beta để chỉ ra rằng $\Th
 :::
 
 ::: exercise exr:rvgn-reservoir-count {level=2}
-Trong @prop:rvgn-reservoir, chỉ ra rằng mỗi phần tử $x_t$ nằm trong các ô ở cuối với xác suất $k / n$. Chỉ ra rằng $k \log \frac{n+1}{k+1} \le k (H_n - H_k) \le k \log \frac{n}{k}$.
+Trong @prop:rvgn-reservoir, chỉ ra rằng mỗi phần tử $x_t$ cuối cùng nằm trong các ô với xác suất $k / n$. Chỉ ra rằng $k \log \frac{n+1}{k+1} \le k (H_n - H_k) \le k \log \frac{n}{k}$.
 :::
 
 ::: exercise exr:rvgn-three-samplers {level=2 compute=true}

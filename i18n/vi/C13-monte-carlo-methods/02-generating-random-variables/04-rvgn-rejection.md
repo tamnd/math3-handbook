@@ -10,10 +10,10 @@ reviewed_by: ""
 
 ## Hàm kẹp
 
-Mỗi vòng tính $f(Y)$, và việc tính $f$ thường tốn hơn phần còn lại của vòng. Một cận dưới của $f$ mà tính rẻ có thể quyết định phần lớn các vòng.
+Mỗi vòng tính $f(Y)$, và việc tính $f$ thường tốn hơn phần còn lại của vòng. Một cận dưới của $f$ dễ tính có thể quyết định phần lớn các vòng.
 
 ::: definition def:rvgn-squeeze (Hàm kẹp) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
-Cho $f \le M g$ như trong @eq:sim-envelope. Một **hàm kẹp** là một hàm đo được $s$ với $0 \le s \le f$. Bộ lấy mẫu loại bỏ với hàm kẹp $s$ chạy mỗi vòng như sau: lấy $Y$ và $V$; nếu $V M g(Y) \le s(Y)$, chấp nhận $Y$ mà không tính $f$. Trong trường hợp ngược lại, nó tính $f(Y)$, và chấp nhận $Y$ khi $V M g(Y) \le f(Y)$.
+Cho $f \le M g$ như trong @eq:sim-envelope. Một **hàm kẹp** (squeeze) là một hàm đo được $s$ với $0 \le s \le f$. Bộ lấy mẫu loại bỏ với hàm kẹp $s$ chạy mỗi vòng như sau: lấy $Y$ và $V$; nếu $V M g(Y) \le s(Y)$, chấp nhận $Y$ mà không tính $f$. Trong trường hợp ngược lại, nó tính $f(Y)$, và chấp nhận $Y$ khi $V M g(Y) \le f(Y)$.
 :::
 
 ::: proposition prop:rvgn-squeeze (Hàm kẹp chỉ thay đổi chi phí) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
@@ -61,7 +61,7 @@ $$ f(y) \ge c \, e^{-r (y - m)/t} . $$
 Lấy tích phân trên $[m, x]$. Vì $f$ là một mật độ, ta có $1 \ge c t (1 - e^{-r}) / r$ khi $r > 0$, và $1 \ge c t$ khi $r = 0$. Ta có $r / (1 - e^{-r}) \le r + 1$, vì bất đẳng thức này tương đương với $(1 + r) e^{-r} \le 1$, là điều đúng vì $e^{r} \ge 1 + r$. Vậy trong cả hai trường hợp $c t \le 1 + r$, tức là $f(x) = c e^{-r} \le c e^{1 - c t}$. Cùng với $f \le c$, ta được cận cần chứng minh. Hàm bao bằng $c$ trên $[m - 1/c, m + 1/c]$, với tích phân $2$, và mỗi đuôi có tích phân $\int_{1/c}^\infty c e^{1 - c u} \, du = 1$.
 :::
 
-Hàm bao này dễ lấy mẫu. Với xác suất $\frac12$, lấy một điểm đều của $[m - 1/c, m + 1/c]$; trong trường hợp ngược lại, lấy $m \pm (1 + E)/c$ với $E \sim \operatorname{Exp}(1)$ và một dấu công bằng. Với phân phối chuẩn, $c = (2\pi)^{-1/2}$, và hàm LogConcave của chúng tôi cần $3.99411 \pm 0.00346$ vòng cho mỗi mẫu, từ $10^6$ mẫu với hạt giống $42$. Hằng số $4$ đúng cho mọi mật độ lõm loga, nhưng một hàm bao được tinh chỉnh như hàm bao của @sec:rvgn-opening, với $M = 1.3155$, cần ít hơn ba lần số vòng.
+Hàm bao này dễ lấy mẫu. Với xác suất $\frac12$, lấy một điểm đều của $[m - 1/c, m + 1/c]$; trong trường hợp ngược lại, lấy $m \pm (1 + E)/c$ với $E \sim \operatorname{Exp}(1)$ và một dấu công bằng. Với phân phối chuẩn, $c = (2\pi)^{-1/2}$, và hàm LogConcave của chúng tôi cần $3.99411 \pm 0.00346$ vòng cho mỗi mẫu, từ $10^6$ mẫu với hạt giống $42$. Hằng số $4$ đúng cho mọi mật độ lõm loga, nhưng một hàm bao được tinh chỉnh như hàm bao của @sec:rvgn-opening, với $M = 1.3155$, chỉ cần khoảng một phần ba số vòng đó.
 
 ::: check chk:rvgn-rejection
 

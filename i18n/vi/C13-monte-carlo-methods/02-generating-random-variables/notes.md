@@ -14,7 +14,7 @@ Kinderman và Monahan đưa ra phương pháp tỉ số các biến đều năm 
 
 ## Đi tiếp từ đây
 
-Chương 3 dùng các bộ lấy mẫu của chương này và làm cho các ước lượng chính xác hơn với cùng chi phí. Chương 4 thay đổi phân phối mà ta lấy mẫu, để các biến cố hiếm trở nên thường gặp. Chương 5 thay các điểm ngẫu nhiên bằng các điểm có độ chênh lệch thấp. Từ Chương 6 trở đi, các mục tiêu không có bộ lấy mẫu chính xác, và một xích Markov thay cho các mẫu độc lập.
+Chương 3 dùng các bộ lấy mẫu của chương này và làm cho các ước lượng chính xác hơn với cùng chi phí. Chương 4 thay đổi phân phối mà ta lấy mẫu, để các biến cố hiếm trở nên thường gặp. Chương 5 thay các điểm ngẫu nhiên bằng các điểm có độ lệch thấp. Từ Chương 6 trở đi, các mục tiêu không có bộ lấy mẫu chính xác, và một xích Markov thay cho các mẫu độc lập.
 
 ## Sách khác
 

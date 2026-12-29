@@ -9,7 +9,7 @@ reviewed_by: ""
 Một phương pháp Monte Carlo cần các mẫu từ một phân phối. Máy tính cho ta các từ 64 bit. Chương này biến các từ thành các số đều, biến các số đều thành các số có phân phối cho trước, rồi biến các số này thành các vectơ, các điểm trên mặt cầu, các hoán vị và các quá trình điểm. Với mỗi phương pháp, ta chứng minh rằng đầu ra có đúng phân phối nếu các từ đầu vào độc lập và đều, và ta đếm khối lượng công việc.
 
 ::: figure fig:rvgn-opening {fig=c13-rvgn-opening width=1.0 panels=2}
-(a) Chuỗi các bước của @sec:rvgn-opening với hạt giống $2026$. Một từ $B_1$ trở thành biến đều $U$, rồi thành biến mũ $E$. Từ $B_2$ quyết định phép kiểm tra loại bỏ, và từ $B_3$ cho dấu của $Z$. (b) Biểu đồ tần suất của $10^5$ giá trị chuẩn từ ba phương pháp của chương này, mỗi phương pháp chạy từ SplitMix64 với hạt giống $2026$. Ba phương pháp đó là phép loại bỏ từ phân phối mũ, phương pháp Box và Muller, và phương pháp tỉ số các biến đều. Ba biểu đồ tần suất gần như trùng nhau. Đường cong là mật độ chuẩn.
+(a) Chuỗi các bước của @sec:rvgn-opening với hạt giống $2026$. Một từ $B_1$ trở thành biến đều $U$, rồi thành biến mũ $E$. Còn từ $B_2$ quyết định phép kiểm tra loại bỏ, và từ $B_3$ cho dấu của $Z$. (b) Biểu đồ tần suất của $10^5$ giá trị chuẩn từ ba phương pháp của chương này, mỗi phương pháp chạy từ SplitMix64 với hạt giống $2026$. Ba phương pháp đó là phép loại bỏ từ phân phối mũ, phương pháp Box-Muller, và phương pháp tỉ số các biến đều. Ba biểu đồ tần suất gần như trùng nhau. Đường cong là mật độ chuẩn.
 :::
 
 ## Mục tiêu

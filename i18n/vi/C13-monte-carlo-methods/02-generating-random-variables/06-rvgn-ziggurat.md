@@ -34,7 +34,7 @@ Vậy lớp $L_i = [0, x_i] \times [f(x_i), f(x_{i-1})]$ với $i \ge 1$ có di�
 4. Nếu chưa có gì được trả về, bắt đầu một vòng mới.
 
 ::: theorem thm:rvgn-ziggurat (Ziggurat là chính xác) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
-Dưới @eq:rvgn-ziggurat-layers, phương pháp ziggurat trả về $X$ có mật độ $f / \int_0^\infty f$ trên $[0, \infty)$. Số vòng có phân phối hình học với kỳ vọng $M = N v / \int_0^\infty f$.
+Với điều kiện @eq:rvgn-ziggurat-layers, phương pháp ziggurat trả về $X$ có mật độ $f / \int_0^\infty f$ trên $[0, \infty)$. Số vòng có phân phối hình học với kỳ vọng $M = N v / \int_0^\infty f$.
 :::
 
 ::: proof
@@ -46,7 +46,7 @@ Bước 2. Đặt $A_f = \{ (x, y) : x \ge 0, \ 0 \le y \le f(x) \}$. Nếu $I \
 
 Bước 3. Với $x_{j-1} < x \le x_j$, lát cắt đứng của $Z$ tại $x$ là khoảng $[0, f(x_{j-1})]$, và với $x > r$, nó là $[0, f(x)]$. Gọi độ dài của nó là $H(x)$. Khi đó $f \le H$. Theo định lý Tonelli, $X$ có mật độ $g = H / (N v)$, và khi biết $X$, độ cao $Y$ đều trên $[0, H(X)]$. Vậy $V = Y / H(X)$ đều trên $[0, 1]$ và độc lập với $X$. Với $\bar f = f / \int f$, ta có $\bar f \le M g$, và
 $$ P \in A_f \iff V H(X) \le f(X) \iff V M g(X) \le \bar f(X) . $$
-Đây là phép kiểm tra của @def:rejection-sampler cho đề xuất $g$. Các vòng dùng các lần lấy mẫu mới, nên chúng độc lập, và @thm:rejection-correct cho mật độ $\bar f$ và số vòng có phân phối hình học với kỳ vọng $M$.
+Đây là phép kiểm tra của @def:rejection-sampler cho mật độ đề xuất $g$. Các vòng dùng các lần lấy mẫu mới, nên chúng độc lập, và @thm:rejection-correct cho mật độ $\bar f$ và số vòng có phân phối hình học với kỳ vọng $M$.
 :::
 
 Với phân phối chuẩn, $f(x) = e^{-x^2/2}$ cho phân phối nửa chuẩn, và một dấu ngẫu nhiên cho $\mathcal{N}(0, 1)$. Đuôi cần một bộ lấy mẫu chính xác. Phương pháp năm 1964 của Marsaglia, như được trình bày trong [@marsaglia2000], lấy $E, E' \sim \operatorname{Exp}(1)$ độc lập và đặt $t = E / r$. Nó trả về $r + t$ khi $2 E' \ge t^2$, và trong trường hợp ngược lại thì bắt đầu lại. Đây là phép loại bỏ từ mật độ $r e^{-r t}$ cho mật độ tỉ lệ với $e^{-(r + t)^2/2} = e^{-r^2/2} e^{-r t} e^{-t^2/2}$, với phép kiểm tra $e^{-E'} \le e^{-t^2/2}$.

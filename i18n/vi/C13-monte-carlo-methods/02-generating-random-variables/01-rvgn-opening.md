@@ -33,7 +33,7 @@ với dấu bằng tại $x = 1$, vì $x - x^2/2 = \frac12 - \frac12 (x - 1)^2$.
 
 $$ V \le e^{-(E - 1)^2 / 2} . $$
 
-Từ $B_2$ cho $V = 0.471627383941457$ theo bước 1, và cận là $e^{-(E-1)^2/2} = 0.636285797827559$. Vậy vòng này chấp nhận, và $\lvert Z \rvert = E$. Mật độ $\varphi$ là hàm chẵn, nên một dấu công bằng độc lập với $\lvert Z \rvert$ biến phân phối nửa chuẩn thành $\mathcal{N}(0, 1)$.
+Áp dụng bước 1 cho từ $B_2$, ta được $V = 0.471627383941457$, và cận là $e^{-(E-1)^2/2} = 0.636285797827559$. Vậy vòng này chấp nhận, và $\lvert Z \rvert = E$. Mật độ $\varphi$ là hàm chẵn, nên một dấu công bằng độc lập với $\lvert Z \rvert$ biến phân phối nửa chuẩn thành $\mathcal{N}(0, 1)$.
 
 Với hạt giống $2027$, vòng đầu tiên cho $E = 0.428036614650994$ và $V = 0.880$, lớn hơn cận $0.849$. Vậy bộ lấy mẫu bỏ $E$ đi và bắt đầu lại với hai từ tiếp theo. Theo @thm:rejection-correct, số vòng có phân phối hình học với kỳ vọng $M$. Mỗi vòng dùng hai từ và dấu dùng một từ, nên trung bình một giá trị chuẩn tốn $2M + 1 = 3.63$ từ.
 
@@ -58,7 +58,7 @@ Cả bốn phương pháp đều qua phép kiểm định. Phương pháp chia �
 
 Chương này đi theo chuỗi từ các bit đến các đối tượng. @sec:rvgn-uniform tạo các số đều và nghiên cứu các bộ sinh của chúng. Từ @sec:rvgn-inverse đến @sec:rvgn-ziggurat, ta lấy mẫu các phân phối trên đường thẳng bằng phương pháp nghịch đảo, phép loại bỏ, phương pháp tỉ số các biến đều và phương pháp ziggurat. @sec:rvgn-gamma-vectors và @sec:rvgn-combinatorial lấy mẫu các phân phối gamma, các vectơ, các mặt cầu, các hoán vị, các tập con và các quá trình Poisson. @sec:rvgn-next kiểm định các bộ sinh.
 
-Mọi thuật toán của chương đều có trong examples/C13/rng, cùng với các phép thử dùng hạt giống cố định.
+Mọi thuật toán của chương đều có trong examples/C13/rng, cùng với các bài kiểm thử dùng hạt giống cố định.
 
 ::: check chk:rvgn-opening
 

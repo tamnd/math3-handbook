@@ -98,6 +98,6 @@ Các biểu đồ tần suất của độ cao $\Theta_3$ của $10^5$ điểm t
 ::: check chk:rvgn-gamma-vectors
 
 1. Tại sao bộ lấy mẫu gamma loại bỏ một vòng có $W \le 0$ mà không cần phép kiểm tra?
-2. Cho một ma trận $A$ với $A A^\top = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$, và mô tả phân phối của $A Z$.
+2. Hãy tìm một ma trận $A$ với $A A^\top = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$, và mô tả phân phối của $A Z$.
 3. Làm thế nào để có một điểm đều trong hình cầu đơn vị $\mathbb{B} \subseteq \mathbb{R}^d$ từ $\Theta$ và thêm một biến đều $U$?
 :::
