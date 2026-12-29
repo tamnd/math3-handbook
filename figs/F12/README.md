@@ -4,6 +4,7 @@ Written by `mhb figs --index --volume F12`; do not edit. Each picture is drawn f
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
+| <img src="f12-front-chapter-graph.svg" width="220" alt="f12-front-chapter-graph"><br>f12-front-chapter-graph | [f12-front-chapter-graph.py `chapter_graph`](f12-front-chapter-graph.py#L178) | fig:f12-chapter-graph | [F12-history-of-mathematics/00-front/01-f12-how-to-use.md:17](../../content/F12-history-of-mathematics/00-front/01-f12-how-to-use.md#L17) |
 | <img src="f12-srcm-bakhshali.svg" width="220" alt="f12-srcm-bakhshali"><br>f12-srcm-bakhshali | [f12-srcm-bakhshali.py `draw`](f12-srcm-bakhshali.py#L43) | fig:srcm-bakhshali | [F12-history-of-mathematics/01-sources-and-methods/04-srcm-dating.md:157](../../content/F12-history-of-mathematics/01-sources-and-methods/04-srcm-dating.md#L157) |
 | <img src="f12-srcm-copy-chain.svg" width="220" alt="f12-srcm-copy-chain"><br>f12-srcm-copy-chain | [f12-srcm-copy-chain.py `draw`](f12-srcm-copy-chain.py#L52) | fig:srcm-copy-chain | [F12-history-of-mathematics/01-sources-and-methods/02-srcm-kinds.md:39](../../content/F12-history-of-mathematics/01-sources-and-methods/02-srcm-kinds.md#L39) |
 | <img src="f12-srcm-decay.svg" width="220" alt="f12-srcm-decay"><br>f12-srcm-decay | [f12-srcm-decay.py `draw`](f12-srcm-decay.py#L38) | fig:srcm-decay | [F12-history-of-mathematics/01-sources-and-methods/04-srcm-dating.md:53](../../content/F12-history-of-mathematics/01-sources-and-methods/04-srcm-dating.md#L53) |
