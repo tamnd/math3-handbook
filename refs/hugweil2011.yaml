@@ -1,0 +1,8 @@
+key: hugweil2011
+type: misc
+authors: [Daniel Hug, Wolfgang Weil]
+title: "A Course on Convex Geometry"
+year: 2011
+url: https://users.fmf.uni-lj.si/lavric/hug%26weil.pdf
+open: true
+note: Course notes of the University of Karlsruhe, revised version 2009/2010, dated January 24, 2011. Theorem 3.4.2 proves the Brunn-Minkowski inequality for convex bodies with its case of equality.

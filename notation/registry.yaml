@@ -4152,6 +4152,8 @@ symbols:
       - scope: G14/01-sheaf-cohomology
         meaning: 'the class of a torsor \mathcal{T} under a sheaf of abelian groups \mathcal{F}, an element of H^1(X, \mathcal{F}), as c(\mathcal{T})'
         concept: torsor-under-sheaf
+      - scope: G26/05-brunn-minkowski
+        meaning: 'the centroid of a body K with interior points, as c(K)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -5231,6 +5233,8 @@ symbols:
         meaning: 'the trigamma function, the second derivative of \ln \Gamma'
       - scope: C17/04-fenchel-rockafellar
         meaning: 'the value function of a perturbation, as v(u) = \inf_x F(x, u)'
+      - scope: G26/05-brunn-minkowski
+        meaning: 'the (n - 1)-dimensional volume of the section K(s) of a body, as v(s)'
   - latex: '\int_{.} .'
     meaning: the integral of f over a box or a Jordan measurable set Q of R^n, as \int_Q f or \int_Q f(\mathbf{x}) \, d\mathbf{x}
     concept: multiple-integral
@@ -8414,6 +8418,8 @@ symbols:
         meaning: 'the sum of d(n) e^{-nx} over n >= 1'
       - scope: F8/11-morley-theorem
         meaning: 'the strongly minimal set \varphi(\mathfrak{M}, a'') in the model \mathfrak{M}, as D(\mathfrak{M}, a'')'
+      - scope: G26/05-brunn-minkowski
+        meaning: 'the first variation of the volume of a convex body K in the direction of L, as D(K, L)'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -8482,6 +8488,8 @@ symbols:
         meaning: 'the complete elliptic integral of the first kind with the modulus k, as K(k)'
       - scope: F13/12-beyond-predicativity
         meaning: 'the set of the outer terms \psi(b) of a notation a, those that are not inside of another \psi, as K(a)'
+      - scope: G26/05-brunn-minkowski
+        meaning: 'the section of a body K at the height s in a fixed direction u, as K(s)'
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -10261,6 +10269,9 @@ symbols:
     meaning: the constant with H^n = kappa_n m_n on the Borel sets of the Euclidean space R^n, equal to 2^n/alpha_n
     concept: hausdorff-measure
     volume: N6
+    local:
+      - scope: G26/05-brunn-minkowski
+        meaning: the volume of the unit ball B of R^n
   - latex: '\underline{\dim}_B .'
     meaning: the lower box-counting dimension of a bounded set
     concept: upper-box-counting-dimension
@@ -15539,6 +15550,8 @@ symbols:
       - scope: G16/09-holomorphic-curves
         meaning: 'the space of the J-holomorphic spheres in the class A with a marked point, up to parametrization, as \mathcal{M}(A, J)'
         concept: pseudoholomorphic-curve
+      - scope: G26/05-brunn-minkowski
+        meaning: 'the outer Minkowski content of a compact set A, as \mathcal{M}(A)'
   - latex: '\mathcal{R}'
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
     concept: laurent-tail-divisor
@@ -22292,6 +22305,11 @@ symbols:
     volume: G26
   - latex: 'f^{O}'
     meaning: 'the sum of 2^{in(v)} over the vertices v of a polytope, for an orientation O of its graph'
+    volume: G26
+  # G26 Convex Geometry, Chapter 5
+  - latex: 'K - K'
+    meaning: 'the difference body of a convex body K, the set of the differences x - y with x, y in K'
+    concept: difference-body
     volume: G26
   # D9 Boolean Functions, Chapter 1
   - latex: '\{-1, 1\}^n'
