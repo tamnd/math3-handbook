@@ -6180,6 +6180,8 @@ symbols:
         meaning: 'the exponent of the approximation of the numbers alpha_1, ..., alpha_n with one common denominator, as lambda(alpha)'
       - scope: C7/04-flows-cuts
         meaning: 'the capacity of a smallest cut between x and y, as \lambda(x, y); the capacity of a global minimum cut of G, as \lambda(G)'
+      - scope: D15/01-min-cut-contraction
+        meaning: 'the size of a minimum cut of a multigraph G, the least number of edges between the two sides of a cut, as \lambda(G)'
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -6510,6 +6512,9 @@ symbols:
     meaning: the graph G/e that the contraction of the edge e of G gives
     concept: edge-contraction
     volume: D3
+    local:
+      - scope: D15/01-min-cut-contraction
+        meaning: the multigraph that the contraction of the edge e of G gives, with parallel edges kept and loops removed
   - latex: '\deg^{+}(.)'
     meaning: the out-degree of a vertex v of a directed graph, the number of arcs that leave v
     concept: out-degree
