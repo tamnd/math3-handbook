@@ -16,10 +16,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathrm{ua}(e)$ | the path $A = B$ that the axiom gives for $e : A \simeq B$ | @sec:uafe-univalence |
+| $\mathrm{ua}$ | the inverse of idtoeqv given by univalence | @sec:uafe-univalence |
 | $e' \circ e$ | the composite of the equivalences $e$ and $e'$, first $e$ | @sec:uafe-univalence |
-| $\mathrm{happly}(h)$ | the homotopy $x \mapsto \mathrm{ap}_{\mathrm{ev}_x}(h)$ of a path $h : f = g$ | @sec:uafe-funext |
-| $\mathrm{funext}(H)$ | the path $f = g$ that a homotopy $H : f \sim g$ gives | @sec:uafe-funext |
+| $\mathrm{happly}$ | the map that takes a path $h : f = g$ to the homotopy $x \mapsto \mathrm{ap}_{\mathrm{ev}_x}(h)$ | @sec:uafe-funext |
+| $\mathrm{funext}$ | the inverse of happly that univalence gives, from homotopies to paths between functions | @sec:uafe-funext |
 | $\mathrm{linv}(f)$ | the type of left inverses of $f$ with their homotopies | @sec:uafe-property |
 | $\mathrm{rinv}(f)$ | the type of right inverses of $f$ with their homotopies | @sec:uafe-property |
 | $e^{-1}$ | the left inverse map of an equivalence $e$ | @sec:uafe-structure |
