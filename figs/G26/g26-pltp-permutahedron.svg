@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.28pt" height="198.53pt" viewBox="0 0 184.28 198.53">
 <!-- figure g26-pltp-permutahedron from figs/G26/g26-pltp-permutahedron.py, function permutahedron; fig:pltp-permutahedron -->
-<metadata id="m3-figure">{"name": "g26-pltp-permutahedron", "source": "figs/G26/g26-pltp-permutahedron.py", "function": "permutahedron", "labels": ["fig:pltp-permutahedron"], "sha256": "b5e262b33c9720cfd00eae18e7cf136d0497ede56d7ba6a97ede2dd3976bc838", "alt": "A solid with 24 corners, projected onto the page: the permutahedron for n = 4. Its faces are 8 regular hexagons and 6 squares; the front faces are shaded, and the edges at the back are dashed. One square face and one hexagonal face are darker."}</metadata>
+<metadata id="m3-figure">{"name": "g26-pltp-permutahedron", "source": "figs/G26/g26-pltp-permutahedron.py", "function": "permutahedron", "labels": ["fig:pltp-permutahedron"], "sha256": "47e47f5ac1eebda0d6f042f863cfd6dacc6194f6ce36ae8e9b9d4f3400c95e26", "alt": "A solid with 24 corners, projected onto the page: the permutahedron for n = 4. Its faces are 8 regular hexagons and 6 squares; the front faces are shaded, and the edges at the back are dashed. One square face and one hexagonal face have a second color."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 82 0.15 L 154 0.15 L 154 27 L 82 27 Z M 82 0.15 "/>

@@ -58,7 +58,7 @@ DARK = [next(S for S in SUBSETS if FRONT[S] and len(FACETS[S]) == k) for k in (4
 
 ALT = ("A solid with 24 corners, projected onto the page: the permutahedron for n = 4. Its faces are 8 regular hexagons "
        "and 6 squares; the front faces are shaded, and the edges at the back are dashed. One square face and one "
-       "hexagonal face are darker.")
+       "hexagonal face have a second color.")
 
 
 @figure("g26-pltp-permutahedron", size=(FULL * 0.6, 2.8), alt=ALT)
