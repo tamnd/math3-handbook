@@ -9932,6 +9932,7 @@ symbols:
   - latex: 'X /\!\!/ G'
     meaning: 'the action groupoid of a group G that acts on a set X'
     concept: group-action
+    volume: F11
   # F11 Homotopy Type Theory, Chapter 3
   - latex: '\mathrm{singl}(a)'
     meaning: 'the singleton type of a, the type of pairs of a point x and a path from a to x'

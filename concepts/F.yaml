@@ -5583,7 +5583,7 @@
   prerequisites: [identity-type, sigma-type, contractible-type]
 - id: homotopy-fibre-of-map
   term:
-    en: homotopy fibre of a map of types
+    en: homotopy fiber of a map of types
     vi: thớ đồng luân của một ánh xạ giữa các kiểu
   forms:
     en: [homotopy fiber, homotopy fibers]
@@ -5607,10 +5607,10 @@
   prerequisites: [contractible-type, homotopy-fibre-of-map]
 - id: fibrewise-equivalence
   term:
-    en: fibrewise equivalence
+    en: fiberwise equivalence
     vi: tương đương theo từng thớ
   forms:
-    en: [fiberwise equivalence, fiberwise equivalences]
+    en: [fiberwise equivalences]
   home: F11/03-equivalences-and-contractible-types/07-eqvt-families
   prerequisites: [bi-invertible-map, sigma-type, dependent-function-type]
 - id: fundamental-theorem-of-identity-types
