@@ -32,12 +32,12 @@ If $a = b$, then $A = B$. Let $a \ne b$, and read $A - B$ as a polynomial over t
 :::
 
 ::: example ex:fing-eleven (Two strings modulo 11)
-Let $a = 10110010$ and $b = 10100011$, and let $p = 11$. The strings differ in the bits $4$ and $8$, so $A(z) - B(z) = z^4 - 1$. The table gives the fingerprints at all eleven points.
+Let $a = 10110010$ and $b = 10100011$, and let $p = 11$. The strings differ in the bits $4$ and $8$, so $A(z) - B(z) = z^4 - 1$. The table gives the fingerprints modulo $11$ at all eleven points.
 
 | $r$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ | $10$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $A(r) \bmod 11$ | $0$ | $4$ | $2$ | $6$ | $2$ | $7$ | $0$ | $4$ | $2$ | $8$ | $9$ |
-| $B(r) \bmod 11$ | $1$ | $4$ | $9$ | $3$ | $0$ | $10$ | $3$ | $2$ | $10$ | $4$ | $9$ |
+| $A(r)$ | $0$ | $4$ | $2$ | $6$ | $2$ | $7$ | $0$ | $4$ | $2$ | $8$ | $9$ |
+| $B(r)$ | $1$ | $4$ | $9$ | $3$ | $0$ | $10$ | $3$ | $2$ | $10$ | $4$ | $9$ |
 
 They agree only at $r = 1$ and $r = 10$, the two roots of $z^4 - 1$ modulo $11$. So the test errs with probability $\frac{2}{11}$, while @prop:fing-poly-fingerprint gives the bound $\frac{7}{11}$. @fig:fing-poly draws the two polynomials. The prime $11$ is small here so that the table fits. The bound needs only that $p$ is prime.
 :::

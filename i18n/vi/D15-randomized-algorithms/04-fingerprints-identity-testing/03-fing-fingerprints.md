@@ -1,7 +1,7 @@
 ---
 title: "Dấu vân tay"
 source: content/D15-randomized-algorithms/04-fingerprints-identity-testing/03-fing-fingerprints.md
-source_hash: "a77b8143"
+source_hash: "fcfd75b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,12 +36,12 @@ Nếu $a = b$ thì $A = B$. Cho $a \ne b$, và đọc $A - B$ như một đa th�
 :::
 
 ::: example ex:fing-eleven (Hai xâu theo môđun 11)
-Cho $a = 10110010$ và $b = 10100011$, và cho $p = 11$. Hai xâu khác nhau ở các bit $4$ và $8$, nên $A(z) - B(z) = z^4 - 1$. Bảng sau cho các dấu vân tay tại cả mười một điểm.
+Cho $a = 10110010$ và $b = 10100011$, và cho $p = 11$. Hai xâu khác nhau ở các bit $4$ và $8$, nên $A(z) - B(z) = z^4 - 1$. Bảng sau cho các dấu vân tay theo môđun $11$ tại cả mười một điểm.
 
 | $r$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ | $10$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $A(r) \bmod 11$ | $0$ | $4$ | $2$ | $6$ | $2$ | $7$ | $0$ | $4$ | $2$ | $8$ | $9$ |
-| $B(r) \bmod 11$ | $1$ | $4$ | $9$ | $3$ | $0$ | $10$ | $3$ | $2$ | $10$ | $4$ | $9$ |
+| $A(r)$ | $0$ | $4$ | $2$ | $6$ | $2$ | $7$ | $0$ | $4$ | $2$ | $8$ | $9$ |
+| $B(r)$ | $1$ | $4$ | $9$ | $3$ | $0$ | $10$ | $3$ | $2$ | $10$ | $4$ | $9$ |
 
 Chúng chỉ khớp nhau tại $r = 1$ và $r = 10$, hai nghiệm của $z^4 - 1$ theo môđun $11$. Vậy phép kiểm tra sai với xác suất $\frac{2}{11}$, trong khi @prop:fing-poly-fingerprint cho cận $\frac{7}{11}$. @fig:fing-poly vẽ hai đa thức. Ở đây số nguyên tố $11$ nhỏ để bảng vừa trang. Cận chỉ cần $p$ là số nguyên tố.
 :::
