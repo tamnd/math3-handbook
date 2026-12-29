@@ -15,7 +15,11 @@ chapters:
   - 06-internal-logic
   - 07-geometric-morphisms
   - 08-lawvere-tierney
+  - 09-cohen-topos
+  - 10-classifying-toposes
+  - 11-effective-topos
+  - 12-mathlib
 source: content/F10-topos-theory/volume.yaml
-source_hash: "7cb7bce3"
+source_hash: "65413d64"
 translator: agent
 reviewed_by: ""

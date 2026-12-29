@@ -11,7 +11,8 @@ chapters:
   - 03-order-dimension
   - 04-distributive-modular-lattices
   - 05-birkhoff-representation
+  - 06-mobius-functions-of-lattices
 source: content/D13-posets-lattices-matroids/volume.yaml
-source_hash: "aaeb2df9"
+source_hash: "cc235049"
 translator: agent
 reviewed_by: ""

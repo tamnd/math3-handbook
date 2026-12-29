@@ -1,0 +1,12 @@
+key: coquanddanielsson2013
+type: article
+authors: [Thierry Coquand, Nils Anders Danielsson]
+title: Isomorphism is equality
+venue: Indagationes Mathematicae
+volume: 24
+number: 4
+pages: 1105-1120
+year: 2013
+doi: 10.1016/j.indag.2013.09.002
+open: false
+note: Proves in type theory with univalence that isomorphic instances of a large class of algebraic structures, among them monoids on sets and posets, are equal.

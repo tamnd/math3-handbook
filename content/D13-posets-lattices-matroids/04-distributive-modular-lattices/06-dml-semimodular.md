@@ -76,7 +76,7 @@ For a finite lattice $L$ these three statements are equivalent.
 ::: proof
 From 1 to 2. A modular lattice is semimodular by @thm:dml-transposition, as we saw at the end of @sec:dml-modular. The dual of a modular lattice is modular, so it is semimodular too.
 
-From 2 to 3. By @thm:dml-semimodular, $L$ is graded, of rank $n$ say, and @eq:dml-rank-inequality holds. The dual $L^{\mathrm{d}}$ has the same maximal chains, so it is graded of rank $n$, with the rank $\rho^{\mathrm{d}}(x) = n - \rho(x)$. The join of $L^{\mathrm{d}}$ is the meet of $L$. So @eq:dml-rank-inequality in $L^{\mathrm{d}}$ reads
+From 2 to 3. By @thm:dml-semimodular, $L$ is graded, of rank $n$ say, and @eq:dml-rank-inequality holds. The dual $L^*$ has the same maximal chains, so it is graded of rank $n$, with the rank $\rho^*(x) = n - \rho(x)$. The join of $L^*$ is the meet of $L$. So @eq:dml-rank-inequality in $L^*$ reads
 
 $$ (n - \rho(x)) + (n - \rho(y)) \ge (n - \rho(x \wedge y)) + (n - \rho(x \vee y)) , $$
 

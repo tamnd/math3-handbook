@@ -1,0 +1,12 @@
+key: solomon1967
+type: article
+authors: [Louis Solomon]
+title: "The Burnside algebra of a finite group"
+journal: Journal of Combinatorial Theory
+volume: 2
+number: 4
+year: 1967
+pages: 603-615
+doi: 10.1016/S0021-9800(67)80064-4
+open: true
+note: Introduces the Möbius algebra of a finite lattice, the algebra with the lattice as a basis and the meet as the product, while studying the Burnside ring of a finite group.

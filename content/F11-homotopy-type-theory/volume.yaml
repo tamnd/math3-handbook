@@ -10,3 +10,4 @@ chapters:
   - 02-paths-and-groupoid-laws
   - 03-equivalences-and-contractible-types
   - 04-univalence-and-function-extensionality
+  - 05-n-types-hierarchy

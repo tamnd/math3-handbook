@@ -31,7 +31,7 @@ The element $x \vee y$ is an upper bound of $x$, since $x \vee (x \vee y) = (x \
 
 The two constructions undo each other. From a lattice we get operations with the laws, and the order of these operations is the old order by the "moreover" part. From operations with the laws we get an order, and its join and meet are the old operations. So you can think of a lattice as an order or as an algebra, and use whichever is easier.
 
-The laws come in pairs: each law for $\vee$ has a twin for $\wedge$. This gives the *duality principle*. The *dual* of a lattice $L$ is the same set with the reverse order, $x \le^{\mathrm{d}} y$ when $y \le x$. It is again a lattice, with the join of $L$ as its meet and the meet of $L$ as its join. So when a statement holds in every lattice, the statement with $\le$ and $\ge$ exchanged, and $\vee$ and $\wedge$ exchanged, also holds in every lattice.
+The laws come in pairs: each law for $\vee$ has a twin for $\wedge$. This gives the *duality principle*. The *dual* $L^*$ of a lattice $L$ is the same set with the reverse order: $x \le y$ in $L^*$ when $y \le x$ in $L$. It is again a lattice, with the join of $L$ as its meet and the meet of $L$ as its join. So when a statement holds in every lattice, the statement with $\le$ and $\ge$ exchanged, and $\vee$ and $\wedge$ exchanged, also holds in every lattice.
 
 ## Half of the operations is enough
 
