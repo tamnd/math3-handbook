@@ -1,9 +1,9 @@
 title: "Thời gian địa phương và công thức Tanaka"
-budget: 28
+budget: 26
 concepts: [local-time, tanaka-formula, ito-tanaka-formula, occupation-times-formula, skorokhod-reflection-lemma, reflected-brownian-motion, ray-knight-theorem]
 figures: [p6-ltim-surface, p6-ltim-occupation, p6-ltim-tanaka, p6-ltim-convex, p6-ltim-density, p6-ltim-skorokhod, p6-ltim-levy, p6-ltim-tanaka-sde, p6-ltim-ray-knight]
 sources: [levy1948, trotter1958, skorokhod1961b, ray1963, knight1963, tanaka1963, meyer1976, karatzasshreve1991, revuzyor1999, legall2016, morters2010, feller1971, mathlib2026, degenneledvinkamarionpfaffelhuber2025, coelho2026]
 source: content/P6-stochastic-calculus/09-local-time/chapter.yaml
-source_hash: "67624693"
+source_hash: "f313fb9c"
 translator: agent
 reviewed_by: ""
