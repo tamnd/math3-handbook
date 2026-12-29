@@ -80,7 +80,7 @@ For $d = 3$ the relation $h_1 = h_2$ is Euler's relation for simple polytopes. I
 
 Polarity carries all of this to simplicial polytopes. Let $Q \subseteq \mathbb{R}^d$ be a simplicial polytope of dimension $d$ with $0 \in \operatorname{int} Q$. By @prop:pltp-simple-simplicial its polar $Q^\circ$ is simple, and by @prop:pltp-polar-faces $f_{j-1}(Q) = f_{d-j}(Q^\circ)$. Put $h(Q) = h(Q^\circ)$. @thm:fltc-h-vector with $k = d - j$ becomes
 $$ f_{j-1}(Q) = \sum_{i=0}^{j} \binom{d - i}{j - i} h_i(Q), \qquad 0 \le j \le d. $$
-Its matrix is triangular with entries $1$ on the diagonal, so $f(Q)$ determines $h(Q)$, and $h(Q)$ does not depend on the point that we move to $0$. An affine map of $\operatorname{aff} Q$ onto $\mathbb{R}^d$ keeps the faces, so $h(Q)$ is defined for each simplicial polytope of dimension $d$. Multiply by $(x - 1)^{d-j}$, sum over $j$, and use @thm:binomial-theorem on $\sum_m \binom{d - i}{m} (x - 1)^{d - i - m} = x^{d-i}$. This gives
+Its matrix depends only on $d$ and is triangular with entries $1$ on the diagonal, so $f(Q)$ determines $h(Q)$. In particular $h(Q)$ does not depend on which interior point of $Q$ is the origin. For any simplicial polytope $Q$ of dimension $d$, take an affine bijection of $\operatorname{aff} Q$ onto $\mathbb{R}^d$ that sends a point of $\operatorname{relint} Q$ to $0$. It keeps the faces, and we let $h(Q)$ be the h-vector of the image. Multiply the equations by $(x - 1)^{d-j}$, sum over $j$, and use @thm:binomial-theorem on $\sum_m \binom{d - i}{m} (x - 1)^{d - i - m} = x^{d-i}$. This gives
 $$ \sum_{j=0}^{d} f_{j-1}(Q) (x - 1)^{d - j} = \sum_{i=0}^{d} h_i(Q) x^{d - i}, $$
 and the coefficient of $x^{d-i}$ on the left gives
 $$ h_i(Q) = \sum_{j=0}^{i} (-1)^{i - j} \binom{d - j}{i - j} f_{j-1}(Q). $$
