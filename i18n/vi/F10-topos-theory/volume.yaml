@@ -10,7 +10,8 @@ chapters:
   - 01-presheaf-categories
   - 02-topologies-sites
   - 03-sheaves-sites
+  - 04-giraud
 source: content/F10-topos-theory/volume.yaml
-source_hash: "28eb7c75"
+source_hash: "5ba07f03"
 translator: agent
 reviewed_by: ""
