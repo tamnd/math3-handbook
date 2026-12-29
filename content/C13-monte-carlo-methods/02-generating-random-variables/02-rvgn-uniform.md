@@ -122,6 +122,7 @@ Our program checks the relation $9 x_k - 6 x_{k+1} + x_{k+2} \equiv 0 \pmod{2^{3
 :::
 
 @fig:rvgn-randu shows the planes. The search is the function MinPlanes of examples/C13/rng/lcg.go.
+
 ::: figure fig:rvgn-randu {fig=c13-rvgn-randu-planes width=0.9}
 Triples of consecutive outputs seen along the direction $c = (9, -6, 1)$. The horizontal coordinate is $c \cdot P_k$, and the vertical coordinate is the product of $P_k$ with a unit vector orthogonal to $c$. (a) RANDU from the seed $1$: all 3000 triples sit on the 15 lines $c \cdot P_k = -5, \dots, 9$. (b) SplitMix64 from the seed $2026$: the 3000 triples fill the band with no lines.
 :::
