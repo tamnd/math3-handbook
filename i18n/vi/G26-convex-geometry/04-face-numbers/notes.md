@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Bruggesser và Mani đã chứng minh rằng biên của một đa diện lồi bóc vỏ được. Chứng minh của họ đi từ một điểm gần tâm của một mặt tối đa ra vô cực, rồi quay trở lại từ phía bên kia, như trong @thm:fltc-line-shelling [@kalai2017, Theorem 19.5.5]. Barvinok viết rằng Balinski đã chứng minh @thm:fltc-balinski năm 1961, và ông ghi công thuật toán của @thm:fltc-kalai cho G. Kalai [@barvinok2010, Sections 26 and 27]. Sổ tay ghi công định lý nói rằng các đa diện đơn được xác định bởi đồ thị của chúng cho Blind và Mani-Levitska, với một chứng minh đơn giản của Kalai [@kalai2017, Theorem 19.5.29].
+Bruggesser và Mani đã chứng minh rằng biên của một đa diện lồi bóc vỏ được. Chứng minh của họ đi từ một điểm gần tâm của một mặt tối đa ra tới vô cùng, rồi quay trở lại từ phía bên kia, như trong @thm:fltc-line-shelling [@kalai2017, Theorem 19.5.5]. Barvinok viết rằng Balinski đã chứng minh @thm:fltc-balinski năm 1961, và ông ghi công thuật toán của @thm:fltc-kalai cho G. Kalai [@barvinok2010, Sections 26 and 27]. Sổ tay ghi công định lý nói rằng các đa diện đơn được xác định bởi đồ thị của chúng cho Blind và Mani-Levitska, với một chứng minh đơn giản của Kalai [@kalai2017, Theorem 19.5.29].
 
 Sổ tay gọi các phương trình Dehn-Sommerville cho đa diện lồi là kinh điển. Sổ tay nói rằng McMullen là người đầu tiên chứng minh định lý chặn trên cho đa diện lồi, và Stanley đã mở rộng nó cho các mặt cầu [@billerabjorner2017, comments to Section 17.3].
 
@@ -20,4 +20,4 @@ Trong số chiều $4$ không có kết quả nào giống @thm:fltc-steinitz. �
 
 Chương 7 dùng @cor:fltc-facet-graph. Tập Lý thuyết đồ thị (D3) nghiên cứu đồ thị phẳng, là bối cảnh của @thm:fltc-steinitz. Tập Tôpô đại số (G5) nghiên cứu đặc trưng Euler, và @thm:fltc-euler là một trường hợp riêng của nó. Tập Giải tích lồi (C17) quay lại với các đường đi trên đa diện lồi và giả thuyết Hirsch. Tập Lý thuyết Hodge tổ hợp (X11) nghiên cứu các phương pháp đứng sau các chứng minh của g-định lý.
 
-Mathlib [@mathlib2026] có `Matrix.det_vandermonde`, có các thứ tự phân bậc dưới dạng `GradeOrder`, và có các đồ thị liên thông dưới dạng `SimpleGraph.Connected`. Mathlib không có các mặt của đa diện lồi, nên chương này không có liên hệ nào với Lean ngoài @exr:fltc-lean-h-to-f.
+Mathlib [@mathlib2026] có `Matrix.det_vandermonde`, các thứ tự phân bậc dưới dạng `GradeOrder` và các đồ thị liên thông dưới dạng `SimpleGraph.Connected`. Mathlib không có các mặt của đa diện lồi, nên chương này không có liên hệ nào với Lean ngoài @exr:fltc-lean-h-to-f.

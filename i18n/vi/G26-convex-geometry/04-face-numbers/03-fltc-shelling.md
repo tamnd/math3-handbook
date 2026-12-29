@@ -91,7 +91,7 @@ Chứng minh theo kế hoạch sau.
 
 (A) nếu $t_j > 0$, thì $i < j$ khi và chỉ khi $\langle a_i, x_j \rangle > 1$; nếu $t_j < 0$, thì $i < j$ khi và chỉ khi $\langle a_i, x_j \rangle < 1$.
 
-*Số chiều một.* Nếu $d = 1$, thì $P$ là một đoạn thẳng và $m = 2$. Phần 4 đúng theo @def:fltc-shelling. Trong phần 3 chỉ có trường hợp $j = m = 2$, và $U_2 = F_2 \cap F_1$ là tập rỗng, tức là hợp các mặt tối đa của điểm $F_2$ (mặt tối đa duy nhất của nó là $\varnothing$). Bây giờ cho $d \ge 2$, và giả thiết định lý đúng ở số chiều $d - 1$.
+*Số chiều một.* Nếu $d = 1$, thì $P$ là một đoạn thẳng và $m = 2$. Phần 4 đúng theo @def:fltc-shelling. Trong phần 3 chỉ có trường hợp $j = m = 2$, và $U_2 = F_2 \cap F_1$ là tập rỗng, tức là hợp các mặt tối đa của điểm $F_2$ (nó chỉ có một mặt tối đa là $\varnothing$). Bây giờ cho $d \ge 2$, và giả thiết định lý đúng ở số chiều $d - 1$.
 
 *Các mặt tối đa của $F_j$.* Cho $G$ là một mặt tối đa của $F_j$. Theo @lem:fltc-faces-of-face, $G$ là một mặt của $P$ có số chiều $d - 2$, nên theo @prop:pltp-ridge, nó nằm trong đúng hai mặt tối đa của $P$, là $F_j$ và một mặt tối đa nữa $F_{i(G)}$. Tập $F_j \cap F_{i(G)}$ là một mặt của $F_j$ (@prop:pltp-faces, phần 5, và @lem:fltc-faces-of-face). Mặt này chứa $G$, và nó khác $F_j$, vì hai mặt tối đa cùng số chiều không thể nằm trong nhau (@thm:fltc-lattice, phần 2). Cũng theo phần đó, $F_j \cap F_{i(G)} = G$. Vậy $\langle a_{i(G)}, x \rangle \le 1$ trên $F_j$, và dấu bằng xảy ra đúng trên $G$, tức là $G = F(F_j, a_{i(G)})$ và $h_{F_j}(a_{i(G)}) = 1$. Bao afin của $F_j$ là $H_j$, vì cả hai có số chiều $d - 1$. Bây giờ @thm:pltp-facets, phần 1, áp dụng cho $F_j$ với $u_G = a_{i(G)}$, cho
 

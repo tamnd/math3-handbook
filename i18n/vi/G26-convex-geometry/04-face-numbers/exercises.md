@@ -75,7 +75,7 @@ Chứng minh rằng $C(n, d)$ có $\frac{n}{n - e} \binom{n - e}{e}$ mặt tối
 :::
 
 ::: exercise exr:fltc-centrally-symmetric {level=4 source=billerabjorner2017}
-Một đa diện lồi $Q$ là đối xứng tâm nếu $Q = -Q$. Stanley đã chứng minh rằng một đa diện đơn hình đối xứng tâm có số chiều $d$ có $g_i \ge \binom{d}{i} - \binom{d}{i-1}$ với $1 \le i \le \lfloor d/2 \rfloor$ [@billerabjorner2017, Theorem 17.3.9]. Hãy suy ra rằng nó có ít nhất $2^d$ mặt tối đa.
+Một đa diện lồi $Q$ là đối xứng tâm nếu $Q = -Q$. Stanley đã chứng minh rằng một đa diện đơn hình đối xứng tâm có số chiều $d$ thỏa mãn $g_i \ge \binom{d}{i} - \binom{d}{i-1}$ với $1 \le i \le \lfloor d/2 \rfloor$ [@billerabjorner2017, Theorem 17.3.9]. Hãy suy ra rằng nó có ít nhất $2^d$ mặt tối đa.
 :::
 
 ## Cùng trao đổi

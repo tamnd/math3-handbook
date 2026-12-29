@@ -59,7 +59,7 @@ Trong ngôn ngữ của các tập sắp thứ tự, phần 3 nói rằng $L(P)$
 
 ## Mỗi đoạn là một dàn các mặt
 
-Trong hình chóp, đoạn $[\{5\}, P]$ từ đỉnh chóp lên tới $P$ chứa đỉnh chóp, $4$ cạnh tại đỉnh chóp, $4$ tam giác và $P$. Mười mặt này được sắp như các mặt $\varnothing$, $4$ đỉnh, $4$ cạnh và chính hình vuông. Trong hình lập phương, đoạn từ một đỉnh tới hình lập phương có $1 + 3 + 3 + 1 = 8$ phần tử, được sắp như các mặt của một tam giác. Kết quả sau nói rằng mỗi đoạn là dàn các mặt của một đa diện lồi nào đó.
+Trong hình chóp, đoạn $[\{5\}, P]$ từ đỉnh chóp lên tới $P$ chứa đỉnh chóp, $4$ cạnh tại đỉnh chóp, $4$ tam giác và $P$. Cả $10$ mặt này được sắp như các mặt $\varnothing$, $4$ đỉnh, $4$ cạnh và chính hình vuông. Trong hình lập phương, đoạn từ một đỉnh tới hình lập phương có $1 + 3 + 3 + 1 = 8$ phần tử, được sắp như các mặt của một tam giác. Kết quả sau nói rằng mỗi đoạn là dàn các mặt của một đa diện lồi nào đó.
 
 ::: proposition prop:fltc-intervals (Các đoạn là dàn các mặt) {lean="none: Mathlib không có các mặt của đa diện lồi"}
 Cho $F \subseteq G$ là các mặt của một đa diện lồi $P$. Có một đa diện lồi $Q$ có số chiều $\dim G - \dim F - 1$ và một song ánh từ $[F, G]$ lên $L(Q)$ bảo toàn quan hệ bao hàm theo cả hai chiều.

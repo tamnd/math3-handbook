@@ -18,7 +18,7 @@ Hãy đếm các đỉnh, các cạnh và các mặt phẳng bao quanh một kh�
 | khối mười hai mặt | $20$ | $30$ | $12$ | $2$ |
 | khối hai mươi mặt | $12$ | $30$ | $20$ | $2$ |
 
-Cột cuối luôn bằng $2$. Hình lập phương $[-1, 1]^3$ cho thấy một lý do của quy luật này. Tám đỉnh của nó là các điểm $(\pm 1, \pm 1, \pm 1)$, và sáu mặt bên của nó là các tập $x_i = \pm 1$. Mỗi cạnh trong $12$ cạnh của nó được cho bởi một tọa độ tự do và một cách chọn dấu cho hai tọa độ kia, nên $E = 3 \cdot 4$.
+Cột cuối luôn bằng $2$. Hình lập phương $[-1, 1]^3$ cho thấy một lý do của quy luật này. Nó có $8$ đỉnh, đó là các điểm $(\pm 1, \pm 1, \pm 1)$, và $6$ mặt bên của nó là các tập $x_i = \pm 1$. Mỗi cạnh trong $12$ cạnh của nó được cho bởi một tọa độ tự do và một cách chọn dấu cho hai tọa độ kia, nên $E = 3 \cdot 4$.
 
 Các đỉnh, các cạnh và các mặt bên của một đa diện lồi là các mặt có số chiều $0$, $1$ và $2$ của nó (@def:pltp-face). Trong chương này $P$ là một đa diện lồi, và ta đếm các mặt của nó ở mỗi số chiều.
 
@@ -26,7 +26,7 @@ Các đỉnh, các cạnh và các mặt bên của một đa diện lồi là c
 Cho $P$ là một đa diện lồi có số chiều $d \ge 0$. Với $-1 \le i \le d$, gọi $f_i(P)$ là số các mặt có số chiều $i$ của $P$. **f-vectơ** của $P$ là $f(P) = (f_0(P), f_1(P), \dots, f_{d-1}(P))$.
 :::
 
-Mặt rỗng là mặt có số chiều $-1$ duy nhất, và $P$ là mặt có số chiều $d$ duy nhất (@prop:pltp-faces, phần 3). Vậy luôn có $f_{-1}(P) = 1$ và $f_d(P) = 1$, và f-vectơ bỏ hai số này ra. Một đa giác có $k$ đỉnh có $f = (k, k)$. Hình lập phương có $f = (8, 12, 6)$. Ta viết $f_i$ thay cho $f_i(P)$ khi chỉ có một đa diện lồi đang được xét.
+Chỉ mặt rỗng có số chiều $-1$, và chỉ $P$ có số chiều $d$ (@prop:pltp-faces, phần 3). Vậy luôn có $f_{-1}(P) = 1$ và $f_d(P) = 1$, và f-vectơ bỏ hai số này ra. Một đa giác có $k$ đỉnh có $f = (k, k)$. Hình lập phương có $f = (8, 12, 6)$. Ta viết $f_i$ thay cho $f_i(P)$ khi chỉ có một đa diện lồi đang được xét.
 
 ## Số chiều bốn
 
@@ -47,7 +47,7 @@ với mọi đa diện lồi có số chiều $d$.
 Các ví dụ dẫn tới ba câu hỏi của chương này.
 
 1. Những phương trình tuyến tính nào đúng cho số các mặt của mọi đa diện lồi có số chiều $d$? Mục 4.4 chứng minh rằng mỗi phương trình như vậy suy ra từ hệ thức Euler. Các đa diện đơn thỏa mãn nhiều hệ thức hơn, và Mục 4.5 tìm các hệ thức này bằng h-vectơ.
-2. Những bộ ba $(V, E, F)$ nào là số đếm của một đa diện lồi có số chiều $3$? Mục 4.6 cho câu trả lời đầy đủ, và @fig:fltc-region minh họa câu trả lời đó. Chẳng hạn, không có đa diện lồi nào có số chiều $3$ và có $7$ cạnh.
+2. Những bộ ba $(V, E, F)$ nào là số đếm của một đa diện lồi có số chiều $3$? Mục 4.6 cho câu trả lời đầy đủ, và @fig:fltc-region minh họa câu trả lời đó. Chẳng hạn, một đa diện lồi có số chiều $3$ không thể có $7$ cạnh.
 3. Một đa diện lồi có $n$ đỉnh có thể có bao nhiêu mặt tối đa? Trong số chiều $3$, câu trả lời là $2n - 4$. Trong số chiều $4$, một đa diện lồi có $7$ đỉnh có thể có $14$ mặt tối đa, và định lý chặn trên ở Mục 4.8 chứng minh rằng $14$ là số lớn nhất.
 
 ::: check chk:fltc-opening

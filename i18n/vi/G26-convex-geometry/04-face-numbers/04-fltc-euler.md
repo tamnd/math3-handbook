@@ -94,7 +94,7 @@ Cho $w = (u, \lambda)$ với $u \in \mathbb{R}^e$ và $\lambda \in \mathbb{R}$. 
 Với hình lăng trụ, $\langle w, (q, s) \rangle = \langle u, q \rangle + \lambda s$, và hai số hạng không phụ thuộc vào nhau. Vậy $F(Q \times [0, 1], w) = F(Q, u) \times F([0, 1], \lambda)$, và các mặt của $[0, 1]$ là $\{0\}$, $\{1\}$ và $[0, 1]$. Ta đếm theo số chiều.
 :::
 
-::: proposition prop:fltc-only-relation (Hệ thức Euler là hệ thức duy nhất) {lean="none: Mathlib không có các mặt của đa diện lồi"}
+::: proposition prop:fltc-only-relation (Ngoài hệ thức Euler không có hệ thức nào khác) {lean="none: Mathlib không có các mặt của đa diện lồi"}
 Cho $d \ge 1$. Bao afin của các f-vectơ của mọi đa diện lồi có số chiều $d$ là siêu phẳng của $\mathbb{R}^d$ cho bởi hệ thức Euler. Vậy bao afin này có số chiều $d - 1$, và mỗi phương trình afin đúng cho mọi f-vectơ đó là một bội của hệ thức Euler.
 :::
 

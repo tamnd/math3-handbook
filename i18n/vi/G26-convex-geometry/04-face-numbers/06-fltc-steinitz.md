@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Ba bất đẳng thức
 
-Hình lăng trụ tam giác có $V = 6$ đỉnh, $E = 9$ cạnh và $F = 5$ mặt tối đa. Hệ thức Euler với $d = 3$ nói rằng $V - E + F = 2$, và ở đây $6 - 9 + 5 = 2$. Mỗi mặt tối đa có ít nhất $3$ cạnh và mỗi cạnh nằm trong $2$ mặt tối đa, nên $2E \ge 3F$. Mỗi đỉnh nằm trên ít nhất $3$ cạnh, nên $2E \ge 3V$, và ở đây $18 \ge 18$. Không có đa diện lồi nào có số chiều $3$ và có $E = 7$. Thật vậy, khi đó $V + F = 9$, nhưng $3V \le 14$ và $3F \le 14$ cho $V, F \le 4$. Mục này chứng minh rằng ba điều kiện này là tất cả các điều kiện. @fig:fltc-region cho thấy miền mà chúng xác định.
+Hình lăng trụ tam giác có $V = 6$ đỉnh, $E = 9$ cạnh và $F = 5$ mặt tối đa. Hệ thức Euler với $d = 3$ nói rằng $V - E + F = 2$, và ở đây $6 - 9 + 5 = 2$. Mỗi mặt tối đa có ít nhất $3$ cạnh và mỗi cạnh nằm trong $2$ mặt tối đa, nên $2E \ge 3F$. Mỗi đỉnh nằm trên ít nhất $3$ cạnh, nên $2E \ge 3V$, và ở đây $18 \ge 18$. Một đa diện lồi có số chiều $3$ không thể có $E = 7$. Thật vậy, khi đó $V + F = 9$, nhưng $3V \le 14$ và $3F \le 14$ cho $V, F \le 4$. Mục này chứng minh rằng ba điều kiện này là tất cả các điều kiện. @fig:fltc-region cho thấy miền mà chúng xác định.
 
 Do $V - E + F = 2$, bất đẳng thức $2E \ge 3F$ tương đương với $F \le 2V - 4$, và $2E \ge 3V$ tương đương với $V \le 2F - 4$. Gộp lại, chúng cho $V \le 2(2V - 4) - 4$, nên $V \ge 4$, và tương tự $F \ge 4$.
 

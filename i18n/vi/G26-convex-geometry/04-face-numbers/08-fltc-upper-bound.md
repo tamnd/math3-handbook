@@ -22,7 +22,7 @@ Cho $P$ là một đa diện đơn có số chiều $d \ge 2$, và $0 \le k \le 
 ::: proof
 Để chứng minh phần 2, cố định một hàm tuyến tính tổng quát $\ell$, và dùng nó cho $P$ và các mặt tối đa của $P$ (@thm:fltc-h-vector). Cho $v$ là một đỉnh với $\delta(v) = i$. Theo @lem:fltc-simple-vertex, $v$ nằm trong $d$ mặt tối đa $P_{\{j\}}$, $j \in I(v)$, và $P_{\{j\}}$ chứa mọi cạnh tại $v$ trừ $E_j$. Vậy trong $d - i$ mặt tối đa như vậy, $v$ có $i$ cạnh đi xuống, và trong $i$ mặt còn lại, nó có $i - 1$ cạnh đi xuống. Hãy đếm các cặp $(v, F)$ với $v \in F$ mà tại $v$ có $k$ cạnh của $F$ đi xuống. Các đỉnh có $\delta(v) = k + 1$ cho $(k + 1) h_{k+1}$ cặp, và các đỉnh có $\delta(v) = k$ cho $(d - k) h_k$ cặp.
 
-Để chứng minh phần 1, cho $F = P_{\{1\}}$. Theo @lem:fltc-low-face, có một hàm tuyến tính tổng quát sao cho mỗi đỉnh của $F$ thấp hơn mỗi đỉnh nằm ngoài $F$. Tại một đỉnh $v$ của $F$, cạnh $E_1$, là cạnh duy nhất tại $v$ không nằm trong $F$, đi tới một đỉnh nằm ngoài $F$, nên nó đi lên. Vậy số cạnh đi xuống tại $v$ trong $P$ bằng số cạnh đi xuống tại $v$ trong $F$. Do đó $h_k(F)$ đếm một phần của các đỉnh mà $h_k(P)$ đếm.
+Để chứng minh phần 1, cho $F = P_{\{1\}}$. Theo @lem:fltc-low-face, có một hàm tuyến tính tổng quát sao cho mỗi đỉnh của $F$ thấp hơn mỗi đỉnh nằm ngoài $F$. Tại một đỉnh $v$ của $F$, chỉ có một cạnh không nằm trong $F$, đó là cạnh $E_1$, và cạnh này đi tới một đỉnh nằm ngoài $F$, nên nó đi lên. Vậy số cạnh đi xuống tại $v$ trong $P$ bằng số cạnh đi xuống tại $v$ trong $F$. Do đó $h_k(F)$ đếm một phần của các đỉnh mà $h_k(P)$ đếm.
 :::
 
 Có $n$ mặt tối đa, nên phần 1 và phần 2 cho $(k + 1) h_{k+1} + (d - k) h_k \le n h_k$, tức là
@@ -61,11 +61,11 @@ Tổng thứ nhất có ít nhất một số hạng, vì $v \notin H = P_{I(H)}
 Để chứng minh phần 3, ta thấy $\Pi(v')$ đúng theo phần 1, với $H = \varnothing$ cho $\{v'\}$. Cho $u \ne v$ có $\Pi(u)$ trong $P$, và cho $G'$ là một mặt thực sự của $P'$ với $u \in G'$. Nếu $G'$ là một mặt của $P$, thì $G' = \operatorname{conv}(H_1 \cup \{u\})$ như trong $P$, với $v \notin H_1 \subseteq G'$, và $H_1$ là một mặt của $P'$. Nếu không, $G' = \operatorname{conv}(H \cup \{v'\})$, và $u \in H$ vì $u \ne v'$ là một đỉnh của $G'$. Khi đó $H = \operatorname{conv}(H_1 \cup \{u\})$ với $u \notin \operatorname{aff} H_1$, và $G' = \operatorname{conv}(H_2 \cup \{u\})$ với $H_2 = \operatorname{conv}(H_1 \cup \{v'\})$, hoặc $H_2 = \{v'\}$ nếu $H_1 = \varnothing$. Theo phần 1, $H_2$ là một mặt của $P'$. Số chiều của nó là $\dim G' - 1$, nên $u \notin \operatorname{aff} H_2$.
 :::
 
-Hãy kéo mỗi đỉnh của $P$ ra một lần. Mỗi đa diện lồi mới chứa $P$, nên $0$ vẫn nằm bên trong. Cuối cùng mỗi đỉnh $u$ có tính chất $\Pi(u)$. Khi đó mỗi mặt thực sự $G$ là một đơn hình, bằng quy nạp theo $\dim G$: $G = \operatorname{conv}(H \cup \{u\})$ với một đỉnh $u$ của $G$, trong đó $H$ là một đơn hình và $u \notin \operatorname{aff} H$. Với hình lập phương, cách này cho $(8, 12, 6) \to (8, 18, 12)$, và với hình lập phương bốn chiều nó cho $(16, 32, 24, 8) \to (16, 64, 96, 48)$.
+Hãy kéo mỗi đỉnh của $P$ ra một lần. Mỗi đa diện lồi mới chứa $P$, nên $0$ vẫn nằm bên trong. Cuối cùng mỗi đỉnh $u$ có tính chất $\Pi(u)$. Khi đó mỗi mặt thực sự $G$ là một đơn hình, bằng quy nạp theo $\dim G$: $G = \operatorname{conv}(H \cup \{u\})$ với một đỉnh $u$ của $G$, trong đó $H$ là một đơn hình và $u \notin \operatorname{aff} H$. Với hình lập phương, cách này cho $(8, 12, 6) \to (8, 18, 12)$, và với hình lập phương $4$ chiều nó cho $(16, 32, 24, 8) \to (16, 64, 96, 48)$.
 
 ## Định lý
 
-Để phát biểu **định lý chặn trên**, đặt $e = \lfloor d/2 \rfloor$, và với $n \ge d + 1$ đặt $H_i = \binom{n - d - 1 + i}{i}$ với $i \le e$ và $H_i = H_{d-i} = \binom{n - i - 1}{d - i}$ với $i > e$.
+Để phát biểu **định lý chặn trên**, đặt $e = \lfloor d/2 \rfloor$. Cho $n \ge d + 1$, và đặt $H_i = \binom{n - d - 1 + i}{i}$ khi $i \le e$, còn $H_i = H_{d-i} = \binom{n - i - 1}{d - i}$ khi $i > e$.
 
 ::: theorem thm:fltc-upper-bound (Định lý chặn trên) {lean="none: Mathlib không có các mặt của đa diện lồi"}
 Cho $P$ là một đa diện lồi có số chiều $d \ge 2$ với $n$ đỉnh. Khi đó $f_k(P) \le f_k(C(n, d))$ với $0 \le k \le d - 1$, và
@@ -81,9 +81,9 @@ Kế hoạch:
 
 Tịnh tiến $P$ sao cho $0 \in \operatorname{int} P$, và kéo mọi đỉnh của nó ra. Theo @lem:fltc-pulling, cách này cho một đa diện đơn hình $Q$ có $n$ đỉnh và $f_k(P) \le f_k(Q)$. Đa diện cực $Q^\circ$ là đa diện đơn có $n$ mặt tối đa (@prop:pltp-simple-simplicial), và $h(Q) = h(Q^\circ)$. Vậy $h_i(Q) \le \binom{n - d - 1 + i}{i}$ với mọi $i$. Với $i > e$, dùng $h_i = h_{d-i}$ (@thm:fltc-dehn-sommerville) và cận cho $d - i \le e$. Vậy $h_i(Q) \le H_i$ với mọi $i$. Theo @sec:fltc-h-vector, $f_{j-1}(Q) = \sum_{i \le j} \binom{d - i}{j - i} h_i(Q)$, và các hệ số không âm. Vậy $f_{j-1}(Q) \le \sum_{i \le j} \binom{d - i}{j - i} H_i$.
 
-Đa diện $C(n, d)$ là đa diện đơn hình (@thm:fltc-gale), nên chỉ còn phải chứng minh $h_i(C(n, d)) = H_i$ với $i \le e$; tính đối xứng cho phần còn lại. Thay $x$ bởi $1/x$ trong công thức của @sec:fltc-h-vector và nhân hai vế với $x^d$, ta được
-$$ \sum_{i=0}^{d} h_i x^i = \sum_{j=0}^{d} f_{j-1} x^j (1 - x)^{d - j}. $$
-Viết $A \equiv B$ nếu hai đa thức $A$ và $B$ có cùng các hệ số của $x^0, \dots, x^e$. Theo @prop:fltc-neighborly, $f_{j-1} = \binom{n}{j}$ với $j \le e$, và các số hạng với $j > e$ đều $\equiv 0$. Vậy với $m = n - d \ge 1$ và @thm:binomial-theorem,
+Đa diện $C(n, d)$ là đa diện đơn hình (@thm:fltc-gale), nên chỉ còn phải chứng minh $h_i(C(n, d)) = H_i$ với $i \le e$; tính đối xứng cho phần còn lại. Trong công thức của @sec:fltc-h-vector, ta có
+$$ \sum_{i=0}^{d} h_i x^i = \sum_{j=0}^{d} f_{j-1} x^j (1 - x)^{d - j}, $$
+sau khi thay $x$ bởi $1/x$ và nhân hai vế với $x^d$. Viết $A \equiv B$ nếu hai đa thức $A$ và $B$ có cùng các hệ số của $x^0, \dots, x^e$. Theo @prop:fltc-neighborly, $f_{j-1} = \binom{n}{j}$ với $j \le e$, và các số hạng với $j > e$ đều $\equiv 0$. Vậy với $m = n - d \ge 1$ và @thm:binomial-theorem,
 $$ (1 - x)^m \sum_i h_i x^i \equiv \sum_{j \le e} \binom{n}{j} x^j (1 - x)^{n - j} \equiv \sum_{j=0}^{n} \binom{n}{j} x^j (1 - x)^{n - j} = 1 . $$
 Đặt $T_m = \sum_{i \le e} \binom{m - 1 + i}{i} x^i$. Khi đó $(1 - x) T_1 \equiv 1$, và theo quy tắc Pascal (@def:binomial-coefficient), $(1 - x) T_{m+1} \equiv T_m$. Vậy bằng quy nạp theo $m$, ta có $(1 - x)^m T_m \equiv 1$. Nếu $(1 - x)^m D \equiv 0$ và $D \not\equiv 0$, thì hệ số thấp nhất của $D$ dưới $x^{e+1}$ vẫn còn lại trong tích, điều này sai. Vậy $\sum_i h_i x^i \equiv T_m$, tức là $h_i = \binom{n - d - 1 + i}{i} = H_i$ với $i \le e$.
 :::

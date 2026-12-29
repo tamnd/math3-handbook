@@ -22,7 +22,7 @@ Cho $v$ là một đỉnh của $P$. Vì $P$ là đa diện đơn, $v$ nằm tro
 1. Mỗi $x \in \mathbb{R}^d$ viết được thành $x = v + \sum_k c_k w_k$ với $c_k = b_k - \langle a_k, x \rangle$. Vậy $P \subseteq v + \operatorname{pos}\{ w_1, \dots, w_d \}$.
 2. Với mỗi $J \subseteq \{1, \dots, d\}$, tập $P_J$ là một mặt có số chiều $d - |J|$ với $I(P_J) = J$. Mỗi mặt chứa $v$ là một trong các tập này.
 3. Các cạnh tại $v$ là $E_k = P_{\{1, \dots, d\} \setminus \{k\}} = v + [0, s_k] w_k$ với $s_k > 0$, với $k = 1, \dots, d$.
-4. Mặt $P_J$ chứa $E_k$ khi và chỉ khi $k \notin J$. Nếu $\ell$ tuyến tính và $\ell(w_k) > 0$ với mỗi $k \notin J$, thì $v$ là điểm duy nhất của $P_J$ tại đó $\ell$ nhỏ nhất.
+4. Mặt $P_J$ chứa $E_k$ khi và chỉ khi $k \notin J$. Nếu $\ell$ tuyến tính và $\ell(w_k) > 0$ với mỗi $k \notin J$, thì trên $P_J$ hàm $\ell$ chỉ đạt giá trị nhỏ nhất tại $v$.
 :::
 
 ::: proof

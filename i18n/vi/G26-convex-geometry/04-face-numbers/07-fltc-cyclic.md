@@ -35,7 +35,7 @@ Cho $P = \operatorname{conv}\{ v_1, \dots, v_n \}$ là một đa diện cyclic t
 ::: proof
 Cho $F$ là một mặt tối đa. Theo @prop:pltp-faces, phần 4, $F$ là bao lồi của các điểm $v_i$ nằm trong $F$, và các điểm này nằm trong siêu phẳng $\operatorname{aff} F$. Vậy có tối đa $d$ điểm như vậy nằm trong $F$. Chúng phải sinh ra một không gian có số chiều $d - 1$, nên có đúng $d$ điểm và chúng độc lập afin. Vậy $F$ là một đơn hình, và $P$ là đa diện đơn hình.
 
-Với $|S| = d$, đặt $p_S(t) = \prod_{k \in S} (t - t_k) = c_0 + \langle c, \gamma(t) \rangle$, với $c \ne 0$ vì $c_d = 1$. Hàm afin $\phi_S(x) = c_0 + \langle c, x \rangle$ bằng $0$ tại $v_k$ với $k \in S$ và khác $0$ tại các $v_i$ còn lại, vì $p_S$ không có nghiệm nào khác. Với $i \notin S$, thừa số $t_i - t_k$ âm khi và chỉ khi $k > i$, nên dấu của $\phi_S(v_i)$ là $(-1)^{N(i)}$ với $N(i) = |\{ k \in S : k > i \}|$. Với $i < j$ nằm ngoài $S$, hiệu $N(i) - N(j)$ là số các $k \in S$ với $i < k < j$. Vậy điều kiện Gale đúng khi và chỉ khi $\phi_S$ có cùng một dấu $\sigma$ tại mọi $v_i$ với $i \notin S$.
+Với $|S| = d$, đặt $p_S(t) = \prod_{k \in S} (t - t_k) = c_0 + \langle c, \gamma(t) \rangle$, với $c \ne 0$ vì $c_d = 1$. Hàm afin $\phi_S(x) = c_0 + \langle c, x \rangle$ bằng $0$ tại $v_k$ với $k \in S$ và khác $0$ tại các $v_i$ còn lại, vì $p_S$ không có nghiệm nào khác. Với $i \notin S$, thừa số $t_i - t_k$ âm khi và chỉ khi $k > i$, nên dấu của $\phi_S(v_i)$ là $(-1)^{N(i)}$ với $N(i) = |\{ k \in S : k > i \}|$. Với $i < j$ nằm ngoài $S$, hiệu $N(i) - N(j)$ là số các $k \in S$ với $i < k < j$. Vậy điều kiện Gale được thỏa mãn khi và chỉ khi $\phi_S$ có cùng một dấu $\sigma$ tại mọi $v_i$ với $i \notin S$.
 
 Nếu điều kiện đúng, thì $\langle -\sigma c, v_i \rangle = \sigma c_0 - \sigma \phi_S(v_i) \le \sigma c_0$, và dấu bằng xảy ra khi và chỉ khi $i \in S$. Vì $P = \operatorname{conv}\{ v_i \}$, @prop:pltp-faces, phần 4, cho $F(P, -\sigma c) = \operatorname{conv}\{ v_k : k \in S \}$. Mặt này có $d$ đỉnh độc lập afin, nên nó là một mặt tối đa. Ngược lại, cho $F$ là một mặt tối đa với tập đỉnh $\{ v_k : k \in S \}$, và $F = F(P, u)$ với $u \ne 0$. Siêu phẳng $\{ x : \langle u, x \rangle = h_P(u) \}$ và tập các không điểm của $\phi_S$ đều là bao afin của $d$ điểm độc lập $v_k$, $k \in S$. Vậy $\langle u, x \rangle - h_P(u) = \lambda \phi_S(x)$ với một $\lambda \ne 0$ nào đó. Vế trái không lớn hơn $0$ tại mỗi $v_i$, nên $\phi_S$ có cùng một dấu tại mọi $v_i$ với $i \notin S$, và điều kiện Gale đúng.
 :::
@@ -59,6 +59,6 @@ Với $d = 4$, kết quả này cho toàn bộ $f(C(n, 4))$. Ở đây $f_0 = n$
 ::: check chk:fltc-cyclic
 
 1. Tập $\{1, 2, 4, 5\}$ có phải là tập đỉnh của một mặt tối đa của $C(7, 4)$ không? Tập $\{1, 3, 4, 6\}$ thì sao?
-2. $C(10, 4)$ có bao nhiêu mặt tối đa?
+2. Đa diện $C(10, 4)$ có bao nhiêu mặt tối đa?
 3. Vì sao $[v_2, v_9]$ là một cạnh của đa diện cyclic có $9$ đỉnh trong $\mathbb{R}^4$?
 :::
