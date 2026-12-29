@@ -1708,6 +1708,8 @@ symbols:
     concept: sample-standard-deviation
     volume: S22
     local:
+      - scope: C13/02-generating-random-variables
+        meaning: 'a squeeze, 0 <= s <= f'
       - meaning: the successor function n \mapsto S(n) on \omega
         scope: F3/02-relations-naturals
       - meaning: the sine of a Givens rotation
@@ -12672,6 +12674,8 @@ symbols:
     local:
       - scope: C17/12-path-following
         meaning: 'a self-concordant barrier for a convex set Q or a proper cone K'
+      - scope: C13/02-generating-random-variables
+        meaning: 'the standard normal density'
       - scope: C17/10-hyperbolic-polynomials
         meaning: 'the barrier -log p on the interior of the hyperbolicity cone of p'
       - scope: C4/09-interior-point

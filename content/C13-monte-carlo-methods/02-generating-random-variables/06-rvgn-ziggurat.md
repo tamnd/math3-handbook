@@ -34,7 +34,7 @@ Under @eq:rvgn-ziggurat-layers the ziggurat method returns $X$ with the density 
 :::
 
 ::: proof
-Plan: a round draws a point $P$ uniform on the union $Z$ of the layers; it returns $X$ exactly when $P$ lies under the graph of $f$; this makes the round a round of a rejection sampler; @thm:rejection-correct then gives the law and the cost.
+Plan: a round draws a point $P$ uniform on the union $Z$ of the layers. It returns $X$ exactly when $P$ lies under the graph of $f$. So the round is a round of a rejection sampler. Then @thm:rejection-correct gives the law and the cost.
 
 Step 1. Let a round draw $Y$ also when step 2 or 3 does not need it: uniform on $[0, f(r)]$ when $I = 0$ and $X < r$, and uniform on $[0, f(X)]$ in the tail. Put $P = (X, Y)$. Given $I = i \ge 1$, $P$ is uniform on $L_i$. Given $I = 0$, the event $X < r$ has the probability $r f(r) / v$, and then $P$ is uniform on the rectangle. The tail has the probability $\int_r^\infty f / v$, and there $P$ has the density $1 / \int_r^\infty f$ on $T$. By @prop:rvgn-composition, $P$ is uniform on $L_0$. The layers have equal areas and overlap only in segments, so by @prop:rvgn-composition again $P$ is uniform on $Z$, of area $N v$.
 
@@ -57,7 +57,7 @@ For $N = 8$ the program finds $r = 2.338371698247253$ and $v = 0.176173640118777
 | $x_i$ | $0$ | $0.738369$ | $1.027386$ | $1.262970$ | $1.485359$ | $1.716508$ | $1.981905$ | $2.338372$ |
 | $f(x_i)$ | $1$ | $0.761402$ | $0.589924$ | $0.450433$ | $0.331826$ | $0.229191$ | $0.140300$ | $0.064960$ |
 
-Check the top layer by hand: $x_1 (1 - f(x_1)) = 0.738369 \cdot 0.238598 = 0.17617 = v$. The area under $f$ is $\int_0^\infty e^{-x^2/2} \, dx = 1.2533141373$, so $M = 8 v / 1.2533 = 1.1245$, and a round accepts with the probability $0.889261$. A round accepts at once, by the squeeze or in the rectangle of the base, with the probability $0.727954$.
+Check the top layer by hand: $x_1 (1 - f(x_1)) = 0.738369 \cdot 0.238598 = 0.17617 = v$. The area under $f$ is $\int_0^\infty e^{-x^2/2} \, dx = 1.2533141373$, so $M = 8 v / 1.2533 = 1.1245$, and a round accepts with the probability $0.889261$. A round accepts at once, by the squeeze or in the rectangle of the base, with the probability $0.727954$. @fig:rvgn-ziggurat draws these layers.
 :::
 
 ::: figure fig:rvgn-ziggurat {fig=c13-rvgn-ziggurat width=0.8}

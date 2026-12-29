@@ -78,7 +78,7 @@ Let $\rho > 0$ and $T > 0$.
 The first sampler walks along the line. The second fixes the count first, so it suits a window $[0, T]$ given in advance. In the plane, @prop:ppp-conditional of P4 gives the same split for a Poisson point process on a bounded set: a Poisson count, and then independent points. @exr:rvgn-ppp-disc uses it on a disc.
 
 ::: example ex:rvgn-poisson-points (Rate 2 on [0, 3])
-With $\rho = 2$, $T = 3$ and seed $92$, the gap sampler returns five points: $0.4768$, $1.7670$, $2.0207$, $2.5517$ and $2.9365$. The same generator then runs the second sampler $200\,000$ times. The mean count is $5.9954 \pm 0.0055$, against $\rho T = 6$.
+With $\rho = 2$, $T = 3$ and seed $92$, the gap sampler returns five points: $0.4768$, $1.7670$, $2.0207$, $2.5517$ and $2.9365$. The same generator then runs the second sampler $200\,000$ times. The mean count is $5.9954 \pm 0.0055$, against $\rho T = 6$. @fig:rvgn-poisson shows both samplers.
 :::
 
 ::: figure fig:rvgn-poisson {fig=c13-rvgn-poisson width=0.9}

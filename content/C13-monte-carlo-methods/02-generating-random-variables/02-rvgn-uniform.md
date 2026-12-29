@@ -6,10 +6,10 @@ A [[pseudorandom-generator|pseudorandom generator]] (P1, @def:pseudorandom-gener
 
 ## The uniform double
 
-A number of type double has 53 significant bits. So every number $k \, 2^{-53}$ with $k$ an integer and $0 \le k < 2^{53}$ is a double, with no rounding. Most libraries, Go among them, make a uniform number from a word in this way.
+A double has 53 significant bits. So every number $k \, 2^{-53}$ with $k$ an integer and $0 \le k < 2^{53}$ is a double, with no rounding. Most libraries, Go among them, make a uniform number from a word in this way.
 
 ::: definition def:rvgn-float-uniform (Uniform double) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
-Let $B$ be uniform on $\{0, 1, \dots, 2^{64} - 1\}$. The **uniform double** made from $B$ is
+Let $B$ be uniform on $\{0, 1, \dots, 2^{64} - 1\}$. The uniform double made from $B$ is
 $$ U = 2^{-53} \lfloor B / 2^{11} \rfloor . $$
 It takes values in the grid $G = \{ k \, 2^{-53} : k = 0, 1, \dots, 2^{53} - 1 \}$.
 :::
@@ -68,7 +68,7 @@ P1 met the oldest family, in @eq:sim-lcg. We now prove its main defect.
 ::: definition def:rvgn-lcg (Linear congruential generator) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
 Let $m \ge 2$, $a$ and $b$ be integers. The **linear congruential generator** with the modulus $m$, the multiplier $a$ and the increment $b$ maps a seed $x_0 \in \{0, \dots, m - 1\}$ to the sequence
 $$ x_{k+1} = (a x_k + b) \bmod m , \qquad u_k = x_k / m . $$
-It is **multiplicative** when $b = 0$.
+It is multiplicative when $b = 0$.
 :::
 
 For $d \ge 1$, the points $(u_k, u_{k+1}, \dots, u_{k+d-1})$ lie in the cube $[0, 1)^d$. For a multiplicative generator they lie on few parallel hyperplanes. Marsaglia proved this in 1968 for the multiplicative generators with $0 < x_k < m$ for all $k$ [@marsaglia1968, Theorem 1]. Marsaglia proved part 2 below with the theorem of Minkowski on convex bodies. That theorem is not in this series, so we prove the case that we need. Fix $d \ge 1$ and the multiplier $a$. The proof uses the integer vectors $c = (c_1, \dots, c_d)$ with

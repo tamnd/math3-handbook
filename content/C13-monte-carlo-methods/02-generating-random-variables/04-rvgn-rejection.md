@@ -33,7 +33,7 @@ So a squeeze should hold as much area as it can. The best squeeze $s = f$ gives 
 In @sec:rvgn-opening the test was $V \le e^{-t}$ with $t = (Y - 1)^2 / 2$. Since $e^{-t} \ge 1 - t$, the test $V \le 1 - t$ accepts without the exponential. In the terms of @def:rvgn-squeeze the squeeze is $s(y) = M e^{-y} \max(0, 1 - (y - 1)^2 / 2)$. A numerical integral gives $\int s = 0.9417871451$. So the squeeze decides a round with the probability $\int s / M = 0.7159$, and the sampler evaluates the exponential $M - \int s = 0.3737021019$ times per sample on average, instead of $M = 1.3155$ times. Our program, with $10^6$ samples from the seed $41$, measured $1.31596 \pm 0.00064$ rounds and $0.37433 \pm 0.00069$ evaluations per sample.
 :::
 
-The function HalfNormalSqueeze of rejection.go implements the example.
+The function HalfNormalSqueeze of rejection.go implements the example, and @fig:rvgn-squeeze shows it.
 
 ::: figure fig:rvgn-squeeze {fig=c13-rvgn-squeeze width=0.8}
 The half-normal density $f$, the envelope $M e^{-x}$ and the squeeze $s$ of @ex:rvgn-half-normal-squeeze on $[0, 4]$. A proposal under $s$ is accepted at once. A proposal between $s$ and $f$ needs the exponential and is accepted. A proposal between $f$ and the envelope is rejected. The three areas are $0.9418$, $0.0582$ and $0.3155$.

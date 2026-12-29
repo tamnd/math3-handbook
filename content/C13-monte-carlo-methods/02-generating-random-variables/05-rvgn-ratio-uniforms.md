@@ -16,7 +16,7 @@ Uniform points of the rectangle, kept when they fall in $C_h$, give a uniform po
 :::
 
 ::: proof
-Plan: the map $\phi(u, x) = (u, u x)$ carries the region $D$ under the graph of $\sqrt h$ onto $C_h$; its Jacobian is $u$; the change of variables gives the area of each part of $C_h$; part 3 bounds $u$ and $v$ on $C_h$.
+Plan: the map $\phi(u, x) = (u, u x)$ carries the region $D$ under the graph of $\sqrt h$ onto $C_h$. Its Jacobian is $u$. The change of variables gives the area of each part of $C_h$. Part 3 bounds $u$ and $v$ on $C_h$.
 
 1. The map $\phi$ is a $C^1$ bijection of the open half plane $H = (0, \infty) \times \mathbb{R}$ onto itself, with the $C^1$ inverse $(u, v) \mapsto (u, v/u)$. Its derivative has the determinant $\det \begin{pmatrix} 1 & 0 \\ x & u \end{pmatrix} = u > 0$. Let $D = \{ (u, x) \in H : u^2 \le h(x) \}$, a measurable set. A point $(u, v)$ lies in $C_h$ exactly when $(u, v/u) \in D$, so $C_h = \phi(D)$. By the change of variables of N6 (@thm:cvar-change-of-variables, part 1) and the theorem of Tonelli (@thm:fub-tonelli),
 $$ \lambda(C_h) = \int_D u \, d\lambda(u, x) = \int_{\mathbb{R}} \int_0^{\sqrt{h(x)}} u \, du \, dx = \int_{\mathbb{R}} \frac{h(x)}{2} \, dx . $$
@@ -31,7 +31,7 @@ $$ \frac{1 / (2 \varphi(0))}{2 \sqrt{2/e}} = 0.7305705913 . $$
 The test $(u, v) \in C_h$ reads $u^2 \le e^{-v^2/(2u^2)}$, that is $v^2 \le -4 u^2 \log u$. Our program drew $10^6$ samples from the seed $51$ and needed $1.36923 \pm 0.00071$ rounds per sample, so the rate of acceptance was $0.73034 \pm 0.00038$.
 :::
 
-The function NormalRatio of ratio.go implements the example.
+The function NormalRatio of ratio.go implements the example, and @fig:rvgn-ratio shows its region.
 
 ::: figure fig:rvgn-ratio {fig=c13-rvgn-ratio-region width=0.6}
 The region $C_h$ for $h(x) = e^{-x^2/2}$, bounded by the curves $v = \pm 2u \sqrt{-\log u}$, inside the rectangle $(0, 1] \times [-\sqrt{2/e}, \sqrt{2/e}]$. The region fills the share $0.7306$ of the rectangle. The rays from the origin are the lines $v/u = x$ for $x = \pm 1, \pm 2$: a point on such a ray returns the value $x$.

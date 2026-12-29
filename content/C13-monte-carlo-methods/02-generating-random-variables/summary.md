@@ -18,9 +18,8 @@ title: Summary
 | --- | --- | --- |
 | $\varphi$ | the standard normal density | @sec:rvgn-opening |
 | $\Lambda$ | the integer vectors $c$ with $c_1 + c_2 a + \dots + c_d a^{d-1} \equiv 0 \pmod m$ | @sec:rvgn-uniform |
-| $\psi$ | the number $\int_{\mathbb{R}} (1 + x^2)^{-1} \, dx = 3.14159\ldots$ | @sec:rvgn-inverse |
+| $\psi$ | the integral of $dx/(1 + x^2)$ over the real line, the half turn, used outside the normal density | @sec:rvgn-inverse |
 | $s$ | a squeeze, $0 \le s \le f$ | @sec:rvgn-rejection |
 | $C_h$ | the region $\{ (u, v) : 0 < u \le \sqrt{h(v/u)} \}$ | @sec:rvgn-ratio-uniforms |
-| $x_i, \ r, \ v$ | the right ends, the base and the area of the ziggurat layers | @sec:rvgn-ziggurat |
 | $\sigma$ | the uniform law on the sphere $S^{d-1}$ | @sec:rvgn-gamma-vectors |
 | $\rho$ | the rate of a Poisson process | @sec:rvgn-combinatorial |

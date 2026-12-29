@@ -53,6 +53,7 @@ All four methods pass the test. Bisection is about 67 times slower than the zigg
 ## The plan of the chapter
 
 The chapter follows the chain from the bits to the objects. @sec:rvgn-uniform makes uniform numbers and studies their generators. @sec:rvgn-inverse to @sec:rvgn-ziggurat sample laws on the line by inversion, rejection, the ratio of uniforms and the ziggurat. @sec:rvgn-gamma-vectors and @sec:rvgn-combinatorial sample gamma laws, vectors, spheres, permutations, subsets and Poisson processes. @sec:rvgn-next tests generators.
+
 Every algorithm of the chapter is in examples/C13/rng, with tests that use fixed seeds.
 
 ::: check chk:rvgn-opening

@@ -8,7 +8,7 @@ This section builds three samplers on a normal sampler: the gamma law by a trans
 
 Marsaglia and Tsang propose a normal variable, transform it by a cube, and correct the law by rejection [@marsaglia2000a]. For $a \ge 1$ put
 
-$$ d = a - \tfrac{1}{3} , \qquad c = \frac{1}{\sqrt{9 d}} , \qquad w = 1 + c z , \qquad k(w) = 3 d \log w - d w^3 + d + \tfrac{9}{2} d (w - 1)^2 . $$ {#eq:rvgn-mt-k}
+$$ \begin{aligned} d &= a - \tfrac{1}{3} , \qquad c = \frac{1}{\sqrt{9 d}} , \qquad w = 1 + c z , \\ k(w) &= 3 d \log w - d w^3 + d + \tfrac{9}{2} d (w - 1)^2 . \end{aligned} $$ {#eq:rvgn-mt-k}
 
 Since $z = (w - 1) / c$, the last term of $k$ equals $z^2 / 2$.
 
@@ -27,7 +27,7 @@ So $k$ increases on $(0, 1]$ and decreases on $[1, \infty)$, and $k \le 0$. Put 
 The map $z \mapsto x = d (1 + c z)^3$ is a smooth increasing bijection from $(-1/c, \infty)$ onto $(0, \infty)$. Its inverse has the derivative $\frac{dz}{dx} = \frac{1}{3 c} d^{-1/3} x^{-2/3}$. With $w^{3d} = (x / d)^{d}$, the density of $X$ is proportional to $x^{d} e^{-x} x^{-2/3} = x^{a - 1} e^{-x}$. Both densities integrate to $1$, so they are equal, and $X \sim \operatorname{Gamma}(a)$.
 
 Part 2. $S = U^{1/a}$ has $\mathbb{P}(S \le s) = s^a$, so it has the density $a s^{a-1}$ on $(0, 1]$. For a Borel set $B \subseteq (0, \infty)$, put $x = y s$ in the inner integral:
-$$ \begin{aligned} \mathbb{P}(Y S \in B) &= \int_0^\infty \frac{y^a e^{-y}}{\Gamma(a + 1)} \int_0^y \mathbf{1}_B(x) \, \frac{a x^{a-1}}{y^a} \, dx \, dy = \int_B \frac{a x^{a-1}}{\Gamma(a + 1)} \int_x^\infty e^{-y} \, dy \, dx = \int_B \frac{x^{a-1} e^{-x}}{\Gamma(a)} \, dx . \end{aligned} $$
+$$ \begin{aligned} \mathbb{P}(Y S \in B) &= \int_0^\infty \frac{y^a e^{-y}}{\Gamma(a + 1)} \int_0^y \mathbf{1}_B(x) \, \frac{a x^{a-1}}{y^a} \, dx \, dy \\ &= \int_B \frac{a x^{a-1}}{\Gamma(a + 1)} \int_x^\infty e^{-y} \, dy \, dx \\ &= \int_B \frac{x^{a-1} e^{-x}}{\Gamma(a)} \, dx . \end{aligned} $$
 The second equality is the theorem of Tonelli, and the last uses $\Gamma(a + 1) = a \, \Gamma(a)$.
 :::
 
@@ -84,7 +84,7 @@ With $A = (0, \infty)$ we get $\mathbb{P}(\Theta \in B) = \sigma(B)$, and then t
 :::
 
 ::: example ex:rvgn-sphere-caps (Polar caps)
-On $S^2$ the height $\Theta_3$ is uniform on $[-1, 1]$ (@exr:rvgn-sphere-angles), so the two caps $|\Theta_3| > 0.9$ have the probability $0.1$. With $10^6$ points and seed $81$, the normal method gives $0.10004 \pm 0.00030$. A tempting shortcut draws the polar angle uniform on $[0, \psi]$ and the longitude uniform on $[0, 2\psi)$. It puts the mass $2 \arccos(0.9) / \psi = 0.28713$ on the caps, and the same run measures $0.28717 \pm 0.00045$.
+On $S^2$ the height $\Theta_3$ is uniform on $[-1, 1]$ (@exr:rvgn-sphere-angles), so the two caps $|\Theta_3| > 0.9$ have the probability $0.1$. With $10^6$ points and seed $81$, the normal method gives $0.10004 \pm 0.00030$. A tempting shortcut draws the polar angle uniform on $[0, \psi]$ and the longitude uniform on $[0, 2\psi)$. It puts the mass $2 \arccos(0.9) / \psi = 0.28713$ on the caps, and the same run measures $0.28717 \pm 0.00045$. @fig:rvgn-sphere compares the two methods.
 :::
 
 ::: figure fig:rvgn-sphere {fig=c13-rvgn-sphere width=0.8}
