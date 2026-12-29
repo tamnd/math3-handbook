@@ -12,7 +12,7 @@ Hãy vẽ vài tập lồi trong mặt phẳng, và giả sử rằng ba tập b
 Trái: ba hình tròn đơn vị có tâm tại các đỉnh của một tam giác đều cạnh $1.8$. Hai hình tròn bất kỳ cắt nhau, nhưng không có điểm nào nằm trong cả ba. Tam giác nhỏ màu sẫm có các cạnh cong là lỗ hổng giữa chúng. Phải: bốn hình tròn đơn vị có tâm tại các điểm $(\pm 0.65, \pm 0.65)$. Ba hình tròn bất kỳ trong số chúng cắt nhau, và phần tô bóng quanh gốc tọa độ nằm trong cả bốn.
 :::
 
-Mỗi định lý chỉ dài vài dòng, nhưng chúng có nhiều ứng dụng. Nhờ chúng ta tìm được một điểm trung tâm của một tập hữu hạn điểm, một hình cầu nhỏ chứa một tập có đường kính cho trước, và các đường thẳng cắt mọi đoạn thẳng của một họ. Sau đó ta tách các tập lồi bằng siêu phẳng, và ta viết một tập lồi compact thành bao lồi của các điểm cực biên của nó. Mục cuối thêm màu vào định lý Carathéodory và chứng minh định lý Tverberg, định lý chia nhiều điểm thành nhiều phần.
+Mỗi định lý chỉ dài vài dòng, nhưng chúng có nhiều ứng dụng. Nhờ chúng, ta tìm được một điểm trung tâm của một tập hữu hạn điểm, một hình cầu nhỏ chứa một tập có đường kính cho trước, và các đường thẳng cắt mọi đoạn thẳng của một họ. Sau đó ta tách các tập lồi bằng siêu phẳng, và ta viết một tập lồi compact thành bao lồi của các điểm cực biên của nó. Mục cuối thêm màu vào định lý Carathéodory và chứng minh định lý Tverberg, định lý chia nhiều điểm thành nhiều phần.
 
 Mọi tập trong chương này nằm trong $\mathbb{R}^n$ với tích vô hướng $\langle x, y \rangle$ và chuẩn $|x| = \sqrt{\langle x, x \rangle}$. Với một số thực $t$, hai vạch cho giá trị tuyệt đối $|t|$. Ta lấy $n \ge 1$.
 

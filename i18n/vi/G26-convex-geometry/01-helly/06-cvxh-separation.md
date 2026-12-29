@@ -13,7 +13,7 @@ Cho $C \subseteq \mathbb{R}^n$ là tập đóng, lồi và khác rỗng, và cho
 :::
 
 ::: proof
-Cố định $y_0 \in C$ và $\rho = |z - y_0|$. Tập các $y \in C$ với $|z - y| \le \rho$ là tập compact và khác rỗng. Theo @thm:extreme-value-rn, khoảng cách đến $z$ có một giá trị nhỏ nhất trên tập này, tại một điểm $p$. Các điểm của $C$ nằm ngoài tập này cách $z$ xa hơn $\rho$, nên $p$ là điểm của $C$ gần $z$ nhất. Với $y \in C$ và $t \in (0, 1]$, điểm $p + t(y - p)$ nằm trong $C$, nên
+Cố định $y_0 \in C$ và đặt $\rho = |z - y_0|$. Tập các $y \in C$ với $|z - y| \le \rho$ là tập compact và khác rỗng. Theo @thm:extreme-value-rn, khoảng cách đến $z$ có một giá trị nhỏ nhất trên tập này, tại một điểm $p$. Các điểm của $C$ nằm ngoài tập này cách $z$ xa hơn $\rho$, nên $p$ là điểm của $C$ gần $z$ nhất. Với $y \in C$ và $t \in (0, 1]$, điểm $p + t(y - p)$ nằm trong $C$, nên
 $$0 \le |z - p - t(y - p)|^2 - |z - p|^2 = -2t\langle z - p, y - p \rangle + t^2|y - p|^2.$$
 Chia cho $t$ và cho $t \to 0$: ta được $\langle z - p, y - p \rangle \le 0$. Ngược lại, giả sử một điểm $p \in C$ có tính chất này. Khi đó với mọi $y \in C$
 $$|z - y|^2 = |z - p|^2 - 2\langle z - p, y - p \rangle + |y - p|^2 \ge |z - p|^2 + |y - p|^2.$$

@@ -13,7 +13,7 @@ $$x_1 - x_2 + x_3 - x_4 + x_5 - x_6 = 0, \qquad 1 - 1 + 1 - 1 + 1 - 1 = 0.$$
 Lấy trung bình cộng trừ đi $t$ lần hệ thức này. Các hệ số trở thành $\frac16 - t$ tại $x_1, x_3, x_5$ và $\frac16 + t$ tại $x_2, x_4, x_6$, và tổng của chúng vẫn là $1$. Tại $t = \frac16$ có ba hệ số bằng $0$, và $0 = \frac13(x_2 + x_4 + x_6)$. Vậy ba đỉnh là đủ (@fig:cvxh-caratheodory). Bước này dùng được cho mọi tập điểm, và nó là chứng minh của định lý tiếp theo.
 
 ::: figure fig:cvxh-caratheodory {fig=g26-cvxh-caratheodory width=0.9}
-Tâm của một lục giác viết thành tổ hợp lồi của số đỉnh ngày càng ít. Trái: cả sáu đỉnh, mỗi đỉnh có hệ số $1/6$. Giữa: tam giác $x_2 x_4 x_6$, mỗi đỉnh có hệ số $1/3$. Phải: đoạn thẳng $x_1 x_4$, mỗi đầu mút có hệ số $1/2$.
+Tâm của một lục giác được viết thành tổ hợp lồi của số đỉnh ngày càng ít. Trái: cả sáu đỉnh, mỗi đỉnh có hệ số $1/6$. Giữa: tam giác $x_2 x_4 x_6$, mỗi đỉnh có hệ số $1/3$. Phải: đoạn thẳng $x_1 x_4$, mỗi đầu mút có hệ số $1/2$.
 :::
 
 ::: theorem thm:cvxh-caratheodory (Định lý Carathéodory) {lean="none: Mathlib có kết quả này dưới tên eq_pos_convex_span_of_mem_convexHull"}
@@ -60,7 +60,7 @@ Các điểm $(1, 1/k)$ nằm trong tập này, nhưng giới hạn $(1, 0)$ c�
 
 ## Bước này trong một chương trình
 
-Chứng minh cho một thuật toán: tìm một hệ thức afin, trừ đi đúng bội của nó, và lặp lại. Hàm `Caratheodory` trong `examples/G26/helly/helly.go` làm việc này với các số hữu tỉ chính xác. Nó tìm một hệ thức afin dưới dạng một vectơ trong hạt nhân của một ma trận có một hàng cho mỗi tọa độ và một hàng cuối gồm toàn số một. Mỗi bước bỏ đi ít nhất một điểm, nên vòng lặp dừng.
+Chứng minh cho ta một thuật toán: tìm một hệ thức afin, trừ đi đúng bội của nó, và lặp lại. Hàm `Caratheodory` trong `examples/G26/helly/helly.go` làm việc này với các số hữu tỉ chính xác. Nó tìm một hệ thức afin dưới dạng một vectơ trong hạt nhân của một ma trận có một hàng cho mỗi tọa độ và một hàng cuối gồm toàn số một. Mỗi bước bỏ đi ít nhất một điểm, nên vòng lặp dừng.
 
 Với lục giác có mọi trọng số bằng $\frac16$, chương trình in ra `[0 3] [1/2 1/2]`. Hệ thức đầu tiên của nó không phải là hệ thức ở trên, và nó kết thúc với $0 = \frac12 x_1 + \frac12 x_4$. Vậy kết quả của định lý không duy nhất, và đôi khi ít hơn $\dim A + 1$ điểm là đủ.
 

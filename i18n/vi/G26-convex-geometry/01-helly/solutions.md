@@ -170,7 +170,7 @@ Giả sử mọi cung đều ngắn hơn $2\pi/3$, và cho $A_1 = e([\alpha, \al
 
 Các cung $e([0, \frac{2\pi}{3}])$, $e([\frac{2\pi}{3}, \frac{4\pi}{3}])$ và $e([\frac{4\pi}{3}, 2\pi])$ có độ dài $2\pi/3$. Hai cung bất kỳ trong số đó cắt nhau tại một đầu mút chung, và đầu mút đó không nằm trong cung thứ ba. Vậy ba cung không có điểm chung.
 
-Cho $m \ge 3$ và $0 < \varepsilon < \pi/m$. Gọi $I_k$ là cung mở $e((\frac{2\pi k}{m} - \varepsilon, \frac{2\pi(k + 1)}{m} + \varepsilon))$ với $k = 0, \dots, m - 1$, và gọi $A_k$ là cung đóng là phần bù của nó, có độ dài $2\pi - \frac{2\pi}{m} - 2\varepsilon > 0$. Các cung $I_k$ phủ đường tròn, nên các cung $A_k$ không có điểm chung. Điểm $e(\frac{2\pi(j + 1/2)}{m})$ có khoảng cách dọc theo đường tròn ít nhất là $\pi/m > \varepsilon$ đến mỗi cung $e([\frac{2\pi k}{m}, \frac{2\pi(k+1)}{m}])$ với $k \ne j$. Vậy điểm này không nằm trong $I_k$ nào với $k \ne j$, và nó nằm trong mọi $A_k$ với $k \ne j$. Do đó không có số lượng cung cần kiểm tra nào dùng được cho mọi họ cung.
+Cho $m \ge 3$ và $0 < \varepsilon < \pi/m$. Gọi $I_k$ là cung mở $e((\frac{2\pi k}{m} - \varepsilon, \frac{2\pi(k + 1)}{m} + \varepsilon))$ với $k = 0, \dots, m - 1$, và gọi $A_k$ là phần bù của nó trên đường tròn, một cung đóng có độ dài $2\pi - \frac{2\pi}{m} - 2\varepsilon > 0$. Các cung $I_k$ phủ đường tròn, nên các cung $A_k$ không có điểm chung. Điểm $e(\frac{2\pi(j + 1/2)}{m})$ có khoảng cách dọc theo đường tròn ít nhất là $\pi/m > \varepsilon$ đến mỗi cung $e([\frac{2\pi k}{m}, \frac{2\pi(k+1)}{m}])$ với $k \ne j$. Vậy điểm này không nằm trong $I_k$ nào với $k \ne j$, và nó nằm trong mọi $A_k$ với $k \ne j$. Do đó không có số lượng cung cần kiểm tra nào dùng được cho mọi họ cung.
 :::
 
 ::: solution exr:cvxh-tverberg-sharp
