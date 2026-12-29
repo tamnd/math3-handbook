@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương 1 đã trích năm bước của BM 13901 #1 trong bản dịch của Høyrup (@sec:srcm-editions). Høyrup đọc các bước như những thao tác trên một hình vẽ [@hoyrup2017, pp. 40-41]. Không thể cộng một cạnh với một diện tích như chúng vốn là, nên người chép “đặt” phần nhô 1: một dải có chiều rộng 1 đứng trên cạnh của hình vuông. Hình vuông và dải tạo thành một hình chữ nhật có các cạnh $x$ và $x + 1$ và diện tích 45′. Người chép bẻ dải thành hai nửa và chuyển nửa ngoài xuống dưới hình vuông. Hình chữ nhật trở thành một hình dạng chữ L, một *gnomon*, theo lời Høyrup là “một hình vuông bị khuyết một hình vuông nhỏ hơn ở một góc” (p. 41). Người chép nối vào hình vuông còn thiếu có diện tích 15′, tìm cạnh 1 của hình vuông đã được hoàn thành, rồi lại xé ra 30′. @fig:meso-gnomon cho thấy các thao tác này với một dải có chiều rộng $b$ bất kỳ.
+Chương 1 đã trích năm bước của BM 13901 #1 trong bản dịch của Høyrup (@sec:srcm-editions). Høyrup đọc các bước như những thao tác trên một hình vẽ [@hoyrup2017, pp. 40-41]. Không thể cộng một cạnh với một diện tích như chúng vốn là, nên người chép “đặt” phần nhô 1: một dải có chiều rộng 1 đứng trên cạnh của hình vuông. Hình vuông và dải tạo thành một hình chữ nhật có các cạnh $x$ và $x + 1$ và diện tích 45′. Người chép bẻ dải thành hai nửa và chuyển nửa ngoài xuống dưới hình vuông. Hình chữ nhật trở thành một *gnomon*, theo lời Høyrup là “một hình vuông bị khuyết một hình vuông nhỏ hơn ở một góc” (p. 41). Người chép nối vào hình vuông còn thiếu có diện tích 15′, tìm cạnh 1 của hình vuông đã được hoàn thành, rồi lại xé ra 30′. @fig:meso-gnomon cho thấy các thao tác này với một dải có chiều rộng $b$ bất kỳ.
 
 ::: figure fig:meso-gnomon {fig=f12-meso-gnomon width=0.85}
 Các thao tác của BM 13901 #1 với một dải có chiều rộng $b$. Bên trái: hình vuông $x^2$ và dải, được cắt thành hai nửa. Bên phải: nửa ngoài (tô màu) nằm dưới hình vuông, và hình chữ nhật trở thành một gnomon có cùng diện tích $c$. Góc nét đứt $(b/2)^2$ hoàn thành một hình vuông có cạnh $x + b/2$. Theo hình 3.1 của Høyrup, không theo tỉ lệ.
@@ -37,11 +37,11 @@ Nghiệm thứ hai là âm, và một cạnh không thể âm. Høyrup nói như
 
 Bài toán tiếp theo của tấm đất sét xé cạnh ra khỏi diện tích, $x^2 - x = 14,30$, và dùng cùng những thao tác đó (@exr:meso-bm13901-two). Các số của nó không có trong bảng bình phương, nên Høyrup kết luận rằng người chép đã dựng bài toán ngược từ một đáp số đã biết (p. 45).
 
-@prop:meso-cut-and-paste hoàn thành bước 1 của mạch cột mốc (@sec:srcm-milestone). Tấm đất sét cho một thủ tục cho một bài toán. Mệnh đề cho quy tắc với mọi bài toán có dạng này, và một chứng minh rằng quy tắc tìm ra nghiệm dương duy nhất.
+@prop:meso-cut-and-paste hoàn thành bước 1 của mạch của cột mốc (@sec:srcm-milestone). Tấm đất sét đưa ra một thủ tục cho một bài toán. Mệnh đề cho quy tắc với mọi bài toán có dạng này, và một chứng minh rằng quy tắc tìm ra nghiệm dương duy nhất.
 
 ::: check chk:meso-cut-and-paste
 
 1. Giải $x^2 + 2x = 3$ theo các bước của người chép, và kiểm tra đáp số.
-2. Các nghiệm của $x^2 + bx - c$ có tích là $-c$. Dùng điều này để chỉ ra lại rằng $x^2 + bx = c$ với $b, c > 0$ có một nghiệm dương.
+2. Các nghiệm của $x^2 + bx - c$ có tích là $-c$. Dùng điều này để chỉ ra một lần nữa rằng $x^2 + bx = c$ với $b, c > 0$ có một nghiệm dương.
 3. Phương trình $x^2 + 2 = 3x$ có hai nghiệm dương. Tìm chúng. Vì sao @prop:meso-cut-and-paste không áp dụng được cho nó?
 :::

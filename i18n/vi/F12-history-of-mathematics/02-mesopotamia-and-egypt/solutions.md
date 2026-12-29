@@ -59,7 +59,7 @@ reviewed_by: ""
 
 ::: answer chk:meso-false-position
 
-1. Giá trị đoán 2 cho $2 + 1 = 3$. Khi đó $16/3 \cdot 2 = 32/3 = 10 + 2/3$. Kiểm tra: $10 + 2/3$ cộng với nửa của nó là $5 + 1/3$ thì được 16.
+1. Giá trị đoán 2 cho $2 + 1 = 3$. Khi đó $16/3 \cdot 2 = 32/3 = 10 + 2/3$. Kiểm tra: $10 + 2/3$ cộng với nửa của nó, tức là $5 + 1/3$, thì được 16.
 2. $b = 0$ cho $a^2 h/3$, thể tích của một hình chóp. $b = a$ cho $a^2 h$, thể tích của một hình hộp.
 3. Quy tắc cho $(9d/10)^2 = 81 d^2/100$. Cho biểu thức này bằng $\pi d^2/4$, và bạn được $\pi = 3.24$.
 :::

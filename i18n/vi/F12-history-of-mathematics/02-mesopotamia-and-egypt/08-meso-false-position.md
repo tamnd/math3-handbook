@@ -10,7 +10,7 @@ Ba bài toán Ai Cập khép lại phần toán học của chương. Mỗi bài
 
 ## Phương pháp giả định một lần
 
-Bài toán 24 của cuộn giấy cói Rhind bắt đầu: “Một lượng mà phần thứ bảy của nó được cộng vào nó thì thành 19” [@peet1923, p. 61]. Người chép lấy số thử 7, có phần thứ bảy là 1, và được $7 + 1 = 8$. Rồi ông chia 19 cho 8, được $2 + 1/4 + 1/8$, và nhân với 7. Đáp số là $16 + 1/2 + 1/8$. Phép chứng minh là một phép kiểm tra: một phần bảy là $2 + 1/4 + 1/8$, và tổng là 19 (p. 61). Peet gọi phương pháp này là một “giả định sai” theo sau là một phép tỉ lệ (p. 60).
+Bài toán 24 của cuộn giấy cói Rhind bắt đầu: “Một lượng mà phần thứ bảy của nó được cộng vào nó thì thành 19” [@peet1923, p. 61]. Người chép lấy số thử 7, có phần thứ bảy là 1, và được $7 + 1 = 8$. Rồi ông chia 19 cho 8, được $2 + 1/4 + 1/8$, và nhân với 7. Đáp số là $16 + 1/2 + 1/8$. Phép chứng minh là một phép kiểm tra: một phần bảy là $2 + 1/4 + 1/8$, và tổng là 19 (p. 61). Peet gọi phương pháp này là một “giả định sai” theo sau là một phép tính tỉ lệ (p. 60).
 
 Theo ngôn ngữ hiện đại, ta giải $f(x) = c$. **Phương pháp giả định một lần** lấy một giá trị đoán $g$, tính $f(g)$, và cho đáp số $g \cdot c/f(g)$. Ở đây $f(x) = x + x/7$, $g = 7$ và $c = 19$.
 
@@ -57,7 +57,7 @@ Bài toán 50 viết: “Phương pháp tính một mảnh đất hình tròn c�
 Một hình tròn đường kính 9 và một hình vuông cạnh 8 có cùng tâm. Hình tròn có diện tích $81\pi/4 \approx 63.62$, và hình vuông có diện tích 64.
 :::
 
-Diện tích thật là $\pi d^2/4$. Hai giá trị bằng nhau nếu $\pi = 4 \cdot 64/81 = 256/81 = 3.1605$. Giá trị này lớn hơn $\pi$ 0.60%, và Peet đánh giá quy tắc là một phép xấp xỉ tốt (p. 21). Văn bản không đưa ra lý do nào cho phần chín.
+Diện tích thật là $\pi d^2/4$. Hai giá trị bằng nhau nếu $\pi = 4 \cdot 64/81 = 256/81 = 3.1605$. Giá trị này lớn hơn $\pi$ là 0.60%, và Peet đánh giá quy tắc là một phép xấp xỉ tốt (p. 21). Văn bản không đưa ra lý do nào cho phần chín.
 
 ::: check chk:meso-false-position
 

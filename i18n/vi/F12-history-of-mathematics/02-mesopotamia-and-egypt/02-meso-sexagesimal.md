@@ -50,7 +50,7 @@ Theo @thm:meso-regular, $1/7$ không có khai triển hữu hạn. Chu kỳ đ�
 Một số chính quy không có trong bảng thì tách được thành các thừa số có trong bảng, và $1/(uv) = (1/u)(1/v)$. Robson mô tả kỹ thuật này từ tấm đất sét Str 366 ở Uruk [@robson2001, pp. 193-194].
 
 ::: example ex:meso-factors (Số nghịch đảo của 2 05)
-Ta muốn tìm $1/2\,05$, trong đó $2\,05 = 125$. Bảng cho $1/5 = 0;12$. Khi đó $2\,05 \cdot 0;12 = 25$, và bảng cho $1/25 = 0;2,24$. Vậy $1/2\,05 = 0;12 \cdot 0;2,24 = 1728/60^3 = 0;0,28,48$, vì $1728 = 28 \cdot 60 + 48$. Phép thử lại là một tích các số nguyên: $2\,05 \cdot 28\,48 = 125 \cdot 1728 = 1\,00\,00\,00$. Ba vị trí phù hợp với @eq:meso-places cho $125 = 5^3$.
+Ta muốn tìm $1/2\,05$, trong đó $2\,05 = 125$. Bảng cho $1/5 = 0;12$. Khi đó $2\,05 \cdot 0;12 = 25$, và bảng cho $1/25 = 0;2,24$. Vậy $1/2\,05 = 0;12 \cdot 0;2,24 = 1728/60^3 = 0;0,28,48$, vì $1728 = 28 \cdot 60 + 48$. Phép kiểm tra là một tích các số nguyên: $2\,05 \cdot 28\,48 = 125 \cdot 1728 = 1\,00\,00\,00$. Ba vị trí phù hợp với @eq:meso-places cho $125 = 5^3$.
 :::
 
 ::: check chk:meso-sexagesimal

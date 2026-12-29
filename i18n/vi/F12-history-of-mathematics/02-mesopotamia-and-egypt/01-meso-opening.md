@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Chương 1 đã in bài toán đầu tiên của tấm đất sét BM 13901 và đặt mỗi bước trong năm bước của nó bên cạnh đại số hiện đại (@sec:srcm-editions). Người chép cộng diện tích của một hình vuông với cạnh của nó và được 45′, tức là $3/4$. Sau đó ông tìm ra cạnh 30′, tức là $1/2$. Theo cách nói của chúng ta, ông giải $x^2 + x = 3/4$. Bảng của Chương 1 cho thấy ông đã làm *gì*. Chương này hỏi thêm hai câu hỏi. Vì sao mỗi bước cho đúng con số? Và người chép có thể biết điều đó tới mức nào?
 
-Để trả lời, ta cần các công cụ của ông. Ông tính trong cơ số 60, không có dấu nào cho độ lớn của một số, nên @sec:meso-sexagesimal bắt đầu từ đó. Các bước của ông là những thao tác trên một hình: một hình chữ nhật được cắt làm hai, và hai nửa được ghép vào một hình vuông. @sec:meso-cut-and-paste vẽ hình đó và chứng minh rằng các thao tác cho nghiệm dương duy nhất. Chứng minh đó hoàn tất bước 1 của mạch cột mốc (@sec:srcm-milestone): một thủ tục cho một bài toán, không có quy tắc tổng quát.
+Để trả lời, ta cần các công cụ của ông. Ông tính trong cơ số 60, không có dấu nào cho độ lớn của một số, nên @sec:meso-sexagesimal bắt đầu từ đó. Các bước của ông là những thao tác trên một hình: một hình chữ nhật được cắt làm hai, và hai nửa được ghép vào một hình vuông. @sec:meso-cut-and-paste vẽ hình đó và chứng minh rằng các thao tác cho nghiệm dương duy nhất. Chứng minh đó hoàn tất bước 1 của mạch của cột mốc (@sec:srcm-milestone): một thủ tục cho một bài toán, không có quy tắc tổng quát.
 
 ## Các nguồn của chương này
 

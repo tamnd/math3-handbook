@@ -21,7 +21,7 @@ Sau chương này bạn có thể:
 3. dựng lại một hàng của Plimpton 322 từ một số $x$, và cân nhắc ba cách đọc tấm đất sét theo bằng chứng của chúng;
 4. viết một phân số thành tổng của các phân số đơn vị khác nhau bằng quy tắc tham lam, và so sánh kết quả với bảng 2/n;
 5. giải một bài toán bậc nhất bằng phương pháp giả định một lần, và tìm thể tích của một hình chóp cụt;
-6. phân biệt một thủ tục với một chứng minh, và một sự phục dựng với một lời tường thuật.
+6. phân biệt một thủ tục với một chứng minh, và một cách phục dựng với một lời tường thuật.
 
 ## Kiến thức cần có
 

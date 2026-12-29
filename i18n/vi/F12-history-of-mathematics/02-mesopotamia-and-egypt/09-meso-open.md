@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mỗi văn bản của chương này là một thủ tục cho những số đã cho. Phép chứng minh của người Ai Cập là một phép kiểm tra rằng đáp số khớp với bài toán [@peet1923, p. 22]. Các văn bản Babylon đưa ra các bước mà không có lập luận. Høyrup cảnh báo rằng một người đọc hiện đại theo các bước đó cũng làm như vậy. Giống như người chép, “chúng ta đi từ bước này sang bước khác mà không đưa ra bất kỳ chứng minh tường minh nào rằng các phép toán chúng ta làm là có cơ sở” [@hoyrup2017, pp. 41-42]. Ông nói thêm rằng mọi bài toán thời Babylon cổ vượt quá bậc nhất đều là nhân tạo và “được dựng ngược từ một nghiệm đã biết” (p. 99), như BM 13901 #2 đã được dựng (p. 45). Vậy một đáp số đúng không cho thấy rằng người chép đã biết một quy tắc tổng quát. Các đoạn trích từ Høyrup theo giấy phép CC BY-NC-SA.
+Mỗi văn bản của chương này là một thủ tục cho những số đã cho. Phép chứng minh của người Ai Cập là một phép kiểm tra rằng đáp số khớp với bài toán [@peet1923, p. 22]. Các văn bản Babylon đưa ra các bước mà không có lập luận. Høyrup cảnh báo rằng một người đọc hiện đại theo các bước đó cũng làm như vậy. Giống như người chép, “chúng ta đi từ bước này sang bước khác mà không đưa ra bất kỳ chứng minh tường minh nào rằng các phép toán chúng ta làm là có cơ sở” [@hoyrup2017, pp. 41-42]. Ông nói thêm rằng mọi bài toán thời Babylon cổ vượt quá bậc nhất đều là nhân tạo và “được dựng ngược từ một nghiệm đã biết” (p. 99), như BM 13901 #2 đã được dựng (p. 45). Vậy một đáp số đúng không cho thấy rằng người chép đã biết một quy tắc tổng quát. Các đoạn trích từ Høyrup theo giấy phép CC BY-NC-SA, và được dịch sang tiếng Việt.
 
 Bảng dưới đây so sánh điều mà mỗi văn bản cho với điều mà các chứng minh của chúng ta thêm vào.
 
@@ -28,4 +28,4 @@ Cột cuối là của chúng ta. Nó giải thích vì sao các thủ tục cho
 4. Người Ai Cập đã tìm ra quy tắc của hình chóp cụt như thế nào, và số 6 của cuộn giấy cói là chiều cao thẳng đứng hay chiều cao xiên? Peet không tìm thấy cách nào để quyết định (p. 93).
 5. Những người chép có nghĩ về một thủ tục như là đúng với mọi số không? Mỗi văn bản chỉ dùng một bộ số, nên câu trả lời phải đến từ bằng chứng gián tiếp, chẳng hạn như việc chọn các bài toán và thứ tự của chúng.
 
-Cũng những câu hỏi này trở lại trong các chương sau của tập sách này.
+Cũng những câu hỏi này trở lại trong các chương sau của cuốn sách này.

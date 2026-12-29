@@ -24,9 +24,9 @@ Giá trị này có một tên gọi trong một văn bản khác. Một danh s�
 
 Bình phương của giá trị này là $1;59,59,59,38,1,40$ (@exr:meso-square-value), nhỏ hơn 2 một chút. Trong một ghi chú, Fowler và Robson bình phương các giá trị lân cận của giá trị này. Họ kết luận rằng $1;24,51,10$ là giá trị xấp xỉ bốn vị trí tốt nhất của $\sqrt 2$ (p. 375). Họ đếm cả vị trí hàng đơn vị, nên theo cách đếm của chúng tôi, giá trị này có ba vị trí. Đây là lý do theo ngôn ngữ của chúng ta. Từ $(1;24,51,10)^2 < 2 < (1;24,51,11)^2$ ta có $1;24,51,10 < \sqrt 2 < 1;24,51,11$. Khoảng cách giữa hai đầu mút là $1/60^3 \approx 4.6 \cdot 10^{-6}$, và $\sqrt 2$ nằm trên đầu mút dưới $6.0 \cdot 10^{-7}$. Vậy đầu mút dưới là đầu mút gần hơn.
 
-## Một sự phục dựng phương pháp
+## Một cách phục dựng phương pháp
 
-Không văn bản thời Babylon cổ nào mà chúng tôi đã mở nói giá trị này được tìm ra như thế nào. Fowler và Robson đưa ra một sự phục dựng (pp. 374-375). Bắt đầu từ $1;30$, có bình phương $2;15$ lớn quá $0;15$. Một lần hiệu chỉnh thứ nhất cho $1;25$, là giá trị mà danh sách hệ số TMS 3 cho đường chéo của một hình vuông (p. 374). Một bước thứ hai dùng số nghịch đảo của $1;25$ và cho $1;24,51,10,35,\dots$. Giá trị này lớn quá, và cắt nó sau ba vị trí thì được $1;24,51,10$ (p. 375).
+Không văn bản thời Babylon cổ nào mà chúng tôi đã mở nói giá trị này được tìm ra như thế nào. Fowler và Robson đưa ra một cách phục dựng (pp. 374-375). Bắt đầu từ $1;30$, có bình phương $2;15$ lớn quá $0;15$. Một lần hiệu chỉnh thứ nhất cho $1;25$, là giá trị mà danh sách hệ số TMS 3 cho đường chéo của một hình vuông (p. 374). Một bước thứ hai dùng số nghịch đảo của $1;25$ và cho $1;24,51,10,35,\dots$. Giá trị này lớn quá, và cắt nó sau ba vị trí thì được $1;24,51,10$ (p. 375).
 
 Cũng những số đó xuất hiện từ phép lặp Heron (@prop:cpl-heron),
 $$ x_{n+1} = \frac{1}{2}\left( x_n + \frac{2}{x_n} \right). $$ {#eq:meso-heron}
@@ -44,7 +44,7 @@ Bắt đầu từ $x_0 = 3/2 = 1;30$. Khi đó $2/x_0 = 4/3$, và trung bình c�
 Theo @prop:cpl-heron, sai số sau một bước là $(x_n - \sqrt 2)^2/(2 x_n)$. Với $n = 1$, sai số này là $(2.45 \cdot 10^{-3})^2/(17/6) = 2.1 \cdot 10^{-6}$, như trong bảng. Cắt $577/408$ sau ba vị trí, và bạn được giá trị của tấm đất sét (@exr:meso-577).
 :::
 
-Sự trùng khớp của các con số không chứng minh rằng một người chép đã dùng phương pháp này. Các phân số $17/12$ và $577/408$ cũng là những phân số hội tụ của liên phân số của $\sqrt 2$, nên có những con đường khác đến được chúng. Sự phục dựng chỉ cho thấy rằng một phương pháp nằm trong tầm tay của những người chép cho ra con số trên tấm đất sét.
+Sự trùng khớp của các con số không chứng minh rằng một người chép đã dùng phương pháp này. Các phân số $17/12$ và $577/408$ cũng là những phân số hội tụ của liên phân số của $\sqrt 2$, nên có những con đường khác đến được chúng. Cách phục dựng này chỉ cho thấy rằng một phương pháp nằm trong tầm tay của những người chép cho ra con số trên tấm đất sét.
 
 ::: check chk:meso-ybc7289
 
