@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G26-convex-geometry/10-polar-bodies/solutions.md
-source_hash: "356c6b2e"
+source_hash: "733a433e"
 translator: agent
 reviewed_by: ""
 ---

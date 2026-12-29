@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Blaschke-Santaló"
 source: content/G26-convex-geometry/10-polar-bodies/04-plbd-inequality.md
-source_hash: "96df623c"
+source_hash: "70498c2b"
 translator: agent
 reviewed_by: ""
 ---

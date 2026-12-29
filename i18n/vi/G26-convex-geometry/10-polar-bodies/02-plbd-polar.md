@@ -1,7 +1,7 @@
 ---
 title: "Vật thể cực"
 source: content/G26-convex-geometry/10-polar-bodies/02-plbd-polar.md
-source_hash: "1b9437cf"
+source_hash: "f8180ac0"
 translator: agent
 reviewed_by: ""
 ---

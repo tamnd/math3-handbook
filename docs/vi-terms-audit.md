@@ -7679,7 +7679,7 @@ Terms that the plan homes, by chapter.
 | 9 | John ellipsoid; John decomposition of the identity; Löwner ellipsoid; Banach-Mazur distance | ellipsoid John; phân tích John của ánh xạ đồng nhất; ellipsoid Löwner; khoảng cách Banach-Mazur |
 | 9 | geometric Brascamp-Lieb inequality; volume ratio; reverse isoperimetric inequality | bất đẳng thức Brascamp-Lieb hình học; tỉ số thể tích; bất đẳng thức đẳng chu ngược |
 | 10 | volume product; Santaló point; Blaschke-Santaló inequality | tích thể tích; điểm Santaló; bất đẳng thức Blaschke-Santaló |
-| 10 | unconditional body; Hanner polytope; zonoid | vật thể đối xứng qua các mặt phẳng tọa độ; đa diện Hanner; zonoid |
+| 10 | unconditional body; Hanner polytope; zonoid | vật thể không điều kiện; đa diện Hanner; zonoid |
 | 11 | surface area measure; Minkowski problem; Minkowski's existence theorem; Blaschke sum; Kneser-Süss inequality | độ đo diện tích mặt; bài toán Minkowski; định lý tồn tại Minkowski; tổng Blaschke; bất đẳng thức Kneser-Süss |
 | 11 | cosine transform; projection body; Alexandrov's projection theorem | biến đổi cosin; vật thể hình chiếu; định lý hình chiếu của Alexandrov |
 | 12 | valuation on convex bodies; simple valuation; Groemer's extension theorem | hàm định giá trên các vật thể lồi; hàm định giá đơn; định lý mở rộng Groemer |

@@ -28,7 +28,7 @@ Let $T = \operatorname{diag}(a, b)$, so $E = TB$, and let $z = T w$. Part 5 of @
 :::
 
 ::: solution exr:plbd-rectangle
-The body $R - z = [-s, a - s] \times [-t, b - t]$ has the polar $\operatorname{conv}\{ (\frac{1}{a - s}, 0), (-\frac1s, 0), (0, \frac{1}{b - t}), (0, -\frac1t) \}$ by the first rule in the solution of @exr:plbd-polygon-polars. Its diagonals are perpendicular, with the lengths $\frac{a}{s(a - s)}$ and $\frac{b}{t(b - t)}$, so its area is $\frac{ab}{2 s (a - s) t (b - t)}$. Since $s(a - s) \le a^2/4$ with equality only for $s = a/2$, and in the same way for $t$, the least point is the centre, and $\mathcal{P}(R) = ab \cdot \frac{ab \cdot 16}{2 a^2 b^2} = 8$.
+The body $R - z = [-s, a - s] \times [-t, b - t]$ has the polar $\operatorname{conv}\{ (\frac{1}{a - s}, 0), (-\frac1s, 0), (0, \frac{1}{b - t}), (0, -\frac1t) \}$ by the second rule in the solution of @exr:plbd-polygon-polars. Its diagonals are perpendicular, with the lengths $\frac{a}{s(a - s)}$ and $\frac{b}{t(b - t)}$, so its area is $\frac{ab}{2 s (a - s) t (b - t)}$. Since $s(a - s) \le a^2/4$ with equality only for $s = a/2$, and in the same way for $t$, the least point is the centre, and $\mathcal{P}(R) = ab \cdot \frac{ab \cdot 16}{2 a^2 b^2} = 8$.
 :::
 
 ::: solution exr:plbd-translate
@@ -41,7 +41,7 @@ The body $R - z = [-s, a - s] \times [-t, b - t]$ has the polar $\operatorname{c
 ::: solution exr:plbd-quadrilateral
 The edges of $Q$ lie on the lines $x_2 = 0$, $x_1 = 2$, $x_1 + 2 x_2 = 4$ and $x_1 = 0$. With the rule of @exr:plbd-polygon-polars for $Q - z$, the polar $(Q - z)^\circ$ has the vertices
 $$ \Big( \frac{1}{2 - z_1}, 0 \Big), \quad \frac{(1, 2)}{4 - z_1 - 2 z_2}, \quad \Big( -\frac{1}{z_1}, 0 \Big), \quad \Big( 0, -\frac{1}{z_2} \Big) . $$
-The Go test `TestQuadrilateral` finds $s(Q) = (0.845299, 0.788675)$ by Newton's method, checks that `PolarMoment` is $0$ there, and gives $M(Q) = 2.598076$ and $\mathcal{P}(Q) = 3 \cdot 2.598076 = 7.794229$. The centroid of $Q$ is $(\frac89, \frac79) = (0.888889, 0.777778)$: the square $[0, 2] \times [0, 1]$ has the area $2$ and the centroid $(1, \frac12)$, and the triangle on top has the area $1$ and the centroid $(\frac23, \frac43)$. So $s(Q)$ is not the centroid.
+The Go test `TestQuadrilateral` finds $s(Q) = (0.845299, 0.788675)$ by Newton's method, checks that `PolarMoment` is $0$ there, and gives $M(Q) = 2.598076$ and $\mathcal{P}(Q) = 3 \cdot 2.598076 = 7.794229$. The centroid of $Q$ is $(\frac89, \frac79) = (0.888889, 0.777778)$: the rectangle $[0, 2] \times [0, 1]$ has the area $2$ and the centroid $(1, \frac12)$, and the triangle on top has the area $1$ and the centroid $(\frac23, \frac43)$. So $s(Q)$ is not the centroid.
 :::
 
 ::: solution exr:plbd-gauge-integral
@@ -140,7 +140,7 @@ Conversely, let the product be $8$, so $V \operatorname{vol}(K^\circ_+) = \frac1
 $$ \operatorname{vol}(K^\circ_+) \ge \operatorname{vol}(C'_1) + \operatorname{vol}(C'_2) = \frac{1}{4V} (a_1 b_1 + a_2 b_2) = \frac{1}{2V} , $$
 where $C'_1 = \operatorname{conv}\{ 0, y, (0, 1/\beta) \}$ and $C'_2 = \operatorname{conv}\{ 0, y, (1/\alpha, 0) \}$ are the cones from $y$. So the first inequality is an equality.
 
-We use a fact twice: if $S$ is a closed subset of a convex body $N$ in the plane with $\operatorname{vol}(S) = \operatorname{vol}(N)$, then $S = N$. Indeed, a point $p$ of $N \setminus S$ has an open disc $U$ that misses $S$. Since $p$ is in the closure of $\operatorname{int} N$ (part 4 of @prop:cvxh-closure), $U \cap \operatorname{int} N$ is a nonempty open subset of $N \setminus S$, so $\operatorname{vol}(N) > \operatorname{vol}(S)$.
+We use a fact twice: if $S$ is a closed subset of a convex body $N$ with interior points in the plane, with $\operatorname{vol}(S) = \operatorname{vol}(N)$, then $S = N$. Indeed, a point $p$ of $N \setminus S$ has an open disc $U$ that misses $S$. Since $p$ is in the closure of $\operatorname{int} N$ (part 4 of @prop:cvxh-closure), $U \cap \operatorname{int} N$ is a nonempty open subset of $N \setminus S$, so $\operatorname{vol}(N) > \operatorname{vol}(S)$.
 
 So $K^\circ_+ = C'_1 \cup C'_2$. The two triangles have the common side $[0, y]$, so this convex set is $\operatorname{conv}\{ 0, (1/\alpha, 0), y, (0, 1/\beta) \}$. Now apply @eq:plbd-plus to the unconditional body $K^\circ$, whose polar is $K$ by part 3 of @thm:plbd-bipolar. It shows that $K_+$ is the set of the $x \ge 0$ with $\langle x, v \rangle \le 1$ at the four vertices $v$, that is, with $x_1 \le \alpha$, $x_2 \le \beta$ and $\langle x, y \rangle \le 1$.
 

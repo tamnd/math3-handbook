@@ -16,7 +16,7 @@ Then:
 :::
 
 ::: proof
-For $0 < \tau < 1$ let $r(\tau) \in (0, a)$ and $s(\tau) \in (0, b)$ be the points with $\int_0^r f = \tau A$ and $\int_0^s g = \tau B$. The functions $\tau \mapsto \int_0^r f$ and $\int_0^s g$ have the positive derivatives $f(r)$ and $g(s)$, so by @thm:inverse-derivative, $r$ and $s$ are continuously differentiable with $r' = A/f(r)$ and $s' = B/g(s)$. Put
+For $0 < \tau < 1$ let $r(\tau) \in (0, a)$ and $s(\tau) \in (0, b)$ be the points with $\int_0^r f = \tau A$ and $\int_0^s g = \tau B$. The functions $r \mapsto \int_0^r f$ and $s \mapsto \int_0^s g$ have the positive derivatives $f(r)$ and $g(s)$, so by @thm:inverse-derivative, $r$ and $s$ are continuously differentiable with $r' = A/f(r)$ and $s' = B/g(s)$. Put
 $$ w = \frac{2rs}{r + s} , \qquad \lambda = \frac{s}{r + s} , \qquad \mu = \frac{r}{r + s} . $$
 Then $w' = 2(r' s^2 + s' r^2)/(r + s)^2 = 2(\lambda^2 A/f(r) + \mu^2 B/g(s)) > 0$. By @eq:plbd-three and the inequality $x^\lambda y^\mu \le \lambda x + \mu y$ of @lem:brmk-means,
 $$ F(w) \, w' \ge 2 f(r)^\lambda g(s)^\mu \Big( \lambda \frac{\lambda A}{f(r)} + \mu \frac{\mu B}{g(s)} \Big) \ge 2 f(r)^\lambda g(s)^\mu \Big( \frac{\lambda A}{f(r)} \Big)^\lambda \Big( \frac{\mu B}{g(s)} \Big)^\mu = 2 (\lambda A)^\lambda (\mu B)^\mu . $$

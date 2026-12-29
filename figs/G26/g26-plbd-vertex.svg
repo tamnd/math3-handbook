@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.36pt" height="196.05pt" viewBox="0 0 348.36 196.05">
-<!-- figure g26-plbd-vertex from figs/G26/g26-plbd-vertex.py, function vertex; no label -->
-<metadata id="m3-figure">{"name": "g26-plbd-vertex", "source": "figs/G26/g26-plbd-vertex.py", "function": "vertex", "labels": [], "sha256": "837552a4248170ade9b3a256ba3affa9edf09f7ed746fab4eaf75d651544678e", "alt": "Left: a regular pentagon with the corners a, v, b, b' and a' in counterclockwise order. The top corner v can slide along the horizontal line through it to a point v_t; two dashed outlines show the end positions, where the corner lies on the line of a side. Right: the polar of the four-sided figure without v, dashed and with a high top corner, the shaded polar of the moved pentagon, and the pale triangle near the top that is cut off."}</metadata>
+<!-- figure g26-plbd-vertex from figs/G26/g26-plbd-vertex.py, function vertex; fig:plbd-vertex -->
+<metadata id="m3-figure">{"name": "g26-plbd-vertex", "source": "figs/G26/g26-plbd-vertex.py", "function": "vertex", "labels": ["fig:plbd-vertex"], "sha256": "837552a4248170ade9b3a256ba3affa9edf09f7ed746fab4eaf75d651544678e", "alt": "Left: a regular pentagon with the corners a, v, b, b' and a' in counterclockwise order. The top corner v can slide along the horizontal line through it to a point v_t; two dashed outlines show the end positions, where the corner lies on the line of a side. Right: the polar of the four-sided figure without v, dashed and with a high top corner, the shaded polar of the moved pentagon, and the pale triangle near the top that is cut off."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

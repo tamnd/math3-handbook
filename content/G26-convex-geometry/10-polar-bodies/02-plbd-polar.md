@@ -40,7 +40,7 @@ Part 2. If $rB \subseteq K$ with $r > 0$, then $K^\circ \subseteq (rB)^\circ = r
 Part 3. Let $K \subseteq RB$. Then $R^{-1} B \subseteq K^\circ$ by parts 1 and 5 of @prop:plbd-polar-rules. So $K^\circ$ is closed, convex, bounded by part 2, and has $0$ in its interior. Part 1 gives $K^{\circ\circ} = K$.
 :::
 
-The condition $0 \in \operatorname{int} K$ is needed. The polar of $[0, 1]$ in $\mathbb{R}$ is $(-\infty, 1]$, and the polar of a segment in the plane is a strip.
+The condition $0 \in \operatorname{int} K$ is needed. The polar of $[0, 1]$ in $\mathbb{R}$ is $(-\infty, 1]$, and the polar of the segment from $-e_1$ to $e_1$ in the plane is a strip.
 
 ## Gauge and radial function
 

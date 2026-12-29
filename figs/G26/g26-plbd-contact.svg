@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236.47pt" height="169.04pt" viewBox="0 0 236.47 169.04">
-<!-- figure g26-plbd-contact from figs/G26/g26-plbd-contact.py, function contact; no label -->
-<metadata id="m3-figure">{"name": "g26-plbd-contact", "source": "figs/G26/g26-plbd-contact.py", "function": "contact", "labels": [], "sha256": "e70b82b2eea713adc057a6573154991bc4df76058c4db2c7ad3b4e0cc56349dc", "alt": "A tilted ellipse P with centre 0. Three points on its boundary are the corners of a shaded triangle T that contains 0. The triangle -T, its mirror image in 0, is dashed. A point y and its mirror image -y lie on the boundary of both triangles."}</metadata>
+<!-- figure g26-plbd-contact from figs/G26/g26-plbd-contact.py, function contact; fig:plbd-contact -->
+<metadata id="m3-figure">{"name": "g26-plbd-contact", "source": "figs/G26/g26-plbd-contact.py", "function": "contact", "labels": ["fig:plbd-contact"], "sha256": "e70b82b2eea713adc057a6573154991bc4df76058c4db2c7ad3b4e0cc56349dc", "alt": "A tilted ellipse P with centre 0. Three points on its boundary are the corners of a shaded triangle T that contains 0. The triangle -T, its mirror image in 0, is dashed. A point y and its mirror image -y lie on the boundary of both triangles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
