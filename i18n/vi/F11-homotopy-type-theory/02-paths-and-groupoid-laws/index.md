@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mỗi đường trong một kiểu có một nghịch đảo, hai đường có chung một đầu mút có một hợp thành, và mọi hàm đều chuyển đường thành đường. Không luật nào trong các luật này là tiên đề. Mỗi luật được suy ra từ quy nạp đường, và mỗi luật đúng sai khác một đường ở cao hơn một tầng. Chương này xây dựng phần đại số đó, và mọi chương sau đều dùng nó.
+Mỗi đường trong một kiểu có một nghịch đảo, hai đường có chung một đầu mút có một hợp thành, và mọi hàm đều chuyển đường thành đường. Không luật nào trong các luật này là tiên đề. Mỗi luật được suy ra từ quy nạp đường, và mỗi luật chỉ đúng nhờ một đường ở cao hơn một tầng. Chương này xây dựng phần đại số đó, và mọi chương sau đều dùng nó.
 
 ::: figure fig:pths-square {fig=f11-pths-square width=0.85}
 Bên trái: trong một mặt phẳng có một lỗ, một vòng đi hai lượt quanh lỗ, và đường đứng yên tại điểm gốc của vòng đó. Không phép biến dạng nào trong mặt phẳng có lỗ đưa đường này thành đường kia. Bên phải: một hình vuông gồm các đường, đi từ $a$ tới $d$. Hai lối đi dọc theo các cạnh là hai đường, và phép lấp $\alpha$ là một đường giữa chúng.

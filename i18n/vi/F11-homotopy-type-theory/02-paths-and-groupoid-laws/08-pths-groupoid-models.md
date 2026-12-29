@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các luật của @sec:pths-concatenation đúng sai khác các đường. Nếu ta quên đi các đường ở những tầng cao hơn và chỉ giữ lại các luật ở dạng đẳng thức, ta được một cấu trúc của đại số. Một phạm trù gồm các vật, một tập các mũi tên từ vật này tới vật kia với mỗi cặp vật, và một phép hợp thành có tính kết hợp với một mũi tên đồng nhất tại mỗi vật. Một grupoit là một phạm trù trong đó mỗi mũi tên có một nghịch đảo. Mục này dựng các grupoit hữu hạn từ các tập hợp và tính toán với chúng, như những hình ảnh của các kiểu. Một mô hình hữu hạn không chứng minh được định lý nào của lý thuyết kiểu.
+Các luật của @sec:pths-concatenation chỉ đúng nhờ các đường. Nếu ta quên đi các đường ở những tầng cao hơn và chỉ giữ lại các luật ở dạng đẳng thức, ta được một cấu trúc của đại số. Một phạm trù gồm các vật, một tập các mũi tên từ vật này tới vật kia với mỗi cặp vật, và một phép hợp thành có tính kết hợp với một mũi tên đồng nhất tại mỗi vật. Một grupoit là một phạm trù trong đó mỗi mũi tên có một nghịch đảo. Mục này dựng các grupoit hữu hạn từ các tập hợp và tính toán với chúng, như những hình ảnh của các kiểu. Một mô hình hữu hạn không chứng minh được định lý nào của lý thuyết kiểu.
 
 ## Grupoit tác động
 
