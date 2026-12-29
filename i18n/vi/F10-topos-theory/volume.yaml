@@ -13,7 +13,8 @@ chapters:
   - 04-giraud
   - 05-elementary-toposes
   - 06-internal-logic
+  - 07-geometric-morphisms
 source: content/F10-topos-theory/volume.yaml
-source_hash: "2da1212c"
+source_hash: "ebd39013"
 translator: agent
 reviewed_by: ""

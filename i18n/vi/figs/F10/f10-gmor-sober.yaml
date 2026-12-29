@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-gmor-sober.py in Vietnamese.
+'(a)~2 irreducible closed sets': '(a)~$2$ tập đóng bất khả quy'
+'(b)~on 6 points: 6 singletons': '(b)~trên $6$ điểm: $6$ tập một phần tử'
+alt:
+  f10-gmor-sober: "Hai hình. Trong hình thứ nhất có hai chấm 0 và 1. Một đường cong kín nhỏ chỉ bao quanh 0, và một đường cong kín lớn bao quanh cả hai chấm; một mũi tên từ 0 đến 1 có nhãn F0 đến F1. Trong hình thứ hai có sáu chấm trên một hàng, mỗi chấm có một vòng tròn nhỏ bao quanh, và một hình bầu dục nét đứt bao quanh tất cả các chấm, với các dấu chấm sau chấm cuối cùng, có nhãn omega."

@@ -10661,6 +10661,8 @@ symbols:
     local:
       - scope: F10
         meaning: 'the category of the sheaves on a site (C, J), as \mathsf{Sh}(\mathcal{C}, J)'
+      - scope: F10/07-geometric-morphisms
+        meaning: 'the sheaves on a frame L with the join topology'
   - latex: 'F_x'
     meaning: the stalk of a presheaf F at a point x, the colimit of the sets F(U) over the open sets U that contain x
     concept: stalk
@@ -22731,6 +22733,43 @@ symbols:
   - latex: '[\phi]'
     meaning: 'the largest open set on which a formula \phi holds, in the topos \mathsf{Sh}(X)'
     concept: kripke-joyal-semantics
+    volume: F10
+  # F10 Topos Theory, Chapter 7
+  - latex: '\mathsf{Geom}(\mathcal{F}, \mathcal{E})'
+    meaning: 'the category of the geometric morphisms from \mathcal{F} to \mathcal{E} and the transformations between their inverse images'
+    concept: geometric-morphism
+    volume: F10
+  - latex: 'P \otimes_{\mathcal{C}} A'
+    meaning: 'the tensor product of a presheaf P and a functor A \colon \mathcal{C} \to \mathcal{E}'
+    concept: tensor-product-of-functors
+    volume: F10
+  - latex: '\mathsf{Flat}(\mathcal{C}, \mathcal{E})'
+    meaning: 'the category of the flat functors from \mathcal{C} to a topos \mathcal{E}'
+    concept: flat-functor
+    volume: F10
+  - latex: '\mathsf{Flat}_J(\mathcal{C}, \mathcal{E})'
+    meaning: 'the category of the continuous flat functors on a site (\mathcal{C}, J)'
+    concept: flat-functor
+    volume: F10
+  - latex: '\mathsf{Pt}(\mathcal{E})'
+    meaning: 'the category of the points of a topos \mathcal{E}'
+    concept: point-of-topos
+    volume: F10
+  - latex: 'X_p'
+    meaning: 'the stalk p^\ast X of an object X at a point p of a topos'
+    concept: point-of-topos
+    volume: F10
+  - latex: 'S_p'
+    meaning: 'the part of A_p(c) that a sieve S reaches at a point p, the union of the images of the A_p(f) for f in S'
+    concept: enough-points
+    volume: F10
+  - latex: '\mathsf{Geom}_{\mathcal{E}}(\mathcal{F}, \mathcal{E}/X)'
+    meaning: 'the maps over \mathcal{E} into a slice \mathcal{E}/X'
+    concept: etale-geometric-morphism
+    volume: F10
+  - latex: '\mathsf{Tors}_G(\mathcal{E})'
+    meaning: 'the left G-torsors in \mathcal{E}'
+    concept: torsor-in-topos
     volume: F10
   # F11 Homotopy Type Theory, Chapter 1
   - latex: '. := .'
