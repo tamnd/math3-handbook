@@ -79,6 +79,7 @@ $$ \operatorname{vol}(K)^{n-1} \operatorname{vol}\big( (\Pi K)^\circ \big) \le \
 with equality exactly for the ellipsoids. Here $(\Pi K)^\circ$ is the polar body of @sec:plbd-polar. [@lutwakyangzhang2000, Section 1] states this inequality with a projection body that is smaller by the factor $\kappa_{n-1}$, so that its right side is $\kappa_n^n$. The same place credits the proof to Petty, and the sharp lower bound, which simplices attain, to Zhang. Petty's conjecture of @sec:mnkp-projections is a lower bound for $\operatorname{vol}(\Pi K) / \operatorname{vol}(K)^{n-1}$ by its value $\kappa_{n-1}^n \kappa_n^{2-n}$ at the ellipsoids [@petty1972]. It is stronger than the inequality above: the Blaschke-Santaló inequality (@thm:plbd-blaschke-santalo) for the symmetric body $\Pi K$ gives $\operatorname{vol}((\Pi K)^\circ) \le \kappa_n^2 / \operatorname{vol}(\Pi K)$, and the two bounds multiply to $(\kappa_n / \kappa_{n-1})^n$.
 
 ::: check chk:mnkp-smooth
+
 1. Find the density of $S_{rB}$ and the Gauss curvature of the sphere of radius $r$.
 2. Find the radius of curvature of the ellipse $x^2/9 + y^2/4 \le 1$ at the point $(0, 2)$.
 3. For which $\alpha, \beta > 0$ is $\alpha(\delta_{e_1} + \delta_{-e_1}) + \beta(\delta_{e_2} + \delta_{-e_2})$ the cone-volume measure of a symmetric body in the plane? Which body?
