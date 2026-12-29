@@ -2601,6 +2601,8 @@ symbols:
     concept: partial-order
     volume: F1
     local:
+      - scope: D13/01-chains-and-antichains
+        meaning: 'for antichains A and B, each element of A is below or equal to some element of B, as A \preceq B'
       - meaning: is at most as large as, as in A \preceq B when there is an injection from A to B
         scope: F1/10-cardinality
       - meaning: the formula that says some v has v + x = y, as x \preceq y
@@ -2949,6 +2951,8 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
+      - scope: D13/01-chains-and-antichains
+        meaning: 'the split graph of a poset P, with the vertices x^- and x^+ and the edges x^- y^+ for x < y, as S(P)'
       - scope: N12/12-scattering
         meaning: the scattering matrix at the energy \lambda, as S(\lambda)
       - scope: G13/02-spectrum-of-a-ring
@@ -5252,6 +5256,8 @@ symbols:
     concept: winding-number
     volume: N2
     local:
+      - scope: D13/01-chains-and-antichains
+        meaning: 'the width of a poset P, the number of elements of a largest antichain, as w(P)'
       - scope: P8/08-gaussian-comparison
         meaning: the Gaussian width of a set T, as w(T)
       - meaning: the weight of a formula in the calculus G4ip, a count of its symbols with each conjunction counted twice
@@ -7238,6 +7244,8 @@ symbols:
     local:
       - scope: D9/03-degree-and-sensitivity
         meaning: 'the least largest degree of an induced subgraph of Q_n on 2^{n-1} + 1 vertices, as h(n)'
+      - scope: D13/01-chains-and-antichains
+        meaning: 'the height of a poset P, the number of elements of a longest chain, as h(P); for an element x, the most elements of a chain with greatest element x, as h(x)'
       - scope: F13/11-predicativity
         meaning: 'the ordinal of a finite rooted tree T below \Gamma_0, as h(T)'
         concept: kruskal-tree-theorem
@@ -9936,6 +9944,8 @@ symbols:
     concept: matrix-graph
     volume: C3
     local:
+      - scope: D13/01-chains-and-antichains
+        meaning: 'the comparability graph of a poset P, as G(P)'
       - scope: D4/04-random-graphs
         meaning: the binomial random graph G(n, p) on [n], each pair an edge with probability p independently; with an integer m in place of p, the uniform random graph G(n, m)
       - scope: N8/07-poisson-summation
@@ -9996,6 +10006,8 @@ symbols:
     meaning: the k-th binary digit of a number x in [0, 1)
     volume: N6
     local:
+      - scope: D13/01-chains-and-antichains
+        meaning: 'the largest number of elements of a union of k antichains of a poset P, as d_k(P)'
       - scope: C7/03-paths-trees
         meaning: 'the smallest cost of a walk with exactly k arcs from s to v, as d_k(v)'
   # N6 Measure, Chapter 12
@@ -18381,6 +18393,9 @@ symbols:
     meaning: 'the set of the points x at which d(x, gx) has its smallest value, for an isometry g, as \operatorname{Min}(g)'
     concept: translation-length
     volume: G17
+    local:
+      - scope: D13/01-chains-and-antichains
+        meaning: 'the set of the minimal elements of a subset S of a poset, as \operatorname{Min}(S)'
   - latex: 'E^n'
     meaning: 'the space \mathbb{R}^n with the usual distance, as a metric space'
     volume: G17
@@ -19128,6 +19143,8 @@ symbols:
     meaning: "Kannan's set for the exponent k"
     volume: D14
     local:
+      - scope: D13/01-chains-and-antichains
+        meaning: 'the level k of a poset, the set of the elements x with h(x) = k'
       - scope: P4/02-countable-chains
         meaning: 'the length of the k-th excursion'
   - latex: '\mathrm{NC}^i'
@@ -22146,3 +22163,16 @@ symbols:
     meaning: 'the power object Omega^X of a presheaf X'
     concept: power-object
     volume: F10
+  # D13 Posets, Lattices and Matroids, Chapter 1
+  - latex: '. \lessdot .'
+    meaning: 'y covers x in a partial order: x < y, and no z has x < z < y, as x \lessdot y'
+    concept: partial-order
+    volume: D13
+  - latex: '\operatorname{Max}(.)'
+    meaning: 'the set of the maximal elements of a subset S of a poset, as \operatorname{Max}(S)'
+    concept: partial-order
+    volume: D13
+  - latex: '\mathfrak{A}(.)'
+    meaning: 'the lattice of the maximum antichains of a finite poset P, as \mathfrak{A}(P)'
+    concept: lattice-of-maximum-antichains
+    volume: D13

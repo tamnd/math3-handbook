@@ -7587,3 +7587,61 @@
     en: [Friedgut-Kalai-Naor theorem, FKN theorem]
   home: D9/06-hypercontractivity/07-hypc-fkn
   prerequisites: [bonami-lemma, fourier-weight, dictator-function]
+- id: poset-width
+  term:
+    en: width of a poset
+    vi: độ rộng của tập sắp thứ tự
+  forms:
+    en: [width]
+    vi: [độ rộng]
+  home: D13/01-chains-and-antichains/02-dlw-width
+  prerequisites: [antichain, partial-order]
+- id: poset-height
+  term:
+    en: height of a poset
+    vi: chiều cao của tập sắp thứ tự
+  forms:
+    en: [height]
+    vi: [chiều cao]
+  home: D13/01-chains-and-antichains/02-dlw-width
+  prerequisites: [poset-chain, partial-order]
+- id: chain-partition
+  term:
+    en: chain partition
+    vi: phân hoạch thành xích
+  forms:
+    en: [chain partitions]
+  home: D13/01-chains-and-antichains/02-dlw-width
+  prerequisites: [poset-chain, partial-order]
+- id: mirsky-theorem
+  term:
+    en: Mirsky's theorem
+    vi: định lý Mirsky
+  home: D13/01-chains-and-antichains/03-dlw-mirsky
+  prerequisites: [poset-height, antichain, chain-partition]
+- id: dilworth-theorem
+  term:
+    en: Dilworth's theorem
+    vi: định lý Dilworth
+  home: D13/01-chains-and-antichains/04-dlw-dilworth
+  prerequisites: [poset-width, chain-partition]
+- id: lattice-of-maximum-antichains
+  term:
+    en: lattice of maximum antichains
+    vi: dàn các phản xích cực đại
+  home: D13/01-chains-and-antichains/07-dlw-maximum
+  prerequisites: [poset-width, lattice-order, dilworth-theorem]
+- id: comparability-graph
+  term:
+    en: comparability graph
+    vi: đồ thị so sánh
+  forms:
+    en: [comparability graphs]
+  home: D13/01-chains-and-antichains/08-dlw-families
+  prerequisites: [partial-order, simple-graph]
+- id: greene-kleitman-theorem
+  term:
+    en: Greene-Kleitman theorem
+    vi: định lý Greene-Kleitman
+  home: D13/01-chains-and-antichains/08-dlw-families
+  prerequisites: [dilworth-theorem, mirsky-theorem]
