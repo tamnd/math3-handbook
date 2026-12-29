@@ -11,7 +11,8 @@ chapters:
   - 03-polytopes
   - 04-face-numbers
   - 05-brunn-minkowski
+  - 06-mixed-volumes
 source: content/G26-convex-geometry/volume.yaml
-source_hash: "1a1f689e"
+source_hash: "282915b6"
 translator: agent
 reviewed_by: ""
