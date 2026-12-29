@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ của đường tròn"
 source: content/F11-homotopy-type-theory/08-circle-fundamental-group/06-scir-maps.md
-source_hash: "56a8be20"
+source_hash: "e28cb142"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Bậc cho một tương đương $\lVert S^1 \to S^1 \rVert_0 \simeq \mathbb{Z}$
 :::
 
 ::: proof
-Kiểu $\mathbb{Z}$ là một tập hợp, nên $\deg$ phân tích qua $\lVert S^1 \to S^1 \rVert_0$ theo @prop:trnc-universal. Gọi kết quả là $\overline{\deg}$. Ánh xạ $n \mapsto \lvert m_n \rvert_0$ đi theo chiều ngược lại, và $\overline{\deg}(\lvert m_n \rvert_0) = n$ theo @ex:scir-degrees. Còn phải chỉ ra $\lvert m_{\deg(f)} \rvert_0 = t$ với mỗi $t$ trong phép chặt cụt. Đây là một đường trong một tập hợp, do đó là một mệnh đề, nên quy nạp trên phép chặt cụt đưa nó về $t \equiv \lvert f \rvert_0$.
+Kiểu $\mathbb{Z}$ là một tập hợp, nên $\deg$ phân tích qua $\lVert S^1 \to S^1 \rVert_0$ theo @prop:trnc-universal. Gọi kết quả là $\overline{\deg}$. Ánh xạ $n \mapsto \lvert m_n \rvert_0$ đi theo chiều ngược lại, và $\overline{\deg}(\lvert m_n \rvert_0) = n$ theo @ex:scir-degrees. Còn phải chỉ ra $\lvert m_{\overline{\deg}(t)} \rvert_0 = t$ với mỗi $t$ trong phép chặt cụt. Đây là một đường trong một tập hợp, do đó là một mệnh đề, nên quy nạp trên phép chặt cụt đưa nó về $t \equiv \lvert f \rvert_0$.
 
 Khẳng định $\lvert m_{\deg(f)} \rvert_0 = \lvert f \rvert_0$ là một mệnh đề, nên ta được phép dùng một đường $r : f(\mathrm{base}) = \mathrm{base}$ nếu đường đó tồn tại thuần túy. Nó tồn tại thuần túy theo @ex:trnc-circle-truncations và @thm:trnc-paths ở bậc $-1$. Qua tương đương của @thm:scir-self-maps, $f$ đi tới $(f(\mathrm{base}), \deg(f))$ và $m_{\deg(f)}$ đi tới $(\mathrm{base}, \deg(f))$. Đường $r$ cho một đường giữa hai cặp này trong $S^1 \times \mathbb{Z}$. Một tương đương phản xạ các đường theo @thm:eqvt-ap-equivalence, nên $f = m_{\deg(f)}$, và $\lvert \cdot \rvert_0$ của đường này là khẳng định.
 :::

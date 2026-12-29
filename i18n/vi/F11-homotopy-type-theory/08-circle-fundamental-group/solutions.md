@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F11-homotopy-type-theory/08-circle-fundamental-group/solutions.md
-source_hash: "7ab5ac7c"
+source_hash: "07229523"
 translator: agent
 reviewed_by: ""
 ---
@@ -166,7 +166,7 @@ Phần 2 của @thm:hits-suspension-loops với $n = 2$ cho $(S^2 \to_\bullet (S
 :::
 
 ::: solution exr:scir-not-retract
-Phần 1. Nếu $A$ co rút được thì $S^1$ là một cái co rút của một kiểu co rút được, nên nó co rút được theo @prop:eqvt-retract-contractible. Khi đó hai đường bất kỳ trong $S^1$ đều bằng nhau, nên $\mathrm{loop} = \mathrm{refl}$, trái với @prop:hits-loop-nontrivial.
+Phần 1. Nếu $A$ co rút được thì $S^1$ là một cái co rút của một kiểu co rút được, nên nó co rút được theo @prop:eqvt-retract-contractible. Khi đó hai đường bất kỳ trong $S^1$ có cùng hai đầu mút đều bằng nhau, nên $\mathrm{loop} = \mathrm{refl}$, trái với @prop:hits-loop-nontrivial.
 
 Phần 2. Nếu $A$ là một tập hợp thì $S^1$ là một tập hợp theo phần 1 của @thm:ntyp-closure với $n = 0$. Một lần nữa $\mathrm{loop} = \mathrm{refl}$, trái với @prop:hits-loop-nontrivial.
 
