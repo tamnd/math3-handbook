@@ -63,7 +63,7 @@ So the unit ball of the nuclear norm is a spectrahedral shadow.
 :::
 
 ::: exercise exr:cprg-tower {level=3}
-Prove @thm:cprg-ben-tal-nemirovski. Let $L = \lceil \log_2 n \rceil$. On level $\ell = 1, \dots, L$, pair the entries left by level $\ell - 1$ in order; an odd last entry moves up unchanged. Each pair $(a, b)$ gets a new variable $y$ and a copy of @eq:cprg-folds for $(a, b, y)$ with $k_\ell$ folds. Put the last entry equal to $(1 + \varepsilon) t$. (a) Show that $(x, t)$ lies in the shadow if and only if $V(x) \le (1 + \varepsilon) t$, where $V$ applies $G_{k_\ell}$ to each pair, level by level. (b) Show that $\lVert x \rVert \le V(x) \le \prod_\ell (1 + \delta(k_\ell)) \lVert x \rVert$. (c) Choose $k_\ell$ with $\delta(k_\ell) \le \varepsilon/2^{\ell+1}$, and finish. (d) Count the variables and the inequalities.
+Prove @thm:cprg-ben-tal-nemirovski. Let $L = \lceil \log_2 n \rceil$. On level $\ell = 1, \dots, L$, pair the entries left by level $\ell - 1$ in order; an odd last entry moves up unchanged. Each pair $(a, b)$ gets a new variable $y$ and a copy of @eq:cprg-folds for $(a, b, y)$ with $k_\ell$ folds. Put the last entry equal to $t$. (a) Show that $(x, t)$ lies in the shadow if and only if $V(x) \le t$, where $V$ applies $G_{k_\ell}$ to each pair, level by level. (b) Show that $V(x) \le \lVert x \rVert \le \prod_\ell (1 + \delta(k_\ell)) \, V(x)$. (c) Choose $k_\ell$ with $\delta(k_\ell) \le \varepsilon/2^{\ell+1}$, and finish. (d) Count the variables and the inequalities.
 :::
 
 ::: exercise exr:cprg-rank-sharp {level=3}
@@ -95,4 +95,4 @@ theorem lorentz_self_dual (y : E) (s : ℝ) :
 - Each section ends with a family of cones. Which problems of your own field have a linear cost and a cone, and which cone do they need?
 - The tower of folds replaces one Lorentz cone by many linear inequalities. When would you prefer the linear program, even though it is larger?
 - The S-lemma holds for two quadratic functions and fails for three. Where exactly does the proof use the number two?
-- Symmetric cones come from algebras. Why do the exponential and the power cone, which are not symmetric, still allow interior point methods?
+- The automorphisms of a symmetric cone move each interior point to every other one. How could a method that walks through the interior use this?

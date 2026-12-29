@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.27pt" height="190.87pt" viewBox="0 0 245.27 190.87">
-<!-- figure c17-cprg-towns from figs/C17/c17-cprg-towns.py, function towns; no label -->
-<metadata id="m3-figure">{"name": "c17-cprg-towns", "source": "figs/C17/c17-cprg-towns.py", "function": "towns", "labels": [], "sha256": "527923764307d8115270b1b78ad12c4f9131751207150fdb789023e21aad8feb", "alt": "A right triangle with corners A at the origin, B at (4, 0) and C at (0, 3). Thin roads join an inner point x star, near (0.7, 0.75), to the three corners. From x star three arrows point along the roads toward the towns, labelled v_1, v_2 and v_3, with the angle 120 degrees marked between v_2 and v_3."}</metadata>
+<!-- figure c17-cprg-towns from figs/C17/c17-cprg-towns.py, function towns; fig:cprg-towns -->
+<metadata id="m3-figure">{"name": "c17-cprg-towns", "source": "figs/C17/c17-cprg-towns.py", "function": "towns", "labels": ["fig:cprg-towns"], "sha256": "527923764307d8115270b1b78ad12c4f9131751207150fdb789023e21aad8feb", "alt": "A right triangle with corners A at the origin, B at (4, 0) and C at (0, 3). Thin roads join an inner point x star, near (0.7, 0.75), to the three corners. From x star three arrows point along the roads toward the towns, labelled v_1, v_2 and v_3, with the angle 120 degrees marked between v_2 and v_3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

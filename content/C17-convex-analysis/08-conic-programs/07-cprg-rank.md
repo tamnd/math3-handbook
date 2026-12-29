@@ -53,7 +53,7 @@ The S-lemma has a second proof along these lines. Assume that the relaxation of 
 
 A cut of a graph with vertices $1, \dots, n$ and edge set $E$ is given by signs $x \in \{ \pm 1 \}^n$. Its size is the number of edges $ij$ with $x_i \ne x_j$, that is $\sum_{ij \in E} \frac12 (1 - x_i x_j) = \frac14 x^{\mathsf T} L x$. Here $L$ is the [[graph-laplacian|Laplacian matrix]], with $x^{\mathsf T} L x = \sum_{ij \in E} (x_i - x_j)^2$. The maximum cut problem maximizes this over $x$. Its relaxation and the dual are
 $$ p = \max \{ \tfrac14 \langle L, X \rangle : X_{ii} = 1 , \ X \succeq 0 \} , \qquad d = \min \Big\{ \sum_i y_i : \operatorname{Diag}(y) - \tfrac14 L \succeq 0 \Big\} . $$ {#eq:cprg-cut}
-Here $\sum_i y_i - \frac14 \langle L, X \rangle = \langle \operatorname{Diag}(y) - \frac14 L, X \rangle \ge 0$ because $\mathbb{S}^n_+$ is self-dual (@prop:cvxs-self-dual). Since $x x^{\mathsf T}$ is feasible for $p$, every cut is at most $p \le d$.
+Here $\sum_i y_i - \frac14 \langle L, X \rangle = \langle \operatorname{Diag}(y) - \frac14 L, X \rangle \ge 0$ because $\mathbb{S}^n_+$ is self-dual (@prop:cvxs-self-dual). Since $x x^{\mathsf T}$ is feasible for $p$, every cut is at most $p \le d$. The minimum in $d$ is attained, since the feasible set is closed and each feasible $y$ has $y_i \ge \frac14 L_{ii}$.
 
 Take the cycle $C_5$, with the edges $\{ i, i + 1 \}$ modulo 5. Its largest cut is 4: going around the cycle, the sign changes an even number of times, so at most 4 of the 5 edges are cut, and $x = (1, -1, 1, -1, 1)$ cuts 4. The eigenvalues of $L$ are $2 - 2 \cos (2 \pi k/5)$, $k = 0, \dots, 4$, and the largest is $\lambda_1(L) = 2 - 2 \cos \frac{4 \pi}{5} = \frac{5 + \sqrt 5}{2}$.
 

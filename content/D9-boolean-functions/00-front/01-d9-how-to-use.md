@@ -73,7 +73,7 @@ Each chapter has the same parts.
 6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has characters of finite groups, Gaussian measures and the central limit theorem. In December 2026 we did not find influences, the noise operator or hypercontractivity there, so most theorems of this book still wait for a formal proof. Each chapter has one exercise in Lean. F1 teaches how to read Lean, from Section 1.6 on.
 7. Notes: the history of the ideas, where they go in later mathematics, and other books.
 8. A summary.
-9. Between 15 and 18 exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) mark a longer problem that goes in steps to a theorem beyond the text. Every exercise has a solution.
+9. Between 15 and 20 exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) mark a longer problem that goes in steps to a theorem beyond the text. Every exercise has a solution.
 
 ## Three kinds of statements
 
@@ -120,12 +120,12 @@ Part IV, Chapters 9 and 10, goes to the limit. Chapter 9 shows that a polynomial
 
 You can read the book in order. The paths below are shorter. Each path holds every section that the proofs of its sections use, and the program of @fig:d9-chapter-graph checks this section by section. The paths leave out the first section of each chapter, which has the opening question. Read it too: it needs nothing, and it says why the chapter exists.
 
-- The shortest path to the milestone: Sections 1.2 to 1.6, 2.2, 2.3, 4.2 and 4.3. Then come Sections 6.2, 6.3, 6.8, 9.2, 9.3, 9.5 to 9.8 and 10.2 to 10.5.
+- The shortest path to the milestone: Sections 1.2 to 1.6, 2.2 to 2.4, 2.8, 4.2 and 4.3. Then come Sections 6.2, 6.3, 6.8, 9.2, 9.3, 9.5 to 9.8 and 10.2 to 10.5.
 - Huang's theorem and the measures of a function: Sections 1.2 to 1.5, 2.2, 2.3 and 3.2 to 3.8.
-- Voting: Sections 1.2 to 1.6, 2.2, 2.3 and 4.2 to 4.6. Then come Sections 6.2, 6.3, 6.7, 6.8, 9.2, 9.3, 9.5 to 9.8 and 10.2 to 10.6.
+- Voting: Sections 1.2 to 1.6, 2.2 to 2.5, 2.8 and 4.2 to 4.6. Then come Sections 6.2, 6.3, 6.7, 6.8, 9.2, 9.3, 9.5 to 9.8 and 10.2 to 10.6.
 - Tests and learning: Sections 1.2 to 1.6, 2.2, 2.3, 2.5 and 3.2. Then come Sections 4.2 to 4.4, 4.7 and 5.2 to 5.9.
 - Influences and juntas: Sections 1.2 to 1.5, 2.2 to 2.4, 2.6, 2.7, 3.2, 3.4 and 4.2. Then come Sections 5.5, 6.2 to 6.5, 7.2, 7.3 and 7.5 to 7.7.
 - Sharp thresholds: Sections 1.2 to 1.5, 2.2 to 2.4, 2.8 and 4.2. Then come Sections 6.2, 6.3, 6.8, 7.2 and 8.2 to 8.6.
 - Noise sensitivity: Sections 1.2 to 1.6, 2.2, 2.3, 2.7, 4.2, 4.3 and 4.8. Then come Sections 6.2 to 6.5, 7.3 and 7.4.
 - The maximum cut: the shortest path to the milestone, and then Section 10.7.
-- A course of one semester: Sections 1.2 to 1.6, 2.2 to 2.4, 2.6 to 2.8, 3.2, 3.3 and 3.5 to 3.8. Then come Sections 4.2 to 4.6, 5.2, 5.3, 5.5 and 5.6. Last come Sections 6.2, 6.3, 6.7, 6.8, 7.2, 7.5, 7.6 and 8.2 to 8.5.
+- A course of one semester: Sections 1.2 to 1.6, 2.2 to 2.8, 3.2, 3.3 and 3.5 to 3.8. Then come Sections 4.2 to 4.6, 5.2, 5.3, 5.5 and 5.6. Last come Sections 6.2, 6.3, 6.7, 6.8, 7.2, 7.5, 7.6 and 8.2 to 8.5.

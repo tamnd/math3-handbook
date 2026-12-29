@@ -1,0 +1,3 @@
+# The labels of figs/G26/g26-fltc-gale.py in Vietnamese.
+alt:
+  g26-fltc-gale: "Mười bốn hình nhỏ xếp thành hai hàng, mỗi hàng bảy hình. Mỗi hình có các số từ 1 đến 7 theo thứ tự quanh một vòng tròn, với các chấm trên vòng tròn. Trong mỗi hình, hai đoạn thẳng đậm nối hai cặp chấm kề nhau, và bốn chấm ở các đầu mút của chúng được tô đặc; ba chấm còn lại để rỗng. Các cặp là 12 và 34, 12 và 45, 12 và 56, 12 và 67, 23 và 45, và cứ thế tiếp tục, trong đó 7 và 1 cũng được coi là kề nhau."

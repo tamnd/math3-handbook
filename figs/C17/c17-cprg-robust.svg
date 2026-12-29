@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.3pt" height="176.75pt" viewBox="0 0 364.3 176.75">
-<!-- figure c17-cprg-robust from figs/C17/c17-cprg-robust.py, function robust; no label -->
-<metadata id="m3-figure">{"name": "c17-cprg-robust", "source": "figs/C17/c17-cprg-robust.py", "function": "robust", "labels": [], "sha256": "8706ed176233f268d0f80510d659c75e000832406fa6cf8e27f6a226bca3d51a", "alt": "Two panels. Left: in the (a1, a2) plane, a flat ellipse centred at (1, 1), wider than tall, with eight marked points on its boundary. Right: in the (x1, x2) plane, eight thin lines with slopes near minus 1, the dashed line x1 + x2 = 1, and a shaded region below and to the left of all the lines whose upper right boundary is a smooth curve that touches every line."}</metadata>
+<!-- figure c17-cprg-robust from figs/C17/c17-cprg-robust.py, function robust; fig:cprg-robust -->
+<metadata id="m3-figure">{"name": "c17-cprg-robust", "source": "figs/C17/c17-cprg-robust.py", "function": "robust", "labels": ["fig:cprg-robust"], "sha256": "8706ed176233f268d0f80510d659c75e000832406fa6cf8e27f6a226bca3d51a", "alt": "Two panels. Left: in the (a1, a2) plane, a flat ellipse centred at (1, 1), wider than tall, with eight marked points on its boundary. Right: in the (x1, x2) plane, eight thin lines with slopes near minus 1, the dashed line x1 + x2 = 1, and a shaded region below and to the left of all the lines whose upper right boundary is a smooth curve that touches every line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

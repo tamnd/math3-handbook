@@ -43,8 +43,8 @@ def tv(a, b):
     a.region(BOUNDARY, color="accent", k=0.85, edge="accent", width=1.2)
     a.circle((0, 0), 1.0, color="muted", width=0.8, dash="dashed")
     a.segment(tuple(-1.3 * E), tuple(1.3 * E), color="ink", width=0.7)
-    a.point(tuple(P), "r e", pos="above left")
-    a.point(tuple(-P), "-r e", pos="below right")
+    a.point(tuple(P), "r e", pos="below right")
+    a.point(tuple(-P), "-r e", pos="above left")
     a.label((1.4, 0), "x_1", pos="below", gap=3)
     a.label((0, 1.4), "x_2", pos="left", gap=3)
     a.caption = r"$x_1^4 + x_2^4 \le 1$"

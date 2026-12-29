@@ -1,0 +1,4 @@
+# The labels of figs/F11/f11-pths-square.py in Vietnamese.
+'$\mathrm{ref\mkern1mu l}_a$': '$\mathrm{ref\mkern1mu l}_a$'
+alt:
+  f11-pths-square: "Hai phần. Bên trái: một mặt phẳng màu xám với một lỗ nhỏ màu trắng ở giữa. Một đường cong xuất phát từ điểm a, đi hai lượt quanh lỗ rồi trở về a; nó có nhãn ℓ • ℓ. Điểm a cũng có nhãn refl a, là đường đứng yên. Bên phải: một hình vuông với a ở góc dưới bên trái, b ở góc dưới bên phải, c ở góc trên bên trái và d ở góc trên bên phải. Các cạnh là các đường p từ a tới b, q từ b tới d, r từ a tới c và s từ c tới d. Phần bên trong được tô bóng, có một mũi tên α đi ngang qua, từ phía góc b về phía góc c."

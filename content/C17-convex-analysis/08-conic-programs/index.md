@@ -23,10 +23,10 @@ After this chapter you can:
 - prove that a convex set is no spectrahedron;
 - prove Dines's theorem and the S-lemma, and solve the trust region problem and robust linear programs with them;
 - find a solution of low rank of a semidefinite system;
-- compute eigenvalues and Jordan frames in a Euclidean Jordan algebra, and prove that its cone of squares is self-dual and homogeneous.
+- compute spectral decompositions in a Euclidean Jordan algebra, and prove that its cone of squares is self-dual and homogeneous.
 
 ## Prerequisites
 
-From Chapter 1: polar cones and the bipolar theorem (@def:csep-polar, @thm:csep-bipolar). From Chapter 2: closures (@prop:lcvf-closure). From Chapter 4: Lagrange multipliers in an ordered space (@thm:frdl-lagrange).
+From Chapter 1: polar cones (@def:csep-polar). From Chapter 4: Lagrange multipliers in an ordered space (@thm:frdl-lagrange).
 
-From C4: separation (@prop:cvxs-disjoint-separation), the perspective of a convex function (@prop:cvxf-perspective), projections onto closed convex sets and cones (@thm:cvxs-projection, @lem:cvxs-cone-projection), dual cones (@prop:cvxs-bidual-cone, @prop:cvxs-self-dual), and semidefinite programs (@def:ipm-sdp, @sec:ipm-conic). From A1 and A2: the spectral theorem (@thm:spectral-real), the Cholesky factorization (@thm:cholesky), square roots of positive semidefinite matrices (@thm:spec-square-root), the Courant-Fischer theorem (@thm:man-courant-fischer) and the matrix exponential (@def:matrix-exponential).
+From C4: separation (@prop:cvxs-disjoint-separation), the perspective of a convex function (@prop:cvxf-perspective), projections onto closed convex sets and cones (@thm:cvxs-projection, @lem:cvxs-cone-projection), dual cones (@prop:cvxs-bidual-cone, @prop:cvxs-self-dual), and semidefinite programs (@def:ipm-sdp, @sec:ipm-conic). From A1 and A2: the spectral theorem (@thm:spectral-real), the Cholesky factorization (@thm:cholesky), square roots of positive semidefinite matrices (@thm:spec-square-root) and the matrix exponential (@def:matrix-exponential).

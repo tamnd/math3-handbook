@@ -18,7 +18,9 @@ chapters:
   - 07-lengths-sines
   - 08-complex-coordinates
   - 09-barycentric
+  - 10-circle-inversion
+  - 11-poles-polars
 source: content/G24-olympiad-geometry/volume.yaml
-source_hash: "b6248cb1"
+source_hash: "6f2697b7"
 translator: agent
 reviewed_by: ""

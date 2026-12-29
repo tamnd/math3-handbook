@@ -5,7 +5,8 @@ det X = 1 - a^2 - b^2 - c^2 + 2abc >= 0. The four points of rank 1 are (1, 1, 1)
 (-1, -1, 1); the six segments between them lie in the boundary and split it into four curved faces. The program
 meshes each face by the radial projection of a triangle of the tetrahedron with these vertices: a point p of the
 triangle goes to r(p) p / |p|, where r is the radial function of the body, found by bisection. A small triangle of
-the mesh is visible when its outward normal points toward the eye. Each face has its own tint. An edge is solid
+the mesh is visible when its outward normal points toward the eye. Each face has its own tint. The outline is the
+convex hull of the projected points of a finer mesh, since the body is convex. An edge is solid
 where a mesh triangle next to it is visible, and dashed otherwise; so are the parts of the axes inside the body.
 The point (-1/2, -1/2, -1/2) minimizes a + b + c.
 """
@@ -56,7 +57,22 @@ assert abs(np.linalg.eigvalsh(mat(OPT))[0]) < 1e-12 and np.linalg.matrix_rank(ma
 N = 26
 
 
-def face_mesh(m):
+def hull(points):
+    """The corners of the convex hull of points in the plane, in order (monotone chain)."""
+    points = sorted(set(points))
+    chains = []
+    for run in (points, points[::-1]):
+        chain = []
+        for p in run:
+            while len(chain) > 1 and ((chain[-1][0] - chain[-2][0]) * (p[1] - chain[-2][1])
+                                      - (chain[-1][1] - chain[-2][1]) * (p[0] - chain[-2][0])) <= 0:
+                chain.pop()
+            chain.append(p)
+        chains += chain[:-1]
+    return chains
+
+
+def face_mesh(m, N=N):
     """The mesh of the face opposite VERTS[m]: points P[i][j] and small triangles as index triples."""
     a, b, c = [VERTS[k] for k in range(4) if k != m]
     pts = {}
@@ -136,8 +152,7 @@ def elliptope(c):
                 g = sum(s) / 3
                 c.path([tuple(g + 1.08 * (x - g)) for x in s], color=None, fill=tint("accent", FACE_K[m]),
                        closed=True, layer=FILL)
-        # segments of the mesh: on a tetrahedron edge, or inner; the inner ones between a seen and an unseen
-        # triangle belong to the silhouette
+        # the segments of the mesh on a tetrahedron edge belong to one triangle only
         owner = {}
         for t in tris:
             for u, w in ((t[0], t[1]), (t[1], t[2]), (t[2], t[0])):
@@ -147,8 +162,8 @@ def elliptope(c):
             if len(ts) == 1:
                 key = frozenset((tuple(np.round(pts[u], 9)), tuple(np.round(pts[w], 9))))
                 edge_vis[key] = edge_vis.get(key, False) or vis[ts[0]]
-            elif vis[ts[0]] != vis[ts[1]]:
-                c.segment(V.P(pts[u]), V.P(pts[w]), color="ink", width=0.7)
+    outline = hull([V.P(p) for m in range(4) for p in face_mesh(m, 90)[0].values()])
+    c.path(outline, color="ink", width=0.8, closed=True)
     # each edge of the tetrahedron is solid or dashed as a whole, by the majority of its mesh segments
     for v, w in itertools.combinations(range(4), 2):
         segs = [key for key in edge_vis if on_edge(key, VERTS[v], VERTS[w])]
@@ -170,7 +185,13 @@ def elliptope(c):
                     c.segment(V.P(p), V.P(q), color="ink", width=0.5, dash="dashed" if hid[start] else "solid")
                 start = j
         c.label(V.P(1.6 * e), name, pos={"a": "right", "b": "left", "c": "left"}[name], gap=3)
-    for v, pos in zip(VERTS, ["above", "right", "left", "above left"]):
+    for v, pos in zip(VERTS, ["above", "right", "left", "front"]):
         lab = "(" + ", ".join("1" if x > 0 else "-1" for x in v) + ")"
-        c.point(V.P(v), lab, pos=pos)
+        if pos == "front":       # this corner lies in front of the body: its label stands below it, with a leader
+            x, y = V.P(v)
+            c.segment((x, y - 0.05), (x, y - 0.45), color="muted", width=0.5)
+            c.point((x, y), "", pos="below")
+            c.label((x, y - 0.45), lab, pos="below", gap=2)
+        else:
+            c.point(V.P(v), lab, pos=pos)
     c.point(V.P(OPT), "", pos="below")

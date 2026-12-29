@@ -1,0 +1,3 @@
+# The labels of figs/F10/f10-intl-cut.py in Vietnamese.
+alt:
+  f10-intl-cut: "Một hệ trục với đồ thị của một hàm dạng sóng f trên một khoảng và các đường nằm ngang nét đứt ở các mức q và r. Dưới hệ trục có hai bản sao của khoảng. Trên bản sao phía trên, mang nhãn u r, các phần mà f nhỏ hơn r được tô đậm. Trên bản sao phía dưới, mang nhãn l q, các phần mà f lớn hơn q được tô đậm. Tại mỗi điểm, ít nhất một trong hai bản sao được tô đậm."

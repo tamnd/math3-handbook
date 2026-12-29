@@ -61,7 +61,7 @@ Ta chọn cái thước với $A$ ở số $0$ và $B$ ở một số $d > 0$ (T
 Về dấu, nếu $0 < x < d$ thì cả $x$ và $d - x$ đều dương, nên $r(P) > 0$. Nếu $x > d$ thì $r(P) = -x/(x - d) < -1$. Nếu $x \le 0$ thì $-1 < r(P) \le 0$. Theo @prop:prf-between-numbers, đó chính là các vị trí của $P$ trong mệnh đề. @fig:rax-signed-ratio (a) cho thấy ba phần của đường thẳng.
 :::
 
-Trung điểm của $AB$ có tỉ số $1$. Giá trị còn thiếu $-1$ ứng với một điểm ở vô tận, mà Chương 11 sẽ thêm vào đường thẳng.
+Trung điểm của $AB$ có tỉ số $1$. Giá trị còn thiếu $-1$ ứng với một điểm ở vô cực, mà Chương 11 sẽ thêm vào đường thẳng.
 
 ## Một phép tính đầu tiên
 

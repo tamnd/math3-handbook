@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.93pt" height="175.47pt" viewBox="0 0 355.93 175.47">
-<!-- figure c17-cprg-dines from figs/C17/c17-cprg-dines.py, function dines; no label -->
-<metadata id="m3-figure">{"name": "c17-cprg-dines", "source": "figs/C17/c17-cprg-dines.py", "function": "dines", "labels": [], "sha256": "8db642f3c9aed5a14209cc3e92dedd0c929a88686397bb045e2602b161c95e40", "alt": "Two panels in the (u, v) plane. Left: a tilted ellipse to the right of the origin, between u = 1 and u = 2, and a shaded wedge from the origin that holds the ellipse and touches it along two rays. Right: an ellipse through the origin, and the shaded open half-plane u &gt; 0; the v axis is dashed because it is not in the set, except for the origin, which is a filled dot."}</metadata>
+<!-- figure c17-cprg-dines from figs/C17/c17-cprg-dines.py, function dines; fig:cprg-dines -->
+<metadata id="m3-figure">{"name": "c17-cprg-dines", "source": "figs/C17/c17-cprg-dines.py", "function": "dines", "labels": ["fig:cprg-dines"], "sha256": "8db642f3c9aed5a14209cc3e92dedd0c929a88686397bb045e2602b161c95e40", "alt": "Two panels in the (u, v) plane. Left: a tilted ellipse to the right of the origin, between u = 1 and u = 2, and a shaded wedge from the origin that holds the ellipse and touches it along two rays. Right: an ellipse through the origin, and the shaded open half-plane u &gt; 0; the v axis is dashed because it is not in the set, except for the origin, which is a filled dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

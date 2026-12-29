@@ -65,8 +65,6 @@ So $K_{\exp}^*$ is a linear image of $K_{\exp}$, but not $K_{\exp}$ itself. The 
 
 In the first two rows both points lie on the curved part of the boundary, with equality in the defining inequality. The third pair uses the rays that the closure adds.
 
-The functions `InExp` and `InExpDual` of the program test membership with a tolerance, and treat the added rays as a separate case. The tests draw random points of each cone and check $\langle p, q \rangle \ge 0$ for all pairs, and $\langle p, q \rangle = 0$ for the three pairs above.
-
 ## The power cone
 
 Fix $0 < \alpha < 1$. The **power cone** is
@@ -91,7 +89,7 @@ Conversely, let $(u, v, w) \in K_\alpha^*$. The points $(1, 0, 0)$ and $(0, 1, 0
 For the last statement, the dual cone for $\langle \cdot, \cdot \rangle_D$ is the set of $q$ with $D q \in K_\alpha^*$. With $q = (u, v, w)$, @eq:cprg-pow-dual for $D q = (\alpha u, (1 - \alpha) v, w)$ reads $u, v \ge 0$ and $\lvert w \rvert \le u^\alpha v^{1 - \alpha}$, so $q \in K_\alpha$.
 :::
 
-For the standard inner product neither cone is self-dual. For $K_{\exp}$ the point $(1, 1, e)$ shows this. For $K_\alpha$, the point $(\alpha, 1 - \alpha, 1)$ lies in $K_\alpha^*$. It is not in $K_\alpha$, since the inequality of the means gives $\alpha^\alpha (1 - \alpha)^{1 - \alpha} \le \alpha^2 + (1 - \alpha)^2 = 1 - 2 \alpha (1 - \alpha) < 1$. The set $\{ z^2 \le 2 x y , \ x, y \ge 0 \}$, on the other hand, is self-dual. It is the image of $\mathbb{L}^3$ under the orthogonal map $(x, y, z) \mapsto (z, (x - y)/\sqrt2, (x + y)/\sqrt2)$, because $z^2 + \frac12 (x - y)^2 \le \frac12 (x + y)^2$ is $z^2 \le 2 x y$.
+For the standard inner product neither cone is self-dual. For $K_{\exp}$ the point $(1, 1, e)$ shows this. For $K_\alpha$, the point $(\alpha, 1 - \alpha, 1)$ lies in $K_\alpha^*$. It is not in $K_\alpha$, since the inequality of the means gives $\alpha^\alpha (1 - \alpha)^{1 - \alpha} \le \alpha^2 + (1 - \alpha)^2 = 1 - 2 \alpha (1 - \alpha) < 1$. The set $\{ z^2 \le 2 x y , \ x, y \ge 0 \}$, on the other hand, is self-dual. The orthogonal map $(x, y, z) \mapsto (z, (x - y)/\sqrt2, (x + y)/\sqrt2)$ sends it onto $\mathbb{L}^3$, because $z^2 + \frac12 (x - y)^2 \le \frac12 (x + y)^2$ is $z^2 \le 2 x y$.
 
 ::: check chk:cprg-cones
 (a) Is $(-1, 2, 1)$ in $K_{\exp}$? Is $(-1, 2, 1)$ in $K_{\exp}^*$? (b) Find $q \in K_{1/2}^*$ with $\langle p, q \rangle = 0$ for $p = (1, 4, 2) \in K_{1/2}$. (c) Show that a closed half-plane of $\mathbb{R}^2$ through $0$ has a dual cone with empty interior.

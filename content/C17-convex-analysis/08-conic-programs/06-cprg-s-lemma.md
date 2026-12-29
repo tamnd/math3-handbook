@@ -27,10 +27,10 @@ For general $n$, let $w = q(x)$ and $w' = q(y)$. Let $Y$ be an $n \times 2$ matr
 The cone $W$ need not be closed. For $q(x) = (x_1^2, 2 x_1 x_2)$ on $\mathbb{R}^2$, a point $(u, v)$ with $u > 0$ is $q(\sqrt u, v/(2 \sqrt u))$, and $x_1 = 0$ gives only $(0, 0)$. So $W = \{ (u, v) : u > 0 \} \cup \{ (0, 0) \}$ (@fig:cprg-dines).
 
 ::: figure fig:cprg-dines (The image of two quadratic forms) {fig=c17-cprg-dines}
-(a) For $q(x) = (2 x_1^2 + x_2^2, \ 2 x_1 x_2 + \frac12 x_2^2)$ the unit circle goes to an ellipse, and $W$ is the cone over it. (b) For $q(x) = (x_1^2, 2 x_1 x_2)$ the ellipse passes through $0$, and $W$ is the open half-plane $u > 0$ together with $0$.
+(a) For $q(x) = (2 x_1^2 + x_2^2, \ 2 x_1 x_2 + \frac12 x_2^2)$ the unit circle goes to an ellipse $E$, and $W$ is the cone over it. (b) For $q(x) = (x_1^2, 2 x_1 x_2)$ the ellipse passes through $0$, and $W$ is the open half-plane $u > 0$ together with $0$.
 :::
 
-For three forms the image need not be convex: an exercise asks for an example.
+For three forms the image need not be convex (@exr:cprg-three-forms).
 
 ## The S-lemma
 
@@ -78,7 +78,7 @@ So a robust linear program with such sets $U_i$ is a second-order program.
 $\max_{\lVert u \rVert \le 1} (\bar a + P u)^{\mathsf T} x = \bar a^{\mathsf T} x + \max_{\lVert u \rVert \le 1} u^{\mathsf T} P^{\mathsf T} x = \bar a^{\mathsf T} x + \lVert P^{\mathsf T} x \rVert$, by the inequality of Cauchy and Schwarz, with equality at $u = P^{\mathsf T} x / \lVert P^{\mathsf T} x \rVert$ if $P^{\mathsf T} x \ne 0$.
 :::
 
-The set $U$ is an ellipsoid when $P$ is square and invertible, and a flat one otherwise (@fig:cprg-robust). If $U$ is unbounded, say $U = \{ \bar a + P u : u \in \mathbb{R}^k \}$, the supremum is $+\infty$ unless $P^{\mathsf T} x = 0$, and the robust constraint becomes $P^{\mathsf T} x = 0$ and $\bar a^{\mathsf T} x \le \beta$.
+The set $U$ is an ellipsoid with interior points when $P$ has rank $n$, and a flat one otherwise (@fig:cprg-robust). If $U$ is unbounded, say $U = \{ \bar a + P u : u \in \mathbb{R}^k \}$, the supremum is $+\infty$ unless $P^{\mathsf T} x = 0$, and the robust constraint becomes $P^{\mathsf T} x = 0$ and $\bar a^{\mathsf T} x \le \beta$.
 
 ::: figure fig:cprg-robust (A robust constraint) {fig=c17-cprg-robust}
 (a) The normals $a$ fill the ellipse $U$ around $\bar a = (1, 1)$ with $P = \operatorname{diag}(0.4, 0.2)$. (b) The lines $a^{\mathsf T} x = 1$ for some $a$ on the boundary of $U$, the nominal line $\bar a^{\mathsf T} x = 1$ dashed, and the shaded robust set $\bar a^{\mathsf T} x + \lVert P^{\mathsf T} x \rVert \le 1$ with its curved boundary.

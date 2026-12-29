@@ -6,7 +6,7 @@ A conic program has a linear cost and one cone. Many convex problems have neithe
 
 ## Representable sets
 
-A *family* $\mathfrak{F}$ is a set of closed convex cones that contains $\mathbb{R}_+$ and is closed under finite products. The products of copies of $\mathbb{R}_+$ form the family of linear programs. The products of copies of $\mathbb{R}_+$ and of Lorentz cones $\mathbb{L}^{m}$ form the family of second-order programs. The products of copies of $\mathbb{S}^m_+$ form the semidefinite family, since $\mathbb{R}_+ = \mathbb{S}^1_+$. Adding $K_{\exp}$ or the cones $K_\alpha$ gives further families.
+A *family* $\mathfrak{F}$ is a set of closed convex cones that contains $\mathbb{R}_+$ and is closed under finite products. The products of copies of $\mathbb{R}_+$ form the family of linear programs. The products of copies of $\mathbb{R}_+$ and of Lorentz cones $\mathbb{L}^{m}$ form the family of second-order programs. The products of copies of $\mathbb{S}^m_+$ form the semidefinite family, since $\mathbb{R}_+ = \mathbb{S}^1_+$. Here an orthonormal basis for the trace product identifies $\mathbb{S}^m$ with $\mathbb{R}^{m (m + 1)/2}$, so dual cones correspond. Adding $K_{\exp}$ or the cones $K_\alpha$ gives further families.
 
 ::: definition def:cprg-representable (Representable set) {lean="none: Mathlib has no conic programs"}
 Let $\mathfrak{F}$ be a family. A set $S \subseteq \mathbb{R}^n$ is *$\mathfrak{F}$-representable* when there are $K \in \mathfrak{F}$ in some $\mathbb{R}^N$, matrices $A$ and $B$, and $c \in \mathbb{R}^N$ with
@@ -16,7 +16,7 @@ The data $(K, A, B, c)$ form a **conic representation** of $S$. A function $f \c
 
 To minimize $\langle q, x \rangle$ over $S$, minimize over the pairs $(x, u)$ with $A x + B u + c \in K$. Since $K = (K^*)^*$, this is the second program of @eq:cprg-pair with $K$ in the place of $K^*$, up to the sign of the cost. To minimize a representable $f$ over $S$, minimize $t$ over the pairs $(x, t)$ with $x \in S$ and $(x, t)$ in the epigraph.
 
-A representable set need not be closed, even when $K$ is. Let $S$ be the set of $x \in \mathbb{R}$ with $\lVert (2, x - u) \rVert \le x + u$ for some $u$. As for $x^2 \le t$, this says $4 \le 4 x u$ and $x + u \ge 0$, so $x > 0$ and $u \ge 1/x$. Hence $S = (0, \infty)$. So a representable function need not be lower semicontinuous. When $S$ is the shadow of a closed set, the infimum of a linear cost may not be attained: $\inf_S x = 0$.
+A representable set need not be closed, even when $K$ is. Let $S$ be the set of $x \in \mathbb{R}$ with $\lVert (2, x - u) \rVert \le x + u$ for some $u$. As for $x^2 \le t$, this says $4 \le 4 x u$ and $x + u \ge 0$, so $x > 0$ and $u \ge 1/x$. Hence $S = (0, \infty)$. So a representable function need not be lower semicontinuous. Here $S$ is the shadow of a closed set, that is, its image under a projection, and the infimum of a linear cost may not be attained: $\inf_S x = 0$.
 
 ::: proposition prop:cprg-calculus (Rules for representable sets) {lean="none: Mathlib has no conic programs"}
 Let $\mathfrak{F}$ be a family, and let $S, T$ be $\mathfrak{F}$-representable.
@@ -68,7 +68,7 @@ Write $\lambda_1(X) \ge \dots \ge \lambda_n(X)$ for the [[eigenvalue|eigenvalues
 $$ \begin{pmatrix} P & B \\ B^{\mathsf T} & C \end{pmatrix} \succeq 0 \iff P - B C^{-1} B^{\mathsf T} \succeq 0 . $$ {#eq:cprg-schur}
 To see it, multiply the block matrix on the left by $\begin{pmatrix} I & -B C^{-1} \\ 0 & I \end{pmatrix}$ and on the right by its transpose. The product is $\operatorname{diag}(P - B C^{-1} B^{\mathsf T}, C)$, and a congruence by an invertible matrix keeps $\succeq 0$. We also use: if $M \succeq 0$ and $M_{ii} = 0$, then row $i$ of $M$ is $0$, since $M_{ii} M_{jj} \ge M_{ij}^2$.
 
-::: proposition prop:cprg-eigenvalue-sums (Spectral functions as semidefinite shadows) {lean="none: Mathlib has no conic representations"}
+::: proposition prop:cprg-eigenvalue-sums (Spectral functions from semidefinite cones) {lean="none: Mathlib has no conic representations"}
 Let $X \in \mathbb{S}^n$ and $t \in \mathbb{R}$.
 
 1. $\lambda_1(X) \le t$ if and only if $t I - X \succeq 0$.
@@ -94,7 +94,7 @@ Part 4. Let $\Delta$ satisfy @eq:cprg-det. The block $\operatorname{Diag} \Delta
 Conversely, let $t \le (\det X)^{1/n}$. If $X$ is singular, then $t \le 0$, and $\Delta = 0$ works. If $X \succ 0$, take the [[cholesky-factorization|Cholesky factorization]] $X = L L^{\mathsf T}$ with $L$ lower triangular and $L_{ii} > 0$ (@thm:cholesky). Put $\Delta = L \operatorname{Diag} L$. It is lower triangular with $\Delta_{ii} = L_{ii}^2$, so $D = (\operatorname{Diag} L)^2$ and $\Delta D^{-1} \Delta^{\mathsf T} = L L^{\mathsf T} = X$. By @eq:cprg-schur the block matrix is $\succeq 0$, and $\prod_i \Delta_{ii} = (\det L)^2 = \det X$.
 :::
 
-So the epigraphs of $\lambda_1$, $s_k$ and $\sigma_1$ are semidefinite representable, with $Z$ and $s$ as extra variables for $s_k$. Part 3 with $m = 1$ gives $\lVert y \rVert \le t$, so each $\mathbb{L}^{n+1}$ is a semidefinite shadow, and so is each geometric mean. With part 4, the hypograph of $\det^{1/n}$ on $\mathbb{S}^n_+$ is semidefinite representable, with $\Delta$ and the variables of the geometric mean as extra variables.
+So the epigraphs of $\lambda_1$, $s_k$ and $\sigma_1$ are semidefinite representable, with $Z$ and $s$ as extra variables for $s_k$. Part 3 with $m = 1$ gives $\lVert y \rVert \le t$, so each $\mathbb{L}^{n+1}$ is semidefinite representable, and so is the hypograph of each geometric mean. With part 4, the hypograph of $\det^{1/n}$ on $\mathbb{S}^n_+$ is semidefinite representable, with $\Delta$ and the variables of the geometric mean as extra variables.
 
 Part 4 needs the triangular shape. Take the full matrix $\Delta = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$, so $\operatorname{Diag} \Delta = I$, and $X = \Delta \Delta^{\mathsf T} = \begin{pmatrix} 2 & 2 \\ 2 & 2 \end{pmatrix}$. The block matrix is $\succeq 0$ by @eq:cprg-schur, and $\Delta_{11} \Delta_{22} = 1$, but $\det X = 0$.
 
@@ -102,7 +102,7 @@ Part 4 needs the triangular shape. Take the full matrix $\Delta = \begin{pmatrix
 
 The definition of $K_{\exp}$ makes these short. For $x \ge 0$ and $t \in \mathbb{R}$, $(t, x, 1) \in K_{\exp}$ means $x e^{t/x} \le 1$, that is $t \le -x \log x$, if $x > 0$, and $t \le 0$ if $x = 0$. So the entropy $-x \log x$, with $0 \log 0 = 0$, has a representable hypograph. For $x \in \mathbb{R}^n$,
 $$ \log \sum_{i=1}^n e^{x_i} \le t \iff \text{there is } u \in \mathbb{R}^n \text{ with } \sum_i u_i \le 1 \text{ and } (x_i - t, 1, u_i) \in K_{\exp} \text{ for each } i , $$
-because $(x_i - t, 1, u_i) \in K_{\exp}$ means $e^{x_i - t} \le u_i$. For $X \succ 0$, the proof of part 4 shows that $\log \det X$ is the largest value of $\sum_i \log \Delta_{ii}$ over the $\Delta$ of @eq:cprg-det. So $t \le \log \det X$ if and only if there are such a $\Delta$ and $t_1, \dots, t_n$ with $t \le \sum_i t_i$ and $(t_i, 1, \Delta_{ii}) \in K_{\exp}$. This uses the family of products of semidefinite cones and copies of $K_{\exp}$.
+because $(x_i - t, 1, u_i) \in K_{\exp}$ means $e^{x_i - t} \le u_i$. For $X \succ 0$, the proof of part 4 shows that $\log \det X$ is the largest value of $\sum_i \log \Delta_{ii}$ over the lower triangular $\Delta$ that satisfy the matrix inequality of @eq:cprg-det. So $t \le \log \det X$ if and only if there are such a $\Delta$ and $t_1, \dots, t_n$ with $t \le \sum_i t_i$ and $(t_i, 1, \Delta_{ii}) \in K_{\exp}$. This uses the family of products of semidefinite cones and copies of $K_{\exp}$.
 
 ::: check chk:cprg-representable
 (a) Write the set of $(x, t) \in \mathbb{R}^2$ with $x \ge 0$ and $t \le \sqrt x$ with one cone $\mathbb{L}^3$, one linear inequality and one extra variable. (b) Let $S = \{ x \in \mathbb{R} : (x, 1) \in \mathbb{L}^2 \}$. Compute $S^\circ$ by @eq:cprg-polar, and compare with $S$. (c) Find $s$ and $Z$ that give the minimum in @eq:cprg-sk for $k = 1$.

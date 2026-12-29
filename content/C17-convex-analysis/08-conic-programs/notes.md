@@ -14,4 +14,4 @@ Interior point methods for these cones are the subject of C4 (@sec:ipm-conic); N
 
 ## Other books
 
-Ben-Tal and Nemirovski treat representable sets and functions, the polyhedral approximation, the S-lemma and robust programs in their lectures [@bentalnemirovski2001; @bentalnemirovski2023]. Faraut and Korányi is the standard text on Euclidean Jordan algebras and symmetric cones [@farautkoranyi1994]. Pólik and Terlaky survey the S-lemma and its many proofs [@polikterlaky2007].
+Ben-Tal and Nemirovski treat representable sets and functions, the polyhedral approximation, the S-lemma and robust programs in their lectures [@bentalnemirovski2001; @bentalnemirovski2023]. Faraut and Korányi is the standard text on Euclidean Jordan algebras and symmetric cones [@farautkoranyi1994]. Pólik and Terlaky survey the S-lemma with three proofs [@polikterlaky2007].

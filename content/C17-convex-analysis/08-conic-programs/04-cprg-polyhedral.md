@@ -35,14 +35,14 @@ Conversely, take a solution. First, $p_k = (\xi_k, \eta_k) \in P_k$. Indeed $p_k
 :::
 
 The proof shows more. Write $G_k(x)$ for the least $t \ge 0$ with $x \in t \Pi_N$. Then $G_k(x) \le G_k(y)$ whenever $\lvert x_1 \rvert \le \lvert y_1 \rvert$ and $\lvert x_2 \rvert \le \lvert y_2 \rvert$, by the rectangle step. And since $\mathbb{B} \subseteq \Pi_N \subseteq \mathbb{B}/\cos(\pi/N)$,
-$$ \lVert x \rVert \le G_k(x) \le (1 + \delta(k)) \lVert x \rVert , \qquad \delta(k) = \frac{1}{\cos(\pi/2^{k+1})} - 1 \le \frac{\pi^2}{4^{k+1}} . $$ {#eq:cprg-fold-error}
-The bound holds because $1 - \cos \theta \le \theta^2/2$ and $\cos \theta \ge 1/\sqrt2$ for $\theta = \pi/N \le \pi/4$, so $\delta(k) = (1 - \cos \theta)/\cos \theta \le \theta^2$. The factor $1 + \delta(k)$ is exact: the vertex $(1/\cos(\pi/N), 0)$ lies in $\Pi_N$.
+$$ G_k(x) \le \lVert x \rVert \le (1 + \delta(k)) \, G_k(x) , \qquad \delta(k) = \frac{1}{\cos(\pi/2^{k+1})} - 1 \le \frac{\pi^2}{4^{k+1}} . $$ {#eq:cprg-fold-error}
+The bound holds because $1 - \cos \theta \le \theta^2/2$ and $\cos \theta \ge 1/\sqrt2$ for $\theta = \pi/N \le \pi/4$, so $\delta(k) = (1 - \cos \theta)/\cos \theta \le \theta^2$. The factor $1 + \delta(k)$ is exact: the vertex $(1/\cos(\pi/N), 0)$ of $\Pi_N$ has $G_k = 1$.
 
 Here is a hand example with $k = 3$, so $N = 16$, five variables and twelve inequalities. For $x = (1, 0)$ the equality choice gives
 $$ p_0 = (1, 0) , \quad p_1 = (\cos \tfrac{\pi}{4}, \sin \tfrac{\pi}{4}) , \quad p_2 = (\cos \tfrac{\pi}{8}, \sin \tfrac{\pi}{8}) , \quad p_3 = (\cos \tfrac{\pi}{16}, \sin \tfrac{\pi}{16}) . $$
 For instance $\xi_3 = \cos \frac{\pi}{16} \cos \frac{\pi}{8} + \sin \frac{\pi}{16} \sin \frac{\pi}{8} = \cos \frac{\pi}{16}$, and $\eta_3 = \lvert \sin(\frac{\pi}{8} - \frac{\pi}{16}) \rvert$. Here $\eta_3 = \tan \varphi_3 \, \xi_3$ holds with equality, and $G_3(1, 0) = \cos \frac{\pi}{16} \approx 0.98079$. The error is $\delta(3) = 1/\cos(\pi/16) - 1 \approx 0.019591$.
 
-Compare with @eq:cprg-polygon-bound for $\varepsilon = \delta(k)$. It gives $m \ge \pi/(\pi/N) = N$, so the regular polygon is the best polygon, and in the plane $N$ inequalities without extra variables are needed. The folds use $2 k + 6 = 2 \log_2 N + 2$ of them.
+Compare with @eq:cprg-polygon-bound for $\varepsilon = \delta(k)$. It gives $m \ge \pi/(\pi/N) = N$, so the regular polygon is the best polygon, and in the plane $N$ inequalities without extra variables are needed. The folds use $2 k + 6 = 2 \log_2 N + 4$ of them.
 
 The function `FoldFeasible` of the program tests @eq:cprg-folds with the equality choice.
 
@@ -69,7 +69,7 @@ $$ \mathbb{L}^{n+1} \subseteq S \subseteq \{ (x, t) : \lVert x \rVert \le (1 + \
 :::
 
 ::: proof
-Pair the entries $x_1, \dots, x_n$, and give each pair $(a, b)$ a new variable $y$ and a copy of @eq:cprg-folds for $(a, b, y)$. By @lem:cprg-folds the copy says $G_k(a, b) \le y$. Pair the new variables in the same way, level by level, until one entry is left, and put it equal to $(1 + \varepsilon) t$. By @eq:cprg-fold-error the errors of the levels multiply. With $\delta(k_\ell) \le \varepsilon/2^{\ell+1}$ on level $\ell$, their product is at most $e^{\varepsilon/2} \le 1 + \varepsilon$. @exr:cprg-tower carries out this plan in full, with the count of the variables and inequalities.
+Pair the entries $x_1, \dots, x_n$, and give each pair $(a, b)$ a new variable $y$ and a copy of @eq:cprg-folds for $(a, b, y)$. By @lem:cprg-folds the copy says $G_k(a, b) \le y$. Pair the new variables in the same way, level by level, until one entry is left, and put it equal to $t$. By @eq:cprg-fold-error the errors of the levels multiply. With $\delta(k_\ell) \le \varepsilon/2^{\ell+1}$ on level $\ell$, their product is at most $e^{\varepsilon/2} \le 1 + \varepsilon$. @exr:cprg-tower carries out this plan in full, with the count of the variables and inequalities.
 :::
 
 For $0 < \varepsilon \le \frac12$ both counts are below $15 n \log_2(1/\varepsilon)$. Ben-Tal and Nemirovski found this construction [@bentalnemirovski2001a]. Their lecture notes state it for $0 < \varepsilon < \frac12$, with $O(1) \, n \ln(1/\varepsilon)$ variables and inequalities [@bentalnemirovski2023, Theorem 2.5.1]. The constants above come from the choice of $k_\ell$ in the solution of @exr:cprg-tower.

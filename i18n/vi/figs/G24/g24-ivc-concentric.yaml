@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-ivc-concentric.py in Vietnamese.
+'(a)~before': '(a)~trước phép nghịch đảo'
+'(b)~after the inversion at $L_2$': '(b)~sau phép nghịch đảo có tâm $L_2$'
+alt:
+  g24-ivc-concentric: 'Hai hình. (a) Một đường tròn lớn omega_1 và một đường tròn nhỏ hơn omega_2 nằm bên trong nó, lệch về bên phải so với tâm của omega_1. Hai đường tròn này không có điểm chung. Hai đường tròn nét đứt đi qua điểm L_1 nằm bên trong omega_2 và điểm L_2 ở xa về bên phải, nằm bên ngoài omega_1. Chúng cắt omega_1 và omega_2 theo góc vuông. (b) Lại là đường tròn lớn omega_1, và bên trong nó là đường tròn omega_2'' có cùng tâm L_1''. Hai đường thẳng nét đứt đi qua L_1'' cắt cả hai đường tròn theo góc vuông.'

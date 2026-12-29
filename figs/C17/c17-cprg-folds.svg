@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.83pt" height="177.05pt" viewBox="0 0 343.83 177.05">
-<!-- figure c17-cprg-folds from figs/C17/c17-cprg-folds.py, function folds; no label -->
-<metadata id="m3-figure">{"name": "c17-cprg-folds", "source": "figs/C17/c17-cprg-folds.py", "function": "folds", "labels": [], "sha256": "fe60ca09a3a1eaae9a68328a2957eec5d4025ac3d8c897bab330db6ebe2840c2", "alt": "Two panels. Left: the unit circle with a square around it whose corners lie on the axes at distance square root of 2, and an octagon around it whose corners lie on the axes and the diagonals at distance about 1.08. Both touch the circle at the midpoints of their sides. Right: a shaded quadrant and a darker wedge of angle 45 degrees above the positive horizontal axis. A point p in the quadrant is rotated clockwise by 45 degrees to a point R p below the axis, and is then reflected up to the point F of p in the wedge."}</metadata>
+<!-- figure c17-cprg-folds from figs/C17/c17-cprg-folds.py, function folds; fig:cprg-folds -->
+<metadata id="m3-figure">{"name": "c17-cprg-folds", "source": "figs/C17/c17-cprg-folds.py", "function": "folds", "labels": ["fig:cprg-folds"], "sha256": "fe60ca09a3a1eaae9a68328a2957eec5d4025ac3d8c897bab330db6ebe2840c2", "alt": "Two panels. Left: the unit circle with a square around it whose corners lie on the axes at distance square root of 2, and an octagon around it whose corners lie on the axes and the diagonals at distance about 1.08. Both touch the circle at the midpoints of their sides. Right: a shaded quadrant and a darker wedge of angle 45 degrees above the positive horizontal axis. A point p in the quadrant is rotated clockwise by 45 degrees to a point R p below the axis, and is then reflected up to the point F of p in the wedge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

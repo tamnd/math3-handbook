@@ -33,7 +33,7 @@ title: Solutions
 :::
 
 ::: answer chk:cprg-symmetric
-(a) $u = (0, 5)$ and $s = 3$, so the eigenvalues are $3 \pm 5$, that is $8$ and $-2$. The frame is $c_\pm = (0, \pm \frac12, \frac12)$, and $8 c_+ - 2 c_- = (0, 5, 3)$. Since $-2 < 0$, $x \notin \mathbb{L}^3$, as $5 > 3$ shows directly. (b) $X = 1 \cdot c_1 + 3 \cdot c_2$ with $c_1 = \frac12 \begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix}$ and $c_2 = \frac12 \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$. Both are idempotent, $c_1 c_2 = 0$ and $c_1 + c_2 = I$. (c) The cone is $M \mathbb{R}^3_+$, where $M$ has the columns $a_1, a_2, a_3$ and is invertible. If $g \in \operatorname{Aut}(\mathbb{R}^3_+)$, then $M g M^{-1}$ lies in the automorphism group of $M \mathbb{R}^3_+$. Diagonal maps make $\mathbb{R}^3_+$ homogeneous, so the cone over the triangle is homogeneous too. The square has four corners, one too many for this.
+(a) $u = (0, 5)$ and $s = 3$, so the eigenvalues are $3 \pm 5$, that is $8$ and $-2$. The idempotents are $c_\pm = (0, \pm \frac12, \frac12)$, and $8 c_+ - 2 c_- = (0, 5, 3)$. Since $-2 < 0$, $x \notin \mathbb{L}^3$, as $5 > 3$ shows directly. (b) $X = 1 \cdot c_1 + 3 \cdot c_2$ with $c_1 = \frac12 \begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix}$ and $c_2 = \frac12 \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$. Both are idempotent, $c_1 c_2 = 0$ and $c_1 + c_2 = I$. (c) The cone is $M \mathbb{R}^3_+$, where $M$ has the columns $a_1, a_2, a_3$ and is invertible. If $g \in \operatorname{Aut}(\mathbb{R}^3_+)$, then $M g M^{-1}$ lies in the automorphism group of $M \mathbb{R}^3_+$. Diagonal maps make $\mathbb{R}^3_+$ homogeneous, so the cone over the triangle is homogeneous too. The square has four corners, one too many for this.
 :::
 
 ## Exercises
@@ -115,7 +115,7 @@ Both discs lie in $\{ y \le 1 \}$, and they meet the line $y = 1$ only at $(-1, 
 
 Face: let $(1, 1)$ lie in the open segment between $p, q \in S$. Then $p_2, q_2 \le 1$ with mean $1$, so $p$ and $q$ lie on the segment above. Since $(1, 1)$ is its end, $p = q = (1, 1)$.
 
-Not exposed: let $\langle a, z \rangle \le \beta$ on $S$ with equality at $(1, 1)$. The points $(1 - \tau, 1)$, $0 < \tau \le 2$, give $a_1 \ge 0$. The points $(1 + \sin \theta, \cos \theta)$ of the right disc give $a_1 \sin \theta + a_2 (\cos \theta - 1) \le 0$. Divide by $\sin \theta > 0$ and let $\theta \to 0$: $a_1 \le 0$. So $a_1 = 0$, and $S \cap \{ a_2 y = a_2 \}$ is the whole segment if $a_2 > 0$, and $S$ if $a_2 = 0$. Neither is $\{ (1, 1) \}$. By @prop:cprg-faces-exposed, $S$ is no spectrahedron.
+Not exposed: let $\langle a, z \rangle \le \beta$ on $S$ with equality at $(1, 1)$. The points $(1 - \tau, 1)$, $0 < \tau \le 2$, give $a_1 \ge 0$. The points $(1 + \sin \theta, \cos \theta)$ of the right disc give $a_1 \sin \theta + a_2 (\cos \theta - 1) \le 0$. Divide by $\sin \theta > 0$ and let $\theta \to 0$: $a_1 \le 0$. So $a_1 = 0$, and $S \cap \{ a_2 y = a_2 \}$ is the whole segment if $a_2 > 0$, and $S$ if $a_2 = 0$. Neither is $\{ (1, 1) \}$. The case $a_2 < 0$ is impossible, since $S$ has points with $y < 1$. By @prop:cprg-faces-exposed, $S$ is no spectrahedron.
 :::
 
 ::: solution exr:cprg-nuclear
@@ -133,17 +133,17 @@ Each $G_k$ grows with $\lvert a \rvert$ and $\lvert b \rvert$, and @eq:cprg-fold
 :::
 
 ::: solution exr:cprg-tower
-Put $m_0 = n$. Level $\ell$ has $c_\ell = \lfloor m_{\ell-1}/2 \rfloor$ pairs and leaves $m_\ell = \lceil m_{\ell-1}/2 \rceil = \lceil n/2^\ell \rceil$ entries, so after $L$ levels one entry $y_L$ is left. Let $P$ be the cone of all $(x, t, u)$ that satisfy the copies and $y_L = (1 + \varepsilon) t$, where $u$ collects the new variables.
+Put $m_0 = n$. Level $\ell$ has $c_\ell = \lfloor m_{\ell-1}/2 \rfloor$ pairs and leaves $m_\ell = \lceil m_{\ell-1}/2 \rceil = \lceil n/2^\ell \rceil$ entries, so after $L$ levels one entry $y_L$ is left. Let $P$ be the cone of all $(x, t, u)$ that satisfy the copies and $y_L = t$, where $u$ collects the new variables.
 
 (a) By @lem:cprg-folds a copy for $(a, b, y)$ has a solution if and only if $G_{k_\ell}(a, b) \le y$. Each $G_k$ grows with $\lvert a \rvert$ and $\lvert b \rvert$, and the next level uses only absolute values. So a solution exists if and only if the equality choice $y = G_{k_\ell}(a, b)$ on every level ends with $V(x) \le y_L$.
 
 (b) Let $y^{(\ell)}$ be the list of the entries after level $\ell$, with $y^{(0)} = x$ and $\lVert y^{(L)} \rVert = V(x)$. Apply @eq:cprg-fold-error to each pair, and sum the squares:
-$$ \lVert y^{(\ell-1)} \rVert \le \lVert y^{(\ell)} \rVert \le (1 + \delta(k_\ell)) \lVert y^{(\ell-1)} \rVert . $$
+$$ \lVert y^{(\ell)} \rVert \le \lVert y^{(\ell-1)} \rVert \le (1 + \delta(k_\ell)) \lVert y^{(\ell)} \rVert . $$
 Multiply over the levels.
 
 (c) By @eq:cprg-fold-error, $\delta(k_\ell) \le \varepsilon/2^{\ell+1}$ holds when $2 (k_\ell + 1) \ge 2 \log_2 \pi + \ell + 1 + \beta$. So take
 $$ k_\ell = \Big\lceil \log_2 \pi + \frac{\ell + 1}{2} + \frac{\beta}{2} \Big\rceil - 1 \ \ge 2 . $$
-Then $\prod_\ell (1 + \delta(k_\ell)) \le \exp(\sum_\ell \varepsilon/2^{\ell+1}) \le e^{\varepsilon/2} \le 1 + \varepsilon$. The last step uses $e^s \le 1 + 2 (e^{1/2} - 1) s \le 1 + 2 s$ for $0 \le s \le \frac12$, by convexity. So $\lVert x \rVert \le V(x) \le (1 + \varepsilon) \lVert x \rVert$. If $\lVert x \rVert \le t$, then $V(x) \le (1 + \varepsilon) t$, and $(x, t) \in S$. If $(x, t) \in S$, then $\lVert x \rVert \le V(x) \le (1 + \varepsilon) t$.
+Then $\prod_\ell (1 + \delta(k_\ell)) \le \exp(\sum_\ell \varepsilon/2^{\ell+1}) \le e^{\varepsilon/2} \le 1 + \varepsilon$. The last step uses $e^s \le 1 + 2 (e^{1/2} - 1) s \le 1 + 2 s$ for $0 \le s \le \frac12$, by convexity. So $V(x) \le \lVert x \rVert \le (1 + \varepsilon) V(x)$. If $\lVert x \rVert \le t$, then $V(x) \le t$, and $(x, t) \in S$. If $(x, t) \in S$, then $V(x) \le t$, so $\lVert x \rVert \le (1 + \varepsilon) t$.
 
 (d) Each copy removes one entry, so there are $n - 1$ copies, and $n - 2$ variables $y$ besides the last one. A copy with $k$ folds has $k + 2$ variables and $2 k + 6$ inequalities. From $\lceil s \rceil - 1 < s$ and $\log_2 \pi < 1.66$ we get $k_\ell + 2 < 4.16 + \ell/2 + \beta/2$. Next, $c_\ell \le m_{\ell-1}/2 < n/2^\ell + \frac12$, so
 $$ \sum_{\ell=1}^L \ell c_\ell < n \sum_{\ell \ge 1} \frac{\ell}{2^\ell} + \frac{L (L + 1)}{4} \le 2 n + 2^{L-1} < 3 n , $$

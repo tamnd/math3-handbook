@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.52pt" height="169.85pt" viewBox="0 0 354.52 169.85">
-<!-- figure c17-cprg-tv-screen from figs/C17/c17-cprg-tv-screen.py, function tv; no label -->
-<metadata id="m3-figure">{"name": "c17-cprg-tv-screen", "source": "figs/C17/c17-cprg-tv-screen.py", "function": "tv", "labels": [], "sha256": "71c48551053b820a7745041a94b4bc333c11cde87ada9a86407771d823e6e108", "alt": "Two panels. Left: a rounded square, the set where x1 to the fourth plus x2 to the fourth is at most 1, with the unit circle dashed inside it and touching it at the four points on the axes. A line through the origin at 30 degrees meets the boundary at two marked points. Right: the graph of a quartic function of t that equals minus 1 at t = 0 and crosses zero only at two points, plus and minus about 1.12."}</metadata>
+<!-- figure c17-cprg-tv-screen from figs/C17/c17-cprg-tv-screen.py, function tv; fig:cprg-tv-screen -->
+<metadata id="m3-figure">{"name": "c17-cprg-tv-screen", "source": "figs/C17/c17-cprg-tv-screen.py", "function": "tv", "labels": ["fig:cprg-tv-screen"], "sha256": "f7476495491ec3d09b2ab1d83ce1e049ccea40a6d5d2488098f7a82b2a9bbf9c", "alt": "Two panels. Left: a rounded square, the set where x1 to the fourth plus x2 to the fourth is at most 1, with the unit circle dashed inside it and touching it at the four points on the axes. A line through the origin at 30 degrees meets the boundary at two marked points. Right: the graph of a quartic function of t that equals minus 1 at t = 0 and crosses zero only at two points, plus and minus about 1.12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -97,17 +97,17 @@
 <path fill="#1f2328" d="M 123.74 50.09 C 123.74 49.16 122.98 48.4 122.05 48.4 C 121.11 48.4 120.36 49.16 120.36 50.09 C 120.36 51.03 121.11 51.79 122.05 51.79 C 122.98 51.79 123.74 51.03 123.74 50.09 Z M 123.74 50.09 "/>
 <path fill="#1f2328" d="M 27.71 105.52 C 27.71 104.59 26.96 103.83 26.02 103.83 C 25.09 103.83 24.33 104.59 24.33 105.52 C 24.33 106.46 25.09 107.21 26.02 107.21 C 26.96 107.21 27.71 106.46 27.71 105.52 Z M 27.71 105.52 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="111.219" y="45.993"/>
+<use xlink:href="#glyph-0-0" x="126.059" y="58.039"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="114.622" y="45.993"/>
+<use xlink:href="#glyph-0-1" x="129.462" y="58.039"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="30.037" y="113.467"/>
-<use xlink:href="#glyph-0-0" x="35.839" y="113.467"/>
+<use xlink:href="#glyph-0-2" x="9.395" y="101.421"/>
+<use xlink:href="#glyph-0-0" x="15.197" y="101.421"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="39.242" y="113.467"/>
+<use xlink:href="#glyph-0-1" x="18.599" y="101.421"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="139.355" y="86.404"/>

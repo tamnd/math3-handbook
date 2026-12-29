@@ -44,7 +44,7 @@ Three unit vectors with sum $0$ make equal angles of $120^\circ$, so the roads l
 
 ## A program
 
-The function `SolveTowns` uses the iteration of Weiszfeld: the new point is the average of the towns with the weights $1/\lVert x - a_i \rVert$. Then it forms the unit vectors $v_i = (a_i - x)/\lVert a_i - x \rVert$ and the dual value $\sum \langle v_i, a_i \rangle$. The tests check that the primal value, the dual value and $s$ agree to $10^{-9}$, and that the computed point agrees with $x^*$.
+The function `SolveTowns` uses the iteration of Weiszfeld: the new point is the average of the towns with the weights $1/\lVert x - a_i \rVert$. Then it forms the unit vectors $v_i = (a_i - x)/\lVert a_i - x \rVert$ and the dual value $\sum \langle v_i, a_i \rangle$. The tests check that the primal value, the dual value and $s$ agree to $10^{-12}$, and that the computed point agrees with $x^*$.
 
 Which other problems have a linear cost and constraints in a cone? The next sections answer this for three families of cones.
 

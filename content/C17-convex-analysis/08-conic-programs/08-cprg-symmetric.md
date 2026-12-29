@@ -64,7 +64,7 @@ By rule 3 the map $L(x)$ is self-adjoint. In an orthonormal basis of $J$ its mat
 The polynomials $p$ with $p(x) = 0$ form an ideal, since $(q p)(x) = q(L(x)) p(L(x)) e$. So $\mu_x$ divides $m$, and $\mu_x$ has distinct real roots $\lambda_1 < \dots < \lambda_k$. Here $k \ge 1$, since the polynomial $1$ gives $e \ne 0$. Let $\ell_j(t) = \prod_{i \ne j} (t - \lambda_i)/(\lambda_j - \lambda_i)$ be the Lagrange polynomials, and put $c_j = \ell_j(x)$.
 
 - $\ell_i \ell_j - \delta_{ij} \ell_j$ vanishes at all $\lambda_l$, so $\mu_x$ divides it. By @lem:cprg-powers, $c_i \circ c_j = (\ell_i \ell_j)(x) = \delta_{ij} c_j$.
-- $\sum_j \ell_j = 1$ and $\sum_j \lambda_j \ell_j = t$, since both sides have degree less than $k$ and agree at the $k$ points $\lambda_l$. So $\sum_j c_j = e$ and $\sum_j \lambda_j c_j = x$.
+- $\sum_j \ell_j - 1$ and $\sum_j \lambda_j \ell_j - t$ vanish at all $\lambda_l$, so $\mu_x$ divides them. So $\sum_j c_j = e$ and $\sum_j \lambda_j c_j = x$.
 - $c_j \ne 0$, since $\ell_j \ne 0$ has degree $k - 1 < \deg \mu_x$.
 
 For uniqueness, let $x = \sum_{j=1}^l \nu_j d_j$ with distinct $\nu_j$ and a complete system $d_1, \dots, d_l$. By induction $x^n = \sum_j \nu_j^n d_j$, so $p(x) = \sum_j p(\nu_j) d_j$ for every polynomial $p$. The $d_j$ are linearly independent, so $p(x) = 0$ exactly when $p(\nu_j) = 0$ for all $j$. Hence $\mu_x = \prod_j (t - \nu_j)$, the $\nu_j$ are the $\lambda_j$, and $d_j = \ell_j(x) = c_j$.
@@ -86,15 +86,17 @@ Let $J$ be a Euclidean Jordan algebra with the cone of squares $K$.
 3. By rule 3, $\langle c, y \rangle = \langle c \circ c, y \rangle = \langle c, L(y) c \rangle$. This is $0$, and $L(y)$ is positive semidefinite, so $L(y) c = c \circ y = 0$.
 :::
 
-For the three examples the decomposition is explicit. Write $x = \sum_{i=1}^m \alpha_i d_i$ with orthogonal idempotents $d_i$ whose sum is $e$: the unit vectors $e_i$ in $\mathbb{R}^n$, the two elements $c_\pm$ below in the spin factor, and the matrices $q_i q_i^{\mathsf T}$ of orthonormal eigenvectors $q_i$ in $\mathbb{S}^n$. Adding the $d_i$ with equal $\alpha_i$ gives @eq:cprg-jordan-spectral, so the $\alpha_i$ are the eigenvalues. The determinant in the table is $\alpha_1 \cdots \alpha_m$; we define it only for these three algebras.
+For the three examples the decomposition is explicit. Write $x = \sum_{i=1}^m \alpha_i d_i$ with orthogonal idempotents $d_i$ whose sum is $e$: the unit vectors $e_i$ in $\mathbb{R}^n$, two elements $c_\pm$ in the spin factor, and the matrices $q_i q_i^{\mathsf T}$ of orthonormal eigenvectors $q_i$ in $\mathbb{S}^n$. Adding the $d_i$ with equal $\alpha_i$ gives @eq:cprg-jordan-spectral, so the $\alpha_i$ are the eigenvalues.
+
+In the spin factor let $\bar u = u / \lVert u \rVert$, or any unit vector when $u = 0$, and $c_\pm = (\pm \frac12 \bar u, \frac12)$. Then $c_\pm^2 = (\pm \frac12 \bar u, \frac14 + \frac14) = c_\pm$, $c_+ \circ c_- = (0, -\frac14 + \frac14) = 0$, $c_+ + c_- = e$ and $(s + \lVert u \rVert) c_+ + (s - \lVert u \rVert) c_- = (u, s)$. By @thm:cprg-cone-of-squares below, the cone of squares is the set with $s - \lVert u \rVert \ge 0$, which is $\mathbb{L}^{n+1}$.
+
+The determinant in the table is $\alpha_1 \cdots \alpha_m$; we define it only for these three algebras.
 
 | Algebra | Product | Eigenvalues | Determinant | Squares |
 |---|---|---|---|---|
 | $\mathbb{R}^n$ | $(x_i y_i)_i$ | $x_1, \dots, x_n$ | $x_1 \cdots x_n$ | $\mathbb{R}^n_+$ |
 | $\mathbb{R}^n \times \mathbb{R}$ | $(t u + s v, \langle u, v \rangle + s t)$ | $s \pm \lVert u \rVert$ | $s^2 - \lVert u \rVert^2$ | $\mathbb{L}^{n+1}$ |
 | $\mathbb{S}^n$ | $\frac12 (X Y + Y X)$ | $\lambda_i(X)$ | $\det X$ | $\mathbb{S}^n_+$ |
-
-In the spin factor let $\bar u = u / \lVert u \rVert$, or any unit vector when $u = 0$, and $c_\pm = (\pm \frac12 \bar u, \frac12)$. Then $c_\pm^2 = (\pm \frac12 \bar u, \frac14 + \frac14) = c_\pm$, $c_+ \circ c_- = (0, -\frac14 + \frac14) = 0$, $c_+ + c_- = e$ and $(s + \lVert u \rVert) c_+ + (s - \lVert u \rVert) c_- = (u, s)$. By @thm:cprg-cone-of-squares below, the cone of squares is the set with $s - \lVert u \rVert \ge 0$, which is $\mathbb{L}^{n+1}$.
 
 Take $x = (3, 4, 6)$ in the spin factor on $\mathbb{R}^2 \times \mathbb{R}$, so $u = (3, 4)$ and $s = 6$. Then $\lVert u \rVert = 5$, the eigenvalues are $11$ and $1$, and $c_\pm = (\pm 0.3, \pm 0.4, 0.5)$. Indeed $11 c_+ + c_- = (3, 4, 6)$, and the determinant is $36 - 25 = 11 = 11 \cdot 1$. The minimal polynomial is $t^2 - 12 t + 11$: $x^2 = (36, 48, 61)$ and $x^2 - 12 x = (0, 0, -11) = -11 e$. Both eigenvalues are positive, so $x$ is a square: $y = \sqrt{11} \, c_+ + c_-$ has $y^2 = 11 c_+ + c_- = x$.
 
@@ -138,11 +140,11 @@ So $K$ is a symmetric cone.
 For $a = \sum_j \nu_j c_j$, $L(a)^n e = a^n = \sum_j \nu_j^n c_j$, so $e^{L(a)} e = \sum_j e^{\nu_j} c_j$. Let $x = \sum_j \lambda_j c_j$ with all $\lambda_j > 0$, and put $\log x = \sum_j (\log \lambda_j) c_j$. Then $g_x = e^{L(\log x)}$ maps $e$ to $x$. Since $e \in \operatorname{int} K$, also $x \in \operatorname{int} K$, which ends part 2. For $x, y \in \operatorname{int} K$, the map $g_y g_x^{-1} \in \operatorname{Aut}(K)$ sends $x$ to $y$.
 :::
 
-For the spin factor, part 1 shows again that $\mathbb{L}^{n+1}$ is self-dual, and part 3 shows that it is homogeneous. For $x = (3, 4, 6)$, the map $e^{L(a)}$ with $a = (\log 11) c_+$ sends $e = (0, 0, 1)$ to $11 c_+ + c_- = x$.
+For $x = (3, 4, 6)$ in the spin factor, the map $e^{L(a)}$ with $a = (\log 11) c_+$ sends $e = (0, 0, 1)$ to $11 c_+ + c_- = x$.
 
 ## The classification
 
-Products of symmetric cones are symmetric, with the sum of the inner products. Different algebras can give the same cone up to a linear bijection. For example, $\begin{pmatrix} a & b \\ b & c \end{pmatrix} \mapsto (\frac{a - c}{2}, b, \frac{a + c}{2})$ maps $\mathbb{S}^2_+$ onto $\mathbb{L}^3$. Indeed $X \succeq 0$ means $a + c \ge 0$ and $a c - b^2 \ge 0$, and $a c = (\frac{a + c}{2})^2 - (\frac{a - c}{2})^2$. A convex cone is *irreducible* when it is no direct sum of two nontrivial convex cones.
+Products of symmetric cones are symmetric, with the sum of the inner products. Different algebras can give the same cone up to a linear bijection. For example, $\begin{pmatrix} a & b \\ b & c \end{pmatrix} \mapsto (\frac{a - c}{2}, b, \frac{a + c}{2})$ maps $\mathbb{S}^2_+$ onto $\mathbb{L}^3$. Indeed $X \succeq 0$ means $a + c \ge 0$ and $a c - b^2 \ge 0$, and $a c = (\frac{a + c}{2})^2 - (\frac{a - c}{2})^2$. A convex cone is *irreducible* when it is no direct sum of two nontrivial convex cones. Take two symmetric cones that are the cones of squares of two Euclidean Jordan algebras. They are *Jordan-isomorphic* when an invertible linear map that preserves the Jordan product carries one algebra, and so one cone, onto the other.
 
 ::: theorem thm:cprg-classification (Classification of symmetric cones) {lean="none: Mathlib has no symmetric cones"}
 Every symmetric cone is the unique (up to order) orthogonal direct sum of nontrivial irreducible symmetric cones. Every nontrivial irreducible symmetric cone is Jordan-isomorphic to a member of one of five families:
@@ -154,8 +156,8 @@ Every symmetric cone is the unique (up to order) orthogonal direct sum of nontri
 5. the cone of squares of the Albert algebra of $3 \times 3$ Hermitian octonion matrices.
 :::
 
-This is stated from [@orlitzkybarbarino2025, Theorem 1], which restates Chapter V and Proposition III.4.5 of [@farautkoranyi1994], and not proved here. The case $\mathbb{L}^2$ is left out because $\mathbb{L}^2$ is $\mathbb{R}^2_+$ after a rotation, a product. For $n = 1$ each matrix cone is $\mathbb{R}_+ = \mathbb{L}^1$, and $\mathbb{S}^2_+$ is $\mathbb{L}^3$, as shown above. The same reference states that every symmetric cone is the cone of squares of a Euclidean Jordan algebra, so @thm:cprg-cone-of-squares has a converse. The exponential and the power cone are not self-dual for the usual inner product (@sec:cprg-cones), and they need other methods.
+This is stated from [@orlitzkybarbarino2025, Theorem 1], which restates Chapter V and Proposition III.4.5 of [@farautkoranyi1994], and not proved here. The case $\mathbb{L}^2$ is left out because $\mathbb{L}^2$ is $\mathbb{R}^2_+$ after a rotation, a product. For $n = 1$ each matrix cone is $\mathbb{R}_+ = \mathbb{L}^1$, and $\mathbb{S}^2_+$ is $\mathbb{L}^3$, as shown above. The same reference states that every symmetric cone is the cone of squares of a Euclidean Jordan algebra, so @thm:cprg-cone-of-squares has a converse.
 
 ::: check chk:cprg-symmetric
-(a) In the spin factor on $\mathbb{R}^2 \times \mathbb{R}$, find the eigenvalues and the frame of $x = (0, 5, 3)$. Is $x$ in $\mathbb{L}^3$? (b) In $\mathbb{S}^2$, find the spectral decomposition @eq:cprg-jordan-spectral of $X = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$. (c) Let $a_1, a_2, a_3 \in \mathbb{R}^3$ be linearly independent. Why is the cone over a triangle, $\{ s_1 a_1 + s_2 a_2 + s_3 a_3 : s_1, s_2, s_3 \ge 0 \}$, homogeneous?
+(a) In the spin factor on $\mathbb{R}^2 \times \mathbb{R}$, find the eigenvalues and the idempotents $c_\pm$ of $x = (0, 5, 3)$. Is $x$ in $\mathbb{L}^3$? (b) In $\mathbb{S}^2$, find the spectral decomposition @eq:cprg-jordan-spectral of $X = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$. (c) Let $a_1, a_2, a_3 \in \mathbb{R}^3$ be linearly independent. Why is the cone over a triangle, $\{ s_1 a_1 + s_2 a_2 + s_3 a_3 : s_1, s_2, s_3 \ge 0 \}$, homogeneous?
 :::
