@@ -1,0 +1,3 @@
+# The labels of figs/G24/g24-ivc-steiner.py in Vietnamese.
+alt:
+  g24-ivc-steiner: 'Hai đường tròn có cùng tâm O và có bán kính 3 và 1, và sáu đường tròn bằng nhau nằm giữa chúng, mỗi đường tròn tiếp xúc với cả hai đường tròn và với hai đường tròn bên cạnh nó. Các tâm P_1 và P_2 của hai đường tròn cạnh nhau được nối với O, và tiếp điểm T của hai đường tròn này được đánh dấu. Tam giác O T P_1 có góc vuông tại T, và góc P_1 O P_2 được ghi là 2 alpha.'

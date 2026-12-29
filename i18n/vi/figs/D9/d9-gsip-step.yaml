@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-gsip-step.py in Vietnamese.
+alt:
+  d9-gsip-step: "Một hàm bậc thang bằng 1 cho tới điểm u và bằng 0 sau điểm đó, cùng hai đường cong trơn bằng 1 cho tới u, giảm xuống 0 giữa u và u cộng eta, rồi bằng 0 sau đó. Một hàm bậc thang nét đứt đánh dấu nửa đường thẳng cho tới u cộng eta. Các đường cong trơn nằm giữa hai hàm bậc thang."

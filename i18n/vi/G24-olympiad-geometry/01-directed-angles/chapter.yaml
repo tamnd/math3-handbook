@@ -1,9 +1,9 @@
 title: "Kiến thức phổ thông và góc định hướng"
-budget: 21
+budget: 26
 concepts: [directed-angle]
 figures: [g24-dan-opening, g24-dan-turn, g24-dan-abc, g24-dan-two-cases, g24-dan-tangent-limit, g24-dan-reim-tangent, g24-dan-imo2015]
 sources: [johnson1917, imo2015, imo1959, djukic2006, coxeter1967, hadamard2008]
 source: content/G24-olympiad-geometry/01-directed-angles/chapter.yaml
-source_hash: "d476ad0a"
+source_hash: "566ed753"
 translator: agent
 reviewed_by: ""

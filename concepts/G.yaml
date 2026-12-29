@@ -1572,6 +1572,7 @@
     vi: [các điểm ở vô cực]
   home: G2/08-projective-plane/01-rpp-perspective
   prerequisites: [incidence-geometry, finite-affine-plane]
+  first_met: G24/11-poles-polars/01-plh-cross-ratio
 - id: line-at-infinity
   term:
     en: line at infinity
@@ -2090,6 +2091,7 @@
     vi: []
   home: G2/09-projective-maps/03-pmap-cross-ratio
   prerequisites: [projective-space, determinant]
+  first_met: G24/11-poles-polars/01-plh-cross-ratio
 - id: harmonic-quadruple
   term:
     en: harmonic quadruple
@@ -2099,6 +2101,7 @@
     vi: []
   home: G2/09-projective-maps/03-pmap-cross-ratio
   prerequisites: [projective-cross-ratio]
+  first_met: G24/11-poles-polars/02-plh-harmonic
 - id: complete-quadrangle
   term:
     en: complete quadrangle
@@ -2117,6 +2120,7 @@
     vi: []
   home: G2/09-projective-maps/04-pmap-perspectivities
   prerequisites: [projective-plane]
+  first_met: G24/11-poles-polars/01-plh-cross-ratio
 - id: projectivity
   term:
     en: projectivity
@@ -2144,6 +2148,7 @@
     vi: []
   home: G2/09-projective-maps/06-pmap-pascal
   prerequisites: [projective-conic, bilinear-form]
+  first_met: G24/11-poles-polars/04-plh-polar
 - id: pascal-theorem
   term:
     en: Pascal's theorem
@@ -14597,6 +14602,26 @@
     vi: []
   home: G24/07-lengths-sines/05-lgt-ptolemy
   prerequisites: [cyclic-quadrilateral, pedal-triangle, simson-line]
+
+# G24 Olympiad Geometry, Chapter 11: Poles, polars and harmonic division.
+- id: apollonius-circle
+  term:
+    en: circle of Apollonius
+    vi: đường tròn Apollonius
+  forms:
+    en: [Apollonius circle, circles of Apollonius]
+    vi: [các đường tròn Apollonius]
+  home: G24/11-poles-polars/02-plh-harmonic
+  prerequisites: [circle, harmonic-quadruple, inversion]
+- id: harmonic-quadrilateral
+  term:
+    en: harmonic quadrilateral
+    vi: tứ giác điều hòa
+  forms:
+    en: [harmonic quadrilaterals]
+    vi: [các tứ giác điều hòa]
+  home: G24/11-poles-polars/03-plh-quadrilateral
+  prerequisites: [cyclic-quadrilateral, projective-cross-ratio, harmonic-quadruple]
 
 # G26 Convex Geometry, Chapter 1: The theorems of Carathéodory, Radon and Helly.
 

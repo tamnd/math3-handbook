@@ -1,7 +1,7 @@
 ---
 title: "Phép vận chuyển và các đường nằm trên một đường"
 source: content/F11-homotopy-type-theory/02-paths-and-groupoid-laws/04-pths-transport.md
-source_hash: "28227f4d"
+source_hash: "d0174e54"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,8 +13,10 @@ Một họ $P : A \to \mathcal{U}$ là một không gian nằm trên $A$, với 
 ::: proposition prop:pths-transport-laws (Các luật của phép vận chuyển) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 Cho $P, Q : A \to \mathcal{U}$, $p : x = y$, $q : y = z$ và $u : P(x)$.
 
-1. Dọc theo một hợp thành: $\mathrm{transport}^P(p \bullet q, u) = \mathrm{transport}^P(q, \mathrm{transport}^P(p, u))$.
-2. Đi rồi về: $\mathrm{transport}^P(p^{-1}, \mathrm{transport}^P(p, u)) = u$, và $\mathrm{transport}^P(p, \mathrm{transport}^P(p^{-1}, v)) = v$ với $v : P(y)$.
+1. Dọc theo một hợp thành:
+$$\mathrm{transport}^P(p \bullet q, u) = \mathrm{transport}^P(q, \mathrm{transport}^P(p, u)).$$
+2. Đi rồi về: với $v : P(y)$,
+$$\begin{aligned} \mathrm{transport}^P(p^{-1}, \mathrm{transport}^P(p, u)) &= u, \\ \mathrm{transport}^P(p, \mathrm{transport}^P(p^{-1}, v)) &= v. \end{aligned}$$
 3. Trong một họ hợp thành: với $f : B \to A$, $e : b = b'$ trong $B$ và $w : P(f(b))$,
 $$\mathrm{transport}^{P \circ f}(e, w) = \mathrm{transport}^{P}(\mathrm{ap}_f(e), w).$$
 4. Qua một họ các ánh xạ: với $g : \prod_{x : A} \bigl(P(x) \to Q(x)\bigr)$,
