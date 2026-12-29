@@ -12,7 +12,7 @@ Tiên đề đơn trị là của Voevodsky, và mô hình trong các tập đơ
 
 ## Đi tiếp từ đây
 
-Chương 5 dùng tính ngoại diên của hàm để chứng minh rằng các cấp của các kiểu, từ các kiểu co rút được trở lên, đóng dưới các tích. Chương đó đọc @prop:uafe-universe-not-set theo ngôn ngữ của các cấp này. Các kiểu quy nạp bậc cao của Chương 6 có các tính chất phổ dụng ở dạng của @prop:uafe-universal. Các Chương 7 đến 10 định nghĩa các họ mã trên một kiểu qua các giá trị trong một vũ trụ. Tính đơn trị biến các tương đương thành các đường mà một họ như thế cần. Đó là cách Chương 8 tính các vòng của đường tròn. Trong F7, tiên đề đã được phát biểu và được chỉ ra là sai trong Lean (@thm:idty-not-lean). F10 có một bộ phân loại vật con, và @rem:uafe-object-classifier là khái niệm tương ứng cho các họ kiểu.
+Chương 5 dùng tính ngoại diên của hàm để chứng minh rằng các bậc của các kiểu, từ các kiểu co rút được trở lên, đóng dưới các tích. Chương đó đọc @prop:uafe-universe-not-set theo ngôn ngữ của các bậc này. Các kiểu quy nạp bậc cao của Chương 6 có các tính chất phổ dụng ở dạng của @prop:uafe-universal. Các Chương 7 đến 10 định nghĩa các họ mã trên một kiểu qua các giá trị trong một vũ trụ. Tính đơn trị biến các tương đương thành các đường mà một họ như thế cần. Đó là cách Chương 8 tính các vòng của đường tròn. Trong F7, tiên đề đã được phát biểu và được chỉ ra là sai trong Lean (@thm:idty-not-lean). F10 có một bộ phân loại vật con, và @rem:uafe-object-classifier là khái niệm tương ứng cho các họ kiểu.
 
 ## Sách khác
 

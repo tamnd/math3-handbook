@@ -9409,6 +9409,61 @@
     vi: site Zariski
   home: F10/02-topologies-sites/08-gtop-zariski
   prerequisites: [grothendieck-topology, commutative-ring, ring-localization]
+# F12 History of Mathematics, Chapter 1
+- id: primary-source
+  term:
+    en: primary source
+    vi: nguồn sơ cấp
+  forms:
+    en: [primary sources, secondary source, secondary sources, tertiary source, tertiary sources]
+    vi: [các nguồn sơ cấp, nguồn thứ cấp, các nguồn thứ cấp, nguồn tam cấp, các nguồn tam cấp]
+  home: F12/01-sources-and-methods/02-srcm-kinds
+  prerequisites: []
+- id: critical-edition
+  term:
+    en: critical edition
+    vi: ấn bản phê bình
+  forms:
+    en: [critical editions, apparatus]
+    vi: [các ấn bản phê bình, phần khảo dị]
+  home: F12/01-sources-and-methods/03-srcm-editions
+  prerequisites: [primary-source]
+- id: conformal-translation
+  term:
+    en: conformal translation
+    vi: bản dịch sát cấu trúc
+  forms:
+    en: [conformal translations]
+    vi: [các bản dịch sát cấu trúc]
+  home: F12/01-sources-and-methods/03-srcm-editions
+  prerequisites: [primary-source]
+- id: conventional-radiocarbon-age
+  term:
+    en: conventional radiocarbon age
+    vi: tuổi cacbon phóng xạ quy ước
+  forms:
+    en: [conventional radiocarbon ages, radiocarbon age, radiocarbon ages]
+    vi: [các tuổi cacbon phóng xạ quy ước, tuổi cacbon phóng xạ]
+  home: F12/01-sources-and-methods/04-srcm-dating
+  prerequisites: [half-life, natural-logarithm]
+- id: inverse-variance-weighted-mean
+  term:
+    en: inverse-variance weighted mean
+    vi: trung bình có trọng số nghịch đảo phương sai
+  forms:
+    en: [inverse-variance weighted means]
+    vi: [các trung bình có trọng số nghịch đảo phương sai]
+  home: F12/01-sources-and-methods/04-srcm-dating
+  prerequisites: [variance-school, expected-value]
+- id: historical-legend
+  term:
+    en: legend (historical)
+    vi: truyền thuyết (lịch sử)
+  forms:
+    en: [legend, legends]
+    vi: [truyền thuyết, các truyền thuyết]
+  home: F12/01-sources-and-methods/06-srcm-legends
+  prerequisites: [primary-source]
 - id: plus-construction
   term:
     en: plus construction
@@ -9964,3 +10019,76 @@
     vi: [tiên đề chọn trong lý thuyết kiểu]
   home: F11/01-martin-lof-type-theory/08-mltt-logic
   prerequisites: [pi-type, sigma-type, axiom-of-choice]
+# F11 Homotopy Type Theory, Chapter 5
+- id: mere-proposition
+  term:
+    en: mere proposition
+    vi: mệnh đề thuần
+  forms:
+    en: [mere propositions]
+    vi: [các mệnh đề thuần]
+  home: F11/05-n-types-hierarchy/02-ntyp-propositions
+  prerequisites: [identity-type, contractible-type, propositions-as-types]
+- id: h-set
+  term:
+    en: set in type theory
+    vi: tập hợp trong lý thuyết kiểu
+  forms:
+    en: [sets in type theory, h-set]
+    vi: [các tập hợp trong lý thuyết kiểu]
+  home: F11/05-n-types-hierarchy/02-ntyp-propositions
+  prerequisites: [mere-proposition, identity-type, uniqueness-of-identity-proofs]
+- id: subtype-of-type
+  term:
+    en: subtype of a type
+    vi: kiểu con của một kiểu
+  forms:
+    en: [subtypes of a type]
+    vi: [các kiểu con của một kiểu]
+  home: F11/05-n-types-hierarchy/03-ntyp-subtypes
+  prerequisites: [sigma-type, mere-proposition]
+- id: embedding-of-types
+  term:
+    en: embedding of types
+    vi: phép nhúng giữa các kiểu
+  forms:
+    en: [embeddings of types]
+    vi: [các phép nhúng giữa các kiểu]
+  home: F11/05-n-types-hierarchy/03-ntyp-subtypes
+  prerequisites: [bi-invertible-map, identity-type, injective]
+- id: hedberg-theorem
+  term:
+    en: Hedberg's theorem
+    vi: định lý Hedberg
+  home: F11/05-n-types-hierarchy/04-ntyp-hedberg
+  prerequisites: [h-set, decidable-proposition, identity-type]
+- id: n-type
+  term:
+    en: n-type
+    vi: n-kiểu
+  forms:
+    en: [n-types]
+    vi: [các n-kiểu]
+  home: F11/05-n-types-hierarchy/05-ntyp-hierarchy
+  prerequisites: [contractible-type, identity-type, h-set]
+- id: n-truncated-map
+  term:
+    en: n-truncated map
+    vi: ánh xạ n-chặt cụt
+  forms:
+    en: [n-truncated maps]
+    vi: [các ánh xạ n-chặt cụt]
+  home: F11/05-n-types-hierarchy/06-ntyp-universe
+  prerequisites: [n-type, homotopy-fibre-of-map]
+- id: excluded-middle-for-propositions
+  term:
+    en: excluded middle for propositions
+    vi: luật bài trung cho mệnh đề
+  home: F11/05-n-types-hierarchy/08-ntyp-logic
+  prerequisites: [mere-proposition, negation, universe-of-types]
+- id: propositional-resizing
+  term:
+    en: propositional resizing
+    vi: phép hạ bậc vũ trụ cho mệnh đề
+  home: F11/05-n-types-hierarchy/08-ntyp-logic
+  prerequisites: [mere-proposition, universe-level, bi-invertible-map]
