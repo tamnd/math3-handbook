@@ -45,7 +45,7 @@ For the minimum cut, the only check that this chapter has is the flow method of 
 
 ## Repeat
 
-To run a Monte Carlo algorithm with one-sided error $k$ times, with independent random numbers, and to keep an answer that no run gives in error, is **amplification by repetition**. For a question with the answers yes and no, where a yes is always correct, we answer yes if some run says yes. For the minimum cut we keep the smallest of the $k$ cuts. For a two-sided error, a vote of the majority of the runs plays this role, and for a numerical estimate the median of the runs does. Chapter 2 proves this median trick, and D14 calls the method error reduction.
+To run a Monte Carlo algorithm with one-sided error $k$ times, with independent random numbers, and to combine the answers so that the result fails only when every run fails, is **amplification by repetition**. For a question with the answers yes and no, where a yes is always correct, we answer yes if some run says yes. For the minimum cut we keep the smallest of the $k$ cuts. For a two-sided error, a vote of the majority of the runs plays this role, and for a numerical estimate the median of the runs does. Chapter 2 proves this median trick, and D14 calls the method error reduction.
 
 ::: proposition prop:mcut-amplify (Amplification by repetition) {lean="none: planned for Math3/D15/Ch01MinCut.lean, which is not written yet"}
 Let $A$ be a Monte Carlo algorithm with one-sided error and success probability $q = q(n)$. Then $k$ independent runs, combined by amplification by repetition, give a wrong answer with probability at most
