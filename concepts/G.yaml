@@ -756,6 +756,7 @@
   home: G2/05-affine-geometry/01-afg-spaces
   prerequisites: [affine-combination, basis]
   mathlib: AffineBasis.coord
+  first_met: G24/09-barycentric/01-bry-areas
 - id: affine-subspace
   term:
     en: affine subspace
@@ -1653,6 +1654,7 @@
     vi: []
   home: G2/08-projective-plane/05-rpp-desargues-pappus
   prerequisites: [projective-plane, determinant]
+  first_met: G24/04-ceva-menelaus/05-cev-lines
 - id: desarguesian-plane
   term:
     en: Desarguesian plane
@@ -2247,6 +2249,7 @@
     vi: []
   home: G2/02-plane-isometries/06-ipl-similarities
   prerequisites: [similarity-transformation]
+  first_met: G24/06-homothety-spiral/01-hmt-homothety
   mathlib: AffineMap.homothety
 - id: spiral-similarity
   term:
@@ -2257,6 +2260,7 @@
     vi: []
   home: G2/02-plane-isometries/06-ipl-similarities
   prerequisites: [similarity-transformation, dilation]
+  first_met: G24/06-homothety-spiral/04-hmt-spiral
 # G2 Classical Geometry, Chapter 3: Isometries of space.
 - id: screw-motion
   term:
@@ -14444,6 +14448,155 @@
     vi: [đồng trục, họ đường tròn đồng trục]
   home: G24/03-radical-axis/05-rax-coaxal
   prerequisites: [radical-axis]
+# G24 Olympiad Geometry, Chapter 4: Ceva and Menelaus.
+- id: cevian
+  term:
+    en: cevian
+    vi: đường cevian
+  forms:
+    en: [cevians]
+    vi: [các đường cevian]
+  home: G24/04-ceva-menelaus/01-cev-ratios
+  prerequisites: [triangle, line]
+- id: signed-area-of-triangle
+  term:
+    en: signed area of a triangle
+    vi: diện tích đại số của tam giác
+  forms:
+    en: [signed areas of triangles]
+    vi: []
+  home: G24/04-ceva-menelaus/01-cev-ratios
+  prerequisites: [triangle, area, signed-area]
+- id: ceva-theorem
+  term:
+    en: Ceva's theorem
+    vi: định lý Ceva
+  forms:
+    en: [theorem of Ceva]
+    vi: []
+  home: G24/04-ceva-menelaus/02-cev-ceva
+  prerequisites: [cevian, concurrent-lines, ratio]
+- id: menelaus-theorem
+  term:
+    en: Menelaus's theorem
+    vi: định lý Menelaus
+  forms:
+    en: [theorem of Menelaus]
+    vi: []
+  home: G24/04-ceva-menelaus/03-cev-menelaus
+  prerequisites: [collinear, ratio, triangle]
+- id: gergonne-point
+  term:
+    en: Gergonne point
+    vi: điểm Gergonne
+  forms:
+    en: [Gergonne points]
+    vi: []
+  home: G24/04-ceva-menelaus/04-cev-uses
+  prerequisites: [incircle, ceva-theorem, concurrent-lines]
+# G24 Olympiad Geometry, Chapter 5: The circles of a triangle.
+- id: medial-triangle
+  term:
+    en: medial triangle
+    vi: tam giác trung bình
+  forms:
+    en: [medial triangles]
+    vi: []
+  home: G24/05-triangle-circles/01-tcc-nine-point
+  prerequisites: [triangle, midpoint]
+- id: excircle
+  term:
+    en: excircle
+    vi: đường tròn bàng tiếp
+  forms:
+    en: [excircles, exradius, exradii]
+    vi: [bán kính đường tròn bàng tiếp]
+  home: G24/05-triangle-circles/02-tcc-excircles
+  prerequisites: [incircle, tangent-to-circle]
+- id: excentre
+  term:
+    en: excentre
+    vi: tâm đường tròn bàng tiếp
+  forms:
+    en: [excentres]
+    vi: []
+  home: G24/05-triangle-circles/02-tcc-excircles
+  prerequisites: [excircle, incentre]
+- id: nagel-point
+  term:
+    en: Nagel point
+    vi: điểm Nagel
+  forms:
+    en: []
+    vi: []
+  home: G24/05-triangle-circles/03-tcc-excentral
+  prerequisites: [excircle, concurrent-lines]
+- id: pedal-triangle
+  term:
+    en: pedal triangle
+    vi: tam giác thùy túc
+  forms:
+    en: [pedal triangles]
+    vi: []
+  home: G24/05-triangle-circles/05-tcc-simson
+  prerequisites: [triangle, foot-of-perpendicular]
+- id: simson-line
+  term:
+    en: Simson line
+    vi: đường thẳng Simson
+  forms:
+    en: [Simson lines]
+    vi: []
+  home: G24/05-triangle-circles/05-tcc-simson
+  prerequisites: [pedal-triangle, circumcircle]
+
+# G24 Olympiad Geometry, Chapter 6: Homothety and spiral similarity.
+- id: centre-of-similitude
+  term:
+    en: centre of similitude
+    vi: tâm vị tự của hai đường tròn
+  forms:
+    en: [centres of similitude, outer centre of similitude, inner centre of similitude]
+    vi: [tâm vị tự, tâm vị tự ngoài, tâm vị tự trong]
+  home: G24/06-homothety-spiral/02-hmt-two-circles
+  prerequisites: [enlargement, circle]
+# G24 Olympiad Geometry, Chapter 7: Lengths by trigonometry.
+- id: isogonal-conjugate
+  term:
+    en: isogonal conjugate
+    vi: điểm liên hợp đẳng giác
+  forms:
+    en: [isogonal conjugates]
+    vi: []
+  home: G24/07-lengths-sines/03-lgt-isogonal
+  prerequisites: [angle-bisector, reflection-in-a-line, concurrent-lines]
+- id: symmedian
+  term:
+    en: symmedian
+    vi: đường đối trung
+  forms:
+    en: [symmedians]
+    vi: [các đường đối trung]
+  home: G24/07-lengths-sines/03-lgt-isogonal
+  prerequisites: [median-of-triangle, angle-bisector, reflection-in-a-line]
+- id: stewart-theorem
+  term:
+    en: Stewart's theorem
+    vi: định lý Stewart
+  forms:
+    en: [theorem of Stewart]
+    vi: []
+  home: G24/07-lengths-sines/04-lgt-stewart
+  prerequisites: [cevian, law-of-cosines]
+- id: ptolemy-theorem
+  term:
+    en: Ptolemy's theorem
+    vi: định lý Ptolemy
+  forms:
+    en: [theorem of Ptolemy]
+    vi: []
+  home: G24/07-lengths-sines/05-lgt-ptolemy
+  prerequisites: [cyclic-quadrilateral, pedal-triangle, simson-line]
 
 # G26 Convex Geometry, Chapter 1: The theorems of Carathéodory, Radon and Helly.
 

@@ -7587,6 +7587,85 @@
     en: [Friedgut-Kalai-Naor theorem, FKN theorem]
   home: D9/06-hypercontractivity/07-hypc-fkn
   prerequisites: [bonami-lemma, fourier-weight, dictator-function]
+- id: kahn-kalai-linial-theorem
+  term:
+    en: theorem of Kahn, Kalai and Linial
+    vi: định lý Kahn-Kalai-Linial
+  forms:
+    en: [Kahn-Kalai-Linial theorem, KKL theorem]
+  home: D9/07-influences-and-juntas/02-kkln-kkl
+  prerequisites: [influence-of-coordinate, hypercontractive-inequality, poincare-inequality-cube]
+- id: transitive-function
+  term:
+    en: transitive function
+    vi: hàm bắc cầu
+  forms:
+    en: [transitive functions]
+  home: D9/07-influences-and-juntas/02-kkln-kkl
+  prerequisites: [influence-of-coordinate]
+- id: talagrand-influence-inequality
+  term:
+    en: Talagrand's influence inequality
+    vi: bất đẳng thức Talagrand về độ ảnh hưởng
+  home: D9/07-influences-and-juntas/03-kkln-talagrand
+  prerequisites: [influence-of-coordinate, hypercontractive-inequality]
+- id: noise-sensitivity-theorem
+  term:
+    en: theorem of Benjamini, Kalai and Schramm
+    vi: định lý Benjamini-Kalai-Schramm
+  forms:
+    en: [Benjamini-Kalai-Schramm theorem]
+  home: D9/07-influences-and-juntas/04-kkln-noise
+  prerequisites: [noise-sensitivity, influence-of-coordinate]
+- id: junta
+  term:
+    en: junta
+    vi: junta
+  forms:
+    en: [juntas]
+  home: D9/07-influences-and-juntas/05-kkln-juntas
+  prerequisites: [boolean-cube]
+- id: friedgut-junta-theorem
+  term:
+    en: Friedgut's junta theorem
+    vi: định lý junta của Friedgut
+  forms:
+    en: [Friedgut's theorem]
+  home: D9/07-influences-and-juntas/06-kkln-friedgut
+  prerequisites: [junta, total-influence, spectral-concentration, hypercontractive-inequality]
+# D9 Chapter 8 Sharp thresholds
+- id: p-biased-fourier-basis
+  term:
+    en: $p$-biased Fourier basis
+    vi: cơ sở Fourier lệch p
+  forms:
+    en: [p-biased Fourier basis, biased Fourier basis]
+  home: D9/08-sharp-thresholds/02-shth-basis
+  prerequisites: [product-measure, influence-of-coordinate, total-influence]
+- id: margulis-russo-formula
+  term:
+    en: formula of Margulis and Russo
+    vi: công thức Margulis-Russo
+  forms:
+    en: [Margulis-Russo formula, Russo's formula]
+  home: D9/08-sharp-thresholds/03-shth-russo
+  prerequisites: [up-set, product-measure, influence-of-coordinate, total-influence]
+- id: friedgut-kalai-theorem
+  term:
+    en: theorem of Friedgut and Kalai
+    vi: định lý Friedgut-Kalai
+  forms:
+    en: [Friedgut-Kalai theorem]
+  home: D9/08-sharp-thresholds/05-shth-friedgut-kalai
+  prerequisites: [margulis-russo-formula, sharp-threshold, critical-probability, hypercontractive-inequality, mean-value-theorem]
+- id: coarse-threshold
+  term:
+    en: coarse threshold
+    vi: ngưỡng thô
+  forms:
+    en: [coarse thresholds]
+  home: D9/08-sharp-thresholds/05-shth-friedgut-kalai
+  prerequisites: [sharp-threshold, critical-probability, up-set]
 - id: poset-width
   term:
     en: width of a poset
