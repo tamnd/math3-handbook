@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.94pt" height="169.55pt" viewBox="0 0 372.94 169.55">
 <!-- figure g26-mnkp-caps from figs/G26/g26-mnkp-caps.py, function capsfig; fig:mnkp-caps -->
-<metadata id="m3-figure">{"name": "g26-mnkp-caps", "source": "figs/G26/g26-mnkp-caps.py", "function": "capsfig", "labels": ["fig:mnkp-caps"], "sha256": "83d20066bdd7d147ba103bd2c115675e8180a2de791e806971c344c48f3682bd", "alt": "Two panels, each with two closed curves around the origin. Left: a dark oval, longer along the horizontal axis, with radius from one half to three halves, and a coloured curve that is almost a circle, with radius from five sixths to seven sixths. Right: a dark curve with four lobes along the axes, with radius from one half to three halves, and a coloured curve that is almost the unit circle."}</metadata>
+<metadata id="m3-figure">{"name": "g26-mnkp-caps", "source": "figs/G26/g26-mnkp-caps.py", "function": "capsfig", "labels": ["fig:mnkp-caps"], "sha256": "cfa637f773b783943873549db411c6916b9658ef09db850a43edf35569be3463", "alt": "Two panels, each with two closed curves around the origin. Left: a dark curve, longer along the horizontal axis, with a waist at the vertical axis, with radius from one half to three halves, and a coloured curve that is almost a circle, with radius from five sixths to seven sixths. Right: a dark curve with four lobes along the axes, with radius from one half to three halves, and a coloured curve that is almost the unit circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

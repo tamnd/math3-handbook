@@ -54,7 +54,7 @@ and if equality for $\xi$ gives a complementary subspace $\xi'$ such that $\mu$ 
 
 The same authors conjectured the *logarithmic Brunn-Minkowski inequality*. For a positive continuous function $f$ on $S^{n-1}$ let $W[f]$ be the intersection of the half-spaces $\{x : \langle x, u \rangle \le f(u)\}$, $u \in S^{n-1}$. The conjecture says that bodies $K = -K$ and $L = -L$ with interior points satisfy
 $$ \operatorname{vol}\big( W[h_K^{1-\lambda} h_L^\lambda] \big) \ge \operatorname{vol}(K)^{1-\lambda} \operatorname{vol}(L)^\lambda, \qquad 0 \le \lambda \le 1 . $$
-A preprint of OpenAI of 23 September 2026 claims a proof in every dimension [@openai2026logbm, Theorem 1.1]. Its introduction credits the conjecture to Böröczky, Lutwak, Yang and Zhang, and their proof of the planar case. We have not checked the preprint, and for this book the statement stays a conjecture.
+A preprint of OpenAI of 23 September 2026 claims a proof in every dimension [@openai2026logbm, Theorem 1.1]. Its introduction credits the conjecture to Böröczky, Lutwak, Yang and Zhang, and their proof of the planar case. We have not checked the preprint. The repository of the preprint also lists a formal proof in Lean, which we have not run. For this book the statement stays a conjecture.
 
 *Petty's inequalities.* Petty proved that every convex body $K$ with interior points satisfies
 $$ \operatorname{vol}(K)^{n-1} \operatorname{vol}\big( (\Pi K)^\circ \big) \le \Big( \frac{\kappa_n}{\kappa_{n-1}} \Big)^n , $$

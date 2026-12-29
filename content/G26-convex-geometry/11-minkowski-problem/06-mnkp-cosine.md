@@ -22,7 +22,7 @@ So $\lambda_0 = 4$, $\lambda_1 = \frac43$ and $\lambda_2 = -\frac{4}{15}$. The t
 Densities on the circle, drawn as the curves $r = f(u(\theta))$, and their cosine transforms divided by $4$. (a) $f = 1 + \frac12 \cos 2\theta$ and $\frac14 Cf = 1 + \frac16 \cos 2\varphi$. (b) $f = 1 + \frac12 \cos 4\theta$ and $\frac14 Cf = 1 - \frac{1}{30} \cos 4\varphi$.
 :::
 
-In higher dimensions the frequencies become spherical harmonics, and the same multipliers appear. We do not need them. A Gaussian function gives every even polynomial as a cosine transform directly.
+In higher dimensions spherical harmonics take the place of the frequencies, and each degree has its own multiplier, which depends on $n$. We do not need them. A Gaussian function gives every even polynomial as a cosine transform directly.
 
 ## Even polynomials are transforms
 

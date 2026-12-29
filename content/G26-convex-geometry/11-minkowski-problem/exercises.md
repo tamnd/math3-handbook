@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-::: exercise exr:mnkp-three-bodies {level=1}
+::: exercise exr:mnkp-three-bodies {level=2}
 Find $S_K$ for the box $[0, a] \times [0, b] \times [0, c]$, for the cylinder $\{x : x_1^2 + x_2^2 \le r^2, \; 0 \le x_3 \le t\}$ and for the half ball $B \cap \{x_3 \ge 0\}$ in $\mathbb{R}^3$. Check part 2 of @prop:mnkp-area-measure in each case. Hint: for the half ball, show first that $S_K$ has no mass on the open lower half of the sphere outside $-e_3$. Then use the shadows and @thm:mnkp-cosine.
 :::
 
@@ -29,7 +29,7 @@ Let $u_1, \dots, u_6$ be $e_1$, $-e_1$, $e_2$, $-e_2$, $e_3$ and $(0, -0.6, -0.8
 :::
 
 ::: exercise exr:mnkp-plane-sum {level=2}
-(a) Show $S_{K + L} = S_K + S_L$ for convex bodies in the plane. Prove it first for polygons, from their edges, and then by a limit. (b) Let $C = [0, 1]^3$, and let $\lambda_i$ be the length measure on the great circle $S^2 \cap e_i^\perp$. Show that $S_{C + tB} = S_C + t(\lambda_1 + \lambda_2 + \lambda_3) + t^2 \sigma$ for $t \ge 0$, so that $S_{C + tB} \ne S_C + S_{tB}$.
+(a) Show $S_{K + L} = S_K + S_L$ for convex bodies in the plane. Prove it first for polygons, from their edges, and then by a limit. (b) Let $C = [0, 1]^3$, and let $\lambda_i$ be the length measure on the great circle $S^2 \cap e_i^\perp$. Show that $S_{C + tB} = S_C + t(\lambda_1 + \lambda_2 + \lambda_3) + t^2 \sigma$ for $t \ge 0$, so that $S_{C + tB} \ne S_C + S_{tB}$ for $t > 0$.
 :::
 
 ::: exercise exr:mnkp-two-tetrahedra {level=2}

@@ -31,8 +31,8 @@ for f, g in CASES:
     for phi in np.linspace(0, math.pi, 37):
         assert abs(cosine_transform(f, phi) / 4 - g(phi)) < 1e-6
 
-ALT = ("Two panels, each with two closed curves around the origin. Left: a dark oval, longer "
-       "along the horizontal axis, with radius from one half to three halves, and a coloured curve that is almost "
+ALT = ("Two panels, each with two closed curves around the origin. Left: a dark curve, longer "
+       "along the horizontal axis, with a waist at the vertical axis, with radius from one half to three halves, and a coloured curve that is almost "
        "a circle, with radius from five sixths to seven sixths. Right: a dark curve with four lobes along the axes, "
        "with radius from one half to three halves, and a coloured curve that is almost the unit circle.")
 

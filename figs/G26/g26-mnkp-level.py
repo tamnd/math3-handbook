@@ -130,9 +130,9 @@ for k in range(12):
 OTHERS = [np.array((0.55, 0.3, 0.15)), np.array((0.15, 0.35, 0.5))]
 assert all(0 < V(t) < VSTAR for t in OTHERS)
 
-ALT = ("Two panels. Left: a triangle with the corners named a 2 h 2 = 1, a 3 h 3 = 1 and a 4 h 4 = 1. Inside are four "
-       "nested closed level curves around a dot named h star, a little below the middle of the triangle; the outer "
-       "curves meet the edges of the triangle. Two hollow dots mark two other points. Right: three polygons with "
+ALT = ("Two panels. Left: a triangle with the corners named a 2 h 2 = 1, a 3 h 3 = 1 and a 4 h 4 = 1. Inside are level "
+       "curves around a dot named h star at half the height of the triangle: two closed curves, and two outer ones "
+       "that the sides cut into an arc near the top and an arc near the base. Two hollow dots mark two other points. Right: three polygons with "
        "a common corner at the origin and edges along the two axes. The largest, shaded, is P of h star, a small "
        "copy of the pentagon; the two others are drawn as outlines inside the same quadrant.")
 

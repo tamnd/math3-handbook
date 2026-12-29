@@ -70,7 +70,7 @@ so $\lambda = n V^* > 0$.
 *The dilation.* Put $P = \lambda^{-1/(n-1)} P(h')$. By @eq:mnkp-fixed-normals and part 4 of @prop:mnkp-area-measure, $S_P = \lambda^{-1} \sum_i \lambda a_i \delta_{u_i} = \sum_i a_i \delta_{u_i}$. All $a_i > 0$, so each $u_i$ is a facet normal of $P$.
 :::
 
-The problem of maximum has a meaning of its own. Let $Q$ be the solution. By @eq:mnkp-defining, $n V(Q[n-1], L) = \sum_i a_i h_L(u_i)$ for every convex body $L$, and this is $\sum_i a_i h_i$ for $L = P(h)$ when each $u_i$ is a facet normal. So the proof finds the body of largest volume for a fixed value of $V(Q[n-1], L)$. By @thm:mixv-first and its case of equality, this body is a dilate of $Q$, so the problem of maximum is Minkowski's first inequality read from the other side.
+The problem of maximum has a meaning of its own. Let $P_0$ be the solution. By @eq:mnkp-defining, $n V(P_0[n-1], L) = \sum_i a_i h_L(u_i)$ for every convex body $L$, and this is $\sum_i a_i h_i$ for $L = P(h)$ when each $u_i$ is a facet normal. So the proof finds the body of largest volume for a fixed value of $V(P_0[n-1], L)$. By @thm:mixv-first and its case of equality, this body is a dilate of $P_0$, so the problem of maximum is Minkowski's first inequality read from the other side.
 
 ::: example ex:mnkp-triangle-max (The best numbers for a triangle)
 Let $T = \operatorname{conv}\{ 0, (2, 0), (0, 1) \}$, with the normals $u_1 = (0, -1)$, $u_2 = (-1, 0)$, $u_3 = (1, 2)/\sqrt5$ and the edge lengths $a = (2, 1, \sqrt5)$ (@ex:mixv-triangle-measure). For $h \in A$,
@@ -81,7 +81,7 @@ This is a right triangle with the corner $(-h_2, -h_1)$. Its horizontal leg has 
 Here $V$ is constant on $A$ because three normals in the plane leave no freedom but translations, and $A$ has the dimension $2$ of the translations. With more normals, $A$ is larger than the set of translations, and $V$ has a true maximum. @fig:mnkp-level shows the five normals of @ex:mnkp-pentagon.
 
 ::: figure fig:mnkp-level {fig=g26-mnkp-level width=0.95}
-(a) We use the normals and lengths of the pentagon of @ex:mnkp-pentagon. After a translation we can take $h_1 = h_5 = 0$, and $A$ becomes the triangle $a_2 h_2 + a_3 h_3 + a_4 h_4 = 1$, $h \ge 0$. The curves are the level curves of $V$ on this triangle, and the dot is the maximum. (b) Polygons $P(h)$ for three points of the triangle; the largest one is $P(h^*)$, a translate of $\lambda P$, where $P$ is the pentagon.
+(a) We use the normals and lengths of the pentagon of @ex:mnkp-pentagon. For the polygons $P(h)$ that contain the corner where the lines of the edges $1$ and $5$ meet, we can take $h_1 = h_5 = 0$ after a translation, and these $h \in A$ form the triangle $a_2 h_2 + a_3 h_3 + a_4 h_4 = 1$, $h \ge 0$. The curves are the level curves of $V$ on this triangle, and the dot is the maximum $h^*$. The two hollow dots give the two other polygons of (b). (b) The polygons $P(h)$ for the three dots of (a); the largest one is $P(h^*)$, a translate of $\lambda P$, where $P$ is the pentagon.
 :::
 
 A computer finds the maximum by steps along the gradient. The gradient of $V$ is the vector of the facet areas, and the step must stay on the hyperplane $\sum_i a_i h_i = 1$:
@@ -90,7 +90,7 @@ The function $V^{1/n}$ is concave on $\Omega$, since $P((1 - t)h + t k) \supsete
 
 ::: check chk:mnkp-polytopes
 
-1. For the normals $\pm e_1, \pm e_2$ and $a = (1, 2, 1, 2)$, find the maximum of $V$ on $A$ and the polytope $P$ of the proof.
+1. For the normals $e_1, e_2, -e_1, -e_2$ and $a = (1, 2, 1, 2)$, find the maximum of $V$ on $A$ and the polytope $P$ of the proof.
 2. Why does the proof translate $P(h^*)$ before it uses the rule of Lagrange?
 3. Show that $V(h + \langle x, u \rangle) = V(h)$, where $(\langle x, u \rangle)_i = \langle x, u_i \rangle$, and differentiate in $x$. Which known fact do you get?
 :::

@@ -27,9 +27,9 @@ So $S_H\{e_3\} = 0$ and $S_H\{-e_3\} = \pi$. With Step 1 this gives $S_H = \mu$.
 :::
 
 ::: solution exr:mnkp-six-vectors
-The vectors are in the order of their angles. The edges are $Jv$ with $J(x, y) = (-y, x)$: $(0, 4)$, $(-3, 1)$, $(-2, -2)$, $(1, -3)$, $(2, -1)$, $(2, 1)$. Start at $0$ and add them. The corners are
+The vectors are in the order of their angles. The edges are $J^{-1} v$ with the quarter turn $J$ of Section 11.1, so $J^{-1}(x, y) = (-y, x)$: $(0, 4)$, $(-3, 1)$, $(-2, -2)$, $(1, -3)$, $(2, -1)$, $(2, 1)$. Start at $0$ and add them. The corners are
 $$ (0, 0), \; (0, 4), \; (-3, 5), \; (-5, 3), \; (-4, 0), \; (-2, -1) . $$
-The polygon runs in the positive sense, so the outer normal of the edge $Jv$ is $J^{-1} J v = v$, and the edge has the length $|v|$. The lengths are $4$, $\sqrt{10}$, $2\sqrt2$, $\sqrt{10}$, $\sqrt5$, $\sqrt5$. The formula of the shoelace gives
+The polygon runs in the positive sense, so the outer normal of the edge $J^{-1} v$ is $J J^{-1} v / |v| = v / |v|$, and the edge has the length $|v|$. The lengths are $4$, $\sqrt{10}$, $2\sqrt2$, $\sqrt{10}$, $\sqrt5$, $\sqrt5$. The formula of the shoelace gives
 $$ \frac12 \big( 0 + 12 + 16 + 12 + 4 + 0 \big) = 22 . $$
 The test `TestPolygons` of `examples/G26/minkowski` finds the same area.
 :::
@@ -37,7 +37,7 @@ The test `TestPolygons` of `examples/G26/minkowski` finds the same area.
 ::: solution exr:mnkp-cube-diagonal
 Let $v = (1, 1, 1)/\sqrt3$. The cube has $S_C = \sum_i (\delta_{e_i} + \delta_{-e_i})$, and $|\langle \pm e_i, v \rangle| = 1/\sqrt3$. By @eq:mixv-cauchy,
 $$ |C | v^\perp|_2 = \frac12 \cdot 6 \cdot \frac{1}{\sqrt3} = \sqrt3 . $$
-The corners $0$ and $(1, 1, 1)$ go to the centre $\frac13(1, 1, 1)$ of the shadow. The corner $e_1$ goes to $e_1 - \frac13(1, 1, 1) = \frac13(2, -1, -1)$ relative to the centre, a vector of length $\sqrt{2/3}$. The six other corners give the vectors $\frac13(2, -1, -1)$, $\frac13(1, 1, -2)$ and their images under the permutations and $-I$. Each has the length $\sqrt{2/3}$, and neighbours have the angle $60°$, since $\langle (2, -1, -1), (1, 1, -2) \rangle = 3 = \frac12 \cdot 6$. The shadow is the convex hull of these points, a regular hexagon of side $\sqrt{2/3}$. Its area is $\frac{3\sqrt3}{2} \cdot \frac23 = \sqrt3$.
+The corners $0$ and $(1, 1, 1)$ both go to $0$, the centre of the shadow. The corner $e_1$ goes to $e_1 - \frac13(1, 1, 1) = \frac13(2, -1, -1)$, a vector of length $\sqrt{2/3}$. The six other corners give the vectors $\frac13(2, -1, -1)$, $\frac13(1, 1, -2)$ and their images under the permutations and $-I$. Each has the length $\sqrt{2/3}$, and neighbours have the angle $60^\circ$, since $\langle (2, -1, -1), (1, 1, -2) \rangle = 3 = \frac12 \cdot 6$. The shadow is the convex hull of these points, a regular hexagon of side $\sqrt{2/3}$. Its area is $\frac{3\sqrt3}{2} \cdot \frac23 = \sqrt3$.
 :::
 
 ::: solution exr:mnkp-blaschke-plane
@@ -59,7 +59,7 @@ So $|P | v^\perp|_{n-1} = \sum_{i \in I_+} a_i \langle u_i, v \rangle$. The same
 
 *The exact body.* The normals $\pm e_1$ and four normals in $e_1^\perp$ suggest a prism of length $\ell$ along $e_1$ over a polygon $Q$ in the plane of $x_2$ and $x_3$. The facets $\pm e_1$ are copies of $Q$, so $\operatorname{area}(Q) = 2$. A side facet has the area $\ell$ times an edge of $Q$. So $Q$ has the edges $4/\ell$, $1/\ell$, $4/\ell$, $5/\ell$ with the normals $e_2$, $-e_2$, $e_3$ and $w = (-0.6, -0.8)$ in this plane. This is a right trapezoid. Its top has the width $4/\ell$, its sides have the heights $4/\ell$ and $1/\ell$, and its slanted bottom falls by $0.6 \cdot 5/\ell = 3/\ell$ over the width $0.8 \cdot 5/\ell = 4/\ell$. So $\operatorname{area}(Q) = \frac{4}{\ell} \cdot \frac12 \big( \frac{4}{\ell} + \frac{1}{\ell} \big) = 10/\ell^2$, and $\ell = \sqrt5$. The prism has all six facets with the right areas, and by @thm:mnkp-polytopes it is the solution, up to a translation. Its volume is $2\sqrt5 \approx 4.472135955$.
 
-*The program.* `Solve` starts at $h_i = 1 / \sum_j a_j$ and takes the steps of Section 11.4 along the projected gradient `g`. The main loop below accepts a step if the volume grows, and then makes the next step $1.5$ times longer. It halves the step if not. After the loop `Solve` applies the dilation of the proof.
+*The program.* `Solve` starts at $h_i = 1 / \sum_j a_j$ and takes the steps of Section 11.4 along the projected gradient `g`. The main loop below accepts a step if the volume grows, and then makes the next step $1.5$ times longer. It halves the step if not. After the loop `Solve` applies the dilation of the proof. In the listing, `u` and `a` are the normals and the areas, `m` is the number of normals and `aa` is $\langle a, a \rangle$. The slice `h` holds the support numbers, `steps` is the number of steps, and `Cut(u, h)` returns the volume of $P(h)$ and its facet areas.
 
 ```go file=examples/G26/minkowski/minkowski.go region=solve
 vol, f := Cut(u, h)
@@ -104,7 +104,7 @@ since $C = [0, e_1] + [0, e_2] + [0, e_3]$. Fix a convex body $L$, let $E = e_1^
 $$ 3 V(\alpha B + \beta L, \alpha B + \beta L, [0, e_1]) = \operatorname{area}(\alpha D + \beta L') . $$
 Both sides are polynomials in $\alpha$ and $\beta$ (@thm:mixv-rules and @thm:mixv-polynomial in the plane $E$). The terms in $\alpha\beta$ give $6 V(B, L, [0, e_1]) = 2 V_E(D, L')$, where $V_E$ is the mixed area in $E$. By @eq:mixv-area-measure in $E$ and @prop:mixv-ball-measure, $2 V_E(D, L') = \int h_{L'} \, d\lambda_1$, and $h_{L'} = h_L$ on $E$ by part 5 of @prop:cbod-support-rules. So
 $$ 3 V([0, e_1], B, L) = \frac12 \int h_L \, d\lambda_1 \quad \text{for every convex body } L . $$
-By the uniqueness in part 1 of @thm:mixv-area-measure, $S([0, e_1], B, \cdot) = \frac12 \lambda_1$. With the same result for $e_2$ and $e_3$,
+By the uniqueness in part 1 of @thm:mixv-area-measure, $S([0, e_1], B, \cdot) = \frac12 \lambda_1$. With the same result for $e_2$ and $e_3$, we get for $t > 0$
 $$ S_{C + tB} = S_C + t(\lambda_1 + \lambda_2 + \lambda_3) + t^2 \sigma \ne S_C + t^2 \sigma = S_C + S_{tB} . $$
 The mass is $6 + 6\pi t + 4\pi t^2$, the derivative of $\operatorname{vol}(C + tB) = 1 + 6t + 3\pi t^2 + \frac43 \pi t^3$, as @thm:mixv-steiner says. The term $6\pi t$ comes from the twelve quarter cylinders along the edges of $C$.
 :::
@@ -199,7 +199,7 @@ Put $L = B$. Then $\Pi B = \kappa_{n-1} B$, and part 1 of @prop:mnkp-area-measur
 ::: solution exr:mnkp-continuity
 *A centre that moves with the body.* For a convex body $L$ put $s(L) = \frac{1}{\kappa_n} \int h_L(u) \, u \, d\sigma(u)$. By @prop:cvar-gaussian and @thm:cvar-polar, $\int y_i y_j e^{-|y|^2} dy$ is $0$ for $i \ne j$ and $\frac12 \pi^{n/2}$ for $i = j$, and it equals $\frac12 \Gamma(\frac n2 + 1) \int u_i u_j \, d\sigma$. So $\int \langle x, u \rangle u \, d\sigma(u) = \kappa_n x$, and $s(L + x) = s(L) + x$ by part 2 of @prop:cbod-support-rules. Also $|s(L) - s(L')| \le n \max_{S^{n-1}} |h_L - h_{L'}|$, so $s$ is continuous (@prop:cbod-metric). After a translation of $K$ we take $s(K) = 0$, and we put $L_i = K_i - s(K_i)$. We show $L_i \to K$.
 
-*A bound.* With $f = 1$, $S_{K_i}(S^{n-1}) \to S_K(S^{n-1})$, so the masses are at most a number $m$. Let $f_v(u) = \langle u, v \rangle_+$ and $c = \min_v \int f_v \, dS_K$, which is positive by part 5 of @prop:mnkp-area-measure. Since $|f_v - f_{v'}| \le |v - v'|$, a finite $\delta$-net of the sphere with $\delta = c/(8m)$ and the weak convergence give $\int f_v \, dS_{K_i} \ge c/2$ for all $v$ and all large $i$. Let $x, y \in K_i$, $x \ne y$, and $v = (x - y)/|x - y|$. Then $h_{K_i}(u) - \langle y, u \rangle \ge |x - y| f_v(u)$, and the integral of the left side against $S_{K_i}$ is $n \operatorname{vol}(K_i)$, by parts 1 and 2 of @prop:mnkp-area-measure. As in Step 2 of the proof of @thm:mnkp-general, the volumes are bounded, so the diameters of the $K_i$ are at most some $D$. Choose $p_i \in K_i$. Then $|h_{K_i - p_i}| \le D$ on the sphere, so $|s(K_i) - p_i| \le nD$, and $L_i \subseteq (n + 1) D B$.
+*A bound.* With $f = 1$, $S_{K_i}(S^{n-1}) \to S_K(S^{n-1})$, so the masses are at most a number $m$. Let $f_v(u) = \langle u, v \rangle_+$ and $c = \min_v \int f_v \, dS_K$, which is positive by part 5 of @prop:mnkp-area-measure. Since $|f_v - f_{v'}| \le |v - v'|$, a finite $\delta$-net of the sphere with $\delta = c/(8m)$ and the weak convergence give $\int f_v \, dS_{K_i} \ge c/2$ for all $v$ and all large $i$. Let $x, y \in K_i$, $x \ne y$, and $v = (x - y)/|x - y|$. Then $h_{K_i}(u) - \langle y, u \rangle \ge |x - y| f_v(u)$, and the integral of the left side against $S_{K_i}$ is $n \operatorname{vol}(K_i)$, by parts 1 and 2 of @prop:mnkp-area-measure. As in Step 2 of the proof of @thm:mnkp-general, the volumes are bounded, so the diameters of the $K_i$ are at most some $D$ for all large $i$. Choose $p_i \in K_i$. Then $|h_{K_i - p_i}| \le D$ on the sphere, so $|s(K_i) - p_i| \le nD$, and $L_i \subseteq (n + 1) D B$ for these $i$.
 
 *The limit.* Take a subsequence of $(L_i)$. By @thm:cbod-blaschke, a further subsequence converges to a body $M$. By part 5 of @thm:mixv-area-measure, $S_{L_i} \to S_M$ along it, and $S_{L_i} = S_{K_i} \to S_K$. So $S_M = S_K$ by @thm:rmk-riesz and @thm:rmk-regular. Then $M$ has interior points by part 7 of @prop:mnkp-area-measure, and $M = K + t$ by @thm:mnkp-uniqueness. By continuity, $s(M) = \lim s(L_i) = 0$, and $s(M) = s(K) + t = t$. So $M = K$. Each subsequence of $(L_i)$ has a further subsequence that converges to $K$, so $L_i \to K$. For the given body, before the translation, $x_i = s(K) - s(K_i)$ works.
 :::
@@ -232,7 +232,7 @@ The proof uses $p \ne n$ in the last display: for $p = n$ the exponent is $0$ an
 
 ::: answer chk:mnkp-opening
 
-1. The edges are $J(2, 0) = (0, 2)$, $J(0, 1) = (-1, 0)$ and $J(-2, -1) = (1, -2)$, so the corners are $(0, 0)$, $(0, 2)$ and $(-1, 2)$. The area is $1$, and $S_P = 2\delta_{e_1} + \delta_{e_2} + \sqrt5 \, \delta_w$ with $w = (-2, -1)/\sqrt5$.
+1. The edges are the three vectors, so the corners are $(0, 0)$, $(2, 0)$ and $(2, 1)$. The area is $1$. The outer normals $J e_k / |e_k|$ are $-e_2$, $e_1$ and $w = (-1, 2)/\sqrt5$. So $S_P = 2\delta_{-e_2} + \delta_{e_1} + \sqrt5 \, \delta_w$. Check: $2(0, -1) + (1, 0) + (-1, 2) = 0$.
 2. Three vectors with the sum $0$ lie in the plane of two of them. So they do not span $\mathbb{R}^3$, and a polytope with interior points needs normals that span the space.
 3. Three facets have the area $\frac12$ and the normals $-e_i$, and one facet has the area $\frac{\sqrt3}{2}$ and the normal $(1, 1, 1)/\sqrt3$. The sum is $-\frac12(1, 1, 1) + \frac12 (1, 1, 1) = 0$.
 :::

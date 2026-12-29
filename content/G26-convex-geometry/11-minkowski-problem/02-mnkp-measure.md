@@ -59,7 +59,7 @@ For two bodies $K$ and $L$, the measure $S_{K + L}$ is in general not $S_K + S_L
 
 ## What the measure does not see
 
-The measure $S_K$ does not change under translations. Part 4 says more: it changes under rotations in the same way as the body. So it can at best determine the body up to a translation, and Section 11.3 proves that it does so for bodies with interior points. For flat bodies it determines little: by part 6, a square and a disc of the same area in one plane of $\mathbb{R}^3$ have the same measure. The disc has $S_D = \pi(\delta_{e_3} + \delta_{-e_3})$, and so has the square of side $\sqrt\pi$ in the same plane.
+The measure $S_K$ does not change under translations. Part 4 says more: it changes under rotations in the same way as the body. So it can at best determine the body up to a translation, and Section 11.3 proves that it does so for bodies with interior points. For flat bodies it determines little: by part 6, a square and a disc of the same area in one plane of $\mathbb{R}^3$ have the same measure. The disc of radius $1$ has $S_D = \pi(\delta_{e_3} + \delta_{-e_3})$, and so has the square of side $\sqrt\pi$ in the same plane.
 
 ::: check chk:mnkp-measure
 
