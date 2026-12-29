@@ -23483,3 +23483,36 @@ symbols:
     meaning: the Vámos matroid
     concept: vamos-matroid
     volume: D13
+  # F10 Topos Theory, Chapter 9
+  - latex: '\mathrm{Sv}(R)'
+    meaning: 'the formula that says that R, of type P(Y \times Z), is single-valued'
+    concept: internal-continuum-hypothesis
+    volume: F10
+  - latex: '\mathrm{C}(X)'
+    meaning: 'the formula that says that X, of type PPN, is the image of a partial map from N; \mathrm{D}(X) says that X \times N maps onto PN'
+    concept: internal-continuum-hypothesis
+    volume: F10
+  - latex: '\mathsf{ICH}'
+    meaning: 'the continuum hypothesis in a topos, \forall X \colon PPN \, (\mathrm{C}(X) \vee \mathrm{D}(X))'
+    concept: internal-continuum-hypothesis
+    volume: F10
+  - latex: '\mathsf{Sh}_{\neg\neg}(P)'
+    meaning: 'the sheaves on a poset P for the dense topology'
+    concept: cohen-topos
+    volume: F10
+  - latex: '\hat{S}'
+    meaning: 'the constant sheaf L(S) = \mathbf{a} \Delta S on a poset with the dense topology; \hat{s} is its global element at s \in S'
+    concept: constant-sheaf-on-site
+    volume: F10
+  - latex: '\mathcal{E}_{\mathcal{F}}'
+    meaning: 'the filterquotient of a topos \mathcal{E} by a filter \mathcal{F} of \operatorname{Sub}(1)'
+    concept: filterquotient
+    volume: F10
+  - latex: '[U, f]'
+    meaning: 'the class of a map f \colon U \times X \to Y with U \in \mathcal{F}, a map X \to Y of \mathcal{E}_{\mathcal{F}}'
+    concept: filterquotient
+    volume: F10
+  - latex: '\sigma_{\mathsf{ICH}}'
+    meaning: 'the first-order sentence about a model of ETCS that reads \mathsf{ICH} over global elements'
+    concept: internal-continuum-hypothesis
+    volume: F10

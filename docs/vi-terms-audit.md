@@ -7543,7 +7543,7 @@ Words that need a choice:
 | partial map; injective object; evaluation (map) | ánh xạ bộ phận, after hàm bộ phận; vật nội xạ; phép lấy giá trị, as in F6 Chapter 6 |
 | axiom of replacement; bounded comprehension; proper class | tiên đề thay thế; tiên đề tách bị chặn, after tiên đề tách of F3; lớp thực sự |
 | filterquotient (Chapter 5 notes) | thương của topos theo bộ lọc (filterquotient) at the first use, no firm source |
-| force; hold at a stage; fail (of a formula at a stage) | cưỡng bức, after phương pháp cưỡng bức of F3 and the Kripke forcing of F7; đúng tại; không đúng (Chapter 6) |
+| force; hold at a stage; fail (of a formula at a stage) | cưỡng bức, after F9 and the Kripke forcing of F7; đúng tại; không đúng (Chapter 6) |
 | valid (in a topos); true; derivable; provable | hằng đúng, after hằng đúng logic of F2, here for one topos; đúng; suy dẫn được; chứng minh được |
 | clause (of the Kripke-Joyal theorem); stable and local | mục, as in 5.21 (F9 has điều khoản); ổn định và địa phương |
 | type; sort; term; witness | kiểu; loại, as in loại rỗng above; hạng thức, as in F2; nhân chứng, as in F2 |
@@ -7589,6 +7589,30 @@ Words that need a choice:
 | complete graph; subterminal graph; sizes (of a graph) | đồ thị đầy đủ; đồ thị dưới cuối; kích thước |
 | measure zero; swap (map) | độ đo không; phép đổi chỗ |
 | proceedings (of a conference) | kỷ yếu hội nghị |
+| Cohen poset; collapse poset | tập sắp thứ tự bộ phận Cohen; tập sắp thứ tự bộ phận làm sụp, as tập sắp thứ tự bộ phận in F10 (F9 keeps poset làm sụp bản số) |
+| generic set (of the Cohen topos) | tập generic, after vật con generic |
+| place (of a condition); domain (of a partial function); defined at | vị trí; miền xác định; xác định tại |
+| countable chain condition; countable (finite sets count) | điều kiện xích đếm được, as in F9; đếm được |
+| onto; into (of a map) | lên; vào, as in ánh xạ từ $A$ lên $B$ |
+| decide (a statement); decide whether (in an exercise) | quyết định; xác định xem, so that quyết định stays for conditions |
+| the two conditions of $\mathsf{ICH}$ in $\mathsf{Set}$; dense condition (a requirement) | tính chất; yêu cầu trù mật, so that điều kiện stays for forcing conditions |
+| strictly between; keeps apart | nằm thực sự giữa; giữ khác nhau |
+| constant type; sentence; sequent | kiểu hằng; câu; dãy suy diễn |
+| externally; internally (seen from) | nhìn từ bên ngoài; nhìn từ bên trong |
+| filled node; hollow node; grey node | nút tô đặc; nút để trống; nút xám |
+| bit mask; cell | mặt nạ bit; ô |
+| item 1 after (a theorem) | phần 1 của danh sách sau, a phrase |
+| $\sigma$-closed; collapse (verb) | $\sigma$-đóng; làm sụp, after topos làm sụp |
+| directed poset; transition map | tập sắp thứ tự bộ phận định hướng, after tập định hướng; ánh xạ chuyển tiếp |
+| pairing (of maps); quotient poset | phép ghép cặp; tập sắp thứ tự bộ phận thương |
+| map of Heyting algebras; Heyting identity | đồng cấu đại số Heyting, after đồng cấu đại số Boole; đẳng thức Heyting |
+| numeral | hạng thức số, after hạng thức (term) |
+| ultraproduct; proper (filter) | siêu tích, as in A14 and F8; thực sự, as lọc thực sự |
+| Tarski reading; sort (of a language); full subcategory | cách đọc Tarski; loại; phạm trù con đầy đủ |
+| forcing (the method); iterated forcing; Boolean-valued model | phương pháp forcing; forcing lặp; mô hình giá trị Boole, as in F9, while cưỡng bức stays for the verb and the relation |
+| independent of; dictionary (a table) | độc lập với; bảng đối chiếu |
+| set with an endomap; reverse inclusion; definable | tập có một ánh xạ vào chính nó, a phrase; phép bao hàm ngược; định nghĩa được |
+| measurable (set of reals) | đo được |
 
 The concepts that F10 homes, by chapter:
 

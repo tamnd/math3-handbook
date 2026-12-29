@@ -10190,3 +10190,58 @@
     vi: bổ đề làm phẳng
   home: F11/06-higher-inductive-types/07-hits-flattening
   prerequisites: [homotopy-pushout-type, sigma-type, univalence-axiom]
+# F10 Topos Theory, Chapter 9
+- id: internal-continuum-hypothesis
+  term:
+    en: continuum hypothesis in a topos
+    vi: giả thuyết continuum trong topos
+  forms:
+    en: [internal continuum hypothesis]
+    vi: [giả thuyết continuum nội tại]
+  home: F10/09-cohen-topos/02-cotp-statement
+  prerequisites: [continuum-hypothesis, internal-language-of-topos, natural-numbers-object]
+- id: cohen-topos
+  term:
+    en: Cohen topos
+    vi: topos Cohen
+  forms:
+    en: [Cohen toposes]
+    vi: [các topos Cohen]
+  home: F10/09-cohen-topos/03-cotp-topos
+  prerequisites: [double-negation-topology, dense-topology, partial-function]
+- id: constant-sheaf-on-site
+  term:
+    en: constant sheaf on a site
+    vi: bó hằng trên site
+  forms:
+    en: [constant sheaves on a site]
+    vi: [các bó hằng trên site]
+  home: F10/09-cohen-topos/03-cotp-topos
+  prerequisites: [sheafification, grothendieck-topos]
+- id: generic-subobject
+  term:
+    en: generic subobject
+    vi: vật con generic
+  forms:
+    en: [generic subobjects]
+    vi: [các vật con generic]
+  home: F10/09-cohen-topos/04-cotp-generic
+  prerequisites: [cohen-topos, power-object, generic-filter]
+- id: collapse-topos
+  term:
+    en: collapse topos
+    vi: topos làm sụp
+  forms:
+    en: [collapse toposes]
+    vi: [các topos làm sụp]
+  home: F10/09-cohen-topos/07-cotp-collapse
+  prerequisites: [double-negation-topology, partial-function, cohen-topos]
+- id: filterquotient
+  term:
+    en: filterquotient of a topos
+    vi: thương của topos theo bộ lọc
+  forms:
+    en: [filterquotient, filterquotients]
+    vi: [các thương của topos theo bộ lọc]
+  home: F10/09-cohen-topos/08-cotp-filterquotient
+  prerequisites: [elementary-topos, logical-functor, boolean-filter]
