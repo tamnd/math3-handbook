@@ -989,6 +989,8 @@ symbols:
         meaning: 'a tangential Cauchy-Riemann field on a real hypersurface'
       - scope: N24/12-numerical-methods
         meaning: 'the inverse of I - K, and in the section on the fast method the last level of the tree'
+      - scope: F10/04-giraud
+        meaning: the left adjoint of Phi in Giraud's theorem, which glues a sheaf from generators
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -12698,6 +12700,8 @@ symbols:
         meaning: 'the action of a loop x, the integral of \lambda along x minus the integral of K(x(t)), as \Phi(x)'
       - scope: N24/11-index-theorems
         meaning: 'the operator \mathcal{F}^{-1}U from H^2 onto L^2(0, \infty)'
+      - scope: F10/04-giraud
+        meaning: the functor X -> \mathcal{E}(-, X) from a topos into sheaves on the site of a generating set
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -21209,6 +21213,9 @@ symbols:
   - latex: 'J_F'
     meaning: 'the determinant of the real derivative of a map F'
     volume: N15
+    local:
+      - scope: F10/04-giraud
+        meaning: 'the topology on \operatorname{el} F that comes from a topology on the site of a presheaf F'
   # N15 Several Complex Variables, Chapter 7
   - latex: '\mathfrak{m}_n'
     meaning: 'the maximal ideal of \mathcal{O}_n, the germs at 0 with the value 0'
@@ -22243,4 +22250,16 @@ symbols:
   - latex: 'J_{\mathcal{D}}'
     meaning: 'the topology induced on a dense full subcategory \mathcal{D} of a site'
     concept: dense-subsite
+    volume: F10
+  # F10 Topos Theory, Chapter 4
+  - latex: '\mathcal{C}_{\mathcal{G}}'
+    meaning: 'the full subcategory of a category on a generating set \mathcal{G}'
+    concept: generating-set-of-objects
+    volume: F10
+  - latex: 'J_{\mathcal{G}}'
+    meaning: 'the topology of the jointly epic sieves on \mathcal{C}_{\mathcal{G}}'
+    concept: giraud-theorem
+    volume: F10
+  - latex: '\mathsf{CHaus}'
+    meaning: the category of the compact Hausdorff spaces and the continuous maps
     volume: F10

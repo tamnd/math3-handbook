@@ -7474,6 +7474,18 @@ Words that need a choice:
 | basic open set; common refinement; open and closed | tập mở cơ sở; phủ chung mịn hơn cả hai; vừa mở vừa đóng |
 | pattern of equalities; chain of generating steps | mẫu đẳng thức; xích các bước sinh |
 | the sieve on which two elements agree | sàng mà trên đó chúng trùng nhau, a phrase and no term |
+| sum (Giraud's word for a coproduct); summand; split the domain | tổng, as for the sum of sets; hạng tử; chia nguồn |
+| disjoint and stable; strict initial object | rời và ổn định, after ổn định qua kéo lùi; vật đầu ngặt, as in dừng ngặt and monoidal ngặt |
+| jointly epic; generator; generate; separating set | toàn cấu đồng thời, after toàn ánh đồng thời; vật sinh; sinh, after vật sinh xạ ảnh; tập tách, after tập đối tách |
+| subterminal object | vật dưới cuối (subterminal), no firm source, after dưới chính tắc |
+| presentation; present; relations (of a presentation) | phép trình bày; trình bày; các quan hệ |
+| test; pass; fail (a test); fail (a condition) | phép thử; đạt; không đạt; không thỏa mãn |
+| triple; tuple; structure map | bộ ba; bộ; ánh xạ cấu trúc |
+| gluing data; gluing rule; lift (of an arc) | dữ liệu dán; quy tắc dán; cung nâng |
+| one to one; test maps; equality relation | đơn ánh; các ánh xạ thử; quan hệ bằng nhau |
+| first half of (G4); sheaves are exact | nửa đầu của (G4); các bó là khớp |
+| finitary extensive category; universal (in the sense of SGA 4) | phạm trù mở rộng hữu hạn (finitary extensive), no firm source, after có tính mở rộng; phổ dụng |
+| non-examples; down-set | phản ví dụ; tập dưới, as in Chapter 2 |
 
 The concepts that F10 homes, by chapter:
 

@@ -1,0 +1,6 @@
+# The labels of figs/F10/f10-gira-presentation.py in Vietnamese.
+'(a)~$A$: 9 vertices, 3 edges': '(a)~$A$: 9 đỉnh, 3 cạnh'
+'(b)~$B$: 6 relations': '(b)~$B$: 6 quan hệ'
+'(c)~the quotient: 3 vertices, 3 edges': '(c)~thương: 3 đỉnh, 3 cạnh'
+alt:
+  f10-gira-presentation: "Ba hình. Trong hình thứ nhất, ba chấm đơn lẻ nằm ở ba góc của một tam giác, và ba mũi tên rời nhau, mỗi mũi tên có một chấm ở cả hai đầu, nằm bên ngoài ba cạnh. Trong hình thứ hai, cùng các mảnh ấy hiện ra với sáu đường nét đứt, mỗi đường đi từ một đầu của một mũi tên đến chấm ở góc gần nhất. Trong hình thứ ba là một tam giác có ba chấm và ba mũi tên."

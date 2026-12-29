@@ -9334,3 +9334,86 @@
     vi: [các G-tập liên tục, tác động liên tục]
   home: F10/03-sheaves-sites/09-shfs-continuous-actions
   prerequisites: [topological-group, group-action, stabilizer]
+# F10 Topos Theory, Chapter 4
+- id: disjoint-coproduct
+  term:
+    en: disjoint coproduct
+    vi: đối tích rời
+  forms:
+    en: [disjoint coproducts, disjoint and stable coproducts, disjoint sum]
+    vi: [các đối tích rời]
+  home: F10/04-giraud/02-gira-sums
+  prerequisites: [coproduct, monomorphism, initial-object, pullback-square]
+  mathlib: CategoryTheory.Limits.CoproductDisjoint
+- id: kernel-pair
+  term:
+    en: kernel pair
+    vi: cặp hạt nhân
+  forms:
+    en: [kernel pairs]
+    vi: [các cặp hạt nhân]
+  home: F10/04-giraud/03-gira-quotients
+  prerequisites: [pullback-square]
+  mathlib: CategoryTheory.IsKernelPair
+- id: internal-equivalence-relation
+  term:
+    en: internal equivalence relation
+    vi: quan hệ tương đương nội tại
+  forms:
+    en: [internal equivalence relations]
+    vi: [các quan hệ tương đương nội tại]
+  home: F10/04-giraud/03-gira-quotients
+  prerequisites: [equivalence-relation, monomorphism, pullback-square]
+- id: effective-equivalence-relation
+  term:
+    en: effective equivalence relation
+    vi: quan hệ tương đương hữu hiệu
+  forms:
+    en: [effective equivalence relations, effective]
+    vi: [các quan hệ tương đương hữu hiệu]
+  home: F10/04-giraud/03-gira-quotients
+  prerequisites: [internal-equivalence-relation, kernel-pair]
+- id: effective-epimorphism
+  term:
+    en: effective epimorphism
+    vi: toàn cấu hữu hiệu
+  forms:
+    en: [effective epimorphisms, effective epi]
+    vi: [các toàn cấu hữu hiệu]
+  home: F10/04-giraud/03-gira-quotients
+  prerequisites: [kernel-pair, coequalizer, epimorphism]
+  mathlib: CategoryTheory.EffectiveEpi
+- id: generating-set-of-objects
+  term:
+    en: generating set of objects
+    vi: tập sinh các vật
+  forms:
+    en: [generating set, generating sets, generators of a category]
+    vi: [các tập sinh]
+  home: F10/04-giraud/04-gira-generators
+  prerequisites: [category, coproduct, epimorphism]
+  mathlib: CategoryTheory.ObjectProperty.IsSeparating
+- id: giraud-theorem
+  term:
+    en: Giraud's theorem
+    vi: định lý Giraud
+  home: F10/04-giraud/05-gira-site
+  prerequisites: [grothendieck-topos, disjoint-coproduct, effective-equivalence-relation, effective-epimorphism, generating-set-of-objects]
+- id: localic-topos
+  term:
+    en: localic topos
+    vi: topos locale
+  forms:
+    en: [localic toposes, localic]
+    vi: [các topos locale]
+  home: F10/04-giraud/08-gira-localic
+  prerequisites: [grothendieck-topos, frame-lattice]
+- id: pretopos
+  term:
+    en: pretopos
+    vi: tiền topos
+  forms:
+    en: [pretoposes]
+    vi: [các tiền topos]
+  home: F10/04-giraud/09-gira-non-examples
+  prerequisites: [disjoint-coproduct, effective-equivalence-relation, effective-epimorphism]
