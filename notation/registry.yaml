@@ -1716,6 +1716,8 @@ symbols:
         meaning: the secret point of the setup, which must be destroyed
       - scope: D15/04-fingerprints-identity-testing
         meaning: 'the size of a circuit, its number of gates'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the number of bits of the state'
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -7423,6 +7425,8 @@ symbols:
         meaning: 'the Hamiltonian of a control problem, as H(x, p, A)'
       - scope: C17/07-polyhedra-complexity
         meaning: 'Hoffman''s number of a matrix A, as H(A)'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the binary entropy $-\alpha\log_2\alpha - (1-\alpha)\log_2(1-\alpha)$'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -7892,6 +7896,8 @@ symbols:
         concept: pseudoholomorphic-curve
       - scope: G14/11-characteristic-p
         meaning: 'the function with G(y) = y^p + p u(y) for a lift of Frobenius G'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the number of bits u of the field F_q, q = 2^u, of the AMS sketch'
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -8107,6 +8113,8 @@ symbols:
         meaning: 'the coefficient of x^{p-1} in f(x)^{(p-1)/2} for a cubic curve y^2 = f(x), the Hasse coefficient'
       - scope: D15/03-randomized-hashing
         meaning: 'the number c = m/n of bits per key'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the copies in one mean'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -8345,6 +8353,8 @@ symbols:
       - scope: D13/07-order-complexes
         meaning: 'the number of faces of dimension $i$ of a complex'
         concept: reduced-euler-characteristic
+      - scope: D15/06-streaming-sketches
+        meaning: 'the frequency of the item i in a stream, the number of times it occurs'
   - latex: 'A_k'
     meaning: the truncated SVD of rank k of a matrix A
     concept: truncated-svd
@@ -9767,6 +9777,8 @@ symbols:
         meaning: 'the operator e^\varphi \partial e^{-\varphi} on functions of one complex variable'
       - scope: D9/09-invariance-principle
         meaning: '9^k times the sum of the squares of the influences of a multilinear polynomial'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the failure probability'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -10855,6 +10867,8 @@ symbols:
         meaning: 'the surplus of the slope over \pi, with \pi + \varepsilon < m'
       - scope: D15/03-randomized-hashing
         meaning: 'the margin in r \ge (1 + \varepsilon)n, or the false positive rate of a filter'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the relative or additive error'
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -12732,6 +12746,8 @@ symbols:
       - scope: A15/06-frobenius-groups
         meaning: 'the kernel of a Frobenius group, or the normal subgroup in the theorem of Frobenius and Wielandt'
         concept: frobenius-kernel
+      - scope: D15/06-streaming-sketches
+        meaning: 'the length of a plain stream'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -13565,6 +13581,8 @@ symbols:
         meaning: 'the quotient of Goemans and Williamson, the cut probability arccos(rho)/pi over (1 - rho)/2, as q(rho)'
       - scope: D15/03-randomized-hashing
         meaning: 'the ratio q = n/r of keys to cells of one table'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the size 2^u of the finite field of the AMS sketch'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -13954,6 +13972,8 @@ symbols:
         meaning: 'the number of empty bins'
       - scope: D13/09-geometric-lattices
         meaning: 'the matrix with Z_{xy} = 1 if x \vee y = \hat{1} and Z_{xy} = 0 otherwise'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the AMS counter $\sum_i s_i f_i$'
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -14951,6 +14971,8 @@ symbols:
         meaning: 'the largest size of a set, and in Section 10.6 the number of different ends'
       - scope: D15/03-randomized-hashing
         meaning: 'the number of functions of a Bloom filter'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the number of counters of Misra-Gries, or of values kept by the sketch of @def:skch-kmv'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -14962,6 +14984,8 @@ symbols:
         meaning: 'the number of bytes of a hash value of SLH-DSA; also the degree of X^n + 1 and the length of a code'
       - scope: N24/05-boundary-integral-equations
         meaning: 'the outer unit normal of the closed curve \Gamma, as n(y)'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the number of possible items, $[n] = \{1, \dots, n\}$'
   # D4 Probabilistic Method, Chapter 10
   - latex: '\operatorname{disc}(.)'
     meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
@@ -15058,6 +15082,8 @@ symbols:
         meaning: 'the number of layers of the hypertree of SLH-DSA; also the number of low bits of t that ML-DSA drops'
       - scope: N24/11-index-theorems
         meaning: 'the function a - b of a singular integral equation'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the depth of a sketch, its number of rows'
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -15097,6 +15123,8 @@ symbols:
         meaning: 'a vector with independent standard normal entries'
       - scope: N23/11-mellin-and-hankel
         meaning: 'the base function of a harmonic sum'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the number of means'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -15182,6 +15210,8 @@ symbols:
         meaning: 'the largest number of sets with a common element'
       - scope: G16/10-non-squeezing
         meaning: 'the function of q that extends m - H, with the slope \pi + \varepsilon far away'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the frequency vector and the count of the item $i$'
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -15740,6 +15770,8 @@ symbols:
     local:
       - scope: C1/05-trigonometric-fft
         meaning: 'the unscaled discrete Fourier transform sum_j f_j omega^(-jk) of the samples'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the frequency moment $\sum_i f_i^k$; $F_0$ counts the items with $f_i \ne 0$'
   - latex: '\Phi_f'
     macro: '\Phi_f'
     meaning: the Feistel round (L, R) -> (R, L xor f(R)) with the round function f
@@ -16029,6 +16061,8 @@ symbols:
         meaning: the width of a box
       - scope: C9/08-digital-signatures
         meaning: 'the base of the Winternitz chains'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the width of a sketch, the number of counters in one row'
   - latex: 'X_l'
     meaning: the location of an error
     concept: error-locator-polynomial
@@ -18670,6 +18704,9 @@ symbols:
     meaning: 'the space SL(n, R)/SL(n, Z) of the lattices of covolume 1 in R^n'
     concept: space-of-lattices
     volume: G12
+    local:
+      - scope: D15/06-streaming-sketches
+        meaning: 'the state of the Morris counter after $n$ items'
   - latex: '\mathfrak{S}'
     meaning: 'the Siegel set of SL(n, R)'
     concept: siegel-set
@@ -21879,6 +21916,8 @@ symbols:
         meaning: 'the simple reflection of the simple root \alpha_i'
       - scope: C7/11-semidefinite
         meaning: 'the weighted sum of the vectors of the neighbors of the vertex i'
+      - scope: D15/06-streaming-sketches
+        meaning: 'the random sign of the item $i$'
   - latex: 'M_\Delta'
     meaning: 'the symplectic toric manifold that Delzant constructs from the polytope \Delta'
     concept: symplectic-toric-manifold

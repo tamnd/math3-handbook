@@ -8192,6 +8192,60 @@
     vi: thuật toán RNC tìm cặp ghép
   home: D15/04-fingerprints-identity-testing/07-fing-mvv
   prerequisites: [isolation-lemma, tutte-matrix, edmonds-matrix, cofactor, las-vegas-algorithm]
+- id: streaming-model
+  term:
+    en: streaming model
+    vi: mô hình luồng dữ liệu
+  home: D15/06-streaming-sketches/02-skch-model
+  prerequisites: [randomized-algorithm, frequency]
+- id: frequency-moment
+  term:
+    en: frequency moment
+    vi: mômen tần số
+  home: D15/06-streaming-sketches/02-skch-model
+  prerequisites: [streaming-model, lp-norm]
+- id: ams-sketch
+  term:
+    en: AMS sketch
+    vi: bản phác AMS
+  home: D15/06-streaming-sketches/03-skch-ams
+  prerequisites: [frequency-moment, strongly-universal-hashing, finite-field, variance, median-trick]
+- id: count-min-sketch
+  term:
+    en: Count-Min sketch
+    vi: bản phác Count-Min
+  home: D15/06-streaming-sketches/04-skch-count-min
+  prerequisites: [streaming-model, universal-hashing]
+- id: count-sketch
+  term:
+    en: Count Sketch
+    vi: bản phác Count Sketch
+  home: D15/06-streaming-sketches/04-skch-count-min
+  prerequisites: [count-min-sketch, pairwise-independent, median-trick, euclidean-norm]
+- id: heavy-hitter
+  term:
+    en: heavy hitter
+    vi: phần tử xuất hiện nhiều
+  home: D15/06-streaming-sketches/05-skch-misra-gries
+  prerequisites: [streaming-model, frequency]
+- id: misra-gries-summary
+  term:
+    en: Misra-Gries summary
+    vi: bản tóm tắt Misra-Gries
+  home: D15/06-streaming-sketches/05-skch-misra-gries
+  prerequisites: [heavy-hitter]
+- id: distinct-elements-estimator
+  term:
+    en: distinct elements estimator
+    vi: bộ ước lượng số phần tử phân biệt
+  home: D15/06-streaming-sketches/06-skch-distinct
+  prerequisites: [frequency-moment, order-statistic, beta-distribution, hash-function]
+- id: morris-counter
+  term:
+    en: Morris counter
+    vi: bộ đếm Morris
+  home: D15/06-streaming-sketches/07-skch-morris
+  prerequisites: [streaming-model, expectation, variance, markov-chain]
 - id: order-dimension
   term:
     en: dimension of a poset
