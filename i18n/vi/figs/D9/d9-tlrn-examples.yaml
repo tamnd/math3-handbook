@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-tlrn-examples.py in Vietnamese.
+alt:
+  d9-tlrn-examples: "Một đồ thị có mười một cột, với nhãn là tập rỗng và các tập {1} đến {10}. Trong mỗi cột, một chấm là ước lượng, và một đoạn thẳng đứng dài 0.38 đi qua chấm đó. Một đoạn nằm ngang ngắn trong mỗi cột là hệ số chính xác: 0 cho tập rỗng, khoảng 0.49 cho {1}, và khoảng 0.22 cho chín tập còn lại. Mỗi đoạn ngắn đều cắt đoạn thẳng đứng của nó."
