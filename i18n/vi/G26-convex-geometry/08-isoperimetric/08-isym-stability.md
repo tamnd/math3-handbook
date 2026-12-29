@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Theo @thm:isym-isoperimetric, $\delta(K) = 0$ chỉ xảy ra với các hình cầu. Trong mặt phẳng, bất đẳng thức Bonnesen nói nhiều hơn: một độ hụt nhỏ buộc $R - r$ phải nhỏ. Mục này phát biểu một kết quả loại này trong mọi số chiều, và cho cả các tập không nhất thiết lồi. Ta không chứng minh kết quả này. Chứng minh dùng các công cụ của lý thuyết độ đo hình học, và cuốn sách này không xây dựng các công cụ đó.
+Theo @thm:isym-isoperimetric, $\delta(K) = 0$ chỉ xảy ra với các hình cầu. Trong mặt phẳng, bất đẳng thức Bonnesen nói nhiều hơn: một độ hụt nhỏ buộc $R - r$ phải nhỏ. Mục này phát biểu một kết quả loại này trong mọi số chiều, và cho cả các tập không nhất thiết lồi. Ta không chứng minh kết quả này. Chứng minh dùng các công cụ của lý thuyết độ đo hình học, và tập sách này không xây dựng các công cụ đó.
 
 ## Độ bất đối xứng
 
@@ -27,7 +27,7 @@ Phát biểu này là bất đẳng thức (1) trong [@cicaleseleonardi2012]. Ha
 Biên của một vật thể lồi có điểm trong là một biên Lipschitz. Theo nhận xét của Cicalese và Leonardi ở trên, khi đó $P(K)$ là diện tích của $\partial K$, nên $\delta_P(K) = \delta(K)$ theo phần 3 của @prop:isym-surface-area. Ta phát biểu sự kiện này và không chứng minh nó ở đây. Nhờ sự kiện đó, @eq:isym-stability chặn độ bất đối xứng của một vật thể lồi bằng độ hụt của nó: $\alpha(K) \le \sqrt{\delta(K)/C(n)}$.
 
 ::: example ex:isym-square-asymmetry (Hình vuông đơn vị)
-Với hình vuông đơn vị $Q$ có tâm $0$, ta có $\delta(Q) = \frac{4}{2\sqrt\pi} - 1 = 0.1284$. Hình tròn tâm $0$ và diện tích $1$ có bán kính $\frac{1}{\sqrt\pi} = 0.5642$, nên nó vượt ra ngoài hình vuông ở gần trung điểm của các cạnh. Tính diện tích của bốn chỏm, ta được $|Q \,\Delta\, B_Q| = 0.1811$, nên $\alpha(Q) \le 0.1811$. Do đó $0.1284 \ge C(2) \alpha(Q)^2$ đúng với mọi $C(2) \le 0.1284 / 0.1811^2 = 3.91$.
+Với hình vuông đơn vị $Q$ có tâm $0$, ta có $\delta(Q) = \frac{4}{2\sqrt\pi} - 1 = 0.1284$. Hình tròn tâm $0$ và diện tích $1$ có bán kính $\frac{1}{\sqrt\pi} = 0.5642$, nên nó vượt ra ngoài hình vuông ở gần trung điểm của các cạnh. Tính diện tích của bốn hình viên phân, ta được $|Q \,\Delta\, B_Q| = 0.1811$, nên $\alpha(Q) \le 0.1811$. Do đó $0.1284 \ge C(2) \alpha(Q)^2$ đúng với mọi $C(2) \le 0.1284 / 0.1811^2 = 3.91$.
 :::
 
 Chương 5 phát biểu một kết quả cùng loại cho bất đẳng thức Brunn-Minkowski: @thm:brmk-stability của Figalli, Maggi và Pratelli.

@@ -65,5 +65,5 @@ và dấu bằng xảy ra khi và chỉ khi $M$ là một hình tròn. Khi đó 
 
 1. Chứng tỏ rằng với $n = 2$, @eq:isym-isoperimetric có dạng $L^2 \ge 4\pi A$, và kiểm tra nó cho hình chữ nhật $[0, 2] \times [0, 1]$.
 2. Tìm độ hụt $\delta$ của tứ diện đều từ bảng trong @sec:isym-opening.
-3. Những vật thể lồi phẳng nào không có điểm trong cho dấu bằng trong @eq:isym-isoperimetric?
+3. Những vật thể lồi nào trong mặt phẳng không có điểm trong cho dấu bằng trong @eq:isym-isoperimetric?
 :::

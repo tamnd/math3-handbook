@@ -24,7 +24,7 @@ Sau chương này bạn có thể:
 - chứng minh bất đẳng thức đẳng chu cho các vật thể lồi và cho các tập compact, và tìm trường hợp dấu bằng xảy ra;
 - tính các ảnh đối xứng hóa Steiner và chứng minh các tính chất của chúng, và chứng minh rằng các phép đối xứng hóa đưa một vật thể về một hình cầu;
 - chứng minh bất đẳng thức đẳng kính và bất đẳng thức Urysohn, và so sánh các cận cho tam giác và tứ diện;
-- chứng minh bất đẳng thức Bonnesen cho các vật thể lồi phẳng;
+- chứng minh bất đẳng thức Bonnesen cho các vật thể lồi trong mặt phẳng;
 - tìm đa diện lồi có các pháp tuyến của mặt tối đa cho trước và có diện tích mặt nhỏ nhất so với thể tích của nó;
 - phát biểu bất đẳng thức đẳng chu định lượng và tính độ bất đối xứng Fraenkel của các tập đơn giản.
 

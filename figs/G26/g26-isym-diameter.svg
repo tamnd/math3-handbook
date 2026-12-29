@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163.29pt" height="154.87pt" viewBox="0 0 163.29 154.87">
 <!-- figure g26-isym-diameter from figs/G26/g26-isym-diameter.py, function diameter; fig:isym-diameter -->
-<metadata id="m3-figure">{"name": "g26-isym-diameter", "source": "figs/G26/g26-isym-diameter.py", "function": "diameter", "labels": ["fig:isym-diameter"], "sha256": "da56e3f1a36f8f7346963fdff06c838318fadd911d54256bccba9ec4be4277be", "alt": "An equilateral triangle T with one corner at the top and its reflection minus T with one corner at the bottom, drawn dashed; together they form a six-pointed star. The regular hexagon in the middle is half of T minus T. A dashed circle of radius one half passes through the corners of the hexagon; the corners of the triangles stick out of it."}</metadata>
+<metadata id="m3-figure">{"name": "g26-isym-diameter", "source": "figs/G26/g26-isym-diameter.py", "function": "diameter", "labels": ["fig:isym-diameter"], "sha256": "a5b78e9dbe51483de963a35fd346d357fe6be2d81a9409eb0102efecef1a6ea8", "alt": "An equilateral triangle T with one corner at the top and its reflection minus T with one corner at the bottom, drawn dashed; together they form a six-pointed star. The shaded regular hexagon about the centre is half of T minus T; its corners lie outside both triangles. A dashed circle of radius 1/2 passes through the corners of the hexagon; the corners of the triangles stick out of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G26-convex-geometry/08-isoperimetric/exercises.md
-source_hash: "781a4698"
+source_hash: "3bc266f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ và dấu bằng xảy ra khi và chỉ khi các đỉnh của nó nằm trên m
 :::
 
 ::: exercise exr:isym-hurwitz {level=3}
-Với một hàm liên tục $f : \mathbb{R} \to \mathbb{C}$ có chu kỳ $2\pi$, đặt $\hat f_n = \frac{1}{2\pi} \int_0^{2\pi} f(s) e^{-ins} \, ds$. (a) Hãy dùng @cor:sw-trigonometric để chứng minh đẳng thức Parseval $\frac{1}{2\pi} \int_0^{2\pi} |f|^2 \, ds = \sum_n |\hat f_n|^2$. (b) Cho $z = x + iy$ là một hàm thuộc lớp $C^1$, có chu kỳ $2\pi$ và thỏa $|z'| = 1$, và đặt $F = \int_0^{2\pi} x y' \, ds$. Hãy chứng minh rằng $F \le \pi$, và dấu bằng xảy ra khi và chỉ khi $z(s) = c + e^{i(s + s_0)}$ với một $c \in \mathbb{C}$ và một $s_0 \in \mathbb{R}$ nào đó. (c) Cho $K$ là một vật thể lồi trong mặt phẳng có điểm trong, và biên của nó có một tham số hóa thuộc lớp $C^1$ theo độ dài cung. Hãy suy ra $L^2 \ge 4\pi A$ từ (b) và @thm:green-elementary.
+Với một hàm liên tục $f : \mathbb{R} \to \mathbb{C}$ có chu kỳ $2\pi$, đặt $\hat f_n = \frac{1}{2\pi} \int_0^{2\pi} f(s) e^{-ins} \, ds$. (a) Hãy dùng @cor:sw-trigonometric để chứng minh đẳng thức Parseval $\frac{1}{2\pi} \int_0^{2\pi} |f|^2 \, ds = \sum_n |\hat f_n|^2$. (b) Cho $z = x + iy$ là một hàm thuộc lớp $C^1$, có chu kỳ $2\pi$ và thỏa $|z'| = 1$, và đặt $F = \int_0^{2\pi} x y' \, ds$. Hãy chứng minh rằng $F \le \pi$, và dấu bằng xảy ra khi và chỉ khi $z(s) = c + e^{i(s + s_0)}$ với một $c \in \mathbb{C}$ và một $s_0 \in \mathbb{R}$ nào đó. (c) Cho $K$ là một vật thể lồi trong mặt phẳng có điểm trong, với chu vi $L$ và diện tích $A$. Cho $\gamma : \mathbb{R} \to \mathbb{R}^2$ là một hàm thuộc lớp $C^1$, thỏa $|\gamma'| = 1$, có chu kỳ $\ell > 0$, và là một song ánh từ $[0, \ell)$ lên $\partial K$. Hãy suy ra $L^2 \ge 4\pi A$ từ (b) và @thm:green-elementary.
 :::
 
 ::: exercise exr:isym-bonnesen-r {level=3}

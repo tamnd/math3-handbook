@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G26-convex-geometry/08-isoperimetric/solutions.md
-source_hash: "7569eb52"
+source_hash: "d95ec921"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ và vế phải là tích của bốn thừa số. Hai góc đối nhau có tổ
 :::
 
 ::: solution exr:isym-hurwitz
-(a) Với các hàm liên tục $f$ và $g$ có chu kỳ $2\pi$, đặt $\langle f, g \rangle = \frac{1}{2\pi} \int_0^{2\pi} f \bar g \, ds$ và $\lVert f \rVert^2 = \langle f, f \rangle$. Các hàm $e^{ins}$ lập thành một hệ trực chuẩn, và $\hat f_n$ là tích của $f$ với $e^{ins}$. Đặt $f_N(s) = \sum_{|n| \le N} \hat f_n e^{ins}$. Khi đó $f - f_N$ trực giao với $e^{ins}$ khi $|n| \le N$. Vậy với mọi đa thức lượng giác $P$ có bậc không quá $N$, ta có
+(a) Với các hàm liên tục $f$ và $g$ có chu kỳ $2\pi$, đặt $\langle f, g \rangle = \frac{1}{2\pi} \int_0^{2\pi} f \bar g \, ds$ và $\lVert f \rVert^2 = \langle f, f \rangle$. Các hàm $e^{ins}$ lập thành một hệ trực chuẩn, và $\hat f_n = \langle f, e^{ins} \rangle$. Đặt $f_N(s) = \sum_{|n| \le N} \hat f_n e^{ins}$. Khi đó $f - f_N$ trực giao với $e^{ins}$ khi $|n| \le N$. Vậy với mọi đa thức lượng giác $P$ có bậc không quá $N$, ta có
 $$ \lVert f - P \rVert^2 = \lVert f - f_N \rVert^2 + \lVert f_N - P \rVert^2 \ge \lVert f - f_N \rVert^2 = \lVert f \rVert^2 - \sum_{|n| \le N} |\hat f_n|^2 . $$
 Cho $\varepsilon > 0$. Theo @cor:sw-trigonometric, có một đa thức lượng giác $P$ thỏa $|f - P| < \varepsilon$ tại mọi điểm. Nếu $N$ lớn hơn hoặc bằng bậc của nó, thì vế phải nhỏ hơn $\varepsilon^2$, và vế phải lớn hơn hoặc bằng $0$. Điều này chứng minh đẳng thức.
 
@@ -107,7 +107,13 @@ Tiếp theo, $z' \bar z = (x x' + y y') + i(x y' - y x')$, và tích phân từn
 $$ \pi - F = \pi \sum_n (n^2 - n) |\hat z_n|^2 \ge 0 , $$
 vì $n^2 - n \ge 0$ với mọi số nguyên $n$, và dấu bằng chỉ xảy ra khi $n = 0$ và khi $n = 1$. Nếu $F = \pi$, thì $\hat z_n = 0$ khi $n \ne 0, 1$. Mọi hệ số của hàm $z(s) - \hat z_0 - \hat z_1 e^{is}$ đều bằng $0$, nên hàm này bằng $0$ theo (a). Ngoài ra $|\hat z_1|^2 = 1$, nên $\hat z_1 = e^{i s_0}$. Ngược lại, hàm $z(s) = c + e^{i(s + s_0)}$ có $\hat z_1 = e^{i s_0}$ và $\hat z_n = 0$ khi $n \ne 0, 1$, nên $F = \pi$.
 
-(c) Vật thể $K$ nằm giữa đồ thị của một hàm lồi và đồ thị của một hàm lõm trên một khoảng của trục $x$. Các hàm này liên tục, vì $K$ đóng. Điều tương tự đúng với trục $y$, nên $K$ là một miền sơ cấp (@def:elementary-region). Gọi $\gamma = (x, y)$ là tham số hóa có chu kỳ $L$, chạy ngược chiều kim đồng hồ. Theo @thm:green-elementary cho trường vectơ $(0, x)$, ta có $A = \int_0^L x y' \, dt$. Hàm $z(s) = \frac{2\pi}{L} \gamma(\frac{Ls}{2\pi})$, nhận giá trị trong $\mathbb{C} = \mathbb{R}^2$, có chu kỳ $2\pi$ và thỏa $|z'| = 1$, và số $F$ của nó là $(\frac{2\pi}{L})^2 A$. Theo (b), $(\frac{2\pi}{L})^2 A \le \pi$, tức là $L^2 \ge 4\pi A$. Chứng minh bằng chuỗi Fourier này là của Hurwitz [@hurwitz1902, pp. 392-394].
+(c) Vật thể $K$ nằm giữa đồ thị của một hàm lồi $g_1$ và đồ thị của một hàm lõm $g_2$ trên một đoạn $[a, b]$ của trục $x$. Các hàm này liên tục trên $(a, b)$, cũng như mọi hàm lồi và mọi hàm lõm. Tại đầu mút $a$, tính lồi cho $g_1(x) \le g_1(a) + \frac{x - a}{b - a} (g_1(b) - g_1(a))$, nên $\limsup_{x \downarrow a} g_1(x) \le g_1(a)$. Nếu $x_k \downarrow a$ và $g_1(x_k) \to c$, thì $(a, c) \in K$ vì $K$ đóng, nên $g_1(a) \le c$. Vậy $g_1$ liên tục tại $a$. Đầu mút kia và hàm $g_2$ được xét tương tự. Điều tương tự đúng với trục $y$, và $\partial K$ là đường cong đóng $\gamma$ thuộc lớp $C^1$, nên $K$ là một miền sơ cấp (@def:elementary-region). Nếu cần, thay $\gamma(t)$ bằng $\gamma(-t)$ để $\gamma$ chạy ngược chiều kim đồng hồ.
+
+Trước hết, $\ell \le L$. Chọn $0 = t_0 < t_1 < \dots < t_m = \ell$ và đặt $C_i = \gamma([t_{i-1}, t_i])$. Ta khẳng định rằng $\mathcal{H}^1(C_i) \ge |\gamma(t_i) - \gamma(t_{i-1})|$. Nếu hai điểm này trùng nhau thì điều đó là hiển nhiên. Nếu không, phép chiếu vuông góc lên đường thẳng qua hai điểm có hằng số Lipschitz $1$. Nó biến tập liên thông $C_i$ thành một tập con liên thông của đường thẳng chứa hai điểm này, nên tập con đó chứa đoạn thẳng nối chúng. Bây giờ @prop:haus-lipschitz và @lem:isym-hyperplane với $c_1 = 1$ cho điều khẳng định. Các tập $C_i$ compact, hợp của chúng là $\partial K$, và hai tập bất kỳ trong chúng chỉ có chung hữu hạn điểm, vì $\gamma$ là đơn ánh trên $[0, \ell)$. Mỗi điểm có độ đo $0$, và $\mathcal{H}^1$ là một độ đo trên các tập Borel (@thm:haus-properties). Vậy phần 3 của @prop:isym-surface-area cho
+$$ \sum_{i=1}^m |\gamma(t_i) - \gamma(t_{i-1})| \le \sum_{i=1}^m \mathcal{H}^1(C_i) = \mathcal{H}^1(\partial K) = S(K) = L . $$
+Theo @def:arc-length và @thm:arc-length-integral, cận trên đúng của vế trái theo mọi phân hoạch là $\int_0^\ell |\gamma'| \, dt = \ell$. Vậy $\ell \le L$.
+
+Viết $\gamma = (x, y)$. Vì $\gamma$ chạy đúng một vòng quanh $\partial K$, @thm:green-elementary cho trường vectơ $(0, x)$ cho ta $A = \int_0^\ell x y' \, dt$. Hàm $z(s) = \frac{2\pi}{\ell} \gamma(\frac{\ell s}{2\pi})$, nhận giá trị trong $\mathbb{C} = \mathbb{R}^2$, có chu kỳ $2\pi$ và thỏa $|z'| = 1$, và số $F$ của nó là $(\frac{2\pi}{\ell})^2 A$. Theo (b), $(\frac{2\pi}{\ell})^2 A \le \pi$, tức là $4\pi A \le \ell^2 \le L^2$. Chứng minh bằng chuỗi Fourier này là của Hurwitz [@hurwitz1902, pp. 392-394].
 :::
 
 ::: solution exr:isym-bonnesen-r

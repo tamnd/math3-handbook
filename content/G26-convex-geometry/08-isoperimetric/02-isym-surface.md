@@ -75,7 +75,7 @@ Parts 4 and 5 give $S(P) \le S(K) \le (1 + \varepsilon)^{n-1} S(P)$. So $\mathca
 Part 3, flat bodies. If $\dim K \le n - 1$, then $K$ has no interior points, so $\partial K = K$, and $K$ lies in a hyperplane $E$. If $\dim K = n - 1$, @lem:isym-hyperplane gives $\mathcal{H}^{n-1}(K) = c_{n-1} |K|_{n-1}$, and @def:isym-surface-area gives $S(K) = 2|K|_{n-1}$. If $\dim K \le n - 2$, then $\mathcal{H}^{n-1}(K) = 0$ by the remark after @lem:isym-hyperplane, and $S(K) = 0$.
 :::
 
-So for a body with interior points the three numbers agree: the sum of the facet areas of good polytopes, the Minkowski content, and $\mathcal{H}^{n-1}(\partial K)/c_{n-1}$. For a flat body the Hausdorff measure counts the body once, while $S(K)$ and the Minkowski content count it twice. For example, the square $[0, 1]^2 \times \{0\}$ in $\mathbb{R}^3$ has $S = 2$, and the unit cube has $S = 6$.
+So for a body with interior points the three numbers agree: the limit of the sums of the facet areas of polytopes that tend to $K$, the Minkowski content, and $\mathcal{H}^{n-1}(\partial K)/c_{n-1}$. For a flat body the Hausdorff measure counts the body once, while $S(K)$ and the Minkowski content count it twice. For example, the square $[0, 1]^2 \times \{0\}$ in $\mathbb{R}^3$ has $S = 2$, and the unit cube has $S = 6$.
 
 ## Sets that are not convex
 

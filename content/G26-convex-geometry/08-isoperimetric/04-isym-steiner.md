@@ -125,7 +125,7 @@ We applied it to $T$ with the directions at the angles $j \cdot \pi(\sqrt5 - 1)/
 The disc of area $1$ about $0$ has $\rho = 1/\sqrt{\pi} = 0.5642$.
 
 ::: figure fig:isym-sequence {fig=g26-isym-sequence width=0.95}
-The triangle $T$ after $1$, $2$, $4$ and $8$ Steiner steps with directions that do not repeat. The dashed circle is the disc of area $1$ about $0$.
+The triangle $T$ after $1$, $2$, $4$ and $8$ Steiner steps with directions that do not repeat. The dashed circle is the boundary of the disc of area $1$ about $0$.
 :::
 
 ## Continuity

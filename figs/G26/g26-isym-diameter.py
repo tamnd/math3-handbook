@@ -31,9 +31,9 @@ assert area(H) >= area(T)
 DISC = [(0.5 * math.cos(2 * math.pi * k / 180), 0.5 * math.sin(2 * math.pi * k / 180)) for k in range(180)]
 
 ALT = ("An equilateral triangle T with one corner at the top and its reflection minus T with one corner at the "
-       "bottom, drawn dashed; together they form a six-pointed star. The regular hexagon in the middle is half of T "
-       "minus T. A dashed circle of radius one half passes through the corners of the hexagon; the corners of the "
-       "triangles stick out of it.")
+       "bottom, drawn dashed; together they form a six-pointed star. The shaded regular hexagon about the centre is "
+       "half of T minus T; its corners lie outside both triangles. A dashed circle of radius 1/2 passes through the "
+       "corners of the hexagon; the corners of the triangles stick out of it.")
 
 
 @figure("g26-isym-diameter", size=(WIDE * 0.8, 2.2), alt=ALT)

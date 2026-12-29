@@ -1,7 +1,7 @@
 ---
 title: "Phép đối xứng hóa Steiner"
 source: content/G26-convex-geometry/08-isoperimetric/04-isym-steiner.md
-source_hash: "86f22610"
+source_hash: "89af171d"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ nên $\operatorname{St}_u K$ là tập lồi. Nó bị chặn, vì $|x'| \le \rh
 
 Phần 2. Thể tích không đổi qua các phép quay theo @prop:cvar-rotation, nên ta có thể cho $u = e_n$. Theo @thm:fub-tonelli, cả $\operatorname{vol}(K)$ lẫn $\operatorname{vol}(\operatorname{St}_u K)$ đều bằng $\int_{K'} \ell(x') \, dx'$.
 
-Phần 3. Cho $x = x' + su \in \operatorname{St}_u K$, và cho $y = v' + ru \in tB$ với $v' \in u^\perp$, để $|v'|^2 + r^2 \le t^2$. Đặt $\tau = \sqrt{t^2 - |v'|^2}$. Với $|q| \le \tau$, vectơ $v' + qu$ nằm trong $tB$. Vậy đường thẳng phía trên $x' + v'$ cắt $K + tB$ tại các điểm $x' + v' + (a(x') + q)u$ và $x' + v' + (b(x') + q)u$, và dây cung của nó trong $K + tB$ chứa khoảng từ $a(x') - \tau$ tới $b(x') + \tau$. Dây cung này có độ dài ít nhất $\ell(x') + 2\tau$, và $|s + r| \le \frac12 \ell(x') + \tau$. Vậy $x + y = (x' + v') + (s + r)u$ nằm trong $\operatorname{St}_u (K + tB)$. Cùng với phần 2,
+Phần 3. Cho $x = x' + su \in \operatorname{St}_u K$, và cho $y = v' + ru \in tB$ với $v' \in u^\perp$; khi đó $|v'|^2 + r^2 \le t^2$. Đặt $\tau = \sqrt{t^2 - |v'|^2}$. Với $|q| \le \tau$, vectơ $v' + qu$ nằm trong $tB$. Vậy đường thẳng phía trên $x' + v'$ cắt $K + tB$ tại các điểm $x' + v' + (a(x') + q)u$ và $x' + v' + (b(x') + q)u$, và dây cung của nó trong $K + tB$ chứa khoảng từ $a(x') - \tau$ tới $b(x') + \tau$. Dây cung này có độ dài ít nhất $\ell(x') + 2\tau$, và $|s + r| \le \frac12 \ell(x') + \tau$. Vậy $x + y = (x' + v') + (s + r)u$ nằm trong $\operatorname{St}_u (K + tB)$. Cùng với phần 2,
 $$ \operatorname{vol}(\operatorname{St}_u K + tB) - \operatorname{vol}(\operatorname{St}_u K) \le \operatorname{vol}(K + tB) - \operatorname{vol}(K) . $$
 Chia cho $t$ và cho $t \downarrow 0$. Phần 2 của @prop:isym-surface-area cho $S(\operatorname{St}_u K) \le S(K)$.
 
@@ -54,10 +54,10 @@ Nếu giá trị lớn nhất là $|b_1 - a_2|$, thì các điểm $x' + b_1 u$ 
 
 Phần 5. Nếu $K \subseteq L$, thì $K' \subseteq L'$, và dây cung của $K$ phía trên $x'$ nằm trong dây cung của $L$ phía trên $x'$. Vậy $\ell_K \le \ell_L$ trên $K'$.
 
-Phần 6. Các dây cung của $\lambda K$ là các dây cung của $K$ được co giãn theo hệ số $\lambda$. Vật thể $K + v$ có dây cung của $K$ phía trên $x'$, dời đi một đoạn $\langle v, u \rangle u$, nằm phía trên điểm $x' + \pi(v)$, và phép dời này không đổi độ dài của dây cung. Cuối cùng, $\sigma_u(x' + tu) = x' - tu$.
+Phần 6. Các dây cung của $\lambda K$ là các dây cung của $K$ được co giãn theo hệ số $\lambda$. Vật thể $K + v$ có dây cung của $K$ phía trên $x'$, dời đi một đoạn $\langle v, u \rangle u$, nằm phía trên điểm $x' + \pi(v)$, và phép dời này không làm thay đổi độ dài của dây cung. Cuối cùng, $\sigma_u(x' + tu) = x' - tu$.
 :::
 
-Ảnh đối xứng hóa không phụ thuộc vào vị trí của $K$ dọc theo $u$, và nó là cùng tập với $K^s$ trong @def:hcov-steiner. Với một hình cầu, $\operatorname{St}_u (rB) = rB$.
+Ảnh đối xứng hóa không phụ thuộc vào vị trí của $K$ dọc theo $u$, và nó trùng với tập $K^s$ trong @def:hcov-steiner. Với một hình cầu, $\operatorname{St}_u (rB) = rB$.
 
 ::: example ex:isym-steiner-triangle (Một tam giác qua hai bước)
 Cho $T$ là tam giác có các đỉnh $(0, 0)$, $(2, 0)$ và $(0, 1)$. Dây cung của nó phía trên $x$ theo hướng $e_2$ có độ dài $1 - \frac{x}{2}$ với $0 \le x \le 2$. Vậy $\operatorname{St}_{e_2} T$ là tam giác có các đỉnh $(0, \pm\frac12)$ và $(2, 0)$. Dây cung của nó ở độ cao $y$ theo hướng $e_1$ có độ dài $2 - 4|y|$ với $|y| \le \frac12$. Vậy $\operatorname{St}_{e_1} \operatorname{St}_{e_2} T$ là hình thoi $|x| \le 1 - 2|y|$ có các đỉnh $(\pm 1, 0)$ và $(0, \pm\frac12)$. @fig:isym-steiner cho thấy ba vật thể này.
@@ -172,7 +172,7 @@ Bước 1. Chọn $L_j \in \mathcal{K}(K)$ với $\rho(L_j) \to \rho^*$. Mọi $
 
 Bước 2. Giả sử $L \ne \rho^* B$. Vì $L \subseteq \rho^* B$ là tập lồi, nó không thể chứa toàn bộ mặt cầu $\Sigma = \{x : |x| = \rho^*\}$. Vậy có một điểm $z \in \Sigma \setminus L$, và vì $L$ đóng, có một $\eta > 0$ sao cho chỏm cầu $C(z, \eta) = \{x \in \Sigma : |x - z| < \eta\}$ không cắt $L$.
 
-Bước 3. Trước hết là một tính chất của một bước. Cho $A \subseteq \rho^* B$ là một vật thể lồi, và cho $x \in \operatorname{St}_u A$ với $|x| = \rho^*$. Ta khẳng định rằng $x$ và $\sigma_u x$ nằm trong $A$. Viết $x = x' + tu$ và $\tau = \sqrt{(\rho^*)^2 - |x'|^2}$, để $|t| = \tau$. Dây cung của $A$ phía trên $x'$ nằm trong khoảng từ $-\tau$ tới $\tau$, vì $A \subseteq \rho^* B$. Độ dài của nó ít nhất là $2|t| = 2\tau$, nên nó là toàn bộ khoảng đó. Do đó $x' + \tau u$ và $x' - \tau u$ nằm trong $A$, và hai điểm này là $x$ và $\sigma_u x$.
+Bước 3. Trước hết là một tính chất của một bước. Cho $A \subseteq \rho^* B$ là một vật thể lồi, và cho $x \in \operatorname{St}_u A$ với $|x| = \rho^*$. Ta khẳng định rằng $x$ và $\sigma_u x$ nằm trong $A$. Viết $x = x' + tu$ và $\tau = \sqrt{(\rho^*)^2 - |x'|^2}$; khi đó $|t| = \tau$. Dây cung của $A$ phía trên $x'$ nằm trong khoảng từ $-\tau$ tới $\tau$, vì $A \subseteq \rho^* B$. Độ dài của nó ít nhất là $2|t| = 2\tau$, nên nó là toàn bộ khoảng đó. Do đó $x' + \tau u$ và $x' - \tau u$ nằm trong $A$, và hai điểm này là $x$ và $\sigma_u x$.
 
 Vậy nếu $A \subseteq \rho^* B$ không cắt một tập $U \subseteq \Sigma$, thì $\operatorname{St}_u A \subseteq \rho^* B$ không cắt $U \cup \sigma_u(U)$. Bây giờ phủ tập compact $\Sigma$ bằng hữu hạn chỏm cầu $C(y_1, \eta), \dots, C(y_m, \eta)$ với $y_i \in \Sigma$. Với $y_i \ne z$, đặt $u_i = (z - y_i)/|z - y_i|$. Vì $|z| = |y_i|$, phép đối xứng $\sigma_{u_i}$ biến $z$ thành $y_i$. Nó là một ánh xạ trực giao, nên nó biến $C(z, \eta)$ lên $C(y_i, \eta)$. Với $y_i = z$, lấy $u_i$ là một vectơ đơn vị bất kỳ. Đặt $A_0 = L$ và $A_i = \operatorname{St}_{u_i} A_{i-1}$. Bằng quy nạp, $A_i$ không cắt $C(z, \eta) \cup C(y_1, \eta) \cup \dots \cup C(y_i, \eta)$. Vậy $A_m$ là một tập con compact của $\rho^* B$ không cắt $\Sigma$, và $\rho(A_m) < \rho^*$.
 
@@ -183,7 +183,7 @@ Bước 4. Ta khẳng định: với mỗi $\eta > 0$ có một $\delta > 0$ sao
 Bước 5. Lớp $\mathcal{K}(M)$ của một vật thể $M \in \mathcal{K}(K)$ nằm trong $\mathcal{K}(K)$, và các bước 1 đến 3 cho $M$ cho $\inf_{\mathcal{K}(M)} \rho = r_K$. Vậy ta có thể chọn lần lượt các danh sách hữu hạn các hướng: danh sách thứ $k$ đưa vật thể cuối cùng $M_{k-1}$ tới một vật thể $M_k$ có $\rho(M_k) < (1 + \frac1k) r_K$. Ghép mọi danh sách thành một dãy $u_1, u_2, \dots$. Theo phần 4 của @prop:isym-steiner, $\rho(K_j)$ không tăng theo $j$. Nó không nhỏ hơn $r_K$, vì $K_j \subseteq \rho(K_j) B$ có thể tích $\kappa_n r_K^n$. Vậy $\rho(K_j) \to r_K$, và bước 4 cho $K_j \to r_K B$.
 :::
 
-Định lý cho một chứng minh thứ hai của @eq:isym-isoperimetric cho một vật thể $K$ có điểm trong. Theo phần 3 của @prop:isym-steiner, $S(K_j) \le S(K)$ với mọi $j$. Theo phần 1 của @prop:isym-surface-area, $S(K_j) \to S(r_K B)$. Vậy $S(r_K B) \le S(K)$, và đây là @eq:isym-isoperimetric. Chứng minh thứ hai không cho trường hợp dấu bằng xảy ra, vì một bất đẳng thức ngặt $S(K_j) < S(K)$ không còn ngặt khi qua giới hạn. Tương tự, phần 4 của @prop:isym-steiner cho $\operatorname{diam} K_j \le \operatorname{diam} K$. Vì $|\operatorname{diam} M - \operatorname{diam} N| \le 2 d_H(M, N)$, qua giới hạn ta được $2 r_K \le \operatorname{diam} K$. Đây là bất đẳng thức đẳng kính của mục sau.
+Định lý cho một chứng minh thứ hai của @eq:isym-isoperimetric cho một vật thể $K$ có điểm trong. Theo phần 3 của @prop:isym-steiner, $S(K_j) \le S(K)$ với mọi $j$. Theo phần 1 của @prop:isym-surface-area, $S(K_j) \to S(r_K B)$. Vậy $S(r_K B) \le S(K)$, và đây là @eq:isym-isoperimetric. Chứng minh thứ hai không cho trường hợp dấu bằng xảy ra, vì một bất đẳng thức ngặt $S(K_j) < S(K)$ không nhất thiết còn ngặt khi qua giới hạn. Tương tự, phần 4 của @prop:isym-steiner cho $\operatorname{diam} K_j \le \operatorname{diam} K$. Vì $|\operatorname{diam} M - \operatorname{diam} N| \le 2 d_H(M, N)$, qua giới hạn ta được $2 r_K \le \operatorname{diam} K$. Đây là bất đẳng thức đẳng kính của mục sau.
 
 ::: check chk:isym-steiner
 

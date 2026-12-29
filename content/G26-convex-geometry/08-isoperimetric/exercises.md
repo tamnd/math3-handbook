@@ -61,7 +61,7 @@ and that equality holds if and only if its corners lie on a circle.
 :::
 
 ::: exercise exr:isym-hurwitz {level=3}
-For a continuous $f : \mathbb{R} \to \mathbb{C}$ with the period $2\pi$ let $\hat f_n = \frac{1}{2\pi} \int_0^{2\pi} f(s) e^{-ins} \, ds$. (a) Use @cor:sw-trigonometric to prove Parseval's identity $\frac{1}{2\pi} \int_0^{2\pi} |f|^2 \, ds = \sum_n |\hat f_n|^2$. (b) Let $z = x + iy$ be of class $C^1$ with the period $2\pi$ and $|z'| = 1$, and let $F = \int_0^{2\pi} x y' \, ds$. Show that $F \le \pi$, with equality if and only if $z(s) = c + e^{i(s + s_0)}$ for some $c \in \mathbb{C}$ and $s_0 \in \mathbb{R}$. (c) Let $K$ be a plane convex body with interior points whose boundary has a parametrization of class $C^1$ by arc length. Deduce $L^2 \ge 4\pi A$ from (b) and @thm:green-elementary.
+For a continuous $f : \mathbb{R} \to \mathbb{C}$ with the period $2\pi$ let $\hat f_n = \frac{1}{2\pi} \int_0^{2\pi} f(s) e^{-ins} \, ds$. (a) Use @cor:sw-trigonometric to prove Parseval's identity $\frac{1}{2\pi} \int_0^{2\pi} |f|^2 \, ds = \sum_n |\hat f_n|^2$. (b) Let $z = x + iy$ be of class $C^1$ with the period $2\pi$ and $|z'| = 1$, and let $F = \int_0^{2\pi} x y' \, ds$. Show that $F \le \pi$, with equality if and only if $z(s) = c + e^{i(s + s_0)}$ for some $c \in \mathbb{C}$ and $s_0 \in \mathbb{R}$. (c) Let $K$ be a plane convex body with interior points, with the perimeter $L$ and the area $A$. Let $\gamma : \mathbb{R} \to \mathbb{R}^2$ be of class $C^1$ with $|\gamma'| = 1$ and the period $\ell > 0$, and let $\gamma$ map $[0, \ell)$ one to one onto $\partial K$. Deduce $L^2 \ge 4\pi A$ from (b) and @thm:green-elementary.
 :::
 
 ::: exercise exr:isym-bonnesen-r {level=3}

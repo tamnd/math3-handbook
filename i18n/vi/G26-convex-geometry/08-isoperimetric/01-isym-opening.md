@@ -20,7 +20,7 @@ $$ \frac{L^2}{4\pi A} = \frac{4 m^2 \sin^2(\pi/m)}{2\pi m \sin(2\pi/m)} = \frac{
 
 Thương này bằng $1.6540$ khi $m = 3$, bằng $1.2732$ khi $m = 4$ và bằng $1.1027$ khi $m = 6$, và nó dần tới $1$ khi $m \to \infty$. Nó là nghịch đảo của tỉ số đẳng chu trong @prop:gpc-polygons.
 
-Bất đẳng thức đẳng chu nói rằng không đường cong nào có độ dài $L$ bao quanh diện tích lớn hơn $L^2/(4\pi)$. Tập sách G3 chứng minh điều này cho các đường cong đóng trơn trên hữu hạn mảnh (@thm:gpc-isoperimetric). Trong chương này ta chứng minh nó cho các vật thể lồi trong mọi số chiều, và chứng minh rằng chỉ các hình cầu cho dấu bằng.
+Bất đẳng thức đẳng chu nói rằng không đường cong nào có độ dài $L$ bao quanh diện tích lớn hơn $L^2/(4\pi)$. Tập sách G3 chứng minh điều này cho các đường cong đóng trơn từng khúc (@thm:gpc-isoperimetric). Trong chương này ta chứng minh nó cho các vật thể lồi trong mọi số chiều, và chứng minh rằng chỉ các hình cầu cho dấu bằng.
 
 ## Các khối đặc
 

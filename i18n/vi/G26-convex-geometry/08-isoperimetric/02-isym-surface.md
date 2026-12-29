@@ -1,7 +1,7 @@
 ---
 title: "Diện tích mặt"
 source: content/G26-convex-geometry/08-isoperimetric/02-isym-surface.md
-source_hash: "4bac0e99"
+source_hash: "a7e5f448"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Các phần 4 và 5 cho $S(P) \le S(K) \le (1 + \varepsilon)^{n-1} S(P)$. Vậy 
 Phần 3, vật thể dẹt. Nếu $\dim K \le n - 1$, thì $K$ không có điểm trong, nên $\partial K = K$, và $K$ nằm trong một siêu phẳng $E$. Nếu $\dim K = n - 1$, @lem:isym-hyperplane cho $\mathcal{H}^{n-1}(K) = c_{n-1} |K|_{n-1}$, và @def:isym-surface-area cho $S(K) = 2|K|_{n-1}$. Nếu $\dim K \le n - 2$, thì $\mathcal{H}^{n-1}(K) = 0$ theo nhận xét sau @lem:isym-hyperplane, và $S(K) = 0$.
 :::
 
-Vậy với một vật thể có điểm trong, ba số trùng nhau: tổng diện tích các mặt tối đa của các đa diện lồi xấp xỉ tốt, dung lượng Minkowski, và $\mathcal{H}^{n-1}(\partial K)/c_{n-1}$. Với một vật thể dẹt, độ đo Hausdorff tính vật thể một lần, còn $S(K)$ và dung lượng Minkowski tính nó hai lần. Chẳng hạn, hình vuông $[0, 1]^2 \times \{0\}$ trong $\mathbb{R}^3$ có $S = 2$, và hình lập phương đơn vị có $S = 6$.
+Vậy với một vật thể có điểm trong, ba số trùng nhau: giới hạn của tổng diện tích các mặt tối đa của các đa diện lồi dần tới $K$, dung lượng Minkowski, và $\mathcal{H}^{n-1}(\partial K)/c_{n-1}$. Với một vật thể dẹt, độ đo Hausdorff tính vật thể một lần, còn $S(K)$ và dung lượng Minkowski tính nó hai lần. Chẳng hạn, hình vuông $[0, 1]^2 \times \{0\}$ trong $\mathbb{R}^3$ có $S = 2$, và hình lập phương đơn vị có $S = 6$.
 
 ## Các tập không lồi
 
