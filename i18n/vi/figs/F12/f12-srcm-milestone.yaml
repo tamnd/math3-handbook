@@ -1,0 +1,21 @@
+# The labels of figs/F12/f12-srcm-milestone.py in Vietnamese.
+'BM 13901': 'BM 13901'
+'a square and its side': 'hình vuông và cạnh'
+'Sections 2.1, 2.4': 'Mục 2.1, 2.4'
+'al-Khwarizmi': 'al-Khwarizmi'
+'six cases': 'sáu trường hợp'
+'Sections 6.1, 6.3-6.4': 'Mục 6.1, 6.3-6.4'
+'Khayyam': 'Khayyam'
+'cubics by conics': 'bậc ba bằng cônic'
+'Sections 6.5, 6.6': 'Mục 6.5, 6.6'
+'Cardano and Ferrari': 'Cardano và Ferrari'
+'cubic and quartic': 'bậc ba và bậc bốn'
+'Sections 7.1, 7.3-7.7': 'Mục 7.1, 7.3-7.7'
+'Lagrange': 'Lagrange'
+'resolvents': 'giải thức'
+'Sections 11.1, 11.2': 'Mục 11.1, 11.2'
+'Abel and Galois': 'Abel và Galois'
+'degree five': 'bậc năm'
+'Sections 11.4-11.6': 'Mục 11.4-11.6'
+alt:
+  f12-srcm-milestone: "Sáu khung trên hai hàng, mỗi hàng ba khung, nối với nhau bằng các mũi tên theo thứ tự đọc. Hàng trên: BM 13901, một hình vuông và cạnh của nó, Mục 2.1 và 2.4; al-Khwarizmi, sáu trường hợp, Mục 6.1, 6.3 và 6.4; Khayyam, phương trình bậc ba giải bằng các đường cônic, Mục 6.5 và 6.6. Hàng dưới: Cardano và Ferrari, bậc ba và bậc bốn, Mục 7.1 và các Mục từ 7.3 tới 7.7; Lagrange, giải thức, Mục 11.1 và 11.2; Abel và Galois, bậc năm, các Mục từ 11.4 tới 11.6."
