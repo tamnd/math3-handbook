@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G26-convex-geometry/11-minkowski-problem/summary.md
-source_hash: "b035c8d3"
+source_hash: "62b0f87c"
 translator: agent
 reviewed_by: ""
 ---

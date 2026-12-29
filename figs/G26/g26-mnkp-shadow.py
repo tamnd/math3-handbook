@@ -67,7 +67,7 @@ assert abs(reu_support(up) - reu_support(-up)) > 0.1
 
 ALT = ("Two shapes side by side. Left: a Reuleaux triangle, a rounded triangle bounded by three circular arcs, with "
        "one corner up. Right: a circle. Under each shape a horizontal segment, the shadow of the shape on a line, "
-       "with two thin vertical lines that touch the shape at its leftmost and rightmost points. Both shadows have "
+       "with two thin dashed vertical lines that touch the shape at its leftmost and rightmost points. Both shadows have "
        "the length w, the same for the two shapes.")
 
 GAP = 1.0

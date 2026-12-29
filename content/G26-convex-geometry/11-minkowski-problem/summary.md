@@ -8,7 +8,7 @@ title: Summary
 - A finite Borel measure is $S_K$ for a body $K$ with interior points exactly when its centroid is $0$ and it is not concentrated on a great subsphere (@thm:mnkp-general).
 - The Blaschke sum has $S_{K \# L} = S_K + S_L$ (@def:mnkp-blaschke-sum), and $\operatorname{vol}^{(n-1)/n}$ is superadditive for it (@thm:mnkp-kneser-suss).
 - Even polynomials are cosine transforms (@prop:mnkp-even-polynomials), and the cosine transform is injective on even measures (@thm:mnkp-cosine). The zonoids are the bodies whose support function is a linear function plus the transform of an even measure (@thm:mnkp-zonoid).
-- The projection body $\Pi K$ has the shadow areas of $K$ as its support function on the sphere (@prop:mnkp-projection-body). Two bodies with centres and with the same shadow areas are translates (@thm:mnkp-alexandrov).
+- The projection body $\Pi K$ has the shadow areas of $K$ as its support function on the sphere (@prop:mnkp-projection-body). Two bodies with interior points, with centres and with the same shadow areas are translates (@thm:mnkp-alexandrov).
 - If $h_K$ is of class $C^2$ and $H_K(u)$ is positive definite, then $S_K$ has the density $1/\kappa$, the inverse Gauss curvature at the point with the normal $u$ (@prop:mnkp-gauss-curvature). A theorem of Cheng and Yau gives the regularity of the solution (@thm:mnkp-regularity, stated without proof).
 
 ## Symbols

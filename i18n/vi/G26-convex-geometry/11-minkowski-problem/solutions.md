@@ -55,7 +55,7 @@ Gọi $\pi$ là phép chiếu trực giao lên $v^\perp$, và viết $P = \{x : 
 
 *Thừa số.* Đặt $c = \langle u_i, v \rangle$, và gọi $b$ là một vectơ đơn vị của $u_i^\perp$ trực giao với $E = u_i^\perp \cap v^\perp$, hoặc một vectơ đơn vị bất kỳ của $u_i^\perp$ nếu $c = \pm 1$. Ánh xạ $\pi$ giữ cố định mọi điểm của $E$, và $v = \langle v, b \rangle b + c u_i$ cho $\pi b \perp E$ và $|\pi b|^2 = 1 - \langle v, b \rangle^2 = c^2$, nên $|\pi(F_i)|_{n-1} = |c| \, a_i$ theo @thm:cvar-linear trong số chiều $n - 1$.
 
-Vậy $|P | v^\perp|_{n-1} = \sum_{i \in I_+} a_i \langle u_i, v \rangle$. Cũng lập luận đó cho $-v$ cho tổng thứ hai. Hiệu của hai tổng là $\langle \sum_i a_i u_i, v \rangle = 0$ với mọi vectơ đơn vị $v$, nên $\sum_i a_i u_i = 0$. Độ đo $\delta_{e_1} + \delta_{e_2} + \delta_{-e_1}$ có trọng tâm $e_2 \ne 0$. Vậy không đa giác nào có độ đo này. Nói theo các bóng, một đa giác như vậy sẽ có bóng trên trục $x_1$ dài $1$ khi nhìn từ trên và dài $0$ khi nhìn từ dưới.
+Vậy $|P | v^\perp|_{n-1} = \sum_{i \in I_+} a_i \langle u_i, v \rangle$. Áp dụng cùng lập luận đó cho $-v$, ta được tổng thứ hai. Hiệu của hai tổng là $\langle \sum_i a_i u_i, v \rangle = 0$ với mọi vectơ đơn vị $v$, nên $\sum_i a_i u_i = 0$. Độ đo $\delta_{e_1} + \delta_{e_2} + \delta_{-e_1}$ có trọng tâm $e_2 \ne 0$. Vậy không đa giác nào có độ đo này. Nói theo các bóng, một đa giác như vậy sẽ có bóng trên trục $x_1$ dài $1$ khi nhìn từ trên và dài $0$ khi nhìn từ dưới.
 :::
 
 ::: solution exr:mnkp-gradient
@@ -104,7 +104,7 @@ Với $400$ bước, `TestGradient` tìm ra thể tích $2\sqrt5$ với sai số
 
 (b) Theo phần 4 của @thm:mixv-area-measure và $S(B, B, \cdot) = \sigma$ (@prop:mixv-ball-measure),
 $$ S_{C + tB} = S_C + 2t \, S(C, B, \cdot) + t^2 \sigma , \qquad S(C, B, \cdot) = \sum_{i=1}^3 S([0, e_i], B, \cdot) , $$
-vì $C = [0, e_1] + [0, e_2] + [0, e_3]$. Cố định một vật thể lồi $L$, và đặt $E = e_1^\perp$, $D = B | E$, $L' = L | E$. Với $\alpha, \beta \ge 0$, @eq:mixv-cauchy cho $\alpha B + \beta L$ cho
+vì $C = [0, e_1] + [0, e_2] + [0, e_3]$. Cố định một vật thể lồi $L$, và đặt $E = e_1^\perp$, $D = B | E$, $L' = L | E$. Với $\alpha, \beta \ge 0$, áp dụng @eq:mixv-cauchy cho $\alpha B + \beta L$, ta được
 $$ 3 V(\alpha B + \beta L, \alpha B + \beta L, [0, e_1]) = \operatorname{area}(\alpha D + \beta L') . $$
 Cả hai vế là các đa thức của $\alpha$ và $\beta$ (@thm:mixv-rules, và @thm:mixv-polynomial trong mặt phẳng $E$). Các số hạng chứa $\alpha\beta$ cho $6 V(B, L, [0, e_1]) = 2 V_E(D, L')$, trong đó $V_E$ là diện tích hỗn hợp trong $E$. Theo @eq:mixv-area-measure trong $E$ và @prop:mixv-ball-measure, $2 V_E(D, L') = \int h_{L'} \, d\lambda_1$, và $h_{L'} = h_L$ trên $E$ theo phần 5 của @prop:cbod-support-rules. Vậy
 $$ 3 V([0, e_1], B, L) = \frac12 \int h_L \, d\lambda_1 \quad \text{với mọi vật thể lồi } L . $$
@@ -287,5 +287,5 @@ Chứng minh dùng $p \ne n$ ở công thức cuối cùng đứng riêng một 
 
 1. Trong $\mathbb{R}^3$ ta có $S_{rB} = r^2 \sigma$, và trong trường hợp tổng quát $S_{rB} = r^{n-1} \sigma$, nên mật độ là $r^{n-1}$. Theo phần 3 của @prop:mnkp-gauss-curvature, $\kappa = r^{1-n}$.
 2. Hình elip là $AB$ với $A = \operatorname{diag}(3, 2)$, và $(0, 2)$ có pháp tuyến $e_2$, ứng với góc $\theta = \pi/2$. Vì $A$ đối xứng, $h(y) = \max_{|x| \le 1} \langle x, A y \rangle = |A y|$, nên $g(\theta) = (9 \cos^2\theta + 4 \sin^2\theta)^{1/2} = G^{1/2}$ với $G = 4 + 5 \cos^2\theta$. Theo đoạn văn sau @prop:mnkp-gauss-curvature, bán kính cong là $g + g''$. Ở đây $G' = -5 \sin 2\theta$, $G'' = -10 \cos 2\theta$ và $g'' = G''/(2g) - G'^2/(4g^3)$. Tại $\theta = \pi/2$ ta có $G = 4$, $G' = 0$ và $G'' = 10$, nên $g + g'' = 2 + \frac{10}{4} = \frac92$.
-3. Một vật thể đối xứng với độ đo này chỉ có khối lượng tại $\pm e_1$ và $\pm e_2$, vì $h_K > 0$. Vậy nó là một hình chữ nhật $[-a, a] \times [-b, b]$, với $S_K = 2b(\delta_{e_1} + \delta_{-e_1}) + 2a(\delta_{e_2} + \delta_{-e_2})$. Khi đó $V_K = \frac12 h_K S_K$ đặt $ab$ tại mỗi điểm trong bốn điểm này. Vậy cần có $\alpha = \beta$, và các vật thể cần tìm là các hộp với $ab = \alpha$.
+3. Một vật thể đối xứng có độ đo này chỉ có khối lượng tại $\pm e_1$ và $\pm e_2$, vì $h_K > 0$. Vậy nó là một hình chữ nhật $[-a, a] \times [-b, b]$, với $S_K = 2b(\delta_{e_1} + \delta_{-e_1}) + 2a(\delta_{e_2} + \delta_{-e_2})$. Khi đó $V_K = \frac12 h_K S_K$ đặt $ab$ tại mỗi điểm trong bốn điểm này. Vậy cần có $\alpha = \beta$, và các vật thể cần tìm là các hộp với $ab = \alpha$.
 :::

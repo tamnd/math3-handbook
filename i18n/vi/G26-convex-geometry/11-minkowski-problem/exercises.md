@@ -79,7 +79,7 @@ Cho $u_1, \dots, u_m$ là các vectơ đơn vị trong $\mathbb{R}^n$ ở vị t
 :::
 
 ::: exercise exr:mnkp-lp {level=4 source=huglutwakyangzhang2005}
-Cho $p > n$, và với một vật thể lồi $K$ thỏa mãn $0 \in \operatorname{int} K$, cho $S_p(K, \cdot)$ là độ đo có mật độ $h_K^{1-p}$ đối với $S_K$, như trong @sec:mnkp-smooth. Hãy chứng minh: nếu $S_p(K, \cdot) = S_p(L, \cdot)$, thì $K = L$. Theo phương pháp của Lemma 2.1 trong [@huglutwakyangzhang2005], nơi xét một dạng chuẩn hóa của bài toán: so sánh $\frac1n \int h_L^p \, dS_p(K, \cdot)$ với $V(K[n-1], L)$ bằng bất đẳng thức Hölder. Chứng minh dùng $p \ne n$ ở chỗ nào?
+Cho $p > n$, và với một vật thể lồi $K$ thỏa mãn $0 \in \operatorname{int} K$, cho $S_p(K, \cdot)$ là độ đo có mật độ $h_K^{1-p}$ đối với $S_K$, như trong @sec:mnkp-smooth. Hãy chứng minh: nếu $S_p(K, \cdot) = S_p(L, \cdot)$, thì $K = L$. Hãy theo phương pháp của Lemma 2.1 trong [@huglutwakyangzhang2005], bổ đề này xét một dạng chuẩn hóa của bài toán: so sánh $\frac1n \int h_L^p \, dS_p(K, \cdot)$ với $V(K[n-1], L)$ bằng bất đẳng thức Hölder. Chứng minh dùng $p \ne n$ ở chỗ nào?
 :::
 
 ## Cùng trao đổi

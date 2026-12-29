@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.66pt" height="133.27pt" viewBox="0 0 217.66 133.27">
 <!-- figure g26-mnkp-shadow from figs/G26/g26-mnkp-shadow.py, function shadowfig; fig:mnkp-shadow -->
-<metadata id="m3-figure">{"name": "g26-mnkp-shadow", "source": "figs/G26/g26-mnkp-shadow.py", "function": "shadowfig", "labels": ["fig:mnkp-shadow"], "sha256": "70d4a37e684b2753500cbca4868933f9fbcd097ac3298c7cba0ab8b315052819", "alt": "Two shapes side by side. Left: a Reuleaux triangle, a rounded triangle bounded by three circular arcs, with one corner up. Right: a circle. Under each shape a horizontal segment, the shadow of the shape on a line, with two thin vertical lines that touch the shape at its leftmost and rightmost points. Both shadows have the length w, the same for the two shapes."}</metadata>
+<metadata id="m3-figure">{"name": "g26-mnkp-shadow", "source": "figs/G26/g26-mnkp-shadow.py", "function": "shadowfig", "labels": ["fig:mnkp-shadow"], "sha256": "006b9a7677b32562c6abb3f6ace2f7b1cf647eb5de5f7d73c3379bfaf67c7fc9", "alt": "Two shapes side by side. Left: a Reuleaux triangle, a rounded triangle bounded by three circular arcs, with one corner up. Right: a circle. Under each shape a horizontal segment, the shadow of the shape on a line, with two thin dashed vertical lines that touch the shape at its leftmost and rightmost points. Both shadows have the length w, the same for the two shapes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

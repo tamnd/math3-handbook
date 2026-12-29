@@ -49,7 +49,7 @@ Trong trường hợp nhỏ này, các pháp tuyến xác định các diện t�
 
 Cho $n \ge 2$. Chương 6 gán cho mỗi vật thể lồi $K$ trong $\mathbb{R}^n$ một độ đo Borel hữu hạn $S_K$ trên mặt cầu $S^{n-1}$, gọi là độ đo diện tích mặt (@def:mixv-area-measure). Với một đa diện lồi có điểm trong, độ đo này đặt khối lượng $|F(P, u)|_{n-1}$ tại pháp tuyến $u$ của mỗi mặt tối đa (@eq:mixv-polytope-measure). **Bài toán Minkowski** đặt câu hỏi ngược lại: cho một độ đo Borel hữu hạn $\mu$ trên $S^{n-1}$, có vật thể lồi $K$ nào thỏa mãn $S_K = \mu$ hay không, và có bao nhiêu vật thể như vậy?
 
-Mục 11.2 đưa ra hai điều kiện cần. Độ đo có trọng tâm $0$, và nó không tập trung trên một mặt cầu con lớn khi $K$ có điểm trong. Mục 11.3 chứng minh rằng $K$ là duy nhất, sai khác một phép tịnh tiến. Mục 11.4 và Mục 11.5 chứng minh rằng hai điều kiện này là đủ, trước hết cho các đa diện lồi rồi cho mọi độ đo.
+Mục 11.2 đưa ra hai điều kiện cần. Độ đo có trọng tâm $0$, và nó không tập trung trên một mặt cầu con lớn nào khi $K$ có điểm trong. Mục 11.3 chứng minh rằng $K$ là duy nhất, sai khác một phép tịnh tiến. Mục 11.4 và Mục 11.5 chứng minh rằng hai điều kiện này là đủ, trước hết cho các đa diện lồi rồi cho mọi độ đo.
 
 ::: check chk:mnkp-opening
 
