@@ -11,7 +11,8 @@ chapters:
   - 03-equivalences-and-contractible-types
   - 04-univalence-and-function-extensionality
   - 05-n-types-hierarchy
+  - 06-higher-inductive-types
 source: content/F11-homotopy-type-theory/volume.yaml
-source_hash: "ac8b7f83"
+source_hash: "2f6c964f"
 translator: agent
 reviewed_by: ""
