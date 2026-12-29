@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-ivc-imo1996.py in Vietnamese.
+'(a)~the problem': '(a)~bài toán'
+'(b)~after the inversion': '(b)~sau phép nghịch đảo'
+alt:
+  g24-ivc-imo1996: 'Hai hình. (a) Một tam giác ABC với một điểm P nằm bên trong, tâm D của đường tròn nội tiếp tam giác APB và tâm E của đường tròn nội tiếp tam giác APC, và các đường thẳng AP, BD, CE cùng đi qua một điểm U của đoạn thẳng AP. (b) Các ảnh B'', C'', P'' của B, C, P qua một phép nghịch đảo có tâm A, với tam giác A B'' C'' và hai đoạn thẳng bằng nhau P''B'' và P''C'' được đánh dấu.'

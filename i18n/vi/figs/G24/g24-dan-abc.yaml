@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-dan-abc.py in Vietnamese.
+'(a)~clockwise': '(a)~theo chiều kim đồng hồ'
+'(b)~counterclockwise': '(b)~ngược chiều kim đồng hồ'
+alt:
+  g24-dan-abc: 'Hai hình, mỗi hình có một tam giác ABC với các đường thẳng BA và BC được kéo dài. Trong (a), C nằm phía trên đường thẳng BA, nên A, B, C chạy theo chiều kim đồng hồ; một cung nhỏ đánh dấu góc ABC, và một mũi tên quay ngược chiều kim đồng hồ từ BA đến BC qua đúng góc đó. Trong (b), C nằm phía dưới đường thẳng BA, nên A, B, C chạy ngược chiều kim đồng hồ; mũi tên bắt đầu từ BA, quay ngược chiều kim đồng hồ ra xa tam giác và dừng ở phần kéo dài của CB về phía B.'

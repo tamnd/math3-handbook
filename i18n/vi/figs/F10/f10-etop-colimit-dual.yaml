@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-etop-colimit-dual.py in Vietnamese.
+'(a)~$f, g \colon X \to Y$ and the classes of $Q$': '(a)~$f, g \colon X \to Y$ và các lớp của $Q$'
+'(b)~the $8$ sets $S$ with $f^{-1}(S) = g^{-1}(S)$': '(b)~$8$ tập $S$ với $f^{-1}(S) = g^{-1}(S)$'
+alt:
+  f10-etop-colimit-dual: "Hai hình. Trong hình thứ nhất, hai chấm cho X ở bên trái với các mũi tên f và g vào một cột năm chấm cho Y; f gửi các chấm đến 0 và 1, còn g gửi chúng đến 1 và 2. Các hộp có góc tròn gom 0, 1, 2 thành một lớp, và 3 và 4 mỗi chấm thành một lớp riêng. Trong hình thứ hai, tám tập S có các ảnh ngược bằng nhau được xếp thành một hình lập phương theo quan hệ bao hàm, từ tập rỗng ở dưới cùng đến toàn bộ tập ở trên cùng."

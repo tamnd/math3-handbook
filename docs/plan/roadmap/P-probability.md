@@ -11,7 +11,7 @@ Shelf P holds probability theory and stochastic processes (MSC 60), statistics (
 | P3 | Probability Theory | undergraduate | 3 | P1, N6 | 507 |
 | P4 | Stochastic Processes | undergraduate | 4 | P3 | 455 |
 | P5 | Information Theory | graduate | | P1, N3 | 475 |
-| P6 | Stochastic Calculus | graduate | | P4, N7 | 450 |
+| P6 | Stochastic Calculus | graduate | | P4, N7 | 415 |
 | P7 | Mathematical Statistics | graduate | | P2, P8 | 452 |
 | P8 | High-Dimensional Probability | graduate | | P3, N7 | 400 |
 | P9 | Random Matrices | research | | P8, N5 | 400 |
@@ -26,7 +26,7 @@ Shelf P holds probability theory and stochastic processes (MSC 60), statistics (
 | P18 | Distribution-Free Inference | research | | P7 | 350 |
 | P19 | Modern Coding Theory | research | | P5, D5 | 400 |
 
-Totals: 19 volumes, 7,989 pages; by level: undergraduate 4 volumes and 1,862 pages (year 1: 1 volume, 450 pages; year 2: 1 volume, 450 pages; year 3: 1 volume, 507 pages; year 4: 1 volume, 455 pages), graduate 4 volumes and 1,777 pages, research 11 volumes and 4,350 pages.
+Totals: 19 volumes, 7,954 pages; by level: undergraduate 4 volumes and 1,862 pages (year 1: 1 volume, 450 pages; year 2: 1 volume, 450 pages; year 3: 1 volume, 507 pages; year 4: 1 volume, 455 pages), graduate 4 volumes and 1,742 pages, research 11 volumes and 4,350 pages.
 
 ## Undergraduate
 
@@ -161,7 +161,7 @@ title: Stochastic Calculus
 slug: stochastic-calculus
 level: graduate
 prereqs: [P4, N7]
-pages: 450
+pages: 415
 msc: [60H, 60J]
 status: writing
 ```

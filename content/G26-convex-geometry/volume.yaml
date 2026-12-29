@@ -1,0 +1,13 @@
+code: G26
+title: Convex Geometry
+slug: convex-geometry
+level: graduate
+budget: 450
+prerequisites: [N6]
+lean_lib: G26
+chapters:
+  - 01-helly
+  - 02-convex-bodies
+  - 03-polytopes
+  - 04-face-numbers
+  - 05-brunn-minkowski

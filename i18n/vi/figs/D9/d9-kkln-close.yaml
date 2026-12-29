@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-kkln-close.py in Vietnamese.
+alt:
+  d9-kkln-close: "Ba đường gấp khúc đi xuống trên k từ 0 đến 15, với khoảng cách từ 0 đến 0.5 trên trục đứng. Hàm đa số bắt đầu ở 0.5 và giảm theo từng bước hai đơn vị đến 0.10 tại k = 14. Hàm bộ lạc bắt đầu gần 0.49 và giữ nguyên ở 0.073 từ k = 12 đến 14. Công thức phi bắt đầu ở 0.36, giảm xuống 0.14 tại k = 1 và xuống 0.009 tại k = 11. Cả ba đường đều đạt 0 tại k = 15."

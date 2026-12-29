@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-lgt-isogonal.py in Vietnamese.
+'(a)~$P$ and $P^*$': '(a)~$P$ và $P^*$'
+'(b)~$H$ and $O$': '(b)~$H$ và $O$'
+alt:
+  g24-lgt-isogonal: 'Hai hình. (a) Tam giác ABC có một điểm P nằm bên trong, nối với ba đỉnh bằng các đoạn thẳng màu đen, và một điểm thứ hai P* nối với ba đỉnh bằng các đoạn thẳng được tô màu. Tại mỗi đỉnh, hai dấu góc bằng nhau cho thấy đoạn màu đen và đoạn được tô màu tạo với hai cạnh những góc bằng nhau. (b) Tam giác nhọn ABC trong đường tròn ngoại tiếp của nó, với trực tâm H trên đường cao kẻ từ A và tâm đường tròn ngoại tiếp O trên đoạn thẳng được tô màu kẻ từ A. Hai dấu góc bằng nhau đánh dấu góc giữa AB và đường cao, và góc giữa AO và AC.'

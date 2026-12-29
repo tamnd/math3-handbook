@@ -1,0 +1,6 @@
+# The labels of figs/G24/g24-rax-axis.py in Vietnamese.
+'(a)~two common points': '(a)~hai điểm chung'
+'(b)~one common point': '(b)~một điểm chung'
+'(c)~no common point': '(c)~không có điểm chung'
+alt:
+  g24-rax-axis: 'Ba hình, mỗi hình có hai đường tròn với hai tâm nối bằng một đường mảnh, và trục đẳng phương là một đường thẳng đứng nét đứt vuông góc với đường nối tâm. (a) Hai đường tròn cắt nhau tại X và Y, và trục đi qua X và Y. (b) Hai đường tròn tiếp xúc với nhau tại T, và trục là tiếp tuyến chung tại T. (c) Hai đường tròn không có điểm chung, và trục cắt đường nối tâm tại K và đi qua khoảng giữa hai đường tròn mà không gặp đường tròn nào.'

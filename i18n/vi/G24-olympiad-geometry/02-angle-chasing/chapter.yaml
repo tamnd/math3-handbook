@@ -1,0 +1,9 @@
+title: Tứ giác nội tiếp và biến đổi góc
+budget: 26
+concepts: [orthic-triangle, antiparallel-lines, complete-quadrilateral, miquel-point]
+figures: [g24-cyq-opening, g24-cyq-reflect, g24-cyq-orthic, g24-cyq-antiparallel, g24-cyq-arc-midpoint, g24-cyq-miquel-triangle, g24-cyq-complete-quadrilateral, g24-cyq-imo2022]
+sources: [djukic2006, imo2004, imo2006, imo2014, imo2018, imo2022, imo2024, coxeter1967]
+source: content/G24-olympiad-geometry/02-angle-chasing/chapter.yaml
+source_hash: "b2a3c0e4"
+translator: agent
+reviewed_by: ""

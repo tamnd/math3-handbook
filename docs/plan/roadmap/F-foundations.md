@@ -291,7 +291,7 @@ level: graduate
 prereqs: [F7, G5]
 pages: 450
 msc: [03B, 55U]
-status: planned
+status: writing
 ```
 
 **Why read it.** In homotopy type theory a proof of an equality is a path, and types behave like spaces. You can compute homotopy groups of spheres by writing programs, and isomorphic structures are equal by an axiom. It is a second foundation of mathematics beside sets and the type theory of Lean.
@@ -300,9 +300,9 @@ status: planned
 
 **Chapters.** 1 Martin-Löf type theory and identity types; 2 Paths, transport and the groupoid laws; 3 Homotopies, equivalences and contractible types; 4 The univalence axiom and function extensionality; 5 Propositions, sets and the hierarchy of n-types; 6 Higher inductive types: the circle, suspensions, pushouts; 7 Truncations and the image factorization; 8 The fundamental group of the circle; 9 Covering spaces and the Hopf fibration; 10 The Freudenthal suspension theorem; 11 Univalent mathematics: the structure identity principle; 12 Homotopy type theory and Lean.
 
-**Recent research.** The Homotopy Type Theory book (2013); the proof that $\pi_1(S^1) \simeq \mathbb{Z}$ by Licata and Shulman (2013); Brunerie's proof that $\pi_4(S^3) \simeq \mathbb{Z}/2$ (thesis, 2016), and the later computation in Cubical Agda that the Brunerie number is $\pm 2$ (Ljungström and Mörtberg); cubical type theory (Cohen, Coquand, Huber and Mörtberg, 2018) and Cubical Agda, in which univalence computes; Shulman's models in every (∞,1)-topos (2019); synthetic ∞-categories in simplicial type theory (Riehl and Shulman, 2017). F23 takes these further.
+**Recent research.** The Homotopy Type Theory book (2013); the proof that $\pi_1(S^1) \simeq \mathbb{Z}$ by Licata and Shulman (2013); Brunerie's proof that $\pi_4(S^3) \simeq \mathbb{Z}/2$ (thesis, 2016), and the later computation in Cubical Agda that the Brunerie number is $\pm 2$ (Ljungström and Mörtberg); cubical type theory (Cohen, Coquand, Huber and Mörtberg, 2018) and Cubical Agda, in which univalence computes; Shulman's models in every (∞,1)-topos (2019, a preprint); synthetic ∞-categories in simplicial type theory (Riehl and Shulman, 2017). F23 takes these further.
 
-**Sources.** The Univalent Foundations Program, Homotopy Type Theory (2013); Rijke, Introduction to Homotopy Type Theory (2022); Hatcher, Algebraic Topology (2002), for the classical side.
+**Sources.** The Univalent Foundations Program, Homotopy Type Theory (2013); Rijke, Introduction to Homotopy Type Theory (2025); Hatcher, Algebraic Topology (2002), for the classical side.
 
 **Mathlib.** Lean 4 has definitional proof irrelevance: its equality `a = b` is a proposition, and any two proofs of it are equal. Univalence would give two different proofs of `Bool = Bool`, one from each self-equivalence of `Bool`, so univalence is inconsistent with Lean and the synthetic theorems of F11 cannot be Lean theorems about Lean types. The Lean target is a written reason (D6) for each synthetic statement, and a model in Lean for the semantic ones: Kan complexes in `Mathlib/AlgebraicTopology/SimplicialSet` (`KanComplex`), `Mathlib/AlgebraicTopology/Quasicategory`, and the classical facts in `Mathlib/Topology/Homotopy` and `Mathlib/AlgebraicTopology/FundamentalGroupoid`.
 
@@ -316,18 +316,18 @@ level: graduate
 prereqs: [A5, N5, G2]
 pages: 450
 msc: [01A]
-status: planned
+status: writing
 ```
 
 **Why read it.** The theorems of your courses were found by people who did not know the modern definitions, often for other reasons than the ones the textbook gives. This volume reads the sources from Babylon to 1900 in translation, and shows how a field takes its shape, why some ideas waited centuries, and how to tell a historical claim from a legend.
 
 **Milestone.** A source-based account of one problem across four thousand years: the solution of polynomial equations from the Babylonian quadratic through al-Khwarizmi, Khayyam and Cardano to Abel and Galois, each step read in its primary source and restated in modern terms with what the restatement loses.
 
-**Chapters.** 1 Sources and methods: how we know what old mathematicians knew; 2 Mesopotamia and Egypt: tablets, papyri and Plimpton 322; 3 Greek mathematics: Euclid's Elements, incommensurability and exhaustion; 4 Archimedes and Apollonius; 5 China and India: the Nine Chapters, Aryabhata, Brahmagupta and the Kerala series; 6 Mathematics in Arabic: al-Khwarizmi, Khayyam's cubics and al-Kashi; 7 Medieval and Renaissance Europe: Fibonacci and the solution of the cubic; 8 Analytic geometry and the calculus: Descartes, Fermat, Newton and Leibniz; 9 The century of Euler; 10 Rigor in analysis: Cauchy, Weierstrass and Dedekind; 11 Algebra becomes structure: Gauss, Abel, Galois and Dedekind; 12 Non-Euclidean geometry and Riemann; 13 Cantor, the infinite and Hilbert's problems of 1900.
+**Chapters.** 1 Sources and methods: how we know what old mathematicians knew; 2 Mesopotamia and Egypt: tablets, papyri and Plimpton 322; 3 Greek mathematics: Euclid's Elements, incommensurability and exhaustion; 4 Archimedes and Apollonius; 5 China and India: the Nine Chapters, Aryabhata, Brahmagupta and the Kerala series; 6 Mathematics in Arabic: al-Khwarizmi, Khayyam's cubics and al-Kashi; 7 Medieval and Renaissance Europe: Fibonacci and the solution of the cubic; 8 Analytic geometry and the calculus: Descartes, Fermat, Newton and Leibniz; 9 The century of Euler; 10 Rigor in analysis: Cauchy, Weierstrass and Dedekind; 11 Algebra becomes structure: Lagrange, Gauss, Abel, Galois and Dedekind; 12 Geometry, the infinite and Hilbert: non-Euclidean geometry, Riemann, Cantor and the problems of 1900. The plan (docs/plan/98_f12.md, Section 1.3) joins the chapters 12 (Non-Euclidean geometry and Riemann) and 13 (Cantor, the infinite and Hilbert's problems of 1900) of the first roadmap into Chapter 12.
 
-**Recent research.** The reading of Plimpton 322 as a table made by scribal methods (Robson, 2001), against the trigonometric reading of Mansfield and Wildberger (2017); the edition of the Archimedes Palimpsest (Netz, Noel, Tchernetska and Wilson, 2011), which showed Archimedes counting infinite sets in the Method; Netz's A New History of Greek Mathematics (2022); the radiocarbon dating of the Bakhshali manuscript announced by the Bodleian Libraries (2017) and the debate over it; the complete edition of Ramanujan's lost notebook by Andrews and Berndt (five parts, 2005 to 2018); the critical edition of the Nine Chapters by Chemla and Guo Shuchun (2004) and later work on the Chinese commentaries.
+**Recent research.** The reading of Plimpton 322 as a table made by scribal methods (Robson, 2001), against the trigonometric reading of Mansfield and Wildberger (2017); the edition of the Archimedes Palimpsest (Netz, Noel, Tchernetska and Wilson, 2011), which Netz and his co-authors read as Archimedes counting infinite sets in the Method; Netz's A New History of Greek Mathematics (2022); the radiocarbon dating of the Bakhshali manuscript announced by the Bodleian Libraries (2017) and the debate over it; the complete edition of Ramanujan's lost notebook by Andrews and Berndt (five parts, 2005 to 2018); the critical edition of the Nine Chapters by Chemla and Guo Shuchun (2004) and later work on the Chinese commentaries.
 
-**Sources.** Katz, A History of Mathematics (2009); Stillwell, Mathematics and Its History (2010); Robson and Stedall (eds.), The Oxford Handbook of the History of Mathematics (2009).
+**Sources.** Katz, A History of Mathematics (2009); Stillwell, Mathematics and Its History (2010); Robson and Stedall (eds.), The Oxford Handbook of the History of Mathematics (2008).
 
 **Mathlib.** Little support for history as such; the Lean boxes state the theorems in modern form: `Mathlib/NumberTheory/PythagoreanTriples.lean` for Plimpton 322, `Mathlib/FieldTheory/Galois` and `Mathlib/FieldTheory/AbelRuffini.lean` for the milestone.
 

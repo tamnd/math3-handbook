@@ -1,0 +1,4 @@
+# The labels of figs/F11/f11-mltt-sigma.py in Vietnamese.
+'$\Sigma(x : A)\, B(x)$ over a line': '$\Sigma(x : A)\, B(x)$ trên một đường thẳng'
+alt:
+  f11-mltt-sigma: "Hai hình cạnh nhau. Ở bên trái là một đường thẳng nằm ngang A, với một miền tô màu ở phía trên có chiều cao thay đổi dọc theo đường thẳng. Một đoạn thẳng đứng phía trên một điểm a là thớ B của a, một dấu chấm trên đó là cặp (a, b), và một mũi tên nét đứt ghi pr 1 đi từ dấu chấm xuống a. Ở bên phải là bốn điểm đáy 0, 1, 2, 3 trên một đường thẳng, với 0, 1, 2 và 3 dấu chấm ở phía trên chúng, cho các thớ Fin của x. Dấu chấm của cặp (3, 1) được đánh dấu."

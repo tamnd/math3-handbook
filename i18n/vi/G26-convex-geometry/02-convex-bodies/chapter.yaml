@@ -1,0 +1,9 @@
+title: "Vật thể lồi và hàm tựa"
+budget: 32
+concepts: [convex-body, support-function-convex-body, sublinear-function, minkowski-sum, width-of-convex-body, mean-width, blaschke-selection-theorem, exposed-point, exposed-face, straszewicz-theorem, body-of-constant-width, shapley-folkman-theorem]
+figures: [g26-cbod-reuleaux, g26-cbod-support, g26-cbod-sum, g26-cbod-hausdorff, g26-cbod-polygons, g26-cbod-exposed, g26-cbod-arc]
+sources: [blaschke1916, rockafellar1970, straszewicz1935, bonnesenfenchel1934, hugweil2020, harrell2002]
+source: content/G26-convex-geometry/02-convex-bodies/chapter.yaml
+source_hash: "79af47e5"
+translator: agent
+reviewed_by: ""

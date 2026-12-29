@@ -1,0 +1,13 @@
+code: D15
+title: Thuật toán ngẫu nhiên
+slug: randomized-algorithms
+level: graduate
+budget: 400
+prerequisites: [D4, D12, P4]
+lean_lib: D15
+chapters:
+  - 01-min-cut-contraction
+source: content/D15-randomized-algorithms/volume.yaml
+source_hash: "a07141a2"
+translator: agent
+reviewed_by: ""

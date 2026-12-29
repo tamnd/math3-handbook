@@ -1,0 +1,12 @@
+key: burkehoheisel2013
+type: article
+authors: [James V. Burke, Tim Hoheisel]
+title: Epi-convergent smoothing with applications to convex composite functions
+journal: SIAM Journal on Optimization
+volume: 23
+number: 3
+year: 2013
+pages: 1457-1479
+doi: 10.1137/120889812
+open: false
+note: Builds smooth approximations that epi-converge to a convex function, and recalls the history of epi-convergence from Wijsman on.

@@ -1,0 +1,9 @@
+title: "Tính siêu co"
+budget: 28
+concepts: [bonami-lemma, two-point-inequality, hypercontractive-inequality, small-set-expansion-cube, level-k-inequality, fkn-theorem]
+figures: [d9-hypc-region, d9-hypc-spread, d9-hypc-two-point, d9-hypc-induction, d9-hypc-small-sets, d9-hypc-levels, d9-hypc-fkn]
+sources: [odonnell2014, bonami1970, beckner1975, gross1975, friedgutkalainaor2002, jendrejoleszkiewiczwojtaszczyk2015, mathlib2026]
+source: content/D9-boolean-functions/06-hypercontractivity/chapter.yaml
+source_hash: "4d50d0b1"
+translator: agent
+reviewed_by: ""

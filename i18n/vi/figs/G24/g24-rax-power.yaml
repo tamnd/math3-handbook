@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-rax-power.py in Vietnamese.
+'(a)~$P$ inside: the product is negative': '(a)~$P$ nằm bên trong: tích là số âm'
+'(b)~$P$ outside: secant and tangent': '(b)~$P$ nằm bên ngoài: cát tuyến và tiếp tuyến'
+alt:
+  g24-rax-power: 'Hai hình, mỗi hình có một đường tròn tâm O. (a) Một điểm P bên trong đường tròn và một dây cung AB đi qua P; đường vuông góc kẻ từ O cắt dây cung tại trung điểm F của nó, với dấu góc vuông. (b) Một điểm P bên ngoài đường tròn; một đường thẳng đi từ P cắt đường tròn tại A rồi tại B, với chân F của đường vuông góc kẻ từ O nằm giữa hai điểm này; một đường thẳng thứ hai đi từ P tiếp xúc với đường tròn tại T, và bán kính OT vuông góc với PT.'

@@ -1,0 +1,8 @@
+key: barvinok2010
+type: notes
+authors: [Alexander Barvinok]
+title: "Math 669: Combinatorics of Polytopes"
+year: 2010
+url: https://sites.lsa.umich.edu/barvinok/wp-content/uploads/sites/1434/2025/05/polynotes669.pdf
+open: true
+note: Course notes of the Winter 2010 term. Section 6 has Fourier-Motzkin elimination, Section 11 the Birkhoff polytope with its vertices in Theorem 11.2, Section 14 the permutation polytope, Sections 16 and 17 polarity, Section 25 the upper bound theorem, Section 26 Balinski's theorem, which it says M. L. Balinski proved in 1961, and Section 27 the algorithm of G. Kalai that recovers the faces of a simple polytope from its graph.
