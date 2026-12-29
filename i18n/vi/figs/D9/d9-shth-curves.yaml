@@ -1,0 +1,8 @@
+# The labels of figs/D9/d9-shth-curves.py in Vietnamese.
+'(a)~a triangle': '(a)~có tam giác'
+'(b)~connected': '(b)~liên thông'
+'n = 20': 'n = 20'
+'n = 100': 'n = 100'
+'n = 500': 'n = 500'
+alt:
+  d9-shth-curves: "Hai khung hình gồm các đường cong tăng từ 0 lên 1 theo p chia cho xác suất tới hạn, từ 0 đến 2.5. Khung a, có tam giác: ba đường cong với 20, 100 và 500 đỉnh nằm sát nhau và sát một đường cong giới hạn vẽ bằng nét gạch chấm, và chúng tăng trên phần lớn khoảng giá trị. Khung b, liên thông: đường cong với 500 đỉnh dốc nhất, đường cong với 20 đỉnh ít dốc nhất, và cả ba đường cong đi qua giá trị 1/2 tại 1."

@@ -1,0 +1,3 @@
+# The labels of figs/C17/c17-mxmn-disks.py in Vietnamese.
+alt:
+  c17-mxmn-disks: "Hai hình tròn đơn vị được tô màu, ghi C_1 ở bên trái và C_2 ở bên phải, tiếp xúc nhau tại gốc tọa độ. Từ gốc tọa độ, một mũi tên chỉ sang phải, ghi N của C_1 tại 0, và một mũi tên chỉ sang trái, ghi N của C_2 tại 0. Một mũi tên nét đứt chỉ thẳng lên từ gốc tọa độ, ghi (0, 1)."

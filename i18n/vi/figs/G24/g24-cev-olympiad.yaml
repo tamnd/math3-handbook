@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-cev-olympiad.py in Vietnamese.
+'(a)~IMO 1982, Problem 5': '(a)~IMO 1982, Bài 5'
+'(b)~CMO 1994, Problem 5': '(b)~CMO 1994, Bài 5'
+alt:
+  g24-cev-olympiad: 'Hai hình. (a) Một lục giác đều ABCDEF với A ở phía trên bên trái và B ở trên cùng, các đỉnh chạy theo chiều kim đồng hồ. Các đường chéo AC và CE được vẽ, và đoạn thẳng BE cắt AC tại G. Tam giác GCE được tô màu. Một đường thẳng đi qua B cắt AC tại M và cắt CE tại N. (b) Một tam giác nhọn ABC với đường cao AD và một điểm H nằm trên đường cao đó. Các đường thẳng BH và CH cắt các cạnh đối diện tại E và F. Đường thẳng đi qua A và song song với BC cắt các đường thẳng DF và DE tại P và Q, với các vạch giống nhau trên AP và AQ, và các cung giống nhau đánh dấu hai góc FDH và EDH.'

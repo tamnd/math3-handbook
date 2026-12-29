@@ -1,0 +1,9 @@
+title: "Định lý Kahn-Kalai-Linial và định lý Friedgut"
+budget: 32
+concepts: [kahn-kalai-linial-theorem, transitive-function, talagrand-influence-inequality, noise-sensitivity-theorem, junta, friedgut-junta-theorem]
+figures: [d9-kkln-influences, d9-kkln-derivative, d9-kkln-weights, d9-kkln-integral, d9-kkln-close, d9-kkln-bits, d9-kkln-lattice]
+sources: [odonnell2014, kahnkalailinial1988, talagrand1994, friedgut1998, benjaminikalaischramm1999, benjaminikalaischramm2003, garbansteif2014, faliksamorodnitsky2007, rossignol2006, kellerkindler2013, eldangross2022, eldankindlerlifshitzminzer2025, bourgain2002, dinurfriedgutkindlerodonnell2007, blais2009, bourgainetal1992, ajtailinial1993, turturean2026, blancdocterstrassletan2026, huffstutlermiloschewskypodder2026]
+source: content/D9-boolean-functions/07-influences-and-juntas/chapter.yaml
+source_hash: "b8b196ff"
+translator: agent
+reviewed_by: ""
