@@ -46,7 +46,7 @@ Mẹo trung vị. Bên trái: năm ước lượng của $\theta$; ba ước lư
 Trung bình $\frac{1}{2k+1}\sum_j Z_j$ không có tính chất của @prop:bins-median-trick. Cho mỗi $Z_j$ bằng $\theta$ với xác suất $\frac{3}{4}$ và bằng $\theta + 4(2k+1)\varepsilon$ với xác suất $\frac{1}{4}$. Khi đó một bản sao xấu kéo trung bình đi $4\varepsilon$, nên trung bình xấu mỗi khi có ít nhất một bản sao xấu. Điều này có xác suất $1 - (\frac{3}{4})^{2k+1}$, tiến tới $1$. Trung vị bỏ qua độ lớn của các giá trị xấu. Nó chỉ đếm xem có bao nhiêu giá trị xấu.
 :::
 
-Mẹo này sẽ trở lại ở phần sau của cuốn sách này. Chương 6 (luồng dữ liệu và bản phác) lấy trung vị của một vài bản phác, và Chương 10 (đếm gần đúng) lấy trung vị của một vài bộ ước lượng tích.
+Mẹo này sẽ trở lại ở phần sau của cuốn sách này. Chương 6 (luồng dữ liệu và bản phác thảo) lấy trung vị của một vài bản phác thảo, và Chương 10 (đếm gần đúng) lấy trung vị của một vài bộ ước lượng tích.
 
 ::: check chk:bins-median
 
