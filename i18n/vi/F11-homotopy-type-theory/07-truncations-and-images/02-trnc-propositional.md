@@ -11,7 +11,7 @@ Mục này thêm phép chặt cụt mệnh đề $\lVert A \rVert$ vào lý thuy
 ## Các quy tắc
 
 ::: definition def:trnc-propositional (Phép chặt cụt mệnh đề) {lean="none: Lean's Nonempty is a Prop with a proof irrelevant equality, so the induction rule into families of propositions in all universes and the judgement on points have no content there"}
-Cho $A : \mathcal{U}_i$. **Phép chặt cụt mệnh đề** (propositional truncation) của $A$ là một kiểu $\lVert A \rVert$ với các quy tắc sau.
+Cho $A : \mathcal{U}_i$. **Phép chặt cụt mệnh đề** của $A$ là một kiểu $\lVert A \rVert$ với các quy tắc sau.
 
 1. Tạo kiểu: $\lVert A \rVert$ là một kiểu của $\mathcal{U}_i$.
 2. Hàm tạo: một điểm $\lvert a \rvert : \lVert A \rVert$ với mỗi $a : A$, và một phần tử $\tau_A : \mathrm{isProp}(\lVert A \rVert)$.
@@ -35,7 +35,7 @@ Cho $A : \mathcal{U}_i$, cho $B : \mathcal{U}_j$ là một mệnh đề, và cho
 Áp dụng @def:trnc-propositional cho họ hằng $P(z) := B$, với $\sigma(z)$ là chứng minh đã cho rằng $B$ là một mệnh đề và $d := f$. Quy tắc tính cho phán đoán cần có.
 :::
 
-Cuốn sách này lấy các quy tắc của @def:trnc-propositional làm một lược đồ, giống như với đường tròn và đối tích thớ. Người ta đã biết hai phép dựng từ các quy tắc khác, và ta dẫn chúng mà không chứng minh. Phép thứ nhất là phép dựng trục và nan hoa (hub and spoke), dựng $\lVert A \rVert_n$ từ các mặt cầu và các đối tích thớ [@hottbook2013, Sections 6.7 and 7.3]. Phép thứ hai là phép dựng bằng phép nối (join construction) của Rijke. Nó dựng ảnh của một ánh xạ, và từ đó dựng phép $n$-chặt cụt với mỗi $n \ge -1$, trong một vũ trụ đơn trị đóng dưới các bộ đối cân bằng [@rijke2017]. Không chứng minh nào trong cuốn sách này dùng hai phép dựng đó.
+Cuốn sách này lấy các quy tắc của @def:trnc-propositional làm một lược đồ, giống như với đường tròn và đối tích thớ. Người ta đã biết hai phép dựng từ các quy tắc khác, và ta dẫn chúng mà không chứng minh. Phép thứ nhất là phép dựng trục và nan hoa, dựng $\lVert A \rVert_n$ từ các mặt cầu và các đối tích thớ [@hottbook2013, Sections 6.7 and 7.3]. Phép thứ hai là phép dựng bằng phép nối của Rijke. Nó dựng ảnh của một ánh xạ, và từ đó dựng phép $n$-chặt cụt với mỗi $n \ge -1$, trong một vũ trụ đơn trị đóng dưới các bộ đối cân bằng [@rijke2017]. Không chứng minh nào trong cuốn sách này dùng hai phép dựng đó.
 
 ## Logic với các phép chặt cụt
 

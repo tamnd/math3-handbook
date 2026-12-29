@@ -13,7 +13,7 @@ Các đường giữa hai điểm $\lvert x \rvert_{n+1}$ và $\lvert y \rvert_{
 ::: theorem thm:trnc-paths (Các đường trong một phép chặt cụt) {lean="none: univalence is false in Lean, and the proof needs the type of n-types to be an (n+1)-type"}
 Cho $n \ge -2$, $A : \mathcal{U}_i$ và $x, y : A$. Có một tương đương
 $$ \bigl(\lvert x \rvert_{n+1} = \lvert y \rvert_{n+1}\bigr) \simeq \lVert x = y \rVert_n $$
-mà nghịch đảo của nó đưa $\lvert p \rvert_n$ tới $\mathrm{ap}_{\lvert \cdot \rvert_{n+1}}(p)$ với mỗi $p : x = y$. Với $n \ge -1$, điều này đúng theo phán đoán, và với $n = -2$, nó đúng sai khác một đường. Chứng minh dùng các tiên đề đơn trị cho $\mathcal{U}_i$ và $\mathcal{U}_{i+1}$.
+mà nghịch đảo của nó đưa $\lvert p \rvert_n$ tới $\mathrm{ap}_{\lvert \cdot \rvert_{n+1}}(p)$ với mỗi $p : x = y$. Với $n \ge -1$, điều này đúng theo phán đoán, và với $n = -2$, nó chỉ đúng sai khác một đường. Chứng minh dùng các tiên đề đơn trị cho $\mathcal{U}_i$ và $\mathcal{U}_{i+1}$.
 :::
 
 ::: proof

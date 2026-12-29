@@ -11,7 +11,7 @@ Trong Lean, các [[quotient-type|kiểu thương]] của @def:sfq-quotient-type 
 ## Thương và các ánh xạ của nó
 
 ::: definition def:trnc-quotient (Thương tập hợp) {lean="none: Lean's Quot is a kernel constant and its types are sets by the proof irrelevant equality of Prop, so the construction by a coequalizer and a truncation has no counterpart there"}
-Cho $A : \mathcal{U}_i$ và cho $R : A \to A \to \mathcal{U}_i$ là một họ các mệnh đề. Đặt $E := \sum_{a, b : A} R(a, b)$, với các ánh xạ $\pi_1(a, b, r) := a$ và $\pi_2(a, b, r) := b$ từ $E$ tới $A$. **Thương tập hợp của một kiểu** $A$ theo $R$ (set quotient) là
+Cho $A : \mathcal{U}_i$ và cho $R : A \to A \to \mathcal{U}_i$ là một họ các mệnh đề. Đặt $E := \sum_{a, b : A} R(a, b)$, với các ánh xạ $\pi_1(a, b, r) := a$ và $\pi_2(a, b, r) := b$ từ $E$ tới $A$. **Thương tập hợp của một kiểu** $A$ theo $R$ là
 $$ A / R := \bigl\lVert \mathrm{coeq}(\pi_1, \pi_2) \bigr\rVert_0, $$
 một kiểu của $\mathcal{U}_i$. Với $a : A$, đặt $[a] := \lvert \iota(a) \rvert_0$. Với $e \equiv (a, b, r) : E$, đặt $q(e) := \mathrm{ap}_{\lvert \cdot \rvert_0}(\kappa(e))$, một đường $[a] = [b]$.
 :::
@@ -32,7 +32,7 @@ Phần này dùng tính ngoại diên của hàm cho $\mathcal{U}_{\max(i, j)}$.
 ::: proof
 Phần 1. Mỗi $P(x)$ là một mệnh đề, nên nó là một tập hợp theo @prop:ntyp-cumulative. Quy nạp vào họ $P$, nay xem là một họ các tập hợp (@def:trnc-n), đưa khẳng định về một lát cắt của $P'(z) := P(\lvert z \rvert_0)$ trên bộ đối cân bằng, với giá trị $d(a)$ tại $\iota(a)$. Áp dụng @cor:hits-coequalizer-induction cho $P'$, với $b := d$. Với mỗi $e : E$, hệ quả này cần một đường nằm trên $\kappa(e)$, nghĩa là một đường giữa hai phần tử của một kiểu $P'(\iota(\pi_2(e)))$. Có một đường như thế, vì kiểu này là một mệnh đề. Lát cắt $s$ mà ta được có $s([a]) \equiv d(a)$, vì cả hai quy tắc tính đều là phán đoán.
 
-Phần 2. Ánh xạ $s \mapsto s \circ \lvert \cdot \rvert_0$ là một tương đương $(A / R \to Y) \simeq (\mathrm{coeq}(\pi_1, \pi_2) \to Y)$ theo phần 2 của @prop:trnc-universal, vì $Y$ là một tập hợp. Hợp nó với tương đương của @prop:hits-coequalizer-universal áp dụng sau. Hợp thành đưa $t$ tới $(t \circ [\cdot], \lambda e.\, \mathrm{ap}_{t \circ \lvert \cdot \rvert_0}(\kappa(e)))$. Phần 3 của @prop:pths-ap-laws cho $\mathrm{ap}_{t \circ \lvert \cdot \rvert_0}(\kappa(e)) = \mathrm{ap}_t(q(e))$. Tính ngoại diên của hàm biến các đường này thành một đồng luân giữa hợp thành và ánh xạ $t \mapsto (t \circ [\cdot], \lambda e.\, \mathrm{ap}_t(q(e)))$. Vậy ánh xạ này là một tương đương, theo @lem:eqvt-homotopic-equivalence. Cuối cùng, phần 4 của @cor:uafe-universal-dependent, dùng hai lần, lần thứ hai ở bên trong $\prod_a$ với @cor:uafe-pi-fibrewise, curry hóa $\prod_{e : E}$ thành $\prod_{a, b : A} \prod_{r : R(a, b)}$.
+Phần 2. Ánh xạ $s \mapsto s \circ \lvert \cdot \rvert_0$ là một tương đương $(A / R \to Y) \simeq (\mathrm{coeq}(\pi_1, \pi_2) \to Y)$ theo phần 2 của @prop:trnc-universal, vì $Y$ là một tập hợp. Hợp nó với tương đương của @prop:hits-coequalizer-universal áp dụng sau. Hợp thành đưa $t$ tới $(t \circ [\cdot], \lambda e.\, \mathrm{ap}_{t \circ \lvert \cdot \rvert_0}(\kappa(e)))$. Phần 3 của @prop:pths-ap-laws cho $\mathrm{ap}_{t \circ \lvert \cdot \rvert_0}(\kappa(e)) = \mathrm{ap}_t(q(e))$. Tính ngoại diên của hàm biến các đường này thành một đồng luân giữa hợp thành và ánh xạ $t \mapsto (t \circ [\cdot], \lambda e.\, \mathrm{ap}_t(q(e)))$. Vậy ánh xạ này là một tương đương, theo @lem:eqvt-homotopic-equivalence. Cuối cùng, phép currying ở phần 4 của @cor:uafe-universal-dependent, dùng hai lần, lần thứ hai ở bên trong $\prod_a$ với @cor:uafe-pi-fibrewise, biến $\prod_{e : E}$ thành $\prod_{a, b : A} \prod_{r : R(a, b)}$.
 :::
 
 Nói bằng lời: một ánh xạ từ $A / R$ vào một tập hợp là một ánh xạ $h$ trên $A$ tôn trọng $R$. Đây là tính chất phổ dụng của @thm:sfq-lift, với “một tập hợp $Y$” thay cho “một kiểu $\beta$”. Trong Lean, mỗi kiểu là một tập hợp theo nghĩa này, vì đẳng thức của nó không phân biệt chứng minh. Trong bối cảnh đơn trị, hạn chế ở các tập hợp là cần thiết: một ánh xạ vào một kiểu có các vòng không tầm thường có thể thấy nhiều hơn các lớp.
@@ -47,7 +47,7 @@ $$ \begin{aligned} \rho &: \textstyle\prod_{a} R(a, a), \qquad \sigma : \textsty
 Khi đó với $a, b : A$, có một tương đương $([a] = [b]) \simeq R(a, b)$ mà nghịch đảo của nó đưa $r$ tới $q(a, b, r)$. Chứng minh dùng các tiên đề đơn trị cho $\mathcal{U}_i$ và $\mathcal{U}_{i+1}$.
 :::
 
-Ta gọi tính chất này là tính hữu hiệu (effectiveness) của thương. Ý tưởng là biến $R$ thành một họ $D$ trên $A / R \times A / R$ có giá trị là các mệnh đề, rồi so sánh $D(x, y)$ với $x = y$ nhờ mã hóa và giải mã, như trong @thm:trnc-paths. Họ $D$ nhận giá trị trong $\mathrm{hProp}_{\mathcal{U}_i}$, và ở đó hai mệnh đề có các ánh xạ theo cả hai chiều thì bằng nhau.
+Ý tưởng là biến $R$ thành một họ $D$ trên $A / R \times A / R$ có giá trị là các mệnh đề, rồi so sánh $D(x, y)$ với $x = y$ nhờ mã hóa và giải mã, như trong @thm:trnc-paths. Họ $D$ nhận giá trị trong $\mathrm{hProp}_{\mathcal{U}_i}$, và ở đó hai mệnh đề có các ánh xạ theo cả hai chiều thì bằng nhau.
 
 ::: proof
 Viết $\mathrm{hProp} := \mathrm{hProp}_{\mathcal{U}_i}$, một kiểu của $\mathcal{U}_{i+1}$, như trong @prop:ntyp-prop-extensionality. Với $a, b : A$, cho $u_{a, b} : \mathrm{isProp}(R(a, b))$ là chứng minh đã cho.

@@ -13,7 +13,7 @@ Một kiểu là một $n$-kiểu khi nó không có thông tin nào ở trên b
 ::: definition def:trnc-connected (Các kiểu và các ánh xạ liên thông) {lean="none: Lean's types are sets up to the proof irrelevant equality of Prop, so connectedness at levels above -1 has no counterpart there"}
 Cho $n \ge -2$.
 
-1. Một kiểu $A$ là một **kiểu n-liên thông** (n-connected type) nếu $\lVert A \rVert_n$ co rút được. Ta viết $\mathrm{isConn}_n(A) := \mathrm{isContr}(\lVert A \rVert_n)$.
+1. Một kiểu $A$ là một **kiểu n-liên thông** nếu $\lVert A \rVert_n$ co rút được. Ta viết $\mathrm{isConn}_n(A) := \mathrm{isContr}(\lVert A \rVert_n)$.
 2. Một ánh xạ $f : A \to B$ là một **ánh xạ n-liên thông** (n-connected map) nếu $\mathrm{fib}_f(b)$ là một kiểu $n$-liên thông với mỗi $b : B$.
 
 Ta cũng nói rằng $A$ là $n$-liên thông và $f$ là $n$-liên thông.
@@ -58,7 +58,7 @@ $$ \begin{aligned} \prod_{b : B} P(b) &\simeq \prod_{b : B} \bigl(\lVert \mathrm
 
 1. Ánh xạ thứ nhất là $s \mapsto \lambda b.\, \lambda w.\, s(b)$. Nó là một tương đương theo sự kiện thứ hai tại mỗi $b$ và sự kiện thứ nhất, vì mỗi $\lVert \mathrm{fib}_f(b) \rVert_n$ co rút được.
 2. Ánh xạ thứ hai là phép hợp thành với $\lvert \cdot \rvert_n$ áp dụng trước, tại mỗi $b$. Nó là một tương đương theo phần 2 của @prop:trnc-universal, vì $P(b)$ là một $n$-kiểu, và theo sự kiện thứ nhất.
-3. Ánh xạ thứ ba là phép curry hóa tại mỗi $b$, theo phần 4 của @cor:uafe-universal-dependent và sự kiện thứ nhất.
+3. Ánh xạ thứ ba là phép currying tại mỗi $b$, theo phần 4 của @cor:uafe-universal-dependent và sự kiện thứ nhất.
 4. Ánh xạ thứ tư đổi chỗ hai đối số. Nó là nghịch đảo của chính nó, theo phán đoán.
 5. Ánh xạ thứ năm đưa $t$ tới $\lambda a.\, t(a, f(a), \mathrm{refl}_{f(a)})$. Nghịch đảo của nó đưa $u$ tới hàm được định nghĩa bằng quy nạp đường có gốc theo $p$, với giá trị $u(a)$ tại $p \equiv \mathrm{refl}_{f(a)}$. Một hợp thành là $\mathrm{id}$ theo quy tắc tính. Với hợp thành kia, hai hàm trùng nhau tại $(b, p) \equiv (f(a), \mathrm{refl})$, nên quy nạp đường có gốc cho một đồng luân, và tính ngoại diên của hàm cho một đường.
 

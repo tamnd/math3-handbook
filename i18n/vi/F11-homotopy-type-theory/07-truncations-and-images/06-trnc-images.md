@@ -13,10 +13,10 @@ Trong lý thuyết tập hợp, một ánh xạ $f : A \to B$ được phân tí
 ::: definition def:trnc-image (Ảnh và toàn ánh) {lean="none: Mathlib's Set.range is a subset with a Prop membership, so the n-image for n above -1 has no counterpart there"}
 Cho $n \ge -2$, $A : \mathcal{U}_i$, $B : \mathcal{U}_j$ và $f : A \to B$.
 
-1. **n-ảnh** (n-image) của $f$ là kiểu
+1. **n-ảnh** của $f$ là kiểu
 $$ \mathrm{im}_n(f) := \sum_{b : B} \lVert \mathrm{fib}_f(b) \rVert_n, $$
 một kiểu của $\mathcal{U}_{\max(i, j)}$. Đi kèm với nó là $h_f : A \to \mathrm{im}_n(f)$, $h_f(a) := (f(a), \lvert (a, \mathrm{refl}_{f(a)}) \rvert_n)$, và $g_f := \mathrm{pr}_1 : \mathrm{im}_n(f) \to B$. Ảnh của $f$ là $\mathrm{im}(f) := \mathrm{im}_{-1}(f)$.
-2. Ánh xạ $f$ là một **toàn ánh giữa các kiểu** (surjective map of types), hay gọn hơn là một toàn ánh, nếu có một phần tử của
+2. Ánh xạ $f$ là một **toàn ánh giữa các kiểu**, hay gọn hơn là một toàn ánh, nếu có một phần tử của
 $$ \prod_{b : B} \lVert \mathrm{fib}_f(b) \rVert. $$
 :::
 
