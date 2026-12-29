@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C13-monte-carlo-methods/02-generating-random-variables/solutions.md
-source_hash: "c00f8031"
+source_hash: "4d506712"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 
 ::: answer chk:rvgn-uniform
 
-1. Đặt $h = 2^{-53}$ và $K = 2^{53} = 1/h$. Khi đó $\mathbb{E} U^2 = h^2 \sum_{k < K} k^2 = h^2 (K - 1) K (2K - 1)/6 = (1 - h)(2 - h)/6$. Vậy $\mathbb{E} U^2 - \frac13 = -\frac{h}{2} + \frac{h^2}{6}$. Hàm $x^2$ có hằng số Lipschitz $L = 2$ trên $[0, 1]$, nên phần 2 cho phép một sai số đến $h$. Sai số $\frac{h}{2} - \frac{h^2}{6}$ nhỏ hơn $h$, nên kết quả phù hợp.
+1. Đặt $h = 2^{-53}$ và $K = 2^{53} = 1/h$. Khi đó $\mathbb{E} U^2 = h^3 \sum_{k < K} k^2 = h^3 (K - 1) K (2K - 1)/6 = (1 - h)(2 - h)/6$. Vậy $\mathbb{E} U^2 - \frac13 = -\frac{h}{2} + \frac{h^2}{6}$. Hàm $x^2$ có hằng số Lipschitz $L = 2$ trên $[0, 1]$, nên phần 2 cho phép một sai số đến $h$. Sai số $\frac{h}{2} - \frac{h^2}{6}$ nhỏ hơn $h$, nên kết quả phù hợp.
 2. $c_1 + c_2 a = -5 + 5 = 0$. Các điểm $(u_k, u_{k+1})$ nằm trên các đường thẳng $-5 x_1 + x_2 = j$. Trong hình vuông mở, $-5 < -5 x_1 + x_2 < 1$, nên $j \in \{-4, \dots, 0\}$: năm đường thẳng, như trong phần 1 của @thm:rvgn-lcg-lattice.
 3. $A 0 = 0$, nên trạng thái $0$ là điểm bất động và có chu kỳ $1$. Vì $A$ khả nghịch, một trạng thái khác không không bao giờ đi đến $0$. Định lý nói về $2^s - 1$ trạng thái khác không.
 :::

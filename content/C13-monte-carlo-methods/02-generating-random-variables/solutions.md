@@ -14,7 +14,7 @@ title: Solutions
 
 ::: answer chk:rvgn-uniform
 
-1. Put $h = 2^{-53}$ and $K = 2^{53} = 1/h$. Then $\mathbb{E} U^2 = h^2 \sum_{k < K} k^2 = h^2 (K - 1) K (2K - 1)/6 = (1 - h)(2 - h)/6$. So $\mathbb{E} U^2 - \frac13 = -\frac{h}{2} + \frac{h^2}{6}$. The function $x^2$ has the Lipschitz constant $L = 2$ on $[0, 1]$, so part 2 allows an error up to $h$. The error $\frac{h}{2} - \frac{h^2}{6}$ is below $h$, so it agrees.
+1. Put $h = 2^{-53}$ and $K = 2^{53} = 1/h$. Then $\mathbb{E} U^2 = h^3 \sum_{k < K} k^2 = h^3 (K - 1) K (2K - 1)/6 = (1 - h)(2 - h)/6$. So $\mathbb{E} U^2 - \frac13 = -\frac{h}{2} + \frac{h^2}{6}$. The function $x^2$ has the Lipschitz constant $L = 2$ on $[0, 1]$, so part 2 allows an error up to $h$. The error $\frac{h}{2} - \frac{h^2}{6}$ is below $h$, so it agrees.
 2. $c_1 + c_2 a = -5 + 5 = 0$. The points $(u_k, u_{k+1})$ lie on the lines $-5 x_1 + x_2 = j$. In the open square, $-5 < -5 x_1 + x_2 < 1$, so $j \in \{-4, \dots, 0\}$: five lines, as in part 1 of @thm:rvgn-lcg-lattice.
 3. $A 0 = 0$, so the state $0$ is fixed and has the period $1$. Since $A$ is invertible, a nonzero state never reaches $0$. The theorem is about the $2^s - 1$ nonzero states.
 :::

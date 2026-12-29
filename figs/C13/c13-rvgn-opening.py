@@ -104,9 +104,9 @@ for xs in SAMPLES:
     assert chi2 < 80, chi2
     HISTS.append([k / (N * W) for k in c])
 
-ALT = ("Two panels. Left: a chain of five boxes joined by arrows, from the word B1 to U = 0.8579, to E = 1.9509, "
-       "to the test with V = 0.4716 below the bound 0.6363, to Z = -1.9509, with the words B2 and B3 feeding the "
-       "test and the sign. Right: three step histograms of normal samples from rejection, Box and Muller, and the "
+ALT = ("Two panels. Left: a chain of four boxes joined by arrows, from the word B1 to U = 0.8579, to E = 1.9509 "
+       "and, through the test V <= exp(-(E - 1)^2/2) written on the arrow, to Z = -1.9509. Two side boxes feed the "
+       "chain: B2 with V = 0.4716 points to the test, and B3 gives the sign. Right: three step histograms of normal samples from rejection, Box and Muller, and the "
        "ratio of uniforms, which lie on top of each other and on the bell curve of the normal density.")
 
 
