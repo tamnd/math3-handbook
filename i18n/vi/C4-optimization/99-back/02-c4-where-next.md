@@ -22,7 +22,7 @@ Việc huấn luyện một mô hình là tìm cực tiểu của một hàm m�
 
 ## C17 Giải tích lồi
 
-Các Chương 1, 2, 4 và 10 làm việc trong $\mathbb{R}^n$. C17 sẽ đưa tính lồi lên các không gian vô hạn chiều, nơi các định lý tách của Chương 1 trở thành định lý Hahn và Banach. Liên hợp của Chương 2, đối ngẫu Fenchel của Chương 4 và các toán tử gần kề của Chương 10 sẽ trở lại ở đó với chứng minh đầy đủ ở dạng tổng quát, cùng các toán tử đơn điệu để thống nhất chúng. Cột mốc của nó sẽ hoàn tất Chương 9: một phương pháp đi theo đường với một hàm chắn tự hòa hợp có tham số $\vartheta$ đạt độ chính xác $\varepsilon$ sau $O(\sqrt{\vartheta} \log(\vartheta/\varepsilon))$ bước Newton. C17 sẽ cần N7 Giải tích hàm cùng với cuốn sách này.
+Các Chương 1, 2, 4 và 10 làm việc trong $\mathbb{R}^n$. C17 sẽ đưa tính lồi lên các không gian vô hạn chiều, nơi các định lý tách của Chương 1 trở thành định lý Hahn và Banach. Liên hợp của Chương 2, đối ngẫu Fenchel của Chương 4 và các toán tử gần kề của Chương 10 sẽ trở lại ở đó với chứng minh đầy đủ ở dạng tổng quát, cùng các toán tử đơn điệu để thống nhất chúng. Cột mốc của nó sẽ hoàn tất Chương 9: một phương pháp bám đường với một hàm chắn tự tương hợp có tham số $\vartheta$ đạt độ chính xác $\varepsilon$ sau $O(\sqrt{\vartheta} \log(\vartheta/\varepsilon))$ bước Newton. C17 sẽ cần N7 Giải tích hàm cùng với cuốn sách này.
 
 ## Trò chơi, tài chính và điều khiển
 

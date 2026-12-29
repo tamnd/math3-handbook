@@ -7945,3 +7945,64 @@
   home: C17/03-subdifferentials/08-cvsd-duality-mapping
   prerequisites: [normed-dual-space, subdifferential]
   mathlib: none
+# C17 Convex Analysis, Chapter 4 Fenchel-Rockafellar duality
+- id: perturbation-function
+  term:
+    en: perturbation function
+    vi: hàm nhiễu
+  forms:
+    en: [perturbation functions]
+    vi: [các hàm nhiễu]
+  home: C17/04-fenchel-rockafellar/02-frdl-perturbation
+  prerequisites: [convex-function, convex-conjugate, duality-gap]
+  mathlib: none
+- id: fenchel-rockafellar-duality
+  term:
+    en: Fenchel-Rockafellar duality
+    vi: đối ngẫu Fenchel-Rockafellar
+  forms:
+    en: [Fenchel-Rockafellar theorem, Fenchel-Rockafellar duality theorem]
+    vi: [định lý Fenchel-Rockafellar]
+  home: C17/04-fenchel-rockafellar/03-frdl-theorem
+  prerequisites: [fenchel-duality, perturbation-function, strong-duality]
+  mathlib: none
+- id: robinson-ursescu-theorem
+  term:
+    en: Robinson-Ursescu theorem
+    vi: định lý Robinson-Ursescu
+  forms:
+    en: [theorem of Robinson and Ursescu]
+    vi: [định lý của Robinson và Ursescu]
+  home: C17/04-fenchel-rockafellar/04-frdl-qualification
+  prerequisites: [banach-space, open-mapping-theorem, algebraic-interior]
+  mathlib: none
+- id: attouch-brezis-condition
+  term:
+    en: Attouch-Brezis condition
+    vi: điều kiện Attouch-Brezis
+  forms:
+    en: [Attouch-Brezis theorem]
+    vi: [định lý Attouch-Brezis]
+  home: C17/04-fenchel-rockafellar/04-frdl-qualification
+  prerequisites: [robinson-ursescu-theorem, fenchel-rockafellar-duality, infimal-convolution]
+  mathlib: none
+- id: sion-minimax-theorem
+  term:
+    en: Sion's minimax theorem
+    vi: định lý minimax Sion
+  forms:
+    en: [minimax theorem of Sion, Sion minimax theorem]
+    vi: [định lý minimax của Sion]
+  home: C17/04-fenchel-rockafellar/06-frdl-minimax
+  prerequisites: [minimax-theorem, quasiconvex-function, compact-set, topological-vector-space]
+  mathlib: Sion.exists_isSaddlePointOn
+- id: toland-duality
+  term:
+    en: Toland duality
+    vi: đối ngẫu Toland
+  forms:
+    en: [Toland's duality, duality of Toland]
+    vi: [đối ngẫu của Toland]
+  home: C17/04-fenchel-rockafellar/08-frdl-toland
+  prerequisites: [convex-conjugate, fenchel-moreau-theorem]
+  mathlib: none

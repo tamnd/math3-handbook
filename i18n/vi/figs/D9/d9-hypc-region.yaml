@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-hypc-region.py in Vietnamese.
+alt:
+  d9-hypc-region: "Một đồ thị với p từ 1 đến 4 theo chiều ngang và q từ 1 đến 8 theo chiều dọc. Bốn đường thẳng đi ra từ điểm (1, 1): đường dốc nhất là rho = 0.4, tiếp theo là rho = 1 chia cho căn bậc hai của 3, rồi rho = 0.8, và đường chéo q = p là rho = 1. Hình nêm giữa đường chéo và đường của 1 chia cho căn bậc hai của 3 được tô bóng. Hai chấm đánh dấu các điểm (2, 4) và (4/3, 2) trên đường đó."
