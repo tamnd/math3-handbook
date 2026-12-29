@@ -1,0 +1,3 @@
+# The alt text of figs/F11/f11-eqvt-pullback.py in Vietnamese.
+alt:
+  f11-eqvt-pullback: "Một lưới có ba cột a = 0, 1, 2 và ba hàng b = 0, 1, 2. Năm điểm được tô đặc: (0, 2), (1, 0), (1, 1), (2, 0) và (2, 1). Bốn điểm còn lại để rỗng. Một dải đánh dấu cột a = 1 với hai điểm tô đặc của nó, và các điểm 0 và 1 trên trục dọc được đánh dấu cùng màu."

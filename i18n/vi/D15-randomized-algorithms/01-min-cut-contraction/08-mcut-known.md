@@ -1,7 +1,7 @@
 ---
 title: "Những gì đã biết"
 source: content/D15-randomized-algorithms/01-min-cut-contraction/08-mcut-known.md
-source_hash: "2e89d10e"
+source_hash: "cb4ffc14"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 D4, Chương 11 bỏ các đồng xu khỏi một thuật toán khác về lát cắt. Một lát cắt ngẫu nhiên đều của một đồ thị có $m$ cạnh có $m/2$ cạnh theo kỳ vọng, và phương pháp kỳ vọng có điều kiện (@def:drnd-conditional-method) biến điều này thành một thuật toán tất định. Nó đặt các đỉnh từng đỉnh một, mỗi đỉnh vào phía giữ cho kỳ vọng có điều kiện ít nhất là $m/2$, và nó tìm được một lát cắt có ít nhất $m/2$ cạnh trong $O(n + m)$ bước (@thm:drnd-max-cut). Phương pháp này dùng được ở đó vì kỳ vọng có điều kiện dễ tính: khi biết phía của các đỉnh đầu tiên, mỗi cạnh có một đầu chưa được đặt bị cắt với xác suất $1/2$.
 
-Cùng phương pháp đó thất bại trên @alg:mcut-contract vì một lý do đơn giản. Sau vài vòng, trạng thái của thuật toán là phân hoạch các đỉnh thành các nhóm. Để chọn tốt cạnh tiếp theo, ta cần xác suất để phần còn lại của lần chạy trả về một lát cắt nhỏ nhất, từ mỗi trạng thái mà vòng tiếp theo có thể đạt tới. Phép tính chính xác của @ex:mcut-bridge làm điều này bằng một bảng trên các phân hoạch đạt tới được, và số phân hoạch của $n$ đỉnh là số Bell $B_n$. Số này là 4140 với $n = 8$ và 115975 với $n = 10$, và nó tăng nhanh hơn $c^n$ với mỗi hằng số $c$. Vậy dạng trực tiếp này của phương pháp không cho một thuật toán nhanh. Có những thuật toán tất định thuộc các loại khác tìm một lát cắt nhỏ nhất: $n - 1$ luồng của Mục 1.2 và các phương pháp được nêu tên trong phần ghi chú.
+Cùng phương pháp đó thất bại trên @alg:mcut-contract vì một lý do đơn giản. Sau vài vòng, trạng thái của thuật toán là phân hoạch các đỉnh thành các nhóm. Để chọn tốt cạnh tiếp theo, ta cần xác suất để phần còn lại của lần chạy trả về một lát cắt nhỏ nhất, từ mỗi trạng thái mà vòng tiếp theo có thể đạt tới. Phép tính chính xác của @ex:mcut-bridge làm điều này bằng một bảng trên các phân hoạch đạt tới được, và số phân hoạch của $n$ đỉnh là số Bell $B_n$. Số này là 4140 với $n = 8$ và 115975 với $n = 10$, và nó tăng nhanh hơn $c^n$ với mỗi hằng số $c$. Vậy dạng trực tiếp này của phương pháp không cho một thuật toán nhanh. Các thuật toán tất định thuộc những loại khác cũng tìm được một lát cắt nhỏ nhất: $n - 1$ luồng của Mục 1.2 và các phương pháp được nêu tên trong phần ghi chú.
 
 ## Kiểm tra một câu trả lời
 

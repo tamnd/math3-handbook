@@ -1,0 +1,6 @@
+# The labels of figs/D15/d15-bins-median.py in Vietnamese.
+'(a)~five estimates': '(a)~năm ước lượng'
+'(b)~probability of a bad median': '(b)~xác suất trung vị xấu'
+'$\text{median}$': '$\text{trung vị}$'
+alt:
+  d15-bins-median: "Hai hình. Bên trái: một trục số với một đoạn tô màu từ theta trừ epsilon đến theta cộng epsilon, và năm chấm: hai chấm rỗng nằm ngoài đoạn này, mỗi bên một chấm, và ba chấm đặc nằm trong đoạn. Chấm ở giữa của năm chấm, nằm trong đoạn, lớn hơn và được ghi là trung vị. Bên phải: log10 của các xác suất theo số bản sao, từ 1 đến 121. Đường cong liền nét của xác suất chính xác nằm dưới đường thẳng nét gạch của cận, và cả hai đều giảm, đường chính xác xuống dưới trừ 8.5 và đường thẳng xuống khoảng trừ 6.6."

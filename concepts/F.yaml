@@ -5573,6 +5573,62 @@
     vi: phương pháp mã hóa và giải mã
   home: F11/02-paths-and-groupoid-laws/07-pths-codes
   prerequisites: [identity-type, transport-along-path, bi-invertible-map]
+- id: singleton-type
+  term:
+    en: singleton type
+    vi: kiểu một điểm có gốc
+  forms:
+    en: [singleton types]
+  home: F11/03-equivalences-and-contractible-types/03-eqvt-contractible
+  prerequisites: [identity-type, sigma-type, contractible-type]
+- id: homotopy-fibre-of-map
+  term:
+    en: homotopy fiber of a map of types
+    vi: thớ đồng luân của một ánh xạ
+  forms:
+    en: [homotopy fiber, homotopy fibers]
+    vi: [thớ đồng luân, các thớ đồng luân]
+  home: F11/03-equivalences-and-contractible-types/04-eqvt-fibres
+  prerequisites: [identity-type, sigma-type]
+- id: half-adjoint-equivalence
+  term:
+    en: half adjoint equivalence
+    vi: tương đương nửa liên hợp
+  forms:
+    en: [half adjoint equivalences]
+  home: F11/03-equivalences-and-contractible-types/05-eqvt-adjoint
+  prerequisites: [bi-invertible-map, identity-type, dependent-function-type]
+- id: contractible-map
+  term:
+    en: contractible map
+    vi: ánh xạ có thớ co rút được
+  forms:
+    en: [contractible maps]
+  home: F11/03-equivalences-and-contractible-types/05-eqvt-adjoint
+  prerequisites: [contractible-type, homotopy-fibre-of-map]
+- id: fibrewise-equivalence
+  term:
+    en: fiberwise equivalence
+    vi: tương đương theo từng thớ
+  forms:
+    en: [fiberwise equivalences]
+  home: F11/03-equivalences-and-contractible-types/07-eqvt-families
+  prerequisites: [bi-invertible-map, sigma-type, dependent-function-type]
+- id: fundamental-theorem-of-identity-types
+  term:
+    en: fundamental theorem of identity types
+    vi: định lý cơ bản về kiểu đồng nhất
+  home: F11/03-equivalences-and-contractible-types/07-eqvt-families
+  prerequisites: [identity-type, contractible-type, singleton-type, fibrewise-equivalence]
+- id: homotopy-pullback-of-types
+  term:
+    en: homotopy pullback of types
+    vi: tích thớ đồng luân
+  forms:
+    en: [homotopy pullback, homotopy pullbacks]
+    vi: [các tích thớ đồng luân]
+  home: F11/03-equivalences-and-contractible-types/08-eqvt-pullbacks
+  prerequisites: [pullback-square, sigma-type, identity-type]
 - id: kernel-expression
   term:
     en: kernel expression

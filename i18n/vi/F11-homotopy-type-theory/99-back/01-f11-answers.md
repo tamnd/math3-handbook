@@ -1,7 +1,7 @@
 ---
 title: "Đáp án bài kiểm tra"
 source: content/F11-homotopy-type-theory/99-back/01-f11-answers.md
-source_hash: "14429ba2"
+source_hash: "5b35d99b"
 translator: agent
 reviewed_by: ""
 ---
