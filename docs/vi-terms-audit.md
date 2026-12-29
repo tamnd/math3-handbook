@@ -7449,6 +7449,31 @@ Words that need a choice:
 | meet; join; distributive lattice; down-set | giao; hợp; dàn phân phối; tập dưới |
 | maximal sieve; change of stages; disjoint union | sàng cực đại; đổi giai đoạn; hợp rời |
 | idempotent; split idempotent; retract; projective object | mũi tên lũy đẳng; mũi tên lũy đẳng chẻ; co rút; vật xạ ảnh |
+| generated sieve; trivial topology; largest topology; finest topology | sàng sinh bởi một họ; tôpô tầm thường; tôpô lớn nhất; tôpô mịn nhất |
+| maximality, stability, transitivity (the axioms) | tính cực đại, tính ổn định, tính bắc cầu |
+| open cover topology; join topology; dense below; condition on squares | tôpô phủ mở; tôpô hợp; trù mật dưới; điều kiện hình vuông |
+| locale | locale, not translated, as in the registry (topos locale) |
+| colimit sieve; colimit cocone | sàng đối giới hạn; đối nón đối giới hạn |
+| separated for $S$; sheaf for $S$ | tách đối với $S$; bó đối với $S$ |
+| jointly surjective | toàn ánh đồng thời, explained at the first use: the union of the images is the target |
+| Zariski cover; finitely presented ring; localization at $f$; inverting an element | phủ Zariski; vành có trình bày hữu hạn; địa phương hóa tại $f$; làm khả nghịch một phần tử |
+| unit (of a ring); unit ideal; zero ring; underlying set | phần tử khả nghịch; iđêan đơn vị; vành không; tập nền |
+| minimal element; countable cover; binary word; trace (of a cover on a smaller set) | phần tử tối tiểu; phủ đếm được; từ nhị phân; vết |
+| coverage (in the notes); method of descent; universes (of Grothendieck) | hệ phủ (coverage), no firm source; phương pháp hạ xuống; các vũ trụ Grothendieck, against vũ trụ kiểu of type theory |
+| the "not not" topology | tôpô phủ định kép, tôpô của “không không” |
+| preprint; seminar | bản tiền ấn phẩm; xêmina |
+| locally bounded; locally equal; local family; hypercovering | bị chặn địa phương; bằng nhau địa phương; họ địa phương; siêu phủ (hypercovering), no firm source |
+| unit (of the plus construction and of sheafification); comparison map | đơn vị, as the unit of an adjunction in F6; ánh xạ so sánh |
+| locally bijective; local isomorphism; image sieve | song ánh địa phương; đẳng cấu địa phương, after đơn ánh and toàn ánh địa phương; sàng ảnh |
+| exchange law (of finite limits and filtered colimits) | luật giao hoán, from "giao hoán với" for "commute with" |
+| continuous logarithm; principal logarithm | lôgarit liên tục; lôgarit chính, as in F6 Chapter 12 |
+| union of subsheaves at each stage; join of subsheaves | hợp theo từng giai đoạn; hợp, as in Chapter 1 for join |
+| induced topology; universal image | tôpô cảm sinh; ảnh phổ dụng |
+| site of orbits; fixed point; representative (of an orbit) | site các quỹ đạo; điểm bất động; đại diện |
+| separable closure; étale site | bao đóng tách được; site étale, as in the notes of Chapter 2 |
+| basic open set; common refinement; open and closed | tập mở cơ sở; phủ chung mịn hơn cả hai; vừa mở vừa đóng |
+| pattern of equalities; chain of generating steps | mẫu đẳng thức; xích các bước sinh |
+| the sieve on which two elements agree | sàng mà trên đó chúng trùng nhau, a phrase and no term |
 
 The concepts that F10 homes, by chapter:
 
@@ -7750,3 +7775,50 @@ Terms that the plan homes, by chapter:
 | 11 | precategory; univalent category; standard notion of structure | tiền phạm trù; phạm trù đơn trị; khái niệm cấu trúc chuẩn |
 | 11 | structure identity principle; Rezk completion; magma | nguyên lý đồng nhất cấu trúc; bổ sung đầy đủ Rezk; magma |
 | 12 | synthetic homotopy theory | lý thuyết đồng luân tổng hợp |
+
+### 5.61 History of mathematics (F12)
+
+These words were decided from the plan (docs/plan/98_f12.md) and compared with the registry and with the Vietnamese pages of A5, G2, N1, N3, F1, S12, S15, S16, S17, S24, C1, D1 and T1. They hold for the whole volume. The words of those volumes stay: phân số đơn vị (unit fraction), bộ ba Pythagore (Pythagorean triple), số vô tỉ (irrational number), đường cônic (conic section), parabol (parabola), đường elip (ellipse), đường hypebol (hyperbola), tiêu điểm (focus), đường chuẩn (directrix), đường xoắn ốc Archimedes (Archimedean spiral), nguyên lý Cavalieri (principle of Cavalieri), tiên đề song song (parallel postulate), tiên đề thứ năm của Euclid (Euclid's fifth postulate), tứ giác Saccheri (Saccheri quadrilateral), góc song song (angle of parallelism), đĩa Poincaré (Poincaré disc), thuật toán Euclid (Euclid's algorithm), số dựng được (constructible number), số nguyên tố Fermat (Fermat prime), công thức Cardano (Cardano's formula), giải thức bậc ba (resolvent cubic), giải thức Lagrange (Lagrange resolvent), nhóm Galois (Galois group), giải được bằng căn thức (solvable by radicals), định lý Abel-Ruffini (Abel-Ruffini theorem), số đại số (algebraic number), số siêu việt (transcendental number), tập đếm được (countable set), lập luận đường chéo (diagonal argument), lát cắt Dedekind (Dedekind cut), hội tụ đều (uniform convergence), chuỗi nhị thức (binomial series), phương pháp Newton (Newton's method), chuỗi Leibniz (Leibniz series), tích Euler (Euler product), hàm zeta Riemann (Riemann zeta function) and hàm Weierstrass (Weierstrass function).
+
+These words have no firm source and wait for a native reader (#2560): critical edition, conformal translation, application of areas, symptom of a conic, latus rectum, adequality, fluxion, Madhava's end correction, single false position, inverse-variance weighted mean.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| primary source; secondary source | nguồn sơ cấp; nguồn thứ cấp. Nguồn gốc means "origin" in the pages of N1 and D1, so it is not used for a source |
+| edition; translation; scan | ấn bản; bản dịch; bản quét |
+| opened; not opened (of a source) | đã mở; chưa mở. The text says once what the two words mean in this volume |
+| tablet; papyrus; manuscript; folio | tấm đất sét; cuộn giấy cói; bản chép tay; tờ (with recto and verso as mặt trước and mặt sau) |
+| scribe | người chép |
+| attributed to | được gán cho |
+| legend; tradition | truyền thuyết; truyền thống. Huyền thoại is not used, since it says that the story is false |
+| BCE; CE | trước Công nguyên; Công nguyên, as in the pages of S12 and S24 |
+| sexagesimal | cơ số 60. Lục thập phân is said once as the older word; the pages of S12 and S24 use both |
+| commensurable; incommensurable | thông ước; vô ước, as in the pages of S12 and F1 |
+| method of exhaustion | phương pháp vét cạn. Chứng minh vét cạn of F1 is a proof by cases, and the text says once that the two are different |
+| fangcheng rule | quy tắc fangcheng. Phương trình is the Vietnamese reading of the same two Chinese characters, but it means "equation", so it is said once and not used for the rule |
+| single false position | phương pháp giả định một lần. Phương pháp dây cung is the regula falsi of C1, another method |
+| irreducible case | trường hợp bất khả quy, with casus irreducibilis once, as in A5 |
+| height (Cantor) | độ cao của một phương trình đại số, with the name of Cantor each time, since độ cao is a common word |
+| "stated"; "open" (of a research claim) | "chỉ phát biểu"; "còn mở" with the date |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | primary source; critical edition; conformal translation | nguồn sơ cấp; ấn bản phê bình; bản dịch sát cấu trúc |
+| 1 | conventional radiocarbon age; inverse-variance weighted mean; legend (historical) | tuổi cacbon phóng xạ quy ước; trung bình có trọng số nghịch đảo phương sai; truyền thuyết (lịch sử) |
+| 2 | sexagesimal place-value notation; regular number (base sixty); table of reciprocals | cách ghi số theo vị trí cơ số 60; số chính quy (cơ số 60); bảng nghịch đảo |
+| 2 | cut-and-paste geometry; Egyptian fraction; 2/n table; single false position | hình học cắt và ghép; phân số Ai Cập; bảng 2/n; phương pháp giả định một lần |
+| 3 | incommensurable magnitudes; anthyphairesis; equal ratios (Eudoxus) | các đại lượng vô ước; anthyphairesis (phép trừ qua lại); tỉ số bằng nhau (Eudoxus) |
+| 3 | method of exhaustion; application of areas; side and diagonal numbers | phương pháp vét cạn; phép áp diện tích; số cạnh và số đường chéo |
+| 4 | mechanical method (Archimedes); symptom of a conic; latus rectum; neusis construction | phương pháp cơ học (Archimedes); tính chất đặc trưng của đường cônic; latus rectum (cạnh thẳng); phép dựng neusis |
+| 5 | fangcheng rule; kuttaka; bhavana (composition); Madhava's end correction | quy tắc fangcheng; kuttaka; bhavana (phép hợp); số hạng hiệu chỉnh cuối của Madhava |
+| 6 | al-jabr and al-muqabala; Khayyam's construction of a cubic | al-jabr và al-muqabala (phép bù và phép cân bằng); phép dựng phương trình bậc ba của Khayyam |
+| 7 | irreducible case (casus irreducibilis) | trường hợp bất khả quy (casus irreducibilis) |
+| 8 | Descartes' rule of signs; adequality; method of indivisibles | quy tắc dấu Descartes; adequality (phép gần bằng của Fermat); phương pháp các bất khả phân |
+| 8 | fluxion; characteristic triangle | fluxion (lưu số); tam giác đặc trưng |
+| 9 | Basel problem; Euler's sine product; problem of the bridges of Königsberg | bài toán Basel; tích sin của Euler; bài toán các cây cầu ở Königsberg |
+| 10 | Cauchy's sum theorem; arithmetization of analysis | định lý tổng của Cauchy; số học hóa giải tích |
+| 12 | non-Euclidean geometry; height of an algebraic equation (Cantor); Hilbert's problems | hình học phi Euclid; độ cao của một phương trình đại số (Cantor); các bài toán Hilbert |

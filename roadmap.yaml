@@ -373,7 +373,7 @@ volumes:
     budget: 450
     prerequisites: [A5, N5, G2]
     msc: ["01A"]
-    status: planned
+    status: writing
   - code: F13
     title: Proof Theory
     slug: proof-theory

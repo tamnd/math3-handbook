@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-gtop-lattice.py in Vietnamese.
+'every sieve covers': 'mọi sàng đều phủ'
+'the trivial topology': 'tôpô tầm thường'
+alt:
+  f10-gtop-lattice: "Tám bản nhỏ của tập sắp thứ tự bộ phận có 2 nằm trên 0 và 1, đặt tại các đỉnh của một hình lập phương nhìn từ phía trước, với các đoạn thẳng cho thứ tự. Bản trên cùng không có chấm nào được tô màu. Ba bản bên dưới nó mỗi bản có một chấm tô màu. Ba bản tiếp theo mỗi bản có hai chấm tô màu. Bản dưới cùng có cả ba chấm được tô màu."

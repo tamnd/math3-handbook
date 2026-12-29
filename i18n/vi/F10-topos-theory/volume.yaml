@@ -8,7 +8,9 @@ prerequisites: [F2, F6]
 lean_lib: F10
 chapters:
   - 01-presheaf-categories
+  - 02-topologies-sites
+  - 03-sheaves-sites
 source: content/F10-topos-theory/volume.yaml
-source_hash: "b39f3745"
+source_hash: "28eb7c75"
 translator: agent
 reviewed_by: ""
