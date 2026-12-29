@@ -19,7 +19,7 @@ với $\widehat{0} = \varnothing$ và $\widehat{1} = S(A)$. Vậy các tập $\w
 Mỗi $\widehat{a}$ là mở, và nó cũng đóng, vì phần bù $\widehat{a'}$ của nó là mở. @fig:stn-basis vẽ một cặp như vậy. Tập lũy thừa của $\mathbb{N}$ cho một không gian mà G1 đã dựng.
 
 ::: figure fig:stn-basis {fig=a14-stn-basis width=0.7}
-Không gian Stone $S(A)$ tách thành hai tập vừa mở vừa đóng $\widehat{a}$ và $\widehat{a'}$. Một siêu lọc $U$ chứa chỉ có đúng một trong hai phần tử $a$ và $a'$. Một phần tử nhỏ hơn $b \le a$ cho một tập vừa mở vừa đóng nhỏ hơn $\widehat{b} \subseteq \widehat{a}$.
+Không gian Stone $S(A)$ tách thành hai tập vừa mở vừa đóng $\widehat{a}$ và $\widehat{a'}$. Mỗi siêu lọc $U$ chỉ chứa đúng một trong hai phần tử $a$ và $a'$. Một phần tử nhỏ hơn $b \le a$ cho một tập vừa mở vừa đóng nhỏ hơn $\widehat{b} \subseteq \widehat{a}$.
 :::
 
 ::: example ex:stn-beta-n (Không gian Stone của tập lũy thừa của tập các số tự nhiên)
@@ -35,13 +35,13 @@ Cho $A$ là một đại số Boole.
 :::
 
 ::: proof
-Nếu $A$ là đại số một phần tử thì $S(A) = \varnothing$, $\operatorname{Clop} S(A) = \{\varnothing\}$, và cả ba khẳng định đều đúng. Cho $0 \ne 1$ trong $A$. Theo @thm:bool-stone, với giả thiết đúng nhờ @thm:bool-ultrafilter-lemma, ánh xạ $a \mapsto \widehat{a}$ là một đồng cấu đơn ánh từ $A$ vào tập lũy thừa của $S(A)$. Đặc biệt, $\widehat{b} = S(A)$ chỉ khi $b = 1$.
+Nếu $A$ là đại số một phần tử thì $S(A) = \varnothing$, $\operatorname{Clop} S(A) = \{\varnothing\}$, và cả ba khẳng định đều đúng. Cho $0 \ne 1$ trong $A$. Theo @thm:bool-stone (giả thiết của định lý này đúng nhờ @thm:bool-ultrafilter-lemma), ánh xạ $a \mapsto \widehat{a}$ là một đồng cấu đơn ánh từ $A$ vào tập lũy thừa của $S(A)$. Đặc biệt, $\widehat{b} = S(A)$ chỉ khi $b = 1$.
 
 *Hausdorff.* Cho $U \ne V$ là hai siêu lọc. Không siêu lọc nào chứa siêu lọc kia, vì cả hai đều tối đại. Vậy có một $a \in U \setminus V$, và khi đó $a' \in V$. Hai tập mở rời nhau $\widehat{a}$ và $\widehat{a'}$ chứa $U$ và $V$.
 
 *Không chiều.* Các tập cơ sở $\widehat{a}$ vừa mở vừa đóng.
 
-*Compact.* Mỗi phủ mở có một phủ mịn hơn gồm các tập cơ sở. Vậy chỉ cần xét một phủ bằng các tập $\widehat{c}$ với $c$ thuộc một tập $M \subseteq A$. Giả sử không có họ con hữu hạn nào phủ $S(A)$. Với $c_1, \dots, c_n \in M$, tập $\widehat{c_1} \cup \dots \cup \widehat{c_n} = \widehat{c_1 \vee \dots \vee c_n}$ không bằng $S(A)$, nên $c_1 \vee \dots \vee c_n \ne 1$ và $c_1' \wedge \dots \wedge c_n' \ne 0$. Do đó tập $F$ các $x$ với $x \ge c_1' \wedge \dots \wedge c_n'$ với ít nhất một bộ $c_1, \dots, c_n \in M$ là một lọc thực sự; trường hợp $n = 0$ cho $1 \in F$. Theo @thm:bool-ultrafilter-lemma, có một siêu lọc $U$ chứa $F$. Với mỗi $c \in M$ ta có $c' \in U$, nên $c \notin U$ và $U \notin \widehat{c}$. Vậy các tập $\widehat{c}$ không phủ $S(A)$, điều này sai. Điều này chứng minh (1).
+*Compact.* Mỗi phủ mở có một phủ mịn hơn gồm các tập cơ sở. Vậy chỉ cần xét một phủ bằng các tập $\widehat{c}$ với $c$ thuộc một tập $M \subseteq A$. Giả sử không có họ con hữu hạn nào phủ $S(A)$. Với $c_1, \dots, c_n \in M$, tập $\widehat{c_1} \cup \dots \cup \widehat{c_n} = \widehat{c_1 \vee \dots \vee c_n}$ không bằng $S(A)$, nên $c_1 \vee \dots \vee c_n \ne 1$ và $c_1' \wedge \dots \wedge c_n' \ne 0$. Do đó tập $F$ các $x$ với $x \ge c_1' \wedge \dots \wedge c_n'$ với ít nhất một bộ $c_1, \dots, c_n \in M$ là một lọc thực sự; trường hợp $n = 0$ cho $1 \in F$. Theo @thm:bool-ultrafilter-lemma, có một siêu lọc $U$ chứa $F$. Với mỗi $c \in M$ ta có $c' \in U$, nên $c \notin U$ và $U \notin \widehat{c}$. Vậy các tập $\widehat{c}$ không phủ $S(A)$, điều này sai. Vậy (1) đúng.
 
 Với (2), cho $K$ vừa mở vừa đóng. Nó là một hợp của các tập cơ sở, vì nó mở. Nó compact, vì nó là tập đóng trong một không gian compact (@thm:tcpt-closed-subset). Vậy $K = \widehat{a_1} \cup \dots \cup \widehat{a_n} = \widehat{a_1 \vee \dots \vee a_n}$. Tính duy nhất là tính đơn ánh ở trên. Bây giờ (3) suy ra từ (2) và từ @thm:bool-stone.
 :::
@@ -50,6 +50,6 @@ Các chứng minh của tính đơn ánh và của tính compact dùng bổ đ�
 
 ::: check chk:stn-stone-space
 
-1. Trong $S(\mathcal{P}(\mathbb{N}))$, những điểm nào nằm trong $\widehat{a}$ với mỗi tập đối hữu hạn $a \subseteq \mathbb{N}$?
+1. Trong $S(\mathcal{P}(\mathbb{N}))$, những điểm nào nằm trong $\widehat{a}$ với mọi tập đối hữu hạn $a \subseteq \mathbb{N}$?
 2. Cho $U \in S(A)$. Chứng minh rằng các tập $\widehat{a}$ với $a \in U$ lập thành một cơ sở lân cận của $U$.
 :::

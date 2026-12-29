@@ -10,7 +10,7 @@ Let $X$ be a Boolean space. For each $x \in X$ the set $\varepsilon(x)$ is an ul
 :::
 
 ::: proof
-If $X = \varnothing$, both spaces are empty. Let $X \ne \varnothing$, so that $\varnothing \ne X$ in $\operatorname{Clop} X$. The set $\varepsilon(x)$ contains $X$, it is closed under intersections and under larger clopen sets, and it does not contain $\varnothing$. For each clopen $K$, exactly one of $K$ and $X \setminus K$ contains $x$. So $\varepsilon(x)$ is an ultrafilter by @prop:stn-prime-ultrafilter.
+If $X = \varnothing$, both spaces are empty. Let $X \ne \varnothing$, so that $\varnothing \ne X$ in $\operatorname{Clop} X$. The set $\varepsilon(x)$ contains $X$, it is closed under intersections and under passing to larger clopen sets, and it does not contain $\varnothing$. For each clopen $K$, exactly one of $K$ and $X \setminus K$ contains $x$. So $\varepsilon(x)$ is an ultrafilter by @prop:stn-prime-ultrafilter.
 
 For a clopen set $K$,
 $$ \varepsilon^{-1}(\widehat{K}) = \{ x \in X : K \in \varepsilon(x) \} = K . $$

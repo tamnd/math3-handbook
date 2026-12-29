@@ -1,12 +1,12 @@
 ---
 title: "Không gian Boole"
 source: content/A14-lattices-universal-algebra/03-boolean-algebras-stone-duality/03-stn-boolean-spaces.md
-source_hash: "7d6a39be"
+source_hash: "7fa50252"
 translator: agent
 reviewed_by: ""
 ---
 
-Một tập là *vừa mở vừa đóng* trong một không gian $X$ khi nó là tập mở và cũng là tập đóng. Các tập vừa mở vừa đóng của $X$ gồm có $\varnothing$ và $X$, và chúng đóng đối với hợp hữu hạn, giao hữu hạn và phép lấy phần bù. Vậy chúng lập thành một đại số Boole các tập, gọi là **đại số các tập vừa mở vừa đóng** $\operatorname{Clop} X$. Nếu $X$ liên thông thì $\operatorname{Clop} X = \{\varnothing, X\}$ (@prop:tcon-clopen). Nếu $X = \varnothing$ thì nó là đại số một phần tử. Các không gian của chương này có nhiều tập vừa mở vừa đóng.
+Một tập là *vừa mở vừa đóng* trong một không gian $X$ khi nó là tập mở và cũng là tập đóng. Họ các tập vừa mở vừa đóng của $X$ chứa $\varnothing$ và $X$, và nó đóng đối với hợp hữu hạn, giao hữu hạn và phép lấy phần bù. Vậy họ này là một đại số Boole các tập, gọi là **đại số các tập vừa mở vừa đóng** $\operatorname{Clop} X$. Nếu $X$ liên thông thì $\operatorname{Clop} X = \{\varnothing, X\}$ (@prop:tcon-clopen). Nếu $X = \varnothing$ thì đại số này là đại số một phần tử. Các không gian của chương này có nhiều tập vừa mở vừa đóng.
 
 ::: definition def:stn-zero-dimensional (Không gian không chiều) {lean="none: Mathlib has ZeroDimensionalSpace and TopologicalSpace.Clopens at commit fc4f59e577f; the tie waits for Math3/A14/Ch03Stone.lean"}
 Một **không gian không chiều** là một không gian tôpô trong đó các tập vừa mở vừa đóng lập thành một cơ sở của tôpô. Một *không gian Boole* là một không gian Hausdorff compact và không chiều.
@@ -34,16 +34,16 @@ Chứng minh của @prop:stn-boolean-space. Nếu tựa thành phần $Q$ của 
 
 - Một không gian rời rạc hữu hạn, và không gian rỗng.
 - Tập Cantor $C$ của N3, một tập compact (@thm:cpt-cantor-set). Ví dụ dưới đây chỉ ra rằng nó không chiều.
-- Một khối lập phương Cantor $2^J = \{0, 1\}^J$ (@def:tych-cantor-cube) là compact và Hausdorff (@thm:tych-cantor-cube). Với một tập hữu hạn $H \subseteq J$ và $s \colon H \to \{0, 1\}$, *trụ* $[s]$ là tập các $x$ với $x_j = s(j)$ với mọi $j \in H$. Theo @def:spq-product, các trụ lập thành một cơ sở. Một trụ là tập đóng, vì phần bù của nó là hợp của các trụ $[t]$ với $t \colon H \to \{0, 1\}$ và $t \ne s$.
+- Một khối lập phương Cantor $2^J = \{0, 1\}^J$ (@def:tych-cantor-cube) là compact và Hausdorff (@thm:tych-cantor-cube). Với một tập hữu hạn $H \subseteq J$ và $s \colon H \to \{0, 1\}$, *trụ* $[s]$ là tập các $x$ sao cho $x_j = s(j)$ với mọi $j \in H$. Theo @def:spq-product, các trụ lập thành một cơ sở. Một trụ là tập đóng, vì phần bù của nó là hợp của các trụ $[t]$ với $t \colon H \to \{0, 1\}$ và $t \ne s$.
 - Cho $D$ là một không gian rời rạc và $D^*$ là compact hóa một điểm của nó. Không gian này compact và Hausdorff (@thm:tcpt-one-point). Mỗi điểm $d \in D$ là tập vừa mở vừa đóng, vì $\{d\}$ compact. Một lân cận $D^* \setminus K$ của $\infty$, với $K \subseteq D$ hữu hạn, là tập vừa mở vừa đóng, vì $K$ mở.
 - Không gian $\beta \mathbb{N}$ của các siêu lọc trên $\mathbb{N}$, với cơ sở gồm các tập vừa mở vừa đóng của @thm:tych-beta-n.
 
 Đoạn $[0, 1]$ compact và liên thông, nên nó không là không gian Boole. Tập các số hữu tỉ là không chiều và không compact.
 
 ::: example ex:stn-cantor-clopen (Các tập vừa mở vừa đóng của tập Cantor)
-Ở bước $n$, phép dựng $C$ để lại $2^n$ đoạn đóng có độ dài $3^{-n}$. Cho $C_n$ là hợp của chúng, vậy $C = \bigcap_n C_n$. Gọi một tập $C \cap I$, với $I$ là một trong các đoạn này, là một *mảnh* mức $n$. Một mảnh là đóng trong $C$, vì $I$ đóng. Hai đoạn của $C_n$ cách nhau ít nhất $3^{-n}$. Vậy một khoảng mở dài hơn $I$ một chút thì rời nhau với mọi đoạn khác của $C_n$, và giao của nó với $C$ là mảnh đó. Do đó một mảnh cũng là mở trong $C$. Các mảnh chứa một điểm có đường kính $3^{-n} \to 0$, nên các mảnh lập thành một cơ sở, và $C$ là không chiều.
+Ở bước $n$, phép dựng $C$ để lại $2^n$ đoạn đóng có độ dài $3^{-n}$. Cho $C_n$ là hợp của chúng, vậy $C = \bigcap_n C_n$. Gọi một tập $C \cap I$, với $I$ là một trong các đoạn này, là một *mảnh* mức $n$. Một mảnh là đóng trong $C$, vì $I$ đóng. Hai đoạn của $C_n$ cách nhau ít nhất $3^{-n}$. Vậy một khoảng mở chứa $I$ và vượt quá mỗi đầu mút của $I$ một đoạn nhỏ hơn $3^{-n}$ thì rời nhau với mọi đoạn khác của $C_n$, và giao của nó với $C$ là mảnh đó. Do đó một mảnh cũng là mở trong $C$. Các mảnh chứa một điểm có đường kính $3^{-n} \to 0$, nên các mảnh lập thành một cơ sở, và $C$ là không chiều.
 
-Ngược lại, cho $K$ vừa mở vừa đóng trong $C$. Mỗi điểm của $K$ nằm trong một mảnh nằm trong $K$. Tập $K$ compact, nên hữu hạn mảnh phủ nó. Một mảnh mức $m$ là hợp của hai mảnh mức $m + 1$ nằm trong nó. Vậy $K$ là một hợp hữu hạn của các mảnh cùng một mức $n$. @fig:stn-cantor vẽ tập vừa mở vừa đóng $(C \cap [0, \frac{1}{9}]) \cup (C \cap [\frac{2}{3}, 1])$. Do đó $\operatorname{Clop} C$ đếm được.
+Ngược lại, cho $K$ vừa mở vừa đóng trong $C$. Mỗi điểm của $K$ thuộc một mảnh nằm trong $K$. Tập $K$ compact, nên có hữu hạn mảnh phủ nó. Một mảnh mức $m$ là hợp của hai mảnh mức $m + 1$ nằm trong nó. Vậy $K$ là một hợp hữu hạn của các mảnh cùng một mức $n$. @fig:stn-cantor vẽ tập vừa mở vừa đóng $(C \cap [0, \frac{1}{9}]) \cup (C \cap [\frac{2}{3}, 1])$. Do đó $\operatorname{Clop} C$ đếm được.
 :::
 
 ::: figure fig:stn-cantor {fig=a14-stn-cantor width=0.85}

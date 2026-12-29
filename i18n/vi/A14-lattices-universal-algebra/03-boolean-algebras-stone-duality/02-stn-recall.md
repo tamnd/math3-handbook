@@ -29,7 +29,7 @@ Cho $B$ là một đại số Boole và cho $F$ là một lọc thực sự củ
 :::
 
 ::: proof
-Giả sử có (1), và cho $a \vee b \in F$ với $a \notin F$. Tập $G$ các $x$ với $x \ge u \wedge a$ với ít nhất một $u \in F$ là một lọc. Nó chứa $F$ và $a$, nên $G \ne F$, và $G$ không thực sự. Vậy $u \wedge a = 0$ với ít nhất một $u \in F$. Khi đó $u \wedge (a \vee b) = (u \wedge a) \vee (u \wedge b) = u \wedge b$, và phần tử này thuộc $F$. Vì $u \wedge b \le b$, ta cũng có $b \in F$. Điều này chứng minh (2).
+Giả sử có (1), và cho $a \vee b \in F$ với $a \notin F$. Tập $G$ gồm các $x$ sao cho $x \ge u \wedge a$ với ít nhất một $u \in F$ là một lọc. Nó chứa $F$ và $a$, nên $G \ne F$, và $G$ không là lọc thực sự. Vậy $u \wedge a = 0$ với ít nhất một $u \in F$. Khi đó $u \wedge (a \vee b) = (u \wedge a) \vee (u \wedge b) = u \wedge b$, và phần tử này thuộc $F$. Vì $u \wedge b \le b$, ta cũng có $b \in F$. Điều này chứng minh (2).
 
 Giả sử có (2). Vì $a \vee a' = 1 \in F$, phần tử $a$ hoặc $a'$ thuộc $F$. Hai phần tử không thể cùng thuộc $F$, vì khi đó $0 = a \wedge a' \in F$. Điều này chứng minh (3).
 

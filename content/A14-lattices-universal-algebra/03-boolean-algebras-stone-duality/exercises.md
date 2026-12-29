@@ -85,5 +85,5 @@ example {α : Type*} (s : Set α) : IsAtom s ↔ ∃ x, s = {x} := by
 
 - The proof of compactness in @thm:stn-stone-space uses the ultrafilter lemma, which rests on Zorn's lemma. For which algebras of this chapter can you list all ultrafilters without it?
 - The dual map of @ex:stn-inclusion-dual crushes all of $\beta \mathbb{N} \setminus \mathbb{N}$ to one point. Discuss which subalgebras of $\mathcal{P}(\mathbb{N})$ would keep more of it.
-- *Teach it.* Explain at a blackboard why each clopen subset of the Cantor set is a finite union of pieces. Then explain why the Cantor set is the space of each countable atomless Boolean algebra.
+- *Teach it.* Explain at a blackboard why each clopen subset of the Cantor set is a finite union of pieces. Then explain why the Cantor set is the space of each countable atomless Boolean algebra with $0 \ne 1$.
 - Project: Extend the package to list the subalgebras of $\mathcal{P}(\{1, \dots, n\})$ for $n \le 5$. Check that their number is the number of partitions of an $n$-element set, as @exr:stn-subalgebras predicts.

@@ -14,8 +14,8 @@ N3 đặt tên định lý của @thm:stn-cantor (2) theo tên Brouwer (@sec:mco
 
 ## Đi tiếp từ đây
 
-Chương 4 mở rộng đối ngẫu cho các dàn phân phối bị chặn. Chương 9 lại dùng các siêu lọc, cho các siêu tích và cho bổ đề Jónsson. Ngoài cuốn sách này, F9 dựng các đại số Boole đầy đủ từ các tập mở chính quy trong chương về các tập sắp thứ tự cưỡng bức.
+Chương 4 mở rộng đối ngẫu cho các dàn phân phối bị chặn. Chương 9 lại dùng các siêu lọc, cho các siêu tích và cho bổ đề Jónsson. Ngoài cuốn sách này, F9 dựng các đại số Boole đầy đủ từ các tập mở chính quy trong chương về các tập sắp thứ tự dùng cho phương pháp cưỡng bức.
 
 ## Sách khác
 
-Burris và Sankappanavar chứng minh đối ngẫu Stone ở Mục IV.4. Số trang ở đây là số trang trong ấn bản năm 2012 của họ. Các bài tập của họ ở đó gồm có đại số hữu hạn-đối hữu hạn và đối ngẫu của các đồng cấu đơn ánh và toàn ánh. Họ cũng xét các lọc và các tập đóng, và các nguyên tử và các điểm cô lập [@burrissankappanavar1981, Section IV.4 and its exercises]. Bài tập IV.4.12 là nguồn của @exr:stn-chains [@burrissankappanavar1981, p. 141]. Ở Mục IV.1, Bài tập 4 chỉ ra rằng một đại số Boole tự do vô hạn không có nguyên tử. Bài tập 5 yêu cầu chứng minh qua lại cho @thm:stn-cantor (1). Bài tập 6 và 7 cho số phần tử $2^{2^n}$ của đại số tự do trên $n$ phần tử sinh [@burrissankappanavar1981, p. 121].
+Burris và Sankappanavar chứng minh đối ngẫu Stone ở Mục IV.4. Số trang ở đây là số trang trong ấn bản năm 2012 của họ. Các bài tập của họ ở đó gồm có đại số hữu hạn-đối hữu hạn và đối ngẫu của các đồng cấu đơn ánh và toàn ánh. Họ cũng xét các lọc và các tập đóng, và các nguyên tử và các điểm cô lập [@burrissankappanavar1981, Section IV.4 and its exercises]. Bài tập IV.4.12 là nguồn của @exr:stn-chains [@burrissankappanavar1981, p. 141]. Ở Mục IV.1, Bài tập 4 chỉ ra rằng một đại số Boole tự do vô hạn không có nguyên tử. Bài tập 5 yêu cầu chứng minh bằng lập luận qua lại @thm:stn-cantor (1). Bài tập 6 và 7 cho số phần tử $2^{2^n}$ của đại số tự do trên $n$ phần tử sinh [@burrissankappanavar1981, p. 121].

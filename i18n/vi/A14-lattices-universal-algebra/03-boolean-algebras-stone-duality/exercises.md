@@ -1,13 +1,13 @@
 ---
 title: "Bài tập"
 source: content/A14-lattices-universal-algebra/03-boolean-algebras-stone-duality/exercises.md
-source_hash: "40f43f9c"
+source_hash: "ce273831"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: exercise exr:stn-atoms {level=1}
-Cho $A$ là một đại số Boole. Chứng minh rằng $p \in A$ là một nguyên tử khi và chỉ khi $\widehat{p}$ có một điểm. Chứng minh rằng một điểm $U$ của $S(A)$ là cô lập khi và chỉ khi $U = \mathord{\uparrow} p$ với một nguyên tử $p$.
+Cho $A$ là một đại số Boole. Chứng minh rằng $p \in A$ là một nguyên tử khi và chỉ khi $\widehat{p}$ có đúng một điểm. Chứng minh rằng một điểm $U$ của $S(A)$ là cô lập khi và chỉ khi $U = \mathord{\uparrow} p$ với một nguyên tử $p$ nào đó.
 :::
 
 ::: exercise exr:stn-finite {level=1}
@@ -34,7 +34,7 @@ Chứng minh rằng mỗi tập con vừa mở vừa đóng của $2^{\mathbb{N}
 Cho $D$ là một đại số con của một đại số Boole $A$, và cho $U \sim V$ nghĩa là $U \cap D = V \cap D$, với $U, V \in S(A)$.
 
 1. Chứng minh rằng $\sim$ là một tập con đóng của $S(A) \times S(A)$, và không gian thương $S(A) / {\sim}$ đồng phôi với $S(D)$.
-2. Cho $X$ là một không gian Boole và $E$ là một quan hệ tương đương trên $X$ sao cho $X / E$ là một không gian Boole. Chứng minh rằng các tập vừa mở vừa đóng là hợp của các lớp của $E$ lập thành một đại số con, và đại số con này cho lại $E$ theo phần 1.
+2. Cho $X$ là một không gian Boole và $E$ là một quan hệ tương đương trên $X$ sao cho $X / E$ là một không gian Boole. Chứng minh rằng các tập vừa mở vừa đóng mà mỗi tập là một hợp của các lớp của $E$ lập thành một đại số con, và đại số con này cho lại $E$ theo phần 1.
 3. Tìm quan hệ $\sim$ cho $\operatorname{FC}(\mathbb{N}) \subseteq \mathcal{P}(\mathbb{N})$.
 :::
 
@@ -47,7 +47,7 @@ Cho $Q = \mathbb{Q} \cap [0, 1)$. Chứng minh rằng các hợp hữu hạn c�
 :::
 
 ::: exercise exr:stn-compute {level=2 compute=true}
-Với mỗi đại số Boole $\mathcal{P}(\{1, \dots, n\})$ với $n = 1, 2, 3, 4$, liệt kê mọi siêu lọc bằng cách tìm qua mọi tập con của đại số. Kiểm tra rằng có $n$ siêu lọc và mỗi siêu lọc là siêu lọc chính. Dùng gói `examples/A14/stone`.
+Với mỗi đại số Boole $\mathcal{P}(\{1, \dots, n\})$ với $n = 1, 2, 3, 4$, liệt kê mọi siêu lọc bằng cách duyệt qua mọi tập con của đại số. Kiểm tra rằng có $n$ siêu lọc và mỗi siêu lọc là siêu lọc chính. Dùng gói `examples/A14/stone`.
 :::
 
 ::: exercise exr:stn-nonprincipal {level=2}
@@ -55,7 +55,7 @@ Chứng minh rằng một đại số Boole vô hạn có một siêu lọc khô
 :::
 
 ::: exercise exr:stn-ro-reals {level=3}
-Chứng minh rằng $\operatorname{RO}(\mathbb{R})$ là một đại số Boole đầy đủ không có nguyên tử, có cùng lực lượng với $\mathbb{R}$. Suy ra rằng nó không đẳng cấu với một tập lũy thừa, và không gian Stone của nó là cực không liên thông và không có điểm cô lập.
+Chứng minh rằng $\operatorname{RO}(\mathbb{R})$ là một đại số Boole đầy đủ không có nguyên tử, có cùng lực lượng với $\mathbb{R}$. Suy ra rằng nó không đẳng cấu với tập lũy thừa nào, và không gian Stone của nó là cực không liên thông và không có điểm cô lập.
 :::
 
 ::: exercise exr:stn-ed-zero-dim {level=3}
@@ -69,7 +69,7 @@ Cho $A$ là một đại số Boole. Chứng minh rằng $a \mapsto \widehat{a}$
 :::
 
 ::: exercise exr:stn-chains {level=4 source=burrissankappanavar1981}
-Cho $C$ là một xích có ít nhất hai phần tử, với tôpô thứ tự (@def:tsp-order-topology). Chứng minh rằng $C$ là một không gian Boole khi và chỉ khi $C$ là một dàn đại số (@def:ltc-compact). Viết $p \prec q$ khi $p < q$ và không có phần tử nào nằm thực sự giữa $p$ và $q$.
+Cho $C$ là một xích có ít nhất hai phần tử, với tôpô thứ tự (@def:tsp-order-topology). Chứng minh rằng $C$ là một không gian Boole khi và chỉ khi $C$ là một dàn đại số (@def:ltc-compact). Ta viết $p \prec q$ khi $p < q$ và không có phần tử nào nằm thực sự giữa $p$ và $q$.
 
 1. Chứng minh rằng $C$ là một không gian Hausdorff, và nó compact khi và chỉ khi nó là một dàn đầy đủ.
 2. Cho $C$ đầy đủ. Chứng minh rằng $k \in C$ là một phần tử compact khi và chỉ khi $k = 0$ hoặc $p \prec k$ với ít nhất một $p$.
@@ -89,5 +89,5 @@ example {α : Type*} (s : Set α) : IsAtom s ↔ ∃ x, s = {x} := by
 
 - Chứng minh tính compact trong @thm:stn-stone-space dùng bổ đề siêu lọc, và bổ đề này dựa trên bổ đề Zorn. Với những đại số nào của chương này, bạn có thể liệt kê mọi siêu lọc mà không cần bổ đề đó?
 - Ánh xạ đối ngẫu của @ex:stn-inclusion-dual ép toàn bộ $\beta \mathbb{N} \setminus \mathbb{N}$ thành một điểm. Hãy thảo luận những đại số con nào của $\mathcal{P}(\mathbb{N})$ sẽ giữ lại nhiều hơn phần đó.
-- *Dạy lại cho người khác.* Giải thích trên bảng đen vì sao mỗi tập con vừa mở vừa đóng của tập Cantor là một hợp hữu hạn của các mảnh. Sau đó giải thích vì sao tập Cantor là không gian của mỗi đại số Boole đếm được không có nguyên tử.
-- Dự án: Mở rộng gói để liệt kê các đại số con của $\mathcal{P}(\{1, \dots, n\})$ với $n \le 5$. Kiểm tra rằng số các đại số con bằng số phân hoạch của một tập có $n$ phần tử, như @exr:stn-subalgebras dự báo.
+- *Dạy lại cho người khác.* Giải thích trên bảng đen vì sao mỗi tập con vừa mở vừa đóng của tập Cantor là một hợp hữu hạn của các mảnh. Sau đó giải thích vì sao tập Cantor là không gian của mỗi đại số Boole đếm được, không có nguyên tử và có $0 \ne 1$.
+- Dự án: Mở rộng gói để liệt kê các đại số con của $\mathcal{P}(\{1, \dots, n\})$ với $n \le 5$. Kiểm tra rằng số các đại số con bằng số phân hoạch của một tập có $n$ phần tử, như @exr:stn-subalgebras dự đoán.

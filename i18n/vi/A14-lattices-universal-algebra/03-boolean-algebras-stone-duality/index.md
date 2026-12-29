@@ -1,15 +1,15 @@
 ---
 title: "Đại số Boole và đối ngẫu Stone"
 source: content/A14-lattices-universal-algebra/03-boolean-algebras-stone-duality/index.md
-source_hash: "829789be"
+source_hash: "c01d0c63"
 translator: agent
 reviewed_by: ""
 ---
 
-Một đại số Boole hữu hạn là tập lũy thừa của tập các nguyên tử của nó. Một đại số Boole vô hạn không nhất thiết là một tập lũy thừa, và các tập con hữu hạn và đối hữu hạn của $\mathbb{N}$ cho thấy điều này. Tuy vậy, các tập này là các tập vừa mở vừa đóng của một không gian compact, và @fig:stn-opening vẽ không gian đó. Chương này chứng minh rằng mỗi đại số Boole là đại số các tập vừa mở vừa đóng của một không gian compact, Hausdorff và không chiều. Sai khác một phép đồng phôi, chỉ có đúng một không gian như thế. Các đồng cấu trở thành các ánh xạ liên tục theo chiều ngược lại. Sau đó chương dùng đối ngẫu này để mô tả các đại số Boole tự do và để tìm các không gian của các đại số Boole đầy đủ. Chương cũng chứng minh rằng hai đại số Boole đếm được không có nguyên tử bất kỳ đều đẳng cấu với nhau.
+Một đại số Boole hữu hạn là tập lũy thừa của tập các nguyên tử của nó. Một đại số Boole vô hạn không nhất thiết là một tập lũy thừa, và các tập con hữu hạn và đối hữu hạn của $\mathbb{N}$ cho thấy điều này. Tuy vậy, các tập này là các tập vừa mở vừa đóng của một không gian compact, và @fig:stn-opening vẽ không gian đó. Chương này chứng minh rằng mỗi đại số Boole là đại số các tập vừa mở vừa đóng của một không gian compact, Hausdorff và không chiều. Sai khác một phép đồng phôi, chỉ có đúng một không gian như thế. Các đồng cấu trở thành các ánh xạ liên tục theo chiều ngược lại. Sau đó chương dùng đối ngẫu này để mô tả các đại số Boole tự do và để tìm các không gian của các đại số Boole đầy đủ. Chương cũng chứng minh rằng hai đại số Boole bất kỳ đếm được, không có nguyên tử (và có $0 \ne 1$) đều đẳng cấu với nhau.
 
 ::: figure fig:stn-opening {fig=a14-stn-opening width=0.85}
-Bên trái: một số phần tử của đại số các tập con hữu hạn và đối hữu hạn của $\mathbb{N}$. Các tập $\{0\}$, $\{1\}$, $\{2\}$ là nguyên tử, và tập các số chẵn không phải là một phần tử. Bên phải: không gian $\mathbb{N} \cup \{\infty\}$, trong đó các lân cận mở của $\infty$ là các tập chứa $\infty$ và chỉ thiếu hữu hạn số.
+Bên trái: một số phần tử của đại số các tập con hữu hạn và đối hữu hạn của $\mathbb{N}$. Các tập $\{0\}$, $\{1\}$, $\{2\}$ là nguyên tử, và tập các số chẵn không phải là một phần tử. Bên phải: không gian $\mathbb{N} \cup \{\infty\}$, trong đó các lân cận mở của $\infty$ là các tập chứa $\infty$ và chỉ thiếu hữu hạn số tự nhiên.
 :::
 
 ## Mục tiêu

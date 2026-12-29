@@ -79,7 +79,7 @@ Step 0: the atom $C$ of $A_0$ meets $a_0$ and its complement. Choose $c = [0]$ b
 
 Step 1: the element $b_0$ splits both atoms $[0]$ and $[1]$ of the image. On the side of $A$ choose $C[0, \frac{1}{9}]$ below $C[0, \frac{1}{3}]$, and $C[\frac{2}{3}, \frac{7}{9}]$ below $C[\frac{2}{3}, 1]$. Then $h_2$ sends $C[0, \frac{1}{9}]$, $C[\frac{2}{9}, \frac{1}{3}]$, $C[\frac{2}{3}, \frac{7}{9}]$ and $C[\frac{8}{9}, 1]$ to $[01]$, $[00]$, $[11]$ and $[10]$.
 
-@fig:stn-back-and-forth shows the maps $h_0$, $h_1$ and $h_2$. The choices are free. These choices already differ from the map of @thm:tych-cantor-cube. That map goes from $2^{\mathbb{N}}$ to $C$, and its inverse sends $C[0, \frac{1}{9}]$ to $[00]$.
+@fig:stn-back-and-forth shows the maps $h_0$, $h_1$ and $h_2$. Here the choices are ours. These choices already differ from the map of @thm:tych-cantor-cube. That map goes from $2^{\mathbb{N}}$ to $C$, and its inverse sends $C[0, \frac{1}{9}]$ to $[00]$.
 :::
 
 ::: figure fig:stn-back-and-forth {fig=a14-stn-back-and-forth width=0.9}
