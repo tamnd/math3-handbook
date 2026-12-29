@@ -34,7 +34,7 @@ A function $p : \mathbb{R}^n \to \mathbb{R}$ is a **sublinear function on $\math
 
 The first condition with $\lambda = 0$ gives $p(0) = 0$. A sublinear function is convex, since $p((1 - \lambda) v + \lambda w) \le p((1 - \lambda) v) + p(\lambda w) = (1 - \lambda) p(v) + \lambda p(w)$. Each sublinear function satisfies $p(v) + p(-v) \ge p(0) = 0$.
 
-::: proposition prop:cbod-directional (Directional derivatives) {lean="none: Mathlib has the one-sided derivative but not this statement for convex functions"}
+::: proposition prop:cbod-directional (Directional derivatives) {lean="none: Mathlib has the case of one variable, as ConvexOn.differentiableWithinAt_Ioi_of_mem_interior"}
 Let $f$ be convex on the open convex set $U$, let $x \in U$ and $v \in \mathbb{R}^n$. Then:
 
 1. The quotient $(f(x + tv) - f(x))/t$ decreases as $t > 0$ decreases, and the limit

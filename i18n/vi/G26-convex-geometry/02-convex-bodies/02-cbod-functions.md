@@ -1,7 +1,7 @@
 ---
 title: Hàm lồi trên $\mathbb{R}^n$
 source: content/G26-convex-geometry/02-convex-bodies/02-cbod-functions.md
-source_hash: "633cf291"
+source_hash: "ae03dac8"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Một hàm $p : \mathbb{R}^n \to \mathbb{R}$ là một **hàm dưới tuyến t�
 
 Điều kiện thứ nhất với $\lambda = 0$ cho $p(0) = 0$. Một hàm dưới tuyến tính là hàm lồi, vì $p((1 - \lambda) v + \lambda w) \le p((1 - \lambda) v) + p(\lambda w) = (1 - \lambda) p(v) + \lambda p(w)$. Mỗi hàm dưới tuyến tính thỏa $p(v) + p(-v) \ge p(0) = 0$.
 
-::: proposition prop:cbod-directional (Đạo hàm theo hướng) {lean="none: Mathlib có đạo hàm một phía nhưng không có phát biểu này cho hàm lồi"}
+::: proposition prop:cbod-directional (Đạo hàm theo hướng) {lean="none: Mathlib có trường hợp một biến, dưới tên ConvexOn.differentiableWithinAt_Ioi_of_mem_interior"}
 Cho $f$ lồi trên tập lồi mở $U$, cho $x \in U$ và $v \in \mathbb{R}^n$. Khi đó:
 
 1. Thương $(f(x + tv) - f(x))/t$ giảm khi $t > 0$ giảm, và giới hạn
