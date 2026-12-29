@@ -6,7 +6,7 @@ A source without a date tells you what someone knew, but not when. There are fou
 
 ## The text, the place and the form
 
-**The text.** Some sources date themselves. A note of the scribe at the end, a *colophon*, can give a name and a year. Manuscript B of the Elements has such a note on its last leaf: one Stephen the clerk wrote it in the year of the world 6397, which is 888 CE [@heath1908, vol. I, pp. 47-48]. A king's name, an eclipse or a dated letter can also fix a year.
+**The text.** Some sources date themselves. A note of the scribe at the end, a *colophon*, can give a name and a year. Manuscript B of the Elements has such a note on its last leaf. One Stephen the clerk wrote it in the year of the world 6397, which is 888 CE [@heath1908, vol. I, pp. 47-48]. A king's name, an eclipse or a dated letter can also fix a year.
 
 **The place.** A tablet that an excavation finds in a dated layer of a site gets a date from the layer. Many tablets have no such record. Plimpton 322 was dug up illegally in the 1920s, and George Plimpton bought it on the market [@robson2001, pp. 171-172]. Its place, the old city of Larsa, comes from a dealer's price list and from the form of its writing (p. 172).
 
@@ -108,7 +108,7 @@ So a weighted mean is reported as $\bar{t} \pm 1/\sqrt{W}$. The statistic $T$ is
 
 How large may $T$ be before we doubt that the dates share one value? We state a fact of statistics without proof. Suppose that the $t_i$ are independent and normal, with one mean and the standard deviations $\sigma_i$. Then $T$ has the chi-squared law with $k - 1$ degrees of freedom. The manual of OxCal, the program of the Bakhshali report, gives our formulas for $\bar{t}$, $1/\sqrt{W}$ and $T$, and says that $T$ has this law [@bronkramsey2025]. For the law it refers to a paper of Ward and Wilson [@wardwilson1978], which we did not open. The school volume on statistics of this series treats the chi-squared law; this volume does not prove it.
 
-The test then reads as follows. If $T$ is above the value that a variable with the chi-squared law of $k - 1$ degrees of freedom exceeds with probability 5 percent, we reject a common value at the 5 percent level. Our program computes these values: 3.84 for one degree of freedom, 7.81 for three and 9.49 for four. The program also computes $\bar{t}$, $W$ and $T$ in one loop and one more.
+The test then reads as follows. Let $c$ be the value that a variable with the chi-squared law of $k - 1$ degrees of freedom exceeds with probability 5 percent. If $T > c$, we reject a common value at the 5 percent level. Our program computes these values: 3.84 for one degree of freedom, 7.81 for three and 9.49 for four. The program also computes $\bar{t}$, $W$ and $T$ in one loop and one more.
 
 ```go file=examples/F12/sources/radiocarbon.go region=combine
 var sw, swt, swtt float64
@@ -148,23 +148,23 @@ $$ \bar{t} = 1106.7, \qquad 1/\sqrt{W} = 10.6, \qquad T = 11.45 . $$
 With $k = 5$ there are four degrees of freedom, and $11.45 > 9.49$. The five ages fail the test: at the 5 percent level they do not share one value. The quotients $(t_i - \bar{t})/\sigma_i$ show where the trouble lies. They are $1.66$, $-2.60$, $-0.45$, $0.05$ and $1.32$, and folio 16 is the farthest.
 :::
 
-The report gives the same verdict: the five ages "fail a chi-squared test (T=11.416; where the 5% threshold is 9.5)", which means "that we can't say that all the folios contain carbon of the same age" [@chivall2024, p. 7]. The small difference between 11.45 and 11.416 comes from rounding, and @exr:srcm-bakhshali-t asks you to explain it.
+The report gives the same verdict. The five ages "fail a chi-squared test (T=11.416; where the 5% threshold is 9.5)". This means "that we can't say that all the folios contain carbon of the same age" [@chivall2024, p. 7]. The small difference between 11.45 and 11.416 probably comes from rounding, and @exr:srcm-bakhshali-t asks you to explain it.
 
 ::: example ex:srcm-bakhshali-four (Four folios)
 Leave out folio 16. The program gives $\bar{t} = 1122.9$, $1/\sqrt{W} = 12.0$ and $T = 2.88$. With three degrees of freedom, $2.88 < 7.81$, so the four ages pass the test. The report finds $T = 2.9$ against a threshold of 7.8 [@chivall2024, p. 7].
 :::
 
 ::: figure fig:srcm-bakhshali {fig=f12-srcm-bakhshali width=0.8}
-The five radiocarbon ages of the Bakhshali folios with bars of one standard deviation, the weighted mean of all five (solid line, with its band) and the weighted mean of the four folios without folio 16 (dashed). Schematic drawing after the published numbers [@chivall2024, p. 4], not to scale on the axis of folios.
+The five radiocarbon ages of the Bakhshali folios, with bars of one standard deviation. The solid line and its band show the weighted mean of all five, and the dashed line shows the mean of the four folios without folio 16. Schematic drawing after the published numbers [@chivall2024, p. 4], not to scale on the axis of folios.
 :::
 
 A failed test does not say which folio is wrong, or that any is. The report names three possible causes: the way carbon enters the bark, the difficulty of dating such small samples, and pages written on bark of different ages [@chivall2024, p. 7].
 
 ## From radiocarbon years to calendar years
 
-A radiocarbon age is not a calendar year. The convention assumes a constant level of radiocarbon in the air, and the level was not constant. So a laboratory converts each age to calendar years with a *calibration curve* [@reimer2020, p. 726]. The curve comes from material of known age, such as tree rings dated by counting, and a calibrated date is a range of years, usually with probability 95.4 percent [@chivall2024, p. 2]. The Bakhshali report uses the curve IntCal20 (p. 3), which is made for samples from the air of the northern hemisphere [@reimer2020, p. 727]. The curve is not a formula but a long table of points with errors [@bronkramsey2025]. This volume does not calibrate; it takes the calibrated ranges from the reports.
+A radiocarbon age is not a calendar year. The convention assumes a constant level of radiocarbon in the air, and the level was not constant. So a laboratory converts each age to calendar years with a *calibration curve* [@reimer2020, p. 726]. The curve comes from material of known age, such as tree rings dated by counting. A calibrated date is a range of years, usually with probability 95.4 percent [@chivall2024, p. 2]. The Bakhshali report uses the curve IntCal20 (p. 3), which is made for samples from the air of the northern hemisphere [@reimer2020, p. 727]. The curve is not a formula but a long table of points with errors [@bronkramsey2025]. This volume does not calibrate; it takes the calibrated ranges from the reports.
 
-For the four folios the report gives the calibrated range 889 to 979 CE, with probability 95.4 percent [@chivall2024, p. 7]. Even this range dates the bark, not the writing. A scribe cannot write on bark that does not yet exist, so the date of the bark is a *terminus post quem*, a date after which the writing was done (p. 7). How long after is a question that radiocarbon cannot answer.
+For the four folios the report gives the calibrated range 889 to 979 CE, with probability 95.4 percent [@chivall2024, p. 7]. Even this range dates the bark, not the writing. A scribe cannot write on bark that does not yet exist. So the date of the bark is a *terminus post quem*, a date after which the writing was done (p. 7). How long after is a question that radiocarbon cannot answer.
 
 ::: check chk:srcm-dating
 

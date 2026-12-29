@@ -23,7 +23,7 @@ A translation of a mathematical text can aim at three different things.
 3. A *conformal* translation keeps the structure of the original and fixes one word for each word.
 
 ::: definition def:srcm-conformal-translation (Conformal translation) {lean="none: a term of translation practice, not a mathematical object"}
-A **conformal translation** renders each word of the original by one fixed word of the target language, renders different words by different words, and keeps the order and the structure of the sentences.
+A **conformal translation** renders each word of the original by one fixed word of the target language, and different words by different words. It keeps the order and the structure of the sentences.
 :::
 
 The term is Jens Høyrup's. He describes his translations of Old Babylonian texts as follows [@hoyrup2017, p. 24]:
@@ -53,7 +53,7 @@ The right column is the formula for a root of $x^2 + bx = c$, namely $x = \sqrt{
 1. The words are words of a figure. To "heap" is the addition that the texts use for magnitudes of different kinds, here an area and a side [@hoyrup2017, p. 39]. The "projection" of 1 puts a rectangle of width 1 beside the square, so that the sum becomes an area (p. 40).
 2. To "break" the moiety and to "make hold" are moves of cutting a rectangle in two and placing the halves to make a square. @sec:meso-cut-and-paste shows the figure.
 3. There is one number in each step and no letter. The text solves this problem, not a class of problems.
-4. Only one answer appears, as a length. The negative root $-\frac{3}{2}$ of the modern equation has no place in the text, and Høyrup notes that a negative solution makes no sense in this concrete setting [@hoyrup2017, p. 42].
+4. Only one answer appears, as a length. The negative root $-\frac{3}{2}$ of the modern equation has no place in the text. Høyrup notes that a negative solution makes no sense in this concrete setting [@hoyrup2017, p. 42].
 5. The place value floats. The sign 45 could mean $45/60$ or 45 or $45 \cdot 60$, and the tablet does not say which [@hoyrup2017, p. 14]. Høyrup marks the order of magnitude with a prime, as in 45′. The mark is a convention of the translator, not a sign of the tablet (p. 14).
 
 A free translation is the right tool to check the mathematics, and a conformal translation is the right tool to see how it was done. This book prints both where the difference matters.

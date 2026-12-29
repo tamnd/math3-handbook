@@ -5,7 +5,7 @@ title: Kinds of source
 A statement about the past is only as good as the evidence under it. Historians sort that evidence by its distance from the events.
 
 ::: definition def:srcm-primary-source (Primary source) {lean="none: a term of historical method, not a mathematical object"}
-A **primary source** for a statement about the past is an object or a text made at the time and by the people that the statement is about, or the oldest surviving copy of such a text. A *secondary source* is a later study that rests on primary sources. A *tertiary source*, such as an encyclopedia or a general history, sums up secondary sources.
+A **primary source** for a statement about the past is an object or a text made at the time and by the people that the statement is about. The oldest surviving copy of such a text is a primary source too. A *secondary source* is a later study that rests on primary sources. A *tertiary source*, such as an encyclopedia or a general history, sums up secondary sources.
 :::
 
 Plimpton 322 is a primary source for Old Babylonian mathematics. Robson's paper of 2001 is a secondary source on it. A general history that repeats her conclusions is a tertiary source. In this book a tertiary source never carries a statement by itself. We use it only to find the primary and secondary sources behind it.
