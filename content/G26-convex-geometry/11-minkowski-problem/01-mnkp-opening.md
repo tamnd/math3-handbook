@@ -12,10 +12,6 @@ $$ \operatorname{area}(P) = \frac12 \big| 0 + (6 - 0) + (16 - 4) + (6 - 0) + 0 \
 The edge $e_k$, turned by a quarter turn in the negative sense, is $(e_{k,2}, -e_{k,1})$. This is $|e_k|$ times the unit outer normal $u_k$ of the edge. So the normals are $(0, -1)$, $(2, -1)/\sqrt5$, $(1, 1)/\sqrt2$, $(-1, 2)/\sqrt5$ and $(-1, 0)$, and the lengths are $3$, $\sqrt5$, $2\sqrt2$, $\sqrt5$ and $3$.
 :::
 
-::: figure fig:mnkp-edges {fig=g26-mnkp-edges width=0.9}
-(a) Five vectors with the sum $0$, drawn from the origin. (b) The same vectors in the order of their angles, the tail of each at the head of the one before. They form the boundary of the convex pentagon of @ex:mnkp-pentagon. Each edge carries its unit outer normal.
-:::
-
 The construction works for each such list of vectors. Let $J$ be the quarter turn $J(x_1, x_2) = (x_2, -x_1)$, and put $u_k = J e_k / |e_k|$. For two indices,
 $$ \langle e_j, u_k \rangle = |e_j| \sin(\theta_k - \theta_j) . $$
 First, two neighbours in the cyclic order have angles that differ by less than $\pi$. If $\theta_{k+1} - \theta_k \ge \pi$, then all the other vectors $e_j$ have $\langle e_j, u_k \rangle > 0$ and $e_{k+1}$ has $\langle e_{k+1}, u_k \rangle \ge 0$. The sum of all the vectors is $0$ and $\langle e_k, u_k \rangle = 0$, so all these numbers are $0$, and the vectors lie on one line. This is not the case.

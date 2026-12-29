@@ -22,7 +22,7 @@ $$ \Big(1 - \frac{1}{2k^2}\Big) \mu(A_j) \le b_j \le \mu(A_j), \qquad \langle w_
 so $|w_j - a_j|^2 = 2 - 2\langle w_j, a_j \rangle \le 1/k^2$, and $|u - w_j| < 2/k$ for $u \in A_j$. If two of the $w_j$ coincide, add their masses. Let $\mu_k = \sum_j b_j \delta_{w_j}$. Then $\int u \, d\mu_k = \sum_j c_j = \int u \, d\mu = 0$, and $\mu_k(S^{n-1}) \le \mu(S^{n-1})$.
 
 Let $f$ be continuous on the sphere, with $\|f\| = \max |f|$ and $\omega_f(t) = \sup \{ |f(u) - f(u')| : |u - u'| \le t \}$. Then
-$$ \Big| \int f \, d\mu - \int f \, d\mu_k \Big| \le \sum_j \int_{A_j} |f(u) - f(w_j)| \, d\mu(u) + \sum_j |f(w_j)| \, (\mu(A_j) - b_j) \le \omega_f(2/k) \, \mu(S^{n-1}) + \frac{\|f\| \, \mu(S^{n-1})}{2k^2} . $$
+$$ \begin{aligned} \Big| \int f \, d\mu - \int f \, d\mu_k \Big| &\le \sum_j \int_{A_j} |f(u) - f(w_j)| \, d\mu(u) + \sum_j |f(w_j)| \, (\mu(A_j) - b_j) \\ &\le \omega_f(2/k) \, \mu(S^{n-1}) + \frac{\|f\| \, \mu(S^{n-1})}{2k^2} . \end{aligned} $$
 The function $f$ is uniformly continuous, so $\omega_f(2/k) \to 0$, and $\mu_k \to \mu$ weakly. The function $f_v(u) = \langle u, v \rangle_+$ with $|v| = 1$ has $\|f_v\| \le 1$ and $\omega_{f_v}(t) \le t$, so the error for $f_v$ is at most $3\mu(S^{n-1})/k$, for all $v$ at once.
 
 The function $v \mapsto \int f_v \, d\mu$ is continuous on the sphere, so it attains its minimum $c$. If $c = 0$, then $\langle u, v \rangle \le 0$ for $\mu$-almost every $u$, for some $v$, and the centroid $0$ forces $\mu$ to be concentrated on $v^\perp$, as in Section 11.2. This is not the case, so $c > 0$. For $k > 6\mu(S^{n-1})/c$ the error bound gives $\int f_v \, d\mu_k \ge c/2$ for all $v$. If the $w_j$ lay in a hyperplane $v^\perp$, this integral would be $0$.

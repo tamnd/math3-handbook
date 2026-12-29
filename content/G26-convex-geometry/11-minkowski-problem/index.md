@@ -2,7 +2,11 @@
 title: The Minkowski problem
 ---
 
-Take five vectors in the plane with the sum $0$. Sort them by their angles and put them one after the other, the tail of each at the head of the one before. The path closes, and it is the boundary of a convex pentagon. The lengths of the edges and the directions of their outer normals come from the vectors and from nothing else. So a convex polygon is fixed, up to a translation, by its edges as vectors.
+Take five vectors in the plane with the sum $0$. Sort them by their angles and put them one after the other, the tail of each at the head of the one before. The path closes, and it is the boundary of a convex pentagon (@fig:mnkp-edges). The lengths of the edges and the directions of their outer normals come from the vectors and from nothing else. So a convex polygon is fixed, up to a translation, by its edges as vectors.
+
+::: figure fig:mnkp-edges {fig=g26-mnkp-edges width=0.9}
+(a) Five vectors with the sum $0$, drawn from the origin. (b) The same vectors in the order of their angles, the tail of each at the head of the one before. They form the boundary of the convex pentagon of @ex:mnkp-pentagon. Each edge carries its unit outer normal.
+:::
 
 In space, a convex polytope has facets, and each facet has an area and a unit outer normal. Minkowski asked which lists of normals and areas come from a polytope, and he gave the answer in 1897. The areas times the normals must add up to $0$, and the normals must not lie in a closed half of the sphere. These two conditions are also sufficient, and the polytope is unique up to a translation.
 
