@@ -1,0 +1,9 @@
+title: "Không gian phủ và phân thớ Hopf"
+budget: 32
+concepts: [covering-type, fibre-sequence, long-exact-sequence-of-types, h-space, hopf-construction, hopf-fibration-type]
+figures: [f11-hfib-rings, f11-hfib-coverings, f11-hfib-figure-eight, f11-hfib-sequence, f11-hfib-long-exact, f11-hfib-construction, f11-hfib-linking]
+sources: [hottbook2013, hou2015, buchholtzvandoornrijke2018, buchholtzrijke2017, buchholtzrijke2018, hopf1931, mimramoleon2026, hatcher2002]
+source: content/F11-homotopy-type-theory/09-covering-types-hopf-fibration/chapter.yaml
+source_hash: "b220113c"
+translator: agent
+reviewed_by: ""
