@@ -1,0 +1,11 @@
+key: novak1988
+type: book
+authors: [Erich Novak]
+title: Deterministic and Stochastic Error Bounds in Numerical Analysis
+publisher: Springer
+series: Lecture Notes in Mathematics 1349
+year: 1988
+isbn: 978-3-540-50368-2
+doi: 10.1007/BFb0079792
+open: false
+note: A monograph on the error of the best deterministic and the best randomized rules for integration and approximation on classes of functions, with the optimal orders for smooth classes.

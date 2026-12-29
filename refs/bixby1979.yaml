@@ -1,0 +1,12 @@
+key: bixby1979
+type: article
+authors: [Robert E. Bixby]
+title: "On Reid's characterization of the ternary matroids"
+journal: "Journal of Combinatorial Theory, Series B"
+volume: 26
+number: 2
+year: 1979
+pages: 174-204
+doi: 10.1016/0095-8956(79)90056-X
+open: false
+note: Proves that the excluded minors for the matroids representable over GF(3) are the five-point line, its dual, the Fano matroid and its dual.
