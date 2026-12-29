@@ -10296,3 +10296,32 @@
     vi: thương tập hợp của một kiểu
   home: F11/07-truncations-and-images/07-trnc-quotients
   prerequisites: [h-set, mere-proposition, equivalence-relation]
+# F11 Homotopy Type Theory, Chapter 8
+# F11 Homotopy Type Theory, Chapter 8
+- id: homotopy-group-of-type
+  term:
+    en: homotopy group of a type
+    vi: nhóm đồng luân của một kiểu
+  forms:
+    en: [homotopy groups of a type]
+    vi: [các nhóm đồng luân của một kiểu]
+  home: F11/08-circle-fundamental-group/02-scir-homotopy-groups
+  prerequisites: [loop-space-of-type, pointed-type, fundamental-group]
+- id: universal-cover-of-circle
+  term:
+    en: universal cover of the circle type
+    vi: phủ phổ dụng của kiểu đường tròn
+  forms:
+    en: [universal covers of the circle type]
+    vi: []
+  home: F11/08-circle-fundamental-group/03-scir-cover
+  prerequisites: [circle-type, flattening-lemma, univalence-axiom, universal-cover]
+- id: winding-number-of-loop
+  term:
+    en: winding number of a loop
+    vi: số vòng quấn của một vòng
+  forms:
+    en: [winding numbers of loops]
+    vi: []
+  home: F11/08-circle-fundamental-group/05-scir-winding
+  prerequisites: [circle-type, universal-cover-of-circle, encode-decode-method, winding-number]
