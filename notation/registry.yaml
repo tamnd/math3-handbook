@@ -1859,6 +1859,8 @@ symbols:
         meaning: 'the planar matching with an upper and a lower arc at the places i and i + 1, a generator of the Temperley-Lieb algebra'
       - scope: G16/07-convexity-toric
         meaning: 'the self-intersection of the sphere over the side number i of a Delzant polygon'
+      - scope: D13/09-geometric-lattices
+        meaning: 'the number of atoms below x_i and not below x_{i-1} in a modular chain'
 
   # S22 Chapter 8
   - latex: '\hat{p}'
@@ -3035,6 +3037,8 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the lattice of the partitions in the box $a \times b$'
         concept: integer-partition
+      - scope: D13/09-geometric-lattices
+        meaning: 'the lattice of flats of a matroid M, ordered by inclusion, as L(M)'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3397,6 +3401,8 @@ symbols:
       - scope: G14/09-hilbert-polynomials
         meaning: 'the Euler characteristic of a coherent sheaf on a proper scheme over a field, as \chi(\mathcal{F}(m))'
         concept: euler-characteristic-of-sheaf
+      - scope: D13/09-geometric-lattices
+        meaning: 'the characteristic polynomial of a geometric lattice L or of a matroid M, as \chi(L, t) and \chi(M, t)'
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -4028,6 +4034,8 @@ symbols:
         concept: layer-of-group
       - scope: C17/07-polyhedra-complexity
         meaning: 'the ellipsoid \{ x : (x - z)^{\mathsf T} Q^{-1} (x - z) \le 1 \}, as E(z, Q)'
+      - scope: D13/09-geometric-lattices
+        meaning: 'the set of the edges whose two ends lie in one block of a partition, as E(\sigma)'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -6411,6 +6419,8 @@ symbols:
         concept: binet-function
       - scope: G16/01-linear-algebra
         meaning: 'the Maslov index of a loop of symplectic maps or of Lagrangian subspaces, as \mu(L)'
+      - scope: D13/09-geometric-lattices
+        meaning: 'the value \mu(\hat{0}, x) of the Möbius function of a finite lattice, as \mu(x)'
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -6570,6 +6580,8 @@ symbols:
         meaning: 'the Turán density of a graph H, as \pi(H)'
       - scope: C9/09-zero-knowledge
         meaning: the graph with the vertices of G renamed by the permutation pi
+      - scope: D13/09-geometric-lattices
+        meaning: 'the partition of the vertex set into the components of the graph with the edge set F, as \pi(F)'
   - latex: '\theta(.)'
     meaning: Chebyshev's function, the sum of log p over the primes p at most x
     concept: chebyshev-function
@@ -6851,6 +6863,9 @@ symbols:
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
     volume: F2
+    local:
+      - scope: D13/09-geometric-lattices
+        meaning: 'the set of the atoms of a finite lattice L, as \operatorname{At}(L)'
   - latex: '\operatorname{Ult}(.)'
     meaning: the set of the ultrafilters of a Boolean algebra
     concept: ultrafilter
@@ -8273,6 +8288,8 @@ symbols:
         meaning: 'the differential C_i -> C_(i-1) of a chain complex'
       - scope: C7/11-semidefinite
         meaning: 'the weighted degree of the vertex i'
+      - scope: D13/09-geometric-lattices
+        meaning: 'the number of neighbours of v_i among v_{i+1}, ..., v_n in a perfect elimination order'
   - latex: 'f_i'
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
@@ -8481,6 +8498,8 @@ symbols:
         meaning: 'the product Landau kernel L_n(z) = Q_n(z_1) ... Q_n(z_m) on \mathbb{R}^m'
       - scope: N23/01-gamma-and-beta
         meaning: 'the quotient of Gauss, n^x n! divided by x(x + 1)...(x + n)'
+      - scope: D13/09-geometric-lattices
+        meaning: 'the lattice of the subspaces of F_p^n, as L_n(p)'
   - latex: '\ell_n(.)'
     meaning: the log-likelihood of a sample of size n, the logarithm of the likelihood
     concept: log-likelihood
@@ -8610,6 +8629,8 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the Dedekind number, the number of down-sets of $B_n$'
         concept: lattice-of-down-sets
+      - scope: D13/09-geometric-lattices
+        meaning: 'the set of the elements e with e in the closure of A_{>e}, as D(A)'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -13763,6 +13784,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the mean life 5568/ln 2 of radiocarbon in the convention of the laboratories, about 8033 years'
         concept: conventional-radiocarbon-age
+      - scope: D13/09-geometric-lattices
+        meaning: 'a permutation of a geometric lattice with x \vee \tau(x) = \hat{1} for each x'
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -13880,6 +13903,8 @@ symbols:
         meaning: 'the function (a + b)X^+ = (a - b)X^- on \Gamma'
       - scope: D15/02-balls-into-bins
         meaning: 'the number of empty bins'
+      - scope: D13/09-geometric-lattices
+        meaning: 'the matrix with Z_{xy} = 1 if x \vee y = \hat{1} and Z_{xy} = 0 otherwise'
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -14958,6 +14983,8 @@ symbols:
       - scope: N23/13-jackson-and-bernstein
         meaning: 'the weights in the formula of M. Riesz for the derivative of a trigonometric polynomial'
         concept: riesz-interpolation-formula
+      - scope: D13/09-geometric-lattices
+        meaning: 'the Whitney number of the first kind, the sum of \mu(x) over the elements x of rank k'
   - latex: '\tilde P'
     meaning: the product chain of two copies of P
     volume: P4
@@ -23482,4 +23509,16 @@ symbols:
   - latex: 'V_8'
     meaning: the Vámos matroid
     concept: vamos-matroid
+    volume: D13
+  # D13 Posets, Lattices and Matroids, Chapter 9
+  - latex: 'M_L'
+    meaning: 'the simple matroid on the atoms of a geometric lattice L, with the rank of the join of a set of atoms'
+    concept: geometric-lattice
+    volume: D13
+  - latex: 'L_G'
+    meaning: 'the bond lattice of a multigraph G, the partitions of the vertex set into connected blocks'
+    concept: bond-lattice
+    volume: D13
+  - latex: '\operatorname{At}_x'
+    meaning: 'the set of the atoms a of a finite lattice with a \le x'
     volume: D13

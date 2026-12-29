@@ -8365,3 +8365,75 @@
     vi: [các matroid đơn]
   home: D13/08-matroid-axioms/08-mtd-small
   prerequisites: [matroid-loop]
+- id: lattice-of-flats
+  term:
+    en: lattice of flats
+    vi: dàn các phẳng
+  forms:
+    en: [lattices of flats]
+    vi: [các dàn các phẳng]
+  home: D13/09-geometric-lattices/02-glt-flats
+  prerequisites: [matroid-flat, lattice-order]
+- id: geometric-lattice
+  term:
+    en: geometric lattice
+    vi: dàn hình học
+  forms:
+    en: [geometric lattices]
+    vi: [các dàn hình học]
+  home: D13/09-geometric-lattices/02-glt-flats
+  prerequisites: [atomistic-lattice, semimodular-lattice]
+- id: bond-lattice
+  term:
+    en: bond lattice
+    vi: dàn lát cắt
+  forms:
+    en: [bond lattices]
+    vi: [các dàn lát cắt]
+  home: D13/09-geometric-lattices/03-glt-examples
+  prerequisites: [partition-lattice, connected-component]
+- id: characteristic-polynomial-of-matroid
+  term:
+    en: characteristic polynomial of a matroid
+    vi: đa thức đặc trưng của matroid
+  forms:
+    en: [characteristic polynomials of matroids]
+    vi: [các đa thức đặc trưng của matroid]
+  home: D13/09-geometric-lattices/04-glt-characteristic
+  prerequisites: [lattice-of-flats, mobius-function-poset]
+- id: whitney-numbers-of-lattice
+  term:
+    en: Whitney numbers of a lattice
+    vi: các số Whitney của dàn
+  forms:
+    en: [Whitney numbers]
+    vi: [các số Whitney]
+  home: D13/09-geometric-lattices/04-glt-characteristic
+  prerequisites: [geometric-lattice, mobius-function-poset]
+- id: broken-circuit
+  term:
+    en: broken circuit
+    vi: mạch khuyết
+  forms:
+    en: [broken circuits]
+    vi: [các mạch khuyết]
+  home: D13/09-geometric-lattices/05-glt-broken-circuits
+  prerequisites: [matroid-circuit]
+- id: modular-flat
+  term:
+    en: modular flat
+    vi: phẳng môđula
+  forms:
+    en: [modular flats]
+    vi: [các phẳng môđula]
+  home: D13/09-geometric-lattices/06-glt-modular-flats
+  prerequisites: [lattice-of-flats, modular-lattice]
+- id: supersolvable-lattice
+  term:
+    en: supersolvable lattice
+    vi: dàn siêu giải được
+  forms:
+    en: [supersolvable lattices]
+    vi: [các dàn siêu giải được]
+  home: D13/09-geometric-lattices/06-glt-modular-flats
+  prerequisites: [modular-flat, geometric-lattice]
