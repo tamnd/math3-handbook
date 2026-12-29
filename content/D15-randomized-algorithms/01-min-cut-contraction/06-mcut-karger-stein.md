@@ -58,6 +58,13 @@ Let $G$ be a connected multigraph with $n \ge 2$ vertices.
 3. $\lceil (\log_2 n + 19) \ln n \rceil$ independent runs, which keep the smallest cut, give a minimum cut with probability at least $1 - 1/n$, in $O(n^2 \log^3 n)$ steps.
 :::
 
+The proof has four steps.
+
+1. One branch keeps a fixed minimum cut through line 5 with probability above $1/2$.
+2. Induction on the height $h$ shows that a call at height $h$ succeeds with probability at least $q_h$, where $q_0 = 1/15$ and $q_{h+1} = q_h - q_h^2/4$.
+3. With $y_h = 4/q_h$, each step adds $1 + 1/(y_h - 1) \le 2$ to $y_h$, so $q_h \ge 2/(30 + h)$.
+4. The depth is $D < 2\log_2 n + 6.09$, and the sizes $n_d$ give the time.
+
 ::: proof
 One branch first. Let $n \ge 7$ and let $C$ be a minimum cut of $G$, with $k = |C|$. The proof of @thm:mcut-karger, stopped when $t$ vertices are left, shows that $C$ survives line 5 with probability at least
 $$ \prod_{i=t+1}^{n} \Bigl(1 - \frac{2}{i}\Bigr) = \prod_{i=t+1}^{n} \frac{i - 2}{i} = \frac{t(t - 1)}{n(n - 1)} , $$
@@ -91,7 +98,7 @@ For $n = 7$ the algorithm contracts twice and independently to $\lceil 1 + 7/\sq
 :::
 
 ::: example ex:mcut-ks16 (The recursion for 16 vertices)
-For $n = 16$ the sizes are $16, 13, 11, 9, 8, 7, 6$, so $D = 6$, as in @fig:mcut-recursion. The six contractions keep a fixed minimum cut with the probabilities $\frac{13 \cdot 12}{16 \cdot 15} = \frac{13}{20}$, then $\frac{55}{78}$, $\frac{36}{55}$, $\frac79$, $\frac34$ and $\frac57$, each above $1/2$. Our program applies the recurrence with these exact factors and with $2/(6 \cdot 5) = 1/15$ at the bottom, and gets a success probability of at least $0.3657$. One run of @alg:mcut-contract has the bound $1/120$, and 55 runs are needed to reach $0.3657$ with it. Count one step for each entry of a table, and let one contraction of $n_d$ vertices cost $n_d^2$ steps. Then the tree costs $\sum_d 2^d n_d^2 = 6622$ steps, against $55 \cdot 16^2 = 14080$ for the 55 runs.
+For $n = 16$ the sizes are $16, 13, 11, 9, 8, 7, 6$, so $D = 6$, as in @fig:mcut-recursion. The six contractions keep a fixed minimum cut with the probabilities $\frac{13 \cdot 12}{16 \cdot 15} = \frac{13}{20}$, then $\frac{55}{78}$, $\frac{36}{55}$, $\frac79$, $\frac34$ and $\frac57$, each above $1/2$. Our program applies the recurrence with these exact factors and with $2/(6 \cdot 5) = 1/15$ at the bottom, and gets a success probability of at least $0.3657$. One run of @alg:mcut-contract has the bound $1/120$, and 55 runs are needed to reach $0.3657$ with it. Count one step for each entry of a table, and let one contraction of $n_d$ vertices cost $n_d^2$ steps. Each call above the bottom makes two contractions, and each of the 64 calls at the bottom makes one run on 6 vertices. So the tree costs $\sum_{d=0}^{5} 2^{d+1} n_d^2 + 2^6 \cdot 6^2 = 10940$ steps, against $55 \cdot 16^2 = 14080$ for the 55 runs.
 :::
 
 The gain grows with $n$. For $n = 100$ the tree has depth 12, and the same computation gives a success probability of at least $0.3088$. With the exact form $(1 - 0.3088)^k \le 1/100$, thirteen runs reach an error of at most $1/100$, against 22794 runs of @alg:mcut-contract in @ex:mcut-hundred. For $n = 10^6$ the depth is 39 and the bound is $0.1035$, while $1/(\log_2 n + 19)$ is only $0.0257$. @exr:mcut-ks-recurrence shows that the recurrence of the proof gives about $2/\log_2 n$ for large $n$, so part 1 is weaker than the recurrence by a factor of about 2.
@@ -100,7 +107,7 @@ The recursion also needs little memory. Run the two copies one after the other, 
 
 The factor $1/\sqrt{2}$ balances the two copies against the risk of each contraction. Suppose that each call contracted to about $n/2$ vertices instead. A fixed minimum cut would then survive each contraction with probability about $1/4$, and the recurrence of the proof would become
 $$ p(n) \ge 1 - \Bigl(1 - \frac{p(n/2)}{4}\Bigr)^2 = \frac{p(n/2)}{2} - \frac{p(n/2)^2}{16} . $$
-The bound would halve at each of the about $\log_2 n$ levels and end of order $1/n$. One run would take $O(n^2)$ steps, but an error of $1/n$ would need of order $n \log n$ runs. With $1/\sqrt{2}$, each of the two copies keeps the cut with probability about $1/2$, and $2 \cdot \frac12 = 1$. The proof shows that the bound then falls only to order $1/\log n$.
+The bound would halve at each of the about $\log_2 n$ levels and end of order $1/n$. One run would take $O(n^2)$ steps, but an error of $1/n$ would need of order $n \ln n$ runs. With $1/\sqrt{2}$, each of the two copies keeps the cut with probability about $1/2$, and $2 \cdot \frac12 = 1$. The proof shows that the bound then falls only to order $1/\log_2 n$.
 
 ::: check chk:mcut-karger-stein
 

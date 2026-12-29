@@ -97,7 +97,7 @@ The cycle $C_6$ with each edge doubled is a multigraph with 15 minimum cuts. Eac
 1. Write $q = q_h = 4/(z_h + 1)$. Then
 $$ q_{h+1} = q\Bigl(1 - \frac{q}{4}\Bigr) = \frac{4}{z_h + 1} \cdot \frac{z_h}{z_h + 1} , \qquad z_{h+1} = \frac{(z_h + 1)^2}{z_h} - 1 = z_h + 1 + \frac{1}{z_h} . $$
 Here $z_0 = 59$. So the $z_h$ grow, each step adds between 1 and $1 + 1/59$, and $h + 59 \le z_h \le h + 59 + h/59$.
-2. From $n_{d+1} = \lceil 1 + n_d/\sqrt{2} \, \rceil > n_d/\sqrt{2}$ we get $n_d > n/2^{d/2}$. For $D \ge 1$, $n_D \le 6$ gives $2^{D/2} > n/6$. For $D = 0$ we have $n \le 6$, and the bound holds since $\log_2(n/6) \le 0$.
+2. From $n_{d+1} = \lceil 1 + n_d/\sqrt{2} \, \rceil > n_d/\sqrt{2}$ we get $n_d \ge n/2^{d/2}$, with strict inequality for $d \ge 1$. For $D \ge 1$, $n_D \le 6$ gives $2^{D/2} > n/6$. For $D = 0$ we have $n \le 6$, and the bound holds since $\log_2(n/6) \le 0$.
 3. By part 1, $q_D = 4/(z_D + 1)$ lies between $4/(D + 60 + D/59)$ and $4/(D + 60)$. By part 2 and the proof of @thm:mcut-karger-stein, $2\log_2 n - 2\log_2 6 \le D < 2\log_2 n + 6.09$. So $D/\log_2 n \to 2$, and $q_D \log_2 n \to 4/2 = 2$.
 :::
 

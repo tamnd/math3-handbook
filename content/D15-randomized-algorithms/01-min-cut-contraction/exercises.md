@@ -23,6 +23,7 @@ A Las Vegas algorithm has the mean running time $\tau$ on an input. It is stoppe
 :::
 
 ::: exercise exr:mcut-product {level=2}
+
 1. Prove by induction on $n$ that $\prod_{i=3}^{n} (1 - 2/i) = 2/(n(n - 1))$ for $n \ge 2$, where the empty product for $n = 2$ is 1.
 2. Prove that $\prod_{i=r+1}^{n} (1 - r/i) = 1/\binom{n}{r}$ for integers $1 \le r \le n$.
 :::

@@ -31,7 +31,7 @@ $$ \mathbb{E}[N] = \sum_{j \ge 0} \mathbb{P}(N > j) \le \sum_{j \ge 0} (1 - q)^j
 Each round takes at most $t(n) + t'(n)$ steps, so the time of $B'$ is at most $N (t(n) + t'(n))$, and its mean is at most $(t(n) + t'(n))/q$.
 :::
 
-The bound on the time of one round makes the proof short. Suppose instead that only the mean time of a round is at most $s(n)$. The rounds run $B$ and $C$ on the same $x$ with new random numbers, so they are independent and have one law. Then the identity of Wald for a sum that is stopped at a stopping time (@thm:mart-wald) gives the bound $s(n)/q(n)$.
+The bound on the time of one round makes the proof short. Suppose instead that only the mean time of a round is at most $s(n)$. The rounds run $B$ and $C$ on the same $x$ with new random numbers, so they are independent and have one law. Let $\mathcal{F}_j$ hold the random numbers of the rounds 1 to $j$. Then $N$ is a stopping time for $(\mathcal{F}_j)$, and $\mathbb{E}[N] \le 1/q(n)$ by the proof above. So the identity of Wald for a sum that is stopped at a stopping time (@thm:mart-wald) gives the bound $s(n)/q(n)$.
 
 ::: example ex:mcut-quicksort-restart (Quicksort with a stop and a restart)
 Let $n = 1000$, and count comparisons in place of steps. By @thm:srt-quicksort-expected, randomized quicksort makes on average $2 \cdot 1001 \, H_{1000} - 4000 \approx 10985.9$ comparisons on each input of 1000 distinct keys. Let $A'$ stop it with the answer "fail" after $21972 = 2 \cdot 10986$ comparisons. By Markov's inequality, as in the proof of @prop:mcut-stop-early, $A'$ fails with probability at most $1/2$.
@@ -45,7 +45,7 @@ For the minimum cut, the only check that this chapter has is the flow method of 
 
 ## Repeat
 
-To run a Monte Carlo algorithm with one-sided error $k$ times, with independent random numbers, and to keep an answer that no run gives in error, is **amplification by repetition**. For a question with the answers yes and no, where a yes is always correct, we answer yes if some run says yes. For the minimum cut we keep the smallest of the $k$ cuts. For a two-sided error, a vote of the majority of the runs plays this role; this form is the median trick of Chapter 2, and D14 calls it error reduction.
+To run a Monte Carlo algorithm with one-sided error $k$ times, with independent random numbers, and to keep an answer that no run gives in error, is **amplification by repetition**. For a question with the answers yes and no, where a yes is always correct, we answer yes if some run says yes. For the minimum cut we keep the smallest of the $k$ cuts. For a two-sided error, a vote of the majority of the runs plays this role, and for a numerical estimate the median of the runs does. Chapter 2 proves this median trick, and D14 calls the method error reduction.
 
 ::: proposition prop:mcut-amplify (Amplification by repetition) {lean="none: planned for Math3/D15/Ch01MinCut.lean, which is not written yet"}
 Let $A$ be a Monte Carlo algorithm with one-sided error and success probability $q = q(n)$. Then $k$ independent runs, combined by amplification by repetition, give a wrong answer with probability at most

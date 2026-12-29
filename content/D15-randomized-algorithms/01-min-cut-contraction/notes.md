@@ -6,7 +6,7 @@ title: Notes
 
 D. R. Karger presented the contraction algorithm at the ACM-SIAM Symposium on Discrete Algorithms in January 1993 [@karger1993]. The same paper bounds the number of minimum cuts and of near-minimum cuts with the events of the algorithm, and it gives a parallel version. In May 1993, Karger and C. Stein presented the recursive algorithm of Section 1.6 at the ACM Symposium on Theory of Computing. Their journal paper of 1996 combines the two conference papers [@kargerstein1996]. It reports that Lomonosov developed some of the same ideas independently, for questions of the reliability of networks.
 
-Before contraction, the minimum cut of a graph was found with flows, as in Section 1.2, or with the method of Nagamochi and Ibaraki of 1992. That method finds edges that can be contracted without a change of the minimum cut. M. Stoer and F. Wagner gave a simple deterministic algorithm of the same kind in 1997 [@stoerwagner1997]. It works in phases, and each phase orders the vertices by a search and uses no flow. Karger's algorithm of 2000 with tree packings [@karger2000] is the result of Section 1.8.
+Before contraction, the minimum cut of a graph was found with flows, as in Section 1.2, or with the method of Nagamochi and Ibaraki of 1992 [@nagamochiibaraki1992]. That method finds edges that can be contracted without a change of the minimum cut. M. Stoer and F. Wagner gave a simple deterministic algorithm of the same kind in 1997 [@stoerwagner1997]. It works in phases, and each phase orders the vertices by a search and uses no flow. Karger's algorithm of 2000 with tree packings [@karger2000] is the result of Section 1.8.
 
 ## Where it goes
 

@@ -10,7 +10,7 @@ The same method fails on @alg:mcut-contract for a plain reason. After some round
 
 ## Checking an answer
 
-A Monte Carlo algorithm for the minimum cut returns a cut, but no proof that it is minimum. For a cut of size $k$, one proof is a list of $n - 1$ flows of value at least $k$, from a fixed vertex $s$ to each other vertex. By @thm:flw-max-flow-min-cut, each cut that separates $s$ from some $t$ then has at least $k$ edges, and each cut separates $s$ from some $t$. Such a list is easy to check, but to find it we must compute the $n - 1$ flows of Section 1.2. So @prop:mcut-check-restart, which needs a fast check that uses only the input and the answer, gives no fast Las Vegas algorithm here.
+A Monte Carlo algorithm for the minimum cut returns a cut, but no proof that it is minimum. For a cut of size $k$, one proof is a list of $n - 1$ flows of value at least $k$, from a fixed vertex $s$ to each other vertex. By the easy half of @thm:flw-max-flow-min-cut, the value of a flow from $s$ to $t$ is at most the size of each cut that separates $s$ from $t$. So each such cut has at least $k$ edges, and each cut separates $s$ from some $t$. Such a list is easy to check, but to find it we must compute the $n - 1$ flows of Section 1.2. So @prop:mcut-check-restart, which needs a fast check that uses only the input and the answer, gives no fast Las Vegas algorithm here.
 
 ## A minimum cut in near-linear time
 

@@ -413,6 +413,21 @@ func TestKarger16(t *testing.T) {
 	if d := KSDepth(16); d != 6 {
 		t.Errorf("depth %d", d)
 	}
+	// The cost of the tree for n = 16 in Example ex:mcut-ks16: each call
+	// above the bottom makes two contractions of n_d^2 steps, and each of
+	// the 2^D calls at the bottom makes one run on n_D vertices.
+	D := len(sizes) - 1
+	cost := 0
+	for d := 0; d < D; d++ {
+		cost += (1 << (d + 1)) * sizes[d] * sizes[d]
+	}
+	cost += (1 << D) * sizes[D] * sizes[D]
+	if cost != 10940 {
+		t.Errorf("the tree for 16 costs %d steps", cost)
+	}
+	if runs := 55 * 16 * 16; runs != 14080 {
+		t.Errorf("the 55 runs cost %d steps", runs)
+	}
 	if b := KSBound(16); math.Abs(b-0.3657) > 5e-5 {
 		t.Errorf("bound %v", b)
 	}
