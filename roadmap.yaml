@@ -1495,7 +1495,7 @@ volumes:
     shelf: G
     level: high
     grades: [10, 11, 12]
-    budget: 350
+    budget: 354
     prerequisites: [S24]
     msc: ["51M", "51N"]
     status: writing

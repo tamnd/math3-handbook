@@ -15,8 +15,8 @@ This file sets the order in which the 302 volumes are written. The phases 0 to 3
 | 6. Year four | v3.x, then v4.0.0 | the 12 year 4 volumes | 12 | 5,140 |
 | 7. Graduate | v4.x, then v5.0.0 | the 86 graduate volumes | 86 | 38,241 |
 | 8. Research | v5.x, then v6.0.0 | the 137 research volumes, with shelf X | 137 | 55,600 |
-| S. School track | beside phases 4 to 8 | G24, then high, middle and elementary | 25 | 6,796 |
-| Total | | | 302 | 123,698 |
+| S. School track | beside phases 4 to 8 | G24, then high, middle and elementary | 25 | 6,800 |
+| Total | | | 302 | 123,702 |
 
 The major release `vN.0.0` marks a stage of the university track that is complete and read by a second reader: v1.0.0 the first year, v2.0.0 the second year, v3.0.0 the third, v4.0.0 the fourth, v5.0.0 graduate and v6.0.0 research. The minor numbers assume one release for each volume; a split or a merge changes them. A school volume takes the next minor number of the series in which it is released, and the release notes mark the end of each school level ("high school complete").
 
@@ -93,7 +93,7 @@ The school track starts with phase 4 and runs beside the university track to the
 
 | Order | Volumes | Count | Pages | Why in this order |
 | --- | --- | --- | --- | --- |
-| 1 | G24 Olympiad Geometry | 1 | 350 | G2 of phase 4 needs it, so it is first; it is a high-level volume for strong students in grades 10 to 12 |
+| 1 | G24 Olympiad Geometry | 1 | 354 | G2 of phase 4 needs it, so it is first; it is a high-level volume for strong students in grades 10 to 12 |
 | 2 | High school: S15 to S24 | 10 | 3,260 | Closest to the university volumes and to the readers that the first releases reach; S24 is the prerequisite of A1 and F1 |
 | 3 | Middle school: S9 to S14 | 6 | 1,640 | Written down from S15: the writers know what high school needs from middle school |
 | 4 | Elementary: S1 to S8 | 8 | 1,546 | Last, because a book for a child of six is the hardest craft of the project: it needs the notes for parents and teachers ([content-format.md](../../content-format.md), `note` blocks), the most figures per page, and testing with children |

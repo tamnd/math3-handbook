@@ -1,0 +1,5 @@
+title: "Lattices: distributive, modular and semimodular"
+budget: 36
+concepts: [sublattice, lattice-homomorphism, closure-system, modular-lattice, distributive-lattice, semimodular-lattice, join-irreducible-element, lattice-complement, atomistic-lattice]
+figures: [d13-dml-lines, d13-dml-five, d13-dml-pentagon, d13-dml-transposition, d13-dml-covers, d13-dml-partitions, d13-dml-eighteen]
+sources: [dedekind1900, birkhoff1935, gratzer2011, daveypriestley2002, dilworth1954, burrissankappanavar1981, czedligyenizsekunos2019, eommodular2026, stanley2012, openai2026flrp, mathlib2026]

@@ -51,7 +51,7 @@ Cho $P \ne O$ là một điểm không nằm trên $\omega$, và cho một đư�
 ::: proof
 Gọi $N$ là trung điểm của $CD$. Tâm $O$ nằm trên đường trung trực của $CD$, nên $N = O$ hoặc $N \perp \ell$. Chọn một chiều trên $\ell$, với vectơ đơn vị $\mathbf{e}$ theo chiều đó. Với một điểm $X$ của $\ell$, $X = N + \overline{NX} \, \mathbf{e}$, và $P$ cũng có công thức tương tự. Vậy theo @prop:dot-rules,
 $$ P \cdot X = \lvert ON \rvert^2 + \overline{NP} \cdot \overline{NX} . $$
-Theo định lý Pythagoras, $\lvert ON \rvert^2 = r^2 - \lvert NC \rvert^2$, và điều này hiển nhiên đúng khi $N = O$. Kết hợp với định lý La Hire (a), $X$ nằm trên đường đối cực khi và chỉ khi $\overline{NP} \cdot \overline{NX} = \lvert NC \rvert^2$.
+Theo định lý Pythagore, $\lvert ON \rvert^2 = r^2 - \lvert NC \rvert^2$, và điều này hiển nhiên đúng khi $N = O$. Kết hợp với định lý La Hire (a), $X$ nằm trên đường đối cực khi và chỉ khi $\overline{NP} \cdot \overline{NX} = \lvert NC \rvert^2$.
 
 Hai điểm $C$ và $D$ không nằm trên đường đối cực. Nếu một trong hai điểm nằm trên đó thì theo định lý La Hire (c), $\ell$ là tiếp tuyến tại điểm này, nhưng $\ell$ cắt $\omega$ tại hai điểm. Bây giờ áp dụng @prop:plh-midpoint cho cặp $C$, $D$ và trung điểm $N$ của nó: $(C, D; P, X) = -1$ khi và chỉ khi $\overline{NP} \cdot \overline{NX} = \lvert NC \rvert^2$. Vậy một điểm $X$ của $\ell$ là điểm liên hợp điều hòa của $P$ khi và chỉ khi $X$ nằm trên đường đối cực.
 

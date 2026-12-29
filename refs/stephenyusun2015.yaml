@@ -1,0 +1,12 @@
+key: stephenyusun2015
+type: article
+authors: [Tamon Stephen, Timothy Yusun]
+title: The circuit diameter of the Klee-Walkup polyhedron
+journal: Electronic Notes in Discrete Mathematics
+volume: 49
+year: 2015
+pages: 505-512
+doi: 10.1016/j.endm.2015.06.070
+arxiv: "1503.05252"
+open: true
+note: Writes out the inequalities of the unbounded Klee-Walkup polyhedron of dimension 4 with 8 facets and studies walks along circuits on it.
