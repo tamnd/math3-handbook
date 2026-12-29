@@ -7876,6 +7876,8 @@ symbols:
         meaning: the velocity field of a transport equation
       - scope: P6/10-stochastic-control
         meaning: 'the drift of a controlled diffusion, as b(x, u), and the coefficient of the control in the regulator'
+      - scope: F12/02-mesopotamia-and-egypt
+        meaning: the short side of a row of Plimpton 322
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -14442,6 +14444,8 @@ symbols:
         meaning: 'the number of layers of the hypertree of SLH-DSA; also the number of low bits of t that ML-DSA drops'
       - scope: N24/11-index-theorems
         meaning: 'the function a - b of a singular integral equation'
+      - scope: F12/02-mesopotamia-and-egypt
+        meaning: the diagonal of a row of Plimpton 322
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -14830,6 +14834,8 @@ symbols:
         meaning: the length of a box
       - scope: P7/08-minimax-bounds
         meaning: 'the largest integer that is strictly smaller than \beta'
+      - scope: F12/02-mesopotamia-and-egypt
+        meaning: the long side of a row of Plimpton 322
   - latex: '\mathbb{I}'
     meaning: the inertia tensor of a rigid body about the fixed point, in the body frame
     concept: inertia-tensor
@@ -22241,4 +22247,9 @@ symbols:
   - latex: '\bar{t}'
     meaning: 'the inverse-variance weighted mean of dates t_1, ..., t_k, the sum of w_i t_i divided by W'
     concept: inverse-variance-weighted-mean
+    volume: F12
+  # F12 History of Mathematics, Chapter 2
+  - latex: 'd_k, \dots, d_0; e_1, \dots, e_m'
+    meaning: 'a number in base sixty, with a semicolon after the units place'
+    concept: sexagesimal-place-value
     volume: F12
