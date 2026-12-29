@@ -1,0 +1,11 @@
+key: johnstone2002
+type: book
+authors: [Peter T. Johnstone]
+title: "Sketches of an Elephant: A Topos Theory Compendium"
+publisher: Oxford University Press
+series: Oxford Logic Guides
+year: 2002
+isbn: 978-0-19-853425-9
+doi: 10.1093/oso/9780198534259.001.0001
+open: false
+note: A reference work on topos theory in two volumes. The DOI and the ISBN are those of volume 1, with Parts A and B. Part C, in volume 2 (ISBN 978-0-19-851598-2), treats sites and sheaves.

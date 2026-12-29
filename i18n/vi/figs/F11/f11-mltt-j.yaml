@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-mltt-j.py in Vietnamese.
+'$\mathrm{ref\mkern1mu l}_m$': '$\mathrm{ref\mkern1mu l}_m$'
+'$c(m) : C(m, m, \mathrm{ref\mkern1mu l}_m)$': '$c(m) : C(m, m, \mathrm{ref\mkern1mu l}_m)$'
+alt:
+  f11-mltt-j: "Ba hình cạnh nhau. Ở bên trái là một đường cong p từ điểm x tới điểm y, và ở phía dưới ghi động cơ C của x, y, p. Ở giữa, cả hai đầu mút đã trượt dọc theo p về phía một điểm m ở giữa đường, và hai phần ngoài của p là nét đứt. Ở bên phải, hai đầu mút đã gặp nhau tại m, đường là đường hằng refl m, và trường hợp c của m, một phần tử của C của m, m, refl m, được viết ở phía dưới. Các mũi tên dẫn từ mỗi hình tới hình tiếp theo."

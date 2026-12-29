@@ -1,0 +1,12 @@
+key: fan1953
+type: article
+authors: [Ky Fan]
+title: Minimax Theorems
+journal: Proceedings of the National Academy of Sciences
+volume: 39
+number: 1
+year: 1953
+pages: 42-47
+doi: 10.1073/pnas.39.1.42
+open: true
+note: Theorem 2 proves the minimax equality for a real function on a compact Hausdorff space times an arbitrary set that is lower semicontinuous in the first variable, convex in the first and concave in the second in Fan's sense, the sense now called convexlike and concavelike.

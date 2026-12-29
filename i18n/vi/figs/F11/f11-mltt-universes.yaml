@@ -1,0 +1,3 @@
+# The alt text of figs/F11/f11-mltt-universes.py in Vietnamese.
+alt:
+  f11-mltt-universes: "Ba hình chữ nhật bo góc lồng nhau, ghi U 0, U 1 và U 2 từ trong ra ngoài. Hình trong cùng chứa các kiểu 0, 1, 2, N, Z và Fin 3. Hình ở giữa chứa thêm U 0 và kiểu từ N tới U 0. Hình ngoài cùng chứa thêm U 1."

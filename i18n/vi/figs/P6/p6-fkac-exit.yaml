@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-fkac-exit.py in Vietnamese.
+alt:
+  p6-fkac-exit: "Hai khung. Khung thứ nhất vẽ đường tròn đơn vị và năm quỹ đạo gồ ghề xuất phát từ tâm, mỗi quỹ đạo một màu, đi lang thang bên trong hình tròn và dừng lại ở nơi chúng chạm đường tròn lần đầu, với một chấm tại đó. Khung thứ hai vẽ một đường cong đi xuống theo r từ 0 đến 1, từ 1/2 tại r = 0 xuống 0 tại r = 1, và hai chấm có thanh dọc ngắn tại r = 0 và r = 0.5 nằm trên đường cong."

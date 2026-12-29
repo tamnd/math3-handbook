@@ -1,0 +1,4 @@
+# The labels of figs/F10/f10-pshf-omega-graph.py in Vietnamese.
+'$\text{all}$': '$\text{tất cả}$'
+alt:
+  f10-pshf-omega-graph: "Hai chấm, ⊤ bên trái và ⊥ bên phải. Hai khuyên tại ⊤, ghi tất cả và s t; một mũi tên từ ⊤ tới ⊥ ghi s; một mũi tên từ ⊥ tới ⊤ ghi t; một khuyên tại ⊥ ghi tập rỗng."

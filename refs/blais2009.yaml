@@ -1,0 +1,11 @@
+key: blais2009
+type: inproceedings
+authors: [Eric Blais]
+title: Testing juntas nearly optimally
+booktitle: 41st Annual ACM Symposium on Theory of Computing (STOC)
+publisher: ACM
+year: 2009
+pages: 151-158
+doi: 10.1145/1536414.1536437
+open: false
+note: Gives an adaptive tester for k-juntas with O(k log k + k/epsilon) queries.

@@ -1,0 +1,12 @@
+key: pare1974
+type: article
+authors: [Robert Paré]
+title: Colimits in topoi
+journal: Bulletin of the American Mathematical Society
+volume: 80
+number: 3
+pages: 556-562
+year: 1974
+doi: 10.1090/S0002-9904-1974-13497-X
+open: true
+note: Proves that the power object functor of a topos is monadic, so that a topos has the finite colimits that the axioms do not ask for.

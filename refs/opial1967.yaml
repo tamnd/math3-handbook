@@ -1,0 +1,12 @@
+key: opial1967
+type: article
+authors: [Zdzisław Opial]
+title: Weak convergence of the sequence of successive approximations for nonexpansive mappings
+journal: Bulletin of the American Mathematical Society
+volume: 73
+number: 4
+year: 1967
+pages: 591-597
+doi: 10.1090/s0002-9904-1967-11761-0
+open: false
+note: Cited after Svaiter 2018, who takes from it the lemma on the distances from a weakly convergent sequence to two points, and after Peypouquet and Sorin 2009, who cite it for the lemma on weak cluster points. The paper itself was not opened.

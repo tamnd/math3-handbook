@@ -1,0 +1,12 @@
+key: mitchell1972
+type: article
+authors: [William Mitchell]
+title: Boolean topoi and the theory of sets
+journal: Journal of Pure and Applied Algebra
+volume: 2
+number: 3
+pages: 261-274
+year: 1972
+doi: 10.1016/0022-4049(72)90006-0
+open: false
+note: Compares Boolean toposes with models of set theory with bounded comprehension.

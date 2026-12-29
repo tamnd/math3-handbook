@@ -45,7 +45,7 @@ Một bài toán điều khiển cực tiểu hóa một chi phí theo các đ�
 Mỗi cuốn sách sau đây bao quát một phần nội dung của cuốn này, hoặc đi xa hơn.
 
 - R. T. Rockafellar, *Convex Analysis*, trình bày lý thuyết trong $\mathbb{R}^n$, và rất kỹ về phần trong tương đối, tính lùi xa và các tập đa diện.
-- R. T. Rockafellar và R. J.-B. Wets, *Variational Analysis*, đi tiếp Chương 6 trong $\mathbb{R}^n$: các nón pháp tuyến, hội tụ trên đồ thị và các ánh xạ đa trị, với các ghi chú dài về nguồn gốc.
+- R. T. Rockafellar và R. J.-B. Wets, *Variational Analysis*, đi tiếp Chương 6 trong $\mathbb{R}^n$: các nón pháp tuyến, hội tụ epi và các ánh xạ đa trị, với các ghi chú dài về nguồn gốc.
 - H. H. Bauschke và P. L. Combettes, *Convex Analysis and Monotone Operator Theory in Hilbert Spaces*, đi tiếp Chương 5, với nhiều phương pháp tách và chứng minh của chúng.
 - Yu. Nesterov, *Lectures on Convex Optimization*, trình bày cả hai mặt của chủ đề: các phương pháp cấp một với các cận dưới của chúng và các hàm chắn tự tương hợp của Chương 11.
 - A. Ben-Tal và A. Nemirovski, *Lectures on Modern Convex Optimization*, dùng nhiều ví dụ từ kỹ thuật để cho thấy những bài toán nào là quy hoạch nón, và đi tiếp Chương 8 với các bài toán mà dữ liệu không được biết chính xác.

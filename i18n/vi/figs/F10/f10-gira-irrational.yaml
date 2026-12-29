@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-gira-irrational.py in Vietnamese.
+'class of 0': 'lớp của 0'
+'class of $\sqrt{2}$': 'lớp của $\sqrt{2}$'
+alt:
+  f10-gira-irrational: "Một trục số từ 0 đến 2 với các vạch tại các điểm chia một phần tư. Phía trên trục, các chấm nhỏ màu đậm đánh dấu các số hữu tỉ có mẫu số không quá 12. Phía dưới trục, các chấm nhỏ có màu đánh dấu các số căn 2 cộng một số hữu tỉ như vậy. Cả hai hàng chấm đều trù mật trong mỗi phần tư của trục."

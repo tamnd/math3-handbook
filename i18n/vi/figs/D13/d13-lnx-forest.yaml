@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-lnx-forest.py in Vietnamese.
+alt:
+  d13-lnx-forest: "Một cây nhị phân có bảy nút được vẽ bằng các hình tròn, gốc ở trên cùng. Gốc chứa số 7, hai nút con của nó chứa số 3, và bốn lá ở dưới cùng chứa số 1. Các đoạn thẳng nối mỗi nút với nút cha của nó ở bên trên. Bên cạnh cây: 7! chia cho 7 nhân 3 nhân 3 bằng 80."

@@ -1,0 +1,8 @@
+key: peypouquetsorin2009
+type: preprint
+authors: [Juan Peypouquet, Sylvain Sorin]
+title: "Evolution equations for maximal monotone operators: asymptotic analysis in continuous and discrete time"
+year: 2009
+arxiv: "0905.1270"
+open: true
+note: A survey of the asymptotic behaviour of the flows and of the implicit and explicit schemes of maximal monotone operators in Hilbert spaces. Section 7 describes the examples of Baillon and Güler without norm convergence.
