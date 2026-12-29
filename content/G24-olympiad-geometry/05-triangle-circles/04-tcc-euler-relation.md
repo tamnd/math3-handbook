@@ -2,7 +2,7 @@
 title: Euler's relation
 ---
 
-S16 found the distance from $O$ to $H$ with the Euler line. The distance from $O$ to $I$ needs another idea. The power of $I$ for the circumcircle $\Gamma$ is $\lvert OI \rvert^2 - R^2$. The chord of $\Gamma$ through $I$ along the bisector from $A$ has the ends $A$ and $L$, and @sec:tcc-excentral gives both lengths $\lvert IA \rvert$ and $\lvert IL \rvert$.
+The Euler line contains $O$ and $H$, but usually not $I$. So the distance from $O$ to $I$ needs another idea. The power of $I$ for the circumcircle $\Gamma$ is $\lvert OI \rvert^2 - R^2$. The chord of $\Gamma$ through $I$ along the bisector from $A$ has the ends $A$ and $L$ (@fig:tcc-euler-relation). The right triangle $AFI$ gives $\lvert IA \rvert$, and @sec:tcc-excentral gives $\lvert IL \rvert$.
 
 ::: figure fig:tcc-euler-relation {fig=g24-tcc-euler-relation width=0.5}
 The chord $AL$ of the circumcircle passes through $I$, and the line goes on to $I_a$. The dashed circle with the centre $L$ passes through $B$, $C$, $I$ and $I_a$.
@@ -31,20 +31,6 @@ $$ \lvert OI_a \rvert^2 - R^2 = \overline{I_a A} \cdot \overline{I_a L} = \frac{
 :::
 
 The numbers of the triangle with the sides $13$, $14$, $15$ test (a): there $R = \tfrac{65}{8}$ and $r = 4$, so $\lvert OI \rvert^2 = \tfrac{4225}{64} - 65 = \tfrac{65}{64}$. By (b), every excentre is outside $\Gamma$.
-
-::: example ex:tcc-incircle-inside (The incircle lies inside the circumcircle)
-Prove that every point of the incircle is inside the circumcircle.
-:::
-
-*How the figure leads to the idea.* In @fig:tcc-euler-relation the incircle is not drawn, but its centre $I$ is near $O$ and $r$ is small. The farthest point of the incircle from $O$ is at the distance $\lvert OI \rvert + r$. So we compare $\lvert OI \rvert + r$ with $R$.
-
-::: proof
-Let $P$ be a point of the incircle. By the triangle inequality, $\lvert OP \rvert \le \lvert OI \rvert + \lvert IP \rvert = \lvert OI \rvert + r$; this holds also when $O$, $I$, $P$ are collinear. By @thm:tcc-euler-relation (a) and (c), $R - r \ge r > 0$ and
-$$ \lvert OI \rvert^2 = R^2 - 2Rr < R^2 - 2Rr + r^2 = (R - r)^2 . $$
-So $\lvert OI \rvert < R - r$, and $\lvert OP \rvert < R$.
-:::
-
-The proof gives $\lvert OI \rvert < R - r$. @exr:tcc-poncelet goes further. If $\Gamma$ and the incircle belong to one triangle, then each point of $\Gamma$ is a vertex of a triangle with the same two circles.
 
 ::: check chk:tcc-euler-relation
 1. A triangle has $R = 5$ and $r = 2$. Find $\lvert OI \rvert$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.26pt" height="131.52pt" viewBox="0 0 213.26 131.52">
-<!-- figure g24-tcc-nagel from figs/G24/g24-tcc-nagel.py, function nagel; no label -->
-<metadata id="m3-figure">{"name": "g24-tcc-nagel", "source": "figs/G24/g24-tcc-nagel.py", "function": "nagel", "labels": [], "sha256": "d25a525ef5707c035c96b8e686f06d857a4081fd8cfa299133ed1d55f7d97a63", "alt": "A triangle ABC. Arcs of the three excircles touch the sides at D' on BC, E' on CA and F' on AB. The lines AD', BE' and CF' meet at one point inside the triangle. Equal strokes mark BD' and AE', then CD' and AF', then CE' and BF'."}</metadata>
+<!-- figure g24-tcc-nagel from figs/G24/g24-tcc-nagel.py, function nagel; fig:tcc-nagel -->
+<metadata id="m3-figure">{"name": "g24-tcc-nagel", "source": "figs/G24/g24-tcc-nagel.py", "function": "nagel", "labels": ["fig:tcc-nagel"], "sha256": "d25a525ef5707c035c96b8e686f06d857a4081fd8cfa299133ed1d55f7d97a63", "alt": "A triangle ABC. Arcs of the three excircles touch the sides at D' on BC, E' on CA and F' on AB. The lines AD', BE' and CF' meet at one point inside the triangle. Equal strokes mark BD' and AE', then CD' and AF', then CE' and BF'."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

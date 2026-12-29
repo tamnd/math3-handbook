@@ -17,7 +17,7 @@ from g24kit import circumcircle, dist, foot, on_circle, pt, right_mark, sides  #
 from mhb.figlib import figure  # noqa: E402
 
 G = (pt(0.0, 0.0), 1.0)
-QA, QB, QC, QD = (on_circle(G, t) for t in (115.0, 205.0, 300.0, 30.0))
+QA, QB, QC, QD = (on_circle(G, t) for t in (110.0, 175.0, 300.0, 20.0))
 assert np.isclose(dist(QA, QC) * dist(QB, QD), dist(QA, QB) * dist(QC, QD) + dist(QA, QD) * dist(QB, QC))
 
 A, B, C = pt(0.7, 1.8), pt(0.0, 0.0), pt(2.4, 0.0)

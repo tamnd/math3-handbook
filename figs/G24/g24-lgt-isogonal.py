@@ -43,6 +43,8 @@ assert max(angle(B, A, C), angle(A, B, C), angle(B, C, A)) < 90
 assert np.isclose(angle(B, A, Fa), angle(O, A, C))
 assert np.isclose(dist(O, A), R)
 
+RADII = {1: 16, 2: 22, 3: 26}
+
 ALT = ("Two panels. (a) A triangle ABC with a point P inside it, joined to the three vertices by black segments, and "
        "a second point P* joined to the vertices by coloured segments. At each vertex a pair of equal marks shows "
        "that the black and the coloured segment make equal angles with the two sides. (b) An acute triangle ABC in "
@@ -57,8 +59,11 @@ def isogonal(a, b):
         a.segment(V, P, color="ink", width=0.6)
         a.segment(V, Ps, color="accent", width=0.8)
     for n, (V, X, Y) in enumerate([(A, B, C), (B, C, A), (C, A, B)], start=1):
-        angle_mark(a, V, X, P, n=n, r=13)
-        angle_mark(a, V, Ps, Y, n=n, r=13, color="accent")
+        U, W = (P, Ps) if angle(X, V, P) < angle(X, V, Ps) else (Ps, P)
+        assert angle(X, V, U) + angle(U, V, W) + angle(W, V, Y) < 180
+        assert np.isclose(angle(X, V, U), angle(W, V, Y))
+        angle_mark(a, V, X, U, n=n, r=RADII[n])
+        angle_mark(a, V, W, Y, n=n, r=RADII[n])
     a.point(A, "A", pos=90)
     a.point(B, "B", pos=210)
     a.point(C, "C", pos=-30)

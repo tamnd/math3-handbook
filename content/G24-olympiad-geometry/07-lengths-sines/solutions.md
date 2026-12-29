@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:lgt-sine-ceva
-1. By @lem:dan-foot the feet are inside the sides. The angles are $\angle BAD = 90^\circ - B$, $\angle DAC = 90^\circ - C$, and so on around the triangle. The left side of @eq:lgt-sine-ceva is $\dfrac{\cos B}{\cos C} \cdot \dfrac{\cos C}{\cos A} \cdot \dfrac{\cos A}{\cos B} = 1$.
+1. By @lem:dan-foot the feet are inside the sides. The angles are $\angle BAD = 90^\circ - B$, $\angle DAC = 90^\circ - C$, and so on around the triangle. The left side of @eq:lgt-sine-ceva is $\dfrac{\cos B}{\cos C} \cdot \dfrac{\cos C}{\cos A} \cdot \dfrac{\cos A}{\cos B} = 1$. So the altitudes meet at one point.
 2. The other three angles are $\angle PAC = A - \theta$, $\angle PBA = B - \theta$ and $\angle PCB = C - \theta$. Then @eq:lgt-sine-ceva for $P$ reads $\sin^3\theta = \sin(A - \theta)\sin(B - \theta)\sin(C - \theta)$.
 3. It makes $\varphi - x$ and $\varphi - y$ lie between $0^\circ$ and $180^\circ$, so their sines are positive. It also gives $\sin\varphi > 0$.
 :::
@@ -45,18 +45,18 @@ title: Solutions
 Here $\angle DAC = 90^\circ - 60^\circ = 30^\circ$. By @eq:lgt-ratio, $\lvert BD \rvert / \lvert DC \rvert = 6 \sin 90^\circ / (4 \sin 30^\circ) = 3$. The law of cosines gives $a^2 = 36 + 16 - 24 = 28$, so $a = 2\sqrt7$. As $D$ is beyond $C$, $\lvert BD \rvert = a + \lvert DC \rvert = 3 \lvert DC \rvert$. So $\lvert DC \rvert = \sqrt7$ and $\lvert BD \rvert = 3\sqrt7$.
 :::
 
-::: solution exr:lgt-ceva-test
-The point $P$ is inside the triangle, so $F$ is inside the side $AB$. Here $\angle DAC = 50^\circ$ and $\angle EBA = 40^\circ$. Let $x = \angle ACF$, so $\angle FCB = 40^\circ - x$. By @thm:lgt-sine-ceva,
-$$ \frac{\sin x}{\sin(40^\circ - x)} = \frac{\sin 50^\circ \sin 40^\circ}{\sin 30^\circ \sin 20^\circ} . $$
-Now $\sin 50^\circ \sin 40^\circ = \sin 50^\circ \cos 50^\circ = \tfrac12 \cos 10^\circ$ and $\sin 20^\circ = 2 \sin 10^\circ \cos 10^\circ$. So the right side is $1/(2\sin 10^\circ) = \sin 30^\circ / \sin 10^\circ$. The value $x = 30^\circ$ solves the equation, and @lem:lgt-one-angle with $\varphi = 40^\circ$ shows that it is the only solution. So $\angle ACF = 30^\circ$.
-:::
-
 ::: solution exr:lgt-median-stewart
 By @eq:lgt-stewart with $m = n$ at the midpoint, the median from $B$ has $m_b^2 = \tfrac12(a^2 + c^2) - \tfrac14 b^2 = 182.5 - 56.25 = 505/4$. The median from $C$ has $m_c^2 = \tfrac12(a^2 + b^2) - \tfrac14 c^2 = 210.5 - 42.25 = 673/4$. With $m_a^2 = 148 = 592/4$ the sum is $1770/4 = 442.5$. Also $\tfrac34 (196 + 225 + 169) = \tfrac34 \cdot 590 = 442.5$.
 :::
 
 ::: solution exr:lgt-pentagon
 Let $ABCDE$ be the pentagon, with the diagonal $d$. The points $A$, $B$, $C$, $D$ lie on its circumcircle in this order. Their sides are $\lvert AB \rvert = \lvert BC \rvert = \lvert CD \rvert = 1$ and $\lvert DA \rvert = d$, and the diagonals $AC$ and $BD$ are $d$. Ptolemy's theorem gives $1 + d = d^2$. The positive root is $d = \tfrac12(1 + \sqrt5)$.
+:::
+
+::: solution exr:lgt-ceva-test
+The point $P$ is inside the triangle, so $F$ is inside the side $AB$. Here $\angle DAC = 50^\circ$ and $\angle EBA = 40^\circ$. Let $x = \angle ACF$, so $\angle FCB = 40^\circ - x$. By @thm:lgt-sine-ceva,
+$$ \frac{\sin x}{\sin(40^\circ - x)} = \frac{\sin 50^\circ \sin 40^\circ}{\sin 30^\circ \sin 20^\circ} . $$
+Now $\sin 50^\circ \sin 40^\circ = \sin 50^\circ \cos 50^\circ = \tfrac12 \cos 10^\circ$ and $\sin 20^\circ = 2 \sin 10^\circ \cos 10^\circ$. So the right side is $1/(2\sin 10^\circ) = \sin 30^\circ / \sin 10^\circ$. The value $x = 30^\circ$ solves the equation, and @lem:lgt-one-angle with $\varphi = 40^\circ$ shows that it is the only solution. So $\angle ACF = 30^\circ$.
 :::
 
 ::: solution exr:lgt-bisector-trig
@@ -132,7 +132,7 @@ The foot $P$ is inside the side $BC$, and $\lvert PC \rvert = b\cos C = 2R \sin 
 :::
 
 ::: hint exr:lgt-imo2001-5
-Take the circumradius $\tfrac12$, so $a = \sin 60^\circ$, $b = \sin B$, $c = \sin C$. Use @thm:smr-angle-bisector for $\lvert BP \rvert$ and $\lvert AQ \rvert$, and @exr:lgt-bisector-trig for $\lvert QB \rvert$. Put $u = \tfrac12 B - 30^\circ$, so $-30^\circ < u < 30^\circ$. With the sums of sines, the condition becomes
+Take the circumradius $\tfrac12$, so $a = \sin 60^\circ$, $b = \sin B$, $c = \sin C$. Use @thm:smr-angle-bisector for $\lvert BP \rvert$ and $\lvert AQ \rvert$, and @exr:lgt-bisector-trig for $\lvert QB \rvert$. Put $u = \tfrac12 B - 30^\circ$, so $-30^\circ < u < 30^\circ$. Then $b + c = \sqrt3 \cos 2u$, $a + c = 2 \sin(60^\circ - u) \cos u$ and $b = 2 \sin(u + 30^\circ) \sin(60^\circ - u)$. Divided by $c$, the condition is $1 + \dfrac{a}{b + c} = \dfrac{b + 2a \cos\frac12 B}{a + c}$. On the right the factor $\sin(60^\circ - u)$ cancels. The condition becomes
 $$ \cos u \, (2\cos 2u + 1) = \cos 2u \, \bigl( 2\sin(u + 30^\circ) + \sqrt3 \bigr) . $$
 With @eq:lgt-product this becomes $\sin v \, (\cos v - \sqrt3 \sin w) = 0$, where $v = \tfrac32 u - 15^\circ$ and $w = \tfrac12 u + 15^\circ$. The second factor is $2\sin(60^\circ - 2w)\sin w + \cos(60^\circ + w) > 0$. So $v = 0$, and the angles are $A = 60^\circ$, $B = 80^\circ$, $C = 40^\circ$. Each step can be reversed, so this triangle has the property.
 :::

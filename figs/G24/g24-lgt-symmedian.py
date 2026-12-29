@@ -12,8 +12,8 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(__file__))
-from g24kit import (angle, angle_mark, circumcircle, dist, line_meet, midpoint, pt, right_mark,  # noqa: E402
-                    sides, tangent_dir)
+from g24kit import (angle, angle_mark, circumcircle, dist, line_meet, midpoint, pt, sides,  # noqa: E402
+                    tangent_dir)
 
 from mhb.figlib import figure  # noqa: E402
 
@@ -34,12 +34,13 @@ def picture(c, A, acute):
     c.polygon([A, B, C], color="ink", width=1.0)
     c.segment(B, T, color="muted", width=0.7)
     c.segment(C, T, color="muted", width=0.7)
-    right_mark(c, B, O, T)
-    right_mark(c, C, O, T)
     c.segment(A, M, color="ink", width=0.7, dash="dashed")
     c.segment(A if acute else S, T, color="accent", width=0.9)
-    angle_mark(c, A, B, S, r=15)
-    angle_mark(c, A, M, C, r=15)
+    U, W = (S, M) if acute else (M, S)
+    assert angle(B, A, U) + angle(U, A, W) + angle(W, A, C) < 180
+    assert np.isclose(angle(B, A, U), angle(W, A, C))
+    angle_mark(c, A, B, U, r=15)
+    angle_mark(c, A, W, C, r=15)
     c.point(A, "A", pos=90 if acute else 40)
     c.point(B, "B", pos=180)
     c.point(C, "C", pos=0)
@@ -51,8 +52,8 @@ def picture(c, A, acute):
 ALT = ("Two panels, each a triangle ABC in its circumcircle with the base BC across the middle. The tangents to the "
        "circle at B and C meet at T. A dashed segment joins A to the midpoint M of BC, and a coloured line joins A "
        "to T and crosses BC at S; equal marks at A show that AS and AM make equal angles with AB and AC. In (a) the "
-       "angle at A is acute, A is high on the circle to the left and T is below BC. In (b) the angle at A is obtuse, A is near "
-       "BC, and T is above A.")
+       "angle at A is acute, A is high on the circle to the left and T is below BC. In (b) the angle at A is "
+       "obtuse, A is near BC, and T is above A.")
 
 
 @figure("g24-lgt-symmedian", size=(4.8, 3.0), panels=2, alt=ALT)

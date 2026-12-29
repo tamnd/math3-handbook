@@ -16,14 +16,14 @@ Let $I_a$, $I_b$, $I_c$ be the excentres of the triangle $ABC$.
 (c) The angles of $I_a I_b I_c$ at $I_a$, $I_b$, $I_c$ are $90^\circ - \tfrac12 A$, $90^\circ - \tfrac12 B$, $90^\circ - \tfrac12 C$. So the triangle is acute, and $ABC$ is its orthic triangle.
 :::
 
-We call $I_a I_b I_c$ the excentral triangle of $ABC$ (@fig:tcc-excentral).
+We call $I_a I_b I_c$ the *excentral triangle* of $ABC$ (@fig:tcc-excentral).
 
 ::: figure fig:tcc-excentral {fig=g24-tcc-excentral width=0.6}
 The excentral triangle $I_a I_b I_c$. Its altitudes pass through $A$, $B$, $C$ and meet at $I$. The circumcircle of $ABC$ passes through the midpoint $L$ of $II_a$.
 :::
 
 ::: proof
-(a) An excircle touches the three side lines, and its radius is positive. So no excentre lies on a side line. By @def:tcc-excircle, $I_b$ and $I_c$ both lie on the bisector of the outer angle at $A$. They are different: $I_b$ is on the bisector of the angle $B$, and $I_c$ is on the bisector of the outer angle at $B$. These two lines are perpendicular, and they meet only at $B$, which is not an excentre. So the line $I_b I_c$ is the outer bisector at $A$. The point $I_a$ is on the bisector of the angle $A$, which meets the outer bisector only at $A$. Since $I_a \ne A$, the point $I_a$ is not on the line $I_b I_c$.
+(a) An excircle touches the three side lines, and its radius is positive. So no excentre lies on a side line. By @def:tcc-excircle, $I_b$ and $I_c$ both lie on the bisector of an outer angle at $A$, and the two outer angles at $A$ have one bisector line (@sec:tcc-excircles). They are different: $I_b$ is on the bisector of the angle $B$, and $I_c$ is on the bisector of the outer angle at $B$. These two lines are perpendicular, and they meet only at $B$, which is not an excentre. So the line $I_b I_c$ is the outer bisector at $A$. The point $I_a$ is on the bisector of the angle $A$, which meets the outer bisector only at $A$. Since $I_a \ne A$, the point $I_a$ is not on the line $I_b I_c$.
 
 (b) The line $I_a A$ is the bisector of the angle $A$, so it is perpendicular to the outer bisector $I_b I_c$ at the point $A$ of that line. So $I_a A$ is the altitude from $I_a$, and $A$ is its foot. The same holds at $B$ and $C$. The three bisectors of the angles meet at $I$ by @thm:ctr-incentre.
 
@@ -77,7 +77,7 @@ $$ \lvert BD' \rvert = \lvert AE' \rvert = s - c , \qquad \lvert CD' \rvert = \l
 Arcs of the three excircles touch the sides at $D'$, $E'$, $F'$. Equal strokes mark equal tangent lengths. The lines $AD'$, $BE'$, $CF'$ meet at one point.
 :::
 
-::: proposition prop:tcc-nagel-concurrent (The lines to the outer touch points) {lean="none: G24 writes no Lean; the proof is Ceva's theorem"}
+::: proposition prop:tcc-nagel-concurrent (The lines to the touch points of the excircles) {lean="none: G24 writes no Lean; the proof is Ceva's theorem"}
 The lines $AD'$, $BE'$, $CF'$ pass through one point.
 :::
 

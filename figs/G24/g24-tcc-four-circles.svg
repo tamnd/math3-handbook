@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.46pt" height="241.27pt" viewBox="0 0 224.46 241.27">
-<!-- figure g24-tcc-four-circles from figs/G24/g24-tcc-four-circles.py, function four; no label -->
-<metadata id="m3-figure">{"name": "g24-tcc-four-circles", "source": "figs/G24/g24-tcc-four-circles.py", "function": "four", "labels": [], "sha256": "08e6d65ab20f4c59c7b50f598bafd896e60d030461139461a1a742cf71c9eb8a", "alt": "A triangle ABC with its three side lines drawn in full. The incircle with the centre I lies inside the triangle. Three larger circles with the centres I_a, I_b and I_c lie outside it. The circle with the centre I_a touches the side BC and the lines CA and AB beyond C and B; the other two lie in the same way at B and at C."}</metadata>
+<!-- figure g24-tcc-four-circles from figs/G24/g24-tcc-four-circles.py, function four; fig:tcc-four-circles -->
+<metadata id="m3-figure">{"name": "g24-tcc-four-circles", "source": "figs/G24/g24-tcc-four-circles.py", "function": "four", "labels": ["fig:tcc-four-circles"], "sha256": "3642e370b4fdc0930d54d4f10b6f37de79f2dce2d2b11d2d1785a698460bad21", "alt": "A triangle ABC with its three side lines drawn in full. The incircle with the centre I lies inside the triangle. Three larger circles with the centres I_a, I_b and I_c lie outside it. The circle with the centre I_a touches the side BC and the lines CA and AB beyond C and B; the other two lie in the same way at B and at C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,7 +79,7 @@
 <use xlink:href="#glyph-0-1" x="62.363" y="120.353"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="148.895" y="120.027"/>
+<use xlink:href="#glyph-0-2" x="149.177" y="114.703"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="103.697" y="87.293"/>

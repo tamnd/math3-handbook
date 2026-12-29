@@ -11,7 +11,3 @@ The two problems of @sec:lgt-olympiad come from the papers of 2007 and 1991 [@im
 ## Where it goes
 
 Chapter 9 writes the isogonal conjugate of the point $(x : y : z)$ in barycentric coordinates as $(a^2/x : b^2/y : c^2/z)$. Chapter 10 proves Ptolemy's inequality again with an inversion, in one line. Chapter 11 returns to the symmedian through the meeting point of the tangents at $B$ and $C$, which @prop:lgt-symmedian-tangents found here, in the study of harmonic quadrilaterals.
-
-## Other books
-
-We opened no textbook for this chapter, so we cite none. For the identities of sines in @sec:lgt-sine-ceva, the addition formulas of @thm:afm-addition are enough.

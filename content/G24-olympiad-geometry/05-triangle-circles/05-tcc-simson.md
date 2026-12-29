@@ -24,20 +24,10 @@ $$ \lvert P_b P_c \rvert^2 = t^2 - 2xtc + x^2 = x^2 c^2 + 2xycs + y^2 s^2 - 2x^2
 So $\lvert P_b P_c \rvert = \lvert PA \rvert \sin A$. The computation uses no case of the figure, so it holds for every $P$, also for $P = A$ and for $P$ on a side line. The other two sides follow in the same way.
 :::
 
-@fig:tcc-pedal shows a second view of the proof. The feet $P_b$ and $P_c$ lie on the circle with the diameter $PA$, by @cor:cir-semicircle (b). So $P_b P_c$ is a chord of a circle with the diameter $\lvert PA \rvert$.
+@fig:tcc-pedal shows a second view of the proof. The feet $P_b$ and $P_c$ lie on the circle with the diameter $PA$, by @cor:cir-semicircle (b). So $P_b P_c$ is a chord of a circle with the diameter $\lvert PA \rvert$. If $A$, $P_b$, $P_c$ are three different points, the angle $P_b A P_c$ is $A$ or $180^\circ - A$. Then @thm:law-sines-circle in this circle gives the length $\lvert PA \rvert \sin A$.
 
 ::: figure fig:tcc-pedal {fig=g24-tcc-pedal width=0.5}
 The pedal triangle $P_a P_b P_c$ of a point $P$ inside the triangle. The dashed circle with the diameter $PA$ passes through $P_b$ and $P_c$.
-:::
-
-::: example ex:tcc-ptolemy (An inequality of Ptolemy)
-Prove that $a \lvert PA \rvert \le b \lvert PB \rvert + c \lvert PC \rvert$ for every point $P$.
-:::
-
-*How the figure leads to the idea.* In @fig:tcc-pedal the three sides of the pedal triangle are the three products, divided by $2R$. Three lengths between three points obey the triangle inequality.
-
-::: proof
-For any three points, $\lvert P_b P_c \rvert \le \lvert P_b P_a \rvert + \lvert P_a P_c \rvert$, with equality when $P_a$ is between $P_b$ and $P_c$. Multiply by $2R$ and use @prop:tcc-pedal-sides.
 :::
 
 ## The Simson line
@@ -58,7 +48,7 @@ $$ \measuredangle(P_a P_c, P_a P) \equiv \measuredangle(BA, BP) . \qquad (2) $$
 By @cor:dan-collinear with the line $P_a P$, the feet are collinear exactly when the left sides of (1) and (2) agree. This holds exactly when $\measuredangle ACP \equiv \measuredangle ABP$. The points $B$ and $C$ are not on the line $AP$. So by @thm:dan-concyclic this holds exactly when $A$, $P$, $B$, $C$ are concyclic, that is, when $P$ is on $\Gamma$.
 :::
 
-For a point $P$ of $\Gamma$ that is not a vertex, Case 3 applies, and the three different feet lie on one line. This line is the **Simson line** of $P$. For $P = A$ the feet are $A$, $A$ and the foot of the altitude from $A$, and the natural line through them is the altitude from $A$.
+For a point $P$ of $\Gamma$ that is not a vertex, Case 3 applies, and the three different feet lie on one line. This line is the **Simson line** of $P$. For $P = A$ the feet are $A$, $A$ and the foot of the altitude from $A$, and the line through them is the altitude from $A$.
 
 The name honours Robert Simson, but the line appears first in a paper of William Wallace in 1799 [@oconnor2005wa].
 
@@ -84,7 +74,7 @@ since $\measuredangle PCB + \measuredangle BCA \equiv \measuredangle PCA$. The l
 So $\mathbf{h} = \mathbf{q}_a + t (\mathbf{q}_b - \mathbf{q}_a)$ for a number $t$. By @prop:midpoint-vector, $\mathbf{p}_a = \tfrac12 (\mathbf{p} + \mathbf{q}_a)$, $\mathbf{p}_b = \tfrac12 (\mathbf{p} + \mathbf{q}_b)$ and $\mathbf{x} = \tfrac12 (\mathbf{p} + \mathbf{h})$. Then $\mathbf{x} = \mathbf{p}_a + t (\mathbf{p}_b - \mathbf{p}_a)$, so $X$ is on the line $P_a P_b$.
 :::
 
-By @ex:tcc-half-way, the point $X$ is also on the nine-point circle. At a vertex the statement still holds: for $P = A$, the midpoint of $AH$ is $A_1$, and it lies on the altitude from $A$.
+In @fig:tcc-simson, $X$ is the point where the coloured line crosses $PH$. By @ex:tcc-half-way, the point $X$ is also on the nine-point circle. At a vertex the statement still holds: for $P = A$, the midpoint of $AH$ is $A_1$, and it lies on the altitude from $A$.
 
 ::: check chk:tcc-simson
 1. Let $ABC$ have the right angle at $C$, and let $P$ be the point of $\Gamma$ opposite to $C$. Find the feet $P_a$, $P_b$ and the Simson line.

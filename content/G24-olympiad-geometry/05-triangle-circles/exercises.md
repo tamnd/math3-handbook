@@ -61,7 +61,7 @@ The triangle $ABC$ is acute. Let $X$, $Y$, $Z$ be points of the sides $BC$, $CA$
 :::
 
 ::: exercise exr:tcc-imo2002 {level=4 source=imo2002}
-(IMO 2002, Problem 2.) The segment $BC$ is a diameter of a circle with the centre $O$. Let $A$ be a point of the circle with $\angle AOC > 60^\circ$. The chord $EF$ is the perpendicular bisector of $AO$. Let $D$ be the midpoint of the minor arc $AB$. The line through $O$ parallel to $AD$ meets $AC$ at $J$. Prove that $J$ is the incentre of the triangle $CEF$.
+(IMO 2002, Problem 2.) The segment $BC$ is a diameter of a circle with the centre $O$. Let $A$ be a point of the circle, other than $B$, with $\angle AOC > 60^\circ$. The chord $EF$ is the perpendicular bisector of $AO$. Let $D$ be the midpoint of the minor arc $AB$. The line through $O$ parallel to $AD$ meets $AC$ at $J$. Prove that $J$ is the incentre of the triangle $CEF$.
 :::
 
 ::: exercise exr:tcc-imo1994 {level=4 source=imo1994}

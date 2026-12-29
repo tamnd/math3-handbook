@@ -2,7 +2,7 @@
 title: Isogonal conjugates and the symmedian
 ---
 
-In Ceva's theorem in sines, exchange at each vertex the two angles. The product of @eq:lgt-sine-ceva becomes its inverse, so it is $1$ again. So the reflections in the bisectors of three cevians through a point inside pass through one point. This section proves the same for every point off the side lines, with directed angles.
+In Ceva's theorem in sines, exchange at each vertex the two angles. The product of @eq:lgt-sine-ceva becomes its inverse, so it is $1$ again. So the reflections in the bisectors of three cevians through a point inside pass through one point. This section proves the same, with directed angles, for every point off the side lines and off the circumcircle. For a point of the circumcircle the three new lines are parallel.
 
 ## Isogonal lines
 
@@ -39,7 +39,7 @@ Let $P_a'$, $P_b'$, $P_c'$ be the reflections of $P$ in the lines $BC$, $CA$, $A
 
 (a) If $P$ is not on $\Gamma$, the perpendicular bisectors of the triangle $P_a' P_b' P_c'$ meet at its circumcentre $P^*$ (@thm:ctr-circumcentre). Suppose that $P^*$ is on the line $AB$. If $P^* \ne A$, then $\ell_A = AB$, so $AP$ is the isogonal line $AC$ of $AB$, and $P$ is on $AC$. If $P^* = A$, then $\ell_B = BA$, and $P$ is on $BC$ in the same way. Both are false, and the other side lines are the same. The isogonal lines of $AP^*$, $BP^*$, $CP^*$ are $AP$, $BP$, $CP$, and they meet at $P$. By (b) for the point $P^*$, it is not on $\Gamma$. So $(P^*)^* = P$.
 
-(b) If $P$ is on $\Gamma$, the three reflections are different points of one line $n$. Their perpendicular bisectors are perpendicular to $n$, so they are parallel.
+(b) If $P$ is on $\Gamma$, the three reflections are different points of one line $n$. Their perpendicular bisectors are perpendicular to $n$. They pass through different midpoints of $n$, because the three points are different. So they are parallel.
 :::
 
 Let $P$ be inside the triangle. The reflection in the bisector maps the ray $AP$ to a ray inside the angle $BAC$, so $\ell_A$ meets the side $BC$ at an inner point. The first paragraph of this section and @thm:lgt-sine-ceva show that $\ell_A$, $\ell_B$, $\ell_C$ meet at a point inside. So $P$ is not on $\Gamma$ by (b), and $P^*$ is inside. For the incentre $I$ the lines $AI$, $BI$, $CI$ are the bisectors, so $I^* = I$. @exr:lgt-isogonal-parallel proves (b) again with directed angles.
@@ -48,14 +48,10 @@ Let $P$ be inside the triangle. The reflection in the bisector maps the ray $AP$
 Let $O$ be the circumcentre of $ABC$. Prove that the altitude from $A$ and the line $AO$ are isogonal lines at $A$. Deduce that $H^* = O$ when no angle of $ABC$ is a right angle.
 :::
 
-*How the figure leads to the idea.* In @fig:lgt-isogonal (b) the angle between $AB$ and the altitude is $90^\circ - \angle B$, and the angle between $AO$ and $AC$ looks the same. The tangent at $A$ is perpendicular to $AO$, and @prop:dan-tangent gives its angle with $AB$.
+*How the figure leads to the idea.* In @fig:lgt-isogonal (b) the angle between $AB$ and the altitude is $90^\circ - \angle B$, and the angle between $AO$ and $AC$ looks the same. Chapter 2 proves this with directed angles.
 
 ::: proof
-Let $h$ be the altitude from $A$ and $t$ the tangent to $\Gamma$ at $A$. By @prop:dan-laws, with $h \perp BC$,
-$$ \measuredangle(h, AC) \equiv \measuredangle(h, BC) + \measuredangle(BC, AC) \equiv 90^\circ + \measuredangle BCA . $$
-By @thm:cir-tangent-radius $AO \perp t$, and by @prop:dan-tangent $\measuredangle(t, AB) \equiv \measuredangle ACB$. So
-$$ \measuredangle(AB, AO) \equiv \measuredangle(AB, t) + \measuredangle(t, AO) \equiv -\measuredangle ACB + 90^\circ \equiv 90^\circ + \measuredangle BCA . $$
-By @eq:lgt-isogonal, $AO$ is the isogonal line of $h$.
+Let $h$ be the altitude from $A$. By @prop:cyq-circumradius-altitude (a), the reflection in the bisector of the angle at $A$ maps the line $AO$ to $h$. So $AO$ is the isogonal line of $h$.
 
 Now let no angle be right. Then $O$ is on no side line (@cor:cir-semicircle), so the lines $AO$ and $BO$ meet only at $O$. The point $H$ is off the side lines: if $H$ were on $BC$, then $H$ would be the foot $D$ of $h$. If $D = B$, the angle at $B$ is right (@lem:dan-foot). If $D \ne B$, then $BC = BH \perp CA$, and the angle at $C$ is right. The isogonal lines of $AH$, $BH$, $CH$ are $AO$, $BO$, $CO$, and they are not parallel. By @thm:lgt-isogonal, $H$ is not on $\Gamma$ and $H^* = O$.
 :::
@@ -82,6 +78,8 @@ $$ \frac{\lvert BS \rvert}{\lvert SC \rvert} = \frac{c \sin \angle MAC}{b \sin \
 ::: proposition prop:lgt-symmedian-tangents (The symmedian and two tangents) {lean="none: G24 writes no Lean; the proof is a computation with coordinates"}
 Let $\angle A \ne 90^\circ$. The tangents to $\Gamma$ at $B$ and $C$ meet at a point $T$, and $T$ lies on the symmedian from $A$. If $\angle A < 90^\circ$, then $T$ and $A$ are on opposite sides of $BC$. If $\angle A > 90^\circ$, they are on the same side. If $\angle A = 90^\circ$, the two tangents are parallel to the symmedian.
 :::
+
+@fig:lgt-symmedian shows both cases.
 
 ::: figure fig:lgt-symmedian {fig=g24-lgt-symmedian width=1.0}
 The median $AM$, the symmedian $AS$ and the tangents at $B$ and $C$, which meet at $T$ on the symmedian. (a) The angle at $A$ is acute, and $T$ is below $BC$. (b) The angle at $A$ is obtuse, and $T$ is on the side of $A$.

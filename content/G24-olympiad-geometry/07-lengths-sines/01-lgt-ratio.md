@@ -12,6 +12,8 @@ $$ \frac{\lvert BD \rvert}{\lvert DC \rvert} = \frac{\lvert AB \rvert \sin \angl
 The point $D$ is between $B$ and $C$ exactly when $\angle BAD + \angle DAC = \angle BAC$.
 :::
 
+@fig:lgt-ratio shows the two positions of $D$.
+
 ::: figure fig:lgt-ratio {fig=g24-lgt-ratio width=0.9}
 The ratio lemma. (a) The point $D$ is inside the side $BC$, and the two angles at $A$ add up to $\angle BAC$. (b) The point $D$ is beyond $C$, and $\angle BAD = \angle BAC + \angle CAD$. In both cases the triangles $ABD$ and $ADC$ have the same height $h$ from $A$.
 :::

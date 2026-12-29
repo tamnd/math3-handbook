@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="161.25pt" height="239.05pt" viewBox="0 0 161.25 239.05">
-<!-- figure g24-tcc-euler-relation from figs/G24/g24-tcc-euler-relation.py, function euler; no label -->
-<metadata id="m3-figure">{"name": "g24-tcc-euler-relation", "source": "figs/G24/g24-tcc-euler-relation.py", "function": "euler", "labels": [], "sha256": "be6cba4b0e2a2ef7b50316870a9f73a10482c0efdbfb018f9138e09bcda6bb13", "alt": "A triangle ABC with its circumcircle, centre O. The line from A through the incentre I meets the circumcircle again at L and goes on to the excentre I_a. A dashed circle with the centre L passes through B, C, I and I_a. A segment joins O and I."}</metadata>
+<!-- figure g24-tcc-euler-relation from figs/G24/g24-tcc-euler-relation.py, function euler; fig:tcc-euler-relation -->
+<metadata id="m3-figure">{"name": "g24-tcc-euler-relation", "source": "figs/G24/g24-tcc-euler-relation.py", "function": "euler", "labels": ["fig:tcc-euler-relation"], "sha256": "f8b23b612ce2d55f7ec70effbacb9c160eaad7ad7be562aee08f13fc2a406b9c", "alt": "A triangle ABC with its circumcircle, centre O. The line from A through the incentre I meets the circumcircle again at L and goes on to the excentre I_a. A dashed circle with the centre L passes through B, C, I and I_a. A segment joins O and I."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -54,7 +54,7 @@
 <use xlink:href="#glyph-0-2" x="145.793" y="132.995"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="77.314" y="75.283"/>
+<use xlink:href="#glyph-0-3" x="69.866" y="76.92"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="49.985" y="91.127"/>

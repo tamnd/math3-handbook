@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.26pt" height="141.78pt" viewBox="0 0 213.26 141.78">
-<!-- figure g24-tcc-opening from figs/G24/g24-tcc-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "g24-tcc-opening", "source": "figs/G24/g24-tcc-opening.py", "function": "opening", "labels": [], "sha256": "68a3c56b4481038f91d2359e444b729c810b65eb3fa528f42ea3cc8fd0820f02", "alt": "An acute triangle ABC with its orthocentre H. Nine points are marked: the midpoints of the three sides as black dots, the feet of the three altitudes as coloured dots, and the midpoints of AH, BH and CH as rings. A circle passes through all nine points. The dashed incircle lies inside it and seems to touch it at one point."}</metadata>
+<!-- figure g24-tcc-opening from figs/G24/g24-tcc-opening.py, function opening; fig:tcc-opening -->
+<metadata id="m3-figure">{"name": "g24-tcc-opening", "source": "figs/G24/g24-tcc-opening.py", "function": "opening", "labels": ["fig:tcc-opening"], "sha256": "68a3c56b4481038f91d2359e444b729c810b65eb3fa528f42ea3cc8fd0820f02", "alt": "An acute triangle ABC with its orthocentre H. Nine points are marked: the midpoints of the three sides as black dots, the feet of the three altitudes as coloured dots, and the midpoints of AH, BH and CH as rings. A circle passes through all nine points. The dashed incircle lies inside it and seems to touch it at one point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -7188,7 +7188,7 @@ Terms that the plan homes, by chapter, with the other words that recur.
 | 7 | Stewart's theorem; Ptolemy's theorem; Ceva's theorem in sines; Fermat point | định lý Stewart; định lý Ptolemy; định lý Ceva dạng sin; điểm Fermat |
 | 8 | unit circle; Napoleon's theorem | đường tròn đơn vị; định lý Napoleon |
 | 9 | normalized coordinates; displacement vector | tọa độ chuẩn hóa; vectơ dịch chuyển |
-| 10 | centre and radius of inversion; inverse point; Steiner chain; arbelos | cực và bán kính nghịch đảo; điểm nghịch đảo; chuỗi Steiner; hình arbelos |
+| 10 | centre and radius of inversion; inverse point; Steiner chain; arbelos | tâm và bán kính nghịch đảo (không dùng "cực", vì từ đó chỉ pole của Chương 11); điểm nghịch đảo; chuỗi Steiner; hình arbelos |
 | 11 | pencil of lines; perspectivity; pole; polar; Apollonius circle; harmonic quadrilateral | chùm đường thẳng; phép phối cảnh; cực; đường đối cực; đường tròn Apollonius; tứ giác điều hòa |
 | 11 | Brocard's theorem; butterfly theorem; La Hire's theorem | định lý Brocard; định lý con bướm; định lý La Hire |
 | 12 | Pascal's theorem; Brianchon's theorem; Feuerbach's theorem; Feuerbach point | định lý Pascal; định lý Brianchon; định lý Feuerbach; điểm Feuerbach |

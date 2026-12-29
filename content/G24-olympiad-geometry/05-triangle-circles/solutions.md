@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:tcc-simson
-1. The side $AB$ is a diameter, and $P$ is not a vertex. By @cor:cir-semicircle (a), $\angle CAP = \angle CBP = 90^\circ$, so $CAPB$ is a rectangle. So $P_a = B$ and $P_b = A$, and the Simson line is $AB$. Here $H = C$, and the midpoint of $PC$ is $O$, which is on $AB$.
+1. The segment $CP$ is a diameter. By @cor:cir-semicircle (a), $\angle CAP = \angle CBP = 90^\circ$. With $\angle ACB = 90^\circ$, $CAPB$ is a rectangle. So $P_a = B$ and $P_b = A$, and the Simson line is $AB$. Here $H = C$, and the midpoint of $PC$ is $O$, which is on $AB$.
 2. $\lvert P_b P_c \rvert = a \lvert PA \rvert / (2R) = 6 \cdot 4 / 10 = 2.4$.
 3. In Case 2, $P_a = P$, so the line $P_a P$ in (1) is not defined.
 :::
@@ -43,7 +43,7 @@ title: Solutions
 ## Solutions to the exercises
 
 ::: solution exr:tcc-four-triangles
-The point $H$ is on no side line. For example, if $H$ is on $BC$, then $H = D$. If $D \ne B$, then $BH = BC$ is perpendicular to $CA$; if $D = B$, then $CB$ is the altitude from $C$ and is perpendicular to $AB$. Both give a right angle. So $HBC$ is a triangle. Its altitudes are the lines $HA \perp BC$, $BA \perp HC$ and $CA \perp HB$, so its orthocentre is $A$. By @thm:tcc-nine-point, its nine-point circle passes through the midpoints of $BC$, $BA$, $CA$, which are $M_a$, $M_c$, $M_b$. These three points are not collinear, since they form the medial triangle (@def:tcc-medial). By @prop:cir-three-points, only one circle passes through them, and it is the nine-point circle of $ABC$. The same holds for $HCA$ and $HAB$.
+The point $H$ is on no side line. For example, let $D$ be the foot of the altitude from $A$. If $H$ is on $BC$, then $H = D$. If $D \ne B$, then $BH = BC$ is perpendicular to $CA$; if $D = B$, then $CB$ is the altitude from $C$ and is perpendicular to $AB$. Both give a right angle. So $HBC$ is a triangle. Its altitudes are the lines $HA \perp BC$, $BA \perp HC$ and $CA \perp HB$, so its orthocentre is $A$. By @thm:tcc-nine-point, its nine-point circle passes through the midpoints of $BC$, $BA$, $CA$, which are $M_a$, $M_c$, $M_b$. These three points are not collinear, since they form the medial triangle (@def:tcc-medial). By @prop:cir-three-points, only one circle passes through them, and it is the nine-point circle of $ABC$. The same holds for $HCA$ and $HAB$.
 :::
 
 ::: solution exr:tcc-numbers
@@ -65,7 +65,7 @@ By @prop:tcc-exradius (c), $1/r_a = (s - a)/K$, and in the same way for $r_b$ an
 :::
 
 ::: solution exr:tcc-heron
-The incircle touches $BC$ at $D$ with $\lvert BD \rvert = s - b$, and $I$ is above $BC$ at the distance $r$. So $I = (s - b, r)$. The excircle opposite $A$ touches $BC$ at $D_a$ with $\lvert BD_a \rvert = s - c$, and $I_a$ is on the other side of $BC$ from $A$, at the distance $r_a$ (@prop:tcc-excentres). So $I_a = (s - c, -r_a)$. By @prop:tcc-excentres, $BI_a \perp BI$, so the dot product is $(s - b)(s - c) - r r_a = 0$. With @prop:tcc-exradius (c),
+The incircle touches $BC$ at $D$ with $\lvert BD \rvert = s - b$, and $I$ is above $BC$ at the distance $r$. So $I = (s - b, r)$. The excircle opposite $A$ touches $BC$ at $D_a$ with $\lvert BD_a \rvert = s - c$ (@prop:tcc-excentres (b)). The radius $I_a D_a$ is perpendicular to $BC$, so each point of the line $BC$ is at the distance at least $r_a$ from $I_a$. Each point of the radius $I_a F_a$ other than $F_a$ is nearer than $r_a$ to $I_a$, so it is not on $BC$. The touch point $F_a$ is on the ray $AB$ beyond $B$ (@prop:tcc-excentres (a)), so it is on the other side of $BC$ from $A$. So $I_a$ is on that other side too, at the distance $r_a$, and $I_a = (s - c, -r_a)$. By @prop:tcc-excentres, $BI_a \perp BI$, so the dot product is $(s - b)(s - c) - r r_a = 0$. With @prop:tcc-exradius (c),
 $$ K^2 = rs \cdot r_a (s - a) = s(s - a)(s - b)(s - c) . $$
 Also $r r_a r_b r_c = K^4 / \bigl(s(s - a)(s - b)(s - c)\bigr) = K^2$.
 :::
@@ -73,7 +73,7 @@ Also $r r_a r_b r_c = K^4 / \bigl(s(s - a)(s - b)(s - c)\bigr) = K^2$.
 ::: solution exr:tcc-sum-exradii
 By @prop:tcc-exradius (c),
 $$ r_a + r_b + r_c - r = K \left( \frac1{s - b} + \frac1{s - c} + \frac1{s - a} - \frac1s \right) = K \left( \frac{a}{(s - b)(s - c)} + \frac{a}{s(s - a)} \right) . $$
-The identity $(s - b)(s - c) + s(s - a) = 2s^2 - s(a + b + c) + bc = bc$ turns the bracket into $abc / \bigl(s(s - a)(s - b)(s - c)\bigr) = abc/K^2$. So the difference is $abc/K = 4R$, because $K = \tfrac12 bc \sin A$ and $\sin A = a/(2R)$ (@thm:law-sines-circle).
+The identity $(s - b)(s - c) + s(s - a) = 2s^2 - s(a + b + c) + bc = bc$ turns the bracket into $abc / \bigl(s(s - a)(s - b)(s - c)\bigr)$. By Heron's formula (@exr:tcc-heron), this is $abc/K^2$. So the difference is $abc/K = 4R$, because $K = \tfrac12 bc \sin A$ and $\sin A = a/(2R)$ (@thm:law-sines-circle).
 :::
 
 ::: solution exr:tcc-from-oha
@@ -117,11 +117,11 @@ The same holds for $Q$. Subtract: $\measuredangle(s_P, s_Q) \equiv \measuredangl
 :::
 
 ::: hint exr:tcc-fagnano
-Reflect $X$ in $AB$ and in $AC$ to $X_1$ and $X_2$. The perimeter of $XYZ$ is $\lvert X_1 Z \rvert + \lvert ZY \rvert + \lvert Y X_2 \rvert \ge \lvert X_1 X_2 \rvert$. The triangle $AX_1X_2$ is isosceles with the angle $2A$ at $A$, so $\lvert X_1 X_2 \rvert = 2 \lvert AX \rvert \sin A \ge 2 \lvert AD \rvert \sin A$. For $X = D$, the line $X_1 X_2$ passes through $F$ and $E$, because $AB$ and $AC$ are outer bisectors of the orthic triangle (@thm:cyq-orthic-incentre (a)).
+Let $DEF$ be the orthic triangle, with $D$ on $BC$, $E$ on $CA$ and $F$ on $AB$. Reflect $X$ in $AB$ and in $AC$ to $X_1$ and $X_2$. The perimeter of $XYZ$ is $\lvert X_1 Z \rvert + \lvert ZY \rvert + \lvert Y X_2 \rvert \ge \lvert X_1 X_2 \rvert$. The triangle $AX_1X_2$ is isosceles with the angle $2A$ at $A$, so $\lvert X_1 X_2 \rvert = 2 \lvert AX \rvert \sin A \ge 2 \lvert AD \rvert \sin A$. For $X = D$, the line $X_1 X_2$ passes through $F$ and $E$, because $AB$ and $AC$ are outer bisectors of the orthic triangle (@thm:cyq-orthic-incentre (a)).
 :::
 
 ::: hint exr:tcc-imo2002
-The triangle $AOE$ is equilateral, so the diameter through $A$ bisects the chord $EF$, and $A$ is the midpoint of an arc $EF$. With $\angle AOC > 60^\circ$, this arc does not contain $C$. By @thm:cyq-arc-midpoint for the triangle $CEF$, its incentre is the point of the segment $CA$ at the distance $\lvert AE \rvert = R$ from $A$. Now $OD \perp AB$ and $AC \perp AB$, so $ADOJ$ is a parallelogram, and $\lvert AJ \rvert = \lvert OD \rvert = R$.
+The diameter through $A$ is perpendicular to the chord $EF$, so $A$ is the midpoint of an arc $EF$. The triangle $AOE$ is equilateral, so this arc reaches $60^\circ$ on each side of $A$. With $\angle AOC > 60^\circ$, this arc does not contain $C$. By @thm:cyq-arc-midpoint for the triangle $CEF$, its incentre is the point of the segment $CA$ at the distance $\lvert AE \rvert = R$ from $A$. Now $OD \perp AB$ and $AC \perp AB$, so $ADOJ$ is a parallelogram, and $\lvert AJ \rvert = \lvert OD \rvert = R$.
 :::
 
 ::: hint exr:tcc-imo1994

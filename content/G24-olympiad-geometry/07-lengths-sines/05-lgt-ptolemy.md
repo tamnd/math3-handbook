@@ -2,7 +2,7 @@
 title: Ptolemy's theorem
 ---
 
-A quadrilateral $ABCD$ in a circle has four sides and two diagonals. For a square of side $1$ the two products of opposite sides add up to $2$, which is the product $\sqrt2 \cdot \sqrt2$ of the diagonals. Ptolemy's theorem says that this holds for every quadrilateral in a circle, and that for four other points the sum is larger.
+A quadrilateral $ABCD$ in a circle has four sides and two diagonals. For a square of side $1$ the two products of opposite sides add up to $2$, which is the product $\sqrt2 \cdot \sqrt2$ of the diagonals. Ptolemy's theorem says that this holds for every quadrilateral in a circle. For any four different points the sum is at least the product of the diagonals, and the theorem says exactly when the two are equal.
 
 ## Four points in order
 
@@ -18,7 +18,7 @@ $$ \lvert AB \rvert \cdot \lvert CD \rvert + \lvert BC \rvert \cdot \lvert DA \r
 Equality holds exactly when the four points lie on a circle or on a line, and $A$ and $C$ separate $B$ and $D$.
 :::
 
-The equality for a quadrilateral in a circle is **Ptolemy's theorem**, and @eq:lgt-ptolemy is Ptolemy's inequality. The statement does not change when we exchange $B$ and $D$.
+The equality for a quadrilateral in a circle is **Ptolemy's theorem**, and @eq:lgt-ptolemy is Ptolemy's inequality. The statement does not change when we exchange $B$ and $D$. @fig:lgt-ptolemy shows a quadrilateral in a circle and the triangle of feet that proves the inequality.
 
 ::: figure fig:lgt-ptolemy {fig=g24-lgt-ptolemy width=1.0}
 (a) Four points of a circle in the order $A, B, C, D$, with the two diagonals. (b) A point $D$ off the circumcircle of $ABC$ and its feet $D_a$, $D_b$, $D_c$ on the side lines. The three sides of the triangle of feet are the three products of @eq:lgt-ptolemy, divided by $2R$.
@@ -46,7 +46,7 @@ This is the equality in @eq:lgt-ptolemy.
 Let $ABC$ be an equilateral triangle with the circumcircle $\Gamma$. For every point $P$, $\lvert PA \rvert \le \lvert PB \rvert + \lvert PC \rvert$. Equality holds exactly when $P$ is on the arc $BC$ of $\Gamma$ that does not contain $A$. That is, $P = B$, $P = C$, or $P$ is on $\Gamma$ on the other side of $BC$ from $A$.
 :::
 
-*How the figure leads to the idea.* In @fig:lgt-equilateral the point $P$, the vertex $A$ and the segment $BC$ form a quadrilateral $PBAC$ with the diagonals $PA$ and $BC$. All its other sides are $PB$, $PC$ and sides of the triangle.
+*How the figure leads to the idea.* In @fig:lgt-equilateral the point $P$, the vertex $A$ and the segment $BC$ form a quadrilateral $PBAC$ with the diagonals $PA$ and $BC$. Its sides are $PB$, $PC$ and two sides of the triangle.
 
 ::: figure fig:lgt-equilateral {fig=g24-lgt-equilateral width=0.55}
 The equilateral triangle $ABC$ and a point $P$ on the arc $BC$ that does not contain $A$. Here $\lvert PA \rvert = \lvert PB \rvert + \lvert PC \rvert$.

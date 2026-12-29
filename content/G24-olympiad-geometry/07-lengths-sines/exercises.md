@@ -8,16 +8,16 @@ Before you use Ceva's theorem in sines, say why the feet are inside the sides. B
 In the triangle $ABC$, $\angle A = 60^\circ$, $\lvert AB \rvert = 6$ and $\lvert AC \rvert = 4$. The point $D$ of the line $BC$ beyond $C$ has $\angle BAD = 90^\circ$. Find $\lvert BD \rvert / \lvert DC \rvert$ with @lem:lgt-ratio. Then find $a$, $\lvert DC \rvert$ and $\lvert BD \rvert$.
 :::
 
-::: exercise exr:lgt-ceva-test {level=1}
-The triangle $ABC$ has $\angle A = 80^\circ$, $\angle B = 60^\circ$, $\angle C = 40^\circ$. The point $D$ of the side $BC$ has $\angle BAD = 30^\circ$, and the point $E$ of the side $CA$ has $\angle CBE = 20^\circ$. The cevians $AD$ and $BE$ meet at $P$, and the line $CP$ meets $AB$ at $F$. Find $\angle ACF$.
-:::
-
 ::: exercise exr:lgt-median-stewart {level=1}
 The triangle $ABC$ has $a = 14$, $b = 15$, $c = 13$. Find the medians from $B$ and from $C$ with @eq:lgt-stewart. With the median from $A$ of @ex:lgt-cevians-13, check that the sum of the squares of the three medians is $\tfrac34 (a^2 + b^2 + c^2)$.
 :::
 
 ::: exercise exr:lgt-pentagon {level=1}
 A regular pentagon has the side $1$. Use Ptolemy's theorem for four of its vertices to prove that its diagonal is $\tfrac12 (1 + \sqrt5)$.
+:::
+
+::: exercise exr:lgt-ceva-test {level=2}
+The triangle $ABC$ has $\angle A = 80^\circ$, $\angle B = 60^\circ$, $\angle C = 40^\circ$. The point $D$ of the side $BC$ has $\angle BAD = 30^\circ$, and the point $E$ of the side $CA$ has $\angle CBE = 20^\circ$. The cevians $AD$ and $BE$ meet at $P$, and the line $CP$ meets $AB$ at $F$. Find $\angle ACF$.
 :::
 
 ::: exercise exr:lgt-bisector-trig {level=2}
@@ -41,7 +41,7 @@ Let $P$ be a point of $\Gamma$ other than $A$, $B$, $C$, and let $\ell_A$ and $\
 :::
 
 ::: exercise exr:lgt-ptolemy-addition {level=2}
-The segment $AC$ is a diameter of length $1$ of a circle. The points $B$ and $D$ of the circle lie on opposite sides of $AC$, with $\angle BAC = x$ and $\angle CAD = y$. Find the six distances, and deduce $\sin(x + y) = \sin x \cos y + \cos x \sin y$ from Ptolemy's theorem.
+The segment $AC$ is a diameter of length $1$ of a circle. The points $B$ and $D$ of the circle lie on opposite sides of $AC$, with $\angle BAC = x$ and $\angle CAD = y$. Find the six distances, and deduce $\sin(x + y) = \sin x \cos y + \cos x \sin y$ from Ptolemy's theorem. (Here $x$ and $y$ are acute. Our proof of @thm:lgt-ptolemy uses the addition formulas, so this is not a new proof of them.)
 :::
 
 ::: exercise exr:lgt-symmedian-distances {level=3}
@@ -53,7 +53,7 @@ Let $P$ be a point off the side lines and off $\Gamma$, with the isogonal conjug
 :::
 
 ::: exercise exr:lgt-fermat {level=3}
-Let $ABC$ be a triangle, and let $BCX$ be the equilateral triangle on $BC$ with $X$ on the other side of $BC$ from $A$. (a) Prove that $\lvert PA \rvert + \lvert PB \rvert + \lvert PC \rvert \ge \lvert AX \rvert$ for every point $P$. (b) Let $F$ be a point inside $ABC$ with $\angle BFC = \angle CFA = \angle AFB = 120^\circ$. Prove that $F$ is on the segment $AX$ and that equality holds in (a) for $P = F$. (c) Prove that such a point $F$ can exist only if all angles of $ABC$ are less than $120^\circ$. (d) Let $\angle A \ge 120^\circ$. Prove that the smallest value of $\lvert PA \rvert + \lvert PB \rvert + \lvert PC \rvert$ is $b + c$, at $P = A$.
+Let $ABC$ be a triangle, and let $BCX$ be the equilateral triangle on $BC$ with $X$ on the other side of $BC$ from $A$. (a) Prove that $\lvert PA \rvert + \lvert PB \rvert + \lvert PC \rvert \ge \lvert AX \rvert$ for every point $P$. (b) Let $F$ be a point inside $ABC$ with $\angle BFC = \angle CFA = \angle AFB = 120^\circ$. Prove that $F$ is on the segment $AX$ and that equality holds in (a) for $P = F$. (c) Prove that such a point $F$ can exist only if all angles of $ABC$ are less than $120^\circ$. (Such a point exists when all three angles are less than $120^\circ$. We do not prove this.) (d) Let $\angle A \ge 120^\circ$. Prove that the smallest value of $\lvert PA \rvert + \lvert PB \rvert + \lvert PC \rvert$ is $b + c$, at $P = A$.
 :::
 
 ::: exercise exr:lgt-erdos-mordell {level=3}

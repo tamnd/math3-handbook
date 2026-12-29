@@ -19,11 +19,11 @@ $$ \frac{\lvert BD \rvert}{\lvert DC \rvert} = \frac{c \sin \angle BAD}{b \sin \
 In the product the factors $a$, $b$, $c$ cancel, so the product of the three ratios is the left side of @eq:lgt-sine-ceva. The feet are inside the sides, so each directed ratio is positive and equal to its ratio of lengths (@prop:rax-signed-ratio). By @thm:cev-ceva the product is $1$ exactly when the cevians pass through one point or are parallel. Three parallel cevians have exactly one foot inside its side (@ex:cev-positions), and here all three are inside. So the cevians are not parallel.
 :::
 
-For a point $P$ inside the triangle, the cevians through $P$ have their feet inside the sides (@ex:cev-positions). So @eq:lgt-sine-ceva holds with $\angle BAP$, $\angle PAC$, $\angle CBP$, $\angle PBA$, $\angle ACP$, $\angle PCB$. For a point outside, two feet lie outside the sides, and two minus signs cancel. So the equation holds also then. Its converse is false: a product $1$ of sines can come from a product $-1$ of directed ratios, as for three points on a line by Menelaus's theorem. For feet outside the sides, test the directed ratios with @thm:cev-ceva.
+For a point $P$ inside the triangle, the cevians through $P$ have their feet inside the sides (@ex:cev-positions). So @eq:lgt-sine-ceva holds with $\angle BAP$, $\angle PAC$, $\angle CBP$, $\angle PBA$, $\angle ACP$, $\angle PCB$. Now let $P$ lie outside the triangle and off the side lines, and let its three cevians have feet. Then two feet lie outside the sides, and two minus signs cancel. So the equation holds also then. For feet outside the sides the converse is false. A product $1$ of sines can come from a product $-1$ of directed ratios, as for three points on a line by Menelaus's theorem. For feet outside the sides, test the directed ratios with @thm:cev-ceva.
 
 ## One equation, one angle
 
-In the opening problem, @eq:lgt-sine-ceva gives an equation for $x$. We need to know that a solution is the only one. Subtract the first two lines of @eq:afm-addition. This gives the product formula
+In the opening problem, @eq:lgt-sine-ceva gives an equation for $x$. We need to know that a solution is the only one. Subtract the first line of @eq:afm-addition from the second. This gives the product formula of @exr:afm-products
 $$ 2 \sin a \sin b = \cos(a - b) - \cos(a + b) . $$ {#eq:lgt-product}
 
 ::: lemma lem:lgt-one-angle (One equation in one angle) {lean="none: G24 writes no Lean; the proof is the product formula"}
@@ -40,7 +40,7 @@ where the last step is @eq:lgt-product with $a = \varphi$ and $b = y - x$. Here 
 Solve the opening problem: find $x = \angle PBC$.
 :::
 
-*How the figure leads to the idea.* In @fig:lgt-opening five of the six angles at the vertices are known once $x$ is known, and $y = 80^\circ - x$. Ceva's theorem in sines is one equation in $x$. We guess its solution from a table of sines, and the lemma proves that the guess is the only one.
+*How the figure leads to the idea.* In @fig:lgt-opening four of the six angles at the vertices are given, and the other two are $x$ and $y = 80^\circ - x$. Ceva's theorem in sines is one equation in $x$. We guess its solution from a table of sines, and the lemma proves that the guess is the only one.
 
 ::: proof
 The point $P$ is inside, so by @thm:lgt-sine-ceva,

@@ -47,7 +47,7 @@ The triangle $ABC$ has $a = 14$, $b = 15$, $c = 13$. Find the lengths of the med
 *How the figure leads to the idea.* Each cevian has its foot on $BC$ at a known place. These are the midpoint, the point of the bisector theorem, and the foot of the altitude. Stewart's theorem needs only the two parts $m$ and $n$.
 
 ::: proof
-The median: $m = n = 7$, and $225 \cdot 7 + 169 \cdot 7 = 14(d^2 + 49)$ gives $d^2 = 148$, so $d = 2\sqrt{37}$. The bisector: $b + c = 28$ and $a^2/(b + c)^2 = 1/4$, so @cor:lgt-bisector gives $d^2 = 195 \cdot \tfrac34 = 146.25$ and $d = \tfrac32 \sqrt{65}$. The altitude: its foot $D$ has $c^2 - m^2 = b^2 - n^2$ with $m + n = 14$, so $n - m = 56/14 = 4$, $m = 5$ and $n = 9$. Both values are positive, so $D$ is inside the side. Stewart gives $225 \cdot 5 + 169 \cdot 9 = 14(d^2 + 45)$, so $d^2 = 144$ and $d = 12$. This agrees with $\sqrt{c^2 - m^2} = \sqrt{169 - 25}$.
+The median: $m = n = 7$, and $225 \cdot 7 + 169 \cdot 7 = 14(d^2 + 49)$ gives $d^2 = 148$, so $d = 2\sqrt{37}$. The bisector: $b + c = 28$ and $a^2/(b + c)^2 = 1/4$, so @cor:lgt-bisector gives $d^2 = 195 \cdot \tfrac34 = 146.25$ and $d = \tfrac32 \sqrt{65}$. The altitude: put $m = \overline{BD}$ and $n = \overline{DC}$ for its foot $D$, so $m + n = 14$ in every case. Then $c^2 - m^2 = b^2 - n^2$, so $n - m = 56/14 = 4$, $m = 5$ and $n = 9$. Both values are positive, so $D$ is inside the side. Stewart gives $225 \cdot 5 + 169 \cdot 9 = 14(d^2 + 45)$, so $d^2 = 144$ and $d = 12$. This agrees with $\sqrt{c^2 - m^2} = \sqrt{169 - 25}$.
 :::
 
 ::: check chk:lgt-stewart

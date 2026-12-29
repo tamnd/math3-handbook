@@ -10,6 +10,8 @@ Two problems show the two uses of the chapter. In the first, Ptolemy's theorem g
 In the triangle $ABC$ the bisector of the angle $BCA$ meets the circumcircle again at $R$. It meets the perpendicular bisector of $BC$ at $P$, and the perpendicular bisector of $AC$ at $Q$. The midpoint of $BC$ is $K$ and the midpoint of $AC$ is $L$. Prove that the triangles $RPK$ and $RQL$ have the same area [@imo2007].
 :::
 
+@fig:lgt-imo2007 shows the two shaded triangles.
+
 ::: figure fig:lgt-imo2007 {fig=g24-lgt-imo2007 width=0.6}
 IMO 2007, Problem 4. The bisector from $C$ meets the perpendicular bisectors of $BC$ and $AC$ at $P$ and $Q$, and the circumcircle at $R$. The triangles $RPK$ and $RQL$ are shaded.
 :::
@@ -42,7 +44,7 @@ Let $P$ be a point inside the triangle $ABC$. Prove that at least one of the ang
 Write $\alpha = \angle PAB$, $\beta = \angle PBC$, $\gamma = \angle PCA$, and $\alpha' = \angle PAC$, $\beta' = \angle PBA$, $\gamma' = \angle PCB$. By @thm:lgt-sine-ceva, $\sin\alpha \sin\beta \sin\gamma = \sin\alpha' \sin\beta' \sin\gamma'$. By @eq:lgt-product and @thm:dha-double, with $\alpha + \alpha' = A$,
 $$ 2 \sin\alpha \sin\alpha' = \cos(\alpha - \alpha') - \cos A \le 1 - \cos A = 2 \sin^2 \tfrac12 A . $$
 With the same bounds at $B$ and $C$, and as all the sines are positive,
-$$ (\sin\alpha \sin\beta \sin\gamma)^2 = \prod \sin\alpha \sin\alpha' \le \bigl( \sin\tfrac12 A \, \sin\tfrac12 B \, \sin\tfrac12 C \bigr)^2 . $$
+$$ (\sin\alpha \sin\beta \sin\gamma)^2 = (\sin\alpha \sin\alpha')(\sin\beta \sin\beta')(\sin\gamma \sin\gamma') \le \bigl( \sin\tfrac12 A \, \sin\tfrac12 B \, \sin\tfrac12 C \bigr)^2 . $$
 Put $x = \tfrac12 A$, $y = \tfrac12 B$, $z = \tfrac12 C$, so $x + y + z = 90^\circ$ and $\cos(x + y) = \sin z$. Then $2 \sin x \sin y = \cos(x - y) - \sin z \le 1 - \sin z$, and
 $$ \sin x \sin y \sin z \le \tfrac12 (1 - \sin z) \sin z \le \tfrac18 , $$
 since $t(1 - t) \le \tfrac14$ for every $t$. So $\sin\alpha \sin\beta \sin\gamma \le \tfrac18$, and one of the three sines is at most $\tfrac12$. Let it be $\sin\alpha$. Then $\alpha \le 30^\circ$ or $\alpha \ge 150^\circ$. In the second case $A > 150^\circ$, so $B < 30^\circ$ and $\beta < B < 30^\circ$. The cases of $\beta$ and $\gamma$ are the same.

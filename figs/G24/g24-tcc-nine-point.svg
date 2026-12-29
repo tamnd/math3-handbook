@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.52pt" height="227.36pt" viewBox="0 0 213.52 227.36">
-<!-- figure g24-tcc-nine-point from figs/G24/g24-tcc-nine-point.py, function nine; no label -->
-<metadata id="m3-figure">{"name": "g24-tcc-nine-point", "source": "figs/G24/g24-tcc-nine-point.py", "function": "nine", "labels": [], "sha256": "da282b2f81f1bbb535fb8ffb21abe0f1b94e2dddf289b3d8fe96899960618898", "alt": "A triangle ABC with an obtuse angle at B and its circumcircle with the centre O. The orthocentre H is outside the triangle, below B. The points O, G, N and H lie on one line, with N the midpoint of OH. The nine-point circle has the centre N. A dashed diameter joins the midpoint M_a of BC to the midpoint A_1 of AH, and the foot D of the altitude from A, on the line BC beyond B, carries a right angle mark."}</metadata>
+<!-- figure g24-tcc-nine-point from figs/G24/g24-tcc-nine-point.py, function nine; fig:tcc-nine-point -->
+<metadata id="m3-figure">{"name": "g24-tcc-nine-point", "source": "figs/G24/g24-tcc-nine-point.py", "function": "nine", "labels": ["fig:tcc-nine-point"], "sha256": "4072bf79bca4680b59c72282abbb1a9b7e45df8a2a0b08a2faeabd51cf4f82b5", "alt": "A triangle ABC with an obtuse angle at B and its circumcircle with the centre O. The orthocentre H is outside the triangle, below B. The points O, G, N and H lie on one line, with N the midpoint of OH. The nine-point circle has the centre N. A dashed diameter joins the midpoint M_a of BC to the midpoint A_1 of AH, and the foot D of the altitude from A, on the line BC beyond B, carries a right angle mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -67,7 +67,7 @@
 <use xlink:href="#glyph-0-0" x="7.258" y="73.222"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="33.914" y="163.592"/>
+<use xlink:href="#glyph-0-1" x="34.395" y="178.426"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="187.204" y="177.874"/>
@@ -85,10 +85,10 @@
 <use xlink:href="#glyph-0-6" x="14.492" y="223.23"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="107.739" y="178.737"/>
+<use xlink:href="#glyph-0-7" x="117.157" y="177.55"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="114.963" y="180.615"/>
+<use xlink:href="#glyph-1-0" x="124.382" y="179.428"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="3.538" y="146.519"/>
