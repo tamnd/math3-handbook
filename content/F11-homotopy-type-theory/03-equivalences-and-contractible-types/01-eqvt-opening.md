@@ -2,7 +2,7 @@
 title: The same shape
 ---
 
-Draw the capital letters with lines of no width, as in @fig:eqvt-letters. A letter O can be bent into a letter D: flatten one side of the ring and keep the hole. A letter Y can be shrunk to a point: pull each arm into the center along itself. Sort the capital letters by shape in this sense before you read on. G5 does the same in @ex:htpy-letters and finds three groups: 19 letters that shrink to a point, the 6 letters A, D, O, P, Q and R that deform to a circle, and the letter B.
+Draw the capital letters with lines of no width, as in @fig:eqvt-letters. A letter O can be bent into a letter D: flatten one side of the ring and keep the hole. A letter Y can be shrunk to a point: pull each arm into the center along itself. Sort the capital letters by shape in this sense before you read on. G5 does the same in @ex:htpy-letters and finds three groups. They are 19 letters that shrink to a point, the 6 letters A, D, O, P, Q and R, which deform to a circle, and the letter B.
 
 The word "deform" has a precise meaning in topology. A map $f : X \to Y$ is a homotopy equivalence when there is a map $g : Y \to X$ such that $g \circ f$ is homotopic to $\mathrm{id}_X$ and $f \circ g$ is homotopic to $\mathrm{id}_Y$ (@def:htpy-equivalence). For the letter Y and a point, let $f$ send each point of Y to the point and let $g$ send the point to the center of Y. Then $f \circ g$ is the identity of the point. The map $g \circ f$ sends all of Y to the center, and the deformation that pulls the arms in is a homotopy from $\mathrm{id}$ to $g \circ f$. So Y is a contractible space (@def:htpy-contractible).
 

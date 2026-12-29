@@ -32,7 +32,7 @@ title: Solutions
 1. Both sides have the type $f(g(f(x))) = f(x)$. The left side is $\mathrm{ap}_f(\eta(x))$ with $\eta(x) : g(f(x)) = x$, and the right side is $\varepsilon(f(x))$.
 2. Only $\varepsilon$ changes. The map $g$ and the homotopy $\eta$ stay the same.
 3. Take the data $(s, \eta, \varepsilon', \tau)$ of @ex:eqvt-swap, with $\varepsilon'(0_2) \equiv \mathrm{refl}$ and $\varepsilon'(1_2) \equiv \mathrm{refl}$. The center over $0_2$ is $(s(0_2), \varepsilon'(0_2)) \equiv (1_2, \mathrm{refl}_{0_2})$, and the center over $1_2$ is $(0_2, \mathrm{refl}_{1_2})$.
-4. The map $g$ and the homotopy $\varepsilon$ come from the centers alone. For $\eta(x)$ we need a path from $g(f(x))$ to $x$. The center of the fiber over $f(x)$ has the first component $g(f(x))$, and the point $(x, \mathrm{refl}_{f(x)})$ has the first component $x$. One value of the contraction joins them, and $\mathrm{ap}_{\mathrm{pr}_1}$ gives the path.
+4. The map $g$ and the homotopy $\varepsilon$ come from the centers only. For $\eta(x)$ we need a path from $g(f(x))$ to $x$. The center of the fiber over $f(x)$ has the first component $g(f(x))$, and the point $(x, \mathrm{refl}_{f(x)})$ has the first component $x$. One value of the contraction joins them, and $\mathrm{ap}_{\mathrm{pr}_1}$ gives the path.
 :::
 
 ::: answer chk:eqvt-calculus
@@ -89,7 +89,29 @@ The fiber $\mathrm{fib}_f(0)$ has the elements $(1, \mathrm{refl}_0)$ and $(4, \
 The program finds the fibers with one pass over the points.
 
 ```go file=examples/F11/equivalences/equivalences.go region=fibers
-REGION:fibers
+// Fibers returns the fibers of f : {0, ..., n-1} -> {0, ..., m-1}. The entry b lists, in increasing order,
+// the points x with f[x] = b. The entry is empty when b has no preimage.
+func Fibers(f []int, m int) [][]int {
+    out := make([][]int, m)
+    for b := range out {
+        out[b] = []int{}
+    }
+    for x, b := range f {
+        out[b] = append(out[b], x)
+    }
+    return out
+}
+
+// ContractibleFibers reports whether every fiber of f has exactly one point. This is the finite form of
+// a contractible map.
+func ContractibleFibers(f []int, m int) bool {
+    for _, fib := range Fibers(f, m) {
+        if len(fib) != 1 {
+            return false
+        }
+    }
+    return true
+}
 ```
 
 Its test checks the list `[[1 4] [3] [0 2]]`, and it checks that $f$ has a right inverse and no left inverse.
@@ -173,10 +195,33 @@ A map $\mathrm{Fin}(4) \to \mathrm{Fin}(4)$ with exactly one point in each fiber
 The program counts both numbers by a search through all maps.
 
 ```go file=examples/F11/equivalences/equivalences.go region=count
-REGION:count
+// RetractPairs counts the pairs (s, r) with s : {0, ..., a-1} -> {0, ..., b-1},
+// r : {0, ..., b-1} -> {0, ..., a-1} and r[s[x]] = x for every x.
+func RetractPairs(a, b int) int {
+    count := 0
+    for _, s := range AllMaps(a, b) {
+        for _, r := range AllMaps(b, a) {
+            if IsIdentity(Compose(s, r)) {
+                count++
+            }
+        }
+    }
+    return count
+}
+
+// CountEquivalences counts the maps {0, ..., n-1} -> {0, ..., n-1} with exactly one point in each fiber.
+func CountEquivalences(n int) int {
+    count := 0
+    for _, f := range AllMaps(n, n) {
+        if ContractibleFibers(f, n) {
+            count++
+        }
+    }
+    return count
+}
 ```
 
-The test finds $12$ and $24$. It also runs the three tests of @sec:eqvt-adjoint, in their finite forms, on all maps between sets with at most three points: one point in each fiber, a left and a right inverse, and one two-sided inverse. On each map the three answers agree.
+The test finds $12$ and $24$. It also runs the three tests of @sec:eqvt-adjoint, in their finite forms, on all maps between sets with at most three points. The tests ask for one point in each fiber, for a left and a right inverse, and for one two-sided inverse. On each map the three answers agree.
 :::
 
 ::: solution exr:eqvt-identity-system
