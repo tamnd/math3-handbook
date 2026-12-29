@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một ngọn tháp có cầu thang xoắn quanh một cây cột ở giữa. Bạn đi lên đúng ba vòng, rồi đi xuống đúng năm vòng, rồi đi lên một vòng. Bạn đang ở đâu? Bạn có thể đếm số vòng, $3 - 5 + 1 = -1$, và bạn ở dưới chỗ xuất phát một tầng. Bạn cũng có thể nhìn số tầng ghi trên tường. Hai câu trả lời trùng nhau, và đọc số tầng thì dễ hơn.
+Một ngọn tháp có cầu thang xoắn quanh một cây cột ở giữa. Bạn đi lên trọn ba vòng, rồi đi xuống trọn năm vòng, rồi đi lên một vòng. Bạn đang ở đâu? Bạn có thể đếm số vòng, $3 - 5 + 1 = -1$, và bạn ở dưới chỗ xuất phát một tầng. Bạn cũng có thể nhìn số tầng ghi trên tường. Hai câu trả lời trùng nhau, và đọc số tầng thì dễ hơn.
 
 Bây giờ hãy nhìn cầu thang từ trên xuống. Bóng của nó trên mặt đất là một đường tròn, và chuyến đi của bạn in một vòng lên đường tròn đó. Vòng này quay ba lần theo một chiều, năm lần theo chiều kia, rồi thêm một lần theo chiều đầu. Cái bóng không cho bạn biết bạn đã đi được bao xa. Nhưng nếu bạn nâng vòng trở lại cầu thang, từng bước một, thì tầng mà bạn dừng lại cho biết tổng số vòng, sau khi trừ các vòng ngược chiều. @fig:scir-spiral vẽ cầu thang ở phía trên cái bóng của nó.
 

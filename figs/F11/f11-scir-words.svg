@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.12pt" height="169.27pt" viewBox="0 0 347.12 169.27">
 <!-- figure f11-scir-words from figs/F11/f11-scir-words.py, function words; fig:scir-words -->
-<metadata id="m3-figure">{"name": "f11-scir-words", "source": "figs/F11/f11-scir-words.py", "function": "words", "labels": ["fig:scir-words"], "sha256": "387d3a51c1a33068e0054b2e1196a2d11035d686a156e20ccbac84bf87a8dd5f", "alt": "Two step plots of a walk on the floors. The left walk goes 0, minus 1, minus 2, minus 1, minus 2, minus 1. The right walk goes up to 3, down to minus 2 and up to minus 1. Both end on floor minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "f11-scir-words", "source": "figs/F11/f11-scir-words.py", "function": "words", "labels": ["fig:scir-words"], "sha256": "c209cca800ff4febd1a15c37cf5ca58859d7381b261e176523387a65546ddf2e", "alt": "Two line plots of walks on the floors. The left walk goes 0, minus 1, minus 2, minus 1, minus 2, minus 1. The right walk goes up to 3, down to minus 2 and up to minus 1. Both end on floor minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

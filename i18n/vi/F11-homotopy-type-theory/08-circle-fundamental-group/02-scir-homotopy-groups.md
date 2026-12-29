@@ -16,7 +16,7 @@ $$ \pi_n(A, a) := \bigl\lVert \Omega^n(A, a) \bigr\rVert_0 . $$
 Với một kiểu có điểm gốc $B = (X, x)$, ta viết $\pi_1(B) := \lVert x = x \rVert_0$, và $\pi_1(A, a)$ là nhóm cơ bản của $A$ tại $a$. Ta gọi $\pi_n(A, a)$ là tầm thường nếu nó co rút được.
 :::
 
-Theo cách định nghĩa trong @def:pths-loops, $\Omega^{n+1}(A, a) \equiv \Omega^n(\Omega(A, a))$. Vậy không gian vòng được lấy trước, và khi $n$ là một biến, bước ngoài cùng không phải là một kiểu các vòng. Với một số hạng số $n$, cả hai vế đều tính ra cùng một kiểu. Với một biến $n$, ta cần một đường.
+Theo cách định nghĩa trong @def:pths-loops, $\Omega^{n+1}(A, a) \equiv \Omega^n(\Omega(A, a))$. Vậy không gian vòng được lấy trước, và khi $n$ là một biến, bước ngoài cùng không phải là một kiểu vòng. Với một số hạng số $n$, cả hai vế đều tính ra cùng một kiểu. Với một biến $n$, ta cần một đường.
 
 ::: lemma lem:scir-loop-shift (Vòng ngoài cùng) {lean="none: Lean's Eq is a Prop with proof irrelevance, so the loop types of this section have no content there"}
 Với mỗi $n : \mathbb{N}$ và mỗi kiểu có điểm gốc $(A, a)$, có một đường $\lambda_n(A, a) : \Omega^{n+1}(A, a) = \Omega(\Omega^n(A, a))$ trong $\mathcal{U}_\bullet$. Với mỗi số hạng số $n$, đường này là $\mathrm{refl}$.
@@ -67,7 +67,7 @@ Theo phần 4, ánh xạ $\pi_1(\Omega^{n-1}(f))$ là một đồng cấu, và p
 Với $n = 1$, phần 5 cho lại ánh xạ của phần 4, vì $\lambda_0 \equiv \mathrm{refl}$.
 
 ::: pitfall pit:scir-truncate (Vì sao cần phép chặt cụt)
-Kiểu các vòng $a = a$ có phép nối đường và các nghịch đảo, nhưng nó không phải là một nhóm theo nghĩa của @ex:ntyp-groups, trừ khi nó là một tập hợp. Lấy vũ trụ $\mathcal{U}_0$ với điểm $S^1$. Theo tính đơn trị, kiểu các vòng $S^1 = S^1$ của nó tương đương với $S^1 \simeq S^1$, và @exr:scir-auto chỉ ra rằng kiểu này là $S^1 + S^1$. Nó không phải là một tập hợp, vì $\mathrm{loop} \neq \mathrm{refl}$ theo @prop:hits-loop-nontrivial. Vậy phép chặt cụt không phải là một chi tiết nhỏ. Nó quên đường nào chứng minh một luật, và chỉ giữ lại việc luật đó đúng.
+Kiểu các vòng $a = a$ có phép nối đường và các nghịch đảo, nhưng nó không phải là một nhóm theo nghĩa của @ex:ntyp-groups, trừ khi nó là một tập hợp. Lấy vũ trụ $\mathcal{U}_0$ với điểm $S^1$. Theo tính đơn trị, kiểu vòng $S^1 = S^1$ của nó tương đương với $S^1 \simeq S^1$, và @exr:scir-auto chỉ ra rằng kiểu này là $S^1 + S^1$. Nó không phải là một tập hợp, vì $\mathrm{loop} \neq \mathrm{refl}$ theo @prop:hits-loop-nontrivial. Vậy phép chặt cụt không phải là một chi tiết nhỏ. Nó quên đường nào chứng minh một luật, và chỉ giữ lại việc luật đó đúng.
 :::
 
 ## Khi các nhóm tầm thường
@@ -86,7 +86,7 @@ Phần 2 dùng các tiên đề đơn trị cho vũ trụ của $A$ và cho vũ 
 ::: proof
 Trước hết ta chỉ ra rằng $\Omega^m(C, c)$ co rút được với mỗi $m : \mathbb{N}$ nếu $C$ co rút được. Ta dùng quy nạp theo $m$ cho mọi kiểu có điểm gốc co rút được. Với $m = 0$, không có gì phải chứng minh. Một kiểu co rút được là một $(-2)$-kiểu, nên nó là một $(-1)$-kiểu theo @prop:ntyp-cumulative. Theo @def:ntyp-n-type, các kiểu đường của nó là các $(-2)$-kiểu, nên $\Omega(C, c)$ co rút được. Khi đó $\Omega^{m+1}(C, c) \equiv \Omega^m(\Omega(C, c))$ co rút được theo giả thiết quy nạp.
 
-Phần 1. Ta chỉ ra bằng quy nạp theo $k$, cho mọi kiểu có điểm gốc, rằng $\Omega^k(A, a)$ co rút được nếu $A$ là một $(k-1)$-kiểu. Với $k = 0$, $A$ là một mệnh đề có phần tử $a$, nên nó co rút được theo @prop:ntyp-prop-characterization. Ở bước quy nạp, cho $A$ là một $k$-kiểu. Theo @def:ntyp-n-type, kiểu các vòng $a = a$ của nó là một $(k-1)$-kiểu. Vậy $\Omega^{k+1}(A, a) \equiv \Omega^k(\Omega(A, a))$ co rút được theo giả thiết quy nạp.
+Phần 1. Ta chỉ ra bằng quy nạp theo $k$, cho mọi kiểu có điểm gốc, rằng $\Omega^k(A, a)$ co rút được nếu $A$ là một $(k-1)$-kiểu. Với $k = 0$, $A$ là một mệnh đề có phần tử $a$, nên nó co rút được theo @prop:ntyp-prop-characterization. Ở bước quy nạp, cho $A$ là một $k$-kiểu. Theo @def:ntyp-n-type, kiểu vòng $a = a$ của nó là một $(k-1)$-kiểu. Vậy $\Omega^{k+1}(A, a) \equiv \Omega^k(\Omega(A, a))$ co rút được theo giả thiết quy nạp.
 
 Bây giờ cho $A$ là một $n$-kiểu và $k > n$. Khi đó $A$ là một $(k-1)$-kiểu theo @prop:ntyp-cumulative, nên $\Omega^k(A, a)$ co rút được. Một kiểu co rút được là một tập hợp, nên $\lvert \cdot \rvert_0$ là một tương đương $\Omega^k(A, a) \simeq \pi_k(A, a)$ theo @cor:trnc-of-ntype. Phần 2 của @thm:ntyp-closure cho thấy $\pi_k(A, a)$ co rút được.
 

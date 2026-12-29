@@ -62,7 +62,7 @@ Kiểu $\mathbb{Z}$ là một tập hợp, nên $\deg$ phân tích qua $\lVert S
 Khẳng định $\lvert m_{\deg(f)} \rvert_0 = \lvert f \rvert_0$ là một mệnh đề, nên ta được phép dùng một đường $r : f(\mathrm{base}) = \mathrm{base}$ nếu đường đó tồn tại thuần túy. Nó tồn tại thuần túy theo @ex:trnc-circle-truncations và @thm:trnc-paths ở bậc $-1$. Qua tương đương của @thm:scir-self-maps, $f$ đi tới $(f(\mathrm{base}), \deg(f))$ và $m_{\deg(f)}$ đi tới $(\mathrm{base}, \deg(f))$. Đường $r$ cho một đường giữa hai cặp này trong $S^1 \times \mathbb{Z}$. Một tương đương phản xạ các đường theo @thm:eqvt-ap-equivalence, nên $f = m_{\deg(f)}$, và $\lvert \cdot \rvert_0$ của đường này là khẳng định.
 :::
 
-Cụm từ “tồn tại thuần túy” trong chứng minh là quan trọng. Một ánh xạ $f$ chỉ bằng $m_{\deg(f)}$ sau khi đã chọn một đường $f(\mathrm{base}) = \mathrm{base}$, và có $\mathbb{Z}$ đường như vậy. Phép chặt cụt quên đi sự lựa chọn đó.
+Cụm từ “tồn tại thuần túy” trong chứng minh là quan trọng. Một ánh xạ $f$ chỉ bằng $m_{\deg(f)}$ sau khi đã chọn một đường $f(\mathrm{base}) = \mathrm{base}$, và có vô số đường như vậy, nhiều như các phần tử của $\mathbb{Z}$. Phép chặt cụt quên đi sự lựa chọn đó.
 
 ::: check chk:scir-maps
 

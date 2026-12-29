@@ -60,7 +60,7 @@ Cho $A$ là một kiểu với các ánh xạ $s : S^1 \to A$ và $r : A \to S^1
 :::
 
 ::: exercise exr:scir-figure-eight {level=2 compute=true}
-Cho $t_a$ và $t_b$ là các chuyển vị của $\mathrm{Fin}(3)$ đổi chỗ hai phần tử đầu và hai phần tử cuối. Dựng một họ trên $W_{\mathbf{2}}$ với thớ $\mathrm{Fin}(3)$ và với các phép vận chuyển $t_a$ dọc theo $\ell_a$ và $t_b$ dọc theo $\ell_b$. Dùng nó để chứng minh $\ell_a \bullet \ell_b \ne \ell_b \bullet \ell_a$, không dùng @thm:scir-bouquet. Kiểm tra các phép vận chuyển bằng chương trình.
+Cho $t_a$ và $t_b$ là các chuyển vị của $\mathrm{Fin}(3)$ lần lượt đổi chỗ hai phần tử đầu và đổi chỗ hai phần tử cuối. Dựng một họ trên $W_{\mathbf{2}}$ với thớ $\mathrm{Fin}(3)$ và với các phép vận chuyển $t_a$ dọc theo $\ell_a$ và $t_b$ dọc theo $\ell_b$. Dùng nó để chứng minh $\ell_a \bullet \ell_b \ne \ell_b \bullet \ell_a$, không dùng @thm:scir-bouquet. Kiểm tra các phép vận chuyển bằng chương trình.
 :::
 
 ::: exercise exr:scir-count-reduced {level=2 compute=true}
@@ -87,7 +87,7 @@ Cho $X : \mathcal{U}_0$ và $e : X \simeq X$. Chứng minh rằng không gian to
 Cho $A$ có đẳng thức quyết định được, với $\mathrm{red}$ và tích $u \cdot v$ trên $\mathrm{Red}(A)$ như trong @sec:scir-bouquet.
 
 1. Với một từ $v$, gọi $\sigma_v$ là ánh xạ lần lượt áp dụng các ánh xạ $\sigma_x$ cho các chữ cái của nó: $\sigma_\varnothing := \mathrm{id}$ và $\sigma_{v x} := \sigma_x \circ \sigma_v$. Chứng minh $\sigma_{\mathrm{red}(v)}(u) = \sigma_v(u)$ với mỗi từ rút gọn $u$. Suy ra rằng tích có tính kết hợp, không dùng các vòng và không dùng @thm:scir-bouquet.
-2. Cho $G$ là một nhóm và $h : A \to G$. Chứng minh rằng có đúng một đồng cấu $H : \mathrm{Red}(A) \to G$ với $H(a^{+}) = h(a)$ với mỗi $a : A$.
+2. Cho $G$ là một nhóm và $h : A \to G$. Chứng minh rằng có đúng một đồng cấu $H : \mathrm{Red}(A) \to G$ sao cho $H(a^{+}) = h(a)$ với mỗi $a : A$.
 3. Phần 3 của @thm:scir-bouquet cũng chứng minh rằng tích có tính kết hợp. Trong mỗi chứng minh, phần việc chính nằm ở đâu?
 :::
 

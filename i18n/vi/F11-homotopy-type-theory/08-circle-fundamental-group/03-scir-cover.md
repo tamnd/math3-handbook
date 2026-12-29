@@ -70,7 +70,7 @@ Kiểu $L$ là các số nguyên cùng với một đường từ mỗi $z$ tớ
 ::: example ex:scir-double (Một phủ quay hai lần)
 Cho $f := \mathrm{rec}_{S^1}(\mathbf{2}, \mathrm{ua}(\mathrm{exch}))$ là họ của @ex:hits-circle-swap. Phép vận chuyển dọc theo $\mathrm{loop}$ đổi chỗ hai điểm của thớ. Theo @cor:hits-flattening-circle, không gian toàn phần của nó là $\mathrm{coeq}(\mathrm{id}_{\mathbf{2}}, \mathrm{exch})$. Kiểu này có hai điểm $\iota(0_{\mathbf{2}})$ và $\iota(1_{\mathbf{2}})$, một đường $\kappa(0_{\mathbf{2}})$ từ điểm thứ nhất tới điểm thứ hai, và một đường $\kappa(1_{\mathbf{2}})$ quay về. Hai điểm với hai đường giữa chúng tạo thành một đường tròn, như hai chiếc que của Chương 6 tạo thành một chiếc nhẫn. @exr:scir-double-circle chứng minh rằng không gian toàn phần tương đương với $S^1$.
 
-Phép chiếu thứ nhất đi một lượt quanh $S^1$ dọc theo mỗi đường trong hai đường đó. Vậy vòng $\kappa(0_{\mathbf{2}}) \bullet \kappa(1_{\mathbf{2}})$ của không gian toàn phần đi tới một vòng quay hai lần. @fig:scir-double cho thấy hình ảnh này. Đó là phủ kép $z \mapsto z^2$ của đường tròn đơn vị trong $\mathbb{C}$. Khác với $\mathrm{code}$, phủ này không co rút được, vì nó là một đường tròn.
+Phép chiếu thứ nhất đi một lượt quanh $S^1$ dọc theo mỗi đường trong hai đường đó. Vậy vòng $\kappa(0_{\mathbf{2}}) \bullet \kappa(1_{\mathbf{2}})$ của không gian toàn phần đi tới một vòng quay hai lần. @fig:scir-double cho thấy hình ảnh này. Đó là phủ hai lá $z \mapsto z^2$ của đường tròn đơn vị trong $\mathbb{C}$. Khác với $\mathrm{code}$, phủ này không co rút được, vì nó là một đường tròn.
 :::
 
 ::: figure fig:scir-double {fig=f11-scir-double width=0.8}
