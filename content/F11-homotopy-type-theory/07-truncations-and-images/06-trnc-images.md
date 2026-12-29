@@ -16,7 +16,7 @@ a type of $\mathcal{U}_{\max(i, j)}$. It comes with $h_f : A \to \mathrm{im}_n(f
 $$ \prod_{b : B} \lVert \mathrm{fib}_f(b) \rVert. $$
 :::
 
-We have $g_f \circ h_f \equiv f$ by a judgment. In words, $f$ is surjective if for each $b : B$ there merely is an $a : A$ with $f(a) = b$. The $a$ is not data. A proposition with an element is contractible, so $f$ is surjective exactly when it is $(-1)$-connected. An element of $\mathrm{im}(f)$ is a $b : B$ with a proof that $b$ is merely in the image, and a proof of a proposition adds no structure. So $\mathrm{im}(f)$ is a subtype of $B$ in the sense of @def:ntyp-subtype.
+We have $g_f \circ h_f \equiv f$ by a judgement. In words, $f$ is surjective if for each $b : B$ there merely is an $a : A$ with $f(a) = b$. The $a$ is not data. A proposition with an element is contractible, so $f$ is surjective exactly when it is $(-1)$-connected. An element of $\mathrm{im}(f)$ is a $b : B$ with a proof that $b$ is merely in the image, and a proof of a proposition adds no structure. So $\mathrm{im}(f)$ is a subtype of $B$ in the sense of @def:ntyp-subtype.
 
 The two maps have the right kinds. For the proof we need one more fact on connected maps.
 

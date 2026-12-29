@@ -12,7 +12,7 @@ Let $A : \mathcal{U}_i$ and let $n \ge -1$ be a level. The **n-truncation** of $
 1. Formation: $\lVert A \rVert_n$ is a type of $\mathcal{U}_i$.
 2. Constructors: a point $\lvert a \rvert_n : \lVert A \rVert_n$ for each $a : A$, and an element $\tau^n_A : \mathrm{isTrunc}_n(\lVert A \rVert_n)$.
 3. Induction: let $P : \lVert A \rVert_n \to \mathcal{U}_j$, for any universe $\mathcal{U}_j$, with $\sigma : \prod_{z : \lVert A \rVert_n} \mathrm{isTrunc}_n(P(z))$, and let $d : \prod_{a : A} P(\lvert a \rvert_n)$. Then there is a function $\mathrm{ind}_n(P, \sigma, d) : \prod_{z : \lVert A \rVert_n} P(z)$.
-4. Computation: $\mathrm{ind}_n(P, \sigma, d)(\lvert a \rvert_n) \equiv d(a)$ for each $a : A$, by a judgment.
+4. Computation: $\mathrm{ind}_n(P, \sigma, d)(\lvert a \rvert_n) \equiv d(a)$ for each $a : A$, by a judgement.
 
 For $n = -2$ we define $\lVert A \rVert_{-2} := \mathbf{1}$ and $\lvert a \rvert_{-2} := \star$.
 :::
@@ -68,7 +68,7 @@ The proof uses no axiom.
 ::: proof
 Case $n = -2$. Put $\lVert f \rVert_{-2} := \mathrm{id}_{\mathbf{1}}$. Then $\lVert f \rVert_{-2}(\star) \equiv \star$. Any two maps $\mathbf{1} \to \mathbf{1}$ are homotopic by induction on $\mathbf{1}$, which gives parts 1 and 2, and $\mathrm{id}_{\mathbf{1}}$ is an equivalence.
 
-Case $n \ge -1$. The type $\lVert B \rVert_n$ is an $n$-type by $\tau^n_B$. Define $\lVert f \rVert_n$ by induction for the constant family $\lVert B \rVert_n$ with $d(a) := \lvert f(a) \rvert_n$. The computation rule gives the judgment. For part 1 use induction into paths. At $\lvert a \rvert_n$ both sides compute to $\lvert a \rvert_n$, or both to $\lvert g(f(a)) \rvert_n$, and we take $\mathrm{refl}$. For part 2 let $H : f \sim f'$. At $\lvert a \rvert_n$ we need a path $\lvert f(a) \rvert_n = \lvert f'(a) \rvert_n$, and $\mathrm{ap}_{\lvert \cdot \rvert_n}(H(a))$ is one. For part 3, part 1 of @lem:eqvt-biinv-inverse gives an inverse $g$ with two homotopies. Parts 1 and 2 give $\lVert g \rVert_n \circ \lVert f \rVert_n \sim \lVert g \circ f \rVert_n \sim \lVert \mathrm{id}_A \rVert_n \sim \mathrm{id}$, and in the same way in the other order. Part 2 of @lem:eqvt-biinv-inverse gives the claim.
+Case $n \ge -1$. The type $\lVert B \rVert_n$ is an $n$-type by $\tau^n_B$. Define $\lVert f \rVert_n$ by induction for the constant family $\lVert B \rVert_n$ with $d(a) := \lvert f(a) \rvert_n$. The computation rule gives the judgement. For part 1 use induction into paths. At $\lvert a \rvert_n$ both sides compute to $\lvert a \rvert_n$, or both to $\lvert g(f(a)) \rvert_n$, and we take $\mathrm{refl}$. For part 2 let $H : f \sim f'$. At $\lvert a \rvert_n$ we need a path $\lvert f(a) \rvert_n = \lvert f'(a) \rvert_n$, and $\mathrm{ap}_{\lvert \cdot \rvert_n}(H(a))$ is one. For part 3, part 1 of @lem:eqvt-biinv-inverse gives an inverse $g$ with two homotopies. Parts 1 and 2 give $\lVert g \rVert_n \circ \lVert f \rVert_n \sim \lVert g \circ f \rVert_n \sim \lVert \mathrm{id}_A \rVert_n \sim \mathrm{id}$, and in the same way in the other order. Part 2 of @lem:eqvt-biinv-inverse gives the claim.
 :::
 
 If $A$ is already an $n$-type, the truncation changes nothing.
@@ -110,11 +110,7 @@ Let $n \ge -2$, $A : \mathcal{U}_i$ and $B : \mathcal{U}_j$. Then $\lVert A + B 
 
 The outer truncation on the right is necessary at $n = -1$. Take $A := B := \mathbf{1}$. Then $\lVert \mathbf{1} \rVert + \lVert \mathbf{1} \rVert \simeq \mathbf{2}$ by @cor:trnc-of-ntype, and $\mathbf{2}$ is not a proposition. With the outer truncation both sides are $\mathbf{1} \lor \mathbf{1}$, a contractible type. @exr:trnc-product treats products, where no outer truncation is needed.
 
-@fig:trnc-levels shows the truncations of one type at three levels. The type is the sum $X := S^1 + S^2$ of the circle and the sphere of Chapter 6. At level $-1$ one point remains, since $\lVert X \rVert_{-1}$ is a proposition with an element. At level $0$ one point remains for each part. Indeed $\lVert S^1 \rVert_0$ and $\lVert S^2 \rVert_0$ are contractible (@ex:trnc-circle-truncations and @cor:trnc-spheres). So @cor:trnc-sum, part 2 of @prop:eqvt-type-formers and @lem:trnc-functor give $\lVert X \rVert_0 \simeq \lVert \mathbf{1} + \mathbf{1} \rVert_0$. The type $\mathbf{1} + \mathbf{1}$ has decidable equality, so it is a set, and @cor:trnc-of-ntype gives $\lVert X \rVert_0 \simeq \mathbf{1} + \mathbf{1}$. At level $1$ the picture shows what topology predicts: the hole of the circle stays, and the hollow ball is filled. This chapter proves that $\lVert S^2 \rVert_1$ is contractible. It does not prove that $S^1$ is a $1$-type, which is a result of Chapter 8.
-
-::: figure fig:trnc-levels {fig=f11-trnc-levels width=0.9}
-The truncations of $X := S^1 + S^2$. On the left is $X$, a circle and a hollow ball. Then come $\lVert X \rVert_1$, where the hole of the circle stays and the ball is filled, $\lVert X \rVert_0$ with two points, and $\lVert X \rVert_{-1}$ with one point.
-:::
+@fig:trnc-levels, at the start of the chapter, shows the truncations of one type at three levels. The type is the sum $X := S^1 + S^2$ of the circle and the sphere of Chapter 6. At level $-1$ one point remains, since $\lVert X \rVert_{-1}$ is a proposition with an element. At level $0$ one point remains for each part. Indeed $\lVert S^1 \rVert_0$ and $\lVert S^2 \rVert_0$ are contractible (@ex:trnc-circle-truncations and @cor:trnc-spheres). So @cor:trnc-sum, part 2 of @prop:eqvt-type-formers and @lem:trnc-functor give $\lVert X \rVert_0 \simeq \lVert \mathbf{1} + \mathbf{1} \rVert_0$. The type $\mathbf{1} + \mathbf{1}$ has decidable equality, so it is a set, and @cor:trnc-of-ntype gives $\lVert X \rVert_0 \simeq \mathbf{1} + \mathbf{1}$. At level $1$ the picture shows what topology predicts: the hole of the circle stays, and the hollow ball is filled. This chapter proves that $\lVert S^2 \rVert_1$ is contractible. It does not prove that $S^1$ is a $1$-type, which is a result of Chapter 8.
 
 ::: check chk:trnc-n
 

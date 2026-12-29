@@ -6,13 +6,13 @@ This section adds the propositional truncation $\lVert A \rVert$ to the type the
 
 ## The rules
 
-::: definition def:trnc-propositional (Propositional truncation) {lean="none: Lean's Nonempty is a Prop with a proof irrelevant equality, so the induction rule into families of propositions in all universes and the judgment on points have no content there"}
+::: definition def:trnc-propositional (Propositional truncation) {lean="none: Lean's Nonempty is a Prop with a proof irrelevant equality, so the induction rule into families of propositions in all universes and the judgement on points have no content there"}
 Let $A : \mathcal{U}_i$. The **propositional truncation** of $A$ is a type $\lVert A \rVert$ with these rules.
 
 1. Formation: $\lVert A \rVert$ is a type of $\mathcal{U}_i$.
 2. Constructors: a point $\lvert a \rvert : \lVert A \rVert$ for each $a : A$, and an element $\tau_A : \mathrm{isProp}(\lVert A \rVert)$.
 3. Induction: let $P : \lVert A \rVert \to \mathcal{U}_j$, for any universe $\mathcal{U}_j$, with $\sigma : \prod_{z : \lVert A \rVert} \mathrm{isProp}(P(z))$, and let $d : \prod_{a : A} P(\lvert a \rvert)$. Then there is a function $\mathrm{ind}_{\lVert \cdot \rVert}(P, \sigma, d) : \prod_{z : \lVert A \rVert} P(z)$.
-4. Computation: $\mathrm{ind}_{\lVert \cdot \rVert}(P, \sigma, d)(\lvert a \rvert) \equiv d(a)$ for each $a : A$, by a judgment.
+4. Computation: $\mathrm{ind}_{\lVert \cdot \rVert}(P, \sigma, d)(\lvert a \rvert) \equiv d(a)$ for each $a : A$, by a judgement.
 
 We call $\lvert a \rvert$ the truncation of $a$, and we say that $A$ is merely inhabited if we have an element of $\lVert A \rVert$.
 :::
@@ -23,12 +23,12 @@ There is no computation rule for $\tau_A$. Its values are paths in $\lVert A \rV
 
 The most common use of the rule has a constant family.
 
-::: corollary cor:trnc-recursion (Maps into a proposition) {lean="none: Lean's Nonempty.elim does this for a Prop, whose equality is proof irrelevant, so the judgment on points has no content there"}
+::: corollary cor:trnc-recursion (Maps into a proposition) {lean="none: Lean's Nonempty.elim does this for a Prop, whose equality is proof irrelevant, so the judgement on points has no content there"}
 Let $A : \mathcal{U}_i$, let $B : \mathcal{U}_j$ be a proposition, and let $f : A \to B$. Then there is a map $\bar f : \lVert A \rVert \to B$ with $\bar f(\lvert a \rvert) \equiv f(a)$ for each $a : A$.
 :::
 
 ::: proof
-Apply @def:trnc-propositional to the constant family $P(z) := B$, with $\sigma(z)$ the given proof that $B$ is a proposition and $d := f$. The computation rule gives the judgment.
+Apply @def:trnc-propositional to the constant family $P(z) := B$, with $\sigma(z)$ the given proof that $B$ is a proposition and $d := f$. The computation rule gives the judgement.
 :::
 
 The volume takes the rules of @def:trnc-propositional as a scheme, as it does for the circle and the pushout. Two constructions from other rules are known, and we cite them without proof. The first is the hub and spoke construction, which builds $\lVert A \rVert_n$ from spheres and pushouts [@hottbook2013, Sections 6.7 and 7.3]. The second is the join construction of Rijke. It builds the image of a map, and from it the $n$-truncation for each $n \ge -1$, in a univalent universe that is closed under coequalizers [@rijke2017]. No proof in this volume uses either construction.

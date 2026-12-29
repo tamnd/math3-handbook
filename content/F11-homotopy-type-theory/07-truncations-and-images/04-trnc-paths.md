@@ -9,7 +9,7 @@ What are the paths between two points $\lvert x \rvert_{n+1}$ and $\lvert y \rve
 ::: theorem thm:trnc-paths (Paths in a truncation) {lean="none: univalence is false in Lean, and the proof needs the type of n-types to be an (n+1)-type"}
 Let $n \ge -2$, $A : \mathcal{U}_i$ and $x, y : A$. There is an equivalence
 $$ \bigl(\lvert x \rvert_{n+1} = \lvert y \rvert_{n+1}\bigr) \simeq \lVert x = y \rVert_n $$
-whose inverse sends $\lvert p \rvert_n$ to $\mathrm{ap}_{\lvert \cdot \rvert_{n+1}}(p)$ for each $p : x = y$. For $n \ge -1$ this holds by a judgment, and for $n = -2$ up to a path. The proof uses the univalence axioms for $\mathcal{U}_i$ and $\mathcal{U}_{i+1}$.
+whose inverse sends $\lvert p \rvert_n$ to $\mathrm{ap}_{\lvert \cdot \rvert_{n+1}}(p)$ for each $p : x = y$. For $n \ge -1$ this holds by a judgement, and for $n = -2$ up to a path. The proof uses the univalence axioms for $\mathcal{U}_i$ and $\mathcal{U}_{i+1}$.
 :::
 
 ::: proof
@@ -30,7 +30,7 @@ $$ \mathrm{decode}(\lvert x \rvert_{n+1}, \lvert y \rvert_{n+1}, \lvert p \rvert
 $$ \mathrm{encode}\bigl(\lvert x \rvert_{n+1}, \lvert y \rvert_{n+1}, \mathrm{ap}_{\lvert \cdot \rvert_{n+1}}(p)\bigr) = \lvert p \rvert_n. $$
 By based path induction on $p$, with $y$ free, we may take $p \equiv \mathrm{refl}_x$. Then the left side is $\mathrm{transport}(\mathrm{refl}, r(\lvert x \rvert_{n+1})) \equiv \lvert \mathrm{refl}_x \rvert_n$, and $\mathrm{refl}$ is the path.
 
-Steps 5 and 6 make $\mathrm{decode}(u, v)$ an inverse with two homotopies for $\mathrm{encode}(u, v)$. Part 2 of @lem:eqvt-biinv-inverse gives the equivalence. At $u \equiv \lvert x \rvert_{n+1}$ and $v \equiv \lvert y \rvert_{n+1}$ it is the claim, and step 4 is the judgment on $\lvert p \rvert_n$.
+Steps 5 and 6 make $\mathrm{decode}(u, v)$ an inverse with two homotopies for $\mathrm{encode}(u, v)$. Part 2 of @lem:eqvt-biinv-inverse gives the equivalence. At $u \equiv \lvert x \rvert_{n+1}$ and $v \equiv \lvert y \rvert_{n+1}$ it is the claim, and step 4 is the judgement on $\lvert p \rvert_n$.
 :::
 
 In step 6 the variable $y$ must stay free. The path $p$ goes from $x$ to $y$, and based path induction needs the end point $y$ as a variable. This is why the codes depend on two points of $T$ and not on one.
@@ -75,7 +75,7 @@ Let $-2 \le n \le m$ and $A : \mathcal{U}_i$. There is an equivalence $\lVert \l
 :::
 
 ::: proof
-For $n = -2$ both sides are $\mathbf{1}$. Let $n \ge -1$. An $n$-type is an $m$-type, by @prop:ntyp-cumulative applied $m - n$ times. So $\lVert A \rVert_n$ is an $m$-type, and induction on $\lVert A \rVert_m$ into it gives a map with $\lvert a \rvert_m \mapsto \lvert a \rvert_n$. Induction on the outer truncation gives $\alpha : \lVert \lVert A \rVert_m \rVert_n \to \lVert A \rVert_n$. In the other direction $\beta := \lVert \lvert \cdot \rvert_m \rVert_n$ sends $\lvert a \rvert_n$ to $\lvert \lvert a \rvert_m \rvert_n$. Both composites are homotopic to the identity by induction into paths. For $\beta \circ \alpha$ this takes two inductions, the inner one on $\lVert A \rVert_m$ into the paths of an $n$-type, which are $m$-types. At the points both sides agree by a judgment. Part 2 of @lem:eqvt-biinv-inverse gives the equivalence.
+For $n = -2$ both sides are $\mathbf{1}$. Let $n \ge -1$. An $n$-type is an $m$-type, by @prop:ntyp-cumulative applied $m - n$ times. So $\lVert A \rVert_n$ is an $m$-type, and induction on $\lVert A \rVert_m$ into it gives a map with $\lvert a \rvert_m \mapsto \lvert a \rvert_n$. Induction on the outer truncation gives $\alpha : \lVert \lVert A \rVert_m \rVert_n \to \lVert A \rVert_n$. In the other direction $\beta := \lVert \lvert \cdot \rvert_m \rVert_n$ sends $\lvert a \rvert_n$ to $\lvert \lvert a \rvert_m \rvert_n$. Both composites are homotopic to the identity by induction into paths. For $\beta \circ \alpha$ this takes two inductions, the inner one on $\lVert A \rVert_m$ into the paths of an $n$-type, which are $m$-types. At the points both sides agree by a judgement. Part 2 of @lem:eqvt-biinv-inverse gives the equivalence.
 :::
 
 ::: corollary cor:trnc-homotopy-groups (Truncation keeps low homotopy groups) {lean="none: univalence is false in Lean, and the proof needs thm:trnc-paths"}

@@ -26,13 +26,7 @@ This part uses function extensionality for $\mathcal{U}_{\max(i, j)}$.
 :::
 
 ::: proof
-Part 1. Each $P(x)$ is a proposition, so it is a set by @prop:ntyp-cumulative. Induction into the set family $P$ (@def:trnc-n) reduces the claim to a section of $P'(z) := P(\lvert z \rvert_0)$ over the coequalizer, with the value $d(a)$ at $\iota(a)$. The coequalizer is the pushout of $A \leftarrow E + E \rightarrow E$, with the maps $[\pi_1, \pi_2]$ and $\nabla$. Apply the induction of @def:hits-pushout to $P'$, with these data:
-
-1. at $\mathrm{inl}(a) \equiv \iota(a)$ the value $d(a)$;
-2. at $\mathrm{inr}(e)$ the value $\mathrm{transport}^{P'}(\mathrm{glue}(\mathrm{inl}(e)), d(\pi_1(e)))$;
-3. over each $\mathrm{glue}(w)$ a dependent path, that is, a path in a type $P'(\mathrm{inr}(\nabla(w)))$.
-
-The last one exists, since the type is a proposition. Both computation rules are judgments, so $s([a]) \equiv d(a)$.
+Part 1. Each $P(x)$ is a proposition, so it is a set by @prop:ntyp-cumulative. Induction into the set family $P$ (@def:trnc-n) reduces the claim to a section of $P'(z) := P(\lvert z \rvert_0)$ over the coequalizer, with the value $d(a)$ at $\iota(a)$. Apply @cor:hits-coequalizer-induction to $P'$, with $b := d$. For each $e : E$ it needs a path over $\kappa(e)$, that is, a path between two elements of a type $P'(\iota(\pi_2(e)))$. One exists, since this type is a proposition. The section $s$ that we get has $s([a]) \equiv d(a)$, since both computation rules are judgements.
 
 Part 2. The map $s \mapsto s \circ \lvert \cdot \rvert_0$ is an equivalence $(A / R \to Y) \simeq (\mathrm{coeq}(\pi_1, \pi_2) \to Y)$ by part 2 of @prop:trnc-universal, since $Y$ is a set. Follow it by the equivalence of @prop:hits-coequalizer-universal. The composite sends $t$ to $(t \circ [\cdot], \lambda e.\, \mathrm{ap}_{t \circ \lvert \cdot \rvert_0}(\kappa(e)))$. Part 3 of @prop:pths-ap-laws gives $\mathrm{ap}_{t \circ \lvert \cdot \rvert_0}(\kappa(e)) = \mathrm{ap}_t(q(e))$. Function extensionality turns these paths into a homotopy between the composite and the map $t \mapsto (t \circ [\cdot], \lambda e.\, \mathrm{ap}_t(q(e)))$. So this map is an equivalence, by @lem:eqvt-homotopic-equivalence. Last, part 4 of @cor:uafe-universal-dependent, used three times, curries $\prod_{e : E}$ into $\prod_{a, b : A} \prod_{r : R(a, b)}$.
 :::
@@ -41,7 +35,7 @@ In words: a map from $A / R$ into a set is a map $h$ on $A$ that respects $R$. T
 
 ## Effectiveness
 
-Part 2 gives a map $A / R \to Y$ from $h$ and a proof that $h$ respects $R$. We write $\bar h$ for it. By the equivalence, $\bar h \circ [\cdot] = h$, so there is a path $\bar h([a]) = h(a)$ for each $a$. It is a path and not a judgment, and the next proof uses only this path.
+Part 2 gives a map $A / R \to Y$ from $h$ and a proof that $h$ respects $R$. We write $\bar h$ for it. By the equivalence, $\bar h \circ [\cdot] = h$, so there is a path $\bar h([a]) = h(a)$ for each $a$. It is a path and not a judgement, and the next proof uses only this path.
 
 ::: theorem thm:trnc-quotient-effective (Quotients are effective) {lean="none: Lean's Quotient.exact proves this for its kernel quotient with propext, and univalence, which the proof here needs, is false in Lean"}
 Let $A : \mathcal{U}_i$ and let $R : A \to A \to \mathcal{U}_i$ be a family of propositions with data
