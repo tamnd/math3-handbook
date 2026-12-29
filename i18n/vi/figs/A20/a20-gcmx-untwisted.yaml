@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-gcmx-untwisted.py in Vietnamese.
+alt:
+  a20-gcmx-untwisted: "Mười sơ đồ afin xếp thành hai cột, mỗi đỉnh có nhãn của nó ở bên cạnh, đỉnh 0 được vẽ rỗng. Cột trái: A_1^(1), hai đỉnh với một nét đôi và mũi tên ở cả hai đầu; A_l^(1), một chu trình với mọi nhãn bằng 1; B_l^(1), một chỗ rẽ nhánh ở bên trái và một nét đôi có mũi tên ở đầu bên phải, các nhãn 1, 1 rồi đến các số 2; C_l^(1), một đường đi với nét đôi ở hai đầu có các mũi tên hướng vào trong, các nhãn 1, 2, ..., 2, 1; D_l^(1), chỗ rẽ nhánh ở cả hai đầu, nhãn 1 tại bốn đầu mút và nhãn 2 ở bên trong. Cột phải: G_2^(1) với các nhãn 1, 2, 3 dọc theo đường đi; F_4^(1) với các nhãn 1, 2, 3, 4, 2; E_6^(1), E_7^(1) và E_8^(1), với các nhãn lớn nhất 3, 4 và 6 tại đỉnh rẽ nhánh."

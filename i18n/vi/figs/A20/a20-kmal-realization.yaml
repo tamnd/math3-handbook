@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-kmal-realization.py in Vietnamese.
+alt:
+  a20-kmal-realization: "Hai hình vẽ một không gian có chiều 3. Bên trái là không gian h: một mặt phẳng tô bóng chứa các mũi tên của các đối nghiệm alpha 1 và alpha 2 có dấu mũ ngược, hai mũi tên này chỉ gần như ngược hướng nhau, cùng mũi tên ngắn K, tổng của chúng, chỉ thẳng lên trên; mũi tên 2d đi ra khỏi mặt phẳng, và một đường đứt nét nối đầu mũi tên này với mặt phẳng. Bên phải là không gian đối ngẫu: các mũi tên alpha 1 và alpha 2 dọc theo hai trục, mũi tên delta, tổng của chúng, và một đường thẳng đi qua delta, gồm các dạng triệt tiêu trên cả hai đối nghiệm."

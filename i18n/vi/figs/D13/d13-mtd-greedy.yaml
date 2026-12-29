@@ -1,0 +1,5 @@
+# The labels of figs/D13/d13-mtd-greedy.py in Vietnamese.
+'(a)~the weights': '(a)~các trọng số'
+'(b)~the greedy tree, weight 23': '(b)~cây tham lam, trọng số 23'
+alt:
+  d13-mtd-greedy: "Hai ô với cùng một đồ thị năm đỉnh: hai đỉnh ở dưới cùng, một đỉnh ở phía trên bên phải, một đỉnh ở trên cùng và một đỉnh ở phía trên bên trái. Bảy cạnh mang các trọng số 8 (từ đỉnh dưới bên trái đến đỉnh trên cùng), 7 (cạnh dưới cùng), 6 (từ đỉnh dưới bên phải đến đỉnh trên cùng), 5 (từ đỉnh trên bên phải đến đỉnh trên cùng), 4 (từ đỉnh dưới bên phải đến đỉnh trên bên phải), 3 (từ đỉnh trên cùng đến đỉnh trên bên trái) và 2 (từ đỉnh trên bên trái đến đỉnh dưới bên trái). Bên trái: mọi cạnh được vẽ như nhau. Bên phải: các cạnh 8, 7, 5 và 3 được vẽ đậm và tạo thành một cây khung, còn các cạnh 6, 4 và 2 được vẽ nét đứt."

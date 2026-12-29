@@ -1,0 +1,10 @@
+key: breiner2014
+type: thesis
+authors: [Spencer Breiner]
+title: Scheme representation for first-order logic
+school: Carnegie Mellon University
+year: 2014
+url: https://arxiv.org/abs/1402.2600
+arxiv: "1402.2600"
+open: true
+note: The PhD thesis, on the arXiv since February 2014. It builds a spectrum of a first-order theory. Lemma 4.1.2 on page 113 says that the product of a topos F with the Sierpiński topos is the arrow category of F.

@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-scir-spiral.py in Vietnamese.
+'$\mathrm{base}$': '$\mathrm{base}$'
+'$\mathrm{code}$': '$\mathrm{code}$'
+alt:
+  f11-scir-spiral: "Hình elip ở dưới cùng là đường tròn, với điểm base ở bên phải. Phía trên nó, một đường xoắn ốc quay một lượt cho mỗi tầng. Một đường thẳng đứng nét đứt đi lên từ base và gặp đường xoắn ốc tại bốn điểm mang tên âm 1, 0, 1 và 2. Đoạn của đường xoắn ốc từ 0 lên 1 được tô màu và có một mũi tên: đó là đường nâng của loop."

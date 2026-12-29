@@ -1,0 +1,3 @@
+# The labels of figs/F10/f10-eftp-graph-model.py in Vietnamese.
+alt:
+  f10-eftp-graph-model: "Bên trái: một hộp chứa phần tử a = {13, 85} và hai quy tắc của nó: 13 = cp(1, 3) nói rằng nếu e_1 = {0} nằm trong đầu vào thì 3 nằm trong đầu ra; 85 = cp(5, 7) nói rằng nếu e_5 = {0, 2} nằm trong đầu vào thì 7 nằm trong đầu ra. Bên phải: hai dòng. Đầu vào {0, 2} cho đầu ra {3, 7}, vì cả hai quy tắc đều được dùng. Đầu vào {0} cho đầu ra {3}, vì chỉ có quy tắc thứ nhất được dùng."
