@@ -31,13 +31,13 @@ $$ V \le e^{-(E - 1)^2 / 2} . $$
 
 The word $B_2$ gives $V = 0.471627383941457$ by step 1, and the bound is $e^{-(E-1)^2/2} = 0.636285797827559$. So the round accepts, and $\lvert Z \rvert = E$. The density $\varphi$ is even, so a fair sign that is independent of $\lvert Z \rvert$ turns the half-normal law into $\mathcal{N}(0, 1)$.
 
-Three words gave one normal value. Other seeds need more words. With the seed $2027$ the first round gives $E = 0.428036614650994$ and $V = 0.880$, above the bound $0.849$, so the sampler throws $E$ away and starts again with the next two words. By @thm:rejection-correct the number of rounds is geometric with the mean $M$. Each round uses two words and the sign uses one, so a normal value costs $2M + 1 = 3.63$ words on average.
+With the seed $2027$ the first round gives $E = 0.428036614650994$ and $V = 0.880$, above the bound $0.849$, so the sampler throws $E$ away and starts again with the next two words. By @thm:rejection-correct the number of rounds is geometric with the mean $M$. Each round uses two words and the sign uses one, so a normal value costs $2M + 1 = 3.63$ words on average.
 
-Each step is exact: if the words are independent and uniform on $\{0, 1, \dots, 2^{64} - 1\}$, then $Z$ has exactly the law $\mathcal{N}(0, 1)$. Two questions stay open. The words come from a deterministic program, so in what sense are they independent and uniform? And $U$ takes only $2^{53}$ values, so how far is its law from the uniform law on $(0, 1)$? @sec:rvgn-uniform answers both questions as far as mathematics can.
+Each step is exact: if the words are independent and uniform, then $Z$ has exactly the law $\mathcal{N}(0, 1)$. Two questions stay open. In what sense are the words of a deterministic program independent and uniform? And how far is the law of $U$, with only $2^{53}$ values, from the uniform law? @sec:rvgn-uniform answers both as far as mathematics can.
 
 ## Four methods and their cost
 
-There are many routes from words to normal values. The table compares four of them, each run for $10^6$ values from SplitMix64 with the seed $2026$. The code is the Go package examples/C13/rng. The time is the best of five runs on our test machine, a shared server with six cores. Its load average was about 34 during the runs, so the times are rough.
+There are many routes from words to normal values. The table compares four of them, each run for $10^6$ values from SplitMix64 with the seed $2026$, with the Go package examples/C13/rng. The time is the best of five runs on our test machine, which had a heavy load, so the times are rough.
 
 The last column tests the values. Cut the line into 50 intervals of normal probability $\frac{1}{50}$ each, count the values in each interval, and compute the chi-squared statistic $X^2$ of P1 (@def:sim-chi-squared). For independent normal values, $X^2$ has the mean $49$ (@prop:sim-chi-squared-mean), and a value above $124.86$ has the probability $1.5 \cdot 10^{-8}$.
 
@@ -48,18 +48,11 @@ The last column tests the values. Cut the line into 50 intervals of normal proba
 | ziggurat with 128 layers | @sec:rvgn-ziggurat | $25.3$ ns | $44.72$ |
 | inversion by bisection | @sec:rvgn-inverse | $1700.3$ ns | $46.72$ |
 
-All four methods pass the test. Inversion by bisection is about 67 times slower than the ziggurat, because it evaluates the normal distribution function 47 times for each value. The ziggurat and the method of Box and Muller cost about the same here. In about $97\%$ of the cases our ziggurat uses three words, a table look-up and one comparison, with no exponential and no logarithm. @sec:rvgn-ziggurat proves this rate. The method of Box and Muller needs a logarithm, a square root, a cosine and a sine for each pair of values. @fig:rvgn-opening shows the chain of this section and the histograms of three of the methods.
+All four methods pass the test. Bisection is about 67 times slower than the ziggurat, since it evaluates the normal distribution function 47 times per value. In about $97\%$ of the cases our ziggurat uses three words, a table look-up and one comparison (@sec:rvgn-ziggurat). @fig:rvgn-opening shows the chain of this section and the histograms of three of the methods.
 
 ## The plan of the chapter
 
-The chapter follows the chain from the bits to the objects.
-
-1. @sec:rvgn-uniform turns words into uniform numbers, and it studies the generators that make the words.
-2. @sec:rvgn-inverse, @sec:rvgn-rejection, @sec:rvgn-ratio-uniforms and @sec:rvgn-ziggurat turn uniform numbers into numbers with a given law, by inversion, by rejection with a squeeze, by the ratio of uniforms and by the ziggurat.
-3. @sec:rvgn-gamma-vectors samples the gamma law, Gaussian vectors and uniform points on a sphere.
-4. @sec:rvgn-combinatorial samples permutations, subsets of a stream and the Poisson process.
-5. @sec:rvgn-next tests generators, and it says what the theory assumes.
-
+The chapter follows the chain from the bits to the objects. @sec:rvgn-uniform makes uniform numbers and studies their generators. @sec:rvgn-inverse to @sec:rvgn-ziggurat sample laws on the line by inversion, rejection, the ratio of uniforms and the ziggurat. @sec:rvgn-gamma-vectors and @sec:rvgn-combinatorial sample gamma laws, vectors, spheres, permutations, subsets and Poisson processes. @sec:rvgn-next tests generators.
 Every algorithm of the chapter is in examples/C13/rng, with tests that use fixed seeds.
 
 ::: check chk:rvgn-opening

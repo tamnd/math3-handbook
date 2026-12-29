@@ -31,23 +31,7 @@ $$ \frac{1 / (2 \varphi(0))}{2 \sqrt{2/e}} = 0.7305705913 . $$
 The test $(u, v) \in C_h$ reads $u^2 \le e^{-v^2/(2u^2)}$, that is $v^2 \le -4 u^2 \log u$. Our program drew $10^6$ samples from the seed $51$ and needed $1.36923 \pm 0.00071$ rounds per sample, so the rate of acceptance was $0.73034 \pm 0.00038$.
 :::
 
-```go file=examples/C13/rng/ratio.go region=ratio
-// NormalRatio samples the standard normal law by the ratio of uniforms.
-// The point (u, v) is uniform in (0, 1] x [-b, b] with b = sqrt(2/e), and
-// it lies in C_h for h(x) = exp(-x^2/2) when v^2 <= -4 u^2 log u. It
-// returns v/u and the number of rounds.
-func NormalRatio(s Source) (float64, int) {
-    rounds := 0
-    for {
-        rounds++
-        u := UniformPos(s)
-        v := RatioB * (2*Uniform(s) - 1)
-        if v*v <= -4*u*u*math.Log(u) {
-            return v / u, rounds
-        }
-    }
-}
-```
+The function NormalRatio of ratio.go implements the example.
 
 ::: figure fig:rvgn-ratio {fig=c13-rvgn-ratio-region width=0.6}
 The region $C_h$ for $h(x) = e^{-x^2/2}$, bounded by the curves $v = \pm 2u \sqrt{-\log u}$, inside the rectangle $(0, 1] \times [-\sqrt{2/e}, \sqrt{2/e}]$. The region fills the share $0.7306$ of the rectangle. The rays from the origin are the lines $v/u = x$ for $x = \pm 1, \pm 2$: a point on such a ray returns the value $x$.

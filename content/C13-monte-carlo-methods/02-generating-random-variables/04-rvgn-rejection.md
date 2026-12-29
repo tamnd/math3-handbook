@@ -2,7 +2,7 @@
 title: Rejection with a squeeze
 ---
 
-The [[rejection-sampler|rejection sampler]] of P1 (@def:rejection-sampler) needs a density $g$ that we can sample and a constant $M$ with $f \le M g$, as in @eq:sim-envelope. Each round draws $Y$ with the density $g$ and an independent uniform $V$, and it accepts $Y$ when $V M g(Y) \le f(Y)$. By @thm:rejection-correct the output has the density $f$, and the number $N$ of rounds is geometric with the mean $M$. @sec:rvgn-opening used it for the half-normal law, with $g(x) = e^{-x}$ and $M = 1.3154892470$. This section makes rejection cheaper, and then it builds an envelope for a whole class of densities.
+The [[rejection-sampler|rejection sampler]] of P1 (@def:rejection-sampler) needs a density $g$ that we can sample and a constant $M$ with $f \le M g$, as in @eq:sim-envelope. A round accepts $Y \sim g$ when $V M g(Y) \le f(Y)$ for a uniform $V$. By @thm:rejection-correct the output has the density $f$, and the number $N$ of rounds is geometric with the mean $M$. This section makes rejection cheaper, and then it builds an envelope for a whole class of densities.
 
 ## The squeeze
 
@@ -33,28 +33,7 @@ So a squeeze should hold as much area as it can. The best squeeze $s = f$ gives 
 In @sec:rvgn-opening the test was $V \le e^{-t}$ with $t = (Y - 1)^2 / 2$. Since $e^{-t} \ge 1 - t$, the test $V \le 1 - t$ accepts without the exponential. In the terms of @def:rvgn-squeeze the squeeze is $s(y) = M e^{-y} \max(0, 1 - (y - 1)^2 / 2)$. A numerical integral gives $\int s = 0.9417871451$. So the squeeze decides a round with the probability $\int s / M = 0.7159$, and the sampler evaluates the exponential $M - \int s = 0.3737021019$ times per sample on average, instead of $M = 1.3155$ times. Our program, with $10^6$ samples from the seed $41$, measured $1.31596 \pm 0.00064$ rounds and $0.37433 \pm 0.00069$ evaluations per sample.
 :::
 
-```go file=examples/C13/rng/rejection.go region=squeeze
-// HalfNormalSqueeze samples the half-normal law by rejection from the
-// exponential law. A proposal y is accepted when V <= exp(-(y-1)^2/2).
-// The squeeze 1 - (y-1)^2/2 <= exp(-(y-1)^2/2) accepts most proposals
-// without the exponential. It returns the sample, the number of rounds and
-// the number of evaluations of the exponential.
-func HalfNormalSqueeze(s Source) (x float64, rounds, evals int) {
-    for {
-        rounds++
-        y := Exponential(s)
-        v := Uniform(s)
-        t := (y - 1) * (y - 1) / 2
-        if v <= 1-t {
-            return y, rounds, evals
-        }
-        evals++
-        if v <= math.Exp(-t) {
-            return y, rounds, evals
-        }
-    }
-}
-```
+The function HalfNormalSqueeze of rejection.go implements the example.
 
 ::: figure fig:rvgn-squeeze {fig=c13-rvgn-squeeze width=0.8}
 The half-normal density $f$, the envelope $M e^{-x}$ and the squeeze $s$ of @ex:rvgn-half-normal-squeeze on $[0, 4]$. A proposal under $s$ is accepted at once. A proposal between $s$ and $f$ needs the exponential and is accepted. A proposal between $f$ and the envelope is rejected. The three areas are $0.9418$, $0.0582$ and $0.3155$.

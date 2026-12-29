@@ -24,7 +24,7 @@ L'Ecuyer and Simard collect many such tests in the library TestU01, with predefi
 
 ## What comes next
 
-So the theory of this volume rests on a model: exact independent uniforms, and samplers that are exact under that model. This chapter proved the second half for every sampler that we use. The first half is an assumption, and @prop:rvgn-float-uniform measures its cost in rounding. Two habits protect a computation: use a generator that passes the batteries, and repeat an important result with a second generator of a different design.
+The theory of this volume assumes exact independent uniforms, and this chapter proved that our samplers are exact under that assumption. @prop:rvgn-float-uniform measures the cost of rounding. Two habits protect a computation: use a generator that passes the batteries, and repeat an important result with a second generator of a different design.
 
 Chapter 3 takes the samplers as given and makes the estimates more precise for the same number of samples. The use of random bits inside algorithms, for example for hashing and for primality tests, belongs to the volume on randomized algorithms.
 

@@ -2,7 +2,7 @@
 title: Permutations, subsets and Poisson points
 ---
 
-Some targets are not numbers. A test may need a random order of $n$ items, a random sample of $k$ records from a long file, or the random times of a Poisson process. Each has a short exact method, and each method has a wrong variant that looks right.
+Some targets are not numbers. A test may need a random order of $n$ items, a random sample of $k$ records from a long file, or the random times of a Poisson process. Each has a short exact method.
 
 ## Random integers and shuffles
 
@@ -34,7 +34,7 @@ func Shuffle(s Source, a []int) int {
 ```
 
 ::: pitfall pit:rvgn-naive-shuffle (Swapping with any position)
-A common variant swaps $a_i$ with $a_J$ for $J$ uniform on all of $\{0, \dots, n - 1\}$, at every step $i = 0, \dots, n - 1$. It has $n^n$ equally likely tuples. For $n = 3$ these are $27$ tuples for $6$ orders, and $27$ is not a multiple of $6$, so the orders cannot be equally likely. The same count condemns $B \bmod n$ without the rejection step of Below when $n$ does not divide $2^{64}$.
+A common variant swaps $a_i$ with $a_J$ for $J$ uniform on all of $\{0, \dots, n - 1\}$, at every step $i = 0, \dots, n - 1$. It has $n^n$ equally likely tuples. For $n = 3$ these are $27$ tuples for $6$ orders, and $27$ is not a multiple of $6$, so the orders cannot be equally likely.
 :::
 
 ## Reservoir sampling
@@ -57,27 +57,7 @@ Item $x_t$ replaces an item with the probability $k / (t + 1)$, and the sum over
 
 The count is $k (H_n - H_k)$ with the harmonic numbers $H_n$, close to $k \log(n / k)$. For $n = 10^6$ and $k = 10$ it is $114.6376$, against $k \log(n/k) = 115.1293$. Vitter calls this method Algorithm R and gives faster methods that skip items [@vitter1985].
 
-```go file=examples/C13/rng/shuffle.go region=reservoir
-// Reservoir returns a uniform k-subset of the stream 0, 1, ..., n-1, seen
-// once in order (Algorithm R in Vitter (1985)), and the number of
-// replacements in the reservoir.
-func Reservoir(s Source, n, k int) ([]int, int) {
-    r := make([]int, 0, k)
-    repl := 0
-    for t := 0; t < n; t++ {
-        if t < k {
-            r = append(r, t)
-            continue
-        }
-        j := int(Below(s, uint64(t+1))) // uniform on 0..t
-        if j < k {
-            r[j] = t
-            repl++
-        }
-    }
-    return r, repl
-}
-```
+The function Reservoir of shuffle.go implements the method.
 
 ## Poisson processes on a line
 

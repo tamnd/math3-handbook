@@ -18,18 +18,7 @@ $$ F(x) = \frac12 + \frac{\arctan x}{\psi} , \qquad F^{-1}(u) = \tan\big( \psi (
 and $F^{-1}(0.9) = 3.0777$. P1 found the same map in @prop:cl-cauchy-tangent. The code writes math.Pi for $\psi$.
 :::
 
-```go file=examples/C13/rng/inverse.go region=inversion
-// Exponential returns -log(1 - U), a sample of the exponential law with
-// mean 1. Since 1 - U >= 2^-53, the value is at most 53 log 2 < 36.74.
-func Exponential(s Source) float64 {
-    return -math.Log(1 - Uniform(s))
-}
-
-// Cauchy returns tan(pi (U - 1/2)), a sample of the standard Cauchy law.
-func Cauchy(s Source) float64 {
-    return math.Tan(math.Pi * (Uniform(s) - 0.5))
-}
-```
+The functions Exponential and Cauchy of inverse.go implement both maps.
 
 ## Discrete laws and the cost of a search
 
@@ -48,20 +37,7 @@ $$ 1 + \mathbb{E} X - \frac{1}{m} \sum_{j=0}^{m-1} g_j \le 1 + \frac{n - 1}{m} .
 
 For the [[poisson-distribution|Poisson law]] with the mean $100$ the sequential search makes $101$ comparisons on average. Our program found $100.9896 \pm 0.0100$ with $10^6$ draws from the seed $32$; here and below, $\pm$ gives one standard error. We cut the law at $n = 250$ values and put $F(249) = 1$. This changes the law by the mass beyond $249$, which is $1.9 \cdot 10^{-36}$. A guide table with $m = 100$ cells needs exactly $2.000000$ comparisons on average, against the bound $3.49$ of part 2. With $m = 250$ cells the mean is $1.404000$, against the bound $1.996$. The program measured $1.9926 \pm 0.0074$ and $1.4014 \pm 0.0045$ from the seed $31$. The cost of the table is $m$ numbers of memory, built once. P1 builds the alias table for the same purpose (@sec:sim-discrete).
 
-```go file=examples/C13/rng/inverse.go region=search
-// SequentialSearch returns the least k >= 0 with u <= p(0) + ... + p(k),
-// and the number of comparisons of u with a partial sum, which is k + 1.
-func SequentialSearch(u float64, p func(int) float64) (k, comparisons int) {
-    sum := p(0)
-    comparisons = 1
-    for u > sum {
-        k++
-        sum += p(k)
-        comparisons++
-    }
-    return k, comparisons
-}
-```
+The functions SequentialSearch and Guide.Sample of inverse.go implement both searches.
 
 ## Inversion by a numerical solver
 

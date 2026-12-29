@@ -2,7 +2,7 @@
 title: Composition and the ziggurat
 ---
 
-Rejection is fast when the envelope hugs the density. Marsaglia and Tsang build such an envelope for a decreasing density from many thin rectangles of equal area [@marsaglia2000]. The stack of rectangles looks like a stepped temple, a ziggurat. A round picks a rectangle, picks a point in it, and in most rounds accepts the point after one comparison. We first need a way to sample a mixture.
+Marsaglia and Tsang build a tight envelope for a decreasing density from many thin rectangles of equal area [@marsaglia2000]. The stack of rectangles looks like a stepped temple, a ziggurat. A round picks a rectangle and a point in it, and in most rounds one comparison accepts the point.
 
 ## Composition
 
@@ -32,8 +32,6 @@ So the layer $L_i = [0, x_i] \times [f(x_i), f(x_{i-1})]$ for $i \ge 1$ has the 
 ::: theorem thm:rvgn-ziggurat (The ziggurat is exact) {lean="none: planned for Math3/C13/Ch02Sampling.lean, which is not written yet"}
 Under @eq:rvgn-ziggurat-layers the ziggurat method returns $X$ with the density $f / \int_0^\infty f$ on $[0, \infty)$. The number of rounds is geometric with the mean $M = N v / \int_0^\infty f$.
 :::
-
-The ziggurat is one rejection sampler. Its proposal is a mixture, and composition samples it. The test $X < x_{I-1}$ is a squeeze.
 
 ::: proof
 Plan: a round draws a point $P$ uniform on the union $Z$ of the layers; it returns $X$ exactly when $P$ lies under the graph of $f$; this makes the round a round of a rejection sampler; @thm:rejection-correct then gives the law and the cost.
@@ -66,7 +64,7 @@ Check the top layer by hand: $x_1 (1 - f(x_1)) = 0.738369 \cdot 0.238598 = 0.176
 The ziggurat with $N = 8$ layers for $f(x) = e^{-x^2/2}$. Each layer and the base have the area $v = 0.17617$. The light part of a layer lies left of $x_{i-1}$ and under the curve, so a point there is accepted at once. The base is the rectangle $[0, r] \times [0, f(r)]$ with the tail beyond $r = 2.3384$.
 :::
 
-Marsaglia and Tsang use $N = 128$ for the normal law. Our code gives $r = 3.442619855896652$ and $v = 0.009912563035336455$. Their paper prints $r = 3.442619855899$ and $v = 9.91256303526217 \cdot 10^{-3}$, which agree with ours to within $3 \cdot 10^{-12}$ and $10^{-13}$. The paper gives the efficiency $98.78\%$, and we find $1/M = 0.987789$. A round accepts at once with the probability $0.972440$. For $N = 256$ we find $r = 3.654152885361009$ against their $3.6541528853610088$, and $1/M = 0.993322$ against their $99.33\%$. The test file checks these values.
+Marsaglia and Tsang use $N = 128$ for the normal law. Our code gives $r = 3.442619855896652$ and $v = 0.009912563035336455$. Their paper prints $r = 3.442619855899$ and $v = 9.91256303526217 \cdot 10^{-3}$, which agree with ours to within $3 \cdot 10^{-12}$ and $10^{-13}$. The paper gives the efficiency $98.78\%$, and we find $1/M = 0.987789$. A round accepts at once with the probability $0.972440$. The test file checks these values.
 
 ```go file=examples/C13/rng/ziggurat.go region=sample
 // HalfNormal samples the density proportional to exp(-x^2/2) on [0, inf).

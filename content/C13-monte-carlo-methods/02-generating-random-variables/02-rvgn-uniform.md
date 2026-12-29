@@ -113,7 +113,7 @@ $$ \lambda(T_t) = \int_0^t \frac{(t - s)^{d-1}}{(d - 1)!} \, ds = \frac{t^d}{d!}
 The $2^d$ orthants meet only on the coordinate hyperplanes, which have measure zero, so $\lambda(K_t) = 2^d t^d / d!$. For $t = (d! \, m)^{1/d}$ this is $2^d m$, and @lem:rvgn-minkowski gives a nonzero $c \in \Lambda \cap K_t$. With part 1, the number of hyperplanes is at most $\sum_i \lvert c_i \rvert - 1 \le (d! \, m)^{1/d} - 1$.
 :::
 
-The theorem bounds the number of hyperplanes for every multiplier. For $m = 2^{31} - 1$ and $d = 3$ the bound is $(6 m)^{1/3} = 2344.37$. Our search finds that the multiplier $16807$ needs only $764$ planes, with $c = (90, -44, 631)$. For an increment $b \ne 0$ we get $x_{k+i} \equiv a^i x_k + b (1 + a + \dots + a^{i-1}) \pmod m$. So $c \cdot P_k$ lies in $e/m + \mathbb{Z}$ for an integer $e$ that does not depend on $k$, and the points lie on at most $\sum_i \lvert c_i \rvert$ shifted hyperplanes.
+The theorem bounds the number of hyperplanes for every multiplier. For $m = 2^{31} - 1$ and $d = 3$ the bound is $(6 m)^{1/3} = 2344.37$. For an increment $b \ne 0$, $c \cdot P_k$ lies in $e/m + \mathbb{Z}$ for an integer $e$ that does not depend on $k$, so the points lie on at most $\sum_i \lvert c_i \rvert$ shifted hyperplanes.
 
 ::: example ex:rvgn-randu (RANDU lies on 15 planes)
 RANDU (P1, @alg:randu) has $m = 2^{31}$ and $a = 65539 = 2^{16} + 3$. Then $a^2 = 2^{32} + 6 \cdot 2^{16} + 9 \equiv 6 a - 9 \pmod{2^{31}}$, so $c = (9, -6, 1)$ satisfies @eq:rvgn-lattice-congruence. P1 found from this the 15 planes of @eq:sim-randu-planes. @thm:rvgn-lcg-lattice gives the same count: $\sum_i \lvert c_i \rvert - 1 = 15$, namely
