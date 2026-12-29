@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-ocx-dismantle.py in Vietnamese.
+alt:
+  d13-ocx-dismantle: "Bốn hình của một tập sắp thứ tự, từ trái sang phải. Hình thứ nhất có sáu phần tử: a và b ở dưới, c và d ở giữa, e và f ở trên. Các đường nối a và b với c và d, c và d với e, và d với f. Phần tử f được đánh dấu. Hình thứ hai không có f và đánh dấu c. Hình thứ ba không có f và c và đánh dấu a. Hình thứ tư không có f, c và a, nên nó có b, d và e trên một xích, và đánh dấu b."

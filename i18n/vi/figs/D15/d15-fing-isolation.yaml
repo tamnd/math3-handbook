@@ -1,0 +1,4 @@
+# The labels of figs/D15/d15-fing-isolation.py in Vietnamese.
+'$\text{least weight}$': '$\text{trọng số nhỏ nhất}$'
+alt:
+  d15-fing-isolation: "Một hình vẽ với trọng số w của cạnh u1 v1 từ 1 đến 18 trên trục ngang và trọng số nhỏ nhất trên trục đứng. Một đường đi lên từ 8 đến 25 cho thấy trọng số nhỏ nhất 7 + w của một cặp ghép có cạnh này. Một đường nằm ngang nét đứt ở độ cao 18 cho thấy trọng số nhỏ nhất của một cặp ghép không có nó. Hai đường cắt nhau tại w = 11, được khoanh tròn. Một chấm trên đường đi lên tại w = 3, độ cao 10, đánh dấu trọng số thật."

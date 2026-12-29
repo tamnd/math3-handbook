@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-fing-circuit.py in Vietnamese.
+alt:
+  d15-fing-circuit: "Một mạch vẽ từ dưới lên trên. Ở dưới cùng là các đầu vào x và y. Mỗi đầu vào nối tới một cổng cộng ở bên trái và một cổng trừ ở bên phải. Hai cổng này nối tới một cổng nhân ở giữa, và một cổng nhân thứ hai ở trên cùng lấy cổng giữa hai lần, bằng hai dây cong. Mỗi cổng cho thấy phép toán của nó, và bên cạnh là giá trị của nó theo môđun 11 tại x = 3 và y = 5: 3 cho x, 5 cho y, 8 cho cổng cộng, 9 cho cổng trừ, 6 cho tích ở giữa và 3 cho cổng trên cùng."

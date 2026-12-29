@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/C17-convex-analysis/99-back/02-c17-where-next.md
-source_hash: "2da05dbd"
+source_hash: "aa21e8ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,6 @@ Mỗi cuốn sách sau đây bao quát một phần nội dung của cuốn này
 - H. H. Bauschke và P. L. Combettes, *Convex Analysis and Monotone Operator Theory in Hilbert Spaces*, đi tiếp Chương 5, với nhiều phương pháp tách và chứng minh của chúng.
 - Yu. Nesterov, *Lectures on Convex Optimization*, trình bày cả hai mặt của chủ đề: các phương pháp cấp một với các cận dưới của chúng và các hàm chắn tự tương hợp của Chương 11.
 - A. Ben-Tal và A. Nemirovski, *Lectures on Modern Convex Optimization*, dùng nhiều ví dụ từ kỹ thuật để cho thấy những bài toán nào là quy hoạch nón, và đi tiếp Chương 8 với các bài toán mà dữ liệu không được biết chính xác.
-- J. Renegar, *A Mathematical View of Interior-Point Methods in Convex Optimization*, ngắn gọn và kể câu chuyện của Chương 11 và 12 với một tích trong thay đổi từ điểm này sang điểm khác.
+- J. Renegar, *A Mathematical View of Interior-Point Methods in Convex Optimization*, trình bày chủ đề của Chương 11 và 12 cho các quy hoạch lồi tổng quát.
 
 Hãy đọc lại ghi chép của bạn với một câu hỏi trong đầu. Với mỗi định lý đối ngẫu, tập nào phải đóng, và giả thiết nào làm cho nó đóng?

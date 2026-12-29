@@ -1,9 +1,9 @@
 title: "Dưới vi phân"
-budget: 33
+budget: 32
 concepts: [epsilon-subdifferential, ekeland-variational-principle, cyclically-monotone-set, asplund-space, duality-mapping]
 figures: [c17-cvsd-no-subgradient, c17-cvsd-sum-fails, c17-cvsd-epsilon, c17-cvsd-ekeland, c17-cvsd-cycle, c17-cvsd-duality-mapping]
 sources: [rockafellar1966, brondstedrockafellar1965, ekeland1974, asplund1968, hiriarturrutyphelps1993, mazur1933, phelps1993, zalinescu2002, borweinvanderwerff2010, james1964]
 source: content/C17-convex-analysis/03-subdifferentials/chapter.yaml
-source_hash: "8eea9399"
+source_hash: "f057388b"
 translator: agent
 reviewed_by: ""

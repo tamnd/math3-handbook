@@ -1,0 +1,12 @@
+key: rival1976
+type: article
+authors: [Ivan Rival]
+title: A fixed point theorem for finite partially ordered sets
+journal: Journal of Combinatorial Theory, Series A
+volume: 21
+number: 3
+year: 1976
+pages: 309-318
+doi: 10.1016/0097-3165(76)90003-0
+open: false
+note: Proves that a finite poset that can be taken apart by removing elements with one upper or one lower cover has the fixed point property (Corollary 2, as cited by Gargantini and Ottina). Title, journal, pages and year verified through the Crossref record; the text itself was not opened for this book.

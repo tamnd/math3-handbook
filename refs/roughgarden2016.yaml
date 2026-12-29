@@ -1,0 +1,13 @@
+key: roughgarden2016
+type: article
+authors: [Tim Roughgarden]
+title: Communication complexity (for algorithm designers)
+journal: Foundations and Trends in Theoretical Computer Science
+volume: 11
+number: 3-4
+year: 2016
+pages: 217-404
+doi: 10.1561/0400000076
+url: https://arxiv.org/abs/1509.06257
+open: true
+note: Lower bounds of communication and their use for algorithms, with deterministic and randomized protocols.
