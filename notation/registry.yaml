@@ -473,6 +473,8 @@ symbols:
     concept: column-space
     volume: A1
     local:
+      - scope: D9/03-degree-and-sensitivity
+        meaning: 'the certificate complexity of a Boolean function f, as C(f), and the smallest size of a certificate at x, as C(f, x)'
       - scope: P5/07-channel-capacity
         meaning: 'the capacity of a channel W, as C(W), in bits for each use'
         concept: channel-capacity
@@ -2816,6 +2818,8 @@ symbols:
     concept: continuously-differentiable
     volume: N1
     local:
+      - scope: D9/03-degree-and-sensitivity
+        meaning: 'the certificate complexity of a Boolean function f at its points with the value 1, as C^0(f), or -1, as C^1(f)'
       - scope: G5/09-cohomology
         meaning: the group of singular n-cochains C^n(X; G) of a space X with values in G
       - scope: A10/06-group-cohomology
@@ -3115,6 +3119,8 @@ symbols:
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
     local:
+      - scope: D9/03-degree-and-sensitivity
+        meaning: 'the Fourier degree of a function on the cube, the largest size of a set with a nonzero coefficient'
       - meaning: the degree of a nonzero polynomial f, the largest power of x with a nonzero coefficient
         scope: A4/05-polynomial-rings
       - meaning: the degree of a smooth map F between compact connected oriented manifolds of the same dimension
@@ -4104,6 +4110,8 @@ symbols:
     concept: taylor-polynomial
     volume: N1
     local:
+      - scope: D9/03-degree-and-sensitivity
+        meaning: 'the Chebyshev polynomial of degree d, with T_d(\cos \theta) = \cos d\theta, as T_d'
       - scope: P5/04-equipartition
         meaning: 'the typical set of words of length n with the distance \varepsilon, as T_\varepsilon^n'
         concept: typical-set
@@ -5750,6 +5758,8 @@ symbols:
     concept: alternating-group
     volume: A3
     local:
+      - scope: D9/03-degree-and-sensitivity
+        meaning: 'Huang''s signed matrix of size 2^n on the cube Q_n'
       - meaning: the compensator in the Doob decomposition
         scope: P3/10-martingales
       - scope: P4/03-harmonic-drift
@@ -5859,6 +5869,8 @@ symbols:
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
     volume: D11
     local:
+      - scope: D9/03-degree-and-sensitivity
+        meaning: 'the sensitivity of a Boolean function f, as s(f), and the number of its sensitive coordinates at x, as s(f, x)'
       - scope: P4/04-mixing-first-look
         meaning: 'the separation distance of a chain at the time t'
       - scope: C5/07-k-means
@@ -7199,6 +7211,8 @@ symbols:
     concept: hartogs-number
     volume: F3
     local:
+      - scope: D9/03-degree-and-sensitivity
+        meaning: 'the least largest degree of an induced subgraph of Q_n on 2^{n-1} + 1 vertices, as h(n)'
       - scope: F13/11-predicativity
         meaning: 'the ordinal of a finite rooted tree T below \Gamma_0, as h(T)'
         concept: kruskal-tree-theorem
@@ -8187,6 +8201,8 @@ symbols:
     concept: kullback-leibler-divergence
     volume: P2
     local:
+      - scope: D9/03-degree-and-sensitivity
+        meaning: 'the least depth of a decision tree that computes a Boolean function f, as D(f)'
       - scope: P5/02-divergence-information
         meaning: 'the divergence of the law p from the law q in bits, the mean under p of log p(X)/q(X), as D(p \Vert q)'
         concept: divergence-finite-laws
@@ -12111,6 +12127,9 @@ symbols:
     meaning: the congruence subgroup of the matrices in SL_2(Z) with lower left entry divisible by N
     concept: congruence-subgroup
     volume: T4
+    local:
+      - scope: C17
+        meaning: 'the proper lower semicontinuous convex functions on X, as \Gamma_0(X)'
   - latex: 'M_2(\Gamma_0(N))'
     meaning: the space of the modular forms of weight 2 for Gamma_0(N)
     concept: modular-form
@@ -12282,6 +12301,9 @@ symbols:
     concept: canonical-embedding-bidual
     volume: N7
     local:
+      - scope: C17/03-subdifferentials
+        meaning: 'the duality mapping of a normed space, J(x) = \lVert x \rVert \partial \lVert \cdot \rVert (x) in X^*'
+        concept: duality-mapping
       - meaning: the centring matrix I - (1/n) 1 1^T of a data matrix with n rows
         scope: C5
       - scope: C5/08-mixture-models
@@ -15014,6 +15036,8 @@ symbols:
     concept: shortest-vector-problem
     volume: C9
     local:
+      - scope: D9/03-degree-and-sensitivity
+        meaning: 'the eigenvalue number i of a real symmetric matrix, in decreasing order, as \lambda_i(A)'
       - scope: T8/09-subspace-theorem
         meaning: 'the successive minima of $\Pi_c(Q)$ for $\mathbb{Z}^n$'
   - latex: '\mathrm{SVP}_\gamma'
@@ -21928,6 +21952,39 @@ symbols:
     meaning: 'the variance of f in the coordinate i, a function of the other coordinates'
     concept: influence-of-coordinate
     volume: D9
+  # D9 Boolean Functions, Chapter 3
+  - latex: 'x^{\oplus B}'
+    meaning: 'the point x with the signs of all coordinates in the set B changed'
+    concept: block-sensitivity
+    volume: D9
+  - latex: '\mathrm{bs}(.)'
+    meaning: 'the block sensitivity of a Boolean function f, as bs(f), and the largest number of disjoint sensitive blocks at x, as bs(f, x)'
+    concept: block-sensitivity
+    volume: D9
+  - latex: '\deg f'
+    meaning: 'the Fourier degree of a function f on the cube, the largest size of a set S with a nonzero coefficient'
+    concept: fourier-degree
+    volume: D9
+  # D9 Boolean Functions, Chapter 4
+  - latex: 'T_\rho'
+    meaning: 'the noise operator with correlation rho, which averages f over a rho-correlated copy of the input'
+    concept: noise-operator
+    volume: D9
+    local:
+      - scope: N15/02-hartogs-extension
+        meaning: 'the torus with the center 0 and the radii \rho_j > 0'
+  - latex: '\operatorname{Stab}_\rho[f]'
+    meaning: 'the noise stability of f at correlation rho, the expectation of f(x) f(y) over a rho-correlated pair'
+    concept: noise-stability
+    volume: D9
+  - latex: '\operatorname{NS}_\delta[f]'
+    meaning: 'the noise sensitivity of f at noise rate delta, the chance that f(x) and f(y) differ'
+    concept: noise-sensitivity
+    volume: D9
+  - latex: '\mathrm{NAE}(a, b, c)'
+    meaning: 'the indicator that the three signs a, b and c are not all equal'
+    concept: condorcet-paradox
+    volume: D9
   # C17 Convex Analysis, Chapter 1
   - latex: '\operatorname{core} .'
     meaning: the algebraic interior of a set
@@ -21944,6 +22001,38 @@ symbols:
   - latex: 'C_\infty'
     meaning: the recession cone of a closed convex set C
     concept: recession-cone
+    volume: C17
+  # C17 Convex Analysis, Chapter 2
+  - latex: '\operatorname{cl} .'
+    meaning: the lower semicontinuous hull of a function f, as \operatorname{cl} f
+    concept: lower-semicontinuous-function
+    volume: C17
+  - latex: '\overline{\operatorname{co}} .'
+    meaning: the closed convex hull of a function f, the largest lower semicontinuous convex function below f
+    volume: C17
+  - latex: '. \mathbin{\square} .'
+    meaning: the infimal convolution of two functions
+    concept: infimal-convolution
+    volume: C17
+  - latex: '\operatorname{epi}_s .'
+    meaning: the strict epigraph of a function
+    volume: C17
+  - latex: 'f_\infty'
+    meaning: the recession function of a proper lower semicontinuous convex function f
+    concept: recession-function
+    volume: C17
+  - latex: 'I_\varphi'
+    meaning: the integral functional of an integrand \varphi
+    concept: convex-integral-functional
+    volume: C17
+  # C17 Convex Analysis, Chapter 3
+  - latex: '\partial_\varepsilon .(.)'
+    meaning: 'the epsilon-subdifferential of a convex function f at a point x, as \partial_\varepsilon f(x)'
+    concept: epsilon-subdifferential
+    volume: C17
+  - latex: ".'(.; .)"
+    meaning: 'the one-sided directional derivative of a convex function f at x along d, as f''(x; d)'
+    concept: directional-derivative
     volume: C17
   # F10 Topos Theory, Chapter 1
   - latex: 'f_!'

@@ -1,0 +1,12 @@
+key: nisan1991
+type: article
+authors: [Noam Nisan]
+title: CREW PRAMs and decision trees
+journal: SIAM Journal on Computing
+volume: 20
+number: 6
+year: 1991
+pages: 999-1007
+doi: 10.1137/0220062
+open: false
+note: Introduces the block sensitivity and relates it to the time of parallel machines and to the depth of decision trees.

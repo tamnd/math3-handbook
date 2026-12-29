@@ -1,0 +1,14 @@
+key: peres2021
+type: chapter
+authors: [Yuval Peres]
+title: Noise stability of weighted majority
+booktitle: "In and Out of Equilibrium 3: Celebrating Vladas Sidoravicius"
+editors: [Maria Eulália Vares, Roberto Fernández, Luiz Renato Fontes, Charles M. Newman]
+series: Progress in Probability
+publisher: Birkhäuser
+year: 2021
+pages: 677-682
+doi: 10.1007/978-3-030-60754-8_27
+arxiv: math/0412377
+open: true
+note: Proves that every linear threshold function has noise sensitivity at most a constant times the square root of the noise rate. The preprint of 2004 is free on arXiv; Crossref gives the print year 2021.
