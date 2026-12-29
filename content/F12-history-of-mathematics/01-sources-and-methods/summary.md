@@ -25,4 +25,3 @@ title: Summary
 | $W$ | sum of the weights | @sec:srcm-dating |
 | $\bar{t}$ | inverse-variance weighted mean of the ages | @sec:srcm-dating |
 | $T$ | statistic of agreement $\sum w_i (t_i - \bar{t})^2$ | @sec:srcm-dating |
-| $1;33\,45$ | sexagesimal number $1 + 33/60 + 45/60^2$ | @sec:srcm-recompute |
