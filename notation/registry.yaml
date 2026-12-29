@@ -9965,6 +9965,7 @@ symbols:
   - latex: '\mathrm{tot}(g)'
     meaning: 'the total map of a family g of maps between the fibers of two families'
     concept: fibrewise-equivalence
+    volume: F11
   # F11 Homotopy Type Theory, Chapter 4
   - latex: '\mathrm{happly}'
     meaning: 'the map from paths f = g between dependent functions to homotopies f ~ g'
