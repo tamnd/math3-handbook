@@ -9,7 +9,7 @@ Let $K \subseteq \mathbb{R}^2$ be a convex body with area $A$, perimeter $L$, in
 $$ L^2 - 4\pi A \ge \pi^2 (R - r)^2 . $$ {#eq:isym-bonnesen}
 :::
 
-This is **Bonnesen's inequality**. If $L^2 = 4\pi A$, then $R = r$. A disc $x + rB \subseteq K$ and a disc $y + rB \supseteq K$ with the same radius must be the same disc, so $K$ is a disc. This gives the case of equality of @thm:isym-isoperimetric in the plane again. For the unit square, $L^2 - 4\pi A = 16 - 4\pi = 3.4336$ and $\pi^2 (\frac{\sqrt2}{2} - \frac12)^2 = 0.4233$. For the rectangle with sides $2$ and $1$, the two numbers are $36 - 8\pi = 10.8673$ and $\pi^2 (\frac{\sqrt5}{2} - \frac12)^2 = 3.7699$.
+This is **Bonnesen's inequality**. If $L^2 = 4\pi A$, then $R = r$. Since $K$ is compact, the supremum and the infimum in @def:isym-radii are attained, so there are discs $x + rB \subseteq K$ and $y + rB \supseteq K$. Two such discs with the same radius must be the same disc, so $K$ is a disc. This gives the case of equality of @thm:isym-isoperimetric in the plane again. For the unit square, $L^2 - 4\pi A = 16 - 4\pi = 3.4336$ and $\pi^2 (\frac{\sqrt2}{2} - \frac12)^2 = 0.4233$. For the rectangle with sides $2$ and $1$, the two numbers are $36 - 8\pi = 10.8673$ and $\pi^2 (\frac{\sqrt5}{2} - \frac12)^2 = 3.7699$.
 
 ## Counting points on circles
 
@@ -30,8 +30,8 @@ A convex polygon $P$ and a circle of radius $t$ with $r \le t \le R$. Its centre
 ## The proof
 
 ::: proof
-Step 1: polygons. Let $P$ be a convex polygon with interior points, area $A$, perimeter $L$, inradius $r$ and circumradius $R$, and let $r \le t \le R$, $t > 0$. The boundary $\partial P$ is the union of the edges. A point of $\partial P$ lies in at most two edges, so $N_{\partial P} \le \sum_e N_e$, and @lem:isym-segment-count gives
-$$ \int_{\mathbb{R}^2} N_{\partial P}(x) \, dx \le 4Lt . $$
+Step 1: polygons. Let $P$ be a convex polygon with interior points, area $A$, perimeter $L$, inradius $r$ and circumradius $R$, and let $r \le t \le R$, $t > 0$. The boundary $\partial P$ is the union of the edges, and a point of $\partial P$ that is not a corner lies in exactly one edge. So $N_{\partial P}(x) = \sum_e N_e(x)$ unless $x$ has the distance $t$ from a corner, and these $x$ form a null set. Each $N_e$ is measurable by the formula in the proof of @lem:isym-segment-count, so $N_{\partial P}$ is measurable too, and the lemma gives
+$$ \int_{\mathbb{R}^2} N_{\partial P}(x) \, dx = 4Lt . $$
 
 Step 2: each circle with centre in $P + tB$ meets $\partial P$. Let $x \in P + tB$, so some point of $P$ lies in the disc $x + tB$, and suppose that $C = C(x, t)$ misses $\partial P$. The circle is connected and lies in the union of the disjoint open sets $\operatorname{int} P$ and $\mathbb{R}^2 \setminus P$, so it lies in one of them. If $C \subseteq \operatorname{int} P$, then a whole neighbourhood $C + \varepsilon B$ lies in $P$, since $C$ is compact. The disc $x + (t + \varepsilon)B$ is the convex hull of the circle $C(x, t + \varepsilon)$, which lies in $C + \varepsilon B$, so $x + (t + \varepsilon)B \subseteq P$. Then $r \ge t + \varepsilon > r$, which is false. If $C \subseteq \mathbb{R}^2 \setminus P$, then the connected set $P$ misses $C$ and meets the open disc $x + \operatorname{int}(tB)$, so it lies in this open disc. Since $P$ is compact, $P \subseteq x + (t - \varepsilon)B$ for some $\varepsilon > 0$. Then $R \le t - \varepsilon < R$, which is false.
 

@@ -10,7 +10,7 @@ Three answers that come to mind are a square, a regular hexagon and a circle. Th
 
 $$ 0.0625 , \qquad 0.0722 , \qquad 0.0796 . $$
 
-So the hexagon is better than the square, and the circle is better than both, as in @fig:isym-dido. The quotient $L^2/(4\pi A)$ of a curve of length $L$ around the area $A$ is $1$ for the circle. For the regular $m$-gon with the circumradius $1$, the side is $2 \sin(\pi/m)$ and the area is $\frac{m}{2} \sin(2\pi/m)$, so
+So the hexagon is better than the square, and the circle is better than both, as in @fig:isym-dido. The quotient $L^2/(4\pi A)$ of a curve of length $L$ around the area $A$ is $1$ for the circle. Take the regular $m$-gon with the circumradius $1$. Its side is $2 \sin(\pi/m)$ and its area is $\frac{m}{2} \sin(2\pi/m)$, so
 
 $$ \frac{L^2}{4\pi A} = \frac{4 m^2 \sin^2(\pi/m)}{2\pi m \sin(2\pi/m)} = \frac{m \tan(\pi/m)}{\pi} . $$
 

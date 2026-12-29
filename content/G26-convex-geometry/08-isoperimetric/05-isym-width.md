@@ -7,7 +7,7 @@ The isoperimetric inequality bounds the volume by the surface area. Two other si
 ## The isodiametric inequality
 
 ::: theorem thm:isym-isodiametric (The isodiametric inequality) {lean="none: Mathlib has Metric.diam and EuclideanSpace.volume_ball, and no isodiametric inequality"}
-Let $A \subseteq \mathbb{R}^n$ be a nonempty compact set with $\operatorname{diam} A \le d$. Then
+Let $A \subseteq \mathbb{R}^n$ be a nonempty compact set with $\operatorname{diam} A \le d$, where $d > 0$. Then
 $$ \operatorname{vol}(A) \le \kappa_n \Big( \frac{d}{2} \Big)^n . $$ {#eq:isym-isodiametric}
 Equality holds if and only if $A$ is a ball of radius $\frac{d}{2}$.
 :::
@@ -22,7 +22,7 @@ Let equality hold. Then $K$ has interior points, and $M$ is a convex body in $\f
 Now let $A$ be compact. Its convex hull $K$ is compact by @cor:cvxh-hull-compact, and $\operatorname{diam} K = \operatorname{diam} A$. A convex combination $x = \sum_i \lambda_i a_i$ of points of $A$ has $|x - y| \le \sum_i \lambda_i |a_i - y| \le d$ for each $y \in A$, and then the same step with $x$ in place of $y$ gives the claim for two points of $K$. So $\operatorname{vol}(A) \le \operatorname{vol}(K) \le \kappa_n (d/2)^n$. If equality holds, $K$ is a ball of radius $\frac{d}{2}$ with $\operatorname{vol}(K \setminus A) = 0$. A point of $K$ that is not in the closed set $A$ would have a ball about it in $K \setminus A$ with a positive volume in $K$. So $A = K$.
 :::
 
-The volume N20 proves @thm:hcov-isodiametric for all sets, with Steiner symmetrization in place of the Brunn-Minkowski inequality, and does not treat the case of equality. The proof above needs compact sets, and it gives the case of equality.
+The volume N20 proves @thm:hcov-isodiametric for all sets, with Steiner symmetrization in place of the Brunn-Minkowski inequality. It treats the case of equality for compact convex sets in an exercise. The proof above needs compact sets, and it gives the case of equality for all of them.
 
 A set of diameter $d$ need not lie in a ball of diameter $d$ (@pit:hcov-ball). The set $M$ of the proof is the way around this. Let $T$ be the equilateral triangle with side $1$. Its area is $\frac{\sqrt3}{4} = 0.4330$, and its circumradius is $\frac{1}{\sqrt3} = 0.5774$. The set $\frac12 (T - T)$ is the regular hexagon with side $\frac12$. It has the area $\frac{3\sqrt3}{8} = 0.6495$ and the circumradius $\frac12$, and it lies in the disc of area $\frac{\pi}{4} = 0.7854$ (@fig:isym-diameter).
 

@@ -19,7 +19,7 @@ Let $K$ be a plane convex body with perimeter $L$ and area $A$. Show that $K + t
 :::
 
 ::: exercise exr:isym-two-ropes {level=1}
-A rope of length $\ell$ is cut into two pieces, and each piece encloses a field. Show that the total area is less than $\ell^2/(4\pi)$ when both pieces have a positive length.
+A rope of length $\ell$ is cut into two pieces, and each piece encloses a convex field. Show that the total area is less than $\ell^2/(4\pi)$ when both pieces have a positive length.
 :::
 
 ::: exercise exr:isym-polygons {level=2 compute=true}
@@ -61,7 +61,7 @@ and that equality holds if and only if its corners lie on a circle.
 :::
 
 ::: exercise exr:isym-hurwitz {level=3}
-Let $z = x + iy : \mathbb{R} \to \mathbb{C}$ be of class $C^1$, $2\pi$-periodic, with $|z'| = 1$, and let $F = \int_0^{2\pi} x y' \, ds$. Show with Fourier series that $F \le \pi$, with equality if and only if $z$ runs once around a circle of radius $1$ in the positive sense. Deduce $L^2 \ge 4\pi A$ for a plane convex body whose boundary has a $C^1$ parametrization by arc length.
+For a continuous $f : \mathbb{R} \to \mathbb{C}$ with the period $2\pi$ let $\hat f_n = \frac{1}{2\pi} \int_0^{2\pi} f(s) e^{-ins} \, ds$. (a) Use @cor:sw-trigonometric to prove Parseval's identity $\frac{1}{2\pi} \int_0^{2\pi} |f|^2 \, ds = \sum_n |\hat f_n|^2$. (b) Let $z = x + iy$ be of class $C^1$ with the period $2\pi$ and $|z'| = 1$, and let $F = \int_0^{2\pi} x y' \, ds$. Show that $F \le \pi$, with equality if and only if $z(s) = c + e^{i(s + s_0)}$ for some $c \in \mathbb{C}$ and $s_0 \in \mathbb{R}$. (c) Let $K$ be a plane convex body with interior points whose boundary has a parametrization of class $C^1$ by arc length. Deduce $L^2 \ge 4\pi A$ from (b) and @thm:green-elementary.
 :::
 
 ::: exercise exr:isym-bonnesen-r {level=3}

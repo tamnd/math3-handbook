@@ -18,7 +18,7 @@ Put $L = B$ in @thm:mixv-first. Then $V(K[n-1], B)^n \ge \operatorname{vol}(K)^{
 Let $K$ have interior points. By @thm:mixv-first, equality holds exactly when $B = \lambda K + x$ for some $\lambda > 0$ and $x \in \mathbb{R}^n$, that is, when $K = \lambda^{-1}(B - x)$ is a ball.
 :::
 
-For a ball $rB$ with $r > 0$ both sides of @eq:isym-isoperimetric are $n^n \kappa_n^n r^{n(n-1)}$, since $S(rB) = r^{n-1} S(B) = n \kappa_n r^{n-1}$. If $K$ has no interior points, then $\operatorname{vol}(K) = 0$, and equality means $S(K) = 0$. By @def:isym-surface-area this holds for each body of dimension at most $n - 2$, for example for a segment in $\mathbb{R}^3$. So the condition on interior points cannot be left out.
+For a ball $rB$ with $r > 0$ both sides of @eq:isym-isoperimetric are $n^n \kappa_n^n r^{n(n-1)}$, since $S(rB) = r^{n-1} S(B) = n \kappa_n r^{n-1}$. If $K$ has no interior points, then $\operatorname{vol}(K) = 0$, and equality means $S(K) = 0$. By @def:isym-surface-area this holds if and only if $\dim K \le n - 2$, for example for a segment in $\mathbb{R}^3$. So the condition on interior points cannot be left out.
 
 Let $B_K$ be the ball with the same volume as $K$. Its radius $\rho$ has $\kappa_n \rho^n = \operatorname{vol}(K)$, so $S(B_K) = n \kappa_n \rho^{n-1} = n \kappa_n^{1/n} \operatorname{vol}(K)^{(n-1)/n}$. Thus @eq:isym-isoperimetric says $S(K) \ge S(B_K)$: among the convex bodies with a given volume, the balls have the least surface area. Since $S$ and $\operatorname{vol}$ have the degrees $n - 1$ and $n$, it also says that among the convex bodies with a given surface area the balls have the largest volume.
 
@@ -48,7 +48,7 @@ Divide by $s$ and let $s \downarrow 0$: $\mathcal{M}(A) = 3\kappa_3 = 4\pi = S(B
 ## A rope at a wall
 
 ::: example ex:isym-wall (A rope at a wall)
-A straight wall runs along the line $\mathbb{R} \times \{0\}$, and a rope of length $\ell$ has both ends on it. We look for the largest area between the wall and the rope. We take the regions $K = \{(x, y) : a \le x \le b, \ 0 \le y \le f(x)\}$, where $f \ge 0$ is a concave continuous function on $[a, b]$ that is not $0$ everywhere. Such a $K$ is a convex body. Its boundary consists of the segment $[a, b] \times \{0\}$ on the wall and the rope, so $\ell = S(K) - (b - a)$ by part 3 of @prop:isym-surface-area with $c_1 = 1$.
+A straight wall runs along the line $\mathbb{R} \times \{0\}$, and a rope of length $\ell$ has both ends on it. We look for the largest area between the wall and the rope. We take the regions $K = \{(x, y) : a \le x \le b, \ 0 \le y \le f(x)\}$ with $a < b$, where $f \ge 0$ is a concave continuous function on $[a, b]$ that is not $0$ everywhere. Such a $K$ is a convex body. Its boundary consists of the segment $[a, b] \times \{0\}$ on the wall and the rope. We measure the length of the rope by $\mathcal{H}^1$, so $\ell = S(K) - (b - a)$ by part 3 of @prop:isym-surface-area with $c_1 = 1$.
 
 Reflect $K$ in the wall. The set $M = \{(x, y) : a \le x \le b, \ |y| \le f(x)\}$ is convex, since $f$ is concave. Its area is $2A$, where $A$ is the area of $K$. The boundary of $M$ consists of the rope and its mirror image, and these meet at most at the two points $(a, 0)$ and $(b, 0)$. So $S(M) = 2\ell$. @thm:isym-isoperimetric gives $(2\ell)^2 \ge 4\pi \cdot 2A$, that is,
 $$ A \le \frac{\ell^2}{2\pi} , $$

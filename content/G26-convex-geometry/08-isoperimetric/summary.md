@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The surface area of a convex body is $S(K) = nV(K[n-1], B)$ (@def:isym-surface-area). It is continuous and monotone, it is the sum of the facet areas for a polytope, and it equals the Minkowski content and, up to the constant $c_{n-1}$, the Hausdorff measure of the boundary (@prop:isym-surface-area).
+- The surface area of a convex body is $S(K) = nV(K[n-1], B)$ (@def:isym-surface-area). It is continuous and monotone, and for a polytope it is the sum of the facet areas. It equals the Minkowski content and, up to the constant $c_{n-1}$, the Hausdorff measure of the boundary (@prop:isym-surface-area).
 - The isoperimetric inequality $S(K)^n \ge n^n \kappa_n \operatorname{vol}(K)^{n-1}$ follows from Minkowski's first inequality, and only balls give equality (@thm:isym-isoperimetric). The same bound holds for the Minkowski content of compact sets (@cor:isym-content). The deficit $\delta(K)$ measures the gap (@def:isym-deficit).
 - The Steiner symmetral keeps the volume, is monotone, and does not increase the surface area, the diameter or the circumradius (@prop:isym-steiner). A suitable sequence of symmetrizations tends to the ball with the same volume (@thm:isym-convergence), and this gives a second proof of the inequality.
 - A compact set of diameter $d$ has at most the volume of a ball of diameter $d$ (@thm:isym-isodiametric). A convex body of mean width $w$ has at most the volume of a ball of diameter $w$ (@thm:isym-urysohn).
