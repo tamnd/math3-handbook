@@ -9339,3 +9339,18 @@
     vi: hình học cắt và ghép
   home: F12/02-mesopotamia-and-egypt/04-meso-cut-and-paste
   prerequisites: [completing-the-square]
+- id: egyptian-fraction
+  term:
+    en: Egyptian fraction
+    vi: phân số Ai Cập
+  forms:
+    en: [Egyptian fractions]
+    vi: [các phân số Ai Cập]
+  home: F12/02-mesopotamia-and-egypt/07-meso-unit-fractions
+  prerequisites: [unit-fraction]
+- id: two-over-n-table
+  term:
+    en: 2/n table
+    vi: bảng 2/n
+  home: F12/02-mesopotamia-and-egypt/07-meso-unit-fractions
+  prerequisites: [egyptian-fraction]
