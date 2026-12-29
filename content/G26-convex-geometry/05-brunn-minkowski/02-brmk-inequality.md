@@ -53,12 +53,12 @@ Let $A$ and $B$ be nonempty compact sets in $\mathbb{R}^n$, $n \ge 1$. Then $A +
 $$ \operatorname{vol}(A + B)^{1/n} \ge \operatorname{vol}(A)^{1/n} + \operatorname{vol}(B)^{1/n} . $$
 :::
 
-The proof has two steps.
+The proof has two steps, and the first step has three parts.
 
-1. For unions of boxes, by induction on the total number of boxes. The first case is @lem:brmk-boxes.
-2. A cut by a hyperplane $x_j = c$ splits $A$ into two unions with fewer boxes, and a parallel cut splits $B$ in the same ratio.
-3. The induction hypothesis, applied to the two halves, gives the inequality for $A$ and $B$.
-4. For compact sets, by unions of small cubes that decrease to $A$ and to $B$.
+1. Step 1 is for unions of boxes, by induction on the total number of boxes. The first case is @lem:brmk-boxes.
+2. In Step 1, a cut by a hyperplane $x_j = c$ splits $A$ into two unions with fewer boxes, and a parallel cut splits $B$ in the same ratio.
+3. In Step 1, the induction hypothesis, applied to the two halves, gives the inequality for $A$ and $B$.
+4. Step 2 is for compact sets, by unions of small cubes that decrease to $A$ and to $B$.
 
 ::: proof
 The map $(a, b) \mapsto a + b$ is continuous, and $A \times B$ is compact, so $A + B$ is compact.
@@ -90,7 +90,7 @@ This is the inequality for $A$ and $B$.
 - $A_{k + 1} \subseteq A_k$. A cube of side $2^{-k-1}$ that meets $A$ lies in a cube of side $2^{-k}$ of the grid, and this cube meets $A$ as well.
 - Each point of $A_k$ has a point of $A$ at a distance at most $\sqrt{n} \, 2^{-k}$, the diameter of a cube of $A_k$.
 
-So the compact sets $A_k + B_k$ decrease. Their intersection is $A + B$. It contains $A + B$. Let $x$ lie in all $A_k + B_k$, and write $x = a_k + b_k$ with $a_k \in A_k$ and $b_k \in B_k$. Choose $a'_k \in A$ with $|a_k - a'_k| \le \sqrt{n} \, 2^{-k}$, and $b'_k \in B$ in the same way. The set $A \times B$ is compact, so a subsequence of $(a'_k, b'_k)$ converges to some $(a, b) \in A \times B$. Along it $a_k + b_k \to a + b$, and so $x = a + b \in A + B$.
+So the compact sets $A_k + B_k$ decrease. We show that their intersection is $A + B$. It contains $A + B$, since $A + B$ lies in each $A_k + B_k$. Conversely, let $x$ lie in all $A_k + B_k$, and write $x = a_k + b_k$ with $a_k \in A_k$ and $b_k \in B_k$. Choose $a'_k \in A$ with $|a_k - a'_k| \le \sqrt{n} \, 2^{-k}$, and $b'_k \in B$ in the same way. The set $A \times B$ is compact, so a subsequence of $(a'_k, b'_k)$ converges to some $(a, b) \in A \times B$. Along it $a_k + b_k \to a + b$, and so $x = a + b \in A + B$.
 
 The set $A_1 + B_1$ is bounded and has finite volume. By the continuity of a measure from above (@thm:salg-continuity), $\operatorname{vol}(A_k + B_k) \to \operatorname{vol}(A + B)$. Step 1 gives
 $$ \operatorname{vol}(A_k + B_k)^{1/n} \ge \operatorname{vol}(A_k)^{1/n} + \operatorname{vol}(B_k)^{1/n} \ge \operatorname{vol}(A)^{1/n} + \operatorname{vol}(B)^{1/n} , $$
@@ -125,7 +125,7 @@ The sums are measurable when $A$ and $B$ are compact, closed or open.
 
 ::: proof
 *Form 1.* If $\operatorname{vol}(A) = \infty$, take $b \in B$. Then $A + b \subseteq A + B$, and $\operatorname{vol}(A + b) = \operatorname{vol}(A) = \infty$ by @prop:omeas-dilation. The same holds when $\operatorname{vol}(B) = \infty$. So let both volumes be finite, and let $\varepsilon > 0$. Lebesgue measure on $\mathbb{R}^n$ is inner regular: by @thm:omeas-regularity, whose proof holds in $\mathbb{R}^n$ (@sec:omeas-rn), there is a compact $A' \subseteq A$ with $\operatorname{vol}(A') > \operatorname{vol}(A) - \varepsilon$. We add one point of $A$ to $A'$, so that $A'$ is not empty; this is needed when $\operatorname{vol}(A) < \varepsilon$. Choose $B' \subseteq B$ in the same way. Then $A' + B' \subseteq A + B$, and @thm:brmk-compact gives
-$$ \operatorname{vol}(A + B)^{1/n} \ge \operatorname{vol}(A')^{1/n} + \operatorname{vol}(B')^{1/n} \ge \max(\operatorname{vol}(A) - \varepsilon, 0)^{1/n} + \max(\operatorname{vol}(B) - \varepsilon, 0)^{1/n} . $$
+$$ \begin{aligned} \operatorname{vol}(A + B)^{1/n} &\ge \operatorname{vol}(A')^{1/n} + \operatorname{vol}(B')^{1/n} \\ &\ge \max(\operatorname{vol}(A) - \varepsilon, 0)^{1/n} + \max(\operatorname{vol}(B) - \varepsilon, 0)^{1/n} . \end{aligned} $$
 Let $\varepsilon \to 0$.
 
 *Form 2 from form 1.* For $0 < t < 1$ apply form 1 to the measurable sets $(1 - t) A$ and $t B$. Their volumes are $(1 - t)^n \operatorname{vol}(A)$ and $t^n \operatorname{vol}(B)$, and the $n$-th roots give form 2. For $t = 0$ the set $(1 - t) A + t B$ is $A$, and form 2 is an equality. The case $t = 1$ is the same.
@@ -136,7 +136,7 @@ $$ \operatorname{vol}((1 - t) A + t B) \ge \big( (1 - t) x + t y \big)^n \ge \bi
 *Measurability.* For compact sets this is @thm:brmk-compact, and dilates of compact sets are compact. If $B$ is open, then $A + B$ is the union of the open sets $a + B$, $a \in A$, so it is open. If $A$ and $B$ are closed, let $A_m = A \cap [-m, m]^n$ and $B_m = B \cap [-m, m]^n$. Each point $a + b$ of $A + B$ lies in some $A_m + B_m$, so $A + B$ is the countable union of the compact sets $A_m + B_m$.
 :::
 
-Form 3 does not contain the dimension $n$. @exr:brmk-multiplicative shows that form 3 for all sets gives form 1 back, so the three forms are equivalent. For two convex bodies $K$ and $L$, form 2 says that $t \mapsto \operatorname{vol}((1 - t) K + t L)^{1/n}$ lies above its chord on $[0, 1]$. The set $(1 - t) K + t L$ moves from $K$ to $L$, and this concavity is the source of the next three sections.
+Form 3 does not contain the dimension $n$. @exr:brmk-multiplicative shows that form 3 for all sets gives form 1 back, so the three forms are equivalent. For two convex bodies $K$ and $L$, form 2 says that $g(t) = \operatorname{vol}((1 - t) K + t L)^{1/n}$ lies above its chord on $[0, 1]$. Let $t, t' \in [0, 1]$, $0 \le \theta \le 1$ and $t'' = (1 - \theta) t + \theta t'$. By @exr:cbod-dilates, $(1 - \theta)((1 - t) K + t L) + \theta((1 - t') K + t' L) = (1 - t'') K + t'' L$. So form 2 for these two bodies gives $g(t'') \ge (1 - \theta) g(t) + \theta g(t')$, and $g$ is concave. The set $(1 - t) K + t L$ moves from $K$ to $L$, and this concavity is the source of the next three sections.
 
 ::: check chk:brmk-inequality
 

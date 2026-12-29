@@ -1,0 +1,5 @@
+title: "Möbius functions of lattices: the theorems of Weisner and Crapo"
+budget: 28
+concepts: [mobius-algebra, weisner-theorem, crosscut, crosscut-theorem, crapo-complementation-theorem]
+figures: [d13-mfl-partitions, d13-mfl-idempotents, d13-mfl-signs, d13-mfl-crosscut, d13-mfl-complements, d13-mfl-closure, d13-mfl-reciprocity]
+sources: [weisner1935, rota1964, crapo1966, solomon1967, greene1973, lindstrom1969b, wilf1968, smith1875b, blasssagan1997, stanley2012]

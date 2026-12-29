@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-odm-cycle.py in Vietnamese.
+alt:
+  d13-odm-cycle: "Tập sắp thứ tự S_3 với a_1, a_2, a_3 ở hàng dưới và b_1, b_2, b_3 ở phía trên chúng. Ba đoạn thẳng liền nét có màu nhấn nối a_1 với b_2, a_2 với b_3 và a_3 với b_1. Ba quan hệ còn lại của S_3 là các đoạn thẳng màu xám nhạt. Ba mũi tên nét đứt đi xuống từ b_1 đến a_1, từ b_2 đến a_2 và từ b_3 đến a_3."

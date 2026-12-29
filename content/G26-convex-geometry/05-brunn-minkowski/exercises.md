@@ -19,7 +19,7 @@ Find $Q - Q$ for the square $Q = [0, 1]^2$ and $H - H$ for the half-disc $H = \{
 :::
 
 ::: exercise exr:brmk-ellipsoids {level=1}
-For $a \in (0, \infty)^n$ let $E_a = \{ x : \sum_i x_i^2 / a_i^2 \le 1 \}$. Show that $E_a + E_b \supseteq E_{a + b}$, and deduce the inequality for $E_a$ and $E_b$ from @lem:brmk-boxes. Show that $E_a + E_b$ is not an ellipse for $a = (2, 1)$ and $b = (1, 2)$.
+For $a \in (0, \infty)^n$ let $E_a = \{ x : \sum_i x_i^2 / a_i^2 \le 1 \}$. Show that $E_a + E_b \supseteq E_{a + b}$, and deduce the inequality for $E_a$ and $E_b$ from @lem:brmk-boxes. Show that for $n = 2$ the set $E_a + E_b$ is not an ellipse if $a = (2, 1)$ and $b = (1, 2)$.
 :::
 
 ::: exercise exr:brmk-cube-diagonal {level=2 compute=true}
@@ -67,7 +67,7 @@ For convex bodies $K, L$ and $0 < p \le 1/n$ show that $t \mapsto \operatorname{
 :::
 
 ::: exercise exr:brmk-mean-sections {level=3}
-Let $K \subseteq \mathbb{R}^n$, $n \ge 2$, be a convex body with interior points, let $u$ be a unit vector, let $w = w_K(u)$, and let $M$ be the largest volume of a section of $K$ orthogonal to $u$. Show that $\frac1n M w \le \operatorname{vol}(K) \le M w \le w \operatorname{vol}_{n-1}(K | u^\perp)$, where $K | u^\perp$ is the orthogonal projection of $K$ to $u^\perp$. Show that the lower bound and the bound $\operatorname{vol}(K) \le M w$ are attained.
+Let $K \subseteq \mathbb{R}^n$, $n \ge 2$, be a convex body with interior points, and let $u$ be a unit vector. Let $w = w_K(u)$ be the width (@def:cbod-width), and let $M$ be the largest volume of a section of $K$ orthogonal to $u$. Show that $\frac1n M w \le \operatorname{vol}(K) \le M w \le w \operatorname{vol}_{n-1}(K | u^\perp)$, where $K | u^\perp$ is the orthogonal projection of $K$ to $u^\perp$. Show that the lower bound and the bound $\operatorname{vol}(K) \le M w$ are attained.
 :::
 
 ::: exercise exr:brmk-simplex-difference {level=4 source=kuperberg2008}
@@ -75,6 +75,8 @@ Let $K \subseteq \mathbb{R}^n$ be a convex body with interior points and $D = K 
 
 1. Let $T = \operatorname{conv}\{0, e_1, \dots, e_n\}$ and $p(x) = \max(\sum_i x_i^+, \sum_i x_i^-)$. Show that $T \cap (T + x) = x^+ + (1 - p(x)) T$ when $p(x) \le 1$, and deduce that each simplex gives equality in @thm:brmk-rogers-shephard.
 2. Assume equality for $K$. Show that $K \cap (K + x)$ is a translate of a dilate of $K$ for each interior point $x$ of $D$.
+
+The source states that equality holds only for simplices [@kuperberg2008, proof of Corollary 1.8]. This last step is not proved here.
 :::
 
 ## Talk about it

@@ -1,0 +1,13 @@
+key: liupataki2018
+type: article
+authors: [Minghui Liu, Gábor Pataki]
+title: Exact duals and short certificates of infeasibility and weak infeasibility in conic linear programming
+journal: Mathematical Programming
+volume: 167
+number: 2
+year: 2018
+pages: 435-480
+doi: 10.1007/s10107-017-1136-5
+arxiv: "1507.00290"
+open: true
+note: "Gives certificates of infeasibility and of weak infeasibility for conic linear systems, by facial reduction and elementary row operations. Opened in the arXiv version."

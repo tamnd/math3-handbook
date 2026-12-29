@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.99pt" height="162.35pt" viewBox="0 0 362.99 162.35">
-<!-- figure g26-brmk-shell from figs/G26/g26-brmk-shell.py, function shellfig; no label -->
-<metadata id="m3-figure">{"name": "g26-brmk-shell", "source": "figs/G26/g26-brmk-shell.py", "function": "shellfig", "labels": [], "sha256": "d49dc4508b96fe28588ab2a9b723ee0330a9bf89f6cdd937d4175e62888c93d3", "alt": "Two panels. Left: a convex pentagon of area one, surrounded by a thin shell of constant width whose outer boundary has straight parts along the sides and circular arcs at the corners. Right: a disc of area one with a ring of the same width around it."}</metadata>
+<!-- figure g26-brmk-shell from figs/G26/g26-brmk-shell.py, function shellfig; fig:brmk-shell -->
+<metadata id="m3-figure">{"name": "g26-brmk-shell", "source": "figs/G26/g26-brmk-shell.py", "function": "shellfig", "labels": ["fig:brmk-shell"], "sha256": "d49dc4508b96fe28588ab2a9b723ee0330a9bf89f6cdd937d4175e62888c93d3", "alt": "Two panels. Left: a convex pentagon of area one, surrounded by a thin shell of constant width whose outer boundary has straight parts along the sides and circular arcs at the corners. Right: a disc of area one with a ring of the same width around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

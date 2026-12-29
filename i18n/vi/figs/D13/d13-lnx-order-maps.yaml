@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-lnx-order-maps.py in Vietnamese.
+alt:
+  d13-lnx-order-maps: "Sáu khung nhỏ đặt cạnh nhau. Mỗi khung có hai tầng vẽ bằng nét chấm, tầng 1 ở dưới và tầng 2 ở trên, và ba phần tử a, b và c được đặt trên các tầng đó. Trong sáu khung, các giá trị của a, b và c là 1 1 1, 1 1 2, 1 2 1, 1 2 2, 2 2 1 và 2 2 2. Khi a ở tầng 1 và b ở tầng 2, một đoạn thẳng nối chúng. Không có khung nào trong đó b ở dưới a."

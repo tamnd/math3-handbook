@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.25pt" height="169.55pt" viewBox="0 0 352.25 169.55">
-<!-- figure g26-brmk-rectangles from figs/G26/g26-brmk-rectangles.py, function rectangles; no label -->
-<metadata id="m3-figure">{"name": "g26-brmk-rectangles", "source": "figs/G26/g26-brmk-rectangles.py", "function": "rectangles", "labels": [], "sha256": "f3138e8b4ad87796d3717e312747fd697531c8b58d3d0e3ea0c250d4a42b2681", "alt": "Two panels. Left: a tall rectangle A of width 1 and height 4 and a wide rectangle B of width 4 and height 1, both with a corner at the origin, so that they cross in a unit square. Right: the sum A + B, a square of side 5, with A at its lower left corner and a copy of B along its top side."}</metadata>
+<!-- figure g26-brmk-rectangles from figs/G26/g26-brmk-rectangles.py, function rectangles; fig:brmk-rectangles -->
+<metadata id="m3-figure">{"name": "g26-brmk-rectangles", "source": "figs/G26/g26-brmk-rectangles.py", "function": "rectangles", "labels": ["fig:brmk-rectangles"], "sha256": "f3138e8b4ad87796d3717e312747fd697531c8b58d3d0e3ea0c250d4a42b2681", "alt": "Two panels. Left: a tall rectangle A of width 1 and height 4 and a wide rectangle B of width 4 and height 1, both with a corner at the origin, so that they cross in a unit square. Right: the sum A + B, a square of side 5, with A at its lower left corner and a copy of B along its top side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

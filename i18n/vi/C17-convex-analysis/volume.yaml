@@ -9,7 +9,14 @@ chapters:
   - 01-separation
   - 02-convex-functions-conjugates
   - 03-subdifferentials
+  - 04-fenchel-rockafellar
+  - 05-monotone-operators
+  - 06-variational-analysis
+  - 07-polyhedra-complexity
+  - 08-conic-programs
+  - 09-conic-duality
+  - 10-hyperbolic-polynomials
 source: content/C17-convex-analysis/volume.yaml
-source_hash: "36e27480"
+source_hash: "13dfdfbc"
 translator: agent
 reviewed_by: ""

@@ -4,7 +4,7 @@ title: The volume of a parallel body
 
 ## Parallel bodies
 
-In this chapter $\operatorname{vol}$ is Lebesgue measure on $\mathbb{R}^n$, $B$ is the closed unit ball and $\kappa_n = \operatorname{vol}(B)$. We put $\kappa_0 = 1$, and @thm:volume-ball gives $\kappa_1 = 2$, $\kappa_2 = \pi$ and $\kappa_3 = 4\pi/3$. For a convex body $K$, $h_K$ is its support function and $F(K, u)$ is its face in the direction $u$ (@def:cbod-support-function).
+In this chapter $\operatorname{vol}$ is Lebesgue measure on $\mathbb{R}^n$, $B$ is the closed unit ball and $\kappa_n = \operatorname{vol}(B)$. We put $\kappa_0 = 1$, and @thm:volume-ball gives $\kappa_1 = 2$, $\kappa_2 = \pi$ and $\kappa_3 = 4\pi/3$. For a convex body $K$, $h_K$ is its support function and $F(K, u)$ is its face in the direction $u$ (@def:cbod-support-function). We take $n \ge 1$. The results on the sphere and on projections need $n \ge 2$, and they say so.
 
 For a convex body $K$ and $t \ge 0$ the body $K + tB$ is the **parallel body** of $K$ at the distance $t$. It is the set of points at distance at most $t$ from $K$. Indeed, if $x = k + tb$ with $k \in K$ and $|b| \le 1$, then $|x - k| \le t$. Conversely, let $d(x, K) \le t$. The set $K$ is compact, so a point $k \in K$ has $|x - k| = d(x, K)$. For $t > 0$ the point $b = (x - k)/t$ lies in $B$ and $x = k + tb$; for $t = 0$ we have $x = k$.
 

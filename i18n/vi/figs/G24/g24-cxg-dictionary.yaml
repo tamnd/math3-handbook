@@ -1,0 +1,6 @@
+# The labels of figs/G24/g24-cxg-dictionary.py in Vietnamese.
+'(a)~parallel lines': '(a)~hai đường thẳng song song'
+'(b)~the angle at $B$': '(b)~góc tại $B$'
+'(c)~four points of a circle': '(c)~bốn điểm trên một đường tròn'
+alt:
+  g24-cxg-dictionary: 'Ba hình. Hình trái: hai đoạn thẳng song song AB và CD, đoạn này nằm phía trên đoạn kia. Hình giữa: hai đoạn thẳng kẻ từ điểm B, một đoạn đến A ở bên phải và một đoạn đến C ở phía trên bên phải; một mũi tên tại B quay ngược chiều kim đồng hồ từ BA đến BC qua góc theta. Hình phải: một đường tròn với A và B ở phần dưới, C và D ở phần trên; các đoạn thẳng từ C và từ D đến A và B được vẽ, và một mũi tên tại C cùng một mũi tên tại D quay từ đường thẳng đi đến A sang đường thẳng đi đến B qua hai góc bằng nhau.'

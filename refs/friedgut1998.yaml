@@ -1,0 +1,11 @@
+key: friedgut1998
+type: article
+authors: [Ehud Friedgut]
+title: Boolean functions with low average sensitivity depend on few coordinates
+journal: Combinatorica
+volume: 18
+year: 1998
+pages: 27-35
+doi: 10.1007/PL00009809
+open: false
+note: Proves that a Boolean function with total influence I is epsilon-close to a function of exp(O(I/epsilon)) coordinates.

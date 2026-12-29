@@ -37,7 +37,8 @@ assert sorted(round(s, 12) for s in signed) == [-1.0, -0.5, 2.5]
 ALT = ("Two panels. Left: a pentagon around the origin, cut into five triangles that join the origin to the five edges. "
        "Right: a right triangle with vertices (1, 1), (3, 1) and (1, 2) and the origin below and to the left of it; "
        "the large triangle from the origin to the long edge is shaded in one colour, and the two thin triangles from "
-       "the origin to the two short edges are shaded in another colour and hatched as negative.")
+       "the origin to the two short edges are grey. The thin triangles lie inside the large one, so only the right "
+       "triangle keeps the colour, and the areas of the thin triangles count as negative.")
 
 
 @figure("g26-mixv-cones", size=(FULL, 2.4), panels=2, share=False, ratios=(1.0, 1.25), alt=ALT)

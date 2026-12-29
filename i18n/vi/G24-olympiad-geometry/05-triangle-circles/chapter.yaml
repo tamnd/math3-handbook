@@ -1,0 +1,9 @@
+title: Các đường tròn của một tam giác
+budget: 26
+concepts: [medial-triangle, excircle, excentre, nagel-point, pedal-triangle, simson-line]
+figures: [g24-tcc-opening, g24-tcc-nine-point, g24-tcc-four-circles, g24-tcc-touch-points, g24-tcc-excentral, g24-tcc-nagel, g24-tcc-euler-relation, g24-tcc-pedal, g24-tcc-simson, g24-tcc-imo2012]
+sources: [euler1767, oconnor2010fe, oconnor2015na, oconnor2005wa, johnson1917, poncelet1822, oconnor2008po, imo2012, imo2003, imo2002, imo1994, coxeter1967]
+source: content/G24-olympiad-geometry/05-triangle-circles/chapter.yaml
+source_hash: "fca551d0"
+translator: agent
+reviewed_by: ""

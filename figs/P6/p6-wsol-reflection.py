@@ -17,7 +17,7 @@ T = np.linspace(0, 1, N + 1)
 X = np.concatenate([[0.0], np.cumsum(math.sqrt(1 / N) * normals(2027, N))])
 B, BM = tanaka_b(X), tanaka_b(-X)
 
-assert abs((BM - B)[1:] - 2 * X[1]).max() < 1e-12 and round(float(2 * X[1]), 4) == 0.0474
+assert abs((BM - B)[1:] - 2 * X[1]).max() < 1e-12 and abs(float(2 * X[1]) - 0.0474) < 5e-5
 assert -0.5 < X.min() and X.max() < 1.2 and -0.85 < B.min() and BM.max() < 0.35
 
 ALT = ("Two panels. The first one shows a ragged path X from 0 to about 0.43 and its mirror image -X, dashed, from 0 "

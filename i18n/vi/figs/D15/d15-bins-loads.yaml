@@ -1,0 +1,6 @@
+# The labels of figs/D15/d15-bins-loads.py in Vietnamese.
+'$\text{load}$': '$\text{tải}$'
+'one choice': 'một lựa chọn'
+'two choices': 'hai lựa chọn'
+alt:
+  d15-bins-loads: "Biểu đồ cột của số hộp theo tải, từ 0 đến 5, với hai cột ở mỗi tải. Các cột của một lựa chọn giảm từ khoảng 370 hộp ở tải 0 và tải 1 xuống 14 hộp ở tải 4 và 3 hộp ở tải 5. Các cột của hai lựa chọn vào khoảng 240 ở tải 0, trên 500 ở tải 1, khoảng 220 ở tải 2, và 10 ở tải 3, không có cột nào ở tải lớn hơn 3."

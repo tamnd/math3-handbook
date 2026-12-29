@@ -1,0 +1,8 @@
+key: liumeng2026
+type: preprint
+authors: [Chenghua Liu, Boning Meng]
+title: Bounded relative boundary implies narrow DNF approximation
+year: 2026
+arxiv: "2609.00240"
+open: true
+note: First version of 31 August 2026, second version of 6 November 2026 with a linked Lean repository. Claims that a monotone function with bounded relative boundary is close to a DNF of small width. The arXiv page named no journal on 29 December 2026. Not refereed.

@@ -5,11 +5,15 @@
 // sum, and EdgeMixedArea computes twice the mixed area by the edge formula.
 // ZonotopeVolume adds the absolute determinants of all n-subsets of the
 // generators. MeanWidth computes the mean width of a polytope in space from
-// its corners by a quadrature rule on the sphere.
+// its corners by a quadrature rule on the sphere. MeanShadow computes the
+// mean area of the shadows of a polytope in space from its facets, by the
+// same rule. Zeros finds the common zeros in (C*)^2 of two polynomials in two
+// variables by Newton's method from a grid of starting points.
 package mixed
 
 import (
 	"math"
+	"math/cmplx"
 	"sort"
 )
 
@@ -180,6 +184,116 @@ func MeanWidth(corners [][3]float64, k int) float64 {
 	}
 	// Each point carries the area 4 pi / (2 k^2), and the mean divides by 4 pi.
 	return sum / (2 * float64(k) * float64(k))
+}
+
+// endregion
+
+// Facet is a facet of a polytope in space: its area and its outer unit normal.
+type Facet struct {
+	Area   float64
+	Normal [3]float64
+}
+
+// region meanshadow
+// MeanShadow returns the mean over the unit sphere of the area of the shadow
+// of the polytope on the plane orthogonal to u. By the formula of Cauchy in
+// Section 6.8, this area is (1/2) * sum of A_F |<u, n_F>| over the facets F.
+// The rule is the rule of MeanWidth, with k layers and 2k angles.
+func MeanShadow(facets []Facet, k int) float64 {
+	sum := 0.0
+	for i := 0; i < k; i++ {
+		z := -1 + (float64(i)+0.5)*2/float64(k)
+		r := math.Sqrt(1 - z*z)
+		for j := 0; j < 2*k; j++ {
+			phi := (float64(j) + 0.5) * math.Pi / float64(k)
+			u := [3]float64{r * math.Cos(phi), r * math.Sin(phi), z}
+			for _, f := range facets {
+				n := f.Normal
+				sum += 0.5 * f.Area * math.Abs(u[0]*n[0]+u[1]*n[1]+u[2]*n[2])
+			}
+		}
+	}
+	return sum / (2 * float64(k) * float64(k))
+}
+
+// endregion
+
+// Term is the monomial C x^I y^J.
+type Term struct {
+	C    complex128
+	I, J int
+}
+
+// Poly is a polynomial in x and y, a sum of terms.
+type Poly []Term
+
+// eval returns p(x, y) and the two partial derivatives of p at (x, y).
+func (p Poly) eval(x, y complex128) (v, dx, dy complex128) {
+	for _, t := range p {
+		m := t.C * cmplx.Pow(x, complex(float64(t.I), 0)) * cmplx.Pow(y, complex(float64(t.J), 0))
+		v += m
+		if t.I > 0 {
+			dx += complex(float64(t.I), 0) * m / x
+		}
+		if t.J > 0 {
+			dy += complex(float64(t.J), 0) * m / y
+		}
+	}
+	return v, dx, dy
+}
+
+// region zeros
+// Zeros returns the common zeros of p and q with x != 0 and y != 0. It runs
+// Newton's method from each pair of starting points on a grid of radii and
+// angles, keeps the limits where |p| and |q| are below 1e-12, and removes
+// copies. A grid can miss a zero, so the result is a lower bound for the
+// number of zeros; the tests compare it with the bound of Bernstein.
+func Zeros(p, q Poly) [][2]complex128 {
+	var grid []complex128
+	for _, r := range []float64{0.3, 1, 3} {
+		for a := 0; a < 12; a++ {
+			grid = append(grid, cmplx.Rect(r, (float64(a)+0.25)*math.Pi/6))
+		}
+	}
+	var out [][2]complex128
+	for _, x0 := range grid {
+		for _, y0 := range grid {
+			x, y := x0, y0
+			for it := 0; it < 60; it++ {
+				f, fx, fy := p.eval(x, y)
+				g, gx, gy := q.eval(x, y)
+				d := fx*gy - fy*gx
+				if d == 0 {
+					break
+				}
+				// Newton step: solve J (dx, dy) = -(f, g) by Cramer's rule.
+				x -= (f*gy - fy*g) / d
+				y -= (fx*g - f*gx) / d
+				if x == 0 || y == 0 || cmplx.IsNaN(x) || cmplx.IsNaN(y) || cmplx.Abs(x) > 1e6 || cmplx.Abs(y) > 1e6 {
+					break
+				}
+			}
+			if x == 0 || y == 0 || cmplx.IsNaN(x) || cmplx.IsNaN(y) || cmplx.Abs(x) < 1e-6 || cmplx.Abs(y) < 1e-6 {
+				continue
+			}
+			f, _, _ := p.eval(x, y)
+			g, _, _ := q.eval(x, y)
+			if cmplx.Abs(f) > 1e-12 || cmplx.Abs(g) > 1e-12 {
+				continue
+			}
+			seen := false
+			for _, z := range out {
+				if cmplx.Abs(z[0]-x) < 1e-8 && cmplx.Abs(z[1]-y) < 1e-8 {
+					seen = true
+					break
+				}
+			}
+			if !seen {
+				out = append(out, [2]complex128{x, y})
+			}
+		}
+	}
+	return out
 }
 
 // endregion

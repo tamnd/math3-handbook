@@ -47,13 +47,13 @@ For a convex body with interior points the lower limit is the limit $D(K, B)$ of
 ::: proposition prop:brmk-content (A lower bound for the content) {lean="none: Mathlib has no Minkowski content"}
 Each nonempty compact set $A \subseteq \mathbb{R}^n$ satisfies
 $$ \mathcal{M}(A) \ge n \kappa_n^{1/n} \operatorname{vol}(A)^{(n-1)/n} , $$
-with equality for the balls $A = x + rB$, $r \ge 0$.
+with equality for the balls $A = x + rB$, $r \ge 0$. For $n = 1$ the power $\operatorname{vol}(A)^0$ is $1$, also when $\operatorname{vol}(A) = 0$.
 :::
 
 ::: proof
 Let $V = \operatorname{vol}(A)$. The set $A + sB$ is compact, and $\operatorname{vol}(sB) = s^n \kappa_n$. So @thm:brmk-compact gives $\operatorname{vol}(A + sB)^{1/n} \ge V^{1/n} + s \kappa_n^{1/n}$. Expand the $n$-th power with the binomial theorem and keep two terms:
 $$ \operatorname{vol}(A + sB) - V \ge \big( V^{1/n} + s \kappa_n^{1/n} \big)^n - V \ge n V^{(n-1)/n} \kappa_n^{1/n} s . $$
-Divide by $s$ and take the lower limit. For $A = x + rB$ we have $\operatorname{vol}(A + sB) = (r + s)^n \kappa_n$, so $\mathcal{M}(A) = n r^{n-1} \kappa_n = n \kappa_n^{1/n} (r^n \kappa_n)^{(n-1)/n}$.
+Divide by $s$ and take the lower limit. For $A = x + rB$ we have $\operatorname{vol}(A + sB) = (r + s)^n \kappa_n$, so $\mathcal{M}(A) = n r^{n-1} \kappa_n = n \kappa_n^{1/n} (r^n \kappa_n)^{(n-1)/n}$, with $0^0 = 1$ for $n = 1$ and $r = 0$.
 :::
 
 So among the compact sets of a given volume the ball has the least Minkowski content. In the plane the bound is $2\sqrt{\pi \operatorname{vol}(A)}$. For the square it reads $4 \ge 2\sqrt{\pi} \approx 3.545$. Chapter 8 defines the surface area of a convex body and proves the isoperimetric inequality with its case of equality. The bound above is its form for compact sets.

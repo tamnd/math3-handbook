@@ -23,7 +23,7 @@ where $(u, w)$ is the point with the first $j$ coordinates $u$ and the last $n -
 
 Now let $j \ge 1$, $S \subseteq [j-1]$ and $w \in \{-1, 1\}^{n-j}$. Split $u \in \{-1, 1\}^j$ as $(u', b)$ with $u' \in \{-1, 1\}^{j-1}$ and $b = u_j$. Then $\chi_S(u) = \chi_S(u')$ and $\chi_{S \cup \{j\}}(u) = \chi_S(u') \, b$. Sum first over $u'$ and then over $b \in \{1, -1\}$:
 
-$$ a_j(S, w) = a_{j-1}\big(S, (1, w)\big) + a_{j-1}\big(S, (-1, w)\big) , \qquad a_j(S \cup \{j\}, w) = a_{j-1}\big(S, (1, w)\big) - a_{j-1}\big(S, (-1, w)\big) . $$
+$$ \begin{aligned} a_j(S, w) &= a_{j-1}\big(S, (1, w)\big) + a_{j-1}\big(S, (-1, w)\big) , \\ a_j(S \cup \{j\}, w) &= a_{j-1}\big(S, (1, w)\big) - a_{j-1}\big(S, (-1, w)\big) . \end{aligned} $$
 
 So round $j$ makes one addition and one subtraction for each pair $(S, w)$ with $S \subseteq [j-1]$ and $w \in \{-1, 1\}^{n-j}$. There are $2^{j-1} \cdot 2^{n-j} = 2^{n-1}$ such pairs. The $n$ rounds make $n 2^{n-1}$ additions and $n 2^{n-1}$ subtractions.
 :::

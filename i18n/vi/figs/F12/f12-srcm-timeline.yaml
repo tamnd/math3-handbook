@@ -1,0 +1,21 @@
+# The labels of figs/F12/f12-srcm-timeline.py in Vietnamese.
+'2000 BCE': '2000 TCN'
+'1000 BCE': '1000 TCN'
+'1000 CE': '1000 CN'
+'2000 CE': '2000 CN'
+'BM 13901': 'BM 13901'
+'Plimpton 322': 'Plimpton 322'
+'Pythagoras': 'Pythagoras'
+'Euclid': 'Euclid'
+'Archimedes': 'Archimedes'
+'Vitruvius': 'Vitruvius'
+'Iamblichus': 'Iamblichus'
+'Theon': 'Theon'
+'al-Khwarizmi': 'al-Khwarizmi'
+'Bodleian Euclid': 'Euclid Bodleian'
+'Bakhshali': 'Bakhshali'
+'Cardano': 'Cardano'
+'Heiberg': 'Heiberg'
+'Galois': 'Galois'
+alt:
+  f12-srcm-timeline: "Một trục nằm ngang từ năm 2000 trước Công nguyên tới năm 2000 sau Công nguyên, có vạch chia và các đường đứng nhạt màu cách nhau 500 năm. Phía trên trục, trên bốn hàng, có các dấu kèm tên: BM 13901 từ 1800 tới 1600 trước Công nguyên, Plimpton 322 từ 1822 tới 1762 trước Công nguyên, Pythagoras khoảng từ 572 tới 497 trước Công nguyên, Euclid khoảng năm 300 trước Công nguyên, Archimedes từ 287 tới 212 trước Công nguyên, Vitruvius vào thế kỷ 1 trước Công nguyên, Iamblichus và Theon vào thế kỷ 4 sau Công nguyên, al-Khwarizmi vào đầu thế kỷ 9, bản Euclid Bodleian năm 888, bản chép tay Bakhshali từ 889 tới 979, Cardano năm 1545, Galois từ 1831 tới 1846, và Heiberg từ 1883 tới 1888."

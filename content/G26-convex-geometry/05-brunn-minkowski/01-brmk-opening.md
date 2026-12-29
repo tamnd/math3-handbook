@@ -14,7 +14,7 @@ Both rectangles have the area $4$, and $25$ is much more than $4 + 4 = 8$. The s
 
 Now take two equal squares $Q = [0, 2]^2$. Then $Q + Q = [0, 4]^2$ has the area $16$, and the square roots give $4 = 2 + 2$. So the square root of the area can add up exactly, while the area itself never does here: $16 > 4 + 4$.
 
-The same holds for every convex body $K$ and every $\lambda \ge 0$. A point $x + \lambda y$ with $x, y \in K$ is $(1 + \lambda)$ times the convex combination $\frac{1}{1 + \lambda} x + \frac{\lambda}{1 + \lambda} y$ of two points of $K$. So $K + \lambda K \subseteq (1 + \lambda) K$, and $(1 + \lambda) x = x + \lambda x$ gives the reverse inclusion. A dilate by $\lambda$ multiplies the volume by $\lambda^n$ (@prop:omeas-dilation), so
+The same holds for every convex body $K$ (@def:cbod-convex-body) and every $\lambda \ge 0$. A point $x + \lambda y$ with $x, y \in K$ is $(1 + \lambda)$ times the convex combination $\frac{1}{1 + \lambda} x + \frac{\lambda}{1 + \lambda} y$ of two points of $K$. So $K + \lambda K \subseteq (1 + \lambda) K$, and $(1 + \lambda) x = x + \lambda x$ gives the reverse inclusion. A dilate by $\lambda$ multiplies the volume by $\lambda^n$ (@prop:omeas-dilation), so
 $$ \operatorname{vol}(K + \lambda K)^{1/n} = (1 + \lambda) \operatorname{vol}(K)^{1/n} = \operatorname{vol}(K)^{1/n} + \operatorname{vol}(\lambda K)^{1/n} . $$ {#eq:brmk-homothetic}
 A translation does not change a volume, and $(K + x) + (\lambda K + y) = (K + \lambda K) + (x + y)$. So @eq:brmk-homothetic holds for $K + x$ and $\lambda K + y$ as well.
 

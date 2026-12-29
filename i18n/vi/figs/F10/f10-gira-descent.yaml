@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-gira-descent.py in Vietnamese.
+'(a)~two arcs and their overlap': '(a)~hai cung và phần giao của chúng'
+'(b)~two copies of each, glued': '(b)~hai bản sao của mỗi cung, đã dán'
+alt:
+  f10-gira-descent: "Hai hình. Trong hình thứ nhất, hai cung của một đường tròn được vẽ ở hai bán kính: cung U 1 không chứa điểm tận cùng bên trái, và cung U 2 không chứa điểm tận cùng bên phải. Nửa trên được ghi V cộng, và nửa dưới được ghi V trừ. Trong hình thứ hai, bốn cung ở bốn bán kính biểu diễn hai bản sao của mỗi cung. Trên nửa trên, các đường nét đứt nối mỗi bản sao của U 1 với bản sao của U 2 có cùng dấu. Trên nửa dưới, các đường nét đứt nối mỗi bản sao của U 1 với bản sao của U 2 có dấu kia."

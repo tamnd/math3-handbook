@@ -5501,6 +5501,165 @@
     vi: lý thuyết kiểu đồng luân
   home: F7/11-identity-types/06-idty-homotopy
   prerequisites: [identity-type, univalence-axiom]
+- id: path-concatenation
+  term:
+    en: path concatenation
+    vi: phép nối đường
+  forms:
+    en: [concatenation of paths, concatenations of paths]
+    vi: [các phép nối đường]
+  home: F11/02-paths-and-groupoid-laws/02-pths-concatenation
+  prerequisites: [identity-type, path-induction]
+- id: dependent-action-on-paths
+  term:
+    en: dependent action on paths
+    vi: tác động phụ thuộc lên đường
+  home: F11/02-paths-and-groupoid-laws/03-pths-action
+  prerequisites: [dependent-function-type, transport-along-path]
+- id: homotopy-of-functions
+  term:
+    en: homotopy of functions
+    vi: đồng luân giữa các hàm
+  forms:
+    en: [homotopies of functions]
+  home: F11/02-paths-and-groupoid-laws/03-pths-action
+  prerequisites: [identity-type, dependent-function-type]
+- id: dependent-path
+  term:
+    en: path over a path
+    vi: đường nằm trên một đường
+  forms:
+    en: [paths over a path, paths over paths]
+    vi: [các đường nằm trên một đường]
+  home: F11/02-paths-and-groupoid-laws/04-pths-transport
+  prerequisites: [transport-along-path, identity-type]
+- id: pointed-type
+  term:
+    en: pointed type
+    vi: kiểu có điểm gốc
+  forms:
+    en: [pointed types]
+    vi: [các kiểu có điểm gốc]
+  home: F11/02-paths-and-groupoid-laws/06-pths-loops
+  prerequisites: [sigma-type, universe-of-types]
+- id: pointed-map
+  term:
+    en: pointed map
+    vi: ánh xạ bảo toàn điểm gốc
+  forms:
+    en: [pointed maps]
+    vi: [các ánh xạ bảo toàn điểm gốc]
+  home: F11/02-paths-and-groupoid-laws/06-pths-loops
+  prerequisites: [pointed-type, identity-type]
+- id: loop-space-of-type
+  term:
+    en: loop space of a type
+    vi: không gian vòng của một kiểu
+  forms:
+    en: [loop spaces of types]
+  home: F11/02-paths-and-groupoid-laws/06-pths-loops
+  prerequisites: [pointed-type, identity-type]
+- id: whiskering-of-paths
+  term:
+    en: whiskering
+    vi: phép ghép râu
+  forms:
+    en: [whiskerings]
+  home: F11/02-paths-and-groupoid-laws/06-pths-loops
+  prerequisites: [path-concatenation, path-induction]
+- id: encode-decode-method
+  term:
+    en: encode-decode method
+    vi: phương pháp mã hóa và giải mã
+  home: F11/02-paths-and-groupoid-laws/07-pths-codes
+  prerequisites: [identity-type, transport-along-path, bi-invertible-map]
+- id: singleton-type
+  term:
+    en: singleton type
+    vi: kiểu một điểm có gốc
+  forms:
+    en: [singleton types]
+  home: F11/03-equivalences-and-contractible-types/03-eqvt-contractible
+  prerequisites: [identity-type, sigma-type, contractible-type]
+- id: homotopy-fibre-of-map
+  term:
+    en: homotopy fiber of a map of types
+    vi: thớ đồng luân của một ánh xạ
+  forms:
+    en: [homotopy fiber, homotopy fibers]
+    vi: [thớ đồng luân, các thớ đồng luân]
+  home: F11/03-equivalences-and-contractible-types/04-eqvt-fibres
+  prerequisites: [identity-type, sigma-type]
+- id: half-adjoint-equivalence
+  term:
+    en: half adjoint equivalence
+    vi: tương đương nửa liên hợp
+  forms:
+    en: [half adjoint equivalences]
+  home: F11/03-equivalences-and-contractible-types/05-eqvt-adjoint
+  prerequisites: [bi-invertible-map, identity-type, dependent-function-type]
+- id: contractible-map
+  term:
+    en: contractible map
+    vi: ánh xạ có thớ co rút được
+  forms:
+    en: [contractible maps]
+  home: F11/03-equivalences-and-contractible-types/05-eqvt-adjoint
+  prerequisites: [contractible-type, homotopy-fibre-of-map]
+- id: fibrewise-equivalence
+  term:
+    en: fiberwise equivalence
+    vi: tương đương theo từng thớ
+  forms:
+    en: [fiberwise equivalences]
+  home: F11/03-equivalences-and-contractible-types/07-eqvt-families
+  prerequisites: [bi-invertible-map, sigma-type, dependent-function-type]
+- id: fundamental-theorem-of-identity-types
+  term:
+    en: fundamental theorem of identity types
+    vi: định lý cơ bản về kiểu đồng nhất
+  home: F11/03-equivalences-and-contractible-types/07-eqvt-families
+  prerequisites: [identity-type, contractible-type, singleton-type, fibrewise-equivalence]
+- id: homotopy-pullback-of-types
+  term:
+    en: homotopy pullback of types
+    vi: tích thớ đồng luân
+  forms:
+    en: [homotopy pullback, homotopy pullbacks]
+    vi: [các tích thớ đồng luân]
+  home: F11/03-equivalences-and-contractible-types/08-eqvt-pullbacks
+  prerequisites: [pullback-square, sigma-type, identity-type]
+# F11 Homotopy Type Theory, Chapter 4
+- id: equivalence-induction
+  term:
+    en: equivalence induction
+    vi: quy nạp tương đương
+  forms:
+    en: [induction on equivalences]
+    vi: [quy nạp theo tương đương]
+  home: F11/04-univalence-and-function-extensionality/03-uafe-induction
+  prerequisites: [univalence-axiom, bi-invertible-map, path-induction, contractible-type]
+- id: weak-function-extensionality
+  term:
+    en: weak function extensionality
+    vi: tính ngoại diên yếu của hàm
+  home: F11/04-univalence-and-function-extensionality/04-uafe-funext
+  prerequisites: [contractible-type, dependent-function-type, univalence-axiom]
+- id: type-family-classifier
+  term:
+    en: classifying map of a type family
+    vi: ánh xạ phân loại của một họ kiểu
+  forms:
+    en: [classifying maps of type families]
+    vi: [các ánh xạ phân loại của họ kiểu]
+  home: F11/04-univalence-and-function-extensionality/07-uafe-families
+  prerequisites: [universe-of-types, sigma-type, univalence-axiom, subobject-classifier]
+- id: transport-of-structure
+  term:
+    en: transport of structure
+    vi: vận chuyển cấu trúc
+  home: F11/04-univalence-and-function-extensionality/08-uafe-structure
+  prerequisites: [univalence-axiom, transport-along-path, monoid]
 - id: kernel-expression
   term:
     en: kernel expression
@@ -9065,3 +9224,871 @@
     vi: [các tính chất thứ tự chặt]
   home: F8/12-stability-forking/08-stbl-map
   prerequisites: [complete-theory]
+# F10 Topos Theory, Chapter 1
+- id: subpresheaf
+  term:
+    en: subpresheaf
+    vi: tiền bó con
+  forms:
+    en: [subpresheaves]
+    vi: [các tiền bó con]
+  home: F10/01-presheaf-categories/03-pshf-by-stages
+  prerequisites: [presheaf]
+  mathlib: CategoryTheory.Subfunctor
+- id: global-element
+  term:
+    en: global element
+    vi: phần tử toàn cục
+  forms:
+    en: [global elements]
+    vi: [các phần tử toàn cục]
+  home: F10/01-presheaf-categories/03-pshf-by-stages
+  prerequisites: [presheaf, terminal-object]
+- id: sieve
+  term:
+    en: sieve
+    vi: sàng
+  forms:
+    en: [sieves]
+    vi: [các sàng]
+  home: F10/01-presheaf-categories/04-pshf-sieves
+  prerequisites: [presheaf, subpresheaf]
+  mathlib: CategoryTheory.Sieve
+- id: subobject-classifier
+  term:
+    en: subobject classifier
+    vi: bộ phân loại vật con
+  forms:
+    en: [subobject classifiers]
+    vi: [các bộ phân loại vật con]
+  home: F10/01-presheaf-categories/04-pshf-sieves
+  prerequisites: [subobject, terminal-object, monomorphism]
+  mathlib: CategoryTheory.Subobject.Classifier
+- id: truth-value-object
+  term:
+    en: object of truth values
+    vi: vật các giá trị chân lý
+  forms:
+    en: [objects of truth values]
+    vi: [các vật các giá trị chân lý]
+  home: F10/01-presheaf-categories/04-pshf-sieves
+  prerequisites: [subobject-classifier, truth-value]
+- id: power-object
+  term:
+    en: power object
+    vi: vật tập lũy thừa
+  forms:
+    en: [power objects]
+    vi: [các vật tập lũy thừa]
+  home: F10/01-presheaf-categories/06-pshf-exponentials
+  prerequisites: [subobject-classifier, exponential-object]
+- id: heyting-algebra
+  term:
+    en: Heyting algebra
+    vi: đại số Heyting
+  forms:
+    en: [Heyting algebras]
+    vi: [các đại số Heyting]
+  home: F10/01-presheaf-categories/07-pshf-heyting
+  prerequisites: [partial-order, boolean-algebra]
+  mathlib: HeytingAlgebra
+- id: heyting-implication
+  term:
+    en: Heyting implication
+    vi: phép kéo theo Heyting
+  home: F10/01-presheaf-categories/07-pshf-heyting
+  prerequisites: [heyting-algebra]
+# F10 Topos Theory, Chapter 2
+- id: matching-family
+  term:
+    en: matching family
+    vi: họ tương thích
+  forms:
+    en: [matching families]
+    vi: [các họ tương thích]
+  home: F10/02-topologies-sites/02-gtop-sieve-calculus
+  prerequisites: [presheaf]
+  mathlib: CategoryTheory.Presieve.FamilyOfElements.SieveCompatible
+- id: grothendieck-topology
+  term:
+    en: Grothendieck topology
+    vi: tôpô Grothendieck
+  forms:
+    en: [Grothendieck topologies]
+    vi: [các tôpô Grothendieck]
+  home: F10/02-topologies-sites/03-gtop-topologies
+  prerequisites: [presheaf, sieve, small-category]
+  mathlib: CategoryTheory.GrothendieckTopology
+- id: site
+  term:
+    en: site
+    vi: site
+  forms:
+    en: [sites]
+    vi: [các site]
+  home: F10/02-topologies-sites/03-gtop-topologies
+  prerequisites: [grothendieck-topology]
+- id: covering-sieve
+  term:
+    en: covering sieve
+    vi: sàng phủ
+  forms:
+    en: [covering sieves]
+    vi: [các sàng phủ]
+  home: F10/02-topologies-sites/03-gtop-topologies
+  prerequisites: [grothendieck-topology]
+- id: dense-topology
+  term:
+    en: dense topology
+    vi: tôpô trù mật
+  forms:
+    en: [dense topologies]
+    vi: [các tôpô trù mật]
+  home: F10/02-topologies-sites/03-gtop-topologies
+  prerequisites: [grothendieck-topology, partial-order]
+  mathlib: CategoryTheory.GrothendieckTopology.dense
+- id: atomic-topology
+  term:
+    en: atomic topology
+    vi: tôpô nguyên tử
+  forms:
+    en: [atomic topologies]
+    vi: [các tôpô nguyên tử]
+  home: F10/02-topologies-sites/03-gtop-topologies
+  prerequisites: [grothendieck-topology]
+- id: grothendieck-pretopology
+  term:
+    en: basis for a Grothendieck topology
+    vi: cơ sở của tôpô Grothendieck
+  forms:
+    en: [bases for a Grothendieck topology, basis for a topology, bases for topologies]
+    vi: [các cơ sở của tôpô Grothendieck]
+  home: F10/02-topologies-sites/04-gtop-bases
+  prerequisites: [grothendieck-topology]
+- id: frame-lattice
+  term:
+    en: frame (lattice)
+    vi: khung
+  forms:
+    en: [frame, frames]
+    vi: [các khung]
+  home: F10/02-topologies-sites/05-gtop-frames
+  prerequisites: [heyting-algebra, partial-order]
+  mathlib: Order.Frame
+- id: separated-presheaf
+  term:
+    en: separated presheaf
+    vi: tiền bó tách
+  forms:
+    en: [separated presheaves]
+    vi: [các tiền bó tách]
+  home: F10/02-topologies-sites/06-gtop-sheaves
+  prerequisites: [grothendieck-topology, presheaf]
+- id: canonical-topology
+  term:
+    en: canonical topology
+    vi: tôpô chính tắc
+  forms:
+    en: [canonical topologies]
+    vi: [các tôpô chính tắc]
+  home: F10/02-topologies-sites/07-gtop-canonical
+  prerequisites: [grothendieck-topology, representable-functor]
+  mathlib: CategoryTheory.Sheaf.canonicalTopology
+- id: subcanonical-topology
+  term:
+    en: subcanonical topology
+    vi: tôpô dưới chính tắc
+  forms:
+    en: [subcanonical, subcanonical topologies]
+    vi: [dưới chính tắc, các tôpô dưới chính tắc]
+  home: F10/02-topologies-sites/07-gtop-canonical
+  prerequisites: [canonical-topology]
+- id: zariski-site
+  term:
+    en: Zariski site
+    vi: site Zariski
+  home: F10/02-topologies-sites/08-gtop-zariski
+  prerequisites: [grothendieck-topology, commutative-ring, ring-localization]
+# F12 History of Mathematics, Chapter 1
+- id: primary-source
+  term:
+    en: primary source
+    vi: nguồn sơ cấp
+  forms:
+    en: [primary sources, secondary source, secondary sources, tertiary source, tertiary sources]
+    vi: [các nguồn sơ cấp, nguồn thứ cấp, các nguồn thứ cấp, nguồn tam cấp, các nguồn tam cấp]
+  home: F12/01-sources-and-methods/02-srcm-kinds
+  prerequisites: []
+- id: critical-edition
+  term:
+    en: critical edition
+    vi: ấn bản phê bình
+  forms:
+    en: [critical editions, apparatus]
+    vi: [các ấn bản phê bình, phần khảo dị]
+  home: F12/01-sources-and-methods/03-srcm-editions
+  prerequisites: [primary-source]
+- id: conformal-translation
+  term:
+    en: conformal translation
+    vi: bản dịch sát cấu trúc
+  forms:
+    en: [conformal translations]
+    vi: [các bản dịch sát cấu trúc]
+  home: F12/01-sources-and-methods/03-srcm-editions
+  prerequisites: [primary-source]
+- id: conventional-radiocarbon-age
+  term:
+    en: conventional radiocarbon age
+    vi: tuổi cacbon phóng xạ quy ước
+  forms:
+    en: [conventional radiocarbon ages, radiocarbon age, radiocarbon ages]
+    vi: [các tuổi cacbon phóng xạ quy ước, tuổi cacbon phóng xạ]
+  home: F12/01-sources-and-methods/04-srcm-dating
+  prerequisites: [half-life, natural-logarithm]
+- id: inverse-variance-weighted-mean
+  term:
+    en: inverse-variance weighted mean
+    vi: trung bình có trọng số nghịch đảo phương sai
+  forms:
+    en: [inverse-variance weighted means]
+    vi: [các trung bình có trọng số nghịch đảo phương sai]
+  home: F12/01-sources-and-methods/04-srcm-dating
+  prerequisites: [variance-school, expected-value]
+- id: historical-legend
+  term:
+    en: legend (historical)
+    vi: truyền thuyết (lịch sử)
+  forms:
+    en: [legend, legends]
+    vi: [truyền thuyết, các truyền thuyết]
+  home: F12/01-sources-and-methods/06-srcm-legends
+  prerequisites: [primary-source]
+- id: plus-construction
+  term:
+    en: plus construction
+    vi: phép dựng cộng
+  forms:
+    en: [plus constructions]
+    vi: [các phép dựng cộng]
+  home: F10/03-sheaves-sites/02-shfs-plus
+  prerequisites: [matching-family, covering-sieve, filtered-colimit]
+  mathlib: CategoryTheory.GrothendieckTopology.plusObj
+- id: associated-sheaf-on-site
+  term:
+    en: associated sheaf on a site
+    vi: bó liên kết trên site
+  forms:
+    en: [associated sheaf, associated sheaves, associated sheaf functor]
+    vi: [bó liên kết, các bó liên kết, hàm tử bó liên kết]
+  home: F10/03-sheaves-sites/03-shfs-sheafification
+  prerequisites: [plus-construction, sheafification, reflective-subcategory]
+  mathlib: CategoryTheory.presheafToSheaf
+- id: locally-surjective-map
+  term:
+    en: locally surjective map
+    vi: ánh xạ toàn ánh địa phương
+  forms:
+    en: [locally surjective, locally surjective maps, locally injective, locally injective map]
+    vi: [toàn ánh địa phương, các ánh xạ toàn ánh địa phương, đơn ánh địa phương]
+  home: F10/03-sheaves-sites/03-shfs-sheafification
+  prerequisites: [covering-sieve, presheaf]
+  mathlib: CategoryTheory.Presheaf.IsLocallySurjective
+- id: closed-sieve
+  term:
+    en: closed sieve
+    vi: sàng đóng
+  forms:
+    en: [closed sieves, closure of a sieve]
+    vi: [các sàng đóng, bao đóng của một sàng]
+  home: F10/03-sheaves-sites/06-shfs-classifier
+  prerequisites: [sieve, grothendieck-topology]
+  mathlib: CategoryTheory.GrothendieckTopology.IsClosed
+- id: subsheaf
+  term:
+    en: subsheaf
+    vi: bó con
+  forms:
+    en: [subsheaves]
+    vi: [các bó con]
+  home: F10/03-sheaves-sites/07-shfs-subsheaves
+  prerequisites: [subpresheaf, closed-sieve, heyting-algebra]
+- id: comparison-lemma
+  term:
+    en: comparison lemma
+    vi: bổ đề so sánh
+  home: F10/03-sheaves-sites/08-shfs-comparison
+  prerequisites: [dense-subsite, equivalence-of-categories]
+  mathlib: CategoryTheory.Functor.IsDenseSubsite.sheafEquiv
+- id: dense-subsite
+  term:
+    en: dense subsite
+    vi: site con trù mật
+  forms:
+    en: [dense subsites, dense full subcategory]
+    vi: [các site con trù mật, phạm trù con đầy trù mật]
+  home: F10/03-sheaves-sites/08-shfs-comparison
+  prerequisites: [site, full-subcategory, covering-sieve]
+  mathlib: CategoryTheory.Functor.IsDenseSubsite
+- id: grothendieck-topos
+  term:
+    en: Grothendieck topos
+    vi: topos Grothendieck
+  forms:
+    en: [Grothendieck toposes]
+    vi: [các topos Grothendieck]
+  home: F10/03-sheaves-sites/08-shfs-comparison
+  prerequisites: [site, sheaf, equivalence-of-categories]
+- id: continuous-group-set
+  term:
+    en: continuous $G$-set
+    vi: $G$-tập liên tục
+  forms:
+    en: [continuous $G$-sets, continuous G-set, continuous action]
+    vi: [các G-tập liên tục, tác động liên tục]
+  home: F10/03-sheaves-sites/09-shfs-continuous-actions
+  prerequisites: [topological-group, group-action, stabilizer]
+# F10 Topos Theory, Chapter 4
+- id: disjoint-coproduct
+  term:
+    en: disjoint coproduct
+    vi: đối tích rời
+  forms:
+    en: [disjoint coproducts, disjoint and stable coproducts, disjoint sum]
+    vi: [các đối tích rời]
+  home: F10/04-giraud/02-gira-sums
+  prerequisites: [coproduct, monomorphism, initial-object, pullback-square]
+  mathlib: CategoryTheory.Limits.CoproductDisjoint
+- id: kernel-pair
+  term:
+    en: kernel pair
+    vi: cặp hạt nhân
+  forms:
+    en: [kernel pairs]
+    vi: [các cặp hạt nhân]
+  home: F10/04-giraud/03-gira-quotients
+  prerequisites: [pullback-square]
+  mathlib: CategoryTheory.IsKernelPair
+- id: internal-equivalence-relation
+  term:
+    en: internal equivalence relation
+    vi: quan hệ tương đương nội tại
+  forms:
+    en: [internal equivalence relations]
+    vi: [các quan hệ tương đương nội tại]
+  home: F10/04-giraud/03-gira-quotients
+  prerequisites: [equivalence-relation, monomorphism, pullback-square]
+- id: effective-equivalence-relation
+  term:
+    en: effective equivalence relation
+    vi: quan hệ tương đương hữu hiệu
+  forms:
+    en: [effective equivalence relations, effective]
+    vi: [các quan hệ tương đương hữu hiệu]
+  home: F10/04-giraud/03-gira-quotients
+  prerequisites: [internal-equivalence-relation, kernel-pair]
+- id: effective-epimorphism
+  term:
+    en: effective epimorphism
+    vi: toàn cấu hữu hiệu
+  forms:
+    en: [effective epimorphisms, effective epi]
+    vi: [các toàn cấu hữu hiệu]
+  home: F10/04-giraud/03-gira-quotients
+  prerequisites: [kernel-pair, coequalizer, epimorphism]
+  mathlib: CategoryTheory.EffectiveEpi
+- id: generating-set-of-objects
+  term:
+    en: generating set of objects
+    vi: tập sinh các vật
+  forms:
+    en: [generating set, generating sets, generators of a category]
+    vi: [các tập sinh]
+  home: F10/04-giraud/04-gira-generators
+  prerequisites: [category, coproduct, epimorphism]
+  mathlib: CategoryTheory.ObjectProperty.IsSeparating
+- id: giraud-theorem
+  term:
+    en: Giraud's theorem
+    vi: định lý Giraud
+  home: F10/04-giraud/05-gira-site
+  prerequisites: [grothendieck-topos, disjoint-coproduct, effective-equivalence-relation, effective-epimorphism, generating-set-of-objects]
+- id: localic-topos
+  term:
+    en: localic topos
+    vi: topos locale
+  forms:
+    en: [localic toposes, localic]
+    vi: [các topos locale]
+  home: F10/04-giraud/08-gira-localic
+  prerequisites: [grothendieck-topos, frame-lattice]
+- id: pretopos
+  term:
+    en: pretopos
+    vi: tiền topos
+  forms:
+    en: [pretoposes]
+    vi: [các tiền topos]
+  home: F10/04-giraud/09-gira-non-examples
+  prerequisites: [disjoint-coproduct, effective-equivalence-relation, effective-epimorphism]
+# F10 Topos Theory, Chapter 5
+- id: elementary-topos
+  term:
+    en: elementary topos
+    vi: topos sơ cấp
+  forms:
+    en: [elementary toposes]
+    vi: [các topos sơ cấp]
+  home: F10/05-elementary-toposes/02-etop-axioms
+  prerequisites: [power-object, subobject, terminal-object, equalizer]
+- id: classifying-map
+  term:
+    en: classifying map
+    vi: ánh xạ phân loại
+  forms:
+    en: [classifying maps]
+    vi: [các ánh xạ phân loại]
+  home: F10/05-elementary-toposes/02-etop-axioms
+  prerequisites: [subobject-classifier, monomorphism]
+  mathlib: CategoryTheory.HasSubobjectClassifier.χ
+- id: singleton-map
+  term:
+    en: singleton map
+    vi: ánh xạ tập một phần tử
+  forms:
+    en: [singleton maps]
+    vi: [các ánh xạ tập một phần tử]
+  home: F10/05-elementary-toposes/03-etop-exponentials
+  prerequisites: [power-object, monomorphism]
+- id: beck-chevalley-condition
+  term:
+    en: Beck-Chevalley condition
+    vi: điều kiện Beck-Chevalley
+  home: F10/05-elementary-toposes/04-etop-colimits
+  prerequisites: [power-object, monomorphism]
+- id: reflexive-pair
+  term:
+    en: reflexive pair
+    vi: cặp phản xạ
+  forms:
+    en: [reflexive pairs]
+    vi: [các cặp phản xạ]
+  home: F10/05-elementary-toposes/04-etop-colimits
+  prerequisites: [coequalizer]
+  mathlib: CategoryTheory.IsReflexivePair
+- id: slice-topos
+  term:
+    en: slice topos
+    vi: topos lát cắt
+  forms:
+    en: [slice toposes]
+    vi: [các topos lát cắt]
+  home: F10/05-elementary-toposes/05-etop-slices
+  prerequisites: [elementary-topos]
+- id: dependent-product
+  term:
+    en: dependent product
+    vi: tích phụ thuộc
+  forms:
+    en: [dependent products]
+    vi: [các tích phụ thuộc]
+  home: F10/05-elementary-toposes/05-etop-slices
+  prerequisites: [adjunction, slice-topos]
+- id: boolean-topos
+  term:
+    en: Boolean topos
+    vi: topos Boole
+  forms:
+    en: [Boolean toposes]
+    vi: [các topos Boole]
+  home: F10/05-elementary-toposes/07-etop-omega
+  prerequisites: [elementary-topos, boolean-algebra, heyting-algebra]
+- id: natural-numbers-object
+  term:
+    en: natural numbers object
+    vi: vật số tự nhiên
+  forms:
+    en: [natural numbers objects]
+    vi: [các vật số tự nhiên]
+  home: F10/05-elementary-toposes/08-etop-numbers
+  prerequisites: [terminal-object, natural-number]
+- id: well-pointed-topos
+  term:
+    en: well-pointed topos
+    vi: topos có đủ phần tử toàn cục
+  forms:
+    en: [well-pointed toposes]
+    vi: [các topos có đủ phần tử toàn cục]
+  home: F10/05-elementary-toposes/09-etop-etcs
+  prerequisites: [elementary-topos, terminal-object]
+- id: logical-functor
+  term:
+    en: logical functor
+    vi: hàm tử logic
+  forms:
+    en: [logical functors]
+    vi: [các hàm tử logic]
+  home: F10/05-elementary-toposes/09-etop-etcs
+  prerequisites: [elementary-topos, power-object]
+- id: etcs
+  term:
+    en: ETCS
+    vi: ETCS
+  home: F10/05-elementary-toposes/09-etop-etcs
+  prerequisites: [well-pointed-topos, natural-numbers-object, axiom-of-choice]
+# F10 Topos Theory, Chapter 6
+- id: internal-language-of-topos
+  term:
+    en: internal language of a topos
+    vi: ngôn ngữ nội tại của topos
+  forms:
+    en: [internal language, internal languages]
+    vi: [ngôn ngữ nội tại]
+  home: F10/06-internal-logic/02-intl-language
+  prerequisites: [elementary-topos, subobject, first-order-formula, heyting-algebra]
+- id: formula-in-context
+  term:
+    en: formula in context
+    vi: công thức trong ngữ cảnh
+  forms:
+    en: [formulas in context]
+    vi: [các công thức trong ngữ cảnh]
+  home: F10/06-internal-logic/02-intl-language
+  prerequisites: [internal-language-of-topos, first-order-formula]
+- id: kripke-joyal-semantics
+  term:
+    en: Kripke-Joyal semantics
+    vi: ngữ nghĩa Kripke-Joyal
+  forms:
+    en: [Kripke-Joyal forcing]
+    vi: [cưỡng bức Kripke-Joyal]
+  home: F10/06-internal-logic/03-intl-kripke-joyal
+  prerequisites: [internal-language-of-topos, kripke-model, sieve, grothendieck-topos]
+- id: sequent-in-context
+  term:
+    en: sequent in context
+    vi: dãy suy diễn trong ngữ cảnh
+  forms:
+    en: [sequents in context]
+    vi: [các dãy suy diễn trong ngữ cảnh]
+  home: F10/06-internal-logic/04-intl-sequents
+  prerequisites: [formula-in-context, natural-deduction, intuitionistic-logic]
+- id: dedekind-real-numbers-object
+  term:
+    en: object of Dedekind real numbers
+    vi: vật các số thực Dedekind
+  forms:
+    en: [objects of Dedekind real numbers]
+    vi: [các vật số thực Dedekind]
+  home: F10/06-internal-logic/07-intl-reals
+  prerequisites: [natural-numbers-object, power-object, dedekind-cut, internal-language-of-topos]
+- id: external-axiom-of-choice
+  term:
+    en: external axiom of choice
+    vi: tiên đề chọn ngoại tại
+  home: F10/06-internal-logic/09-intl-choice
+  prerequisites: [elementary-topos, epimorphism, axiom-of-choice]
+- id: internal-axiom-of-choice
+  term:
+    en: internal axiom of choice
+    vi: tiên đề chọn nội tại
+  home: F10/06-internal-logic/09-intl-choice
+  prerequisites: [external-axiom-of-choice, exponential-object, epimorphism]
+- id: diaconescu-choice-theorem
+  term:
+    en: Diaconescu's theorem on choice
+    vi: định lý Diaconescu về tiên đề chọn
+  home: F10/06-internal-logic/09-intl-choice
+  prerequisites: [internal-axiom-of-choice, boolean-topos, power-object]
+# F10 Topos Theory, Chapter 7
+- id: geometric-morphism
+  term:
+    en: geometric morphism
+    vi: cấu xạ hình học
+  forms:
+    en: [geometric morphisms]
+    vi: [các cấu xạ hình học]
+  home: F10/07-geometric-morphisms/02-gmor-definition
+  prerequisites: [grothendieck-topos, adjunction, left-exact-functor]
+- id: inverse-image-functor-of-toposes
+  term:
+    en: inverse image functor
+    vi: hàm tử ảnh ngược
+  forms:
+    en: [inverse image functors, inverse image]
+    vi: [các hàm tử ảnh ngược]
+  home: F10/07-geometric-morphisms/02-gmor-definition
+  prerequisites: [geometric-morphism]
+- id: flat-functor
+  term:
+    en: flat functor
+    vi: hàm tử phẳng
+  forms:
+    en: [flat functors]
+    vi: [các hàm tử phẳng]
+  home: F10/07-geometric-morphisms/03-gmor-flat
+  prerequisites: [tensor-product-of-functors, left-exact-functor, category-of-elements, grothendieck-topos]
+- id: filtering-functor
+  term:
+    en: filtering functor
+    vi: hàm tử lọc
+  forms:
+    en: [filtering functors]
+    vi: [các hàm tử lọc]
+  home: F10/07-geometric-morphisms/04-gmor-filtering
+  prerequisites: [flat-functor, epimorphism, filtered-category]
+- id: morphism-of-sites
+  term:
+    en: morphism of sites
+    vi: cấu xạ site
+  forms:
+    en: [morphisms of sites]
+    vi: [các cấu xạ site]
+  home: F10/07-geometric-morphisms/05-gmor-continuous
+  prerequisites: [site, flat-functor, sheafification]
+- id: point-of-topos
+  term:
+    en: point of a topos
+    vi: điểm của topos
+  forms:
+    en: [points of a topos, point]
+    vi: [các điểm của topos]
+  home: F10/07-geometric-morphisms/06-gmor-points
+  prerequisites: [geometric-morphism, flat-functor, stalk]
+- id: sober-space
+  term:
+    en: sober space
+    vi: không gian sober
+  forms:
+    en: [sober spaces, sober]
+    vi: [các không gian sober]
+  home: F10/07-geometric-morphisms/06-gmor-points
+  prerequisites: [topological-space, closed-set, irreducible-space]
+- id: enough-points
+  term:
+    en: enough points
+    vi: đủ điểm
+  home: F10/07-geometric-morphisms/07-gmor-enough-points
+  prerequisites: [point-of-topos, grothendieck-topology]
+- id: coherent-site
+  term:
+    en: coherent site
+    vi: site mạch lạc
+  forms:
+    en: [coherent sites]
+    vi: [các site mạch lạc]
+  home: F10/07-geometric-morphisms/08-gmor-deligne
+  prerequisites: [site, grothendieck-topology, left-exact-functor]
+- id: deligne-theorem-on-points
+  term:
+    en: Deligne's theorem on points
+    vi: định lý Deligne về điểm
+  home: F10/07-geometric-morphisms/08-gmor-deligne
+  prerequisites: [coherent-site, enough-points, filtered-colimit]
+- id: torsor-in-topos
+  term:
+    en: torsor in a topos
+    vi: torsor trong topos
+  forms:
+    en: [torsors in a topos, torsor, torsors]
+    vi: [các torsor trong topos]
+  home: F10/07-geometric-morphisms/09-gmor-torsors
+  prerequisites: [group-action, grothendieck-topos, epimorphism]
+- id: etale-geometric-morphism
+  term:
+    en: étale geometric morphism
+    vi: cấu xạ hình học étale
+  forms:
+    en: [étale geometric morphisms]
+    vi: [các cấu xạ hình học étale]
+  home: F10/07-geometric-morphisms/09-gmor-torsors
+  prerequisites: [geometric-morphism, slice-category]
+# F10 Topos Theory, Chapter 8
+- id: lawvere-tierney-topology
+  term:
+    en: Lawvere-Tierney topology
+    vi: tôpô Lawvere-Tierney
+  forms:
+    en: [Lawvere-Tierney topologies, operator, operators, local operator]
+    vi: [các tôpô Lawvere-Tierney, toán tử, các toán tử, toán tử địa phương]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [elementary-topos, subobject-classifier, heyting-algebra]
+- id: universal-closure-operator
+  term:
+    en: universal closure operator
+    vi: toán tử bao đóng phổ dụng
+  forms:
+    en: [universal closure operators]
+    vi: [các toán tử bao đóng phổ dụng]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [elementary-topos, subobject]
+- id: dense-subobject
+  term:
+    en: dense subobject
+    vi: vật con trù mật
+  forms:
+    en: [dense subobjects, dense mono, dense monos]
+    vi: [các vật con trù mật, đơn cấu trù mật, các đơn cấu trù mật]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [lawvere-tierney-topology, subobject]
+- id: closed-subobject
+  term:
+    en: closed subobject
+    vi: vật con đóng
+  forms:
+    en: [closed subobjects]
+    vi: [các vật con đóng]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [lawvere-tierney-topology, subobject]
+- id: geometric-embedding
+  term:
+    en: geometric embedding
+    vi: phép nhúng hình học
+  forms:
+    en: [geometric embeddings, embedding of toposes]
+    vi: [các phép nhúng hình học]
+  home: F10/08-lawvere-tierney/06-lawt-sheaf-topos
+  prerequisites: [geometric-morphism, fully-faithful-functor]
+- id: subtopos
+  term:
+    en: subtopos
+    vi: topos con
+  forms:
+    en: [subtoposes]
+    vi: [các topos con]
+  home: F10/08-lawvere-tierney/06-lawt-sheaf-topos
+  prerequisites: [geometric-embedding, lawvere-tierney-topology]
+- id: geometric-surjection
+  term:
+    en: geometric surjection
+    vi: phép toàn ánh hình học
+  forms:
+    en: [geometric surjections, surjection of toposes]
+    vi: [các phép toàn ánh hình học]
+  home: F10/08-lawvere-tierney/07-lawt-factorization
+  prerequisites: [geometric-morphism, faithful-functor]
+- id: double-negation-topology
+  term:
+    en: double negation topology
+    vi: tôpô phủ định kép
+  forms:
+    en: [double negation topologies]
+    vi: [các tôpô phủ định kép]
+  home: F10/08-lawvere-tierney/08-lawt-double-negation
+  prerequisites: [lawvere-tierney-topology, boolean-topos, regular-open-set]
+- id: open-subtopos
+  term:
+    en: open subtopos
+    vi: topos con mở
+  forms:
+    en: [open subtoposes]
+    vi: [các topos con mở]
+  home: F10/08-lawvere-tierney/09-lawt-subtoposes
+  prerequisites: [subtopos, slice-category]
+- id: closed-subtopos
+  term:
+    en: closed subtopos
+    vi: topos con đóng
+  forms:
+    en: [closed subtoposes]
+    vi: [các topos con đóng]
+  home: F10/08-lawvere-tierney/09-lawt-subtoposes
+  prerequisites: [subtopos, open-subtopos]
+# F11 Homotopy Type Theory, Chapter 1
+- id: judgmental-computation-rule
+  term:
+    en: judgmental computation rule
+    vi: quy tắc tính theo phán đoán
+  forms:
+    en: [judgmental computation rules]
+    vi: [các quy tắc tính theo phán đoán]
+  home: F11/01-martin-lof-type-theory/02-mltt-judgements
+  prerequisites: [eliminator, definitional-equality]
+- id: based-path-induction
+  term:
+    en: based path induction
+    vi: quy nạp đường có gốc
+  home: F11/01-martin-lof-type-theory/06-mltt-identity
+  prerequisites: [path-induction, identity-type]
+- id: type-theoretic-choice
+  term:
+    en: type-theoretic choice
+    vi: phép chọn trong lý thuyết kiểu
+  forms:
+    en: [type-theoretic axiom of choice]
+    vi: [tiên đề chọn trong lý thuyết kiểu]
+  home: F11/01-martin-lof-type-theory/08-mltt-logic
+  prerequisites: [pi-type, sigma-type, axiom-of-choice]
+# F11 Homotopy Type Theory, Chapter 5
+- id: mere-proposition
+  term:
+    en: mere proposition
+    vi: mệnh đề thuần
+  forms:
+    en: [mere propositions]
+    vi: [các mệnh đề thuần]
+  home: F11/05-n-types-hierarchy/02-ntyp-propositions
+  prerequisites: [identity-type, contractible-type, propositions-as-types]
+- id: h-set
+  term:
+    en: set in type theory
+    vi: tập hợp trong lý thuyết kiểu
+  forms:
+    en: [sets in type theory, h-set]
+    vi: [các tập hợp trong lý thuyết kiểu]
+  home: F11/05-n-types-hierarchy/02-ntyp-propositions
+  prerequisites: [mere-proposition, identity-type, uniqueness-of-identity-proofs]
+- id: subtype-of-type
+  term:
+    en: subtype of a type
+    vi: kiểu con của một kiểu
+  forms:
+    en: [subtypes of a type]
+    vi: [các kiểu con của một kiểu]
+  home: F11/05-n-types-hierarchy/03-ntyp-subtypes
+  prerequisites: [sigma-type, mere-proposition]
+- id: embedding-of-types
+  term:
+    en: embedding of types
+    vi: phép nhúng giữa các kiểu
+  forms:
+    en: [embeddings of types]
+    vi: [các phép nhúng giữa các kiểu]
+  home: F11/05-n-types-hierarchy/03-ntyp-subtypes
+  prerequisites: [bi-invertible-map, identity-type, injective]
+- id: hedberg-theorem
+  term:
+    en: Hedberg's theorem
+    vi: định lý Hedberg
+  home: F11/05-n-types-hierarchy/04-ntyp-hedberg
+  prerequisites: [h-set, decidable-proposition, identity-type]
+- id: n-type
+  term:
+    en: n-type
+    vi: n-kiểu
+  forms:
+    en: [n-types]
+    vi: [các n-kiểu]
+  home: F11/05-n-types-hierarchy/05-ntyp-hierarchy
+  prerequisites: [contractible-type, identity-type, h-set]
+- id: n-truncated-map
+  term:
+    en: n-truncated map
+    vi: ánh xạ n-chặt cụt
+  forms:
+    en: [n-truncated maps]
+    vi: [các ánh xạ n-chặt cụt]
+  home: F11/05-n-types-hierarchy/06-ntyp-universe
+  prerequisites: [n-type, homotopy-fibre-of-map]
+- id: excluded-middle-for-propositions
+  term:
+    en: excluded middle for propositions
+    vi: luật bài trung cho mệnh đề
+  home: F11/05-n-types-hierarchy/08-ntyp-logic
+  prerequisites: [mere-proposition, negation, universe-of-types]
+- id: propositional-resizing
+  term:
+    en: propositional resizing
+    vi: phép hạ bậc vũ trụ cho mệnh đề
+  home: F11/05-n-types-hierarchy/08-ntyp-logic
+  prerequisites: [mere-proposition, universe-level, bi-invertible-map]

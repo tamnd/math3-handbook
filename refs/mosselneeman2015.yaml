@@ -1,0 +1,13 @@
+key: mosselneeman2015
+type: article
+authors: [Elchanan Mossel, Joe Neeman]
+title: Robust optimality of Gaussian noise stability
+journal: Journal of the European Mathematical Society
+volume: 17
+number: 2
+year: 2015
+pages: 433-482
+doi: 10.4171/JEMS/507
+arxiv: "1210.4126"
+open: true
+note: A proof of Borell's theorem by a semigroup flow. It also proves that half-spaces are the only most stable sets, and that an almost optimal set is close to a half-space.

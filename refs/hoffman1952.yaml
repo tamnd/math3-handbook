@@ -1,0 +1,12 @@
+key: hoffman1952
+type: article
+authors: [A. J. Hoffman]
+title: On approximate solutions of systems of linear inequalities
+journal: Journal of Research of the National Bureau of Standards
+volume: 49
+number: 4
+year: 1952
+pages: 263-265
+doi: 10.6028/jres.049.027
+open: true
+note: Shows that for a consistent system Ax ≤ b there is a constant c such that each x has a solution within c times the size of the violation, for general measures of size. The proof takes the constant from subsets of the rows of A.

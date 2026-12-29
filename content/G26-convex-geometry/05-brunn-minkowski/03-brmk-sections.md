@@ -6,7 +6,7 @@ title: Sections of a body
 
 Let $K$ be a convex body in $\mathbb{R}^n$, $n \ge 2$, and let $u$ be a unit vector. We cut $K$ by the hyperplanes $\langle x, u \rangle = s$. Choose an orthonormal basis $w_1, \dots, w_{n-1}, u$ of $\mathbb{R}^n$. The map $(y, s) \mapsto \sum_i y_i w_i + s u$ is orthogonal, so it keeps volumes (@thm:cvar-linear). Through it we may assume $u = e_n$ and write the points of $\mathbb{R}^n$ as $x = (y, s)$ with $y \in \mathbb{R}^{n-1}$. The *section* of $K$ at height $s$ is
 $$ K(s) = \{ y \in \mathbb{R}^{n-1} : (y, s) \in K \} , \qquad v(s) = \operatorname{vol}_{n-1}(K(s)) . $$
-Each $K(s)$ is compact and convex. The continuous function $\langle x, u \rangle$ takes on the compact convex set $K$ all the values of the interval $[a, b]$ with $a = -h_K(-u)$ and $b = h_K(u)$ (@def:cbod-support-function). So $K(s)$ is nonempty exactly for $a \le s \le b$.
+Each $K(s)$ is compact and convex. On the compact set $K$ the continuous function $\langle x, u \rangle$ has a least value $a$ and a greatest value $b$ (@thm:extreme-value-rn). The segment between two points where these values are taken lies in $K$, since $K$ is convex. The function is affine on it, so it takes each value in $[a, b]$ there. So $K(s)$ is nonempty exactly for $a \le s \le b$.
 
 On the Borel sets of $\mathbb{R}^n = \mathbb{R}^{n-1} \times \mathbb{R}$ Lebesgue measure is the product $\operatorname{vol}_{n-1} \otimes \operatorname{vol}_1$. Both measures give each box its volume, and the argument of @ex:fub-product-examples, part 2, works with @prop:fub-borel-plane in $\mathbb{R}^{j + k}$. A compact set is a Borel set. So @thm:fub-product-measure says that $v$ is measurable and
 $$ \operatorname{vol}(K) = \int_a^b v(s) \, ds . $$ {#eq:brmk-cavalieri}
@@ -18,7 +18,7 @@ The root $r(s) = v(s)^{1/2}$ satisfies $r^2 + (s - \frac12)^2 = \frac14$, so its
 :::
 
 ::: figure fig:brmk-sections {fig=g26-brmk-sections width=0.85}
-(a) The tetrahedron $T$ of @ex:brmk-tetrahedron with its sections at the heights $\frac14$, $\frac12$ and $\frac34$. (b) The two outer sections, $[0, \frac34] \times [0, \frac14]$ and $[0, \frac14] \times [0, \frac34]$, and the middle section $[0, \frac12]^2$, which is half of their sum.
+(a) The tetrahedron $T$ of @ex:brmk-tetrahedron with its sections at the heights $\frac14$, $\frac12$ and $\frac34$. (b) The two outer sections, $[0, \frac34] \times [0, \frac14]$ and $[0, \frac14] \times [0, \frac34]$, and the middle section $[0, \frac12]^2$ with a dashed outline, which is half of their sum.
 :::
 
 The theorem below is **Brunn's theorem on sections**. It turns the inequality of the last section into a statement on one function of one variable.
@@ -34,7 +34,7 @@ Let $K \subseteq \mathbb{R}^n$, $n \ge 2$, be a convex body, let $u$ be a unit v
 ::: proof
 *Part 1.* Let $s, s' \in [a, b]$ and $0 \le t \le 1$. If $y \in K(s)$ and $y' \in K(s')$, then $(1 - t)(y, s) + t(y', s')$ lies in $K$, since $K$ is convex. So
 $$ (1 - t) K(s) + t K(s') \subseteq K((1 - t)s + t s') . $$
-The sets $K(s)$ and $K(s')$ are nonempty and compact. Form 2 of @cor:brmk-measurable in $\mathbb{R}^{n-1}$ gives $r((1 - t)s + ts') \ge (1 - t) r(s) + t r(s')$.
+The sets $K(s)$ and $K(s')$ are nonempty and compact. Form 2 of @cor:brmk-measurable in $\mathbb{R}^{n-1}$ gives $r((1 - t)s + ts') \ge (1 - t) r(s) + t r(s')$, so $r$ is concave (@def:convex-function).
 
 *Part 2.* First we show $\limsup_j v(s_j) \le v(s)$ for $s_j \to s$ in $[a, b]$. Let $\varepsilon > 0$, and let $B'$ be the closed unit ball of $\mathbb{R}^{n-1}$. We claim that $K(s_j) \subseteq K(s) + \varepsilon B'$ for all large $j$. If not, then for infinitely many $j$ there is a $y_j \in K(s_j)$ at a distance more than $\varepsilon$ from $K(s)$. The points $(y_j, s_j)$ lie in the compact set $K$, so a subsequence converges to a point $(y, s) \in K$. Then $y \in K(s)$, while the distance of $y$ from $K(s)$ is at least $\varepsilon$. This is a contradiction. So $\limsup_j v(s_j) \le \operatorname{vol}_{n-1}(K(s) + \varepsilon B')$. For $\varepsilon \downarrow 0$ the compact sets $K(s) + \varepsilon B'$ decrease to the closed set $K(s)$, and @thm:salg-continuity gives $\operatorname{vol}_{n-1}(K(s) + \varepsilon B') \to v(s)$.
 
@@ -104,7 +104,7 @@ $$ \gamma - m = \frac{\int_0^\eta \tau^n \, d\tau}{\int_0^\eta \tau^{n-1} \, d\t
 Since $m \ge 0$, we get $\operatorname{vol}(K \cap H) = V_+ = \int_0^\gamma w \ge \int_m^\gamma w = (n/(n + 1))^n V$.
 :::
 
-The function $w = g^{n-1}$ is the section function of a cone over an $(n - 1)$-ball with its apex at the height $\gamma$, and @fig:brmk-centroid shows the plane case. If $r$ is linear and $0$ at $b$, then $r = g$, $b = \gamma$ and $a = a'$. All the inequalities of the proof are then equalities. @exr:brmk-grunbaum-cones shows that equality holds only for such cones. The theorem is due to Grünbaum [@grunbaum1960, Theorem 2]. His proof compares $K$ with a cone as well, after it replaces each section by an $(n - 1)$-ball of the same volume, and he notes that the bound cannot be improved [@grunbaum1960, Remark (i)].
+The function $w = g^{n-1}$ is the section function of a cone over an $(n - 1)$-ball with its apex at the height $\gamma$, and @fig:brmk-centroid shows the plane case. If $r$ is linear and $0$ at $b$, then $r = g$, $b = \gamma$ and $a = a'$. All the inequalities of the proof are then equalities. @exr:brmk-grunbaum-cones shows that equality holds only for such cones. The theorem is due to Grünbaum [@grunbaum1960, Theorem 2 and its proof in Section 3]. His proof compares $K$ with a cone as well, after it replaces each section by an $(n - 1)$-ball of the same volume, and he notes that the bound cannot be improved [@grunbaum1960, Remark (i)].
 
 ::: figure fig:brmk-centroid {fig=g26-brmk-centroid width=0.9}
 (a) A plane body $K$ with its centroid at $0$ and the line $s = 0$. (b) The triangle with the chord lengths $g(s)$: it has the same area as $K$ above $s = 0$ and the same area below. Its centroid lies at the height $m \ge 0$, and above $m$ it holds $\frac49$ of its area.

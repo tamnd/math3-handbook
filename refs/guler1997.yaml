@@ -1,0 +1,12 @@
+key: guler1997
+type: article
+authors: [Osman Güler]
+title: Hyperbolic Polynomials and Interior Point Methods for Convex Programming
+journal: Mathematics of Operations Research
+volume: 22
+number: 2
+year: 1997
+pages: 350-377
+doi: 10.1287/moor.22.2.350
+open: false
+note: "Shows that minus the logarithm of a hyperbolic polynomial is a logarithmically homogeneous self-concordant barrier on its cone, with parameter equal to the degree, and that every homogeneous cone has such a barrier. Only the abstract was opened."

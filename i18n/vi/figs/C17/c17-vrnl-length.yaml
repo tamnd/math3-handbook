@@ -1,0 +1,5 @@
+# The labels of figs/C17/c17-vrnl-length.py in Vietnamese.
+'(a)~finite length': '(a)~độ dài hữu hạn'
+'(b)~infinite length': '(b)~độ dài vô hạn'
+alt:
+  c17-vrnl-length: "Hai khung. Trái: một đường gấp khúc ngắn qua các điểm được đánh dấu, xuất phát từ gốc tọa độ và đi xuống về bên phải, với các bước nhỏ dần nhanh, tới một điểm cuối gần (1, -1). Phải: một đường cong xuất phát từ tâm của một đường tròn đơn vị nét đứt và quấn ra phía ngoài quanh tâm nhiều vòng, các vòng càng lúc càng sít nhau về phía đường tròn."

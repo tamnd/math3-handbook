@@ -1,0 +1,8 @@
+key: svaiter2018
+type: preprint
+authors: [B. F. Svaiter]
+title: A simplified proof of weak convergence in Douglas-Rachford method to a solution of the unnderlying inclusion problem
+year: 2018
+arxiv: "1809.00967"
+open: true
+note: Gives a short proof that the shadow sequence of the Douglas-Rachford method converges weakly, without weak continuity of the resolvents. The spelling of the title is the one on arXiv.

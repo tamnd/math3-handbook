@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-lawt-open-closed.py in Vietnamese.
+'(a)~$u \Rightarrow {-}$, open: $\mathsf{PSh}(\{0\})$': '(a)~$u \Rightarrow {-}$, topos con mở: $\mathsf{PSh}(\{0\})$'
+'(b)~$u \vee {-}$, closed: $\mathsf{PSh}(\{1, 2\})$': '(b)~$u \vee {-}$, topos con đóng: $\mathsf{PSh}(\{1, 2\})$'
+alt:
+  f10-lawt-open-closed: "Hai hình, mỗi hình có bốn chấm trên một hàng cho các sàng rỗng, 0, 0 1 và 0 1 2 trên phần tử 2. Trong hình của u kéo theo trừ, các mũi tên đi từ các sàng 0 và 0 1 đến 0 1 2. Trong hình của u hoặc trừ, một mũi tên đi từ sàng rỗng đến 0."

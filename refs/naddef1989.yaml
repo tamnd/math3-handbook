@@ -1,0 +1,12 @@
+key: naddef1989
+type: article
+authors: [Denis Naddef]
+title: The Hirsch conjecture is true for (0, 1)-polytopes
+journal: Mathematical Programming
+volume: 45
+number: 1-3
+year: 1989
+pages: 109-110
+doi: 10.1007/bf01589099
+open: false
+note: Proves that a polytope of dimension d with n facets whose vertices have coordinates 0 and 1 has diameter at most n - d.

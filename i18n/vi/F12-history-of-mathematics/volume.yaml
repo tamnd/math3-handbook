@@ -1,0 +1,13 @@
+code: F12
+title: "Lịch sử toán học"
+slug: history-of-mathematics
+level: graduate
+budget: 450
+prerequisites: [A5, N5, G2]
+lean_lib: F12
+chapters:
+  - 01-sources-and-methods
+source: content/F12-history-of-mathematics/volume.yaml
+source_hash: "9c13e0f0"
+translator: agent
+reviewed_by: ""
