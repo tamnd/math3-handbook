@@ -125,7 +125,7 @@ Part IV, Chapters 9 to 12, has four subjects that use the parts before. Chapter 
 
 You can read the book in order. The paths below are shorter. Each path holds every section that the definitions and proofs of its sections use, and the program of @fig:g26-chapter-graph checks this section by section. All sections can use the letters of Section 1.2. The first section of each chapter is its opening question, and it is short, so read it as well.
 
-- The milestone: Sections 1.2, 1.3, 1.6, 1.7, 2.2 to 2.7 and 3.2 to 3.7. Then read Sections 4.2 to 4.4, 5.2 to 5.5, 6.2 to 6.4, 6.7 and 7.2 to 7.5.
+- The milestone: Sections 1.2, 1.3, 1.6, 1.7, 2.2 to 2.7 and 3.2 to 3.7. Then read Sections 4.2 to 4.4, 5.2 to 5.5, 6.2 to 6.4, 6.6, 6.7 and 7.2 to 7.5.
 - The theorems of Helly and Tverberg: Sections 1.1 to 1.6 and 1.8.
 - Polytopes and their faces: Sections 1.2, 1.3, 1.6, 1.7, 3.2 to 3.5 and 4.2 to 4.9.
 - The isoperimetric inequality: Sections 1.2, 1.3, 1.6, 1.7, 2.2 to 2.7 and 3.2 to 3.6. Then read Sections 5.2 to 5.5, 6.2 to 6.4, 6.6, 6.7 and 8.2 to 8.5.
@@ -133,5 +133,5 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Polar bodies: Sections 1.2, 1.3, 1.6, 1.7, 2.2 to 2.7 and 3.2 to 3.6. Then read Sections 5.2 to 5.5, 6.2 to 6.4, 6.6, 6.7, 8.2, 8.4, 9.2 and 10.2 to 10.6.
 - The Minkowski problem and shadows: Sections 1.2, 1.3, 1.6, 1.7, 2.2 to 2.7, 3.2 to 3.6 and 3.8. Then read Sections 5.2 to 5.5, 6.2 to 6.4, 6.6 to 6.8, 8.2 and 11.2 to 11.7.
 - Hilbert's third problem: Sections 1.2, 1.3, 1.6, 1.7, 3.2 to 3.4 and 12.3.
-- Hadwiger's theorem: Sections 1.2, 1.3, 1.6, 1.7, 2.2 to 2.7, 3.2 to 3.6 and 3.8. Then read Sections 5.2 to 5.5, 6.2 to 6.4, 6.7, 11.6 and 12.2 to 12.7.
+- Hadwiger's theorem: Sections 1.2, 1.3, 1.6, 1.7, 2.2 to 2.7, 3.2 to 3.6 and 3.8. Then read Sections 5.2 to 5.5, 6.2 to 6.4, 6.6, 6.7, 11.6 and 12.2 to 12.7.
 - A course of one semester: Sections 1.1 to 1.7, 2.2 to 2.7, 3.2 to 3.7 and 4.2 to 4.4. Then read Sections 5.2 to 5.5, 6.2 to 6.4, 6.6, 6.7, 7.2 to 7.5, 8.2 and 8.3.

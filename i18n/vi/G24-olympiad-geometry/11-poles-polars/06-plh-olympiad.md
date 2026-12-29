@@ -23,7 +23,7 @@ Sin của một góc thông thường bằng giá trị tuyệt đối của sin
 
 *Thứ tự.* Các tiếp tuyến kẻ từ $B$ chỉ tiếp xúc với $\omega$ tại $M$ và $K$, nên đường thẳng $LB$ cắt lại $\omega$ tại một điểm $L_2 \ne L$. Điểm $B$ nằm bên ngoài $\omega$, nên $B$ không phải là trung điểm của $LL_2$. Theo @thm:plh-polar-harmonic, $LB$ cắt $MK$ tại một điểm $N$ với $(L, L_2; B, N) = -1$. Hơn nữa, $B$ không nằm giữa $L$ và $L_2$, nên $N$ nằm giữa hai điểm đó. Vậy $N$ nằm bên trong $\omega$, và nằm trên dây cung $MK$, giữa $M$ và $K$. Phép vị tự có tâm $L$ biến đường thẳng $MK$ thành đường thẳng song song $\ell$ thì biến $M$, $N$, $K$ lần lượt thành $R$, $B$, $S$ (@prop:hmt-image). Vậy $B$ nằm giữa $R$ và $S$.
 
-*Góc.* Gọi $\mathbf{e}$ là một vectơ đơn vị cùng phương với $\ell$. Khi đó $B \cdot \mathbf{e} = 0$, $R = B + \overline{BR} \, \mathbf{e}$ và $S = B + \overline{BS} \, \mathbf{e}$. Áp dụng định lý Pythagoras trong tam giác $IMB$, ta được
+*Góc.* Gọi $\mathbf{e}$ là một vectơ đơn vị cùng phương với $\ell$. Khi đó $B \cdot \mathbf{e} = 0$, $R = B + \overline{BR} \, \mathbf{e}$ và $S = B + \overline{BS} \, \mathbf{e}$. Áp dụng định lý Pythagore trong tam giác $IMB$, ta được
 $$ R \cdot S = \lvert IB \rvert^2 + \overline{BR} \cdot \overline{BS} = \lvert IB \rvert^2 - \lvert BM \rvert^2 = r^2 > 0 . $$
 Theo @thm:dot-cosine, côsin của góc $RIS$ dương, nên góc này nhọn.
 :::

@@ -7234,6 +7234,10 @@ Terms that the plan homes, by chapter, with the other words that recur.
 | 11 | harmonic conjugate; harmonic mean; point at infinity | điểm liên hợp điều hòa; trung bình điều hòa; điểm ở vô cực (một cách nói, không viết "vô tận") |
 | 11 | self-polar triangle; diagonal points; test with sides; with a ruler only | tam giác tự đối cực; điểm chéo; tiêu chuẩn khác phía; chỉ bằng thước thẳng (không chia vạch) |
 | 12 | Pascal's theorem; Brianchon's theorem; Feuerbach's theorem; Feuerbach point | định lý Pascal; định lý Brianchon; định lý Feuerbach; điểm Feuerbach |
+| 12 | Pascal line; opposite sides of a hexagon; double vertex | đường thẳng Pascal; hai cạnh đối nhau của lục giác; đỉnh kép (hai điểm kề nhau trùng nhau, cạnh là tiếp tuyến) |
+| 12 | hexagon (quadrilateral) circumscribed about ω; kite; rhombus | lục giác (tứ giác) ngoại tiếp ω; hình cánh diều; hình thoi |
+| 12 | touch from inside; touch from outside; the turn of the names | tiếp xúc trong; tiếp xúc ngoài; quay vòng tên các điểm |
+| 12 | shortlist (of the IMO); Problem G1; Solution 2 | danh sách rút gọn các bài toán đề xuất; Bài G1; Lời giải 2 (trong trích dẫn) |
 
 ### 5.54 Convex analysis (C17)
 
@@ -7322,10 +7326,22 @@ Terms that the plan homes, by chapter.
 | 6 | descent sequence; descent path; first exit time; penalty method | dãy sinh bởi phương pháp giảm; đường giảm; thời điểm thoát đầu tiên; phương pháp phạt |
 | 6 | base point (of a normal cone or subgradient); horizontal normal; cusp | điểm cơ sở; pháp tuyến nằm ngang; điểm lùi |
 | 7 | strict complementarity; Hoffman's error bound; bit size of a linear program | tính bù chặt; chặn sai số Hoffman; độ dài bit của quy hoạch tuyến tính |
-| 7 | Hirsch conjecture; spindle; smoothed analysis | giả thuyết Hirsch; đa diện hình thoi; phân tích trơn hóa |
+| 7 | Hirsch conjecture; spindle; smoothed analysis | giả thuyết Hirsch; đa diện con thoi; phân tích trơn hóa |
+| 7 | walk (of edges); path; pivot; orthant | hành trình; đường đi; phép xoay; góc tọa độ không âm |
+| 7 | tight row; redundant, irredundant row; zero row | hàng chặt; hàng thừa, không thừa; hàng bằng không |
+| 7 | wedge (in the plane); wedge (construction); one-point suspension; tilt | miền góc; hình nêm; phép treo một điểm; phép nghiêng |
+| 7 | apex (of a spindle); apex (of a pyramid); prismatoid | đỉnh mút; đỉnh chóp; prismatoid, defined at the first use |
+| 7 | cut (of an ellipsoid); cut (by a half-space); improving neighbor; tie | nhát cắt; phép cắt; đỉnh kề tốt hơn; trường hợp hòa |
+| 7 | quasi-polynomial; 0/1 polytope; transportation polytope | tựa đa thức; đa diện lồi 0/1; đa diện vận tải |
+| 7 | shadow-vertex method; optimal partition; strictly complementary pair | phương pháp đơn hình đỉnh bóng; phân hoạch tối ưu; cặp bù chặt |
 | 8 | conic program; Lorentz cone; exponential cone; power cone | quy hoạch nón; nón Lorentz; nón mũ; nón lũy thừa |
 | 8 | conic representation; spectrahedron; spectrahedral shadow; linear matrix inequality | biểu diễn nón; phổ diện; bóng của phổ diện; bất đẳng thức ma trận tuyến tính |
 | 8 | S-lemma; robust linear program; symmetric cone; Euclidean Jordan algebra | S-bổ đề; quy hoạch tuyến tính bền vững; nón đối xứng; đại số Jordan Euclid |
+| 8 | fold; system of k folds; tower of folds; level; lift (extra variable) | phép gấp; hệ k phép gấp; tháp các phép gấp; tầng; biến phụ |
+| 8 | pointed cone; homogeneous cone; extreme ray; strict point | nón nhọn; nón thuần nhất; tia cực biên; điểm ngặt |
+| 8 | joint image; S-procedure; robust constraint; nominal | ảnh đồng thời; thủ tục S; ràng buộc bền vững; danh định |
+| 8 | elliptope; stadium; enlargement by the factor c | elliptope; hình sân vận động; nới rộng theo hệ số c |
+| 8 | idempotent; spin factor; Jordan-isomorphic; spectral function | phần tử lũy đẳng; nhân tử spin; đẳng cấu Jordan; hàm phổ |
 | 9 | conic duality theorem; weakly infeasible system; minimal face; facially exposed cone | định lý đối ngẫu nón; hệ vô nghiệm yếu; mặt tối thiểu; nón có mọi mặt lộ |
 | 9 | nice cone; exposing vector; facial reduction; singularity degree | nón đẹp; vectơ làm lộ mặt; phép rút gọn mặt; bậc kỳ dị |
 | 10 | hyperbolic polynomial; hyperbolicity cone; derivative cone | đa thức hypebolic; nón hypebolic; nón đạo hàm |
@@ -7815,9 +7831,9 @@ Terms that the plan homes, by chapter:
 | 2 | path concatenation; path over a path; dependent action on paths | phép nối đường; đường nằm trên một đường; tác động phụ thuộc lên đường |
 | 2 | homotopy of functions; whiskering; encode-decode method | đồng luân giữa các hàm; phép ghép râu; phương pháp mã hóa và giải mã |
 | 2 | pointed type; pointed map; loop space of a type | kiểu có điểm gốc; ánh xạ bảo toàn điểm gốc; không gian vòng của một kiểu |
-| 3 | half adjoint equivalence; homotopy fibre of a map of types; contractible map | tương đương nửa liên hợp; thớ đồng luân của một ánh xạ giữa các kiểu; ánh xạ có thớ co rút được |
+| 3 | half adjoint equivalence; homotopy fibre of a map of types; contractible map | tương đương nửa liên hợp; thớ đồng luân của một ánh xạ; ánh xạ có thớ co rút được |
 | 3 | singleton type; fibrewise equivalence | kiểu một điểm có gốc; tương đương theo từng thớ |
-| 3 | fundamental theorem of identity types; homotopy pullback of types | định lý cơ bản về kiểu đồng nhất; tích thớ đồng luân của các kiểu |
+| 3 | fundamental theorem of identity types; homotopy pullback of types | định lý cơ bản về kiểu đồng nhất; tích thớ đồng luân |
 | 4 | equivalence induction; weak function extensionality | quy nạp tương đương; tính ngoại diên yếu của hàm |
 | 4 | classifying map of a family of types; transport of structure | ánh xạ phân loại của một họ kiểu; vận chuyển cấu trúc |
 | 5 | mere proposition; set in type theory; n-type | mệnh đề thuần; tập hợp trong lý thuyết kiểu; n-kiểu |
