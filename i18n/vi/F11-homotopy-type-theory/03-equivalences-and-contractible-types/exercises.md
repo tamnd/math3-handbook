@@ -15,11 +15,11 @@ Cho $!_A : A \to \mathbf{1}$ là ánh xạ có giá trị $\star$. Chứng minh 
 :::
 
 ::: exercise exr:eqvt-unit-laws {level=1}
-Hãy đưa ra một nghịch đảo kèm hai đồng luân cho phép chiếu thứ nhất $A \times \mathbf{1} \to A$, và cho ánh xạ $\mathbf{0} + A \to A$ là ánh xạ đồng nhất trên $\mathrm{inr}$.
+Hãy đưa ra một nghịch đảo kèm hai đồng luân của phép chiếu thứ nhất $A \times \mathbf{1} \to A$, và của ánh xạ $\mathbf{0} + A \to A$ vốn là ánh xạ đồng nhất trên $\mathrm{inr}$.
 :::
 
 ::: exercise exr:eqvt-two-times {level=1}
-Chứng minh $\mathbf{2} \times A \simeq A + A$ bằng một cặp ánh xạ cụ thể và hai đồng luân.
+Hãy đưa ra một cặp ánh xạ tường minh và hai đồng luân để chứng minh $\mathbf{2} \times A \simeq A + A$.
 :::
 
 ::: exercise exr:eqvt-fin-five {level=1 compute=true}
@@ -45,7 +45,7 @@ Cho $a_0 : A$. Định nghĩa $\mathrm{code} : A + B \to \mathcal{U}$ bởi $\ma
 ::: exercise exr:eqvt-composite-fibre {level=2}
 Cho $f : A \to B$, $g : B \to C$ và $c : C$. Chứng minh
 $$\mathrm{fib}_{g \circ f}(c) \simeq \sum_{w : \mathrm{fib}_g(c)} \mathrm{fib}_f(\mathrm{pr}_1 w),$$
-bằng một cặp ánh xạ cụ thể và hai đồng luân.
+trong đó bạn đưa ra một cặp ánh xạ tường minh và hai đồng luân.
 :::
 
 ::: exercise exr:eqvt-total-counterexample {level=2}
@@ -53,7 +53,7 @@ bằng một cặp ánh xạ cụ thể và hai đồng luân.
 :::
 
 ::: exercise exr:eqvt-qinv-id {level=2}
-Với $g, k : A \to A$, định nghĩa $\mathrm{happly}_{g,k} : (g = k) \to (g \sim k)$ bằng quy nạp đường, với $\mathrm{happly}_{g,g}(\mathrm{refl}_g) := \lambda x.\, \mathrm{refl}_{g(x)}$. Giả sử tính ngoại diên của hàm, như một giả thiết được nêu tên: mỗi $\mathrm{happly}_{g,k}$ có một nghịch đảo kèm hai đồng luân. Chứng minh rằng kiểu $\sum_{g : A \to A} ((g \sim \mathrm{id}_A) \times (g \sim \mathrm{id}_A))$ gồm các nghịch đảo kèm hai đồng luân của $\mathrm{id}_A$ tương đương với $\prod_{x : A} (x = x)$.
+Với $g, k : A \to A$, định nghĩa $\mathrm{happly}_{g,k} : (g = k) \to (g \sim k)$ nhờ quy nạp đường, với $\mathrm{happly}_{g,g}(\mathrm{refl}_g) := \lambda x.\, \mathrm{refl}_{g(x)}$. Giả sử tính ngoại diên của hàm, như một giả thiết được nêu tên: mỗi $\mathrm{happly}_{g,k}$ có một nghịch đảo kèm hai đồng luân. Chứng minh rằng kiểu $\sum_{g : A \to A} ((g \sim \mathrm{id}_A) \times (g \sim \mathrm{id}_A))$ gồm các nghịch đảo kèm hai đồng luân của $\mathrm{id}_A$ tương đương với $\prod_{x : A} (x = x)$.
 :::
 
 ::: exercise exr:eqvt-transfer {level=2}
@@ -65,7 +65,7 @@ Hãy đếm các cặp $(s, r)$ gồm các ánh xạ $s : \mathrm{Fin}(2) \to \m
 :::
 
 ::: exercise exr:eqvt-identity-system {level=3}
-Cho $R : A \to A \to \mathcal{U}$ và $\rho : \prod_{a : A} R(a, a)$. Giả sử $R$ có quy tắc quy nạp đường có gốc sai khác một đường: với mỗi $a : A$, mỗi $D : \prod_{y : A} (R(a, y) \to \mathcal{U})$ và mỗi $d : D(a, \rho(a))$, có $s : \prod_{y : A} \prod_{t : R(a, y)} D(y, t)$ cùng với một đường $s(a, \rho(a)) = d$. Chứng minh rằng mỗi họ ánh xạ $h_a : \prod_{y : A} ((a = y) \to R(a, y))$ có một đường $h_a(a, \mathrm{refl}_a) = \rho(a)$ đều gồm các tương đương. Sau đó chứng minh rằng hai họ như thế $h_a$ và $h'_a$ trùng nhau sai khác một đồng luân: hãy đưa ra $h_a(y, p) = h'_a(y, p)$ với mọi $y$ và $p$.
+Cho $R : A \to A \to \mathcal{U}$ và $\rho : \prod_{a : A} R(a, a)$. Giả sử $R$ có quy tắc quy nạp đường có gốc, trong đó quy tắc tính chỉ đúng nhờ một đường: với mỗi $a : A$, mỗi $D : \prod_{y : A} (R(a, y) \to \mathcal{U})$ và mỗi $d : D(a, \rho(a))$, có $s : \prod_{y : A} \prod_{t : R(a, y)} D(y, t)$ cùng với một đường $s(a, \rho(a)) = d$. Chứng minh rằng mỗi họ ánh xạ $h_a : \prod_{y : A} ((a = y) \to R(a, y))$ có một đường $h_a(a, \mathrm{refl}_a) = \rho(a)$ đều gồm các tương đương. Sau đó chứng minh rằng hai họ như thế $h_a$ và $h'_a$ đồng luân với nhau: hãy đưa ra $h_a(y, p) = h'_a(y, p)$ với mọi $y$ và $p$.
 :::
 
 ::: exercise exr:eqvt-pullback-composite {level=3}

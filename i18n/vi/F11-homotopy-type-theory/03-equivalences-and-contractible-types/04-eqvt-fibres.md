@@ -13,7 +13,7 @@ Với một ánh xạ giữa các tập hữu hạn, nghịch ảnh $f^{-1}(b)$ 
 ::: example ex:eqvt-fin-fibres (Một ánh xạ từ Fin(4) tới Fin(3))
 Cho $f : \mathrm{Fin}(4) \to \mathrm{Fin}(3)$ có các giá trị $f(0) := 0$, $f(1) := 2$, $f(2) := 0$ và $f(3) := 0$. @fig:eqvt-fibre vẽ các điểm của $\mathrm{Fin}(4)$ thành các cột phía trên ảnh của chúng. Nghịch ảnh của $0$ là $\{0, 2, 3\}$, nghịch ảnh của $1$ là rỗng, và nghịch ảnh của $2$ là $\{1\}$. Số phần tử của chúng là $3$, $0$ và $1$, và tổng của các số này là $4$, số phần tử của $\mathrm{Fin}(4)$.
 
-Trong lý thuyết kiểu, cột phía trên $b$ là kiểu $\sum_{x : \mathrm{Fin}(4)} (f(x) = b)$, một tổng của bốn kiểu đường trong $\mathrm{Fin}(3)$. Áp dụng @thm:pths-coproduct một lần cho mỗi chữ $\mathrm{inl}$, và dạng đối xứng của nó cho $\mathrm{inr}$. Khi đó một kiểu đường $i = j$ trong $\mathrm{Fin}(n)$ tương đương với $\mathbf{0}$ khi $i$ và $j$ có tên khác nhau. Nó tương đương với $\star = \star$ khi chúng có cùng tên. Kiểu $\star = \star$ là co rút được (@sec:eqvt-contractible). Vậy cột phía trên $0$ có một phần tử sai khác các đường cho mỗi giá trị $x = 0, 2, 3$, và cột phía trên $1$ là một tổng của bốn kiểu rỗng.
+Trong lý thuyết kiểu, cột phía trên $b$ là kiểu $\sum_{x : \mathrm{Fin}(4)} (f(x) = b)$, một tổng của bốn kiểu đường trong $\mathrm{Fin}(3)$. Áp dụng @thm:pths-coproduct một lần cho mỗi chữ $\mathrm{inl}$, và dạng đối xứng của nó cho $\mathrm{inr}$. Khi đó một kiểu đường $i = j$ trong $\mathrm{Fin}(n)$ tương đương với $\mathbf{0}$ khi $i$ và $j$ có tên khác nhau. Nó tương đương với $\star = \star$ khi chúng có cùng tên. Kiểu $\star = \star$ là co rút được (@sec:eqvt-contractible). Vậy, sai khác các đường, cột phía trên $0$ có một phần tử cho mỗi giá trị $x = 0, 2, 3$, và cột phía trên $1$ là một tổng của bốn kiểu rỗng.
 :::
 
 ::: figure fig:eqvt-fibre {fig=f11-eqvt-fibre width=0.7}
@@ -23,7 +23,7 @@ Trong lý thuyết kiểu, cột phía trên $b$ là kiểu $\sum_{x : \mathrm{F
 ## Định nghĩa
 
 ::: definition def:eqvt-fibre (Thớ đồng luân) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
-Cho $f : A \to B$ và $b : B$. **Thớ đồng luân của một ánh xạ giữa các kiểu**, ở đây là thớ của $f$ trên $b$, là kiểu
+Cho $f : A \to B$ và $b : B$. **Thớ đồng luân** của $f$ trên $b$ là kiểu
 $$\mathrm{fib}_f(b) := \sum_{x : A} \bigl(f(x) = b\bigr).$$
 :::
 
@@ -45,7 +45,7 @@ Trong trường hợp $x' \equiv x$ và $\gamma \equiv \mathrm{refl}_x$, ta có 
 
 ## Hai quy tắc về thớ
 
-Chương 1 đã vẽ kiểu Σ $\sum_{x : \mathrm{Fin}(4)} \mathrm{Fin}(x)$ thành các cột phía trên các điểm của $\mathrm{Fin}(4)$. Cột phía trên $3$ là $\mathrm{Fin}(3)$. Phép chiếu thứ nhất đưa mỗi cặp tới điểm nằm dưới nó, nên ta chờ đợi thớ của nó trên $3$ là cột $\mathrm{Fin}(3)$. Quy tắc thứ nhất nói điều này trong trường hợp tổng quát.
+Chương 1 đã vẽ kiểu Σ $\sum_{x : \mathrm{Fin}(4)} \mathrm{Fin}(x)$ thành các cột phía trên các điểm của $\mathrm{Fin}(4)$. Cột phía trên $3$ là $\mathrm{Fin}(3)$. Phép chiếu thứ nhất đưa mỗi cặp tới điểm nằm dưới nó, nên ta chờ đợi thớ của phép chiếu này trên $3$ là cột $\mathrm{Fin}(3)$. Quy tắc thứ nhất nói điều này trong trường hợp tổng quát.
 
 ::: proposition prop:eqvt-fibre-projection (Các thớ của một phép chiếu) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 Cho $B : A \to \mathcal{U}$, cho $\mathrm{pr}_1 : \sum_{x : A} B(x) \to A$ là phép chiếu thứ nhất, và cho $a : A$. Các ánh xạ
@@ -56,7 +56,7 @@ giữa $\mathrm{fib}_{\mathrm{pr}_1}(a)$ và $B(a)$ thỏa mãn $\varphi(\psi(v)
 ::: proof
 Một phần tử của $\mathrm{fib}_{\mathrm{pr}_1}(a)$ là một cặp gồm $(x, u)$ với $u : B(x)$ và một đường $p : x = a$. Vậy $\varphi$ có kiểu đúng. Với $v : B(a)$, ta có $\varphi(\psi(v)) \equiv \mathrm{transport}^B(\mathrm{refl}_a, v) \equiv v$ theo quy tắc tính của phép vận chuyển, nên $v \mapsto \mathrm{refl}_v$ là một đồng luân $\varphi \circ \psi \sim \mathrm{id}$.
 
-Với đồng luân kia, ta cần $((a, \mathrm{transport}^B(p, u)), \mathrm{refl}_a) = ((x, u), p)$ với mọi $x$, $u$ và $p : x = a$. Ở đây đầu mút $a$ là cố định, nên ta cho nó di chuyển và chứng minh nhiều hơn. Với $y : A$, thớ của $\mathrm{pr}_1$ trên $y$ có nghĩa, và ta dùng quy nạp đường theo $p$ với động cơ
+Với đồng luân kia, ta cần $((a, \mathrm{transport}^B(p, u)), \mathrm{refl}_a) = ((x, u), p)$ với mọi $x$, $u$ và $p : x = a$. Ở đây đầu mút $a$ là cố định, nên ta cho nó di chuyển và chứng minh một phát biểu mạnh hơn. Với $y : A$, thớ của $\mathrm{pr}_1$ trên $y$ có nghĩa, và ta dùng quy nạp đường theo $p$ với động cơ
 $$D(x, y, p) := \prod_{u : B(x)} \Bigl(\bigl((y, \mathrm{transport}^B(p, u)), \mathrm{refl}_y\bigr) = \bigl((x, u), p\bigr)\Bigr).$$
 Trong trường hợp $y \equiv x$ và $p \equiv \mathrm{refl}_x$, cả hai vế là $((x, u), \mathrm{refl}_x)$, và $\mathrm{refl}$ chứng minh mục tiêu. Tại $y := a$ ta được đồng luân $\psi \circ \varphi \sim \mathrm{id}$. Vậy $\psi$ cùng với hai đồng luân đó là một nghịch đảo kèm hai đồng luân của $\varphi$, và phần 2 của @lem:eqvt-biinv-inverse cho một phần tử của $\mathrm{biinv}(\varphi)$.
 :::

@@ -5584,9 +5584,10 @@
 - id: homotopy-fibre-of-map
   term:
     en: homotopy fiber of a map of types
-    vi: thớ đồng luân của một ánh xạ giữa các kiểu
+    vi: thớ đồng luân của một ánh xạ
   forms:
     en: [homotopy fiber, homotopy fibers]
+    vi: [thớ đồng luân, các thớ đồng luân]
   home: F11/03-equivalences-and-contractible-types/04-eqvt-fibres
   prerequisites: [identity-type, sigma-type]
 - id: half-adjoint-equivalence
@@ -5622,9 +5623,10 @@
 - id: homotopy-pullback-of-types
   term:
     en: homotopy pullback of types
-    vi: tích thớ đồng luân của các kiểu
+    vi: tích thớ đồng luân
   forms:
     en: [homotopy pullback, homotopy pullbacks]
+    vi: [các tích thớ đồng luân]
   home: F11/03-equivalences-and-contractible-types/08-eqvt-pullbacks
   prerequisites: [pullback-square, sigma-type, identity-type]
 - id: kernel-expression

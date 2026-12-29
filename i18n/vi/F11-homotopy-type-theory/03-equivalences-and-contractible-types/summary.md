@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/F11-homotopy-type-theory/03-equivalences-and-contractible-types/summary.md
-source_hash: "89812d75"
+source_hash: "a5d046c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,11 +11,11 @@ reviewed_by: ""
 - Thớ đồng luân $\mathrm{fib}_f(b)$ gom các điểm nằm trên $b$, mỗi điểm kèm một đường (@def:eqvt-fibre). Các thớ của một phép chiếu là các giá trị của họ, và các thớ của một ánh xạ gộp lại thành miền xác định của nó (@prop:eqvt-fibre-projection, @prop:eqvt-total-fibres).
 - Một tương đương nửa liên hợp có thêm luật tam giác (@def:eqvt-half-adjoint). Mỗi nghịch đảo kèm hai đồng luân trở thành một tương đương nửa liên hợp sau khi ta đổi đồng luân thứ hai (@thm:eqvt-adjointify).
 - Các tương đương nửa liên hợp có các thớ co rút được, và các ánh xạ có thớ co rút được là khả nghịch hai phía (@thm:eqvt-contractible-fibres). Vậy từ mỗi định nghĩa trong ba định nghĩa ta được hai định nghĩa kia. Việc chúng là các kiểu tương đương với nhau còn chờ đến Chương 4.
-- Các tương đương thỏa mãn quy tắc hai trong ba (@prop:eqvt-two-of-three), tác động lên $\Sigma$ ở đáy và lên $+$ (@prop:eqvt-type-formers), và tác động lên các kiểu đường (@thm:eqvt-ap-equivalence). Với $\Pi$ ở đáy, khi không có tính ngoại diên của hàm, chúng chỉ cho các đường tại từng điểm.
+- Các tương đương thỏa mãn quy tắc hai trong ba (@prop:eqvt-two-of-three), tác động lên $\Sigma$ khi đổi kiểu đáy và lên $+$ (@prop:eqvt-type-formers), và tác động lên các kiểu đường (@thm:eqvt-ap-equivalence). Với $\Pi$ khi đổi kiểu đáy, nếu không có tính ngoại diên của hàm, chúng chỉ cho các đường tại từng điểm.
 - Một họ ánh xạ gồm các tương đương khi và chỉ khi ánh xạ toàn phần của nó là một tương đương (@thm:eqvt-total).
-- Một họ trên $A$ với một điểm nằm trên $a$ có không gian toàn phần co rút được khi và chỉ khi các ánh xạ xuất phát từ $a = x$ là các tương đương. Không gian toàn phần này cũng co rút được khi và chỉ khi họ có quy tắc quy nạp đường có gốc sai khác một đường (@thm:eqvt-fundamental-identity).
-- Một hình vuông là một hình vuông tích thớ khi và chỉ khi các ánh xạ của nó giữa các thớ là các tương đương (@prop:eqvt-pullback-fibres), và ta có thể ghép các hình vuông tích thớ (@prop:eqvt-pullback-paste).
-- Không chứng minh nào của chương này dùng tính ngoại diên của hàm hay tính đơn trị mà không nói rõ. Tính ngoại diên của hàm chỉ xuất hiện như một giả thiết được nêu tên, trong phần cuối của @prop:eqvt-type-formers và trong @exr:eqvt-qinv-id.
+- Một họ trên $A$ với một điểm nằm trên $a$ có không gian toàn phần co rút được khi và chỉ khi các ánh xạ xuất phát từ $a = x$ là các tương đương. Không gian toàn phần này cũng co rút được khi và chỉ khi họ có quy tắc quy nạp đường có gốc, trong đó quy tắc tính chỉ đúng nhờ một đường (@thm:eqvt-fundamental-identity).
+- Một hình vuông là một hình vuông tích thớ khi và chỉ khi các ánh xạ của nó giữa các thớ là các tương đương (@prop:eqvt-pullback-fibres), và ta có thể dán các hình vuông tích thớ (@prop:eqvt-pullback-paste).
+- Không chứng minh nào của chương này dùng tính ngoại diên của hàm hay tính đơn trị mà không nói rõ. Tính ngoại diên của hàm chỉ xuất hiện như một giả thiết được nêu tên, trong nhận xét sau @prop:eqvt-type-formers và trong @exr:eqvt-qinv-id.
 
 ## Ký hiệu
 

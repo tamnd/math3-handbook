@@ -23,13 +23,13 @@ Với các kiểu, các đồng luân $\eta$ và $\varepsilon$ là dữ liệu. 
 
 Ta xem qua câu hỏi thứ hai. Đặt $f := \mathrm{id}_A$. Khi đó $g := \mathrm{id}_A$ với $\eta(x) := \mathrm{refl}_x$ và $\varepsilon(x) := \mathrm{refl}_x$ là một lựa chọn. Nhưng với mỗi họ vòng $\ell : \prod_{x : A} (x = x)$, ta cũng có thể lấy $\varepsilon := \ell$, vì $\mathrm{id}_A(\mathrm{id}_A(x)) \equiv x$. Vậy trong dữ liệu của một nghịch đảo kèm hai đồng luân của $\mathrm{id}_A$ có một bản sao của $\prod_{x : A} (x = x)$. Các Chương 6 và 8 dựng một kiểu, đường tròn, có một họ vòng không bằng $\lambda x.\, \mathrm{refl}_x$. Khi đó ánh xạ đồng nhất là một tương đương “theo nhiều cách”, và điều này không hợp với một khái niệm chỉ nên cho biết $f$ có phải là một tương đương hay không.
 
-Chương này đưa ra ba định nghĩa tránh được vấn đề đó: các ánh xạ khả nghịch hai phía của F7 (@def:idty-equivalence), các tương đương nửa liên hợp, và các ánh xạ có thớ co rút được. @sec:eqvt-adjoint dựng mỗi loại dữ liệu trong ba loại từ mỗi loại còn lại. Chương 4 chứng minh rằng với một ánh xạ cố định, mỗi loại trong ba loại dữ liệu này có nhiều nhất một phần tử, sai khác các đường. Cho tới @sec:eqvt-adjoint, một tương đương là một ánh xạ khả nghịch hai phía. Không phát biểu nào và không chứng minh nào của chương này dùng tính ngoại diên của hàm hay tính đơn trị. Ở nơi một câu hỏi cần tính ngoại diên của hàm, phần lời nói rõ điều đó và dừng lại, hoặc một bài tập nêu tên nó như một giả thiết.
+Chương này đưa ra ba định nghĩa tránh được vấn đề đó: các ánh xạ khả nghịch hai phía của F7 (@def:idty-equivalence), các tương đương nửa liên hợp, và các ánh xạ có thớ co rút được. @sec:eqvt-adjoint dựng mỗi loại dữ liệu trong ba loại từ mỗi loại còn lại. Chương 4 chứng minh rằng với một ánh xạ cố định, mỗi loại trong ba loại dữ liệu này có nhiều nhất một phần tử, sai khác các đường. Cho tới @sec:eqvt-adjoint, một tương đương là một ánh xạ khả nghịch hai phía. Không phát biểu nào và không chứng minh nào của chương này dùng tính ngoại diên của hàm hay tính đơn trị. Ở nơi một câu hỏi cần tính ngoại diên của hàm, văn bản nói rõ điều đó và dừng lại, hoặc một bài tập nêu tên nó như một giả thiết.
 
 Các tập hữu hạn trong gói Go của chương này là một mô hình mà trong đó mỗi ánh xạ có nhiều nhất một nghịch đảo. Gói đó kiểm tra các định nghĩa trên mọi ánh xạ giữa các tập nhỏ. Một mô hình hữu hạn cho thấy các ví dụ. Nó không chứng minh định lý nào của lý thuyết kiểu.
 
 ::: check chk:eqvt-opening
 
-1. Các chữ số 0, 4 và 8, cũng vẽ bằng các nét như thế, rơi vào nhóm nào của @fig:eqvt-letters? Hãy vẽ số 4 với phần trên khép kín. Hãy đếm số lỗ.
+1. Các chữ số 0, 4 và 8, cũng vẽ bằng các nét như thế, thuộc nhóm nào của @fig:eqvt-letters? Hãy vẽ số 4 với phần trên khép kín. Hãy đếm số lỗ.
 2. Với $f := \mathrm{id}_A$ và $g := \mathrm{id}_A$, kiểu của $\eta$ là gì? Vì sao $\lambda x.\, \mathrm{refl}_x$ là một phần tử của kiểu đó?
 3. Một song ánh $f$ giữa các tập hữu hạn có các nghịch đảo $g$ và $g'$. Vì sao $g = g'$?
 :::

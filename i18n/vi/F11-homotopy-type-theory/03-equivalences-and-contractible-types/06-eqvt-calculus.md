@@ -1,7 +1,7 @@
 ---
 title: "Các quy tắc cho tương đương"
 source: content/F11-homotopy-type-theory/03-equivalences-and-contractible-types/06-eqvt-calculus.md
-source_hash: "d638aae6"
+source_hash: "9a9ae9f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $$\mathrm{ap}_{g}\bigl(\varepsilon_f(g'(c))\bigr) \bullet \varepsilon_g(c) : g(f
 
 Ta bỏ dấu ngoặc trong hợp thành của ba đường và đọc nó từ bên trái. Theo $\mathrm{assoc}$, cách đặt ngoặc kia cho một đường bằng đường này.
 
-Phần 2. Ở đây $g$ và $g \circ f$ là các tương đương, và $h := k \circ g : B \to A$. Thứ nhất, $h(f(x)) \equiv k(g(f(x)))$, và $\eta_k(x)$ là một đường từ đó tới $x$. Thứ hai, với $b : B$ ta cần $f(h(b)) = b$. Ta đi lên $C$ và trở về nhờ $g'$:
+Phần 2. Ở đây $g$ và $g \circ f$ là các tương đương, và $h := k \circ g : B \to A$. Thứ nhất, $h(f(x)) \equiv k(g(f(x)))$, và $\eta_k(x)$ là một đường từ đó tới $x$. Thứ hai, với $b : B$ ta cần $f(h(b)) = b$. Ta đi lên $C$ nhờ $g$ rồi trở về nhờ $g'$:
 $$\eta_g(f(h(b)))^{-1} \bullet \mathrm{ap}_{g'}\bigl(\varepsilon_k(g(b))\bigr) \bullet \eta_g(b).$$
 Đường thứ nhất đi từ $f(h(b))$ tới $g'(g(f(h(b))))$, và $g(f(h(b))) \equiv (g \circ f)(k(g(b)))$. Đường thứ hai đi từ đó tới $g'(g(b))$, vì $\varepsilon_k(g(b)) : (g \circ f)(k(g(b))) = g(b)$. Đường thứ ba đi từ $g'(g(b))$ tới $b$.
 
@@ -49,7 +49,7 @@ Quan hệ $\simeq$ có các tính chất mà ta chờ đợi ở một đẳng t
 - Đối xứng: nếu $(g, \eta, \varepsilon)$ là một nghịch đảo kèm hai đồng luân của $f$, thì $(f, \varepsilon, \eta)$ là một nghịch đảo kèm hai đồng luân của $g$.
 - Bắc cầu: phần 1 của @prop:eqvt-two-of-three.
 
-Một ánh xạ trùng với một tương đương sai khác một đồng luân cũng là một tương đương.
+Một ánh xạ đồng luân với một tương đương cũng là một tương đương.
 
 ::: lemma lem:eqvt-homotopic-equivalence (Các ánh xạ đồng luân với nhau) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 Cho $(g, \eta, \varepsilon)$ là một nghịch đảo kèm hai đồng luân của $f : A \to B$, và cho $H : f \sim f'$. Khi đó $g$ là một nghịch đảo của $f'$ với các đồng luân
@@ -68,7 +68,7 @@ Các tương đương tác động lên các phép tạo kiểu. Với $\Sigma$ 
 Cho $e : A \to A'$ với $(g, \eta, \varepsilon, \tau) : \mathrm{isHAE}(e)$, và cho $B : A' \to \mathcal{U}$.
 
 1. Ánh xạ $(x, u) \mapsto (e(x), u)$ từ $\sum_{x : A} B(e(x))$ tới $\sum_{y : A'} B(y)$ là một tương đương, với nghịch đảo $(y, v) \mapsto (g(y), \mathrm{transport}^B(\varepsilon(y)^{-1}, v))$.
-2. Cho $e' : D \to D'$ có một nghịch đảo kèm hai đồng luân $(g', \eta', \varepsilon')$. Ánh xạ $e + e' : A + D \to A' + D'$, với $\mathrm{inl}(x) \mapsto \mathrm{inl}(e(x))$ và $\mathrm{inr}(z) \mapsto \mathrm{inr}(e'(z))$, là một tương đương với nghịch đảo $g + g'$.
+2. Cho $e' : D \to D'$ có một nghịch đảo kèm hai đồng luân $(g', \eta', \varepsilon')$. Ánh xạ $e + e' : A + D \to A' + D'$, với $\mathrm{inl}(x) \mapsto \mathrm{inl}(e(x))$ và $\mathrm{inr}(z) \mapsto \mathrm{inr}(e'(z))$, là một tương đương, có nghịch đảo là $g + g'$.
 3. Đặt $\Phi(s) := s \circ e$ với $s : \prod_{y : A'} B(y)$, và $\Psi(t) := \lambda y.\, \mathrm{transport}^B(\varepsilon(y), t(g(y)))$ với $t : \prod_{x : A} B(e(x))$. Với mỗi $s$ và $y$ có một đường $\Psi(\Phi(s))(y) = s(y)$, và với mỗi $t$ và $x$ có một đường $\Phi(\Psi(t))(x) = t(x)$.
 :::
 

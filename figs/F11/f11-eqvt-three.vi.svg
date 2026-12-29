@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.04pt" height="205.27pt" viewBox="0 0 364.04 205.27">
 <!-- figure f11-eqvt-three from figs/F11/f11-eqvt-three.py, function three; fig:eqvt-three -->
-<metadata id="m3-figure">{"name": "f11-eqvt-three", "source": "figs/F11/f11-eqvt-three.py", "function": "three", "labels": ["fig:eqvt-three"], "sha256": "5076c95d292c54b20696e74a59fd83cfe246e0ad09c1e68a9ca49123fd8c2bea", "alt": "Một tam giác gồm ba khung: biinv(f) ở trên cùng, isHAE(f) ở dưới bên trái, isContrMap(f) ở dưới bên phải, và một khung ở giữa có nhãn nghịch đảo kèm hai đồng luân. Hai mũi tên nối khung trên cùng với khung giữa, mỗi chiều một mũi tên, có nhãn một nghịch đảo từ hai và hai từ một. Một mũi tên có nhãn đổi một đồng luân đi từ khung giữa tới isHAE(f), một mũi tên có nhãn tâm của các thớ đi từ isHAE(f) tới isContrMap(f), và một mũi tên có nhãn nghịch đảo từ các tâm đi từ isContrMap(f) tới khung giữa."}</metadata>
+<metadata id="m3-figure">{"name": "f11-eqvt-three", "source": "figs/F11/f11-eqvt-three.py", "function": "three", "labels": ["fig:eqvt-three"], "sha256": "5076c95d292c54b20696e74a59fd83cfe246e0ad09c1e68a9ca49123fd8c2bea", "alt": "Một tam giác gồm ba khung: biinv(f) ở trên cùng, isHAE(f) ở dưới bên trái, isContrMap(f) ở dưới bên phải, và một khung ở giữa có nhãn nghịch đảo kèm hai đồng luân. Hai mũi tên nối khung trên cùng với khung giữa, mỗi chiều một mũi tên, có nhãn một nghịch đảo từ hai và hai nghịch đảo từ một. Một mũi tên có nhãn đổi một đồng luân đi từ khung giữa tới isHAE(f), một mũi tên có nhãn tâm của các thớ đi từ isHAE(f) tới isContrMap(f), và một mũi tên có nhãn nghịch đảo từ các tâm đi từ isContrMap(f) tới khung giữa."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -294,18 +294,31 @@
 <use xlink:href="#glyph-2-13" x="254.391" y="66.033"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-2-5" x="140.059" y="66.138"/>
-<use xlink:href="#glyph-2-12" x="143.798" y="66.138"/>
-<use xlink:href="#glyph-2-13" x="146.974" y="66.138"/>
+<use xlink:href="#glyph-2-5" x="106.814" y="66.033"/>
+<use xlink:href="#glyph-2-12" x="110.553" y="66.033"/>
+<use xlink:href="#glyph-2-13" x="113.728" y="66.033"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-2-2" x="150.594" y="66.138"/>
-<use xlink:href="#glyph-2-11" x="152.79" y="66.138"/>
+<use xlink:href="#glyph-2-3" x="117.349" y="66.033"/>
+<use xlink:href="#glyph-2-4" x="121.115" y="66.033"/>
+<use xlink:href="#glyph-2-5" x="124.59" y="66.033"/>
+<use xlink:href="#glyph-2-6" x="128.329" y="66.033"/>
+<use xlink:href="#glyph-2-7" x="130.212" y="66.033"/>
+<use xlink:href="#glyph-2-5" x="133.186" y="66.033"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-2-0" x="158.217" y="66.138"/>
-<use xlink:href="#glyph-2-1" x="163.707" y="66.138"/>
-<use xlink:href="#glyph-2-2" x="167.209" y="66.138"/>
+<use xlink:href="#glyph-2-8" x="138.662" y="66.033"/>
+<use xlink:href="#glyph-2-9" x="142.178" y="66.033"/>
+<use xlink:href="#glyph-2-10" x="145.354" y="66.033"/>
+</g>
+<g fill="#6b7280">
+<use xlink:href="#glyph-2-2" x="150.594" y="66.033"/>
+<use xlink:href="#glyph-2-11" x="152.79" y="66.033"/>
+</g>
+<g fill="#6b7280">
+<use xlink:href="#glyph-2-0" x="158.217" y="66.033"/>
+<use xlink:href="#glyph-2-1" x="163.707" y="66.033"/>
+<use xlink:href="#glyph-2-2" x="167.209" y="66.033"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-2-8" x="62.664" y="136.935"/>

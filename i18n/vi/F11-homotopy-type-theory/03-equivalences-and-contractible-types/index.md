@@ -17,10 +17,10 @@ Lý thuyết đồng luân coi hai hình là như nhau khi có ánh xạ theo c�
 Học xong chương này, bạn có thể:
 
 - hợp thành các đồng luân với các ánh xạ, và dùng tính tự nhiên của một đồng luân để đổi một đồng luân của một nghịch đảo sao cho một luật tam giác đúng;
-- chứng minh rằng một kiểu là co rút được bằng một tâm và một phép co rút, và dùng các cái co rút và các kiểu Σ để có thêm những kiểu co rút được;
+- dùng một tâm và một phép co rút để chứng minh rằng một kiểu là co rút được, và dùng các cái co rút cùng các kiểu Σ để có thêm những kiểu co rút được;
 - tính các thớ đồng luân, và đi lại giữa các ánh xạ khả nghịch hai phía, các tương đương nửa liên hợp và các ánh xạ có thớ co rút được, cùng với dữ liệu mà mỗi bước tạo ra;
 - chứng minh rằng các tương đương thỏa mãn quy tắc hai trong ba, tác động lên $\Sigma$, $+$ và các đường, và nhận biết được trên các thớ của một họ ánh xạ;
-- tìm một kiểu đường bằng định lý cơ bản về kiểu đồng nhất, và kiểm tra xem một hình vuông gồm các kiểu có phải là một tích thớ đồng luân hay không.
+- dùng định lý cơ bản về kiểu đồng nhất để tìm một kiểu đường, và kiểm tra xem một hình vuông gồm các kiểu có phải là một tích thớ đồng luân hay không.
 
 ## Kiến thức cần có
 

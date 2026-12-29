@@ -18,7 +18,7 @@ Kiểu $\mathbf{0}$ không co rút được, vì một tâm sẽ là một phầ
 
 Cũng bước này dùng được trong mỗi kiểu co rút được. Với $x, y : A$, đường $K(x)^{-1} \bullet K(y)$ đi từ $x$ tới $y$. Vậy một kiểu co rút được là một mệnh đề theo nghĩa của @def:idty-contractible: giữa hai phần tử bất kỳ của nó có một đường.
 
-Các đường của một kiểu co rút được lại tạo thành những kiểu co rút được. Cho $(c, K)$ là một tâm và một phép co rút của $A$, và cho $x, y : A$. Đường $K(x)^{-1} \bullet K(y)$ là một tâm của $x = y$. Để có phép co rút, ta cần $K(x)^{-1} \bullet K(y) = p$ với mỗi $p : x = y$. Nhờ quy nạp đường có gốc theo $p$, ta lấy $y \equiv x$ và $p \equiv \mathrm{refl}_x$, và luật nghịch đảo $K(x)^{-1} \bullet K(x) = \mathrm{refl}$ của @def:pths-concatenation cho điều cần chứng minh. Chẳng hạn, kiểu $\star = \star$ trong $\mathbf{1}$ là co rút được.
+Đến lượt mình, các đường của một kiểu co rút được cũng tạo thành những kiểu co rút được. Cho $(c, K)$ là một tâm và một phép co rút của $A$, và cho $x, y : A$. Đường $K(x)^{-1} \bullet K(y)$ là một tâm của $x = y$. Để có phép co rút, ta cần $K(x)^{-1} \bullet K(y) = p$ với mỗi $p : x = y$. Nhờ quy nạp đường có gốc theo $p$, ta lấy $y \equiv x$ và $p \equiv \mathrm{refl}_x$, và luật nghịch đảo $K(x)^{-1} \bullet K(x) = \mathrm{refl}$ của @def:pths-concatenation cho điều cần chứng minh. Chẳng hạn, kiểu $\star = \star$ trong $\mathbf{1}$ là co rút được.
 
 ## Đường có một đầu mút tự do
 
@@ -42,7 +42,7 @@ Chứng minh không nói rằng $p = \mathrm{refl}_a$. Nó di chuyển cả cặ
 
 ## Cái co rút
 
-Các đường kết thúc tại $a$ tạo thành kiểu $\sum_{x : A} (x = a)$. Ánh xạ $p \mapsto p^{-1}$ đưa chúng tới các đường xuất phát từ $a$, và cũng ánh xạ ấy đưa chúng trở lại. Đi rồi về cho $(p^{-1})^{-1}$, và đó là $p$ sai khác một đường. Ta muốn chuyển tính co rút được dọc theo một cặp ánh xạ như thế.
+Các đường kết thúc tại $a$ tạo thành kiểu $\sum_{x : A} (x = a)$. Ánh xạ $p \mapsto p^{-1}$ đưa chúng tới các đường xuất phát từ $a$, và cũng ánh xạ ấy đưa chúng trở lại. Đi rồi về cho $(p^{-1})^{-1}$, và đó là $p$, sai khác một đường. Ta muốn chuyển tính co rút được dọc theo một cặp ánh xạ như thế.
 
 Một kiểu $A$ là một *cái co rút* của một kiểu $B$ khi ta cho các ánh xạ $s : A \to B$, $r : B \to A$ và một đồng luân $H : r \circ s \sim \mathrm{id}_A$.
 

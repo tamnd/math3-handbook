@@ -15,13 +15,13 @@ $$\mathrm{tot}(g) : \sum_{x : A} P(x) \to \sum_{x : A} Q(x), \qquad \mathrm{tot}
 Nó giữ điểm $x$ của đáy và áp dụng $g_x$ trong cột phía trên điểm đó, như @fig:eqvt-total cho thấy. Họ $g$ là một **tương đương theo từng thớ** (fiberwise equivalence) nếu mỗi $g_x$ là một tương đương.
 
 ::: figure fig:eqvt-total {fig=f11-eqvt-total width=0.85}
-Một họ ánh xạ trên một đáy có ba điểm. Phía trên mỗi điểm $x$ của đáy là cột $P(x)$ ở bên trái và cột $Q(x)$ ở bên phải. Các mũi tên giữa chúng vẽ ánh xạ $g_x$, và gộp lại chúng tạo thành ánh xạ $\mathrm{tot}(g)$ giữa các không gian toàn phần. Thớ của $\mathrm{tot}(g)$ trên điểm $(1, 0)$, điểm thấp nhất của cột $Q(1)$, được đánh dấu. Nó có hai điểm, giống như thớ của $g_1$ trên $0$.
+Một họ ánh xạ trên một đáy có ba điểm. Phía trên mỗi điểm $x$ của đáy là cột $P(x)$ ở bên trái và cột $Q(x)$ ở bên phải. Các mũi tên giữa chúng biểu diễn ánh xạ $g_x$, và gộp lại chúng tạo thành ánh xạ $\mathrm{tot}(g)$ giữa các không gian toàn phần. Thớ của $\mathrm{tot}(g)$ trên điểm $(1, 0)$, điểm thấp nhất của cột $Q(1)$, được đánh dấu. Nó có hai điểm, giống như thớ của $g_1$ trên $0$.
 :::
 
 Với các tập hữu hạn, hình vẽ nói rằng $\mathrm{tot}(g)$ là một song ánh khi và chỉ khi mỗi $g_x$ là một song ánh. Lấy $A := \mathbf{2}$, $P(0_{\mathbf{2}}) := Q(0_{\mathbf{2}}) := \mathrm{Fin}(2)$, $P(1_{\mathbf{2}}) := Q(1_{\mathbf{2}}) := \mathrm{Fin}(1)$, với $g_{0_{\mathbf{2}}}$ là phép đổi chỗ và $g_{1_{\mathbf{2}}}$ là ánh xạ đồng nhất. Khi đó $\mathrm{tot}(g)$ đổi chỗ $(0_{\mathbf{2}}, 0)$ và $(0_{\mathbf{2}}, 1)$, và giữ nguyên $(1_{\mathbf{2}}, 0)$. Thớ của $\mathrm{tot}(g)$ trên một điểm $(x, v)$ gồm các cặp có thành phần thứ nhất là $x$, nên nó là một bản sao của thớ của $g_x$ trên $v$. Bổ đề tiếp theo chứng minh điều này trong lý thuyết kiểu.
 
 ::: lemma lem:eqvt-fibres-agree (Các thớ của một ánh xạ toàn phần) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
-Cho $g : \prod_{x : A} (P(x) \to Q(x))$, $x : A$ và $v : Q(x)$. Khi đó $\mathrm{fib}_{\mathrm{tot}(g)}((x, v)) \simeq \mathrm{fib}_{g_x}(v)$, qua các ánh xạ $\psi$ và $\varphi$ đưa $((x, u), \mathrm{refl})$ và $(u, \mathrm{refl})$ tới nhau.
+Cho $g : \prod_{x : A} (P(x) \to Q(x))$, $x : A$ và $v : Q(x)$. Khi đó $\mathrm{fib}_{\mathrm{tot}(g)}((x, v)) \simeq \mathrm{fib}_{g_x}(v)$, qua các ánh xạ $\psi$ và $\varphi$ đổi $((x, u), \mathrm{refl})$ và $(u, \mathrm{refl})$ cho nhau.
 :::
 
 ::: proof
@@ -59,7 +59,7 @@ Phần 2. Bây giờ $\mathrm{tot}(g)$ là một ánh xạ có thớ co rút đ�
 
 Cố định $a : A$, một họ $B : A \to \mathcal{U}$ và một phần tử $b : B(a)$. Phép vận chuyển của $b$ cho một họ ánh xạ chính tắc
 $$\kappa : \prod_{x : A} \bigl((a = x) \to B(x)\bigr), \qquad \kappa_x(p) := \mathrm{transport}^B(p, b).$$
-Nó đưa $\mathrm{refl}_a$ tới $b$ theo phán đoán. Một *họ ánh xạ đưa $\mathrm{refl}$ tới $b$* là một cặp gồm một họ $h : \prod_{x : A} ((a = x) \to B(x))$ và một đường $h_a(\mathrm{refl}_a) = b$. Mỗi cặp như thế trùng với $\kappa$ sai khác một đồng luân. Với $p : a = x$, ta được $h_x(p) = \kappa_x(p)$ nhờ quy nạp đường có gốc theo $p$. Trong trường hợp $p \equiv \mathrm{refl}_a$, đường đã cho $h_a(\mathrm{refl}_a) = b \equiv \kappa_a(\mathrm{refl}_a)$ chứng minh mục tiêu.
+Nó đưa $\mathrm{refl}_a$ tới $b$ theo phán đoán. Một *họ ánh xạ đưa $\mathrm{refl}$ tới $b$* là một cặp gồm một họ $h : \prod_{x : A} ((a = x) \to B(x))$ và một đường $h_a(\mathrm{refl}_a) = b$. Mỗi họ như thế đồng luân với $\kappa$. Với $p : a = x$, ta được $h_x(p) = \kappa_x(p)$ nhờ quy nạp đường có gốc theo $p$. Trong trường hợp $p \equiv \mathrm{refl}_a$, đường đã cho $h_a(\mathrm{refl}_a) = b \equiv \kappa_a(\mathrm{refl}_a)$ chứng minh mục tiêu.
 
 ::: theorem thm:eqvt-fundamental-identity (Định lý cơ bản về kiểu đồng nhất) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 Cho $a : A$, $B : A \to \mathcal{U}$ và $b : B(a)$. Từ mỗi phát biểu trong ba phát biểu sau, ta suy ra được hai phát biểu kia.
@@ -82,11 +82,11 @@ Khi đó $\mathrm{ap}$ của $q \mapsto \mathrm{transport}^{\hat C}(q, c)$ trên
 
 3 ⇒ 2. Lấy $C(x, u) := ((a, b) = (x, u))$ và $c := \mathrm{refl}_{(a, b)}$. Phát biểu 3 cho $s(x, u) : (a, b) = (x, u)$ với mọi $x$ và $u$, và nhờ hàm khử của Σ, đây là một phép co rút với tâm $(a, b)$.
 
-2 ⇒ 1. Ánh xạ $\mathrm{tot}(\kappa) : \mathrm{singl}(a) \to \sum_{x : A} B(x)$ đi giữa hai kiểu co rút được. Mỗi ánh xạ $f : X \to Y$ như thế là một tương đương. Cho $(c_X, K_X)$ và $(c_Y, K_Y)$ là các tâm và các phép co rút, và cho $g$ là ánh xạ hằng có giá trị $c_X$. Khi đó $K_X(x) : g(f(x)) = x$, và $K_Y(f(c_X))^{-1} \bullet K_Y(y) : f(g(y)) = y$. Vậy $\mathrm{tot}(\kappa)$ là một tương đương, và theo phần 2 của @thm:eqvt-total, mỗi $\kappa_x$ là một tương đương. Cho $h$ là một họ ánh xạ đưa $\mathrm{refl}$ tới $b$. Theo đoạn văn trước định lý, nó trùng với $\kappa$ sai khác một đồng luân, nên mỗi $h_x$ là một tương đương theo @lem:eqvt-homotopic-equivalence.
+2 ⇒ 1. Ánh xạ $\mathrm{tot}(\kappa) : \mathrm{singl}(a) \to \sum_{x : A} B(x)$ đi giữa hai kiểu co rút được. Mỗi ánh xạ $f : X \to Y$ như thế là một tương đương. Cho $(c_X, K_X)$ và $(c_Y, K_Y)$ là các tâm và các phép co rút, và cho $g$ là ánh xạ hằng có giá trị $c_X$. Khi đó $K_X(x) : g(f(x)) = x$, và $K_Y(f(c_X))^{-1} \bullet K_Y(y) : f(g(y)) = y$. Vậy $\mathrm{tot}(\kappa)$ là một tương đương, và theo phần 2 của @thm:eqvt-total, mỗi $\kappa_x$ là một tương đương. Cho $h$ là một họ ánh xạ đưa $\mathrm{refl}$ tới $b$. Theo đoạn văn trước định lý, nó đồng luân với $\kappa$, nên mỗi $h_x$ là một tương đương theo @lem:eqvt-homotopic-equivalence.
 :::
 
 ::: example ex:eqvt-nat-codes (Trở lại các mã của các số tự nhiên)
-Chương 2 đã chứng minh $(m = n) \simeq \mathrm{code}(m, n)$ bằng phương pháp mã hóa và giải mã của @lem:pths-encode-decode (@prop:pths-nat-codes). Chứng minh đó định nghĩa $\mathrm{decode}$ và chứng minh (E1) và (E2). Ở đây ta cố định $m$ và dùng phát biểu 2 với $B := \mathrm{code}(m, -)$ và $b := r(m)$. Khi đó $\kappa_n(p) \equiv \mathrm{encode}_m(n, p)$, và theo định lý, mỗi $\mathrm{encode}_m(n, -)$ là một tương đương. Ta chỉ cần một phép co rút của $\sum_{n : \mathbb{N}} \mathrm{code}(m, n)$ với tâm $(m, r(m))$, dựng bằng quy nạp theo $m$.
+Chương 2 đã dùng phương pháp mã hóa và giải mã của @lem:pths-encode-decode để chứng minh $(m = n) \simeq \mathrm{code}(m, n)$ (@prop:pths-nat-codes). Chứng minh đó định nghĩa $\mathrm{decode}$ và chứng minh (E1) và (E2). Ở đây ta cố định $m$ và dùng phát biểu 2 với $B := \mathrm{code}(m, -)$ và $b := r(m)$. Khi đó $\kappa_n(p) \equiv \mathrm{encode}_m(n, p)$, và theo định lý, mỗi $\mathrm{encode}_m(n, -)$ là một tương đương. Ta chỉ cần một phép co rút của $\sum_{n : \mathbb{N}} \mathrm{code}(m, n)$ với tâm $(m, r(m))$, dựng bằng quy nạp theo $m$.
 
 Với $m \equiv 0$, tâm là $(0, \star)$. Với $(n, c)$, ta quy nạp theo $n$. Nếu $n \equiv 0$ thì $c : \mathbf{1}$, và quy nạp theo $c$ cho phép ta lấy $c \equiv \star$ và dùng $\mathrm{refl}$. Nếu $n \equiv \mathrm{succ}(n')$ thì $c : \mathbf{0}$, và hàm khử của $\mathbf{0}$ cho đường cần tìm.
 
@@ -98,6 +98,6 @@ Hai chứng minh dùng cùng một họ và cùng một tâm. Chứng minh này 
 ::: check chk:eqvt-families
 
 1. Cho $g_x := \mathrm{id}_{P(x)}$ với mỗi $x$. $\mathrm{tot}(g)$ là gì?
-2. Trong phát biểu 3 của @thm:eqvt-fundamental-identity, lấy $B(x) := (a = x)$ và $b := \mathrm{refl}_a$. Bạn được quy tắc nào của Chương 1, và điều gì thay đổi?
-3. Hãy dùng định lý để chứng minh rằng $\kappa_x$ là một tương đương với $B(x) := (a = x)$ và $b := \mathrm{refl}_a$. Ở đây $\kappa_x(p)$ là gì?
+2. Trong phát biểu 3 của @thm:eqvt-fundamental-identity, lấy $B(x) := (a = x)$ và $b := \mathrm{refl}_a$. Bạn thu được quy tắc nào của Chương 1, và điều gì thay đổi?
+3. Hãy dùng định lý để chứng minh rằng $\kappa_x$ là một tương đương, trong trường hợp $B(x) := (a = x)$ và $b := \mathrm{refl}_a$. Ở đây $\kappa_x(p)$ là gì?
 :::

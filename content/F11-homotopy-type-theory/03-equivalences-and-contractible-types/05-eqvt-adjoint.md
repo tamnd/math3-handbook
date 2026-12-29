@@ -2,7 +2,7 @@
 title: Three definitions of an equivalence
 ---
 
-An inverse with two homotopies can carry extra data, as @sec:eqvt-homotopies showed for $\mathrm{id}_A$. This section gives two more notions. A half adjoint equivalence adds one law that ties the two homotopies together. A contractible map asks that each fiber be contractible, and it has no homotopies to choose. We build each of the three kinds of data from the other two.
+An inverse with two homotopies can carry extra data, as @sec:eqvt-homotopies showed for $\mathrm{id}_A$. This section gives two more notions. A half adjoint equivalence adds one law that ties the two homotopies together. A contractible map asks that each fiber be contractible, and it has no homotopies to choose. We build each of the three kinds of data from each of the other two.
 
 ## The triangle law
 

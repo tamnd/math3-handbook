@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F11-homotopy-type-theory/03-equivalences-and-contractible-types/solutions.md
-source_hash: "ff93dcd0"
+source_hash: "c273e1cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:eqvt-opening
-1. Khi vẽ bằng các nét, chữ số 0 và dạng khép kín của số 4 mỗi hình có một lỗ, nên chúng rơi vào nhóm một lỗ. Chữ số 8 có hai lỗ và đứng cùng nhóm với B.
+1. Khi vẽ bằng các nét, chữ số 0 và dạng khép kín của số 4 mỗi hình có một lỗ, nên chúng thuộc nhóm một lỗ. Chữ số 8 có hai lỗ và đứng cùng nhóm với B.
 2. Kiểu này là $\prod_{x : A} (\mathrm{id}_A(\mathrm{id}_A(x)) = x)$, và $\mathrm{id}_A(\mathrm{id}_A(x))$ được tính thành $x$. Vậy kiểu này là $\prod_{x : A} (x = x)$, và $\mathrm{refl}_x : x = x$ với mỗi $x$.
 3. Cho $g \circ f = \mathrm{id}$ và $f \circ g' = \mathrm{id}$. Khi đó $g = g \circ (f \circ g') = (g \circ f) \circ g' = g'$. Đối với các ánh xạ giữa các tập hợp, hai ánh xạ bằng nhau khi chúng trùng nhau tại mỗi điểm.
 :::
@@ -68,7 +68,7 @@ Với nghịch đảo, $(f, \varepsilon_f, \eta_f)$ là một nghịch đảo k�
 :::
 
 ::: solution exr:eqvt-contractible-unit
-Cho $(c, K)$ là một tâm và một phép co rút của $A$. Đặt $g(u) := c$ với $u : \mathbf{1}$. Khi đó $g(!_A(x)) \equiv c$, nên $\eta := K$ là một đồng luân $g \circ {!_A} \sim \mathrm{id}_A$. Định nghĩa $\varepsilon(u) : {!_A}(g(u)) = u$ bằng quy nạp theo $u : \mathbf{1}$, với $\varepsilon(\star) := \mathrm{refl}_\star$, vì ${!_A}(c) \equiv \star$. Phần 2 của @lem:eqvt-biinv-inverse biến $(g, \eta, \varepsilon)$ thành một phần tử của $\mathrm{biinv}(!_A)$.
+Cho $(c, K)$ là một tâm và một phép co rút của $A$. Đặt $g(u) := c$ với $u : \mathbf{1}$. Khi đó $g(!_A(x)) \equiv c$, nên $\eta := K$ là một đồng luân $g \circ {!_A} \sim \mathrm{id}_A$. Định nghĩa $\varepsilon(u) : {!_A}(g(u)) = u$ nhờ quy nạp theo $u : \mathbf{1}$, với $\varepsilon(\star) := \mathrm{refl}_\star$, vì ${!_A}(c) \equiv \star$. Phần 2 của @lem:eqvt-biinv-inverse biến $(g, \eta, \varepsilon)$ thành một phần tử của $\mathrm{biinv}(!_A)$.
 
 Ngược lại, cho $((g, \eta), (h, \varepsilon)) : \mathrm{biinv}(!_A)$. Đặt $c := g(\star)$. Với $x : A$ ta có $g(!_A(x)) \equiv g(\star)$, nên $\eta(x) : c = x$. Vậy $(c, \eta)$ là một tâm và một phép co rút. Ở đây ta chỉ dùng nghịch đảo trái.
 :::
@@ -80,7 +80,7 @@ Cho $m : \mathbf{0} + A \to A$ được định nghĩa bởi $m(\mathrm{inl}(z))
 :::
 
 ::: solution exr:eqvt-two-times
-Định nghĩa $\varphi : \mathbf{2} \times A \to A + A$ bằng quy nạp theo cặp rồi theo $\mathbf{2}$, với $\varphi((0_{\mathbf{2}}, a)) := \mathrm{inl}(a)$ và $\varphi((1_{\mathbf{2}}, a)) := \mathrm{inr}(a)$. Định nghĩa $\psi : A + A \to \mathbf{2} \times A$ bởi $\psi(\mathrm{inl}(a)) := (0_{\mathbf{2}}, a)$ và $\psi(\mathrm{inr}(a)) := (1_{\mathbf{2}}, a)$.
+Định nghĩa $\varphi : \mathbf{2} \times A \to A + A$ nhờ quy nạp theo cặp rồi theo $\mathbf{2}$, với $\varphi((0_{\mathbf{2}}, a)) := \mathrm{inl}(a)$ và $\varphi((1_{\mathbf{2}}, a)) := \mathrm{inr}(a)$. Định nghĩa $\psi : A + A \to \mathbf{2} \times A$ bởi $\psi(\mathrm{inl}(a)) := (0_{\mathbf{2}}, a)$ và $\psi(\mathrm{inr}(a)) := (1_{\mathbf{2}}, a)$.
 
 Với $\psi \circ \varphi \sim \mathrm{id}$, ta quy nạp theo cặp và theo thành phần thứ nhất của nó. Trong cả hai trường hợp $\psi(\varphi((x, a))) \equiv (x, a)$, nên đường cần tìm là $\mathrm{refl}$. Với $\varphi \circ \psi \sim \mathrm{id}$, ta xét các trường hợp $\mathrm{inl}$ và $\mathrm{inr}$, và lần này cả hai trường hợp cũng được tính thành $\mathrm{refl}$. Phần 2 của @lem:eqvt-biinv-inverse cho $\mathbf{2} \times A \simeq A + A$.
 :::
@@ -148,7 +148,7 @@ Tâm là $(\mathrm{inl}(a_0), \mathrm{refl}_{a_0})$. Với $(z, c)$, ta quy nạ
 
 Phát biểu 1, áp dụng cho $\kappa$ với $\mathrm{refl}$, cho biết mỗi $\kappa_z : (\mathrm{inl}(a_0) = z) \to \mathrm{code}(z)$ là một tương đương.
 
-Chứng minh của @thm:pths-coproduct định nghĩa các ánh xạ mã hóa và giải mã và chứng minh hai họ đường, (E1) và (E2). Ở đây ta chứng minh một phép co rút, bằng một lần xét các trường hợp và một lần quy nạp đường có gốc. Định lý dựng nghịch đảo cho ta.
+Chứng minh của @thm:pths-coproduct định nghĩa các ánh xạ mã hóa và giải mã và dựng hai họ đường, (E1) và (E2). Ở đây ta dựng một phép co rút, nhờ một lần xét các trường hợp và một lần quy nạp đường có gốc. Định lý dựng nghịch đảo cho ta.
 :::
 
 ::: solution exr:eqvt-composite-fibre
@@ -162,7 +162,7 @@ Ta cần một đường tới $((b, \beta), (a, \alpha))$. Đầu mút $b$ củ
 :::
 
 ::: solution exr:eqvt-total-counterexample
-Định nghĩa $\varphi : \sum_{x : \mathbf{2}} P(x) \to \sum_{x : \mathbf{2}} Q(x)$ bằng quy nạp theo cặp và xét các trường hợp của $x$. Đặt $\varphi((0_{\mathbf{2}}, u)) := (1_{\mathbf{2}}, \star)$, và trong trường hợp $(1_{\mathbf{2}}, u)$ ta áp dụng hàm khử của $\mathbf{0}$ cho $u$. Định nghĩa $\psi$ theo cùng cách đó, với $\psi((1_{\mathbf{2}}, v)) := (0_{\mathbf{2}}, \star)$ và hàm khử của $\mathbf{0}$ trong trường hợp $(0_{\mathbf{2}}, v)$.
+Định nghĩa $\varphi : \sum_{x : \mathbf{2}} P(x) \to \sum_{x : \mathbf{2}} Q(x)$ nhờ quy nạp theo cặp và xét các trường hợp của $x$. Đặt $\varphi((0_{\mathbf{2}}, u)) := (1_{\mathbf{2}}, \star)$, và trong trường hợp $(1_{\mathbf{2}}, u)$ ta áp dụng hàm khử của $\mathbf{0}$ cho $u$. Định nghĩa $\psi$ theo cùng cách đó, với $\psi((1_{\mathbf{2}}, v)) := (0_{\mathbf{2}}, \star)$ và hàm khử của $\mathbf{0}$ trong trường hợp $(0_{\mathbf{2}}, v)$.
 
 Khi đó $\psi(\varphi((0_{\mathbf{2}}, u))) \equiv (0_{\mathbf{2}}, \star)$, và quy nạp theo $u : \mathbf{1}$ cho một đường từ đó tới $(0_{\mathbf{2}}, u)$. Trường hợp $(1_{\mathbf{2}}, u)$ là rỗng. Cũng như vậy, $\varphi(\psi((1_{\mathbf{2}}, v))) = (1_{\mathbf{2}}, v)$ nhờ quy nạp theo $v$. Phần 2 của @lem:eqvt-biinv-inverse cho tương đương cần chứng minh.
 
@@ -178,7 +178,7 @@ Bước 1: đặt lại các dấu ngoặc. Đặt $T := \sum_{g : A \to A} (g \
 
 Bước 2: $T$ là co rút được. Giả thiết cho một nghịch đảo kèm hai đồng luân của mỗi $\mathrm{happly}_g$, và phần 2 của @lem:eqvt-biinv-inverse biến nó thành một phần tử của $\mathrm{biinv}(\mathrm{happly}_g)$. Theo phần 1 của @thm:eqvt-total, $\mathrm{tot}(\mathrm{happly})$ là một tương đương từ $\sum_{g} (g = \mathrm{id}_A)$ tới $T$. Thành phần thứ hai của dữ liệu này là một nghịch đảo phải $(h, \varepsilon)$. Kiểu $\sum_{g} (g = \mathrm{id}_A)$ gồm các đường kết thúc tại $\mathrm{id}_A$, nên nó co rút được theo @sec:eqvt-contractible, với tâm $(\mathrm{id}_A, \mathrm{refl})$. Với $s := h$ và $r := \mathrm{tot}(\mathrm{happly})$, @prop:eqvt-retract-contractible cho biết $T$ là co rút được. Tâm của nó là $r((\mathrm{id}_A, \mathrm{refl})) \equiv (\mathrm{id}_A, \lambda x.\, \mathrm{refl}_x)$, mà ta gọi là $t_0$. Cho $K$ là một phép co rút.
 
-Bước 3: một tổng trên một đáy co rút được. Đặt $K'(t) := K(t_0)^{-1} \bullet K(t)$, sao cho $K'(t) : t_0 = t$, và luật nghịch đảo cho một đường $\omega : K'(t_0) = \mathrm{refl}$. Định nghĩa
+Bước 3: một tổng trên một đáy co rút được. Đặt $K'(t) := K(t_0)^{-1} \bullet K(t)$, khi đó $K'(t) : t_0 = t$, và luật nghịch đảo cho một đường $\omega : K'(t_0) = \mathrm{refl}$. Định nghĩa
 $$\Theta((t, u)) := \mathrm{transport}^F(K'(t)^{-1}, u), \qquad \Lambda(u) := (t_0, u),$$
 giữa $\sum_{t : T} F(t)$ và $F(t_0)$. Với $u : F(t_0)$, đường $\omega$, sau khi chuyển qua $\mathrm{ap}$ của $q \mapsto \mathrm{transport}^F(q^{-1}, u)$, cho $\Theta(\Lambda(u)) = \mathrm{transport}^F(\mathrm{refl}, u) \equiv u$. Với $(t, u)$, ta cần $(t_0, \Theta((t, u))) = (t, u)$. Theo @thm:pths-sigma-paths, chỉ cần cho $K'(t) : t_0 = t$ và một đường $\mathrm{transport}^F(K'(t), \mathrm{transport}^F(K'(t)^{-1}, u)) = u$. Luật 2 của @prop:pths-transport-laws cho đường thứ hai.
 
@@ -227,11 +227,11 @@ func CountEquivalences(n int) int {
 }
 ```
 
-Phép kiểm thử tìm thấy $12$ và $24$. Nó cũng chạy ba phép thử của @sec:eqvt-adjoint, ở dạng hữu hạn, trên tất cả các ánh xạ giữa các tập có nhiều nhất ba điểm. Các phép thử này hỏi về một điểm trong mỗi thớ, về một nghịch đảo trái và một nghịch đảo phải, và về một nghịch đảo hai phía. Trên mỗi ánh xạ, ba câu trả lời trùng nhau.
+Phép kiểm thử tìm thấy $12$ và $24$. Nó cũng chạy ba phép thử của @sec:eqvt-adjoint, ở dạng hữu hạn, trên tất cả các ánh xạ giữa các tập có nhiều nhất ba điểm. Các phép thử này lần lượt đòi hỏi đúng một điểm trong mỗi thớ, một nghịch đảo trái và một nghịch đảo phải, và một nghịch đảo hai phía. Trên mỗi ánh xạ, ba câu trả lời trùng nhau.
 :::
 
 ::: solution exr:eqvt-identity-system
-Cố định $a : A$, và áp dụng @thm:eqvt-fundamental-identity với $B := R(a, -)$ và $b := \rho(a)$. Phát biểu 3 chính là giả thiết, với $C := D$ và $c := d$. Vậy ta có phát biểu 1: mỗi họ $h_a$ có một đường $h_a(a, \mathrm{refl}_a) = \rho(a)$ gồm các tương đương $h_a(y, -) : (a = y) \to R(a, y)$.
+Cố định $a : A$, và áp dụng @thm:eqvt-fundamental-identity với $B := R(a, -)$ và $b := \rho(a)$. Phát biểu 3 chính là giả thiết, với $C := D$ và $c := d$. Vậy ta có phát biểu 1: mỗi họ $h_a$ có kèm một đường $h_a(a, \mathrm{refl}_a) = \rho(a)$ đều gồm các tương đương $h_a(y, -) : (a = y) \to R(a, y)$.
 
 Về tính duy nhất, cho $\omega : h_a(a, \mathrm{refl}_a) = \rho(a)$ và $\omega' : h'_a(a, \mathrm{refl}_a) = \rho(a)$. Ta chứng minh $h_a(y, p) = h'_a(y, p)$ với mọi $y$ và $p : a = y$ nhờ quy nạp đường có gốc theo $p$. Trong trường hợp $p \equiv \mathrm{refl}_a$, đường cần tìm là $\omega \bullet \omega'^{-1}$. Phần này không dùng giả thiết nào về $R$.
 :::
@@ -246,7 +246,7 @@ $$M(x) := \mathrm{ap}_g(\varpi(x)) \bullet \pi(\varpi_2(x)) : g(f(\varpi_1(x))) 
 Vậy ánh xạ so sánh của nó là một tương đương $Q \to A \times_C D$. Trên các phần tử, nó được tính thành
 $$\mathrm{gap}_M\bigl((a, (b, d, \gamma), \alpha)\bigr) \equiv \bigl(a, d, \mathrm{ap}_g(\alpha) \bullet \gamma\bigr).$$
 
-Một nghịch đảo cụ thể là $(a, d, \delta) \mapsto (a, (f(a), d, \delta), \mathrm{refl}_{f(a)})$. Một hợp thành cho $(a, d, \mathrm{refl} \bullet \delta)$, và $\mathrm{lu}_\delta$ cho đường tới $(a, d, \delta)$. Hợp thành còn lại cho $(a, (f(a), d, \mathrm{ap}_g(\alpha) \bullet \gamma), \mathrm{refl})$. Quy nạp đường có gốc theo $\alpha$, cho mọi $\gamma$ cùng một lúc, đưa về trường hợp $\alpha \equiv \mathrm{refl}$ và $b \equiv f(a)$, và khi đó $\mathrm{lu}_\gamma$ cho đường cần tìm. Mỗi hợp thành trong lời giải này được đọc từ phải sang trái: $g \circ f$ áp dụng $f$ trước.
+Một nghịch đảo tường minh là $(a, d, \delta) \mapsto (a, (f(a), d, \delta), \mathrm{refl}_{f(a)})$. Một hợp thành cho $(a, d, \mathrm{refl} \bullet \delta)$, và $\mathrm{lu}_\delta$ cho đường tới $(a, d, \delta)$. Hợp thành còn lại cho $(a, (f(a), d, \mathrm{ap}_g(\alpha) \bullet \gamma), \mathrm{refl})$. Quy nạp đường có gốc theo $\alpha$, cho mọi $\gamma$ cùng một lúc, đưa về trường hợp $\alpha \equiv \mathrm{refl}$ và $b \equiv f(a)$, và khi đó $\mathrm{lu}_\gamma$ cho đường cần tìm. Mỗi hợp thành trong lời giải này được đọc từ phải sang trái: $g \circ f$ áp dụng $f$ trước.
 :::
 
 ::: solution exr:eqvt-lean-bijective
