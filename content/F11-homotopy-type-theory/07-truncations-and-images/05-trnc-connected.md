@@ -47,14 +47,14 @@ Let $n \ge -2$, $A, B : \mathcal{U}_i$ and $f : A \to B$. For a family $P$ over 
 :::
 
 ::: proof
-We use two facts with function extensionality. First, a family of equivalences $e_b : X(b) \simeq Y(b)$ gives an equivalence $\prod_b X(b) \simeq \prod_b Y(b)$. Take the inverses pointwise, and turn the pointwise homotopies into paths. Second, let $C$ be a contractible type with center $c$. Then $x \mapsto \lambda w.\, x$ is an equivalence $X \simeq (C \to X)$ with the inverse $g \mapsto g(c)$. One composite is $\mathrm{id}_X$ by a judgment. For the other, $g(c) = g(w)$ by $\mathrm{ap}_g$ of a path $c = w$, and function extensionality gives $\lambda w.\, g(c) = g$.
+We use two facts with function extensionality. First, a family of equivalences $e_b : X(b) \simeq Y(b)$ gives an equivalence $\prod_b X(b) \simeq \prod_b Y(b)$, by @cor:uafe-pi-fibrewise. Second, let $C$ be a contractible type with center $c$. Then $x \mapsto \lambda w.\, x$ is an equivalence $X \simeq (C \to X)$ with the inverse $g \mapsto g(c)$. One composite is $\mathrm{id}_X$ by a judgment. For the other, $g(c) = g(w)$ by $\mathrm{ap}_g$ of a path $c = w$, and function extensionality gives $\lambda w.\, g(c) = g$.
 
 Part 1. Let $P$ be a family of $n$-types. We give a chain of equivalences, from the left to the right:
 $$ \begin{aligned} \prod_{b : B} P(b) &\simeq \prod_{b : B} \bigl(\lVert \mathrm{fib}_f(b) \rVert_n \to P(b)\bigr) \simeq \prod_{b : B} \bigl(\mathrm{fib}_f(b) \to P(b)\bigr) \\ &\simeq \prod_{b : B} \prod_{a : A} \prod_{p : f(a) = b} P(b) \simeq \prod_{a : A} \prod_{b : B} \prod_{p : f(a) = b} P(b) \simeq \prod_{a : A} P(f(a)). \end{aligned} $$
 
-1. The first map is $s \mapsto \lambda b.\, \lambda w.\, s(b)$. It is an equivalence by the second fact, since each $\lVert \mathrm{fib}_f(b) \rVert_n$ is contractible.
+1. The first map is $s \mapsto \lambda b.\, \lambda w.\, s(b)$. It is an equivalence by the second fact at each $b$ and the first fact, since each $\lVert \mathrm{fib}_f(b) \rVert_n$ is contractible.
 2. The second map is precomposition with $\lvert \cdot \rvert_n$ at each $b$. It is an equivalence by part 2 of @prop:trnc-universal, since $P(b)$ is an $n$-type, and the first fact.
-3. The third map is currying, part 4 of @cor:uafe-universal-dependent.
+3. The third map is currying at each $b$, by part 4 of @cor:uafe-universal-dependent and the first fact.
 4. The fourth map exchanges the two arguments. It is its own inverse, by a judgment.
 5. The fifth map sends $t$ to $\lambda a.\, t(a, f(a), \mathrm{refl}_{f(a)})$. Its inverse sends $u$ to the function that is defined by based path induction on $p$, with the value $u(a)$ at $p \equiv \mathrm{refl}_{f(a)}$. One composite is $\mathrm{id}$ by the computation rule. For the other, the two functions agree at $(b, p) \equiv (f(a), \mathrm{refl})$, so based path induction gives a homotopy, and function extensionality gives a path.
 
