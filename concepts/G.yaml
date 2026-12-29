@@ -15143,3 +15143,94 @@
   home: G26/05-brunn-minkowski/06-brmk-difference
   prerequisites: [difference-body, lebesgue-measure]
   mathlib: none
+- id: parallel-body
+  term:
+    en: parallel body
+    vi: vật thể song song
+  forms:
+    en: [parallel bodies]
+    vi: [các vật thể song song]
+  home: G26/06-mixed-volumes/01-mixv-opening
+  prerequisites: [convex-body, minkowski-sum]
+  mathlib: none
+- id: mixed-volume
+  term:
+    en: mixed volume
+    vi: thể tích hỗn hợp
+  forms:
+    en: [mixed volumes]
+    vi: [các thể tích hỗn hợp]
+  home: G26/06-mixed-volumes/03-mixv-polynomial
+  prerequisites: [convex-body, minkowski-sum, lebesgue-measure]
+  mathlib: none
+- id: minkowski-first-inequality
+  term:
+    en: "Minkowski's first inequality"
+    vi: bất đẳng thức thứ nhất của Minkowski
+  home: G26/06-mixed-volumes/04-mixv-rules
+  prerequisites: [mixed-volume, brunn-minkowski-inequality]
+  mathlib: none
+- id: mixed-subdivision
+  term:
+    en: mixed subdivision
+    vi: phân hoạch hỗn hợp
+  forms:
+    en: [mixed subdivisions]
+    vi: [các phân hoạch hỗn hợp]
+  home: G26/06-mixed-volumes/05-mixv-examples
+  prerequisites: [polytope, minkowski-sum]
+  mathlib: none
+- id: mixed-area-measure
+  term:
+    en: mixed area measure
+    vi: độ đo diện tích hỗn hợp
+  forms:
+    en: [mixed area measures]
+    vi: [các độ đo diện tích hỗn hợp]
+  home: G26/06-mixed-volumes/06-mixv-area
+  prerequisites: [mixed-volume, support-function-convex-body]
+  mathlib: none
+- id: steiner-polynomial
+  term:
+    en: Steiner polynomial
+    vi: đa thức Steiner
+  home: G26/06-mixed-volumes/07-mixv-steiner
+  prerequisites: [parallel-body, mixed-volume]
+  mathlib: none
+- id: quermassintegral
+  term:
+    en: quermassintegral
+    vi: tích phân quermass
+  forms:
+    en: [quermassintegrals]
+    vi: [các tích phân quermass]
+  home: G26/06-mixed-volumes/07-mixv-steiner
+  prerequisites: [mixed-volume]
+  mathlib: none
+- id: intrinsic-volume
+  term:
+    en: intrinsic volume
+    vi: thể tích nội tại
+  forms:
+    en: [intrinsic volumes]
+    vi: [các thể tích nội tại]
+  home: G26/06-mixed-volumes/07-mixv-steiner
+  prerequisites: [quermassintegral]
+  mathlib: none
+- id: kubota-formula
+  term:
+    en: "Kubota's formula"
+    vi: công thức Kubota
+  home: G26/06-mixed-volumes/08-mixv-projections
+  prerequisites: [intrinsic-volume, orthogonal-projection]
+  mathlib: none
+- id: mixed-discriminant
+  term:
+    en: mixed discriminant
+    vi: biệt thức hỗn hợp
+  forms:
+    en: [mixed discriminants]
+    vi: [các biệt thức hỗn hợp]
+  home: G26/06-mixed-volumes/09-mixv-smooth
+  prerequisites: [determinant, mixed-volume]
+  mathlib: none

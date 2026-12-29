@@ -1894,6 +1894,95 @@
     vi: [các dàn phân hoạch]
   home: D2/09-mobius-inversion/02-mob-lattices
   prerequisites: [lattice-order, partition]
+- id: sublattice
+  term:
+    en: sublattice
+    vi: dàn con
+  forms:
+    en: [sublattices]
+    vi: [các dàn con]
+  home: D13/04-distributive-modular-lattices/02-dml-operations
+  prerequisites: [lattice-order]
+- id: lattice-homomorphism
+  term:
+    en: lattice homomorphism
+    vi: đồng cấu dàn
+  forms:
+    en: [lattice homomorphisms]
+    vi: [các đồng cấu dàn]
+  home: D13/04-distributive-modular-lattices/02-dml-operations
+  prerequisites: [lattice-order]
+  mathlib: LatticeHom
+- id: closure-system
+  term:
+    en: closure system
+    vi: hệ tập đóng
+  forms:
+    en: [closure systems]
+    vi: [các hệ tập đóng]
+  home: D13/04-distributive-modular-lattices/03-dml-closure
+  prerequisites: [lattice-order]
+  mathlib: ClosureOperator.ofCompletePred
+- id: modular-lattice
+  term:
+    en: modular lattice
+    vi: dàn môđula
+  forms:
+    en: [modular lattices, modular, modular law]
+    vi: [các dàn môđula, luật môđula]
+  home: D13/04-distributive-modular-lattices/04-dml-modular
+  prerequisites: [lattice-order, sublattice]
+  mathlib: IsModularLattice
+- id: distributive-lattice
+  term:
+    en: distributive lattice
+    vi: dàn phân phối
+  forms:
+    en: [distributive lattices, distributive, distributive law]
+    vi: [các dàn phân phối, luật phân phối]
+  home: D13/04-distributive-modular-lattices/05-dml-distributive
+  prerequisites: [modular-lattice]
+  mathlib: DistribLattice
+- id: semimodular-lattice
+  term:
+    en: semimodular lattice
+    vi: dàn nửa môđula
+  forms:
+    en: [semimodular lattices, semimodular, upper semimodular lattice]
+    vi: [các dàn nửa môđula]
+  home: D13/04-distributive-modular-lattices/06-dml-semimodular
+  prerequisites: [modular-lattice, graded-poset]
+  mathlib: IsUpperModularLattice
+- id: join-irreducible-element
+  term:
+    en: join-irreducible element
+    vi: phần tử bất khả quy đối với hội
+  forms:
+    en: [join-irreducible elements, join-irreducible]
+    vi: [các phần tử bất khả quy đối với hội]
+  home: D13/04-distributive-modular-lattices/07-dml-decompositions
+  prerequisites: [lattice-order]
+  mathlib: SupIrred
+- id: lattice-complement
+  term:
+    en: complement in a lattice
+    vi: phần bù trong dàn
+  forms:
+    en: [complement, complements, complemented lattice]
+    vi: [phần bù, dàn có phần bù]
+  home: D13/04-distributive-modular-lattices/07-dml-decompositions
+  prerequisites: [lattice-order]
+  mathlib: ComplementedLattice
+- id: atomistic-lattice
+  term:
+    en: atomistic lattice
+    vi: dàn nguyên tử
+  forms:
+    en: [atomistic lattices, atomistic]
+    vi: [các dàn nguyên tử]
+  home: D13/04-distributive-modular-lattices/07-dml-decompositions
+  prerequisites: [lattice-order, lattice-complement]
+  mathlib: IsAtomistic
 - id: incidence-algebra
   term:
     en: incidence algebra

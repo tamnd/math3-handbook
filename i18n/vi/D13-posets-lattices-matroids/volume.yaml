@@ -9,7 +9,8 @@ chapters:
   - 01-chains-and-antichains
   - 02-linear-extensions
   - 03-order-dimension
+  - 04-distributive-modular-lattices
 source: content/D13-posets-lattices-matroids/volume.yaml
-source_hash: "ec37b29c"
+source_hash: "fe662a57"
 translator: agent
 reviewed_by: ""
