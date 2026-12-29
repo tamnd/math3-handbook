@@ -29,7 +29,7 @@ Each home section gives the three parts of @sec:srcm-restatement: what the sourc
 
 ## A reading path
 
-If you want only this thread, read Sections 2.4, 6.3 to 6.6, 7.3 to 7.7 and 11.2 to 11.6, in this order.
+If you want only this thread, read Sections 1.5, 2.1, 2.2 and 2.4, then 3.6, 3.9, 4.7 and 4.8. Then read Sections 6.1, 6.3 to 6.6, 7.1 and 7.3 to 7.7, and last 11.1, 11.2, 11.4 to 11.6 and 11.9.
 
 The thread also shows the subject of this chapter. Cardano closed his book with a wish for it: "Quinquies exscriptus, maneat tot millibus annis" [@cardano1545, fol. 81]. In English: written out five times, may it last as many thousands of years. His book lasted in printed copies, and the tablet BM 13901 lasted as one object of clay. The chapters that follow ask, for each source, how it reached us.
 

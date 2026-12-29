@@ -13,12 +13,12 @@ Count the gap with care when the events are BCE and the source is CE. There is n
 | Story | Oldest source that we found | Date of that source | Gap |
 | --- | --- | --- | --- |
 | Hippasus drowns for a secret of the Pythagoreans | Iamblichus, Life of Pythagoras, chapters XVIII and XXXIV | first half of the 4th century CE | about 800 years |
-| Pythagoras sacrifices for a theorem | Vitruvius, On Architecture, preface of Book IX; Cicero, perhaps earlier | 1st century BCE | about 450 years |
+| Pythagoras sacrifices for a theorem | Vitruvius, On Architecture, preface of Book IX; Cicero, perhaps earlier | 1st century BCE | about 470 years |
 | Archimedes in the bath: "eureka" | Vitruvius, the same preface | 1st century BCE | about 200 years |
 | Galois writes his theory in the night before his duel | the letter of 29 May 1832; Liouville and Chevalier in 1846 | 1832 and 1846 | months, but the story says more |
 
 ::: figure fig:srcm-legend-gap {fig=f12-srcm-legend-gap width=0.85}
-The gap of each legend in the table, from the events to the oldest dated source, in years. For Pythagoras we count from his death, about 497 BCE. For Iamblichus we take 325 CE, the middle of the first half of the 4th century. For Vitruvius we take 50 BCE, the middle of the 1st century BCE, and for his story of Archimedes 25 BCE, in the time of Augustus. The dot for Galois stands for a gap of months.
+The gap of each legend in the table, from the events to the oldest dated source, in years. For Pythagoras we count from his death, about 497 BCE. For Iamblichus we take 325 CE, the middle of the first half of the 4th century. For Vitruvius we take 25 BCE, in the time of Augustus. The dot for Galois stands for a gap of months.
 :::
 
 ## Hippasus
@@ -48,7 +48,7 @@ We did not open Cicero, Plutarch, Athenaeus, Diogenes Laertius or Porphyry; we k
 
 The sentence goes on: "it is said" that he offered sacrifice to the Muses in thanks.
 
-There is no ox in this English sentence, and "this fact" is the triangle 3, 4, 5, not the general theorem. From about 500 BCE to Vitruvius the gap is about 450 years. The first source that we know to tie an ox to the general theorem is Athenaeus, about 200 CE. For that form of the story the gap is $497 + 200 - 1 = 696$ years.
+There is no ox in this English sentence, and "this fact" is the triangle 3, 4, 5, not the general theorem. From 497 BCE to Vitruvius in 25 BCE the gap is about 470 years. The first source that we know to tie an ox to the general theorem is Athenaeus, about 200 CE. For that form of the story the gap is $497 + 200 - 1 = 696$ years.
 
 ## Archimedes in the bath
 
