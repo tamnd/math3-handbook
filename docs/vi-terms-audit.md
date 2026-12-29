@@ -7669,6 +7669,7 @@ Terms that the plan homes, by chapter.
 | 6 | Kubota's formula; Minkowski's first inequality | công thức Kubota; bất đẳng thức thứ nhất của Minkowski |
 | 7 | Alexandrov-Fenchel inequality; quadratic form with one positive direction; log-concave sequence | bất đẳng thức Alexandrov-Fenchel; dạng toàn phương có một hướng dương; dãy lõm loga |
 | 8 | surface area of a convex body; isoperimetric deficit; Bonnesen's inequality; Urysohn's inequality | diện tích mặt của vật thể lồi; độ hụt đẳng chu; bất đẳng thức Bonnesen; bất đẳng thức Urysohn |
+| 8 | inradius; circumradius; Fraenkel asymmetry | bán kính nội tiếp; bán kính ngoại tiếp; độ bất đối xứng Fraenkel |
 | 9 | John ellipsoid; John decomposition of the identity; Löwner ellipsoid; Banach-Mazur distance | ellipsoid John; phân tích John của ánh xạ đồng nhất; ellipsoid Löwner; khoảng cách Banach-Mazur |
 | 9 | geometric Brascamp-Lieb inequality; volume ratio; reverse isoperimetric inequality | bất đẳng thức Brascamp-Lieb hình học; tỉ số thể tích; bất đẳng thức đẳng chu ngược |
 | 10 | volume product; Santaló point; Blaschke-Santaló inequality | tích thể tích; điểm Santaló; bất đẳng thức Blaschke-Santaló |
