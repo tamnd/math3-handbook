@@ -39,7 +39,7 @@ $$ \mathrm{isotoid}_{a,b} : (a \cong b) \to (a = b) $$
 for an inverse, and $\mathrm{isUnivalent}(\mathcal{A})$ for the type $\prod_{a, b : \mathcal{A}_0} \mathrm{biinv}(\mathrm{idtoiso}_{a,b})$.
 :::
 
-The book [@hottbook2013, Section 9.1] calls a univalent category a *category*. We keep the longer name, and in this chapter the word "category" alone means nothing. In a univalent category an isomorphism $f : a \cong b$ gives a path $\mathrm{isotoid}(f)$ with $\mathrm{idtoiso}(\mathrm{isotoid}(f)) = f$. Parts 3 and 4 of @lem:sipr-idtoiso-laws then compute transport of morphisms along this path: precompose with $f^{-1}$, or postcompose with $f$.
+The book [@hottbook2013, Section 9.1] calls a univalent category a *category*. We keep the longer name, and in this chapter we do not use the word "category" without a qualifier. In a univalent category an isomorphism $f : a \cong b$ gives a path $\mathrm{isotoid}(f)$ with $\mathrm{idtoiso}(\mathrm{isotoid}(f)) = f$. Parts 3 and 4 of @lem:sipr-idtoiso-laws then compute transport of morphisms along this path: precompose with $f^{-1}$, or postcompose with $f$.
 
 ::: example ex:sipr-univalent-examples (Which of the examples are univalent)
 1. *A group.* In $\mathbf{B}G$ the type $\star = \star$ is contractible, since $\mathbf{1}$ is contractible. If $\mathbf{B}G$ is univalent, then $\star \cong \star$ is contractible too, so every element of $G$ is equal to the unit. So $\mathbf{B}G$ is univalent only for the trivial group.
