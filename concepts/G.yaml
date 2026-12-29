@@ -14369,7 +14369,7 @@
     vi: []
   home: G26/01-helly/02-cvxh-hulls
   prerequisites: [convex-hull, affine-independence]
-  mathlib: none
+  mathlib: Affine.Simplex
 
 - id: radon-partition
   term:
