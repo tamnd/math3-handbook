@@ -65,7 +65,7 @@ Compare the terms with $s^{n+j-k}$ and use @eq:vltn-balls for $V_j(B^{(k)})$ and
 
 The constants satisfy $c_{njj} = c_{njn} = 1$. In the plane, $c_{2,0,1} = 2/\pi$. In space, $c_{3,0,1} = c_{3,0,2} = 1/2$ and $c_{3,1,2} = \pi/4$. Our program checks these values, the case $j = 0$ for two balls up to $n = 5$, where the left side is $\kappa_n (r + s)^n$, and the integrals in @eq:vltn-balls.
 
-For $j = 0$, $V_0(K \cap gL)$ is $1$ if $K$ meets $gL$ and $0$ if not. So @eq:vltn-kinematic measures the set of motions that bring $L$ into contact with $K$. This case is the **principal kinematic formula**.
+For $j = 0$, $V_0(K \cap gL)$ is $1$ if $K$ meets $gL$ and $0$ if not. So @eq:vltn-kinematic measures the set of motions $g$ for which $gL$ meets $K$. This case is the **principal kinematic formula**.
 
 ::: corollary cor:vltn-principal (The principal kinematic formula) {lean="none: Mathlib has no intrinsic volumes"}
 For $K, L \in \mathcal{K}^n$,
@@ -109,7 +109,7 @@ Let $d, \ell > 0$, let $N = [0, \ell e_1]$, and draw the lines $y = md$, $m \in 
 ::: proof
 Let $X$ be the number of these lines. The $x$-coordinate of $t$ has no effect. For a fixed $\rho$, the intervals $[-md, -md + d)$ tile $\mathbb{R}$, so @thm:fub-tonelli gives
 $$ \mathbb{E} X = \frac{1}{d} \int_{SO(2)} \int_{\mathbb{R}} \mathbf{1}[(\rho N + s e_2) \cap \mathbb{R} e_1 \ne \varnothing] \, ds \, d\nu_+(\rho) . $$
-Now $\rho N + se_2$ meets $\mathbb{R}e_1$ if and only if $N$ meets $\rho^{-1}(E_0 - se_2)$. Since $\nu_+$ does not change under $\rho \mapsto \rho^{-1}$, $\mathbb{E}X$ is $1/d$ times the $\mu_1$-measure of the lines that meet $N$. By @eq:vltn-crofton this is $c_{2,0,1} V_1(N)/d = 2\ell/(\pi d)$. If $\ell \le d$ and $X \ge 2$, then $\ell = d$ and $\rho N$ is vertical. This happens for two rotations only, a null set, since the invariant measure $\nu_+$ gives the same mass to infinitely many disjoint points. So $X \in \{0, 1\}$ almost surely, and $\mathbb{P}(X = 1) = \mathbb{E}X$.
+Now $\rho N + se_2$ meets $\mathbb{R}e_1$ if and only if $N$ meets $\rho^{-1}(E_0 - se_2)$. Since $\nu_+$ does not change under $\rho \mapsto \rho^{-1}$, $\mathbb{E}X$ is $1/d$ times the $\mu_1$-measure of the lines that meet $N$. By @eq:vltn-crofton this is $c_{2,0,1} V_1(N)/d = 2\ell/(\pi d)$. If $\ell \le d$ and $X \ge 2$, then $\ell = d$ and $\rho N$ is vertical. This happens for two rotations only, a null set, since the invariant measure $\nu_+$ gives the same mass to infinitely many distinct points. So $X \in \{0, 1\}$ almost surely, and $\mathbb{P}(X = 1) = \mathbb{E}X$.
 :::
 
 For $\ell = d$ the probability is $2/\pi \approx 0.6366$. Our program throws $10^6$ needles with a fixed seed and finds $0.636699$; for $\ell = 3d$ it finds the mean $1.910182$, against $6/\pi \approx 1.909859$. @fig:vltn-buffon shows a few throws.

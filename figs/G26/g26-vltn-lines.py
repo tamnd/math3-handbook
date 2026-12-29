@@ -29,7 +29,7 @@ R = 2.0
 rng = random.Random(12)
 LINES = [(rng.uniform(0, math.pi), rng.uniform(-R, R)) for _ in range(16)]
 
-ALT = ("An ellipse inside a dashed circle, crossed by sixteen lines in random positions. The lines that cross the "
+ALT = ("An ellipse inside a dashed circle, and sixteen lines in random positions that cross the circle. The lines that cross the "
        "ellipse are drawn in colour and the others in grey.")
 
 

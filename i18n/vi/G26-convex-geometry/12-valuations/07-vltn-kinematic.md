@@ -1,7 +1,7 @@
 ---
 title: "Công thức động học và công thức Crofton"
 source: content/G26-convex-geometry/12-valuations/07-vltn-kinematic.md
-source_hash: "279e20ac"
+source_hash: "bc28e30c"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ So sánh các số hạng chứa $s^{n+j-k}$ và dùng @eq:vltn-balls cho $V_j(B
 
 Các hằng số thỏa mãn $c_{njj} = c_{njn} = 1$. Trong mặt phẳng, $c_{2,0,1} = 2/\pi$. Trong không gian, $c_{3,0,1} = c_{3,0,2} = 1/2$ và $c_{3,1,2} = \pi/4$. Chương trình của chúng tôi kiểm tra các giá trị này, trường hợp $j = 0$ cho hai hình cầu đến $n = 5$, trong đó vế trái là $\kappa_n (r + s)^n$, và các tích phân trong @eq:vltn-balls.
 
-Với $j = 0$, $V_0(K \cap gL)$ bằng $1$ nếu $K$ gặp $gL$ và bằng $0$ nếu không. Vì vậy @eq:vltn-kinematic đo tập các phép dời hình đưa $L$ đến chạm $K$. Trường hợp này là **công thức động học chính**.
+Với $j = 0$, $V_0(K \cap gL)$ bằng $1$ nếu $K$ gặp $gL$ và bằng $0$ nếu không. Vì vậy @eq:vltn-kinematic đo tập các phép dời hình $g$ sao cho $gL$ gặp $K$. Trường hợp này là **công thức động học chính**.
 
 ::: corollary cor:vltn-principal (Công thức động học chính) {lean="none: Mathlib không có thể tích nội tại"}
 Với $K, L \in \mathcal{K}^n$,
@@ -113,7 +113,7 @@ Cho $d, \ell > 0$, đặt $N = [0, \ell e_1]$, và vẽ các đường thẳng $
 ::: proof
 Gọi $X$ là số các đường thẳng như vậy. Tọa độ $x$ của $t$ không ảnh hưởng gì. Với $\rho$ cố định, các khoảng $[-md, -md + d)$ lát kín $\mathbb{R}$, nên @thm:fub-tonelli cho
 $$ \mathbb{E} X = \frac{1}{d} \int_{SO(2)} \int_{\mathbb{R}} \mathbf{1}[(\rho N + s e_2) \cap \mathbb{R} e_1 \ne \varnothing] \, ds \, d\nu_+(\rho) . $$
-Mặt khác, $\rho N + se_2$ gặp $\mathbb{R}e_1$ khi và chỉ khi $N$ gặp $\rho^{-1}(E_0 - se_2)$. Vì $\nu_+$ không đổi dưới ánh xạ $\rho \mapsto \rho^{-1}$, $\mathbb{E}X$ bằng $1/d$ nhân với $\mu_1$-độ đo của tập các đường thẳng gặp $N$. Theo @eq:vltn-crofton, số này bằng $c_{2,0,1} V_1(N)/d = 2\ell/(\pi d)$. Nếu $\ell \le d$ và $X \ge 2$, thì $\ell = d$ và $\rho N$ thẳng đứng. Điều này chỉ xảy ra với hai phép quay, một tập có độ đo không, vì độ đo bất biến $\nu_+$ gán cùng một khối lượng cho vô hạn điểm rời nhau. Vậy $X \in \{0, 1\}$ hầu chắc chắn, và $\mathbb{P}(X = 1) = \mathbb{E}X$.
+Mặt khác, $\rho N + se_2$ gặp $\mathbb{R}e_1$ khi và chỉ khi $N$ gặp $\rho^{-1}(E_0 - se_2)$. Vì $\nu_+$ không đổi dưới ánh xạ $\rho \mapsto \rho^{-1}$, $\mathbb{E}X$ bằng $1/d$ nhân với $\mu_1$-độ đo của tập các đường thẳng gặp $N$. Theo @eq:vltn-crofton, số này bằng $c_{2,0,1} V_1(N)/d = 2\ell/(\pi d)$. Nếu $\ell \le d$ và $X \ge 2$, thì $\ell = d$ và $\rho N$ thẳng đứng. Điều này chỉ xảy ra với hai phép quay, một tập có độ đo không, vì độ đo bất biến $\nu_+$ gán cùng một khối lượng cho vô hạn điểm phân biệt. Vậy $X \in \{0, 1\}$ hầu chắc chắn, và $\mathbb{P}(X = 1) = \mathbb{E}X$.
 :::
 
 Với $\ell = d$, xác suất bằng $2/\pi \approx 0.6366$. Chương trình của chúng tôi ném $10^6$ cái kim với một hạt giống (seed) cố định cho các số ngẫu nhiên và được $0.636699$; với $\ell = 3d$, chương trình được giá trị trung bình $1.910182$, so với $6/\pi \approx 1.909859$. @fig:vltn-buffon cho thấy một vài lần ném.

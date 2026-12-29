@@ -9,7 +9,7 @@ reviewed_by: ""
 - Hai đa giác có cùng diện tích thì đồng dư cắt ghép (@thm:vltn-bolyai-gerwien).
 - Một hàm định giá thỏa mãn $\mu(K \cup L) + \mu(K \cap L) = \mu(K) + \mu(L)$ khi $K \cup L$ lồi (@def:vltn-valuation). Các thể tích nội tại là các hàm định giá (@prop:vltn-intrinsic).
 - Một hàm định giá liên tục mở rộng được cho các hợp hữu hạn của các vật thể lồi (@thm:vltn-groemer). Mở rộng của $V_0$ là đặc trưng Euler $\chi$ (@cor:vltn-euler).
-- Bất biến Dehn cộng lại trên các cách cắt (@prop:vltn-dehn-invariant). Vì vậy một tứ diện đều và một hình lập phương có cùng thể tích thì không đồng dư cắt ghép (@thm:vltn-dehn).
+- Bất biến Dehn có tính cộng theo các cách cắt (@prop:vltn-dehn-invariant). Vì vậy một tứ diện đều và một hình lập phương có cùng thể tích thì không đồng dư cắt ghép (@thm:vltn-dehn).
 - Một hàm định giá liên tục, đơn, bất biến qua phép tịnh tiến và bằng không trên hình lập phương đơn vị thì bằng không trên mọi vật thể đối xứng tâm (@thm:vltn-klain). Cùng với cách cắt đối xứng của một đơn hình (@lem:vltn-mirror-cut), ta được: mỗi hàm định giá liên tục, đơn và bất biến qua phép dời hình là một bội của thể tích (@thm:vltn-volume).
 - Mỗi hàm định giá liên tục và bất biến qua phép dời hình có dạng $\sum_j c_j V_j$ (@thm:vltn-hadwiger). Nếu nó thuần nhất bậc $j$, thì nó bằng $c V_j$ (@cor:vltn-homogeneous).
 - Giá trị trung bình của $V_j(K \cap gL)$ trên mọi phép dời hình $g$ bằng $\sum_k c_{njk} V_k(K) V_{n+j-k}(L)$ (@thm:vltn-kinematic). Giá trị trung bình của $V_j(K \cap E)$ trên mọi không gian con afin $q$ chiều $E$ là một bội của $V_{n+j-q}(K)$ (@thm:vltn-crofton). Một cái kim có độ dài $\ell \le d$ gặp một trong các đường thẳng cách nhau $d$ với xác suất $2\ell/(\pi d)$ (@cor:vltn-buffon).

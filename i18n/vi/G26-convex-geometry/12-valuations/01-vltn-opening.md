@@ -1,7 +1,7 @@
 ---
 title: "Cắt các đa giác"
 source: content/G26-convex-geometry/12-valuations/01-vltn-opening.md
-source_hash: "fceeb1a9"
+source_hash: "14b3a7a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Hai tập đa giác ghép trong mặt phẳng là đồng dư cắt ghép khi v�
 ::: proof
 Như đã nhận xét sau @def:vltn-scissors, diện tích bằng nhau là điều kiện cần. Để chứng minh chiều ngược lại, ta chỉ ra rằng mỗi tập đa giác ghép $A$ đồng dư cắt ghép với hình chữ nhật $[0, 1] \times [0, \operatorname{area}(A)]$. Khi đó @lem:vltn-transitive cho khẳng định. Ta dùng bốn bước, được minh họa trong @fig:vltn-cut.
 
-Bước 1: cắt $A$ thành các tam giác. Viết $A = P_1 \cup \dots \cup P_k$ với các đa giác $P_i$. Các đường thẳng qua mọi cạnh của mọi $P_i$ cắt mặt phẳng thành hữu hạn ô lồi, mỗi ô là một giao của các nửa mặt phẳng đóng. Theo @thm:pltp-facets, mỗi $P_i$ là giao của các nửa mặt phẳng của các cạnh của nó. Một ô có một điểm trong nằm trong $P_i$ thì nằm về cùng một phía của mỗi đường thẳng này, nên ô đó nằm trong $P_i$. Mỗi ô khác chỉ gặp $P_i$ trên các đường thẳng. Vì vậy các ô nằm trong $P_i$ phủ các điểm của $P_i$ không nằm trên các đường thẳng, mà các điểm này trù mật trong $P_i$; hợp của các ô này đóng, nên hợp đó bằng $P_i$. Do đó các ô bị chặn nằm trong $A$ là một cách cắt của $A$. Cắt mỗi ô thành các tam giác bằng các đường chéo xuất phát từ một đỉnh.
+Bước 1: cắt $A$ thành các tam giác. Viết $A = P_1 \cup \dots \cup P_k$ với các đa giác $P_i$. Các đường thẳng qua mọi cạnh của mọi $P_i$ cắt mặt phẳng thành hữu hạn ô lồi, mỗi ô là một giao của các nửa mặt phẳng đóng. Theo @thm:pltp-facets, mỗi $P_i$ là giao của các nửa mặt phẳng của các cạnh của nó. Một ô có một điểm trong nằm trong $P_i$ thì nằm về cùng phía với $P_i$ đối với mỗi đường thẳng chứa một cạnh của $P_i$, nên ô đó nằm trong $P_i$. Mỗi ô khác chỉ gặp $P_i$ trên các đường thẳng. Vì vậy các ô nằm trong $P_i$ phủ các điểm của $P_i$ không nằm trên các đường thẳng, mà các điểm này trù mật trong $P_i$; hợp của các ô này đóng, nên hợp đó bằng $P_i$. Do đó các ô bị chặn nằm trong $A$ là một cách cắt của $A$. Cắt mỗi ô thành các tam giác bằng các đường chéo xuất phát từ một đỉnh.
 
 Bước 2: một tam giác đồng dư cắt ghép với một hình bình hành. Gọi $a$, $b$, $c$ là các đỉnh của tam giác, và gọi $M$ và $N$ là trung điểm của $ac$ và $bc$. Phép quay một góc $\pi$ quanh $N$ biến $c$ thành $b$ và biến $M$ thành $M' = 2N - M = b + (M - a)$. Vậy tam giác $MNc$ đi đến $M'Nb$, và hình thang $abNM$ ghép với $M'Nb$ là hình bình hành $abM'M$.
 
@@ -58,7 +58,7 @@ Hình chữ nhật $R = [0, 3] \times [0, 1]$ và hình vuông cạnh $\sqrt{3}$
 
 Với các khối đa diện, cùng một định lý như vậy sẽ biến thể tích thành một vấn đề cắt và di chuyển. Hilbert yêu cầu một chứng minh rằng điều này không thể xảy ra, trong bài toán thứ ba của bài giảng năm 1900 của ông [@hilbert1902b]. Trong bản dịch tiếng Anh, bài toán đòi "hai tứ diện có đáy bằng nhau và chiều cao bằng nhau mà không có cách nào chia thành các tứ diện đồng dư". Bài toán cũng đòi rằng hai tứ diện vẫn như vậy sau khi ta ghép thêm các tứ diện đồng dư vào cả hai. Các tứ diện như vậy có cùng thể tích. Dehn tìm ra các tứ diện như vậy và công bố chứng minh của ông năm 1901 [@dehn1901]. @sec:vltn-dehn đưa ra một chứng minh theo hướng của Dehn, và @ex:vltn-hilbert-pair đưa ra hai tứ diện thuộc loại mà Hilbert yêu cầu.
 
-Công cụ của Dehn là một hàm trên các khối đa diện cộng lại trên các mảnh của một cách cắt. Thể tích là một hàm như vậy. @sec:vltn-valuations nghiên cứu các hàm có tính chất này trên các vật thể lồi, tức là các hàm định giá.
+Công cụ của Dehn là một hàm trên các khối đa diện có tính cộng theo các mảnh của một cách cắt. Thể tích là một hàm như vậy. @sec:vltn-valuations nghiên cứu các hàm có tính chất này trên các vật thể lồi, tức là các hàm định giá.
 
 ::: check chk:vltn-opening
 

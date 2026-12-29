@@ -1,5 +1,5 @@
 ---
-title: "Ngoài các phép dời hình"
+title: "Vượt ra ngoài các phép dời hình"
 source: content/G26-convex-geometry/12-valuations/08-vltn-beyond.md
 source_hash: "1fa2d45f"
 translator: agent
@@ -25,6 +25,6 @@ Trên mặt cầu, các vật thể lồi trở thành các nón lồi đóng tr
 ::: check chk:vltn-beyond
 
 1. Viết $\mu(K) = \operatorname{vol}(K + [0, e_1])$ trên $\mathcal{K}^2$ dưới dạng $\mu_0 + \mu_1 + \mu_2$, với $\mu_j$ thuần nhất bậc $j$.
-2. Hàm $K \mapsto V(K, [0, e_1])$ trên $\mathcal{K}^2$ có bất biến dưới các phép quay không? Nó là hàm chẵn hay hàm lẻ?
+2. Hàm $K \mapsto V(K, [0, e_1])$ trên $\mathcal{K}^2$ có bất biến qua các phép quay không? Nó là hàm chẵn hay hàm lẻ?
 3. Vì sao @thm:vltn-hadwiger không suy ra được từ @thm:vltn-alesker?
 :::

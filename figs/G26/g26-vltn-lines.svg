@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.67pt" height="183.67pt" viewBox="0 0 183.67 183.67">
 <!-- figure g26-vltn-lines from figs/G26/g26-vltn-lines.py, function linesfig; fig:vltn-lines -->
-<metadata id="m3-figure">{"name": "g26-vltn-lines", "source": "figs/G26/g26-vltn-lines.py", "function": "linesfig", "labels": ["fig:vltn-lines"], "sha256": "f44b068efd08178c1949e357f0f07fad7b5623d09c514a2db94f53facba4c821", "alt": "An ellipse inside a dashed circle, crossed by sixteen lines in random positions. The lines that cross the ellipse are drawn in colour and the others in grey."}</metadata>
+<metadata id="m3-figure">{"name": "g26-vltn-lines", "source": "figs/G26/g26-vltn-lines.py", "function": "linesfig", "labels": ["fig:vltn-lines"], "sha256": "d36b240f7623dde5b84735fe559f3bdabbff0b5e0f0f3ade49fbe312b66904cb", "alt": "An ellipse inside a dashed circle, and sixteen lines in random positions that cross the circle. The lines that cross the ellipse are drawn in colour and the others in grey."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 1.99 1.98 L 181.36 1.98 L 181.36 181.36 L 1.99 181.36 Z M 1.99 1.98 "/>

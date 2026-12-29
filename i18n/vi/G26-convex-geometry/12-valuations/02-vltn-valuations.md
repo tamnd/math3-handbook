@@ -70,7 +70,7 @@ $$ \mu(K_1 \cup \dots \cup K_m) = \sum_{\emptyset \ne I \subseteq \{1, \dots, m\
 :::
 
 ::: proof
-Gọi $S$ là không gian vectơ các hàm sinh bởi các hàm chỉ thị $\mathbf{1}_K$, $K \in \mathcal{K}^n$. Theo @lem:vltn-indicator, ánh xạ $\varphi(\sum \alpha_i \mathbf{1}_{K_i}) = \sum \alpha_i \mu(K_i)$ được định nghĩa tốt và tuyến tính trên $S$. Khai triển $1 - \prod_i (1 - \mathbf{1}_{K_i})$, ta được
+Gọi $S$ là không gian vectơ các hàm sinh bởi các hàm chỉ thị $\mathbf{1}_K$, $K \in \mathcal{K}^n$. Theo @lem:vltn-indicator, ánh xạ $\varphi(\sum \alpha_i \mathbf{1}_{K_i}) = \sum \alpha_i \mu(K_i)$ xác định tốt và tuyến tính trên $S$. Khai triển $1 - \prod_i (1 - \mathbf{1}_{K_i})$, ta được
 $$ \mathbf{1}_{K_1 \cup \dots \cup K_m} = \sum_{\emptyset \ne I} (-1)^{|I| - 1} \mathbf{1}_{K_I} , $$
 trong đó các tập $K_I$ rỗng cho $0$. Vì vậy $\mathbf{1}_A \in S$ với $A \in \mathcal{U}^n$, và $\mu(A) = \varphi(\mathbf{1}_A)$ là công thức @eq:vltn-inclusion-exclusion. Vì $\mathbf{1}_{A \cup B} + \mathbf{1}_{A \cap B} = \mathbf{1}_A + \mathbf{1}_B$, mở rộng này là một hàm định giá trên $\mathcal{U}^n$.
 
@@ -79,7 +79,7 @@ Mỗi mở rộng thỏa mãn @eq:vltn-valuation đều thỏa mãn @eq:vltn-inc
 
 Chứng minh chỉ dùng tính liên tục của $\mu$ dọc theo các dãy giảm. Groemer chứng minh rằng một hàm liên tục trên $\mathcal{K}^n$ với $\mu(\emptyset) = 0$ có một mở rộng cộng tính lên $\mathcal{U}^n$ khi và chỉ khi nó thỏa mãn @eq:vltn-cut-rule [@groemer1978, Theorem 3]. Ông cũng ghi chú rằng định lý không còn đúng nếu bỏ giả thiết liên tục.
 
-::: proposition prop:vltn-simple-additive (Các hàm định giá đơn cộng lại trên các cách cắt) {lean="none: Mathlib không có hàm định giá trên các vật thể lồi"}
+::: proposition prop:vltn-simple-additive (Các hàm định giá đơn có tính cộng theo các cách cắt) {lean="none: Mathlib không có hàm định giá trên các vật thể lồi"}
 Cho $\mu$ là một hàm định giá đơn liên tục trên $\mathcal{K}^n$, và cho $K = K_1 \cup \dots \cup K_m$ là các vật thể lồi sao cho không có hai tập $K_i$ nào có chung một điểm trong. Khi đó $\mu(K) = \mu(K_1) + \dots + \mu(K_m)$.
 :::
 

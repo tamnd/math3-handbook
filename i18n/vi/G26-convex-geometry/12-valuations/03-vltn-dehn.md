@@ -1,12 +1,12 @@
 ---
 title: "Bất biến Dehn"
 source: content/G26-convex-geometry/12-valuations/03-vltn-dehn.md
-source_hash: "cdc4581f"
+source_hash: "59a19399"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong không gian, thể tích không quyết định được sự đồng dư cắt ghép. Dehn tìm ra một đại lượng thứ hai cộng lại trên các mảnh của một cách cắt. Đại lượng này kết hợp độ dài của các cạnh với góc giữa các mặt, xét theo modulo các bội hữu tỉ của $\pi$.
+Trong không gian, thể tích không quyết định được sự đồng dư cắt ghép. Dehn tìm ra một đại lượng thứ hai có tính cộng theo các mảnh của một cách cắt. Đại lượng này kết hợp độ dài của các cạnh với góc giữa các mặt, xét theo modulo các bội hữu tỉ của $\pi$.
 
 ## Góc tại các cạnh
 
@@ -18,23 +18,23 @@ trong đó tổng lấy trên các cạnh của $P$. Các phép dời hình, k�
 
 Để so sánh $P$ với các mảnh của một cách cắt, tại mỗi điểm ta đo góc của $P$ quanh một đường thẳng. Gọi $d$ là một vectơ đơn vị, $D$ là hình tròn đơn vị trong $d^\perp$, và $Z = D + [-1, 1] d$ là một hình trụ có thể tích $2\pi$. Với một điểm $x$, đặt
 $$ \alpha_P(x) = r^{-3} \operatorname{vol}\big( P \cap (x + rZ) \big) \quad \text{với } r > 0 \text{ nhỏ} . $$
-Nếu $x \notin P$, thì $P$ không gặp một hình cầu quanh $x$, và $\alpha_P(x) = 0$. Cho $x \in P$. Theo @thm:pltp-facets, các bất đẳng thức của các mặt tối đa không chứa $x$ là bất đẳng thức chặt tại $x$. Vì vậy gần $x$, tập $P$ trùng với $x + T$, trong đó $T$ là nón xác định bởi các bất đẳng thức của các mặt tối đa đi qua $x$. Vì $T$ là một nón, vế phải không phụ thuộc vào $r$ khi $r$ đủ nhỏ.
+Nếu $x \notin P$, thì $P$ không gặp một hình cầu quanh $x$, và $\alpha_P(x) = 0$. Cho $x \in P$. Theo @thm:pltp-facets, các bất đẳng thức của các mặt tối đa không chứa $x$ là bất đẳng thức ngặt tại $x$. Vì vậy gần $x$, tập $P$ trùng với $x + T$, trong đó $T$ là nón xác định bởi các bất đẳng thức của các mặt tối đa đi qua $x$. Vì $T$ là một nón, vế phải không phụ thuộc vào $r$ khi $r$ đủ nhỏ.
 
-::: proposition prop:vltn-dehn-invariant (Bất biến Dehn cộng lại) {lean="none: Mathlib không có bất biến Dehn"}
+::: proposition prop:vltn-dehn-invariant (Bất biến Dehn có tính cộng) {lean="none: Mathlib không có bất biến Dehn"}
 Cho $P_1, \dots, P_m$ là một cách cắt của một khối đa diện $P$, và cho $V$ chứa các góc của $P$ và của mọi $P_i$. Khi đó $D_f(P) = D_f(P_1) + \dots + D_f(P_m)$.
 :::
 
 ::: proof
 Biên của các mảnh có thể tích $0$, nên $\alpha_P(x) = \sum_i \alpha_{P_i}(x)$ với mỗi $x$ và mỗi hướng $d$.
 
-Cố định một đường thẳng $L$ có hướng $d$, và một khối đa diện $Q$. Đánh dấu trên $L$ các đầu mút của các tập $L \cap F$ với mọi mặt $F$ của $Q$; có hữu hạn điểm như vậy. Gọi $s$ là một đoạn mở của $L$ nằm giữa hai điểm được đánh dấu. Nếu $s$ nằm trong $Q$, thì với mỗi $F$, đoạn $s$ nằm trong $F$ hoặc không gặp $F$, nên các mặt tối đa đi qua $x$ và nón $T$ là như nhau với mọi $x \in s$. Do đó $\alpha_Q$ không đổi trên $s$, với một giá trị $\alpha_Q(s)$. Gọi $F$ là mặt nhỏ nhất chứa $s$. Nếu $F$ là $Q$, thì $\alpha_Q(s) = 2\pi$. Nếu $F$ là một mặt tối đa, thì $T$ là một nửa không gian, và $\alpha_Q(s) = \pi$. Nếu $F$ là một cạnh, thì $F \subseteq L$, $T$ là một hình nêm có góc $\theta(F)$ quanh $L$, và $\alpha_Q(s) = \theta(F)$, vì hình nêm cắt $Z$ theo tích của một hình quạt của hình tròn với $[-1, 1]$. Nếu $s$ không gặp $Q$, thì $\alpha_Q(s) = 0$.
+Cố định một đường thẳng $L$ có hướng $d$, và một khối đa diện $Q$. Đánh dấu trên $L$ các đầu mút của các tập $L \cap F$ với mọi mặt $F$ của $Q$; có hữu hạn điểm như vậy. Gọi $s$ là một đoạn mở của $L$ nằm giữa hai điểm được đánh dấu liên tiếp. Nếu $s$ nằm trong $Q$, thì với mỗi $F$, đoạn $s$ nằm trong $F$ hoặc không gặp $F$, nên các mặt tối đa đi qua $x$ và nón $T$ là như nhau với mọi $x \in s$. Do đó $\alpha_Q$ không đổi trên $s$, với một giá trị $\alpha_Q(s)$. Gọi $F$ là mặt nhỏ nhất chứa $s$. Nếu $F$ là $Q$, thì $\alpha_Q(s) = 2\pi$. Nếu $F$ là một mặt tối đa, thì $T$ là một nửa không gian, và $\alpha_Q(s) = \pi$. Nếu $F$ là một cạnh, thì $F \subseteq L$, $T$ là một hình nêm có góc $\theta(F)$ quanh $L$, và $\alpha_Q(s) = \theta(F)$, vì hình nêm cắt $Z$ theo tích của một hình quạt của hình tròn với $[-1, 1]$. Nếu $s$ không gặp $Q$, thì $\alpha_Q(s) = 0$.
 
-Ta có $f(0) = f(\pi) = f(2\pi) = 0$. Vì vậy tổng của $\ell(e) f(\theta(e))$ trên các cạnh của $Q$ nằm trên $L$ bằng $\sum_s |s| \, f(\alpha_Q(s))$, và điều này vẫn đúng khi ta đánh dấu thêm điểm. Đánh dấu trên $L$ các điểm của $P$ và của mọi $P_i$. Vì $f$ là $\mathbb{Q}$-tuyến tính,
+Ta có $f(0) = f(\pi) = f(2\pi) = 0$. Vì vậy tổng của $\ell(e) f(\theta(e))$ trên các cạnh của $Q$ nằm trên $L$ bằng $\sum_s |s| \, f(\alpha_Q(s))$, và điều này vẫn đúng khi ta đánh dấu thêm điểm. Đánh dấu trên $L$ các đầu mút như trên của $P$ và của mọi $P_i$. Vì $f$ là $\mathbb{Q}$-tuyến tính,
 $$ \sum_s |s| \, f(\alpha_P(s)) = \sum_s |s| \, f\Big( \sum_i \alpha_{P_i}(s) \Big) = \sum_i \sum_s |s| \, f(\alpha_{P_i}(s)) . $$
 Lấy tổng trên hữu hạn đường thẳng chứa một cạnh của $P$ hoặc của một $P_i$ nào đó. Mỗi cạnh nằm trên một trong các đường thẳng này, và khẳng định được chứng minh.
 :::
 
-Một tập đa diện ghép $A$ với một cách cắt $A_1, \dots, A_m$ nhận giá trị $D_f(A) = \sum_i D_f(A_i)$. Như trong chứng minh của @lem:vltn-transitive, hai cách cắt của $A$ có một cách cắt mịn chung, và theo @prop:vltn-dehn-invariant, cả hai tổng đều bằng tổng trên cách cắt mịn chung đó. Vậy $D_f(A)$ được định nghĩa tốt, và nếu $V$ chứa mọi góc xuất hiện thì $A \sim B$ kéo theo $D_f(A) = D_f(B)$.
+Một tập đa diện ghép $A$ với một cách cắt $A_1, \dots, A_m$ nhận giá trị $D_f(A) = \sum_i D_f(A_i)$. Như trong chứng minh của @lem:vltn-transitive, hai cách cắt của $A$ có một cách cắt mịn chung, và theo @prop:vltn-dehn-invariant, cả hai tổng đều bằng tổng trên cách cắt mịn chung đó. Vậy $D_f(A)$ xác định tốt, và nếu $V$ chứa mọi góc xuất hiện thì $A \sim B$ kéo theo $D_f(A) = D_f(B)$.
 
 ## Định lý Dehn
 

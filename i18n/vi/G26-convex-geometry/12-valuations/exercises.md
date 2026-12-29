@@ -67,7 +67,7 @@ Tìm mọi hằng số $c_{3jk}$, $0 \le j \le k \le 3$, của @eq:vltn-kinemati
 :::
 
 ::: exercise exr:vltn-translations {level=3}
-Cho $u$ là một vectơ đơn vị trong mặt phẳng. Với một đa giác $P$ có điểm trong, gọi $\ell_u(P)$ là độ dài của mặt $\{x \in P : \langle x, u \rangle = h_P(u)\}$, và đặt $H_u(P) = \ell_u(P) - \ell_{-u}(P)$. (a) Chứng minh rằng $H_u$ cộng lại trên các cách cắt. Gợi ý: làm theo chứng minh của @prop:vltn-dehn-invariant, với hai nửa hình tròn ở hai phía của một đường thẳng vuông góc với $u$. (b) Chứng minh rằng một tam giác và một hình vuông có cùng diện tích không đồng dư cắt ghép nếu chỉ cho phép các phép tịnh tiến làm phép dời hình. (c) Tìm $H_u$ của một đa giác đối xứng tâm.
+Cho $u$ là một vectơ đơn vị trong mặt phẳng. Với một đa giác $P$ có điểm trong, gọi $\ell_u(P)$ là độ dài của mặt $\{x \in P : \langle x, u \rangle = h_P(u)\}$, và đặt $H_u(P) = \ell_u(P) - \ell_{-u}(P)$. (a) Chứng minh rằng $H_u$ có tính cộng theo các cách cắt. Gợi ý: làm theo chứng minh của @prop:vltn-dehn-invariant, với hai nửa hình tròn ở hai phía của một đường thẳng vuông góc với $u$. (b) Chứng minh rằng một tam giác và một hình vuông có cùng diện tích không đồng dư cắt ghép nếu chỉ cho phép các phép tịnh tiến làm phép dời hình. (c) Tìm $H_u$ của một đa giác đối xứng tâm.
 :::
 
 ::: exercise exr:vltn-hadwiger-low {level=3}

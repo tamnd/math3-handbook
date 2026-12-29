@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cắt một hình chữ nhật thành các mảnh rồi di chuyển các mảnh. Bạn có thể được một hình vuông có cùng diện tích, và trong mặt phẳng, mỗi đa giác đi đến mỗi đa giác khác có cùng diện tích theo cách này. Trong không gian, điều này không đúng. Không thể cắt một hình lập phương và một tứ diện đều có cùng thể tích thành cùng các mảnh. Lý do là một số thứ hai, bất biến Dehn: số này cộng lại trên các mảnh, và nó bằng không với hình lập phương nhưng khác không với tứ diện. Dehn công bố câu trả lời này cho bài toán thứ ba của Hilbert năm 1901.
+Cắt một hình chữ nhật thành các mảnh rồi di chuyển các mảnh. Bạn có thể được một hình vuông có cùng diện tích, và trong mặt phẳng, mỗi đa giác đều biến được theo cách này thành mọi đa giác khác có cùng diện tích. Trong không gian, điều này không đúng. Không thể cắt một hình lập phương và một tứ diện đều có cùng thể tích thành cùng các mảnh. Lý do là một số thứ hai, bất biến Dehn: số này có tính cộng theo các mảnh, và nó bằng không với hình lập phương nhưng khác không với tứ diện. Dehn công bố câu trả lời này cho bài toán thứ ba của Hilbert năm 1901.
 
 ::: figure fig:vltn-cut {fig=g26-vltn-cut width=0.95}
 Các bước của @thm:vltn-bolyai-gerwien. (a) Một tam giác được cắt qua trung điểm $M$, $N$ của hai cạnh; mảnh phía trên quay một góc $\pi$ quanh $N$. (b) Hình bình hành $P(x)$ là $T \cup Q$, và $P(x + r)$ là $Q \cup (T + (b, 0))$. (c) Một hình chữ nhật và hình bình hành có một cạnh dài $1$.

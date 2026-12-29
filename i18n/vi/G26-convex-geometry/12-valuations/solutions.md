@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G26-convex-geometry/12-valuations/solutions.md
-source_hash: "bea483ad"
+source_hash: "39214c0c"
 translator: agent
 reviewed_by: ""
 ---
@@ -136,9 +136,9 @@ và $\nu_+$ có khối lượng $1$. Vế phải bằng $c_{333} V_3(K) V_3(L) =
 ::: solution exr:vltn-translations
 (a) Đặt $D^\pm = \{y : |y| \le 1, \ \pm\langle y, u \rangle \ge 0\}$, và với một đa giác $P$, đặt
 $$ \beta_P(x) = \frac{2}{\pi r^2} \big( \operatorname{area}(P \cap (x + rD^-)) - \operatorname{area}(P \cap (x + rD^+)) \big) $$
-với $r > 0$ nhỏ. Như trong @sec:vltn-dehn, gần $x \in P$, tập $P$ trùng với $x + T$ với một nón $T$, và với $x \notin P$ giá trị này bằng $0$. Vì vậy $\beta_P(x)$ không phụ thuộc vào $r$ nhỏ. Nếu $P_1, \dots, P_m$ là một cách cắt của $P$, thì các diện tích cộng lại, nên $\beta_P = \sum_i \beta_{P_i}$.
+với $r > 0$ nhỏ. Như trong @sec:vltn-dehn, gần $x \in P$, tập $P$ trùng với $x + T$ với một nón $T$, và với $x \notin P$ giá trị này bằng $0$. Vì vậy $\beta_P(x)$ không phụ thuộc vào $r$ nhỏ. Nếu $P_1, \dots, P_m$ là một cách cắt của $P$, thì diện tích có tính cộng, nên $\beta_P = \sum_i \beta_{P_i}$.
 
-Cố định một đường thẳng $M$ vuông góc với $u$, và đánh dấu trên $M$ các đầu mút của $M \cap F$ với các mặt $F$ của $P$. Gọi $s$ là một đoạn mở nằm giữa hai điểm được đánh dấu. Nếu $s$ nằm trong $\partial P$, thì $s$ nằm trong một cạnh $F$, và khi đó $F \subseteq M$, nên $F$ có pháp tuyến ngoài $u$ hoặc $-u$. Gần một điểm của $s$, tập $P$ là nửa mặt phẳng $\{y : \langle y - x, u \rangle \le 0\}$ trong trường hợp thứ nhất, nên $\beta_P = 1$ trên $s$; trong trường hợp thứ hai, $\beta_P = -1$. Nếu $s$ nằm trong $\operatorname{int} P$, thì $\beta_P = 1 - 1 = 0$, và nếu $s$ không gặp $P$, thì $\beta_P = 0$. Vì vậy $\int_M \beta_P$ bằng độ dài của cạnh của $P$ nằm trên $M$ có pháp tuyến $u$ trừ đi độ dài của cạnh nằm trên $M$ có pháp tuyến $-u$. Lấy tổng trên hữu hạn đường thẳng $M$ vuông góc với $u$ chứa một cạnh của $P$ hoặc của một $P_i$ nào đó:
+Cố định một đường thẳng $M$ vuông góc với $u$, và đánh dấu trên $M$ các đầu mút của $M \cap F$ với các mặt $F$ của $P$. Gọi $s$ là một đoạn mở nằm giữa hai điểm được đánh dấu liên tiếp. Nếu $s$ nằm trong $\partial P$, thì $s$ nằm trong một cạnh $F$, và khi đó $F \subseteq M$, nên $F$ có pháp tuyến ngoài $u$ hoặc $-u$. Gần một điểm của $s$, tập $P$ là nửa mặt phẳng $\{y : \langle y - x, u \rangle \le 0\}$ trong trường hợp thứ nhất, nên $\beta_P = 1$ trên $s$; trong trường hợp thứ hai, $\beta_P = -1$. Nếu $s$ nằm trong $\operatorname{int} P$, thì $\beta_P = 1 - 1 = 0$, và nếu $s$ không gặp $P$, thì $\beta_P = 0$. Vì vậy $\int_M \beta_P$ bằng độ dài của cạnh của $P$ nằm trên $M$ có pháp tuyến $u$ trừ đi độ dài của cạnh nằm trên $M$ có pháp tuyến $-u$. Lấy tổng trên hữu hạn đường thẳng $M$ vuông góc với $u$ chứa một cạnh của $P$ hoặc của một $P_i$ nào đó:
 $$ H_u(P) = \sum_M \int_M \beta_P = \sum_i \sum_M \int_M \beta_{P_i} = \sum_i H_u(P_i) . $$
 (b) Ta có $H_u(P + t) = H_u(P)$, nên cũng như $D_f$, $H_u$ được định nghĩa trên các tập đa giác ghép và bằng nhau với hai tập đồng dư cắt ghép bằng các phép tịnh tiến. Tam giác $\operatorname{conv}\{(0, 0), (1, 0), (0, 1)\}$ có một cạnh dài $1$ với pháp tuyến $-e_2$, và mặt của nó ứng với $e_2$ là một điểm, nên $H_{-e_2} = 1$. Với một hình vuông, $F(P, -u)$ là mặt đối diện của $F(P, u)$ và có cùng độ dài, nên $H_u = 0$ với mọi $u$.
 
@@ -217,6 +217,6 @@ Theo (c), (b) và (a), mỗi lăng trụ có thể tích $w$ đồng dư cắt g
 ::: answer chk:vltn-beyond
 
 1. Tập $K + [0, e_1]$ là hợp của $K$ và miền mà $K$ quét qua khi nó dời đi $e_1$, nên $\operatorname{vol}(K + [0, e_1]) = \operatorname{vol}(K) + h_K(e_2) + h_K(-e_2)$. Vậy $\mu_0 = 0$, $\mu_1(K) = h_K(e_2) + h_K(-e_2)$ là bề rộng theo hướng $e_2$, và $\mu_2$ là diện tích.
-2. Từ $\operatorname{vol}(K + t[0, e_1]) = \operatorname{vol}(K) + 2t V(K, [0, e_1])$, ta được $V(K, [0, e_1]) = \frac12 \mu_1(K)$. Giá trị này bằng $0$ với $[0, e_1]$ và bằng $\frac12$ với $[0, e_2]$, nên hàm này không bất biến dưới các phép quay. Nó là hàm chẵn, vì $h_{-K}(u) = h_K(-u)$.
-3. @thm:vltn-alesker chỉ cho các giới hạn của các tổ hợp của thể tích hỗn hợp, và các tổ hợp này không nhất thiết bất biến dưới các phép quay. Để được @thm:vltn-hadwiger, ta vẫn phải chứng minh rằng các giới hạn bất biến là các tổ hợp của các $V_j$, và đó là nội dung của định lý đó.
+2. Từ $\operatorname{vol}(K + t[0, e_1]) = \operatorname{vol}(K) + 2t V(K, [0, e_1])$, ta được $V(K, [0, e_1]) = \frac12 \mu_1(K)$. Giá trị này bằng $0$ với $[0, e_1]$ và bằng $\frac12$ với $[0, e_2]$, nên hàm này không bất biến qua các phép quay. Nó là hàm chẵn, vì $h_{-K}(u) = h_K(-u)$.
+3. @thm:vltn-alesker chỉ cho các giới hạn của các tổ hợp của thể tích hỗn hợp, và các tổ hợp này không nhất thiết bất biến qua các phép quay. Để được @thm:vltn-hadwiger, ta vẫn phải chứng minh rằng các giới hạn bất biến là các tổ hợp của các $V_j$, và đó là nội dung của định lý đó.
 :::

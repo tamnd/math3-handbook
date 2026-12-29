@@ -14,7 +14,7 @@ Jessen đưa định lý Sydler [@sydler1965] về một phát biểu modulo cá
 
 ## Đi tiếp từ đây
 
-Mục 12.8 chỉ đến phân tích McMullen, định lý trù mật Alesker, và hai bản thảo năm 2025 và năm 2026. Bài tổng quan của Ludwig cũng bàn về các hàm định giá nhận giá trị là tenxơ và là vật thể lồi, và các hàm định giá bất biến dưới nhóm tuyến tính đặc biệt [@ludwig2023].
+Mục 12.8 giới thiệu phân tích McMullen, định lý trù mật Alesker, và hai bản thảo năm 2025 và năm 2026. Bài tổng quan của Ludwig cũng bàn về các hàm định giá nhận giá trị là tensor và là vật thể lồi, và các hàm định giá bất biến dưới nhóm tuyến tính đặc biệt [@ludwig2023].
 
 Tìm trong phiên bản Mathlib được ghim (commit fc4f59e577f) các từ "Dehn invariant", "intrinsic volumes", "scissors congruence" và "Hadwiger", ta không thấy từ nào. Vì vậy @exr:vltn-lean-interval chỉ chứng minh trong Lean tính cộng của một hàm định giá trên các khoảng.
 
