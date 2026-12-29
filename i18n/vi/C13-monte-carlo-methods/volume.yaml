@@ -1,0 +1,23 @@
+code: C13
+title: "Các phương pháp Monte Carlo"
+slug: monte-carlo-methods
+level: graduate
+budget: 400
+prerequisites: [P4, C1]
+lean_lib: C13
+chapters:
+  - 01-monte-carlo-integration
+  - 02-generating-random-variables
+  - 03-variance-reduction
+  - 04-importance-sampling
+  - 05-quasi-monte-carlo
+  - 06-general-state-chains
+  - 07-metropolis-hastings-gibbs
+  - 08-drift-minorization-coupling
+  - 09-langevin-hamiltonian
+  - 10-sequential-monte-carlo
+  - 11-multilevel-monte-carlo
+source: content/C13-monte-carlo-methods/volume.yaml
+source_hash: "40f101eb"
+translator: agent
+reviewed_by: ""

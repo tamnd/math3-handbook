@@ -1,0 +1,6 @@
+# The labels of figs/F10/f10-eftp-assembly.py in Vietnamese.
+'$\text{even}$': '$\text{chẵn}$'
+'$\text{odd}$': '$\text{lẻ}$'
+'$t\,\overline{n} = \mathsf{tt} \text{ for even } n, \quad t\,\overline{n} = \mathsf{ff} \text{ for odd } n$': '$t\,\overline{n} = \mathsf{tt} \text{ với } n \text{ chẵn}, \quad t\,\overline{n} = \mathsf{ff} \text{ với } n \text{ lẻ}$'
+alt:
+  f10-eftp-assembly: "Bên trái: các số từ 0 đến 5 trên một cột, bên cạnh mỗi số là phần tử hiện thực hóa của nó, tức là hạng thức số của số ấy. Bên phải: hai phần tử chẵn và lẻ, với các phần tử hiện thực hóa tt và ff. Các mũi tên đi từ mỗi số chẵn đến chẵn và từ mỗi số lẻ đến lẻ. Bên dưới, một dòng nói rằng phần tử theo dõi t gửi hạng thức số của n đến tt khi n chẵn và đến ff khi n lẻ."
