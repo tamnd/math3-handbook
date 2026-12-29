@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bỏ ngẫu nhiên $n$ viên bi vào $n$ hộp. Tải trung bình là $1$, nhưng hộp đầy nhất chứa khoảng $\ln n/\ln\ln n$ viên bi. Nếu mỗi viên bi nhìn hai hộp ngẫu nhiên và đi vào hộp có ít bi hơn, thì hộp đầy nhất chỉ chứa khoảng $\ln\ln n/\ln 2$ viên bi. Chương này chứng minh cả hai điều đó. Trên đường đi, nó dựng các công cụ mà phần còn lại của cuốn sách dùng: cận Chernoff cho các tổng của các đồng xu có trung bình nhỏ, mẹo trung vị, xấp xỉ Poisson và quy nạp theo tầng. @fig:bins-growth so sánh hai cỡ tăng này.
+Bỏ ngẫu nhiên $n$ viên bi vào $n$ hộp. Tải trung bình là $1$, nhưng hộp đầy nhất chứa khoảng $\ln n/\ln\ln n$ viên bi. Nếu mỗi viên bi nhìn hai hộp ngẫu nhiên và đi vào hộp có ít bi hơn, thì hộp đầy nhất chỉ chứa khoảng $\ln\ln n/\ln 2$ viên bi. Chương này chứng minh cả hai điều đó. Trên đường đi, nó dựng các công cụ mà phần còn lại của cuốn sách dùng: cận Chernoff cho các tổng của các đồng xu có trung bình nhỏ, mẹo trung vị, xấp xỉ Poisson và quy nạp theo tầng. @fig:bins-growth so sánh hai bậc tăng này.
 
 ::: figure fig:bins-growth {fig=d15-bins-growth width=0.8}
-Cỡ $\ln n/\ln\ln n$ của tải lớn nhất với một lựa chọn (nét liền) và cỡ $\ln\ln n/\ln 2$ với hai lựa chọn (nét đứt), theo $\log_{10} n$ với $n$ từ $18$ đến $10^{12}$. Các chấm đánh dấu $n = 10^3$, $10^6$ và $10^9$, với các giá trị $3.574$, $5.261$ và $6.837$ cho một lựa chọn, và $2.788$, $3.788$ và $4.373$ cho hai lựa chọn.
+Bậc $\ln n/\ln\ln n$ của tải lớn nhất với một lựa chọn (nét liền) và bậc $\ln\ln n/\ln 2$ với hai lựa chọn (nét đứt), theo $\log_{10} n$ với $n$ từ $18$ đến $10^{12}$. Các chấm đánh dấu $n = 10^3$, $10^6$ và $10^9$, với các giá trị $3.574$, $5.261$ và $6.837$ cho một lựa chọn, và $2.788$, $3.788$ và $4.373$ cho hai lựa chọn.
 :::
 
 ## Mục tiêu

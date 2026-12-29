@@ -21,7 +21,7 @@ Cùng phép đếm này quan trọng trong mật mã học. Một hàm băm có 
 Bây giờ hãy cho mỗi người một viên bi và mỗi ngày một hộp. Một người sinh vào ngày $j$ là một viên bi trong hộp $j$. Hai người trùng ngày sinh là một hộp có hai viên bi. Chương này hỏi một câu mạnh hơn: hộp đầy nhất chứa bao nhiêu viên bi?
 
 ::: definition def:bins-model (Bỏ bi vào hộp) {lean="none: planned for Math3/D15/Ch02BallsBins.lean, which is not written yet"}
-Cho $m \ge 0$ và $n \ge 1$ là các số nguyên. Trong **mô hình bỏ bi vào hộp**, $m$ viên bi được bỏ lần lượt từng viên vào $n$ hộp. Mỗi viên bi đi vào một hộp được chọn đều ngẫu nhiên trong $n$ hộp, và các lựa chọn của $m$ viên bi độc lập. Tải $X_j$ của hộp $j$ là số viên bi trong hộp đó, nên $X_1 + \dots + X_n = m$. **Tải lớn nhất** là tải của hộp có nhiều bi nhất, $\max_j X_j$.
+Cho $m \ge 0$ và $n \ge 1$ là các số nguyên. Trong **mô hình bỏ bi vào hộp**, $m$ viên bi được bỏ lần lượt từng viên vào $n$ hộp. Mỗi viên bi đi vào một hộp được chọn ngẫu nhiên đều trong $n$ hộp, và các lựa chọn của $m$ viên bi độc lập. Tải $X_j$ của hộp $j$ là số viên bi trong hộp đó, nên $X_1 + \dots + X_n = m$. **Tải lớn nhất** là tải của hộp có nhiều bi nhất, $\max_j X_j$.
 :::
 
 Mỗi viên bi ở trong hộp $j$ với xác suất $\frac{1}{n}$, độc lập với các viên bi khác. Vậy tải $X_j$ có [[binomial-distribution|phân phối nhị thức]] $\operatorname{Bin}(m, \frac{1}{n})$, với trung bình $\frac{m}{n}$. Các tải không độc lập, vì tổng của chúng là $m$. Trong chương này, $m$ luôn là số viên bi và $n$ là số hộp. Mỗi phát biểu nêu lại $m$ và $n$ của nó.
@@ -34,9 +34,9 @@ Bỏ $n = 1000$ viên bi vào $1000$ hộp. Tải trung bình là $1$. Hộp đ�
 Số hộp ứng với mỗi tải sau khi $1000$ viên bi được bỏ vào $1000$ hộp. Một lần chạy dùng một hộp ngẫu nhiên cho mỗi viên bi. Lần chạy kia dùng hai hộp ngẫu nhiên cho mỗi viên bi, và viên bi đi vào hộp có ít bi hơn. Chương trình vẽ cả hai lần chạy bằng bộ sinh `random.Random(2026)` của Python. Tải lớn nhất là $5$ với một lựa chọn và $3$ với hai lựa chọn.
 :::
 
-Chương này giải thích cả hai con số. Với một lựa chọn, tải lớn nhất vào khoảng $\ln n/\ln \ln n$. @sec:bins-max-load chứng minh một cận trên có cỡ này, và @sec:bins-poisson chứng minh cận dưới. Với hai lựa chọn, tải lớn nhất vào khoảng $\ln \ln n/\ln 2$, theo @sec:bins-two-choices. Với $n = 10^3$, hai số này là $3.574$ và $2.788$. Chúng chỉ là các số hạng chính, nên các lần chạy ở trên cho kết quả lớn hơn một chút.
+Chương này giải thích cả hai con số. Với một lựa chọn, tải lớn nhất vào khoảng $\ln n/\ln \ln n$. @sec:bins-max-load chứng minh một cận trên có cùng bậc này, và @sec:bins-poisson chứng minh cận dưới. Với hai lựa chọn, tải lớn nhất vào khoảng $\ln \ln n/\ln 2$, theo @sec:bins-two-choices. Với $n = 10^3$, hai số này là $3.574$ và $2.788$. Chúng chỉ là các số hạng chính, nên các lần chạy ở trên cho kết quả lớn hơn một chút.
 
-Các công cụ đến trước. @sec:bins-chernoff chứng minh cận Chernoff cho các tổng của các đồng xu độc lập, ở dạng mà các trung bình nhỏ cần. @sec:bins-median dùng một cận liên quan để làm cho một ước lượng đáng tin bằng trung vị của một vài bản sao. @sec:bins-max-load và @sec:bins-poisson chặn tải lớn nhất từ phía trên và từ phía dưới, và mục thứ hai cần xấp xỉ Poisson. @sec:bins-empty đếm các hộp rỗng và số viên bi cần để mọi hộp đều có bi. @sec:bins-two-choices chứng minh cận cho hai lựa chọn bằng quy nạp theo tầng, và @sec:bins-known phát biểu các kết quả chặt hơn đã biết.
+Các công cụ đến trước. @sec:bins-chernoff chứng minh cận Chernoff cho các tổng của các đồng xu độc lập, ở dạng cần dùng khi trung bình nhỏ. @sec:bins-median dùng một cận liên quan để làm cho một ước lượng đáng tin bằng trung vị của một vài bản sao. @sec:bins-max-load và @sec:bins-poisson chặn tải lớn nhất từ phía trên và từ phía dưới, và mục thứ hai cần xấp xỉ Poisson. @sec:bins-empty đếm các hộp rỗng và số viên bi cần để mọi hộp đều có bi. @sec:bins-two-choices chứng minh cận cho hai lựa chọn bằng quy nạp theo tầng, và @sec:bins-known phát biểu các kết quả chặt hơn đã biết.
 
 ::: check chk:bins-opening
 

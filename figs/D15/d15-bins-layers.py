@@ -84,4 +84,4 @@ def draw(c):
     for i in range(6, 10):
         c.label((i, math.log10(BETA[i])), rf"\beta_{i}", pos="above", size="footnotesize", gap=2)
     c.label((len(TWO) - 0.5, math.log10(TWO[-1])), r"\text{two choices}", pos="below left", size="footnotesize")
-    c.label((3.5, math.log10(ONE[3])), r"\text{one choice}", pos="above right", size="footnotesize", gap=3)
+    c.label((4.5, math.log10(ONE[4])), r"\text{one choice}", pos="above right", size="footnotesize", gap=3)

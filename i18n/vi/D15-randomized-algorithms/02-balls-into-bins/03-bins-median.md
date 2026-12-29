@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Nhiều thuật toán ngẫu nhiên hóa cho một ước lượng tốt với một xác suất cố định, chẳng hạn $\frac{3}{4}$. Giả sử ta cần xác suất sai là $10^{-6}$. Ta chạy thuật toán nhiều lần với các đồng xu độc lập rồi gộp các câu trả lời. Trung bình của các câu trả lời là một cách gộp kém, vì chỉ một câu trả lời sai rất xa có thể kéo trung bình đi xa. Trung vị là một cách tốt. Nó chỉ xấu nếu nhiều câu trả lời xấu, và một cận Chernoff làm cho điều đó khó xảy ra.
 
-Gọi $\theta$ là số cần ước lượng, cho $\varepsilon > 0$, và gọi một ước lượng $Z$ là tốt nếu $|Z - \theta| \le \varepsilon$. Với một số lẻ $2k + 1$ các số thực, trung vị là số nhỏ thứ $(k + 1)$ trong chúng, tính cả lặp lại. **Mẹo trung vị** thay một ước lượng bằng trung vị của $2k + 1$ bản sao độc lập.
+Gọi $\theta$ là số cần ước lượng, cho $\varepsilon > 0$, và gọi một ước lượng $Z$ là tốt nếu $|Z - \theta| \le \varepsilon$. Với một số lẻ $2k + 1$ số thực, trung vị là số nhỏ thứ $(k + 1)$ trong chúng, tính cả lặp lại. **Mẹo trung vị** thay một ước lượng bằng trung vị của $2k + 1$ bản sao độc lập.
 
 ::: proposition prop:bins-median-trick (Mẹo trung vị) {lean="none: planned for Math3/D15/Ch02BallsBins.lean, which is not written yet"}
 Cho $\theta$ là một số thực, $\varepsilon > 0$ và $k \ge 0$ là một số nguyên. Cho $Z_1, \dots, Z_{2k+1}$ là các biến ngẫu nhiên độc lập với $\mathbb{P}(|Z_j - \theta| > \varepsilon) \le \frac{1}{4}$ với mỗi $j$, và gọi $M$ là trung vị của chúng. Khi đó
@@ -30,7 +30,7 @@ Vì $(2k+3)^2 \ge (2k+1)^2$, số mũ nhiều nhất là $-(2k+1)/8$, và @eq:bi
 
 Ngoài con số $\frac{1}{4}$, cận này không dùng gì về phân phối của các $Z_j$. Các bản sao không cần có cùng phân phối, và trung bình của chúng không cần tồn tại. Bất kỳ xác suất cố định nào dưới $\frac{1}{2}$ cũng dùng được thay cho $\frac{1}{4}$, với một hằng số khác thay cho $8$.
 
-Với $\delta = 10^{-6}$ ta được $8 \ln 10^6 = 110.52$, nên $111$ bản sao là đủ. Xác suất chính xác còn nhỏ hơn. Khi mỗi bản sao xấu với xác suất đúng bằng $\frac{1}{4}$, trung vị của $111$ bản sao xấu với xác suất $\mathbb{P}(\operatorname{Bin}(111, \frac{1}{4}) \ge 56) = 7.39642 \cdot 10^{-9}$, còn cận là $e^{-111/8} = 9.42245 \cdot 10^{-7}$. Với $\delta = 10^{-3}$, quy tắc cho $8 \ln 10^3 = 55.26$, nên $57$ bản sao là đủ, vì số bản sao là số lẻ. Chi phí tăng theo $\ln(1/\delta)$, nên mỗi thừa số $10$ trong $\delta$ chỉ tốn thêm khoảng $18.4$ bản sao.
+Với $\delta = 10^{-6}$ ta được $8 \ln 10^6 = 110.52$, nên $111$ bản sao là đủ. Xác suất chính xác còn nhỏ hơn. Khi mỗi bản sao xấu với xác suất đúng bằng $\frac{1}{4}$, trung vị của $111$ bản sao xấu với xác suất $\mathbb{P}(\operatorname{Bin}(111, \frac{1}{4}) \ge 56) = 7.39642 \cdot 10^{-9}$, còn cận là $e^{-111/8} = 9.42245 \cdot 10^{-7}$. Với $\delta = 10^{-3}$, quy tắc cho $8 \ln 10^3 = 55.26$, nên $57$ bản sao là đủ, vì số bản sao là số lẻ. Chi phí tăng theo $\ln(1/\delta)$, nên mỗi lần chia $\delta$ cho $10$ chỉ tốn thêm khoảng $18.4$ bản sao.
 
 ::: example ex:bins-median-five (Năm bản sao)
 Lấy $2k + 1 = 5$ bản sao, mỗi bản sao xấu với xác suất đúng bằng $\frac{1}{4}$. Trung vị chỉ xấu nếu ít nhất $3$ bản sao xấu, và
@@ -46,7 +46,7 @@ Mẹo trung vị. Bên trái: năm ước lượng của $\theta$; ba ước lư
 Trung bình $\frac{1}{2k+1}\sum_j Z_j$ không có tính chất của @prop:bins-median-trick. Cho mỗi $Z_j$ bằng $\theta$ với xác suất $\frac{3}{4}$ và bằng $\theta + 4(2k+1)\varepsilon$ với xác suất $\frac{1}{4}$. Khi đó một bản sao xấu kéo trung bình đi $4\varepsilon$, nên trung bình xấu mỗi khi có ít nhất một bản sao xấu. Điều này có xác suất $1 - (\frac{3}{4})^{2k+1}$, tiến tới $1$. Trung vị bỏ qua độ lớn của các giá trị xấu. Nó chỉ đếm xem có bao nhiêu giá trị xấu.
 :::
 
-Mẹo này sẽ trở lại trong cuốn sách. Chương 6 (luồng dữ liệu và bản phác) lấy trung vị của một vài bản phác, và Chương 10 (đếm gần đúng) lấy trung vị của một vài ước lượng dạng tích.
+Mẹo này sẽ trở lại ở phần sau của cuốn sách này. Chương 6 (luồng dữ liệu và bản phác) lấy trung vị của một vài bản phác, và Chương 10 (đếm gần đúng) lấy trung vị của một vài bộ ước lượng tích.
 
 ::: check chk:bins-median
 

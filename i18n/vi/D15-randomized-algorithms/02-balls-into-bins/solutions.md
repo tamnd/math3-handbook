@@ -187,7 +187,7 @@ Phần 4. Viết $\rho(n) = n/(e\ln(2n))$, như trong @eq:bins-lower-condition. 
 ::: solution exr:bins-left
 Chỉ một bước trong chứng minh của @thm:bins-two-choices dùng quy tắc chọn: cận của xác suất để viên bi $t$ có độ cao ít nhất là $i + 1$, khi biết quá khứ. Tất cả phần còn lại chỉ dùng các số đếm $\nu_i$ và $\eta_i$, @eq:bins-nu-eta và @lem:bins-domination. Vậy chỉ cần chứng minh @eq:bins-step cho quy tắc mới.
 
-Gọi $L_t$ và $R_t$ là hai lựa chọn của viên bi $t$, và đặt $X_t = (L_t, R_t)$. Quy tắc phá hòa cố định, nên hộp của viên bi $t$ là một hàm của $X_1, \dots, X_t$, và $X_t$ độc lập với $X_1, \dots, X_{t-1}$. Viên bi $t$ có độ cao ít nhất là $i + 1$ khi và chỉ khi cả $L_t$ và $R_t$ có tải ít nhất là $i$, dù quy tắc phá hòa là gì. Gọi $\nu^L$ và $\nu^R$ là số hộp có tải ít nhất là $i$ trong hai nửa sau $t - 1$ viên bi. Khi đó $\nu^L + \nu^R = \nu_i(t-1)$, và khi biết quá khứ, xác suất của biến cố này là
+Gọi $L_t$ và $R_t$ là hai lựa chọn của viên bi $t$, và đặt $X_t = (L_t, R_t)$. Quy tắc phá hòa là cố định, nên hộp của viên bi $t$ là một hàm của $X_1, \dots, X_t$, và $X_t$ độc lập với $X_1, \dots, X_{t-1}$. Viên bi $t$ có độ cao ít nhất là $i + 1$ khi và chỉ khi cả $L_t$ và $R_t$ có tải ít nhất là $i$, dù quy tắc phá hòa là gì. Gọi $\nu^L$ và $\nu^R$ là số hộp có tải ít nhất là $i$ trong hai nửa sau $t - 1$ viên bi. Khi đó $\nu^L + \nu^R = \nu_i(t-1)$, và khi biết quá khứ, xác suất của biến cố này là
 $$ \begin{aligned} \frac{\nu^L}{n/2} \cdot \frac{\nu^R}{n/2} &= \frac{4\nu^L\nu^R}{n^2} \\ &\le \frac{4}{n^2}\Bigl(\frac{\nu^L + \nu^R}{2}\Bigr)^{2} = \Bigl(\frac{\nu_i(t-1)}{n}\Bigr)^{2} . \end{aligned} $$
 Vậy, như trước, $\mathbb{P}(Y_t = 1 \mid X_1, \dots, X_{t-1}) \le (b/n)^2$, và @eq:bins-step đúng. Phần còn lại của chứng minh cho @eq:bins-two-choices với quy tắc này.
 :::
@@ -228,7 +228,7 @@ theorem one_sub_inv_pow_le (n : ℕ) (hn : 1 ≤ n) :
   exact Real.one_sub_div_pow_le_exp_neg h
 ```
 
-Một chứng minh từ $x + 1 \le e^x$ theo lời giải của @exr:bins-one-minus-x. Nó dùng `Real.add_one_le_exp` cho cận $1 - x \le e^{-x}$, `pow_le_pow_left₀` để nâng cả hai vế lên lũy thừa $n$, và `Real.exp_nat_mul` cho $(e^{-1/n})^n = e^{-1}$.
+Một chứng minh từ $x + 1 \le e^x$ đi theo lời giải của @exr:bins-one-minus-x. Nó dùng `Real.add_one_le_exp` cho cận $1 - x \le e^{-x}$, `pow_le_pow_left₀` để nâng cả hai vế lên lũy thừa $n$, và `Real.exp_nat_mul` cho $(e^{-1/n})^n = e^{-1}$.
 
 ```lean
 theorem one_sub_inv_pow_le' (n : ℕ) (hn : 1 ≤ n) :

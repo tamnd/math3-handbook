@@ -2,7 +2,7 @@
 title: What is known
 ---
 
-This section states sharper results without proof. Each statement gives its model and its hypotheses. In all of them $m = n$ balls go into $n$ bins, $d \ge 2$ is fixed, and $n$ tends to infinity. "With high probability" means with probability $1 - o(1)$, unless a rate is given.
+This section states sharper results without proof. Each statement gives its model and its hypotheses. In all of them $m = n$ balls go into $n$ bins and $n$ tends to infinity, and $d \ge 2$ is fixed except in the paragraph on one choice. "With high probability" means with probability $1 - o(1)$, unless a rate is given.
 
 *More choices.* Let each ball choose $d$ bins as in @def:bins-two-choices and go into the least loaded of them. The proof of @thm:bins-two-choices works with $(\nu_i/n)^d$ in place of $(\nu_i/n)^2$. Then the layers satisfy $\beta_{i+1} = e\beta_i^d/n^{d-1}$, the ratio $e\beta_i/n$ is raised to the power $d$ at each step, and the number of steps is $\log_d\log n + O(1)$. Azar, Broder, Karlin and Upfal [@azaretal1999] proved the upper bound $\ln\ln n/\ln d + O(1)$ and a matching lower bound. In the form of [@mitzenmacherupfal2017], in the chapter on balanced allocations, the two statements read as follows. When ties are broken at random, the maximum load is at most $\ln\ln n/\ln d + O(1)$ with probability $1 - o(1/n)$, and it is at least $\ln\ln n/\ln d - O(1)$ with probability $1 - o(1/n)$. The proof of the upper bound does not use the tie rule, as in @thm:bins-two-choices, so the upper bound holds for every tie rule of @def:bins-two-choices. So the gain from $d = 2$ to larger $d$ is only a constant factor in $\ln\ln n$, while the gain from $d = 1$ to $d = 2$ is exponential. @exr:bins-abku-lower proves the lower bound for $d = 2$.
 

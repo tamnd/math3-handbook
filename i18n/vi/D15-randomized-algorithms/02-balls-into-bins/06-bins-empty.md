@@ -32,10 +32,10 @@ Vì $1 - \frac{1}{n} \le e^{-1/n}$, trung bình nhiều nhất là $ne^{-m/n} = 
 Cho $m = n = 1000$. Khi đó $\mathbb{E}Z = 1000 \cdot 0.999^{1000} = 367.695$, và lần chạy của @sec:bins-opening để lại $367$ hộp rỗng. Với $c = 2$ ta được $c\sqrt{m} = 63.2$. Vậy $|Z - 367.695| < 63.2$ sai với xác suất nhiều nhất là $2e^{-8} = 6.70925 \cdot 10^{-4}$. Cận này không chặt. Bất đẳng thức hiệu bị chặn chỉ dùng việc một viên bi làm $Z$ thay đổi nhiều nhất $1$, và nó không dùng nhận xét rằng phần lớn các lần chuyển làm $Z$ thay đổi $0$.
 :::
 
-Bây giờ hãy tiếp tục bỏ bi cho đến khi không còn hộp nào rỗng. Gọi $T$ là số viên bi cần cho việc này. Đây là bài toán người sưu tầm phiếu: mỗi hộp ngũ cốc chứa ngẫu nhiên một trong $n$ loại phiếu, và $T$ là số hộp ngũ cốc ta phải mua để có đủ $n$ loại phiếu. Trong D1, Chương 15, @prop:coupon-collector chứng minh rằng $\mathbb{E}T = nH_n$, trong đó $H_n = 1 + \frac{1}{2} + \dots + \frac{1}{n}$. Vì $\ln n \le H_n \le \ln n + 1$, trung bình là $n\ln n + O(n)$. Đuôi phía trên trung bình giảm nhanh.
+Bây giờ hãy tiếp tục bỏ bi cho đến khi không còn hộp nào rỗng. Gọi $T$ là số viên bi cần cho việc này. Đây là bài toán người sưu tầm phiếu: mỗi gói ngũ cốc chứa ngẫu nhiên một trong $n$ loại phiếu, và $T$ là số gói ngũ cốc ta phải mua để có đủ $n$ loại phiếu. Trong D1, Chương 15, @prop:coupon-collector chứng minh rằng $\mathbb{E}T = nH_n$, trong đó $H_n = 1 + \frac{1}{2} + \dots + \frac{1}{n}$. Vì $\ln n \le H_n \le \ln n + 1$, trung bình là $n\ln n + O(n)$. Đuôi phía trên trung bình giảm nhanh.
 
 ::: proposition prop:bins-coupon-tail (Đuôi của người sưu tầm phiếu) {lean="none: planned for Math3/D15/Ch02BallsBins.lean, which is not written yet"}
-Bỏ bi từng viên một vào $n \ge 1$ hộp, mỗi viên bi vào một hộp được chọn đều ngẫu nhiên và độc lập với các viên bi khác. Gọi $T$ là số viên bi được bỏ cho đến khi không còn hộp nào rỗng. Khi đó với mỗi số nguyên $t \ge 0$,
+Bỏ bi từng viên một vào $n \ge 1$ hộp, mỗi viên bi vào một hộp được chọn ngẫu nhiên đều và độc lập với các viên bi khác. Gọi $T$ là số viên bi được bỏ cho đến khi không còn hộp nào rỗng. Khi đó với mỗi số nguyên $t \ge 0$,
 
 $$ \mathbb{P}(T > t) \le n\Bigl(1 - \frac{1}{n}\Bigr)^{t} . $$ {#eq:bins-coupon-tail}
 

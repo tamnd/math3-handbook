@@ -14,7 +14,7 @@ Cố định $n \ge 1$. Với $k \ge 0$, gọi $X^{(k)} = (X^{(k)}_1, \dots, X^{
 Phân phối $\operatorname{Bin}(n, \frac{1}{n})$ của một tải, với $n = 5$ và $n = 50$ (các cột), so với phân phối $\operatorname{Poisson}(1)$ (các chấm), tại các tải $k = 0, \dots, 5$. Khoảng cách biến phân toàn phần đến phân phối Poisson là $0.0626$ với $n = 5$ và $0.0056$ với $n = 50$.
 :::
 
-Kết quả đầu tiên là một đẳng thức chính xác. Nếu ta lấy điều kiện mô hình Poisson theo tổng của nó, ta được đúng các tải của mô hình bỏ bi vào hộp.
+Kết quả đầu tiên là một đẳng thức chính xác. Nếu ta xét mô hình Poisson với điều kiện biết tổng của nó, ta được đúng các tải của mô hình bỏ bi vào hộp.
 
 ::: proposition prop:bins-poisson-conditional (Mô hình Poisson khi biết tổng của nó) {lean="none: planned for Math3/D15/Ch02BallsBins.lean, which is not written yet"}
 Cho $n \ge 1$ và $m > 0$, và đặt $S = Y^{(m)}_1 + \dots + Y^{(m)}_n$. Với mỗi số nguyên $k \ge 0$, phân phối của $Y^{(m)}$ khi biết $S = k$ là phân phối của $X^{(k)}$. Phân phối này không phụ thuộc $m$.
