@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.85pt" height="183.67pt" viewBox="0 0 279.85 183.67">
 <!-- figure f11-eqvt-fibre from figs/F11/f11-eqvt-fibre.py, function fibre; fig:eqvt-fibre -->
-<metadata id="m3-figure">{"name": "f11-eqvt-fibre", "source": "figs/F11/f11-eqvt-fibre.py", "function": "fibre", "labels": ["fig:eqvt-fibre"], "sha256": "33b2824a4d3d0de6884301fe4d9393f432375edc0ff8fce554e083e61044db17", "alt": "Three points 0, 1, 2 in a row at the bottom. Above 0 a box holds three points named 0, 2 and 3, above 1 an empty box, and above 2 a box holds one point named 1. An arrow goes from each point in a box down to the point below its box."}</metadata>
+<metadata id="m3-figure">{"name": "f11-eqvt-fibre", "source": "figs/F11/f11-eqvt-fibre.py", "function": "fibre", "labels": ["fig:eqvt-fibre"], "sha256": "92a202c97b3d1017ff2e347e9e6b0eb770209f749c7cf0365014e93cfd6a7ba1", "alt": "Three points 0, 1, 2 in a row at the bottom. Above 0 a box holds three points named 0, 2 and 3, above 1 an empty box, and above 2 a box holds one point named 1. An arrow goes from each point in a box down to the point below its box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,7 +79,7 @@
 <use xlink:href="#glyph-1-1" x="217.568" y="104.366"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="103.684" y="73.531"/>
+<use xlink:href="#glyph-1-2" x="90.038" y="73.531"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="113.304" y="42.629"/>

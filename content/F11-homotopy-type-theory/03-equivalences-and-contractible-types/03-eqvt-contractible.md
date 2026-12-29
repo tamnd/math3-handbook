@@ -10,7 +10,7 @@ The element $c$ is the *center*, and the family $K : \prod_{x : A} (c = x)$ is t
 
 The type $\mathbf{1}$ is contractible. The center is $\star$. For the contraction we need $\prod_{x : \mathbf{1}} (\star = x)$, and the eliminator of $\mathbf{1}$ gives it with the motive $x \mapsto (\star = x)$ and the case $\mathrm{refl}_\star$, as in @exr:mltt-unit-eliminator.
 
-The type $\mathbf{0}$ is not contractible, since a center would be an element of $\mathbf{0}$. The type $\mathbf{2}$ is not contractible either. Let $(c, K)$ be a center and a contraction. Then $K(0_2)^{-1} \bullet K(1_2)$ is a path $0_2 = 1_2$, and @prop:mltt-true-false turns it into an element of $\mathbf{0}$. So we have a map $\mathrm{isContr}(\mathbf{2}) \to \mathbf{0}$.
+The type $\mathbf{0}$ is not contractible, since a center would be an element of $\mathbf{0}$. The type $\mathbf{2}$ is not contractible either. Let $(c, K)$ be a center and a contraction. Then $K(0_{\mathbf{2}})^{-1} \bullet K(1_{\mathbf{2}})$ is a path $0_{\mathbf{2}} = 1_{\mathbf{2}}$, and @prop:mltt-true-false turns it into an element of $\mathbf{0}$. So we have a map $\mathrm{isContr}(\mathbf{2}) \to \mathbf{0}$.
 
 The same step works in each contractible type. For $x, y : A$ the path $K(x)^{-1} \bullet K(y)$ goes from $x$ to $y$. So a contractible type is a proposition in the sense of @def:idty-contractible: any two of its elements have a path between them.
 
@@ -34,7 +34,7 @@ Let $a : A$. Then $\mathrm{singl}(a)$ is contractible, with the center $(a, \mat
 We need $K : \prod_{w : \mathrm{singl}(a)} ((a, \mathrm{refl}_a) = w)$. By the elimination rule of Σ-types it is enough to give $K((x, p))$ for $x : A$ and $p : a = x$. We use based path induction (@thm:mltt-based-induction) with the motive $C(x, p) := ((a, \mathrm{refl}_a) = (x, p))$ and the case $\mathrm{refl}_{(a, \mathrm{refl}_a)} : C(a, \mathrm{refl}_a)$. The computation rule of based path induction gives $K((a, \mathrm{refl}_a)) \equiv \mathrm{refl}$. This is the path $h(a, x, p)$ of @eq:mltt-h, with based induction in place of J.
 :::
 
-The proof does not say that $p = \mathrm{refl}_a$. It moves the pair $(x, p)$ as a whole, with its end point. A loop $\ell : a = a$ gives the element $(a, \ell)$, and the path $K((a, \ell))$ has first component $\ell$, not $\mathrm{refl}_a$.
+The proof does not say that $p = \mathrm{refl}_a$. It moves the pair $(x, p)$ as a whole, with its end point. A loop $\ell : a = a$ gives the element $(a, \ell)$, and the path $\mathrm{ap}_{\mathrm{pr}_1}(K((a, \ell)))$ is equal to $\ell$, by based path induction on the path in the pair. It is not $\mathrm{refl}_a$ in general.
 
 ## Retracts
 

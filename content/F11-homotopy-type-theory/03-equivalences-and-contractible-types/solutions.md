@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:eqvt-adjoint
 1. Both sides have the type $f(g(f(x))) = f(x)$. The left side is $\mathrm{ap}_f(\eta(x))$ with $\eta(x) : g(f(x)) = x$, and the right side is $\varepsilon(f(x))$.
 2. Only $\varepsilon$ changes. The map $g$ and the homotopy $\eta$ stay the same.
-3. Take the data $(s, \eta, \varepsilon', \tau)$ of @ex:eqvt-swap, with $\varepsilon'(0_2) \equiv \mathrm{refl}$ and $\varepsilon'(1_2) \equiv \mathrm{refl}$. The center over $0_2$ is $(s(0_2), \varepsilon'(0_2)) \equiv (1_2, \mathrm{refl}_{0_2})$, and the center over $1_2$ is $(0_2, \mathrm{refl}_{1_2})$.
+3. Take the data $(s, \eta, \varepsilon', \tau)$ of @ex:eqvt-swap, with $\varepsilon'(0_{\mathbf{2}}) \equiv \mathrm{refl}$ and $\varepsilon'(1_{\mathbf{2}}) \equiv \mathrm{refl}$. The center over $0_{\mathbf{2}}$ is $(s(0_{\mathbf{2}}), \varepsilon'(0_{\mathbf{2}})) \equiv (1_{\mathbf{2}}, \mathrm{refl}_{0_{\mathbf{2}}})$, and the center over $1_{\mathbf{2}}$ is $(0_{\mathbf{2}}, \mathrm{refl}_{1_{\mathbf{2}}})$.
 4. The map $g$ and the homotopy $\varepsilon$ come from the centers only. For $\eta(x)$ we need a path from $g(f(x))$ to $x$. The center of the fiber over $f(x)$ has the first component $g(f(x))$, and the point $(x, \mathrm{refl}_{f(x)})$ has the first component $x$. One value of the contraction joins them, and $\mathrm{ap}_{\mathrm{pr}_1}$ gives the path.
 :::
 
@@ -76,7 +76,7 @@ Let $m : \mathbf{0} + A \to A$ be defined by $m(\mathrm{inl}(z)) :=$ the elimina
 :::
 
 ::: solution exr:eqvt-two-times
-Define $\varphi : \mathbf{2} \times A \to A + A$ by induction on pairs and then on $\mathbf{2}$, with $\varphi((0_2, a)) := \mathrm{inl}(a)$ and $\varphi((1_2, a)) := \mathrm{inr}(a)$. Define $\psi : A + A \to \mathbf{2} \times A$ by $\psi(\mathrm{inl}(a)) := (0_2, a)$ and $\psi(\mathrm{inr}(a)) := (1_2, a)$.
+Define $\varphi : \mathbf{2} \times A \to A + A$ by induction on pairs and then on $\mathbf{2}$, with $\varphi((0_{\mathbf{2}}, a)) := \mathrm{inl}(a)$ and $\varphi((1_{\mathbf{2}}, a)) := \mathrm{inr}(a)$. Define $\psi : A + A \to \mathbf{2} \times A$ by $\psi(\mathrm{inl}(a)) := (0_{\mathbf{2}}, a)$ and $\psi(\mathrm{inr}(a)) := (1_{\mathbf{2}}, a)$.
 
 For $\psi \circ \varphi \sim \mathrm{id}$ we use induction on the pair and on its first component. In both cases $\psi(\varphi((x, a))) \equiv (x, a)$, so the path is $\mathrm{refl}$. For $\varphi \circ \psi \sim \mathrm{id}$ we use case analysis on $\mathrm{inl}$ and $\mathrm{inr}$, and again both cases compute to $\mathrm{refl}$. Part 2 of @lem:eqvt-biinv-inverse gives $\mathbf{2} \times A \simeq A + A$.
 :::
@@ -124,9 +124,9 @@ The three pieces have the types $x = r(s(x))$, $r(s(x)) = r(s(y))$ and $r(s(y)) 
 :::
 
 ::: solution exr:eqvt-swap-not-id
-By @ex:eqvt-swap there are data $(s, \eta, \varepsilon', \tau) : \mathrm{isHAE}(s)$ with $\varepsilon'(0_2) \equiv \mathrm{refl}$ and $\varepsilon'(1_2) \equiv \mathrm{refl}$. Part 1 of @thm:eqvt-contractible-fibres makes $s$ a contractible map. The center over $0_2$ is $(1_2, \mathrm{refl}_{0_2})$, and the center over $1_2$ is $(0_2, \mathrm{refl}_{1_2})$.
+By @ex:eqvt-swap there are data $(s, \eta, \varepsilon', \tau) : \mathrm{isHAE}(s)$ with $\varepsilon'(0_{\mathbf{2}}) \equiv \mathrm{refl}$ and $\varepsilon'(1_{\mathbf{2}}) \equiv \mathrm{refl}$. Part 1 of @thm:eqvt-contractible-fibres makes $s$ a contractible map. The center over $0_{\mathbf{2}}$ is $(1_{\mathbf{2}}, \mathrm{refl}_{0_{\mathbf{2}}})$, and the center over $1_{\mathbf{2}}$ is $(0_{\mathbf{2}}, \mathrm{refl}_{1_{\mathbf{2}}})$.
 
-Let $H : s \sim \mathrm{id}_{\mathbf{2}}$. Then $H(0_2) : s(0_2) = 0_2$, and $s(0_2) \equiv 1_2$. So $H(0_2)^{-1} : 0_2 = 1_2$, and @prop:mltt-true-false turns it into an element of $\mathbf{0}$. The map $H \mapsto$ (this element) has the type $(s \sim \mathrm{id}_{\mathbf{2}}) \to \mathbf{0}$.
+Let $H : s \sim \mathrm{id}_{\mathbf{2}}$. Then $H(0_{\mathbf{2}}) : s(0_{\mathbf{2}}) = 0_{\mathbf{2}}$, and $s(0_{\mathbf{2}}) \equiv 1_{\mathbf{2}}$. So $H(0_{\mathbf{2}})^{-1} : 0_{\mathbf{2}} = 1_{\mathbf{2}}$, and @prop:mltt-true-false turns it into an element of $\mathbf{0}$. The map $H \mapsto$ (this element) has the type $(s \sim \mathrm{id}_{\mathbf{2}}) \to \mathbf{0}$.
 :::
 
 ::: solution exr:eqvt-two-of-six
@@ -152,17 +152,19 @@ The left side is $\sum_{a : A} (g(f(a)) = c)$. The right side has elements $((b,
 $$\Phi((a, \gamma)) := \bigl((f(a), \gamma), (a, \mathrm{refl}_{f(a)})\bigr), \qquad \Psi\bigl(((b, \beta), (a, \alpha))\bigr) := \bigl(a, \mathrm{ap}_g(\alpha) \bullet \beta\bigr).$$
 First, $\Psi(\Phi((a, \gamma))) \equiv (a, \mathrm{refl} \bullet \gamma)$, since $\mathrm{ap}_g(\mathrm{refl}) \equiv \mathrm{refl}$. The left unit path $\mathrm{lu}_\gamma : \mathrm{refl} \bullet \gamma = \gamma$ of @exr:pths-left-unit, moved by $\mathrm{ap}$ of $t \mapsto (a, t)$, gives $\Psi \circ \Phi \sim \mathrm{id}$.
 
-Second, $\Phi(\Psi(((b, \beta), (a, \alpha)))) \equiv ((f(a), \mathrm{ap}_g(\alpha) \bullet \beta), (a, \mathrm{refl}))$. We need a path to $((b, \beta), (a, \alpha))$. The end $b$ of $\alpha$ is free, and $\beta$ depends on $b$, so we use based path induction on $\alpha$ for all $\beta$ at once. For $\alpha \equiv \mathrm{refl}_{f(a)}$ and $b \equiv f(a)$ the two sides are $((f(a), \mathrm{refl} \bullet \beta), (a, \mathrm{refl}))$ and $((f(a), \beta), (a, \mathrm{refl}))$. The path is $\mathrm{ap}$ of $t \mapsto ((f(a), t), (a, \mathrm{refl}))$ on $\mathrm{lu}_\beta$. So $\Phi \circ \Psi \sim \mathrm{id}$, and part 2 of @lem:eqvt-biinv-inverse gives the equivalence.
+Second,
+$$\Phi(\Psi(((b, \beta), (a, \alpha)))) \equiv \bigl((f(a), \mathrm{ap}_g(\alpha) \bullet \beta), (a, \mathrm{refl})\bigr).$$
+We need a path to $((b, \beta), (a, \alpha))$. The end $b$ of $\alpha$ is free, and $\beta$ depends on $b$, so we use based path induction on $\alpha$ for all $\beta$ at once. For $\alpha \equiv \mathrm{refl}_{f(a)}$ and $b \equiv f(a)$ the two sides are $((f(a), \mathrm{refl} \bullet \beta), (a, \mathrm{refl}))$ and $((f(a), \beta), (a, \mathrm{refl}))$. The path is $\mathrm{ap}$ of $t \mapsto ((f(a), t), (a, \mathrm{refl}))$ on $\mathrm{lu}_\beta$. So $\Phi \circ \Psi \sim \mathrm{id}$, and part 2 of @lem:eqvt-biinv-inverse gives the equivalence.
 :::
 
 ::: solution exr:eqvt-total-counterexample
-Define $\varphi : \sum_{x : \mathbf{2}} P(x) \to \sum_{x : \mathbf{2}} Q(x)$ by induction on pairs and case analysis on $x$. Put $\varphi((0_2, u)) := (1_2, \star)$, and in the case $(1_2, u)$ apply the eliminator of $\mathbf{0}$ to $u$. Define $\psi$ in the same way, with $\psi((1_2, v)) := (0_2, \star)$ and the eliminator of $\mathbf{0}$ in the case $(0_2, v)$.
+Define $\varphi : \sum_{x : \mathbf{2}} P(x) \to \sum_{x : \mathbf{2}} Q(x)$ by induction on pairs and case analysis on $x$. Put $\varphi((0_{\mathbf{2}}, u)) := (1_{\mathbf{2}}, \star)$, and in the case $(1_{\mathbf{2}}, u)$ apply the eliminator of $\mathbf{0}$ to $u$. Define $\psi$ in the same way, with $\psi((1_{\mathbf{2}}, v)) := (0_{\mathbf{2}}, \star)$ and the eliminator of $\mathbf{0}$ in the case $(0_{\mathbf{2}}, v)$.
 
-Then $\psi(\varphi((0_2, u))) \equiv (0_2, \star)$, and a path to $(0_2, u)$ comes from induction on $u : \mathbf{1}$. The case $(1_2, u)$ is empty. In the same way $\varphi(\psi((1_2, v))) = (1_2, v)$ by induction on $v$. Part 2 of @lem:eqvt-biinv-inverse gives the equivalence.
+Then $\psi(\varphi((0_{\mathbf{2}}, u))) \equiv (0_{\mathbf{2}}, \star)$, and a path to $(0_{\mathbf{2}}, u)$ comes from induction on $u : \mathbf{1}$. The case $(1_{\mathbf{2}}, u)$ is empty. In the same way $\varphi(\psi((1_{\mathbf{2}}, v))) = (1_{\mathbf{2}}, v)$ by induction on $v$. Part 2 of @lem:eqvt-biinv-inverse gives the equivalence.
 
-For $k : \prod_{x : \mathbf{2}} (P(x) \to Q(x))$ we have $k(0_2, \star) : Q(0_2) \equiv \mathbf{0}$. So $k \mapsto k(0_2, \star)$ is a map to $\mathbf{0}$.
+For $k : \prod_{x : \mathbf{2}} (P(x) \to Q(x))$ we have $k(0_{\mathbf{2}}, \star) : Q(0_{\mathbf{2}}) \equiv \mathbf{0}$. So $k \mapsto k(0_{\mathbf{2}}, \star)$ is a map to $\mathbf{0}$.
 
-@thm:eqvt-total starts from a family of maps $g$ and is about the map $\mathrm{tot}(g)$, which keeps the first component. The equivalence $\varphi$ moves $0_2$ to $1_2$, so it is not $\mathrm{tot}(g)$ for any $g$. No family of maps exists at all, so the hypothesis of part 2 cannot hold.
+@thm:eqvt-total starts from a family of maps $g$ and is about the map $\mathrm{tot}(g)$, which keeps the first component. The equivalence $\varphi$ moves $0_{\mathbf{2}}$ to $1_{\mathbf{2}}$, so it is not $\mathrm{tot}(g)$ for any $g$. No family of maps exists at all, so the hypothesis of part 2 cannot hold.
 :::
 
 ::: solution exr:eqvt-qinv-id

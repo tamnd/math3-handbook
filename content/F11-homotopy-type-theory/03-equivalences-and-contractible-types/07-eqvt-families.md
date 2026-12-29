@@ -11,10 +11,10 @@ $$\mathrm{tot}(g) : \sum_{x : A} P(x) \to \sum_{x : A} Q(x), \qquad \mathrm{tot}
 It keeps the point $x$ of the base and applies $g_x$ in the column above it, as @fig:eqvt-total shows. The family $g$ is a **fiberwise equivalence** if each $g_x$ is an equivalence.
 
 ::: figure fig:eqvt-total {fig=f11-eqvt-total width=0.85}
-A family of maps over a base with three points. Above each point $x$ of the base stand the column $P(x)$ on the left and the column $Q(x)$ on the right. The arrows between them draw the map $g_x$, and together they form the map $\mathrm{tot}(g)$ of the total spaces. The fiber of $\mathrm{tot}(g)$ over the point $(1, 0)$ is marked. It has two points, as the fiber of $g_1$ over $0$ has.
+A family of maps over a base with three points. Above each point $x$ of the base stand the column $P(x)$ on the left and the column $Q(x)$ on the right. The arrows between them draw the map $g_x$, and together they form the map $\mathrm{tot}(g)$ of the total spaces. The fiber of $\mathrm{tot}(g)$ over the point $(1, 0)$, the lowest point of the column $Q(1)$, is marked. It has two points, as the fiber of $g_1$ over $0$ has.
 :::
 
-For finite sets the picture says that $\mathrm{tot}(g)$ is a bijection exactly when each $g_x$ is one. Take $A := \mathbf{2}$, $P(0_2) := Q(0_2) := \mathrm{Fin}(2)$, $P(1_2) := Q(1_2) := \mathrm{Fin}(1)$, the swap as $g_{0_2}$ and the identity as $g_{1_2}$. Then $\mathrm{tot}(g)$ exchanges $(0_2, 0)$ and $(0_2, 1)$ and fixes $(1_2, 0)$. The fiber of $\mathrm{tot}(g)$ over a point $(x, v)$ consists of pairs with first component $x$, so it is a copy of the fiber of $g_x$ over $v$. The next lemma proves this in type theory.
+For finite sets the picture says that $\mathrm{tot}(g)$ is a bijection exactly when each $g_x$ is one. Take $A := \mathbf{2}$, $P(0_{\mathbf{2}}) := Q(0_{\mathbf{2}}) := \mathrm{Fin}(2)$, $P(1_{\mathbf{2}}) := Q(1_{\mathbf{2}}) := \mathrm{Fin}(1)$, the swap as $g_{0_{\mathbf{2}}}$ and the identity as $g_{1_{\mathbf{2}}}$. Then $\mathrm{tot}(g)$ exchanges $(0_{\mathbf{2}}, 0)$ and $(0_{\mathbf{2}}, 1)$ and fixes $(1_{\mathbf{2}}, 0)$. The fiber of $\mathrm{tot}(g)$ over a point $(x, v)$ consists of pairs with first component $x$, so it is a copy of the fiber of $g_x$ over $v$. The next lemma proves this in type theory.
 
 ::: lemma lem:eqvt-fibres-agree (The fibers of a total map) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 Let $g : \prod_{x : A} (P(x) \to Q(x))$, $x : A$ and $v : Q(x)$. Then $\mathrm{fib}_{\mathrm{tot}(g)}((x, v)) \simeq \mathrm{fib}_{g_x}(v)$, by maps $\psi$ and $\varphi$ that send $((x, u), \mathrm{refl})$ and $(u, \mathrm{refl})$ to each other.
@@ -44,9 +44,9 @@ Let $g : \prod_{x : A} (P(x) \to Q(x))$.
 ::: proof
 Both parts go through contractible fibers, by the cycle of @sec:eqvt-adjoint.
 
-Part 1. Each $g_x$ is a contractible map. Let $w : \sum_{x : A} Q(x)$, and by Σ-elimination let $w \equiv (x, v)$. The fiber $\mathrm{fib}_{g_x}(v)$ is contractible. By @lem:eqvt-fibres-agree the fiber $\mathrm{fib}_{\mathrm{tot}(g)}((x, v))$ is a retract of it, with $s := \varphi$, $r := \psi$ and the second homotopy of the lemma. So it is contractible by @prop:eqvt-retract-contractible. Hence $\mathrm{tot}(g)$ is a contractible map, and part 2 of @thm:eqvt-contractible-fibres makes it bi-invertible.
+Part 1. Each $g_x$ is a contractible map. Let $w : \sum_{x : A} Q(x)$, and by Σ-elimination let $w \equiv (x, v)$. The fiber $\mathrm{fib}_{g_x}(v)$ is contractible. By @lem:eqvt-fibres-agree the fiber $\mathrm{fib}_{\mathrm{tot}(g)}((x, v))$ is a retract of it, with $s := \psi$, $r := \varphi$ and the second homotopy of the lemma. So it is contractible by @prop:eqvt-retract-contractible. Hence $\mathrm{tot}(g)$ is a contractible map, and part 2 of @thm:eqvt-contractible-fibres makes it bi-invertible.
 
-Part 2. Now $\mathrm{tot}(g)$ is a contractible map. Let $x : A$ and $v : Q(x)$. The fiber $\mathrm{fib}_{g_x}(v)$ is a retract of the contractible type $\mathrm{fib}_{\mathrm{tot}(g)}((x, v))$, with $s := \psi$, $r := \varphi$ and the first homotopy of the lemma. So it is contractible. Hence $g_x$ is a contractible map, and so it is bi-invertible.
+Part 2. Now $\mathrm{tot}(g)$ is a contractible map. Let $x : A$ and $v : Q(x)$. The fiber $\mathrm{fib}_{g_x}(v)$ is a retract of the contractible type $\mathrm{fib}_{\mathrm{tot}(g)}((x, v))$, with $s := \varphi$, $r := \psi$ and the first homotopy of the lemma. So it is contractible. Hence $g_x$ is a contractible map, and so it is bi-invertible.
 :::
 
 The theorem needs a family of maps over the identity of $A$. Two families can have equivalent total spaces and still have no family of maps between them at all. @exr:eqvt-total-counterexample gives such a pair over $\mathbf{2}$.
@@ -55,7 +55,7 @@ The theorem needs a family of maps over the identity of $A$. Two families can ha
 
 Fix $a : A$, a family $B : A \to \mathcal{U}$ and an element $b : B(a)$. Transport of $b$ gives a canonical family of maps
 $$\kappa : \prod_{x : A} \bigl((a = x) \to B(x)\bigr), \qquad \kappa_x(p) := \mathrm{transport}^B(p, b).$$
-It sends $\mathrm{refl}_a$ to $b$ by a judgement. A *family of maps that sends $\mathrm{refl}$ to $b$* is a pair of a family $h : \prod_{x : A} ((a = x) \to B(x))$ and a path $h_a(\mathrm{refl}_a) = b$. Each such pair agrees with $\kappa$ up to a homotopy: for $p : a = x$ we get $h_x(p) = \kappa_x(p)$ by based path induction on $p$, and in the case $p \equiv \mathrm{refl}_a$ the given path $h_a(\mathrm{refl}_a) = b \equiv \kappa_a(\mathrm{refl}_a)$ proves it.
+It sends $\mathrm{refl}_a$ to $b$ by a judgement. A *family of maps that sends $\mathrm{refl}$ to $b$* is a pair of a family $h : \prod_{x : A} ((a = x) \to B(x))$ and a path $h_a(\mathrm{refl}_a) = b$. Each such pair agrees with $\kappa$ up to a homotopy. For $p : a = x$ we get $h_x(p) = \kappa_x(p)$ by based path induction on $p$. In the case $p \equiv \mathrm{refl}_a$ the given path $h_a(\mathrm{refl}_a) = b \equiv \kappa_a(\mathrm{refl}_a)$ proves it.
 
 ::: theorem thm:eqvt-fundamental-identity (Fundamental theorem of identity types) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 Let $a : A$, $B : A \to \mathcal{U}$ and $b : B(a)$. Each of the following three statements gives the other two.
@@ -82,11 +82,11 @@ Then $\mathrm{ap}$ of $q \mapsto \mathrm{transport}^{\hat C}(q, c)$ on $\ell$ is
 :::
 
 ::: example ex:eqvt-nat-codes (The codes of the natural numbers again)
-Chapter 2 proved $(m = n) \simeq \mathrm{code}(m, n)$ with the encode-decode method of @lem:pths-encode-decode (@prop:pths-nat-codes). That proof defines $\mathrm{decode}$ and proves (E1) and (E2). Here we fix $m$ and use statement 2 with $B := \mathrm{code}(m, -)$ and $b := r(m)$. Then $\kappa_n(p) \equiv \mathrm{encode}_m(n, p)$, and the theorem makes each $\mathrm{encode}_m(n, -)$ an equivalence. We only need to contract $\sum_{n : \mathbb{N}} \mathrm{code}(m, n)$, by induction on $m$.
+Chapter 2 proved $(m = n) \simeq \mathrm{code}(m, n)$ with the encode-decode method of @lem:pths-encode-decode (@prop:pths-nat-codes). That proof defines $\mathrm{decode}$ and proves (E1) and (E2). Here we fix $m$ and use statement 2 with $B := \mathrm{code}(m, -)$ and $b := r(m)$. Then $\kappa_n(p) \equiv \mathrm{encode}_m(n, p)$, and the theorem makes each $\mathrm{encode}_m(n, -)$ an equivalence. We only need to contract $\sum_{n : \mathbb{N}} \mathrm{code}(m, n)$ with the center $(m, r(m))$, by induction on $m$.
 
 For $m \equiv 0$, the center is $(0, \star)$. For $(n, c)$ we use induction on $n$. If $n \equiv 0$, then $c : \mathbf{1}$, and by induction on $c$ we take $c \equiv \star$ and use $\mathrm{refl}$. If $n \equiv \mathrm{succ}(n')$, then $c : \mathbf{0}$, and the eliminator of $\mathbf{0}$ gives the path.
 
-For $m \equiv \mathrm{succ}(m')$, the type $\sum_{n} \mathrm{code}(\mathrm{succ}(m'), n)$ is a retract of $\sum_{n} \mathrm{code}(m', n)$. Put $r((n, c)) := (\mathrm{succ}(n), c)$, which is well typed since $\mathrm{code}(\mathrm{succ}(m'), \mathrm{succ}(n)) \equiv \mathrm{code}(m', n)$. Define $s$ by cases on the first component: $s((0, c))$ comes from the eliminator of $\mathbf{0}$, and $s((\mathrm{succ}(n), c)) := (n, c)$. Then $r(s((\mathrm{succ}(n), c))) \equiv (\mathrm{succ}(n), c)$, and the case $0$ is empty. By the induction hypothesis and @prop:eqvt-retract-contractible the type is contractible, with the center $(\mathrm{succ}(m'), r(m'))$.
+For $m \equiv \mathrm{succ}(m')$, the type $\sum_{n} \mathrm{code}(\mathrm{succ}(m'), n)$ is a retract of $\sum_{n} \mathrm{code}(m', n)$. Put $\rho((n, c)) := (\mathrm{succ}(n), c)$, which is well typed since $\mathrm{code}(\mathrm{succ}(m'), \mathrm{succ}(n)) \equiv \mathrm{code}(m', n)$. Define $\sigma$ by cases on the first component: $\sigma((0, c))$ comes from the eliminator of $\mathbf{0}$, and $\sigma((\mathrm{succ}(n), c)) := (n, c)$. Then $\rho(\sigma((\mathrm{succ}(n), c))) \equiv (\mathrm{succ}(n), c)$, and the case $0$ is empty. By the induction hypothesis and @prop:eqvt-retract-contractible the type is contractible, with the center $(\mathrm{succ}(m'), r(m'))$.
 
 The two proofs use the same family and the same center. This proof needs no $\mathrm{decode}$, because the theorem makes the inverse from the contraction.
 :::

@@ -9,9 +9,9 @@ title: Summary
 - Half adjoint equivalences have contractible fibers, and contractible maps are bi-invertible (@thm:eqvt-contractible-fibres). So the three definitions give each other. That they are equivalent types waits for Chapter 4.
 - Equivalences satisfy two out of three (@prop:eqvt-two-of-three), act on $\Sigma$ in the base and on $+$ (@prop:eqvt-type-formers), and act on path types (@thm:eqvt-ap-equivalence). On $\Pi$ in the base they give only pointwise paths without function extensionality.
 - A family of maps consists of equivalences exactly when its total map is an equivalence (@thm:eqvt-total).
-- A family over $A$ with a point over $a$ has a contractible total space exactly when the maps from $a = x$ are equivalences, and exactly when it has based path induction up to a path (@thm:eqvt-fundamental-identity).
+- A family over $A$ with a point over $a$ has a contractible total space exactly when the maps from $a = x$ are equivalences. It is contractible also exactly when the family has based path induction up to a path (@thm:eqvt-fundamental-identity).
 - A square is a pullback square exactly when its maps on fibers are equivalences (@prop:eqvt-pullback-fibres), and pullback squares paste (@prop:eqvt-pullback-paste).
-- No statement and no proof of this chapter uses function extensionality or univalence.
+- No proof of this chapter uses function extensionality or univalence without saying so. Function extensionality occurs only as a named hypothesis, in the last part of @prop:eqvt-type-formers and in @exr:eqvt-qinv-id.
 
 ## Symbols
 

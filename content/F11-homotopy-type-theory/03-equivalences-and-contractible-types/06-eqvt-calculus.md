@@ -28,6 +28,8 @@ $$\mathrm{ap}_{f'}\bigl(\eta_g(f(x))\bigr) \bullet \eta_f(x) : f'(g'(g(f(x)))) =
 For $c : C$ the path $\varepsilon_f(g'(c))$ goes from $f(f'(g'(c)))$ to $g'(c)$. So
 $$\mathrm{ap}_{g}\bigl(\varepsilon_f(g'(c))\bigr) \bullet \varepsilon_g(c) : g(f(f'(g'(c)))) = c.$$
 
+We leave out the brackets in a concatenation of three paths and read it from the left. By $\mathrm{assoc}$ the other choice gives an equal path.
+
 Part 2. Here $g$ and $g \circ f$ are equivalences, and $h := k \circ g : B \to A$. First, $h(f(x)) \equiv k(g(f(x)))$, and $\eta_k(x)$ is a path from it to $x$. Second, for $b : B$ we need $f(h(b)) = b$. We go up into $C$ with $g'$ and come back:
 $$\eta_g(f(h(b)))^{-1} \bullet \mathrm{ap}_{g'}\bigl(\varepsilon_k(g(b))\bigr) \bullet \eta_g(b).$$
 The first path goes from $f(h(b))$ to $g'(g(f(h(b))))$, and $g(f(h(b))) \equiv (g \circ f)(k(g(b)))$. The second path goes from there to $g'(g(b))$, since $\varepsilon_k(g(b)) : (g \circ f)(k(g(b))) = g(b)$. The third path goes from $g'(g(b))$ to $b$.
@@ -80,7 +82,7 @@ Part 3 does not say that $\Phi$ is an equivalence. It gives, for each $s$, a hom
 
 ## Equivalences act on paths
 
-For the swap $s$ of $\mathbf{2}$, the map $\mathrm{ap}_s$ sends paths $0_2 = 1_2$ to paths $1_2 = 0_2$. Both types are empty, by @prop:mltt-true-false, so here $\mathrm{ap}_s$ is an equivalence for a trivial reason. In general an equivalence preserves the type of paths between any two points.
+For the swap $s$ of $\mathbf{2}$, the map $\mathrm{ap}_s$ sends paths $0_{\mathbf{2}} = 1_{\mathbf{2}}$ to paths $1_{\mathbf{2}} = 0_{\mathbf{2}}$. Both types are empty, by @prop:mltt-true-false, so here $\mathrm{ap}_s$ is an equivalence for a trivial reason. In general an equivalence preserves the type of paths between any two points.
 
 ::: theorem thm:eqvt-ap-equivalence (Equivalences act on paths) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 Let $e : A \to B$ be an equivalence and $x, y : A$. Then $\mathrm{ap}_e : (x = y) \to (e(x) = e(y))$ is an equivalence.

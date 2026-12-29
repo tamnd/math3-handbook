@@ -45,7 +45,7 @@ with an explicit pair of maps and two homotopies.
 :::
 
 ::: exercise exr:eqvt-total-counterexample {level=2}
-Define $P, Q : \mathbf{2} \to \mathcal{U}$ by $P(0_2) := \mathbf{1}$, $P(1_2) := \mathbf{0}$, $Q(0_2) := \mathbf{0}$ and $Q(1_2) := \mathbf{1}$. Prove $\sum_{x : \mathbf{2}} P(x) \simeq \sum_{x : \mathbf{2}} Q(x)$. Then give a map from $\prod_{x : \mathbf{2}} (P(x) \to Q(x))$ to $\mathbf{0}$. Which hypothesis of @thm:eqvt-total fails for the equivalence of total spaces?
+Define $P, Q : \mathbf{2} \to \mathcal{U}$ by $P(0_{\mathbf{2}}) := \mathbf{1}$, $P(1_{\mathbf{2}}) := \mathbf{0}$, $Q(0_{\mathbf{2}}) := \mathbf{0}$ and $Q(1_{\mathbf{2}}) := \mathbf{1}$. Prove $\sum_{x : \mathbf{2}} P(x) \simeq \sum_{x : \mathbf{2}} Q(x)$. Then give a map from $\prod_{x : \mathbf{2}} (P(x) \to Q(x))$ to $\mathbf{0}$. Which hypothesis of @thm:eqvt-total fails for the equivalence of total spaces?
 :::
 
 ::: exercise exr:eqvt-qinv-id {level=2}

@@ -25,7 +25,7 @@ The finite sets of the Go package of this chapter are a model in which every map
 
 ::: check chk:eqvt-opening
 
-1. In which group of @fig:eqvt-letters do the digits 0, 4 and 8 fall, drawn with lines in the same way? Count the holes.
+1. In which group of @fig:eqvt-letters do the digits 0, 4 and 8 fall, drawn with lines in the same way? Draw the 4 with a closed top. Count the holes.
 2. For $f := \mathrm{id}_A$ and $g := \mathrm{id}_A$, what is the type of $\eta$? Why is $\lambda x.\, \mathrm{refl}_x$ an element of it?
 3. A bijection $f$ of finite sets has inverses $g$ and $g'$. Why is $g = g'$?
 :::
