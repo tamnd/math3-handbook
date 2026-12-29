@@ -2045,6 +2045,69 @@
     vi: định lý phần bù của Crapo
   home: D13/06-mobius-functions-of-lattices/06-mfl-crapo
   prerequisites: [lattice-complement, mobius-function-poset]
+- id: reduced-euler-characteristic
+  term:
+    en: reduced Euler characteristic
+    vi: đặc trưng Euler rút gọn
+  forms:
+    en: [reduced Euler characteristics]
+    vi: [các đặc trưng Euler rút gọn]
+  home: D13/07-order-complexes/02-ocx-complexes
+  prerequisites: [finite-set, power-set]
+- id: order-complex
+  term:
+    en: order complex
+    vi: phức thứ tự
+  forms:
+    en: [order complexes]
+    vi: [các phức thứ tự]
+  home: D13/07-order-complexes/03-ocx-hall
+  prerequisites: [poset-chain, reduced-euler-characteristic]
+- id: face-poset
+  term:
+    en: face poset
+    vi: tập sắp thứ tự các mặt
+  forms:
+    en: [face posets]
+    vi: [các tập sắp thứ tự các mặt]
+  home: D13/07-order-complexes/04-ocx-faces
+  prerequisites: [order-complex]
+- id: dismantlable-poset
+  term:
+    en: dismantlable poset
+    vi: tập sắp thứ tự tháo dỡ được
+  forms:
+    en: [dismantlable posets]
+    vi: [các tập sắp thứ tự tháo dỡ được]
+  home: D13/07-order-complexes/05-ocx-dismantling
+  prerequisites: [order-complex, partial-order]
+- id: shellable-complex
+  term:
+    en: shellable complex
+    vi: phức bóc vỏ được
+  forms:
+    en: [shellable complexes]
+    vi: [các phức bóc vỏ được]
+  home: D13/07-order-complexes/06-ocx-shellable
+  prerequisites: [reduced-euler-characteristic]
+- id: el-labelling
+  term:
+    en: EL-labelling
+    vi: cách gán nhãn EL
+  forms:
+    en: [EL-labellings]
+    vi: [các cách gán nhãn EL]
+  home: D13/07-order-complexes/07-ocx-labels
+  prerequisites: [graded-poset, shellable-complex, order-complex]
+- id: falling-chain
+  term:
+    en: falling chain
+    vi: xích giảm
+  forms:
+    en: [falling chains]
+    vi: [các xích giảm]
+  home: D13/07-order-complexes/07-ocx-labels
+  prerequisites: [el-labelling, poset-chain]
 - id: incidence-algebra
   term:
     en: incidence algebra
@@ -8208,3 +8271,169 @@
     vi: [các bộ lọc Bloom]
   home: D15/03-randomized-hashing/06-hash-bloom
   prerequisites: [hash-function, false-positive]
+- id: matroid-loop
+  term:
+    en: loop of a matroid
+    vi: phần tử khuyên của matroid
+  forms:
+    en: [loops of a matroid]
+    vi: [các phần tử khuyên của matroid]
+  home: D13/08-matroid-axioms/04-mtd-circuits
+  prerequisites: [matroid, matroid-circuit]
+  mathlib: Matroid.IsLoop
+- id: fundamental-circuit
+  term:
+    en: fundamental circuit
+    vi: mạch cơ bản
+  forms:
+    en: [fundamental circuits]
+    vi: [các mạch cơ bản]
+  home: D13/08-matroid-axioms/04-mtd-circuits
+  prerequisites: [matroid-base, matroid-circuit]
+  mathlib: Matroid.fundCircuit
+- id: matroid-closure
+  term:
+    en: closure in a matroid
+    vi: bao đóng trong matroid
+  forms:
+    en: [closure of a set in a matroid]
+    vi: [bao đóng của một tập trong matroid]
+  home: D13/08-matroid-axioms/05-mtd-closure
+  prerequisites: [matroid-rank-function, span]
+  mathlib: Matroid.closure
+- id: matroid-flat
+  term:
+    en: flat of a matroid
+    vi: phẳng của matroid
+  forms:
+    en: [flat, flats, flats of a matroid]
+    vi: [phẳng, các phẳng, các phẳng của matroid]
+  home: D13/08-matroid-axioms/05-mtd-closure
+  prerequisites: [matroid-closure]
+  mathlib: Matroid.IsFlat
+- id: matroid-hyperplane
+  term:
+    en: hyperplane of a matroid
+    vi: siêu phẳng của matroid
+  forms:
+    en: [hyperplanes of a matroid]
+    vi: [các siêu phẳng của matroid]
+  home: D13/08-matroid-axioms/05-mtd-closure
+  prerequisites: [matroid-flat, matroid-rank-function]
+- id: transversal-matroid
+  term:
+    en: transversal matroid
+    vi: matroid hoành
+  forms:
+    en: [transversal matroids, partial transversal, partial transversals]
+    vi: [các matroid hoành]
+  home: D13/08-matroid-axioms/07-mtd-transversals
+  prerequisites: [matroid, matching, bipartite-graph]
+- id: uniform-matroid
+  term:
+    en: uniform matroid
+    vi: matroid đều
+  forms:
+    en: [uniform matroids]
+    vi: [các matroid đều]
+  home: D13/08-matroid-axioms/08-mtd-small
+  prerequisites: [matroid]
+- id: fano-matroid
+  term:
+    en: Fano matroid
+    vi: matroid Fano
+  forms:
+    en: [non-Fano matroid]
+    vi: [matroid không Fano]
+  home: D13/08-matroid-axioms/08-mtd-small
+  prerequisites: [matroid, fano-plane, span]
+- id: vamos-matroid
+  term:
+    en: Vámos matroid
+    vi: matroid Vámos
+  forms:
+    en: [matroid of Vámos]
+    vi: [matroid của Vámos]
+  home: D13/08-matroid-axioms/08-mtd-small
+  prerequisites: [matroid, matroid-circuit]
+- id: simple-matroid
+  term:
+    en: simple matroid
+    vi: matroid đơn
+  forms:
+    en: [simple matroids]
+    vi: [các matroid đơn]
+  home: D13/08-matroid-axioms/08-mtd-small
+  prerequisites: [matroid-loop]
+- id: lattice-of-flats
+  term:
+    en: lattice of flats
+    vi: dàn các phẳng
+  forms:
+    en: [lattices of flats]
+    vi: [các dàn các phẳng]
+  home: D13/09-geometric-lattices/02-glt-flats
+  prerequisites: [matroid-flat, lattice-order]
+- id: geometric-lattice
+  term:
+    en: geometric lattice
+    vi: dàn hình học
+  forms:
+    en: [geometric lattices]
+    vi: [các dàn hình học]
+  home: D13/09-geometric-lattices/02-glt-flats
+  prerequisites: [atomistic-lattice, semimodular-lattice]
+- id: bond-lattice
+  term:
+    en: bond lattice
+    vi: dàn lát cắt
+  forms:
+    en: [bond lattices]
+    vi: [các dàn lát cắt]
+  home: D13/09-geometric-lattices/03-glt-examples
+  prerequisites: [partition-lattice, connected-component]
+- id: characteristic-polynomial-of-matroid
+  term:
+    en: characteristic polynomial of a matroid
+    vi: đa thức đặc trưng của matroid
+  forms:
+    en: [characteristic polynomials of matroids]
+    vi: [các đa thức đặc trưng của matroid]
+  home: D13/09-geometric-lattices/04-glt-characteristic
+  prerequisites: [lattice-of-flats, mobius-function-poset]
+- id: whitney-numbers-of-lattice
+  term:
+    en: Whitney numbers of a lattice
+    vi: các số Whitney của dàn
+  forms:
+    en: [Whitney numbers]
+    vi: [các số Whitney]
+  home: D13/09-geometric-lattices/04-glt-characteristic
+  prerequisites: [geometric-lattice, mobius-function-poset]
+- id: broken-circuit
+  term:
+    en: broken circuit
+    vi: mạch khuyết
+  forms:
+    en: [broken circuits]
+    vi: [các mạch khuyết]
+  home: D13/09-geometric-lattices/05-glt-broken-circuits
+  prerequisites: [matroid-circuit]
+- id: modular-flat
+  term:
+    en: modular flat
+    vi: phẳng môđula
+  forms:
+    en: [modular flats]
+    vi: [các phẳng môđula]
+  home: D13/09-geometric-lattices/06-glt-modular-flats
+  prerequisites: [lattice-of-flats, modular-lattice]
+- id: supersolvable-lattice
+  term:
+    en: supersolvable lattice
+    vi: dàn siêu giải được
+  forms:
+    en: [supersolvable lattices]
+    vi: [các dàn siêu giải được]
+  home: D13/09-geometric-lattices/06-glt-modular-flats
+  prerequisites: [modular-flat, geometric-lattice]
