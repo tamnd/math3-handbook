@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D9-boolean-functions/01-fourier-expansion/solutions.md
-source_hash: "72582590"
+source_hash: "8cc99996"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Mỗi số hạng chứa một đặc trưng, trên tập $T$ cùng với tọa 
 ::: solution exr:wcub-majority-nine
 Dòng `w := walsh.Weights(walsh.Coefficients(walsh.Values(9, walsh.Majority(9))))` cho các trọng lượng chẵn bằng $0$ và
 
-$$ W^1 = \tfrac{11025}{16384} \approx 0.6729 , \quad W^3 = \tfrac{525}{4096} \approx 0.1282 , \quad W^5 = \tfrac{567}{8192} \approx 0.0692 , \quad W^7 = \tfrac{225}{4096} \approx 0.0549 , \quad W^9 = \tfrac{1225}{16384} \approx 0.0748 . $$
+$$ \begin{aligned} W^1 &= \tfrac{11025}{16384} \approx 0.6729 , & W^3 &= \tfrac{525}{4096} \approx 0.1282 , & W^5 &= \tfrac{567}{8192} \approx 0.0692 , \\ W^7 &= \tfrac{225}{4096} \approx 0.0549 , & W^9 &= \tfrac{1225}{16384} \approx 0.0748 . \end{aligned} $$
 
 Phép thử `TestMajorityNine` kiểm tra các giá trị này. Trọng lượng $W^1 \approx 0.6729$ lớn hơn $2 / \pi \approx 0.6366$, và hơn không đến $0.04$.
 :::

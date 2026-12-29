@@ -1,0 +1,3 @@
+# The labels of figs/P6/p6-hjb-viscosity.py in Vietnamese.
+alt:
+  p6-hjb-viscosity: "Hai khung theo x từ -1 đến 1. Khung thứ nhất vẽ một đường nét đậm hình mái nhà đi lên từ 0 tại -1 tới đỉnh 1 tại 0 rồi hạ xuống 0 tại 1, và ba parabol mảnh quay bề lõm lên trên, đi qua đỉnh với các độ nghiêng khác nhau và ở phía trên đường hình mái nhà. Khung thứ hai vẽ một đường nét đậm hình chữ V hạ từ 0 tại -1 xuống điểm thấp nhất -1 tại 0 rồi đi lên tới 0 tại 1, và một parabol mảnh quay bề lõm xuống dưới, đi qua điểm thấp nhất và ở phía dưới hình chữ V."

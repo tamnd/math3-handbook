@@ -1,0 +1,12 @@
+key: benjaminikalaischramm1999
+type: article
+authors: [Itai Benjamini, Gil Kalai, Oded Schramm]
+title: Noise sensitivity of Boolean functions and applications to percolation
+journal: Publications Mathématiques de l'IHÉS
+volume: 90
+year: 1999
+pages: 5-43
+doi: 10.1007/BF02698830
+arxiv: math/9811157
+open: true
+note: Introduces noise sensitive and noise stable sequences of Boolean functions, and conjectures that the majority is the least stable halfspace.

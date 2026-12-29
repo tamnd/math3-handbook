@@ -1,0 +1,12 @@
+key: rubinstein1995
+type: article
+authors: [David Rubinstein]
+title: Sensitivity vs. block sensitivity of Boolean functions
+journal: Combinatorica
+volume: 15
+number: 2
+year: 1995
+pages: 297-299
+doi: 10.1007/bf01200762
+open: false
+note: Gives a Boolean function whose block sensitivity is about half the square of its sensitivity.
