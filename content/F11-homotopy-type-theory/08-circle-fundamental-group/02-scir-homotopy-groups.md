@@ -30,13 +30,14 @@ Let $(A, a)$ be a pointed type.
 1. For a pointed type $B = (X, x)$, the set $\pi_1(B)$ is a group with the product $\lvert p \rvert_0 \cdot \lvert q \rvert_0 = \lvert p \bullet q \rvert_0$, the unit $\lvert \mathrm{refl}_x \rvert_0$ and the inverse $\lvert p \rvert_0^{-1} = \lvert p^{-1} \rvert_0$.
 2. For $n \ge 1$, the path $\lambda_{n-1}(A, a)$ carries this group structure from $\pi_1(\Omega^{n-1}(A, a))$ to $\pi_n(A, a)$. For a numeral $n$ the two groups are the same.
 3. For $n \ge 2$ the group $\pi_n(A, a)$ is commutative.
-4. A pointed map $(f, f_0) : (A, a) \to (B, b)$ gives a homomorphism $\pi_1(f) : \pi_1(A, a) \to \pi_1(B, b)$ with $\pi_1(f)(\lvert q \rvert_0) = \lvert \Omega(f)(q) \rvert_0$. The identity map gives the identity.
+4. A pointed map $(f, f_0) : (A, a) \to (B, b)$ gives a homomorphism $\pi_1(f) : \pi_1(A, a) \to \pi_1(B, b)$ with $\pi_1(f)(\lvert q \rvert_0) = \lvert \Omega(f)(q) \rvert_0$. The identity map gives the identity. For a second pointed map $(g, g_0) : (B, b) \to (C, c)$, point $g \circ f$ by $\mathrm{ap}_g(f_0) \bullet g_0$. Then $\pi_1(g \circ f) = \pi_1(g) \circ \pi_1(f)$.
+5. Put $\Omega^0(f) := f$ and $\Omega^{m+1}(f) := \Omega^m(\Omega(f))$. For $n \ge 1$ let $\pi_n(f) : \pi_n(A, a) \to \pi_n(B, b)$ be the map that corresponds to $\pi_1(\Omega^{n-1}(f))$ under the isomorphisms of part 2. It is a homomorphism. The identity goes to the identity, and a composite goes to the composite.
 
 The proof uses function extensionality.
 :::
 
 ::: proof
-Part 1. The type $\pi_1(B)$ is a set by @def:trnc-n, and so is $\pi_1(B) \to \pi_1(B)$ by part 4 of @thm:ntyp-closure. Recursion out of the truncation into this set (@prop:trnc-universal) defines the product on elements $\lvert p \rvert_0$ and $\lvert q \rvert_0$ as $\lvert p \bullet q \rvert_0$. In the same way $\lvert p \rvert_0 \mapsto \lvert p^{-1} \rvert_0$ defines the inverse.
+Part 1. The type $\pi_1(B)$ is a set by @def:trnc-n, and so is $\pi_1(B) \to \pi_1(B)$ by part 4 of @thm:ntyp-closure. Recursion out of the truncation into this set (@def:trnc-n) defines the product on elements $\lvert p \rvert_0$ and $\lvert q \rvert_0$ as $\lvert p \bullet q \rvert_0$. In the same way $\lvert p \rvert_0 \mapsto \lvert p^{-1} \rvert_0$ defines the inverse.
 
 Each law is a path in the set $\pi_1(B)$, so it is a proposition. A proposition is a set by @prop:ntyp-cumulative. So induction out of the truncation (@prop:trnc-universal) reduces each law to elements $\lvert p \rvert_0$, $\lvert q \rvert_0$ and $\lvert r \rvert_0$. There the law follows from @thm:idty-groupoid. For associativity, apply $\lvert \cdot \rvert_0$ to the path $(p \bullet q) \bullet r = p \bullet (q \bullet r)$. The unit laws and the inverse laws come in the same way from parts 1 and 2 of @thm:idty-groupoid.
 
@@ -49,9 +50,17 @@ Its elements come from $\Omega(\Omega(C)) \equiv \Omega^2(C)$. The claim $g \cdo
 Part 4. The map $\Omega(f)$ of @def:pths-loops goes from $a = a$ to $b = b$. By @lem:trnc-functor it gives a map of the set truncations with $\pi_1(f)(\lvert q \rvert_0) \equiv \lvert \Omega(f)(q) \rvert_0$. To check that it respects products, it is enough to check elements $\lvert p \rvert_0$ and $\lvert q \rvert_0$, as in part 1. Part 1 of @prop:pths-ap-laws and @thm:idty-groupoid give
 $$ \begin{aligned} \Omega(f)(p \bullet q) &= f_0^{-1} \bullet \mathrm{ap}_f(p) \bullet \mathrm{ap}_f(q) \bullet f_0 \\ &= \bigl(f_0^{-1} \bullet \mathrm{ap}_f(p) \bullet f_0\bigr) \bullet \bigl(f_0^{-1} \bullet \mathrm{ap}_f(q) \bullet f_0\bigr) . \end{aligned} $$
 The second line is $\Omega(f)(p) \bullet \Omega(f)(q)$, since $f_0 \bullet f_0^{-1} = \mathrm{refl}$. For the identity map with $f_0 \equiv \mathrm{refl}$, part 4 of @prop:pths-ap-laws gives $\Omega(\mathrm{id})(q) \equiv \mathrm{refl}^{-1} \bullet \mathrm{ap}_{\mathrm{id}}(q) \bullet \mathrm{refl} = q$.
+
+Part 4, composites. We show $\Omega(g \circ f) = \Omega(g) \circ \Omega(f)$ as pointed maps. By based path induction on $f_0$ with $b$ free, for all $g$ and $g_0$, and then on $g_0$ with $c$ free, we may take both to be $\mathrm{refl}$. Then the path of $g \circ f$ is $\mathrm{refl}$ too. For $q : a = x$ with $x$ free there is a path
+$$ \mathrm{refl}^{-1} \bullet \mathrm{ap}_g(\mathrm{refl}^{-1} \bullet \mathrm{ap}_f(q)) = \mathrm{refl}^{-1} \bullet \mathrm{ap}_{g \circ f}(q), $$
+by path induction on $q$, and it is $\mathrm{refl}$ for $q \equiv \mathrm{refl}$. A concatenation with $\mathrm{refl}$ on the right is a judgement. So for $x \equiv a$ this is a homotopy between the two maps of loops. At the base point it is $\mathrm{refl}$, and the base paths of both maps are $\mathrm{refl}$. Function extensionality then gives a path of pointed maps. For a loop $q$ we get $\pi_1(g \circ f)(\lvert q \rvert_0) = \lvert \Omega(g)(\Omega(f)(q)) \rvert_0 = \pi_1(g)(\pi_1(f)(\lvert q \rvert_0))$, and induction out of the truncation gives the claim.
+
+Part 5. In the same way $\Omega(\mathrm{id}) = \mathrm{id}$ as pointed maps. By induction on $m$, for all pointed types and maps, $\Omega^m$ sends the identity to the identity and a composite to the composite. For the step,
+$$ \Omega^{m+1}(g \circ f) \equiv \Omega^m(\Omega(g \circ f)) = \Omega^m(\Omega(g) \circ \Omega(f)) = \Omega^{m+1}(g) \circ \Omega^{m+1}(f) . $$
+By part 4 the map $\pi_1(\Omega^{n-1}(f))$ is a homomorphism, and it respects the identity and composites. The map $\pi_n(f)$ is this map between two fixed isomorphisms of groups, so it has the same properties.
 :::
 
-Applied to the pointed map $\Omega^{n-1}(f)$, part 4 gives homomorphisms between the higher groups. This chapter needs only $\pi_1(f)$.
+For $n = 1$ part 5 gives the map of part 4 again, since $\lambda_0 \equiv \mathrm{refl}$.
 
 ::: pitfall pit:scir-truncate (Why the truncation)
 The loop type $a = a$ has concatenation and inverses, but it is not a group in the sense of @ex:ntyp-groups unless it is a set. Take the universe $\mathcal{U}_0$ with the point $S^1$. By univalence its loop type $S^1 = S^1$ is equivalent to $S^1 \simeq S^1$, and @exr:scir-auto shows that this type is $S^1 + S^1$. It is not a set, since $\mathrm{loop} \neq \mathrm{refl}$ by @prop:hits-loop-nontrivial. So the truncation is not a detail. It forgets which path proves a law and keeps only that the law holds.
@@ -73,11 +82,11 @@ Part 2 uses the univalence axioms for the universe of $A$ and the next one.
 ::: proof
 We first show that $\Omega^m(C, c)$ is contractible for each $m : \mathbb{N}$ if $C$ is contractible. We use induction on $m$ for all contractible pointed types. For $m = 0$ there is nothing to prove. A contractible type is a $(-2)$-type, so it is a $(-1)$-type by @prop:ntyp-cumulative. By @def:ntyp-n-type its path types are $(-2)$-types, so $\Omega(C, c)$ is contractible. Then $\Omega^{m+1}(C, c) \equiv \Omega^m(\Omega(C, c))$ is contractible by the hypothesis.
 
-Part 1. By @prop:ntyp-cumulative, $A$ is a $(k-1)$-type, and $k - 1 \ge 0$. By @prop:ntyp-loop-criterion at the level $k - 1$, the type $\Omega^k(A, a)$ is contractible. A contractible type is a set, so $\lvert \cdot \rvert_0$ is an equivalence $\Omega^k(A, a) \simeq \pi_k(A, a)$ by @cor:trnc-of-ntype. Part 2 of @thm:ntyp-closure makes $\pi_k(A, a)$ contractible.
+Part 1. We show by induction on $k$, for all pointed types, that $\Omega^k(A, a)$ is contractible if $A$ is a $(k-1)$-type. For $k = 0$, $A$ is a proposition with the element $a$, so it is contractible by @prop:ntyp-prop-characterization. For the step, let $A$ be a $k$-type. By @def:ntyp-n-type its loop type $a = a$ is a $(k-1)$-type. So $\Omega^{k+1}(A, a) \equiv \Omega^k(\Omega(A, a))$ is contractible by the hypothesis.
 
-Part 2. By @lem:trnc-connected-lower, $A$ is $k$-connected, that is, $\lVert A \rVert_k$ is contractible. @cor:trnc-loops at the level $0$ gives an equivalence
-$$ \Omega^k\bigl(\lVert A \rVert_k, \lvert a \rvert_k\bigr) \simeq \bigl\lVert \Omega^k(A, a) \bigr\rVert_0 = \pi_k(A, a) . $$
-The left side is contractible by the first step, so $\pi_k(A, a)$ is contractible by part 2 of @thm:ntyp-closure.
+Now let $A$ be an $n$-type and $k > n$. Then $A$ is a $(k-1)$-type by @prop:ntyp-cumulative, so $\Omega^k(A, a)$ is contractible. A contractible type is a set, so $\lvert \cdot \rvert_0$ is an equivalence $\Omega^k(A, a) \simeq \pi_k(A, a)$ by @cor:trnc-of-ntype. Part 2 of @thm:ntyp-closure makes $\pi_k(A, a)$ contractible.
+
+Part 2. By @cor:trnc-homotopy-groups, $\pi_k(A, a) \simeq \pi_k(\lVert A \rVert_n, \lvert a \rvert_n)$. The type $\lVert A \rVert_n$ is contractible, so $\Omega^k(\lVert A \rVert_n, \lvert a \rvert_n)$ is contractible by the first step. Its set truncation is then contractible, as at the end of part 1. So $\pi_k(A, a)$ is contractible by part 2 of @thm:ntyp-closure.
 :::
 
 ::: example ex:scir-small-groups (First values)

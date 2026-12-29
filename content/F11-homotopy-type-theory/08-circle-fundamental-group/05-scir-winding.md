@@ -30,7 +30,7 @@ Part 2. By part 1, $q = \mathrm{loop}^{\mathrm{wind}(q)}$. Apply $r \mapsto \mat
 Part 3. The first claim is the computation rule of transport at $\mathrm{refl}$. For the second, part 1 of @prop:pths-transport-laws and part 2 give
 $$ \mathrm{wind}(p \bullet q) = \mathrm{transport}^{\mathrm{code}}\bigl(q, \mathrm{transport}^{\mathrm{code}}(p, \mathrm{zero})\bigr) = \mathrm{wind}(p) + \mathrm{wind}(q) . $$
 
-Part 4. We use induction on $m$. For $m = 0$ the word is $\mathrm{refl}$, and both sides are $\mathrm{zero}$. Let $r$ be the word of the first $m$ letters. By part 1 of @prop:pths-transport-laws, $\mathrm{wind}(r \bullet \mathrm{loop}^{\varepsilon_{m+1}}) = \mathrm{transport}^{\mathrm{code}}(\mathrm{loop}^{\varepsilon_{m+1}}, \mathrm{wind}(r))$. The path $\tau$ or $\tau'$ of @eq:scir-tau turns this into $s_{m+1}(\mathrm{wind}(r))$, and the hypothesis on $r$ finishes the step.
+Part 4. We use induction on $m$. For $m = 0$ the word is $\mathrm{refl}$, and both sides are $\mathrm{zero}$. Let $r$ be the word of the first $m$ letters. The word with $m + 1$ letters is $r \bullet \mathrm{loop}^{\varepsilon_{m+1}}$. For $m = 0$ this holds up to the unit law. By part 1 of @prop:pths-transport-laws, $\mathrm{wind}(r \bullet \mathrm{loop}^{\varepsilon_{m+1}}) = \mathrm{transport}^{\mathrm{code}}(\mathrm{loop}^{\varepsilon_{m+1}}, \mathrm{wind}(r))$. The path $\tau$ or $\tau'$ of @eq:scir-tau turns this into $s_{m+1}(\mathrm{wind}(r))$, and the hypothesis on $r$ finishes the step.
 :::
 
 Part 4 is the walk on the stair. Start on floor $\mathrm{zero}$, go up one floor for each letter $\mathrm{loop}$ and down one floor for each letter $\mathrm{loop}^{-1}$. The floor at the end is the winding number. By part 1, two words have the same winding number exactly when they are equal as paths.
@@ -51,7 +51,7 @@ In this theory each step of the walk is a path, not a judgement. The univalence 
 Classical topology gives a winding number to each homotopy class of loops, and then proves that it is well defined. Here $\mathrm{wind}$ is defined on paths, and no quotient appears. The reason is @cor:scir-circle-groups: the type $\mathrm{base} = \mathrm{base}$ is already a set, so a path and its class carry the same information. Take a type whose loop type is not a set. A map from its loops to $\mathbb{Z}$ still factors through the set truncation by @prop:trnc-universal, since $\mathbb{Z}$ is a set.
 :::
 
-The program in `examples/F11/winding` follows part 4. It reads a word as a list of exponents and walks the floors. For a word in two letters it also computes reduced words and the action of a family of permutations, which @sec:scir-bouquet uses. @exr:scir-random-words compares its winding numbers with the total turning of a path drawn in the plane.
+The program in `examples/F11/winding` follows part 4. It reads a word as a list of exponents and walks the floors. For words in several loops it also computes reduced words and the action of a family of permutations, which @sec:scir-bouquet uses. @exr:scir-random-words compares its winding numbers with the total turning of a path drawn in the plane.
 
 ::: check chk:scir-winding
 

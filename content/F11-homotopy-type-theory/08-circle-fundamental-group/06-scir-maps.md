@@ -43,7 +43,7 @@ The identity has degree $1$, since $\mathrm{ap}_{\mathrm{id}}(\mathrm{loop}) = \
 :::
 
 ::: figure fig:scir-degree {fig=f11-scir-degree width=0.9}
-Four maps of the circle, drawn as loops in the target circle. The constant map has degree $0$, the identity has degree $1$, the map $m_2$ winds twice around and has degree $2$, and the map $m_{-1}$ winds once backward and has degree $-1$.
+Four maps of the circle, drawn as loops in the target circle. The constant map has degree $0$, and the identity has degree $1$. The map $m_2$ winds twice around and has degree $2$. The map $m_{-1}$ winds once backward and has degree $-1$.
 :::
 
 The equivalence of @thm:scir-self-maps keeps the point $f(\mathrm{base})$. For the classes of maps we forget it. This gives the type-theoretic form of @prop:fgrp-circle-classes.

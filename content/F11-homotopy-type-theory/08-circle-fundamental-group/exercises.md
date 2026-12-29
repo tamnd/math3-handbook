@@ -6,11 +6,11 @@ title: Exercises
 Write $3 := \mathrm{pos}(2)$ and $-5 := \mathrm{neg}(4)$. Compute $\mathrm{wind}(\mathrm{loop}^{3} \bullet \mathrm{loop}^{-5} \bullet \mathrm{loop})$ with part 3 of @prop:scir-winding and @eq:scir-add. Then check your answer with the walk of part 4 of @prop:scir-winding, and with the program in `examples/F11/winding`.
 :::
 
-::: exercise exr:scir-product-groups {level=1}
+::: exercise exr:scir-product-groups {level=2}
 Let $(A, a)$ and $(B, b)$ be pointed types and $k \ge 1$.
 
 1. Prove $\lVert X \times Y \rVert_0 \simeq \lVert X \rVert_0 \times \lVert Y \rVert_0$ for all types $X$ and $Y$.
-2. Prove $\pi_k(A \times B, (a, b)) \simeq \pi_k(A, a) \times \pi_k(B, b)$. Use @exr:pths-loop-product.
+2. Prove $\pi_k(A \times B, (a, b)) \cong \pi_k(A, a) \times \pi_k(B, b)$ as groups. Use the two projections, part 5 of @prop:scir-groups and @exr:pths-loop-product.
 3. Compute the homotopy groups of $S^1 \times S^1$ at $(\mathrm{base}, \mathrm{base})$, and compare with @cor:fgrp-torus of Volume G5.
 :::
 
@@ -80,9 +80,11 @@ Let $X : \mathcal{U}_0$ and $e : X \simeq X$. Prove that the total space of $P_{
 :::
 
 ::: exercise exr:scir-free-hom {level=3}
-Let $A$ have decidable equality, and let $\mathrm{red}(v)$ be the reduced form of a word $v$, computed with the maps $\sigma_x$ of @sec:scir-bouquet. Prove
-$$ \mathrm{encode}(\mathrm{pt}, p \bullet q) = \mathrm{red}\bigl(\mathrm{encode}(\mathrm{pt}, p)\, \mathrm{encode}(\mathrm{pt}, q)\bigr) $$
-for all loops $p, q$ at $\mathrm{pt}$. Conclude that $\pi_1(W_A, \mathrm{pt})$ is isomorphic to the free group of @def:pres-free-group of Volume A3 when $A$ is $\mathrm{Fin}(n)$.
+Let $A$ have decidable equality, with $\mathrm{red}$ and the product $u \cdot v$ on $\mathrm{Red}(A)$ as in @sec:scir-bouquet.
+
+1. For a word $v$ let $\sigma_v$ apply the maps $\sigma_x$ for its letters in turn: $\sigma_\varnothing := \mathrm{id}$ and $\sigma_{v x} := \sigma_x \circ \sigma_v$. Prove $\sigma_{\mathrm{red}(v)}(u) = \sigma_v(u)$ for each reduced word $u$. Conclude that the product is associative, without loops and without @thm:scir-bouquet.
+2. Let $G$ be a group and $h : A \to G$. Prove that there is exactly one homomorphism $H : \mathrm{Red}(A) \to G$ with $H(a^{+}) = h(a)$ for each $a : A$.
+3. Part 3 of @thm:scir-bouquet also proves that the product is associative. Where does each of the two proofs do the work?
 :::
 
 ::: exercise exr:scir-lean {level=2 lean=true}

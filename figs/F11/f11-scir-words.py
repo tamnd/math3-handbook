@@ -56,7 +56,8 @@ def words(c):
     plot(c, OL, LEFT)
     plot(c, OR, RIGHT)
     c.label((OL[0] + DX * (len(LEFT) - 1) / 2, OL[1] - 2 * DY - 0.12),
-            r"\mathrm{loop}^{-1}\mathrm{loop}^{-1}\mathrm{loop}\,\mathrm{loop}^{-1}\mathrm{loop}", pos="below",
+            r"\mathrm{loop}^{-1} \bullet \mathrm{loop}^{-1} \bullet \mathrm{loop} \bullet \mathrm{loop}^{-1}"
+            r" \bullet \mathrm{loop}", pos="below",
             size="scriptsize")
     c.label((OR[0] + DX * (len(RIGHT) - 1) / 2, OR[1] - 2 * DY - 0.12),
             r"\mathrm{loop}^{3} \bullet \mathrm{loop}^{-5} \bullet \mathrm{loop}", pos="below", size="scriptsize")

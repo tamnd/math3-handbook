@@ -16,11 +16,9 @@ Let $Q := \mathrm{coeq}(f, g)$.
 :::
 
 ::: proof
-Part 2. Put $k(e) := \mathrm{transport}^P(\mathrm{glue}(\mathrm{inl}(e)), h(f(e)))$, an element of $P(\mathrm{inr}(e))$. We give the paths over the two kinds of glue for @def:hits-pushout. Over $\mathrm{glue}(\mathrm{inl}(e))$ we need $\mathrm{transport}^P(\mathrm{glue}(\mathrm{inl}(e)), h(f(e))) = k(e)$, and $\mathrm{refl}$ is such a path. Over $\mathrm{glue}(\mathrm{inr}(e))$ we need a path
-$$ \mathrm{transport}^P(\mathrm{glue}(\mathrm{inr}(e)), h(g(e))) = \mathrm{transport}^P(\mathrm{glue}(\mathrm{inl}(e)), h(f(e))) . $$
-Write $a := \mathrm{glue}(\mathrm{inl}(e))$ and $b := \mathrm{glue}(\mathrm{inr}(e))$. Apply $\mathrm{transport}^P(b, -)$ to $d(e)^{-1}$. This gives a path from the left side to $\mathrm{transport}^P(b, \mathrm{transport}^P(a \bullet b^{-1}, h(f(e))))$. By part 1 of @prop:pths-transport-laws this is $\mathrm{transport}^P((a \bullet b^{-1}) \bullet b, h(f(e)))$. The groupoid laws give $(a \bullet b^{-1}) \bullet b = a$, and $\mathrm{ap}$ of $r \mapsto \mathrm{transport}^P(r, h(f(e)))$ on this path ends at the right side. Pushout induction with $h$ on $\mathrm{inl}$, $k$ on $\mathrm{inr}$ and these two paths gives $s$, and $s(\mathrm{inl}(v)) \equiv h(v)$.
+Part 2 is @cor:hits-coequalizer-induction.
 
-Part 1. Pushout recursion with $h$ on $\mathrm{inl}$, with $e \mapsto h(f(e))$ on $\mathrm{inr}$, with $\mathrm{refl}$ on $\mathrm{glue}(\mathrm{inl}(e))$ and with $w(e)^{-1}$ on $\mathrm{glue}(\mathrm{inr}(e))$ gives $t$, and $t(\iota(v)) \equiv h(v)$. Part 1 of @prop:pths-ap-laws, part 2 of the same proposition and the computation paths on glue give
+Part 1. Write $a := \mathrm{glue}(\mathrm{inl}(e))$ and $b := \mathrm{glue}(\mathrm{inr}(e))$, so $\kappa(e) \equiv a \bullet b^{-1}$. Pushout recursion with $h$ on $\mathrm{inl}$, with $e \mapsto h(f(e))$ on $\mathrm{inr}$, with $\mathrm{refl}$ on $\mathrm{glue}(\mathrm{inl}(e))$ and with $w(e)^{-1}$ on $\mathrm{glue}(\mathrm{inr}(e))$ gives $t$, and $t(\iota(v)) \equiv h(v)$. Part 1 of @prop:pths-ap-laws, part 2 of the same proposition and the computation paths on glue give
 $$ \mathrm{ap}_t(\kappa(e)) = \mathrm{ap}_t(a) \bullet \mathrm{ap}_t(b)^{-1} = \mathrm{refl} \bullet (w(e)^{-1})^{-1} = w(e) . $$
 :::
 

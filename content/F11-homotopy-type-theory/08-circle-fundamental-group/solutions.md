@@ -13,13 +13,13 @@ title: Solutions
 ::: answer chk:scir-homotopy-groups
 1. The type $\pi_1(A, a)$ is $\lVert a = a \rVert_0$, and a $0$-truncation is a set by its constructor $\tau^0$ (@def:trnc-n), whatever $a = a$ is.
 2. Only $\pi_1(A, a)$. For $k \ge 2$ the group $\pi_k(A, a)$ is trivial by part 1 of @prop:scir-vanishing with $n = 1$.
-3. By @eq:scir-powers, $p^{\mathrm{neg}(1)} \equiv p^{\mathrm{neg}(0)} \bullet p^{-1} \equiv p^{-1} \bullet p^{-1}$. The groupoid law $(p \bullet q)^{-1} = q^{-1} \bullet p^{-1}$ of @thm:idty-groupoid, with $q \equiv p$, gives a path from $(p \bullet p)^{-1}$ to it.
+3. By @eq:scir-powers, $p^{\mathrm{neg}(1)} \equiv p^{\mathrm{neg}(0)} \bullet p^{-1} \equiv p^{-1} \bullet p^{-1}$. The groupoid law $(p \bullet q)^{-1} = q^{-1} \bullet p^{-1}$ of @exr:pths-inverse-concat, with $q \equiv p$, gives a path from $(p \bullet p)^{-1}$ to it.
 :::
 
 ::: answer chk:scir-cover
 1. It is $\mathbb{Z}$, by a judgement, since the recursion of the circle computes on $\mathrm{base}$ by a judgement.
 2. $c(\mathrm{pos}(2)) \equiv (\kappa(\mathrm{zero}) \bullet \kappa(\mathrm{pos}(0))) \bullet \kappa(\mathrm{pos}(1))$, a path from $\iota(\mathrm{zero})$ to $\iota(\mathrm{pos}(2))$.
-3. The swap family has the loop $\kappa(0_{\mathbf{2}}) \bullet \kappa(1_{\mathbf{2}})$ in its total space, since the swap returns to its start after two steps. The successor never returns to its start. So the total space of $\mathrm{code}$ is a line with no loop, and step 2 of the proof contracts it.
+3. The swap family has the loop $\kappa(0_{\mathbf{2}}) \bullet \kappa(1_{\mathbf{2}})$ in its total space, since the swap returns to its start after two steps. The successor never returns to its start. So the total space of $\mathrm{code}$ is a line with no loop, and step 3 of the proof contracts it.
 :::
 
 ::: answer chk:scir-encode
@@ -78,11 +78,15 @@ func TestExerciseOne(t *testing.T) {
 ::: solution exr:scir-product-groups
 Part 1. The type $\lVert X \rVert_0 \times \lVert Y \rVert_0$ is a set by part 3 of @thm:ntyp-closure. Induction on $\lVert X \times Y \rVert_0$ gives $\alpha$ with $\alpha(\lvert (x, y) \rvert_0) \equiv (\lvert x \rvert_0, \lvert y \rvert_0)$. The type $\lVert Y \rVert_0 \to \lVert X \times Y \rVert_0$ is a set by part 4 of @thm:ntyp-closure. Induction into it on the first factor, and then on the second factor, gives $\beta$ with $\beta(\lvert x \rvert_0, \lvert y \rvert_0) \equiv \lvert (x, y) \rvert_0$. Both composites are homotopic to the identity by induction into paths, since the paths of a set are propositions. At the points both sides agree by a judgement. So $\alpha$ is an equivalence.
 
-Part 2. By induction on $k$ we build equivalences $e_k : \Omega^k(A \times B, (a, b)) \simeq \Omega^k(A, a) \times \Omega^k(B, b)$ that send the point to the point by a judgement. For $k = 0$ take the identity. For the step, @lem:scir-loop-shift writes $\Omega^{k+1}$ as $\Omega(\Omega^k)$ for the three pointed types. By @thm:eqvt-ap-equivalence the map $\mathrm{ap}_{e_k}$ is an equivalence on loops at the point, and @exr:pths-loop-product splits loops at a pair into a pair of loops. Then part 1 gives
-$$ \pi_k(A \times B, (a, b)) \simeq \lVert \Omega^k(A, a) \times \Omega^k(B, b) \rVert_0 \simeq \pi_k(A, a) \times \pi_k(B, b) . $$
-@exr:pths-loop-product also says that concatenation goes to the pair of concatenations, so the map respects the products of @prop:scir-groups.
+Part 2. The projections $\mathrm{pr}_1$ and $\mathrm{pr}_2$ of $A \times B$ are pointed maps, with $\mathrm{refl}$ at the point. For each $m$ let
+$$ t_m : \Omega^m(A \times B, (a, b)) \to \Omega^m(A, a) \times \Omega^m(B, b) $$
+have the components $\Omega^m(\mathrm{pr}_1)$ and $\Omega^m(\mathrm{pr}_2)$. We show by induction on $m$, for all pointed types, that $t_m$ is an equivalence. For $m = 0$ it is homotopic to the identity.
 
-Part 3. By @cor:scir-circle-groups, $\pi_1(S^1 \times S^1) \simeq \mathbb{Z} \times \mathbb{Z}$, and $\pi_k(S^1 \times S^1)$ is trivial for $k \ge 2$. @cor:fgrp-torus of Volume G5 gives $\mathbb{Z}^2$ for the topological torus, which is also a product of two circles.
+For the step, look at $t_1 : \Omega(A \times B) \to \Omega(A) \times \Omega(B)$. Up to the unit laws it is the map of @exr:pths-loop-product, so it is an equivalence. It sends $\mathrm{refl}$ to $(\mathrm{refl}, \mathrm{refl})$ by a judgement, and $\Omega(\mathrm{pr}_i) = \mathrm{pr}_i \circ t_1$ as pointed maps. The components of $t_{m+1}$ are $\Omega^m(\Omega(\mathrm{pr}_i)) = \Omega^m(\mathrm{pr}_i) \circ \Omega^m(t_1)$, by the proof of part 5 of @prop:scir-groups. So $t_{m+1}$ is $\Omega^m(t_1)$ followed by the map $t_m$ of the pointed types $\Omega(A)$ and $\Omega(B)$. For a pointed equivalence $(f, f_0)$ the map $\Omega(f)$ is an equivalence. Indeed $\mathrm{ap}_f$ is one by @thm:eqvt-ap-equivalence, and so are the concatenations with $f_0^{-1}$ and $f_0$. By induction $\Omega^m(t_1)$ is an equivalence, and $t_{m+1}$ is a composite of two equivalences.
+
+Now put $m := k - 1$, $X := \Omega^m(A, a)$ and $Y := \Omega^m(B, b)$. Point $t_m$ by the pair of the base paths of its components. Then $\Omega^m(\mathrm{pr}_i) = \mathrm{pr}_i \circ t_m$ as pointed maps, so $\pi_1(\Omega^m(\mathrm{pr}_i)) = \pi_1(\mathrm{pr}_i) \circ \pi_1(t_m)$. The map $\pi_1(t_m)$ is an equivalence, since $\Omega(t_m)$ is one. The map $\pi_1(X \times Y) \to \pi_1(X) \times \pi_1(Y)$ with the components $\pi_1(\mathrm{pr}_1)$ and $\pi_1(\mathrm{pr}_2)$ is the truncation of $t_1$ for $X$ and $Y$, followed by the map $\alpha$ of part 1. So it is an equivalence too. Hence the maps $\pi_1(\Omega^m(\mathrm{pr}_1))$ and $\pi_1(\Omega^m(\mathrm{pr}_2))$ together give an equivalence, and both are homomorphisms. By part 5 of @prop:scir-groups, $\pi_k(\mathrm{pr}_1)$ and $\pi_k(\mathrm{pr}_2)$ give an isomorphism of groups $\pi_k(A \times B, (a, b)) \cong \pi_k(A, a) \times \pi_k(B, b)$.
+
+Part 3. By @cor:scir-circle-groups, $\pi_1(S^1 \times S^1) \cong \mathbb{Z} \times \mathbb{Z}$, and $\pi_k(S^1 \times S^1)$ is trivial for $k \ge 2$. @cor:fgrp-torus of Volume G5 gives $\mathbb{Z}^2$ for the topological torus, which is also a product of two circles.
 :::
 
 ::: solution exr:scir-set-groups
@@ -94,7 +98,7 @@ For $\mathcal{U}_0$, the group $\pi_1(\mathcal{U}_0, \mathbf{2}) \equiv \lVert \
 ::: solution exr:scir-degree-product
 Part 1, the negative. For $z \equiv \mathrm{zero}$ both sides are $\mathrm{refl}$, since $\mathrm{refl}^{-1} \equiv \mathrm{refl}$. For $z \equiv \mathrm{pos}(n)$ we show $p^{\mathrm{neg}(n)} = (p^{\mathrm{pos}(n)})^{-1}$ by induction on $n$. The case $0$ is $p^{-1} \equiv p^{-1}$. For $n + 1$,
 $$ \begin{aligned} p^{\mathrm{neg}(n+1)} &\equiv p^{\mathrm{neg}(n)} \bullet p^{-1} = (p^{\mathrm{pos}(n)})^{-1} \bullet p^{-1} = (p \bullet p^{\mathrm{pos}(n)})^{-1} \\ &= (p^{\mathrm{pos}(n)} \bullet p)^{-1} \equiv (p^{\mathrm{pos}(n+1)})^{-1} , \end{aligned} $$
-by the hypothesis, the law $(q \bullet r)^{-1} = r^{-1} \bullet q^{-1}$ of @thm:idty-groupoid, and part 3 of @lem:scir-powers. For $z \equiv \mathrm{neg}(n)$ invert the case $\mathrm{pos}(n)$, and use $(q^{-1})^{-1} = q$.
+by the hypothesis, the law $(q \bullet r)^{-1} = r^{-1} \bullet q^{-1}$ of @exr:pths-inverse-concat, and part 3 of @lem:scir-powers. For $z \equiv \mathrm{neg}(n)$ invert the case $\mathrm{pos}(n)$, and use $(q^{-1})^{-1} = q$.
 
 Part 1, the power of a power. We use induction on $w$. The cases $\mathrm{zero}$ and $\mathrm{pos}(0)$ hold by computation. For $\mathrm{pos}(n+1)$, part 2 of @lem:scir-powers gives
 $$ (p^z)^{\mathrm{pos}(n+1)} \equiv (p^z)^{\mathrm{pos}(n)} \bullet p^z = p^{z \cdot \mathrm{pos}(n)} \bullet p^z = p^{z \cdot \mathrm{pos}(n) + z} \equiv p^{z \cdot \mathrm{pos}(n+1)} . $$
@@ -122,9 +126,15 @@ Write the elements of $\mathrm{Fin}(n)$ by their names $0, \dots, n - 1$, so $c(
 
 We use @prop:hits-coequalizer-universal, and parts 2 and 3 of @prop:uafe-universal along the recursion $\mathrm{Fin}(n+1) \equiv \mathrm{Fin}(n) + \mathbf{1}$. So a map out of $\mathrm{coeq}(\mathrm{id}, c)$ is a list of points with paths
 $$ y_0, \dots, y_{n-1} : Y, \qquad p_k : y_k = y_{k+1} \ (k < n - 1), \qquad p_{n-1} : y_{n-1} = y_0 . $$
-The pair $(y_1, p_0)$ lies in the singleton type of $y_0$, which is contractible by @prop:eqvt-singleton. So we may replace it by $(y_0, \mathrm{refl})$, and $p_1$ becomes a path $y_0 = y_2$. After $n - 1$ such steps only $y_0$ and one loop remain. The composite $\alpha_Y$ sends the data to $(y_0, p_0 \bullet p_1 \bullet \cdots \bullet p_{n-1})$, up to a path. Both $\alpha$ and $\alpha'$ commute with $D(h)$ by part 1 and part 3 of @prop:pths-ap-laws. So the total space is equivalent to $S^1$.
+Let $E(Y)$ be the type of these lists, and let $\chi_Y : (\mathrm{coeq}(\mathrm{id}, c) \to Y) \simeq E(Y)$ be the equivalence described above. For $h : Y \to Z$ let $E(h)$ apply $h$ to the points and $\mathrm{ap}_h$ to the paths. Then $\chi_Z(h \circ t) = E(h)(\chi_Y(t))$ by part 3 of @prop:pths-ap-laws.
 
-For $n = 4$ the total space is a square: four points, joined in a cycle by $\kappa(0), \dots, \kappa(3)$. If $c$ has two cycles, the type $\mathrm{Fin}(n)$ splits into two parts that $c$ preserves. Then the total space is the sum of two circles, one for each cycle. The function `Components` of the program counts these parts.
+Define $\rho_Y : D(Y) \to E(Y)$ by $\rho_Y(y, l) := (y, \dots, y;\ \mathrm{refl}, \dots, \mathrm{refl}, l)$. Fix $y_0$. The tuples $(y_1, p_0, \dots, y_{n-1}, p_{n-2})$ form a contractible type. Its center has all points $y_0$ and all paths $\mathrm{refl}$. This follows by $n - 1$ uses of @prop:eqvt-singleton and part 1 of @lem:hits-contract-base. The same part 1, with this center, puts the loop $l : y_0 = y_0$ in the place of $p_{n-1}$. So $\rho_Y$ is an equivalence over each $y_0$, and it is an equivalence by @thm:eqvt-total.
+
+The map $\rho$ is natural: $E(h)(\rho_Y(y, l)) = \rho_Z(D(h)(y, l))$, since $\mathrm{ap}_h(\mathrm{refl}) \equiv \mathrm{refl}$. Put $\alpha_Y := \rho_Y^{-1} \circ \chi_Y$. Then
+$$ \begin{aligned} \rho_Z(\alpha_Z(h \circ t)) &= \chi_Z(h \circ t) = E(h)(\chi_Y(t)) \\ &= E(h)(\rho_Y(\alpha_Y(t))) = \rho_Z(D(h)(\alpha_Y(t))) . \end{aligned} $$
+Since $\rho_Z$ is an equivalence, $\alpha_Z(h \circ t) = D(h)(\alpha_Y(t))$. The map $\alpha'$ is natural by part 3 of @prop:pths-ap-laws. So @cor:hits-yoneda-data shows that the total space is equivalent to $S^1$.
+
+For $n = 4$ the total space is a square: four points, joined in a cycle by $\kappa(0), \dots, \kappa(3)$. If $c$ has two cycles, the type $\mathrm{Fin}(n)$ splits into two parts that $c$ preserves. Then the total space is the sum of two circles, one for each cycle, as in @ex:hits-two-cycles. The function `Components` of the program counts these parts.
 :::
 
 ::: solution exr:scir-auto
@@ -132,7 +142,7 @@ Let $F : S^1 \times \mathbb{Z} \to (S^1 \to S^1)$ be the inverse of the equivale
 $$ (S^1 \simeq S^1) \equiv \sum_{f} \mathrm{isEquiv}(f) \simeq \sum_{(x, d) : S^1 \times \mathbb{Z}} \mathrm{isEquiv}(F(x, d)) . $$
 Each $\mathrm{isEquiv}(F(x, d))$ is a proposition by @thm:uafe-equivalence-property.
 
-Step 1: the point does not matter. Fix $d$. For each $x$ there merely is a path $\mathrm{base} = x$, by @ex:trnc-circle-truncations and @thm:trnc-paths. The two implications between $\mathrm{isEquiv}(F(x, d))$ and $\mathrm{isEquiv}(F(\mathrm{base}, d))$ are propositions, so @cor:trnc-recursion lets us use the path for transport. Two propositions that imply each other are equivalent.
+Step 1: the point does not matter. Fix $d$. The type of pairs of implications between $\mathrm{isEquiv}(F(x, d))$ and $\mathrm{isEquiv}(F(\mathrm{base}, d))$ is a proposition for each $x$. For $x \equiv \mathrm{base}$ it has the pair of identity maps. So @lem:scir-prop-induction gives the implications for each $x$. Two propositions that imply each other are equivalent.
 
 Step 2: the maps $m_d$. By @ex:scir-degrees, $m_d$ goes to $(\mathrm{base}, d)$, so $F(\mathrm{base}, d) = m_d$. Suppose $m_d$ is an equivalence. Since $m_d(\mathrm{base}) \equiv \mathrm{base}$, @thm:eqvt-ap-equivalence makes $\mathrm{ap}_{m_d}$ an equivalence on $\mathrm{base} = \mathrm{base}$. So $\mathrm{ap}_{m_d}(u) = \mathrm{loop}$ for some $u$, and $u = \mathrm{loop}^z$ with $z := \mathrm{wind}(u)$. As in @exr:scir-degree-product, $\mathrm{ap}_{m_d}(\mathrm{loop}^z) = (\mathrm{loop}^d)^z = \mathrm{loop}^{d \cdot z}$. Apply $\mathrm{wind}$: $d \cdot z = 1$, so $d = 1$ or $d = -1$. Conversely, $m_1 = \mathrm{id}$, since both go to $(\mathrm{base}, 1)$ by @ex:scir-degrees. The map $m_{-1} \circ m_{-1}$ fixes $\mathrm{base}$ and has degree $(-1) \cdot (-1) = 1$ by @exr:scir-degree-product, so it is equal to $\mathrm{id}$ as in @chk:scir-maps. So $m_{-1}$ is its own inverse.
 
@@ -142,9 +152,9 @@ since the Σ-type splits into two singleton types, each contractible by @prop:eq
 :::
 
 ::: solution exr:scir-pi-loops
-Let $P(x) := (x = x)$. Part 1 of @thm:hits-circle-universal gives $\prod_{x} P(x) \simeq \sum_{u : \mathrm{base} = \mathrm{base}} (u =^P_{\mathrm{loop}} u)$. The type $u =^P_{\mathrm{loop}} u$ is $\mathrm{transport}^P(\mathrm{loop}, u) = u$. In the proof of @lem:scir-loops-everywhere we built a path $c_u : \mathrm{transport}^P(\mathrm{loop}, u) = u$ from part 4 of @thm:pths-transport-paths and part 3 of @lem:scir-powers. Concatenation with $c_u^{-1}$ is an equivalence from this type to $u = u$. The type $\mathrm{base} = \mathrm{base}$ is a set by @cor:scir-circle-groups, so $u = u$ is a proposition with the element $\mathrm{refl}$, and it is contractible. By @prop:eqvt-fibre-projection and part 4 of @thm:uafe-equivalence-property, the first projection of a Σ-type with contractible fibers is an equivalence. So
+Let $P(x) := (x = x)$. Part 1 of @thm:hits-circle-universal gives $\prod_{x} P(x) \simeq \sum_{u : \mathrm{base} = \mathrm{base}} (u =^P_{\mathrm{loop}} u)$. The type $u =^P_{\mathrm{loop}} u$ is $\mathrm{transport}^P(\mathrm{loop}, u) = u$. In the proof of @lem:scir-loops-everywhere we built a path $c_u : \mathrm{transport}^P(\mathrm{loop}, u) = u$ from part 4 of @thm:pths-transport-paths and part 3 of @lem:scir-powers. Concatenation with $c_u^{-1}$ is an equivalence from this type to $u = u$. The type $\mathrm{base} = \mathrm{base}$ is a set by @cor:scir-circle-groups, so $u = u$ is a proposition with the element $\mathrm{refl}$, and it is contractible. By @prop:eqvt-fibre-projection and part 2 of @thm:eqvt-contractible-fibres, the first projection of a Σ-type with contractible fibers is an equivalence. So
 $$ \prod_{x : S^1} (x = x) \simeq (\mathrm{base} = \mathrm{base}) \simeq \mathbb{Z} . $$
-The section that matches $1$ has the value $\mathrm{loop}$ at $\mathrm{base}$. At each point $x$ it is the loop $\varphi_x^{-1}(1)$, which goes once around from $x$.
+The section that matches $1$ has the value $\mathrm{loop}$ at $\mathrm{base}$. At each point $x$ it is the loop $\varphi_x^{-1}(1)$, which goes once around from $x$. Indeed each type $x = x$ is a set, so by @lem:scir-prop-induction it is enough to compare the values at $\mathrm{base}$. There both are $\mathrm{loop}$.
 :::
 
 ::: solution exr:scir-sphere-maps
@@ -261,7 +271,7 @@ Write $T(X, e)$ for the total space of $P_{(X, e)}$.
 
 If merely. The type $\mathrm{isContr}(T(X, e))$ is a proposition by part 5 of @thm:ntyp-closure. So by @cor:trnc-recursion we may assume a path $q : (X, e) = (\mathbb{Z}, \mathrm{succ})$. Transport along $q^{-1}$ in the family $(Y, f) \mapsto \mathrm{isContr}(T(Y, f))$ moves @prop:scir-cover-contractible to $(X, e)$, since $\mathrm{code} \equiv P_{(\mathbb{Z}, \mathrm{succ})}$.
 
-Only if. Let $T(X, e)$ be contractible with the center $(x_0, u_0)$. The goal is a proposition, and there merely is a path $r : x_0 = \mathrm{base}$, as in step 1 of @exr:scir-auto. So we may use $r$. Put $u := \mathrm{transport}(r, u_0) : X$. By @thm:eqvt-fundamental-identity, the map $p \mapsto \mathrm{transport}^{P}(p, u)$ is an equivalence $(\mathrm{base} = \mathrm{base}) \simeq X$. With @thm:scir-loops we get $G : \mathbb{Z} \simeq X$, $G(z) := \mathrm{transport}^P(\mathrm{loop}^z, u)$. By part 1 of @lem:scir-powers and part 1 of @prop:pths-transport-laws,
+Only if. Let $T(X, e)$ be contractible with the center $(x_0, u_0)$. The goal is a proposition, and there merely is a path $r : x_0 = \mathrm{base}$, by @ex:trnc-circle-truncations and @thm:trnc-paths. So we may use $r$. Put $u := \mathrm{transport}(r, u_0) : X$. By @thm:eqvt-fundamental-identity, the map $p \mapsto \mathrm{transport}^{P}(p, u)$ is an equivalence $(\mathrm{base} = \mathrm{base}) \simeq X$. With @thm:scir-loops we get $G : \mathbb{Z} \simeq X$, $G(z) := \mathrm{transport}^P(\mathrm{loop}^z, u)$. By part 1 of @lem:scir-powers and part 1 of @prop:pths-transport-laws,
 $$ G(\mathrm{succ}(z)) = \mathrm{transport}^P(\mathrm{loop}, G(z)) = e(G(z)) , $$
 where the second path is the computation of $P_{(X, e)}$ along $\mathrm{loop}$, as for $\tau$ in @eq:scir-tau. By @thm:pths-sigma-paths, a path $(\mathbb{Z}, \mathrm{succ}) = (X, e)$ is a path $\mathrm{ua}(G)$ with a path from the transport of $\mathrm{succ}$ to $e$. By @lem:uafe-transport-ua and @prop:pths-transport-functions the transport has the underlying map $G \circ \mathrm{succ} \circ G^{-1}$. The paths above give $G \circ \mathrm{succ} \circ G^{-1} \sim e$. Function extensionality and @thm:uafe-equivalence-property turn this into a path of equivalences.
 
@@ -269,15 +279,21 @@ Why "merely". Let $C$ be the type of pairs $(X, e)$ with a contractible total sp
 :::
 
 ::: solution exr:scir-free-hom
-Write $T(q, u) := \mathrm{transport}^{\mathrm{code}}(q, u)$. By recursion, $\mathrm{red}(\varnothing) := \varnothing$ and $\mathrm{red}(v x) := \sigma_x(\mathrm{red}(v))$. A reduced word $u$ satisfies $\mathrm{red}(u) = u$, by induction on $u$, since $\sigma_x(w) = w x$ when $w x$ is reduced.
+Part 1. First, $\mathrm{red}(u v) = \sigma_v(\mathrm{red}(u))$ for all words $u$ and $v$, by induction on $v$, since $\mathrm{red}(u v x) \equiv \sigma_x(\mathrm{red}(u v))$. For a reduced word $u$ this says $\mathrm{red}(u v) = \sigma_v(u)$.
 
-Claim: $T(d_0(v), u) = \mathrm{red}(u v)$ for each reduced word $u$ and each word $v$. For $v \equiv \varnothing$, $T(\mathrm{refl}, u) \equiv u = \mathrm{red}(u)$. For $v x$, part 1 of @prop:pths-transport-laws and the path $\tau_x$ give
-$$ T(d_0(v) \bullet \ell_x, u) = \sigma_x(T(d_0(v), u)) = \sigma_x(\mathrm{red}(u v)) \equiv \mathrm{red}(u v x) . $$
+We prove $\sigma_{\mathrm{red}(v)}(u) = \sigma_v(u)$ by induction on $v$. For $\varnothing$ both sides are $u$. For $v x$ put $w := \mathrm{red}(v)$, so $\mathrm{red}(v x) \equiv \sigma_x(w)$. If $w \equiv w' \bar{x}$, then $\sigma_x(w) = w'$, and
+$$ \sigma_x(\sigma_w(u)) \equiv \sigma_x(\sigma_{\bar{x}}(\sigma_{w'}(u))) = \sigma_{w'}(u) , $$
+since $\sigma_x$ and $\sigma_{\bar{x}}$ are inverse to each other. Otherwise $\sigma_x(w) = w x$, and $\sigma_{w x}(u) \equiv \sigma_x(\sigma_w(u))$. So in both cases $\sigma_{\mathrm{red}(v x)}(u) = \sigma_x(\sigma_w(u))$. By the hypothesis this is $\sigma_x(\sigma_v(u)) \equiv \sigma_{v x}(u)$.
 
-Now let $p, q$ be loops at $\mathrm{pt}$, and put $u := \mathrm{encode}(\mathrm{pt}, p)$ and $v := \mathrm{encode}(\mathrm{pt}, q)$. By part 1 of @thm:scir-bouquet, $q = d_0(v)$. So
-$$ \mathrm{encode}(\mathrm{pt}, p \bullet q) = T(q, T(p, \varnothing)) = T(d_0(v), u) = \mathrm{red}(u v) . $$
+Now let $u$, $v$ and $w$ be reduced. Then $(u \cdot v) \cdot w = \sigma_w(\sigma_v(u))$. On the other side,
+$$ u \cdot (v \cdot w) = \sigma_{\mathrm{red}(v w)}(u) = \sigma_{v w}(u) = \sigma_w(\sigma_v(u)) , $$
+where the last path is by induction on $w$.
 
-The group. By part 2 of @thm:scir-bouquet the map $\lvert p \rvert_0 \mapsto \mathrm{encode}(\mathrm{pt}, p)$ is an equivalence $\pi_1(W_A, \mathrm{pt}) \simeq \mathrm{Red}(A)$. The product of @prop:scir-groups is $\lvert p \rvert_0 \cdot \lvert q \rvert_0 = \lvert p \bullet q \rvert_0$, and the claim sends it to $\mathrm{red}(u v)$. For $A \equiv \mathrm{Fin}(n)$ the reduced words are those of @def:pres-reduced on a set with $n$ elements, and $\mathrm{red}(u v)$ is the product of @def:pres-free-group. So the map is an isomorphism of groups onto $F_n$. Volume A3 proves associativity of this product in @prop:pres-free-is-group, with the uniqueness of reduced forms of @thm:pres-reduced-unique. Here associativity comes for free, from the associativity of concatenation.
+Part 2. For letters put $h(a^{+}) := h(a)$ and $h(a^{-}) := h(a)^{-1}$, so $h(\bar{x})\, h(x) = 1$. For words put $M(\varnothing) := 1$ and $M(v x) := M(v)\, h(x)$. Then $M(u v) = M(u)\, M(v)$ by induction on $v$. For a reduced word $w$ we have $M(\sigma_x(w)) = M(w)\, h(x)$. If $w \equiv w' \bar{x}$, then the right side is $M(w')\, h(\bar{x})\, h(x) = M(w')$, and otherwise the two sides agree by a judgement. So $M(\mathrm{red}(v)) = M(v)$ by induction on $v$. Let $H$ be $M$ on reduced words. Then $H(u \cdot v) = M(\mathrm{red}(u v)) = M(u v) = H(u)\, H(v)$, and $H(a^{+}) = h(a)$.
+
+Let $H'$ be another such homomorphism. It sends $\varnothing$ to $1$. Since $a^{+} \cdot a^{-} = \varnothing$, it sends $a^{-}$ to $h(a)^{-1}$. If $v x$ is reduced, then $v \cdot x = \sigma_x(v) = v x$, so $H'(v x) = H'(v)\, h(x)$. By induction on the length $H'(u) = H(u)$ for each reduced word $u$. A path of homomorphisms follows by function extensionality, since $G$ is a set.
+
+Part 3. In part 1 the work is the case distinction for $\sigma_x(w)$. It shows that the order of the cancellations does not matter. In @thm:scir-bouquet the work is the equivalence of part 1. Then associativity comes for free, from the associativity of concatenation. Volume A3 has a third proof in @prop:pres-free-is-group, with the uniqueness of reduced forms of @thm:pres-reduced-unique.
 :::
 
 ::: solution exr:scir-lean
