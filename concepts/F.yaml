@@ -9354,3 +9354,9 @@
     vi: bảng 2/n
   home: F12/02-mesopotamia-and-egypt/07-meso-unit-fractions
   prerequisites: [egyptian-fraction]
+- id: single-false-position
+  term:
+    en: single false position
+    vi: phương pháp giả định một lần
+  home: F12/02-mesopotamia-and-egypt/08-meso-false-position
+  prerequisites: [linear-equation]
