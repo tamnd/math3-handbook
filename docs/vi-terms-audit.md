@@ -7234,6 +7234,10 @@ Terms that the plan homes, by chapter, with the other words that recur.
 | 11 | harmonic conjugate; harmonic mean; point at infinity | điểm liên hợp điều hòa; trung bình điều hòa; điểm ở vô cực (một cách nói, không viết "vô tận") |
 | 11 | self-polar triangle; diagonal points; test with sides; with a ruler only | tam giác tự đối cực; điểm chéo; tiêu chuẩn khác phía; chỉ bằng thước thẳng (không chia vạch) |
 | 12 | Pascal's theorem; Brianchon's theorem; Feuerbach's theorem; Feuerbach point | định lý Pascal; định lý Brianchon; định lý Feuerbach; điểm Feuerbach |
+| 12 | Pascal line; opposite sides of a hexagon; double vertex | đường thẳng Pascal; hai cạnh đối nhau của lục giác; đỉnh kép (hai điểm kề nhau trùng nhau, cạnh là tiếp tuyến) |
+| 12 | hexagon (quadrilateral) circumscribed about ω; kite; rhombus | lục giác (tứ giác) ngoại tiếp ω; hình cánh diều; hình thoi |
+| 12 | touch from inside; touch from outside; the turn of the names | tiếp xúc trong; tiếp xúc ngoài; quay vòng tên các điểm |
+| 12 | shortlist (of the IMO); Problem G1; Solution 2 | danh sách rút gọn các bài toán đề xuất; Bài G1; Lời giải 2 (trong trích dẫn) |
 
 ### 5.54 Convex analysis (C17)
 
@@ -7333,6 +7337,11 @@ Terms that the plan homes, by chapter.
 | 8 | conic program; Lorentz cone; exponential cone; power cone | quy hoạch nón; nón Lorentz; nón mũ; nón lũy thừa |
 | 8 | conic representation; spectrahedron; spectrahedral shadow; linear matrix inequality | biểu diễn nón; phổ diện; bóng của phổ diện; bất đẳng thức ma trận tuyến tính |
 | 8 | S-lemma; robust linear program; symmetric cone; Euclidean Jordan algebra | S-bổ đề; quy hoạch tuyến tính bền vững; nón đối xứng; đại số Jordan Euclid |
+| 8 | fold; system of k folds; tower of folds; level; lift (extra variable) | phép gấp; hệ k phép gấp; tháp các phép gấp; tầng; biến phụ |
+| 8 | pointed cone; homogeneous cone; extreme ray; strict point | nón nhọn; nón thuần nhất; tia cực biên; điểm ngặt |
+| 8 | joint image; S-procedure; robust constraint; nominal | ảnh đồng thời; thủ tục S; ràng buộc bền vững; danh định |
+| 8 | elliptope; stadium; enlargement by the factor c | elliptope; hình sân vận động; nới rộng theo hệ số c |
+| 8 | idempotent; spin factor; Jordan-isomorphic; spectral function | phần tử lũy đẳng; nhân tử spin; đẳng cấu Jordan; hàm phổ |
 | 9 | conic duality theorem; weakly infeasible system; minimal face; facially exposed cone | định lý đối ngẫu nón; hệ vô nghiệm yếu; mặt tối thiểu; nón có mọi mặt lộ |
 | 9 | nice cone; exposing vector; facial reduction; singularity degree | nón đẹp; vectơ làm lộ mặt; phép rút gọn mặt; bậc kỳ dị |
 | 10 | hyperbolic polynomial; hyperbolicity cone; derivative cone | đa thức hypebolic; nón hypebolic; nón đạo hàm |
@@ -7545,6 +7554,34 @@ Words that need a choice:
 | countable choice; choice function; external, internal axiom of choice | tiên đề chọn đếm được; hàm chọn; tiên đề chọn ngoại tại, nội tại |
 | Diaconescu's theorem; split (quotient map); complement; distributivity | định lý Diaconescu; chẻ, as in đơn cấu chẻ of F6; phần bù; tính phân phối |
 | indirect proof; correct (step of a proof); injections (of a sum) | chứng minh gián tiếp (F2 names the rule quy về vô lý); hợp lệ; phép nhúng |
+| lex (functor); tensor product (of a presheaf and a functor) | khớp trái, as in G14; the chapter uses lex without a definition, so its first use in Section 7.8 adds "tức là bảo toàn các giới hạn hữu hạn"; tích tensor, as in the registry and F14 (tích tensor của các hàm tử) |
+| cofiltered; filter (in a poset); the filtering conditions | đối lọc, after phạm trù lọc of F6; bộ lọc, as in F6 and G1; các điều kiện lọc, after hàm tử lọc |
+| continuous functor; continuous flat functor; map of locales | hàm tử liên tục; hàm tử phẳng liên tục; ánh xạ locale, after topos locale |
+| irreducible closed set; generic point; open point; closed point | tập đóng bất khả quy, as in G14; điểm tổng quát, as in G14, because the generic of F9 names a generic model or subobject and is another idea; điểm mở; điểm đóng |
+| separate maps; separating class (of points); least rank | tách các ánh xạ; lớp tách, after tập tách; hạng nhỏ nhất |
+| atom; without atoms (atomless); regular open set | nguyên tử, as in tôpô nguyên tử; không có nguyên tử; tập mở chính quy, after phần tử chính quy |
+| defect; good pair; round (of the construction of a point); step; stage | chỗ khuyết, a plain phrase for an element that a finite covering family does not yet reach; cặp tốt; lượt, kept apart from vòng (loop) and chu trình (cycle); bước; giai đoạn, as above |
+| realization (of a graph) | hiện thực, after hiện thực hình học of the registry; not hiện thực hóa, which Chapter 11 uses for realizers, and not thể hiện, which names a Lean instance in Chapters 4 and 5 |
+| étale geometric morphism; local homeomorphism; map over $\mathcal{E}$; left $G$-torsor; trivial torsor | cấu xạ hình học étale; đồng phôi địa phương; ánh xạ trên $\mathcal{E}$; $G$-torsor trái; torsor tầm thường |
+| conjugacy class; transposition; $3$-cycle | lớp liên hợp; phép chuyển vị; chu trình độ dài $3$, as in the registry (xích is a chain) |
+| item (of a list); part (of a proposition) | phần, as in Chapters 1 to 6, so that mục stays for a Section and for a clause |
+| edge point; vertex point; stalk point (at $x$) | điểm cạnh; điểm đỉnh; điểm thớ |
+| essential image; terminal category; pushout | ảnh cốt yếu; phạm trù cuối; đối tích thớ, after tích thớ |
+| span (two arrows with one source); conjugate (a transformation by an equivalence) | cặp mũi tên chung nguồn, a phrase and no term; hợp thành ở hai phía, a phrase, so that liên hợp stays for adjoints and for conjugacy |
+| cofinite topology; Sierpiński space; singleton (set) | tôpô đối hữu hạn; không gian Sierpiński; tập một phần tử |
+| operator (Lawvere-Tierney topology); local operator | toán tử, the alias in concepts/F.yaml; toán tử địa phương, in the notes of Chapter 8 |
+| $j$-sheaf; dense for $j$; closed for $k$ | $j$-bó, after $G$-tập; trù mật đối với $j$; đóng đối với $k$ |
+| dense truth value; universal closure; closure (of a subobject) | giá trị chân lý trù mật; bao đóng phổ dụng; bao đóng |
+| geometric embedding; geometric surjection; subtopos (trivial, dense) | phép nhúng hình học, short phép nhúng, verb nhúng; phép toàn ánh hình học, short phép toàn ánh; topos con (tầm thường, trù mật) |
+| factorization (of a geometric morphism) | phân tích, as for phân tích qua |
+| injections (of a sum) in Chapter 8 | các ánh xạ vào các hạng tử, a phrase, because phép nhúng names the geometric embeddings in this chapter |
+| regular hull; slit; slit disk | bao chính quy; khe; đĩa có khe |
+| the operators “$u$ or” and “$u$ implies” | toán tử “$u$ hoặc”; toán tử “$u$ kéo theo” |
+| inflationary (operator) | làm lớn mỗi vật con, a phrase |
+| separated quotient; closed diagonal | thương tách; đường chéo đóng |
+| complete graph; subterminal graph; sizes (of a graph) | đồ thị đầy đủ; đồ thị dưới cuối; kích thước |
+| measure zero; swap (map) | độ đo không; phép đổi chỗ |
+| proceedings (of a conference) | kỷ yếu hội nghị |
 
 The concepts that F10 homes, by chapter:
 

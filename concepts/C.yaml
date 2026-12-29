@@ -8289,3 +8289,124 @@
   home: C17/07-polyhedra-complexity/08-lpcx-strongly-polynomial
   prerequisites: [simplex-method, polynomial-time]
   mathlib: none
+# C17 Convex Analysis, Chapter 8 Conic programs
+- id: conic-program
+  term:
+    en: conic program
+    vi: quy hoạch nón
+  forms:
+    en: [conic programs, conic optimization problem, conic linear program]
+    vi: [các quy hoạch nón, bài toán tối ưu nón]
+  home: C17/08-conic-programs/02-cprg-cones
+  prerequisites: [convex-cone, dual-cone, linear-program, weak-duality]
+  mathlib: none
+- id: lorentz-cone
+  term:
+    en: Lorentz cone
+    vi: nón Lorentz
+  forms:
+    en: [Lorentz cones, second-order cone, ice cream cone]
+    vi: [các nón Lorentz, nón bậc hai]
+  home: C17/08-conic-programs/02-cprg-cones
+  prerequisites: [convex-cone, self-dual-cone]
+  mathlib: none
+- id: exponential-cone
+  term:
+    en: exponential cone
+    vi: nón mũ
+  forms:
+    en: [exponential cones]
+    vi: [các nón mũ]
+  home: C17/08-conic-programs/02-cprg-cones
+  prerequisites: [convex-cone, epigraph, dual-cone]
+  mathlib: none
+- id: power-cone
+  term:
+    en: power cone
+    vi: nón lũy thừa
+  forms:
+    en: [power cones]
+    vi: [các nón lũy thừa]
+  home: C17/08-conic-programs/02-cprg-cones
+  prerequisites: [convex-cone, geometric-mean, dual-cone]
+  mathlib: none
+- id: linear-matrix-inequality
+  term:
+    en: linear matrix inequality
+    vi: bất đẳng thức ma trận tuyến tính
+  forms:
+    en: [linear matrix inequalities, LMI]
+    vi: [các bất đẳng thức ma trận tuyến tính]
+  home: C17/08-conic-programs/02-cprg-cones
+  prerequisites: [positive-semidefinite, semidefinite-program]
+  mathlib: none
+- id: conic-representation
+  term:
+    en: conic representation
+    vi: biểu diễn nón
+  forms:
+    en: [conic representations, representable set, cone-representable set]
+    vi: [các biểu diễn nón, tập biểu diễn được bằng nón]
+  home: C17/08-conic-programs/03-cprg-representable
+  prerequisites: [conic-program, convex-cone, affine-map]
+  mathlib: none
+- id: spectrahedron
+  term:
+    en: spectrahedron
+    vi: phổ diện
+  forms:
+    en: [spectrahedra]
+    vi: [các phổ diện]
+  home: C17/08-conic-programs/05-cprg-spectrahedra
+  prerequisites: [linear-matrix-inequality, positive-semidefinite]
+  mathlib: none
+- id: spectrahedral-shadow
+  term:
+    en: spectrahedral shadow
+    vi: bóng của phổ diện
+  forms:
+    en: [spectrahedral shadows, projected spectrahedron]
+    vi: [các bóng của phổ diện]
+  home: C17/08-conic-programs/05-cprg-spectrahedra
+  prerequisites: [spectrahedron, conic-representation]
+  mathlib: none
+- id: s-lemma
+  term:
+    en: S-lemma
+    vi: S-bổ đề
+  forms:
+    en: [S-procedure, S-lemma of Yakubovich]
+    vi: [thủ tục S]
+  home: C17/08-conic-programs/06-cprg-s-lemma
+  prerequisites: [quadratic-form, convex-cone, positive-semidefinite]
+  mathlib: none
+- id: robust-linear-program
+  term:
+    en: robust linear program
+    vi: quy hoạch tuyến tính bền vững
+  forms:
+    en: [robust linear programs, robust LP]
+    vi: [các quy hoạch tuyến tính bền vững]
+  home: C17/08-conic-programs/06-cprg-s-lemma
+  prerequisites: [linear-program, ellipsoid, lorentz-cone]
+  mathlib: none
+- id: euclidean-jordan-algebra
+  term:
+    en: Euclidean Jordan algebra
+    vi: đại số Jordan Euclid
+  forms:
+    en: [Euclidean Jordan algebras, formally real Jordan algebra]
+    vi: [các đại số Jordan Euclid]
+  home: C17/08-conic-programs/08-cprg-symmetric
+  prerequisites: [inner-product, self-adjoint-operator, idempotent-element]
+  mathlib: none
+- id: symmetric-cone
+  term:
+    en: symmetric cone
+    vi: nón đối xứng
+  forms:
+    en: [symmetric cones]
+    vi: [các nón đối xứng]
+  home: C17/08-conic-programs/08-cprg-symmetric
+  prerequisites: [self-dual-cone, euclidean-jordan-algebra]
+  mathlib: none

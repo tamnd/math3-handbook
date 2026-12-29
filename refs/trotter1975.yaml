@@ -1,0 +1,12 @@
+key: trotter1975
+type: article
+authors: [William T. Trotter]
+title: Inequalities in dimension theory for posets
+journal: Proceedings of the American Mathematical Society
+volume: 47
+number: 2
+year: 1975
+pages: 311-316
+doi: 10.1090/s0002-9939-1975-0369192-2
+open: true
+note: Proves that the dimension is at most the number of elements outside an antichain, when this number is at least 2, and deduces Hiraguchi's theorem with the width bound. Lists the earlier bounds of Hiraguchi and Bogart.

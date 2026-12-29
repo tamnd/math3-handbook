@@ -1,0 +1,9 @@
+title: "Cấu xạ hình học và điểm"
+budget: 34
+concepts: [geometric-morphism, inverse-image-functor-of-toposes, flat-functor, filtering-functor, morphism-of-sites, point-of-topos, sober-space, enough-points, coherent-site, deligne-theorem-on-points, torsor-in-topos, etale-geometric-morphism]
+figures: [f10-gmor-opening, f10-gmor-tensor, f10-gmor-filtering, f10-gmor-chain-point, f10-gmor-sober, f10-gmor-atomless, f10-gmor-deligne, f10-gmor-torsor]
+sources: [maclanemoerdijk1992, johnstone2002, artingrothendieckverdier1972, artingrothendieckverdier1972b, diaconescu1975b, barr1974]
+source: content/F10-topos-theory/07-geometric-morphisms/chapter.yaml
+source_hash: "65d38188"
+translator: agent
+reviewed_by: ""

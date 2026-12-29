@@ -9745,6 +9745,200 @@
     vi: định lý Diaconescu về tiên đề chọn
   home: F10/06-internal-logic/09-intl-choice
   prerequisites: [internal-axiom-of-choice, boolean-topos, power-object]
+# F10 Topos Theory, Chapter 7
+- id: geometric-morphism
+  term:
+    en: geometric morphism
+    vi: cấu xạ hình học
+  forms:
+    en: [geometric morphisms]
+    vi: [các cấu xạ hình học]
+  home: F10/07-geometric-morphisms/02-gmor-definition
+  prerequisites: [grothendieck-topos, adjunction, left-exact-functor]
+- id: inverse-image-functor-of-toposes
+  term:
+    en: inverse image functor
+    vi: hàm tử ảnh ngược
+  forms:
+    en: [inverse image functors, inverse image]
+    vi: [các hàm tử ảnh ngược]
+  home: F10/07-geometric-morphisms/02-gmor-definition
+  prerequisites: [geometric-morphism]
+- id: flat-functor
+  term:
+    en: flat functor
+    vi: hàm tử phẳng
+  forms:
+    en: [flat functors]
+    vi: [các hàm tử phẳng]
+  home: F10/07-geometric-morphisms/03-gmor-flat
+  prerequisites: [tensor-product-of-functors, left-exact-functor, category-of-elements, grothendieck-topos]
+- id: filtering-functor
+  term:
+    en: filtering functor
+    vi: hàm tử lọc
+  forms:
+    en: [filtering functors]
+    vi: [các hàm tử lọc]
+  home: F10/07-geometric-morphisms/04-gmor-filtering
+  prerequisites: [flat-functor, epimorphism, filtered-category]
+- id: morphism-of-sites
+  term:
+    en: morphism of sites
+    vi: cấu xạ site
+  forms:
+    en: [morphisms of sites]
+    vi: [các cấu xạ site]
+  home: F10/07-geometric-morphisms/05-gmor-continuous
+  prerequisites: [site, flat-functor, sheafification]
+- id: point-of-topos
+  term:
+    en: point of a topos
+    vi: điểm của topos
+  forms:
+    en: [points of a topos, point]
+    vi: [các điểm của topos]
+  home: F10/07-geometric-morphisms/06-gmor-points
+  prerequisites: [geometric-morphism, flat-functor, stalk]
+- id: sober-space
+  term:
+    en: sober space
+    vi: không gian sober
+  forms:
+    en: [sober spaces, sober]
+    vi: [các không gian sober]
+  home: F10/07-geometric-morphisms/06-gmor-points
+  prerequisites: [topological-space, closed-set, irreducible-space]
+- id: enough-points
+  term:
+    en: enough points
+    vi: đủ điểm
+  home: F10/07-geometric-morphisms/07-gmor-enough-points
+  prerequisites: [point-of-topos, grothendieck-topology]
+- id: coherent-site
+  term:
+    en: coherent site
+    vi: site mạch lạc
+  forms:
+    en: [coherent sites]
+    vi: [các site mạch lạc]
+  home: F10/07-geometric-morphisms/08-gmor-deligne
+  prerequisites: [site, grothendieck-topology, left-exact-functor]
+- id: deligne-theorem-on-points
+  term:
+    en: Deligne's theorem on points
+    vi: định lý Deligne về điểm
+  home: F10/07-geometric-morphisms/08-gmor-deligne
+  prerequisites: [coherent-site, enough-points, filtered-colimit]
+- id: torsor-in-topos
+  term:
+    en: torsor in a topos
+    vi: torsor trong topos
+  forms:
+    en: [torsors in a topos, torsor, torsors]
+    vi: [các torsor trong topos]
+  home: F10/07-geometric-morphisms/09-gmor-torsors
+  prerequisites: [group-action, grothendieck-topos, epimorphism]
+- id: etale-geometric-morphism
+  term:
+    en: étale geometric morphism
+    vi: cấu xạ hình học étale
+  forms:
+    en: [étale geometric morphisms]
+    vi: [các cấu xạ hình học étale]
+  home: F10/07-geometric-morphisms/09-gmor-torsors
+  prerequisites: [geometric-morphism, slice-category]
+# F10 Topos Theory, Chapter 8
+- id: lawvere-tierney-topology
+  term:
+    en: Lawvere-Tierney topology
+    vi: tôpô Lawvere-Tierney
+  forms:
+    en: [Lawvere-Tierney topologies, operator, operators, local operator]
+    vi: [các tôpô Lawvere-Tierney, toán tử, các toán tử, toán tử địa phương]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [elementary-topos, subobject-classifier, heyting-algebra]
+- id: universal-closure-operator
+  term:
+    en: universal closure operator
+    vi: toán tử bao đóng phổ dụng
+  forms:
+    en: [universal closure operators]
+    vi: [các toán tử bao đóng phổ dụng]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [elementary-topos, subobject]
+- id: dense-subobject
+  term:
+    en: dense subobject
+    vi: vật con trù mật
+  forms:
+    en: [dense subobjects, dense mono, dense monos]
+    vi: [các vật con trù mật, đơn cấu trù mật, các đơn cấu trù mật]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [lawvere-tierney-topology, subobject]
+- id: closed-subobject
+  term:
+    en: closed subobject
+    vi: vật con đóng
+  forms:
+    en: [closed subobjects]
+    vi: [các vật con đóng]
+  home: F10/08-lawvere-tierney/02-lawt-operators
+  prerequisites: [lawvere-tierney-topology, subobject]
+- id: geometric-embedding
+  term:
+    en: geometric embedding
+    vi: phép nhúng hình học
+  forms:
+    en: [geometric embeddings, embedding of toposes]
+    vi: [các phép nhúng hình học]
+  home: F10/08-lawvere-tierney/06-lawt-sheaf-topos
+  prerequisites: [geometric-morphism, fully-faithful-functor]
+- id: subtopos
+  term:
+    en: subtopos
+    vi: topos con
+  forms:
+    en: [subtoposes]
+    vi: [các topos con]
+  home: F10/08-lawvere-tierney/06-lawt-sheaf-topos
+  prerequisites: [geometric-embedding, lawvere-tierney-topology]
+- id: geometric-surjection
+  term:
+    en: geometric surjection
+    vi: phép toàn ánh hình học
+  forms:
+    en: [geometric surjections, surjection of toposes]
+    vi: [các phép toàn ánh hình học]
+  home: F10/08-lawvere-tierney/07-lawt-factorization
+  prerequisites: [geometric-morphism, faithful-functor]
+- id: double-negation-topology
+  term:
+    en: double negation topology
+    vi: tôpô phủ định kép
+  forms:
+    en: [double negation topologies]
+    vi: [các tôpô phủ định kép]
+  home: F10/08-lawvere-tierney/08-lawt-double-negation
+  prerequisites: [lawvere-tierney-topology, boolean-topos, regular-open-set]
+- id: open-subtopos
+  term:
+    en: open subtopos
+    vi: topos con mở
+  forms:
+    en: [open subtoposes]
+    vi: [các topos con mở]
+  home: F10/08-lawvere-tierney/09-lawt-subtoposes
+  prerequisites: [subtopos, slice-category]
+- id: closed-subtopos
+  term:
+    en: closed subtopos
+    vi: topos con đóng
+  forms:
+    en: [closed subtoposes]
+    vi: [các topos con đóng]
+  home: F10/08-lawvere-tierney/09-lawt-subtoposes
+  prerequisites: [subtopos, open-subtopos]
 # F11 Homotopy Type Theory, Chapter 1
 - id: judgmental-computation-rule
   term:

@@ -755,6 +755,9 @@ symbols:
     concept: minor
     volume: A1
     local:
+      - scope: D13/04-distributive-modular-lattices
+        meaning: 'the diamond, the lattice with a least element, a greatest element and three incomparable elements between them, as M_3'
+        concept: distributive-lattice
       - scope: G14/13-chern-classes
         meaning: 'the deformation space of a closed subscheme Z of X, as M_ZX; its fibre at 0 is the normal cone'
         concept: deformation-to-normal-cone
@@ -1961,6 +1964,9 @@ symbols:
     concept: complex-conjugate
     volume: S23
     local:
+      - scope: D13/04-distributive-modular-lattices
+        meaning: 'the closure of a set X in a closure system, the smallest closed set that contains X, as \overline{X}'
+        concept: closure-system
       - scope: P5/09-channel-coding
         meaning: 'the entropy rate of a stationary source, as \overline H'
       - scope: P5/04-equipartition
@@ -2005,6 +2011,9 @@ symbols:
         concept: directed-length
       - scope: F10/03-sheaves-sites
         meaning: 'the closure of a sieve S, or of a subpresheaf, for a Grothendieck topology, as \overline{S}'
+      - scope: F10/08-lawvere-tierney
+        meaning: 'the closure of a subobject A for an operator j, as \overline{A}'
+        concept: universal-closure-operator
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -2567,6 +2576,9 @@ symbols:
         concept: definable-set
       - scope: D15/02-balls-into-bins
         meaning: 'the exponent (1 + \delta)\ln(1 + \delta) - \delta of the Chernoff bound, as \varphi(\delta)'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the set of the join-irreducible elements below or equal to $x$'
+        concept: birkhoff-representation-theorem
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -2922,6 +2934,8 @@ symbols:
         meaning: 'the loss of an action a when theta is the parameter, as L(\theta, a)'
       - scope: D14/02-np-revisited
         meaning: the number of steps in the first r rounds of the simulation, as L(r)
+      - scope: C17/08-conic-programs
+        meaning: 'the map y \mapsto x \circ y of a Jordan algebra, as L(x)'
       - scope: T5/10-positive-characteristic
         meaning: 'the L-function of the quadratic extension of F_q(t) by the square root of g, as L(u, g)'
       - scope: N2/03-curves
@@ -2982,6 +2996,9 @@ symbols:
         meaning: 'the bound of a cheapest one-tree for the prices p of the vertices, as L(p)'
       - scope: C17/04-fenchel-rockafellar
         meaning: 'the Lagrangian of a problem with a cone constraint, as L(x, y) = f(x) + \langle G(x), y \rangle'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the lattice of the partitions in the box $a \times b$'
+        concept: integer-partition
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3015,6 +3032,8 @@ symbols:
         meaning: 'the confluent function of Tricomi, as U(a, c, z)'
       - scope: F13/05-provably-total
         meaning: 'the output of the run with the code s, as U(s)'
+      - scope: G26/06-mixed-volumes
+        meaning: 'the set of the outer unit normals of the facets of a polytope P, as U(P)'
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -3068,6 +3087,8 @@ symbols:
         meaning: the Stirling number of the second kind, as S(n, k)
       - scope: C17/07-polyhedra-complexity
         meaning: 'the points at distance at most \delta from a set K, as S(K, \delta)'
+      - scope: G26/06-mixed-volumes
+        meaning: 'the mixed area measure of n - 1 convex bodies, as S(K_1, ..., K_{n-1}, .), and the surface area of a convex body K, as S(K) = nW_1(K)'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -3692,6 +3713,8 @@ symbols:
         meaning: 'the Gibbs law e^{-U}/Z of a Langevin diffusion'
       - scope: C17/07-polyhedra-complexity
         meaning: 'the projection (x, t) \mapsto x of a wedge to its base'
+      - scope: D13/03-order-dimension
+        meaning: 'the sequence of the places in the second list of a realizer, read in the order of the first list'
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -3892,6 +3915,8 @@ symbols:
         meaning: 'the generating function of a small map, as V(x'', y)'
       - scope: P6/10-stochastic-control
         meaning: 'the value of a stopping problem, as V(x)'
+      - scope: G26/06-mixed-volumes
+        meaning: 'the mixed volume of n convex bodies, as V(K_1, ..., K_n), and the mixed volume with j copies of K and n - j copies of L, as V(K[j], L[n - j])'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -4118,6 +4143,8 @@ symbols:
         meaning: 'the unit ball of \mathbb{C}^n'
       - scope: G26/03-polytopes
         meaning: the Birkhoff polytope of the doubly stochastic n x n matrices
+      - scope: D13/03-order-dimension
+        meaning: 'the subsets of {1, ..., n}, ordered by inclusion'
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -4639,6 +4666,9 @@ symbols:
     concept: correlation
     volume: P1
     local:
+      - scope: D13/04-distributive-modular-lattices
+        meaning: 'the rank of an element x of a graded lattice, the length of each maximal chain of [\hat{0}, x], as \rho(x)'
+        concept: graded-poset
       - scope: P7/04-optimal-tests
         meaning: 'the affinity of two laws, the integral of \sqrt{pq} for their densities p and q, as \rho(P, Q)'
       - scope: P7/02-decision-theory
@@ -5388,6 +5418,8 @@ symbols:
         meaning: 'the difference between the kernel of a closed curve \Gamma and \frac12 \cot \frac{\sigma - s}{2}, as w(s, \sigma)'
       - scope: G26/02-convex-bodies
         meaning: 'the mean width of a convex body K, as w(K)'
+      - scope: D13/03-order-dimension
+        meaning: 'the width of a poset P, the largest size of an antichain, as w(P)'
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -5748,6 +5780,8 @@ symbols:
         meaning: 'with the upper index k, the sum of A_{n-j}^k a_j over j <= n for a series with the terms a_j'
       - scope: P7/12-convolution-theorem
         meaning: 'the scaled error \sqrt n (T_n - \psi(\theta_0)) of an estimator with the target at \theta_0'
+      - scope: D13/03-order-dimension
+        meaning: 'the standard example with 2n elements: a_i < b_j exactly when i != j'
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -5808,6 +5842,8 @@ symbols:
         scope: D5/02-linear-codes
       - scope: G12/10-compact-classification
         meaning: 'the group of the automorphisms of a root datum R, as Aut(R)'
+      - scope: C17/08-conic-programs
+        meaning: 'the linear bijections g with g K = K of a cone K, as \operatorname{Aut}(K)'
   - latex: 'c_g'
     meaning: conjugation by g, the map x to g x g^(-1)
     concept: conjugate-element
@@ -6007,6 +6043,9 @@ symbols:
         meaning: 'the mean cost of a control u from the time t and the state x, as J(t, x; u)'
       - scope: F10
         meaning: 'the set of the covering sieves of an object c for a topology J, as J(c)'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the lattice of the down-sets of a finite poset $P$, ordered by inclusion'
+        concept: lattice-of-down-sets
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -6142,6 +6181,9 @@ symbols:
         meaning: 'the closed linear span of the images U^n f of a vector f under a unitary operator U, as Z(f)'
       - scope: G16
         meaning: 'the open cylinder of radius R over a disc in the plane of q_1 and p_1, as Z(R)'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the zeta polynomial: the number of multichains $x_1 \le \dots \le x_{m-1}$ in $P$'
+        concept: zeta-polynomial
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -6397,6 +6439,9 @@ symbols:
         meaning: the Gauss sum of a character chi modulo q, the sum of chi(n) e(n/q), as g(\chi)
       - scope: P6/10-stochastic-control
         meaning: 'the final cost of a control problem, as g(x)'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the numbers of elements of a down-set $D$ in the chains of a chain partition'
+        concept: chain-partition
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -6994,6 +7039,9 @@ symbols:
       - scope: A15/04-transfer
         meaning: 'the Schur multiplier of a perfect group G, as M(G)'
         concept: schur-multiplier
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the partner of a proposer $p$ or of a receiver $r$ in a matching $M$'
+        concept: stable-matching
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -8450,6 +8498,13 @@ symbols:
         meaning: 'the strongly minimal set \varphi(\mathfrak{M}, a'') in the model \mathfrak{M}, as D(\mathfrak{M}, a'')'
       - scope: G26/05-brunn-minkowski
         meaning: 'the first variation of the volume of a convex body K in the direction of L, as D(K, L)'
+      - scope: D13/03-order-dimension
+        meaning: 'the set of the elements strictly below x in a poset, as D(x)'
+      - scope: G26/06-mixed-volumes
+        meaning: 'the mixed discriminant of k linear maps, as D(A_1, ..., A_k)'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the Dedekind number, the number of down-sets of $B_n$'
+        concept: lattice-of-down-sets
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -10342,6 +10397,8 @@ symbols:
     local:
       - scope: G26/05-brunn-minkowski
         meaning: the volume of the unit ball B of R^n
+      - scope: G26/06-mixed-volumes
+        meaning: 'the volume of the unit ball B of R^n'
   - latex: '\underline{\dim}_B .'
     meaning: the lower box-counting dimension of a bounded set
     concept: upper-box-counting-dimension
@@ -10728,6 +10785,8 @@ symbols:
     local:
       - scope: F10
         meaning: 'the category of the sheaves on a site (C, J), as \mathsf{Sh}(\mathcal{C}, J)'
+      - scope: F10/07-geometric-morphisms
+        meaning: 'the sheaves on a frame L with the join topology'
   - latex: 'F_x'
     meaning: the stalk of a presheaf F at a point x, the colimit of the sets F(U) over the open sets U that contain x
     concept: stalk
@@ -11878,6 +11937,9 @@ symbols:
         meaning: 'the Mellin transform of f, the integral of f(x) x^{s - 1} over (0, \infty)'
       - scope: F10/01-presheaf-categories
         meaning: 'the pullback along f: of a sieve along an arrow, as f^* S, or of a presheaf along a functor, as f^* P'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the map $D \mapsto f^{-1}(D)$ from $J(Q)$ to $J(P)$ for an order-preserving map $f : P \to Q$'
+        concept: lattice-homomorphism
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -12988,6 +13050,9 @@ symbols:
       - scope: G24/06-homothety-spiral
         meaning: 'the Nagel point of a triangle ABC, as N_a'
         concept: nagel-point
+      - scope: D13/04-distributive-modular-lattices
+        meaning: 'the pentagon, the lattice with the elements \hat{0} < a < c < \hat{1} and b, with b incomparable to a and c, as N_5'
+        concept: modular-lattice
       - scope: C5/08-mixture-models
         meaning: the soft count N_j of component j, the sum of its responsibilities
       - scope: N11/09-de-giorgi-nash-moser
@@ -14111,6 +14176,13 @@ symbols:
     meaning: the set of the irreducible characters of a finite group G; with a bar, as \operatorname{Irr}(G \mid \theta), those whose restriction to a normal subgroup N contains theta (Chapter 6)
     concept: irreducible-character
     volume: A8
+    local:
+      - scope: D13/04-distributive-modular-lattices
+        meaning: 'the set of the join-irreducible elements of a lattice L, as \operatorname{Irr}(L)'
+        concept: join-irreducible-element
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the poset of the join-irreducible elements of a lattice $L$'
+        concept: join-irreducible-element
   - latex: '\chi_{\mathrm{reg}}'
     meaning: the character of the regular representation, |G| at 1 and 0 elsewhere
     concept: regular-character
@@ -17787,6 +17859,8 @@ symbols:
     local:
       - scope: N20/02-lipschitz-functions
         meaning: the cube with the center of the cube Q and 5/4 times its side
+      - scope: D13/03-order-dimension
+        meaning: 'the reverse of a linear order Q'
   - latex: 'NF'
     meaning: the nontangential maximal function of a function F on the half-space
     concept: carleson-measure
@@ -20023,6 +20097,11 @@ symbols:
       - scope: G24/07-lengths-sines
         meaning: 'the isogonal conjugate of a point P off the side lines of a triangle, as P^*'
         concept: isogonal-conjugate
+      - scope: D13/03-order-dimension
+        meaning: 'the dual of a poset P, with each relation reversed'
+      - scope: D13/05-birkhoff-representation
+        meaning: 'the dual of a poset $P$, with the order reversed'
+        concept: partial-order
   - latex: 'P_\theta^T'
     meaning: 'the law of the statistic T under P_\theta'
     volume: P7
@@ -22656,6 +22735,15 @@ symbols:
     meaning: 'the bit size of a rational number, vector or matrix r, as \operatorname{size}(r)'
     concept: bit-length-linear-program
     volume: C17
+  # C17 Convex Analysis, Chapter 8
+  - latex: '\mathbb{L}^{.}'
+    meaning: 'the Lorentz cone of the pairs (x, t) in R^n x R with \lVert x \rVert \le t, as \mathbb{L}^{n+1}'
+    concept: lorentz-cone
+    volume: C17
+  - latex: 'K_{\exp}'
+    meaning: 'the exponential cone, the closure of the set of the (x, y, z) with y > 0 and y e^{x/y} \le z'
+    concept: exponential-cone
+    volume: C17
   # F10 Topos Theory, Chapter 1
   - latex: 'f_!'
     meaning: 'the left adjoint of f^* for a functor f between small categories'
@@ -22808,6 +22896,67 @@ symbols:
     meaning: 'the largest open set on which a formula \phi holds, in the topos \mathsf{Sh}(X)'
     concept: kripke-joyal-semantics
     volume: F10
+  # F10 Topos Theory, Chapter 7
+  - latex: '\mathsf{Geom}(\mathcal{F}, \mathcal{E})'
+    meaning: 'the category of the geometric morphisms from \mathcal{F} to \mathcal{E} and the transformations between their inverse images'
+    concept: geometric-morphism
+    volume: F10
+  - latex: 'P \otimes_{\mathcal{C}} A'
+    meaning: 'the tensor product of a presheaf P and a functor A \colon \mathcal{C} \to \mathcal{E}'
+    concept: tensor-product-of-functors
+    volume: F10
+  - latex: '\mathsf{Flat}(\mathcal{C}, \mathcal{E})'
+    meaning: 'the category of the flat functors from \mathcal{C} to a topos \mathcal{E}'
+    concept: flat-functor
+    volume: F10
+  - latex: '\mathsf{Flat}_J(\mathcal{C}, \mathcal{E})'
+    meaning: 'the category of the continuous flat functors on a site (\mathcal{C}, J)'
+    concept: flat-functor
+    volume: F10
+  - latex: '\mathsf{Pt}(\mathcal{E})'
+    meaning: 'the category of the points of a topos \mathcal{E}'
+    concept: point-of-topos
+    volume: F10
+  - latex: 'X_p'
+    meaning: 'the stalk p^\ast X of an object X at a point p of a topos'
+    concept: point-of-topos
+    volume: F10
+  - latex: 'S_p'
+    meaning: 'the part of A_p(c) that a sieve S reaches at a point p, the union of the images of the A_p(f) for f in S'
+    concept: enough-points
+    volume: F10
+  - latex: '\mathsf{Geom}_{\mathcal{E}}(\mathcal{F}, \mathcal{E}/X)'
+    meaning: 'the maps over \mathcal{E} into a slice \mathcal{E}/X'
+    concept: etale-geometric-morphism
+    volume: F10
+  - latex: '\mathsf{Tors}_G(\mathcal{E})'
+    meaning: 'the left G-torsors in \mathcal{E}'
+    concept: torsor-in-topos
+    volume: F10
+  - latex: '\Omega_j'
+    meaning: 'the equalizer of j and the identity of \Omega, which classifies the closed subobjects'
+    concept: lawvere-tierney-topology
+    volume: F10
+  - latex: '\mathsf{Sh}_j(\mathcal{E})'
+    meaning: 'the $j$-sheaves of a topos $\mathcal{E}$'
+    concept: subtopos
+    volume: F10
+  - latex: 'j_f'
+    meaning: 'the operator of a geometric morphism f, whose closure is the inverse image of f_* f^* A along the unit'
+    concept: subtopos
+    volume: F10
+  - latex: '\neg\neg'
+    meaning: 'the double negation operator on \Omega'
+    concept: double-negation-topology
+    volume: F10
+  - latex: 'u \Rightarrow {-}'
+    meaning: 'the operator of the open subtopos of a subterminal object u'
+    concept: open-subtopos
+    volume: F10
+  - latex: 'u \vee {-}'
+    meaning: 'the operator of the closed subtopos of a subterminal object u'
+    concept: closed-subtopos
+    volume: F10
   # F11 Homotopy Type Theory, Chapter 1
   - latex: '. := .'
     meaning: a is defined to be b, so that a \equiv b
@@ -22899,3 +23048,21 @@ symbols:
     meaning: the bound of the layer i on \nu_i
     concept: layered-induction
     volume: D15
+  # D13 Posets, Lattices and Matroids, Chapter 3
+  - latex: 'P - x'
+    meaning: 'the subposet of a poset P on the elements other than x, as P - x'
+    concept: partial-order
+    volume: D13
+  - latex: 'D_z'
+    meaning: 'the elements of an antichain A strictly below an element z outside A, as D_z'
+    concept: antichain
+    volume: D13
+  - latex: 'U_z'
+    meaning: 'the elements of an antichain A strictly above an element z outside A, as U_z'
+    concept: antichain
+    volume: D13
+  # D13 Posets, Lattices and Matroids, Chapter 5
+  - latex: '{\uparrow} .'
+    meaning: 'the set of the elements $y \ge x$ of a poset, as ${\uparrow} x$'
+    concept: partial-order
+    volume: D13

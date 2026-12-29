@@ -12,8 +12,8 @@ from mhb.figlib import FULL, figure, tint
 TITLES = {1: "Directed angles", 2: "Angle chasing", 3: "Radical axis", 4: "Ceva, Menelaus", 5: "Triangle circles",
           6: "Homothety", 7: "Sines, lengths", 8: "Complex numbers", 9: "Barycentric", 10: "Inversion",
           11: "Poles, polars", 12: "Feuerbach"}
-PARTS = {"I": [1, 2, 3], "II": [4, 5, 6], "III": [7, 9, 8], "IV": [11, 12, 10]}
-USES = {2: [1], 3: [1, 2], 4: [1, 3], 5: [2, 3, 4], 6: [2, 3, 5], 7: [2, 4], 8: [1, 5, 6], 9: [3, 4, 5, 7],
+PARTS = {"I": [1, 2, 3], "II": [4, 5, 6], "III": [9, 7, 8], "IV": [12, 11, 10]}
+USES = {2: [1], 3: [1, 2], 4: [1, 3], 5: [2, 3, 4], 6: [2, 3, 5], 7: [2, 4, 5], 8: [1, 5, 6], 9: [3, 4, 5, 7],
         10: [3, 5, 6], 11: [3, 4, 7, 10], 12: [5, 6, 9, 10, 11]}
 assert all(u < c for c, us in USES.items() for u in us)   # no cycle: every use goes back
 
@@ -29,8 +29,8 @@ def reach(edges):
 USED = {(u, c) for c, us in USES.items() for u in us}
 ALL = reach(USED)
 ARROWS = sorted((a, b) for a, b in USED if not any((a, m) in ALL and (m, b) in ALL for m in TITLES))
-assert ARROWS == [(1, 2), (2, 3), (3, 4), (4, 5), (4, 7), (5, 6), (5, 9), (6, 8), (6, 10), (7, 9), (7, 11), (9, 12),
-                  (10, 11), (11, 12)]
+assert ARROWS == [(1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (5, 7), (6, 8), (6, 10), (7, 9), (7, 11), (9, 12), (10, 11),
+                  (11, 12)]
 assert USED <= reach(ARROWS)
 
 # The reading paths. Chapter 8 uses Chapter 6 only for its problems on spiral similarity, and the path of coordinates
@@ -47,11 +47,10 @@ BOX = {n: (x - W / 2, y - H / 2, x + W / 2, y + H / 2) for n, (x, y) in AT.items
 FRAME = {p: (0.1, YS[j] - 0.8, 18.7, YS[j] + 1.25) for j, p in enumerate(PARTS)}
 
 g = 0.08
-LOW, RIGHT, BETWEEN = -0.65, 19.3, (YS[0] - 0.8 + YS[1] + 1.25) / 2
+RIGHT, BETWEEN = 19.3, (YS[0] - 0.8 + YS[1] + 1.25) / 2
 ROUTE = {
     (3, 4): [(XS[2], BOX[3][1] - g), (XS[2], BETWEEN), (XS[0], BETWEEN), (XS[0], BOX[4][3] + g)],
     (6, 10): [(BOX[6][2] + g, YS[1]), (RIGHT, YS[1]), (RIGHT, YS[3]), (BOX[10][2] + g, YS[3])],
-    (10, 11): [(XS[2], BOX[10][1] - g), (XS[2], LOW), (XS[0], LOW), (XS[0], BOX[11][1] - g)],
 }
 for a, b in ARROWS:
     if (a, b) in ROUTE:
@@ -87,10 +86,9 @@ assert not any(cross(*s, *t) for e in SEGS for f in SEGS if e < f for s in SEGS[
 
 ALT = ("Twelve boxes, one for each chapter of the book, with its number and a short title, in four labeled frames, one "
        "below the other. From left to right, the frame of Part I has Chapters 1, 2 and 3, Part II has 4, 5 and 6, "
-       "Part III has 7, 9 and 8, and Part IV has 11, 12 and 10. Arrows go right from 1 to 2, 2 to 3, 4 to 5, 5 to 6, "
-       "7 to 9 and 11 to 12. Arrows go down from 4 to 7, 7 to 11, 5 to 9, 9 to 12 and 6 to 8. An arrow goes from 3 "
-       "back to the left side and down to 4. An arrow from 6 runs along the right side down to 10, and an arrow "
-       "from 10 runs along the bottom to 11.")
+       "Part III has 9, 7 and 8, and Part IV has 12, 11 and 10. Arrows go right from 1 to 2, 2 to 3, 4 to 5 and 5 to 6. "
+       "Arrows go left from 7 to 9, 10 to 11 and 11 to 12. Arrows go down from 5 to 7, 7 to 11, 9 to 12 and 6 to 8. An "
+       "arrow goes from 3 back to the left side and down to 4. An arrow from 6 runs along the right side down to 10.")
 
 
 @figure("g24-front-chapter-graph", size=(FULL, 2.9), alt=ALT)

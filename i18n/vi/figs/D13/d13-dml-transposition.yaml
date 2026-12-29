@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-dml-transposition.py in Vietnamese.
+alt:
+  d13-dml-transposition: "Hai hình thoi, mỗi hình gồm năm chấm. Hình thoi dưới, bên trái, có chấm dưới cùng là {000}, ba đường thẳng sinh bởi 100, 010 và 110 ở giữa, và mặt phẳng a ở trên cùng. Hình thoi trên, bên phải, cao hơn một hàng, có đường thẳng b ở dưới cùng, ba mặt phẳng chứa 001 ở giữa, và cả không gian ở trên cùng. Một mũi tên từ hình thoi dưới đến hình thoi trên có nhãn x tương ứng với x hội b, và một mũi tên nét đứt theo chiều ngược lại có nhãn y tương ứng với y giao a. Mỗi phần tử tương ứng với phần tử ở cùng vị trí trong hình thoi kia."
