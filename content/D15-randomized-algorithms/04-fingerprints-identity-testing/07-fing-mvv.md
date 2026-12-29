@@ -12,7 +12,8 @@ Now we put the pieces together. The algorithm of Mulmuley, Vazirani and Vazirani
 ## The theorem
 
 Let $G$ have the left vertices $u_1, \dots, u_n$, the right vertices $v_1, \dots, v_n$, and a positive integer weight $w(ij)$ on each edge $u_i v_j$. The weight of a perfect matching $\sigma$ is $w(\sigma) = \sum_i w(i\sigma(i))$. Let $B$ be the $n \times n$ matrix with
-$$ B_{ij} = 2^{w(ij)} \text{ if } u_i v_j \text{ is an edge}, \qquad B_{ij} = 0 \text{ otherwise} . $$
+$$ B_{ij} = 2^{w(ij)} \text{ if } u_i v_j \text{ is an edge}, \qquad
+    B_{ij} = 0 \text{ otherwise} . $$
 Let $B^{(ij)}$ be $B$ without row $i$ and column $j$, so that $\det B^{(ij)}$ is a [[minor|minor]] of $B$.
 
 ::: theorem thm:fing-mvv-matching (Mulmuley, Vazirani and Vazirani) {lean="none: planned for Math3/D15/Ch04Fingerprints.lean, which is not written yet"}
@@ -28,7 +29,8 @@ Part 1. By @eq:det-formula, $\det B = \sum_\sigma \operatorname{sgn}(\sigma) \pr
 Part 2. Fix an edge $u_i v_j$. Let $B'$ be the matrix $B$ with row $i$ changed: keep the entry $B_{ij} = 2^{w(ij)}$, and put $0$ at every other place of row $i$. The cofactor expansion along row $i$ (@prop:cofactor-expansion) has only one nonzero term, so
 $$ \det B' = (-1)^{i+j} \, 2^{w(ij)} \det B^{(ij)} . $$
 By @eq:det-formula, a permutation $\sigma$ gives a nonzero term in $\det B'$ only if $\sigma(i) = j$ and $\sigma$ is a perfect matching. Its term is the same as in $\det B$. So
-$$ \det B' = \sum_{\sigma \text{ perfect matching}, \ \sigma(i) = j} \operatorname{sgn}(\sigma) \, 2^{w(\sigma)} . $$
+$$ \det B' = \sum_{\sigma \text{ perfect matching}, \ \sigma(i) = j}
+    \operatorname{sgn}(\sigma) \, 2^{w(\sigma)} . $$
 If $u_i v_j \in M$, this sum contains the term $\pm 2^W$ of $M$, and all its other terms are multiples of $2^{W+1}$. So $\det B' = 2^W \cdot (\text{odd})$. If $u_i v_j \notin M$, every term is a multiple of $2^{W+1}$, so $\det B' = 2^W \cdot (\text{even})$, where the even number can be $0$. Since $\bigl|\det B^{(ij)}\bigr| \, 2^{w(ij)} = |\det B'|$, part 2 follows.
 :::
 
@@ -53,11 +55,11 @@ Let $G$ be a bipartite graph with $n$ vertices on each side, $m$ edges and a per
 Line 6 outputs $M'$ only if it is a perfect matching. Let $\mathcal{F}$ be the family of the perfect matchings of $G$, as sets of edges. It is a nonempty family of subsets of the $m$ edges. By @thm:fing-isolation with $N = 2m$, the matching of minimum weight is unique with probability at least $1 - \frac{m}{2m} = \frac{1}{2}$. In this case, @thm:fing-mvv-matching shows that line 4 finds the right $W$ and that line 5 gives $M' = M$. So line 6 outputs $M$.
 :::
 
-Each line is a parallel step. Lines 1, 2, 5 and 6 work on each entry or edge separately, and with polynomially many processors each takes time $O(\log n)$. Line 3 uses the algorithm of Pan from @sec:fing-isolation, with entries of $\ell = 2m + 1$ bits: time $O(\log^2 n)$ on $O(n^{3.5} m)$ processors. So a perfect matching can be found in RNC. This is the **RNC matching algorithm**. Its answer, when it gives one, is always right. After $j$ independent runs, the probability that all fail is at most $2^{-j}$.
+Each line is a parallel step. Lines 1, 2, 5 and 6 work on each entry or edge separately, and with polynomially many processors each takes time $O(\log n)$. Line 3 uses the algorithm of Pan from @sec:fing-isolation, with entries of $\ell = 2m + 1$ bits: time $O(\log^2 n)$ on $O(n^{3.5} m)$ processors. So a perfect matching can be found in RNC. This is the **RNC matching algorithm**. Its answer, when it gives one, is always right, and $j$ independent runs all fail with probability at most $2^{-j}$.
 
 For general graphs, Mulmuley, Vazirani and Vazirani use the Tutte matrix with the entries $\pm 2^{w(ij)}$ in the same way. Then $2^{2W}$ is the largest power of $2$ that divides the determinant [@mulmuley1987]. Here we prove only the bipartite case. We checked the general statement on $2000$ random graphs with $4$ or $6$ vertices, each pair joined with probability $0.6$ and weights from $\{1, \dots, 2m\}$, seed PCG $(2026, 6)$. In all $1577$ graphs with a unique perfect matching of minimum weight, $2^{2W}$ was the largest power of $2$ that divides the determinant.
 
-We also ran the steps of @alg:fing-mvv on $1000$ random bipartite graphs. Each graph had $n$ vertices on each side, with $n$ uniform from $\{3, 4, 5, 6\}$, and each of the $n^2$ edges with probability $0.6$. The weights came from $\{1, \dots, 2m\}$, and the seed was PCG $(2026, 1000)$. Of the $1000$ graphs, $830$ had a perfect matching. In $798$ of them the matching of minimum weight was unique, and the algorithm returned it every time. This is $96\%$, far above the bound $\frac{1}{2}$. In the other $32$ graphs, $\det B$ was $0$ in $6$ cases, and in no case did the test return a matching of minimum weight. The Go code below runs lines 2 to 5.
+We also ran the steps of @alg:fing-mvv on $1000$ random bipartite graphs. Each graph had $n$ vertices on each side, with $n$ uniform from $\{3, 4, 5, 6\}$, and each of the $n^2$ edges with probability $0.6$. The weights came from $\{1, \dots, 2m\}$, and the seed was PCG $(2026, 1000)$. Of the $1000$ graphs, $830$ had a perfect matching. In $798$ of them the matching of minimum weight was unique, and the algorithm returned it every time. This is $96\%$, far above the bound $\frac{1}{2}$. In the other $32$ graphs, $\det B$ was $0$ in $6$ cases, and in none of these $32$ graphs did the algorithm return a matching of minimum weight. The Go code below runs lines 2 to 5.
 
 ```go file=examples/D15/fingerprint/fingerprint.go region=mvv
 // MVVMatrix returns the matrix B with B_ij = 2^w(ij) on the edges and 0 elsewhere.
@@ -95,9 +97,10 @@ func Minor(b [][]*big.Int, i, j int) *big.Int {
 }
 
 // MVV runs the steps of the algorithm of Mulmuley, Vazirani and Vazirani on a bipartite graph with weights. It
-// returns W, the exponent of the largest power of 2 that divides det B, and the set of edges ij for which
-// |minor_ij| 2^w(ij) / 2^W is an odd integer. If det B = 0 it returns ok = false. Each edge is tested on its own,
-// so on a parallel machine all the tests run at once.
+// returns W, the exponent of the largest power of 2 that divides det B, and sigma. For each row i, sigma[i] is the
+// last j for which |minor_ij| 2^w(ij) / 2^W is an odd integer, or -1 if there is no such j. If the matching of
+// minimum weight is unique, the edges i sigma[i] form it. If det B = 0 it returns ok = false. Each edge is tested
+// on its own, so on a parallel machine all the tests run at once.
 func MVV(adj [][]bool, w [][]int) (W int, sigma []int, ok bool) {
     b := MVVMatrix(adj, w)
     d := DetBig(b)
@@ -128,11 +131,15 @@ func MVV(adj [][]bool, w [][]int) (W int, sigma []int, ok bool) {
 
 ::: example ex:fing-mvv-k33 (The minors for the three by three graph)
 Take $K_{3,3}$ with the weights of @ex:fing-isolation-k33. The matching $123$ of weight $W = 10$ is the unique one of minimum weight. The other matchings have the weights $16, 18, 27, 21, 24$. So
-$$ \det B = 2^{10} - 2^{16} - 2^{18} + 2^{27} + 2^{21} - 2^{24} = 119211008 = 2^{10} \cdot 116417 , $$
+$$ \det B = 2^{10} - 2^{16} - 2^{18} + 2^{27} + 2^{21} - 2^{24}
+    = 119211008 = 2^{10} \cdot 116417 , $$
 with the sign $+1$ for $123$, $231$, $312$ and $-1$ for $132$, $213$, $321$. The number $116417$ is odd, as part 1 of @thm:fing-mvv-matching says. The nine minors $\det B^{(ij)}$, row by row, are
-$$ \begin{matrix} -8064 & -1046528 & -3584 \\ -57344 & -8388096 & -262016 \\ 57344 & -126976 & -4080 \end{matrix} $$
+$$ \begin{matrix} -8064 & -1046528 & -3584 \\
+    -57344 & -8388096 & -262016 \\
+    57344 & -126976 & -4080 \end{matrix} $$
 For example $\det B^{(11)} = 2^1 \cdot 2^6 - 2^9 \cdot 2^4 = -8064 = -2^7 \cdot 63$. So $\bigl|\det B^{(11)}\bigr| \, 2^3 = 2^{10} \cdot 63$, and the quotient by $2^{10}$ is the odd number $63$: the edge $u_1 v_1$ passes the test. The exponents of $2$ in $\bigl|\det B^{(ij)}\bigr| \, 2^{w(ij)}$ are
-$$ \begin{matrix} 10 & 18 & 21 \\ 18 & 10 & 16 \\ 24 & 16 & 10 \end{matrix} $$
+$$ \begin{matrix} 10 & 18 & 21 \\ 18 & 10 & 16 \\
+    24 & 16 & 10 \end{matrix} $$
 Exactly the three cells of the diagonal have the exponent $W = 10$. So the algorithm returns $M' = \{u_1 v_1, u_2 v_2, u_3 v_3\}$. @fig:fing-mvv shows the weights and the exponents.
 :::
 

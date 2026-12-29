@@ -57,7 +57,7 @@ $$ \pi(2^t) \ge \frac{2^t - t - 1}{t} . $$
 ::: proof
 Let $k = 2^{t-1}$, so that $2k = 2^t$. Write the central binomial coefficient $\binom{2k}{k} = \frac{(2k)!}{k! \, k!}$ as a product of primes, by @thm:fundamental-theorem-arithmetic. A prime $p > 2k$ divides none of the factors of $(2k)!$, so it does not divide $\binom{2k}{k}$.
 
-Fix a prime $p \le 2k$. For each $j \ge 1$, exactly $\lfloor n/p^j \rfloor$ of the numbers $1, \dots, n$ are multiples of $p^j$. A number $m \le n$ is counted once for each $j$ with $p^j \mid m$. So the exponent of $p$ in $n!$ is $\sum_{j \ge 1} \lfloor n/p^j \rfloor$. The exponent of $p$ in $\binom{2k}{k}$ is therefore
+Fix a prime $p \le 2k$. For $N \ge 1$ and $j \ge 1$, exactly $\lfloor N/p^j \rfloor$ of the numbers $1, \dots, N$ are multiples of $p^j$. A number $m \le N$ is counted once for each $j$ with $p^j \mid m$. So the exponent of $p$ in $N!$ is $\sum_{j \ge 1} \lfloor N/p^j \rfloor$. The exponent of $p$ in $\binom{2k}{k}$ is therefore
 $$ e_p = \sum_{j \ge 1} \Bigl( \Bigl\lfloor \frac{2k}{p^j} \Bigr\rfloor
    - 2 \Bigl\lfloor \frac{k}{p^j} \Bigr\rfloor \Bigr) . $$
 For each real $y$, the number $\lfloor 2y \rfloor - 2\lfloor y \rfloor$ is $0$ or $1$. The term for $j$ is $0$ when $p^j > 2k$. So $e_p$ is at most the number of $j \ge 1$ with $p^j \le 2k$, and $p^{e_p} \le 2k$.
@@ -73,7 +73,7 @@ We recall the tool from D3 Chapter 10. Let $F$ be a field, and let $P \in F[x_1,
 
 Let $C$ be a circuit of size $s$ in $k \le s$ variables. Put
 $$ t = 2s + 6, \qquad M = 2^t, \qquad K = 2^{s+1} . $$
-The test below checks whether a number is prime with the algorithm of Agrawal, Kayal and Saxena [@agrawal2004]. This algorithm is deterministic and runs in time polynomial in the number of bits.
+The test below checks whether a number is prime with the algorithm of Agrawal, Kayal and Saxena [@agrawal2004], which we use without proof. It is deterministic and runs in time polynomial in the number of bits.
 
 ::: algorithm alg:fing-circuit-test (Random test for a circuit)
 1. choose $a_1, \dots, a_k$ independently and uniformly from $\{1, \dots, K\}$
@@ -83,9 +83,9 @@ The test below checks whether a number is prime with the algorithm of Agrawal, K
 5. output "not zero" if the value of $g_s$ is not $0$ modulo $q$, and "zero" otherwise
 :::
 
-Every number in the test has at most $t = 2s + 6$ bits. Line 2 runs the prime test at most $4t$ times, and line 4 does $s$ operations modulo $q$. So the test runs in time polynomial in $s$.
+Every number in the test has at most $t + 1 = 2s + 7$ bits. Line 2 runs the prime test at most $4t$ times, and line 4 does $s$ operations modulo $q$. So the test runs in time polynomial in $s$.
 
-::: proposition prop:fing-circuit-test (Polynomial identity testing is in coRP) {lean="none: planned for Math3/D15/Ch04Fingerprints.lean, which is not written yet"}
+::: proposition prop:fing-circuit-test (A random test for circuits) {lean="none: planned for Math3/D15/Ch04Fingerprints.lean, which is not written yet"}
 Let $C$ be an arithmetic circuit of size $s \ge 1$. If $C$ computes the zero polynomial, then @alg:fing-circuit-test outputs "zero". If $C$ computes a nonzero polynomial, then it outputs "not zero" with probability greater than $\frac{1}{2}$.
 :::
 
@@ -97,18 +97,20 @@ If $C$ computes the zero polynomial, then $c = 0$. So the test outputs "zero" in
 Let $C$ compute a nonzero polynomial $P$. The test errs only in one of three events.
 
 $E_1$: line 2 finds no prime. Each try gives a prime in $(K, M]$ with probability $(\pi(M) - \pi(K))/M$. By @lem:fing-many-primes, $\pi(M) - \pi(K) \ge \frac{M - t - 1}{t} - K$. We show that this is at least $\frac{M}{2t}$, that is, $M \ge 2tK + 2(t + 1)$. Since $K \ge 4$, we have $2(t + 1) \le tK$, so it is enough that $3tK \le M$. This reads $3(2s + 6) 2^{s+1} \le 2^{2s+6}$, that is, $3(s + 3) \le 2^{s+4}$, which is true for all $s \ge 0$. So each try fails with probability at most $1 - \frac{1}{2t}$. The tries are independent, and $1 - y \le e^{-y}$, so
-$$ \mathbb{P}(E_1) \le \Bigl(1 - \frac{1}{2t}\Bigr)^{4t} \le e^{-2} < 0.136 . $$
+$$ \mathbb{P}(E_1) \le \Bigl(1 - \frac{1}{2t}\Bigr)^{4t}
+    \le e^{-2} < 0.136 . $$
 
 $E_2$: $c = 0$. The degree of $P$ is at most $2^{s-1}$, so @thm:gmx-schwartz-zippel over $\mathbb{Q}$ with $S = \{1, \dots, K\}$ gives $\mathbb{P}(E_2) \le 2^{s-1}/2^{s+1} = \frac{1}{4}$.
 
-$E_3$: $c \ne 0$, line 2 finds $q$, and $q$ divides $c$. Fix $a$ with $c \ne 0$. By bound 2 above, $|c| \le K^{2^{s-1}}$. Let $r$ be the number of different primes larger than $K$ that divide $c$. Their product divides $c$, so $K^r < |c|$, and $r < 2^{s-1}$. The first try that succeeds gives a prime that is uniform on the primes in $(K, M]$, and the tries do not depend on $a$. So
-$$ \mathbb{P}(E_3) \le \frac{2^{s-1}}{\pi(M) - \pi(K)} \le \frac{2^{s-1} \cdot 2t}{2^{2s+6}}
-   = \frac{s + 3}{2^{s+6}} \le \frac{1}{32} . $$
+$E_3$: $c \ne 0$, line 2 finds $q$, and $q$ divides $c$. Fix $a$ with $c \ne 0$. By bound 2 above, $|c| \le K^{2^{s-1}}$. Let $r$ be the number of different primes larger than $K$ that divide $c$. If $r \ge 1$, their product is larger than $K^r$ and divides $c$, so $K^r < |c|$. In both cases $r < 2^{s-1}$. The first try that succeeds gives a prime that is uniform on the primes in $(K, M]$, and the tries do not depend on $a$. So
+$$ \mathbb{P}(E_3) \le \frac{2^{s-1}}{\pi(M) - \pi(K)}
+    \le \frac{2^{s-1} \cdot 2t}{2^{2s+6}}
+    = \frac{s + 3}{2^{s+5}} \le \frac{1}{16} . $$
 
-The last step uses $s + 3 \le 2^{s+1}$. By the union bound (@thm:union-bound), the test errs with probability at most $0.136 + 0.25 + 0.032 < 0.42$.
+The last step uses $s + 3 \le 2^{s+1}$. By the union bound (@thm:union-bound), the test errs with probability at most $0.136 + 0.25 + 0.0625 < 0.45$.
 :::
 
-The error is one-sided, as in Freivalds' test. The answer "not zero" is always right, since it shows a point and a prime at which $P$ is not $0$. Only the answer "zero" can be wrong. In the language of D14 Computational Complexity, Chapter 5, the problem is in the class coRP. Runs of the test are independent, so $j$ runs that all say "zero" leave an error below $0.42^j$.
+As in Freivalds' test, the error is one-sided: the answer "not zero" shows a point and a prime at which $P$ is not $0$. In the language of D14 Computational Complexity, Chapter 5, the problem is in the class coRP. If $j$ independent runs all say "zero", the error is below $0.45^j$.
 
 ```go file=examples/D15/fingerprint/fingerprint.go region=circuit
 // EvalMod returns the values of all gates of the circuit at the point x, modulo p. The last gate is the output.
@@ -141,7 +143,7 @@ The circuit of @pit:fing-small-field computes $P = x^{11} - x$, which is not the
 
 Say line 1 gives $a = 2$ and line 2 gives the prime $q = 1009$. Line 4 computes the gates modulo $1009$: $2, 4, 16, 256$, then $256 \cdot 4 = 1024 \equiv 15$, then $15 \cdot 2 = 30$, and last $30 - 2 = 28$. So the test outputs "not zero". As a check, $2^{11} - 2 = 2046 = 2 \cdot 1009 + 28$.
 
-We now bound the three events of the proof for this circuit. There are $\pi(2^{20}) - \pi(256) = 82025 - 54 = 81971$ primes in $(256, 2^{20}]$, which we counted with a sieve. So one try in line 2 finds a prime with probability about $0.078$, and all $80$ tries fail with probability about $0.0015$. The value $a^{11} - a$ is $0$ for $a \in \{1, \dots, 256\}$ only at $a = 1$, so $\mathbb{P}(E_2) = \frac{1}{256}$. For $a \ge 2$ we have $0 < a^{11} - a < 256^{11}$, so at most $10$ primes above $256$ divide it, and $\mathbb{P}(E_3) \le 10/81971 < 1.3 \cdot 10^{-4}$. The bounds of the proof, $0.136$ and $\frac{1}{4}$ and $\frac{1}{32}$, hold for all circuits of size $7$, and this circuit is far from the worst.
+We now bound the three events of the proof for this circuit. There are $\pi(2^{20}) - \pi(256) = 82025 - 54 = 81971$ primes in $(256, 2^{20}]$, which we counted with a sieve. So one try in line 2 finds a prime with probability about $0.078$, and all $80$ tries fail with probability about $0.0015$. The value $a^{11} - a$ is $0$ for $a \in \{1, \dots, 256\}$ only at $a = 1$, so $\mathbb{P}(E_2) = \frac{1}{256}$. For $a \ge 2$ we have $0 < a^{11} - a < 256^{11}$, so at most $10$ primes above $256$ divide it, and $\mathbb{P}(E_3) \le 10/81971 < 1.3 \cdot 10^{-4}$. The bounds of the proof, $0.136$ and $\frac{1}{4}$ and $\frac{1}{16}$, hold for all circuits of size $7$, and this circuit is far from the worst.
 :::
 
 ::: check chk:fing-pit

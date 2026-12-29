@@ -32,8 +32,8 @@ ALT = ("A plot with r from 0 to 10 on the horizontal axis and the remainder from
 
 @figure("d15-fing-poly", size=(FULL, 2.3), aspect="auto", alt=ALT)
 def draw(c):
-    c.axes(0, 10.6, 0, 10.6, xlabel="r", ylabel="", xticks=list(range(0, 11)), yticks=[2, 4, 6, 8, 10],
-           over=0.3, zero="0")
+    c.axes(-0.6, 10.6, -0.8, 10.6, xlabel="r", ylabel="", xticks=list(range(0, 11)), yticks=[0, 2, 4, 6, 8, 10],
+           over=0.3, origin=(-0.6, -0.8), zero="")
     for r in AGREE:
         c.point((r, A[r]), color="ink", hollow=True, r=5.0)
     for r in range(P):

@@ -2,10 +2,10 @@
 title: Fingerprints and polynomial identity testing
 ---
 
-Are two long files equal? Is the product of two matrices equal to a third matrix? Does a formula with many variables give the zero polynomial when you expand it? Does a graph have a perfect matching? Each question has a slow exact answer. Each also has a fast random test. All the tests in this chapter use one idea: replace a large object by its value at a random point. This value is a fingerprint. A nonzero polynomial of low degree has few roots, so a random point shows with high probability that it is not zero. The chapter ends with the isolation lemma, which makes one perfect matching special by random weights, and with the parallel matching algorithm of Mulmuley, Vazirani and Vazirani. @fig:fing-alice-bob shows the first test of the chapter: two people compare two long files by sending $83$ bits.
+Are two long files equal? Is the product of two matrices equal to a third matrix? Does a formula with many variables give the zero polynomial when you expand it? Does a graph have a perfect matching? Each question has a slow exact answer. Each also has a fast random test. All the tests in this chapter use one idea: replace a large object by its value at a random point. This value is a fingerprint. A nonzero polynomial of low degree has few roots, so a random point shows with high probability that it is not zero. The chapter ends with the isolation lemma, which makes one perfect matching special by random weights, and with the parallel matching algorithm of Mulmuley, Vazirani and Vazirani. @fig:fing-alice-bob shows the first test of the chapter.
 
 ::: figure fig:fing-alice-bob {fig=d15-fing-alice-bob width=0.85}
-Alice and Bob each hold a file of $10^6$ bits. Alice sends two numbers of $41$ bits: a random point $r$ and the value $A(r) \bmod p$ of her polynomial. Bob compares this value with $B(r) \bmod p$ and sends back one bit.
+Alice and Bob each hold a file of $10^6$ bits. Alice sends two numbers of at most $41$ bits: a random point $r$ and the value $A(r) \bmod p$ of her polynomial. Bob compares this value with $B(r) \bmod p$ and sends back one bit.
 :::
 
 ## Goals

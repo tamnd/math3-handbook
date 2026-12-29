@@ -10,8 +10,8 @@ from mhb.figlib import FULL, figure, style
 assert all(3 * n * n < n**3 for n in range(4, 200))
 assert (3 * 1000**2, 1000**3) == (3 * 10**6, 10**9)
 
-ALT = ("Two rows of boxes joined by arrows. The upper row: the boxes A and B lead to a box A B, marked n cubed "
-       "multiplications, which leads to a comparison with C. The lower row: a box r leads to B r, then to A of B r, "
+ALT = ("Two rows of boxes joined by arrows. The upper row: the boxes A and B lead to a box A B, marked n cubed, "
+       "which leads to a comparison with C. The lower row: a box r leads to B r, then to A of B r, "
        "and r also leads to C r; each of these three steps is marked n squared. The two vectors A of B r and C r "
        "lead to a comparison of two vectors.")
 

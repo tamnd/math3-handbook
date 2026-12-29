@@ -509,9 +509,10 @@ func Minor(b [][]*big.Int, i, j int) *big.Int {
 }
 
 // MVV runs the steps of the algorithm of Mulmuley, Vazirani and Vazirani on a bipartite graph with weights. It
-// returns W, the exponent of the largest power of 2 that divides det B, and the set of edges ij for which
-// |minor_ij| 2^w(ij) / 2^W is an odd integer. If det B = 0 it returns ok = false. Each edge is tested on its own,
-// so on a parallel machine all the tests run at once.
+// returns W, the exponent of the largest power of 2 that divides det B, and sigma. For each row i, sigma[i] is the
+// last j for which |minor_ij| 2^w(ij) / 2^W is an odd integer, or -1 if there is no such j. If the matching of
+// minimum weight is unique, the edges i sigma[i] form it. If det B = 0 it returns ok = false. Each edge is tested
+// on its own, so on a parallel machine all the tests run at once.
 func MVV(adj [][]bool, w [][]int) (W int, sigma []int, ok bool) {
 	b := MVVMatrix(adj, w)
 	d := DetBig(b)

@@ -2,7 +2,7 @@
 title: The test of Freivalds
 ---
 
-Let $R$ be a commutative ring, for example the integers, the rationals or the field $\mathbb{F}_p$ with $p$ elements. Let $A$, $B$ and $C$ be $n \times n$ matrices with entries in $R$. We want to know whether $AB = C$. In this section an addition, a subtraction, a multiplication or a comparison of two entries costs one step. The school method computes $AB$ with $n^3$ multiplications and $n^2(n - 1)$ additions, and then compares $n^2$ entries. A product of a matrix and a vector costs only $n^2$ multiplications and $n(n - 1)$ additions. The test of Freivalds uses three such products and no product of two matrices.
+Let $R$ be a commutative ring, for example the integers, the rationals or the field $\mathbb{F}_p$ with $p$ elements. Let $A$, $B$ and $C$ be $n \times n$ matrices with entries in $R$. We want to know whether $AB = C$. The model of computation is the word RAM of D12 with a fair coin, or a uniform number in $\{1, \dots, k\}$, at unit cost. In this section an addition, a subtraction, a multiplication or a comparison of two entries costs one step. The school method computes $AB$ with $n^3$ multiplications and $n^2(n - 1)$ additions, and then compares $n^2$ entries. A product of a matrix and a vector costs only $n^2$ multiplications and $n(n - 1)$ additions. The test of Freivalds uses three such products and no product of two matrices.
 
 ::: algorithm alg:fing-freivalds (The test of Freivalds)
 1. given $n \times n$ matrices $A$, $B$, $C$ over a commutative ring $R$
@@ -32,11 +32,15 @@ The number $c$ depends only on the coordinates $r_k$ with $k \ne j$. Split the $
 
 The proof never divides, so it holds in every commutative ring, also in one with zero divisors such as $\mathbb{Z}/4$. It uses that $r_j$ takes the two values $0$ and $1$. With the values $0$ and $2$ in $\mathbb{Z}/4$ it fails: for $d_{ij} = 2$ both values give $d_{ij} r_j = 0$.
 
-In the words of @def:mcut-monte-carlo, the test is a Monte Carlo algorithm with one-sided error. The answer "$AB \ne C$" is always right, since a vector $r$ with $A(Br) \ne Cr$ proves that $AB \ne C$. Repeat the test $k$ times with independent vectors, and say "$AB = C$" only if every run says so. Then the error probability is at most $2^{-k}$ when $AB \ne C$, since the $k$ runs are independent.
+In the words of @def:mcut-monte-carlo, the test is a Monte Carlo algorithm with one-sided error. The answer "$AB \ne C$" is always right, since a vector $r$ with $A(Br) \ne Cr$ proves it. Say "$AB = C$" only if $k$ runs with independent vectors all say so. Then the error probability is at most $2^{-k}$ when $AB \ne C$.
 
 ::: example ex:fing-freivalds-three (One wrong entry)
 Let
-$$ A = \begin{pmatrix} 1 & 2 & 0 \\ 0 & 1 & 3 \\ 2 & 0 & 1 \end{pmatrix} , \quad B = \begin{pmatrix} 1 & 0 & 2 \\ 3 & 1 & 0 \\ 0 & 2 & 1 \end{pmatrix} , \quad AB = \begin{pmatrix} 7 & 2 & 2 \\ 3 & 7 & 3 \\ 2 & 2 & 5 \end{pmatrix} . $$
+$$ A = \begin{pmatrix} 1 & 2 & 0 \\ 0 & 1 & 3 \\ 2 & 0 & 1 \end{pmatrix} ,
+    \quad B = \begin{pmatrix} 1 & 0 & 2 \\ 3 & 1 & 0 \\
+    0 & 2 & 1 \end{pmatrix} ,
+    \quad AB = \begin{pmatrix} 7 & 2 & 2 \\ 3 & 7 & 3 \\
+    2 & 2 & 5 \end{pmatrix} . $$
 Let $C$ be equal to $AB$ except at the entry $(2, 3)$, where $C$ has $4$ instead of $3$. The table lists all eight vectors $r$, written as rows.
 
 | $r$ | $Br$ | $A(Br)$ | $Cr$ | answer |

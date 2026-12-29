@@ -41,7 +41,7 @@ title: Solutions
 
 ::: answer chk:fing-isolation
 
-1. The threshold is $\alpha_x = A - B$. The number $A$ is the least weight of a set without $x$, and $B$ is the least weight of $S \setminus \{x\}$ for a set $S$ with $x$. Both use only the weights of the elements other than $x$.
+1. The threshold is $\alpha_x = \lambda_0 - \lambda_1$. The number $\lambda_0$ is the least weight of a set without $x$, and $\lambda_1$ is the least weight of $S \setminus \{x\}$ for a set $S$ with $x$. Both use only the weights of the elements other than $x$.
 2. We need $1 - 50/N \ge 0.9$, that is, $N \ge 500$.
 3. The weights of $123, 132, 213, 231, 312, 321$ become $18, 24, 18, 27, 21, 24$. So the matchings $123$ and $213$ tie with the minimum weight $18$. This is the threshold $\alpha = 11$ of the example: at this weight the edge $u_1 v_1$ is ambiguous.
 :::
@@ -84,7 +84,8 @@ The powers $3^4, 3^3, 3^2, 3, 1$ are $4, 6, 2, 3, 1$ modulo $7$. The string $101
 
 ::: solution exr:fing-edmonds-c6
 The Edmonds matrix and its determinant are
-$$ E(G) = \begin{pmatrix} x_{11} & 0 & x_{13} \\ x_{21} & x_{22} & 0 \\ 0 & x_{32} & x_{33} \end{pmatrix} , \qquad
+$$ E(G) = \begin{pmatrix} x_{11} & 0 & x_{13} \\ x_{21} & x_{22} & 0 \\
+    0 & x_{32} & x_{33} \end{pmatrix} , \qquad
    \det E(G) = x_{11} x_{22} x_{33} + x_{13} x_{21} x_{32} . $$
 
 The two terms come from the identity and from the permutation $\sigma = 312$, a cycle of length $3$, which is even. At all values $1$ the determinant is $2 \ne 0$. This does not contradict @pit:fing-all-ones. The pitfall says that the signs can cancel, not that they must. Here both perfect matchings have the sign $+1$.
@@ -116,7 +117,9 @@ Now let the lists differ up to order. Since $1 \le a_i, b_i \le U < p$, differen
 1. The least weight is taken by one element only if one element $i$ has some weight $k$ and the other $m - 1$ elements have weights larger than $k$. For fixed $i$ and $k$ this has probability $\frac{1}{N} \bigl(\frac{N - k}{N}\bigr)^{m-1}$. The $m$ choices of $i$ and the values of $k$ give disjoint events, so the probability is $\frac{m}{N^m} \sum_{k=1}^{N} (N - k)^{m-1} = \frac{m}{N^m} \sum_{k=1}^{N-1} k^{m-1}$.
 2. Let $f(x) = x^{m-1}$, which is convex on $[0, \infty)$ for $m \ge 2$. A convex function lies below each chord, so $\int_{k}^{k+1} f \le \frac{1}{2}(f(k) + f(k + 1))$. Adding this for $k = 0, \dots, N - 1$, with $f(0) = 0$, gives $\frac{N^m}{m} \le \sum_{k=1}^{N-1} k^{m-1} + \frac{1}{2} N^{m-1}$. Multiply by $m/N^m$: the probability is at least $1 - \frac{m}{2N}$. A convex function also lies above each tangent, so the value at the midpoint is at most the mean: $f(k) \le \int_{k - 1/2}^{k + 1/2} f$. Adding this for $k = 1, \dots, N - 1$ gives $\sum_{k=1}^{N-1} k^{m-1} \le \int_{1/2}^{N - 1/2} f \le \frac{1}{m}(N - \frac{1}{2})^m$. So the probability is at most $\bigl(1 - \frac{1}{2N}\bigr)^m$.
 3. By part 2 the probability of a tie is at most $\frac{m}{2N}$, and at least $1 - (1 - y)^m$ with $y = \frac{1}{2N}$. Let $g(y) = (1 - y)^m$. Its third derivative is $-m(m - 1)(m - 2)(1 - y)^{m-3} \le 0$ on $[0, 1]$, so Taylor's formula gives $g(y) \le 1 - my + \frac{m(m - 1)}{2} y^2$. So the tie has probability at least
-$$ \frac{m}{2N} - \frac{m(m - 1)}{8N^2} = \frac{m}{2N} \Bigl(1 - \frac{m - 1}{4N}\Bigr) \ge \frac{m}{2N} \cdot \frac{3}{4} = \frac{3m}{8N} , $$
+$$ \frac{m}{2N} - \frac{m(m - 1)}{8N^2}
+    = \frac{m}{2N} \Bigl(1 - \frac{m - 1}{4N}\Bigr)
+    \ge \frac{m}{2N} \cdot \frac{3}{4} = \frac{3m}{8N} , $$
 since $N \ge m - 1$. The isolation lemma gives the upper bound $\frac{m}{N}$ for a tie, which is twice the true upper bound $\frac{m}{2N}$. For $m = 10$ the exact values are $0.425695$ for $N = 10$, $0.231294$ for $N = 20$ and $0.004993$ for $N = 1000$, inside the bounds $[0.375, 0.5]$, $[0.1875, 0.25]$ and $[0.00375, 0.005]$. The test `TestSingletonTie` of the Go package checks them, and checks both bounds for all $2 \le m < 16$ and $m \le N < 120$.
 :::
 
@@ -124,7 +127,8 @@ since $N \ge m - 1$. The isolation lemma gives the upper bound $\frac{m}{N}$ for
 The matchings $123, 132, 213, 231, 312, 321$ have the weights $3, 6, 6, 6, 9, 6$. So $M = \{u_1 v_1, u_2 v_2, u_3 v_3\}$ is the unique matching of minimum weight, with $W = 3$. The matrix is $B = \begin{pmatrix} 2 & 4 & 8 \\ 8 & 2 & 4 \\ 4 & 8 & 2 \end{pmatrix}$, and
 $$ \det B = 2^3 - 2^6 - 2^6 + 2^6 + 2^9 - 2^6 = 392 = 2^3 \cdot 49 . $$
 The minors $\det B^{(ij)}$, row by row, are
-$$ \begin{matrix} -28 & 0 & 56 \\ -56 & -28 & 0 \\ 0 & -56 & -28 \end{matrix} $$
+$$ \begin{matrix} -28 & 0 & 56 \\ -56 & -28 & 0 \\
+    0 & -56 & -28 \end{matrix} $$
 For example $\det B^{(11)} = 2 \cdot 2 - 4 \cdot 8 = -28$. On the diagonal, $28 \cdot 2^1 / 2^3 = 7$ is odd. The cells $(1, 3)$, $(2, 1)$ and $(3, 2)$ give $56 \cdot 2^3 / 2^3 = 56$, which is even. The other three cells give $0$. So line 5 returns $M' = M$, the matching of minimum weight.
 :::
 
@@ -158,7 +162,7 @@ So $\det B = 2^{2W}(1 + 2k)$ for an integer $k$, and $2^{2W}$ is the largest pow
 ::: solution exr:fing-less-equal
 Write $x = x_1 \cdots x_n$ and $y = y_1 \cdots y_n$ with the highest bit first. Let $\ell$ be the length of the longest common prefix. If $\ell = n$, then $x = y$. Otherwise $x_{\ell+1} \ne y_{\ell+1}$, and $x \le y$ exactly when $x_{\ell+1} = 0$.
 
-Both players know a prime $p$ with $n^3 < p \le 2n^3$, which exists by Bertrand's postulate. They keep numbers $lo \le \ell \le hi$, starting with $lo = 0$ and $hi = n$. In each round let $k = \lceil (lo + hi)/2 \rceil$. Alice chooses a new $r$ in $\mathbb{F}_p$, and sends $r$ and the fingerprint of $x_1 \cdots x_k$ at $r$. Bob answers $1$ if his prefix $y_1 \cdots y_k$ has the same fingerprint. On $1$ they put $lo = k$, on $0$ they put $hi = k - 1$. When $lo = hi$, they know $\ell$. If $\ell < n$, Alice sends $x_{\ell+1}$, and both know the answer.
+Both players know a prime $p$ with $n^3 < p \le 2n^3$. It exists by Bertrand's postulate, which we use without proof (it is proved in T1 Chapter 10). They keep numbers $lo \le \ell \le hi$, starting with $lo = 0$ and $hi = n$. In each round let $k = \lceil (lo + hi)/2 \rceil$. Alice chooses a new $r$ in $\mathbb{F}_p$, and sends $r$ and the fingerprint of $x_1 \cdots x_k$ at $r$. Bob answers $1$ if his prefix $y_1 \cdots y_k$ has the same fingerprint. On $1$ they put $lo = k$, on $0$ they put $hi = k - 1$. When $lo = hi$, they know $\ell$. If $\ell < n$, Alice sends $x_{\ell+1}$, and both know the answer.
 
 There are $n + 1$ possible values of $\ell$, and each round halves the interval, so there are $R = \lceil \log_2(n + 1) \rceil$ rounds. An answer $0$ is always right. An answer $1$ for different prefixes has probability at most $(k - 1)/p < (n - 1)/n^3$ by @prop:fing-poly-fingerprint, given the earlier rounds. By the union bound the protocol errs with probability at most $R(n - 1)/n^3$. For $n = 2$ this is $2/8 = \frac{1}{4}$. For $n \ge 3$ we have $R \le n$, so it is at most $1/n \le \frac{1}{3}$. Each round sends $2\lceil \log_2 p \rceil + 1 = O(\log n)$ bits, so the cost is $O(\log^2 n)$.
 
@@ -169,7 +173,8 @@ For $n = 10^6$ we get $R = 20$, since $2^{19} < 10^6 + 1 \le 2^{20}$. A number b
 
 1. Let $\alpha$ be Alice's coins and $\beta$ Bob's coins. Fix a leaf $\ell$. The run ends at $\ell$ exactly when, at each node of the path from the root to $\ell$, the bit sent leads to the next node of the path. At a node of Alice this is a condition on $(x, \alpha)$, and at a node of Bob a condition on $(y, \beta)$. So the event is $\{\alpha \in A_\ell(x)\} \cap \{\beta \in B_\ell(y)\}$ for some sets $A_\ell(x)$ and $B_\ell(y)$. The coins of the two players are independent, so its probability is $a_\ell(x) \, b_\ell(y)$ with $a_\ell(x) = \mathbb{P}(\alpha \in A_\ell(x))$ and $b_\ell(y) = \mathbb{P}(\beta \in B_\ell(y))$.
 2. A binary tree of depth $c$ has $L \le 2^c$ leaves. Let $x \ne x'$ give the same rounded vector. Then $|a_\ell(x) - a_\ell(x')| \le \frac{1}{6L}$ for every leaf, since both numbers lie within $\frac{1}{12L}$ of the same point of the grid. Sum over the leaves $\ell$ with the answer $1$. On $(x', x')$ the output is $1$ with probability at least $\frac{2}{3}$, so
-$$ \sum_\ell a_\ell(x) b_\ell(x') \ge \sum_\ell a_\ell(x') b_\ell(x') - \sum_\ell \frac{b_\ell(x')}{6L}
+$$ \sum_\ell a_\ell(x) b_\ell(x')
+    \ge \sum_\ell a_\ell(x') b_\ell(x') - \sum_\ell \frac{b_\ell(x')}{6L}
    \ge \frac{2}{3} - L \cdot \frac{1}{6L} = \frac{1}{2} . $$
 3. The left side of this display is the probability that the run on $(x, x')$ outputs $1$. But $\mathrm{EQ}(x, x') = 0$, so this probability is at most $\frac{1}{3}$. This is a contradiction. So different inputs $x$ give different rounded vectors. Each coordinate takes one of the $6L + 1$ values $0, \frac{1}{6L}, \dots, 1$, so $2^n \le (6L + 1)^L$. With $L \le 2^c$ we get $6L + 1 \le 7 \cdot 2^c \le 2^{c+3}$, so $2^n \le 2^{(c+3) 2^c}$ and $n \le 2^c (c + 3)$. Now suppose that $c < \frac{1}{2} \log_2 n$. Then $n \le 2^c(c + 3) < \sqrt{n} \bigl(\frac{1}{2} \log_2 n + 3\bigr)$. The function $\sqrt{n} - \frac{1}{2} \log_2 n - 3$ is $16 - 4 - 3 = 9$ at $n = 256$, and it grows for $n \ge 256$. So $\frac{1}{2} \log_2 n + 3 \le \sqrt{n}$, and the right side is at most $n$. This is a contradiction, so $c \ge \frac{1}{2} \log_2 n$.
 
@@ -181,7 +186,7 @@ The protocol of @sec:fing-fingerprints uses only the coins of Alice, and she sen
 1. Let the minor have the rows $I$ and the columns $J$, with $|I| = |J| = k$. By @eq:det-formula, it is a sum of signed products $\prod_{i \in I} x_{i \tau(i)}$ over the bijections $\tau : I \to J$, where $x_{ij} = 0$ for a non-edge. If the minor is not the zero polynomial, then some product is nonzero, and its edges $u_i v_{\tau(i)}$ form a matching of size $k$.
 2. Let $M$ be a matching of size $\nu = \nu(G)$, with the vertices $I$ on the left and $J$ on the right. The submatrix with the rows $I$ and the columns $J$ is the Edmonds matrix of the bipartite graph $G'$ that $G$ induces on $I \cup J$. The graph $G'$ has the perfect matching $M$, so by @prop:fing-edmonds this minor is not the zero polynomial. The rank of a matrix over a field is the largest $k$ such that some $k \times k$ minor is not zero. This follows from @thm:row-rank-column-rank and @thm:det-invertible. If the rank is $k$, take $k$ independent rows. They form a matrix of rank $k$, which has $k$ independent columns, and these give a nonsingular $k \times k$ submatrix. Conversely, the rows of a nonzero $k \times k$ minor are independent. By parts 1 and 2 the rank of $E(G)$ is $\nu$.
 3. Every minor of size larger than $\nu$ is the zero polynomial by part 1, so it is $0$ at all values, and the rank of the matrix of values is at most $\nu$. The minor of part 2 has degree $\nu$, and its coefficients are $\pm 1$, so it is not zero over $\mathbb{F}_p$. By @thm:gmx-schwartz-zippel it is $0$ at random values with probability at most $\nu/p$. Otherwise the rank is $\nu$.
-4. Compute the rank of the matrix of values by Gaussian elimination modulo $p$. The pivots give the rows $I$ and the columns $J$ of a nonsingular $\nu \times \nu$ submatrix. Its minor is nonzero at these values, so it is not the zero polynomial, and by part 1 the graph that $G$ induces on $I \cup J$ has a perfect matching. Find it with the search of @sec:fing-matching-test: delete the edges one at a time, and keep a deletion if the random test still finds a nonzero determinant. A nonzero value is always right, so the graph keeps a perfect matching. If the remaining graph has more than $\nu$ edges, a test erred, and we start again. Each run uses at most $\nu^2 + 1$ determinants, and the result is a matching of size $\nu(G)$, a largest matching.
+4. Compute the rank of the matrix of values by Gaussian elimination modulo $p$. The pivots give the rows $I$ and the columns $J$ of a nonsingular $\nu \times \nu$ submatrix. Its minor is nonzero at these values, so it is not the zero polynomial, and by part 1 the graph that $G$ induces on $I \cup J$ has a perfect matching. Find it with the search of @sec:fing-matching-test: delete the edges one at a time, and keep a deletion if the random test still finds a nonzero determinant. A nonzero value is always right, so the graph keeps a perfect matching. If the remaining graph has more than $\nu$ edges, a test erred, and we start again. Each run uses at most $\nu^2 + 1$ determinants. By part 3 the rank is right with probability at least $1 - \nu/p$, and then the result is a matching of size $\nu(G)$, a largest matching.
 
 The test `TestRankIsMatchingNumber` of the Go package compares the rank modulo $p = 1000003$ with the matching number on $1000$ random bipartite graphs. Each graph has $2$ to $7$ vertices on each side and each edge with probability $0.3$, and the seed is PCG $(2026, 7)$. They agree on all $1000$ graphs.
 :::

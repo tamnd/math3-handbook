@@ -8072,7 +8072,7 @@
 - id: fingerprinting-for-equality
   term:
     en: fingerprinting for equality
-    vi: dấu vân tay để kiểm tra bằng nhau
+    vi: dấu vân tay kiểm tra tính bằng nhau
   home: D15/04-fingerprints-identity-testing/03-fing-fingerprints
   prerequisites: [randomized-algorithm, string-fingerprint]
 - id: edmonds-matrix

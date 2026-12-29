@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.06pt" height="139.48pt" viewBox="0 0 312.06 139.48">
 <!-- figure d15-fing-freivalds from figs/D15/d15-fing-freivalds.py, function draw; fig:fing-freivalds -->
-<metadata id="m3-figure">{"name": "d15-fing-freivalds", "source": "figs/D15/d15-fing-freivalds.py", "function": "draw", "labels": ["fig:fing-freivalds"], "sha256": "574499938f79192c5e2be5cf52ee8e17bb9df9e1ecee4c8fe63ddc9bb3bb7b49", "alt": "Two rows of boxes joined by arrows. The upper row: the boxes A and B lead to a box A B, marked n cubed multiplications, which leads to a comparison with C. The lower row: a box r leads to B r, then to A of B r, and r also leads to C r; each of these three steps is marked n squared. The two vectors A of B r and C r lead to a comparison of two vectors."}</metadata>
+<metadata id="m3-figure">{"name": "d15-fing-freivalds", "source": "figs/D15/d15-fing-freivalds.py", "function": "draw", "labels": ["fig:fing-freivalds"], "sha256": "d94e6ac72cfd5935aa78f2edb49be32dba68bdf13f2a61b4bf270af49311e8f9", "alt": "Two rows of boxes joined by arrows. The upper row: the boxes A and B lead to a box A B, marked n cubed, which leads to a comparison with C. The lower row: a box r leads to B r, then to A of B r, and r also leads to C r; each of these three steps is marked n squared. The two vectors A of B r and C r lead to a comparison of two vectors."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
