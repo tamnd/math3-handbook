@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.71pt" height="165.17pt" viewBox="0 0 297.71 165.17">
-<!-- figure d15-hash-bloom-rate from figs/D15/d15-hash-bloom-rate.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-hash-bloom-rate", "source": "figs/D15/d15-hash-bloom-rate.py", "function": "draw", "labels": [], "sha256": "72aab5f2f8db106c9543c5264440eadc3e9d8e2c3a284726758f8a9ea07ac9ef", "alt": "A plot of log10 of the false positive rate against k from 1 to 14. Two curves fall and then rise, each with dots at the integers. The solid curve for m over n equal to 8 has its lowest point near k equal to 5.5, at about 0.021. The dashed curve for m over n equal to 10 lies below it and has its lowest point near k equal to 6.9, at about 0.0082. Thin horizontal lines mark the two least values."}</metadata>
+<!-- figure d15-hash-bloom-rate from figs/D15/d15-hash-bloom-rate.py, function draw; fig:hash-bloom-rate -->
+<metadata id="m3-figure">{"name": "d15-hash-bloom-rate", "source": "figs/D15/d15-hash-bloom-rate.py", "function": "draw", "labels": ["fig:hash-bloom-rate"], "sha256": "72aab5f2f8db106c9543c5264440eadc3e9d8e2c3a284726758f8a9ea07ac9ef", "alt": "A plot of log10 of the false positive rate against k from 1 to 14. Two curves fall and then rise, each with dots at the integers. The solid curve for m over n equal to 8 has its lowest point near k equal to 5.5, at about 0.021. The dashed curve for m over n equal to 10 lies below it and has its lowest point near k equal to 6.9, at about 0.0082. Thin horizontal lines mark the two least values."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

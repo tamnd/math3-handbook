@@ -1,4 +1,4 @@
-"""D15, Chapter 3, fig:hash-bloom. A Bloom filter with m = 16 bits and k = 3 hash values per key. The keys x, y, z set
+"""D15, Chapter 3, fig:hash-bloom. A Bloom filter with m = 16 bits and k = 3 hash values per key. The keys a, b, c set
 the bits {1, 5, 12}, {3, 5, 9} and {7, 12, 14}. The query w reads the bits {3, 7, 14}, which are all set, so the filter
 says yes although w is not a key: a false positive. The query v reads {2, 9, 12} and finds bit 2 at zero, so the
 filter says no.
@@ -9,15 +9,15 @@ The program checks the set bits and both answers.
 from mhb.figlib import figure, style, tint
 
 M = 16
-KEYS = {"x": (1, 5, 12), "y": (3, 5, 9), "z": (7, 12, 14)}
+KEYS = {"a": (1, 5, 12), "b": (3, 5, 9), "c": (7, 12, 14)}
 QUERIES = {"w": (3, 7, 14), "v": (2, 9, 12)}
 SET = set().union(*KEYS.values())
 assert sorted(SET) == [1, 3, 5, 7, 9, 12, 14]
 assert all(b in SET for b in QUERIES["w"]) and not all(b in SET for b in QUERIES["v"])
 
 ALT = ("A row of 16 bits numbered 0 to 15. Bits 1, 3, 5, 7, 9, 12 and 14 hold 1 and are shaded; the others hold 0. "
-       "Above the row, the keys x, y and z each send three solid arrows down to their bits: x to 1, 5 and 12, y to 3, "
-       "5 and 9, z to 7, 12 and 14. Below the row, the query w sends three dashed arrows up to bits 3, 7 and 14, all "
+       "Above the row, the keys a, b and c each send three solid arrows down to their bits: a to 1, 5 and 12, b to 3, "
+       "5 and 9, c to 7, 12 and 14. Below the row, the query w sends three dashed arrows up to bits 3, 7 and 14, all "
        "shaded, and the query v sends dashed arrows to bits 2, 9 and 12, where bit 2 is white.")
 
 

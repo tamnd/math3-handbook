@@ -37,7 +37,7 @@ For $2 \le m < p$ the prime $p$ is not a multiple of $m$, so the numbers $n_c$ a
 Two keys are not always enough: @sec:hash-known names an analysis of linear probing that needs five keys at a time. For the field $\mathbb{F}_p$ the next proposition is @thm:drnd-polynomial-space of D4, with the same proof. Other finite fields matter in practice: the field with $2^w$ elements works on strings of $w$ bits.
 
 ::: proposition prop:hash-polynomial (Polynomials give k-wise independence) {lean="none: planned for Math3/D15/Ch03Hashing.lean, which is not written yet"}
-Let $F$ be a [[finite-field>|finite field]] with $q$ elements, and let $1 \le k \le q$. For $c = (c_0, \dots, c_{k-1}) \in F^k$ let
+Let $F$ be a finite field with $q$ elements, and let $1 \le k \le q$. For $c = (c_0, \dots, c_{k-1}) \in F^k$ let
 $$ h_c(x) = c_0 + c_1 x + \dots + c_{k-1} x^{k-1} . $$
 Then the family $\{h_c : c \in F^k\}$ of $q^k$ functions $F \to F$ is $k$-wise independent. Equivalently, for all distinct $x_1, \dots, x_k \in F$ and all $y_1, \dots, y_k \in F$, exactly one $c \in F^k$ has $h_c(x_i) = y_i$ for $i = 1, \dots, k$.
 :::

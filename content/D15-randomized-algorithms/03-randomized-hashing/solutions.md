@@ -8,7 +8,7 @@ title: Solutions
 
 1. The sum is $13 + 1 + 25 = 39 = 3 \cdot 13$, so $h(\mathtt{may}) = 0$. The word $\mathtt{yam}$ has the same letters and the same sum, so $h(\mathtt{yam}) = 0$ as well.
 2. It needs $u\log_2 m = 2^{16} \cdot 8 = 524\,288$ bits.
-3. If every cell received at most $n - 1$ keys of $U$, then $U$ would have at most $(n - 1)m < u$ keys. This is the pigeonhole principle.
+3. If every cell received at most $n - 1$ keys of $U$, then $U$ would have at most $(n - 1)m < u$ keys.
 :::
 
 ::: answer chk:hash-families
@@ -55,7 +55,7 @@ title: Solutions
 
 ::: answer chk:hash-known
 
-1. The order is $n^{-s-1} = (10^6)^{-4} = 10^{-24}$, up to a constant factor that the theorem does not give.
+1. The order is $n^{-s-1} = (10^6)^{-4} = 10^{-24}$, up to a constant factor.
 2. The cost of chaining depends only on pairs of keys: a lookup reads the keys that collide with it, one pair at a time. The cost of linear probing depends on runs, which many keys form together. Pairwise independence controls the first and not the second.
 :::
 
@@ -81,7 +81,7 @@ By linearity of expectation the number of colliding pairs has the mean $\binom{n
 :::
 
 ::: solution exr:hash-bloom-small
-Here $kn = 12$ and $p_0 = (15/16)^{12} = 0.46094$, so $(1 - p_0)^3 = 0.53906^3 = 0.1566$. Next, $e^{-12/16} = 0.47237$, so $(1 - e^{-0.75})^3 = 0.52763^3 = 0.1469$. Both are below the exact rate $0.1650$, and the approximation is the lower one. This is part 2 of @prop:hash-bloom-rate: $(1 - e^{-kn/m})^k \le (1 - p_0)^k < \rho$ for $k \ge 2$. The test `TestSolutions` checks the three numbers.
+Here $kn = 12$ and $p_0 = (15/16)^{12} = 0.46095$, so $(1 - p_0)^3 = 0.53905^3 = 0.1566$. Next, $e^{-12/16} = 0.47237$, so $(1 - e^{-0.75})^3 = 0.52763^3 = 0.1469$. Both are below the exact rate $0.1650$, and the approximation is the lower one. This is part 2 of @prop:hash-bloom-rate: $(1 - e^{-kn/m})^k \le (1 - p_0)^k < \rho$ for $k \ge 2$. The test `TestSolutions` checks the three numbers.
 :::
 
 ::: solution exr:hash-bloom-delete
@@ -106,13 +106,13 @@ For the counting filter, let the current set be a list of keys, with each insert
 ::: solution exr:hash-fks-double
 The first level does not change, so $\sum_i b_i^2 < 4n$. For $b_i \ge 2$ we have $2 \le 2b_i^2 \le 2n^2 < p$, so @thm:dst-universal applies with $m = 2b_i^2$. The expected number of colliding pairs in the cell is
 $$ \mathbb{E}D \le \binom{b_i}{2}\frac{1}{2b_i^2} = \frac{b_i - 1}{4b_i} < \frac{1}{4} , $$
-so by Markov's inequality a try succeeds with probability greater than $\frac{3}{4}$. The number of tries is geometric with mean less than $\frac{4}{3}$. The second level has $\sum_i 2b_i^2 < 8n$ slots. The trade halves the expected number of extra tries, at the price of twice the space. It is rarely worth it: in `TestFKSBuilds` the quadratic tables already needed only $1.155$ tries per cell on average.
+so by Markov's inequality a try succeeds with probability greater than $\frac{3}{4}$. The number of tries is geometric with mean less than $\frac{4}{3}$. The second level has $\sum_i 2b_i^2 < 8n$ slots. The trade halves the bound on the probability that a try fails, from $\frac{1}{2}$ to $\frac{1}{4}$. The bound on the expected number of extra tries falls from $1$ to $\frac{1}{3}$. The price is twice the space, and it rarely pays: in the runs after @thm:hash-fks a cell needed only $1.155$ tries.
 :::
 
 ::: solution exr:hash-cuckoo-compute
-The test `TestCuckooRuns` makes these runs, with $L = 591$. For $r = 11\,000$ no run needed a rehash, all key sets were placeable, and a run made $15\,700.2$ placements on average, about $1.57$ per key. For $r = 9000$, $97$ of the $100$ runs needed a rehash, and in all $97$ of them the keys could not be placed at all. These runs made $18\,179.9$ placements on average before they stopped.
+The test `TestCuckooRuns` makes these runs. For $r = 11\,000$ they are the runs after @thm:hash-cuckoo, and all key sets were placeable. For $r = 9000$, $97$ of the $100$ runs needed a rehash, and in all $97$ of them the keys could not be placed at all. These runs made $18\,179.9$ placements on average before they stopped.
 
-For $r = 11\,000$ we have $\varepsilon = 0.1$, and @thm:hash-cuckoo applies, although its constants are far too large to predict these numbers. For $r = 9000$ we have $q = n/r = 1.11 > 1$, and the theorem says nothing. The cuckoo graph has $18\,000$ vertices and $10\,000$ edges, and its mean degree $2n/(2r) = 1.11$ exceeds $1$. Such random graphs tend to have a large component with more edges than vertices. By @prop:hash-cuckoo-placeable no algorithm can place such keys, so the rehashes were not the fault of the insertion rule.
+For $r = 11\,000$ we have $\varepsilon = 0.1$, and @thm:hash-cuckoo applies, although its constants are far too large. For $r = 9000$ we have $q = n/r = 1.11 > 1$, and the theorem says nothing. The cuckoo graph has mean degree $2n/(2r) = 1.11 > 1$, and such random graphs tend to have a large component with more edges than vertices. By @prop:hash-cuckoo-placeable no algorithm can place such keys, so the rehashes were not the fault of the insertion rule.
 :::
 
 ::: solution exr:hash-cuckoo-tight
@@ -133,7 +133,7 @@ The classical rate uses $p_0 = (\frac{1}{2})^2 = \frac{1}{4}$ and gives $(\frac{
 
 1. Suppose that $\operatorname{ex}(G) \le s$. A component $K$ with $e_K \le v_K$ can be placed by @prop:hash-cuckoo-placeable. In a component with $e_K > v_K$, take a spanning tree and one more edge of $K$. These $v_K$ edges form a connected graph with $v_K$ edges and $v_K$ vertices, which can be placed by the same proposition. Put the other $e_K - v_K$ keys of $K$ into the stash. Different components use different cells, and the stash gets $\operatorname{ex}(G) \le s$ keys. Conversely, let a set $T$ of at most $s$ keys lie in the stash and the other keys lie validly in the tables. The keys of a component $K$ that are not in $T$ lie in distinct cells of $K$, so $e_K - |T \cap K| \le v_K$. Hence $|T \cap K| \ge \max(0, e_K - v_K)$, and summing over $K$ gives $\operatorname{ex}(G) \le |T| \le s$.
 2. With $F$, the component of $A, \dots, F$ has $6$ edges and $5$ vertices, and the hollow cells are components with no edge. So the excess is $1$, and a stash of one cell suffices. Four parallel edges form a component with $4$ edges and $2$ vertices, so the excess is $2$.
-3. The order is $10^{-6(s+1)}$. For $s = 2$ it is $10^{-18}$, and for $s = 3$ it is $10^{-24}$. So $s = 3$, up to the constant of the theorem, which the order does not show.
+3. The order is $10^{-6(s+1)}$. For $s = 2$ it is $10^{-18}$, and for $s = 3$ it is $10^{-24}$. So $s = 3$, up to the constant of the theorem.
 :::
 
 ::: solution exr:hash-space-random

@@ -4,7 +4,7 @@ title: A dictionary with no bad input
 
 A [[dictionary-structure|dictionary]] keeps a set $S$ of keys from a universe $U$, each with a value, under insertion, deletion and lookup. A [[hash-table|hash table]] does this with an array of $m$ cells and a [[hash-function|hash function]] $h \colon U \to \{0, \dots, m - 1\}$. The key $x$ and its value go into the cell $h(x)$. With chaining, each cell holds a list of the pairs whose keys $h$ sends there (D12 Chapter 4). A lookup of $x$ computes $h(x)$ and reads that list, so its cost is about the length of the list.
 
-So a good hash function spreads the keys of $S$ over the cells. We write $u = |U|$ and $n = |S|$, and the [[load-factor|load factor]] is $\alpha = n/m$. No fixed function spreads every set well, as we show now.
+So a good hash function spreads the keys of $S$ over the cells. We write $u = |U|$ and $n = |S|$, and the [[load-factor|load factor]] is $\alpha = n/m$. No fixed function spreads every set well.
 
 ::: example ex:hash-months (Twelve months in thirteen cells)
 Give each letter its place in the alphabet, from $\mathtt{a} = 1$ to $\mathtt{z} = 26$. The rule $h$ sends the English name of a month to the sum of its letters modulo $13$. For example, $\mathtt{january}$ gives $10 + 1 + 14 + 21 + 1 + 18 + 25 = 90$, and $90 = 6 \cdot 13 + 12$, so $h(\mathtt{january}) = 12$. The twelve sums, from January to December, are
@@ -25,7 +25,7 @@ How much randomness does this take? A uniformly random function $U \to \{0, \dot
 3. Two fully random functions give cuckoo hashing, where each key lives in one of two cells, and keys move between them on insertion (@sec:hash-cuckoo-graph and @sec:hash-cuckoo).
 4. If a lookup may answer "yes" by mistake, a Bloom filter stores no keys at all, only a short array of bits (@sec:hash-bloom and @sec:hash-bloom-best).
 
-In the third and fourth parts we assume fully random functions: the values $h(x)$, for all keys $x$ and all functions $h$ in use, are independent and uniform on the cells. This model is not free, as the count above shows. @sec:hash-known says what is known with less randomness.
+In the third and fourth parts we assume fully random functions: the values $h(x)$, for all keys $x$ and all functions $h$ in use, are independent and uniform on the cells. @sec:hash-known says what is known with less randomness.
 
 ::: pitfall pit:hash-hidden (The choice comes after the keys)
 The bounds of this chapter hold for each set $S$ that is fixed before $h$ is drawn. An adversary who sees $h$, or who learns about it from the time that the lookups take, can again choose keys that collide.

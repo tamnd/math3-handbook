@@ -11,7 +11,7 @@ Input: tables $T_1$ and $T_2$ of $r$ cells that hold a valid placement, function
 2. Repeat at most $L$ times:
 3. $\quad$ put $x$ into cell $h_j(x)$ of $T_j$; if that cell was empty, stop;
 4. $\quad$ otherwise let $x$ be the key that was in the cell, and set $j = 3 - j$.
-5. If the loop ended without a stop, rehash: draw new functions $h_1$ and $h_2$, and clear both tables. Then insert again, in their old order, all keys that were inserted so far, and then the key in hand. A rehash may itself rehash.
+5. If the loop ended without a stop, rehash: draw new functions $h_1$ and $h_2$, and clear both tables. Then insert again, in their old order, all keys that the tables held at the start, and then the input key. A rehash may itself rehash.
 :::
 
 Each execution of step 3 is one placement. A deletion clears the cell of $x$. Here is the loop in Go, with the tables `T[0]` and `T[1]` and the empty cell $-1$.
@@ -35,7 +35,7 @@ Take $r = 5$ and the keys of @fig:hash-cuckoo-graph, inserted in the order $A, B
 
 The key $D$ takes cell $1$ of $T_1$ and pushes out $C$. Then $C$ goes to cell $1$ of $T_2$ and pushes out $A$. Then $A$ goes to cell $0$ of $T_1$ and pushes out $B$. Then $B$ goes to cell $2$ of $T_2$, which is empty. This makes $4$ placements, as @fig:hash-cuckoo-moves shows. The key $E$ also makes $4$ placements, so the five keys cost $12$ placements in all.
 
-Now insert $F$, with $h_1(F) = 1$ and $h_2(F) = 2$. The moves are $F, C, A, E, C, F, B, A, E, B$ into the cells $1, 1, 0, 1, 1, 2, 0, 1, 0, 2$, alternately of $T_1$ and $T_2$. After these $10$ moves the tables are as they were after the first move, so the loop never stops. It ends after $L$ placements with a rehash. No algorithm could do better with these functions: by @prop:hash-cuckoo-placeable the six keys cannot be placed, since their component has $6$ edges and $5$ vertices.
+Now insert $F$, with $h_1(F) = 1$ and $h_2(F) = 2$. The moves are $F, C, A, E, C, F, B, A, E, B$ into the cells $1, 1, 0, 1, 1, 2, 0, 1, 0, 2$, alternately of $T_1$ and $T_2$. After these $10$ moves the tables are as they were before the first move, with $F$ again in hand, so the moves repeat with period $10$. It ends after $L$ placements with a rehash. No algorithm could do better with these functions: by @prop:hash-cuckoo-placeable the six keys cannot be placed, since their component has $6$ edges and $5$ vertices.
 :::
 
 ::: figure fig:hash-cuckoo-moves {fig=d15-hash-cuckoo-moves width=0.8}
@@ -85,14 +85,14 @@ By the union bound over $k$, some insertion rehashes with probability at most $n
 
 *Part 3.* Always $t_k \le L$. Outside $B_k$ we use the tail sum $\mathbb{E}Y = \sum_{t \ge 1}\mathbb{P}(Y \ge t)$ for $Y = t_k\mathbf{1}_{B_k^c}$:
 $$ \mathbb{E}[t_k] \le L\,\mathbb{P}(B_k) + \sum_{t \ge 1} \min\bigl(1, 2q^{\lceil (t-3)/3 \rceil}\bigr) \le L\,\mathbb{P}(B_k) + 3 + 3\sum_{\ell \ge 1} 2q^\ell . $$
-Here the terms $t = 1, 2, 3$ are at most $1$, and each $\ell \ge 1$ occurs for three values of $t$. The last sum is $6q/(1 - q) \le 6/\varepsilon$, since $q/(1 - q)$ increases in $q$ and equals $1/\varepsilon$ at $q = 1/(1 + \varepsilon)$. With $\mathbb{P}(B_k) \le c_\varepsilon/r^2$ this gives part 3.
+Here the terms $t = 1, 2, 3$ are at most $1$, and each $\ell \ge 1$ occurs for three values of $t$. The last term is $3\sum_{\ell \ge 1} 2q^\ell = 6q/(1 - q) \le 6/\varepsilon$, since $q/(1 - q)$ increases in $q$ and equals $1/\varepsilon$ at $q = 1/(1 + \varepsilon)$. With $\mathbb{P}(B_k) \le c_\varepsilon/r^2$ this gives part 3.
 
 *Part 4.* A rehash at $x_k$ draws new functions and inserts $x_1, \dots, x_k$ again in order, and then the later keys follow. This is the same as a new build of the whole sequence with new functions. So the work is a sequence of independent builds, each stopped at its first rehash, until one build succeeds. Let $W_b$ be the number of placements of build $b$, and let $N$ be the number of builds. By parts 2 and 3, $\mathbb{E}W_b \le n(3 + 6/\varepsilon + Lc_\varepsilon/r^2)$, and each build succeeds with probability at least $1 - c_\varepsilon/n \ge \frac{1}{2}$. The event $N \ge b$ depends only on the builds before $b$, so it is independent of $W_b$. Hence
 $$ \mathbb{E}\sum_{b=1}^{N} W_b = \sum_{b \ge 1} \mathbb{E}W_b\,\mathbb{P}(N \ge b) \le n\Bigl(3 + \frac{6}{\varepsilon} + \frac{Lc_\varepsilon}{r^2}\Bigr)\sum_{b \ge 1} 2^{-(b-1)} , $$
 and the last sum is $2$.
 :::
 
-Since $L$ grows only like $\log r$, the term $Lc_\varepsilon/r^2$ tends to $0$, and part 4 gives the number $C(\varepsilon)$. The constants are crude: for $\varepsilon = 0.1$ we get $c_\varepsilon \approx 7.7 \cdot 10^6$. Experiments are far kinder. The test `TestCuckooRuns` inserts the keys $0, \dots, 9999$ with $r = 11\,000$ and $L = 591$, in $100$ runs with functions from the generator `rand.NewPCG(2026, 11000)`. No run needed a rehash, and a run made about $1.57$ placements per key.
+Since $L$ grows only like $\log r$, the term $Lc_\varepsilon/r^2$ tends to $0$, and part 4 gives the number $C(\varepsilon)$. The constants are crude: for $\varepsilon = 0.1$ we get $c_\varepsilon \approx 7.7 \cdot 10^6$. The test `TestCuckooRuns` inserts the keys $0, \dots, 9999$ with $r = 11\,000$ and $L = 591$, in $100$ runs drawn from the generator `rand.NewPCG(2026, 11000)`. No run needed a rehash, and a run made about $1.57$ placements per key.
 
 The proof uses fully random functions in @lem:hash-cuckoo-paths, where all keys of a path are independent. Pagh and Rodler used instead a family of Siegel that, with probability $1 - O(1/n^2)$, acts like fully random functions on every set of $n^\delta$ keys, for a constant $\delta > 0$. Its functions take constant time, but the constant is not small [@paghrodler2004, Section 2.1 and Appendix A]. @sec:hash-known names a simpler family that is proved to work.
 

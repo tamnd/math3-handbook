@@ -30,6 +30,6 @@ Chapter 4 maps a whole object to a short number. Chapter 6 takes random signs fr
 
 ## Other books
 
-[@knuth1998] treats hashing in Section 6.4, and it analyses linear probing exactly for fully random functions. [@paghrodler2004] and [@brodermitzenmacher2004] are good next readings for cuckoo hashing and for Bloom filters. Section 2 of the survey also compares the Bloom filter with the lower bound on space.
+[@knuth1998] treats hashing in Section 6.4, and it analyses linear probing exactly for fully random functions. [@paghrodler2004] and [@brodermitzenmacher2004] are good next readings for cuckoo hashing and for Bloom filters. Section 2.2 of the survey also compares the Bloom filter with the lower bound on space.
 
 Mathlib has the integers modulo $n$ as `ZMod n`, and `ZMod p` is a field when $p$ is a prime (the instance in `Mathlib/Algebra/Field/ZMod.lean`). A function is bijective exactly when it has a two-sided inverse, `Function.bijective_iff_has_inverse`, and $a - b \ne 0$ exactly when $a \ne b$, `sub_ne_zero` [@mathlib2026]. @exr:hash-lean uses these three facts to prove the main step of @prop:hash-affine.

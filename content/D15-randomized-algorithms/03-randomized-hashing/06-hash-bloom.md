@@ -8,12 +8,12 @@ Sometimes a rare wrong "yes" to the question "is $y$ in the set?" does no harm. 
 Let $m, k \ge 1$, and let $h_1, \dots, h_k \colon U \to \{0, \dots, m - 1\}$ be hash functions. A **Bloom filter** for a set $S \subseteq U$ is an array of $m$ bits. It starts with all bits $0$, and the insertion of a key $x$ sets the bits $h_1(x), \dots, h_k(x)$ to $1$. A query for $y$ answers "yes" if the bits $h_1(y), \dots, h_k(y)$ are all $1$, and "no" otherwise. A false positive is the answer "yes" for some $y \notin S$.
 :::
 
-A key of $S$ always gets the answer "yes", so the filter has no false negatives. The filter uses $m$ bits, whatever the size of the keys. In this section and the next, the functions are fully random: the $k(n + 1)$ values $h_i(x)$, for the $n$ keys of $S$, one query $y \notin S$ and $i = 1, \dots, k$, are independent and uniform on $\{0, \dots, m - 1\}$. The $k$ values of one key may coincide. A [[false-positive>|false positive]] rate in this model is a probability over the functions, for one fixed query $y$.
+A key of $S$ always gets the answer "yes", so the filter has no false negatives. The filter uses $m$ bits, whatever the size of the keys. In this section and the next, the functions are fully random: the $k(n + 1)$ values $h_i(x)$, for the $n$ keys of $S$, one query $y \notin S$ and $i = 1, \dots, k$, are independent and uniform on $\{0, \dots, m - 1\}$. The $k$ values of one key may coincide. A false positive rate in this model is a probability over the functions, for one fixed query $y$.
 
-@fig:hash-bloom shows a filter with $m = 16$ and $k = 3$, in which the keys $x$, $y$ and $z$ set the bits $\{1, 5, 12\}$, $\{3, 5, 9\}$ and $\{7, 12, 14\}$. Now $7$ bits are $1$, so a query with three fresh random values gets a false "yes" with probability $(7/16)^3 \approx 0.084$.
+@fig:hash-bloom shows a filter with $m = 16$ and $k = 3$, in which the keys $a$, $b$ and $c$ set the bits $\{1, 5, 12\}$, $\{3, 5, 9\}$ and $\{7, 12, 14\}$. Now $7$ bits are $1$, so a query with three fresh random values gets a false "yes" with probability $(7/16)^3 \approx 0.084$.
 
 ::: figure fig:hash-bloom {fig=d15-hash-bloom width=0.8}
-A Bloom filter with $16$ bits and $k = 3$. The keys $x$, $y$ and $z$ set the bits $1$, $3$, $5$, $7$, $9$, $12$ and $14$ (shaded). The query $w$ reads the bits $3$, $7$ and $14$, all set, and gets a false "yes". The query $v$ reads the bits $2$, $9$ and $12$, and bit $2$ is $0$, so it gets "no".
+A Bloom filter with $16$ bits and $k = 3$. The keys $a$, $b$ and $c$ set the bits $1$, $3$, $5$, $7$, $9$, $12$ and $14$ (shaded). The query $w$ reads the bits $3$, $7$ and $14$, all set, and gets a false "yes". The query $v$ reads the bits $2$, $9$ and $12$, and bit $2$ is $0$, so it gets "no".
 :::
 
 So the rate depends on the number of bits that remain $0$. The next proposition shows that this number is concentrated near its mean.

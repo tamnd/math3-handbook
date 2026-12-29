@@ -27,12 +27,14 @@ A user deletes the key $x$ from a Bloom filter by setting its $k$ bits to $0$. G
 :::
 
 ::: exercise exr:hash-strong-weak {level=2}
+
 1. Prove that every strongly universal family is universal.
 2. Let $p$ be a prime. Show that the family $x \mapsto (ax + b) \bmod p$ with $1 \le a \le p - 1$ and $0 \le b \le p - 1$, from $\mathbb{F}_p$ to $\mathbb{F}_p$, is universal but not strongly universal.
 3. Is the family of @prop:hash-affine still strongly universal if $b = 0$ is fixed?
 :::
 
 ::: exercise exr:hash-not-three {level=2}
+
 1. Let $p \ge 3$ be a prime, and let $x, y, z \in \mathbb{F}_p$ be distinct. Show that $g(z)$ is a function of $g(x)$ and $g(y)$ for each $g$ of @prop:hash-affine. Give values $c, d, e$ with $\mathbb{P}(g(x) = c, g(y) = d, g(z) = e) = 0$.
 2. Show that every $k$-wise independent family of functions $U \to R$, with $|U| \ge k$ and $|R| = m$, has at least $m^k$ members. So the family of @prop:hash-polynomial is as small as possible.
 :::
@@ -42,7 +44,7 @@ Change @alg:hash-fks so that the cell $i$ gets a second table of $2b_i^2$ slots,
 :::
 
 ::: exercise exr:hash-cuckoo-compute {level=2}
-Use `CuckooRun` of the chapter code. Insert the keys $0, \dots, 9999$ with $r = 11\,000$ and with $r = 9000$. For each $r$ make $100$ runs with the bound `MaxLoop(r, 0.1)`, all drawing from one generator `rand.NewPCG(2026, r)`. Report the number of runs that needed a rehash, the number of runs whose keys could not be placed at all, and the mean number of placements. Explain the results with @thm:hash-cuckoo and @prop:hash-cuckoo-placeable.
+Use `CuckooRun` of the chapter code. Insert the keys $0, \dots, 9999$ with $r = 11\,000$ and with $r = 9000$. For each $r$ make $100$ runs with $L = 591$, the value of `MaxLoop(11000, 0.1)`, all drawing from one generator `rand.NewPCG(2026, r)`. Report the number of runs that needed a rehash, the number of runs whose keys could not be placed at all, and the mean number of placements. Explain the results with @thm:hash-cuckoo and @prop:hash-cuckoo-placeable.
 :::
 
 ::: exercise exr:hash-cuckoo-tight {level=2}
@@ -105,4 +107,4 @@ theorem affine_pair_bijective (p : â„•) [Fact p.Prime] (x y : ZMod p) (hxy : x â
 - A friend says that a hash function that looks random is good enough. Use @ex:hash-months and @pit:hash-hidden to explain what a fixed function cannot promise.
 - @thm:hash-cuckoo needs tables less than half full, but @exr:hash-cuckoo-compute shows a sharp change near $r = n$. What do the proof and the runs each tell you?
 - *Teach it.* Explain @alg:hash-fks at a blackboard in ten minutes. Why does one level need about $n^2$ cells, and why is $\sum_i b_i^2 < 4n$ with probability more than one half?
-- Project: build a Bloom filter and the fingerprint table of @exr:hash-fingerprints for $n = 10^5$ keys and $\varepsilon = 0.01$, with seeds. Use @alg:hash-fks as $g$, with one cell for each slot. Measure the rates and all bits per key, and compare them with @prop:hash-space-lower.
+- Project: build a Bloom filter and the fingerprint table of @exr:hash-fingerprints for $n = 10^5$ keys and $\varepsilon = 0.01$, with seeds. Use @alg:hash-fks as $g$, and count its up to $4n$ cells and about $n + 1$ functions of about $62$ bits each. Measure the rates and all bits per key, and compare them with @prop:hash-space-lower.
