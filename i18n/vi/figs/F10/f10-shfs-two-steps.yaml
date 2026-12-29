@@ -1,0 +1,3 @@
+# The labels of figs/F10/f10-shfs-two-steps.py in Vietnamese.
+alt:
+  f10-shfs-two-steps: "Ba bản của một tập sắp thứ tự bộ phận năm điểm, vẽ thành các ô nối với nhau bằng các đoạn thẳng: y ở dưới cùng, d ở trên nó, x 1 và x 2 cạnh nhau ở trên d, và c ở trên cùng. Mỗi ô chứa một chấm cho mỗi phần tử của tiền bó tại đó. Các ô y, x 1 và x 2 được tô màu nhạt. Bên trái, P: một chấm tại y và hai chấm tại mỗi ô khác. Ở giữa, P cộng: một chấm tại y và tại d, hai chấm tại x 1, x 2 và c. Bên phải, P cộng cộng: như hình ở giữa, nhưng có bốn chấm tại c."

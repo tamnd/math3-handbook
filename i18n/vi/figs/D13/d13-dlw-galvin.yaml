@@ -1,0 +1,5 @@
+# The labels of figs/D13/d13-dlw-galvin.py in Vietnamese.
+'Case 1': 'Trường hợp 1'
+'Case 2': 'Trường hợp 2'
+alt:
+  d13-dlw-galvin: "Hai ô, mỗi ô là một biểu đồ Hasse. Trong cả hai ô, b1, b2, b3 và c2 đứng thành một cột từ dưới lên trên, và c1 đứng bên phải b2 với một đoạn thẳng đi lên tới b3. Bên trái, Trường hợp 1: a đứng bên trái b2 với một đoạn thẳng đi xuống tới b1, và một đường viền nét đứt bao quanh hàng a, b2, c1. Xích b1, b2, b3 có một màu, c1 và c2 có màu thứ hai, và a có màu thứ ba. Bên phải, Trường hợp 2: a đứng bên trái b3 với một đoạn thẳng đi xuống tới b2. Xích b1, b2, a có một màu với các đoạn thẳng dày, và xích c1, b3, c2 có màu thứ hai với các đoạn thẳng dày."

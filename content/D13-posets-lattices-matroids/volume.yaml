@@ -1,0 +1,9 @@
+code: D13
+title: Posets, Lattices and Matroids
+slug: posets-lattices-matroids
+level: graduate
+budget: 400
+prerequisites: [D2, D3]
+lean_lib: D13
+chapters:
+  - 01-chains-and-antichains

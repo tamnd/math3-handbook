@@ -3,7 +3,7 @@ title: Giải tích ngẫu nhiên
 slug: stochastic-calculus
 level: graduate
 year: 5
-budget: 450
+budget: 415
 prerequisites: [P4, N7]
 lean_lib: P6
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-black-scholes
   - 12-feynman-kac
 source: content/P6-stochastic-calculus/volume.yaml
-source_hash: "62a1baf3"
+source_hash: "1feb8c6d"
 translator: agent
 reviewed_by: ""
