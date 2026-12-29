@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bất đẳng thức đẳng chu nói rằng $L^2 - 4\pi A \ge 0$ với một vật thể lồi phẳng có chu vi $L$ và diện tích $A$. Trong mặt phẳng có một điều mạnh hơn: hiệu này còn chặn khoảng cách từ vật thể tới một hình tròn. Ta đo khoảng cách này bằng bán kính nội tiếp $r$ và bán kính ngoại tiếp $R$ của @def:isym-radii.
+Bất đẳng thức đẳng chu nói rằng $L^2 - 4\pi A \ge 0$ với một vật thể lồi trong mặt phẳng, có chu vi $L$ và diện tích $A$. Trong mặt phẳng có một điều mạnh hơn: hiệu này còn chặn khoảng cách từ vật thể tới một hình tròn. Ta đo khoảng cách này bằng bán kính nội tiếp $r$ và bán kính ngoại tiếp $R$ của @def:isym-radii.
 
 ::: theorem thm:isym-bonnesen (Bất đẳng thức Bonnesen) {lean="none: Mathlib không có chu vi của vật thể lồi"}
 Cho $K \subseteq \mathbb{R}^2$ là một vật thể lồi có diện tích $A$, chu vi $L$, bán kính nội tiếp $r$ và bán kính ngoại tiếp $R$. Khi đó
@@ -34,7 +34,7 @@ Một đa giác lồi $P$ và một đường tròn bán kính $t$ với $r \le 
 ## Chứng minh
 
 ::: proof
-Bước 1: đa giác. Cho $P$ là một đa giác lồi có điểm trong, có diện tích $A$, chu vi $L$, bán kính nội tiếp $r$ và bán kính ngoại tiếp $R$, và cho $r \le t \le R$, $t > 0$. Biên $\partial P$ là hợp của các cạnh, và một điểm của $\partial P$ không phải là đỉnh thì nằm trong đúng một cạnh. Vậy $N_{\partial P}(x) = \sum_e N_e(x)$, trừ khi $x$ cách một đỉnh một khoảng $t$, và các điểm $x$ như vậy lập thành một tập có độ đo không. Mỗi $N_e$ đo được theo công thức trong chứng minh của @lem:isym-segment-count, nên $N_{\partial P}$ cũng đo được, và bổ đề cho
+Bước 1: đa giác. Cho $P$ là một đa giác lồi có điểm trong, với diện tích $A$, chu vi $L$, bán kính nội tiếp $r$ và bán kính ngoại tiếp $R$, và cho $r \le t \le R$, $t > 0$. Biên $\partial P$ là hợp của các cạnh, và một điểm của $\partial P$ không phải là đỉnh thì nằm trong đúng một cạnh. Vậy $N_{\partial P}(x) = \sum_e N_e(x)$, trừ khi $x$ cách một đỉnh một khoảng $t$, và các điểm $x$ như vậy lập thành một tập có độ đo không. Mỗi $N_e$ đo được theo công thức trong chứng minh của @lem:isym-segment-count, nên $N_{\partial P}$ cũng đo được, và bổ đề cho
 $$ \int_{\mathbb{R}^2} N_{\partial P}(x) \, dx = 4Lt . $$
 
 Bước 2: mỗi đường tròn có tâm trong $P + tB$ cắt $\partial P$. Cho $x \in P + tB$, tức là có một điểm của $P$ nằm trong hình tròn $x + tB$, và giả sử $C = C(x, t)$ không cắt $\partial P$. Đường tròn liên thông và nằm trong hợp của hai tập mở rời nhau $\operatorname{int} P$ và $\mathbb{R}^2 \setminus P$, nên nó nằm trong một trong hai tập đó. Nếu $C \subseteq \operatorname{int} P$, thì cả một lân cận $C + \varepsilon B$ nằm trong $P$, vì $C$ là tập compact. Hình tròn $x + (t + \varepsilon)B$ là bao lồi của đường tròn $C(x, t + \varepsilon)$, và đường tròn này nằm trong $C + \varepsilon B$, nên $x + (t + \varepsilon)B \subseteq P$. Khi đó $r \ge t + \varepsilon > r$, điều này sai. Nếu $C \subseteq \mathbb{R}^2 \setminus P$, thì tập liên thông $P$ không cắt $C$ và cắt hình tròn mở $x + \operatorname{int}(tB)$, nên nó nằm trong hình tròn mở này. Vì $P$ là tập compact, $P \subseteq x + (t - \varepsilon)B$ với một $\varepsilon > 0$ nào đó. Khi đó $R \le t - \varepsilon < R$, điều này sai.
@@ -45,7 +45,7 @@ Bước 4: tam thức bậc hai. Theo bước 3 và bước 1, $2\operatorname{v
 $$ q(t) = \pi t^2 - L t + A = \pi \Big( t - \frac{L}{2\pi} \Big)^2 - \frac{L^2 - 4\pi A}{4\pi} \le 0 \quad \text{với } r \le t \le R . $$ {#eq:isym-bonnesen-quadratic}
 Giá trị $q(r) \le 0$ cho $L^2 - 4\pi A \ge 0$, và khi đó $q(t) \le 0$ khi và chỉ khi $t$ nằm giữa hai nghiệm $\frac{L}{2\pi} \pm \frac{1}{2\pi}\sqrt{L^2 - 4\pi A}$. Cả $r$ lẫn $R$ đều nằm trong khoảng này, nên $R - r \le \frac1\pi \sqrt{L^2 - 4\pi A}$, và đây là @eq:isym-bonnesen cho $P$.
 
-Bước 5: mọi vật thể lồi. Nếu $K$ là một đoạn thẳng có độ dài $a$, thì $L = 2a$, $A = 0$, $r = 0$ và $R = \frac{a}{2}$, và $4a^2 \ge \frac{\pi^2 a^2}{4}$. Nếu $K$ là một điểm, cả hai vế bằng $0$. Vậy cho $K$ có điểm trong, và sau một phép tịnh tiến cho $0 \in \operatorname{int} K$. Theo phần 2 của @thm:cbod-polytopes, có các đa giác $P_k$ với $P_k \subseteq K \subseteq (1 + \frac1k)P_k$. Chúng có điểm trong, và $P_k \to K$. Diện tích liên tục theo @prop:cbod-volume, và chu vi liên tục theo phần 1 của @prop:isym-surface-area. Các bán kính cũng liên tục: cho $d_H(M, N) \le \varepsilon$. Nếu $N \subseteq y + RB$, thì $M \subseteq N + \varepsilon B \subseteq y + (R + \varepsilon) B$. Nếu $x + \varrho B \subseteq N$ với $\varrho \ge \varepsilon$, thì $h_M \ge h_N - \varepsilon \ge h_{x + (\varrho - \varepsilon)B}$ trên các vectơ đơn vị, nên $x + (\varrho - \varepsilon) B \subseteq M$ theo @eq:cbod-body-of-h. Vậy $|R(M) - R(N)| \le \varepsilon$ và $|r(M) - r(N)| \le \varepsilon$. Bây giờ cho $k \to \infty$ trong @eq:isym-bonnesen cho $P_k$.
+Bước 5: mọi vật thể lồi. Nếu $K$ là một đoạn thẳng có độ dài $a$, thì $L = 2a$, $A = 0$, $r = 0$ và $R = \frac{a}{2}$, và $4a^2 \ge \frac{\pi^2 a^2}{4}$. Nếu $K$ là một điểm, cả hai vế bằng $0$. Vậy xét trường hợp $K$ có điểm trong. Sau một phép tịnh tiến, ta có thể coi $0 \in \operatorname{int} K$. Theo phần 2 của @thm:cbod-polytopes, có các đa giác $P_k$ với $P_k \subseteq K \subseteq (1 + \frac1k)P_k$. Chúng có điểm trong, và $P_k \to K$. Diện tích liên tục theo @prop:cbod-volume, và chu vi liên tục theo phần 1 của @prop:isym-surface-area. Các bán kính cũng liên tục: cho $d_H(M, N) \le \varepsilon$. Nếu $N \subseteq y + RB$, thì $M \subseteq N + \varepsilon B \subseteq y + (R + \varepsilon) B$. Nếu $x + \varrho B \subseteq N$ với $\varrho \ge \varepsilon$, thì $h_M \ge h_N - \varepsilon \ge h_{x + (\varrho - \varepsilon)B}$ trên các vectơ đơn vị, nên $x + (\varrho - \varepsilon) B \subseteq M$ theo @eq:cbod-body-of-h. Vậy $|R(M) - R(N)| \le \varepsilon$ và $|r(M) - r(N)| \le \varepsilon$. Bây giờ cho $k \to \infty$ trong @eq:isym-bonnesen cho $P_k$.
 :::
 
 Tam thức bậc hai @eq:isym-bonnesen-quadratic cho nhiều thông tin hơn @eq:isym-bonnesen. Chẳng hạn, $q(r) \le 0$ cho $L^2 - 4\pi A \ge (L - 2\pi r)^2$ (@exr:isym-bonnesen-r). Với hình vuông đơn vị, $L - 2\pi r = 4 - \pi = 0.8584$, và $(4 - \pi)^2 = 0.7369$ là một cận tốt hơn $0.4233$.
@@ -56,5 +56,5 @@ Tam thức bậc hai @eq:isym-bonnesen-quadratic cho nhiều thông tin hơn @eq
 
 1. Kiểm tra @eq:isym-bonnesen cho tam giác đều cạnh $1$, với $r = \frac{1}{2\sqrt3}$ và $R = \frac{1}{\sqrt3}$.
 2. Bước 3 dùng điều kiện $x \notin Z$ ở đâu?
-3. Với những vật thể lồi phẳng nào thì vế phải của @eq:isym-bonnesen bằng $0$?
+3. Với những vật thể lồi nào trong mặt phẳng thì vế phải của @eq:isym-bonnesen bằng $0$?
 :::
