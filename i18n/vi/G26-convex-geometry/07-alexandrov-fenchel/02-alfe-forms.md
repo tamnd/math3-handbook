@@ -17,7 +17,7 @@ Một dạng song tuyến tính đối xứng $Q$ trên $E$ là một **dạng t
 Dạng $x_1^2 - x_2^2 - x_3^2$ trên $\mathbb{R}^3$ có một hướng dương. Nón $Q(x, x) > 0$ của nó là phần bên trong của nón kép trong @fig:alfe-cone. Mỗi mặt phẳng đi qua $0$ cắt miền đóng $Q(x, x) \le 0$ tại những điểm khác gốc tọa độ, nên $Q$ không xác định dương trên mặt phẳng nào. Với $w = e_1$, mặt phẳng $\{x : Q(x, w) = 0\}$ là mặt phẳng $x_1 = 0$, và trên đó $Q(x, x) = -x_2^2 - x_3^2 \le 0$.
 
 ::: figure fig:alfe-cone {fig=g26-alfe-cone width=0.9}
-(a) Nón kép $x_1^2 = x_2^2 + x_3^2$ của dạng $Q(x, x) = x_1^2 - x_2^2 - x_3^2$ với trục $w = e_1$. Bên trong nón $Q > 0$; trên mặt phẳng $x_1 = 0$, được tô bóng, $Q \le 0$. (b) Một thiết diện qua $w$: một đường thẳng đi qua một điểm $y$ với $Q(y, y) > 0$ đi ra khỏi nón, và hai điểm mà nó cắt nón cho hai nghiệm thực của $t \mapsto Q(y + tx, y + tx)$.
+(a) Nón kép $x_1^2 = x_2^2 + x_3^2$ của dạng $Q(x, x) = x_1^2 - x_2^2 - x_3^2$ với trục $w = e_1$. Bên trong nón ta có $Q > 0$; trên mặt phẳng $x_1 = 0$ (được tô màu) ta có $Q \le 0$. (b) Một thiết diện qua $w$: một đường thẳng đi qua một điểm $y$ với $Q(y, y) > 0$ đi ra khỏi nón, và hai điểm mà nó cắt nón cho hai nghiệm thực của $t \mapsto Q(y + tx, y + tx)$.
 :::
 
 ::: lemma lem:alfe-hyperbolic (Các dạng có một hướng dương) {lean="none: Mathlib không có bổ đề về các dạng có một hướng dương"}
@@ -42,7 +42,7 @@ là một dạng toàn phương hai biến có hệ số đầu dương và bi�
 
 2 suy ra 1. Cho $U$ là một không gian con có số chiều $2$. Ánh xạ tuyến tính $x \mapsto Q(x, w)$ từ $U$ vào $\mathbb{R}$ có hạt nhân với số chiều ít nhất là $1$. Vậy có một $x \in U$ khác không với $Q(x, w) = 0$, và theo 2 thì $Q(x, x) \le 0$. Vậy $Q$ không xác định dương trên $U$. Ngoài ra $Q(w, w) > 0$.
 
-1 và 5 tương đương. Theo @thm:spectral-real và @cor:principal-axes có một cơ sở trực chuẩn $q_1, \dots, q_N$ gồm các vectơ riêng với các trị riêng $\lambda_1 \ge \dots \ge \lambda_N$, và $Q(x, x) = \sum_k \lambda_k y_k^2$ với $y_k = q_k \cdot x$. Nếu $\lambda_1 \le 0$, thì $Q(x, x) \le 0$ với mọi $x$, nên 1 không đúng. Nếu $\lambda_2 > 0$, thì $Q$ xác định dương trên không gian sinh bởi $q_1$ và $q_2$, nên 1 không đúng. Vậy 1 suy ra $\lambda_1 > 0 \ge \lambda_2$, tức là 5. Ngược lại, cho $\lambda_1 > 0 \ge \lambda_2$. Khi đó $Q(q_1, q_1) > 0$. Trong một không gian con $U$ có số chiều $2$ có một $x$ khác không với $y_1 = q_1 \cdot x = 0$, và khi đó $Q(x, x) = \sum_{k \ge 2} \lambda_k y_k^2 \le 0$.
+1 và 5 tương đương. Theo @thm:spectral-real và @cor:principal-axes, có một cơ sở trực chuẩn $q_1, \dots, q_N$ gồm các vectơ riêng với các trị riêng $\lambda_1 \ge \dots \ge \lambda_N$, và $Q(x, x) = \sum_k \lambda_k y_k^2$ với $y_k = q_k \cdot x$. Nếu $\lambda_1 \le 0$, thì $Q(x, x) \le 0$ với mọi $x$, nên 1 không đúng. Nếu $\lambda_2 > 0$, thì $Q$ xác định dương trên không gian sinh bởi $q_1$ và $q_2$, nên 1 không đúng. Vậy 1 suy ra $\lambda_1 > 0 \ge \lambda_2$, tức là 5. Ngược lại, cho $\lambda_1 > 0 \ge \lambda_2$. Khi đó $Q(q_1, q_1) > 0$. Trong một không gian con $U$ có số chiều $2$ có một $x$ khác không với $y_1 = q_1 \cdot x = 0$, và khi đó $Q(x, x) = \sum_{k \ge 2} \lambda_k y_k^2 \le 0$.
 :::
 
 Các điều kiện 1, 4 và 5 không nhắc tới $w$. Vậy nếu 2 hoặc 3 đúng với một $w$ thỏa mãn $Q(w, w) > 0$, thì mọi điều kiện đều đúng với mọi $w$ như vậy. Trong các chứng minh của ta, ta kiểm tra điều kiện 3 cho một $w$ được chọn khéo, và ta dùng điều kiện 4.

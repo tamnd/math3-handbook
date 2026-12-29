@@ -25,14 +25,14 @@ Với $n = 2$, định lý này là @eq:alfe-plane, tức là @thm:mixv-first v�
 
 ## Các dãy lõm loga
 
-Bất đẳng thức có một dạng mà ta dùng được trong tổ hợp. Trước khi phát biểu nó, ta xem một hình hộp. Cho $K$ là hình hộp có các cạnh $1$, $2$ và $3$ trong $\mathbb{R}^3$, và đặt $W_j = W_j(K) = V(K[3 - j], B[j])$ là các tích phân quermass của nó (@def:mixv-quermassintegral). Với một hình hộp có các cạnh $a$, $b$ và $c$, thể tích của $K + tB$ là
+Bất đẳng thức có một dạng mà ta dùng được trong tổ hợp. Trước khi phát biểu nó, ta xem một hộp. Cho $K$ là hộp có các cạnh $1$, $2$ và $3$ trong $\mathbb{R}^3$, và đặt $W_j = W_j(K) = V(K[3 - j], B[j])$ là các tích phân quermass của nó (@def:mixv-quermassintegral). Với một hộp có các cạnh $a$, $b$ và $c$, thể tích của $K + tB$ là
 $$ abc + 2(ab + bc + ca) \, t + \pi(a + b + c) \, t^2 + \tfrac{4\pi}{3} t^3 , $$
 và @eq:mixv-steiner cho $W_0 = 6$, $W_1 = 22/3$, $W_2 = 2\pi$ và $W_3 = 4\pi/3$. Khi đó
 $$ W_1^2 = \tfrac{484}{9} \approx 53.8 \ge W_0 W_2 \approx 37.7 , \qquad W_2^2 \approx 39.5 \ge W_1 W_3 \approx 30.7 . $$
 Vậy mỗi số hạng ở giữa không nhỏ hơn trung bình nhân của hai số hạng láng giềng của nó. @fig:alfe-sequence vẽ bốn số này và các lôgarit của chúng. Các điểm ứng với các lôgarit nằm trên một đường gấp khúc lõm.
 
 ::: figure fig:alfe-sequence {fig=g26-alfe-sequence width=0.9}
-Các tích phân quermass của hình hộp có các cạnh $1$, $2$ và $3$. (a) Các số $W_0, \dots, W_3$. (b) Các số $\log W_j$, nối bằng một đường gấp khúc. Đường gấp khúc này lõm, nên dãy là dãy lõm loga.
+Các tích phân quermass của hộp có các cạnh $1$, $2$ và $3$. (a) Các số $W_0, \dots, W_3$. (b) Các số $\log W_j$, nối bằng một đường gấp khúc. Đường gấp khúc này lõm, nên dãy là dãy lõm loga.
 :::
 
 ::: definition def:alfe-log-concave (Dãy lõm loga) {lean="none: dạng dãy không phải là khái niệm hàm lõm loga của Mathlib"}
@@ -65,7 +65,7 @@ Khi đó $a_0, \dots, a_m$ là một dãy lõm loga không có số không ở g
 ::: proof
 Cho $0 < j < m$. Áp dụng @thm:alfe-main cho các vật thể $K$ và $L$, với $K[m - j - 1], L[j - 1], C_{m+1}, \dots, C_n$ ở $n - 2$ vị trí còn lại. Vế trái là $a_j^2$, và vế phải là $a_{j-1} a_{j+1}$. Về các số không, cho $\varepsilon > 0$, cộng $\varepsilon B$ vào mỗi vật thể, và gọi $a_j(\varepsilon)$ là các số mới. Bây giờ mọi vật thể đều có điểm trong, nên theo @prop:mixv-positive, $a_j(\varepsilon) > 0$. Theo phần thứ nhất và @prop:alfe-long,
 $$ a_j(\varepsilon)^{k - i} \ge a_i(\varepsilon)^{k - j} \, a_k(\varepsilon)^{j - i} . $$
-Vì $d_H(M + \varepsilon B, M) = \varepsilon$ với mỗi vật thể $M$, @thm:mixv-rules, phần 5, cho phép ta cho $\varepsilon \to 0$, và @eq:alfe-long đúng với các số $a_j$. Nếu $a_i > 0$ và $a_k > 0$, nó cho $a_j > 0$.
+Vì $d_H(M + \varepsilon B, M) = \varepsilon$ với mỗi vật thể $M$, @thm:mixv-rules, phần 5, cho phép ta để $\varepsilon \to 0$, và @eq:alfe-long đúng với các số $a_j$. Nếu $a_i > 0$ và $a_k > 0$, nó cho $a_j > 0$.
 :::
 
 ::: corollary cor:alfe-quermass (Các bất đẳng thức cho tích phân quermass) {lean="none: Mathlib không có thể tích hỗn hợp"}
@@ -76,7 +76,7 @@ Cho $K$ là một vật thể lồi trong $\mathbb{R}^n$, và cho $0 \le i < j <
 Áp dụng @cor:alfe-log-concave với $m = n$ và $L = B$. Khi đó $a_j = W_j(K)$.
 :::
 
-Với $i = 0$, $j = 1$ và $k = n$, hệ quả nói rằng $W_1^n \ge \operatorname{vol}(K)^{n-1} \kappa_n$. Đây là bất đẳng thức đẳng chu của @sec:mixv-steiner. Trường hợp này đã suy ra từ @thm:mixv-first với $L = B$. Các trường hợp khác là mới. Với một hình hộp có các cạnh $a$, $b$ và $c$, đặt $e_1 = a + b + c$, $e_2 = ab + bc + ca$ và $e_3 = abc$. Khi đó $W_1 = 2e_2/3$ và $W_2 = \pi e_1 / 3$, và $W_1^2 \ge W_0 W_2$ trở thành $4 e_2^2 \ge 3\pi e_1 e_3$. Bất đẳng thức Newton $e_2^2 \ge 3 e_1 e_3$ mạnh hơn, vì $3\pi < 12$.
+Với $i = 0$, $j = 1$ và $k = n$, hệ quả nói rằng $W_1^n \ge \operatorname{vol}(K)^{n-1} \kappa_n$. Đây là bất đẳng thức đẳng chu của @sec:mixv-steiner. Trường hợp này đã được suy ra từ @thm:mixv-first với $L = B$. Các trường hợp khác là mới. Với một hộp có các cạnh $a$, $b$ và $c$, đặt $e_1 = a + b + c$, $e_2 = ab + bc + ca$ và $e_3 = abc$. Khi đó $W_1 = 2e_2/3$ và $W_2 = \pi e_1 / 3$, và $W_1^2 \ge W_0 W_2$ trở thành $4 e_2^2 \ge 3\pi e_1 e_3$. Bất đẳng thức Newton $e_2^2 \ge 3 e_1 e_3$ mạnh hơn, vì $3\pi < 12$.
 
 ## Bất đẳng thức Brunn-Minkowski tổng quát
 
@@ -87,7 +87,7 @@ Cho $1 \le m \le n$, cho $K_0, K_1, C_{m+1}, \dots, C_n$ là các vật thể l�
 ::: proof
 Viết $C = (C_{m+1}, \dots, C_n)$. Gọi $\tilde V$ là dạng $m$-tuyến tính đối xứng trên $\mathbb{R}^2$ với $\tilde V(e_{i_1}, \dots, e_{i_m}) = V(K_{i_1 - 1}, \dots, K_{i_m - 1}, C)$ với $i_l \in \{1, 2\}$. Theo @thm:mixv-rules, phần 1 và phần 2, $\tilde V(\alpha^1, \dots, \alpha^m) = V(\alpha^1_1 K_0 + \alpha^1_2 K_1, \dots, C)$ với các vectơ $\alpha^l$ có các tọa độ $\ge 0$. Đặt $\tau = (1 - t, t)$ và $\delta = (-1, 1)$. Khi đó $f(t) = \tilde V(\tau[m])$, nên $f$ là một đa thức. Với $m = 1$, đa thức này có bậc không quá $1$, và nó lõm. Cho $m \ge 2$, và đặt $Q(\alpha, \beta) = \tilde V(\alpha, \beta, \tau[m - 2])$. Vì $\tau' = \delta$,
 $$ f = Q(\tau, \tau) , \qquad f' = m \, Q(\delta, \tau) , \qquad f'' = m(m - 1) \, Q(\delta, \delta) . $$
-Trước hết, cho mọi vật thể có điểm trong. Khi đó theo @prop:mixv-positive, $f > 0$. Với $g = f^{1/m}$ ta được $g'' = \frac{1}{m} f^{1/m - 2} \big( f f'' - (1 - \frac1m) f'^2 \big)$. Vậy $g'' \le 0$ khi và chỉ khi $Q(\tau, \tau) Q(\delta, \delta) \le Q(\delta, \tau)^2$. Các vectơ $\tau = (1 - t) e_1 + t e_2$ và $\delta = -e_1 + e_2$ có định thức $(1 - t) + t = 1$, nên theo @eq:alfe-gram,
+Trước hết, giả thiết mọi vật thể đều có điểm trong. Khi đó theo @prop:mixv-positive, $f > 0$. Với $g = f^{1/m}$ ta được $g'' = \frac{1}{m} f^{1/m - 2} \big( f f'' - (1 - \frac1m) f'^2 \big)$. Vậy $g'' \le 0$ khi và chỉ khi $Q(\tau, \tau) Q(\delta, \delta) \le Q(\delta, \tau)^2$. Các vectơ $\tau = (1 - t) e_1 + t e_2$ và $\delta = -e_1 + e_2$ có định thức $(1 - t) + t = 1$, nên theo @eq:alfe-gram,
 $$ Q(\delta, \tau)^2 - Q(\tau, \tau) Q(\delta, \delta) = Q(e_1, e_2)^2 - Q(e_1, e_1) Q(e_2, e_2) . $$
 Ở đây $Q(e_1, e_2) = V(K_0, K_1, K_t[m - 2], C)$, và tương tự cho các số hạng khác. Vậy theo @thm:alfe-main, vế phải $\ge 0$, và $g$ lõm. Trong trường hợp tổng quát, cộng $\varepsilon B$ vào mỗi vật thể. Khi đó $K_t$ trở thành $K_t + \varepsilon B$, và theo @thm:mixv-rules, phần 5, các hàm $f_\varepsilon^{1/m}$ hội tụ về $f^{1/m}$ tại mỗi $t$. Giới hạn của các hàm lõm là hàm lõm.
 :::

@@ -15,7 +15,7 @@ Ta dùng điều kiện 5 của @lem:alfe-hyperbolic và @def:alfe-one-positive.
 
 1. Dạng $x_1^2 - x_2^2$: các trị riêng là $1$ và $-1$. Có.
 2. Dạng $x_1^2 + x_2^2 - x_3^2$: nó xác định dương trên mặt phẳng của $e_1$ và $e_2$. Không.
-3. Dạng $x_1 x_2 + x_2 x_3 + x_3 x_1$: ma trận là $\frac12 (J - I)$, trong đó $J$ có mọi phần tử bằng $1$. Các trị riêng của nó là $1$, ứng với $(1, 1, 1)$, và $-\frac12$ hai lần. Có.
+3. Dạng $x_1 x_2 + x_2 x_3 + x_3 x_1$: ma trận là $\frac12 (J - I)$, trong đó $J$ có mọi phần tử bằng $1$. Các trị riêng của nó là $1$, ứng với $(1, 1, 1)$, và trị riêng kép $-\frac12$. Có.
 4. Dạng $x_1^2$ trên $\mathbb{R}^2$: các trị riêng là $1$ và $0$. Có.
 5. Dạng $-x_1^2 - x_2^2$: không có vectơ $w$ nào có $Q(w, w) > 0$. Không.
 6. Dạng $x_1 x_2 - x_3^2$: các trị riêng là $\frac12$, $-\frac12$ và $-1$. Có.
@@ -60,7 +60,7 @@ Dạng $Q(x, y) = x_1 y_1 - x_2 y_2$ có một hướng dương, và khẳng đ�
 :::
 
 ::: solution exr:alfe-newton
-Cho $K$ là hình hộp có các cạnh $a_1, \dots, a_n$, và $C = [0, 1]^n$. Trong @prop:mixv-boxes, lấy $j$ hàng bằng $(a_1, \dots, a_n)$ và $n - j$ hàng bằng $(1, \dots, 1)$. Một hoán vị cho tích $\prod_{c \in S} a_c$, trong đó $S$ là tập các cột của $j$ hàng đầu, và mỗi tập $S$ có $j$ phần tử đến từ $j! \, (n - j)!$ hoán vị. Vậy $V(K[j], C[n - j]) = j! \, (n - j)! \, e_j / n! = e_j / \binom{n}{j}$. Theo @cor:alfe-log-concave với $m = n$, các số này lập thành một dãy lõm loga theo $j$.
+Cho $K$ là hộp có các cạnh $a_1, \dots, a_n$, và $C = [0, 1]^n$. Trong @prop:mixv-boxes, lấy $j$ hàng bằng $(a_1, \dots, a_n)$ và $n - j$ hàng bằng $(1, \dots, 1)$. Một hoán vị cho tích $\prod_{c \in S} a_c$, trong đó $S$ là tập các cột của $j$ hàng đầu, và mỗi tập $S$ có $j$ phần tử đến từ $j! \, (n - j)!$ hoán vị. Vậy $V(K[j], C[n - j]) = j! \, (n - j)! \, e_j / n! = e_j / \binom{n}{j}$. Theo @cor:alfe-log-concave với $m = n$, các số này lập thành một dãy lõm loga theo $j$.
 :::
 
 ::: solution exr:alfe-cylinder
@@ -94,7 +94,7 @@ Ngoài ra $f(0) = 0$, nên $f'(0) \ge 0$. Điều này nói rằng $V(K, L) V(M,
 $$ g(v_1) + g(v_2) + g(v_3) = 0 \quad \text{nếu } v_1 + v_2 + v_3 = 0 \text{ và } v_1, v_2 \text{ độc lập.} $$
 Quay ba vectơ một góc $90^\circ$ và đặt chúng nối tiếp nhau. Chúng là các cạnh của một tam giác $M$, và theo một thứ tự thích hợp, ta đi quanh $M$ ngược chiều kim đồng hồ. Khi đó $v_j = l_j u_j$, trong đó $l_j$ là độ dài của một cạnh và $u_j$ là pháp tuyến đơn vị ngoài của cạnh đó. Theo @eq:mixv-area-measure và @eq:mixv-polytope-measure với $n = 2$, ta có $2V(M, K) = \sum_j l_j h_K(u_j) = \sum_j h_K(v_j)$, và điều tương tự đúng với $L$. Vậy tổng bằng $2V(K, M) - 2a V(L, M) = 0$.
 
-*Bước 3.* Phép tịnh tiến $K$ theo $x$ cộng hàm tuyến tính $v \mapsto \langle x, v \rangle$ vào $g$, và Bước 2 vẫn đúng. Vậy ta có thể giả thiết $g(e_1) = g(e_2) = 0$. Với $s, t > 0$, lấy $v_1 = s e_1$ và $v_2 = t e_2$ trong Bước 2. Điều này cho $g(-s, -t) = 0$. Do tính liên tục, $g(-e_1) = g(-e_2) = 0$. Bây giờ các cặp $-s e_1, -t e_2$ và $s e_1, -t e_2$ và $-s e_1, t e_2$ cho $g = 0$ trong ba góc phần tư mở còn lại. Vậy $g = 0$, tức là $h_K = h_{aL}$, và theo phần 4 của @prop:cbod-support-rules, $K = aL$. Trước phép tịnh tiến, điều này có nghĩa là $K = aL + x$.
+*Bước 3.* Phép tịnh tiến $K$ theo $x$ cộng hàm tuyến tính $v \mapsto \langle x, v \rangle$ vào $g$, và Bước 2 vẫn đúng. Vậy ta có thể giả thiết $g(e_1) = g(e_2) = 0$. Với $s, t > 0$, lấy $v_1 = s e_1$ và $v_2 = t e_2$ trong Bước 2. Điều này cho $g(-s, -t) = 0$. Do tính liên tục, $g(-e_1) = g(-e_2) = 0$. Bây giờ cặp $-s e_1, -t e_2$, cặp $s e_1, -t e_2$ và cặp $-s e_1, t e_2$ cho $g = 0$ trong ba góc phần tư mở còn lại. Vậy $g = 0$, tức là $h_K = h_{aL}$, và theo phần 4 của @prop:cbod-support-rules, $K = aL$. Trước phép tịnh tiến, điều này có nghĩa là $K = aL + x$.
 :::
 
 ::: solution exr:alfe-waerden
@@ -102,7 +102,7 @@ Với $k = 2$, các tổng hàng và tổng cột buộc ma trận có các hàn
 
 Cho $k = 3$. Mỗi vị trí $(i, j)$ nằm trên đúng một hoán vị chẵn và trên đúng một hoán vị lẻ. Gọi $S_1, S_2, S_3$ là tổng các phần tử trên ba hoán vị chẵn, và $T_1, T_2, T_3$ là các tổng trên ba hoán vị lẻ. Đặt $x_p = (S_p - 1)/3$ và $y_q = (T_q - 1)/3$. Tổng của mọi phần tử bằng $3$, nên $\sum_p x_p = \sum_q y_q = 0$. Cho vị trí $(i, j)$ nằm trên hoán vị chẵn thứ $p$ và hoán vị lẻ thứ $q$. Hai vị trí còn lại của mỗi hoán vị đó là bốn vị trí nằm ngoài hàng $i$ và cột $j$, và các phần tử ở đó có tổng $3 - 1 - 1 + a_{ij}$. Vậy $S_p + T_q = 2a_{ij} + 1 + a_{ij}$, tức là $a_{ij} = \frac13 + x_p + y_q$.
 
-Hoán vị chẵn thứ $p$ gặp mỗi hoán vị lẻ tại một vị trí. Vậy tích của nó là $\prod_q (c + y_q) = c^3 - \frac12 c \lVert y \rVert^2 + y_1 y_2 y_3$ với $c = \frac13 + x_p$, vì từ $\sum_q y_q = 0$ suy ra $y_1 y_2 + y_2 y_3 + y_3 y_1 = -\frac12 \lVert y \rVert^2$. Với $\sum_p x_p^3 = 3 x_1 x_2 x_3$, tổng theo $p$ là $\frac19 + \lVert x \rVert^2 + 3 x_1 x_2 x_3 - \frac12 \lVert y \rVert^2 + 3 y_1 y_2 y_3$. Cộng thêm tổng tương tự cho các hoán vị lẻ:
+Hoán vị chẵn thứ $p$ gặp mỗi hoán vị lẻ tại một vị trí. Vậy tích của nó là $\prod_q (c + y_q) = c^3 - \frac12 c \lVert y \rVert^2 + y_1 y_2 y_3$ với $c = \frac13 + x_p$, vì từ $\sum_q y_q = 0$ suy ra $y_1 y_2 + y_2 y_3 + y_3 y_1 = -\frac12 \lVert y \rVert^2$. Dùng đẳng thức $\sum_p x_p^3 = 3 x_1 x_2 x_3$, ta được tổng theo $p$ là $\frac19 + \lVert x \rVert^2 + 3 x_1 x_2 x_3 - \frac12 \lVert y \rVert^2 + 3 y_1 y_2 y_3$. Cộng thêm tổng tương tự cho các hoán vị lẻ:
 $$ \operatorname{per}(A) = \tfrac29 + \big( \tfrac12 \lVert x \rVert^2 + 6 x_1 x_2 x_3 \big) + \big( \tfrac12 \lVert y \rVert^2 + 6 y_1 y_2 y_3 \big) . $$
 Gọi $-\alpha$ là giá trị nhỏ nhất của các $x_p$, và đánh số sao cho $x_1 = -\alpha$. Khi đó $\alpha \ge 0$ và $x_2 + x_3 = \alpha$. Ta có $x_2 x_3 \le \alpha^2/4$, và ngoặc thứ nhất bằng $\alpha^2 - (1 + 6\alpha) x_2 x_3 \ge \frac34 \alpha^2 (1 - 2\alpha)$. Tương tự, ngoặc thứ hai không nhỏ hơn $\frac34 \beta^2 (1 - 2\beta)$, trong đó $-\beta$ là giá trị nhỏ nhất của các $y_q$. Phần tử $\frac13 - \alpha - \beta$ của $A$ không âm, nên $\alpha, \beta \le \frac13$. Vậy $\operatorname{per}(A) \ge \frac29 = 3!/3^3$. Dấu bằng cho $\alpha = \beta = 0$. Khi đó mọi $x_p$ và $y_q$ đều $\ge 0$ và có tổng $0$, nên chúng bằng $0$, và mọi phần tử đều bằng $\frac13$.
 :::

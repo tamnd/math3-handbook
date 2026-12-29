@@ -11,7 +11,7 @@ reviewed_by: ""
 Trong @thm:mixv-first, với các vật thể có điểm trong, dấu bằng chỉ xảy ra cho các vật thể vị tự với nhau. Với bất đẳng thức Alexandrov-Fenchel, điều này sai. Ví dụ tiếp theo cho thấy lý do.
 
 ::: example ex:alfe-cut-cube (Một hình lập phương bị cắt một góc)
-Cho $Q = [0, 1]^3$, cho $0 < c \le 1$, và đặt $L = \{x \in Q : x_1 + x_2 + x_3 \ge c\}$, tức là hình lập phương bỏ đi góc tại $0$. @fig:alfe-cut-cube vẽ hai vật thể này. Góc bị cắt là một đơn hình có ba cạnh độ dài $c$, nên $\operatorname{vol}(L) = 1 - c^3/6$. Ta dùng @prop:mixv-facet-formula. Các mặt tối đa của $Q$ là các hình vuông đơn vị, và $h_L(e_k) = 1$ và $h_L(-e_k) = 0$, nên
+Cho $Q = [0, 1]^3$, cho $0 < c \le 1$, và đặt $L = \{x \in Q : x_1 + x_2 + x_3 \ge c\}$, tức là hình lập phương bỏ đi góc tại $0$. @fig:alfe-cut-cube vẽ hai vật thể này. Góc bị cắt là một đơn hình có ba cạnh độ dài $c$, nên $\operatorname{vol}(L) = 1 - c^3/6$. Ta dùng @prop:mixv-facet-formula. Các mặt tối đa của $Q$ là các hình vuông đơn vị, ngoài ra $h_L(e_k) = 1$ và $h_L(-e_k) = 0$, nên
 $$ 3V(Q, Q, L) = \sum_{u \in U(Q)} h_L(u) \operatorname{area} F(Q, u) = 3 . $$
 Các mặt tối đa của $L$ là ba hình vuông đơn vị trong các mặt phẳng $x_k = 1$, nơi $h_Q = 1$, ba mặt trong các mặt phẳng $x_k = 0$, nơi $h_Q = 0$, và tam giác có pháp tuyến $-(1, 1, 1)/\sqrt 3$, nơi $h_Q = 0$. Vậy $3V(L, L, Q) = 3$. Do đó $V(Q, Q, L) = V(Q, L, L) = 1$, và
 $$ \operatorname{vol}(aQ + bL) = a^3 + 3a^2 b + 3ab^2 + b^3 \big( 1 - \tfrac{c^3}{6} \big) = (a + b)^3 - \tfrac{c^3}{6} b^3 . $$
@@ -19,7 +19,7 @@ Với $C_3 = Q$ ta được dấu bằng: $V(Q, L, Q)^2 = 1 = V(Q, Q, Q) \, V(L,
 :::
 
 ::: figure fig:alfe-cut-cube {fig=g26-alfe-cut-cube width=0.9}
-(a) Hình lập phương $Q = [0, 1]^3$. (b) Vật thể $L$, tức là hình lập phương bỏ đi góc tại $0$, bị mặt phẳng $x_1 + x_2 + x_3 = c$ cắt đi. Tam giác được tô màu là mặt tối đa mới. Pháp tuyến của nó nằm bên trong nón pháp tuyến của đỉnh $0$ của $Q$.
+(a) Hình lập phương $Q = [0, 1]^3$. (b) Vật thể $L$: hình lập phương bỏ đi góc tại $0$, góc này bị mặt phẳng $x_1 + x_2 + x_3 = c$ cắt đi. Tam giác được tô màu là mặt tối đa mới. Pháp tuyến của nó nằm bên trong nón pháp tuyến của đỉnh $0$ của $Q$.
 :::
 
 Chương trình dưới đây tìm được cùng các số đó theo một cách khác. Nó tính thể tích của bao lồi của $aQ + bL$ với bốn cặp $(a, b)$, rồi giải ra hai thể tích hỗn hợp. Với $c = 0.5$, nó tìm được $\operatorname{vol}(2Q + 3L) = 124.4375$, và với $c = 1$, nó tìm được $120.5$. Cả hai đều khớp với công thức ở trên.
@@ -74,7 +74,7 @@ func MixedVolumes3(K, L [][3]float64) (vKKL, vKLL float64) {
 Ta phát biểu không chứng minh các kết quả tiếp theo. Với $n = 3$, Shenfeld và van Handel [@shenfeldvanhandel2023, Theorem 14.6 and Definition 14.4] mô tả mọi trường hợp dấu bằng xảy ra khi vật thể thứ ba có điểm trong. Ta gọi một vectơ đơn vị $u$ là một pháp tuyến $1$-cực biên của $M$ nếu không có điểm biên nào của $M$ có ba pháp tuyến độc lập tuyến tính $u_1, u_2, u_3$ với $u = u_1 + u_2 + u_3$.
 
 ::: theorem thm:alfe-equality-three (Dấu bằng trong số chiều ba) {lean="none: Mathlib không có thể tích hỗn hợp"}
-Cho $K$, $L$ và $M$ là các vật thể lồi trong $\mathbb{R}^3$, giả thiết $M$ có điểm trong và $V(K, L, M) > 0$. Khi đó $V(K, L, M)^2 = V(K, K, M) \, V(L, L, M)$ khi và chỉ khi có $a > 0$ và $v \in \mathbb{R}^3$ với $h_K(u) = h_{aL + v}(u)$ với mọi pháp tuyến $1$-cực biên $u$ của $M$. Định lý này chỉ được phát biểu, không chứng minh, theo [@shenfeldvanhandel2023, Theorem 14.6].
+Cho $K$, $L$ và $M$ là các vật thể lồi trong $\mathbb{R}^3$, và giả thiết rằng $M$ có điểm trong và $V(K, L, M) > 0$. Khi đó $V(K, L, M)^2 = V(K, K, M) \, V(L, L, M)$ khi và chỉ khi có $a > 0$ và $v \in \mathbb{R}^3$ với $h_K(u) = h_{aL + v}(u)$ với mọi pháp tuyến $1$-cực biên $u$ của $M$. Định lý này chỉ được phát biểu, không chứng minh, theo [@shenfeldvanhandel2023, Theorem 14.6].
 :::
 
 Với $M = Q$, các tổng của ba pháp tuyến độc lập tại một đỉnh là đúng các vectơ nằm trong tám góc phần tám mở. Vậy một vectơ đơn vị là một pháp tuyến $1$-cực biên của $Q$ khi và chỉ khi một tọa độ của nó bằng $0$. Trong @ex:alfe-cut-cube, $h_L$ và $h_Q$ chỉ khác nhau trong góc phần tám mở có mọi tọa độ âm. Vậy định lý dự đoán dấu bằng mà ta đã tìm thấy.

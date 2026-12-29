@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Một ma trận cho một lớp đa giác
 
-Trước hết ta xem ma trận của chứng minh trong mặt phẳng. Cho $\mathcal{C}$ là một lớp đa giác, và cho $M$ là ma trận @eq:alfe-polygon-matrix, sao cho $2V(x, y) = x^{\mathsf T} M y$. Hàng $i$ của $Mx$ là độ dài của cạnh có pháp tuyến $u_i$, như một hàm tuyến tính của $x$. Cố định một đa giác $K \in \mathcal{C}$ có $0$ ở phần trong, và đặt $c = h(K)$. Khi đó mọi $c_i > 0$. Gọi $\ell_i = (Mc)_i$ là độ dài của cạnh $i$ của $K$, đặt $p_i = \ell_i / c_i$, gọi $P$ là ma trận chéo có các phần tử $p_i$, và đặt $A = P^{-1} M$. Khi đó $Ac = c$, và $\langle x, Ay \rangle_p = x^{\mathsf T} M y = 2V(x, y)$.
+Trước hết ta xem ma trận của chứng minh trong mặt phẳng. Cho $\mathcal{C}$ là một lớp đa giác, và cho $M$ là ma trận @eq:alfe-polygon-matrix, sao cho $2V(x, y) = x^{\mathsf T} M y$. Hàng $i$ của $Mx$ là độ dài của cạnh có pháp tuyến $u_i$, như một hàm tuyến tính của $x$. Cố định một đa giác $K \in \mathcal{C}$ nhận $0$ làm một điểm trong, và đặt $c = h(K)$. Khi đó mọi $c_i > 0$. Gọi $\ell_i = (Mc)_i$ là độ dài của cạnh $i$ của $K$, đặt $p_i = \ell_i / c_i$, gọi $P$ là ma trận chéo có các phần tử $p_i$, và đặt $A = P^{-1} M$. Khi đó $Ac = c$, và $\langle x, Ay \rangle_p = x^{\mathsf T} M y = 2V(x, y)$.
 
 Với ngũ giác đều có $c_i = 1$, mỗi cạnh có độ dài $2\tan(\pi/5)$, nên $A = M / (2\tan(\pi/5))$. Chương trình dưới đây dựng $M$, và một phương pháp quay Jacobi tìm các trị riêng của $A$:
 $$ 1 , \quad 0 , \quad 0 , \quad -1.618034 , \quad -1.618034 . $$
@@ -67,12 +67,12 @@ Ta quy nạp theo $n$, cho mọi lớp cùng một lúc. Viết $C = (C_3, \dots
 
 *Trường hợp $n = 2$.* Ở đây $C$ rỗng. Cho $x \in \mathbb{R}^m$ và $y \in H$. Vì $H$ mở, $y + \varepsilon x \in H$ với một $\varepsilon > 0$ nhỏ, nên $y = h(K)$ và $y + \varepsilon x = h(L)$ với $K, L \in \mathcal{C}$. Theo @eq:alfe-plane, $V(y, y + \varepsilon x)^2 \ge V(y, y) \, V(y + \varepsilon x, y + \varepsilon x)$. Theo @eq:alfe-gram với $u = y$ và $v = y + \varepsilon x$, hiệu của hai vế là $\varepsilon^2 (V(x, y)^2 - V(x, x) V(y, y))$. Vậy số này $\ge 0$.
 
-*Bước 1.* Cho $n \ge 3$, và giả thiết định lý đúng trong số chiều $n - 1$. Theo @prop:alfe-multilinear, ta có thể dời $C_3$ theo một vectơ $z$ mà $Q$ không đổi. Vậy ta có thể giả thiết rằng $0$ là một điểm trong của $C_3$. Khi đó $c = h(C_3)$ có mọi tọa độ $c_i > 0$. Với mỗi mặt tối đa $i$, viết $F^i = (L_i h(C_4), \dots, L_i h(C_n))$, danh sách các vectơ số tựa của $n - 3$ phần tử $\pi_i F_i(C_4), \dots, \pi_i F_i(C_n)$ của $\mathcal{C}_i$ (@lem:alfe-facets, phần 3). Định nghĩa ma trận $M$ cỡ $m \times m$ bởi
+*Bước 1.* Cho $n \ge 3$, và giả thiết định lý đúng trong số chiều $n - 1$. Theo @prop:alfe-multilinear, ta có thể dời $C_3$ theo một vectơ $z$, và $Q$ không thay đổi. Vậy ta có thể giả thiết rằng $0$ là một điểm trong của $C_3$. Khi đó $c = h(C_3)$ có mọi tọa độ $c_i > 0$. Với mỗi mặt tối đa $i$, viết $F^i = (L_i h(C_4), \dots, L_i h(C_n))$, danh sách các vectơ số tựa của $n - 3$ phần tử $\pi_i F_i(C_4), \dots, \pi_i F_i(C_n)$ của $\mathcal{C}_i$ (@lem:alfe-facets, phần 3). Định nghĩa ma trận $M$ cỡ $m \times m$ bởi
 $$ (Mx)_i = V_i(L_i x, L_i c, F^i) . $$
 Theo @eq:alfe-facet-formula với $x_n = y$, ta có $y^{\mathsf T} M x = nV(x, c, C_4, \dots, C_n, y) = nQ(x, y)$. Vậy $M$ đối xứng. Số $(Mc)_i$ là thể tích hỗn hợp của các mặt tối đa $F_i(C_3), F_i(C_3), F_i(C_4), \dots, F_i(C_n)$ trong $u_i^\perp$. Các mặt tối đa này có điểm trong trong $u_i^\perp$, nên theo @prop:mixv-positive, $(Mc)_i > 0$. Đặt $p_i = (Mc)_i / c_i > 0$, gọi $P$ là ma trận chéo có các phần tử $p_i$, và đặt $A = P^{-1} M$. Khi đó
 $$ Ac = c , \qquad \langle x, Ay \rangle_p = x^{\mathsf T} M y = nQ(x, y) . $$ {#eq:alfe-matrix}
 
-*Bước 2.* Cho $x \in \mathbb{R}^m$. Trong lớp $\mathcal{C}_i$ trong $u_i^\perp$, ta áp dụng định lý trong số chiều $n - 1$ cho các vectơ $L_i x$ và $L_i c \in H_i$, trong đó $H_i$ là nón của lớp $\mathcal{C}_i$ (@lem:alfe-strong-space), và cho danh sách $F^i$:
+*Bước 2.* Cho $x \in \mathbb{R}^m$. Trong lớp $\mathcal{C}_i$ của không gian $u_i^\perp$, ta áp dụng định lý trong số chiều $n - 1$ cho các vectơ $L_i x$ và $L_i c \in H_i$, trong đó $H_i$ là nón của lớp $\mathcal{C}_i$ (@lem:alfe-strong-space), và cho danh sách $F^i$:
 $$ (Mx)_i^2 = V_i(L_i x, L_i c, F^i)^2 \ge V_i(L_i x, L_i x, F^i) \, V_i(L_i c, L_i c, F^i) = V_i(L_i x, L_i x, F^i) \, p_i c_i . $$
 Chia cho $p_i$, cộng theo $i$, và dùng @eq:alfe-facet-formula với $x_n = c$:
 $$ \langle Ax, Ax \rangle_p = \sum_i \frac{(Mx)_i^2}{p_i} \ge \sum_i c_i V_i(L_i x, L_i x, F^i) = nV(x, x, C_4, \dots, C_n, c) = \langle x, Ax \rangle_p . $$
@@ -89,9 +89,9 @@ Chứng minh này theo phác thảo cho đa diện lồi của Shenfeld và van 
 
 ## Lớp của hình lập phương
 
-Cho $\mathcal{C}$ là lớp của hình lập phương, với các pháp tuyến $e_1, -e_1, e_2, -e_2, e_3, -e_3$, và cho $n = 3$ và $C_3 = [-1, 1]^3$. Khi đó $c = (1, \dots, 1)$. Hai pháp tuyến là láng giềng, trừ khi chúng đối nhau, và mọi góc đều bằng $\pi/2$. Theo Bước 3, $M_{ij}$ là độ dài $2$ của một cạnh chia cho $2$, nên $M_{ij} = 1$ với các láng giềng. Các phần tử đường chéo bằng $0$, vì $(L_i e_i)_j = -\cot\theta_{ij} = 0$. Vậy $M$ là ma trận của đồ thị của khối bát diện. Mỗi hàng có bốn phần tử $1$, nên $p_i = 4$ và $A = M/4$. Các trị riêng của $M$ là $4$, $0$ ba lần và $-2$ hai lần, nên các trị riêng của $A$ là
+Cho $\mathcal{C}$ là lớp của hình lập phương, với các pháp tuyến $e_1, -e_1, e_2, -e_2, e_3, -e_3$, và cho $n = 3$ và $C_3 = [-1, 1]^3$. Khi đó $c = (1, \dots, 1)$. Hai pháp tuyến là láng giềng, trừ khi chúng đối nhau, và mọi góc đều bằng $\pi/2$. Theo Bước 3, $M_{ij}$ là độ dài $2$ của một cạnh chia cho $2$, nên $M_{ij} = 1$ với các láng giềng. Các phần tử đường chéo bằng $0$, vì $(L_i e_i)_j = -\cot\theta_{ij} = 0$. Vậy $M$ là ma trận của đồ thị của khối bát diện. Mỗi hàng có bốn phần tử $1$, nên $p_i = 4$ và $A = M/4$. Các trị riêng của $M$ là $4$, trị riêng bội ba $0$ và trị riêng kép $-2$, nên các trị riêng của $A$ là
 $$ 1 , \quad 0 , \quad 0 , \quad 0 , \quad -\tfrac12 , \quad -\tfrac12 . $$
-Một lần nữa $1$ là trị riêng đơn, và ba số không đến từ các phép tịnh tiến. Để kiểm tra, $c^{\mathsf T} M c = 24 = 3 \operatorname{vol}(C_3)$. Chương trình cũng dựng $M$ cho một hình hộp $C_3$ có các cạnh $2$, $4$ và $6$, trong đó $M_{ij}$ bằng nửa độ dài của cạnh chung, và nó co giãn $M$ như trong Bước 1. Nó tìm được cùng sáu trị riêng của $A$.
+Một lần nữa $1$ là trị riêng đơn, và ba số không đến từ các phép tịnh tiến. Để kiểm tra, $c^{\mathsf T} M c = 24 = 3 \operatorname{vol}(C_3)$. Chương trình cũng dựng $M$ cho một hộp $C_3$ có các cạnh $2$, $4$ và $6$, trong đó $M_{ij}$ bằng nửa độ dài của cạnh chung, và nó co giãn $M$ như trong Bước 1. Nó tìm được cùng sáu trị riêng của $A$.
 
 ```go file=examples/G26/alexandrov/alexandrov.go region=scaled
 // ScaledForm returns S = P^(-1/2) M P^(-1/2), where p_i = (Mh)_i / h_i

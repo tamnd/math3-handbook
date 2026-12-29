@@ -44,7 +44,7 @@ Cho $\mathcal{C}$ là lớp của $P_0$, và đặt $H = \{ h(K) : K \in \mathca
 :::
 
 ::: proof
-Theo @prop:alfe-class, phần 3, $H$ đóng với phép cộng và phép nhân với số dương, nên nó là một nón lồi. Cho $K \in \mathcal{C}$ và $h = h(K)$, và viết $K$ bằng các hàng của các mặt tối đa như trong phần 2. Theo @prop:pltp-simple-stable có một $\delta > 0$ sao cho với $|t_i| < \delta$, đa diện lồi $K(t) = \{ x : \langle u_i, x \rangle \le h_i + t_i \}$ có quạt của $K$ và mỗi hàng cho một mặt tối đa với pháp tuyến $u_i$. Vậy theo @prop:pltp-strong-fan, $K(t) \in \mathcal{C}$, và $h_{K(t)}(u_i) = h_i + t_i$, vì mặt tối đa nằm trong siêu phẳng $\langle u_i, x \rangle = h_i + t_i$. Vậy $h + t \in H$ với mọi $t$ nhỏ, và $H$ mở. Với $x \in \mathbb{R}^m$, chọn $\varepsilon > 0$ sao cho $h + \varepsilon x \in H$. Khi đó $x = (h + \varepsilon x)/\varepsilon - h/\varepsilon$, và cả hai số hạng đều thuộc nón $H$.
+Theo @prop:alfe-class, phần 3, $H$ đóng với phép cộng và phép nhân với số dương, nên nó là một nón lồi. Cho $K \in \mathcal{C}$ và $h = h(K)$, và viết $K$ bằng các hàng của các mặt tối đa như trong phần 2. Theo @prop:pltp-simple-stable, có một $\delta > 0$ sao cho với $|t_i| < \delta$, đa diện lồi $K(t) = \{ x : \langle u_i, x \rangle \le h_i + t_i \}$ có quạt của $K$ và mỗi hàng cho một mặt tối đa với pháp tuyến $u_i$. Vậy theo @prop:pltp-strong-fan, $K(t) \in \mathcal{C}$, và $h_{K(t)}(u_i) = h_i + t_i$, vì mặt tối đa nằm trong siêu phẳng $\langle u_i, x \rangle = h_i + t_i$. Vậy $h + t \in H$ với mọi $t$ nhỏ, và $H$ mở. Với $x \in \mathbb{R}^m$, chọn $\varepsilon > 0$ sao cho $h + \varepsilon x \in H$. Khi đó $x = (h + \varepsilon x)/\varepsilon - h/\varepsilon$, và cả hai số hạng đều thuộc nón $H$.
 :::
 
 Thể tích hỗn hợp của các phần tử của $\mathcal{C}$ chỉ phụ thuộc vào các vectơ số tựa của chúng, và nó tuyến tính theo mỗi vật thể với các hệ số dương (@thm:mixv-rules). Bổ đề biến nó thành một dạng đa tuyến tính.
@@ -101,7 +101,7 @@ Cho $x_j = h(K_j)$ với $K_j \in \mathcal{C}$. Tổng $K_1 + \dots + K_{n-1}$ t
 
 Với một lớp đa giác, @eq:alfe-facet-formula cho $2V(x, y) = x^{\mathsf T} M y$ với
 $$ M_{ij} = \frac{1}{\sin\theta_{ij}} \ \text{ với } j \in J(i) , \qquad M_{ii} = -\sum_{j \in J(i)} \cot\theta_{ij} , $$ {#eq:alfe-polygon-matrix}
-và $M_{ij} = 0$ với các cặp khác. Với các hình chữ nhật, $\theta_{ij} = \pi/2$, và ta lại được ma trận của chu trình. Với ngũ giác đều có $h_i = 1$, mọi $\theta_{ij} = 2\pi/5$. Chương trình của @sec:alfe-proof tìm được các trị riêng $2\tan(\pi/5) \approx 1.4531$, $0$, $0$ và $-2.3511$ hai lần.
+và $M_{ij} = 0$ với các cặp khác. Với các hình chữ nhật, $\theta_{ij} = \pi/2$, và ta lại được ma trận của chu trình. Với ngũ giác đều có $h_i = 1$, mọi $\theta_{ij} = 2\pi/5$. Chương trình của @sec:alfe-proof tìm được các trị riêng $2\tan(\pi/5) \approx 1.4531$, $0$, $0$ và trị riêng kép $-2.3511$.
 
 ::: check chk:alfe-fan
 
