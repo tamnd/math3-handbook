@@ -1,0 +1,6 @@
+# The labels of figs/F11/f11-hits-pushout.py in Vietnamese.
+'$\mathrm{glue}(a)$': '$\mathrm{glue}(a)$'
+'$\mathrm{inl}(f(a))$': '$\mathrm{inl}(f(a))$'
+'$\mathrm{inr}(g(a))$': '$\mathrm{inr}(g(a))$'
+alt:
+  f11-hits-pushout: "Hai hình bầu dục, B ở bên trái và C ở bên phải, và một hình bầu dục dẹt A ở bên dưới chúng với ba điểm. Một mũi tên f đi từ A tới B và một mũi tên g đi từ A tới C. Ba cung đi từ các điểm của B tới các điểm của C và tạo thành một ống tô bóng. Cung cao nhất mang nhãn glue của a, đi từ điểm inl của f của a trong B tới điểm inr của g của a trong C."
