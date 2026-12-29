@@ -1,0 +1,12 @@
+key: mordukhovich2006
+type: book
+authors: [Boris S. Mordukhovich]
+title: "Variational Analysis and Generalized Differentiation I: Basic Theory"
+publisher: Springer
+address: Berlin
+year: 2006
+series: Grundlehren der mathematischen Wissenschaften 330
+isbn: 978-3-540-25437-9
+doi: 10.1007/3-540-31247-1
+open: false
+note: Cited after the account of Ioffe 2016, who refers to it for subdifferentials in Asplund spaces and for the extremal principle in optimization.

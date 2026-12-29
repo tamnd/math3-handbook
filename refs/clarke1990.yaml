@@ -1,0 +1,12 @@
+key: clarke1990
+type: book
+authors: [Frank H. Clarke]
+title: Optimization and Nonsmooth Analysis
+publisher: Society for Industrial and Applied Mathematics
+address: Philadelphia
+year: 1990
+series: Classics in Applied Mathematics 5
+isbn: 978-0-89871-256-8
+doi: 10.1137/1.9781611971309
+open: false
+note: Cited after Schönherr and Schuricht 2026, who credit the gradient formula to page 63 of this book.

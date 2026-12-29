@@ -347,14 +347,14 @@ level: graduate
 prereqs: [A4, F2, G1]
 pages: 400
 msc: [06B, 06D, 06E, 06F, 08A, 08B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Groups, rings, lattices and Boolean algebras are all sets with operations that obey equations. Universal algebra studies them at once: which classes are defined by equations, and what the shape of the congruences of an algebra says about it. The same tools, polymorphisms and clones, decide which constraint problems a computer can solve fast (A22).
 
 **Milestone.** Birkhoff's HSP theorem: a class of algebras is defined by equations if and only if it is closed under homomorphic images, subalgebras and products.
 
-**Chapters.** 1 Lattices as orders and as algebras; 2 Modular and distributive lattices: Dedekind's and Birkhoff's criteria; 3 Birkhoff's representation of finite distributive lattices; 4 Boolean algebras and Stone duality; 5 Distributive lattices and Priestley duality; 6 Ordered groups and Hölder's theorem; 7 Algebras, congruences and the isomorphism theorems; 8 Free algebras and Birkhoff's HSP theorem; 9 Mal'cev conditions and congruence permutable varieties; 10 Congruence distributive varieties and Jónsson's lemma; 11 Clones and polymorphisms; 12 The Galois connection between clones and relations, and Post's lattice.
+**Chapters.** 1 Lattices, closure and fixed points; 2 Modular and distributive lattices; 3 Boolean algebras and Stone duality; 4 Distributive lattices and Priestley duality; 5 Ordered groups and Hölder's theorem; 6 Algebras, congruences and the isomorphism theorems; 7 Free algebras and Birkhoff's HSP theorem; 8 Mal'cev conditions and congruence permutable varieties; 9 Congruence distributive varieties and Jónsson's lemma; 10 Clones, polymorphisms and Taylor's theorem; 11 The Galois connection between operations and relations; 12 Post's lattice. The plan (docs/plan/99_a14.md, the opening) joins the chapters 2 (Modular and distributive lattices: Dedekind's and Birkhoff's criteria) and 3 (Birkhoff's representation of finite distributive lattices) of the first roadmap into Chapter 2, and divides the chapter 12 of the first roadmap (The Galois connection between clones and relations, and Post's lattice) into Chapters 11 and 12.
 
 **Recent research.** The algebraic approach to constraint satisfaction, in which the polymorphism clone of a structure decides the complexity of its problem, ended in the dichotomy theorem of Bulatov and of Zhuk (2017) (A22); the theory of the shape of congruence lattices by Kearnes and Kiss (2013); Stone and Priestley dualities as a tool for regular languages and for logic in computer science; the formalization of lattice theory in Mathlib, where universal algebra itself has little support.
 
