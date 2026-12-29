@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G26-convex-geometry/02-convex-bodies/solutions.md
-source_hash: "ffc271af"
+source_hash: "x"
 translator: agent
 reviewed_by: ""
 ---
@@ -188,7 +188,7 @@ Cho $m = n$, $A_i = \{0, e_i\} \subseteq \mathbb{R}^n$ và $x = \frac12 (e_1 + \
 ::: solution exr:cbod-perimeter-width
 Vì $h_K(\theta + \pi) = h_K(-u(\theta))$, @eq:cbod-perimeter cho
 $$ \operatorname{per}(K) = \int_0^{\pi} \big( h_K(\theta) + h_K(\theta + \pi) \big) \, d\theta = \int_0^\pi w_K(u(\theta)) \, d\theta \ge \pi \min_u w_K(u) . $$
-Hàm $w_K - \min w_K$ liên tục và không âm, nên dấu bằng chỉ xảy ra khi hàm này bằng $0$ trên $[0, \pi]$, và khi đó nó bằng $0$ trên toàn đường tròn, vì $w_K(-u) = w_K(u)$. Vậy dấu bằng xảy ra khi và chỉ khi vật thể có bề rộng không đổi.
+Hàm $w_K - \min w_K$ liên tục và không âm, nên dấu bằng chỉ xảy ra khi hàm này bằng $0$ trên $[0, \pi]$, và khi đó nó cũng triệt tiêu trên toàn đường tròn, vì $w_K(-u) = w_K(u)$. Vậy dấu bằng xảy ra khi và chỉ khi vật thể có bề rộng không đổi.
 
 Cho một hình tròn bán kính $r$ và ellipse $x_1^2/a^2 + x_2^2/b^2 \le 1$ có cùng chu vi $2\pi r$ và cùng bề rộng nhỏ nhất $2r$. Khi đó dấu bằng xảy ra với ellipse, nên nó có bề rộng không đổi. Theo @exr:cbod-ellipse-width, điều này cho $a = b$, và bề rộng nhỏ nhất cho $a = r$. Vậy ellipse là hình tròn $B(0, r)$, một ảnh tịnh tiến của hình tròn đã cho.
 :::
