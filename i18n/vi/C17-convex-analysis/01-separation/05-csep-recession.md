@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ví dụ mở đầu thất bại vì tập lồi $(X - c) - Y$ không đóng. Mục này kiểm tra xem $A - B$ và ảnh của một nón có đóng hay không, nhờ các hướng mà theo đó một tập lồi đi ra vô cực.
+Trong ví dụ mở đầu, kết luận không còn đúng vì tập lồi $(X - c) - Y$ không đóng. Mục này kiểm tra xem $A - B$ và ảnh của một nón có đóng hay không, nhờ các hướng mà theo đó một tập lồi đi ra vô cực.
 
 ## Nón lùi xa
 

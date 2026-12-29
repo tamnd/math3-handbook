@@ -1,0 +1,4 @@
+# The labels of figs/F11/f11-eqvt-triangle.py in Vietnamese.
+'$\mathrm{ap}_f(\eta(x))$': '$\mathrm{ap}_f(\eta(x))$'
+alt:
+  f11-eqvt-triangle: "Hai phần. Bên trái, trong A, một đường cong có nhãn η(x) đi từ điểm g(f(x)) tới điểm x. Một mũi tên có nhãn f dẫn sang phần bên phải. Ở đó, trong B, hai đường cong đi từ điểm f(g(f(x))) tới điểm f(x): đường phía trên có nhãn ap_f(η(x)), đường phía dưới có nhãn ε(f(x)). Miền giữa hai đường được tô bóng và có nhãn τ(x)."

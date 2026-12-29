@@ -1,0 +1,13 @@
+key: voevodsky2015
+type: article
+authors: [Vladimir Voevodsky]
+title: "An experimental library of formalized Mathematics based on the univalent foundations"
+journal: Mathematical Structures in Computer Science
+volume: 25
+number: 5
+year: 2015
+pages: 1278-1294
+doi: 10.1017/S0960129514000577
+arxiv: "1401.0053"
+open: true
+note: An overview of the Foundations library in Coq, begun in February 2010. It defines a weak equivalence as a map whose homotopy fibers are all contractible, and proves that a weak equivalence gives weak equivalences of path types.

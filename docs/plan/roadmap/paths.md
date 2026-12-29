@@ -26,7 +26,7 @@ A reading path is an ordered list of volumes for one kind of reader. The reader 
 | 10 | Logician | F16, F19, F20, F13, F8, F9 | F1, A1, N1, A2, N2, D1, P1, F2, F3, F4, A3, A4, N3, G1, D3, F5, F7, A5, N6, P3, D4, F8, F9, F13, D7, F16, F19, F20 | 28 | 12,349 |
 | 11 | Topologist | G34, X10, G18, G32 | F1, A1, N1, A2, N2, F3, A3, A4, N3, N4, N5, G1, G3, F6, A6, N6, N7, G4, G5, N8, N9, A10, N11, G8, G9, G10, G11, G17, G18, G21, G32, G34, X1, X10 | 34 | 15,140 |
 | 12 | Combinatorialist | D10, D17, D18, D21, D22 | F1, A1, N1, A2, N2, D1, P1, F2, F3, A3, A4, N3, N4, N5, G1, D2, D3, D12, F5, A5, N6, N7, N10, G5, P3, D4, N8, D5, P4, N16, D7, D14, D16, P5, D8, D10, D17, D18, D21, D22 | 40 | 17,230 |
-| 13 | Olympiad student, after high school | G24, D11, T1, D2 | G24, F1, A1, D1, D11, T1, D2 | 7 | 2,823 |
+| 13 | Olympiad student, after high school | G24, D11, T1, D2 | G24, F1, A1, D1, D11, T1, D2 | 7 | 2,827 |
 
 ## Notes on the paths
 

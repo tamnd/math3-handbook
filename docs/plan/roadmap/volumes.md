@@ -8,11 +8,11 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | --- | --- | --- |
 | elementary | 8 | 1,546 |
 | middle | 6 | 1,640 |
-| high | 11 | 3,610 |
+| high | 11 | 3,614 |
 | undergraduate | 54 | 23,061 |
 | graduate | 86 | 38,241 |
 | research | 137 | 55,600 |
-| total | 302 | 123,698 |
+| total | 302 | 123,702 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | F Foundations | 25 | 10,374 |
 | A Algebra | 33 | 13,813 |
 | N Analysis | 52 | 22,569 |
-| G Geometry and topology | 44 | 18,908 |
+| G Geometry and topology | 44 | 18,912 |
 | T Number theory | 22 | 9,350 |
 | D Discrete mathematics | 26 | 10,316 |
 | P Probability and statistics | 19 | 7,954 |
@@ -65,7 +65,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [S22](S-school.md#s22-statistics) | Statistics | 11 to 12 | S21 | 300 |
 | [S23](S-school.md#s23-vectors-and-complex-numbers) | Vectors and Complex Numbers | 11 to 12 | S19, S20 | 320 |
 | [S24](S-school.md#s24-precalculus) | Precalculus | 12 to 12 | S21, S23 | 340 |
-| [G24](G-geometry.md#g24-olympiad-geometry) | Olympiad Geometry | 10 to 12 | S24 | 350 |
+| [G24](G-geometry.md#g24-olympiad-geometry) | Olympiad Geometry | 10 to 12 | S24 | 354 |
 
 ## Undergraduate
 

@@ -1,0 +1,10 @@
+key: gratzer2011
+type: book
+authors: [George Grätzer]
+title: "Lattice Theory: Foundation"
+publisher: Springer Basel
+year: 2011
+isbn: 978-3-0348-0017-4
+doi: 10.1007/978-3-0348-0018-1
+open: false
+note: A large book on lattice theory. Chapter 2 treats distributive lattices, and Chapter 5 modular and semimodular lattices.

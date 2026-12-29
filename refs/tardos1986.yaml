@@ -1,0 +1,12 @@
+key: tardos1986
+type: article
+authors: [Éva Tardos]
+title: A strongly polynomial algorithm to solve combinatorial linear programs
+journal: Operations Research
+volume: 34
+number: 2
+year: 1986
+pages: 250-256
+doi: 10.1287/opre.34.2.250
+open: false
+note: Solves a linear program in a number of arithmetic operations bounded by a polynomial in the size of the matrix, independent of the right side and the objective.
