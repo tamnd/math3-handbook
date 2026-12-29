@@ -2045,6 +2045,69 @@
     vi: định lý phần bù của Crapo
   home: D13/06-mobius-functions-of-lattices/06-mfl-crapo
   prerequisites: [lattice-complement, mobius-function-poset]
+- id: reduced-euler-characteristic
+  term:
+    en: reduced Euler characteristic
+    vi: đặc trưng Euler rút gọn
+  forms:
+    en: [reduced Euler characteristics]
+    vi: [các đặc trưng Euler rút gọn]
+  home: D13/07-order-complexes/02-ocx-complexes
+  prerequisites: [finite-set, power-set]
+- id: order-complex
+  term:
+    en: order complex
+    vi: phức thứ tự
+  forms:
+    en: [order complexes]
+    vi: [các phức thứ tự]
+  home: D13/07-order-complexes/03-ocx-hall
+  prerequisites: [poset-chain, reduced-euler-characteristic]
+- id: face-poset
+  term:
+    en: face poset
+    vi: tập sắp thứ tự các mặt
+  forms:
+    en: [face posets]
+    vi: [các tập sắp thứ tự các mặt]
+  home: D13/07-order-complexes/04-ocx-faces
+  prerequisites: [order-complex]
+- id: dismantlable-poset
+  term:
+    en: dismantlable poset
+    vi: tập sắp thứ tự tháo dỡ được
+  forms:
+    en: [dismantlable posets]
+    vi: [các tập sắp thứ tự tháo dỡ được]
+  home: D13/07-order-complexes/05-ocx-dismantling
+  prerequisites: [order-complex, partial-order]
+- id: shellable-complex
+  term:
+    en: shellable complex
+    vi: phức bóc vỏ được
+  forms:
+    en: [shellable complexes]
+    vi: [các phức bóc vỏ được]
+  home: D13/07-order-complexes/06-ocx-shellable
+  prerequisites: [reduced-euler-characteristic]
+- id: el-labelling
+  term:
+    en: EL-labelling
+    vi: cách gán nhãn EL
+  forms:
+    en: [EL-labellings]
+    vi: [các cách gán nhãn EL]
+  home: D13/07-order-complexes/07-ocx-labels
+  prerequisites: [graded-poset, shellable-complex, order-complex]
+- id: falling-chain
+  term:
+    en: falling chain
+    vi: xích giảm
+  forms:
+    en: [falling chains]
+    vi: [các xích giảm]
+  home: D13/07-order-complexes/07-ocx-labels
+  prerequisites: [el-labelling, poset-chain]
 - id: incidence-algebra
   term:
     en: incidence algebra

@@ -489,6 +489,9 @@ symbols:
         meaning: 'the twist of a coherent sheaf on a projective scheme by the twisting sheaf, as \mathcal{F}(m)'
       - scope: N15/09-coherent-sheaves
         meaning: 'the fiber \mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x of the sheaf \mathcal{F} at x, as \mathcal{F}(x)'
+      - scope: D13/07-order-complexes
+        meaning: 'the face poset of $\Delta$, its nonempty faces ordered by inclusion, as \mathcal{F}(\Delta)'
+        concept: face-poset
   - latex: 'C(.)'
     meaning: the column space of a matrix, the span of its columns
     concept: column-space
@@ -2031,6 +2034,9 @@ symbols:
       - scope: F10/08-lawvere-tierney
         meaning: 'the closure of a subobject A for an operator j, as \overline{A}'
         concept: universal-closure-operator
+      - scope: D13/07-order-complexes
+        meaning: 'the proper part of a bounded poset, without $\hat{0}$ and $\hat{1}$, as \overline{P}'
+        concept: partial-order
   - latex: '\lvert . \rvert'
     meaning: the modulus of a complex number, as |z|, the distance from 0 to z; for a real number it is the absolute value
     concept: modulus
@@ -3336,6 +3342,9 @@ symbols:
         meaning: 'the share of the elements with a cycle of prime length p, n/2 < p <= n - 3, as \beta(n)'
       - scope: F13/08-fragments
         meaning: 'the function that takes a member of a coded sequence of numbers, as \beta(c, d, i) for the member i of the code c, d'
+      - scope: D13/07-order-complexes
+        meaning: 'the alternating sum of the numbers $\alpha(T)$ over the subsets $T$ of $S$, as \beta(S)'
+        concept: graded-poset
   - latex: '\operatorname{odd}(.)'
     meaning: the number of components of H with an odd number of vertices
     concept: perfect-matching
@@ -3404,6 +3413,9 @@ symbols:
         meaning: 'the concentration function of a metric space with a probability measure'
       - scope: G17/08-property-t
         meaning: 'an affine isometric action of a group on a Hilbert space, as \alpha(g)'
+      - scope: D13/07-order-complexes
+        meaning: 'the number of maximal chains of the rank-selected poset $P_S$, as \alpha(S)'
+        concept: graded-poset
   # D1 Discrete Mathematics, Chapter 15
   - latex: 'H_{.}'
     meaning: the n-th harmonic number 1 + 1/2 + ... + 1/n
@@ -4070,6 +4082,9 @@ symbols:
         meaning: 'the coproduct of an element of a coalgebra'
       - scope: C17/07-polyhedra-complexity
         meaning: 'the largest diameter of a polyhedron of dimension d with a vertex and at most n facets, as \Delta(d, n)'
+      - scope: D13/07-order-complexes
+        meaning: 'the order complex of a poset $P$, as \Delta(P), and of the open interval $(s, t)$, as \Delta(s, t)'
+        concept: order-complex
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -5267,6 +5282,9 @@ symbols:
         meaning: 'the matrix function G - I for a coefficient G near the unit matrix I'
       - scope: F10/01-presheaf-categories
         meaning: 'the functor that sends a set to the constant presheaf'
+      - scope: D13/07-order-complexes
+        meaning: 'a complex, a family of finite sets closed under subsets'
+        concept: reduced-euler-characteristic
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -6441,6 +6459,9 @@ symbols:
         meaning: 'the capacity of a smallest cut between x and y, as \lambda(x, y); the capacity of a global minimum cut of G, as \lambda(G)'
       - scope: D15/01-min-cut-contraction
         meaning: 'the size of a minimum cut of a multigraph G, the least number of edges between the two sides of a cut, as \lambda(G)'
+      - scope: D13/07-order-complexes
+        meaning: 'the label of a cover $x \lessdot y$, as \lambda(x, y), and the word of a maximal chain $c$, as \lambda(c)'
+        concept: el-labelling
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -8254,6 +8275,9 @@ symbols:
         meaning: 'the auxiliary polynomial that belongs to the exponent \alpha_i'
       - scope: G26/04-face-numbers
         meaning: the number of faces of dimension i of a polytope, with f_{-1} = 1; the f-vector is (f_0, ..., f_{d-1})
+      - scope: D13/07-order-complexes
+        meaning: 'the number of faces of dimension $i$ of a complex'
+        concept: reduced-euler-characteristic
   - latex: 'A_k'
     meaning: the truncated SVD of rank k of a matrix A
     concept: truncated-svd
@@ -15520,6 +15544,9 @@ symbols:
         meaning: 'a closed curve of class C^2 with its inside on the left, and in the section on arcs an arc of this class'
       - scope: F10/01-presheaf-categories
         meaning: 'the functor that sends a presheaf to the set of its global elements'
+      - scope: D13/07-order-complexes
+        meaning: 'a complex, a family of finite sets closed under subsets'
+        concept: reduced-euler-characteristic
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -23395,3 +23422,20 @@ symbols:
   - latex: '\mathrm{conv}_p'
     meaning: 'the equivalence from paths over p in a family of paths to a path in the base'
     volume: F11
+  # D13 Posets, Lattices and Matroids, Chapter 7
+  - latex: '\tilde{\chi}(.)'
+    meaning: 'the reduced Euler characteristic of a complex, as \tilde{\chi}(\Delta)'
+    concept: reduced-euler-characteristic
+    volume: D13
+  - latex: '2^{.}'
+    meaning: 'the simplex of all subsets of a finite set $F$, as 2^F'
+    concept: reduced-euler-characteristic
+    volume: D13
+  - latex: 'j_{.}'
+    meaning: 'the join-irreducible elements of a lattice in the order of a linear extension, as j_1, \dots, j_m'
+    concept: el-labelling
+    volume: D13
+  - latex: 'j_*'
+    meaning: 'the one element that a join-irreducible element $j$ of a finite lattice covers'
+    concept: el-labelling
+    volume: D13
