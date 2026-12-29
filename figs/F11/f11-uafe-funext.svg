@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure f11-uafe-funext from figs/F11/f11-uafe-funext.py, function funext; fig:uafe-funext -->
-<metadata id="m3-figure">{"name": "f11-uafe-funext", "source": "figs/F11/f11-uafe-funext.py", "function": "funext", "labels": ["fig:uafe-funext"], "sha256": "a2769f794a7dc4cf0845dc62b104624619e7a9890e1be954ddc1db383c29a36f", "alt": "Left: a horizontal line labelled A with five vertical columns above it, together labelled Sigma P, and an arrow pr 1 from the columns down to A. A curve through one point of each column is labelled x maps to x, f of x. In the column over a point labelled pr 1 of g of x lies a point labelled pr 2 of g of x. A short path in A, labelled happly of p at x, goes from that point to the point x, and a dashed arrow labelled transport moves the point into the column over x. Right: the product of P, an arrow phi down to F, an arrow psi down to the product again, and a curved arrow labelled id from the top to the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "f11-uafe-funext", "source": "figs/F11/f11-uafe-funext.py", "function": "funext", "labels": ["fig:uafe-funext"], "sha256": "21f5c00165882824fbc40f77601e77ff874d1c127872ca25bb5e88f4f4a78294", "alt": "Left: a horizontal line labelled A with five vertical columns above it, together labelled Sigma P, and an arrow pr 1 from the columns down to A. A curve through one point of each column is labelled x maps to x, f of x. In the column over a point labelled pr 1 of g of x lies a point labelled pr 2 of g of x. A short path in A, labelled happly of p at x, goes from that point to the point x, and a dashed arrow labelled transport moves the point into the column over x. Right: the product of P, an arrow phi down to F, an arrow psi down to the product again, and a curved arrow labelled id from the top to the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -152,16 +152,16 @@
 <use xlink:href="#glyph-0-2" x="19.565" y="15.467"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="177.044" y="22.052"/>
+<use xlink:href="#glyph-1-0" x="133.117" y="21.401"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="181.197" y="22.052"/>
+<use xlink:href="#glyph-1-1" x="137.271" y="21.401"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="183.681" y="22.052"/>
+<use xlink:href="#glyph-1-2" x="139.754" y="21.401"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="187.444" y="22.052"/>
+<use xlink:href="#glyph-1-3" x="143.518" y="21.401"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="232.495" y="127.892"/>

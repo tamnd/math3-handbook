@@ -42,7 +42,7 @@ def funext(c):
     for x in XS:
         c.segment((x, Y0), (x, Y1), color="light", width=3.0)
     c.label((0.25, 2.45), r"\Sigma P", pos="center", size="footnotesize")
-    c.label((XS[-1], Y1), "P(x)", pos="above right", size="scriptsize")
+    c.label((XS[-2], Y1), "P(x)", pos="above", size="scriptsize")
     c.arrow((3.3, 1.0), (3.3, BASE + 0.12), color="ink", width=0.7)
     c.label((3.3, 0.78), r"\mathrm{pr}_1", pos="right", size="scriptsize")
     c.curve(GRAPH, color="series1", width=0.9)

@@ -2,17 +2,20 @@
 title: Function extensionality
 ---
 
-Two functions that agree at each point are equal. In set theory this is the definition of equality of functions. In the type theory of Chapter 1 it is not a rule: a path $f = g$ gives a homotopy $f \sim g$, but no rule goes back. This section derives the converse from univalence. F7 stated the result without proof (@thm:idty-ua-funext), and Chapters 1 to 3 used it only as a named hypothesis.
+Two functions that agree at each point are equal. In set theory this follows at once, since a function is its set of pairs. In the type theory of Chapter 1 it is not a rule: a path $f = g$ gives a homotopy $f \sim g$, but no rule goes back. This section derives the converse from univalence. F7 stated the result without proof (@thm:idty-ua-funext), and Chapters 1 to 3 used it only as a named hypothesis.
 
 ## What the proofs may use
 
-We must not assume what we want to prove. Every result in this section is proved from the following, and from nothing else:
+We must not assume what we want to prove. Every result up to @thm:uafe-funext is proved from the following, and from nothing else:
 
-- the rules of Chapter 1 with the judgmental rules β and η for functions, and the choice map @thm:mltt-choice-map;
-- from Chapter 3: @lem:eqvt-biinv-inverse, @thm:eqvt-adjointify, @thm:eqvt-contractible-fibres, @prop:eqvt-singleton, @prop:eqvt-retract-contractible and @thm:eqvt-fundamental-identity;
+- from Chapter 1: its types and rules, with the judgmental rules β and η for functions, @thm:mltt-based-induction, @prop:mltt-sigma-eta, @prop:mltt-true-false and the choice map @thm:mltt-choice-map;
+- from F7: the identity type with J, transport and $\mathrm{ap}$, the groupoid laws (@thm:idty-groupoid), the equivalences of @def:idty-equivalence and the map $\mathrm{idtoeqv}$ of @def:idty-univalence;
+- from Chapter 2, with proofs by path induction: homotopies (@def:pths-homotopy), loop spaces (@def:pths-loops), the laws of $\mathrm{ap}$ (@prop:pths-ap-laws) and the laws of transport (@prop:pths-transport-laws);
+- from Chapter 2 also: the groupoid laws of @sec:pths-concatenation and naturality (@prop:pths-naturality, @cor:pths-homotopy-id);
+- from Chapter 3: @lem:eqvt-biinv-inverse, @prop:eqvt-singleton, @prop:eqvt-retract-contractible, @thm:eqvt-adjointify, @thm:eqvt-contractible-fibres, @thm:eqvt-total and @thm:eqvt-fundamental-identity, with @lem:eqvt-fibre-paths, @lem:eqvt-fibres-agree and @lem:eqvt-homotopic-equivalence, which their proofs cite;
 - the axiom and @thm:uafe-equivalence-induction from this chapter.
 
-None of these needs function extensionality. The results of Chapters 1 to 3 that need it carry it as a hypothesis (@sec:mltt-axioms), and the results in the list do not. Equivalence induction uses only the axiom and Chapter 3. Where a proof below needs a path between functions, it gets one from the rule η or from $\mathrm{refl}$, never from a homotopy.
+None of these needs function extensionality. The results of Chapters 1 to 3 that need it carry it as a hypothesis (@sec:mltt-axioms), and the results in the list do not. Equivalence induction uses only the axiom and Chapters 1 to 3. The examples of @sec:uafe-univalence also use the exchange of @ex:eqvt-swap and the composite of @prop:eqvt-two-of-three, which need nothing more. Where a proof below needs a path between functions, it gets one from the rule η or from $\mathrm{refl}$, never from a homotopy.
 
 Let $A : \mathcal{U}_i$ and $P : A \to \mathcal{U}_j$. Then $\prod_{x : A} P(x)$ and $\sum_{x : A} P(x)$ are types of $\mathcal{U}_m$ with $m := \max(i, j)$, by cumulativity (@sec:mltt-universes). We use univalence for $\mathcal{U}_m$, and we say so at each step. For $f, g : \prod_{x : A} P(x)$, @def:pths-homotopy turns a path into a homotopy. We give this map a name:
 
@@ -63,7 +66,7 @@ $$ \psi(g, p) := \lambda x.\, \mathrm{transport}^P\bigl(\mathrm{happly}(p)(x), \
 This is well typed: $\mathrm{happly}(p)(x) : \mathrm{pr}_1(g(x)) = x$ by β, and $\mathrm{pr}_2(g(x)) : P(\mathrm{pr}_1(g(x)))$. Now compute $\psi(\varphi(f))$. First $\mathrm{happly}(\mathrm{refl}_{\mathrm{id}_A})(x) \equiv \mathrm{refl}_x$, since $\mathrm{ap}$ computes on $\mathrm{refl}$. Next $\mathrm{pr}_2((x, f(x))) \equiv f(x)$, and transport along $\mathrm{refl}_x$ computes. So $\psi(\varphi(f)) \equiv \lambda x.\, f(x) \equiv f$ by η, and $\mathrm{refl}_f$ is a path $\psi(\varphi(f)) = f$. So $\prod_{x : A} P(x)$ is a retract of $F$, with section $\varphi$ and retraction $\psi$. By @prop:eqvt-retract-contractible it is contractible.
 :::
 
-The proof never compares two functions by their values. The only paths between functions in it are $\mathrm{refl}$, and the judgments β and η do the rest. @fig:uafe-funext shows the retract of line 4.
+The proof never compares two functions by their values. The only paths between functions that the proof builds are $\mathrm{refl}$, and the judgments β and η do the rest. @fig:uafe-funext shows the retract of line 4.
 
 ::: figure fig:uafe-funext {fig=f11-uafe-funext width=0.85}
 The retract in the proof of @thm:uafe-weak-funext. A dependent function $f$ goes to its graph $x \mapsto (x, f(x))$, which lies over the identity of $A$. A point $(g, p)$ of the fiber goes back by transport of the second components along the paths $\mathrm{pr}_1(g(x)) = x$. The composite from the product to itself is the identity by computation.
@@ -97,6 +100,16 @@ Let $e : A \to A'$ be an equivalence and $B : A' \to \mathcal{U}$. Then $\Phi(s)
 
 ::: proof
 @lem:eqvt-biinv-inverse and @thm:eqvt-adjointify give half adjoint data for $e$. Part 3 of @prop:eqvt-type-formers gives $\Psi$ and pointwise paths $\Psi(\Phi(s))(y) = s(y)$ and $\Phi(\Psi(t))(x) = t(x)$. @thm:uafe-funext turns them into paths $\Psi(\Phi(s)) = s$ and $\Phi(\Psi(t)) = t$. So $\Psi$ is an inverse with two homotopies, and part 2 of @lem:eqvt-biinv-inverse gives $\mathrm{biinv}(\Phi)$.
+:::
+
+The same method changes the family inside a product, one fiber at a time.
+
+::: corollary cor:uafe-pi-fibrewise (A product of equivalences) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+Let $P, Q : A \to \mathcal{U}$, and let $e_x : P(x) \simeq Q(x)$ for each $x : A$. Then $\Phi(f) := \lambda x.\, e_x(f(x))$ is an equivalence from $\prod_{x : A} P(x)$ to $\prod_{x : A} Q(x)$.
+:::
+
+::: proof
+For each $x$, part 1 of @lem:eqvt-biinv-inverse gives an inverse $(g_x, \eta_x, \varepsilon_x)$ of $e_x$ with two homotopies. Put $\Psi(k) := \lambda x.\, g_x(k(x))$. For $f : \prod_{x : A} P(x)$ and $x : A$, we have $\Psi(\Phi(f))(x) \equiv g_x(e_x(f(x)))$ by β, and $\eta_x(f(x))$ is a path from it to $f(x)$. In the same way, $\Phi(\Psi(k))(x) \equiv e_x(g_x(k(x)))$, and $\varepsilon_x(k(x))$ is a path to $k(x)$. @thm:uafe-funext turns both pointwise paths into paths $\Psi(\Phi(f)) = f$ and $\Phi(\Psi(k)) = k$. Part 2 of @lem:eqvt-biinv-inverse ends the proof.
 :::
 
 ::: example ex:uafe-double (Two programs for doubling)

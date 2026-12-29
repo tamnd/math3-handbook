@@ -27,7 +27,7 @@ We call this **transport of structure**. Part 1 says that a structure moves alon
 
 ## Binary operations
 
-For $e = (f, ((g, \eta), (h, \varepsilon))) : A \simeq B$ write $e^{-1}(b) := g(b)$ for the left inverse map. Let $S(X) := X \to X \to X$, and write $m(x, x')$ for $m(x)(x')$. Put
+As in @sec:uafe-univalence, $e^{-1}$ is the left inverse map of an equivalence $e$. Let $S(X) := X \to X \to X$, and write $m(x, x')$ for $m(x)(x')$. Put
 
 $$ T_{B, e}(m) := \lambda b.\, \lambda b'.\, e\bigl(m(e^{-1}(b), e^{-1}(b'))\bigr). $$
 
@@ -35,9 +35,9 @@ For $e \equiv \mathrm{id}_A$ both $e$ and $e^{-1}$ are $\lambda x.\, x$. So $T_{
 
 $$ \mathrm{transport}^{X \mapsto (X \to X \to X)}(\mathrm{ua}(e), m) = \lambda b.\, \lambda b'.\, e\bigl(m(e^{-1}(b), e^{-1}(b'))\bigr). $$
 
-This agrees with @prop:pths-transport-functions, used twice. That formula moves $b$ and $b'$ back along $\mathrm{ua}(e)$, applies $m$, and moves the result forward. By @lem:uafe-transport-ua, moving forward along $\mathrm{ua}(e)$ is $e$ up to a path. Moving back is then $e^{-1}$ up to a path, by part 2 of @prop:pths-transport-laws and the homotopy $\eta$.
+This agrees with @prop:pths-transport-functions, used twice. That formula moves $b$ and $b'$ back along $\mathrm{ua}(e)$, applies $m$, and moves the result forward. By @lem:uafe-transport-ua, moving forward along $\mathrm{ua}(e)$ is $e$ up to a path, and moving back is $e^{-1}$ up to a path.
 
-For an operation with a chosen element, $S(X) := (X \to X \to X) \times X$, put $T_{B, e}(m, u) := (T_{B, e}(m), e(u))$, defined by Σ-induction. At the identity, $T_{A, \mathrm{id}_A}(m, u) \equiv (m, u)$, so for a general element $w$ the path $t(w)$ comes from @prop:mltt-sigma-eta.
+For an operation with a chosen element, $S(X) := (X \to X \to X) \times X$, put $T_{B, e}(m, u) := (T_{B, e}(m), e(u))$, defined by Σ-induction. At the identity, $T_{A, \mathrm{id}_A}(m, u) \equiv (m, u)$, so for a general element $w$ the path $t(w)$ comes from Σ-induction, with $\mathrm{refl}$ at each pair.
 
 ::: example ex:uafe-and-or (From "and" to "or")
 On $\mathbf{2}$ define $\mathrm{and}$ and $\mathrm{or}$ by cases on the first argument:

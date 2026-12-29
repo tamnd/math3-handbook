@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:uafe-univalence
 1. The term $\mathrm{ua}$ is a component of the element of $\mathrm{biinv}(\mathrm{idtoeqv})$ that the axiom gives. The axiom has no computation rule, so $\mathrm{ua}(\mathrm{id}_A)$ does not compute. The path $\theta_{\mathrm{refl}_A} : \mathrm{ua}(\mathrm{id}_A) = \mathrm{refl}_A$ replaces the judgment, since $\mathrm{idtoeqv}(\mathrm{refl}_A) \equiv \mathrm{id}_A$ (part 1 of @prop:uafe-ua-laws).
 2. Part 1 of @prop:pths-transport-laws gives a path to $\mathrm{transport}(\mathrm{ua}(\mathrm{exch}), \mathrm{transport}(\mathrm{ua}(\mathrm{exch}), 0_{\mathbf{2}}))$. By @ex:uafe-exchange the inner transport is equal to $1_{\mathbf{2}}$, and then the outer one is equal to $0_{\mathbf{2}}$. So the result is $0_{\mathbf{2}}$ up to a path.
-3. Part 3 of @prop:uafe-ua-laws gives $\mathrm{ua}(\tau) \bullet \mathrm{ua}(\tau) = \mathrm{ua}(\tau \circ \tau)$. The map of $\tau \circ \tau$ is the identity at each point, so $\tau \circ \tau = \mathrm{id}$ by the remark after @thm:uafe-equivalence-property. The loop is $\mathrm{ua}(\mathrm{id}) = \mathrm{refl}$, the permutation $(0, 1, 2)$.
+3. Part 3 of @prop:uafe-ua-laws gives $\mathrm{ua}(\tau) \bullet \mathrm{ua}(\tau) = \mathrm{ua}(\tau \circ \tau)$. The map of $\tau \circ \tau$ is the identity at each point, so $\tau \circ \tau = \mathrm{id}$ by @cor:uafe-equal-maps. The loop is $\mathrm{ua}(\mathrm{id}) = \mathrm{refl}$, the permutation $(0, 1, 2)$.
 :::
 
 ::: answer chk:uafe-induction
@@ -29,9 +29,9 @@ title: Solutions
 :::
 
 ::: answer chk:uafe-property
-1. With only a right inverse the type $\mathrm{rinv}(f)$ can have two different elements. Take $f : \mathbf{2} \to \mathbf{1}$. For each $h : \mathbf{1} \to \mathbf{2}$ the type $\prod_{t : \mathbf{1}} (f(h(t)) = t)$ has an element, because paths in $\mathbf{1}$ come from $\mathbf{1}$-induction. So $h \mapsto \lambda t.\, 0_{\mathbf{2}}$ and $h \mapsto \lambda t.\, 1_{\mathbf{2}}$ give two right inverses, and they are different, since their values at $\star$ are different. The proof needs that $f \circ -$ is an equivalence, and @lem:uafe-postcompose gives this only for an equivalence $f$.
+1. With only a right inverse the type $\mathrm{rinv}(f)$ can have two different elements. Take $f : \mathbf{2} \to \mathbf{1}$. For each $h : \mathbf{1} \to \mathbf{2}$ the type $\prod_{t : \mathbf{1}} (f(h(t)) = t)$ has an element, because paths in $\mathbf{1}$ come from $\mathbf{1}$-induction. So $h := \lambda t.\, 0_{\mathbf{2}}$ and $h := \lambda t.\, 1_{\mathbf{2}}$ give two right inverses, and they are different, since their values at $\star$ are different. The proof needs that $f \circ -$ is an equivalence, and @lem:uafe-postcompose gives this only for an equivalence $f$.
 2. With $(g, \varepsilon)$ fixed, the pair $(\eta(x), \tau(x))$ is a point of the fiber of $\mathrm{ap}_f$ over the fixed path $\varepsilon(f(x))$. So the rest of the data is a product of fibers, and the choice map applies. With $\eta$ first, $\varepsilon$ would be a function on $B$, but $\tau$ is indexed by $x : A$. Then the data do not split into a product over $A$.
-3. Two elements are $\lambda x.\, \mathrm{refl}_x$ and the function $k$ with $k(0_{\mathbf{2}}) := \mathrm{refl}$ and $k(1_{\mathbf{2}}) := \mathrm{refl}$, by $\mathbf{2}$-induction. They are equal: $\mathbf{2}$-induction gives a path between them at each point, with $\mathrm{refl}$ in each case, and @thm:uafe-funext gives a path between the functions. In fact the type is contractible. Each $x = x$ is contractible by @thm:pths-coproduct, and then @thm:uafe-weak-funext applies.
+3. Two elements are $\lambda x.\, \mathrm{refl}_x$ and the function $k$ with $k(0_{\mathbf{2}}) := \mathrm{refl}$ and $k(1_{\mathbf{2}}) := \mathrm{refl}$, by $\mathbf{2}$-induction. They are equal: $\mathbf{2}$-induction gives a path between them at each point, with $\mathrm{refl}$ in each case, and @thm:uafe-funext gives a path between the functions. In fact the type is contractible. By the equivalence $\mathbf{2} \simeq \mathbf{1} + \mathbf{1}$ of @sec:uafe-known, @thm:eqvt-ap-equivalence and @thm:pths-coproduct, each $x = x$ is equivalent to a path type in $\mathbf{1}$. So it is contractible, and then @thm:uafe-weak-funext applies.
 :::
 
 ::: answer chk:uafe-universal
@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: answer chk:uafe-known
-1. It used inverses with two homotopies. If the paths of a type have higher structure, one map can have several different data of this kind (@rem:uafe-qinv). So this type is not the right target for $\mathrm{idtoeqv}$. The axiom is correct only for a universe of types whose paths have no higher structure.
+1. It used inverses with two homotopies. If the paths of a type have higher structure, one map can have several different data of this kind (@rem:uafe-qinv). So this type is not the right target for $\mathrm{idtoeqv}$. For types whose paths have no higher structure this makes no difference, and for other types the axiom in this form fails.
 2. The model in higher toposes, in the preprint of Shulman, posted in April 2019 [@shulman2019].
 3. @thm:uafe-funext assumes the full axiom: $\mathrm{idtoeqv}$ is an equivalence. Categorical univalence is a weaker statement. In the counter-model the universe satisfies the weaker statement and not the full axiom, so the theorem does not apply there.
 :::
@@ -65,7 +65,7 @@ The homotopy $\eta : g \circ \mathrm{idtoeqv} \sim \mathrm{id}$ gives $\eta(\mat
 :::
 
 ::: solution exr:uafe-ua-inverse
-1. The map of $\mathrm{id}_A^{-1}$ is the left inverse map of $\mathrm{id}_A$, which is $\lambda x.\, x$. So $\mathrm{id}_A^{-1}$ and $\mathrm{id}_A$ have the same map. By the remark after @thm:uafe-equivalence-property, two equivalences with the same map are equal.
+1. The map of $\mathrm{id}_A^{-1}$ is the left inverse map of $\mathrm{id}_A$, which is $\lambda x.\, x$. So $\mathrm{id}_A^{-1}$ and $\mathrm{id}_A$ have the same map. By @cor:uafe-equal-maps, two equivalences with the same map are equal.
 2. Use based path induction on $p$, with $B$ free. For $p \equiv \mathrm{refl}_A$ we have $\mathrm{refl}_A^{-1} \equiv \mathrm{refl}_A$, so the left side is $\mathrm{idtoeqv}(\mathrm{refl}_A) \equiv \mathrm{id}_A$ and the right side is $\mathrm{id}_A^{-1}$. The inverse of the path of part 1 is the goal.
 3. Take $p := \mathrm{ua}(e)$ in part 2. Then apply $k \mapsto k^{-1}$ to $\omega_e : \mathrm{idtoeqv}(\mathrm{ua}(e)) = e$. Together we get a path $\mathrm{idtoeqv}(\mathrm{ua}(e)^{-1}) = e^{-1}$. Apply $\mathrm{ua}$ to it, and put $\theta_{\mathrm{ua}(e)^{-1}}^{-1}$ in front:
 $$ \mathrm{ua}(e)^{-1} = \mathrm{ua}\bigl(\mathrm{idtoeqv}(\mathrm{ua}(e)^{-1})\bigr) = \mathrm{ua}(e^{-1}). $$
@@ -75,7 +75,7 @@ The inverse of this path is the result.
 ::: solution exr:uafe-transport-maps
 Write $p := \mathrm{ua}(\mathrm{exch})$ and $t(v) := \mathrm{transport}^{X \mapsto X}(p, v)$. @prop:pths-transport-functions, with $P$ and $Q$ both the family $X \mapsto X$, gives a path from the transport of $f$ to
 $$ \lambda v.\, t\bigl(f(\mathrm{transport}^{X \mapsto X}(p^{-1}, v))\bigr). $$
-By @lem:uafe-transport-ua, $t(v) = \mathrm{exch}(v)$ for each $v$. For the transport along $p^{-1}$, let $v : \mathbf{2}$ and $u := \mathrm{exch}(v)$. Then $t(u) = \mathrm{exch}(\mathrm{exch}(v)) = v$, where the last path comes from $\mathbf{2}$-induction on $v$. Part 2 of @prop:pths-transport-laws gives $\mathrm{transport}(p^{-1}, t(u)) = u$, so $\mathrm{transport}(p^{-1}, v) = \mathrm{exch}(v)$. With $\mathrm{ap}_f$ and $\mathrm{ap}_t$ we get, for each $v$, a path from the value at $v$ to $\mathrm{exch}(f(\mathrm{exch}(v)))$. @thm:uafe-funext gives the path of functions.
+By part 1 of @lem:uafe-transport-ua, $t(v) = \mathrm{exch}(v)$ for each $v$. By part 2 of the same lemma, $\mathrm{transport}(p^{-1}, v) = \mathrm{exch}^{-1}(v)$, and $\mathrm{exch}^{-1}(v) \equiv \mathrm{exch}(v)$, since the left inverse map of $\mathrm{exch}$ is $\mathrm{exch}$ (@ex:uafe-exchange). With $\mathrm{ap}_f$ and $\mathrm{ap}_t$ we get, for each $v$, a path from the value at $v$ to $\mathrm{exch}(f(\mathrm{exch}(v)))$. @thm:uafe-funext gives the path of functions.
 
 The four maps are $\mathrm{id}$, $\mathrm{exch}$ and the two constants $c_0$ and $c_1$. Compute $\mathrm{exch} \circ f \circ \mathrm{exch}$ at each point by cases. It is equal to $\mathrm{id}$ for $f := \mathrm{id}$, and to $\mathrm{exch}$ for $f := \mathrm{exch}$. For $f := c_0$ it is $\lambda v.\, \mathrm{exch}(0_{\mathbf{2}}) \equiv c_1$, and for $f := c_1$ it is $c_0$. So the transport fixes the two permutations and exchanges the two constants. The program of `examples/F11/univalence` checks this table.
 :::
@@ -94,9 +94,9 @@ Let $p : \mathrm{Fin}(3) = \mathrm{Fin}(3)$, let $e := \mathrm{idtoeqv}(p)$ with
 
 In a case with $f(i) = f(j)$ for two different elements $i$ and $j$, we get
 $$ i = g(f(i)) = g(f(j)) = j $$
-from $\eta(i)^{-1}$, $\mathrm{ap}_g$ and $\eta(j)$. By @thm:pths-coproduct, used twice, the type $i = j$ is equivalent to $\mathbf{0}$. So this case gives an element of $\mathbf{0}$, and the eliminator of $\mathbf{0}$ ends it.
+from $\eta(i)^{-1}$, $\mathrm{ap}_g$ and $\eta(j)$. By @thm:pths-coproduct, used once or twice, the type $i = j$ is equivalent to $\mathbf{0}$. So this case gives an element of $\mathbf{0}$, and the eliminator of $\mathbf{0}$ ends it.
 
-In the six other cases the values are three different elements, so they form a permutation $\sigma$ of @ex:uafe-fin3 with $f(k) = \sigma(k)$ for $k = 0, 1, 2$. Induction on $\mathrm{Fin}(3)$ turns these paths into a homotopy $f \sim \sigma$. By @thm:uafe-funext and the remark after @thm:uafe-equivalence-property, $e = \sigma$ as equivalences. Then
+In the six other cases the values are three different elements, so they form a permutation $\sigma$ of @ex:uafe-fin3 with $f(k) = \sigma(k)$ for $k = 0, 1, 2$. Induction on $\mathrm{Fin}(3)$ turns these paths into a homotopy $f \sim \sigma$. By @cor:uafe-equal-maps, $e = \sigma$ as equivalences. Then
 $$ p = \mathrm{ua}(\mathrm{idtoeqv}(p)) = \mathrm{ua}(\sigma), $$
 by $\theta_p^{-1}$ and $\mathrm{ap}_{\mathrm{ua}}$. @ex:uafe-fin3 shows that the six loops $\mathrm{ua}(\sigma)$ are different. So the loops at $\mathrm{Fin}(3)$ are exactly six, up to paths.
 :::
@@ -152,7 +152,7 @@ So we get an element of $(g(\mathbf{2}) = \mathrm{id}_{\mathbf{2}}) + (g(\mathbf
 :::
 
 ::: solution exr:uafe-monoids
-*Laws have at most one proof.* For $x, y : \mathbf{2}$, @thm:pths-coproduct makes $x = y$ equivalent to a path type in $\mathbf{1}$ or to $\mathbf{0}$. Paths in $\mathbf{1}$ form a contractible type, since $\mathbf{1}$ is contractible (@sec:eqvt-contractible). So any two elements of $x = y$ are equal. Each factor of $\mathrm{Laws}(m, u)$ is a product of such path types, over one or three variables. Two elements of a factor agree at each point, and @thm:uafe-funext, once for each variable, makes them equal. @thm:pths-sigma-paths then makes any two elements of $\mathrm{Laws}(m, u)$ equal.
+*Laws have at most one proof.* Let $x, y : \mathbf{2}$. By the equivalence $\mathbf{2} \simeq \mathbf{1} + \mathbf{1}$ of @sec:uafe-known, @thm:eqvt-ap-equivalence and @thm:pths-coproduct, the type $x = y$ is equivalent to a path type in $\mathbf{1}$ or to $\mathbf{0}$. Paths in $\mathbf{1}$ form a contractible type, since $\mathbf{1}$ is contractible (@sec:eqvt-contractible). So any two elements of $x = y$ are equal. Each factor of $\mathrm{Laws}(m, u)$ is a product of such path types, over one or three variables. Two elements of a factor agree at each point, and @thm:uafe-funext, once for each variable, makes them equal. @thm:pths-sigma-paths then makes any two elements of $\mathrm{Laws}(m, u)$ equal.
 
 *The path.* Write $L(X, m, u) := \mathrm{Laws}(m, u)$, a family over $\sum_{X : \mathcal{U}_0} S(X)$ with $S(X) := (X \to X \to X) \times X$. The map
 $$ r\bigl((X, (m, u)), l\bigr) := (X, (m, (u, l))) $$
@@ -198,7 +198,7 @@ Write $\mathrm{lem}(P, w) : P + \neg P$ for the hypothesis, where $w$ proves tha
 $$ F(X) := \sum_{f : X \to X} \ \prod_{x : X} \neg\bigl(f(x) = x\bigr), \qquad Q(X) := \mathrm{isContr}(F(X)). $$
 Both lie in $\mathcal{U}_0$. Any two elements of $Q(X)$ are equal by @prop:uafe-contractible-property: the first one makes $Q(X)$ contractible. Call this proof $w_X$. Define $g(X)$ by cases on $\mathrm{lem}(Q(X), w_X)$. On $\mathrm{inl}(c)$ put $g(X) := \mathrm{pr}_1(\mathrm{pr}_1(c))$, the map of the center. On $\mathrm{inr}(n)$ put $g(X) := \mathrm{id}_X$. This definition decides, for each $X$, whether $F(X)$ is contractible.
 
-*$F(\mathbf{2})$ is contractible.* By @thm:pths-coproduct, $1_{\mathbf{2}} = 0_{\mathbf{2}}$ and $0_{\mathbf{2}} = 1_{\mathbf{2}}$ are empty, so $\mathbf{2}$-induction gives $\nu : \prod_{x} \neg(\mathrm{exch}(x) = x)$. Take the center $(\mathrm{exch}, \nu)$. Let $(f, \mu) : F(\mathbf{2})$. If $f(0_{\mathbf{2}}) = 0_{\mathbf{2}}$, then $\mu(0_{\mathbf{2}})$ gives an element of $\mathbf{0}$. So by cases $f(0_{\mathbf{2}}) = 1_{\mathbf{2}}$, and in the same way $f(1_{\mathbf{2}}) = 0_{\mathbf{2}}$. @thm:uafe-funext gives a path $\mathrm{exch} = f$. Any two maps $Y \to \mathbf{0}$ are equal, since an element of $\mathbf{0}$ gives a path at each point, and @thm:uafe-funext applies. Hence any two elements of $\prod_x \neg(f(x) = x)$ are equal. @thm:pths-sigma-paths gives $(\mathrm{exch}, \nu) = (f, \mu)$. Call the resulting element $c_0 : Q(\mathbf{2})$.
+*$F(\mathbf{2})$ is contractible.* By @prop:mltt-true-false, and inversion of paths for the second type, $0_{\mathbf{2}} = 1_{\mathbf{2}}$ and $1_{\mathbf{2}} = 0_{\mathbf{2}}$ are empty, so $\mathbf{2}$-induction gives $\nu : \prod_{x} \neg(\mathrm{exch}(x) = x)$. Take the center $(\mathrm{exch}, \nu)$. Let $(f, \mu) : F(\mathbf{2})$. If $f(0_{\mathbf{2}}) = 0_{\mathbf{2}}$, then $\mu(0_{\mathbf{2}})$ gives an element of $\mathbf{0}$. So by cases $f(0_{\mathbf{2}}) = 1_{\mathbf{2}}$, and in the same way $f(1_{\mathbf{2}}) = 0_{\mathbf{2}}$. @thm:uafe-funext gives a path $\mathrm{exch} = f$. Any two maps $Y \to \mathbf{0}$ are equal, since an element of $\mathbf{0}$ gives a path at each point, and @thm:uafe-funext applies. Hence any two elements of $\prod_x \neg(f(x) = x)$ are equal. @thm:pths-sigma-paths gives $(\mathrm{exch}, \nu) = (f, \mu)$. Call the resulting element $c_0 : Q(\mathbf{2})$.
 
 *$g(\mathbf{2}) = \mathrm{exch}$.* We prove that the value of the cases is equal to $\mathrm{exch}$ for each $u : Q(\mathbf{2}) + \neg Q(\mathbf{2})$, by induction on $u$. For $u \equiv \mathrm{inl}(c)$, the contraction of $c_0$ gives $(\mathrm{exch}, \nu) = \mathrm{pr}_1(c)$, and $\mathrm{ap}_{\mathrm{pr}_1}$ gives $\mathrm{exch} = \mathrm{pr}_1(\mathrm{pr}_1(c))$. For $u \equiv \mathrm{inr}(n)$, the element $n(c_0)$ of $\mathbf{0}$ gives anything. Apply this to $u := \mathrm{lem}(Q(\mathbf{2}), w_{\mathbf{2}})$.
 :::

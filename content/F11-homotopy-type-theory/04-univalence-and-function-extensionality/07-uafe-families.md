@@ -33,7 +33,7 @@ Step 1. Use @prop:pths-transport-functions, with the family $Z \mapsto Z$ in the
 
 Step 2. For each $w : Y$ there is a path $\mathrm{pr}_1(w) = f(e(w))$. By Σ-induction take $w \equiv (a, (x, q))$ with $q : f(x) = a$. Then $\mathrm{pr}_1(w) \equiv a$ and $f(e(w)) \equiv f(x)$, and $q^{-1}$ is the path.
 
-Step 3. There is a path $e(w_v) = v$. By @lem:uafe-transport-ua, $e(w_v)$ is equal to $\mathrm{transport}^{Z \mapsto Z}(p, w_v)$, and part 2 of @prop:pths-transport-laws gives a path from this to $v$.
+Step 3. There is a path $e(w_v) = v$. By part 1 of @lem:uafe-transport-ua, $e(w_v)$ is equal to $\mathrm{transport}^{Z \mapsto Z}(p, w_v)$, and part 2 of @prop:pths-transport-laws gives a path from this to $v$.
 
 Step 4. Steps 1 to 3 and $\mathrm{ap}_f$ of step 3 give a path from the left side at $v$ to $f(v)$, for each $v : X$. These are functions $X \to A$ between types of $\mathcal{U}_i$. @thm:uafe-funext, with the axiom for $\mathcal{U}_i$, gives the path of functions that we need.
 
@@ -55,7 +55,7 @@ Let $f : \mathrm{Fin}(5) \to \mathrm{Fin}(3)$ have the values $0, 0, 1, 2, 2$ at
 The type $\mathcal{U}_\bullet := \sum_{X : \mathcal{U}_i} X$ of pointed types (@def:pths-pointed) has the projection $\mathrm{pr}_1 : \mathcal{U}_\bullet \to \mathcal{U}_i$. Its fiber over $X$ is $X$ itself, up to equivalence, by @prop:eqvt-fibre-projection for the family $X \mapsto X$. Apply @thm:uafe-families-maps one universe up, with $A := \mathcal{U}_i : \mathcal{U}_{i+1}$. Then $\mathrm{pr}_1$ corresponds to the family $X \mapsto X$ over $\mathcal{U}_i$.
 
 ::: remark rem:uafe-object-classifier (The classifier of families)
-For each family $P : A \to \mathcal{U}$, the projection $\sum_{a : A} P(a) \to A$ is a pullback of $\mathrm{pr}_1 : \mathcal{U}_\bullet \to \mathcal{U}$ along $P$ in the sense of @def:eqvt-pullback [@hottbook2013, Section 4.8]. We state this and do not prove it. So each map into $A$ with fibers in $\mathcal{U}$ is a pullback of the one map $\mathrm{pr}_1$, along a map $A \to \mathcal{U}$. By @thm:uafe-families-maps this map is unique up to a path. We call $P$ the **classifying map of a type family**, the family of fibers of the map. F10 has the same picture for a topos: there the classifier of subobjects plays the role of $\mathcal{U}_\bullet \to \mathcal{U}$ for maps that are one to one.
+For each family $P : A \to \mathcal{U}$, the projection $\sum_{a : A} P(a) \to A$ is a pullback of $\mathrm{pr}_1 : \mathcal{U}_\bullet \to \mathcal{U}$ along $P$ in the sense of @def:eqvt-pullback [@hottbook2013, Section 4.8]. We state this and do not prove it. So each map into $A$ with fibers in $\mathcal{U}$ is a pullback of the one map $\mathrm{pr}_1$, along a map $A \to \mathcal{U}$. By @thm:uafe-families-maps this map is unique up to a path. The map $P : A \to \mathcal{U}$ is the **classifying map of a type family**. For a map $f$ into $A$ it is $a \mapsto \mathrm{fib}_f(a)$. F10 has the same picture for a topos: there the classifier of subobjects plays the role of $\mathcal{U}_\bullet \to \mathcal{U}$ for maps that are one to one.
 :::
 
 Families and maps are two views of one thing. Chapter 3 often went from one view to the other by hand, and from now on we may move between them freely.

@@ -80,7 +80,7 @@ Let $\mathcal{U}$ be a universe, and drop the univalence axiom for it.
 :::
 
 ::: exercise exr:uafe-lem-exch {level=3}
-Suppose that $P + \neg P$ has an element for each $P : \mathcal{U}_0$ in which any two elements are equal. Construct $g : \prod_{X : \mathcal{U}_0} (X \to X)$ with $g(\mathbf{2}) = \mathrm{exch}$. For each $X$, decide whether $\sum_{f : X \to X} \prod_{x : X} \neg(f(x) = x)$ is contractible.
+Suppose that $P + \neg P$ has an element for each $P : \mathcal{U}_0$ in which any two elements are equal. Construct $g : \prod_{X : \mathcal{U}_0} (X \to X)$ with $g(\mathbf{2}) = \mathrm{exch}$. Hint: use the hypothesis to decide, for each $X$, whether $\sum_{f : X \to X} \prod_{x : X} \neg(f(x) = x)$ is contractible.
 :::
 
 ## Talk about it

@@ -46,7 +46,38 @@ Part 3. Put $\psi(g, h) := \lambda z.\, \mathrm{ind}_+(g, h, z)$, the map with $
 Part 4. Put $\psi(g) := \lambda w.\, g(\mathrm{pr}_1(w))(\mathrm{pr}_2(w))$. Then $\varphi(\psi(g)) \equiv \lambda x.\, \lambda u.\, g(x)(u) \equiv g$ by β, the rules of the projections and η twice. Next, $\psi(\varphi(f))(w) \equiv f((\mathrm{pr}_1(w), \mathrm{pr}_2(w)))$, and Σ-induction gives a pointwise path to $f(w)$, with $\mathrm{refl}$ at each pair $(x, u)$. Extensionality enters at this composite.
 :::
 
-In part 1, an element of $\mathbf{0}$ is never needed: two maps out of $\mathbf{0}$ agree at each point for a trivial reason. The dependent forms hold with the same proofs, for maps $\prod_{z : A + B} C(z)$ and so on. Part 3 is the rule "a map out of a sum is a pair of maps". For $A := B := \mathbf{1}$ it gives $(\mathbf{1} + \mathbf{1} \to C) \simeq C \times C$, and @exr:uafe-two-maps asks for the form with $\mathbf{2}$.
+In part 1, an element of $\mathbf{0}$ is never needed: two maps out of $\mathbf{0}$ agree at each point for a trivial reason. Part 3 is the rule "a map out of a sum is a pair of maps". For $A := B := \mathbf{1}$ it gives $(\mathbf{1} + \mathbf{1} \to C) \simeq C \times C$, and @exr:uafe-two-maps asks for the form with $\mathbf{2}$.
+
+Later chapters need the same results for dependent functions, with a family $C$ over the type former. Two of the proofs above do not carry over. In part 4, $\psi(g)(w)$ lies in $C((\mathrm{pr}_1(w), \mathrm{pr}_2(w)))$, and not in $C(w)$. In part 2, $\lambda t.\, c$ has no type $\prod_{t : \mathbf{1}} C(t)$ when $C$ varies. So we take the eliminators themselves as the inverses.
+
+::: corollary cor:uafe-universal-dependent (Dependent maps out of the type formers) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+Let $A$ and $B$ be types, and let $D$ be a family over $A$.
+
+1. For a family $C$ over $\mathbf{0}$, the type $\prod_{x : \mathbf{0}} C(x)$ is contractible.
+2. For a family $C$ over $\mathbf{1}$, the map $\varphi(f) := f(\star)$ is an equivalence $\prod_{t : \mathbf{1}} C(t) \simeq C(\star)$.
+3. For a family $C$ over $A + B$, the map $\varphi(f) := (\lambda a.\, f(\mathrm{inl}(a)), \lambda b.\, f(\mathrm{inr}(b)))$ is an equivalence
+$$ \prod_{z : A + B} C(z) \simeq \prod_{a : A} C(\mathrm{inl}(a)) \times \prod_{b : B} C(\mathrm{inr}(b)). $$
+4. For a family $C$ over $\sum_{x : A} D(x)$, the map $\varphi(f) := \lambda x.\, \lambda u.\, f((x, u))$ is an equivalence
+$$ \prod_{w : \sum_{x : A} D(x)} C(w) \simeq \prod_{x : A} \prod_{u : D(x)} C((x, u)). $$
+:::
+
+::: proof
+In parts 2 to 4 the inverse $\psi$ is the eliminator of the type former with the motive $C$ (@sec:mltt-data, @sec:mltt-pi-sigma). The composite $\varphi \circ \psi$ is the identity by the computation rules, at least on each constructor. The composite $\psi \circ \varphi$ agrees with the identity only at each point. We prove this pointwise path with the eliminator again, and @thm:uafe-funext turns it into a path. Part 2 of @lem:eqvt-biinv-inverse then gives $\mathrm{biinv}(\varphi)$.
+
+Part 1. Put $c := \mathrm{ind}_{\mathbf{0}}(C)$, the center. Let $f : \prod_{x : \mathbf{0}} C(x)$. The eliminator of $\mathbf{0}$ with the motive $x \mapsto (c(x) = f(x))$ gives an element of $\prod_{x : \mathbf{0}} (c(x) = f(x))$, with no case to treat. @thm:uafe-funext turns it into a path $c = f$, and this is the contraction. No judgment enters, since $\mathbf{0}$ has no computation rule.
+
+Part 2. Put $\psi(c) := \mathrm{ind}_{\mathbf{1}}(C, c)$ for $c : C(\star)$. Then $\varphi(\psi(c)) \equiv \mathrm{ind}_{\mathbf{1}}(C, c, \star) \equiv c$ by the computation rule of $\mathbf{1}$. So $c \mapsto \mathrm{refl}_c$ is the homotopy $\varphi \circ \psi \sim \mathrm{id}$, by a judgment at each $c$. Next, let $f : \prod_{t : \mathbf{1}} C(t)$. Then $\psi(\varphi(f)) \equiv \mathrm{ind}_{\mathbf{1}}(C, f(\star))$, and for each $t : \mathbf{1}$ we need a path $\mathrm{ind}_{\mathbf{1}}(C, f(\star), t) = f(t)$ in $C(t)$. The eliminator of $\mathbf{1}$ with the motive $t \mapsto (\mathrm{ind}_{\mathbf{1}}(C, f(\star), t) = f(t))$ gives it. Its case at $\star$ is $\mathrm{refl}_{f(\star)}$, since the left side computes to $f(\star)$ there. This is only a path at each point, and @thm:uafe-funext turns it into a path $\psi(\varphi(f)) = f$.
+
+Part 3. Put $\psi(y) := \mathrm{ind}_{+}(C, \mathrm{pr}_1(y), \mathrm{pr}_2(y))$. At a pair, $\psi((g, h)) \equiv \mathrm{ind}_{+}(C, g, h)$ by the rules of the projections. So $\varphi(\psi((g, h)))$ is the pair of $\lambda a.\, \mathrm{ind}_{+}(C, g, h, \mathrm{inl}(a))$ and $\lambda b.\, \mathrm{ind}_{+}(C, g, h, \mathrm{inr}(b))$. By the computation rules of $+$ and by η, this is $(g, h)$. This is a judgment at each pair, but not at a variable $y$. So Σ-induction on $y$, with $\mathrm{refl}$ at each pair, gives the homotopy $\varphi \circ \psi \sim \mathrm{id}$. Next, let $f : \prod_{z : A + B} C(z)$. Then
+$$ \psi(\varphi(f))(z) \equiv \mathrm{ind}_{+}\bigl(C, \lambda a.\, f(\mathrm{inl}(a)), \lambda b.\, f(\mathrm{inr}(b)), z\bigr). $$
+The eliminator of $+$ with the motive $z \mapsto (\psi(\varphi(f))(z) = f(z))$ gives a path at each $z$. At $\mathrm{inl}(a)$ the left side computes to $f(\mathrm{inl}(a))$, and the case is $\mathrm{refl}$. The case $\mathrm{inr}(b)$ is the same. @thm:uafe-funext turns these paths into a path $\psi(\varphi(f)) = f$.
+
+Part 4. Put $\psi(g) := \mathrm{ind}_{\Sigma}(C, g)$, the map $\mathrm{unc}$ of @sec:mltt-pi-sigma. Then
+$$ \varphi(\psi(g)) \equiv \lambda x.\, \lambda u.\, \mathrm{ind}_{\Sigma}(C, g, (x, u)) \equiv \lambda x.\, \lambda u.\, g(x, u) \equiv g $$
+by β, the computation rule @eq:mltt-sigma-rule and η twice. This is a judgment for every $g$. Next, let $f : \prod_{w} C(w)$. Then $\psi(\varphi(f))(w) \equiv \mathrm{ind}_{\Sigma}(C, \lambda x.\, \lambda u.\, f((x, u)), w)$. Σ-induction with the motive $w \mapsto (\psi(\varphi(f))(w) = f(w))$ gives a path at each $w$. At a pair $(x, u)$ both sides compute to $f((x, u))$, and the case is $\mathrm{refl}$. @thm:uafe-funext turns these paths into a path $\psi(\varphi(f)) = f$. This is the step that @sec:mltt-pi-sigma left open.
+:::
+
+For a constant family $C$ the corollary gives @prop:uafe-universal again, with the eliminators as the inverses.
 
 ## Maps into a pullback
 
@@ -68,7 +99,7 @@ $$ \varphi(\mathrm{gap}_L \circ k) \equiv (\lambda t.\, q_1(k(t)), \lambda t.\, 
 which is the map of the statement. A composite of two equivalences is an equivalence (@sec:eqvt-calculus).
 :::
 
-In F6 a cone is a commuting square, with an equation $f \circ p_1 = g \circ p_2$. With @thm:uafe-funext the homotopy $K$ is the same as a path $f \circ p_1 = g \circ p_2$. So part 2 is the universal property of F6, with the data of paths kept. For $T := \mathbf{1}$, part 2 and part 2 of @prop:uafe-universal say that the points of $X$ are the triples $(a, b, r)$ with $r : f(a) = g(b)$, up to an equivalence.
+In F6 a cone is a commuting square, with an equation $f \circ p_1 = g \circ p_2$. With @thm:uafe-funext the homotopy $K$ is the same as a path $f \circ p_1 = g \circ p_2$. So part 2 is the universal property of F6, with the data of paths kept. For $T := \mathbf{1}$ this is the definition of a pullback square: the gap map is an equivalence from $X$ to the type of triples $(a, b, r)$ with $r : f(a) = g(b)$. The cones over $\mathbf{1}$ are these triples too. Part 1 gives an equivalence from the cones over $\mathbf{1}$ to $\mathbf{1} \to A \times_C B$, and part 2 of @prop:uafe-universal continues it to $A \times_C B$. The composite sends $(p_1, p_2, K)$ to $(p_1(\star), p_2(\star), K(\star))$.
 
 ::: check chk:uafe-universal
 
