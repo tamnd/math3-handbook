@@ -36,7 +36,7 @@ REST = (x, y, w, h)
 ALT = ("A rectangle of width the square root of 2 and height 1, cut into squares. One square of side 1 fills "
        "the left part. The rest, a strip of width the square root of 2 minus 1, holds two squares of that side "
        "one above the other. The small rest holds two smaller squares, and the next rest two smaller still. "
-       "Each square carries the step number, and a small rectangle is left over.")
+       "Each square except the two smallest carries its step number, and a small rectangle is left over.")
 
 COLORS = ["series1", "series2", "series3", "series4"]
 
