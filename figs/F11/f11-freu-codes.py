@@ -44,7 +44,8 @@ def codes(c):
     c.circle(LC, LR, color="ink", width=0.8)
     c.path(UP, color="accent", width=1.0, arrow="->")
     c.path(DOWN, color="muted", width=0.8, dash="dashed", arrow="->")
-    c.point(NP, r"\mathrm{N}", pos="below right")
+    c.point(NP)
+    c.label(NP + (0.1, -0.2), r"\mathrm{N}", pos="center")          # between the loop and the dashed path
     c.point(SP, r"\mathrm{S}", pos="below right")
     c.label(LC - (LR, 0), "u", pos="left")
     c.label(UP[40], r"m_{x_1}", pos="above", color="accent")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="188.07pt" viewBox="0 0 378.1 188.07">
 <!-- figure f11-freu-proof from figs/F11/f11-freu-proof.py, function proof; fig:freu-proof -->
-<metadata id="m3-figure">{"name": "f11-freu-proof", "source": "figs/F11/f11-freu-proof.py", "function": "proof", "labels": ["fig:freu-proof"], "sha256": "0fea7487705c54cbce2b6c7667e1957e6ac0bf41c8be65a7b8bcdc9eb764f29c", "alt": "Six boxes joined by arrows. Top row: Chapter 7 (truncations, connected maps), Chapter 6 (suspension, paths over), Chapter 4 (univalence). Middle row: wedge connectivity, with an arrow from Chapter 7; the codes, with arrows from Chapter 6, Chapter 4 and wedge connectivity. Bottom: the Freudenthal suspension theorem, with arrows from the codes and from wedge connectivity."}</metadata>
+<metadata id="m3-figure">{"name": "f11-freu-proof", "source": "figs/F11/f11-freu-proof.py", "function": "proof", "labels": ["fig:freu-proof"], "sha256": "3c8ce4a877e9d238164cdab78543cfc6ab353f5f6b759acfb0f348dea1df9e65", "alt": "Six boxes joined by arrows. Top row: Chapter 7 (connectivity), Chapter 6 (suspension), Chapter 4 (univalence). Middle row: wedge connectivity (a map on two axes), with an arrow from Chapter 7; the codes (a family over the poles), with arrows from Chapter 6, Chapter 4 and wedge connectivity. Bottom: the Freudenthal suspension theorem, with arrows from the codes and from wedge connectivity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
