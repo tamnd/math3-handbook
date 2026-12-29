@@ -32,7 +32,7 @@ Việc này cần bao nhiêu tính ngẫu nhiên? Một hàm $U \to \{0, \dots, 
 Trong phần thứ ba và phần thứ tư, ta giả sử các hàm là ngẫu nhiên hoàn toàn: các giá trị $h(x)$, với mọi khóa $x$ và mọi hàm $h$ đang dùng, độc lập và phân phối đều trên các ô. @sec:hash-known nói những gì đã biết khi có ít tính ngẫu nhiên hơn.
 
 ::: pitfall pit:hash-hidden (Lựa chọn đến sau các khóa)
-Các cận của chương này đúng cho mỗi tập $S$ được cố định trước khi rút $h$. Một đối thủ nhìn thấy $h$, hoặc biết được về nó qua thời gian mà các phép tra cứu mất, lại có thể chọn các khóa xung đột với nhau.
+Các cận của chương này đúng cho mỗi tập $S$ được cố định trước khi rút $h$. Một đối thủ nhìn thấy $h$, hoặc suy ra thông tin về nó từ thời gian chạy của các phép tra cứu, lại có thể chọn các khóa xung đột với nhau.
 :::
 
 ::: check chk:hash-opening

@@ -110,7 +110,7 @@ so by Markov's inequality a try succeeds with probability greater than $\frac{3}
 :::
 
 ::: solution exr:hash-cuckoo-compute
-The test `TestCuckooRuns` makes these runs. For $r = 11\,000$ they are the runs after @thm:hash-cuckoo, and all key sets were placeable. For $r = 9000$, $97$ of the $100$ runs needed a rehash, and in all $97$ of them the keys could not be placed at all. These runs made $18\,179.9$ placements on average before they stopped.
+The test `TestCuckooRuns` makes these runs. For $r = 11\,000$ they are the runs after @thm:hash-cuckoo, and all key sets were placeable. For $r = 9000$, $97$ of the $100$ runs needed a rehash, and in all $97$ of them the keys could not be placed at all. Over all $100$ runs with $r = 9000$, the mean number of placements was $18\,179.9$.
 
 For $r = 11\,000$ we have $\varepsilon = 0.1$, and @thm:hash-cuckoo applies, although its constants are far too large. For $r = 9000$ we have $q = n/r = 1.11 > 1$, and the theorem says nothing. The cuckoo graph has mean degree $2n/(2r) = 1.11 > 1$, and such random graphs tend to have a large component with more edges than vertices. By @prop:hash-cuckoo-placeable no algorithm can place such keys, so the rehashes were not the fault of the insertion rule.
 :::

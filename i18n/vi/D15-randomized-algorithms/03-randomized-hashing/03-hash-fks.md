@@ -10,7 +10,7 @@ Với nối chuỗi, một phép tra cứu riêng lẻ vẫn có thể chậm. G
 
 Một tầng không đủ với $O(n)$ ô. Đặt $n$ khóa vào $m$ ô bằng một hàm phổ quát. Số cặp xung đột kỳ vọng nhiều nhất là $\binom{n}{2}/m$, và số này nhỏ hơn $1$ chỉ khi $m > n(n - 1)/2$. Đây lại là bài toán ngày sinh (@prop:birthday). Ý tưởng của FKS là chấp nhận các xung đột ở tầng thứ nhất, rồi giải quyết mỗi ô bằng một bảng cỡ bình phương của riêng nó.
 
-Trong mục này, $p$ là một số nguyên tố, các khóa nằm trong $\mathbb{F}_p = \{0, \dots, p - 1\}$, và “một hàm vào $s$ ô” nghĩa là một hàm $x \mapsto ((ax + b) \bmod p) \bmod s$ với $1 \le a \le p - 1$ và $0 \le b \le p - 1$ được rút đều, như trong @thm:dst-universal. Với $s = 1$, ta dùng hàm không.
+Trong mục này, $p$ là một số nguyên tố, các khóa nằm trong $\mathbb{F}_p = \{0, \dots, p - 1\}$, và “một hàm vào $s$ ô” nghĩa là một hàm $x \mapsto ((ax + b) \bmod p) \bmod s$ với $1 \le a \le p - 1$ và $0 \le b \le p - 1$ được rút đều, như trong @thm:dst-universal. Với $s = 1$, ta dùng hàm hằng $0$.
 
 ::: algorithm alg:hash-fks (Bảng hoàn hảo của Fredman, Komlós và Szemerédi)
 Đầu vào: một tập $S \subseteq \mathbb{F}_p$ gồm $n \ge 2$ khóa, trong đó $p$ là một số nguyên tố với $p > n^2$.
@@ -72,7 +72,7 @@ Vậy mỗi lần thử thành công với một xác suất $s > \frac{1}{2}$. 
 
 *Tầng thứ hai.* Cố định kết quả của tầng thứ nhất, và cho $b_i \ge 2$. Khi đó $4 \le b_i^2 \le n^2 < p$, nên @thm:dst-universal áp dụng được với $m = b_i^2$. Gọi $D$ là số cặp khóa của $S_i$ với $h_i(x) = h_i(y)$. Khi đó
 $$ \mathbb{E}D \le \binom{b_i}{2}\frac{1}{b_i^2} = \frac{b_i - 1}{2b_i} < \frac{1}{2} , $$
-và $\mathbb{P}(D \ge 1) \le \mathbb{E}D < \frac{1}{2}$ theo bất đẳng thức Markov. Vậy mỗi lần thử thành công với xác suất lớn hơn $\frac{1}{2}$, và số lần thử kỳ vọng nhỏ hơn $2$. Nếu $b_i = 1$, bảng có một ngăn và hàm không đặt khóa vào đó.
+và $\mathbb{P}(D \ge 1) \le \mathbb{E}D < \frac{1}{2}$ theo bất đẳng thức Markov. Vậy mỗi lần thử thành công với xác suất lớn hơn $\frac{1}{2}$, và số lần thử kỳ vọng nhỏ hơn $2$. Nếu $b_i = 1$, bảng có một ngăn và hàm hằng $0$ đặt khóa vào đó.
 
 *Kích thước và phép tra cứu.* Tầng thứ nhất có $n$ ô, mỗi ô chứa $b_i$, hai số của $h_i$ và một con trỏ tới $T_i$. Tầng thứ hai có $\sum_i b_i^2 < 4n$ ngăn theo bước 2. Một phép tra cứu tính $h(x)$ và $h_i(x)$ và đọc một ngăn, dù $x$ và $S$ là gì.
 

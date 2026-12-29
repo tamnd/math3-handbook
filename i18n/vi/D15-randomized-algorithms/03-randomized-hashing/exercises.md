@@ -56,7 +56,7 @@ Cho $h_1$ và $h_2$ là ngẫu nhiên hoàn toàn, cho $n \ge 3$ và cho $n \le 
 :::
 
 ::: exercise exr:hash-bloom-exact {level=2}
-Tính tỷ lệ chính xác $\rho$ của một bộ lọc Bloom với một khóa và $k = 2$, với $m = 2$ và với $m = 3$, từ phân phối của số bit một. So sánh với tỷ lệ cổ điển $(1 - p_0)^k$, và kiểm tra rằng kết quả phù hợp với phần 2 của @prop:hash-bloom-rate.
+Tính tỷ lệ chính xác $\rho$ của một bộ lọc Bloom với một khóa và $k = 2$, với $m = 2$ và với $m = 3$, từ phân phối của số bit 1. So sánh với tỷ lệ cổ điển $(1 - p_0)^k$, và kiểm tra rằng kết quả phù hợp với phần 2 của @prop:hash-bloom-rate.
 :::
 
 ::: exercise exr:hash-stash {level=3}

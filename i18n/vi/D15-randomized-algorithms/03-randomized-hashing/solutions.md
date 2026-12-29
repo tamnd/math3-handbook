@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D15-randomized-algorithms/03-randomized-hashing/solutions.md
-source_hash: "5cfe00d2"
+source_hash: "8f692a13"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:hash-opening
 
-1. Tổng là $13 + 1 + 25 = 39 = 3 \cdot 13$, nên $h(\mathtt{may}) = 0$. Từ $\mathtt{yam}$ có cùng các chữ cái và cùng tổng, nên $h(\mathtt{yam}) = 0$.
+1. Tổng là $13 + 1 + 25 = 39 = 3 \cdot 13$, nên $h(\mathtt{may}) = 0$. Từ $\mathtt{yam}$ có cùng các chữ cái và cùng tổng, nên $h(\mathtt{yam})$ cũng bằng $0$.
 2. Nó cần $u\log_2 m = 2^{16} \cdot 8 = 524\,288$ bit.
 3. Nếu mỗi ô nhận nhiều nhất $n - 1$ khóa của $U$ thì $U$ có nhiều nhất $(n - 1)m < u$ khóa.
 :::
@@ -53,14 +53,14 @@ reviewed_by: ""
 ::: answer chk:hash-bloom-best
 
 1. Ở đây $c\ln 2 = 8.318$. Tỷ lệ $(1 - e^{-k/12})^k$ là $0.0031424$ với $k = 8$ và $0.0031695$ với $k = 9$, nên số nguyên tốt nhất là $k = 8$.
-2. Khoảng một nửa. Tỷ phần của các bit không gần $e^{-kn/m}$, và với $k = c\ln 2$ số này là $e^{-\ln 2} = \frac{1}{2}$.
+2. Khoảng một nửa. Tỷ phần của các bit 0 gần $e^{-kn/m}$, và với $k = c\ln 2$ số này là $e^{-\ln 2} = \frac{1}{2}$.
 3. Chứng minh chỉ dùng việc xâu $w$ xác định một tập $Q(w)$ các khóa được chấp nhận. Mọi quy tắc trả lời truy vấn đều cho một tập như vậy, nên phép đếm áp dụng cho mọi quy tắc.
 :::
 
 ::: answer chk:hash-known
 
 1. Bậc là $n^{-s-1} = (10^6)^{-4} = 10^{-24}$, sai khác một thừa số hằng số.
-2. Chi phí của phép nối chuỗi chỉ phụ thuộc vào các cặp khóa: một phép tra cứu đọc các khóa xung đột với nó, mỗi lần một cặp. Chi phí của dò tuyến tính phụ thuộc vào các đoạn đầy, do nhiều khóa cùng tạo thành. Tính độc lập từng đôi kiểm soát thứ nhất chứ không kiểm soát thứ hai.
+2. Chi phí của phép nối chuỗi chỉ phụ thuộc vào các cặp khóa: một phép tra cứu đọc các khóa xung đột với nó, mỗi lần một cặp. Chi phí của dò tuyến tính phụ thuộc vào các đoạn đầy, do nhiều khóa cùng tạo thành. Tính độc lập từng đôi kiểm soát được loại chi phí thứ nhất, nhưng không kiểm soát được loại thứ hai.
 :::
 
 ## Bài tập
@@ -104,7 +104,7 @@ Với bộ lọc đếm, cho tập hiện tại là một danh sách các khóa,
 ::: solution exr:hash-not-three
 
 1. Từ $g(x) = c$ và $g(y) = d$, ta được $a = (c - d)(x - y)^{-1}$ và $b = c - ax$, như trong chứng minh của @prop:hash-affine. Vậy $g(z) = c + (c - d)(z - x)(x - y)^{-1}$ được xác định. Với $c = d = 0$, điều này buộc $g(z) = 0$, nên $\mathbb{P}(g(x) = 0, g(y) = 0, g(z) = 1) = 0$, trong khi tính độc lập $3$-bộ cần $p^{-3}$.
-2. Cố định các khóa khác nhau $x_1, \dots, x_k$. Mỗi vectơ $(c_1, \dots, c_k)$ trong $m^k$ vectơ có xác suất $m^{-k} > 0$, nên có một hàm $h$ của họ thỏa $h(x_i) = c_i$ với mọi $i$. Các vectơ khác nhau cần các hàm khác nhau, nên họ có ít nhất $m^k$ hàm. Họ của @prop:hash-polynomial có $q^k$ hàm với $m = q$, và đó là số nhỏ nhất này.
+2. Cố định các khóa khác nhau $x_1, \dots, x_k$. Mỗi vectơ $(c_1, \dots, c_k)$ trong $m^k$ vectơ có xác suất $m^{-k} > 0$, nên có một hàm $h$ của họ thỏa $h(x_i) = c_i$ với mọi $i$. Các vectơ khác nhau cần các hàm khác nhau, nên họ có ít nhất $m^k$ hàm. Họ của @prop:hash-polynomial có $q^k$ hàm với $m = q$, đúng bằng số nhỏ nhất đó.
 :::
 
 ::: solution exr:hash-fks-double
@@ -114,7 +114,7 @@ nên theo bất đẳng thức Markov, một lần thử thành công với xác
 :::
 
 ::: solution exr:hash-cuckoo-compute
-Phép thử `TestCuckooRuns` thực hiện các lần chạy này. Với $r = 11\,000$, đó là các lần chạy nêu sau @thm:hash-cuckoo, và mọi tập khóa đều đặt được. Với $r = 9000$, $97$ trong $100$ lần chạy cần băm lại, và trong cả $97$ lần đó, các khóa hoàn toàn không đặt được. Các lần chạy này thực hiện trung bình $18\,179.9$ lần đặt trước khi dừng.
+Phép thử `TestCuckooRuns` thực hiện các lần chạy này. Với $r = 11\,000$, đó là các lần chạy nêu sau @thm:hash-cuckoo, và mọi tập khóa đều đặt được. Với $r = 9000$, $97$ trong $100$ lần chạy cần băm lại, và trong cả $97$ lần đó, các khóa hoàn toàn không đặt được. Trên cả $100$ lần chạy với $r = 9000$, số lần đặt trung bình là $18\,179.9$.
 
 Với $r = 11\,000$ ta có $\varepsilon = 0.1$, và @thm:hash-cuckoo áp dụng được, tuy các hằng số của nó quá lớn. Với $r = 9000$ ta có $q = n/r = 1.11 > 1$, và định lý không nói gì. Đồ thị chim cu có bậc trung bình $2n/(2r) = 1.11 > 1$, và các đồ thị ngẫu nhiên như vậy thường có một thành phần lớn có nhiều cạnh hơn đỉnh. Theo @prop:hash-cuckoo-placeable, không thuật toán nào đặt được các khóa như vậy, nên việc băm lại không phải là lỗi của quy tắc chèn.
 :::
@@ -128,7 +128,7 @@ Bây giờ lấy $T \ne T'$. Nếu chúng chung hai khóa, $A_T \cap A_{T'}$ nó
 :::
 
 ::: solution exr:hash-bloom-exact
-Với $m = 2$, hai giá trị của khóa độc lập và phân phối đều trên hai bit. Chúng bằng nhau với xác suất $\frac{1}{2}$, và khi đó một bit là $1$; nếu không, cả hai bit là $1$. Một truy vấn trúng hai bit một với xác suất $(j/m)^2$ khi $j$ bit là $1$, nên
+Với $m = 2$, hai giá trị của khóa độc lập và phân phối đều trên hai bit. Chúng bằng nhau với xác suất $\frac{1}{2}$, và khi đó một bit là $1$; nếu không, cả hai bit là $1$. Một truy vấn trúng hai bit 1 với xác suất $(j/m)^2$ khi $j$ bit là $1$, nên
 $$ \rho = \frac{1}{2} \cdot \frac{1}{4} + \frac{1}{2} \cdot 1 = \frac{5}{8} . $$
 Tỷ lệ cổ điển dùng $p_0 = (\frac{1}{2})^2 = \frac{1}{4}$ và cho $(\frac{3}{4})^2 = \frac{9}{16} < \frac{5}{8}$. Với $m = 3$, hai giá trị bằng nhau với xác suất $\frac{1}{3}$, nên $\rho = \frac{1}{3} \cdot \frac{1}{9} + \frac{2}{3} \cdot \frac{4}{9} = \frac{1}{3}$. Tỷ lệ cổ điển là $(1 - \frac{4}{9})^2 = \frac{25}{81} < \frac{27}{81}$. Cả hai bất đẳng thức là ngặt, như phần 2 của @prop:hash-bloom-rate nói với $k \ge 2$. Phép thử `TestSolutions` kiểm tra chính xác các phân số này.
 :::

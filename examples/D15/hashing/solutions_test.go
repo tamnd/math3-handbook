@@ -12,6 +12,7 @@ func TestSolutions(t *testing.T) {
 	t.Logf("m=16 n=4 k=3: exact %.6f classical %.6f approximation %.6f", e, c, a)
 	near(t, "classical m=16", c, 0.1566, 5e-5)
 	near(t, "approx m=16", a, 0.1469, 5e-5)
+	near(t, "exact m=16", e, 0.1650, 5e-5)
 	// exr:hash-bloom-exact: small cases of the exact law
 	wantRat(t, "m=2 n=1 k=2", RateExact(2, 1, 2), 5, 8)
 	wantRat(t, "m=3 n=1 k=2", RateExact(3, 1, 2), 1, 3)
