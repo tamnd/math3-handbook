@@ -10,20 +10,6 @@ $$ \hat{\theta}_{\mathrm{anti}} = \frac{1}{m} \sum_{i=1}^{m} \frac{f(U_i) + f(1 
 
 with $U_1, \dots, U_m$ independent and uniform on $[0, 1]^d$. It uses $2m$ values of $f$. The point $1 - U_i$ is uniform too, so the estimator is unbiased. The two values in a pair are not independent, and this is the purpose: we want them to be negatively correlated.
 
-```go file=examples/C13/varred/varred.go region=antithetic
-x := make([]float64, d)
-y := make([]float64, d)
-s := 0.0
-for range pairs {
-    fill(x, r)
-    for j := range x {
-        y[j] = 1 - x[j]
-    }
-    s += (f(x) + f(y)) / 2
-}
-return s / float64(pairs)
-```
-
 ## Increasing functions are positively correlated
 
 We say that $f : \mathbb{R}^d \to \mathbb{R}$ is *nondecreasing in each coordinate* if $f(x) \le f(y)$ whenever $x_j \le y_j$ for all $j$. The next lemma is known as Harris's inequality.
@@ -52,7 +38,7 @@ Fubini's theorem (@thm:fub-fubini) for the bounded functions $fg$, $f$ and $g$ o
 $$ \mathbb{E}[f(U) g(U)] = \int H \, d\mu' \ge \int F G \, d\mu' \ge \int F \, d\mu' \int G \, d\mu' = \mathbb{E} f(U) \, \mathbb{E} g(U) . $$
 :::
 
-The lemma also holds when, for each $j$, both $f$ and $g$ are nonincreasing in $x_j$: replace $U_j$ by $-U_j$, which keeps the coordinates independent. It fails when $f$ and $g$ go in opposite directions in some coordinate. It also fails for dependent coordinates, and @exr:vred-dependent-harris gives an example. The functions must be Borel so that $f(U)$ is a random variable. In one variable a monotone function is Borel. In the plane, the set $\{x_1 + x_2 > 0\}$ together with any part of the line $x_1 + x_2 = 0$ has a nondecreasing indicator, so we keep the condition.
+The lemma also holds when, for each $j$, both $f$ and $g$ are nonincreasing in $x_j$: replace $U_j$ by $-U_j$, which keeps the coordinates independent. It fails for dependent coordinates, and @exr:vred-dependent-harris gives an example.
 
 ## The antithetic theorem
 
@@ -72,7 +58,7 @@ The coordinates of $U$ are independent and uniform on $[0, 1]$ by @prop:indep-pr
 The formula for the variance follows from @prop:jd-covariance-rules: the variance of $\frac{1}{2}(X + Y)$ is $\frac{1}{4}(\operatorname{Var} X + 2\operatorname{Cov}(X, Y) + \operatorname{Var} Y)$, with $\operatorname{Var} X = \operatorname{Var} Y = \sigma^2$.
 :::
 
-The bound $\sigma^2/2$ is the variance of the mean of two independent values. So for a monotone $f$, an antithetic pair is never worse than two independent points, and $m$ pairs are never worse than $2m$ crude points. The same proof works when $f$ is nonincreasing in some coordinates and nondecreasing in the others. For an $f$ that is not monotone, the pair can be worse, and @exr:vred-antithetic-worse doubles the variance.
+The bound $\sigma^2/2$ is the variance of the mean of two independent values. So for a monotone $f$, an antithetic pair is never worse than two independent points, and $m$ pairs are never worse than $2m$ crude points. For an $f$ that is not monotone, the pair can be worse, and @exr:vred-antithetic-worse doubles the variance.
 
 ## The gain falls with the dimension
 
@@ -80,16 +66,7 @@ Take the product $f(x) = \prod_{j=1}^{d} e^{x_j}/(e - 1)$ of @eq:mcin-exp-produc
 
 $$ \operatorname{Cov}(f(U), f(1 - U)) = \Big( \frac{e}{(e - 1)^2} \Big)^d - 1 = 0.920674^d - 1 . $$
 
-A pair costs two values of $f$, so its work-normalized variance is $2 \operatorname{Var} A = \sigma_d^2 + \operatorname{Cov}$. The program gives this table from these formulas.
-
-| $d$ | $\sigma_d^2$ | $\operatorname{Cov}(f(U), f(1 - U))$ | $\sigma_d^2 + \operatorname{Cov}$ | gain |
-| --- | --- | --- | --- | --- |
-| 1 | $0.0820$ | $-0.0793$ | $0.0027$ | $30.9$ |
-| 2 | $0.1707$ | $-0.1524$ | $0.0183$ | $9.32$ |
-| 5 | $0.4828$ | $-0.3385$ | $0.1443$ | $3.35$ |
-| 10 | $1.1988$ | $-0.5624$ | $0.6363$ | $1.88$ |
-
-The covariance can never fall below $-1$, but $\sigma_d^2$ grows without bound. So the correlation tends to 0, and the gain tends to 1 as $d$ grows. In one variable, $e^U$ and $e^{1 - U}$ are almost exact mirror images; in many variables, flipping all coordinates at once moves $f$ in a less predictable way. @fig:vred-antithetic shows the case $d = 1$.
+A pair costs two values of $f$, so its work-normalized variance is $2 \operatorname{Var} A = \sigma_d^2 + \operatorname{Cov}$. The gain over crude sampling is $30.9$ for $d = 1$, $3.35$ for $d = 5$ and $1.88$ for $d = 10$. The covariance can never fall below $-1$, but $\sigma_d^2$ grows without bound. So the correlation tends to 0, and the gain tends to 1 as $d$ grows. @fig:vred-antithetic shows the case $d = 1$.
 
 ::: figure fig:vred-antithetic {fig=c13-vred-antithetic width=0.5}
 Five antithetic pairs for $e^x$ on $[0, 1]$, from NumPy's generator with the seed 3400. Each pair $(u, e^u)$ and $(1 - u, e^{1 - u})$ is joined by a chord. The pair mean is the height of the midpoint of the chord, on the line $x = \frac{1}{2}$. All five midpoints lie close to the dashed line at height $e - 1$, while the single values spread from 1 to $e$.
@@ -99,5 +76,5 @@ Five antithetic pairs for $e^x$ on $[0, 1]$, from NumPy's generator with the see
 
 1. Let $f(x) = x^2$ on $[0, 1]$. Is $\operatorname{Cov}(f(U), f(1 - U))$ negative? Compute it.
 2. Where does the proof of the lemma use that $f$ and $g$ are bounded?
-3. In the table, about how many antithetic pairs give the same variance in $d = 5$ as 1000 crude values of $f$?
+3. For $d = 5$, about how many antithetic pairs give the same variance as 1000 crude values of $f$?
 :::

@@ -18,20 +18,6 @@ For a fixed $i$, the number $\tau_j(i)$ is uniform on $\{0, \dots, n - 1\}$ and 
 A Latin hypercube sample with $n = 8$ points in the square, from NumPy's generator with the seed 3700. Each of the 8 columns and each of the 8 rows holds exactly one point. The column and the row of the lowest point are shaded.
 :::
 
-```go file=examples/C13/varred/varred.go region=latin
-x := make([][]float64, n)
-for i := range x {
-    x[i] = make([]float64, d)
-}
-for j := 0; j < d; j++ {
-    perm := r.Perm(n)
-    for i := range n {
-        x[i][j] = (float64(perm[i]) + r.Float64()) / float64(n)
-    }
-}
-return x
-```
-
 ## Additive functions
 
 ::: proposition prop:vred-latin-additive (Latin hypercubes for additive functions) {lean="none: not in Mathlib"}

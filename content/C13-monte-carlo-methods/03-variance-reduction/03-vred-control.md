@@ -2,7 +2,7 @@
 title: Control variates
 ---
 
-Suppose we know the mean of a second function $h$ that moves with $f$. Then the error of the sample mean of $h$ is visible, and we can subtract a multiple of it from the estimate of $\theta$. In @sec:vred-opening this removed 98% of the variance of $e^U$.
+Suppose we know the mean of a second function $h$ that moves with $f$. Then the error of the sample mean of $h$ is visible, and we can subtract a multiple of it from the estimate of $\theta$.
 
 ::: definition def:vred-control-variate (Control variate) {lean="none: a definition of this chapter with no counterpart in Mathlib"}
 Let $X_1, \dots, X_n$ be independent with the law $\pi$, let $f, h \in L^2(\pi)$, and suppose that we know $\mu_h = \pi(h)$. Then $h$ is a **control variate** for $f$, and for each real $\beta$ the control estimator is
@@ -31,7 +31,7 @@ $$ \sigma^2 - 2\beta^{\top} c + \beta^{\top} \Sigma_h \beta = \sigma^2 - c^{\top
 The last term is $\ge 0$, with equality only at $\beta = \Sigma_h^{-1} c$. This is part 2. Part 1 is the case $m = 1$, where $\Sigma_h = \operatorname{Var} h$ and $c^2/(\sigma^2 \operatorname{Var} h) = \rho^2$.
 :::
 
-The number $R^2$ is the squared multiple correlation of $f$ with $h_1, \dots, h_m$, and @exr:vred-multiple-r2 shows that it is the largest squared correlation of $f$ with a linear combination of the controls. The coefficient $\beta^*$ is the slope of the least squares line of $f(X)$ on $h(X)$, taken over the whole law $\pi$. A good control is a cheap function with a known mean that is close to an affine function of $f$.
+The number $R^2$ is the squared multiple correlation of $f$ with $h_1, \dots, h_m$ (@exr:vred-multiple-r2).
 
 ## A call option
 
@@ -54,14 +54,6 @@ In practice $\operatorname{Cov}(f, h)$ is not known, and we estimate $\beta^*$ f
 $$ S_{fh} = \frac{1}{n} \sum_{i=1}^{n} (f_i - \bar{f})(h_i - \bar{h}) , \qquad S_{hh} = \frac{1}{n} \sum_{i=1}^{n} (h_i - \bar{h})^2 , $$
 
 and $\hat{\beta} = S_{fh}/S_{hh}$ when $S_{hh} > 0$, and $\hat{\beta} = 0$ otherwise. This is the least squares slope. The estimator $\hat{\theta}_{\hat{\beta}} = \bar{f} - \hat{\beta}(\bar{h} - \mu_h)$ is no longer unbiased, since $\hat{\beta}$ depends on $\bar{h}$. But it has the same variance as the best fixed $\beta$ in the limit.
-
-```go file=examples/C13/varred/varred.go region=control
-fbar, hbar, sfh, shh := moments(f, h, d, n, r)
-if shh > 0 {
-    beta = sfh / shh
-}
-return fbar - beta*(hbar-mh), beta
-```
 
 ::: theorem thm:vred-control-estimated (The estimated coefficient costs nothing in the limit) {lean="none: not in Mathlib; the strong law it uses is ProbabilityTheory.strong_law_ae"}
 Let $X_1, X_2, \dots$ be independent with the law $\pi$, let $\sigma^2 = \operatorname{Var} f(X_1) < \infty$, $\pi(h^2) < \infty$ and $\operatorname{Var} h(X_1) > 0$. Then $\hat{\beta} \to \beta^*$ almost surely, and
@@ -89,7 +81,7 @@ $$ \mathbb{P}(\lvert C_n B_n \rvert \ge \varepsilon) \le \mathbb{E}[1 - \varphi(
 
 The proof uses $\sigma^2 < \infty$ twice: for the central limit theorem of $A_n$, and for the integrability of $a_1 b_1$ in the strong law. It uses $\operatorname{Var} h > 0$ for the limit of $\hat{\beta}$; if $\operatorname{Var} h = 0$, then $h$ is constant almost surely and gives no information.
 
-For $m$ controls with an invertible $\Sigma_h$, let $\hat{\beta} = S_{hh}^{-1} S_{hf}$ with the sample covariance matrix $S_{hh}$ and the vector $S_{hf}$, and $\hat{\beta} = 0$ when $S_{hh}$ is singular. The same steps give $\hat{\beta} \to \Sigma_h^{-1} c$ almost surely and $\sqrt{n}(\hat{\theta}_{\hat{\beta}} - \theta) \Rightarrow N(0, (1 - R^2)\sigma^2)$. The only new points are these: the strong law for each entry of $S_{hh}$ and $S_{hf}$, the continuity of the matrix inverse at the invertible $\Sigma_h$, and the multivariate central limit theorem (@thm:lind-multivariate) for $\sqrt{n}\,\bar{b} \in \mathbb{R}^m$. We do not write out this case.
+For $m$ controls with an invertible $\Sigma_h$, let $\hat{\beta} = S_{hh}^{-1} S_{hf}$ with the sample covariance matrix $S_{hh}$, and $\hat{\beta} = 0$ when $S_{hh}$ is singular. Then $\sqrt{n}(\hat{\theta}_{\hat{\beta}} - \theta) \Rightarrow N(0, (1 - R^2)\sigma^2)$. We state this case without proof. Its proof follows the same steps, with the continuity of the matrix inverse at $\Sigma_h$ and the multivariate central limit theorem (@thm:lind-multivariate).
 
 ## The bias for small n
 
@@ -101,7 +93,7 @@ The theorem is a limit. For a small $n$ the estimated $\hat{\beta}$ adds a bias 
 | 100 | $10.3758 \pm 0.0040$ | $-0.075 \pm 0.004$ | $32.20 \pm 0.32$ |
 | 1000 | $10.4460 \pm 0.0013$ | $-0.0046 \pm 0.0013$ | $31.84 \pm 0.31$ |
 
-At $n = 10$ the bias is about 40% of the standard deviation $\sqrt{4.553} = 2.13$ of one estimate. The cause is that $\hat{\beta}$ from ten points is poor, and it is correlated with $\bar{h}$. At $n = 1000$ the bias is small and $n\operatorname{Var}$ is close to the limit 31.479. @sec:vred-compare proves a bias bound of order $1/n$ for a version of $\hat{\beta}$ with a floor.
+At $n = 10$ the bias is about 40% of the standard deviation $\sqrt{4.553} = 2.13$ of one estimate. At $n = 1000$ the bias is small and $n\operatorname{Var}$ is close to the limit 31.479. @sec:vred-compare proves a bias bound of order $1/n$ for a version of $\hat{\beta}$ with a floor.
 
 ::: check chk:vred-control
 

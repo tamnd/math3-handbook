@@ -30,13 +30,13 @@ The work-normalized variance $n \operatorname{Var}$ for the product @eq:mcin-exp
 
 The table and the figure show a pattern.
 
-1. In one variable, stratification wins by far. The call has a gain of almost 1900, since the error of one point per interval falls like $n^{-3/2}$ for smooth parts of $f$.
-2. In five variables, one point per cube still wins, but it needs $n = k^5$ points. The number of points must be a fifth power, such as 243 or 1024.
-3. Latin hypercube sampling works for any $n$. It removes the additive part, so its gain depends on how close $f$ is to an additive function. For the product the gain is close to that of the control.
-4. Antithetic pairs need no knowledge beyond monotonicity, and they never hurt a monotone $f$. Their gain falls fastest with $d$.
-5. A control needs a function with a known mean that follows $f$. When one is at hand, it is cheap, and it combines with the other methods.
+1. In one variable, stratification wins by far. For the call its gain is almost 1900.
+2. In five variables, one point per cube still wins, but $n$ must be a fifth power $k^5$.
+3. Latin hypercube sampling works for any $n$. Its gain depends on how close $f$ is to an additive function.
+4. Antithetic pairs need only monotonicity, but their gain falls fastest with $d$.
+5. A control needs a function with a known mean that follows $f$.
 
-To combine stratification with a control, apply the stratified estimator to $f - \beta(h - \mu_h)$ with a fixed $\beta$. By @eq:vred-stratified-variance its variance is $\sum_k p_k^2 \operatorname{Var}_k(f - \beta h)/n_k$, where $\operatorname{Var}_k$ is the variance under $\pi_k$. So the control now removes only the variation of $f$ inside the strata, and the best $\beta$ is a weighted mean of the slopes inside the strata. In the same way, a control or conditioning can be used with antithetic pairs or with a Latin hypercube.
+To combine stratification with a control, apply the stratified estimator to $f - \beta(h - \mu_h)$ with a fixed $\beta$. By @eq:vred-stratified-variance its variance is $\sum_k p_k^2 \operatorname{Var}_k(f - \beta h)/n_k$, where $\operatorname{Var}_k$ is the variance under $\pi_k$. So the control now acts only on the variation of $f$ inside the strata.
 
 ## The regression estimator
 
@@ -80,16 +80,7 @@ So the bias is at most $\sqrt{D/n}\sqrt{v/n} = \sqrt{Dv}/n$.
 
 The constant is crude, but the order is the point. The proof needs the floor in one place: on $\{S_{hh} \ge \tau\}$ it divides by $\tau$. Without the floor, $\hat{\beta}$ can be huge when $S_{hh}$ is close to 0, and its mean need not exist.
 
-*An example.* Let $n = 2$, $\pi$ uniform on $[0, 1]$, $f(u) = u$ and $h(u) = (u - \frac{1}{2})^3$. With $a = U_1 - \frac{1}{2}$ and $b = U_2 - \frac{1}{2}$, we get $S_{hh} = \frac{1}{4}(a^3 - b^3)^2$ and $S_{fh} = \frac{1}{4}(a - b)(a^3 - b^3)$. So, without the floor, $\hat{\beta} = (a - b)/(a^3 - b^3) = 1/(a^2 + ab + b^2)$ when $a \ne b$. Since $ab \le \frac{1}{2}(a^2 + b^2)$, we have $\hat{\beta} \ge \frac{2}{3}(a^2 + b^2)^{-1}$. On the set $A_m = \{2^{-m-1} < \max(\lvert a \rvert, \lvert b \rvert) \le 2^{-m}\}$, of area $3 \cdot 2^{-2m}$, we have $a^2 + b^2 \le 2 \cdot 2^{-2m}$. So $\mathbb{E}[\hat{\beta}\,\mathbf{1}_{A_m}] \ge \frac{2}{3} \cdot \frac{3}{2} = 1$ for each $m \ge 1$, and $\mathbb{E}\hat{\beta} = \infty$. If $h$ has an atom, then $S_{hh} = 0$ with positive probability, and $\hat{\beta}$ without a convention is not even defined.
-
-*Numbers.* For $f = e^x$, $h = x$, $v = \frac{1}{12}$ and $\tau = \frac{1}{24}$, the program ran $4 \cdot 10^6$ estimates for each $n$, with the seeds $(23, n)$.
-
-| $n$ | 2 | 4 | 8 | 16 | 32 |
-| --- | --- | --- | --- | --- | --- |
-| bias $\times 10^3$ | $-8.63 \pm 0.16$ | $-8.11 \pm 0.09$ | $-6.10 \pm 0.04$ | $-3.76 \pm 0.016$ | $-1.87 \pm 0.006$ |
-| $n \times$ bias | $-0.017$ | $-0.032$ | $-0.049$ | $-0.060$ | $-0.060$ |
-
-For small $n$ the floor is often active. On that event $\hat{\beta}\bar{b} = 0$, so it adds nothing to the bias $-\mathbb{E}[\hat{\beta}\bar{b}]$. From $n = 16$ on, $n \times$ bias is steady near $-0.06$, which fits the order $1/n$ of the proposition.
+*An example.* Let $n = 2$, $\pi$ uniform on $[0, 1]$, $f(u) = u$ and $h(u) = (u - \frac{1}{2})^3$. With $a = U_1 - \frac{1}{2}$ and $b = U_2 - \frac{1}{2}$, we get $S_{hh} = \frac{1}{4}(a^3 - b^3)^2$ and $S_{fh} = \frac{1}{4}(a - b)(a^3 - b^3)$. So, without the floor, $\hat{\beta} = (a - b)/(a^3 - b^3) = 1/(a^2 + ab + b^2)$ when $a \ne b$. Since $ab \le \frac{1}{2}(a^2 + b^2)$, we have $\hat{\beta} \ge \frac{2}{3}(a^2 + b^2)^{-1}$. On the set $A_m = \{2^{-m-1} < \max(\lvert a \rvert, \lvert b \rvert) \le 2^{-m}\}$, of area $3 \cdot 2^{-2m}$, we have $a^2 + b^2 \le 2 \cdot 2^{-2m}$. So $\mathbb{E}[\hat{\beta}\,\mathbf{1}_{A_m}] \ge \frac{2}{3} \cdot \frac{3}{2} = 1$ for each $m \ge 1$, and $\mathbb{E}\hat{\beta} = \infty$.
 
 ::: check chk:vred-compare
 

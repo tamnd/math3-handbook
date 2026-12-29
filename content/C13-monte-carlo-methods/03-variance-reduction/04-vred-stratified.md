@@ -16,21 +16,6 @@ Let $\mu_k = \pi_k(f)$ and $\sigma_k^2 = \pi_k((f - \mu_k)^2)$ be the mean and t
 
 $$ \operatorname{Var} \hat{\theta}_{\mathrm{str}} = \sum_{k=1}^{K} \frac{p_k^2 \sigma_k^2}{n_k} . $$ {#eq:vred-stratified-variance}
 
-The program in examples/C13/varred samples a stratum $[a, b)$ of $[0, 1]$ as $a + (b - a)U$:
-
-```go file=examples/C13/varred/varred.go region=stratified
-est := 0.0
-for k, nk := range alloc {
-    a, b := edges[k], edges[k+1]
-    s := 0.0
-    for range nk {
-        s += g(a + (b-a)*r.Float64())
-    }
-    est += (b - a) * s / float64(nk)
-}
-return est
-```
-
 ## Proportional allocation
 
 The plainest choice gives each stratum its share of the points.
@@ -76,8 +61,6 @@ So proportional allocation removes the variance between the strata, and Neyman a
 ## Two examples
 
 *A step.* Let $f = \mathbf{1}\{x > 3/4\}$ on $[0, 1]$, with the strata $[0, \frac{1}{2})$ and $[\frac{1}{2}, 1]$. Then $\theta = \frac{1}{4}$ and $\sigma^2 = \frac{3}{16}$. In the first stratum $f = 0$, so $\sigma_1 = 0$. In the second, $f$ is the indicator of half of the stratum, so $\sigma_2^2 = \frac{1}{4}$. With $n$ points, the variance times $n$ is $\frac{3}{16}$ for crude sampling, $\frac{1}{2} \cdot \frac{1}{4} = \frac{1}{8}$ for proportional allocation, and $(\frac{1}{2} \cdot \frac{1}{2})^2 = \frac{1}{16}$ for Neyman allocation. Neyman allocation puts all the points in the second stratum. With $n = 100$ split as 1 and 99, @eq:vred-stratified-variance gives $\frac{1}{4} \cdot \frac{1}{4}/99 = 0.000631$. The program ran $10^5$ estimates with the seed $(7, 1)$, and their sample variance was $0.0006315 \pm 0.0000028$.
-
-*The exponential with four strata.* For $e^x$ and the four quarters of $[0, 1]$, the program finds $\sigma_k = 0.0819$, $0.1052$, $0.1351$ and $0.1735$. Then $n \operatorname{Var}$ is $0.016535$ for proportional allocation and $0.015362$ for Neyman allocation, a further gain of only $1.076$. For $n = 100$ the Neyman allocation, rounded by the largest remainders, is $17$, $21$, $27$ and $35$. Both are far below the crude value $\sigma^2 = 0.242036$, so here the choice of strata matters more than the allocation.
 
 Neyman allocation needs the $\sigma_k$, which are rarely known. A small pilot run can estimate them, and @exr:vred-pilot asks what this costs. If the strata are assigned only after sampling, we get post-stratification, the subject of @exr:vred-post-stratification.
 

@@ -8,31 +8,7 @@ Let $k \ge 1$ and $n = k^d$. For $c \in \{0, 1, \dots, k - 1\}^d$, let $C_c = \p
 
 $$ \hat{\theta}_{\mathrm{cube}} = \frac{1}{n} \sum_{c} f(U_c) . $$
 
-It is the stratified estimator of @def:vred-stratified-estimator with the $n$ cubes as strata, $p_c = 1/n$ and one point in each. The program draws the points cube by cube, and it counts through the cubes like an odometer in base $k$.
-
-```go file=examples/C13/varred/varred.go region=cube
-idx := make([]int, d)
-x := make([]float64, d)
-n := 1
-for range d {
-    n *= k
-}
-s := 0.0
-for range n {
-    for j := range x {
-        x[j] = (float64(idx[j]) + r.Float64()) / float64(k)
-    }
-    s += f(x)
-    for j := 0; j < d; j++ { // the next cube, as an odometer in base k
-        idx[j]++
-        if idx[j] < k {
-            break
-        }
-        idx[j] = 0
-    }
-}
-return s / float64(n)
-```
+It is the stratified estimator of @def:vred-stratified-estimator with the $n$ cubes as strata, $p_c = 1/n$ and one point in each.
 
 ::: theorem thm:vred-stratified-lipschitz (One point per cube for Lipschitz functions) {lean="none: not in Mathlib"}
 Let $f : [0, 1]^d \to \mathbb{R}$ satisfy $\lvert f(x) - f(y) \rvert \le L \lvert x - y \rvert$ for the Euclidean norm, and let $n = k^d$. Then $\hat{\theta}_{\mathrm{cube}}$ is unbiased, and
@@ -58,7 +34,7 @@ $$ \operatorname{Var} \hat{\theta}_{\mathrm{cube}} \le \frac{1}{n^2} \cdot n \cd
 Take the square root, and use $\sqrt{12} > 2$.
 :::
 
-The rate has two parts. The factor $n^{-1/2}$ comes from the $n$ independent terms, as in crude Monte Carlo. The extra factor $n^{-1/d} = 1/k$ comes from the size of the cubes. In one variable the rate is $n^{-3/2}$. In high dimension the extra factor is close to 1, and the method needs $n = k^d$ points, which grows fast with $d$. @fig:vred-strata compares a stratified sample with a crude one.
+The factor $n^{-1/2}$ comes from the $n$ independent terms, and the extra factor $n^{-1/d} = 1/k$ from the size of the cubes. In high dimension the extra factor is close to 1, and $n = k^d$ grows fast with $d$. @fig:vred-strata compares a stratified sample with a crude one.
 
 ::: figure fig:vred-strata {fig=c13-vred-strata width=0.85}
 (a) One uniform point in each square of an $8 \times 8$ grid, from NumPy's generator with the seed 3600. (b) Sixty-four independent uniform points with the seed 3601, on the same grid. In (b), 23 of the 64 squares are empty, and the fullest square holds four points. The mean number of empty squares for 64 crude points is $64(63/64)^{64} = 23.4$.
@@ -78,12 +54,12 @@ This is the upper bound that @sec:mcin-randomized announced. For the lower bound
 
 Take $d = 2$ and $f(x) = x_1 + x_2$. Its Euclidean Lipschitz constant is $L = \sqrt{2}$, so the theorem gives the bound $2 n^{-1}/\sqrt{12}$. The exact error is smaller. Each $f(U_c)$ has the variance $\frac{2}{12k^2}$, so the root mean square error is $1/(\sqrt{6} \, n)$. The crude error is $1/\sqrt{6n}$, since $\operatorname{Var} f = \frac{1}{6}$. The program ran $10^5$ estimates for each $k$, with the seeds $(9, k)$.
 
-| $k$ | $n$ | exact error | simulated error | bound $L\sqrt{d}\,n^{-1/2-1/d}/\sqrt{12}$ | crude error |
-| --- | --- | --- | --- | --- | --- |
-| 2 | 4 | $1.021 \cdot 10^{-1}$ | $(1.024 \pm 0.002) \cdot 10^{-1}$ | $1.443 \cdot 10^{-1}$ | $2.041 \cdot 10^{-1}$ |
-| 4 | 16 | $2.552 \cdot 10^{-2}$ | $(2.545 \pm 0.006) \cdot 10^{-2}$ | $3.608 \cdot 10^{-2}$ | $1.021 \cdot 10^{-1}$ |
-| 8 | 64 | $6.379 \cdot 10^{-3}$ | $(6.389 \pm 0.014) \cdot 10^{-3}$ | $9.021 \cdot 10^{-3}$ | $5.103 \cdot 10^{-2}$ |
-| 16 | 256 | $1.595 \cdot 10^{-3}$ | $(1.591 \pm 0.003) \cdot 10^{-3}$ | $2.255 \cdot 10^{-3}$ | $2.552 \cdot 10^{-2}$ |
+| $k$ | $n$ | exact error | simulated error | crude error |
+| --- | --- | --- | --- | --- |
+| 2 | 4 | $1.021 \cdot 10^{-1}$ | $(1.024 \pm 0.002) \cdot 10^{-1}$ | $2.041 \cdot 10^{-1}$ |
+| 4 | 16 | $2.552 \cdot 10^{-2}$ | $(2.545 \pm 0.006) \cdot 10^{-2}$ | $1.021 \cdot 10^{-1}$ |
+| 8 | 64 | $6.379 \cdot 10^{-3}$ | $(6.389 \pm 0.014) \cdot 10^{-3}$ | $5.103 \cdot 10^{-2}$ |
+| 16 | 256 | $1.595 \cdot 10^{-3}$ | $(1.591 \pm 0.003) \cdot 10^{-3}$ | $2.552 \cdot 10^{-2}$ |
 
 The bound is too large by the factor $\sqrt{2}$, because the bound $\lvert x - m \rvert^2$ ignores that $f$ changes only along the diagonal. The order is right: the error falls by 4 when $k$ doubles, while the crude error falls by 2. @exr:vred-cube-sharp shows for $f(x) = x_1$ that the order $n^{-1/2 - 1/d}$ cannot be improved for this estimator.
 

@@ -10,7 +10,7 @@ This section has two methods that use the structure of the model rather than the
 Let $Y \in L^2$ with $\theta = \mathbb{E} Y$, and let $W$ be a random element such that $\mathbb{E}[Y \mid W] = \psi(W)$ for a Borel function $\psi$ that we can compute. Let $W_1, \dots, W_n$ be independent copies of $W$. The estimator $\frac{1}{n} \sum_{i=1}^{n} \psi(W_i)$ is **conditional Monte Carlo**.
 :::
 
-The estimator is unbiased, since $\mathbb{E}\psi(W) = \mathbb{E}\,\mathbb{E}[Y \mid W] = \theta$ by the tower rule (@thm:cexp-properties). It never has a larger variance than the crude estimator of $\mathbb{E} Y$.
+The estimator is unbiased, since $\mathbb{E}\psi(W) = \mathbb{E}\,\mathbb{E}[Y \mid W] = \theta$ by the tower rule (@thm:cexp-properties).
 
 ::: proposition prop:vred-conditional (Conditioning reduces the variance) {lean="none: Mathlib has the conditional expectation MeasureTheory.condExp, but not this inequality by name"}
 Let $Y \in L^2$ and let $\mathcal{G}$ be a sub-σ-algebra. Then
@@ -29,11 +29,6 @@ This is the law of total variance in the general form. P1 proves it in the discr
 $$ \psi(x) = \mathbb{P}(Y' > t - x) = \min\big(1, e^{-(t - x)}\big) . $$
 
 To see that $\mathbb{E}[\mathbf{1}\{X + Y' > t\} \mid X] = \psi(X)$, let $B$ be a Borel set. By @prop:indep-product-law the pair has the product law, and Fubini's theorem (@thm:fub-fubini) gives $\mathbb{E}[\mathbf{1}\{X + Y' > t\}\mathbf{1}_B(X)] = \int_B \psi(x)\,\mathbb{P}_X(dx) = \mathbb{E}[\psi(X)\mathbf{1}_B(X)]$. This is the defining property of the conditional expectation given $X$.
-
-```go file=examples/C13/varred/varred.go region=conditional
-x := r.ExpFloat64()
-return math.Min(1, math.Exp(-(t - x)))
-```
 
 The variance of $\psi(X)$ is $\mathbb{E}\psi(X)^2 - p^2 = 2e^{-t} - e^{-2t} - p^2$, and the crude variance is $p(1 - p)$. For $t = 5$, $p = 0.040428$, the crude variance is $0.038793$, and the conditional variance is $0.011796$, a gain of 3.29. The program ran $10^6$ conditional estimates with the seed $(13, 5)$, with the mean $0.04045 \pm 0.00011$ and the sample variance $0.01182 \pm 0.00009$. For $t = 10$ the gain is 5.51. Conditioning helps more for rarer events here, but it does not fix the cost of rare events; Chapter 4 does that.
 
@@ -55,7 +50,7 @@ $$ \operatorname{Var}(f(U) - g(U)) \le \operatorname{Var}(f(U) - g(U')) = \opera
 By @prop:jd-covariance-rules, $\operatorname{Var}(f(U) - g(U)) = \operatorname{Var} f(U) + \operatorname{Var} g(U) - 2\operatorname{Cov}(f(U), g(U))$. For bounded $f$ and $g$, extended to $\mathbb{R}^d$ as in the proof of @thm:vred-antithetic-monotone, @lem:vred-monotone-correlation gives $\operatorname{Cov}(f(U), g(U)) \ge 0$. For square-integrable $f$ and $g$, the truncations $f_M$ and $g_M$ have a nonnegative covariance and converge in $L^2$, so the limit is $\ge 0$ too. For independent $U$ and $U'$ the covariance of $f(U)$ and $g(U')$ is 0, and $g(U')$ has the law of $g(U)$.
 :::
 
-The same holds when $f$ and $g$ are both nonincreasing in some coordinates. The condition is that they move in the same direction. In practice, common random numbers help whenever $f$ and $g$ respond in the same way to the inputs, but the proposition needs the monotone structure.
+The same holds when $f$ and $g$ are both nonincreasing in some coordinates. The condition is that they move in the same direction.
 
 *Two calls.* Let $f$ and $g$ be the discounted payoffs of the calls of @sec:vred-control with the strikes $K = 100$ and $K = 105$, as functions of $u$ through $Z = \Phi^{-1}(u)$. Both are nondecreasing in $u$. The program computes, by Simpson's rule,
 
