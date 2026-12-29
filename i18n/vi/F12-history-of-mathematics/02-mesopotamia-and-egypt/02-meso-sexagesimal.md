@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Những người chép thời Babylon cổ viết các chữ số từ 1 đến 59 bằng hai dấu: một nêm đứng cho hàng đơn vị và một móc góc cho hàng chục [@hoyrup2017, p. 14]. Một số là một dãy các chữ số như vậy, và mỗi hàng có giá trị gấp sáu mươi lần hàng ở bên phải nó.
+Những người chép thời Babylon cổ viết các chữ số từ 1 đến 59 bằng hai dấu: một nêm đứng cho hàng đơn vị và một móc góc cho hàng chục [@hoyrup2017, p. 14]. Một số là một dãy các chữ số như vậy, và mỗi vị trí có giá trị gấp sáu mươi lần vị trí ở bên phải nó.
 
 ::: definition def:meso-sexagesimal (Cách ghi số theo vị trí cơ số 60) {lean="none: a way of writing numbers, not a statement"}
-Trong **cách ghi số theo vị trí cơ số 60**, ta viết $d_k, \dots, d_0; e_1, \dots, e_m$, với các chữ số là những số nguyên từ 0 đến 59, để chỉ số $\sum_{i=0}^{k} d_i 60^i + \sum_{j=1}^{m} e_j 60^{-j}$. Dấu chấm phẩy đứng sau hàng đơn vị, và dấu phẩy ngăn cách các hàng.
+Trong **cách ghi số theo vị trí cơ số 60**, ta viết $d_k, \dots, d_0; e_1, \dots, e_m$, với các chữ số là những số nguyên từ 0 đến 59, để chỉ số $\sum_{i=0}^{k} d_i 60^i + \sum_{j=1}^{m} e_j 60^{-j}$. Dấu chấm phẩy đứng sau vị trí hàng đơn vị, và dấu phẩy ngăn cách các vị trí.
 :::
 
 Vậy $1;24,51,10 = 1 + 24/60 + 51/60^2 + 10/60^3$ và $14,30 = 870$. Dấu chấm phẩy và các dấu phẩy là của chúng tôi. Một tấm đất sét không cho thấy chỗ kết thúc của phần nguyên, nên các chữ số 45 có thể có nghĩa là $45$, $45/60$ hoặc $45 \cdot 60$ [@hoyrup2017, p. 14]. Robson nói thêm rằng hệ này không thể biểu thị bất kỳ loại số không nào [@robson2001, p. 174]. Khi chép các chữ số mà không quyết định độ lớn của chúng, chúng tôi ngăn cách chúng bằng dấu cách, như trong 1 24 51 10. Høyrup viết 45′ cho $45/60$ và 14‵30 cho $14 \cdot 60 + 30$ (p. 14).
@@ -22,10 +22,10 @@ Với những người chép, phép chia không phải là một phép toán ri�
 Một số nguyên dương $n$ là một **số chính quy (cơ số 60)** nếu các ước nguyên tố duy nhất của nó là 2, 3 và 5, tức là $n = 2^a 3^b 5^c$ với các số nguyên $a, b, c \ge 0$.
 :::
 
-@fig:meso-reciprocals cho thấy các số chính quy đến 60 cùng với số hàng của số nghịch đảo của chúng, mà định lý tiếp theo cho ta.
+@fig:meso-reciprocals cho thấy các số chính quy đến 60 cùng với số vị trí của số nghịch đảo của chúng, mà định lý tiếp theo cho ta.
 
 ::: theorem thm:meso-regular (Số nghịch đảo hữu hạn trong cơ số 60) {lean="none: a short fact of elementary number theory"}
-Cho $n \ge 1$ là một số nguyên. Số $1/n$ có khai triển cơ số 60 hữu hạn khi và chỉ khi $n$ chính quy. Nếu $n = 2^a 3^b 5^c$, thì số hàng ít nhất sau dấu chấm phẩy là
+Cho $n \ge 1$ là một số nguyên. Số $1/n$ có khai triển cơ số 60 hữu hạn khi và chỉ khi $n$ chính quy. Nếu $n = 2^a 3^b 5^c$, thì số vị trí ít nhất sau dấu chấm phẩy là
 $$ k = \max\left( \lceil a/2 \rceil, b, c \right). $$ {#eq:meso-places}
 :::
 
@@ -36,7 +36,7 @@ Bây giờ $60^j = 2^{2j} 3^j 5^j$. Cho một số nguyên tố $p$ khác 2, 3 v
 :::
 
 ::: figure fig:meso-reciprocals {fig=f12-meso-reciprocals width=0.95}
-26 số chính quy từ 1 đến 60. Chiều cao của mỗi cột là số hàng của số nghịch đảo, theo @eq:meso-places. Các chỗ trống là những số có một ước nguyên tố khác.
+26 số chính quy từ 1 đến 60. Chiều cao của mỗi cột là số vị trí của số nghịch đảo, theo @eq:meso-places. Các chỗ trống là những số có một ước nguyên tố khác.
 :::
 
 Vậy có 26 số chính quy từ 1 đến 60, nhưng một bảng bắt đầu từ 2 chỉ có 25 số trong chúng tính đến 60.
@@ -50,12 +50,12 @@ Theo @thm:meso-regular, $1/7$ không có khai triển hữu hạn. Chu kỳ đ�
 Một số chính quy không có trong bảng thì tách được thành các thừa số có trong bảng, và $1/(uv) = (1/u)(1/v)$. Robson mô tả kỹ thuật này từ tấm đất sét Str 366 ở Uruk [@robson2001, pp. 193-194].
 
 ::: example ex:meso-factors (Số nghịch đảo của 2 05)
-Ta muốn tìm $1/2\,05$, trong đó $2\,05 = 125$. Bảng cho $1/5 = 0;12$. Khi đó $2\,05 \cdot 0;12 = 25$, và bảng cho $1/25 = 0;2,24$. Vậy $1/2\,05 = 0;12 \cdot 0;2,24 = 1728/60^3 = 0;0,28,48$, vì $1728 = 28 \cdot 60 + 48$. Phép thử lại là một tích các số nguyên: $2\,05 \cdot 28\,48 = 125 \cdot 1728 = 1\,00\,00\,00$. Ba hàng phù hợp với @eq:meso-places cho $125 = 5^3$.
+Ta muốn tìm $1/2\,05$, trong đó $2\,05 = 125$. Bảng cho $1/5 = 0;12$. Khi đó $2\,05 \cdot 0;12 = 25$, và bảng cho $1/25 = 0;2,24$. Vậy $1/2\,05 = 0;12 \cdot 0;2,24 = 1728/60^3 = 0;0,28,48$, vì $1728 = 28 \cdot 60 + 48$. Phép thử lại là một tích các số nguyên: $2\,05 \cdot 28\,48 = 125 \cdot 1728 = 1\,00\,00\,00$. Ba vị trí phù hợp với @eq:meso-places cho $125 = 5^3$.
 :::
 
 ::: check chk:meso-sexagesimal
 
 1. Viết $1;30$ và $0;0,30$ dưới dạng phân số. Vì sao các chữ số 1 30 trên một tấm đất sét có thể chỉ số nào trong hai số đó cũng được?
-2. Dùng @eq:meso-places để tìm số hàng của $1/45$, rồi tìm $1/45$.
+2. Dùng @eq:meso-places để tìm số vị trí của $1/45$, rồi tìm $1/45$.
 3. Tìm $1/1\,04$ bằng thừa số, với $1\,04 = 4 \cdot 16$.
 :::
