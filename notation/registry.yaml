@@ -1784,6 +1784,8 @@ symbols:
         meaning: the height of the moving pivot of a pendulum
       - scope: P4/07-renewal-theory
         meaning: the given function of a renewal equation
+      - scope: C13/01-monte-carlo-integration
+        meaning: 'the normal quantile $\Phi^{-1}(1 - a/2)$ of an interval with the level $1 - a$'
   - latex: 'z_p'
     meaning: the pth percentile of the standard normal curve
     concept: normal-percentile
@@ -6184,6 +6186,9 @@ symbols:
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
     volume: D11
+    local:
+      - scope: C13/01-monte-carlo-integration
+        meaning: 'the square integrable functions on $[0, 1]^d$ with variance at most 1'
   # D11 Olympiad Combinatorics, Chapter 12
   - latex: '\operatorname{mex} .'
     meaning: the least natural number that is not in a finite set S of natural numbers, as mex S
@@ -7413,6 +7418,9 @@ symbols:
         concept: displacement-energy
       - scope: A15/11-cfsg-classification
         meaning: 'the largest rank of an elementary abelian p-group, for an odd prime p, in a 2-local subgroup of G, as e(G)'
+      - scope: C13/01-monte-carlo-integration
+        meaning: 'the worst-case error of a quadrature rule $Q$ on a class $F$, as e(Q, F)'
+        concept: worst-case-quadrature-error
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -8089,6 +8097,8 @@ symbols:
         meaning: 'the market price of risk (\mu - r)/\sigma'
       - scope: N23/07-hypergeometric-functions
         meaning: 'the operator z d/dz'
+      - scope: C13
+        meaning: 'the integral $\pi(f)$ of a function $f$ under the target law $\pi$'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -13559,6 +13569,8 @@ symbols:
         concept: defining-function-boundary
       - scope: D15/03-randomized-hashing
         meaning: 'the probability that a query for a fixed y \notin S gets the answer "yes"'
+      - scope: C13/01-monte-carlo-integration
+        meaning: 'the third absolute central moment $\mathbb{E} \lvert f(X) - \theta \rvert^3$'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -23454,19 +23466,12 @@ symbols:
   - latex: 'F_d'
     meaning: 'the functions on $[0, 1]^d$ with the Lipschitz constant 1 for the sup norm'
     volume: C13
-  - latex: 'e(Q, F)'
-    meaning: 'the worst-case error of a quadrature rule $Q$ on a class $F$'
-    concept: worst-case-quadrature-error
-    volume: C13
   - latex: 'c_d'
     meaning: 'the constant $2^{-3-1/d}/(d + 1)$ of the lower bound for deterministic rules'
     volume: C13
   - latex: 'e_{\mathrm{ran}}(Q, F)'
     meaning: 'the worst-case root mean square error of a randomized rule $Q$ on a class $F$'
     concept: randomized-quadrature-rule
-    volume: C13
-  - latex: 'G_d'
-    meaning: 'the square integrable functions on $[0, 1]^d$ with variance at most 1'
     volume: C13
   - latex: 'C_\varepsilon'
     meaning: 'the sample size $z^2 \sigma^2/\varepsilon^2$ that a known $\sigma$ would give'

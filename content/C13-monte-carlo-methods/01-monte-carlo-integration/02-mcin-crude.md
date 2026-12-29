@@ -5,7 +5,7 @@ title: The crude estimator
 In @sec:mcin-opening the target was an area or an integral over a cube. Every such problem has the same form: a mean of a function under a law that we can sample.
 
 ::: definition def:mcin-integration-problem (Integration problem and crude estimator) {lean="none: the integral is MeasureTheory.integral; Mathlib has no name for the estimator"}
-Let $\pi$ be a probability measure on a measurable space $(E, \mathcal{E})$, and let $f \colon E \to \mathbb{R}$ be measurable with $\pi(\lvert f \rvert) < \infty$. The **integration problem** asks for
+Let $\pi$ be a probability measure on a measurable space $(E, \mathcal{E})$, and let $f \colon E \to \mathbb{R}$ be measurable with $\pi(\lvert f \rvert) < \infty$. The integration problem asks for
 
 $$ \theta = \pi(f) = \int_E f \, d\pi . $$
 

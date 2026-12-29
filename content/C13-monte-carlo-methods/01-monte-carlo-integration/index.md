@@ -16,7 +16,8 @@ After this chapter you can:
 - build the interval $\hat{\theta}_n \pm z s_n/\sqrt{n}$, prove that its coverage tends to $1 - a$, and bound the error of the coverage by the theorem of Berry and Esseen;
 - choose $n$ for a given error and confidence by Chebyshev's and Hoeffding's inequalities, and prove the bound of the median of means;
 - compare two estimators by their work-normalized variance, and find the cost of a rare event;
-- prove that every deterministic rule with $n$ nodes has an error of at least $c_d n^{-1/d}$ on the Lipschitz functions of $d$ variables, and that every linear random rule has an error of at least $n^{-1/2}$ on the functions of variance at most 1;
+- prove that every deterministic rule with $n$ nodes has an error of at least $c_d n^{-1/d}$ on the Lipschitz functions of $d$ variables;
+- prove that every linear random rule has an error of at least $n^{-1/2}$ on the functions of variance at most 1;
 - use a sequential stopping rule, and say why a small first sample makes it fail.
 
 ## Prerequisites

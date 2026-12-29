@@ -2,7 +2,7 @@
 title: Bounds for a fixed n
 ---
 
-The interval of @sec:mcin-clt is a limit statement. Sometimes we need a guarantee for the $n$ that we actually use: "with $n$ samples, the error is at most $\varepsilon$ with probability at least $1 - \delta$". This section gives three such bounds and compares their costs.
+The interval of @sec:mcin-clt is a limit statement. Sometimes we need a guarantee for the $n$ that we use: "with $n$ samples, the error is at most $\varepsilon$ with probability at least $1 - \delta$". This section gives three such bounds and compares their costs.
 
 ## Chebyshev and Hoeffding
 
@@ -62,7 +62,7 @@ The Student law $t_3$ has the mean 0, the variance 3, and an infinite third mome
 One sample of $n = 1000$ values of the Student law $t_3$, in $k = 40$ groups of $m = 25$. Each dot is a group mean, at the height of its group number. The vertical line is the median of the 40 means, the dashed line is the true mean 0, and the band is $\pm 2\sigma/\sqrt{m} = \pm 0.6928$. The group means scatter, but the median stays near 0.
 :::
 
-The program ran $10^5$ such samples with the seeds $(55, r)$. The plain mean missed by more than $r$ in 2 runs, and the median of means in none. The plain mean was in fact better in the bulk: its error had the quantiles $0.090$, $0.144$ and $0.197$ at the levels $0.9$, $0.99$ and $0.999$, against $0.103$, $0.162$ and $0.204$ for the median of means. The gain of the median of means is the guarantee, which holds for every law with the variance $\sigma^2$. For $t_3$ the plain mean behaves better than its guarantee, because the central limit theorem already acts at $n = 1000$.
+The program ran $10^5$ such samples with the seeds $(55, r)$. The plain mean missed by more than $r$ in 2 runs, and the median of means in none. The plain mean was in fact better in the bulk. Its error had the quantiles $0.090$, $0.144$ and $0.197$ at the levels $0.9$, $0.99$ and $0.999$. For the median of means they were $0.103$, $0.162$ and $0.204$. The gain of the median of means is the guarantee, which holds for every law with the variance $\sigma^2$. For $t_3$ the plain mean behaves better than its guarantee, because the central limit theorem already acts at $n = 1000$.
 
 ::: check chk:mcin-nonasymptotic
 

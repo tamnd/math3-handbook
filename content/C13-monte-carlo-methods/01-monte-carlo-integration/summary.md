@@ -16,7 +16,7 @@ title: Summary
 | --- | --- | --- |
 | $\theta = \pi(f)$ | the integral of $f$ under the law $\pi$ | @sec:mcin-crude |
 | $\hat{\theta}_n$ | the crude estimator from $n$ samples | @sec:mcin-crude |
-| $\sigma^2$ | the variance of $f$ under $\pi$ | @sec:mcin-crude |
+| $\sigma$ | the standard deviation of $f$ under $\pi$, the square root of its variance | @sec:mcin-crude |
 | $s_n^2$ | the sample variance of $f(X_1), \dots, f(X_n)$ | @sec:mcin-clt |
 | $z$ | the normal quantile $\Phi^{-1}(1 - a/2)$ | @sec:mcin-clt |
 | $\rho$ | the third absolute central moment of $f$ | @sec:mcin-clt |

@@ -104,7 +104,7 @@ $\int_0^1 x^{-a} \, dx = 1/(1 - a)$ for $a < 1$, and $\int_0^1 x^{-2a} \, dx = \
 
 $$ \mathbb{P}\big(\max_{i \le n} f(X_i) > n^a\big) = 1 - (1 - 1/n)^n \to 1 - e^{-1} . $$
 
-So with a probability near $0.63$ one value exceeds $n^a$, and this value alone moves the mean by more than $n^{a-1}$. For $a = 3/4$ this is $n^{-1/4}$, the rate of the table in @sec:mcin-crude.
+So with a probability near $0.63$ one value exceeds $n^a$, and this one value moves the mean by more than $n^{a-1}$. For $a = 3/4$ this is $n^{-1/4}$, the rate of the table in @sec:mcin-crude.
 :::
 
 ::: solution exr:mcin-mom-levels
