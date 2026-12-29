@@ -29,7 +29,7 @@ Let $P : X \to \mathcal{U}_i$, $Y : \mathcal{U}_i$ and $p : x = x'$ in $X$. Put 
 
 1. For $\varphi : R(x)$ and $\psi : R(x')$ there is an equivalence
 $$ L_p : \bigl(\varphi =^R_p \psi\bigr) \simeq \prod_{u : P(x)} \varphi(u) = \psi(\mathrm{transport}^P(p, u)). $$
-2. Let $s : \prod_{z : X} R(z)$ and $h : Y \to Z$, and put $h \circ s := \lambda z.\, h \circ s(z)$. For $u : P(x)$ there is a path
+2. Let $s : \prod_{z : X} R(z)$, $Z : \mathcal{U}_i$ and $h : Y \to Z$, and put $h \circ s := \lambda z.\, h \circ s(z)$. For $u : P(x)$ there is a path
 $$ L_p(\mathrm{apd}_{h \circ s}(p))(u) = \mathrm{ap}_h\bigl(L_p(\mathrm{apd}_s(p))(u)\bigr). $$
 
 Part 1 uses function extensionality.
@@ -72,6 +72,34 @@ For $t : T \to Y$ we have $s_{h \circ t} \equiv h \circ s_t$, so again the first
 Both $T$ and $Q$ lie in $\mathcal{U}_i$. So @cor:hits-yoneda-data gives $T \simeq Q$. Univalence entered only through $\mathrm{ua}(e_a)$ and @lem:uafe-transport-ua.
 :::
 
+A coequalizer is a pushout, so the theorem applies to it. The next corollary writes the result in terms of $\iota$ and $\kappa$ of @def:hits-coequalizer.
+
+::: corollary cor:hits-flattening-coequalizer (Flattening for a coequalizer) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
+Let $f, g : E \to A$ be maps between types of $\mathcal{U}_i$. Let $P_A : A \to \mathcal{U}_i$, and let $e_x : P_A(f(x)) \simeq P_A(g(x))$ for each $x : E$. Then there is a family $P : \mathrm{coeq}(f, g) \to \mathcal{U}_i$ with $P(\iota(a)) \equiv P_A(a)$ and a path $\mathrm{ap}_P(\kappa(x)) = \mathrm{ua}(e_x)$ for each $x$. Its total space is equivalent to $\mathrm{coeq}(\hat f, \hat g)$ for the two maps
+$$ \hat f, \hat g : \sum_{x : E} P_A(f(x)) \to \sum_{a : A} P_A(a), $$
+with $\hat f((x, u)) := (f(x), u)$ and $\hat g((x, u)) := (g(x), e_x(u))$. The proof uses the univalence axiom for $\mathcal{U}_i$, and function extensionality.
+:::
+
+::: proof
+Apply the construction above to the span of @def:hits-coequalizer. Take $P_B := P_A$ and $P_C(x) := P_A(g(x))$. Over $\mathrm{inl}(x)$ take the equivalence $e_x$, and over $\mathrm{inr}(x)$ take the identity of $P_A(g(x))$. This gives $P$ with $P(\iota(a)) \equiv P_A(a)$. Parts 1 and 2 of @prop:pths-ap-laws and $\beta'_{\sqcup}$ give
+$$ \mathrm{ap}_P(\kappa(x)) = \mathrm{ua}(e_x) \bullet \mathrm{ua}(\mathrm{id})^{-1} = \mathrm{ua}(e_x). $$
+The second path uses $\mathrm{ua}(\mathrm{id}) = \mathrm{refl}$, part 1 of @prop:uafe-ua-laws. Let $T$ be the total space of $P$ and $Q$ the pushout of the total span. The theorem gives $T \simeq Q$, and steps 2 and 4 of its proof give natural equivalences $\alpha'_Y : (Q \to Y) \simeq D(Y)$.
+
+By @cor:uafe-universal-dependent, the component $w$ of a triple in $D(Y)$ is a pair of families. So $D(Y)$ is equivalent to the type of $(h, k, w_l, w_r)$ with $h : \prod_a (P_A(a) \to Y)$, $k : \prod_x (P_A(g(x)) \to Y)$ and paths
+$$ w_l(x)(u) : h(f(x))(u) = k(x)(e_x(u)), \qquad w_r(x)(v) : h(g(x))(v) = k(x)(v). $$
+Let $D_0(Y)$ be the type of pairs $(h, w_0)$ with $w_0(x)(u) : h(f(x))(u) = h(g(x))(e_x(u))$. For $t : Y \to Z$ let $D_0(t)$ apply $t$ to the values of $h$ and $\mathrm{ap}_t$ to the paths. Define $\rho_Y(h, w_0) := (h, \lambda x.\, h(g(x)), w)$, with $w(\mathrm{inl}(x)) := w_0(x)$ and $w(\mathrm{inr}(x)) := \lambda v.\, \mathrm{refl}$.
+
+The map $\rho_Y$ is an equivalence. Fix $h$. By $\mathrm{happly}$ of @thm:uafe-funext, @cor:uafe-pi-fibrewise and @thm:eqvt-total, the type of pairs $(k, w_r)$ is equivalent to $\sum_k \prod_x (h(g(x)) = k(x))$. That type is contractible by part 2 of @lem:hits-contract-base, so the type of pairs $(k, w_r)$ is contractible. Each of its elements is a center, so we take $(\lambda x.\, h(g(x)), \lambda x.\, \lambda v.\, \mathrm{refl})$. After a reordering of components, part 1 of @lem:hits-contract-base inserts this center, and it is an equivalence. With @thm:eqvt-total over $h$, this composite is an equivalence, and it agrees with $\rho_Y$ after the split of $w$. So @prop:eqvt-two-of-three makes $\rho_Y$ an equivalence.
+
+The map $\rho$ is natural. Let $t : Y \to Z$ and $d := (h, w_0)$. The first two components of $\rho_Z(D_0(t)(d))$ and $D(t)(\rho_Y(d))$ agree by computation. The third components agree at $\mathrm{inl}(x)$ by computation, and at $\mathrm{inr}(x)$ since $\mathrm{ap}_t(\mathrm{refl}) \equiv \mathrm{refl}$. Induction on $E + E$ gives a homotopy, and function extensionality and @thm:pths-sigma-paths give a path $\rho_Z(D_0(t)(d)) = D(t)(\rho_Y(d))$.
+
+Let $c_Y$ be the map $\chi$ of @prop:hits-coequalizer-universal for $\mathrm{coeq}(\hat f, \hat g)$, followed by currying. It sends $t$ to the pair of $\lambda a.\, \lambda u.\, t(\iota((a, u)))$ and $\lambda x.\, \lambda u.\, \mathrm{ap}_t(\kappa((x, u)))$, an element of $D_0(Y)$. Currying is an equivalence by part 4 of @prop:uafe-universal and part 4 of @cor:uafe-universal-dependent, as in step 2 of the proof of the theorem. So $c_Y$ is an equivalence. It is natural by part 3 of @prop:pths-ap-laws, as in step 4.
+
+Put $\alpha''_Y := \rho_Y \circ c_Y$, an equivalence $(\mathrm{coeq}(\hat f, \hat g) \to Y) \simeq D(Y)$. For $t : \mathrm{coeq}(\hat f, \hat g) \to Y$ and $t' : Y \to Z$ there is a chain of paths
+$$ \rho_Z(c_Z(t' \circ t)) = \rho_Z(D_0(t')(c_Y(t))) = D(t')(\rho_Y(c_Y(t))). $$
+The first path is $\mathrm{ap}_{\rho_Z}$ on the naturality of $c$, and the second is the naturality of $\rho$. All the types lie in $\mathcal{U}_i$. So @cor:hits-yoneda-data, with $\alpha''$ and $\alpha'$, gives $\mathrm{coeq}(\hat f, \hat g) \simeq Q$. With $T \simeq Q$ this gives $T \simeq \mathrm{coeq}(\hat f, \hat g)$.
+:::
+
 ## The circle
 
 The circle is not defined as a pushout, so the theorem does not apply to it as stated. Its proof applies, with the dependent universal property of the circle in place of that of the pushout. A family over $S^1$ is a type $X : \mathcal{U}_i$ with an equivalence $e : X \simeq X$, by
@@ -96,10 +124,12 @@ Let $X := \mathrm{Fin}(5)$ and let $\sigma$ be the permutation with $0 \mapsto 1
 $$ w_0 : y_0 = y_1, \quad w_1 : y_1 = y_0, \quad w_2 : y_2 = y_3, \quad w_3 : y_3 = y_4, \quad w_4 : y_4 = y_2. $$
 Here we use @cor:uafe-universal-dependent and @prop:uafe-universal for the finite type $\mathrm{Fin}(5)$. The pair $(y_1, w_0)$ lies in a type of singletons, which is contractible by @prop:eqvt-singleton. After a reordering of components, part 1 of @lem:hits-contract-base puts its center $(y_0, \mathrm{refl})$ in its place, and then $w_1 : y_0 = y_0$. Do the same with $(y_3, w_2)$ and then $(y_4, w_3)$. The result is
 $$ D(Y) \ \simeq \ \sum_{y_0 : Y} (y_0 = y_0) \ \times \ \sum_{y_2 : Y} (y_2 = y_2). $$
-By part 2 of @thm:hits-circle-universal and part 3 of @prop:uafe-universal this is $(S^1 + S^1 \to Y)$. So a map out of $T$ is a map out of two circles. A check of naturality, as in step 4, would turn this into $T \simeq S^1 + S^1$. We do not write it out, and we use the example as a picture. @exr:hits-cycles asks which points of $T$ are joined by paths.
+Now we check naturality. Call the right side $D'(Y)$, and for $h : Y \to Z$ let $D'(h)$ apply $h$ to the points and $\mathrm{ap}_h$ to the paths. Let $\rho_Y(y_0, p, y_2, q)$ be the element of $D(Y)$ with the points $y_0, y_0, y_2, y_2, y_2$ and the paths $\mathrm{refl}, p, \mathrm{refl}, \mathrm{refl}, q$, given by cases on $\mathrm{Fin}(5)$. Let $v_Y$ be the equivalence above from $D(Y)$ to the type of five points and five paths. It evaluates both components at $0, \ldots, 4$. By computation, $v_Y \circ \rho_Y$ sends $(y_0, p, y_2, q)$ to the listed points and paths. So it is homotopic to the composite of the insertions of centers above, and it is an equivalence by @lem:eqvt-homotopic-equivalence. By @prop:eqvt-two-of-three, $\rho_Y$ is an equivalence. For naturality, we compare $\rho_Z(D'(h)(d))$ and $D(h)(\rho_Y(d))$ after $v_Z$. There both have the same points and paths by computation, since $\mathrm{ap}_h(\mathrm{refl}) \equiv \mathrm{refl}$. So @thm:eqvt-ap-equivalence for $v_Z$ gives a path $\rho_Z(D'(h)(d)) = D(h)(\rho_Y(d))$.
+
+Part 3 of @prop:uafe-universal and part 2 of @thm:hits-circle-universal give an equivalence $c_Y : (S^1 + S^1 \to Y) \simeq D'(Y)$. It sends $t$ to the points $t(\mathrm{inl}(\mathrm{base}))$ and $t(\mathrm{inr}(\mathrm{base}))$ with the loops $\mathrm{ap}_{t \circ \mathrm{inl}}(\mathrm{loop})$ and $\mathrm{ap}_{t \circ \mathrm{inr}}(\mathrm{loop})$. It is natural by part 3 of @prop:pths-ap-laws. So $\rho_Y \circ c_Y$ is natural, by $\mathrm{ap}_{\rho_Z}$ on the naturality of $c$ and then the naturality of $\rho$. The map $\chi$ of @prop:hits-coequalizer-universal for $\mathrm{coeq}(\mathrm{id}, \sigma)$ is natural, as in the proof of @cor:hits-flattening-circle. So @cor:hits-yoneda-data gives $\mathrm{coeq}(\mathrm{id}, \sigma) \simeq S^1 + S^1$, and $T \simeq S^1 + S^1$. @exr:hits-cycles asks which points of $T$ are joined by paths.
 :::
 
-In @fig:hits-mapping-torus, the cycles of $\sigma$ become the circles of $T$. A cycle of length $m$ gives one circle, which runs $m$ times around the base circle.
+In @fig:hits-mapping-torus, the cycles of $\sigma$ become the circles of $T$. In the picture, a cycle of length $m$ gives one circle, which runs $m$ times around the base circle.
 
 ::: figure fig:hits-mapping-torus {fig=f11-hits-mapping-torus width=0.9}
 The total space of $P_{(X, e)}$ for $X := \mathrm{Fin}(5)$ and the permutation $\sigma$ of @ex:hits-two-cycles. The fiber over base is five points. Going once around the circle carries each point $x$ to $\sigma(x)$. The strands close up into two circles, one through $0, 1$ and one through $2, 3, 4$.

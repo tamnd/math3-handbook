@@ -17,7 +17,7 @@ Write $S := \sum_{x : A} P(x)$, $w := (x, u)$ and $w' := (y, v)$. By @thm:pths-s
 $$ \mathrm{Pair}(w, w') \equiv \sum_{p : x = y} \bigl(\mathrm{transport}^P(p, u) = v\bigr). $$
 Let $\pi : \mathrm{Pair}(w, w') \to (x = y)$ be the first projection. By @prop:eqvt-fibre-projection, for the family $p \mapsto (\mathrm{transport}^P(p, u) = v)$ over $x = y$, each fiber $\mathrm{fib}_\pi(p)$ is a retract of $\mathrm{transport}^P(p, u) = v$. This is a path type in the proposition $P(y)$, so it is contractible by @prop:ntyp-prop-characterization. By @prop:eqvt-retract-contractible each fiber of $\pi$ is contractible. Part 2 of @thm:eqvt-contractible-fibres then gives an inverse of $\pi$ with two homotopies, so $\pi$ is an equivalence.
 
-So $\pi \circ \mathrm{split}$ is an equivalence (@prop:eqvt-two-of-three). It remains to give a homotopy $\pi \circ \mathrm{split} \sim \mathrm{ap}_{\mathrm{pr}_1}$, and then @lem:eqvt-homotopic-equivalence finishes the proof. We prove $\pi(\mathrm{split}(e)) = \mathrm{ap}_{\mathrm{pr}_1}(e)$ for all $w' : S$ and $e : w = w'$, by based path induction on $e$. For $e \equiv \mathrm{refl}_w$ the left side is $\pi(\mathrm{refl}, \mathrm{refl}) \equiv \mathrm{refl}_x$ and the right side is $\mathrm{refl}_x$, by the rule of $\mathrm{ap}$. So $\mathrm{refl}_{\mathrm{refl}_x}$ is the path.
+So $\pi \circ \mathrm{split}$ is an equivalence (@prop:eqvt-two-of-three). It remains to give a homotopy $\pi \circ \mathrm{split} \sim \mathrm{ap}_{\mathrm{pr}_1}$, and then @lem:eqvt-homotopic-equivalence finishes the proof. We construct a path $\pi(\mathrm{split}(e)) = \mathrm{ap}_{\mathrm{pr}_1}(e)$ for all $w' : S$ and $e : w = w'$, by based path induction on $e$. For $e \equiv \mathrm{refl}_w$ the left side is $\pi(\mathrm{refl}, \mathrm{refl}) \equiv \mathrm{refl}_x$ and the right side is $\mathrm{refl}_x$, by the rule of $\mathrm{ap}$. So $\mathrm{refl}_{\mathrm{refl}_x}$ is the path.
 :::
 
 The proof uses no function extensionality. It uses only that each path type $\mathrm{transport}^P(p, u) = v$ is contractible, and this holds because $P(y)$ is a proposition.
@@ -39,7 +39,7 @@ The property of $\mathrm{pr}_1$ that @prop:ntyp-subtype-paths proves has a name.
 ::: definition def:ntyp-embedding (Embeddings) {lean="none: every type of Lean is a set, so this notion reduces there to injective maps, and math3-lean has no tie yet"}
 A map $f : A \to B$ is an **embedding of types** if each map $\mathrm{ap}_f : (x = y) \to (f(x) = f(y))$ is an equivalence. We write
 $$ \mathrm{isEmb}(f) := \prod_{x, y : A} \mathrm{biinv}\bigl(\mathrm{ap}_f : (x = y) \to (f(x) = f(y))\bigr). $$
-The map $f$ is injective if it has an element of $\mathrm{inj}(f) := \prod_{x, y : A} \bigl(f(x) = f(y)\bigr) \to (x = y)$.
+The map $f$ is injective if $\mathrm{inj}(f) := \prod_{x, y : A} \bigl(f(x) = f(y)\bigr) \to (x = y)$ has an element.
 :::
 
 An embedding is injective: the inverse of $\mathrm{ap}_f$ at $x, y$ is a map from $f(x) = f(y)$ to $x = y$. Every equivalence is an embedding, by @thm:eqvt-ap-equivalence, and the projection of a subtype is an embedding, by @prop:ntyp-subtype-paths. Between sets the two notions agree (@exr:ntyp-embedding-injective). In general, injective says less. It asks for a way back from paths $f(x) = f(y)$ to paths $x = y$, but it does not ask that this way back be inverse to $\mathrm{ap}_f$. The type $B$ may have more paths between $f(x)$ and $f(y)$ than $A$ has between $x$ and $y$.

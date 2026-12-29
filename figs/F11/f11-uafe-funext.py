@@ -26,12 +26,12 @@ assert G[0] == XP and MOVED[0] == X and Y0 < G[1] < Y1 and Y0 < MOVED[1] < Y1
 BASEPATH = bezier((XP, BASE), ((X + XP) / 2, BASE - 0.22), (X, BASE))
 RIGHT = 4.3
 NODES = {"top": (RIGHT, 2.15), "mid": (RIGHT, 1.35), "bot": (RIGHT, 0.55)}
-ALT = ("Left: a horizontal line labelled A with five vertical columns above it, together labelled Sigma P, and an "
-       "arrow pr 1 from the columns down to A. A curve through one point of each column is labelled x maps to x, "
-       "f of x. In the column over a point labelled pr 1 of g of x lies a point labelled pr 2 of g of x. A short "
-       "path in A, labelled happly of p at x, goes from that point to the point x, and a dashed arrow labelled "
+ALT = ("Left: a horizontal line labeled A with five vertical columns above it, together labeled Sigma P, and an "
+       "arrow pr 1 from the columns down to A. A curve through one point of each column is labeled x maps to x, "
+       "f of x. In the column over a point labeled pr 1 of g of x lies a point labeled pr 2 of g of x. A short "
+       "path in A, labeled happly of p at x, goes from that point to the point x, and a dashed arrow labeled "
        "transport moves the point into the column over x. Right: the product of P, an arrow phi down to F, an "
-       "arrow psi down to the product again, and a curved arrow labelled id from the top to the bottom.")
+       "arrow psi down to the product again, and a curved arrow labeled id from the top to the bottom.")
 
 
 @figure("f11-uafe-funext", size=(W, H), alt=ALT)
@@ -54,7 +54,7 @@ def funext(c):
     a, b = shorten(G, MOVED, 0.06)
     c.arrow(a, b, color="series2", width=0.7, dash="dashed")
     c.point(MOVED, color="series2", r=1.5)
-    c.label((a + b) / 2, r"\mathrm{transport}", pos="below", color="series2", size="scriptsize", halo=True)
+    c.label((a + b) / 2, r"\mathrm{transport}", pos="below", color="series2", size="scriptsize")
     c.curve(BASEPATH, color="series2", width=0.8)
     c.path([BASEPATH[-2], BASEPATH[-1]], color="series2", width=0.8, arrow="->")
     c.point((X, BASE), "x", pos="above left", size="scriptsize")

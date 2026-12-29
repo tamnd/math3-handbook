@@ -10,7 +10,7 @@ Let $j : W \to V$, $y : V$, $\gamma : \prod_{x : W} (j(x) = y)$ and $p : x = x'$
 1. For $u : j(x) = y$ and $v : j(x') = y$ there is an equivalence
 $$ \mathrm{conv}_p : \bigl(u =^{z \mapsto j(z) = y}_p v\bigr) \simeq \bigl(\mathrm{ap}_j(p) = u \bullet v^{-1}\bigr). $$
 Put $\omega(\gamma, p) := \mathrm{conv}_p(\mathrm{apd}_\gamma(p)) : \mathrm{ap}_j(p) = \gamma(x) \bullet \gamma(x')^{-1}$.
-2. Let $t : V \to Y$, and write $t\gamma := \lambda x.\, \mathrm{ap}_t(\gamma(x))$, a family of paths $t(j(x)) = t(y)$. Let $H : \mathrm{ap}_{t \circ j}(p) = \mathrm{ap}_t(\mathrm{ap}_j(p))$ be part 3 of @prop:pths-ap-laws, and let $K : \mathrm{ap}_t(\gamma(x)) \bullet \mathrm{ap}_t(\gamma(x'))^{-1} = \mathrm{ap}_t(\gamma(x) \bullet \gamma(x')^{-1})$ come from parts 1 and 2. Then there is a path
+2. Let $t : V \to Y$, and write $t\gamma := \lambda x.\, \mathrm{ap}_t(\gamma(x))$, a family of paths $t(j(x)) = t(y)$. Let $H : \mathrm{ap}_{t \circ j}(p) = \mathrm{ap}_t(\mathrm{ap}_j(p))$ be part 3 of @prop:pths-ap-laws, inverted, and let $K : \mathrm{ap}_t(\gamma(x)) \bullet \mathrm{ap}_t(\gamma(x'))^{-1} = \mathrm{ap}_t(\gamma(x) \bullet \gamma(x')^{-1})$ come from parts 1 and 2, inverted. Then there is a path
 $$ \omega(t\gamma, p) \bullet K = H \bullet \mathrm{ap}_{\mathrm{ap}_t}(\omega(\gamma, p)). $$
 :::
 
@@ -38,7 +38,7 @@ The proof has four steps.
 4. Prove that the map for $(\Sigma A) * B$ is an equivalence.
 
 ::: proof
-Step 1. Let $t : Y \to Y'$, $h : Y' \to Z$ and $d := (n, s, m, q, r)$. Both sides have the first components $h(t(n))$ and $h(t(s))$. Let $\lambda(p) : \mathrm{ap}_{h \circ t}(p) = \mathrm{ap}_h(\mathrm{ap}_t(p))$ be part 3 of @prop:pths-ap-laws. Take $H := \lambda \circ m$ and $K := \lambda \circ q$. The square at $a, b$ asks for
+Step 1. Let $t : Y \to Y'$, $h : Y' \to Z$ and $d := (n, s, m, q, r)$. Both sides have the first components $h(t(n))$ and $h(t(s))$. Let $\lambda(p) : \mathrm{ap}_{h \circ t}(p) = \mathrm{ap}_h(\mathrm{ap}_t(p))$ be part 3 of @prop:pths-ap-laws, inverted. Take $H := \lambda \circ m$ and $K := \lambda \circ q$. The square at $a, b$ asks for
 $$ \mathrm{ap}_{\mathrm{ap}_{h \circ t}}(r(a)(b)) \bullet \lambda(q(b)) = \lambda(m(a)) \bullet \mathrm{ap}_{\mathrm{ap}_h}(\mathrm{ap}_{\mathrm{ap}_t}(r(a)(b))). $$
 Based path induction on $r(a)(b)$, with its end $q(b)$ free, reduces this to $\mathrm{refl} \bullet \lambda(p) = \lambda(p)$, which is $\mathrm{lu}$.
 
@@ -52,7 +52,7 @@ Step 4. Let $E(Y)$ be the type of tuples $(n, s, m, k, u, v, c)$ with $n, s : Y$
 $$ u : \prod_{b : B} n = k(b), \quad v : \prod_{b : B} s = k(b), \quad c : \prod_{a : A} \prod_{b : B} \bigl(m(a) = u(b) \bullet v(b)^{-1}\bigr). $$
 For $t : (\Sigma A) * B \to Y$ put $k_1 := t \circ \mathrm{inl}$ and define
 $$ \begin{aligned} F(t) := \bigl(&t(\mathrm{inl}(\mathrm{N})), t(\mathrm{inl}(\mathrm{S})), \lambda a.\, \mathrm{ap}_{k_1}(\mathrm{merid}(a)), t \circ \mathrm{inr}, \\ &\lambda b.\, \mathrm{ap}_t(\gamma_b(\mathrm{N})), \lambda b.\, \mathrm{ap}_t(\gamma_b(\mathrm{S})), \lambda a.\, \lambda b.\, \omega(t\gamma_b, \mathrm{merid}(a))\bigr). \end{aligned} $$
-The map $F$ is a composite of equivalences. First, part 1 of @prop:hits-joins-maps sends $t$ to $(k_1, t \circ \mathrm{inr}, \lambda x.\, \lambda b.\, \mathrm{ap}_t(\gamma_b(x)))$; exchange the order of $x$ and $b$. Second, for each $b$, part 1 of @prop:hits-suspension-maps turns $t\gamma_b$ into two paths and a family of paths over $\mathrm{merid}(a)$, and part 1 of @lem:hits-glue-square, with $j := k_1$, turns each path over into a path. @cor:uafe-pi-fibrewise and @thm:eqvt-total apply at each stage. Third, @prop:uafe-choice twice moves $\prod_b$ inside the two sums. Last, the remaining data depend on $k_1$ only through $k_1(\mathrm{N})$, $k_1(\mathrm{S})$ and $\mathrm{ap}_{k_1} \circ \mathrm{merid}$. Part 2 of @prop:hits-suspension-maps says that this change of $k_1$ is an equivalence. Part 1 of @prop:eqvt-type-formers, with @thm:eqvt-adjointify, carries it through the sum.
+The map $F$ is a composite of equivalences. First, part 1 of @prop:hits-joins-maps sends $t$ to $(k_1, t \circ \mathrm{inr}, \lambda x.\, \lambda b.\, \mathrm{ap}_t(\gamma_b(x)))$; exchange the order of $x$ and $b$. Second, for each $b$, part 1 of @prop:hits-suspension-maps turns $t\gamma_b$ into two paths and a family of paths over $\mathrm{merid}(a)$. Part 1 of @lem:hits-glue-square, with $j := k_1$, turns each path over into a path. @cor:uafe-pi-fibrewise and @thm:eqvt-total apply at each stage. Third, @prop:uafe-choice twice moves $\prod_b$ inside the two sums, and we exchange the order of $a$ and $b$ in the last component. Last, the remaining data depend on $k_1$ only through $k_1(\mathrm{N})$, $k_1(\mathrm{S})$ and $\mathrm{ap}_{k_1} \circ \mathrm{merid}$. Part 2 of @prop:hits-suspension-maps says that this change of $k_1$ is an equivalence. Part 1 of @prop:eqvt-type-formers, with @thm:eqvt-adjointify, carries it through the sum.
 
 Next, compare $E(Y)$ with $D(Y)$. Put $\pi(n, s, m, k, u, v, c) := (n, s, m, \lambda b.\, u(b) \bullet v(b)^{-1}, c)$ and $\iota(n, s, m, q, r) := (n, s, m, \lambda b.\, s, q, \lambda b.\, \mathrm{refl}_s, r)$. The type of $r$ is right, since $q(b) \bullet \mathrm{refl}^{-1} \equiv q(b)$. For fixed $n, s, m$, the pairs $(k, v)$ form a contractible type with the center $(\lambda b.\, s, \lambda b.\, \mathrm{refl}_s)$, by part 2 of @lem:hits-contract-base. Part 1 of that lemma and @thm:eqvt-total make $\iota$ an equivalence. Σ-induction gives $\pi \circ \iota \sim \mathrm{id}$, with $\mathrm{refl}$ on tuples. So $\pi$ is homotopic to an inverse of $\iota$, and it is an equivalence.
 
@@ -72,10 +72,26 @@ There is an equivalence $S^1 * S^1 \simeq S^3$. The proof uses the univalence ax
 ::: proof
 The join and the suspension respect equivalences. If $e : X \simeq X'$, then $e$, $e \times \mathrm{id}_B$ and $\mathrm{id}_B$ form an equivalence from the span $X \leftarrow X \times B \rightarrow B$ to the span $X' \leftarrow X' \times B \rightarrow B$, with $\mathrm{refl}$ as the two homotopies. So $X * B \simeq X' * B$ by @prop:hits-pushout-equivalence. In the same way $e$ gives an equivalence of the spans $\mathbf{1} \leftarrow X \rightarrow \mathbf{1}$ and $\mathbf{1} \leftarrow X' \rightarrow \mathbf{1}$, so $\Sigma X \simeq \Sigma X'$. Now
 $$ S^1 * S^1 \ \simeq \ (\Sigma \mathbf{2}) * S^1 \ \simeq \ \Sigma(\mathbf{2} * S^1) \ \simeq \ \Sigma(\Sigma S^1) \ \equiv \ S^3. $$
-The first step is @thm:hits-circle-suspension. The second is @prop:hits-join-suspension with $A := \mathbf{2}$ and $B := S^1$. The third is @prop:hits-join-two under $\Sigma$. The last is @def:hits-spheres. All types lie in $\mathcal{U}_0$, and @prop:hits-pushout-equivalence uses the axiom for $\mathcal{U}_0$.
+The first step is @thm:hits-circle-suspension under the action of the join on equivalences in the first factor. The second is @prop:hits-join-suspension with $A := \mathbf{2}$ and $B := S^1$. The third is @prop:hits-join-two, inverted, under the action of the suspension on equivalences. The last is @def:hits-spheres. All types lie in $\mathcal{U}_0$, and @prop:hits-pushout-equivalence uses the axiom for $\mathcal{U}_0$.
 :::
 
-The same chain with $S^n$ in place of the second $S^1$ gives $S^1 * S^n \simeq S^{n+2}$ for $n \ge 1$. The general rule $S^n * S^m \simeq S^{n+m+1}$ follows in the same way once the join is known to be symmetric and associative (@exr:hits-join-assoc).
+The same chain, with induction on the first sphere, gives the join of any two spheres.
+
+::: corollary cor:hits-join-of-spheres (Joins of spheres) {lean="none: Lean has no higher inductive types, and its Eq is a Prop with proof irrelevance, so a path constructor has no content there"}
+For all $n, m \ge 0$ there is an equivalence $S^n * S^m \simeq S^{n+m+1}$. The proof uses the univalence axiom for $\mathcal{U}_0$.
+:::
+
+::: proof
+For each $k \ge 0$ there is an equivalence $\Sigma S^k \simeq S^{k+1}$. For $k = 0$ it is the inverse of @thm:hits-circle-suspension, and for $k \ge 1$ it is the identity, since $S^{k+1} \equiv \Sigma S^k$ by @def:hits-spheres. Fix $m$. We use induction on $n$. Some sums, such as $0 + m$ and $m$, are equal only by a path in $\mathbb{N}$. There, transport in the family $k \mapsto S^k$ gives the change of index.
+
+For $n = 0$ we have $S^0 \equiv \mathbf{2}$, and @prop:hits-join-two with $A := S^m$, inverted, gives $\mathbf{2} * S^m \simeq \Sigma S^m$. Then $\Sigma S^m \simeq S^{m+1}$.
+
+For the step, assume $S^n * S^m \simeq S^{n+m+1}$. Then
+$$ S^{n+1} * S^m \ \simeq \ (\Sigma S^n) * S^m \ \simeq \ \Sigma(S^n * S^m) \ \simeq \ \Sigma S^{n+m+1} \ \simeq \ S^{n+m+2}. $$
+The first step is $\Sigma S^n \simeq S^{n+1}$, inverted, under the action of the join on equivalences in the first factor. The second is @prop:hits-join-suspension with $A := S^n$ and $B := S^m$. The third is the induction hypothesis under the action of the suspension on equivalences. The last is the identity, since $n + m + 1 \ge 1$. The first paragraph of the proof of @cor:hits-join-circles gives both actions, by @prop:hits-pushout-equivalence. All types lie in $\mathcal{U}_0$, so that proposition uses the axiom for $\mathcal{U}_0$.
+:::
+
+For $n = m = 1$ this gives @cor:hits-join-circles again. @exr:hits-join-assoc proves that the join is symmetric and associative, and the corollary does not need these facts.
 
 ::: check chk:hits-join-spheres
 

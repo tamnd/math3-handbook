@@ -25,7 +25,7 @@ with $\mathrm{ev}_x(k) := k(x)$. Since $\mathrm{ap}$ computes on $\mathrm{refl}$
 
 ## Composition with an equivalence
 
-::: lemma lem:uafe-postcompose (Composition after an equivalence) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: lemma lem:uafe-postcompose (Composing with an equivalence afterwards) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
 Let $A, B : \mathcal{U}_i$, $X : \mathcal{U}_j$ and $e : A \simeq B$. Then the map
 $$ e \circ - : (X \to A) \to (X \to B), \qquad h \mapsto \lambda x.\, e(h(x)), $$
 is an equivalence. The proof uses the axiom for $\mathcal{U}_i$.
@@ -46,7 +46,7 @@ Let $A : \mathcal{U}_i$ and $P : A \to \mathcal{U}_j$, and let each $P(x)$ be co
 This statement is **weak function extensionality**. A product of one-point types has one point. The plan of the proof has four lines.
 
 1. The projection $\mathrm{pr}_1 : \sum_{x : A} P(x) \to A$ is an equivalence.
-2. So composition after it, $\alpha : (A \to \sum_{x : A} P(x)) \to (A \to A)$, is an equivalence.
+2. So composing with it afterwards, $\alpha : (A \to \sum_{x : A} P(x)) \to (A \to A)$, is an equivalence.
 3. So the fiber of $\alpha$ over $\mathrm{id}_A$ is contractible.
 4. The product $\prod_{x : A} P(x)$ is a retract of this fiber, so it is contractible.
 
@@ -66,7 +66,7 @@ $$ \psi(g, p) := \lambda x.\, \mathrm{transport}^P\bigl(\mathrm{happly}(p)(x), \
 This is well typed: $\mathrm{happly}(p)(x) : \mathrm{pr}_1(g(x)) = x$ by β, and $\mathrm{pr}_2(g(x)) : P(\mathrm{pr}_1(g(x)))$. Now compute $\psi(\varphi(f))$. First $\mathrm{happly}(\mathrm{refl}_{\mathrm{id}_A})(x) \equiv \mathrm{refl}_x$, since $\mathrm{ap}$ computes on $\mathrm{refl}$. Next $\mathrm{pr}_2((x, f(x))) \equiv f(x)$, and transport along $\mathrm{refl}_x$ computes. So $\psi(\varphi(f)) \equiv \lambda x.\, f(x) \equiv f$ by η, and $\mathrm{refl}_f$ is a path $\psi(\varphi(f)) = f$. So $\prod_{x : A} P(x)$ is a retract of $F$, with section $\varphi$ and retraction $\psi$. By @prop:eqvt-retract-contractible it is contractible.
 :::
 
-The proof never compares two functions by their values. The only paths between functions that the proof builds are $\mathrm{refl}$, and the judgments β and η do the rest. @fig:uafe-funext shows the retract of line 4.
+The proof never compares two functions by their values. The only paths between functions that the proof builds are $\mathrm{refl}$, and the judgements β and η do the rest. @fig:uafe-funext shows the retract of line 4.
 
 ::: figure fig:uafe-funext {fig=f11-uafe-funext width=0.85}
 The retract in the proof of @thm:uafe-weak-funext. A dependent function $f$ goes to its graph $x \mapsto (x, f(x))$, which lies over the identity of $A$. A point $(g, p)$ of the fiber goes back by transport of the second components along the paths $\mathrm{pr}_1(g(x)) = x$. The composite from the product to itself is the identity by computation.
@@ -94,7 +94,7 @@ We call the inverse of $\mathrm{happly}$ given by part 1 of @lem:eqvt-biinv-inve
 $$ \mathrm{funext} : (f \sim g) \to (f = g), $$
 with paths $\mathrm{happly}(\mathrm{funext}(H)) = H$ and $\mathrm{funext}(\mathrm{happly}(h)) = h$. So the named hypothesis of Chapters 1 to 3 is now discharged. In particular, part 3 of @prop:eqvt-type-formers gives an equivalence.
 
-::: corollary cor:uafe-precompose (Composition before an equivalence) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
+::: corollary cor:uafe-precompose (Composing with an equivalence first) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Let $e : A \to A'$ be an equivalence and $B : A' \to \mathcal{U}$. Then $\Phi(s) := s \circ e$ is an equivalence from $\prod_{y : A'} B(y)$ to $\prod_{x : A} B(e(x))$.
 :::
 
@@ -124,7 +124,7 @@ Put $H(\mathrm{succ}(n)) := \mathrm{ap}_{\mathrm{succ}}(L(n, n)) \bullet \mathrm
 
 ::: check chk:uafe-funext
 
-1. In line 4 of the proof of @thm:uafe-weak-funext, which rules make $\psi(\varphi(f)) \equiv f$ a judgment?
+1. In line 4 of the proof of @thm:uafe-weak-funext, which rules make $\psi(\varphi(f)) \equiv f$ a judgement?
 2. Why does the proof of @lem:uafe-postcompose not need a path between functions?
 3. Let $A : \mathcal{U}_0$ and $P : A \to \mathcal{U}_2$. Which universe has the axiom that @thm:uafe-funext uses for functions in $\prod_{x : A} P(x)$?
 :::

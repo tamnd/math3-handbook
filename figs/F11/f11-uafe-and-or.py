@@ -31,7 +31,7 @@ ALT = ("Two columns of four entries. The left column, headed and, lists (0, 0) t
        "(1, 1) to 1. The right column, headed or, lists (0, 0) to 0, (0, 1) to 1, (1, 0) to 1 and (1, 1) to 1. Four "
        "arrows in four colors go from left to right: the first entry to the last, the second to the third, "
        "the third to the second and the last to the first. Below the columns are the monoids "
-       "(2, and, 1) and (2, or, 0).")
+       "(2, and, 1) and (2, or, 0), joined by an arrow labeled exch.")
 
 
 def entry(k, v):

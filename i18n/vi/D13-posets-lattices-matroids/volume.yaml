@@ -8,7 +8,11 @@ lean_lib: D13
 chapters:
   - 01-chains-and-antichains
   - 02-linear-extensions
+  - 03-order-dimension
+  - 04-distributive-modular-lattices
+  - 05-birkhoff-representation
+  - 06-mobius-functions-of-lattices
 source: content/D13-posets-lattices-matroids/volume.yaml
-source_hash: "61e907db"
+source_hash: "cc235049"
 translator: agent
 reviewed_by: ""

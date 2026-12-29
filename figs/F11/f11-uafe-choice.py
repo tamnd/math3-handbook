@@ -33,9 +33,9 @@ CURVE = f_curve()
 for x, y in MARKS:
     k = np.argmin(abs(CURVE[:, 0] - x))
     assert abs(CURVE[k, 0] - x) < 1e-9 and abs(CURVE[k, 1] - y) < 1e-9
-ALT = ("A horizontal line labelled A with five points on it. Over each point stands a vertical column; one "
-       "column is labelled B of x, over the point x. Each column has one marked point. In the column B of x it "
-       "is labelled y, and a short tick beside it is labelled R of x, y. A smooth curve labelled f runs through "
+ALT = ("A horizontal line labeled A with five points on it. Over each point stands a vertical column; one "
+       "column is labeled B of x, over the point x. Each column has one marked point. In the column B of x it "
+       "is labeled y, and a short tick beside it is labeled R of x, y. A smooth curve labeled f runs through "
        "the five marked points.")
 
 
@@ -54,6 +54,6 @@ def choice(c):
     for p in MARKS:
         c.point(p, color="series1", r=1.8)
     x, y = MARKS[3]
-    c.segment((x + 0.08, y - 0.06), (x + 0.2, y - 0.06), color="series1", width=1.2)
-    c.label((x + 0.2, y - 0.06), "R(x, y)", pos="right", color="series1", size="scriptsize")
+    c.segment((x + 0.08, y + 0.08), (x + 0.2, y + 0.08), color="series1", width=1.2)
+    c.label((x + 0.2, y + 0.08), "R(x, y)", pos="right", color="series1", size="scriptsize")
     c.label(MARKS[3], "y", pos="above left", color="series1", size="scriptsize")

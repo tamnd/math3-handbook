@@ -1,0 +1,9 @@
+title: Bỏ bi vào hộp và sức mạnh của hai lựa chọn
+budget: 32
+concepts: [balls-into-bins, maximum-load, multiplicative-chernoff-bound, median-trick, poisson-approximation-balls, power-of-two-choices, layered-induction]
+figures: [d15-bins-growth, d15-bins-birthday, d15-bins-loads, d15-bins-chernoff, d15-bins-median, d15-bins-poisson, d15-bins-layers]
+sources: [mitzenmacherupfal2017, motwaniraghavan1995, azaretal1999, vocking2003, raabsteger1998, mitzenmacherrichasitaraman2001, mathlib2026]
+source: content/D15-randomized-algorithms/02-balls-into-bins/chapter.yaml
+source_hash: "30f16957"
+translator: agent
+reviewed_by: ""

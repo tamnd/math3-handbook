@@ -54,7 +54,7 @@ Draw $\mathrm{Fin}(m) * \mathrm{Fin}(n)$ as a graph, as in @ex:hits-join-fin. Co
 :::
 
 ::: exercise exr:hits-euler {level=2 compute=true}
-For finite cell complexes, the homotopy pushout of $B \leftarrow A \rightarrow C$ is the double mapping cylinder. Prove $\chi(B \sqcup^A C) = \chi(B) + \chi(C) - \chi(A)$ for the Euler characteristic. Compute $\chi(\Sigma A)$ and $\chi(A * B)$ from it, and check the values for spheres with the program.
+Let $A$, $B$ and $C$ be finite cell complexes and let the two maps be cellular. In topology the homotopy pushout of $B \leftarrow A \rightarrow C$ is the double mapping cylinder. Prove $\chi(B \sqcup^A C) = \chi(B) + \chi(C) - \chi(A)$ for the Euler characteristic. Compute $\chi(\Sigma A)$ and $\chi(A * B)$ from it, and check the values for spheres with the program. This is a statement on finite complexes, and it proves no theorem of type theory.
 :::
 
 ::: exercise exr:hits-join-assoc {level=3}
@@ -66,7 +66,7 @@ Let $(A, a_0)$ and $(B, b_0)$ be pointed types. Prove that the cofiber of $\math
 :::
 
 ::: exercise exr:hits-betti-joins {level=2 compute=true}
-Build finite cell complexes for $S^1 * S^1$, $S^1 * \mathbf{2}$ and $S^1 * \mathrm{Fin}(3)$ with the double mapping cylinder, and compute their rational Betti numbers with the program. Compare with @cor:hits-join-circles and @prop:hits-join-two.
+Build finite cell complexes for $S^1 * S^1$, $S^1 * \mathbf{2}$ and $S^1 * \mathrm{Fin}(3)$ with the double mapping cylinder, and compute their rational Betti numbers with the program. Compare with @cor:hits-join-circles and @prop:hits-join-two. The numbers belong to finite models, and they prove no theorem of type theory.
 :::
 
 ::: exercise exr:hits-lean-pushout {level=2 lean=true}

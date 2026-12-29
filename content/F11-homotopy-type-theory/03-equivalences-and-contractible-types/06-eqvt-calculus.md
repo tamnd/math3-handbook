@@ -30,7 +30,7 @@ $$\mathrm{ap}_{g}\bigl(\varepsilon_f(g'(c))\bigr) \bullet \varepsilon_g(c) : g(f
 
 We leave out the brackets in a concatenation of three paths and read it from the left. By $\mathrm{assoc}$ the other choice gives an equal path.
 
-Part 2. Here $g$ and $g \circ f$ are equivalences, and $h := k \circ g : B \to A$. First, $h(f(x)) \equiv k(g(f(x)))$, and $\eta_k(x)$ is a path from it to $x$. Second, for $b : B$ we need $f(h(b)) = b$. We go up into $C$ with $g'$ and come back:
+Part 2. Here $g$ and $g \circ f$ are equivalences, and $h := k \circ g : B \to A$. First, $h(f(x)) \equiv k(g(f(x)))$, and $\eta_k(x)$ is a path from it to $x$. Second, for $b : B$ we need $f(h(b)) = b$. We go up into $C$ with $g$ and come back with $g'$:
 $$\eta_g(f(h(b)))^{-1} \bullet \mathrm{ap}_{g'}\bigl(\varepsilon_k(g(b))\bigr) \bullet \eta_g(b).$$
 The first path goes from $f(h(b))$ to $g'(g(f(h(b))))$, and $g(f(h(b))) \equiv (g \circ f)(k(g(b)))$. The second path goes from there to $g'(g(b))$, since $\varepsilon_k(g(b)) : (g \circ f)(k(g(b))) = g(b)$. The third path goes from $g'(g(b))$ to $b$.
 

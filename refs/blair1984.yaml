@@ -1,0 +1,12 @@
+key: blair1984
+type: article
+authors: [Charles Blair]
+title: Every finite distributive lattice is a set of stable matchings
+journal: Journal of Combinatorial Theory, Series A
+volume: 37
+number: 3
+year: 1984
+pages: 353-356
+doi: 10.1016/0097-3165(84)90056-6
+open: false
+note: The title states that each finite distributive lattice is the lattice of the stable matchings of some problem. The handbook cites the title only; the construction in its exercise is its own.

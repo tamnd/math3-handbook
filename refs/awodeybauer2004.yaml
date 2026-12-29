@@ -1,0 +1,13 @@
+key: awodeybauer2004
+type: article
+authors: [Steven Awodey, Andrej Bauer]
+last_names: [Awodey, Bauer]
+title: "Propositions as [Types]"
+journal: Journal of Logic and Computation
+volume: 14
+number: 4
+pages: 447-471
+year: 2004
+doi: 10.1093/logcom/14.4.447
+open: false
+note: Gives rules for a bracket type [A] in extensional type theory, a type that records only whether A has an element, and studies its semantics. The publisher's metadata name only the first author; the paper has two authors.

@@ -39,7 +39,7 @@ assert USED <= reach(ARROWS)   # every use is an arrow or a chain of arrows
 
 # The sections of each chapter, and the sections that a section uses. An empty list says that the section needs nothing
 # before it, and a section that the list does not name uses the section before it.
-SECTIONS = {c: 9 for c in TITLES}
+SECTIONS = {c: 9 for c in TITLES} | {12: 8}
 SEC_USES = {
     (1, 6): [(1, 4)], (1, 7): [(1, 3), (1, 4)], (1, 8): [(1, 2)], (1, 9): [(1, 2)],
     (2, 1): [], (2, 2): [(1, 4), (2, 1)], (2, 5): [(1, 7), (2, 3)], (2, 6): [(2, 2), (2, 3), (2, 4)],
@@ -69,14 +69,14 @@ SEC_USES = {
     (11, 1): [], (11, 4): [(5, 8), (11, 2), (11, 3)], (11, 5): [(5, 7), (11, 4)], (11, 7): [(5, 3), (6, 6), (11, 6)],
     (11, 8): [(3, 8), (5, 6), (8, 4), (8, 6), (8, 8), (11, 7)], (11, 9): [(5, 8), (6, 3), (11, 7), (11, 8)],
     (12, 1): [(2, 2)], (12, 2): [(2, 6), (12, 1)], (12, 3): [(3, 3), (12, 2)], (12, 4): [(3, 6), (5, 2), (12, 2)],
-    (12, 5): [(7, 5), (7, 7), (12, 2)], (12, 6): [(3, 8), (7, 2), (12, 3)], (12, 7): [(12, 2)],
-    (12, 8): [(12, s) for s in range(2, 7)], (12, 9): [],
+    (12, 5): [(7, 5), (7, 7), (12, 2)], (12, 6): [(3, 8), (7, 2), (12, 3)],
+    (12, 7): [(12, s) for s in range(2, 7)], (12, 8): [],
 }
 # Results that a section names only in an example, a remark, a question or a part that nothing later needs. A reading
 # path can leave these out.
 NAMED = {(7, 2): [(7, 1)], (7, 5): [(4, 8)],
          (8, 8): [(8, 3)], (8, 9): [(7, 6), (7, 7)], (9, 6): [(4, 4)], (12, 6): [(4, 6)],
-         (12, 8): [(4, 5), (6, 3), (8, 2), (10, 6), (11, 7)], (12, 9): [(7, 9), (10, 9)]}
+         (12, 7): [(4, 5), (6, 3), (8, 2), (10, 6), (11, 7)], (12, 8): [(7, 9), (10, 9)]}
 for uses in (SEC_USES, NAMED):   # every section uses and names only sections before it
     assert all(u < x and x[1] <= SECTIONS[x[0]] and u[1] <= SECTIONS[u[0]] for x, us in uses.items() for u in us)
 
@@ -108,7 +108,7 @@ PATHS = {
     "continuum hypothesis": START | sections((7, 2)) | COHEN,
     "logic and computation": sections((1, 1, 7), (1, 9), (2, 1, 6), (3, 1, 8), 5, 6, (7, 2), (8, 1, 6), (8, 8), 11),
     "geometry": sections(1, 2, 3, 4, (5, 1, 8), 7),
-    "F23": sections(1, 2, 3, 4, 5, 6, 7, 8, (12, 9)),
+    "F23": sections(1, 2, 3, 4, 5, 6, 7, 8, (12, 8)),
     "condensed sets": sections(1, 2, 3, 4, (5, 1, 6), (7, 1, 8), 12),
     "one semester, Chapter 9": SEMESTER | sections((6, 9)) | COHEN,
     "one semester, Chapter 10": SEMESTER | sections((7, 3, 5), (10, 1, 6)),

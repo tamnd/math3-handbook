@@ -1,0 +1,9 @@
+title: "Đối ngẫu nón và phép rút gọn mặt"
+budget: 30
+concepts: [conic-duality-theorem, weakly-infeasible-conic-program, minimal-face-of-cone, facially-exposed-cone, nice-cone, exposing-vector, facial-reduction, singularity-degree]
+figures: [c17-cdfr-gap, c17-cdfr-closed, c17-cdfr-weak, c17-cdfr-faces, c17-cdfr-reduction, c17-cdfr-exponential]
+sources: [borweinwolkowicz1981, borweinwolkowicz1981f, pataki2007, pataki2013, pataki2013a, drusvyatskiywolkowicz2017, ramana1997, sturm2000, liupataki2018, duffin1957, porkolabkhachiyan1997, gronejohnsonsawolkowicz1984, roshchina2014, tarasovvyalyi2008, henrionnaldisafeyeldin2016]
+source: content/C17-convex-analysis/09-conic-duality/chapter.yaml
+source_hash: "be894ff1"
+translator: agent
+reviewed_by: ""
