@@ -32,7 +32,7 @@ Hàm $x \mapsto \frac12 \int |\langle x, v \rangle| \, dS_K(v)$ thuần nhất d
 
 *Khối bát diện đều.* Độ đo của $O = \operatorname{conv}\{\pm e_i\}$ có khối lượng $\frac{\sqrt3}{2}$ tại mỗi pháp tuyến trong tám pháp tuyến $\varepsilon / \sqrt3$. Vậy
 $$ h_{\Pi O}(x) = \frac12 \sum_{\varepsilon} \frac{\sqrt3}{2} \cdot \frac{|\langle x, \varepsilon \rangle|}{\sqrt3} = \sum_{\varepsilon_1 = 1} \Big| \Big\langle x, \frac{\varepsilon}{2} \Big\rangle \Big| , $$
-và $\Pi O = \sum_{\varepsilon_1 = 1} [-\varepsilon/2, \varepsilon/2]$ là một zonotope sinh bởi bốn đoạn thẳng, một khối mười hai mặt hình thoi. Cứ ba trong bốn vectơ $\varepsilon$ thì có $|\det| = 4$, nên $\operatorname{vol}(\Pi O) = 4 \cdot 4 = 16$ theo @thm:mixv-zonotope.
+và $\Pi O = \sum_{\varepsilon_1 = 1} [-\varepsilon/2, \varepsilon/2]$ là một zonotope sinh bởi bốn đoạn thẳng, một khối mười hai mặt hình thoi. Mỗi bộ ba trong bốn vectơ $\varepsilon$ này cho $|\det| = 4$, nên $\operatorname{vol}(\Pi O) = 4 \cdot 4 = 16$ theo @thm:mixv-zonotope.
 
 *Tứ diện đều.* Cho $T$ có các đỉnh $w_1 = (1, 1, 1)$, $w_2 = (1, -1, -1)$, $w_3 = (-1, 1, -1)$ và $w_4 = (-1, -1, 1)$. Các cạnh của nó có độ dài $2\sqrt2$, các mặt tối đa có diện tích $2\sqrt3$, và thể tích của nó là $\frac83$. Mặt tối đa đối diện với $w_i$ có pháp tuyến ngoài $-w_i / \sqrt3$. Vậy $h_{\Pi T}(x) = \sum_i |\langle x, w_i \rangle|$ và $\Pi T = \sum_i [-w_i, w_i] = 2 \Pi O$, với thể tích $128$. @fig:mnkp-projection vẽ ba vật thể này bên trong các vật thể hình chiếu của chúng.
 :::
