@@ -2,7 +2,11 @@
 title: The quadrature of the parabola
 ---
 
-Quadrature of the Parabola is a letter to Dositheus. Its preface names the one assumption beyond Euclid that the proof needs. It is the lemma [@heath1897, p. 234] "that the excess by which the greater of (two) unequal areas exceeds the less can, by being added to itself, be made to exceed any given finite area." Archimedes adds that earlier geometers used this lemma to prove that circles are as the squares on their diameters and that a pyramid is a third of its prism. In modern words it is the [[archimedes-axiom|axiom of Archimedes]] (@def:hax-archimedes), the axiom that @lem:eucl-x1 used in Chapter 3.
+Quadrature of the Parabola is a letter to Dositheus. Its preface names the one assumption beyond Euclid that the proof needs. Archimedes states it as a lemma [@heath1897, p. 234]:
+
+> that the excess by which the greater of (two) unequal areas exceeds the less can, by being added to itself, be made to exceed any given finite area.
+
+Archimedes adds that earlier geometers used this lemma to prove that circles are as the squares on their diameters and that a pyramid is a third of its prism. In modern words it is the [[archimedes-axiom|axiom of Archimedes]] (@def:hax-archimedes), the axiom that @lem:eucl-x1 used in Chapter 3.
 
 Archimedes gives the result twice. Proposition 17 finds it by mechanics: "the area of any segment of a parabola is four-thirds of the triangle which has the same base as the segment and equal height" (p. 246). Proposition 24 proves it again by geometry (pp. 251-252). This section follows the proof by geometry. @sec:arch-method treats a mechanical argument, the one of the Method.
 
