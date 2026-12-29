@@ -27,10 +27,10 @@ Let $\mathcal{C}$ be the class of $P_0$.
 
 The rectangles of Section 7.1 form the class of $P_0 = [0, 1]^2$, with $u_1 = e_1$, $u_2 = e_2$, $u_3 = -e_1$ and $u_4 = -e_2$. The rectangle $[0, a] \times [0, b]$ has $h = (a, b, 0, 0)$, and a general member has $h = (h_1, h_2, h_3, h_4)$ with $h_1 + h_3 > 0$ and $h_2 + h_4 > 0$.
 
-@fig:alfe-class shows a pentagon $K$ and the polytope that we get when we move one facet line outward by a small amount. It has the same normals and the same fan, so it lies in the class of $K$. If we move a line too far, a neighbouring edge shrinks to a point and the polygon leaves the class.
+@fig:alfe-class shows a pentagon $K$ and the polytope that we get when we move one facet line outward by a small amount. It has the same normals and the same fan, so it lies in the class of $K$. For the regular pentagon the edge of the moved line gets shorter. If we move the line too far, this edge shrinks to a point, and the polygon becomes a quadrilateral, which is not in the class.
 
 ::: figure fig:alfe-class {fig=g26-alfe-class width=0.9}
-(a) A pentagon $K$ (thick) and the pentagon of the same class that we get when one edge line moves outward (thin). (b) When the edge line moves too far, the next edge shrinks to a point: the quadrilateral has fewer edges and leaves the class.
+(a) A pentagon $K$ (thick) and the pentagon of the same class that we get when one edge line moves outward (thin). (b) When the edge line moves too far, its own edge shrinks to a point: the quadrilateral has fewer edges and leaves the class.
 :::
 
 ## The space of facet numbers
