@@ -31,6 +31,7 @@ Alice has a list $a_1, \dots, a_n$ and Bob has a list $b_1, \dots, b_n$ of numbe
 :::
 
 ::: exercise exr:fing-double-exponent {level=2}
+
 1. Give a circuit of size $s$ in one variable whose polynomial has degree exactly $2^{s-1}$.
 2. Give a circuit of size $s \ge 2$ without variables whose value is $2^{2^{s-2}}$. How many bits does this number have?
 3. Compute the value of your circuit of part 2 for $s = 6$ modulo $7$, gate by gate.
