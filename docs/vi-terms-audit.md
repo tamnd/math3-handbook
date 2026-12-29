@@ -7218,7 +7218,16 @@ Terms that the plan homes, by chapter, with the other words that recur.
 | 7 | Stewart's theorem; Ptolemy's theorem; Ceva's theorem in sines; Fermat point | định lý Stewart; định lý Ptolemy; định lý Ceva dạng sin; điểm Fermat |
 | 8 | unit circle; Napoleon's theorem | đường tròn đơn vị; định lý Napoleon |
 | 9 | normalized coordinates; displacement vector | tọa độ chuẩn hóa; vectơ dịch chuyển |
-| 10 | centre and radius of inversion; inverse point; Steiner chain; arbelos | cực và bán kính nghịch đảo; điểm nghịch đảo; chuỗi Steiner; hình arbelos |
+| 9 | signed distance; vector along a line | khoảng cách đại số; vectơ dọc theo đường thẳng (nếu khác vectơ không: vectơ chỉ phương) |
+| 9 | normalized triple; not all equal | bộ ba chuẩn hóa; không đồng thời bằng nhau |
+| 9 | Conway numbers; triple of powers of the vertices | các số Conway; bộ ba phương tích của các đỉnh |
+| 9 | balance point; centre of gravity (mechanics) | điểm thăng bằng; khối tâm |
+| 9 | synthetic proof | chứng minh bằng hình học thuần túy (S16: chứng minh tổng hợp) |
+| 10 | centre and radius of inversion; inverse point; Steiner chain; arbelos | tâm và bán kính nghịch đảo (không dùng "cực", vì từ đó chỉ pole của Chương 11); điểm nghịch đảo; chuỗi Steiner; hình arbelos |
+| 10 | circle of inversion; inverse of A in ω; two inverse points | đường tròn nghịch đảo; điểm nghịch đảo của A đối với ω (dạng dài: khi lấy ω làm đường tròn nghịch đảo); hai điểm nghịch đảo của nhau |
+| 10 | fixed point; fixed line or circle | điểm đứng yên (được giữ nguyên); biến thành chính nó, là ảnh của chính nó |
+| 10 | twice is once; with O removed; curve | hai lần như không (chỉ là câu dễ nhớ), trong lời văn: mọi điểm trở về chỗ cũ; bỏ đi điểm O; đường cong |
+| 10 | closed chain; closes after m rounds; neighbouring circles; kind of tangency | chuỗi khép kín; khép kín sau đúng m vòng; hai đường tròn cạnh nhau; kiểu tiếp xúc |
 | 11 | pencil of lines; perspectivity; pole; polar; Apollonius circle; harmonic quadrilateral | chùm đường thẳng; phép phối cảnh; cực; đường đối cực; đường tròn Apollonius; tứ giác điều hòa |
 | 11 | Brocard's theorem; butterfly theorem; La Hire's theorem | định lý Brocard; định lý con bướm; định lý La Hire |
 | 12 | Pascal's theorem; Brianchon's theorem; Feuerbach's theorem; Feuerbach point | định lý Pascal; định lý Brianchon; định lý Feuerbach; điểm Feuerbach |

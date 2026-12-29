@@ -1,0 +1,7 @@
+# The labels of figs/G24/g24-cev-opening.py in Vietnamese.
+'(a)~medians': '(a)~đường trung tuyến'
+'(b)~bisectors': '(b)~đường phân giác'
+'(c)~altitudes': '(c)~đường cao'
+'(d)~touch points': '(d)~tiếp điểm'
+alt:
+  g24-cev-opening: 'Bốn hình xếp thành hai hàng, mỗi hàng hai hình, mỗi hình có cùng một tam giác nhọn ABC với ba cạnh khác nhau, B và C nằm trên cạnh đáy nằm ngang. (a) Ba đường trung tuyến cắt nhau tại G; các vạch giống nhau đánh dấu hai nửa của mỗi cạnh. (b) Ba đường phân giác của các góc cắt nhau tại I; các cung giống nhau đánh dấu hai nửa của mỗi góc. (c) Ba đường cao cắt nhau tại H; các ô vuông nhỏ cho thấy các góc vuông tại chân của chúng. (d) Đường tròn nội tiếp tiếp xúc với BC tại X, với CA tại Y và với AB tại Z, và các đường thẳng AX, BY và CZ cắt nhau tại một điểm nằm bên trong tam giác.'

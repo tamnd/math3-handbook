@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-cxg-napoleon.py in Vietnamese.
+'(a)~outside': '(a)~bên ngoài'
+'(b)~on the inner sides': '(b)~về phía trong'
+alt:
+  g24-cxg-napoleon: 'Hai hình với cùng một tam giác ABC: A ở trên, B ở phía dưới bên trái, C ở phía dưới bên phải. Hình trái: trên mỗi cạnh có một tam giác đều nằm bên ngoài ABC, và một tam giác đều nét đứt PQR nối các tâm của chúng. Hình phải: ba tam giác đều được vẽ cùng phía với ABC đối với mỗi cạnh, nên chúng chồng lên tam giác ABC, và một tam giác đều nét đứt nhỏ hơn nối các tâm P'', Q'', R'' của chúng. Một chấm đánh dấu trọng tâm G trong cả hai hình.'
