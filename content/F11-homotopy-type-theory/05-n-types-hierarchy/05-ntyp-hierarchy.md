@@ -103,23 +103,23 @@ Let $G$ and $H$ be finite groupoids. The product $G \times H$ has the pairs of o
 The program in examples/F11/levels computes these levels and checks the rule for products on random groupoids (@exr:ntyp-groupoid-levels). A finite model shows examples and proves no theorem.
 
 ```go file=examples/F11/levels/levels.go region=level
-    // Level returns the level of the groupoid: -2 if it has one component and
-    // all loop groups are trivial, -1 if it has no object, 0 if all loop groups
-    // are trivial and there are at least two components, and 1 otherwise.
-    func (g Groupoid) Level() int {
-        if len(g) == 0 {
-            return -1
-        }
-        for _, c := range g {
-            if len(c.Group) > 1 {
-                return 1
-            }
-        }
-        if len(g) == 1 {
-            return -2
-        }
-        return 0
+// Level returns the level of the groupoid: -2 if it has one component and
+// all loop groups are trivial, -1 if it has no object, 0 if all loop groups
+// are trivial and there are at least two components, and 1 otherwise.
+func (g Groupoid) Level() int {
+    if len(g) == 0 {
+        return -1
     }
+    for _, c := range g {
+        if len(c.Group) > 1 {
+            return 1
+        }
+    }
+    if len(g) == 1 {
+        return -2
+    }
+    return 0
+}
 ```
 
 ::: check chk:ntyp-hierarchy
