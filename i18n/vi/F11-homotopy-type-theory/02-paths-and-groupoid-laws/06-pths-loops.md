@@ -19,7 +19,7 @@ Một ánh xạ như vậy giữ điểm gốc sai khác một đường $f_0$ c
 ::: definition def:pths-loops (Không gian vòng) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 **Không gian vòng của một kiểu** $A$ tại $a$ là kiểu có điểm gốc
 $$\Omega(A, a) := (a = a, \mathrm{refl}_a).$$
-Các không gian vòng lặp lại là $\Omega^0(A, a) := (A, a)$ và $\Omega^{n+1}(A, a) := \Omega^n(\Omega(A, a))$. Một ánh xạ bảo toàn điểm gốc $(f, f_0) : (A, a) \to (B, b)$ cho ánh xạ bảo toàn điểm gốc $\Omega(f) : \Omega(A, a) \to \Omega(B, b)$ với
+Các không gian vòng bậc cao được định nghĩa bởi $\Omega^0(A, a) := (A, a)$ và $\Omega^{n+1}(A, a) := \Omega^n(\Omega(A, a))$. Một ánh xạ bảo toàn điểm gốc $(f, f_0) : (A, a) \to (B, b)$ cho ánh xạ bảo toàn điểm gốc $\Omega(f) : \Omega(A, a) \to \Omega(B, b)$ với
 $$\Omega(f)(q) := \bigl(f_0^{-1} \bullet \mathrm{ap}_f(q)\bigr) \bullet f_0,$$
 và với thành phần thứ hai là đường $\Omega(f)(\mathrm{refl}_a) \equiv f_0^{-1} \bullet f_0 = \mathrm{refl}_b$ của @thm:idty-groupoid.
 :::
@@ -52,7 +52,7 @@ Với $\alpha : p = q$ và $\beta : r = s$ như trên, $\alpha \star \beta = \al
 :::
 
 ::: proof
-Ta dùng bốn lần quy nạp, lần nào cũng là quy nạp đường có gốc. Theo quy nạp theo $\alpha$, ta lấy $q \equiv p$ và $\alpha \equiv \mathrm{refl}_p$. Theo quy nạp theo $\beta$, ta lấy $s \equiv r$ và $\beta \equiv \mathrm{refl}_r$. Bây giờ mục tiêu là
+Ta dùng bốn lần quy nạp, lần nào cũng là quy nạp đường có gốc. Quy nạp theo $\alpha$ cho phép ta lấy $q \equiv p$ và $\alpha \equiv \mathrm{refl}_p$. Quy nạp theo $\beta$ cho phép ta lấy $s \equiv r$ và $\beta \equiv \mathrm{refl}_r$. Bây giờ mục tiêu là
 $$(\mathrm{refl}_p \bullet_r r) \bullet (p \bullet_l \mathrm{refl}_r) = (p \bullet_l \mathrm{refl}_r) \bullet (\mathrm{refl}_p \bullet_r r),$$
 với mọi $c$ và $r : b = c$, và với mọi $b$ và $p : a = b$. Theo quy nạp đường có gốc theo $r$, ta lấy $c \equiv b$ và $r \equiv \mathrm{refl}_b$. Khi đó $\mathrm{refl}_p \bullet_r \mathrm{refl}_b \equiv \mathrm{refl}_p$. Viết $W := p \bullet_l \mathrm{refl}_{\mathrm{refl}_b}$. Mục tiêu là $\mathrm{refl} \bullet W = W \bullet \mathrm{refl}$, và vế phải là $W$. Theo quy nạp đường có gốc theo $p$, ta lấy $b \equiv a$ và $p \equiv \mathrm{refl}_a$. Khi đó
 $$W \equiv (\mathrm{lu}_{\mathrm{refl}} \bullet \mathrm{refl}) \bullet \mathrm{lu}_{\mathrm{refl}}^{-1} \equiv (\mathrm{refl} \bullet \mathrm{refl}) \bullet \mathrm{refl} \equiv \mathrm{refl}.$$
@@ -61,7 +61,7 @@ Vậy cả hai vế đều là $\mathrm{refl}$, và $\mathrm{refl}$ chứng minh
 
 ## Lập luận Eckmann-Hilton
 
-Trong $\Omega^2(A, a)$, cả bốn đường $p, q, r, s$ đều là $\mathrm{refl}_a$. Khi đó hai hợp thành ngang trở thành hợp thành dọc theo hai thứ tự, sai khác luật đơn vị. @fig:pths-eckmann-hilton vẽ các bước.
+Trong $\Omega^2(A, a)$, cả bốn đường $p, q, r, s$ đều là $\mathrm{refl}_a$. Khi đó hai hợp thành ngang trở thành hai hợp thành dọc với thứ tự ngược nhau, sai khác luật đơn vị. @fig:pths-eckmann-hilton vẽ các bước.
 
 ::: theorem thm:pths-eckmann-hilton (Eckmann-Hilton) {lean="none: a synthetic statement on 2-loops; the algebraic form in this section has a tie"}
 Với $\alpha, \beta : \Omega^2(A, a)$, có một đường $\alpha \bullet \beta = \beta \bullet \alpha$.
@@ -70,10 +70,10 @@ Với $\alpha, \beta : \Omega^2(A, a)$, có một đường $\alpha \bullet \bet
 ::: proof
 Lấy $p \equiv q \equiv r \equiv s \equiv \mathrm{refl}_a$. Ta tính hai hợp thành ngang, và chỉ rõ từng chỗ mà một luật đơn vị của $\mathrm{refl}$ xuất hiện.
 
-1. Phép ghép râu bên phải với $\mathrm{refl}$ tính được theo định nghĩa của nó: $\alpha \bullet_r \mathrm{refl}_a \equiv \alpha$, còn $\beta$ không bị động tới.
+1. Phép ghép râu bên phải với $\mathrm{refl}$ tính được theo định nghĩa của nó: $\alpha \bullet_r \mathrm{refl}_a \equiv \alpha$, còn $\beta$ giữ nguyên.
 2. Phép ghép râu bên trái với $\mathrm{refl}$ tính được, vì $\mathrm{lu}_{\mathrm{refl}} \equiv \mathrm{refl}$: $\mathrm{refl}_a \bullet_l \beta \equiv \mathrm{refl} \bullet \beta$.
 3. Vậy $\alpha \star \beta \equiv \alpha \bullet (\mathrm{refl} \bullet \beta)$ và $\alpha \star' \beta \equiv (\mathrm{refl} \bullet \beta) \bullet \alpha$.
-4. Luật đơn vị trái ở cao hơn một tầng là một 3-đường $\mathrm{lu}_\beta : \mathrm{refl} \bullet \beta = \beta$ trong kiểu $\mathrm{refl}_a = \mathrm{refl}_a$. Nó bỏ đi $\mathrm{refl}$ còn sót lại.
+4. Luật đơn vị bên trái ở cao hơn một tầng là một 3-đường $\mathrm{lu}_\beta : \mathrm{refl} \bullet \beta = \beta$ trong kiểu $\mathrm{refl}_a = \mathrm{refl}_a$. Nó bỏ đi $\mathrm{refl}$ còn sót lại.
 
 Bây giờ nối các đường lại thành một chuỗi:
 $$\alpha \bullet \beta = \alpha \bullet (\mathrm{refl} \bullet \beta) \equiv \alpha \star \beta = \alpha \star' \beta \equiv (\mathrm{refl} \bullet \beta) \bullet \alpha = \beta \bullet \alpha.$$
@@ -98,7 +98,7 @@ với mọi $a, b, c, d \in X$. Khi đó $e = e'$, hai phép toán bằng nhau, 
 Trước hết $e = e \ast e = (e \circ e') \ast (e' \circ e) = (e \ast e') \circ (e' \ast e) = e' \circ e' = e'$, theo tính chất của các đơn vị và luật hoán đổi. Tiếp theo $a \ast b = (a \circ e) \ast (e \circ b) = (a \ast e) \circ (e \ast b) = a \circ b$. Vậy hai phép toán là một, và ta viết phép toán đó bằng cách đặt hai phần tử cạnh nhau. Khi đó $ab = (ea)(be) = (eb)(ae) = ba$ theo luật hoán đổi với $(a, b, c, d) := (e, a, b, e)$. Cuối cùng $(ab)c = (ab)(ec) = (ae)(bc) = a(bc)$.
 :::
 
-Định lý `EckmannHilton.mul_comm` gắn với mệnh đề này chỉ phủ tính giao hoán, và cũng tệp Mathlib đó chứng minh các khẳng định còn lại dưới các tên `EckmannHilton.one`, `EckmannHilton.mul` và `EckmannHilton.mul_assoc`. Trong chứng minh của @thm:pths-eckmann-hilton, hai phép toán là $\bullet$ và $\star$. @exr:pths-interchange chứng minh luật hoán đổi cho các 2-đường, và @exr:pths-interchange-count đếm các cặp phép toán trên những tập nhỏ.
+Định lý `EckmannHilton.mul_comm` gắn với mệnh đề này chỉ nói về tính giao hoán, và cũng tệp Mathlib đó chứng minh các khẳng định còn lại dưới các tên `EckmannHilton.one`, `EckmannHilton.mul` và `EckmannHilton.mul_assoc`. Trong chứng minh của @thm:pths-eckmann-hilton, hai phép toán là $\bullet$ và $\star$. @exr:pths-interchange chứng minh luật hoán đổi cho các 2-đường, và @exr:pths-interchange-count đếm các cặp phép toán trên những tập nhỏ.
 
 ::: check chk:pths-loops
 

@@ -19,20 +19,20 @@ reviewed_by: ""
 
 1. Hạng thức thứ nhất và thứ ba rút gọn được. Hạng thức $p \bullet \mathrm{refl}_y$ rút gọn về $p$, và $(p \bullet \mathrm{refl}_y)^{-1}$ rút gọn về $p^{-1}$, là một hạng thức bị kẹt. Hạng thức $\mathrm{refl}_x \bullet p$ bị kẹt ngay từ đầu.
 2. Nó là $\mathrm{refl}_{\mathrm{refl}_y}$. Kiểu của nó phải là $\mathrm{refl}_y \bullet \mathrm{refl}_y = \mathrm{refl}_y$, và vế trái rút gọn về $\mathrm{refl}_y$ theo quy tắc $p \bullet \mathrm{refl} \equiv p$.
-3. Trước hết, $\mathrm{assoc}_{p, q, q^{-1}}^{-1}$, được chuyển bằng $\mathrm{ap}$ của $t \mapsto t \bullet p^{-1}$, cho một đường tới $(p \bullet (q \bullet q^{-1})) \bullet p^{-1}$. Tiếp theo, luật nghịch đảo $q \bullet q^{-1} = \mathrm{refl}_y$, được chuyển bằng $\mathrm{ap}$ của $t \mapsto (p \bullet t) \bullet p^{-1}$, cho một đường tới $(p \bullet \mathrm{refl}) \bullet p^{-1} \equiv p \bullet p^{-1}$. Cuối cùng, luật nghịch đảo cho $p$ cho $\mathrm{refl}_x$. Các luật đã dùng là $\mathrm{assoc}$, luật nghịch đảo hai lần, và luật đơn vị phải theo định nghĩa.
+3. Trước hết, $\mathrm{assoc}_{p, q, q^{-1}}^{-1}$, được chuyển bằng $\mathrm{ap}$ của $t \mapsto t \bullet p^{-1}$, cho một đường tới $(p \bullet (q \bullet q^{-1})) \bullet p^{-1}$. Tiếp theo, luật nghịch đảo $q \bullet q^{-1} = \mathrm{refl}_y$, được chuyển bằng $\mathrm{ap}$ của $t \mapsto (p \bullet t) \bullet p^{-1}$, cho một đường tới $(p \bullet \mathrm{refl}) \bullet p^{-1} \equiv p \bullet p^{-1}$. Cuối cùng, luật nghịch đảo của $p$ dẫn tới $\mathrm{refl}_x$. Các luật đã dùng là $\mathrm{assoc}$, luật nghịch đảo hai lần, và luật đơn vị bên phải, vốn đúng theo định nghĩa.
 :::
 
 ::: answer chk:pths-action
 
 1. Nó là một vòng $f(y) = f(y)$, vì $\mathrm{ap}_f(p^{-1}) : f(y) = f(x)$ và $\mathrm{ap}_f(p) : f(x) = f(y)$.
 2. $\mathrm{apd}_f(p) : \mathrm{transport}^P(p, f(x)) = f(y)$, một đường trong $B$. Khi $p$ là một biến, vế trái không rút gọn về $f(x)$.
-3. Đường này có kiểu $\mathrm{refl} \bullet \mathrm{ap}_g(p) = \mathrm{ap}_f(p) \bullet \mathrm{refl}$, tức là $\mathrm{refl} \bullet \mathrm{ap}_f(p) = \mathrm{ap}_f(p)$. Đó là một luật đơn vị trái.
+3. Đường này có kiểu $\mathrm{refl} \bullet \mathrm{ap}_g(p) = \mathrm{ap}_f(p) \bullet \mathrm{refl}$, tức là $\mathrm{refl} \bullet \mathrm{ap}_f(p) = \mathrm{ap}_f(p)$. Đó là một luật đơn vị bên trái.
 :::
 
 ::: answer chk:pths-transport
 
 1. Kết quả là $q$, theo quy tắc tính của phép vận chuyển, $\mathrm{transport}^P(\mathrm{refl}_x, u) \equiv u$. Nó khớp với phần 2 của @thm:pths-transport-paths, vì $q \bullet \mathrm{refl}_x \equiv q$.
-2. Nó là $\mathrm{transport}^P(p, u) = v$, một đường trong $B$. Nó không phải là $u = v$ theo định nghĩa, nhưng @exr:pths-transport-const cho một đường $c : \mathrm{transport}^P(p, u) = u$, nên hai kiểu tương đương với nhau. Các ánh xạ $t \mapsto c^{-1} \bullet t$ và $t \mapsto c \bullet t$ đi theo hai chiều, và $\mathrm{assoc}$, các luật nghịch đảo và $\mathrm{lu}$ chỉ ra rằng mỗi ánh xạ là nghịch đảo trái và cũng là nghịch đảo phải của ánh xạ kia.
+2. Nó là $\mathrm{transport}^P(p, u) = v$, một đường trong $B$. Kiểu này không bằng $u = v$ theo định nghĩa, nhưng @exr:pths-transport-const cho một đường $c : \mathrm{transport}^P(p, u) = u$, nên hai kiểu tương đương với nhau. Các ánh xạ $t \mapsto c^{-1} \bullet t$ và $t \mapsto c \bullet t$ đi theo hai chiều, và $\mathrm{assoc}$, các luật nghịch đảo và $\mathrm{lu}$ chỉ ra rằng mỗi ánh xạ là nghịch đảo bên trái và cũng là nghịch đảo bên phải của ánh xạ kia.
 3. Nó cho $\mathrm{transport}^{z \mapsto z = z}(q, q) = (q^{-1} \bullet q) \bullet q$. Nhờ luật nghịch đảo và $\mathrm{lu}$, vế phải bằng $q$.
 :::
 
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 1. $(\mathrm{refl}_x, \mathrm{refl}_u)$. Định nghĩa cho $(\mathrm{refl}_{\mathrm{pr}_1(x, u)}, \mathrm{refl}_{\mathrm{pr}_2(x, u)})$, và các phép chiếu tính được trên cặp này.
 2. Kiểu $(\mathrm{refl})_*(u) = v$, tức là $u = v$ trong $P(0_{\mathbf{2}})$ theo quy tắc của phép vận chuyển.
-3. $\lambda v.\, \mathrm{transport}^{z \mapsto C}\bigl(p, f(\mathrm{transport}^P(p^{-1}, v))\bigr)$. Phép vận chuyển ở ngoài diễn ra trong một họ hằng. Nó không tính được khi $p$ là một biến, nhưng @exr:pths-transport-const bỏ nó đi sai khác một đường.
+3. $\lambda v.\, \mathrm{transport}^{z \mapsto C}\bigl(p, f(\mathrm{transport}^P(p^{-1}, v))\bigr)$. Phép vận chuyển ở ngoài diễn ra trong một họ hằng. Nó không tính được khi $p$ là một biến, nhưng @exr:pths-transport-const cho phép bỏ nó đi, sai khác một đường.
 :::
 
 ::: answer chk:pths-loops
@@ -61,7 +61,7 @@ reviewed_by: ""
 
 1. Hai: các phần tử chuyển $2$ thành $3$ là $(2\,3)$ và $(1\,2\,3)$.
 2. Một thành phần, vì tác động này bắc cầu. Nhóm con ổn định của $0$ là $\{0\}$, nên có một mũi tên từ $0$ tới $0$.
-3. Mô hình đọc $x = y$ như tập các mũi tên từ $x$ tới $y$, và ở phía trên tập đó chỉ có các mũi tên đồng nhất. Vậy $\ell = \ell$ có đúng một phần tử, là phần tử đồng nhất của $\ell$.
+3. Mô hình đọc $x = y$ như tập các mũi tên từ $x$ tới $y$, và ở phía trên tập đó chỉ có các mũi tên đồng nhất. Vậy $\ell = \ell$ có đúng một phần tử, là mũi tên đồng nhất của $\ell$.
 :::
 
 ## Bài tập
@@ -94,7 +94,7 @@ Ta chứng minh khẳng định cho mọi $w, w' : A \times B$, với hai nhân 
 3. $D(E(e)) = e$. Theo quy nạp đường có gốc theo $e$, ta lấy $e \equiv \mathrm{refl}_w$. Nhờ hàm khử của $\Sigma$ áp dụng cho $w$, ta lấy $w \equiv (a, b)$. Khi đó $E(\mathrm{refl}) \equiv (\mathrm{refl}_a, \mathrm{refl}_b)$, và $D$ của cặp này là $\mathrm{refl}_{(a, b)}$. Vậy $\mathrm{refl}$ chứng minh phần này.
 4. $E(D(s, t)) = (s, t)$. Với các phép quy về như ở bước 2, $D(\mathrm{refl}, \mathrm{refl}) \equiv \mathrm{refl}$ và $E(\mathrm{refl}) \equiv (\mathrm{refl}, \mathrm{refl})$. Vậy $\mathrm{refl}$ chứng minh phần này.
 
-Do đó $D$ vừa là nghịch đảo trái vừa là nghịch đảo phải của $E$, với các họ đường của bước 3 và bước 4. Đó là dữ liệu của @def:idty-equivalence.
+Do đó $D$ vừa là nghịch đảo bên trái vừa là nghịch đảo bên phải của $E$, với các họ đường của bước 3 và bước 4. Đó là dữ liệu của @def:idty-equivalence.
 :::
 
 ::: solution exr:pths-transport-fixed-end
@@ -124,8 +124,8 @@ Lấy $a' := a$ và $b' := b$ trong @exr:pths-product. Ánh xạ $E$ ở đó l�
 1. Họ mã là $\mathrm{code}$, được định nghĩa bằng đệ quy theo danh sách thứ nhất rồi theo danh sách thứ hai.
 2. Tâm $r(l) : \mathrm{code}(l, l)$ được định nghĩa bằng đệ quy theo $l$: $r(\mathrm{nil}) := \star$ và $r(\mathrm{cons}(a, l)) := (\mathrm{refl}_a, r(l))$.
 3. Định nghĩa $\mathrm{decode}(l, l', c) : l = l'$ bằng quy nạp theo $l$ rồi theo $l'$. Với hai danh sách rỗng, lấy $\mathrm{refl}_{\mathrm{nil}}$. Trong các trường hợp hỗn hợp, $c : \mathbf{0}$. Với $\mathrm{cons}(a, l)$ và $\mathrm{cons}(a', l')$, viết $c \equiv (e, d)$ nhờ hàm khử của $\Sigma$, và lấy $e \equiv \mathrm{refl}_a$ nhờ quy nạp đường có gốc. Sau đó đặt $\mathrm{decode} := \mathrm{ap}_{\mathrm{cons}(a, -)}(\mathrm{decode}(l, l', d))$.
-4. (E1) là $\mathrm{decode}(l, l, r(l)) = \mathrm{refl}_l$, bằng quy nạp theo $l$. Với $\mathrm{nil}$, nó là $\mathrm{refl}$. Với $\mathrm{cons}(a, l)$, vế trái là $\mathrm{ap}_{\mathrm{cons}(a, -)}(\mathrm{decode}(l, l, r(l)))$, và $\mathrm{ap}$ của $\mathrm{ap}_{\mathrm{cons}(a, -)}$ áp dụng cho giả thiết quy nạp kết thúc tại $\mathrm{refl}$.
-5. (E2) là $\mathrm{encode}_l(l', \mathrm{decode}(l, l', c)) = c$, bằng quy nạp theo $l$ cho mọi $l'$ và $c$, rồi theo $l'$. Với hai danh sách rỗng, lấy $c \equiv \star$, và cả hai vế đều là $\star$. Các trường hợp hỗn hợp dùng hàm khử của $\mathbf{0}$. Với hai danh sách $\mathrm{cons}(a, l)$ và $\mathrm{cons}(a, l')$ cùng $c \equiv (\mathrm{refl}_a, d)$, viết $q := \mathrm{decode}(l, l', d)$. Phần 3 của @prop:pths-transport-laws với $f := \mathrm{cons}(a, -)$ biến vế trái thành một phép vận chuyển dọc theo $q$ trong họ $z \mapsto (a = a) \times \mathrm{code}(l, z)$. Một phép vận chuyển trong $z \mapsto C \times Q(z)$ chuyển $(c', w)$ thành $(c', q_*(w))$, sai khác một đường, bằng quy nạp theo $q$. Vậy vế trái bằng $(\mathrm{refl}_a, \mathrm{encode}_l(l', q))$, và giả thiết quy nạp cho $(\mathrm{refl}_a, d)$.
+4. (E1) là $\mathrm{decode}(l, l, r(l)) = \mathrm{refl}_l$, được chứng minh bằng quy nạp theo $l$. Với $\mathrm{nil}$, nó là $\mathrm{refl}$. Với $\mathrm{cons}(a, l)$, vế trái là $\mathrm{ap}_{\mathrm{cons}(a, -)}(\mathrm{decode}(l, l, r(l)))$, và $\mathrm{ap}$ của $\mathrm{ap}_{\mathrm{cons}(a, -)}$ áp dụng cho giả thiết quy nạp kết thúc tại $\mathrm{refl}$.
+5. (E2) là $\mathrm{encode}_l(l', \mathrm{decode}(l, l', c)) = c$, được chứng minh bằng quy nạp theo $l$ cho mọi $l'$ và $c$, rồi theo $l'$. Với hai danh sách rỗng, lấy $c \equiv \star$, và cả hai vế đều là $\star$. Các trường hợp hỗn hợp dùng hàm khử của $\mathbf{0}$. Với hai danh sách $\mathrm{cons}(a, l)$ và $\mathrm{cons}(a, l')$ cùng $c \equiv (\mathrm{refl}_a, d)$, viết $q := \mathrm{decode}(l, l', d)$. Phần 3 của @prop:pths-transport-laws với $f := \mathrm{cons}(a, -)$ biến vế trái thành một phép vận chuyển dọc theo $q$ trong họ $z \mapsto (a = a) \times \mathrm{code}(l, z)$. Một phép vận chuyển trong $z \mapsto C \times Q(z)$ chuyển $(c', w)$ thành $(c', q_*(w))$, sai khác một đường, và điều này được chứng minh bằng quy nạp theo $q$. Vậy vế trái bằng $(\mathrm{refl}_a, \mathrm{encode}_l(l', q))$, và giả thiết quy nạp cho $(\mathrm{refl}_a, d)$.
 6. @lem:pths-encode-decode cho $(l = l') \simeq \mathrm{code}(l, l')$. Vì $\mathrm{code}(\mathrm{nil}, \mathrm{cons}(a, l)) \equiv \mathbf{0}$, một đường $\mathrm{nil} = \mathrm{cons}(a, l)$ cho một phần tử của $\mathbf{0}$.
 :::
 
@@ -196,9 +196,9 @@ Nó tìm thấy $1$, $4$ và $27$ cặp với $n = 1, 2, 3$, trong số $1$, $16
 :::
 
 ::: solution exr:pths-pentagon-one
-Gọi $\iota : \mathrm{ap}_{\mathrm{id}}(e) = e$ là đường của @prop:pths-ap-laws phần 4, và đặt $\mu := \mathrm{lu}_{\mathrm{ap}_{\mathrm{id}}(e)} : \mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(e) = \mathrm{ap}_{\mathrm{id}}(e)$. Khi đó $\iota^{-1} \bullet \mu^{-1} : e = \mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(e)$ chứng minh mục tiêu. Cùng với các phép tính trong chứng minh của @prop:pths-pentagon, điều này cho ngũ giác với $s \equiv \mathrm{refl}$, và do đó với mọi $s$ nhờ phép quy nạp theo $s$.
+Gọi $\iota : \mathrm{ap}_{\mathrm{id}}(e) = e$ là đường của @prop:pths-ap-laws phần 4, và đặt $\mu := \mathrm{lu}_{\mathrm{ap}_{\mathrm{id}}(e)} : \mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(e) = \mathrm{ap}_{\mathrm{id}}(e)$. Khi đó $\iota^{-1} \bullet \mu^{-1} : e = \mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(e)$ chứng minh mục tiêu. Cùng với các phép tính trong chứng minh của @prop:pths-pentagon, điều này cho luật ngũ giác với $s \equiv \mathrm{refl}$, và do đó với mọi $s$ nhờ phép quy nạp theo $s$.
 
-Quy nạp đường có gốc (@thm:mltt-based-induction) chứng minh các phát biểu có dạng $\prod_{z : A} \prod_{s : y = z} C(z, s)$. Ngũ giác cho một $s$ cố định không có dạng này, vì đầu cuối $z$ của $s$ đã cố định. Vì vậy ta phát biểu ngũ giác cho mọi $z$ và $s$, với $p$, $q$ và $r$ cố định. Động cơ này đúng kiểu, vì các kiểu của $p$, $q$ và $r$ không nhắc tới $z$.
+Quy nạp đường có gốc (@thm:mltt-based-induction) chứng minh các phát biểu có dạng $\prod_{z : A} \prod_{s : y = z} C(z, s)$. Luật ngũ giác cho một $s$ cố định không có dạng này, vì đầu cuối $z$ của $s$ đã cố định. Vì vậy ta phát biểu luật ngũ giác cho mọi $z$ và $s$, với $p$, $q$ và $r$ cố định. Động cơ này đúng kiểu, vì các kiểu của $p$, $q$ và $r$ không nhắc tới $z$.
 :::
 
 ::: solution exr:pths-lean-eckmann-hilton
@@ -215,5 +215,5 @@ example {X : Type} (m₁ m₂ : X → X → X) (e₁ e₂ : X)
   exact (EckmannHilton.mul_comm h₁ h₂ distrib).comm a b
 ```
 
-Mỗi đơn vị chỉ cần `IsUnital` cho phép toán của chính nó: $e_1$ là một đơn vị trái và phải của $m_1$, và $e_2$ là một đơn vị trái và phải của $m_2$. Không giả thiết nào liên hệ hai đơn vị với nhau. Đẳng thức $e_1 = e_2$ là một hệ quả, `EckmannHilton.one`, và nó ứng với bước đầu trong chứng minh của @prop:pths-eckmann-hilton-sets. Mệnh đề đó đòi hỏi một tập hợp, còn Lean không cần giả thiết như vậy: đẳng thức của nó là một mệnh đề có tính không phân biệt chứng minh, nên trong Lean mọi kiểu đều xử sự như một tập hợp.
+Mỗi đơn vị chỉ cần `IsUnital` cho phép toán của chính nó: $e_1$ là một đơn vị bên trái và bên phải của $m_1$, và $e_2$ là một đơn vị bên trái và bên phải của $m_2$. Không giả thiết nào liên hệ hai đơn vị với nhau. Đẳng thức $e_1 = e_2$ là một hệ quả, `EckmannHilton.one`, và nó ứng với bước đầu trong chứng minh của @prop:pths-eckmann-hilton-sets. Mệnh đề đó đòi hỏi một tập hợp, còn Lean không cần giả thiết như vậy: đẳng thức của nó là một mệnh đề có tính không phân biệt chứng minh, nên trong Lean mọi kiểu đều xử sự như một tập hợp.
 :::

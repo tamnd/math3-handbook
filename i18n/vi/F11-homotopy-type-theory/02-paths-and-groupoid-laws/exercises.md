@@ -42,7 +42,7 @@ Cho $P : A \to \mathcal{U}$, $p : x = y$, $q : y = z$, $u : P(x)$, $v : P(y)$ v�
 :::
 
 ::: exercise exr:pths-loop-product {level=2}
-Cho $(A, a)$ và $(B, b)$ là các kiểu có điểm gốc. Chứng minh rằng kiểu các vòng tại $(a, b)$ trong $A \times B$ tương đương với $(a = a) \times (b = b)$. Chỉ ra rằng ánh xạ của bạn chuyển $\mathrm{refl}_{(a, b)}$ thành $(\mathrm{refl}_a, \mathrm{refl}_b)$ theo định nghĩa, và rằng nó chuyển phép nối của hai vòng thành cặp các phép nối, sai khác một đường.
+Cho $(A, a)$ và $(B, b)$ là các kiểu có điểm gốc. Chứng minh rằng kiểu các vòng tại $(a, b)$ trong $A \times B$ tương đương với $(a = a) \times (b = b)$. Chỉ ra rằng ánh xạ của bạn chuyển $\mathrm{refl}_{(a, b)}$ thành $(\mathrm{refl}_a, \mathrm{refl}_b)$ theo định nghĩa, và rằng nó chuyển kết quả nối hai vòng thành cặp gồm hai kết quả nối tương ứng, sai khác một đường.
 :::
 
 ::: exercise exr:pths-list-codes {level=2}

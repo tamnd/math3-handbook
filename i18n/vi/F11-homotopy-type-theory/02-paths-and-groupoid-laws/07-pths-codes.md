@@ -28,11 +28,11 @@ rồi kết luận bằng @lem:pths-encode-decode.
 Ta chọn họ mã, tâm và $\mathrm{decode}$. Khi đó phép vận chuyển xác định $\mathrm{encode}$.
 
 ::: lemma lem:pths-encode-decode (Mã hóa và giải mã là nghịch đảo của nhau) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
-Với một họ mã tại $a_0$ thỏa mãn (E1) và (E2), ánh xạ $\mathrm{encode}(x, -) : (a_0 = x) \to \mathrm{code}(x)$ là một tương đương với mỗi $x : A$, trong đó $\mathrm{decode}(x, -)$ là nghịch đảo trái và cũng là nghịch đảo phải.
+Với một họ mã tại $a_0$ thỏa mãn (E1) và (E2) và với mỗi $x : A$, ánh xạ $\mathrm{encode}(x, -) : (a_0 = x) \to \mathrm{code}(x)$ là một tương đương, trong đó $\mathrm{decode}(x, -)$ là nghịch đảo bên trái và cũng là nghịch đảo bên phải.
 :::
 
 ::: proof
-Thứ nhất, $\mathrm{decode}(x, \mathrm{encode}(x, p)) = p$ với mọi $x$ và $p : a_0 = x$. Theo quy nạp đường có gốc theo $p$, ta có thể lấy $x \equiv a_0$ và $p \equiv \mathrm{refl}_{a_0}$. Khi đó $\mathrm{encode}(a_0, \mathrm{refl}) \equiv c_0$ theo quy tắc của phép vận chuyển, và mục tiêu là $\mathrm{decode}(a_0, c_0) = \mathrm{refl}_{a_0}$. Đó là (E1). Thứ hai, (E2) nói rằng $\mathrm{decode}(x, -)$ là một nghịch đảo phải. Vậy $\mathrm{decode}(x, -)$ vừa là nghịch đảo trái vừa là nghịch đảo phải, và đó là dữ liệu của @def:idty-equivalence.
+Thứ nhất, $\mathrm{decode}(x, \mathrm{encode}(x, p)) = p$ với mọi $x$ và $p : a_0 = x$. Theo quy nạp đường có gốc theo $p$, ta có thể lấy $x \equiv a_0$ và $p \equiv \mathrm{refl}_{a_0}$. Khi đó $\mathrm{encode}(a_0, \mathrm{refl}) \equiv c_0$ theo quy tắc của phép vận chuyển, và mục tiêu là $\mathrm{decode}(a_0, c_0) = \mathrm{refl}_{a_0}$. Đó là (E1). Thứ hai, (E2) nói rằng $\mathrm{decode}(x, -)$ là một nghịch đảo bên phải. Vậy $\mathrm{decode}(x, -)$ vừa là nghịch đảo bên trái vừa là nghịch đảo bên phải, và đó là dữ liệu của @def:idty-equivalence.
 :::
 
 Chứng minh của bổ đề chỉ dùng quy nạp đường theo $p$, nên trong mỗi lần áp dụng, phần việc thật sự nằm ở (E1) và (E2). Trong mỗi áp dụng dưới đây, ta đi theo cùng sáu bước.
@@ -65,7 +65,7 @@ Ta đi theo sáu bước, với $A + B$ thay cho $A$ và $\mathrm{inl}(a_0)$ là
 Các phát biểu cho $\mathrm{inr}(b_0)$ suy ra bằng cùng những bước đó, với vai trò của $\mathrm{inl}$ và $\mathrm{inr}$ đổi cho nhau.
 :::
 
-Theo @thm:pths-coproduct, $\mathrm{inl}(a) \ne \mathrm{inr}(b)$, và $\mathrm{ap}_{\mathrm{inl}}$ là một tương đương $(a_0 = a) \simeq (\mathrm{inl}(a_0) = \mathrm{inl}(a))$: nó chính là $\mathrm{decode}$, và $\mathrm{encode}$ là nghịch đảo trái và cũng là nghịch đảo phải của nó, với hai đường trong chứng minh của @lem:pths-encode-decode.
+Theo @thm:pths-coproduct, $\mathrm{inl}(a) \ne \mathrm{inr}(b)$, và $\mathrm{ap}_{\mathrm{inl}}$ là một tương đương $(a_0 = a) \simeq (\mathrm{inl}(a_0) = \mathrm{inl}(a))$: nó chính là $\mathrm{decode}$, và $\mathrm{encode}$ là nghịch đảo bên trái và cũng là nghịch đảo bên phải của nó, với hai đường trong chứng minh của @lem:pths-encode-decode.
 
 ## Các đường trong kiểu các số tự nhiên
 
@@ -94,7 +94,7 @@ Bước giữa là phần 3 của @prop:pths-transport-laws với $f := \mathrm{
 Mã của cặp $(2, 3)$ được tính trong ba bước: $\mathrm{code}(2, 3) \equiv \mathrm{code}(1, 2) \equiv \mathrm{code}(0, 1) \equiv \mathbf{0}$. Vậy $\mathrm{encode}_2(3, -)$ là một hàm $(2 = 3) \to \mathbf{0}$. Một trình kiểm tra kiểu chấp nhận kiểu này vì đích của nó rút gọn được. Với cặp $(3, 3)$, mã rút gọn về $\mathbf{1}$, nên $3 = 3$ tương đương với $\mathbf{1}$, và mọi đường $3 = 3$ đều bằng $\mathrm{refl}_3$. Với $p : 3 = 3$, ta có $p = \mathrm{decode}(3, 3, \mathrm{encode}_3(3, p))$, mã $\mathrm{encode}_3(3, p)$ là $\star$ sai khác một đường, và $\mathrm{decode}(3, 3, \star) = \mathrm{refl}_3$ theo (E1).
 :::
 
-Điều tương tự đúng với mọi $n$, vì $\mathrm{code}(n, n) \simeq \mathbf{1}$ bằng quy nạp theo $n$. Chương 5 chứng minh điều đó cho mọi kiểu có đẳng thức quyết định được.
+Điều tương tự đúng với mọi $n$, vì $\mathrm{code}(n, n) \simeq \mathbf{1}$, được chứng minh bằng quy nạp theo $n$. Chương 5 chứng minh điều đó cho mọi kiểu có đẳng thức quyết định được.
 
 ::: check chk:pths-codes
 

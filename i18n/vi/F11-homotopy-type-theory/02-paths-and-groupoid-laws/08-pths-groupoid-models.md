@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các luật của @sec:pths-concatenation đúng nhờ các đường. Nếu ta quên đi các đường ở những tầng cao hơn và chỉ giữ lại các luật ở dạng đẳng thức, ta được một cấu trúc của đại số. Một phạm trù gồm các vật, một tập các mũi tên từ mỗi vật tới mỗi vật, và một phép hợp thành có tính kết hợp với một mũi tên đồng nhất tại mỗi vật. Một grupoit là một phạm trù trong đó mỗi mũi tên có một nghịch đảo. Mục này dựng các grupoit hữu hạn trong các tập hợp và tính toán với chúng, như những hình ảnh của các kiểu. Một mô hình hữu hạn không chứng minh được định lý nào của lý thuyết kiểu.
+Các luật của @sec:pths-concatenation đúng sai khác các đường. Nếu ta quên đi các đường ở những tầng cao hơn và chỉ giữ lại các luật ở dạng đẳng thức, ta được một cấu trúc của đại số. Một phạm trù gồm các vật, một tập các mũi tên từ vật này tới vật kia với mỗi cặp vật, và một phép hợp thành có tính kết hợp với một mũi tên đồng nhất tại mỗi vật. Một grupoit là một phạm trù trong đó mỗi mũi tên có một nghịch đảo. Mục này dựng các grupoit hữu hạn từ các tập hợp và tính toán với chúng, như những hình ảnh của các kiểu. Một mô hình hữu hạn không chứng minh được định lý nào của lý thuyết kiểu.
 
 ## Grupoit tác động
 
@@ -31,9 +31,9 @@ $$\sum_{C} \frac{1}{|G_{x_C}|} = \frac{|X|}{|G|}.$$
 ::: proof
 
 1. Nếu $g \cdot x = y$ và $h \cdot y = z$, thì $(hg) \cdot x = h \cdot (g \cdot x) = z$, nên hợp thành là một mũi tên từ $x$ tới $z$. Đơn vị thỏa mãn $e \cdot x = x$, và $eg = g = ge$. Phép hợp thành có tính kết hợp, vì phép nhân của $G$ có tính kết hợp. Nghịch đảo của $g$ từ $x$ tới $y$ là $g^{-1}$, vì $g^{-1} \cdot y = g^{-1} \cdot (g \cdot x) = x$.
-2. Có một mũi tên từ $x$ tới $y$ đúng khi $y = g \cdot x$ với một $g$ nào đó, tức là khi $y$ nằm trong quỹ đạo $G \cdot x$.
-3. Các mũi tên từ $x$ tới $x$ là các $g$ với $g \cdot x = x$, tức là $G_x$, và hợp thành của chúng là phép nhân của $G$. Cho $g \cdot x = y$ và $h \in G_x$. Khi đó $(g h g^{-1}) \cdot y = g \cdot (h \cdot x) = g \cdot x = y$, nên $g h g^{-1} \in G_y$. Ánh xạ $h \mapsto g h g^{-1}$ bảo toàn tích, và $k \mapsto g^{-1} k g$ là nghịch đảo của nó theo cùng phép tính đó. Một phần tử $k$ là một mũi tên từ $x$ tới $y$ đúng khi $g^{-1} k \in G_x$, nên các mũi tên từ $x$ tới $y$ tạo thành lớp kề $g G_x$, có $|G_x|$ phần tử.
-4. Theo định lý quỹ đạo và nhóm con ổn định (@thm:act-orbit-stabilizer), $|C| \cdot |G_x| = |G|$ với mỗi $x$ trong một thành phần $C$. Vậy $1 / |G_{x_C}| = |C| / |G|$. Các quỹ đạo tạo thành một phân hoạch của $X$ (@prop:act-orbits-partition), nên tổng các số $|C|$ là $|X|$.
+2. Có một mũi tên từ $x$ tới $y$ khi và chỉ khi $y = g \cdot x$ với một $g$ nào đó, tức là khi $y$ nằm trong quỹ đạo $G \cdot x$.
+3. Các mũi tên từ $x$ tới $x$ là các $g$ với $g \cdot x = x$, tức là $G_x$, và hợp thành của chúng là phép nhân của $G$. Cho $g \cdot x = y$ và $h \in G_x$. Khi đó $(g h g^{-1}) \cdot y = g \cdot (h \cdot x) = g \cdot x = y$, nên $g h g^{-1} \in G_y$. Ánh xạ $h \mapsto g h g^{-1}$ bảo toàn tích, và $k \mapsto g^{-1} k g$ là nghịch đảo của nó theo cùng phép tính đó. Một phần tử $k$ là một mũi tên từ $x$ tới $y$ khi và chỉ khi $g^{-1} k \in G_x$, nên các mũi tên từ $x$ tới $y$ tạo thành lớp kề $g G_x$, có $|G_x|$ phần tử.
+4. Theo định lý quỹ đạo-nhóm con ổn định (@thm:act-orbit-stabilizer), $|C| \cdot |G_x| = |G|$ với mỗi $x$ trong một thành phần $C$. Vậy $1 / |G_{x_C}| = |C| / |G|$. Các quỹ đạo tạo thành một phân hoạch của $X$ (@prop:act-orbits-partition), nên tổng các số $|C|$ là $|X|$.
 :::
 
 Hai mũi tên từ $x$ tới $y$ có thể cho hai đẳng cấu $G_x \to G_y$ khác nhau. Tương tự, hai đường $p, q : x = y$ cho hai tương đương $(x = x) \simeq (y = y)$: các phép vận chuyển dọc theo $p$ và dọc theo $q$ trong họ $z \mapsto z = z$, và theo @thm:pths-transport-paths phần 4, chúng là các phép liên hợp.

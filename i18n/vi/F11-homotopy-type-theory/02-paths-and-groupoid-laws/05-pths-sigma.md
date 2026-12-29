@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một điểm của $\sum_{x : A} P(x)$ là một điểm $x$ của đáy cùng với một điểm $u$ của thớ phía trên nó. Một đường giữa hai điểm như vậy phải đưa điểm ở đáy đi dọc theo một đường $p$, và đưa điểm trong thớ đi dọc theo một đường nằm trên $p$. Mục này chứng minh rằng một đường trong một kiểu $\Sigma$ đúng là như thế, và tính phép vận chuyển trong một họ các kiểu hàm.
 
-## Các đường trong một kiểu các cặp
+## Các đường trong một kiểu gồm các cặp
 
 Cố định $P : A \to \mathcal{U}$ và viết $S := \sum_{x : A} P(x)$. Với $w, w' : S$, ta đặt tên cho kiểu của các cặp gồm một đường và một đường nằm trên nó:
 $$\mathrm{Pair}(w, w') := \sum_{p : \mathrm{pr}_1(w) = \mathrm{pr}_1(w')} \mathrm{pr}_2(w) =^P_p \mathrm{pr}_2(w').$$
@@ -26,17 +26,17 @@ Với $w, w' : S$, có các ánh xạ $\mathrm{split} : (w = w') \to \mathrm{Pai
 
 *Hợp thành thứ hai.* Ta chỉ ra rằng $\mathrm{split}(\mathrm{pair}^{=}(r)) = r$ với $r : \mathrm{Pair}(w, w')$. Như trong định nghĩa của $\mathrm{pair}^{=}$, ta có thể lấy $w \equiv (x, u)$, $w' \equiv (y, v)$ và $r \equiv (p, q)$, rồi $p \equiv \mathrm{refl}_x$ và $q \equiv \mathrm{refl}_u$. Vế trái là $\mathrm{split}(\mathrm{refl}_{(x, u)}) \equiv (\mathrm{refl}_x, \mathrm{refl}_u)$, chính là vế phải. Vậy $\mathrm{refl}$ chứng minh mục tiêu.
 
-Do đó $\mathrm{pair}^{=}$ vừa là nghịch đảo trái vừa là nghịch đảo phải của $\mathrm{split}$, với hai họ đường đã dựng ở trên. Đó là dữ liệu của @def:idty-equivalence.
+Do đó $\mathrm{pair}^{=}$ vừa là nghịch đảo bên trái vừa là nghịch đảo bên phải của $\mathrm{split}$, với hai họ đường đã dựng ở trên. Đó là dữ liệu của @def:idty-equivalence.
 :::
 
 Thành phần thứ nhất của $\mathrm{split}(e)$ là $\mathrm{ap}_{\mathrm{pr}_1}(e)$ sai khác một đường. Để thấy điều này, chỉ cần một lần quy nạp đường theo $e$. Chứng minh trên không hề cần tới công thức này, và nhờ vậy mọi hợp thành trong đó đều tính được.
 
 Một trường hợp riêng là phép nâng một đường. Với $p : x = y$ và $u : P(x)$, cặp $(p, \mathrm{refl}_{p_*(u)})$ là một phần tử của $\mathrm{Pair}((x, u), (y, p_*(u)))$. Vậy
 $$\mathrm{pair}^{=}(p, \mathrm{refl}_{p_*(u)}) : (x, u) = (y, p_*(u))$$
-là một đường trong $S$ ở phía trên $p$. Ở đây, ở phía trên $p$ có nghĩa là $\mathrm{ap}_{\mathrm{pr}_1}$ chuyển đường này thành $p$ sai khác một đường. Điều đó suy ra từ công thức vừa nêu và từ $\mathrm{split}(\mathrm{pair}^{=}(p, q)) = (p, q)$. Trong hình vẽ của @fig:pths-over, nó là đường cong từ $u$ tới $p_*(u)$.
+là một đường trong $S$ ở phía trên $p$. Ở đây, “ở phía trên $p$” có nghĩa là $\mathrm{ap}_{\mathrm{pr}_1}$ chuyển đường này thành $p$ sai khác một đường. Điều đó suy ra từ công thức vừa nêu và từ $\mathrm{split}(\mathrm{pair}^{=}(p, q)) = (p, q)$. Trong hình vẽ của @fig:pths-over, nó là đường cong từ $u$ tới $p_*(u)$.
 
 ::: example ex:pths-constant-pair (Cặp (p, refl) trong một họ hằng)
-Cho $P$ là họ hằng với giá trị $B$, nên $S$ là tích $A \times B$. Lấy $p : x = y$ và $b : B$. Đường nâng của $p$ là một đường $(x, b) = (y, p_*(b))$. Đầu cuối của nó không phải là $(y, b)$ theo định nghĩa, vì $p_*(b)$ bị kẹt khi $p$ là một biến, dù họ này không thay đổi. Khi $p \equiv \mathrm{refl}_x$, đầu cuối là $(x, b)$, vì $(\mathrm{refl})_*(b) \equiv b$. @exr:pths-transport-const cho một đường $p_*(b) = b$ với mọi $p$. Nhờ đó, cặp gồm $p$ và đường này là một phần tử của $\mathrm{Pair}((x, b), (y, b))$, và $\mathrm{pair}^{=}$ cho một đường $(x, b) = (y, b)$ ở phía trên $p$.
+Cho $P$ là họ hằng với giá trị $B$, nên $S$ là tích $A \times B$. Lấy $p : x = y$ và $b : B$. Đường nâng của $p$ là một đường $(x, b) = (y, p_*(b))$. Đầu cuối của nó không bằng $(y, b)$ theo định nghĩa, vì $p_*(b)$ bị kẹt khi $p$ là một biến, dù họ này không thay đổi. Khi $p \equiv \mathrm{refl}_x$, đầu cuối là $(x, b)$, vì $(\mathrm{refl})_*(b) \equiv b$. @exr:pths-transport-const cho một đường $p_*(b) = b$ với mọi $p$. Nhờ đó, cặp gồm $p$ và đường này là một phần tử của $\mathrm{Pair}((x, b), (y, b))$, và $\mathrm{pair}^{=}$ cho một đường $(x, b) = (y, b)$ ở phía trên $p$.
 :::
 
 Với một tích, thành phần thứ hai của một cặp trở thành một đường thông thường, và $(a, b) = (a', b')$ tương đương với $(a = a') \times (b = b')$. Hai ánh xạ là $e \mapsto (\mathrm{ap}_{\mathrm{pr}_1}(e), \mathrm{ap}_{\mathrm{pr}_2}(e))$ và phép ghép hai đường thành một đường giữa các cặp, định nghĩa bằng quy nạp theo cả hai. @exr:pths-product yêu cầu bạn viết đầy đủ chứng minh.

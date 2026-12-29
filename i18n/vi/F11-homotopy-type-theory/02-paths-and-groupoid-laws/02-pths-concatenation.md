@@ -19,10 +19,10 @@ Ta đọc $p \bullet q$ là “trước hết $p$, rồi $q$”. Thứ tự này
 Nói riêng, $\mathrm{refl} \bullet \mathrm{refl} \equiv \mathrm{refl}$. Nhưng $\mathrm{refl}_x \bullet q$ bị kẹt khi $q$ là một biến, vì quy tắc chỉ áp dụng được khi đường thứ hai là $\mathrm{refl}$.
 
 ::: pitfall pit:pths-book-concatenation (Cuốn sách năm 2013 dùng một phép nối khác)
-Cuốn sách [@hottbook2013, Section 2.1] định nghĩa $p \bullet q$ bằng quy nạp theo cả hai đường. Khi đó chỉ có $\mathrm{refl} \bullet \mathrm{refl} \equiv \mathrm{refl}$ đúng theo định nghĩa, và cả hai luật đơn vị đều cần một đường. Ở đây luật đơn vị phải đúng theo định nghĩa, còn luật đơn vị trái cần một đường. Trong một công thức bạn chép từ cuốn sách, đường hiệu chỉnh cho luật đơn vị phải là $\mathrm{refl}$ ở đây. Đường hiệu chỉnh cho luật đơn vị trái thì vẫn còn. Một số tài liệu định nghĩa $\bullet$ bằng quy nạp theo đường thứ nhất. Khi đó $\mathrm{refl} \bullet q \equiv q$, và hai luật đơn vị đổi vai trò cho nhau.
+Cuốn sách [@hottbook2013, Section 2.1] định nghĩa $p \bullet q$ bằng quy nạp theo cả hai đường. Khi đó chỉ có $\mathrm{refl} \bullet \mathrm{refl} \equiv \mathrm{refl}$ đúng theo định nghĩa, và cả hai luật đơn vị đều cần một đường. Ở đây luật đơn vị bên phải đúng theo định nghĩa, còn luật đơn vị bên trái cần một đường. Khi bạn chép một công thức từ cuốn sách, đường hiệu chỉnh cho luật đơn vị bên phải ở đây chính là $\mathrm{refl}$. Đường hiệu chỉnh cho luật đơn vị bên trái thì vẫn còn. Một số tài liệu định nghĩa $\bullet$ bằng quy nạp theo đường thứ nhất. Khi đó $\mathrm{refl} \bullet q \equiv q$, và hai luật đơn vị đổi vai trò cho nhau.
 :::
 
-Các luật của @thm:idty-groupoid là các đường. Ta đặt tên cho hai luật dùng nhiều nhất. Luật đơn vị trái là một đường
+Các luật của @thm:idty-groupoid là các đường. Ta đặt tên cho hai luật dùng nhiều nhất. Luật đơn vị bên trái là một đường
 $$\mathrm{lu}_q : \mathrm{refl}_y \bullet q = q$$
 với mỗi $q : y = z$. Nó được định nghĩa bằng quy nạp đường có gốc theo $q$: khi $q \equiv \mathrm{refl}_y$, vế trái là $\mathrm{refl}_y \bullet \mathrm{refl}_y \equiv \mathrm{refl}_y$, và ta đặt $\mathrm{lu}_{\mathrm{refl}_y} := \mathrm{refl}_{\mathrm{refl}_y}$. Luật kết hợp là một đường
 $$\mathrm{assoc}_{p,q,r} : p \bullet (q \bullet r) = (p \bullet q) \bullet r$$
@@ -32,7 +32,7 @@ Các luật khác của @thm:idty-groupoid cho các đường $p \bullet p^{-1} 
 
 ## Luật giữa các luật
 
-Một luật như $\mathrm{assoc}$ là một đường giữa các đường, nên ta có thể hỏi về các luật giữa những 2-đường như thế. Với bốn đường, có năm cách đặt dấu ngoặc, và $\mathrm{assoc}$ nối chúng thành một ngũ giác. Một chuỗi hai bước $\mathrm{assoc}$ và một chuỗi ba bước đi giữa cùng hai đỉnh, và kết quả tiếp theo nói rằng hai chuỗi đó bằng nhau (@fig:pths-pentagon).
+Một luật như $\mathrm{assoc}$ là một đường giữa các đường, nên ta có thể hỏi về các luật giữa những 2-đường như thế. Với bốn đường, có năm cách đặt dấu ngoặc, và $\mathrm{assoc}$ nối chúng thành một ngũ giác. Một chuỗi hai bước $\mathrm{assoc}$ và một chuỗi ba bước cùng nối một cặp đỉnh, và kết quả tiếp theo nói rằng hai chuỗi đó bằng nhau (@fig:pths-pentagon).
 
 Để phát biểu kết quả này, ta cần $\mathrm{ap}$ của F7 (@prop:idty-ap): một hàm $F$ chuyển một đường $e : u = u'$ thành $\mathrm{ap}_F(e) : F(u) = F(u')$, với $\mathrm{ap}_F(\mathrm{refl}_u) \equiv \mathrm{refl}_{F(u)}$.
 
@@ -64,7 +64,7 @@ Hạng thức $\mathrm{refl} \bullet \mathrm{ap}_{\mathrm{id}}(e)$ không tính 
 
 ## Luật giản ước
 
-Trong một nhóm, $g h = g k$ cho $h = k$. Các đường cũng có luật này, và chứng minh là một lần quy nạp đường.
+Trong một nhóm, từ $g h = g k$ suy ra $h = k$. Các đường cũng có luật này, và để chứng minh chỉ cần một lần quy nạp đường.
 
 ::: proposition prop:pths-cancel (Luật giản ước) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 Cho $x, y, z$ là các phần tử của một kiểu $A$.

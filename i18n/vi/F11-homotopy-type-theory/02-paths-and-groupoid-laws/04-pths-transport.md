@@ -25,14 +25,14 @@ $$\mathrm{transport}^Q(p, g(x, u)) = g(y, \mathrm{transport}^P(p, u)).$$
 Phần 1 và phần 2 có trong @prop:idty-transport. Ở phần 1, ta dùng quy nạp đường có gốc theo $q$. Khi $q \equiv \mathrm{refl}_y$, cả hai vế đều rút gọn về $p_*(u)$, vì $p \bullet \mathrm{refl} \equiv p$, nên $\mathrm{refl}$ chứng minh phần này. Ở các phần 2, 3 và 4, ta dùng quy nạp đường theo $p$ hoặc theo $e$. Với đường thứ hai của phần 2, ta chứng minh phát biểu cho mọi $v : P(y)$, vì $y$ thay đổi. Tại $\mathrm{refl}$, cả hai vế rút gọn về cùng một hạng thức: về $u$ và $v$ ở phần 2, vì $\mathrm{refl}^{-1} \equiv \mathrm{refl}$. Chúng rút gọn về $w$ ở phần 3, vì $\mathrm{ap}_f(\mathrm{refl}) \equiv \mathrm{refl}$, và về $g(x, u)$ ở phần 4. Vậy $\mathrm{refl}$ chứng minh từng phần.
 :::
 
-Theo phần 2, ánh xạ $p_* : P(x) \to P(y)$ có nghịch đảo hai phía $(p^{-1})_*$. Vậy nó là một tương đương: dữ liệu của @def:idty-equivalence là $(p^{-1})_*$, vừa làm nghịch đảo trái vừa làm nghịch đảo phải, cùng hai đường của phần 2.
+Theo phần 2, ánh xạ $p_* : P(x) \to P(y)$ có nghịch đảo hai phía $(p^{-1})_*$. Vậy nó là một tương đương: dữ liệu của @def:idty-equivalence là $(p^{-1})_*$, vừa làm nghịch đảo bên trái vừa làm nghịch đảo bên phải, cùng hai đường của phần 2.
 
 ::: example ex:pths-vectors (Các vectơ dọc theo một đường giữa các độ dài)
 Cố định một kiểu $B$. Định nghĩa $\mathrm{Vec} : \mathbb{N} \to \mathcal{U}$ bằng đệ quy: $\mathrm{Vec}(0) := \mathbf{1}$ và $\mathrm{Vec}(\mathrm{succ}(n)) := B \times \mathrm{Vec}(n)$. Định nghĩa $\mathrm{add}(m, n)$ bằng đệ quy theo $n$: $\mathrm{add}(m, 0) := m$ và $\mathrm{add}(m, \mathrm{succ}(n)) := \mathrm{succ}(\mathrm{add}(m, n))$. Khi đó $\mathrm{add}(m, 0) \equiv m$, nhưng $\mathrm{add}(0, n)$ bị kẹt khi $n$ là một biến.
 
 Quy nạp theo $n$ cho các đường $z(n) : \mathrm{add}(0, n) = n$, với $z(0) := \mathrm{refl}_0$ và $z(\mathrm{succ}(n)) := \mathrm{ap}_{\mathrm{succ}}(z(n))$. Vậy một vectơ $v : \mathrm{Vec}(\mathrm{add}(0, n))$ cho $z(n)_*(v) : \mathrm{Vec}(n)$. Khi $n$ là một biến, hai kiểu này không bằng nhau theo phán đoán. Vì vậy bản thân $v$ không phải là một phần tử của $\mathrm{Vec}(n)$, và ta phải vận chuyển nó.
 
-Với mỗi số hạng số, phép vận chuyển tính được. Khi $n \equiv 2$, ta có $\mathrm{add}(0, 2) \equiv 2$ và $z(2) \equiv \mathrm{ap}_{\mathrm{succ}}(\mathrm{ap}_{\mathrm{succ}}(\mathrm{refl}_0)) \equiv \mathrm{refl}_2$. Vậy $z(2)_*(v) \equiv v$. Với $\mathrm{succ}(n)$, phần 3 cho $z(\mathrm{succ}(n))_*(v) = \mathrm{transport}^{\mathrm{Vec} \circ \mathrm{succ}}(z(n), v)$, một phép vận chuyển dọc theo đường ngắn hơn $z(n)$.
+Với mỗi số hạng số, phép vận chuyển tính được. Khi $n \equiv 2$, ta có $\mathrm{add}(0, 2) \equiv 2$ và $z(2) \equiv \mathrm{ap}_{\mathrm{succ}}(\mathrm{ap}_{\mathrm{succ}}(\mathrm{refl}_0)) \equiv \mathrm{refl}_2$. Vậy $z(2)_*(v) \equiv v$. Với $\mathrm{succ}(n)$, phần 3 cho $z(\mathrm{succ}(n))_*(v) = \mathrm{transport}^{\mathrm{Vec} \circ \mathrm{succ}}(z(n), v)$, tức là một phép vận chuyển dọc theo $z(n)$, một đường ngắn hơn.
 :::
 
 ## Các đường nằm trên một đường
@@ -72,7 +72,7 @@ $$\mathrm{transport}^{z \mapsto f(z) = g(z)}(p, u) = \bigl(\mathrm{ap}_f(p)^{-1}
 
 Ở phần 1, khi $p$ là một biến, hai cách đặt dấu ngoặc khác nhau một $\mathrm{assoc}$, và cả hai đều rút gọn về $\mathrm{refl} \bullet u$ tại $\mathrm{refl}$. Phần 2 là phần duy nhất đúng theo định nghĩa, và vì lý do này các chương sau thường chọn họ $z \mapsto a = z$. @exr:pths-transport-fixed-end xét họ $z \mapsto f(z) = b$, trong đó có phần 3.
 
-Phần 4 nói rằng phép vận chuyển một vòng là phép liên hợp, như trong @fig:pths-conjugation. Trong nhóm cơ bản của G5, cũng phép liên hợp này cho phép đổi điểm gốc (@thm:fgrp-basepoint).
+Phần 4 nói rằng phép vận chuyển một vòng là phép liên hợp, như trong @fig:pths-conjugation. Trong nhóm cơ bản của G5, chính phép liên hợp này là phép đổi điểm gốc (@thm:fgrp-basepoint).
 
 ::: figure fig:pths-conjugation {fig=f11-pths-conjugation width=0.7}
 Phép vận chuyển một vòng. Một vòng $q$ tại $x$ và một đường $p$ từ $x$ tới $y$. Vòng $(p^{-1} \bullet q) \bullet p$ tại $y$ đi ngược dọc theo $p$ về $x$, đi quanh $q$, rồi đi xuôi dọc theo $p$ tới $y$.
