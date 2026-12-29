@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F11-homotopy-type-theory/04-univalence-and-function-extensionality/solutions.md
-source_hash: "c9b1ccff"
+source_hash: "7c410fa3"
 translator: agent
 reviewed_by: ""
 ---

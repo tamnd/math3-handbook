@@ -66,7 +66,7 @@ $$ \psi(g, p) := \lambda x.\, \mathrm{transport}^P\bigl(\mathrm{happly}(p)(x), \
 This is well typed: $\mathrm{happly}(p)(x) : \mathrm{pr}_1(g(x)) = x$ by β, and $\mathrm{pr}_2(g(x)) : P(\mathrm{pr}_1(g(x)))$. Now compute $\psi(\varphi(f))$. First $\mathrm{happly}(\mathrm{refl}_{\mathrm{id}_A})(x) \equiv \mathrm{refl}_x$, since $\mathrm{ap}$ computes on $\mathrm{refl}$. Next $\mathrm{pr}_2((x, f(x))) \equiv f(x)$, and transport along $\mathrm{refl}_x$ computes. So $\psi(\varphi(f)) \equiv \lambda x.\, f(x) \equiv f$ by η, and $\mathrm{refl}_f$ is a path $\psi(\varphi(f)) = f$. So $\prod_{x : A} P(x)$ is a retract of $F$, with section $\varphi$ and retraction $\psi$. By @prop:eqvt-retract-contractible it is contractible.
 :::
 
-The proof never compares two functions by their values. The only paths between functions that the proof builds are $\mathrm{refl}$, and the judgments β and η do the rest. @fig:uafe-funext shows the retract of line 4.
+The proof never compares two functions by their values. The only paths between functions that the proof builds are $\mathrm{refl}$, and the judgements β and η do the rest. @fig:uafe-funext shows the retract of line 4.
 
 ::: figure fig:uafe-funext {fig=f11-uafe-funext width=0.85}
 The retract in the proof of @thm:uafe-weak-funext. A dependent function $f$ goes to its graph $x \mapsto (x, f(x))$, which lies over the identity of $A$. A point $(g, p)$ of the fiber goes back by transport of the second components along the paths $\mathrm{pr}_1(g(x)) = x$. The composite from the product to itself is the identity by computation.
@@ -124,7 +124,7 @@ Put $H(\mathrm{succ}(n)) := \mathrm{ap}_{\mathrm{succ}}(L(n, n)) \bullet \mathrm
 
 ::: check chk:uafe-funext
 
-1. In line 4 of the proof of @thm:uafe-weak-funext, which rules make $\psi(\varphi(f)) \equiv f$ a judgment?
+1. In line 4 of the proof of @thm:uafe-weak-funext, which rules make $\psi(\varphi(f)) \equiv f$ a judgement?
 2. Why does the proof of @lem:uafe-postcompose not need a path between functions?
 3. Let $A : \mathcal{U}_0$ and $P : A \to \mathcal{U}_2$. Which universe has the axiom that @thm:uafe-funext uses for functions in $\prod_{x : A} P(x)$?
 :::

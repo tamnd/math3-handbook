@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:uafe-univalence
-1. The term $\mathrm{ua}$ is a component of the element of $\mathrm{biinv}(\mathrm{idtoeqv})$ that the axiom gives. The axiom has no computation rule, so $\mathrm{ua}(\mathrm{id}_A)$ does not compute. The path $\theta_{\mathrm{refl}_A} : \mathrm{ua}(\mathrm{id}_A) = \mathrm{refl}_A$ replaces the judgment, since $\mathrm{idtoeqv}(\mathrm{refl}_A) \equiv \mathrm{id}_A$ (part 1 of @prop:uafe-ua-laws).
+1. The term $\mathrm{ua}$ is a component of the element of $\mathrm{biinv}(\mathrm{idtoeqv})$ that the axiom gives. The axiom has no computation rule, so $\mathrm{ua}(\mathrm{id}_A)$ does not compute. The path $\theta_{\mathrm{refl}_A} : \mathrm{ua}(\mathrm{id}_A) = \mathrm{refl}_A$ replaces the judgement, since $\mathrm{idtoeqv}(\mathrm{refl}_A) \equiv \mathrm{id}_A$ (part 1 of @prop:uafe-ua-laws).
 2. Part 1 of @prop:pths-transport-laws gives a path to $\mathrm{transport}(\mathrm{ua}(\mathrm{exch}), \mathrm{transport}(\mathrm{ua}(\mathrm{exch}), 0_{\mathbf{2}}))$. By @ex:uafe-exchange the inner transport is equal to $1_{\mathbf{2}}$, and then the outer one is equal to $0_{\mathbf{2}}$. So the result is $0_{\mathbf{2}}$ up to a path.
 3. Part 3 of @prop:uafe-ua-laws gives $\mathrm{ua}(\tau) \bullet \mathrm{ua}(\tau) = \mathrm{ua}(\tau \circ \tau)$. The map of $\tau \circ \tau$ is the identity at each point, so $\tau \circ \tau = \mathrm{id}$ by @cor:uafe-equal-maps. The loop is $\mathrm{ua}(\mathrm{id}) = \mathrm{refl}$, the permutation $(0, 1, 2)$.
 :::

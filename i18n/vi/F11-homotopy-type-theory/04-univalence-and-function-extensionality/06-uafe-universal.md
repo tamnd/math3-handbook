@@ -1,7 +1,7 @@
 ---
 title: "Phép chọn và các tính chất phổ dụng"
 source: content/F11-homotopy-type-theory/04-univalence-and-function-extensionality/06-uafe-universal.md
-source_hash: "c9df45ec"
+source_hash: "ff35ebd3"
 translator: agent
 reviewed_by: ""
 ---
