@@ -50,7 +50,7 @@ Cho $A : \mathcal{U}_i$ và $P : A \to \mathcal{U}_j$, và giả sử mỗi $P(x
 Phát biểu này là **tính ngoại diên yếu của hàm**. Một tích của các kiểu một điểm có một điểm. Kế hoạch của chứng minh có bốn dòng.
 
 1. Phép chiếu $\mathrm{pr}_1 : \sum_{x : A} P(x) \to A$ là một tương đương.
-2. Vậy phép hợp thành với phép chiếu này áp dụng sau, $\alpha : (A \to \sum_{x : A} P(x)) \to (A \to A)$, là một tương đương.
+2. Vậy ánh xạ $\alpha : (A \to \sum_{x : A} P(x)) \to (A \to A)$, tức là hợp thành với phép chiếu này áp dụng sau, là một tương đương.
 3. Vậy thớ của $\alpha$ trên $\mathrm{id}_A$ co rút được.
 4. Tích $\prod_{x : A} P(x)$ là một cái co rút của thớ này, nên nó co rút được.
 
@@ -59,9 +59,9 @@ Gọi $(c_x, k_x)$ là tâm và phép co rút đã cho của $P(x)$, với $k_x(
 
 Dòng 1. Đặt $s(x) := (x, c_x)$. Khi đó $\mathrm{pr}_1(s(x)) \equiv x$ theo quy tắc tính của $\mathrm{pr}_1$, nên $x \mapsto \mathrm{refl}_x$ là một đồng luân $\mathrm{pr}_1 \circ s \sim \mathrm{id}_A$. Với đồng luân kia, ta dùng quy nạp Σ: tại $(x, u)$ ta cần $s(\mathrm{pr}_1(x, u)) \equiv (x, c_x) = (x, u)$, và $\mathrm{ap}_{v \mapsto (x, v)}(k_x(u))$ là một đường như thế. Phần 2 của @lem:eqvt-biinv-inverse cho một phần tử của $\mathrm{biinv}(\mathrm{pr}_1)$.
 
-Dòng 2. Cả $\Sigma P$ và $A$ là các kiểu của $\mathcal{U}_m$. @lem:uafe-postcompose, với $X := A$ và với tiên đề cho $\mathcal{U}_m$, chỉ ra rằng $\alpha := \mathrm{pr}_1 \circ -$ là một tương đương. Ở đây $\alpha(g) \equiv \lambda x.\, \mathrm{pr}_1(g(x))$.
+Dòng 2. Cả $\Sigma P$ và $A$ đều là các kiểu của $\mathcal{U}_m$. @lem:uafe-postcompose, với $X := A$ và với tiên đề cho $\mathcal{U}_m$, chỉ ra rằng $\alpha := \mathrm{pr}_1 \circ -$ là một tương đương. Ở đây $\alpha(g) \equiv \lambda x.\, \mathrm{pr}_1(g(x))$.
 
-Dòng 3. Phần 1 của @lem:eqvt-biinv-inverse cho một nghịch đảo kèm hai đồng luân của $\alpha$. @thm:eqvt-adjointify biến nó thành dữ liệu nửa liên hợp, và phần 1 của @thm:eqvt-contractible-fibres chỉ ra rằng mỗi thớ của $\alpha$ co rút được. Nói riêng,
+Dòng 3. Phần 1 của @lem:eqvt-biinv-inverse cho một nghịch đảo của $\alpha$ kèm hai đồng luân. @thm:eqvt-adjointify biến nó thành dữ liệu nửa liên hợp, và phần 1 của @thm:eqvt-contractible-fibres chỉ ra rằng mỗi thớ của $\alpha$ co rút được. Nói riêng,
 $$ F := \mathrm{fib}_\alpha(\mathrm{id}_A) \equiv \sum_{g : A \to \Sigma P} \bigl(\alpha(g) = \mathrm{id}_A\bigr) $$
 co rút được.
 
@@ -119,7 +119,7 @@ Với mỗi $x$, phần 1 của @lem:eqvt-biinv-inverse cho một nghịch đả
 ::: example ex:uafe-double (Hai chương trình nhân đôi)
 Định nghĩa phép nhân trên $\mathbb{N}$ bằng đệ quy theo đối số thứ hai, $m \cdot 0 := 0$ và $m \cdot \mathrm{succ}(n) := m \cdot n + m$, và đặt $2 := \mathrm{succ}(\mathrm{succ}(0))$. Cho $d(n) := n + n$ và $t(n) := 2 \cdot n$. Các quy tắc không tính $\lambda n.\, n + n$ thành $\lambda n.\, 2 \cdot n$, vì cả hai thân hàm đều chờ biến $n$. Ta dựng $H : d \sim t$ bằng quy nạp theo $n$.
 
-Trước hết là một bổ đề, $L(m, n) : \mathrm{succ}(m) + n = \mathrm{succ}(m + n)$, bằng quy nạp theo $n$. Tại $0$, cả hai vế được tính thành $\mathrm{succ}(m)$, và $L(m, 0) := \mathrm{refl}$. Tại $\mathrm{succ}(n)$, vế trái được tính thành $\mathrm{succ}(\mathrm{succ}(m) + n)$ và vế phải thành $\mathrm{succ}(\mathrm{succ}(m + n))$, và $L(m, \mathrm{succ}(n)) := \mathrm{ap}_{\mathrm{succ}}(L(m, n))$.
+Trước hết là một bổ đề, $L(m, n) : \mathrm{succ}(m) + n = \mathrm{succ}(m + n)$, bằng quy nạp theo $n$. Tại $0$, cả hai vế đều được tính thành $\mathrm{succ}(m)$, và $L(m, 0) := \mathrm{refl}$. Tại $\mathrm{succ}(n)$, vế trái được tính thành $\mathrm{succ}(\mathrm{succ}(m) + n)$ và vế phải thành $\mathrm{succ}(\mathrm{succ}(m + n))$, và $L(m, \mathrm{succ}(n)) := \mathrm{ap}_{\mathrm{succ}}(L(m, n))$.
 
 Bây giờ $d(0) \equiv 0 \equiv t(0)$, và $H(0) := \mathrm{refl}_0$. Phép cộng tính theo đối số thứ hai của nó, nên
 $$ t(\mathrm{succ}(n)) \equiv 2 \cdot n + 2 \equiv \mathrm{succ}(\mathrm{succ}(2 \cdot n)), \qquad d(\mathrm{succ}(n)) \equiv \mathrm{succ}(\mathrm{succ}(n) + n). $$

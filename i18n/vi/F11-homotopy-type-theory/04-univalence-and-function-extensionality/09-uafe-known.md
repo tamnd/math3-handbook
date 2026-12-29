@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Mục này nêu các nguồn của chương và phát biểu một số kết quả về tiên đề mà cuốn sách không chứng minh. Không chứng minh nào của cuốn sách dùng các kết quả được phát biểu này.
 
-## Chứng minh của tính ngoại diên của hàm
+## Chứng minh tính ngoại diên của hàm
 
 Tiên đề đơn trị là của Voevodsky, và mô hình trong các tập đơn hình là động lực của nó [@hottbook2013, Chapter 2, Notes]. Trước đó, Hofmann và Streicher đã đề xuất một tiên đề tương tự cho mô hình grupoit dưới tên “tính ngoại diên của vũ trụ” (universe extensionality) [@hofmann1998]. Các tương đương trong tiên đề đó là các nghịch đảo kèm hai đồng luân. Với các kiểu mà các đường của chúng không có cấu trúc bậc cao hơn, điều này không tạo ra khác biệt nào, còn với các kiểu khác, tiên đề ở dạng này sai [@hottbook2013, Chapter 2, Notes]. @rem:uafe-qinv cho thấy vì sao việc chọn khái niệm nào là quan trọng.
 
@@ -26,11 +26,11 @@ Các mô hình trong lý thuyết tập hợp diễn giải các quy tắc của
 
 ## Một tiên đề yếu hơn
 
-@sec:uafe-funext đã dùng tiên đề đầy đủ, rằng $\mathrm{idtoeqv}$ là một tương đương. Có thể hỏi liệu một phát biểu yếu hơn về vũ trụ có đủ không. Cavallo và Höfer nghiên cứu “tính đơn trị phạm trù” (categorical univalence), đòi hỏi rằng vũ trụ, xem như một phạm trù hoang (wild category) gồm các kiểu và các ánh xạ, là đơn trị [@cavallohofer2026]. Họ chỉ ra rằng dạng này không kéo theo tính ngoại diên của hàm. Phản mô hình của họ là một mô hình đa thức theo nghĩa của von Glehn, trong đó tính ngoại diên của hàm luôn sai. Bài báo của họ xuất hiện vào tháng 11 năm 2026. Ta phát biểu kết quả này mà không chứng minh.
+@sec:uafe-funext đã dùng tiên đề đầy đủ, rằng $\mathrm{idtoeqv}$ là một tương đương. Có thể hỏi liệu một phát biểu yếu hơn về vũ trụ có đủ không. Cavallo và Höfer nghiên cứu “tính đơn trị phạm trù” (categorical univalence), tức là đòi hỏi rằng vũ trụ, xem như một phạm trù hoang (wild category) gồm các kiểu và các ánh xạ, là đơn trị [@cavallohofer2026]. Họ chỉ ra rằng dạng này không kéo theo tính ngoại diên của hàm. Phản mô hình của họ là một mô hình đa thức theo nghĩa của von Glehn, trong đó tính ngoại diên của hàm luôn sai. Bài báo của họ xuất hiện vào tháng 11 năm 2026. Ta phát biểu kết quả này mà không chứng minh.
 
 ## Phần tiếp theo
 
-@prop:uafe-universe-not-set cho thấy $\mathcal{U}_0$ có hai đường song song không bằng nhau. Trái lại, trong $\mathbf{2}$, hai đường song song bất kỳ bằng nhau. Các ánh xạ $0_{\mathbf{2}} \mapsto \mathrm{inl}(\star)$, $1_{\mathbf{2}} \mapsto \mathrm{inr}(\star)$ và ánh xạ ngược lại là nghịch đảo của nhau tại mỗi điểm, nhờ quy nạp trên $\mathbf{2}$ và nhờ quy nạp trên $+$ cùng với quy nạp trên $\mathbf{1}$. Vậy $\mathbf{2} \simeq \mathbf{1} + \mathbf{1}$ theo phần 2 của @lem:eqvt-biinv-inverse. Khi đó @thm:eqvt-ap-equivalence và @thm:pths-coproduct cho một tương đương từ mỗi kiểu đường của $\mathbf{2}$ tới một kiểu đường của $\mathbf{1}$ hoặc tới $\mathbf{0}$. Trong mỗi kiểu này, hai phần tử bất kỳ bằng nhau. Chương 5 nghiên cứu các kiểu mà trong đó hai đường bất kỳ với cùng các đầu mút bằng nhau, và tháp các cấp ở phía trên chúng. Ở đó tính ngoại diên của hàm là công cụ: nó cho thấy mỗi cấp trong số này đóng dưới các tích, như @thm:uafe-weak-funext đã làm với các kiểu co rút được.
+@prop:uafe-universe-not-set cho thấy $\mathcal{U}_0$ có hai đường song song không bằng nhau. Trái lại, trong $\mathbf{2}$, hai đường song song bất kỳ đều bằng nhau. Các ánh xạ $0_{\mathbf{2}} \mapsto \mathrm{inl}(\star)$, $1_{\mathbf{2}} \mapsto \mathrm{inr}(\star)$ và ánh xạ ngược lại là nghịch đảo của nhau tại mỗi điểm, nhờ quy nạp trên $\mathbf{2}$ và nhờ quy nạp trên $+$ cùng với quy nạp trên $\mathbf{1}$. Vậy $\mathbf{2} \simeq \mathbf{1} + \mathbf{1}$ theo phần 2 của @lem:eqvt-biinv-inverse. Khi đó @thm:eqvt-ap-equivalence và @thm:pths-coproduct cho một tương đương từ mỗi kiểu đường của $\mathbf{2}$ tới một kiểu đường của $\mathbf{1}$ hoặc tới $\mathbf{0}$. Trong mỗi kiểu này, hai phần tử bất kỳ đều bằng nhau. Chương 5 nghiên cứu các kiểu mà trong đó hai đường bất kỳ có chung các đầu mút đều bằng nhau, và tháp các cấp ở phía trên chúng. Ở đó tính ngoại diên của hàm là công cụ: nó cho thấy mỗi cấp trong số này đóng dưới các tích, như @thm:uafe-weak-funext đã làm với các kiểu co rút được.
 
 ::: check chk:uafe-known
 

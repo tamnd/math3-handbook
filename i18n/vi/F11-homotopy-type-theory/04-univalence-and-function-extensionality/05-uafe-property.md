@@ -13,7 +13,7 @@ Chương 3 đã đưa ra ba loại dữ liệu làm cho một ánh xạ $f : A \
 ## Co rút được là một tính chất
 
 ::: proposition prop:uafe-contractible-property (Tính co rút được có nhiều nhất một chứng minh) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
-Cho $A : \mathcal{U}$. Nếu $\mathrm{isContr}(A)$ có một phần tử thì $\mathrm{isContr}(A)$ co rút được. Nói riêng, hai phần tử bất kỳ của $\mathrm{isContr}(A)$ bằng nhau.
+Cho $A : \mathcal{U}$. Nếu $\mathrm{isContr}(A)$ có một phần tử thì $\mathrm{isContr}(A)$ co rút được. Nói riêng, hai phần tử bất kỳ của $\mathrm{isContr}(A)$ đều bằng nhau.
 :::
 
 ::: proof
@@ -29,16 +29,16 @@ $$ \mathrm{linv}(f) := \sum_{g : B \to A} (g \circ f \sim \mathrm{id}_A), \qquad
 ::: theorem thm:uafe-equivalence-property (Là một tương đương là một tính chất) {lean="none: the statement is about path types, and Lean's Eq is a Prop with proof irrelevance"}
 Cho $f : A \to B$ với $A, B : \mathcal{U}$.
 
-1. Nếu $\mathrm{isContrMap}(f)$ có một phần tử thì nó co rút được.
-2. Nếu $f$ là một tương đương thì $\mathrm{linv}(f)$ và $\mathrm{rinv}(f)$ co rút được. Vậy nếu $\mathrm{biinv}(f)$ có một phần tử thì nó co rút được.
-3. Nếu $\mathrm{isHAE}(f)$ có một phần tử thì nó co rút được.
+1. Nếu $\mathrm{isContrMap}(f)$ có một phần tử thì kiểu này co rút được.
+2. Nếu $f$ là một tương đương thì $\mathrm{linv}(f)$ và $\mathrm{rinv}(f)$ co rút được. Vậy nếu $\mathrm{biinv}(f)$ có một phần tử thì kiểu này co rút được.
+3. Nếu $\mathrm{isHAE}(f)$ có một phần tử thì kiểu này co rút được.
 4. Mỗi ánh xạ giữa hai trong các kiểu $\mathrm{biinv}(f)$, $\mathrm{isHAE}(f)$ và $\mathrm{isContrMap}(f)$ là một tương đương.
 :::
 
 Kế hoạch: phần 1 suy ra từ @prop:uafe-contractible-property và tính ngoại diên yếu của hàm. Với phần 2, ta biến các đồng luân thành các đường. Khi đó một nghịch đảo phải là một điểm của một thớ của $f \circ -$ trên $\mathrm{id}_B$, và $f \circ -$ là một tương đương, nên các thớ của nó co rút được. Với các nghịch đảo trái, ta làm tương tự với $- \circ f$. Với phần 3, ta sắp xếp lại dữ liệu của $\mathrm{isHAE}(f)$. Một nghịch đảo phải đứng trước, và phần còn lại là một tích của các thớ của $\mathrm{ap}_f$. Phần 4 suy ra từ các phần 1 đến 3.
 
 ::: proof
-Phần 1. Cho $\mathrm{isContrMap}(f) \equiv \prod_{b : B} \mathrm{isContr}(\mathrm{fib}_f(b))$ có một phần tử. Khi đó mỗi $\mathrm{fib}_f(b)$ co rút được, nên mỗi $\mathrm{isContr}(\mathrm{fib}_f(b))$ co rút được theo @prop:uafe-contractible-property. Theo @thm:uafe-weak-funext, tích này co rút được.
+Phần 1. Giả sử $\mathrm{isContrMap}(f) \equiv \prod_{b : B} \mathrm{isContr}(\mathrm{fib}_f(b))$ có một phần tử. Khi đó mỗi $\mathrm{fib}_f(b)$ co rút được, nên mỗi $\mathrm{isContr}(\mathrm{fib}_f(b))$ co rút được theo @prop:uafe-contractible-property. Theo @thm:uafe-weak-funext, tích này co rút được.
 
 Phần 2. Gọi $e$ là tương đương $f$ cùng với dữ liệu của nó. Với mỗi $h : B \to A$, @thm:uafe-funext cho một tương đương $\mathrm{happly} : (f \circ h = \mathrm{id}_B) \to (f \circ h \sim \mathrm{id}_B)$. Theo phần 1 của @thm:eqvt-total, các ánh xạ này cho một tương đương
 $$ \sum_{h : B \to A} (f \circ h = \mathrm{id}_B) \to \mathrm{rinv}(f). $$
@@ -46,7 +46,7 @@ Miền xác định là thớ của $f \circ - : (B \to A) \to (B \to B)$ trên 
 
 Phần 3. Cho $(g_0, \eta_0, \varepsilon_0, \tau_0) : \mathrm{isHAE}(f)$. Bỏ $\tau_0$ đi và áp dụng phần 2 của @lem:eqvt-biinv-inverse: $f$ là một tương đương. Ánh xạ $(g, \eta, \varepsilon, \tau) \mapsto ((g, \varepsilon), \eta, \tau)$ đi từ $\mathrm{isHAE}(f)$ tới
 $$ D := \sum_{(g, \varepsilon) : \mathrm{rinv}(f)} \ \sum_{\eta : g \circ f \sim \mathrm{id}_A} \ \prod_{x : A} \bigl(\mathrm{ap}_f(\eta(x)) = \varepsilon(f(x))\bigr). $$
-Ánh xạ $((g, \varepsilon), \eta, \tau) \mapsto (g, \eta, \varepsilon, \tau)$ đi ngược lại. Cả hai hợp thành là ánh xạ đồng nhất trên các bộ, nên quy nạp Σ cho hai đồng luân, với $\mathrm{refl}$ tại mỗi bộ. Vậy chỉ cần chỉ ra rằng $D$ co rút được. Kiểu đáy $\mathrm{rinv}(f)$ của nó co rút được theo phần 2. Cố định $(g, \varepsilon)$. @thm:mltt-choice-map, với $B(x) := (g(f(x)) = x)$ và $R(x, u) := (\mathrm{ap}_f(u) = \varepsilon(f(x)))$, biến thớ của $D$ trên $(g, \varepsilon)$ thành một cái co rút của
+Ánh xạ $((g, \varepsilon), \eta, \tau) \mapsto (g, \eta, \varepsilon, \tau)$ đi ngược lại. Cả hai hợp thành đều là ánh xạ đồng nhất trên các bộ, nên quy nạp Σ cho hai đồng luân, với $\mathrm{refl}$ tại mỗi bộ. Vậy chỉ cần chỉ ra rằng $D$ co rút được. Kiểu đáy $\mathrm{rinv}(f)$ của nó co rút được theo phần 2. Cố định $(g, \varepsilon)$. @thm:mltt-choice-map, với $B(x) := (g(f(x)) = x)$ và $R(x, u) := (\mathrm{ap}_f(u) = \varepsilon(f(x)))$, biến thớ của $D$ trên $(g, \varepsilon)$ thành một cái co rút của
 $$ \prod_{x : A} \ \sum_{u : g(f(x)) = x} \bigl(\mathrm{ap}_f(u) = \varepsilon(f(x))\bigr) \equiv \prod_{x : A} \mathrm{fib}_{\mathrm{ap}_f}\bigl(\varepsilon(f(x))\bigr), $$
 với lát cắt $\mathrm{back}$ và phép rút $\mathrm{ac}$, như trong chứng minh của @thm:uafe-funext. Ở đây $\mathrm{ap}_f : (g(f(x)) = x) \to (f(g(f(x))) = f(x))$. Nó là một tương đương theo @thm:eqvt-ap-equivalence, nên các thớ của nó co rút được, như trong phần 2. Theo @thm:uafe-weak-funext, tích này co rút được, và cái co rút của nó cũng vậy. Bây giờ @prop:eqvt-sigma-contractible chỉ ra rằng $D$ co rút được.
 

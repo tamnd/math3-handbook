@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Quy nạp đường có gốc chứng minh một phát biểu về mọi đường $p : A = B$ với $A$ cố định từ trường hợp $\mathrm{refl}_A$ của nó (@thm:mltt-based-induction). Tính đơn trị biến các đường trong một vũ trụ thành các tương đương, nên ta trông đợi cùng nguyên lý đó cho mọi tương đương xuất phát từ một kiểu cố định. Mục này chứng minh nguyên lý ấy. Chứng minh đi qua một sự kiện: kiểu của mọi tương đương xuất phát từ $A$ co rút được.
+Với $A$ cố định, quy nạp đường có gốc chứng minh một phát biểu về mọi đường $p : A = B$ từ trường hợp $\mathrm{refl}_A$ của phát biểu đó (@thm:mltt-based-induction). Tính đơn trị biến các đường trong một vũ trụ thành các tương đương, nên ta trông đợi cùng nguyên lý đó cho mọi tương đương xuất phát từ một kiểu cố định. Mục này chứng minh nguyên lý ấy. Chứng minh đi qua một sự kiện: kiểu của mọi tương đương xuất phát từ $A$ co rút được.
 
 ## Các tương đương xuất phát từ một kiểu
 
@@ -50,7 +50,7 @@ Bước 3. Đặt $s(B, e) := \mathrm{transport}^{\hat{P}}(K'((B, e)), d)$. Vì 
 Bước 4. Tại tâm, $s(A, \mathrm{id}_A) \equiv \mathrm{transport}^{\hat{P}}(K'(c), d)$. Áp dụng hàm $q \mapsto \mathrm{transport}^{\hat{P}}(q, d)$ cho $\nu$. Ta được một đường tới $\mathrm{transport}^{\hat{P}}(\mathrm{refl}_c, d)$, và hạng thức này là $d$ theo quy tắc tính của phép vận chuyển.
 :::
 
-Ta gọi nguyên lý này là **quy nạp tương đương**. Giống như tiên đề, nguyên lý này chỉ tính được sai khác một đường: giá trị $s(A, \mathrm{id}_A)$ không là $d$ theo phán đoán, vì $K'(c)$ không là $\mathrm{refl}_c$ theo phán đoán. Trong mỗi lần dùng dưới đây, ta theo dõi đường $s(A, \mathrm{id}_A) = d$.
+Ta gọi nguyên lý này là **quy nạp tương đương**. Giống như với tiên đề, quy tắc tính của nguyên lý này chỉ đúng nhờ một đường: giá trị $s(A, \mathrm{id}_A)$ không phải là $d$ theo phán đoán, vì $K'(c)$ không phải là $\mathrm{refl}_c$ theo phán đoán. Trong mỗi lần dùng dưới đây, ta theo dõi đường $s(A, \mathrm{id}_A) = d$.
 
 ::: pitfall pit:uafe-free-end (Đầu kia phải thay đổi được)
 Quy nạp tương đương cần một phát biểu về mọi cặp $(B, e)$, với $B$ tự do. Nó không chứng minh một phát biểu về các tương đương $\mathbf{2} \simeq \mathbf{2}$ với cả hai đầu cố định. Chẳng hạn, nó không chứng minh rằng mỗi $e : \mathbf{2} \simeq \mathbf{2}$ bằng $\mathrm{id}_{\mathbf{2}}$, một điều sai với $\mathrm{exch}$ theo @prop:uafe-universe-not-set. Với quy nạp đường và các vòng cũng vậy (@sec:mltt-identity).

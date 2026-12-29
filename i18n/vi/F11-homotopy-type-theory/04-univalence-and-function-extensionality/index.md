@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương này thêm tiên đề duy nhất của cuốn sách. Tiên đề đơn trị nói rằng các đường giữa hai kiểu của một vũ trụ tương ứng với các tương đương giữa hai kiểu đó. Tiên đề trả lời câu hỏi của Chương 1: kiểu $\mathbf{2} = \mathbf{2}$ có một phần tử cho mỗi cách ghép $\mathbf{2}$ với chính nó. Từ tiên đề, ta suy ra một nguyên lý quy nạp cho các tương đương và tính ngoại diên của hàm. Với hai công cụ này, ta chứng minh bốn sự kiện. Là một tương đương là một tính chất của ánh xạ. Các ánh xạ đi ra từ các phép tạo kiểu và các ánh xạ đi vào các tích thớ có các tính chất phổ dụng của chúng. Các họ trên một kiểu và các ánh xạ đi vào kiểu đó là một. Các cấu trúc chuyển được dọc theo các tương đương. @fig:uafe-two-loops vẽ hai vòng của vũ trụ tại $\mathbf{2}$.
+Chương này thêm tiên đề duy nhất của cuốn sách. Tiên đề đơn trị nói rằng các đường giữa hai kiểu của một vũ trụ tương ứng với các tương đương giữa hai kiểu đó. Tiên đề trả lời câu hỏi của Chương 1: kiểu $\mathbf{2} = \mathbf{2}$ có một phần tử cho mỗi cách ghép $\mathbf{2}$ với chính nó. Từ tiên đề, ta suy ra một nguyên lý quy nạp cho các tương đương và tính ngoại diên của hàm. Với hai công cụ này, ta chứng minh bốn sự kiện. Là một tương đương là một tính chất của ánh xạ. Các ánh xạ đi ra từ các phép tạo kiểu và các ánh xạ đi vào các tích thớ có các tính chất phổ dụng của chúng. Các họ trên một kiểu và các ánh xạ đi vào kiểu đó là cùng một thứ. Các cấu trúc chuyển được dọc theo các tương đương. @fig:uafe-two-loops vẽ hai vòng của vũ trụ tại $\mathbf{2}$.
 
 ::: figure fig:uafe-two-loops {fig=f11-uafe-two-loops width=0.8}
 Vũ trụ $\mathcal{U}_0$ ở gần điểm $\mathbf{2}$, với hai vòng tại điểm đó. Vòng $\mathrm{refl}_{\mathbf{2}}$ giữ mỗi phần tử của $\mathbf{2}$ ở nguyên chỗ của nó. Vòng $\mathrm{ua}(\mathrm{exch})$ lấy từ phép đổi chỗ, và phép vận chuyển dọc theo vòng này đưa $0_{\mathbf{2}}$ tới $1_{\mathbf{2}}$ và đưa $1_{\mathbf{2}}$ tới $0_{\mathbf{2}}$, sai khác một đường. Hai vòng này không bằng nhau.
@@ -17,7 +17,7 @@ Vũ trụ $\mathcal{U}_0$ ở gần điểm $\mathbf{2}$, với hai vòng tại 
 Học xong chương này, bạn có thể:
 
 - phát biểu tiên đề đơn trị, tính phép vận chuyển dọc theo $\mathrm{ua}(e)$ sai khác một đường, và tìm một vòng của vũ trụ không phải là $\mathrm{refl}$;
-- chứng minh một phát biểu về mọi tương đương xuất phát từ một kiểu từ trường hợp của nó tại ánh xạ đồng nhất, bằng quy nạp tương đương;
+- dùng quy nạp tương đương để chứng minh một phát biểu về mọi tương đương xuất phát từ một kiểu, chỉ cần trường hợp của phát biểu đó tại ánh xạ đồng nhất;
 - chứng minh tính ngoại diên của hàm từ tính đơn trị, và nói rõ mỗi bước dùng những kết quả nào và cần vũ trụ nào;
 - chứng minh rằng mỗi loại trong ba loại dữ liệu của một tương đương có nhiều nhất một phần tử, sai khác các đường;
 - đi lại giữa một họ trên một kiểu và một ánh xạ đi vào kiểu đó, và chuyển một cấu trúc, chẳng hạn một phép toán hai ngôi, dọc theo một tương đương.

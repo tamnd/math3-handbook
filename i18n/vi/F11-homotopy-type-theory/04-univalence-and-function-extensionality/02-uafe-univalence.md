@@ -14,7 +14,7 @@ Cố định một vũ trụ $\mathcal{U}_i$ và các kiểu $A, B : \mathcal{U}
 
 $$ \mathrm{idtoeqv} : (A = B) \to (A \simeq B) $$
 
-bằng quy nạp đường (@def:idty-univalence). Tại $\mathrm{refl}_A$, nó là tương đương đồng nhất của @def:idty-equivalence:
+bằng quy nạp đường (@def:idty-univalence). Tại $\mathrm{refl}_A$, ánh xạ này cho tương đương đồng nhất của @def:idty-equivalence:
 
 $$ \mathrm{idtoeqv}(\mathrm{refl}_A) := \mathrm{id}_A := \bigl(\lambda x.\, x, ((\lambda x.\, x, \lambda x.\, \mathrm{refl}_x), (\lambda x.\, x, \lambda x.\, \mathrm{refl}_x))\bigr). $$
 
@@ -82,7 +82,7 @@ Cho $A, B, C : \mathcal{U}_i$.
 ::: proof
 Phần 1. Theo định nghĩa, $\mathrm{id}_A \equiv \mathrm{idtoeqv}(\mathrm{refl}_A)$, nên $\theta_{\mathrm{refl}_A} : \mathrm{ua}(\mathrm{id}_A) = \mathrm{refl}_A$.
 
-Phần 2. Cố định $p$. Ta dùng quy nạp đường có gốc theo $q$ (@thm:mltt-based-induction). Với $q \equiv \mathrm{refl}_B$, vế trái là $\mathrm{idtoeqv}(p)$, vì $p \bullet \mathrm{refl}_B \equiv p$. Vế phải là $\mathrm{id}_B \circ \mathrm{idtoeqv}(p)$. Ta chứng minh $\mathrm{idtoeqv}(p) = \mathrm{id}_B \circ \mathrm{idtoeqv}(p)$ với mọi $B$ và $p$ bằng quy nạp đường theo $p$. Với $p \equiv \mathrm{refl}_A$, cả hai vế là $\mathrm{id}_A$ theo phán đoán, như phép tính ở trên cho thấy, và $\mathrm{refl}$ là đường cần tìm.
+Phần 2. Cố định $p$. Ta dùng quy nạp đường có gốc theo $q$ (@thm:mltt-based-induction). Với $q \equiv \mathrm{refl}_B$, vế trái là $\mathrm{idtoeqv}(p)$, vì $p \bullet \mathrm{refl}_B \equiv p$. Vế phải là $\mathrm{id}_B \circ \mathrm{idtoeqv}(p)$. Ta chứng minh $\mathrm{idtoeqv}(p) = \mathrm{id}_B \circ \mathrm{idtoeqv}(p)$ với mọi $B$ và $p$ bằng quy nạp đường theo $p$. Với $p \equiv \mathrm{refl}_A$, cả hai vế đều là $\mathrm{id}_A$ theo phán đoán, như phép tính ở trên cho thấy, và $\mathrm{refl}$ là đường cần tìm.
 
 Phần 3. Đặt $p := \mathrm{ua}(e)$ và $q := \mathrm{ua}(e')$. Phần 2 và các đường $\omega_e$, $\omega_{e'}$ cho
 $$ \mathrm{idtoeqv}(p \bullet q) = \mathrm{idtoeqv}(q) \circ \mathrm{idtoeqv}(p) = e' \circ \mathrm{idtoeqv}(p) = e' \circ e. $$
@@ -115,7 +115,7 @@ Theo phần 3 của @prop:uafe-ua-laws, phép nối các vòng là phép hợp t
 Sáu vòng của $\mathcal{U}_0$ tại $\mathrm{Fin}(3)$, mỗi hoán vị một vòng. Mỗi vòng mang hoán vị của nó, viết dưới dạng $(\sigma(0), \sigma(1), \sigma(2))$. Vòng $(0, 1, 2)$ bằng $\mathrm{ua}(\mathrm{id}_{\mathrm{Fin}(3)})$ theo @cor:uafe-equal-maps, nên nó là $\mathrm{refl}$, sai khác một đường. Nối hai vòng, ta được vòng của hoán vị hợp thành, trong đó hoán vị thứ nhất được áp dụng trước.
 :::
 
-Chương trình của `examples/F11/univalence` liệt kê các hoán vị của $\mathrm{Fin}(n)$ và kiểm tra rằng có $n!$ hoán vị với $n \le 6$, trong đó có $6$ hoán vị với $n = 3$. Chương trình cũng kiểm tra hai hợp thành ở trên. Một mô hình hữu hạn cho thấy các ví dụ này. Nó không chứng minh định lý nào của lý thuyết kiểu, và bản thân các vòng chỉ có được nhờ tiên đề.
+Chương trình của `examples/F11/univalence` liệt kê các hoán vị của $\mathrm{Fin}(n)$ và kiểm tra rằng có $n!$ hoán vị với $n \le 6$, trong đó có $6$ hoán vị với $n = 3$. Chương trình cũng kiểm tra hai hợp thành ở trên. Một mô hình hữu hạn minh họa các ví dụ này. Nó không chứng minh định lý nào của lý thuyết kiểu, và bản thân các vòng chỉ có được nhờ tiên đề.
 
 ::: check chk:uafe-univalence
 

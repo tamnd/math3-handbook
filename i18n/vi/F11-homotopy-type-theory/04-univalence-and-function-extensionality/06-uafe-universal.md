@@ -19,7 +19,7 @@ $$ \prod_{x : A} \sum_{y : B(x)} R(x, y) \ \simeq \ \sum_{f : \prod_{x : A} B(x)
 @thm:mltt-choice-map cho một đường $\mathrm{ac}(\mathrm{back}(w)) = w$ với mỗi $w$. Với mỗi $g$ và $x$, định lý đó chỉ cho một đường tại mỗi điểm, $\mathrm{back}(\mathrm{ac}(g))(x) = g(x)$. Ở đây ta dùng tính ngoại diên: @thm:uafe-funext biến các đường tại mỗi điểm này thành một đường $\mathrm{back}(\mathrm{ac}(g)) = g$. Vậy $\mathrm{back}$ là một nghịch đảo của $\mathrm{ac}$ kèm hai đồng luân, và phần 2 của @lem:eqvt-biinv-inverse cho $\mathrm{biinv}(\mathrm{ac})$.
 :::
 
-Vế trái nói: với mỗi $x$ có một $y$ với $R(x, y)$. Vế phải nói: có một hàm $f$ chọn một $y$ như thế cho mỗi $x$. Trong cuốn sách này, một chứng minh tồn tại cho một phần tử, nên hai vế mang cùng dữ liệu. @fig:uafe-choice vẽ hai vế này. Đây không phải là tiên đề chọn của lý thuyết tập hợp. Chương 7 phát biểu tiên đề đó với một dạng tồn tại yếu hơn, và ở đó nó là một giả thiết có nội dung.
+Vế trái nói: với mỗi $x$ có một $y$ mà $R(x, y)$. Vế phải nói: có một hàm $f$ chọn một $y$ như thế cho mỗi $x$. Trong cuốn sách này, một chứng minh tồn tại cho một phần tử, nên hai vế mang cùng dữ liệu. @fig:uafe-choice vẽ hai vế này. Đây không phải là tiên đề chọn của lý thuyết tập hợp. Chương 7 phát biểu tiên đề đó với một dạng tồn tại yếu hơn, và ở đó nó là một giả thiết có nội dung.
 
 ::: figure fig:uafe-choice {fig=f11-uafe-choice width=0.8}
 Một họ các cột $B(x)$ trên các điểm $x$ của $A$. Một phần tử của $\prod_{x : A} \sum_{y : B(x)} R(x, y)$ đánh dấu một điểm $y$ trong mỗi cột, cùng với một nhân chứng của $R(x, y)$. Đọc theo các điểm được đánh dấu, cùng dữ liệu đó cho một hàm $f$ đi qua các cột và một nhân chứng của $R(x, f(x))$ tại mỗi $x$.
@@ -78,7 +78,7 @@ Hàm khử của $+$ với động cơ $z \mapsto (\psi(\varphi(f))(z) = f(z))$ 
 
 Phần 4. Đặt $\psi(g) := \mathrm{ind}_{\Sigma}(C, g)$, đó là ánh xạ $\mathrm{unc}$ của @sec:mltt-pi-sigma. Khi đó
 $$ \varphi(\psi(g)) \equiv \lambda x.\, \lambda u.\, \mathrm{ind}_{\Sigma}(C, g, (x, u)) \equiv \lambda x.\, \lambda u.\, g(x, u) \equiv g $$
-theo β, quy tắc tính @eq:mltt-sigma-rule và η dùng hai lần. Đây là một phán đoán với mọi $g$. Tiếp theo, cho $f : \prod_{w} C(w)$. Khi đó $\psi(\varphi(f))(w) \equiv \mathrm{ind}_{\Sigma}(C, \lambda x.\, \lambda u.\, f((x, u)), w)$. Quy nạp Σ với động cơ $w \mapsto (\psi(\varphi(f))(w) = f(w))$ cho một đường tại mỗi $w$. Tại một cặp $(x, u)$, cả hai vế được tính thành $f((x, u))$, và trường hợp này là $\mathrm{refl}$. @thm:uafe-funext biến các đường này thành một đường $\psi(\varphi(f)) = f$. Đây là bước mà @sec:mltt-pi-sigma đã để ngỏ.
+theo β, quy tắc tính @eq:mltt-sigma-rule và η dùng hai lần. Đây là một phán đoán với mọi $g$. Tiếp theo, cho $f : \prod_{w} C(w)$. Khi đó $\psi(\varphi(f))(w) \equiv \mathrm{ind}_{\Sigma}(C, \lambda x.\, \lambda u.\, f((x, u)), w)$. Quy nạp Σ với động cơ $w \mapsto (\psi(\varphi(f))(w) = f(w))$ cho một đường tại mỗi $w$. Tại một cặp $(x, u)$, cả hai vế đều được tính thành $f((x, u))$, và trường hợp này là $\mathrm{refl}$. @thm:uafe-funext biến các đường này thành một đường $\psi(\varphi(f)) = f$. Đây là bước mà @sec:mltt-pi-sigma đã để ngỏ.
 :::
 
 Với một họ hằng $C$, hệ quả này cho lại @prop:uafe-universal, với các hàm khử làm các nghịch đảo.

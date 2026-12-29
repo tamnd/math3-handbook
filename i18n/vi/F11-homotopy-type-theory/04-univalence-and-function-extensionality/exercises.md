@@ -84,7 +84,7 @@ Cho $\mathcal{U}$ là một vũ trụ, và bỏ tiên đề đơn trị cho nó.
 :::
 
 ::: exercise exr:uafe-lem-exch {level=3}
-Giả sử $P + \neg P$ có một phần tử với mỗi $P : \mathcal{U}_0$ mà trong đó hai phần tử bất kỳ bằng nhau. Hãy dựng $g : \prod_{X : \mathcal{U}_0} (X \to X)$ với $g(\mathbf{2}) = \mathrm{exch}$. Gợi ý: với mỗi $X$, dùng giả thiết để quyết định xem $\sum_{f : X \to X} \prod_{x : X} \neg(f(x) = x)$ có co rút được hay không.
+Giả sử $P + \neg P$ có một phần tử với mỗi $P : \mathcal{U}_0$ mà trong đó hai phần tử bất kỳ đều bằng nhau. Hãy dựng $g : \prod_{X : \mathcal{U}_0} (X \to X)$ với $g(\mathbf{2}) = \mathrm{exch}$. Gợi ý: với mỗi $X$, dùng giả thiết để quyết định xem $\sum_{f : X \to X} \prod_{x : X} \neg(f(x) = x)$ có co rút được hay không.
 :::
 
 ## Cùng trao đổi

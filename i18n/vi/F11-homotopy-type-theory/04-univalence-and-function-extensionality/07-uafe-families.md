@@ -14,7 +14,7 @@ Cố định $A : \mathcal{U}_i$. Hai kiểu của mục này là
 
 $$ A \to \mathcal{U}_i \qquad \text{và} \qquad \sum_{X : \mathcal{U}_i} (X \to A). $$
 
-Cả hai nằm trong $\mathcal{U}_{i+1}$, cao hơn $A$ một vũ trụ, vì $\mathcal{U}_i : \mathcal{U}_{i+1}$. Các thớ $\mathrm{fib}_f(a)$ và các không gian toàn phần $\sum_{a : A} P(a)$ vẫn ở trong $\mathcal{U}_i$. Định nghĩa
+Cả hai đều nằm trong $\mathcal{U}_{i+1}$, cao hơn $A$ một vũ trụ, vì $\mathcal{U}_i : \mathcal{U}_{i+1}$. Các thớ $\mathrm{fib}_f(a)$ và các không gian toàn phần $\sum_{a : A} P(a)$ vẫn ở trong $\mathcal{U}_i$. Định nghĩa
 
 $$ \chi(X, f) := \lambda a.\, \mathrm{fib}_f(a), \qquad \psi(P) := \Bigl(\sum_{a : A} P(a), \ \mathrm{pr}_1\Bigr). $$
 
