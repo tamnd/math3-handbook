@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-mjst-table.py in Vietnamese.
+alt:
+  d9-mjst-table: "Trục rho từ 0 đến 0.6 và trục Stab từ 0 đến 0.6. Ba đường cong liền nét đi lên từ 0 tại rho = 0: đường thẳng của hàm độc tài ở trên cùng, nửa không gian có một trọng số lớn ở dưới nó, và hàm đa số của 15 bit ở dưới cùng. Một đường cong nét đứt, hai chia pi nhân arcsin rho, chạy ngay dưới đường của hàm đa số. Một đường dẫn thẳng đứng chấm chấm đánh dấu rho = 1/2."

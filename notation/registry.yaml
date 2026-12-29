@@ -315,6 +315,8 @@ symbols:
         meaning: 'the unit object of a monoidal category'
       - scope: P7/06-delta-method
         meaning: 'the information matrix at the true parameter'
+      - scope: D9/10-majority-is-stablest
+        meaning: 'the Gaussian isoperimetric function, phi composed with the inverse of Phi, as I(a)'
   - latex: 'A^{-1}'
     meaning: the inverse of a square matrix A
     concept: inverse-matrix
@@ -1240,6 +1242,8 @@ symbols:
     concept: qr-factorization
     volume: A1
     local:
+      - scope: F10/06-internal-logic
+        meaning: the object of rationals of a topos with a natural numbers object
       - scope: A1/12-symmetric
         meaning: an orthogonal matrix whose columns are eigenvectors
       - meaning: the Q-matrix of a Markov chain in continuous time, the matrix of its jump rates
@@ -2561,6 +2565,8 @@ symbols:
       - scope: F8
         meaning: 'the set of the tuples in a structure that satisfy the formula \varphi, as \varphi(\mathfrak{M})'
         concept: definable-set
+      - scope: D15/02-balls-into-bins
+        meaning: 'the exponent (1 + \delta)\ln(1 + \delta) - \delta of the Chernoff bound, as \varphi(\delta)'
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -4164,6 +4170,8 @@ symbols:
       - scope: G14/01-sheaf-cohomology
         meaning: 'the class of a torsor \mathcal{T} under a sheaf of abelian groups \mathcal{F}, an element of H^1(X, \mathcal{F}), as c(\mathcal{T})'
         concept: torsor-under-sheaf
+      - scope: G26/05-brunn-minkowski
+        meaning: 'the centroid of a body K with interior points, as c(K)'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -5243,6 +5251,8 @@ symbols:
         meaning: 'the trigamma function, the second derivative of \ln \Gamma'
       - scope: C17/04-fenchel-rockafellar
         meaning: 'the value function of a perturbation, as v(u) = \inf_x F(x, u)'
+      - scope: G26/05-brunn-minkowski
+        meaning: 'the (n - 1)-dimensional volume of the section K(s) of a body, as v(s)'
   - latex: '\int_{.} .'
     meaning: the integral of f over a box or a Jordan measurable set Q of R^n, as \int_Q f or \int_Q f(\mathbf{x}) \, d\mathbf{x}
     concept: multiple-integral
@@ -6476,6 +6486,8 @@ symbols:
       - scope: F13/12-beyond-predicativity
         meaning: 'the ordinal collapsing function, the least ordinal that is not in C(\alpha), as \psi(\alpha)'
         concept: collapsing-function
+      - scope: D9/10-majority-is-stablest
+        meaning: 'the rate (\ln\ln(1/\varepsilon))/\ln(1/\varepsilon) of the majority is stablest theorem, as \psi(\varepsilon)'
   - latex: 's_p(.)'
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
@@ -7421,6 +7433,8 @@ symbols:
         meaning: 'the binary entropy function, the entropy in bits of a law with the two chances p and 1 - p, as h(p)'
       - scope: C7/04-flows-cuts
         meaning: 'the height of a vertex v in the push-relabel algorithm, as h(v)'
+      - scope: D15/02-balls-into-bins
+        meaning: 'the height of the ball t, the load of its bin just after it is placed, as h(t)'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -7839,6 +7853,8 @@ symbols:
         meaning: 'a nonabelian simple group, one of the k isomorphic factors of the socle'
       - scope: A15/08-projective-special-linear
         meaning: 'the group of the invertible diagonal matrices in \mathrm{GL}_n(q)'
+      - scope: D15/02-balls-into-bins
+        meaning: 'the number of balls until no bin is empty'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -8432,6 +8448,8 @@ symbols:
         meaning: 'the sum of d(n) e^{-nx} over n >= 1'
       - scope: F8/11-morley-theorem
         meaning: 'the strongly minimal set \varphi(\mathfrak{M}, a'') in the model \mathfrak{M}, as D(\mathfrak{M}, a'')'
+      - scope: G26/05-brunn-minkowski
+        meaning: 'the first variation of the volume of a convex body K in the direction of L, as D(K, L)'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -8500,6 +8518,8 @@ symbols:
         meaning: 'the complete elliptic integral of the first kind with the modulus k, as K(k)'
       - scope: F13/12-beyond-predicativity
         meaning: 'the set of the outer terms \psi(b) of a notation a, those that are not inside of another \psi, as K(a)'
+      - scope: G26/05-brunn-minkowski
+        meaning: 'the section of a body K at the height s in a fixed direction u, as K(s)'
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -9975,6 +9995,27 @@ symbols:
     meaning: 'the action groupoid of a group G that acts on a set X'
     concept: group-action
     volume: F11
+  # F11 Homotopy Type Theory, Chapter 3
+  - latex: '\mathrm{singl}(a)'
+    meaning: 'the singleton type of a, the type of pairs of a point x and a path from a to x'
+    concept: singleton-type
+    volume: F11
+  - latex: '\mathrm{fib}_f(b)'
+    meaning: 'the homotopy fiber of the map f over the point b'
+    concept: homotopy-fibre-of-map
+    volume: F11
+  - latex: '\mathrm{isHAE}(f)'
+    meaning: 'the type of half adjoint equivalence data on the map f'
+    concept: half-adjoint-equivalence
+    volume: F11
+  - latex: '\mathrm{isContrMap}(f)'
+    meaning: 'the type of contractions of all homotopy fibers of the map f'
+    concept: contractible-map
+    volume: F11
+  - latex: '\mathrm{tot}(g)'
+    meaning: 'the total map of a family g of maps between the fibers of two families'
+    concept: fibrewise-equivalence
+    volume: F11
   # F7 Type Theory, Chapter 12
   - latex: '\mathrm{bvar}\,i'
     meaning: the bound variable of a kernel expression with the de Bruijn index i
@@ -10281,6 +10322,9 @@ symbols:
     meaning: the constant with H^n = kappa_n m_n on the Borel sets of the Euclidean space R^n, equal to 2^n/alpha_n
     concept: hausdorff-measure
     volume: N6
+    local:
+      - scope: G26/05-brunn-minkowski
+        meaning: the volume of the unit ball B of R^n
   - latex: '\underline{\dim}_B .'
     meaning: the lower box-counting dimension of a bounded set
     concept: upper-box-counting-dimension
@@ -10458,6 +10502,9 @@ symbols:
     meaning: the fibre product of two maps f from X to Z and g from Y to Z, the apex of a pullback square
     concept: pullback-square
     volume: F6
+    local:
+      - scope: F11
+        meaning: 'the homotopy pullback of two maps of types, the type of triples of two points and a path'
   - latex: 'B \sqcup_A C'
     meaning: the pushout of two maps f from A to B and g from A to C, the gluing of B and C along A
     concept: pushout-square
@@ -12280,6 +12327,8 @@ symbols:
         meaning: 'the function of Ramanujan''s master theorem, with the values \varphi(k) in the coefficients'
       - scope: G14/11-characteristic-p
         meaning: 'the map from 1-forms on the twist to cocycles, made of the maps f_\lambda and h_{\lambda\mu}'
+      - scope: D9/10-majority-is-stablest
+        meaning: 'the density of N(0, 1)'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -13220,6 +13269,8 @@ symbols:
       - scope: N24/09-wiener-hopf
         meaning: 'Hopf''s constant, the limit of J(x) - x, about 0.7104; q(x) is Hopf''s function J(x) - x, and in the section on the Wiener-Hopf technique the flux'
         concept: hopf-constant
+      - scope: D9/10-majority-is-stablest
+        meaning: 'the quotient of Goemans and Williamson, the cut probability arccos(rho)/pi over (1 - rho)/2, as q(rho)'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -13596,6 +13647,8 @@ symbols:
         concept: liouville-vector-field
       - scope: N24/08-riemann-hilbert
         meaning: 'the function (a + b)X^+ = (a - b)X^- on \Gamma'
+      - scope: D15/02-balls-into-bins
+        meaning: 'the number of empty bins'
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -14246,6 +14299,8 @@ symbols:
         meaning: the field of the formal Laurent series over a field k, as k((t))
       - scope: T8
         meaning: 'the approximation constant of a real number \xi, the lower limit of q \lVert q\xi \rVert for q to infinity, as k(\xi)'
+      - scope: D9/10-majority-is-stablest
+        meaning: 'the degree floor(ln(1/epsilon)/ln 81) of the low-degree influences in the majority is stablest theorem, as k(\varepsilon)'
   - latex: '\mathcal{H}_{.}'
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
@@ -15559,6 +15614,8 @@ symbols:
       - scope: G16/09-holomorphic-curves
         meaning: 'the space of the J-holomorphic spheres in the class A with a marked point, up to parametrization, as \mathcal{M}(A, J)'
         concept: pseudoholomorphic-curve
+      - scope: G26/05-brunn-minkowski
+        meaning: 'the outer Minkowski content of a compact set A, as \mathcal{M}(A)'
   - latex: '\mathcal{R}'
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
     concept: laurent-tail-divisor
@@ -16334,6 +16391,8 @@ symbols:
         meaning: 'the law that chooses the count first, equal to the mean of all $p_\theta$'
       - scope: P5/07-channel-capacity
         meaning: 'the output law of all best input laws of a channel'
+      - scope: D9/10-majority-is-stablest
+        meaning: 'the minimum 0.87857 of the quotient of Goemans and Williamson over -1 < rho < 1'
   # T2 Algebraic Number Theory, Chapter 8
   - latex: '\operatorname{Cl}^+(.)'
     meaning: the narrow class group of a quadratic field K, the nonzero fractional ideals modulo the principal ideals with a generator of positive norm
@@ -22315,6 +22374,11 @@ symbols:
   - latex: 'f^{O}'
     meaning: 'the sum of 2^{in(v)} over the vertices v of a polytope, for an orientation O of its graph'
     volume: G26
+  # G26 Convex Geometry, Chapter 5
+  - latex: 'K - K'
+    meaning: 'the difference body of a convex body K, the set of the differences x - y with x, y in K'
+    concept: difference-body
+    volume: G26
   # D9 Boolean Functions, Chapter 1
   - latex: '\{-1, 1\}^n'
     meaning: 'the Boolean cube of dimension n with the uniform probability'
@@ -22467,6 +22531,23 @@ symbols:
     volume: D9
   - latex: '\operatorname{logit}(.)'
     meaning: 'the logit ln(u/(1 - u)) of a number u in (0, 1), as \operatorname{logit}(u)'
+    volume: D9
+  # D9 Boolean Functions, Chapter 10
+  - latex: '\Lambda_\rho'
+    meaning: 'the quadrant function, the probability that two rho-correlated standard normal variables lie below Phi^{-1}(a) and Phi^{-1}(b), as \Lambda_\rho(a, b)'
+    concept: gaussian-stability-of-halfspace
+    volume: D9
+  - latex: '\varphi_\rho'
+    meaning: 'the bivariate normal density with the means 0, the variances 1 and the correlation rho'
+    concept: bivariate-normal-distribution
+    volume: D9
+  - latex: 'C_\rho'
+    meaning: 'the constant 9 + 3/(1 - rho) of the majority is stablest theorem'
+    concept: majority-is-stablest
+    volume: D9
+  - latex: '\gamma_n^+'
+    meaning: 'the Gaussian boundary measure of a set in R^n, the limit of gamma_n of its r-neighbourhood minus its measure, over r, as \gamma_n^+(A)'
+    concept: isoperimetric-inequality
     volume: D9
   # C17 Convex Analysis, Chapter 2
   - latex: '\operatorname{cl} .'
@@ -22669,6 +22750,47 @@ symbols:
     meaning: 'the order relation on a natural numbers object N'
     concept: natural-numbers-object
     volume: F10
+  # F10 Topos Theory, Chapter 6
+  - latex: '\vec{x} . \phi'
+    meaning: 'a formula \phi of the internal language in the context \vec{x}'
+    concept: formula-in-context
+    volume: F10
+  - latex: '[\![ \vec{x} . \phi ]\!]'
+    meaning: 'the subobject of [\![ \vec{x} ]\!] that the formula \vec{x} . \phi means in a topos'
+    concept: internal-language-of-topos
+    volume: F10
+  - latex: '\forall_f'
+    meaning: 'the right adjoint \forall_f of the inverse image f^{-1} on subobjects'
+    concept: internal-language-of-topos
+    volume: F10
+  - latex: 'U \Vdash \phi(a)'
+    meaning: 'the stage a \colon U \to X forces the formula \phi, so a factors through [\![ x . \phi ]\!]'
+    concept: kripke-joyal-semantics
+    volume: F10
+  - latex: '\phi \vdash_{\vec{x}} \psi'
+    meaning: 'a sequent in the context \vec{x}'
+    concept: sequent-in-context
+    volume: F10
+  - latex: '\exists ! y \, \phi'
+    meaning: 'there is exactly one y with \phi, in the internal language of a topos'
+    concept: internal-language-of-topos
+    volume: F10
+  - latex: 'R_D'
+    meaning: 'the object of Dedekind real numbers of a topos with a natural numbers object'
+    concept: dedekind-real-numbers-object
+    volume: F10
+  - latex: '\iota q'
+    meaning: 'the Dedekind real number of a topos given by a rational q, the pair of the rationals below q and the rationals above q'
+    concept: dedekind-real-numbers-object
+    volume: F10
+  - latex: 'x \approx_\delta x'''
+    meaning: 'two Dedekind reals of a topos lie in one rational interval of a length below \delta'
+    concept: dedekind-real-numbers-object
+    volume: F10
+  - latex: '[\phi]'
+    meaning: 'the largest open set on which a formula \phi holds, in the topos \mathsf{Sh}(X)'
+    concept: kripke-joyal-semantics
+    volume: F10
   # F11 Homotopy Type Theory, Chapter 1
   - latex: '. := .'
     meaning: a is defined to be b, so that a \equiv b
@@ -22747,3 +22869,16 @@ symbols:
     meaning: path induction with the motive C
     concept: path-induction
     volume: F11
+  # D15 Randomized Algorithms, Chapter 2
+  - latex: 'X_j'
+    meaning: the load of the bin j
+    concept: balls-into-bins
+    volume: D15
+  - latex: '\nu_i(t)'
+    meaning: the number of bins with load at least i after t balls
+    concept: layered-induction
+    volume: D15
+  - latex: '\beta_i'
+    meaning: the bound of the layer i on \nu_i
+    concept: layered-induction
+    volume: D15

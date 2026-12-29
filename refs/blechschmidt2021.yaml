@@ -1,0 +1,9 @@
+key: blechschmidt2021
+type: preprint
+authors: [Ingo Blechschmidt]
+title: Using the internal language of toposes in algebraic geometry
+year: 2021
+arxiv: "2111.03685"
+url: https://arxiv.org/abs/2111.03685
+open: true
+note: A long text on the internal language of the topos of a scheme, with proofs in the language of facts about sheaves of modules and many worked examples.
