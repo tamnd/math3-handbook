@@ -1,0 +1,10 @@
+code: F10
+title: Topos Theory
+slug: topos-theory
+level: graduate
+year: 5
+budget: 400
+prerequisites: [F2, F6]
+lean_lib: F10
+chapters:
+  - 01-presheaf-categories

@@ -1,0 +1,9 @@
+title: "Quá trình khuếch tán, toán tử sinh và công thức Feynman-Kac"
+budget: 30
+concepts: [ito-diffusion, diffusion-generator, feynman-kac-formula, exit-time, feller-semigroup, transition-density, langevin-diffusion, time-reversal-diffusion, score-based-diffusion-model]
+figures: [p6-fkac-arcsine, p6-fkac-generator, p6-fkac-backward, p6-fkac-killing, p6-fkac-kac, p6-fkac-exit, p6-fkac-forward, p6-fkac-langevin, p6-fkac-reversal]
+sources: [kolmogorov1931b, kakutani1944, feynman1948, kac1949, feller1952, dynkin1961, friedman1975b, anderson1982, haussmannpardoux1986, hojainabbeel2020, song2021, karatzasshreve1991, oksendal2003, legall2016, revuzyor1999, pavliotis2014, ethierkurtz1986, kato1978, trotter1959, mathlib2026, degenneledvinkamarionpfaffelhuber2025, coelho2026]
+source: content/P6-stochastic-calculus/12-feynman-kac/chapter.yaml
+source_hash: "3af90ba3"
+translator: agent
+reviewed_by: ""
