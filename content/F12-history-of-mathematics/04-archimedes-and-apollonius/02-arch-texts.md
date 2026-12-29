@@ -27,11 +27,11 @@ The palimpsest disappeared from Istanbul after Heiberg. Netz, Saito and Tchernet
 
 ## A work through Arabic
 
-The Book of Lemmas is a collection of propositions that reached us through Arabic. Heath names the translation of Thābit ibn Qurra and the Latin editions of Foster in 1659 and of Borelli in 1661 [@heath1897, p. xxxii]. He doubts that the text is by Archimedes as we have it:
+The Book of Lemmas is a collection of propositions that reached us through Arabic. Heath names the translation of Thābit ibn Qurra and two Latin editions, of London in 1659 and of Florence in 1661 [@heath1897, p. xxxii]. He doubts that the text is by Archimedes as we have it:
 
 > The Lemmas cannot, however, have been written by Archimedes in their present form, because his name is quoted in them more than once.
 
-Heath thinks that a later Greek writer collected the propositions, and that some of them are still "quite likely" of Archimedean origin. @sec:arch-spiral uses Proposition 8 of this book, a trisection of an angle. The case shows a general rule of this chapter: a result "of Archimedes" is a result of a text that carries his name, and each text has its own path to us.
+Heath thinks that a later Greek writer collected the propositions, and that some of them are still likely to be of Archimedean origin. @sec:arch-spiral uses Proposition 8 of this book, a trisection of an angle. The case shows a general rule of this chapter: a result "of Archimedes" is a result of a text that carries his name, and each text has its own path to us.
 
 ::: check chk:arch-texts
 
