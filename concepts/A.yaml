@@ -8970,7 +8970,7 @@
     vi: nhóm sắp thứ tự dàn
   forms:
     en: [lattice-ordered groups, l-group, l-groups]
-    vi: [các nhóm sắp thứ tự dàn, nhóm-l, các nhóm-l]
+    vi: [các nhóm sắp thứ tự dàn, l-nhóm, các l-nhóm]
   home: A14/05-ordered-groups-holder/03-ogh-l-groups
   prerequisites: [partially-ordered-group, lattice-order]
 - id: archimedean-ordered-group

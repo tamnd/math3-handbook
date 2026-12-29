@@ -13,7 +13,7 @@ Left: the group $\mathbb{Z} \times \mathbb{Z}$, with the points $(0, n)$, $n \ge
 After this chapter you can:
 
 - describe the partial orders of a group that both multiplications keep by their positive cones;
-- prove the identities of lattice-ordered groups, their distributivity, and the absence of elements of finite order;
+- prove the identities of lattice-ordered groups, their distributivity, and the absence of elements of finite order other than $1$;
 - prove Hölder's theorem, compute its embedding into $\mathbb{R}$, and prove that the embedding is unique up to a positive factor;
 - find the convex subgroups and the Archimedean classes of an ordered group, and order a quotient by a convex normal subgroup;
 - order each abelian group with no elements of finite order other than $0$ through a basis of a vector space over $\mathbb{Q}$;

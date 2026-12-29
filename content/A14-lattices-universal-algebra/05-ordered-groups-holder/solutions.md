@@ -136,7 +136,7 @@ So $41/29 \le \varphi_1(\sqrt{2}) \le 58/41$, that is, $1.4137 \le \varphi_1(\sq
 :::
 
 ::: solution exr:ogh-orders-q
-The usual order and its reverse are two such orders. Let $P$ be the positive cone of any such order. If $p \in P$, then $np = p + \dots + p \in P$ for $n \ge 1$. By @prop:ogh-cone (4), $1 \in P$ or $-1 \in P$; say $1 \in P$, so each positive integer lies in $P$. Let $a, b \ge 1$ be integers. If $a/b \notin P$, then $-a/b \in P$, so $-a = b(-a/b) \in P$. Together with $a \in P$ this contradicts $P \cap (-P) = \{0\}$. So $P$ contains the nonnegative rationals, and $P \cap (-P) = \{0\}$ forces equality. So the order is the usual one. If $-1 \in P$, the same argument gives the reverse order.
+The usual order and its reverse are two such orders. Let $P$ be the positive cone of any such order. If $p \in P$, then $np = p + \dots + p \in P$ for $n \ge 1$. By @prop:ogh-cone (4), $1 \in P$ or $-1 \in P$; say $1 \in P$, so each positive integer lies in $P$. Let $a, b \ge 1$ be integers. If $a/b \notin P$, then $-a/b \in P$, so $-a = b(-a/b) \in P$. Together with $a \in P$ this contradicts $P \cap (-P) = \{0\}$. So $P$ contains the nonnegative rationals, and $P \cap (-P) = \{0\}$ forces $P$ to be the set of nonnegative rationals. So the order is the usual one. If $-1 \in P$, the same argument gives the reverse order.
 :::
 
 ::: solution exr:ogh-polynomials

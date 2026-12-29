@@ -2,7 +2,7 @@
 title: Convex subgroups
 ---
 
-A general ordered group is not Archimedean. Its convex subgroups cut it into pieces, and @exr:ogh-maximal tells when a piece is Archimedean.
+An ordered group need not be Archimedean. Its convex subgroups cut it into pieces, and @exr:ogh-maximal tells when a piece is Archimedean.
 
 ::: definition def:ogh-convex (Convex subgroup) {lean="none: this book found no general definition at commit fc4f59e577f; for abelian groups, MulArchimedeanClass.subgroup, MulArchimedeanClass.ballSubgroup and ArchimedeanClass.ballAddSubgroup give the subgroups cut out by Archimedean classes; the tie waits for Math3/A14/Ch05OrderedGroups.lean"}
 A [[subgroup|subgroup]] $C$ of an ordered group $G$ is a **convex subgroup** if $a \le g \le b$ with $a, b \in C$ gives $g \in C$. We then also call $C$ convex.

@@ -17,10 +17,10 @@ $$ \varphi_e(g) = \sup \{ m/n : m \in \mathbb{Z}, \ n \ge 1, \ e^m \le g^n \} . 
 Khi đó $\varphi_e$ là một đồng cấu đơn ánh $G \to (\mathbb{R}, +)$ với $\varphi_e(e) = 1$, và $g \le h$ khi và chỉ khi $\varphi_e(g) \le \varphi_e(h)$.
 :::
 
-Chứng minh có bốn bước. Bước 1 chứng minh rằng $G$ là nhóm abel, với sự trợ giúp của @lem:ogh-halves. Bước 2 chỉ ra rằng [[supremum|cận trên đúng]] tồn tại và kẹp nó giữa hai phân số. Bước 3 chứng minh rằng $\varphi_e$ có tính cộng tính, và Bước 4 chứng minh rằng nó là đơn ánh và bảo toàn thứ tự.
+Chứng minh có bốn bước. Bước 1 chứng minh rằng $G$ là nhóm abel, nhờ @lem:ogh-halves. Bước 2 chỉ ra rằng [[supremum|cận trên đúng]] tồn tại và kẹp nó giữa hai phân số. Bước 3 chứng minh rằng $\varphi_e$ là cộng tính, và Bước 4 chứng minh rằng nó là đơn ánh và bảo toàn thứ tự.
 
 ::: proof
-*Bước 1.* Nếu $G$ có một phần tử nhỏ nhất ở trên $1$, thì $G$ đẳng cấu với $\mathbb{Z}$ theo @prop:ogh-discrete, nên nó là nhóm abel. Nếu không, giả sử $a, b \in G$ không giao hoán. Sau khi đổi tên, $ba < ab$. Đặt $g = (ba)^{-1} ab$, như vậy $g > 1$. @lem:ogh-halves cho một $f > 1$ thỏa mãn $f^2 \le g$. Theo @eq:ogh-floor có các số nguyên $m, n$ thỏa mãn $f^m \le a < f^{m+1}$ và $f^n \le b < f^{n+1}$. Khi đó
+*Bước 1.* Nếu $G$ có một phần tử nhỏ nhất lớn hơn $1$, thì $G$ đẳng cấu với $\mathbb{Z}$ theo @prop:ogh-discrete, nên nó là nhóm abel. Nếu không, giả sử $a, b \in G$ không giao hoán. Sau khi đổi tên, $ba < ab$. Đặt $g = (ba)^{-1} ab$, như vậy $g > 1$. @lem:ogh-halves cho một $f > 1$ thỏa mãn $f^2 \le g$. Theo @eq:ogh-floor có các số nguyên $m, n$ thỏa mãn $f^m \le a < f^{m+1}$ và $f^n \le b < f^{n+1}$. Khi đó
 $$ ab < f^{m+1} f^{n+1} = f^{m+n} f^2 \le b a f^2 , $$ {#eq:ogh-commute}
 trong đó bất đẳng thức thứ nhất là ngặt vì $a < f^{m+1}$ và $b < f^{n+1}$, và bất đẳng thức cuối dùng $f^n f^m \le ba$. Nhân ở bên trái với $(ba)^{-1}$: $g < f^2$ (@fig:ogh-commute). Điều này mâu thuẫn với $f^2 \le g$. Vậy $G$ là nhóm abel.
 
@@ -30,7 +30,7 @@ trong đó bất đẳng thức thứ nhất là ngặt vì $a < f^{m+1}$ và $b
 
 Phần thứ nhất là định nghĩa. Với phần thứ hai, cho $e^m \le g^q$ với $q \ge 1$. Khi đó $e^{mn} \le g^{qn} \le e^{kq}$. Các lũy thừa của $e$ tăng ngặt, nên $mn \le kq$ và $m/q \le k/n$.
 
-Với $n \ge 1$, @eq:ogh-floor cho chỉ có đúng một số nguyên $m_n(g)$ thỏa mãn
+Với $n \ge 1$, @eq:ogh-floor cho đúng một số nguyên $m_n(g)$ thỏa mãn
 $$ e^{m_n(g)} \le g^n < e^{m_n(g) + 1} . $$ {#eq:ogh-mn}
 Theo (H), tập $L(g)$ khác rỗng và bị chặn trên, nên cận trên đúng của nó tồn tại (@def:reals-complete-field). Lại theo (H),
 $$ \frac{m_n(g)}{n} \le \varphi(g) \le \frac{m_n(g) + 1}{n} \qquad (n \ge 1) . $$ {#eq:ogh-bracket}
@@ -47,7 +47,7 @@ Theo (H), $(m + k)/n \le \varphi(gh) \le (m + k + 2)/n$. Cùng với @eq:ogh-bra
 Bước 1 của chứng minh @thm:ogh-holder, vẽ trên một đường thẳng với $f$ làm đơn vị. Cả $ba$ và $ab$ đều nằm trong $[f^{m+n}, f^{m+n+2})$, nên $ab < f^{m+n+2} \le ba f^2$. Vì $ab = ba \, g$ và phép nhân với $ba$ ở bên trái bảo toàn thứ tự, $g < f^2$.
 :::
 
-Hölder chứng minh định lý này năm 1901 cho các hệ các đại lượng dương, không phải cho các nhóm. Mục 5 của ông chứng minh tính giao hoán của phép cộng [@holder1901, pp. 13-14]. Mục 10 của ông định nghĩa số đo bằng các lát cắt các phân số, và Mục 12 của ông chứng minh rằng số đo này có tính cộng tính [@holder1901, pp. 22 and 25]. Hai chú thích nói rằng các mục này chỉ cần các tiên đề I đến VI của ông và tiên đề Archimedes [@holder1901, pp. 14-15 and 22]. Bước 1 theo cách của Clay và Rolfsen; họ phát biểu định lý cho các nhóm [@clayrolfsen2015, Lemma 2.4; compare Lemma 2.5 and Theorem 2.6]. Bổ đề 2.5 của họ là một dạng ngặt của @lem:ogh-halves, và chứng minh @lem:ogh-halves ở đây là của chúng tôi.
+Hölder chứng minh định lý này năm 1901 cho các hệ đại lượng dương, không phải cho các nhóm. Mục 5 của ông chứng minh tính giao hoán của phép cộng [@holder1901, pp. 13-14]. Mục 10 của ông định nghĩa số đo bằng các lát cắt trên tập các phân số, và Mục 12 của ông chứng minh rằng số đo này là cộng tính [@holder1901, pp. 22 and 25]. Hai chú thích nói rằng các mục này chỉ cần các tiên đề I đến VI của ông và tiên đề Archimedes [@holder1901, pp. 14-15 and 22]. Bước 1 theo cách của Clay và Rolfsen; họ phát biểu định lý cho các nhóm [@clayrolfsen2015, Lemma 2.4; compare Lemma 2.5 and Theorem 2.6]. Bổ đề 2.5 của họ là một dạng ngặt của @lem:ogh-halves, và chứng minh @lem:ogh-halves ở đây là của chúng tôi.
 
 ::: proposition prop:ogh-holder-unique (Tính duy nhất sai khác một hệ số) {lean="none: Mathlib has OrderRingHom.subsingleton for ordered fields, and this book found no uniqueness statement for group embeddings at commit fc4f59e577f; the tie waits for Math3/A14/Ch05OrderedGroups.lean"}
 Cho $G$ là một nhóm sắp thứ tự Archimedes, và cho $\varphi, \psi \colon G \to \mathbb{R}$ là các đồng cấu đơn ánh bảo toàn thứ tự. Khi đó có một $c > 0$ thỏa mãn $\psi = c \varphi$.
@@ -62,7 +62,7 @@ Chứng minh này cũng cho thấy $\varphi = \varphi(e) \, \varphi_e$. Vậy m�
 ::: example ex:ogh-z2-orders (Các thứ tự Archimedes của ℤ²)
 Cho $\le$ là một thứ tự toàn phần Archimedes của $\mathbb{Z}^2$ được phép cộng bảo toàn. @thm:ogh-holder cho một phép nhúng $\varphi$, và $\varphi(a, b) = as + bt$ với $s = \varphi(1, 0)$ và $t = \varphi(0, 1)$. Ở đây $s \ne 0$, và $\alpha = t/s$ là số vô tỉ. Thật vậy, $\alpha = p/q$ sẽ cho $\varphi(-p, q) = 0$ với $(-p, q) \ne (0, 0)$. Cho $\varepsilon$ là dấu của $s$. Khi đó $(a, b) > 0$ khi và chỉ khi $\varepsilon(a + b\alpha) > 0$.
 
-Ngược lại, mỗi số vô tỉ $\alpha$ và mỗi dấu $\varepsilon$ cho một thứ tự như thế, kéo lùi từ $\mathbb{R}$ qua ánh xạ đơn ánh $(a, b) \mapsto \varepsilon(a + b\alpha)$. Theo @prop:ogh-holder-unique, thứ tự xác định $\varphi$ sai khác một hệ số dương, nên nó xác định $\alpha$ và $\varepsilon$. Vậy các thứ tự Archimedes của $\mathbb{Z}^2$ tương ứng với các cặp $(\alpha, \varepsilon)$, và có không đếm được các thứ tự như thế.
+Ngược lại, mỗi số vô tỉ $\alpha$ và mỗi dấu $\varepsilon$ cho một thứ tự như thế, kéo lùi từ $\mathbb{R}$ qua đơn ánh $(a, b) \mapsto \varepsilon(a + b\alpha)$. Theo @prop:ogh-holder-unique, thứ tự xác định $\varphi$ sai khác một hệ số dương, nên nó xác định $\alpha$ và $\varepsilon$. Vậy các thứ tự Archimedes của $\mathbb{Z}^2$ tương ứng với các cặp $(\alpha, \varepsilon)$, và tập các thứ tự này không đếm được.
 :::
 
 ::: example ex:ogh-sqrt2 (Nhóm ℤ + ℤ√2)
@@ -73,7 +73,7 @@ Cho $G = \mathbb{Z} + \mathbb{Z}\sqrt{2}$, một nhóm con của $\mathbb{R}$, v
 | $m_n$ | 1 | 2 | 7 | 16 | 41 | 70 |
 | $m_n / n$ | 1 | 1 | 1.4 | 1.3333 | 1.41379 | 1.4 |
 
-Theo @eq:ogh-bracket, $41/29 \le \varphi_1(\sqrt{2}) \le 42/29$. Phép bao hàm $G$ vào $\mathbb{R}$ là một phép nhúng có giá trị $1$ tại $e = 1$. Vậy theo @prop:ogh-holder-unique, $\varphi_1$ là phép bao hàm và $\varphi_1(\sqrt{2}) = \sqrt{2}$. @fig:ogh-holder cho thấy các phân số này.
+Theo @eq:ogh-bracket, $41/29 \le \varphi_1(\sqrt{2}) \le 42/29$. Ánh xạ bao hàm từ $G$ vào $\mathbb{R}$ là một phép nhúng có giá trị $1$ tại $e = 1$. Vậy theo @prop:ogh-holder-unique, $\varphi_1$ là ánh xạ bao hàm và $\varphi_1(\sqrt{2}) = \sqrt{2}$. @fig:ogh-holder cho thấy các phân số này.
 :::
 
 ::: figure fig:ogh-holder {fig=a14-ogh-holder width=0.85}
@@ -83,5 +83,5 @@ Các phân số $m/n$ với $n \le 12$ và $1 \le m/n \le \sqrt{2}$, mỗi hàng
 ::: check chk:ogh-holder
 
 1. Trong $(\mathbb{Z}, +)$ với $e = 3$, hãy tìm $\varphi_e(g)$ với mỗi số nguyên $g$.
-2. Với $\mathbb{Z} \times \mathbb{Z}$ với thứ tự từ điển, $e = (1, 0)$ và $g = (0, 1)$, @eq:ogh-holder cho giá trị nào? Bước nào của chứng minh không đúng?
+2. Trong $\mathbb{Z} \times \mathbb{Z}$ với thứ tự từ điển, với $e = (1, 0)$ và $g = (0, 1)$, @eq:ogh-holder cho giá trị nào? Bước nào của chứng minh không thực hiện được?
 :::

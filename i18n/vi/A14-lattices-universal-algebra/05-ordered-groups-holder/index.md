@@ -1,7 +1,7 @@
 ---
 title: "Nhóm sắp thứ tự và định lý Hölder"
 source: content/A14-lattices-universal-algebra/05-ordered-groups-holder/index.md
-source_hash: "4798a230"
+source_hash: "084ac53b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,13 +16,13 @@ Bên trái: nhóm $\mathbb{Z} \times \mathbb{Z}$, với các điểm $(0, n)$, $
 
 Học xong chương này, bạn có thể:
 
-- mô tả các thứ tự bộ phận trên một nhóm được cả hai phép nhân bảo toàn bằng các nón dương của chúng;
-- chứng minh các đồng nhất thức của các nhóm sắp thứ tự dàn, tính phân phối của chúng, và việc chúng không có phần tử có cấp hữu hạn;
-- chứng minh định lý Hölder, tính phép nhúng vào $\mathbb{R}$ của định lý, và chứng minh rằng phép nhúng này là duy nhất sai khác một hệ số dương;
+- dùng các nón dương để mô tả các thứ tự bộ phận trên một nhóm được cả hai phép nhân bảo toàn;
+- chứng minh các đồng nhất thức của các nhóm sắp thứ tự dàn, tính phân phối của chúng, và việc chúng không có phần tử có cấp hữu hạn nào khác $1$;
+- chứng minh định lý Hölder, tính phép nhúng vào $\mathbb{R}$ mà định lý cho, và chứng minh rằng phép nhúng này là duy nhất sai khác một hệ số dương;
 - tìm các nhóm con lồi và các lớp Archimedes của một nhóm sắp thứ tự, và sắp thứ tự một nhóm thương theo một nhóm con chuẩn tắc lồi;
 - sắp thứ tự mỗi nhóm abel không có phần tử có cấp hữu hạn nào khác $0$ qua một cơ sở của một không gian vectơ trên $\mathbb{Q}$;
 - nhúng mỗi trường sắp thứ tự Archimedes vào $\mathbb{R}$, và chỉ ra rằng $\mathbb{R}(x)$ không phải là trường Archimedes.
 
 ## Kiến thức cần có
 
-Từ A3, bạn cần [[group|nhóm]], [[subgroup|nhóm con]], [[normal-subgroup|nhóm con chuẩn tắc]], [[quotient-group|nhóm thương]] và [[cyclic-group|nhóm cyclic]] (@def:cos-cyclic, @thm:cos-subgroups-of-z). Từ F1, bạn cần [[partial-order|thứ tự bộ phận]] và [[total-order|thứ tự toàn phần]]. Từ N1, bạn cần [[complete-ordered-field|tính đầy đủ của ℝ]] (@def:reals-complete-field), [[archimedean-property|tính chất Archimedes]] (@thm:reals-archimedean) và [[ordered-field|trường sắp thứ tự]] (@def:reals-ordered-field). Mục 7 dùng một cơ sở của một không gian vectơ (@thm:fld-basis-exists) và định lý sắp thứ tự tốt (@thm:cho-well-ordering). Từ Chương 2, bạn cần các dàn phân phối (@def:mdi-distributive) và tiêu chuẩn giản ước (@prop:mdi-cancellation).
+Từ A3, bạn cần [[group|nhóm]], [[subgroup|nhóm con]], [[normal-subgroup|nhóm con chuẩn tắc]], [[quotient-group|nhóm thương]] và [[cyclic-group|nhóm cyclic]] (@def:cos-cyclic, @thm:cos-subgroups-of-z). Từ F1, bạn cần [[partial-order|thứ tự bộ phận]] và [[total-order|thứ tự toàn phần]]. Từ N1, bạn cần [[complete-ordered-field|tính đầy đủ của ℝ]] (@def:reals-complete-field), [[archimedean-property|tính chất Archimedes]] (@thm:reals-archimedean) và [[ordered-field|trường sắp thứ tự]] (@def:reals-ordered-field). Mục 7 dùng một cơ sở của một không gian vectơ (@thm:fld-basis-exists) và định lý sắp thứ tự tốt (@thm:cho-well-ordering). Từ Chương 2, bạn cần các dàn phân phối (@def:mdi-distributive) và luật giản ước (@prop:mdi-cancellation).

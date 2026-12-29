@@ -27,7 +27,7 @@ Cho $G$ là một nhóm.
 :::
 
 ::: proof
-(1) Cho $1 \le p$ và $1 \le q$. Nhân bất đẳng thức thứ hai với $p$ ở bên trái: $p \le pq$. Vậy $1 \le pq$. Cho $p \in P \cap P^{-1}$. Khi đó $1 \le p$ và $1 \le p^{-1}$, và bất đẳng thức thứ hai cho $p \le 1$. Vậy $p = 1$ theo tính phản đối xứng, và $1 \in P$ theo tính phản xạ. Nếu $1 \le p$, thì $1 = g 1 g^{-1} \le g p g^{-1}$. Vậy $g P g^{-1} \subseteq P$ với mỗi $g$. Đặt $g^{-1}$ vào chỗ của $g$, điều này cho $g^{-1} P g \subseteq P$, tức là $P \subseteq g P g^{-1}$.
+(1) Cho $1 \le p$ và $1 \le q$. Nhân bất đẳng thức thứ hai với $p$ ở bên trái: $p \le pq$. Vậy $1 \le pq$. Cho $p \in P \cap P^{-1}$. Khi đó $1 \le p$ và $1 \le p^{-1}$, và bất đẳng thức thứ hai cho $p \le 1$. Vậy $p = 1$ theo tính phản đối xứng, và $1 \in P$ theo tính phản xạ. Nếu $1 \le p$, thì $1 = g 1 g^{-1} \le g p g^{-1}$. Vậy $g P g^{-1} \subseteq P$ với mỗi $g$. Thay $g$ bằng $g^{-1}$, ta được $g^{-1} P g \subseteq P$, tức là $P \subseteq g P g^{-1}$.
 
 (2) Tập $P \cap P^{-1} = \{1\}$ chứa $1$, nên $a^{-1} a = 1 \in P$ và $\le_P$ có tính phản xạ. Nếu $a^{-1} b \in P$ và $b^{-1} a \in P$, thì $a^{-1} b$ nằm trong $P \cap P^{-1}$, nên $a = b$. Nếu $a^{-1} b$ và $b^{-1} c$ nằm trong $P$, thì $a^{-1} c = (a^{-1} b)(b^{-1} c) \in PP \subseteq P$. Vậy $\le_P$ là một thứ tự bộ phận. Cho $a \le_P b$ và $c \in G$. Khi đó $(ca)^{-1}(cb) = a^{-1} b \in P$, và $(ac)^{-1}(bc) = c^{-1}(a^{-1} b) c \in c^{-1} P c = P$. Cuối cùng, $1 \le_P g$ khi và chỉ khi $g \in P$.
 
@@ -53,7 +53,7 @@ Cho $(a, b)$ và $(a', b')$ nằm trong $P$. Khi đó $a + a' \ge 0$. Nếu $a +
 :::
 
 ::: example ex:ogh-affine (Một nhóm không abel)
-Cho $\mathrm{Aff}$ là nhóm các ánh xạ $T_{a,b} \colon t \mapsto at + b$ của $\mathbb{R}$ với $a > 0$, với phép hợp thành. Khi đó $T_{a,b} T_{a',b'} = T_{aa', ab' + b}$ và $T_{a,b}^{-1} = T_{1/a, -b/a}$. Cho $P$ là tập các $T_{a,b}$ với $a > 1$, hoặc với $a = 1$ và $b \ge 0$. Công thức tích cho $PP \subseteq P$: $aa' > 1$ trừ khi $a = a' = 1$, và khi đó $ab' + b = b' + b \ge 0$. Nếu $T_{a,b}$ và nghịch đảo của nó nằm trong $P$, thì $a \ge 1$ và $1/a \ge 1$, nên $a = 1$, và khi đó $b \ge 0$ và $-b \ge 0$. Vậy $P \cap P^{-1} = \{T_{1,0}\}$, và $P \cup P^{-1} = \mathrm{Aff}$. Phép liên hợp giữ nguyên hệ số góc, và $T_{c,d} T_{1,b} T_{c,d}^{-1} = T_{1,cb}$ với $c > 0$. Vậy $gPg^{-1} = P$, và $\mathrm{Aff}$ là một nhóm sắp thứ tự không abel.
+Cho $\mathrm{Aff}$ là nhóm các ánh xạ $T_{a,b} \colon t \mapsto at + b$ của $\mathbb{R}$, trong đó $a > 0$, với phép toán là phép hợp thành. Khi đó $T_{a,b} T_{a',b'} = T_{aa', ab' + b}$ và $T_{a,b}^{-1} = T_{1/a, -b/a}$. Cho $P$ là tập các $T_{a,b}$ với $a > 1$, hoặc với $a = 1$ và $b \ge 0$. Công thức tích cho $PP \subseteq P$: $aa' > 1$ trừ khi $a = a' = 1$, và khi đó $ab' + b = b' + b \ge 0$. Nếu $T_{a,b}$ và nghịch đảo của nó nằm trong $P$, thì $a \ge 1$ và $1/a \ge 1$, nên $a = 1$, và khi đó $b \ge 0$ và $-b \ge 0$. Vậy $P \cap P^{-1} = \{T_{1,0}\}$, và $P \cup P^{-1} = \mathrm{Aff}$. Phép liên hợp giữ nguyên hệ số góc, và $T_{c,d} T_{1,b} T_{c,d}^{-1} = T_{1,cb}$ với $c > 0$. Vậy $gPg^{-1} = P$, và $\mathrm{Aff}$ là một nhóm sắp thứ tự không abel.
 :::
 
 ::: figure fig:ogh-cone {fig=a14-ogh-cone width=0.6}

@@ -7,7 +7,7 @@ Show that $\mathbb{Z}^n$ with the order by coordinates is an l-group, with joins
 :::
 
 ::: exercise exr:ogh-lex-total {level=1}
-Order $\mathbb{Z}^n$ lexicographically: $u < v$ when $u_i < v_i$ for the first $i$ with $u_i \ne v_i$. Show that this is a total order kept by addition. Show that it is Archimedean only for $n = 1$.
+Order $\mathbb{Z}^n$ lexicographically: $u < v$ when $u_i < v_i$ for the first $i$ with $u_i \ne v_i$. Show that this is a total order kept by addition. Show that it is Archimedean exactly when $n = 1$.
 :::
 
 ::: exercise exr:ogh-inverse {level=1}
