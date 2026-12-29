@@ -20,9 +20,11 @@ title: Summary
 | $\exists_{x : A} P(x)$ | there merely is an $x : A$ with $P(x)$, the type $\lVert \sum_{x : A} P(x) \rVert$ | @sec:trnc-propositional |
 | $A \lor B$ | merely $A$ or $B$, the type $\lVert A + B \rVert$ | @sec:trnc-propositional |
 | $\mathrm{AC}_{i, j}$ | the axiom of choice for sets of $\mathcal{U}_i$ and families of sets of $\mathcal{U}_j$ | @sec:trnc-propositional |
-| $\lVert A \rVert_n$, $\lvert a \rvert_n$ | the $n$-truncation of $A$ and its point for $a : A$ | @sec:trnc-n |
+| $\lVert A \rVert_n$ | the $n$-truncation of $A$ | @sec:trnc-n |
+| $\lvert a \rvert_n$ | the point of $\lVert A \rVert_n$ for $a : A$ | @sec:trnc-n |
 | $\lVert f \rVert_n$ | the map $\lVert A \rVert_n \to \lVert B \rVert_n$ that $f : A \to B$ gives | @sec:trnc-n |
 | $\mathrm{isConn}_n(A)$ | the proposition that $A$ is $n$-connected, $\mathrm{isContr}(\lVert A \rVert_n)$ | @sec:trnc-connected |
-| $\mathrm{im}_n(f)$, $h_f$, $g_f$ | the $n$-image of $f$ and the two maps of its factorization | @sec:trnc-images |
+| $\mathrm{im}_n(f)$ | the $n$-image of $f$, with the maps $h_f : A \to \mathrm{im}_n(f)$ and $g_f : \mathrm{im}_n(f) \to B$ | @sec:trnc-images |
+| $\mathrm{im}(f)$ | the image of $f$, the $(-1)$-image $\mathrm{im}_{-1}(f)$ | @sec:trnc-images |
 | $\mathrm{Fact}_n(f)$ | the type of factorizations of $f$ into an $n$-connected and an $n$-truncated map | @sec:trnc-images |
 | $A / R$, $[a]$ | the set quotient of $A$ by $R$ and the class of $a$ | @sec:trnc-quotients |

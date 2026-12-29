@@ -22762,3 +22762,44 @@ symbols:
     meaning: 'propositional resizing from U_{i+1} to U_i'
     concept: propositional-resizing
     volume: F11
+  # F11 Homotopy Type Theory, Chapter 7
+  - latex: '\lVert A \rVert_n'
+    meaning: 'the $n$-truncation of A'
+    concept: n-truncation
+    volume: F11
+  - latex: '\lvert a \rvert_n'
+    meaning: 'the point of \lVert A \rVert_n for a : A'
+    concept: n-truncation
+    volume: F11
+  - latex: '\exists_{x : A} P(x)'
+    meaning: 'there merely is an x : A with P(x), the type \lVert \sum_{x : A} P(x) \rVert'
+    concept: mere-existence
+    volume: F11
+  - latex: 'A \lor B'
+    meaning: 'merely A or B, the type \lVert A + B \rVert'
+    concept: propositional-truncation
+    volume: F11
+  - latex: '\mathrm{AC}_{i, j}'
+    meaning: 'the axiom of choice for sets of \mathcal{U}_i and families of sets of \mathcal{U}_j'
+    concept: axiom-of-choice
+    volume: F11
+  - latex: '\mathrm{isConn}_n(A)'
+    meaning: 'the proposition that A is n-connected, \mathrm{isContr}(\lVert A \rVert_n)'
+    concept: connected-type
+    volume: F11
+  - latex: '\mathrm{im}_n(f)'
+    meaning: 'the $n$-image of f, with the maps h_f : A \to \mathrm{im}_n(f) and g_f : \mathrm{im}_n(f) \to B'
+    concept: n-image
+    volume: F11
+  - latex: '\mathrm{im}(f)'
+    meaning: 'the image of f, the (-1)-image \mathrm{im}_{-1}(f)'
+    concept: n-image
+    volume: F11
+  - latex: '\mathrm{Fact}_n(f)'
+    meaning: 'the type of factorizations of f into an n-connected and an n-truncated map'
+    concept: connected-map
+    volume: F11
+  - latex: 'A / R'
+    meaning: 'the set quotient of A by R and the class of a'
+    concept: set-quotient-of-type
+    volume: F11

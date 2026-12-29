@@ -47,7 +47,7 @@ title: Solutions
 :::
 
 ::: answer chk:trnc-connectivity
-1. With $A := \mathbf{1}$ it says that $\mathbf{1} * B$ is $(n + m + 2)$-connected for every $n$, if $B$ is $m$-connected. Since $m \ge -2$, the type $\mathbf{1} * B$ is $k$-connected for every $k$. The theorem alone does not say that $\mathbf{1} * B$ is contractible.
+1. With $A := \mathbf{1}$ it says that $\mathbf{1} * B$ is $(n + m + 2)$-connected for every $n$, if $B$ is $m$-connected. Since $m \ge -2$, the type $\mathbf{1} * B$ is $k$-connected for every $k$. The theorem by itself does not say that $\mathbf{1} * B$ is contractible.
 2. At level $n - n - 2 = -2$. So $\mathrm{pre}_f$ has contractible fibers and is an equivalence, which is part 1 of @thm:trnc-connected-induction.
 3. The circle is defined by $\mathrm{base}$ and $\mathrm{loop}$, not as $\Sigma \mathbf{2}$, and $S^{n+1} \equiv \Sigma S^n$ holds only for $n \ge 1$ in @def:hits-spheres. Part 1 gives the connectivity of $\Sigma \mathbf{2}$, and the equivalence carries it to $S^1$.
 :::
