@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hãy lấy một chiếc vòng đeo chìa khóa và luồn một chiếc vòng thứ hai qua nó, để hai vòng giữ lấy nhau như hai mắt xích. Bạn không thể tách chúng ra nếu không cắt. Bây giờ hãy thử thêm một vòng thứ ba giữ lấy mỗi vòng trong hai vòng đầu theo cùng cách đó, và không chạm vào vòng nào. Hãy vẽ nó. Nó đi qua vòng thứ nhất một lần và qua vòng thứ hai một lần, và không chạm vào cả hai.
+Hãy lấy một chiếc vòng đeo chìa khóa và luồn một chiếc vòng thứ hai qua nó, để hai vòng giữ lấy nhau như hai mắt xích. Bạn không thể tách chúng ra nếu không cắt. Bây giờ hãy thử thêm một vòng thứ ba giữ lấy mỗi vòng trong hai vòng đầu theo cùng cách đó, và không chạm vào vòng nào. Hãy vẽ nó. Nó đi qua vòng thứ nhất một lần, qua vòng thứ hai một lần, và không chạm vào vòng nào.
 
 Năm 1931, Hopf tìm ra cách lấp đầy toàn bộ không gian bằng những vòng tròn như thế [@hopf1931]. Hai vòng tròn bất kỳ móc vào nhau một lần, và không có hai vòng nào gặp nhau. Một vòng là một đường thẳng, tức là một đường tròn đi qua điểm ở vô cực. Các vòng khác nằm trên các mặt xuyến lồng nhau quanh một vòng ở giữa, như trong @fig:hfib-rings. Các vòng tròn là các thớ của một ánh xạ từ mặt cầu $S^3$ tới mặt cầu $S^2$: ở phía trên mỗi điểm của $S^2$ có một vòng tròn. Vì các vòng tròn móc vào nhau, ánh xạ này không đồng luân với ánh xạ hằng nào, và do đó $\pi_3(S^2)$ không tầm thường.
 

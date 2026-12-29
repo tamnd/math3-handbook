@@ -120,7 +120,7 @@ Xét $\pi_1(E) \to \pi_1(B) \to \pi_0(F)$. Thớ $F$ là $0$-liên thông, nên 
 ::: solution exr:hfib-connecting
 Thớ $\mathrm{fib}_p(\mathrm{N})$ tương đương với $S^1$ theo phần 1 của @thm:hfib-hopf, nên $\pi_0$ của nó co rút được. Các nhóm $\pi_1(E)$ và $\pi_2(E)$ tầm thường, theo phần 2 của @prop:scir-vanishing. Tính khớp tại $\pi_1(S^2)$: ảnh của $\pi_1(p)$ là hạt nhân của $\partial_0$, và hạt nhân này là toàn bộ $\pi_1(S^2)$, vì đích của $\partial_0$ co rút được. Ảnh của nhóm tầm thường $\pi_1(E)$ tầm thường, nên $\pi_1(S^2)$ tầm thường. Với $\partial_1$, xem chứng minh phần 3 của @thm:hfib-hopf: hạt nhân của nó là ảnh của $\pi_2(E)$, và ảnh của nó là hạt nhân của ánh xạ tới $\pi_1(E)$. Cả hai nhóm đều tầm thường và $\partial_1$ là một đồng cấu, nên nó là đơn ánh và toàn ánh.
 
-Ánh xạ $\partial_0$ đi vào một tập hợp có một điểm. Mỗi ánh xạ như thế là ánh xạ hằng, và hạt nhân của nó là toàn bộ kiểu nguồn. Vậy $\partial_0$ không mang thông tin nào. Nó chỉ cho phép tính khớp tại $\pi_1(S^2)$ làm cho $\pi_1(p)$ là toàn ánh.
+Ánh xạ $\partial_0$ đi vào một tập hợp có một điểm. Mỗi ánh xạ như thế là ánh xạ hằng, và hạt nhân của nó là toàn bộ kiểu nguồn. Vậy $\partial_0$ không mang thông tin nào. Nó chỉ giúp ta suy ra, từ tính khớp tại $\pi_1(S^2)$, rằng $\pi_1(p)$ là toàn ánh.
 :::
 
 ::: solution exr:hfib-truncated-product

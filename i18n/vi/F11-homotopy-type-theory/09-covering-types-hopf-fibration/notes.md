@@ -18,4 +18,4 @@ Buchholtz, van Doorn và Rijke phát triển một lý thuyết các nhóm bậc
 
 ## Sách khác
 
-[@hottbook2013, Section 8.4] trình bày các dãy thớ và dãy khớp dài, và Mục 8.5 của cuốn đó trình bày các H-không gian, phép dựng Hopf và phân thớ Hopf. Cuốn sách định nghĩa dãy thớ bằng các thớ lặp, như ta làm trong @sec:hfib-fibres. Chứng minh tính khớp của chúng ta đi qua các không gian vòng của các thớ (@lem:hfib-loops-fibre). [@hatcher2002, Section 4.2] trình bày dãy khớp dài cổ điển của một phân thớ và phân thớ Hopf. Mimram và Oleon phân loại các kiểu phủ và tính các phủ của các không gian thấu kính [@mimramoleon2026].
+[@hottbook2013, Section 8.4] trình bày các dãy thớ và dãy khớp dài, và Mục 8.5 của cuốn đó trình bày các H-không gian, phép dựng Hopf và phân thớ Hopf. Cuốn sách định nghĩa dãy thớ bằng các thớ lặp, như ta làm trong @sec:hfib-fibres. Chứng minh tính khớp của chúng ta đi qua các không gian vòng của các thớ (@lem:hfib-loops-fibre). [@hatcher2002, Section 4.2] trình bày dãy khớp dài cổ điển của một phân thớ và phân thớ Hopf. Mimram và Oleon phân loại các phủ của một kiểu và tính các phủ của các không gian thấu kính [@mimramoleon2026].

@@ -25,7 +25,7 @@ Cho $z : \pi_0(X)$. Cả hai vế của khẳng định đều là mệnh đề,
 Bổ đề tiếp theo đưa thớ vào bên trong các không gian vòng. Viết $\mathrm{refl}^k$ cho điểm gốc của $\Omega^k(Y, y_0)$.
 
 ::: lemma lem:hfib-loops-fibre (Các vòng của một thớ) {lean="none: Lean's Eq is a Prop with proof irrelevance, so loop spaces and homotopy fibers have no content there"}
-Cho $g$, $G$ và $j$ như trong @lem:hfib-exact-zero, và $k \ge 0$. Có một ánh xạ bảo toàn điểm gốc $\theta_k : \Omega^k(G) \to \mathrm{fib}_{\Omega^k(g)}(\mathrm{refl}^k)$ là một tương đương, và một đường $\mathrm{pr}_1 \circ \theta_k = \Omega^k(j)$ giữa các ánh xạ bảo toàn điểm gốc. Chứng minh dùng tính ngoại diên của hàm.
+Cho $g$, $G$ và $j$ như trong @lem:hfib-exact-zero, và $k \ge 0$. Có một tương đương bảo toàn điểm gốc $\theta_k : \Omega^k(G) \to \mathrm{fib}_{\Omega^k(g)}(\mathrm{refl}^k)$, và một đường $\mathrm{pr}_1 \circ \theta_k = \Omega^k(j)$ giữa các ánh xạ bảo toàn điểm gốc. Chứng minh dùng tính ngoại diên của hàm.
 :::
 
 ::: proof
