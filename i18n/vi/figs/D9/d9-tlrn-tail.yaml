@@ -1,0 +1,7 @@
+# The labels of figs/D9/d9-tlrn-tail.py in Vietnamese.
+'$W^{>k}[f]$': '$W^{>k}[f]$'
+'halfspace': 'nửa không gian'
+'tribes': 'bộ lạc'
+'random': 'ngẫu nhiên'
+alt:
+  d9-tlrn-tail: "Một đồ thị của trọng lượng đuôi theo k từ 0 đến 12, với trọng lượng từ 0 đến 1 theo chiều dọc. Ba đường bắt đầu gần 1 tại k = 0 và giảm xuống 0 tại k = 12. Đường của hàm bộ lạc, nét đứt, giảm nhanh và nằm dưới 0.1 từ k = 3 trở đi. Đường của nửa không gian, nét liền, giảm theo từng bậc thang, vì nó nằm ngang từ mỗi k lẻ đến k chẵn tiếp theo, và nó vẫn nằm trên 0.05 tại k = 8. Đường của bảng ngẫu nhiên, nét chấm, nằm trên 0.9 cho đến k = 3 rồi giảm mạnh."

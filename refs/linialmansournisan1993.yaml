@@ -1,0 +1,12 @@
+key: linialmansournisan1993
+type: article
+authors: [Nathan Linial, Yishay Mansour, Noam Nisan]
+title: "Constant depth circuits, Fourier transform, and learnability"
+journal: Journal of the ACM
+volume: 40
+number: 3
+year: 1993
+pages: 607-620
+doi: 10.1145/174130.174138
+open: false
+note: "Shows that functions computed by circuits of constant depth and small size have most of their Fourier weight on low degrees, and gives the low-degree algorithm for learning them."

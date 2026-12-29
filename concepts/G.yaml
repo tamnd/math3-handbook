@@ -14357,3 +14357,14 @@
     vi: định lý Grothendieck-Riemann-Roch
   home: G14/13-chern-classes/05-chrn-riemann-roch
   prerequisites: [chern-class-chow, push-forward-of-cycles]
+
+# G24 Olympiad Geometry, Chapter 1: What the school course gives you, and directed angles.
+- id: directed-angle
+  term:
+    en: directed angle
+    vi: góc định hướng
+  forms:
+    en: [directed angles]
+    vi: [các góc định hướng]
+  home: G24/01-directed-angles/02-dan-lines
+  prerequisites: [line, angle-of-inclination]
