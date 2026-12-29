@@ -11,7 +11,8 @@ chapters:
   - 02-topologies-sites
   - 03-sheaves-sites
   - 04-giraud
+  - 05-elementary-toposes
 source: content/F10-topos-theory/volume.yaml
-source_hash: "5ba07f03"
+source_hash: "f18b1964"
 translator: agent
 reviewed_by: ""

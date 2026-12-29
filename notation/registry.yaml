@@ -24,6 +24,9 @@ symbols:
     meaning: is equal to, written between two numbers that are the same, as in 5 = 5
     concept: equal-sign
     volume: S1
+    local:
+      - scope: F11
+        meaning: the identity type at two elements of one type, whose elements are paths
   - latex: <
     macro: <
     meaning: is less than, as in 3 < 6
@@ -151,6 +154,8 @@ symbols:
     local:
       - scope: F5/11-turing-degrees
         meaning: the Turing degree of the decidable sets, the least degree
+      - scope: F11
+        meaning: the empty type, with no constructor
   - latex: '\operatorname{span}(.)'
     meaning: the span of a list of vectors
     concept: span
@@ -273,6 +278,12 @@ symbols:
     concept: identity-matrix
     volume: A1
     local:
+      - scope: G24/06-homothety-spiral
+        meaning: 'the inner centre of similitude of the circles omega_i and omega_j, as I_{ij}; I_a stays the excentre opposite A'
+        concept: centre-of-similitude
+      - scope: G24/05-triangle-circles
+        meaning: 'the excentre opposite A, the centre of the excircle opposite A, as I_a; also I_b and I_c'
+        concept: excentre
       - scope: C8/10-liouville-arnold
         meaning: the action variable I_j, the integral of p dq over gamma_j, divided by 2 pi
       - scope: A7/13-groebner-bases
@@ -630,6 +641,8 @@ symbols:
         meaning: 'the disjoint union of two posets, with no relation between them, as P + Q'
       - scope: T4
         meaning: the sum O * (P * Q) of two points of a Weierstrass cubic
+      - scope: F11
+        meaning: the sum type A + B, with the constructors inl and inr
   - latex: '. \cap .'
     meaning: the intersection of two subspaces
     concept: subspace-sum
@@ -911,6 +924,9 @@ symbols:
     concept: eigenspace
     volume: A1
     local:
+      - scope: G24/06-homothety-spiral
+        meaning: 'the outer centre of similitude of the circles omega_i and omega_j, as E_{ij}'
+        concept: centre-of-similitude
       - scope: N12/12-scattering
         meaning: the energy E_r of a resonance, the real part of the pole
       - scope: C4/10-proximal-methods
@@ -939,6 +955,9 @@ symbols:
     meaning: the vector whose entries are all 1
     concept: stochastic-matrix
     volume: A1
+    local:
+      - scope: F11
+        meaning: the unit type, with the one constructor \star
   - latex: 'L'
     meaning: the Laplacian matrix of a graph
     concept: graph-laplacian
@@ -2026,6 +2045,9 @@ symbols:
     meaning: the complex number \cos\theta + i\sin\theta on the unit circle
     concept: exponential-form
     volume: S23
+    local:
+      - scope: G24/08-complex-coordinates
+        meaning: '\cos\theta + i\sin\theta, with \theta in degrees'
   - latex: '\omega'
     meaning: the n-th root of unity \cos(2\pi/n) + i\sin(2\pi/n), in S23 Chapter 10
     concept: root-of-unity
@@ -2067,6 +2089,8 @@ symbols:
         meaning: 'the variable of the transform \hat f(\omega), real or in a half-plane'
       - scope: N15/06-levi-problem
         meaning: 'the slice \{ z'' : (z'', 0) \in \Omega \} of an open set by the hyperplane z_n = 0'
+      - scope: G24/08-complex-coordinates
+        meaning: 'the cube root of unity \cos 120^\circ + i\sin 120^\circ'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2334,6 +2358,8 @@ symbols:
       - scope: G24
         meaning: 'equal up to a multiple of 180^\circ, between directed angles'
         concept: directed-angle
+      - scope: F11
+        meaning: 'judgmental equality: the two terms compute to the same term'
   - latex: '. \colon . \to .'
     meaning: a function from a domain to a codomain, as in f \colon A \to B
     concept: function
@@ -2428,6 +2454,9 @@ symbols:
     meaning: the set of the natural numbers 0, 1, 2, and so on
     concept: natural-number
     volume: F1
+    local:
+      - scope: F11
+        meaning: the type of the natural numbers, with the constructors 0 and succ
   - latex: '\sum_{i=.}^{.} .'
     meaning: the sum of the terms a_i for i from m to n, with the empty sum 0
     concept: sum-notation
@@ -2475,6 +2504,9 @@ symbols:
     meaning: the set of the integers
     concept: integer
     volume: F1
+    local:
+      - scope: F11
+        meaning: the type of the integers, with the constructors zero, pos and neg
   - latex: '. \mid .'
     meaning: a divides b
     concept: divides
@@ -6622,6 +6654,9 @@ symbols:
     meaning: the Boolean algebra with the two elements 0 and 1
     concept: boolean-algebra
     volume: F2
+    local:
+      - scope: F11
+        meaning: the type of booleans, with the constructors 0_{\mathbf{2}} and 1_{\mathbf{2}}
   - latex: '\mathcal{L}_{.}'
     meaning: the Lindenbaum algebra of the formulas in a set of variables, modulo logical equivalence
     concept: lindenbaum-algebra
@@ -8929,6 +8964,9 @@ symbols:
     concept: hyperbolic-reflection
     volume: G2
     local:
+      - scope: G24/05-triangle-circles
+        meaning: 'the radius of the excircle opposite A, as r_a; also r_b and r_c'
+        concept: excircle
       - meaning: the reflection x to x - 2 B(x, v)/B(v, v) v of a symmetric bilinear form B in an anisotropic vector v, as r_v
         scope: G2/12-erlangen
       - scope: G5/06-singular-homology
@@ -11467,6 +11505,9 @@ symbols:
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
+    local:
+      - scope: F11
+        meaning: the finite type Fin(n) with n elements, by recursion on n
   - latex: '\mathrm{PCP}'
     meaning: the instances of Post's correspondence problem that have a match
     concept: post-correspondence-problem
@@ -12767,6 +12808,9 @@ symbols:
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
     local:
+      - scope: G24/06-homothety-spiral
+        meaning: 'the Nagel point of a triangle ABC, as N_a'
+        concept: nagel-point
       - scope: C5/08-mixture-models
         meaning: the soft count N_j of component j, the sum of its responsibilities
       - scope: N11/09-de-giorgi-nash-moser
@@ -15333,6 +15377,8 @@ symbols:
         meaning: 'the variable \frac23 x^{3/2} of the Airy functions'
       - scope: D9/09-invariance-principle
         meaning: 'the squared distance to $[a, b]$'
+      - scope: G24/08-complex-coordinates
+        meaning: 'the root of unity e^{i360^\circ/n} in an exercise on a regular polygon'
   - latex: '\partial'
     meaning: the point outside S where the minimal chain is after \zeta
     concept: minimal-chain
@@ -19482,6 +19528,9 @@ symbols:
     meaning: 'the oriented excess of a set E in the ball B(x, r) for the unit vector \nu, as \mathbf{e}(E; x, r, \nu)'
     concept: epsilon-regularity-theorem
     volume: N20
+    local:
+      - scope: G24/07-lengths-sines
+        meaning: 'the unit vector (\cos\theta, \sin\theta) at the angle \theta, as \mathbf{e}(\theta)'
   - latex: '\Theta_\infty(.)'
     meaning: 'the density at infinity of the boundary of a perimeter minimizer E in the whole space, as \Theta_\infty(E)'
     concept: minimizing-cone
@@ -19755,6 +19804,9 @@ symbols:
     meaning: a universe of types, whose members are the index types of trees
     concept: sets-as-trees
     volume: F9
+    local:
+      - scope: F11
+        meaning: a universe, a type whose elements are types
   - latex: '(x_i)_{i : \alpha}'
     meaning: the tree with the index type \alpha and the branches x_i, which stands for a set
     concept: sets-as-trees
@@ -19777,6 +19829,9 @@ symbols:
         meaning: 'the chance given the data, for draws from the empirical law'
       - scope: P7/07-empirical-processes
         meaning: 'the outer probability of an event, as P^*(A)'
+      - scope: G24/07-lengths-sines
+        meaning: 'the isogonal conjugate of a point P off the side lines of a triangle, as P^*'
+        concept: isogonal-conjugate
   - latex: 'P_\theta^T'
     meaning: 'the law of the statistic T under P_\theta'
     volume: P7
@@ -22378,6 +22433,20 @@ symbols:
     meaning: 'the power |OP|^2 - \rho^2 of a point P with respect to a circle with centre O and radius \rho, as \operatorname{pow}(P, \Gamma)'
     concept: power-of-a-point
     volume: G24
+  # G24 Olympiad Geometry, Chapter 4
+  - latex: '[ABC]'
+    meaning: 'the signed area of the triangle ABC, positive when A, B, C run counterclockwise'
+    concept: signed-area-of-triangle
+    volume: G24
+  # G24 Olympiad Geometry, Chapter 9
+  - latex: '(. : . : .)'
+    meaning: 'the point with barycentric coordinates x, y, z up to a common factor, as (x : y : z)'
+    concept: barycentric-coordinates
+    volume: G24
+  - latex: 'S_A'
+    meaning: 'the Conway number (b^2 + c^2 - a^2)/2 of a triangle ABC, and S_B, S_C in the same way'
+    concept: barycentric-coordinates
+    volume: G24
   # D13 Posets, Lattices and Matroids, Chapter 1
   - latex: '. \lessdot .'
     meaning: 'y covers x in a partial order: x < y, and no z has x < z < y, as x \lessdot y'
@@ -22449,3 +22518,94 @@ symbols:
     meaning: 'the average position of an element x over all linear extensions of a finite poset, as \overline{r}(x)'
     concept: linear-extension
     volume: D13
+  # F10 Topos Theory, Chapter 5
+  - latex: '\{\}_{.}'
+    meaning: 'the singleton map \{\}_B \colon B \to PB, the name of the diagonal of B'
+    concept: singleton-map
+    volume: F10
+  - latex: '\exists_{.}'
+    meaning: 'the direct image \exists_m \colon PA \to PX along a mono m \colon A \rightarrowtail X'
+    concept: beck-chevalley-condition
+    volume: F10
+  - latex: '\leq_N'
+    meaning: 'the order relation on a natural numbers object N'
+    concept: natural-numbers-object
+    volume: F10
+  # F11 Homotopy Type Theory, Chapter 1
+  - latex: '. := .'
+    meaning: a is defined to be b, so that a \equiv b
+    concept: definitional-equality
+    volume: F11
+  - latex: '\mathcal{U}_i'
+    meaning: the universe at the level i
+    concept: cumulative-universe
+    volume: F11
+  - latex: '\prod_{x : A} B(x)'
+    meaning: 'the type of dependent functions f with f(x) : B(x) for each x : A, in a display'
+    concept: pi-type
+    volume: F11
+  - latex: '\Pi(x : A)\, B(x)'
+    meaning: 'the type of dependent functions f with f(x) : B(x) for each x : A, in a line of text'
+    concept: pi-type
+    volume: F11
+  - latex: '\sum_{x : A} B(x)'
+    meaning: 'the type of dependent pairs (a, b) with a : A and b : B(a), in a display'
+    concept: sigma-type
+    volume: F11
+  - latex: '\Sigma(x : A)\, B(x)'
+    meaning: 'the type of dependent pairs (a, b) with a : A and b : B(a), in a line of text'
+    concept: sigma-type
+    volume: F11
+  - latex: '\mathrm{pr}_1'
+    meaning: the first projection of a Σ-type
+    concept: sigma-type
+    volume: F11
+  - latex: '\mathrm{pr}_2'
+    meaning: the second projection of a Σ-type
+    concept: sigma-type
+    volume: F11
+  - latex: '\mathrm{ind}_T'
+    meaning: the eliminator of the type T
+    concept: eliminator
+    volume: F11
+  - latex: '\star'
+    meaning: the one constructor of the unit type
+    volume: F11
+  - latex: '0_{\mathbf{2}}'
+    meaning: the first constructor of the type of booleans
+    volume: F11
+  - latex: '1_{\mathbf{2}}'
+    meaning: the second constructor of the type of booleans
+    volume: F11
+  - latex: '\mathrm{inl}'
+    meaning: the left constructor of a sum type
+    concept: coproduct
+    volume: F11
+  - latex: '\mathrm{inr}'
+    meaning: the right constructor of a sum type
+    concept: coproduct
+    volume: F11
+  - latex: '\mathrm{succ}'
+    meaning: the successor, a constructor of the natural numbers and a function on the integers
+    concept: successor
+    volume: F11
+  - latex: '\mathrm{zero}'
+    meaning: the integer 0, a constructor of the integers
+    concept: integer
+    volume: F11
+  - latex: '\mathrm{pos}'
+    meaning: the constructor of the integers with pos(n) for n + 1
+    concept: integer
+    volume: F11
+  - latex: '\mathrm{neg}'
+    meaning: the constructor of the integers with neg(n) for -(n + 1)
+    concept: integer
+    volume: F11
+  - latex: '. =_A .'
+    meaning: the identity type of A at two elements, whose elements are paths
+    concept: identity-type
+    volume: F11
+  - latex: '\mathrm{J}_C'
+    meaning: path induction with the motive C
+    concept: path-induction
+    volume: F11

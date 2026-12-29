@@ -7218,7 +7218,12 @@ Terms that the plan homes, by chapter, with the other words that recur.
 | 7 | Stewart's theorem; Ptolemy's theorem; Ceva's theorem in sines; Fermat point | định lý Stewart; định lý Ptolemy; định lý Ceva dạng sin; điểm Fermat |
 | 8 | unit circle; Napoleon's theorem | đường tròn đơn vị; định lý Napoleon |
 | 9 | normalized coordinates; displacement vector | tọa độ chuẩn hóa; vectơ dịch chuyển |
-| 10 | centre and radius of inversion; inverse point; Steiner chain; arbelos | cực và bán kính nghịch đảo; điểm nghịch đảo; chuỗi Steiner; hình arbelos |
+| 9 | signed distance; vector along a line | khoảng cách đại số; vectơ dọc theo đường thẳng (nếu khác vectơ không: vectơ chỉ phương) |
+| 9 | normalized triple; not all equal | bộ ba chuẩn hóa; không đồng thời bằng nhau |
+| 9 | Conway numbers; triple of powers of the vertices | các số Conway; bộ ba phương tích của các đỉnh |
+| 9 | balance point; centre of gravity (mechanics) | điểm thăng bằng; khối tâm |
+| 9 | synthetic proof | chứng minh bằng hình học thuần túy (S16: chứng minh tổng hợp) |
+| 10 | centre and radius of inversion; inverse point; Steiner chain; arbelos | tâm và bán kính nghịch đảo (không dùng "cực", vì từ đó chỉ pole của Chương 11); điểm nghịch đảo; chuỗi Steiner; hình arbelos |
 | 11 | pencil of lines; perspectivity; pole; polar; Apollonius circle; harmonic quadrilateral | chùm đường thẳng; phép phối cảnh; cực; đường đối cực; đường tròn Apollonius; tứ giác điều hòa |
 | 11 | Brocard's theorem; butterfly theorem; La Hire's theorem | định lý Brocard; định lý con bướm; định lý La Hire |
 | 12 | Pascal's theorem; Brianchon's theorem; Feuerbach's theorem; Feuerbach point | định lý Pascal; định lý Brianchon; định lý Feuerbach; điểm Feuerbach |
@@ -7496,6 +7501,16 @@ Words that need a choice:
 | first half of (G4); sheaves are exact | nửa đầu của (G4); các bó là khớp |
 | finitary extensive category; universal (in the sense of SGA 4) | phạm trù mở rộng hữu hạn (finitary extensive), no firm source, after có tính mở rộng; phổ dụng |
 | non-examples; down-set | phản ví dụ; tập dưới, as in Chapter 2 |
+| image factorization; cokernel pair; reflexive coequalizer | phân tích ảnh; cặp đối hạt nhân, after cặp hạt nhân of Chapter 4; bộ đối cân bằng phản xạ, after cặp phản xạ |
+| name (of a relation); graph (of a map); inverse image (of a subobject) | tên; đồ thị; ảnh ngược, as for geometric morphisms |
+| retraction; section (of a map in sets) | phép co rút, after co rút; nghịch đảo phải, as for the section of an epi |
+| monadicity; free topos | tính đơn tử, after có tính đơn tử; topos tự do |
+| recursion with parameters; nondegenerate; truncated subtraction | đệ quy có tham số; không suy biến, after topos suy biến of Chapter 4; phép trừ cắt cụt |
+| internal Heyting algebra; truth table; single-valued (relation) | đại số Heyting nội tại, after quan hệ tương đương nội tại; bảng chân trị; đơn trị |
+| cycle type; partner (in a relation) | kiểu chu trình; phần tử tương ứng, a phrase and no term |
+| partial map; injective object; evaluation (map) | ánh xạ bộ phận, after hàm bộ phận; vật nội xạ; phép lấy giá trị, as in F6 Chapter 6 |
+| axiom of replacement; bounded comprehension; proper class | tiên đề thay thế; tiên đề tách bị chặn, after tiên đề tách of F3; lớp thực sự |
+| filterquotient (Chapter 5 notes) | thương của topos theo bộ lọc (filterquotient) at the first use, no firm source |
 
 The concepts that F10 homes, by chapter:
 

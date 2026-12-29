@@ -1,0 +1,9 @@
+title: Ceva và Menelaus
+budget: 22
+concepts: [cevian, signed-area-of-triangle, ceva-theorem, menelaus-theorem, gergonne-point]
+figures: [g24-cev-opening, g24-cev-areas, g24-cev-ceva, g24-cev-menelaus, g24-cev-newton, g24-cev-desargues, g24-cev-olympiad]
+sources: [imo1982, cmo1994, imo1961, ceva1678, field1987, oconnor1999me, oconnor2000ge, coxeter1967]
+source: content/G24-olympiad-geometry/04-ceva-menelaus/chapter.yaml
+source_hash: "e6df36cf"
+translator: agent
+reviewed_by: ""
