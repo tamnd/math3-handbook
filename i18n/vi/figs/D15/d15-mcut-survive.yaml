@@ -1,0 +1,5 @@
+# The labels of figs/D15/d15-mcut-survive.py in Vietnamese.
+'factor $1 - 2/i$': 'thừa số $1 - 2/i$'
+'product so far': 'tích đến lúc đó'
+alt:
+  d15-mcut-survive: "Một biểu đồ cột có tám cặp cột, mỗi cặp ứng với một phép co cạnh, ghi i = 10, 9, 8, 7, 6, 5, 4, 3 từ trái sang phải. Cột nhạt của mỗi cặp là thừa số 1 trừ 2 chia cho i; nó giảm từ 0.8 tại i = 10 xuống một phần ba tại i = 3. Cột đậm là tích của các thừa số đến lúc đó; nó giảm từ 0.8 xuống 1/45, một cột nhỏ đến mức gần như nằm trên trục, ghi 1/45."

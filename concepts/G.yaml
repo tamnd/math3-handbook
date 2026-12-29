@@ -14957,3 +14957,129 @@
   home: G26/03-polytopes/08-pltp-examples
   prerequisites: [doubly-stochastic-matrix, permutation-matrix, polytope]
   mathlib: doublyStochastic
+- id: face-lattice
+  term:
+    en: face lattice of a polytope
+    vi: dàn các mặt của đa diện
+  forms:
+    en: [face lattice, face lattices]
+    vi: [dàn các mặt]
+  home: G26/04-face-numbers/02-fltc-lattice
+  prerequisites: [polytope, exposed-face, lattice-order, graded-poset]
+- id: f-vector
+  term:
+    en: f-vector
+    vi: f-vectơ
+  forms:
+    en: [f-vectors]
+    vi: [các f-vectơ]
+  home: G26/04-face-numbers/01-fltc-opening
+  prerequisites: [polytope, exposed-face]
+- id: h-vector
+  term:
+    en: h-vector
+    vi: h-vectơ
+  forms:
+    en: [h-vectors]
+    vi: [các h-vectơ]
+  home: G26/04-face-numbers/05-fltc-h-vector
+  prerequisites: [simple-polytope, simplicial-polytope, f-vector]
+- id: shelling
+  term:
+    en: shelling
+    vi: thứ tự bóc vỏ
+  forms:
+    en: [shellings]
+    vi: [các thứ tự bóc vỏ]
+  home: G26/04-face-numbers/03-fltc-shelling
+  prerequisites: [polytope, exposed-face]
+- id: line-shelling
+  term:
+    en: line shelling
+    vi: thứ tự bóc vỏ theo đường thẳng
+  forms:
+    en: [line shellings]
+    vi: [các thứ tự bóc vỏ theo đường thẳng]
+  home: G26/04-face-numbers/03-fltc-shelling
+  prerequisites: [shelling, polar-polytope]
+- id: euler-poincare-relation
+  term:
+    en: Euler's relation for polytopes
+    vi: hệ thức Euler cho đa diện
+  forms:
+    en: [Euler's relation]
+    vi: [hệ thức Euler]
+  home: G26/04-face-numbers/04-fltc-euler
+  prerequisites: [f-vector, line-shelling]
+- id: dehn-sommerville-relations
+  term:
+    en: Dehn-Sommerville relations
+    vi: các hệ thức Dehn-Sommerville
+  forms:
+    en: [Dehn-Sommerville relation]
+    vi: [hệ thức Dehn-Sommerville]
+  home: G26/04-face-numbers/05-fltc-h-vector
+  prerequisites: [h-vector]
+- id: cyclic-polytope
+  term:
+    en: cyclic polytope
+    vi: đa diện cyclic
+  forms:
+    en: [cyclic polytopes]
+    vi: [các đa diện cyclic]
+  home: G26/04-face-numbers/07-fltc-cyclic
+  prerequisites: [moment-curve, simplicial-polytope]
+- id: moment-curve
+  term:
+    en: moment curve
+    vi: đường cong mômen
+  forms:
+    en: [moment curves]
+    vi: [các đường cong mômen]
+  home: G26/04-face-numbers/07-fltc-cyclic
+  prerequisites: [polytope]
+- id: gale-evenness-condition
+  term:
+    en: Gale's evenness condition
+    vi: điều kiện chẵn Gale
+  forms:
+    en: [evenness condition]
+    vi: [điều kiện chẵn]
+  home: G26/04-face-numbers/07-fltc-cyclic
+  prerequisites: [cyclic-polytope]
+- id: upper-bound-theorem
+  term:
+    en: upper bound theorem
+    vi: định lý chặn trên
+  forms:
+    en: [upper bound theorem for polytopes]
+    vi: [định lý chặn trên cho đa diện]
+  home: G26/04-face-numbers/08-fltc-upper-bound
+  prerequisites: [cyclic-polytope, h-vector, dehn-sommerville-relations]
+- id: polytope-graph
+  term:
+    en: graph of a polytope
+    vi: đồ thị của đa diện
+  forms:
+    en: [graphs of polytopes]
+    vi: [các đồ thị của đa diện]
+  home: G26/04-face-numbers/09-fltc-graphs
+  prerequisites: [polytope, simple-graph]
+- id: balinski-theorem
+  term:
+    en: Balinski's theorem
+    vi: định lý Balinski
+  forms:
+    en: [theorem of Balinski]
+    vi: [định lý của Balinski]
+  home: G26/04-face-numbers/09-fltc-graphs
+  prerequisites: [polytope-graph]
+- id: g-theorem
+  term:
+    en: g-theorem
+    vi: g-định lý
+  forms:
+    en: [g-theorem for polytopes]
+    vi: [g-định lý cho đa diện]
+  home: G26/04-face-numbers/08-fltc-upper-bound
+  prerequisites: [h-vector, simplicial-polytope]

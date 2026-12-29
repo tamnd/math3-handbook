@@ -1,0 +1,13 @@
+key: kalai2017
+type: incollection
+authors: [Gil Kalai]
+title: "Polytope skeletons and paths"
+booktitle: "Handbook of Discrete and Computational Geometry, Third Edition"
+editors: [Jacob E. Goodman, Joseph O'Rourke, Csaba D. Tóth]
+publisher: Chapman and Hall/CRC
+year: 2017
+pages: 505-532
+doi: 10.1201/9781315119601
+url: https://www.csun.edu/~ctoth/Handbook/chap19.pdf
+open: true
+note: Chapter 19 of the Handbook. Theorem 19.2.4 is Balinski's theorem, Theorem 19.3.10 bounds the diameter of polytopes with vertices in the 0/1 cube, Problem 19.3.7 asks for a polynomial bound on the diameter, Theorem 19.5.5 is the shelling theorem of Bruggesser and Mani, and Theorem 19.5.29 says that simple polytopes are determined by their graphs. The DOI is that of the book; the URL is the preliminary version.

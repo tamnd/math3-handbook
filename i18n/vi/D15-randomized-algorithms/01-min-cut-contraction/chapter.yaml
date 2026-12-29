@@ -1,0 +1,9 @@
+title: 'Las Vegas và Monte Carlo: lát cắt nhỏ nhất bằng phép co cạnh'
+budget: 32
+concepts: [las-vegas-algorithm, monte-carlo-algorithm, amplification-by-repetition, near-minimum-cut, karger-stein-algorithm]
+figures: [d15-mcut-k4, d15-mcut-multigraph, d15-mcut-survive, d15-mcut-cycle, d15-mcut-bridge, d15-mcut-recursion, d15-mcut-kruskal]
+sources: [motwaniraghavan1995, mitzenmacherupfal2017, karger1993, kargerstein1996, karger2000, karger1999, stoerwagner1997, nagamochiibaraki1992, mathlib2026]
+source: content/D15-randomized-algorithms/01-min-cut-contraction/chapter.yaml
+source_hash: "2ad004d9"
+translator: agent
+reviewed_by: ""
