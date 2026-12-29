@@ -3077,6 +3077,8 @@ symbols:
         concept: strong-uniqueness
       - scope: P6/10-stochastic-control
         meaning: 'the relative risk aversion in Section 10.6, and 2 r / \sigma^2 in Section 10.7'
+      - scope: D9/09-invariance-principle
+        meaning: 'the noise rate in T_{1 - gamma} f'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -3338,6 +3340,8 @@ symbols:
       - scope: G14/09-hilbert-polynomials
         meaning: 'the Hilbert function of a closed subscheme X of a projective space or of a homogeneous ideal I, as H_X and H_I'
         concept: hilbert-function
+      - scope: D9/09-invariance-principle
+        meaning: 'the probabilists'' Hermite polynomial of degree j, as H_j'
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -7630,6 +7634,8 @@ symbols:
       - scope: N24/09-wiener-hopf
         meaning: 'the functions on the half-line that belong to 1/\sigma_+ and 1/\sigma_-, as \gamma_+ and \gamma_-'
         concept: wiener-hopf-factorization
+      - scope: D9/09-invariance-principle
+        meaning: 'the standard Gaussian measure on R^n, as \gamma_n'
   - latex: '\kappa_{.}(.)'
     meaning: the relative condition number kappa_f(x) of a function f at x
     concept: relative-condition-number
@@ -9426,6 +9432,8 @@ symbols:
         meaning: 'a radius with H = m for |z| < \delta'
       - scope: N15/05-l2-estimates
         meaning: 'the operator e^\varphi \partial e^{-\varphi} on functions of one complex variable'
+      - scope: D9/09-invariance-principle
+        meaning: '9^k times the sum of the squares of the influences of a multilinear polynomial'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -10694,6 +10702,8 @@ symbols:
         concept: constant-symbol
       - scope: N15/02-hartogs-extension
         meaning: 'the Laurent coefficient of a function on a Reinhardt domain for \nu \in \mathbb{Z}^n, as c_\nu'
+      - scope: D9/09-invariance-principle
+        meaning: 'the constant c_4 = E|Z^3 - 3Z| = 1.5100'
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -12045,6 +12055,8 @@ symbols:
         meaning: 'the inverse branch of G^n for the word w of n digits, as \psi_w'
       - scope: F14
         meaning: 'the map $F(A \otimes B) \to F(A) \otimes F(B)$ of an oplax monoidal functor F, as \psi_{A, B}'
+      - scope: D9/09-invariance-principle
+        meaning: 'the Gaussian smoothing of a test function psi, as \psi_\eta'
   - latex: '\phi_{.}'
     meaning: the polynomial phi_n = x psi_n^2 - psi_{n+1} psi_{n-1}, the numerator of x(nP)
     concept: division-polynomial
@@ -13918,6 +13930,8 @@ symbols:
         meaning: 'the Fourier coefficient of a function f on a compact group at an irreducible representation V, a linear map of V, as hat f(V)'
       - scope: D9/08-sharp-thresholds
         meaning: 'the biased coefficient of f at S, the mean of f times \varphi_S under mu_p, as \hat{f}(S)'
+      - scope: D9/09-invariance-principle
+        meaning: 'the Hermite coefficient $\langle f, h_\alpha \rangle$'
   # A8 Representations of Finite Groups, Chapter 4
   - latex: '\tilde{\chi}'
     meaning: the lift psi composed with the quotient map G -> G/N of a character psi of G/N
@@ -13940,6 +13954,8 @@ symbols:
         meaning: 'the U-statistic of n data, as U_n'
       - scope: N23/12-best-uniform-approximation
         meaning: 'the Chebyshev polynomial of the second kind of degree n, as U_n'
+      - scope: D9/09-invariance-principle
+        meaning: 'the Gaussian noise operator, as U_\rho'
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -14282,6 +14298,8 @@ symbols:
         meaning: 'the height of tower n of Chacon''s map, as h_n'
       - scope: G13/12-functor-of-points
         meaning: the functor of points of a scheme X, which sends T to the set of the morphisms from T to X, as h_X
+      - scope: D9/09-invariance-principle
+        meaning: 'the normalized Hermite polynomial H_j/sqrt(j!), and the product of them for a multi-index, as h_j and h_\alpha'
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -15313,6 +15331,8 @@ symbols:
         meaning: 'a finite or countable partition'
       - scope: N23/06-steepest-descent
         meaning: 'the variable \frac23 x^{3/2} of the Airy functions'
+      - scope: D9/09-invariance-principle
+        meaning: 'the squared distance to $[a, b]$'
   - latex: '\partial'
     meaning: the point outside S where the minimal chain is after \zeta
     concept: minimal-chain
@@ -16220,6 +16240,8 @@ symbols:
     local:
       - scope: P7/03-unbiased-estimation
         meaning: 'the variance of the mean of the kernel of a U-statistic when c arguments are known, as \zeta_c'
+      - scope: D9/09-invariance-principle
+        meaning: 'the Gaussian smoothing of the squared distance to [a, b], as \zeta_\eta'
   # T2 Algebraic Number Theory, Chapter 11
   - latex: '|x|_\infty'
     meaning: the usual absolute value of a rational number x, beside the p-adic ones
@@ -22193,6 +22215,9 @@ symbols:
     meaning: 'the noise stability of f at correlation rho, the expectation of f(x) f(y) over a rho-correlated pair'
     concept: noise-stability
     volume: D9
+    local:
+      - scope: D9/09-invariance-principle
+        meaning: '$\mathbb{E}[f(G) f(G'')]$ for a $\rho$-correlated pair'
   - latex: '\operatorname{NS}_\delta[f]'
     meaning: 'the noise sensitivity of f at noise rate delta, the chance that f(x) and f(y) differ'
     concept: noise-sensitivity
