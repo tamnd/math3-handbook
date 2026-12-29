@@ -8869,10 +8869,10 @@
 - id: clopen-algebra
   term:
     en: algebra of clopen sets
-    vi: đại số các tập vừa đóng vừa mở
+    vi: đại số các tập vừa mở vừa đóng
   forms:
     en: [algebras of clopen sets]
-    vi: [các đại số các tập vừa đóng vừa mở]
+    vi: [các đại số các tập vừa mở vừa đóng]
   home: A14/03-boolean-algebras-stone-duality/03-stn-boolean-spaces
   prerequisites: [boolean-algebra, topological-space]
   mathlib: TopologicalSpace.Clopens
