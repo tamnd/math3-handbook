@@ -2890,6 +2890,8 @@ symbols:
         concept: hofer-norm
       - scope: C7/12-travelling-salesman
         meaning: 'the bound of a cheapest one-tree for the prices p of the vertices, as L(p)'
+      - scope: C17/04-fenchel-rockafellar
+        meaning: 'the Lagrangian of a problem with a cone constraint, as L(x, y) = f(x) + \langle G(x), y \rangle'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -5108,6 +5110,8 @@ symbols:
         meaning: 'the value function of a control problem, as v(t, x)'
       - scope: P7/03-unbiased-estimation
         meaning: 'the trigamma function, the second derivative of \ln \Gamma'
+      - scope: C17/04-fenchel-rockafellar
+        meaning: 'the value function of a perturbation, as v(u) = \inf_x F(x, u)'
   - latex: '\int_{.} .'
     meaning: the integral of f over a box or a Jordan measurable set Q of R^n, as \int_Q f or \int_Q f(\mathbf{x}) \, d\mathbf{x}
     concept: multiple-integral
@@ -6040,6 +6044,9 @@ symbols:
     meaning: the set of the fixed points of an involution or a permutation
     concept: sign-reversing-involution
     volume: D2
+    local:
+      - scope: C17
+        meaning: 'the set of the fixed points of a map T, as \operatorname{Fix} T'
   # N3 Real Analysis, Chapter 3
   - latex: '\widehat{X}'
     meaning: the completion of a metric space X, a complete space in which X lies densely
@@ -8047,6 +8054,8 @@ symbols:
       - scope: A15/07-fitting-subgroups
         meaning: 'the Fitting subgroup of a finite group G, its largest nilpotent normal subgroup, as F(G)'
         concept: fitting-subgroup
+      - scope: C17/04-fenchel-rockafellar
+        meaning: 'a perturbation function of a problem, as F(x, u)'
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -8839,6 +8848,8 @@ symbols:
         meaning: the vector of the integrals of \omega_1, \dots, \omega_g over c
       - scope: T3/05-primes-in-progressions
         meaning: the prime powers in a class, with the weights 1/k, as \Pi(x; q, a)
+      - scope: C17/04-fenchel-rockafellar
+        meaning: 'the set of the transport plans with the marginals \mu and \nu, as \Pi(\mu, \nu)'
   # G2 Classical Geometry, Chapter 11
   - latex: '\iota_{.}'
     meaning: the inversion in a generalized circle C, as \iota_C, or in the circle with the centre a and the radius r, as \iota_{a,r}
@@ -18195,6 +18206,9 @@ symbols:
     meaning: the complement of a set A of vertices of a graph
     concept: narrow-cut
     volume: G17
+    local:
+      - scope: C17/04-fenchel-rockafellar
+        meaning: 'the adjoint A^* \colon Z^* \to X^* of a continuous linear map A \colon X \to Z'
   - latex: '\mathcal{M}'
     meaning: the set of the narrow cuts that the least number of narrow cuts cross
     concept: nested-cuts
@@ -21999,4 +22013,41 @@ symbols:
   - latex: ".'(.; .)"
     meaning: 'the one-sided directional derivative of a convex function f at x along d, as f''(x; d)'
     concept: directional-derivative
+    volume: C17
+  # C17 Convex Analysis, Chapter 4
+  - latex: '. \le_K .'
+    meaning: the order of a convex cone K, as a \le_K b when b - a \in K
+    volume: C17
+  # C17 Convex Analysis, Chapter 5
+  - latex: '\operatorname{gra} .'
+    meaning: 'the graph of a set-valued operator A, the set of the pairs (x, u) with u in A x, as \operatorname{gra} A'
+    concept: monotone-operator
+    volume: C17
+  - latex: '\operatorname{zer} .'
+    meaning: 'the set of the zeros of a set-valued operator A, the points x with 0 in A x, as \operatorname{zer} A'
+    concept: monotone-operator
+    volume: C17
+  - latex: 'F_A'
+    meaning: the Fitzpatrick function of a monotone operator A
+    concept: fitzpatrick-function
+    volume: C17
+  - latex: 'J_{\lambda A}'
+    meaning: 'the resolvent (I + \lambda A)^{-1} of an operator A with the parameter \lambda > 0'
+    concept: resolvent-monotone-operator
+    volume: C17
+  - latex: 'R_{\lambda A}'
+    meaning: 'the reflected resolvent 2 J_{\lambda A} - I of an operator A'
+    concept: resolvent-monotone-operator
+    volume: C17
+  - latex: 'A_\lambda'
+    meaning: 'the Yosida approximation (I - J_{\lambda A})/\lambda of a maximally monotone operator A'
+    concept: yosida-approximation
+    volume: C17
+  - latex: 'A^0 x'
+    meaning: 'the element of least norm in the closed convex set A x, as A^0 x'
+    concept: maximally-monotone-operator
+    volume: C17
+  - latex: 'M_{\lambda f}'
+    meaning: 'the Moreau envelope of a function f with the parameter \lambda > 0'
+    concept: moreau-envelope
     volume: C17

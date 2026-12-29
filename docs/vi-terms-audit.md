@@ -7259,6 +7259,11 @@ Words that need a choice:
 | one-sided directional derivative; Fenchel-Young gap | đạo hàm một phía theo hướng; khe Fenchel-Young |
 | Šmulian's test; strong or weak differentiability space (Asplund's words) | tiêu chuẩn Šmulian; không gian khả vi mạnh hoặc yếu |
 | oriented area | diện tích có hướng |
+| exact at a point (infimal convolution, Chapter 4) | chính xác tại z |
+| transport plan; expected payment | kế hoạch vận tải; khoản trả kỳ vọng |
+| convexlike; concavelike (Fan's words) | kiểu lồi; kiểu lõm |
+| resolving multipliers (Kantorovich's words) | nhân tử giải |
+| polyhedral function; wall of a taut string | hàm đa diện; vách |
 | variational analysis; integrand; filtering | giải tích biến phân; hàm dưới dấu tích phân; phép lọc |
 | short step; long step; predictor; corrector | bước ngắn; bước dài; bước dự báo; bước hiệu chỉnh |
 | scaling point | điểm co giãn |

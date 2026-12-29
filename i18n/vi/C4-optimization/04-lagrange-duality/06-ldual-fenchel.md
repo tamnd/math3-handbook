@@ -1,12 +1,12 @@
 ---
 title: "Đối ngẫu Fenchel"
 source: content/C4-optimization/04-lagrange-duality/06-ldual-fenchel.md
-source_hash: "f38de433"
+source_hash: "60b04224"
 translator: agent
 reviewed_by: ""
 ---
 
-Nhiều bài toán là tổng của hai hàm lồi, một hàm cho dữ liệu và một hàm cho cấu trúc của lời giải. Bình phương tối thiểu có phạt là một ví dụ. Năm 1949, W. Fenchel đưa ra một bài toán đối ngẫu cho các tổng như vậy, dùng các liên hợp thay cho hàm Lagrange [@fenchel1949]. Nó là một trường hợp riêng của đối ngẫu Lagrange, và chứng minh chỉ là một phép thế.
+Nhiều bài toán là tổng của hai hàm lồi, một hàm cho dữ liệu và một hàm cho cấu trúc của lời giải. Bình phương tối thiểu có phạt là một ví dụ. Trong các bài giảng năm 1951, W. Fenchel đưa ra một bài toán đối ngẫu cho các tổng như vậy, dùng các liên hợp thay cho hàm Lagrange [@fenchel1953]. Nó là một trường hợp riêng của đối ngẫu Lagrange, và chứng minh chỉ là một phép thế.
 
 ## Định lý
 

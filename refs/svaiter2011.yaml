@@ -1,0 +1,12 @@
+key: svaiter2011
+type: article
+authors: [B. F. Svaiter]
+title: On Weak Convergence of the Douglas-Rachford Method
+journal: SIAM Journal on Control and Optimization
+volume: 49
+number: 1
+year: 2011
+pages: 280-287
+doi: 10.1137/100788100
+open: false
+note: Proves that the shadow sequence of the Douglas-Rachford method converges weakly to a zero of the sum of two maximal monotone operators.

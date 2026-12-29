@@ -1,0 +1,12 @@
+key: minty1962
+type: article
+authors: [George J. Minty]
+title: Monotone (nonlinear) operators in Hilbert space
+journal: Duke Mathematical Journal
+volume: 29
+number: 3
+year: 1962
+pages: 341-346
+doi: 10.1215/s0012-7094-62-02933-2
+open: false
+note: Proves that a monotone operator on a Hilbert space is maximal exactly when I + A is onto, the theorem that makes the resolvent defined on the whole space.

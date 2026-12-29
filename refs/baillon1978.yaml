@@ -1,0 +1,12 @@
+key: baillon1978
+type: article
+authors: [J.-B. Baillon]
+title: "Un exemple concernant le comportement asymptotique de la solution du problème du/dt + ∂φ(u) ∋ 0"
+journal: Journal of Functional Analysis
+volume: 28
+number: 3
+year: 1978
+pages: 369-376
+doi: 10.1016/0022-1236(78)90093-9
+open: false
+note: Builds a convex function on a Hilbert space whose gradient flow converges weakly but not in norm.

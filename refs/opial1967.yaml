@@ -1,0 +1,12 @@
+key: opial1967
+type: article
+authors: [Zdzisław Opial]
+title: Weak convergence of the sequence of successive approximations for nonexpansive mappings
+journal: Bulletin of the American Mathematical Society
+volume: 73
+number: 4
+year: 1967
+pages: 591-597
+doi: 10.1090/s0002-9904-1967-11761-0
+open: false
+note: Proves the weak convergence of the iterates of averaged nonexpansive maps in Hilbert space, with the lemma on weak limits that now carries the name of the author.

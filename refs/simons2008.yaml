@@ -1,0 +1,9 @@
+key: simons2008
+type: book
+authors: [Stephen Simons]
+title: From Hahn-Banach to Monotonicity
+publisher: Springer
+year: 2008
+doi: 10.1007/978-1-4020-6919-2
+open: false
+note: Lecture Notes in Mathematics 1693, second edition. Builds the theory of monotone operators on Banach spaces from the Hahn-Banach theorem, with Fitzpatrick functions and the sum problem.
