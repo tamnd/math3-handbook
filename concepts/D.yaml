@@ -8162,6 +8162,36 @@
     vi: quy nạp theo tầng
   home: D15/02-balls-into-bins/07-bins-two-choices
   prerequisites: [power-of-two-choices, multiplicative-chernoff-bound]
+- id: freivalds-algorithm
+  term:
+    en: Freivalds' algorithm
+    vi: thuật toán Freivalds
+  home: D15/04-fingerprints-identity-testing/02-fing-freivalds
+  prerequisites: [monte-carlo-algorithm, matrix-product]
+- id: fingerprinting-for-equality
+  term:
+    en: fingerprinting for equality
+    vi: dấu vân tay kiểm tra tính bằng nhau
+  home: D15/04-fingerprints-identity-testing/03-fing-fingerprints
+  prerequisites: [randomized-algorithm, string-fingerprint]
+- id: edmonds-matrix
+  term:
+    en: Edmonds matrix
+    vi: ma trận Edmonds
+  home: D15/04-fingerprints-identity-testing/05-fing-matching-test
+  prerequisites: [bipartite-graph, perfect-matching, determinant]
+- id: isolation-lemma
+  term:
+    en: isolation lemma
+    vi: bổ đề cô lập
+  home: D15/04-fingerprints-identity-testing/06-fing-isolation
+  prerequisites: [randomized-algorithm, perfect-matching]
+- id: rnc-matching-algorithm
+  term:
+    en: RNC matching algorithm
+    vi: thuật toán RNC tìm cặp ghép
+  home: D15/04-fingerprints-identity-testing/07-fing-mvv
+  prerequisites: [isolation-lemma, tutte-matrix, edmonds-matrix, cofactor, las-vegas-algorithm]
 - id: order-dimension
   term:
     en: dimension of a poset

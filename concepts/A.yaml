@@ -8856,6 +8856,60 @@
     vi: [các dàn phân phối tự do]
   home: A14/02-modular-distributive-lattices/08-mdi-free-distributive
   prerequisites: [lattice-order, monotone-boolean-function]
+- id: zero-dimensional-space
+  term:
+    en: zero-dimensional space
+    vi: không gian không chiều
+  forms:
+    en: [zero-dimensional spaces]
+    vi: [các không gian không chiều]
+  home: A14/03-boolean-algebras-stone-duality/03-stn-boolean-spaces
+  prerequisites: [topology-basis, hausdorff-space]
+  mathlib: ZeroDimensionalSpace
+- id: clopen-algebra
+  term:
+    en: algebra of clopen sets
+    vi: đại số các tập vừa mở vừa đóng
+  forms:
+    en: [algebras of clopen sets]
+    vi: [các đại số các tập vừa mở vừa đóng]
+  home: A14/03-boolean-algebras-stone-duality/03-stn-boolean-spaces
+  prerequisites: [boolean-algebra, topological-space]
+  mathlib: TopologicalSpace.Clopens
+- id: stone-space
+  term:
+    en: Stone space
+    vi: không gian Stone
+  forms:
+    en: [Stone spaces]
+    vi: [các không gian Stone]
+  home: A14/03-boolean-algebras-stone-duality/04-stn-stone-space
+  prerequisites: [ultrafilter, zero-dimensional-space, clopen-algebra]
+- id: stone-duality
+  term:
+    en: Stone duality
+    vi: đối ngẫu Stone
+  home: A14/03-boolean-algebras-stone-duality/06-stn-maps
+  prerequisites: [stone-space, boolean-homomorphism, continuous-map]
+- id: free-boolean-algebra
+  term:
+    en: free Boolean algebra
+    vi: đại số Boole tự do
+  forms:
+    en: [free Boolean algebras]
+    vi: [các đại số Boole tự do]
+  home: A14/03-boolean-algebras-stone-duality/07-stn-examples
+  prerequisites: [boolean-homomorphism, cantor-cube, clopen-algebra]
+- id: extremally-disconnected-space
+  term:
+    en: extremally disconnected space
+    vi: không gian cực không liên thông
+  forms:
+    en: [extremally disconnected spaces]
+    vi: [các không gian cực không liên thông]
+  home: A14/03-boolean-algebras-stone-duality/08-stn-complete
+  prerequisites: [stone-space, complete-lattice]
+  mathlib: ExtremallyDisconnected
 - id: semiregular-action
   term:
     en: semiregular action
