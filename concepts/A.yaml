@@ -9584,3 +9584,107 @@
     vi: [các nhóm tựa mảnh]
   home: A15/11-cfsg-classification/05-cfsg-outline
   prerequisites: [characteristic-two-type-group]
+- id: higher-weyl-algebra
+  term:
+    en: Weyl algebra in n variables
+    vi: đại số Weyl n biến
+  forms:
+    en: [Weyl algebras in n variables]
+  home: A18/01-weyl-algebra/02-weya-basis
+  prerequisites: [weyl-algebra, polynomial-ring, commutator]
+- id: filtered-ring
+  term:
+    en: filtered ring
+    vi: vành lọc
+  forms:
+    en: [filtered rings]
+    vi: [các vành lọc]
+  home: A18/01-weyl-algebra/03-weya-filtrations
+  prerequisites: [ring]
+- id: symbol-of-operator
+  term:
+    en: symbol of a differential operator
+    vi: ký hiệu của toán tử vi phân
+  forms:
+    en: [symbol, symbols]
+    vi: [ký hiệu]
+  home: A18/01-weyl-algebra/03-weya-filtrations
+  prerequisites: [filtered-ring, higher-weyl-algebra]
+- id: bernstein-filtration
+  term:
+    en: Bernstein filtration
+    vi: lọc Bernstein
+  home: A18/01-weyl-algebra/03-weya-filtrations
+  prerequisites: [filtered-ring, higher-weyl-algebra]
+- id: differential-operator-ring
+  term:
+    en: ring of differential operators
+    vi: vành các toán tử vi phân
+  forms:
+    en: [rings of differential operators, differential operator, differential operators]
+    vi: [toán tử vi phân]
+  home: A18/01-weyl-algebra/06-weya-operators
+  prerequisites: [higher-weyl-algebra, polynomial-ring, commutator]
+- id: stafford-theorem
+  term:
+    en: Stafford's theorem
+    vi: định lý Stafford
+  home: A18/01-weyl-algebra/07-weya-left-ideals
+  prerequisites: [higher-weyl-algebra]
+- id: dixmier-conjecture
+  term:
+    en: Dixmier conjecture
+    vi: giả thuyết Dixmier
+  forms:
+    en: [conjecture of Dixmier, problem of Dixmier]
+  home: A18/01-weyl-algebra/08-weya-dixmier
+  prerequisites: [higher-weyl-algebra, simple-ring]
+- id: jacobian-conjecture
+  term:
+    en: Jacobian conjecture
+    vi: giả thuyết Jacobi
+  home: A18/01-weyl-algebra/08-weya-dixmier
+  prerequisites: [jacobian-determinant, polynomial-ring]
+- id: ore-condition
+  term:
+    en: Ore condition
+    vi: điều kiện Ore
+  forms:
+    en: [left Ore condition, right Ore condition, condition of Ore]
+    vi: [điều kiện Ore trái, điều kiện Ore phải]
+  home: A18/02-rings-of-fractions/02-oreq-localization
+  prerequisites: [multiplicative-set, ring]
+- id: left-denominator-set
+  term:
+    en: left denominator set
+    vi: tập mẫu số trái
+  forms:
+    en: [left denominator sets, denominator set, denominator sets]
+    vi: [tập mẫu số]
+  home: A18/02-rings-of-fractions/02-oreq-localization
+  prerequisites: [ore-condition, multiplicative-set]
+- id: ring-of-left-fractions
+  term:
+    en: ring of left fractions
+    vi: vành các thương trái
+  forms:
+    en: [rings of left fractions]
+  home: A18/02-rings-of-fractions/02-oreq-localization
+  prerequisites: [left-denominator-set, ring-of-fractions]
+- id: ore-domain
+  term:
+    en: Ore domain
+    vi: miền Ore
+  forms:
+    en: [Ore domains, left Ore domain, left Ore domains, right Ore domain, right Ore domains]
+    vi: [miền Ore trái, miền Ore phải]
+  home: A18/02-rings-of-fractions/04-oreq-ore-domains
+  prerequisites: [ore-condition, domain]
+- id: division-ring-of-fractions
+  term:
+    en: division ring of fractions
+    vi: vành chia các thương
+  forms:
+    en: [division rings of fractions, left division ring of fractions, division ring of left fractions]
+  home: A18/02-rings-of-fractions/04-oreq-ore-domains
+  prerequisites: [ore-domain, division-ring, field-of-fractions]

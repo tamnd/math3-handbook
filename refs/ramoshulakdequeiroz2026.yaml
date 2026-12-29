@@ -1,0 +1,11 @@
+key: ramoshulakdequeiroz2026
+type: web
+authors: [Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de Queiroz]
+last_names: [Ramos, Hulak, de Queiroz]
+title: Formal Verification of an Explicit Counterexample to the Jacobian Conjecture
+publisher: Archive of Formal Proofs
+year: 2026
+url: https://isa-afp.org/entries/Jacobian_Counterexample.html
+accessed: 2026-12-29
+open: true
+note: Entry of July 2026 (ISSN 2150-914x), BSD licence. An Isabelle/HOL check of the three-variable map announced by Levent Alpöge on July 20, 2026. It proves that the Jacobian determinant is identically -2, that three distinct rational points have the same image, that the map has no polynomial inverse, and that padding with identity coordinates gives counterexamples in every dimension at least three. It makes no claim about dimension two.
