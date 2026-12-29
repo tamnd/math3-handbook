@@ -497,6 +497,9 @@ symbols:
     concept: column-space
     volume: A1
     local:
+      - scope: D13/08-matroid-axioms
+        meaning: 'the unique circuit in I \cup \{e\}, for I independent and I \cup \{e\} dependent, as C(e, I)'
+        concept: fundamental-circuit
       - scope: D9/03-degree-and-sensitivity
         meaning: 'the certificate complexity of a Boolean function f, as C(f), and the smallest size of a certificate at x, as C(f, x)'
       - scope: G26/04-face-numbers
@@ -5947,6 +5950,9 @@ symbols:
     concept: conjugacy-class
     volume: A3
     local:
+      - scope: D13/08-matroid-axioms
+        meaning: 'the closure of a set A in a matroid, the set of elements e with r(A \cup \{e\}) = r(A)'
+        concept: matroid-closure
       - scope: D3
         meaning: the closure of the graph G
       - scope: F8/01-structures-theories
@@ -7090,6 +7096,9 @@ symbols:
     concept: mycielskian
     volume: D3
     local:
+      - scope: D13/08-matroid-axioms
+        meaning: 'the cycle matroid of a multigraph G, whose independent sets are the forests, as M(G)'
+        concept: graphic-matroid
       - scope: G2/03-space-isometries
         meaning: the mixed group M(K, H) of a group K of rotations and a subgroup H of index 2, the set H \cup (-(K \setminus H))
       - meaning: the moment generating function \mathbb{E}[e^{\theta X}]
@@ -8977,6 +8986,9 @@ symbols:
     concept: bayes-risk
     volume: P2
     local:
+      - scope: D13/08-matroid-axioms
+        meaning: 'the rank of a set A in a matroid, the size of a largest independent subset of A, as r(A); r(M) = r(E) is the rank of M'
+        concept: matroid-rank-function
       - scope: F14/02-coherence
         meaning: 'the normal form of a sequence p of letters, the word with all brackets on the right, as r(p)'
       - scope: P8/09-vc-dimension
@@ -9454,6 +9466,9 @@ symbols:
     concept: icosahedral-group
     volume: G2
     local:
+      - scope: D13/08-matroid-axioms
+        meaning: 'the family of the independent sets of a matroid'
+        concept: matroid
       - scope: N16
         meaning: 'the sigma-algebra of the invariant sets of a system'
   # P2 Statistics, Chapter 11
@@ -23438,4 +23453,33 @@ symbols:
   - latex: 'j_*'
     meaning: 'the one element that a join-irreducible element $j$ of a finite lattice covers'
     concept: el-labelling
+    volume: D13
+  # D13 Posets, Lattices and Matroids, Chapter 8
+  - latex: 'M[.]'
+    meaning: 'the matroid of the columns of a matrix A, as M[A]'
+    concept: matroid
+    volume: D13
+  - latex: 'M | .'
+    meaning: 'the restriction of a matroid M to a subset X, as M | X'
+    concept: matroid
+    volume: D13
+  - latex: 'N_t(.)'
+    meaning: 'the number of jobs in a set A with deadline at most t, as N_t(A)'
+    concept: matroid
+    volume: D13
+  - latex: 'U_{.,.}'
+    meaning: 'the uniform matroid of rank k on n elements, as U_{k,n}'
+    concept: uniform-matroid
+    volume: D13
+  - latex: 'F_7'
+    meaning: the Fano matroid
+    concept: fano-matroid
+    volume: D13
+  - latex: 'F_7^-'
+    meaning: the non-Fano matroid, the Fano matroid without one line
+    concept: fano-matroid
+    volume: D13
+  - latex: 'V_8'
+    meaning: the Vámos matroid
+    concept: vamos-matroid
     volume: D13

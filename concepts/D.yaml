@@ -8271,3 +8271,97 @@
     vi: [các bộ lọc Bloom]
   home: D15/03-randomized-hashing/06-hash-bloom
   prerequisites: [hash-function, false-positive]
+- id: matroid-loop
+  term:
+    en: loop of a matroid
+    vi: phần tử khuyên của matroid
+  forms:
+    en: [loops of a matroid]
+    vi: [các phần tử khuyên của matroid]
+  home: D13/08-matroid-axioms/04-mtd-circuits
+  prerequisites: [matroid, matroid-circuit]
+  mathlib: Matroid.IsLoop
+- id: fundamental-circuit
+  term:
+    en: fundamental circuit
+    vi: mạch cơ bản
+  forms:
+    en: [fundamental circuits]
+    vi: [các mạch cơ bản]
+  home: D13/08-matroid-axioms/04-mtd-circuits
+  prerequisites: [matroid-base, matroid-circuit]
+  mathlib: Matroid.fundCircuit
+- id: matroid-closure
+  term:
+    en: closure in a matroid
+    vi: bao đóng trong matroid
+  forms:
+    en: [closure of a set in a matroid]
+    vi: [bao đóng của một tập trong matroid]
+  home: D13/08-matroid-axioms/05-mtd-closure
+  prerequisites: [matroid-rank-function, span]
+  mathlib: Matroid.closure
+- id: matroid-flat
+  term:
+    en: flat of a matroid
+    vi: phẳng của matroid
+  forms:
+    en: [flat, flats, flats of a matroid]
+    vi: [phẳng, các phẳng, các phẳng của matroid]
+  home: D13/08-matroid-axioms/05-mtd-closure
+  prerequisites: [matroid-closure]
+  mathlib: Matroid.IsFlat
+- id: matroid-hyperplane
+  term:
+    en: hyperplane of a matroid
+    vi: siêu phẳng của matroid
+  forms:
+    en: [hyperplanes of a matroid]
+    vi: [các siêu phẳng của matroid]
+  home: D13/08-matroid-axioms/05-mtd-closure
+  prerequisites: [matroid-flat, matroid-rank-function]
+- id: transversal-matroid
+  term:
+    en: transversal matroid
+    vi: matroid hoành
+  forms:
+    en: [transversal matroids, partial transversal, partial transversals]
+    vi: [các matroid hoành]
+  home: D13/08-matroid-axioms/07-mtd-transversals
+  prerequisites: [matroid, matching, bipartite-graph]
+- id: uniform-matroid
+  term:
+    en: uniform matroid
+    vi: matroid đều
+  forms:
+    en: [uniform matroids]
+    vi: [các matroid đều]
+  home: D13/08-matroid-axioms/08-mtd-small
+  prerequisites: [matroid]
+- id: fano-matroid
+  term:
+    en: Fano matroid
+    vi: matroid Fano
+  forms:
+    en: [non-Fano matroid]
+    vi: [matroid không Fano]
+  home: D13/08-matroid-axioms/08-mtd-small
+  prerequisites: [matroid, fano-plane, span]
+- id: vamos-matroid
+  term:
+    en: Vámos matroid
+    vi: matroid Vámos
+  forms:
+    en: [matroid of Vámos]
+    vi: [matroid của Vámos]
+  home: D13/08-matroid-axioms/08-mtd-small
+  prerequisites: [matroid, matroid-circuit]
+- id: simple-matroid
+  term:
+    en: simple matroid
+    vi: matroid đơn
+  forms:
+    en: [simple matroids]
+    vi: [các matroid đơn]
+  home: D13/08-matroid-axioms/08-mtd-small
+  prerequisites: [matroid-loop]
