@@ -54,7 +54,7 @@ which is right.
 
 By part 3, the problem for a measure $f \sigma$ with a positive continuous $f$ asks for $h_K$ with $\det H_K = f$ on $S^{n-1}$. With the covariant second derivatives $h_{ij}$ of G3 this reads $\det(h_{ij} + h \delta_{ij}) = f$, an equation of Monge-Ampère type [@loftinwangyang2010, Section 11.6]. If $\int u f(u) \, d\sigma(u) = 0$, it has a weak solution by @thm:mnkp-general, unique up to a translation by @thm:mnkp-uniqueness. Is this solution smooth?
 
-In the theorem we use the Hölder classes. A function on an open set of $\mathbb{R}^n$ is of class $C^{m, \alpha}$, with $0 < \alpha < 1$, if its derivatives of order at most $m$ exist and are continuous, and the derivatives of order $m$ satisfy $|\phi(y) - \phi(y')| \le C |y - y'|^\alpha$ on each compact subset, with a constant $C$ for each subset.
+In the theorem we use the Hölder classes. Let $0 < \alpha < 1$. A function on an open set of $\mathbb{R}^n$ is of class $C^{m, \alpha}$ if its derivatives of order at most $m$ exist and are continuous. In addition, each derivative $\phi$ of order $m$ must satisfy $|\phi(y) - \phi(y')| \le C |y - y'|^\alpha$ on each compact subset. The constant $C$ can change with the subset.
 
 ::: theorem thm:mnkp-regularity (Regularity, after Cheng and Yau) {lean="none: Mathlib has no support function and no Minkowski problem"}
 Let $K$ be as at the start of this section, and let $f_K$ be the function on $\mathbb{R}^n \setminus \{0\}$ that is homogeneous of degree $-n-1$ and equals $\det H_K$ on $S^{n-1}$. If $k \ge 3$ and $f_K$ is of class $C^k$, then $h_K$ is of class $C^{k+1, \alpha}$ on $\mathbb{R}^n \setminus \{0\}$ for each $\alpha \in (0, 1)$.

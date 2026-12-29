@@ -1502,6 +1502,8 @@ symbols:
         concept: krichevsky-trofimov-estimator
       - scope: P7/10-contiguity
         meaning: 'the kernel of a randomized rule for one observation x of the limit experiment, as \kappa(x, \cdot)'
+      - scope: G26/11-minkowski-problem
+        meaning: 'the Gauss curvature of the boundary of a convex body at the point x, as \kappa(x)'
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -3898,6 +3900,8 @@ symbols:
         meaning: 'the value of a stopping problem, as V(x)'
       - scope: G26/06-mixed-volumes
         meaning: 'the mixed volume of n convex bodies, as V(K_1, ..., K_n), and the mixed volume with j copies of K and n - j copies of L, as V(K[j], L[n - j])'
+      - scope: G26/11-minkowski-problem
+        meaning: 'the volume of the polytope P(h), as V(h)'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -4734,6 +4738,8 @@ symbols:
         meaning: 'the vectors x with x(S) at most f(S) for all S, as P(f)'
       - scope: G16/11-capacities-hofer
         meaning: 'the polydisc of the z with \pi|z_j|^2 < a_j for all j, as P(a_1, ..., a_n)'
+      - scope: G26/11-minkowski-problem
+        meaning: 'the polytope with the outer normals u_i and the support numbers h_i, as P(h)'
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -6575,6 +6581,10 @@ symbols:
       - scope: G14/11-characteristic-p
         meaning: 'the inverse of the Cartier isomorphism, from classes of closed forms on X to forms on the twist'
         concept: cartier-isomorphism
+  - latex: 'C\mu'
+    meaning: 'the cosine transform of a finite measure \mu on the unit sphere'
+    concept: cosine-transform
+    volume: G26
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -7971,6 +7981,10 @@ symbols:
         meaning: 'the jump matrix'
       - scope: P7/06-delta-method
         meaning: 'an orthogonal projection onto a subspace'
+  - latex: '\Pi K'
+    meaning: 'the projection body of a convex body K'
+    concept: projection-body
+    volume: G26
   # C3 Numerical Linear Algebra, Chapter 3
   - latex: 'W_{.}'
     meaning: Wilkinson's matrix of order n, with 1 on the diagonal and in the last column and -1 below the diagonal, as W_n
@@ -10866,6 +10880,8 @@ symbols:
         meaning: 'the handlebody V_g of genus g, a 0-handle with g 1-handles'
       - scope: P6/11-black-scholes
         meaning: 'the value of a self-financing portfolio at the time t, as V_t'
+      - scope: G26/11-minkowski-problem
+        meaning: 'the cone-volume measure of a convex body, as V_K'
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -12085,6 +12101,8 @@ symbols:
         meaning: 'the range N^{1 + J/(8n)} of the points after J steps of the extrapolation, as S_J'
       - scope: P6
         meaning: 'the price of a stock at the time t, as S_t'
+      - scope: G26/11-minkowski-problem
+        meaning: 'the L_p surface area measure of a convex body, as S_p(K, .)'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -13785,6 +13803,8 @@ symbols:
     local:
       - scope: G9
         meaning: the connected sum of two connected oriented manifolds of the same dimension
+      - scope: G26/11-minkowski-problem
+        meaning: 'the Blaschke sum of two convex bodies, as K \# L'
   # A8 Representations of Finite Groups, Chapter 1
   - latex: '\mathrm{GL}(.)'
     meaning: the group of the invertible linear maps of a vector space V
