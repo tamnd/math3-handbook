@@ -1,0 +1,11 @@
+key: bauer2006
+type: article
+authors: [Andrej Bauer]
+title: First steps in synthetic computability theory
+journal: Electronic Notes in Theoretical Computer Science
+volume: 155
+year: 2006
+pages: 5-31
+doi: 10.1016/j.entcs.2005.11.049
+open: true
+note: Develops computability theory inside the effective topos, where each function on numbers is computable, from a few axioms.

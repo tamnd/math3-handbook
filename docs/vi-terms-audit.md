@@ -7635,6 +7635,18 @@ Words that need a choice:
 | germ; maximal ideal; strictly increasing; dense order without ends | mầm, after mầm hàm of G4; iđêan cực đại; tăng ngặt; thứ tự trù mật không có đầu mút, after đầu mút above |
 | König's lemma; Barr's theorem; Sierpiński topos; topological groupoid; ringed topos | bổ đề König; định lý Barr; topos Sierpiński, after không gian Sierpiński; grupoit tôpô, after grupoit of F6; topos có vành, and topos có vành là vành địa phương for a topos ringed in local rings |
 | existential closure; trichotomy; antisymmetry | bao đóng tồn tại; tính tam phân; tính phản đối xứng, as in G4 |
+| realizability (Chapter 11 title) | tính hiện thực hóa được, the registry form of F13 |
+| tracker; tracked by $t$ | phần tử theo dõi; với phần tử theo dõi $t$, after ánh xạ có phần tử theo dõi |
+| Kleene equality; application; abstraction | đẳng thức Kleene; phép áp dụng; phép trừu tượng hóa |
+| closed expression; normal order; to reduce | biểu thức đóng; thứ tự chuẩn tắc, after dạng chuẩn tắc; rút gọn |
+| case construction; lazy; swap | phép phân trường hợp; lười; phép đổi chỗ |
+| fixed point element; recursion element | phần tử điểm bất động; phần tử đệ quy, after tổ hợp tử điểm bất động |
+| theorem on parameters; Cantor code | định lý tham số, the s-m-n theorem; mã Cantor |
+| recursively inseparable | không tách được bằng tập quyết định được, a phrase |
+| uniformity; uniform order; generic predicate | tính đều; thứ tự đều; vị từ generic, after vật con generic |
+| reindexing (of predicates) | phép đổi chỉ số |
+| $\neg\neg$-separated; $\neg\neg$-sheaf | tách đối với $\neg\neg$; bó đối với $\neg\neg$, after tiền bó tách |
+| decider; tag; witness | phần tử quyết định; nhãn; nhân chứng |
 
 The concepts that F10 homes, by chapter:
 

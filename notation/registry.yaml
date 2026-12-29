@@ -2492,6 +2492,8 @@ symbols:
     concept: graph-of-function
     volume: F1
     local:
+      - scope: F10/11-effective-topos
+        meaning: 'the element of the graph model that computes the function f'
       - scope: G14/07-riemann-roch-surfaces
         meaning: 'the graph of a morphism of curves, a curve on their product, as \Gamma_f'
       - scope: N9/05-heat-equation
@@ -24087,6 +24089,91 @@ symbols:
   - latex: 'M^{(c)}'
     meaning: 'the injective tuples of a decidable object M indexed by the finite set c'
     concept: schanuel-topos
+    volume: F10
+  # F10 Topos Theory, Chapter 11
+  - latex: '\mathbb{A}'
+    meaning: a partial combinatory algebra
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: 'e \simeq e'''
+    meaning: 'Kleene equality: one side has a value exactly when the other has, and then they are equal'
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{k}'
+    meaning: a basic combinator, with k a b = a
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{s}'
+    meaning: a basic combinator, with s a b c = a c (b c)
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{i}'
+    meaning: the basic combinator s k k, which acts as the identity
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{tt}'
+    meaning: the truth value k of an algebra
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{ff}'
+    meaning: the truth value k i of an algebra
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\lambda^*'
+    meaning: 'abstraction, as in \lambda^* x . \, e'
+    concept: combinatory-completeness
+    volume: F10
+  - latex: '\mathsf{p}'
+    meaning: pairing in a partial combinatory algebra
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{p}_0'
+    meaning: the first projection of a pair in a partial combinatory algebra
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{p}_1'
+    meaning: the second projection of a pair in a partial combinatory algebra
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\overline{n}'
+    meaning: the numeral of n
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{z}'
+    meaning: the fixed point element
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathsf{r}'
+    meaning: the recursion element
+    concept: partial-combinatory-algebra
+    volume: F10
+  - latex: '\mathcal{K}_1'
+    meaning: Kleene's first algebra
+    concept: kleene-first-algebra
+    volume: F10
+  - latex: '\operatorname{cp}(m, n)'
+    meaning: the Cantor code of a pair of numbers
+    concept: graph-model
+    volume: F10
+  - latex: '\mathsf{Asm}(\mathbb{A})'
+    meaning: the category of assemblies
+    concept: assembly-over-pca
+    volume: F10
+  - latex: '\nabla Y'
+    meaning: the assembly on Y in which each element of the algebra realizes each point
+    concept: assembly-over-pca
+    volume: F10
+  - latex: '\phi \vdash \psi'
+    meaning: 'one element realizes \phi(x) \Rightarrow \psi(x) for all x'
+    concept: tripos
+    volume: F10
+  - latex: '\mathsf{RT}(\mathbb{A})'
+    meaning: the realizability topos
+    concept: realizability-topos
+    volume: F10
+  - latex: '\mathsf{Eff}'
+    meaning: the effective topos RT(K_1)
+    concept: effective-topos
     volume: F10
   # F11 Homotopy Type Theory, Chapter 10
   - latex: '\iota_p'
