@@ -45,6 +45,6 @@ def quadrilateral(cv):
     span(cv, [A, C, X, G], color="accent", width=1.0)
     span(cv, [B, D, X], color="muted", width=0.7, dash="dashed")
     span(cv, [E, F, G], color="muted", width=0.7, dash="dashed")
-    for P, name, pos in ((A, "A", -135), (B, "B", 150), (C, "C", 100), (D, "D", -90), (E, "E", 90),
+    for P, name, pos in ((A, "A", -135), (B, "B", 150), (C, "C", 75), (D, "D", -90), (E, "E", 90),
                          (F, "F", -60), (X, "X", -80), (G, "G", 60)):
         cv.point(P, name, pos=pos)

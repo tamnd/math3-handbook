@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.55pt" height="143.6pt" viewBox="0 0 271.55 143.6">
 <!-- figure g24-plh-quadrilateral from figs/G24/g24-plh-quadrilateral.py, function quadrilateral; fig:plh-quadrilateral -->
-<metadata id="m3-figure">{"name": "g24-plh-quadrilateral", "source": "figs/G24/g24-plh-quadrilateral.py", "function": "quadrilateral", "labels": ["fig:plh-quadrilateral"], "sha256": "2f25aa9f42794fb26b64fa4872e71d8bb3ee5fe4bf51bb158b4b849bb601ea5e", "alt": "Four black lines meet in six points A, B, C, D, E, F; the lines are ADF, BCF, ABE and CDE. The diagonal AC is coloured and runs on to G. The grey diagonal BD crosses it at X between A and C, and the grey diagonal EF meets its extension at G beyond C."}</metadata>
+<metadata id="m3-figure">{"name": "g24-plh-quadrilateral", "source": "figs/G24/g24-plh-quadrilateral.py", "function": "quadrilateral", "labels": ["fig:plh-quadrilateral"], "sha256": "b286f09d4211f1c68e4157b87f64c735f9f9e6590aa13e18dfbf3cfaeb27e808", "alt": "Four black lines meet in six points A, B, C, D, E, F; the lines are ADF, BCF, ABE and CDE. The diagonal AC is coloured and runs on to G. The grey diagonal BD crosses it at X between A and C, and the grey diagonal EF meets its extension at G beyond C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -62,7 +62,7 @@
 <use xlink:href="#glyph-0-1" x="42.838" y="48.239"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="111.159" y="69.792"/>
+<use xlink:href="#glyph-0-2" x="112.601" y="69.849"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="149.99" y="139.708"/>

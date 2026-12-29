@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-Philippe de La Hire lived in Paris from 1640 to 1718. He studied the conic sections by projection in a treatise of 1673 and published the Sectiones conicae in 1685 [@oconnor2008lh]. The theorem of @sec:plh-polar carries his name. Henri Brocard (1845 to 1922) was an officer of the French army who worked on the geometry of the triangle [@oconnor2006bc]. The theorem of @sec:plh-brocard carries his name. Apollonius of Perga wrote the Conics [@oconnor1999ap], and the circle of @sec:plh-harmonic carries his name.
+Philippe de La Hire was born in Paris in 1640 and died there in 1718. He studied the conic sections by projection in a treatise of 1673 and published the Sectiones conicae in 1685 [@oconnor2008lh]. The theorem of @sec:plh-polar carries his name. Henri Brocard (1845 to 1922) was an officer of the French army who worked on the geometry of the triangle [@oconnor2006bc]. The theorem of @sec:plh-brocard carries his name. Apollonius of Perga wrote the Conics [@oconnor1999ap], and the circle of @sec:plh-harmonic carries his name.
 
-The problem of @sec:plh-olympiad comes from the paper of 1998 [@imo1998], and the last four exercises from the papers of 1990, 2017 and 2010 [@imo1990; @imo2017; @imo2010].
+The problem of @sec:plh-olympiad comes from the paper of 1998 [@imo1998], and @exr:plh-imo1990, @exr:plh-imo2017 and @exr:plh-imo2010 from the papers of 1990, 2017 and 2010 [@imo1990; @imo2017; @imo2010].
 
 ## Where it goes
 

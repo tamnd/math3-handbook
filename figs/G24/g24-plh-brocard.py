@@ -46,6 +46,6 @@ def brocard(cv):
     cv.polygon([P, Q, R], color="accent", width=1.0)
     for V, X, Y in ((P, Q, R), (Q, R, P)):
         span(cv, [V, W[0], foot(V, X, Y)], color="muted", width=0.6, dash="dashed")
-    for X, name, pos in ((A, "A", 75), (B, "B", 150), (C, "C", -120), (D, "D", -30), (P, "P", 180),
+    for X, name, pos in ((A, "A", 30), (B, "B", 150), (C, "C", -120), (D, "D", -30), (P, "P", 180),
                          (Q, "Q", 90), (R, "R", 15), (W[0], "O", 0)):
         cv.point(X, name, pos=pos)

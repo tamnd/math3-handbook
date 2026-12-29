@@ -2,7 +2,7 @@
 title: Harmonic quadrilaterals
 ---
 
-In a triangle $ABC$, the tangents to the circumcircle at $A$ and $C$ meet on the symmedian from $B$ (@prop:lgt-symmedian-tangents). Let this symmedian meet the circle again at $D$. The four points $A$, $B$, $C$, $D$ are then harmonic on the circle, and this explains the tangents.
+In a triangle $ABC$ with $\angle ABC \ne 90^\circ$, the tangents to the circumcircle at $A$ and $C$ meet on the symmedian from $B$ (@prop:lgt-symmedian-tangents). Let this symmedian meet the circle again at $D$. The four points $A$, $B$, $C$, $D$ are then harmonic on the circle, and this explains the tangents.
 
 ::: definition def:plh-harmonic-quadrilateral (Harmonic quadrilateral) {lean="none: G24 writes no Lean; the definition is the value minus one of a cross ratio on a circle"}
 Four different points $A$, $B$, $C$, $D$ of a circle $\Gamma$ form a **harmonic quadrilateral** $ABCD$ when $(A, C; B, D)_\Gamma = -1$.
@@ -47,16 +47,6 @@ By @cor:cir-semicircle (a), $\angle ABC = 90^\circ$ if $AC$ is a diameter. Conve
 :::
 
 By the symmetry of the definition, $DB$ is also the symmedian from $D$ of $ADC$. So the symmedian from $B$ of a triangle $ABC$ meets the circumcircle again at the one point $D$ that makes $ABCD$ harmonic.
-
-::: example ex:plh-ptolemy (The diagonals of a harmonic quadrilateral)
-Let $ABCD$ be a harmonic quadrilateral. Prove that $\lvert AC \rvert \, \lvert BD \rvert = 2 \lvert AB \rvert \, \lvert CD \rvert$.
-:::
-
-*How the figure leads to the idea.* The vertices lie on $\Gamma$ in the order $A$, $B$, $C$, $D$, and the claim joins the diagonals to the sides. This is the form of Ptolemy's theorem.
-
-::: proof
-The points lie on $\Gamma$, and $A$ and $C$ separate $B$ and $D$. So equality holds in @thm:lgt-ptolemy: $\lvert AC \rvert \, \lvert BD \rvert = \lvert AB \rvert \, \lvert CD \rvert + \lvert BC \rvert \, \lvert DA \rvert$. By @eq:plh-harmonic-sides the two terms on the right are equal.
-:::
 
 ::: check chk:plh-harmonic-quad
 

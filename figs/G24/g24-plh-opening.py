@@ -63,19 +63,19 @@ def opening(a, b):
         a.segment(P, S, color="muted", width=0.7)
     for S, T, Z in ((A, D, X), (B, C, X), (A, C, Y), (B, D, Y)):
         span(a, [S, T, Z], color="muted", width=0.6)
-    E1, E2 = X + 0.25 * (X - Y) / dist(X, Y), Y + 1.6 * (Y - X) / dist(X, Y)
+    E1, E2 = X + 1.5 * (X - Y) / dist(X, Y), Y + 0.25 * (Y - X) / dist(X, Y)
     a.segment(E1, E2, color="accent", width=1.0)
     a.segment(P, U, color="ink", width=0.8)
     a.segment(P, V, color="ink", width=0.8)
     a.point(P, "P", pos=0)
     a.point(A, "A", pos=60)
     a.point(B, "B", pos=120)
-    a.point(C, "C", pos=-60)
+    a.point(C, "C", pos=-115)
     a.point(D, "D", pos=-150)
     a.point(X, "X", pos=180)
     a.point(Y, "Y", pos=-20)
     a.point(U, "U", pos=150)
-    a.point(V, "V", pos=-80)
+    a.point(V, "V", pos=-45)
     a.caption = "tangents with a ruler"
 
     b.circle(W[0], W[1], color="ink", width=1.0)

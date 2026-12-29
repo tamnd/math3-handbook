@@ -2,7 +2,7 @@
 title: Harmonic points
 ---
 
-Let $P$ be a point off a line $AB$, with $\lvert PA \rvert = 2 \lvert PB \rvert$. The bisector of the angle $APB$ meets the segment $AB$ at a point $C$ with $\lvert AC \rvert = 2 \lvert CB \rvert$, by the bisector theorem (@thm:smr-angle-bisector). The other bisector, perpendicular to the first, meets the line $AB$ outside the segment, at a point $D$ with $\lvert AD \rvert = 2 \lvert DB \rvert$. So $(A, B; C, D) = 2/(-2) = -1$. This value appears in so many figures that it has a name.
+Let $P$ be a point off a line $AB$, with $\lvert PA \rvert = 2 \lvert PB \rvert$. The bisector of the angle $APB$ meets the segment $AB$ at a point $C$ with $\lvert AC \rvert = 2 \lvert CB \rvert$, by the bisector theorem (@thm:smr-angle-bisector). The other bisector, perpendicular to the first, meets the line $AB$ outside the segment, at a point $D$ with $\lvert AD \rvert = 2 \lvert DB \rvert$, as @prop:plh-bisectors will show. So $(A, B; C, D) = 2/(-2) = -1$. This value appears in so many figures that it has a name.
 
 ## The value minus one
 
@@ -10,9 +10,9 @@ Let $P$ be a point off a line $AB$, with $\lvert PA \rvert = 2 \lvert PB \rvert$
 Four points $A$, $B$, $C$, $D$ of a line, one of which may be $\infty$, are *harmonic* when $(A, B; C, D) = -1$. Then $D$ is the *harmonic conjugate* of $C$ with respect to $A$ and $B$. In the same way four lines through a point are harmonic when $(a, b; c, d) = -1$, and four points of a circle $\Gamma$ are harmonic when $(A, B; C, D)_\Gamma = -1$.
 :::
 
-A change of $C$ and $D$ turns $k$ into $1/k$, the swaps of @eq:plh-swaps keep $k$, and $-1$ is its own inverse. So harmonic is a relation between the pairs $\{A, B\}$ and $\{C, D\}$, in any order. Four harmonic points are four different points, since the values $0$ and $1$ belong to $D = B$ and $D = C$ (@lem:plh-fourth-point). The value is negative, so exactly one of $C$ and $D$ lies between $A$ and $B$.
+A change of $C$ and $D$ turns $k$ into $1/k$, the swaps of @eq:plh-swaps keep $k$, and $-1$ is its own inverse. So harmonic is a relation between the pairs $\{A, B\}$ and $\{C, D\}$, in any order. Four harmonic points are four different points, since $C = A$ or $D = B$ gives the value $0$, and $A = B$ or $C = D$ gives $1$. If $A$ and $B$ are points, the negative value shows that exactly one of $C$ and $D$ lies between $A$ and $B$.
 
-For the midpoint $M$ of $AB$, $(A, B; M, \infty) = \overline{AM}/\overline{BM} = -1$. Let $C$ be another point of the line with $C \notin \{A, B\}$. By @lem:plh-fourth-point (a), $C$ has exactly one harmonic conjugate $D$ on the line, unless $-1$ is the excluded value $\overline{AC}/\overline{BC}$, that is unless $C = M$. So the conjugate of the midpoint is $\infty$.
+For the midpoint $M$ of $AB$, $(A, B; M, \infty) = \overline{AM}/\overline{BM} = -1$. Let $C$ be a point of the line with $C \notin \{A, B\}$. By @lem:plh-fourth-point (a), $C$ has exactly one harmonic conjugate $D$ on the line, unless $-1$ is the excluded value $\overline{AC}/\overline{BC}$, that is unless $C = M$. So the conjugate of the midpoint is $\infty$.
 
 ::: proposition prop:plh-midpoint (Harmonic points from the midpoint) {lean="none: G24 writes no Lean; the proof is a computation in one coordinate"}
 Let $M$ be the midpoint of a segment $AB$, and let $C$, $D$ be points of the line $AB$ with $C \ne B$ and $D \ne A$. Then $(A, B; C, D) = -1$ exactly when
@@ -113,7 +113,7 @@ So $\lvert XA \rvert / \lvert XB \rvert = \lvert SA \rvert / r$. This ratio is n
 (a), second half. Let $X$ lie on $\omega$. By (c) and (d), $\lvert XA \rvert / \lvert XB \rvert$ is the same for all points $X$ of $\omega$. At $X = C$ it is $\lvert AC \rvert / \lvert CB \rvert = k$.
 :::
 
-S23 found the same circle with complex numbers in @ex:plane-apollonius. Do not confuse it with the theorem of Apollonius on a median (@thm:cop-apollonius).
+S23 found such a circle with complex numbers in @ex:plane-apollonius. Do not confuse it with the theorem of Apollonius on a median (@thm:cop-apollonius).
 
 ## The complete quadrilateral
 
@@ -142,9 +142,9 @@ a real number with $u \ne 0$. For a point $Y$ of the line $AC$ write $r(Y) = \ov
 
 By @thm:cev-menelaus (b) in the triangle $FAC$, $BD \parallel AC$ exactly when $u = 1$. If $u \ne 1$, the point $X$ of $AC$ with $r(X) = -1/u$ exists (@prop:rax-signed-ratio), and by @thm:cev-menelaus (a) the points $X$, $B$, $D$ are collinear. So $BD$ meets $AC$ at $X$.
 
-If $u \ne -1$, the point $G$ of $AC$ with $r(G) = 1/u$ exists. By @thm:cev-ceva the lines $FG$, $AB$, $CD$ pass through one point or are parallel. The last two meet at $E$, so $FG$ passes through $E$, and $EF$ meets $AC$ at $G$. If $u = -1$ and $EF$ met $AC$ at a point $G$, @thm:cev-ceva would give $r(G) = 1/u = -1$, which no point has. So $EF \parallel AC$ exactly when $u = -1$.
+The line $EF$ does not pass through $A$ or $C$, since $E$ lies on neither $FA$ nor $FC$. If $u \ne -1$, the point $G$ of $AC$ with $r(G) = 1/u$ exists. By @thm:cev-ceva the lines $FG$, $AB$, $CD$ pass through one point or are parallel. The last two meet at $E$, so $FG$ passes through $E$, and $EF$ meets $AC$ at $G$. If $u = -1$ and $EF$ met $AC$ at a point $G$, @thm:cev-ceva would give $r(G) = 1/u = -1$, which no point has. So $EF \parallel AC$ exactly when $u = -1$.
 
-The line $EF$ does not pass through $A$ or $C$, since $E$ lies on neither $FA$ nor $FC$. Now $u$ cannot be $1$ and $-1$, which proves the first part of (b). If $u \ne \pm 1$, then $(A, C; X, G) = r(X)/r(G) = -1$. If $u = 1$, then $r(G) = 1$ and $G$ is the midpoint of $AC$. If $u = -1$, then $r(X) = 1$ and $X$ is the midpoint.
+Now $u$ cannot be $1$ and $-1$, which proves the first part of (b). If $u \ne \pm 1$, then $(A, C; X, G) = r(X)/r(G) = -1$. If $u = 1$, then $r(G) = 1$ and $G$ is the midpoint of $AC$. If $u = -1$, then $r(X) = 1$ and $X$ is the midpoint.
 
 For the other diagonals, rename the points. Exchange the names $A$ and $B$, and the names $C$ and $D$. The four lines keep the form of the theorem, and $BD$ takes the place of $AC$. Exchange $A$ and $F$, and $C$ and $E$, and then $EF$ takes the place of $AC$.
 :::
@@ -156,5 +156,5 @@ By @thm:plh-perspectivity, the lines $FA$, $FC$, $FX$, $FG$ are harmonic too. @e
 1. On a line, $A = 0$, $B = 6$ and $C = 2$. Find the harmonic conjugate $D$ of $C$ with respect to $A$ and $B$, and check @eq:plh-midpoint.
 2. In a triangle $PAB$, $\lvert PA \rvert = 4$, $\lvert PB \rvert = 2$ and $\lvert AB \rvert = 3$. Find $\lvert CD \rvert$, where $C$ and $D$ are the points where the two bisectors at $P$ meet the line $AB$.
 3. Which points of a line have no harmonic conjugate that is a point of the line, with respect to $A$ and $B$?
-4. Four points $A$, $B$, $C$, $D$ of a line satisfy $\overline{MC} \cdot \overline{MD} = \lvert MA \rvert^2$, where $M$ is the midpoint of $AB$. Can $C$ lie between $A$ and $B$ and $D$ also?
+4. Four points $A$, $B$, $C$, $D$ of a line satisfy $\overline{MC} \cdot \overline{MD} = \lvert MA \rvert^2$, where $M$ is the midpoint of $AB$. Can $C$ and $D$ both lie between $A$ and $B$?
 :::

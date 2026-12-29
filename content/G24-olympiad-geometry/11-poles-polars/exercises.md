@@ -5,7 +5,7 @@ title: Exercises
 In each proof, say which points may coincide or be $\infty$. As in @sec:plh-polar, $\omega$ is a circle with the centre $O$ and the radius $r$.
 
 ::: exercise exr:plh-harmonic-mean {level=1}
-Put $A$, $B$, $C$, $D$ on a line at $0$, $b$, $c$, $d$, all nonzero. Prove that $(A, B; C, D) = -1$ exactly when $2/b = 1/c + 1/d$. Find $d$ for $b = 10$ and $c = 4$.
+Put $A$, $B$, $C$, $D$ on a line at $0$, $b$, $c$, $d$, with $b$, $c$, $d$ nonzero and $c \ne b$. Prove that $(A, B; C, D) = -1$ exactly when $2/b = 1/c + 1/d$. Find $d$ for $b = 10$ and $c = 4$.
 :::
 
 ::: exercise exr:plh-six-values {level=1}
@@ -17,7 +17,7 @@ Let $A = (0, 0)$ and $B = (4, 0)$. The points $C$ and $D$ of the line $AB$ are t
 :::
 
 ::: exercise exr:plh-fourth-harmonic {level=2}
-Three points $A$, $B$, $C$ of a line $\ell$ are given, and $C$ is not the midpoint of $AB$. Choose $F$ off $\ell$ and $Q \notin \{F, C\}$ on the line $FC$. Let $U = AQ \cap FB$ and $V = BQ \cap FA$, and let $UV$ meet $\ell$ at $D$. Prove that $(A, B; C, D) = -1$. So a ruler is enough to find the harmonic conjugate.
+Three different points $A$, $B$, $C$ of a line $\ell$ are given, and $C$ is not the midpoint of $AB$. Choose $F$ off $\ell$ and $Q \notin \{F, C\}$ on the line $FC$, with $AQ \nparallel FB$ and $BQ \nparallel FA$. Let $U = AQ \cap FB$ and $V = BQ \cap FA$, and let $UV$ meet $\ell$ at $D$. Prove that $(A, B; C, D) = -1$. So a ruler is enough to find the harmonic conjugate.
 :::
 
 ::: exercise exr:plh-feet {level=2}
@@ -41,7 +41,7 @@ In @exr:plh-feet, let $H$ be the orthocentre. Prove that $MH \perp AT$. Use the 
 :::
 
 ::: exercise exr:plh-butterfly {level=3}
-Let $M$ be the midpoint of a chord $PQ$ of $\Gamma$. Two chords $AB$ and $CD$ pass through $M$. The lines $AD$ and $BC$ meet the line $PQ$ at $X$ and $Y$. Prove that $M$ is the midpoint of $XY$. Show first that $(P, Q; X, M) = (P, Q; M, Y)$.
+Let $M$ be the midpoint of a chord $PQ$ of $\Gamma$. Two different chords $AB$ and $CD$, both different from $PQ$, pass through $M$. The lines $AD$ and $BC$ meet the line $PQ$ at $X$ and $Y$. Prove that $M$ is the midpoint of $XY$. Show first that $(P, Q; X, M) = (P, Q; M, Y)$.
 :::
 
 ::: exercise exr:plh-imo1990 {level=3 source=imo1990}

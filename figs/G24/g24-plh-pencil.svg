@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.66pt" height="158.82pt" viewBox="0 0 240.66 158.82">
 <!-- figure g24-plh-pencil from figs/G24/g24-plh-pencil.py, function pencil; fig:plh-pencil -->
-<metadata id="m3-figure">{"name": "g24-plh-pencil", "source": "figs/G24/g24-plh-pencil.py", "function": "pencil", "labels": ["fig:plh-pencil"], "sha256": "d483c2ca078537c7f80a9567ff86d91882264ea42760ebfd87af2544974fbeac", "alt": "A point P at the top. Four lines a, b, c, d run down from P. A horizontal line m below cuts them at A, B, C, D, and a slanted line m' between P and m cuts them at A', B', C', D'."}</metadata>
+<metadata id="m3-figure">{"name": "g24-plh-pencil", "source": "figs/G24/g24-plh-pencil.py", "function": "pencil", "labels": ["fig:plh-pencil"], "sha256": "eabbfcd7e9e3e06554bb685b665f13f383c2eb6b804391c3aec33e8022f9f2d6", "alt": "A point P at the top. Four lines a, b, c, d run down from P. A horizontal line m below cuts them at A, B, C, D, and a slanted line m' between P and m cuts them at A', B', C', D'."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -85,16 +85,16 @@
 <use xlink:href="#glyph-0-7" x="92.05" y="134.806"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="140.002" y="134.904"/>
+<use xlink:href="#glyph-0-8" x="126.416" y="134.904"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-9" x="188.276" y="134.806"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="80.529" y="60.789"/>
+<use xlink:href="#glyph-0-6" x="63.432" y="60.789"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="86.823" y="57.431"/>
+<use xlink:href="#glyph-1-0" x="69.726" y="57.431"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="103.146" y="65.488"/>

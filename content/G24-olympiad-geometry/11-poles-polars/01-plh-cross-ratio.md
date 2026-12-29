@@ -21,7 +21,7 @@ The sign $\infty$ is not a point of the plane, only a way of speaking. The rule 
 
 Three changes of the order keep the cross ratio:
 $$ (A, B; C, D) = (B, A; D, C) = (C, D; A, B) = (D, C; B, A) . $$ {#eq:plh-swaps}
-Each one moves the four factors of @eq:plh-cross-ratio, or changes the sign of two of them. So they hold also with $\infty$, and they bring $\infty$ into any place we like. A change of $C$ and $D$ gives the inverse value: $(A, B; D, C) = 1/(A, B; C, D)$.
+Each one only moves the factors of @eq:plh-cross-ratio, and it changes the sign of all of them or of none. So they hold also with $\infty$, and they bring $\infty$ into any place we like. For four different points, a change of $C$ and $D$ gives the inverse value: $(A, B; D, C) = 1/(A, B; C, D)$.
 
 ## Four lines through a point
 
@@ -30,14 +30,14 @@ Let four lines through a point $P$ meet a line $m$ at $A$, $B$, $C$, $D$. We wan
 ::: definition def:plh-pencil (Cross ratio of four lines) {lean="none: G24 writes no Lean; the definition is a quotient of sines of angles of inclination"}
 Let $a$, $b$, $c$, $d$ be lines through one point $P$, with $c \ne b$ and $d \ne a$, and let $\alpha$, $\beta$, $\gamma$, $\delta$ be their angles of inclination (@def:uci-inclination). Their cross ratio is
 $$ (a, b; c, d) = \frac{\sin(\gamma - \alpha) \sin(\delta - \beta)}{\sin(\gamma - \beta) \sin(\delta - \alpha)} . $$ {#eq:plh-pencil}
-For points $A$, $B$, $C$, $D$ different from $P$ we write $P(A, B; C, D)$ for $(PA, PB; PC, PD)$. The map from the points of one line to the points of another line, along the lines through $P$, is a *perspectivity* with centre $P$.
+For points $A$, $B$, $C$, $D$ different from $P$ we write $P(A, B; C, D)$ for $(PA, PB; PC, PD)$. The map from the points of one line to the points of another line, along the lines through $P$, is a *perspectivity* with centre $P$. The point $P$ lies on neither line. If the line through $P$ and a point is parallel to the other line, the image of this point is $\infty$.
 :::
 
-The angles of inclination lie in $[0^\circ, 180^\circ)$, so $c \ne b$ and $d \ne a$ make the denominator nonzero. If we replace $\gamma$ by $\gamma + 180^\circ$, the two sines with $\gamma$ change their sign, and the quotient stays. So for each line we may use any angle $\theta$ such that the line has the direction $P(\theta)$ (@lem:dan-direction (a)).
+The angles of inclination lie in $[0^\circ, 180^\circ)$, so $c \ne b$ and $d \ne a$ make the denominator nonzero. If we replace $\gamma$ by $\gamma + 180^\circ$, the two sines with $\gamma$ change their sign, and the quotient stays. So for each line we may use any angle $\theta$ such that the line has the direction $(\cos\theta, \sin\theta)$ (@lem:dan-direction (a)).
 
 Choose real numbers $x$, $y$, $z$ with $x \equiv \measuredangle(a, b)$, $y \equiv \measuredangle(a, c)$ and $z \equiv \measuredangle(a, d)$. We may use $\alpha$, $\alpha + x$, $\alpha + y$, $\alpha + z$ as the four angles, and @eq:plh-pencil becomes
 $$ (a, b; c, d) = \frac{\sin y \, \sin(z - x)}{\sin(y - x) \, \sin z} . $$ {#eq:plh-pencil-angles}
-Each of $x$, $y$, $z$ appears once above and once below the line, so a change by $180^\circ$ does not change the value. By @lem:dan-direction (b) the value stays when we move the origin or turn the axes.
+Each of $x$, $y$, $z$ appears once in the numerator and once in the denominator, so a change by $180^\circ$ does not change the value. By @lem:dan-direction (b) the value stays when we move the origin or turn the axes.
 
 ::: theorem thm:plh-perspectivity (A perspectivity keeps the cross ratio) {lean="none: G24 writes no Lean; the proof is a computation with cotangents"}
 Let $a$, $b$, $c$, $d$ be four different lines through a point $P$, and let $m$ be a line that does not pass through $P$.
@@ -56,7 +56,7 @@ Lines $a$, $b$, $c$, $d$ through $P$ meet $m$ at $A$, $B$, $C$, $D$ and $m'$ at 
 ::: proof
 Through $P$ there is only one line parallel to $m$, so at most one of the four is parallel to $m$. Both sides of (a) keep their values when we move the origin or turn the axes. So we may take $m$ as the $x$-axis, with its direction as the direction of the line. Then $P = (p, q)$ with $q \ne 0$, because $P$ is not on $m$.
 
-A line through $P$ with the angle of inclination $\theta \ne 0^\circ$ consists of the points $P + t P(\theta)$ (@lem:dan-direction (a)). It meets the $x$-axis where $q + t \sin\theta = 0$, that is at the point with the coordinate $p - q \cot\theta$. So the addition formula for the sine gives
+A line through $P$ with the angle of inclination $\theta \ne 0^\circ$ consists of the points $P + t(\cos\theta, \sin\theta)$ (@lem:dan-direction (a)). It meets the $x$-axis where $q + t \sin\theta = 0$, that is at the point with the coordinate $p - q \cot\theta$. So the addition formula for the sine gives
 $$ \overline{AC} = q(\cot\alpha - \cot\gamma) = \frac{q \sin(\gamma - \alpha)}{\sin\alpha \sin\gamma} , $$
 and in the same way for the other three directed lengths of @eq:plh-cross-ratio. In the quotient the factors $q$, $\sin\alpha$, $\sin\beta$, $\sin\gamma$ and $\sin\delta$ cancel, and what is left is @eq:plh-pencil. This proves (a).
 
@@ -65,7 +65,7 @@ $$ (A, B; C, \infty) = \frac{\overline{AC}}{\overline{BC}} = \frac{\sin(\gamma -
 and this is @eq:plh-pencil with $\delta = 0^\circ$.
 :::
 
-So two lines $m$ and $m'$ that cut the four lines give $(A, B; C, D) = (A', B'; C', D')$, as in @fig:plh-pencil.
+So two lines $m$ and $m'$ that cut the four lines give $(A, B; C, D) = (A', B'; C', D')$, as in @fig:plh-pencil. By (b) this holds also when one of the points on $m$ or on $m'$ is $\infty$.
 
 ## Four points on a circle
 
@@ -103,7 +103,7 @@ By @prop:rax-power, $\overline{C'A} \cdot \overline{C'B} = \overline{C'P} \cdot 
 So the value is negative exactly when $C$ and $D$ lie on opposite sides of $AB$. By the test with sides in @sec:lgt-ptolemy, this means that $A$ and $B$ separate $C$ and $D$.
 :::
 
-For a square $ABCD$ in a circle, $A$ and $C$ separate $B$ and $D$, and the four sides are equal. So $(A, C; B, D)_\Gamma = -1$. The real number $k$ of @thm:cxg-concyclic has the same pattern of differences and, by (b), the same absolute value.
+For a square $ABCD$ in a circle, $A$ and $C$ separate $B$ and $D$, and the four sides are equal. So $(A, C; B, D)_\Gamma = -1$.
 
 ## Three points and a value fix the fourth
 
@@ -122,7 +122,7 @@ In each case, two points or two lines with the same cross ratio with the same th
 ::: proof
 (a) If $D = B$, the value is $0$. For $D \ne B$, the value is $r(C)/r(D)$, and $r(C) \ne 0$ because $C \ne A$. So we need $r(D) = r(C)/k$, with $k \ne 0$. By @prop:rax-signed-ratio, the map $r$ takes each value except $-1$, each value once. So there is exactly one such $D$, unless $r(C)/k = -1$, that is $k = -r(C) = \overline{AC}/\overline{BC} = \lambda$. The value $1$ belongs to $D = C$, and $D \ne A$ always.
 
-(b) Let $m$ be a line parallel to $a$ that does not pass through $P$. It is not parallel to $b$ or $c$, so it meets them at $B$ and $C$, and $B \ne C$. Each line $d \ne a$ through $P$ meets $m$ at one point $D$, and each point of $m$ is on one such line. By @thm:plh-perspectivity (b), $(a, b; c, d) = (\infty, B; C, D) = \overline{BD}/\overline{BC}$. For each $k$ there is exactly one point $D$ of $m$ with $\overline{BD} = k \, \overline{BC}$. The value $0$ belongs to $D = B$ and the value $1$ to $D = C$.
+(b) Let $m$ be a line parallel to $a$ that does not pass through $P$. It is not parallel to $b$ or $c$, so it meets them at $B$ and $C$, and $B \ne C$. Each line $d \ne a$ through $P$ meets $m$ at one point $D$, and each point of $m$ is on one such line. If $d$ is not $b$ or $c$, then $(a, b; c, d) = (\infty, B; C, D) = \overline{BD}/\overline{BC}$ by @thm:plh-perspectivity (b). For $d = b$ and $d = c$, @eq:plh-pencil gives $0$ and $1$, and $\overline{BD}/\overline{BC}$ has the same values. For each $k$ there is exactly one point $D$ of $m$ with $\overline{BD} = k \, \overline{BC}$. The value $0$ belongs to $D = B$ and the value $1$ to $D = C$.
 
 (c) Let $t_A$ be the tangent at $A$, so that $(A, B; C, D)_\Gamma = (t_A, AB; AC, AD)$ for each fourth point $D$. By (b) there is exactly one line $d \ne t_A$ through $A$ with $(t_A, AB; AC, d) = k$, and $d$ is not $AB$ or $AC$. By @thm:cir-tangent-radius (b), each tangent at $A$ is perpendicular to $OA$, where $O$ is the centre. So $t_A$ is the only tangent at $A$, and $d$ is not a tangent, and it meets $\Gamma$ at a second point $D$ (@def:cir-tangent). This point $D$ is not $B$ or $C$, and it has the value $k$. Each other point $D'$ with the value $k$ gives a line $AD'$ with the same cross ratio, so $AD' = d$ and $D' = D$. The values $0$ and $1$ belong only to the lines $AB$ and $AC$.
 :::

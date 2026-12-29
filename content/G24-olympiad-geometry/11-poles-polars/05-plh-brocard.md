@@ -12,10 +12,10 @@ Let $A$, $B$, $C$, $D$ be four different points of a circle $\omega$ with the ce
 (b) The points $P$, $Q$, $R$ form a triangle, and $O$ is its orthocentre.
 :::
 
-If a pair of opposite lines is parallel, its meeting point is missing, and the theorem does not apply. For $AB \parallel CD$, @exr:plh-brocard-parallel shows that $Q$ and $R$ lie on the line through $O$ perpendicular to $AB$, and that $R$ lies on the polar of $Q$. @fig:plh-brocard shows the theorem.
+If a pair of opposite lines is parallel, its meeting point is missing, and the theorem does not apply. Let $AB \parallel CD$, and let the other two pairs meet. Then @exr:plh-brocard-parallel shows that $Q$ and $R$ lie on the line through $O$ perpendicular to $AB$, and that $R$ lies on the polar of $Q$. @fig:plh-brocard shows the theorem.
 
 ::: figure fig:plh-brocard {fig=g24-plh-brocard width=0.75}
-The lines of four points of a circle meet at $P$, $Q$, $R$. Each side of the triangle $PQR$ is the polar of the opposite vertex, and the centre $O$ is the orthocentre (grey altitudes).
+The lines of four points of a circle meet at $P$, $Q$, $R$. Each side of the triangle $PQR$ lies on the polar of the opposite vertex, and the centre $O$ is the orthocentre (grey altitudes).
 :::
 
 ::: proof
@@ -26,7 +26,7 @@ The lines of four points of a circle meet at $P$, $Q$, $R$. Each side of the tri
 The polar $QR$ of $P$ is perpendicular to $OP$, so the line $OP$ is the altitude from $P$. In the same way $OQ$ is the altitude from $Q$. So $O$ lies on two altitudes, and it is the orthocentre.
 :::
 
-A triangle in which each side is the polar of the opposite vertex is *self-polar*. So $PQR$ is self-polar.
+A triangle in which each side line is the polar of the opposite vertex is *self-polar*. So $PQR$ is self-polar.
 
 ::: example ex:plh-brocard-orthogonal (A circle on a side of Brocard's triangle)
 With the points of @thm:plh-brocard, prove that the circle with the diameter $PQ$ is orthogonal to $\omega$.

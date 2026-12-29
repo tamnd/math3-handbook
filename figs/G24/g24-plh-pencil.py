@@ -54,6 +54,6 @@ def pencil(cv):
     cv.label(E2, "m'", pos=0)
     cv.point(P, "P", pos=90)
     for F, name in zip(FEET, "ABCD"):
-        cv.point(F, name, pos=-135 if name == "D" else -45)
+        cv.point(F, name, pos=-135 if name in "CD" else -45)
     for G, name in zip(IMG, "ABCD"):
-        cv.point(G, name + "'", pos=45)
+        cv.point(G, name + "'", pos=135 if name == "A" else 45)

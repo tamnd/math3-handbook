@@ -15,12 +15,12 @@ title: Solutions
 1. $(0, 6; 2, d) = \dfrac{2 (d - 6)}{-4 d} = -1$ gives $d = -6$. With $M = 3$, $\overline{MC} \cdot \overline{MD} = (-1)(-9) = 9 = \lvert MA \rvert^2$.
 2. By @prop:plh-bisectors and the ratio $\lvert PA \rvert / \lvert PB \rvert = 2$, $\lvert CA \rvert = 2$, $\lvert CB \rvert = 1$, $\lvert DA \rvert = 6$ and $\lvert DB \rvert = 3$. So $\lvert CD \rvert = 1 + 3 = 4$.
 3. The midpoint $M$, whose conjugate is $\infty$, and the points $A$ and $B$, for which the cross ratio is $0$ or not defined.
-4. No. The product is positive, so $C$ and $D$ lie on the same side of $M$, and $\lvert MC \rvert \lvert MD \rvert = \lvert MA \rvert^2$ puts one of them inside the segment and one outside.
+4. No. Since $\lvert MC \rvert \lvert MD \rvert = \lvert MA \rvert^2$, the lengths $\lvert MC \rvert$ and $\lvert MD \rvert$ are not both less than $\lvert MA \rvert$.
 :::
 
 ::: answer chk:plh-harmonic-quad
 1. Yes, since $\lvert AB \rvert \lvert CD \rvert = \lvert BC \rvert \lvert DA \rvert$ and $A$, $C$ separate $B$, $D$. Here $AC$ is a diameter, so the tangents at $A$ and $C$ are perpendicular to $AC$ and parallel to $BD$. They do not meet $BD$.
-2. @eq:plh-harmonic-sides gives $\lvert DA \rvert = 2 \cdot 4 / 3 = 8/3$. By @ex:plh-ptolemy, $\lvert AC \rvert \lvert BD \rvert = 2 \cdot 2 \cdot 4 = 16$.
+2. @eq:plh-harmonic-sides gives $\lvert DA \rvert = 2 \cdot 4 / 3 = 8/3$. By @thm:lgt-ptolemy, $\lvert AC \rvert \lvert BD \rvert = 2 \cdot 4 + 3 \cdot 8/3 = 16$.
 3. We need $\lvert CD \rvert = \lvert DA \rvert$ with $D$ on the arc $AC$ away from $B$. So $D$ is the midpoint of this arc, the point opposite to $B$ on the diameter through $B$.
 :::
 
@@ -66,7 +66,7 @@ For $X$, $\lvert XN \rvert^2 = (\tfrac{9}{10})^2 + (\tfrac65)^2 = \tfrac{81 + 14
 :::
 
 ::: solution exr:plh-fourth-harmonic
-Choose $Q$ so that $AQ \nparallel FB$ and $BQ \nparallel FA$; otherwise $U$ or $V$ is missing. The point $Q$ is not on $FA$, $FB$ or $\ell$, so the four lines $FA$, $FB$, $AQ$, $BQ$ have no three through one point. They meet at $F$, $A$, $B$, $Q$, $U$, $V$, with the opposite pairs $\{F, Q\}$, $\{A, B\}$, $\{U, V\}$.
+The points $U$ and $V$ exist, since $AQ \nparallel FB$ and $BQ \nparallel FA$. The point $Q$ is not on $FA$, $FB$ or $\ell$, so the four lines $FA$, $FB$, $AQ$, $BQ$ have no three through one point. They meet at $F$, $A$, $B$, $Q$, $U$, $V$, with the opposite pairs $\{F, Q\}$, $\{A, B\}$, $\{U, V\}$.
 
 Apply @thm:plh-quadrilateral with $A$, $U$, $B$, $V$, $Q$, $F$ in place of $A$, $B$, $C$, $D$, $E$, $F$. The diagonal $AB$ meets $UV$ at $D$ and $FQ$ at $C$, so $(A, B; D, C) = -1$, and $(A, B; C, D) = -1$. By part (b), $UV \parallel \ell$ would make $C$ the midpoint, which is excluded.
 :::
@@ -80,7 +80,7 @@ If $EF \parallel BC$, part (b) makes $D$ the midpoint of $BC$, and then $\lvert 
 ::: solution exr:plh-chord-tangents
 The tangents at $C$ and $D$ meet at a point $T$ outside $\omega$, since $CD$ is not a diameter. By @prop:plh-la-hire (c), the polar of $T$ passes through $C$ and $D$, so it is the line $CD$, and $P$ lies on it. By @prop:plh-la-hire (b), $T$ lies on the polar of $P$.
 
-If $CD$ is a diameter, the line is $OP$. The tangents at $C$ and $D$ are perpendicular to $OP$, and so is the polar of $P$. The three lines are parallel, and the tangents do not meet.
+If $CD$ is a diameter, the line is $OP$. The tangents at $C$ and $D$ are perpendicular to $OP$, and so is the polar of $P$. So the tangents are parallel and do not meet. The polar of $P$ is parallel to both, or equal to one of them when $P$ is $C$ or $D$.
 :::
 
 ::: solution exr:plh-harmonic-apollonius
@@ -123,7 +123,7 @@ With $a^2 = 1 - h^2$ and $c^2 = 1 - k^2$, $Q \cdot R = \dfrac{a^2 k^2 - h^2 c^2}
 :::
 
 ::: hint exr:plh-ruler-tangent-point
-Draw $A$, $B$, $C$, $D$ on $\omega$. By @lem:plh-diagonal-polar for $U$, $A$, $B$, $C$, the polar of $UA \cap BC$ is the line $XY$, with $X = UC \cap AB$ and $Y = UB \cap AC$. In the same way $U$, $A$, $B$, $D$ give a line $X'Y'$. Both poles lie on $UA$, so both lines pass through the pole $Z$ of $UA$ (@prop:plh-la-hire (b)). Then $Z = XY \cap X'Y'$, and $UZ$ is the tangent at $U$.
+Draw $A$, $B$, $C$, $D$ on $\omega$. By @lem:plh-diagonal-polar for $U$, $A$, $B$, $C$, the polar of $UA \cap BC$ is the line $XY$, with $X = UC \cap AB$ and $Y = UB \cap AC$. In the same way $U$, $A$, $B$, $D$ give a line $X'Y'$. Both poles lie on $UA$, so both lines pass through the pole $Z$ of $UA$ (@prop:plh-la-hire (b)). Then $Z = XY \cap X'Y'$, and $UZ$ is the tangent at $U$. If two lines that should meet are parallel, choose other points on $\omega$.
 :::
 
 ::: hint exr:plh-self-polar
