@@ -4862,6 +4862,8 @@ symbols:
     local:
       - scope: A14/02-modular-distributive-lattices
         meaning: 'the Dedekind number, the number of monotone Boolean functions of n variables, as d(n)'
+      - scope: G26/09-john-ellipsoid
+        meaning: 'the Banach-Mazur distance of two symmetric convex bodies K and L with interior points, the least \lambda \ge 1 with L \subseteq T K \subseteq \lambda L for an invertible linear map T, as d(K, L)'
       - scope: P5/03-entropy-inequalities
         meaning: 'the entropic Ruzsa distance of two variables X and Y, as d(X, Y)'
       - scope: P5/02-divergence-information
@@ -9871,6 +9873,8 @@ symbols:
     concept: lebesgue-measurable-set
     volume: N6
     local:
+      - scope: G26/09-john-ellipsoid
+        meaning: 'the Löwner ellipsoid of the points, the ellipsoid of least volume that contains them'
       - scope: G7/12-spaces-with-functions
         meaning: 'a line bundle on a variety'
       - scope: T3/04-characters-l-functions
@@ -22766,6 +22770,18 @@ symbols:
   # G26 Convex Geometry, Chapter 8
   - latex: '\operatorname{St}_u K'
     meaning: 'the Steiner symmetral of a convex body K in the direction of a unit vector u'
+    volume: G26
+  # G26 Convex Geometry, Chapter 9
+  - latex: '\mathcal{E}_K'
+    meaning: 'the John ellipsoid of a convex body K, the ellipsoid of largest volume in K'
+    concept: john-ellipsoid
+    volume: G26
+  - latex: 'u u^T'
+    meaning: 'the n by n matrix of a column vector u times its transpose, the map x \mapsto \langle x, u \rangle u'
+    volume: G26
+  - latex: '\operatorname{vr}(K)'
+    meaning: 'the volume ratio of a convex body K, the quotient \operatorname{vol}(K) / \operatorname{vol}(\mathcal{E}_K) with no root'
+    concept: volume-ratio
     volume: G26
   # D9 Boolean Functions, Chapter 1
   - latex: '\{-1, 1\}^n'

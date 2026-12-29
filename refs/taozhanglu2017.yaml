@@ -1,0 +1,8 @@
+key: taozhanglu2017
+type: preprint
+authors: [Jie Tao, Wei Zhang, Chao Lu]
+title: Global linear convergent algorithm to compute the minimum volume enclosing ellipsoid
+year: 2017
+arxiv: "1702.06254"
+open: true
+note: Proposes a coordinate descent method for the ellipsoid of least volume around points, and calls the method with equal start weights and its step size Khachiyan's algorithm.

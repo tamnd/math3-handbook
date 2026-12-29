@@ -15325,3 +15325,67 @@
   home: G26/08-isoperimetric/08-isym-stability
   prerequisites: [lebesgue-measure, isoperimetric-inequality]
   mathlib: none
+# G26 Convex Geometry, Chapter 9: John's theorem.
+- id: john-ellipsoid
+  term:
+    en: John ellipsoid
+    vi: ellipsoid John
+  forms:
+    en: [John ellipsoids]
+    vi: [các ellipsoid John]
+  home: G26/09-john-ellipsoid/02-jhne-ellipsoid
+  prerequisites: [ellipsoid, convex-body, determinant]
+- id: lowner-ellipsoid
+  term:
+    en: Löwner ellipsoid
+    vi: ellipsoid Löwner
+  forms:
+    en: [Löwner ellipsoids]
+    vi: [các ellipsoid Löwner]
+  home: G26/09-john-ellipsoid/02-jhne-ellipsoid
+  prerequisites: [ellipsoid, convex-body, determinant]
+- id: john-decomposition
+  term:
+    en: John decomposition of the identity
+    vi: phân tích John của ánh xạ đồng nhất
+  forms:
+    en: [John decomposition, John decompositions]
+    vi: [phân tích John]
+  home: G26/09-john-ellipsoid/03-jhne-john
+  prerequisites: [john-ellipsoid, identity-matrix]
+- id: banach-mazur-distance
+  term:
+    en: Banach-Mazur distance
+    vi: khoảng cách Banach-Mazur
+  forms:
+    en: []
+    vi: []
+  home: G26/09-john-ellipsoid/04-jhne-distance
+  prerequisites: [convex-body, linear-map, normed-space]
+- id: brascamp-lieb-inequality
+  term:
+    en: geometric Brascamp-Lieb inequality
+    vi: bất đẳng thức Brascamp-Lieb hình học
+  forms:
+    en: [Brascamp-Lieb inequality]
+    vi: [bất đẳng thức Brascamp-Lieb]
+  home: G26/09-john-ellipsoid/05-jhne-brascamp-lieb
+  prerequisites: [john-decomposition, lebesgue-integral, holder-inequality]
+- id: volume-ratio
+  term:
+    en: volume ratio
+    vi: tỉ số thể tích
+  forms:
+    en: [volume ratios]
+    vi: []
+  home: G26/09-john-ellipsoid/06-jhne-ratio
+  prerequisites: [john-ellipsoid, volume]
+- id: reverse-isoperimetric-inequality
+  term:
+    en: reverse isoperimetric inequality
+    vi: bất đẳng thức đẳng chu ngược
+  forms:
+    en: []
+    vi: []
+  home: G26/09-john-ellipsoid/06-jhne-ratio
+  prerequisites: [isoperimetric-inequality, volume-ratio, surface-area]
