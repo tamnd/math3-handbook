@@ -1240,6 +1240,8 @@ symbols:
     concept: qr-factorization
     volume: A1
     local:
+      - scope: F10/06-internal-logic
+        meaning: the object of rationals of a topos with a natural numbers object
       - scope: A1/12-symmetric
         meaning: an orthogonal matrix whose columns are eigenvectors
       - meaning: the Q-matrix of a Markov chain in continuous time, the matrix of its jump rates
@@ -22688,6 +22690,47 @@ symbols:
   - latex: '\leq_N'
     meaning: 'the order relation on a natural numbers object N'
     concept: natural-numbers-object
+    volume: F10
+  # F10 Topos Theory, Chapter 6
+  - latex: '\vec{x} . \phi'
+    meaning: 'a formula \phi of the internal language in the context \vec{x}'
+    concept: formula-in-context
+    volume: F10
+  - latex: '[\![ \vec{x} . \phi ]\!]'
+    meaning: 'the subobject of [\![ \vec{x} ]\!] that the formula \vec{x} . \phi means in a topos'
+    concept: internal-language-of-topos
+    volume: F10
+  - latex: '\forall_f'
+    meaning: 'the right adjoint \forall_f of the inverse image f^{-1} on subobjects'
+    concept: internal-language-of-topos
+    volume: F10
+  - latex: 'U \Vdash \phi(a)'
+    meaning: 'the stage a \colon U \to X forces the formula \phi, so a factors through [\![ x . \phi ]\!]'
+    concept: kripke-joyal-semantics
+    volume: F10
+  - latex: '\phi \vdash_{\vec{x}} \psi'
+    meaning: 'a sequent in the context \vec{x}'
+    concept: sequent-in-context
+    volume: F10
+  - latex: '\exists ! y \, \phi'
+    meaning: 'there is exactly one y with \phi, in the internal language of a topos'
+    concept: internal-language-of-topos
+    volume: F10
+  - latex: 'R_D'
+    meaning: 'the object of Dedekind real numbers of a topos with a natural numbers object'
+    concept: dedekind-real-numbers-object
+    volume: F10
+  - latex: '\iota q'
+    meaning: 'the Dedekind real number of a topos given by a rational q, the pair of the rationals below q and the rationals above q'
+    concept: dedekind-real-numbers-object
+    volume: F10
+  - latex: 'x \approx_\delta x'''
+    meaning: 'two Dedekind reals of a topos lie in one rational interval of a length below \delta'
+    concept: dedekind-real-numbers-object
+    volume: F10
+  - latex: '[\phi]'
+    meaning: 'the largest open set on which a formula \phi holds, in the topos \mathsf{Sh}(X)'
+    concept: kripke-joyal-semantics
     volume: F10
   # F11 Homotopy Type Theory, Chapter 1
   - latex: '. := .'

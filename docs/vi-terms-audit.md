@@ -7520,6 +7520,24 @@ Words that need a choice:
 | partial map; injective object; evaluation (map) | ánh xạ bộ phận, after hàm bộ phận; vật nội xạ; phép lấy giá trị, as in F6 Chapter 6 |
 | axiom of replacement; bounded comprehension; proper class | tiên đề thay thế; tiên đề tách bị chặn, after tiên đề tách of F3; lớp thực sự |
 | filterquotient (Chapter 5 notes) | thương của topos theo bộ lọc (filterquotient) at the first use, no firm source |
+| force; hold at a stage; fail (of a formula at a stage) | cưỡng bức, after phương pháp cưỡng bức of F3 and the Kripke forcing of F7; đúng tại; không đúng (Chapter 6) |
+| valid (in a topos); true; derivable; provable | hằng đúng, after hằng đúng logic of F2, here for one topos; đúng; suy dẫn được; chứng minh được |
+| clause (of the Kripke-Joyal theorem); stable and local | mục, as in 5.21 (F9 has điều khoản); ổn định và địa phương |
+| type; sort; term; witness | kiểu; loại, as in loại rỗng above; hạng thức, as in F2; nhân chứng, as in F2 |
+| interpretation; meaning (of a formula); generalized element | phép diễn giải; nghĩa; phần tử suy rộng |
+| comprehension; extensionality; unique choice; total relation | tiên đề tách, as in F3; tính ngoại diên; phép chọn duy nhất; quan hệ toàn phần |
+| connective; conjunction; disjunction; weakening; cut (rule) | phép nối; phép hội; phép tuyển; phép làm yếu, as in F7 and F13; phép cắt, as in F7, kept apart from lát cắt Dedekind |
+| shadow (image under a projection); column; zero (of a function); invertible | bóng; cột; không điểm; khả nghịch |
+| inhabited; rounded; disjoint; located (cut) | có phần tử; không có đầu mút, after đầu mút in N1; rời nhau; định vị (điều kiện định vị) |
+| one-sided cut; lower part, upper part (of a cut); lower semicontinuous | lát cắt một phía; phần dưới, phần trên; nửa liên tục dưới |
+| approximate root; exact root; Cauchy reals; modulus of convergence | nghiệm xấp xỉ; nghiệm chính xác, not nghiệm đúng, which reads as a true root; số thực Cauchy; môđun hội tụ |
+| intermediate value theorem; supremum; uniform continuity; field axiom | định lý giá trị trung gian; cận trên đúng; tính liên tục đều; tiên đề trường |
+| locally constant; indicator function; open neighborhood; preimage | hằng địa phương; hàm chỉ thị; lân cận mở; tạo ảnh |
+| later stage, later world; closed upward; loop (of a graph) | giai đoạn sau, thế giới sau; đóng lên trên, as in F7; khuyên |
+| slice (cross-section of a proof over a point) | mặt cắt, to keep lát cắt for Dedekind cuts and sections |
+| countable choice; choice function; external, internal axiom of choice | tiên đề chọn đếm được; hàm chọn; tiên đề chọn ngoại tại, nội tại |
+| Diaconescu's theorem; split (quotient map); complement; distributivity | định lý Diaconescu; chẻ, as in đơn cấu chẻ of F6; phần bù; tính phân phối |
+| indirect proof; correct (step of a proof); injections (of a sum) | chứng minh gián tiếp (F2 names the rule quy về vô lý); hợp lệ; phép nhúng |
 
 The concepts that F10 homes, by chapter:
 
