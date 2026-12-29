@@ -15,8 +15,8 @@ For $Q = T$ the values of $h_T$ are $0$, $0$ and $2/\sqrt{5}$, and the integral 
 ::: theorem thm:mixv-area-measure (Mixed area measures) {lean="none: Mathlib has no mixed volumes"}
 Let $K_1, \dots, K_{n-1}$ be convex bodies in $\mathbb{R}^n$, $n \ge 2$.
 
-1. There is exactly one finite Borel measure $S(K_1, \dots, K_{n-1}, \cdot)$ on $S^{n-1}$ with
-$$ n V(K_1, \dots, K_{n-1}, L) = \int_{S^{n-1}} h_L(u) \, dS(K_1, \dots, K_{n-1}, u) \qquad \text{for every convex body } L . $$ {#eq:mixv-area-measure}
+1. There is exactly one finite Borel measure $S(K_1, \dots, K_{n-1}, \cdot)$ on $S^{n-1}$ such that every convex body $L$ satisfies
+$$ n V(K_1, \dots, K_{n-1}, L) = \int_{S^{n-1}} h_L(u) \, dS(K_1, \dots, K_{n-1}, u) . $$ {#eq:mixv-area-measure}
 2. For polytopes $P_1, \dots, P_{n-1}$,
 $$ S(P_1, \dots, P_{n-1}, \cdot) = \sum_{u \in U(P_1 + \dots + P_{n-1})} v(F(P_1, u), \dots, F(P_{n-1}, u)) \, \delta_u . $$ {#eq:mixv-polytope-measure}
 3. The total mass is $nV(K_1, \dots, K_{n-1}, B)$, and $\int u \, dS(K_1, \dots, K_{n-1}, u) = 0$.
