@@ -8,7 +8,8 @@ lean_lib: F11
 chapters:
   - 01-martin-lof-type-theory
   - 02-paths-and-groupoid-laws
+  - 03-equivalences-and-contractible-types
 source: content/F11-homotopy-type-theory/volume.yaml
-source_hash: "daa605d5"
+source_hash: "65563946"
 translator: agent
 reviewed_by: ""
