@@ -1,0 +1,12 @@
+key: aumullerdietzfelbingerwoelfel2012
+type: inproceedings
+authors: [Martin Aumüller, Martin Dietzfelbinger, Philipp Woelfel]
+title: Explicit and efficient hash families suffice for cuckoo hashing with a stash
+booktitle: Algorithms, ESA 2012, Lecture Notes in Computer Science
+publisher: Springer
+year: 2012
+pages: 108-120
+doi: 10.1007/978-3-642-33090-2_11
+arxiv: "1204.4431"
+open: true
+note: Gives an explicit family of hash functions, built from pairwise independent families and evaluated in time O(s), for which cuckoo hashing with a stash of s cells fails with probability O(n^(-s-1)). The arXiv version is free.
