@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.18pt" height="128.4pt" viewBox="0 0 216.18 128.4">
-<!-- figure d15-hash-cuckoo-moves from figs/D15/d15-hash-cuckoo-moves.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-hash-cuckoo-moves", "source": "figs/D15/d15-hash-cuckoo-moves.py", "function": "draw", "labels": [], "sha256": "7af04336a0c81ddb8318d01ff7ba7b692575fe3875435da77ca96bec9fc72ab6", "alt": "Two panels, each with two columns of five cells, T_1 on the left and T_2 on the right, cell 0 at the top. Before: T_1 holds B in cell 0 and C in cell 1, and T_2 holds A in cell 1. After: T_1 holds A in cell 0 and D in cell 1, and T_2 holds C in cell 1 and B in cell 2. In the right panel four numbered arrows show the moves: 1, D comes in to cell 1 of T_1; 2, C goes from there to cell 1 of T_2; 3, A goes from there to cell 0 of T_1; 4, B goes from there to cell 2 of T_2."}</metadata>
+<!-- figure d15-hash-cuckoo-moves from figs/D15/d15-hash-cuckoo-moves.py, function draw; fig:hash-cuckoo-moves -->
+<metadata id="m3-figure">{"name": "d15-hash-cuckoo-moves", "source": "figs/D15/d15-hash-cuckoo-moves.py", "function": "draw", "labels": ["fig:hash-cuckoo-moves"], "sha256": "7af04336a0c81ddb8318d01ff7ba7b692575fe3875435da77ca96bec9fc72ab6", "alt": "Two panels, each with two columns of five cells, T_1 on the left and T_2 on the right, cell 0 at the top. Before: T_1 holds B in cell 0 and C in cell 1, and T_2 holds A in cell 1. After: T_1 holds A in cell 0 and D in cell 1, and T_2 holds C in cell 1 and B in cell 2. In the right panel four numbered arrows show the moves: 1, D comes in to cell 1 of T_1; 2, C goes from there to cell 1 of T_2; 3, A goes from there to cell 0 of T_1; 4, B goes from there to cell 2 of T_2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

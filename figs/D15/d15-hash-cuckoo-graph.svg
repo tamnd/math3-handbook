@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="129.08pt" height="136.15pt" viewBox="0 0 129.08 136.15">
-<!-- figure d15-hash-cuckoo-graph from figs/D15/d15-hash-cuckoo-graph.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-hash-cuckoo-graph", "source": "figs/D15/d15-hash-cuckoo-graph.py", "function": "draw", "labels": [], "sha256": "0d4fc6e895ef97a4615710df1cdab05aad5f32398e802f4f54e531391114a196", "alt": "Two columns of five dots, the cells 0 to 4 of the first table on the left and of the second table on the right, cell 0 at the top. Lines join the dots: A and E are two curved lines from left cell 0 to right cell 1, B joins left 0 to right 2, C joins left 1 to right 1, D joins left 1 to right 3, and a dashed line F joins left 1 to right 2. Left cells 2, 3, 4 and right cells 0 and 4 are hollow and have no lines."}</metadata>
+<!-- figure d15-hash-cuckoo-graph from figs/D15/d15-hash-cuckoo-graph.py, function draw; fig:hash-cuckoo-graph -->
+<metadata id="m3-figure">{"name": "d15-hash-cuckoo-graph", "source": "figs/D15/d15-hash-cuckoo-graph.py", "function": "draw", "labels": ["fig:hash-cuckoo-graph"], "sha256": "0d4fc6e895ef97a4615710df1cdab05aad5f32398e802f4f54e531391114a196", "alt": "Two columns of five dots, the cells 0 to 4 of the first table on the left and of the second table on the right, cell 0 at the top. Lines join the dots: A and E are two curved lines from left cell 0 to right cell 1, B joins left 0 to right 2, C joins left 1 to right 1, D joins left 1 to right 3, and a dashed line F joins left 1 to right 2. Left cells 2, 3, 4 and right cells 0 and 4 are hollow and have no lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

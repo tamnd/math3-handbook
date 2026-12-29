@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.71pt" height="164.98pt" viewBox="0 0 299.71 164.98">
-<!-- figure d15-hash-space from figs/D15/d15-hash-space.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-hash-space", "source": "figs/D15/d15-hash-space.py", "function": "draw", "labels": [], "sha256": "0fb93d3f6d233619e8edac042cb35eb2585df62878f9c4f4b000a258e040dbf3", "alt": "A plot of bits per key against the false positive rate, from 0.1 on the left to 0.000001 on the right, with a log scale. The solid line of the Bloom filter rises from about 4.8 to about 28.8 bits. The solid line below it, log2 of 1 over eps, rises from about 3.3 to about 19.9 bits. A dashed curve follows the lower line for large rates and bends away below it to the right, ending near 12 bits."}</metadata>
+<!-- figure d15-hash-space from figs/D15/d15-hash-space.py, function draw; fig:hash-space -->
+<metadata id="m3-figure">{"name": "d15-hash-space", "source": "figs/D15/d15-hash-space.py", "function": "draw", "labels": ["fig:hash-space"], "sha256": "0fb93d3f6d233619e8edac042cb35eb2585df62878f9c4f4b000a258e040dbf3", "alt": "A plot of bits per key against the false positive rate, from 0.1 on the left to 0.000001 on the right, with a log scale. The solid line of the Bloom filter rises from about 4.8 to about 28.8 bits. The solid line below it, log2 of 1 over eps, rises from about 3.3 to about 19.9 bits. A dashed curve follows the lower line for large rates and bends away below it to the right, ending near 12 bits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

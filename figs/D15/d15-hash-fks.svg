@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="105.21pt" viewBox="0 0 301.87 105.21">
-<!-- figure d15-hash-fks from figs/D15/d15-hash-fks.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-hash-fks", "source": "figs/D15/d15-hash-fks.py", "function": "draw", "labels": [], "sha256": "4244d2ffc7c7da2349f462456d9fc16d0807757f037d32823510142e999982f5", "alt": "A row of six first-level cells numbered 0 to 5. Arrows go down from cells 0, 2, 4 and 5 to second-level tables. Cells 0 and 2 have one slot each, holding 15 and 4. Cell 4 has four slots, slots 0 to 3 from left to right, with 5 in slot 1 and 2 in slot 2, and the label a equal to 1. Cell 5 has four slots, with 30 in slot 0 and 18 in slot 3, and the label a equal to 3. Cells 1 and 3 are empty and have no second table."}</metadata>
+<!-- figure d15-hash-fks from figs/D15/d15-hash-fks.py, function draw; fig:hash-fks -->
+<metadata id="m3-figure">{"name": "d15-hash-fks", "source": "figs/D15/d15-hash-fks.py", "function": "draw", "labels": ["fig:hash-fks"], "sha256": "4244d2ffc7c7da2349f462456d9fc16d0807757f037d32823510142e999982f5", "alt": "A row of six first-level cells numbered 0 to 5. Arrows go down from cells 0, 2, 4 and 5 to second-level tables. Cells 0 and 2 have one slot each, holding 15 and 4. Cell 4 has four slots, slots 0 to 3 from left to right, with 5 in slot 1 and 2 in slot 2, and the label a equal to 1. Cell 5 has four slots, with 30 in slot 0 and 18 in slot 3, and the label a equal to 3. Cells 1 and 3 are empty and have no second table."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

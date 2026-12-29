@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="76.98pt" viewBox="0 0 301.87 76.98">
-<!-- figure d15-hash-months from figs/D15/d15-hash-months.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-hash-months", "source": "figs/D15/d15-hash-months.py", "function": "draw", "labels": [], "sha256": "656f3e94deae63da5acffa95cd607cf9b383dd43ac0353f806f0637cde23d555", "alt": "A row of 13 square cells numbered 0 to 12 from left to right. Above each cell stand the first three letters of the months that the rule puts there. Cell 0 holds may and october, cell 3 holds july, november and december, cell 4 holds march and april, cell 5 holds february, cell 11 holds june and august, and cell 12 holds january and september. The other seven cells are empty and white; the six used cells are shaded."}</metadata>
+<!-- figure d15-hash-months from figs/D15/d15-hash-months.py, function draw; fig:hash-months -->
+<metadata id="m3-figure">{"name": "d15-hash-months", "source": "figs/D15/d15-hash-months.py", "function": "draw", "labels": ["fig:hash-months"], "sha256": "656f3e94deae63da5acffa95cd607cf9b383dd43ac0353f806f0637cde23d555", "alt": "A row of 13 square cells numbered 0 to 12 from left to right. Above each cell stand the first three letters of the months that the rule puts there. Cell 0 holds may and october, cell 3 holds july, november and december, cell 4 holds march and april, cell 5 holds february, cell 11 holds june and august, and cell 12 holds january and september. The other seven cells are empty and white; the six used cells are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
