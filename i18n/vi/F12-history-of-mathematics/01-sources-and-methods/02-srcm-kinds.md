@@ -1,7 +1,7 @@
 ---
 title: Các loại nguồn
 source: content/F12-history-of-mathematics/01-sources-and-methods/02-srcm-kinds.md
-source_hash: "e72fbc6c"
+source_hash: "d368ad4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Các nguồn sơ cấp của cuốn sách này thuộc sáu loại. Mỗi loại
 | một ấn bản in đầu tiên | Ars Magna của Cardano năm 1545 | văn bản mà người đọc có được từ năm đó trở đi | các bản nháp và các bức thư đứng sau nó |
 | một bức thư | Galois gửi Auguste Chevalier, vào ngày trước khi ông mất | điều người viết đã biết và đã muốn vào ngày đó | các khẳng định của người viết có được chứng minh hay không |
 
-Bản chép tay Bakhshali có 70 tờ vỏ cây bạch dương [@chivall2024, p. 1]. Bản chép tay Bodleian của bộ Elements năm 888 có nhiều scholia [@heath1908, vol. I, p. 47]. Cuốn sách của Cardano ra đời năm 1545 [@cardano1545, fol. 81], và bức thư của Galois ra đời năm 1832 [@galois1846, p. 383].
+Bản chép tay Bakhshali có 70 tờ vỏ cây bạch dương [@chivall2024, p. 1]. Bản chép tay Bodleian của bộ Elements năm 888 có nhiều scholia [@heath1908, vol. I, p. 47]. Cuốn sách của Cardano ra đời năm 1545 [@cardano1545, fol. 81], và Galois viết bức thư của mình năm 1832 [@galois1846, p. 383].
 
 ## Tuổi của bản sao và tuổi của văn bản
 

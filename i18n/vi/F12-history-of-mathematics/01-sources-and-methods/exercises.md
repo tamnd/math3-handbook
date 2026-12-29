@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/F12-history-of-mathematics/01-sources-and-methods/exercises.md
-source_hash: "bc566db2"
+source_hash: "fd21eddc"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Sau đó giải thích trong một hoặc hai câu rằng thống kê $T$ là ph
 :::
 
 ::: exercise exr:srcm-bakhshali-t {level=3}
-Tính toán. Báo cáo về Bakhshali cho $T = 11.416$ với năm tờ, và @sec:srcm-dating cho $T = 11.45$.
+Tính toán. Báo cáo về Bakhshali cho $T = 11.416$ với năm tờ, và @ex:srcm-bakhshali-five cho $T = 11.45$.
 
 1. Tính lại $\bar{t}$, $1/\sqrt{W}$ và $T$ từ năm tuổi đã công bố bằng một chương trình, tới bốn chữ số thập phân.
 2. Chứng minh rằng $\partial T / \partial t_j = 2 w_j (t_j - \bar{t})$.
