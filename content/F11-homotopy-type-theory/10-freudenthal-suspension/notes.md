@@ -10,7 +10,7 @@ Freudenthal proved the theorem for maps of spheres in 1938 [@freudenthal1938]. A
 
 Hou (Favonia), Finster, Licata and Lumsdaine proved the theorem of Blakers and Massey in type theory, and it contains @thm:freu-freudenthal as the case of a suspension [@favoniaetal2016]. Brunerie's thesis computes $\pi_4(S^3) \cong \mathbb{Z}/2$, the first group of the stem $s = 1$ in the stable range [@brunerie2016]. Ljungström and Mörtberg formalized a shorter proof in Cubical Agda [@ljungstrommortberg2023]. The classical stable stems are known far beyond the table. Wang and Xu showed that the $2$-primary part of the stem $61$ is zero [@wangxu2017]. Isaksen, Wang and Xu give the stems up to $90$, with the uncertainties that they list [@isaksenwangxu2023].
 
-Chapter 11 leaves the homotopy groups and uses univalence for structures: isomorphic groups, orders and other structures are equal as types.
+Chapter 11 leaves the homotopy groups and uses univalence for structures: isomorphic groups are equal as elements of the type of groups, and the same holds for orders and other structures.
 
 ## Other books
 

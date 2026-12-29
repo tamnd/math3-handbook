@@ -30,7 +30,7 @@ Two preprints of 2026 continue this work. Neither one is refereed at the time of
 
 For spaces far more is known. Wang and Xu showed that the $2$-primary part of the stable stem $s = 61$ is zero [@wangxu2017]. Isaksen, Wang and Xu computed the stable stems from dimension $0$ to $90$, with some uncertainties that they list [@isaksenwangxu2023]. No proof in this book depends on these results.
 
-Chapter 11 leaves the spheres. It turns to precategories and univalent categories, and proves the structure identity principle: isomorphic groups, orders and other structures are equal as types.
+Chapter 11 leaves the spheres. It turns to precategories and univalent categories, and proves the structure identity principle: isomorphic groups are equal as elements of the type of groups, and the same holds for orders and other structures.
 
 ::: check chk:freu-known
 
