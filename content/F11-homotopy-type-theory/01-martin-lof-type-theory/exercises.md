@@ -39,11 +39,11 @@ Prove that addition on $\mathbb{N}$ is associative and commutative: give element
 :::
 
 ::: exercise exr:mltt-int-add {level=2}
-Define the addition $z + w$ on $\mathbb{Z}$ by recursion on $w$: add nothing at $\mathrm{zero}$, apply $\mathrm{succ}$ $n + 1$ times at $\mathrm{pos}(n)$, and apply $\mathrm{pred}$ $n + 1$ times at $\mathrm{neg}(n)$. Write $1 := \mathrm{pos}(0)$. Prove $z + 1 = \mathrm{succ}(z)$ for each $z$. Then prove $1 + z = \mathrm{succ}(z)$ for each $z$, with @prop:mltt-int-successor at one step.
+Define the addition $z + w$ on $\mathbb{Z}$ by recursion on $w$. Add nothing at $\mathrm{zero}$, apply $\mathrm{succ}$ $n + 1$ times at $\mathrm{pos}(n)$, and apply $\mathrm{pred}$ $n + 1$ times at $\mathrm{neg}(n)$. Write $1 := \mathrm{pos}(0)$. Prove $z + 1 = \mathrm{succ}(z)$ for each $z$. Then prove $1 + z = \mathrm{succ}(z)$ for each $z$, with @prop:mltt-int-successor at one step.
 :::
 
 ::: exercise exr:mltt-count-forms {level=2 compute=true}
-In this exercise, a closed normal form of $\Pi(x : \mathrm{Fin}(3))\, \mathrm{Fin}(2)$ is a case table: a case analysis on $x$ with a closed normal element of $\mathrm{Fin}(2)$ in each case. A closed normal form of a Σ-type is a pair of closed normal forms. Count the closed normal forms of $\Pi(x : \mathrm{Fin}(3))\, \mathrm{Fin}(2)$ and of $\Sigma(x : \mathrm{Fin}(4))\, \mathrm{Fin}(x)$, first by hand and then with a program. Here $x$ in $\mathrm{Fin}(x)$ stands for its name, a number from 0 to 3. The numbers are 8 and 6.
+In this exercise, a closed normal form of $\Pi(x : \mathrm{Fin}(3))\, \mathrm{Fin}(2)$ is a case table. This is a case analysis on $x$ with a closed normal element of $\mathrm{Fin}(2)$ in each case. A closed normal form of a Σ-type is a pair of closed normal forms. Count the closed normal forms of $\Pi(x : \mathrm{Fin}(3))\, \mathrm{Fin}(2)$ and of $\Sigma(x : \mathrm{Fin}(4))\, \mathrm{Fin}(x)$, first by hand and then with a program. Here $x$ in $\mathrm{Fin}(x)$ stands for its name, a number from 0 to 3. The numbers are 8 and 6.
 :::
 
 ::: exercise exr:mltt-j-from-based {level=2}
@@ -51,7 +51,7 @@ Derive path induction from based path induction. Let $C(x, y, p)$ be a motive of
 :::
 
 ::: exercise exr:mltt-fin-sum {level=2}
-Define maps in both directions between $\mathrm{Fin}(m) + \mathrm{Fin}(n)$ and $\mathrm{Fin}(m + n)$, by recursion on $n$, and prove that both composites are equal to the identity at each point. Check that your map sends the element named $i$ of $\mathrm{Fin}(m)$ to $i$ and the element named $j$ of $\mathrm{Fin}(n)$ to $m + j$.
+Define maps in both directions between $\mathrm{Fin}(m) + \mathrm{Fin}(n)$ and $\mathrm{Fin}(m + n)$ by recursion on $n$. Prove that both composites are equal to the identity at each point. Check that your map sends the element named $i$ of $\mathrm{Fin}(m)$ to $i$ and the element named $j$ of $\mathrm{Fin}(n)$ to $m + j$.
 :::
 
 ::: exercise exr:mltt-loop-fails {level=3}
@@ -80,4 +80,4 @@ example {α : Sort u} {a : α} (C : (x : α) → a = x → Sort v) (c : C a rfl)
 - The table of @sec:mltt-axioms puts the η-rule of functions on the left and the η-rule of pairs on the right. Would you make another choice? What would a checker gain, and what would it have to do?
 - Why does the "choice" of @thm:mltt-choice-map not need an axiom, when the axiom of choice of set theory is an axiom?
 - *Teach it.* Explain at a blackboard why path induction cannot prove that every loop is $\mathrm{refl}$. Write the motive that one would like to use, and point to the term that is not well typed. Then draw @fig:mltt-j and @fig:mltt-based, and say why a loop has no free end.
-- Project: Write your own program, in a language of your choice, that lists the closed normal forms of Π-types and Σ-types over $\mathrm{Fin}(n)$ with any family of finite types. Compare it with the Go package of @exr:mltt-count-forms. Check on ten families $B$ that the counts are the product and the sum of the sizes of the types $B(k)$. Then count the closed normal forms of $\Sigma(x : \mathrm{Fin}(3))\, (\mathrm{Fin}(x) \to \mathrm{Fin}(2))$, where a function out of $\mathrm{Fin}(x)$ is again a case table.
+- Project: Write your own program that lists the closed normal forms of Π-types and Σ-types over $\mathrm{Fin}(n)$ with any family of finite types. Compare it with the Go package of @exr:mltt-count-forms. Check on ten families $B$ that the counts are the product and the sum of the sizes of the types $B(k)$. Then count the closed normal forms of $\Sigma(x : \mathrm{Fin}(3))\, (\mathrm{Fin}(x) \to \mathrm{Fin}(2))$, where a function out of $\mathrm{Fin}(x)$ is again a case table.

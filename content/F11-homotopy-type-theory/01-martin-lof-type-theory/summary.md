@@ -9,7 +9,7 @@ title: Summary
 - The universes $\mathcal{U}_0 : \mathcal{U}_1 : \cdots$ are cumulative and closed under the type formers, and no universe contains itself (@fig:mltt-universes). A family into a universe gives a function $(0_{\mathbf{2}} = 1_{\mathbf{2}}) \to \mathbf{0}$ (@prop:mltt-true-false).
 - Path induction J builds a function on all triples $(x, y, p)$ from its value at $(x, x, \mathrm{refl}_x)$ (@eq:mltt-j-rule, @fig:mltt-j). Based path induction fixes one end, and follows from J with no larger universe (@thm:mltt-based-induction, @fig:mltt-based).
 - A path induction for "each loop $q : x = x$ is $\mathrm{refl}_x$" fails, because the motive $p = \mathrm{refl}_x$ for $p : x = y$ is not a type. Axiom K is not a rule of this volume.
-- The table of @sec:mltt-axioms fixes the type theory of the volume once: the rules, the one axiom of univalence, the schemes of higher inductive types, and what is never assumed. A proof that uses no axiom computes.
+- The table of @sec:mltt-axioms fixes the type theory of the volume once. It gives the rules, the one axiom of univalence, the schemes of higher inductive types, and what is never assumed. A proof that uses no axiom computes.
 - Propositions are types: $\neg A$ is $A \to \mathbf{0}$, and "there is" is a Σ-type that keeps its witness. Type-theoretic choice (@thm:mltt-choice-map) and $\neg\neg(A + \neg A)$ (@prop:mltt-double-negation) need no axiom.
 
 ## Symbols
