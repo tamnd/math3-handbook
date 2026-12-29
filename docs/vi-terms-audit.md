@@ -8224,3 +8224,71 @@ Terms that the plan homes, by chapter:
 | 11 | weakly chainable continuum; circle of pseudo-arcs; pseudo-circle | continuum xích được yếu; đường tròn các giả cung; giả đường tròn |
 | 12 | pseudo-interior; Z-set; strongly universal space; near homeomorphism; Bing's shrinking criterion | giả phần trong; Z-tập; không gian phổ dụng mạnh; gần đồng phôi; tiêu chuẩn co của Bing |
 | 12 | cell-like set; cell-like map; fine homotopy equivalence; disjoint-cells property; Hilbert cube manifold | tập dạng ô; ánh xạ dạng ô; tương đương đồng luân mịn; tính chất ô rời nhau; đa tạp khối lập phương Hilbert |
+
+### 5.66 Monte Carlo methods (C13)
+
+These words were decided from the plan (docs/plan/103_c13.md) and compared with the registry and with the Vietnamese pages of P1, P3, P4, C1, D4 and D15. They hold for the whole volume. The words of those volumes stay: xích Markov (Markov chain), hạch Markov (Markov kernel), phân phối dừng (stationary distribution), độ đo bất biến của xích (invariant measure of a chain), khoảng cách biến phân toàn phần (total variation distance), ghép cặp (coupling), cân bằng chi tiết (detailed balance), xích khả nghịch (reversible chain), trạng thái hồi quy (recurrent state), tích phân Monte Carlo (Monte Carlo integration), ước lượng Monte Carlo (Monte Carlo estimator), bộ lấy mẫu loại bỏ (rejection sampler), bảng bí danh (alias table), bộ sinh số giả ngẫu nhiên (pseudorandom generator), hàm phân vị (quantile function), sai số chuẩn (standard error), khoảng tin cậy (confidence interval), martingale, bộ lọc (filtration), thời điểm dừng (stopping time), định lý ergodic cho xích Markov, độ trôi của hàm (drift of a function), tiêu chuẩn Foster-Lyapunov, thời gian trộn (mixing time), khe phổ (spectral gap), quá trình tái sinh (regenerative process), định lý giới hạn trung tâm cho xích Markov, chuyển động Brown, quá trình Poisson, phép nghiêng mũ (exponential tilting), entropy tương đối (relative entropy), vectơ Gauss (Gaussian vector), bổ đề Slutsky, định lý Berry-Esseen, phương pháp một bước (one-step method), bậc của phương pháp (order of a method), phân tích Cholesky, độ lệch (discrepancy, as in D4), tựa ngẫu nhiên (quasirandom). Words of volumes outside the closure that C13 writes in plain type keep the Vietnamese of their homes: giảm phương sai (variance reduction), lời nguyền của số chiều (curse of dimensionality), trung vị của các trung bình (median of means), khuếch tán Langevin (Langevin diffusion), phương pháp Störmer-Verlet, bất đẳng thức Harris, lõm loga (log-concave), lồi mạnh (strongly convex).
+
+These words have no firm source and wait for a native reader (#2560): squeeze, ziggurat, defensive mixture, balance heuristic, digital net, scrambled net, component-by-component construction, split chain, atom of a chain, slice sampler, data augmentation, no-U-turn sampler, piecewise deterministic process, annealed importance sampling, pseudo-marginal chain.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| target (law, density); proposal | phân phối mục tiêu, mật độ mục tiêu; phân phối đề xuất, as in the Vietnamese pages of P1 |
+| accept; reject; acceptance probability | chấp nhận; loại bỏ; xác suất chấp nhận |
+| sampler; to sample | bộ lấy mẫu; lấy mẫu |
+| quasi-Monte Carlo | tựa Monte Carlo, as tựa ngẫu nhiên |
+| importance sampling; importance weight | lấy mẫu quan trọng; trọng số quan trọng |
+| effective sample size | cỡ mẫu hiệu dụng |
+| control variate; antithetic variates | biến điều khiển; biến đối nghịch, as in P1 |
+| stratum, strata; stratified | tầng, các tầng; phân tầng, as mẫu phân tầng of S22 |
+| small set; minorization condition | tập nhỏ, as in P4; điều kiện chặn dưới. Minorant is not used |
+| drift condition; geometric ergodicity; uniform ergodicity | điều kiện trôi; tính ergodic hình học, as in P4; tính ergodic đều |
+| Harris recurrent | hồi quy Harris |
+| asymptotic variance (of a chain average) | phương sai tiệm cận |
+| batch means | trung bình theo lô |
+| scan (of a Gibbs sampler): systematic; random | quét tuần tự; quét ngẫu nhiên |
+| filter (Kalman, particle); filtering distribution | bộ lọc Kalman; bộ lọc hạt; phân phối lọc. A filtration is also bộ lọc in P3, so a section of Chapter 10 that needs both writes bộ lọc các σ-đại số for the filtration at its first use |
+| particle; resampling | hạt; lấy mẫu lại |
+| multinomial, residual, systematic resampling | lấy mẫu lại đa thức; lấy mẫu lại phần dư; lấy mẫu lại hệ thống |
+| tempering; annealing | tôi luyện; ủ. The two words keep apart as in English |
+| leapfrog (map, integrator) | ánh xạ nhảy cóc; bước nhảy cóc |
+| momentum (in HMC) | động lượng |
+| unadjusted; Metropolis-adjusted | không hiệu chỉnh; hiệu chỉnh Metropolis |
+| level (of a multilevel estimator); multilevel; multi-index | mức; đa mức; đa chỉ số |
+| strong order; weak order | bậc mạnh; bậc yếu. Bậc của phương pháp of C1 stays for ODE methods |
+| work-normalized variance | phương sai nhân chi phí |
+| worst-case error | sai số xấu nhất |
+| seed (of a generator) | hạt giống. A page that has particles writes hạt giống in full each time |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Monte Carlo, Metropolis, Hastings, Gibbs, Langevin, Hamilton, Kalman, Feynman, Kac, Harris, Doeblin, Nummelin, Peskun, Siegmund, Halton, Sobol', Koksma, Hlawka | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | work-normalized variance; worst-case error of a rule; randomized quadrature rule; sequential stopping rule | phương sai nhân chi phí; sai số xấu nhất của quy tắc; quy tắc cầu phương ngẫu nhiên hóa; quy tắc dừng tuần tự |
+| 2 | linear congruential generator; F₂-linear generator; counter-based generator | bộ sinh đồng dư tuyến tính; bộ sinh tuyến tính trên F₂; bộ sinh dựa trên bộ đếm |
+| 2 | squeeze; ratio of uniforms; composition method; ziggurat method | hàm kẹp; phương pháp tỉ số các biến đều; phương pháp hợp thành; phương pháp ziggurat |
+| 2 | uniform law on the sphere; Fisher-Yates shuffle | phân phối đều trên mặt cầu; phép xáo bài Fisher-Yates |
+| 3 | antithetic variates; control variate; regression estimator; stratified estimator | biến đối nghịch; biến điều khiển; ước lượng hồi quy; ước lượng phân tầng |
+| 3 | Neyman allocation; Latin hypercube sampling; conditional Monte Carlo; common random numbers | phân bổ Neyman; lấy mẫu siêu lập phương Latin; Monte Carlo có điều kiện; số ngẫu nhiên chung |
+| 4 | importance weight; importance sampling estimator; optimal importance density; self-normalized importance sampling; effective sample size | trọng số quan trọng; ước lượng lấy mẫu quan trọng; mật độ quan trọng tối ưu; lấy mẫu quan trọng tự chuẩn hóa; cỡ mẫu hiệu dụng |
+| 4 | bounded relative error; logarithmic efficiency; Siegmund's estimator; defensive mixture; multiple importance sampling | sai số tương đối bị chặn; hiệu quả lôgarit; ước lượng Siegmund; hỗn hợp phòng vệ; lấy mẫu quan trọng nhiều đề xuất |
+| 5 | star discrepancy; L² discrepancy; variation in the sense of Hardy and Krause; Koksma-Hlawka inequality | độ lệch sao; độ lệch L²; biến phân theo nghĩa Hardy và Krause; bất đẳng thức Koksma-Hlawka |
+| 5 | van der Corput sequence; Halton sequence; low-discrepancy sequence; digital net | dãy van der Corput; dãy Halton; dãy có độ lệch thấp; lưới chữ số |
+| 5 | rank-1 lattice rule; component-by-component construction; randomized quasi-Monte Carlo; random shift; scrambled net | quy tắc dàn hạng 1; cách dựng từng thành phần; tựa Monte Carlo ngẫu nhiên hóa; phép dịch ngẫu nhiên; lưới xáo trộn |
+| 6 | invariant measure of a kernel; φ-irreducible kernel; small set; minorization condition; split chain | độ đo bất biến của hạch; hạch φ-tối giản; tập nhỏ; điều kiện chặn dưới; xích tách |
+| 6 | atom; regeneration time; Harris recurrent chain; ergodic theorem for Harris chains; Doeblin's condition | nguyên tử; thời điểm tái sinh; xích hồi quy Harris; định lý ergodic cho xích Harris; điều kiện Doeblin |
+| 7 | proposal kernel; acceptance probability; Metropolis-Hastings chain; random walk Metropolis; independence sampler | hạch đề xuất; xác suất chấp nhận; xích Metropolis-Hastings; Metropolis bước ngẫu nhiên; bộ lấy mẫu độc lập |
+| 7 | Gibbs sampler; systematic scan; random scan; data augmentation; slice sampler; Peskun order | bộ lấy mẫu Gibbs; quét tuần tự; quét ngẫu nhiên; bổ sung dữ liệu; bộ lấy mẫu lát cắt; thứ tự Peskun |
+| 8 | geometric drift condition; weighted supremum norm; weighted total variation distance; geometric ergodicity; uniform ergodicity | điều kiện trôi hình học; chuẩn sup có trọng; khoảng cách biến phân toàn phần có trọng; tính ergodic hình học; tính ergodic đều |
+| 8 | Poisson equation of a chain; martingale difference sequence; martingale central limit theorem; asymptotic variance of a chain average; batch means estimator | phương trình Poisson của xích; dãy hiệu martingale; định lý giới hạn trung tâm cho martingale; phương sai tiệm cận của trung bình theo xích; ước lượng trung bình theo lô |
+| 9 | strongly log-concave density; unadjusted Langevin algorithm; synchronous coupling; Metropolis-adjusted Langevin algorithm | mật độ lõm loga mạnh; thuật toán Langevin không hiệu chỉnh; ghép cặp đồng bộ; thuật toán Langevin hiệu chỉnh Metropolis |
+| 9 | Hamiltonian Monte Carlo; no-U-turn sampler; piecewise deterministic Markov process | Monte Carlo Hamilton; bộ lấy mẫu không quay đầu; quá trình Markov tất định từng khúc |
+| 10 | state space model; hidden Markov model; Kalman filter; Feynman-Kac model; sequential importance sampling | mô hình không gian trạng thái; mô hình Markov ẩn; bộ lọc Kalman; mô hình Feynman-Kac; lấy mẫu quan trọng tuần tự |
+| 10 | resampling scheme; multinomial resampling; residual resampling; systematic resampling; particle filter; bootstrap particle filter | lược đồ lấy mẫu lại; lấy mẫu lại đa thức; lấy mẫu lại phần dư; lấy mẫu lại hệ thống; bộ lọc hạt; bộ lọc hạt bootstrap |
+| 10 | annealed importance sampling; SMC sampler; pseudo-marginal chain; particle MCMC | lấy mẫu quan trọng có ủ; bộ lấy mẫu SMC; xích giả biên; MCMC hạt |
+| 11 | strong order of convergence; weak order of convergence; multilevel Monte Carlo estimator; complexity theorem of multilevel Monte Carlo | bậc hội tụ mạnh; bậc hội tụ yếu; ước lượng Monte Carlo đa mức; định lý độ phức tạp của Monte Carlo đa mức |
+| 11 | randomized multilevel estimator; multi-index Monte Carlo | ước lượng đa mức ngẫu nhiên hóa; Monte Carlo đa chỉ số |

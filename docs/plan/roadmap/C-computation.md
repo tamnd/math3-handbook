@@ -308,7 +308,7 @@ level: graduate
 prereqs: [P4, C1]
 pages: 400
 msc: [65C, 60J]
-status: planned
+status: writing
 ```
 
 **Why read it.** Integrals in high dimension and samples from complex distributions are computed with randomness. This volume teaches Monte Carlo and Markov chain Monte Carlo methods and the probability that proves how fast they converge.
