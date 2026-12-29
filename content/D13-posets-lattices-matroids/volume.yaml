@@ -7,3 +7,4 @@ prerequisites: [D2, D3]
 lean_lib: D13
 chapters:
   - 01-chains-and-antichains
+  - 02-linear-extensions

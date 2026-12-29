@@ -1,0 +1,4 @@
+# The labels of figs/F10/f10-etop-recursion.py in Vietnamese.
+'(b)~$h(n) = \min(n, 3)$ on $\mathbb{N}$ up to $9$': '(b)~$h(n) = \min(n, 3)$ trên $\mathbb{N}$ đến $9$'
+alt:
+  f10-etop-recursion: "Hai hình. Trong hình thứ nhất là một sơ đồ: 1 với một mũi tên 0 đến N, và N với một mũi tên s đến một bản thứ hai của N. Các mũi tên h đi xuống từ cả hai bản của N đến hai bản của X, hai bản này nối với nhau bằng một mũi tên f, và một mũi tên xiên x đi từ 1 đến bản thứ nhất của X. Trong hình thứ hai, mười chấm cho 0 đến 9 ở hàng trên và bốn chấm cho 0 đến 3 ở hàng dưới. Các mũi tên gửi 0, 1, 2 đến 0, 1, 2 và gửi mọi số từ 3 đến 9 đến 3."

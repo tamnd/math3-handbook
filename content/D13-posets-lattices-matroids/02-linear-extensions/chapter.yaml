@@ -1,0 +1,5 @@
+title: "Linear extensions and the 1/3-2/3 conjecture"
+budget: 28
+concepts: [linear-extension, ordinal-sum, order-polynomial, balance-constant, balanced-pair, one-third-two-thirds-conjecture]
+figures: [d13-lnx-judge, d13-lnx-swaps, d13-lnx-table, d13-lnx-forest, d13-lnx-order-maps, d13-lnx-ladder, d13-lnx-constants]
+sources: [szpilrajn1930, linial1984, kahnsaks1984, kahnlinial1991, brightwellfelsnertrotter1995, brightwell1989, brightwell1999, brightwellwinkler1991, fredman1976, grunbaum1960, aguilera2026, aireschanpakpanova2026, gupta2026, aires2026, stanley2012, mathlib2026]

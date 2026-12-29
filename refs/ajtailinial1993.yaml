@@ -1,0 +1,11 @@
+key: ajtailinial1993
+type: article
+authors: [Miklós Ajtai, Nathan Linial]
+title: The influence of large coalitions
+journal: Combinatorica
+volume: 13
+year: 1993
+pages: 129-145
+doi: 10.1007/BF01303199
+open: false
+note: Constructs balanced increasing Boolean functions for which no coalition of at most epsilon n/log^2 n voters changes the mean by more than O(epsilon).
