@@ -14,7 +14,7 @@ Escardó observed that the form of excluded middle for all types contradicts uni
 
 Chapter 7 builds the truncations, which send a type to a proposition, a set or an $n$-type in a universal way. Then "there is" can mean a truncated $\Sigma$-type, and the logic of propositions gets "or" and "there exists" without data. Chapter 7 also shows that the axiom of choice for all types contradicts univalence, as @sec:ntyp-logic did for double negation. The circle of Chapter 6 is the first type that is not a set and is built without a universe, and Chapter 8 shows that it has level $1$.
 
-@thm:ntyp-type-of-types gives a bound, and Kraus and Sattler showed that it is sharp. In a paper of 2015 they proved that the universe $\mathcal{U}_n$ in a tower of univalent universes is not an $n$-type. They also proved that the type of $n$-types in $\mathcal{U}_n$ is an $(n+1)$-type that is not an $n$-type [@kraussattler2015]. Their proof needs no higher inductive types.
+@thm:ntyp-type-of-types gives a bound, and Kraus and Sattler showed that it is sharp for each $n \ge 0$, in the universe $\mathcal{U}_n$. In a paper of 2015 they proved that the universe $\mathcal{U}_n$ in a tower of univalent universes is not an $n$-type. They also proved that the type of $n$-types in $\mathcal{U}_n$ is an $(n+1)$-type that is not an $n$-type [@kraussattler2015]. Their proof needs no higher inductive types.
 
 The equivalence $(X, u) = (Y, v) \simeq (X \simeq Y)$ of @thm:ntyp-type-of-types is the simplest case of the structure identity principle of Chapter 11. Coquand and Danielsson proved early forms of it for algebraic structures on sets, such as monoids, and for posets [@coquanddanielsson2013]. @ex:ntyp-groups is an example of the same kind.
 

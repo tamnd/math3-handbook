@@ -6,15 +6,15 @@ Contractible types, propositions and sets are the first three rungs of one ladde
 
 ## The index type
 
-The levels start at $-2$. We use the type $\mathbb{N}_{-2}$ with two constructors, a constant $-2 : \mathbb{N}_{-2}$ and a successor $\mathrm{succ} : \mathbb{N}_{-2} \to \mathbb{N}_{-2}$. It has the same rules as $\mathbb{N}$, with $-2$ in the place of $0$. We write $n + 1$ for $\mathrm{succ}(n)$, and $-1 :\equiv -2 + 1$, $0 :\equiv -1 + 1$, $1 :\equiv 0 + 1$, and in the same way for each further level. The relation $n \ge -1$ means that $n$ is of the form $m + 1$. The map $\mathbb{N}_{-2} \to \mathbb{N}$ with $-2 \mapsto 0$ and $n + 1 \mapsto (\text{image of } n) + 1$ is an equivalence, and it adds $2$ to each level.
+The levels start at $-2$. We use the type $\mathbb{N}_{-2}$ with two constructors, a constant $-2 : \mathbb{N}_{-2}$ and a successor $\mathrm{succ} : \mathbb{N}_{-2} \to \mathbb{N}_{-2}$. It has the same rules as $\mathbb{N}$, with $-2$ in the place of $0$. We write $n + 1$ for $\mathrm{succ}(n)$, and $-1 := -2 + 1$, $0 := -1 + 1$, $1 := 0 + 1$, and in the same way for each further level. The relation $n \ge -1$ means that $n$ is of the form $m + 1$. The map $\mathbb{N}_{-2} \to \mathbb{N}$ with $-2 \mapsto 0$ and $n + 1 \mapsto (\text{image of } n) + 1$ is an equivalence, and it adds $2$ to each level.
 
-::: definition def:ntyp-n-type (n-types) {lean="none: Lean's Eq is a Prop with proof irrelevance, so every type of Lean is a set and the levels above 0 have no content there"}
+::: definition def:ntyp-n-type (n-types) {lean="none: every type of Lean is a set, so only the levels below 0 say something there, and math3-lean has no tie yet"}
 For $A : \mathcal{U}_i$ define $\mathrm{isTrunc}_n(A) : \mathcal{U}_i$ by recursion on $n : \mathbb{N}_{-2}$:
 $$ \mathrm{isTrunc}_{-2}(A) := \mathrm{isContr}(A), \qquad \mathrm{isTrunc}_{n+1}(A) := \prod_{x, y : A} \mathrm{isTrunc}_n(x = y). $$
 A type $A$ with an element of $\mathrm{isTrunc}_n(A)$ is an **n-type**. The recursion defines one function $\mathbb{N}_{-2} \to (\mathcal{U}_i \to \mathcal{U}_i)$, and its second line uses the value at $n$ for all path types of $A$ at once.
 :::
 
-We check the two lowest cases by hand.
+We check the three lowest cases by hand.
 
 - For $n = -2$ the definition says that $A$ is contractible.
 - For $n = -1$ it says $\prod_{x, y : A} \mathrm{isContr}(x = y)$. By @prop:ntyp-prop-characterization this gives $\mathrm{isProp}(A)$ and back. So the $(-1)$-types are the propositions.
@@ -33,7 +33,7 @@ We use the numbers of this chapter from here on.
 
 ## Cumulativity
 
-::: proposition prop:ntyp-cumulative (n-types are (n+1)-types) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
+::: proposition prop:ntyp-cumulative (n-types are (n+1)-types) {lean="none: every type of Lean is a set, so only the levels below 0 say something there, and math3-lean has no tie yet"}
 For each $n \ge -2$, every $n$-type is an $(n + 1)$-type. So the path types of an $n$-type are again $n$-types.
 :::
 
@@ -49,7 +49,7 @@ For the last sentence, an $n$-type $A$ is an $(n + 1)$-type, so its path types a
 
 ## Closure under the type formers
 
-::: theorem thm:ntyp-closure (Closure of the levels) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
+::: theorem thm:ntyp-closure (Closure of the levels) {lean="none: every type of Lean is a set, so only the levels below 0 say something there, and math3-lean has no tie yet"}
 Let $n \ge -2$.
 
 1. If $A$ is a retract of an $n$-type $B$, then $A$ is an $n$-type.

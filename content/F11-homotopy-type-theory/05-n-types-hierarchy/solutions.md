@@ -8,7 +8,7 @@ title: Solutions
 
 1. A loop at a type $X$ in $\mathcal{U}_0$ is a path $X = X$, and by univalence these loops correspond to the equivalences $X \simeq X$. So the loops depend on $X$. At $\mathbf{2}$ there are two. At $\mathbf{2} \times \mathbf{2}$ the identity, the exchange in the first factor and the exchange in the second factor are three different equivalences, so they give three different loops. A row of the table describes one point, while the level is about all points.
 2. The entry counts the paths from a point to a point. From $0_{\mathbf{2}}$ to itself there is one path, and from $0_{\mathbf{2}}$ to $1_{\mathbf{2}}$ there is none. So the count depends on the pair of points.
-3. There is no path from $0_{\mathbf{2}}$ to $1_{\mathbf{2}}$, since this path type is equivalent to $\mathbf{0}$ by @thm:pths-coproduct. So there is no pair of such paths, and the claim "between two parallel paths there is one path" has no case to check here.
+3. There is no path from $0_{\mathbf{2}}$ to $1_{\mathbf{2}}$, by @prop:mltt-true-false. So there is no pair of such paths, and the claim "between two parallel paths there is one path" has no case to check here.
 :::
 
 ::: answer chk:ntyp-propositions
@@ -41,15 +41,15 @@ title: Solutions
 
 ::: answer chk:ntyp-universe
 
-1. $\mathcal{U}_0^{\le 1}$ is a type of $\mathcal{U}_1$, and @thm:ntyp-type-of-types makes it a $2$-type.
+1. $\mathcal{U}_0^{\leq 1}$ is a type of $\mathcal{U}_1$, and @thm:ntyp-type-of-types makes it a $2$-type.
 2. Each $f : \mathbf{1} \to \mathbf{1}$ is an equivalence, with itself as left and right inverse and homotopies by induction on $\mathbf{1}$. So each $\mathrm{biinv}(f)$ is contractible by part 2 of @thm:uafe-equivalence-property. The type $\mathbf{1} \to \mathbf{1}$ is contractible by @thm:uafe-weak-funext. So $\mathbf{1} \simeq \mathbf{1}$ is a $\Sigma$-type of contractible types, and it is contractible by @prop:eqvt-sigma-contractible. An element of $\mathbf{0} \simeq \mathbf{1}$ has an inverse $g : \mathbf{1} \to \mathbf{0}$, and $g(\star) : \mathbf{0}$. So $\mathbf{0} \simeq \mathbf{1}$ is empty, and it is not a $(-2)$-type, although $\mathbf{1}$ is.
-3. Let $f$ be an embedding. Each $\mathrm{ap}_f$ is an equivalence, so its fibers are contractible by part 1 of @thm:eqvt-contractible-fibres, and $\mathrm{ap}_f$ is $(-2)$-truncated. By @prop:ntyp-truncated-maps with $n = -1$, $f$ is $(-1)$-truncated.
+3. Let $f$ be an embedding. Each $\mathrm{ap}_f$ is an equivalence. Part 1 of @lem:eqvt-biinv-inverse and @thm:eqvt-adjointify make it a half adjoint equivalence, so its fibers are contractible by part 1 of @thm:eqvt-contractible-fibres, and $\mathrm{ap}_f$ is $(-2)$-truncated. By @prop:ntyp-truncated-maps with $n = -1$, $f$ is $(-1)$-truncated.
 :::
 
 ::: answer chk:ntyp-loops
 
 1. A type $A$ is a $1$-type exactly when, for every point $a$, the type of $2$-loops at $\mathrm{refl}_a$ is contractible. These are the paths $\mathrm{refl}_a = \mathrm{refl}_a$ in $a = a$.
-2. For $n = -2$ the lemma would say: $A$ is a proposition when each $a = a$ is contractible. The type $\mathbf{2}$ is a counterexample. Its loop types are contractible by @thm:pths-coproduct, but $0_{\mathbf{2}} = 1_{\mathbf{2}}$ is empty.
+2. For $n = -2$ the lemma would say: $A$ is a proposition when each $a = a$ is contractible. The type $\mathbf{2}$ is a counterexample. Its loop types are contractible, since $\mathbf{2}$ is a set (@lem:ntyp-decidable-closure and @thm:ntyp-hedberg), but $0_{\mathbf{2}} = 1_{\mathbf{2}}$ is empty (@prop:mltt-true-false).
 3. $\Omega^2(\mathcal{U}_0, \mathbf{2})$ is contractible, and $\Omega(\mathcal{U}_0, \mathbf{2})$ is not, since it has the two different elements $\mathrm{refl}_{\mathbf{2}}$ and $\mathrm{ua}(\mathrm{exch})$.
 :::
 
@@ -108,7 +108,7 @@ Conversely, let $j : \mathrm{inj}(f)$. For $x, y : A$ the type $x = y$ is a prop
 
 1. By induction on $x$ and $y$ in $\mathbf{1}$, it is enough to give a map $(f(\star) = f(\star)) \to (\star = \star)$. The constant map with value $\mathrm{refl}_\star$ is one.
 2. Put $C := (\star = \star)$ and $Q(r) := (\mathrm{ap}_f(r) = q)$, so the fiber is $W := \sum_{r : C} Q(r)$. The type $C$ is contractible, since it is a path type of the proposition $\mathbf{1}$ (@prop:ntyp-prop-characterization). So each path type $r = \mathrm{refl}_\star$ in $C$ is contractible as well. The first projection from $\sum_{w : W} (\mathrm{pr}_1(w) = \mathrm{refl}_\star)$ to $W$ has these path types as fibers, by @prop:eqvt-fibre-projection. So it is an equivalence by part 2 of @thm:eqvt-contractible-fibres. Its domain is the fiber of $\mathrm{pr}_1 : W \to C$ over $\mathrm{refl}_\star$, which is equivalent to $Q(\mathrm{refl}_\star)$ by @prop:eqvt-fibre-projection. Since $\mathrm{ap}_f(\mathrm{refl}_\star) \equiv \mathrm{refl}_{\mathbf{2}}$, the fiber $W$ is equivalent to $\mathrm{refl}_{\mathbf{2}} = q$.
-3. The type $\mathbf{2} = \mathbf{2}$ is equivalent to $\mathbf{2}$ by @ex:uafe-two-matchings, so it is a set (part 2 of @thm:ntyp-closure). Over $\mathrm{refl}_{\mathbf{2}}$ the fiber is $\mathrm{refl}_{\mathbf{2}} = \mathrm{refl}_{\mathbf{2}}$, a path type in a set with an element, so it is contractible. Over $\mathrm{ua}(\mathrm{exch})$ the fiber is $\mathrm{refl}_{\mathbf{2}} = \mathrm{ua}(\mathrm{exch})$, which is empty by @prop:uafe-universe-not-set. An equivalence has contractible fibers (part 1 of @thm:eqvt-contractible-fibres), so $\mathrm{ap}_f$ is not an equivalence, and $f$ is not an embedding.
+3. The type $\mathbf{2} = \mathbf{2}$ is equivalent to $\mathbf{2}$ by @ex:uafe-two-matchings, so it is a set (part 2 of @thm:ntyp-closure). Over $\mathrm{refl}_{\mathbf{2}}$ the fiber is $\mathrm{refl}_{\mathbf{2}} = \mathrm{refl}_{\mathbf{2}}$, a path type in a set with an element, so it is contractible. Over $\mathrm{ua}(\mathrm{exch})$ the fiber is $\mathrm{refl}_{\mathbf{2}} = \mathrm{ua}(\mathrm{exch})$, which is empty by @prop:uafe-universe-not-set. An equivalence has contractible fibers (part 1 of @lem:eqvt-biinv-inverse, @thm:eqvt-adjointify and part 1 of @thm:eqvt-contractible-fibres), so $\mathrm{ap}_f$ is not an equivalence, and $f$ is not an embedding.
 :::
 
 ::: solution exr:ntyp-prop-type-set
@@ -145,13 +145,13 @@ The loop criterion at $n = 0$ is a general statement for all $n$, and its proof 
 :::
 
 ::: solution exr:ntyp-sets-groupoid
-By @thm:ntyp-type-of-types with $n = 0$ and $i = 0$, the type $\mathrm{Set}_{\mathcal{U}_0}$ is a $1$-type. The type $\mathbf{2}$ is a set (@lem:ntyp-decidable-closure and @thm:ntyp-hedberg), so it gives an element $(\mathbf{2}, s)$. Since each $\mathrm{isSet}(X)$ is a proposition (@lem:ntyp-isprop-prop), @prop:ntyp-subtype-paths gives
+By @thm:ntyp-type-of-types with $n = 0$ and $i = 0$, the type $\mathrm{Set}_{\mathcal{U}_0}$ is a $1$-type. The type $\mathbf{2}$ is a set (@lem:ntyp-decidable-closure and @thm:ntyp-hedberg), so it gives an element $(\mathbf{2}, s)$ with $s : \mathrm{isTrunc}_0(\mathbf{2})$. Since each $\mathrm{isTrunc}_0(X)$ is a proposition (part 5 of @thm:ntyp-closure), @prop:ntyp-subtype-paths gives
 $$ \bigl((\mathbf{2}, s) = (\mathbf{2}, s)\bigr) \simeq (\mathbf{2} = \mathbf{2}) \simeq \mathbf{2}, $$
 with the last step from @ex:uafe-two-matchings. The type $\mathbf{2}$ is not a proposition. So this path type is not a proposition, and $\mathrm{Set}_{\mathcal{U}_0}$ is not a set.
 :::
 
 ::: solution exr:ntyp-local-hedberg
-For $x : A$ define $\kappa_x : (a = x) \to (a = x)$ by cases on $d(x)$, as in the second proof of @thm:ntyp-hedberg: the value is $q$ if $d(x) \equiv \mathrm{inl}(q)$, and $\mathrm{ind}_{\mathbf{0}}(n(p))$ if $d(x) \equiv \mathrm{inr}(n)$. The same induction on $d(x)$ shows that $\kappa_x$ is constant. For $x : A$ and $p : a = x$ there is a path $p = \kappa_a(\mathrm{refl}_a)^{-1} \bullet \kappa_x(p)$. Based path induction at the fixed point $a$ proves it, since the case $p \equiv \mathrm{refl}_a$ is the law $s^{-1} \bullet s = \mathrm{refl}$. For $p, p' : a = x$ the constancy of $\kappa_x$ then gives $p = p'$. No step needs decisions at other base points, since based path induction keeps $a$ fixed.
+For $x : A$ define $\kappa_x : (a = x) \to (a = x)$ by cases on $d(x)$, as in the second proof of @thm:ntyp-hedberg. The value is $q$ in the case $\mathrm{inl}(q)$ of $d(x)$, and $\mathrm{ind}_{\mathbf{0}}(n(p))$ in the case $\mathrm{inr}(n)$. The same induction on $d(x)$ shows that $\kappa_x$ is constant. For $x : A$ and $p : a = x$ there is a path $p = \kappa_a(\mathrm{refl}_a)^{-1} \bullet \kappa_x(p)$. Based path induction at the fixed point $a$ proves it, since the case $p \equiv \mathrm{refl}_a$ is the law $s^{-1} \bullet s = \mathrm{refl}$. For $p, p' : a = x$ the constancy of $\kappa_x$ then gives $p = p'$. No step needs decisions at other base points, since based path induction keeps $a$ fixed.
 
 For an example take $A := \mathbf{1} + \mathcal{U}_0$ and $a := \mathrm{inl}(\star)$. By @thm:pths-coproduct, $\mathrm{inl}(\star) = \mathrm{inl}(\star)$ is equivalent to $\star = \star$, so it has an element. The type $\mathrm{inl}(\star) = \mathrm{inr}(X)$ is equivalent to $\mathbf{0}$, which gives a refutation. So $d$ exists. But $\mathrm{inr}(\mathbf{2}) = \mathrm{inr}(\mathbf{2})$ is equivalent to $\mathbf{2} = \mathbf{2}$, which is not a proposition. So $A$ is not a set.
 :::

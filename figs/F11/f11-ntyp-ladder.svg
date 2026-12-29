@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.97pt" height="140.47pt" viewBox="0 0 329.97 140.47">
 <!-- figure f11-ntyp-ladder from figs/F11/f11-ntyp-ladder.py, function ladder; fig:ntyp-ladder -->
-<metadata id="m3-figure">{"name": "f11-ntyp-ladder", "source": "figs/F11/f11-ntyp-ladder.py", "function": "ladder", "labels": ["fig:ntyp-ladder"], "sha256": "8e22fe44b3ae81141f979c24fb0f3bc3c9d83a5e38a7078d2e88d8b0158bc7f1", "alt": "Four boxes in a row. Under them the levels minus 2, minus 1, 0 and 1. Above them the types 1, 0, N and the type of sets of U zero. The first box has one point, star. The second box is empty. The third box has the points 0, 1, 2 and 3 in a column, with no path between them. The fourth box has the point 2 with two loops, refl on the left and ua of exch on the right."}</metadata>
+<metadata id="m3-figure">{"name": "f11-ntyp-ladder", "source": "figs/F11/f11-ntyp-ladder.py", "function": "ladder", "labels": ["fig:ntyp-ladder"], "sha256": "e44b202d2a49eca3955117b4e9fd3caeddd31cb302f7d00a459e8c14a8ab2e00", "alt": "Four boxes in a row. Under them the levels minus 2, minus 1, 0 and 1. Above them the types 1, 0, N and the type of sets of U zero. The first box has one point, star. The second box is empty. The third box has the points 0, 1, 2 and 3 in a column, with no path between them. The fourth box has the point 2 with two loops, refl on the left and ua of exch on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

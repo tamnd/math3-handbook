@@ -6,7 +6,7 @@ The definition of $\mathrm{isTrunc}_{n+1}$ asks about all path types $x = y$. Th
 
 ## Two lemmas
 
-::: lemma lem:ntyp-level-inhabited (A level from an element) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
+::: lemma lem:ntyp-level-inhabited (A level from an element) {lean="none: every type of Lean is a set, so only the levels below 0 say something there, and math3-lean has no tie yet"}
 Let $n \ge -1$. If $A \to \mathrm{isTrunc}_n(A)$ has an element, then $A$ is an $n$-type.
 :::
 
@@ -16,7 +16,7 @@ Write $n = m + 1$ and let $h : A \to \mathrm{isTrunc}_{m+1}(A)$. For $x, y : A$ 
 
 The bound is needed: $\mathbf{0} \to \mathrm{isContr}(\mathbf{0})$ has an element, by $\mathbf{0}$-induction, but $\mathbf{0}$ is not contractible.
 
-::: lemma lem:ntyp-loops-level (One level up by loops) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
+::: lemma lem:ntyp-loops-level (One level up by loops) {lean="none: every type of Lean is a set, so both sides of the statement hold there, and math3-lean has no tie yet"}
 Let $n \ge -1$. A type $A$ is an $(n + 1)$-type exactly when each loop type $a = a$, for $a : A$, is an $n$-type.
 :::
 
@@ -24,13 +24,13 @@ Let $n \ge -1$. A type $A$ is an $(n + 1)$-type exactly when each loop type $a =
 If $A$ is an $(n + 1)$-type, then its path types are $n$-types by the definition, and $a = a$ is one of them. Conversely, let each $a = a$ be an $n$-type, and let $y, z : A$. We give a map $(y = z) \to \mathrm{isTrunc}_n(y = z)$, and then @lem:ntyp-level-inhabited applies, since $n \ge -1$. Let $p : y = z$. The map $q \mapsto q \bullet p^{-1}$ from $y = z$ to $y = y$ has the inverse $q' \mapsto q' \bullet p$, with the homotopies from the laws of @thm:idty-groupoid. So $y = z$ is equivalent to the $n$-type $y = y$, and it is an $n$-type by part 2 of @thm:ntyp-closure.
 :::
 
-The bound is needed here too. In $\mathbf{2}$ every loop type is contractible by @thm:pths-coproduct, so every loop type is a $(-2)$-type. But $\mathbf{2}$ is not a $(-1)$-type, since $0_{\mathbf{2}} = 1_{\mathbf{2}}$ is empty. The loops cannot see that two points are not joined.
+The bound is needed here too. In $\mathbf{2}$ every loop type is contractible, since $\mathbf{2}$ is a set (@lem:ntyp-decidable-closure and @thm:ntyp-hedberg), so every loop type is a $(-2)$-type. But $\mathbf{2}$ is not a $(-1)$-type, since $0_{\mathbf{2}} = 1_{\mathbf{2}}$ is empty (@prop:mltt-true-false). The loops cannot see that two points are not joined.
 
 ## All loop spaces look alike
 
 For a pointed type $(A, a)$ and a loop $p : a = a$, the pointed types $(a = a, p)$ and $(a = a, \mathrm{refl}_a)$ have the same underlying type but different base points. They are equal as pointed types.
 
-::: lemma lem:ntyp-loops-homogeneous (Homogeneity of loop types) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
+::: lemma lem:ntyp-loops-homogeneous (Homogeneity of loop types) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
 Let $A : \mathcal{U}_i$, $a : A$ and $p : a = a$. There is a path $(a = a, p) = (a = a, \mathrm{refl}_a)$ in the type $\mathcal{U}_{i,\bullet}$ of pointed types of $\mathcal{U}_i$. The proof uses the axiom for $\mathcal{U}_i$.
 :::
 
@@ -42,7 +42,7 @@ The iterated loop space $\Omega^k$ of @def:pths-loops is a function $\mathcal{U}
 
 ## The criterion
 
-::: proposition prop:ntyp-loop-criterion (The loop criterion) {lean="none: Lean's Eq is a Prop with proof irrelevance, so every type of Lean is a set and the criterion has no content there"}
+::: proposition prop:ntyp-loop-criterion (The loop criterion) {lean="none: every type of Lean is a set, so only the levels below 0 say something there, and math3-lean has no tie yet"}
 Let $n \ge -1$ and $A : \mathcal{U}_i$. Then $A$ is an $n$-type exactly when the underlying type of $\Omega^{n+1}(A, a)$ is contractible for every $a : A$. The proof uses the axiom for $\mathcal{U}_i$ for $n \ge 0$.
 :::
 

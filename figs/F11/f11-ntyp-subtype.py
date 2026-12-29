@@ -23,7 +23,7 @@ assert inside_ellipse(np.vstack([E, XU, YV]), *LEFT)
 assert inside_ellipse(np.vstack([AE, X, Y]), *PART) and inside_ellipse(np.vstack([AE, X, Y]), *AREA)
 assert inside_ellipse(Z, *AREA) and not inside_ellipse(Z, *PART)
 ALT = ("Two ovals. The left oval is the type of pairs, the sum over x in A of P of x, with two points x comma u and "
-       "y comma v joined by a path e. An arrow labelled pr one goes to the right oval, the type A. Inside A a shaded "
+       "y comma v joined by a path e. An arrow labeled pr one goes to the right oval, the type A. Inside A a shaded "
        "part contains the points x and y, joined by the path ap of pr one applied to e. A point z of A lies outside "
        "the shaded part.")
 

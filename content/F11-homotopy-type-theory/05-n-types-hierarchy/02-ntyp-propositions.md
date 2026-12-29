@@ -12,7 +12,7 @@ We never write $\mathrm{Prop}$ for the type of propositions. In Lean, `Prop` is 
 
 ## Three forms of one property
 
-::: proposition prop:ntyp-prop-characterization (Propositions) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
+::: proposition prop:ntyp-prop-characterization (Propositions) {lean="none: in Lean the statement is about subsingletons and holds by proof irrelevance, and math3-lean has no tie yet"}
 For a type $A$ the following give each other:
 
 1. an element of $\mathrm{isProp}(A)$;
@@ -36,7 +36,7 @@ One more form is useful. If $h : A \to \mathrm{isProp}(A)$, then $A$ is a propos
 
 A map between propositions with a map back is an equivalence, and the homotopies come for free.
 
-::: lemma lem:ntyp-logical-equivalence (Maps both ways between propositions) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
+::: lemma lem:ntyp-logical-equivalence (Maps both ways between propositions) {lean="none: the statement holds in Lean for subsingletons, and math3-lean has no tie yet"}
 Let $A$ and $B$ be propositions, with maps $f : A \to B$ and $g : B \to A$. Then $f$ is an equivalence with inverse $g$.
 :::
 
@@ -44,13 +44,13 @@ Let $A$ and $B$ be propositions, with maps $f : A \to B$ and $g : B \to A$. Then
 For $a : A$ the proof of $\mathrm{isProp}(A)$ gives a path $g(f(a)) = a$, and for $b : B$ the proof of $\mathrm{isProp}(B)$ gives $f(g(b)) = b$. So $g$ is an inverse of $f$ with two homotopies, and part 2 of @lem:eqvt-biinv-inverse gives $\mathrm{biinv}(f)$.
 :::
 
-The same argument transfers the property along a map with a section. If $e : X \to Y$ has a left inverse $g$ with $\eta : g \circ e \sim \mathrm{id}_X$ and $Y$ is a proposition, then $X$ is a proposition. Indeed, for $x, x' : X$ the path $e(x) = e(x')$ gives $x = g(e(x)) = g(e(x')) = x'$, with $\eta$ at both ends. In particular a type equivalent to a proposition is a proposition.
+The same argument transfers the property back along a map with a left inverse. If $e : X \to Y$ has a left inverse $g$ with $\eta : g \circ e \sim \mathrm{id}_X$ and $Y$ is a proposition, then $X$ is a proposition. Indeed, for $x, x' : X$ the path $e(x) = e(x')$ gives $x = g(e(x)) = g(e(x')) = x'$, with $\eta$ at both ends. In particular a type equivalent to a proposition is a proposition.
 
 ## Being a proposition is a proposition
 
 From here on we use function extensionality, which is a theorem since Chapter 4. We say at each use where it enters.
 
-::: lemma lem:ntyp-isprop-prop (isProp and isSet are propositions) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
+::: lemma lem:ntyp-isprop-prop (isProp and isSet are propositions) {lean="none: in Lean these two types lie in its own universe of propositions, so the statement holds there by proof irrelevance, and math3-lean has no tie yet"}
 For each type $A : \mathcal{U}_i$ the types $\mathrm{isProp}(A)$ and $\mathrm{isSet}(A)$ are propositions. The proof uses @thm:uafe-funext with the axiom for $\mathcal{U}_i$.
 :::
 
@@ -64,12 +64,12 @@ Let $s, t : \mathrm{isSet}(A)$. For $x, y : A$ the values $s(x, y)$ and $t(x, y)
 
 The next lemma is the form of axiom K for one type (@def:idty-uip). It says that a set is a type in which every loop is trivial.
 
-::: lemma lem:ntyp-set-loops (Sets by loops) {lean="none: Lean's Eq is a Prop with proof irrelevance, so this structure of paths has no content there"}
+::: lemma lem:ntyp-set-loops (Sets by loops) {lean="none: every type of Lean is a set, so both sides of the statement hold there, and math3-lean has no tie yet"}
 A type $A$ is a set exactly when there is an element of $\prod_{x : A} \prod_{p : x = x} (p = \mathrm{refl}_x)$.
 :::
 
 ::: proof
-If $A$ is a set, then each $p : x = x$ is equal to $\mathrm{refl}_x$, since $x = x$ is a proposition. Conversely, let $\lambda$ give $\lambda(x, p) : p = \mathrm{refl}_x$. Fix $x$, and prove $\prod_{p : x = y} (p = q)$ for all $y$ and $q : x = y$, by based path induction on $q$. For $q \equiv \mathrm{refl}_x$ the goal is $\prod_{p : x = x} (p = \mathrm{refl}_x)$, and $\lambda(x)$ is an element of it.
+If $A$ is a set, then each $p : x = x$ is equal to $\mathrm{refl}_x$, since $x = x$ is a proposition. Conversely, let $\ell$ give $\ell(x, p) : p = \mathrm{refl}_x$. Fix $x$, and prove $\prod_{p : x = y} (p = q)$ for all $y$ and $q : x = y$, by based path induction on $q$. For $q \equiv \mathrm{refl}_x$ the goal is $\prod_{p : x = x} (p = \mathrm{refl}_x)$, and $\ell(x)$ is an element of it.
 :::
 
 This is the first half of the proof of @thm:idty-k-uip, in which K gives the case $q \equiv \mathrm{refl}_x$. Based path induction cannot produce this case by itself, since the motive fixes both ends of $p$.
@@ -78,7 +78,7 @@ This is the first half of the proof of @thm:idty-k-uip, in which K gives the cas
 
 Two propositions that imply each other are equal. This needs the univalence axiom, and the universe matters, so we state it with levels.
 
-::: proposition prop:ntyp-prop-extensionality (Propositional extensionality) {lean="none: Lean takes propext as an axiom about its Prop, which is another notion; no tie in math3-lean yet"}
+::: proposition prop:ntyp-prop-extensionality (Propositional extensionality) {lean="none: Lean takes this as an axiom for its own universe of propositions, which is another notion, and math3-lean has no tie yet"}
 Let $A, B : \mathcal{U}_i$ be propositions with maps $f : A \to B$ and $g : B \to A$. Put
 $$ \mathrm{hProp}_{\mathcal{U}_i} := \sum_{X : \mathcal{U}_i} \mathrm{isProp}(X), $$
 a type of $\mathcal{U}_{i+1}$. Then:

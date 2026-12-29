@@ -22,7 +22,7 @@ BASE = [r"\star", r"0_{\mathbf{2}}", "0", r"\mathbf{2}", r"\mathrm{base}"]
 LOOPS = [[], [], [], [(0, r"\mathrm{ua}(\mathrm{exch})", "series2")],
          [(0, r"\mathrm{loop}", "series1"), (180, r"\mathrm{loop}^{-1}", "series3")]]
 assert [len(p) for p in POINTS] == [1, 2, 4, 3, 1] and [len(lp) for lp in LOOPS] == [0, 0, 0, 1, 2]
-XP, DX, XL = 0.95, 0.5, 3.45
+XP, DX, XL = 0.95, 0.45, 3.45
 CURVES = []
 for i, row in enumerate(LOOPS):
     q = np.array([XL, YC[i]])
@@ -46,7 +46,7 @@ def table(c):
     for i in range(1, ROWS):
         c.segment((0.05, H - BAND * i), (W - 0.05, H - BAND * i), color="light", width=0.5)
     c.segment((0.6, 0.05), (0.6, H - 0.05), color="light", width=0.5)
-    c.segment((2.75, 0.05), (2.75, H - 0.05), color="light", width=0.5)
+    c.segment((2.5, 0.05), (2.5, H - 0.05), color="light", width=0.5)
     for i in range(ROWS):
         c.label((0.3, YC[i]), NAMES[i], pos="center", size="footnotesize")
         for k, lab in enumerate(POINTS[i]):
