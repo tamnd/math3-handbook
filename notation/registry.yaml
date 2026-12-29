@@ -1673,6 +1673,8 @@ symbols:
     concept: sample-standard-deviation
     volume: S22
     local:
+      - scope: D15/04-fingerprints-identity-testing
+        meaning: 'the size of a circuit, its number of gates'
       - meaning: the successor function n \mapsto S(n) on \omega
         scope: F3/02-relations-naturals
       - meaning: the sine of a Givens rotation
@@ -3919,6 +3921,8 @@ symbols:
     concept: graph-edge
     volume: D1
     local:
+      - scope: D15/04-fingerprints-identity-testing
+        meaning: 'the Edmonds matrix of a bipartite graph G, as E(G)'
       - meaning: the exponential series, the sum of x^n/n! over n
         scope: D1/07-generating-functions
       - meaning: the expected value of the random variable X, the sum of its values times their probabilities
@@ -5391,6 +5395,8 @@ symbols:
     concept: winding-number
     volume: N2
     local:
+      - scope: D15/04-fingerprints-identity-testing
+        meaning: 'the weight of a set S, the sum of the weights w(x) of its elements, as w(S)'
       - scope: D13/01-chains-and-antichains
         meaning: 'the width of a poset P, the number of elements of a largest antichain, as w(P)'
       - scope: P8/08-gaussian-comparison
@@ -6076,6 +6082,8 @@ symbols:
     meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
     local:
+      - scope: D15/04-fingerprints-identity-testing
+        meaning: 'the matrix with B_{ij} = 2^{w(ij)} on the edges'
       - scope: C9/05-rsa-encryption
         meaning: the number 256^(k-2) for a modulus of k bytes, in the attack on the padding of PKCS
       - scope: D5/03-hamming-golay
@@ -6682,6 +6690,8 @@ symbols:
     concept: eulerian-number
     volume: D2
     local:
+      - scope: D15/04-fingerprints-identity-testing
+        meaning: 'the polynomial \sum_i a_i z^{n-i} of a string a of n bits, as A(z)'
       - scope: P7
         meaning: 'the log-normalizer of an exponential family in natural form, as A(\eta)'
       - scope: F5/03-primitive-recursion
@@ -13204,6 +13214,8 @@ symbols:
     meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
+      - scope: D15/04-fingerprints-identity-testing
+        meaning: 'the weight of the unique perfect matching of minimum weight'
       - scope: P5/10-gaussian-channel
         meaning: 'the width of a band of frequencies, in Hz'
       - scope: T8/07-siegels-lemma
@@ -22964,6 +22976,11 @@ symbols:
   - latex: '\beta_i'
     meaning: the bound of the layer i on \nu_i
     concept: layered-induction
+    volume: D15
+  # D15 Randomized Algorithms, Chapter 4
+  - latex: '\mathrm{EQ}(., .)'
+    meaning: '1 if x = y and 0 otherwise, the equality function EQ(x, y) of two strings'
+    concept: fingerprinting-for-equality
     volume: D15
   # D13 Posets, Lattices and Matroids, Chapter 3
   - latex: 'P - x'

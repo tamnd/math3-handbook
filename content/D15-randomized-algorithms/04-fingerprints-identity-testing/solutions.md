@@ -86,6 +86,7 @@ The powers $3^4, 3^3, 3^2, 3, 1$ are $4, 6, 2, 3, 1$ modulo $7$. The string $101
 The Edmonds matrix and its determinant are
 $$ E(G) = \begin{pmatrix} x_{11} & 0 & x_{13} \\ x_{21} & x_{22} & 0 \\ 0 & x_{32} & x_{33} \end{pmatrix} , \qquad
    \det E(G) = x_{11} x_{22} x_{33} + x_{13} x_{21} x_{32} . $$
+
 The two terms come from the identity and from the permutation $\sigma = 312$, a cycle of length $3$, which is even. At all values $1$ the determinant is $2 \ne 0$. This does not contradict @pit:fing-all-ones. The pitfall says that the signs can cancel, not that they must. Here both perfect matchings have the sign $+1$.
 :::
 
@@ -170,8 +171,7 @@ For $n = 10^6$ we get $R = 20$, since $2^{19} < 10^6 + 1 \le 2^{20}$. A number b
 2. A binary tree of depth $c$ has $L \le 2^c$ leaves. Let $x \ne x'$ give the same rounded vector. Then $|a_\ell(x) - a_\ell(x')| \le \frac{1}{6L}$ for every leaf, since both numbers lie within $\frac{1}{12L}$ of the same point of the grid. Sum over the leaves $\ell$ with the answer $1$. On $(x', x')$ the output is $1$ with probability at least $\frac{2}{3}$, so
 $$ \sum_\ell a_\ell(x) b_\ell(x') \ge \sum_\ell a_\ell(x') b_\ell(x') - \sum_\ell \frac{b_\ell(x')}{6L}
    \ge \frac{2}{3} - L \cdot \frac{1}{6L} = \frac{1}{2} . $$
-The left side is the probability that the run on $(x, x')$ outputs $1$. But $\mathrm{EQ}(x, x') = 0$, so this probability is at most $\frac{1}{3}$. This is a contradiction.
-3. So different inputs $x$ give different rounded vectors. Each coordinate takes one of the $6L + 1$ values $0, \frac{1}{6L}, \dots, 1$, so $2^n \le (6L + 1)^L$. With $L \le 2^c$ we get $6L + 1 \le 7 \cdot 2^c \le 2^{c+3}$, so $2^n \le 2^{(c+3) 2^c}$ and $n \le 2^c (c + 3)$. Now suppose that $c < \frac{1}{2} \log_2 n$. Then $n \le 2^c(c + 3) < \sqrt{n} \bigl(\frac{1}{2} \log_2 n + 3\bigr)$. The function $\sqrt{n} - \frac{1}{2} \log_2 n - 3$ is $16 - 4 - 3 = 9$ at $n = 256$, and it grows for $n \ge 256$. So $\frac{1}{2} \log_2 n + 3 \le \sqrt{n}$, and the right side is at most $n$. This is a contradiction, so $c \ge \frac{1}{2} \log_2 n$.
+3. The left side of this display is the probability that the run on $(x, x')$ outputs $1$. But $\mathrm{EQ}(x, x') = 0$, so this probability is at most $\frac{1}{3}$. This is a contradiction. So different inputs $x$ give different rounded vectors. Each coordinate takes one of the $6L + 1$ values $0, \frac{1}{6L}, \dots, 1$, so $2^n \le (6L + 1)^L$. With $L \le 2^c$ we get $6L + 1 \le 7 \cdot 2^c \le 2^{c+3}$, so $2^n \le 2^{(c+3) 2^c}$ and $n \le 2^c (c + 3)$. Now suppose that $c < \frac{1}{2} \log_2 n$. Then $n \le 2^c(c + 3) < \sqrt{n} \bigl(\frac{1}{2} \log_2 n + 3\bigr)$. The function $\sqrt{n} - \frac{1}{2} \log_2 n - 3$ is $16 - 4 - 3 = 9$ at $n = 256$, and it grows for $n \ge 256$. So $\frac{1}{2} \log_2 n + 3 \le \sqrt{n}$, and the right side is at most $n$. This is a contradiction, so $c \ge \frac{1}{2} \log_2 n$.
 
 The protocol of @sec:fing-fingerprints uses only the coins of Alice, and she sends her point $r$. It costs $2\lceil \log_2 p \rceil + 1 \le 4 \log_2 n + 5$ bits. So for private coins the order $\log n$ is right.
 :::
@@ -183,7 +183,7 @@ The protocol of @sec:fing-fingerprints uses only the coins of Alice, and she sen
 3. Every minor of size larger than $\nu$ is the zero polynomial by part 1, so it is $0$ at all values, and the rank of the matrix of values is at most $\nu$. The minor of part 2 has degree $\nu$, and its coefficients are $\pm 1$, so it is not zero over $\mathbb{F}_p$. By @thm:gmx-schwartz-zippel it is $0$ at random values with probability at most $\nu/p$. Otherwise the rank is $\nu$.
 4. Compute the rank of the matrix of values by Gaussian elimination modulo $p$. The pivots give the rows $I$ and the columns $J$ of a nonsingular $\nu \times \nu$ submatrix. Its minor is nonzero at these values, so it is not the zero polynomial, and by part 1 the graph that $G$ induces on $I \cup J$ has a perfect matching. Find it with the search of @sec:fing-matching-test: delete the edges one at a time, and keep a deletion if the random test still finds a nonzero determinant. A nonzero value is always right, so the graph keeps a perfect matching. If the remaining graph has more than $\nu$ edges, a test erred, and we start again. Each run uses at most $\nu^2 + 1$ determinants, and the result is a matching of size $\nu(G)$, a largest matching.
 
-The test `TestRankIsMatchingNumber` of the Go package compares the rank modulo $p = 1000003$ with the matching number on $1000$ random bipartite graphs, with $2$ to $7$ vertices on each side, each edge with probability $0.3$ and the seed PCG $(2026, 7)$. They agree on all $1000$ graphs.
+The test `TestRankIsMatchingNumber` of the Go package compares the rank modulo $p = 1000003$ with the matching number on $1000$ random bipartite graphs. Each graph has $2$ to $7$ vertices on each side and each edge with probability $0.3$, and the seed is PCG $(2026, 7)$. They agree on all $1000$ graphs.
 :::
 
 ::: solution exr:fing-lean

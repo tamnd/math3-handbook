@@ -53,7 +53,7 @@ Let $G$ be a bipartite graph with $n$ vertices on each side, $m$ edges and a per
 Line 6 outputs $M'$ only if it is a perfect matching. Let $\mathcal{F}$ be the family of the perfect matchings of $G$, as sets of edges. It is a nonempty family of subsets of the $m$ edges. By @thm:fing-isolation with $N = 2m$, the matching of minimum weight is unique with probability at least $1 - \frac{m}{2m} = \frac{1}{2}$. In this case, @thm:fing-mvv-matching shows that line 4 finds the right $W$ and that line 5 gives $M' = M$. So line 6 outputs $M$.
 :::
 
-Each line is a parallel step. Lines 1, 2, 5 and 6 work on each entry or edge alone, and with polynomially many processors each takes time $O(\log n)$. Line 3 uses the algorithm of Pan from @sec:fing-isolation, with entries of $\ell = 2m + 1$ bits: time $O(\log^2 n)$ on $O(n^{3.5} m)$ processors. So a perfect matching can be found in RNC. This is the **RNC matching algorithm**. Its answer, when it gives one, is always right. After $j$ independent runs, the probability that all fail is at most $2^{-j}$.
+Each line is a parallel step. Lines 1, 2, 5 and 6 work on each entry or edge separately, and with polynomially many processors each takes time $O(\log n)$. Line 3 uses the algorithm of Pan from @sec:fing-isolation, with entries of $\ell = 2m + 1$ bits: time $O(\log^2 n)$ on $O(n^{3.5} m)$ processors. So a perfect matching can be found in RNC. This is the **RNC matching algorithm**. Its answer, when it gives one, is always right. After $j$ independent runs, the probability that all fail is at most $2^{-j}$.
 
 For general graphs, Mulmuley, Vazirani and Vazirani use the Tutte matrix with the entries $\pm 2^{w(ij)}$ in the same way. Then $2^{2W}$ is the largest power of $2$ that divides the determinant [@mulmuley1987]. Here we prove only the bipartite case. We checked the general statement on $2000$ random graphs with $4$ or $6$ vertices, each pair joined with probability $0.6$ and weights from $\{1, \dots, 2m\}$, seed PCG $(2026, 6)$. In all $1577$ graphs with a unique perfect matching of minimum weight, $2^{2W}$ was the largest power of $2$ that divides the determinant.
 
@@ -133,7 +133,7 @@ with the sign $+1$ for $123$, $231$, $312$ and $-1$ for $132$, $213$, $321$. The
 $$ \begin{matrix} -8064 & -1046528 & -3584 \\ -57344 & -8388096 & -262016 \\ 57344 & -126976 & -4080 \end{matrix} $$
 For example $\det B^{(11)} = 2^1 \cdot 2^6 - 2^9 \cdot 2^4 = -8064 = -2^7 \cdot 63$. So $\bigl|\det B^{(11)}\bigr| \, 2^3 = 2^{10} \cdot 63$, and the quotient by $2^{10}$ is the odd number $63$: the edge $u_1 v_1$ passes the test. The exponents of $2$ in $\bigl|\det B^{(ij)}\bigr| \, 2^{w(ij)}$ are
 $$ \begin{matrix} 10 & 18 & 21 \\ 18 & 10 & 16 \\ 24 & 16 & 10 \end{matrix} $$
-Exactly the three cells of the diagonal have the exponent $W = 10$. So the algorithm returns $M' = \{u_1 v_1, u_2 v_2, u_3 v_3\}$.
+Exactly the three cells of the diagonal have the exponent $W = 10$. So the algorithm returns $M' = \{u_1 v_1, u_2 v_2, u_3 v_3\}$. @fig:fing-mvv shows the weights and the exponents.
 :::
 
 ::: figure fig:fing-mvv {fig=d15-fing-mvv width=0.85}
@@ -148,5 +148,5 @@ Without random weights the plan fails. For $K_{2,2}$ with all weights $1$, both 
 
 1. For $K_{2,2}$ with $w(11) = 1$, $w(12) = 2$, $w(21) = 2$ and $w(22) = 1$, compute $\det B$, $W$ and the four numbers $\bigl|\det B^{(ij)}\bigr| 2^{w(ij)}/2^W$.
 2. How many bits can $\det B$ have for $n = 100$ and $m = 5000$?
-3. Why does part 2 of @thm:fing-mvv-matching ask for an odd integer, and not just for an integer?
+3. Why does part 2 of @thm:fing-mvv-matching ask for an odd integer, and not only for an integer?
 :::

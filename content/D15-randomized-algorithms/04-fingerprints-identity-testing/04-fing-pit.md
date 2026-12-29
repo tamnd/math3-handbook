@@ -104,6 +104,7 @@ $E_2$: $c = 0$. The degree of $P$ is at most $2^{s-1}$, so @thm:gmx-schwartz-zip
 $E_3$: $c \ne 0$, line 2 finds $q$, and $q$ divides $c$. Fix $a$ with $c \ne 0$. By bound 2 above, $|c| \le K^{2^{s-1}}$. Let $r$ be the number of different primes larger than $K$ that divide $c$. Their product divides $c$, so $K^r < |c|$, and $r < 2^{s-1}$. The first try that succeeds gives a prime that is uniform on the primes in $(K, M]$, and the tries do not depend on $a$. So
 $$ \mathbb{P}(E_3) \le \frac{2^{s-1}}{\pi(M) - \pi(K)} \le \frac{2^{s-1} \cdot 2t}{2^{2s+6}}
    = \frac{s + 3}{2^{s+6}} \le \frac{1}{32} . $$
+
 The last step uses $s + 3 \le 2^{s+1}$. By the union bound (@thm:union-bound), the test errs with probability at most $0.136 + 0.25 + 0.032 < 0.42$.
 :::
 

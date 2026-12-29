@@ -26,7 +26,7 @@ The polynomial $\det E(G)$ can have $n!$ terms, so we do not expand it. We test 
 Let $G$ be $K_{3,3}$ without the edge $u_1 v_1$. Its Edmonds matrix and its determinant are
 $$ E(G) = \begin{pmatrix} 0 & x_{12} & x_{13} \\ x_{21} & x_{22} & x_{23} \\ x_{31} & x_{32} & x_{33} \end{pmatrix}, $$
 $$ \det E(G) = -x_{12}x_{21}x_{33} + x_{12}x_{23}x_{31} + x_{13}x_{21}x_{32} - x_{13}x_{22}x_{31} . $$
-The four terms are the four perfect matchings, the permutations with $\sigma(1) \ne 1$. The signs come from $\operatorname{sgn}(213) = -1$, $\operatorname{sgn}(231) = 1$, $\operatorname{sgn}(312) = 1$ and $\operatorname{sgn}(321) = -1$. At the values $x_{12} = 2$, $x_{13} = 3$, $x_{21} = 4$, $x_{22} = 5$, $x_{23} = 6$, $x_{31} = 7$, $x_{32} = 8$, $x_{33} = 9$ the determinant is $-72 + 84 + 96 - 105 = 3$. This is not $0$, so the test proves that $G$ has a perfect matching.
+The four terms are the four perfect matchings, the permutations with $\sigma(1) \ne 1$. The signs come from $\operatorname{sgn}(213) = -1$, $\operatorname{sgn}(231) = 1$, $\operatorname{sgn}(312) = 1$ and $\operatorname{sgn}(321) = -1$. At the values $x_{12} = 2$, $x_{13} = 3$, $x_{21} = 4$, $x_{22} = 5$, $x_{23} = 6$, $x_{31} = 7$, $x_{32} = 8$, $x_{33} = 9$ the determinant is $-72 + 84 + 96 - 105 = 3$. This is not $0$, so the test proves that $G$ has a perfect matching. @fig:fing-edmonds shows the graph and its matrix.
 :::
 
 ::: figure fig:fing-edmonds {fig=d15-fing-edmonds width=0.85}
@@ -41,7 +41,7 @@ The random test errs in one direction only. Take $n = 3$, join $u_1$ and $u_2$ o
 
 ## The link with the Tutte matrix
 
-D3 Chapter 10 proves the same test for all graphs, with the Tutte matrix $T(G)$ (@def:gmx-tutte-matrix and @thm:gmx-tutte-matrix). Its random version is @cor:gmx-random-matching-test. For a bipartite graph the two matrices agree. Number the vertices $u_1, \dots, u_n, v_1, \dots, v_n$ as $1, \dots, 2n$, and call the variable of the edge $u_i v_j$ simply $x_{ij}$. Then
+D3 Chapter 10 proves the same test for all graphs, with the Tutte matrix $T(G)$ (@def:gmx-tutte-matrix and @thm:gmx-tutte-matrix). Its random version is @cor:gmx-random-matching-test. For a bipartite graph the two matrices agree. Number the vertices $u_1, \dots, u_n, v_1, \dots, v_n$ as $1, \dots, 2n$, and write $x_{ij}$ for the variable of the edge $u_i v_j$. Then
 $$ T(G) = \begin{pmatrix} 0 & E(G) \\ -E(G)^{\mathsf T} & 0 \end{pmatrix} . $$
 We move the last $n$ columns to the front, one after the other, past the first $n$ columns. This takes $n^2$ swaps of two columns, and it gives a block diagonal matrix. So $\det T(G) = (-1)^{n^2} \det E(G) \cdot \det(-E(G)^{\mathsf T}) = (-1)^{n^2 + n} (\det E(G))^2 = (\det E(G))^2$. The Edmonds matrix is half the size, and its determinant has half the degree. On the $2n$ vertices, @cor:gmx-random-matching-test gives the bound $2n/p$. By the formula, the Tutte test gives $0$ exactly when the Edmonds test gives $0$, so the bound $n/p$ holds for both.
 
