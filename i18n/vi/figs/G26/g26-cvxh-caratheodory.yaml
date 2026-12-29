@@ -1,0 +1,6 @@
+# The labels of figs/G26/g26-cvxh-caratheodory.py in Vietnamese.
+'(a)~six corners': '(a)~sáu đỉnh'
+'(b)~three corners': '(b)~ba đỉnh'
+'(c)~two corners': '(c)~hai đỉnh'
+alt:
+  g26-cvxh-caratheodory: "Ba bản sao của một lục giác, có đánh dấu tâm. Bên trái: cả sáu đỉnh được đánh dấu. Ở giữa: tam giác có các đỉnh là đỉnh thứ hai, thứ tư và thứ sáu được tô bóng, và tâm nằm trong tam giác đó. Bên phải: đoạn thẳng từ đỉnh thứ nhất đến đỉnh thứ tư được vẽ đậm và đi qua tâm."
