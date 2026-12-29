@@ -613,6 +613,8 @@ symbols:
         meaning: 'the norm a\bar a of an element a of \mathbb{F}_{q^2}, as N(a)'
       - scope: G26/02-convex-bodies
         meaning: 'the normal cone of a convex body K at a point x, as N(K, x)'
+      - scope: G26/03-polytopes
+        meaning: 'the normal cone of a polytope P at a face F, the u with F in F(P, u), as N(P, F)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -4012,6 +4014,8 @@ symbols:
         meaning: 'the braid group with n strands, with the generators s_1, ..., s_{n - 1}'
       - scope: N15/01-holomorphic-functions
         meaning: 'the unit ball of \mathbb{C}^n'
+      - scope: G26/03-polytopes
+        meaning: the Birkhoff polytope of the doubly stochastic n x n matrices
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -4422,6 +4426,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: T2/10-dedekind-zeta
         meaning: the product of the absolute values of the coordinates of a point of R^n, with a complex coordinate squared, so that it extends the norm of K
+      - scope: G26/03-polytopes
+        meaning: 'the normal fan of a polytope P, the normal cones of its nonempty faces, as \mathcal{N}(P)'
   - latex: '\Phi(.)'
     meaning: the distribution function of the standard normal distribution
     concept: standard-normal-distribution
@@ -5459,6 +5465,8 @@ symbols:
         meaning: the group C_n(X) of the singular n-chains of a space, and the n-th group of a chain complex
       - scope: A9
         meaning: the centralizer of a subset K of a Lie algebra L
+      - scope: G26/03-polytopes
+        meaning: 'the least cone of the normal fan of P that contains u, as C_P(u)'
   - latex: '\mathrm{Gr}(., .)'
     meaning: the Grassmannian, the set of the k-dimensional subspaces of a vector space, as \mathrm{Gr}(k, V)
     concept: plucker-coordinates
@@ -6686,6 +6694,8 @@ symbols:
       - scope: N24/12-numerical-methods
         meaning: 'the interpolation that is linear on each interval of a mesh, as \Pi_m'
         concept: product-integration
+      - scope: G26/03-polytopes
+        meaning: 'the permutahedron, the convex hull of the n! permutations of (1, ..., n), as \Pi_n'
   - latex: '\hat{0}'
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
@@ -14651,6 +14661,8 @@ symbols:
     local:
       - scope: F14/08-coends-day-convolution
         meaning: 'the extension of a monoidal functor F on a category to its presheaves that keeps colimits'
+      - scope: G26/03-polytopes
+        meaning: 'the face of the polar polytope that belongs to a face F of P, as \widehat{F}'
   # A9 Lie Algebras, Chapter 5
   - latex: 'x_s'
     meaning: the semisimple part of an element x of a semisimple Lie algebra
@@ -21457,6 +21469,10 @@ symbols:
   - latex: 'K^\circ'
     meaning: 'the polar body of a convex body K that is symmetric about 0, the y with the scalar product at most 1 on K'
     volume: G16
+  - latex: 'P^\circ'
+    meaning: 'the polar polytope of a polytope P with 0 in its interior, the y with <x, y> <= 1 on P'
+    concept: polar-polytope
+    volume: G26
   # F8 Model Theory, Chapter 12
   - latex: 'R_\varphi(.)'
     meaning: 'the rank of a formula \theta for \varphi, the largest height of a φ-tree for \theta'

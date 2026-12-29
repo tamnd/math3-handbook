@@ -8,7 +8,8 @@ lean_lib: G26
 chapters:
   - 01-helly
   - 02-convex-bodies
+  - 03-polytopes
 source: content/G26-convex-geometry/volume.yaml
-source_hash: "f01e9393"
+source_hash: "70017d52"
 translator: agent
 reviewed_by: ""

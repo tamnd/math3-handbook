@@ -14591,3 +14591,115 @@
   home: G26/02-convex-bodies/08-cbod-width
   prerequisites: [minkowski-sum]
   mathlib: none
+
+# G26 Convex Geometry, Chapter 3: Polytopes and the Minkowski-Weyl theorem.
+- id: v-polytope
+  term:
+    en: V-polytope
+    vi: V-đa diện
+  forms:
+    en: [V-polytopes]
+    vi: [các V-đa diện]
+  home: G26/03-polytopes/02-pltp-elimination
+  prerequisites: [convex-hull, polytope]
+- id: h-polytope
+  term:
+    en: H-polytope
+    vi: H-đa diện
+  forms:
+    en: [H-polytopes]
+    vi: [các H-đa diện]
+  home: G26/03-polytopes/02-pltp-elimination
+  prerequisites: [linear-inequality, polyhedron-convex]
+- id: fourier-motzkin-elimination
+  term:
+    en: Fourier-Motzkin elimination
+    vi: phép khử Fourier-Motzkin
+  forms:
+    en: [Fourier-Motzkin eliminations]
+    vi: [các phép khử Fourier-Motzkin]
+  home: G26/03-polytopes/02-pltp-elimination
+  prerequisites: [linear-inequality, h-polytope]
+- id: polyhedral-cone
+  term:
+    en: polyhedral cone
+    vi: nón đa diện
+  forms:
+    en: [polyhedral cones]
+    vi: [các nón đa diện]
+  home: G26/03-polytopes/03-pltp-main
+  prerequisites: [convex-cone, dual-cone, h-polytope]
+  mathlib: PointedCone.DualFG
+- id: polar-polytope
+  term:
+    en: polar polytope
+    vi: đa diện cực
+  forms:
+    en: [polar polytopes]
+    vi: [các đa diện cực]
+  home: G26/03-polytopes/05-pltp-polar
+  prerequisites: [polytope, polar-set]
+- id: simple-polytope
+  term:
+    en: simple polytope
+    vi: đa diện đơn
+  forms:
+    en: [simple polytopes]
+    vi: [các đa diện đơn]
+  home: G26/03-polytopes/05-pltp-polar
+  prerequisites: [polytope, facet]
+- id: simplicial-polytope
+  term:
+    en: simplicial polytope
+    vi: đa diện đơn hình
+  forms:
+    en: [simplicial polytopes]
+    vi: [các đa diện đơn hình]
+  home: G26/03-polytopes/05-pltp-polar
+  prerequisites: [polytope, facet]
+- id: normal-fan
+  term:
+    en: normal fan of a polytope
+    vi: quạt pháp tuyến của đa diện
+  forms:
+    en: [normal fan, normal fans]
+    vi: [quạt pháp tuyến, các quạt pháp tuyến]
+  home: G26/03-polytopes/06-pltp-fans
+  prerequisites: [normal-cone, face-of-polyhedron, polyhedral-cone]
+- id: strongly-isomorphic-polytopes
+  term:
+    en: strongly isomorphic polytopes
+    vi: các đa diện đẳng cấu mạnh
+  forms:
+    en: [strongly isomorphic polytope]
+    vi: [đa diện đẳng cấu mạnh]
+  home: G26/03-polytopes/06-pltp-fans
+  prerequisites: [normal-fan]
+- id: zonotope
+  term:
+    en: zonotope
+    vi: zonotope
+  forms:
+    en: [zonotopes]
+    vi: [các zonotope]
+  home: G26/03-polytopes/08-pltp-examples
+  prerequisites: [polytope, minkowski-weyl-theorem]
+- id: permutahedron
+  term:
+    en: permutahedron
+    vi: đa diện hoán vị
+  forms:
+    en: [permutahedra]
+    vi: [các đa diện hoán vị]
+  home: G26/03-polytopes/08-pltp-examples
+  prerequisites: [zonotope, permutation]
+- id: birkhoff-polytope
+  term:
+    en: Birkhoff polytope
+    vi: đa diện Birkhoff
+  forms:
+    en: [Birkhoff polytopes]
+    vi: [các đa diện Birkhoff]
+  home: G26/03-polytopes/08-pltp-examples
+  prerequisites: [doubly-stochastic-matrix, permutation-matrix, polytope]
+  mathlib: doublyStochastic
