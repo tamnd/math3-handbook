@@ -5,7 +5,7 @@ title: The proof
 We keep the pointed $n$-connected type $(X, x_0)$ with $n \ge 0$, the codes of @lem:freu-codes, the section $e$ and the paths $H_1$ and $\beta_{x_1}$ of @sec:freu-codes. @fig:freu-proof shows the results of earlier chapters that the proof uses.
 
 ::: figure fig:freu-proof {fig=f11-freu-proof width=0.8}
-The results that feed the proof. Chapter 6 gives the suspension and paths over in a family of functions, Chapter 7 gives truncations and connected maps, and Chapter 4 gives univalence. The wedge connectivity lemma and the codes combine them, and the theorem follows.
+The results that feed the proof. Chapter 6 gives the suspension and paths over in a family of functions, Chapter 7 gives truncations and connected maps, and Chapter 4 gives univalence. The wedge connectivity lemma and the codes combine them, and the theorem follows. The arrows show the main uses only: the codes and the last step use truncations too.
 :::
 
 ::: theorem thm:freu-freudenthal (Freudenthal suspension theorem) {lean="none: Lean has no higher inductive types, and univalence is false in Lean, so suspensions and connected maps of types have no counterpart there"}
@@ -44,7 +44,7 @@ The axioms are those of @lem:freu-codes, and Step 2 uses univalence for $\mathca
 
 The family $\mathrm{Code}$ over all of $\Sigma X$ is needed in Step 1 only. A path $q : \mathrm{N} = \mathrm{S}$ need not be a meridian, so the center at $q$ must come from transport along $q$ itself. Step 3 needs only the values $c(m_{x_1})$: once an element $\lvert (x_1, r) \rvert$ is given, path induction moves $q$ to a meridian.
 
-The hypothesis $n \ge 0$ enters twice: in @thm:freu-wedge-connectivity, and in Step 3 of the proof of @lem:freu-codes. For $n = -1$ the claim would be that $\sigma$ is $(-2)$-connected, which holds for every map.
+The proof needs the hypothesis $n \ge 0$ in Step 3 of the proof of @lem:freu-codes. The statement of @thm:freu-wedge-connectivity asks for it too, but its proof also works for $n = -1$. For $n = -1$ the claim would be that $\sigma$ is $(-2)$-connected, which holds for every map.
 
 ::: check chk:freu-proof
 

@@ -47,9 +47,9 @@ def crosses(p, q, r, s):
 for e, f in itertools.combinations(EDGES, 2):
     assert not crosses(*SEGS[e], *SEGS[f]), (e, f)
 
-ALT = ("Six boxes joined by arrows. Top row: Chapter 7 (truncations, connected maps), Chapter 6 (suspension, paths "
-       "over), Chapter 4 (univalence). Middle row: wedge connectivity, with an arrow from Chapter 7; the codes, with "
-       "arrows from Chapter 6, Chapter 4 and wedge connectivity. Bottom: the Freudenthal suspension theorem, with "
+ALT = ("Six boxes joined by arrows. Top row: Chapter 7 (connectivity), Chapter 6 (suspension), Chapter 4 (univalence). "
+       "Middle row: wedge connectivity (a map on two axes), with an arrow from Chapter 7; the codes (a family over "
+       "the poles), with arrows from Chapter 6, Chapter 4 and wedge connectivity. Bottom: the Freudenthal suspension theorem, with "
        "arrows from the codes and from wedge connectivity.")
 
 

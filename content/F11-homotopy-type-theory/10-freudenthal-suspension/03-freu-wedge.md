@@ -2,7 +2,7 @@
 title: Wedge connectivity
 ---
 
-The codes of @sec:freu-codes need a map of two variables $x_1, x_2 : X$ that is known only on two axes: where $x_2$ is the base point, and where $x_1$ is the base point. The two axes meet at $(x_0, x_0)$ and form the wedge of $X$ with itself (@fig:freu-wedge). This section shows that such a map extends to all of $X \times X$ when its values are truncated enough.
+The codes of @sec:freu-codes need a map of two variables $x_1, x_2 : X$. This map is known only on two axes: where $x_2$ is the base point, and where $x_1$ is the base point. The two axes meet at $(x_0, x_0)$ and form the wedge of $X$ with itself (@fig:freu-wedge). This section shows that such a map extends to all of $X \times X$ when its values are truncated enough.
 
 ::: figure fig:freu-wedge {fig=f11-freu-wedge width=0.55}
 The product $A \times B$ as a square. The section $f$ is given on the bottom side $A \times \{b_0\}$ and the section $g$ on the left side $\{a_0\} \times B$. The path $p$ joins them at the corner. The section $h$ fills the square.

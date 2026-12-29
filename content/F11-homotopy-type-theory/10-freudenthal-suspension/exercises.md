@@ -41,7 +41,7 @@ Let $(X, x_0)$ be pointed and $n$-connected, with $n \ge 0$. Prove from @thm:fre
 ::: exercise exr:freu-false-bound {level=2}
 Let $h : A \to B \to Y$ be a map of two variables, $\gamma : a = a'$ and $\delta : b = b'$. Prove the square law
 $$ \mathrm{ap}_{h(-, b)}(\gamma) \bullet \mathrm{ap}_{h(a', -)}(\delta) = \mathrm{ap}_{h(a, -)}(\delta) \bullet \mathrm{ap}_{h(-, b')}(\gamma) . $$
-Then let $Y := W_{\mathbf{2}}$ be the figure eight with the loops $\ell_0$ and $\ell_1$ of @thm:scir-bouquet, and let $f := \mathrm{rec}_{S^1}(\mathrm{pt}, \ell_0)$ and $g := \mathrm{rec}_{S^1}(\mathrm{pt}, \ell_1)$, as in @ex:freu-commuting-square. Prove that no $h$, $H_1$, $H_2$ with a path at the corner exist. Conclude that @thm:freu-wedge-connectivity is false with $n + m + 1$ in place of $n + m$.
+Then let $Y := W_{\mathbf{2}}$ be the figure eight with the loops $\ell_0$ and $\ell_1$ of @thm:scir-bouquet, and let $f := \mathrm{rec}_{S^1}(\mathrm{pt}, \ell_0)$ and $g := \mathrm{rec}_{S^1}(\mathrm{pt}, \ell_1)$, as in @ex:freu-commuting-square. Take $\mathrm{refl}$ as the path $p : f(\mathrm{base}) = g(\mathrm{base})$ of the theorem. Prove that there are no $h$, $H_1$, $H_2$ with a path $H_1(\mathrm{base})^{-1} \bullet H_2(\mathrm{base}) = \mathrm{refl}$. Conclude that @thm:freu-wedge-connectivity is false with $n + m + 1$ in place of $n + m$.
 :::
 
 ::: exercise exr:freu-not-injective {level=2}

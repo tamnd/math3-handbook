@@ -2,10 +2,10 @@
 title: "The Freudenthal suspension theorem"
 ---
 
-The suspension of a pointed type $X$ has a loop for each point of $X$: go up the meridian of the point and come back down the meridian of the base point. The theorem of Freudenthal says that this map $X \to \Omega \Sigma X$ is close to an equivalence when $X$ is highly connected. If $X$ is $n$-connected, the map is $2n$-connected, so it keeps the homotopy groups up to about twice the connectivity. For the spheres this gives $\pi_k(S^n) \cong \pi_{k+1}(S^{n+1})$ for $k \le 2n - 2$, and so $\pi_n(S^n) \cong \mathbb{Z}$ for every $n \ge 1$. @fig:freu-table shows the pattern in the known groups that the theorem explains.
+The suspension of a pointed type $X$ has a loop for each point of $X$. The loop starts at the north pole, goes down the meridian of the point, and comes back up the meridian of the base point. The theorem of Freudenthal says that this map $X \to \Omega \Sigma X$ is close to an equivalence when $X$ is highly connected. If $X$ is $n$-connected, the map is $2n$-connected, so it keeps the homotopy groups up to about twice the connectivity. For the spheres this gives $\pi_k(S^n) \cong \pi_{k+1}(S^{n+1})$ for $k \le 2n - 2$, and so $\pi_n(S^n) \cong \mathbb{Z}$ for every $n \ge 1$. @fig:freu-table shows the pattern in the known groups that the theorem explains.
 
 ::: figure fig:freu-table {fig=f11-freu-table width=0.85}
-The groups $\pi_k(S^n)$ for $1 \le k \le 8$ and $1 \le n \le 6$. Below the diagonal $k = n$ all groups are $0$. Each diagonal stripe holds one stem $k - n$. The shaded places satisfy $k \le 2n - 2$, and there the group is equal to the next group down the stripe, when the table has it.
+The groups $\pi_k(S^n)$ for $1 \le k \le 8$ and $1 \le n \le 6$. Below the diagonal $k = n$ all groups are $0$. Each diagonal stripe holds one stem $k - n$. The shaded places satisfy $k \le 2n - 2$, and there the group is isomorphic to the next group down the stripe, when the table has it.
 :::
 
 ## Goals

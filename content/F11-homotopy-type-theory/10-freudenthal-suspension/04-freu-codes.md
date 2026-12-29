@@ -26,7 +26,7 @@ The level $2n$ of the codes is the largest level for which the theorem builds $e
 
 ## The family of codes
 
-Put $R(z) := (\mathrm{N} = z) \to \mathcal{U}_i$ for $z : \Sigma X$, a type in $\mathcal{U}_{i+1}$. For a path $p$ in $\Sigma X$ let $L_p$ be the equivalence of part 1 of @lem:hits-over-functions, for the family $z \mapsto (\mathrm{N} = z)$ and the type $Y := \mathcal{U}_i$, in the universe $\mathcal{U}_{i+1}$. Over $p := m_{x_1}$ it gives
+Put $R(z) := (\mathrm{N} = z) \to \mathcal{U}_i$ for $z : \Sigma X$, a type in $\mathcal{U}_{i+1}$. For a path $p$ in $\Sigma X$ let $L_p$ be the equivalence of part 1 of @lem:hits-over-functions. We take it for the family $z \mapsto (\mathrm{N} = z)$ and the type $Y := \mathcal{U}_i$, in the universe $\mathcal{U}_{i+1}$. Over $p := m_{x_1}$ it gives
 $$ L_{m_{x_1}} : \big(\mathrm{Code}_{\mathrm{N}} =^R_{m_{x_1}} \mathrm{Code}_{\mathrm{S}}\big) \simeq \textstyle\prod_{u : \mathrm{N} = \mathrm{N}} \mathrm{Code}_{\mathrm{N}}(u) = \mathrm{Code}_{\mathrm{S}}(u \bullet m_{x_1}) , $$
 since $\mathrm{transport}^{z \mapsto \mathrm{N} = z}(m_{x_1}, u) \equiv u \bullet m_{x_1}$ by part 2 of @thm:pths-transport-paths.
 
