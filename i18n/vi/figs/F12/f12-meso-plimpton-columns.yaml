@@ -1,0 +1,6 @@
+# The labels of figs/F12/f12-meso-plimpton-columns.py in Vietnamese.
+'II': 'II'
+'III': 'III'
+'IV': 'IV'
+alt:
+  f12-meso-plimpton-columns: "Một hình vẽ tấm đất sét như một bảng bốn cột, có tiêu đề từ I đến IV, và mười lăm hàng. Cột I chứa các vị trí của bình phương của tỉ số d trên l, sau một vị trí đầu tiên 1 đã bị hư hại; cột II chứa cạnh ngắn b; cột III chứa đường chéo d; cột IV chứa số thứ tự của các hàng từ 1 đến 15. Hàng 1 ghi 59 00 15, 1 59, 2 49, 1. Hàng 11 ghi 33 45, 45, 1 15, 11. Tám ô được tô màu: cột I của các hàng 2, 8 và 13, cột II của các hàng 9 và 13, cột III của hàng 2, và các cột II và III của hàng 15. Một đường răng cưa nét đứt ở bên trái đánh dấu chỗ vỡ."

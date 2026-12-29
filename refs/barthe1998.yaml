@@ -10,4 +10,4 @@ pages: 335-361
 doi: 10.1007/s002220050267
 arxiv: "math/9705210"
 open: true
-note: Proves a reverse form of the Brascamp-Lieb inequality with the measure preserving maps of Brenier, and gets the Brascamp-Lieb inequality in the same way; the inequality of Prékopa and Leindler is a case of the reverse form.
+note: Proves a reverse form of the Brascamp-Lieb inequality with the measure preserving maps of Brenier, and gets the Brascamp-Lieb inequality in the same way; the inequality of Prékopa and Leindler is a case of the reverse form. Theorem 5 is the geometric form with unit vectors, and Proposition 10 gives the cases of equality for the volume ratio.
