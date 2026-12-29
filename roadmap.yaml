@@ -373,7 +373,7 @@ volumes:
     budget: 450
     prerequisites: [A5, N5, G2]
     msc: ["01A"]
-    status: planned
+    status: writing
   - code: F13
     title: Proof Theory
     slug: proof-theory
@@ -625,7 +625,7 @@ volumes:
     budget: 400
     prerequisites: [A4, F2, G1]
     msc: ["06B", "06D", "06E", "06F", "08A", "08B"]
-    status: planned
+    status: writing
   - code: A15
     title: Finite Group Theory
     slug: finite-group-theory
@@ -2175,7 +2175,7 @@ volumes:
     slug: stochastic-calculus
     shelf: P
     level: graduate
-    budget: 450
+    budget: 415
     prerequisites: [P4, N7]
     msc: ["60H", "60J"]
     status: writing

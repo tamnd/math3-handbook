@@ -1,0 +1,13 @@
+key: attouchbolteredontsoubeyran2010
+type: article
+authors: [Hedy Attouch, Jérôme Bolte, Patrick Redont, Antoine Soubeyran]
+title: "Proximal alternating minimization and projection methods for nonconvex problems: an approach based on the Kurdyka-Łojasiewicz inequality"
+journal: Mathematics of Operations Research
+volume: 35
+number: 2
+year: 2010
+pages: 438-457
+doi: 10.1287/moor.1100.0449
+arxiv: "0801.1780"
+open: true
+note: Studies alternating proximal methods for nonconvex problems under the Kurdyka-Łojasiewicz property, and states that semialgebraic functions have this property.

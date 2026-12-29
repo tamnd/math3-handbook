@@ -1,0 +1,12 @@
+key: baillon1978
+type: article
+authors: [J.-B. Baillon]
+title: "Un exemple concernant le comportement asymptotique de la solution du problème du/dt + ∂φ(u) ∋ 0"
+journal: Journal of Functional Analysis
+volume: 28
+number: 3
+year: 1978
+pages: 369-376
+doi: 10.1016/0022-1236(78)90093-9
+open: false
+note: Cited after the accounts of Bačák 2013 and of Peypouquet and Sorin 2009. It gives a convex function on the space ℓ² with minimizers, for which the trajectories converge weakly but not strongly. The paper itself was not opened.
