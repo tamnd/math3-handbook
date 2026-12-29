@@ -84,5 +84,5 @@ def d_step(a):
     a.label((0, 0, -2), "(u, -s(u))", pos="below", gap=4)
     a.point((0, 0, 2), r=1.3, hollow=True)
     a.label((0, 0, 2), "(u, s(u))", pos="above", gap=4)
-    a.label((0.8, 2.0, 0.0), "f", pos="right", gap=4)
+    a.label((-0.1, 2.0, 0.0), "f", pos="below", gap=3)
     a.label((0.0, 0.9, -0.9), "W", pos="center")

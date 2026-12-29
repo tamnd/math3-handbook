@@ -87,12 +87,13 @@ Let $d \ge 3$. If $n < 2d$, part (1) of @lem:lpcx-recursion gives $\Delta(d, n) 
 $$ \Delta(d, n) \le \Delta(d - 1, n - 1) + \frac{2}{d} (m - d)^{\log_2 d} + 2 . $$ {#eq:lpcx-todd-step}
 For $d = 3$ use $\Delta(2, n - 1) = m$ and $(m - 3)^{\log_2 3} < m^{\log_2 3}$. The right side is less than $m + 2 + \frac23 m^{\log_2 3}$, which is at most $m^{\log_2 3}$ if $m + 2 \le \frac13 m^{\log_2 3}$. This holds for $m = 10$, since $10^{\log_2 3} = 38.46 \ge 36$, and for $m \ge 10$ the derivative $\frac13 \log_2 3 \cdot m^{\log_2(3/2)}$ of the right side exceeds $1$. For $d \ge 4$ use $\Delta(d - 1, n - 1) \le m^{\log_2(d - 1)}$. Divide @eq:lpcx-todd-step by $m^{\log_2 d}$, and use $m^{\log_2((d - 1)/d)} = (1 - \frac1d)^{\log_2 m}$ and $m^{\log_2 d} = d^{\log_2 m}$. For $m \ge 8$ we have $\log_2 m \ge 3$, so the quotient is at most
 $$ \Bigl( 1 - \frac1d \Bigr)^3 + \frac2d + \frac{2}{d^3} = 1 - \frac1d + \frac{3}{d^2} + \frac{1}{d^3} , $$
-which is at most $1$ when $d^2 \ge 3d + 1$, that is, for $d \ge 4$. The cases left are $d = 3$ with $6 \le n \le 12$ and $4 \le d \le m \le 7$. A diameter is an integer, so we may replace each $\Delta$ on the right of part (2) by the integer part of its bound. `TestTodd` computes these right sides, and each is below the bound:
+which is at most $1$ when $d^2 \ge 3d + 1$, that is, for $d \ge 4$. The cases left are $d = 3$ with $6 \le n \le 12$ and $4 \le d \le m \le 7$. A diameter is an integer. So we may replace each $\Delta$ on the right of part (2) by the integer part of its bound, and we call the new right side $\rho$. `TestTodd` computes $\rho$, and each value is below the bound:
 
-| $d$ | $n$ | right side of part (2) | $(n - d)^{\log_2 d}$ |
+| $d$ | $n$ | $\rho$ | $(n - d)^{\log_2 d}$ |
 | --- | --- | --- | --- |
-| $3$ | $6, \dots, 12$ | $5, 6, 9, 10, 15, 16, 21$ | $5.70, 9, 12.82, 17.11, 21.85, 27, 32.54$ |
-| $4$ | $8, \dots, 11$ | $11, 14, 21, 25$ | $16, 25, 36, 49$ |
+| $3$ | $6, 7, 8, 9$ | $5, 6, 9, 10$ | $5.70, 9, 12.82, 17.11$ |
+| $3$ | $10, 11, 12$ | $15, 16, 21$ | $21.85, 27, 32.54$ |
+| $4$ | $8, 9, 10, 11$ | $11, 14, 21, 25$ | $16, 25, 36, 49$ |
 | $5$ | $10, 11, 12$ | $27, 38, 53$ | $41.97, 64.09, 91.68$ |
 | $6$ | $12, 13$ | $66, 93$ | $102.68, 152.95$ |
 | $7$ | $14$ | $154$ | $235.77$ |

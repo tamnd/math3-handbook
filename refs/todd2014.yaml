@@ -10,4 +10,4 @@ pages: 1944-1947
 doi: 10.1137/140962310
 arxiv: "1402.3579"
 open: true
-note: Improves the bound of Kalai and Kleitman to (n - d) to the power log_2 d for d at least 1.
+note: Improves the bound of Kalai and Kleitman to (n - d) to the power log_2 d for 1 ≤ d ≤ n.

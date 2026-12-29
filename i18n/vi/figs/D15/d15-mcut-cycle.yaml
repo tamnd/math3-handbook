@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-mcut-cycle.py in Vietnamese.
+alt:
+  d15-mcut-cycle: "Mười lăm hình lục giác nhỏ xếp thành ba hàng, mỗi hàng năm hình. Mỗi hình là chu trình trên sáu đỉnh, và trong mỗi hình, hai trong sáu cạnh được vẽ dày và có màu; mười lăm hình lục giác cho thấy mười lăm cách chọn hai cạnh. Hai cạnh có màu cắt hình lục giác thành hai đường đi: các đỉnh của một đường đi là các chấm đặc và các đỉnh của đường đi kia là các chấm rỗng."

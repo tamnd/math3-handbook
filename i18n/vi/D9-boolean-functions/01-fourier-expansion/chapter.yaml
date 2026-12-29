@@ -1,9 +1,9 @@
 title: "Khai triển Fourier trên hình lập phương Boole"
-budget: 31
+budget: 30
 concepts: [boolean-cube, character-of-cube, fourier-expansion-cube, fourier-weight, convolution-on-cube, random-restriction, dictator-function, bent-function, uncertainty-principle-cube]
 figures: [d9-wcub-majority, d9-wcub-characters, d9-wcub-spectrum, d9-wcub-restriction, d9-wcub-weights, d9-wcub-butterfly, d9-wcub-annihilator]
 sources: [odonnell2014, garbansteif2014, walsh1923, rothaus1976, donohostark1989, cooley1965, mathlib2026]
 source: content/D9-boolean-functions/01-fourier-expansion/chapter.yaml
-source_hash: "8bd184c5"
+source_hash: "5cdf30f6"
 translator: agent
 reviewed_by: ""

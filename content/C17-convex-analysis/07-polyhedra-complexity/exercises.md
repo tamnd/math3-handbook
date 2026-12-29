@@ -48,8 +48,10 @@ Let $l \le u$ in $\mathbb{R}^n$, and let $P = \{ x : l \le x \le u \}$ with the 
 :::
 
 ::: exercise exr:lpcx-farkas-infeasible {level=2}
-1. In $\mathbb{R}^1$, take the one row $0 \cdot x \le -1$ and $c = 1$. Show that $c x \le \delta$ holds for each solution of the system for every $\delta$, but that no $y \ge 0$ has $0 \cdot y = c$. So @thm:lpcx-affine-farkas needs its hypothesis.
-2. Let $A x \le b$ have no solution. Show that the right side of @thm:lpcx-affine-farkas holds for $(c, \delta)$ exactly when $c = A^{\mathsf T} y$ for some $y \ge 0$.
+Let $A x \le b$ have no solution. Then $c^{\mathsf T} x \le \delta$ holds on its solutions for all $c$ and $\delta$.
+
+1. Show that some $y \ge 0$ has $A^{\mathsf T} y = c$ and $b^{\mathsf T} y \le \delta$ exactly when $c = A^{\mathsf T} y$ for some $y \ge 0$. For which $c$ does the equivalence of @thm:lpcx-affine-farkas hold?
+2. Give a system in $\mathbb{R}^2$ without a solution for which the equivalence holds for all $c$ and $\delta$.
 :::
 
 ::: exercise exr:lpcx-strict-pair {level=2}
@@ -57,7 +59,7 @@ Take $\min \, -x_1 - x_2$ with $x_1 + x_2 + w = 1$ and $x_1, x_2, w \ge 0$.
 
 1. Find the optimal vertices, the optimal $y$ of the dual and its slack $s$.
 2. Show that no optimal vertex is part of a strictly complementary pair, but that the midpoint of the two optimal vertices is.
-3. For a program in standard form whose dual is feasible as well, show that an optimal $x$ is part of a strictly complementary pair if and only if $x_j > 0$ for each $j \in B$.
+3. Take a program in standard form such that it and its dual are feasible. Show that an optimal $x$ is part of a strictly complementary pair if and only if $x_j > 0$ for each $j \in B$.
 :::
 
 ::: exercise exr:lpcx-small-delta {level=2}

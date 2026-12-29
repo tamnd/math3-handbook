@@ -8272,10 +8272,10 @@
 - id: spindle-polytope
   term:
     en: spindle
-    vi: đa diện hình thoi
+    vi: đa diện con thoi
   forms:
     en: [spindles]
-    vi: [các đa diện hình thoi]
+    vi: [các đa diện con thoi]
   home: C17/07-polyhedra-complexity/07-lpcx-spindles
   prerequisites: [polytope, facet, hirsch-conjecture]
   mathlib: none

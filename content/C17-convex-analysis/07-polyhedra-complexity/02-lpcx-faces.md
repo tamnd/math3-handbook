@@ -42,13 +42,13 @@ By (5), the vertices are the extreme points of @prop:cvxs-extreme-active. A row 
 Let $P = \{ x \in \mathbb{R}^n : A x \le b \}$ have dimension $n$.
 
 1. If the system is irredundant, then each $a_i$ is nonzero, each $F_{\{ i \}}$ is a facet, each facet is $F_{\{ i \}}$ for exactly one $i$, and some $x \in P$ has $I(x) = \{ i \}$. So $P$ has exactly $m$ facets, and each system for $P$ has at least as many rows as $P$ has facets.
-2. If for each $i$ some $x \in P$ has $I(x) = \{ i \}$, then the system is irredundant.
+2. If each $a_i$ is nonzero and for each $i$ some $x \in P$ has $I(x) = \{ i \}$, then the system is irredundant.
 :::
 
 ::: proof
 (1) A zero row with $b_i \ge 0$ is redundant, and one with $b_i < 0$ makes $P$ empty. So $a_i \ne 0$. Since row $i$ is not redundant, some $y$ satisfies the rows $j \ne i$ and has $a_i^{\mathsf T} y > b_i$. Since $\dim P = n$, part (3) of @prop:lpcx-faces gives a point $z \in P$ with $A z < b$. On the segment from $z$ to $y$, the point $x$ with $a_i^{\mathsf T} x = b_i$ has $a_j^{\mathsf T} x < b_j$ for $j \ne i$. So $I(x) = \{ i \}$, and by (2) and (3) of @prop:lpcx-faces, $I(F_{\{ i \}}) = \{ i \}$ and $\dim F_{\{ i \}} = n - 1$. Let $F$ be a facet. Then $\operatorname{rank} A_{I(F)} = 1$, so $I(F)$ holds some $i$, and $F \subseteq F_{\{ i \}}$. If $j \in I(F)$ with $j \ne i$, then $a_j = \lambda a_i$ with $\lambda \ne 0$ and $b_j = \lambda b_i$. For $\lambda > 0$ row $j$ is redundant, and for $\lambda < 0$ the set $P$ lies in a hyperplane. So $I(F) = \{ i \}$ and $F = F_{\{ i \}}$. The point $x$ with $I(x) = \{ i \}$ lies in $F_{\{ i \}}$ and in no $F_{\{ j \}}$ with $j \ne i$, so the facets $F_{\{ i \}}$ are distinct. Each system for $P$ becomes irredundant by deleting rows, and then it has exactly as many rows as $P$ has facets.
 
-(2) Let $I(x) = \{ i \}$. For small $t > 0$ the point $x + t a_i$ satisfies the rows $j \ne i$ and violates row $i$. So deleting row $i$ changes $P$.
+(2) Let $I(x) = \{ i \}$. For small $t > 0$ the point $x + t a_i$ satisfies the rows $j \ne i$ and violates row $i$, since $a_i^{\mathsf T} a_i > 0$. So deleting row $i$ changes $P$.
 :::
 
 We write $F_i$ for $F_{\{ i \}}$. A facet $F_i$ is itself a polyhedron of dimension $n - 1$ in the hyperplane $a_i^{\mathsf T} x = b_i$, given by the other $m - 1$ rows. So by (1) it has at most $m - 1$ facets.
@@ -80,7 +80,7 @@ Let the program $\min c^{\mathsf T} x$, $A x = b$, $x \ge 0$ and its dual both h
 :::
 
 ::: proof
-By @thm:lpsx-duality both programs have optimal solutions with a common value $\mu$. The optimal set is $X = \{ x : A x = b, \ x \ge 0, \ c^{\mathsf T} x \le \mu \}$, since $c^{\mathsf T} x \ge \mu$ for every feasible $x$. Fix $j$, and assume that $x_j \le 0$ for all $x \in X$. Write $X$ with the rows $A x \le b$, $-A x \le -b$, $-x \le 0$ and $c^{\mathsf T} x \le \mu$. By @thm:lpcx-affine-farkas there are $u, v, w \ge 0$ and $\tau \ge 0$ with $A^{\mathsf T}(u - v) - w + \tau c = e_j$ and $b^{\mathsf T}(u - v) + \tau \mu \le 0$. Put $z = v - u$. Then
+We may delete dependent equations of $A x = b$. This changes neither the feasible points nor the slacks and values of the dual, so it is no loss. By @thm:lpsx-duality both programs have optimal solutions with a common value $\mu$. The optimal set is $X = \{ x : A x = b, \ x \ge 0, \ c^{\mathsf T} x \le \mu \}$, since $c^{\mathsf T} x \ge \mu$ for every feasible $x$. Fix $j$, and assume that $x_j \le 0$ for all $x \in X$. Write $X$ with the rows $A x \le b$, $-A x \le -b$, $-x \le 0$ and $c^{\mathsf T} x \le \mu$. By @thm:lpcx-affine-farkas there are $u, v, w \ge 0$ and $\tau \ge 0$ with $A^{\mathsf T}(u - v) - w + \tau c = e_j$ and $b^{\mathsf T}(u - v) + \tau \mu \le 0$. Put $z = v - u$. Then
 $$ \tau c - A^{\mathsf T} z = e_j + w \ge e_j , \qquad b^{\mathsf T} z \ge \tau \mu . $$
 If $\tau > 0$, then $y = z/\tau$ has the slack $c - A^{\mathsf T} y \ge e_j/\tau$ and $b^{\mathsf T} y \ge \mu$. If $\tau = 0$, take an optimal $y^*$ and put $y = y^* + z$. Its slack is $s^* - A^{\mathsf T} z \ge e_j$, and $b^{\mathsf T} y \ge \mu$. In both cases $y$ is feasible with value at least $\mu$, so it is optimal by @prop:lpsx-weak-duality, and $s_j > 0$.
 

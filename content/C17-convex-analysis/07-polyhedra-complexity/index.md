@@ -2,7 +2,7 @@
 title: "Polyhedra and the complexity of linear programming"
 ---
 
-A [[linear-program|linear program]] with $m$ inequalities in $n$ unknowns has a polyhedron as its feasible set. The [[simplex-method|simplex method]] walks along its edges (@fig:lpcx-cube), and with Dantzig's rule it visits all $2^n$ vertices of the cube of Klee and Minty. This chapter asks two questions about this picture. Can a linear program be solved in time that is polynomial in the size of its data? How many edges does a walk between two vertices need? The answer to the first question is yes: the ellipsoid method of Khachiyan does it. For the second question, we prove the bound $(n - d)^{\log_2 d}$ of Kalai, Kleitman and Todd, and we construct the polytope of Santos, which breaks the bound $n - d$ that Hirsch proposed in 1957.
+A [[linear-program|linear program]] with $m$ inequalities in $n$ unknowns has a polyhedron as its feasible set. The [[simplex-method|simplex method]] walks along its edges (@fig:lpcx-cube), and with Dantzig's rule it visits all $2^n$ vertices of the cube of Klee and Minty. This chapter asks two questions about this picture. Can a linear program be solved in time that is polynomial in the size of its data? How many edges does a walk between two vertices need? The answer to the first question is yes: the ellipsoid method of Khachiyan does it. For the second question, we prove the bound $(n - d)^{\log_2 d}$ of Kalai, Kleitman and Todd. We also construct the polytope of Santos, which breaks the bound $n - d$ that Hirsch proposed in 1957.
 
 ::: figure fig:lpcx-cube {fig=c17-lpcx-cube width=0.55}
 The cube $[0, 1]^3$ with $6$ facets. The thick walk $0, e_1, e_1 + e_2, \mathbf{1}$ has $3$ edges, and no shorter walk from $0$ to $\mathbf{1}$ exists, since each edge changes one coordinate.
@@ -19,7 +19,7 @@ After this chapter you can:
 - bound the sizes of the numbers in the vertices of a rational system;
 - run the ellipsoid method, and prove that it decides feasibility in $O(n^2 L)$ steps;
 - prove the bound $(n - d)^{\log_2 d}$ for the diameter of a polyhedron;
-- build a spindle from a spindle with one more facet, and use this to break Hirsch's bound.
+- build from a spindle a longer one, with one more dimension and one more facet, and use this to break Hirsch's bound.
 
 ## Prerequisites
 

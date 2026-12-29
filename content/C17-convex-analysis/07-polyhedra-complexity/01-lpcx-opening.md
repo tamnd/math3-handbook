@@ -10,7 +10,7 @@ Each edge changes one coordinate, and all $d$ coordinates must change. So each w
 
 The simplex method moves from a vertex to an adjacent vertex in each pivot. If the start vertex and the optimal vertex are $k$ edges apart, then each pivot rule needs at least $k$ pivots. So the largest distance between two vertices is a lower bound for the number of pivots of the best rule from the worst start. For the cube, $n = 2d$ facets in dimension $d$ give the distance $n - d$.
 
-The **Hirsch conjecture** states that each two vertices of a [[polytope]] of dimension $d$ with $n$ facets are joined by a walk of at most $n - d$ edges. Santos writes that Hirsch communicated it to Dantzig in 1957, that Hirsch had verified it for $n - d \le 4$, and that Dantzig put it in his book of 1963 [@santos2012, Section 1; @dantzig1963, p. 160].
+The **Hirsch conjecture** states that each two vertices of a [[polytope]] of dimension $d$ with $n$ facets are joined by a walk of at most $n - d$ edges. Santos writes that Hirsch communicated it to Dantzig in 1957 and had verified it for $n - d \le 4$. Dantzig put it in his book of 1963 [@santos2012, Section 1; @dantzig1963, p. 160].
 
 The original question did not separate bounded and unbounded [[polyhedron-convex|polyhedra]]. Klee and Walkup found an unbounded polyhedron of dimension $4$ with $8$ facets and two vertices at distance $5$ (@exr:lpcx-klee-walkup). Santos found a polytope that breaks the bound (@sec:lpcx-spindles). The bound $n - d$ holds in dimension $2$ (@thm:lpcx-diameter) and for the polytopes with vertices in $\{0, 1\}^d$ (@prop:lpcx-zero-one).
 

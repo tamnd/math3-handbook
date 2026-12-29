@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:lpcx-faces
-1. With the rows numbered $1$ to $4$: the square has $I = \emptyset$; the edges $x_1 = 0$, $x_2 = 0$, $x_1 = 1$, $x_2 = 1$ have $\{ 1 \}$, $\{ 2 \}$, $\{ 3 \}$, $\{ 4 \}$; the vertices $(0, 0)$, $(1, 0)$, $(0, 1)$, $(1, 1)$ have $\{ 1, 2 \}$, $\{ 2, 3 \}$, $\{ 1, 4 \}$, $\{ 3, 4 \}$.
+1. Number the rows $1$ to $4$. The square has $I = \emptyset$. The edges $x_1 = 0$, $x_2 = 0$, $x_1 = 1$, $x_2 = 1$ have $\{ 1 \}$, $\{ 2 \}$, $\{ 3 \}$, $\{ 4 \}$. The vertices $(0, 0)$, $(1, 0)$, $(0, 1)$, $(1, 1)$ have $\{ 1, 2 \}$, $\{ 2, 3 \}$, $\{ 1, 4 \}$, $\{ 3, 4 \}$.
 2. The minimum of $c^{\mathsf T} x$ on $P$ is attained only if $c_2 = 0$ and $c_1 \ge 0$. For $c = 0$ the face is $P$, and for $c = (t, 0)$ with $t > 0$ it is the line $x_1 = 0$. With the empty face these are all faces. $P$ has no vertex, since it contains lines.
 3. The vector $p = (2 - 3t, t, 1 + 2t)$ is $(2, 0, 1)$ for $t = 0$ and $(0, \frac23, \frac73)$ for $t = \frac23$, the two ends of the segment of optimal prices.
 :::
@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:lpcx-ellipsoid
 1. $E = E(1, 4)$, so $z = 1$ and $Q = 4$. Then $b = 4/\sqrt 4 = 2$, $z' = 1 - 1 = 0$ and $Q' = 1$. So $E' = [-1, 1]$, which is the half $\{ x \in E : x \le 1 \}$.
 2. For $n = 2$ the ratio is $\frac23 \sqrt{4/3} \approx 0.770$, below $e^{-1/6} \approx 0.846$. For $n = 3$ it is $\frac34 \cdot \frac98 = \frac{27}{32} \approx 0.844$, below $e^{-1/8} \approx 0.882$.
-3. The line has volume $0$. The proof stops because the set that it keeps in the ellipsoids has a positive volume, and the volumes go to $0$. Without $\varepsilon$ no ball lies in the solution set, so this argument gives no bound on the number of steps.
+3. The line has volume $0$. In the proof, the method must stop because the set in all the ellipsoids has a positive volume, and the volumes of the ellipsoids go to $0$. Without $\varepsilon$ no ball lies in the solution set, so this argument gives no bound on the number of steps.
 :::
 
 ::: answer chk:lpcx-diameter
@@ -72,7 +72,7 @@ title: Solutions
 :::
 
 ::: solution exr:lpcx-polygon
-1. Each edge is a facet and a segment, so it has two vertices. Each vertex $v$ lies in two edges at least, since its tight rows have rank $2$ and each row is an edge. Distinct edges at $v$ have distinct other ends. So $v$ has two neighbors at least. Suppose that $v$ has three neighbors $w_1, w_2, w_3$, and put $r_k = w_k - v$. No $r_k$ is a positive multiple of another, since two edges that share a segment are equal. If two of them are opposite, or if they lie in no closed half plane through $0$, then $v$ is inside a segment or a disc in $P$, and $v$ is not a vertex. Otherwise, after renaming, $r_3 = \alpha r_1 + \beta r_2$ with $\alpha, \beta > 0$. For small $\varepsilon > 0$ the point $v + \varepsilon r_3$ is the midpoint of $v + 2 \varepsilon \alpha r_1$ and $v + 2 \varepsilon \beta r_2$ in $P$. The edge $[v, w_3]$ is the set of minimizers of some $c$, so both points minimize $c$. But $v + 2 \varepsilon \alpha r_1$ is not on the line through $v$ and $w_3$. This is a contradiction, so each vertex has exactly two neighbors. The graph is connected by @lem:lpcx-connected, so it is a cycle, and it has $n$ edges, so it has $n$ nodes. On a cycle with $n$ nodes, two nodes $k$ steps apart along the cycle have the distance $\min(k, n - k)$, and the largest value is $\lfloor n/2 \rfloor$.
+1. Each edge is a facet and a segment, so it has two vertices. Each vertex $v$ lies in two edges at least, since its tight rows have rank $2$ and each row is an edge. Distinct edges at $v$ have distinct other ends. So $v$ has two neighbors at least. Suppose that $v$ has three neighbors $w_1, w_2, w_3$, and put $r_k = w_k - v$. No $r_k$ is a positive multiple of another, since two edges that share a segment are equal. If two of them are opposite, then $v$ is inside a segment in $P$. If they lie in no closed half plane through $0$, then $v$ is inside a disc in $P$. In both cases $v$ is not a vertex. Otherwise, after renaming, $r_3 = \alpha r_1 + \beta r_2$ with $\alpha, \beta > 0$. For small $\varepsilon > 0$ the point $v + \varepsilon r_3$ is the midpoint of $v + 2 \varepsilon \alpha r_1$ and $v + 2 \varepsilon \beta r_2$ in $P$. The edge $[v, w_3]$ is the set of minimizers of some $c$, so both points minimize $c$. But $v + 2 \varepsilon \alpha r_1$ is not on the line through $v$ and $w_3$. This is a contradiction, so each vertex has exactly two neighbors. The graph is connected by @lem:lpcx-connected, so it is a cycle, and it has $n$ edges, so it has $n$ nodes. On a cycle with $n$ nodes, two nodes $k$ steps apart along the cycle have the distance $\min(k, n - k)$, and the largest value is $\lfloor n/2 \rfloor$.
 2. $\lfloor n/2 \rfloor = n - 2$ holds for $n = 3$ and $n = 4$ only, since $\lfloor n/2 \rfloor < n - 2$ for $n \ge 5$. So bounded polygons with $n \ge 5$ edges do not attain $\Delta(2, n) = n - 2$; the unbounded polygon of @chk:lpcx-diameter does.
 :::
 
@@ -88,8 +88,8 @@ title: Solutions
 :::
 
 ::: solution exr:lpcx-farkas-infeasible
-1. The system has no solution, so each inequality holds on its solutions. But $A^{\mathsf T} y = 0 \cdot y = 0 \ne 1 = c$ for each $y$.
-2. If $c = A^{\mathsf T} y_0$ with $y_0 \ge 0$, take $y_1 \ge 0$ with $A^{\mathsf T} y_1 = 0$ and $b^{\mathsf T} y_1 < 0$ from @cor:cvxs-farkas-inequalities. Then $y = y_0 + t y_1$ has $y \ge 0$, $A^{\mathsf T} y = c$ and $b^{\mathsf T} y \le \delta$ for large $t$. Conversely, the right side asks for $c = A^{\mathsf T} y$ with $y \ge 0$. So the theorem holds for $c$ in the cone of the rows and fails for the other $c$.
+1. If $c = A^{\mathsf T} y_0$ with $y_0 \ge 0$, take $y_1 \ge 0$ with $A^{\mathsf T} y_1 = 0$ and $b^{\mathsf T} y_1 < 0$ from @cor:cvxs-farkas-inequalities. Then $y = y_0 + t y_1$ has $y \ge 0$, $A^{\mathsf T} y = c$ and $b^{\mathsf T} y \le \delta$ for large $t$. The converse is clear. So the equivalence holds for $c$ in the cone of the rows, and it does not hold for the other $c$.
+2. Take the rows $x_1 \le -1$, $-x_1 \le 0$, $x_2 \le 0$ and $-x_2 \le 0$. The first two exclude each other. The rows of $A$ are $\pm e_1$ and $\pm e_2$, and their cone is $\mathbb{R}^2$.
 :::
 
 ::: solution exr:lpcx-strict-pair
@@ -113,7 +113,7 @@ which is negative for $z < 1/(n + 1)$ and positive after. So the volume is small
 :::
 
 ::: solution exr:lpcx-random-walks
-1. The test `TestRandomPolytopes` builds the systems with the seed of the test. With `t.Logf` it prints the numbers. The $20$ polytopes have $14$ to $22$ vertices and $9$ to $13$ facets, since some of the $20$ rows are redundant.
+1. The test `TestRandomPolytopes` builds the systems with the seed of the test. Add a `t.Logf` line to print the numbers. The $20$ polytopes have $14$ to $22$ vertices and $9$ to $13$ facets, since some of the $20$ rows are redundant.
 2. The diameters are far below $n - 3$:
 
 | $n$ | polytopes | diameters | $n - 3$ |
@@ -126,7 +126,7 @@ which is negative for $z < 1/(n + 1)$ and positive after. So the volume is small
 
 This agrees with the theorem of Klee that the Hirsch bound holds in dimension $3$ [@santos2012, Section 1].
 
-3. `Distances` is a breadth-first search: it takes each node from a queue once and looks at its neighbors once, so it costs $O(V + E)$. `Diameter` runs it from each node, so it costs $O(V (V + E))$.
+3. `Distances` is a breadth-first search. It takes each node from a queue once and looks at its neighbors once, so it costs $O(V + E)$. `Diameter` runs it from each node, so it costs $O(V (V + E))$.
 :::
 
 ::: solution exr:lpcx-transportation
@@ -203,5 +203,5 @@ theorem lpcx_slackness (A : Matrix m n ℝ) (b : m → ℝ) (c x : n → ℝ) (y
   · exact Or.inl h
 ```
 
-In `lpcx_gap`, `sub_dotProduct` splits the left side. Then `mulVec_transpose` and `dotProduct_mulVec` move $A$ from $y$ to $x$, and `hx` turns $A x$ into $b$. In the other two theorems the dot product is a sum of the products $s_j x_j \ge 0$. `Finset.sum_nonneg` gives weak duality, and `Finset.sum_eq_zero_iff_of_nonneg` says that a sum of nonnegative terms is $0$ only if each term is $0$.
+In `lpcx_gap`, `sub_dotProduct` splits the left side. Then `mulVec_transpose` and `dotProduct_mulVec` move $A$ from $y$ to $x$, and `hx` turns $A x$ into $b$. In the other two theorems the dot product is a sum of the products $s_j x_j \ge 0$. The lemma `Finset.sum_nonneg` gives weak duality. The lemma `Finset.sum_eq_zero_iff_of_nonneg` says that a sum of nonnegative terms is $0$ only if each term is $0$.
 :::
