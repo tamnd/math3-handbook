@@ -14,9 +14,9 @@ Hence all points lie in the ellipsoid $E = \{ x : (x - c)^T S^{-1} (x - c) \le \
 
 ## The method
 
-Khachiyan's method [@khachiyan1996] starts with $\alpha_i = 1/m$ and repeats one step. Let $j$ be an index with $\rho_j = \rho$. If $\rho \le (1 + \varepsilon)(n + 1)$, stop and return $E$. If not, let
+The method starts with $\alpha_i = 1/m$ and repeats one step. Let $j$ be an index with $\rho_j = \rho$. If $\rho \le (1 + \varepsilon)(n + 1)$, stop and return $E$. If not, let
 $$ \varepsilon' = \frac{\rho}{n + 1} - 1 , \qquad \beta = \frac{\varepsilon'}{\rho - 1} , \qquad \alpha \leftarrow (1 - \beta) \alpha + \beta e_j . $$
-The step moves weight to a point that lies far out in the present ellipsoid. Since $\varepsilon' > 0$ and $\rho - 1 = n + (n+1)\varepsilon'$, we have $0 < \beta < 1$, and the weights stay positive.
+The step moves weight to a point that lies far out in the present ellipsoid. Since $\varepsilon' > 0$ and $\rho - 1 = n + (n+1)\varepsilon'$, we have $0 < \beta < 1$, and the weights stay positive. Tao, Zhang and Lu call a method with this start and this step size Khachiyan's algorithm [@taozhanglu2017], and we call it Khachiyan's method.
 
 ::: theorem thm:jhne-khachiyan (Khachiyan's method) {lean="none: Mathlib has Matrix.det and no ellipsoids"}
 Let $0 < \varepsilon \le 1$. Khachiyan's method stops after at most $8(n+1) \log m + 64(n+1)/\varepsilon$ steps. The ellipsoid $E$ that it returns contains $p_1, \dots, p_m$, and
@@ -40,7 +40,7 @@ At the start, $X - m^{-1} q_j q_j^T$ is positive semidefinite. With $w = X^{-1/2
 *The count.* The gap never grows, and it stays at least $0$. Steps with $\varepsilon' > 1$ make it smaller by more than $0.19$, so there are at most $(n+1) \log m / 0.19 < 8(n+1) \log m$ of them. Fix $k \ge 1$ and look at the steps with $2^{-k} < \varepsilon' \le 2^{-k+1}$. At the first of them $\Delta \le (n+1) 2^{-k+1}$ by @eq:jhne-gap, and each of them makes $\Delta$ smaller by more than $2^{-2k}/8$. So there are at most $16(n+1) 2^k$ of them. Each step has $\varepsilon' > \varepsilon$, so only the $k$ with $2^k < 2/\varepsilon$ occur, and the sum of $16(n+1)2^k$ over them is less than $32(n+1) \cdot 2/\varepsilon$.
 :::
 
-If $\rho = n + 1$ exactly, then $E$ is the Löwner ellipsoid. Indeed, $\sum_i \alpha_i \rho_i = n + 1$ forces $\rho_i = n + 1$ for all $i$. Let $y_i = (nS)^{-1/2} (p_i - c)$. By @eq:jhne-lifted, $|y_i| = 1$, and the weights $n\alpha_i$ satisfy $\sum_i n\alpha_i y_i y_i^T = I$ and $\sum_i n\alpha_i y_i = 0$. So by @prop:jhne-lowner-test, $B$ is the Löwner ellipsoid of the hull of the $y_i$, and the affine map $y \mapsto c + (nS)^{1/2} y$ carries $B$ to $E$. For a small $\varepsilon$ the weights $n\alpha_i$ are close to John weights, and the program uses them in this way.
+If $\rho = n + 1$ exactly, then $E$ is the Löwner ellipsoid. Indeed, $\sum_i \alpha_i \rho_i = n + 1$ forces $\rho_i = n + 1$ for all $i$. Let $y_i = (nS)^{-1/2} (p_i - c)$. By @eq:jhne-lifted, $|y_i| = 1$, and the weights $n\alpha_i$ satisfy $\sum_i n\alpha_i y_i y_i^T = I$ and $\sum_i n\alpha_i y_i = 0$. So by @prop:jhne-lowner-test, $B$ is the Löwner ellipsoid of the hull of the $y_i$, and the affine map $y \mapsto c + (nS)^{1/2} y$ carries $B$ to $E$. An invertible affine map multiplies all volumes by the same factor, so it carries the Löwner ellipsoid of a set to the Löwner ellipsoid of the image. For a small $\varepsilon$ the program uses the weights $n\alpha_i$ as approximate weights of a decomposition. The bound of @thm:jhne-khachiyan is for the volume of $E$ only, and it says nothing about the distance of these weights from the weights of a decomposition.
 
 ```go file=examples/G26/john/john.go region=khachiyan
 // Khachiyan starts with equal weights and moves weight to the point
@@ -88,7 +88,7 @@ For the four points $(0, 0)$, $(4, 0)$, $(5, 3)$, $(1, 2)$ our test machine give
 | 2 | 3.2091 | (2.7652, 1.2973) | 17.1482 | 1.1046 |
 | 8 | 3.0705 | (2.8131, 1.2574) | 16.1289 | 1.0353 |
 
-The Löwner ellipse has the area $15.5952$, so after $8$ steps the quotient is $16.1289/15.5952 \approx 1.0342$, below the bound $1.0353$. All four weights stay positive, so the Löwner ellipse goes through all four points. With $\varepsilon = 0.001$ the method stops after $42$ steps, while the bound of @thm:jhne-khachiyan is about $192{,}000$.
+The Löwner ellipse, computed apart from the method as the conic of least area through the four points, has the area $15.5952$ and goes through all four points. So after $8$ steps the quotient is $16.1289/15.5952 \approx 1.0342$, below the bound $1.0353$. In a long run the weights tend to about $0.234$, $0.302$, $0.291$ and $0.173$, and all four $\rho_i$ tend to $3$. With $\varepsilon = 0.001$ the method stops after $42$ steps, while the bound of @thm:jhne-khachiyan is about $192{,}000$.
 
 ::: figure fig:jhne-khachiyan {fig=g26-jhne-khachiyan width=0.8}
 Khachiyan's method for four points. The ellipses after $0$, $2$ and $8$ steps have the areas $18.95$, $17.15$ and $16.13$. The Löwner ellipse has the area $15.60$ and goes through all four points.

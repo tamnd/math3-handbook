@@ -55,10 +55,10 @@ def lift(c):
         c.segment(o, CAM.project(p), color="muted", width=0.5)
     c.arrow(o, CAM.project(np.array([0, 0, TOP + 0.4])), color="ink", width=0.5)
     c.label(CAM.project(np.array([0, 0, TOP + 0.4])), "r", pos="above")
-    for v, name, pos in zip(V, ("v_1", "v_2", "v_3"), ("left", "below right", "right")):
+    for v, name, pos, s in zip(V, ("v_1", "v_2", "v_3"), ("below right", "below left", "right"), (0.5, 0.5, 1.0)):
         c.arrow(o, CAM.project(v), color="accent", width=1.0)
-        c.label(CAM.project(v), name, pos=pos, color="accent", halo=True)
-    for u, name, pos in zip(U, ("u_1", "u_2", "u_3"), ("below", "right", "left")):
+        c.label(CAM.project(s * v), name, pos=pos, color="accent", halo=True)
+    for u, name, pos in zip(U, ("u_1", "u_2", "u_3"), ("below", "left", "above")):
         c.point(CAM.project(np.array([u[0], u[1], math.sqrt(2)])), name, pos=pos, halo=True)
     c.label(CAM.project(np.array([*CORNER[1] * 0.6, math.sqrt(2)])), "K", pos="center")
     c.point(o, "0", pos="below")

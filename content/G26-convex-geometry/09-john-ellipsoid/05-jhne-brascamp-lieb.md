@@ -4,7 +4,7 @@ title: An inequality for many projections
 
 ## A determinant inequality
 
-In this section $u_1, \dots, u_m$ are unit vectors and $c_1, \dots, c_m > 0$ with $\sum_i c_i u_i u_i^T = I$. We do not need $\sum_i c_i u_i = 0$. For a set $I = \{ i_1 < \dots < i_n \}$ of $n$ indices let $c_I = \prod_{i \in I} c_i$, and let $\det(u_I)$ be the determinant of the matrix with the columns $u_{i_1}, \dots, u_{i_n}$.
+In this section $u_1, \dots, u_m$ are unit vectors and $c_1, \dots, c_m > 0$ with $\sum_i c_i u_i u_i^T = I$. We do not need $\sum_i c_i u_i = 0$. For a set $I = \{ i_1 < \dots < i_n \}$ of $n$ indices let $c_I = \prod_{i \in I} c_i$, and let $\det(u_I)$ be the determinant of the matrix with the columns $u_{i_1}, \dots, u_{i_n}$. In the same way $s_I = \prod_{i \in I} s_i$ and $t_I = \prod_{i \in I} t_i$.
 
 ::: lemma lem:jhne-determinant (Two inequalities for the weights) {lean="none: Mathlib has Matrix.det and Real.geom_mean_le_arith_mean_weighted, and no formula of Cauchy and Binet in this form"}
 Let $t_1, \dots, t_m$ be real numbers.
@@ -30,7 +30,7 @@ $$ |z|^2 = \sum_i c_i t_i \langle z, u_i \rangle \le \Big( \sum_i c_i t_i^2 \Big
 
 ## The inequality
 
-For a function $f$ on $\mathbb{R}$ and a unit vector $u$, the function $x \mapsto f(\langle x, u \rangle)$ is constant on the hyperplanes orthogonal to $u$. If $f$ is only Lebesgue measurable, this function on $\mathbb{R}^n$ need not be measurable. So we use a Borel version of $f$ (@prop:mfn-borel-version). The next lemma shows that the choice of the version does not change the integral below.
+For a function $f$ on $\mathbb{R}$ and a unit vector $u$, the function $x \mapsto f(\langle x, u \rangle)$ is constant on the hyperplanes orthogonal to $u$. Let $g$ be a Borel function with $f = g$ outside a null set $Z$ (@prop:mfn-borel-version). Then $x \mapsto g(\langle x, u \rangle)$ is Borel. The next lemma shows that the set of $x$ with $\langle x, u \rangle \in Z$ is null. So $x \mapsto f(\langle x, u \rangle)$ is measurable too, and the integrals below do not depend on the version.
 
 ::: lemma lem:jhne-slab (Null slabs) {lean="none: a small lemma about Lebesgue measure that only this proof uses"}
 Let $Z \subseteq \mathbb{R}$ be a null set and let $u$ be a unit vector. Then $\{ x \in \mathbb{R}^n : \langle x, u \rangle \in Z \}$ is a null set.
@@ -43,8 +43,9 @@ First let $u = e_1$. Let $\varepsilon > 0$ and $N \ge 1$. By @thm:omeas-regulari
 ::: theorem thm:jhne-brascamp-lieb (Geometric Brascamp-Lieb inequality) {lean="none: Mathlib has ENNReal.lintegral_mul_le_Lp_mul_Lq, the case of Hölder, and not this inequality"}
 Let $u_1, \dots, u_m \in \mathbb{R}^n$ be unit vectors and $c_1, \dots, c_m > 0$ with $\sum_i c_i u_i u_i^T = I$. Then for all integrable functions $f_i : \mathbb{R} \to [0, \infty)$,
 $$ \int_{\mathbb{R}^n} \prod_{i=1}^m f_i(\langle x, u_i \rangle)^{c_i} \, dx \le \prod_{i=1}^m \Big( \int_{\mathbb{R}} f_i \Big)^{c_i} . $$ {#eq:jhne-bl}
-This is the **geometric Brascamp-Lieb inequality**. For $f_i(t) = e^{-\pi t^2}$ both sides equal $1$.
 :::
+
+The inequality @eq:jhne-bl is the **geometric Brascamp-Lieb inequality**. For $f_i(t) = e^{-\pi t^2}$ both sides equal $1$.
 
 The plan of the proof:
 

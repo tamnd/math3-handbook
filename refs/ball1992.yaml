@@ -9,4 +9,4 @@ year: 1992
 doi: 10.1007/bf00182424
 arxiv: "math/9201217"
 open: true
-note: States John's theorem on the ellipsoid of largest volume with contact points and weights, and uses it to show that the largest discs in a regular tetrahedron lie in its faces.
+note: States John's theorem on the ellipsoid of largest volume with contact points and weights, and proves that the largest discs in a regular tetrahedron lie in its faces, by a proof closely related to John's theorem.

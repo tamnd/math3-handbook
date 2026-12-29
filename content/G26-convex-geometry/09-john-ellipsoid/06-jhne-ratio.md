@@ -82,11 +82,13 @@ Let $S(K) = n V(K[n-1], B)$ be the surface area of $K$ (@def:mixv-quermassintegr
 ::: corollary cor:jhne-reverse (Reverse isoperimetric inequality) {lean="none: Mathlib has no mixed volumes"}
 Let $K$ be a convex body with $\mathcal{E}_K = B$. Then $S(K) \le n \operatorname{vol}(K)$, and so
 $$ \frac{S(K)^n}{\operatorname{vol}(K)^{n-1}} \le n^n \operatorname{vol}(K) \le n^n \frac{n^{n/2} (n+1)^{(n+1)/2}}{n!} , $$
-with $n^n 2^n$ at the end if $K = -K$. All these are equalities for the regular simplex $P$ with $\mathcal{E}_P = B$ and, if $K = -K$, for the cube $[-1, 1]^n$. Each convex body has an affine image $TK$ with $\mathcal{E}_{TK} = B$, so these bounds hold for $TK$. This is the **reverse isoperimetric inequality**.
+with $n^n 2^n$ at the end if $K = -K$. All these are equalities for the regular simplex $P$ with $\mathcal{E}_P = B$ and, if $K = -K$, for the cube $[-1, 1]^n$. Each convex body has an affine image $TK$ with $\mathcal{E}_{TK} = B$, so these bounds hold for $TK$.
 :::
 
+The bound on $S(TK)^n / \operatorname{vol}(TK)^{n-1}$ in @cor:jhne-reverse is the **reverse isoperimetric inequality**.
+
 ::: proof
-Since $B \subseteq K$, parts 1 and 6 of @thm:mixv-rules give $V(K[n-1], B) \le V(K[n-1], K) = \operatorname{vol}(K)$ (@def:mixv-mixed-volume). Raise $S(K) \le n \operatorname{vol}(K)$ to the power $n$, divide by $\operatorname{vol}(K)^{n-1}$, and use @thm:jhne-ball-general or @thm:jhne-ball-symmetric.
+Since $B \subseteq K$, parts 1 and 6 of @thm:mixv-rules give $V(K[n-1], B) \le V(K[n-1], K)$, and $V(K[n-1], K) = \operatorname{vol}(K)$ by parts 2 and 3 of @prop:mixv-alternating. Raise $S(K) \le n \operatorname{vol}(K)$ to the power $n$, divide by $\operatorname{vol}(K)^{n-1}$, and use @thm:jhne-ball-general or @thm:jhne-ball-symmetric.
 
 For equality, let $Q$ be a polytope with $\mathcal{E}_Q = B$ whose facets all touch $B$, so $h_Q(u) = 1$ for each outer unit normal $u$ of a facet. The cube and $P$ are such polytopes. Let $Q_0$ be the hull of these normals. Then $Q_0 \subseteq B$ and $h_{Q_0}(u) = 1$ for each normal $u$. By @lem:mixv-first-variation and @prop:mixv-cone-formula, $nV(Q[n-1], Q_0)$ and $n \operatorname{vol}(Q)$ both equal the sum of the areas of the facets. So part 6 of @thm:mixv-rules gives $S(Q) \ge nV(Q[n-1], Q_0) = n \operatorname{vol}(Q)$.
 :::

@@ -22,7 +22,7 @@ title: Solutions
 
 1. The square contains $B$. A unit vector $u$ lies on the boundary of the square only if $\max(|u_1|, |u_2|) = 1$, so the contact points are $\pm e_1$ and $\pm e_2$.
 2. The weights are $n/2^n = 1/2$. For $u = (\varepsilon_1, \varepsilon_2)/\sqrt{2}$ we have $u u^T = \frac{1}{2} \begin{pmatrix} 1 & \varepsilon_1 \varepsilon_2 \\ \varepsilon_1 \varepsilon_2 & 1 \end{pmatrix}$. Two of the four points have $\varepsilon_1 \varepsilon_2 = 1$ and two have $\varepsilon_1 \varepsilon_2 = -1$. So the sum of the four matrices is $2I$, and the weights $1/2$ give $I$. The four points add to $0$.
-3. No. The body contains $B$, and its only contact points are $\pm e_1$, since the points $(0, \pm 1)$ lie inside $K$. Each sum $\sum_i c_i u_i u_i^T$ of these points is a multiple of $e_1 e_1^T$, of rank $1$. So by @thm:jhne-john, $\mathcal{E}_K \ne B$. By @eq:jhne-affine with $T = \operatorname{diag}(1, 2)$, the John ellipse is $x^2 + y^2/4 \le 1$.
+3. No. The body contains $B$, and its only contact points are $\pm e_1$: a unit vector $u$ on the boundary of $K$ has $|u_1| = 1$ or $|u_2| = 2$, and only $\pm e_1$ satisfy this. Each sum $\sum_i c_i u_i u_i^T$ of these points is a multiple of $e_1 e_1^T$, of rank $1$. So by @thm:jhne-john, $\mathcal{E}_K \ne B$. By @eq:jhne-affine with $T = \operatorname{diag}(1, 2)$, the John ellipse is $x^2 + y^2/4 \le 1$.
 :::
 
 ::: answer chk:jhne-distance
@@ -106,7 +106,7 @@ The function `Khachiyan` of Section 9.7 gives the following results. The bound i
 
 The test `TestFive` in `examples/G26/john` prints these numbers. The counts of steps lie far below the bound. For $n = 2$ the theorem says that the area is at most $(1 + 3\varepsilon/2)$ times the least area. The ellipse of the method contains the points, so its area is at least the least area. With $\varepsilon = 0.001$ the least area lies in $[20.6447/1.0015, 20.6447] = [20.6138, 20.6447]$.
 
-At $\varepsilon = 0.001$ the weights are $0.2891$, $0.1918$, $0.1845$, $0.2968$ and $0.0053$, so the point $(0, 2)$ gets a weight near $0$. Its value $\rho_5 \approx 2.6797$ stays below $n + 1 = 3$, while the other four values are near $3$. A step adds weight only to a point with $\rho_j = \rho > n + 1$, and it multiplies the other weights by $1 - \beta$. So the weight of $(0, 2)$ only falls. By @eq:jhne-lifted, $\rho_5 < 3$ means that $(0, 2)$ lies inside the final ellipse. In fact the least ellipse around the four other points has the area $20.6310$ and contains $(0, 2)$ in its interior. A run with $\varepsilon = 10^{-6}$ takes $1{,}773{,}818$ steps and gives this area, with the weight $0.0000$ on $(0, 2)$.
+At $\varepsilon = 0.001$ the weights are $0.3083$, $0.1890$, $0.1881$, $0.3093$ and $0.0053$, so the point $(0, 2)$ gets a weight near $0$. Its value $\rho_5 \approx 2.6797$ stays below $n + 1 = 3$, while the other four values are near $3$. A step adds weight only to a point with $\rho_j = \rho > n + 1$, and it multiplies the other weights by $1 - \beta$. So the weight of $(0, 2)$ only falls. By @eq:jhne-lifted, $\rho_5 < 3$ means that $(0, 2)$ lies inside the final ellipse. In fact the least ellipse around the four other points has the area $20.6310$ and contains $(0, 2)$ in its interior. A run with $\varepsilon = 10^{-6}$ takes $1{,}773{,}818$ steps and gives this area, with the weight $0.0000$ on $(0, 2)$.
 :::
 
 ::: solution exr:jhne-symmetry
@@ -156,7 +156,7 @@ theorem cube_decomposition (n : ℕ) :
 ::: solution exr:jhne-holder
 In $\mathbb{R}$ the unit vectors are $\pm 1$. Take all $u_i = 1$. Then $\sum_i c_i u_i u_i^T = \sum_i c_i = 1$, so @thm:jhne-brascamp-lieb with $n = 1$ gives $\int \prod_i f_i^{c_i} \le \prod_i (\int f_i)^{c_i}$ for integrable $f_i \ge 0$.
 
-For Hölder's inequality we may assume that $\|g\|_p$ and $\|h\|_q$ are finite. Let $f_1 = |g|^p$, $f_2 = |h|^q$, $c_1 = 1/p$ and $c_2 = 1/q$. Then $f_1^{c_1} f_2^{c_2} = |gh|$, and the inequality gives $\int |gh| \le (\int |g|^p)^{1/p} (\int |h|^q)^{1/q} = \|g\|_p \|h\|_q$.
+For Hölder's inequality, if one of $\|g\|_p$ and $\|h\|_q$ is $0$, then $gh = 0$ almost everywhere and both sides are $0$. If not, we may assume that both are finite. Let $f_1 = |g|^p$, $f_2 = |h|^q$, $c_1 = 1/p$ and $c_2 = 1/q$. Then $f_1^{c_1} f_2^{c_2} = |gh|$, and the inequality gives $\int |gh| \le (\int |g|^p)^{1/p} (\int |h|^q)^{1/q} = \|g\|_p \|h\|_q$.
 :::
 
 ::: solution exr:jhne-three-directions

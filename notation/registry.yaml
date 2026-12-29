@@ -4639,7 +4639,7 @@ symbols:
     volume: N2
     local:
       - scope: G26/09-john-ellipsoid
-        meaning: 'the Banach-Mazur distance of two convex bodies K and L, the least \lambda \ge 1 with T L \subseteq K \subseteq \lambda T L for an affine map T, as d(K, L)'
+        meaning: 'the Banach-Mazur distance of two symmetric convex bodies K and L with interior points, the least \lambda \ge 1 with L \subseteq T K \subseteq \lambda L for an invertible linear map T, as d(K, L)'
       - scope: P5/03-entropy-inequalities
         meaning: 'the entropic Ruzsa distance of two variables X and Y, as d(X, Y)'
       - scope: P5/02-divergence-information

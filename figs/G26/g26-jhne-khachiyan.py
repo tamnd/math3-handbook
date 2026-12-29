@@ -96,8 +96,10 @@ assert np.allclose(np.einsum("ij,jk,ik->i", P - CL, A / K, P - CL), 1)       # t
 assert 1 < ELL[8][1] / area(LAM) < 1.0353
 
 ALT = ("Four points in the plane with the corners (0, 0), (4, 0), (5, 3) and (1, 2) of their convex hull. Around "
-       "them lie four nested ellipses: the large dashed ellipse after 0 steps, a smaller one after 2 steps, a "
-       "still smaller one after 8 steps, and the thick Löwner ellipse that passes through all four points.")
+       "them lie four ellipses: the dashed ellipse after 0 steps, the ellipse after 2 steps, the ellipse after 8 "
+       "steps, and the thick Löwner ellipse that passes through all four points. The ellipses are not nested: they "
+       "cross each other, and on the right, near the side from (4, 0) to (5, 3), the later ellipses reach out "
+       "beyond the dashed one.")
 
 
 def top_point(pts, d):
@@ -115,6 +117,11 @@ def khachiyan(c):
         q = top_point(ELL[k][0], d)
         c.segment(at, q, color="muted", width=0.3)
         c.label(at, str(k), pos="left", size="footnotesize")
-    c.label(top_point(LOW, (1, 0.3)), "\\mathcal{L}", pos="right", color="accent")
-    for p, pos in zip(P, ("above right", "above left", "below left", "below right")):
-        c.point(p, "(%d,%d)" % tuple(p), pos=pos)
+    q = top_point(LOW, (1, 0.3))
+    at = np.array([6.25, q[1]])
+    c.segment(at, q, color="muted", width=0.3)
+    c.label(at, "\\mathcal{L}", pos="right", color="accent")
+    for p, pos in zip(P, ("above right", "above left", "center", "below right")):
+        c.point(p)
+        at = p + np.array([-0.5, -0.35]) if pos == "center" else p      # (5,3): inside the corner, off both sides
+        c.label(at, "(%d,%d)" % tuple(p), pos=pos)
