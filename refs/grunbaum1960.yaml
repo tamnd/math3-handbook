@@ -1,0 +1,12 @@
+key: grunbaum1960
+type: article
+authors: [Branko Grünbaum]
+title: Partitions of mass-distributions and of convex bodies by hyperplanes
+journal: Pacific Journal of Mathematics
+volume: 10
+number: 4
+year: 1960
+pages: 1257-1261
+doi: 10.2140/pjm.1960.10.1257
+open: true
+note: Proves that each hyperplane through the centroid of a convex body in n dimensions leaves at least (n/(n+1))^n of the volume on each side.

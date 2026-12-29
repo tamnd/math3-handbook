@@ -1,0 +1,3 @@
+# The alt text of figs/F11/f11-pths-over.py in Vietnamese.
+alt:
+  f11-pths-over: "Ở dưới là một dải màu xám, đáy A, với một đường p từ x tới y. Ở trên là một dải nhạt hơn, họ P, với thớ P(x) nằm trên x và thớ P(y) nằm trên y, được vẽ bằng các đoạn thẳng đứng. Một đường cong nét đứt, đường nâng của p, đi từ điểm u trong P(x) tới điểm p∗(u) trong P(y). Một đường ngắn trong thớ P(y) đi lên từ p∗(u) tới một điểm v. Một đường cong nét liền, đường nằm trên p, đi từ u tới v."

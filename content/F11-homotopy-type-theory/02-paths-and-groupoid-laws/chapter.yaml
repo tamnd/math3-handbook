@@ -1,0 +1,5 @@
+title: "Paths, transport and the groupoid laws"
+budget: 28
+concepts: [path-concatenation, dependent-path, dependent-action-on-paths, homotopy-of-functions, whiskering-of-paths, pointed-type, pointed-map, loop-space-of-type, encode-decode-method]
+figures: [f11-pths-square, f11-pths-pentagon, f11-pths-naturality, f11-pths-over, f11-pths-conjugation, f11-pths-eckmann-hilton, f11-pths-action]
+sources: [hottbook2013, rijke2025, awodey2009, hurewicz1935, eckmannhilton1962, hofmann1998, vandenberg2011, lumsdaine2010]

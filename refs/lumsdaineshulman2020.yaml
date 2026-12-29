@@ -1,0 +1,14 @@
+key: lumsdaineshulman2020
+type: article
+authors: [Peter LeFanu Lumsdaine, Michael Shulman]
+last_names: [Lumsdaine, Shulman]
+title: Semantics of higher inductive types
+venue: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 169
+number: 1
+pages: 159-208
+year: 2020
+doi: 10.1017/S030500411900015X
+url: https://arxiv.org/abs/1705.07088
+open: true
+note: Constructs models of a wide range of higher inductive types, among them spheres, the torus, pushouts and truncations, in suitable model categories such as simplicial sets. The models of specific types use the local universes construction for strict stability.

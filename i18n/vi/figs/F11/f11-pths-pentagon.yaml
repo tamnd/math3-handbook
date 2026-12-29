@@ -1,0 +1,8 @@
+# The labels of figs/F11/f11-pths-pentagon.py in Vietnamese.
+'$\mathrm{assoc}_{p, q, r \bullet s}$': '$\mathrm{assoc}_{p, q, r \bullet s}$'
+'$\mathrm{assoc}_{p \bullet q, r, s}$': '$\mathrm{assoc}_{p \bullet q, r, s}$'
+'$\mathrm{ap}_L(\mathrm{assoc}_{q, r, s})$': '$\mathrm{ap}_L(\mathrm{assoc}_{q, r, s})$'
+'$\mathrm{assoc}_{p, q \bullet r, s}$': '$\mathrm{assoc}_{p, q \bullet r, s}$'
+'$\mathrm{ap}_R(\mathrm{assoc}_{p, q, r})$': '$\mathrm{ap}_R(\mathrm{assoc}_{p, q, r})$'
+alt:
+  f11-pths-pentagon: "Năm biểu thức ở các đỉnh của một ngũ giác, được nối bằng các mũi tên. Ở góc trên bên trái là p • (q • (r • s)), các dấu ngoặc dồn về bên phải. Ở đỉnh trên cùng là (p • q) • (r • s). Ở góc trên bên phải, các dấu ngoặc dồn về bên trái. Hai mũi tên dọc theo phía trên, có nhãn assoc của p, q, r • s và assoc của p • q, r, s, đi từ góc trên bên trái qua đỉnh trên cùng tới góc trên bên phải. Ba mũi tên dọc theo phía dưới đi từ góc trên bên trái qua p • ((q • r) • s) và (p • (q • r)) • s tới góc trên bên phải; nhãn của chúng lần lượt là ap của L trên assoc của q, r, s, rồi assoc của p, q • r, s, rồi ap của R trên assoc của p, q, r."

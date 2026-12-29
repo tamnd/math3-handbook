@@ -7587,6 +7587,134 @@
     en: [Friedgut-Kalai-Naor theorem, FKN theorem]
   home: D9/06-hypercontractivity/07-hypc-fkn
   prerequisites: [bonami-lemma, fourier-weight, dictator-function]
+- id: kahn-kalai-linial-theorem
+  term:
+    en: theorem of Kahn, Kalai and Linial
+    vi: định lý Kahn-Kalai-Linial
+  forms:
+    en: [Kahn-Kalai-Linial theorem, KKL theorem]
+  home: D9/07-influences-and-juntas/02-kkln-kkl
+  prerequisites: [influence-of-coordinate, hypercontractive-inequality, poincare-inequality-cube]
+- id: transitive-function
+  term:
+    en: transitive function
+    vi: hàm bắc cầu
+  forms:
+    en: [transitive functions]
+  home: D9/07-influences-and-juntas/02-kkln-kkl
+  prerequisites: [influence-of-coordinate]
+- id: talagrand-influence-inequality
+  term:
+    en: Talagrand's influence inequality
+    vi: bất đẳng thức Talagrand về độ ảnh hưởng
+  home: D9/07-influences-and-juntas/03-kkln-talagrand
+  prerequisites: [influence-of-coordinate, hypercontractive-inequality]
+- id: noise-sensitivity-theorem
+  term:
+    en: theorem of Benjamini, Kalai and Schramm
+    vi: định lý Benjamini-Kalai-Schramm
+  forms:
+    en: [Benjamini-Kalai-Schramm theorem]
+  home: D9/07-influences-and-juntas/04-kkln-noise
+  prerequisites: [noise-sensitivity, influence-of-coordinate]
+- id: junta
+  term:
+    en: junta
+    vi: junta
+  forms:
+    en: [juntas]
+  home: D9/07-influences-and-juntas/05-kkln-juntas
+  prerequisites: [boolean-cube]
+- id: friedgut-junta-theorem
+  term:
+    en: Friedgut's junta theorem
+    vi: định lý junta của Friedgut
+  forms:
+    en: [Friedgut's theorem]
+  home: D9/07-influences-and-juntas/06-kkln-friedgut
+  prerequisites: [junta, total-influence, spectral-concentration, hypercontractive-inequality]
+# D9 Chapter 8 Sharp thresholds
+- id: p-biased-fourier-basis
+  term:
+    en: $p$-biased Fourier basis
+    vi: cơ sở Fourier lệch p
+  forms:
+    en: [p-biased Fourier basis, biased Fourier basis]
+  home: D9/08-sharp-thresholds/02-shth-basis
+  prerequisites: [product-measure, influence-of-coordinate, total-influence]
+- id: margulis-russo-formula
+  term:
+    en: formula of Margulis and Russo
+    vi: công thức Margulis-Russo
+  forms:
+    en: [Margulis-Russo formula, Russo's formula]
+  home: D9/08-sharp-thresholds/03-shth-russo
+  prerequisites: [up-set, product-measure, influence-of-coordinate, total-influence]
+- id: friedgut-kalai-theorem
+  term:
+    en: theorem of Friedgut and Kalai
+    vi: định lý Friedgut-Kalai
+  forms:
+    en: [Friedgut-Kalai theorem]
+  home: D9/08-sharp-thresholds/05-shth-friedgut-kalai
+  prerequisites: [margulis-russo-formula, sharp-threshold, critical-probability, hypercontractive-inequality, mean-value-theorem]
+- id: coarse-threshold
+  term:
+    en: coarse threshold
+    vi: ngưỡng thô
+  forms:
+    en: [coarse thresholds]
+  home: D9/08-sharp-thresholds/05-shth-friedgut-kalai
+  prerequisites: [sharp-threshold, critical-probability, up-set]
+# D9 Chapter 9 Gaussian space and the invariance principle
+- id: gaussian-space
+  term:
+    en: Gaussian space
+    vi: không gian Gauss
+  forms:
+    en: [Gauss space]
+  home: D9/09-invariance-principle/02-gsip-space
+  prerequisites: [multivariate-normal-distribution, lp-norm]
+- id: gaussian-noise-operator
+  term:
+    en: Gaussian noise operator
+    vi: toán tử nhiễu Gauss
+  forms:
+    en: [Gaussian noise operators]
+  home: D9/09-invariance-principle/02-gsip-space
+  prerequisites: [gaussian-space, noise-operator, gaussian-random-vector]
+- id: hermite-expansion
+  term:
+    en: Hermite expansion
+    vi: khai triển Hermite
+  forms:
+    en: [Hermite expansions, Hermite coefficient, Hermite coefficients]
+  home: D9/09-invariance-principle/03-gsip-hermite
+  prerequisites: [gaussian-space, orthonormal-basis, characteristic-function]
+- id: gaussian-hypercontractivity
+  term:
+    en: Gaussian hypercontractivity
+    vi: tính siêu co Gauss
+  forms:
+    en: [hypercontractive inequality in Gaussian space]
+  home: D9/09-invariance-principle/04-gsip-hypercontractive
+  prerequisites: [gaussian-noise-operator, hypercontractive-inequality, lindeberg-feller-theorem, weak-convergence-of-measures]
+- id: multilinear-polynomial-influence
+  term:
+    en: influence in a multilinear polynomial
+    vi: độ ảnh hưởng trong một đa thức đa tuyến tính
+  forms:
+    en: [influences in a multilinear polynomial]
+  home: D9/09-invariance-principle/06-gsip-invariance
+  prerequisites: [influence-of-coordinate, fourier-weight]
+- id: invariance-principle-low-degree
+  term:
+    en: invariance principle for multilinear polynomials
+    vi: nguyên lý bất biến cho đa thức đa tuyến tính
+  forms:
+    en: [invariance principle, Mossel-O'Donnell-Oleszkiewicz invariance principle]
+  home: D9/09-invariance-principle/06-gsip-invariance
+  prerequisites: [multilinear-polynomial-influence, bonami-lemma, lindeberg-feller-theorem, berry-esseen-theorem, standard-normal-distribution]
 - id: poset-width
   term:
     en: width of a poset
@@ -7645,3 +7773,48 @@
     vi: định lý Greene-Kleitman
   home: D13/01-chains-and-antichains/08-dlw-families
   prerequisites: [dilworth-theorem, mirsky-theorem]
+- id: linear-extension
+  term:
+    en: linear extension
+    vi: mở rộng tuyến tính
+  forms:
+    en: [linear extensions]
+  home: D13/02-linear-extensions/02-lnx-extensions
+  prerequisites: [partial-order, total-order]
+  mathlib: LinearExtension
+- id: ordinal-sum
+  term:
+    en: ordinal sum of posets
+    vi: tổng thứ tự
+  forms:
+    en: [ordinal sum, ordinal sums]
+  home: D13/02-linear-extensions/03-lnx-counting
+  prerequisites: [partial-order]
+- id: order-polynomial
+  term:
+    en: order polynomial
+    vi: đa thức thứ tự
+  forms:
+    en: [order polynomials]
+  home: D13/02-linear-extensions/05-lnx-order-polynomial
+  prerequisites: [partial-order, linear-extension, binomial-coefficient]
+- id: balance-constant
+  term:
+    en: balance constant
+    vi: hằng số cân bằng
+  home: D13/02-linear-extensions/06-lnx-balance
+  prerequisites: [linear-extension]
+- id: balanced-pair
+  term:
+    en: balanced pair
+    vi: cặp cân bằng
+  forms:
+    en: [balanced pairs]
+  home: D13/02-linear-extensions/06-lnx-balance
+  prerequisites: [linear-extension]
+- id: one-third-two-thirds-conjecture
+  term:
+    en: 1/3-2/3 conjecture
+    vi: giả thuyết 1/3-2/3
+  home: D13/02-linear-extensions/07-lnx-width-two
+  prerequisites: [balanced-pair, balance-constant]

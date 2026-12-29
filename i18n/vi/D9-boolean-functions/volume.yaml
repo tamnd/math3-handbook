@@ -12,7 +12,10 @@ chapters:
   - 04-noise-stability
   - 05-testing-and-learning
   - 06-hypercontractivity
+  - 07-influences-and-juntas
+  - 08-sharp-thresholds
+  - 09-invariance-principle
 source: content/D9-boolean-functions/volume.yaml
-source_hash: "fd434486"
+source_hash: "8ac0d604"
 translator: agent
 reviewed_by: ""

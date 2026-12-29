@@ -1,0 +1,9 @@
+title: "Topos sơ cấp và bộ phân loại vật con"
+budget: 38
+concepts: [elementary-topos, classifying-map, singleton-map, beck-chevalley-condition, reflexive-pair, slice-topos, dependent-product, boolean-topos, natural-numbers-object, well-pointed-topos, logical-functor, etcs]
+figures: [f10-etop-opening, f10-etop-classifier, f10-etop-graph-of-function, f10-etop-beck-chevalley, f10-etop-colimit-dual, f10-etop-slice-power, f10-etop-products, f10-etop-truth-table, f10-etop-recursion]
+sources: [maclanemoerdijk1992, barrwells1985, freyd1972, pare1974, johnstone2002, lawvere1964, lawvere1972, tierney1972, mitchell1972, osius1974, leinster2014b, diaconescu1975, mathlib2026]
+source: content/F10-topos-theory/05-elementary-toposes/chapter.yaml
+source_hash: "63d598bd"
+translator: agent
+reviewed_by: ""

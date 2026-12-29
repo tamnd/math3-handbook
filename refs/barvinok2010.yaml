@@ -1,0 +1,8 @@
+key: barvinok2010
+type: notes
+authors: [Alexander Barvinok]
+title: "Math 669: Combinatorics of Polytopes"
+year: 2010
+url: https://sites.lsa.umich.edu/barvinok/wp-content/uploads/sites/1434/2025/05/polynotes669.pdf
+open: true
+note: Course notes of the Winter 2010 term. Section 6 has Fourier-Motzkin elimination, Section 11 the Birkhoff polytope with its vertices in Theorem 11.2, Section 14 the permutation polytope, and Sections 16 and 17 polarity.

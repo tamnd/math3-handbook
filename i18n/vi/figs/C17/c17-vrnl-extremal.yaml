@@ -1,0 +1,5 @@
+# The labels of figs/C17/c17-vrnl-extremal.py in Vietnamese.
+'(a)~touching': '(a)~tiếp xúc nhau'
+'(b)~after the push': '(b)~sau phép đẩy'
+alt:
+  c17-vrnl-extremal: "Hai khung cùng một tỉ lệ. Trái: hai hình tròn tô màu cạnh nhau, tiếp xúc nhau tại một điểm; tại điểm đó, một mũi tên v chỉ sang phải vào hình tròn bên phải, và một mũi tên -v chỉ sang trái. Phải: hình tròn bên trái được dời một chút sang trái và vẽ nét đứt, và bây giờ một khe nhỏ tách nó khỏi hình tròn bên phải."

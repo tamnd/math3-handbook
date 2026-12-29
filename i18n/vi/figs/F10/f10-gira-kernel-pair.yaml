@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-gira-kernel-pair.py in Vietnamese.
+'(a)~$f$, onto three points': '(a)~$f$, lên ba điểm'
+'(b)~the kernel pair, 14 pairs': '(b)~cặp hạt nhân, 14 cặp'
+alt:
+  f10-gira-kernel-pair: "Hai hình. Trong hình thứ nhất, sáu điểm ở một hàng trên được các mũi tên ánh xạ lên ba điểm ở một hàng dưới: ba điểm đầu đi đến a, hai điểm tiếp theo đi đến b, và điểm cuối cùng đi đến c. Trong hình thứ hai, một lưới sáu nhân sáu gồm các chấm nhỏ màu xám biểu diễn các cặp điểm. Ba khối vuông dọc theo đường chéo, có cạnh ba, hai và một, được tô bóng, và mười bốn chấm của chúng được tô đặc."
