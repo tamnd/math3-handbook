@@ -62,6 +62,58 @@ So $|P | v^\perp|_{n-1} = \sum_{i \in I_+} a_i \langle u_i, v \rangle$. The same
 *The program.* `Solve` starts at $h_i = 1 / \sum_j a_j$ and takes the steps of Section 11.4. It accepts a step if the volume grows, and halves the step if not. At the end it applies the dilation of the proof.
 
 ```go file=examples/G26/minkowski/minkowski.go region=solve
+// Solve returns support numbers h with S_P(h) = sum a[i] delta_u[i], and the
+// volume of P(h). It climbs on the volume over the hyperplane <a, h> = 1 by
+// steps along the projected gradient f - (<f, a>/<a, a>) a, where f is the
+// vector of facet areas. A step that lowers the volume is halved. At the top
+// f = lambda a with lambda = 3 vol, and the scaling by lambda^(-1/2) gives
+// the areas a.
+func Solve(u []Vec, a []float64, steps int) (h []float64, vol float64) {
+    m := len(u)
+    aa, sa := 0.0, 0.0
+    for i := range a {
+        aa += a[i] * a[i]
+        sa += a[i]
+    }
+    h = make([]float64, m)
+    for i := range h {
+        h[i] = 1 / sa // P(h) is the polytope around the ball of radius 1/sa
+    }
+    vol, f := Cut(u, h)
+    tau := 1.0
+    for s := 0; s < steps; s++ {
+        fa := 0.0
+        for i := range f {
+            fa += f[i] * a[i]
+        }
+        g := make([]float64, m)
+        for i := range g {
+            g[i] = f[i] - fa/aa*a[i]
+        }
+        for {
+            k := make([]float64, m)
+            for i := range k {
+                k[i] = h[i] + tau*g[i]
+            }
+            v, fk := Cut(u, k)
+            if v > vol {
+                h, vol, f = k, v, fk
+                tau *= 1.5
+                break
+            }
+            tau /= 2
+            if tau < 1e-14 {
+                break
+            }
+        }
+    }
+    lambda := 3 * vol
+    r := 1 / math.Sqrt(lambda)
+    for i := range h {
+        h[i] *= r
+    }
+    return h, vol * r * r * r
+}
 ```
 
 With $400$ steps, `TestGradient` finds the volume $2\sqrt5$ within $10^{-6}$, the six areas within $10^{-5}$, and $h_1 + h_2 = \sqrt5$, the length of the prism.

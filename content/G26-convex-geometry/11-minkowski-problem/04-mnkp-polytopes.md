@@ -85,7 +85,7 @@ This is a right triangle with the corner $(-h_2, -h_1)$. Its horizontal leg has 
 Here $V$ is constant on $A$ because three normals in the plane leave no freedom but translations, and $A$ has the dimension $2$ of the translations. With more normals, $A$ is larger than the set of translations, and $V$ has a true maximum. @fig:mnkp-level shows the five normals of @ex:mnkp-pentagon.
 
 ::: figure fig:mnkp-level {fig=g26-mnkp-level width=0.95}
-(a) The normals and lengths of the pentagon of @ex:mnkp-pentagon. After a translation we can take $h_1 = h_5 = 0$, and $A$ becomes the triangle $a_2 h_2 + a_3 h_3 + a_4 h_4 = 1$, $h \ge 0$. The curves are the level curves of $V$ on this triangle, and the dot is the maximum. (b) Polygons $P(h)$ for three points of the triangle; the largest one is $P(h^*)$, a translate of $\lambda P$, where $P$ is the pentagon.
+(a) We use the normals and lengths of the pentagon of @ex:mnkp-pentagon. After a translation we can take $h_1 = h_5 = 0$, and $A$ becomes the triangle $a_2 h_2 + a_3 h_3 + a_4 h_4 = 1$, $h \ge 0$. The curves are the level curves of $V$ on this triangle, and the dot is the maximum. (b) Polygons $P(h)$ for three points of the triangle; the largest one is $P(h^*)$, a translate of $\lambda P$, where $P$ is the pentagon.
 :::
 
 A computer finds the maximum by steps along the gradient. The gradient of $V$ is the vector of the facet areas, and the step must stay on the hyperplane $\sum_i a_i h_i = 1$:
