@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-intl-mono-epi.py in Vietnamese.
+'(a)~a mono: $f(x) = f(x'') \Rightarrow x = x''$': '(a)~một đơn cấu: $f(x) = f(x'') \Rightarrow x = x''$'
+'(b)~an epi: $\forall y \, \exists x \, f(x) = y$': '(b)~một toàn cấu: $\forall y \, \exists x \, f(x) = y$'
+alt:
+  f10-intl-mono-epi: "Hai hình. Trong hình thứ nhất, ba chấm 1, 2, 3 ở bên trái và bốn chấm a, b, c, d ở bên phải, với các mũi tên từ 1 đến a, từ 2 đến c, từ 3 đến d; không có hai mũi tên nào gặp nhau. Chú thích của nó là công thức f của x bằng f của x phẩy kéo theo x bằng x phẩy. Trong hình thứ hai, bốn chấm 1 đến 4 ở bên trái và ba chấm a, b, c ở bên phải, với các mũi tên từ 1 và 2 đến a, từ 3 đến b, từ 4 đến c; mỗi chấm bên phải đều được chạm tới. Chú thích của nó là công thức với mọi y có x với f của x bằng y."

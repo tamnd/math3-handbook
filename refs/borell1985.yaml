@@ -1,0 +1,12 @@
+key: borell1985
+type: article
+authors: [Christer Borell]
+title: Geometric bounds on the Ornstein-Uhlenbeck velocity process
+journal: Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete
+volume: 70
+number: 1
+year: 1985
+pages: 1-13
+doi: 10.1007/BF00532234
+open: false
+note: Proves that parallel half-spaces maximize the probability that two correlated Gaussian vectors lie in two sets of given measures. The entry was checked with Crossref; the paper itself was not read for this book.

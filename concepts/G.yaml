@@ -15083,3 +15083,41 @@
     vi: [g-định lý cho đa diện]
   home: G26/04-face-numbers/08-fltc-upper-bound
   prerequisites: [h-vector, simplicial-polytope]
+- id: brunn-theorem-sections
+  term:
+    en: Brunn's theorem on sections
+    vi: định lý Brunn về thiết diện
+  home: G26/05-brunn-minkowski/03-brmk-sections
+  prerequisites: [convex-body, minkowski-sum, lebesgue-measure]
+  mathlib: none
+- id: grunbaum-inequality
+  term:
+    en: Grünbaum's inequality
+    vi: bất đẳng thức Grünbaum
+  home: G26/05-brunn-minkowski/03-brmk-sections
+  prerequisites: [convex-body, brunn-theorem-sections]
+  mathlib: none
+- id: minkowski-content
+  term:
+    en: Minkowski content
+    vi: dung lượng Minkowski
+  home: G26/05-brunn-minkowski/05-brmk-content
+  prerequisites: [lebesgue-measure, minkowski-sum]
+  mathlib: none
+- id: difference-body
+  term:
+    en: difference body
+    vi: vật thể hiệu
+  forms:
+    en: [difference bodies]
+    vi: [các vật thể hiệu]
+  home: G26/05-brunn-minkowski/06-brmk-difference
+  prerequisites: [convex-body, minkowski-sum]
+  mathlib: none
+- id: rogers-shephard-inequality
+  term:
+    en: Rogers-Shephard inequality
+    vi: bất đẳng thức Rogers-Shephard
+  home: G26/05-brunn-minkowski/06-brmk-difference
+  prerequisites: [difference-body, lebesgue-measure]
+  mathlib: none

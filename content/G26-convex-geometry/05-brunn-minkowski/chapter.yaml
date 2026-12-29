@@ -1,0 +1,5 @@
+title: The Brunn-Minkowski inequality
+budget: 30
+concepts: [brunn-theorem-sections, grunbaum-inequality, difference-body, rogers-shephard-inequality, minkowski-content]
+figures: [g26-brmk-rectangles, g26-brmk-cut, g26-brmk-sections, g26-brmk-centroid, g26-brmk-match, g26-brmk-shell, g26-brmk-hexagon]
+sources: [hugweil2011, hugweil2020, hadwigerohmann1956, grunbaum1960, rogersshephard1957, kuperberg2008, abardiasaoringomez2017, figallimaggipratelli2009, figallimaggipratelli2010, barthe1998, mathlib2026]

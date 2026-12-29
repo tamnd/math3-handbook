@@ -12,7 +12,8 @@ chapters:
   - 03-sheaves-sites
   - 04-giraud
   - 05-elementary-toposes
+  - 06-internal-logic
 source: content/F10-topos-theory/volume.yaml
-source_hash: "f18b1964"
+source_hash: "2da1212c"
 translator: agent
 reviewed_by: ""

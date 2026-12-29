@@ -1,0 +1,12 @@
+key: vocking2003
+type: article
+authors: [Berthold Vöcking]
+title: How asymmetry helps load balancing
+journal: Journal of the ACM
+volume: 50
+number: 4
+year: 2003
+pages: 568-589
+doi: 10.1145/792538.792546
+open: false
+note: The bins are split into d groups, a ball takes one choice in each group, and ties go to the left. The maximum load drops to ln ln n/(d ln phi_d) + O(1), and no sequential rule with d choices does better by more than a constant. A preliminary version is in the proceedings of FOCS 1999, pages 131-140.
