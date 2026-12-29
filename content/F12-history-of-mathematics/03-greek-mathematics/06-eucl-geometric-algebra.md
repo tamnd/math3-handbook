@@ -42,7 +42,7 @@ Earlier in the same note, Heath says that Book II gives geometrical proofs of al
 
 ## What each side explains
 
-The reading as algebra explains some facts about the texts. Van der Waerden argued that no geometric problem leads to propositions like II.1 to II.4 (pp. 152-153). Freudenthal called II.5 and VI.28 badly motivated as geometry, and saw them as algebraic tools inside Greek geometry (p. 154). He also pointed out that VI.28 is stated as a problem to solve, a quadratic problem for a magnitude and not for a number (pp. 154-155).
+The reading as algebra explains some facts about the texts. Van der Waerden wrote that he could find no interesting geometric problem that leads to propositions like II.1 to II.4 (p. 153). Freudenthal called II.5 and VI.28 badly motivated as geometry, and saw them as algebraic tools inside Greek geometry (p. 154). He also pointed out that VI.28 is stated as a problem to solve, a quadratic problem for a magnitude and not for a number (p. 155).
 
 The reading as geometry explains other facts. The texts speak of lines, rectangles and squares and prove their claims by figures, as Heath himself says. They do not write an equation. A problem like VI.28 comes with a condition of possibility and gives a figure, not a list of roots. Unguru held that to read such texts as algebra is "historically inadmissible" (p. 153).
 
