@@ -1,12 +1,12 @@
 ---
 title: "Cắt các đa giác"
 source: content/G26-convex-geometry/12-valuations/01-vltn-opening.md
-source_hash: "60ce3366"
+source_hash: "fceeb1a9"
 translator: agent
 reviewed_by: ""
 ---
 
-Cắt hình chữ nhật $[0, 2] \times [0, 1]$ dọc theo đường thẳng $x = 1$, và đặt nửa bên phải lên trên nửa bên trái. Kết quả là hình vuông đơn vị có chiều cao $2$, nên hai hình chữ nhật $2 \times 1$ và $1 \times 2$ được tạo từ cùng các mảnh. Mục này chỉ ra rằng có thể cắt mỗi đa giác thành các mảnh ghép lại thành một hình vuông có cùng diện tích. Trong không gian, cùng câu hỏi đó có câu trả lời là không, và phần còn lại của chương xuất phát từ lý do của câu trả lời này.
+Cắt hình chữ nhật $[0, 2] \times [0, 1]$ dọc theo đường thẳng $x = 1$, và đặt nửa bên phải lên trên nửa bên trái. Kết quả là hình chữ nhật $[0, 1] \times [0, 2]$ có chiều rộng $1$ và chiều cao $2$, nên hai hình chữ nhật $2 \times 1$ và $1 \times 2$ được tạo từ cùng các mảnh. Mục này chỉ ra rằng có thể cắt mỗi đa giác thành các mảnh ghép lại thành một hình vuông có cùng diện tích. Trong không gian, cùng câu hỏi đó có câu trả lời là không, và phần còn lại của chương xuất phát từ lý do của câu trả lời này.
 
 ## Các cách cắt
 

@@ -29,7 +29,7 @@ By @thm:vltn-hadwiger, $\mu(sK) = \sum_k c_k s^k V_k(K)$. Comparing with $s^j \m
 
 ::: check chk:vltn-hadwiger
 
-1. Write the number of points of a convex body in $\mathbb{R}^1$, that is, $1$, as a combination of $V_0$ and $V_1$, and do the same for the length.
+1. Write the Euler characteristic of a convex body in $\mathbb{R}^1$, that is, the constant $1$, as a combination of $V_0$ and $V_1$, and do the same for the length.
 2. Which combination of $V_0, V_1, V_2$ is $\operatorname{area}(K + B)$ for $K \subseteq \mathbb{R}^2$?
 3. Is $\mu(K) = V_1(K)^2$ a valuation? Use @thm:vltn-hadwiger and the degree of homogeneity.
 :::

@@ -2,7 +2,7 @@
 title: Cutting polygons
 ---
 
-Cut the rectangle $[0, 2] \times [0, 1]$ along the line $x = 1$, and put the right half on top of the left half. The result is the unit square with the height $2$, so the two rectangles $2 \times 1$ and $1 \times 2$ are made of the same pieces. This section shows that each polygon can be cut into pieces that make up a square of the same area. In space the same question has the answer no, and the rest of the chapter grows out of the reason.
+Cut the rectangle $[0, 2] \times [0, 1]$ along the line $x = 1$, and put the right half on top of the left half. The result is the rectangle $[0, 1] \times [0, 2]$ with the width $1$ and the height $2$, so the two rectangles $2 \times 1$ and $1 \times 2$ are made of the same pieces. This section shows that each polygon can be cut into pieces that make up a square of the same area. In space the same question has the answer no, and the rest of the chapter grows out of the reason.
 
 ## Cuts
 

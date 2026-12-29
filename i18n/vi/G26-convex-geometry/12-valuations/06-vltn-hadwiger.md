@@ -1,7 +1,7 @@
 ---
 title: "Định lý Hadwiger"
 source: content/G26-convex-geometry/12-valuations/06-vltn-hadwiger.md
-source_hash: "93d93ec1"
+source_hash: "516ae6a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Theo @thm:vltn-hadwiger, $\mu(sK) = \sum_k c_k s^k V_k(K)$. So sánh với $s^j 
 
 ::: check chk:vltn-hadwiger
 
-1. Hãy viết số điểm của một vật thể lồi trong $\mathbb{R}^1$, tức là $1$, dưới dạng một tổ hợp của $V_0$ và $V_1$, và làm tương tự cho độ dài.
+1. Hãy viết đặc trưng Euler của một vật thể lồi trong $\mathbb{R}^1$, tức là hằng số $1$, dưới dạng một tổ hợp của $V_0$ và $V_1$, và làm tương tự cho độ dài.
 2. Tổ hợp nào của $V_0, V_1, V_2$ bằng $\operatorname{area}(K + B)$ với $K \subseteq \mathbb{R}^2$?
 3. Hàm $\mu(K) = V_1(K)^2$ có phải là một hàm định giá không? Hãy dùng @thm:vltn-hadwiger và bậc thuần nhất.
 :::
