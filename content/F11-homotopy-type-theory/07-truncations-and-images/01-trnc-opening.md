@@ -1,8 +1,8 @@
 ---
-title: Questions that ignore the choice
+title: There is one, but which?
 ---
 
-A drawer holds some socks. Some questions about the drawer have an answer that does not depend on which sock you take out. "Is the drawer empty?" is one of them. "How many colors are in the drawer?" is another. Other questions depend on the sock: "Is this sock red?" has one answer for a red sock and another for a blue sock.
+A drawer holds some socks. Some questions about the drawer have an answer that does not depend on which sock you take out. "Is the drawer empty?" is one of them. "How many colors are in the drawer?" is another. Other questions depend on the sock: "Is this sock red?" has one answer for a red sock and another for a blue sock. Before you read on, make a list of five questions of each kind.
 
 Type theory has the same split. Let $A$ be a type, for example the type of the socks. A proof of $A$ is an element of $A$, and so it names one sock. Often we want less: we want to say that $A$ has an element without naming one. Then the proof must not carry the choice. This chapter adds a type $\lVert A \rVert$, the propositional truncation of $A$, for this purpose. It has a point for each element of $A$, and any two of its points are equal. So it is a proposition in the sense of Chapter 5, and it remembers only whether $A$ has an element.
 

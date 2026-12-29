@@ -1,5 +1,5 @@
 ---
-title: The propositional truncation
+title: Propositional truncation and logic
 ---
 
 This section adds the propositional truncation $\lVert A \rVert$ to the type theory, as the case $n = -1$ of the third scheme of @sec:mltt-axioms. Then we use it for logic: "there merely exists" and "merely or". The section ends with three facts on choice. A function that is unique up to paths can be taken out of a truncation. A choice of an element from $\lVert A \rVert$ for all $A$ at once contradicts univalence. The axiom of choice for sets is a named hypothesis, and this chapter does not assume it.
