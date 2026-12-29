@@ -10,7 +10,7 @@ Bây giờ bạn có thể thiết kế một thuật toán mà trong đó đồ
 
 ## D16 Giả ngẫu nhiên
 
-Cuốn sách này dùng các bit ngẫu nhiên thoải mái. D16 hỏi một thuật toán cần ít bit ngẫu nhiên đến mức nào. Nó dựng các đồ thị giãn nở, mà trên đó một bước ngẫu nhiên ngắn hoạt động gần giống một dãy các điểm độc lập, và nó dựng các bộ trích ngẫu nhiên cùng các bộ sinh ra các bit trông ngẫu nhiên đối với một lớp phép thử cho trước. Một mục đích là chạy các thuật toán với ít bộ nhớ mà không cần đồng xu. Bạn cần các Chương 1 đến 5 của cuốn sách này, trước hết là các bước ngẫu nhiên của Chương 5 và tính độc lập giới hạn của Chương 3.
+Cuốn sách này dùng các bit ngẫu nhiên thoải mái. D16 hỏi một thuật toán cần ít bit ngẫu nhiên đến mức nào. Nó dựng các đồ thị giãn nở, mà trên đó một bước ngẫu nhiên ngắn hoạt động gần giống một dãy các điểm độc lập, và nó dựng các bộ trích ngẫu nhiên cùng các bộ sinh bit trông ngẫu nhiên đối với một lớp phép thử cho trước. Một mục đích là chạy các thuật toán với ít bộ nhớ mà không cần đồng xu. Bạn cần các Chương 1 đến 5 của cuốn sách này, nhất là các bước ngẫu nhiên của Chương 5 và tính độc lập giới hạn của Chương 3.
 
 ## D14 Độ phức tạp tính toán
 

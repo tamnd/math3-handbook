@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hãy nhìn lại @fig:mcut-survive. Các phép co đầu tiên thì an toàn: từ 10 đỉnh xuống 7 đỉnh, lát cắt nhỏ nhất sống sót với xác suất ít nhất là $7 \cdot 6/(10 \cdot 9) = 7/15$, còn năm thừa số sau đó cùng nhau chỉ cho $1/21$. Các lần chạy lặp lại của @alg:mcut-contract lặp lại phần an toàn cũng nhiều lần như phần rủi ro. Karger và Stein làm phần an toàn một lần và lặp lại phần rủi ro [@kargerstein1996]. Họ co các cạnh cho đến khi còn khoảng $n/\sqrt{2}$ đỉnh, lúc đó lát cắt vẫn sống sót với xác suất khoảng $1/2$. Sau đó họ rẽ thành hai bản sao độc lập của phần còn lại, và họ làm như vậy trong mỗi bản sao.
+Hãy nhìn lại @fig:mcut-survive. Các phép co đầu tiên thì an toàn: từ 10 đỉnh xuống 7 đỉnh, lát cắt nhỏ nhất sống sót với xác suất ít nhất là $7 \cdot 6/(10 \cdot 9) = 7/15$, còn năm thừa số sau đó cùng nhau chỉ cho $1/21$. Các lần chạy lặp lại của @alg:mcut-contract lặp lại phần an toàn cũng nhiều lần như phần rủi ro. Karger và Stein làm phần an toàn một lần và lặp lại phần rủi ro [@kargerstein1996]. Họ co các cạnh cho đến khi còn khoảng $n/\sqrt{2}$ đỉnh, lúc đó lát cắt vẫn sống sót với xác suất khoảng $1/2$. Sau đó họ rẽ nhánh thành hai bản sao độc lập của phần còn lại, và họ làm như vậy trong mỗi bản sao.
 
 ## Thuật toán
 
@@ -98,20 +98,20 @@ Phần 3. Một lần chạy thành công với xác suất $q \ge 1/(\log_2 n +
 :::
 
 ::: example ex:mcut-ks7 (Bảy đỉnh)
-Với $n = 7$, thuật toán co hai lần, một cách độc lập, xuống $\lceil 1 + 7/\sqrt{2} \, \rceil = 6$ đỉnh, rồi mỗi bản sao thực hiện một lần chạy của @alg:mcut-contract theo dòng 2. Một lát cắt nhỏ nhất cố định sống sót qua việc co xuống 6 đỉnh với xác suất ít nhất là $\frac{6 \cdot 5}{7 \cdot 6} = \frac57$. Sau đó lần chạy trên 6 đỉnh trả về nó với xác suất ít nhất là $\frac{1}{15}$. Vậy mỗi nhánh trả về nó với xác suất ít nhất là $\frac57 \cdot \frac{1}{15} = \frac{1}{21}$. Hai nhánh độc lập cho ít nhất $1 - (20/21)^2 = 41/441 \approx 0.093$. Một lần chạy của @alg:mcut-contract trên 7 đỉnh có cận $1/21 \approx 0.048$, và hai nhánh gần như nhân đôi cận này, với khoảng hai lần công việc.
+Với $n = 7$, thuật toán co hai lần, một cách độc lập, xuống $\lceil 1 + 7/\sqrt{2} \, \rceil = 6$ đỉnh, rồi mỗi bản sao thực hiện một lần chạy của @alg:mcut-contract theo dòng 2. Một lát cắt nhỏ nhất cố định sống sót qua việc co xuống 6 đỉnh với xác suất ít nhất là $\frac{6 \cdot 5}{7 \cdot 6} = \frac57$. Sau đó lần chạy trên 6 đỉnh trả về nó với xác suất ít nhất là $\frac{1}{15}$. Vậy mỗi nhánh trả về nó với xác suất ít nhất là $\frac57 \cdot \frac{1}{15} = \frac{1}{21}$. Hai nhánh độc lập cho ít nhất $1 - (20/21)^2 = 41/441 \approx 0.093$. Một lần chạy của @alg:mcut-contract trên 7 đỉnh có cận $1/21 \approx 0.048$, và hai nhánh gần như nhân đôi cận này, với khối lượng công việc khoảng gấp đôi.
 :::
 
 ::: example ex:mcut-ks16 (Phép đệ quy với 16 đỉnh)
 Với $n = 16$, các kích thước là $16, 13, 11, 9, 8, 7, 6$, nên $D = 6$, như trong @fig:mcut-recursion. Sáu lần co giữ được một lát cắt nhỏ nhất cố định với các xác suất $\frac{13 \cdot 12}{16 \cdot 15} = \frac{13}{20}$, rồi $\frac{55}{78}$, $\frac{36}{55}$, $\frac79$, $\frac34$ và $\frac57$, mỗi số đều lớn hơn $1/2$. Chương trình của chúng tôi áp dụng hệ thức truy hồi với các thừa số chính xác này và với $2/(6 \cdot 5) = 1/15$ ở dưới cùng, và được một xác suất thành công ít nhất là $0.3657$. Một lần chạy của @alg:mcut-contract có cận $1/120$, và cần 55 lần chạy để đạt $0.3657$ bằng cận đó. Hãy tính một bước cho mỗi ô của một bảng, và cho một lần co từ $n_d$ đỉnh tốn $n_d^2$ bước. Mỗi lần gọi ở trên mức dưới cùng thực hiện hai lần co, và mỗi lần gọi trong 64 lần gọi ở dưới cùng thực hiện một lần chạy trên 6 đỉnh. Vậy cây tốn $\sum_{d=0}^{5} 2^{d+1} n_d^2 + 2^6 \cdot 6^2 = 10940$ bước, so với $55 \cdot 16^2 = 14080$ cho 55 lần chạy.
 :::
 
-Phần lợi tăng theo $n$. Với $n = 100$, cây có độ sâu 12, và cùng phép tính đó cho một xác suất thành công ít nhất là $0.3088$. Với dạng chính xác $(1 - 0.3088)^k \le 1/100$, mười ba lần chạy đạt sai số nhiều nhất là $1/100$, so với 22794 lần chạy của @alg:mcut-contract trong @ex:mcut-hundred. Với $n = 10^6$, độ sâu là 39 và cận là $0.1035$, trong khi $1/(\log_2 n + 19)$ chỉ là $0.0257$. @exr:mcut-ks-recurrence chỉ ra rằng hệ thức truy hồi của chứng minh cho khoảng $2/\log_2 n$ với $n$ lớn, nên phần 1 yếu hơn hệ thức truy hồi một thừa số khoảng 2.
+Lợi ích tăng theo $n$. Với $n = 100$, cây có độ sâu 12, và cùng phép tính đó cho một xác suất thành công ít nhất là $0.3088$. Với dạng chính xác $(1 - 0.3088)^k \le 1/100$, mười ba lần chạy đạt sai số nhiều nhất là $1/100$, so với 22794 lần chạy của @alg:mcut-contract trong @ex:mcut-hundred. Với $n = 10^6$, độ sâu là 39 và cận là $0.1035$, trong khi $1/(\log_2 n + 19)$ chỉ là $0.0257$. @exr:mcut-ks-recurrence chỉ ra rằng hệ thức truy hồi của chứng minh cho khoảng $2/\log_2 n$ với $n$ lớn, nên phần 1 yếu hơn hệ thức truy hồi một thừa số khoảng 2.
 
 Phép đệ quy cũng cần ít bộ nhớ. Hãy chạy hai bản sao lần lượt, và chỉ giữ các bảng trên đường đi từ gốc tới lần gọi hiện tại. Như trong chứng minh, bảng ở độ sâu $d$ có $n_d^2 \le 2c_0^2 + 2n^2/2^d$ ô. Vậy đường đi này giữ nhiều nhất $2c_0^2 (D + 1) + 4n^2 = O(n^2)$ ô, bằng kích thước bảng của $G$ sai khác một thừa số hằng.
 
 Thừa số $1/\sqrt{2}$ cân bằng hai bản sao với rủi ro của mỗi lần co. Giả sử thay vào đó mỗi lần gọi co xuống khoảng $n/2$ đỉnh. Khi đó một lát cắt nhỏ nhất cố định sống sót qua mỗi lần co với xác suất khoảng $1/4$, và hệ thức truy hồi của chứng minh trở thành
 $$ p(n) \ge 1 - \Bigl(1 - \frac{p(n/2)}{4}\Bigr)^2 = \frac{p(n/2)}{2} - \frac{p(n/2)^2}{16} . $$
-Cận sẽ giảm một nửa ở mỗi mức trong khoảng $\log_2 n$ mức và kết thúc ở cấp $1/n$. Một lần chạy sẽ mất $O(n^2)$ bước, nhưng sai số $1/n$ sẽ cần cỡ $n \ln n$ lần chạy. Với $1/\sqrt{2}$, mỗi bản sao trong hai bản sao giữ được lát cắt với xác suất khoảng $1/2$, và $2 \cdot \frac12 = 1$. Chứng minh chỉ ra rằng khi đó cận chỉ giảm xuống cấp $1/\log_2 n$.
+Cận sẽ giảm một nửa ở mỗi mức trong khoảng $\log_2 n$ mức và kết thúc ở cỡ $1/n$. Một lần chạy sẽ mất $O(n^2)$ bước, nhưng sai số $1/n$ sẽ cần cỡ $n \ln n$ lần chạy. Với $1/\sqrt{2}$, mỗi bản sao trong hai bản sao giữ được lát cắt với xác suất khoảng $1/2$, và $2 \cdot \frac12 = 1$. Chứng minh chỉ ra rằng khi đó cận chỉ giảm xuống cỡ $1/\log_2 n$.
 
 ::: check chk:mcut-karger-stein
 

@@ -14,7 +14,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 1. Cho $\sigma$ là một hoán vị ngẫu nhiên đều của $\{1, \dots, 10\}$. Hãy tìm số kỳ vọng các $i$ có $\sigma(i) = i$. Sau đó tìm số kỳ vọng các $i \le 9$ có $\sigma(i + 1) = \sigma(i) + 1$.
 2. Một chương trình luôn cho câu trả lời đúng, và thời gian chạy trung bình của nó là 2 giây trên mỗi đầu vào. Hãy chặn xác suất để một lần chạy mất từ 10 giây trở lên. Bạn dừng chương trình sau 10 giây và chạy lại nó với các bit ngẫu nhiên mới. Hãy chặn xác suất để ba lần thử đầu tiên đều bị dừng.
-3. Bạn tung một đồng xu cân đối 100 lần. Hãy dùng bất đẳng thức Chebyshev để chặn xác suất số lần ngửa khác 50 từ 10 trở lên.
+3. Bạn tung một đồng xu cân đối 100 lần. Hãy dùng bất đẳng thức Chebyshev để chặn xác suất số lần ngửa lệch khỏi 50 từ 10 trở lên.
 4. Gọi $S_n$ là số lần ngửa trong $n$ lần tung một đồng xu cân đối. Hãy dùng cận Chernoff, $\mathbb{P}(S_n \ge a) \le e^{-ta}\, \mathbb{E}[e^{t S_n}]$ với $t \ge 0$, để chứng minh $\mathbb{P}(S_n \ge 0.6\, n) \le e^{-nD}$ với $D = 0.6 \ln 1.2 + 0.4 \ln 0.8$. Hãy tính cận này với $n = 100$.
 5. Một bước ngẫu nhiên trên các số nguyên bắt đầu tại 3. Ở mỗi bước nó đi sang phải hoặc sang trái 1 đơn vị, mỗi hướng với xác suất $\frac12$, một cách độc lập. Nó dừng khi tới 0 hoặc 10. Hãy tìm xác suất để nó dừng tại 10, và số bước trung bình.
 
@@ -26,7 +26,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 ## Phương pháp xác suất
 
 8. Mỗi mệnh đề tuyển của một công thức có đúng 10 literal với 10 biến khác nhau. Mỗi mệnh đề tuyển có chung biến với nhiều nhất $d$ mệnh đề tuyển khác. Hãy tìm $d$ lớn nhất mà với nó dạng đối xứng của bổ đề địa phương chứng minh rằng công thức thỏa được.
-9. Chứng minh rằng có thể tô các cạnh của đồ thị đầy đủ $K_{100}$ bằng màu đỏ và màu xanh sao cho không có 10 đỉnh nào sinh ra một đồ thị đầy đủ có một màu.
+9. Chứng minh rằng có thể tô các cạnh của đồ thị đầy đủ $K_{100}$ bằng màu đỏ và màu xanh sao cho không có 10 đỉnh nào sinh ra một đồ thị đầy đủ cùng màu.
 
 ## Đồ thị
 

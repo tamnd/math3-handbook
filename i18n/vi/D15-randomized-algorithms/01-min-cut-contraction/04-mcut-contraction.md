@@ -20,9 +20,9 @@ Vậy $G/e$ có ít hơn $G$ một đỉnh, và nó mất đúng các cạnh gi�
 Một phép co cạnh trong một đa đồ thị. Bên trái: các đỉnh $u, v, w, x$ với hai cạnh song song giữa $u$ và $v$, và các cạnh $uw$, $vw$, $vx$ và $wx$; một cạnh $uv$ được vẽ có màu. Ở giữa: sau khi co cạnh đó, cạnh $uv$ kia sẽ là một khuyên tại đỉnh mới $uv$, được vẽ bằng nét đứt. Bên phải: khuyên đã bị bỏ, và còn bốn cạnh; các cạnh $uw$ và $vw$ bây giờ là hai cạnh song song giữa $uv$ và $w$.
 :::
 
-Hai sự kiện về phép co cạnh là nền của toàn bộ phân tích. Cho $\lambda(G)$ là kích thước của một lát cắt nhỏ nhất, như trong Mục 1.2.
+Hai nhận xét về phép co cạnh là nền của toàn bộ phân tích. Cho $\lambda(G)$ là kích thước của một lát cắt nhỏ nhất, như trong Mục 1.2.
 
-Thứ nhất, một lát cắt của $G/e$ là một lát cắt của $G$. Một tập $S'$ các đỉnh của $G/e$ cho tập $S$ gồm các đỉnh của $G$ trong các nhóm của $S'$. Một cạnh của $G/e$ nối $S'$ với phần bù của nó đúng khi cạnh của $G$ sinh ra nó nối $S$ với phần bù của $S$. Vậy lát cắt của $S'$ trong $G/e$ có cùng các cạnh như lát cắt của $S$ trong $G$. Do đó $\lambda(G/e) \ge \lambda(G)$. Các lát cắt của $G$ sống sót trong $G/e$ là các lát cắt có $u$ và $v$ ở cùng một phía, tức là các lát cắt không chứa cạnh nào giữa $u$ và $v$.
+Thứ nhất, một lát cắt của $G/e$ là một lát cắt của $G$. Một tập $S'$ các đỉnh của $G/e$ cho tập $S$ gồm các đỉnh của $G$ trong các nhóm của $S'$. Một cạnh của $G/e$ nối $S'$ với phần bù của nó khi và chỉ khi cạnh của $G$ sinh ra nó nối $S$ với phần bù của $S$. Vậy lát cắt của $S'$ trong $G/e$ có cùng các cạnh như lát cắt của $S$ trong $G$. Do đó $\lambda(G/e) \ge \lambda(G)$. Các lát cắt của $G$ sống sót trong $G/e$ là các lát cắt có $u$ và $v$ ở cùng một phía, tức là các lát cắt không chứa cạnh nào giữa $u$ và $v$.
 
 Thứ hai, nếu $\lambda(G) = k$ và $G$ có $n$ đỉnh, thì $G$ có ít nhất $nk/2$ cạnh. Với mỗi đỉnh $z$, tập $\{z\}$ là một phía của một lát cắt, và lát cắt này gồm các cạnh tại $z$. Vậy mỗi bậc ít nhất là $k$, và tổng của $n$ bậc đếm mỗi cạnh hai lần.
 
@@ -77,11 +77,11 @@ $$ \frac{2}{n(n-1)} = \binom{n}{2}^{-1} . $$
 ::: proof
 Cho $C = (S, V \setminus S)$ và $k = \lambda(G) = |C|$. Khi đó $k \ge 1$, vì $G$ liên thông. Với $j = 1, \dots, n - 2$, gọi $E_j$ là biến cố cạnh của vòng $j$ không thuộc $C$.
 
-Giả sử $E_1, \dots, E_j$ xảy ra, và gọi $H$ là đa đồ thị sau $j$ vòng. Mỗi vòng đã gộp hai đầu của một cạnh không thuộc $C$, và hai đầu này ở cùng một phía của $C$. Vậy, theo quy nạp trên các vòng, mỗi nhóm nằm bên trong $S$ hoặc bên trong $V \setminus S$. Khi đó không cạnh nào của $C$ trở thành khuyên, cả $k$ cạnh của $C$ đều là cạnh của $H$, và chúng tạo thành một lát cắt của $H$. Đa đồ thị $H$ có $n - j$ đỉnh, và $\lambda(H) \ge \lambda(G) = k$ theo sự kiện thứ nhất ở trên. Theo sự kiện thứ hai, $H$ có ít nhất $(n - j)k/2$ cạnh.
+Giả sử $E_1, \dots, E_j$ xảy ra, và gọi $H$ là đa đồ thị sau $j$ vòng. Mỗi vòng đã gộp hai đầu của một cạnh không thuộc $C$, và hai đầu này ở cùng một phía của $C$. Vậy, theo quy nạp trên các vòng, mỗi nhóm nằm bên trong $S$ hoặc bên trong $V \setminus S$. Khi đó không cạnh nào của $C$ trở thành khuyên, cả $k$ cạnh của $C$ đều là cạnh của $H$, và chúng tạo thành một lát cắt của $H$. Đa đồ thị $H$ có $n - j$ đỉnh, và $\lambda(H) \ge \lambda(G) = k$ theo nhận xét thứ nhất ở trên. Theo nhận xét thứ hai, $H$ có ít nhất $(n - j)k/2$ cạnh.
 
-Khi biết các lựa chọn của $j$ vòng đầu, vòng $j + 1$ chọn một cạnh đều của $H$. Nó chọn một cạnh của $C$ với xác suất nhiều nhất là
+Khi biết các lựa chọn của $j$ vòng đầu, vòng $j + 1$ chọn đều một cạnh của $H$. Nó chọn một cạnh của $C$ với xác suất nhiều nhất là
 $$ \frac{k}{(n - j)k/2} = \frac{2}{n - j} . $$
-Điều này đúng với mỗi quá trình đã qua trong $E_1 \cap \dots \cap E_j$, nên $\mathbb{P}(E_{j+1} \mid E_1 \cap \dots \cap E_j) \ge 1 - 2/(n - j)$.
+Điều này đúng với mỗi diễn biến của các vòng trước nằm trong $E_1 \cap \dots \cap E_j$, nên $\mathbb{P}(E_{j+1} \mid E_1 \cap \dots \cap E_j) \ge 1 - 2/(n - j)$.
 
 Nếu cả $n - 2$ biến cố đều xảy ra, thì mỗi nhóm trong hai nhóm cuối cùng nằm ở một phía của $C$. Cả hai phía đều khác rỗng, nên hai nhóm là $S$ và $V \setminus S$, và thuật toán trả về $C$. Theo quy tắc nhân các xác suất có điều kiện, xác suất của điều này ít nhất là
 $$
@@ -103,7 +103,7 @@ Hãy theo dõi chứng minh với $K_4$ và lát cắt $C$ của đỉnh $d$, v�
 Tính liên thông của $G$ là quan trọng. Một đa đồ thị không liên thông có $\lambda(G) = 0$, và cận về bậc không nói gì cả. Chẳng hạn, đồ thị có 6 đỉnh và không có cạnh nào có $2^5 - 1 = 31$ lát cắt, tất cả có kích thước 0, và dòng 3 không tìm được cạnh nào.
 
 ::: pitfall pit:mcut-merge (Gộp các cạnh song song)
-Đừng gộp các cạnh song song sau một phép co cạnh. Trong $K_4$, sau khi co $ab$, một đồ thị đơn sẽ là tam giác trên $ab$, $c$ và $d$. Một cạnh đều của tam giác là $cd$ với xác suất $1/3$ thay vì $1/5$, nên trò chơi sẽ thành công với xác suất $2/3$ thay vì $4/5$. Lát cắt cuối cùng cũng sẽ có kích thước sai: tam giác cho một cạnh giữa $abc$ và $d$, nhưng $K_4$ có ba. Trong chứng minh, đỉnh $ab$ của tam giác có bậc 2, nhỏ hơn $\lambda(K_4) = 3$, nên phép đếm $(n - j)k/2$ cạnh không còn đúng.
+Đừng gộp các cạnh song song sau một phép co cạnh. Trong $K_4$, sau khi co $ab$, một đồ thị đơn sẽ là tam giác trên $ab$, $c$ và $d$. Một cạnh được chọn đều của tam giác là $cd$ với xác suất $1/3$ thay vì $1/5$, nên trò chơi sẽ thành công với xác suất $2/3$ thay vì $4/5$. Lát cắt cuối cùng cũng sẽ có kích thước sai: tam giác cho một cạnh giữa $abc$ và $d$, nhưng $K_4$ có ba. Trong chứng minh, đỉnh $ab$ của tam giác có bậc 2, nhỏ hơn $\lambda(K_4) = 3$, nên phép đếm $(n - j)k/2$ cạnh không còn đúng.
 :::
 
 ## Bao nhiêu lần chạy

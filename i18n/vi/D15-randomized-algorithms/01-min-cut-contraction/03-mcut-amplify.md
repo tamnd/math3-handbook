@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hai loại của Mục 1.2 gần nhau. Một thuật toán Las Vegas được dừng đúng lúc trở thành một thuật toán Monte Carlo, và một thuật toán Monte Carlo mà các câu trả lời kiểm tra được trở thành một thuật toán Las Vegas. Việc lặp lại làm cho sai số của một thuật toán Monte Carlo nhỏ tùy ý. Mục này chứng minh ba sự kiện đó, và phần còn lại của chương dùng sự kiện thứ ba.
+Hai loại của Mục 1.2 gần nhau. Một thuật toán Las Vegas được dừng đúng lúc trở thành một thuật toán Monte Carlo, và một thuật toán Monte Carlo mà các câu trả lời kiểm tra được trở thành một thuật toán Las Vegas. Việc lặp lại làm cho sai số của một thuật toán Monte Carlo nhỏ tùy ý. Mục này chứng minh ba điều đó, và phần còn lại của chương dùng điều thứ ba.
 
 ## Dừng sớm
 
@@ -26,7 +26,7 @@ Cho $B$ là một thuật toán Monte Carlo với cận thời gian $t(n)$ và x
 :::
 
 ::: proof
-Cố định $x$, viết $q = q(n)$, và gọi $N$ là số vòng mà $B'$ thực hiện, với $N = \infty$ nếu nó không bao giờ dừng. Vòng $j$ diễn ra đúng khi $N > j - 1$. Biến cố này chỉ phụ thuộc vào các số ngẫu nhiên của các vòng trước vòng $j$. Việc vòng $j$ có thất bại không chỉ phụ thuộc vào các số ngẫu nhiên của riêng nó, và nó thất bại với xác suất nhiều nhất là $1 - q$. Hai tập số này độc lập, nên
+Cố định $x$, viết $q = q(n)$, và gọi $N$ là số vòng mà $B'$ thực hiện, với $N = \infty$ nếu nó không bao giờ dừng. Vòng $j$ diễn ra khi và chỉ khi $N > j - 1$. Biến cố này chỉ phụ thuộc vào các số ngẫu nhiên của các vòng trước vòng $j$. Việc vòng $j$ có thất bại không chỉ phụ thuộc vào các số ngẫu nhiên của riêng nó, và nó thất bại với xác suất nhiều nhất là $1 - q$. Hai tập số này độc lập, nên
 $$ \mathbb{P}(N > j) = \mathbb{P}(N > j - 1 \text{ và vòng } j \text{ thất bại}) \le (1 - q) \, \mathbb{P}(N > j - 1) . $$
 Theo quy nạp, $\mathbb{P}(N > j) \le (1 - q)^j$ với mỗi $j \ge 0$. Vậy $\mathbb{P}(N = \infty) = 0$, và $B'$ dừng với xác suất 1. Nó chỉ đưa ra một câu trả lời khi $C$ chấp nhận câu trả lời đó, nên mỗi câu trả lời đều đúng, và $B'$ là một thuật toán Las Vegas.
 
@@ -35,7 +35,7 @@ $$ \mathbb{E}[N] = \sum_{j \ge 0} \mathbb{P}(N > j) \le \sum_{j \ge 0} (1 - q)^j
 Mỗi vòng mất nhiều nhất $t(n) + t'(n)$ bước, nên thời gian của $B'$ nhiều nhất là $N (t(n) + t'(n))$, và trung bình của nó nhiều nhất là $(t(n) + t'(n))/q$.
 :::
 
-Cận cho thời gian của một vòng làm cho chứng minh ngắn. Thay vào đó, giả sử chỉ có trung bình thời gian của một vòng nhiều nhất là $s(n)$. Các vòng chạy $B$ và $C$ trên cùng một $x$ với các số ngẫu nhiên mới, nên chúng độc lập và có cùng một phân phối. Cho $\mathcal{F}_j$ chứa các số ngẫu nhiên của các vòng từ 1 đến $j$. Khi đó $N$ là một thời điểm dừng đối với $(\mathcal{F}_j)$, và $\mathbb{E}[N] \le 1/q(n)$ theo chứng minh trên. Vậy đẳng thức Wald cho một tổng được dừng tại một thời điểm dừng (@thm:mart-wald) cho cận $s(n)/q(n)$.
+Cận cho thời gian của một vòng làm cho chứng minh ngắn. Thay vào đó, giả sử ta chỉ biết thời gian trung bình của một vòng nhiều nhất là $s(n)$. Các vòng chạy $B$ và $C$ trên cùng một $x$ với các số ngẫu nhiên mới, nên chúng độc lập và có cùng một phân phối. Cho $\mathcal{F}_j$ chứa các số ngẫu nhiên của các vòng từ 1 đến $j$. Khi đó $N$ là một thời điểm dừng đối với $(\mathcal{F}_j)$, và $\mathbb{E}[N] \le 1/q(n)$ theo chứng minh trên. Vậy đẳng thức Wald cho một tổng được dừng tại một thời điểm dừng (@thm:mart-wald) cho cận $s(n)/q(n)$.
 
 ::: example ex:mcut-quicksort-restart (Sắp xếp nhanh có dừng và chạy lại)
 Cho $n = 1000$, và đếm các phép so sánh thay cho các bước. Theo @thm:srt-quicksort-expected, sắp xếp nhanh ngẫu nhiên hóa thực hiện trung bình $2 \cdot 1001 \, H_{1000} - 4000 \approx 10985.9$ phép so sánh trên mỗi đầu vào gồm 1000 khóa phân biệt. Cho $A'$ dừng nó với câu trả lời “thất bại” sau $21972 = 2 \cdot 10986$ phép so sánh. Theo bất đẳng thức Markov, như trong chứng minh của @prop:mcut-stop-early, $A'$ thất bại với xác suất nhiều nhất là $1/2$.
@@ -63,7 +63,7 @@ Câu trả lời kết hợp chỉ sai nếu mỗi lần chạy trong $k$ lần 
 Với bất đẳng thức thứ hai, ta chỉ ra $1 - y \le e^{-y}$ với mỗi số thực $y$. Hàm $f(y) = e^{-y} - 1 + y$ có $f(0) = 0$ và $f'(y) = 1 - e^{-y}$, âm với $y < 0$ và dương với $y > 0$. Vậy $f$ có giá trị nhỏ nhất bằng 0 tại $y = 0$. Với $y = q$ và $1 - q \ge 0$, ta được $(1 - q)^k \le (e^{-q})^k = e^{-qk}$. Cuối cùng, $e^{-qk} \le \delta$ đúng khi và chỉ khi $qk \ge \ln(1/\delta)$.
 :::
 
-Một phép thử với $q = 1/2$ cần $k \ge 2 \ln 10^6 \approx 27.6$ lần chạy cho $\delta = 10^{-6}$ theo cận $e^{-qk}$. Dạng chính xác $(1/2)^k \le 10^{-6}$ chỉ cần $k \ge 20$, vì $2^{20} > 10^6$. Cận $e^{-qk}$ mất ít khi $q$ nhỏ, và đó là trường hợp của thuật toán co cạnh.
+Một phép thử với $q = 1/2$ cần $k \ge 2 \ln 10^6 \approx 27.6$ lần chạy cho $\delta = 10^{-6}$ theo cận $e^{-qk}$. Dạng chính xác $(1/2)^k \le 10^{-6}$ chỉ cần $k \ge 20$, vì $2^{20} > 10^6$. Cận $e^{-qk}$ hao hụt rất ít khi $q$ nhỏ, và đó là trường hợp của thuật toán co cạnh.
 
 ::: check chk:mcut-amplify
 

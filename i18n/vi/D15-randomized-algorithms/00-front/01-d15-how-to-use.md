@@ -22,18 +22,18 @@ Mười hai chương của cuốn sách này, với tên ngắn. Các khung củ
 
 ## Vì sao nên đọc
 
-Đồng xu làm cho nhiều thuật toán đơn giản và nhanh. Một phần tử chốt ngẫu nhiên làm cho sắp xếp nhanh chạy nhanh trên mọi đầu vào, và một hàm băm ngẫu nhiên rải đều mọi tập khóa trên một bảng. Một bước ngẫu nhiên khám phá một đồ thị với ít bộ nhớ. Một bản phác ngẫu nhiên của một luồng dữ liệu dài trả lời các câu hỏi về luồng chỉ với vài từ bộ nhớ. Với việc đếm, đồng xu còn làm được nhiều hơn: một mẫu ngẫu nhiên của một tập lớn các đối tượng cho biết tập đó lớn đến mức nào.
+Đồng xu làm cho nhiều thuật toán đơn giản và nhanh. Một phần tử chốt ngẫu nhiên làm cho sắp xếp nhanh chạy nhanh trên mọi đầu vào, và một hàm băm ngẫu nhiên rải mọi tập khóa lên một bảng. Một bước ngẫu nhiên khám phá một đồ thị với ít bộ nhớ. Một bản phác ngẫu nhiên của một luồng dữ liệu dài trả lời các câu hỏi về luồng chỉ với vài từ bộ nhớ. Với việc đếm, đồng xu còn làm được nhiều hơn: một mẫu ngẫu nhiên của một tập lớn các đối tượng cho biết tập đó lớn đến mức nào.
 
 Khi học xong cuốn sách, bạn có thể:
 
 - tìm một lát cắt nhỏ nhất bằng phép co cạnh, chặn số lát cắt nhỏ nhất, và biến một thuật toán Monte Carlo thành một thuật toán có sai số nhỏ hơn;
 - chứng minh các cận Chernoff dạng nhân và dùng chúng cho mô hình bỏ bi vào hộp, với một và với hai lựa chọn;
 - dựng một bảng băm hoàn hảo trong thời gian kỳ vọng tuyến tính, phân tích băm chim cu và chọn các tham số của một bộ lọc Bloom;
-- kiểm tra sự bằng nhau của các xâu, của các tích ma trận và của các đa thức với ít bit ngẫu nhiên, và tìm một cặp ghép hoàn hảo bằng cách chạy song song nhờ bổ đề cô lập;
+- kiểm tra sự bằng nhau của các xâu, của các tích ma trận và của các đa thức với ít bit ngẫu nhiên, và tìm song song một cặp ghép hoàn hảo nhờ bổ đề cô lập;
 - tính thời gian chạm, thời gian khứ hồi và thời gian phủ của các bước ngẫu nhiên từ điện trở hiệu dụng, và lấy mẫu một cây khung đều;
 - ước lượng mômen bậc hai, các phần tử xuất hiện nhiều và số phần tử phân biệt của một luồng dữ liệu với ít bộ nhớ;
 - giảm số chiều của một tập điểm và tìm các láng giềng gần bằng phép băm;
-- chạy thuật toán lấy mẫu lại cùng với nén entropy, và lấy mẫu chính xác bằng cách loại bỏ từng phần;
+- chạy thuật toán lấy mẫu lại và phân tích nó bằng nén entropy, và lấy mẫu chính xác bằng cách loại bỏ từng phần;
 - chặn thời gian trộn của động lực Glauber bằng ghép cặp theo đường, và lấy mẫu chính xác bằng ghép cặp từ quá khứ;
 - chuyển qua lại giữa việc đếm xấp xỉ và việc lấy mẫu gần đều cho các bài toán tự quy dẫn;
 - chặn khe phổ của một xích bằng các đường chính tắc, và đếm xấp xỉ các cặp ghép của một đồ thị;
@@ -45,13 +45,13 @@ Cuốn sách dành cho sinh viên năm thứ nhất hoặc năm thứ hai cao h�
 
 Bạn cần những phần sau của các cuốn sách trước.
 
-- Từ D12: máy RAM theo từ và chi phí kỳ vọng ở Chương 1, sắp xếp nhanh và phép chọn ngẫu nhiên hóa ở các Mục 2.3 và 2.6. Các Mục 4.6 và 4.7 có phép băm với nối chuỗi và địa chỉ mở, và Mục 10.2 có các dấu vân tay của Rabin và Karp. Chương 9 có định lý luồng cực đại lát cắt cực tiểu.
+- Từ D12: máy RAM theo từ và chi phí kỳ vọng ở Chương 1, sắp xếp nhanh ngẫu nhiên hóa và phép chọn ngẫu nhiên hóa ở các Mục 2.3 và 2.6. Các Mục 4.6 và 4.7 có phép băm với nối chuỗi và địa chỉ mở, và Mục 10.2 có các dấu vân tay của Rabin và Karp. Chương 9 có định lý luồng cực đại lát cắt cực tiểu.
 - Từ D4: nguyên lý mômen bậc nhất ở Mục 1.2, và bổ đề địa phương cùng thuật toán của Moser và Tardos ở Chương 5. Chương 7 có martingale phơi bày, và Chương 11 có phương pháp kỳ vọng có điều kiện và các không gian mẫu nhỏ.
-- Từ P4: thời gian trộn, phép ghép cặp, thời điểm đạt phân phối dừng mạnh, khe phổ và độ dẫn ở Chương 4, và các hàm điều hòa của một xích ở Mục 3.2. Chương 2 có các độ đo bất biến và các thời gian trở lại của một xích.
+- Từ P4: thời gian trộn, phép ghép cặp, thời điểm đạt phân phối dừng mạnh, khe phổ và độ dẫn ở Chương 4, và các hàm điều hòa của một xích ở Mục 3.2. Chương 2 có các độ đo bất biến và các thời gian quay lại của một xích.
 - Từ P1: kỳ vọng và các bất đẳng thức Markov và Chebyshev ở Chương 4, và các cận Chernoff và Hoeffding ở Mục 10.3. Chương 12 có các xích Markov và các phân phối dừng của chúng, và Mục 13.7 có quy tắc Metropolis. Từ P3: martingale, thời điểm dừng, định lý dừng tùy chọn, các đẳng thức Wald và bất đẳng thức Azuma ở Chương 10.
 - Từ D3: định lý ma trận-cây ở Mục 10.2 và ma trận Tutte ở Mục 10.4. Từ D1: cặp ghép và định lý Hall ở Chương 12. Từ A1: định thức ở Chương 7.
 
-Bạn không cần lý thuyết độ phức tạp. Một số mục nêu tên các lớp của D14 Độ phức tạp tính toán, nhưng mỗi từ mà văn bản dùng đều được định nghĩa lại ở đây trong một câu, và không chứng minh nào dùng một lớp. Nếu một chứng minh dùng thêm một sự kiện từ một cuốn sách trước, văn bản nêu chỗ của nó. Hãy làm bài kiểm tra @sec:d15-are-you-ready trước. Bài này mất khoảng 75 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn không cần lý thuyết độ phức tạp. Một số mục nêu tên các lớp của D14 Độ phức tạp tính toán, nhưng mỗi từ mà văn bản dùng đều được định nghĩa lại ở đây trong một câu, và không chứng minh nào dùng một lớp. Nếu một chứng minh dùng thêm một kết quả từ một cuốn sách trước, văn bản nêu chỗ của nó. Hãy làm bài kiểm tra @sec:d15-are-you-ready trước. Bài này mất khoảng 75 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 

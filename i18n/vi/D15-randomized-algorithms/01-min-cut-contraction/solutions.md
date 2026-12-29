@@ -46,7 +46,7 @@ reviewed_by: ""
 ::: answer chk:mcut-kruskal
 
 1. Thuật toán Kruskal đi tiếp sau vị trí 7: các cạnh ở các vị trí 8 và 9 nằm trong cây bên phải và bị bỏ, và cạnh $12$ ở vị trí 10 nối hai cây. Vậy cây khung có cạnh $12$ là cạnh cuối cùng và nặng nhất của nó, và hai cây thiếu đúng cạnh này.
-2. Một tập các cạnh của $C_n$ chỉ chứa một chu trình nếu nó có cả $n$ cạnh. Vậy thuật toán Kruskal lấy mỗi cạnh trong $n - 2$ cạnh đầu tiên của thứ tự, và khi đó còn hai cây. Lát cắt gồm hai cạnh ở các vị trí $n - 1$ và $n$. Trong một thứ tự đều, cặp này là một cặp cạnh đều, nên một lát cắt nhỏ nhất cố định xuất hiện với xác suất $1/\binom{n}{2}$.
+2. Một tập cạnh của $C_n$ chứa một chu trình chỉ khi nó có cả $n$ cạnh. Vậy thuật toán Kruskal lấy mỗi cạnh trong $n - 2$ cạnh đầu tiên của thứ tự, và khi đó còn hai cây. Lát cắt gồm hai cạnh ở các vị trí $n - 1$ và $n$. Trong một thứ tự đều, cặp này là một cặp cạnh được chọn đều, nên một lát cắt nhỏ nhất cố định xuất hiện với xác suất $1/\binom{n}{2}$.
 3. Việc co xuống $t$ nhóm, tức là hàm `Contract` với $t$ này, và đó là dòng 5 của @alg:mcut-karger-stein. Chứng minh của @prop:mcut-kruskal cho cùng phân phối đó cho các nhóm.
 :::
 
@@ -63,7 +63,7 @@ Phép co một cạnh $uv$ của một cây cho một cây. Nó không tạo ra 
 :::
 
 ::: solution exr:mcut-complete
-Một phía gồm $s$ đỉnh, $1 \le s \le n - 1$, cho một lát cắt có $s(n - s)$ cạnh. Ta có $s(n - s) - (n - 1) = (s - 1)(n - s - 1) \ge 0$, với dấu bằng đúng khi $s = 1$ hoặc $s = n - 1$. Vậy $\lambda(K_n) = n - 1$, và các lát cắt nhỏ nhất là các lát cắt có một phía gồm một đỉnh. Với $n \ge 3$, đây là $n$ lát cắt khác nhau, mỗi đỉnh một lát cắt. $K_2$ có một lát cắt, và nó nhỏ nhất; ở đó hai đỉnh cho cùng một lát cắt. Cận $\binom{n}{2}$ của @cor:mcut-count lớn hơn $n$ với $n \ge 4$, và bằng $n$ với $n = 3$, khi $K_3 = C_3$.
+Một phía gồm $s$ đỉnh, $1 \le s \le n - 1$, cho một lát cắt có $s(n - s)$ cạnh. Ta có $s(n - s) - (n - 1) = (s - 1)(n - s - 1) \ge 0$, với dấu bằng khi và chỉ khi $s = 1$ hoặc $s = n - 1$. Vậy $\lambda(K_n) = n - 1$, và các lát cắt nhỏ nhất là các lát cắt có một phía gồm một đỉnh. Với $n \ge 3$, đây là $n$ lát cắt khác nhau, mỗi đỉnh một lát cắt. $K_2$ có một lát cắt, và nó nhỏ nhất; ở đó hai đỉnh cho cùng một lát cắt. Cận $\binom{n}{2}$ của @cor:mcut-count lớn hơn $n$ với $n \ge 4$, và bằng $n$ với $n = 3$, khi $K_3 = C_3$.
 :::
 
 ::: solution exr:mcut-runs-fifty
@@ -84,16 +84,16 @@ $$ \prod_{i=3}^{n+1} \Bigl(1 - \frac{2}{i}\Bigr) = \frac{2}{n(n - 1)} \cdot \fra
 ::: solution exr:mcut-st-cut
 
 1. Phía $\{s\}$ cắt $n - 2$ cạnh tại $s$. $n - 2$ đường đi $s x t$ qua các đỉnh giữa $x$ không có cạnh chung, và mỗi lát cắt $s$-$t$ chứa một cạnh của mỗi đường đi. Vậy $n - 2$ là kích thước nhỏ nhất của một lát cắt $s$-$t$. Mỗi đỉnh giữa có bậc 2, và mỗi lát cắt có ít nhất 2 cạnh, nên $\lambda(G) = 2$.
-2. Lần chạy trả về lát cắt này đúng khi nó không bao giờ chọn một cạnh tại $s$. Giả sử $j$ vòng đầu chỉ chọn các cạnh tại $t$, nên nhóm của $t$ gồm $t$ và $j$ đỉnh giữa. Khi đó $n - 2 - j$ cạnh nối nhóm này với các đỉnh giữa khác, và cả $n - 2$ cạnh tại $s$ vẫn còn. Lần chọn tiếp theo tránh $s$ với xác suất $(n - 2 - j)/(2n - 4 - j)$. Vậy xác suất cần tìm là
+2. Lần chạy trả về lát cắt này khi và chỉ khi nó không bao giờ chọn một cạnh tại $s$. Giả sử $j$ vòng đầu chỉ chọn các cạnh tại $t$, nên nhóm của $t$ gồm $t$ và $j$ đỉnh giữa. Khi đó $n - 2 - j$ cạnh nối nhóm này với các đỉnh giữa khác, và cả $n - 2$ cạnh tại $s$ vẫn còn. Lần chọn tiếp theo tránh $s$ với xác suất $(n - 2 - j)/(2n - 4 - j)$. Vậy xác suất cần tìm là
 $$ \prod_{j=0}^{n-3} \frac{n - 2 - j}{2n - 4 - j} = \frac{(n - 2)!}{(2n - 4)!/(n - 2)!} = \binom{2n-4}{n-2}^{-1} . $$
 Với $a = n - 2 \ge 2$, ta có $\binom{2a}{a} = \prod_{j=1}^{a} \frac{a + j}{j}$, trong đó mỗi thừa số ít nhất là 2 và thừa số ứng với $j = 1$ thì lớn hơn 2. Vậy $\binom{2a}{a} > 2^a$.
 3. Cận về bậc không còn đúng. Chứng minh dùng việc mỗi đỉnh có bậc ít nhất bằng kích thước của lát cắt, còn ở đây các đỉnh giữa có bậc $2 < n - 2$. Vậy $G$ không nhất thiết có $(n - j)(n - 2)/2$ cạnh: nó có $2n - 4$ cạnh, và lần chọn đầu tiên trúng lát cắt với xác suất đúng bằng $1/2$.
 :::
 
 ::: solution exr:mcut-six-vertices
-Không có đồ thị nào như vậy. Chương trình của chúng tôi duyệt cả $2^{15} = 32768$ đồ thị đơn trên các đỉnh $0, \dots, 5$, giữ các đồ thị liên thông và đếm các lát cắt nhỏ nhất của chúng bằng cách tìm trên 31 lát cắt. Đúng 60 đồ thị có 15 lát cắt nhỏ nhất, và chúng là 60 chu trình đi qua cả sáu đỉnh, $6!/12 = 60$. Mỗi đồ thị liên thông khác có nhiều nhất 9 lát cắt nhỏ nhất. Số lớn nhất này đạt được, chẳng hạn, ở đồ thị có các cạnh $02, 03, 04, 05, 14, 15, 23$, với 9 lát cắt có kích thước 2.
+Không có đồ thị nào như vậy. Chương trình của chúng tôi duyệt cả $2^{15} = 32768$ đồ thị đơn trên các đỉnh $0, \dots, 5$, giữ các đồ thị liên thông và đếm các lát cắt nhỏ nhất của chúng bằng cách duyệt 31 lát cắt. Đúng 60 đồ thị có 15 lát cắt nhỏ nhất, và chúng là 60 chu trình đi qua cả sáu đỉnh, $6!/12 = 60$. Mỗi đồ thị liên thông khác có nhiều nhất 9 lát cắt nhỏ nhất. Số lớn nhất này đạt được, chẳng hạn, ở đồ thị có các cạnh $02, 03, 04, 05, 14, 15, 23$, với 9 lát cắt có kích thước 2.
 
-Chu trình $C_6$ với mỗi cạnh được nhân đôi là một đa đồ thị có 15 lát cắt nhỏ nhất. Mỗi lát cắt có kích thước gấp đôi kích thước của nó trong $C_6$, nên cùng 15 lát cắt đó là nhỏ nhất. Một đồ thị không liên thông có thể có nhiều lát cắt có kích thước nhỏ nhất hơn. Đồ thị có 6 đỉnh và không có cạnh nào có 31 lát cắt có kích thước 0, và đó là lý do @cor:mcut-count đòi hỏi một đa đồ thị liên thông.
+Chu trình $C_6$ với mỗi cạnh được nhân đôi là một đa đồ thị có 15 lát cắt nhỏ nhất. Mỗi lát cắt có kích thước gấp đôi kích thước của nó trong $C_6$, nên cùng 15 lát cắt đó là nhỏ nhất. Một đồ thị không liên thông có thể có nhiều lát cắt có kích thước nhỏ nhất hơn thế. Đồ thị có 6 đỉnh và không có cạnh nào có 31 lát cắt có kích thước 0, và đó là lý do @cor:mcut-count đòi hỏi một đa đồ thị liên thông.
 :::
 
 ::: solution exr:mcut-ks-recurrence

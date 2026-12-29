@@ -16,7 +16,7 @@ Bây giờ một lần chạy trên một đầu vào cố định $x$ là một
 
 Điều này khác với một trung bình trên các đầu vào. Sắp xếp nhanh với khóa đầu tiên làm phần tử chốt thực hiện $\binom{n}{2}$ phép so sánh trên một danh sách đã sắp xếp gồm $n$ khóa. Trên một thứ tự ngẫu nhiên đều của các khóa, trung bình nó thực hiện số phép so sánh đúng bằng số mà sắp xếp nhanh ngẫu nhiên hóa thực hiện trên mỗi đầu vào. Hai trung bình bằng nhau, nhưng chỉ thuật toán ngẫu nhiên hóa giữ được trung bình của nó trên một danh sách đã sắp xếp, hay trên bất kỳ danh sách nào mà một đối thủ chọn.
 
-Mô hình đòi hỏi các số nguyên đều, không đòi hỏi các số thực ngẫu nhiên. Trò chơi của Mục 1.1 cần một cạnh đều trong $m$ cạnh, và một lần gọi với $k = m$ cho cạnh đó. Một con xúc xắc là trường hợp $k = 6$.
+Mô hình đòi hỏi các số nguyên đều, không đòi hỏi các số thực ngẫu nhiên. Trò chơi của Mục 1.1 cần chọn đều một cạnh trong $m$ cạnh, và một lần gọi với $k = m$ cho cạnh đó. Một con xúc xắc là trường hợp $k = 6$.
 
 ## Las Vegas và Monte Carlo
 
