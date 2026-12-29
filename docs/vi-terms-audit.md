@@ -5177,6 +5177,17 @@ Words that need a choice:
 | volatility; implied volatility; local volatility | độ biến động; độ biến động ngụ ý; độ biến động địa phương |
 | Greeks (delta, gamma, vega, theta) | các hệ số Hy Lạp (delta, gamma, vega, theta), with the Greek names kept |
 | interest rate; stock; bond | lãi suất; cổ phiếu; trái phiếu |
+| replicate; replicating portfolio, replicating strategy; pays | sao chép; danh mục sao chép, chiến lược sao chép; chi trả |
+| put-call parity; parity (in Chapter 11) | hệ thức ngang giá mua-bán; hệ thức ngang giá, never tính chẵn lẻ |
+| digital call; American option; at the money; time to maturity | quyền chọn mua nhị phân; quyền chọn kiểu Mỹ; có giá thực hiện bằng giá cổ phiếu; thời gian còn lại đến ngày đáo hạn |
+| forward contract; short position; fair price; quote | hợp đồng kỳ hạn; vị thế bán; giá hợp lý; yết giá |
+| admissible strategy; gain, profit; trader | chiến lược chấp nhận được; khoản lãi; nhà giao dịch |
+| risk-neutral measure; state prices | độ đo trung hòa rủi ro; giá trạng thái |
+| delta hedge; to rebalance; hedging error | phòng hộ delta; tái cân bằng; sai số phòng hộ |
+| smile, skew (of the implied volatility); realized volatility; rough volatility | nụ cười, độ lệch (của độ biến động); độ biến động thực hiện; độ biến động gồ ghề |
+| forward equation (Dupire) | phương trình tiến |
+| free lunch with vanishing risk; fundamental theorem of asset pricing | bữa trưa miễn phí với rủi ro tiến tới không; định lý cơ bản của định giá tài sản |
+| control variate; theorem of alternatives; positive orthant | biến kiểm soát; định lý luân phiên; góc tọa độ không âm |
 | Itô diffusion; generator of a diffusion | khuếch tán Itô; toán tử sinh của một quá trình khuếch tán |
 | Feller semigroup; transition density | nửa nhóm Feller; mật độ chuyển tiếp |
 | exit time; mean exit time | thời điểm thoát; thời gian thoát trung bình, as in P4 Chapter 12 |
@@ -5236,7 +5247,7 @@ Terms that the plan homes, by chapter:
 | 12 | exit time; Feller semigroup; transition density | thời điểm thoát; nửa nhóm Feller; mật độ chuyển tiếp |
 | 12 | Langevin diffusion; time reversal of a diffusion; score-based diffusion model | khuếch tán Langevin; phép đảo thời gian của một quá trình khuếch tán; mô hình khuếch tán dựa trên hàm điểm |
 
-Volumes named in the front and back matter: P11 Phương trình đạo hàm riêng ngẫu nhiên; P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville; C22 Toán tài chính; C24 Lý thuyết điều khiển; N35 Trò chơi trường trung bình; N22 Phương trình tiến hóa; N21 Vận tải tối ưu; P10 Thấm và các mô hình lưới; P8 Xác suất nhiều chiều; N9 Phương trình đạo hàm riêng; C36 Toán học của tiến hóa; C23 Toán sinh học.
+Volumes named in the front and back matter: P11 Phương trình đạo hàm riêng ngẫu nhiên; P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville; C22 Toán tài chính; C35 Tính bất định của mô hình và độ biến động gồ ghề; C24 Lý thuyết điều khiển; N35 Trò chơi trường trung bình; N22 Phương trình tiến hóa; N21 Vận tải tối ưu; P10 Thấm và các mô hình lưới; P8 Xác suất nhiều chiều; N9 Phương trình đạo hàm riêng; C36 Toán học của tiến hóa; C23 Toán sinh học.
 
 ### 5.40 Information theory (P5)
 
@@ -7240,6 +7251,14 @@ Words that need a choice:
 | cone order; conic linear system; absolute polar | thứ tự nón; hệ tuyến tính nón; tập cực tuyệt đối, the polar of N7 |
 | adjoint of a linear map; the alternative (Farkas) | toán tử liên hợp, as in N7; định lý luân phiên, as in C4 |
 | subreflexive; regularly convex; partially finite convex program (notes of Chapter 1) | dưới phản xạ; lồi chính quy; quy hoạch lồi hữu hạn một phần |
+| decomposable space; normal integrand (Chapter 2) | không gian phân tích được; hàm dưới dấu tích phân chuẩn tắc |
+| strict epigraph; Lipschitz envelope; affine minorant | trên đồ thị ngặt; bao Lipschitz; cận dưới afin, as in C4 |
+| well; bridge (the common tangent segment of a figure) | giếng; đoạn nối |
+| active piece, active function of a maximum | mảnh tích cực, hàm tích cực, as in C4 |
+| chain of pairs; truncated point | dãy cặp; điểm cắt cụt |
+| one-sided directional derivative; Fenchel-Young gap | đạo hàm một phía theo hướng; khe Fenchel-Young |
+| Šmulian's test; strong or weak differentiability space (Asplund's words) | tiêu chuẩn Šmulian; không gian khả vi mạnh hoặc yếu |
+| oriented area | diện tích có hướng |
 | variational analysis; integrand; filtering | giải tích biến phân; hàm dưới dấu tích phân; phép lọc |
 | short step; long step; predictor; corrector | bước ngắn; bước dài; bước dự báo; bước hiệu chỉnh |
 | scaling point | điểm co giãn |
@@ -7255,7 +7274,7 @@ Terms that the plan homes, by chapter.
 | 2 | proper convex function; lower semicontinuous function; Fenchel-Moreau theorem | hàm lồi chính thường; hàm nửa liên tục dưới; định lý Fenchel-Moreau |
 | 2 | infimal convolution; recession function; convex integral functional | tích chập infimum; hàm lùi xa; phiếm hàm tích phân lồi |
 | 3 | ε-subdifferential; Ekeland's variational principle; cyclically monotone set | ε-dưới vi phân; nguyên lý biến phân Ekeland; tập đơn điệu tuần hoàn |
-| 3 | Asplund space; duality mapping | không gian Asplund; ánh xạ đối ngẫu |
+| 3 | Asplund space; duality mapping | không gian Asplund; ánh xạ đối ngẫu chuẩn tắc, since ánh xạ đối ngẫu is the dual map of A2 |
 | 4 | perturbation function; Fenchel-Rockafellar duality; Robinson-Ursescu theorem | hàm nhiễu; đối ngẫu Fenchel-Rockafellar; định lý Robinson-Ursescu |
 | 4 | Attouch-Brezis condition; Sion's minimax theorem; Toland duality | điều kiện Attouch-Brezis; định lý minimax Sion; đối ngẫu Toland |
 | 5 | monotone operator; maximally monotone operator; Fitzpatrick function | toán tử đơn điệu; toán tử đơn điệu cực đại; hàm Fitzpatrick |

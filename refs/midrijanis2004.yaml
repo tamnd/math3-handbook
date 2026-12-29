@@ -1,0 +1,8 @@
+key: midrijanis2004
+type: preprint
+authors: [Gatis Midrijānis]
+title: "Exact quantum query complexity for total Boolean functions"
+year: 2004
+arxiv: "quant-ph/0403168"
+open: true
+note: Proves that the depth of a decision tree is at most twice the third power of the degree, for every total Boolean function.

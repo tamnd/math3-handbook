@@ -1,0 +1,3 @@
+# The alt text of figs/D9/d9-infl-lattice.py in Vietnamese.
+alt:
+  d9-infl-lattice: "Mười sáu khung xếp thành năm hàng có 1, 4, 6, 4 và 1 khung, với các đường mảnh nối mỗi tập với các tập có thêm một phần tử. Mỗi khung chứa một tập con của 1, 2, 3, 4, từ tập rỗng ở dưới cùng đến tập gồm cả bốn số ở trên cùng. Tám khung của các tập chứa 1 được tô màu, các khung khác màu trắng."

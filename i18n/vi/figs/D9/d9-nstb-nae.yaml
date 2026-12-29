@@ -1,0 +1,4 @@
+# The labels of figs/D9/d9-nstb-nae.py in Vietnamese.
+'circle': 'vòng quẩn'
+alt:
+  d9-nstb-nae: "Một hình lập phương vẽ phối cảnh. Hai đỉnh đối nhau, (1, 1, 1) ở phía sau, trên cùng bên phải, và (-1, -1, -1) ở phía trước, dưới cùng bên trái, là các chấm rỗng có nhãn vòng quẩn. Sáu đỉnh còn lại là các chấm tô kín, và mỗi chấm có nhãn là một thứ tự xếp hạng của a, b và c, chẳng hạn a > b > c tại đỉnh (-1, -1, 1)."

@@ -108,7 +108,7 @@ Each term is $\pm \frac{1}{4}$ times a character, on the set $T$ together with t
 ::: solution exr:wcub-majority-nine
 The line `w := walsh.Weights(walsh.Coefficients(walsh.Values(9, walsh.Majority(9))))` gives the even weights $0$ and
 
-$$ W^1 = \tfrac{11025}{16384} \approx 0.6729 , \quad W^3 = \tfrac{525}{4096} \approx 0.1282 , \quad W^5 = \tfrac{567}{8192} \approx 0.0692 , \quad W^7 = \tfrac{225}{4096} \approx 0.0549 , \quad W^9 = \tfrac{1225}{16384} \approx 0.0748 . $$
+$$ \begin{aligned} W^1 &= \tfrac{11025}{16384} \approx 0.6729 , & W^3 &= \tfrac{525}{4096} \approx 0.1282 , & W^5 &= \tfrac{567}{8192} \approx 0.0692 , \\ W^7 &= \tfrac{225}{4096} \approx 0.0549 , & W^9 &= \tfrac{1225}{16384} \approx 0.0748 . \end{aligned} $$
 
 The test `TestMajorityNine` checks these values. The weight $W^1 \approx 0.6729$ is larger than $2 / \pi \approx 0.6366$, by less than $0.04$.
 :::

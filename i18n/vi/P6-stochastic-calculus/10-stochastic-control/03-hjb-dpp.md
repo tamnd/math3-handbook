@@ -1,7 +1,7 @@
 ---
 title: "Quy hoạch động"
 source: content/P6-stochastic-calculus/10-stochastic-control/03-hjb-dpp.md
-source_hash: "beb080ae"
+source_hash: "0607d350"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Phép cắt của nguyên lý quy hoạch động cho bộ điều chỉnh với
 
 Trong mục này ta giả sử nhiều hơn @eq:hjb-lipschitz:
 
-$$ U \text{ compact; } b, \sigma, f \text{ bị chặn, liên tục và Lipschitz theo } x \text{ đều theo } u; \ g \text{ bị chặn và Lipschitz.} $$ {#eq:hjb-bounded}
+$$ \begin{gathered} U \text{ compact; } b, \sigma, f \text{ bị chặn, liên tục và Lipschitz theo } x \text{ đều theo } u; \\ g \text{ bị chặn và Lipschitz.} \end{gathered} $$ {#eq:hjb-bounded}
 
 Khi đó mọi điều khiển đều bị chặn, nên theo @prop:hjb-state chúng chấp nhận được và có chi phí hữu hạn, và $v$ bị chặn.
 

@@ -1,0 +1,5 @@
+# The labels of figs/D9/d9-infl-tribes.py in Vietnamese.
+'AND': 'AND'
+'OR': 'OR'
+alt:
+  d9-infl-tribes: "Một cây vẽ lộn ngược. Trên cùng là một nút OR, nối với năm nút AND trên một hàng. Mỗi nút AND nối với ba chấm phía dưới nó, tổng cộng mười lăm chấm, đánh số từ 1 đến 15. Chấm tô kín là “đúng” và chấm rỗng là “sai”. Ba chấm dưới nút AND ở giữa đều được tô kín và có vòng tròn bao quanh; nút AND ở giữa và nút OR được tô kín, và các đường nối chúng là đường đậm. Mỗi nhóm ba chấm khác có ít nhất một chấm rỗng, và nút AND của nhóm đó là chấm rỗng."
