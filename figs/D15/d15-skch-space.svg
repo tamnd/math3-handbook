@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.44pt" height="181.26pt" viewBox="0 0 299.44 181.26">
 <!-- figure d15-skch-space from figs/D15/d15-skch-space.py, function draw; fig:skch-space -->
-<metadata id="m3-figure">{"name": "d15-skch-space", "source": "figs/D15/d15-skch-space.py", "function": "draw", "labels": ["fig:skch-space"], "sha256": "1ac31d238abcda0549f5bb0c7c82529c26302387673edfdfe1767e312705f3cc", "alt": "A plot of bits against n from 2 to the 8 to 2 to the 40, both axes logarithmic, bits from 10 to 10 to the 14. The exact table is a steep straight line from about 10 to the 4 to above 10 to the 13. The dashed lower bound is a parallel line about two and a half decades lower. The AMS sketch is nearly flat near 10 to the 7, Count-Min is nearly flat near 5000 bits, and Misra-Gries is nearly flat between about 370 and 660 bits. The steep lines cross the AMS line between 2 to the 17 and 2 to the 18, and between 2 to the 26 and 2 to the 27."}</metadata>
+<metadata id="m3-figure">{"name": "d15-skch-space", "source": "figs/D15/d15-skch-space.py", "function": "draw", "labels": ["fig:skch-space"], "sha256": "b62f765ae0eeedda679021635a0241376eb74d01a0a2db154306b3d9c17cfc9f", "alt": "A plot of bits against n from 2 to the 8 to 2 to the 40, both axes logarithmic, bits from 10 to 10 to the 14. The exact table is a steep straight line from about 10 to the 4 to above 10 to the 13. The dashed lower bound is a parallel line about two and a half decades lower. The AMS sketch is nearly flat near 10 to the 7, Count-Min is nearly flat near 5000 bits, and Misra-Gries is nearly flat between about 370 and 660 bits. The steep lines cross the AMS line between 2 to the 17 and 2 to the 18, and between 2 to the 26 and 2 to the 27."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -231,20 +231,20 @@
 <use xlink:href="#glyph-2-4" x="13.953" y="9.747"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="161.556" y="53.766"/>
+<use xlink:href="#glyph-3-0" x="151.619" y="53.766"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="165.057" y="53.766"/>
-<use xlink:href="#glyph-3-2" x="168.946" y="53.766"/>
-<use xlink:href="#glyph-3-3" x="172.574" y="53.766"/>
-<use xlink:href="#glyph-3-4" x="175.971" y="53.766"/>
+<use xlink:href="#glyph-3-1" x="155.119" y="53.766"/>
+<use xlink:href="#glyph-3-2" x="159.009" y="53.766"/>
+<use xlink:href="#glyph-3-3" x="162.636" y="53.766"/>
+<use xlink:href="#glyph-3-4" x="166.034" y="53.766"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="180.456" y="53.766"/>
-<use xlink:href="#glyph-3-2" x="182.964" y="53.766"/>
-<use xlink:href="#glyph-3-5" x="186.592" y="53.766"/>
-<use xlink:href="#glyph-3-6" x="190.505" y="53.766"/>
-<use xlink:href="#glyph-3-0" x="192.601" y="53.766"/>
+<use xlink:href="#glyph-3-4" x="170.519" y="53.766"/>
+<use xlink:href="#glyph-3-2" x="173.027" y="53.766"/>
+<use xlink:href="#glyph-3-5" x="176.654" y="53.766"/>
+<use xlink:href="#glyph-3-6" x="180.568" y="53.766"/>
+<use xlink:href="#glyph-3-0" x="182.663" y="53.766"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-6" x="244.637" y="72.218"/>

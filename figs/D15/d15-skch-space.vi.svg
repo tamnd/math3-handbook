@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.44pt" height="181.26pt" viewBox="0 0 299.44 181.26">
 <!-- figure d15-skch-space from figs/D15/d15-skch-space.py, function draw; fig:skch-space -->
-<metadata id="m3-figure">{"name": "d15-skch-space", "source": "figs/D15/d15-skch-space.py", "function": "draw", "labels": ["fig:skch-space"], "sha256": "1ac31d238abcda0549f5bb0c7c82529c26302387673edfdfe1767e312705f3cc", "alt": "Đồ thị của số bit theo n từ 2 mũ 8 đến 2 mũ 40, cả hai trục đều theo thang lôgarit, số bit từ 10 đến 10 mũ 14. Bảng chính xác là một đường thẳng dốc từ khoảng 10 mũ 4 lên trên 10 mũ 13. Cận dưới, nét gạch, là một đường song song, thấp hơn khoảng hai bậc rưỡi của lũy thừa 10. Bản phác thảo AMS gần như nằm ngang gần 10 mũ 7, Count-Min gần như nằm ngang gần 5000 bit, và Misra-Gries gần như nằm ngang giữa khoảng 370 và 660 bit. Các đường dốc cắt đường AMS ở giữa 2 mũ 17 và 2 mũ 18, và ở giữa 2 mũ 26 và 2 mũ 27."}</metadata>
+<metadata id="m3-figure">{"name": "d15-skch-space", "source": "figs/D15/d15-skch-space.py", "function": "draw", "labels": ["fig:skch-space"], "sha256": "b62f765ae0eeedda679021635a0241376eb74d01a0a2db154306b3d9c17cfc9f", "alt": "Đồ thị của số bit theo n từ 2 mũ 8 đến 2 mũ 40, cả hai trục đều theo thang lôgarit, số bit từ 10 đến 10 mũ 14. Bảng chính xác là một đường thẳng dốc từ khoảng 10 mũ 4 lên trên 10 mũ 13. Cận dưới, nét gạch, là một đường song song, thấp hơn khoảng hai bậc rưỡi của lũy thừa 10. Bản phác thảo AMS gần như nằm ngang gần 10 mũ 7, Count-Min gần như nằm ngang gần 5000 bit, và Misra-Gries gần như nằm ngang giữa khoảng 370 và 660 bit. Các đường dốc cắt đường AMS ở giữa 2 mũ 17 và 2 mũ 18, và ở giữa 2 mũ 26 và 2 mũ 27."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -249,22 +249,22 @@
 <use xlink:href="#glyph-2-4" x="13.953" y="9.747"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="147.062" y="52.869"/>
-<use xlink:href="#glyph-3-1" x="150.975" y="52.869"/>
-<use xlink:href="#glyph-3-2" x="154.603" y="52.869"/>
-<use xlink:href="#glyph-3-3" x="158.905" y="52.869"/>
+<use xlink:href="#glyph-3-0" x="137.125" y="52.869"/>
+<use xlink:href="#glyph-3-1" x="141.038" y="52.869"/>
+<use xlink:href="#glyph-3-2" x="144.665" y="52.869"/>
+<use xlink:href="#glyph-3-3" x="148.968" y="52.869"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="164.858" y="52.869"/>
-<use xlink:href="#glyph-3-5" x="168.255" y="52.869"/>
-<use xlink:href="#glyph-3-6" x="172.526" y="52.869"/>
-<use xlink:href="#glyph-3-2" x="174.677" y="52.869"/>
-<use xlink:href="#glyph-3-5" x="178.979" y="52.869"/>
+<use xlink:href="#glyph-3-4" x="154.921" y="52.869"/>
+<use xlink:href="#glyph-3-5" x="158.318" y="52.869"/>
+<use xlink:href="#glyph-3-6" x="162.589" y="52.869"/>
+<use xlink:href="#glyph-3-2" x="164.74" y="52.869"/>
+<use xlink:href="#glyph-3-5" x="169.042" y="52.869"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="185.234" y="52.869"/>
-<use xlink:href="#glyph-3-8" x="189.124" y="52.869"/>
-<use xlink:href="#glyph-3-4" x="192.751" y="52.869"/>
+<use xlink:href="#glyph-3-7" x="175.297" y="52.869"/>
+<use xlink:href="#glyph-3-8" x="179.186" y="52.869"/>
+<use xlink:href="#glyph-3-4" x="182.814" y="52.869"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-4" x="244.637" y="72.218"/>

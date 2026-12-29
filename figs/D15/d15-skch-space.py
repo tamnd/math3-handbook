@@ -69,7 +69,7 @@ def draw(c):
            origin=(8, 1), zero="")
     for name, fn, col, dash in CURVES:
         c.curve([(k, math.log10(fn(k))) for k in KS], color=col, width=style.CURVE, dash=dash)
-    c.label((30, math.log10(exact(30))), r"\text{exact table}", pos="left", size="footnotesize", gap=3)
+    c.label((30, math.log10(exact(30))), r"\text{exact table}", pos="left", size="footnotesize", gap=13)
     c.label((35, math.log10(lower(35))), r"\text{lower bound}", pos="below right", size="footnotesize", gap=2)
     c.label((40, math.log10(ams(40))), r"\text{AMS}", pos="above left", size="footnotesize", gap=2)
     c.label((40, math.log10(cm(40))), r"\text{Count-Min}", pos="above left", size="footnotesize", gap=2)
