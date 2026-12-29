@@ -39,8 +39,8 @@ Trong một dàn, hội và giao là hai phép toán hai ngôi trên $L$. Địn
 ::: theorem thm:ltc-two-definitions (Hai định nghĩa của dàn) {lean="none: Mathlib builds a lattice from the laws with Lattice.mk' at commit fc4f59e577f; the tie waits for Math3/A14/Ch01Lattices.lean"}
 1. Cho $(L, \le)$ là một dàn. Với mọi $a, b, c \in L$, hội và giao thỏa mãn các luật
 $$ \begin{aligned} a \vee b &= b \vee a, & a \wedge b &= b \wedge a, \\ a \vee (b \vee c) &= (a \vee b) \vee c, & a \wedge (b \wedge c) &= (a \wedge b) \wedge c, \\ a \vee (a \wedge b) &= a, & a \wedge (a \vee b) &= a, \end{aligned} $$ {#eq:ltc-laws}
-và $a \le b$ đúng khi $a \wedge b = a$, và đúng khi $a \vee b = b$.
-2. Cho $L$ là một tập khác rỗng với hai phép toán hai ngôi $\vee$ và $\wedge$ thỏa mãn các luật @eq:ltc-laws. Khi đó $a \wedge b = a$ đúng khi $a \vee b = b$. Quan hệ $a \le b$, định nghĩa bởi $a \wedge b = a$, là một thứ tự bộ phận trên $L$. Trong thứ tự này, $a \vee b$ là cận trên nhỏ nhất và $a \wedge b$ là cận dưới lớn nhất của $a$ và $b$.
+và $a \le b$ khi và chỉ khi $a \wedge b = a$, và khi và chỉ khi $a \vee b = b$.
+2. Cho $L$ là một tập khác rỗng với hai phép toán hai ngôi $\vee$ và $\wedge$ thỏa mãn các luật @eq:ltc-laws. Khi đó $a \wedge b = a$ khi và chỉ khi $a \vee b = b$. Quan hệ $a \le b$, định nghĩa bởi $a \wedge b = a$, là một thứ tự bộ phận trên $L$. Trong thứ tự này, $a \vee b$ là cận trên nhỏ nhất và $a \wedge b$ là cận dưới lớn nhất của $a$ và $b$.
 3. Hai cách xây dựng là ngược của nhau. Từ một thứ tự, phần 1 cho hai phép toán, và phần 2 cho lại cùng thứ tự đó. Từ hai phép toán, phần 2 cho một thứ tự, và phần 1 cho lại cùng các phép toán đó.
 :::
 
@@ -49,9 +49,9 @@ Các luật của @eq:ltc-laws là luật giao hoán, luật kết hợp và lu�
 ::: proof
 *Phần 1.* Tập $\{a, b\}$ bằng tập $\{b, a\}$, nên chúng có cùng cận trên nhỏ nhất, và $a \vee b = b \vee a$. Với luật kết hợp, ta chứng minh rằng $a \vee (b \vee c)$ là cận trên nhỏ nhất của $\{a, b, c\}$. Nó là một cận trên của $a$. Nó cũng ở trên $b \vee c$, nên ở trên $b$ và $c$. Nếu $u$ là một cận trên của $a$, $b$ và $c$, thì $u$ là một cận trên của $b$ và $c$, nên $b \vee c \le u$. Khi đó $u$ là một cận trên của $a$ và $b \vee c$, nên $a \vee (b \vee c) \le u$. Tương tự, $(a \vee b) \vee c$ là cận trên nhỏ nhất của $\{a, b, c\}$. Theo @prop:lub-unique, hai phần tử này bằng nhau.
 
-Với luật hấp thụ, $a \wedge b \le a$. Vậy $a$ là một cận trên của $\{a, a \wedge b\}$, và mỗi cận trên của tập này ở trên $a$. Vậy $a \vee (a \wedge b) = a$. Các luật cho giao có cùng chứng minh với thứ tự bị lật ngược.
+Với luật hấp thụ, $a \wedge b \le a$. Vậy $a$ là một cận trên của $\{a, a \wedge b\}$, và mỗi cận trên của tập này ở trên $a$. Vậy $a \vee (a \wedge b) = a$. Các luật cho giao được chứng minh giống hệt, chỉ cần lật ngược thứ tự.
 
-Nếu $a \le b$, thì $b$ là một cận trên của $\{a, b\}$ và mỗi cận trên ở trên $b$, nên $a \vee b = b$. Nếu $a \vee b = b$, thì $a \le a \vee b = b$. Vậy $a \le b$ đúng khi $a \vee b = b$. Tương tự, $a \le b$ đúng khi $a \wedge b = a$.
+Nếu $a \le b$, thì $b$ là một cận trên của $\{a, b\}$ và mỗi cận trên ở trên $b$, nên $a \vee b = b$. Nếu $a \vee b = b$, thì $a \le a \vee b = b$. Vậy $a \le b$ khi và chỉ khi $a \vee b = b$. Tương tự, $a \le b$ khi và chỉ khi $a \wedge b = a$.
 
 *Phần 2.* Trước hết ta chứng minh luật lũy đẳng. Theo luật hấp thụ thứ hai với $b = a$, ta có $a \wedge (a \vee a) = a$. Theo luật hấp thụ thứ nhất với $b = a \vee a$, ta có $a \vee (a \wedge (a \vee a)) = a$. Thay đẳng thức thứ nhất vào đẳng thức thứ hai: $a \vee a = a$. Tương tự, $a \wedge a = a$.
 
@@ -62,7 +62,7 @@ $$ a \wedge c = (a \wedge b) \wedge c = a \wedge (b \wedge c) = a \wedge b = a .
 
 Bây giờ $a \vee (a \vee b) = (a \vee a) \vee b = a \vee b$, nên $a \le a \vee b$ theo sự tương đương ở trên. Tương tự, $b \le b \vee a = a \vee b$. Vậy $a \vee b$ là một cận trên của $a$ và $b$. Cho $u$ là một cận trên khác, nên $a \vee u = u$ và $b \vee u = u$. Khi đó $(a \vee b) \vee u = a \vee (b \vee u) = a \vee u = u$, nên $a \vee b \le u$. Vậy $a \vee b$ là cận trên nhỏ nhất. Chứng minh cho giao cũng như vậy, với $\wedge$ thay cho $\vee$.
 
-*Phần 3.* Bắt đầu với một thứ tự dàn $\le$, và lập các phép toán của phần 1. Thứ tự của phần 2 được định nghĩa bởi $a \wedge b = a$, và theo phần 1 điều này đúng khi $a \le b$. Vậy thứ tự là như cũ. Bây giờ bắt đầu với hai phép toán thỏa mãn @eq:ltc-laws, và lập thứ tự của phần 2. Theo phần 2, cận trên nhỏ nhất của $a$ và $b$ trong thứ tự này là $a \vee b$, và cận dưới lớn nhất là $a \wedge b$. Vậy phần 1 cho lại cùng các phép toán.
+*Phần 3.* Bắt đầu với một thứ tự dàn $\le$, và lập các phép toán của phần 1. Thứ tự của phần 2 được định nghĩa bởi $a \wedge b = a$, và theo phần 1 điều này đúng khi và chỉ khi $a \le b$. Vậy thứ tự là như cũ. Bây giờ bắt đầu với hai phép toán thỏa mãn @eq:ltc-laws, và lập thứ tự của phần 2. Theo phần 2, cận trên nhỏ nhất của $a$ và $b$ trong thứ tự này là $a \vee b$, và cận dưới lớn nhất là $a \wedge b$. Vậy phần 1 cho lại cùng các phép toán.
 :::
 
 Vậy ta có thể gọi một tập với hai phép toán thỏa mãn @eq:ltc-laws là một dàn, và ta có thể chuyển qua lại giữa hai cách nhìn vào bất kỳ lúc nào. Chương 6 xem các dàn là các đại số theo nghĩa của F2 (@def:fol-structure), với hai ký hiệu phép toán $\vee$ và $\wedge$.
@@ -91,18 +91,18 @@ Một đoạn $[a, b]$ của một dàn là một dàn con: nếu $a \le x, y \l
 
 ## Các phân hoạch của một tập có bốn phần tử
 
-Một *phân hoạch* của một tập $X$ là một tập gồm các tập con khác rỗng, đôi một rời nhau của $X$, gọi là các *khối*, có hợp là $X$ (@thm:equivalence-partition). Một phân hoạch $\pi$ *mịn hơn* một phân hoạch $\sigma$ khi mỗi khối của $\pi$ nằm trong một khối của $\sigma$. Khi đó ta viết $\pi \le \sigma$. Theo @thm:equivalence-partition, các phân hoạch của $X$ tương ứng với các quan hệ tương đương trên $X$, và $\pi \le \sigma$ đúng khi quan hệ của $\pi$ là một tập con của quan hệ của $\sigma$.
+Một *phân hoạch* của một tập $X$ là một tập gồm các tập con khác rỗng, đôi một rời nhau của $X$, gọi là các *khối*, có hợp là $X$ (@thm:equivalence-partition). Một phân hoạch $\pi$ *mịn hơn* một phân hoạch $\sigma$ khi mỗi khối của $\pi$ nằm trong một khối của $\sigma$. Khi đó ta viết $\pi \le \sigma$. Theo @thm:equivalence-partition, các phân hoạch của $X$ tương ứng với các quan hệ tương đương trên $X$, và $\pi \le \sigma$ khi và chỉ khi quan hệ của $\pi$ là một tập con của quan hệ của $\sigma$.
 
 ::: example ex:ltc-partitions (Dàn phân hoạch của bốn điểm)
 Cho $X = \{1, 2, 3, 4\}$. Có $15$ phân hoạch của $X$. Một phân hoạch có một khối, sáu phân hoạch có ba khối, và một phân hoạch có bốn khối. Bảy phân hoạch có hai khối: bốn phân hoạch có dạng $3 + 1$ và ba phân hoạch có dạng $2 + 2$. @fig:ltc-partitions cho thấy chúng, sắp thứ tự theo quan hệ mịn hơn. Phân hoạch nhỏ nhất có bốn khối một điểm, và phân hoạch lớn nhất có một khối.
 
-Giao $\pi \wedge \sigma$ có các khối là các tập khác rỗng $B \cap C$, với $B$ là một khối của $\pi$ và $C$ là một khối của $\sigma$. Hội thì không dễ như vậy. Hai điểm $x$ và $y$ nằm trong một khối của $\pi \vee \sigma$ đúng khi có một dãy điểm
+Giao $\pi \wedge \sigma$ có các khối là các tập khác rỗng $B \cap C$, với $B$ là một khối của $\pi$ và $C$ là một khối của $\sigma$. Hội thì không dễ như vậy. Hai điểm $x$ và $y$ nằm trong một khối của $\pi \vee \sigma$ khi và chỉ khi có một dãy điểm
 $$ x = z_0, z_1, \dots, z_k = y $$ {#eq:ltc-chain}
-trong đó mỗi hai điểm kề nhau $z_{i-1}, z_i$ nằm trong một khối của $\pi$ hoặc trong một khối của $\sigma$. Để chứng minh điều này, cho $\rho$ là quan hệ “một dãy nối $x$ và $y$”. Đây là một quan hệ tương đương: dãy với $k = 0$ cho tính phản xạ, dãy đảo ngược cho tính đối xứng, và hai dãy nối đuôi nhau cho tính bắc cầu. Cả $\pi$ và $\sigma$ đều mịn hơn phân hoạch của $\rho$, nhờ các dãy với $k = 1$. Nếu cả $\pi$ và $\sigma$ đều mịn hơn một phân hoạch $\tau$, thì mỗi bước của một dãy ở trong một khối của $\tau$, nên cả dãy cũng vậy. Vậy $\rho$ cho cận trên chung nhỏ nhất.
+trong đó mỗi cặp điểm kề nhau $z_{i-1}, z_i$ nằm trong một khối của $\pi$ hoặc trong một khối của $\sigma$. Để chứng minh điều này, cho $\rho$ là quan hệ “một dãy nối $x$ và $y$”. Đây là một quan hệ tương đương: dãy với $k = 0$ cho tính phản xạ, dãy đảo ngược cho tính đối xứng, và hai dãy nối đuôi nhau cho tính bắc cầu. Cả $\pi$ và $\sigma$ đều mịn hơn phân hoạch của $\rho$, nhờ các dãy với $k = 1$. Nếu cả $\pi$ và $\sigma$ đều mịn hơn một phân hoạch $\tau$, thì mỗi bước của một dãy ở trong một khối của $\tau$, nên cả dãy cũng vậy. Vậy $\rho$ cho cận trên chung nhỏ nhất.
 
 Ví dụ,
 $$ \{1, 2\}\{3\}\{4\} \vee \{1\}\{2, 3\}\{4\} = \{1, 2, 3\}\{4\} , $$ {#eq:ltc-join-one}
-nhờ dãy $1, 2, 3$. Cũng vậy,
+nhờ dãy $1, 2, 3$. Ngoài ra,
 $$ \{1, 2\}\{3, 4\} \vee \{1, 3\}\{2, 4\} = \{1, 2, 3, 4\} , $$ {#eq:ltc-join-two}
 nhờ dãy $1, 2, 4, 3$. Trong trường hợp thứ hai, hợp của hai quan hệ tương đương cho $1$ quan hệ với $2$ và $2$ quan hệ với $4$, nhưng không cho $1$ quan hệ với $4$. Vậy hợp không có tính bắc cầu.
 :::

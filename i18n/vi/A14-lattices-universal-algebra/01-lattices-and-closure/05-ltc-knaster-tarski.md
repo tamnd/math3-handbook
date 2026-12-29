@@ -29,11 +29,11 @@ Ta gọi đây là **định lý Knaster-Tarski**. Trong phần 3, các điểm 
 
 *Phần 3.* Theo @prop:ltc-all-joins, chỉ cần chứng minh rằng mỗi tập con $Y \subseteq \operatorname{Fix} f$ có một cận trên nhỏ nhất trong $\operatorname{Fix} f$. Đặt $u = \bigvee Y$, hội trong $L$, và cho $1$ là phần tử lớn nhất của $L$. Xét đoạn $[u, 1]$.
 
-Ánh xạ $f$ gửi $[u, 1]$ vào chính nó. Cho $x \ge u$. Với mỗi $y \in Y$, ta có $y \le u \le x$, nên $y = f(y) \le f(x)$. Vậy $f(x)$ là một cận trên của $Y$, và $u \le f(x)$.
+Ánh xạ $f$ biến $[u, 1]$ thành một tập con của chính nó. Cho $x \ge u$. Với mỗi $y \in Y$, ta có $y \le u \le x$, nên $y = f(y) \le f(x)$. Vậy $f(x)$ là một cận trên của $Y$, và $u \le f(x)$.
 
 Đoạn $[u, 1]$ là một dàn đầy đủ. Một tập con khác rỗng $S$ của đoạn này có hội $\bigvee S$ và giao $\bigwedge S$ trong $L$ nằm giữa $u$ và $1$, và đó là hội và giao của nó trong $[u, 1]$. Tập rỗng có hội là $u$ và giao là $1$ trong $[u, 1]$.
 
-Vậy phần 1 áp dụng được cho $f$ trên $[u, 1]$. Phần này cho một điểm bất động $v \ge u$ của $f$ nằm dưới mỗi điểm bất động trong $[u, 1]$. Khi đó $v$ là một cận trên của $Y$ trong $\operatorname{Fix} f$. Cho $z$ là một điểm bất động là một cận trên của $Y$. Khi đó $u \le z$, nên $z \in [u, 1]$, và $v \le z$. Vậy $v$ là cận trên nhỏ nhất của $Y$ trong $\operatorname{Fix} f$.
+Vậy phần 1 áp dụng được cho $f$ trên $[u, 1]$. Phần này cho một điểm bất động $v \ge u$ của $f$ nằm dưới mỗi điểm bất động trong $[u, 1]$. Khi đó $v$ là một cận trên của $Y$ trong $\operatorname{Fix} f$. Cho $z$ là một điểm bất động và là một cận trên của $Y$. Khi đó $u \le z$, nên $z \in [u, 1]$, và $v \le z$. Vậy $v$ là cận trên nhỏ nhất của $Y$ trong $\operatorname{Fix} f$.
 :::
 
 Chứng minh của phần 1 chỉ dùng thứ tự và giao của một tập. Nó không lặp $f$, và nó không dùng tiên đề chọn. Tarski chứng minh phần 3 theo cùng cách, với đoạn nằm trên hội [@tarski1955, pp. 286-288].
@@ -67,12 +67,12 @@ $$ f(X) = \{0\} \cup \{x + 2 : x \in X\} . $$ {#eq:ltc-even-map}
 
 Phép lặp từ $\varnothing$ cho cùng tập đó. Nó cho $\varnothing$, $\{0\}$, $\{0, 2\}$, $\{0, 2, 4\}$, và cứ thế tiếp tục, nên $f^n(\varnothing) = \{0, 2, \dots, 2n - 2\}$. Xích này không dừng lại, nhưng hợp của nó là $E$, và $f(E) = E$.
 
-Ở đây $E$ cũng là điểm bất động lớn nhất. Cho $f(X) = X$. Khi đó $1 \notin X$, vì $1 \ne 0$ và $1$ không có dạng $x + 2$. Nếu $2k - 1 \notin X$, thì $2k + 1 \notin X$, vì $2k + 1 \in f(X)$ sẽ cần $2k - 1 \in X$. Vậy $X$ không có số lẻ nào, và $X \supseteq E$, nên $X = E$. Ánh xạ có một điểm bất động.
+Ở đây $E$ cũng là điểm bất động lớn nhất. Cho $f(X) = X$. Khi đó $1 \notin X$, vì $1 \ne 0$ và $1$ không có dạng $x + 2$. Nếu $2k - 1 \notin X$, thì $2k + 1 \notin X$, vì $2k + 1 \in f(X)$ sẽ cần $2k - 1 \in X$. Vậy $X$ không có số lẻ nào, và $X \supseteq E$, nên $X = E$. Ánh xạ chỉ có đúng một điểm bất động.
 :::
 
 ## Định lý Schröder-Bernstein
 
-Knaster và Tarski chứng minh định lý lần đầu cho các tập lũy thừa, vào năm 1927. Tarski nói rằng bài viết ngắn của Knaster công bố định lý đó có đưa ra một ứng dụng vào một mở rộng của định lý Cantor-Bernstein [@tarski1955, p. 286, footnote 2]. Đây là định lý mà F1 gọi là định lý Schröder-Bernstein, và F1 chứng minh nó bằng các xích ảnh (@thm:schroeder-bernstein). Đây là chứng minh bằng một điểm bất động.
+Knaster và Tarski chứng minh định lý lần đầu cho các tập lũy thừa, vào năm 1927. Tarski nói rằng bài viết ngắn của Knaster công bố định lý đó có đưa ra một ứng dụng vào một tổng quát hóa của định lý Cantor-Bernstein [@tarski1955, p. 286, footnote 2]. Đây là định lý mà F1 gọi là định lý Schröder-Bernstein, và F1 chứng minh nó bằng các xích ảnh (@thm:schroeder-bernstein). Dưới đây là chứng minh bằng một điểm bất động.
 
 ::: proposition prop:ltc-schroder-bernstein (Định lý Schröder-Bernstein từ một điểm bất động) {lean="none: Mathlib has Function.Embedding.schroeder_bernstein at commit fc4f59e577f; the tie waits for Math3/A14/Ch01Lattices.lean"}
 Cho $A$ và $B$ là các tập, và cho $f : A \to B$ và $g : B \to A$ là các đơn ánh. Khi đó có một song ánh $h : A \to B$.
@@ -85,7 +85,7 @@ $$ \Phi(X) = A \setminus g(B \setminus f(X)) . $$ {#eq:ltc-sb-map}
 
 Theo @thm:ltc-knaster-tarski, $\Phi$ có một điểm bất động $X$. Khi đó $A \setminus X = g(B \setminus f(X))$. Định nghĩa $h(x) = f(x)$ với $x \in X$. Với $x \in A \setminus X$, có một $y \in B \setminus f(X)$ duy nhất với $g(y) = x$, vì $g$ là đơn ánh; định nghĩa $h(x) = y$.
 
-Ánh xạ $h$ gửi $X$ lên $f(X)$. Nó gửi $A \setminus X$ lên $B \setminus f(X)$, vì mỗi $y \in B \setminus f(X)$ bằng $h(g(y))$. Nó là đơn ánh trên $X$, vì $f$ là đơn ánh. Nó là đơn ánh trên $A \setminus X$, vì $h(x) = h(x')$ kéo theo $x = g(h(x)) = g(h(x')) = x'$. Hai ảnh $f(X)$ và $B \setminus f(X)$ rời nhau, và hợp của chúng là $B$. Vậy $h$ là một song ánh.
+Ánh xạ $h$ biến $X$ thành $f(X)$. Nó biến $A \setminus X$ thành $B \setminus f(X)$, vì mỗi $y \in B \setminus f(X)$ bằng $h(g(y))$. Nó là đơn ánh trên $X$, vì $f$ là đơn ánh. Nó là đơn ánh trên $A \setminus X$, vì $h(x) = h(x')$ kéo theo $x = g(h(x)) = g(h(x')) = x'$. Hai ảnh $f(X)$ và $B \setminus f(X)$ rời nhau, và hợp của chúng là $B$. Vậy $h$ là một song ánh.
 :::
 
 @exr:ltc-schroder-bernstein tìm điểm bất động nhỏ nhất của $\Phi$ và so sánh nó với các xích của F1.

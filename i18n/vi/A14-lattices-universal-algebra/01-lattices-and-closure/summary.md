@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Một dàn là một tập sắp thứ tự bộ phận khác rỗng trong đó hai phần tử bất kỳ có một hội $a \vee b$ và một giao $a \wedge b$ (@def:ltc-lattice). Một cách tương đương, nó là một tập có hai phép toán thỏa mãn các luật giao hoán, kết hợp và hấp thu (@thm:ltc-two-definitions).
 - Trong một họ các tập đóng, giao của hai thành viên là phần giao của chúng. Hội là thành viên nhỏ nhất chứa hợp của chúng.
-- Một song ánh giữa hai dàn là một đẳng cấu đúng khi nó và ánh xạ ngược của nó bảo toàn thứ tự (@prop:ltc-order-iso). Iđêan là các tập dưới đóng đối với phép hội (@def:ltc-ideal).
+- Một song ánh giữa hai dàn là một đẳng cấu khi và chỉ khi nó và ánh xạ ngược của nó bảo toàn thứ tự (@prop:ltc-order-iso). Iđêan là các tập dưới đóng đối với phép hội (@def:ltc-ideal).
 - Một dàn đầy đủ có hội và giao cho mỗi tập con, và có mọi hội thì có mọi giao (@prop:ltc-all-joins). Các tập lũy thừa và $[0, 1]$ là đầy đủ, còn $\mathbb{Q} \cap [0, 1]$ thì không.
 - Định lý Knaster-Tarski: một ánh xạ bảo toàn thứ tự $f$ của một dàn đầy đủ có điểm bất động nhỏ nhất $\bigwedge \{x : f(x) \le x\}$. Các điểm bất động của nó tạo thành một dàn đầy đủ (@thm:ltc-knaster-tarski). Định lý Schröder-Bernstein suy ra từ đó (@prop:ltc-schroder-bernstein).
 - Toán tử bao đóng và hệ tập đóng tương ứng một-một với nhau. Các tập đóng tạo thành một dàn đầy đủ với $\bigvee \mathcal{S} = C(\bigcup \mathcal{S})$ (@thm:ltc-closure-correspondence).

@@ -6,14 +6,14 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách này dùng từ A3 Nhóm, A4 Vành, F1 Chứng minh, F2 Logic, F3 Lý thuyết tập hợp, G1 Tôpô và N1 Giải tích. Bài có 16 câu hỏi. Hãy làm với bút chì, và viết đầy đủ mỗi chứng minh. Phần lớn mọi người cần khoảng 60 phút. Đáp án nằm ở cuối cuốn sách, trong @sec:a14-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
+Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách này dùng từ A3 Nhóm, A4 Vành, F1 Chứng minh, F2 Lôgic, F3 Lý thuyết tập hợp, G1 Tôpô và N1 Giải tích. Bài có 16 câu hỏi. Hãy làm với bút chì, và viết đầy đủ mỗi chứng minh. Phần lớn mọi người cần khoảng 60 phút. Đáp án nằm ở cuối cuốn sách, trong @sec:a14-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 13 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương của cuốn sách này cần đến nó. Câu 1 và các Câu 14 đến 16 cần từ Chương 1 trở đi. Câu 5 và 6 cần từ Chương 2 trở đi, và các Câu 2 đến 4 và 7 đến 9 cần từ Chương 6 trở đi. Các Câu 10 đến 13 chỉ cần ở các Chương 3, 4 và 10.
+Nếu bạn làm đúng từ 13 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương của cuốn sách này cần đến nó. Câu 1 và các Câu 14 đến 16 được dùng từ Chương 1 trở đi. Câu 5 và 6 được dùng từ Chương 2 trở đi, và các Câu 2 đến 4 và 7 đến 9 được dùng từ Chương 6 trở đi. Các Câu 10 đến 13 chỉ được dùng ở các Chương 3, 4 và 10.
 
 ## Nhóm và vành
 
 1. Trong nhóm đối xứng $S_3$, cho $A_3 = \{e, (1\,2\,3), (1\,3\,2)\}$ và $H = \{e, (1\,2)\}$. Chứng minh rằng $A_3$ là một nhóm con chuẩn tắc và $H$ thì không. Nhóm thương $S_3 / A_3$ có bao nhiêu phần tử, và đó là nhóm nào?
-2. Ánh xạ $\mathbb{Z}[x] \to \mathbb{Z}$ gửi một đa thức $f$ tới $f(2)$ là một đồng cấu vành. Tìm hạt nhân của nó. Định lý đẳng cấu thứ nhất nói gì về $\mathbb{Z}[x] / (x - 2)$?
+2. Ánh xạ $\mathbb{Z}[x] \to \mathbb{Z}$ biến một đa thức $f$ thành $f(2)$ là một đồng cấu vành. Tìm hạt nhân của nó. Định lý đẳng cấu thứ nhất nói gì về $\mathbb{Z}[x] / (x - 2)$?
 3. Tìm iđêan của vành $\mathbb{Z} \times \mathbb{Z}$ sinh bởi $(2, 3)$. Sau đó chứng minh rằng mỗi iđêan của $\mathbb{Z} \times \mathbb{Z}$ có dạng $m\mathbb{Z} \times n\mathbb{Z}$ với các số nguyên $m, n \ge 0$ nào đó.
 4. Tìm mọi số nguyên $x$ với $x \equiv 2 \pmod 3$ và $x \equiv 3 \pmod 5$. Định lý phần dư Trung Hoa cho đẳng cấu vành nào đối với $\mathbb{Z}/15\mathbb{Z}$?
 
@@ -22,7 +22,7 @@ Nếu bạn làm đúng từ 13 câu trở lên, hãy bắt đầu với Chươn
 5. Dùng các tiên đề của đại số Boole để chứng minh $a \wedge (a' \vee b) = a \wedge b$ với mọi $a$ và $b$.
 6. Chứng minh rằng mỗi siêu lọc của đại số Boole $\mathcal{P}(X)$ của một tập hữu hạn $X$ là tập các tập con chứa một phần tử cố định của $X$. $\mathcal{P}(\{1, 2, 3\})$ có bao nhiêu siêu lọc?
 7. Một ngôn ngữ có một ký hiệu hàm hai ngôi $f$ và một ký hiệu hằng $c$. $f(x, f(c, y))$ có phải là một hạng thức không? Trong cấu trúc có tập nền $\mathbb{Z}$, với $f$ được đọc là phép cộng và $c$ được đọc là 1, hãy tìm giá trị của hạng thức này khi $x$ là 2 và $y$ là 5.
-8. $\mathbb{N}$ có phải là tập nền của một cấu trúc con của cấu trúc $(\mathbb{Z}, +, 0)$ trong ngôn ngữ có $+$ và $0$ không? Nó có phải không khi ngôn ngữ có thêm ký hiệu một ngôi $-$, được đọc là $a \mapsto -a$?
+8. $\mathbb{N}$ có phải là tập nền của một cấu trúc con của cấu trúc $(\mathbb{Z}, +, 0)$ trong ngôn ngữ có $+$ và $0$ không? Nếu ngôn ngữ có thêm ký hiệu một ngôi $-$, được đọc là $a \mapsto -a$, thì nó có còn là tập nền của một cấu trúc con không?
 9. Cho $U$ là một siêu lọc trên $\mathbb{N}$ chứa tập các số chẵn. Với mỗi $n$, cho $A_n$ là nhóm $\mathbb{Z}/2\mathbb{Z}$ khi $n$ chẵn và $\mathbb{Z}/3\mathbb{Z}$ khi $n$ lẻ. Câu $\forall x \, (x + x = 0)$ có đúng trong siêu tích $\prod_n A_n / U$ không?
 
 ## Tôpô

@@ -19,7 +19,7 @@ Bảng có sáu lớp. Một nhóm là một đại số với một phép nhân
 | nhóm hữu hạn | có | có | không: vô hạn nhân tử | không |
 | trường | không: $\mathbb{Z}$ trong $\mathbb{Q}$ | không: vành có một phần tử | không: $\mathbb{Q} \times \mathbb{Q}$ | không |
 
-Trong mỗi dòng, cột cuối nói “có” đúng khi ba cột ở giữa nói “có”. Đây là cột mốc của cuốn sách, định lý mà Garrett Birkhoff công bố năm 1935. Một lớp đại số định nghĩa được bằng các đồng nhất thức đúng khi nó đóng đối với ảnh đồng cấu, đại số con và tích. Chương 7 chứng minh định lý cho các đại số thuộc mọi kiểu.
+Trong mỗi dòng, cột cuối nói “có” khi và chỉ khi ba cột ở giữa nói “có”. Đây là cột mốc của cuốn sách, định lý mà Garrett Birkhoff công bố năm 1935. Một lớp đại số định nghĩa được bằng các đồng nhất thức khi và chỉ khi nó đóng đối với ảnh đồng cấu, đại số con và tích. Chương 7 chứng minh định lý cho các đại số thuộc mọi kiểu.
 
 Một ý tưởng chạy xuyên suốt cuốn sách. Họ tất cả các tập đóng đối với một quy tắc lập thành một dàn. Hai ánh xạ giữa hai loại đối tượng, mỗi ánh xạ đảo ngược quan hệ bao hàm, làm cho hai dàn thành ảnh gương của nhau. Cuốn sách dùng ý tưởng này bốn lần. Nó dùng ý tưởng này cho các tập đóng và các toán tử bao đóng ở Chương 1, và cho các phần tử và các lọc nguyên tố ở các Chương 2 đến 4. Nó dùng ý tưởng này cho các lớp đại số và các tập đồng nhất thức ở Chương 7, và cho các phép toán và các quan hệ ở các Chương 10 đến 12. @fig:a14-chapter-graph cho thấy mười hai chương và cách chúng phụ thuộc vào nhau.
 
@@ -29,7 +29,7 @@ Mười hai chương của cuốn sách này, với tên ngắn. Các khung củ
 
 ## Vì sao nên đọc
 
-Một dàn là một tập sắp thứ tự trong đó hai phần tử bất kỳ có một cận trên nhỏ nhất và một cận dưới lớn nhất. Các nhóm con của một nhóm lập thành một dàn, và các iđêan của một vành, các tập đóng của một không gian và các lý thuyết của một lôgic cũng vậy. Đại số phổ dụng nghiên cứu những điều mà nhóm, vành, dàn và đại số Boole có chung. Nó chứng minh các định lý đẳng cấu một lần cho tất cả chúng. Sau đó nó hỏi một phương trình mô tả được những lớp đại số nào, và một tập quan hệ cho phép những phép toán nào.
+Một dàn là một tập sắp thứ tự trong đó hai phần tử bất kỳ có một cận trên nhỏ nhất và một cận dưới lớn nhất. Các nhóm con của một nhóm lập thành một dàn, và các iđêan của một vành, các tập đóng của một không gian và các lý thuyết của một lôgic cũng vậy. Đại số phổ dụng nghiên cứu những điểm chung của nhóm, vành, dàn và đại số Boole. Nó chứng minh các định lý đẳng cấu một lần cho tất cả chúng. Sau đó nó hỏi một phương trình mô tả được những lớp đại số nào, và một tập quan hệ cho phép những phép toán nào.
 
 Cuốn sách bắt đầu với thứ tự. Phần I có các dàn, các toán tử bao đóng và các điểm bất động, luật môđula và luật phân phối, và các đối ngẫu Stone và Priestley. Các đối ngẫu này biến một đại số Boole hay một dàn phân phối thành một không gian. Các nhóm sắp thứ tự và định lý Hölder kết thúc Phần I. Phần II xây dựng đại số phổ dụng đến định lý Birkhoff và các điều kiện Mal'cev và Jónsson. Phần III có các clone (lớp đóng các phép toán), liên thông Galois giữa các phép toán và các quan hệ, và dàn Post gồm các clone trên hai phần tử. A22 Bài toán thỏa mãn ràng buộc bắt đầu từ Phần III.
 
@@ -45,11 +45,11 @@ Khi học xong cuốn sách, bạn có thể:
 - chứng minh các đặc trưng Mal'cev và Jónsson bằng hạng thức, và dùng bổ đề Jónsson để tìm các đa tạp con của một đa tạp;
 - tính clone của một đại số và các quan hệ bất biến của nó, và chuyển qua lại giữa chúng;
 - chứng minh định lý Taylor ở dạng với các đồng nhất thức độ cao một, dạng mà A22 dùng;
-- chứng minh tiêu chuẩn Post cho các tập phép toán đầy đủ, đọc dàn Post, và chứng minh rằng một tập có ba phần tử có một số clone bằng lực lượng continuum.
+- chứng minh tiêu chuẩn Post cho các tập phép toán đầy đủ, đọc dàn Post, và chứng minh rằng tập các clone trên một tập có ba phần tử có lực lượng continuum.
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ nhất hoặc năm thứ hai cao học đã học xong A4 Vành, F2 Logic và G1 Tôpô. Sinh viên đại số, sinh viên lôgic và sinh viên khoa học máy tính đều dùng được. Người lớn học ở nhà cũng dùng được sách, vì mỗi bài tập đều có lời giải. A22 Bài toán thỏa mãn ràng buộc bắt đầu từ cuốn sách này.
+Cuốn sách dành cho sinh viên năm thứ nhất hoặc năm thứ hai cao học đã học xong A4 Vành, F2 Lôgic và G1 Tôpô. Sinh viên đại số, sinh viên lôgic và sinh viên khoa học máy tính đều dùng được. Người lớn học ở nhà cũng dùng được sách, vì mỗi bài tập đều có lời giải. A22 Bài toán thỏa mãn ràng buộc bắt đầu từ cuốn sách này.
 
 Bạn cần những phần sau của các cuốn sách trước.
 
@@ -69,7 +69,7 @@ Mỗi chương có cùng các phần.
 
 1. Một câu hỏi với các ví dụ nhỏ, chẳng hạn các nhóm con của một nhóm nhỏ hay các phép toán trên $\{0, 1\}$. Bạn kiểm tra được các dữ kiện bằng tay hoặc bằng vài dòng chương trình. Chương giải thích câu trả lời.
 2. Mục tiêu: những gì bạn làm được sau chương.
-3. Các mục. Một khái niệm tổng quát được gặp lần đầu trên một ví dụ mà bạn tính được bằng tay. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó trong bốn dòng.
+3. Các mục. Bạn gặp một khái niệm tổng quát lần đầu trên một ví dụ mà bạn tính được bằng tay. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó trong bốn dòng.
 4. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 5. Các chương trình. Chúng được viết bằng ngôn ngữ Go, trong thư mục `examples/A14` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các con số trong văn bản. Mỗi chương có một gói. Gói của Chương 1 liệt kê các hệ tập đóng trên một tập nhỏ, tìm các điểm bất động nhỏ nhất, và xây dựng các lát cắt của một tập sắp thứ tự hữu hạn.
 6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có dàn, dàn đầy đủ, định lý điểm bất động của Knaster và Tarski, toán tử bao đóng, liên thông Galois và phép bổ sung đầy đủ bằng lát cắt. Vào tháng 12 năm 2026 chúng tôi không tìm thấy clone hay đa tạp các đại số trong Mathlib. Mathlib định nghĩa không gian Priestley (`PriestleySpace`) nhưng không định nghĩa đối ngẫu Priestley. Một lần tìm kiếm trong Mathlib ở commit fc4f59e không thấy định lý Hölder cho nhóm sắp thứ tự. Vì vậy nhiều định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean.
@@ -90,7 +90,7 @@ Một vài định lý của môn học này cần những chứng minh dài t�
 Hãy thử mỗi định lý trên các trường hợp nhỏ. Cuốn sách dùng đi dùng lại cùng các ví dụ, để bạn biết rõ chúng.
 
 - Các xích 2, 3 và 4, trong đó xích $n$ có $n$ phần tử xếp thành một hàng.
-- Hình vuông $2 \times 2$, hình thoi $M_3$ và ngũ giác $N_5$. Hai dàn sau là các dàn có năm phần tử mà không phân phối.
+- Hình vuông $2 \times 2$, hình thoi $M_3$ và ngũ giác $N_5$. Hai dàn cuối là các dàn có năm phần tử mà không phân phối.
 - Các ước của 60, sắp thứ tự theo quan hệ chia hết.
 - 15 phân hoạch của một tập có bốn phần tử.
 - 6 nhóm con của nhóm đối xứng $S_3$, và 10 nhóm con của nhóm nhị diện cấp 8.
@@ -108,7 +108,7 @@ $L$ và $M$ là các dàn, còn $K$ luôn là một lớp đại số. Hội và
 
 Một toán tử bao đóng là $C$ hoặc $\operatorname{cl}$. G1 viết bao đóng của một tập trong một không gian bằng một gạch ngang ở trên, và Mục 1.6 nói rằng đó là một toán tử bao đóng trong số nhiều toán tử bao đóng. Đại số con sinh bởi một tập $X$ là $\operatorname{Sg}(X)$. Dàn đồng dư của một đại số $A$ là $\operatorname{Con} A$, và $\operatorname{Cg}(a, b)$ là đồng dư sinh bởi một cặp. Đồng dư nhỏ nhất và đồng dư lớn nhất là $\Delta_A$ và $\nabla_A$. Thương là $A/\theta$, và $a/\theta$ là lớp của $a$. F1 viết $[a]$ cho cùng lớp đó, và Mục 6.4 nói điều này.
 
-Tích quan hệ $\theta \circ \varphi$ là $\theta$ trước, rồi đến $\varphi$: một cặp $(a, c)$ thuộc nó khi $a \mathrel{\theta} b$ và $b \mathrel{\varphi} c$ với một $b$ nào đó. A3 hợp thành các ánh xạ theo thứ tự ngược lại, và Chương 8 nói điều này một lần. Các toán tử lớp là $H$, $S$, $P$ và $P_u$, cho ảnh, đại số con, tích và siêu tích. Đa tạp sinh bởi $K$ là $V(K)$. Đại số hạng thức trên một tập biến $X$ là $T(X)$, và $F_K(X)$ là đại số tự do của $K$ trên $X$. Một đồng nhất thức là $s \approx t$. Các đồng nhất thức của $K$ là $\operatorname{Id} K$, và các mô hình của một tập đồng nhất thức $\Sigma$ là $\operatorname{Mod} \Sigma$. Phép toán hạng thức của một hạng thức $t$ trên $A$ là $t^A$.
+Tích quan hệ $\theta \circ \varphi$ là $\theta$ trước, rồi đến $\varphi$: một cặp $(a, c)$ thuộc nó khi $a \mathrel{\theta} b$ và $b \mathrel{\varphi} c$ với một $b$ nào đó. A3 lấy hợp thành các ánh xạ theo thứ tự ngược lại, và Chương 8 nói điều này một lần. Các toán tử lớp là $H$, $S$, $P$ và $P_u$, cho ảnh, đại số con, tích và siêu tích. Đa tạp sinh bởi $K$ là $V(K)$. Đại số hạng thức trên một tập biến $X$ là $T(X)$, và $F_K(X)$ là đại số tự do của $K$ trên $X$. Một đồng nhất thức là $s \approx t$. Các đồng nhất thức của $K$ là $\operatorname{Id} K$, và các mô hình của một tập đồng nhất thức $\Sigma$ là $\operatorname{Mod} \Sigma$. Phép toán hạng thức của một hạng thức $t$ trên $A$ là $t^A$.
 
 Clone của một đại số $A$ là $\operatorname{Clo}(A)$, và phần có ngôi $n$ của nó là $\operatorname{Clo}_n(A)$. Clone của mọi phép toán trên một tập $A$ là $O_A$, và clone các phép chiếu là $P_A$. Các đa cấu của một tập quan hệ $\Gamma$ là $\operatorname{Pol} \Gamma$, và các quan hệ bất biến của một tập phép toán $F$ là $\operatorname{Inv} F$. Trong cuốn sách này, $\operatorname{Pol}$ không bao giờ có nghĩa là đa thức. Không gian Stone của một đại số Boole $A$ là $S(A)$, và không gian Priestley của một dàn phân phối $L$ là $X(L)$. Nón dương của một nhóm sắp thứ tự $G$ là $G^+$.
 

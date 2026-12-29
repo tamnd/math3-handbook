@@ -56,7 +56,7 @@ Cho $R \subseteq X \times Y$ là một quan hệ, cùng với phép đối cực
 Phần 7 nói rằng mỗi dàn đầy đủ là dàn các tập đóng của một phép đối cực. Chương 7 dùng quan hệ "đồng nhất thức đúng trong đại số" giữa các đồng nhất thức và các đại số. Các tập đóng của nó là các lý thuyết đẳng thức và các đa tạp. Chương 11 dùng quan hệ "phép toán bảo toàn quan hệ" giữa các phép toán và các quan hệ trên một tập hữu hạn.
 
 ::: example ex:ltc-divisibility-polarity (Phép đối cực của quan hệ chia hết)
-Cho $X = Y = \{1, 2, 3, \dots\}$, và cho $x \mathrel{R} y$ có nghĩa là $x$ chia hết $y$. Với một tập $A$ các số nguyên dương, $A^{\to}$ là tập các bội chung của $A$, và $B^{\gets}$ là tập các ước chung của $B$. Cho $A$ hữu hạn và khác rỗng, với bội chung nhỏ nhất $l$. Khi đó $A^{\to}$ là tập các bội của $l$, và $A^{\to\gets}$ là tập các ước của $l$. Ví dụ, bao đóng của $\{4, 6\}$ là tập các ước của $12$. Nếu $A$ vô hạn thì $A$ không có bội chung, nên $A^{\to} = \varnothing$ và $A^{\to\gets} = X$. Các tập con đóng của $X$ là tập các ước của mỗi $l \ge 1$, và chính $X$.
+Cho $X = Y = \{1, 2, 3, \dots\}$, và cho $x \mathrel{R} y$ có nghĩa là $x$ chia hết $y$. Với một tập $A$ các số nguyên dương, $A^{\to}$ là tập các bội chung của $A$, và $B^{\gets}$ là tập các ước chung của $B$. Cho $A$ hữu hạn và khác rỗng, với bội chung nhỏ nhất $l$. Khi đó $A^{\to}$ là tập các bội của $l$, và $A^{\to\gets}$ là tập các ước của $l$. Ví dụ, bao đóng của $\{4, 6\}$ là tập các ước của $12$. Nếu $A$ vô hạn thì $A$ không có bội chung, nên $A^{\to} = \varnothing$ và $A^{\to\gets} = X$. Các tập con đóng của $X$ là các tập, mỗi tập gồm các ước của một số $l \ge 1$, và chính $X$.
 :::
 
 ## Bổ sung đầy đủ Dedekind-MacNeille

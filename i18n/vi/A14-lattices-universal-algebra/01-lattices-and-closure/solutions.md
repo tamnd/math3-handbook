@@ -12,7 +12,7 @@ reviewed_by: ""
 
 1. Không gian con nhỏ nhất chứa cả hai đường thẳng là mặt phẳng $\mathbb{R}^2$, vì $(x, y) = (x, 0) + (0, y)$. Không gian con lớn nhất nằm trong cả hai đường thẳng là không gian không, vì hai đường thẳng chỉ gặp nhau tại $0$.
 2. Các tập đóng là $\varnothing$, $\{3\}$, $\{1, 3\}$, $\{2, 3\}$ và $\{1, 2, 3\}$. Tập đóng nhỏ nhất chứa $1$ là $\{1, 3\}$. Tập đóng nhỏ nhất chứa $1$ và $2$ là $\{1, 2, 3\}$.
-3. Phép liên hợp bởi $(1\,2\,3)$ giữ cố định $\{e\}$, $S_3$ và nhóm con $\langle (1\,2\,3) \rangle$, nhóm con này chứa $(1\,2\,3)$. Nó chuyển mỗi nhóm con cấp $2$ thành một nhóm con khác cùng cấp: nó đưa $\langle (1\,2) \rangle$ tới $\langle (2\,3) \rangle$. Vậy các điểm bất động là $\{e\}$, $\langle (1\,2\,3) \rangle$ và $S_3$.
+3. Phép liên hợp bởi $(1\,2\,3)$ giữ cố định $\{e\}$, $S_3$ và nhóm con $\langle (1\,2\,3) \rangle$, nhóm con này chứa $(1\,2\,3)$. Nó biến mỗi nhóm con cấp $2$ thành một nhóm con khác cùng cấp: nó biến $\langle (1\,2) \rangle$ thành $\langle (2\,3) \rangle$. Vậy các điểm bất động là $\{e\}$, $\langle (1\,2\,3) \rangle$ và $S_3$.
 :::
 
 ::: answer chk:ltc-two-definitions
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 1. Các ánh xạ là $(f(0), f(1), f(2)) = (1, 1, 1)$, $(1, 1, 2)$ và $(1, 2, 2)$. Các tập $\{x : f(x) \le x\}$ của chúng là $\{1, 2\}$, $\{1, 2\}$ và $\{2\}$, nên các điểm bất động nhỏ nhất là $1$, $1$ và $2$. Phép lặp cho $0, 1, 1$ với hai ánh xạ đầu và $0, 1, 2, 2$ với ánh xạ thứ ba.
 2. $\operatorname{Fix} f$ là tập các tập con chứa $1$. Nó là một dàn con, vì hợp và giao của hai tập chứa $1$ đều chứa $1$.
-3. Một tập $X$ với $f(X) \subseteq X$ chứa $1$ và đóng đối với phép nhân đôi, nên nó chứa mỗi lũy thừa của $2$. Tập $P = \{1, 2, 4, 8, \dots\}$ có $f(P) = P$, nên nó là điểm bất động nhỏ nhất. Nếu $f(X) = X$ thì một số lẻ khác $1$ không nằm trong $X$, và một số chẵn $x \ne 0$ nằm trong $X$ đúng khi $x/2$ cũng nằm trong đó. Vậy $X \setminus \{0\} = P$. Tập $P \cup \{0\}$ là một điểm bất động, vì $0 = 2 \cdot 0$, và nó là điểm bất động lớn nhất.
+3. Một tập $X$ với $f(X) \subseteq X$ chứa $1$ và đóng đối với phép nhân đôi, nên nó chứa mỗi lũy thừa của $2$. Tập $P = \{1, 2, 4, 8, \dots\}$ có $f(P) = P$, nên nó là điểm bất động nhỏ nhất. Nếu $f(X) = X$ thì một số lẻ khác $1$ không nằm trong $X$, và một số chẵn $x \ne 0$ nằm trong $X$ khi và chỉ khi $x/2$ nằm trong tập đó. Vậy $X \setminus \{0\} = P$. Tập $P \cup \{0\}$ là một điểm bất động, vì $0 = 2 \cdot 0$, và nó là điểm bất động lớn nhất.
 :::
 
 ::: answer chk:ltc-closure-operators
@@ -67,7 +67,7 @@ reviewed_by: ""
 ::: answer chk:ltc-next
 
 1. Xích là $\varnothing$, $\{a\}$, $\{a, b\}$, $\{a, b\}$. Điểm bất động nhỏ nhất là $\{a, b\}$, tức là các trạng thái mà một lần chạy từ $a$ có thể đạt tới.
-2. $G(X)$ là tập các trạng thái có một bước vào $X$. Bắt đầu từ $S$: $G(S) = \{a, b, c\}$, vì $d$ không có bước nào. Khi đó $G(\{a, b, c\}) = \{a, b\}$, vì bước duy nhất từ $c$ đi tới $d$. Khi đó $G(\{a, b\}) = \{a, b\}$. Vậy điểm bất động lớn nhất là $\{a, b\}$, tức là các trạng thái bắt đầu một lần chạy vô hạn.
+2. $G(X)$ là tập các trạng thái có một bước vào $X$. Bắt đầu từ $S$: $G(S) = \{a, b, c\}$, vì $d$ không có bước nào. Khi đó $G(\{a, b, c\}) = \{a, b\}$, vì bước duy nhất từ $c$ đi tới $d$. Tiếp theo, $G(\{a, b\}) = \{a, b\}$. Vậy điểm bất động lớn nhất là $\{a, b\}$, tức là các trạng thái bắt đầu một lần chạy vô hạn.
 3. $\{2\} \wedge \{3\} = \varnothing$, nên phần tử thứ nhất là $\{1\}$. $\{1\} \vee \{2\} = X$ và $\{1\} \vee \{3\} = X$, nên phần tử thứ hai là $X$. Hai phần tử khác nhau, nên luật đối ngẫu cũng không đúng.
 :::
 
@@ -82,7 +82,7 @@ $6 \vee 10 = 30$, $6 \wedge 10 = 2$, $4 \vee 6 = 12$ và $15 \wedge 20 = 5$.
 ::: solution exr:ltc-union-subgroups
 Nếu $H \subseteq K$ thì $H \cup K = K$ là một nhóm con, và tương tự nếu $K \subseteq H$. Bây giờ giả sử không nhóm nào chứa nhóm kia. Lấy $h \in H \setminus K$ và $k \in K \setminus H$. Nếu $hk \in H$ thì $k = h^{-1}(hk) \in H$, điều này sai. Nếu $hk \in K$ thì $h = (hk)k^{-1} \in K$, điều này sai. Vậy $hk \notin H \cup K$, và $H \cup K$ không là nhóm con.
 
-Hội $H \vee K$ là nhóm con nhỏ nhất chứa $H \cup K$. Nó bằng $H \cup K$ đúng khi $H \cup K$ là một nhóm con, tức là khi $H$ và $K$ so sánh được.
+Hội $H \vee K$ là nhóm con nhỏ nhất chứa $H \cup K$. Nó bằng $H \cup K$ khi và chỉ khi $H \cup K$ là một nhóm con, tức là khi $H$ và $K$ so sánh được.
 :::
 
 ::: solution exr:ltc-finite-complete
@@ -94,7 +94,7 @@ Phần tử $(0, 0)$ nằm dưới cả bốn phần tử, nên ảnh của nó 
 :::
 
 ::: solution exr:ltc-closed-sets
-Giao của các tập đóng là tập đóng, và giao của họ rỗng là $T$, là một tập đóng. Vậy các tập đóng tạo thành một hệ tập đóng trên $T$. Theo G1, toán tử bao đóng của nó là $A \mapsto \overline{A}$ (@def:tsp-closure). Phần 4 của @thm:ltc-closure-correspondence cho dàn đầy đủ, với các giao $\bigcap \mathcal{S}$ và các hội $\overline{\bigcup \mathcal{S}}$. Hợp của hữu hạn tập đóng là tập đóng, nên nó là bao đóng của chính nó, và hội là hợp.
+Giao của các tập đóng là tập đóng, và giao của họ rỗng là $T$, và tập này là tập đóng. Vậy các tập đóng tạo thành một hệ tập đóng trên $T$. Theo G1, toán tử bao đóng của nó là $A \mapsto \overline{A}$ (@def:tsp-closure). Phần 4 của @thm:ltc-closure-correspondence cho dàn đầy đủ, với các giao $\bigcap \mathcal{S}$ và các hội $\overline{\bigcup \mathcal{S}}$. Hợp của hữu hạn tập đóng là tập đóng, nên nó là bao đóng của chính nó, và hội là hợp.
 
 Trong $\mathbb{R}$, hợp của các tập $[1/n, 1]$ là $(0, 1]$. Bao đóng của nó là $[0, 1]$: tập $[0, 1]$ là tập đóng và chứa $(0, 1]$, và mỗi lân cận của $0$ đều gặp $(0, 1]$. Vậy hội là $[0, 1]$, còn hợp là $(0, 1]$.
 :::
@@ -120,7 +120,7 @@ Trong $\mathbb{Q}$, cho $F = \{a_1/b_1, \dots, a_n/b_n\}$ với $b_i > 0$, và �
 ::: solution exr:ltc-unit-interval
 Tập rỗng có hội là $0$. Một tập khác rỗng $S \subseteq [0, 1]$ bị chặn trên bởi $1$, nên nó có cận trên đúng trong $\mathbb{R}$ (@def:reals-complete-field), và cận trên đúng này nằm trong $[0, 1]$. Theo @prop:ltc-all-joins, $[0, 1]$ là một dàn đầy đủ.
 
-Phần tử $0$ là compact, như trong mỗi dàn đầy đủ. Cho $0 < a \le 1$, và cho $S = \{a - a/n : n \ge 1\}$. Với $b < a$ có $n$ với $a/n < a - b$ (@thm:reals-archimedean), nên $b$ không là cận trên của $S$, và $\bigvee S = a$. Một tập hữu hạn $T \subseteq S$ có hội là $\max T < a$, hoặc $0 < a$ nếu $T$ rỗng. Vậy $a$ không là compact. Hội của các phần tử compact là $0$, nên không có $a > 0$ nào là hội của các phần tử compact, và $[0, 1]$ không là dàn đại số.
+Phần tử $0$ là compact, như trong mỗi dàn đầy đủ. Cho $0 < a \le 1$, và cho $S = \{a - a/n : n \ge 1\}$. Với $b < a$, tồn tại $n$ sao cho $a/n < a - b$ (@thm:reals-archimedean), nên $b$ không là cận trên của $S$, và $\bigvee S = a$. Một tập hữu hạn $T \subseteq S$ có hội là $\max T < a$, hoặc $0 < a$ nếu $T$ rỗng. Vậy $a$ không là compact. Hội của các phần tử compact là $0$, nên không có $a > 0$ nào là hội của các phần tử compact, và $[0, 1]$ không là dàn đại số.
 :::
 
 ::: solution exr:ltc-count-closure
@@ -130,7 +130,7 @@ Bài kiểm thử của gói làm việc này với chương trình của @sec:l
 ::: solution exr:ltc-antichain-completion
 Cho $n \ge 2$. Trong một phản xích, $\varnothing^u = P$, $\{a\}^u = \{a\}$, và $A^u = \varnothing$ khi $A$ có ít nhất hai phần tử; các cận dưới cũng như vậy. Vậy $\varnothing^{ul} = P^l = \varnothing$, vì không có phần tử nào nằm dưới hai phần tử khác nhau. Tiếp theo, $\{a\}^{ul} = \{a\}$. Một tập $A$ có ít nhất hai phần tử có $A^{ul} = \varnothing^l = P$, nên nó là lát cắt chỉ khi $A = P$. Các lát cắt là $\varnothing$, $n$ tập $\{a\}$ và $P$. Đây là $n + 2$ tập khác nhau, vì $P$ có ít nhất hai phần tử.
 
-Với $n = 1$, với $P = \{p\}$, tập $\varnothing$ có $\varnothing^{ul} = P^l = P$, nên nó không là lát cắt, và $\operatorname{DM}(P) = \{P\}$ có một phần tử. Với $n = 0$, tập con duy nhất là $\varnothing = P$, đó là một lát cắt, và $\operatorname{DM}(P)$ có một phần tử.
+Khi $n = 1$, tức $P = \{p\}$, tập $\varnothing$ có $\varnothing^{ul} = P^l = P$, nên nó không là lát cắt, và $\operatorname{DM}(P) = \{P\}$ có một phần tử. Với $n = 0$, tập con duy nhất là $\varnothing = P$, đó là một lát cắt, và $\operatorname{DM}(P)$ có một phần tử.
 :::
 
 ::: hint exr:ltc-schroder-bernstein
@@ -142,7 +142,7 @@ Với phần thứ nhất, mỗi tập con của một tập hữu hạn là h�
 :::
 
 ::: hint exr:ltc-transfinite
-1. Dùng quy nạp siêu hạn theo $\beta$ (@thm:tfr-induction). Tại một số kế tiếp $\gamma + 1$, trước hết chứng minh rằng $x_\gamma \le f(x_\gamma)$. Cùng phép quy nạp đó chứng minh rằng $x_\alpha \le a$ với một điểm bất động $a$. 2. Nếu $x_{\alpha + 1} \ne x_\alpha$ với mỗi $\alpha$ thì $\alpha \mapsto x_\alpha$ là đơn ánh. Thu hẹp nó về số Hartogs của $L$. 3. Kết hợp bước 1 và bước 2.
+1. Dùng quy nạp siêu hạn theo $\beta$ (@thm:tfr-induction). Tại một số kế tiếp $\gamma + 1$, trước hết chứng minh rằng $x_\gamma \le f(x_\gamma)$. Cùng phép quy nạp đó chứng minh rằng $x_\alpha \le a$ với mọi điểm bất động $a$. 2. Nếu $x_{\alpha + 1} \ne x_\alpha$ với mỗi $\alpha$ thì $\alpha \mapsto x_\alpha$ là đơn ánh. Thu hẹp nó về số Hartogs của $L$. 3. Kết hợp bước 1 và bước 2.
 :::
 
 ::: hint exr:ltc-davis

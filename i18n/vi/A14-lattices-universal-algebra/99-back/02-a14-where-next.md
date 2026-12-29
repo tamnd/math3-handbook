@@ -14,7 +14,7 @@ Một bài toán ràng buộc hỏi xem có thể gán cho một số biến cá
 
 ## D13 Tập sắp thứ tự, dàn và matroid
 
-Cuốn sách này xem các dàn là các đại số, và nó nghiên cứu các dàn vô hạn thường xuyên như các dàn hữu hạn. D13 nghiên cứu các dàn hữu hạn như các tập sắp thứ tự, vì chính bản thân chúng. Nó có các dàn nửa môđula và các dàn hình học, hàm Möbius của một dàn hữu hạn, các matroid và đa thức Tutte. Định lý Birkhoff của nó về các dàn phân phối hữu hạn là trường hợp hữu hạn của phép biểu diễn ở Chương 2. Bạn cần các Chương 1 và 2.
+Cuốn sách này xem các dàn là các đại số, và nó nghiên cứu các dàn vô hạn cũng thường xuyên như các dàn hữu hạn. D13 nghiên cứu các dàn hữu hạn như các tập sắp thứ tự, vì chính bản thân chúng. Nó có các dàn nửa môđula và các dàn hình học, hàm Möbius của một dàn hữu hạn, các matroid và đa thức Tutte. Định lý Birkhoff của nó về các dàn phân phối hữu hạn là trường hợp hữu hạn của phép biểu diễn ở Chương 2. Bạn cần các Chương 1 và 2.
 
 ## F8 Lý thuyết mô hình
 
@@ -32,7 +32,7 @@ Các nhóm con của một nhóm là các ví dụ đầu tiên của một dàn
 
 Năm cuốn sách đi qua phần lớn nội dung của cuốn này.
 
-- S. Burris và H. P. Sankappanavar, *A Course in Universal Algebra* [@burrissankappanavar1981], có các dàn ở Chương I của nó, lý thuyết của Phần II ở Chương II của nó, và các đại số Boole cùng bổ đề Jónsson ở Chương IV của nó. Sách đó viết $M_5$ cho hình thoi, chỗ mà cuốn sách này viết $M_3$. Hãy đọc nó cùng với Phần II.
+- S. Burris và H. P. Sankappanavar, *A Course in Universal Algebra* [@burrissankappanavar1981], có các dàn ở Chương I, lý thuyết của Phần II ở Chương II, và các đại số Boole cùng bổ đề Jónsson ở Chương IV. Sách đó viết $M_5$ cho hình thoi, còn cuốn sách này viết $M_3$. Hãy đọc nó cùng với Phần II.
 - B. A. Davey và H. A. Priestley, *Introduction to Lattices and Order*, bắt đầu chậm rãi và đi tới các đối ngẫu của các Chương 3 và 4. Hãy đọc nó cùng với Phần I.
 - C. Bergman, *Universal Algebra: Fundamentals and Selected Topics*, trình bày Phần II sâu hơn và đi tiếp tới các chủ đề vượt ra ngoài phần đó. Hãy đọc nó cùng với Phần II.
 - G. Grätzer, *Lattice Theory: Foundation*, là cuốn sách tra cứu lớn về dàn. Hãy dùng nó để tra một kết quả, sau Chương 2.

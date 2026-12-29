@@ -31,7 +31,7 @@ Cho $X$ là một tập. Chứng minh rằng các quan hệ tương đương tr�
 :::
 
 ::: exercise exr:ltc-fixed-not-sublattice {level=2}
-Trên $\mathcal{P}(\{1, 2, 3\})$, đặt $f(A) = A$ nếu $A$ có ít nhất hai phần tử, và $f(A) = \varnothing$ trong trường hợp còn lại. Chứng minh rằng $f$ bảo toàn thứ tự, tìm $\operatorname{Fix} f$, và chứng minh rằng $\operatorname{Fix} f$ không là một dàn con. Sau đó cho $g$ là một ánh xạ bảo toàn thứ tự của một dàn $L$ với $x \le g(x)$ với mỗi $x$. Chứng minh rằng $a \wedge b$ là một điểm bất động của $g$ khi $a$ và $b$ là điểm bất động.
+Trên $\mathcal{P}(\{1, 2, 3\})$, đặt $f(A) = A$ nếu $A$ có ít nhất hai phần tử, và $f(A) = \varnothing$ trong trường hợp còn lại. Chứng minh rằng $f$ bảo toàn thứ tự, tìm $\operatorname{Fix} f$, và chứng minh rằng $\operatorname{Fix} f$ không là một dàn con. Sau đó cho $g$ là một ánh xạ bảo toàn thứ tự của một dàn $L$ sao cho $x \le g(x)$ với mọi $x$. Chứng minh rằng $a \wedge b$ là một điểm bất động của $g$ khi $a$ và $b$ là điểm bất động.
 :::
 
 ::: exercise exr:ltc-compact-subgroups {level=2}
@@ -59,7 +59,7 @@ Chứng minh rằng mỗi toán tử bao đóng trên một tập hữu hạn l�
 :::
 
 ::: exercise exr:ltc-transfinite {level=3}
-Cho $L$ là một dàn đầy đủ, và cho $f : L \to L$ bảo toàn thứ tự. Bằng đệ quy siêu hạn (@thm:tfr-recursion), định nghĩa $x_0 = 0$, $x_{\alpha + 1} = f(x_\alpha)$, và $x_\lambda = \bigvee_{\alpha < \lambda} x_\alpha$ với một số thứ tự giới hạn $\lambda$.
+Cho $L$ là một dàn đầy đủ, và cho $f : L \to L$ bảo toàn thứ tự. Bằng đệ quy siêu hạn (@thm:tfr-recursion), định nghĩa $x_0 = 0$, $x_{\alpha + 1} = f(x_\alpha)$, và $x_\lambda = \bigvee_{\alpha < \lambda} x_\alpha$ với mỗi số thứ tự giới hạn $\lambda$.
 
 1. Chứng minh rằng $x_\alpha \le x_\beta$ với $\alpha \le \beta$, và rằng $x_\alpha \le a$ với mỗi điểm bất động $a$ của $f$.
 2. Dùng số Hartogs của $L$ (@def:crd-hartogs) để chứng minh rằng $x_{\alpha + 1} = x_\alpha$ với một số thứ tự $\alpha$ nào đó.
@@ -88,7 +88,7 @@ example {α : Type*} [CompleteLattice α] (f : α →o α) :
 
 ## Cùng trao đổi
 
-- Trong ba trong số bốn họ của @sec:ltc-opening, hội của hai thành viên thường không là hợp của chúng. Giải thích cho một người bạn vì sao phép hợp không dùng được trong ba họ này, và hội là gì thay vào đó. Vì sao nó vẫn dùng được với hai tập đóng?
+- Ở ba trong bốn họ của @sec:ltc-opening, hội của hai thành viên thường không là hợp của chúng. Giải thích cho một người bạn vì sao phép hợp không dùng được trong ba họ này, và hội là gì thay vào đó. Vì sao nó vẫn dùng được với hai tập đóng?
 - Chứng minh của @thm:ltc-knaster-tarski lấy giao của một tập chứa chính điểm bất động mà nó tìm. Một số người đọc thấy điều này là lập luận vòng quanh. Có đúng vậy không? So sánh với chứng minh bằng phép lặp của @eq:ltc-kleene.
 - Một toán tử bao đóng được xác định bởi các tập đóng của nó, và một phép đối cực được xác định bởi quan hệ của nó. Những toán tử bao đóng nào mà bạn biết đến từ một phép đối cực? Thử với toán tử nhóm con và bao đóng tôpô.
 - *Dạy lại cho người khác.* Giải thích trên bảng đen vì sao các điểm bất động của ánh xạ trong @ex:ltc-not-sublattice tạo thành một dàn đầy đủ không là dàn con. Đề nghị người nghe tìm một ánh xạ khác trên cùng dàn đó có cùng tính chất.

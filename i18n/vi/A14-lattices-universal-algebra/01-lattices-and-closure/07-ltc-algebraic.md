@@ -11,7 +11,7 @@ Các dàn trong @sec:ltc-closure-operators đều đầy đủ, nhưng chúng kh
 ## Phần tử compact
 
 ::: definition def:ltc-compact (Phần tử compact, dàn đại số) {lean="none: Mathlib has IsCompactElement and IsCompactlyGenerated at commit fc4f59e577f; the tie waits for Math3/A14/Ch01Lattices.lean"}
-Cho $L$ là một dàn đầy đủ. Một phần tử $k \in L$ là một **phần tử compact** khi với mỗi $S \subseteq L$ mà $k \le \bigvee S$ có một tập hữu hạn $T \subseteq S$ với $k \le \bigvee T$. Ta viết $K(L)$ cho tập các phần tử compact của $L$. Dàn $L$ là một **dàn đại số** khi mỗi phần tử của $L$ là hội của một tập các phần tử compact.
+Cho $L$ là một dàn đầy đủ. Một phần tử $k \in L$ là một **phần tử compact** khi với mỗi $S \subseteq L$ mà $k \le \bigvee S$ thì có một tập hữu hạn $T \subseteq S$ với $k \le \bigvee T$. Ta viết $K(L)$ cho tập các phần tử compact của $L$. Dàn $L$ là một **dàn đại số** khi mỗi phần tử của $L$ là hội của một tập các phần tử compact.
 :::
 
 Mathlib phát biểu tính compact bằng các tập có hướng thay cho các tập con hữu hạn, và nó chứng minh hai dạng là tương đương trong bổ đề `isCompactElement_iff_exists_le_sSup_of_le_sSup`.
@@ -43,7 +43,7 @@ Bao hàm $\supseteq$ đúng với mỗi toán tử bao đóng, vì $F \subseteq 
 Toán tử nhóm con $A \mapsto \langle A \rangle$ trên một nhóm $G$ là đại số. Nhóm con $\langle A \rangle$ là tập các tích hữu hạn $a_1^{\pm 1} a_2^{\pm 1} \cdots a_r^{\pm 1}$ với $a_i \in A$, cùng với $e$. Mỗi tích như vậy nằm trong $\langle F \rangle$ với tập hữu hạn $F = \{a_1, \dots, a_r\}$. Toán tử bao đóng của một không gian tôpô nói chung không là đại số. Trong $\mathbb{R}$, bao đóng của $(0, 1)$ chứa $0$, nhưng mỗi tập con hữu hạn $F$ của $(0, 1)$ là đóng, nên $0 \notin \overline{F}$.
 
 ::: theorem thm:ltc-algebraic-lattice (Dàn đại số là dàn các tập đóng) {lean="none: planned for Math3/A14/Ch01Lattices.lean, which is not written yet"}
-1. Cho $C$ là một toán tử bao đóng đại số trên một tập $X$. Khi đó dàn $L_C$ các tập đóng của $C$ là dàn đại số, và các phần tử compact của nó đúng là các tập $C(F)$ với $F$ hữu hạn.
+1. Cho $C$ là một toán tử bao đóng đại số trên một tập $X$. Khi đó dàn $L_C$ các tập đóng của $C$ là dàn đại số, và các phần tử compact của nó chính là các tập $C(F)$ với $F$ hữu hạn, và chỉ những tập đó.
 2. Cho $L$ là một dàn đại số, và cho $K = K(L)$. Với $A \subseteq K$, đặt $C(A) = \{k \in K : k \le \bigvee A\}$. Khi đó $C$ là một toán tử bao đóng đại số trên $K$, và ánh xạ $\varphi(a) = K \cap \mathord{\downarrow} a$ là một đẳng cấu từ $L$ lên $L_C$.
 :::
 

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong một dàn, mỗi tập con hữu hạn khác rỗng có một hội: $a_1 \vee a_2 \vee \dots \vee a_n$, theo luật kết hợp. Một tập con vô hạn không nhất thiết có hội. Tập số nguyên không có cận trên nhỏ nhất của toàn bộ $\mathbb{Z}$, và các số hữu tỉ trong $[0, 1]$ không có cận trên nhỏ nhất của các số hữu tỉ nhỏ hơn $1/\sqrt{2}$. Các họ ở @sec:ltc-opening có nhiều hơn thế: mỗi tập phần tử có một phần tử nhỏ nhất ở trên tất cả các phần tử đó. Mục này đặt tên cho tính chất này.
+Trong một dàn, mỗi tập con hữu hạn khác rỗng có một hội: $a_1 \vee a_2 \vee \dots \vee a_n$, theo luật kết hợp. Một tập con vô hạn không nhất thiết có hội. Bản thân $\mathbb{Z}$ không có cận trên nhỏ nhất, và các số hữu tỉ trong $[0, 1]$ không có cận trên nhỏ nhất của các số hữu tỉ nhỏ hơn $1/\sqrt{2}$. Các họ ở @sec:ltc-opening có nhiều hơn thế: mỗi tập thành viên có một thành viên nhỏ nhất ở trên tất cả các thành viên đó. Mục này đặt tên cho tính chất này.
 
 ## Hội và giao của mọi tập con
 
@@ -34,10 +34,10 @@ Theo tính đối ngẫu, một tập sắp thứ tự bộ phận trong đó m�
 
 ::: example ex:ltc-complete-examples (Các dàn đầy đủ)
 1. Tập lũy thừa $\mathcal{P}(X)$ của một tập $X$, sắp thứ tự theo quan hệ bao hàm, là một dàn đầy đủ. Với một họ $\mathcal{S}$ các tập con, $\bigvee \mathcal{S} = \bigcup \mathcal{S}$ và $\bigwedge \mathcal{S} = \bigcap \mathcal{S}$, trong đó giao của họ rỗng là $X$.
-2. Các nhóm con của một nhóm $G$ lập thành một dàn đầy đủ. Một giao của các nhóm con là một nhóm con, và giao của họ rỗng là $G$. Vậy mỗi tập nhóm con có một cận dưới lớn nhất, là giao của chúng. Theo dạng đối ngẫu của @prop:ltc-all-joins, mỗi tập $\mathcal{S}$ các nhóm con cũng có một cận trên nhỏ nhất. Đó là giao của mọi nhóm con chứa mỗi phần tử của $\mathcal{S}$, tức là nhóm con $\langle \bigcup \mathcal{S} \rangle$ sinh bởi hợp.
+2. Các nhóm con của một nhóm $G$ lập thành một dàn đầy đủ. Một giao của các nhóm con là một nhóm con, và giao của họ rỗng là $G$. Vậy mỗi tập nhóm con có một cận dưới lớn nhất, là giao của chúng. Theo dạng đối ngẫu của @prop:ltc-all-joins, mỗi tập $\mathcal{S}$ các nhóm con cũng có một cận trên nhỏ nhất. Đó là giao của mọi nhóm con chứa mỗi thành viên của $\mathcal{S}$, tức là nhóm con $\langle \bigcup \mathcal{S} \rangle$ sinh bởi hợp.
 3. Các tập đóng của một không gian tôpô $X$ lập thành một dàn đầy đủ (@def:tsp-closed). Một giao của các tập đóng là tập đóng. Hội của một họ tập đóng là tập đóng nhỏ nhất chứa hợp, tức là bao đóng của hợp (@def:tsp-closure).
 4. Đoạn $[0, 1]$ của các số thực, với thứ tự thông thường, là một dàn đầy đủ. Một tập con khác rỗng có một cận trên nhỏ nhất trong $\mathbb{R}$ theo tính đầy đủ của tập số thực (@def:reals-complete-field), và cận đó nằm trong $[0, 1]$. Tập rỗng có cận trên nhỏ nhất là $0$.
-5. Đường thẳng thực mở rộng $\overline{\mathbb{R}} = \mathbb{R} \cup \{-\infty, +\infty\}$, với $-\infty < x < +\infty$ với mỗi số thực $x$, là một dàn đầy đủ. Một tập chứa một số thực và có một cận trên thực thì có cận trên nhỏ nhất trong $\mathbb{R}$. Một tập không có cận trên thực có cận trên nhỏ nhất là $+\infty$. Tập rỗng và tập $\{-\infty\}$ có cận trên nhỏ nhất là $-\infty$.
+5. Đường thẳng thực mở rộng $\overline{\mathbb{R}} = \mathbb{R} \cup \{-\infty, +\infty\}$, trong đó $-\infty < x < +\infty$ với mỗi số thực $x$, là một dàn đầy đủ. Một tập chứa một số thực và có một cận trên thực thì có cận trên nhỏ nhất trong $\mathbb{R}$. Một tập không có cận trên thực có cận trên nhỏ nhất là $+\infty$. Tập rỗng và tập $\{-\infty\}$ có cận trên nhỏ nhất là $-\infty$.
 :::
 
 Một dàn hữu hạn là đầy đủ (@exr:ltc-finite-complete). Đây là hai dàn không đầy đủ. Xích $\mathbb{Z}$ không có cận trên nhỏ nhất của chính $\mathbb{Z}$. Xích $\mathbb{Q} \cap [0, 1]$ có một $0$ và một $1$, nhưng nó không đầy đủ. Cho
@@ -52,7 +52,7 @@ Một dàn đầy đủ có thể nằm trong một dàn đầy đủ khác và 
 
 ::: check chk:ltc-complete
 
-1. Chứng minh rằng xích $\mathbb{N} \cup \{\infty\}$, với $n < \infty$ với mỗi $n \in \mathbb{N}$, là một dàn đầy đủ. $\bigvee S$ bằng gì với một tập vô hạn $S \subseteq \mathbb{N}$?
+1. Chứng minh rằng xích $\mathbb{N} \cup \{\infty\}$, trong đó $n < \infty$ với mỗi $n \in \mathbb{N}$, là một dàn đầy đủ. $\bigvee S$ bằng gì với một tập vô hạn $S \subseteq \mathbb{N}$?
 2. Trong dàn các nhóm con của $\mathbb{Z}$, tìm hội và giao của họ $\{4\mathbb{Z}, 6\mathbb{Z}, 10\mathbb{Z}\}$.
 3. Tìm hội của các tập đóng $\{1/n\}$ của $\mathbb{R}$, với $n \ge 1$, trong dàn các tập đóng của $\mathbb{R}$.
 :::

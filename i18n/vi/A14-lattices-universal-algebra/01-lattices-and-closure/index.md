@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các nhóm con của một nhóm, các không gian con của một không gian vectơ, các tập đóng của một không gian và các quan hệ tương đương trên một tập là bốn họ có cùng một hình dạng. Mỗi họ được sắp thứ tự theo quan hệ bao hàm. Mỗi cặp phần tử có một phần tử nhỏ nhất ở trên cả hai và một phần tử lớn nhất ở dưới cả hai. Trong ba trong số các họ đó, phần tử nhỏ nhất ở trên cả hai thường không phải là hợp. Chương này biến hình dạng đó thành định nghĩa của dàn. Sau đó chương chứng minh định lý Knaster và Tarski về điểm bất động, và chỉ ra cách các quy tắc bao đóng và các quan hệ giữa hai tập tạo ra các dàn đầy đủ. @fig:ltc-opening cho thấy bốn họ.
+Các nhóm con của một nhóm, các không gian con của một không gian vectơ, các tập đóng của một không gian và các quan hệ tương đương trên một tập là bốn họ có cùng một hình dạng. Mỗi họ được sắp thứ tự theo quan hệ bao hàm. Mỗi cặp thành viên có một thành viên nhỏ nhất ở trên cả hai và một thành viên lớn nhất ở dưới cả hai. Ở ba trong các họ đó, thành viên nhỏ nhất ở trên cả hai thường không phải là hợp. Chương này biến hình dạng đó thành định nghĩa của dàn. Sau đó chương chứng minh định lý Knaster và Tarski về điểm bất động, và chỉ ra cách các quy tắc bao đóng và các quan hệ giữa hai tập tạo ra các dàn đầy đủ. @fig:ltc-opening cho thấy bốn họ.
 
 ::: figure fig:ltc-opening {fig=a14-ltc-opening width=0.83}
-Bốn họ, sắp thứ tự theo quan hệ bao hàm, với phần tử nhỏ nhất ở dưới cùng và phần tử lớn nhất ở trên cùng. Hàng trên: sáu nhóm con của nhóm đối xứng $S_3$, và các không gian con của mặt phẳng $\mathbb{R}^2$ với ba trong vô hạn đường thẳng của nó. Hàng dưới: các tập đóng của một tôpô trên $\{1, 2, 3\}$, và năm quan hệ tương đương trên $\{1, 2, 3\}$, mỗi quan hệ được vẽ bằng phân hoạch của nó thành các lớp.
+Bốn họ, sắp thứ tự theo quan hệ bao hàm, với thành viên nhỏ nhất ở dưới cùng và thành viên lớn nhất ở trên cùng. Hàng trên: sáu nhóm con của nhóm đối xứng $S_3$, và các không gian con của mặt phẳng $\mathbb{R}^2$ với ba trong vô hạn đường thẳng của nó. Hàng dưới: các tập đóng của một tôpô trên $\{1, 2, 3\}$, và năm quan hệ tương đương trên $\{1, 2, 3\}$, mỗi quan hệ được vẽ bằng phân hoạch của nó thành các lớp.
 :::
 
 ## Mục tiêu
