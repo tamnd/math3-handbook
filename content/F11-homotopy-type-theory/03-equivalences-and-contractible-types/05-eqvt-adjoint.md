@@ -101,6 +101,6 @@ The three definitions of an equivalence at the corners of a triangle, with an in
 
 1. Write the types of both sides of the triangle law $\tau(x)$.
 2. In @thm:eqvt-adjointify, which of $g$, $\eta$ and $\varepsilon$ change?
-3. Let $f : \mathrm{Fin}(2) \to \mathrm{Fin}(2)$ be the swap. Give the centers of its two fibers, as in part 1 of @thm:eqvt-contractible-fibres.
+3. Let $s : \mathbf{2} \to \mathbf{2}$ be the swap of @ex:eqvt-swap. Give the centers of its two fibers, as in part 1 of @thm:eqvt-contractible-fibres.
 4. Why does part 2 of @thm:eqvt-contractible-fibres use the contraction only at the points $(x, \mathrm{refl}_{f(x)})$?
 :::

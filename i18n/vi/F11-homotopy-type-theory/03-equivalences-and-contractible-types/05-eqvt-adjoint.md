@@ -1,7 +1,7 @@
 ---
 title: "Ba định nghĩa của tương đương"
 source: content/F11-homotopy-type-theory/03-equivalences-and-contractible-types/05-eqvt-adjoint.md
-source_hash: "16172aa7"
+source_hash: "69b36fd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,6 +105,6 @@ Ba định nghĩa của tương đương tại các đỉnh của một tam giá
 
 1. Hãy viết kiểu của hai vế của luật tam giác $\tau(x)$.
 2. Trong @thm:eqvt-adjointify, dữ liệu nào trong $g$, $\eta$ và $\varepsilon$ thay đổi?
-3. Cho $f : \mathrm{Fin}(2) \to \mathrm{Fin}(2)$ là phép đổi chỗ. Hãy cho các tâm của hai thớ của nó, như trong phần 1 của @thm:eqvt-contractible-fibres.
+3. Cho $s : \mathbf{2} \to \mathbf{2}$ là phép đổi chỗ của @ex:eqvt-swap. Hãy cho các tâm của hai thớ của nó, như trong phần 1 của @thm:eqvt-contractible-fibres.
 4. Vì sao phần 2 của @thm:eqvt-contractible-fibres chỉ dùng phép co rút tại các điểm $(x, \mathrm{refl}_{f(x)})$?
 :::
