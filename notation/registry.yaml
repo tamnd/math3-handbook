@@ -685,6 +685,9 @@ symbols:
         meaning: 'the sum of two maps in the category Ord of finite ordered sets, its tensor product'
       - scope: F13
         meaning: 'the natural sum of the codes alpha and beta, all terms of both in falling order'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the direct sum of two matroids on disjoint sets, as M_1 \oplus M_2'
+        concept: direct-sum-of-matroids
   - latex: '\mathbb{F}_2'
     meaning: the field with the two elements 0 and 1, where 1 + 1 = 0
     concept: field
@@ -2320,6 +2323,9 @@ symbols:
     local:
       - scope: C7/08-matroids
         meaning: 'the deletion of a set of elements of a matroid, as M \setminus S'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the deletion of a set T of elements of a matroid, as M \setminus T, and the graph without an edge e, as G \setminus e'
+        concept: matroid-minor
   - latex: '.^{c}'
     meaning: the complement of a set in the universal set
     concept: complement
@@ -2693,6 +2699,9 @@ symbols:
         meaning: 'a function and its asymptotic expansion in a scale, as f \sim \sum a_n \varphi_n'
       - scope: F11
         meaning: 'the type of homotopies from f to g'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'two elements of a matroid are equal or lie in a common circuit'
+        concept: connected-matroid
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -3059,6 +3068,8 @@ symbols:
         concept: integer-partition
       - scope: D13/09-geometric-lattices
         meaning: 'the lattice of flats of a matroid M, ordered by inclusion, as L(M)'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the lattice of flats of a matroid M, as L(M)'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -4103,6 +4114,9 @@ symbols:
         meaning: 'the distance \delta(u, w) of two vertices in the graph of a polyhedron P; the diameter of P, as \delta(P)'
       - scope: G26/08-isoperimetric
         meaning: 'the isoperimetric deficit of a convex body K, as \delta(K)'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the set of the edges at a vertex v of a graph, as \delta(v)'
+        concept: graph-bond
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -4299,6 +4313,9 @@ symbols:
         concept: torsor-under-sheaf
       - scope: G26/05-brunn-minkowski
         meaning: 'the centroid of a body K with interior points, as c(K)'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the number of components of the graph (V, A), for a set A of edges, as c(A)'
+        concept: graph-bond
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -4483,6 +4500,8 @@ symbols:
         meaning: 'the ordinal that is the value of the expression a, as o(a)'
       - scope: F13/04-gentzen
         meaning: 'the ordinal of the derivation with the name h, a code, as o(h)'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'a quantity f(n) with f(n)/n \to 0 as n \to \infty, as o(n)'
   - latex: 'O(.)'
     meaning: a function that is at most a constant times g near a point, as f(x) = O(g(x)) for x \to a
     concept: little-o-at-point
@@ -5632,6 +5651,10 @@ symbols:
     meaning: the conjugate transpose of a complex matrix A
     concept: conjugate-transpose
     volume: A2
+    local:
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'a matrix whose rows form a basis of the null space of a matrix A; it represents the dual of M[A]'
+        concept: representable-matroid
   # A2 Advanced Linear Algebra, Chapter 11
   - latex: '. \otimes .'
     meaning: the tensor product of two spaces, of two vectors or of two linear maps; for two matrices, the Kronecker product
@@ -6541,6 +6564,9 @@ symbols:
       - scope: C17/11-self-concordant-barriers
         meaning: 'the Newton decrement lambda(x) of a self-concordant function phi, the square root of \nabla \phi(x)^T \nabla^2 \phi(x)^{-1} \nabla \phi(x)'
         concept: newton-decrement
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'r(P) + r(E \setminus P) - r(E), which is 0 exactly when P is a union of components, as \lambda(P)'
+        concept: connected-matroid
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -6887,6 +6913,9 @@ symbols:
     local:
       - scope: D15/01-min-cut-contraction
         meaning: the multigraph that the contraction of the edge e of G gives, with parallel edges kept and loops removed
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the graph G with the edge e shrunk to a point, keeping all other edges, also new loops and parallel edges'
+        concept: edge-contraction
   - latex: '\deg^{+}(.)'
     meaning: the out-degree of a vertex v of a directed graph, the number of arcs that leave v
     concept: out-degree
@@ -9982,6 +10011,9 @@ symbols:
     local:
       - scope: C7/08-matroids
         meaning: 'the dual matroid of a matroid M'
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the dual matroid of a matroid M, as M^{*}; not the dual poset P^{*} or the dual lattice L^{*}'
+        concept: dual-matroid
   - latex: '\ulcorner . \urcorner'
     meaning: the translation of a named λ-term to de Bruijn indices
     concept: de-bruijn-index
@@ -21777,6 +21809,10 @@ symbols:
   - latex: 'N_B'
     meaning: 'the matrix with a row for each vertex and a column for each arc in B'
     volume: C7
+    local:
+      - scope: D13/10-matroid-duality-minors
+        meaning: 'the matrix over F_2 of the fundamental circuits of a base B of a matroid'
+        concept: binary-matroid
   - latex: 'K_J'
     meaning: 'the 0/1 points of a knapsack with zeros outside J'
     volume: C7
@@ -23849,3 +23885,31 @@ symbols:
     meaning: 'the type of sets with an action of a group G'
     concept: group-action
     volume: F11
+  # D13 Posets, Lattices and Matroids, Chapter 10
+  - latex: 'e^{*}'
+    meaning: 'the edge of the dual graph G^{*} that crosses the edge e of a plane graph G'
+    concept: plane-dual-graph
+    volume: D13
+  - latex: '(I_r \mid D)'
+    meaning: 'a matrix whose first r columns form the identity matrix I_r, the standard form of a representation'
+    concept: representable-matroid
+    volume: D13
+  - latex: 'C^{*}(., .)'
+    meaning: 'the fundamental cocircuit of an element b of a base B, the cocircuit inside (E \setminus B) \cup \{b\}, as C^{*}(b, B)'
+    concept: cocircuit
+    volume: D13
+  - latex: 'U_X'
+    meaning: 'the span of the vectors of the elements of a set X, in a representation of a matroid'
+    concept: ingleton-inequality
+    volume: D13
+  - latex: 'F_7^{*}'
+    meaning: 'the dual of the Fano matroid'
+    volume: D13
+  - latex: 'r^{*}'
+    meaning: 'the rank function of the dual matroid M^{*}'
+    concept: dual-matroid
+    volume: D13
+  - latex: 'M / T'
+    meaning: 'the contraction of a set T of elements of a matroid M, with the rank r(A \cup T) - r(T)'
+    concept: matroid-minor
+    volume: D13
