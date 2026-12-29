@@ -89,7 +89,7 @@ Many types of programs are sets by the lemma.
 
 ::: check chk:ntyp-hedberg
 
-1. In @thm:ntyp-relation-set, take $R(x, y) := (x = y)$ with $\rho(x) := \mathrm{refl}_x$ and $f := $ the identity. Which hypothesis can fail?
+1. In @thm:ntyp-relation-set, take $R(x, y) := (x = y)$ with $\rho(x) := \mathrm{refl}_x$ and with the identity as $f$. Which hypothesis can fail?
 2. Where does the second proof of @thm:ntyp-hedberg use the decision $d$, and where does it use based path induction?
 3. Why does the refutation case of the $\Sigma$ step in @lem:ntyp-decidable-closure need $A$ to be a set?
 :::

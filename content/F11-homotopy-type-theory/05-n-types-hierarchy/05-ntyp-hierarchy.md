@@ -6,7 +6,7 @@ Contractible types, propositions and sets are the first three rungs of one ladde
 
 ## The index type
 
-The levels start at $-2$. We use the type $\mathbb{N}_{-2}$ with two constructors, a constant $-2 : \mathbb{N}_{-2}$ and a successor $\mathrm{succ} : \mathbb{N}_{-2} \to \mathbb{N}_{-2}$. It has the same rules as $\mathbb{N}$, with $-2$ in the place of $0$. We write $n + 1$ for $\mathrm{succ}(n)$, and $-1 :\equiv -2 + 1$, $0 :\equiv -1 + 1$, $1 :\equiv 0 + 1$ and so on. The relation $n \ge -1$ means that $n$ is of the form $m + 1$. The map $\mathbb{N}_{-2} \to \mathbb{N}$ with $-2 \mapsto 0$ and $n + 1 \mapsto (\text{image of } n) + 1$ is an equivalence, and it adds $2$ to each level.
+The levels start at $-2$. We use the type $\mathbb{N}_{-2}$ with two constructors, a constant $-2 : \mathbb{N}_{-2}$ and a successor $\mathrm{succ} : \mathbb{N}_{-2} \to \mathbb{N}_{-2}$. It has the same rules as $\mathbb{N}$, with $-2$ in the place of $0$. We write $n + 1$ for $\mathrm{succ}(n)$, and $-1 :\equiv -2 + 1$, $0 :\equiv -1 + 1$, $1 :\equiv 0 + 1$, and in the same way for each further level. The relation $n \ge -1$ means that $n$ is of the form $m + 1$. The map $\mathbb{N}_{-2} \to \mathbb{N}$ with $-2 \mapsto 0$ and $n + 1 \mapsto (\text{image of } n) + 1$ is an equivalence, and it adds $2$ to each level.
 
 ::: definition def:ntyp-n-type (n-types) {lean="none: Lean's Eq is a Prop with proof irrelevance, so every type of Lean is a set and the levels above 0 have no content there"}
 For $A : \mathcal{U}_i$ define $\mathrm{isTrunc}_n(A) : \mathcal{U}_i$ by recursion on $n : \mathbb{N}_{-2}$:

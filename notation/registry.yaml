@@ -22593,7 +22593,7 @@ symbols:
     meaning: 'the type that says that A is an n-type'
     concept: n-type
     volume: F11
-  - latex: '\mathcal{U}_i^{\le n}'
+  - latex: '\mathcal{U}_i^{\leq n}'
     meaning: 'the type of n-types of the universe U_i, a type of U_{i+1}'
     concept: n-type
     volume: F11

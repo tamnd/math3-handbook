@@ -77,7 +77,7 @@ Let $a : A$, and let $d : \prod_{x : A} (a = x) + \neg(a = x)$. Prove that $a = 
 :::
 
 ::: exercise exr:ntyp-groupoid-levels {level=2 compute=true}
-Write a program that finds the level of a finite groupoid, given as a list of components, each with a Cayley table of its loop group. The level is $-2$ for one component with a trivial loop group, $-1$ for no object, $0$ if all loop groups are trivial and there are two or more components, and $1$ otherwise. Check the rule of @ex:ntyp-groupoid-product on $1000$ random pairs. The program in `examples/F11/levels` does this; compare your program with it.
+Write a program that finds the level of a finite groupoid, given as a list of components, each with a Cayley table of its loop group. The level is $-2$ for one component with a trivial loop group and $-1$ for no object. It is $0$ if all loop groups are trivial and there are two or more components, and $1$ otherwise. Check the rule of @ex:ntyp-groupoid-product on $1000$ random pairs. The program in `examples/F11/levels` does this; compare your program with it.
 :::
 
 ::: exercise exr:ntyp-lean-subsingleton {level=2 lean=true}

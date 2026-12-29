@@ -65,7 +65,7 @@ The loop criterion for the first levels. Column $n$ shows the types $\Omega^k(A,
 ::: example ex:ntyp-universe-not-set (The universe is not a set)
 Apply the criterion to $\mathcal{U}_0$ with $n = 0$. If $\mathcal{U}_0$ were a set, then $\Omega(\mathcal{U}_0, \mathbf{2})$, whose underlying type is $\mathbf{2} = \mathbf{2}$, would be contractible. Then any two loops at $\mathbf{2}$ would be equal. But @prop:uafe-universe-not-set gives a map $(\mathrm{refl}_{\mathbf{2}} = \mathrm{ua}(\mathrm{exch})) \to \mathbf{0}$. So $\mathcal{U}_0$ is not a set, and one point with a nontrivial loop is enough to show this.
 
-The point $\mathbf{2}$ gives nothing more. The type $\mathbf{2} = \mathbf{2}$ is equivalent to $\mathbf{2}$ (@ex:uafe-two-matchings), which is a set. So $\Omega^2(\mathcal{U}_0, \mathbf{2})$ is contractible by the criterion for $\mathbf{2} = \mathbf{2}$ with $n = 0$. The criterion for a $1$-type asks this at every point of $\mathcal{U}_0$, and the point $\mathbf{2}$ alone does not decide it.
+The point $\mathbf{2}$ gives nothing more. The type $\mathbf{2} = \mathbf{2}$ is equivalent to $\mathbf{2}$ (@ex:uafe-two-matchings), which is a set. So $\Omega^2(\mathcal{U}_0, \mathbf{2})$ is contractible by the criterion for $\mathbf{2} = \mathbf{2}$ with $n = 0$. The criterion for a $1$-type asks this at every point of $\mathcal{U}_0$, and one point does not decide it.
 :::
 
 ::: check chk:ntyp-loops

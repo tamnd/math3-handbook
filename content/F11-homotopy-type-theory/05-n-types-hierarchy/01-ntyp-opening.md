@@ -2,7 +2,7 @@
 title: How many ways to be equal
 ---
 
-In set theory two elements are equal or they are not, and that is all. In type theory the statement $x = y$ is a type, and it can have many elements. Two paths $p, q : x = y$ give a new type $p = q$, and two elements of this type give a third type, and so on. So we can ask, for a type $A$, how many paths there are between two elements, how many paths there are between two such paths, and how far up this goes.
+In set theory two elements are equal or they are not, and that is all. In type theory the statement $x = y$ is a type, and it can have many elements. Two paths $p, q : x = y$ give a new type $p = q$, and two elements of this type give a third type. This goes on without end. So we can ask how many paths a type $A$ has between two elements. We can ask the same for paths between two such paths, and we can ask how far up this goes.
 
 We count "up to paths". For example, a type has one element up to paths when it is contractible, and no element when it has a map to $\mathbf{0}$. Let us count for five types.
 

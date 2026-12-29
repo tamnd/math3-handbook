@@ -19,7 +19,7 @@ title: Summary
 | --- | --- | --- |
 | $\mathbb{N}_{-2}$ | the type of levels, with the bottom level $-2$ and a successor | @sec:ntyp-hierarchy |
 | $\mathrm{isTrunc}_n(A)$ | the type that says that $A$ is an $n$-type | @sec:ntyp-hierarchy |
-| $\mathcal{U}_i^{\le n}$ | the type of $n$-types of $\mathcal{U}_i$, a type of $\mathcal{U}_{i+1}$ | @sec:ntyp-universe |
+| $\mathcal{U}_i^{\leq n}$ | the type of $n$-types of $\mathcal{U}_i$, a type of $\mathcal{U}_{i+1}$ | @sec:ntyp-universe |
 | $\mathrm{hProp}_{\mathcal{U}_i}$ | the type of propositions of $\mathcal{U}_i$ | @sec:ntyp-propositions |
 | $\mathrm{isEmb}(f)$ | the type that says that each $\mathrm{ap}_f$ is an equivalence | @sec:ntyp-subtypes |
 | $\mathrm{inj}(f)$ | the type of maps from $f(x) = f(y)$ to $x = y$ for all $x, y$ | @sec:ntyp-subtypes |

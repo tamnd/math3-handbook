@@ -157,7 +157,7 @@ For an example take $A := \mathbf{1} + \mathcal{U}_0$ and $a := \mathrm{inl}(\st
 :::
 
 ::: solution exr:ntyp-groupoid-levels
-The program in `examples/F11/levels` stores a groupoid as a list of components, each with a number of objects and a Cayley table. The function `Level` follows the rule of the exercise. A product has the pairs of components as components and the products of the loop groups as loop groups. The tests check the four groupoids of @fig:ntyp-groupoids, a product with the empty groupoid, and $1000$ random pairs. For each pair of nonempty groupoids the level of the product is the larger of the two levels. If one factor is empty, the product is empty and has level $-1$. The reason is the rule itself: a product has one component exactly when both factors have one, and its loop groups are trivial exactly when all loop groups of both factors are trivial.
+The program in `examples/F11/levels` stores a groupoid as a list of components, each with the count of its objects and a Cayley table. The function `Level` follows the rule of the exercise. A product has the pairs of components as components and the products of the loop groups as loop groups. The tests check the four groupoids of @fig:ntyp-groupoids, a product with the empty groupoid, and $1000$ random pairs. For each pair of nonempty groupoids the level of the product is the larger of the two levels. If one factor is empty, the product is empty and has level $-1$. The reason is the rule itself. A product has one component exactly when both factors have one. Its loop groups are trivial exactly when all loop groups of both factors are trivial.
 :::
 
 ::: solution exr:ntyp-lean-subsingleton

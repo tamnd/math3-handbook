@@ -44,7 +44,7 @@ Let $A$ and $B$ be propositions, with maps $f : A \to B$ and $g : B \to A$. Then
 For $a : A$ the proof of $\mathrm{isProp}(A)$ gives a path $g(f(a)) = a$, and for $b : B$ the proof of $\mathrm{isProp}(B)$ gives $f(g(b)) = b$. So $g$ is an inverse of $f$ with two homotopies, and part 2 of @lem:eqvt-biinv-inverse gives $\mathrm{biinv}(f)$.
 :::
 
-The same argument transfers the property along a map with a section. If $e : X \to Y$ has a left inverse $g$ with $\eta : g \circ e \sim \mathrm{id}_X$ and $Y$ is a proposition, then $X$ is a proposition: for $x, x' : X$ the path $e(x) = e(x')$ gives $x = g(e(x)) = g(e(x')) = x'$, with $\eta$ at both ends. In particular a type equivalent to a proposition is a proposition.
+The same argument transfers the property along a map with a section. If $e : X \to Y$ has a left inverse $g$ with $\eta : g \circ e \sim \mathrm{id}_X$ and $Y$ is a proposition, then $X$ is a proposition. Indeed, for $x, x' : X$ the path $e(x) = e(x')$ gives $x = g(e(x)) = g(e(x')) = x'$, with $\eta$ at both ends. In particular a type equivalent to a proposition is a proposition.
 
 ## Being a proposition is a proposition
 
