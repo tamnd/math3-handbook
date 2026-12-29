@@ -34,7 +34,7 @@ reviewed_by: ""
 
 1. $M - \int 0 = M$: mỗi vòng đều tính $f$, và số vòng trung bình là $M$.
 2. Không. Với $\ell(x) = -\log(1 + x^2)$, ta có $\ell''(x) = 2(x^2 - 1)/(1 + x^2)^2$, là số dương khi $\lvert x \rvert > 1$. Vậy $\log f$ không lõm.
-3. Chứng minh dùng $\int_m^x f \le 1$. Không có điều này thì cận sai. Hàm $f$ bằng $1$ trên $[0, 10]$ và bằng $0$ ở chỗ khác là lõm loga với $c = 1$ và $m = 0$, nhưng $f(5) = 1 > e^{1 - 5}$. Tích phân của nó là $10$.
+3. Chứng minh dùng $\int_m^x f \le 1$. Không có điều này thì cận sai. Hàm $f = 1$ trên $[0, 10]$ và bằng $0$ ở chỗ khác là lõm loga với $c = 1$ và $m = 0$, nhưng $f(5) = 1 > e^{1 - 5}$. Tích phân của nó là $10$.
 :::
 
 ::: answer chk:rvgn-ratio
