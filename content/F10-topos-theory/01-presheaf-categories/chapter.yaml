@@ -1,5 +1,5 @@
 title: Presheaf categories as universes of varying sets
-budget: 33
+budget: 32
 concepts: [subpresheaf, global-element, sieve, subobject-classifier, truth-value-object, power-object, heyting-algebra, heyting-implication]
 figures: [f10-pshf-opening, f10-pshf-representables, f10-pshf-epi-graph, f10-pshf-sieves-edge, f10-pshf-omega-graph, f10-pshf-classify, f10-pshf-exponential, f10-pshf-negation, f10-pshf-elements]
 sources: [maclanemoerdijk1992, moerdijkvanoosten2007, lawvere1964, lawvere1976, leinster2011, kripke1965, riehl2016, vanatten2008, mathlib2026]

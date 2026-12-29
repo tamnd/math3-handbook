@@ -1,0 +1,9 @@
+title: Lý thuyết kiểu Martin-Löf và kiểu đồng nhất
+budget: 32
+concepts: [judgmental-computation-rule, based-path-induction, type-theoretic-choice]
+figures: [f11-mltt-swap, f11-mltt-judgements, f11-mltt-sigma, f11-mltt-integers, f11-mltt-universes, f11-mltt-j, f11-mltt-based]
+sources: [hottbook2013, rijke2025, martinlof1975, martinlof1984, hofmann1998, awodey2009, kapulkin2021, lumsdaineshulman2020, cohen2018]
+source: content/F11-homotopy-type-theory/01-martin-lof-type-theory/chapter.yaml
+source_hash: "590954e3"
+translator: agent
+reviewed_by: ""

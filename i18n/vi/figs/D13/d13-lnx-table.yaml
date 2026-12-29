@@ -1,0 +1,5 @@
+# The labels of figs/D13/d13-lnx-table.py in Vietnamese.
+'add a': 'thêm a'
+'add b': 'thêm b'
+alt:
+  d13-lnx-table: "Mười hình tròn xếp thành một hình gần giống hình thoi, mỗi hình tròn chứa một số, được nối bằng các đoạn thẳng đi lên về bên phải (thêm phần tử tiếp theo của xích a) hoặc đi lên về bên trái (thêm phần tử tiếp theo của xích b). Từ dưới lên: 1 cho tập rỗng; 1 cho a_1; 1 cho a_1 a_2 và 1 cho a_1 b_1; rồi 1, 2 cho a_1 a_2 a_3 và a_1 a_2 b_1; rồi 3 và 2; rồi 5; và 5 ở trên cùng cho toàn bộ tập sắp thứ tự. Mỗi số là tổng của các số trong các hình tròn ngay bên dưới nó."

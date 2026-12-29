@@ -1,0 +1,13 @@
+key: mitzenmacherrichasitaraman2001
+type: incollection
+authors: [Michael Mitzenmacher, Andréa W. Richa, Ramesh Sitaraman]
+title: "The Power of Two Random Choices: A Survey of Techniques and Results"
+booktitle: Handbook of Randomized Computing
+editors: [Sanguthevar Rajasekaran, Panos M. Pardalos, John H. Reif, José Rolim]
+series: Combinatorial Optimization
+publisher: Springer
+year: 2001
+pages: 255-312
+doi: 10.1007/978-1-4615-0013-1_9
+open: false
+note: A survey of balls into bins with several choices, by layered induction, witness trees and differential equations. Section 3.1.1 states the results of Vöcking on asymmetric choices.

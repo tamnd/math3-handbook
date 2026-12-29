@@ -1,0 +1,12 @@
+key: rijke2025
+type: book
+authors: [Egbert Rijke]
+last_names: [Rijke]
+title: Introduction to Homotopy Type Theory
+publisher: Cambridge University Press
+year: 2025
+doi: 10.1017/9781108933568
+isbn: "9781108844161"
+url: https://arxiv.org/abs/2212.11082
+open: true
+note: An introductory textbook of univalent mathematics. It starts from the dependent type theory of Martin-Löf, assumes no type theory or homotopy theory, and has more than 200 exercises. A draft of the book is on arXiv since December 2022.

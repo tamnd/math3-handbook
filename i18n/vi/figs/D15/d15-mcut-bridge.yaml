@@ -1,0 +1,4 @@
+# The labels of figs/D15/d15-mcut-bridge.py in Vietnamese.
+'bridge': 'cầu'
+alt:
+  d15-mcut-bridge: "Hai bản sao của K 4 đặt cạnh nhau. Mỗi bản sao được vẽ như một tam giác có đỉnh thứ tư ở bên trong, nối với cả ba góc. Góc phải của tam giác bên trái và góc trái của tam giác bên phải được nối bằng một cạnh dày có màu, ghi chữ cầu."

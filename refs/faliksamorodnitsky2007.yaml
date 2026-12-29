@@ -1,0 +1,11 @@
+key: faliksamorodnitsky2007
+type: article
+authors: [Dvir Falik, Alex Samorodnitsky]
+title: Edge-isoperimetric inequalities and influences
+journal: Combinatorics, Probability and Computing
+volume: 16
+year: 2007
+pages: 693-712
+doi: 10.1017/S0963548306008340
+open: false
+note: Gives a new proof of the theorem of Kahn, Kalai and Linial through an edge-isoperimetric inequality, and a special case of the inequality of Talagrand.

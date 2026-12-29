@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-pths-naturality.py in Vietnamese.
+'$\mathrm{ap}_f(p)$': '$\mathrm{ap}_f(p)$'
+'$\mathrm{ap}_g(p)$': '$\mathrm{ap}_g(p)$'
+alt:
+  f11-pths-naturality: "Một hình vuông với f(x) ở góc trên bên trái, f(y) ở góc trên bên phải, g(x) ở góc dưới bên trái và g(y) ở góc dưới bên phải. Cạnh trên là ap f của p, cạnh dưới là ap g của p, cạnh trái là H(x) và cạnh phải là H(y); phần bên trong được tô bóng. Bên dưới hình vuông là một đường p từ x tới y."

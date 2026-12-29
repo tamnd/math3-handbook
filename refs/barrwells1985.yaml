@@ -1,0 +1,13 @@
+key: barrwells1985
+type: book
+authors: [Michael Barr, Charles Wells]
+last_names: [Barr, Wells]
+title: Toposes, Triples and Theories
+publisher: Springer
+series: Grundlehren der mathematischen Wissenschaften 278
+year: 1985
+isbn: 978-1-4899-0023-4
+doi: 10.1007/978-1-4899-0021-0
+url: http://www.tac.mta.ca/tac/reprints/articles/12/tr12.pdf
+open: true
+note: A text on toposes, monads and theories. Chapter 2 defines a topos by finite limits and power objects. Section 5.1 proves Paré's theorem that the power object functor is monadic, and Section 5.4 proves that a topos is cartesian closed. A corrected version is free as a reprint of Theory and Applications of Categories.

@@ -1,0 +1,6 @@
+# The labels of figs/D15/d15-mcut-recursion.py in Vietnamese.
+'contract to 2 vertices': 'co xuống 2 đỉnh'
+'vertices': 'số đỉnh'
+'calls': 'số lần gọi'
+alt:
+  d15-mcut-recursion: "Một cây nhị phân vẽ từ trên xuống dưới, có bảy mức. Mức trên cùng có một chấm, và mỗi chấm có hai con ở mức dưới, nên các mức có 1, 2, 4, 8, 16, 32 và 64 chấm. Bên trái mỗi mức là số đỉnh của các đa đồ thị ở mức đó: 16, 13, 11, 9, 8, 7 và 6. Bên phải là số lần gọi ở mức đó. Dưới mỗi chấm trong 64 chấm của mức cuối cùng, một đoạn ngắn đi xuống tới dòng chữ: co xuống 2 đỉnh."

@@ -8,3 +8,7 @@ lean_lib: G26
 chapters:
   - 01-helly
   - 02-convex-bodies
+  - 03-polytopes
+  - 04-face-numbers
+  - 05-brunn-minkowski
+  - 06-mixed-volumes

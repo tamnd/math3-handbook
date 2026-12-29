@@ -1,0 +1,13 @@
+# The labels of figs/F11/f11-mltt-integers.py in Vietnamese.
+'$\mathrm{neg}(3)$': '$\mathrm{neg}(3)$'
+'$\mathrm{neg}(2)$': '$\mathrm{neg}(2)$'
+'$\mathrm{neg}(1)$': '$\mathrm{neg}(1)$'
+'$\mathrm{neg}(0)$': '$\mathrm{neg}(0)$'
+'$\mathrm{zero}$': '$\mathrm{zero}$'
+'$\mathrm{pos}(0)$': '$\mathrm{pos}(0)$'
+'$\mathrm{pos}(1)$': '$\mathrm{pos}(1)$'
+'$\mathrm{pos}(2)$': '$\mathrm{pos}(2)$'
+'$\mathrm{pos}(3)$': '$\mathrm{pos}(3)$'
+'$\mathrm{succ}$': '$\mathrm{succ}$'
+alt:
+  f11-mltt-integers: "Một trục số với chín điểm, từ âm 4 đến 4. Phía dưới chúng là tên theo hàm tạo của chúng: neg 3, neg 2, neg 1, neg 0, zero, pos 0, pos 1, pos 2, pos 3. Phía trên trục, các cung đi từ mỗi điểm tới điểm tiếp theo ở bên phải; đó là hàm liền sau. Các cung từ neg 0 tới zero và từ zero tới pos 0 được vẽ bằng một màu thứ hai, vì chúng đổi hàm tạo."

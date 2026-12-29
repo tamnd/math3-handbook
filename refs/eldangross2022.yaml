@@ -1,0 +1,12 @@
+key: eldangross2022
+type: article
+authors: [Ronen Eldan, Renan Gross]
+title: Concentration on the Boolean hypercube via pathwise stochastic analysis
+journal: Inventiones Mathematicae
+volume: 230
+year: 2022
+pages: 935-994
+doi: 10.1007/s00222-022-01135-8
+arxiv: "1909.12067"
+open: true
+note: Proves a conjecture of Talagrand that bounds the mean of the square root of the sensitivity of a Boolean function from below.

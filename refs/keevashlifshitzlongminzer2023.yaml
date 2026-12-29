@@ -1,0 +1,13 @@
+key: keevashlifshitzlongminzer2023
+type: article
+authors: [Peter Keevash, Noam Lifshitz, Eoin Long, Dor Minzer]
+title: Hypercontractivity for global functions and sharp thresholds
+journal: Journal of the American Mathematical Society
+volume: 37
+number: 1
+year: 2023
+pages: 245-279
+doi: 10.1090/jams/1027
+arxiv: "1906.05568"
+note: Published online on 18 July 2023, in the issue of January 2024. Proves a hypercontractive inequality for global functions under a biased measure with a small parameter, and uses it for sharp thresholds when the critical probability is small.
+open: true

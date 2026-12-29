@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-cyq-orthic.py in Vietnamese.
+'(a)~acute: $H$ is the incentre': '(a)~nhọn: $H$ là tâm đường tròn nội tiếp'
+'(b)~obtuse at $A$: $A$ is the incentre': '(b)~tù tại $A$: $A$ là tâm đường tròn nội tiếp'
+alt:
+  g24-cyq-orthic: 'Hai hình. (a) Một tam giác nhọn ABC với các đường cao AD, BE, CF màu xám đi qua H và tam giác trực tâm DEF được vẽ đậm. Tại mỗi đỉnh của DEF, hai cung bằng nhau cho thấy đường cao chia đôi góc, nên H là tâm của đường tròn nội tiếp DEF. (b) Một tam giác có góc tù tại A; các chân đường cao E và F nằm ở phía bên kia A, và H ở phía trên A, bên ngoài tam giác. Tam giác trực tâm DEF chứa A, và các cung bằng nhau tại D, E và F cho thấy AD, AE và AF chia đôi các góc của nó.'
