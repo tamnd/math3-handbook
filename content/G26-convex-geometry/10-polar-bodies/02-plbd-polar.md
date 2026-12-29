@@ -68,24 +68,6 @@ Part 4 is part 3 for the body $K^\circ$, with part 2.
 
 The gauge is sublinear. If $x \in sK$ and $x' \in tK$ with $s, t > 0$, then $x + x' \in (s + t) K$ by convexity, and $\|\lambda x\|_K = \lambda \|x\|_K$ for $\lambda \ge 0$. This also follows from part 1, since support functions are sublinear.
 
-::: example ex:plbd-square-integral (The polar of a square from the integral)
-Let $Q = [-1, 1]^2$. For $u = (\cos \theta, \sin \theta)$ we have $h_Q(u) = |\cos \theta| + |\sin \theta|$. In the plane $\sigma$ is the arc length $d\theta$, and part 4 of @prop:plbd-radial gives
-$$ \operatorname{vol}(Q^\circ) = \frac12 \int_0^{2\pi} \frac{d\theta}{(|\cos \theta| + |\sin \theta|)^2} = 4 \cdot \frac12 \int_0^{\pi/2} \frac{d\theta}{2 \cos^2(\theta - \pi/4)} = \Big[ \tan \Big( \theta - \frac{\pi}{4} \Big) \Big]_0^{\pi/2} = 2 . $$
-Here we used $\cos \theta + \sin \theta = \sqrt{2} \cos(\theta - \pi/4)$ and the four quarters of the circle, which give the same integral. The polar of $Q$ is the square with the vertices $\pm e_1$ and $\pm e_2$, of area $2$. A program that sums the integral over $400{,}000$ angles also gives $2.000000$.
-:::
-
-::: example ex:plbd-polar-disc (The polar of a disc is an ellipse)
-Let $|a| < 1$ and let $D = B + a e_1$ be the disc with the centre $(a, 0)$ in the plane. Then $h_D(y) = |y| + a y_1$, and $y \in D^\circ$ if and only if $h_D(y) \le 1$, that is, $|y| \le 1 - a y_1$. Square both sides and complete the square:
-$$ (1 - a^2) \Big( y_1 + \frac{a}{1 - a^2} \Big)^2 + y_2^2 \le \frac{1}{1 - a^2} . $$
-On this ellipse $y_1$ lies between $-1/(1 - a)$ and $1/(1 + a)$, so $1 - a y_1 > 0$ there, and squaring lost nothing. So $D^\circ$ is the ellipse with the semi-axes $1/(1 - a^2)$ and $1/\sqrt{1 - a^2}$, and
-$$ \operatorname{vol}(D^\circ) = \frac{\pi}{(1 - a^2)^{3/2}} . $$
-For $a = 0.5$ this is $4.836798$, and the integral of @prop:plbd-radial, summed by a program, gives the same value. The product $\pi^2 (1 - a^2)^{-3/2}$ is least for $a = 0$. @fig:plbd-polar-disc shows the disc and its polar for three values of $a$.
-:::
-
-::: figure fig:plbd-polar-disc {fig=g26-plbd-polar-disc width=0.85}
-The disc $D = B + a e_1$ (solid) and its polar ellipse $D^\circ$ (dashed) for $a = 0$, $a = 0.3$ and $a = 0.6$. The ellipse grows and moves to the left when the centre of the disc moves to the right.
-:::
-
 ## Sections and projections
 
 Let $E$ be a linear subspace of dimension $k \ge 1$, and let $K|E$ be the orthogonal projection of $K$ onto $E$. For a set $A \subseteq E$ we take its polar inside $E$:

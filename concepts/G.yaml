@@ -15245,10 +15245,10 @@
 - id: unconditional-body
   term:
     en: unconditional body
-    vi: vật thể đối xứng qua các mặt phẳng tọa độ
+    vi: vật thể không điều kiện
   forms:
     en: [unconditional bodies]
-    vi: [các vật thể đối xứng qua các mặt phẳng tọa độ]
+    vi: [các vật thể không điều kiện]
   home: G26/10-polar-bodies/06-plbd-mahler
   prerequisites: [convex-body]
   mathlib: none

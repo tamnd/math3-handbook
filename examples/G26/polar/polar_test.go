@@ -29,8 +29,8 @@ func TestRegularPolygons(t *testing.T) {
 	}
 }
 
-// Section 10.2: the square from the integral, and the disc with the centre
-// (a, 0) in ex:plbd-polar-disc.
+// Section 10.2: part 4 of prop:plbd-radial for the square, and the disc
+// with the centre (a, 0) of exercise exr:plbd-ellipse-point.
 func TestSquareAndDisc(t *testing.T) {
 	hq := func(th float64) float64 { return math.Abs(math.Cos(th)) + math.Abs(math.Sin(th)) }
 	near(t, "vol(Q°) by the integral", SupportIntegral(hq, 0, 2*math.Pi, 400000), 2, 1e-6)
@@ -66,8 +66,8 @@ func TestSantaloPoint(t *testing.T) {
 	near(t, "half-disc: centroid height", 4/(3*math.Pi), 0.424413, 1e-6)
 }
 
-// Section 10.5: the unit balls of the p-norms in ex:plbd-lp-balls, and the
-// formula of exercise exr:plbd-lp-gamma for n = 2.
+// The unit balls of the p-norms in the plane, and the formula of exercise
+// exr:plbd-lp-gamma for n = 2.
 func TestLpBalls(t *testing.T) {
 	want := map[float64]float64{1: 8, 1.5: 9.673597, 2: 9.869604, 3: 9.673597, 4: 9.424778, 10: 8.701945}
 	for p, w := range want {
@@ -83,7 +83,7 @@ func TestLpBalls(t *testing.T) {
 }
 
 // Section 10.6: the cube, the simplex and the ball in space, and the
-// Hanner polytope I x O_3 of ex:plbd-hanner-four.
+// Hanner polytope I x O_3 of exercise exr:plbd-hanner-counts.
 func TestSpace(t *testing.T) {
 	var cube, octa [][]float64
 	for i := 0; i < 8; i++ {
@@ -128,7 +128,7 @@ func TestSpace(t *testing.T) {
 	near(t, "product", vp*vs, 32.0/3, 5e-2)
 }
 
-// Section 10.7: the pentagon with a moving vertex, the hexagon of the check,
+// Section 10.7: a pentagon with a moving vertex (lem:plbd-vertex), the hexagon of the check,
 // and the hexagon zonotope.
 func TestMovingVertex(t *testing.T) {
 	P := Regular(5, math.Pi/2)

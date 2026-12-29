@@ -2,17 +2,7 @@
 title: The case of equality
 ---
 
-The ball reaches the bound of @thm:plbd-blaschke-santalo, and by part 5 of @thm:plbd-santalo-point each ellipsoid reaches it too. In this section we prove that no other body reaches it. Here is a small case first.
-
-::: example ex:plbd-lp-balls (The unit balls of the p-norms)
-For $1 \le p < \infty$ let $B_p = \{ x \in \mathbb{R}^2 : |x_1|^p + |x_2|^p \le 1 \}$, and let $B_\infty = [-1, 1]^2$. By the inequality of Hölder, the polar of $B_p$ is $B_q$ with $1/p + 1/q = 1$, so $\mathcal{P}(B_p) = \mathcal{P}(B_q)$. A program that integrates the areas gives these values.
-
-| $p$ | $1$ | $1.5$ | $2$ | $3$ | $4$ | $10$ |
-| --- | --- | --- | --- | --- | --- | --- |
-| $\mathcal{P}(B_p)$ | $8$ | $9.673597$ | $9.869604$ | $9.673597$ | $9.424778$ | $8.701945$ |
-
-Only the disc $B_2$ reaches $\pi^2 = 9.869604$. The value for $p = 4$ is exactly $3\pi$.
-:::
+The ball reaches the bound of @thm:plbd-blaschke-santalo, and by part 5 of @thm:plbd-santalo-point each ellipsoid reaches it too. In this section we prove that no other body reaches it.
 
 The proof of the case of equality has four parts.
 

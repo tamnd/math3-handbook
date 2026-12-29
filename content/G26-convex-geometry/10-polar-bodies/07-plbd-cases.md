@@ -24,20 +24,6 @@ Let $\det(a, b) = 0$. Then $0$ lies on the open segment $(a, b)$, since $0 \in \
 At the ends of $J$, $P_t$ tends to $P_{t_\pm}$, and $\operatorname{vol}(P_t^\circ) = \frac12 \int h_{P_t}^{-2} \, d\gamma$ is continuous on $[t_-, t_+]$ by @prop:plbd-radial and @thm:mct-dominated. So it is concave there too.
 :::
 
-::: example ex:plbd-pentagon (A pentagon with a moving vertex)
-Let $P$ be the regular pentagon with the vertices $(\cos\theta_k, \sin\theta_k)$, $\theta_k = \frac\pi2 + \frac{2\pi k}{5}$, and let $v = (0, 1)$. Its Santaló point is $0$, and $J = (-0.618034, 0.618034)$. The area stays $2.377641$, and our program gives these areas of the polar:
-
-| $t$ | $-0.618034$ | $-0.309017$ | $0$ | $0.309017$ | $0.618034$ |
-| --- | --- | --- | --- | --- | --- |
-| $\operatorname{vol}(P_t^\circ)$ | $3.355198$ | $3.571213$ | $3.632713$ | $3.571213$ | $3.355198$ |
-
-At $t = 0.1$, @eq:plbd-vertex gives $3.626483$, the same value as a direct computation. At the ends $P_t$ is a quadrilateral $E$ with $\operatorname{vol}(E) \operatorname{vol}(E^\circ) = 7.977458$. The Santaló point of $E$ is not $0$, and $\mathcal{P}(E) = 7.785812$. Both numbers are less than $8.637288$ for the pentagon. @fig:plbd-shadow shows the motion.
-:::
-
-::: figure fig:plbd-shadow {fig=g26-plbd-shadow width=0.85}
-Left: the regular pentagon, the vertex $v$ that moves parallel to $b - a$, and the two end positions, where $P_t$ becomes a quadrilateral. Right: the area of $P_t^\circ$ as a function of $t$, a concave curve with its largest value at $t = 0$.
-:::
-
 ## The plane
 
 ::: theorem thm:plbd-plane (Mahler's conjectures in the plane) {lean="none: Mathlib has no volume product"}
@@ -54,7 +40,7 @@ Here is the plan of the proof.
 ::: proof
 Let $P$ be a polygon with $m \ge 4$ vertices, and translate it so that $s(P) = 0$. Let $v$ and $w$ be two vertices that are not neighbours. The neighbours of $w$ are not $v$, so the triangle at $w$ lies in the closed half-plane on the far side of the line through the neighbours $a$, $b$ of $v$. So the open triangles at $v$ and at $w$ do not meet, and one of them, say the one at $v$, does not contain $0$. By @lem:plbd-vertex, at one end $t_\pm$ of $J$ we have $\operatorname{vol}(P_t^\circ) \le \operatorname{vol}(P^\circ)$. The polygon $Q = P_{t_\pm}$ has $m - 1$ vertices, the same area, and $0 \in \operatorname{int} Q$. So
 $$ \mathcal{P}(Q) = \operatorname{vol}(Q) M(Q) \le \operatorname{vol}(Q) \operatorname{vol}(Q^\circ) \le \operatorname{vol}(P) \operatorname{vol}(P^\circ) = \mathcal{P}(P) . $$
-After $m - 3$ steps a triangle remains, so $\mathcal{P}(P) \ge 27/4$ by @ex:plbd-triangle.
+After $m - 3$ steps a triangle $T$ remains. It is an affine image of the regular triangle $P_3$ of @eq:plbd-polygons. The rotation by $2\pi/3$ keeps $P_3$, so it fixes $s(P_3)$ by part 5 of @thm:plbd-santalo-point, and $s(P_3) = 0$. By the same part 5, $\mathcal{P}$ does not change under invertible affine maps. So $\mathcal{P}(P) \ge \mathcal{P}(T) = \mathcal{P}(P_3) = 27/4$ by @eq:plbd-polygons.
 
 Let $P = -P$ have $m \ge 6$ vertices. Then $0 = s(P)$, and $a$, $v$, $b$, $-a$, $-v$, $-b$ are distinct. Let $R$ be $P$ without $v$ and $-v$. It is symmetric with interior points, so $0 \in \operatorname{int} R$, and $[a, b]$ is an edge of $R$, so $\det(a, b) > 0$. Move $v$ to $v_t$ and $-v$ to $-v_t$. The proof of @lem:plbd-vertex shows that $\operatorname{vol}(P_t^\circ)$ is $\operatorname{vol}(R^\circ)$ minus two copies of the triangle of @eq:plbd-vertex, so it is concave. At an end of $J$ we get a symmetric polygon with $m - 2$ vertices and a product that is not larger. In the end a parallelogram remains, the image of a square under a linear map, with the product $4 \cdot 2 = 8$.
 

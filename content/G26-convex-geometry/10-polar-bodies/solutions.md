@@ -7,10 +7,10 @@ We use two rules. If $K = \operatorname{conv}\{ v_1, \dots, v_m \}$, then $y \in
 
 1. The rhombus $R$ has the polar $|2 y_1| \le 1$, $|y_2| \le 1$, the rectangle $[-\frac12, \frac12] \times [-1, 1]$ of area $2$. The diagonals of $R$ have the lengths $4$ and $2$, so $\operatorname{vol}(R) = 4$, and the product is $8$.
 2. The triangle $T$ has the polar $y_1 \le 1$, $y_2 \le 1$, $y_1 + y_2 \ge -1$, the triangle with the vertices $(1, 1)$, $(1, -2)$, $(-2, 1)$. Its legs have the length $3$, so its area is $\frac92$. The area of $T$ is $\frac12 |\det((-1, 1), (-2, -1))| = \frac32$, and the product is $\frac{27}{4}$.
-3. The rectangle $K$ is the set of the $x$ with $x_1/3 \le 1$, $-x_1 \le 1$, $\pm x_2 \le 1$. So $K^\circ = \operatorname{conv}\{ (\frac13, 0), (-1, 0), (0, \pm 1) \}$, with perpendicular diagonals of the lengths $\frac43$ and $2$ and the area $\frac43$. The product is $8 \cdot \frac43 = \frac{32}{3}$. As a check, $K = TQ$ with $Q = [-1, 1]^2$ and $T x = (2 x_1 + 1, x_2)$, and $0 = T z$ for $z = (-\frac12, 0)$. Part 5 of @thm:plbd-santalo-point and @eq:plbd-square give $\Phi_K(0) = \frac12 \Phi_Q(z) = \frac12 \cdot \frac{2}{1 - 1/4} = \frac43$ again.
+3. The rectangle $K$ is the set of the $x$ with $x_1/3 \le 1$, $-x_1 \le 1$, $\pm x_2 \le 1$. So $K^\circ = \operatorname{conv}\{ (\frac13, 0), (-1, 0), (0, \pm 1) \}$, with perpendicular diagonals of the lengths $\frac43$ and $2$ and the area $\frac43$. The product is $8 \cdot \frac43 = \frac{32}{3}$.
 4. The hexagon $H$ has the edges on the lines $x_1 = \pm 1$, $x_2 = \pm 1$ and $x_2 - x_1 = \pm 1$. So $H^\circ = \operatorname{conv}\{ \pm(1, 0), \pm(0, 1), \pm(1, -1) \}$, the image of $H$ under $(x_1, x_2) \mapsto (x_1, -x_2)$. The shoelace formula gives the area $3$ for both, and the product is $9$.
 
-The bodies $R$ and $H$ satisfy $K = -K$, so $s(K) = 0$. The polar of $T$ has its centroid at $0$, so $s(T) = 0$ by part 4 of @thm:plbd-santalo-point. In these three cases the product is $\mathcal{P}(K)$. The triangle reaches the bound $\frac{27}{4}$ of @thm:plbd-plane, and $H$ has the value $9$ of the regular hexagon. The rectangle has $s(K) = T 0 = (1, 0)$ and $\mathcal{P}(K) = \mathcal{P}(Q) = 8 < \frac{32}{3}$.
+Since $R = -R$, $H = -H$ and the polar of $T$ has its centroid at $0$, part 4 of @thm:plbd-santalo-point gives $s = 0$ in these three cases, and the product is $\mathcal{P}(K)$. The map $x \mapsto (2 x_1 + 1, x_2)$ takes $[-1, 1]^2$ to the rectangle, so $\mathcal{P}(K) = 8 < \frac{32}{3}$.
 :::
 
 ::: solution exr:plbd-intersection
@@ -20,26 +20,28 @@ Let $C = \operatorname{conv}(K^\circ \cup L^\circ)$. A convex combination of poi
 :::
 
 ::: solution exr:plbd-ellipse-point
-Let $T = \operatorname{diag}(a, b)$, so $E = TB$, and let $z = T w$. Part 5 of @thm:plbd-santalo-point gives $\Phi_E(z) = \Phi_B(w)/(ab)$. Let $U$ be a rotation with $U w = -|w| e_1$. Part 5 again gives $\Phi_B(w) = \Phi_B(U w)$, and $(B + |w| e_1)^\circ$ is the polar in @ex:plbd-polar-disc with $a = |w|$. So $\Phi_B(w) = \pi (1 - |w|^2)^{-3/2}$. Since $\operatorname{vol}(E) = \pi ab$ and $|w|^2 = z_1^2/a^2 + z_2^2/b^2$, we get the formula. It is least at $z = 0$, so $s(E) = 0$ and $\mathcal{P}(E) = \pi^2$.
+The support function of $D$ is $h_D(y) = |y| + c y_1$, since $h_B(y) = |y|$ and the translation by $c e_1$ adds $\langle c e_1, y \rangle$. By the definition of the polar, $y \in D^\circ$ if and only if $h_D(y) \le 1$, that is, $|y| \le 1 - c y_1$. Then $1 - c y_1 \ge 0$, and we square both sides and complete the square:
+$$ (1 - c^2) \Big( y_1 + \frac{c}{1 - c^2} \Big)^2 + y_2^2 \le \frac{1}{1 - c^2} . $$
+Conversely, on this ellipse $y_1$ lies between $-1/(1 - c)$ and $1/(1 + c)$, so $1 - c y_1 > 0$ there, and squaring lost nothing. The semi-axes are $1/(1 - c^2)$ and $1/\sqrt{1 - c^2}$, so the area of $D^\circ$ is $\pi (1 - c^2)^{-3/2}$.
 
-The product is $2\pi^2$ if and only if $(1 - q)^{3/2} = \frac12$ for $q = z_1^2/a^2 + z_2^2/b^2$, that is, $q = 1 - 2^{-2/3} = 0.370039$. These $z$ form the boundary of the ellipse $0.608309 \, E$.
+Let $T = \operatorname{diag}(a, b)$, so $E = TB$, and let $z = T w$. Part 5 of @thm:plbd-santalo-point gives $\Phi_E(z) = \Phi_B(w)/(ab)$. Let $U$ be a rotation with $U w = -|w| e_1$. Part 5 again gives $\Phi_B(w) = \Phi_B(U w)$, and $(B + |w| e_1)^\circ$ is the polar of the first part with $c = |w|$. So $\Phi_B(w) = \pi (1 - |w|^2)^{-3/2}$. Since $\operatorname{vol}(E) = \pi ab$ and $|w|^2 = z_1^2/a^2 + z_2^2/b^2$, we get the formula. It is least at $z = 0$, so $s(E) = 0$ and $\mathcal{P}(E) = \pi^2$.
 :::
 
 ::: solution exr:plbd-rectangle
-The body $R - z = [-s, a - s] \times [-t, b - t]$ has the polar $\operatorname{conv}\{ (\frac{1}{a - s}, 0), (-\frac1s, 0), (0, \frac{1}{b - t}), (0, -\frac1t) \}$ by the first rule in the solution of @exr:plbd-polygon-polars. Its diagonals are perpendicular, with the lengths $\frac{a}{s(a - s)}$ and $\frac{b}{t(b - t)}$, so its area is $\frac{ab}{2 s (a - s) t (b - t)}$. Since $s(a - s) \le a^2/4$ with equality only for $s = a/2$, and in the same way for $t$, the least point is the centre, and $\mathcal{P}(R) = ab \cdot \frac{ab \cdot 16}{2 a^2 b^2} = 8$. For $a = b = 2$ and $s = 1 + \alpha$, $t = 1 + \beta$ we get $\Phi_R(z) = \frac{2}{(1 - \alpha^2)(1 - \beta^2)}$, which is @eq:plbd-square divided by $\operatorname{vol}(R) = 4$.
+The body $R - z = [-s, a - s] \times [-t, b - t]$ has the polar $\operatorname{conv}\{ (\frac{1}{a - s}, 0), (-\frac1s, 0), (0, \frac{1}{b - t}), (0, -\frac1t) \}$ by the first rule in the solution of @exr:plbd-polygon-polars. Its diagonals are perpendicular, with the lengths $\frac{a}{s(a - s)}$ and $\frac{b}{t(b - t)}$, so its area is $\frac{ab}{2 s (a - s) t (b - t)}$. Since $s(a - s) \le a^2/4$ with equality only for $s = a/2$, and in the same way for $t$, the least point is the centre, and $\mathcal{P}(R) = ab \cdot \frac{ab \cdot 16}{2 a^2 b^2} = 8$.
 :::
 
 ::: solution exr:plbd-translate
 
-1. By part 1 of @prop:plbd-radial, $\langle z, y \rangle \le h_{K^\circ}(z) = \|z\|_K$ for $y \in K^\circ$, and $\|z\|_K < 1$ since $z \in \operatorname{int} K$. Let $U$ be the open set of the $y$ with $\langle z, y \rangle < 1$ and $V$ the open set of the $w$ with $\langle z, w \rangle > -1$. The map $G(w) = w/(1 + \langle z, w \rangle)$ on $V$ satisfies $1 - \langle z, G(w) \rangle = 1/(1 + \langle z, w \rangle)$, so $F(G(w)) = w$. In the same way $G(F(y)) = y$ on $U$, so $F : U \to V$ is a bijection. For $y \in U$ and $c = \langle z, y \rangle$ we have $\langle x, F(y) \rangle = \langle x, y \rangle/(1 - c)$ and $1 + \langle z, F(y) \rangle = 1/(1 - c)$. So $\langle x - z, F(y) \rangle \le 1$ if and only if $\langle x, y \rangle \le 1$, and $F(y) \in (K - z)^\circ$ if and only if $y \in K^\circ$. Each $w \in (K - z)^\circ$ is in $V$: for a small $\varepsilon > 0$ the point $-\varepsilon z$ is in $K$, so $\langle -(1 + \varepsilon) z, w \rangle \le 1$ and $\langle z, w \rangle > -1$. So $F$ maps $K^\circ$ onto $(K - z)^\circ$.
-2. The derivative is $DF(y) = (1 - c)^{-1} (I + (1 - c)^{-1} y z^{\mathsf T})$. For vectors $p$, $q$, the matrix $I + p q^{\mathsf T}$ is the identity on $q^\perp$ and maps $p$ to $(1 + \langle q, p \rangle) p$. So $\det(I + p q^{\mathsf T}) = 1 + \langle q, p \rangle$ when $\langle q, p \rangle \ne 0$, and both sides are polynomials in $p$, so the formula holds for all $p$. Thus $\det DF(y) = (1 - c)^{-n} (1 + c/(1 - c)) = (1 - c)^{-n-1}$, and @thm:cvar-change-of-variables gives the formula. For $K = [-1, 1]$ we get $\int_{-1}^1 (1 - zy)^{-2} \, dy = \frac1z \big( \frac{1}{1 - z} - \frac{1}{1 + z} \big) = \frac{2}{1 - z^2}$, and the polar $[-\frac{1}{1 + z}, \frac{1}{1 - z}]$ of $K - z$ has the same length.
+1. By part 1 of @prop:plbd-radial, $\langle z, y \rangle \le \|z\|_K < 1$ on $K^\circ$. For $c = \langle z, y \rangle < 1$ we get $\langle x - z, F(y) \rangle = (\langle x, y \rangle - c)/(1 - c)$, which is at most $1$ if and only if $\langle x, y \rangle \le 1$. So $F$ maps the $y$ with $\langle z, y \rangle < 1$ in $K^\circ$ exactly to the $w$ in $(K - z)^\circ$ with $\langle z, w \rangle > -1$, with the inverse $w \mapsto w/(1 + \langle z, w \rangle)$. Each $w \in (K - z)^\circ$ has $\langle z, w \rangle > -1$, since $-\varepsilon z \in K$ for a small $\varepsilon > 0$.
+2. The derivative is $DF(y) = (1 - c)^{-1} (I + (1 - c)^{-1} y z^{\mathsf T})$. For vectors $p$, $q$, the matrix $I + p q^{\mathsf T}$ is the identity on $q^\perp$ and maps $p$ to $(1 + \langle q, p \rangle) p$. So $\det(I + p q^{\mathsf T}) = 1 + \langle q, p \rangle$ when $\langle q, p \rangle \ne 0$, and both sides are polynomials in $p$, so the formula holds for all $p$. Thus $\det DF(y) = (1 - c)^{-n} (1 + c/(1 - c)) = (1 - c)^{-n-1}$, and @thm:cvar-change-of-variables gives the formula.
 3. Let $K^\circ \subseteq RB$ and $|z| \le 1/(2R)$. Then $\langle z, y \rangle \le \frac12$ on $K^\circ$, and the derivative $(n + 1) y_j (1 - \langle z, y \rangle)^{-n-2}$ of the integrand in $z_j$ is at most $(n + 1) R \, 2^{n+2}$ in absolute value. By @thm:mct-parameter-derivative, $\nabla \Phi_K(0) = (n + 1) \int_{K^\circ} y \, dy$. Applied to $K - z$, this is part 4 at each $z \in \operatorname{int} K$.
 :::
 
 ::: solution exr:plbd-quadrilateral
 The edges of $Q$ lie on the lines $x_2 = 0$, $x_1 = 2$, $x_1 + 2 x_2 = 4$ and $x_1 = 0$. With the rule of @exr:plbd-polygon-polars for $Q - z$, the polar $(Q - z)^\circ$ has the vertices
 $$ \Big( \frac{1}{2 - z_1}, 0 \Big), \quad \frac{(1, 2)}{4 - z_1 - 2 z_2}, \quad \Big( -\frac{1}{z_1}, 0 \Big), \quad \Big( 0, -\frac{1}{z_2} \Big) . $$
-The Go test `TestQuadrilateral` finds $s(Q) = (0.845299, 0.788675)$ by Newton's method, checks that `PolarMoment` is $0$ there, and gives $M(Q) = 2.598076$ and $\mathcal{P}(Q) = 3 \cdot 2.598076 = 7.794229$. This lies between $\frac{27}{4}$ and $\pi^2$, as @thm:plbd-plane and @thm:plbd-blaschke-santalo say. The centroid of $Q$ is $(\frac89, \frac79) = (0.888889, 0.777778)$: the square $[0, 2] \times [0, 1]$ has the area $2$ and the centroid $(1, \frac12)$, and the triangle on top has the area $1$ and the centroid $(\frac23, \frac43)$. So $s(Q)$ is not the centroid. By hand, at $z = s(Q)$ the vertices are $(0.866025, 0)$, $(0.633975, 1.267949)$, $(-1.183013, 0)$ and $(0, -1.267949)$. The shoelace formula gives the sum $1.098076 + 1.5 + 1.5 + 1.098076 = 5.196152$ and the area $2.598076$ again.
+The Go test `TestQuadrilateral` finds $s(Q) = (0.845299, 0.788675)$ by Newton's method, checks that `PolarMoment` is $0$ there, and gives $M(Q) = 2.598076$ and $\mathcal{P}(Q) = 3 \cdot 2.598076 = 7.794229$. The centroid of $Q$ is $(\frac89, \frac79) = (0.888889, 0.777778)$: the square $[0, 2] \times [0, 1]$ has the area $2$ and the centroid $(1, \frac12)$, and the triangle on top has the area $1$ and the centroid $(\frac23, \frac43)$. So $s(Q)$ is not the centroid.
 :::
 
 ::: solution exr:plbd-gauge-integral
@@ -51,21 +53,16 @@ By part 3 of @prop:plbd-radial the first factor is $k \operatorname{vol}(K)$. Fo
 2. Let $a = \|x\|_K$ and $b = \|y\|_L$ with $a, b > 0$. Then $(x, y)/(a + b) = \frac{a}{a + b} (x/a, 0) + \frac{b}{a + b} (0, y/b)$ lies in $K \oplus L$, so $\|(x, y)\|_{K \oplus L} \le a + b$. If $a = 0$ or $b = 0$, the same holds with one term. Conversely, let $(x, y) \in \lambda (K \oplus L)$ with $\lambda > 0$. Then $(x, y) = \lambda (1 - t)(p, 0) + \lambda t (0, q)$ with $p \in K$, $q \in L$ and $t \in [0, 1]$, so $a \le \lambda(1 - t)$ and $b \le \lambda t$, and $a + b \le \lambda$.
 3. By part 1 in $\mathbb{R}^{k+l}$, part 2 and @thm:fub-tonelli,
 $$ (k + l)! \operatorname{vol}(K \oplus L) = \int e^{-\|x\|_K} \, dx \int e^{-\|y\|_L} \, dy = k! \operatorname{vol}(K) \, l! \operatorname{vol}(L) . $$
-This is a second proof of the volume of $K \oplus L$ that part 2 of @prop:plbd-hanner uses.
 :::
 
 ::: solution exr:plbd-firey
 Let $f = h_K$, $g = h_L$ and $F = h_{K+L} = f + g$ (part 1 of @prop:cbod-support-rules), and let $\mu = \sigma/n$. These functions are positive and continuous on $S^{n-1}$, since $0$ is an interior point of the three bodies. By part 4 of @prop:plbd-radial, $I = \operatorname{vol}((K + L)^\circ) = \int F^{-n} \, d\mu$, $A = \operatorname{vol}(K^\circ) = \int f^{-n} \, d\mu$ and $B = \operatorname{vol}(L^\circ) = \int g^{-n} \, d\mu$.
 
 Write $F^{-n} = (F^{-n-1} f)^{n/(n+1)} (f^{-n})^{1/(n+1)}$. The inequality of Hölder (@thm:lsp-holder) with $p = (n + 1)/n$ and $q = n + 1$ gives $I \le X^{n/(n+1)} A^{1/(n+1)}$ for $X = \int F^{-n-1} f \, d\mu$, so $X \ge I^{(n+1)/n} A^{-1/n}$. In the same way $Y = \int F^{-n-1} g \, d\mu \ge I^{(n+1)/n} B^{-1/n}$. Since $f + g = F$, $X + Y = I$. So $I \ge I^{(n+1)/n} (A^{-1/n} + B^{-1/n})$, and division by $I^{(n+1)/n}$ gives the claim.
-
-For $K = L$ both sides are $2 A^{-1/n}$, since $(2K)^\circ = \frac12 K^\circ$. For $K = [-1, 2]$ and $L = [-2, 1]$ we have $K + L = [-3, 3]$ with the polar $[-\frac13, \frac13]$, so the left side is $\frac32$. The polars $[-1, \frac12]$ and $[-\frac12, 1]$ have the length $\frac32$, so the right side is $\frac23 + \frac23 = \frac43 < \frac32$.
 :::
 
 ::: solution exr:plbd-interval
 On paper. The function $x \mapsto x y$ is linear, so its largest value on $[a, b]$ is $a y$ or $b y$. Thus $y$ is in the polar if and only if $a y \le 1$ and $b y \le 1$. Since $a < 0$, the first condition is $y \ge 1/a$. Since $b > 0$, the second is $y \le 1/b$.
-
-In Lean, the direction from left to right uses the two ends of the interval. For the other direction, `nlinarith` multiplies the bounds $a \le x \le b$ with $y \ge 0$ or with $y \le 0$.
 
 ```lean
 import Mathlib
@@ -95,7 +92,7 @@ Lean with the pinned Mathlib accepts this proof on our test machine.
 ::: solution exr:plbd-cube-sections
 We identify $E$ with $\mathbb{R}^2$ by an orthonormal basis, so polars and areas in $E$ are those of the plane. The cube is the set of the $x$ with $\langle \pm e_i, x \rangle \le 1$, so $C^\circ = O = \operatorname{conv}\{ \pm e_1, \pm e_2, \pm e_3 \}$ by part 1 of @thm:plbd-bipolar. By part 2 of @prop:plbd-sections, $(C \cap E)^{\circ_E} = O | E$, and this is the convex hull of the six points $\pm p_i$ with $p_1 = \frac13 (2, -1, -1)$, $p_2 = \frac13 (-1, 2, -1)$, $p_3 = \frac13 (-1, -1, 2)$, since the projection is linear. Each $|p_i|^2$ is $\frac23$, and in the order $p_1, -p_3, p_2, -p_1, p_3, -p_2$ two neighbours have the inner product $\frac13$, so the angle $60°$. So $O | E = r P_6$ with $r = \sqrt{2/3}$ in a suitable basis, a regular hexagon of area $\frac{3\sqrt3}{2} r^2 = \sqrt3$ by @eq:plbd-polygons.
 
-By part 3 of @thm:plbd-bipolar in $E$, $C \cap E = (r P_6)^{\circ_E} = r^{-1} P_6^\circ$. By @eq:plbd-polygons its area is $6 \tan(\pi/6) \, r^{-2} = 2\sqrt3 \cdot \frac32 = 3\sqrt3$. The polar of $P_6$ is again a regular hexagon, turned by $30°$, with the vertices at the distance $1/\cos(\pi/6)$. So $C \cap E$ has six vertices at the distance $r^{-1} \cdot 2/\sqrt3 = \sqrt2$. They are the points $\pm(1, -1, 0)$, $\pm(1, 0, -1)$, $\pm(0, 1, -1)$ of $C \cap E$. The product is $3\sqrt3 \cdot \sqrt3 = 9$, the value $6^2 \sin^2(\pi/6)$ of the regular hexagon.
+By part 3 of @thm:plbd-bipolar in $E$, $C \cap E = (r P_6)^{\circ_E} = r^{-1} P_6^\circ$. By @eq:plbd-polygons its area is $6 \tan(\pi/6) \, r^{-2} = 2\sqrt3 \cdot \frac32 = 3\sqrt3$. It is a regular hexagon, since $P_6^\circ$ is one. The product is $3\sqrt3 \cdot \sqrt3 = 9$, the value $6^2 \sin^2(\pi/6)$ of the regular hexagon.
 :::
 
 ::: solution exr:plbd-boundary-bound
@@ -103,7 +100,7 @@ Since $K$ is compact, there is $x_0 \in \partial K$ with $|x_0 - z| = \delta$, a
 
 So $(K - z)^\circ$ contains the cone with the apex $u/\delta$ over the $(n-1)$-dimensional disc $D^{-1} B \cap u^\perp$. Its section at the height $s \in [0, 1/\delta]$ is a disc of radius $D^{-1}(1 - s\delta)$, and @thm:fub-tonelli gives the volume
 $$ \int_0^{1/\delta} \kappa_{n-1} D^{-(n-1)} (1 - s\delta)^{n-1} \, ds = \frac{\kappa_{n-1}}{n D^{n-1} \delta} . $$
-If $z_j \to z_0 \in \partial K$, then the distances $\delta_j$ tend to $0$, so $\Phi_K(z_j) \to \infty$. This is part 2 of @thm:plbd-santalo-point. For $Q = [-1, 1]^2$ and $z = (a, 0)$ with $0 \le a < 1$, the bound is $\frac{1}{2\sqrt2 \, (1 - a)}$, and $\Phi_Q(z) = \frac{2}{1 - a^2} \ge \frac{1}{1 - a}$ is larger.
+If $z_j \to z_0 \in \partial K$, then the distances $\delta_j$ tend to $0$, so $\Phi_K(z_j) \to \infty$. This is part 2 of @thm:plbd-santalo-point.
 :::
 
 ::: solution exr:plbd-lp-gamma
@@ -112,14 +109,12 @@ The function $t \mapsto |t|^p$ is convex for $p \ge 1$, so $G(x) = \sum_i |x_i|^
 The polar. By @thm:lsp-holder for the counting measure on $\{1, \dots, n\}$, $\langle x, y \rangle \le \|x\|_p \|y\|_q$, so $B_q^n \subseteq (B_p^n)^\circ$. Let $y \ne 0$, and put $x_i = \operatorname{sign}(y_i) |y_i|^{q-1}/\|y\|_q^{q-1}$. Since $(q - 1) p = q$, we have $\|x\|_p = 1$ and $\langle x, y \rangle = \|y\|_q$. So $y \in (B_p^n)^\circ$ gives $\|y\|_q \le 1$.
 
 The volume. Take $\varphi(r) = e^{-r^p}$ in part 1 of @exr:plbd-gauge-integral. By @thm:fub-tonelli the left side is $\big( \int_{\mathbb{R}} e^{-|t|^p} dt \big)^n$. The substitution $s = r^p$ gives $\int_0^\infty e^{-r^p} r^{k-1} \, dr = \Gamma(k/p)/p$ for $k \ge 1$. So the left side is $(2\Gamma(1/p)/p)^n$, the right side is $n \operatorname{vol}(B_p^n) \Gamma(n/p)/p$, and the formula follows.
-
-For $p = 2$ and $n = 2$ we get $(\Gamma(\frac12))^2 \cdot \frac{2}{2 \Gamma(1)} = \pi$ by @ex:tech-gamma-half. In the plane, $\operatorname{vol}(B_4) = \Gamma(\frac14)^2/(2\sqrt\pi)$ and $\operatorname{vol}(B_{4/3}) = 3 \Gamma(\frac34)^2/\sqrt\pi$, where we used $\Gamma(x + 1) = x \Gamma(x)$, an integration by parts in @def:gamma-function. The function `math.Gamma` of Go gives $3.708149$ and $2.541639$, and the product is $9.424778$, the value in @ex:plbd-lp-balls. The test `TestLpBalls` compares `LpArea` with this formula for $n = 2$, and it finds the product $3\pi$ to nine digits.
 :::
 
 ::: solution exr:plbd-john
 Since $-\mathcal{E}_K$ is an ellipsoid in $-K = K$ with the same volume, @thm:jhne-ellipsoid gives $\mathcal{E}_K = -\mathcal{E}_K$. So $\mathcal{E}_K = A B$ for an invertible matrix $A$. The body $A^{-1} K$ is symmetric, and $\mathcal{E}_{A^{-1} K} = A^{-1} \mathcal{E}_K = B$ by @eq:jhne-affine. By @thm:jhne-bounds, $A^{-1} K \subseteq \sqrt{n} B$. So $A B \subseteq K \subseteq \sqrt{n} \, A B$.
 
-Then $\operatorname{vol}(K) \ge |\det A| \kappa_n$. By parts 1, 3, 4 and 5 of @prop:plbd-polar-rules, $K^\circ \supseteq (\sqrt{n} A B)^\circ = n^{-1/2} (A^{\mathsf T})^{-1} B$, so $\operatorname{vol}(K^\circ) \ge n^{-n/2} |\det A|^{-1} \kappa_n$. The product of the two bounds is $n^{-n/2} \kappa_n^2$. For $n = 2$ this is $\pi^2/2 = 4.934802$. @thm:plbd-bourgain-milman gives $\frac{4}{6} \pi^2 = 6.579736$, and the true least value is $8$ by @thm:plbd-plane.
+Then $\operatorname{vol}(K) \ge |\det A| \kappa_n$. By parts 1, 3, 4 and 5 of @prop:plbd-polar-rules, $K^\circ \supseteq (\sqrt{n} A B)^\circ = n^{-1/2} (A^{\mathsf T})^{-1} B$, so $\operatorname{vol}(K^\circ) \ge n^{-n/2} |\det A|^{-1} \kappa_n$. The product of the two bounds is $n^{-n/2} \kappa_n^2$.
 :::
 
 ::: solution exr:plbd-hanner-counts
@@ -154,16 +149,12 @@ Let $r = \alpha \beta / V$. For $x \in K$ the point $(x_1, 0)$ is the midpoint o
 If $r = 1$, then $V = \alpha \beta$, so $K_+ = [0, \alpha] \times [0, \beta]$ by the fact above, and $K$ is the rectangle. If $1 < r \le 2$, the line $\langle x, y \rangle = 1$ meets the edge $x_1 = \alpha$ at the height $(1 - r/2)/y_2 = \beta - (r - 1)/y_2 \ge 0$, and the edge $x_2 = \beta$ in the same way. So it cuts from $[0, \alpha] \times [0, \beta]$ a corner triangle with the legs $(r - 1)/y_2$ and $(r - 1)/y_1$. Since $y_1 y_2 = \alpha \beta/(4 V^2)$,
 $$ V = \alpha \beta - \frac{(r - 1)^2}{2 y_1 y_2} = \alpha \beta - \frac{2 (r - 1)^2 V^2}{\alpha \beta} . $$
 Division by $V$ gives $1 = r - 2(r - 1)^2/r$, that is, $r^2 - 3r + 2 = 0$. So $r = 2$, the legs are $\beta$ and $\alpha$, and $K_+ = \operatorname{conv}\{ 0, (\alpha, 0), (0, \beta) \}$. Then $K$ is the rhombus.
-
-As a check of the numbers, for the rhombus $V = \frac12 \alpha\beta$, $y = (\frac1\alpha, \frac1\beta)$, and the area of $K^\circ_+ = [0, \frac1\alpha] \times [0, \frac1\beta]$ is $\frac{1}{\alpha\beta} = \frac{1}{2V}$.
 :::
 
 ::: solution exr:plbd-functional-line
 Step 1, a case of Prékopa and Leindler. Let $f, g \ge 0$ be continuous and bounded on $\mathbb{R}$, not $0$, and let $H \ge 0$ be measurable with $H(\frac{s + t}{2})^2 \ge f(s) g(t)$ for all $s, t$. We show $\int H \ge (\int f \int g)^{1/2}$. Section 5.7 states the general inequality without proof, so we prove this case.
 
-First, $|A + B| \ge |A| + |B|$ for nonempty compact $A, B \subseteq \mathbb{R}$. The set $A + B$ is compact, as a continuous image of $A \times B$. Translate $A$ and $B$ so that $\max A = 0 = \min B$. Then $A \cup B \subseteq A + B$ and $A \cap B = \{0\}$.
-
-Divide $f$ by $\sup f$, $g$ by $\sup g$ and $H$ by $(\sup f \sup g)^{1/2}$. This keeps the hypothesis, so we may take $\sup f = \sup g = 1$. Let $0 < r < 1$. The sets $A_k = \{ s \in [-k, k] : f(s) \ge r + 1/k \}$ are compact, they increase with $k$, and their union is $\{ f > r \}$, which is not empty. Define $B_k$ for $g$ in the same way. For $s \in A_k$ and $t \in B_k$ we have $H(\frac{s + t}{2}) > r$, so $\frac12 (A_k + B_k) \subseteq \{ H > r \}$ and $|\{ H > r \}| \ge \frac12 (|A_k| + |B_k|)$ for large $k$. As $k \to \infty$, $|\{ H > r \}| \ge \frac12 (|\{ f > r \}| + |\{ g > r \}|)$. By @prop:fub-layer-cake, and since $f, g \le 1$,
+Divide $f$ by $\sup f$, $g$ by $\sup g$ and $H$ by $(\sup f \sup g)^{1/2}$. This keeps the hypothesis, so we may take $\sup f = \sup g = 1$. Let $0 < r < 1$. The sets $A_k = \{ s \in [-k, k] : f(s) \ge r + 1/k \}$ are compact, they increase with $k$, and their union is $\{ f > r \}$, which is not empty. Define $B_k$ for $g$ in the same way. For $s \in A_k$ and $t \in B_k$ we have $H(\frac{s + t}{2}) > r$, so $\frac12 (A_k + B_k) \subseteq \{ H > r \}$. For large $k$ the sets $A_k$ and $B_k$ are not empty, since they increase and their unions are not empty. Then @thm:brmk-compact with $n = 1$ gives $|A_k + B_k| \ge |A_k| + |B_k|$, so $|\{ H > r \}| \ge \frac12 |A_k + B_k| \ge \frac12 (|A_k| + |B_k|)$. As $k \to \infty$, $|\{ H > r \}| \ge \frac12 (|\{ f > r \}| + |\{ g > r \}|)$. By @prop:fub-layer-cake, and since $f, g \le 1$,
 $$ \int H \ge \int_0^1 |\{ H > r \}| \, dr \ge \frac12 \Big( \int f + \int g \Big) \ge \Big( \int f \int g \Big)^{1/2} . $$
 
 Step 2. If $\psi = 0$ on $(0, \infty)$, then $\int \psi = 0$, since $\psi$ is even. Otherwise let $\psi(y_0) > 0$ with $y_0 > 0$. Then $\varphi(x) \le e^{-x y_0}/\psi(y_0)$ for $x > 0$, so $x \varphi(x) \le 1/(e y_0 \psi(y_0))$. The same holds with $\varphi$ and $\psi$ exchanged. Put $f(s) = e^s \varphi(e^s)$, $g(t) = e^t \psi(e^t)$ and $H(m) = e^m \exp(-\frac12 e^{2m})$. These are continuous, $f$ and $g$ are bounded, and for $m = \frac{s + t}{2}$
@@ -179,9 +170,9 @@ We have $v_1 - v_5 = (0, \sqrt3)$, so $w_t = (1, \sqrt3 t)$.
 1. Take $a = v_5$, $v = v_0$, $b = v_1$, $a' = v_4$ and $b' = v_2$ in @sec:plbd-cases. Then $\det(a - a', w_t - a) = \sqrt3 (t + \frac12)$ and $\det(b - w_t, b' - b) = \sqrt3 (\frac12 - t)$, so $J = (-\frac12, \frac12)$. The moving vertex $-w_t$ is the image of $w_t$ under $x \mapsto -x$, and its two conditions are the same. So $P_t$ is convex for $|t| < \frac12$, and for $|t| \le \frac12$ as a limit. The triangles $v_5 w_t v_1$ and $v_2 (-w_t) v_4$ keep their areas, since $w_t$ moves parallel to their bases, so $\operatorname{vol}(P_t) = \operatorname{vol}(P_0) = \frac32 \sqrt3$ by @eq:plbd-polygons. At $t = \frac12$, $w_t = (1, \frac{\sqrt3}{2})$ and $v_1$ lies on the segment $[v_2, w_t]$. In the same way $v_4$ lies on $[-w_t, v_5]$. So $P_{1/2}$ is the parallelogram with the vertices $w_t$, $v_2$, $-w_t$, $v_5$, and $t = -\frac12$ is the mirror case.
 2. Each edge $[p, q]$ of $P_t$ gives the vertex $u$ of $P_t^\circ$ with $\langle u, p \rangle = \langle u, q \rangle = 1$. The edge $[w_t, v_1]$ gives $A = \big( \frac{1 - 2t}{1 - t}, \frac{1}{\sqrt3 (1 - t)} \big)$, the edge $[v_5, w_t]$ gives $F = \big( \frac{1 + 2t}{1 + t}, -\frac{1}{\sqrt3 (1 + t)} \big)$, and the edge $[v_1, v_2]$ gives $T = (0, \frac{2}{\sqrt3})$. The other three vertices are $-A$, $-F$ and $-T$, so the shoelace formula gives
 $$ \operatorname{vol}(P_t^\circ) = \det(F, A) + \det(A, T) + \det(F, T) = \frac{2}{\sqrt3 (1 - t^2)} + \frac{2}{\sqrt3} \Big( \frac{1 - 2t}{1 - t} + \frac{1 + 2t}{1 + t} \Big) . $$
-The two fractions in the brackets add up to $(2 - 4t^2)/(1 - t^2)$, so $\operatorname{vol}(P_t^\circ) = \frac{2}{\sqrt3} \cdot \frac{3 - 4t^2}{1 - t^2}$. Since $3 - 4t^2 = 4(1 - t^2) - 1$, this is the claim. At $t = 0$ it is $2\sqrt3$, the value of @eq:plbd-polygons. The Go test `TestMovingVertex` compares the formula with `PolarArea` at several $t$. At $t = 0.2$ the value is $3.415989$, and at $t = 0.5$ it is $3.079201$.
+The two fractions in the brackets add up to $(2 - 4t^2)/(1 - t^2)$, so $\operatorname{vol}(P_t^\circ) = \frac{2}{\sqrt3} \cdot \frac{3 - 4t^2}{1 - t^2}$. Since $3 - 4t^2 = 4(1 - t^2) - 1$, this is the claim. At $t = 0$ it is $2\sqrt3$, the value of @eq:plbd-polygons.
 
-3. Since $P_t = -P_t$, $s(P_t) = 0$, and $\mathcal{P}(P_t) = \frac32 \sqrt3 \cdot \operatorname{vol}(P_t^\circ) = 12 - 3/(1 - t^2)$. It falls from $9$ at $t = 0$ to $8$ at $t = \pm\frac12$, where $P_t$ is a parallelogram. So the path ends at the least value of @thm:plbd-plane for symmetric bodies, and the product is a concave function of $t$ on the path.
+3. Since $P_t = -P_t$, $s(P_t) = 0$, and $\mathcal{P}(P_t) = \frac32 \sqrt3 \cdot \operatorname{vol}(P_t^\circ) = 12 - 3/(1 - t^2)$. It falls from $9$ at $t = 0$ to $8$ at $t = \pm\frac12$, where $P_t$ is a parallelogram. So the path ends at the least value of @thm:plbd-plane for symmetric bodies.
 :::
 
 ::: solution exr:plbd-rotation
@@ -196,7 +187,7 @@ Now let $x \in K \setminus C$ with $x_1 > 0$. Then $\det(u_0, x) < 0$ or $\det(x
 The triangles $\operatorname{conv}\{ 0, u_0, y_0 \}$ and $\operatorname{conv}\{ 0, y_0, u_1 \}$ lie in $K^\circ \cap C$, so
 $$ \operatorname{vol}(K^\circ \cap C) \ge \frac12 \ell(y_0) = \frac{s^2}{A} , \qquad \operatorname{vol}(K \cap C) \operatorname{vol}(K^\circ \cap C) \ge \sin^2 \frac{\pi}{m} . $$
 
-Step 3. The cones $R^k C$, $k = 0, \dots, m - 1$, cover the plane and meet only in rays. By part 4 of @prop:plbd-polar-rules, $R K^\circ = (RK)^\circ = K^\circ$. So each of the $m$ cones meets $K$ in the area $\operatorname{vol}(K)/m$ and $K^\circ$ in the area $\operatorname{vol}(K^\circ)/m$, and Step 2 gives $\operatorname{vol}(K) \operatorname{vol}(K^\circ) \ge m^2 \sin^2(\pi/m)$. The regular $m$-gon $P_m$ satisfies $R P_m = P_m$ and reaches this value by @eq:plbd-polygons. Barthe and Fradelizi also show that only the images $\lambda U P_m$ of $P_m$ under rotations $U$ and dilations reach it [@barthefradelizi2013, Corollary 5]. For $m = 4$ the bound is $8$, and for $m = 6$ it is $9$.
+Step 3. The cones $R^k C$, $k = 0, \dots, m - 1$, cover the plane and meet only in rays. By part 4 of @prop:plbd-polar-rules, $R K^\circ = (RK)^\circ = K^\circ$. So each of the $m$ cones meets $K$ in the area $\operatorname{vol}(K)/m$ and $K^\circ$ in the area $\operatorname{vol}(K^\circ)/m$, and Step 2 gives $\operatorname{vol}(K) \operatorname{vol}(K^\circ) \ge m^2 \sin^2(\pi/m)$. The regular $m$-gon $P_m$ satisfies $R P_m = P_m$ and reaches this value by @eq:plbd-polygons.
 :::
 
 ::: answer chk:plbd-opening
@@ -210,7 +201,7 @@ Step 3. The cones $R^k C$, $k = 0, \dots, m - 1$, cover the plane and meet only 
 
 1. The triangle is the set of the $x$ with $\langle (-1, 0), x \rangle \le 1$, $\langle (0, -1), x \rangle \le 1$ and $\langle (1, 1), x \rangle \le 1$. By part 1 of @thm:plbd-bipolar its polar is the triangle with the vertices $(-1, 0)$, $(0, -1)$, $(1, 1)$, which contains $0$ as its centroid.
 2. $\|x\|_K = x/2$ for $x \ge 0$ and $\|x\|_K = -x$ for $x \le 0$. The polar is $K^\circ = [-1, \frac12]$, and $h_{K^\circ}(x) = \max(-x, \frac{x}{2})$ is the same function.
-3. If $0 \in \partial K$, then $h_K(u_0) = 0$ for an outer normal $u_0$ at $0$. So $\rho_{K^\circ}(u_0) = 1/h_K(u_0)$ makes no sense: $K^\circ$ contains the ray through $u_0$ and is not bounded (part 2 of @thm:plbd-bipolar). Both sides of part 4 are $\infty$: the left side since $K^\circ$ is not bounded and contains a ball, and the right side by @thm:cbod-lipschitz and @lem:plbd-divergent, as in part 2 of @thm:plbd-santalo-point.
+3. If $0 \in \partial K$, then $h_K(u_0) = 0$ for an outer normal $u_0$ at $0$. So $\rho_{K^\circ}(u_0) = 1/h_K(u_0)$ makes no sense: $K^\circ$ contains the ray through $u_0$ and is not bounded (part 2 of @thm:plbd-bipolar).
 :::
 
 ::: answer chk:plbd-santalo-point
@@ -223,7 +214,7 @@ Step 3. The cones $R^k C$, $k = 0, \dots, m - 1$, cover the plane and meet only 
 ::: answer chk:plbd-inequality
 
 1. Here $a = b = 1$ and $A = B = 1$. The point $\frac{2st}{s + t}$ lies in $(0, 1)$, where $F = 1 = f(s)^{t/(s+t)} g(t)^{s/(s+t)}$. So @eq:plbd-three holds, and $\int F = 1 = \frac{2AB}{A + B}$. This is the case of equality of part 2, with $f = g$.
-2. The chord over $x_1 \in [0, 1]$ is $[0, 1 - x_1]$, so $\operatorname{St}_u T$ is the set of the $x$ with $0 \le x_1 \le 1$ and $|x_2| \le \frac12 (1 - x_1)$, the triangle with the vertices $(0, \pm\frac12)$, $(1, 0)$. It is an affine image of $T$ with the same area $\frac12$. So $M(\operatorname{St}_u T) = \mathcal{P}(T)/\operatorname{vol}(T) = M(T) = 13.5$, and the inequality of @prop:plbd-steiner-step is an equality here.
+2. The chord over $x_1 \in [0, 1]$ is $[0, 1 - x_1]$, so $\operatorname{St}_u T$ is the set of the $x$ with $0 \le x_1 \le 1$ and $|x_2| \le \frac12 (1 - x_1)$, the triangle with the vertices $(0, \pm\frac12)$, $(1, 0)$. It is an affine image of $T$ with the same area $\frac12$. So $M(\operatorname{St}_u T) = \mathcal{P}(T)/\operatorname{vol}(T) = M(T)$, and the inequality of @prop:plbd-steiner-step is an equality here.
 3. The Santaló point $y$ is used in Step 1, to get $y \in u^\perp$, and at the end, where $\operatorname{vol}(L') = M(\operatorname{St}_u K)$. The point $z$ is used in Step 4: it gives $A = B$, so that part 1 of @lem:plbd-one-dimensional gives $2A = \operatorname{vol}(L)$ and not only the smaller $\frac{4AB}{A + B}$.
 :::
 
@@ -237,7 +228,7 @@ Step 3. The cones $R^k C$, $k = 0, \dots, m - 1$, cover the plane and meet only 
 ::: answer chk:plbd-mahler
 
 1. $K_+ = [0, 1]^2$. For $y = (\frac12, \frac12)$, $\langle x, y \rangle = \frac12 (x_1 + x_2) \le 1$ on $K_+$, so $y \in K^\circ_+$, and the value $1$ at $x = (1, 1)$ puts $y$ on the edge $y_1 + y_2 = 1$ of $K^\circ_+$.
-2. With $k = 2$ and $l = 1$: $\pi^2 \cdot 4 \cdot \frac{2! \, 1!}{3!} = \frac{4\pi^2}{3} = 13.159473$. As a check, $\operatorname{vol}(K) = 2\pi$, and $K^\circ = B_2 \oplus [-1, 1]$ is a double cone of volume $\frac{2\pi}{3}$.
+2. With $k = 2$ and $l = 1$: $\pi^2 \cdot 4 \cdot \frac{2! \, 1!}{3!} = \frac{4\pi^2}{3} = 13.159473$.
 3. The cones $C_i$ must lie in $K_+$, and $\operatorname{vol}(C_i) = x_i a_i/n$ needs $x_i \ge 0$. For a point of $K$ with $x_i < 0$ the cone over $F_i$ leaves $\mathbb{R}^n_+$, and the formula would give a negative volume.
 :::
 

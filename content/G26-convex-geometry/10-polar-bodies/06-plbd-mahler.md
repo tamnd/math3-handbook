@@ -75,15 +75,7 @@ $$ \frac{4^k}{k!} \cdot \frac{4^l}{l!} \cdot \frac{k! \, l!}{(k + l)!} = \frac{4
 The body $H \oplus H'$ is the polar of the product $H^\circ \times H'^\circ$ of Hanner polytopes, so it has the same value. A linear map does not change the value. Symmetry is clear at each step.
 :::
 
-::: example ex:plbd-hanner-four (A Hanner polytope in four dimensions)
-Let $I = [-1, 1]$, and let $O_3$ be the cross-polytope in $\mathbb{R}^3$. The prism $I \times O_3$ has $2 \cdot 6 = 12$ vertices and $2 + 8 = 10$ facets, so it is neither the cube ($16$ vertices) nor the cross-polytope ($8$ vertices), and no linear map changes these numbers. Its volume is $2 \cdot \frac43 = \frac83$. By part 2, its polar $I \oplus [-1, 1]^3$ has the volume $2 \cdot 8 \cdot \frac{1! \, 3!}{4!} = 4$, and the product is $\frac{32}{3} = \frac{4^4}{4!} = 10.666667$, the value of the cube. Our program finds the same two volumes from the vertices.
-:::
-
-In $\mathbb{R}^3$ the construction gives only the cube and the cross-polytope, up to linear maps, since $I \times (I \oplus I)$ is a prism over a square and $I \oplus (I \times I)$ is a double pyramid over a square. @fig:plbd-hanner shows the two.
-
-::: figure fig:plbd-hanner {fig=g26-plbd-hanner width=0.7}
-The two Hanner polytopes in space: the cube $I \times I \times I$ and the cross-polytope $I \oplus I \oplus I$. Each one is the polar of the other.
-:::
+In $\mathbb{R}^3$ the construction gives only the cube and the cross-polytope, up to linear maps. With $I = [-1, 1]$, the body $I \times (I \oplus I)$ is a prism over a square, and $I \oplus (I \times I)$ is a double pyramid over a square.
 
 ::: check chk:plbd-mahler
 

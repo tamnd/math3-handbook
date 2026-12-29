@@ -11,23 +11,25 @@ Let $K$ and $L$ be convex bodies with $0$ in their interiors. Show that $(\opera
 :::
 
 ::: exercise exr:plbd-ellipse-point {level=1}
-Let $E$ be the ellipse $x_1^2/a^2 + x_2^2/b^2 \le 1$. Use @ex:plbd-polar-disc to show that $\operatorname{vol}(E) \, \Phi_E(z) = \pi^2 (1 - z_1^2/a^2 - z_2^2/b^2)^{-3/2}$ for $z \in \operatorname{int} E$. For which $z$ is this product $2\pi^2$?
+Let $|c| < 1$, and let $D = B + c e_1$ be the disc with the centre $(c, 0)$ in the plane. Show that $D^\circ$ is the ellipse
+$$ (1 - c^2) \Big( y_1 + \frac{c}{1 - c^2} \Big)^2 + y_2^2 \le \frac{1}{1 - c^2} , $$
+with the area $\pi (1 - c^2)^{-3/2}$. Then let $E$ be the ellipse $x_1^2/a^2 + x_2^2/b^2 \le 1$, and show that $\operatorname{vol}(E) \, \Phi_E(z) = \pi^2 (1 - z_1^2/a^2 - z_2^2/b^2)^{-3/2}$ for $z \in \operatorname{int} E$.
 :::
 
 ::: exercise exr:plbd-rectangle {level=1}
-Let $R = [0, a] \times [0, b]$ and $z = (s, t) \in \operatorname{int} R$. Show that $\Phi_R(z) = ab/(2 s (a - s) t (b - t))$. Deduce that $s(R)$ is the centre and that $\mathcal{P}(R) = 8$, and compare with @eq:plbd-square.
+Let $R = [0, a] \times [0, b]$ and $z = (s, t) \in \operatorname{int} R$. Show that $\Phi_R(z) = ab/(2 s (a - s) t (b - t))$. Deduce that $s(R)$ is the centre and that $\mathcal{P}(R) = 8$.
 :::
 
 ::: exercise exr:plbd-translate {level=2}
 Let $K$ be a convex body with $0 \in \operatorname{int} K$, and let $z \in \operatorname{int} K$.
 
 1. Show that $\langle z, y \rangle < 1$ for $y \in K^\circ$, and that $F(y) = y/(1 - \langle z, y \rangle)$ maps $K^\circ$ one to one onto $(K - z)^\circ$.
-2. Show that $\Phi_K(z) = \int_{K^\circ} (1 - \langle z, y \rangle)^{-n-1} \, dy$. Check this for $K = [-1, 1]$.
+2. Show that $\Phi_K(z) = \int_{K^\circ} (1 - \langle z, y \rangle)^{-n-1} \, dy$.
 3. Deduce part 4 of @thm:plbd-santalo-point at $z = 0$.
 :::
 
 ::: exercise exr:plbd-quadrilateral {level=2 compute=true}
-Let $Q$ be the quadrilateral with the vertices $(0, 0)$, $(2, 0)$, $(2, 1)$, $(0, 2)$. Find the vertices of $(Q - z)^\circ$ for $z \in \operatorname{int} Q$. Then use `Santalo`, `PolarMoment` and `Product` of the Go package to find $s(Q)$ and $\mathcal{P}(Q)$, compare $s(Q)$ with the centroid of $Q$, and check one value by hand.
+Let $Q$ be the quadrilateral with the vertices $(0, 0)$, $(2, 0)$, $(2, 1)$, $(0, 2)$. Find the vertices of $(Q - z)^\circ$ for $z \in \operatorname{int} Q$. Then use `Santalo`, `PolarMoment` and `Product` of the Go package to find $s(Q)$ and $\mathcal{P}(Q)$, and compare $s(Q)$ with the centroid of $Q$.
 :::
 
 ::: exercise exr:plbd-gauge-integral {level=2}
@@ -41,7 +43,7 @@ Let $K \subseteq \mathbb{R}^k$ and $L \subseteq \mathbb{R}^l$ be convex bodies w
 ::: exercise exr:plbd-firey {level=2}
 Let $K$ and $L$ be convex bodies in $\mathbb{R}^n$ with $0$ in their interiors. Show that
 $$ \operatorname{vol}((K + L)^\circ)^{-1/n} \ge \operatorname{vol}(K^\circ)^{-1/n} + \operatorname{vol}(L^\circ)^{-1/n} . $$
-Use part 4 of @prop:plbd-radial and the inequality of Hölder with the exponents $(n + 1)/n$ and $n + 1$. Check the case $K = [-1, 2]$, $L = [-2, 1]$.
+Use part 4 of @prop:plbd-radial and the inequality of Hölder with the exponents $(n + 1)/n$ and $n + 1$.
 :::
 
 ::: exercise exr:plbd-interval {level=2 lean=true}
@@ -59,11 +61,10 @@ Let $n \ge 2$, let $K$ be a convex body with interior points and the diameter $D
 ::: exercise exr:plbd-lp-gamma {level=2}
 For $1 < p < \infty$ let $B_p^n$ be the set of the $x \in \mathbb{R}^n$ with $\sum_i |x_i|^p \le 1$, and let $1/p + 1/q = 1$. Show that $(B_p^n)^\circ = B_q^n$ and
 $$ \operatorname{vol}(B_p^n) = \Big( \frac{2 \Gamma(1/p)}{p} \Big)^n \frac{p}{n \, \Gamma(n/p)} . $$
-Check the value of $\mathcal{P}(B_4)$ in @ex:plbd-lp-balls.
 :::
 
 ::: exercise exr:plbd-john {level=2}
-Let $K = -K$ be a convex body in $\mathbb{R}^n$ with interior points. Use the John ellipsoid of Chapter 9 (@thm:jhne-ellipsoid, @eq:jhne-affine, @thm:jhne-bounds) to show that $\operatorname{vol}(K) \operatorname{vol}(K^\circ) \ge n^{-n/2} \kappa_n^2$. Compare with @thm:plbd-bourgain-milman for $n = 2$.
+Let $K = -K$ be a convex body in $\mathbb{R}^n$ with interior points. Use the John ellipsoid of Chapter 9 (@thm:jhne-ellipsoid, @eq:jhne-affine, @thm:jhne-bounds) to show that $\operatorname{vol}(K) \operatorname{vol}(K^\circ) \ge n^{-n/2} \kappa_n^2$.
 :::
 
 ::: exercise exr:plbd-hanner-counts {level=3}

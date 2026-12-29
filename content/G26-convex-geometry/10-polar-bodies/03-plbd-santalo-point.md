@@ -73,15 +73,7 @@ By part 5 of @thm:plbd-santalo-point, $s(TK) = T s(K)$ and $\mathcal{P}(TK) = \m
 
 ## Examples
 
-::: example ex:plbd-triangle (The Santaló point of a triangle)
-Let $T$ be the regular triangle with its centroid at $0$, and let $R$ be the rotation by $2\pi/3$. Then $RT = T$, so $R s(T) = s(RT) = s(T)$, and the only fixed point of $R$ is $0$. So $s(T) = 0$. Each triangle is an affine image of $T$, and affine maps send centroids to centroids. So the Santaló point of each triangle is its centroid, and its volume product is the value $6.75$ of $P_3$ in @eq:plbd-polygons. @fig:plbd-santalo shows the level lines of $\Phi_T$. They are closed convex curves around the centroid, and they crowd together near the edges.
-:::
-
-::: figure fig:plbd-santalo {fig=g26-plbd-santalo width=0.6}
-Level lines of $\Phi_T(z) = \operatorname{vol}((T - z)^\circ)$ for the triangle $T$ with the vertices $(0, 0)$, $(1, 0)$ and $(0, 1)$. The least value $13.5$ is at the centroid $(\frac13, \frac13)$, which is marked by a dot.
-:::
-
-The same argument with the permutations of the vertices shows that the Santaló point of a simplex in $\mathbb{R}^n$ is its centroid. For a body with less symmetry the Santaló point and the centroid differ.
+Symmetry can fix the Santaló point. If an invertible affine map $A$ satisfies $AK = K$, then part 5 of @thm:plbd-santalo-point gives $A s(K) = s(AK) = s(K)$. Let $S$ be a simplex in $\mathbb{R}^n$. Each permutation of its vertices extends to an invertible affine map $A$ with $AS = S$, and $A$ permutes the barycentric coordinates of each point. The only point that all these maps fix has equal barycentric coordinates, so it is the centroid. Thus the Santaló point of a simplex is its centroid. For a body with less symmetry the Santaló point and the centroid differ.
 
 ::: example ex:plbd-half-disc (The half-disc)
 Let $H = \{ x \in B : x_2 \ge 0 \}$ in the plane. The reflection $x_1 \mapsto -x_1$ keeps $H$, so as above $s(H) = (0, t)$ for some $t \in (0, 1)$. For $u = (\cos \theta, \sin \theta)$ we have $h_H(u) = 1$ for $0 \le \theta \le \pi$ and $h_H(u) = |\cos \theta|$ for $\pi < \theta < 2\pi$. By part 1 of @thm:plbd-santalo-point, $t$ is the zero of
