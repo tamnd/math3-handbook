@@ -50,7 +50,7 @@ Cho $n \ge -2$, $A, B, C : \mathcal{U}_i$, $f : A \to B$ và $g : B \to C$.
 :::
 
 ::: exercise exr:trnc-base-point {level=2}
-Cho $\hat b : \mathbf{1} \to S^1$ là ánh xạ có giá trị $\mathrm{base}$. Chứng minh rằng $\lVert \hat b \rVert_0$ là một tương đương, và $\hat b$ không phải là $0$-liên thông. Từ đó suy ra rằng đảo của phần 1 của @exr:trnc-connected-compose không đúng: một hợp thành $g \circ f$ và $g$ có thể là $0$-liên thông trong khi $f$ thì không.
+Cho $\hat b : \mathbf{1} \to S^1$ là ánh xạ có giá trị $\mathrm{base}$. Chứng minh rằng $\lVert \hat b \rVert_0$ là một tương đương, và $\hat b$ không phải là $0$-liên thông. Từ đó suy ra rằng chiều ngược lại của phần 1 của @exr:trnc-connected-compose không đúng: một hợp thành $g \circ f$ và $g$ có thể là $0$-liên thông trong khi $f$ thì không.
 :::
 
 ::: exercise exr:trnc-suspension-prop {level=2}
@@ -79,7 +79,7 @@ $$ \begin{aligned} Z_0(a, b) &:= (a = b), \\ Z_{k+1}(a, b) &:= \textstyle\sum_{c
 :::
 
 ::: exercise exr:trnc-image-count {level=2 compute=true}
-Đếm các ánh xạ $\mathrm{Fin}(3) \to \mathrm{Fin}(4)$ có ảnh gồm đúng $1$, $2$ và $3$ điểm. Hãy chứng minh các số đếm bằng tay. Sau đó kiểm tra chúng bằng chương trình trong examples/F11/truncation, cùng với sự kiện rằng ảnh của mỗi ánh xạ là tập con nhỏ nhất mà ánh xạ được phân tích qua. Phép kiểm tra này chỉ bao gồm các ánh xạ giữa các tập hữu hạn, và nó không chứng minh định lý nào về các kiểu không phải là tập hợp.
+Đếm các ánh xạ $\mathrm{Fin}(3) \to \mathrm{Fin}(4)$ có ảnh gồm đúng $1$, $2$ và $3$ điểm. Hãy chứng minh các số đếm bằng tay. Sau đó kiểm tra chúng bằng chương trình trong examples/F11/truncation, cùng với sự kiện rằng ảnh của mỗi ánh xạ là tập con nhỏ nhất mà ánh xạ được phân tích qua. Phép kiểm tra này chỉ xét các ánh xạ giữa các tập hữu hạn, và nó không chứng minh định lý nào về các kiểu không phải là tập hợp.
 :::
 
 ::: exercise exr:trnc-lean-range {level=2 lean=true}

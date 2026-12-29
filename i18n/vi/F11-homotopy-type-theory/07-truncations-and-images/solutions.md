@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:trnc-paths
 1. Nó nói rằng $(\lvert 2 \rvert_0 = \lvert 3 \rvert_0) \simeq \lVert 2 = 3 \rVert_{-1}$. Kiểu $2 = 3$ có một ánh xạ tới $\mathbf{0}$ theo @prop:pths-nat-codes, và @cor:trnc-recursion mở rộng ánh xạ này tới $\lVert 2 = 3 \rVert$. Vậy $\lvert 2 \rvert_0 \ne \lvert 3 \rvert_0$.
-2. Quy tắc quy nạp của $T = \lVert A \rVert_{n+1}$ chỉ nhận các họ $(n+1)$-kiểu. Họ hằng phải là một $(n+1)$-kiểu. Vũ trụ $\mathcal{U}_i$ không phải là $(n+1)$-kiểu, nhưng $\mathcal{U}_i^{\le n}$ thì phải, theo @thm:ntyp-type-of-types.
+2. Quy tắc quy nạp của $T = \lVert A \rVert_{n+1}$ chỉ nhận các họ $(n+1)$-kiểu. Họ hằng phải là một $(n+1)$-kiểu. Vũ trụ $\mathcal{U}_i$ không phải là $(n+1)$-kiểu, nhưng $\mathcal{U}_i^{\le n}$ là một $(n+1)$-kiểu, theo @thm:ntyp-type-of-types.
 3. Nó nói rằng $\Omega(\lVert A \rVert_0, \lvert a \rvert_0) \simeq \lVert \Omega(A, a) \rVert_{-1}$. Vế phải là một mệnh đề có phần tử $\lvert \mathrm{refl}_a \rvert$, nên nó co rút được. Điều này khớp: không gian vòng của một tập hợp co rút được.
 :::
 
@@ -79,7 +79,7 @@ Theo @thm:pths-coproduct, dùng nhiều lần, một kiểu đường giữa hai
 2. Ánh xạ $g$ thì không. Cho $(a, p) : \mathrm{fib}_g(2)$. Khi xét từng trường hợp của $a$, $p$ trở thành một đường $0 = 2$ hoặc $1 = 2$ trong $\mathrm{Fin}(3)$, và mỗi kiểu đó có một ánh xạ tới $\mathbf{0}$. Vậy có một ánh xạ $\mathrm{fib}_g(2) \to \mathbf{0}$, và @cor:trnc-recursion mở rộng nó thành $\lVert \mathrm{fib}_g(2) \rVert \to \mathbf{0}$. Một phần tử của $\prod_b \lVert \mathrm{fib}_g(b) \rVert$ sẽ cho một phần tử của $\mathbf{0}$ tại $b = 2$.
 3. So sánh. Sai khác các đường, $\mathrm{fib}_f(0)$ có một phần tử $(0, \mathrm{refl})$ và $\mathrm{fib}_f(2)$ có một phần tử $(2, \mathrm{refl})$. Thớ $\mathrm{fib}_f(1)$ có hai phần tử, $(1, \mathrm{refl})$ và $(3, \mathrm{refl})$, và chúng khác nhau, vì nếu không thì $\mathrm{ap}_{\mathrm{pr}_1}$ sẽ cho $1 = 3$. Một lát cắt $s$ của $\mathrm{fib}_f$ được xác định, sai khác các đường, bởi $s(0)$, $s(1)$ và $s(2)$, nhờ xét từng trường hợp trên $\mathrm{Fin}(3)$ và tính ngoại diên của hàm. Vậy $\prod_b \mathrm{fib}_f(b)$ có hai phần tử: hai lát cắt của $f$. Kiểu $\prod_b \lVert \mathrm{fib}_f(b) \rVert$ là một mệnh đề theo phần 4 của @thm:ntyp-closure, nên nó có một phần tử, sai khác các đường.
 
-Phép chặt cụt quên mất một lát cắt chọn điểm nào trong hai điểm $1$ và $3$ trên $1$. Một toàn ánh nói rằng mỗi thớ có phần tử theo nghĩa tồn tại thuần túy, và nó không chọn lát cắt nào.
+Phép chặt cụt không giữ lại việc một lát cắt chọn điểm nào trong hai điểm $1$ và $3$ trên $1$. Một toàn ánh nói rằng mỗi thớ có phần tử theo nghĩa tồn tại thuần túy, và nó không chọn lát cắt nào.
 :::
 
 ::: solution exr:trnc-join-examples
@@ -145,7 +145,7 @@ Kiểu $\lVert \mathbf{1} \rVert_0$ co rút được theo @cor:trnc-of-ntype, v�
 
 Theo @prop:trnc-point-connected với $n := 1$, $S^1$ là $1$-liên thông khi và chỉ khi $\hat b$ là $0$-liên thông. Theo @ex:trnc-circle-truncations, $S^1$ không phải là $1$-liên thông. Vậy $\hat b$ không phải là $0$-liên thông. Bước này dùng các tiên đề đơn trị cho $\mathcal{U}_0$ và $\mathcal{U}_1$.
 
-Với khẳng định cuối, cho $g : S^1 \to \mathbf{1}$. Nó là $0$-liên thông, vì $S^1$ là $0$-liên thông, theo trường hợp thấp 3 sau @def:trnc-connected. Hợp thành $g \circ \hat b : \mathbf{1} \to \mathbf{1}$ có các thớ co rút được, nên nó là $n$-liên thông với mỗi $n$. Nhưng $\hat b$ không phải là $0$-liên thông. Vậy $g \circ \hat b$ và $g$ là $0$-liên thông trong khi $\hat b$ thì không. Ngoài ra, một ánh xạ là một tương đương trên $\lVert \cdot \rVert_0$ không nhất thiết là $0$-liên thông.
+Với khẳng định cuối, cho $g : S^1 \to \mathbf{1}$. Nó là $0$-liên thông, vì $S^1$ là $0$-liên thông, theo trường hợp thấp số 3 sau @def:trnc-connected. Hợp thành $g \circ \hat b : \mathbf{1} \to \mathbf{1}$ có các thớ co rút được, nên nó là $n$-liên thông với mỗi $n$. Nhưng $\hat b$ không phải là $0$-liên thông. Vậy $g \circ \hat b$ và $g$ là $0$-liên thông trong khi $\hat b$ thì không. Ngoài ra, một ánh xạ là một tương đương trên $\lVert \cdot \rVert_0$ không nhất thiết là $0$-liên thông.
 :::
 
 ::: solution exr:trnc-suspension-prop
@@ -171,7 +171,7 @@ Giả sử có $\mathrm{AC}_{i, i}$, và cho $P : \mathcal{U}_i$ là một mện
 4. Phép chọn. $\mathrm{AC}_{i, i}$ cho một phần tử của $\lVert \prod_x \mathrm{fib}_f(x) \rVert$. Theo bước 1 và @cor:trnc-recursion, ta có thể giả sử có một lát cắt $s : \prod_x \mathrm{fib}_f(x)$. Viết $s(x) \equiv (g(x), w(x))$ với $w(x) : f(g(x)) = x$.
 5. Các trường hợp. Kiểu $\mathbf{2}$ có đẳng thức quyết định được, theo @lem:ntyp-decidable-closure. Vậy ta có một phần tử của $(g(\mathrm{N}) = g(\mathrm{S})) + \neg(g(\mathrm{N}) = g(\mathrm{S}))$. Trong trường hợp thứ nhất, cho $e : g(\mathrm{N}) = g(\mathrm{S})$. Khi đó $w(\mathrm{N})^{-1} \bullet \mathrm{ap}_f(e) \bullet w(\mathrm{S})$ là một đường $\mathrm{N} = \mathrm{S}$, và @exr:trnc-suspension-prop biến nó thành một phần tử của $P$. Trong trường hợp thứ hai, cho $m : \neg(g(\mathrm{N}) = g(\mathrm{S}))$. Với $p : P$, ta có $\mathrm{ap}_g(\mathrm{merid}(p)) : g(\mathrm{N}) = g(\mathrm{S})$, nên $m(\mathrm{ap}_g(\mathrm{merid}(p))) : \mathbf{0}$. Điều này cho $\neg P$.
 
-Chứng minh dùng tiên đề đơn trị cho $\mathcal{U}_i$, thông qua @exr:trnc-suspension-prop, và dùng tính ngoại diên của hàm. Tập hợp $\Sigma P$ giữ vai trò của thương của $\mathbf{2}$ đồng nhất $0_{\mathbf{2}}$ và $1_{\mathbf{2}}$ khi và chỉ khi $P$ đúng. F7 chứng minh cũng phép kéo theo đó trong lý thuyết kiểu của Lean (@thm:lkern-diaconescu). Ở đó phép chọn là tiên đề `Classical.choice`, lấy một phần tử của mỗi kiểu không rỗng, và chứng minh dùng các vị từ trên `Prop` thay cho $\Sigma P$.
+Chứng minh dùng tiên đề đơn trị cho $\mathcal{U}_i$, thông qua @exr:trnc-suspension-prop, và dùng tính ngoại diên của hàm. Tập hợp $\Sigma P$ giữ vai trò của thương của $\mathbf{2}$ trong đó $0_{\mathbf{2}}$ và $1_{\mathbf{2}}$ được đồng nhất khi và chỉ khi $P$ đúng. F7 chứng minh cũng phép kéo theo đó trong lý thuyết kiểu của Lean (@thm:lkern-diaconescu). Ở đó phép chọn là tiên đề `Classical.choice`, lấy một phần tử của mỗi kiểu không rỗng, và chứng minh dùng các vị từ trên `Prop` thay cho $\Sigma P$.
 :::
 
 ::: solution exr:trnc-weakly-constant
@@ -288,7 +288,7 @@ func LeastSubset(f []int, k int) bool {
 }
 ```
 
-Phép kiểm tra bao gồm các ánh xạ giữa các tập hữu hạn. Ở đây mỗi $\lVert \mathrm{fib}_f(b) \rVert$ co rút được hoặc rỗng, như trong @ex:trnc-image-fin, nên $\mathrm{im}(f)$ là một tập con theo nghĩa thông thường. Chương trình không kiểm tra điều gì về các kiểu có các đường không tầm thường.
+Phép kiểm tra xét các ánh xạ giữa các tập hữu hạn. Ở đây mỗi $\lVert \mathrm{fib}_f(b) \rVert$ co rút được hoặc rỗng, như trong @ex:trnc-image-fin, nên $\mathrm{im}(f)$ là một tập con theo nghĩa thông thường. Chương trình không kiểm tra điều gì về các kiểu có các đường không tầm thường.
 :::
 
 ::: solution exr:trnc-lean-range

@@ -21,7 +21,7 @@ Cho $A, B : \mathcal{U}_i$.
 
 Chứng minh dùng một sự kiện về các hình vuông gồm các ánh xạ. Cho $u : X \to Y$ và $v : X' \to Y'$, cho $\alpha : X \to X'$ và $\beta : Y \to Y'$ là các tương đương, và cho $H : \prod_{x} \beta(u(x)) = v(\alpha(x))$. Khi đó với mỗi $y : Y$,
 $$ \mathrm{fib}_u(y) \simeq \sum_{x : X} \beta(u(x)) = \beta(y) \simeq \sum_{x : X} v(\alpha(x)) = \beta(y) \simeq \mathrm{fib}_v(\beta(y)). $$
-Bước thứ nhất là @thm:eqvt-ap-equivalence cùng với phần 1 của @thm:eqvt-total. Bước thứ hai là phép nối với $H(x)^{-1}$, một tương đương có nghịch đảo là phép nối với $H(x)$, cũng cùng với @thm:eqvt-total. Bước thứ ba là phần 1 của @prop:eqvt-type-formers, với dữ liệu nửa liên hợp cho $\alpha$ từ @thm:eqvt-adjointify. Mỗi $y' : Y'$ có một đường $\beta(\beta^{-1}(y')) = y'$, và phép vận chuyển dọc theo đường này là một tương đương giữa các thớ. Vậy mỗi thớ của $v$ tương đương với một thớ của $u$, và $u$ và $v$ chặt cụt ở cùng các bậc, theo phần 2 của @thm:ntyp-closure.
+Bước thứ nhất là @thm:eqvt-ap-equivalence cùng với phần 1 của @thm:eqvt-total. Bước thứ hai là phép nối với $H(x)^{-1}$, một tương đương có nghịch đảo là phép nối với $H(x)$, và lại dùng @thm:eqvt-total. Bước thứ ba là phần 1 của @prop:eqvt-type-formers, với dữ liệu nửa liên hợp cho $\alpha$ từ @thm:eqvt-adjointify. Mỗi $y' : Y'$ có một đường $\beta(\beta^{-1}(y')) = y'$, và phép vận chuyển dọc theo đường này là một tương đương giữa các thớ. Vậy mỗi thớ của $v$ tương đương với một thớ của $u$, và $u$ và $v$ chặt cụt ở cùng các bậc, theo phần 2 của @thm:ntyp-closure.
 
 ::: proof
 Phần 1. Cố định $n$ và $f$. Ta chứng minh khẳng định cho mọi họ các $k$-kiểu trên $B$ trong $\mathcal{U}_j$, bằng quy nạp theo $\ell \ge -2$, trong đó $k = \ell + n + 2$.
@@ -45,7 +45,7 @@ Phần 2. Cho $\hat b_0 : \mathbf{1} \to B$ có giá trị $b_0$. Nó là $(n-1)
 Cho $n, m \ge -2$, và cho $A, B : \mathcal{U}_i$ với $A$ là $n$-liên thông và $B$ là $m$-liên thông. Khi đó $A * B$ là $(n + m + 2)$-liên thông. Chứng minh dùng tính ngoại diên của hàm cho $\mathcal{U}_i$.
 :::
 
-Ta dùng nửa đảo của @cor:trnc-connected-constant. Vậy ta chỉ ra rằng $\mathrm{const} : Y \to (A * B \to Y)$ là một tương đương với mỗi $(n+m+2)$-kiểu $Y : \mathcal{U}_i$. Một ánh xạ đi ra từ $A * B$ là một cặp ánh xạ $h$ và $k$ kèm các đường $h(a) = k(b)$. Trước hết ta cố định $k$. Với mỗi $a$, dữ liệu còn lại tạo thành một thớ của $Y \to (B \to Y)$, là một $n$-kiểu theo @lem:trnc-precompose, và khi đó tính liên thông của $A$ loại bỏ sự phụ thuộc vào $a$.
+Ta dùng chiều ngược lại của @cor:trnc-connected-constant. Vậy ta chỉ ra rằng $\mathrm{const} : Y \to (A * B \to Y)$ là một tương đương với mỗi $(n+m+2)$-kiểu $Y : \mathcal{U}_i$. Một ánh xạ đi ra từ $A * B$ là một cặp ánh xạ $h$ và $k$ kèm các đường $h(a) = k(b)$. Trước hết ta cố định $k$. Với mỗi $a$, dữ liệu còn lại tạo thành một thớ của $Y \to (B \to Y)$, là một $n$-kiểu theo @lem:trnc-precompose, và khi đó tính liên thông của $A$ loại bỏ sự phụ thuộc vào $a$.
 
 ::: proof
 Đặt $K := n + m + 2$, cố định một $K$-kiểu $Y : \mathcal{U}_i$, và cho $c_B : Y \to (B \to Y)$, $c_B(y) := \lambda b.\, y$.

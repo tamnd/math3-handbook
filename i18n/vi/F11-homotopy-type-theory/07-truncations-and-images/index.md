@@ -22,7 +22,7 @@ Học xong chương này, bạn có thể:
 - chứng minh rằng một kiểu hay một ánh xạ là $n$-liên thông nhờ nguyên lý quy nạp cho các ánh xạ liên thông;
 - phân tích một ánh xạ qua $n$-ảnh của nó, và chứng minh rằng kiểu của các phân tích như thế là co rút được;
 - dựng thương tập hợp của một kiểu theo một quan hệ, và chứng minh rằng các kiểu đường của nó chính là quan hệ đó khi quan hệ là một quan hệ tương đương;
-- đưa ra cận cho tính liên thông của các phép nối, các phép treo và các mặt cầu.
+- đưa ra cận cho độ liên thông của các phép nối, các phép treo và các mặt cầu.
 
 ## Kiến thức cần có
 

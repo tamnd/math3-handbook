@@ -49,7 +49,7 @@ Các mã trên một phép chặt cụt. Đường nằm ngang ở đáy là $T 
 
 ## Các vòng trong một phép chặt cụt
 
-Định lý có một dạng cho các không gian vòng lặp nhiều lần. Với một kiểu có điểm gốc $(X, x)$ và $n \ge -2$, ta xem $\lVert X \rVert_n$ có điểm gốc là $\lvert x \rvert_n$. Ở đây $k$ là một hằng số cố định, giống như bậc $n + k$. Theo @def:pths-loops, $\Omega^{k+1}(X, x) \equiv \Omega^k(\Omega(X, x))$. Mở định nghĩa này $k$ lần, ta được $\Omega^{k+1}(X, x) \equiv \Omega(\Omega^k(X, x))$. Vậy @cor:trnc-loops là một lược đồ theo $n$ và $k$. Ta cũng cần các không gian vòng của các tương đương.
+Định lý có một dạng cho các không gian vòng bậc cao. Với một kiểu có điểm gốc $(X, x)$ và $n \ge -2$, ta xem $\lVert X \rVert_n$ có điểm gốc là $\lvert x \rvert_n$. Ở đây $k$ là một số hạng số cố định, giống như bậc $n + k$. Theo @def:pths-loops, $\Omega^{k+1}(X, x) \equiv \Omega^k(\Omega(X, x))$. Mở định nghĩa này $k$ lần, ta được $\Omega^{k+1}(X, x) \equiv \Omega(\Omega^k(X, x))$. Vậy @cor:trnc-loops là một lược đồ theo $n$ và $k$. Ta cũng cần các không gian vòng của các tương đương.
 
 Cho $(f, f_0) : (X, x) \to (Y, y)$ là một ánh xạ bảo toàn điểm gốc với $f$ là một tương đương. Khi đó $\Omega(f)$ là một tương đương. Thật vậy, $\mathrm{ap}_f$ là một tương đương theo @thm:eqvt-ap-equivalence. Các ánh xạ $q \mapsto f_0^{-1} \bullet q$ và $q \mapsto q \bullet f_0$ là các tương đương, có nghịch đảo là $q \mapsto f_0 \bullet q$ và $q \mapsto q \bullet f_0^{-1}$ theo @thm:idty-groupoid. Vậy hợp thành $\Omega(f)$ của chúng là một tương đương theo @prop:eqvt-two-of-three. Ngoài ra, $\Omega(f)(p \bullet q) = \Omega(f)(p) \bullet \Omega(f)(q)$, theo phần 1 của @prop:pths-ap-laws và phép giản ước $f_0 \bullet f_0^{-1} = \mathrm{refl}$.
 

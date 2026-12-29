@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Phép chặt cụt mệnh đề biến một kiểu thành một mệnh đề. Phép $n$-chặt cụt biến một kiểu thành một $n$-kiểu, và nó giữ lại nhiều nhất những gì một $n$-kiểu có thể chứa được của kiểu đó. Mục này phát biểu các quy tắc của phép này, chứng minh tính chất phổ dụng của nó, và tính phép chặt cụt của các ánh xạ, của các kiểu $\Sigma$ và của các tổng.
+Phép chặt cụt mệnh đề biến một kiểu thành một mệnh đề. Phép $n$-chặt cụt biến một kiểu thành một $n$-kiểu, và nó giữ lại càng nhiều thông tin của kiểu đó càng tốt, trong mức mà một $n$-kiểu có thể chứa. Mục này phát biểu các quy tắc của phép này, chứng minh tính chất phổ dụng của nó, và tính phép chặt cụt của các ánh xạ, của các kiểu $\Sigma$ và của các tổng.
 
 ## Các quy tắc
 
@@ -21,7 +21,7 @@ Cho $A : \mathcal{U}_i$ và cho $n \ge -1$ là một bậc. **Phép n-chặt c�
 Với $n = -2$, ta định nghĩa $\lVert A \rVert_{-2} := \mathbf{1}$ và $\lvert a \rvert_{-2} := \star$.
 :::
 
-Tại $n = -1$, các quy tắc này cho các quy tắc của @def:trnc-propositional, với $\lVert A \rVert := \lVert A \rVert_{-1}$ và $\tau_A(u, v) := \mathrm{pr}_1(\tau^{-1}_A(u, v))$. Bậc $n$ là một hằng số cố định trong các quy tắc. Vậy các quy tắc tạo thành một lược đồ: một bản sao cho mỗi bậc $n \ge -1$ và mỗi vũ trụ $\mathcal{U}_i$. Một kết quả “với mọi $n \ge -2$” về $\lVert A \rVert_n$ cũng là một lược đồ theo cách đó, mỗi $n$ một kết quả. Mỗi chứng minh dưới đây nói rõ nó bắt đầu từ $n = -2$ hay từ $n = -1$.
+Tại $n = -1$, các quy tắc này cho các quy tắc của @def:trnc-propositional, với $\lVert A \rVert := \lVert A \rVert_{-1}$ và $\tau_A(u, v) := \mathrm{pr}_1(\tau^{-1}_A(u, v))$. Bậc $n$ là một số hạng số cố định trong các quy tắc. Vậy các quy tắc tạo thành một lược đồ: một bản sao cho mỗi bậc $n \ge -1$ và mỗi vũ trụ $\mathcal{U}_i$. Một kết quả “với mọi $n \ge -2$” về $\lVert A \rVert_n$ cũng là một lược đồ theo cách đó, mỗi $n$ một kết quả. Mỗi chứng minh dưới đây nói rõ nó bắt đầu từ $n = -2$ hay từ $n = -1$.
 
 Trường hợp $n = -2$ là một định nghĩa, không phải một quy tắc. Nó khớp với khuôn mẫu chung: $\mathbf{1}$ là một $(-2)$-kiểu, và một họ các $(-2)$-kiểu trên $\mathbf{1}$ có đúng một lát cắt, sai khác một đường. Như với $n = -1$, ta dẫn các phép dựng $\lVert A \rVert_n$ từ các quy tắc khác mà không chứng minh [@hottbook2013, Section 7.3], [@rijke2017].
 
