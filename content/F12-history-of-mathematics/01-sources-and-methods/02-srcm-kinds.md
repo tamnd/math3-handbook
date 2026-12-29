@@ -23,7 +23,7 @@ The primary sources of this volume come in six kinds. Each kind can show some th
 | a printed first edition | Cardano's Ars Magna of 1545 | the text that readers had from that year on | the drafts and the letters behind it |
 | a letter | Galois to Auguste Chevalier, on the day before his death | what the writer knew and wanted on that day | whether the writer's claims are proved |
 
-The examples come from the sources of this chapter. The Bakhshali manuscript has 70 folios of birch bark and was found in 1881 at Bakhshālī [@chivall2024, p. 1]. The Bodleian manuscript of the Elements of 888 has many scholia [@heath1908, vol. I, p. 47]. Cardano's book appeared at Nuremberg in 1545 [@cardano1545]. The letter of Galois was printed in September 1832, and Liouville reprinted it in 1846 [@galois1846, p. 383].
+The examples come from the sources of this chapter. The Bakhshali manuscript has 70 folios of birch bark and was found in 1881 at Bakhshālī [@chivall2024, p. 1]. The Bodleian manuscript of the Elements of 888 has many scholia [@heath1908, vol. I, p. 47]. Cardano's book appeared at Nuremberg in 1545 [@cardano1545, fol. 81]. The letter of Galois was printed in September 1832, and Liouville reprinted it in 1846 [@galois1846, p. 383].
 
 ## The age of the copy and the age of the text
 
