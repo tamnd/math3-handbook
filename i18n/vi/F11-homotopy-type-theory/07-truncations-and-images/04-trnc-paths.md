@@ -1,7 +1,7 @@
 ---
 title: "Các đường trong một phép chặt cụt"
 source: content/F11-homotopy-type-theory/07-truncations-and-images/04-trnc-paths.md
-source_hash: "48f37455"
+source_hash: "1c7e28e6"
 translator: agent
 reviewed_by: ""
 ---

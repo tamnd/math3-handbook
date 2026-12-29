@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F11-homotopy-type-theory/07-truncations-and-images/solutions.md
-source_hash: "6f811766"
+source_hash: "dded8979"
 translator: agent
 reviewed_by: ""
 ---
@@ -202,7 +202,7 @@ Mỗi $\tilde R(a, b)$ là một mệnh đề nhờ $\tau$. Vì $\tilde R$ và c
 
 1. Tính phản xạ: $\lvert (0, \mathrm{refl}_a) \rvert$.
 2. Tính bắc cầu. Một ánh xạ $Z_k(a, b) \times Z_l(b, c) \to Z_{k + l}(a, c)$ có được bằng quy nạp theo $l$. Với $l = 0$, vận chuyển dọc theo đường $b = c$. Với $l + 1$, phần tử là $(c', z, w)$ với $z : Z_l(b, c')$ và $w$ là một bước từ $c'$ tới $c$. Giả thiết quy nạp áp dụng cho $z$ cho $Z_{k + l}(a, c')$, và $w$ kéo dài nó thành $Z_{k + l + 1}(a, c)$.
-3. Tính đối xứng. Một ánh xạ $Z_k(a, b) \to Z_k(b, a)$ có được bằng quy nạp theo $k$. Với $k = 0$, lấy nghịch đảo của đường. Với $k + 1$, phần tử là $(c, z, w)$. Bước $w$, sau khi đổi chỗ hai vế của nó, nằm trong $Z_1(b, c)$. Giả thiết quy nạp cho $Z_k(c, a)$, và tính bắc cầu cho $Z_{1 + k}(b, a)$.
+3. Tính đối xứng. Một ánh xạ $Z_k(a, b) \to Z_k(b, a)$ có được bằng quy nạp theo $k$. Với $k = 0$, lấy nghịch đảo của đường. Với $k + 1$, phần tử là $(c, z, w)$. Bước $w$, sau khi đổi chỗ hai vế của nó, nằm trong $Z_1(b, c)$. Giả thiết quy nạp cho $Z_k(c, a)$, và tính bắc cầu cho $Z_{1 + k}(b, a)$. Đường $1 + k = k + 1$ chuyển nó thành một phần tử của $Z_{k + 1}(b, a)$.
 
 Bây giờ xét hai thương. Ánh xạ $\alpha$ có được từ phần 2 của @prop:trnc-quotient-induction áp dụng cho $a \mapsto [a]_{\tilde R}$. Ánh xạ này tôn trọng $R$, vì $r : R(a, b)$ cho $\lvert (1, (a, \mathrm{refl}_a, \mathrm{inl}(r))) \rvert : \tilde R(a, b)$, và $q$ cho $[a]_{\tilde R} = [b]_{\tilde R}$. Ánh xạ $\beta$ có được từ $a \mapsto [a]_R$. Ánh xạ này tôn trọng $\tilde R$: từ $Z_k(a, b)$, quy nạp theo $k$ cho $[a]_R = [b]_R$. Với $k = 0$, lấy $\mathrm{ap}$ của đường. Với $k + 1$, nối đường $[a]_R = [c]_R$ từ giả thiết quy nạp với $q(c, b, r)$ hoặc với $q(b, c, r)^{-1}$.
 
