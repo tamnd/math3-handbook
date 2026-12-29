@@ -15234,3 +15234,33 @@
   home: G26/06-mixed-volumes/09-mixv-smooth
   prerequisites: [determinant, mixed-volume]
   mathlib: none
+- id: alexandrov-fenchel-inequality
+  term:
+    en: Alexandrov-Fenchel inequality
+    vi: bất đẳng thức Alexandrov-Fenchel
+  forms:
+    en: [Alexandrov-Fenchel inequalities]
+    vi: [các bất đẳng thức Alexandrov-Fenchel]
+  home: G26/07-alexandrov-fenchel/01-alfe-opening
+  prerequisites: [mixed-volume, minkowski-first-inequality]
+  mathlib: none
+- id: hyperbolic-quadratic-form
+  term:
+    en: quadratic form with one positive direction
+    vi: dạng toàn phương có một hướng dương
+  forms:
+    en: [quadratic forms with one positive direction, form with one positive direction, forms with one positive direction]
+    vi: [các dạng toàn phương có một hướng dương]
+  home: G26/07-alexandrov-fenchel/02-alfe-forms
+  prerequisites: [bilinear-form, quadratic-form, eigenvalue]
+  mathlib: none
+- id: log-concave-sequence
+  term:
+    en: log-concave sequence
+    vi: dãy lõm loga
+  forms:
+    en: [log-concave sequences]
+    vi: [các dãy lõm loga]
+  home: G26/07-alexandrov-fenchel/05-alfe-general
+  prerequisites: [sequence, logarithm]
+  mathlib: none

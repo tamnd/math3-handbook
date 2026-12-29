@@ -9,4 +9,4 @@ year: 1933
 pages: 441-464
 doi: 10.1017/s0305004100011464
 open: false
-note: Proves, as Theorem 17.3, that each finite distributive lattice is the lattice of the down-sets of its join-irreducible elements. Stanley's notes to Chapter 3 of Enumerative Combinatorics give the theorem this source.
+note: Not opened. Stone cites its Theorem 25.2 for the representation of each distributive lattice by sets, and its Theorem 21.1 for his first proof of the prime ideal theorem (Stone 1938, footnotes 4 and 8).
