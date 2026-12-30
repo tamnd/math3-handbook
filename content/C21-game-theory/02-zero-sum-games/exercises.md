@@ -64,7 +64,7 @@ Find the value and optimal laws of the game on the square with $u(x, y) = |x - y
 Play the game of @prop:zsum-wald on $\{ 1, \dots, n \}$. Show that it has a saddle point in pure strategies and the value $0$. Then write the integer $i$ as the point $1 - 1/i$ of $[0, 1]$. Why does @prop:zsum-wald not contradict @thm:zsum-square-minimax?
 :::
 
-::: exercise exr:zsum-continuity {level=3}
+::: exercise exr:zsum-continuity {level=2}
 Show with @prop:zsum-value-lipschitz that $\mathrm{val}$ is continuous on the $m \times n$ matrices. Then let $A_\varepsilon = \begin{pmatrix} \varepsilon & 0 \\ 0 & 0 \end{pmatrix}$. Find $X^*(A_\varepsilon)$ for $\varepsilon > 0$ and $\varepsilon < 0$, and show that $X^*$ does not depend continuously on the matrix.
 :::
 
