@@ -85,7 +85,7 @@ We call $q^*$ the **optimal importance density**. For $f \ge 0$ every term $w(X_
 
 ## The tail at 5 again
 
-For $p = \mathbb{P}(Z > 5)$, $f = \mathbf{1}_{(5, \infty)}$, and $q^*$ is the normal density conditioned on the tail, $\varphi(x)\mathbf{1}\{x > 5\}/p$. Its mean is $\varphi(5)/p = 5.186504$. So $q^*$ sits just above 5, and its density falls by the factor $e^{-5t - t^2/2}$ at the distance $t$ above 5. The normal proposal $\mathcal{N}(\mu, 1)$ wastes the draws below 5. The best shift is $\mu = 5.097184$ (@exr:imps-best-shift), and its variance of one term over $p^2$ is $5.6455$, little better than $5.6773$ at $\mu = 5$.
+For $p = \mathbb{P}(Z > 5)$, $f = \mathbf{1}_{(5, \infty)}$, and $q^*$ is the normal density conditioned on the tail, $\varphi(x)\mathbf{1}\{x > 5\}/p$. Its mean is $\varphi(5)/p = 5.186504$. So $q^*$ sits a little above 5, and its density falls by the factor $e^{-5t - t^2/2}$ at the distance $t$ above 5. The normal proposal $\mathcal{N}(\mu, 1)$ wastes the draws below 5. The best shift is $\mu = 5.097184$ (@exr:imps-best-shift), and its variance of one term over $p^2$ is $5.6455$, little better than $5.6773$ at $\mu = 5$.
 
 An exponential proposal on $(5, \infty)$ is closer to $q^*$. Let $q_\kappa(x) = \kappa e^{-\kappa(x - 5)}$ for $x > 5$, with a rate $\kappa > 0$. Every draw lands in the tail, and the second moment of one term is
 
