@@ -51,7 +51,7 @@ Cận dưới trên $[T_0, 1]$. Với $T_0 \le T \le 1$, ma trận $W_T - W_{T_0
 Vậy $c_1 = \gamma \sigma^2 T_0^{2k+1} / 4$ dùng được trên toàn bộ $(0, 1]$. Cho $c_2$ là hằng số của cận trên. Tại $T = 1$ cả hai cận đều đúng, nên $c_1 \le \lambda_{\min}(W_1) \le c_2$.
 :::
 
-Với bộ tích phân kép, $\operatorname{rank} B = 1$ và $\operatorname{rank} [B, AB] = 2$, nên $k = 1$ và số mũ là $3$, như ta đã tính. Với ba bộ tích phân nối tiếp nhau, số mũ là $5$. Tốc độ tăng $T^{-(2k+1)}$ chỉ đúng với hướng tệ nhất. Trong bộ tích phân kép, tốc độ với vị trí trở lại chỗ xuất phát chỉ tốn $4/T$.
+Với bộ tích phân kép, $\operatorname{rank} B = 1$ và $\operatorname{rank} [B, AB] = 2$, nên $k = 1$ và số mũ là $3$, như ta đã tính. Với ba bộ tích phân nối tiếp nhau, số mũ là $5$. Bậc tăng $T^{-(2k+1)}$ chỉ đúng với hướng tệ nhất. Trong bộ tích phân kép, tốc độ với vị trí trở lại chỗ xuất phát chỉ tốn $4/T$.
 
 ## Ma trận Gram trên một thời gian vô hạn
 
@@ -90,7 +90,7 @@ Khi đó $Ab = (0, 2, 1, 0)$, $A^2 b = (2, 0, 0, -4)$ và $A^3 b = (0, -2, -4, 0
 
 Một lực đẩy theo phương bán kính, với $b = e_2$, cho một cặp không điều khiển được. Ở đây $w = (2, 0, 0, 1)$ thỏa $w^{\mathsf T} A = 0$ và $w^{\mathsf T} e_2 = 0$, nên $2r + s'$ không bao giờ thay đổi, dù điều khiển làm gì đi nữa. Thật vậy, $(2r + s')' = 2r' + (-2r') = 0$. Hạng của $\mathcal{C}(A, e_2)$ là $3$.
 
-Lấy lực đẩy tiếp tuyến, và dời vệ tinh dọc theo quỹ đạo của nó một góc $1$: từ trạng thái đứng yên tới $x^1 = (0, 0, 1, 0)$. Năng lượng nhỏ nhất $(x^1)^{\mathsf T} W_T^{-1} x^1$, tính bằng chương trình `examples/C24/linsys`, xấp xỉ $1.0953 \times 10^4$ với $T = 1$, $80.02$ với $T = 2$ và $0.01960$ với $T = 6$. Với thời gian ngắn, cái giá tăng như $T^{-7}$: từ $T = 0.25$ tới $T = 0.125$, nó tăng theo hệ số $128.1$, gần với $2^7 = 128$.
+Lấy lực đẩy tiếp tuyến, và dời vệ tinh dọc theo quỹ đạo của nó một góc $1$: từ trạng thái đứng yên tới $x^1 = (0, 0, 1, 0)$. Năng lượng nhỏ nhất $(x^1)^{\mathsf T} W_T^{-1} x^1$, tính bằng chương trình `examples/C24/linsys`, xấp xỉ $1.0953 \times 10^4$ với $T = 1$, $80.02$ với $T = 2$ và $0.01960$ với $T = 6$. Với thời gian ngắn, cái giá tăng như $T^{-7}$: từ $T = 0.25$ tới $T = 0.125$, nó tăng gấp $128.1$ lần, gần với $2^7 = 128$.
 
 Ở đây thời gian dài thì rẻ. Một lực đẩy nhỏ làm thay đổi bán kính của quỹ đạo, và một quỹ đạo có bán kính khác thì có tốc độ khác. Với $u = 0$, nghiệm $r = c$, $s = -3ct/2$ cho thấy sự trôi này. Khi đó góc tự thay đổi, và động cơ đẩy chỉ bắt đầu và dừng sự trôi. @fig:ctrb-energy so sánh vệ tinh với bộ tích phân kép.
 :::

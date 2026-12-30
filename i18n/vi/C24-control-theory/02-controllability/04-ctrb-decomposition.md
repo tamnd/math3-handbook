@@ -52,12 +52,12 @@ Ngược lại, cho $q \ne 0$ với $qA = \lambda q$ và $qB = 0$, và viết $q
 Về @eq:ctrb-hautus: nếu $\lambda$ không là trị riêng của $A$, thì $\lambda I - A$ khả nghịch và hạng bằng $n$. Cặp điều khiển được khi và chỉ khi $r = n$, tức là khi không có $A_{22}$ và không có $\lambda$ nào làm hạng giảm xuống.
 :::
 
-Điều kiện @eq:ctrb-hautus là **tiêu chuẩn Hautus**. Nó chỉ ra các mốt mà điều khiển bỏ sót: các trị riêng của $A_{22}$. Một vectơ hàng $q$ với $qA = \lambda q$ là một vectơ riêng trái của $A$, và tiêu chuẩn nói rằng cặp không điều khiển được khi và chỉ khi có một vectơ riêng trái trực giao với mọi cột của $B$.
+Điều kiện @eq:ctrb-hautus là **tiêu chuẩn Hautus**. Nó chỉ ra các mode mà điều khiển bỏ sót: các trị riêng của $A_{22}$. Một vectơ hàng $q$ với $qA = \lambda q$ là một vectơ riêng trái của $A$, và tiêu chuẩn nói rằng cặp không điều khiển được khi và chỉ khi có một vectơ riêng trái trực giao với mọi cột của $B$.
 
 ::: example ex:ctrb-tanks-hautus (Các bể với lưu lượng vào ở bể giữa)
 Với $A$ của @ex:ctrb-tanks và $b = e_2$, hàng $q = (1, 0, -1)$ thỏa $qA = (-1, 0, 1) = -q$ và $qb = 0$. Vậy tiêu chuẩn Hautus không thỏa mãn tại $\lambda = -1$. Để có một phép phân tích, lấy cơ sở $e_2$, $e_1 + e_3$ của $V$ và thêm $e_1 - e_3$. Khi đó $A e_2 = -2 e_2 + (e_1 + e_3)$, $A(e_1 + e_3) = 2 e_2 - (e_1 + e_3)$ và $A(e_1 - e_3) = -(e_1 - e_3)$. Với $S = [e_2, e_1 + e_3, e_1 - e_3]$,
 $$ A_{11} = \begin{bmatrix} -2 & 2 \\ 1 & -1 \end{bmatrix} , \qquad A_{12} = 0 , \qquad A_{22} = -1 , \qquad B_1 = \begin{bmatrix} 1 \\ 0 \end{bmatrix} . $$
-Các trị riêng của $A_{11}$ là $0$ và $-3$, và mốt $-1$ mà lưu lượng vào bỏ sót là sự giảm dần của $x_1 - x_3$.
+Các trị riêng của $A_{11}$ là $0$ và $-3$, và mode $-1$ mà lưu lượng vào bỏ sót là sự giảm dần của $x_1 - x_3$.
 :::
 
 Tiêu chuẩn cần các giá trị phức của $\lambda$. Lấy $A = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix}$ và $B = 0$. Với mọi $\lambda$ thực, ma trận $\lambda I - A$ có định thức $\lambda^2 + 1 \ne 0$, nên hạng của $[\lambda I - A, B]$ bằng $2$. Nhưng cặp này không điều khiển được, và hạng giảm xuống tại $\lambda = \pm i$.
@@ -78,7 +78,7 @@ Phần 2. Mỗi phần tử của $\mathcal{C}(A, B)$ là một đa thức theo 
 Phản hồi giữ nguyên không gian tới được nhưng không giữ nguyên ma trận Gram. Với $n = m = 1$, $A = 0$ và $B = 1$, ta được $W_T = T$. Với $K = -1$, cặp $(-1, 1)$ có $W_T = \int_0^T e^{-2s} \, ds = (1 - e^{-2T})/2$, luôn nhỏ hơn $1/2$. Phần 2 cần $m \ge 1$: khi không có đầu vào, không có cặp nào với $n \ge 1$ điều khiển được.
 
 ::: check chk:ctrb-decomposition
-1. Với $A = \operatorname{diag}(1, 2)$ và $b = e_1$, hãy cho phép phân tích @eq:ctrb-decomposition và mốt mà điều khiển bỏ sót.
+1. Với $A = \operatorname{diag}(1, 2)$ và $b = e_1$, hãy cho phép phân tích @eq:ctrb-decomposition và mode mà điều khiển bỏ sót.
 2. Áp dụng tiêu chuẩn Hautus cho $A = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ và $b = e_1$. Giá trị $\lambda$ nào không thỏa mãn, và với $q$ nào?
 3. Tìm một $K$ sao cho $A + BK$ có trị riêng kép $-1$ với bộ tích phân kép. Cặp mới có điều khiển được không?
 :::

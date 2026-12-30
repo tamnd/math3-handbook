@@ -21,7 +21,7 @@ Với một cặp $(A, B)$, năm mệnh đề sau là tương đương.
 
 (d) $\operatorname{rank} \mathcal{C}(A, B) = \operatorname{rank} [B, AB, \dots, A^{n-1} B] = n$.
 
-(e) Với mọi $T > 0$ và với mọi hai trạng thái $x^0$ và $x^1$, có một điều khiển chấp nhận được đưa $x^0$ tới $x^1$ trong thời gian $T$.
+(e) Với mọi $T > 0$ và với hai trạng thái bất kỳ $x^0$ và $x^1$, có một điều khiển chấp nhận được đưa $x^0$ tới $x^1$ trong thời gian $T$.
 :::
 
 ::: proof
@@ -32,7 +32,7 @@ Nếu (d) đúng, thì @thm:ctrb-image cho $R_T(x^0) = e^{AT} x^0 + \mathbb{R}^n
 Nếu (a) đúng, thì mỗi $x^1$ được đưa tới từ $0$ trong một thời gian $T > 0$ nào đó, và thời gian này có thể phụ thuộc vào $x^1$. Vậy $x^1 \in R_T(0) = \operatorname{im} \mathcal{C}(A, B)$, và không gian này không phụ thuộc vào $T$. Do đó $\operatorname{im} \mathcal{C}(A, B) = \mathbb{R}^n$, tức là (d).
 :::
 
-Mệnh đề (d) là **điều kiện hạng Kalman**. Nó chỉ đòi hỏi một phép tính hữu hạn với các phần tử của $A$ và $B$. Với các phần tử hữu tỉ, ta có thể tính hạng một cách chính xác, chẳng hạn bằng phép rút gọn hàng trên $\mathbb{Q}$. Mệnh đề (e) nói rằng một hệ tuyến tính điều khiển được, khi $u$ không bị chặn, có thể thực hiện mọi phép di chuyển trong mọi thời gian, dù ngắn tới đâu. Điều khiển của @thm:ctrb-energy thực hiện phép di chuyển đó bằng một điều khiển liên tục.
+Mệnh đề (d) là **điều kiện hạng Kalman**. Nó chỉ đòi hỏi một phép tính hữu hạn với các phần tử của $A$ và $B$. Với các phần tử hữu tỉ, ta có thể tính hạng một cách chính xác, chẳng hạn bằng phép rút gọn hàng trên $\mathbb{Q}$. Mệnh đề (e) nói rằng một hệ tuyến tính điều khiển được, khi không có cận cho $u$, có thể thực hiện mọi phép di chuyển trong mọi thời gian, dù ngắn tới đâu. Điều khiển của @thm:ctrb-energy thực hiện phép di chuyển đó bằng một điều khiển liên tục.
 
 ## Đổi tọa độ
 
@@ -65,7 +65,7 @@ Cho $V = \operatorname{im} \mathcal{C}(A, B)$.
 ::: proof
 Phần 1. Nếu mỗi trạng thái tới được từ $0$, thì $\mathbb{R}^n = \bigcup_N K_N = V$, vì mọi $K_N$ đều nằm trong $V$. Nếu $V = \mathbb{R}^n$, thì $A^n x_0 + K_n = \mathbb{R}^n$ theo @eq:ctrb-discrete, nên mỗi trạng thái đi tới mỗi trạng thái trong $n$ bước. Điều này chứa mệnh đề thứ nhất.
 
-Phần 2. Theo @eq:ctrb-discrete, mọi trạng thái đi về $0$ trong $N$ bước khi và chỉ khi $\operatorname{im} A^N \subseteq K_N$. Vậy điều kiện $\operatorname{im} A^n \subseteq V = K_n$ là đủ, với $n$ bước. Ngược lại, giả sử mỗi trạng thái đi về $0$ sau một số bước nào đó, và số bước này có thể phụ thuộc vào trạng thái. Nếu $x_0$ đi về $0$ trong $N_0$ bước, thì điều khiển $0$ sau đó giữ nó tại $0$, nên nó đi về $0$ trong mọi số bước $N \ge N_0$. Cho $N$ là số lớn nhất trong các số này đối với các vectơ của một cơ sở. Theo @eq:ctrb-discrete, một tổ hợp của các điều khiển cho các vectơ cơ sở đưa cùng tổ hợp đó của các điểm xuất phát về đó, nên mỗi trạng thái đi về $0$ trong $N$ bước. Do đó $\operatorname{im} A^N \subseteq K_N \subseteq V$. Đặt $E_k = V + \operatorname{im} A^k$. Vì $AV \subseteq V$ theo @thm:minp-cayley-hamilton, ta có $A E_k \subseteq E_{k+1}$ và $E_{k+1} = V + A E_k$. Các không gian $E_k$ nhỏ dần, bắt đầu từ $E_0 = \mathbb{R}^n$. Nếu $E_k = E_{k+1}$ với một $k$ nào đó, thì $E_{k+2} = V + A E_{k+1} = V + A E_k = E_{k+1}$, và dãy không đổi từ $k$ trở đi. Vậy dãy giảm thực sự nhiều nhất $n - \dim V$ lần, và $E_k = E_n$ với mọi $k \ge n$. Ta có $E_N = V$, nên $E_n = E_{\max(n, N)} = V$, và $\operatorname{im} A^n \subseteq V$.
+Phần 2. Theo @eq:ctrb-discrete, mọi trạng thái đi về $0$ trong $N$ bước khi và chỉ khi $\operatorname{im} A^N \subseteq K_N$. Vậy điều kiện $\operatorname{im} A^n \subseteq V = K_n$ là đủ, với $n$ bước. Ngược lại, giả sử mỗi trạng thái đi về $0$ sau một số bước nào đó, và số bước này có thể phụ thuộc vào trạng thái. Nếu $x_0$ đi về $0$ trong $N_0$ bước, thì điều khiển $0$ sau đó giữ nó tại $0$, nên nó đi về $0$ trong mọi số bước $N \ge N_0$. Cho $N$ là số lớn nhất trong các số này đối với các vectơ của một cơ sở. Theo @eq:ctrb-discrete, một tổ hợp của các điều khiển cho các vectơ cơ sở đưa cùng tổ hợp đó của các điểm xuất phát về $0$, nên mỗi trạng thái đi về $0$ trong $N$ bước. Do đó $\operatorname{im} A^N \subseteq K_N \subseteq V$. Đặt $E_k = V + \operatorname{im} A^k$. Vì $AV \subseteq V$ theo @thm:minp-cayley-hamilton, ta có $A E_k \subseteq E_{k+1}$ và $E_{k+1} = V + A E_k$. Các không gian $E_k$ nhỏ dần, bắt đầu từ $E_0 = \mathbb{R}^n$. Nếu $E_k = E_{k+1}$ với một $k$ nào đó, thì $E_{k+2} = V + A E_{k+1} = V + A E_k = E_{k+1}$, và dãy không đổi từ $k$ trở đi. Vậy dãy giảm thực sự nhiều nhất $n - \dim V$ lần, và $E_k = E_n$ với mọi $k \ge n$. Ta có $E_N = V$, nên $E_n = E_{\max(n, N)} = V$, và $\operatorname{im} A^n \subseteq V$.
 
 Phần 3. Phần 1 cho $V = \mathbb{R}^n$, và khi đó $\operatorname{im} A^n \subseteq V$. Nếu $A$ khả nghịch và $\operatorname{im} A^n \subseteq V$, thì $V \supseteq \operatorname{im} A^n = \mathbb{R}^n$.
 :::

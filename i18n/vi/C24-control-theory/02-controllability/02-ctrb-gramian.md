@@ -29,7 +29,7 @@ Cặp $(A, B)$ điều khiển được nếu với hai trạng thái bất kỳ
 ::: definition def:ctrb-gramian (Ma trận Gram của tính điều khiển được) {lean="none: chưa có kế hoạch gắn với Lean"}
 Với $T > 0$, **ma trận Gram của tính điều khiển được** của $(A, B)$ là ma trận cỡ $n \times n$
 $$ W_T = \int_0^T e^{As} B B^{\mathsf T} e^{A^{\mathsf T} s} \, ds . $$ {#eq:ctrb-gramian}
-Ma trận điều khiển được của cặp là ma trận $\mathcal{C}(A, B) = [B, AB, \dots, A^{n-1} B]$ cỡ $n \times nm$.
+Ma trận của tính điều khiển được ứng với cặp là ma trận $\mathcal{C}(A, B) = [B, AB, \dots, A^{n-1} B]$ cỡ $n \times nm$.
 :::
 
 Hàm dưới dấu tích phân của @eq:ctrb-gramian liên tục, nên $W_T$ tồn tại. Ma trận này đối xứng, và vì $(e^{As})^{\mathsf T} = e^{A^{\mathsf T} s}$,
@@ -46,7 +46,7 @@ Các điều khiển $u$ trong $L^2(0, T; \mathbb{R}^m)$ cũng cho nghiệm, the
 
 ::: proof
 Với $u \in L^2(0, T; \mathbb{R}^m)$, bất đẳng thức Hölder (@thm:lsp-holder) cho $\int_0^T |u| \le \sqrt{T} \lVert u \rVert_2$. Vậy $u$ khả tích, và @eq:ctrb-solution đúng. Đặt
-$$ Lu = \int_0^T e^{A(T - s)} B u(s) \, ds , \qquad \text{để} \qquad x(T) = e^{AT} x^0 + Lu . $$
+$$ Lu = \int_0^T e^{A(T - s)} B u(s) \, ds , \qquad \text{nên} \qquad x(T) = e^{AT} x^0 + Lu . $$
 Điều này cho công thức của $R_T(x^0)$. Gọi $R^2$ là tập các $Lu$ với $u \in L^2(0, T; \mathbb{R}^m)$. Một điều khiển chấp nhận được trên $[0, T]$ bị chặn, nên nó thuộc $L^2$, và $R_T(0) \subseteq R^2$. Ta chứng minh $R^2 \subseteq \operatorname{im} \mathcal{C}(A, B) \subseteq \operatorname{im} W_T \subseteq R_T(0)$.
 
 Bước 1. Cho $w^{\mathsf T} A^k B = 0$ với $k = 0, \dots, n - 1$. Theo @thm:minp-cayley-hamilton, $A^n$ là một tổ hợp của $I, A, \dots, A^{n-1}$, và theo quy nạp mỗi $A^k$ với $k \ge n$ cũng vậy. Vậy $w^{\mathsf T} A^k B = 0$ với mọi $k \ge 0$, và $w^{\mathsf T} e^{Ar} B = \sum_k r^k w^{\mathsf T} A^k B / k! = 0$ với mọi $r$. Do đó $w^{\mathsf T} Lu = 0$ với mọi $u$. Mỗi $w$ trực giao với $\operatorname{im} \mathcal{C}(A, B)$ đều trực giao với $R^2$, nên $R^2 \subseteq \operatorname{im} \mathcal{C}(A, B)$.

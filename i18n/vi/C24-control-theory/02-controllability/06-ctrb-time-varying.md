@@ -14,7 +14,7 @@ Cho $t_0 < t_1$, và cho $A(t)$ và $B(t)$ là các ma trận thực cỡ $n \ti
 $$ x' = A(t) x + B(t) u , \qquad U = \mathbb{R}^m . $$ {#eq:ctrb-tv-system}
 Với mỗi $u$ chấp nhận được, dữ liệu khả tích, nên theo @prop:fbck-linear có đúng một nghiệm với $x(t_0) = x^0$, và với [[principal-matrix-solution|ma trận nghiệm chính]] $\Phi$,
 $$ x(t_1) = \Phi(t_1, t_0) x^0 + \int_{t_0}^{t_1} \Phi(t_1, s) B(s) u(s) \, ds . $$
-Hệ điều khiển được trên $[t_0, t_1]$ nếu với mọi hai trạng thái $x^0$ và $x^1$, có một điều khiển chấp nhận được đưa $x(t_0) = x^0$ tới $x(t_1) = x^1$.
+Hệ điều khiển được trên $[t_0, t_1]$ nếu với hai trạng thái bất kỳ $x^0$ và $x^1$, có một điều khiển chấp nhận được đưa $x(t_0) = x^0$ tới $x(t_1) = x^1$.
 
 ::: proposition prop:ctrb-interval (Ma trận Gram trên một khoảng) {lean="none: chưa có kế hoạch gắn với Lean"}
 Hệ @eq:ctrb-tv-system điều khiển được trên $[t_0, t_1]$ khi và chỉ khi ma trận
@@ -70,7 +70,7 @@ $$ A(t) = D_x f(\bar x(t), \bar u(t)) , \qquad B(t) = D_u f(\bar x(t), \bar u(t)
 Các phần tử này bị chặn và đo được: $D f$ liên tục, và $(\bar x(t), \bar u(t))$ nằm trong một tập compact với hầu hết mọi $t$.
 
 ::: corollary cor:ctrb-local (Tính điều khiển được địa phương dọc theo một nghiệm) {lean="none: chưa có kế hoạch gắn với Lean"}
-Cho $U = \mathbb{R}^m$, và cho hệ tuyến tính hóa dọc theo $(\bar x, \bar u)$ điều khiển được trên $[0, T]$. Khi đó với mọi $\varepsilon > 0$, các điểm cuối $x(T)$ của những nghiệm xuất phát từ $x(0) = \bar x(0)$ với các điều khiển $u$, $\lVert u - \bar u \rVert_\infty < \varepsilon$, mà tồn tại trên $[0, T]$, lấp đầy một lân cận của $\bar x(T)$. Điều tương tự đúng khi $U \ne \mathbb{R}^m$ chứa hình cầu mở bán kính $\rho > 0$ tâm $\bar u(t)$ với hầu hết mọi $t$, với mọi $\varepsilon \le \rho$.
+Cho $U = \mathbb{R}^m$, và cho hệ tuyến tính hóa dọc theo $(\bar x, \bar u)$ điều khiển được trên $[0, T]$. Khi đó với mọi $\varepsilon > 0$, các điểm cuối $x(T)$ của những nghiệm tồn tại trên $[0, T]$, xuất phát từ $x(0) = \bar x(0)$ với các điều khiển $u$ có $\lVert u - \bar u \rVert_\infty < \varepsilon$, lấp đầy một lân cận của $\bar x(T)$. Điều tương tự đúng khi $U \ne \mathbb{R}^m$ chứa hình cầu mở bán kính $\rho > 0$ tâm $\bar u(t)$ với hầu hết mọi $t$, với mọi $\varepsilon \le \rho$.
 :::
 
 ::: proof
@@ -78,7 +78,7 @@ Cho $M = W(0, T)$ là ma trận Gram @eq:ctrb-tv-gramian của hệ tuyến tín
 $$ O = \Big\{ c \in G^{-1}(\Omega) : \Big\lVert \sum_i c_i v_i \Big\rVert_\infty < \varepsilon \Big\} $$
 mở trong $\mathbb{R}^n$ và chứa $0$. Ánh xạ $F = E_T \circ G$ thuộc lớp $C^1$ trên $O$ theo quy tắc dây chuyền. Theo @eq:fbck-endpoint-derivative,
 $$ DF(0) e_i = DE_T(\bar x(0), \bar u)(0, v_i) = \int_0^T \Phi(T, s) B(s) B(s)^{\mathsf T} \Phi(T, s)^{\mathsf T} M^{-1} e_i \, ds = e_i , $$
-nên $DF(0) = I$. Bây giờ @thm:inverse-function áp dụng được cho $F$ trên tập mở $O$ tại $0$: có các tập mở $V \ni 0$ trong $O$ và $W \ni F(0) = \bar x(T)$ với $F(V) = W$. Mỗi điểm của $W$ là điểm cuối ứng với một điều khiển $\bar u + \sum_i c_i v_i$ với $c \in O$, và điều khiển này cách $\bar u$ không quá $\varepsilon$.
+nên $DF(0) = I$. Bây giờ @thm:inverse-function áp dụng được cho $F$ trên tập mở $O$ tại $0$: có các tập mở $V \ni 0$ trong $O$ và $W \ni F(0) = \bar x(T)$ với $F(V) = W$. Mỗi điểm của $W$ là điểm cuối ứng với một điều khiển $\bar u + \sum_i c_i v_i$ với $c \in O$, và điều khiển này cách $\bar u$ một khoảng nhỏ hơn $\varepsilon$.
 
 Nếu $U$ chứa các hình cầu bán kính $\rho$ và $\varepsilon \le \rho$, thì các điều khiển này nhận giá trị trong $U$ hầu khắp nơi, và cùng chứng minh đó áp dụng được.
 :::

@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ctrb-decomposition
-1. Cặp này đã có dạng @eq:ctrb-decomposition với $A_{11} = 1$, $A_{12} = 0$, $A_{22} = 2$ và $B_1 = 1$. Điều khiển bỏ sót mốt $x_2(t) = e^{2t} x_2(0)$.
+1. Cặp này đã có dạng @eq:ctrb-decomposition với $A_{11} = 1$, $A_{12} = 0$, $A_{22} = 2$ và $B_1 = 1$. Điều khiển bỏ sót mode $x_2(t) = e^{2t} x_2(0)$.
 2. Trị riêng duy nhất là $\lambda = 0$, và $[-A, e_1] = \begin{bmatrix} 0 & -1 & 1 \\ 0 & 0 & 0 \end{bmatrix}$ có hạng $1$. Hàng $q = e_2^{\mathsf T}$ có $qA = 0$ và $q e_1 = 0$.
 3. Với $K = (k_1, k_2)$, ma trận $A + bK$ có đa thức đặc trưng $s^2 - k_2 s - k_1$. Vậy $K = (-1, -2)$. Cặp mới điều khiển được theo @prop:ctrb-generic.
 :::

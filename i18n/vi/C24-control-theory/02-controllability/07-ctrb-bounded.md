@@ -48,7 +48,7 @@ Theo @thm:jor-existence, $e^{-As} = P e^{-Js} P^{-1}$ với một ma trận Jord
 
 ## Định lý
 
-Kế hoạch chứng minh. Tập $\mathcal{N}$ là lồi và mở. Nếu nó không chứa một điểm nào đó, thì một siêu phẳng tách điểm đó khỏi $\mathcal{N}$, và điều khiển bang-bang theo hướng của pháp vectơ $w$ chỉ ra rằng $w^{\mathsf T} e^{-As} B$ khả tích trên $[0, \infty)$. Khi không có trị riêng nào trong nửa mặt phẳng phải, @lem:ctrb-integrable làm cho hàm này bằng $0$, và điều này mâu thuẫn với tính điều khiển được. Về chiều ngược lại, một vectơ riêng trái của một trị riêng không ổn định cho một tọa độ tăng lên.
+Kế hoạch chứng minh. Tập $\mathcal{N}$ là lồi và mở. Nếu nó không chứa một điểm nào đó, thì một siêu phẳng tách điểm đó khỏi $\mathcal{N}$, và điều khiển bang-bang theo hướng của vectơ pháp tuyến $w$ chỉ ra rằng $w^{\mathsf T} e^{-As} B$ khả tích trên $[0, \infty)$. Khi không có trị riêng nào trong nửa mặt phẳng phải, @lem:ctrb-integrable làm cho hàm này bằng $0$, và điều này mâu thuẫn với tính điều khiển được. Về chiều ngược lại, một vectơ riêng trái của một trị riêng không ổn định cho một tọa độ tăng lên.
 
 ::: theorem thm:ctrb-bounded (Tính điều khiển được về không với điều khiển bị chặn) {lean="none: chưa có kế hoạch gắn với Lean"}
 Cho $U = [-1, 1]^m$. Mỗi trạng thái có thể được đưa về $0$ trong thời gian hữu hạn khi và chỉ khi $(A, B)$ điều khiển được và mỗi trị riêng $\lambda$ của $A$ có $\operatorname{Re} \lambda \le 0$.

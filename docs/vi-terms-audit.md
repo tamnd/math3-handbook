@@ -8588,6 +8588,9 @@ Words that need a choice:
 | car; to park; to steer (a wheel) | xe; đỗ xe; đánh lái |
 | string; rod; damper; hand | dây; thanh; bộ giảm chấn; bàn tay |
 | forms: thrust; satellite; cruise control | lực đẩy; vệ tinh; điều khiển hành trình |
+| mode (of a linear system); unstable mode | mode; mode không ổn định, as in 5.68. Mốt is the statistical mode, and dạng dao động suggests an oscillation |
+| controllability matrix; observability matrix | ma trận của tính điều khiển được; ma trận của tính quan sát được |
+| for almost every t; almost everywhere; within ε | với hầu hết mọi $t$; hầu khắp nơi; một khoảng nhỏ hơn ε |
 | "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
 | Maxwell, Routh, Hurwitz, Kalman, Hautus, Luenberger, Ackermann, Heymann, Wonham, Lyapunov, LaSalle, Barbalat, Sontag, Artstein, Brockett, Nagumo, Riccati, Kleinman, Doyle, Nyquist, Bode, Zames, Pontryagin, Filippov, Bellman, Crandall, Lions, Chow, Rashevskii, Krener, Coron, Lebeau, Robbiano | the names as in the English text, without Vietnamese spelling |
 

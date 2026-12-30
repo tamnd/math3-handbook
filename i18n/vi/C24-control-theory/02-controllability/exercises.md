@@ -78,14 +78,14 @@ Cho $b(t) = e^{-1/t}$ với $t > 0$ và $b(t) = 0$ với $t \le 0$. Hàm $b$ nà
 :::
 
 ::: exercise exr:ctrb-positive-control {level=3}
-Với bộ tích phân kép và $0 \le u \le 1$, chứng minh rằng các trạng thái có thể được đưa về $0$ là $0$ và các trạng thái với $x_2 < 0$ và $x_1 \ge x_2^2 / 2$. Vì sao @thm:ctrb-bounded không áp dụng được?
+Với bộ tích phân kép và $0 \le u \le 1$, chỉ ra rằng các trạng thái có thể được đưa về $0$ là $0$ và các trạng thái với $x_2 < 0$ và $x_1 \ge x_2^2 / 2$. Vì sao @thm:ctrb-bounded không áp dụng được?
 :::
 
 ::: exercise exr:ctrb-polynomial-control {level=3}
 Cho $(A, B)$ điều khiển được và $T > 0$.
 
 1. Chỉ ra rằng có một $N$ sao cho với mọi $x^0, x^1$, có một điều khiển với các phần tử là đa thức theo $t$ có bậc nhiều nhất là $N$ đưa $x^0$ tới $x^1$ trong thời gian $T$. Dùng @thm:weierstrass-approximation.
-2. Với $x_1' = x_2$, $x_2' = -x_1 + u$ và $T = 2\pi$, chứng minh rằng bậc $1$ là không đủ và bậc $2$ là đủ.
+2. Với $x_1' = x_2$, $x_2' = -x_1 + u$ và $T = 2\pi$, chỉ ra rằng bậc $1$ là không đủ và bậc $2$ là đủ.
 :::
 
 ::: exercise exr:ctrb-lean-rank {level=2 lean=true}

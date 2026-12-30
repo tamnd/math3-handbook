@@ -16,10 +16,10 @@ Bài báo năm 1963 của Hermann về bài toán tính tiếp cận được [@
 
 ## Đi tiếp đến đâu
 
-Chương 3 xét tính quan sát được, tính chất đối ngẫu, và gặp lại ma trận Gram cho các đầu ra. Chương 4 đặt các nghiệm của $\det(sI - A - BK)$ vào những chỗ ta muốn, và làm được điều đó đúng với các cặp điều khiển được. Để ổn định hóa, chương đó dùng khối $A_{22}$ của @thm:ctrb-decomposition, tiêu chuẩn Hautus, và một ma trận Gram với $e^{-As}$. Mục 11.8 áp dụng @cor:ctrb-local dọc theo một đường cong không hằng.
+Chương 3 xét tính quan sát được, tính chất đối ngẫu, và gặp lại ma trận Gram cho các đầu ra. Chương 4 đặt các nghiệm của đa thức $\det(sI - A - BK)$ vào những chỗ ta muốn, và làm được điều đó đúng với các cặp điều khiển được. Để ổn định hóa, chương đó dùng khối $A_{22}$ của @thm:ctrb-decomposition, tiêu chuẩn Hautus, và một ma trận Gram với $e^{-As}$. Mục 11.8 áp dụng @cor:ctrb-local dọc theo một đường cong không hằng.
 
 ## Sách khác
 
 Chương 3 của sách của Sontag [@sontag1998] xét điều kiện hạng, tiêu chuẩn Hautus, các hệ thay đổi theo thời gian, tính điều khiển được địa phương và các điều khiển bị chặn, theo một thứ tự gần với chương này. Chương 3 của sách của Trentelman, Stoorvogel và Hautus [@trentelmanstoorvogelhautus2001] xét tính điều khiển được và các tiêu chuẩn của nó, trong một cuốn sách làm việc với các không gian con. Sách của Hespanha [@hespanha2018] xét tính điều khiển được và các ma trận Gram bằng ngôn ngữ của trạng thái. Phần 1 của sách của Coron [@coron2007] bắt đầu bằng một tổng quan về các hệ tuyến tính hữu hạn chiều, rồi chuyển sang các phương trình đạo hàm riêng.
 
-Trong Mathlib [@mathlib2026], `Matrix.rank` là hạng của một ma trận, và `Matrix.rank_mul_eq_right_of_isUnit_det` nói rằng một thừa số khả nghịch không làm thay đổi hạng. Định lý Cayley và Hamilton là `Matrix.aeval_self_charpoly`. `Matrix.fromCols` đặt các khối cạnh nhau, như trong $[B, AB]$. Với @cor:ctrb-local, `HasStrictFDerivAt.map_nhds_eq_of_surj` nói rằng một ánh xạ có đạo hàm toàn ánh biến các lân cận thành các lân cận.
+Trong Mathlib [@mathlib2026], `Matrix.rank` là hạng của một ma trận, và `Matrix.rank_mul_eq_right_of_isUnit_det` nói rằng một thừa số khả nghịch không làm thay đổi hạng. Định lý Cayley-Hamilton là `Matrix.aeval_self_charpoly`. `Matrix.fromCols` đặt các khối cạnh nhau, như trong $[B, AB]$. Với @cor:ctrb-local, `HasStrictFDerivAt.map_nhds_eq_of_surj` nói rằng một ánh xạ có đạo hàm toàn ánh biến các lân cận thành các lân cận.
