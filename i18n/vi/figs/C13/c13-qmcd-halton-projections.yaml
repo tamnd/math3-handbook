@@ -1,0 +1,5 @@
+# The labels of figs/C13/c13-qmcd-halton-projections.py in Vietnamese.
+'$\text{bases } 2, 3$': '$\text{cơ số } 2, 3$'
+'$\text{bases } 47, 53$': '$\text{cơ số } 47, 53$'
+alt:
+  c13-qmcd-halton-projections: "Hai hình vuông đơn vị, mỗi hình có 256 chấm. Bên trái, các cơ số 2 và 3: các chấm trải đều. Bên phải, các cơ số 47 và 53: các chấm nằm trên một số ít đường thẳng song song đi lên từ góc dưới bên trái đến góc trên bên phải, với những dải trống rộng giữa các đường."
