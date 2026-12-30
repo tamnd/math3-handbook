@@ -12,12 +12,12 @@ from mhb.figlib import FULL, figure, tint
 
 TITLES = {1: "Feedback", 2: "Controllability", 3: "Observability", 4: "Stabilization", 5: "Lyapunov",
           6: "Riccati", 7: "Kalman filter", 8: "Frequencies", 9: "Pontryagin", 10: "Bellman", 11: "Brackets",
-          12: "Heat and waves"}
+          12: "Heat, waves"}
 PARTS = {"I": [1, 2, 3, 4], "II": [5, 6, 7, 8], "III": [9, 10], "IV": [11, 12]}
 MILESTONE = {1, 9}   # the chapters with sections on the shortest path to the milestone
 
 # The sections of each chapter, and the sections that each section uses in a statement or a proof. The uses come
-# from docs/plan/106_c24.md, Section 4, and Section 1.4 also uses Section 1.3, as the text of Chapter 1 does.
+# from docs/plan/106_c24.md, Section 4.
 SECTIONS = {1: 8, 2: 8, 3: 8, 4: 8, 5: 8, 6: 9, 7: 8, 8: 8, 9: 8, 10: 9, 11: 8, 12: 9}
 DIRECT = {
     (1, 3): [(1, 2)], (1, 4): [(1, 2), (1, 3)], (1, 5): [(1, 2)], (1, 7): [(1, 2)],
@@ -129,7 +129,7 @@ for a in BOX:   # no two boxes overlap
         if a < b:
             p, q = BOX[a], BOX[b]
             assert p[2] < q[0] or q[2] < p[0] or p[3] < q[1] or q[3] < p[1], (a, b)
-FRAME = {"I": (0.0, 5.8, 18.75, 7.7), "II": (0.0, 2.5, 18.75, 4.8), "III": (4.75, -0.05, 14.0, 1.9),
+FRAME = {"I": (0.0, 5.8, 18.75, 7.7), "II": (0.0, 2.2, 18.75, 4.8), "III": (4.75, -0.05, 14.0, 1.9),
          "IV": (14.25, -0.05, 23.5, 1.9)}
 for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters and no other box
     f = FRAME[p]
@@ -144,7 +144,7 @@ for p in FRAME:   # no two frames overlap
 # The path of each arrow, from the edge of one box to the edge of the other, a gap g away.
 g = 0.08
 MID_I = 5.3    # the arrow from 4 to 6 turns in the space between the frames of Parts I and II
-MID_II = 2.75  # the arrow from 6 to 8 runs below the boxes of Part II
+MID_II = 2.45  # the arrow from 6 to 8 runs below the boxes of Part II
 ROUTE = {
     (4, 6): [(AT[4][0] - 1.2, BOX[4][1] - g), (AT[4][0] - 1.2, MID_I), (AT[6][0], MID_I), (AT[6][0], BOX[6][3] + g)],
     (6, 8): [(AT[6][0] - 1.2, BOX[6][1] - g), (AT[6][0] - 1.2, MID_II), (AT[8][0], MID_II),
