@@ -9186,3 +9186,12 @@
     vi: [các nhân Cauchy]
   home: D6/03-hall-inner-product/03-hinn-kernel
   prerequisites: [complete-homogeneous-symmetric-function, power-sum-symmetric-function, formal-power-series]
+- id: hall-inner-product
+  term:
+    en: Hall inner product
+    vi: tích trong Hall
+  forms:
+    en: [Hall inner products, Hall scalar product]
+    vi: [tích vô hướng Hall]
+  home: D6/03-hall-inner-product/04-hinn-inner-product
+  prerequisites: [ring-of-symmetric-functions, bilinear-form, dual-basis, cauchy-kernel]
