@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-linear-algebra/13-svd/solutions.md
-source_hash: "588bad4f"
+source_hash: "86aa34d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:svd-reading
 1. Hạng bằng 2. Không gian hàng có số chiều 2 và không gian null có số chiều 1, cả hai nằm trong $\mathbb{R}^3$. Không gian cột có số chiều 2 và không gian null trái có số chiều 3, cả hai nằm trong $\mathbb{R}^5$.
-2. Không gian null trái được sinh bởi $\mathbf{u}_3$. Không gian null là $\{\mathbf{0}\}$, nên không cần cột nào của $V$: cả hai cột đều ứng với các giá trị kỳ dị dương.
+2. Không gian null trái được sinh bởi $\mathbf{u}_3$. Không gian null là $\{\mathbf{0}\}$, nên không cần cột nào của $V$: cả hai cột của $V$ đều ứng với các giá trị kỳ dị dương.
 3. $|\det A| = 5 \cdot 2 \cdot 0.1 = 1$. Giá trị kỳ dị lớn nhất của $A^{-1}$ là $1/0.1 = 10$.
 :::
 

@@ -42,6 +42,9 @@ $$ R_n(x) = R_{n-1}(x) - \frac{(ix)^n}{n!} = \frac{i^n}{(n - 1)!} \int_0^x (x - 
 With $\lvert e^{is} - 1 \rvert \le 2$, this is at most $\frac{2}{(n - 1)!} \cdot \frac{\lvert x \rvert^n}{n} = \frac{2 \lvert x \rvert^n}{n!}$. For $n = 0$, $\lvert R_0(x) \rvert = \lvert e^{ix} - 1 \rvert \le 2$.
 :::
 
+::: lean prop:chf-taylor-bound
+:::
+
 ## Moments give derivatives
 
 ::: theorem thm:chf-moments (Moments and the derivatives of the characteristic function)
@@ -64,6 +67,9 @@ Part 3. Put $x = tX$ in @prop:chf-taylor-bound and take the mean. By @lem:chf-mo
 Part 2. Let $M_t = \min\big( \lvert t \rvert \lvert X \rvert^{n+1}/(n + 1)! , 2 \lvert X \rvert^n / n! \big)$. Then $M_t \le 2 \lvert X \rvert^n / n!$, which is integrable, and $M_t \to 0$ at each point as $t \to 0$. By the dominated convergence theorem (@thm:mct-dominated), $\mathbb{E} M_t \to 0$, so the bound of part 3 is $o(\lvert t \rvert^n)$.
 :::
 
+::: lean thm:chf-moments
+:::
+
 The two bounds in part 3 serve different purposes. The first needs $\mathbb{E} \lvert X \rvert^{n+1} < \infty$ and gives an error of the order $\lvert t \rvert^{n+1}$. The second needs only the $n$th moment, and the minimum of the two is what the proof of Lindeberg's theorem in the next chapter uses.
 
 ::: corollary cor:chf-second-order (The second-order expansion)
@@ -74,6 +80,9 @@ and $\big\lvert \varphi(t) - 1 + \frac{\sigma^2 t^2}{2} \big\rvert \le t^2 \, \m
 
 ::: proof
 This is @thm:chf-moments with $n = 2$.
+:::
+
+::: lean cor:chf-second-order
 :::
 
 For the uniform law on $[-\sqrt{3}, \sqrt{3}]$, which has the mean $0$ and the variance $1$, the characteristic function is $\sin(\sqrt{3} t) / (\sqrt{3} t)$. At $t = 0.1$ it is $0.995007$, and $1 - t^2/2 = 0.995$.

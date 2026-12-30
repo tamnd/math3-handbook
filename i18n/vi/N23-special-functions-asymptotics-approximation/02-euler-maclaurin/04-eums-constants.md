@@ -1,7 +1,7 @@
 ---
 title: "Các hằng số và hàm zeta"
 source: content/N23-special-functions-asymptotics-approximation/02-euler-maclaurin/04-eums-constants.md
-source_hash: "18404236"
+source_hash: "2e5a6b9f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Các số hạng hiệu chỉnh trong @eq:eums-even-form dùng các đạo hàm của $f$ tại cả hai đầu mút. Tại một $b$ lớn, các đạo hàm này thường nhỏ. Tại $a$, chúng có thể lớn, và khi đó công thức từ $a$ đến $b$ là vô dụng. Cách khắc phục là chỉ dùng công thức từ $n$ đến vô cùng, và cộng riêng từng số hạng đứng trước $n$. Tất cả những gì không phụ thuộc vào $n$ gộp thành một hằng số.
 
-::: proposition prop:eums-constant (Hằng số của một tổng) {lean="none: Mathlib không có công thức Euler-Maclaurin với số hạng dư cấp m"}
+::: proposition prop:eums-constant (Hằng số của một tổng)
 Cho $a$ là một số nguyên.
 
 1. Cho $m \ge 1$, và giả sử $f \colon [a, \infty) \to \mathbb{C}$ có $2m$ đạo hàm liên tục với $\int_a^\infty |f^{(2m)}(x)| \, dx < \infty$. Khi đó có một số $C$ sao cho với mọi số nguyên $n \ge a$
@@ -26,6 +26,9 @@ $$ C = \frac{f(a)}{2} - \sum_{j=1}^{m} \frac{B_{2j}}{(2j)!} f^{(2j-1)}(a) - \fra
 *Phần 2.* Gọi $C(n)$ là vế phải của @eq:eums-constant-error khi bỏ số hạng cuối. Với các số nguyên $b > n$, hiệu $C(b) - C(n)$ là sai số $E_m$ của @eq:eums-error trên $[n, b]$. Theo @thm:eums-sign-of-error, hiệu này nằm giữa 0 và
 $$ \frac{B_{2m+2}}{(2m + 2)!} \Big( f^{(2m+1)}(b) - f^{(2m+1)}(n) \Big) . $$ {#eq:eums-cauchy}
 Biểu thức này tiến tới 0 khi $n$ và $b$ tiến tới vô cùng, nên các số $C(b)$ lập thành một dãy Cauchy. Gọi $C$ là giới hạn của dãy. Với $n$ cố định và $b \to \infty$, số $C - C(n)$ nằm giữa 0 và $-\frac{B_{2m+2}}{(2m+2)!} f^{(2m+1)}(n)$.
+:::
+
+::: lean prop:eums-constant
 :::
 
 Nếu cả $m$ và $m + 1$ đều thỏa mãn giả thiết của phần 1 thì chúng cho cùng một hằng số. Thật vậy, khi đó $f^{(2m-1)}$ và $f^{(2m+1)}$ có giới hạn tại vô cùng, vì đạo hàm của chúng khả tích, và do đó giới hạn của $f^{(2m+1)}$ bằng 0. Hai đẳng thức @eq:eums-constant khác nhau ở những số hạng tiến tới 0.
@@ -54,7 +57,7 @@ Với $f(x) = 1/x^2$, đây là phép tính của @ex:eums-basel, nay đã có c
 
 Với $f(x) = x^{-s}$, công thức còn làm được nhiều hơn việc tính một tổng. Vế trái chỉ có nghĩa với $\operatorname{Re} s > 1$. Vế phải có nghĩa trong một nửa mặt phẳng lớn hơn, và nửa mặt phẳng này rộng thêm khi số các số hạng hiệu chỉnh tăng. Ta viết $(s)_n = s (s + 1) \cdots (s + n - 1)$ cho tích của $n$ thừa số bắt đầu từ $s$, và $(s)_0 = 1$.
 
-::: theorem thm:eums-zeta (Công thức Euler-Maclaurin cho hàm zeta) {lean="none: Mathlib không có công thức Euler-Maclaurin với số hạng dư cấp m"}
+::: theorem thm:eums-zeta (Công thức Euler-Maclaurin cho hàm zeta)
 Cho $N \ge 1$ và $m \ge 1$ là các số nguyên, và cho $s \in \mathbb{C}$ với $\operatorname{Re} s > 1 - 2m$ và $s \ne 1$. Khi đó
 $$ \zeta(s) = \sum_{n=1}^{N-1} \frac{1}{n^s} + \frac{N^{-s}}{2} + \frac{N^{1-s}}{s - 1} + \sum_{j=1}^{m} \frac{B_{2j}}{(2j)!} (s)_{2j-1} N^{-s-2j+1} - \frac{(s)_{2m}}{(2m)!} \int_N^\infty \tilde B_{2m}(x) \, x^{-s-2m} \, dx , $$ {#eq:eums-zeta}
 và tích phân hội tụ tuyệt đối.
@@ -70,6 +73,9 @@ $$ |I_k(s)| \le \int_k^{k+1} |\tilde B_{2m}(x)| \, x^{-\operatorname{Re} s - 2m}
 theo @eq:eums-bernoulli-size. Tổng của các cận này hội tụ. Vậy tích phân trên $[N, \infty)$ hội tụ tuyệt đối, và $\sum_k I_k$ hội tụ đều tới tích phân đó trên nửa mặt phẳng này (@prop:nsp-m-test). Theo @thm:cif-weierstrass, tổng chỉnh hình với $\operatorname{Re} s > 1 - 2m$, vì $\varepsilon$ tùy ý.
 
 *Bước cuối.* Tập $U = \{ s : \operatorname{Re} s > 1 - 2m , \, s \ne 1 \}$ là một miền. Cả hai vế của @eq:eums-zeta chỉnh hình trên $U$: vế trái theo @thm:gz-functional-equation, còn vế phải vì $\frac{N^{1-s}}{s-1}$ có cực điểm duy nhất tại 1. Hai vế bằng nhau với $\operatorname{Re} s > 1$, nên chúng bằng nhau trên $U$ theo @thm:cif-identity.
+:::
+
+::: lean thm:eums-zeta
 :::
 
 Chứng minh này còn cho một cách dựng thứ hai của thác triển. Nếu ta chỉ biết $\zeta$ với $\operatorname{Re} s > 1$ thì vế phải của @eq:eums-zeta xác định một hàm chỉnh hình trên $U$, và điều này đúng với mỗi $m$. Vậy $\zeta$ thác triển được lên $\mathbb{C} \setminus \{1\}$ với một cực điểm đơn tại 1, mà không cần hàm theta nào.

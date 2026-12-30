@@ -1,7 +1,7 @@
 ---
 title: "Bậc lớn và tính toán"
 source: content/N23-special-functions-asymptotics-approximation/08-orthogonal-polynomials/09-opol-asymptotics.md
-source_hash: "d74456b7"
+source_hash: "35b0b8d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Dạng tiệm cận không còn đúng khi $\theta$ có cỡ $\frac1n$. Ở vùn
 Gọi $J_\alpha$ là [[bessel-function|hàm Bessel]] của @def:frob-bessel. Đây không phải là ma trận Jacobi $J_n$ của @sec:opol-zeros, vốn không có đối số. Hàm $(z/2)^{-\alpha} J_\alpha(z)$ là tổng của một chuỗi lũy thừa theo $z^2$, không có lũy thừa phân số nào, nên là một hàm nguyên:
 $$ (z/2)^{-\alpha} J_\alpha(z) = \sum_{k=0}^\infty \frac{(-1)^k}{k! \; \Gamma(\alpha + k + 1)} \Big( \frac z2 \Big)^{2k} \qquad (z \in \mathbb{C}) . $$ {#eq:opol-bessel-entire}
 
-::: theorem thm:opol-mehler-heine (Công thức Mehler-Heine) {lean="none: Mathlib không có đa thức Jacobi và cũng không có hàm Bessel"}
+::: theorem thm:opol-mehler-heine (Công thức Mehler-Heine)
 Cho $\alpha > -1$ và $\beta \in \mathbb{R}$. Với $\beta \le -1$, gọi $P_n^{(\alpha,\beta)}$ là đa thức của @eq:opol-hypergeometric. Khi đó, khi $n \to \infty$,
 $$ n^{-\alpha} \, P_n^{(\alpha,\beta)} \Big( \cos \frac zn \Big) \to (z/2)^{-\alpha} J_\alpha(z) $$ {#eq:opol-mehler-heine}
 đều trên mỗi tập con compact của $\mathbb{C}$.
@@ -88,6 +88,9 @@ $$ n^{-\alpha} \, \frac{(\alpha + 1)_n}{n!} = \frac{n^{-\alpha}}{\Gamma(\alpha +
 Vì $\Gamma(\alpha + 1) (\alpha + 1)_k = \Gamma(\alpha + k + 1)$ nên tích của hai giới hạn là @eq:opol-bessel-entire.
 :::
 
+::: lean thm:opol-mehler-heine
+:::
+
 Đây là **công thức Mehler-Heine**. Với $\alpha = \beta = 0$, công thức nói rằng $P_n(\cos\frac zn) \to J_0(z)$, và @fig:opol-heine cho thấy điều đó.
 
 ::: figure fig:opol-heine {fig=n23-opol-heine width=0.85}
@@ -104,13 +107,16 @@ Sự hội tụ là đều trên các tập compact, nên theo định lý Hurwi
 
 Khi $n$ nhỏ, ta có thể tìm các không điểm của $p_n$ bằng phương pháp nào cũng được. Khi $n$ lớn, ma trận Jacobi là điểm xuất phát tốt nhất. Theo @prop:opol-jacobi-matrix, các trị riêng của ma trận này là các nút. Các vectơ riêng cho các trọng số.
 
-::: proposition prop:opol-golub-welsch (Trọng số từ các vectơ riêng) {lean="none: Mathlib không có cầu phương Gauss"}
+::: proposition prop:opol-golub-welsch (Trọng số từ các vectơ riêng)
 Gọi $x_1, \dots, x_n$ là các trị riêng của ma trận Jacobi $J_n$ của $\mu$, và gọi $u_1, \dots, u_n$ là các vectơ riêng tương ứng có phần tử thực và độ dài 1. Khi đó các trọng số của quy tắc Gauss là
 $$ w_k = \mu(\mathbb{R}) \cdot (\text{phần tử đầu của } u_k)^2 . $$ {#eq:opol-golub-welsch}
 :::
 
 ::: proof
 Theo @prop:opol-jacobi-matrix, vectơ $v(x_k) = (p_0, p_1(x_k), \dots, p_{n-1}(x_k))^T$ sinh ra không gian riêng ứng với $x_k$, và $|v(x_k)|^2 = 1/\lambda_n(x_k) = 1/w_k$. Vậy $u_k = \pm \sqrt{w_k} \; v(x_k)$. Phần tử đầu của $u_k$ có bình phương $w_k \, p_0^2 = w_k / \mu(\mathbb{R})$.
+:::
+
+::: lean prop:opol-golub-welsch
 :::
 
 ::: example ex:opol-three-weights (Ba trọng số)

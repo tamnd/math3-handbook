@@ -10,6 +10,9 @@ $$ \mathbb{P}(X_{n+1} \in B \mid \mathcal{F}_n) = P(X_n, B) \quad \text{almost s
 The law of $X_0$ is the initial law.
 :::
 
+::: lean def:mkv-kernel
+:::
+
 On a countable set $S$ with all subsets measurable, a kernel is a transition matrix: $P(x, y) = P(x, \{y\})$, and $P(x, B) = \sum_{y \in B} P(x, y)$. With $\mathcal{F}_n = \sigma(X_0, \ldots, X_n)$, @eq:mkv-chain is the Markov property of P1, @def:markov-chain.
 
 A kernel acts on bounded measurable functions $f$ on the right and on laws $\mu$ on the left:
@@ -46,6 +49,9 @@ For part 2, both sides of each identity are linear in $f$ and pass to increasing
 For part 3, @eq:mkv-chain says $\mathbb{E}[\mathbf{1}_B(X_{n+1}) \mid \mathcal{F}_n] = P\mathbf{1}_B(X_n)$. Simple functions and monotone convergence for conditional expectations extend it to $\mathbb{E}[f(X_{n+1}) \mid \mathcal{F}_n] = Pf(X_n)$. Then by the tower rule and induction on $m$,
 $$ \mathbb{E}[f(X_{n+m+1}) \mid \mathcal{F}_n] = \mathbb{E}\big[ \mathbb{E}[f(X_{n+m+1}) \mid \mathcal{F}_{n+m}] \bigm| \mathcal{F}_n \big] = \mathbb{E}[Pf(X_{n+m}) \mid \mathcal{F}_n] = P^m (Pf)(X_n) . $$
 By part 2, $P^m(Pf) = P^{m+1} f$.
+:::
+
+::: lean prop:mkv-kernel-compose
 :::
 
 Part 3 with $f = \mathbf{1}_{\{y\}}$ on a countable set gives $\mathbb{P}(X_{n+m} = y \mid X_n = x) = P^m(x, y)$, and $P^{m+k} = P^m P^k$ is the Chapman-Kolmogorov equation (P1, @thm:chapman-kolmogorov). The Go functions `KernelApply`, `MeasureApply` and `Compose` act on a finite set. For the walk with the matrix below and $f = (1, 2, 4)$ they give $Pf = (1.5, 2.25, 3)$ and $P^2 f = P(Pf) = (1.875, 2.25, 2.625)$:

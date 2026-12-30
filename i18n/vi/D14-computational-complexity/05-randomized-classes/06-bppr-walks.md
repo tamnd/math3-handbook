@@ -1,12 +1,12 @@
 ---
 title: "Bước ngẫu nhiên với ít bộ nhớ"
 source: content/D14-computational-complexity/05-randomized-classes/06-bppr-walks.md
-source_hash: "a6aa46b8"
+source_hash: "c7da5e4a"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong một đồ thị có đường đi từ $s$ tới $t$ hay không? Với các đồ thị có hướng, bài toán này là $\mathrm{NL}$-đầy đủ (@thm:spcx-path-nl-complete), và vào ngày 25 tháng 12 năm 2026 chưa ai biết một máy nào giải bài toán này với $O(\log n)$ ô. Trong một đồ thị vô hướng, mỗi bước đều có thể đi ngược lại, và không hành trình nào bị kẹt. Khi đó một hành trình chọn các bước của mình bằng đồng xu sẽ tới mọi đỉnh mà hành trình có thể tới được. Câu hỏi là việc này mất bao lâu.
+Trong một đồ thị có đường đi từ $s$ tới $t$ hay không? Với các đồ thị có hướng, bài toán này là $\mathrm{NL}$-đầy đủ (@thm:spcx-path-nl-complete), và vào ngày 25 tháng 12 năm 2026 chưa ai biết một máy tất định nào giải bài toán này với $O(\log n)$ ô. Trong một đồ thị vô hướng, mỗi bước đều có thể đi ngược lại, và không hành trình nào bị kẹt. Khi đó một hành trình chọn các bước của mình bằng đồng xu sẽ tới mọi đỉnh mà hành trình có thể tới được. Câu hỏi là việc này mất bao lâu.
 
 ## Hành trình và ma trận của hành trình
 

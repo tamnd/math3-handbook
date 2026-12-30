@@ -1,0 +1,9 @@
+title: "Giảm phương sai"
+budget: 28
+concepts: [antithetic-variates, control-variate, regression-estimator, stratified-estimator, neyman-allocation, latin-hypercube-sampling, conditional-monte-carlo, common-random-numbers]
+figures: [c13-vred-opening, c13-vred-antithetic, c13-vred-control, c13-vred-strata, c13-vred-latin, c13-vred-compare]
+sources: [owen2013, glasserman2003, hammersleymorton1956, harris1960, esary1967, neyman1934, mckay1979, owen1997, novak2016, mathlib2026]
+source: content/C13-monte-carlo-methods/03-variance-reduction/chapter.yaml
+source_hash: "0b7081a3"
+translator: agent
+reviewed_by: ""

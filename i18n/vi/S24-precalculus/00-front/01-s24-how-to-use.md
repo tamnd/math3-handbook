@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/S24-precalculus/00-front/01-s24-how-to-use.md
-source_hash: "914dae46"
+source_hash: "1e4c8af4"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Chương nào cũng có cùng các phần.
 
 Mỗi phát biểu trong cuốn sách này đều đi kèm một chứng minh. Một số chứng minh dùng đại số, như khi ta thêm bớt để được bình phương đầy đủ nhằm tìm tâm của một đường elip. Một số dùng hình học, như khi ta chỉ ra rằng một parabol phản xạ mỗi tia song song với trục của nó về tiêu điểm. Một số dùng phép quy nạp của S20.
 
-Các chương 8 đến 10 thì khác. Chúng hỏi điều gì xảy ra khi một bước ngày càng nhỏ đi, hoặc khi một dãy số kéo dài mãi mãi. Câu trả lời chính xác cho một câu hỏi như vậy là một giới hạn, và giới hạn có chỗ của nó trong N1. Trong cuốn sách này, ta làm việc với các bảng số và các hình vẽ, và ta chứng minh những gì có thể chứng minh bằng các công cụ của đại số. Khi sách nói rằng hệ số góc của $y = x^2$ tại $x = 3$ bằng 6, sách chỉ ra rằng hệ số góc của các cát tuyến tiến gần đến 6 bao nhiêu cũng được. N1 làm cho điều này chính xác.
+Các chương 8 đến 10 thì khác. Chúng hỏi điều gì xảy ra khi một bước ngày càng nhỏ đi, hoặc khi một dãy số kéo dài mãi mãi. Câu trả lời chính xác cho một câu hỏi như vậy là một giới hạn. Chương 8 bắt đầu với các bảng số và các hình vẽ. Sau đó chương này định nghĩa giới hạn của một dãy số bằng một dung sai $\varepsilon$ và một chỉ số $N$, và chứng minh các quy tắc về giới hạn. Các chương 9 và 10 làm việc với các giới hạn này. Khi sách nói rằng hệ số góc của $y = x^2$ tại $x = 3$ bằng 6, sách chứng minh rằng hệ số góc của các cát tuyến dần tới 6 khi các bước dần tới 0. Vì vậy hãy đọc Chương 8 trước các chương 9 và 10. N1 đi tiếp từ đó: cuốn sách ấy định nghĩa giới hạn của một hàm số, rồi từ đó định nghĩa đạo hàm và tích phân.
 
 ## Cần chuẩn bị gì
 

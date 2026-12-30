@@ -1,7 +1,7 @@
 ---
 title: "Các định lý ngược"
 source: content/N23-special-functions-asymptotics-approximation/13-jackson-and-bernstein/06-jkbn-inverse.md
-source_hash: "3342ab50"
+source_hash: "573b54be"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bây giờ ta biết $E_n^*(f)$ và hỏi về $f$. Ý tưởng là viết $f$ thành một tổng các hiệu của những xấp xỉ tốt nhất. Các bậc $2^k$ là lựa chọn thích hợp. Khi đó một khối có bậc nhiều nhất là $2^k$, và theo bất đẳng thức Bernstein, việc lấy đạo hàm của khối đó chỉ tốn một thừa số $2^k$.
 
-::: lemma lem:jkbn-blocks (Tổng của các khối) {lean="none: Mathlib không có bổ đề như vậy; bổ đề này sẽ có cùng với tệp Lean của tập này"}
+::: lemma lem:jkbn-blocks (Tổng của các khối)
 Cho $0 < \alpha \le 1$ và $A \ge 0$. Với $k \ge 0$, cho $P_k$ là một đa thức lượng giác bậc nhiều nhất là $2^k$ với $\lVert P_k \rVert \le A \, 2^{-k\alpha}$. Khi đó $g = \sum_{k \ge 0} P_k$ liên tục. Nếu $\alpha < 1$, thì có một $C$ chỉ phụ thuộc vào $\alpha$ sao cho $\omega(g, h) \le C A h^\alpha$ với $0 < h \le 1$. Nếu $\alpha = 1$, thì $\omega_2(g, h) \le 10 A h$ với $h > 0$.
 :::
 
@@ -26,13 +26,19 @@ $$ \omega_2(g, h) \le A h^2 \sum_{k=0}^m 2^k + 4A \sum_{k > m} 2^{-k} \le 2^{m+1
 Với $h > 1$ ta có $\omega_2(g, h) \le 4 \lVert g \rVert \le 8A$.
 :::
 
+::: lean lem:jkbn-blocks
+:::
+
 ## Hai định lý kết hợp với nhau
 
-::: theorem thm:jkbn-inverse (Bernstein, Zygmund) {lean="none: Mathlib không có định lý ngược nào của lý thuyết xấp xỉ; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:jkbn-inverse (Bernstein, Zygmund)
 Cho $f$ là một hàm liên tục có chu kỳ $2\pi$.
 
 1. Cho $0 < \alpha < 1$. Khi đó $E_n^*(f) = O(n^{-\alpha})$ với $n \to \infty$ khi và chỉ khi $f$ liên tục Hölder với số mũ $\alpha$.
 2. Ta có $E_n^*(f) = O(n^{-1})$ với $n \to \infty$ khi và chỉ khi $f$ thuộc lớp Zygmund.
+:::
+
+::: lean thm:jkbn-inverse
 :::
 
 Phần đi từ tốc độ đến hàm là **định lý ngược của lý thuyết xấp xỉ**.
@@ -57,7 +63,7 @@ Với $\alpha = 1$, ta có thể chờ đợi các hàm Lipschitz. Các hàm nà
 
 ## Các đạo hàm cấp cao hơn
 
-::: corollary cor:jkbn-inverse-smooth (Tốc độ khi có đạo hàm) {lean="none: Mathlib không có định lý ngược nào của lý thuyết xấp xỉ; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: corollary cor:jkbn-inverse-smooth (Tốc độ khi có đạo hàm)
 Cho $f$ là một hàm liên tục có chu kỳ $2\pi$, cho $r \ge 1$ là một số nguyên và $0 < \alpha \le 1$. Khi đó $E_n^*(f) = O(n^{-r-\alpha})$ với $n \to \infty$ khi và chỉ khi $f$ có đạo hàm liên tục $f^{(r)}$, và đạo hàm này liên tục Hölder với số mũ $\alpha$ (với $\alpha < 1$) hoặc thuộc lớp Zygmund (với $\alpha = 1$).
 :::
 
@@ -65,6 +71,9 @@ Cho $f$ là một hàm liên tục có chu kỳ $2\pi$, cho $r \ge 1$ là một 
 *Từ $f$ đến tốc độ.* Nếu $f^{(r)}$ liên tục, thì $r$ bước với @eq:jkbn-favard-step cho $E_n^*(f) \le (\frac{\pi}{2(n+1)})^r E_n^*(f^{(r)})$. Thừa số cuối cùng là $O(n^{-\alpha})$ theo @thm:jkbn-inverse.
 
 *Từ tốc độ đến $f$.* Ta lấy các khối của chứng minh trước. Bây giờ $\lVert P_k \rVert \le A \, 2^{-k(r + \alpha)}$ với một $A$ nào đó. Theo bất đẳng thức Bernstein, $\lVert P_k^{(j)} \rVert \le 2^{kj} \lVert P_k \rVert \le A \, 2^{-k(r - j + \alpha)}$ với $0 \le j \le r$. Vậy các chuỗi $\sum_k P_k^{(j)}$ hội tụ đều với mọi $j \le r$. Theo @thm:uniform-limit-derivative, dùng $r$ lần, $f^{(r)}$ tồn tại và bằng $\sum_k P_k^{(r)}$. Các khối $P_k^{(r)}$ thỏa mãn điều kiện của @lem:jkbn-blocks với $\alpha$.
+:::
+
+::: lean cor:jkbn-inverse-smooth
 :::
 
 Vậy đối với các hàm tuần hoàn, tốc độ và độ trơn là cùng một thông tin. Nói riêng, $f$ có đạo hàm mọi cấp khi và chỉ khi $n^s E_n^*(f) \to 0$ với mỗi $s$.

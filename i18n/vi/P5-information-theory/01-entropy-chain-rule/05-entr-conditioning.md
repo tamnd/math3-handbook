@@ -1,7 +1,7 @@
 ---
 title: "Việc lấy điều kiện không thể làm tăng entropy"
 source: content/P5-information-theory/01-entropy-chain-rule/05-entr-conditioning.md
-source_hash: "cedd1ccf"
+source_hash: "4e78aaa3"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ $$ H(X) = H(X) + H(f(X) \mid X) = H(X, f(X)) = H(f(X)) + H(X \mid f(X)) . $$
 Số hạng cuối ít nhất là 0. Theo @thm:entr-bounds, số hạng này bằng 0 khi và chỉ khi với mỗi $z$ có $\mathbb{P}(f(X) = z) > 0$, phân phối có điều kiện của $X$ khi biết $f(X) = z$ tập trung tại một chữ cái. Điều này có nghĩa là $f$ nhận giá trị $z$ tại đúng một chữ cái của giá. Vậy $f$ là đơn ánh trên giá.
 :::
 
-Nếu bạn chỉ biết một hàm của $Y$, thì bạn biết ít hơn về $X$. Cặp $(Y, f(Y))$ mang cùng thông tin như $Y$, nên phần 2 của @thm:entr-conditioning cho
+Nếu bạn chỉ biết một hàm của $Y$, thì bạn không biết nhiều hơn về $X$ so với khi biết chính $Y$. Cặp $(Y, f(Y))$ mang cùng thông tin như $Y$, nên phần 2 của @thm:entr-conditioning cho
 $$ H(X \mid Y) = H(X \mid Y, f(Y)) \le H(X \mid f(Y)) . $$ {#eq:entr-less-known}
 
 ::: check chk:entr-conditioning

@@ -1,7 +1,7 @@
 ---
 title: "Các tập trở thành phần tử"
 source: content/F8-model-theory/01-structures-theories/09-mstr-imaginaries.md
-source_hash: "7fcda48f"
+source_hash: "6bf85fb6"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Ngôn ngữ $\mathcal{L}^{\mathrm{eq}}$ là $\mathcal{L}$ cùng với một ký 
 Các phần tử của $M$ gọi là các phần tử *thực*. Một **phần tử ảo** (imaginary element) của $\mathfrak{M}$ là một phần tử $a / E$ của $\mathfrak{M}^{\mathrm{eq}}$. Các từ “thực” và “ảo” ở đây chỉ cho biết một phần tử thuộc loại cũ hay một loại mới, và không liên quan gì tới các số thực hay số ảo.
 :::
 
+::: lean def:mstr-eq
+:::
+
 Gọi $T^{\mathrm{eq}}$ là tập các $\mathcal{L}^{\mathrm{eq}}$-câu nói những điều sau.
 
 - Tập $P$ không rỗng, đóng với các hàm của $\mathcal{L}$, và chứa các hằng. Các tiên đề của $T$ đúng khi mọi lượng từ được giới hạn vào $P$.
@@ -65,6 +68,9 @@ Một *vị trí* của một số biến cho biết, với mỗi biến trong s
 Ta viết “đúng” và “sai” thành $\forall x \, (x = x)$ và phủ định của nó. Với các phép nối, ta kết hợp các công thức. Bây giờ cho $\psi = \exists z \, \chi$. Phần tử $z$ có một trong hữu hạn vị trí so với các biến khác. Nó nằm trong một trong các loại của $F$, hoặc bằng một trong các biến ở ngoài, hoặc ở ngoài và khác tất cả các biến đó. Vậy $\psi^*$ là tuyển của các công thức $\chi^*$ ứng với các vị trí này, với một lượng từ $\exists x$ trên một bộ đại diện nếu $z$ nằm trong một loại của $F$. Với vị trí cuối cùng không cần lượng từ, vì luôn có một phần tử như vậy và $\chi^*$ không phụ thuộc vào nó.
 :::
 
+::: lean prop:mstr-eq-formulas
+:::
+
 Mệnh đề này có ba hệ quả.
 
 - *Không có cấu trúc mới trên $M$.* Một tập các bộ phần tử thực định nghĩa được trong $\mathfrak{M}^{\mathrm{eq}}$ thì định nghĩa được trong $\mathfrak{M}$, với các đại diện của các lớp làm tham số.
@@ -85,6 +91,9 @@ Cho $e$ là một phần tử ảo của $\mathfrak{M}$. Một *mã* của $e$ l
 Cấu trúc $\mathfrak{M}$ có tính **khử phần tử ảo** nếu mỗi phần tử ảo của $\mathfrak{M}$ có một mã. Một lý thuyết có tính khử phần tử ảo nếu mỗi mô hình của nó có tính ấy.
 :::
 
+::: lean def:mstr-elimination-imaginaries
+:::
+
 ::: lemma lem:mstr-codes (Một tiêu chuẩn cho mã)
 Cho $X \subseteq M^n$ là lớp của $a$ đối với $E \in \mathcal{E}$, và cho $d \in M^m$. Khi đó $d$ là một mã của $a / E$ khi và chỉ khi có một $\mathcal{L}$-công thức $\psi(x, w)$ không có tham số sao cho $d$ là bộ $w \in M^m$ duy nhất với $\psi(\mathfrak{M}, w) = X$.
 :::
@@ -93,6 +102,9 @@ Cho $X \subseteq M^n$ là lớp của $a$ đối với $E \in \mathcal{E}$, và 
 Đặt $e = a / E$. Giả sử đã có $\psi$. Trong $\mathfrak{M}^{\mathrm{eq}}$, $d$ là bộ phần tử thực $w$ duy nhất sao cho với mọi bộ phần tử thực $x$, các công thức $\psi(x, w)$ và $\pi_E(x) = e$ tương đương với nhau. Vậy $d$ được xác định bởi một công thức với tham số $e$, và mỗi thành phần của $d$ nằm trong $\operatorname{dcl}(e)$. Ngoài ra, $e$ là phần tử $z$ duy nhất sao cho $z = \pi_E(x)$ với một bộ phần tử thực $x$ nào đó thỏa mãn $\psi(x, d)$. Vậy $e \in \operatorname{dcl}(d)$.
 
 Ngược lại, cho $d$ là một mã. Có các $\mathcal{L}^{\mathrm{eq}}$-công thức $\theta(z, w)$ và $\eta(w, z)$ sao cho $e$ là nghiệm duy nhất của $\theta(z, d)$ và $d$ là nghiệm duy nhất của $\eta(w, e)$ trong $M^m$. Theo @prop:mstr-eq-formulas có các $\mathcal{L}$-công thức $\theta^*(x, w)$ và $\eta^*(w, x)$ mà trên các bộ phần tử thực chúng nói cùng một điều như $\theta(\pi_E(x), w)$ và $\eta(w, \pi_E(x))$. Đặt $\psi(x, w)$ là $\theta^*(x, w) \wedge \eta^*(w, x)$. Công thức $\theta^*(x, d)$ định nghĩa $X$, và $\eta^*(d, x)$ đúng với mọi $x \in X$. Vậy $\psi(\mathfrak{M}, d) = X$. Nếu $\psi(\mathfrak{M}, w) = X$, thì $\eta^*(w, a)$ đúng, nên $w = d$.
+:::
+
+::: lean lem:mstr-codes
 :::
 
 ::: example ex:mstr-codes-field (Các mã trong một trường)
@@ -113,6 +125,9 @@ Cho $M$ là một tập vô hạn, trong ngôn ngữ không có ký hiệu nào,
 Lớp ấy là $X = \{(a, b), (b, a)\}$. Giả sử $d$ là một mã, và cho $\psi$ là công thức của @lem:mstr-codes. Một song ánh $\sigma \colon M \to M$ là một tự đẳng cấu, nên nó ánh xạ $\psi(\mathfrak{M}, d)$ lên $\psi(\mathfrak{M}, \sigma(d))$. Do đó $\sigma(X) = \psi(\mathfrak{M}, \sigma(d))$. Nếu $\sigma(X) = X$, thì $\sigma(d) = d$, vì $d$ là bộ duy nhất cho $X$.
 
 Trước hết, cho $\sigma$ đổi chỗ $a$ và $b$ và giữ cố định mọi điểm khác. Khi đó $\sigma(X) = X$, nên $\sigma(d) = d$, và cả $a$ lẫn $b$ đều không phải là thành phần của $d$. Bây giờ chọn $c \in M$ khác $a$, khác $b$ và khác mọi thành phần của $d$. Cho $\tau$ đổi chỗ $a$ và $c$. Khi đó $\tau(d) = d$, nên $\tau(X) = X$. Nhưng $\tau(X) = \{(c, b), (b, c)\}$, mâu thuẫn. Lập luận này bao gồm cả trường hợp $d$ là bộ rỗng.
+:::
+
+::: lean prop:mstr-pairs
 :::
 
 Chương 5 chứng minh rằng các trường đóng đại số có tính khử phần tử ảo. Chương 10 và Chương 12 làm việc trong $T^{\mathrm{eq}}$ vì lý do này: ở đó mỗi tập định nghĩa được có một mã.

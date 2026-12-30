@@ -12,6 +12,9 @@ A *$\forall\exists$-sentence* has the form $\forall x \, \exists y \, \theta(x, 
 An **inductive theory** is a theory that has the same models as some set of $\forall\exists$-sentences.
 :::
 
+::: lean def:cpct-inductive-theory
+:::
+
 Most axioms of algebra have this form. "Each element has an inverse", "each polynomial of degree 3 has a root" and "between two points there is a third one" are examples. So the theories of groups, of fields, of algebraically closed fields and of dense orders are inductive.
 
 ::: theorem thm:cpct-chang-los-suszko (Chang, Łoś and Suszko)
@@ -20,6 +23,9 @@ For an $\mathcal{L}$-theory $T$ the following are equivalent.
 1. $T$ is inductive.
 2. The union of each chain $(\mathfrak{M}_i)_{i \in I}$ of models of $T$, with any nonempty linear order $I$, is a model of $T$.
 3. The union of each chain $\mathfrak{M}_0 \subseteq \mathfrak{M}_1 \subseteq \mathfrak{M}_2 \subseteq \cdots$ of models of $T$ is a model of $T$.
+:::
+
+::: lean thm:cpct-chang-los-suszko
 :::
 
 The members of the chains are only substructures of each other. If they were elementary substructures, the union of a chain of models of $T$ would be a model of $T$ for each theory $T$ (@thm:mstr-elementary-chain).
@@ -34,6 +40,9 @@ Let $\mathfrak{M}$ be a model of $T_{\forall\exists}$. Then there are a model $\
 *The structure $\mathfrak{N}$.* Take names for the elements of $M$. Let $\Sigma$ consist of $T$ and of all universal sentences of $\mathcal{L}(M)$ that are true in $\mathfrak{M}_M$. In a finite part of $\Sigma$, the sentences of the second kind are together equivalent to one sentence $\psi(m)$ with a universal formula $\psi(x)$ and a tuple $m$ of different elements. If $T \cup \{\psi(m)\}$ had no model, then $T \models \forall x \, \neg \psi(x)$ by @lem:mstr-new-constants. This is equivalent to a $\forall\exists$-sentence, so it would be true in $\mathfrak{M}$. But $\mathfrak{M} \models \psi(m)$. By compactness $\Sigma$ has a model. A sentence without quantifiers is equivalent to a universal one, so the atomic diagram of $\mathfrak{M}$ is true in this model. By @prop:mstr-diagram we can take it as an extension $\mathfrak{N}$ of $\mathfrak{M}$.
 
 *The structure $\mathfrak{M}'$.* Take names for the elements of $N$, and let $\Sigma'$ be $\operatorname{Diag}_{\mathrm{el}}(\mathfrak{M}) \cup \operatorname{Diag}(\mathfrak{N})$, where an element of $M$ has the same name in both sets. The sentences of $\operatorname{Diag}(\mathfrak{N})$ in a finite part have a conjunction $\theta(m, n)$ without quantifiers, where $m$ is a tuple in $M$ and $n$ is a tuple of different elements of $N \setminus M$. So $\mathfrak{N} \models \exists y \, \theta(m, y)$. If this were false in $\mathfrak{M}$, then the universal sentence $\forall y \, \neg \theta(m, y)$ would be in $\Sigma$, and it would be true in $\mathfrak{N}$, a contradiction. So $\mathfrak{M} \models \exists y \, \theta(m, y)$, and there is a tuple $n'$ in $M$ with $\mathfrak{M} \models \theta(m, n')$. Give the names of $n$ the values $n'$. Then $\mathfrak{M}$ satisfies the finite part. By compactness $\Sigma'$ has a model. By @prop:mstr-diagram, applied to $\mathfrak{N}$, we can take it as an extension $\mathfrak{M}'$ of $\mathfrak{N}$ in which each name has its own element as value. The elementary diagram of $\mathfrak{M}$ is true in it, so $\mathfrak{M} \preccurlyeq \mathfrak{M}'$.
+:::
+
+::: lean lem:cpct-sandwich
 :::
 
 ::: figure fig:cpct-sandwich {fig=f8-cpct-sandwich width=0.95}

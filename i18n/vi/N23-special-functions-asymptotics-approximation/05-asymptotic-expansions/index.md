@@ -1,7 +1,7 @@
 ---
 title: "Khai triển tiệm cận và bổ đề Watson"
 source: content/N23-special-functions-asymptotics-approximation/05-asymptotic-expansions/index.md
-source_hash: "3468639e"
+source_hash: "cdec8d6a"
 translator: agent
 reviewed_by: ""
 ---

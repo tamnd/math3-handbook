@@ -1,7 +1,7 @@
 ---
 title: "Siêu tích không có chỗ trống"
 source: content/F8-model-theory/03-ultraproducts/04-ulpr-saturation.md
-source_hash: "66d5b8c7"
+source_hash: "77240612"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ Chứng minh tổng quát cũng làm như vậy: tại mỗi chỉ số, ta th�
 Một **siêu lọc không đầy đủ đếm được** trên $I$ là một siêu lọc $U$ trên $I$ sao cho có các tập $X_0, X_1, X_2, \dots$ trong $U$ với $\bigcap_{n \in \mathbb{N}} X_n = \emptyset$.
 :::
 
+::: lean def:ulpr-countably-incomplete
+:::
+
 Nếu ta thay $X_n$ bằng $X_0 \cap \dots \cap X_n$, thì các tập mới vẫn nằm trong $U$, và chúng tạo thành một dãy giảm $X_0 \supseteq X_1 \supseteq \cdots$ có giao rỗng. Khi đó với mỗi $i \in X_0$ có một tập $X_n$ cuối cùng chứa $i$. Một siêu lọc không chính trên $\mathbb{N}$ là không đầy đủ đếm được, với $X_n = \{n, n + 1, \dots\}$. Mỗi siêu lọc chính quy là không đầy đủ đếm được: không chỉ số nào thuộc vô hạn phần tử của $E$, nên ta lấy vô hạn phần tử khác nhau của $E$. Một siêu lọc chính không phải là siêu lọc không đầy đủ đếm được. Những ví dụ khác về các siêu lọc không có tính chất này cần các tập rất lớn, và các tiên đề của ZFC không chứng minh được rằng những siêu lọc ấy tồn tại [@keisler2010, Mục 5].
 
 ## Một tập đếm được các điều kiện
 
 ::: theorem thm:ulpr-countable-saturation (Một số đếm được các điều kiện có nghiệm chung)
 Cho $\mathcal{L}$ đếm được, cho $U$ là một siêu lọc không đầy đủ đếm được trên $I$, và đặt $\mathfrak{M} = \prod_{i \in I} \mathfrak{M}_i / U$. Cho $A \subseteq M$ đếm được, và cho $\Sigma(x)$ là một tập $\mathcal{L}(A)$-công thức theo các biến $x = (x_1, \dots, x_k)$. Nếu với mỗi tập hữu hạn $\Sigma_0 \subseteq \Sigma$ có một bộ trong $M^k$ thỏa mãn mọi công thức của $\Sigma_0$, thì có một bộ trong $M^k$ thỏa mãn mọi công thức của $\Sigma$.
+:::
+
+::: lean thm:ulpr-countable-saturation
 :::
 
 Chứng minh chọn một nghiệm trong mỗi nhân tử, như ở @fig:ulpr-saturation.

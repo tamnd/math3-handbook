@@ -1,5 +1,5 @@
 title: "Orthogonal polynomials"
-budget: 52
+budget: 54
 concepts: [orthonormal-polynomials-of-measure, christoffel-darboux-formula, christoffel-function, jacobi-matrix, gauss-rule-of-measure, favard-theorem, moment-problem, jacobi-polynomial, gegenbauer-polynomial, laguerre-polynomial, mehler-heine-formula]
 figures: [n23-opol-simpson, n23-opol-interlacing, n23-opol-christoffel, n23-opol-matrix, n23-opol-stieltjes, n23-opol-families, n23-opol-mehler, n23-opol-legendre, n23-opol-heine]
 sources: [szego1939, gautschi2004, andrewsaskeyroy1999, stieltjes1894, golubwelsch1969, golubmeurant2010, simon1998, mehler1868, deiftitskrasovsky2011, lubinsky2009, trefethen2019, olver2026, mathlib2026]

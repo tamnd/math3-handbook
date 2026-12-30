@@ -18,6 +18,9 @@ $$ \mathbb{E}[M_k - M_{k-1} \mid \mathcal{F}_{k-1}] = \mathbb{E}[X_k - X_{k-1} \
 since $A_k - A_{k-1}$ is $\mathcal{F}_{k-1}$-measurable. For the uniqueness, let $X_0 + M + A = X_0 + M' + A'$ be two such decompositions. Then $D = M - M' = A' - A$ is a predictable martingale with $D_0 = 0$, so $D_n = \mathbb{E}[D_n \mid \mathcal{F}_{n-1}] = D_{n-1}$, and $D_n = 0$ by induction. Finally, $A_{n+1} - A_n = \mathbb{E}[X_{n+1} - X_n \mid \mathcal{F}_n]$ is $\ge 0$ exactly when the submartingale inequality holds at time $n$.
 :::
 
+::: lean thm:mart-doob-decomposition
+:::
+
 This is the **Doob decomposition** of $X$, and $A$ is its compensator. For a martingale $M$ with each $M_n \in L^2$, the submartingale $M_n^2$ has the compensator
 $$ \langle M \rangle_n = \sum_{k=1}^n \mathbb{E}\big[(M_k - M_{k-1})^2 \bigm| \mathcal{F}_{k-1}\big] , $$
 since $\mathbb{E}[M_k^2 - M_{k-1}^2 \mid \mathcal{F}_{k-1}] = \mathbb{E}[(M_k - M_{k-1})^2 \mid \mathcal{F}_{k-1}]$ by expanding $M_k^2 = \big(M_{k-1} + (M_k - M_{k-1})\big)^2$. This is the predictable quadratic variation, and $\mathbb{E}[M_n^2] = \mathbb{E}[M_0^2] + \mathbb{E}[\langle M \rangle_n]$. For the fair walk $\langle S \rangle_n = n$.
@@ -39,6 +42,9 @@ $$ \lambda \, \mathbb{P}(\bar X_n \ge \lambda) \le \mathbb{E}\big[X_n \mathbf{1}
 Let $A = \{\bar X_n \ge \lambda\}$, and let $\tau = \min\{k : X_k \ge \lambda\} \wedge n$, a stopping time with $\tau \le n$. On $A$, $X_\tau \ge \lambda$. Off $A$, $\tau = n$ and $X_\tau = X_n$. Part 1 of @thm:mart-optional-stopping gives
 $$ \mathbb{E}[X_n] \ge \mathbb{E}[X_\tau] = \mathbb{E}[X_\tau \mathbf{1}_A] + \mathbb{E}[X_n \mathbf{1}_{A^c}] \ge \lambda \, \mathbb{P}(A) + \mathbb{E}[X_n \mathbf{1}_{A^c}] . $$
 Subtract $\mathbb{E}[X_n \mathbf{1}_{A^c}]$ from both sides. The last bound holds since $X_n \le X_n^+$.
+:::
+
+::: lean thm:mart-doob-maximal
 :::
 
 For a martingale $(M_n)$ and $p \ge 1$ with $\mathbb{E}\lvert M_n \rvert^p < \infty$ for each $n$, the process $\lvert M_n \rvert^p$ is a submartingale (@prop:mart-convex). The theorem gives
@@ -63,7 +69,7 @@ Doob's maximal inequality for a fair walk of $100$ steps. (a) One path of $\lver
 
 Integrated over $\lambda$, the maximal inequality gives **Doob's $L^p$ inequality** for the moments of the maximum.
 
-::: theorem thm:mart-doob-lp (Doob's $L^p$ inequality)
+::: theorem thm:mart-doob-lp (Doob's $L^p$ inequality) {lean="none: Mathlib has the maximal inequality of Doob, but not his inequality for the powers, and this library has not proved it yet"}
 Let $p > 1$, and let $(X_n)$ be a nonnegative submartingale with $\mathbb{E}[X_k^p] < \infty$ for each $k$. Then
 $$ \mathbb{E}\Big[\max_{k \le n} X_k^p\Big] \le \Big(\frac{p}{p - 1}\Big)^p \, \mathbb{E}[X_n^p] . $$
 For a martingale $(M_n)$ with each $M_k \in L^p$, the same holds with $\lvert M_k \rvert$ in place of $X_k$.

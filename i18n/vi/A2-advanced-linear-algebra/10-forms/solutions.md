@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A2-advanced-linear-algebra/10-forms/solutions.md
-source_hash: "9c36a3bd"
+source_hash: "12296f95"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,7 +111,7 @@ Lấy một cơ sở $v_1, \dots, v_n$ như trong @thm:form-hermitian-inertia. C
 :::
 
 ::: hint exr:form-witt-cancellation
-Nhờ một cơ sở trực giao của $Q$, chỉ cần giản ước một dạng $ax^2$ một chiều với $a \neq 0$. Khi đó toàn bộ không gian có một dạng $\Phi$ và hai vectơ $u$ và $w$ với $\Phi(u) = \Phi(w) = a$, và $Q_1$ và $Q_2$ là $\Phi$ trên $u^\perp$ và trên $w^\perp$. Vì $\Phi(u + w) + \Phi(u - w) = 4a \neq 0$, một trong hai số khác 0. Chứng tỏ rằng $s_{u-w}$ đưa $u$ tới $w$ trong trường hợp thứ nhất, và $s_ws_{u+w}$ làm điều đó trong trường hợp thứ hai. Ánh xạ này giữ nguyên $\Phi$, nên nó đưa $u^\perp$ tới $w^\perp$.
+Nhờ một cơ sở trực giao của $Q$, chỉ cần giản ước một dạng $ax^2$ một chiều với $a \neq 0$. Khi đó toàn bộ không gian có một dạng $\Phi$ và hai vectơ $u$ và $w$ với $\Phi(u) = \Phi(w) = a$, và $Q_1$ và $Q_2$ là $\Phi$ trên $u^\perp$ và trên $w^\perp$. Vì $\Phi(u + w) + \Phi(u - w) = 4a \neq 0$, một trong hai số khác 0. Chứng tỏ rằng $s_{u-w}$ đưa $u$ tới $w$ nếu $\Phi(u - w) \neq 0$, và $s_ws_{u+w}$ làm điều đó nếu $\Phi(u + w) \neq 0$. Ánh xạ này giữ nguyên $\Phi$, nên nó đưa $u^\perp$ tới $w^\perp$.
 :::
 
 ::: hint exr:form-finite-field

@@ -1,7 +1,7 @@
 ---
 title: Quá trình Gauss và định nghĩa
 source: content/P3-probability-theory/13-brownian-motion/02-brown-definition.md
-source_hash: "159081ae"
+source_hash: "6f478670"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các giới hạn trong @prop:brown-walk-fdd là các vectơ Gauss với hiệp 
 
 ::: definition def:brown-gaussian-process (Quá trình Gauss)
 Cho $T$ là một tập hợp. Một họ $(X_t)_{t \in T}$ các biến ngẫu nhiên trên cùng một không gian xác suất là một **quá trình Gauss** nếu với mọi $t_1, \ldots, t_m \in T$ vectơ $(X_{t_1}, \ldots, X_{t_m})$ là một vectơ Gauss (@def:lind-gaussian-vector). Hàm kỳ vọng của nó là $\mu(t) = \mathbb{E} X_t$, và hàm hiệp phương sai của nó là $c(s, t) = \operatorname{Cov}(X_s, X_t)$.
+:::
+
+::: lean def:brown-gaussian-process
 :::
 
 Phân phối của một vectơ Gauss được xác định bởi kỳ vọng và hiệp phương sai của nó. Vậy $\mu$ và $c$ xác định mọi phân phối $\mathbb{P}\big((X_{t_1}, \ldots, X_{t_m}) \in A\big)$, tức các phân phối hữu hạn chiều của quá trình. Hàm hiệp phương sai là nửa xác định dương: với $a_1, \ldots, a_m \in \mathbb{R}$,
@@ -33,6 +36,9 @@ Một họ $(B_t)_{t \ge 0}$ các biến ngẫu nhiên là một **chuyển đ�
 2. với hầu hết $\omega$, quỹ đạo $t \mapsto B_t(\omega)$ liên tục trên $[0, \infty)$.
 :::
 
+::: lean def:brown-brownian
+:::
+
 Vì $\operatorname{Var} B_0 = 0$, ta có $B_0 = 0$ hầu chắc chắn. Định nghĩa tương đương thông dụng dùng các số gia.
 
 ::: proposition prop:brown-increments (Chuyển động Brown qua các số gia)
@@ -45,6 +51,9 @@ $$ \operatorname{Cov}(B_{t_i} - B_{t_{i-1}}, B_{t_j} - B_{t_{j-1}}) = t_i - t_i 
 Theo @prop:lind-uncorrelated-independent các số gia độc lập.
 
 Ngược lại, các biến chuẩn độc lập tạo thành một vectơ Gauss, vì hàm đặc trưng của vectơ là tích của các thừa số $e^{-u_i^2 (t_i - t_{i-1})/2}$. Với $0 < t_1 < \cdots < t_m$ vectơ $(B_{t_1}, \ldots, B_{t_m})$ là ảnh của các số gia qua ma trận gồm các số một ở dưới đường chéo. Vậy nó là vectơ Gauss với hiệp phương sai $\min(t_i, t_j)$, theo phép tính ở cuối chứng minh của @prop:brown-walk-fdd. Mọi tập hữu hạn các thời điểm đều sắp xếp được về dạng này, khi thêm $B_0 = 0$.
+:::
+
+::: lean prop:brown-increments
 :::
 
 Vậy $B_t - B_s \sim N(0, t - s)$ với $s < t$, và số gia trên một khoảng thời gian $h$ có độ lớn $\sqrt{h}$, lớn hơn $h$ rất nhiều khi $h$ nhỏ. Điều này đã gợi ý rằng các quỹ đạo gồ ghề. Trong Mathlib, phần 1 của định nghĩa là `ProbabilityTheory.IsPreBrownianReal`, và `IsBrownianReal` thêm điều kiện quỹ đạo liên tục.

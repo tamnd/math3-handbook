@@ -1,7 +1,7 @@
 ---
 title: "Tối ưu hóa trên rất nhiều bất đẳng thức"
 source: content/C7-combinatorial-optimization/02-polyhedra-duality/08-pldy-separation.md
-source_hash: "4bd21147"
+source_hash: "f81ed074"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mục này cho thấy một câu trả lời ngắn như thế là đủ để t
 
 ::: definition def:pldy-separation-problem (Bài toán tách)
 Cho $K \subseteq \mathbb{R}^n$ là một tập lồi. **Bài toán tách** của $K$ là: cho một điểm $y \in \mathbb{R}^n$, hãy trả lời rằng $y \in K$, hoặc tìm một hàng $c$ với $cx < cy$ cho mọi $x \in K$. Một *thủ tục tách* của $K$ là một thuật toán giải bài toán này.
+:::
+
+::: lean def:pldy-separation-problem
 :::
 
 Với một tập lồi đóng, có một hàng như thế cho mỗi $y \notin K$ theo @thm:cvxs-separation. Với một tập đa diện cho bởi một họ bất đẳng thức, một bất đẳng thức bị vi phạm $ax \le \beta < ay$ của họ là một câu trả lời. Thủ tục này thường là một thuật toán tổ hợp. Chẳng hạn, lấy một điểm $x \ge 0$ và các ràng buộc “$x(\delta(U)) \ge 1$ với mỗi tập $U$ chứa $s$ và không chứa $t$”. Chỉ cần một lần tính lát cắt nhỏ nhất giữa $s$ và $t$, với các khả năng thông qua $x$, là tách được chúng.

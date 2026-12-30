@@ -1,7 +1,7 @@
 ---
 title: "Một định nghĩa cho cả ba đường cong"
 source: content/S24-precalculus/05-focus-directrix/03-fdx-eccentricity.md
-source_hash: "9822b252"
+source_hash: "bfb21d1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Vậy $a = 2$, $b = \sqrt{3}$ và $c = \sqrt{4 - 3} = 1$. Tâm là $(1, 0)$, cá
 :::
 
 ::: pitfall pit:fdx-ratio (Một tỉ số, không phải một hiệu)
-Tâm sai so sánh hai khoảng cách bằng phép chia: $PF = e \cdot d(P, \ell)$, nên $e = \frac{PF}{d(P, \ell)}$ với mọi điểm của đường cong. Một đường cong có $PF - d(P, \ell)$ cố định là một đường cong khác, và chỉ với giá trị 0 thì nó mới là một đường cônic.
+Tâm sai so sánh hai khoảng cách bằng phép chia: $PF = e \cdot d(P, \ell)$, nên $e = \frac{PF}{d(P, \ell)}$ với mọi điểm của đường cong. Nếu hiệu $PF - d(P, \ell)$ cố định và khác 0 thì tỉ số thay đổi từ điểm này sang điểm khác, và đường cong không có số $e$ như vậy ứng với $F$ và $\ell$ này. Chẳng hạn, $F = (0, 0)$, đường chuẩn $x = -1$ và hiệu $\frac{1}{2}$ cho đường cong $y^2 = 3x + \frac{9}{4}$. Đó là một parabol có tiêu điểm $F$, nhưng đường chuẩn của nó là đường thẳng $x = -\frac{3}{2}$.
 :::
 
 ## Tâm sai quyết định hình dạng

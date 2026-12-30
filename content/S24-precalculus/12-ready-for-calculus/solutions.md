@@ -79,7 +79,7 @@ The terms are $0.6065$, $0.5452$, $0.5797$, $0.5601$, $0.5712$, $0.5649$. They l
 :::
 
 ::: solution exr:rfc-secant-3x
-$s(0.1) = 1.1612$, $s(-0.1) = 1.0404$, $s(0.01) = 1.1047$ and $s(-0.01) = 1.0926$. The proof of @prop:rfc-secant works with 3 in place of 2, so the slope lies between $1.0926$ and $1.1047$. It is $\ln 3 = 1.0986$.
+$s(0.1) = 1.1612$, $s(-0.1) = 1.0404$, $s(0.01) = 1.1047$ and $s(-0.01) = 1.0926$. The first part of the proof of @prop:rfc-secant works with 3 in place of 2, so the slope lies between $1.0926$ and $1.1047$. It is $\ln 3 = 1.0986$.
 :::
 
 ::: solution exr:rfc-secant-sym

@@ -1,7 +1,7 @@
 ---
 title: "Một mô hình duy nhất ở một cỡ"
 source: content/F8-model-theory/01-structures-theories/07-mstr-vaught.md
-source_hash: "17b67d5b"
+source_hash: "4a17d2fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $T$ là một tập $\mathcal{L}$-câu có mô hình và không có mô hìn
 
 ::: proof
 Giả sử $T$ không đầy đủ. Khi đó có một câu $\sigma$ sao cho $T \models \sigma$ không đúng và $T \models \neg \sigma$ cũng không đúng. Vậy $T \cup \{\neg \sigma\}$ có một mô hình, và $T \cup \{\sigma\}$ có một mô hình. Cả hai mô hình đều vô hạn, vì $T$ không có mô hình hữu hạn. Theo @cor:mstr-each-size, hai tập câu ấy lần lượt có các mô hình $\mathfrak{M}$ và $\mathfrak{N}$ ở cỡ $\kappa$. Đây là các mô hình của $T$, nên chúng đẳng cấu với nhau. Nhưng $\sigma$ sai trong $\mathfrak{M}$ và đúng trong $\mathfrak{N}$, mâu thuẫn.
+:::
+
+::: lean thm:mstr-vaught
 :::
 
 Điều kiện về các mô hình hữu hạn là cần thiết (@exr:mstr-finite-models).
@@ -55,6 +58,9 @@ Cho $K$ hữu hạn. Một không gian vô hạn có $\delta$ vô hạn, và c�
 *Phần 5.* Gọi $k$ là trường nguyên tố, tức là $\mathbb{Q}$ hoặc $\mathbb{F}_p$. Một trường đóng đại số $F$ có đặc số $p$ được xác định, sai khác một đẳng cấu, bởi cỡ $\delta$ của một cơ sở siêu việt $B$ trên $k$ (@prop:aclo-closed-isomorphic), và $\delta$ không phụ thuộc vào $B$ (@thm:aclo-degree-invariant). Mỗi bản số $\delta$ đều xuất hiện: lấy một bao đóng đại số (@thm:aclo-existence) của một trường các hàm hữu tỉ trên $k$ theo $\delta$ biến. Trường $k(B)$ có cỡ không vượt quá $\aleph_0 + \delta$. Vậy có nhiều nhất $\aleph_0 + \delta$ đa thức trên $k(B)$, và mỗi phần tử của $F$ là một trong hữu hạn nghiệm của một trong các đa thức ấy. Vì $F$ vô hạn và chứa $B$, cỡ của nó là $\max(\aleph_0, \delta)$. Vậy cỡ $\aleph_0$ đạt được với $\delta = 0, 1, 2, \dots$ và với $\delta = \aleph_0$, còn một cỡ $\kappa$ không đếm được chỉ đạt được với $\delta = \kappa$.
 
 *Tính đầy đủ.* Các lý thuyết này có mô hình và không có mô hình hữu hạn. Theo @thm:mstr-vaught, chỉ cần tìm một cỡ không nhỏ hơn cỡ của ngôn ngữ và có đúng một mô hình. Lấy $\aleph_0$ cho $T_\infty$, cho $T_K$ với $K$ hữu hạn, và cho $\operatorname{DLO}$. Lấy bản số kế tiếp của $\lvert K \rvert$ cho $T_K$ với $K$ vô hạn, và $\aleph_1$ cho $\operatorname{ACF}_p$.
+:::
+
+::: lean prop:mstr-spectra
 :::
 
 Vậy một câu của $\mathcal{L}_K$ không thể phân biệt một đường thẳng với một mặt phẳng trên $\mathbb{Q}$, như Mục 1.1 đã khẳng định.

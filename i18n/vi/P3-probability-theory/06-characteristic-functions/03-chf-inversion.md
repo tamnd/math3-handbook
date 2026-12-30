@@ -1,7 +1,7 @@
 ---
 title: Công thức nghịch đảo và tính duy nhất
 source: content/P3-probability-theory/06-characteristic-functions/03-chf-inversion.md
-source_hash: "165183f0"
+source_hash: "84628377"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,12 +30,18 @@ trong đó $\operatorname{sgn}(\theta)$ bằng $1$, $0$ hoặc $-1$ tùy theo $\
 Giới hạn $S(T) \to \frac{\pi}{2}$ là @exr:mct-sinc-limit. Phần 1 của bài tập đó với $h(x) = 1/x$ cho $\lvert S(T') - S(T) \rvert \le 2/T$ với $T' > T > 0$, nên $\lvert S(T) - \frac{\pi}{2} \rvert \le 2/T$. Do đó $\lvert S(T) \rvert \le \frac{\pi}{2} + 2 < 4$ với $T \ge 1$. Với $T < 1$, bất đẳng thức $\lvert \sin x / x \rvert \le 1$ cho $\lvert S(T) \rvert \le 1$. Với $\theta > 0$, đặt $y = \theta x$. Với $\theta < 0$, dùng $\sin(\theta x) = -\sin(\lvert \theta \rvert x)$. Với $\theta = 0$, cả hai vế đều bằng $0$.
 :::
 
+::: lean lem:chf-sine-integral
+:::
+
 ## Công thức nghịch đảo
 
 ::: theorem thm:chf-inversion (Công thức nghịch đảo)
 Cho $\mu$ là một độ đo xác suất trên $\mathbb{R}$ với hàm đặc trưng $\varphi$. Với các số thực $a < b$,
 $$ \lim_{T \to \infty} \frac{1}{2\pi} \int_{-T}^{T} \frac{e^{-ita} - e^{-itb}}{it} \, \varphi(t) \, dt = \mu\big((a, b)\big) + \tfrac12 \mu(\{a\}) + \tfrac12 \mu(\{b\}) . $$
 Tại $t = 0$, phân thức nhận giá trị $b - a$, tức là giới hạn của nó.
+:::
+
+::: lean thm:chf-inversion
 :::
 
 Ta gọi công thức này là **công thức nghịch đảo**. Lévy chứng minh nó năm 1925. Phân thức là một tích phân trên $[a, b]$:
@@ -64,6 +70,9 @@ Một độ đo xác suất có ít hơn $n$ điểm với khối lượng lớn
 Cố định $b \in D$ và cho $a_n \in D$ giảm về $-\infty$. Theo tính liên tục từ dưới của độ đo, $\mu((-\infty, b]) = \lim_n \mu((a_n, b]) = \nu((-\infty, b])$. Vậy các hàm phân phối $F_\mu$ và $F_\nu$ trùng nhau trên $D$. Với $x$ bất kỳ, chọn $b_n \in D$ giảm về $x$. Cả hai hàm đều liên tục phải, nên $F_\mu(x) = F_\nu(x)$. Theo @thm:pspace-law-unique, $\mu = \nu$.
 :::
 
+::: lean thm:chf-uniqueness
+:::
+
 Vậy giờ đây @prop:chf-sum chứng minh được các sự kiện về phân phối. Tổng của các biến Poisson độc lập với kỳ vọng $\lambda$ và $\kappa$ là biến Poisson với kỳ vọng $\lambda + \kappa$. Tổng của các biến chuẩn độc lập $N(m_1, s_1^2)$ và $N(m_2, s_2^2)$ là $N(m_1 + m_2, s_1^2 + s_2^2)$, vì $e^{itm_1 - s_1^2 t^2/2} e^{itm_2 - s_2^2 t^2/2}$ là hàm đặc trưng của phân phối đó. Ngoài ra, $\varphi$ thực khi và chỉ khi $X$ và $-X$ có cùng phân phối, theo phần 2 của @prop:chf-basic.
 
 ## Hàm đặc trưng khả tích
@@ -81,6 +90,9 @@ $$ \mu\big((a, b)\big) + \tfrac12 \mu(\{a\}) + \tfrac12 \mu(\{b\}) = \frac{1}{2\
 Vế phải không vượt quá $(b - a) C / (2\pi)$. Cố định $a$ và cho $b$ giảm về $a$. Vế trái ít nhất bằng $\frac12 \mu(\{a\})$, nên $\mu(\{a\}) = 0$. Do đó $\mu$ không có nguyên tử. Trên $[a, b] \times \mathbb{R}$, hàm dưới dấu tích phân $e^{-itu} \varphi(t)$ bị chặn bởi $\lvert \varphi(t) \rvert$, một hàm khả tích, nên @thm:fub-fubini cho phép đổi thứ tự các tích phân trong @eq:chf-inversion-integrable:
 $$ \mu\big((a, b]\big) = \int_a^b f(u) \, du . $$
 Vế trái là số thực và lớn hơn hoặc bằng $0$ với mọi $a < b$. Vì $f$ liên tục, phần ảo của nó bằng $0$ và $f \ge 0$: nếu không, một khoảng ngắn sẽ cho một tích phân không thực, hoặc âm. Cho $\lambda_f(B) = \int_B f \, du$. Cho $a \to -\infty$ và $b \to \infty$, theo định lý hội tụ đơn điệu (@thm:mct-monotone), ta được $\lambda_f(\mathbb{R}) = 1$. Vậy $\lambda_f$ và $\mu$ là các độ đo xác suất trùng nhau trên π-hệ các khoảng $(a, b]$. Theo @thm:pspace-law-unique, $\mu = \lambda_f$.
+:::
+
+::: lean prop:chf-density
 :::
 
 Phân phối đều trên $[-1, 1]$ có mật độ, nhưng $\int \lvert \sin t / t \rvert \, dt = \infty$ (@prop:lint-sinc). Vậy điều kiện này là đủ nhưng không cần. Một mật độ có bước nhảy không thể có $\varphi$ khả tích, vì mật độ của @prop:chf-density liên tục.
@@ -106,11 +118,14 @@ $$ g_T(y) = \frac{1}{2T} \int_{-T}^{T} e^{ity} \, dt = \frac{\sin Ty}{Ty} \qquad
 Do đó $\lvert g_T \rvert \le 1$ và $g_T(y) \to 0$ với $y \ne 0$. Theo định lý hội tụ bị chặn, giới hạn là $\mu(\{a\})$.
 :::
 
+::: lean prop:chf-atoms
+:::
+
 Với phân phối Bernoulli có $p = 0.3$ và $a = 1$, ta có $e^{-it} \varphi(t) = 0.7 e^{-it} + 0.3$, và trung bình trên $[-T, T]$ là $0.3 + 0.7 \frac{\sin T}{T}$. Nó dần về $0.3$, khối lượng tại $1$. Với một phân phối có mật độ, mọi giới hạn đều bằng $0$.
 
 ## Nghịch đảo trên máy tính
 
-::: algorithm alg:chf-inversion (Nghịch đảo bằng phương pháp số)
+::: algorithm alg:chf-inversion (Nghịch đảo bằng phương pháp số) {lean="none: được các phép thử Go kiểm tra"}
 Cho trước $\varphi$, một điểm $x$, một ngưỡng cắt $T$ và một số bước $m$, trả về giá trị của công thức hình thang cho $\frac{1}{2\pi} \int_{-T}^{T} e^{-itx} \varphi(t) \, dt$ với bước $h = 2T/m$, chỉ lấy phần thực.
 
 ```go file=examples/P3/charfn/charfn.go region=inversion
