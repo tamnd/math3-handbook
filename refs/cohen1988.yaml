@@ -1,0 +1,12 @@
+key: cohen1988
+type: article
+authors: [Joel E. Cohen]
+title: Subadditivity, Generalized Products of Random Matrices and Operations Research
+journal: SIAM Review
+volume: 30
+number: 1
+pages: 69-86
+year: 1988
+doi: 10.1137/1030002
+open: false
+note: A survey. Theorem A on pp. 69-70 is the subadditive lemma with its proof. Theorem C on p. 72 states the theorem of Furstenberg and Kesten on the growth of products of stationary random matrices.
