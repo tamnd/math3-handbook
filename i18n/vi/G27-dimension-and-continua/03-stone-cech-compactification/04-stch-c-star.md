@@ -52,7 +52,7 @@ Cho $\mathbb{R}^* = \beta \mathbb{R} \setminus \mathbb{R}$, $A = [1, \infty)$ v�
 ## Không gian cực không liên thông
 
 ::: definition def:stch-extremally-disconnected (Không gian cực không liên thông) {lean="none: Mathlib has the class ExtremallyDisconnected; the tie waits for Math3/G27/Ch03StoneCech.lean"}
-Một không gian là cực không liên thông khi bao đóng của mỗi tập mở là tập mở.
+Một không gian là cực không liên thông (extremally disconnected) khi bao đóng của mỗi tập mở là tập mở.
 :::
 
 Trong một không gian như vậy, hai tập mở rời nhau $U, V$ có các bao đóng rời nhau: $\overline{U}$ mở và không giao $V$, nên nó không giao $\overline{V}$.
@@ -70,7 +70,7 @@ Trong một không gian Hausdorff cực không liên thông, mỗi dãy hội t�
 :::
 
 ::: proof
-Cho $x_n \to x$ với $x_n \ne x$ với vô hạn chỉ số $n$. Theo @prop:tcpt-unique-limits, một giá trị $y \ne x$ chỉ xuất hiện hữu hạn lần. Vậy có một dãy con $(y_k)$ gồm các điểm đôi một khác nhau, tất cả đều khác $x$, với $y_k \to x$. Với mỗi $k$, chọn các tập mở rời nhau $G_k \ni y_k$ và $H_k \ni x$.
+Cho $x_n \to x$ sao cho $x_n \ne x$ với vô hạn chỉ số $n$. Theo @prop:tcpt-unique-limits, một giá trị $y \ne x$ chỉ xuất hiện hữu hạn lần. Vậy có một dãy con $(y_k)$ gồm các điểm đôi một khác nhau, tất cả đều khác $x$, với $y_k \to x$. Với mỗi $k$, chọn các tập mở rời nhau $G_k \ni y_k$ và $H_k \ni x$.
 
 Đặt $k_1 = 1$. Khi đã chọn $k_1 < \dots < k_j$, tập $H_{k_1} \cap \dots \cap H_{k_j}$ chứa $y_k$ với mọi $k$ đủ lớn, và ta chọn một $k_{j+1} > k_j$ như vậy. Tập mở $U_j = G_{k_j} \cap H_{k_1} \cap \dots \cap H_{k_{j-1}}$ chứa $y_{k_j}$. Với $i < j$ ta có $U_j \subseteq H_{k_i}$ và $U_i \subseteq G_{k_i}$, nên $U_i \cap U_j = \varnothing$. Hợp $U$ của các tập $U_j$ với $j$ lẻ và hợp $V$ của các tập $U_j$ với $j$ chẵn là hai tập mở rời nhau. Các điểm $y_{k_j}$ hội tụ về $x$, và chúng nằm trong $U$ khi $j$ lẻ và trong $V$ khi $j$ chẵn, nên $x \in \overline{U} \cap \overline{V}$. Điều này sai trong một không gian cực không liên thông. Khẳng định thứ hai suy ra từ @prop:stch-beta-n-ed.
 :::
@@ -79,7 +79,7 @@ Cho $x_n \to x$ với $x_n \ne x$ với vô hạn chỉ số $n$. Theo @prop:tcp
 Dãy $0, 1, 2, \dots$ không có giới hạn trong $\beta \mathbb{N}$. Một giới hạn $p$ không phải là một điểm cô lập $n$, nên $p \in \mathbb{N}^*$. Nếu tập $E$ các số chẵn thuộc $p$ thì $\hat{E}$ là một lân cận của $p$ mà các số hạng lẻ không bao giờ đi vào; trường hợp còn lại cũng như vậy. Theo @prop:stch-no-sequences, không có dãy con nào hội tụ, nên $\beta \mathbb{N}$ compact nhưng không compact theo dãy.
 :::
 
-Một không gian Hausdorff compact $P$ là xạ ảnh khi với mọi không gian Hausdorff compact $X$ và $Y$, mỗi ánh xạ liên tục $g$ từ $X$ lên $Y$ và mỗi ánh xạ liên tục $f \colon P \to Y$, có một ánh xạ liên tục $h \colon P \to X$ với $f = g \circ h$. Gleason đã chứng minh rằng các không gian Hausdorff compact xạ ảnh chính là các không gian cực không liên thông [@gleason1958, Theorem 2.5]; ta không chứng minh điều này. Chứng minh của @prop:stch-beta-n-ed đúng với mỗi không gian rời rạc $D$, nên $\beta D$ là xạ ảnh.
+Một không gian Hausdorff compact $P$ là xạ ảnh khi với mọi không gian Hausdorff compact $X$ và $Y$, với mỗi ánh xạ liên tục $g$ từ $X$ lên $Y$ và với mỗi ánh xạ liên tục $f \colon P \to Y$, đều có một ánh xạ liên tục $h \colon P \to X$ với $f = g \circ h$. Gleason đã chứng minh rằng các không gian Hausdorff compact xạ ảnh chính là các không gian cực không liên thông [@gleason1958, Theorem 2.5]; ta không chứng minh điều này. Chứng minh của @prop:stch-beta-n-ed đúng với mỗi không gian rời rạc $D$, nên $\beta D$ là xạ ảnh.
 
 ::: check chk:stch-c-star
 1. Các tập $\mathbb{N}$ và $\{ n + \frac{1}{n+2} : n \in \mathbb{N} \}$ là hai tập đóng rời nhau của $\mathbb{R}$. Các bao đóng của chúng trong $\beta \mathbb{R}$ có giao nhau không? Các bao đóng của chúng trong $[-\infty, \infty]$ có giao nhau không?

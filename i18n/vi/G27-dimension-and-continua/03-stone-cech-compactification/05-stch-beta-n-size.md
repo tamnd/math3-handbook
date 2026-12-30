@@ -18,7 +18,7 @@ là vô hạn. Với một tập hữu hạn $S$, ta chỉ đòi hỏi các tậ
 
 Trong $\mathbb{N}$, các tập $\{ n : \text{chữ số nhị phân thứ } k \text{ của } n \text{ là } 1 \}$, $k \in \mathbb{N}$, tạo thành một họ độc lập đếm được. Ta cần một họ độc lập có $\mathfrak{c}$ phần tử.
 
-Cho $P$ là tập các cặp $(F, \mathcal{A})$, trong đó $F$ là một tập con hữu hạn của $\mathbb{N}$ và $\mathcal{A}$ là một họ các tập con của $F$. Có đếm được tập $F$, và với mỗi $F$ có hữu hạn họ $\mathcal{A}$, nên $P$ là vô hạn đếm được. Với $A \subseteq \mathbb{N}$, đặt
+Cho $P$ là tập các cặp $(F, \mathcal{A})$, trong đó $F$ là một tập con hữu hạn của $\mathbb{N}$ và $\mathcal{A}$ là một họ các tập con của $F$. Chỉ có đếm được tập $F$, và với mỗi $F$ chỉ có hữu hạn họ $\mathcal{A}$, nên $P$ là vô hạn đếm được. Với $A \subseteq \mathbb{N}$, đặt
 $$ X_A = \{ (F, \mathcal{A}) \in P : A \cap F \in \mathcal{A} \} . $$
 Một cặp chỉ nhìn $A$ qua cửa sổ $F$, và $\mathcal{A}$ liệt kê những hình ảnh qua cửa sổ mà cặp đó chấp nhận (@fig:stch-independent).
 
@@ -33,7 +33,7 @@ Các tập $A = \{0\}$, $B = \{1\}$ và $C = \{0, 1\}$ có các vết $a = \{0\}
 :::
 
 ::: proof
-1. Cho $A_1, \dots, A_n, B_1, \dots, B_m$ là các tập con đôi một khác nhau của $\mathbb{N}$. Với mỗi hai tập trong số đó, chọn một số trong hiệu đối xứng của chúng, và cho $F_0$ là tập các số đã chọn. Với mỗi tập hữu hạn $F \supseteq F_0$, các vết $A_i \cap F$ và $B_j \cap F$ đôi một khác nhau. Đặt $\mathcal{A} = \{ A_1 \cap F, \dots, A_n \cap F \}$. Khi đó $(F, \mathcal{A})$ thuộc mỗi tập $X_{A_i}$ và không thuộc tập $X_{B_j}$ nào. Có vô hạn tập hữu hạn $F \supseteq F_0$, nên tổ hợp Boole là vô hạn. Với $n = m = 1$, điều này cho $X_A \ne X_B$. Họ này có $\lvert \mathcal{P}(\mathbb{N}) \rvert = \mathfrak{c}$ phần tử (@prop:crd-continuum), và một song ánh từ $P$ lên $\mathbb{N}$ chuyển họ này sang $\mathbb{N}$.
+1. Cho $A_1, \dots, A_n, B_1, \dots, B_m$ là các tập con đôi một khác nhau của $\mathbb{N}$. Với mỗi cặp tập trong số đó, chọn một số trong hiệu đối xứng của chúng, và cho $F_0$ là tập các số đã chọn. Với mỗi tập hữu hạn $F \supseteq F_0$, các vết $A_i \cap F$ và $B_j \cap F$ đôi một khác nhau. Đặt $\mathcal{A} = \{ A_1 \cap F, \dots, A_n \cap F \}$. Khi đó $(F, \mathcal{A})$ thuộc mỗi tập $X_{A_i}$ và không thuộc tập $X_{B_j}$ nào. Có vô hạn tập hữu hạn $F \supseteq F_0$, nên tổ hợp Boole là vô hạn. Với $n = m = 1$, điều này cho $X_A \ne X_B$. Họ này có $\lvert \mathcal{P}(\mathbb{N}) \rvert = \mathfrak{c}$ phần tử (@prop:crd-continuum), và một song ánh từ $P$ lên $\mathbb{N}$ chuyển họ này sang $\mathbb{N}$.
 
 2. Ta làm việc trên $P$ thay cho $\mathbb{N}$. Với mỗi ánh xạ $\varphi \colon \mathcal{P}(\mathbb{N}) \to \{ 0, 1 \}$, cho $\mathcal{S}_\varphi$ gồm các tập $X_A$ với $\varphi(A) = 1$, các tập $P \setminus X_A$ với $\varphi(A) = 0$, và các tập con đối hữu hạn của $P$. Một giao hữu hạn của các phần tử của $\mathcal{S}_\varphi$ chứa một tổ hợp Boole của các tập $X_A$ đôi một khác nhau bớt đi một tập hữu hạn, nên theo phần 1, giao đó khác rỗng. Theo @thm:club-ultrafilter-exists, bộ lọc sinh bởi $\mathcal{S}_\varphi$ nằm trong một siêu lọc $u_\varphi$, và siêu lọc này là tự do. Nếu $\varphi(A) = 1$ và $\psi(A) = 0$ thì $X_A \in u_\varphi$ và $P \setminus X_A \in u_\psi$, nên $u_\varphi \ne u_\psi$. Vậy có ít nhất $2^{\mathfrak{c}}$ siêu lọc tự do.
 

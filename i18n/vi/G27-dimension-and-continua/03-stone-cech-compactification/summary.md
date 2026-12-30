@@ -13,7 +13,7 @@ reviewed_by: ""
 - Một họ độc lập gồm $\mathfrak{c}$ tập con của $\mathbb{N}$ cho $\lvert \mathbb{N}^* \rvert = 2^{\mathfrak{c}}$ (@thm:stch-beta-n-size).
 - Phần dư $H^*$ của nửa đường thẳng là một continuum Hausdorff không khả mêtric (@prop:stch-half-line).
 - Không gian Wallman là $\beta X$ khi và chỉ khi $X$ chuẩn tắc (@thm:stch-wallman), và $\beta [0, \omega_1) = [0, \omega_1]$ (@thm:stch-omega-one).
-- Khi có giả thuyết continuum, $\mathbb{N}^*$ là không gian Parovičenko duy nhất (@sec:stch-set-theory).
+- Dưới giả thuyết continuum, $\mathbb{N}^*$ là không gian Parovičenko duy nhất (@sec:stch-set-theory).
 
 ## Ký hiệu
 

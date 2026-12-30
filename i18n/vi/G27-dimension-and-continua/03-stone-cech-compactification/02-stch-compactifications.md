@@ -19,7 +19,7 @@ Ta thường đồng nhất $X$ với $e(X)$. Các không gian Hausdorff compact
 Ta viết $X^* = \beta X \setminus X$, đó là **phần dư của compact hóa Stone-Čech**. Với không gian rời rạc $\mathbb{N}$, phần dư này là $\mathbb{N}^*$, tập các siêu lọc tự do (@thm:tych-beta-n).
 
 ::: definition def:stch-order (Thứ tự của các compact hóa) {lean="none: Mathlib has StoneCech and OnePoint; the order is not yet tied; the tie waits for Math3/G27/Ch03StoneCech.lean"}
-Cho $(K_1, e_1)$ và $(K_2, e_2)$ là các compact hóa của $X$. Ta viết $(K_1, e_1) \ge (K_2, e_2)$ khi có một ánh xạ liên tục $g \colon K_1 \to K_2$ với $g \circ e_1 = e_2$. Hai compact hóa là tương đương khi có một ánh xạ $g$ như vậy là một phép đồng phôi.
+Cho $(K_1, e_1)$ và $(K_2, e_2)$ là các compact hóa của $X$. Ta viết $(K_1, e_1) \ge (K_2, e_2)$ khi có một ánh xạ liên tục $g \colon K_1 \to K_2$ với $g \circ e_1 = e_2$. Hai compact hóa là tương đương khi có một ánh xạ $g$ như vậy mà $g$ là một phép đồng phôi.
 :::
 
 ::: proposition prop:stch-order (Các tính chất của thứ tự) {lean="none: Mathlib has StoneCech and OnePoint; the order is not yet tied; the tie waits for Math3/G27/Ch03StoneCech.lean"}

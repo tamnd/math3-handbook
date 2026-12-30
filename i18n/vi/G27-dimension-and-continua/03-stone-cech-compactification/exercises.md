@@ -64,7 +64,7 @@ Cho $\mathbb{R}^* = \beta \mathbb{R} \setminus \mathbb{R}$. Chỉ ra rằng $\ma
 ::: exercise exr:stch-connected {level=3}
 Cho $X$ là một không gian Tychonoff.
 
-1. Chỉ ra rằng $\beta X$ liên thông khi và chỉ khi $X$ liên thông. Với chiều khó, hãy mở rộng hàm chỉ thị của một tập vừa mở vừa đóng.
+1. Chỉ ra rằng $\beta X$ liên thông khi và chỉ khi $X$ liên thông. Với chiều suy ra khó hơn, hãy mở rộng hàm chỉ thị của một tập vừa mở vừa đóng.
 2. Chỉ ra rằng mỗi compact hóa của một không gian liên thông là liên thông.
 3. Tìm một không gian không liên thông nhưng có một compact hóa liên thông. Vì sao lập luận của phần 1 không áp dụng được cho không gian đó?
 :::
