@@ -21,7 +21,7 @@ Chỉ ra rằng $\lambda \in \mathfrak{h}^*$ được $W$ cố định khi và c
 :::
 
 ::: exercise exr:rirt-connected-sum {level=1}
-Cho $J$ là một tập chỉ số khác rỗng có biểu đồ liên thông. Dùng @prop:rirt-string để chỉ ra rằng $\sum_{j \in J} \alpha_j$ là một nghiệm.
+Cho $J$ là một tập chỉ số khác rỗng có sơ đồ liên thông. Dùng @prop:rirt-string để chỉ ra rằng $\sum_{j \in J} \alpha_j$ là một nghiệm.
 :::
 
 ::: exercise exr:rirt-simple-string {level=1}

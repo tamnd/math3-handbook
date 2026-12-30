@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-prmt-eigenvector.py in Vietnamese.
+alt:
+  a18-prmt-eigenvector: "Một bảng bốn nhân bốn gồm các lưới nhỏ hai nhân hai. Các hàng ghi 0, 1, a và a bình phương, các cột ghi 0, g 1, g 2 và g 3. Mỗi lưới nhỏ cho một phần tử của vành các ma trận cấp hai trên trường có hai phần tử, với các ô bằng 1 được tô đậm. Cả mười sáu lưới đều khác nhau."

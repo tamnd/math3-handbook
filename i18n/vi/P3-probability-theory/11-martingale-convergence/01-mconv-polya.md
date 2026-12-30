@@ -1,7 +1,7 @@
 ---
 title: Bình Pólya
 source: content/P3-probability-theory/11-martingale-convergence/01-mconv-polya.md
-source_hash: "b483c1ac"
+source_hash: "a12567db"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \mathbb{P}(R_n = r + k) = \binom{n}{k} \frac{B(r + k, \, b + n - k)}{B(r, b)}
 $$ \int_0^1 \theta^k (1 - \theta)^{n - k} \, \beta_{r,b}(\theta) \, d\theta , \qquad \beta_{r,b}(\theta) = \frac{\theta^{r-1} (1 - \theta)^{b-1}}{B(r, b)} . $$ {#eq:mconv-mixture}
 Vậy các lần rút có phân phối của các lần tung một đồng xu mà độ lệch $\Theta$ của nó được rút trước từ mật độ beta $\beta_{r,b}$. Với $r = b = 1$, đây là đồng xu có độ lệch đều của @prop:cexp-random-bias, và $\mathbb{P}(R_n = k + 1) = \frac{1}{n + 1}$.
 
-::: algorithm alg:mconv-polya (Bình Pólya và phân phối chính xác của nó)
+::: algorithm alg:mconv-polya (Bình Pólya và phân phối chính xác của nó) {lean="none: được các phép thử Go kiểm tra"}
 ```go file=examples/P3/mconv/mconv.go region=polya
 // PolyaPath runs Pólya's urn from r red and b blue balls for n draws. Each
 // draw picks a ball uniformly and returns it with one more ball of its

@@ -86,4 +86,4 @@ Prove that $\left(2 + \sqrt{3}\right)^n + \left(2 - \sqrt{3}\right)^n$ is an eve
 2. The chapter proves the binomial theorem twice, by counting strings and by induction. Which proof helps you more to remember the formula? Explain the counting proof to a friend with the strings of length 3.
 3. A friend writes $(a + b)^2 = a^2 + b^2$ "because the power goes into the bracket". Which example with numbers, and which picture, would you use to convince your friend?
 
-Project: The estimate $1.05^n \approx 1 + 0.05n + \frac{n(n - 1)}{2} 0.05^2$ uses the first three terms of the binomial theorem. Make a table with $n = 1, 2, \dots, 20$, the estimate and the value from a calculator. From which $n$ on is the estimate wrong by more than 1%? Explain why the estimate is always too small.
+Project: The estimate $1.05^n \approx 1 + 0.05n + \frac{n(n - 1)}{2} 0.05^2$ uses the first three terms of the binomial theorem. Make a table with $n = 1, 2, \dots, 20$, the estimate and the value from a calculator. From which $n$ on is the estimate wrong by more than 1%? Explain why the estimate is too small for every $n \ge 3$.

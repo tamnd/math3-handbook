@@ -1,0 +1,12 @@
+key: stanley1996
+type: article
+authors: [Richard P. Stanley]
+title: Hyperplane arrangements, interval orders, and trees
+journal: Proceedings of the National Academy of Sciences of the USA
+volume: 93
+number: 6
+year: 1996
+pages: 2620-2625
+doi: 10.1073/pnas.93.6.2620
+open: true
+note: Section 5 treats the Shi arrangement and parking functions; Theorem 5.1, found with I. Pak, says that the labelling of the regions is a bijection onto the parking functions (with the places counted from 0). The pages and the DOI are checked in Crossref.

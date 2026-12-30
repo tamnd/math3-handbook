@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S11-expressions-and-equations/07-both-sides/summary.md
-source_hash: "87e0e300"
+source_hash: "db1a2b4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 - Thừa số không chuyển vế như hạng tử: từ $3x = 12$, bạn chia cho 3.
 - Luôn thử lại đáp số bằng cách thay số vào phương trình ban đầu.
 - Trong bảng giá trị của hai vế, nghiệm là cột mà hai hàng bằng nhau. Trên đồ thị, nghiệm là tọa độ thứ nhất của điểm mà hai đường thẳng cắt nhau.
-- Hai đường thẳng có cùng độ dốc thì không bao giờ cắt nhau, và phương trình không có nghiệm.
+- Hai đường thẳng khác nhau có cùng độ dốc thì không bao giờ cắt nhau, và khi đó phương trình không có nghiệm.
 
 ## Ký hiệu
 

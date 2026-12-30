@@ -1,7 +1,7 @@
 ---
 title: "Không gian Haar và tính duy nhất"
 source: content/N23-special-functions-asymptotics-approximation/12-best-uniform-approximation/02-chba-haar.md
-source_hash: "86967adf"
+source_hash: "090c7393"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,12 +10,15 @@ reviewed_by: ""
 
 Cho $V$ là một không gian con tuyến tính hữu hạn chiều của $C(K)$, và cho $f \in C(K)$. Một [[best-uniform-approximation|xấp xỉ tốt nhất]] của $f$ trong $V$ là một $p \in V$ với $\lVert f - p \rVert = \operatorname{dist}(f, V)$.
 
-::: proposition prop:chba-existence (Sự tồn tại) {lean="none: Mathlib có khoảng cách đến một tập dưới tên Metric.infDist và có tính compact của các hình cầu đóng trong không gian hữu hạn chiều; mệnh đề này sẽ có cùng với tệp Lean của tập này"}
+::: proposition prop:chba-existence (Sự tồn tại)
 Mỗi $f \in C(K)$ có một xấp xỉ tốt nhất trong $V$.
 :::
 
 ::: proof
 Hình cầu $B = \{ v \in V : \lVert v \rVert \le 2 \lVert f \rVert \}$ đóng và bị chặn trong $V$, nên nó compact (@cor:nsp-finite-dim). Hàm liên tục $v \mapsto \lVert f - v \rVert$ có một giá trị nhỏ nhất trên $B$ (@thm:mcont-extreme-value). Nếu $v \in V$ không thuộc $B$, thì $\lVert f - v \rVert \ge \lVert v \rVert - \lVert f \rVert > \lVert f \rVert = \lVert f - 0 \rVert$, nên $v$ kém hơn phần tử $0 \in B$.
+:::
+
+::: lean prop:chba-existence
 :::
 
 ::: example ex:chba-many (Các bội của $x$)
@@ -24,8 +27,11 @@ Cho $K = [0, 1]$, $V = \{ \lambda x : \lambda \in \mathbb{R} \}$ và $f = 1$. T�
 
 Không gian này có số chiều 1, và các hàm của nó đều có không điểm. Đó là nguyên nhân, như ta sẽ thấy. Một hằng số khác 0 không có không điểm nào, và hằng số tốt nhất là duy nhất: nó là trung bình cộng của giá trị lớn nhất và giá trị nhỏ nhất của $f$.
 
-::: definition def:chba-haar-space (Không gian Haar) {lean="none: Mathlib không có không gian Haar các hàm; định nghĩa này sẽ có cùng với tệp Lean của tập này"}
+::: definition def:chba-haar-space (Không gian Haar)
 Cho $V \subseteq C(K)$ là một không gian tuyến tính có số chiều $n \ge 1$, và giả sử $K$ có ít nhất $n$ điểm. Ta gọi $V$ là một **không gian Haar** nếu mỗi $v \in V$ với $v \ne 0$ có nhiều nhất $n - 1$ không điểm trong $K$.
+:::
+
+::: lean def:chba-haar-space
 :::
 
 ::: example ex:chba-haar-spaces (Ba không gian Haar)
@@ -36,7 +42,7 @@ Cho $V \subseteq C(K)$ là một không gian tuyến tính có số chiều $n \
 
 Không gian Haar là không gian mà trong đó phép nội suy luôn thực hiện được.
 
-::: lemma lem:chba-interpolation (Nội suy) {lean="none: Mathlib có phép nội suy Lagrange cho các đa thức dưới tên Lagrange.interpolate, nhưng không có cho các không gian Haar"}
+::: lemma lem:chba-interpolation (Nội suy)
 Cho $V$ là một không gian Haar có số chiều $n$ trên $K$. Cho $x_1, \dots, x_k$ là $k \le n$ điểm khác nhau của $K$, và cho $y_1, \dots, y_k$ là các số thực. Khi đó có một $v \in V$ sao cho $v(x_i) = y_i$ với mọi $i$. Khi $k = n$ có đúng một hàm như vậy.
 :::
 
@@ -44,11 +50,14 @@ Cho $V$ là một không gian Haar có số chiều $n$ trên $K$. Cho $x_1, \do
 Thêm các điểm để có $k = n$. Ánh xạ tuyến tính $V \to \mathbb{R}^n$, $v \mapsto (v(x_1), \dots, v(x_n))$, là đơn ánh, vì một hàm trong hạt nhân của nó có $n$ không điểm. Hai không gian có cùng số chiều, nên ánh xạ là song ánh.
 :::
 
+::: lean lem:chba-interpolation
+:::
+
 ## Định lý Haar
 
 Ta cần thêm một công cụ. Nếu một hàm $v$ có cùng dấu với sai số ở mọi nơi mà sai số đạt cực trị, thì khi trừ đi một bội nhỏ của $v$, sai số nhỏ đi.
 
-::: lemma lem:chba-descent (Một bước đi xuống) {lean="none: Mathlib có định lý về giá trị lớn nhất dưới tên IsCompact.exists_isMaxOn; bổ đề này sẽ có cùng với tệp Lean của tập này"}
+::: lemma lem:chba-descent (Một bước đi xuống)
 Cho $e \in C(K)$ với $\lVert e \rVert = d > 0$, và đặt $E = \{ x \in K : |e(x)| = d \}$. Nếu $v \in C(K)$ và $e(x) v(x) > 0$ với mọi $x \in E$, thì $\lVert e - tv \rVert < d$ với mọi $t > 0$ đủ nhỏ.
 :::
 
@@ -58,8 +67,14 @@ $$ (e - tv)^2 = e^2 - 2t \, ev + t^2 v^2 \le d^2 - 2t\eta + t^2 \lVert v \rVert^
 Vậy $|e - tv| < d$ tại mỗi điểm của $K$, và giá trị lớn nhất nhỏ hơn $d$.
 :::
 
-::: theorem thm:chba-haar (Haar) {lean="none: Mathlib không có định lý nào về tính duy nhất của xấp xỉ đều tốt nhất; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: lean lem:chba-descent
+:::
+
+::: theorem thm:chba-haar (Haar)
 Cho $V \subseteq C(K)$ là một không gian tuyến tính có số chiều $n \ge 1$, và giả sử $K$ có ít nhất $n$ điểm. Khi đó $V$ là một không gian Haar khi và chỉ khi mọi $f \in C(K)$ đều có đúng một xấp xỉ tốt nhất trong $V$.
+:::
+
+::: lean thm:chba-haar
 :::
 
 *Kế hoạch chứng minh.* Nếu một không gian Haar có hai xấp xỉ tốt nhất $p$ và $q$, thì trung bình cộng của chúng cũng là xấp xỉ tốt nhất, và ta sẽ có $p = q$ ở những điểm mà sai số của trung bình cộng này đạt cực trị. Nhờ phép nội suy, có ít nhất $n + 1$ điểm như vậy, tức là quá nhiều không điểm đối với $p - q$. Theo chiều ngược lại, một hàm $v$ có $n$ không điểm cho một hệ thức tuyến tính giữa các giá trị của các hàm của $V$ tại các không điểm này. Ta dựng một hàm $f$ sao cho hệ thức ấy giữ $f$ ở khoảng cách 1 đến $V$, đồng thời còn đủ chỗ để thêm các bội nhỏ của $v$.

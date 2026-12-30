@@ -1,7 +1,7 @@
 ---
 title: "Tổng điều hòa"
 source: content/N23-special-functions-asymptotics-approximation/11-mellin-and-hankel/05-melh-sums.md
-source_hash: "c648399b"
+source_hash: "6b539cff"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $g$ là một hàm trên $(0, \infty)$, và cho $\lambda_k \in \mathbb{C}$ v
 $$ G(x) = \sum_k \lambda_k \, g(\mu_k x) $$ {#eq:melh-harmonic-sum}
 là một **tổng điều hòa** (harmonic sum) với *hàm cơ sở* $g$, các *biên độ* $\lambda_k$ và các *tần số* $\mu_k$. Tổng $D(x)$ của @sec:melh-opening có $g(x) = e^{-x}$, $\lambda_n = d(n)$ và $\mu_n = n$. Biến đổi Mellin tách $g$ khỏi các số $\lambda_k$ và $\mu_k$. Các số này đi vào một chuỗi Dirichlet.
 
-::: theorem thm:melh-harmonic (Biến đổi của một tổng điều hòa) {lean="none: Mathlib có biến đổi của một tổng các hàm mũ; trường hợp hàm cơ sở tổng quát sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:melh-harmonic (Biến đổi của một tổng điều hòa)
 Cho $g$ khả tích địa phương trên $(0, \infty)$, và cho $\sigma$ là một số thực với
 $$ \int_0^\infty |g(x)| \, x^{\sigma - 1} \, dx < \infty , \qquad \sum_k |\lambda_k| \, \mu_k^{-\sigma} < \infty . $$ {#eq:melh-harmonic-condition}
 
@@ -29,6 +29,9 @@ Do đó chuỗi hội tụ tuyệt đối hầu khắp nơi. Theo @thm:fub-fubin
 *Phần 2.* Với $x \ge \alpha > 0$ ta có $|\lambda_k \, g(\mu_k x)| \le C \, |\lambda_k| \, \mu_k^{-\sigma} \max(\alpha^{-\sigma}, x^{-\sigma})$. Vậy trên mỗi khoảng $[\alpha, \beta]$, chuỗi có một chuỗi trội hội tụ, và tổng của chuỗi liên tục.
 :::
 
+::: lean thm:melh-harmonic
+:::
+
 Nếu các điều kiện đúng với mọi $\sigma$ trong một khoảng $(a, b)$, thì dải $a < \operatorname{Re} s < b$ nằm trong dải cơ bản của $G$. Khi đó @thm:melh-converse áp dụng được cho $G$, nếu tích $\Lambda(s) g^*(s)$ đủ nhỏ trên các đường thẳng đứng. Với $\mu_n = n$ và $\lambda_n = 1$ ta có $\Lambda = \zeta$, và @exr:psum-zeta-general của N8 xét trường hợp này cho các hàm Schwartz chẵn.
 
 Cận cho $\zeta$ đến từ Chương 2. Với mỗi số nguyên $m \ge 1$ có một hằng số $K_m$ sao cho
@@ -37,7 +40,7 @@ Ta lấy @thm:eums-zeta với $N = 1$. Tổng thứ nhất là tổng rỗng. C�
 
 ## Các tổng theo ước
 
-::: proposition prop:melh-divisors (Tổng theo các ước) {lean="none: Mathlib không có khai triển tại 0 của một chuỗi Lambert"}
+::: proposition prop:melh-divisors (Tổng theo các ước)
 Khi $x \to 0+$,
 $$ \sum_{n=1}^\infty d(n) \, e^{-nx} = \frac{\gamma - \ln x}{x} + \frac14 - \frac{x}{144} + O(x^3) . $$ {#eq:melh-divisors}
 :::
@@ -50,6 +53,9 @@ $$ \sum_{n=1}^\infty d(n) \, e^{-nx} = \frac{\gamma - \ln x}{x} + \frac14 - \fra
 *Độ lớn.* Theo @eq:melh-zeta-bound với $m = 3$, ta có $|\zeta(s)|^2 \le K_3^2 \, |s|^{12}$ với $-\frac72 \le \operatorname{Re} s \le 2$ và $|t| \ge 1$, trong đó $t = \operatorname{Im} s$. Theo @cor:eums-vertical, $|\Gamma(s)| \le K |t|^{3/2} e^{-\pi|t|/2}$ trong cùng miền này. Tích không vượt quá một hằng số nhân với $|s|^{-2}$.
 
 Vậy $D(x)$ là tổng các thặng dư tại $1$, $0$, $-1$ và $-3$ cộng với $O(x^{7/2})$. Ba thặng dư đầu có trong @sec:melh-opening. Thặng dư cuối cùng là $-\frac{x^3}{86400}$, và cùng với sai số, thặng dư này là $O(x^3)$.
+:::
+
+::: lean prop:melh-divisors
 :::
 
 Với $M$ lớn hơn ta được nhiều số hạng hơn. Với $j \ge 1$, cực điểm tại $1 - 2j$ cho số hạng $-\frac{1}{(2j - 1)!} \big( \frac{B_{2j}}{2j} \big)^2 x^{2j-1}$, do $\zeta(1 - 2j) = -\frac{B_{2j}}{2j}$. Với mỗi $x$ cố định, các số hạng này tiến tới $\infty$ về môđun, vì $|B_{2j}|$ tăng như $\frac{2 \, (2j)!}{(2\pi)^{2j}}$. Vậy tổng của tất cả các thặng dư phân kỳ. Khai triển này là khai triển tiệm cận, theo nghĩa của @def:asxp-expansion, và @thm:melh-converse chỉ cho khai triển này với từng $M$ hữu hạn.

@@ -12,7 +12,7 @@ Researchers have asked many children and adults to compare fractions. A common m
 
 ## Where this goes
 
-In Chapter 3 you learn more about fractions that name the same amount, such as $\frac{2}{3}$ and $\frac{4}{6}$. In Chapter 5 you add and subtract fractions with the same denominator. In Chapter 6 you use a common denominator again, to add and subtract fractions with different denominators. The same idea, to cut the parts again until they have the same size, does the work there too.
+In Chapter 3 you learned more about fractions that name the same amount, such as $\frac{2}{3}$ and $\frac{4}{6}$. In Chapter 5 you add and subtract fractions with the same denominator. In Chapter 6 you use a common denominator again, to add and subtract fractions with different denominators. The same idea, to cut the parts again until they have the same size, does the work there too.
 
 ## For the adult who reads with the child
 

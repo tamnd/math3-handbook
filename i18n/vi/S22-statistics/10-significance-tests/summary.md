@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S22-statistics/10-significance-tests/summary.md
-source_hash: "7266af9a"
+source_hash: "5ee46f6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 5. Với một tỉ lệ, $z = \frac{\hat{p} - p_0}{\sqrt{p_0(1 - p_0)/n}}$; với một trung bình, $z = \frac{\bar{x} - \mu_0}{s/\sqrt{n}}$. Với $n$ lớn, giá trị p là $1 - \Phi(z)$ hoặc $\Phi(z)$ với một kiểm định một phía và $2\bigl(1 - \Phi(|z|)\bigr)$ với một kiểm định hai phía.
 6. Một kiểm định hai phía ở mức 5% bác bỏ $\mu_0$ khi và chỉ khi $\mu_0$ nằm ngoài khoảng 95% $\bar{x} \pm 1.96\operatorname{SE}$. Với một tỉ lệ, sự khớp nhau là gần đúng nhưng không chính xác.
 7. Một sai lầm loại I bác bỏ một $H_0$ đúng, và xác suất của nó là $\alpha$. Một sai lầm loại II giữ một $H_0$ sai. Lực là xác suất bác bỏ $H_0$ tại một giá trị cho trước của tham số, và nó tăng theo $n$.
-8. Với một mẫu lớn, mọi khác biệt nhỏ đều có ý nghĩa. Hãy báo cáo độ lớn của một hiệu ứng bằng một khoảng tin cậy.
+8. Với một mẫu lớn, ngay cả một khác biệt nhỏ cũng có thể có ý nghĩa. Hãy báo cáo độ lớn của một hiệu ứng bằng một khoảng tin cậy.
 9. Với $k$ phép kiểm định độc lập ở mức $\alpha$ và mọi $H_0$ đều đúng, xác suất có ít nhất một kết quả có ý nghĩa là $1 - (1 - \alpha)^k$, xấp xỉ 0.64 với 20 phép kiểm định ở mức 0.05.
 10. Một phép kiểm định chỉ đo sai số ngẫu nhiên. Nó không sửa được một mẫu bị sai lệch, và nó không tìm ra nguyên nhân của một khác biệt.
 

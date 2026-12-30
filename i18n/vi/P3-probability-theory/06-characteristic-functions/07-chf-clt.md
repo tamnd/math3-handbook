@@ -1,7 +1,7 @@
 ---
 title: Định lý giới hạn trung tâm
 source: content/P3-probability-theory/06-characteristic-functions/07-chf-clt.md
-source_hash: "5ec37215"
+source_hash: "6128a014"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Theo @lem:clt-exp-limit với $c_n = -t^2/2$, $(1 - t^2/(2n))^n \to e^{-t^2/2}$.
 Hàm phân phối chuẩn $\Phi$ liên tục, nên theo @prop:wconv-cdf, $\mathbb{P}(Z_n \le x) \to \Phi(x)$ với mọi $x$. Theo định lý Pólya (@prop:clt-polya), sự hội tụ là đều.
 :::
 
+::: lean thm:chf-clt
+:::
+
 Chứng minh chỉ cần mômen bậc hai. Chứng minh bằng hàm sinh mômen trong P1 cần $M$ hữu hạn gần $0$, và điều đó không đúng, chẳng hạn, với phân phối có hàm mật độ $c/(1 + \lvert x \rvert^5)$, một phân phối có phương sai hữu hạn. Các bước không nhất thiết có cùng phân phối: chương sau chứng minh định lý Lindeberg bằng cùng các công cụ, dùng cận đầy đủ của @cor:chf-second-order.
 
 ## Giới hạn Poisson
@@ -55,6 +58,9 @@ Cho $X_n$ có phân phối nhị thức với các tham số $n$ và $p_n$, tron
 Cố định $t$, và đặt $w_n = p_n (e^{it} - 1)$, nên $\lvert w_n \rvert \le 2 p_n$. Hàm đặc trưng của $X_n$ là $(1 + w_n)^n$, theo @prop:chf-table. Ở đây $1 + w_n = 1 - p_n + p_n e^{it}$ có môđun không quá $1$, và $e^{w_n}$ cũng vậy, vì $\lvert e^{w_n} \rvert = e^{p_n(\cos t - 1)}$. Theo @lem:chf-power-gap,
 $$ \big\lvert (1 + w_n)^n - e^{n w_n} \big\rvert \le n \lvert e^{w_n} - 1 - w_n \rvert \le n \lvert w_n \rvert^2 \le 4 n p_n^2 \to 0 . $$
 Bước ở giữa dùng $\lvert e^w - 1 - w \rvert \le \lvert w \rvert^2 \sum_{k \ge 2} 1/k! \le \lvert w \rvert^2$ khi $\lvert w \rvert \le 1$, điều này đúng với $n$ lớn vì $p_n \to 0$. Ngoài ra $e^{n w_n} = e^{n p_n (e^{it} - 1)} \to e^{\lambda(e^{it} - 1)}$. Vậy các hàm đặc trưng hội tụ tới hàm đặc trưng của phân phối Poisson, và @thm:chf-levy-continuity hoàn tất chứng minh.
+:::
+
+::: lean prop:chf-poisson-limit
 :::
 
 ::: example ex:chf-poisson-numbers (Phân phối nhị thức so với phân phối Poisson)

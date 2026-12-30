@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp"
 source: content/F8-model-theory/02-compactness-uses/02-cpct-method.md
-source_hash: "87209e50"
+source_hash: "68ff2010"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Mỗi thứ tự bộ phận trên một tập hữu hạn mở rộng được 
 Ta dùng quy nạp theo số phần tử. Với tập rỗng thì không có gì phải làm. Cho $X$ hữu hạn và khác rỗng. Khi đó $X$ có một phần tử tối tiểu $m$: ta bắt đầu từ một phần tử tùy ý, và chuyển sang một phần tử nhỏ hơn chừng nào còn có phần tử như vậy. Do tính bắc cầu, không phần tử nào xuất hiện hai lần, nên quá trình này dừng lại. Theo giả thiết quy nạp, thứ tự trên $X \setminus \{m\}$ mở rộng được thành một thứ tự tuyến tính trên tập ấy. Đặt $m$ trước mọi phần tử khác. Cách đặt này giữ lại mọi quan hệ, vì không phần tử nào nhỏ hơn $m$.
 :::
 
+::: lean lem:cpct-finite-order
+:::
+
 ::: theorem thm:cpct-order-extension (Mở rộng thành một thứ tự tuyến tính)
 Cho $<$ là một thứ tự bộ phận trên một tập $X$. Khi đó có một thứ tự tuyến tính trên $X$ mở rộng $<$.
 :::
@@ -51,6 +54,9 @@ Cho $<$ là một thứ tự bộ phận trên một tập $X$. Khi đó có m�
 *Bước 4, một mô hình của phần hữu hạn.* Theo @lem:cpct-finite-order, có một thứ tự tuyến tính $<_Y$ trên $Y$ mở rộng hạn chế của $<$ trên $Y$. Lấy cấu trúc $(Y, <_Y)$, cho $c_x$ giá trị $x$ với $x \in Y$, và cho các hằng còn lại những giá trị tùy ý trong $Y$. Mọi câu của phần hữu hạn đều đúng.
 
 Theo tính compact, tập $\Sigma$ có một mô hình $\mathfrak{M}$. Với $x, y \in X$, đặt $x <' y$ nếu $\mathfrak{M} \models c_x \prec c_y$. Giá trị của các hằng là những phần tử khác nhau của một thứ tự tuyến tính. Vì thế hai phần tử khác nhau của $X$ luôn so sánh được, và $<'$ là một thứ tự tuyến tính trên $X$. Thứ tự này mở rộng $<$ nhờ loại câu cuối cùng. Với $X = \emptyset$ thì không có gì phải chứng minh.
+:::
+
+::: lean thm:cpct-order-extension
 :::
 
 Mô hình có thể có nhiều phần tử hơn hẳn $X$, và ta chỉ giữ lại thứ tự của nó trên các tên. Cách làm này dùng được cho các tính chất phổ dụng như tính bắc cầu. F2 có trường hợp đếm được trong logic mệnh đề (@ex:psc-order). Với mọi tập, định lý này là của Szpilrajn, người đã công bố nó năm 1930 [@szpilrajn1930].

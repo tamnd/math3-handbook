@@ -4,7 +4,7 @@ title: "The sum and the product of the roots"
 
 Find two numbers whose sum is 10 and whose product is 21. A few tries give the answer: $1 \cdot 9 = 9$, $2 \cdot 8 = 16$, $3 \cdot 7 = 21$. The numbers are 3 and 7. But tries do not always work. Which two numbers have the sum 10 and the product 20? Which have the sum 10 and the product 26?
 
-There is a method that needs no tries. Take half of the sum, $5$, and square it: $25$. Subtract the product: $25 - 21 = 4$. The square root of $4$ is $2$. The numbers are $5 + 2 = 7$ and $5 - 2 = 3$. @fig:vieta-opening shows why the method works. Cut the rectangle with the sides 7 and 3 at the middle of its perimeter, and move the strip. The result is a square of side 5 with a corner of side 2 missing.
+There is a method that needs no tries. Take half of the sum, $5$, and square it: $25$. Subtract the product: $25 - 21 = 4$. The square root of $4$ is $2$. The numbers are $5 + 2 = 7$ and $5 - 2 = 3$. @fig:vieta-opening shows why the method works. Cut the rectangle with the sides 7 and 3 at the distance 5 along its long side, and move the strip. The result is a square of side 5 with a corner of side 2 missing.
 
 ::: figure fig:vieta-opening {fig=s15-vieta-opening width=1}
 (a) A rectangle with the sides 7 and 3, so with the half perimeter 10 and the area 21. The dashed line cuts off a strip 2 by 3. (b) The strip moves to the top. The figure is a square of side 5 without a corner square of side 2: $25 - 4 = 21$.

@@ -1,7 +1,7 @@
 ---
 title: "Từ 0 đến 1 và đến vô cùng"
 source: content/N23-special-functions-asymptotics-approximation/07-hypergeometric-functions/05-hygf-connection.md
-source_hash: "90e0e918"
+source_hash: "f83c5356"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \begin{aligned} G_1(z) &= F(a, b; a + b - c + 1; 1 - z) , \\ G_2(z) &= (1 - z
 Các nghiệm của @eq:hygf-ode trên $(0, 1)$ với $a = \frac13$, $b = \frac14$, $c = \frac56$. Bên trái: hai nghiệm có dáng điệu đơn giản tại 0, là $F$ và $z^{1/6} F(\frac12, \frac{5}{12}; \frac76; z)$. Bên phải: $G_1$ và $G_2$, có dáng điệu đơn giản tại 1. Đường cong nét đậm $F$ có mặt trong cả hai hình, và bằng $C_1 G_1 + C_2 G_2$ với $C_1 = 1.5104$ và $C_2 = -0.5697$.
 :::
 
-::: theorem thm:hygf-connection-one (Sự nối giữa 0 và 1) {lean="none: Mathlib không có công thức nối nào"}
+::: theorem thm:hygf-connection-one (Sự nối giữa 0 và 1)
 Cho $c \notin \{0, -1, -2, \dots\}$ và $c - a - b \notin \mathbb{Z}$. Với $z \in D$,
 $$ F(a, b; c; z) = C_1 \, F(a, b; a + b - c + 1; 1 - z) + C_2 \, (1 - z)^{c - a - b} F(c - a, c - b; c - a - b + 1; 1 - z) $$ {#eq:hygf-connection-one}
 trong đó
@@ -39,6 +39,9 @@ $$ A_1 G_1(z_0) + A_2 G_2(z_0) = F(a, b; c; z_0) , \qquad A_1 G_1'(z_0) + A_2 G_
 Định thức của hệ khác 0. Nếu định thức bằng 0 thì có một tổ hợp tuyến tính của $G_1$ và $G_2$, với hai hệ số không đồng thời bằng 0, triệt tiêu tại $z_0$ cùng với đạo hàm, và tổ hợp này bằng 0 trên $D$ theo chứng minh của @prop:hygf-ode. Đây là một mâu thuẫn. Các giá trị của các hàm tại $z_0$ chỉnh hình theo $c$, theo @thm:hygf-continuation. Các đạo hàm cũng chỉnh hình theo $c$, vì $z F' = a F(a + 1) - a F$ theo @eq:hygf-neighbors. Vậy $A_1$ và $A_2$ chỉnh hình trên $\Omega$. Các hàm $C_1$ và $C_2$ của $c$ cũng chỉnh hình trên $\Omega$. Ta đã biết $A_1 = C_1$ trên phần của $\Omega$ trong một nửa mặt phẳng và $A_2 = C_2$ trên phần của $\Omega$ trong một nửa mặt phẳng khác. Theo định lý đồng nhất, cả hai đẳng thức đúng trên $\Omega$.
 :::
 
+::: lean thm:hygf-connection-one
+:::
+
 Nếu $a$ hoặc $b$ thuộc $\{0, -1, -2, \dots\}$ thì $C_2 = 0$, đúng như phải có đối với một đa thức.
 
 ::: example ex:hygf-arcsin-connection (Hai góc của một tam giác)
@@ -49,7 +52,7 @@ Ta nhân với $\sqrt z$ và được $\arcsin \sqrt z = \frac\pi2 - \arcsin \sq
 
 ## Điểm vô cùng
 
-::: theorem thm:hygf-connection-infinity (Sự nối giữa 0 và vô cùng) {lean="none: Mathlib không có công thức nối nào"}
+::: theorem thm:hygf-connection-infinity (Sự nối giữa 0 và vô cùng)
 Cho $c \notin \{0, -1, -2, \dots\}$ và $a - b \notin \mathbb{Z}$. Với $z \in \mathbb{C} \setminus [0, \infty)$,
 $$ \begin{aligned} F(a, b; c; z) = {} & \frac{\Gamma(c) \, \Gamma(b - a)}{\Gamma(b) \, \Gamma(c - a)} \, (-z)^{-a} \, F \Big( a, a - c + 1; a - b + 1; \frac1z \Big) \\ & + \frac{\Gamma(c) \, \Gamma(a - b)}{\Gamma(a) \, \Gamma(c - b)} \, (-z)^{-b} \, F \Big( b, b - c + 1; b - a + 1; \frac1z \Big) . \end{aligned} $$ {#eq:hygf-connection-infinity}
 :::
@@ -60,6 +63,9 @@ $$ \begin{aligned} F(a, b; c; z) = {} & \frac{\Gamma(c) \, \Gamma(b - a)}{\Gamma
 Bây giờ ta áp dụng phép biến đổi Pfaff cho hàm của $u$ trong dòng thứ nhất. Ta có $\frac{u}{u - 1} = \frac1z$ và $1 - u = \frac{-z}{1 - z}$, nên
 $$ F(a, c - b; a - b + 1; u) = (1 - u)^{-a} F \Big( a, a - c + 1; a - b + 1; \frac1z \Big) . $$
 Hàm $\operatorname{Log}(1 - z) + \operatorname{Log} \frac{-z}{1 - z} - \operatorname{Log}(-z)$ chỉnh hình trên $\mathbb{C} \setminus [0, \infty)$ và bằng 0 với $z < 0$. Vậy hàm này bằng 0, và $(1 - z)^{-a} (1 - u)^{-a} = (-z)^{-a}$. Đây là dòng thứ nhất của @eq:hygf-connection-infinity. Dòng thứ hai suy ra khi ta đổi chỗ $a$ và $b$.
+:::
+
+::: lean thm:hygf-connection-infinity
 :::
 
 Riêng công thức @eq:hygf-connection-pfaff cũng có ích: biến của công thức này là $\frac{1}{1 - z}$. Với $a = b$, cả hai công thức đều có giới hạn chứa một lôgarit. Đây là lý do có thừa số $\ln u$ trong @ex:hygf-far-left.

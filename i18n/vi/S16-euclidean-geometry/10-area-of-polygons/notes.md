@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S16-euclidean-geometry/10-area-of-polygons/notes.md
-source_hash: "9b44bb74"
+source_hash: "58601aa4"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ Các tiên đề diện tích giống như của chúng ta, với một số cho
 
 Chương 11 hỏi những độ dài nào có thể vẽ được bằng thước thẳng và compa. Phép dựng của Euclid cho một hình vuông bằng một đa giác là một câu trả lời: cạnh của hình vuông là một độ dài dựng được. Hình tròn là một chuyện khác. Không có cách cắt hữu hạn nào biến một hình tròn thành một hình vuông, và trong một tập sau, bạn sẽ gặp chứng minh rằng $\pi$ không phải là một số dựng được. Vậy không có phép dựng nào bằng thước thẳng và compa tạo ra một hình vuông có diện tích bằng một hình tròn cho trước.
 
-Chương 12 tính diện tích bằng tọa độ. Công thức của @exr:ara-shoelace trở thành diện tích của một đa giác bất kỳ tính từ tọa độ các đỉnh của nó. Ở S23, số $x_1 y_2 - x_2 y_1$ là định thức của một ma trận $2 \times 2$, và diện tích ảnh của một hình vuông qua một ánh xạ tuyến tính là giá trị tuyệt đối của định thức. Với các miền có biên cong, diện tích cần đến giới hạn. Phép kẹp ở @rem:ara-rectangle-axiom, với các hình chữ nhật nằm trong và nằm ngoài một miền, là khởi đầu của tích phân trong giải tích.
+Chương 12 tính diện tích bằng tọa độ. Công thức của @exr:ara-shoelace trở thành diện tích của một đa giác bất kỳ tính từ tọa độ các đỉnh của nó. Ở S23, số $x_1 y_2 - x_2 y_1$ là định thức của một ma trận $2 \times 2$, và diện tích ảnh của hình vuông đơn vị qua một ánh xạ tuyến tính là giá trị tuyệt đối của định thức. Với các miền có biên cong, diện tích cần đến giới hạn. Phép kẹp ở @rem:ara-rectangle-axiom, với các hình chữ nhật nằm trong và nằm ngoài một miền, là khởi đầu của tích phân trong giải tích.

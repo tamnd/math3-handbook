@@ -1,7 +1,7 @@
 ---
 title: "Trung bình với một hàm cắt"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/07-smby-kernel.md
-source_hash: "df50f505"
+source_hash: "cdfab269"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các trung bình Abel là $\sum a_n e^{-n \varepsilon}$, với $x = e^{-\varepsi
 
 Hàm $\varphi \colon [0, \infty) \to \mathbb{R}$ có [[bounded-variation|biến phân bị chặn]] trên $[0, \infty)$ nếu có một số $V$ với $V_0^b(\varphi) \le V$ với mọi $b > 0$, theo nghĩa của @def:bv-variation. Khi đó $\sum_{n \ge 0} |\varphi(t_n) - \varphi(t_{n+1})| \le V$ với mọi $0 \le t_0 \le t_1 \le \cdots$
 
-::: theorem thm:smby-cutoff-regular (Trung bình với một hàm cắt) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: theorem thm:smby-cutoff-regular (Trung bình với một hàm cắt)
 Cho $\varphi \colon [0, \infty) \to \mathbb{R}$ có biến phân bị chặn. Cho $\varphi$ liên tục tại 0 với $\varphi(0) = 1$, và cho $\varphi(t) \to 0$ khi $t \to \infty$. Nếu $\sum a_n$ hội tụ với tổng $s$ thì $\sum_{n \ge 0} a_n \varphi(n \varepsilon)$ hội tụ với mỗi $\varepsilon > 0$, và
 $$ \lim_{\varepsilon \to 0+} \sum_{n=0}^{\infty} a_n \, \varphi(n \varepsilon) = s . $$ {#eq:smby-cutoff-limit}
 :::
@@ -23,6 +23,9 @@ $$ \sum_{n=0}^{N} a_n \varphi(n \varepsilon) = s_N \, \varphi(N \varepsilon) + \
 Khi $N \to \infty$, phần đầu tiến tới 0, vì $(s_N)$ bị chặn. Tổng ở vế phải hội tụ tuyệt đối, vì $\sum_n |w_n(\varepsilon)| \le V$. Vậy chuỗi ở vế trái hội tụ, và
 $$ \sum_{n=0}^{\infty} a_n \, \varphi(n \varepsilon) = \sum_{n=0}^{\infty} s_n \, w_n(\varepsilon) . $$
 Bây giờ cho $\varepsilon_m \to 0$ là một dãy số dương. Ta kiểm tra các điều kiện của @thm:smby-silverman-toeplitz cho ma trận $(w_n(\varepsilon_m))_{m, n}$. Trong mỗi hàng, tổng các giá trị tuyệt đối không vượt quá $V$. Các tổng hàng rút gọn liên tiếp thành $\varphi(0) - \lim_{t \to \infty} \varphi(t) = 1$. Với $n$ cố định, cả $\varphi(n \varepsilon_m)$ lẫn $\varphi((n + 1) \varepsilon_m)$ tiến tới $\varphi(0)$, vì $\varphi$ liên tục tại 0, nên $w_n(\varepsilon_m) \to 0$. Do đó ma trận là chính quy, và giới hạn là $s$ với mỗi dãy $(\varepsilon_m)$.
+:::
+
+::: lean thm:smby-cutoff-regular
 :::
 
 Sự hội tụ của $\sum a_n \varphi(n \varepsilon)$ với $\varepsilon > 0$ không nhất thiết là tuyệt đối. Với $\varphi(t) = \frac{1}{\ln(e + t)}$ và $a_n = \frac{(-1)^n}{n + 1}$, các giá trị tuyệt đối có tổng phân kỳ, giống như $\sum \frac{1}{n \ln n}$.

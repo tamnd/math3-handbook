@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S16-euclidean-geometry/10-area-of-polygons/solutions.md
-source_hash: "c6cba0fb"
+source_hash: "01355d7e"
 translator: agent
 reviewed_by: ""
 ---
@@ -130,7 +130,7 @@ Hình vuông đơn vị gồm 144 hình vuông bằng nhau có cạnh $\tfrac1{1
 
 ::: solution exr:ara-heron
 Từ $b^2 - x^2 = a^2 - (c - x)^2$ ta được $x = \frac{b^2 + c^2 - a^2}{2c}$. Khi đó
-$$ 4c^2 h^2 = 4b^2c^2 - (b^2 + c^2 - a^2)^2 = (2bc - b^2 - c^2 + a^2)(2bc + b^2 + c^2 - a^2) = \bigl(a^2 - (b - c)^2\bigr)\bigl((b + c)^2 - a^2\bigr) , $$
+$$ \begin{aligned} 4c^2 h^2 &= 4b^2c^2 - (b^2 + c^2 - a^2)^2 = (2bc - b^2 - c^2 + a^2)(2bc + b^2 + c^2 - a^2) \\ &= \bigl(a^2 - (b - c)^2\bigr)\bigl((b + c)^2 - a^2\bigr) , \end{aligned} $$
 biểu thức này bằng $(a - b + c)(a + b - c)(b + c - a)(a + b + c) = 16 (s - b)(s - c)(s - a) s$. Bình phương diện tích là $\tfrac14 c^2 h^2 = s(s - a)(s - b)(s - c)$. Với 13, 14, 15: $s = 21$, và $\sqrt{21 \cdot 8 \cdot 7 \cdot 6} = \sqrt{7056} = 84$, như ở @exr:ara-heights.
 :::
 

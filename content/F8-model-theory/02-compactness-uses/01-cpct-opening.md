@@ -38,6 +38,9 @@ If $V$ is empty, there is nothing to color. Let $V$ be nonempty.
 By compactness (@thm:lsk-compactness) $\Sigma$ has a model $\mathfrak{M}$. Give the vertex $v$ the least $i$ with $\mathfrak{M} \models P_i(c_v)$. By the first kind of sentences there is such an $i$. By the second kind, two ends of an edge never get the same $i$. So this is a $k$-coloring of $G$.
 :::
 
+::: lean thm:cpct-de-bruijn-erdos
+:::
+
 The model $\mathfrak{M}$ can have elements that are no vertices. We look at the names $c_v$ only, and each vertex has a name.
 
 The language has $\lvert V \rvert$ constants, and it is uncountable if $V$ is. The compactness theorem allows this.

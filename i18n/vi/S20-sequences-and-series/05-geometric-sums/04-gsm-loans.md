@@ -1,7 +1,7 @@
 ---
 title: "Giá trị hiện tại và trả một khoản vay"
 source: content/S20-sequences-and-series/05-geometric-sums/04-gsm-loans.md
-source_hash: "82badd6a"
+source_hash: "9592973f"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Mẫu số là $1 - \frac{1}{1 + i} = \frac{i}{1 + i}$, nên các thừa số $1
 @fig:gsm-present biểu diễn năm số hạng của tổng với 1000 mỗi năm và lãi suất 6 %. Khoản trả càng muộn thì giá trị hiện tại của nó càng nhỏ. Gộp lại, chúng có giá trị $1000 \cdot \frac{1 - 1.06^{-5}}{0.06} \approx 4212.36$ ở thời điểm hiện tại.
 
 ::: figure fig:gsm-present {fig=s20-gsm-present width=0.95}
-Năm khoản 1000 ở cuối các năm 1 đến 5 trên một trục thời gian, với lãi suất 6 % một năm. Mỗi mũi tên dời một khoản về năm 0. Các cột ở năm 0 là các giá trị hiện tại 943,40; 890,00; 839,62; 792,09 và 747,26. Tổng của chúng là 4212,36.
+Năm khoản 1000 ở cuối các năm 1 đến 5 trên một trục thời gian, với lãi suất 6 % một năm. Mỗi mũi tên dời một khoản về năm 0. Các cột ở năm 0 là các giá trị hiện tại 943,40; 890,00; 839,62; 792,09 và 747,26. Nếu không làm tròn, tổng của chúng là 4212,36.
 :::
 
 Giá trị $V$ lúc bắt đầu và giá trị $A$ của @thm:gsm-annuity lúc kết thúc đi đôi với nhau: $V(1 + i)^n = P \cdot \frac{(1 + i)^n - 1}{i} = A$. Vậy $V$ là giá trị hiện tại của $A$, đúng như phải thế.

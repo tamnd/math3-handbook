@@ -87,7 +87,7 @@ The semi-log plot of the excess $E = T - 20$ has the heights $\log 70 = 1.845$ a
 $$ m = \frac{1.423 - 1.845}{30} = -0.0141 \text{ per minute}, $$
 so $b = 10^{-0.0141} = 0.968$. The excess loses 3.2 per cent of itself each minute, and its half-life is $\frac{0.301}{0.0141} = 21$ minutes. The model is
 $$ T = 20 + 70 \cdot 0.968^t. $$
-At $t = 15$ it gives $63.1$ degrees, the measured value.
+At $t = 15$ it gives $63.0$ degrees, close to the measured value $63.1$.
 :::
 
 @fig:fit-cooling shows why the level matters. The logarithms of $T - 20$ lie on a line, and the logarithms of $T$ bend.

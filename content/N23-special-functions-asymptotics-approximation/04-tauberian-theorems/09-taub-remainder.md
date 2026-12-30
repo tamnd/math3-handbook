@@ -10,7 +10,7 @@ title: What the theorem does not give
 
 Many statements follow from $\psi(x) \sim x$. The best known is about the Möbius function. Let $\mu(1) = 1$, let $\mu(n) = (-1)^r$ if $n$ is a product of $r$ different primes, and let $\mu(n) = 0$ if the square of a prime divides $n$. The sum of its values shows whether the squarefree numbers with an even number of prime factors are as frequent as those with an odd number.
 
-::: proposition prop:taub-mobius (The sum of the Möbius function) {lean="none: Mathlib has no bound for the sums of the Möbius function"}
+::: proposition prop:taub-mobius (The sum of the Möbius function)
 Let $M(x) = \sum_{n \le x} \mu(n)$. Then $M(x)/x \to 0$ as $x \to \infty$.
 :::
 
@@ -31,6 +31,9 @@ $$ \Big| \sum_{n \le x} \mu(n) \ln n \Big| \le 1 + \varepsilon x (1 + \ln x) + 3
 *Step 3.* We compare with $M(x) \ln x$. Since $\ln \frac xt$ decreases in $t$,
 $$ \Big| M(x) \ln x - \sum_{n \le x} \mu(n) \ln n \Big| \le \sum_{n \le x} \ln \frac xn \le \int_0^x \ln \frac xt \, dt = x . $$
 So the upper limit of $\frac{|M(x)|}{x}$ as $x \to \infty$ is at most $\varepsilon$, and $\varepsilon$ is arbitrary.
+:::
+
+::: lean prop:taub-mobius
 :::
 
 | $x$ | $10^2$ | $10^3$ | $10^4$ | $10^5$ | $10^6$ |

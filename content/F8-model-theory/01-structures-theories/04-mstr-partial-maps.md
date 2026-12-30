@@ -12,6 +12,9 @@ $$ \mathfrak{M} \models \varphi(a) \iff \mathfrak{N} \models \varphi(f(a)) $$
 for each $\mathcal{L}$-formula $\varphi(x)$ and each finite tuple $a$ in $A$. The formulas without free variables, with the empty tuple, are included.
 :::
 
+::: lean def:mstr-partial-elementary
+:::
+
 The formula $x = y$ shows that $f$ is injective. For $A = M$ the map is an elementary embedding. For $A = \emptyset$ only the sentences are left, so the empty map is partial elementary if and only if $\mathfrak{M} \equiv \mathfrak{N}$. If there is any partial elementary map between two structures, they are equivalent.
 
 ::: example ex:mstr-partial-maps (Three maps)
@@ -24,6 +27,9 @@ The formula $x = y$ shows that $f$ is injective. For $A = M$ the map is an eleme
 
 ::: theorem thm:mstr-extend-map (Extension of a partial elementary map)
 Let $\mathfrak{M}$ and $\mathfrak{N}$ be $\mathcal{L}$-structures, let $A \subseteq M$, and let $f \colon A \to N$ be a partial elementary map from $\mathfrak{M}$ to $\mathfrak{N}$. Then there are an elementary extension $\mathfrak{N}^*$ of $\mathfrak{N}$ and an elementary embedding $g \colon \mathfrak{M} \to \mathfrak{N}^*$ with $g(a) = f(a)$ for all $a \in A$.
+:::
+
+::: lean thm:mstr-extend-map
 :::
 
 @fig:mstr-extend-map shows the situation. The proof has four steps, and each proof by compactness in this volume has the same four.
@@ -52,6 +58,9 @@ Two $\mathcal{L}$-structures $\mathfrak{M}$ and $\mathfrak{N}$ are elementarily 
 
 ::: proof
 If $\mathfrak{M} \equiv \mathfrak{N}$, the empty map is partial elementary, and @thm:mstr-extend-map with $A = \emptyset$ gives $\mathfrak{N}^*$ and $g$. Conversely, if they exist, then $\mathfrak{M} \equiv \mathfrak{N}^* \equiv \mathfrak{N}$. Now let $\mathfrak{M} \equiv \mathfrak{N}$, and let $\mathfrak{N}$ have exactly $n$ elements. One sentence says this (@prop:fol-at-least-n), and it is also true in $\mathfrak{N}^*$ and in $\mathfrak{M}$. So $N^* = N$, and $g$ is an injective map between two sets with $n$ elements. Hence $g$ is an elementary embedding onto $\mathfrak{N}$, and this is an isomorphism.
+:::
+
+::: lean cor:mstr-common-extension
 :::
 
 ::: check chk:mstr-partial-maps

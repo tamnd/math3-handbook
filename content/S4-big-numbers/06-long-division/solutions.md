@@ -9,15 +9,15 @@ title: Solutions
 :::
 
 ::: answer chk:ldiv-written
-1. $8 \div 6 = 1$, and 2 is left. $24 \div 6 = 4$. $6 \div 6 = 1$. So $846 \div 6 = 141$. The dividend is 846, the divisor is 6 and the quotient is 141.
-2. $9 \div 7 = 1$, and 2 is left. $25 \div 7 = 3$, and 4 is left. $42 \div 7 = 6$. So $952 \div 7 = 136$.
-3. $6 \div 4 = 1$, and 2 is left. $29 \div 4 = 7$, and 1 is left. $15 \div 4 = 3$, and 3 is left. So $695 \div 4 = 173 \text{ r } 3$, and the remainder is 3.
+1. $8 \div 6 = 1 \text{ r } 2$. $24 \div 6 = 4$. $6 \div 6 = 1$. So $846 \div 6 = 141$. The dividend is 846, the divisor is 6 and the quotient is 141.
+2. $9 \div 7 = 1 \text{ r } 2$. $25 \div 7 = 3 \text{ r } 4$. $42 \div 7 = 6$. So $952 \div 7 = 136$.
+3. $6 \div 4 = 1 \text{ r } 2$. $29 \div 4 = 7 \text{ r } 1$. $15 \div 4 = 3 \text{ r } 3$. So $695 \div 4 = 173 \text{ r } 3$, and the remainder is 3.
 :::
 
 ::: answer chk:ldiv-zeros
 1. $6 \div 6 = 1$. The 1 ten is too few, so write 0. $18 \div 6 = 3$. So $618 \div 6 = 103$.
 2. Start with 24 hundreds: $24 \div 4 = 6$. The 3 tens are too few, so write 0. $36 \div 4 = 9$. So $2436 \div 4 = 609$, with three digits.
-3. $8 \div 7 = 1$, and 1 is left. $14 \div 7 = 2$. Then the 0 ones give $0 \div 7 = 0$, and Ben forgot this last 0. The right quotient is 120. Check: $120 \times 7 = 840$.
+3. $8 \div 7 = 1 \text{ r } 1$. $14 \div 7 = 2$. Then the 0 ones give $0 \div 7 = 0$, and Ben forgot this last 0. The right quotient is 120. Check: $120 \times 7 = 840$.
 :::
 
 ::: answer chk:ldiv-check

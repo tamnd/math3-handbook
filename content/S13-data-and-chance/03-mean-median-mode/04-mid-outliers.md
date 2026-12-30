@@ -63,7 +63,7 @@ Which measure of centre describes the pocket money at the start of the chapter b
 
 Step 1. Look at the shape in @fig:mid-opening. Nine values lie from 5 to 25, and one value, 120, is an outlier.
 
-Step 2. The mean 25 is pulled up by the outlier. Nine of the ten pupils get less than 25.
+Step 2. The mean 25 is pulled up by the outlier. Eight of the ten pupils get less than 25.
 
 Step 3. The median 15 has five pupils on each side. It describes a usual pupil, so we choose the median. We can also report the mean, and say that one pupil gets far more than the rest.
 :::

@@ -12,7 +12,7 @@ The iteration for $R(D)$ is from Richard Blahut's paper of 1972 [@blahut1972]. A
 
 ## Where it goes
 
-Chapter 12 has several senders or receivers, with codes that are again random tables. In C6 (Compression) quantizers become parts of real programs for pictures and sound. The question of @prop:ratd-cover, how few balls cover all words, belongs to coding theory in D5.
+Chapter 12 has several senders or receivers, with codes that are again random tables. In C6 (Signal Processing) quantizers become parts of real programs for pictures and sound. The question of @prop:ratd-cover, how few balls cover all words, belongs to coding theory in D5.
 
 ## Other books
 

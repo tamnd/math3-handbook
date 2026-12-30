@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F10-topos-theory/00-front/01-f10-how-to-use.md
-source_hash: "88da40ad"
+source_hash: "b9de32c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,8 +116,8 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 
 - Lộ trình ngắn nhất tới cột mốc: Mục 1.1 đến 1.7, 1.9, 2.1 đến 2.7, 3.1 đến 3.8 và 4.1 đến 4.4. Tiếp theo là Chương 5 và Mục 6.1 đến 6.6, 6.9, 7.1 đến 7.5, 8.1 đến 8.6 và 8.8. Cuối cùng là Chương 9 và Mục 10.1 đến 10.6.
 - Chỉ tính độc lập của giả thuyết continuum: cùng lộ trình ấy, bỏ Chương 10, và chỉ lấy Mục 7.2 của Chương 7.
-- Logic và tính toán: Mục 1.1 đến 1.7, 1.9, 2.1 đến 2.6 và 3.1 đến 3.8. Tiếp theo là Chương 5 và 6, Mục 7.2, 8.1 đến 8.6 và 8.8, và Chương 11.
+- Logic và tính toán: Mục 1.1 đến 1.7, 1.9, 2.1 đến 2.6, 3.1 đến 3.8 và 4.1 đến 4.3. Tiếp theo là Chương 5 và 6, Mục 7.2, 8.1 đến 8.6 và 8.8, và Chương 11.
 - Hình học: Chương 1 đến 4, Mục 5.1 đến 5.8, và Chương 7.
 - Lộ trình tới F23 Nền tảng đơn trị: Chương 1 đến 8, rồi Mục 12.8.
 - Lộ trình tới các tập cô đặc: Chương 1 đến 4, Mục 5.1 đến 5.6 và 7.1 đến 7.8, và Chương 12.
-- Một khóa học một học kỳ: Mục 1.1 đến 1.7, 1.9, 2.1 đến 2.7 và 3.1 đến 3.8. Tiếp theo là Chương 5 và Mục 6.1 đến 6.6 và 7.2. Khóa học kết thúc bằng Mục 6.9, 8.1 đến 8.6 và 8.8 cùng Chương 9, hoặc bằng Mục 7.3 đến 7.5 và 10.1 đến 10.6.
+- Một khóa học một học kỳ: Mục 1.1 đến 1.7, 1.9, 2.1 đến 2.7, 3.1 đến 3.8 và 4.1 đến 4.3. Tiếp theo là Chương 5 và Mục 6.1 đến 6.6 và 7.2. Khóa học kết thúc bằng Mục 6.9, 8.1 đến 8.6 và 8.8 cùng Chương 9, hoặc bằng Mục 7.3 đến 7.5 và 10.1 đến 10.6.

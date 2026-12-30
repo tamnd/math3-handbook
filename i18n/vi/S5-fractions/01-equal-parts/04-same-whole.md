@@ -1,7 +1,7 @@
 ---
 title: "Cùng một cái nguyên"
 source: content/S5-fractions/01-equal-parts/04-same-whole.md
-source_hash: "eba47e52"
+source_hash: "0f69e7d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Bốn hình vuông có cùng cỡ, mỗi hình có một nửa được tô màu
 Vậy bốn phần được tô màu có hình dạng khác nhau, nhưng mỗi phần là một nửa của cùng một hình vuông. Chúng đều có cùng cỡ. Một nửa nói về lượng bao nhiêu, không nói về hình dạng.
 
 ::: example ex:parts-triangle-rectangle (Một hình tam giác và một hình chữ nhật)
-Ben nói: “Hình tam giác ở (c) không phải là một nửa, vì nó không phải là hình chữ nhật như nửa ở (a).” Lan cắt hình tam giác thành hai hình tam giác nhỏ hơn và di chuyển chúng. Chúng phủ kín đúng hình chữ nhật ở (a). Vậy hình tam giác và hình chữ nhật có cùng cỡ. Cả hai đều là một nửa của hình vuông.
+Ben nói: “Hình tam giác ở (c) không phải là một nửa, vì nó không phải là hình chữ nhật như nửa ở (a).” Lan cắt hình tam giác theo đường thẳng đứng đi lên từ điểm giữa của cạnh dưới. Bạn ấy được một hình tam giác nhỏ và một mảnh có bốn cạnh. Bạn ấy xoay hình tam giác nhỏ và đặt cạnh dài của nó vào cạnh xiên của mảnh kia. Hai mảnh ghép lại phủ kín đúng hình chữ nhật ở (a). Vậy hình tam giác và hình chữ nhật có cùng cỡ. Cả hai đều là một nửa của hình vuông.
 :::
 
 ::: check chk:same-whole

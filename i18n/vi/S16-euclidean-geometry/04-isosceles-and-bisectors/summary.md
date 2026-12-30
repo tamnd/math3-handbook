@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S16-euclidean-geometry/04-isosceles-and-bisectors/summary.md
-source_hash: "f4070d6c"
+source_hash: "7f37a58d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 6. Cạnh huyền-cạnh góc vuông: hai tam giác vuông có cạnh huyền bằng nhau và một cặp cạnh góc vuông bằng nhau thì bằng nhau. Nói chung, c.c.g không phải là một trường hợp bằng nhau.
 7. Một quỹ tích là tập hợp tất cả các điểm có một tính chất cho trước. Để chứng minh một tập hợp là một quỹ tích, hãy chứng minh cả hai chiều.
 8. Đường trung trực của $AB$ là quỹ tích các điểm cách đều $A$ và $B$. Hai điểm như vậy xác định nó.
-9. Một điểm nằm trên tia phân giác của một góc thì cách đều hai cạnh của góc. Ngược lại, một điểm nằm trong góc và cách đều hai cạnh thì nằm trên tia phân giác, khi chân các đường vuông góc rơi trên hai cạnh.
+9. Một điểm nằm trên tia phân giác của một góc thì cách đều hai cạnh của góc. Ngược lại, một điểm nằm trong góc và cách đều hai đường thẳng chứa hai cạnh thì nằm trên tia phân giác. Chứng minh ngắn nhất khi chân các đường vuông góc rơi trên hai cạnh.
 
 ## Các định lý
 

@@ -1,7 +1,7 @@
 ---
 title: "Các nghiệm thực của một đại số afin"
 source: content/A20-kac-moody-algebras/04-real-imaginary-roots/07-rirt-affine-real.md
-source_hash: "b55f7e13"
+source_hash: "44940c3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong mục này, $A$ là một ma trận afin không phân tích được với
 **Hệ nghiệm afin** của $A$ là tập $\Delta^{\mathrm{re}}$ các nghiệm thực của nó.
 :::
 
-## Hữu hạn lớp
+## Chỉ có hữu hạn lớp
 
 Theo @thm:gcmx-form, dạng trên bao tuyến tính thực của $\Pi$ là nửa xác định dương, và các vectơ đẳng hướng của nó là các bội của $\delta$. Các nhãn có ước chung lớn nhất là $1$, nên $Q/\mathbb{Z}\delta$ là một dàn trong không gian thương theo $\mathbb{R}\delta$, và dạng trên không gian thương này xác định dương. Bình phương độ dài của một nghiệm thực là một trong các số $(\alpha_i \mid \alpha_i)$ theo @prop:rirt-real. Chỉ có hữu hạn điểm dàn có bình phương độ dài bị chặn bởi một số cho trước. Vậy có một tập hữu hạn $F \subseteq Q$ sao cho
 $$ \Delta^{\mathrm{re}} \subseteq \bigcup_{\gamma \in F} (\gamma + \mathbb{Z}\delta) . $$ {#eq:rirt-classes}
@@ -24,7 +24,7 @@ Nón Tits của $A$ là $X = \{h \in \mathfrak{h}_{\mathbb{R}} : \langle \delta,
 :::
 
 ::: proof
-@eq:rirt-affine-tits cho một bao hàm thức, và $K \in C$. Cho $\langle \delta, h \rangle > 0$ và $\gamma \in F$. Nếu $\gamma + n\delta \in M^{\mathrm{re}}(h)$, thì $\gamma + n\delta \in Q_+$, nên $n \ge -\gamma_i/a_i$ với mỗi $i$, và $\langle \gamma, h \rangle + n\langle \delta, h \rangle < 0$ chặn trên $n$. Vậy $M^{\mathrm{re}}(h)$ hữu hạn, và $h \in X$ theo @prop:rirt-tits.
+@eq:rirt-affine-tits cho một bao hàm thức, và $\mathbb{R}K \subseteq C$. Cho $\langle \delta, h \rangle > 0$ và $\gamma \in F$. Nếu $\gamma + n\delta \in M^{\mathrm{re}}(h)$, thì $\gamma + n\delta \in Q_+$, nên $n \ge -\gamma_i/a_i$ với mỗi $i$, và $\langle \gamma, h \rangle + n\langle \delta, h \rangle < 0$ chặn trên $n$. Vậy $M^{\mathrm{re}}(h)$ hữu hạn, và $h \in X$ theo @prop:rirt-tits.
 :::
 
 ## Trường hợp không xoắn
@@ -58,7 +58,7 @@ Với $A_1^{(1)}$, phần 1 cho $\dot\Delta = \{\pm\alpha_1\}$ và cho lại @ex
 
 ## Các ma trận xoắn khác
 
-Với các ma trận xoắn khác, các danh sách có cùng dạng, nhưng ở đây ta không chứng minh chúng. Cho kiểu xoắn ấy khác $A_{2\ell}^{(2)}$. Cho $\mathring\Delta$ là hệ nghiệm hữu hạn của biểu đồ bỏ đi đỉnh $0$, trong $\mathbb{Z}\alpha_1 + \dots + \mathbb{Z}\alpha_\ell$. Theo dạng chuẩn hóa, các nghiệm ngắn của nó có bình phương độ dài $2$. Khi đó các nghiệm thực dương là các nghiệm dương của $\mathring\Delta$ và các $\beta + j\frac{(\beta \mid \beta)}{2}\delta$ với $\beta \in \mathring\Delta$ và $j \ge 1$ [@sharmaviswanath2012, Section 2]. Với $A_{2\ell}^{(2)}$ có $\ell > 1$, cho $\mathring\Delta$ là hệ nghiệm kiểu $B_\ell$ của biểu đồ bỏ đi đỉnh $\ell$, trong $\mathbb{Z}\alpha_0 + \dots + \mathbb{Z}\alpha_{\ell-1}$. Cho $\Phi_s$ là tập các nghiệm ngắn và $\Phi_l$ là tập các nghiệm dài của nó. Tài liệu nguồn đánh số các đỉnh theo thứ tự ngược lại. Khi đó các nghiệm thực có ba loại, với mọi $m \in \mathbb{Z}$ [@kanade2022, Section 2.1]. Các $2\beta + (2m + 1)\delta$ với $\beta \in \Phi_s$ có bình phương độ dài $4$. Các $\beta + m\delta$ với $\beta \in \Phi_l$ có bình phương độ dài $2$. Các $\beta + m\delta$ với $\beta \in \Phi_s$ có bình phương độ dài $1$.
+Với các ma trận xoắn khác, các danh sách có cùng dạng, nhưng ở đây ta không chứng minh chúng. Cho kiểu xoắn ấy khác $A_{2\ell}^{(2)}$. Cho $\mathring\Delta$ là hệ nghiệm hữu hạn của sơ đồ bỏ đi đỉnh $0$, trong $\mathbb{Z}\alpha_1 + \dots + \mathbb{Z}\alpha_\ell$. Theo dạng chuẩn hóa, các nghiệm ngắn của nó có bình phương độ dài $2$. Khi đó các nghiệm thực dương là các nghiệm dương của $\mathring\Delta$ và các $\beta + j\frac{(\beta \mid \beta)}{2}\delta$ với $\beta \in \mathring\Delta$ và $j \ge 1$ [@sharmaviswanath2012, Section 2]. Với $A_{2\ell}^{(2)}$ có $\ell > 1$, cho $\mathring\Delta$ là hệ nghiệm kiểu $B_\ell$ của sơ đồ bỏ đi đỉnh $\ell$, trong $\mathbb{Z}\alpha_0 + \dots + \mathbb{Z}\alpha_{\ell-1}$. Cho $\Phi_s$ là tập các nghiệm ngắn và $\Phi_l$ là tập các nghiệm dài của nó. Tài liệu nguồn đánh số các đỉnh theo thứ tự ngược lại. Khi đó các nghiệm thực có ba loại, với mọi $m \in \mathbb{Z}$ [@kanade2022, Section 2.1]. Các $2\beta + (2m + 1)\delta$ với $\beta \in \Phi_s$ có bình phương độ dài $4$. Các $\beta + m\delta$ với $\beta \in \Phi_l$ có bình phương độ dài $2$. Các $\beta + m\delta$ với $\beta \in \Phi_s$ có bình phương độ dài $1$.
 
 ::: check chk:rirt-affine-real
 1. Với $A_2^{(1)}$, viết $r_0(\alpha_1 + 2\delta)$ dưới dạng $\beta + n\delta$.
