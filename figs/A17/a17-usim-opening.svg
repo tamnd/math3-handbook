@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="183.55pt" viewBox="0 0 357.18 183.55">
-<!-- figure a17-usim-opening from figs/A17/a17-usim-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "a17-usim-opening", "source": "figs/A17/a17-usim-opening.py", "function": "opening", "labels": [], "sha256": "3658338bcaf0e5802fb7c4fdaa58255c7e5eab2e44ef17146d4b11dffca869d0", "alt": "Two panels. Each shows a grey unit circle, a coloured ellipse that is its image, and two dashed lines through the origin, the eigenlines. Left: the lines are the coordinate axes and they are the axes of the ellipse, with the semi-axes 2 and 1. Right: the lines meet at 45 degrees, and the ellipse is longer, thinner and tilted away from both lines."}</metadata>
+<!-- figure a17-usim-opening from figs/A17/a17-usim-opening.py, function opening; fig:usim-opening -->
+<metadata id="m3-figure">{"name": "a17-usim-opening", "source": "figs/A17/a17-usim-opening.py", "function": "opening", "labels": ["fig:usim-opening"], "sha256": "3658338bcaf0e5802fb7c4fdaa58255c7e5eab2e44ef17146d4b11dffca869d0", "alt": "Two panels. Each shows a grey unit circle, a coloured ellipse that is its image, and two dashed lines through the origin, the eigenlines. Left: the lines are the coordinate axes and they are the axes of the ellipse, with the semi-axes 2 and 1. Right: the lines meet at 45 degrees, and the ellipse is longer, thinner and tilted away from both lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

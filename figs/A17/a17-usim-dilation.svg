@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="186.49pt" viewBox="0 0 364.38 186.49">
-<!-- figure a17-usim-dilation from figs/A17/a17-usim-dilation.py, function dilation; no label -->
-<metadata id="m3-figure">{"name": "a17-usim-dilation", "source": "figs/A17/a17-usim-dilation.py", "function": "dilation", "labels": [], "sha256": "9d1b9f7f246fd888d8671f51583d3b18d9ed37ab37ec6aa5d3f5c0aed2c5f464", "alt": "Left: a square split into four blocks, labelled A, D sub A star, D sub A and minus A star; the upper left block A is shaded. Right: the unit circle with the vectors e 1 and U e 1 = (3/5, 4/5), the mirror line between them, and a dashed drop from U e 1 to the point 3/5 on the horizontal axis."}</metadata>
+<!-- figure a17-usim-dilation from figs/A17/a17-usim-dilation.py, function dilation; fig:usim-dilation -->
+<metadata id="m3-figure">{"name": "a17-usim-dilation", "source": "figs/A17/a17-usim-dilation.py", "function": "dilation", "labels": ["fig:usim-dilation"], "sha256": "9d1b9f7f246fd888d8671f51583d3b18d9ed37ab37ec6aa5d3f5c0aed2c5f464", "alt": "Left: a square split into four blocks, labelled A, D sub A star, D sub A and minus A star; the upper left block A is shaded. Right: the unit circle with the vectors e 1 and U e 1 = (3/5, 4/5), the mirror line between them, and a dashed drop from U e 1 to the point 3/5 on the horizontal axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
