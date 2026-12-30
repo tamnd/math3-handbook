@@ -8718,3 +8718,45 @@
   home: C13/01-monte-carlo-integration/07-mcin-sequential
   prerequisites: [stopping-time, confidence-interval]
   mathlib: none
+
+# C24 Control Theory, Chapter 1 Feedback and the control problem
+- id: control-system
+  term:
+    en: control system
+    vi: hệ điều khiển
+  forms:
+    en: [control systems]
+    vi: [các hệ điều khiển]
+  home: C24/01-feedback/02-fbck-systems
+  prerequisites: [open-set, continuous-function, jacobian-matrix]
+  mathlib: none
+- id: admissible-control
+  term:
+    en: admissible control
+    vi: điều khiển chấp nhận được
+  forms:
+    en: [admissible controls]
+    vi: [các điều khiển chấp nhận được]
+  home: C24/01-feedback/02-fbck-systems
+  prerequisites: [control-system, measurable-function, essential-supremum]
+  mathlib: none
+- id: caratheodory-solution
+  term:
+    en: Carathéodory solution
+    vi: nghiệm Carathéodory
+  forms:
+    en: [Carathéodory solutions]
+    vi: [các nghiệm Carathéodory]
+  home: C24/01-feedback/02-fbck-systems
+  prerequisites: [admissible-control, absolutely-continuous-function, initial-value-problem]
+  mathlib: none
+- id: endpoint-map
+  term:
+    en: endpoint map
+    vi: ánh xạ điểm cuối
+  forms:
+    en: [endpoint maps]
+    vi: [các ánh xạ điểm cuối]
+  home: C24/01-feedback/03-fbck-endpoint
+  prerequisites: [caratheodory-solution, lp-space, frechet-derivative]
+  mathlib: none
