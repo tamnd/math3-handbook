@@ -58,7 +58,7 @@ In the setting of @thm:imps-siegmund, show that $M_n = e^{\gamma S_n}$ is a mart
 Let the $X_i$ be standard normal, $a > 0$ and $p_n = \mathbb{P}(\lvert S_n \rvert \ge na)$. Show that the tilt by any $\theta \in \mathbb{R}$ gives $\liminf_n \frac{1}{n} \log \mathbb{E}_\theta R_n^2 \ge -a^2/2$, while $2 \lim_n \frac{1}{n} \log p_n = -a^2$. Then show that the mixture $\frac{1}{2}(\mathbb{P}_a + \mathbb{P}_{-a})$ is logarithmically efficient.
 :::
 
-::: exercise exr:imps-cd-sharp {level=3}
+::: exercise exr:imps-cd-sharp {level=2}
 Let $\pi = \mathcal{N}(a, 1)$ and $q = \mathcal{N}(0, 1)$, so $L = a^2/2$. Fix $\varepsilon \in (0, 1)$. Use @thm:imps-chatterjee-diaconis to show, as $a \to \infty$, that $n = \lceil e^{(1 + \varepsilon)L} \rceil$ gives $\mathbb{E} \lvert I_n(1) - 1 \rvert \to 0$, and that $n = \lfloor e^{(1 - \varepsilon)L} \rfloor$ gives $\mathbb{P}(I_n(1) \ge \frac{1}{2}) \to 0$.
 :::
 

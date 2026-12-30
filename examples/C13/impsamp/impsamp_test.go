@@ -99,7 +99,7 @@ func TestBalanceUnbiased(t *testing.T) {
 }
 
 // The tilted estimator of P(S_100 >= 80) for fair coins: the exact second moment is at most e^(-n I(a)) p, as
-// in the proof of the bound of P3, and the estimate from 10^4 runs is within 5 standard errors of the exact tail.
+// P3 states, and the estimate from 10^4 runs is within 5 standard errors of the exact tail.
 func TestTiltedCoins(t *testing.T) {
 	n, k, p, a := 100, 80, 0.5, 0.8
 	tail := BinomialTail(n, k, p)

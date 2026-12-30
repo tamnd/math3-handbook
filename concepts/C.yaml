@@ -8723,7 +8723,7 @@
     en: importance weight
     vi: trọng số quan trọng
   forms:
-    en: [importance weights, weight function]
+    en: [importance weights]
     vi: [các trọng số quan trọng]
   home: C13/04-importance-sampling/02-imps-estimator
   prerequisites: [density, radon-nikodym-derivative]

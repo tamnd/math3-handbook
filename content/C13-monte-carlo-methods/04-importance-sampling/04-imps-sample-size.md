@@ -69,10 +69,10 @@ Take $a = 3$ and $f = 1$, so $\theta = 1$, $L = 4.5$ and $e^L = 90$. Then $\math
 | $10^5$ | $11.51$ | $0.129$ | $0.285$ | $0.870$ |
 | $10^6$ | $13.82$ | $0.044$ | $0.090$ | $0.588$ |
 
-The standard deviation $\sqrt{\operatorname{Var}_q w/n}$ is far above the observed error until $n$ passes $e^{a^2} = 8103$. The error starts to fall near $n = e^L = 90$. Here $\log w(Y)$ has the standard deviation $a = 3$, against the mean $L = 4.5$, so it is not concentrated, and the bound is loose. For larger $a$ the ratio $a/L = 2/a$ is smaller, and the threshold is sharper; for $a = 4$, $e^L = 2981$, and the mean error stayed above $0.5$ up to $n = 10^5$ and fell to $0.24$ at $n = 10^6$. @fig:imps-sample-size shows the threshold, and @exr:imps-cd-sharp proves that it is sharp as $a \to \infty$.
+The standard deviation $\sqrt{\operatorname{Var}_q w/n}$ is above the observed error at every $n$ of the table, by the factor $6.3$ at $n = 10^3$ and still $2.0$ at $n = 10^6$. Here $\log w(Y)$ has the standard deviation $a = 3$, against the mean $L = 4.5$, so it is not concentrated, and the bound is loose. For larger $a$ the ratio $a/L = 2/a$ is smaller, and the threshold is sharper. @fig:imps-sample-size shows it, and @exr:imps-cd-sharp proves that it is sharp as $a \to \infty$.
 
 ::: figure fig:imps-sample-size {fig=c13-imps-sample-size width=0.85}
-The mean of $\lvert I_n(1) - 1 \rvert$ over 100 runs, against $\log n$, for the Gaussian shifts $a = 2$, $3$ and $4$. The short vertical lines mark $\log n = L = a^2/2$. Each curve starts above 1, falls slowly while $\log n < L$, and falls steadily after $\log n$ passes $L$. These 100 runs are not the runs of the table, and with weights this heavy their means differ a little.
+The mean of $\lvert I_n(1) - 1 \rvert$ over 100 runs, against $\log n$, for the Gaussian shifts $a = 2$, $3$ and $4$. The short vertical lines mark $\log n = L = a^2/2$. Each curve starts above 1 and falls as $n$ grows. For $a = 4$ the curve stays between $0.8$ and $1.05$ from $\log n = 2$ to $\log n = 7$, and then falls to $0.28$ at $n = 10^6$. These 100 runs are not the runs of the table, and with weights this heavy their means differ a little.
 :::
 
 ::: pitfall pit:imps-small-error-bar (A small sample hides a large variance)

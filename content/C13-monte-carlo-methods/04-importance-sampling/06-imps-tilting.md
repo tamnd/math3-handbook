@@ -49,7 +49,7 @@ So the family $(R_n)$ under $\mathbb{P}_\lambda$ is logarithmically efficient.
 
 *A hit has positive probability.* If $\mathbb{P}(X_1 \ge a) = 0$, then $X_1 < a$ almost surely under $\mathbb{P}$, and also under $\mathbb{P}_\lambda$, which has the same null sets. Then the tilted mean $\Lambda'(\lambda)$ would be less than $a$. So $\mathbb{P}(X_1 \ge a) > 0$, and part 2 of @thm:ldev-cramer, [[cramer-theorem|Cramér's theorem]], gives $\frac{1}{n} \log p_n \to -I(a)$.
 
-*Upper bound.* With $\theta = \lambda$ and $x = a$, the proof of @prop:ldev-importance gives $\mathbb{E}_\lambda R_n^2 \le e^{-nI(a)} p_n$. So
+*Upper bound.* With $\theta = \lambda$ and $x = a$, @prop:ldev-importance gives $\operatorname{Var}_\lambda(R_n)/p_n^2 \le e^{-nI(a)}/p_n - 1$, that is $\mathbb{E}_\lambda R_n^2 \le e^{-nI(a)} p_n$. So
 
 $$ \limsup_n \frac{1}{n} \log \mathbb{E}_\lambda R_n^2 \le -I(a) + \lim_n \frac{1}{n} \log p_n = -2I(a) . $$
 
@@ -58,7 +58,7 @@ $$ \limsup_n \frac{1}{n} \log \mathbb{E}_\lambda R_n^2 \le -I(a) + \lim_n \frac{
 *Efficiency.* Divide the two limits. Since $I(a) > 0$, $\log \mathbb{E}_\lambda R_n^2 / (2 \log p_n) \to (-2I(a))/(-2I(a)) = 1$.
 :::
 
-The proof uses the bound $W_n \le e^{-n(\lambda a - \Lambda(\lambda))}$ on the event, and $\lambda$ makes the exponent largest. A tilt with the mean $b > a$ makes the event likely, but the weights near $S_n = na$ are then larger than $e^{-nI(a)}$, and @exr:imps-shift-efficiency shows that the exponent is lost. For a two-sided event such as $\{\lvert S_n \rvert \ge na\}$, no single tilt is efficient, but a mixture of two tilts is (@exr:imps-two-sided).
+The proof uses the bound $W_n \le e^{-n(\lambda a - \Lambda(\lambda))}$ on the event, and $\lambda$ makes the exponent largest. A tilt with the mean $b > a$ makes the event likely, but the weights near $S_n = na$ are then larger than $e^{-nI(a)}$, and the exponent is lost; @exr:imps-shift-efficiency shows the same loss for one normal tail. For a two-sided event such as $\{\lvert S_n \rvert \ge na\}$ with standard normal steps, no single tilt is efficient, but the mixture of the tilts by $a$ and $-a$ is (@exr:imps-two-sided).
 
 ## A coin with 80 percent heads
 

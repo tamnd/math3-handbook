@@ -56,7 +56,7 @@ title: Solutions
 ::: answer chk:imps-mixtures
 
 1. Drawing from $q_a$ needs draws from $\pi$, and the weight $\pi/q_a$ needs the normalized $\pi$. With $\pi = \pi_u/c$ and $c$ unknown, $q_a$ cannot be evaluated.
-2. Let some $q_l > 0$ wherever $f\pi \ne 0$. There $\sum_j \beta_j = \sum_j n_j q_j/\sum_l n_l q_l = 1$. Where $q_j = 0$, $\beta_j = 0$.
+2. Suppose that at each point where $f\pi \ne 0$ some $q_l$ is positive. At such a point $\sum_j \beta_j = \sum_j n_j q_j/\sum_l n_l q_l = 1$. Where $q_j = 0$, $\beta_j = 0$; where all $q_l = 0$, set every $\beta_j = 0$.
 3. The conditions force $\beta_1 = 1$ wherever $f\pi \ne 0$, so the estimator is the plain $\hat{\theta}_n$ of @def:imps-estimator. The extra term is $1/n - 1/n = 0$, so the theorem says nothing new.
 :::
 
@@ -115,7 +115,7 @@ $\frac{1}{n}\log(1 - p_n) \to 0$, and $-\frac{1}{n} \log p_n \to I(a)$ by part 2
 :::
 
 ::: solution exr:imps-cramer-root
-$\mathbb{E} e^{\gamma X} = e^{-\gamma m + \gamma^2 s^2/2} = 1$ gives $\gamma = 2m/s^2$. The tilted density is $e^{\gamma x}$ times the density of $\mathcal{N}(-m, s^2)$, which is the density of $\mathcal{N}(-m + \gamma s^2, s^2) = \mathcal{N}(m, s^2)$. The bound $X \le b$ fails. Part 1 of @thm:imps-siegmund does not use it, so the estimator is still unbiased, but the bounds of parts 2 and 3 need a bound on the overshoot.
+$\mathbb{E} e^{\gamma X} = e^{-\gamma m + \gamma^2 s^2/2} = 1$ gives $\gamma = 2m/s^2$. The tilted density is $e^{\gamma x}$ times the density of $\mathcal{N}(-m, s^2)$, which is the density of $\mathcal{N}(-m + \gamma s^2, s^2) = \mathcal{N}(m, s^2)$. The bound $X \le b$ fails. For part 1 of @thm:imps-siegmund, @sec:imps-siegmund uses it only to make $\Lambda$ finite on $[0, \infty)$, and for the normal law $\Lambda$ is finite on $\mathbb{R}$. So the estimator is still unbiased, and $\tilde{\mathbb{E}} R^2 \le e^{-2\gamma u}$ still holds, but the lower bound of part 2 and the bound of part 3 need a bound on the overshoot.
 :::
 
 ::: solution exr:imps-joint-limit
