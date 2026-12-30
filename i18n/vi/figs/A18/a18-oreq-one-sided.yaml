@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-oreq-one-sided.py in Vietnamese.
+alt:
+  a18-oreq-one-sided: "Một trục số với các vạch N bằng 0 đến 7. Tại mỗi vạch có một từ độ dài 3 theo t và s t, lần lượt ở trên và ở dưới trục: t t t tại 0, s t t t tại 1, t s t t tại 2, và cứ thế đến s t s t s t tại 7. Mỗi từ bằng s mũ N nhân t lập phương."

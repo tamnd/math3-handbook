@@ -1,0 +1,9 @@
+# The labels of figs/F10/f10-tmlb-opening.py in Vietnamese. The lines of Lean code stay.
+'(a)~on paper: $f \in S$ gives $fg \in S$': '(a)~trên giấy: $f \in S$ cho $fg \in S$'
+'\texttt{structure Sieve (X : C) where}': '\texttt{structure Sieve (X : C) where}'
+'\texttt{arrows : Presieve X}': '\texttt{arrows : Presieve X}'
+'\texttt{downward\_closed :}': '\texttt{downward\_closed :}'
+'\texttt{arrows f} $\to$ \texttt{arrows (g} $\gg$ \texttt{f)}': '\texttt{arrows f} $\to$ \texttt{arrows (g} $\gg$ \texttt{f)}'
+'(b)~in Lean: $fg$ is written \texttt{g} $\gg$ \texttt{f}': '(b)~trong Lean: $fg$ được viết là \texttt{g} $\gg$ \texttt{f}'
+alt:
+  f10-tmlb-opening: "Hai khung. Bên trái: các vật e, d, c trên một hàng và b ở trên c, với các mũi tên g từ e đến d, f từ d đến c, h từ b đến c, và một mũi tên gấp khúc là hợp thành f g từ e đến c. Các mũi tên f và f g có màu của sàng S; h có màu xám. Bên phải: cấu trúc Lean Sieve với trường arrows, một tiền sàng trên X, và trường downward closed, trường này biến một chứng minh của arrows f thành một chứng minh của arrows của g hợp thành với f, viết là g rồi f."

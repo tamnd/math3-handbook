@@ -1,0 +1,5 @@
+title: "Hyperplane arrangements and the characteristic polynomial"
+budget: 30
+concepts: [hyperplane-arrangement, central-arrangement, essential-arrangement, arrangement-in-general-position, intersection-poset, characteristic-polynomial-of-arrangement, deletion-restriction, finite-field-method, graphical-arrangement, braid-arrangement, shi-arrangement, catalan-arrangement]
+figures: [d13-har-cuts, d13-har-triple, d13-har-cone, d13-har-points, d13-har-braid, d13-har-seats, d13-har-shi]
+sources: [stanley2007, athanasiadis1996, terao1981, zaslavsky1975, tsujie2026, steiner1826]

@@ -1,0 +1,8 @@
+# The labels of figs/D15/d15-skch-space.py in Vietnamese.
+'$\text{AMS}$': '$\text{AMS}$'
+'$\text{Count-Min}$': '$\text{Count-Min}$'
+'$\text{Misra-Gries}$': '$\text{Misra-Gries}$'
+'$\text{exact table}$': '$\text{bảng chính xác}$'
+'$\text{lower bound}$': '$\text{cận dưới}$'
+alt:
+  d15-skch-space: "Đồ thị của số bit theo n từ 2 mũ 8 đến 2 mũ 40, cả hai trục đều theo thang lôgarit, số bit từ 10 đến 10 mũ 14. Bảng chính xác là một đường thẳng dốc từ khoảng 10 mũ 4 lên trên 10 mũ 13. Cận dưới, nét gạch, là một đường song song, thấp hơn khoảng hai bậc rưỡi của lũy thừa 10. Bản phác thảo AMS gần như nằm ngang gần 10 mũ 7, Count-Min gần như nằm ngang gần 5000 bit, và Misra-Gries gần như nằm ngang giữa khoảng 370 và 660 bit. Các đường dốc cắt đường AMS ở giữa 2 mũ 17 và 2 mũ 18, và ở giữa 2 mũ 26 và 2 mũ 27."
