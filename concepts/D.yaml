@@ -9177,3 +9177,12 @@
     vi: [các bảng có tổng biên cho trước]
   home: D6/03-hall-inner-product/01-hinn-opening
   prerequisites: [integer-partition]
+- id: cauchy-kernel
+  term:
+    en: Cauchy kernel
+    vi: nhân Cauchy
+  forms:
+    en: [Cauchy kernels]
+    vi: [các nhân Cauchy]
+  home: D6/03-hall-inner-product/03-hinn-kernel
+  prerequisites: [complete-homogeneous-symmetric-function, power-sum-symmetric-function, formal-power-series]
