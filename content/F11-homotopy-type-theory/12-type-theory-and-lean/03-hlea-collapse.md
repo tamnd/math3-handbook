@@ -25,7 +25,7 @@ Part 1. Apply $\Phi_C$ to the identity of $C$ and to the constant map $k(x) := \
 Part 2. Let $B$ be a type and $(b, p)$ a pair with $p : b = b$. The constant map with value $b$ goes to $(b, q)$ for some $q : b = b$, and $q = p$ by @prop:hlea-sets. So $\Phi_B$ is surjective. If $\Phi_B(f) = \Phi_B(g)$, then $f(\mathrm{base}) = g(\mathrm{base})$. Each $x : C$ equals $\mathrm{base}$, so $f(x) = g(x)$, and $f = g$ by function extensionality.
 :::
 
-Lean checks part 1 in a few lines. The hypothesis `univ` is the whole universal property, and the proof uses only its injective half `.1`, for the type `C` itself.
+@fig:hlea-collapse draws the two maps of part 1. Lean checks this part in a few lines. The hypothesis `univ` is the whole universal property, and the proof uses only its injective half `.1`, for the type `C` itself.
 
 ```lean
 theorem circle_collapse {C : Type u} (base : C) (loop : base = base)
@@ -40,7 +40,7 @@ theorem circle_collapse {C : Type u} (base : C) (loop : base = base)
 The two maps of the proof, from $C$ to $C$. The identity sends the loop to itself, and the constant map sends it to $\mathrm{refl}$. In type theory these two loops of $S^1$ are different, so the two maps are different. In Lean the loops are equal, so the maps are equal, and $C$ falls to its point.
 :::
 
-The same two maps exist for the circle $S^1$ of Chapter 6, and there the proof stops. We have $\mathrm{ap}_{\mathrm{id}}(\mathrm{loop}) = \mathrm{loop}$ by @prop:pths-ap-laws, and $\mathrm{ap}_k(\mathrm{loop}) = \mathrm{refl}$ since $\mathrm{ap}$ of a constant map is $\mathrm{refl}$ at each path, by path induction. The loops $\mathrm{loop}$ and $\mathrm{refl}$ differ by @prop:hits-loop-nontrivial. So the two values of $\Phi$ differ, and nothing forces $\mathrm{id}$ and $k$ to agree. @fig:hlea-collapse draws both maps.
+The same two maps exist for the circle $S^1$ of Chapter 6, and there the proof stops. We have $\mathrm{ap}_{\mathrm{id}}(\mathrm{loop}) = \mathrm{loop}$ by @prop:pths-ap-laws, and $\mathrm{ap}_k(\mathrm{loop}) = \mathrm{refl}$ since $\mathrm{ap}$ of a constant map is $\mathrm{refl}$ at each path, by path induction. The loops $\mathrm{loop}$ and $\mathrm{refl}$ differ by @prop:hits-loop-nontrivial. So the two values of $\Phi$ differ, and nothing forces $\mathrm{id}$ and $k$ to agree.
 
 ## The suspension
 

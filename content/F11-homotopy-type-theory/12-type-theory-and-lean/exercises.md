@@ -83,7 +83,7 @@ theorem Susp.one {A : Type u} (a : A) (x : Susp A) : x = Susp.N := by
 :::
 
 ::: exercise exr:hlea-checker-circle {level=3 compute=true}
-Add a circle to a copy of the checker: a type `Circle` in `U`, the constants `base` and `loop`, and an eliminator `rec(B, b, l, x)` for a type `B`, an element `b`, a path `l : Id B b b` and an element `x` of the circle. Let `rec` compute at `base`. Which type must the checker ask for in each place? Then state the path rule of @lem:hits-circle-rec for `rec`, and try to prove it with `refl`. Explain the message.
+Add a circle to a copy of the checker: a type `Circle` in `U` and the constants `base` and `loop`. Add an eliminator `rec(B, b, l, x)` for a type `B`, an element `b`, a path `l : Id B b b` and an element `x` of the circle. Let `rec` compute at `base`. Which type must the checker ask for in each place? Then state the path rule of @lem:hits-circle-rec for `rec`, and try to prove it with `refl`. Explain the message.
 :::
 
 ::: exercise exr:hlea-segal {level=3}

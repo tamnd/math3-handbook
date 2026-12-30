@@ -13,7 +13,7 @@ In Lean let `α : Sort u`, let `a b : α`, and let `p q : a = b`. Then `p` and `
 :::
 
 ::: proof
-The type `a = b` of `p` and `q` lies in `Prop`, so proof irrelevance gives $p \equiv q$. The term `rfl` has the type `p = p`. This type is `p = q` by definition, and so `rfl` proves `p = q`. A type is a set when each of its identity types has at most one element up to equality. We have just proved this for every type `α` and all `a` and `b`.
+The type `a = b` of `p` and `q` lies in `Prop`, so proof irrelevance gives $p \equiv q$. The term `rfl` has the type `p = p`. This type is `p = q` by definition, and so `rfl` proves `p = q`. A type is a set when each of its identity types has at most one element up to equality. We have proved this for every type `α` and all `a` and `b`.
 :::
 
 ```lean
@@ -68,7 +68,7 @@ Ten statements of this book, read in Lean. The first five are false there. The n
 
 These are the reasons, in the order of the figure.
 
-1. **Univalence** is false by @thm:idty-not-lean.
+1. Univalence is false by @thm:idty-not-lean.
 2. The type $\mathbf{2} = \mathbf{2}$ has one element by @prop:hlea-sets, and not two different ones.
 3. No type of Lean with a point and a loop has a loop that differs from $\mathrm{refl}$, again by @prop:hlea-sets.
 4. For the same reason the loops at a point of any type form a type with one element. The set $\mathbb{Z}$ has more, so $\Omega(S^1) \simeq \mathbb{Z}$ is false for every candidate $S^1$.

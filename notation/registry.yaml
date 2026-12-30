@@ -3256,6 +3256,8 @@ symbols:
         meaning: the multiplication-by-n map [n] of an elliptic curve, P to nP
       - scope: F10
         meaning: 'the chain 0 < 1 < ... < n - 1 as a category, with one arrow from d to c when d <= c'
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the ordered set {0, 1, ..., n} of the vertices of an n-simplex'
   - latex: 'A^{k}'
     meaning: the set of words of length k over the alphabet A
     concept: word
@@ -18742,6 +18744,9 @@ symbols:
     meaning: 'the space SL(n, R)/SL(n, Z) of the lattices of covolume 1 in R^n'
     concept: space-of-lattices
     volume: G12
+    local:
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the set of the n-simplices of a simplicial set X'
   - latex: '\mathfrak{S}'
     meaning: 'the Siegel set of SL(n, R)'
     concept: siegel-set
