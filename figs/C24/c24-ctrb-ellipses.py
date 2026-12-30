@@ -48,7 +48,10 @@ ALT = ("Axes with the position x_1 across and the velocity x_2 up, both from -2 
 @figure("c24-ctrb-ellipses", size=(3.0, 3.0), aspect="equal", alt=ALT)
 def ellipses(a):
     a.view(-2.3, 2.5, -2.3, 2.5)
-    a.axes(-2.0, 2.0, -2.0, 2.0, xlabel="x_1", ylabel="x_2", xticks=[-1, 1], yticks=[-1, 1], over=0.2)
+    a.axes(-2.0, 2.0, -2.0, 2.0, xlabel="x_1", ylabel="x_2", xticks=[-1, 1], yticks=[-1, 1], over=0.2,
+           bare=("x-1", "y-1", "0"))
+    a.label((-1, 0), "-1", pos="above", gap=3)
+    a.label((0, -1), "-1", pos="right", gap=3)
     for T in TS:
         a.curve(boundary(T), color="accent" if T == 2.0 else "ink", width=0.8)
     for T in (2.0,):

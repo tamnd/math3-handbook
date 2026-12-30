@@ -50,9 +50,13 @@ ALT = ("Axes with x_1 across and x_2 up, both from -4.5 to 4.5. Four nested clos
 
 @figure("c24-ctrb-bounded", size=(2.8, 2.8), aspect="equal", alt=ALT)
 def bounded(a):
-    a.view(-4.8, 4.9, -4.8, 4.9)
-    a.axes(-4.5, 4.5, -4.5, 4.5, xlabel="x_1", ylabel="x_2", xticks=[2, 4], yticks=[2, 4], over=0.2)
+    a.view(-4.8, 5.5, -4.8, 5.1)
+    a.axes(-4.5, 5.0, -4.5, 4.7, xlabel="x_1", ylabel="x_2", xticks=[2, 4], yticks=[2, 4], over=0.2,
+           bare=("x2", "x4", "y2", "y4", "0"))
+    for k in (2, 4):
+        a.label((k, 0), str(k), pos="below right", gap=1.5)
+        a.label((0, k), str(k), pos="above left", gap=1.5)
     for T in TS:
         a.curve(B[T], color="accent" if T in (math.pi, 2 * math.pi) else "ink", width=0.8)
-    a.label((2 * math.cos(2.4), 2 * math.sin(2.4)), r"T = \pi", pos="above left", gap=2, color="accent")
+    a.label((2 * math.cos(1.05), -2 * math.sin(1.05)), r"T = \pi", pos="below right", gap=1.5, color="accent")
     a.label((4 * math.cos(2.4), 4 * math.sin(2.4)), r"T = 2\pi", pos="above left", gap=2, color="accent")

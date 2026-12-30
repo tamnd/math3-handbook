@@ -97,14 +97,16 @@ ALT = ("Two panels. Left: the phase plane of the pendulum with x_1 across and x_
 @figure("c24-ctrb-tube", size=(FULL, 2.3), panels=2, share=False, aspect="equal", alt=ALT)
 def tube(left, right):
     left.view(-0.9, 1.3, -1.25, 0.35)
-    left.axes(-0.8, 1.2, -1.15, 0.25, xlabel="x_1", ylabel="x_2", xticks=[1], yticks=[], over=0.1)
+    left.axes(-0.8, 1.2, -1.15, 0.25, xlabel="x_1", ylabel="x_2", xticks=[1], yticks=[], over=0.1, bare=("x1",))
     for path in NEAR:
         left.curve(path, color="ink", width=0.5)
     left.curve(XBAR, color="accent")
-    left.point((1.0, 0.0))
-    left.point(XT, color="accent", label=r"\bar x(2)", pos="left")
+    left.point((1.0, 0.0), label="1", pos="above")
+    left.point(XT, color="accent")
+    left.label((XT[0] - 0.1, XT[1]), r"\bar x(2)", pos="left", gap=3, color="accent")
     right.view(XT[0] - 0.19, XT[0] + 0.19, XT[1] - 0.17, XT[1] + 0.17)
     for r, ring in RINGS.items():
         right.curve(ring, color="accent" if r == 0.1 else "ink", width=0.8)
     right.point(XT, color="accent", label=r"\bar x(2)", pos="below")
-    right.text((XT[0] + 0.13, XT[1] + 0.14), "|c| = 0.1", color="muted")
+    right.label((XT[0], XT[1] - 0.075), "|c| = 0.05", pos="center")
+    right.label((XT[0] + 0.071, XT[1] + 0.071), "|c| = 0.1", pos="above right", gap=2, color="accent")

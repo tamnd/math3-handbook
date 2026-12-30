@@ -39,10 +39,10 @@ def two_pendulums(a):
     a.circle((-1.0, -0.12), 0.18, color="ink")
     a.circle((1.0, -0.12), 0.18, color="ink")
     a.arrow((1.75, 0.3), (2.6, 0.3), label="u", pos="above")
-    for p, q, length, name, th in ((P1, Q1, L1, r"\ell_1", r"\theta_1"), (P2, Q2, L2, r"\ell_2", r"\theta_2")):
+    for p, q, length, name, th, r in ((P1, Q1, L1, r"\ell_1", r"\theta_1", 48), (P2, Q2, L2, r"\ell_2", r"\theta_2", 28)):
         a.path([p, (p[0], p[1] + 0.75 * length)], color="muted", width=style.CONSTR, dash="dashed")
         a.segment(p, q, color="accent")
         a.point(q, r=2.4, color="accent")
         a.point(p, r=1.4)
         a.label(((p[0] + q[0]) / 2, (p[1] + q[1]) / 2), name, pos="right", gap=4, color="accent")
-        a.angle(p, q, (p[0], p[1] + 1), label=th, r=24)
+        a.angle(p, q, (p[0], p[1] + 1), label=th, r=r)
