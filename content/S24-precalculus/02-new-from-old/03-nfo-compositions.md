@@ -17,11 +17,11 @@ The chain explains the shape of the bell. The first machine gives $x^2$, which i
 The last step of this argument is a general rule.
 
 ::: proposition prop:nfo-monotone (Compositions of increasing functions)
-Let $g$ be increasing on an interval $I$, and let $f$ be increasing on an interval that contains all values $g(x)$ for $x$ in $I$. Then $f \circ g$ is increasing on $I$. If instead one of $f$ and $g$ is increasing and the other is decreasing, then $f \circ g$ is decreasing on $I$.
+Let $g$ be increasing on an interval $I$, and let $f$ be increasing on an interval that contains all values $g(x)$ for $x$ in $I$. Then $f \circ g$ is increasing on $I$. If instead one of $f$ and $g$ is increasing and the other is decreasing, then $f \circ g$ is decreasing on $I$. If both $f$ and $g$ are decreasing, then $f \circ g$ is increasing on $I$.
 :::
 
 ::: proof
-Let $x_1 < x_2$ in $I$. If $g$ is increasing, then $g(x_1) < g(x_2)$, and if $f$ is increasing too, then $f(g(x_1)) < f(g(x_2))$. If $g$ is increasing and $f$ is decreasing, the second inequality turns around, and $f(g(x_1)) > f(g(x_2))$. The case where $g$ decreases and $f$ increases is the same with the first inequality turned around.
+Let $x_1 < x_2$ in $I$. If $g$ is increasing, then $g(x_1) < g(x_2)$, and if $f$ is increasing too, then $f(g(x_1)) < f(g(x_2))$. If $g$ is increasing and $f$ is decreasing, the second inequality turns around, and $f(g(x_1)) > f(g(x_2))$. The case where $g$ decreases and $f$ increases is the same with the first inequality turned around. If both are decreasing, then $g(x_1) > g(x_2)$, and $f$ turns this inequality around, so $f(g(x_1)) < f(g(x_2))$.
 :::
 
 For $e^{-x^2}$: on $x \le 0$ the inner function $-x^2$ increases, and $e^u$ increases, so the bell rises. On $x \ge 0$ the inner function decreases, so the bell falls. The rule works like the rule of signs again: increasing is $+$ and decreasing is $-$.

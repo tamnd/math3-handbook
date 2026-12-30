@@ -1,0 +1,8 @@
+# The labels of figs/C13/c13-vred-opening.py in Vietnamese.
+'$\text{estimate}$': '$\text{giá trị ước lượng}$'
+'crude': 'thô'
+'antithetic': 'đối nghịch'
+'control': 'điều khiển'
+'strata': 'phân tầng'
+alt:
+  c13-vred-opening: "Bốn hàng chấm trên một trục ngang chung từ 1.1 đến 2.5, với một đường thẳng đứng nét đứt tại e - 1. Hàng trên cùng, Monte Carlo thô, trải ra trên phần lớn trục. Các hàng của cặp đối nghịch, của biến điều khiển x và của bốn tầng là các cụm hẹp quanh đường nét đứt; hàng của biến điều khiển hẹp nhất."

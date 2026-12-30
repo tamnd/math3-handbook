@@ -77,7 +77,7 @@ $4 \text{ m } 60 \text{ cm} = 460 \text{ cm}$ and $2 \text{ m } 75 \text{ cm} = 
 :::
 
 ::: solution exr:len-shelf
-On the box, the top of her head is $124 + 35 = 159$ cm above the floor. Her hand reaches $159 + 20 = 179$ cm. The shelf is at $1 \text{ m } 70 \text{ cm} = 170 \text{ cm}$, and 179 is more than 170. So yes, she can reach it.
+On the box, the top of her head is $118 + 35 = 153$ cm above the floor. Her hand reaches $153 + 20 = 173$ cm. The shelf is at $1 \text{ m } 70 \text{ cm} = 170 \text{ cm}$, and 173 is more than 170. So yes, she can reach it.
 :::
 
 ::: solution exr:len-ribbon

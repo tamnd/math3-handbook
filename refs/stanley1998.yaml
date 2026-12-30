@@ -1,0 +1,12 @@
+key: stanley1998
+type: chapter
+authors: [Richard P. Stanley]
+title: Hyperplane arrangements, parking functions and tree inversions
+booktitle: Mathematical Essays in Honor of Gian-Carlo Rota
+publisher: Birkhäuser Boston
+year: 1998
+pages: 359-375
+doi: 10.1007/978-1-4612-4108-9_19
+url: https://math.mit.edu/~rstan/pubs/pubfiles/107.pdf
+open: true
+note: Section 2 defines the labelling of the regions of the extended Shi arrangements, says that I. Pak proposed it for the Shi arrangement, and proves in Theorem 2.1 that the labels are the k-parking functions. The pages and the DOI are checked in Crossref.

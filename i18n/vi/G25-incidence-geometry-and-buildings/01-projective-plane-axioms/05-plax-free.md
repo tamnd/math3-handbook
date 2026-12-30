@@ -12,7 +12,7 @@ Bắt đầu với bốn điểm và không có đường thẳng nào. Các ti�
 
 Trong mục này, một mặt phẳng bộ phận là một hình học điểm-đường trong đó hai điểm khác nhau nằm trên nhiều nhất một đường thẳng chung. Khi đó hai đường thẳng khác nhau có nhiều nhất một điểm chung. Khác với một không gian tuyến tính bộ phận, một đường thẳng có thể có một điểm hoặc không có điểm nào.
 
-::: definition def:plax-free-completion (Bổ sung tự do) {lean="none: Mathlib không có bổ sung tự do; liên kết với Lean còn chờ tệp Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
+::: definition def:plax-free-completion (Bổ sung tự do) {lean="none: Mathlib has no free completion; the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 Cho $X$ là một mặt phẳng bộ phận. Các giai đoạn $X_0 \subseteq X_1 \subseteq X_2 \subseteq \cdots$ của nó được định nghĩa như sau. Giai đoạn đầu tiên là $X_0 = X$.
 
 - Nếu $n$ chẵn, thì $X_{n+1}$ là $X_n$ cùng với một đường thẳng mới cho mỗi cặp điểm của $X_n$ không nằm trên đường thẳng chung nào của $X_n$. Đường thẳng mới chứa hai điểm này và không chứa điểm nào khác của $X_n$.
@@ -23,7 +23,7 @@ Cho $X$ là một mặt phẳng bộ phận. Các giai đoạn $X_0 \subseteq X_
 
 Mỗi giai đoạn là một mặt phẳng bộ phận. Một đường thẳng mới nối hai điểm trước đó chưa có đường thẳng chung. Hai đường thẳng nhận một điểm chung mới thì trước đó không có điểm chung. Một giai đoạn chỉ thêm các điểm hoặc chỉ thêm các đường thẳng, nên hai phần tử mới không bao giờ liên thuộc với nhau. Quan hệ giữa các phần tử cũ không thay đổi.
 
-::: proposition prop:plax-free-plane (Bổ sung tự do là một mặt phẳng) {lean="none: thư viện này chưa phát biểu nó"}
+::: proposition prop:plax-free-plane (Bổ sung tự do là một mặt phẳng) {lean="none: this library has not stated it yet"}
 Cho $X$ là một mặt phẳng bộ phận có bốn điểm, trong đó không có ba điểm nào cùng nằm trên một đường thẳng của $X$. Khi đó $F(X)$ là một mặt phẳng xạ ảnh.
 :::
 
@@ -73,7 +73,7 @@ Các giai đoạn 1, 2, 3 và 4 của bổ sung tự do của bốn điểm. Cá
 
 Một hình khép kín cần một điểm hoặc một đường thẳng có nhiều quan hệ liên thuộc hơn số mà phép dựng cho nó. Ta diễn đạt điều này một cách chính xác.
 
-::: definition def:plax-confined (Cấu hình khép) {lean="none: liên kết với Lean còn chờ tệp Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
+::: definition def:plax-confined (Cấu hình khép) {lean="none: the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 Một **cấu hình khép** của một mặt phẳng bộ phận là một tập hữu hạn khác rỗng $C$ gồm các điểm và đường thẳng với hai tính chất. Mỗi điểm của $C$ nằm trên ít nhất ba đường thẳng của $C$, và mỗi đường thẳng của $C$ chứa ít nhất ba điểm của $C$.
 :::
 
@@ -81,7 +81,7 @@ Mỗi mặt phẳng xạ ảnh hữu hạn là một cấu hình khép của ch�
 
 Từ "liên thuộc" ở đây được dùng cho cả hai loại: một điểm liên thuộc với các đường thẳng mà nó nằm trên, và một đường thẳng liên thuộc với các điểm của nó.
 
-::: theorem thm:plax-free (Các cấu hình khép đều cũ) {lean="none: thư viện này chưa phát biểu nó"}
+::: theorem thm:plax-free (Các cấu hình khép đều cũ) {lean="none: this library has not stated it yet"}
 Cho $X$ là một mặt phẳng bộ phận. Mỗi cấu hình khép của $F(X)$ được chứa trong $X$.
 :::
 
@@ -89,7 +89,7 @@ Cho $X$ là một mặt phẳng bộ phận. Mỗi cấu hình khép của $F(X)
 Với một phần tử $z$ của $F(X)$, là một điểm hoặc một đường thẳng, cho độ cao của $z$ là số $n$ nhỏ nhất với $z \in X_n$. Cho $C$ là một cấu hình khép không được chứa trong $X$. Tập $C$ hữu hạn, nên nó có một phần tử $z$ có độ cao lớn nhất $n + 1 \ge 1$. Các phần tử có độ cao $n + 1$ đều là điểm hoặc đều là đường thẳng, nên không phần tử nào trong số đó liên thuộc với $z$. Vậy mỗi phần tử của $C$ liên thuộc với $z$ thì nằm trong $X_n$. Nhưng $z$ được thêm vào với đúng hai quan hệ liên thuộc với các phần tử của $X_n$. Vậy $z$ có nhiều nhất hai quan hệ liên thuộc trong $C$, và đây là một mâu thuẫn.
 :::
 
-::: corollary cor:plax-free-desargues (Mặt phẳng tự do trên bốn điểm) {lean="none: thư viện này chưa phát biểu nó"}
+::: corollary cor:plax-free-desargues (Mặt phẳng tự do trên bốn điểm) {lean="none: this library has not stated it yet"}
 Cho $F = F(X)$, trong đó $X$ gồm bốn điểm và không có đường thẳng nào.
 
 1. $F$ vô hạn, và không tập hữu hạn nào gồm các điểm và đường thẳng của $F$ là một mặt phẳng xạ ảnh.

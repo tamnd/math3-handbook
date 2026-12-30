@@ -10,7 +10,7 @@ Một phép tịnh tiến của mặt phẳng afin cố định mỗi điểm �
 
 Cho $\alpha \ne 1$ là một phép cộng tuyến của một mặt phẳng xạ ảnh. Một trục của $\alpha$ là một đường thẳng mà mọi điểm của nó đều được $\alpha$ cố định. Một tâm của $\alpha$ là một điểm sao cho mọi đường thẳng qua nó đều được cố định. Một đường thẳng được cố định thì được biến lên chính nó, nhưng các điểm của nó có thể di chuyển. Ta thường dùng điều sau: đường thẳng qua hai điểm bất động khác nhau được cố định, và giao điểm của hai đường thẳng được cố định khác nhau là một điểm bất động.
 
-::: theorem thm:plax-axis-centre (Trục và tâm) {lean="none: thư viện này chưa phát biểu nó"}
+::: theorem thm:plax-axis-centre (Trục và tâm) {lean="none: this library has not stated it yet"}
 Cho $\alpha \ne 1$ là một phép cộng tuyến của một mặt phẳng xạ ảnh. Khi đó $\alpha$ có một trục khi và chỉ khi nó có một tâm. Trong trường hợp này, trục $l$ và tâm $C$ là duy nhất. Mỗi điểm bất động là $C$ hoặc nằm trên $l$, và mỗi đường thẳng được cố định là $l$ hoặc đi qua $C$.
 :::
 
@@ -26,7 +26,7 @@ Giả sử $\alpha$ không có điểm bất động nào ngoài $l$. Cho $P$ l�
 *Tính duy nhất.* Cho $l'$ là một trục với $l' \ne l$. Nó có ít nhất ba điểm. Một điểm nằm trên $l$, và các điểm khác là các điểm bất động ngoài $l$. Nhưng có nhiều nhất một điểm như vậy, và đây là một mâu thuẫn. Theo đối ngẫu, tâm là duy nhất.
 :::
 
-::: definition def:plax-central (Phép cộng tuyến có tâm, phép elation, phép vị tự xạ ảnh) {lean="none: Mathlib không có phép cộng tuyến có tâm của một mặt phẳng; liên kết với Lean còn chờ tệp Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
+::: definition def:plax-central (Phép cộng tuyến có tâm, phép elation, phép vị tự xạ ảnh) {lean="none: Mathlib has no central collineations of a plane; the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 Một **phép cộng tuyến có tâm** là một phép cộng tuyến $\alpha \ne 1$ với một trục $l$ và một tâm $C$. Nó là một **phép elation** nếu $C$ nằm trên $l$, và là một **phép vị tự xạ ảnh** nếu $C$ không nằm trên $l$.
 :::
 
@@ -46,7 +46,7 @@ Với $s \in \mathbb{R}$, $s \ne 0$, ánh xạ $(x, y) \mapsto (x + s, y)$ biế
 
 ## Một ảnh là đủ
 
-::: proposition prop:plax-determined (Một phép cộng tuyến có tâm được xác định bởi một ảnh) {lean="none: thư viện này chưa phát biểu nó"}
+::: proposition prop:plax-determined (Một phép cộng tuyến có tâm được xác định bởi một ảnh) {lean="none: this library has not stated it yet"}
 Cho $l$ là một đường thẳng, $C$ là một điểm, và $P \ne C$ là một điểm không nằm trên $l$. Cho $P' \ne C$ là một điểm trên $CP$ không nằm trên $l$. Khi đó có nhiều nhất một phép cộng tuyến $\alpha$ cố định mỗi điểm của $l$ và mỗi đường thẳng qua $C$ và có $\alpha(P) = P'$. Với mỗi điểm $Q$ không nằm trên $l$ và không nằm trên $CP$,
 $$ \alpha(Q) = CQ \cap P'X \qquad \text{với } X = PQ \cap l . $$ {#eq:plax-image}
 :::
@@ -65,7 +65,7 @@ Tâm $C$, trục $l$ và một ảnh $P'$ của $P$ xác định ảnh $Q'$ củ
 
 ## Nhóm các phép elation
 
-::: theorem thm:plax-elation-group (Các phép elation có cùng một trục) {lean="none: thư viện này chưa phát biểu nó"}
+::: theorem thm:plax-elation-group (Các phép elation có cùng một trục) {lean="none: this library has not stated it yet"}
 Cho $l$ là một đường thẳng của một mặt phẳng xạ ảnh.
 
 1. Các phép elation với trục $l$, cùng với $1$, tạo thành một nhóm $E$. Với mỗi điểm $C$ của $l$, các phép có tâm $C$, cùng với $1$, tạo thành một nhóm con $E_C$.

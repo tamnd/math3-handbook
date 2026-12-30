@@ -12,7 +12,7 @@ Ta gọi $m$ là hệ số góc của đường gãy. Nó là hệ số góc c�
 
 Hai điểm ở cùng một phía của trục $x$ có một đường thẳng đi qua chúng như trong mặt phẳng thông thường. Trường hợp còn lại là một điểm ở phía trên trục và một điểm ở phía dưới, với điểm trên nằm bên trái. Đường thẳng phải gãy ở đâu đó giữa chúng, và ta không biết ở đâu. Một ánh xạ giải quyết mọi trường hợp cùng lúc.
 
-::: theorem thm:plax-moulton (Mặt phẳng Moulton là một mặt phẳng) {lean="none: thư viện này chưa định nghĩa mặt phẳng Moulton"}
+::: theorem thm:plax-moulton (Mặt phẳng Moulton là một mặt phẳng) {lean="none: this library has not defined the plane of Moulton yet"}
 1. Các điểm và các đường thẳng của mặt phẳng Moulton tạo thành một mặt phẳng afin.
 2. Mặt phẳng mở rộng của nó là một mặt phẳng xạ ảnh. Trong mặt phẳng xạ ảnh này, định lý Desargues sai.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Có ý nghĩa thống kê không có nghĩa là quan trọng"
 source: content/S22-statistics/10-significance-tests/06-tst-important.md
-source_hash: "ef388e2c"
+source_hash: "c244c0a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Một nghiên cứu báo cáo một kết quả có ý nghĩa trong số nhiều
 
 ## Điều mà một phép kiểm định không thấy được
 
-Một phép kiểm định chỉ đo sai số ngẫu nhiên. Nó giả định rằng dữ liệu là một mẫu ngẫu nhiên, hoặc rằng các nhóm được lập một cách ngẫu nhiên. Nếu mẫu có [[selection-bias|sai lệch chọn mẫu]] hay [[nonresponse-bias|sai lệch do không trả lời]], một giá trị p nhỏ không sửa được điều đó. Nếu dữ liệu đến từ một [[observational-study|nghiên cứu quan sát]], một sự khác biệt có ý nghĩa có thể đến từ một [[confounding-variable|biến gây nhiễu]], chứ không phải từ nguyên nhân mà ta nghĩ đến. Một phép kiểm định nói “có lẽ không phải do ngẫu nhiên”. Nó không nói vì sao.
+Một phép kiểm định chỉ đo sai số ngẫu nhiên. Nó giả định rằng dữ liệu là một mẫu ngẫu nhiên, hoặc rằng các nhóm được lập một cách ngẫu nhiên. Nếu mẫu có [[selection-bias|sai lệch chọn mẫu]] hay [[nonresponse-bias|sai lệch do không trả lời]], một giá trị p nhỏ không sửa được điều đó. Nếu dữ liệu đến từ một [[observational-study|nghiên cứu quan sát]], một sự khác biệt có ý nghĩa có thể đến từ một [[confounding-variable|biến gây nhiễu]], chứ không phải từ nguyên nhân mà ta nghĩ đến. Một phép kiểm định nói rằng sự ngẫu nhiên hiếm khi cho một kết quả như vậy. Nó không nói vì sao có kết quả đó.
 
 ::: check chk:tst-important
 1. Một nghiên cứu trên 50 000 học sinh thấy rằng học sinh ăn sáng đạt điểm cao hơn 0.3 điểm trong một bài kiểm tra thang 100 điểm, với $p = 0.001$. Hiệu ứng có ý nghĩa không? Nó có quan trọng không?

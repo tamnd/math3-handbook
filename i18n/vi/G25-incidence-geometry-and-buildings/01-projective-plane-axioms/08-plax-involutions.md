@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Trong mục này, một phép đối hợp là một phép cộng tuyến $\alpha$ với $\alpha^2 = 1$ và $\alpha \ne 1$. Trên $\mathbf{P}^2(\mathbb{C})$ có hai loại quen thuộc. Ánh xạ $[x : y : z] \mapsto [-x : y : z]$ là một phép vị tự xạ ảnh. Phép liên hợp phức, $[x : y : z] \mapsto [\bar x : \bar y : \bar z]$, cố định các điểm có tọa độ thực, và các điểm này tạo thành một mặt phẳng con Baer. Định lý của mục này, do Baer tìm ra [@baer1946b], nói rằng không có loại thứ ba, trong bất kỳ mặt phẳng nào.
 
-::: theorem thm:plax-involution (Định lý Baer về các phép đối hợp) {lean="none: thư viện này chưa phát biểu nó"}
+::: theorem thm:plax-involution (Định lý Baer về các phép đối hợp) {lean="none: this library has not stated it yet"}
 Cho $\alpha$ là một phép đối hợp của một mặt phẳng xạ ảnh $\Pi$.
 
 1. Mỗi điểm của $\Pi$ nằm trên một đường thẳng được cố định, và mỗi đường thẳng của $\Pi$ chứa một điểm bất động.
@@ -23,7 +23,7 @@ Cho $\alpha$ là một phép đối hợp của một mặt phẳng xạ ảnh $
 Bây giờ giả sử không có bốn điểm như vậy. Theo @lem:plax-no-quadrangle, có một đường thẳng $l$ chứa mọi điểm bất động, hoặc mọi điểm bất động trừ một. Ta chỉ ra rằng mỗi điểm $X$ của $l$ bất động. Nếu có một điểm bất động không nằm trên $l$, gọi nó là $C$. Có ít nhất ba đường thẳng qua $X$. Vậy một trong số đó, gọi là $m$, không phải là $l$ và không chứa $C$, nếu $C$ tồn tại. Theo phần 1, $m$ chứa một điểm bất động. Nó không phải là $C$, nên nó nằm trên $l$, và nó là $m \cap l = X$. Vậy $X$ bất động, và $l$ là một trục của $\alpha$. Theo @thm:plax-axis-centre, $\alpha$ là một phép cộng tuyến có tâm.
 :::
 
-::: corollary cor:plax-involution-order (Phép đối hợp của các mặt phẳng hữu hạn) {lean="none: thư viện này chưa phát biểu nó"}
+::: corollary cor:plax-involution-order (Phép đối hợp của các mặt phẳng hữu hạn) {lean="none: this library has not stated it yet"}
 Cho $\alpha$ là một phép đối hợp của một mặt phẳng có cấp hữu hạn $n$.
 
 1. Nếu $\alpha$ là một phép cộng tuyến có tâm, thì nó là một phép elation nếu $n$ chẵn, và là một phép vị tự xạ ảnh nếu $n$ lẻ.

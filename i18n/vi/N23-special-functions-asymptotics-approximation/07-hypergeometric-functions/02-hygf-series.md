@@ -1,16 +1,19 @@
 ---
 title: "Chuỗi, một tích phân, và giá trị tại 1"
 source: content/N23-special-functions-asymptotics-approximation/07-hypergeometric-functions/02-hygf-series.md
-source_hash: "f4ebf642"
+source_hash: "277a5540"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Định nghĩa
 
-::: definition def:hygf-gauss (Hàm siêu bội) {lean="none: Mathlib có hàm này; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: definition def:hygf-gauss (Hàm siêu bội)
 Cho $a, b, c \in \mathbb{C}$, trong đó $c$ không thuộc $\{0, -1, -2, \dots\}$. Với $|z| < 1$, **hàm siêu bội** với các tham số $a$, $b$, $c$ là
 $$ F(a, b; c; z) = \sum_{n=0}^{\infty} \frac{(a)_n (b)_n}{(c)_n \, n!} \, z^n = 1 + \frac{ab}{c} \, z + \frac{a (a + 1) \, b (b + 1)}{c (c + 1) \cdot 2} \, z^2 + \cdots . $$ {#eq:hygf-gauss}
+:::
+
+::: lean def:hygf-gauss
 :::
 
 Điều kiện về $c$ nói rằng không mẫu số nào bằng 0. Nhiều cuốn sách viết ${}_2F_1$ thay cho $F$, vì có hai tham số ở trên và một tham số ở dưới. Gọi $u_n$ là hệ số của $z^n$. Tỉ số $\frac{u_{n+1}}{u_n} = \frac{(n + a)(n + b)}{(n + c)(n + 1)}$ tiến tới 1. Vậy bán kính hội tụ bằng 1, trừ một ngoại lệ. Nếu $a$ hoặc $b$ là một trong các số $0, -1, -2, \dots$ thì $u_n = 0$ kể từ một $n$ nào đó, và $F$ là một đa thức của $z$. Chẳng hạn,
@@ -31,7 +34,7 @@ Bốn số hạng này cho $1.0470517$, còn $\frac\pi3 = 1.0471976$.
 
 ## Tích phân Euler
 
-::: theorem thm:hygf-euler-integral (Tích phân Euler) {lean="none: Mathlib có tích phân Beta nhưng không có tích phân này"}
+::: theorem thm:hygf-euler-integral (Tích phân Euler)
 Cho $\operatorname{Re} c > \operatorname{Re} b > 0$ và $a \in \mathbb{C}$. Hàm
 $$ E(z) = \frac{\Gamma(c)}{\Gamma(b) \, \Gamma(c - b)} \int_0^1 t^{b-1} (1 - t)^{c-b-1} (1 - zt)^{-a} \, dt $$ {#eq:hygf-euler-integral}
 chỉnh hình trên $\mathbb{C} \setminus [1, \infty)$, và $E(z) = F(a, b; c; z)$ với $|z| < 1$.
@@ -47,6 +50,9 @@ $$ \frac{\Gamma(c)}{\Gamma(b) \Gamma(c - b)} \int_0^1 t^{b + n - 1} (1 - t)^{c -
 Vậy hệ số của $z^n$ là $\frac{(a)_n (b)_n}{(c)_n \, n!}$.
 :::
 
+::: lean thm:hygf-euler-integral
+:::
+
 Tích phân này có nghĩa cả ở rất xa ngoài đĩa hội tụ. Chẳng hạn,
 $$ F(1, 1; 2; z) = \int_0^1 \frac{dt}{1 - zt} = -\frac{\operatorname{Log}(1 - z)}{z} , \qquad F(1, 1; 2; -9) = \frac{\ln 10}{9} . $$
 Ở đây nửa đường thẳng $[1, \infty)$ là một trở ngại thật sự. Ở phía trên và ở phía dưới một điểm $x > 1$, các giá trị của $\operatorname{Log}(1 - z)$ có hai giới hạn khác nhau một lượng $2 \pi i$.
@@ -55,7 +61,7 @@ $$ F(1, 1; 2; z) = \int_0^1 \frac{dt}{1 - zt} = -\frac{\operatorname{Log}(1 - z)
 
 Giả thiết $\operatorname{Re} c > \operatorname{Re} b > 0$ là của tích phân, không phải của hàm. Hai hệ thức giữa các tham số lân cận cho phép bỏ giả thiết này.
 
-::: theorem thm:hygf-continuation (Thác triển lên mặt phẳng bỏ đi một vết cắt) {lean="none: Mathlib chỉ có hàm này dưới dạng tổng của chuỗi"}
+::: theorem thm:hygf-continuation (Thác triển lên mặt phẳng bỏ đi một vết cắt)
 Cho $a, b, c \in \mathbb{C}$ với $c \notin \{0, -1, -2, \dots\}$.
 
 1. Hàm $F(a, b; c; z)$ có đúng một thác triển chỉnh hình từ đĩa $|z| < 1$ lên $\mathbb{C} \setminus [1, \infty)$. Ta cũng viết $F(a, b; c; z)$ cho thác triển này.
@@ -81,6 +87,9 @@ rồi nhân với $\frac{(a)_n}{n!}$.
 *Bước thứ hai: phần thực của $b$ nhỏ.* Bây giờ ta đã biết các khẳng định với $\operatorname{Re} b > 0$ và mọi $c$. Ta chứng minh các khẳng định với $\operatorname{Re} b > -m$ và mọi $c$, bằng quy nạp theo $m$. Cả hai hàm ở vế phải của @eq:hygf-raise-b có $b + 1$ thay cho $b$. Vậy bước quy nạp tiến hành theo cùng một cách.
 :::
 
+::: lean thm:hygf-continuation
+:::
+
 @fig:hygf-cut cho thấy đĩa và miền lớn hơn. Theo định lý đồng nhất, hai hệ thức trên đúng đối với các thác triển, và $F(a, b; c; z) = F(b, a; c; z)$ cũng đúng trên miền này. Phần 2 cho một phương pháp mà ta dùng nhiều lần. Giả sử một đồng nhất thức giữa các giá trị của $F$ đúng với mọi tham số trong một tập mở nào đó. Khi đó đồng nhất thức đúng với mọi tham số mà tại đó cả hai vế đều xác định. Để chứng minh, ta áp dụng định lý đồng nhất lần lượt cho từng tham số.
 
 ::: figure fig:hygf-cut {fig=n23-hygf-cut width=0.7}
@@ -89,9 +98,12 @@ Chuỗi hội tụ trong đĩa $|z| < 1$. Thác triển chỉnh hình trong mặ
 
 ## Giá trị tại 1
 
-::: theorem thm:hygf-gauss (Định lý Gauss) {lean="none: Mathlib không có tổng này"}
+::: theorem thm:hygf-gauss (Định lý Gauss)
 Cho $c \notin \{0, -1, -2, \dots\}$ và $\operatorname{Re}(c - a - b) > 0$. Khi đó chuỗi @eq:hygf-gauss hội tụ tuyệt đối với $|z| \le 1$, tổng của chuỗi liên tục trên đĩa đóng này, và
 $$ F(a, b; c; 1) = \frac{\Gamma(c) \, \Gamma(c - a - b)}{\Gamma(c - a) \, \Gamma(c - b)} . $$ {#eq:hygf-value-one}
+:::
+
+::: lean thm:hygf-gauss
 :::
 
 Nếu $c - a$ hoặc $c - b$ là một cực điểm của $\Gamma$ thì vế phải bằng 0.

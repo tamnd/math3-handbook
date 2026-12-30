@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Các điểm của $\mathbf{P}^2(\mathbb{C})$ có tọa độ thực tạo thành một bản sao của $\mathbf{P}^2(\mathbb{R})$. Tương tự, $\mathbf{P}^2(\mathbb{F}_4)$ chứa bảy điểm có tọa độ $0$ và $1$. Một mặt phẳng nằm trong một mặt phẳng có thể lớn đến đâu?
 
-::: definition def:plax-subplane (Mặt phẳng con) {lean="none: Mathlib không có mặt phẳng con; liên kết với Lean còn chờ tệp Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
+::: definition def:plax-subplane (Mặt phẳng con) {lean="none: Mathlib has no subplanes; the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 Cho $\Pi$ là một mặt phẳng xạ ảnh. Một **mặt phẳng con** $\Pi_0$ của $\Pi$ là một tập gồm các điểm và đường thẳng của $\Pi$ với ba tính chất. Đường thẳng qua hai điểm khác nhau của $\Pi_0$ thuộc $\Pi_0$. Điểm chung của hai đường thẳng khác nhau của $\Pi_0$ thuộc $\Pi_0$. Có bốn điểm của $\Pi_0$, trong đó không có ba điểm nào cùng nằm trên một đường thẳng. Mặt phẳng con là thực sự nếu $\Pi_0 \ne \Pi$.
 :::
 
@@ -16,7 +16,7 @@ Với quan hệ liên thuộc của $\Pi$, một mặt phẳng con thỏa P1, P2
 
 ## Định lý Bruck
 
-::: theorem thm:plax-bruck (Cận của Bruck cho mặt phẳng con) {lean="none: thư viện này chưa phát biểu nó"}
+::: theorem thm:plax-bruck (Cận của Bruck cho mặt phẳng con) {lean="none: this library has not stated it yet"}
 Cho $\Pi$ là một mặt phẳng xạ ảnh có cấp hữu hạn $n$ với một mặt phẳng con thực sự $\Pi_0$ cấp $m$. Khi đó $n = m^2$ hoặc $n \ge m^2 + m$. Hơn nữa, các điều sau tương đương:
 
 1. $n = m^2$;
@@ -36,7 +36,7 @@ Cho $m^2 < n$. Khi đó có một đường thẳng $M$ qua $p$ không chứa đ
 
 Với $m = 2$, định lý cho phép $n = 4$ và $n \ge 6$. Với $m = 3$, định lý cho phép $n = 9$ và $n \ge 12$. Vậy một mặt phẳng cấp $8$ không có mặt phẳng con cấp $3$, và một mặt phẳng cấp $5$ không có mặt phẳng con thực sự nào.
 
-::: definition def:plax-baer (Mặt phẳng con Baer) {lean="none: Mathlib không có mặt phẳng con; liên kết với Lean còn chờ tệp Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
+::: definition def:plax-baer (Mặt phẳng con Baer) {lean="none: Mathlib has no subplanes; the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 Cho $\Pi$ là một mặt phẳng xạ ảnh, hữu hạn hoặc vô hạn. Một **mặt phẳng con Baer** của $\Pi$ là một mặt phẳng con thực sự $\Pi_0$ sao cho mỗi đường thẳng của $\Pi$ chứa một điểm của $\Pi_0$ và mỗi điểm của $\Pi$ nằm trên một đường thẳng của $\Pi_0$.
 :::
 

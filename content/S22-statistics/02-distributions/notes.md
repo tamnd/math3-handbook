@@ -10,7 +10,7 @@ The waiting times of Old Faithful became a standard data set through the paper o
 
 ## Where it goes
 
-Chapter 3 measures the spread of a distribution with the standard deviation, and it shows that the mean makes the sum of the squared deviations smallest, as the median does for the distances. Chapter 4 replaces the histogram of a large list with a smooth density curve, where area is again percent. Chapter 5 describes the relation between two variables, and the mean of each variable is its starting point.
+Chapter 3 measures the spread of a distribution with the standard deviation, and it shows that the mean makes the sum of the squared deviations smallest, as the median does for the distances. Chapter 4 replaces the histogram of a large list with a smooth density curve, where area is again percent. Chapter 6 describes the relation between two variables, and the mean of each variable is its starting point.
 
 ## Other books
 

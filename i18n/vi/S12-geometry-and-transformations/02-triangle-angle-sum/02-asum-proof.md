@@ -1,7 +1,7 @@
 ---
 title: Chứng minh
 source: content/S12-geometry-and-transformations/02-triangle-angle-sum/02-asum-proof.md
-source_hash: "dcce893c"
+source_hash: "29c95d6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Ta không dùng số đo nào của tam giác này, nên chứng minh đúng v�
 
 Đường thẳng $l$ không phải là một phần của tam giác. Ta vẽ nó để chứng minh thực hiện được. Nó là một đường kẻ phụ, giống như đường thẳng $k$ trong @ex:apl-zigzag. Nhiều chứng minh trong hình học bắt đầu bằng một đường kẻ phụ tốt.
 
-Hãy xem chứng minh đã dùng những gì: đường thẳng song song qua một điểm, các góc so le trong bằng nhau, và các góc trên một đường thẳng. Mỗi điều này đều được chứng minh ở Chương 1 hoặc ở S7 từ sự kiện cơ bản về đường thẳng song song. Vì vậy tổng các góc phụ thuộc vào sự kiện cơ bản đó. Đây là lý do nó sai trên quả cầu, nơi không có đường thẳng nào song song.
+Hãy xem chứng minh đã dùng những gì: đường thẳng song song qua một điểm, các góc so le trong bằng nhau, và các góc trên một đường thẳng. Hai điều đầu được chứng minh ở Chương 1, và điều thứ ba ở S7. Chứng minh rằng các góc so le trong bằng nhau cần đến sự kiện cơ bản về đường thẳng song song. Vì vậy tổng các góc phụ thuộc vào sự kiện cơ bản đó. Đây là lý do nó sai trên quả cầu, nơi không có đường thẳng nào song song.
 
 ## Năm kết quả từ tổng các góc
 

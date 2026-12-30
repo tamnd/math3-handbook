@@ -10,7 +10,7 @@ Một bộ bài gồm các lá bài với $k$ hình khác nhau trên mỗi lá, 
 
 Với quy tắc thứ hai, số lá bài bị chặn. Để thấy vì sao, hãy lấy một hình $x$ có trên một lá nào đó, và lấy một lá $c$ không có $x$. Mỗi lá có $x$ có chung một hình với $c$. Hai lá có $x$ chỉ có chung $x$, nên chúng có chung với $c$ những hình khác nhau. Lá $c$ có $k$ hình, nên có nhiều nhất $k$ lá có $x$.
 
-::: proposition prop:plax-deck (Có bao nhiêu lá bài) {lean="none: thư viện này chưa phát biểu nó"}
+::: proposition prop:plax-deck (Có bao nhiêu lá bài) {lean="none: this library has not stated it yet"}
 Cho $k \ge 2$. Cho một bộ bài có ít nhất một lá, với $k$ hình khác nhau trên mỗi lá, sao cho hai lá bất kỳ có chung đúng một hình và không hình nào có trên mọi lá.
 
 1. Mỗi hình có trên nhiều nhất $k$ lá, và bộ bài có nhiều nhất $k^2 - k + 1$ lá.

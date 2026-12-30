@@ -4,7 +4,7 @@ title: Summary
 
 1. A rational function is a quotient $\frac{p(x)}{q(x)}$ of polynomials, with $q$ not the zero polynomial. Its natural domain is all $x$ with $q(x) \ne 0$.
 2. The reciprocal $\frac1x$ is odd and its own inverse, it decreases on each of its two branches, and its range is all $y \ne 0$. For $0 < |x| < \frac1M$ we have $\left|\frac1x\right| > M$, and for $|x| > M$ we have $\left|\frac1x\right| < \frac1M$.
-3. For $c \ne 0$ and $ad - bc \ne 0$, the graph of $\frac{ax + b}{cx + d}$ is a moved and stretched copy of the graph of $\frac1x$, with centre $\left(-\frac dc, \frac ac\right)$. Its range is all $y \ne \frac ac$.
+3. For $c \ne 0$ and $ad - bc \ne 0$, the graph of $\frac{ax + b}{cx + d}$ is a moved and stretched copy of the graph of $\frac1x$, with centre $\left(-\frac dc, \frac ac\right)$. For $ad - bc > 0$ it is also mirrored in the $x$-axis before the move. Its range is all $y \ne \frac ac$.
 4. The line $x = a$ is a vertical asymptote when $|f(x)|$ becomes larger than any $M$ for all $x \ne a$ close enough to $a$.
 5. If $q(a) = 0$ and $p(a) \ne 0$, then $x = a$ is a vertical asymptote of $\frac pq$. With $q(x) = (x - a)^k s(x)$, the sign near $a$ is the sign of $\frac{p(a)}{s(a)}$ times the sign of $(x - a)^k$: opposite on the two sides for odd $k$, the same for even $k$.
 6. Every rational function equals a fraction $\frac{p_1}{q_1}$ in lowest terms on its domain. A number outside the domain with $q_1(a) \ne 0$ gives a hole at $\left(a, \frac{p_1(a)}{q_1(a)}\right)$; one with $q_1(a) = 0$ gives a vertical asymptote.

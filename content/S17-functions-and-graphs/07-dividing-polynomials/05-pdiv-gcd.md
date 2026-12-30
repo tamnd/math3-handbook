@@ -12,7 +12,7 @@ The same idea finds the greatest common divisor of whole numbers. A common divis
 
 ## Common divisors
 
-A polynomial $g \ne 0$ *divides* a polynomial $p$ if $p = g\,u$ for a polynomial $u$, that is, if $p$ is divisible by $g$. A *common divisor* of $p$ and $s$ is a polynomial that divides both. Each number $c \ne 0$ divides every polynomial, since $p = c \cdot \frac{1}{c}p$. And if $g$ divides $p$, so does $c\,g$. So we fix one common divisor of each degree with a rule: its leading coefficient is 1.
+A polynomial $g \ne 0$ *divides* a polynomial $p$ if $p = g\,u$ for a polynomial $u$, that is, if $p$ is divisible by $g$. A *common divisor* of $p$ and $s$ is a polynomial that divides both. Each number $c \ne 0$ divides every polynomial, since $p = c \cdot \frac{1}{c}p$. And if $g$ divides $p$, so does $c\,g$. So we choose one of these multiples $c\,g$ with a rule: its leading coefficient is 1.
 
 ::: definition def:pdiv-gcd (Greatest common divisor)
 Let $p$ and $s$ be polynomials, not both 0. The **greatest common divisor of two polynomials** $p$ and $s$ is the monic common divisor of $p$ and $s$ with the largest degree. We write it $\gcd(p, s)$.

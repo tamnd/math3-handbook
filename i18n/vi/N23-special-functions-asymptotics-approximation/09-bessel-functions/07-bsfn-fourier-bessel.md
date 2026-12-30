@@ -1,7 +1,7 @@
 ---
 title: "Các khai triển trên một đĩa"
 source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/07-bsfn-fourier-bessel.md
-source_hash: "326c0cdc"
+source_hash: "91454882"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một sợi dây ở thời điểm 0 có thể có hình dạng bất kỳ, và
 
 Ta làm việc trong không gian Hilbert $L^2((0, 1), r \, dr)$ với tích trong $\langle f, g \rangle = \int_0^1 \overline{f(r)} \, g(r) \, r \, dr$. Hàm trọng $r$ đến từ yếu tố diện tích $r \, dr \, d\theta$ của đĩa. Cũng như trong cả cuốn này, vị trí thứ nhất được lấy liên hợp. Trong N4, vị trí thứ hai được lấy liên hợp (@eq:strm-weighted), nhưng đối với các hàm thực $J_\nu(j_k r)$ thì không có gì khác nhau.
 
-::: proposition prop:bsfn-orthogonality (Tính trực giao) {lean="none: Mathlib không có định lý nào về các không điểm của hàm Bessel loại một"}
+::: proposition prop:bsfn-orthogonality (Tính trực giao)
 Cho $\nu > -1$. Khi đó
 $$ \int_0^1 J_\nu(j_k r) \, J_\nu(j_l r) \, r \, dr = \begin{cases} 0 , & k \ne l , \\ \frac12 J_{\nu+1}(j_k)^2 , & k = l . \end{cases} $$ {#eq:bsfn-orthogonality}
 :::
@@ -21,6 +21,9 @@ $$ \int_0^1 J_\nu(j_k r) \, J_\nu(j_l r) \, r \, dr = \begin{cases} 0 , & k \ne 
 Ta dùng @eq:bsfn-lommel với $u_a(r) = a^{-\nu} J_\nu(ar)$ khi $a > 0$. Với $a = j_k$ và $b = j_l$, trong đó $k \ne l$, vế phải bằng 0. Với $a = j_k$ và $b \to a$, ta chia cho $b^2 - a^2$. Ở đây $u_a'(1) = a^{1-\nu} J_\nu'(a)$, và $u_b(1) = b^{-\nu} J_\nu(b)$ tại $b = a$ có giá trị 0 và đạo hàm $a^{-\nu} J_\nu'(a)$. Vậy
 $$ a^{-2\nu} \int_0^1 J_\nu(ar)^2 \, r \, dr = \frac{a^{1-\nu} J_\nu'(a) \; a^{-\nu} J_\nu'(a)}{2a} = \frac{a^{-2\nu}}{2} J_\nu'(a)^2 . $$
 Tại một không điểm của $J_\nu$, @eq:bsfn-two-derivatives cho $J_\nu'(a) = -J_{\nu+1}(a)$.
+:::
+
+::: lean prop:bsfn-orthogonality
 :::
 
 Vậy nếu $f = \sum_k c_k J_\nu(j_k r)$ theo chuẩn của không gian thì các hệ số phải là

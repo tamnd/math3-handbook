@@ -16,12 +16,18 @@ The general proof does the same: at each index, satisfy as many conditions as po
 A **countably incomplete ultrafilter** on $I$ is an ultrafilter $U$ on $I$ for which there are sets $X_0, X_1, X_2, \dots$ in $U$ with $\bigcap_{n \in \mathbb{N}} X_n = \emptyset$.
 :::
 
+::: lean def:ulpr-countably-incomplete
+:::
+
 If we replace $X_n$ by $X_0 \cap \dots \cap X_n$, the sets are still in $U$, and they form a decreasing sequence $X_0 \supseteq X_1 \supseteq \cdots$ with empty intersection. Then each $i \in X_0$ lies in a last $X_n$. A nonprincipal ultrafilter on $\mathbb{N}$ is countably incomplete, with $X_n = \{n, n + 1, \dots\}$. Each regular ultrafilter is countably incomplete: no index lies in infinitely many members of $E$, so take infinitely many different members. A principal ultrafilter is not countably incomplete. Other ultrafilters that are not countably incomplete need large sets, and the axioms of ZFC do not prove that there are any [@keisler2010, Section 5].
 
 ## Countably many conditions
 
 ::: theorem thm:ulpr-countable-saturation (Countably many conditions have a common solution)
 Let $\mathcal{L}$ be countable, let $U$ be a countably incomplete ultrafilter on $I$, and let $\mathfrak{M} = \prod_{i \in I} \mathfrak{M}_i / U$. Let $A \subseteq M$ be countable, and let $\Sigma(x)$ be a set of $\mathcal{L}(A)$-formulas in the variables $x = (x_1, \dots, x_k)$. If for each finite $\Sigma_0 \subseteq \Sigma$ there is a tuple in $M^k$ that satisfies all formulas of $\Sigma_0$, then there is a tuple in $M^k$ that satisfies all formulas of $\Sigma$.
+:::
+
+::: lean thm:ulpr-countable-saturation
 :::
 
 The proof chooses one solution in each factor, as in @fig:ulpr-saturation.

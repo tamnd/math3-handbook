@@ -10,7 +10,7 @@ Bộ bài có hình và lá bài, còn mặt phẳng có điểm và đường t
 
 ## Các hình học
 
-::: definition def:plax-geometry (Hình học điểm-đường) {lean="none: Mathlib dùng một thể hiện Membership giữa hai kiểu; liên kết với Lean còn chờ tệp Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
+::: definition def:plax-geometry (Hình học điểm-đường) {lean="none: Mathlib uses a Membership instance between two types; the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 Một **hình học điểm-đường** là một bộ ba $(\mathcal{P}, \mathcal{L}, I)$ gồm một tập $\mathcal{P}$ các điểm, một tập $\mathcal{L}$ các đường thẳng rời với $\mathcal{P}$, và một quan hệ $I \subseteq \mathcal{P} \times \mathcal{L}$. Nếu $(P, L) \in I$, thì ta nói rằng $P$ nằm trên $L$, hay $L$ chứa $P$. Đối ngẫu của nó là hình học với các điểm là $\mathcal{L}$, các đường thẳng là $\mathcal{P}$, và cũng quan hệ đó đọc theo chiều ngược lại.
 
 Một đẳng cấu từ một hình học tới một hình học khác gồm một song ánh giữa các điểm và một song ánh giữa các đường thẳng. Nó bảo toàn quan hệ liên thuộc theo cả hai chiều, nên $P$ nằm trên $L$ khi và chỉ khi ảnh của $P$ nằm trên ảnh của $L$. Một đẳng cấu của một hình học với chính nó được gọi là một phép cộng tuyến.
@@ -18,7 +18,7 @@ Một đẳng cấu từ một hình học tới một hình học khác gồm m
 
 Một đường thẳng không nhất thiết là một tập điểm. Hai đường thẳng khác nhau có thể chứa cùng những điểm, và một đường thẳng có thể không chứa điểm nào. Trong phần lớn các hình học của cuốn sách này, điều đó không xảy ra.
 
-::: definition def:plax-partial-linear (Không gian tuyến tính bộ phận) {lean="none: Mathlib có lớp Configuration.Nondegenerate, lớp này còn đòi hỏi một điểm nằm ngoài mỗi đường thẳng; liên kết với Lean còn chờ tệp Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
+::: definition def:plax-partial-linear (Không gian tuyến tính bộ phận) {lean="none: Mathlib has the class Configuration.Nondegenerate, which also asks for a point off each line; the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 Một **không gian tuyến tính bộ phận** là một hình học điểm-đường trong đó mỗi đường thẳng chứa ít nhất hai điểm, và hai điểm khác nhau nằm trên nhiều nhất một đường thẳng chung.
 :::
 
@@ -30,7 +30,7 @@ Mỗi mặt phẳng xạ ảnh và mỗi mặt phẳng afin là một không gia
 
 Vẽ một chấm cho mỗi điểm và một chấm cho mỗi đường thẳng của một hình học. Nối các chấm của $P$ và $L$ nếu $P$ nằm trên $L$. Không có hai chấm cùng loại nào được nối.
 
-::: definition def:plax-incidence-graph (Đồ thị liên thuộc) {lean="none: liên kết với Lean còn chờ tệp Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
+::: definition def:plax-incidence-graph (Đồ thị liên thuộc) {lean="none: the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 **Đồ thị liên thuộc** của một hình học điểm-đường có các đỉnh là các điểm và các đường thẳng. Một cạnh nối một điểm và một đường thẳng nếu điểm nằm trên đường thẳng.
 
 Một đường đi có độ dài $m$ từ $x$ tới $y$ là một dãy đỉnh $x = x_0, x_1, \dots, x_m = y$ trong đó hai đỉnh liên tiếp được nối bởi một cạnh. Đồ thị là liên thông nếu có một đường đi giữa hai đỉnh bất kỳ. Khi đó khoảng cách $d(x, y)$ là độ dài nhỏ nhất của một đường đi từ $x$ tới $y$, và đường kính là khoảng cách lớn nhất, nếu có. Một chu trình có độ dài $m \ge 3$ là một dãy gồm $m$ đỉnh khác nhau $x_1, \dots, x_m$ trong đó hai đỉnh liên tiếp được nối, và $x_m$ và $x_1$ cũng được nối. Chu vi vòng là độ dài nhỏ nhất của một chu trình, và nó là $\infty$ nếu không có chu trình nào.
@@ -50,7 +50,7 @@ Lấy các đường thẳng $L_i = \{i, i + 1, i + 3\}$ của @eq:plax-fano-lin
 
 Từ đồ thị này, có thể nhận ra một mặt phẳng nhờ hai số.
 
-::: proposition prop:plax-graph (Đồ thị của một mặt phẳng) {lean="none: thư viện này chưa phát biểu nó"}
+::: proposition prop:plax-graph (Đồ thị của một mặt phẳng) {lean="none: this library has not stated it yet"}
 Cho một hình học điểm-đường có ít nhất một điểm, với ít nhất ba điểm trên mỗi đường thẳng và ít nhất ba đường thẳng qua mỗi điểm. Nó là một mặt phẳng xạ ảnh khi và chỉ khi đồ thị liên thuộc của nó liên thông, có đường kính $3$ và chu vi vòng $6$.
 :::
 

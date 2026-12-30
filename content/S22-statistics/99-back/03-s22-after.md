@@ -18,7 +18,7 @@ The least-squares line of Chapter 7 has a second proof in linear algebra, in A1.
 
 ## Later
 
-Chapter 1 said that only a randomized experiment shows cause. Causal inference, the subject of P16, asks what an observational study can still say about cause, and with which assumptions. Clinical trials, opinion polls and the quality control of factories use the methods of this book each day, with more care about the design of the study than about the formulas.
+Chapter 1 said that a randomized experiment is the most reliable way to show cause. Causal inference, the subject of P16, asks what an observational study can still say about cause, and with which assumptions. Clinical trials, opinion polls and the quality control of factories use the methods of this book each day, with more care about the design of the study than about the formulas.
 
 ## For adults who restart
 

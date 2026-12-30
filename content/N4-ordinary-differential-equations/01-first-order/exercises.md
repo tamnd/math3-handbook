@@ -85,7 +85,7 @@ Riccati studied equations of the form $y' = a y^2 + b t^m$ with constants $a$, $
 
 1. For $m = -2$, show that $y = v/t$ gives a separable equation for $v$ in the variable $\ln t$, and solve $y' = y^2 - 2/t^2$.
 2. For $m = 0$, solve the equation.
-3. With @thm:foe-riccati-linear, write the linear equation of second order for $y' = y^2 + t^m$. For $m = 1$ and $a = 1$, $b = -1$, which equation of this chapter is it?
+3. With @thm:foe-riccati-linear, write the linear equation of second order for $y' = a y^2 + b t^m$. For $m = 1$ and $a = 1$, $b = -1$, which equation of this chapter is it?
 :::
 
 ::: exercise exr:foe-pitchfork-compute {level=2 compute=true}

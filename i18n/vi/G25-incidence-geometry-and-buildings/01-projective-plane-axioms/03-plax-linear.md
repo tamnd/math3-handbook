@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Hãy đánh dấu năm điểm trên giấy, không cùng nằm trên một đường thẳng, và vẽ mỗi đường thẳng nối hai điểm trong số đó. Nếu bốn điểm nằm trên một đường thẳng, bạn vẽ năm đường thẳng. Nếu có đúng ba điểm trên một đường thẳng, và chỉ một lần như vậy, bạn vẽ tám đường thẳng. Bạn có thể đặt các điểm sao cho chỉ cần bốn đường thẳng không? Câu trả lời là không, và lý do không nằm ở tờ giấy. Điều này đúng cho mỗi hình học hữu hạn trong đó hai điểm bất kỳ nằm trên một đường thẳng chung.
 
-::: definition def:plax-linear-space (Không gian tuyến tính, gần chùm) {lean="none: Mathlib có lớp Configuration.HasLines cho tiên đề về phép nối; liên kết với Lean còn chờ tệp Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
+::: definition def:plax-linear-space (Không gian tuyến tính, gần chùm) {lean="none: Mathlib has the class Configuration.HasLines for the axiom on joining; the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 Một **không gian tuyến tính của điểm và đường** là một không gian tuyến tính bộ phận trong đó hai điểm khác nhau bất kỳ nằm trên một đường thẳng chung. Trong cuốn sách này, ta nói ngắn gọn là không gian tuyến tính.
 
 Một **gần chùm** là một không gian tuyến tính có ít nhất ba điểm, trong đó một đường thẳng $L$ nào đó chứa mọi điểm trừ một. Nếu $Q$ là điểm còn lại, thì các đường thẳng là $L$ và các đường thẳng $\{P, Q\}$ với $P$ trên $L$.
@@ -18,7 +18,7 @@ Một không gian tuyến tính theo nghĩa này không phải là một không 
 
 Năm điểm ở trên cho thấy hai đường thẳng của một không gian tuyến tính có thể không cắt nhau như thế nào. Nếu điều đó không bao giờ xảy ra, thì ta đã biết hình học ấy là gì.
 
-::: lemma lem:plax-no-quadrangle (Các tập không có tứ đỉnh) {lean="none: thư viện này chưa phát biểu nó"}
+::: lemma lem:plax-no-quadrangle (Các tập không có tứ đỉnh) {lean="none: this library has not stated it yet"}
 Cho $S$ là một tập điểm của một không gian tuyến tính có ít nhất một đường thẳng, và giả sử trong bốn điểm bất kỳ của $S$ có ba điểm nằm trên một đường thẳng. Khi đó mọi điểm của $S$ nằm trên một đường thẳng, hoặc mọi điểm của $S$ trừ một điểm nằm trên một đường thẳng.
 :::
 
@@ -28,7 +28,7 @@ Giả sử $S$ không nằm trên một đường thẳng. Khi đó $S$ chứa b
 Nếu mọi điểm của $S$ khác $a, b, c$ nằm trên cùng một đường thẳng trong số đó, thì mọi điểm của $S$ trừ một điểm nằm trên đường thẳng này. Giả sử không phải như vậy. Sau khi đổi tên, có các điểm $d$ và $e$ của $S$ với $d$ trên $ab$ và $e$ trên $bc$, cả hai khác $a, b, c$. Đường thẳng qua $a$ và $d$ là $ab$. Nó không chứa $c$, và nó không chứa $e$, vì $ab$ và $bc$ chỉ cắt nhau tại $b$. Đường thẳng qua $c$ và $e$ là $bc$, và tương tự nó không chứa $a$ cũng không chứa $d$. Ba trong các điểm $a, d, c, e$ luôn chứa $a, d$ hoặc $c, e$. Vậy không có ba điểm nào trong số đó nằm trên một đường thẳng. Đây là một mâu thuẫn.
 :::
 
-::: proposition prop:plax-meeting (Nếu mọi đường thẳng cắt nhau) {lean="none: thư viện này chưa phát biểu nó"}
+::: proposition prop:plax-meeting (Nếu mọi đường thẳng cắt nhau) {lean="none: this library has not stated it yet"}
 Cho một không gian tuyến tính có ít nhất một đường thẳng, trong đó hai đường thẳng bất kỳ có một điểm chung và không phải mọi điểm đều nằm trên một đường thẳng. Khi đó nó là một mặt phẳng xạ ảnh hoặc một gần chùm.
 :::
 
@@ -42,7 +42,7 @@ Với một điểm $p$, cho $r_p$ là số đường thẳng qua $p$. Với m�
 $$ r_p \ge k_L \qquad \text{nếu } p \text{ không nằm trên } L. $$ {#eq:plax-degree}
 Dấu bằng xảy ra khi và chỉ khi mỗi đường thẳng qua $p$ cắt $L$. Định lý tiếp theo của de Bruijn và Erdős [@debruijnerdos1948] được gọi là **định lý de Bruijn-Erdős**.
 
-::: theorem thm:plax-de-bruijn-erdos (De Bruijn và Erdős) {lean="none: Mathlib có bất đẳng thức này với tên Configuration.HasLines.card_le; liên kết với Lean còn chờ tệp Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
+::: theorem thm:plax-de-bruijn-erdos (De Bruijn và Erdős) {lean="none: Mathlib has the inequality as Configuration.HasLines.card_le; the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 Cho một không gian tuyến tính hữu hạn có $v$ điểm và $b \ge 2$ đường thẳng. Khi đó $b \ge v$. Hơn nữa, $b = v$ khi và chỉ khi hai đường thẳng bất kỳ có một điểm chung, và khi đó không gian này là một mặt phẳng xạ ảnh hoặc một gần chùm.
 :::
 

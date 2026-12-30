@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-alc-con-lattices.py in Vietnamese.
+alt:
+  a14-alc-con-lattices: "Năm biểu đồ Hasse nhỏ đặt cạnh nhau, mỗi biểu đồ có một nhãn ở bên dưới. Con 2 là một xích hai điểm. Con 3 và Con của 2 x 2 là các hình vuông bốn điểm. Con N5 có một điểm dưới cùng, một điểm ở trên điểm đó, hai điểm cạnh nhau ở trên nữa, và một điểm trên cùng. Con M3 là một xích hai điểm."

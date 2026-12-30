@@ -1,7 +1,7 @@
 ---
 title: "Giấy, âm nhạc và tiền"
 source: content/S20-sequences-and-series/04-geometric-sequences/05-gsq-uses.md
-source_hash: "fb64e9ea"
+source_hash: "119863bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Sau $n$ năm, Lan có $L_n = 1000 + 50n$ và Minh có $M_n = 1000 \cdot 1.05^n$.
 Số tiền của Lan (chấm rỗng, lãi đơn) và của Minh (chấm đặc, lãi kép) sau mỗi 5 năm trong 30 năm. Các chấm của Lan nằm trên một đường thẳng. Các chấm của Minh cong lên trên và ngày càng cách xa.
 :::
 
-Sau một năm, cả hai đều có 1050. Sau đó Minh luôn hơn, theo @prop:dbl-bernoulli: $1.05^n \ge 1 + 0.05n$, nên $M_n \ge L_n$. Khoảng cách lớn dần: sau 30 năm, Minh có nhiều hơn Lan 1821,94. Đây là cuộc đua giữa bước và thừa số của @sec:gsq-ratio-sign, với tiền thật.
+Sau một năm, cả hai đều có 1050. Sau đó Minh luôn hơn. Với $n \ge 2$, @prop:dbl-bernoulli cho $1.05^{n-1} \ge 1 + 0.05(n - 1)$. Nhân với 1,05: $1.05^n \ge 1 + 0.05n + 0.0025(n - 1) > 1 + 0.05n$. Vậy $M_n > L_n$. Khoảng cách lớn dần: sau 30 năm, Minh có nhiều hơn Lan 1821,94. Đây là cuộc đua giữa bước và thừa số của @sec:gsq-ratio-sign, với tiền thật.
 
 ::: example ex:gsq-double (Khi nào số tiền gấp đôi?)
 Minh cần bao nhiêu năm để số tiền gấp đôi? Còn Lan?

@@ -16,7 +16,7 @@ H. M. MacNeille công bố một bài báo có tên "Partially ordered sets" nă
 
 ## Đi tiếp từ đây
 
-Chương 2 hỏi luật nào đúng trong một dàn, và nó chứng minh các tiêu chuẩn của Dedekind và Birkhoff cho luật môđula và luật phân phối. Các dàn đồng dư và dàn đại số con của các chương sau là dàn đại số, theo @thm:ltc-algebraic-lattice. Chương 7 dùng phép đối cực giữa các đồng nhất thức và các đại số để định nghĩa đa tạp và lý thuyết đẳng thức. Chương 11 dùng phép đối cực giữa các phép toán và các quan hệ trên một tập hữu hạn để nghiên cứu các clone.
+Chương 2 hỏi luật nào đúng trong một dàn, và nó chứng minh các tiêu chuẩn của Dedekind và Birkhoff cho luật môđula và luật phân phối. Các dàn tương đẳng và dàn đại số con của các chương sau là dàn đại số, theo @thm:ltc-algebraic-lattice. Chương 7 dùng phép đối cực giữa các đồng nhất thức và các đại số để định nghĩa đa tạp và lý thuyết đẳng thức. Chương 11 dùng phép đối cực giữa các phép toán và các quan hệ trên một tập hữu hạn để nghiên cứu các clone.
 
 Ngoài cuốn sách này, cuốn sách về tập sắp thứ tự, dàn và matroid (D13) nghiên cứu các tập sắp thứ tự hữu hạn và các dàn hữu hạn bằng các công cụ của tổ hợp. Cuốn sách về lý thuyết phạm trù (F6) định nghĩa liên thông Galois giữa các tập sắp thứ tự bộ phận như một trường hợp của hàm tử liên hợp.
 

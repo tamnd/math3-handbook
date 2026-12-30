@@ -2,7 +2,7 @@
 title: The conjugate as a reflection, and a first turn
 ---
 
-## Three mirror images
+## Three images of a number
 
 The conjugate of $z = a + bi$ is $\overline{z} = a - bi$. The point $(a, b)$ goes to the point $(a, -b)$, so $\overline{z}$ is the mirror image of $z$ in the real axis. In the same way $-z = -a - bi$ is the point $(-a, -b)$, the image of $z$ under a half turn about 0. And $-\overline{z} = -a + bi$ is the mirror image of $z$ in the imaginary axis (@fig:plane-reflections).
 

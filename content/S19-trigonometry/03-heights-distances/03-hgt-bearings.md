@@ -13,7 +13,7 @@ The **bearing** of a point $B$ from a point $A$ is the angle from the direction 
 So east has the bearing $090^\circ$, south $180^\circ$ and west $270^\circ$. @fig:hgt-bearing shows the bearings $060^\circ$ and $300^\circ$. The three digits avoid mistakes when a number is read over a radio: "zero six zero" cannot be heard as "six hundred".
 
 ::: figure fig:hgt-bearing {fig=s19-hgt-bearing width=0.85}
-(a) The ray $AB$ is turned $60^\circ$ clockwise from north: the bearing of $B$ from $A$ is $060^\circ$. (b) The bearing $300^\circ$ points to the north west, $60^\circ$ to the west of north.
+(a) The ray $AB$ is turned $60^\circ$ clockwise from north: the bearing of $B$ from $A$ is $060^\circ$. (b) The bearing $300^\circ$ points between west and north west, $60^\circ$ to the west of north.
 :::
 
 ::: pitfall pit:hgt-clockwise (Bearings and angles in the plane)

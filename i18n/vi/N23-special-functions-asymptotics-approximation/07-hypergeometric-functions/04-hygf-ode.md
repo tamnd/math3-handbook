@@ -1,7 +1,7 @@
 ---
 title: "Phương trình vi phân và các hàm kề"
 source: content/N23-special-functions-asymptotics-approximation/07-hypergeometric-functions/04-hygf-ode.md
-source_hash: "c3ddb890"
+source_hash: "fa4bf6de"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Tỉ số của hai hệ số liên tiếp là một hàm hữu tỉ của $n$. Đối với hàm $F$, điều này có nghĩa là một phương trình vi phân tuyến tính với hệ số đa thức. Toán tử $\theta = z \frac{d}{dz}$ cho thấy rõ điều này, vì $\theta z^n = n z^n$.
 
-::: proposition prop:hygf-ode (Phương trình siêu bội) {lean="none: Mathlib không có phương trình vi phân của hàm siêu bội"}
+::: proposition prop:hygf-ode (Phương trình siêu bội)
 Xét phương trình
 $$ z (1 - z) \, w'' + \big( c - (a + b + 1) z \big) \, w' - ab \, w = 0 . $$ {#eq:hygf-ode}
 
@@ -36,6 +36,9 @@ $$ (\theta + 1 - c) \, \theta \, v = z \, (\theta + a - c + 1)(\theta + b - c + 
 Cho $c \notin \mathbb{Z}$, và giả sử $z^{1-c} F(a - c + 1, b - c + 1; 2 - c; z) = \lambda F(a, b; c; z)$ trên $D$. Cả hai hàm siêu bội đều bằng 1 tại 0. Vậy ở gần 0, hàm $z^{1-c}$ bằng một hàm chỉnh hình tại 0. Nhưng các giới hạn từ phía trên và từ phía dưới của $z^{1-c}$ tại một điểm của $(-\infty, 0)$ khác nhau một thừa số $e^{2 \pi i (1 - c)} \ne 1$. Đây là một mâu thuẫn. Vậy hai nghiệm độc lập tuyến tính, và tạo thành một cơ sở.
 :::
 
+::: lean prop:hygf-ode
+:::
+
 Nếu $c = 1$ thì hai nghiệm bằng nhau. Khi đó nghiệm thứ hai chứa $\ln z$, theo phương pháp của @sec:frob-method. Nếu $c$ là một số nguyên khác thì một trong hai hàm không xác định, và nói chung lại xuất hiện một lôgarit.
 
 Các điểm 0, 1 và $\infty$ là các điểm kỳ dị của phương trình. Các phép thế $z \to 1 - z$ và $z \to \frac1z$ hoán vị các điểm này. Bảng sau cho thấy dáng điệu của các nghiệm tại các điểm đó. Các hàng ứng với 1 và $\infty$ được rút ra từ mục tiếp theo.
@@ -54,7 +57,7 @@ Cho $a = b = \frac12$ và $c = \frac32$. Một nghiệm là $F(\frac12, \frac12;
 
 Gauss gọi hai hàm $F$ là kề nhau nếu một tham số sai khác 1 và các tham số còn lại bằng nhau. Ta chỉ viết tham số thay đổi: $F$ là $F(a, b; c; z)$, và $F(a + 1)$ là $F(a + 1, b; c; z)$. Một **hệ thức kề** (contiguous relation) là một hệ thức tuyến tính giữa $F$ và hai trong sáu hàm kề với $F$, với các hệ số là các hàm hữu tỉ của $a$, $b$, $c$ và $z$. Mỗi cách chọn hai hàm kề cho một hệ thức, nên có 15 hệ thức như vậy. Ta chứng minh ba hệ thức.
 
-::: proposition prop:hygf-contiguous (Ba hệ thức kề) {lean="none: Mathlib không có hệ thức kề nào"}
+::: proposition prop:hygf-contiguous (Ba hệ thức kề)
 Cho $c \notin \{0, -1, -2, \dots\}$ và $z \in \mathbb{C} \setminus [1, \infty)$. Khi đó
 $$ (c - a) \, F(a - 1) + \big( 2a - c + (b - a) z \big) \, F + a (z - 1) \, F(a + 1) = 0 , $$ {#eq:hygf-contiguous-a}
 $$ (b - a) \, F + a \, F(a + 1) - b \, F(b + 1) = 0 . $$ {#eq:hygf-contiguous-ab}
@@ -76,6 +79,9 @@ $$ (n + 1) u_{n+1} - n u_n + (c - a - b) u_n = u_n \, \frac{(c - a)(c - b)}{c + 
 và $\frac{c \, u_n}{c + n}$ là hệ số của $z^n$ trong $F(c + 1)$.
 
 *Các hệ thức.* Ta lấy công thức thứ ba trừ đi $(1 - z)$ lần công thức thứ nhất, và được @eq:hygf-contiguous-a. Hiệu của công thức thứ nhất và cùng công thức đó cho $b$ là @eq:hygf-contiguous-ab. Ta lấy công thức thứ tư trừ đi $(1 - z)$ lần công thức thứ hai, rồi nhân với $c$. Đây là @eq:hygf-contiguous-c.
+:::
+
+::: lean prop:hygf-contiguous
 :::
 
 Hệ thức @eq:hygf-contiguous-c tại $z = 1$ là bước @eq:hygf-gauss-step trong chứng minh định lý Gauss. Từ @eq:hygf-neighbors ta cũng thấy vì sao ba hàm bất kỳ có các tham số sai khác nhau những số nguyên luôn có một hệ thức tuyến tính. Mỗi hàm là một tổ hợp của $F$ và $\theta F$, và ba vectơ trong một không gian 2 chiều thì phụ thuộc tuyến tính.

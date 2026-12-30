@@ -1,7 +1,7 @@
 ---
 title: "Những gì định lý không cho"
 source: content/N23-special-functions-asymptotics-approximation/04-tauberian-theorems/09-taub-remainder.md
-source_hash: "44f3ca9f"
+source_hash: "dede63f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 Nhiều khẳng định suy ra từ $\psi(x) \sim x$. Khẳng định nổi tiếng nhất nói về hàm Möbius. Đặt $\mu(1) = 1$, đặt $\mu(n) = (-1)^r$ nếu $n$ là tích của $r$ số nguyên tố khác nhau, và đặt $\mu(n) = 0$ nếu bình phương của một số nguyên tố là ước của $n$. Tổng các giá trị của hàm này cho biết các số không có ước chính phương với một số chẵn thừa số nguyên tố có thường gặp ngang với các số có một số lẻ thừa số nguyên tố hay không.
 
-::: proposition prop:taub-mobius (Tổng của hàm Möbius) {lean="none: Mathlib không có cận nào cho các tổng của hàm Möbius"}
+::: proposition prop:taub-mobius (Tổng của hàm Möbius)
 Đặt $M(x) = \sum_{n \le x} \mu(n)$. Khi đó $M(x)/x \to 0$ khi $x \to \infty$.
 :::
 
@@ -35,6 +35,9 @@ $$ \Big| \sum_{n \le x} \mu(n) \ln n \Big| \le 1 + \varepsilon x (1 + \ln x) + 3
 *Bước 3.* Ta so sánh với $M(x) \ln x$. Vì $\ln \frac xt$ giảm theo $t$,
 $$ \Big| M(x) \ln x - \sum_{n \le x} \mu(n) \ln n \Big| \le \sum_{n \le x} \ln \frac xn \le \int_0^x \ln \frac xt \, dt = x . $$
 Vậy giới hạn trên của $\frac{|M(x)|}{x}$ khi $x \to \infty$ không vượt quá $\varepsilon$, và $\varepsilon$ là tùy ý.
+:::
+
+::: lean prop:taub-mobius
 :::
 
 | $x$ | $10^2$ | $10^3$ | $10^4$ | $10^5$ | $10^6$ |

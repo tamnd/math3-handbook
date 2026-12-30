@@ -29,6 +29,9 @@ Let $A$ be the set of all values $(k - np)/\sqrt{np(1-p)}$ for $n \ge 1$ and $0 
 Each $X_n$ takes its values in $A$. The set $A$ is countable, and the normal law has a density, so it gives each point and hence each countable set the probability $0$.
 :::
 
+::: lean prop:wconv-lattice
+:::
+
 So the laws $\mu_n$ of $X_n$ do not converge to the normal law $\mu$ in the sense $\mu_n(B) \to \mu(B)$ for all Borel sets $B$. The means of bounded continuous functions are the right test.
 
 ## The definition
@@ -39,6 +42,9 @@ Let $(S, d)$ be a metric space with its Borel σ-algebra $\mathcal{B}(S)$. A law
 Laws $\mu_n$ on $S$ *converge weakly* to a law $\mu$, written $\mu_n \Rightarrow \mu$, if
 $$ \int_S f \, d\mu_n \to \int_S f \, d\mu \qquad \text{for each } f \in C_b(S) . $$ {#eq:wconv-weak}
 Random elements $X_n$ and $X$ of $S$ *converge in law*, written $X_n \Rightarrow X$, if their laws converge weakly: $\mathbb{E}[f(X_n)] \to \mathbb{E}[f(X)]$ for each $f \in C_b(S)$.
+:::
+
+::: lean def:wconv-weak
 :::
 
 The variables $X_n$ may live on different probability spaces, since only their laws enter. N6 defines the weak convergence of finite measures in the same way (@def:rmk-weak-convergence). The name "weak" comes from functional analysis: it is the convergence of $\mu_n$ tested against the functions $f$ one at a time.
@@ -63,6 +69,9 @@ $$ g = \sum_{i=1}^k f(x_i) \, \mathbf{1}_{(x_{i-1}, x_i]} , \qquad \int g \, d\m
 The right side tends to $\int g \, d\mu$, since each $x_i$ lies in $D$. On $(a, b]$ we have $|f - g| \le \varepsilon$, and outside it $|f - g| = |f| \le M$. So
 $$ \Big| \int f \, d\mu_n - \int g \, d\mu_n \Big| \le \varepsilon + M \big( F_n(a) + 1 - F_n(b) \big) , $$
 and the same holds for $\mu$. As $n \to \infty$ the right side tends to $\varepsilon + M(F(a) + 1 - F(b)) < \varepsilon + 2M\varepsilon$. Hence $\limsup_n |\int f \, d\mu_n - \int f \, d\mu| \le 2\varepsilon(1 + 2M)$. Since $\varepsilon$ was arbitrary, $\int f \, d\mu_n \to \int f \, d\mu$.
+:::
+
+::: lean prop:wconv-cdf
 :::
 
 So all the results of P1 on convergence in distribution hold for weak convergence on the line, and the reverse. The central limit theorem (@thm:clt) is a statement on weak convergence. In P1, @prop:clt-polya showed that the convergence of $F_n$ is uniform when $F$ is continuous. The size of this uniform gap, the Kolmogorov distance, comes back in @sec:wconv-slutsky.

@@ -83,7 +83,7 @@ The profit has a meaning of its own. If the truck on QZ could carry a fourth ton
 :::
 
 ::: pitfall pit:fcut-price-signs (Which way does the price go up?)
-Along an arc that is used, the price rises by at least the cost of the transport: $\pi(w) \ge \pi(v) + c(a)$. This is the sign of Chapter 3 (@pit:spst-sign). Books with the other sign have prices that fall. Test your formula with a full arc, which must make a profit.
+Along an arc that is used, the price rises by at least the cost of the transport: $\pi(w) \ge \pi(v) + c(a)$. This is the sign of Chapter 3 (@pit:spst-sign). Books with the other sign have prices that fall. Test your formula with a full arc, which must not make a loss.
 :::
 
 ::: check chk:fcut-costs

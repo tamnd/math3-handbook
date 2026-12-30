@@ -14,6 +14,9 @@ $$ \min \{yb : y \ge 0, \ yA = c\} $$
 has an integer optimal solution $y$.
 :::
 
+::: lean def:pldy-tdi
+:::
+
 We write TDI for totally dual integral. A system without a solution is TDI, since no maximum is finite. Other rows are read as in Section 2.3: an equation is two rows with $\le$, and $x_j \ge 0$ is the row $-x_j \le 0$. For an integer matrix we can leave out the multipliers $v_j$ of the rows $-x_j \le 0$. They are $v = yA - c$, so they are integers if the other multipliers are.
 
 ::: theorem thm:pldy-tdi (A totally dual integral system gives an integral polyhedron) {lean="none: not in Mathlib"}

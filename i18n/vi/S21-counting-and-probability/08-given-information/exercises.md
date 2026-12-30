@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S21-counting-and-probability/08-given-information/exercises.md
-source_hash: "48711076"
+source_hash: "53f8e75c"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Gieo hai con xúc xắc, và tích của hai số là số chẵn. Tìm xác su�
 :::
 
 ::: exercise exr:cnd-simpson {level=3}
-Hai trường dạy một khóa cơ bản và một khóa nâng cao. Bảng cho số học sinh đạt. Ở trường A, 80 trong 100 em đạt khóa cơ bản và 10 trong 20 em đạt khóa nâng cao. Ở trường B, 17 trong 20 em đạt khóa cơ bản và 60 trong 100 em đạt khóa nâng cao. Chứng tỏ rằng trường B có tỉ lệ đạt cao hơn ở mỗi khóa, nhưng trường A có tỉ lệ đạt chung cao hơn. Giải thích điều này bằng công thức xác suất toàn phần.
+Hai trường dạy một khóa cơ bản và một khóa nâng cao. Ở trường A, 80 trong 100 em đạt khóa cơ bản và 10 trong 20 em đạt khóa nâng cao. Ở trường B, 17 trong 20 em đạt khóa cơ bản và 60 trong 100 em đạt khóa nâng cao. Chứng tỏ rằng trường B có tỉ lệ đạt cao hơn ở mỗi khóa, nhưng trường A có tỉ lệ đạt chung cao hơn. Giải thích điều này bằng công thức xác suất toàn phần.
 :::
 
 ::: exercise exr:cnd-three-cards {level=3}

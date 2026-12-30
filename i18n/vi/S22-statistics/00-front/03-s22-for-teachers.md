@@ -1,7 +1,7 @@
 ---
 title: Đôi lời gửi giáo viên và phụ huynh
 source: content/S22-statistics/00-front/03-s22-for-teachers.md
-source_hash: "6ab99823"
+source_hash: "489f629a"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,11 +24,11 @@ Ba sự kiện được dùng mà không chứng minh, và văn bản nói rõ �
 
 ### Đọc tương quan thành nguyên nhân
 
-Học sinh thấy một tương quan mạnh và kết luận rằng biến này gây ra biến kia. Chương 1 giải thích vì sao chỉ một thí nghiệm ngẫu nhiên hóa mới cho thấy được nguyên nhân, và Chương 6 trở lại vấn đề này với các biến gây nhiễu. Mỗi khi gặp một tương quan, hãy hỏi “còn điều gì khác có thể giải thích việc này?”, và yêu cầu học sinh nêu tên một biến thứ ba.
+Học sinh thấy một tương quan mạnh và kết luận rằng biến này gây ra biến kia. Chương 1 giải thích vì sao một thí nghiệm ngẫu nhiên hóa là cách đáng tin cậy nhất để cho thấy nguyên nhân, và Chương 6 trở lại vấn đề này với các biến gây nhiễu. Mỗi khi gặp một tương quan, hãy hỏi “còn điều gì khác có thể giải thích việc này?”, và yêu cầu học sinh nêu tên một biến thứ ba.
 
 ### Đọc giá trị p thành xác suất để giả thuyết đúng
 
-Một giá trị p bằng 0.03 không nói rằng xác suất để giả thuyết không là đúng bằng 3%. Nó nói rằng, nếu giả thuyết không là đúng, một kết quả cực đoan như dữ liệu sẽ xuất hiện khoảng 3 lần trong 100 lần. Chương 10 phát biểu cách đọc đúng trong một câu và yêu cầu học sinh nhắc lại bằng lời của mình. Sự nhầm lẫn này giống sự nhầm lẫn giữa $P(A \mid B)$ và $P(B \mid A)$ trong S21, và Chương 11 chỉ ra mối liên hệ này qua ví dụ xét nghiệm y khoa.
+Một giá trị p bằng 0.03 không nói rằng xác suất để giả thuyết không là đúng bằng 3%. Nó nói rằng, nếu giả thuyết không là đúng, một kết quả ít nhất cũng cực đoan như dữ liệu sẽ xuất hiện khoảng 3 lần trong 100 lần. Chương 10 phát biểu cách đọc đúng trong một câu và yêu cầu học sinh nhắc lại bằng lời của mình. Sự nhầm lẫn này giống sự nhầm lẫn giữa $P(A \mid B)$ và $P(B \mid A)$ trong S21, và Chương 11 chỉ ra mối liên hệ này qua ví dụ xét nghiệm y khoa.
 
 ### Một mẫu bị lệch
 
@@ -40,6 +40,6 @@ Máy tính có hai phím độ lệch chuẩn, với số chia $n$ và $n - 1$. 
 
 ## Cách dùng cuốn sách trên lớp
 
-Mỗi chương có bốn hoặc năm mục, mỗi mục vừa cho hai hoặc ba tiết học. Các câu hỏi “Tự kiểm tra” ở cuối mỗi mục là một phần khởi động ngắn cho tiết học sau. Các bài tập một sao và hai sao là bài luyện tập cho mọi học sinh. Các bài ba sao hợp với một nhóm cùng làm. Các câu hỏi “Cùng trao đổi” ở cuối mỗi chương dùng để thảo luận theo cặp hoặc cả lớp. Mỗi chương kết thúc bằng một dự án nhỏ với dữ liệu thật, mà học sinh có thể trình bày cho người khác.
+Mỗi chương có năm hoặc sáu mục, mỗi mục vừa cho hai hoặc ba tiết học. Các câu hỏi “Tự kiểm tra” ở cuối mỗi mục là một phần khởi động ngắn cho tiết học sau. Các bài tập một sao và hai sao là bài luyện tập cho mọi học sinh. Các bài ba sao hợp với một nhóm cùng làm. Các câu hỏi “Cùng trao đổi” ở cuối mỗi chương dùng để thảo luận theo cặp hoặc cả lớp. Mỗi chương kết thúc bằng một dự án nhỏ với dữ liệu thật, mà học sinh có thể trình bày cho người khác.
 
 Thống kê được học tốt nhất với dữ liệu do chính học sinh thu thập. Một lớp có thể đo chiều cao và sải tay của mình cho Chương 2 đến Chương 7, tung đồng xu cho Chương 8, và tổ chức một cuộc thăm dò nhỏ trong trường cho Chương 9 và Chương 10. Một bảng tính làm cho các phép tính nhanh, và các số ngẫu nhiên của nó làm cho việc mô phỏng dễ dàng.

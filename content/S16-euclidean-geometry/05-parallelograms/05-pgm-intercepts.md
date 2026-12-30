@@ -30,7 +30,7 @@ We divide a segment $AB$ into three equal parts with ruler and compasses. Look a
 1. Draw any ray from $A$ that is not on the line $AB$.
 2. With the compasses, mark points $P_1$, $P_2$ and $P_3$ on the ray with $AP_1 = P_1 P_2 = P_2 P_3$.
 3. Join $P_3$ to $B$.
-4. Through $P_1$ and $P_2$, draw the lines parallel to $P_3 B$. To draw a parallel, copy the angle at $P_3$ to $P_2$ and to $P_1$, as in S12, Chapter 1. Equal corresponding angles give parallel lines by @cor:pll-corresponding-parallel.
+4. Through $P_1$ and $P_2$, draw the lines parallel to $P_3 B$. To draw a parallel, copy the angle at $P_3$ to $P_2$ and to $P_1$, as in S12, Chapter 3. Equal corresponding angles give parallel lines by @cor:pll-corresponding-parallel.
 5. The two lines meet $AB$ at $Q_1$ and $Q_2$. Then $AQ_1 = Q_1 Q_2 = Q_2 B$.
 
 Why: draw also the line through $A$ parallel to $P_3 B$. The four parallel lines cut equal pieces from the ray, so by @thm:pgm-equal-intercepts they cut equal pieces from $AB$. The same method divides a segment into any number of equal parts.

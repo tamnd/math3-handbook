@@ -13,9 +13,12 @@ Let $\mathcal{G}_0 \supseteq \mathcal{G}_1 \supseteq \mathcal{G}_2 \supseteq \cd
 $$ \mathbb{E}[X_n \mid \mathcal{G}_{n+1}] = X_{n+1} \qquad \text{for each } n \ge 0 . $$
 :::
 
+::: lean def:mconv-backward
+:::
+
 By the tower property, $X_n = \mathbb{E}[X_0 \mid \mathcal{G}_n]$ for each $n$. So a backward martingale is closed by $X_0$, and it is uniformly integrable by @prop:mconv-cexp-ui. For each $N$, the finite sequence $X_N, X_{N-1}, \ldots, X_0$ is a martingale for $\mathcal{G}_N \subseteq \cdots \subseteq \mathcal{G}_0$.
 
-::: theorem thm:mconv-backward (Backward martingale convergence)
+::: theorem thm:mconv-backward (Backward martingale convergence) {lean="none: Mathlib has no convergence theorem for backward martingales, and this library has not proved it yet"}
 Let $(X_n)$ be a backward martingale. Then $X_n \to \mathbb{E}[X_0 \mid \mathcal{G}_\infty]$ almost surely and in $L^1$.
 :::
 
@@ -43,11 +46,14 @@ For $k \le n$, the pairs $(X_k, S_n)$ and $(X_1, S_n)$ have the same law, since 
 By @thm:mconv-backward, $S_n / n \to L$ almost surely and in $L^1$. For each $k$, $L = \lim_n (X_{k+1} + \cdots + X_n)/n$, so $L$ is a tail variable of the sequence. By @prop:indep-tail-constant it is a constant $c$, and $c = \mathbb{E}[L] = \lim_n \mathbb{E}[S_n / n] = \mu$ by the convergence in $L^1$.
 :::
 
+::: lean prop:mconv-slln
+:::
+
 Each event of $\mathcal{G}_\infty$ is exchangeable (@def:indep-exchangeable), since a permutation of $X_1, \ldots, X_n$ does not change $S_n$ or the later variables. So the Hewitt-Savage law (@thm:indep-hewitt-savage) also shows that $\mathcal{G}_\infty$ is trivial, and gives $L = \mu$ in a second way.
 
 The same method proves a theorem of de Finetti [@definetti1937]. Pólya's urn is not an i.i.d. sequence, but its draws are exchangeable: by @eq:mconv-mixture, given $M_\infty = \theta$ they are independent coins with the probability $\theta$ of red. De Finetti's theorem says that each infinite exchangeable sequence of $0$s and $1$s has this form.
 
-::: proposition prop:mconv-de-finetti (De Finetti's theorem)
+::: proposition prop:mconv-de-finetti (De Finetti's theorem) {lean="none: the proof needs the conditional law of an exchangeable sequence given its limit frequency, which Mathlib does not have"}
 Let $X_1, X_2, \ldots$ be random variables with values in $\{0, 1\}$ whose joint law does not change under finite permutations of the terms. Then there is a random variable $\Theta$ with values in $[0, 1]$ such that, given $\Theta = \theta$, the $X_k$ are independent with $\mathbb{P}(X_k = 1) = \theta$.
 :::
 

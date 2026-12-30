@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-gold-opening.py in Vietnamese.
+alt:
+  a18-gold-opening: "Hai khung. Bên trái: một hình vuông gồm bốn vành, Z ở góc trên bên trái, Q ở góc trên bên phải, M 2 của Z ở góc dưới bên trái, M 2 của Q ở góc dưới bên phải. Các mũi tên đi từ Z tới Q, mang nhãn n mũ trừ 1 nhân a, và từ M 2 của Z tới M 2 của Q, mang nhãn n mũ trừ 1 nhân A. Các mũi tên thẳng đứng gửi một số a tới ma trận vô hướng a I. Bên phải: ma trận có các hàng một phần hai, một phần ba và 0, 1 bằng 6 mũ trừ 1 nhân ma trận nguyên có các hàng 3, 2 và 0, 6."

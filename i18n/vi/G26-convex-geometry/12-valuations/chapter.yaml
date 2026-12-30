@@ -1,0 +1,9 @@
+title: "Hàm định giá và định lý Hadwiger"
+budget: 32
+concepts: [valuation-on-convex-bodies, simple-valuation, groemer-extension-theorem, scissors-congruence, dehn-invariant, klain-volume-theorem, hadwiger-characterization-theorem, principal-kinematic-formula, crofton-formula, buffon-needle]
+figures: [g26-vltn-cut, g26-vltn-euler, g26-vltn-tetrahedron, g26-vltn-segment, g26-vltn-mirror, g26-vltn-lines, g26-vltn-buffon]
+sources: [hugweil2011, ludwig2023, klain1995, groemer1978, jessen1968, dehn1901, hilbert1902b, sydler1965, mcmullen1977, alesker2001, hofstaetterknoerr2025, lotz2026, sloanevaishampayan2009]
+source: content/G26-convex-geometry/12-valuations/chapter.yaml
+source_hash: "43633dfc"
+translator: agent
+reviewed_by: ""

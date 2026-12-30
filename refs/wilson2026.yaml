@@ -1,0 +1,10 @@
+key: wilson2026
+type: software
+authors: [Kevin H. Wilson]
+title: "Mathlib/Topology/Semicontinuity/Michael.lean"
+version: v4.36.0
+commit: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+year: 2026
+url: https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Topology/Semicontinuity/Michael.lean
+open: true
+note: A file of Mathlib that proves Michael's selection theorem as LowerHemicontinuous.exists_continuous_selection, for a normal paracompact space and a Frechet space, and the step HasOpenLowerSections.exists_continuous_selection.
