@@ -11,7 +11,7 @@ Let $V = \operatorname{im} \mathcal{C}(A, B)$ be the reachable space and $r = \d
 ::: theorem thm:ctrb-decomposition (Decomposition into a controllable part and the rest) {lean="none: no Lean tie is planned"}
 There is an invertible matrix $S$ such that, with blocks of the sizes $r$ and $n - r$,
 $$ S^{-1} A S = \begin{bmatrix} A_{11} & A_{12} \\ 0 & A_{22} \end{bmatrix} , \qquad S^{-1} B = \begin{bmatrix} B_1 \\ 0 \end{bmatrix} , $$ {#eq:ctrb-decomposition}
-and the pair $(A_{11}, B_1)$ is controllable. Here $r = n$ is allowed, with no second block, and $r = 0$ is allowed, with no first block; this happens exactly when $B = 0$. For each invertible $S'$ that gives the form @eq:ctrb-decomposition with a controllable first pair of some size $r'$, we have $r' = r$, the first $r$ columns of $S'$ span $V$, and the new matrix $A_{22}'$ is similar to $A_{22}$. So the [[characteristic-polynomial|characteristic polynomial]] of $A_{22}$, and hence its eigenvalues with their multiplicities, depend only on $(A, B)$.
+and the pair $(A_{11}, B_1)$ is controllable. Here $r = n$ is allowed, with no second block, and $r = 0$ is allowed, with no first block; this happens exactly when $B = 0$. Let an invertible $S'$ give the form @eq:ctrb-decomposition with a controllable first pair of some size $r'$. Then $r' = r$, the first $r$ columns of $S'$ span $V$, and the new matrix $A_{22}'$ is similar to $A_{22}$. So the [[characteristic-polynomial|characteristic polynomial]] of $A_{22}$, and hence its eigenvalues with their multiplicities, depend only on $(A, B)$.
 :::
 
 ::: proof

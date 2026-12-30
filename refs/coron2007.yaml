@@ -1,0 +1,10 @@
+key: coron2007
+type: book
+authors: [Jean-Michel Coron]
+title: Control and Nonlinearity
+publisher: American Mathematical Society
+series: Mathematical Surveys and Monographs 136
+year: 2007
+doi: 10.1090/surv/136
+open: false
+note: Controllability of nonlinear systems in finite and infinite dimension. Chapter 1, Finite-dimensional linear control systems, treats the controllability of linear systems, also with coefficients that change with time. Data checked in zbMATH; Crossref lists 2009 for the online version.
