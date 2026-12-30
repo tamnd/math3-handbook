@@ -10623,3 +10623,41 @@
     vi: topos hữu hiệu
   home: F10/11-effective-topos/06-eftp-objects
   prerequisites: [realizability-topos, kleene-first-algebra]
+# F11 Homotopy Type Theory, Chapter 10
+# F11 Homotopy Type Theory, Chapter 10
+- id: suspension-unit-map
+  term:
+    en: suspension unit map
+    vi: ánh xạ đơn vị của phép treo
+  forms:
+    en: [suspension unit maps]
+    vi: [ánh xạ đơn vị]
+  home: F11/10-freudenthal-suspension/02-freu-statement
+  prerequisites: [suspension-type, loop-space-of-type, pointed-type]
+- id: freudenthal-suspension-theorem
+  term:
+    en: Freudenthal suspension theorem
+    vi: định lý treo Freudenthal
+  forms:
+    en: [theorem of Freudenthal, suspension theorem]
+    vi: [định lý Freudenthal]
+  home: F11/10-freudenthal-suspension/02-freu-statement
+  prerequisites: [suspension-unit-map, connected-type, connected-map, wedge-connectivity-lemma]
+- id: wedge-connectivity-lemma
+  term:
+    en: wedge connectivity lemma
+    vi: bổ đề liên thông của tổng nêm
+  forms:
+    en: [wedge connectivity]
+    vi: [bổ đề liên thông tổng nêm]
+  home: F11/10-freudenthal-suspension/03-freu-wedge
+  prerequisites: [connected-type, wedge-of-types]
+- id: stable-range
+  term:
+    en: stable range
+    vi: miền ổn định
+  forms:
+    en: [stable ranges]
+    vi: [miền ổn định của các mặt cầu]
+  home: F11/10-freudenthal-suspension/08-freu-known
+  prerequisites: [freudenthal-suspension-theorem, homotopy-group-of-type, sphere-type]

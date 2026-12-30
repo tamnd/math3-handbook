@@ -8718,3 +8718,87 @@
   home: C13/01-monte-carlo-integration/07-mcin-sequential
   prerequisites: [stopping-time, confidence-interval]
   mathlib: none
+# C13 Monte Carlo Methods, Chapter 2
+- id: linear-congruential-generator
+  term:
+    en: linear congruential generator
+    vi: bộ sinh đồng dư tuyến tính
+  forms:
+    en: [linear congruential generators, LCG]
+    vi: [các bộ sinh đồng dư tuyến tính]
+  home: C13/02-generating-random-variables/02-rvgn-uniform
+  prerequisites: [pseudorandom-generator]
+  mathlib: none
+- id: f2-linear-generator
+  term:
+    en: '$\mathbb{F}_2$-linear generator'
+    vi: 'bộ sinh tuyến tính trên $\mathbb{F}_2$'
+  forms:
+    en: ['$\mathbb{F}_2$-linear generators', F2-linear generator]
+    vi: ['các bộ sinh tuyến tính trên $\mathbb{F}_2$']
+  home: C13/02-generating-random-variables/02-rvgn-uniform
+  prerequisites: [pseudorandom-generator]
+  mathlib: none
+- id: counter-based-generator
+  term:
+    en: counter-based generator
+    vi: bộ sinh dựa trên bộ đếm
+  forms:
+    en: [counter-based generators]
+    vi: [các bộ sinh dựa trên bộ đếm]
+  home: C13/02-generating-random-variables/02-rvgn-uniform
+  prerequisites: [pseudorandom-generator]
+  mathlib: none
+- id: squeeze
+  term:
+    en: squeeze
+    vi: hàm kẹp
+  forms:
+    en: [squeezes, squeeze function]
+    vi: [các hàm kẹp]
+  home: C13/02-generating-random-variables/04-rvgn-rejection
+  prerequisites: [rejection-sampler]
+  mathlib: none
+- id: ratio-of-uniforms-method
+  term:
+    en: ratio of uniforms
+    vi: phương pháp tỉ số các biến đều
+  forms:
+    en: [ratio of uniforms method, ratio-of-uniforms method]
+  home: C13/02-generating-random-variables/05-rvgn-ratio-uniforms
+  prerequisites: [rejection-sampler, density]
+  mathlib: none
+- id: composition-method
+  term:
+    en: composition method
+    vi: phương pháp hợp thành
+  home: C13/02-generating-random-variables/06-rvgn-ziggurat
+  prerequisites: [density, uniform-distribution]
+  mathlib: none
+- id: ziggurat-method
+  term:
+    en: ziggurat method
+    vi: phương pháp ziggurat
+  forms:
+    en: [ziggurat]
+  home: C13/02-generating-random-variables/06-rvgn-ziggurat
+  prerequisites: [rejection-sampler, composition-method]
+  mathlib: none
+- id: uniform-distribution-on-sphere
+  term:
+    en: uniform distribution on the sphere
+    vi: phân phối đều trên mặt cầu
+  forms:
+    en: [uniform law on the sphere]
+  home: C13/02-generating-random-variables/07-rvgn-gamma-vectors
+  prerequisites: [uniform-distribution, lebesgue-measure]
+  mathlib: none
+- id: fisher-yates-shuffle
+  term:
+    en: Fisher-Yates shuffle
+    vi: phép xáo bài Fisher-Yates
+  forms:
+    en: [Fisher-Yates shuffles]
+  home: C13/02-generating-random-variables/08-rvgn-combinatorial
+  prerequisites: [permutation, uniform-distribution]
+  mathlib: none
