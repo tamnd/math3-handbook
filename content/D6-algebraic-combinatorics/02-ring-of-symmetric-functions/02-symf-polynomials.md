@@ -54,18 +54,6 @@ and the sum is finite, since $f$ has finitely many monomials. The coefficients i
 
 In the language of Chapter 1, the rank of $\Lambda_n^d$ is the number of partitions of $d$ whose diagram has at most $n$ rows. For $d \le n$ this is the number $p(d)$ of all partitions of $d$.
 
-::: example ex:symf-discriminant-m (A discriminant in the monomial basis) {lean="none: a worked example"}
-Take $\Delta = (x_1 - x_2)^2 (x_1 - x_3)^2 (x_2 - x_3)^2$, the square of $v$. It is symmetric and homogeneous of degree $6$, so it is a combination of the $m_\lambda$ with $\lambda \vdash 6$ and $\ell(\lambda) \le 3$. The proof says how to find the coefficients: read the coefficient of $x^\lambda$ for each such $\lambda$. Expand $v$ first:
-
-$$ v = x_1^2 x_2 - x_1^2 x_3 - x_2^2 x_1 + x_2^2 x_3 + x_3^2 x_1 - x_3^2 x_2 . $$
-
-The square of $v$ has $x_1^4 x_2^2$ only from the square of the first term, so its coefficient is $1$. The monomial $x_1^3 x_2^3$ comes from $2 \cdot (x_1^2 x_2)(-x_2^2 x_1)$, with the coefficient $-2$. In the same way we find the other coefficients, and a program confirms them:
-
-$$ \Delta = m_{42} - 2 m_{411} - 2 m_{33} + 2 m_{321} - 6 m_{222} . $$
-
-The partitions $(6)$ and $(5, 1)$ do not occur. Put $x_3 = 0$: then $\Delta$ becomes $(x_1 - x_2)^2 x_1^2 x_2^2$, in which no variable has an exponent above $4$.
-:::
-
 ::: check chk:symf-polynomials
 1. Which of these lie in $\Lambda_3$: $x_1 x_2 + x_2 x_3 + x_3 x_1$, $x_1^2 x_2 + x_2^2 x_3 + x_3^2 x_1$, $(x_1 + x_2)(x_2 + x_3)(x_3 + x_1)$?
 2. How many monomials does $m_{221}(x_1, x_2, x_3, x_4)$ have?

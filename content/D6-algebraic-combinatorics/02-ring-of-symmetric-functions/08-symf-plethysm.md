@@ -65,8 +65,6 @@ $$ h_n[g] = \sum_{i=0}^{n} (-1)^{n-i} \, h_i[g^+] \, e_{n-i}[g^-] . $$
 By part 2, $h_i[g^+]$ and $e_j[g^-]$ are substitutions of monomials into series with integer coefficients. So their coefficients are integers, and $h_n[g] \in \Lambda$.
 :::
 
-The sign in Step 4 is the reason for part 4. A list of monomials has no negative entries, so we can substitute only the positive part of $g$. The negative part enters through $e_j$ instead of $h_j$.
-
 ::: example ex:symf-h2h2 (Ten monomials, two at a time) {lean="none: a worked example"}
 By part 2, $h_2[h_2]$ is the sum of all products $y_a y_b$ with $a \le b$ of two monomials of $h_2$. By @prop:symf-truncation it is enough to work in four variables. The coefficient of $m_\mu$ is the number of ways to write $x^\mu$ as such a product. The monomial $x_1^4$ is $x_1^2 \cdot x_1^2$, and $x_1^3 x_2$ is $x_1^2 \cdot x_1 x_2$. Next $x_1^2 x_2^2$ is $x_1^2 \cdot x_2^2$ or $x_1 x_2 \cdot x_1 x_2$, and $x_1^2 x_2 x_3$ is $x_1^2 \cdot x_2 x_3$ or $x_1 x_2 \cdot x_1 x_3$. Last, @fig:symf-plethysm shows the three ways for $x_1 x_2 x_3 x_4$. So
 
