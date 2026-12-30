@@ -1378,9 +1378,9 @@ volumes:
     shelf: G
     level: graduate
     budget: 400
-    prerequisites: [G8]
+    prerequisites: [G8, G9]
     msc: ["55R", "57R", "19L"]
-    status: planned
+    status: writing
   - code: G12
     title: Lie Groups
     slug: lie-groups
@@ -1532,7 +1532,7 @@ volumes:
     shelf: G
     level: graduate
     budget: 400
-    prerequisites: [G9, G10, G11]
+    prerequisites: [G10, G11]
     msc: ["57R", "19J"]
     status: planned
   - code: G29

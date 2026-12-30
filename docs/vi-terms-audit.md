@@ -8879,3 +8879,75 @@ Terms that the plan homes, by chapter:
 | 11 | Hall-Littlewood polynomial; Kostka-Foulkes polynomial; charge | đa thức Hall-Littlewood; đa thức Kostka-Foulkes; điện tích của từ |
 | 11 | type of a finite abelian p-group; Hall polynomial; Hall algebra | kiểu của p-nhóm abel hữu hạn; đa thức Hall; đại số Hall |
 | 12 | lattice word; Littlewood-Richardson tableau; Littlewood-Richardson rule | từ dàn; bảng Littlewood-Richardson; quy tắc Littlewood-Richardson |
+
+### 5.73 Characteristic classes (G11)
+
+These words were decided from the plan `docs/plan/110_g11.md` before the first chapter, and compared with the registry and with the words of G4, G5, G8, G9, G12, G14, F10 and F11 in this file. Words of those volumes stay: phân thớ vectơ, phân thớ đường, hàm chuyển, đồng cấu phân thớ, lát cắt, phân thớ tầm thường, khả song, tổng Whitney, phân thớ kéo lùi, phân thớ pháp, phân thớ tiếp xúc, phân thớ tự nhiên (tautological), hàm dán (clutching), đa tạp Grassmann, đa tạp cờ, đa tạp Stiefel, phân thớ chính, lớp cơ bản, tích cup, tích cap, dạng giao, bất biến Hopf, công thức Künneth, định lý hệ số phổ dụng, liên thông, độ cong, liên thông phẳng, đồng nhất thức Bianchi, dạng Thom, không gian Thom, phép dựng Pontryagin-Thom, cobordism, cobordant, nhóm cobordism, vành cobordism, ký số, số Euler của phân thớ vectơ, tính hoành, lân cận ống, phép dìm, phép nhúng, mặt cầu đồng luân, cấu trúc hầu phức, nhóm spin.
+
+These words have no firm Vietnamese source or are doubtful, and they wait for a native reader (#2560): phân thớ ảo (virtual bundle), phân thớ hiệu (difference bundle), dạng transgression (transgression form), dãy nhân tính (multiplicative sequence), ký hiệu của toán tử (symbol of an operator), thớ hóa (fibration), giống (genus with values in a ring).
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Characteristic Classes (title of G11) | Các lớp đặc trưng |
+| characteristic class; characteristic number; character | lớp đặc trưng; số đặc trưng; đặc trưng. Đặc số is the characteristic of a field |
+| Euler characteristic | đặc trưng Euler |
+| base space; total space; fibre | không gian đáy; không gian toàn phần; thớ. A good base of Section 1.9 is đáy tốt, defined at its first use |
+| fibre bundle; fibration; Serre fibration | phân thớ; thớ hóa; thớ hóa Serre. A bundle is never called thớ hóa |
+| rank of a bundle; line bundle; complex line bundle | hạng; phân thớ đường, as in G4; phân thớ đường phức. G12 has once phân thớ đường thẳng for the same notion |
+| subbundle; complement of a subbundle | phân thớ con; phân thớ bù |
+| stable; stably trivial; stable range | ổn định; tầm thường ổn định; miền ổn định, as in F11 |
+| section without zeros; zero of a section; zero section | lát cắt không triệt tiêu; không điểm của lát cắt; lát cắt không |
+| to split off a line; a bundle splits | tách ra một phân thớ đường; phân thớ tách được |
+| splitting map | ánh xạ chẻ, from nguyên lý chẻ in G14 |
+| Chern root | nghiệm Chern. Nghiệm is also a root of a Lie group in G12 and a solution of an equation, and the text writes the full name where two of them occur |
+| orientation; oriented; orientable | định hướng; có định hướng; định hướng được |
+| real form of a complex bundle; conjugate bundle; complexification | phân thớ thực nền của phân thớ phức; phân thớ liên hợp; phức hóa. Dạng thực alone is the real form of a Lie group in G12 |
+| connection; connected; (N − 1)-connected | liên thông; không gian liên thông; (N − 1)-liên thông. The text writes một liên thông trên E for a connection |
+| curvature form; curvature matrix; flat bundle | dạng độ cong; ma trận độ cong; phân thớ phẳng |
+| closed form; closed manifold; closed subset | dạng đóng; đa tạp đóng; tập đóng |
+| cobordism; to bound (a manifold bounds) | cobordism; là biên của một đa tạp compact |
+| signature; symbol; sign | ký số; ký hiệu; dấu. Chữ ký is not used for the signature |
+| genus of a surface; genus (a ring homomorphism) | giống của mặt; giống, with giống nhân tính at the first use |
+| index of an operator; index of a zero; index of a subgroup | chỉ số của toán tử; chỉ số của không điểm; chỉ số của nhóm con |
+| kernel; cokernel | hạt nhân; đối hạt nhân |
+| elliptic operator; elliptic curve | toán tử eliptic; đường cong eliptic |
+| K-theory; K-group; reduced K-group | K-lý thuyết, as in A17; K-nhóm; K-nhóm rút gọn |
+| suspension; wedge sum; smash product; cone | phép treo; tổng nêm; tích smash; nón. The first use of tích smash has the English word in brackets |
+| weak equivalence; homotopy equivalence | tương đương đồng luân yếu; tương đương đồng luân |
+| homotopy group; loop space; path space | nhóm đồng luân; không gian vòng; không gian đường |
+| rational homology; torsion group; up to torsion | đồng điều hữu tỉ; nhóm xoắn; sai khác phần xoắn |
+| Eilenberg-MacLane space; Steenrod square | không gian Eilenberg-MacLane; bình phương Steenrod |
+| obstruction; obstruction cocycle | vật cản, as in G4 and G9; đối chu trình vật cản |
+| hypersurface; complete intersection | siêu mặt; giao đầy đủ |
+| cubic surface; quartic surface; quintic threefold | mặt bậc ba; mặt bậc bốn; đa tạp bậc năm ba chiều phức |
+| spin manifold; spin structure; Dirac operator | đa tạp spin; cấu trúc spin; toán tử Dirac |
+| heat equation; field theory | phương trình nhiệt; lý thuyết trường |
+| transgression form | dạng transgression, as cobordism in G9. Siêu việt is transcendental |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Whitney, Stiefel, Chern, Pontryagin, Euler, Thom, Gysin, Leray, Hirsch, Schubert, Weil, Gauss, Bonnet, Hurewicz, Bott, Adams, Hopf, Hirzebruch, Todd, Rohlin, Novikov, Furuta, Atiyah, Singer, Milnor, Dold, Wall, Freed, Hopkins | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | classifying space; universal vector bundle | không gian phân loại; phân thớ vectơ phổ dụng |
+| 1 | classifying map of a bundle; Schubert symbol | ánh xạ phân loại của phân thớ; ký hiệu Schubert |
+| 2 | characteristic class; Stiefel-Whitney class; Stiefel-Whitney number | lớp đặc trưng; lớp Stiefel-Whitney; số Stiefel-Whitney |
+| 2 | Leray-Hirsch theorem; splitting principle | định lý Leray-Hirsch; nguyên lý chẻ |
+| 3 | oriented vector bundle; Thom class; Thom isomorphism | phân thớ vectơ có định hướng; lớp Thom; đẳng cấu Thom |
+| 3 | Euler class; Gysin sequence | lớp Euler; dãy Gysin |
+| 4 | Chern class; Chern root; Chern number | lớp Chern; nghiệm Chern; số Chern |
+| 5 | Pontryagin class; Pontryagin number | lớp Pontryagin; số Pontryagin |
+| 6 | invariant polynomial; Chern-Weil homomorphism; Chern form | đa thức bất biến; đồng cấu Chern-Weil; dạng Chern |
+| 6 | Pfaffian; Gauss-Bonnet-Chern theorem; transgression form | Pfaffian; định lý Gauss-Bonnet-Chern; dạng transgression |
+| 7 | rational Hurewicz theorem; Thom's theorem on the oriented cobordism ring | định lý Hurewicz hữu tỉ; định lý Thom về vành cobordism có định hướng |
+| 8 | topological K-theory; virtual bundle; stably equivalent bundles | K-lý thuyết tôpô; phân thớ ảo; các phân thớ tương đương ổn định |
+| 8 | Chern character; difference bundle | đặc trưng Chern; phân thớ hiệu |
+| 9 | Bott periodicity; Bott class | tính tuần hoàn Bott; lớp Bott |
+| 9 | Adams operation; Hopf invariant one theorem | phép toán Adams; định lý bất biến Hopf bằng một |
+| 10 | multiplicative sequence; genus of manifolds | dãy nhân tính; giống của đa tạp |
+| 10 | L-genus; Â-genus; Todd class; Hirzebruch signature theorem | L-giống; Â-giống; lớp Todd; định lý ký số Hirzebruch |
+| 11 | topological index; analytic index of an elliptic operator | chỉ số tôpô; chỉ số giải tích của toán tử eliptic |
+| 11 | Atiyah-Singer index theorem | định lý chỉ số Atiyah-Singer |

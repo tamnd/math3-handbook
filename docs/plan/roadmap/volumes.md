@@ -168,7 +168,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G8](G-geometry.md#g8-riemannian-geometry) | Riemannian Geometry | G3, G4, G5 | 450 |
 | [G9](G-geometry.md#g9-differential-topology) | Differential Topology | G4, G5 | 507 |
 | [G10](G-geometry.md#g10-homotopy-theory) | Homotopy Theory | G5, A10 | 450 |
-| [G11](G-geometry.md#g11-characteristic-classes) | Characteristic Classes | G8 | 400 |
+| [G11](G-geometry.md#g11-characteristic-classes) | Characteristic Classes | G8, G9 | 400 |
 | [G12](G-geometry.md#g12-lie-groups) | Lie Groups | G4, G5, A9, N7 | 450 |
 | [G13](G-geometry.md#g13-schemes) | Schemes | G7, F6 | 502 |
 | [G14](G-geometry.md#g14-cohomology-of-schemes) | Cohomology of Schemes | G13, A10 | 513 |
@@ -180,7 +180,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G25](G-geometry.md#g25-incidence-geometry-and-buildings) | Incidence Geometry and Buildings | G2, A7 | 400 |
 | [G26](G-geometry.md#g26-convex-geometry) | Convex Geometry | N6 | 450 |
 | [G27](G-geometry.md#g27-dimension-and-continua) | Dimension and Continua | G5 | 350 |
-| [G28](G-geometry.md#g28-surgery-theory) | Surgery Theory | G9, G10, G11 | 400 |
+| [G28](G-geometry.md#g28-surgery-theory) | Surgery Theory | G10, G11 | 400 |
 | [G29](G-geometry.md#g29-singularities) | Singularities | G7, G9, N15 | 400 |
 | [T3](T-number-theory.md#t3-analytic-number-theory) | Analytic Number Theory | T1, N5 | 450 |
 | [T5](T-number-theory.md#t5-local-fields) | Local Fields | T2, G1 | 510 |
