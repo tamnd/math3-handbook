@@ -125,7 +125,7 @@ Take $x' = x(1 - x + a y)$ and $y' = y(1 - y + b x)$ with $a, b > 0$.
 :::
 
 ::: exercise exr:lvco-waiting-times {level=3}
-Here is a simple model of the visits of @sec:lvco-may-leonard, with $\beta < 1 < \alpha$ and $\lambda = (\alpha - 1)/(1 - \beta)$. In visit $k$ the arriving species starts at $\ln x = -L_k$ and grows at the rate $1 - \beta$, until $\ln x = 0$. Meanwhile the species that the solution left starts at $\ln x = -c$ with $c > 0$ fixed, and falls at the rate $\alpha - 1$. The trips between the saddles take no time.
+Here is a simple model of the visits of @sec:lvco-may-leonard, with $\beta < 1 < \alpha$ and $\lambda = (\alpha - 1)/(1 - \beta)$. In visit $k$ the solution is near some $\mathbf{e}_i$. The arriving species, with the index $i + 1$, starts at $\ln x = -L_k$ and grows at the rate $1 - \beta$, until $\ln x = 0$. This ends the visit, and the next one is near $\mathbf{e}_{i + 1}$. Meanwhile the species that the solution left, with the index $i + 2$, starts at $\ln x = -c$ with $c > 0$ fixed, and falls at the rate $\alpha - 1$. It is the arriving species of visit $k + 1$. The trips between the saddles take no time.
 
 1. Show that the visit lasts $T_k = L_k/(1 - \beta)$, and that $L_{k + 1} = c + \lambda L_k$.
 2. Let $\lambda > 1$. Show that $T_{k + 1}/T_k \to \lambda$, and that $\lambda > 1$ exactly when $\alpha + \beta > 2$.

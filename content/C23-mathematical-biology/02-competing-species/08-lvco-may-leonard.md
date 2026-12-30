@@ -121,7 +121,7 @@ Two solutions from $(0.3, 0.2, 0.1)$, drawn in the triangle of the points $\math
 
 ## Longer and longer waits
 
-For $\alpha = 1.4$ and $\beta = 0.8$, a solution near $\Gamma$ stays a long time near each saddle and then moves fast to the next one. @fig:lvco-times shows the logarithms of the three sizes up to $t = 400$. Call a visit to $\mathbf{e}_i$ a time interval during which $x_i > 1/2$. From $(0.3, 0.2, 0.1)$ with the step $h = 0.001$, the program `Visits` finds seven visits up to $t = 400$, in the order $\mathbf{e}_2, \mathbf{e}_3, \mathbf{e}_1, \mathbf{e}_2$ and so on. A run in the variables $u_i = \ln x_i$, which keeps the tiny sizes accurate, gives the same seven lengths and two more.
+For $\alpha = 1.4$ and $\beta = 0.8$, a solution near $\Gamma$ stays a long time near each saddle and then moves fast to the next one. @fig:lvco-times shows the logarithms of the three sizes up to $t = 400$. Call a visit to $\mathbf{e}_i$ a time interval during which $x_i > 1/2$. From $(0.3, 0.2, 0.1)$ with the step $h = 0.001$, the program `Visits` finds seven visits up to $t = 400$, in the order $\mathbf{e}_2, \mathbf{e}_3, \mathbf{e}_1, \mathbf{e}_2$ and so on. A run in the variables $u_i = \ln x_i$, which keeps the tiny sizes accurate, with the same step up to $t = 1230$, gives the same seven lengths and two more.
 
 | visit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -134,7 +134,7 @@ The second row gives the smallest of $\ln x_1, \ln x_2, \ln x_3$ at the end of e
 The logarithms $\ln x_1, \ln x_2, \ln x_3$ for $\alpha = 1.4$ and $\beta = 0.8$ from $(0.3, 0.2, 0.1)$, against $t$. Each species in turn stays near $0$, while the others fall to deeper and deeper minima, and the waits about double.
 :::
 
-For a real population a size of $e^{-58}$ means extinction: the model leaves out that numbers are whole. @prop:lvco-averages does not apply, since the solution has no positive lower bound, and @exr:lvco-cyclic-averages shows, in a simple model of the visits, why its time averages do not converge.
+For a real population a size of $e^{-58}$ means extinction: the model leaves out that numbers are whole. @prop:lvco-averages does not apply, since the solution has no positive lower bound, and @exr:lvco-cyclic-averages suggests, by a simple model of the visits, that its time averages do not converge. We do not prove this for the system itself.
 
 ::: pitfall pit:lvco-diagonal (A start on the diagonal)
 Part 3 of @thm:lvco-may-leonard needs the start off the diagonal. Take $\alpha = 1.4$ and $\beta = 0.8$ and the start $(0.2, 0.2, 0.2)$. The solution stays on the diagonal and tends to $\mathbf{x}^* = (0.3125, 0.3125, 0.3125)$, so $P \to 0.3125^3 = 0.0305$, not $0$. Here $\alpha + \beta > 2$ and the start is positive, so only that hypothesis fails. By part 3, no start off the diagonal tends to $\mathbf{x}^*$.

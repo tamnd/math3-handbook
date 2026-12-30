@@ -30,7 +30,7 @@ $$ \sum_{i \in I_+} c_i \ln x_i(t) = L(t) - \sum_{i \in I_-} c_i \ln x_i(t) \le 
 Each term on the left is at most $c_i \ln M$. So the smallest of the $x_i(t)$ with $i \in I_+$ tends to $0$.
 :::
 
-If $k < n$, the column space of $B$ has dimension at most $k < n$, so it is a proper subspace of $\mathbb{R}^n$. Then the theorem applies to every $\mathbf{m}$ outside this subspace, and a subspace of lower dimension has volume $0$. So with fewer resources than species, a bounded community of this form loses a species for almost every choice of the death rates. This is the principle of **competitive exclusion** in the form of a theorem. The theorem does not say which species goes, and it does not say that one species tends to $0$ for all time: only the smallest of a group does.
+If $k < n$, the column space of $B$ has dimension at most $k < n$, so it is a proper subspace of $\mathbb{R}^n$. Then the theorem applies to every $\mathbf{m}$ outside this subspace, and a subspace of lower dimension has volume $0$. So with fewer resources than species, a bounded community of this form loses a species for almost every choice of the death rates. This is the principle of **competitive exclusion** in the form of a theorem. The theorem does not say which species goes, and it does not say that one fixed species tends to $0$. Only the smallest of the sizes $x_i$ with $c_i > 0$ does.
 
 ::: example ex:lvco-three-on-two (Three species on two resources)
 Let species 1 eat only resource 1, species 2 only resource 2, and species 3 both, with
@@ -69,7 +69,7 @@ The level $m_i / b_i$ is the resource level at which species $i$ neither grows n
 ::: example ex:lvco-chemostat (A chemostat with two species)
 A chemostat is a vessel into which fresh medium flows at the rate $q$, and from which the mixture flows out at the same rate. Take the supply level $1$ of the resource, and two species with the uptake rates $b_1 = 5$ and $b_2 = 2$. In units in which one unit of resource makes one unit of a species, and with $q = 1$,
 $$ R' = q(1 - R) - R(b_1 x_1 + b_2 x_2) , \qquad x_i' = x_i (b_i R - q) . $$
-These numbers are invented. Each species dies at the rate $m_i = q = 1$, since it flows out. The break-even levels are $1/5 = 0.2$ and $1/2 = 0.5$. The sum $\Sigma = R + x_1 + x_2$ has $\Sigma' = q(1 - \Sigma)$, so $\Sigma(t) = 1 + (\Sigma(0) - 1) e^{-qt}$ is bounded, and so is $x_1$. By @thm:lvco-one-resource species 2 dies out at the rate $b_2 (0.5 - 0.2) = 0.6$. From $(R, x_1, x_2) = (1, 0.01, 0.01)$ the program gives these values.
+These numbers are invented. Each species dies at the rate $m_i = q = 1$, since it flows out. The break-even levels are $1/5 = 0.2$ and $1/2 = 0.5$. The sum $\Sigma = R + x_1 + x_2$ has $\Sigma' = q(1 - \Sigma)$, so $\Sigma(t) = 1 + (\Sigma(0) - 1) e^{-qt}$ is bounded. The sizes $x_i$ stay positive, and $R$ stays $\ge 0$, since $R' = q > 0$ where $R = 0$. So $x_1 \le \Sigma$ is bounded too. By @thm:lvco-one-resource species 2 dies out at the rate $b_2 (0.5 - 0.2) = 0.6$. From $(R, x_1, x_2) = (1, 0.01, 0.01)$ the program gives these values.
 
 | $t$ | $R$ | $x_1$ | $x_2$ |
 | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ func Chemostat(q, b1, b2 float64) Field {
 :::
 
 ::: pitfall pit:lvco-saturation (A growth law that saturates)
-The theorems of this section need a growth rate that is linear in the resources. Hsu, Hubbell and Waltman study two predators on one prey that grows logistically, where each predator eats with a rate that saturates as the prey grows. The abstract of their paper reports: "Coexistence for the predators also appears possible for a wide range of parameters" [@hsuhubbellwaltman1978]. So with a saturating rate we cannot expect the conclusion of @thm:lvco-one-resource. Its proof breaks at its first line, since $x_i'/x_i$ is no longer $b_i R - m_i$.
+The theorems of this section need a growth rate that is linear in the resources. Hsu, Hubbell and Waltman study two predators on one prey that grows logistically, where each predator eats with a rate that saturates as the prey grows. The abstract of their paper reports: "Coexistence for the predators also appears possible for a wide range of parameters" [@hsuhubbellwaltman1978]. So with a saturating rate we cannot expect the conclusion of @thm:lvco-one-resource. Its proof breaks at the first displayed identity, since $x_i'/x_i$ is no longer $b_i R - m_i$.
 :::
 
 ::: check chk:lvco-exclusion

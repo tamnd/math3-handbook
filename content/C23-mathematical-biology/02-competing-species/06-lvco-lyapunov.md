@@ -11,7 +11,7 @@ $$ V(\mathbf{x}) = \sum_{i=1}^{n} w_i \Big( x_i - x_i^* - x_i^* \ln \frac{x_i}{x
 The function $s \mapsto s - a - a \ln(s/a)$ on $(0, \infty)$ has the derivative $1 - a/s$, so it is convex with its minimum $0$ at $s = a$. It tends to $\infty$ as $s \to 0$ and as $s \to \infty$. So $V \ge 0$ on $\mathbb{R}^n_{>0}$, with $V(\mathbf{x}) = 0$ only at $\mathbf{x}^*$, and for each $k > 0$ the set $\{ \mathbf{x} \in \mathbb{R}^n_{>0} : V(\mathbf{x}) \le k \}$ is bounded and keeps a positive distance from the faces. It is closed in $\mathbb{R}^n$, so it is a compact subset of $\mathbb{R}^n_{>0}$.
 
 Along a solution, $\mathbf{r} = -A\mathbf{x}^*$ gives $(\mathbf{r} + A\mathbf{x})_i = (A(\mathbf{x} - \mathbf{x}^*))_i$, and
-$$ \dot V = \sum_i w_i \Big( 1 - \frac{x_i^*}{x_i} \Big) x_i' = \sum_i w_i (x_i - x_i^*) \big( A (\mathbf{x} - \mathbf{x}^*) \big)_i = \tfrac12 (\mathbf{x} - \mathbf{x}^*)^{\mathsf T} (DA + A^{\mathsf T} D) (\mathbf{x} - \mathbf{x}^*) . $$ {#eq:lvco-vdot}
+$$ \begin{aligned} \dot V &= \sum_i w_i \Big( 1 - \frac{x_i^*}{x_i} \Big) x_i' = \sum_i w_i (x_i - x_i^*) \big( A (\mathbf{x} - \mathbf{x}^*) \big)_i \\ &= \tfrac12 (\mathbf{x} - \mathbf{x}^*)^{\mathsf T} (DA + A^{\mathsf T} D) (\mathbf{x} - \mathbf{x}^*) . \end{aligned} $$ {#eq:lvco-vdot}
 The last step uses $\mathbf{u}^{\mathsf T} D A \mathbf{u} = \mathbf{u}^{\mathsf T} A^{\mathsf T} D \mathbf{u}$, since a number is its own transpose.
 
 ::: theorem thm:lvco-global-stability (Global stability with weights) {lean="none: Mathlib has the logarithm and quadratic forms, but no Lyapunov theory for differential equations"}

@@ -17,7 +17,9 @@ $$ x' = r_1 x \Big( 1 - \frac{x + \alpha_{12} y}{K_1} \Big) , \qquad y' = r_2 y 
 Here $r_1, r_2 > 0$ are the growth rates of small populations, and $K_1, K_2 > 0$ are the carrying capacities of each species by itself. The numbers $\alpha_{12}, \alpha_{21} > 0$ convert one individual of the other species into the number of individuals of the own species that have the same effect. This is the Lotka-Volterra competition model.
 
 Measure each species in units of its own carrying capacity, and the time in units of $1/r_1$. Put $u = x/K_1$, $v = y/K_2$ and $s = r_1 t$. Then @eq:lvco-raw becomes
-$$ \frac{du}{ds} = u (1 - u - a v) , \qquad \frac{dv}{ds} = \rho v (1 - v - b u) , \qquad a = \alpha_{12} \frac{K_2}{K_1} , \ b = \alpha_{21} \frac{K_1}{K_2} , \ \rho = \frac{r_2}{r_1} . $$ {#eq:lvco-scaling}
+$$ \frac{du}{ds} = u (1 - u - a v) , \qquad \frac{dv}{ds} = \rho v (1 - v - b u) , $$ {#eq:lvco-scaling}
+with the numbers
+$$ a = \alpha_{12} \frac{K_2}{K_1} , \qquad b = \alpha_{21} \frac{K_1}{K_2} , \qquad \rho = \frac{r_2}{r_1} . $$
 The six numbers of @eq:lvco-raw reduce to three. The number $a$ is the effect of the second species at its own capacity on the first species, as a fraction of the capacity of the first. For example, $\alpha_{12} = 0.5$, $K_1 = 100$ and $K_2 = 300$ give $a = 1.5$: a full population of the second species uses more food than the first species needs at its own capacity.
 
 ## What the two numbers decide
