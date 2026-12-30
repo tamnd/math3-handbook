@@ -1,0 +1,12 @@
+key: gordonmeyerreisner1988
+type: article
+authors: [Yehoram Gordon, Mathieu Meyer, Shlomo Reisner]
+title: "Zonoids with minimal volume-product, a new proof"
+journal: Proceedings of the American Mathematical Society
+volume: 104
+number: 1
+year: 1988
+pages: 273-276
+doi: 10.1090/s0002-9939-1988-0958082-9
+open: true
+note: A short proof of the lower bound 4^n/n! for the volume product of zonoids, by induction on the dimension.

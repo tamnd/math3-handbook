@@ -73,7 +73,7 @@ Under the modular law the count grows. R. Dedekind described in 1900 the largest
 
 With no law beyond those of @prop:dml-laws, there is no bound: three elements of a lattice can generate an infinite sublattice. P. M. Whitman proved in 1941 that the free lattice on three generators has a sublattice that is free on infinitely many generators [@czedligyenizsekunos2019]. So it is infinite. Two generators give at most four elements, $x$, $y$, $x \wedge y$ and $x \vee y$, in each lattice (@exr:dml-two-chains looks at two chains instead of two elements).
 
-The lattices of this chapter also arise from algebra. The congruences of an algebraic structure form a lattice, and the volume A14 on lattices and universal algebra studies these lattices. It is an old question whether each finite lattice is the congruence lattice of a finite algebra. A preprint of OpenAI of September 24, 2026, claims that the answer is no [@openai2026flrp]. The preprint is not refereed, and nothing in this volume uses it.
+The lattices of this chapter also arise from algebra. The congruences of an algebraic structure form a lattice, and the volume A14 on lattices and universal algebra studies these lattices. It is an old question whether each finite lattice is the congruence lattice of a finite algebra. A preprint of OpenAI of September 24, 2026, claims that the answer is no [@openai2026flrp]. On December 29, 2026, the preprint was not refereed, and we found no refereed paper that settles the question. No proof in this volume uses the claim or its negation.
 
 ## What comes next
 
