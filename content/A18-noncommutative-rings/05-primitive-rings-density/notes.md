@@ -4,11 +4,11 @@ title: Notes
 
 ## History
 
-N. Jacobson published three papers in 1945 that this chapter uses. In "The radical and semi-simplicity for arbitrary rings" he defined the radical of a ring without chain conditions and studied semiprimitive rings, which he called semi-simple [@jacobson1945]. The density theorem appears in his paper "Structure theory of simple rings without finiteness assumptions" [@jacobson1945b]. In "Structure theory for algebraic algebras of bounded degree" he proved that a ring in which every $x$ satisfies $x^{n(x)} = x$ is commutative [@jacobson1945c]. Some authors call the density theorem the Chevalley-Jacobson density theorem; L. Rowen used this name for his short proof of the theorem in 1978 [@rowen1978].
+N. Jacobson published three papers in 1945 that this chapter uses. In "The radical and semi-simplicity for arbitrary rings" he defined the radical of a ring without chain conditions and studied semiprimitive rings [@jacobson1945]. The density theorem appears in his paper "Structure theory of simple rings without finiteness assumptions" [@jacobson1945b]. In "Structure theory for algebraic algebras of bounded degree" he proved that a ring in which every $x$ satisfies $x^{n(x)} = x$ is commutative [@jacobson1945c]. Some authors call the density theorem the Chevalley-Jacobson density theorem; L. Rowen used this name for his short proof of the theorem in 1978 [@rowen1978].
 
 S. A. Amitsur proved in 1956 that the radical of an algebra over a large field is nil [@amitsur1956]. G. M. Bergman published his example of a ring that is primitive on one side only in 1964 [@bergman1964]. A list of corrections to his paper appeared in the same volume.
 
-The ring of @exr:prmt-cube satisfies $x^3 = x$, and the proof there is a chain of equations. The plan of Volume A14 has a place for such proofs in its Section 7.7, on equational logic, with an exercise that derives commutativity from $x^3 = x$.
+The ring of @exr:prmt-cube satisfies $x^3 = x$, and the proof there is a chain of equations. Volume A14 treats such proofs in Section 7.7 on equational logic, and an exercise of its Chapter 7 derives commutativity from $x^3 = x$ and the ring identities by these rules.
 
 ## Where it goes
 

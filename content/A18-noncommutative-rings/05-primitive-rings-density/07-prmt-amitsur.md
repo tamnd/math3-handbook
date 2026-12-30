@@ -31,13 +31,13 @@ is a unit by condition 4 of @thm:jrad-characterizations. So $a^s = 0$. Every ele
 @fig:prmt-resolvents draws the elements $u_\lambda$ for an element with $a^3 = 0$.
 
 ::: example ex:prmt-resolvents (A relation among resolvents)
-Let $a$ be an element of an algebra over $\mathbb{Q}$ with $a^3 = 0$ and $a^2 \neq 0$. Then $u_\lambda = 1 + \lambda a + \lambda^2 a^2$, since $(1 - \lambda a)(1 + \lambda a + \lambda^2 a^2) = 1 - \lambda^3 a^3 = 1$. Four of them are dependent, as they lie in the span of $1, a, a^2$:
+Let $a^3 = 0$ and $a^2 \neq 0$. Then $u_\lambda = 1 + \lambda a + \lambda^2 a^2$, since $(1 - \lambda a)(1 + \lambda a + \lambda^2 a^2) = 1 - \lambda^3 a^3 = 1$. Four of them are dependent, as they lie in the span of $1, a, a^2$:
 $$ u_{-1} - 3 u_0 + 3 u_1 - u_2 = 0 , $$
 since $1 - 3 + 3 - 1 = 0$, $-1 + 0 + 3 - 2 = 0$ and $1 + 0 + 3 - 4 = 0$. Here $\lambda_2 = 0$ occurs. The polynomial @eq:prmt-resolvent-poly for $\lambda = (-1, 0, 1, 2)$ and $c = (1, -3, 3, -1)$ is $p(t) = -6t^3$, by hand and by our program, and $p(a) = -6a^3 = 0$.
 :::
 
 ::: figure fig:prmt-resolvents {fig=a18-prmt-resolvents width=0.8}
-For $k = \mathbb{Q}$ and $a^3 = 0$, the element $u_\lambda = 1 + \lambda a + \lambda^2 a^2$ has the coordinates $(\lambda, \lambda^2)$ in the plane spanned by $a$ and $a^2$ through $1$. The figure draws the axis of $a^2$ at half scale. The points $u_{-1}, u_0, u_1, u_2$ lie on a parabola, and the weights $1, -3, 3, -1$ give the relation of @ex:prmt-resolvents.
+For $a^3 = 0$, the element $u_\lambda = 1 + \lambda a + \lambda^2 a^2$ has the coordinates $(\lambda, \lambda^2)$ in the plane spanned by $a$ and $a^2$ through $1$. The figure draws the axis of $a^2$ at half scale. The points $u_{-1}, u_0, u_1, u_2$ lie on a parabola, and the weights $1, -3, 3, -1$ give the relation of @ex:prmt-resolvents.
 :::
 
 The bound $\dim_k R < \lvert k \rvert$ cannot be weakened to $\dim_k R \leq \lvert k \rvert$. Let $R$ be the ring of fractions $f/g$ of polynomials in $\mathbb{Q}[t]$ with $g(0) \neq 0$. For $r = f/g \in R$ the element $1 - rt$ has the value $1$ at $0$, so its inverse lies in $R$. By @thm:jrad-characterizations, $t \in J(R)$, and $t$ is not nilpotent. The set $R$ is countable, and $R$ contains $\mathbb{Q}[t]$, so $\dim_{\mathbb{Q}} R$ is countable and infinite, equal to $\lvert \mathbb{Q} \rvert$.

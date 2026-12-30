@@ -49,18 +49,13 @@ def check_labels(c, size):
 
 
 # An element of End_k(V) as a matrix with columns T e_1, T e_2, ... . The nested corners are the upper left m x m
-# blocks for m = 1, ..., 4. T lies in R_{W_m} for m = 1, ..., 4, so column j <= 4 is zero below row j.
-# Check that each corner contains the one before it, and that the zero cells are those that the four conditions give.
+# blocks for m = 1, ..., 4. Check that each corner contains the one before it.
 N = 6        # rows and columns drawn
 S = 0.45     # side of a cell
 CORNERS = [(m * S, -m * S) for m in range(1, 5)]
 assert all(a[0] < b[0] and a[1] > b[1] for a, b in zip(CORNERS, CORNERS[1:]))
 
-ZERO = {(i, j) for m in range(1, 5) for i in range(m, N) for j in range(m)}
-assert ZERO == {(i, j) for i in range(N) for j in range(4) if i > j}
-
-ALT = ("A six by six grid of cells, with dots to the right and below to show that it goes on. In the first four "
-       "columns the cells below the diagonal hold a zero, and all other cells are shaded. Four nested "
+ALT = ("A six by six grid of shaded cells, with dots to the right and below to show that it goes on. Four nested "
        "squares outline the upper left corners of sizes 1, 2, 3 and 4. A dashed line runs from the lower right "
        "point of each square to the right edge of the grid, where it is labelled m equals 1, 2, 3 or 4.")
 
@@ -73,9 +68,6 @@ def draw(c):
     for i in range(N):
         for j in range(N):
             x, y = j * S, -i * S
-            if (i, j) in ZERO:
-                c.label((x + S / 2, y - S / 2), "0", pos="center", gap=0, size="footnotesize")
-                continue
             c.polygon([(x + e, y - e), (x + S - e, y - e), (x + S - e, y - S + e), (x + e, y - S + e)],
                       fill=tz.tint("muted", 0.8), color=None)
     for m, (cx, cy) in enumerate(CORNERS, start=1):

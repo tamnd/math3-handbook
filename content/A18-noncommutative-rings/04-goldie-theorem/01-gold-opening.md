@@ -9,7 +9,7 @@ The ring $M_2(\mathbb{Z})$ is not Artinian, but it lies in the simple Artinian r
 As in the whole volume, a ring has an identity $1$, a ring homomorphism keeps it, and "module" means left module. A left ideal of $R$ is a submodule of $R$ as a left module over itself: an additive subgroup $L$ with $RL \subseteq L$. A right ideal is an additive subgroup $L$ with $LR \subseteq L$, and an ideal is a two-sided ideal. A property with a side has the side in its name. So "$R$ is left Goldie" is a property of $R$ as a left module over itself.
 
 For a subset $X$ of a ring $R$ we write
-$$ \begin{aligned} \ell(X) &= \{ r \in R : rx = 0 \text{ for all } x \in X \} , \\ r(X) &= \{ r \in R : xr = 0 \text{ for all } x \in X \} , \end{aligned} $$ {#eq:gold-annihilators}
+$$ \ell(X) = \{ r \in R : rx = 0 \text{ for all } x \in X \} , \qquad r(X) = \{ r \in R : xr = 0 \text{ for all } x \in X \} , $$ {#eq:gold-annihilators}
 and $\ell(a) = \ell(\{a\})$, $r(a) = r(\{a\})$ for $a \in R$. If $rx = 0$ for all $x \in X$, then $(sr)x = s(rx) = 0$, so $\ell(X)$ is a left ideal. In the same way $r(X)$ is a right ideal. An element $c \in R$ is *regular* when $\ell(c) = 0$ and $r(c) = 0$, that is, when $c$ is a zero divisor on neither side. A product of two regular elements is regular: if $x c d = 0$, then $x c = 0$ and then $x = 0$, and the right side is the same.
 
 The zero module has some special roles. Its only submodule $0$ counts as essential in it (@def:gold-essential), it is not uniform (@def:gold-uniform), and its uniform dimension is $0$. The zero ring is semiprime, but its ring of fractions is the zero ring, which this volume does not call semisimple. So from @sec:gold-regular on, the theorems take $R \neq 0$.
