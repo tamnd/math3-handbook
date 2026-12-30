@@ -14,7 +14,7 @@ After this chapter you can:
 - prove that every solution of a planar competitive or cooperative system is monotone in the end, and use this to exclude periodic orbits;
 - prove that $n$ species that share fewer than $n$ resources in a linear way cannot all persist, and find the winner on one resource from its break-even level;
 - prove that a system of Lotka-Volterra type without an inner equilibrium has no positive limit point, and that bounded positive solutions have the inner equilibrium as their time average;
-- build the Lyapunov function $\sum d_i (x_i - x_i^* - x_i^* \ln(x_i/x_i^*))$ and use it for competitors and for a predator with its prey;
+- build the Lyapunov function $\sum w_i (x_i - x_i^* - x_i^* \ln(x_i/x_i^*))$ and use it for competitors and for a predator with its prey;
 - give the full picture of the predator model of Rosenzweig and MacArthur, with the Dulac function for the stable case and the Poincaré-Bendixson theorem for the cycle, and explain the paradox of enrichment;
 - follow three competitors in a circle to the inner equilibrium, to a closed orbit, or to a heteroclinic cycle with longer and longer waits.
 

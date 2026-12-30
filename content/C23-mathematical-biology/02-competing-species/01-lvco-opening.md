@@ -2,11 +2,11 @@
 title: Two sorts of Paramecium
 ---
 
-Gause grew two species of ciliates, *Paramecium caudatum* and *Paramecium aurelia*, in tubes of $5 \text{ cm}^3$ with a medium of salts and bacteria as food. He changed the medium every day, and he counted the cells in a sample of $0.5 \text{ cm}^3$ [@gause1934, page 99]. The cells of *P. aurelia* are smaller, so he counted volume and not cells: one cell of *P. aurelia* has on average 0.39 of the volume of one cell of *P. caudatum* [@gause1934, page 100]. Can two species that eat the same food live together in one tube?
+Gause grew two species of ciliates, *Paramecium caudatum* and *Paramecium aurelia*, in tubes of $5 \text{ cm}^3$ with a medium of salts and bacteria as food. He changed the medium every day, and he counted the cells in a sample of $0.5 \text{ cm}^3$ [@gause1934, pages 97 to 99]. The cells of *P. aurelia* are smaller, so he counted volume and not cells: one cell of *P. aurelia* has on average 0.39 of the volume of one cell of *P. caudatum* [@gause1934, page 100]. Can two species that eat the same food live together in one tube?
 
 ## What the tubes showed
 
-By itself each species grew along an S-shaped curve to a steady level. In cells *P. aurelia* reached a much higher level than *P. caudatum*, but in volume it was only a little larger [@gause1934, page 101]. In a mixed culture the two species first grew together. By the eighth day the total volume of the two was about 210 in Gause's units, the largest total that the food could carry [@gause1934, page 102]. After that, *P. caudatum* declined, and *P. aurelia* took its place. Gause reports that "the process of competition under our conditions has always resulted in one species being entirely displaced by another" [@gause1934, page 103].
+By itself each species grew along an S-shaped curve to a steady level. In the number of cells, Gause writes that the level of *P. aurelia* "is considerably higher than that of *P. caudatum*". In volume, *P. aurelia* "only slightly surpasses *P. caudatum*" [@gause1934, page 101]. He gives no single number for these levels on that page. In a mixed culture the two species first grew together. By the eighth day the total volume of the two was about 210 in Gause's units, the largest total that the food could carry [@gause1934, page 102]. After that, *P. caudatum* declined, and *P. aurelia* took its place. Gause reports that "the process of competition under our conditions has always resulted in one species being entirely displaced by another" [@gause1934, page 103].
 
 The two species ate the same bacteria in the same tube. A model must explain why one species wins, and it must also say when two species can live together, since many species do.
 
