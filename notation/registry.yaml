@@ -1534,6 +1534,8 @@ symbols:
         concept: krichevsky-trofimov-estimator
       - scope: P7/10-contiguity
         meaning: 'the kernel of a randomized rule for one observation x of the limit experiment, as \kappa(x, \cdot)'
+      - scope: G26/11-minkowski-problem
+        meaning: 'the Gauss curvature of the boundary of a convex body at the point x, as \kappa(x)'
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -2343,6 +2345,9 @@ symbols:
         concept: capacity-region
       - scope: P7/08-minimax-bounds
         meaning: 'the set of the probability densities in the Hölder class, as \mathcal{P}(\beta, L)'
+      - scope: G26/10-polar-bodies
+        meaning: 'the volume product vol(K) M(K) of a convex body K with interior points, as \mathcal{P}(K)'
+        concept: volume-product
   - latex: '\neg .'
     meaning: not, the negation of a statement
     concept: negation
@@ -4011,6 +4016,8 @@ symbols:
         meaning: 'the value of a stopping problem, as V(x)'
       - scope: G26/06-mixed-volumes
         meaning: 'the mixed volume of n convex bodies, as V(K_1, ..., K_n), and the mixed volume with j copies of K and n - j copies of L, as V(K[j], L[n - j])'
+      - scope: G26/11-minkowski-problem
+        meaning: 'the volume of the polytope P(h), as V(h)'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -4865,6 +4872,8 @@ symbols:
         meaning: 'the polydisc of the z with \pi|z_j|^2 < a_j for all j, as P(a_1, ..., a_n)'
       - scope: G26/08-isoperimetric
         meaning: 'the perimeter of a Borel set E, as P(E)'
+      - scope: G26/11-minkowski-problem
+        meaning: 'the polytope with the outer normals u_i and the support numbers h_i, as P(h)'
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -6206,6 +6215,9 @@ symbols:
         meaning: 'the signed distance to the boundary, as s(z)'
       - scope: C17/07-polyhedra-complexity
         meaning: 'the slack b_f - a_f^{\mathsf T} x of the row f of a wedge, as s(x)'
+      - scope: G26/10-polar-bodies
+        meaning: 'the Santaló point of a convex body K, as s(K)'
+        concept: santalo-point
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
@@ -6772,6 +6784,10 @@ symbols:
       - scope: G14/11-characteristic-p
         meaning: 'the inverse of the Cartier isomorphism, from classes of closed forms on X to forms on the twist'
         concept: cartier-isomorphism
+  - latex: 'C\mu'
+    meaning: 'the cosine transform of a finite measure \mu on the unit sphere'
+    concept: cosine-transform
+    volume: G26
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -7215,6 +7231,8 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the partner of a proposer $p$ or of a receiver $r$ in a matching $M$'
         concept: stable-matching
+      - scope: G26/10-polar-bodies
+        meaning: 'the least value of vol((K - z)^\circ) over the interior points z of a convex body K, as M(K)'
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -8204,6 +8222,10 @@ symbols:
         meaning: 'the jump matrix'
       - scope: P7/06-delta-method
         meaning: 'an orthogonal projection onto a subspace'
+  - latex: '\Pi K'
+    meaning: 'the projection body of a convex body K'
+    concept: projection-body
+    volume: G26
   # C3 Numerical Linear Algebra, Chapter 3
   - latex: 'W_{.}'
     meaning: Wilkinson's matrix of order n, with 1 on the diagonal and in the last column and -1 below the diagonal, as W_n
@@ -10629,6 +10651,8 @@ symbols:
         meaning: the volume of the unit ball B of R^n
       - scope: G26/06-mixed-volumes
         meaning: 'the volume of the unit ball B of R^n'
+      - scope: G26/10-polar-bodies
+        meaning: 'the volume of the unit ball B of R^n'
   - latex: '\underline{\dim}_B .'
     meaning: the lower box-counting dimension of a bounded set
     concept: upper-box-counting-dimension
@@ -11172,6 +11196,8 @@ symbols:
         meaning: 'the value of a self-financing portfolio at the time t, as V_t'
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the mixed volume in u_i^\perp of the class of the projected facets F_i, as V_i'
+      - scope: G26/11-minkowski-problem
+        meaning: 'the cone-volume measure of a convex body, as V_K'
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -12401,6 +12427,8 @@ symbols:
         meaning: 'the range N^{1 + J/(8n)} of the points after J steps of the extrapolation, as S_J'
       - scope: P6
         meaning: 'the price of a stock at the time t, as S_t'
+      - scope: G26/11-minkowski-problem
+        meaning: 'the L_p surface area measure of a convex body, as S_p(K, .)'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -14141,6 +14169,8 @@ symbols:
     local:
       - scope: G9
         meaning: the connected sum of two connected oriented manifolds of the same dimension
+      - scope: G26/11-minkowski-problem
+        meaning: 'the Blaschke sum of two convex bodies, as K \# L'
   # A8 Representations of Finite Groups, Chapter 1
   - latex: '\mathrm{GL}(.)'
     meaning: the group of the invertible linear maps of a vector space V
@@ -22296,6 +22326,9 @@ symbols:
   - latex: 'K^\circ'
     meaning: 'the polar body of a convex body K that is symmetric about 0, the y with the scalar product at most 1 on K'
     volume: G16
+    local:
+      - scope: G26/10-polar-bodies
+        meaning: 'the polar body of a set K, the y with <x, y> <= 1 for all x in K; for a convex body with 0 in its interior it is again such a body'
   - latex: 'P^\circ'
     meaning: 'the polar polytope of a polytope P with 0 in its interior, the y with <x, y> <= 1 on P'
     concept: polar-polytope
@@ -22832,6 +22865,21 @@ symbols:
     volume: G26
   - latex: 'f^{O}'
     meaning: 'the sum of 2^{in(v)} over the vertices v of a polytope, for an orientation O of its graph'
+    volume: G26
+  # G26 Convex Geometry, Chapter 10
+  - latex: '\Phi_K(.)'
+    meaning: 'the volume of the polar body (K - z)^\circ as a function of an interior point z of a convex body K, as \Phi_K(z)'
+    volume: G26
+  - latex: '\operatorname{St}_u .'
+    meaning: 'the Steiner symmetral of a convex body K in the direction of a unit vector u, as \operatorname{St}_u K'
+    volume: G26
+  - latex: '\|.\|_K'
+    meaning: 'the gauge of a convex body K with 0 in its interior, the least t >= 0 with x in tK, as \|x\|_K'
+    concept: minkowski-functional
+    volume: G26
+  - latex: '\rho_K'
+    meaning: 'the radial function of a convex body K with 0 in its interior, the largest t with tu in K, as \rho_K(u)'
+    concept: radial-function
     volume: G26
   # G26 Convex Geometry, Chapter 5
   - latex: 'K - K'

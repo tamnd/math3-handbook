@@ -1,0 +1,13 @@
+key: huglutwakyangzhang2005
+type: article
+authors: [Daniel Hug, Erwin Lutwak, Deane Yang, Gaoyong Zhang]
+title: "On the L_p Minkowski problem for polytopes"
+journal: Discrete & Computational Geometry
+volume: 33
+number: 4
+year: 2005
+pages: 699-715
+doi: 10.1007/s00454-004-1149-8
+url: https://courant.nyu.edu/~yangd/papers/discrete_minkowski.pdf
+open: true
+note: Lemma 2.1 proves uniqueness for the normalized discrete L_p problem with Hölder's inequality and Minkowski's inequality. Theorem 1.2 treats p > 1 with p different from the dimension. DOI, pages and year checked in Crossref.
