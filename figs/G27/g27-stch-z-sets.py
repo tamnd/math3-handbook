@@ -50,6 +50,6 @@ def plot(c):
     c.label((X0 + W * TB[0], -1.0), "B", pos="below right", size="footnotesize")
     oval(c, 0.75, "accent")
     oval(c, -0.75, "muted")
-    c.label((-0.3, 0.75), r"\overline{A}", pos="left", size="footnotesize")
-    c.label((-0.3, -0.75), r"\overline{B}", pos="left", size="footnotesize")
+    c.label((-0.5, 0.75), r"\overline{A} \cap X^*", pos="left", size="footnotesize")
+    c.label((-0.5, -0.75), r"\overline{B} \cap X^*", pos="left", size="footnotesize")
     c.view(-1.2, 7.4, -1.4, 1.4)

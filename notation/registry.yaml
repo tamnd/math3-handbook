@@ -23960,6 +23960,10 @@ symbols:
     meaning: 'the one-point compactification of the discrete space N, the set N together with a point at infinity'
     concept: one-point-compactification
     volume: A14
+    local:
+      - scope: G27/03-stone-cech-compactification
+        meaning: 'the remainder \beta N \setminus N, the space of the free ultrafilters on N'
+        concept: stone-cech-remainder
   - latex: '\operatorname{Clop} .'
     meaning: 'the Boolean algebra of the clopen subsets of a space X, as \operatorname{Clop} X'
     concept: clopen-algebra
@@ -24168,13 +24172,12 @@ symbols:
     concept: z-ultrafilter
     volume: G27
   - latex: 'p_x'
-    meaning: 'the z-ultrafilter of the zero sets that contain the point x'
-    concept: z-ultrafilter
-    volume: G27
-  - latex: '\mathbb{N}^*'
-    meaning: 'the remainder \beta N \setminus N, the space of the free ultrafilters on N'
-    concept: stone-cech-remainder
-    volume: G27
+    meaning: 'the $x$-th prime, with $p_0 = 2$'
+    volume: F5
+    local:
+      - scope: G27/03-stone-cech-compactification
+        meaning: 'the z-ultrafilter of the zero sets that contain the point x'
+        concept: z-ultrafilter
   - latex: 'H^*'
     meaning: 'the remainder \beta H \setminus H of the half-line H = [0, \infty)'
     concept: stone-cech-remainder

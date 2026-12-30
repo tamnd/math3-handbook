@@ -8,16 +8,16 @@ Some questions about $\mathbb{N}^*$ have no answer from the usual axioms ZFC of 
 
 The weight of a space is the least size of a base of its open sets. In ZFC the space $\mathbb{N}^*$ has these properties.
 
-1. It is a compact Hausdorff space with a base of clopen sets, the sets $\hat{A} \cap \mathbb{N}^*$, and its weight is $\mathfrak{c}$.
+1. It is a compact Hausdorff space with a base of clopen sets, the sets $\hat{A} \cap \mathbb{N}^*$, and its weight is $\mathfrak{c}$. The weight is at least $\mathfrak{c}$, since an almost disjoint family of $\mathfrak{c}$ infinite subsets of $\mathbb{N}$ gives $\mathfrak{c}$ disjoint nonempty open sets.
 2. It has no isolated points (@thm:stch-beta-n-size).
 3. Each nonempty $G_\delta$ subset has nonempty interior (@exr:stch-no-g-delta).
 4. It is an F-space: two disjoint open sets that are countable unions of closed sets have disjoint closures.
 
-A compact Hausdorff space of weight $\mathfrak{c}$ with a base of clopen sets and the properties 2, 3 and 4 is a Parovičenko space.
+A compact Hausdorff space of weight $\mathfrak{c}$ with a base of clopen sets and the properties 2, 3 and 4 is a Parovičenko space [@hartvanmill2025, Question 39].
 
 ## What depends on the continuum hypothesis
 
-Parovičenko proved in 1963 that each compact Hausdorff space of weight at most $\aleph_1$ is a continuous image of $\mathbb{N}^*$ [@parovicenko1963]. He also proved that under the continuum hypothesis $\mathfrak{c} = \aleph_1$ (@def:cof-ch) each Parovičenko space is homeomorphic to $\mathbb{N}^*$. In 1978 van Douwen and van Mill proved the converse: if each Parovičenko space is homeomorphic to $\mathbb{N}^*$, then the continuum hypothesis holds [@vandouwenvanmill1978].
+Parovičenko proved in 1963 that each nonempty compact Hausdorff space of weight at most $\aleph_1$ is a continuous image of $\mathbb{N}^*$ [@parovicenko1963; see @dowhart2001, Introduction]. He also proved that under the continuum hypothesis $\mathfrak{c} = \aleph_1$ (@def:cof-ch) each Parovičenko space is homeomorphic to $\mathbb{N}^*$ [@hartvanmill2025, Question 39]. In 1978 van Douwen and van Mill proved the converse: if each Parovičenko space is homeomorphic to $\mathbb{N}^*$, then the continuum hypothesis holds [@vandouwenvanmill1978].
 
 A space is homogeneous when for each two of its points some homeomorphism of the space maps the first to the second. Rudin proved in 1956 that under the continuum hypothesis $\mathbb{N}^*$ is not homogeneous [@rudin1956].
 

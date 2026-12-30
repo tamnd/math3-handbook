@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:stch-c-star
-1. In $\beta \mathbb{R}$ they do not meet: the sets are closed and disjoint in the normal space $\mathbb{R}$, so @thm:stch-c-star, part 4, gives $\overline{A} \cap \overline{B} = \overline{A \cap B} = \varnothing$. In $[-\infty, \infty]$ both closures contain $+\infty$, since both sequences tend to $+\infty$.
+1. In $\beta \mathbb{R}$ they do not meet: the sets are closed and disjoint in the normal space $\mathbb{R}$, so they are completely separated (@thm:ury-urysohn), and @thm:stch-c-star, part 3, gives $\overline{A} \cap \overline{B} = \varnothing$. In $[-\infty, \infty]$ both closures contain $+\infty$, since both sequences tend to $+\infty$.
 2. In a discrete space each set is closed, so the closure of an open set is the set itself, which is open. In $\mathbb{R}$ the closure of the open set $(0, 1)$ is $[0, 1]$, which is not open.
 3. No. Its terms are distinct, so it is not eventually constant, and @prop:stch-no-sequences says that it does not converge.
 :::
@@ -86,7 +86,7 @@ For $X = \mathbb{N}$ the set $\hat{A}$ is the same in both models. In the topolo
 ::: solution exr:stch-beta-q
 The map $j$ is the composite of the embedding $\mathbb{Q} \to \mathbb{R}$ and the embedding $\iota \colon \mathbb{R} \to \beta \mathbb{R}$, so it is an embedding. Since $\iota$ is continuous, $\iota(\mathbb{R}) = \iota(\overline{\mathbb{Q}}) \subseteq \overline{j(\mathbb{Q})}$, and $\iota(\mathbb{R})$ is dense. So $j(\mathbb{Q})$ is dense, and $(\beta \mathbb{R}, j)$ is a compactification of $\mathbb{Q}$.
 
-The function $f$ is bounded. It is continuous on $\mathbb{Q}$, since $\sqrt{2} \notin \mathbb{Q}$: on the set of rationals $r$ with $\lvert r - q \rvert < \lvert q - \sqrt{2} \rvert$ it is constant. Suppose that $g \colon \beta \mathbb{R} \to \mathbb{R}$ is continuous with $g \circ j = f$. Then $g \circ \iota$ is continuous on $\mathbb{R}$ and equal to $f$ on $\mathbb{Q}$. For rationals $q_k \uparrow \sqrt{2}$ and $r_k \downarrow \sqrt{2}$ we get $g(\iota(\sqrt{2})) = \lim f(q_k) = 0$ and $g(\iota(\sqrt{2})) = \lim f(r_k) = 1$. This is false. So $j(\mathbb{Q})$ is not C*-embedded in $\beta \mathbb{R}$, and by @prop:stch-c-star-criterion $(\beta \mathbb{R}, j)$ is not a Stone-Čech compactification of $\mathbb{Q}$. By @prop:stch-order, $\beta \mathbb{Q}$ is strictly larger than it.
+The function $f$ is bounded. It is continuous on $\mathbb{Q}$, since $\sqrt{2} \notin \mathbb{Q}$: on the set of rationals $r$ with $\lvert r - q \rvert < \lvert q - \sqrt{2} \rvert$ it is constant. Suppose that $g \colon \beta \mathbb{R} \to \mathbb{R}$ is continuous with $g \circ j = f$. Then $g \circ \iota$ is continuous on $\mathbb{R}$ and equal to $f$ on $\mathbb{Q}$. For rationals $q_k \uparrow \sqrt{2}$ and $r_k \downarrow \sqrt{2}$ we get $g(\iota(\sqrt{2})) = \lim f(q_k) = 0$ and $g(\iota(\sqrt{2})) = \lim f(r_k) = 1$. This is false. So $j(\mathbb{Q})$ is not C*-embedded in $\beta \mathbb{R}$, and by @prop:stch-c-star-criterion $(\beta \mathbb{R}, j)$ is not a Stone-Čech compactification of $\mathbb{Q}$. By @prop:stch-order, part 2, $(\beta \mathbb{Q}, \iota) \ge (\beta \mathbb{R}, j)$, and the two are not equivalent, since $(\beta \mathbb{R}, j)$ is not a Stone-Čech compactification of $\mathbb{Q}$.
 :::
 
 ::: solution exr:stch-wallman-n
@@ -120,7 +120,7 @@ At a point $n \in \mathbb{N}$ the set $\{ n \}$ is open, so $\beta \mathbb{N}$ i
 :::
 
 ::: solution exr:stch-patterns-compute
-1. On our test machine `Pairs(n)` gives $2, 6, 26, 318$ pairs for $n = 0, 1, 2, 3$. A set $F$ with $k$ elements has $2^k$ subsets and $2^{2^k}$ families $\mathcal{A}$, and there are $\binom{n}{k}$ such $F$. For $n = 3$ this is $2 + 3 \cdot 4 + 3 \cdot 16 + 256 = 318$.
+1. `Pairs(n)` gives $2, 6, 26, 318$ pairs for $n = 0, 1, 2, 3$. A set $F$ with $k$ elements has $2^k$ subsets and $2^{2^k}$ families $\mathcal{A}$, and there are $\binom{n}{k}$ such $F$. For $n = 3$ this is $2 + 3 \cdot 4 + 3 \cdot 16 + 256 = 318$.
 2. The program finds $2, 4, 16, 256$ patterns, which is $2^{2^n}$, the most that $2^n$ sets allow. A pattern is given by the family $\mathcal{A}$ of the sets $A$ whose answer is "yes". The pair $(\{ 0, \dots, n - 1 \}, \mathcal{A})$ realizes it, since $A \cap F = A$ for these $A$.
 3. `Witness` returns $F_0 = \{ 0, 1 \}$ and $\mathcal{A} = \{ \{ 0 \}, \{ 1 \} \}$ (in the code, `Pair{F: 3, Fam: 6}`), with `ok` true. By hand: the least points of the symmetric differences $A \triangle B = \{ 0, 1 \}$, $A \triangle C = \{ 1 \}$ and $B \triangle C = \{ 0 \}$ are $0, 1, 0$. The traces of $A$ and $B$ on $F_0$ are $\{ 0 \}$ and $\{ 1 \}$, which are in $\mathcal{A}$, and the trace $\{ 0, 1 \}$ of $C$ is not.
 4. Let $Y_1, \dots, Y_m$ be independent on a finite set $S$. For each $\varepsilon \in \{ 0, 1 \}^m$ let $S_\varepsilon$ be the intersection of the sets $Y_i$ with $\varepsilon_i = 1$ and $S \setminus Y_i$ with $\varepsilon_i = 0$. These $2^m$ sets are not empty and are disjoint, so $\lvert S \rvert \ge 2^m$. On $S = \{ 0, \dots, 2^m - 1 \}$ the sets $Y_i = \{ s : \text{bit } i \text{ of } s \text{ is } 1 \}$ are independent, and each $S_\varepsilon$ is one point. So $2^m$ is the least size. For $n = 3$ we have $m = 8$ and the least size is $256$. The $256$ pairs with $F = \{ 0, 1, 2 \}$ already realize all patterns, by part 2, and the other $62$ pairs add none.

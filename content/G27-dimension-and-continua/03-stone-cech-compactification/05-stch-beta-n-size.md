@@ -35,10 +35,10 @@ The sets $A = \{0\}$, $B = \{1\}$ and $C = \{0, 1\}$ have the traces $a = \{0\}$
 
 An ultrafilter is a subset of $\mathcal{P}(\mathbb{N})$, so there are at most $2^{\mathfrak{c}}$. By the Schröder-Bernstein theorem there are exactly $2^{\mathfrak{c}}$, and they are the points of $\mathbb{N}^*$ (@thm:tych-beta-n). Also $\lvert \beta \mathbb{N} \rvert = \aleph_0 + 2^{\mathfrak{c}} = 2^{\mathfrak{c}}$, and two Stone-Čech compactifications are homeomorphic (@thm:tych-stone-cech).
 
-3. Each point $n$ is the open set $\hat{\{n\}}$, so $\mathbb{N}^*$ is closed. A nonempty open set of $\mathbb{N}^*$ contains a nonempty set $\hat{A} \cap \mathbb{N}^*$, and $A$ is infinite, since a free ultrafilter contains no finite set. Let $j \colon \mathbb{N} \to A$ be a bijection. For a free ultrafilter $u$, the family $\{ B \subseteq \mathbb{N} : j^{-1}(B \cap A) \in u \}$ is a free ultrafilter that contains $A$, and different $u$ give different families. By part 2 there are $2^{\mathfrak{c}}$ of them.
+3. Each point $n$ is the open set $\hat{\{n\}}$, so $\mathbb{N}^*$ is closed. A nonempty open set of $\mathbb{N}^*$ contains a nonempty set $\hat{A} \cap \mathbb{N}^*$, and $A$ is infinite, since a free ultrafilter contains no finite set. Let $j \colon \mathbb{N} \to A$ be a bijection. For a free ultrafilter $u$, the family $\{ B \subseteq \mathbb{N} : j^{-1}(B \cap A) \in u \}$ is a free ultrafilter that contains $A$, and different $u$ give different families. By part 2 there are $2^{\mathfrak{c}}$ of them. So each nonempty open set of $\mathbb{N}^*$ has more than one point, and $\mathbb{N}^*$ has no isolated point.
 :::
 
-On our test machine the program in examples/G27/independent checks the first cases of part 1. The $8$ sets $X_A$ with $A \subseteq \{0, 1, 2\}$ realize all $256$ patterns on the $318$ pairs with $F \subseteq \{0, 1, 2\}$ (@exr:stch-patterns-compute).
+The program in examples/G27/independent checks the first cases of part 1. The $8$ sets $X_A$ with $A \subseteq \{0, 1, 2\}$ realize all $256$ patterns on the $318$ pairs with $F \subseteq \{0, 1, 2\}$ (@exr:stch-patterns-compute).
 
 The theorem holds for each infinite set in place of $\mathbb{N}$ (@exr:stch-independent-kappa): a set of size $\kappa$ has $2^{2^\kappa}$ ultrafilters. Pospíšil proved this count in 1937 [@pospisil1937].
 

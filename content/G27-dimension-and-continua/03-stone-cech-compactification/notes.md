@@ -10,7 +10,7 @@ Rudin proved in 1956 that under the continuum hypothesis $\mathbb{N}^*$ is not h
 
 ## Where it goes
 
-Chapter 4 uses Section 3.4 to prove that $\dim \beta X = \dim X$ for normal $X$. The chapter on indecomposable continua later in this volume builds metric examples to set beside Bellamy's $H^*$. The planned volume G43 Set-Theoretic Topology studies $\mathbb{N}^*$ under other axioms.
+The next chapter uses Section 3.4 to prove that $\dim \beta X = \dim X$ for normal $X$. The chapter on indecomposable continua later in this volume builds metric examples to set beside Bellamy's $H^*$. The planned volume G43 Set-Theoretic Topology studies $\mathbb{N}^*$ under other axioms.
 
 In Mathlib [@mathlib2026], `Mathlib/Topology/Compactification/StoneCech.lean` builds `StoneCech` from ultrafilters, with `stoneCechUnit`, `denseRange_stoneCechUnit`, `stoneCechExtend`, `stoneCechExtend_stoneCechUnit` and `continuous_stoneCechExtend`. `Mathlib/Topology/ExtremallyDisconnected.lean` has `ExtremallyDisconnected`, `CompactT2.Projective`, `StoneCech.projective` and Gleason's theorem `CompactT2.projective_iff_extremallyDisconnected`. Mathlib has no z-ultrafilters and no Wallman compactification. The Lean file of this chapter is to be Math3/G27/Ch03StoneCech.lean.
 

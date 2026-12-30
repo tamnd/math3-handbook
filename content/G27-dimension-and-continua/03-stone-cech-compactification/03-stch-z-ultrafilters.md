@@ -31,7 +31,7 @@ The family $p_x$ is a z-ultrafilter. Let $\mathcal{F} \supseteq p_x$ be a z-filt
 :::
 
 ::: proof
-1. The zero sets that contain a finite intersection of members of $\mathcal{S}$ form a z-filter (@lem:stch-zero-sets). Order the z-filters that contain $\mathcal{S}$ by inclusion. The union of a nonempty chain of them is a z-filter, since two members lie in one filter of the chain. Zorn's lemma (@thm:cho-zorn) gives a maximal one, $p$. Each z-filter that contains $p$ contains $\mathcal{S}$, so it is $p$.
+1. The zero sets that contain a finite intersection of members of $\mathcal{S}$ form a z-filter (@lem:stch-zero-sets). Order the z-filters that contain $\mathcal{S}$ by inclusion. The union of a nonempty chain of them is a z-filter, since two members lie in one filter of the chain. The empty chain has the upper bound of the first sentence. Zorn's lemma (@thm:cho-zorn) gives a maximal one, $p$. Each z-filter that contains $p$ contains $\mathcal{S}$, so it is $p$.
 
 2. Let $p$ be a z-ultrafilter, and let $Z$ meet each member of $p$. The zero sets that contain a set $Z \cap A$ with $A \in p$ form a z-filter that contains $p$ and $Z$. By maximality it is $p$, so $Z \in p$. Conversely, let $p$ have the property, and let $q \supseteq p$ be a z-filter. Each $Z \in q$ meets each $A \in p$, since $Z \cap A \in q$. So $Z \in p$, and $q = p$.
 
@@ -62,7 +62,7 @@ Let $X$ be a Tychonoff space.
 ::: proof
 *Step 1: the topology.* By @lem:stch-z-ultra, part 3, and the properties of a z-filter, $\hat{Z}_1 \cup \hat{Z}_2 = (Z_1 \cup Z_2)^{\wedge}$ and $\hat{Z}_1 \cap \hat{Z}_2 = (Z_1 \cap Z_2)^{\wedge}$. Also $\hat{\varnothing} = \varnothing$ and $\hat{X} = \beta_z X$. Let the closed sets be the intersections of families of sets $\hat{Z}$. They are closed under finite unions, since $\bigcap_i \hat{Z}_i \cup \bigcap_j \hat{W}_j = \bigcap_{i, j} (Z_i \cup W_j)^{\wedge}$, so they are the closed sets of a topology.
 
-*Step 2: compactness.* Each closed set is an intersection of basic closed sets, so by @thm:tcpt-fip it is enough to take a family $\{ \hat{Z}_i : i \in I \}$ of basic closed sets with the finite intersection property. As $\hat{Z}_1 \cap \dots \cap \hat{Z}_n = (Z_1 \cap \dots \cap Z_n)^{\wedge} \ne \varnothing$, the family $\{ Z_i \}$ has the finite intersection property. By @lem:stch-z-ultra, part 1, a z-ultrafilter $p$ contains all $Z_i$, and $p \in \bigcap_i \hat{Z}_i$.
+*Step 2: compactness.* Each closed set is an intersection of basic closed sets, so by @thm:tcpt-fip it is enough to take a family $\{ \hat{Z}_i : i \in I \}$ of basic closed sets with the finite intersection property. Indeed, if closed sets $C_j$ have the finite intersection property and $C_j = \bigcap_i \hat{Z}_{j,i}$, then the family of all $\hat{Z}_{j,i}$ has the finite intersection property and the same intersection. As $\hat{Z}_1 \cap \dots \cap \hat{Z}_n = (Z_1 \cap \dots \cap Z_n)^{\wedge} \ne \varnothing$, the family $\{ Z_i \}$ has the finite intersection property. By @lem:stch-z-ultra, part 1, a z-ultrafilter $p$ contains all $Z_i$, and $p \in \bigcap_i \hat{Z}_i$.
 
 *Step 3: the Hausdorff property.* Let $p \ne q$. As in the proof of @lem:stch-z-ultra, part 4, there are $A \in p$, $B \in q$ and zero sets $W_1, W_2$ with $W_1 \cup W_2 = X$, $W_1 \cap A = \varnothing$ and $W_2 \cap B = \varnothing$. Then $W_1 \notin p$ and $W_2 \notin q$. So $U = \beta_z X \setminus \hat{W}_1$ and $V = \beta_z X \setminus \hat{W}_2$ are open neighbourhoods of $p$ and $q$, and $U \cap V$ is the complement of $(W_1 \cup W_2)^{\wedge} = \beta_z X$.
 

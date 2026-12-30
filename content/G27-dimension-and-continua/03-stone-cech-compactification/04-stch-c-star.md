@@ -75,7 +75,7 @@ Put $k_1 = 1$. When $k_1 < \dots < k_j$ are chosen, $H_{k_1} \cap \dots \cap H_{
 The sequence $0, 1, 2, \dots$ has no limit in $\beta \mathbb{N}$. A limit $p$ is not an isolated point $n$, so $p \in \mathbb{N}^*$. If the even numbers $E$ are in $p$, then $\hat{E}$ is a neighbourhood of $p$ that the odd terms never enter; the other case is the same. By @prop:stch-no-sequences no subsequence converges, so $\beta \mathbb{N}$ is compact but not sequentially compact.
 :::
 
-A compact Hausdorff space $P$ is projective when each continuous $f \colon P \to Y$ lifts along each continuous map $g$ of a compact Hausdorff space onto $Y$: $f = g \circ h$ for a continuous $h$. Gleason proved, and we do not prove, that the projective compact Hausdorff spaces are the extremally disconnected ones [@gleason1958, Theorem 2.5]. The proof of @prop:stch-beta-n-ed works for each discrete space $D$, so $\beta D$ is projective.
+A compact Hausdorff space $P$ is projective when for all compact Hausdorff spaces $X$ and $Y$, each continuous map $g$ of $X$ onto $Y$ and each continuous $f \colon P \to Y$, there is a continuous $h \colon P \to X$ with $f = g \circ h$. Gleason proved, and we do not prove, that the projective compact Hausdorff spaces are the extremally disconnected ones [@gleason1958, Theorem 2.5]. The proof of @prop:stch-beta-n-ed works for each discrete space $D$, so $\beta D$ is projective.
 
 ::: check chk:stch-c-star
 1. The sets $\mathbb{N}$ and $\{ n + \frac{1}{n+2} : n \in \mathbb{N} \}$ are disjoint closed sets of $\mathbb{R}$. Do their closures in $\beta \mathbb{R}$ meet? Do their closures in $[-\infty, \infty]$ meet?

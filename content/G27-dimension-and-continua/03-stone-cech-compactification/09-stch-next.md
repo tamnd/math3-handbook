@@ -2,9 +2,9 @@
 title: What comes next
 ---
 
-The next chapter starts the theory of dimension, and its Section 4.4 uses this chapter.
+The next chapter starts the theory of dimension and uses this chapter.
 
-The covering dimension of a normal space counts how many members of a finite open cover must meet at a point, after a refinement. A finite open cover of $X$ is given by finitely many closed sets, the complements of its members. For a normal space $X$, disjoint closed sets have disjoint closures in $\beta X$ (@thm:stch-c-star). So finite open covers of $X$ and of $\beta X$ correspond, and Chapter 4 proves that $\dim \beta X = \dim X$ [@engelking1978, Theorem 3.1.25].
+The covering dimension of a normal space counts how many members of a finite open cover must meet at a point, after a refinement. A finite open cover of $X$ is given by finitely many closed sets, the complements of its members. For a normal space $X$, disjoint closed sets have disjoint closures in $\beta X$ (@thm:stch-c-star). So finite open covers of $X$ and of $\beta X$ correspond, and the next chapter proves that $\dim \beta X = \dim X$ [@engelking1978, Theorem 3.1.25].
 
 For example, $\beta \mathbb{N}$ has a base of clopen sets, so each finite open cover has a refinement by finitely many disjoint clopen sets. So $\beta \mathbb{N}$ has dimension $0$, although it has $2^{\mathfrak{c}}$ points and is not metrizable.
 
