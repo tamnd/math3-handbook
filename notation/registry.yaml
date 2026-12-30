@@ -993,6 +993,8 @@ symbols:
         meaning: 'the projection of H^2 onto the constants, as E_0, or the operator that sends z^k to z^j, as E_{jk}'
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the matrix e_i e_i^T with the entry 1 in place (i, i) and 0 elsewhere, as E_i'
+      - scope: G25/01-projective-plane-axioms
+        meaning: 'the group of the elations with a given axis and the centre C together with 1, as E_C'
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -5116,6 +5118,8 @@ symbols:
         meaning: 'the product of the quotients st^{-1} for two transversals S and T of a normal abelian subgroup, as d(S, T)'
       - scope: D15/05-random-walks-electrical
         meaning: 'the degree of $v$, its number of neighbours'
+      - scope: G25/01-projective-plane-axioms
+        meaning: 'the distance of two vertices x and y in the incidence graph, as d(x, y)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -8467,6 +8471,8 @@ symbols:
         meaning: 'the jump matrix'
       - scope: P7/06-delta-method
         meaning: 'an orthogonal projection onto a subspace'
+      - scope: G25/01-projective-plane-axioms
+        meaning: a projective plane
   - latex: '\Pi K'
     meaning: 'the projection body of a convex body K'
     concept: projection-body
@@ -8794,6 +8800,9 @@ symbols:
       - scope: D13/11-tutte-polynomial
         meaning: 'the number of nowhere-zero flows on G with values in an abelian group, as F(G; \Gamma), and the flow polynomial F(G, k)'
         concept: flow-polynomial
+      - scope: G25/01-projective-plane-axioms
+        meaning: 'the free completion of a partial plane X, as F(X)'
+        concept: free-completion
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -9596,6 +9605,8 @@ symbols:
         meaning: 'the image of the Jordan block J_j in the Verlinde category, as L_j'
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the linear map from the facet numbers of K to the facet numbers of the projected facet F_i(K) in u_i^\perp, as L_i'
+      - scope: G25/01-projective-plane-axioms
+        meaning: 'the lines {i, i+1, i+3} modulo 7 of the plane of order 2, as L_i'
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -9622,6 +9633,8 @@ symbols:
         meaning: 'the scalar by which one step of a random walk on a compact group acts on the representation V, as r_V'
       - scope: G17/09-cat-zero-spaces
         meaning: 'the circumradius of a bounded set Y, as r_Y'
+      - scope: G25/01-projective-plane-axioms
+        meaning: 'the number of lines through a point p of a linear space, as r_p'
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -12318,6 +12331,8 @@ symbols:
         concept: hopf-fibration-type
       - scope: C23/01-single-population
         meaning: 'the fishing effort, the fraction of the stock caught per unit of time'
+      - scope: G25/01-projective-plane-axioms
+        meaning: the group of the elations with a given axis together with 1
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -14161,6 +14176,9 @@ symbols:
   - latex: 'PQ'
     meaning: the composition of two kernels
     volume: P3
+    local:
+      - scope: G25/01-projective-plane-axioms
+        meaning: the line through two different points P and Q
   - latex: '\mathbb{P}_\mu'
     meaning: the law of the canonical chain with the initial law \mu
     volume: P3
@@ -19198,6 +19216,8 @@ symbols:
     local:
       - scope: D15/06-streaming-sketches
         meaning: 'the state of the Morris counter after $n$ items'
+      - scope: G25/01-projective-plane-axioms
+        meaning: stage n of the free completion of a partial plane X
       - scope: F11/12-type-theory-and-lean
         meaning: 'the set of the n-simplices of a simplicial set X'
   - latex: '\mathfrak{S}'
@@ -25050,6 +25070,10 @@ symbols:
   - latex: '\mathcal{A}_{\mathbb{R}}'
     meaning: 'the real arrangement with the same equations as a complex arrangement \mathcal{A}'
     volume: D13
+  # G25 Incidence Geometry and Buildings, Chapter 1
+  - latex: 'k_L'
+    meaning: the number of points on a line L of a linear space
+    volume: G25
   # F11 Homotopy Type Theory, Chapter 11
   - latex: '\mathrm{hom}(., .)'
     meaning: 'the set of morphisms from a to b in a precategory'
