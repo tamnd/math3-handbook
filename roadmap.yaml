@@ -1507,7 +1507,7 @@ volumes:
     budget: 400
     prerequisites: [G2, A7]
     msc: ["51A", "51E", "20E"]
-    status: planned
+    status: writing
   - code: G26
     title: Convex Geometry
     slug: convex-geometry
