@@ -40,7 +40,7 @@ title: Solutions
 :::
 
 ::: answer chk:nfix-complexity
-1. $K = 4$, $z = (3, 3)$ and $\pi = (2, 1)$. The chain $(3, 3)$, $(3, 4)$, $(4, 4)$ gives the points $(3, 0, 1)$, $(3, 1, 0)$ and $(4, 0, 0)$. On the face $w_2 = 0$ the labels are $\mu(3, 1, 0) = 1$ and $\mu(4, 0, 0) = 0$.
+1. $k + 1 = 4$, $z = (3, 3)$ and $\pi = (2, 1)$. The chain $(3, 3)$, $(3, 4)$, $(4, 4)$ gives the points $(3, 0, 1)$, $(3, 1, 0)$ and $(4, 0, 0)$. On the face $w_2 = 0$ the labels are $\mu(3, 1, 0) = 1$ and $\mu(4, 0, 0) = 0$.
 2. The lower bound for the coordinate $i$ comes from the upper bounds for the $n$ other coordinates, through $\sum_j (f_j(x) - x_j) = 0$.
 :::
 
