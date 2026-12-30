@@ -36,7 +36,7 @@ Cho $f \in L^2([0, 1]^d)$, cho $P$ là một tập điểm bất kỳ và cho $\
 3. Các $Q_k$ là các bản sao độc lập của $Q_n^\Delta(f)$, có kỳ vọng $\pi(f)$ theo phần 1 và có một phương sai $v$. Vậy $\mathbb{E} \bar{Q} = \pi(f)$ và $\operatorname{Var} \bar{Q} = v/q$. Ngoài ra $\sum_k (Q_k - \bar{Q})^2 = \sum_k (Q_k - \pi(f))^2 - q (\bar{Q} - \pi(f))^2$ có kỳ vọng $q v - v = (q - 1) v$. Chia cho $q(q - 1)$.
 :::
 
-Hãy so sánh phần 2 với Monte Carlo thô với $n$ điểm. Theo cùng tính trực chuẩn đó, phương sai của Monte Carlo thô với cùng hàm $f$ là $\frac{1}{n} \sum_{h \ne 0} \lvert \hat{f}(h) \rvert^2$. Dàn bỏ đi mọi tần số ngoài $L^\perp$, và trả toàn bộ trọng số $1$ cho các tần số trong $L^\perp$. Với một hàm trơn $f$ và một dàn tốt, phần bị bỏ đi gần như là toàn bộ phương sai.
+Hãy so sánh phần 2 với Monte Carlo thô với $n$ điểm. Theo cùng tính trực chuẩn đó, phương sai của Monte Carlo thô với cùng hàm $f$ là $\frac{1}{n} \sum_{h \ne 0} \lvert \hat{f}(h) \rvert^2$. Dàn bỏ đi mọi tần số ngoài $L^\perp$, và chịu trọng số đầy đủ $1$ trên các tần số trong $L^\perp$. Với một hàm trơn $f$ và một dàn tốt, phần bị bỏ đi gần như là toàn bộ phương sai.
 
 ## Mười phép dịch của một dàn
 
