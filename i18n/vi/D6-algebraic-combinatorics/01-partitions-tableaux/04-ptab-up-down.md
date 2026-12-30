@@ -39,7 +39,7 @@ Cho $\lambda$ và $\kappa$ là các phân hoạch có cùng cỡ $n$. Hệ số 
 
 Trước hết giả sử $\kappa \neq \lambda$. Một phân hoạch cỡ $n + 1$ chứa cả hai phải là $\lambda \cup \kappa$. Vậy số thứ nhất là 1 nếu $\lvert \lambda \cup \kappa \rvert = n + 1$, và là 0 trong trường hợp khác. Tương tự, số thứ hai là 1 nếu $\lvert \lambda \cap \kappa \rvert = n - 1$, và là 0 trong trường hợp khác. Vì $\lvert \lambda \cup \kappa \rvert + \lvert \lambda \cap \kappa \rvert = 2n$, hai điều kiện này là một.
 
-Bây giờ giả sử $\kappa = \lambda$. Ta phải chỉ ra rằng số ô thêm được của $\lambda$ nhiều hơn số góc của nó đúng một. Gọi $k$ là số các giá trị khác nhau trong các phần khác không của $\lambda$. Các góc là các ô cuối của hàng cuối cùng có mỗi giá trị, nên có $k$ góc. Một ô thêm được nằm ở cuối hàng đầu tiên có mỗi giá trị, điều này cho $k$ ô, hoặc nằm trong hàng rỗng đầu tiên, điều này cho thêm một ô.
+Bây giờ giả sử $\kappa = \lambda$. Ta phải chỉ ra rằng số ô thêm được của $\lambda$ nhiều hơn số góc của nó đúng một. Gọi $k$ là số các giá trị khác nhau trong các phần khác 0 của $\lambda$. Các góc là các ô cuối của hàng cuối cùng có mỗi giá trị, nên có $k$ góc. Một ô thêm được nằm ở cuối hàng đầu tiên có mỗi giá trị, điều này cho $k$ ô, hoặc nằm trong hàng rỗng đầu tiên, điều này cho thêm một ô.
 :::
 
 Đây là hệ thức giữa phép lấy đạo hàm $\partial$ và phép nhân với $x$ trên các đa thức: $\partial x - x \partial = 1$. Sự tương ứng này cũng đúng cho các lũy thừa.
@@ -97,7 +97,7 @@ Cả hai vế đều thỏa mãn $t_{n+1} = t_n + n\, t_{n-1}$ với $n \geq 1$,
 ::: proof
 Với các hoán vị, xét số $n + 1$. Nếu $w$ giữ cố định số này, phần còn lại của $w$ là một trong $t_n$ hoán vị. Nếu không, $w$ đổi chỗ $n + 1$ với một trong $n$ số, và phần còn lại là một trong $t_{n-1}$ hoán vị. Điều này cho hệ thức truy hồi, và $t_0 = t_1 = 1$.
 
-Với các bảng Young, gọi $P = \sum_\lambda \lambda$ là tổng của mọi phân hoạch, và đặt $s_n = \sum_{\lambda \vdash n} f^\lambda$. Theo @eq:ptab-powers, $s_n$ là hệ số của $\emptyset$ trong $D^n P$, vì các phân hoạch có cỡ khác không đóng góp vào hệ số này. Hệ số của $\lambda$ trong $DP$ là số ô thêm được của $\lambda$. Hệ số của nó trong $UP$ là số góc của $\lambda$. Theo chứng minh của @prop:ptab-commutation, số thứ nhất lớn hơn số thứ hai đúng một, kể cả với $\lambda = \emptyset$, khi hai số là 1 và 0. Vậy
+Với các bảng Young, gọi $P = \sum_\lambda \lambda$ là tổng của mọi phân hoạch, và đặt $s_n = \sum_{\lambda \vdash n} f^\lambda$. Theo @eq:ptab-powers, $s_n$ là hệ số của $\emptyset$ trong $D^n P$, vì các phân hoạch có cỡ khác $n$ không đóng góp vào hệ số này. Hệ số của $\lambda$ trong $DP$ là số ô thêm được của $\lambda$. Hệ số của nó trong $UP$ là số góc của $\lambda$. Theo chứng minh của @prop:ptab-commutation, số thứ nhất lớn hơn số thứ hai đúng một, kể cả với $\lambda = \emptyset$, khi hai số là 1 và 0. Vậy
 
 $$
 DP = UP + P .

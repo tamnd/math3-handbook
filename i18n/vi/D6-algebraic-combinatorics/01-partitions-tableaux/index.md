@@ -17,7 +17,7 @@ Các phiếu A, B, A, C, A, B được đếm lần lượt từng phiếu. Ba �
 Sau chương này, bạn có thể:
 
 - chuyển qua lại giữa các dãy lá phiếu, các đường đi trong dàn Young và các bảng Young chuẩn, và cho biết độ dài của mọi xích bão hòa;
-- làm việc với các bảng Young lệch và trọng số của chúng, và chứng minh bằng phép đối hợp của Bender và Knuth rằng số bảng ứng với một trọng số không phụ thuộc vào thứ tự của trọng số đó;
+- làm việc với các bảng Young lệch và trọng số của chúng, và chứng minh bằng phép đối hợp của Bender và Knuth rằng số bảng Young ứng với một trọng số không phụ thuộc vào thứ tự của trọng số đó;
 - suy ra $\sum (f^\lambda)^2 = n!$ và số phép đối hợp trong $S_n$ từ hệ thức $DU - UD = 1$;
 - thực hiện song ánh của Hillman và Grassl theo cả hai chiều, và dùng nó để chứng minh công thức độ dài móc;
 - giải thích vì sao các hình dạng lệch không có công thức dạng tích, và dùng công thức của Naruse thay vào chỗ đó.

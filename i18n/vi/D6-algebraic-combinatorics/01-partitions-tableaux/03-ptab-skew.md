@@ -30,7 +30,7 @@ Thật vậy, các cột không có chỗ hở, nên hai ô trong một cột ch
 Cho $\lambda/\mu$ là một biểu đồ lệch. Một **bảng Young lệch** có hình dạng $\lambda/\mu$ là một cách điền $T$ các ô của nó bằng các số nguyên dương, không giảm dọc theo mỗi hàng và tăng ngặt xuống dưới theo mỗi cột. Nó cũng được gọi là một bảng Young nửa chuẩn có hình dạng này. Trọng số của nó là dãy $\alpha = (\alpha_1, \alpha_2, \dots)$, trong đó $\alpha_i$ là số các ô chứa số $i$. Gọi $K_{\lambda/\mu, \alpha}$ là số các bảng Young lệch có hình dạng $\lambda/\mu$ và trọng số $\alpha$. Một bảng Young lệch là chuẩn nếu các số trong nó là $1, 2, \dots, \lvert \lambda/\mu \rvert$, mỗi số một lần. Số các bảng Young lệch chuẩn là $f^{\lambda/\mu}$.
 :::
 
-Một trọng số là một dãy bất kỳ các số nguyên $\geq 0$ chỉ có hữu hạn số hạng khác không. Các số không có thể đứng giữa các số hạng khác: một bảng Young chứa các số $1, 1, 3$ có trọng số $(2, 0, 1)$, và ta bỏ các số không ở cuối. Nếu tổng của $\alpha$ khác $\lvert \lambda/\mu \rvert$ thì $K_{\lambda/\mu, \alpha} = 0$. Với $\mu = \emptyset$, đây là các [[semistandard-tableau|bảng Young nửa chuẩn]] của D2 (@def:lgv-semistandard-tableau). Nếu thêm nữa $\alpha$ là một phân hoạch thì $K_{\lambda/\emptyset, \alpha}$ là [[kostka-number|số Kostka]] $K_{\lambda\alpha}$ của A8 (@def:ytab-kostka).
+Một trọng số là một dãy bất kỳ các số nguyên $\geq 0$ chỉ có hữu hạn số hạng khác 0. Các số 0 có thể đứng giữa các số hạng khác: một bảng Young chứa các số $1, 1, 3$ có trọng số $(2, 0, 1)$, và ta bỏ các số 0 ở cuối. Nếu tổng của $\alpha$ khác $\lvert \lambda/\mu \rvert$ thì $K_{\lambda/\mu, \alpha} = 0$. Với $\mu = \emptyset$, đây là các [[semistandard-tableau|bảng Young nửa chuẩn]] của D2 (@def:lgv-semistandard-tableau). Nếu thêm nữa $\alpha$ là một phân hoạch thì $K_{\lambda/\emptyset, \alpha}$ là [[kostka-number|số Kostka]] $K_{\lambda\alpha}$ của A8 (@def:ytab-kostka).
 
 Trong bài, ta viết một bảng Young lệch theo các hàng của nó và đặt một dấu chấm cho mỗi ô của $\mu$. Bảng Young lệch $\cdot\, 1\, 2 \,|\, 1\, 3$ có hình dạng $(3, 2)/(1)$ và trọng số $(2, 1, 1)$. Cùng với $\mu$, các ô chứa số không quá $1$, không quá $2$ và không quá $3$ lấp đầy các biểu đồ ngày càng lớn:
 
@@ -59,7 +59,7 @@ Ta hãy đếm các bảng Young lệch có hình dạng $(3, 2)/(1)$ cho ba tr�
 Mỗi lần số đó đều là 3, dù không có quy tắc nào cho các bảng Young đối xử với các số 1, 2 và 3 như nhau. Đây là một sự kiện tổng quát. Đó là lý do các tổng theo bảng Young trong Chương 4 đối xứng theo các biến của chúng.
 
 ::: theorem thm:ptab-bender-knuth (Trọng số theo thứ tự bất kỳ) {lean="none: Mathlib không có bảng Young lệch và không có phép đối hợp Bender-Knuth"}
-Cho $\lambda/\mu$ là một biểu đồ lệch, và giả sử trọng số $\beta$ nhận được từ trọng số $\alpha$ bằng một hoán vị các số hạng của nó, kể cả các số không. Khi đó
+Cho $\lambda/\mu$ là một biểu đồ lệch, và giả sử trọng số $\beta$ nhận được từ trọng số $\alpha$ bằng một hoán vị các số hạng của nó, kể cả các số 0. Khi đó
 
 $$ K_{\lambda/\mu, \alpha} = K_{\lambda/\mu, \beta} . $$
 :::
@@ -90,7 +90,7 @@ Cho $T$ là một bảng Young lệch có hình dạng $\lambda/\mu$, và cố �
 
 *Trọng số.* Gọi $p$ là số các cột chứa cả $i$ và $i + 1$. Gọi $A$ là tổng số các số $i$ tự do trong $T$, và $B$ là tổng số các số $i + 1$ tự do. Khi đó $\alpha_i = p + A$ và $\alpha_{i+1} = p + B$. Trọng số của $T^*$ có $p + B$ ở vị trí $i$ và $p + A$ ở vị trí $i + 1$, và không có gì khác thay đổi. Vậy $T \mapsto T^*$ là một song ánh giữa các bảng Young lệch có trọng số $\alpha$ và các bảng Young lệch có trọng số nhận được từ $\alpha$ khi đổi chỗ $\alpha_i$ và $\alpha_{i+1}$.
 
-*Hoán vị bất kỳ.* Chọn $N$ sao cho $\alpha_i = \beta_i = 0$ với mọi $i > N$. $N$ số hạng đầu của $\alpha$ và của $\beta$ là cùng các số theo một thứ tự khác, vì các số hạng khác không của chúng trùng nhau, kể cả số lần xuất hiện. Một danh sách hữu hạn có thể được đưa về thứ tự bất kỳ bằng các phép đổi chỗ hai phần tử kề nhau. Mỗi phép đổi chỗ giữ nguyên số các bảng Young lệch.
+*Hoán vị bất kỳ.* Chọn $N$ sao cho $\alpha_i = \beta_i = 0$ với mọi $i > N$. $N$ số hạng đầu của $\alpha$ và của $\beta$ là cùng các số theo một thứ tự khác, vì các số hạng khác 0 của chúng trùng nhau, kể cả số lần xuất hiện. Một danh sách hữu hạn có thể được đưa về thứ tự bất kỳ bằng các phép đổi chỗ hai phần tử kề nhau. Mỗi phép đổi chỗ giữ nguyên số các bảng Young lệch.
 :::
 
 Ánh xạ $T \mapsto T^*$ là **phép đối hợp Bender-Knuth** với $i$. Nó là một [[involution|phép đối hợp]] trên mọi bảng Young lệch có một hình dạng cho trước, chứ không phải một phép đối hợp [[sign-reversing-involution|đổi dấu]] như trong D2. Các điểm bất động của nó là các bảng Young có $a = b$ trong mọi hàng.

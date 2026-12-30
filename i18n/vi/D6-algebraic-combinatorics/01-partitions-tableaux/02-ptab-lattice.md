@@ -10,7 +10,7 @@ Mục này cố định ngôn ngữ của cả cuốn sách. Sau đó nó đặt
 
 ## Biểu đồ
 
-Ta viết một [[integer-partition|phân hoạch]] dưới dạng $\lambda = (\lambda_1, \lambda_2, \dots)$ với $\lambda_1 \geq \lambda_2 \geq \cdots$, và thêm các số không vào cuối khi cần, nên $\lambda_i = 0$ với $i > \ell(\lambda)$. Ở đây $\ell(\lambda)$ là số phần khác $0$. Cỡ của phân hoạch là $\lvert \lambda \rvert = \lambda_1 + \lambda_2 + \cdots$, và $\lambda \vdash n$ có nghĩa là $\lvert \lambda \rvert = n$. Phân hoạch rỗng $\emptyset$ có cỡ $0$. Một lũy thừa chỉ các phần bằng nhau: $(3, 1^2) = (3, 1, 1)$.
+Ta viết một [[integer-partition|phân hoạch]] dưới dạng $\lambda = (\lambda_1, \lambda_2, \dots)$ với $\lambda_1 \geq \lambda_2 \geq \cdots$, và thêm các số 0 vào cuối khi cần, nên $\lambda_i = 0$ với $i > \ell(\lambda)$. Ở đây $\ell(\lambda)$ là số phần khác $0$. Cỡ của phân hoạch là $\lvert \lambda \rvert = \lambda_1 + \lambda_2 + \cdots$, và $\lambda \vdash n$ có nghĩa là $\lvert \lambda \rvert = n$. Phân hoạch rỗng $\emptyset$ có cỡ $0$. Một lũy thừa chỉ các phần bằng nhau: $(3, 1^2) = (3, 1, 1)$.
 
 [[young-diagram|Biểu đồ Young]] của $\lambda$ (@def:symr-young-diagram) là tập các ô $(i, j)$ với $i \geq 1$ và $1 \leq j \leq \lambda_i$. Số thứ nhất là hàng, và các hàng đi xuống theo trang, như trong một ma trận. A8 cũng gọi chúng là các ô. Ta dùng cùng một chữ cho một phân hoạch và biểu đồ của nó, nên $c \in \lambda$ nói rằng $c$ là một ô của $\lambda$. Một tập hữu hạn các ô là một biểu đồ khi và chỉ khi, cùng với mỗi ô $(i, j)$, nó chứa mọi ô $(i', j')$ với $1 \leq i' \leq i$ và $1 \leq j' \leq j$. Phép đối xứng qua đường chéo chính cho biểu đồ của [[conjugate-partition|phân hoạch liên hợp]] $\lambda'$, và $\lambda'_j$ là độ dài của cột $j$ của $\lambda$.
 
