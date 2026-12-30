@@ -38,7 +38,7 @@ theo @thm:minp-cayley-hamilton. Cột $k$ của $S^{-1} A S$ chứa các tọa �
 
 Phần 2, tính duy nhất. Cho $S$ thỏa @eq:ctrb-controller-form. Theo @eq:ctrb-coordinates, $\mathcal{C}(A_c, e_n) = S^{-1} \mathcal{C}(A, b)$. Cả hai ma trận đều có hạng $n$, nên $S = \mathcal{C}(A, b) \, \mathcal{C}(A_c, e_n)^{-1}$, và không thể có $S$ nào khác.
 
-Phần 3. Các hàng của $z' = A_c z + e_n u$ là $z_k' = z_{k+1}$ với $k < n$ và $z_n' = -a_n z_1 - \dots - a_1 z_n + u$. Các hàng đầu cho $z_k = z_1^{(k-1)}$, nên $z_1$ có $n - 1$ đạo hàm liên tục, và $z_1^{(n-1)} = z_n$ liên tục tuyệt đối. Hàng cuối trở thành @eq:ctrb-order-n, với hầu hết $t$.
+Phần 3. Các hàng của $z' = A_c z + e_n u$ là $z_k' = z_{k+1}$ với $k < n$ và $z_n' = -a_n z_1 - \dots - a_1 z_n + u$. Các hàng đầu cho $z_k = z_1^{(k-1)}$, nên $z_1$ có $n - 1$ đạo hàm liên tục, và $z_1^{(n-1)} = z_n$ liên tục tuyệt đối. Hàng cuối trở thành @eq:ctrb-order-n, với hầu hết mọi $t$.
 :::
 
 Cặp $(A_c, e_n)$ là **dạng chính tắc điều khiển được** của $(A, b)$. Nó chỉ phụ thuộc vào $\chi_A$. Mọi cặp điều khiển được $(A, b)$ có cùng đa thức đặc trưng đều có cùng dạng điều khiển được, nên hai cặp như vậy liên hệ với nhau qua một phép đổi tọa độ duy nhất.

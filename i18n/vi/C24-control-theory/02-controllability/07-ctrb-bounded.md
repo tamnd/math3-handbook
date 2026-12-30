@@ -10,7 +10,7 @@ Xét $x' = x + u$ với $|u| \le 1$. Nếu $x(t) \ge 1$, thì $x' \ge 1 - 1 = 0$
 
 ## Các tập điểm xuất phát
 
-Trong mục này $U = [-1, 1]^m$, nên một điều khiển chấp nhận được trên $[0, T]$ là một hàm đo được $u$ với $|u_i(t)| \le 1$ với hầu hết $t$ và mọi $i$. Với $T > 0$, cho $\mathcal{N}_T$ là tập các trạng thái $x^0$ mà một điều khiển chấp nhận được đưa về $0$ trong thời gian $T$, và cho $\mathcal{N} = \bigcup_{T > 0} \mathcal{N}_T$. Hệ có **tính điều khiển được về không** với các điều khiển này nếu $\mathcal{N} = \mathbb{R}^n$. Theo @eq:ctrb-solution, $x(T) = 0$ có nghĩa là $x^0 = -\int_0^T e^{-As} B u(s) \, ds$. Vì $u \mapsto -u$ biến tập các điều khiển chấp nhận được lên chính nó,
+Trong mục này $U = [-1, 1]^m$, nên một điều khiển chấp nhận được trên $[0, T]$ là một hàm đo được $u$ với $|u_i(t)| \le 1$ với hầu hết mọi $t$ và mọi $i$. Với $T > 0$, cho $\mathcal{N}_T$ là tập các trạng thái $x^0$ mà một điều khiển chấp nhận được đưa về $0$ trong thời gian $T$, và cho $\mathcal{N} = \bigcup_{T > 0} \mathcal{N}_T$. Hệ có **tính điều khiển được về không** với các điều khiển này nếu $\mathcal{N} = \mathbb{R}^n$. Theo @eq:ctrb-solution, $x(T) = 0$ có nghĩa là $x^0 = -\int_0^T e^{-As} B u(s) \, ds$. Vì $u \mapsto -u$ biến tập các điều khiển chấp nhận được lên chính nó,
 $$ \mathcal{N}_T = \Big\{ \int_0^T e^{-As} B u(s) \, ds : u \text{ chấp nhận được trên } [0, T] \Big\} . $$ {#eq:ctrb-null-set}
 
 ::: lemma lem:ctrb-null-sets (Các tính chất của các tập điểm xuất phát) {lean="none: chưa có kế hoạch gắn với Lean"}

@@ -64,7 +64,7 @@ Tiêu chuẩn cần các giá trị phức của $\lambda$. Lấy $A = \begin{bm
 
 ## Phản hồi và các cặp tổng quát
 
-::: proposition prop:ctrb-generic (Tính điều khiển được dưới phản hồi và với hầu hết mọi cặp) {lean="none: chưa có kế hoạch gắn với Lean"}
+::: proposition prop:ctrb-generic (Tính điều khiển được khi thêm phản hồi, và với hầu hết mọi cặp) {lean="none: chưa có kế hoạch gắn với Lean"}
 1. Với mọi ma trận thực $K$ cỡ $m \times n$, hai cặp $(A, B)$ và $(A + BK, B)$ có cùng không gian tới được. Vậy cặp này điều khiển được khi và chỉ khi cặp kia điều khiển được.
 2. Với $n, m \ge 1$, tập các cặp điều khiển được là mở và trù mật trong không gian $\mathbb{R}^{n \times n} \times \mathbb{R}^{n \times m}$ của mọi cặp.
 :::

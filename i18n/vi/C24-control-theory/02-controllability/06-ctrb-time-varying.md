@@ -27,7 +27,7 @@ Hàm $\Phi$ liên tục, nên hàm dưới dấu tích phân bị chặn và đo
 
 Nếu $W$ khả nghịch, thì điều khiển trong phát biểu bị chặn và đo được, do đó chấp nhận được, và $Lu = W W^{-1} d = d$. Vậy nó đưa $x^0$ tới $x^1$.
 
-Nếu $W$ không khả nghịch, lấy $w \ne 0$ với $Ww = 0$. Khi đó $w^{\mathsf T} W w = 0$, nên $w^{\mathsf T} \Phi(t_1, s) B(s) = 0$ với hầu hết $s$, và $w^{\mathsf T} Lu = 0$ với mọi $u$. Từ $x^0 = 0$, mỗi điểm tới được đều trực giao với $w$, nên không tới được điểm $w$.
+Nếu $W$ không khả nghịch, lấy $w \ne 0$ với $Ww = 0$. Khi đó $w^{\mathsf T} W w = 0$, nên $w^{\mathsf T} \Phi(t_1, s) B(s) = 0$ với hầu hết mọi $s$, và $w^{\mathsf T} Lu = 0$ với mọi $u$. Từ $x^0 = 0$, mỗi điểm tới được đều trực giao với $w$, nên không tới được điểm $w$.
 :::
 
 Với $A$ và $B$ hằng trên $[0, T]$, ta có $\Phi(T, s) = e^{A(T - s)}$, và phép đổi biến $r = T - s$ cho $W(0, T) = W_T$. Mệnh đề này chứa @thm:ctrb-kalman (b), với một $T$.
@@ -67,10 +67,10 @@ Phần 2 cần dữ liệu giải tích. Một hàm $b$ thuộc lớp $C^\infty$
 
 Cho $X \subseteq \mathbb{R}^n$ mở và $f : X \times \mathbb{R}^m \to \mathbb{R}^n$ thuộc lớp $C^1$. Cho $\bar u$ chấp nhận được trên $[0, T]$ và $\bar x$ là nghiệm của $x' = f(x, \bar u)$ trên $[0, T]$. Hệ tuyến tính hóa dọc theo $(\bar x, \bar u)$ là @eq:ctrb-tv-system với
 $$ A(t) = D_x f(\bar x(t), \bar u(t)) , \qquad B(t) = D_u f(\bar x(t), \bar u(t)) . $$
-Các phần tử này bị chặn và đo được: $D f$ liên tục, và $(\bar x(t), \bar u(t))$ nằm trong một tập compact với hầu hết $t$.
+Các phần tử này bị chặn và đo được: $D f$ liên tục, và $(\bar x(t), \bar u(t))$ nằm trong một tập compact với hầu hết mọi $t$.
 
 ::: corollary cor:ctrb-local (Tính điều khiển được địa phương dọc theo một nghiệm) {lean="none: chưa có kế hoạch gắn với Lean"}
-Cho $U = \mathbb{R}^m$, và cho hệ tuyến tính hóa dọc theo $(\bar x, \bar u)$ điều khiển được trên $[0, T]$. Khi đó với mọi $\varepsilon > 0$, các điểm cuối $x(T)$ của những nghiệm xuất phát từ $x(0) = \bar x(0)$ với các điều khiển $u$, $\lVert u - \bar u \rVert_\infty < \varepsilon$, mà tồn tại trên $[0, T]$, lấp đầy một lân cận của $\bar x(T)$. Điều tương tự đúng khi $U \ne \mathbb{R}^m$ chứa hình cầu mở bán kính $\rho > 0$ tâm $\bar u(t)$ với hầu hết $t$, với mọi $\varepsilon \le \rho$.
+Cho $U = \mathbb{R}^m$, và cho hệ tuyến tính hóa dọc theo $(\bar x, \bar u)$ điều khiển được trên $[0, T]$. Khi đó với mọi $\varepsilon > 0$, các điểm cuối $x(T)$ của những nghiệm xuất phát từ $x(0) = \bar x(0)$ với các điều khiển $u$, $\lVert u - \bar u \rVert_\infty < \varepsilon$, mà tồn tại trên $[0, T]$, lấp đầy một lân cận của $\bar x(T)$. Điều tương tự đúng khi $U \ne \mathbb{R}^m$ chứa hình cầu mở bán kính $\rho > 0$ tâm $\bar u(t)$ với hầu hết mọi $t$, với mọi $\varepsilon \le \rho$.
 :::
 
 ::: proof
