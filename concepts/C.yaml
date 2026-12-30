@@ -9397,3 +9397,53 @@
   home: C21/03-nash-fixed-points/08-nfix-complexity
   prerequisites: [fixed-point]
   mathlib: none
+- id: nondegenerate-bimatrix-game
+  term:
+    en: nondegenerate bimatrix game
+    vi: trò chơi hai ma trận không suy biến
+  forms:
+    en: [nondegenerate game, nondegenerate games, degenerate game]
+    vi: [trò chơi không suy biến, trò chơi suy biến]
+  home: C21/04-computing-equilibria/02-lmkh-supports
+  prerequisites: [bimatrix-game, best-response]
+  mathlib: none
+- id: support-enumeration
+  term:
+    en: support enumeration
+    vi: liệt kê giá
+  forms:
+    en: [enumeration of supports]
+    vi: [phép liệt kê giá]
+  home: C21/04-computing-equilibria/02-lmkh-supports
+  prerequisites: [nash-equilibrium, bimatrix-game]
+  mathlib: none
+- id: best-response-polytope
+  term:
+    en: best-response polytope
+    vi: đa diện phản ứng tốt nhất
+  forms:
+    en: [best-response polytopes]
+    vi: [các đa diện phản ứng tốt nhất]
+  home: C21/04-computing-equilibria/03-lmkh-polytopes
+  prerequisites: [bimatrix-game, polytope]
+  mathlib: none
+- id: completely-labeled-pair
+  term:
+    en: completely labeled pair
+    vi: cặp đủ nhãn
+  forms:
+    en: [completely labeled, completely labeled pairs]
+    vi: [đủ nhãn, các cặp đủ nhãn]
+  home: C21/04-computing-equilibria/03-lmkh-polytopes
+  prerequisites: [best-response-polytope, nash-equilibrium]
+  mathlib: none
+- id: lemke-howson-algorithm
+  term:
+    en: Lemke-Howson algorithm
+    vi: thuật toán Lemke-Howson
+  forms:
+    en: [Lemke-Howson, Lemke-Howson path]
+    vi: [đường Lemke-Howson]
+  home: C21/04-computing-equilibria/04-lmkh-algorithm
+  prerequisites: [completely-labeled-pair, nondegenerate-bimatrix-game, simplex-method]
+  mathlib: none

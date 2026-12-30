@@ -1,0 +1,12 @@
+key: tsaknakisspirakis2008
+type: article
+authors: [Haralampos Tsaknakis, Paul G. Spirakis]
+title: An optimization approach for approximate Nash equilibria
+venue: Internet Mathematics
+volume: "5"
+number: "4"
+pages: 365-382
+year: 2008
+doi: 10.1080/15427951.2008.10129172
+open: false
+note: Known to us from its abstract, which gives a polynomial algorithm for a 0.3393-approximate Nash equilibrium of a bimatrix game.
