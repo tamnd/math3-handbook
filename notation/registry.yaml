@@ -664,6 +664,8 @@ symbols:
         meaning: 'the nerve N(U) of a cover U, the complex whose simplices are the finite sets of members with a common point'
       - scope: C23/01-single-population
         meaning: 'the size at time t of a population with random births and deaths'
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the nerve of a category, as N(\mathcal{C})'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -1301,6 +1303,8 @@ symbols:
         concept: hardy-space-circle
       - scope: G14/11-characteristic-p
         meaning: 'the polynomial ((x + y)^p - x^p - y^p)/p with integer coefficients'
+      - scope: C23/02-competing-species
+        meaning: 'the product of the three sizes in the May-Leonard system'
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -1683,6 +1687,8 @@ symbols:
         meaning: 'the set of keys to store'
       - scope: F12/04-archimedes-and-apollonius
         meaning: 'the area of a segment of a parabola'
+      - scope: C23/02-competing-species
+        meaning: 'the sum of the three sizes in the May-Leonard system'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -2037,6 +2043,8 @@ symbols:
         meaning: 'the seat of person 1 in a seating at a round table'
       - scope: C23/01-single-population
         meaning: 'the product of the growth rate and the delay'
+      - scope: C23/02-competing-species
+        meaning: 'the effect of the next species in the May-Leonard system'
 
   # S22 Chapter 11
 
@@ -2150,6 +2158,8 @@ symbols:
     concept: modulus
     volume: S23
     local:
+      - scope: D6/01-partitions-tableaux
+        meaning: 'the sum of the entries of a reverse plane partition \pi, as |\pi|'
       - scope: A14/05-ordered-groups-holder
         meaning: 'the absolute value max(h, -h), or max(g, g^{-1}), of an element of an ordered group, as |h|'
       - scope: T5/10-positive-characteristic
@@ -2314,6 +2324,8 @@ symbols:
         meaning: 'the plane without the half-lines (-\infty, 0] and [1, \infty)'
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the number \varepsilon^2/2 - \varepsilon^3/3 in the bounds on k'
+      - scope: D6/01-partitions-tableaux
+        meaning: 'the map that removes a cell from a partition in all possible ways'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -3385,6 +3397,8 @@ symbols:
         meaning: the multiplication-by-n map [n] of an elliptic curve, P to nP
       - scope: F10
         meaning: 'the chain 0 < 1 < ... < n - 1 as a category, with one arrow from d to c when d <= c'
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the ordered set {0, 1, ..., n} of the vertices of an n-simplex'
   - latex: 'A^{k}'
     meaning: the set of words of length k over the alphabet A
     concept: word
@@ -4356,6 +4370,8 @@ symbols:
         meaning: 'a smooth function with e^\psi at least the squares of the slopes of all cut-off functions'
       - scope: D13/12-hyperplane-arrangements
         meaning: 'an affine bijection from \mathbb{K}^{n-1} onto a hyperplane H'
+      - scope: C23/02-competing-species
+        meaning: 'the Dulac function of the Rosenzweig-MacArthur model'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -4793,6 +4809,8 @@ symbols:
         concept: witt-vectors-length-two
       - scope: F11/10-freudenthal-suspension
         meaning: 'the suspension unit map X \to \Omega(\Sigma X, \mathrm{N}), x \mapsto m_x \bullet m_{x_0}^{-1}'
+      - scope: C23/02-competing-species
+        meaning: 'the rate at which eaten prey turns into predators'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -5275,6 +5293,8 @@ symbols:
       - scope: F11/09-covering-types-hopf-fibration
         meaning: 'the classical map S^3 \to S^2 of Hopf, h(z, w) = (2 z \bar w, |z|^2 - |w|^2)'
         concept: hopf-map
+      - scope: C23/02-competing-species
+        meaning: 'the functional response x/(1 + x)'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -5398,6 +5418,8 @@ symbols:
         meaning: 'the number of inversions of a permutation w'
       - scope: A18
         meaning: 'the left annihilator of a subset X of a ring, the set of r with rx = 0 for all x in X, as \ell(X)'
+      - scope: D6
+        meaning: 'the number of nonzero parts of a partition \lambda, as \ell(\lambda)'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -7949,6 +7971,8 @@ symbols:
         meaning: 'the height of the ball t, the load of its bin just after it is placed, as h(t)'
       - scope: D15/05-random-walks-electrical
         meaning: 'the edge expansion of $G$, as $h(G)$'
+      - scope: D6
+        meaning: 'the hook length of a cell c of a Young diagram, as h(c)'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -8317,6 +8341,8 @@ symbols:
       - scope: N23/13-jackson-and-bernstein
         meaning: 'the constant of Bernstein, the limit of n E_n(|x|)'
         concept: bernstein-constant
+      - scope: C23/02-competing-species
+        meaning: 'the effect of the second next species in the May-Leonard system'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -8697,6 +8723,8 @@ symbols:
         meaning: 'the weighted degree of the vertex i'
       - scope: D13/09-geometric-lattices
         meaning: 'the number of neighbours of v_i among v_{i+1}, ..., v_n in a perfect elimination order'
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the i-th face of a simplicial set, from X_n to X_{n-1}'
   - latex: 'f_i'
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
@@ -8787,6 +8815,8 @@ symbols:
     concept: t-distribution
     volume: P2
     local:
+      - scope: D6/01-partitions-tableaux
+        meaning: 'the number t_n of permutations w of n letters with w^2 = 1'
       - scope: C4/07-acceleration
         meaning: 'the sequence t_k of Nesterov''s method, t_0 = 1 and t_{k+1} = (1 + sqrt(1 + 4 t_k^2))/2'
       - scope: C5/09-spectral-clustering
@@ -9397,6 +9427,8 @@ symbols:
     local:
       - scope: C6/01-lti-systems
         meaning: 'the transform of a signal, the sum of x[n] e^{-in omega} over n, as hat x(omega)'
+      - scope: C23/02-competing-species
+        meaning: 'the break-even prey level of the predator'
   # P2 Statistics, Chapter 6
   - latex: 'H_1'
     meaning: the alternative hypothesis of a test, the statement that the parameter lies in the set Theta_1
@@ -12383,6 +12415,8 @@ symbols:
         meaning: 'the fishing effort, the fraction of the stock caught per unit of time'
       - scope: G25/01-projective-plane-axioms
         meaning: the group of the elations with a given axis together with 1
+      - scope: C23/02-competing-species
+        meaning: 'the inner equilibrium of a planar model'
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -14058,6 +14092,8 @@ symbols:
         meaning: 'the size 2^u of the finite field of the AMS sketch'
       - scope: C23/01-single-population
         meaning: 'the scaled carrying capacity of the budworm model'
+      - scope: C23/02-competing-species
+        meaning: 'the dilution rate of a chemostat'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -14203,6 +14239,8 @@ symbols:
         meaning: 'the number of cells of a table, or of bits of a Bloom filter'
       - scope: D15/05-random-walks-electrical
         meaning: 'the number of edges'
+      - scope: C23/02-competing-species
+        meaning: 'the vector of the death rates in the model of resources; in the predator model the largest rate of eating'
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -15625,6 +15663,8 @@ symbols:
         meaning: 'the depth of a sketch, its number of rows'
       - scope: F12/04-archimedes-and-apollonius
         meaning: 'the length of the diameter PP'' of an ellipse or a hyperbola'
+      - scope: C23/02-competing-species
+        meaning: 'the death rate of a predator'
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -16232,6 +16272,8 @@ symbols:
         concept: reduced-euler-characteristic
       - scope: D13/11-tutte-polynomial
         meaning: 'a finite abelian group, the values of a flow'
+      - scope: C23/02-competing-species
+        meaning: 'the heteroclinic cycle of the May-Leonard system'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -19286,6 +19328,8 @@ symbols:
       - scope: A14/07-free-algebras-hsp
         meaning: 'the set of the variables x_1, ..., x_n'
         concept: term-algebra
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the set of the n-simplices of a simplicial set X'
   - latex: '\mathfrak{S}'
     meaning: 'the Siegel set of SL(n, R)'
     concept: siegel-set
@@ -19320,6 +19364,8 @@ symbols:
         meaning: 'the generator of a Feller semigroup'
       - scope: C23/01-single-population
         meaning: 'the threshold of an Allee effect'
+      - scope: C23/02-competing-species
+        meaning: 'the matrix of interactions of a Lotka-Volterra system of n species'
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12
@@ -22798,6 +22844,9 @@ symbols:
     meaning: 'the angle at which the quotient of Goemans and Williamson is smallest, about 133.56 degrees'
     concept: random-hyperplane-rounding
     volume: C7
+    local:
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the map X_n -> X_m of a simplicial set given by an order-preserving map \theta from [m] to [n]'
   # N23 Special Functions, Asymptotics and Approximation, Chapter 10
   - latex: 'I^\alpha f'
     meaning: 'the fractional integral of order \alpha > 0 of f, the integral of (t - u)^{\alpha - 1} f(u)/\Gamma(\alpha) over (0, t)'
@@ -23198,6 +23247,8 @@ symbols:
         meaning: 'the potential of a Langevin diffusion'
       - scope: D15/03-randomized-hashing
         meaning: 'the set of all keys'
+      - scope: D6/01-partitions-tableaux
+        meaning: 'the map that adds a cell to a partition in all possible ways'
   - latex: '\mathrm{P}\Gamma\mathrm{L}_2(.)'
     meaning: 'the group generated by \mathrm{PGL}_2(q) and the map x to x^p on the projective line over the field with q elements'
     volume: A15
@@ -25291,8 +25342,43 @@ symbols:
     meaning: 'the Rezk completion of \mathcal{A}, made of presheaves merely isomorphic to representable ones'
     concept: rezk-completion
     volume: F11
+  # D6 Algebraic Combinatorics, Chapter 1
+  - latex: '\mathbb{Y}'
+    meaning: "Young's lattice, the set of all partitions, ordered by containment of diagrams"
+    concept: young-lattice
+    volume: D6
+  - latex: '\lambda/\mu'
+    meaning: 'the skew diagram of the cells of \lambda that are not in \mu'
+    concept: skew-diagram
+    volume: D6
+  - latex: 'K_{\lambda/\mu, \alpha}'
+    meaning: 'the number of skew tableaux of shape \lambda/\mu and weight \alpha'
+    concept: skew-tableau
+    volume: D6
+  - latex: 'f^{\lambda/\mu}'
+    meaning: 'the number of standard tableaux of the skew shape \lambda/\mu'
+    concept: skew-tableau
+    volume: D6
+  - latex: '\sigma_m'
+    meaning: 'the staircase (m, m - 1, ..., 1)/(m - 2, ..., 1), a skew diagram with 2m - 1 cells'
+    concept: skew-diagram
+    volume: D6
+  # F11 Homotopy Type Theory, Chapter 12
+  - latex: '\Lambda^{.}_{.}'
+    meaning: 'a horn: the faces of an n-simplex but the k-th, with equal common faces'
+    volume: F11
+  - latex: '\Phi_B'
+    meaning: 'the map that sends f : C -> B to the pair of f(base) and the image of the loop'
+    volume: F11
   # A17 Matrix Analysis, Chapter 1
   - latex: 'D_{.}'
     meaning: 'the defect (I - A^* A)^{1/2} of a contraction A, as D_A'
     concept: unitary-dilation
     volume: A17
+  # C23 Mathematical Biology, Chapter 2
+  - latex: 'y'
+    meaning: 'the size of a second species at time t, a real number'
+    volume: C23
+  - latex: '\mathbf{x}^*'
+    meaning: 'an inner equilibrium of a Lotka-Volterra system, with all coordinates positive'
+    volume: C23
