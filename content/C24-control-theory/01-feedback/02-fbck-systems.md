@@ -43,7 +43,7 @@ So a life can end only before the control ends, and then by an escape. The theor
 The proof has four steps. Step 1 bounds $f$ and its Lipschitz constant in $x$ near a compact set, for $|u| \le r$. Step 2 finds a solution near each start by Banach's fixed point theorem, on an interval whose length depends only on these bounds. Step 3 proves uniqueness. Step 4 joins the solutions, and uses the length of Step 2 at the end of the life.
 
 ::: proof
-*Step 1.* Let $[a, b] \subseteq J$ be compact, let $r \ge \operatorname{ess\,sup}_{[a, b]} |u|$, and let $K \subseteq X$ be compact. The distance to $\mathbb{R}^n \setminus X$ is continuous and positive on $K$, so there is a $\rho > 0$ with $K_\rho = \{ y : \operatorname{dist}(y, K) \le \rho \} \subseteq X$. The set $K_\rho$ is closed and bounded, so it is compact. Put
+*Step 1.* Let $[a, b] \subseteq J$ be compact, let $r \ge \operatorname{ess\,sup}_{[a, b]} |u|$, and let $K \subseteq X$ be compact. If $X = \mathbb{R}^n$, take $\rho = 1$. Otherwise the distance to $\mathbb{R}^n \setminus X$ is continuous and positive on $K$. So there is a $\rho > 0$ with $K_\rho = \{ y : \operatorname{dist}(y, K) \le \rho \} \subseteq X$. The set $K_\rho$ is closed and bounded, so it is compact. Put
 $$ \begin{aligned} M &= 1 + \max \{ |f(y, v)| : y \in K_\rho , \ |v| \le r \} , \\ L &= 1 + \max \{ \lVert D_x f(y, v) \rVert : y \in K_\rho , \ |v| \le r \} . \end{aligned} $$
 Let $\xi \in K$, $y, z \in \overline{B}(\xi, \rho)$ and $|v| \le r$. The convex ball $\overline{B}(\xi, \rho)$ lies in $K_\rho$, so @thm:bder-mean-value for $y \mapsto f(y, v)$ gives
 $$ |f(y, v) - f(z, v)| \le L |y - z| . $$ {#eq:fbck-lipschitz}

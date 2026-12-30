@@ -1,0 +1,10 @@
+key: bechhoefer2021
+type: book
+authors: [John Bechhoefer]
+title: Control Theory for Physicists
+publisher: Cambridge University Press
+year: 2021
+isbn: 978-1-107-00118-3
+doi: 10.1017/9780511734809
+open: false
+note: Control for physicists, from a historical introduction and dynamical systems to time-domain, frequency-domain, robust and optimal control. A chapter with the title "Limits to Control" treats what no controller can do.
