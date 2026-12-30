@@ -8192,6 +8192,100 @@
     vi: thuật toán RNC tìm cặp ghép
   home: D15/04-fingerprints-identity-testing/07-fing-mvv
   prerequisites: [isolation-lemma, tutte-matrix, edmonds-matrix, cofactor, las-vegas-algorithm]
+- id: commute-time
+  term:
+    en: commute time
+    vi: thời gian khứ hồi
+  forms:
+    en: [commute times]
+  home: D15/05-random-walks-electrical/02-rwg-walks
+  prerequisites: [hitting-time, simple-random-walk]
+- id: cover-time
+  term:
+    en: cover time
+    vi: thời gian phủ
+  forms:
+    en: [cover times]
+  home: D15/05-random-walks-electrical/03-rwg-cover
+  prerequisites: [simple-random-walk, hitting-time]
+- id: electrical-network
+  term:
+    en: electrical network
+    vi: mạng điện
+  forms:
+    en: [electrical networks]
+  home: D15/05-random-walks-electrical/04-rwg-electrical
+  prerequisites: [simple-graph, harmonic-function-chain]
+- id: effective-resistance
+  term:
+    en: effective resistance
+    vi: điện trở hiệu dụng
+  forms:
+    en: [effective resistances]
+  home: D15/05-random-walks-electrical/04-rwg-electrical
+  prerequisites: [electrical-network]
+- id: thomson-principle
+  term:
+    en: Thomson's principle
+    vi: nguyên lý Thomson
+  forms:
+    en: [principle of Thomson]
+  home: D15/05-random-walks-electrical/04-rwg-electrical
+  prerequisites: [effective-resistance]
+- id: rayleigh-monotonicity
+  term:
+    en: Rayleigh monotonicity
+    vi: tính đơn điệu Rayleigh
+  forms:
+    en: [monotonicity of Rayleigh]
+  home: D15/05-random-walks-electrical/04-rwg-electrical
+  prerequisites: [thomson-principle]
+- id: matthews-bound
+  term:
+    en: Matthews bound
+    vi: cận Matthews
+  forms:
+    en: [bounds of Matthews, Matthews bounds]
+  home: D15/05-random-walks-electrical/05-rwg-commute
+  prerequisites: [cover-time, hitting-time]
+- id: lollipop-graph
+  term:
+    en: lollipop graph
+    vi: đồ thị kẹo mút
+  forms:
+    en: [lollipop graphs]
+  home: D15/05-random-walks-electrical/05-rwg-commute
+  prerequisites: [complete-graph, path-graph]
+- id: schoning-algorithm
+  term:
+    en: Schöning's algorithm
+    vi: thuật toán Schöning
+  forms:
+    en: [algorithm of Schöning]
+  home: D15/05-random-walks-electrical/06-rwg-sat
+  prerequisites: [cnf-sat, simple-random-walk]
+- id: aldous-broder-algorithm
+  term:
+    en: Aldous-Broder algorithm
+    vi: thuật toán Aldous-Broder
+  home: D15/05-random-walks-electrical/07-rwg-aldous-broder
+  prerequisites: [spanning-tree, cover-time]
+- id: loop-erased-random-walk
+  term:
+    en: loop-erased random walk
+    vi: bước ngẫu nhiên xóa vòng
+  forms:
+    en: [loop-erased walk, loop-erasure]
+  home: D15/05-random-walks-electrical/08-rwg-wilson
+  prerequisites: [simple-random-walk]
+- id: wilson-algorithm
+  term:
+    en: Wilson's algorithm
+    vi: thuật toán Wilson
+  forms:
+    en: [algorithm of Wilson]
+  home: D15/05-random-walks-electrical/08-rwg-wilson
+  prerequisites: [loop-erased-random-walk, spanning-tree]
 - id: order-dimension
   term:
     en: dimension of a poset

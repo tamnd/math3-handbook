@@ -1,0 +1,6 @@
+# The labels of figs/F12/f12-eucl-lune.py in Vietnamese.
+'$O$': '$O$'
+'$A$': '$A$'
+'$B$': '$B$'
+alt:
+  f12-eucl-lune: "Một phần tư hình tròn có tâm O và hai bán kính OA và OB vuông góc với nhau. Dây cung AB là cạnh của hình vuông nội tiếp. Một nửa đường tròn dựng trên AB phình ra ngoài, vượt quá cung AB. Hình trăng khuyết nằm giữa nửa đường tròn và cung được tô màu, và tam giác AOB được tô một màu khác."

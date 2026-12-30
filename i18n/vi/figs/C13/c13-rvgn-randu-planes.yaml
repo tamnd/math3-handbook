@@ -1,0 +1,3 @@
+# The alt text of figs/C13/c13-rvgn-randu-planes.py in Vietnamese.
+alt:
+  c13-rvgn-randu-planes: "Hai đồ thị chấm điểm, trục ngang từ âm 6 đến 10 và trục dọc từ 0 đến 1.6. Bên trái, cho RANDU: 3000 chấm nằm trên 15 đường thẳng đứng tại các số nguyên từ âm 5 đến 9. Bên phải, cho SplitMix64: 3000 chấm lấp đầy một dải hình thấu kính, không có đường thẳng nào."
