@@ -136,6 +136,6 @@ A component is oriented on its own. A tree with $n$ vertices has $n - 1$ edges, 
 
 1. The word before the step has no square, so a new square ends at the new symbol. Erasing the second half $x$ leaves a prefix of the old word, which has no square.
 2. Go back from the end. If step $s$ erased $h$ symbols, the word after it ends with $x$, and the erased symbols are the last $h$ symbols of that word. The drawn symbol is the last symbol before the erasure.
-3. The record has $M$ letters $\mathsf{U}$ and $M - \ell$ letters $\mathsf{D}$, so there are at most $\binom{2M-\ell}{M}$ records. Each step down in $\ell$ divides by $\frac{2M - \ell + 1}{M - \ell + 1} \ge 2$.
+3. The record has $M$ letters $\mathsf{U}$ and $M - \ell$ letters $\mathsf{D}$, so there are at most $\binom{2M-\ell}{M}$ records. Each step up in $\ell$, from $\ell - 1$ to $\ell$, divides the bound by $\frac{2M - \ell + 1}{M - \ell + 1} \ge 2$, so $\binom{2M-\ell}{M} \le \binom{2M}{M}2^{-\ell}$.
 4. The final words of length $\ell$ number at most $4^\ell$. The codes number at most $\sum_{\ell < n}\binom{2M}{M}2^{-\ell}4^\ell < \binom{2M}{M}2^n$, among $4^M$ equally likely draws. So the probability is less than $2^n/\sqrt{3M + 1}$, which tends to $0$. So some run reaches length $n$.
 :::
