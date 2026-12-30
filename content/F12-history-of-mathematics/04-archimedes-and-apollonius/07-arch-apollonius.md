@@ -9,7 +9,7 @@ Apollonius was born at Perga, and he lived in the reign of Ptolemy Euergetes, 24
 Propositions I.11 to I.13 take a cone, a triangle through its axis, and a plane that cuts the cone [@heath1896, pp. 8-12]. The plane meets the triangle in a diameter $PM$ of the section, with the vertex $P$. A chord $QQ'$ of the section, parallel to a fixed direction, is bisected by the diameter at $V$. Heath calls $QV$ an ordinate and $PV$ its abscissa. Apollonius fixes a line $PL$ at right angles to $PM$, with a length that the cone gives.
 
 - In I.11 the diameter is parallel to a side of the triangle. Then $QV^2 = PL \cdot PV$. The square on the ordinate is a rectangle applied to $PL$, so the section is called a parabola (p. 9).
-- In I.12 the diameter meets the other side of the triangle beyond the apex, at $P'$. The square on the ordinate is a rectangle on $PL$ that overlaps $PL$, and the section is called a hyperbola (p. 10).
+- In I.12 the diameter meets the other side of the triangle beyond the apex, at $P'$. The square on the ordinate is a rectangle on $PL$ that exceeds $PL$, and the section is called a hyperbola (p. 10).
 - In I.13 the diameter meets both sides, at $P$ and $P'$. The rectangle falls short of $PL$, and the section is called an ellipse (pp. 11-12).
 
 Heath writes: "The fixed straight line PL is called the latus rectum" (p. 9). The **latus rectum** of a section is the line $PL$, and we write $\ell$ for its length; Heath writes $p$. The equation of a conic in this form, with the square on the ordinate compared to a rectangle on the latus rectum, is the **symptom of a conic**.

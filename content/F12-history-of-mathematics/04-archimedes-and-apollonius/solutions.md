@@ -55,7 +55,7 @@ title: Solutions
 
 ::: answer chk:arch-transmission
 1. The Method: Suidas alludes to it, and Heron's Metrica quotes three of its propositions [@heath1912, p. 6]. On Floating Bodies was known in Latin before the palimpsest was found.
-2. Only some of his works survive. Before 1906 no surviving work showed the mechanical method, but Archimedes used it.
+2. Only some of his works survive. Before 1906 no surviving work showed the mechanical method as a way of finding results, but Archimedes used it.
 :::
 
 ## Exercises

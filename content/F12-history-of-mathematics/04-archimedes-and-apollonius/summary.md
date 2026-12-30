@@ -19,4 +19,4 @@ title: Summary
 | $S$ | the area of a segment of a parabola | @sec:arch-quadrature |
 | $\Pi_k$ | the area of the inscribed polygon after $k$ rounds | @sec:arch-quadrature |
 | $\ell$ | the latus rectum of a conic | @sec:arch-apollonius |
-| $d$ | the length of the diameter PP' of an ellipse or a hyperbola | @sec:arch-apollonius |
+| $d$ | the length of the diameter $PP'$ of an ellipse or a hyperbola | @sec:arch-apollonius |
