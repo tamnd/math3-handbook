@@ -1,7 +1,7 @@
 ---
 title: "Hàm hữu tỉ"
 source: content/N23-special-functions-asymptotics-approximation/12-best-uniform-approximation/08-chba-rational.md
-source_hash: "3abdcb0e"
+source_hash: "36ce96e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,8 +10,11 @@ reviewed_by: ""
 
 Thương của hai đa thức tốn một khối lượng tính toán gần bằng một đa thức có cùng số hệ số. Đối với các hàm trơn, thương này thường chỉ tốt hơn một ít. Ở gần một điểm góc hay một cực điểm, nó tốt hơn nhiều.
 
-::: definition def:chba-type (Kiểu) {lean="none: Mathlib có trường các hàm hữu tỉ dưới tên RatFunc, nhưng không có kiểu theo nghĩa này; định nghĩa này sẽ có cùng với tệp Lean của tập này"}
+::: definition def:chba-type (Kiểu)
 Cho $m, n \ge 0$. Ta nói rằng một hàm hữu tỉ $r$ có **kiểu của hàm hữu tỉ** là $(m, n)$, hay có kiểu $(m, n)$, nếu $r = \frac pq$ với các đa thức thực $p$ bậc nhiều nhất là $m$ và $q \ne 0$ bậc nhiều nhất là $n$. Tử số được viết trước.
+:::
+
+::: lean def:chba-type
 :::
 
 Một hàm có kiểu $(m, n)$ cũng có mọi kiểu $(m', n')$ với $m' \ge m$ và $n' \ge n$. Cho $r = \frac pq \ne 0$ ở dạng tối giản, tức là $p$ và $q$ không có nhân tử chung nào có bậc dương. *Số khuyết* của $r$ trong kiểu $(m, n)$ là $\min(m - \deg p, \; n - \deg q)$. Số khuyết của $r = 0$ là $n$.
@@ -26,11 +29,14 @@ Hàm $f = |x|$ có đa thức tốt nhất bậc 2 là $x^2 + \frac18$, với sa
 
 Đối với các đa thức, sai số $E_n(|x|)$ giảm như $\frac1n$ và không nhanh hơn, xem Mục 13.9. Năm 1964, Newman chỉ ra rằng các hàm hữu tỉ tốt hơn nhiều [@newman1964]. Ý tưởng là chọn một hàm bằng $|x|$ tại 0 và tại các điểm $\pm \xi^k$ dồn về 0 như một cấp số nhân.
 
-::: theorem thm:chba-newman (Newman) {lean="none: Mathlib không có định lý nào về xấp xỉ hữu tỉ; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:chba-newman (Newman)
 Cho $n \ge 5$, $\xi = e^{-1/\sqrt n}$, và
 $$ p(x) = \prod_{k=1}^{n-1} (x + \xi^k) , \qquad r(x) = x \, \frac{p(x) - p(-x)}{p(x) + p(-x)} . $$ {#eq:chba-newman}
 Khi đó $r$ là một hàm hữu tỉ có kiểu $(n, n)$, không có cực điểm trên $\mathbb{R}$, và
 $$ \big| \, |x| - r(x) \, \big| \le 3 \, e^{-\sqrt n} \qquad (-1 \le x \le 1) . $$
+:::
+
+::: lean thm:chba-newman
 :::
 
 Đây là **định lý Newman về xấp xỉ hữu tỉ**.

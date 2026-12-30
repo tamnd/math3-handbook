@@ -1,0 +1,12 @@
+key: chakrabortyvinodchandranmeel2022
+type: inproceedings
+authors: [Sourav Chakraborty, N. V. Vinodchandran, Kuldeep S. Meel]
+title: "Distinct elements in streams: an algorithm for the (text) book"
+booktitle: 30th Annual European Symposium on Algorithms (ESA 2022), LIPIcs 244
+publisher: Schloss Dagstuhl, Leibniz-Zentrum für Informatik
+year: 2022
+pages: "34:1-34:6"
+doi: 10.4230/LIPIcs.ESA.2022.34
+url: https://arxiv.org/abs/2301.10191
+open: true
+note: Estimates the number of distinct items by a sample that is halved when it is full, with no hash function. The arXiv version 2 of 2023 corrects the proof of Claim 4.

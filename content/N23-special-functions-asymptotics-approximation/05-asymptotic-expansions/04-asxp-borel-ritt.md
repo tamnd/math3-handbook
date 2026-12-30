@@ -6,11 +6,14 @@ title: Each series is an expansion
 
 The coefficients $(-1)^n n!$ of $S$ grow fast. Can they grow like $n^{n^2}$? Is there any condition on the numbers $a_n$ under which $\sum a_n z^n$ is the asymptotic expansion of some function? There is none, even for holomorphic functions.
 
-::: theorem thm:asxp-borel-ritt (Borel-Ritt theorem) {lean="none: Mathlib has no asymptotic expansions"}
+::: theorem thm:asxp-borel-ritt (Borel-Ritt theorem)
 Let $a_0, a_1, a_2, \dots$ be any complex numbers. Then there is a function $F$, holomorphic for $0 < |z| < 1$ and $|\arg z| < \pi$, with
 $$ F(z) \sim \sum_{n=0}^{\infty} a_n z^n \qquad (z \to 0) , $$
 uniformly for $|\arg z| < \pi$. One such function is, with the principal power,
 $$ F(z) = \sum_{n=0}^{\infty} a_n z^n \big( 1 - e^{-b_n z^{-1/3}} \big) , \qquad b_n = \frac{1}{1 + |a_n|} . $$ {#eq:asxp-ritt}
+:::
+
+::: lean thm:asxp-borel-ritt
 :::
 
 This is the **Borel-Ritt theorem**. The idea is to multiply each term by a factor that does two things. For fixed $n$ and $z \to 0$ the factor is so close to 1 that no power of $z$ sees the difference. For fixed $z$ and $n \to \infty$ the factor is so small that the series converges, because $b_n$ is small when $a_n$ is large. @fig:asxp-ritt shows three factors.

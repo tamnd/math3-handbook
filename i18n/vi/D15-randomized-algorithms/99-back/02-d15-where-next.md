@@ -34,7 +34,7 @@ Một thứ tự bộ phận có nhiều mở rộng tuyến tính. Brightwell v
 
 ## C5 Phân tích dữ liệu và C26 Đại số tuyến tính số ngẫu nhiên
 
-Chương 6 đã giữ một bản phác nhỏ của một vectơ các tần số, và Chương 7 đã đưa các điểm vào một không gian ít chiều. C5 và C26 lấy bản phác của các ma trận: chúng nhân một ma trận lớn với một ma trận ngẫu nhiên nhỏ, rồi giải các bài toán bình phương tối thiểu và tìm các xấp xỉ hạng thấp từ bản phác. Bạn cần các Chương 6 và 7.
+Chương 6 đã giữ một bản phác thảo nhỏ của một vectơ các tần số, và Chương 7 đã đưa các điểm vào một không gian ít chiều. C5 và C26 lấy bản phác thảo của các ma trận: chúng nhân một ma trận lớn với một ma trận ngẫu nhiên nhỏ, rồi giải các bài toán bình phương tối thiểu và tìm các xấp xỉ hạng thấp từ bản phác thảo. Bạn cần các Chương 6 và 7.
 
 ## Các sách khác
 

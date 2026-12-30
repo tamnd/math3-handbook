@@ -1,7 +1,7 @@
 ---
 title: "Sin và côsin"
 source: content/S24-precalculus/01-twelve-functions/03-twf-waves.md
-source_hash: "2a17d18b"
+source_hash: "9ff9a8dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Sau thêm một vòng nữa, quãng đường dài $t + 2\pi$ kết thúc tại 
 $$ \sin(x + 2\pi) = \sin x \quad \text{và} \quad \cos(x + 2\pi) = \cos x \quad \text{với mọi } x. $$
 Theo ngôn ngữ của S19, hai hàm số này tuần hoàn, và chu kỳ của chúng là $2\pi$: không có số dương nào nhỏ hơn có tính chất này. Đồ thị của mỗi hàm số lặp lại sau mỗi khoảng có độ dài $2\pi$.
 
-Điểm trên đường tròn có độ cao 0 khi nó nằm trên trục $x$, tại $(1, 0)$ hoặc $(-1, 0)$. Điều này xảy ra sau $0$, $\pi$, $2\pi$, ... nửa vòng, theo chiều nào cũng được. Vậy $\sin x = 0$ đúng khi $x = k\pi$ với $k$ là một số nguyên. Tương tự, $\cos x = 0$ khi điểm nằm trên trục $y$, tức là đúng khi $x = \frac{\pi}{2} + k\pi$ với $k$ là một số nguyên.
+Điểm trên đường tròn có độ cao 0 khi nó nằm trên trục $x$, tại $(1, 0)$ hoặc $(-1, 0)$. Điều này xảy ra sau $0$, $1$, $2$, ... nửa vòng, theo chiều nào cũng được, tức là tại các góc $0$, $\pm\pi$, $\pm 2\pi$, ... Vậy $\sin x = 0$ đúng khi $x = k\pi$ với $k$ là một số nguyên. Tương tự, $\cos x = 0$ khi điểm nằm trên trục $y$, tức là đúng khi $x = \frac{\pi}{2} + k\pi$ với $k$ là một số nguyên.
 
 ## Tính đối xứng
 

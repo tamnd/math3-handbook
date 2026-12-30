@@ -1,7 +1,7 @@
 ---
 title: "Mọi chuỗi đều là một khai triển"
 source: content/N23-special-functions-asymptotics-approximation/05-asymptotic-expansions/04-asxp-borel-ritt.md
-source_hash: "c1464b6f"
+source_hash: "8edc278f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,14 @@ reviewed_by: ""
 
 Các hệ số $(-1)^n n!$ của $S$ tăng nhanh. Chúng có thể tăng như $n^{n^2}$ không? Có cần điều kiện nào đối với các số $a_n$ để $\sum a_n z^n$ là khai triển tiệm cận của một hàm nào đó không? Không cần điều kiện nào, ngay cả đối với hàm chỉnh hình.
 
-::: theorem thm:asxp-borel-ritt (Định lý Borel-Ritt) {lean="none: Mathlib không có khai triển tiệm cận"}
+::: theorem thm:asxp-borel-ritt (Định lý Borel-Ritt)
 Cho $a_0, a_1, a_2, \dots$ là các số phức tùy ý. Khi đó có một hàm $F$, chỉnh hình với $0 < |z| < 1$ và $|\arg z| < \pi$, sao cho
 $$ F(z) \sim \sum_{n=0}^{\infty} a_n z^n \qquad (z \to 0) , $$
 đều với $|\arg z| < \pi$. Một hàm như vậy, với lũy thừa chính, là
 $$ F(z) = \sum_{n=0}^{\infty} a_n z^n \big( 1 - e^{-b_n z^{-1/3}} \big) , \qquad b_n = \frac{1}{1 + |a_n|} . $$ {#eq:asxp-ritt}
+:::
+
+::: lean thm:asxp-borel-ritt
 :::
 
 Đây là **định lý Borel-Ritt**. Ý tưởng là nhân mỗi số hạng với một thừa số làm được hai việc. Với $n$ cố định và $z \to 0$, thừa số gần 1 đến mức không lũy thừa nào của $z$ nhận ra sự khác biệt. Với $z$ cố định và $n \to \infty$, thừa số nhỏ đến mức chuỗi hội tụ, vì $b_n$ nhỏ khi $a_n$ lớn. @fig:asxp-ritt cho thấy ba thừa số.

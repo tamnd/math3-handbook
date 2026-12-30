@@ -1,7 +1,7 @@
 ---
 title: "Phép đếm và cấu trúc điển hình"
 source: content/D7-extremal-combinatorics/12-hypergraph-containers/06-hcon-counting.md
-source_hash: "dce1fd14"
+source_hash: "ea1ef1b5"
 translator: agent
 reviewed_by: ""
 ---

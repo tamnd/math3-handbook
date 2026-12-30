@@ -1,0 +1,11 @@
+key: baryossefetal2002
+type: inproceedings
+authors: [Ziv Bar-Yossef, T. S. Jayram, Ravi Kumar, D. Sivakumar, Luca Trevisan]
+title: Counting distinct elements in a data stream
+booktitle: "Randomization and Approximation Techniques in Computer Science (RANDOM 2002), Lecture Notes in Computer Science 2483"
+publisher: Springer
+year: 2002
+pages: 1-10
+doi: 10.1007/3-540-45726-7_1
+open: false
+note: Three algorithms that estimate the number of distinct items in a stream.

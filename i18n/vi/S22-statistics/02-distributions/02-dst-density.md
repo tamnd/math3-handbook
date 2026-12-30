@@ -1,7 +1,7 @@
 ---
 title: "Biểu đồ tần số ghép nhóm theo thang mật độ"
 source: content/S22-statistics/02-distributions/02-dst-density.md
-source_hash: "a43164ed"
+source_hash: "aaad9829"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Từ tháng 5 đến tháng 9 năm 1973, một trạm ở New York đo lượng 
 
 ## Rắc rối với các lớp không đều
 
-Nếu ta vẽ các tần số này thành chiều cao của các cột, ta được @fig:dst-unequal (a). Cột từ 60 đến 100 trông lớn bằng hai cột đầu cộng lại, và cột từ 100 đến 170 trông lớn hơn cột từ 40 đến 60. Nhưng chỉ có 7 ngày trên 100, còn 15 ngày nằm từ 40 đến 60. Mắt ta đánh giá một cột qua diện tích của nó, và một lớp rộng có diện tích lớn ngay cả khi các giá trị của nó rải thưa. Ở S13 mọi lớp có cùng độ rộng, nên diện tích của mỗi cột tỉ lệ với tần số của nó (@prop:dph-area). Với các độ rộng không bằng nhau, điều này không còn đúng.
+Nếu ta vẽ các tần số này thành chiều cao của các cột, ta được @fig:dst-unequal (a). Cột từ 60 đến 100 trông lớn hơn mỗi cột trong hai cột đầu, và cột từ 100 đến 170 trông lớn hơn cột từ 40 đến 60. Nhưng chỉ có 7 ngày trên 100, còn 15 ngày nằm từ 40 đến 60. Mắt ta đánh giá một cột qua diện tích của nó, và một lớp rộng có diện tích lớn ngay cả khi các giá trị của nó rải thưa. Ở S13 mọi lớp có cùng độ rộng, nên diện tích của mỗi cột tỉ lệ với tần số của nó (@prop:dph-area). Với các độ rộng không bằng nhau, điều này không còn đúng.
 
 ::: figure fig:dst-unequal {fig=s22-dst-unequal width=1}
 Số đo ozone của 116 ngày ở New York năm 1973 [@chambers1983]. (a) Vẽ số lần đếm thành chiều cao làm các lớp rộng trông quá lớn. (b) Theo thang mật độ, diện tích của mỗi cột là phần trăm của nó. Phần được tô, từ 30 đến 50 ppb, chiếm khoảng 22% tổng diện tích.

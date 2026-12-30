@@ -4,7 +4,7 @@ title: Roots and fixed points
 
 The intermediate value theorem turns a question about existence into two values with opposite signs. This section uses it three times: for roots of polynomials, for fixed points of maps, and for horizontal chords of a graph.
 
-A polynomial of even degree may have no real root, as $x^2 + 1$ shows. A polynomial of odd degree has one. For $p(x) = x^3 - 10x^2 - 5$ the values at $0$, $1$ and $5$ are all negative, but for large $x$ the term $x^3$ is larger than the others together, so $p(x) > 0$ there. For large negative $x$, $x^3$ is negative and again larger than the rest, so $p(x) < 0$.
+A polynomial of even degree may have no real root, as $x^2 + 1$ shows. A polynomial of odd degree has one. For $p(x) = x^3 - 10x^2 - 5$ the values at $0$, $1$ and $5$ are all negative, but for large $x$ the term $x^3$ is larger than the others together, so $p(x) > 0$ there. For negative $x$ with a large $|x|$, the term $x^3$ is negative and again larger in absolute value than the others together, so $p(x) < 0$.
 
 ::: proposition prop:odd-degree-root (Polynomials of odd degree have a real root)
 Let $p(x) = c_n x^n + c_{n-1} x^{n-1} + \dots + c_0$ with $n$ odd and $c_n \ne 0$. Then $p(c) = 0$ for some real $c$.

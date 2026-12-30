@@ -9,7 +9,7 @@ title: Summary
 5. Addition of vectors obeys the rules of addition of numbers, and $\overrightarrow{OA} - \overrightarrow{OB} = \overrightarrow{BA}$.
 6. The multiple $t\mathbf{v}$ has length $|t| \, \lVert \mathbf{v} \rVert$ and points the way of $\mathbf{v}$ or the opposite way, by the sign of $t$.
 7. A point $C$ is on the line $AB$ exactly when $\overrightarrow{AC} = t\overrightarrow{AB}$ for a number $t$.
-8. Two vectors that are not parallel reach every vector by a combination $a\mathbf{u} + b\mathbf{v}$, with unique numbers $a$ and $b$.
+8. Two nonzero vectors that are not parallel reach every vector by a combination $a\mathbf{u} + b\mathbf{v}$, with unique numbers $a$ and $b$.
 9. The midpoint $M$ of $AB$ has $\overrightarrow{OM} = \tfrac{1}{2}(\overrightarrow{OA} + \overrightarrow{OB})$, and the medians of a triangle meet two thirds of the way along each.
 
 ## Symbols

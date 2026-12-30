@@ -1,7 +1,7 @@
 ---
 title: "Quy tắc hình thang cho hàm tuần hoàn"
 source: content/N23-special-functions-asymptotics-approximation/02-euler-maclaurin/07-eums-trapezoid.md
-source_hash: "df10ebdf"
+source_hash: "be890960"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Nếu $f$ chỉnh hình trong một dải quanh trục thực, ta có thể tìm
 $$ \frac{1}{w - 1} = -1 - \frac{1}{w^{-1} - 1} , \qquad w \ne 0, 1 , $$ {#eq:eums-two-sides}
 với $w = e^{2\pi i n z}$, và ở nửa này phân số cuối nhỏ. Số $-1$ đứng giữa cho ra tích phân.
 
-::: theorem thm:eums-trapezoid-periodic (Quy tắc hình thang cho một hàm tuần hoàn) {lean="none: Mathlib chỉ có cận với đạo hàm cấp hai cho quy tắc này"}
+::: theorem thm:eums-trapezoid-periodic (Quy tắc hình thang cho một hàm tuần hoàn)
 Cho $a > 0$ và $M \ge 0$. Cho $f$ chỉnh hình trong dải $|\operatorname{Im} z| < a$, với $f(z + 1) = f(z)$ và $|f(z)| \le M$ trong dải đó. Khi đó với mỗi số nguyên $n \ge 1$
 $$ \Big| \frac1n \sum_{k=0}^{n-1} f \Big( \frac kn \Big) - \int_0^1 f(x) \, dx \Big| \le \frac{2M}{e^{2\pi a n} - 1} . $$ {#eq:eums-trapezoid-periodic}
 :::
@@ -25,6 +25,9 @@ $$ \frac1n \sum_{k=0}^{n-1} f \Big( \frac kn \Big) = \oint_{\partial R} \frac{f(
 Hàm dưới dấu tích phân có chu kỳ 1, nên các tích phân trên hai cạnh đứng triệt tiêu lẫn nhau. Gọi $\ell_-$ và $\ell_+$ là cạnh dưới và cạnh trên, cả hai đi từ trái sang phải. Trên $\ell_+$ ta dùng @eq:eums-two-sides, và được
 $$ \frac1n \sum_{k=0}^{n-1} f \Big( \frac kn \Big) = \int_{\ell_-} \frac{f(z)}{e^{2\pi i n z} - 1} \, dz + \int_{\ell_+} f(z) \, dz + \int_{\ell_+} \frac{f(z)}{e^{-2\pi i n z} - 1} \, dz . $$
 Tích phân của $f$ trên $\ell_+$ là $\int_0^1 f(x) \, dx$, theo định lý Cauchy và tính tuần hoàn. Trong hai tích phân kia, giá trị tuyệt đối của mẫu số ít nhất bằng $e^{2\pi b n} - 1$, và các đường lấy tích phân có độ dài 1. Vậy hiệu có giá trị tuyệt đối không vượt quá $2M / (e^{2\pi b n} - 1)$. Cho $b \to a$.
+:::
+
+::: lean thm:eums-trapezoid-periodic
 :::
 
 Số chữ số đúng tỉ lệ với $n$. Nếu $n$ tăng gấp đôi, cận xấp xỉ bằng bình phương của cận cũ. Theo biến $w = e^{2\pi i z}$, dải trở thành một hình vành khăn quanh đường tròn đơn vị, và các nút là các căn bậc $n$ của đơn vị. Đối với các hàm chỉnh hình trong một đĩa, N5 có một phát biểu tương tự trong @prop:cif-trapezoid-error.
@@ -55,7 +58,7 @@ Với một tích phân trên $\mathbb{R}$, không có đầu mút nào, và cũ
 Chu tuyến trong chứng minh của quy tắc hình thang. Hàm $f$ chỉnh hình ở giữa hai đường nét đứt $\operatorname{Im} z = \pm a$. Các cạnh ngang của hình chữ nhật nằm trên $\operatorname{Im} z = \pm b$ với $b < a$. Các cực điểm của $1/(e^{2\pi i z/h} - 1)$ là các nút $kh$, và mỗi cạnh đứng đi qua chính giữa hai nút.
 :::
 
-::: theorem thm:eums-trapezoid-line (Quy tắc hình thang trên đường thẳng) {lean="none: Mathlib chỉ có cận với đạo hàm cấp hai cho quy tắc này"}
+::: theorem thm:eums-trapezoid-line (Quy tắc hình thang trên đường thẳng)
 Cho $a > 0$ và $M \ge 0$, và cho $f$ chỉnh hình trong dải $|\operatorname{Im} z| < a$. Giả sử với mỗi $b \in (0, a)$ ta có $f(x + iy) \to 0$ khi $|x| \to \infty$, đều với $|y| \le b$. Giả sử với mỗi số thực $b$ thỏa mãn $|b| < a$ ta có $\int_{-\infty}^{\infty} |f(x + ib)| \, dx \le M$. Khi đó với mỗi $h > 0$, các tổng $\sum_{k=-K}^{L} f(kh)$ có giới hạn khi $K, L \to \infty$, và
 $$ \Big| h \sum_{k=-\infty}^{\infty} f(kh) - \int_{-\infty}^{\infty} f(x) \, dx \Big| \le \frac{2M}{e^{2\pi a / h} - 1} . $$ {#eq:eums-trapezoid-line}
 :::
@@ -68,6 +71,9 @@ $$ h \sum_{k=-K}^{L} f(kh) = \oint_{\partial R} f(z) \, g(z) \, dz . $$
 *Các cạnh ngang.* Trên cạnh dưới, $|g(z)| \le \frac{1}{e^{2\pi b/h} - 1}$. Trên cạnh trên, ta lại dùng @eq:eums-two-sides. Các tích phân trên toàn bộ hai đường thẳng hội tụ tuyệt đối theo giả thiết. Vậy giới hạn tồn tại, và
 $$ h \sum_{k=-\infty}^{\infty} f(kh) = \int_{\operatorname{Im} z = -b} f(z) g(z) \, dz + \int_{\operatorname{Im} z = b} f(z) \, dz + \int_{\operatorname{Im} z = b} \frac{f(z)}{e^{-2\pi i z/h} - 1} \, dz . $$
 Tích phân đầu và tích phân cuối có giá trị tuyệt đối không vượt quá $\frac{M}{e^{2\pi b/h} - 1}$. Tích phân ở giữa bằng $\int_{-\infty}^{\infty} f(x) \, dx$. Theo định lý Cauchy cho nửa trên của $R$, hiệu của hai tích phân này là giới hạn của các tích phân của $f$ trên hai đoạn đứng ngắn, và các tích phân đó tiến tới 0. Cho $b \to a$.
+:::
+
+::: lean thm:eums-trapezoid-line
 :::
 
 ::: remark rem:eums-line-hypotheses (Các giả thiết)

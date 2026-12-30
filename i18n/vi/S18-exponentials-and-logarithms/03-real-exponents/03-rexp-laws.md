@@ -1,7 +1,7 @@
 ---
 title: "Các quy tắc vẫn đúng"
 source: content/S18-exponentials-and-logarithms/03-real-exponents/03-rexp-laws.md
-source_hash: "3c4db1c9"
+source_hash: "5c82d79c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Ta đã xây dựng $b^x$ với $x$ thực sao cho quy tắc thứ tự vẫn đ
 
 ## Quy tắc thứ tự cho số mũ thực
 
-Ta cần một sự kiện về trục số: giữa hai số thực khác nhau luôn có một số hữu tỉ. Với $x < y$, hãy cắt phần thập phân của $y$ sau đủ nhiều chữ số. Số bị cắt là một phân số, nó không lớn hơn $y$, và nó lớn hơn $x$ khi ta cắt đủ muộn.
+Ta cần một sự kiện về trục số: giữa hai số thực khác nhau luôn có một số hữu tỉ. Với $x < y$, hãy làm tròn $y$ xuống đến $n$ chữ số thập phân. Chẳng hạn, với $n = 1$ ta được $1.4$ từ $1.41$, và $-1.5$ từ $-1.41$. Số đã làm tròn là một phân số, nó không lớn hơn $y$, và nó lớn hơn $x$ khi $n$ đủ lớn.
 
 ::: proposition prop:rexp-order-real (Quy tắc thứ tự cho số mũ thực)
 Cho $b > 1$, và cho $x < y$ là các số thực. Khi đó $b^x < b^y$.

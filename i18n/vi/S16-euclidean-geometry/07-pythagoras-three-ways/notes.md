@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S16-euclidean-geometry/07-pythagoras-three-ways/notes.md
-source_hash: "47654c72"
+source_hash: "83e70585"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ James A. Garfield công bố chứng minh của ông trên *New England Journal 
 
 Chương 8 dùng định lý cho các dây cung và tiếp tuyến của đường tròn, và Chương 10 trở lại các chứng minh bằng diện tích của chương này trên một nền móng vững chắc. Chương 12 dùng công thức khoảng cách @eq:pyt-distance cho các chứng minh bằng tọa độ. Với công thức này, điều kiện để hai đường thẳng vuông góc trở thành một điều kiện về hệ số góc của chúng.
 
-Trong S19, các công thức của @thm:pyt-acute-obtuse trở thành định lý côsin $c^2 = a^2 + b^2 - 2ab\cos C$, đúng với mọi tam giác và chứa định lý Pythagore như trường hợp $\cos 90^\circ = 0$. Trong S23, độ dài của một vectơ $(x_1, x_2, \ldots, x_n)$ trong một không gian có số chiều bất kỳ được định nghĩa là $\sqrt{x_1^2 + x_2^2 + \cdots + x_n^2}$, theo @prop:pyt-box. Trong số học, câu hỏi về các nghiệm nguyên của $x^n + y^n = z^n$ với $n \ge 3$ là định lý lớn Fermat. Năm 1994, Andrew Wiles chứng minh rằng không có nghiệm nào như vậy [@wiles1995].
+Trong S19, các công thức của @thm:pyt-acute-obtuse trở thành định lý côsin $c^2 = a^2 + b^2 - 2ab\cos C$, đúng với mọi tam giác và chứa định lý Pythagore như trường hợp $\cos 90^\circ = 0$. Trong S23, độ dài của một vectơ $(x_1, x_2, \ldots, x_n)$ trong một không gian có số chiều bất kỳ được định nghĩa là $\sqrt{x_1^2 + x_2^2 + \cdots + x_n^2}$, theo @prop:pyt-box. Trong số học, câu hỏi về các nghiệm nguyên dương của $x^n + y^n = z^n$ với $n \ge 3$ là định lý lớn Fermat. Năm 1994, Andrew Wiles chứng minh rằng không có nghiệm nào như vậy [@wiles1995].
 
 ## Các sách khác
 

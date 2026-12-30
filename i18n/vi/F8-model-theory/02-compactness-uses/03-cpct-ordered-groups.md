@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm với một thứ tự"
 source: content/F8-model-theory/02-compactness-uses/03-cpct-ordered-groups.md
-source_hash: "1f4df621"
+source_hash: "ae77c8b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phép cộng tương thích với thứ tự của các số nguyên: từ $x < 
 
 ::: definition def:cpct-orderable-group (Nhóm sắp thứ tự được)
 Một thứ tự tuyến tính $<$ trên một nhóm $G$ là *bất biến* nếu $x < y$ kéo theo $uxv < uyv$ với mọi $x, y, u, v \in G$. Một nhóm là một **nhóm sắp thứ tự được** nếu nó có một thứ tự tuyến tính bất biến.
+:::
+
+::: lean def:cpct-orderable-group
 :::
 
 Vậy cả phép nhân bên trái lẫn phép nhân bên phải đều phải giữ nguyên thứ tự. Với một nhóm abel, hai điều kiện này là một. Ta biết một thứ tự bất biến nếu ta biết các phần tử lớn hơn $1$, vì $x < y$ cũng có nghĩa là $1 < x^{-1}y$.
@@ -26,6 +29,9 @@ Vậy cả phép nhân bên trái lẫn phép nhân bên phải đều phải gi
 
 ::: proof
 Cho $<$ bất biến. Từ $1 < x$ và $1 < y$ suy ra $1 < x = x \cdot 1 < xy$. Nhân $x < 1$ với $x^{-1}$ ta được $1 < x^{-1}$, và ngược lại, nên tính chất 2 đúng. Nhân $1 < x$ với $g^{-1}$ ở bên trái và với $g$ ở bên phải ta được tính chất 3. Ngược lại, cho $P$ có ba tính chất ấy, và cho $x < y$ nghĩa là $x^{-1}y \in P$. Tính chất 2 nói rằng hai phần tử khác nhau so sánh được theo đúng một cách. Tính chất 1 cho tính bắc cầu, vì $x^{-1}z = (x^{-1}y)(y^{-1}z)$. Về tính bất biến, phần tử $(uxv)^{-1}(uyv) = v^{-1}(x^{-1}y)v$ thuộc $P$ theo tính chất 3. Hai cách xây dựng này ngược nhau.
+:::
+
+::: lean lem:cpct-cone
 :::
 
 ::: example ex:cpct-orders-z2 (Hai loại thứ tự trên $\mathbb{Z}^2$)
@@ -63,12 +69,18 @@ $$ c_g \prec c_h \to c_{ugv} \prec c_{uhv} \qquad \text{với mọi } g, h, u, v
 Theo tính compact, có một mô hình $\mathfrak{M}$ của $\Sigma$. Với $g, h \in G$, đặt $g < h$ nếu $\mathfrak{M} \models c_g \prec c_h$. Như trong @thm:cpct-order-extension, đây là một thứ tự tuyến tính trên $G$, và loại câu cuối cùng làm cho nó bất biến.
 :::
 
+::: lean prop:cpct-order-local
+:::
+
 ::: theorem thm:cpct-levi (Levi)
 Một nhóm abel là sắp thứ tự được khi và chỉ khi nó không xoắn.
 :::
 
 ::: proof
 Mỗi nhóm sắp thứ tự được đều không xoắn. Cho $G$ là nhóm abel không xoắn. Theo @prop:cpct-order-local, chỉ cần sắp thứ tự một nhóm con hữu hạn sinh $H$. Theo @cor:fab-torsion-free, nhóm $H$ đẳng cấu với $\mathbb{Z}^n$, với một $n$ nào đó. Cho $P$ là tập các phần tử của $\mathbb{Z}^n$ khác $0$ và có tọa độ khác $0$ đầu tiên là dương. Đây là thứ tự từ điển. Tổng của hai phần tử của $P$ thuộc $P$: ta xét vị trí đầu tiên mà một trong hai phần tử khác $0$. Tính chất 2 của @lem:cpct-cone đúng, vì $x$ và $-x$ có các tọa độ đối nhau, và tính chất 3 đúng vì nhóm là abel.
+:::
+
+::: lean thm:cpct-levi
 :::
 
 Chẳng hạn, nhóm cộng của $\mathbb{C}$ sắp thứ tự được, và mỗi không gian vectơ trên $\mathbb{Q}$ cũng vậy. Nhưng trường $\mathbb{C}$ không có thứ tự nào tương thích với cả hai phép toán, vì $-1$ là một bình phương.

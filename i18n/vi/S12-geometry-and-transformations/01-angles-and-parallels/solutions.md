@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S12-geometry-and-transformations/01-angles-and-parallels/solutions.md
-source_hash: "72c177f0"
+source_hash: "f731e5ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:apl-parallel-test
 1. Có, theo dấu hiệu nhận biết hai đường thẳng song song, @thm:apl-parallel-test.
-2. Không. Nếu hai đường thẳng song song, các góc trong cùng phía sẽ có tổng bằng $180^\circ$ theo @thm:apl-co-interior. Nhưng $88 + 93 = 181$.
+2. Không. Nếu hai đường thẳng song song, các góc trong cùng phía sẽ có tổng bằng $180^\circ$ theo @thm:apl-co-interior. Nhưng $88 + 93 = 181$. Hai đường thẳng gặp nhau ở phía kia của cát tuyến, nơi hai góc là $92^\circ$ và $87^\circ$, có tổng $179^\circ$.
 3. “Nếu một hình có bốn góc vuông thì nó là hình vuông.” Mệnh đề đảo sai: một hình chữ nhật $2$ cm nhân $5$ cm có bốn góc vuông nhưng không phải là hình vuông.
 4. $\angle CPE = 55^\circ + 25^\circ = 80^\circ$, với đường phụ $k$ và hai cặp góc so le trong.
 :::

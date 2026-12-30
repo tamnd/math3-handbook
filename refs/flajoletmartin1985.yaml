@@ -1,0 +1,12 @@
+key: flajoletmartin1985
+type: article
+authors: [Philippe Flajolet, G. Nigel Martin]
+title: Probabilistic counting algorithms for data base applications
+journal: Journal of Computer and System Sciences
+volume: 31
+number: 2
+year: 1985
+pages: 182-209
+doi: 10.1016/0022-0000(85)90041-8
+open: false
+note: Estimates the number of distinct items from the positions of the lowest one bits of hash values, with a full analysis of the mean and the standard error.
