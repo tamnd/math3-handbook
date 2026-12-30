@@ -1677,6 +1677,8 @@ symbols:
         meaning: 'the set of the nonzero squares of \mathbb{F}_q'
       - scope: D15/03-randomized-hashing
         meaning: 'the set of keys to store'
+      - scope: F12/04-archimedes-and-apollonius
+        meaning: 'the area of a segment of a parabola'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -2200,6 +2202,8 @@ symbols:
     local:
       - scope: A20/02-kac-moody-by-generators
         meaning: 'the Chevalley involution of g(A), with e_i -> -f_i, f_i -> -e_i and h -> -h on h'
+      - scope: C21
+        meaning: 'the modulus of continuity of a payoff on the square'
       - meaning: the exponent of matrix multiplication
         scope: A2/11-tensor-products
       - meaning: the invariant differential dx/(2y + a_1 x + a_3) of a Weierstrass equation
@@ -8342,6 +8346,8 @@ symbols:
         meaning: 'the number of balls until no bin is empty'
       - scope: C23/01-single-population
         meaning: 'the period of a season; also the time to collapse or to extinction'
+      - scope: F12/04-archimedes-and-apollonius
+        meaning: 'the area of the triangle inscribed in a segment of a parabola'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -8665,6 +8671,8 @@ symbols:
     concept: truncated-svd
     volume: C3
     local:
+      - scope: C21
+        meaning: 'the grid game of fineness k of a game on the square'
       - scope: G14/12-chow-groups
         meaning: 'the Chow group of a scheme X in dimension k, as A_k(X)'
         concept: chow-group
@@ -9200,6 +9208,8 @@ symbols:
     concept: one-point-compactification
     volume: G1
     local:
+      - scope: C21
+        meaning: 'the optimal strategies of player 1 in a zero-sum game, with Y^* for player 2'
       - meaning: the dual of a normed space X, the space of the bounded linear functionals on X with the operator norm
         scope: N7
       - scope: G7
@@ -14644,6 +14654,8 @@ symbols:
     concept: mayer-vietoris-homology
     volume: G5
     local:
+      - scope: C21
+        meaning: 'the Shapley operator of a discounted stochastic game'
       - scope: T3/10-large-sieve
         meaning: 'the number of integers up to N^2 without a prime factor above y'
       - scope: T8/05-gelfond-schneider
@@ -15385,6 +15397,8 @@ symbols:
         meaning: 'the function whose transform is \log \sigma'
       - scope: D15/06-streaming-sketches
         meaning: 'the copies in one mean'
+      - scope: F12/04-archimedes-and-apollonius
+        meaning: 'the latus rectum of a conic, the parameter of its symptom'
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -15534,6 +15548,8 @@ symbols:
         meaning: the diagonal of a row of Plimpton 322
       - scope: D15/06-streaming-sketches
         meaning: 'the depth of a sketch, its number of rows'
+      - scope: F12/04-archimedes-and-apollonius
+        meaning: 'the length of the diameter PP'' of an ellipse or a hyperbola'
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -20509,6 +20525,8 @@ symbols:
     concept: constraint-satisfaction-problem
     volume: D14
     local:
+      - scope: C21
+        meaning: 'the value of the mixed game of a matrix A, as \mathrm{val}(A)'
       - scope: D14/12-hardness-of-approximation
         meaning: 'the largest part of the edges of a label cover instance \Gamma that one labelling satisfies, as \mathrm{val}(\Gamma)'
   - latex: '\mathrm{UNSAT}(.)'
@@ -23085,6 +23103,8 @@ symbols:
     meaning: 'the group of the upper triangular matrices with ones on the diagonal in \mathrm{GL}_n(q)'
     volume: A15
     local:
+      - scope: C21
+        meaning: 'the payoff U(\mu, \nu) of two laws in a game on the square'
       - scope: P6/10-stochastic-control
         meaning: 'the control set, a closed subset of \mathbb{R}^k'
       - scope: P6/12-feynman-kac
@@ -24910,6 +24930,29 @@ symbols:
   - latex: 'X^\infty'
     meaning: 'the strategies that survive iterated elimination of strictly dominated strategies'
     concept: iterated-strict-dominance
+    volume: C21
+  # C21 Game Theory, Chapter 2
+  - latex: '\underline{v}'
+    meaning: 'the lower value of a zero-sum game, the supremum of what player 1 can guarantee'
+    concept: lower-value
+    volume: C21
+  - latex: '\overline{v}'
+    meaning: 'the upper value of a zero-sum game, the infimum of what player 2 can hold player 1 to'
+    concept: upper-value
+    volume: C21
+    local:
+      - scope: F2
+        meaning: 'the extension of a truth assignment v to all formulas, as \overline{v}'
+  - latex: 'G_\mu'
+    meaning: 'what the law \mu of player 1 gets against each pure strategy y of player 2 in a game on the square'
+    volume: C21
+  - latex: 'w^*'
+    meaning: 'the fixed point of the Shapley operator, the vector of the values of a discounted stochastic game'
+    concept: shapley-operator
+    volume: C21
+  - latex: 'f_A(t)'
+    meaning: 'the gap between the two guarantees of the empirical mixtures of fictitious play after t steps'
+    concept: fictitious-play
     volume: C21
   # A20 Kac-Moody Algebras, Chapter 4
   - latex: '\Delta^{\mathrm{re}}'

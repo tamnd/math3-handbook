@@ -63,7 +63,7 @@ We call the statement of @thm:rpp-desargues **Desargues's theorem** also when we
 The extended Moulton plane is a projective plane in which Desargues's theorem fails. So it is not isomorphic to $\mathbf{P}^2(F)$ for any field $F$.
 :::
 
-We do not give the proof that the Moulton plane is an affine plane [@moulton1902]. @fig:rpp-moulton shows a failed configuration, and @exr:rpp-moulton-fails checks one with exact numbers. Above the $x$-axis the lines of the Moulton plane are the usual lines, so a configuration there cannot fail. A failure needs a pair of sides of negative slope that meet below the axis.
+We do not give the proof that the Moulton plane is an affine plane [@moulton1902]. @fig:rpp-moulton shows a failed configuration, and @exr:rpp-moulton-fails checks one with exact numbers. Above the $x$-axis the lines of the Moulton plane are the usual lines, so a configuration there cannot fail. The same holds below the axis, where all lines are parts of usual lines too. So a failure needs points of the configuration on both sides of the axis, with $P$, $Q$ and $R$ counted.
 
 ::: figure fig:rpp-moulton {fig=g2-rpp-moulton width=0.85}
 A failed Desargues configuration in the Moulton plane. The triangles are in perspective from $O$. The sides of negative slope bend at the $x$-axis. The Moulton line through $P$ and $Q$, drawn dashed, misses $R$.

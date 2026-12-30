@@ -1,0 +1,7 @@
+# The labels of figs/C21/c21-zsum-stochastic.py in Vietnamese.
+'play': 'chơi'
+'win': 'thắng'
+'lose': 'thua'
+'Quit, Left: $1$': 'Bỏ cuộc, Trái: $1$'
+'Quit, Right: $0$': 'Bỏ cuộc, Phải: $0$'
+'Stay: $0$ or $1$': 'Ở lại: $0$ hoặc $1$'
