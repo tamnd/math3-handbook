@@ -40,7 +40,7 @@ The question on p. 364 asks for this for $N = 92$ and $N = 83$, and promises tha
 @fig:cnin-pell shows the path for 92. Each triple is a point near the line of its $k$, and division by 8 keeps the ratio $x/y$.
 
 ::: figure fig:cnin-pell {fig=f12-cnin-pell width=0.8}
-The triples of Brahmagupta's example for $N = 92$. A triple is drawn at $\log_{10} y$ across and $\log_{10}|x/y - \sqrt{92}|$ up. The slanted lines are $|k|/(2\sqrt{92}\,y^2)$ for $k = 1, 8, 64$. The dotted segment is the division by 8.
+The triples of Brahmagupta's example for $N = 92$. A triple is drawn at $\log_{10} y$ across and $\log_{10}|x/y - \sqrt{92}|$ up. The slanted lines are $|k|/(2\sqrt{92}\,y^2)$ for $k = 1, 8, 64$. The dots are $A = (10, 1, 8)$, $B = (192, 20, 64)$, $C = (24, 5/2, 1)$ and $D = (1151, 120, 1)$. The dotted segment is the division by 8.
 :::
 
 ## The cyclic method

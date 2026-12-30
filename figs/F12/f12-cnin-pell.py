@@ -43,27 +43,20 @@ for x, y, k in TRIPLES:
 
 ALT = ("A plot with log10 y across, from -0.2 to 2.6, and log10 of the distance from x/y to the square root of 92 up, "
        "from -6.5 to 0.5. Three parallel lines of slope -2 are marked k = 64, k = 8 and k = 1, from the top. Four dots: "
-       "(10, 1, 8) at about (0, -0.39) on the line k = 8; (192, 20, 64) at about (1.30, -2.08) on the line k = 64; "
-       "(24, 5/2, 1) at about (0.40, -2.08) on the line k = 1, joined to the previous dot by a level dotted segment "
-       "for the division by 8; and (1151, 120, 1) at about (2.08, -5.44) on the line k = 1.")
-
-LABELS = {8: "(10, 1, 8)", 64: "(192, 20, 64)"}
-
+       "A, which is (10, 1, 8), at about (0, -0.39) on the line k = 8; B, which is (192, 20, 64), at about (1.30, -2.08) "
+       "on the line k = 64; C, which is (24, 5/2, 1), at about (0.40, -2.08) on the line k = 1, joined to B by a level "
+       "dotted segment for the division by 8; and D, which is (1151, 120, 1), at about (2.08, -5.44) on the line k = 1.")
 
 @figure("f12-cnin-pell", size=(4.25, 2.6), aspect="auto", alt=ALT)
 def draw(c):
     c.axes(-0.2, 2.6, -6.5, 0.5, xlabel=r"\log_{10} y", ylabel=r"\log_{10}|x/y-\sqrt{92}|",
-           xticks=[0, 1, 2], yticks=[-6, -4, -2, 0])
+           xticks=[0, 1, 2], yticks=[-6, -4, -2, 0], origin=(-0.2, -6.5))
     for k in (1, 8, 64):
         u0 = max(-0.2, (math.log10(k / (2 * R)) - 0.5) / 2)
-        u1 = min(2.6, (math.log10(k / (2 * R)) + 6.5) / 2)
+        u1 = min(2.45, (math.log10(k / (2 * R)) + 6.5) / 2)
         c.segment((u0, line(k, u0)), (u1, line(k, u1)), color="muted", width=style.CONSTR)
         c.text((u1, line(k, u1)), f"k = {k}", pos="right", size="footnotesize")
     u64, v64 = DOTS[1][0], DOTS[1][1]
     c.segment((u64, v64), (DOTS[2][0], DOTS[2][1]), color="ink", width=style.CONSTR, dash="dotted")
-    for u, v, x, y, k in DOTS:
-        c.point((u, v), color="accent")
-    c.text((DOTS[0][0] + 0.08, DOTS[0][1]), "(10, 1, 8)", pos="right", size="footnotesize")
-    c.text((DOTS[1][0] + 0.08, DOTS[1][1]), "(192, 20, 64)", pos="right", size="footnotesize")
-    c.text((DOTS[2][0] + 0.03, DOTS[2][1] - 0.25), "(24, 5/2, 1)", pos="below right", size="footnotesize")
-    c.text((DOTS[3][0] - 0.08, DOTS[3][1]), "(1151, 120, 1)", pos="left", size="footnotesize")
+    for (u, v, x, y, k), name, where in zip(DOTS, "ABCD", (63, 63, 243, 243)):
+        c.point((u, v), name, pos=where, color="accent")
