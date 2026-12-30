@@ -50,7 +50,7 @@ Since $\mathcal{A}_Q$ has the morphisms of $\mathcal{A}$, the types $(a, s) \con
 The precategory $\mathcal{F}$ of @ex:sipr-precategory-examples has one object $n$ for each size. The functor $J : \mathcal{F} \to \mathsf{FinSet}$ sends $n$ to $\mathrm{Fin}(n)$ and each map to itself. It is fully faithful, since the morphisms are the same maps. It is essentially surjective, since an equivalence $X \simeq \mathrm{Fin}(n)$ gives an isomorphism $J(n) \cong X$. But $\mathcal{F}$ is not univalent (@ex:sipr-univalent-examples), and the conclusion of @thm:sipr-fully-faithful fails, as @fig:sipr-skeleton suggests.
 
 ::: figure fig:sipr-skeleton {fig=f11-sipr-skeleton width=0.85}
-The skeleton $\mathcal{F}$ and the finite sets. On the left, the objects $0, 1, 2, 3$ of $\mathcal{F}$; the exchange is an isomorphism $2 \cong 2$ but gives no loop at $2$. On the right, finite sets; the exchange of $\mathbf{2}$ gives the loop $\mathrm{ua}(\mathrm{exch})$. The functor $J$ sends $n$ to $\mathrm{Fin}(n)$.
+The skeleton $\mathcal{F}$ and the finite sets. On the left, the objects $0, 1, 2, 3$ of $\mathcal{F}$; the exchange is an isomorphism $2 \cong 2$ but gives no loop at $2$. On the right, finite sets; the exchange of $\mathrm{Fin}(2)$ gives the loop $\mathrm{ua}(\mathrm{exch})$. The functor $J$ sends $n$ to $\mathrm{Fin}(n)$.
 :::
 
 ::: proposition prop:sipr-skeleton (No inverse for the skeleton) {lean="none: the proof uses univalence, which contradicts the proof irrelevant equality of Lean; no tie in math3-lean yet"}
