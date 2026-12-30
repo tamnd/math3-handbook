@@ -33,7 +33,7 @@ reviewed_by: ""
 
 1. Đó là $e^{-1}(1_B)$, công thức của phần 1 cho phép toán $0$ ngôi.
 2. Phép toán mới là $\neg(\neg x \ \mathrm{or}\ \neg y)$, và đây là $x \ \mathrm{and}\ y$.
-3. Phát biểu $0 \ne 1$ không phải là một phương trình, và phần 2 chỉ bao quát các phương trình. Tiên đề này vẫn đi dọc theo $e$: các hằng mới là $e^{-1}(0)$ và $e^{-1}(1)$, và chúng khác nhau vì $e^{-1}$ là đơn ánh.
+3. Phát biểu $0 \ne 1$ không phải là một phương trình, và phần 2 chỉ bao quát các phương trình. Dù vậy, phát biểu này vẫn được chuyển: các hằng mới là $e^{-1}(0)$ và $e^{-1}(1)$, và chúng khác nhau vì $e^{-1}$ là đơn ánh.
 :::
 
 ::: answer chk:hlea-groupoids
