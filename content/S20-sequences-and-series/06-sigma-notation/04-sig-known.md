@@ -51,7 +51,7 @@ For which $n$ is $\sum_{k=1}^{n} (2k + 3) = 165$? By the rules, the sum is $n(n 
 For the sum 160 the equation is $n^2 + 4n - 160 = 0$, with the roots $-2 \pm \sqrt{164}$. They are not whole numbers, so no $n$ gives the sum 160. The sums jump from 140 for $n = 10$ to 165 for $n = 11$.
 :::
 
-The table has no line for $\sum k^2$ or $\sum k^3$ yet. Chapter 9 finds these sums. Then the rules give the sum of every polynomial in $k$.
+The table has no line for $\sum k^2$ or $\sum k^3$ yet. Chapter 9 finds these sums. Then the rules give the sum of every polynomial in $k$ of degree at most 3.
 
 ::: check chk:sig-known
 1. Compute $\sum_{k=1}^{40} (5k - 2)$.

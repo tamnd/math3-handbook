@@ -11,7 +11,7 @@ A **linear inequality** in $x$ is an inequality whose two sides are [[linear-exp
 ::: lean def:ine-linear
 :::
 
-So $3x - 4 < 11$, $-2x + 1 \ge 7$ and $5 - x \ge 2x + 8$ are linear inequalities. We solve them as we solve linear equations, with one more rule: a move by a negative number turns the sign.
+So $3x - 4 < 11$, $-2x + 1 \ge 7$ and $5 - x \ge 2x + 8$ are linear inequalities. We solve them as we solve linear equations, with one more rule: when we multiply or divide both sides by a negative number, the sign turns.
 
 ::: example ex:ine-solve-1 (Solve $3x - 4 < 11$)
 Step 1. Add $4$ to both sides: $3x < 15$.

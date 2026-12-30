@@ -352,10 +352,10 @@ volumes:
     slug: topos-theory
     shelf: F
     level: graduate
-    budget: 400
+    budget: 450
     prerequisites: [F2, F6]
     msc: ["18B", "18F", "03G"]
-    status: writing
+    status: review
   - code: F11
     title: Homotopy Type Theory
     slug: homotopy-type-theory

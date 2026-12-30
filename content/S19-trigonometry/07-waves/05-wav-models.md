@@ -37,7 +37,7 @@ In a harbour, the depth of the water at high water is 4.6 m, at 3:00. At the nex
 
 Let $t$ be the time in hours after midnight. Then $M = 4.6$ and $m = 0.8$, so $A = 1.9$ and $D = 2.7$. From high water to low water is half a period, $6.2$ hours, so $T = 12.4$ and $B = \frac{2\pi}{12.4}$. The depth is largest at $t = 3$, so we use the cosine with $h = 3$:
 $$ d(t) = 2.7 + 1.9\cos\frac{2\pi(t - 3)}{12.4} . $$
-At noon, $t = 12$ and a calculator gives $d(12) \approx 2.7 + 1.9 \cdot (-0.152) \approx 2.41$ m. The water is rising: low water was at 9:12, and the next high water is at $15.4$ hours, that is, at 15:24. @fig:wav-tide shows the model for one day.
+At noon, $t = 12$ and a calculator gives $d(12) \approx 2.7 + 1.9 \cdot (-0.151) \approx 2.41$ m. The water is rising: low water was at 9:12, and the next high water is at $15.4$ hours, that is, at 15:24. @fig:wav-tide shows the model for one day.
 :::
 
 ::: figure fig:wav-tide {fig=s19-wav-tide width=0.85}
