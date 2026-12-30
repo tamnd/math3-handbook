@@ -24914,6 +24914,9 @@ symbols:
     meaning: 'the upper value of a zero-sum game, the infimum of what player 2 can hold player 1 to'
     concept: upper-value
     volume: C21
+    local:
+      - scope: F2
+        meaning: 'the extension of a truth assignment v to all formulas, as \overline{v}'
   - latex: 'G_\mu'
     meaning: 'what the law \mu of player 1 gets against each pure strategy y of player 2 in a game on the square'
     volume: C21
