@@ -10099,3 +10099,51 @@
     vi: nguyên lý minimax Wielandt
   home: A17/02-weyl-inequalities/06-wmin-wielandt
   prerequisites: [ky-fan-maximum-principle, rayleigh-quotient]
+- id: majorization
+  term:
+    en: majorization
+    vi: tính trội
+  forms:
+    en: [majorized, majorizes, majorize]
+  home: A17/03-majorization/02-majz-order
+  prerequisites: [permutation-matrix]
+- id: t-transform
+  term:
+    en: T-transform
+    vi: phép biến đổi T
+  forms:
+    en: [T-transforms]
+  home: A17/03-majorization/03-majz-transfers
+  prerequisites: [majorization, permutation-matrix]
+- id: schur-convex-function
+  term:
+    en: Schur-convex function
+    vi: hàm lồi Schur
+  forms:
+    en: [Schur-convex, Schur-convex functions]
+  home: A17/03-majorization/06-majz-schur-convex
+  prerequisites: [majorization, convex-function]
+- id: weak-majorization
+  term:
+    en: weak majorization
+    vi: tính trội yếu
+  forms:
+    en: [weakly majorized]
+  home: A17/03-majorization/07-majz-weak
+  prerequisites: [majorization]
+- id: doubly-substochastic-matrix
+  term:
+    en: doubly substochastic matrix
+    vi: ma trận dưới ngẫu nhiên kép
+  forms:
+    en: [doubly substochastic matrices, doubly substochastic]
+  home: A17/03-majorization/07-majz-weak
+  prerequisites: [weak-majorization]
+- id: log-majorization
+  term:
+    en: log majorization
+    vi: tính trội theo lôgarit
+  forms:
+    en: [log-majorization, weakly log-majorized, log-majorized]
+  home: A17/03-majorization/07-majz-weak
+  prerequisites: [weak-majorization]
