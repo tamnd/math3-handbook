@@ -64,7 +64,7 @@ For 3, $|k|(xY - yX) = x^2 + xym - xym - Ny^2 = k$.
 :::
 
 ::: example ex:cnin-sixty-seven (Bhaskara's examples)
-Bhaskara asks for $N = 67$ and $N = 61$ (p. 176), and he adds: "Declare it, friend, if the method of the affected square be thoroughly spread, like a creeper, over thy mind." For 67 he starts from $(8, 1, -3)$. The multipliers 7, 5 and 9 give $(41, 5, 6)$, $(90, 11, -7)$ and $(221, 27, -2)$ (pp. 176-177). The bhavana of the last triple with itself and division of the roots by 2, the root of the additive 4, give $48842^2 - 67 \cdot 5967^2 = 1$ (pp. 177-178), as in @prop:cnin-brahmagupta-lemmas. For 61, the multiplier 7 takes $(8, 1, 3)$ to $(39, 5, -4)$. Division by 2 gives $(39/2, 5/2, -1)$, and two compositions with this triple give $(29718, 3805, -1)$, the triple of @exr:cnin-four. The bhavana of that triple with itself gives (p. 178)
+Bhaskara asks for $N = 67$ and $N = 61$ (p. 176). He adds: "Declare it, friend, if the method of the affected square be thoroughly spread, like a creeper, over thy mind." For 67 he starts from $(8, 1, -3)$. The multipliers 7, 5 and 9 give $(41, 5, 6)$, $(90, 11, -7)$ and $(221, 27, -2)$ (pp. 176-177). The bhavana of the last triple with itself gives $(97684, 11934, 4)$. Division of the roots by 2, the root of the additive 4, gives $48842^2 - 67 \cdot 5967^2 = 1$ (pp. 177-178), as in @prop:cnin-brahmagupta-lemmas. For 61, the multiplier 7 takes $(8, 1, 3)$ to $(39, 5, -4)$. Division by 2 gives $(39/2, 5/2, -1)$, and two compositions with this triple give $(29718, 3805, -1)$, the triple of @exr:cnin-four. The bhavana of that triple with itself gives (p. 178)
 $$ 1766319049^2 - 61 \cdot 226153980^2 = 1. $$
 :::
 
