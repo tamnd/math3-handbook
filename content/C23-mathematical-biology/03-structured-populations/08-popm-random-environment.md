@@ -22,7 +22,7 @@ Let $\lambda_1, \lambda_2, \ldots$ be i.i.d. random variables with $\lambda_1 > 
 
 *Part 3.* Let $\mu = \mathbb{E} \ln \lambda_1$ and $X = \ln \lambda_1$. Since $e^y \ge 1 + y$, with equality only at $y = 0$, we have $e^X \ge e^\mu (1 + X - \mu)$, with equality only where $X = \mu$. Take the mean: $\mathbb{E} \lambda_1 \ge e^\mu (1 + \mu - \mu) = e^\mu$. If $\mathbb{E} \lambda_1 = e^\mu$, then the difference $e^X - e^\mu(1 + X - \mu) \ge 0$ has the mean $0$, so it is $0$ almost surely, and $X = \mu$ almost surely. The converse is clear.
 
-*Part 4.* Let $\mu < 0$. By part 1, almost surely $\ln N_t \le t \mu / 2$ for all large $t$, so $\ln N_t \to -\infty$. The case $\mu > 0$ is the same with $\ln N_t \ge t \mu / 2$. $\square$
+*Part 4.* Let $\mu < 0$. By part 1, almost surely $\ln N_t \le t \mu / 2$ for all large $t$, so $\ln N_t \to -\infty$. The case $\mu > 0$ is the same with $\ln N_t \ge t \mu / 2$.
 :::
 
 So the mean grows at the rate $\ln \mathbb{E} \lambda$. But almost every path grows at the rate $\mathbb{E} \ln \lambda$, which is smaller unless the years are all alike. The number $e^{\mathbb{E} \ln \lambda}$ is the geometric mean of the factor. Lewontin and Cohen made this point in 1969, in these words. "Even though the expectation of population size may grow infinitely large with time, the probability of extinction may approach unity, owing to the difference between the geometric and arithmetic mean growth rates" [@lewontincohen1969, Abstract].
@@ -52,7 +52,7 @@ Let $a_t \in [-\infty, \infty)$ for $t \ge 1$, with $a_{s+t} \le a_s + a_t$ for 
 :::
 
 ::: proof
-Each $a_t / t \ge \gamma$, so it suffices to show $\limsup a_t / t \le c$ for each real $c > \gamma$. Choose $k$ with $a_k / k < c$. Each $t > k$ is $t = q k + j$ with $q \ge 1$ and $1 \le j \le k$, and the inequality gives $a_t \le q a_k + a_j$. If $a_k = -\infty$, then $a_t = -\infty$ for all $t > k$. If not, let $M = \max(0, a_1, \ldots, a_k) < \infty$. Then $a_t / t \le (q k / t)(a_k / k) + M / t$. As $t \to \infty$, $q k / t \to 1$ and $M / t \to 0$, so $\limsup a_t / t \le a_k / k < c$. $\square$
+Each $a_t / t \ge \gamma$, so it suffices to show $\limsup a_t / t \le c$ for each real $c > \gamma$. Choose $k$ with $a_k / k < c$. Each $t > k$ is $t = q k + j$ with $q \ge 1$ and $1 \le j \le k$, and the inequality gives $a_t \le q a_k + a_j$. If $a_k = -\infty$, then $a_t = -\infty$ for all $t > k$. If not, let $M = \max(0, a_1, \ldots, a_k) < \infty$. Then $a_t / t \le (q k / t)(a_k / k) + M / t$. As $t \to \infty$, $q k / t \to 1$ and $M / t \to 0$, so $\limsup a_t / t \le a_k / k < c$.
 :::
 
 ::: proposition prop:popm-random-matrices (Growth with random matrices) {lean="none: the proof is the subadditive lemma above, with values in the extended reals that the Mathlib form does not take"}
@@ -70,7 +70,7 @@ Part 2 is a theorem of Furstenberg and Kesten. We take it from Cohen, who states
 
 *Part 3.* For a matrix $M \ge 0$ the operator norm for $\lVert \cdot \rVert_1$ is the largest column sum, $\max_j (\mathbf{1}^{\mathsf T} M)_j$. Let $c_1 = \min_j n_j(0) > 0$ and $c_2 = \sum_j n_j(0)$. Since $n(t) = P_t n(0) \ge 0$,
 $$ c_1 \lVert P_t \rVert \le \mathbf{1}^{\mathsf T} P_t \, n(0) = \lVert n(t) \rVert_1 \le c_2 \lVert P_t \rVert . $$
-Take logarithms and divide by $t$. If $P_t = 0$, both sides are $-\infty$, and we read the difference as $0$. $\square$
+Take logarithms and divide by $t$. If $P_t = 0$, both sides are $-\infty$, and we read the difference as $0$.
 :::
 
 For $m = 1$ the proposition gives $\gamma = \mathbb{E} \ln \lambda_1$, as in @thm:popm-geometric-mean. If $\mathbb{E} A_1$ is finite, the means $\mathbb{E} P_t = (\mathbb{E} A_1)^t$ grow like $\rho(\mathbb{E} A_1)^t$ by @thm:man-gelfand, while the typical path grows like $e^{\gamma t}$.
@@ -98,7 +98,7 @@ Let $\sigma > 0$, and let $Y \ge 0$ be a random variable with $\mathbb{E} Y < \i
 $$ \frac{\Lambda(1) - \Lambda(g)}{1 - g} = \mathbb{E} \, q_Y(g) \to 1 - \mathbb{E}(\sigma / Y) \quad (g \uparrow 1) , $$
 and the left side is nonincreasing in $g$. So it is $\ge 0$ for all $g < 1$ if and only if its limit is $\ge 0$, that is, $\mathbb{E}(\sigma / Y) \le 1$.
 
-Now let $\mathbb{E}(\sigma / Y) = \infty$. If $\Lambda(1) = -\infty$, then $\Lambda(0) = \ln \sigma > \Lambda(1)$. If $\Lambda(1)$ is finite, then $Y > 0$ almost surely, and the argument above gives the limit $1 - \mathbb{E}(\sigma / Y) = -\infty$. So $\Lambda(g) > \Lambda(1)$ for $g$ near $1$. In both cases $g = 1$ is not a maximum. $\square$
+Now let $\mathbb{E}(\sigma / Y) = \infty$. If $\Lambda(1) = -\infty$, then $\Lambda(0) = \ln \sigma > \Lambda(1)$. If $\Lambda(1)$ is finite, then $Y > 0$ almost surely, and the argument above gives the limit $1 - \mathbb{E}(\sigma / Y) = -\infty$. So $\Lambda(g) > \Lambda(1)$ for $g$ near $1$. In both cases $g = 1$ is not a maximum.
 :::
 
 A trait that lowers the mean factor but raises the rate $\mathbb{E} \ln \lambda$ of the typical path is **bet hedging**. Childs, Metcalf and Rees write that "the canonical example of diversified bet-hedging is seed dormancy in annual plants", after Cohen [@childsmetcalfrees2010, Section 2; @cohen1966b]. They give the condition $s \mathbb{E}[1/F_t] > 1$ for some delay to be best, with $s$ the survival in the soil and $F_t$ the yield [@childsmetcalfrees2010, Section 3]. This is part 3 with $\sigma = s$ and $Y = F_t$.

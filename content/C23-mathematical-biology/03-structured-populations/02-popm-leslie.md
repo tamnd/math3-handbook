@@ -49,7 +49,7 @@ Let $L$ be the Leslie matrix @eq:popm-leslie, and assume that $\ell_i f_i > 0$ f
 $$ p'(\lambda) = m \lambda^{m-1} (1 - \varphi(\lambda)) - \lambda^m \varphi'(\lambda) = -\lambda^m \varphi'(\lambda) > 0 , $$
 and $\lambda$ is a simple root. Let $\mu \ne 0$ be any eigenvalue. By part 1 and the triangle inequality,
 $$ 1 = \Big\lvert \sum_i \ell_i f_i \mu^{-i} \Big\rvert \le \sum_i \ell_i f_i \lvert \mu \rvert^{-i} = \varphi(\lvert \mu \rvert) . $$
-Since $\varphi$ decreases and $\varphi(\lambda) = 1$, this gives $\lvert \mu \rvert \le \lambda$. The eigenvalue $0$ is smaller than $\lambda$ as well. So $\rho(L) = \lambda$. The vector $w$ is the vector of part 1 with $\mu = \lambda$. $\square$
+Since $\varphi$ decreases and $\varphi(\lambda) = 1$, this gives $\lvert \mu \rvert \le \lambda$. The eigenvalue $0$ is smaller than $\lambda$ as well. So $\rho(L) = \lambda$. The vector $w$ is the vector of part 1 with $\mu = \lambda$.
 :::
 
 The proposition needs no irreducibility. A class after the last fertile age, or a survival $s_i = 0$, changes nothing in the proof. This matters in @sec:popm-sensitivity, where a life table ends with years without births.
@@ -101,7 +101,7 @@ Let $d = 1$. The integer combinations $\sum_{i \in I} c_i i$ with $c_i \in \math
 $$ t = (q - r) N + r (N + 1) = (q - r) N + r P , $$
 a sum of elements of $I$. So $(L^t)_{11} > 0$ for all $t \ge N^2$. For any $i$ and $j$, the path $j \to \dots \to m \to 1$ has length $a = m - j + 1$ and the path $1 \to \dots \to i$ has length $b = i - 1$. Since all entries are $\ge 0$,
 $$ (L^t)_{ij} \ge (L^b)_{i1} \, (L^{t-a-b})_{11} \, (L^a)_{1j} > 0 \quad \text{for } t \ge N^2 + 2m . $$
-So $L^t > 0$ for $t \ge N^2 + 2m$, and $L$ is primitive. $\square$
+So $L^t > 0$ for $t \ge N^2 + 2m$, and $L$ is primitive.
 :::
 
 We call $d$ the period of the Leslie matrix. For the beetle $I = \{3\}$ and $d = 3$, which is the period of three years of @sec:popm-opening. For the changed beetle $I = \{2, 3\}$ and $d = 1$. Here $1 = 3 - 2$, so $N = 2$, and the proof gives $\tilde L^t > 0$ for $t \ge 10$. A direct computation shows that $\tilde L^5$ is the first positive power.

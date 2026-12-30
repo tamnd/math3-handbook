@@ -27,7 +27,7 @@ Next we show that $1$ is not an eigenvalue of $Q$, and that every eigenvalue $\m
 2\. Since $B^t w = w$ and all entries are $\ge 0$, we have $(B^t)_{ij} w_j \le (B^t w)_i = w_i$, so $(B^t)_{ij} \le w_i / w_j$ for all $t$. So the powers $B^t$ are bounded, and so are the powers $Q^t = B^t - P$ for $t \ge 1$. Since $1$ is not an eigenvalue of $Q$, the matrix $I - Q$ is invertible, and $\sum_{t=0}^{T-1} Q^t = (I - Q^T)(I - Q)^{-1}$. Now $B^0 = I$ and $B^t = P + Q^t$ for $t \ge 1$, so
 $$ \frac1T \sum_{t=0}^{T-1} B^t = \frac{T-1}{T} P + \frac1T \sum_{t=0}^{T-1} Q^t = \frac{T-1}{T} P + \frac1T (I - Q^T)(I - Q)^{-1} \to P . $$
 
-3\. $v^{\mathsf T} A^t = \lambda^t v^{\mathsf T}$, by $t$ steps of $v^{\mathsf T} A = \lambda v^{\mathsf T}$. $\square$
+3\. $v^{\mathsf T} A^t = \lambda^t v^{\mathsf T}$, by $t$ steps of $v^{\mathsf T} A = \lambda v^{\mathsf T}$.
 :::
 
 So a primitive population grows like $\lambda^t$, with the fixed shares of $w$. The number $\ln \lambda$ is its growth rate per step, and $\lambda$ is its growth factor. For an irreducible matrix that is not primitive the census can oscillate, as for the beetle, but its averages over time settle. The beetle shows part 2 in its simplest form: $L^3 = I$ gives $\frac13 (I + L + L^2) = w v^{\mathsf T}$ exactly, with $w = (6, 3, 1)$ and $v = (1, 2, 6)/18$. This is @eq:popm-beetle-mean.
@@ -55,7 +55,7 @@ The vector $w$ is the eigenvector of @prop:popm-euler-lotka. For $v$ we first no
 $$ v_{j+1} s_j = \frac{\lambda^j s_j}{\ell_{j+1}} \sum_{k > j} \ell_k f_k \lambda^{-k} = \frac{\lambda^j}{\ell_j} \sum_{k > j} \ell_k f_k \lambda^{-k} , $$
 and $f_j = \frac{\lambda^j}{\ell_j} \ell_j f_j \lambda^{-j}$. So $(v^{\mathsf T} L)_j = \frac{\lambda^j}{\ell_j} \sum_{k \ge j} \ell_k f_k \lambda^{-k} = \lambda v_j$. Column $m$ holds only $f_m$, and $v_m = f_m / \lambda$, so $(v^{\mathsf T} L)_m = f_m = \lambda v_m$. Next,
 $$ v^{\mathsf T} w = \sum_{i=1}^m \sum_{k=i}^m \ell_k f_k \lambda^{-k} = \sum_{k=1}^m \sum_{i=1}^k \ell_k f_k \lambda^{-k} = \bar T . $$
-If $f_m > 0$, then $L$ is irreducible by @prop:popm-primitive, every $w_i > 0$, and every $v_i \ge \lambda^{i-1} f_m \lambda^{-m} \ell_m / \ell_i > 0$. By @thm:man-perron-frobenius the eigenvectors of $\lambda$ are multiples of $w$, and the same holds for $v$ and $L^{\mathsf T}$. Scaled to $v^{\mathsf T} w = 1$, the left vector is $v / \bar T$. $\square$
+If $f_m > 0$, then $L$ is irreducible by @prop:popm-primitive, every $w_i > 0$, and every $v_i \ge \lambda^{i-1} f_m \lambda^{-m} \ell_m / \ell_i > 0$. By @thm:man-perron-frobenius the eigenvectors of $\lambda$ are multiples of $w$, and the same holds for $v$ and $L^{\mathsf T}$. Scaled to $v^{\mathsf T} w = 1$, the left vector is $v / \bar T$.
 :::
 
 The formula for $v_i$ reads well as a sum over the future of a female of class $i$. She reaches class $k$ with probability $\ell_k / \ell_i$, and her daughters of that year count $f_k \lambda^{-(k-i+1)}$, discounted by $\lambda$ for each year until their census. The number $\bar T$ is the mean age of the mothers at the births in the stable population. Indeed, in the stable population the births of year $t$ from mothers of class $k$ are proportional to $w_k f_k = \ell_k f_k \lambda^{-k} \cdot \lambda$, and the weights $\ell_k f_k \lambda^{-k}$ have the sum 1.

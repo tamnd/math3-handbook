@@ -29,7 +29,7 @@ Let $N(t) = n_1(t) + n_2(t) + n_3(t)$ be the total, and let $p(t) = n(t) / N(t)$
 ::: example ex:popm-beetle-fixed (The fixed distribution)
 Let $n(0) \ge 0$ with $n(0) \ne 0$. Then $p(t)$ converges as $t \to \infty$ if and only if $n(0)$ is a multiple of $(6, 3, 1)$. In that case $p(t) = (0.6, 0.3, 0.1)$ for all $t$.
 
-*Proof.* The sequence $p(t)$ has period 3, since $n(t + 3) = n(t)$. A periodic sequence converges only if it is constant. So suppose that $p(1) = p(0)$. Then $L n(0) = c \, n(0)$ with $c = N(1)/N(0) > 0$. Apply $L$ two more times: $n(0) = L^3 n(0) = c^3 n(0)$, so $c = 1$ and $L n(0) = n(0)$. In coordinates this says $n_1 = 6 n_3$, $n_2 = n_1/2$ and $n_3 = n_2/3$, so $n(0) = n_3 (6, 3, 1)$. Conversely $L (6, 3, 1) = (6, 3, 1)$, so this start keeps its shares. $\square$
+*Proof.* The sequence $p(t)$ has period 3, since $n(t + 3) = n(t)$. A periodic sequence converges only if it is constant. So suppose that $p(1) = p(0)$. Then $L n(0) = c \, n(0)$ with $c = N(1)/N(0) > 0$. Apply $L$ two more times: $n(0) = L^3 n(0) = c^3 n(0)$, so $c = 1$ and $L n(0) = n(0)$. In coordinates this says $n_1 = 6 n_3$, $n_2 = n_1/2$ and $n_3 = n_2/3$, so $n(0) = n_3 (6, 3, 1)$. Conversely $L (6, 3, 1) = (6, 3, 1)$, so this start keeps its shares.
 :::
 
 The eigenvalues of $L$ explain this. The characteristic polynomial is $\det(zI - L) = z^3 - 1$, so the eigenvalues are $1$, $e^{2\pi i/3}$ and $e^{-2\pi i/3}$. All three have modulus 1. No eigenvalue is larger than the others in modulus, so no single direction takes over.

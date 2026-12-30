@@ -23,7 +23,7 @@ Let $M = \lambda I - A$. The eigenvalue is simple, so the kernel of $M$ is spann
 $$ 0 \ne \frac{\partial p}{\partial z}(\lambda, A) = \operatorname{tr} \operatorname{adj} M = c \, v^{\mathsf T} w . $$
 So $c \ne 0$ and $v^{\mathsf T} w \ne 0$. Scale so that $v^{\mathsf T} w = 1$; then $c = \partial p / \partial z \ne 0$. By @thm:implicit-function, the equation $p(z, B) = 0$ has a $C^1$ solution $z = \lambda(B)$ near $(\lambda, A)$, and
 $$ \frac{\partial \lambda}{\partial a_{ij}} = - \frac{\partial p / \partial a_{ij}}{\partial p / \partial z} = \frac{(\operatorname{adj} M)_{ji}}{c} = \frac{c \, w_j v_i}{c} = v_i w_j . $$
-Finally, $\sum_{i,j} a_{ij} v_i w_j = v^{\mathsf T} A w = \lambda v^{\mathsf T} w = \lambda$, so the elasticities have the sum 1. $\square$
+Finally, $\sum_{i,j} a_{ij} v_i w_j = v^{\mathsf T} A w = \lambda v^{\mathsf T} w = \lambda$, so the elasticities have the sum 1.
 :::
 
 ::: example ex:popm-three-elasticities (Elasticities of three classes)
@@ -51,7 +51,7 @@ Let $\varphi(x; f, s) = \sum_i \ell_i f_i x^{-i}$ for $x > 0$, $f_i \ge 0$ and $
 $$ \frac{\partial \varphi}{\partial x}(\lambda) = - \sum_i i \, \ell_i f_i \lambda^{-i-1} = - \frac{\bar T}{\lambda} < 0 . $$
 The function $\varphi$ is a polynomial in $x^{-1}$, $f$ and $s$, so it is $C^1$ for $x > 0$. By @thm:implicit-function for the equation $\varphi = 1$ in the unknown $x$, the root is a $C^1$ function of $(f, s)$, with
 $$ \frac{\partial \lambda}{\partial f_i} = \frac{\ell_i \lambda^{-i}}{\bar T / \lambda} , \qquad \frac{\partial \lambda}{\partial s_a} = \frac{\sum_{i > a} \ell_i f_i \lambda^{-i} / s_a}{\bar T / \lambda} . $$
-Multiply by $f_i / \lambda$ and by $s_a / \lambda$. The sum in $e_a$ has fewer terms as $a$ grows, and all terms are $\ge 0$. For $a \ge \omega$ all its terms have $f_i = 0$. $\square$
+Multiply by $f_i / \lambda$ and by $s_a / \lambda$. The sum in $e_a$ has fewer terms as $a$ grows, and all terms are $\ge 0$. For $a \ge \omega$ all its terms have $f_i = 0$.
 :::
 
 The proof does not use irreducibility. The matrix can have classes after the last fertile age, as most life tables do, and then $L$ is reducible. The root of @eq:popm-euler-lotka is still $\rho(L)$ and still simple, by @prop:popm-euler-lotka, and that is all the proof needs.

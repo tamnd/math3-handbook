@@ -39,7 +39,7 @@ $$ \mathcal{H}(t + h) \le \sum_j H(u_j(t)) \sum_i v_i w_i \, e^{-\lambda h} P_{i
 
 *Part 2.* From $n' = A n$ we get $u_i' = -\lambda u_i + \sum_j a_{ij} w_j u_j / w_i$. Since $\sum_j a_{ij} w_j = \lambda w_i$, this is
 $$ u_i' = \sum_{j \ne i} a_{ij} \frac{w_j}{w_i} (u_j - u_i) , \qquad \text{so} \qquad \mathcal{H}' = \sum_{i \ne j} v_i a_{ij} w_j \, H'(u_i) (u_j - u_i) . $$
-Next, $\sum_{i, j} v_i a_{ij} w_j H(u_j) = \sum_j (v^{\mathsf T} A)_j w_j H(u_j) = \lambda \sum_j v_j w_j H(u_j)$, and $\sum_{i, j} v_i a_{ij} w_j H(u_i) = \sum_i v_i (A w)_i H(u_i)$ has the same value. So $\sum_{i, j} v_i a_{ij} w_j [H(u_j) - H(u_i)] = 0$. The terms with $i = j$ are $0$, so the sum over $i \ne j$ is $0$ too. Subtract it from $\mathcal{H}'$ to get @eq:popm-entropy-derivative. A convex $C^1$ function lies above its tangents, so each bracket is $\ge 0$, and $v_i a_{ij} w_j \ge 0$ for $i \ne j$. $\square$
+Next, $\sum_{i, j} v_i a_{ij} w_j H(u_j) = \sum_j (v^{\mathsf T} A)_j w_j H(u_j) = \lambda \sum_j v_j w_j H(u_j)$, and $\sum_{i, j} v_i a_{ij} w_j H(u_i) = \sum_i v_i (A w)_i H(u_i)$ has the same value. So $\sum_{i, j} v_i a_{ij} w_j [H(u_j) - H(u_i)] = 0$. The terms with $i = j$ are $0$, so the sum over $i \ne j$ is $0$ too. Subtract it from $\mathcal{H}'$ to get @eq:popm-entropy-derivative. A convex $C^1$ function lies above its tangents, so each bracket is $\ge 0$, and $v_i a_{ij} w_j \ge 0$ for $i \ne j$.
 :::
 
 Part 1 needs no derivative of $H$, and no derivative in $t$: it uses only that $e^{hA}$ has entries $\ge 0$. For a Leslie matrix or another matrix $A \ge 0$ with $\lambda = \rho(A) > 0$ and Perron vectors $v, w > 0$, put $u_i(t) = \lambda^{-t} n_i(t) / w_i$ for $n(t + 1) = A n(t)$. The same proof with $P = A$ and $e^{\lambda h}$ replaced by $\lambda$ gives $\mathcal{H}(t + 1) \le \mathcal{H}(t)$ (@exr:popm-entropy-discrete).
@@ -69,7 +69,7 @@ Multiply by $v_i w_i$ and add over $i$. The left side gives $D(t)$, by the compu
 $$ D(t) - D(t + 1) = \sum_i v_i w_i \sum_j \pi_{ij} (u_j - \bar u_i)^2 \ge \delta \sum_i v_i w_i \sum_j v_j w_j (u_j - \bar u_i)^2 , $$
 since $\pi_{ij} \ge \delta$ and $v_j w_j \le 1$. A weighted mean of squares $\sum_j v_j w_j (u_j - c)^2$ is least at the weighted mean $c = m^*$. So the inner sum is at least $D(t)$, and $D(t) - D(t + 1) \ge \delta D(t)$.
 
-*Part 3.* By part 1 of the theorem for $H(x) = (x - m^*)^2$, $D$ is nonincreasing. So $D(t) \le D(\lfloor t \rfloor) \le (1 - \delta)^{\lfloor t \rfloor} D(0) \to 0$. Since $v_i w_i > 0$, each $u_i(t) \to m^*$, which is the claim. $\square$
+*Part 3.* By part 1 of the theorem for $H(x) = (x - m^*)^2$, $D$ is nonincreasing. So $D(t) \le D(\lfloor t \rfloor) \le (1 - \delta)^{\lfloor t \rfloor} D(0) \to 0$. Since $v_i w_i > 0$, each $u_i(t) \to m^*$, which is the claim.
 :::
 
 The rate $1 - \delta$ is poor, but the proof uses no eigenvalue other than $\lambda$, and no vector other than $v$ and $w$.

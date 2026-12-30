@@ -39,7 +39,7 @@ If $M x = \nu x$ with $x \ne 0$, this gives $\lvert \nu \rvert \le \mu$. For the
 
 3\. By part 1, $\rho(B) \le \rho(C)$. Suppose that $\rho(B) = \rho(C) = \rho$. By part 2 there is $y \ge 0$, $y \ne 0$, with $B y = \rho y$. By @thm:man-perron-frobenius for $C^{\mathsf T}$ there is $u > 0$ with $u^{\mathsf T} C = \rho u^{\mathsf T}$. Then
 $$ u^{\mathsf T} (C - B) y = \rho u^{\mathsf T} y - \rho u^{\mathsf T} y = 0 . $$
-All terms $u_i (C - B)_{ij} y_j$ are $\ge 0$ and $u > 0$, so $(C - B) y = 0$. So $C y = B y = \rho y$. By part 3 of @thm:man-perron-frobenius, $y$ is a multiple of the Perron vector of $C$, so $y > 0$. Then $(C - B) y = 0$ with $C - B \ge 0$ gives $C = B$, a contradiction. $\square$
+All terms $u_i (C - B)_{ij} y_j$ are $\ge 0$ and $u > 0$, so $(C - B) y = 0$. So $C y = B y = \rho y$. By part 3 of @thm:man-perron-frobenius, $y$ is a multiple of the Perron vector of $C$, so $y > 0$. Then $(C - B) y = 0$ with $C - B \ge 0$ gives $C = B$, a contradiction.
 :::
 
 ## The theorem on $R_0$
@@ -59,7 +59,7 @@ For $\mu > \rho(S)$ the series $(\mu I - S)^{-1} = \sum_{t \ge 0} \mu^{-t-1} S^t
 
 *Step 3: the three cases.* If $\lambda \ge 1$, then $\lambda (\lambda I - S)^{-1} = \sum_t \lambda^{-t} S^t \le \sum_t S^t = (I - S)^{-1}$. So $\lambda M_\lambda \le M_1$, and part 1 of @lem:popm-spectral-tools gives $\lambda = \rho(\lambda M_\lambda) \le R_0$. If $\lambda \le 1$, the same series give $M_1 \le \lambda M_\lambda$ and $R_0 \le \lambda$. So $\lambda > 1$ gives $R_0 \ge \lambda > 1$, $\lambda < 1$ gives $R_0 \le \lambda < 1$, and $\lambda = 1$ gives $M_1 = M_\lambda$ and $R_0 = 1$. These three cases exclude each other, and so do the three cases for $R_0$.
 
-*Step 4: equality.* If $S = 0$, then $K = F = A$ and $R_0 = \lambda$. Let $S \ne 0$ and $R_0 \ne 1$. If $R_0 = 0$, then $\lambda < 1$ by step 3, and $R_0 < \lambda$ since $\lambda > 0$. Let $R_0 > 0$, and put $C = S + F / R_0$. It has the same zero entries as $A$, so it is irreducible, and its next generation matrix $K / R_0$ has the spectral radius 1. By steps 1 to 3 for $C$, $\rho(C) = 1$. If $R_0 > 1$, then $R_0 C - A = (R_0 - 1) S \ge 0$ is not $0$, and part 3 of @lem:popm-spectral-tools for the irreducible matrix $R_0 C$ gives $\lambda < \rho(R_0 C) = R_0$. If $R_0 < 1$, then $A - R_0 C = (1 - R_0) S \ge 0$ is not $0$, and part 3 for the irreducible matrix $A$ gives $R_0 = \rho(R_0 C) < \lambda$. $\square$
+*Step 4: equality.* If $S = 0$, then $K = F = A$ and $R_0 = \lambda$. Let $S \ne 0$ and $R_0 \ne 1$. If $R_0 = 0$, then $\lambda < 1$ by step 3, and $R_0 < \lambda$ since $\lambda > 0$. Let $R_0 > 0$, and put $C = S + F / R_0$. It has the same zero entries as $A$, so it is irreducible, and its next generation matrix $K / R_0$ has the spectral radius 1. By steps 1 to 3 for $C$, $\rho(C) = 1$. If $R_0 > 1$, then $R_0 C - A = (R_0 - 1) S \ge 0$ is not $0$, and part 3 of @lem:popm-spectral-tools for the irreducible matrix $R_0 C$ gives $\lambda < \rho(R_0 C) = R_0$. If $R_0 < 1$, then $A - R_0 C = (1 - R_0) S \ge 0$ is not $0$, and part 3 for the irreducible matrix $A$ gives $R_0 = \rho(R_0 C) < \lambda$.
 :::
 
 Li and Schneider prove the strict form for an irreducible matrix with $S \ne 0$, and a form with weak inequalities for reducible matrices [@lischneider2002, Theorems 3.1 and 3.3]. The test `TestR0Order` of the examples draws 1000 random irreducible matrices, with splits that give $F$ zero rows, and with some splits tuned to $R_0 = 1$. In all of them the three numbers $1$, $\lambda$ and $R_0$ come in one of the orders of @thm:popm-r0, with strict inequalities when $S \ne 0$.
@@ -93,7 +93,7 @@ Second, the next generation matrix of $B = F/c + S$ is $(F/c)(c V^{-1}) = F V^{-
 
 Third, $\rho(B) = 1 + s(F - V)/c$. The eigenvalues of $B$ are the numbers $1 + \mu/c$ for the eigenvalues $\mu$ of $F - V$. By part 2 of @lem:popm-spectral-tools, $\rho(B)$ is one of them, $\rho(B) = 1 + \mu_0/c$ with a real $\mu_0$. For every eigenvalue $\mu$,
 $$ 1 + \frac{\operatorname{Re} \mu}{c} = \operatorname{Re} \Big( 1 + \frac{\mu}{c} \Big) \le \Big\lvert 1 + \frac{\mu}{c} \Big\rvert \le \rho(B) = 1 + \frac{\mu_0}{c} , $$
-so $\operatorname{Re} \mu \le \mu_0$, and $s(F - V) = \mu_0$. Now @thm:popm-r0 for $B$ says that $\rho(B) - 1$ and $\rho(F V^{-1}) - 1$ have the same sign. $\square$
+so $\operatorname{Re} \mu \le \mu_0$, and $s(F - V) = \mu_0$. Now @thm:popm-r0 for $B$ says that $\rho(B) - 1$ and $\rho(F V^{-1}) - 1$ have the same sign.
 :::
 
 ::: example ex:popm-two-stages (Juveniles and adults)
