@@ -88,7 +88,7 @@ Show that the number of standard tableaux with $n$ cells and at most two rows is
 Let $\lambda$ be a partition with $\ell \geq 1$ rows, and let $\mu = (\lambda_2 - 1, \dots, \lambda_\ell - 1)$. Then $\lambda/\mu$ consists of the cells $(i, j)$ of $\lambda$ with $(i + 1, j + 1) \notin \lambda$. We call it the rim of $\lambda$. Prove Naruse's formula for $\lambda/\mu$ in the following steps. A path means a sequence of cells of $\lambda$ from $(\ell, 1)$ to $(1, \lambda_1)$, in which each step goes up by 1 or right by 1.
 
 1. Show that the sets $\lambda \setminus D$, for the excited diagrams $D$ of $\mu$, are exactly the sets of cells of the paths. In particular each path has $N = \lambda_1 + \ell - 1$ cells.
-2. A cell $p$ of a path is a valley if $p$ is the first cell or the path comes to it from below, and $p$ is the last cell or the path leaves it to the right. It is a peak if the path comes to it from the left and leaves it upward. Show that for each path the sum of $h(p)$ over the valleys minus the sum of $h(p)$ over the peaks is $h(1, 1) = N$.
+2. Call a cell $p$ of a path a valley under two conditions. It is the first cell, or the path comes to it from below. It is also the last cell, or the path leaves it to the right. A cell is a peak if the path comes to it from the left and leaves it upward. Show that for each path the sum of $h(p)$ over the valleys minus the sum of $h(p)$ over the peaks is $h(1, 1) = N$.
 3. For a path $A$ let $F(A) = \prod_{c \in A} \frac{1}{h(c)}$, and let $G(\lambda) = \sum_A F(A)$, with $G(\emptyset) = 1$. Use part 2 to express $N\, G(\lambda)$ by the numbers $G$ of smaller partitions.
 4. Show that $\frac{1}{N!} f^{\lambda/\mu}$ satisfies the same recursion, by looking at the cell with the entry 1.
 :::

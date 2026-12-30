@@ -2,7 +2,7 @@
 title: Skew tableaux
 ---
 
-The chains from $\mu$ to $\lambda$ see only the cells of $\lambda$ that are not in $\mu$. We give such sets of cells a name, fill them with numbers that may repeat, and prove that the number of fillings has a symmetry that one does not see at first.
+The chains from $\mu$ to $\lambda$ see only the cells of $\lambda$ that are not in $\mu$. We give such sets of cells a name and fill them with numbers that may repeat. Then we prove a symmetry of the number of fillings that one does not see at first.
 
 ## Skew diagrams
 
@@ -23,7 +23,7 @@ Indeed, columns have no gaps, so two cells in one column give two cells $(i, j)$
 ## Skew tableaux
 
 ::: definition def:ptab-skew-tableau (Skew tableau, weight) {lean="none: Mathlib has SemistandardYoungTableau for straight shapes only"}
-Let $\lambda/\mu$ be a skew diagram. A **skew tableau** of shape $\lambda/\mu$, or semistandard tableau of this shape, is a filling $T$ of its cells with positive integers that increase weakly along each row and strictly down each column. Its weight is the sequence $\alpha = (\alpha_1, \alpha_2, \dots)$ in which $\alpha_i$ is the number of entries equal to $i$. Let $K_{\lambda/\mu, \alpha}$ be the number of skew tableaux of shape $\lambda/\mu$ and weight $\alpha$. A skew tableau is standard if its entries are $1, 2, \dots, \lvert \lambda/\mu \rvert$, each once. The number of standard ones is $f^{\lambda/\mu}$.
+Let $\lambda/\mu$ be a skew diagram. A **skew tableau** of shape $\lambda/\mu$ is a filling $T$ of its cells with positive integers that increase weakly along each row and strictly down each column. It is also called a semistandard tableau of this shape. Its weight is the sequence $\alpha = (\alpha_1, \alpha_2, \dots)$ in which $\alpha_i$ is the number of entries equal to $i$. Let $K_{\lambda/\mu, \alpha}$ be the number of skew tableaux of shape $\lambda/\mu$ and weight $\alpha$. A skew tableau is standard if its entries are $1, 2, \dots, \lvert \lambda/\mu \rvert$, each once. The number of standard ones is $f^{\lambda/\mu}$.
 :::
 
 A weight is any sequence of integers $\geq 0$ with only finitely many nonzero terms. Zeros may stand between the other terms: a tableau with the entries $1, 1, 3$ has the weight $(2, 0, 1)$, and we leave out the zeros at the end. If the sum of $\alpha$ is not $\lvert \lambda/\mu \rvert$, then $K_{\lambda/\mu, \alpha} = 0$. For $\mu = \emptyset$ these are the [[semistandard-tableau|semistandard tableaux]] of D2 (@def:lgv-semistandard-tableau). If also $\alpha$ is a partition, $K_{\lambda/\emptyset, \alpha}$ is the [[kostka-number|Kostka number]] $K_{\lambda\alpha}$ of A8 (@def:ytab-kostka).
@@ -62,10 +62,12 @@ $$ K_{\lambda/\mu, \alpha} = K_{\lambda/\mu, \beta} . $$
 
 It is enough to exchange two neighbors $\alpha_i$ and $\alpha_{i+1}$. We look for a map of tableaux that exchanges the number of entries $i$ and the number of entries $i + 1$. To turn each $i$ into $i + 1$ and back would break the columns that hold both. The plan of the proof has four steps:
 
-1. Leave alone the columns that hold both $i$ and $i + 1$, and call the other entries $i$ and $i + 1$ free.
+1. Do not touch the columns that hold both $i$ and $i + 1$, and call the other entries $i$ and $i + 1$ free.
 2. Show that the free entries of a row stand side by side.
 3. In each row with $a$ free $i$ and $b$ free $i + 1$, write $b$ entries $i$ and then $a$ entries $i + 1$.
 4. Check that the result is a skew tableau with the same free cells, so that the map undoes itself.
+
+@fig:ptab-bender-knuth shows one case.
 
 ::: figure fig:ptab-bender-knuth {fig=d6-ptab-bender-knuth width=1.0}
 The involution for $i = 2$ on a skew tableau of shape $(7, 4, 2)/(2)$. A gray line joins the 2 and the 3 of a column that holds both. The colored cells are free. In row 1 two free 2 and one free 3 become one 2 and two 3. In row 3 one free 2 becomes a 3. The weight $(1, 6, 4)$ becomes $(1, 4, 6)$.
@@ -82,7 +84,7 @@ Let $T$ be a skew tableau of shape $\lambda/\mu$, and fix $i \geq 1$. Each colum
 
 *The map undoes itself.* A column of $T^*$ holds both $i$ and $i + 1$ exactly when the same column of $T$ does. So $T^*$ has the same free cells as $T$. In each row of $T^*$ there are $b$ free $i$ and $a$ free $i + 1$. The map writes $a$ entries $i$ and $b$ entries $i + 1$ again, so $(T^*)^* = T$.
 
-*The weight.* Let $p$ be the number of columns that hold both $i$ and $i + 1$, and let $A$ and $B$ be the numbers of all free $i$ and all free $i + 1$ in $T$. Then $\alpha_i = p + A$ and $\alpha_{i+1} = p + B$. The weight of $T^*$ has $p + B$ at place $i$ and $p + A$ at place $i + 1$, and nothing else changes. So $T \mapsto T^*$ is a bijection between the skew tableaux of weight $\alpha$ and those of the weight with $\alpha_i$ and $\alpha_{i+1}$ exchanged.
+*The weight.* Let $p$ be the number of columns that hold both $i$ and $i + 1$. Let $A$ be the number of all free $i$ in $T$, and $B$ the number of all free $i + 1$. Then $\alpha_i = p + A$ and $\alpha_{i+1} = p + B$. The weight of $T^*$ has $p + B$ at place $i$ and $p + A$ at place $i + 1$, and nothing else changes. So $T \mapsto T^*$ is a bijection between the skew tableaux of weight $\alpha$ and those of the weight with $\alpha_i$ and $\alpha_{i+1}$ exchanged.
 
 *Any permutation.* Choose $N$ such that $\alpha_i = \beta_i = 0$ for all $i > N$. The first $N$ terms of $\alpha$ and of $\beta$ are the same numbers in another order, since the nonzero terms agree with their multiplicities. A finite list can be brought into any order by exchanges of neighbors. Each exchange keeps the number of skew tableaux.
 :::

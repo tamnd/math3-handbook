@@ -66,11 +66,13 @@ $$ f^{(4, 3, 2, 1)} = \frac{10!}{4725} = \frac{3628800}{4725} = 768 . $$
 A filling of this shape with random numbers from $[0, 1]$ is in order with the chance $\frac{1}{4725}$.
 :::
 
+@fig:ptab-simplex shows the smallest shape with two standard tableaux.
+
 ::: figure fig:ptab-simplex {fig=d6-ptab-simplex width=0.8}
 The body $V_{(2, 1)}$ in the unit cube. The coordinates are $x$ in the cell $(1, 1)$, $y$ in $(1, 2)$ and $z$ in $(2, 1)$, with $x \leq y$ and $x \leq z$. It is a pyramid with the square $x = 0$ as its base and the apex $(1, 1, 1)$. The plane $y = z$ cuts it into two simplices, one for each standard tableau.
 :::
 
-For the shape $(2, 1)$ of @fig:ptab-simplex the hook lengths are $3, 1, 1$, and the volume is $\frac{1}{3}$. This is the volume of a pyramid with a base of area 1 and the height 1. The two simplices $x < y < z$ and $x < z < y$ have the volume $\frac{1}{6}$ each.
+For this shape the hook lengths are $3, 1, 1$, and the volume is $\frac{1}{3}$. This is the volume of a pyramid with a base of area 1 and the height 1. The two simplices $x < y < z$ and $x < z < y$ have the volume $\frac{1}{6}$ each.
 
 ::: check chk:ptab-hook-formula
 1. Compute $f^{(4, 2)}$ and $f^{(3, 3)}$ with the formula.

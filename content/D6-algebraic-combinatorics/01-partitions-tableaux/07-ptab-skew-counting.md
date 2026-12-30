@@ -2,7 +2,7 @@
 title: Skew shapes
 ---
 
-Does a formula with one factor for each cell also hold for skew shapes? This section shows that it does not. It gives a family of skew shapes whose standard tableaux are old friends from D2, and one of the counts has a prime factor that is too large. Then we state what takes the place of the product.
+Does a formula with one factor for each cell also hold for skew shapes? This section shows that it does not. It gives a family of skew shapes whose standard tableaux are counted by numbers from D2. One of the counts has a prime factor that is too large. Then we state what takes the place of the product.
 
 ## Alternating permutations as tableaux
 
@@ -36,6 +36,8 @@ Naruse announced in 2014 what replaces the product: a sum of products of the usu
 Let $\mu \subseteq \lambda$. Let $D$ be a set of cells of $\lambda$, and let $(i, j) \in D$ be a cell such that $(i + 1, j)$, $(i, j + 1)$ and $(i + 1, j + 1)$ lie in $\lambda$ and not in $D$. An excited move replaces $(i, j)$ by $(i + 1, j + 1)$. An **excited diagram** of $\mu$ in $\lambda$ is a set of cells that arises from $\mu$ by finitely many excited moves, or by none.
 :::
 
+@fig:ptab-excited shows all excited diagrams in one case.
+
 ::: figure fig:ptab-excited {fig=d6-ptab-excited width=1.0}
 The five excited diagrams of $\mu = (2, 1)$ in $\lambda = (4, 3, 2, 1)$, in color. An arrow is an excited move. The cells outside each diagram show the hook lengths of $\lambda$, and the number below is their product.
 :::
@@ -64,7 +66,7 @@ $$ 7! \left( \frac{1}{27} + \frac{2}{135} + \frac{1}{675} + \frac{1}{1575} \righ
 The prime 17 comes from the sum and from none of its terms.
 :::
 
-The exercise @exr:ptab-naruse-strip proves the formula for the skew shapes that run along the whole lower right border of $\lambda$. The shapes $\sigma_m$ are of this kind, with $\lambda = (m, m - 1, \dots, 1)$.
+@exr:ptab-naruse-strip proves the formula for the skew shapes that run along the whole lower right border of $\lambda$. The shapes $\sigma_m$ are of this kind, with $\lambda = (m, m - 1, \dots, 1)$.
 
 ::: check chk:ptab-skew-counting
 1. Find the permutation $w$ of the standard tableau of shape $\sigma_3$ with the rows $\cdot\, 1\, 4$, $2\, 5$ and $3$.

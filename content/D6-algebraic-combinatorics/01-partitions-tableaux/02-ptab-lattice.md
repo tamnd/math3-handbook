@@ -26,7 +26,7 @@ and its content is $j - i$. The content is the same along each diagonal; Chapter
 
 In A8 the same ordered set gave the degrees of the characters of $S_n$ (@sec:symr-lattice). There $\lambda$ covers $\mu$ when $\lambda$ has one cell more. This agrees with covers in the order of containment. Suppose $\mu \subset \lambda$ and $\lvert \lambda \rvert \geq \lvert \mu \rvert + 2$. Take the first row $i$ with $\mu_i < \lambda_i$. Then $\mu_{i-1} = \lambda_{i-1} \geq \lambda_i > \mu_i$ if $i > 1$, so the cell $(i, \mu_i + 1)$ can be added to $\mu$. The result lies strictly between $\mu$ and $\lambda$.
 
-A ballot sequence of shape $\lambda$ is a word in the letters $1, 2, \dots$ with $\lambda_i$ letters $i$ for each $i$, such that each beginning of the word has at least as many letters $i$ as letters $i + 1$, for each $i \geq 1$. The order A, B, A, C, A, B is the ballot sequence $1\,2\,1\,3\,1\,2$ of shape $(3, 2, 1)$.
+A ballot sequence of shape $\lambda$ is a word in the letters $1, 2, \dots$ with $\lambda_i$ letters $i$ for each $i$. It must satisfy one condition: for each $i \geq 1$, each beginning of the word has at least as many letters $i$ as letters $i + 1$. The order A, B, A, C, A, B is the ballot sequence $1\,2\,1\,3\,1\,2$ of shape $(3, 2, 1)$.
 
 ::: proposition prop:ptab-chains (Chains, tableaux and ballots) {lean="none: a statement about chains of diagrams; Mathlib has SemistandardYoungTableau but no standard tableaux and no ballot sequences"}
 
@@ -51,11 +51,13 @@ $$
 f^\lambda = \sum_{\mu} f^\mu , \qquad \text{the sum over all } \mu \text{ that } \lambda \text{ covers.}
 $$ {#eq:ptab-recurrence}
 
+@fig:ptab-lattice shows the smallest partitions with their covers.
+
 ::: figure fig:ptab-lattice {fig=d6-ptab-lattice width=0.95}
 Young's lattice up to the size 5. Each line adds one cell. The interval from $(2)$ to $(3, 2)$ is drawn in color. It has six elements and three saturated chains, each of length 3.
 :::
 
-@fig:ptab-lattice shows that a chain need not start at $\emptyset$. The three chains from $(2)$ to $(3, 2)$ add three cells: one in the first row and two in the second. The order of the steps is free, up to one condition: the cell $(2, 1)$ comes before $(2, 2)$. The cells $(1, 1)$ and $(1, 2)$ play no part in this count. The next section takes them away.
+A chain need not start at $\emptyset$. The three chains from $(2)$ to $(3, 2)$ add three cells: one in the first row and two in the second. The order of the steps is free, up to one condition: the cell $(2, 1)$ comes before $(2, 2)$. The cells $(1, 1)$ and $(1, 2)$ play no part in this count. The next section takes them away.
 
 ::: check chk:ptab-lattice
 1. Find the join and the meet of $(4, 1, 1)$ and $(3, 3)$, and their sizes.

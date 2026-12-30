@@ -13,7 +13,7 @@ A **reverse plane partition** of shape $\lambda$ is a filling $\pi$ of the cells
 The entries of a [[plane-partition|plane partition]] in D2 decrease weakly in both directions; here they increase, and hence the word "reverse". For the shape $(n)$ a reverse plane partition is a row $0 \leq a_1 \leq \cdots \leq a_n$. Without the zeros it is a partition with at most $n$ parts, written from the smallest part to the largest. So the [[ordinary-generating-function|generating function]] of the sizes is $\prod_{i=1}^n \frac{1}{1 - q^i}$. The numbers $n, n - 1, \dots, 1$ are the hook lengths of the shape $(n)$. This is the first case of the theorem.
 
 ::: theorem thm:ptab-hillman-grassl (Hillman and Grassl) {lean="none: Mathlib has no plane partitions; the proof is a long bijection"}
-Let $\lambda$ be a partition. In the ring $\mathbb{Z}[[q]]$ of power series
+Let $\lambda$ be a partition. In the ring $\mathbb{Z}[\![q]\!]$ of power series
 
 $$
 \sum_{\pi} q^{\lvert \pi \rvert} = \prod_{c \in \lambda} \frac{1}{1 - q^{h(c)}} ,
@@ -59,7 +59,7 @@ All entries of $\pi$ on the path $p(\pi)$ are positive. If each of them gets sma
 ::: proof
 The lowest entry of a column is its largest, so the path starts at a positive entry. Along the path the entries stay equal or increase. So all of them are positive. The columns before $s$ do not change.
 
-Suppose that the new filling breaks a rule. Then there are two neighbor cells $x$ and $y$, with $x$ to the left of $y$ or above $y$, such that $\pi(x) = \pi(y)$, the path contains $y$, and it does not contain $x$. If $x$ is above $y$, the path goes from $y$ to $x$ by its rule, a contradiction. So $y = (i, j)$ and $x = (i, j - 1)$. Let $v = \pi(x) = \pi(y)$, and let $(t, j)$ with $t \geq i$ be the first cell of the path in column $j$. The path goes up from $(t, j)$ to $(i, j)$, so all entries of column $j$ from row $i$ to row $t$ are $v$. The entries in column $j - 1$ in these rows are at least $\pi(x) = v$, and at most the entries to their right. So they are $v$ too.
+Suppose that the new filling breaks a rule. Then there are two neighbor cells $x$ and $y$ with $\pi(x) = \pi(y)$, where $x$ is to the left of $y$ or above $y$. The path contains $y$ and does not contain $x$. If $x$ is above $y$, the path goes from $y$ to $x$ by its rule, a contradiction. So $y = (i, j)$ and $x = (i, j - 1)$. Let $v = \pi(x) = \pi(y)$, and let $(t, j)$ with $t \geq i$ be the first cell of the path in column $j$. The path goes up from $(t, j)$ to $(i, j)$, so all entries of column $j$ from row $i$ to row $t$ are $v$. The entries in column $j - 1$ in these rows are at least $\pi(x) = v$, and at most the entries to their right. So they are $v$ too.
 
 If $(t, j)$ is the start of the path, then $j = s$, and column $j - 1$ is 0. But $v > 0$, a contradiction. Otherwise the path came from $(t, j - 1)$. This cell is on the path and $x$ is not, so $t > i$. Then the entry above $(t, j - 1)$ is also $v$, and the path would go up from $(t, j - 1)$ and not right. This is a contradiction again.
 :::
@@ -97,7 +97,7 @@ Now let $\rho$ be a reverse plane partition of shape $\lambda$ and $(r, s)$ a ce
 :::
 
 ::: proof
-*Part 1, the filling.* Suppose that $\pi$ breaks a rule. Then there are neighbor cells $x$ and $y$ with $x$ to the left of $y$ or above $y$, such that $\rho(x) = \rho(y)$, the reverse path contains $x$, and it does not contain $y$. If $y$ is below $x$, the reverse path goes from $x$ to $y$, a contradiction. So $x = (i, j)$ and $y = (i, j + 1)$. Let $(t, j)$ with $t \leq i$ be the first cell of the reverse path in column $j$. The entries of column $j$ from row $t$ to row $i$ are all equal to $\rho(x)$.
+*Part 1, the filling.* Suppose that $\pi$ breaks a rule. Then there are neighbor cells $x$ and $y$ with $\rho(x) = \rho(y)$, where $x$ is to the left of $y$ or above $y$. The reverse path contains $x$ and does not contain $y$. If $y$ is below $x$, the reverse path goes from $x$ to $y$, a contradiction. So $x = (i, j)$ and $y = (i, j + 1)$. Let $(t, j)$ with $t \leq i$ be the first cell of the reverse path in column $j$. The entries of column $j$ from row $t$ to row $i$ are all equal to $\rho(x)$.
 
 If $(t, j)$ is the start of the reverse path, then $j = \lambda_t \geq \lambda_i$, so $y$ is not a cell of $\lambda$. Otherwise the reverse path came from $(t, j + 1)$ by a step to the left, and $t < i$ because $y$ is not on it. The cell $(t + 1, j + 1)$ lies in $\lambda$, because $y$ does. So by the rule $\rho(t + 1, j + 1) > \rho(t, j + 1)$. This gives
 
@@ -121,7 +121,7 @@ One question is left. A table of numbers $m(c)$ says how often to use each cell,
 :::
 
 ::: proof
-*Part 1.* The columns before $s$ stay 0, so $s' \geq s$. Let $s' = s$. We write $p$ and $p'$ for the two paths and compare them column by column. In a column $j$ of $p$, let $b(j)$ be the row of its lowest cell and $a(j)$ the row of its highest cell, and use $b'(j)$ and $a'(j)$ for $p'$. We claim that $p'$ meets each column $j$ of $p$, with $b'(j) \leq b(j)$ and $a'(j) \leq a(j)$.
+*Part 1.* The columns before $s$ stay 0, so $s' \geq s$. Let $s' = s$. We write $p$ and $p'$ for the two paths and compare them column by column. In a column $j$ of $p$, let $b(j)$ be the row of its lowest cell and $a(j)$ the row of its highest cell. We use $b'(j)$ and $a'(j)$ for $p'$. We claim that $p'$ meets each column $j$ of $p$, with $b'(j) \leq b(j)$ and $a'(j) \leq a(j)$.
 
 For $j = s$ both paths start at the lowest cell, so $b'(s) = b(s)$. Now let $b'(j) \leq b(j)$. After the first step, the entries of column $j$ in the rows $a(j), \dots, b(j)$ are still equal to each other. If $b'(j) > a(j)$, then $p'$ goes up through these equal entries at least to row $a(j)$. If $b'(j) \leq a(j)$, there is nothing to show. So $a'(j) \leq a(j)$ in both cases. If $p$ goes on to column $j + 1$, then $\lambda_{a'(j)} \geq \lambda_{a(j)} \geq j + 1$. So $p'$ goes on too, and $b'(j + 1) = a'(j) \leq a(j) = b(j + 1)$. This proves the claim. In the last column of $p$ it gives $r' \leq a'(\lambda_r) \leq a(\lambda_r) = r$.
 
@@ -141,7 +141,7 @@ Order the cells by columns from left to right, and inside a column from the bott
 
 *One to one.* From the list we get $\pi$ back. Start with the filling 0 and go through the list from the end to the beginning. By part 2 of @lem:ptab-insert each removal step is undone by adding 1 along the reverse path of its cell. So $\pi$ is determined by $m_\pi$.
 
-*Onto.* Let a table $m$ be given. List the cells in the order above, each cell $c$ repeated $m(c)$ times. Start with 0, go through the list from the end to the beginning, and add 1 along the reverse path each time. We must show that each cell $(r, s)$ is allowed when its turn comes. The cells before it had columns $\geq s$, so the columns before $s$ are 0. If $(r, s)$ is the first cell of column $s$ in this process, column $s$ is also 0. Then the reverse path, once it is in column $s$, goes down to the lowest cell. If not, the cell just before was $(r_0, s)$ with $r_0 \leq r$, and it was allowed. By part 2 of @lem:ptab-order the cell $(r, s)$ is allowed too. By part 1 of @lem:ptab-insert the removal steps of the final filling $\pi$ record the cells of the list in its order. So $m_\pi = m$.
+*Onto.* Let a table $m$ be given. List the cells in the order above, each cell $c$ repeated $m(c)$ times. Start with 0, go through the list from the end to the beginning, and add 1 along the reverse path each time. We must show that each cell $(r, s)$ is allowed when its turn comes. The cells before it had columns $\geq s$, so the columns before $s$ are 0. If $(r, s)$ is the first cell of column $s$ in this process, column $s$ is also 0. Then the reverse path, once it is in column $s$, goes down to the lowest cell. If not, the cell before it in the process was $(r_0, s)$ with $r_0 \leq r$, and it was allowed. By part 2 of @lem:ptab-order the cell $(r, s)$ is allowed too. By part 1 of @lem:ptab-insert the removal steps of the final filling $\pi$ record the cells of the list in its order. So $m_\pi = m$.
 
 The bijection gives
 
