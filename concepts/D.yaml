@@ -9195,3 +9195,12 @@
     vi: [tích vô hướng Hall]
   home: D6/03-hall-inner-product/04-hinn-inner-product
   prerequisites: [ring-of-symmetric-functions, bilinear-form, dual-basis, cauchy-kernel]
+- id: forgotten-symmetric-function
+  term:
+    en: forgotten symmetric function
+    vi: hàm đối xứng bị quên
+  forms:
+    en: [forgotten symmetric functions, forgotten function, forgotten functions]
+    vi: [các hàm đối xứng bị quên]
+  home: D6/03-hall-inner-product/05-hinn-orthonormal
+  prerequisites: [omega-involution, monomial-symmetric-function, hall-inner-product]
