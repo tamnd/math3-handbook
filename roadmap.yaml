@@ -2500,7 +2500,7 @@ volumes:
     budget: 450
     prerequisites: [N10, C4, P4]
     msc: ["93B", "93C", "93D", "93E", "49K", "49L"]
-    status: planned
+    status: writing
   - code: C25
     title: Finite Element Exterior Calculus
     slug: finite-element-exterior-calculus

@@ -8678,3 +8678,43 @@
   home: C17/12-path-following/08-pfol-limits
   prerequisites: [central-path, linear-program]
   mathlib: none
+- id: work-normalized-variance
+  term:
+    en: work-normalized variance
+    vi: phương sai nhân chi phí
+  forms:
+    en: [work-normalized variances]
+    vi: [các phương sai nhân chi phí]
+  home: C13/01-monte-carlo-integration/05-mcin-cost
+  prerequisites: [variance, monte-carlo-estimator]
+  mathlib: none
+- id: worst-case-quadrature-error
+  term:
+    en: worst-case error of a rule
+    vi: sai số xấu nhất của quy tắc
+  forms:
+    en: [worst-case error, worst-case errors]
+    vi: [sai số xấu nhất]
+  home: C13/01-monte-carlo-integration/06-mcin-dimension
+  prerequisites: [midpoint-rule, lipschitz-map]
+  mathlib: none
+- id: randomized-quadrature-rule
+  term:
+    en: randomized quadrature rule
+    vi: quy tắc cầu phương ngẫu nhiên hóa
+  forms:
+    en: [randomized quadrature rules, randomized rule]
+    vi: [các quy tắc cầu phương ngẫu nhiên hóa]
+  home: C13/01-monte-carlo-integration/08-mcin-randomized
+  prerequisites: [worst-case-quadrature-error, monte-carlo-estimator]
+  mathlib: none
+- id: sequential-stopping-rule
+  term:
+    en: sequential stopping rule
+    vi: quy tắc dừng tuần tự
+  forms:
+    en: [sequential stopping rules]
+    vi: [các quy tắc dừng tuần tự]
+  home: C13/01-monte-carlo-integration/07-mcin-sequential
+  prerequisites: [stopping-time, confidence-interval]
+  mathlib: none
