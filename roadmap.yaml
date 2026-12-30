@@ -652,7 +652,7 @@ volumes:
     budget: 400
     prerequisites: [A2, N3]
     msc: ["15A", "15B", "47A"]
-    status: planned
+    status: writing
   - code: A18
     title: Noncommutative Rings
     slug: noncommutative-rings
@@ -1525,7 +1525,7 @@ volumes:
     budget: 350
     prerequisites: [G5]
     msc: ["54F", "54D"]
-    status: planned
+    status: writing
   - code: G28
     title: Surgery Theory
     slug: surgery-theory
