@@ -567,6 +567,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the length of the path with the dropped label k'
       - scope: A20/04-real-imaginary-roots
         meaning: 'the set of the positive roots alpha with w(alpha) negative, as N(w)'
       - scope: P7/07-empirical-processes
@@ -1263,6 +1265,8 @@ symbols:
     concept: projection-matrix
     volume: A1
     local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the best-response polytope of the row player, the points x >= 0 with B^T x <= 1'
       - scope: C21/01-strategic-games
         meaning: 'Rosenthal''s potential of a congestion game'
       - scope: P5/10-gaussian-channel
@@ -1302,6 +1306,8 @@ symbols:
     concept: qr-factorization
     volume: A1
     local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the best-response polytope of the column player, the points y >= 0 with A y <= 1'
       - scope: A20/02-kac-moody-by-generators
         meaning: 'the root lattice, the integer span of the simple roots of a realization'
       - scope: F10/06-internal-logic
@@ -3092,6 +3098,8 @@ symbols:
     concept: lower-sum
     volume: N1
     local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the set of the labels of a point of P or Q'
       - scope: A14/05-ordered-groups-holder
         meaning: 'the set of the fractions m/n with e^m <= g^n, for an element g of an Archimedean ordered group, as L(g)'
       - scope: P7/02-decision-theory
@@ -11181,6 +11189,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the bound on the regret of each player in an ε-Nash equilibrium'
       - scope: P8/01-sub-gaussian
         meaning: with an index, independent random signs
       - scope: G13/02-spectrum-of-a-ring
@@ -11933,6 +11943,9 @@ symbols:
     meaning: the successor
     concept: initial-function
     volume: F5
+    local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the successor and predecessor circuits'
   - latex: '\operatorname{proj}^k_i'
     meaning: the projection of k arguments onto the i-th
     concept: initial-function
@@ -12950,6 +12963,8 @@ symbols:
     concept: frobenius-endomorphism
     volume: T4
     local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the golden ratio'
       - scope: C21/03-nash-fixed-points
         meaning: 'the Nash map of a finite game, which moves each mixed strategy toward the pure strategies with a gain'
       - scope: C17/12-path-following
@@ -22810,6 +22825,9 @@ symbols:
   - latex: 'G_k'
     meaning: 'two triangles that are joined by three paths with k edges each'
     volume: C7
+    local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the graph of the pairs of vertices with all labels except possibly k'
   # N15 Several Complex Variables, Chapter 4
   - latex: '\operatorname{PSH}(.)'
     meaning: 'the plurisubharmonic functions on an open set, as \operatorname{PSH}(\Omega)'
@@ -23661,6 +23679,9 @@ symbols:
     meaning: 'the function t <c, x> + phi(x) whose minimizer is the point x(t) of the central path'
     concept: central-path
     volume: C17
+    local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the Fibonacci numbers with f_0 = 1, f_1 = 2'
   - latex: 'x_F'
     meaning: 'the analytic centre of Q for a barrier phi, the minimizer of phi'
     concept: central-path
@@ -25064,4 +25085,13 @@ symbols:
   - latex: 'B_i'
     meaning: 'the best-response correspondence of player i, which gives the best mixed strategies against a profile'
     concept: best-response-correspondence
+    volume: C21
+  # C21 Game Theory, Chapter 4
+  - latex: '\operatorname{pred}'
+    meaning: 'the successor and predecessor circuits'
+    concept: end-of-line-problem
+    volume: C21
+  - latex: '0^n'
+    meaning: 'the string of n zeros'
+    concept: end-of-line-problem
     volume: C21

@@ -9447,3 +9447,33 @@
   home: C21/04-computing-equilibria/04-lmkh-algorithm
   prerequisites: [completely-labeled-pair, nondegenerate-bimatrix-game, simplex-method]
   mathlib: none
+- id: end-of-line-problem
+  term:
+    en: END-OF-LINE
+    vi: bài toán END-OF-LINE
+  forms:
+    en: [END-OF-LINE problem, end of a line]
+    vi: [END-OF-LINE]
+  home: C21/04-computing-equilibria/06-lmkh-ppad
+  prerequisites: []
+  mathlib: none
+- id: ppad
+  term:
+    en: PPAD
+    vi: lớp PPAD
+  forms:
+    en: [the class PPAD, PPAD-complete, PPAD-completeness]
+    vi: [PPAD, PPAD-đầy đủ]
+  home: C21/04-computing-equilibria/06-lmkh-ppad
+  prerequisites: [end-of-line-problem]
+  mathlib: none
+- id: epsilon-nash-equilibrium
+  term:
+    en: ε-Nash equilibrium
+    vi: ε-cân bằng Nash
+  forms:
+    en: [approximate Nash equilibrium, approximate equilibrium, ε-equilibrium, ε-Nash equilibria]
+    vi: [cân bằng Nash xấp xỉ, ε-cân bằng]
+  home: C21/04-computing-equilibria/07-lmkh-approximate
+  prerequisites: [nash-equilibrium]
+  mathlib: none
