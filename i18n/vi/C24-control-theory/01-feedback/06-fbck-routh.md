@@ -1,7 +1,7 @@
 ---
 title: Khi nào mọi nghiệm của đa thức nằm trong nửa mặt phẳng trái?
 source: content/C24-control-theory/01-feedback/06-fbck-routh.md
-source_hash: "5b312381"
+source_hash: "2f8e08c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Với $n = 1$, nghiệm của $a_0 s + a_1$ là $-a_1 / a_0$, nên $p$ là đa t
 @fig:fbck-roots theo dõi các nghiệm của $p_t$ với $p = s^4 + 2 s^3 + 3 s^2 + 4 s + 1$.
 
 ::: figure fig:fbck-roots {fig=c24-fbck-roots width=0.85}
-Bên trái: các nghiệm của $p_t = (1 - t) s^4 + 2 s^3 + (3 - 2 t) s^2 + 4 s + 1$ với $0 \le t < 1$. Các chấm là các nghiệm của $p$, tại $t = 0$, và các vòng tròn nhỏ là các nghiệm của $q = 2 s^3 + s^2 + 4 s + 1$. Một nghiệm thực chạy tới $-\infty$. Bên phải: ô được tô màu, phóng to. Không đường đi nào chạm trục ảo.
+(a) Các nghiệm của $p_t = (1 - t) s^4 + 2 s^3 + (3 - 2 t) s^2 + 4 s + 1$ với $0 \le t < 1$. Các chấm là các nghiệm của $p$, tại $t = 0$, và các vòng tròn nhỏ là các nghiệm của $q = 2 s^3 + s^2 + 4 s + 1$. Một nghiệm thực chạy tới $-\infty$. (b) Ô được tô màu, phóng to. Không đường đi nào chạm trục ảo.
 :::
 
 ## Các định thức con Hurwitz

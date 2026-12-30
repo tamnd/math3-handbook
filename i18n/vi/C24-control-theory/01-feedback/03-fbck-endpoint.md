@@ -1,7 +1,7 @@
 ---
 title: Điểm cuối phụ thuộc vào điều khiển thế nào
 source: content/C24-control-theory/01-feedback/03-fbck-endpoint.md
-source_hash: "c740ea2e"
+source_hash: "59140e7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Với $x' = u x$ và $x(0) = \xi$, điểm cuối là $x(T) = \xi e^{\int_0^T u}$. Nếu hai điều khiển khác nhau một lượng $1$ trên một khoảng độ dài $\varepsilon$ và trùng nhau ở những chỗ khác, thì các điểm cuối của chúng khác nhau nhiều nhất là theo thừa số $e^{\varepsilon}$. Vậy điểm cuối phụ thuộc vào khoảng cách tích phân $\varepsilon$ của các điều khiển, chứ không phụ thuộc vào khoảng cách lớn nhất $1$ của chúng, ít nhất là khi có một cận chung. @fig:fbck-needle vẽ điều này cho một hệ khác. Điểm cuối phụ thuộc vào điểm xuất phát và vào điều khiển thế nào, và khi nào nó có đạo hàm?
 
 ::: figure fig:fbck-needle {fig=c24-fbck-needle width=0.9}
-Hệ $x' = -x + u$ từ $x(0) = 1$. Bên trái: điều khiển $\bar u = 0$ và một điều khiển $u_\varepsilon$ bằng $1$ trên $(0.7, 1]$ và bằng $0$ ở những chỗ khác. Bên phải: hai nghiệm. Các điều khiển cách nhau $1$ trên khoảng ngắn, và các nghiệm kết thúc cách nhau $0.035$ tại $T = 3$.
+Hệ $x' = -x + u$ từ $x(0) = 1$. (a) Điều khiển $\bar u = 0$ và một điều khiển $u_\varepsilon$ bằng $1$ trên $(0.7, 1]$ và bằng $0$ ở những chỗ khác. (b) Hai nghiệm. Các điều khiển cách nhau $1$ trên khoảng ngắn, và các nghiệm kết thúc cách nhau $0.035$ tại $T = 3$.
 :::
 
 ## Bất đẳng thức Grönwall với một thừa số khả tích
