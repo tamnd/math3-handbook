@@ -15485,3 +15485,13 @@
   home: G27/03-stone-cech-compactification/03-stch-z-ultrafilters
   prerequisites: [z-filter, set-ultrafilter]
   mathlib: none
+- id: wallman-compactification
+  term:
+    en: Wallman compactification
+    vi: compact hóa Wallman
+  forms:
+    en: [Wallman compactifications]
+    vi: [các compact hóa Wallman]
+  home: G27/03-stone-cech-compactification/07-stch-wallman
+  prerequisites: [t1-space, top-compact-space]
+  mathlib: none
