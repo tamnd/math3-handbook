@@ -1,0 +1,9 @@
+title: "Đa thức Tutte và các bất biến xóa-co"
+budget: 30
+concepts: [tutte-polynomial, rank-generating-polynomial, tutte-grothendieck-invariant, basis-activity, flow-polynomial, nowhere-zero-flow]
+figures: [d13-ttp-tree, d13-ttp-plane, d13-ttp-grid, d13-ttp-activities, d13-ttp-intervals, d13-ttp-flow, d13-ttp-reliability]
+sources: [tutte1954b, tutte1947b, brylawski1972, crapo1969, greene1976, johnsenroksvoldverdure2016, macwilliams1963, seymour1981, jaegervertiganwelsh1990, ellismonaghanmerino2011, oxley2011]
+source: content/D13-posets-lattices-matroids/11-tutte-polynomial/chapter.yaml
+source_hash: "58385174"
+translator: agent
+reviewed_by: ""
