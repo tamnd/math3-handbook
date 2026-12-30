@@ -39,8 +39,8 @@ assert ARROWS == [
 assert USED <= reach(ARROWS)   # every use is an arrow or a chain of arrows
 
 # The sections of each chapter, and the sections that the definitions and proofs of a section use, from the table of
-# docs/plan/90_g26.md, Section 4. An opening section uses none, and no later section uses it. The letters of Section 1.2
-# are free for every section, without an entry here.
+# docs/plan/90_g26.md, Section 4. An opening section uses none, and no later section uses it, with the exceptions that
+# the assertions below name. The letters of Section 1.2 are free for every section, without an entry here.
 SECTIONS = {1: 8, 2: 8, 3: 8, 4: 9, 5: 7, 6: 9, 7: 8, 8: 8, 9: 7, 10: 8, 11: 8, 12: 8}
 SEC_USES = {
     (1, 1): [], (1, 2): [], (1, 3): [(1, 2)], (1, 4): [(1, 2)], (1, 5): [(1, 1), (1, 2), (1, 3), (1, 4)],
@@ -91,14 +91,16 @@ SEC_USES = {
     (11, 5): [(2, 5), (2, 6), (5, 5), (6, 4), (6, 6), (11, 2), (11, 3), (11, 4)],
     (11, 6): [(2, 3), (2, 4), (2, 6), (3, 8)], (11, 7): [(2, 3), (6, 6), (6, 8), (11, 2), (11, 3), (11, 6)],
     (11, 8): [(2, 6), (6, 9), (11, 2), (11, 3)],
-    (12, 1): [], (12, 2): [(1, 6), (2, 4), (3, 4), (6, 7)], (12, 3): [(3, 3), (3, 4)],
-    (12, 4): [(2, 4), (2, 6), (3, 8), (11, 6), (12, 2)], (12, 5): [(2, 4), (2, 6), (3, 3), (12, 2), (12, 4)],
-    (12, 6): [(6, 7), (12, 2), (12, 5)], (12, 7): [(2, 4), (2, 6), (6, 7), (12, 2), (12, 6)], (12, 8): [],
+    (12, 1): [(3, 3), (3, 4)], (12, 2): [(2, 3), (2, 4), (2, 5), (3, 4), (6, 7)], (12, 3): [(3, 4), (12, 1)],
+    (12, 4): [(2, 4), (2, 6), (3, 3), (3, 4), (3, 8), (11, 6), (12, 2)], (12, 5): [(2, 6), (12, 2), (12, 4)],
+    (12, 6): [(6, 7), (12, 2), (12, 5)],
+    (12, 7): [(1, 2), (2, 5), (2, 8), (6, 4), (6, 6), (6, 7), (12, 2), (12, 6)], (12, 8): [],
 }
 assert set(SEC_USES) == {(c, s) for c in SECTIONS for s in range(1, SECTIONS[c] + 1)}
-# Two opening sections are used by another section: 1.5 uses the intervals of 1.1, and 10.7 the polygons of 10.1.
-assert {(c, s) for us in SEC_USES.values() for c, s in us if s == 1} == {(1, 1), (10, 1)}
-assert not any(SEC_USES[c, 1] for c in SECTIONS)
+# Three opening sections are used by another section: 1.5 uses the intervals of 1.1, 10.7 the polygons of 10.1, and
+# 12.3 the cuts of 12.1. Only the opening 12.1 has a proof that uses other sections.
+assert {(c, s) for us in SEC_USES.values() for c, s in us if s == 1} == {(1, 1), (10, 1), (12, 1)}
+assert {c for c in SECTIONS if SEC_USES[c, 1]} == {12}
 assert all(u < x for x, us in SEC_USES.items() for u in us)   # every section uses only sections before it
 
 
@@ -137,10 +139,10 @@ PATHS = {
         (1, 2, 2), (1, 3, 3), (1, 6, 6), (1, 7, 7), (2, 2, 7), (3, 2, 6), (3, 8, 8), (5, 2, 5), (6, 2, 4),
         (6, 6, 8), (8, 2, 2), (11, 2, 7)),
     "third problem": sections(
-        (1, 2, 2), (1, 3, 3), (1, 6, 6), (1, 7, 7), (3, 2, 4), (12, 3, 3)),
+        (1, 2, 2), (1, 3, 3), (1, 6, 6), (1, 7, 7), (3, 2, 4), (12, 1, 1), (12, 3, 3)),
     "Hadwiger": sections(
-        (1, 2, 2), (1, 3, 3), (1, 6, 6), (1, 7, 7), (2, 2, 7), (3, 2, 6), (3, 8, 8), (5, 2, 5), (6, 2, 4),
-        (6, 6, 6), (6, 7, 7), (11, 6, 6), (12, 2, 7)),
+        (1, 1, 7), (2, 2, 8), (3, 2, 6), (3, 8, 8), (5, 2, 5), (6, 2, 4), (6, 6, 6), (6, 7, 7), (11, 6, 6),
+        (12, 1, 7)),
     "one semester": sections(
         (1, 1, 7), (2, 2, 7), (3, 2, 7), (4, 2, 4), (5, 2, 5), (6, 2, 4), (6, 6, 6), (6, 7, 7), (7, 2, 5),
         (8, 2, 2), (8, 3, 3)),
@@ -148,7 +150,7 @@ PATHS = {
 for name, path in PATHS.items():
     missing = set().union(*(SEC_USES[x] for x in path)) - path
     assert not missing, (name, missing)
-    assert all(s > 1 or (c, s) == (1, 1) for c, s in path), name
+    assert all(s > 1 or c in (1, 12) for c, s in path), name
 assert {c for c, _ in PATHS["milestone"]} == MILESTONE
 
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box. There are four columns and four rows.

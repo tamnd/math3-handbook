@@ -1,7 +1,7 @@
 ---
 title: "Thang và khai triển"
 source: content/N23-special-functions-asymptotics-approximation/05-asymptotic-expansions/02-asxp-definition.md
-source_hash: "24f3453c"
+source_hash: "07f0627c"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,11 +15,14 @@ Ta so sánh các hàm ở gần một điểm. Cho $D$ là một tập số th�
 
 Nếu $g$ không có không điểm ở gần $z_0$, phát biểu thứ nhất nói rằng $\frac fg$ bị chặn ở đó, và phát biểu thứ hai nói rằng $\frac fg \to 0$.
 
-::: definition def:asxp-scale (Thang tiệm cận) {lean="none: Mathlib có các ký hiệu O và o nhưng không có thang tiệm cận"}
+::: definition def:asxp-scale (Thang tiệm cận)
 Một **thang tiệm cận** khi $z \to z_0$ trong $D$ là một dãy $\varphi_0, \varphi_1, \varphi_2, \dots$ các hàm trên $D$ có hai tính chất:
 
 1. với mỗi $n$, ta có $\varphi_n(z) \ne 0$ với mọi $z \in D$ gần $z_0$, $z \ne z_0$;
 2. với mỗi $n \ge 0$, ta có $\varphi_{n+1} = o(\varphi_n)$ khi $z \to z_0$ trong $D$.
+:::
+
+::: lean def:asxp-scale
 :::
 
 Các lũy thừa $1, x, x^2, \dots$ là một thang khi $x \to 0$, và các lũy thừa $1, \frac1x, \frac1{x^2}, \dots$ là một thang khi $x \to \infty$. Tổng quát hơn, các lũy thừa $x^{-\lambda_n}$ là một thang khi $x \to \infty$ nếu các số $\lambda_0 < \lambda_1 < \cdots$ là thực. Nếu $\varphi_n$ là một thang và $g$ không có không điểm ở gần $z_0$ thì $g \varphi_n$ là một thang. @fig:asxp-scale so sánh ba thang ở vô cùng.
@@ -30,11 +33,14 @@ Ba thang tiệm cận khi $x \to \infty$. Mỗi đường cong là đồ thị c
 
 ## Khai triển
 
-::: definition def:asxp-expansion (Khai triển tiệm cận) {lean="none: Mathlib có các ký hiệu O và o nhưng không có khai triển tiệm cận"}
+::: definition def:asxp-expansion (Khai triển tiệm cận)
 Cho $(\varphi_n)$ là một thang tiệm cận khi $z \to z_0$ trong $D$, cho $f$ là một hàm trên $D$, và cho $a_0, a_1, \dots$ là các số phức. Chuỗi $\sum a_n \varphi_n$ là một **khai triển tiệm cận** của $f$ khi $z \to z_0$ trong $D$, viết là
 $$ f \sim \sum_{n=0}^{\infty} a_n \varphi_n \qquad (z \to z_0 \text{ trong } D) , $$
 nếu với mỗi số nguyên $N \ge 0$
 $$ f - \sum_{n=0}^{N-1} a_n \varphi_n = O(\varphi_N) \qquad (z \to z_0 \text{ trong } D) . $$ {#eq:asxp-expansion}
+:::
+
+::: lean def:asxp-expansion
 :::
 
 Hằng số trong @eq:asxp-expansion có thể phụ thuộc vào $N$, và độ lớn của lân cận của $z_0$ cũng vậy. Định nghĩa không đòi hỏi gì về sự hội tụ. Với $N = 0$, tổng là tổng rỗng, và điều kiện là $f = O(\varphi_0)$.
@@ -56,7 +62,7 @@ $$ \int_x^\infty \frac{e^{-u}}{u} \, du \sim \frac{e^{-x}}{x} \Big( 1 - \frac1x 
 
 ## Cái gì duy nhất, cái gì không
 
-::: proposition prop:asxp-unique (Tính duy nhất của các hệ số) {lean="none: Mathlib không có khai triển tiệm cận"}
+::: proposition prop:asxp-unique (Tính duy nhất của các hệ số)
 Cho $(\varphi_n)$ là một thang tiệm cận khi $z \to z_0$ trong $D$. Nếu $f \sim \sum a_n \varphi_n$ thì với mỗi $N \ge 0$
 $$ a_N = \lim_{z \to z_0} \frac{f(z) - \sum_{n=0}^{N-1} a_n \varphi_n(z)}{\varphi_N(z)} \qquad (z \to z_0 \text{ trong } D) . $$ {#eq:asxp-coefficients}
 Vậy một hàm có nhiều nhất một khai triển tiệm cận theo một thang cho trước.
@@ -64,6 +70,9 @@ Vậy một hàm có nhiều nhất một khai triển tiệm cận theo một t
 
 ::: proof
 Theo @eq:asxp-little-o với $N + 1$ thay cho $N$, tử số là $a_N \varphi_N + o(\varphi_N)$. Ta chia cho $\varphi_N$, hàm này không có không điểm ở gần $z_0$, và được @eq:asxp-coefficients. Số $a_0$ là một giới hạn chỉ chứa $f$ và $\varphi_0$. Nếu đã biết $a_0, \dots, a_{N-1}$ thì @eq:asxp-coefficients cho $a_N$. Vậy $f$ và thang xác định mọi hệ số.
+:::
+
+::: lean prop:asxp-unique
 :::
 
 Thang là một phần của phát biểu. Khi $x \to \infty$, ta có

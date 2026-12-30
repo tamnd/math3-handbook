@@ -17,6 +17,9 @@ If $U$ is the principal ultrafilter of $i_0$, then $[a] = [b]$ means $a(i_0) = b
 Let $\mathfrak{M}$ be an $\mathcal{L}$-structure and $U$ an ultrafilter on $I$. The **ultrapower** $\mathfrak{M}^I / U$ is the ultraproduct of the family with $\mathfrak{M}_i = \mathfrak{M}$ for each $i \in I$. The *diagonal map* $d \colon M \to M^I / U$ sends $m$ to the class of the constant function with the value $m$.
 :::
 
+::: lean def:ulpr-ultrapower
+:::
+
 The diagonal map is an elementary embedding (@prop:lsk-diagonal), so $\mathfrak{M} \equiv \mathfrak{M}^I / U$. We often write $m$ for $d(m)$, and then $\mathfrak{M} \preccurlyeq \mathfrak{M}^I / U$. For example, an ultrapower of $(\mathbb{Q}, <)$ is again a dense linear order without endpoints, and an ultrapower of a vector space $V \neq 0$ over $K$ is a vector space over $K$ that contains $V$. If $M$ is finite, then the diagonal map is onto (@exr:lsk-finite-ultrapower).
 
 ## Forgetting symbols
@@ -26,6 +29,9 @@ Let $\mathcal{L} \subseteq \mathcal{L}'$ be languages. Recall that the reduct $\
 ::: proposition prop:ulpr-reduct (Reducts and ultraproducts)
 Let $(\mathfrak{M}'_i)_{i \in I}$ be a family of $\mathcal{L}'$-structures, and let $\mathfrak{M}_i = \mathfrak{M}'_i \restriction \mathcal{L}$. Then
 $$ \Bigl( \prod_{i \in I} \mathfrak{M}'_i / U \Bigr) \restriction \mathcal{L} = \prod_{i \in I} \mathfrak{M}_i / U . $$
+:::
+
+::: lean prop:ulpr-reduct
 :::
 
 ::: figure fig:ulpr-reduct {fig=f8-ulpr-reduct width=0.85}
@@ -54,6 +60,9 @@ Let $\mathfrak{M} = \prod_{i \in I} \mathfrak{M}_i / U$, let $\varphi(x, y)$ be 
 ::: proof
 1. The statement $b(i) \in D_i$ is the same as $\mathfrak{M}_i \models \varphi(b(i), a(i))$, for $U$-almost all $i$. By the theorem of Łoś, the second one holds for $U$-almost all $i$ if and only if $\mathfrak{M} \models \varphi([b], [a])$.
 2. Expand $\mathfrak{M}_i$ by relation symbols for $D_i$, for $E_i$ and for the graph of $f_i$. A sentence $\sigma$ says that the third relation is the graph of a function from the first set to the second one, and further sentences say that this function is injective, or onto. In the ultraproduct the third symbol means the set of the pairs $([b], [c])$ with $f_i(b(i)) = c(i)$ for $U$-almost all $i$. The theorem of Łoś for the larger language gives the claim, and @prop:ulpr-reduct says that $\mathfrak{M}$ has not changed.
+:::
+
+::: lean prop:ulpr-definable-sets
 :::
 
 For example, let $f_i$ be an automorphism of $\mathfrak{M}_i$ for each $i$. Then $f$ is an automorphism of the ultraproduct, because sentences with a symbol for $f$ say that $f$ respects each symbol of $\mathcal{L}$.

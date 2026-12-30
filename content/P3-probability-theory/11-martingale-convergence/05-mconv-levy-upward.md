@@ -25,9 +25,12 @@ $$ \mathbb{E}[X_\infty ; A] = \mathbb{E}[X_n ; A] = \mathbb{E}[X ; A] . $$
 So the finite measures $A \mapsto \mathbb{E}[X_\infty ; A]$ and $A \mapsto \mathbb{E}[X ; A]$ agree on $\bigcup_n \mathcal{F}_n$. This class contains $\Omega$, and it is a π-system, since the $\mathcal{F}_n$ increase. By the π-λ theorem (N6, @thm:salg-pi-lambda), the two measures agree on $\mathcal{F}_\infty$. Hence $X_\infty = \mathbb{E}[X \mid \mathcal{F}_\infty]$.
 :::
 
+::: lean thm:mconv-levy-upward
+:::
+
 The name **Lévy's upward theorem** refers to the increasing σ-algebras. @sec:mconv-backward treats the decreasing ones. If $X$ is $\mathcal{F}_\infty$-measurable, the limit is $X$ itself: with enough information, the guesses become exact.
 
-::: proposition prop:mconv-dyadic (Dyadic averages converge)
+::: proposition prop:mconv-dyadic (Dyadic averages converge) {lean="none: this library has not defined the dyadic filtration of the unit interval yet"}
 Let $f$ be integrable on $[0, 1)$, and let $f_n(u)$ be the average of $f$ on the dyadic interval of length $2^{-n}$ that contains $u$. Then $f_n(u) \to f(u)$ for almost every $u$, and $\int_0^1 \lvert f_n - f \rvert \, du \to 0$. If $f \in L^2$, then also $\int_0^1 (f_n - f)^2 \, du \to 0$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Hàm $|x|$ và hằng số Bernstein"
 source: content/N23-special-functions-asymptotics-approximation/13-jackson-and-bernstein/09-jkbn-absolute-value.md
-source_hash: "aaf78a84"
+source_hash: "424676eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trong @sec:chba-rational, các hàm hữu tỉ xấp xỉ $|x|$ với sai số nhỏ hơn $3 e^{-\sqrt n}$. Bây giờ ta có thể nói chính xác các đa thức kém hơn bao nhiêu.
 
-::: proposition prop:jkbn-absolute (Cỡ của $E_n(|x|)$) {lean="none: Mathlib không có tốc độ xấp xỉ nào; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: proposition prop:jkbn-absolute (Cỡ của $E_n(|x|)$)
 Với mọi $n \ge 0$
 $$ \frac{1}{4\pi (n+1)} \le E_n(|x|) \le \frac{\pi}{2(n+1)} . $$
 :::
@@ -31,6 +31,9 @@ $$ \frac2\pi \sum_{|l| \le n, \ l \text{ lẻ}} \Big( 1 - \frac{|l|}{n+1} \Big) 
 Mọi số hạng đều cùng dấu. Hàm $\frac{1}{x^2 - 1}$ lồi với $x > 1$. Vậy tổng của hai số hạng ứng với $l$ và $-l$ không tăng nếu ta thay $l$ bằng 0 trong mẫu số, và mẫu số trở thành $(2n+1)^2 - 1 = 4n(n+1)$. Tổng của các số $1 - \frac{|l|}{n+1}$ theo $l$ lẻ là $\frac{n+1}{2}$ với $n$ lẻ và $\frac{n(n+2)}{2(n+1)}$ với $n$ chẵn. Tổng này ít nhất là $\frac n2$. Với $n \ge 1$ ta được
 $$ E_n(|x|) \ge \frac2\pi \cdot \frac n2 \cdot \frac{1}{4n(n+1)} = \frac{1}{4\pi(n+1)} . $$
 Với $n = 0$, sai số là $\frac12$.
+:::
+
+::: lean prop:jkbn-absolute
 :::
 
 @cor:jkbn-inverse-smooth cho một khẳng định yếu hơn mà không cần tính toán. Nếu $E_n(|x|)$ là $O(n^{-1-\alpha})$ với một $\alpha > 0$ nào đó, thì $|\cos \theta|$ sẽ có đạo hàm tại $\frac\pi2$, nhưng hàm này không có đạo hàm ở đó.

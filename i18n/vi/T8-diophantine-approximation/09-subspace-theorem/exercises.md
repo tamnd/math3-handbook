@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T8-diophantine-approximation/09-subspace-theorem/exercises.md
-source_hash: "afce2c75"
+source_hash: "e8f94ea1"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Cho $n = 2$, các dạng $x_1$, $\sqrt2\,x_1 - x_2$, $c = (1, -1)$ và $\delta =
 :::
 
 ::: exercise exr:dsub-quadratic {level=2}
-Cho $\alpha$ là số đại số thực có bậc ít nhất $3$, và $\delta > 0$. Với một số thực bậc hai $\beta$, gọi $H(\beta)$ là hệ số lớn nhất của đa thức tối tiểu nguyên bản của nó. Chứng tỏ rằng $\lvert\alpha - \beta\rvert > H(\beta)^{-3-\delta}$ với mọi $\beta$ trừ hữu hạn số.
+Cho $\alpha$ là số đại số thực có bậc ít nhất $3$, và $\delta > 0$. Với một số thực bậc hai $\beta$, gọi $H(\beta)$ là giá trị tuyệt đối lớn nhất của các hệ số của đa thức tối tiểu nguyên bản của nó. Chứng tỏ rằng $\lvert\alpha - \beta\rvert > H(\beta)^{-3-\delta}$ với mọi $\beta$ trừ hữu hạn số.
 :::
 
 ::: exercise exr:dsub-two-forms {level=3}
@@ -75,7 +75,7 @@ Viết một kế hoạch chứng minh @thm:dsub-p-adic với $K = \mathbb{Q}$, 
 :::
 
 ::: exercise exr:dsub-one-lean {level=2 lean=true}
-Chứng minh trường hợp $n = 1$ của @exr:dsub-one trong Lean.
+Chứng minh khẳng định thứ nhất của @exr:dsub-one trong Lean.
 
 ```lean
 import Mathlib.Analysis.SpecialFunctions.Pow.Real

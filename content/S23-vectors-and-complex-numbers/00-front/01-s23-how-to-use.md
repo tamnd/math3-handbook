@@ -30,7 +30,7 @@ Each chapter has the same parts.
 8. "Check yourself" at the end of each section: short questions with answers at the end of the chapter. Do them before you go on.
 9. Notes: the history of the ideas, where they go in later mathematics, and other books.
 10. A summary, with a list of the new symbols.
-11. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from classic books. Every exercise has an answer or a full solution at the end of its chapter.
+11. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from classic books. Every exercise has an answer or a full solution at the end of its chapter, except that some of the four-star exercises have only a hint.
 12. "Talk about it": questions to discuss in a group, an idea to explain to someone else, and a small project.
 
 ## How to read

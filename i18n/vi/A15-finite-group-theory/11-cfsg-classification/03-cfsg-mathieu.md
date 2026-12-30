@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm Mathieu"
 source: content/A15-finite-group-theory/11-cfsg-classification/03-cfsg-mathieu.md
-source_hash: "94ae43db"
+source_hash: "da343048"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Vậy $hgh \in GhG$, và $hah \in GhG \subseteq D$.
 *Tính bắc cầu.* Nhóm $G$ bắc cầu trên $X$, và $h$ gửi $\infty$ tới một điểm của $X$. Vậy $G^{+}$ bắc cầu. Theo phần 1 của @lem:prim-one-point-more, với một điểm trong $Y$, nó là $(k+1)$-bắc cầu. Giả sử $G$ là $k$-bắc cầu chính xác, và cho $n = |X|$. Khi đó $|G| = n(n-1)\cdots(n-k+1)$, và $|G^{+}| = (n+1)|G|$. Vậy $G^{+}$ là $(k+1)$-bắc cầu chính xác theo phần 2 của cùng bổ đề đó.
 :::
 
-@fig:cfsg-extension cho thấy ba hoán vị của các điểm và hai phần của $G^{+}$.
+@fig:cfsg-extension cho thấy hai hoán vị $h$ và $g$ của các điểm và hai phần của $G^{+}$.
 
 ::: figure fig:cfsg-extension {fig=a15-cfsg-extension width=0.95}
 Bổ đề về việc thêm một điểm. (a) Hoán vị $h$ đổi chỗ điểm mới $\infty$ với một điểm $x$, và $g$ di chuyển $x$ bên trong $X$. (b) Các phần tử của $G^{+}$, xếp theo ảnh của $\infty$. Những phần tử giữ cố định $\infty$ là các phần tử của $G$. Tất cả các hộp còn lại hợp thành lớp kép $GhG$, với một hộp $ahG$ cho mỗi điểm $ax$ của $X$. Mọi hộp có cùng cỡ $|G|$.

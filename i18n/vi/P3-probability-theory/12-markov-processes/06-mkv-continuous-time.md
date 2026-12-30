@@ -1,7 +1,7 @@
 ---
 title: Xích thời gian liên tục
 source: content/P3-probability-theory/12-markov-processes/06-mkv-continuous-time.md
-source_hash: "4bdeb45e"
+source_hash: "05bafed7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Hàm Go `Gillespie` chạy quy tắc này đến thời điểm $10^4$ với h�
 Cho $S$ là một tập đếm được. Một **ma trận Q** trên $S$ là một ma trận $Q = (q(x, y))_{x, y \in S}$ với $q(x, y) \ge 0$ khi $x \ne y$ và $\sum_y q(x, y) = 0$ với mỗi $x$. Số $q(x) = -q(x, x) = \sum_{y \ne x} q(x, y)$ là tốc độ rời $x$, và nó hữu hạn.
 :::
 
+::: lean def:mkv-q-matrix
+:::
+
 ::: definition def:mkv-jump-chain (Xích nhảy và thời gian lưu)
 Ma trận nhảy của $Q$ có các phần tử $\Pi(x, y) = q(x, y) / q(x)$ với $y \ne x$ và $\Pi(x, x) = 0$ khi $q(x) > 0$, và $\Pi(x, x) = 1$ khi $q(x) = 0$. Một xích Markov $(Y_n)$ với ma trận $\Pi$ là một **xích nhảy** của $Q$. Cho $E_1, E_2, \ldots$ độc lập với phân phối $\operatorname{Exp}(1)$, độc lập với $(Y_n)$. **Thời gian lưu** ở trạng thái $Y_{n-1}$ là $S_n = E_n / q(Y_{n-1})$, với $S_n = \infty$ khi $q(Y_{n-1}) = 0$.
+:::
+
+::: lean def:mkv-jump-chain
 :::
 
 Vậy $S_n$ có phân phối $\operatorname{Exp}(q(x))$ khi $Y_{n-1} = x$. Các thời điểm nhảy là $J_0 = 0$ và $J_n = S_1 + \cdots + S_n$.
@@ -26,9 +32,12 @@ $$ X_t = Y_n \quad \text{với } J_n \le t < J_{n+1} $$
 là **xích Markov thời gian liên tục** với ma trận Q $Q$ và phân phối ban đầu $\mu$.
 :::
 
+::: lean def:mkv-continuous-chain
+:::
+
 Vì $S_n \ge E_n / \max_x q(x)$ và $\sum_n E_n = \infty$ theo luật mạnh, ta có $J_n \to \infty$ và $X_t$ được xác định với mọi $t$. Trên một tập vô hạn, các bước nhảy có thể dồn lại trước một thời điểm hữu hạn, và khi đó cần cẩn thận hơn [@norris1997, Chapter 2]. Cách dựng này là thuật toán Gillespie [@gillespie1977].
 
-::: algorithm alg:mkv-gillespie (Một xích thời gian liên tục từ ma trận Q của nó)
+::: algorithm alg:mkv-gillespie (Một xích thời gian liên tục từ ma trận Q của nó) {lean="none: được các phép thử Go kiểm tra"}
 ```go file=examples/P3/markov/markov.go region=gillespie
 // Gillespie runs the chain in continuous time with the Q-matrix q from the
 // state x0 up to the time T. In the state x it waits an exponential time of
@@ -75,7 +84,7 @@ Xích với ma trận Q @eq:mkv-q3. (a) Ba trạng thái với một mũi tên t
 
 ## Hàm mũ ma trận
 
-::: theorem thm:mkv-matrix-exponential (Các xác suất chuyển là $e^{tQ}$)
+::: theorem thm:mkv-matrix-exponential (Các xác suất chuyển là $e^{tQ}$) {lean="none: thư viện này chưa tính luật của xích dựng từ xích nhảy và các thời gian lưu"}
 Cho $(X_t)$ là một xích Markov thời gian liên tục với ma trận Q $Q$ trên một tập hữu hạn $S$. Khi đó
 $$ \mathbb{P}_x(X_t = y) = \big(e^{tQ}\big)(x, y) \quad \text{với mọi } x, y \in S \text{ và } t \ge 0 . $$
 Vậy $P(t) = e^{tQ}$ là một ma trận ngẫu nhiên, và $P(s + t) = P(s) P(t)$.
@@ -97,6 +106,9 @@ Trên một tập hữu hạn, $P(t) = e^{tQ}$ thỏa mãn phương trình ngư�
 
 ::: proof
 Chuỗi $e^{tQ} = \sum_n t^n Q^n / n!$ có thể lấy đạo hàm từng số hạng, và $Q$ giao hoán với mỗi $Q^n$, nên $P' = QP = PQ$. Nếu $\pi Q = 0$, thì $\frac{d}{dt} \pi P(t) = \pi Q P(t) = 0$, nên $\pi P(t) = \pi P(0) = \pi$. Nếu $\pi P(t) = \pi$ với mọi $t$, đạo hàm tại $t = 0$ cho $\pi Q = 0$.
+:::
+
+::: lean prop:mkv-forward-backward
 :::
 
 Phương trình ngược đến từ bước nhảy đầu tiên. Phương trình xuôi đến từ bước nhảy cuối cùng trước $t$: $\frac{d}{dt} p_t(x, y) = \sum_z p_t(x, z) q(z, y)$, dòng chảy vào $y$ trừ dòng chảy ra khỏi nó. Kolmogorov đã viết cả hai phương trình năm 1931 [@kolmogorov1931b].
@@ -125,6 +137,9 @@ tức là $\pi(k) = \pi(0) \prod_{j=1}^{k} \lambda_{j-1} / \mu_j$. Vậy một p
 Cột $0$ của $\pi Q = 0$ là $-\pi(0) \lambda_0 + \pi(1) \mu_1 = 0$, chính là @eq:mkv-detailed-balance với $k = 0$. Cột $k \ge 1$ là
 $$ \pi(k - 1) \lambda_{k-1} - \pi(k) (\lambda_k + \mu_k) + \pi(k + 1) \mu_{k+1} = 0 . $$
 Nếu @eq:mkv-detailed-balance đúng với $k - 1$, số hạng đầu tiên triệt tiêu $\pi(k) \mu_k$, và phần còn lại là @eq:mkv-detailed-balance với $k$. Vậy theo quy nạp, $\pi Q = 0$ cho @eq:mkv-detailed-balance. Ngược lại, @eq:mkv-detailed-balance với $k - 1$ và $k$ cho cột $k$. Từ đó suy ra công thức tích, và $\pi(0)$ được xác định bởi $\sum_k \pi(k) = 1$.
+:::
+
+::: lean prop:mkv-birth-death-stationary
 :::
 
 Phương trình @eq:mkv-detailed-balance nói rằng dòng chảy từ $k$ sang $k + 1$ bằng dòng chảy ngược lại, như trong cân bằng chi tiết của P1, @def:reversible-chain.

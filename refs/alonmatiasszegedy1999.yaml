@@ -1,0 +1,12 @@
+key: alonmatiasszegedy1999
+type: article
+authors: [Noga Alon, Yossi Matias, Mario Szegedy]
+title: The space complexity of approximating the frequency moments
+journal: Journal of Computer and System Sciences
+volume: 58
+number: 1
+year: 1999
+pages: 137-147
+doi: 10.1006/jcss.1997.1545
+open: false
+note: Sketches with four-wise independent signs estimate the second frequency moment in logarithmic space, and lower bounds by communication show that higher moments need polynomial space.

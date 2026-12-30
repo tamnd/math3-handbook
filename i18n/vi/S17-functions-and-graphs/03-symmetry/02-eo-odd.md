@@ -1,7 +1,7 @@
 ---
 title: "Hàm số lẻ"
 source: content/S17-functions-and-graphs/03-symmetry/02-eo-odd.md
-source_hash: "f6d755d1"
+source_hash: "db84d756"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Cho $f(x) = x^3 - 3x$. Khi đó $f(-x) = -x^3 + 3x = -(x^3 - 3x) = -f(x)$. Vậy
 Hàm số lẻ $y = x^3 - 3x$. Phép quay nửa vòng quanh gốc tọa độ biến đồ thị thành chính nó. Các điểm $(1, -2)$ và $(-1, 2)$ là một cặp, và gốc tọa độ là trung điểm của đoạn thẳng nối chúng.
 :::
 
-## Một hàm số lẻ đi qua gốc tọa độ
+## Một hàm số lẻ xác định tại 0 đi qua gốc tọa độ
 
 ::: proposition prop:eo-odd-zero (Giá trị tại không)
 Cho $f$ là lẻ, và 0 thuộc tập xác định của nó. Khi đó $f(0) = 0$.

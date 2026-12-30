@@ -1,7 +1,7 @@
 ---
 title: Tính Markov mạnh
 source: content/P3-probability-theory/12-markov-processes/03-mkv-strong-markov.md
-source_hash: "f4acde68"
+source_hash: "569000ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một bước ngẫu nhiên bước lên với xác suất $0.6$ và bước xu�
 Bước ngẫu nhiên với bước lên có xác suất $0.6$, bị cắt tại lần đầu tiên $\tau$ nó thăm $3$, từ hạt giống numpy $13$. (a) Một quỹ đạo: phần trước $\tau$ màu xám, và $20$ bước sau $\tau$ có màu. (b) Tần suất của $X_{\tau + 20} - X_\tau$ trong $10\,000$ lần chạy, với phân phối của bước ngẫu nhiên sau $20$ bước từ $0$ được vẽ bằng các chấm. Chúng chênh nhau nhiều nhất $0.006$.
 :::
 
-::: theorem thm:mkv-strong-markov (Tính Markov mạnh)
+::: theorem thm:mkv-strong-markov (Tính Markov mạnh) {lean="none: chứng minh cần phép dịch của một đường đi và tính Markov đơn cho đường đi đã dịch, mà thư viện này chưa phát biểu"}
 Cho $(X_n)$ là xích chính tắc với hạch $P$ và phân phối ban đầu $\mu$, và cho $\tau$ là một thời điểm dừng đối với $(\mathcal{F}_n)$. Với mỗi hàm đo được bị chặn $F$ trên $\Omega$ và mỗi $A \in \mathcal{F}_\tau$,
 $$ \mathbb{E}_\mu\big[F \circ \theta_\tau ; A \cap \{\tau < \infty\}\big] = \mathbb{E}_\mu\big[\mathbb{E}_{X_\tau}[F] ; A \cap \{\tau < \infty\}\big] . $$
 Vậy khi biết $\mathcal{F}_\tau$ và $\tau < \infty$, quỹ đạo $X \circ \theta_\tau = (X_\tau, X_{\tau + 1}, \ldots)$ có phân phối $\mathbb{P}_{X_\tau}$.
@@ -43,6 +43,9 @@ là một martingale đối với $(\mathcal{F}_n)$.
 $M_n$ bị chặn bởi $(2n + 2) \sup \lvert f \rvert$ và thích nghi. Số gia của nó là $M_{n+1} - M_n = f(X_{n+1}) - Pf(X_n)$, và phần 3 của @prop:mkv-kernel-compose cho $\mathbb{E}[f(X_{n+1}) \mid \mathcal{F}_n] = Pf(X_n)$.
 :::
 
+::: lean prop:mkv-chain-martingale
+:::
+
 Toán tử $P - I$ đóng vai trò của một đạo hàm: $f(X_n)$ trôi với tốc độ $(Pf - f)(X_n)$. Một hàm với $Pf = f$ trên một tập $D$ là điều hòa trên $D$, và khi đó $f(X_n)$ không có độ trôi khi xích còn ở trong $D$.
 
 ::: proposition prop:mkv-harmonic-hitting (Hàm điều hòa và thời điểm chạm)
@@ -52,6 +55,9 @@ $$ f(x) = \mathbb{E}_x\big[f(X_{H_A})\big] . $$
 
 ::: proof
 Số gia $f(X_{(n+1) \wedge H_A}) - f(X_{n \wedge H_A})$ bằng $\mathbf{1}_{\{H_A > n\}} (M_{n+1} - M_n)$, với $M$ lấy từ @prop:mkv-chain-martingale, vì $Pf(X_n) = f(X_n)$ trên $\{H_A > n\}$. Biến cố $\{H_A > n\}$ thuộc $\mathcal{F}_n$, nên đây là một phép biến đổi martingale (@thm:mart-transform). Vậy $\mathbb{E}_x[f(X_{n \wedge H_A})] = f(x)$. Khi $n \to \infty$, $f(X_{n \wedge H_A}) \to f(X_{H_A})$ trên $\{H_A < \infty\}$, và định lý hội tụ bị chặn cho công thức.
+:::
+
+::: lean prop:mkv-harmonic-hitting
 :::
 
 Với một bước ngẫu nhiên trên $\{0, \ldots, 6\}$ với bước lên có xác suất $p$ và $A = \{0, 6\}$, đặt $f(0) = 0$ và $f(6) = 1$. Với $r = (1 - p)/p \ne 1$, hàm $f(i) = (r^i - 1)/(r^6 - 1)$ điều hòa trên $\{1, \ldots, 5\}$, và bước ngẫu nhiên chạm $A$ hầu chắc chắn. Vậy $f(i) = \mathbb{P}_i(\text{đến } 6 \text{ trước } 0)$, bài toán phá sản của con bạc trong P1, @prop:gamblers-ruin. Hàm Go `HitBefore` chạy $10^5$ bước ngẫu nhiên với $p = 0.4$ và hạt giống $2$. Nó tìm được $0.0490$, $0.2285$ và $0.6355$ từ $1$, $3$ và $5$, so với các giá trị chính xác $0.04812$, $0.22857$ và $0.63459$ của `HitExact`.

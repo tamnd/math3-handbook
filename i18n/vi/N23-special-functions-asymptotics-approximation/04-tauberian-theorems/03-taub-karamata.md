@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Karamata"
 source: content/N23-special-functions-asymptotics-approximation/04-tauberian-theorems/03-taub-karamata.md
-source_hash: "72bb56d9"
+source_hash: "8a90ebed"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,12 @@ reviewed_by: ""
 
 Năm 1914, Hardy và Littlewood chứng minh rằng điều kiện $n a_n \ge -C$ là đủ để đi từ các trung bình Abel trở về sự hội tụ. Năm 1930, Jovan Karamata tìm ra một chứng minh dài hai trang [@karamata1930]. Ý tưởng của chứng minh này là xét một tổng với các số hạng $d_n \ge 0$ và đổi các trọng $x^n$ thành những trọng khác.
 
-::: theorem thm:taub-karamata (Định lý Karamata cho chuỗi lũy thừa) {lean="none: Mathlib không có định lý Tauber cho chuỗi lũy thừa với các số hạng không âm"}
+::: theorem thm:taub-karamata (Định lý Karamata cho chuỗi lũy thừa)
 Cho $d_n \ge 0$ với mọi $n \ge 0$. Giả sử $D(x) = \sum_{n \ge 0} d_n x^n$ hội tụ với $0 \le x < 1$, và $(1 - x) D(x) \to A$ khi $x \to 1-$. Khi đó
 $$ \frac1N \sum_{n=0}^{N} d_n \to A \qquad (N \to \infty) . $$
+:::
+
+::: lean thm:taub-karamata
 :::
 
 Giả thiết nói về các trọng $x^n$, còn kết luận nói về các trọng bằng 1 với $n \le N$ và bằng 0 với $n > N$. Đặt $x = e^{-1/N}$. Khi đó $n \le N$ khi và chỉ khi $x^n \ge \frac1e$. Vậy phép cắt đột ngột là một hàm của $x^n$: ta có
@@ -60,7 +63,7 @@ Các tích phân tiến tới 1, nhưng chậm. Phương pháp này chứng minh
 
 ## Định lý của Hardy và Littlewood
 
-::: theorem thm:taub-hardy-littlewood (Định lý Tauber của Hardy-Littlewood) {lean="none: Mathlib có định lý Abel về chuỗi lũy thừa và không có định lý đảo nào của định lý này"}
+::: theorem thm:taub-hardy-littlewood (Định lý Tauber của Hardy-Littlewood)
 Cho $a_0, a_1, \dots$ là các số thực sao cho $f(x) = \sum_{n \ge 0} a_n x^n$ hội tụ với $0 \le x < 1$ và $f(x) \to s$ khi $x \to 1-$. Cho $C$ là một hằng số thỏa mãn $n a_n \ge -C$ với mọi $n \ge 1$. Khi đó $\sum_{n \ge 0} a_n$ hội tụ và có tổng $s$.
 :::
 
@@ -89,16 +92,22 @@ $$ \frac1n \sum_{k=1}^{n} k a_k = \frac1n \sum_{k=0}^{n} d_k - C \, \frac{n + 1}
 *Bước 3.* Theo @thm:taub-tauber-second, chuỗi $\sum a_n$ hội tụ đến $s$.
 :::
 
+::: lean thm:taub-hardy-littlewood
+:::
+
 Đây là **định lý Tauber của Hardy-Littlewood**. Định lý không có giả thiết nào về việc $f(x)$ tiến tới $s$ nhanh đến mức nào, và cũng không cho tốc độ nào của $s_n \to s$. Điều kiện của định lý là điều kiện một phía. Với $C = 0$, khi mọi $a_n$ với $n \ge 1$ đều không âm, định lý rất dễ: các tổng riêng không giảm, và $\sum_{n \le N} a_n x^n \le f(x)$ cho thấy chúng bị chặn trên. Sức mạnh của định lý là ở chỗ các số hạng được phép có cả hai dấu, miễn là các số hạng âm có độ lớn không vượt quá $\frac Cn$.
 
 Ba năm trước đó, Littlewood đã chứng minh định lý với một điều kiện hai phía, và cho các số hạng phức.
 
-::: corollary cor:taub-littlewood (Định lý Littlewood) {lean="none: Mathlib có định lý Abel về chuỗi lũy thừa và không có định lý đảo nào của định lý này"}
+::: corollary cor:taub-littlewood (Định lý Littlewood)
 Cho $a_0, a_1, \dots$ là các số phức sao cho $f(x) = \sum_{n \ge 0} a_n x^n$ hội tụ với $0 \le x < 1$ và $f(x) \to s$ khi $x \to 1-$. Cho $C$ là một hằng số thỏa mãn $n |a_n| \le C$ với mọi $n \ge 1$. Khi đó $\sum_{n \ge 0} a_n$ hội tụ và có tổng $s$.
 :::
 
 ::: proof
 Với $x$ thực, phần thực của $f(x)$ là $\sum (\operatorname{Re} a_n) x^n$, và phần này tiến tới $\operatorname{Re} s$. Vì $n \operatorname{Re} a_n \ge -C$, @thm:taub-hardy-littlewood cho $\sum \operatorname{Re} a_n = \operatorname{Re} s$. Chứng minh cho các phần ảo cũng như vậy.
+:::
+
+::: lean cor:taub-littlewood
 :::
 
 Có cận nào yếu hơn $\frac Cn$ mà vẫn đủ không? Littlewood chỉ ra rằng không có: nếu $\varphi(n) \to \infty$, dù chậm đến đâu, thì điều kiện $n |a_n| \le \varphi(n)$ là không đủ. Trong @exr:taub-littlewood-best, bạn được dẫn đến chứng minh.

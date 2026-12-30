@@ -1,7 +1,7 @@
 ---
 title: "Hàm đơn điệu hoàn toàn"
 source: content/N23-special-functions-asymptotics-approximation/10-laplace-transform/06-lopc-monotone.md
-source_hash: "1ac0342d"
+source_hash: "4f2c4267"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,12 @@ reviewed_by: ""
 
 Biến đổi của một hàm $f \ge 0$ là dương và giảm. Một điều mạnh hơn cũng đúng. Theo @eq:lopc-derivative, $(-1)^n F^{(n)}(s) = \int_0^\infty t^n e^{-st} f(t) \, dt \ge 0$ với mỗi $n$. Những hàm nào có tính chất này?
 
-::: definition def:lopc-completely-monotone (Hàm đơn điệu hoàn toàn) {lean="none: Mathlib có khái niệm hàm đơn điệu tuyệt đối, ứng với trường hợp mọi đạo hàm không âm; mối liên hệ sẽ có cùng với tệp Lean của tập này"}
+::: definition def:lopc-completely-monotone (Hàm đơn điệu hoàn toàn)
 Một **hàm đơn điệu hoàn toàn** là một hàm $F : (0, \infty) \to \mathbb{R}$ có đạo hàm mọi cấp và
 $$ (-1)^n F^{(n)}(s) \ge 0 \qquad \text{với mọi } s > 0 \text{ và } n = 0, 1, 2, \dots $$ {#eq:lopc-completely-monotone}
+:::
+
+::: lean def:lopc-completely-monotone
 :::
 
 Vậy $F$ không âm, giảm và lồi, hàm $-F'$ cũng có các tính chất này, và cứ thế tiếp tục. Các ví dụ là $\frac1s$, $e^{-s}$ và mọi hằng số $\ge 0$. @fig:lopc-monotone cho thấy $\frac{1}{s + 1}$. Hàm $\frac1s$ là biến đổi của hàm hằng 1. Hàm $e^{-s}$ và các hằng số dương không phải là biến đổi của các hàm $f \ge 0$, như tính duy nhất dưới đây cho thấy, nhưng chúng là tích phân của $e^{-st}$ đối với một độ đo. Với khối lượng điểm tại $t = 1$, tích phân là $e^{-s}$, và với khối lượng điểm tại $t = 0$, tích phân là 1.

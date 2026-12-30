@@ -1,0 +1,4 @@
+# The labels of figs/A14/a14-ogh-hahn.py in Vietnamese.
+'larger elements': 'các phần tử lớn hơn'
+alt:
+  a14-ogh-hahn: "Một bảng có bốn cột được ghi nhãn gamma 1 đến gamma 4 và một mũi tên ở trên chỉ sang trái, được ghi nhãn các phần tử lớn hơn. Hàng g chứa 0, 2.5, -1, 0.3, với 2.5 có màu và ghi chú g > 0. Hàng h chứa 0, 0, -4, 7, với -4 có màu và ghi chú h < 0."

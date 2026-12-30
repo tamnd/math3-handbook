@@ -12,6 +12,9 @@ If the factors have at most $n$ elements for $U$-almost all $i$, then so has the
 Let $U$ be a nonprincipal ultrafilter on a countably infinite set $I$. Suppose that $\lvert M_i \rvert \leq \aleph_0$ for $U$-almost all $i$, and that for each $n \in \mathbb{N}$, $\lvert M_i \rvert \geq n$ for $U$-almost all $i$. Then $\prod_{i \in I} \mathfrak{M}_i / U$ has exactly $2^{\aleph_0}$ elements.
 :::
 
+::: lean thm:ulpr-size-countable
+:::
+
 The upper bound counts functions. For the lower bound we need many functions of which no two agree on a set of $U$. The branches of a tree give them, as in @fig:ulpr-tree: two different branches part at some level and never meet again.
 
 ::: figure fig:ulpr-tree {fig=f8-ulpr-tree width=0.9}
@@ -44,6 +47,9 @@ Let $\kappa = \lvert I \rvert$ be any infinite cardinal. An ultrapower of $\math
 A **regular ultrafilter** on an infinite set $I$ is an ultrafilter $U$ on $I$ for which there is a set $E \subseteq U$ with $\lvert E \rvert = \lvert I \rvert$ such that each $i \in I$ lies in only finitely many members of $E$.
 :::
 
+::: lean def:ulpr-regular
+:::
+
 On $\mathbb{N}$ each nonprincipal ultrafilter is regular. Take for $E$ the sets $\{n, n + 1, n + 2, \dots\}$ for $n \in \mathbb{N}$. They lie in $U$, because they have finite complements, and $i$ lies in $i + 1$ of them. A principal ultrafilter is not regular: each of its members contains the same point $i_0$.
 
 ::: proposition prop:ulpr-regular-exists (Regular ultrafilters exist)
@@ -56,6 +62,9 @@ Let $J$ be the set of the finite subsets of $I$. Then $\lvert J \rvert = \lvert 
 For $i \in I$ let $X_i = \{\Delta \in J : i \in \Delta\}$. The set $\{i_1, \dots, i_n\}$ lies in $X_{i_1} \cap \dots \cap X_{i_n}$, so by @lem:lsk-fip there is an ultrafilter $U$ on $J$ that contains each $X_i$. Let $E = \{X_i : i \in I\}$. If $i \neq j$, then $\{i\}$ lies in $X_i$ and not in $X_j$. So $\lvert E \rvert = \lvert I \rvert = \lvert J \rvert$. An element $\Delta \in J$ lies in $X_i$ only for the finitely many $i \in \Delta$.
 :::
 
+::: lean prop:ulpr-regular-exists
+:::
+
 ::: theorem thm:ulpr-size-regular (Ultrapowers over a regular ultrafilter)
 Let $U$ be a regular ultrafilter on $I$, and let $\mathfrak{M}$ be an infinite structure. Then $\lvert M^I / U \rvert = \lvert M \rvert^{\lvert I \rvert}$.
 :::
@@ -66,6 +75,9 @@ The number of classes is at most the number $\lvert M \rvert^{\lvert I \rvert}$ 
 Choose a linear order on $E$. Since $M$ is infinite, there are only $\lvert M \rvert$ finite sequences of elements of $M$. So there is an injective map $c$ from the set of these sequences into $M$. For $i \in I$ let $X_1 < \dots < X_n$ be the members of $E$ that contain $i$, and let
 $$ a_g(i) = c\bigl( g(X_1), \dots, g(X_n) \bigr) . $$
 Let $g \neq h$, and let $g(X) \neq h(X)$ for some $X \in E$. For each $i \in X$ the set $X$ is one of the $X_1, \dots, X_n$, so the two sequences differ at its place, and $a_g(i) \neq a_h(i)$. Since $X \in U$, we get $[a_g] \neq [a_h]$. So there are at least $\lvert M \rvert^{\lvert I \rvert}$ classes.
+:::
+
+::: lean thm:ulpr-size-regular
 :::
 
 This is the idea of the tree again: one value codes a finite piece of $g$. By the theorem, a countably infinite structure has an elementary extension of size $\aleph_0^\kappa = 2^\kappa$ for each infinite $\kappa$.

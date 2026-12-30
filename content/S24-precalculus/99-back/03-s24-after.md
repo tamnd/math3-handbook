@@ -6,7 +6,7 @@ You can now take a function built from the twelve basic functions, find its doma
 
 ## N1 Calculus
 
-N1 makes Chapters 8 to 10 exact. It defines the limit of a sequence with a tolerance and a point after which every term is within it, and proves the rules that Chapter 8 used. Then the slope of a curve becomes the derivative, and the area under it becomes the integral. The fundamental theorem of calculus explains what Chapter 10 saw in its tables: the slope of the area function is the height of the curve. The twelve functions of Chapter 1 come back with their derivatives, and the slope of $2^x$ at 0 turns out to be exactly $\ln 2$.
+N1 goes on from Chapters 8 to 10. Chapter 8 defined the limit of a sequence with a tolerance and an index from which every term is within it, and proved the rules. N1 defines the limit of a function on this ground. Then the slope of a curve becomes the derivative, and the area under it becomes the integral. The fundamental theorem of calculus explains what Chapter 10 saw in its tables: the slope of the area function is the height of the curve. The twelve functions of Chapter 1 come back with their derivatives. The slope of $2^x$ at 0, which Chapter 9 found to be exactly $\ln 2$, comes back as a derivative too.
 
 ## A1 Linear Algebra
 
@@ -14,7 +14,7 @@ The vectors of S23 and the systems of equations of S14 grow into linear algebra.
 
 ## F1 Proofs
 
-This book proved its statements in the plain language of school. F1 makes the language of proof exact: statements, quantifiers, sets and functions, induction and the ways to prove that something does not exist. The definition of a limit in N1 is a statement with two quantifiers, and F1 is the place to learn how to read such statements.
+This book proved its statements in the plain language of school. F1 makes the language of proof exact: statements, quantifiers, sets and functions, induction and the ways to prove that something does not exist. The definition of a limit in Chapter 8 starts with two quantifiers, "for every tolerance there is an index", and F1 is the place to learn how to read such statements.
 
 ## D1 Discrete Mathematics and P1 Probability
 

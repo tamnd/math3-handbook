@@ -1,7 +1,7 @@
 ---
 title: Chiến lược đặt cược như các phép biến đổi
 source: content/P3-probability-theory/10-martingales/03-mart-transforms.md
-source_hash: "af4efa21"
+source_hash: "be3e9002"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một chiến lược chọn tiền cược của ván thứ $n$ dựa trên nh�
 ::: definition def:mart-predictable (Quá trình khả đoán và phép biến đổi martingale)
 Một quá trình $(H_n)_{n \ge 1}$ là **khả đoán** đối với $(\mathcal{F}_n)$ nếu $H_n$ là $\mathcal{F}_{n-1}$-đo được với mỗi $n \ge 1$. Với một quá trình thích nghi $(X_n)_{n \ge 0}$ và một quá trình khả đoán $(H_n)$, **phép biến đổi martingale** của $X$ bởi $H$ là
 $$ (H \cdot X)_n = \sum_{k=1}^n H_k (X_k - X_{k-1}) , \qquad (H \cdot X)_0 = 0 . $$ {#eq:mart-transform}
+:::
+
+::: lean def:mart-predictable
 :::
 
 Phép biến đổi này là một tích phân ngẫu nhiên rời rạc $\int H \, dX$. Một chiến lược cược $2$ sau một lần thua và $1$ sau một lần thắng là khả đoán, vì $H_k$ chỉ phụ thuộc vào lần tung thứ $k - 1$.
@@ -28,6 +31,9 @@ Nói riêng, trong phần 1, $\mathbb{E}[(H \cdot X)_n] = 0$ với mỗi $n$.
 $(H \cdot X)_n$ là $\mathcal{F}_n$-đo được, vì $H_k$ là $\mathcal{F}_{k-1}$-đo được và $X_k, X_{k-1}$ là $\mathcal{F}_k$-đo được với $k \le n$. Nó khả tích, vì $\lvert H_k (X_k - X_{k-1}) \rvert \le c_k (\lvert X_k \rvert + \lvert X_{k-1} \rvert)$. Biến bị chặn $H_{n+1}$ là $\mathcal{F}_n$-đo được, nên quy tắc lấy ra phần đã biết (@thm:cexp-properties, phần 4) cho
 $$ \mathbb{E}\big[(H \cdot X)_{n+1} - (H \cdot X)_n \bigm| \mathcal{F}_n\big] = \mathbb{E}[H_{n+1} (X_{n+1} - X_n) \mid \mathcal{F}_n] = H_{n+1} \, \mathbb{E}[X_{n+1} - X_n \mid \mathcal{F}_n] . $$
 Trong phần 1, nhân tử cuối bằng $0$. Trong phần 2, nó $\ge 0$, và $H_{n+1}$ cũng vậy. Với martingale trên, áp dụng phần 2 cho $-X$. Trung bình của một martingale có giá trị $0$ tại thời điểm $0$ là $0$.
+:::
+
+::: lean thm:mart-transform
 :::
 
 Tính khả đoán là quan trọng: một người chơi biết trước lần tung trước khi đặt cược sẽ lấy $H_k = X_k - X_{k-1}$, và thắng $n$ trong $n$ lần tung công bằng. Cận cho $H$ chỉ để làm cho mỗi số hạng khả tích. Chẳng hạn, điều kiện $H_n, X_n \in L^2$ với mỗi $n$ cũng đủ (@exr:mart-transform-l2).
