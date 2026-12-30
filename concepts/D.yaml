@@ -8467,3 +8467,105 @@
     vi: [các dàn siêu giải được]
   home: D13/09-geometric-lattices/06-glt-modular-flats
   prerequisites: [modular-flat, geometric-lattice]
+- id: cocircuit
+  term:
+    en: cocircuit
+    vi: đối mạch
+  forms:
+    en: [cocircuits]
+    vi: [các đối mạch]
+  home: D13/10-matroid-duality-minors/02-mdm-dual
+  prerequisites: [dual-matroid, matroid-circuit, matroid-hyperplane]
+  mathlib: Matroid.IsCocircuit
+- id: coloop
+  term:
+    en: coloop
+    vi: phần tử đối khuyên
+  forms:
+    en: [coloops]
+    vi: [các phần tử đối khuyên]
+  home: D13/10-matroid-duality-minors/02-mdm-dual
+  prerequisites: [dual-matroid, matroid-loop]
+  mathlib: Matroid.IsColoop
+- id: graph-bond
+  term:
+    en: bond
+    vi: lát cắt tối tiểu
+  forms:
+    en: [bonds, bond of a graph]
+    vi: [các lát cắt tối tiểu]
+  home: D13/10-matroid-duality-minors/02-mdm-dual
+  prerequisites: [graph-cut, bridge, multigraph]
+- id: cographic-matroid
+  term:
+    en: cographic matroid
+    vi: matroid đối đồ thị
+  forms:
+    en: [cographic matroids]
+    vi: [các matroid đối đồ thị]
+  home: D13/10-matroid-duality-minors/04-mdm-planar
+  prerequisites: [graphic-matroid, dual-matroid]
+- id: representable-matroid
+  term:
+    en: representable matroid
+    vi: matroid biểu diễn được
+  forms:
+    en: [representable matroids, representable over a field]
+    vi: [các matroid biểu diễn được]
+  home: D13/10-matroid-duality-minors/05-mdm-representations
+  prerequisites: [matroid, field, column-space]
+- id: binary-matroid
+  term:
+    en: binary matroid
+    vi: matroid nhị phân
+  forms:
+    en: [binary matroids]
+    vi: [các matroid nhị phân]
+  home: D13/10-matroid-duality-minors/06-mdm-binary
+  prerequisites: [representable-matroid, finite-field]
+- id: regular-matroid
+  term:
+    en: regular matroid
+    vi: matroid chính quy
+  forms:
+    en: [regular matroids]
+    vi: [các matroid chính quy]
+  home: D13/10-matroid-duality-minors/06-mdm-binary
+  prerequisites: [representable-matroid, field]
+- id: excluded-minor
+  term:
+    en: excluded minor
+    vi: minor cấm
+  forms:
+    en: [excluded minors]
+    vi: [các minor cấm]
+  home: D13/10-matroid-duality-minors/06-mdm-binary
+  prerequisites: [matroid-minor]
+- id: ingleton-inequality
+  term:
+    en: Ingleton's inequality
+    vi: bất đẳng thức Ingleton
+  forms:
+    en: [inequality of Ingleton]
+    vi: [bất đẳng thức của Ingleton]
+  home: D13/10-matroid-duality-minors/07-mdm-fano-vamos
+  prerequisites: [subspace-sum, dimension, matroid-rank-function]
+- id: connected-matroid
+  term:
+    en: connected matroid
+    vi: matroid liên thông
+  forms:
+    en: [connected matroids, component of a matroid, components of a matroid]
+    vi: [các matroid liên thông, thành phần của matroid]
+  home: D13/10-matroid-duality-minors/08-mdm-connected
+  prerequisites: [matroid-circuit]
+- id: direct-sum-of-matroids
+  term:
+    en: direct sum of matroids
+    vi: tổng trực tiếp của các matroid
+  forms:
+    en: [direct sums of matroids]
+    vi: [các tổng trực tiếp của matroid]
+  home: D13/10-matroid-duality-minors/08-mdm-connected
+  prerequisites: [matroid, matroid-rank-function]
+  mathlib: Matroid.disjointSum

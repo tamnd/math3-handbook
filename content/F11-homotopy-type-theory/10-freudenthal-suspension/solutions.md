@@ -107,7 +107,7 @@ Step 1. We show that $T_0 := \lVert \Sigma X \rVert_0$ is contractible, with cen
 
 Step 2. By @thm:freu-freudenthal and @lem:trnc-connected-lower, $\sigma$ is $n$-connected. By @cor:trnc-connected-truncation, $\lVert X \rVert_n \simeq \lVert \Omega \Sigma X \rVert_n$. The left side is contractible, so $\Omega \Sigma X$ is $n$-connected.
 
-Step 3. Put $T := \lVert \Sigma X \rVert_{n+1}$ and $t_0 := \lvert \mathrm{N} \rvert_{n+1}$. By @cor:trnc-loops with $k = 1$, $(t_0 = t_0) \simeq \lVert \Omega \Sigma X \rVert_n$, which is contractible by Step 2. Let $t : T$. Being contractible is a proposition, so to show that $t_0 = t$ is contractible we may use a mere path $t_0 = t$. Such a path exists: by @lem:trnc-twice, $\lVert T \rVert_0 \simeq T_0$ is contractible, and @thm:trnc-paths turns $\lvert t_0 \rvert_0 = \lvert t \rvert_0$ into $\lVert t_0 = t \rVert_{-1}$. Path induction on that path reduces the claim to $t \equiv t_0$, which we have. So $T$ is contractible with center $t_0$, and $\Sigma X$ is $(n + 1)$-connected.
+Step 3. Put $T := \lVert \Sigma X \rVert_{n+1}$ and $t_0 := \lvert \mathrm{N} \rvert_{n+1}$. By @cor:trnc-loops with $k = 1$, $(t_0 = t_0) \simeq \lVert \Omega \Sigma X \rVert_n$, which is contractible by Step 2. Let $t : T$. Being contractible is a proposition, so to show that $t_0 = t$ is contractible we may use a mere path $t_0 = t$. Such a path exists: by @lem:trnc-twice, $\lVert T \rVert_0 \simeq T_0$ is contractible, and @thm:trnc-paths turns $\lvert t_0 \rvert_0 = \lvert t \rvert_0$ into $\lVert t_0 = t \rVert_{-1}$. Path induction on that path reduces the claim to the case $t \equiv t_0$, which we have. So $T$ is contractible with center $t_0$, and $\Sigma X$ is $(n + 1)$-connected.
 :::
 
 ::: solution exr:freu-false-bound
