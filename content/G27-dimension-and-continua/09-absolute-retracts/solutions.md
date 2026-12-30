@@ -39,3 +39,108 @@ title: Solutions
 2. The map $G$ is defined only on $U$. For $x \notin N$ the points $(x, s)$ with $s > 0$ need not lie in $U$, but $(x, 0)$ lies in $Z \subseteq U$.
 3. Any $\varepsilon \le 2$ works. If $|f(t) - g(t)| < 2$, then the two points are not antipodal, so the segment between them misses $0$, and $H(t, s) = \frac{(1 - s) f(t) + s g(t)}{|(1 - s) f(t) + s g(t)|}$ is a homotopy. This is @exr:anrs-close-sphere for $n = 1$.
 :::
+
+::: answer chk:anrs-domination
+1. Yes. The proof needs $\tilde\psi(t) \in B_C(z, \eta)$, and it gets $\lVert \tilde\psi(t) - z \rVert < \delta$. Any $\delta \le \eta$ gives this. The factor $\frac12$ only leaves room to spare.
+2. The space $\mathbb{R}$ is an AR by part 1 of @thm:anrs-polyhedra, and the map $x \mapsto x + 1$ has no fixed point.
+3. The proposition does not apply. The comb space is not an ANR (@sec:anrs-examples), so it is not an AR, and the proposition says nothing about its maps.
+:::
+
+::: answer chk:anrs-earring
+1. The map $\rho_n \circ \ell_S$ runs $\gamma_k$ on $J_k$ for the $k \in S$ with $k \le n$ and is constant elsewhere. By @lem:fgrp-reparametrize its class is the product of these $a_k$ in increasing order of $k$. For example, for the odd numbers and $n = 4$ it is $a_1 a_3$.
+2. It moves on $J_2 = [\tfrac12, \tfrac34]$, where it runs once round $C_2$. Its class is the class of $\gamma_2$, by @lem:fgrp-reparametrize.
+3. Yes. Each $C_n \setminus \{ 0 \}$ is open in $W \setminus \{ 0 \}$, since its complement there is the closed set of the other circles minus $0$. So $W \setminus \{ 0 \}$ is the disjoint union of the open arcs $C_n \setminus \{ 0 \}$, each homeomorphic to $\mathbb{R}$. It is homeomorphic to the set of the lines $\{ n \} \times \mathbb{R}$, $n \ge 1$, in $\mathbb{R}^2$. The map $(x, y) \mapsto (n, y)$ on the strip $|x - n| < \tfrac13$ retracts the union of these open strips onto it, so it is an ANR by @prop:anrs-permanence.
+:::
+
+::: answer chk:anrs-next
+1. The interval $[0, 1]$. It is an AR by @thm:anrs-polyhedra, and the point $\tfrac12$ disconnects it. No point disconnects $Q$. Let $q \in Q$ and $x, y \in Q \setminus \{ q \}$. The space $Q$ is convex in $\mathbb{R}^{\mathbb{N}}$, and segments in it are paths. If $q$ is not on the segment $[x, y]$, this segment joins $x$ to $y$. Otherwise take $z \in Q$ off the line through $x$ and $y$. That line meets the lines through $x, z$ and through $z, y$ only at $x$ and at $y$, so the path along $[x, z]$ and $[z, y]$ misses $q$.
+2. A compact metrizable space $Y$ is second countable, so it embeds in $Q$ (@cor:metz-separable). The image is compact, hence closed, and the definition of an AR gives a retraction of $Q$ onto it.
+:::
+
+## Exercises
+
+::: solution exr:anrs-cells
+The sets $[0, 1]^n$ and $\mathbb{R}^n$ are nonempty and convex in the normed space $\mathbb{R}^n$, so they are ARs by part 1 of @thm:anrs-polyhedra. A space homeomorphic to an AR is an AR (@sec:anrs-definitions).
+:::
+
+::: solution exr:anrs-spheres
+The set $\mathbb{R}^{n + 1} \setminus \{ 0 \}$ is open in the AR $\mathbb{R}^{n + 1}$, and $x \mapsto x / |x|$ retracts it onto $S^n$. So $S^n$ is an ANR by part 1 of @prop:anrs-permanence. The sphere $S^n$ is a closed set of the metrizable space $D^{n + 1}$, and it is not a retract of $D^{n + 1}$ by part 1 of @cor:exc-brouwer. So $S^n$ is not an AR.
+:::
+
+::: solution exr:anrs-finite-sets
+Let $Y$ be finite. Its metric is discrete, so each map into $Y$ is continuous when its fibres are open. Let $A \subseteq X$ be closed and $f \colon A \to Y$ a map. If $A = \emptyset$, take $U = \emptyset$. Otherwise the fibres $A_y = f^{-1}(y)$ are finitely many disjoint closed sets of $X$. Let $U_y$ be the set of the $x$ with $d(x, A_y) < d(x, A \setminus A_y)$, and $U_y = X$ if $A = A_y$. Each $U_y$ is open and contains $A_y$, since $A \setminus A_y$ is closed. If $x \in U_y \cap U_z$ with $y \ne z$, then $d(x, A_y) < d(x, A_z) < d(x, A_y)$, since $A_z \subseteq A \setminus A_y$ and $A_y \subseteq A \setminus A_z$. So the sets $U_y$ are disjoint, and the map that is $y$ on $U_y$ extends $f$ to the open set $U = \bigcup_y U_y$. So $Y$ is an ANE, hence an ANR.
+
+A one point space is an AR (@ex:anrs-two-retractions). The empty space is not an AR. If $Y$ has two points $p \ne q$, let $f(0) = p$ and $f(1) = q$ on $A = \{ 0, 1 \} \subseteq [0, 1]$. An extension would have a connected image with two points in a discrete space, which is not possible. So $Y$ is not an AE, hence not an AR.
+:::
+
+::: solution exr:anrs-close-sphere
+Let $h(t, s) = (1 - s) f(t) + s g(t)$. If $h(t, s) = 0$, then $(1 - s) f(t) = - s g(t)$, and the norms give $1 - s = s$. So $s = \tfrac12$ and $f(t) = - g(t)$, which makes $|f(t) - g(t)| = 2$. So $h$ never takes the value $0$, and $H = h / |h|$ is a homotopy in $S^n$ from $f$ to $g$.
+:::
+
+::: solution exr:anrs-contractible
+Let $Y$ be an AR. It is not empty, so fix $y_0 \in Y$. By @thm:anrs-ar-ae we may take $Y$ as a closed set of a convex set $C$ of a normed space. Then there is a retraction $r \colon C \to Y$. The map $H(y, s) = r((1 - s) y + s y_0)$ is a homotopy from $\mathrm{id}_Y$ to the constant map $y_0$.
+:::
+
+::: solution exr:anrs-contractible-anr
+Let $Y$ be a contractible ANR, and let $K \colon Y \times I \to Y$ be a homotopy from $\mathrm{id}_Y$ to a constant map $c$. We show that $Y$ is an AE. Let $A \subseteq X$ be closed and let $f \colon A \to Y$ be a map. Then $h(a, s) = K(f(a), 1 - s)$ is a homotopy from the constant map $c$ to $f$. The constant map $X \to Y$ with value $c$ extends its start. By @thm:anrs-homotopy-extension there is $H \colon X \times I \to Y$ with $H = h$ on $A \times I$, and $H(\cdot, 1)$ extends $f$. So $Y$ is an AE, and an AR by @thm:anrs-ar-ae.
+:::
+
+::: solution exr:anrs-cantor-cone
+The cone $CK$ is contractible by @prop:htpy-cone-contractible. It is compact and metrizable, for example as the set of the points $((1 - t) k, t)$ in $\mathbb{R}^2$, by the argument of part 4 of @thm:anrs-polyhedra. Let $q \colon K \times I \to CK$ be the quotient map. On $K \times [0, 1)$ it is a homeomorphism onto the open set $CK \setminus \{ o \}$, since it is a bijection that sends open sets to open sets there.
+
+Fix $k \in K$ and let $U = q(K \times (\tfrac14, \tfrac34))$, an open set that contains $x = q(k, \tfrac12)$. A path in $U$ is $q$ of a path in $K \times (\tfrac14, \tfrac34)$, and its first coordinate is a path in $K$. The Cantor set has no nonconstant paths, since its connected subsets are points. So two points of $U$ with different first coordinates are not joined by a path in $U$.
+
+Let $V \subseteq U$ be a neighbourhood of $x$. It contains a point $q(k', \tfrac12)$ with $k' \ne k$, since $k$ is not an isolated point of $K$. A homotopy in $U$ from the inclusion of $V$ to a constant map would give a path in $U$ from $x$ to $q(k', \tfrac12)$. So $CK$ is not locally contractible, and it is not an ANR by @prop:anrs-locally-contractible.
+:::
+
+::: solution exr:anrs-nonconvex
+If $F \colon D^2 \to S^1$ extends the identity, then $F$ is a retraction of $D^2$ onto $S^1$, which @cor:fgrp-no-retraction rules out. If $F \colon D^2 \to \mathbb{R}^2$ extends the identity and misses $0$, then $F / |F|$ is such a retraction. So each extension takes the value $0$, which is not in $f(A) = S^1$. Dugundji's extension takes its values in $\operatorname{conv} S^1 = D^2$, as it must.
+:::
+
+::: solution exr:anrs-sine
+Let $S = G \cup J$ as in @prop:mcon-sine-curve, and suppose that $S$ is an ANR. By @prop:anrs-locally-contractible with $U = S$, the point $(0, 0)$ has a neighbourhood $V$ with a homotopy in $S$ from the inclusion of $V$ to a constant map $p$. The set $V$ holds $(0, 0) \in J$ and points $(x, \sin(1/x))$ of $G$ with small $x$, since $(1 / (k \pi), 0) \to (0, 0)$. The homotopy gives paths in $S$ from both points to $p$, hence a path in $S$ from a point of $J$ to a point of $G$. @prop:mcon-sine-curve says that there is none.
+:::
+
+::: solution exr:anrs-graphs
+A finite graph is a finite polyhedron of dimension at most $1$, so it is an ANR by part 3 of @thm:anrs-polyhedra. A finite tree is contractible (@lem:htpy-tree), so it is an AR by @exr:anrs-contractible-anr. If a connected finite graph is not a tree, some edge lies outside a maximal tree, and its fundamental group is free of rank at least $1$ (@thm:svk-graph-free). So it is not contractible (@cor:fgrp-contractible), and it is not an AR by @exr:anrs-contractible.
+:::
+
+::: solution exr:anrs-path-components
+Let $Y$ be an ANR, $y \in U$ with $U$ open, and let $P$ be the set of the points of $U$ that are joined to $y$ by a path in $U$. For $p \in P$, @prop:anrs-locally-contractible gives a neighbourhood $V_p \subseteq U$ of $p$ and a homotopy in $U$ from its inclusion to a constant map $c$. Each $v \in V_p$ is joined in $U$ to $c$, and so is $p$, so $V_p \subseteq P$. Thus $P$ is an open path-connected neighbourhood of $y$ in $U$, and $Y$ is locally path-connected.
+
+For $U = Y$ this shows that the path components of $Y$ are open. They are disjoint and cover $Y$. If $Y$ is compact, finitely many of them cover $Y$, so there are finitely many. Each is open, so it is an ANR by part 1 of @prop:anrs-permanence.
+:::
+
+::: solution exr:anrs-earring-words
+The tests pass and print nothing; a short loop over `CommutatorLoopImage(n)` with `String` gives the words. For $n = 2, 3, 4$ they are $a_1 a_2 a_1^{-1} a_2^{-1}$, $a_1 a_2 a_1^{-1} a_3 a_2^{-1} a_3^{-1}$ and $a_1 a_2 a_1^{-1} a_3 a_2^{-1} a_4 a_3^{-1} a_4^{-1}$.
+
+We prove by induction on $n \ge 2$ that the reduced form $w_n$ of $[a_1, a_2] \cdots [a_{n - 1}, a_n]$ is
+$$ w_n = a_1 a_2 a_1^{-1} \, (a_3 a_2^{-1}) (a_4 a_3^{-1}) \cdots (a_n a_{n - 1}^{-1}) \, a_n^{-1} , $$
+a word of length $3 + 2(n - 2) + 1 = 2n$. For $n = 2$ this is $[a_1, a_2]$. Each two adjacent letters have different indices, so $w_n$ is reduced. Now $w_{n + 1}$ is the reduced form of $w_n a_n a_{n + 1} a_n^{-1} a_{n + 1}^{-1}$. The last letter $a_n^{-1}$ of $w_n$ cancels $a_n$, and the letter before it is $a_{n - 1}^{-1}$, with an index different from $n + 1$. So no more cancels, and $w_{n + 1}$ is $w_n$ with its last letter replaced by $a_{n + 1} a_n^{-1} a_{n + 1}^{-1}$. This is the formula for $n + 1$.
+:::
+
+::: solution exr:anrs-circle-power
+The space $T = (S^1)^{\mathbb{N}}$ is compact by @thm:tych-tychonoff and metrizable, as a countable product of metrizable spaces. Let $e$ be the point with all coordinates $(1, 0)$, and let $V$ be a neighbourhood of $e$. It contains a basic open set that restricts only the coordinates $k < m$ for some $m$. So $V$ holds the circle $T_m$ of the points with coordinate $m$ free and all other coordinates $(1, 0)$. Suppose that $H \colon V \times I \to T$ is a homotopy from the inclusion to a constant map. With the projection $p_m$ onto coordinate $m$, the map $(z, s) \mapsto p_m(H(z, s))$ on $T_m \times I$ is a homotopy from a homeomorphism $T_m \to S^1$ to a constant map. So the identity of $S^1$ is nullhomotopic, and by @prop:htpy-nullhomotopic-extends it extends to a retraction $D^2 \to S^1$, against @cor:fgrp-no-retraction. So $T$ is not locally contractible at $e$, and it is not an ANR. Compare part 3 of @prop:anrs-permanence: finite products of ANRs are ANRs.
+:::
+
+::: solution exr:anrs-homology
+For $Y = \emptyset$ all groups are $0$. Otherwise @thm:anrs-domination gives a finite complex $K$ and maps $\varphi \colon Y \to |K|$, $\psi \colon |K| \to Y$ with $\psi \circ \varphi \simeq \mathrm{id}_Y$. By @lem:shom-functor and @thm:shom-homotopy-invariance, $\psi_* \circ \varphi_* = \mathrm{id}$ on $H_q(Y)$, so $\psi_* \colon H_q(|K|) \to H_q(Y)$ is onto. Order the vertices of $K$. By @thm:shom-simplicial-singular, $H_q(|K|)$ is the homology of the simplicial chains, which are free abelian of finite rank. A subgroup of a finitely generated abelian group is finitely generated, and so is a quotient. So $H_q(|K|)$ and its image $H_q(Y)$ are finitely generated.
+:::
+
+::: solution exr:anrs-locally-convex
+Hint: keep the cover, the partition of unity and the points $a_x$ of the proof of @thm:anrs-dugundji, and the same formula for $F$. Only the continuity at a point $a \in A$ changes. Let $O$ be a neighbourhood of $f(a)$, and choose a convex neighbourhood $O' \subseteq O$ of $f(a)$. Choose $\delta$ with $f(b) \in O'$ for $b \in A$ with $d(b, a) < \delta$. For $y$ with $d(y, a) < \delta / 6$ the point $F(y)$ is a convex combination of points of $O'$, so it lies in $O'$. Dugundji proves the theorem in this form [@dugundji1951, Theorem 4.1].
+:::
+
+::: solution exr:anrs-lean
+```lean
+import Mathlib
+
+example (p : Metric.closedBall (0 : EuclideanSpace ℝ (Fin 2)) 1) :
+    ∃ r : C(Metric.closedBall (0 : EuclideanSpace ℝ (Fin 2)) 1,
+      Metric.closedBall (0 : EuclideanSpace ℝ (Fin 2)) 1),
+      (∀ x, r x = p) ∧ r p = p :=
+  ⟨ContinuousMap.const _ p, fun _ => rfl, rfl⟩
+```
+
+The constant map `ContinuousMap.const _ p` sends each point to `p`, so both conditions hold by `rfl`. We have not run this proof.
+:::

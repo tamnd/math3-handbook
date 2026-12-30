@@ -55,7 +55,7 @@ Let $\tau'$ be $\tau$ on $A$ and $1$ on $X \setminus V$. The two closed sets mee
 
 Part 4 needs compactness twice, for the homeomorphism and for $D$. It also needs $Z$ to be an ANR: the cone over the Cantor set is not an ANR (@exr:anrs-cantor-cone). The cone over $S^n$ is the ball $D^{n + 1}$, an AR by part 1 as well.
 
-::: proposition prop:anrs-locally-contractible (ANRs are locally contractible) {lean="none: Mathlib has no absolute neighbourhood retracts; the tie waits for Math3/G27/Ch09Retracts.lean"}
+::: proposition prop:anrs-locally-contractible (ANRs are locally contractible) {lean="none: Mathlib defines LocallyContractibleSpace but has no absolute neighbourhood retracts; the tie waits for Math3/G27/Ch09Retracts.lean"}
 Let $Y$ be an ANR, let $y \in Y$ and let $U$ be a neighbourhood of $y$. Then $y$ has a neighbourhood $V \subseteq U$ such that the inclusion $V \to U$ is homotopic to a constant map.
 :::
 
