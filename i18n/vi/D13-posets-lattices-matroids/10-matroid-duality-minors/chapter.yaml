@@ -1,0 +1,9 @@
+title: "Minor, tính đối ngẫu và tính biểu diễn được"
+budget: 34
+concepts: [cocircuit, coloop, graph-bond, cographic-matroid, representable-matroid, binary-matroid, regular-matroid, excluded-minor, ingleton-inequality, connected-matroid, direct-sum-of-matroids]
+figures: [d13-mdm-trees, d13-mdm-minors, d13-mdm-interval, d13-mdm-k5, d13-mdm-standard, d13-mdm-fano, d13-mdm-map]
+sources: [whitney1932c, whitney1935, tutte1958, tutte1966, ingleton1971, bixby1979, seymour1979, geelengerardskapoor2000, geelengerardswhittle2014, geelenhoersch2018, nelson2018, pokrovskiy2025, montgomerysauermann2025, ercan2026a, ercan2026b, oxley2011]
+source: content/D13-posets-lattices-matroids/10-matroid-duality-minors/chapter.yaml
+source_hash: "dad530d4"
+translator: agent
+reviewed_by: ""

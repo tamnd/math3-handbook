@@ -1,0 +1,10 @@
+key: wilson1996
+type: inproceedings
+authors: [David Bruce Wilson]
+title: Generating random spanning trees more quickly than the cover time
+venue: Proceedings of the Twenty-Eighth Annual ACM Symposium on Theory of Computing (STOC '96)
+pages: 296-303
+year: 1996
+doi: 10.1145/237814.237880
+open: false
+note: The algorithm that grows a uniform spanning tree by loop-erased random walks, with the proof by stacks of arrows and the mean running time as a mean commute time.

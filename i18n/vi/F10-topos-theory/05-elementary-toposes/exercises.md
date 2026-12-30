@@ -67,7 +67,7 @@ Cho $f \colon X \to X$ là một hàm đơn ánh và $x_0 \in X$ không thuộc 
 :::
 
 ::: exercise exr:etop-filtered-union {level=3}
-Cho $\mathcal{E}$ là một phạm trù và $(\mathcal{E}_i)_{i \in I}$ là một họ khác rỗng các phạm trù con đầy đủ có hợp là $\mathcal{E}$. Giả sử mỗi $\mathcal{E}_i$ là một topos, hai phạm trù con bất kỳ nằm trong một phạm trù con thứ ba, và mỗi phép bao hàm $\mathcal{E}_i \subseteq \mathcal{E}_j$ là logic. Chỉ ra rằng $\mathcal{E}$ là một topos.
+Cho $\mathcal{E}$ là một phạm trù và $(\mathcal{E}_i)_{i \in I}$ là một họ khác rỗng các phạm trù con đầy có hợp là $\mathcal{E}$. Giả sử mỗi $\mathcal{E}_i$ là một topos, hai phạm trù con bất kỳ nằm trong một phạm trù con thứ ba, và mỗi phép bao hàm $\mathcal{E}_i \subseteq \mathcal{E}_j$ là logic. Chỉ ra rằng $\mathcal{E}$ là một topos.
 :::
 
 ::: exercise exr:etop-pi-partial {level=4}

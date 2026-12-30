@@ -15264,6 +15264,86 @@
   home: G26/07-alexandrov-fenchel/05-alfe-general
   prerequisites: [sequence, logarithm]
   mathlib: none
+- id: space-filling-curve
+  term:
+    en: space-filling curve
+    vi: đường cong lấp đầy
+  forms:
+    en: [space-filling curves, Peano curve, Peano curves]
+    vi: [các đường cong lấp đầy, đường cong Peano]
+  home: G27/01-peano-curves/01-pean-opening
+  prerequisites: [top-continuous-map, top-interior]
+  mathlib: none
+- id: hilbert-curve
+  term:
+    en: Hilbert curve
+    vi: đường cong Hilbert
+  forms:
+    en: [Hilbert's curve]
+    vi: [đường cong của Hilbert]
+  home: G27/01-peano-curves/02-pean-hilbert
+  prerequisites: [space-filling-curve, metric-contraction]
+  mathlib: none
+- id: peano-continuum
+  term:
+    en: Peano continuum
+    vi: continuum Peano
+  forms:
+    en: [Peano continua]
+    vi: [các continuum Peano]
+  home: G27/01-peano-curves/04-pean-peano-continua
+  prerequisites: [metric-space, top-compact-space, top-connected-space, locally-connected]
+  mathlib: none
+- id: topological-arc
+  term:
+    en: topological arc
+    vi: cung tôpô
+  forms:
+    en: [topological arcs]
+    vi: [các cung tôpô]
+  home: G27/01-peano-curves/04-pean-peano-continua
+  prerequisites: [top-homeomorphism, hausdorff-space]
+  mathlib: none
+- id: arcwise-connected
+  term:
+    en: arcwise connected
+    vi: liên thông cung
+  forms:
+    en: [arcwise connected space, arcwise connected spaces, arc-connected]
+    vi: [không gian liên thông cung]
+  home: G27/01-peano-curves/04-pean-peano-continua
+  prerequisites: [topological-arc, path-connected-space]
+  mathlib: none
+- id: hahn-mazurkiewicz-theorem
+  term:
+    en: Hahn-Mazurkiewicz theorem
+    vi: định lý Hahn-Mazurkiewicz
+  forms:
+    en: [theorem of Hahn and Mazurkiewicz]
+    vi: [định lý của Hahn và Mazurkiewicz]
+  home: G27/01-peano-curves/05-pean-hahn-mazurkiewicz
+  prerequisites: [peano-continuum, space-filling-curve, cantor-set]
+  mathlib: none
+- id: sperner-lemma
+  term:
+    en: Sperner's lemma
+    vi: bổ đề Sperner
+  forms:
+    en: [Sperner lemma, Sperner labelling, Sperner labellings]
+    vi: [cách gán nhãn Sperner]
+  home: G27/01-peano-curves/06-pean-sperner
+  prerequisites: [standard-simplex, barycentric-subdivision]
+  mathlib: none
+- id: kkm-lemma
+  term:
+    en: KKM lemma
+    vi: bổ đề KKM
+  forms:
+    en: [Knaster-Kuratowski-Mazurkiewicz lemma]
+    vi: [bổ đề Knaster-Kuratowski-Mazurkiewicz]
+  home: G27/01-peano-curves/06-pean-sperner
+  prerequisites: [sperner-lemma, top-closed-set]
+  mathlib: none
 - id: surface-area-of-convex-body
   term:
     en: surface area of a convex body
