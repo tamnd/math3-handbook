@@ -10447,6 +10447,78 @@
     vi: [các hốc]
   home: A20/04-real-imaginary-roots/08-rirt-affine-weyl
   prerequisites: [affine-weyl-group]
+- id: central-extension-of-lie-algebra
+  term:
+    en: central extension of a Lie algebra
+    vi: mở rộng tâm của đại số Lie
+  forms:
+    en: [central extension, central extensions, central extensions of Lie algebras]
+    vi: [mở rộng tâm, các mở rộng tâm]
+  home: A20/05-affine-loop-algebras/02-afla-extensions
+  prerequisites: [lie-algebra-homomorphism, center-of-lie-algebra]
+- id: lie-algebra-two-cocycle
+  term:
+    en: 2-cocycle of a Lie algebra
+    vi: 2-đối chu trình của đại số Lie
+  forms:
+    en: [2-cocycle, 2-cocycles, 2-cocycles of Lie algebras]
+    vi: [2-đối chu trình, các 2-đối chu trình]
+  home: A20/05-affine-loop-algebras/02-afla-extensions
+  prerequisites: [central-extension-of-lie-algebra]
+- id: loop-algebra
+  term:
+    en: loop algebra
+    vi: đại số vòng
+  forms:
+    en: [loop algebras]
+    vi: [các đại số vòng]
+  home: A20/05-affine-loop-algebras/03-afla-loop
+  prerequisites: [simple-lie-algebra]
+- id: affine-lie-algebra
+  term:
+    en: affine Lie algebra
+    vi: đại số Lie afin
+  forms:
+    en: [affine Lie algebras]
+    vi: [các đại số Lie afin]
+  home: A20/05-affine-loop-algebras/04-afla-realization
+  prerequisites: [loop-algebra, lie-algebra-two-cocycle, kac-moody-algebra, affine-cartan-matrix]
+- id: level-of-weight
+  term:
+    en: level of a weight
+    vi: mức của một trọng
+  forms:
+    en: [level, levels]
+    vi: [mức]
+  home: A20/05-affine-loop-algebras/05-afla-roots
+  prerequisites: [canonical-central-element, weight-of-module]
+- id: twisted-loop-algebra
+  term:
+    en: twisted loop algebra
+    vi: đại số vòng xoắn
+  forms:
+    en: [twisted loop algebras]
+    vi: [các đại số vòng xoắn]
+  home: A20/05-affine-loop-algebras/07-afla-twisted
+  prerequisites: [loop-algebra, affine-lie-algebra]
+- id: homogeneous-heisenberg-subalgebra
+  term:
+    en: homogeneous Heisenberg subalgebra
+    vi: đại số con Heisenberg thuần nhất
+  forms:
+    en: [homogeneous Heisenberg subalgebras]
+    vi: [các đại số con Heisenberg thuần nhất]
+  home: A20/05-affine-loop-algebras/08-afla-heisenberg
+  prerequisites: [heisenberg-lie-algebra, affine-lie-algebra, lie-subalgebra]
+- id: evaluation-module
+  term:
+    en: evaluation module
+    vi: môđun lấy giá trị
+  forms:
+    en: [evaluation modules]
+    vi: [các môđun lấy giá trị]
+  home: A20/05-affine-loop-algebras/08-afla-heisenberg
+  prerequisites: [loop-algebra, lie-module]
 - id: essential-submodule
   term:
     en: essential submodule

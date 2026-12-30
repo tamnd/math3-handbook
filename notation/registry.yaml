@@ -3098,6 +3098,8 @@ symbols:
     concept: lower-sum
     volume: N1
     local:
+      - scope: A20/05-affine-loop-algebras
+        meaning: 'the twisted loop algebra of an automorphism'
       - scope: A14/05-ordered-groups-holder
         meaning: 'the set of the fractions m/n with e^m <= g^n, for an element g of an Archimedean ordered group, as L(g)'
       - scope: P7/02-decision-theory
@@ -4086,6 +4088,8 @@ symbols:
     concept: graph-vertex
     volume: D1
     local:
+      - scope: A20/05-affine-loop-algebras
+        meaning: 'the evaluation module at a point'
       - scope: A14/04-priestley-duality
         meaning: 'the set of the prime ideals of Z that contain an ideal I, as V(I)'
       - scope: F8/06-real-closed-fields
@@ -4307,6 +4311,8 @@ symbols:
     concept: golden-ratio
     volume: D1
     local:
+      - scope: A20/05-affine-loop-algebras
+        meaning: 'the residue cocycle of the loop algebra'
       - scope: C13/02-generating-random-variables
         meaning: 'the integral of dx/(1 + x^2) over the real line, the half turn, used outside the normal density'
       - meaning: a contrast of the group means, a combination sum c_i mu_i with sum c_i = 0
@@ -8854,6 +8860,8 @@ symbols:
     concept: lebesgue-constant
     volume: C1
     local:
+      - scope: A20/05-affine-loop-algebras
+        meaning: 'the fundamental weights of an affine algebra'
       - scope: C17/10-hyperbolic-polynomials
         meaning: 'the hyperbolicity cone of p in the direction e, as \Lambda_+(p, e), and its interior \Lambda_{++}(p, e)'
       - scope: T5/10-positive-characteristic
@@ -12204,6 +12212,8 @@ symbols:
     concept: halting-set
     volume: F5
     local:
+      - scope: A20/05-affine-loop-algebras
+        meaning: 'the central element of the extension of the loop algebra'
       - scope: G14/07-riemann-roch-surfaces
         meaning: 'a canonical divisor of a surface X, a divisor with \mathcal{O}_X(K) \cong \omega_X'
       - scope: G14/06-riemann-roch-curves
@@ -15551,6 +15561,8 @@ symbols:
     concept: aperiodic-chain
     volume: P4
     local:
+      - scope: A20/05-affine-loop-algebras
+        meaning: 'the degree derivation of the loop algebra'
       - scope: C8/04-small-oscillations
         meaning: the amplitude of the motion of a pivot
       - scope: D5/12-expander-codes
@@ -25026,6 +25038,31 @@ symbols:
   - latex: 'A_0'
     meaning: 'the fundamental alcove, (x | alpha_i) > 0 for i >= 1 and (x | theta) < 1'
     concept: affine-weyl-alcove
+    volume: A20
+  # A20 Kac-Moody Algebras, Chapter 5
+  - latex: '\dot{\mathfrak{g}}'
+    meaning: 'the simple Lie algebra of finite dimension whose loops are taken'
+    concept: loop-algebra
+    volume: A20
+  - latex: 'L\dot{\mathfrak{g}}'
+    meaning: 'the loop algebra of the simple algebra'
+    concept: loop-algebra
+    volume: A20
+  - latex: 'H^2(.)'
+    meaning: 'the 2-cocycles modulo the coboundaries'
+    concept: lie-algebra-two-cocycle
+    volume: A20
+  - latex: '\hat L'
+    meaning: 'the central extension of the loop algebra by the residue cocycle'
+    concept: central-extension-of-lie-algebra
+    volume: A20
+  - latex: '\hat{\mathfrak{g}}'
+    meaning: 'the affine Lie algebra, with the derivation added'
+    concept: affine-lie-algebra
+    volume: A20
+  - latex: '\mathfrak{s}'
+    meaning: 'the homogeneous Heisenberg subalgebra'
+    concept: homogeneous-heisenberg-subalgebra
     volume: A20
   # C23 Mathematical Biology, Chapter 1
   - latex: 'x'
