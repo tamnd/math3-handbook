@@ -1480,6 +1480,8 @@ symbols:
     concept: svd
     volume: A1
     local:
+      - scope: C21
+        meaning: 'the set of the mixed profiles of a finite game, the product of the sets \Delta(S_i)'
       - scope: P8/02-random-vectors
         meaning: 'the matrix of the second moments of a random vector X, the mean of X X^T'
       - scope: P2
@@ -8247,6 +8249,8 @@ symbols:
     concept: bunch-kaufman-pivoting
     volume: C3
     local:
+      - scope: C21/03-nash-fixed-points
+        meaning: 'a Sperner labeling of the grid V_k, which gives each point a label in its support'
       - scope: P7/05-m-estimators
         meaning: 'the mean of \psi(X - \theta_0 - s) as a function of s'
       - scope: A8/08-symmetric-group
@@ -12589,6 +12593,8 @@ symbols:
     concept: frobenius-endomorphism
     volume: T4
     local:
+      - scope: C21/03-nash-fixed-points
+        meaning: 'the Nash map of a finite game, which moves each mixed strategy toward the pure strategies with a gain'
       - scope: C17/12-path-following
         meaning: 'a self-concordant barrier for a convex set Q or a proper cone K'
       - scope: C17/10-hyperbolic-polynomials
@@ -23808,4 +23814,32 @@ symbols:
   - latex: 'f_A(t)'
     meaning: 'the gap between the two guarantees of the empirical mixtures of fictitious play after t steps'
     concept: fictitious-play
+    volume: C21
+  # C21 Game Theory, Chapter 3
+  - latex: 'g_{i t}'
+    meaning: 'the gain of player i from a change to the pure strategy t, or 0 if there is no gain'
+    concept: nash-map
+    volume: C21
+  - latex: 'V_k'
+    meaning: 'the grid of fineness k in a simplex, the integer vectors v >= 0 with the sum k'
+    concept: kuhn-cell
+    volume: C21
+    local:
+      - scope: C4/10-proximal-methods
+        meaning: the energy V_k of the convergence proof of ADMM
+      - scope: C3/10-arnoldi-lanczos
+        meaning: 'the matrix of the orthonormal vectors $v_1, \dots, v_k$'
+      - scope: C5/03-pca
+        meaning: 'the $p$ by $k$ matrix of the first $k$ loadings'
+  - latex: 'Y_k'
+    meaning: 'the region 0 <= y_1 <= ... <= y_n <= k of the partial sums of the points of V_k'
+    concept: kuhn-cell
+    volume: C21
+  - latex: '\operatorname{Gr} .'
+    meaning: 'the graph of a correspondence F, the set of the pairs (x, y) with y in F(x), as \operatorname{Gr} F'
+    concept: closed-graph-correspondence
+    volume: C21
+  - latex: 'B_i'
+    meaning: 'the best-response correspondence of player i, which gives the best mixed strategies against a profile'
+    concept: best-response-correspondence
     volume: C21

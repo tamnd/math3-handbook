@@ -8978,3 +8978,153 @@
   home: C21/02-zero-sum-games/08-zsum-next
   prerequisites: [matrix-game, best-response]
   mathlib: none
+- id: nash-map
+  term:
+    en: Nash map
+    vi: ánh xạ Nash
+  forms:
+    en: [Nash maps]
+    vi: [các ánh xạ Nash]
+  home: C21/03-nash-fixed-points/01-nfix-opening
+  prerequisites: [nash-equilibrium, mixed-extension]
+  mathlib: none
+- id: sperner-labeling
+  term:
+    en: Sperner labeling
+    vi: cách gán nhãn Sperner
+  forms:
+    en: [Sperner labelings]
+    vi: [các cách gán nhãn Sperner]
+  home: C21/03-nash-fixed-points/02-nfix-sperner
+  prerequisites: [fixed-point]
+  mathlib: none
+- id: kuhn-cell
+  term:
+    en: Kuhn cell
+    vi: ô Kuhn
+  forms:
+    en: [Kuhn cells]
+    vi: [các ô Kuhn]
+  home: C21/03-nash-fixed-points/02-nfix-sperner
+  prerequisites: [sperner-labeling]
+  mathlib: none
+- id: fully-labeled-cell
+  term:
+    en: fully labeled cell
+    vi: ô đủ nhãn
+  forms:
+    en: [fully labeled cells]
+    vi: [các ô đủ nhãn]
+  home: C21/03-nash-fixed-points/02-nfix-sperner
+  prerequisites: [sperner-labeling, kuhn-cell]
+  mathlib: none
+- id: nash-existence-theorem
+  term:
+    en: 'Nash''s theorem'
+    vi: định lý Nash
+  forms:
+    en: ['Nash''s existence theorem']
+    vi: [định lý tồn tại của Nash]
+  home: C21/03-nash-fixed-points/04-nfix-nash
+  prerequisites: [nash-equilibrium, nash-map]
+  mathlib: none
+- id: symmetric-game
+  term:
+    en: symmetric game
+    vi: trò chơi đối xứng
+  forms:
+    en: [symmetric games]
+    vi: [các trò chơi đối xứng]
+  home: C21/03-nash-fixed-points/04-nfix-nash
+  prerequisites: [strategic-game]
+  mathlib: none
+- id: correspondence
+  term:
+    en: correspondence
+    vi: tương ứng
+  forms:
+    en: [correspondences, set-valued map]
+    vi: [các tương ứng, ánh xạ đa trị]
+  home: C21/03-nash-fixed-points/05-nfix-correspondences
+  prerequisites: [compact-set]
+  mathlib: none
+- id: closed-graph-correspondence
+  term:
+    en: closed graph
+    vi: đồ thị đóng
+  forms:
+    en: [correspondence with a closed graph]
+    vi: [tương ứng có đồ thị đóng]
+  home: C21/03-nash-fixed-points/05-nfix-correspondences
+  prerequisites: [correspondence]
+  mathlib: none
+- id: upper-hemicontinuous
+  term:
+    en: upper hemicontinuous
+    vi: nửa liên tục trên
+  forms:
+    en: [upper hemicontinuity]
+    vi: [tính nửa liên tục trên]
+  home: C21/03-nash-fixed-points/05-nfix-correspondences
+  prerequisites: [correspondence]
+  mathlib: UpperHemicontinuous
+- id: lower-hemicontinuous
+  term:
+    en: lower hemicontinuous
+    vi: nửa liên tục dưới
+  forms:
+    en: [lower hemicontinuity]
+    vi: [tính nửa liên tục dưới]
+  home: C21/03-nash-fixed-points/05-nfix-correspondences
+  prerequisites: [correspondence]
+  mathlib: LowerHemicontinuous
+- id: best-response-correspondence
+  term:
+    en: best-response correspondence
+    vi: tương ứng phản ứng tốt nhất
+  forms:
+    en: [best-response correspondences]
+    vi: [các tương ứng phản ứng tốt nhất]
+  home: C21/03-nash-fixed-points/05-nfix-correspondences
+  prerequisites: [best-response, correspondence]
+  mathlib: none
+- id: berge-maximum-theorem
+  term:
+    en: maximum theorem
+    vi: định lý cực đại
+  forms:
+    en: ['Berge''s maximum theorem']
+    vi: [định lý cực đại của Berge]
+  home: C21/03-nash-fixed-points/05-nfix-correspondences
+  prerequisites: [upper-hemicontinuous, lower-hemicontinuous, continuous-function]
+  mathlib: none
+- id: kakutani-fixed-point-theorem
+  term:
+    en: 'Kakutani''s fixed point theorem'
+    vi: định lý điểm bất động Kakutani
+  forms:
+    en: ['Kakutani''s theorem']
+    vi: [định lý Kakutani]
+  home: C21/03-nash-fixed-points/06-nfix-kakutani
+  prerequisites: [closed-graph-correspondence, convex-set, fixed-point]
+  mathlib: none
+- id: concave-game
+  term:
+    en: concave game
+    vi: trò chơi lõm
+  forms:
+    en: [concave games]
+    vi: [các trò chơi lõm]
+  home: C21/03-nash-fixed-points/07-nfix-concave
+  prerequisites: [strategic-game, quasiconvex-function]
+  mathlib: none
+- id: approximate-fixed-point
+  term:
+    en: approximate fixed point
+    vi: điểm bất động xấp xỉ
+  forms:
+    en: ['$\delta$-approximate fixed point', approximate fixed points]
+    vi: [các điểm bất động xấp xỉ]
+  home: C21/03-nash-fixed-points/08-nfix-complexity
+  prerequisites: [fixed-point]
+  mathlib: none

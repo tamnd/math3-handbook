@@ -71,7 +71,7 @@ Fix a Sperner labeling $\lambda$ of $V_k$, with $n \ge 1$. A **fully labeled cel
 
 ::: lemma lem:nfix-doors (Doors) {lean="none: no Lean tie is planned"}
 1. A fully labeled cell has exactly one door. Every other Kuhn cell has no door or two doors.
-2. If a door lies in only one Kuhn cell of $V_k$, then $v_n = 0$ at its points, and it is a fully labeled cell of the grid of dimension $n - 1$ for the labeling $\lambda$ restricted to the face $v_n = 0$, which is a Sperner labeling. Conversely, each fully labeled cell of that grid is a door that lies in exactly one Kuhn cell of $V_k$.
+2. If a door lies in only one Kuhn cell of $V_k$, then $v_n = 0$ at its points. The restriction of $\lambda$ to the face $v_n = 0$ is a Sperner labeling, and the door is a fully labeled cell of the grid of dimension $n - 1$ for this labeling. Conversely, each fully labeled cell of that grid is a door that lies in exactly one Kuhn cell of $V_k$.
 :::
 
 ::: proof

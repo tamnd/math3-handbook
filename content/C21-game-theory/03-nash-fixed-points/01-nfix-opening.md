@@ -27,10 +27,6 @@ which is larger than $p$ unless $p = 1$. For $q < \frac12$ the new value $p' = p
 
 So $p' = p$ only if $q = \frac12$, or $q > \frac12$ and $p = 1$, or $q < \frac12$ and $p = 0$. In the same way $q' = q$ only if $p = \frac12$, or $p < \frac12$ and $q = 1$, or $p > \frac12$ and $q = 0$. If $q = \frac12$, the second list forces $p = \frac12$. If $q > \frac12$ and $p = 1$, the second list asks for $q = 0$, which is false; the case $q < \frac12$ and $p = 0$ fails in the same way. So the only fixed point is $(\frac12, \frac12)$, the equilibrium of matching pennies. @fig:nfix-opening shows the map.
 
-::: figure fig:nfix-opening {fig=c21-nfix-opening width=0.6}
-The Nash map of matching pennies. The point $(p, q)$ gives the probabilities of heads of the two players. Each arrow goes from $(p, q)$ toward its image, at half its length. The arrows turn clockwise around the only fixed point $(\frac12, \frac12)$.
-:::
-
 ## The question
 
 The arrows turn around the fixed point and do not point to it. So the iteration $\sigma, \varphi(\sigma), \varphi(\varphi(\sigma)), \dots$ need not converge, and we cannot find the fixed point by iteration. Two questions remain. Does every continuous map of a simplex, or of a product of simplices, to itself have a fixed point? And can a program find one, or a point near one? Sperner's lemma, a statement about labels on a grid, answers both questions. @sec:nfix-sperner proves it, @sec:nfix-brouwer derives Brouwer's fixed point theorem from it, and @sec:nfix-nash proves Nash's theorem. @sec:nfix-complexity turns the proof into a search.

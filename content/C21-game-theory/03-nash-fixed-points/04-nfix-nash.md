@@ -2,7 +2,7 @@
 title: Nash's theorem
 ---
 
-We now prove the theorem that Chapter 1 stated. The proof applies @thm:nfix-brouwer to the Nash map of @def:nfix-nash-map.
+We now prove **Nash's theorem**, which Chapter 1 stated as @thm:sgam-nash. The proof applies @thm:nfix-brouwer to the Nash map of @def:nfix-nash-map.
 
 ::: theorem thm:nfix-nash (Nash's theorem) {lean="none: Mathlib has no Brouwer fixed point theorem"}
 Let $G$ be a finite game. A mixed profile $\sigma$ is a fixed point of the Nash map $\varphi$ if and only if it is a [[nash-equilibrium|Nash equilibrium]]. In particular, $G$ has a Nash equilibrium.
@@ -24,7 +24,10 @@ The proof shows that an equilibrium exists. It does not say how to find one. @se
 
 ::: example ex:nfix-bos (The battle of the sexes)
 In the battle of the sexes of Chapter 1, the payoffs are $(2, 1)$ at $(O, O)$, $(1, 2)$ at $(F, F)$, and $(0, 0)$ otherwise. Let $p$ and $q$ be the probabilities of $O$ for the row player and the column player. Then $u_1(O, q) = 2 q$, $u_1(F, q) = 1 - q$, and $u_1 = 2 p q + (1 - p)(1 - q)$. A short computation gives the gains
-$$ g_{1 O} = (1 - p) \max(0, 3 q - 1) , \quad g_{1 F} = p \max(0, 1 - 3 q) , \quad g_{2 O} = (1 - q) \max(0, 3 p - 2) , \quad g_{2 F} = q \max(0, 2 - 3 p) . $$
+$$ g_{1 O} = (1 - p) \max(0, 3 q - 1) , \qquad g_{1 F} = p \max(0, 1 - 3 q) $$
+of the row player, and the gains
+$$ g_{2 O} = (1 - q) \max(0, 3 p - 2) , \qquad g_{2 F} = q \max(0, 2 - 3 p) $$
+of the column player.
 As in matching pennies, $p$ does not change if and only if $q = \frac13$, or $q > \frac13$ and $p = 1$, or $q < \frac13$ and $p = 0$. And $q$ does not change if and only if $p = \frac23$, or $p > \frac23$ and $q = 1$, or $p < \frac23$ and $q = 0$. If $q = \frac13$, then $q \ne 0, 1$, so $p = \frac23$. If $p = 1$, then $q = 1$; if $p = 0$, then $q = 0$. So $\varphi$ has the three fixed points $(1, 1)$, $(0, 0)$ and $(\frac23, \frac13)$. These are the three equilibria of @ex:sgam-bos-support, as the theorem says.
 :::
 

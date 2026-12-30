@@ -28,7 +28,7 @@ Step 2: a simplex of any position. Let $S \subseteq \mathbb{R}^d$, and let $h \c
 $$ S = \{ y \in \mathbb{R}^d : y_j \ge -M \text{ for } j = 1, \dots, d , \ y_1 + \dots + y_d \le M \} , \qquad h(x)_j = -M + (d + 1) M x_j . $$
 Here $x = (x_0, \dots, x_d)$. Then $h(x)_j \ge -M$, and $\sum_j h(x)_j = -d M + (d + 1) M (1 - x_0) \le M$. The inverse map is $x_j = (y_j + M) / ((d + 1) M)$ for $j \ge 1$ and $x_0 = (M - \sum_j y_j) / ((d + 1) M) \ge 0$. Both maps are affine, so they are continuous.
 
-Step 3: the general case. The set $K$ is bounded, so $K \subseteq [-a, a]^d$ for some $a > 0$. Then each $y \in K$ has $y_j \ge -a \ge -M$ and $\sum_j y_j \le d a = M$, so $K \subseteq S$. The set $K$ is closed, convex and nonempty. So the projection $P_K$ of @def:cvxs-projection exists, and it is continuous by @prop:cvxs-nonexpansive. The map $g = f \circ P_K$ is continuous from $S$ into $K \subseteq S$. By Step 2 it has a fixed point $y$. Then $y = f(P_K y) \in K$, so $P_K y = y$ and $f(y) = g(y) = y$.
+Step 3: the general case. The set $K$ is bounded, so $K \subseteq [-a, a]^d$ for some $a > 0$. Then each $y \in K$ has $y_j \ge -a \ge -M$ and $\sum_j y_j \le d a = M$, so $K \subseteq S$. The set $K$ is closed, convex and nonempty. So the projection $P_K$ of @def:cvxs-projection exists, and it is continuous by @prop:cvxs-nonexpansive. The map $g = f \circ P_K$ is continuous from $S$ into $K \subseteq S$. By Step 2 it has a fixed point $y$. Then $y = f(P_K y) \in K$, so $P_K y = y$ and $f(y) = g(y) = y$. @fig:nfix-projection shows this step.
 :::
 
 ::: figure fig:nfix-projection {fig=c21-nfix-projection width=0.6}

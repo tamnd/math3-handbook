@@ -2,7 +2,11 @@
 title: "Nash equilibrium by fixed points: Brouwer, Kakutani and Sperner"
 ---
 
-Every finite game has a Nash equilibrium. This chapter proves that fact from the start, with no topology beyond compact sets in $\mathbb{R}^d$. The players' search for better replies becomes a continuous map of the mixed profiles to themselves, and an equilibrium is a fixed point of this map. A fixed point exists by Brouwer's fixed point theorem, and Brouwer's theorem follows from a lemma about labels on a grid.
+Every finite game has a Nash equilibrium. This chapter proves that fact from the start, with no topology beyond compact sets in $\mathbb{R}^d$. The players' search for better replies becomes a continuous map of the mixed profiles to themselves, and an equilibrium is a fixed point of this map. A fixed point exists by Brouwer's fixed point theorem, and Brouwer's theorem follows from a lemma about labels on a grid. @fig:nfix-opening shows the map for matching pennies, with its only fixed point at the equilibrium.
+
+::: figure fig:nfix-opening {fig=c21-nfix-opening width=0.6}
+The Nash map of matching pennies. The point $(p, q)$ gives the probabilities of heads of the two players. Each arrow goes from $(p, q)$ toward its image, at half its length. The arrows turn clockwise around the only fixed point $(\frac12, \frac12)$.
+:::
 
 The chain of proofs is short. Sperner's lemma says that a labeling of a fine grid in a simplex has a small cell with all labels, and a walk through doors from cell to cell finds it. A limit gives Brouwer's theorem for every compact convex set, and the Nash map then gives Nash's theorem. For games with infinitely many strategies the best replies form a set-valued map, and Kakutani's fixed point theorem gives the equilibria of concave games, such as Cournot competition with capacities. The door walk is also an algorithm, and the last sections say what it costs and how the game of Hex hides the same theorem.
 
