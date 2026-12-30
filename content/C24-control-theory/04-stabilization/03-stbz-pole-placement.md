@@ -54,7 +54,7 @@ The determinant of a block triangular matrix is the product of the determinants 
 From 2 to 1. Let $(A, B)$ be controllable. Then $B \ne 0$, because $\mathcal{C}(A, 0) = 0$ has rank $0 < n$. Choose a column $b = B e_i \ne 0$ of $B$. By @lem:stbz-heymann there is an $F$ with $(A + BF, b)$ controllable. Let $p$ be a real monic polynomial of degree $n$. By @thm:stbz-ackermann there is a row $k$ with $\det(sI - (A + BF) - bk) = p(s)$. Put $K = F + e_i k$. Then $A + BK = (A + BF) + B e_i k = (A + BF) + bk$, so $\det(sI - A - BK) = p(s)$.
 :::
 
-The first part of the proof says more. The roots of $\chi_{A_{22}}$ are the same for every gain: a law $u = Kx$ moves only the roots of the controllable part. By @thm:ctrb-hautus these fixed roots are the $\lambda$ with $\operatorname{rank} [\lambda I - A, B] < n$.
+The first part of the proof says more. The roots of $\chi_{A_{22}}$ are the same for every gain: a law $u = Kx$ moves only the roots of the controllable part. The first sentence of @thm:ctrb-hautus says that these fixed roots are the $\lambda$ with $\operatorname{rank} [\lambda I - A, B] < n$.
 
 ## When a hypothesis is missing
 
