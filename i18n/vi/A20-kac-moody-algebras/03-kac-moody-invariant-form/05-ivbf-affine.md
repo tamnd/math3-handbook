@@ -1,7 +1,7 @@
 ---
 title: "Trường hợp afin"
 source: content/A20-kac-moody-algebras/03-kac-moody-invariant-form/05-ivbf-affine.md
-source_hash: "cb24b067"
+source_hash: "c3cc8543"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Với dạng bất biến chuẩn hóa:
 1. $(\alpha_i \mid \alpha_j) = a_i^\vee a_i^{-1} a_{ij}$, và $(\alpha_i^\vee \mid d) = a_0 \delta_{i0}$, $(d \mid d) = 0$;
 2. $\nu(K) = \delta$, $(\delta \mid \alpha_i) = 0$ với mọi $i$, và $(\delta \mid \delta) = 0$;
 3. $\nu(d) = a_0 \Lambda_0$, $(\Lambda_0 \mid \Lambda_0) = 0$, $(\alpha_i \mid \Lambda_0) = \delta_{i0} / a_0$ và $(\delta \mid \Lambda_0) = 1$;
-4. trên bao tuyến tính thực $\mathfrak{h}_\mathbb{R}$ của $\alpha_0^\vee, \dots, \alpha_\ell^\vee, d$, dạng có ký số $(\ell + 1, 1)$.
+4. trên bao tuyến tính thực $\mathfrak{h}_{\mathbb{R}}$ của $\alpha_0^\vee, \dots, \alpha_\ell^\vee, d$, dạng có ký số $(\ell + 1, 1)$.
 :::
 
 ::: proof
@@ -34,7 +34,7 @@ Với dạng bất biến chuẩn hóa:
 
 *Phần 3.* Theo phần 1, $\langle \nu(d), \alpha_i^\vee \rangle = (d \mid \alpha_i^\vee) = a_0 \delta_{i0}$ và $\langle \nu(d), d \rangle = 0$. Đây là các giá trị của $a_0 \Lambda_0$ trên cơ sở, nên $\nu(d) = a_0 \Lambda_0$. Do đó $(\Lambda_0 \mid \Lambda_0) = (d \mid d) / a_0^2 = 0$, $(\alpha_i \mid \Lambda_0) = \langle \alpha_i, d \rangle / a_0 = \delta_{i0} / a_0$, và $(\delta \mid \Lambda_0) = \sum_i a_i \delta_{i0} / a_0 = 1$.
 
-*Phần 4.* Cho $U$ là bao tuyến tính thực của $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ và $P$ là bao tuyến tính thực của $K$ và $d$. Vì $a_0^\vee = 1$, các vectơ $\alpha_1^\vee, \dots, \alpha_\ell^\vee, K, d$ lập thành một cơ sở, nên $\mathfrak{h}_\mathbb{R} = U \oplus P$. Hai không gian này trực giao với nhau: $(\alpha_i^\vee \mid K) = \varepsilon_i \langle \alpha_i, K \rangle = 0$, và $(\alpha_i^\vee \mid d) = 0$ với $i \ge 1$. Trên $P$, ma trận Gram là $\left(\begin{smallmatrix} 0 & a_0 \\ a_0 & 0 \end{smallmatrix}\right)$, vì $(K \mid d) = \langle \delta, d \rangle = a_0$. Ma trận này có ký số $(1, 1)$. Trên $U$, ma trận Gram là $(\varepsilon_i \varepsilon_j b_{ij})_{i, j \ge 1}$. Theo @thm:gcmx-form, $B$ nửa xác định dương và hạt nhân của nó là bao tuyến tính của $(a_0, \dots, a_\ell)$. Một vectơ $v$ có $v_0 = 0$ và $v^T B v = 0$ thì nằm trong hạt nhân này, vì $B$ nửa xác định dương; vì $a_0 \ne 0$, ta có $v = 0$. Vậy $B$ xác định dương trên các vectơ này, và $D B D$ cũng vậy. Gộp lại, ký số là $(\ell, 0) + (1, 1) = (\ell + 1, 1)$.
+*Phần 4.* Cho $U$ là bao tuyến tính thực của $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ và $P$ là bao tuyến tính thực của $K$ và $d$. Vì $a_0^\vee = 1$, các vectơ $\alpha_1^\vee, \dots, \alpha_\ell^\vee, K, d$ lập thành một cơ sở, nên $\mathfrak{h}_{\mathbb{R}} = U \oplus P$. Hai không gian này trực giao với nhau: $(\alpha_i^\vee \mid K) = \varepsilon_i \langle \alpha_i, K \rangle = 0$, và $(\alpha_i^\vee \mid d) = 0$ với $i \ge 1$. Trên $P$, ma trận Gram là $\left(\begin{smallmatrix} 0 & a_0 \\ a_0 & 0 \end{smallmatrix}\right)$, vì $(K \mid d) = \langle \delta, d \rangle = a_0$. Ma trận này có ký số $(1, 1)$. Trên $U$, ma trận Gram là $(\varepsilon_i \varepsilon_j b_{ij})_{i, j \ge 1}$. Theo @thm:gcmx-form, $B$ nửa xác định dương và hạt nhân của nó là bao tuyến tính của $(a_0, \dots, a_\ell)$. Một vectơ $v$ có $v_0 = 0$ và $v^T B v = 0$ thì nằm trong hạt nhân này, vì $B$ nửa xác định dương; vì $a_0 \ne 0$, ta có $v = 0$. Vậy $B$ xác định dương trên các vectơ này, và $D B D$ cũng vậy. Gộp lại, ký số là $(\ell, 0) + (1, 1) = (\ell + 1, 1)$.
 :::
 
 Với một ma trận không xoắn, $a_0 = a_0^\vee = 1$, nên $(\alpha_0 \mid \alpha_0) = 2$. Theo phần 2, vectơ $\theta = \delta - \alpha_0$ cũng có $(\theta \mid \theta) = 2$. Chương 5 chỉ ra rằng $\theta$ là nghiệm cao nhất của đại số kiểu hữu hạn tương ứng, nên dạng được chuẩn hóa theo nghiệm cao nhất.

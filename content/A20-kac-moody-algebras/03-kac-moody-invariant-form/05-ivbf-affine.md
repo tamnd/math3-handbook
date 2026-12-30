@@ -20,7 +20,7 @@ For the normalized invariant form:
 1. $(\alpha_i \mid \alpha_j) = a_i^\vee a_i^{-1} a_{ij}$, and $(\alpha_i^\vee \mid d) = a_0 \delta_{i0}$, $(d \mid d) = 0$;
 2. $\nu(K) = \delta$, $(\delta \mid \alpha_i) = 0$ for all $i$, and $(\delta \mid \delta) = 0$;
 3. $\nu(d) = a_0 \Lambda_0$, $(\Lambda_0 \mid \Lambda_0) = 0$, $(\alpha_i \mid \Lambda_0) = \delta_{i0} / a_0$ and $(\delta \mid \Lambda_0) = 1$;
-4. on the real span $\mathfrak{h}_\mathbb{R}$ of $\alpha_0^\vee, \dots, \alpha_\ell^\vee, d$, the form has signature $(\ell + 1, 1)$.
+4. on the real span $\mathfrak{h}_{\mathbb{R}}$ of $\alpha_0^\vee, \dots, \alpha_\ell^\vee, d$, the form has signature $(\ell + 1, 1)$.
 :::
 
 ::: proof
@@ -30,7 +30,7 @@ For the normalized invariant form:
 
 *Part 3.* By part 1, $\langle \nu(d), \alpha_i^\vee \rangle = (d \mid \alpha_i^\vee) = a_0 \delta_{i0}$ and $\langle \nu(d), d \rangle = 0$. These are the values of $a_0 \Lambda_0$ on the basis, so $\nu(d) = a_0 \Lambda_0$. Hence $(\Lambda_0 \mid \Lambda_0) = (d \mid d) / a_0^2 = 0$, $(\alpha_i \mid \Lambda_0) = \langle \alpha_i, d \rangle / a_0 = \delta_{i0} / a_0$, and $(\delta \mid \Lambda_0) = \sum_i a_i \delta_{i0} / a_0 = 1$.
 
-*Part 4.* Let $U$ be the real span of $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ and $P$ the real span of $K$ and $d$. Since $a_0^\vee = 1$, the vectors $\alpha_1^\vee, \dots, \alpha_\ell^\vee, K, d$ form a basis, so $\mathfrak{h}_\mathbb{R} = U \oplus P$. The two spaces are orthogonal: $(\alpha_i^\vee \mid K) = \varepsilon_i \langle \alpha_i, K \rangle = 0$, and $(\alpha_i^\vee \mid d) = 0$ for $i \ge 1$. On $P$ the Gram matrix is $\left(\begin{smallmatrix} 0 & a_0 \\ a_0 & 0 \end{smallmatrix}\right)$, since $(K \mid d) = \langle \delta, d \rangle = a_0$. It has signature $(1, 1)$. On $U$ the Gram matrix is $(\varepsilon_i \varepsilon_j b_{ij})_{i, j \ge 1}$. By @thm:gcmx-form, $B$ is positive semidefinite and its kernel is the line spanned by $(a_0, \dots, a_\ell)$. A vector $v$ with $v_0 = 0$ and $v^T B v = 0$ lies in this kernel, since $B$ is semidefinite; as $a_0 \ne 0$, $v = 0$. So $B$ is positive definite on these vectors, and so is $D B D$. Together the signature is $(\ell, 0) + (1, 1) = (\ell + 1, 1)$.
+*Part 4.* Let $U$ be the real span of $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ and $P$ the real span of $K$ and $d$. Since $a_0^\vee = 1$, the vectors $\alpha_1^\vee, \dots, \alpha_\ell^\vee, K, d$ form a basis, so $\mathfrak{h}_{\mathbb{R}} = U \oplus P$. The two spaces are orthogonal: $(\alpha_i^\vee \mid K) = \varepsilon_i \langle \alpha_i, K \rangle = 0$, and $(\alpha_i^\vee \mid d) = 0$ for $i \ge 1$. On $P$ the Gram matrix is $\left(\begin{smallmatrix} 0 & a_0 \\ a_0 & 0 \end{smallmatrix}\right)$, since $(K \mid d) = \langle \delta, d \rangle = a_0$. It has signature $(1, 1)$. On $U$ the Gram matrix is $(\varepsilon_i \varepsilon_j b_{ij})_{i, j \ge 1}$. By @thm:gcmx-form, $B$ is positive semidefinite and its kernel is the line spanned by $(a_0, \dots, a_\ell)$. A vector $v$ with $v_0 = 0$ and $v^T B v = 0$ lies in this kernel, since $B$ is semidefinite; as $a_0 \ne 0$, $v = 0$. So $B$ is positive definite on these vectors, and so is $D B D$. Together the signature is $(\ell, 0) + (1, 1) = (\ell + 1, 1)$.
 :::
 
 For an untwisted matrix $a_0 = a_0^\vee = 1$, so $(\alpha_0 \mid \alpha_0) = 2$. By part 2, the vector $\theta = \delta - \alpha_0$ also has $(\theta \mid \theta) = 2$. Chapter 5 shows that $\theta$ is the highest root of the finite algebra, so the form is normalized by the highest root.
