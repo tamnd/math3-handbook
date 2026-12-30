@@ -12,4 +12,4 @@ title: Summary
 8. In an observational study the subjects choose their groups. A confounding variable differs between the groups and affects the response; it can make a difference between groups where the treatment has none.
 9. The rate of a group is a weighted mean of the rates within the levels of a variable. Two groups with equal rates within the levels differ by $(a - b)(q_1 - q_2)$.
 10. A randomized controlled experiment puts the subjects into groups by chance. A placebo and a double-blind design remove the effects of expectation and of judgment.
-11. Random assignment puts on average half of the subjects with any trait into each group, for every trait at once. So only a randomized experiment can show cause.
+11. Random assignment puts on average half of the subjects with any trait into each group, for every trait at once. So a randomized experiment is the most reliable way to show cause.

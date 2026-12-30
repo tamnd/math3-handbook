@@ -35,6 +35,9 @@ In both examples the trouble sits on the boundary of the set. The mass of the li
 Let $\mu$ be a law on a metric space $S$. A Borel set $A \subseteq S$ is a **continuity set** of $\mu$ if its boundary $\partial A = \overline{A} \setminus A^\circ$ has $\mu(\partial A) = 0$.
 :::
 
+::: lean def:wconv-continuity-set
+:::
+
 For a law on $\mathbb{R}$ with the distribution function $F$, the interval $(a, b]$ is a continuity set exactly when $F$ is continuous at $a$ and at $b$. For a law with a density, each interval is a continuity set, and so is each ball in $\mathbb{R}^d$ for a law with a density on $\mathbb{R}^d$.
 
 ## The theorem
@@ -68,6 +71,9 @@ $$ \limsup_n \mu_n(A) \le \limsup_n \mu_n(\overline{A}) \le \mu(\overline{A}) = 
 (5) ⇒ (1). Let $f \in C_b(S)$. After the change $f \mapsto af + b$ with constants $a > 0$ and $b$, we may assume $0 < f < 1$. For $t \in (0, 1)$, the set $\{f > t\}$ is open and its closure lies in the closed set $\{f \ge t\}$, so $\partial \{f > t\} \subseteq \{f = t\}$. The sets $\{f = t\}$ are disjoint for different $t$, so at most countably many of them have positive mass under $\mu$. For all other $t$, $\{f > t\}$ is a continuity set and $\mu_n(f > t) \to \mu(f > t)$. By the tail formula (@prop:fub-tail-formula),
 $$ \int f \, d\mu_n = \int_0^1 \mu_n(f > t) \, dt \to \int_0^1 \mu(f > t) \, dt = \int f \, d\mu , $$
 by dominated convergence on $[0, 1]$: the integrands are bounded by $1$ and converge outside a countable set of $t$, which has the length $0$.
+:::
+
+::: lean thm:wconv-portmanteau
 :::
 
 In @ex:wconv-shrinking-normal the inequalities (3) and (4) are strict for $F = [0, 1]$ and $G = (0, 1)$. In @ex:wconv-point-masses, $A = (0, 1]$ is not a continuity set of $\delta_0$, and (5) fails for it. The form (2) is useful in proofs, since Lipschitz functions are easy to estimate. Form (5) on the line, with $A = (-\infty, x]$, is the half of @prop:wconv-cdf that we proved first.

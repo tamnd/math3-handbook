@@ -1,0 +1,3 @@
+# The labels of figs/F10/f10-eftp-no-decider.py in Vietnamese.
+alt:
+  f10-eftp-no-decider: "Một bảng có các hàng a0, a1, a2, a3, d và các cột cũng là a0, a1, a2, a3, d. Trong bốn hàng đầu, mỗi ô ở các cột a0 đến a3 chứa tt, ff hoặc một gạch ngang chỉ việc không có giá trị, còn các ô ở cột d để trống, và các ô trên đường chéo được tô đậm. Hàng của d chứa tt ở chỗ đường chéo chứa ff và chứa ff ở các chỗ khác. Ô ở hàng d và cột d chứa một dấu hỏi: nếu d d là ff thì nó phải là tt, và nếu d d là tt hoặc không có giá trị thì nó phải là ff."

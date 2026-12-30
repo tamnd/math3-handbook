@@ -1,7 +1,7 @@
 ---
 title: "Một trò chơi với các khoảng"
 source: content/T8-diophantine-approximation/11-metric-approximation/06-dmet-schmidt-game.md
-source_hash: "3ddd9cf2"
+source_hash: "d8d0757d"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Cho $0 < \alpha < 1$. Nếu $S_1, S_2, \dots$ là $\alpha$-thắng, thì $\bigca
 :::
 
 ::: proof
-Cho Bob chơi với $\beta$, và đánh số các nước đi của Alice là $1, 2, 3, \dots$. Alice dùng các nước $1, 3, 5, \dots$ cho $S_1$, các nước $2, 6, 10, \dots$ cho $S_2$, và nói chung các nước $k \equiv 2^{j-1} \pmod{2^j}$ cho $S_j$. Giữa hai nước dành cho $S_j$ có $2^j - 1$ nước khác của Alice và $2^j$ nước của Bob. Tất cả chúng nhân bán kính với $\beta_j = \beta(\alpha\beta)^{2^j-1}$. Vậy các nước dành cho $S_j$ thuộc về một trò chơi cho $S_j$ với các số $\alpha$ và $\beta_j$, trong đó mọi thứ ở giữa chúng được tính là một nước đi của Bob. Alice theo một chiến lược thắng của trò chơi này. Các trò chơi với mọi $j$ có cùng một kết quả $\xi$, và nó nằm trong mọi $S_j$.
+Cho Bob chơi với $\beta$, và đánh số các nước đi của Alice là $1, 2, 3, \dots$. Alice dùng các nước $1, 3, 5, \dots$ cho $S_1$, các nước $2, 6, 10, \dots$ cho $S_2$, và nói chung các nước $k \equiv 2^{j-1} \pmod{2^j}$ cho $S_j$. Giữa hai nước liên tiếp dành cho $S_j$ có $2^j - 1$ nước khác của Alice và $2^j$ nước của Bob. Tất cả chúng nhân bán kính với $\beta_j = \beta(\alpha\beta)^{2^j-1}$. Vậy các nước dành cho $S_j$ thuộc về một trò chơi cho $S_j$ với các số $\alpha$ và $\beta_j$, trong đó mọi thứ ở giữa chúng được tính là một nước đi của Bob. Alice theo một chiến lược thắng của trò chơi này. Các trò chơi với mọi $j$ có cùng một kết quả $\xi$, và nó nằm trong mọi $S_j$.
 
 Với $S + t$, Alice dời mọi khoảng đi $-t$, và chơi cho $S$.
 :::

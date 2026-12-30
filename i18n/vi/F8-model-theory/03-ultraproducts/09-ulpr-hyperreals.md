@@ -1,7 +1,7 @@
 ---
 title: "Các số vô cùng bé"
 source: content/F8-model-theory/03-ultraproducts/09-ulpr-hyperreals.md
-source_hash: "d520e166"
+source_hash: "5158636f"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Một phần tử $x \in {}^*\mathbb{R}$ là *hữu hạn* nếu $\lvert x \rver
 ::: proof
 1. Đặt $S = \{s \in \mathbb{R} : s \leq x\}$. Vì $x$ hữu hạn, $S$ không rỗng và có một cận trên trong $\mathbb{R}$. Đặt $r = \sup S$ (@def:reals-complete-field), và cho $t > 0$ là một số thực. Khi đó $r + t \notin S$, nên $x < r + t$. Có một $s \in S$ với $s > r - t$, nên $x \geq s > r - t$. Do đó $\lvert x - r \rvert < t$ với mỗi số thực $t > 0$. Nếu $x \approx r$ và $x \approx r'$ với $r$ và $r'$ là các số thực, thì $\lvert r - r' \rvert < t$ với mỗi số thực $t > 0$, nên $r = r'$.
 2. Viết $x = r + \delta$ và $y = s + \delta'$, trong đó $r$, $s$ là các số thực và $\delta$, $\delta'$ là vô cùng bé. Khi đó $(x + y) - (r + s) = \delta + \delta'$, và tổng này là vô cùng bé. Tiếp theo, $xy - rs = r \delta' + s \delta + \delta \delta'$. Với mỗi số thực $t$ thỏa mãn $0 < t < 1$, ta có $\lvert \delta \rvert < t$ và $\lvert \delta' \rvert < t$, nên giá trị tuyệt đối của hiệu này nhỏ hơn $(\lvert r \rvert + \lvert s \rvert + 1) t$. Vì $t$ là tùy ý, $xy \approx rs$. Một số gần vô hạn với một số thực thì hữu hạn. Cuối cùng, giả sử $r > s$ và đặt $t = (r - s)/2$. Khi đó $x > r - t = s + t > y$. Vậy $x \leq y$ kéo theo $r \leq s$.
+:::
+
+::: lean prop:ulpr-standard-part
 :::
 
 Số $1/\varepsilon$ có thể dùng làm một độ phóng đại, như ở @fig:ulpr-hyperreal.
@@ -49,6 +52,9 @@ Ngược lại, giả sử $f$ không liên tục đều. Khi đó có một s�
 Chứng minh của phần 1 cũng như vậy, với số thực $a$ thay cho $v$, $y$ và $y(i)$.
 :::
 
+::: lean thm:ulpr-continuity
+:::
+
 Trong phần 1, một trong hai điểm là một số thực trong $A$. Trong phần 2, cả hai điểm chạy khắp ${}^*A$, và không nhất thiết có điểm nào của $A$ gần chúng vô hạn.
 
 ::: example ex:ulpr-one-over-x (Hàm $1/x$ trên $(0, 1)$)
@@ -65,6 +71,9 @@ Một hàm liên tục $f \colon [a, b] \to \mathbb{R}$ là liên tục đều.
 
 ::: proof
 Cho $x \approx y$ trong ${}^*[a, b]$. Theo nguyên lý chuyển, $a \leq x \leq b$, nên $x$ hữu hạn. Đặt $r = \operatorname{st}(x) = \operatorname{st}(y)$. Khi đó $a \leq r \leq b$ theo @prop:ulpr-standard-part. Vì $f$ liên tục tại $r$, ta được ${}^*f(x) \approx f(r) \approx {}^*f(y)$.
+:::
+
+::: lean cor:ulpr-heine-cantor
 :::
 
 ::: check chk:ulpr-hyperreals

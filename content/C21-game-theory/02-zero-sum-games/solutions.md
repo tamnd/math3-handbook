@@ -65,7 +65,7 @@ $x^{\mathsf T} A = 0$ gives $x_1 = 3 x_3$ and $x_2 = 2 x_3$, so $x = (\frac12, \
 :::
 
 ::: solution exr:zsum-degenerate
-$x^{\mathsf T} A = (x_1 - x_2, x_2 - x_1, 0)$, whose minimum is $-|x_1 - x_2|$. The column $e_3$ gives $A e_3 = 0$, so $\overline{v} \le 0$, and $\max_x (-|x_1 - x_2|) = 0$. So the value is $0$, and $x$ is optimal if and only if $x_1 = x_2$. As $A^{\mathsf T} = A$, $Y^*$ is the same segment.
+$x^{\mathsf T} A = (x_1 - x_2, x_2 - x_1, 0)$, whose minimum is $-|x_1 - x_2|$. The column $e_3$ gives $A e_3 = 0$, so $\overline{v} \le 0$, and $\max_x (-|x_1 - x_2|) = 0$. So the value is $0$, and $x$ is optimal if and only if $x_1 = x_2$. In the same way $A y = (y_1 - y_2, y_2 - y_1, 0)$ is $\le 0$ exactly when $y_1 = y_2$, so $Y^*$ is the same segment.
 :::
 
 ::: solution exr:zsum-envelope
@@ -114,7 +114,7 @@ theorem minimax_ineq {m n : ℕ} (A : Fin (m + 1) → Fin (n + 1) → ℝ) :
 :::
 
 ::: solution exr:zsum-abs-square
-The value is $\frac12$. The law $\mu = \frac12 (\delta_0 + \delta_1)$ gives $G_\mu(y) = \frac12 y + \frac12 (1 - y) = \frac12$, and $y = \frac12$ gives $|x - \frac12| \le \frac12$. Both are optimal by @eq:zsum-square-reply.
+The value is $\frac12$. The law $\mu = \frac12 (\delta_0 + \delta_1)$ gives $G_\mu(y) = \frac12 y + \frac12 (1 - y) = \frac12$, and $y = \frac12$ gives $|x - \frac12| \le \frac12$. Both are optimal by @eq:zsum-square-reply. No other law of player 1 is optimal: $\int |x - \frac12| \, d\mu \ge \frac12$ forces $\mu$ onto $\{0, 1\}$, and then $G_\mu(0) \ge \frac12$ and $G_\mu(1) \ge \frac12$ force the masses $\frac12$. A law $\nu$ of player 2 with the mean $m$ is optimal exactly when $m = \frac12$. The function $x \mapsto \int |x - y| \, d\nu(y)$ is convex, so its largest value on $[0, 1]$ is the larger of its values $m$ at $0$ and $1 - m$ at $1$.
 :::
 
 ::: solution exr:zsum-wald-finite

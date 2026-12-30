@@ -1,0 +1,12 @@
+key: feige1995
+type: article
+authors: [Uriel Feige]
+title: A tight lower bound on the cover time for random walks on graphs
+journal: Random Structures & Algorithms
+volume: 6
+number: 4
+year: 1995
+pages: 433-438
+doi: 10.1002/rsa.3240060406
+open: false
+note: The lower bound (1 + o(1)) n ln n on the cover time of every connected graph with n vertices, the cover time of the complete graph. The upper bound (4/27 + o(1)) n^3 is in a second paper of the same year, in number 1 of the same volume.

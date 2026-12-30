@@ -12,7 +12,7 @@ Later in the eighteenth and nineteenth centuries, problems about vibrating strin
 
 ## Where it goes
 
-Chapter 3 proves $x + \frac{1}{x} \ge 2$ with the mean inequality. Chapter 9 asks how steep the graph of a sum, a product or a composition is. In N1 Calculus the answers are the sum rule, the product rule, the quotient rule and the chain rule, one rule for each way of combining in this chapter. The squeeze of @thm:nfo-sinc is the first step toward the slope of $\sin x$ at 0 in Chapter 9 and in N1. Chapter 12 combines the domain hunt, the sign chart and the end behaviour into complete sketches.
+Chapter 3 proves $x + \frac{1}{x} \ge 2$ with the mean inequality. Chapter 9 asks how steep the graph of a sum or a product is. N1 Calculus answers this question for quotients and compositions too. The answers are the sum rule, the product rule, the quotient rule and the chain rule, one rule for each way of combining in this chapter. The squeeze of @thm:nfo-sinc is the first step toward the slope of $\sin x$ at 0 in Chapter 9 and in N1. Chapter 12 combines the domain hunt, the sign chart and the end behaviour into complete sketches.
 
 ## Other books
 

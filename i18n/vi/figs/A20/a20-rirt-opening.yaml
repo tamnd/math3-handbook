@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-rirt-opening.py in Vietnamese.
+alt:
+  a20-rirt-opening: "Các điểm trong mặt phẳng với tọa độ x và y. Các chấm đặc nằm trên hai đường thẳng y = x + 1 và y = x - 1, từ khoảng (-5, -4) đến (4, 5): đó là các nghiệm thực. Các chấm rỗng nằm trên đường chéo y = x tại (n, n) với n từ -4 đến 4, trừ 0: đó là các nghiệm ảo. Các mũi tên cong trên đường thẳng phía trên đi từ (4, 5) tới (2, 3), từ (2, 3) tới (0, 1), từ (0, 1) tới (-2, -1) và từ (-2, -1) tới (-4, -3)."

@@ -6,7 +6,7 @@ title: Constants and the zeta function
 
 The corrections in @eq:eums-even-form use the derivatives of $f$ at both ends. At a large $b$ they are often small. At $a$ they can be large, and then the formula from $a$ to $b$ is useless. The remedy is to use the formula only from $n$ to infinity, and to add the terms before $n$ one by one. All that does not depend on $n$ is one constant.
 
-::: proposition prop:eums-constant (The constant of a sum) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
+::: proposition prop:eums-constant (The constant of a sum)
 Let $a$ be an integer.
 
 1. Let $m \ge 1$, and let $f \colon [a, \infty) \to \mathbb{C}$ have $2m$ continuous derivatives with $\int_a^\infty |f^{(2m)}(x)| \, dx < \infty$. Then there is a number $C$ such that for all integers $n \ge a$
@@ -22,6 +22,9 @@ $$ C = \frac{f(a)}{2} - \sum_{j=1}^{m} \frac{B_{2j}}{(2j)!} f^{(2j-1)}(a) - \fra
 *Part 2.* Let $C(n)$ be the right side of @eq:eums-constant-error without its last term. For integers $b > n$, the difference $C(b) - C(n)$ is the error $E_m$ of @eq:eums-error on $[n, b]$. By @thm:eums-sign-of-error it lies between 0 and
 $$ \frac{B_{2m+2}}{(2m + 2)!} \Big( f^{(2m+1)}(b) - f^{(2m+1)}(n) \Big) . $$ {#eq:eums-cauchy}
 This tends to 0 as $n$ and $b$ tend to infinity, so the numbers $C(b)$ form a Cauchy sequence. Let $C$ be its limit. For fixed $n$ and $b \to \infty$, the number $C - C(n)$ lies between 0 and $-\frac{B_{2m+2}}{(2m+2)!} f^{(2m+1)}(n)$.
+:::
+
+::: lean prop:eums-constant
 :::
 
 If both $m$ and $m + 1$ satisfy the hypothesis of part 1, they give the same constant. Indeed $f^{(2m-1)}$ and $f^{(2m+1)}$ then have limits at infinity, because their derivatives are integrable, and so the limit of $f^{(2m+1)}$ is 0. The two equations @eq:eums-constant differ by terms that tend to 0.
@@ -50,7 +53,7 @@ For $f(x) = 1/x^2$ this is the calculation of @ex:eums-basel, now with a proof. 
 
 For $f(x) = x^{-s}$ the formula does more than compute a sum. The left side has a meaning only for $\operatorname{Re} s > 1$. The right side has a meaning in a larger half-plane, which grows with the number of corrections. We write $(s)_n = s (s + 1) \cdots (s + n - 1)$ for the product of $n$ factors that begins with $s$, and $(s)_0 = 1$.
 
-::: theorem thm:eums-zeta (The Euler-Maclaurin formula for the zeta function) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
+::: theorem thm:eums-zeta (The Euler-Maclaurin formula for the zeta function)
 Let $N \ge 1$ and $m \ge 1$ be integers, and let $s \in \mathbb{C}$ with $\operatorname{Re} s > 1 - 2m$ and $s \ne 1$. Then
 $$ \zeta(s) = \sum_{n=1}^{N-1} \frac{1}{n^s} + \frac{N^{-s}}{2} + \frac{N^{1-s}}{s - 1} + \sum_{j=1}^{m} \frac{B_{2j}}{(2j)!} (s)_{2j-1} N^{-s-2j+1} - \frac{(s)_{2m}}{(2m)!} \int_N^\infty \tilde B_{2m}(x) \, x^{-s-2m} \, dx , $$ {#eq:eums-zeta}
 and the integral converges absolutely.
@@ -66,6 +69,9 @@ $$ |I_k(s)| \le \int_k^{k+1} |\tilde B_{2m}(x)| \, x^{-\operatorname{Re} s - 2m}
 by @eq:eums-bernoulli-size. The sum of these bounds converges. So the integral over $[N, \infty)$ converges absolutely, and $\sum_k I_k$ converges to it uniformly on this half-plane (@prop:nsp-m-test). By @thm:cif-weierstrass the sum is holomorphic for $\operatorname{Re} s > 1 - 2m$, because $\varepsilon$ is arbitrary.
 
 *The end.* The set $U = \{ s : \operatorname{Re} s > 1 - 2m , \, s \ne 1 \}$ is a region. Both sides of @eq:eums-zeta are holomorphic on $U$: the left side by @thm:gz-functional-equation, and the right side because $\frac{N^{1-s}}{s-1}$ has its only pole at 1. They agree for $\operatorname{Re} s > 1$, so they agree on $U$ by @thm:cif-identity.
+:::
+
+::: lean thm:eums-zeta
 :::
 
 The proof also gives a second construction of the continuation. If we know $\zeta$ only for $\operatorname{Re} s > 1$, the right side of @eq:eums-zeta defines a holomorphic function on $U$, and it does this for each $m$. So $\zeta$ extends to $\mathbb{C} \setminus \{1\}$ with a simple pole at 1, and no theta function is needed.

@@ -2,6 +2,6 @@
 'play': 'chơi'
 'win': 'thắng'
 'lose': 'thua'
-'Quit, Left: $1$': 'Dừng, Trái: $1$'
-'Quit, Right: $0$': 'Dừng, Phải: $0$'
+'Quit, Left: $1$': 'Bỏ cuộc, Trái: $1$'
+'Quit, Right: $0$': 'Bỏ cuộc, Phải: $0$'
 'Stay: $0$ or $1$': 'Ở lại: $0$ hoặc $1$'

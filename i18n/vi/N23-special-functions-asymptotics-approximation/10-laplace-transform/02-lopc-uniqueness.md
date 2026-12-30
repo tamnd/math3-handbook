@@ -1,7 +1,7 @@
 ---
 title: "Tính duy nhất"
 source: content/N23-special-functions-asymptotics-approximation/10-laplace-transform/02-lopc-uniqueness.md
-source_hash: "2b0a251b"
+source_hash: "da806618"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,13 @@ Một hàm chỉnh hình không đồng nhất bằng 0 có thể có vô hạn 
 Trái: mặt phẳng của $s$ với điểm $s_0$ và các điểm $s_0 + n\ell$, trong đó $n = 1, \dots, 6$. Biến đổi hội tụ trong nửa mặt phẳng được tô màu. Phải: ánh xạ $x = e^{-\ell t}$ đưa nửa đường thẳng $t \ge 0$ về khoảng $(0, 1]$, với $t = \infty$ ứng với $x = 0$. Hàm $e^{-n\ell t}$ trở thành lũy thừa $x^n$, ở đây với $n = 1, 2, 3, 6$.
 :::
 
-::: theorem thm:lopc-lerch (Lerch) {lean="none: Mathlib không có định lý duy nhất nào cho biến đổi Laplace của các hàm khả tích địa phương"}
+::: theorem thm:lopc-lerch (Lerch)
 Cho $f$ khả tích địa phương trên $[0, \infty)$, giả sử biến đổi $F$ của $f$ hội tụ tại $s_0 \in \mathbb{C}$, và cho $\ell > 0$. Nếu
 $$ F(s_0 + n\ell) = 0 \qquad \text{với } n = 1, 2, 3, \dots , $$
 thì $f(t) = 0$ với hầu hết mọi $t \ge 0$.
+:::
+
+::: lean thm:lopc-lerch
 :::
 
 Ý tưởng nằm ở một phép thế. Với $x = e^{-\ell t}$, các giá trị $F(s_0 + n\ell)$ trở thành các mômen của một hàm trên $[0, 1]$. Nếu $f$ chỉ khả tích địa phương thì hàm này có thể xấu. Vì vậy trước hết ta chuyển sang tích phân $\Phi$, một hàm liên tục và có giới hạn tại vô cực.
@@ -36,12 +39,15 @@ Theo định lý Lebesgue (@thm:ldiff-ftc), $\Phi'(t) = e^{-s_0 t} f(t)$ với h
 
 Đây là **định lý Lerch**. Sự hội tụ tại $s_0$ cho ta giá trị của $g$ tại 0, và phần còn lại là việc của các mômen. Các mômen xác định một hàm liên tục, theo định lý Weierstrass về xấp xỉ bằng đa thức.
 
-::: corollary cor:lopc-unique (Một biến đổi xác định hàm của nó) {lean="none: Mathlib không có định lý duy nhất nào cho biến đổi Laplace của các hàm khả tích địa phương"}
+::: corollary cor:lopc-unique (Một biến đổi xác định hàm của nó)
 Cho $f$ và $g$ khả tích địa phương trên $[0, \infty)$. Giả sử có một số thực $a$ sao cho cả hai biến đổi hội tụ với $s > a$ thực và bằng nhau ở đó. Khi đó $f = g$ hầu khắp nơi. Nếu ngoài ra $f$ và $g$ liên tục phải tại mỗi điểm của $[0, \infty)$, thì $f(t) = g(t)$ với mọi $t \ge 0$.
 :::
 
 ::: proof
 Biến đổi của $f - g$ hội tụ với $s > a$ và bằng 0. Ta áp dụng @thm:lopc-lerch với $s_0 = a + 1$ và $\ell = 1$. Vậy $f = g$ bên ngoài một tập $N$ có độ đo 0. Mỗi khoảng $(t, t + \varepsilon)$ chứa những điểm nằm ngoài $N$, nên tính liên tục phải cho $f(t) = g(t)$ với mọi $t \ge 0$.
+:::
+
+::: lean cor:lopc-unique
 :::
 
 Điều này lấp chỗ trống của N4. Cuốn ấy nói rằng hai hàm liên tục có cấp mũ và có cùng một biến đổi tại mọi $s$ đủ lớn thì bằng nhau, và phát biểu điều này mà không chứng minh. Hệ quả trên mạnh hơn: các hàm không cần bị chặn bởi một hàm mũ, và chỉ cần các biến đổi trùng nhau tại các điểm $a + 1, a + 2, a + 3, \dots$ và hội tụ tại $a + 1$. Vậy bước cuối cùng của phương pháp, bước tra bảng, là an toàn.

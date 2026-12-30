@@ -1,14 +1,14 @@
 ---
 title: "Ghi chú"
 source: content/S16-euclidean-geometry/08-circle-theorems/notes.md
-source_hash: "40ab9e4a"
+source_hash: "63c58568"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Quyển III của bộ *Cơ sở* của Euclid là quyển về đường tròn, và phần lớn chương này có trong đó [@heath1908, Volume 2]. Mệnh đề 1 tìm tâm của một đường tròn cho trước bằng đường trung trực của một dây cung. Mệnh đề 3 nói rằng một đường thẳng đi qua tâm chia đôi một dây cung khi và chỉ khi nó vuông góc với dây cung đó, chính là @thm:cir-chord-perp. Các Mệnh đề 16 đến 19 nói về tiếp tuyến. Đường thẳng vuông góc với một đường kính tại đầu mút của nó nằm bên ngoài đường tròn, và tiếp tuyến vuông góc với bán kính tại tiếp điểm. Euclid không có một từ chung để chỉ một đường thẳng gặp một đường cong tại một điểm. Định nghĩa của ông về một đường thẳng “tiếp xúc” với đường tròn là định nghĩa ta dùng, và nó chỉ đúng với đường tròn, như @pit:cir-touch-cross cho thấy.
+Quyển III của bộ *Cơ sở* của Euclid là quyển về đường tròn, và phần lớn chương này có trong đó [@heath1908, Volume 2]. Mệnh đề 1 tìm tâm của một đường tròn cho trước bằng đường trung trực của một dây cung. Mệnh đề 3 nói rằng một đường thẳng đi qua tâm chia đôi một dây cung không phải là đường kính khi và chỉ khi nó vuông góc với dây cung đó, chính là @thm:cir-chord-perp. Các Mệnh đề 16 đến 19 nói về tiếp tuyến. Đường thẳng vuông góc với một đường kính tại đầu mút của nó nằm bên ngoài đường tròn, và tiếp tuyến vuông góc với bán kính tại tiếp điểm. Euclid không có một từ chung để chỉ một đường thẳng gặp một đường cong tại một điểm. Định nghĩa của ông về một đường thẳng “tiếp xúc” với đường tròn là định nghĩa ta dùng, và nó chỉ đúng với đường tròn, như @pit:cir-touch-cross cho thấy.
 
 Mệnh đề 20 là định lý góc nội tiếp: góc ở tâm gấp đôi góc nội tiếp khi cả hai cùng chắn một cung. Euclid vẽ đường kính đi qua đỉnh góc, như chứng minh của ta, và các hình vẽ của ông cho thấy tâm nằm trong góc và nằm ngoài góc. Phần bình luận của Heath bàn về các trường hợp mà Euclid bỏ qua. Mệnh đề 21 cho @cor:cir-same-arc, Mệnh đề 22 cho @thm:cir-cyclic, Mệnh đề 31 cho góc nội tiếp chắn nửa đường tròn, và Mệnh đề 32 cho @thm:cir-tangent-chord. Các Mệnh đề 35 và 36 là hai dây cung cắt nhau và tiếp tuyến với cát tuyến. Euclid phát biểu chúng bằng hình chữ nhật: hình chữ nhật có các cạnh $PA$ và $PB$ có cùng diện tích với hình chữ nhật có các cạnh $PC$ và $PD$. Ông chứng minh chúng bằng định lý Pythagore và diện tích, không dùng tam giác đồng dạng, vì lý thuyết tỉ lệ của ông đến sau, ở Quyển V.
 

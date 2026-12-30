@@ -1,0 +1,12 @@
+key: seymour1979
+type: article
+authors: [P. D. Seymour]
+title: Matroid representation over GF(3)
+journal: "Journal of Combinatorial Theory, Series B"
+volume: 26
+number: 2
+year: 1979
+pages: 159-173
+doi: 10.1016/0095-8956(79)90055-8
+open: false
+note: Proves, independently of Bixby, the list of excluded minors for the matroids representable over GF(3).

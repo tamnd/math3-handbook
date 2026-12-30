@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S4-big-numbers/06-long-division/solutions.md
-source_hash: "0a394c67"
+source_hash: "6e4ab9d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,15 +13,15 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ldiv-written
-1. $8 \div 6 = 1$, và còn lại 2. $24 \div 6 = 4$. $6 \div 6 = 1$. Vậy $846 \div 6 = 141$. Số bị chia là 846, số chia là 6 và thương là 141.
-2. $9 \div 7 = 1$, và còn lại 2. $25 \div 7 = 3$, và còn lại 4. $42 \div 7 = 6$. Vậy $952 \div 7 = 136$.
-3. $6 \div 4 = 1$, và còn lại 2. $29 \div 4 = 7$, và còn lại 1. $15 \div 4 = 3$, và còn lại 3. Vậy $695 \div 4 = 173 \text{ r } 3$, và số dư là 3.
+1. $8 \div 6 = 1 \text{ r } 2$. $24 \div 6 = 4$. $6 \div 6 = 1$. Vậy $846 \div 6 = 141$. Số bị chia là 846, số chia là 6 và thương là 141.
+2. $9 \div 7 = 1 \text{ r } 2$. $25 \div 7 = 3 \text{ r } 4$. $42 \div 7 = 6$. Vậy $952 \div 7 = 136$.
+3. $6 \div 4 = 1 \text{ r } 2$. $29 \div 4 = 7 \text{ r } 1$. $15 \div 4 = 3 \text{ r } 3$. Vậy $695 \div 4 = 173 \text{ r } 3$, và số dư là 3.
 :::
 
 ::: answer chk:ldiv-zeros
 1. $6 \div 6 = 1$. 1 chục thì quá ít, nên viết 0. $18 \div 6 = 3$. Vậy $618 \div 6 = 103$.
 2. Bắt đầu với 24 trăm: $24 \div 4 = 6$. 3 chục thì quá ít, nên viết 0. $36 \div 4 = 9$. Vậy $2436 \div 4 = 609$, có ba chữ số.
-3. $8 \div 7 = 1$, và còn lại 1. $14 \div 7 = 2$. Rồi 0 đơn vị cho $0 \div 7 = 0$, và Ben đã quên chữ số 0 cuối cùng này. Thương đúng là 120. Thử lại: $120 \times 7 = 840$.
+3. $8 \div 7 = 1 \text{ r } 1$. $14 \div 7 = 2$. Rồi 0 đơn vị cho $0 \div 7 = 0$, và Ben đã quên chữ số 0 cuối cùng này. Thương đúng là 120. Thử lại: $120 \times 7 = 840$.
 :::
 
 ::: answer chk:ldiv-check

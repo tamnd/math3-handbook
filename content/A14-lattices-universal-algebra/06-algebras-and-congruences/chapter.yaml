@@ -1,0 +1,5 @@
+title: "Algebras, congruences and the isomorphism theorems"
+budget: 24
+concepts: [general-algebra, algebra-homomorphism, direct-product-of-algebras, algebra-congruence, quotient-algebra, principal-congruence, unary-polynomial, congruence-lattice, gratzer-schmidt-theorem, finite-lattice-representation-problem, factor-congruence, directly-indecomposable-algebra, subdirect-product-of-algebras, subdirectly-irreducible-algebra, simple-general-algebra, monolith, birkhoff-subdirect-representation-theorem]
+figures: [a14-alc-opening, a14-alc-quotient, a14-alc-n5-congruences, a14-alc-malcev-chain, a14-alc-con-lattices, a14-alc-factor, a14-alc-subdirect]
+sources: [burrissankappanavar1981, demeo2012, kiss1997, kearneskiss2013, openai2026flrp, mathlib2026]

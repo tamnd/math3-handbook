@@ -6,14 +6,17 @@ title: Nörlund means and agreement
 
 The means $(C, k)$ have the weights $A_{n-j}^{k-1}$ in @eq:smby-cesaro-partial, one fixed sequence that is read backward. This works for other sequences too.
 
-::: definition def:smby-norlund (Nörlund mean) {lean="none: Mathlib has no summability methods for divergent series"}
+::: definition def:smby-norlund (Nörlund mean)
 Let $p_0 > 0$, $p_n \ge 0$ for $n \ge 1$, and $P_n = p_0 + \dots + p_n$. The **Nörlund mean** of $(s_n)$ with the weights $p = (p_n)$ is
 $$ t_n = \frac{1}{P_n} \sum_{k=0}^{n} p_{n-k} \, s_k . $$ {#eq:smby-norlund}
 :::
 
+::: lean def:smby-norlund
+:::
+
 For $k > 0$ the weights $p_n = A_n^{k-1}$ give $P_n = A_n^k$ by @eq:smby-convolution, and the Nörlund means are the means $(C, k)$. This includes the orders $0 < k < 1$. For $-1 < k < 0$ some weights are negative, and the definition does not apply. With $p_n = 1$ we have the usual Cesàro means.
 
-::: theorem thm:smby-norlund-regular (Regular Nörlund means) {lean="none: Mathlib has no summability methods for divergent series"}
+::: theorem thm:smby-norlund-regular (Regular Nörlund means)
 The Nörlund method with the weights $p$ is regular if and only if $\frac{p_n}{P_n} \to 0$.
 :::
 
@@ -23,13 +26,16 @@ $$ 0 \le \frac{p_{n-k}}{P_n} \le \frac{p_{n-k}}{P_{n-k}} \to 0 , $$
 because $P_n \ge P_{n-k}$.
 :::
 
+::: lean thm:smby-norlund-regular
+:::
+
 For $p_n = 2^n$ we have $\frac{p_n}{P_n} \to \frac12$, and the method is not regular. It gives too much weight to $s_0$, for every $n$. For $p_n = \frac{1}{n + 1}$ it is regular, because $P_n \to \infty$.
 
 ## Two Nörlund methods agree
 
 Suppose that one Nörlund method gives a series the sum $s$, and another one gives it the sum $s'$. Could $s$ and $s'$ be different? Neither of the two methods needs to contain the other one. The idea is to find a third method that contains both.
 
-::: theorem thm:smby-norlund-consistent (Regular Nörlund methods agree) {lean="none: Mathlib has no summability methods for divergent series"}
+::: theorem thm:smby-norlund-consistent (Regular Nörlund methods agree)
 Let the Nörlund methods with the weights $p$ and $q$ be regular. If they sum a sequence $(s_n)$ to $s$ and to $s'$, then $s = s'$.
 :::
 
@@ -43,6 +49,9 @@ $$ t_n^r = \sum_{j=0}^{n} \gamma_{nj} \, t_j^q , \qquad \gamma_{nj} = \frac{p_{n
 The numbers $\gamma_{nj}$ are $\ge 0$, and their sum over $j$ is 1. For fixed $j$ we use $R_n \ge q_0 P_n \ge q_0 P_{n-j}$ and get
 $$ 0 \le \gamma_{nj} \le \frac{Q_j}{q_0} \cdot \frac{p_{n-j}}{P_{n-j}} \to 0 , \qquad n \to \infty , $$
 since the method of $p$ is regular. So $(\gamma_{nj})$ is a regular matrix, and $t_n^r \to s'$. If we exchange $p$ and $q$, the numbers $t_n^r$ do not change, and the same argument gives $t_n^r \to s$. So $s = s'$.
+:::
+
+::: lean thm:smby-norlund-consistent
 :::
 
 We did not need to know that the method of $r$ is regular. (It is, as a product of two regular matrices, see @exr:smby-product.)

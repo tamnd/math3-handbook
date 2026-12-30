@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/S23-vectors-and-complex-numbers/07-complex-plane/summary.md
-source_hash: "fdd9d17e"
+source_hash: "b0323b99"
 translator: agent
 reviewed_by: ""
 ---
 
-1. Trong mặt phẳng phức, số $a + bi$ là điểm $(a, b)$. Các số thực tạo thành trục thực, và các số thuần ảo tạo thành trục ảo.
+1. Trong mặt phẳng phức, số $a + bi$ là điểm $(a, b)$. Các số thực tạo thành trục thực, và các số thuần ảo cùng với số 0 tạo thành trục ảo.
 2. Số $z$ cũng là vectơ từ 0 đến điểm $z$. Tổng $z + w$ là tổng của hai vectơ, tức là đỉnh thứ tư của hình bình hành có các đỉnh $0$, $z$ và $w$. Mũi tên từ $z$ đến $w$ là $w - z$.
 3. Không tính tích của hai số phức theo từng phần.
 4. Môđun $|z| = \sqrt{a^2 + b^2}$ là khoảng cách từ 0 đến $z$. Phần ảo dưới dấu căn là $b$, không phải $bi$.

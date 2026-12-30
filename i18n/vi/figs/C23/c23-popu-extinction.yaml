@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-popu-extinction.py in Vietnamese.
+alt:
+  c23-popu-extinction: "Ba đường cong đi lên theo thời gian từ 0 đến 40, tất cả bắt đầu tại 0. Đường cong với lambda = 1 và mu = 1.2 lên nhanh nhất về phía 1. Đường cong với lambda = mu = 1 lên về phía 1 chậm hơn. Đường cong với lambda = 1.2 và mu = 1 đi ngang ở đường nét đứt 0.1615."

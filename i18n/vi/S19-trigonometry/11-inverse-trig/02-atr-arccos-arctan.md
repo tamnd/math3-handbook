@@ -1,7 +1,7 @@
 ---
 title: "Hàm arccos và hàm arctan"
 source: content/S19-trigonometry/11-inverse-trig/02-atr-arccos-arctan.md
-source_hash: "2e972b21"
+source_hash: "cf8e186a"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Hàm $\arccos$ có tập xác định $[-1, 1]$ và tập giá trị $[0, \pi]$.
 Góc $\arccos y$ là giá trị chính trong các nghiệm của $\cos x = y$. Đồ thị của nó là @fig:atr-graphs (a).
 
 ::: example ex:atr-arccos (Các giá trị của hàm arccos)
-$\arccos\frac12 = \frac{\pi}{3}$ và $\arccos 0 = \frac{\pi}{2}$. Ngoài ra $\arccos\left(-\frac{\sqrt3}{2}\right) = \frac{5\pi}{6}$, vì $\frac{5\pi}{6}$ nằm trong $[0, \pi]$ và côsin của nó bằng $-\frac{\sqrt3}{2}$. Arccos của một số âm là một góc tù, không bao giờ là một góc âm.
+$\arccos\frac12 = \frac{\pi}{3}$ và $\arccos 0 = \frac{\pi}{2}$. Ngoài ra $\arccos\left(-\frac{\sqrt3}{2}\right) = \frac{5\pi}{6}$, vì $\frac{5\pi}{6}$ nằm trong $[0, \pi]$ và côsin của nó bằng $-\frac{\sqrt3}{2}$. Arccos của một số âm lớn hơn $\frac{\pi}{2}$. Nó không bao giờ là một góc âm.
 :::
 
 Đây là lý do máy tính tìm một góc tù của tam giác bằng côsin, chứ không bằng sin. Định lý côsin của Chương 4 cho côsin của một góc của tam giác, và arccos của nó là góc đó, dù nhọn hay tù. Sin của một góc tù cũng là sin của một góc nhọn, nên hàm arcsin không phân biệt được hai góc này.

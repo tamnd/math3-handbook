@@ -14,6 +14,9 @@ $$ \lvert X \rvert + \lvert \mathcal{L} \rvert \leq \kappa \leq \lvert M \rvert 
 Then there is an elementary substructure $\mathfrak{N}$ of $\mathfrak{M}$ with $X \subseteq N$ and $\lvert N \rvert = \kappa$.
 :::
 
+::: lean thm:mstr-downward
+:::
+
 Since $\lvert \mathcal{L} \rvert \geq \aleph_0$, the cardinal $\kappa$ is infinite, and a structure for which such a $\kappa$ exists is infinite too.
 
 ::: proof
@@ -45,6 +48,9 @@ Let $\mathfrak{M}$ be an infinite $\mathcal{L}$-structure and let $\kappa \geq \
 
 ::: proof
 Let $\mu = \max(\kappa, \lvert M \rvert)$. By @thm:lsk-upward there are a structure $\mathfrak{M}_1$ of size $\mu$ and an elementary embedding of $\mathfrak{M}$ into $\mathfrak{M}_1$, so $\mathfrak{M}_1 \equiv \mathfrak{M}$. Since $\lvert \mathcal{L} \rvert \leq \kappa \leq \mu$, @thm:mstr-downward with $X = \emptyset$ gives $\mathfrak{N} \preccurlyeq \mathfrak{M}_1$ of size $\kappa$. The second claim follows, because equivalent structures are models of the same sentences.
+:::
+
+::: lean cor:mstr-each-size
 :::
 
 Below $\lvert \mathcal{L} \rvert$ the result can fail. A language with one constant for each real number has a theory with infinite models and no countable model (@exr:mstr-uncountable-language).

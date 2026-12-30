@@ -2,7 +2,7 @@
 title: Stochastic games
 ---
 
-In a stochastic game the players meet again and again, and their actions change the matrix game that they play next. We study the discounted case, where a payoff $t$ stages from now counts with the weight $\delta^t$. The name is the title of a paper of Shapley of 1953 [@shapley1953a].
+In a stochastic game the players meet again and again, and their actions change the matrix game that they play next. We study the discounted case, where a payoff $t$ stages from now counts with the weight $\delta^t$. Shapley defined these games in a paper of 1953 [@shapley1953a].
 
 ::: definition def:zsum-stochastic-game (Stochastic game) {lean="none: no Lean tie is planned"}
 A **stochastic game** has a finite set $S$ of states and a discount factor $\delta \in (0, 1)$. Each state $s$ has finite sets $I_s$ and $J_s$ of actions, payoffs $r(s, i, j)$ and transition probabilities $p(s' \mid s, i, j) \ge 0$ with $\sum_{s'} p(s' \mid s, i, j) = 1$. Play starts at a state $s_0$. At stage $t = 0, 1, 2, \dots$, in the state $s_t$, the players choose $i_t \in I_{s_t}$ and $j_t \in J_{s_t}$ at the same time, player 2 pays $r_t = r(s_t, i_t, j_t)$, and the next state $s_{t + 1}$ is drawn with the law $p(\cdot \mid s_t, i_t, j_t)$. Player 1 gets $\sum_t \delta^t r_t$. A strategy gives a mixed action for each finite history of states and actions. It is a **stationary strategy** if the mixed action depends only on the current state.
@@ -54,7 +54,7 @@ Try $w = 1/(2 (1 - \delta))$. Then $(1 - \delta) M_{\textit{play}} = \frac12 \be
 The quitting game of @ex:zsum-quitting. From *play*, the pair (Quit, Left) pays $1$ and leads to *win*, and (Quit, Right) pays $0$ and leads to *lose*. The two pairs with Stay pay $0$ or $1$ and stay in *play*. The states *win* and *lose* never end.
 :::
 
-Without discounting the question is harder, as the last sentence of the example suggests. One asks for a number that each player can guarantee in all long games at once. The abstract of the paper of Mertens and Neyman says only "Stochastic Games have a value" [@mertensneyman1981]. We have not opened the paper, so we do not state the sense of this value here.
+Without discounting the question is harder, as the last sentence of the example suggests. One asks for a number that each player can guarantee in all long games at once. Mertens and Neyman proved that stochastic games have a value [@mertensneyman1981]. This chapter does not give their exact definition of it.
 
 ::: check chk:zsum-stochastic
 1. In a stochastic game with one state and $p = 1$, what is $w^*$?

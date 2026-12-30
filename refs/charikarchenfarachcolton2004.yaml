@@ -1,0 +1,12 @@
+key: charikarchenfarachcolton2004
+type: article
+authors: [Moses Charikar, Kevin Chen, Martin Farach-Colton]
+title: Finding frequent items in data streams
+journal: Theoretical Computer Science
+volume: 312
+number: 1
+year: 2004
+pages: 3-15
+doi: 10.1016/s0304-3975(03)00400-6
+open: false
+note: The Count Sketch, which adds signed counts to hashed counters and takes the median of the estimates of the rows, with an error in terms of the second moment.

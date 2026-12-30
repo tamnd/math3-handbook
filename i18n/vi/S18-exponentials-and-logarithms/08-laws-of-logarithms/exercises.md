@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S18-exponentials-and-logarithms/08-laws-of-logarithms/exercises.md
-source_hash: "50347d70"
+source_hash: "55ad605f"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Chứng minh rằng $\log_2 3$ không phải là một phân số $\frac{p}{q}$ 
 :::
 
 ::: exercise exr:logl-squares-scale {level=3}
-Nhiều thước trượt có một thang A ở trên thang D. Thang A chạy từ 1 đến 100 trên cùng độ dài mà thang D chạy từ 1 đến 10. Chứng tỏ rằng mỗi vạch $x$ của thang D nằm dưới vạch $x^2$ của thang A. Giải thích cách tìm $\sqrt{20}$ bằng hai thang, và vì sao $\sqrt{2}$ và $\sqrt{20}$ nằm ở hai nửa khác nhau của thang A.
+Nhiều thước trượt có một thang A ở trên thang D. Thang A chạy từ 1 đến 100 trên cùng độ dài mà thang D chạy từ 1 đến 10. Chứng tỏ rằng mỗi vạch $x$ của thang D nằm dưới vạch $x^2$ của thang A. Giải thích cách tìm $\sqrt{20}$ bằng hai thang, và vì sao bạn tìm thấy 2 và 20 ở hai nửa khác nhau của thang A.
 :::
 
 ::: exercise exr:logl-product-base {level=3}

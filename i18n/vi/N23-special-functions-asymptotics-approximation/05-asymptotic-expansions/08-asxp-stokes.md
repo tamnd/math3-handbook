@@ -1,7 +1,7 @@
 ---
 title: "Số hạng tốt nhất, và một bước nhảy"
 source: content/N23-special-functions-asymptotics-approximation/05-asymptotic-expansions/08-asxp-stokes.md
-source_hash: "aeeedb46"
+source_hash: "2ab1d275"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,14 @@ reviewed_by: ""
 
 Ta trở lại với $S(x)$ và các tổng $s_N(x)$ của $N$ số hạng đầu tiên. Gọi $R_N(x) = S(x) - s_N(x)$ là sai số. Công thức @eq:asxp-euler-remainder cho dấu của sai số, một cận trên và một cận dưới.
 
-::: proposition prop:asxp-euler-error (Sai số của chuỗi Euler) {lean="none: Mathlib có tích phân gamma nhưng không có tích phân này"}
+::: proposition prop:asxp-euler-error (Sai số của chuỗi Euler)
 Cho $x > 0$ và $N \ge 0$. Khi đó $R_N(x)$ có dấu $(-1)^N$ của số hạng bị bỏ đầu tiên, và
 $$ \frac{N! \, x^N}{1 + (N + 1) x} \le |R_N(x)| < N! \, x^N . $$ {#eq:asxp-two-bounds}
 Nếu $0 < x \le 1$ và $N = \lfloor \frac1x \rfloor$ thì
 $$ |R_N(x)| < \frac{e}{\sqrt x} \, e^{-1/x} . $$ {#eq:asxp-best}
+:::
+
+::: lean prop:asxp-euler-error
 :::
 
 Số $N = \lfloor \frac1x \rfloor$ là lựa chọn tốt nhất trong cận $N! \, x^N$. Thương của cận ứng với $N$ và cận ứng với $N - 1$ là $Nx$. Vậy cận giảm chừng nào $N \le \frac1x$, và sau đó tăng.

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S19-trigonometry/07-waves/notes.md
-source_hash: "7d6b2618"
+source_hash: "46192dbe"
 translator: agent
 reviewed_by: ""
 ---

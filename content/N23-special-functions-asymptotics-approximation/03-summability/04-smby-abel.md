@@ -18,7 +18,7 @@ For $\operatorname{Re} s > 1$ the series $\sum_{n \ge 1} n^{-s}$ is $\zeta(s)$. 
 $$ \sum_{n=1}^{\infty} (-1)^{n-1} n^{-s} = \zeta(s) - 2 \sum_{n=1}^{\infty} (2n)^{-s} = (1 - 2^{1-s}) \, \zeta(s) , \qquad \operatorname{Re} s > 1 . $$ {#eq:smby-eta}
 The right side has a meaning on the whole plane. At $s = 1$ the factor $1 - 2^{1-s}$ has a zero and $\zeta$ has a simple pole, so the product has a removable singularity there. The left side converges only for $\operatorname{Re} s > 0$. Its Abel sum exists for every $s$.
 
-::: theorem thm:smby-abel-eta (Abel sums and the zeta function) {lean="none: Mathlib has Abel's limit theorem and the zeta function, but no Abel sums of divergent series"}
+::: theorem thm:smby-abel-eta (Abel sums and the zeta function)
 For each $s \in \mathbb{C}$, the series $\sum_{n \ge 1} (-1)^{n-1} n^{-s}$ has the Abel sum $(1 - 2^{1-s}) \, \zeta(s)$. At $s = 1$ this means the limit value, which is $\ln 2$.
 :::
 
@@ -40,6 +40,9 @@ $$ G_m(s, x) = \sum_{n=1}^{\infty} (-1)^{n-1} n^m x^n \, n^{-s-m} = \sum_{n=1}^{
 *Step 4: the limit.* By step 2 the function $x \mapsto G_m(s, x)$ is continuous at $x = 1$. So the Abel sum exists, and it is $L(s) = G_m(s, 1)$. The left side does not depend on $m$, and for each $s$ some $m$ is allowed. By step 2 the function $L$ is entire.
 
 *Step 5: the value.* For $\operatorname{Re} s > 1$ the series converges, and $L(s) = (1 - 2^{1-s}) \zeta(s)$ by Abel's theorem and @eq:smby-eta. Both sides are holomorphic on $\mathbb{C} \setminus \{1\}$ by @thm:gz-functional-equation. This set is connected, so they agree on it by the identity theorem (@thm:cif-identity). At $s = 1$ the series is $1 - \frac12 + \frac13 - \cdots = \ln 2$, and $L(1) = \ln 2$ by Abel's theorem. Since $L$ is continuous, this is also the limit of $(1 - 2^{1-s}) \zeta(s)$ as $s \to 1$.
+:::
+
+::: lean thm:smby-abel-eta
 :::
 
 For $\operatorname{Re} s > 1$ we can take $m = 0$ and $x = 1$ in @eq:smby-abel-integral, and $h_0(e^{-t}) = \frac{1}{e^t + 1}$ gives

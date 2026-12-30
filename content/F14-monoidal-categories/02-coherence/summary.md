@@ -8,7 +8,7 @@ title: Summary
 - There is exactly one formal morphism between two words with the same plain word, and none between words with different plain words (@thm:mlch-coherence). So each formal diagram commutes in each monoidal category (@cor:mlch-diagrams).
 - The theorem says nothing about diagrams in which two words have the same value by accident, or in which other maps occur (@ex:mlch-not-formal). For no choice of products is a skeleton of the countable sets strict (@prop:mlch-isbell). Some monoidal categories are not equivalent to one that is strict and skeletal (@prop:mlch-skeletal).
 - For a lax monoidal functor all ways to go from the factors $F(X_1), \dots, F(X_n)$ to $F$ of their product agree (@thm:mlch-iterated). Each strong monoidal functor becomes a strict one after a strictification of both categories (@prop:mlch-strict-functor).
-- For $n$ factors a route from all brackets on the left to all brackets on the right has between $n - 2$ and $(n - 1)(n - 2)/2$ steps (@prop:mlch-routes). The bracketings are the points of the associahedron.
+- For $n$ factors a route from all brackets on the left to all brackets on the right has between $n - 2$ and $(n - 1)(n - 2)/2$ steps (@prop:mlch-routes). The bracketings are the vertices of the associahedron.
 - The coherence theorem has two other proofs. One closes the faces of the graph of bracketings by the pentagon and by squares. The other one brings each word to its normal form, and Mathlib uses it for the tactic `monoidal`.
 
 ## Symbols

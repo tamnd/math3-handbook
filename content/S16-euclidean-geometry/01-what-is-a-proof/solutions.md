@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:prf-why
-1. Yes, 16, as long as no three of the lines pass through one point.
+1. Yes, 16, as long as no three of the lines pass through one point inside the circle.
 2. $41^2 + 41 + 41 = 41 \cdot 43 = 1763$. It is not a prime.
 3. No: a measurement is not on the list of reasons. Yes: a definition is a reason.
 :::

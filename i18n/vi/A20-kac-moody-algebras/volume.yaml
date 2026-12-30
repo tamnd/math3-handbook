@@ -1,0 +1,24 @@
+code: A20
+title: "Đại số Kac-Moody"
+slug: kac-moody-algebras
+level: graduate
+budget: 400
+prerequisites: [A9]
+lean_lib: A20
+chapters:
+  - 01-generalized-cartan-matrices
+  - 02-kac-moody-by-generators
+  - 03-kac-moody-invariant-form
+  - 04-real-imaginary-roots
+  - 05-affine-loop-algebras
+  - 06-integrable-highest-weight
+  - 07-weyl-kac-formula
+  - 08-macdonald-identities
+  - 09-virasoro-sugawara
+  - 10-theta-modular-characters
+  - 11-vertex-operators
+  - 12-borcherds-moonshine
+source: content/A20-kac-moody-algebras/volume.yaml
+source_hash: "2fd82c37"
+translator: agent
+reviewed_by: ""

@@ -11,7 +11,7 @@ From May to September 1973, a station in New York measured the ozone in the air 
 
 ## The trouble with unequal classes
 
-If we draw these frequencies as the heights of the bars, we get @fig:dst-unequal (a). The bar from 60 to 100 looks as large as the first two bars together, and the bar from 100 to 170 looks larger than the bar from 40 to 60. But only 7 days lie above 100, and 15 days lie from 40 to 60. The eye judges a bar by its area, and a wide class gets a large area even when its values are spread thin. In S13 all classes had the same width, so the area of each bar was in proportion to its frequency (@prop:dph-area). With unequal widths this fails.
+If we draw these frequencies as the heights of the bars, we get @fig:dst-unequal (a). The bar from 60 to 100 looks larger than each of the first two bars, and the bar from 100 to 170 looks larger than the bar from 40 to 60. But only 7 days lie above 100, and 15 days lie from 40 to 60. The eye judges a bar by its area, and a wide class gets a large area even when its values are spread thin. In S13 all classes had the same width, so the area of each bar was in proportion to its frequency (@prop:dph-area). With unequal widths this fails.
 
 ::: figure fig:dst-unequal {fig=s22-dst-unequal width=1}
 The ozone readings of 116 days in New York in 1973 [@chambers1983]. (a) The counts drawn as heights make the wide classes look too large. (b) On a density scale the area of each bar is its percent. The shaded area, from 30 to 50 ppb, is about 22% of the total.

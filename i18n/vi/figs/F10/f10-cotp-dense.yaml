@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-cotp-dense.py in Vietnamese.
+'q below p': 'q dưới p'
+'r below q, in D': 'r dưới q, thuộc D'
+alt:
+  f10-cotp-dense: "Ba cột các dải tám ô, cho các vị trí 0 đến 7. Bên trái: điều kiện p có giá trị 1 tại vị trí 0 và giá trị 0 tại vị trí 2. Ở giữa: ba điều kiện dưới p, mỗi điều kiện là một dải dài hơn. Bên phải: với mỗi dải ở giữa, một dải dưới nó xác định tại vị trí 5, có khung màu. Các mũi tên đi từ p đến mỗi dải ở giữa và từ mỗi dải ở giữa đến dải bên phải của nó. Dải thứ hai ở giữa đã có vị trí 5 và là nhân chứng của chính nó."

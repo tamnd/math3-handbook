@@ -1,12 +1,12 @@
 ---
 title: "Thứ tự trên trục số"
 source: content/S10-integers-and-rational-numbers/01-below-zero/03-order-on-the-line.md
-source_hash: "1af8305d"
+source_hash: "26ae95e0"
 translator: agent
 reviewed_by: ""
 ---
 
-Sáng thứ Ba nhiệt độ là $-7$ °C, và sáng Chủ Nhật nhiệt độ là $-2$ °C. Buổi sáng nào lạnh hơn? Bạn biết câu trả lời nhờ nhiệt kế: $-7$ °C ở xa dưới không độ hơn, nên sáng thứ Ba lạnh hơn. Leo không chắc chắn. Bạn ấy nói: “7 lớn hơn 2, nên $-7$ lớn hơn $-2$.” Ai đúng, và “lớn hơn” có nghĩa là gì với các [[negative-number|số âm]]?
+Sáng Chủ Nhật nhiệt độ là $-2$ °C, và hai ngày sau, vào sáng thứ Ba, nhiệt độ là $-7$ °C. Buổi sáng nào lạnh hơn? Bạn biết câu trả lời nhờ nhiệt kế: $-7$ °C ở xa dưới không độ hơn, nên sáng thứ Ba lạnh hơn. Leo không chắc chắn. Bạn ấy nói: “7 lớn hơn 2, nên $-7$ lớn hơn $-2$.” Ai đúng, và “lớn hơn” có nghĩa là gì với các [[negative-number|số âm]]?
 
 ## Bên trái thì nhỏ hơn
 

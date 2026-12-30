@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-weya-simple.py in Vietnamese. The figure has no word to translate.
+alt:
+  a18-weya-simple: "Một lưới các điểm với trục a hướng sang phải và trục b hướng lên trên. Điểm x bình phương ∂ tại (2, 1) bắt đầu một đường đi: một mũi tên ghi móc với ∂ đi sang trái tới 2 x ∂ tại (1, 1), một mũi tên thứ hai như vậy đi sang trái tới 2 ∂ tại (0, 1), và một mũi tên ghi móc với x đi xuống gốc tọa độ, được ghi 2. Một mũi tên nét đứt màu xám đi từ điểm x tại (1, 0) tới gốc tọa độ, nơi nó cho số hạng 1, số hạng mà móc tiếp theo triệt tiêu."

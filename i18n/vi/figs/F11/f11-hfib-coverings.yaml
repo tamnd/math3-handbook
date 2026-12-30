@@ -1,0 +1,4 @@
+# The labels of figs/F11/f11-hfib-coverings.py in Vietnamese.
+'$\mathrm{base}$': '$\mathrm{base}$'
+alt:
+  f11-hfib-coverings: "Ba khung cạnh nhau, mỗi khung có ở phía dưới một hình elip dẹt là đường tròn, với điểm base ở bên phải. Phía trên base, một đường nét đứt gặp không gian toàn phần tại ba điểm: 0 ở trên cùng, rồi 1 và 2 ở bên dưới. Bên trái, với hoán vị đồng nhất: ba vòng rời nhau. Ở giữa, với (0 1): một đường cong đi hai vòng qua 0 và 1, và một vòng qua 2. Bên phải, với (0 1 2): một đường cong đi ba vòng qua 0, 1 và 2. Các mũi tên nhỏ chỉ chiều đi."

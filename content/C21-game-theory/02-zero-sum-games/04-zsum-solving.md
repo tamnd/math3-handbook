@@ -11,7 +11,7 @@ title: Solving matrix games
 :::
 
 ::: proof
-Part 1 is @def:zsum-lower-upper-value with @eq:zsum-pure-reply. The sets are given by finitely many linear inequalities and lie in a simplex, so they are polytopes, and they are nonempty by @thm:zsum-minimax. For part 2, $v = x^{\mathsf T} A y = \sum_i x_i (A y)_i$ is an average of numbers $(A y)_i \le v$ with the weights $x_i$, so $(A y)_i = v$ wherever $x_i > 0$. The other half is the same. For part 3, $w \le \min_j (x^{\mathsf T} A)_j \le v \le \max_i (A y)_i \le w$, so all four numbers are equal.
+Part 1 is @def:zsum-lower-upper-value with @eq:zsum-pure-reply. The sets are given by finitely many linear inequalities and lie in a simplex, so they are polytopes, and they are nonempty by @thm:zsum-minimax. For part 2, part 1 gives $v \le x^{\mathsf T} A y \le v$, so $v = \sum_i x_i (A y)_i$ is an average of numbers $(A y)_i \le v$ with the weights $x_i$, so $(A y)_i = v$ wherever $x_i > 0$. The other half is the same. For part 3, $w \le \min_j (x^{\mathsf T} A)_j \le v \le \max_i (A y)_i \le w$, so all four numbers are equal.
 :::
 
 Part 3 is the test that we use most: to check a guess, compute $x^{\mathsf T} A$ and $A y$. Part 2 says that against an optimal strategy of the other player, each pure strategy in the support of an optimal strategy gives exactly the value. This is the support condition of Chapter 1 for zero-sum games.

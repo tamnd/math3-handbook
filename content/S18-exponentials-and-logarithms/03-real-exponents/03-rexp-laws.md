@@ -6,7 +6,7 @@ We built $b^x$ for real $x$ so that the rule of order stays true. Do the laws of
 
 ## The rule of order for real exponents
 
-We need one fact about the number line: between two different real numbers there is always a rational number. For $x < y$, cut the decimals of $y$ after enough places. The cut number is a fraction, it is at most $y$, and it is larger than $x$ when the cut is late enough.
+We need one fact about the number line: between two different real numbers there is always a rational number. For $x < y$, round $y$ down to $n$ decimal places. For example, with $n = 1$ we get $1.4$ from $1.41$, and $-1.5$ from $-1.41$. The rounded number is a fraction, it is at most $y$, and it is larger than $x$ when $n$ is large enough.
 
 ::: proposition prop:rexp-order-real (The rule of order for real exponents)
 Let $b > 1$, and let $x < y$ be real numbers. Then $b^x < b^y$.

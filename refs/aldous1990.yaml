@@ -1,0 +1,12 @@
+key: aldous1990
+type: article
+authors: [David J. Aldous]
+title: The random walk construction of uniform spanning trees and uniform labelled trees
+journal: SIAM Journal on Discrete Mathematics
+volume: 3
+number: 4
+year: 1990
+pages: 450-465
+doi: 10.1137/0403039
+open: false
+note: The algorithm that keeps the edge of first entrance into each vertex of a random walk, and its use for uniform labelled trees.

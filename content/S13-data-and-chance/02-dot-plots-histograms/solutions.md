@@ -74,7 +74,7 @@ The columns have 2 dots above 1, 3 above 2, 4 above 3, 2 above 4, and 1 above ea
 :::
 
 ::: solution exr:dph-party
-There are three clusters: from 4 to 10, from 35 to 44, and from 63 to 67. They are likely the children, the parents, and the grandparents of the family. The gaps between them are the ages in which nobody at the party was born.
+There are three clusters: from 4 to 10, from 35 to 44, and from 63 to 67. They are likely the children, the parents, and the grandparents of the family. The gaps between them are the ages that nobody at the party has.
 :::
 
 ::: solution exr:dph-missing

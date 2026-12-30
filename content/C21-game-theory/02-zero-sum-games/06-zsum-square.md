@@ -48,7 +48,7 @@ So $v = \frac14$, as @fig:zsum-square shows. In pure strategies player 2 still g
 The game $(x - y)^2$ against a pure strategy $y$ of player 2. The accent curve is $G_\mu(y) = \frac14 + (y - \frac12)^2$, which the mixture of $0$ and $1$ gets. The ink curve is $\max_x (x - y)^2$, the best that player 1 can get against $y$. Both curves touch the dashed line $\frac14$ at $y = \frac12$, so $\frac14$ is the value.
 :::
 
-Without continuity the theorem can fail, even when the strategy sets are countable.
+Without compactness the theorem can fail, even when the strategy sets are countable.
 
 ::: proposition prop:zsum-wald (A game without a value) {lean="none: no Lean tie is planned"}
 Let both players choose a positive integer, and let $u(i, j) = 1$ if $i > j$, $0$ if $i = j$, and $-1$ if $i < j$. In the mixed game, where the strategies are probability vectors $p$ and $q$ on $\{ 1, 2, \dots \}$ and $U(p, q) = \sum_{i, j} p_i q_j u(i, j)$, the lower value is $-1$ and the upper value is $1$.

@@ -29,7 +29,7 @@ If $c \ne 0$, then $f$ and $g$ give all solutions. For a third solution $w$ the 
 $$ w \, W(f, g) = W(w, g) \, f + W(f, w) \, g $$
 holds for all functions, and each of the three Wronskians is a constant divided by $z$. So $w = \alpha f + \beta g$ with constants $\alpha$ and $\beta$.
 
-::: proposition prop:bsfn-wronskian (The Wronskian of $J_\nu$ and $J_{-\nu}$) {lean="none: Mathlib has the function as Complex.besselJ but no differential equation for it; the tie comes with the Lean file of the volume"}
+::: proposition prop:bsfn-wronskian (The Wronskian of $J_\nu$ and $J_{-\nu}$)
 For each $\nu \in \mathbb{C}$ and $z$ in the slit plane,
 $$ W(J_\nu, J_{-\nu})(z) = - \frac{2 \sin \nu\pi}{\pi z} . $$ {#eq:bsfn-wronskian}
 :::
@@ -42,17 +42,23 @@ $$ c = \frac{-\nu - \nu}{\Gamma(1 + \nu) \, \Gamma(1 - \nu)} = - \frac{2 \nu}{\G
 By the reflection formula (@thm:gz-reflection), $\Gamma(1 + \nu) \Gamma(1 - \nu) = \nu \, \Gamma(\nu) \Gamma(1 - \nu) = \frac{\nu\pi}{\sin \nu\pi}$. This gives $c = -\frac{2 \sin \nu\pi}{\pi}$.
 :::
 
+::: lean prop:bsfn-wronskian
+:::
+
 So $J_\nu$ and $J_{-\nu}$ give all solutions if $\nu$ is no integer. For an integer they are multiples of each other, and one solution is missing. A combination of the two with a factor $1/\sin \nu\pi$ repairs this.
 
 ## Bessel functions of the second kind
 
-::: definition def:bsfn-second (Bessel function of the second kind) {lean="none: Mathlib has no Bessel function of the second kind"}
+::: definition def:bsfn-second (Bessel function of the second kind)
 Let $z$ be in the slit plane. If $\nu$ is no integer, then
 $$ Y_\nu(z) = \frac{J_\nu(z) \cos \nu\pi - J_{-\nu}(z)}{\sin \nu\pi} . $$ {#eq:bsfn-second}
 For an integer $n$ we put $Y_n(z) = \lim_{\nu \to n} Y_\nu(z)$. The function $Y_\nu$ is the Bessel function of the second kind of order $\nu$.
 :::
 
-::: theorem thm:bsfn-second-solution (The second solution) {lean="none: Mathlib has no Bessel function of the second kind"}
+::: lean def:bsfn-second
+:::
+
+::: theorem thm:bsfn-second-solution (The second solution)
 
 1. The limit in @def:bsfn-second exists, and for each $z$ in the slit plane $\nu \mapsto Y_\nu(z)$ is entire.
 2. For each $\nu \in \mathbb{C}$ the function $Y_\nu$ is holomorphic on the slit plane and solves @eq:bsfn-equation, and
@@ -76,6 +82,9 @@ $$ \partial_\nu \, \frac{(z/2)^{\nu + 2m}}{\Gamma(\nu + m + 1)} \bigg|_{\nu = 0}
 We multiply by $(-1)^m/m!$ and sum:
 $$ Y_0(z) = \frac2\pi \bigg[ \Big( \operatorname{Log} \frac z2 + \gamma \Big) J_0(z) - \sum_{m=1}^{\infty} \frac{(-1)^m H_m}{(m!)^2} \Big( \frac z2 \Big)^{2m} \bigg] . $$ {#eq:bsfn-y0}
 For $z = x > 0$ this is @eq:frob-y0 term by term.
+:::
+
+::: lean thm:bsfn-second-solution
 :::
 
 @fig:bsfn-first shows the first functions of both kinds. For $x \to 0$ the $Y_n$ go to $-\infty$, and the drum cannot use them.

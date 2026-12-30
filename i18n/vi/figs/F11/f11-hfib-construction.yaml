@@ -1,0 +1,6 @@
+# The labels of figs/F11/f11-hfib-construction.py in Vietnamese.
+'$\mathrm{merid}(a)$': '$\mathrm{merid}(a)$'
+'$\mathrm{inl}(u)$': '$\mathrm{inl}(u)$'
+'$\mathrm{inr}(\mu(a, u))$': '$\mathrm{inr}(\mu(a, u))$'
+alt:
+  f11-hfib-construction: "Bên trái: hai điểm N và S được nối bởi bốn cung, là các kinh tuyến; một cung, merid(a), được tô màu. Phía trên N và phía trên S có hai đoạn thẳng đứng, mỗi đoạn là một bản sao của A. Một mũi tên có màu đi từ một điểm u trên đoạn bên trái tới điểm mu(a, u) trên đoạn bên phải. Bên phải: hai đoạn thẳng đứng, là inl của A và inr của A, với nhiều đoạn màu xám ở giữa; đoạn có màu đi từ inl(u) tới inr(mu(a, u))."

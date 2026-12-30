@@ -30,7 +30,7 @@ The bottom is $1 - \frac{1}{1 + i} = \frac{i}{1 + i}$, so the factors $1 + i$ ca
 @fig:gsm-present shows the five terms of the sum for 1000 a year at 6 %. The later the payment, the smaller its present value. Together they are worth $1000 \cdot \frac{1 - 1.06^{-5}}{0.06} \approx 4212.36$ now.
 
 ::: figure fig:gsm-present {fig=s20-gsm-present width=0.95}
-Five payments of 1000 at the ends of years 1 to 5 on a time line, at 6 % a year. Each arrow moves a payment back to year 0. The bars at year 0 are the present values 943.40, 890.00, 839.62, 792.09 and 747.26. They add up to 4212.36.
+Five payments of 1000 at the ends of years 1 to 5 on a time line, at 6 % a year. Each arrow moves a payment back to year 0. The bars at year 0 are the present values 943.40, 890.00, 839.62, 792.09 and 747.26. Without rounding, they add up to 4212.36.
 :::
 
 The value $V$ at the start and the value $A$ of @thm:gsm-annuity at the end belong together: $V(1 + i)^n = P \cdot \frac{(1 + i)^n - 1}{i} = A$. So $V$ is the present value of $A$, as it must be.
