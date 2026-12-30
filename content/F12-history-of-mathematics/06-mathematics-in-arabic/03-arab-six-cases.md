@@ -12,7 +12,7 @@ Rosen explains the two Arabic words in his notes. The verb behind *jebr*, in his
 Let an equation have on each side a sum of terms, and let some terms be subtracted. **Al-jabr and al-muqabala** are the two steps that put it in a standard form. *Al-jabr* (restoration) adds each subtracted term to both sides, so that no term is subtracted. *Al-muqabala* (opposition) takes away from both sides the same amount of a power that stands on both sides, so that each power stands on one side only.
 :::
 
-For example, start from $2x^2 + 5 - 3x = x^2 + 3 + x$. Al-jabr adds $3x$ to both sides, which gives $2x^2 + 5 = x^2 + 4x + 3$. Al-muqabala takes away $x^2$ and $3$ from both sides, which gives $x^2 + 2 = 4x$. The rules below take one square, so a last step divides both sides by the number of squares. Here that number is already 1.
+For example, start from $2x^2 + 5 - 3x = x^2 + 3 + x$. Al-jabr adds $3x$ to both sides, which gives $2x^2 + 5 = x^2 + 4x + 3$. Al-muqabala takes away $x^2$ and $3$ from both sides, which gives $x^2 + 2 = 4x$. The rules below take one square, so a last step divides both sides by the number of squares. The book says, "Whenever you meet with a multiple or sub-multiple of a square, reduce it to one entire square" [@rosen1831, p. 13]. Here the number of squares is already 1.
 
 ## The six kinds
 
