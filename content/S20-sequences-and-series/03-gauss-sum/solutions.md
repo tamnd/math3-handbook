@@ -82,7 +82,7 @@ $a_1 = S_1 = 3$, $a_2 = S_2 - S_1 = 4$ and $a_3 = S_3 - S_2 = 6$. The gaps 1 and
 :::
 
 ::: solution exr:gau-pass
-$S_n = \frac{n(4 + 3(n - 1))}{2} = \frac{n(3n + 1)}{2}$. From $3n^2 + n - 2000 = 0$ the positive root is $\frac{-1 + \sqrt{24\,001}}{6} \approx 25.6$. So $n = 26$: $S_{25} = 950$ and $S_{26} = 1027$.
+$S_n = \frac{n(4 + 3(n - 1))}{2} = \frac{n(3n + 1)}{2}$. From $3n^2 + n - 2000 = 0$ the positive root is $\frac{-1 + \sqrt{24\,001}}{6} \approx 25.65$. So $n = 26$: $S_{25} = 950$ and $S_{26} = 1027$.
 :::
 
 ::: solution exr:gau-saving

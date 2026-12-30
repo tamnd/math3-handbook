@@ -31,7 +31,7 @@ A triangle cut into four parts at each step. At each level one small triangle is
 Archimedes found the area between a parabola and a chord. In the Quadrature of the Parabola he fills the area with triangles (@fig:igs-parabola). We do the same for the parabola $y = x^2$.
 
 ::: figure fig:igs-parabola {fig=s20-igs-parabola width=0.9}
-The parabola $y = x^2$ and the chord from $x = -1$ to $x = 1$. (a) The first triangle has its top vertex at $x = 0$, the middle of the chord. (b) Two new triangles fill the two pieces that are left, each with its vertex at the middle of its chord. Their areas are $1$ and $\frac18 + \frac18 = \frac14$.
+The parabola $y = x^2$ and the chord from $x = -1$ to $x = 1$. (a) The first triangle has its third vertex on the parabola at $x = 0$, below the middle of the chord. (b) Two new triangles fill the two pieces that are left, each with its third vertex below the middle of its chord. Their areas are $1$ and $\frac18 + \frac18 = \frac14$.
 :::
 
 ::: theorem thm:igs-parabola (The segment of a parabola)

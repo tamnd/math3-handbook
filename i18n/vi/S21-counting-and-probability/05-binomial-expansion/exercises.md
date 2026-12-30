@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S21-counting-and-probability/05-binomial-expansion/exercises.md
-source_hash: "f548b943"
+source_hash: "4cbfd5f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,4 +90,4 @@ Chứng minh rằng $\left(2 + \sqrt{3}\right)^n + \left(2 - \sqrt{3}\right)^n$ 
 2. Chương này chứng minh định lý nhị thức hai lần, bằng cách đếm các xâu và bằng quy nạp. Chứng minh nào giúp bạn nhớ công thức tốt hơn? Hãy giải thích chứng minh bằng cách đếm cho một người bạn với các xâu độ dài 3.
 3. Một người bạn viết $(a + b)^2 = a^2 + b^2$ “vì số mũ đi vào trong ngoặc”. Bạn sẽ dùng ví dụ bằng số nào, và hình vẽ nào, để thuyết phục người bạn đó?
 
-Dự án: Ước lượng $1.05^n \approx 1 + 0.05n + \frac{n(n - 1)}{2} 0.05^2$ dùng ba số hạng đầu của định lý nhị thức. Hãy lập một bảng với $n = 1, 2, \dots, 20$, ước lượng và giá trị từ máy tính. Từ $n$ nào trở đi thì ước lượng sai lệch nhiều hơn 1%? Giải thích tại sao ước lượng luôn quá nhỏ.
+Dự án: Ước lượng $1.05^n \approx 1 + 0.05n + \frac{n(n - 1)}{2} 0.05^2$ dùng ba số hạng đầu của định lý nhị thức. Hãy lập một bảng với $n = 1, 2, \dots, 20$, ước lượng và giá trị từ máy tính. Từ $n$ nào trở đi thì ước lượng sai lệch nhiều hơn 1%? Giải thích tại sao ước lượng quá nhỏ với mọi $n \ge 3$.

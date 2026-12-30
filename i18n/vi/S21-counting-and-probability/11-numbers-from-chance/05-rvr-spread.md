@@ -1,7 +1,7 @@
 ---
 title: "Cách trung bình bao xa"
 source: content/S21-counting-and-probability/11-numbers-from-chance/05-rvr-spread.md
-source_hash: "0f8cc6e6"
+source_hash: "5e58ec4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các phân phối của số tiền thắng trong các trò chơi A, B và C. Đ
 
 ## Phương sai và độ lệch chuẩn
 
-Khoảng cách của một giá trị đến trung bình là $X - E(X)$. Trung bình của nó là $E(X) - E(X) = 0$, theo @prop:rvr-linear, vì các khoảng cách dương và âm triệt tiêu nhau. Vì vậy trước hết ta bình phương các khoảng cách.
+Hiệu của một giá trị và trung bình là $X - E(X)$. Trung bình của nó là $E(X) - E(X) = 0$, theo @prop:rvr-linear, vì các hiệu dương và âm triệt tiêu nhau. Vì vậy trước hết ta bình phương các hiệu.
 
 ::: definition def:rvr-variance (Phương sai và độ lệch chuẩn) {lean="none: the school form of ProbabilityTheory.variance for a random variable with finitely many values"}
 Cho $X$ là một biến ngẫu nhiên với giá trị kỳ vọng $E(X)$. **Phương sai** của $X$ là trung bình của bình phương khoảng cách đến $E(X)$:
@@ -25,7 +25,7 @@ $$ \operatorname{Var}(X) = E\Big(\big(X - E(X)\big)^2\Big). $$
 Phương sai ít nhất bằng 0, vì nó là trung bình của các bình phương. Nó bằng 0 chỉ khi $X$ bằng $E(X)$ với xác suất 1. Độ lệch chuẩn có cùng đơn vị với $X$: nếu $X$ là một độ dài tính bằng mét, thì $\operatorname{Var}(X)$ tính bằng mét vuông và $\sigma$ tính bằng mét. Nói đại khái, $\sigma$ là một khoảng cách điển hình của $X$ đến trung bình của nó.
 
 ::: example ex:rvr-three-games (Ba trò chơi)
-Ở trò chơi A, số tiền thắng luôn là 2, nên $\operatorname{Var}(A) = 0$ và $\sigma = 0$. Ở trò chơi B, khoảng cách đến 2 là $-2$ hoặc 2, và bình phương của nó luôn là 4, nên $\operatorname{Var}(B) = 4$ và $\sigma = 2$. Ở trò chơi C, bình phương khoảng cách là $(0 - 2)^2 = 4$ với xác suất $\frac{9}{10}$ và $(20 - 2)^2 = 324$ với xác suất $\frac{1}{10}$. Vậy
+Ở trò chơi A, số tiền thắng luôn là 2, nên $\operatorname{Var}(A) = 0$ và $\sigma = 0$. Ở trò chơi B, hiệu $B - 2$ là $-2$ hoặc 2, và bình phương của nó luôn là 4, nên $\operatorname{Var}(B) = 4$ và $\sigma = 2$. Ở trò chơi C, bình phương khoảng cách là $(0 - 2)^2 = 4$ với xác suất $\frac{9}{10}$ và $(20 - 2)^2 = 324$ với xác suất $\frac{1}{10}$. Vậy
 $$ \operatorname{Var}(C) = 4 \cdot \frac{9}{10} + 324 \cdot \frac{1}{10} = 3.6 + 32.4 = 36, $$
 và $\sigma = 6$.
 :::

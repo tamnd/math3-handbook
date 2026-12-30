@@ -41,7 +41,7 @@ $$ a_{n+1} - a_n = \left(a_1 + nd\right) - \left(a_1 + (n - 1)d\right) = d. $$
 
 Now suppose that all the differences are $d$. Write $a_n$ as the first term plus the steps up to $a_n$:
 $$ a_n = a_1 + (a_2 - a_1) + (a_3 - a_2) + \dots + (a_n - a_{n-1}). $$
-This is true, because on the right each term from $a_2$ to $a_{n-1}$ is added once and taken away once. Only $a_n$ is left. There are $n - 1$ brackets, and each one is $d$. So $a_n = a_1 + (n - 1)d$.
+This is true, because on the right each term from $a_1$ to $a_{n-1}$ is added once and taken away once. Only $a_n$ is left. There are $n - 1$ brackets, and each one is $d$. So $a_n = a_1 + (n - 1)d$.
 :::
 
 The formula $a_1 + (n - 1)d$ is $dn + (a_1 - d)$, a linear formula $pn + q$ with $p = d$. In the other direction, the differences of $pn + q$ are all $p$. So a sequence has constant differences exactly when its formula is linear, and the slope of the dots is the difference. Chapter 2 studies these sequences, the arithmetic sequences (@thm:ari-linear).
