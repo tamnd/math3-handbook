@@ -58,7 +58,7 @@ $$ \frac{1}{k!} \Big( \frac{-2\pi^2 i \sigma}{x} \Big)^k \int \xi^{2k} \, \hat h
 
 A general phase becomes quadratic in a new variable. The result is the **stationary phase expansion**.
 
-::: theorem thm:sdpt-stationary (Stationary phase) {lean="none: rests on lem:sdpt-quadratic"}
+::: theorem thm:sdpt-stationary (Stationary phase) {lean="none: Mathlib has no theorem on stationary phase; in Lean there is so far only lem:sdpt-quadratic, the case of a quadratic phase"}
 Let $\varphi \colon \mathbb{R} \to \mathbb{R}$ be smooth, and let $g \colon \mathbb{R} \to \mathbb{C}$ be smooth with compact support. Let $c$ be the only zero of $\varphi'$ in the support of $g$. Let $\varphi''(c) \ne 0$, and let $\sigma = \pm 1$ be the sign of $\varphi''(c)$. Then there are numbers $a_k$ such that as $x \to +\infty$
 $$ \int_{-\infty}^\infty g(t) \, e^{ix\varphi(t)} \, dt \sim e^{ix\varphi(c) + i\sigma\pi/4} \sqrt{\frac{2\pi}{x \, |\varphi''(c)|}} \; \sum_{k=0}^\infty a_k x^{-k} , \qquad a_0 = g(c) , \quad a_1 = iA . $$ {#eq:sdpt-stationary}
 Here $A$ is the number of @eq:sdpt-correction.

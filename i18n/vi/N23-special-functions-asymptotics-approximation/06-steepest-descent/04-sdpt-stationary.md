@@ -1,7 +1,7 @@
 ---
 title: "Pha dừng"
 source: content/N23-special-functions-asymptotics-approximation/06-steepest-descent/04-sdpt-stationary.md
-source_hash: "0912222f"
+source_hash: "fa0a08ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ $$ \frac{1}{k!} \Big( \frac{-2\pi^2 i \sigma}{x} \Big)^k \int \xi^{2k} \, \hat h
 
 Một pha tổng quát trở thành pha bậc hai theo một biến mới. Kết quả là **khai triển pha dừng**.
 
-::: theorem thm:sdpt-stationary (Pha dừng) {lean="none: dựa trên lem:sdpt-quadratic"}
+::: theorem thm:sdpt-stationary (Pha dừng) {lean="none: Mathlib không có định lý nào về pha dừng; trong Lean đến nay chỉ có lem:sdpt-quadratic, trường hợp pha bậc hai"}
 Cho $\varphi \colon \mathbb{R} \to \mathbb{R}$ trơn, và cho $g \colon \mathbb{R} \to \mathbb{C}$ trơn với giá compact. Giả sử $c$ là không điểm duy nhất của $\varphi'$ trong giá của $g$. Giả sử $\varphi''(c) \ne 0$, và gọi $\sigma = \pm 1$ là dấu của $\varphi''(c)$. Khi đó có các số $a_k$ sao cho khi $x \to +\infty$
 $$ \int_{-\infty}^\infty g(t) \, e^{ix\varphi(t)} \, dt \sim e^{ix\varphi(c) + i\sigma\pi/4} \sqrt{\frac{2\pi}{x \, |\varphi''(c)|}} \; \sum_{k=0}^\infty a_k x^{-k} , \qquad a_0 = g(c) , \quad a_1 = iA . $$ {#eq:sdpt-stationary}
 Ở đây $A$ là số trong @eq:sdpt-correction.
