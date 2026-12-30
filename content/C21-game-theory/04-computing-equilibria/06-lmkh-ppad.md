@@ -28,7 +28,7 @@ While the walk goes on, $x_t \to x_{t + 1}$ is an edge. Suppose that a node repe
 So END-OF-LINE is a total search problem: every instance has a solution, and a solution is easy to check, with one evaluation of $\operatorname{succ}$ and $\operatorname{pred}$. Search problems with these two properties form the class TFNP, which the volume D14 treats with its subclasses. The proof gives an algorithm, but its walk can take $2^n - 1$ steps. @fig:lmkh-end-of-line shows a small instance.
 
 ::: figure fig:lmkh-end-of-line {fig=c21-lmkh-end-of-line width=0.8}
-The graph of an instance of END-OF-LINE with $n = 4$. Each node has at most one edge in and one edge out. The walk from the source $0000$ ends at a sink. The other paths have a start and an end, and each start and each end is a solution. Cycles and single nodes contain no solution.
+The graph of an instance of END-OF-LINE with $n = 4$. Each node has at most one edge in and one edge out. The walk from the source $0000$ ends at a sink. The other paths have a start and an end, and each start and each end is a solution. A ring marks each solution. Cycles and single nodes contain no solution.
 :::
 
 ## The class PPAD
