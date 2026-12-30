@@ -1,0 +1,12 @@
+key: robinson1951
+type: article
+authors: [Julia Robinson]
+title: An iterative method of solving a game
+journal: Annals of Mathematics
+volume: 54
+number: 2
+year: 1951
+pages: 296-301
+doi: 10.2307/1969530
+open: false
+note: Known to us only from its catalog data; the Crossref record gives the first page 296, and the reference list of daskalakispan2014 gives the pages 296-301. That paper reports that this one proves the convergence of fictitious play in zero-sum games.

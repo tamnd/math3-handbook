@@ -77,7 +77,7 @@ Với luật môđula, số phần tử tăng lên. Năm 1900, R. Dedekind mô t
 
 Khi không có luật nào ngoài các luật của @prop:dml-laws, số phần tử không bị chặn: ba phần tử của một dàn có thể sinh ra một dàn con vô hạn. Năm 1941, P. M. Whitman chứng minh rằng dàn tự do trên ba phần tử sinh có một dàn con là dàn tự do trên vô số phần tử sinh [@czedligyenizsekunos2019]. Vậy nó vô hạn. Trong mỗi dàn, hai phần tử sinh cho nhiều nhất bốn phần tử, $x$, $y$, $x \wedge y$ và $x \vee y$ (@exr:dml-two-chains xét hai xích thay cho hai phần tử).
 
-Các dàn của chương này cũng xuất hiện trong đại số. Các quan hệ đồng dư của một cấu trúc đại số lập thành một dàn, và cuốn A14 về dàn và đại số phổ dụng nghiên cứu các dàn này. Có một câu hỏi cũ: mỗi dàn hữu hạn có phải là dàn đồng dư của một đại số hữu hạn không? Một bản thảo của OpenAI ngày 24 tháng 9 năm 2026 khẳng định rằng câu trả lời là không [@openai2026flrp]. Tính đến ngày 29 tháng 12 năm 2026, bản thảo này chưa được bình duyệt, và ta không tìm thấy bài báo nào đã được bình duyệt mà giải quyết câu hỏi này. Không có chứng minh nào của cuốn sách này dùng khẳng định đó hoặc phủ định của nó.
+Các dàn của chương này cũng xuất hiện trong đại số. Các quan hệ tương đẳng của một cấu trúc đại số lập thành một dàn, và cuốn A14 về dàn và đại số phổ dụng nghiên cứu các dàn này. Có một câu hỏi cũ: mỗi dàn hữu hạn có phải là dàn tương đẳng của một đại số hữu hạn không? Một bản thảo của OpenAI ngày 24 tháng 9 năm 2026 khẳng định rằng câu trả lời là không [@openai2026flrp]. Tính đến ngày 29 tháng 12 năm 2026, bản thảo này chưa được bình duyệt, và ta không tìm thấy bài báo nào đã được bình duyệt mà giải quyết câu hỏi này. Không có chứng minh nào của cuốn sách này dùng khẳng định đó hoặc phủ định của nó.
 
 ## Đi tiếp từ đây
 

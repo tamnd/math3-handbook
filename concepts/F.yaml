@@ -10736,3 +10736,27 @@
   home: F10/12-topos-mathlib/06-tmlb-functors
   prerequisites: [site, functor, covering-sieve]
   mathlib: CategoryTheory.Functor.IsCocontinuous
+- id: mechanical-method
+  term:
+    en: mechanical method
+    vi: phương pháp cơ học
+  home: F12/04-archimedes-and-apollonius/05-arch-method
+  prerequisites: [method-of-exhaustion, centre-of-mass]
+- id: neusis-construction
+  term:
+    en: neusis construction
+    vi: phép dựng neusis
+  home: F12/04-archimedes-and-apollonius/06-arch-spiral
+  prerequisites: [constructible-number]
+- id: symptom-of-conic
+  term:
+    en: symptom of a conic
+    vi: tính chất đặc trưng của đường cônic
+  home: F12/04-archimedes-and-apollonius/07-arch-apollonius
+  prerequisites: [conic-section, application-of-areas]
+- id: latus-rectum
+  term:
+    en: latus rectum
+    vi: latus rectum (cạnh thẳng)
+  home: F12/04-archimedes-and-apollonius/07-arch-apollonius
+  prerequisites: [symptom-of-conic, parabola]

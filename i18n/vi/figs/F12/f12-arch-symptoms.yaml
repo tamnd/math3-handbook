@@ -1,0 +1,11 @@
+# The labels of figs/F12/f12-arch-symptoms.py in Vietnamese.
+'$P$': '$P$'
+'$L$': '$L$'
+'$V$': '$V$'
+'$Q$': '$Q$'
+"$P'$": "$P'$"
+'parabola': 'parabol'
+'ellipse': 'đường elip'
+'hyperbola': 'đường hypebol'
+alt:
+  f12-arch-symptoms: "Ba đường cong đặt cạnh nhau, mỗi đường có đỉnh P ở bên trái và trục nằm ngang: một parabol, một đường elip và một nhánh của một đường hypebol. Tại mỗi P có một đoạn thẳng PL độ dài 1 dựng đứng. Một điểm Q trên đường cong có chân V trên trục, và hình chữ nhật trên PV và PL được tô màu."

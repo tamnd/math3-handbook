@@ -9117,3 +9117,133 @@
   home: C21/01-strategic-games/08-sgam-interpretations
   prerequisites: [never-best-response, iterated-strict-dominance]
   mathlib: none
+- id: zero-sum-game
+  term:
+    en: zero-sum game
+    vi: trò chơi tổng bằng không
+  forms:
+    en: [zero-sum games, two-person zero-sum game]
+    vi: [các trò chơi tổng bằng không]
+  home: C21/02-zero-sum-games/02-zsum-saddle
+  prerequisites: [strategic-game, matrix-game]
+  mathlib: none
+- id: game-saddle-point
+  term:
+    en: saddle point of a game
+    vi: điểm yên ngựa của trò chơi
+  forms:
+    en: [saddle points of a game, saddle point of the game]
+    vi: [các điểm yên ngựa của trò chơi]
+  home: C21/02-zero-sum-games/02-zsum-saddle
+  prerequisites: [zero-sum-game]
+  mathlib: IsSaddlePointOn
+- id: lower-value
+  term:
+    en: lower value
+    vi: giá trị dưới
+  forms:
+    en: [lower values, maxmin value]
+    vi: [các giá trị dưới]
+  home: C21/02-zero-sum-games/02-zsum-saddle
+  prerequisites: [zero-sum-game]
+  mathlib: none
+- id: upper-value
+  term:
+    en: upper value
+    vi: giá trị trên
+  forms:
+    en: [upper values, minmax value]
+    vi: [các giá trị trên]
+  home: C21/02-zero-sum-games/02-zsum-saddle
+  prerequisites: [zero-sum-game]
+  mathlib: none
+- id: value-of-a-game
+  term:
+    en: value of a game
+    vi: giá trị của trò chơi
+  forms:
+    en: [value of the game, values of games]
+    vi: [giá trị của một trò chơi]
+  home: C21/02-zero-sum-games/02-zsum-saddle
+  prerequisites: [lower-value, upper-value]
+  mathlib: none
+- id: optimal-strategy
+  term:
+    en: optimal strategy
+    vi: chiến lược tối ưu
+  forms:
+    en: [optimal strategies]
+    vi: [các chiến lược tối ưu]
+  home: C21/02-zero-sum-games/02-zsum-saddle
+  prerequisites: [value-of-a-game]
+  mathlib: none
+- id: equalizing-strategy
+  term:
+    en: equalizing strategy
+    vi: chiến lược san bằng
+  forms:
+    en: [equalizing strategies]
+    vi: [các chiến lược san bằng]
+  home: C21/02-zero-sum-games/04-zsum-solving
+  prerequisites: [matrix-game, optimal-strategy]
+  mathlib: none
+- id: colonel-blotto-game
+  term:
+    en: Colonel Blotto game
+    vi: trò chơi Đại tá Blotto
+  forms:
+    en: [Colonel Blotto games, Blotto game]
+    vi: [các trò chơi Đại tá Blotto]
+  home: C21/02-zero-sum-games/04-zsum-solving
+  prerequisites: [matrix-game]
+  mathlib: none
+- id: game-on-the-square
+  term:
+    en: game on the square
+    vi: trò chơi trên hình vuông
+  forms:
+    en: [games on the square, game on the unit square]
+    vi: [các trò chơi trên hình vuông]
+  home: C21/02-zero-sum-games/06-zsum-square
+  prerequisites: [zero-sum-game, probability-measure]
+  mathlib: none
+- id: stochastic-game
+  term:
+    en: stochastic game
+    vi: trò chơi ngẫu nhiên
+  forms:
+    en: [stochastic games, discounted stochastic game]
+    vi: [các trò chơi ngẫu nhiên]
+  home: C21/02-zero-sum-games/07-zsum-stochastic
+  prerequisites: [matrix-game, zero-sum-game]
+  mathlib: none
+- id: shapley-operator
+  term:
+    en: Shapley operator
+    vi: toán tử Shapley
+  forms:
+    en: [Shapley operators]
+    vi: [các toán tử Shapley]
+  home: C21/02-zero-sum-games/07-zsum-stochastic
+  prerequisites: [stochastic-game, contraction]
+  mathlib: none
+- id: stationary-strategy
+  term:
+    en: stationary strategy
+    vi: chiến lược dừng
+  forms:
+    en: [stationary strategies]
+    vi: [các chiến lược dừng]
+  home: C21/02-zero-sum-games/07-zsum-stochastic
+  prerequisites: [stochastic-game]
+  mathlib: none
+- id: fictitious-play
+  term:
+    en: fictitious play
+    vi: chơi giả tưởng
+  forms:
+    en: [Brown's fictitious play]
+    vi: [chơi giả tưởng của Brown]
+  home: C21/02-zero-sum-games/08-zsum-next
+  prerequisites: [matrix-game, best-response]
+  mathlib: none
