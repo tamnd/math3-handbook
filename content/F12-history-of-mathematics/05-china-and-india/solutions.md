@@ -109,7 +109,7 @@ All the numbers are positive, so we cross multiply. The first inequality is $(n^
 :::
 
 ::: solution exr:cnin-four
-If $x = 2x^{\prime}$ and $y = 2y^{\prime}$, divide by 4. Now let $x$ be odd. Then $Ny^2 = x^2 \mp 4$ is odd, so $N$ and $y$ are odd, and $x^2 \mp 3$ and $x^2 \mp 1$ are even. So $X$ and $Y$ are integers. Next, $(x + y\sqrt{N})^3 = x^3 + 3xNy^2 + (3x^2y + Ny^3)\sqrt{N}$. Put $Ny^2 = x^2 \mp 4$. Then $x^3 + 3xNy^2 = 4x(x^2 \mp 3)$, and $3x^2y + Ny^3 = 4y(x^2 \mp 1)$. So $X + Y\sqrt{N} = ((x + y\sqrt{N})/2)^3$. The same computation with $-\sqrt{N}$ gives $X - Y\sqrt{N} = ((x - y\sqrt{N})/2)^3$. Multiply the two equations to get $X^2 - NY^2 = (\pm 4/4)^3 = \pm 1$.
+If $x = 2x^{\prime}$ and $y = 2y^{\prime}$, divide by 4. If $x$ is even and $y$ is odd, then $Ny^2 = x^2 \mp 4$ is divisible by 4 and $y^2$ is odd, so $4 \mid N$ and $(x/2)^2 - (N/4)y^2 = \pm 1$. Now let $x$ be odd. Then $Ny^2 = x^2 \mp 4$ is odd, so $N$ and $y$ are odd, and $x^2 \mp 3$ and $x^2 \mp 1$ are even. So $X$ and $Y$ are integers. Next, $(x + y\sqrt{N})^3 = x^3 + 3xNy^2 + (3x^2y + Ny^3)\sqrt{N}$. Put $Ny^2 = x^2 \mp 4$. Then $x^3 + 3xNy^2 = 4x(x^2 \mp 3)$, and $3x^2y + Ny^3 = 4y(x^2 \mp 1)$. So $X + Y\sqrt{N} = ((x + y\sqrt{N})/2)^3$. The same computation with $-\sqrt{N}$ gives $X - Y\sqrt{N} = ((x - y\sqrt{N})/2)^3$. Multiply the two equations to get $X^2 - NY^2 = (\pm 4/4)^3 = \pm 1$.
 :::
 
 ::: solution exr:cnin-zu

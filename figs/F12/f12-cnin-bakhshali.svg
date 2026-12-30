@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.21pt" height="160.05pt" viewBox="0 0 291.21 160.05">
 <!-- figure f12-cnin-bakhshali from figs/F12/f12-cnin-bakhshali.py, function draw; fig:cnin-bakhshali -->
-<metadata id="m3-figure">{"name": "f12-cnin-bakhshali", "source": "figs/F12/f12-cnin-bakhshali.py", "function": "draw", "labels": ["fig:cnin-bakhshali"], "sha256": "6cee79c48efbeb349407b32111d6474c02bb5bd44b310ab7ecfdd466d67795bb", "alt": "Horizontal bars of calendar years on an axis from 100 to 1300 CE. From the top: the 8th to the 12th century, 701 to 1200, the earlier view; the 3rd or 4th century, 201 to 400, from the press release of 2017; folio 15, 773 to 986; folio 16, 901 to 1032; folio 23, 890 to 1014; folio 33, 885 to 995; folio 55, 774 to 991; and the four folios without folio 16, 889 to 979. The bar of the press release lies far to the left of all the radiocarbon ranges."}</metadata>
+<metadata id="m3-figure">{"name": "f12-cnin-bakhshali", "source": "figs/F12/f12-cnin-bakhshali.py", "function": "draw", "labels": ["fig:cnin-bakhshali"], "sha256": "a4aaabd7add66219092ce58cfb72cca42a93b0f5ff9a294eb7b8e1e84201403a", "alt": "Horizontal bars of calendar years on an axis from 100 to 1300 CE. From the top: the 8th to the 12th century, 701 to 1200, the earlier view; the 3rd or 4th century, 201 to 400, from the press release of 2017; folio 15, 773 to 986; folio 16, 901 to 1032; folio 23, 890 to 1014; folio 33, 885 to 995; folio 55, 774 to 991; and the four folios without folio 16, 889 to 979. The bar of the press release lies far to the left of all the radiocarbon ranges. Two dotted vertical lines mark 889 and 979."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

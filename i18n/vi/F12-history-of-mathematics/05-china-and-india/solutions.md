@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F12-history-of-mathematics/05-china-and-india/solutions.md
-source_hash: "e79d2f43"
+source_hash: "32b4d262"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,7 +113,7 @@ Mọi số ở đây đều dương, nên ta nhân chéo. Bất đẳng thức t
 :::
 
 ::: solution exr:cnin-four
-Nếu $x = 2x^{\prime}$ và $y = 2y^{\prime}$, chia cho 4. Bây giờ cho $x$ lẻ. Khi đó $Ny^2 = x^2 \mp 4$ là số lẻ, nên $N$ và $y$ lẻ, và $x^2 \mp 3$ và $x^2 \mp 1$ là số chẵn. Vậy $X$ và $Y$ là các số nguyên. Tiếp theo, $(x + y\sqrt{N})^3 = x^3 + 3xNy^2 + (3x^2y + Ny^3)\sqrt{N}$. Thay $Ny^2 = x^2 \mp 4$. Khi đó $x^3 + 3xNy^2 = 4x(x^2 \mp 3)$, và $3x^2y + Ny^3 = 4y(x^2 \mp 1)$. Vậy $X + Y\sqrt{N} = ((x + y\sqrt{N})/2)^3$. Cùng phép tính với $-\sqrt{N}$ cho $X - Y\sqrt{N} = ((x - y\sqrt{N})/2)^3$. Nhân hai đẳng thức để được $X^2 - NY^2 = (\pm 4/4)^3 = \pm 1$.
+Nếu $x = 2x^{\prime}$ và $y = 2y^{\prime}$, chia cho 4. Nếu $x$ chẵn và $y$ lẻ, thì $Ny^2 = x^2 \mp 4$ chia hết cho 4 và $y^2$ lẻ, nên $4 \mid N$ và $(x/2)^2 - (N/4)y^2 = \pm 1$. Bây giờ cho $x$ lẻ. Khi đó $Ny^2 = x^2 \mp 4$ là số lẻ, nên $N$ và $y$ lẻ, và $x^2 \mp 3$ và $x^2 \mp 1$ là số chẵn. Vậy $X$ và $Y$ là các số nguyên. Tiếp theo, $(x + y\sqrt{N})^3 = x^3 + 3xNy^2 + (3x^2y + Ny^3)\sqrt{N}$. Thay $Ny^2 = x^2 \mp 4$. Khi đó $x^3 + 3xNy^2 = 4x(x^2 \mp 3)$, và $3x^2y + Ny^3 = 4y(x^2 \mp 1)$. Vậy $X + Y\sqrt{N} = ((x + y\sqrt{N})/2)^3$. Cùng phép tính với $-\sqrt{N}$ cho $X - Y\sqrt{N} = ((x - y\sqrt{N})/2)^3$. Nhân hai đẳng thức để được $X^2 - NY^2 = (\pm 4/4)^3 = \pm 1$.
 :::
 
 ::: solution exr:cnin-zu

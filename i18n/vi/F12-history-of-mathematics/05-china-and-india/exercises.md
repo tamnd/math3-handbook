@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F12-history-of-mathematics/05-china-and-india/exercises.md
-source_hash: "5b8e3f65"
+source_hash: "3533e769"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Chứng tỏ rằng $(n^2 + 1)/(n(4n^2 + 5))$ nằm thực sự giữa $1/(4n + 
 :::
 
 ::: exercise exr:cnin-four {level=3}
-Cho $x^2 - Ny^2 = \pm 4$ với $x, y \ge 1$. Nếu $x$ và $y$ chẵn, chứng tỏ rằng $(x/2, y/2)$ là một bộ ba với số cộng $\pm 1$. Nếu $x$ lẻ, chứng tỏ rằng $X = x(x^2 \mp 3)/2$ và $Y = y(x^2 \mp 1)/2$ là các số nguyên với $X^2 - NY^2 = \pm 1$, với các dấu của số cộng. Gợi ý: so sánh $X + Y\sqrt{N}$ với $((x + y\sqrt{N})/2)^3$. Quy tắc của Brahmagupta cho số cộng 4 nằm ở p. 365 của [@colebrooke1817].
+Cho $x^2 - Ny^2 = \pm 4$ với $x, y \ge 1$. Nếu $x$ và $y$ chẵn, chứng tỏ rằng $(x/2, y/2)$ là một bộ ba với số cộng $\pm 1$. Nếu $x$ chẵn và $y$ lẻ, chứng tỏ rằng $4 \mid N$, nên trường hợp này cho một bộ ba với $N/4$ thay cho $N$. Nếu $x$ lẻ, chứng tỏ rằng $X = x(x^2 \mp 3)/2$ và $Y = y(x^2 \mp 1)/2$ là các số nguyên với $X^2 - NY^2 = \pm 1$, với các dấu của số cộng. Gợi ý: so sánh $X + Y\sqrt{N}$ với $((x + y\sqrt{N})/2)^3$. Quy tắc của Brahmagupta cho số cộng 4 nằm ở p. 365 của [@colebrooke1817].
 :::
 
 ::: exercise exr:cnin-zu {level=3}
