@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.54pt" height="199.98pt" viewBox="0 0 282.54 199.98">
 <!-- figure c13-qmcd-error-decay from figs/C13/c13-qmcd-error-decay.py, function draw; fig:qmcd-error-decay -->
-<metadata id="m3-figure">{"name": "c13-qmcd-error-decay", "source": "figs/C13/c13-qmcd-error-decay.py", "function": "draw", "labels": ["fig:qmcd-error-decay"], "sha256": "cf00c4f1cb6dfd189c4ff7c489bcf264ffd13f9a139f8e777ae3e10a6173e55e", "alt": "Một đồ thị log-log của sai số theo n, với n từ 16 đến 10 mũ 4. Một đường thẳng có hệ số góc âm một phần hai là sai số Monte Carlo. Các sai số Halton là các điểm được đánh dấu, giảm nhanh hơn và đi theo hình răng cưa. Các sai số chuẩn của dàn là các điểm được đánh dấu, giảm với tốc độ gần một chia n, ở dưới đường Monte Carlo. Hai đường gạch nối làm mốc có hệ số góc âm một phần hai và âm một."}</metadata>
+<metadata id="m3-figure">{"name": "c13-qmcd-error-decay", "source": "figs/C13/c13-qmcd-error-decay.py", "function": "draw", "labels": ["fig:qmcd-error-decay"], "sha256": "fd29efa137cd39ebfc2be5891862cc46851e2204c64945cd809e77bb30d4e6f5", "alt": "Một đồ thị log-log của sai số theo n, với n từ 16 đến 10 mũ 4. Một đường thẳng có hệ số góc âm một phần hai là sai số Monte Carlo. Các sai số Halton là các điểm được đánh dấu, giảm nhanh hơn và đi theo hình răng cưa. Các sai số chuẩn của dàn là các điểm được đánh dấu, giảm với tốc độ gần một chia n, ở dưới đường Monte Carlo. Hai đường nét đứt làm mốc có hệ số góc âm một phần hai và âm một."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -197,8 +197,8 @@
 <use xlink:href="#glyph-3-5" x="14.749" y="20.314"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-0" x="243.818" y="105.902"/>
-<use xlink:href="#glyph-4-1" x="250.494" y="105.902"/>
+<use xlink:href="#glyph-4-0" x="230.574" y="97.638"/>
+<use xlink:href="#glyph-4-1" x="237.25" y="97.638"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-4-2" x="89.098" y="54.565"/>
@@ -209,8 +209,8 @@
 <use xlink:href="#glyph-4-7" x="107.169" y="54.565"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-4-8" x="222.272" y="184.368"/>
-<use xlink:href="#glyph-4-9" x="226.299" y="184.368"/>
-<use xlink:href="#glyph-4-7" x="229.935" y="184.368"/>
+<use xlink:href="#glyph-4-8" x="181.916" y="179.076"/>
+<use xlink:href="#glyph-4-9" x="185.942" y="179.076"/>
+<use xlink:href="#glyph-4-7" x="189.579" y="179.076"/>
 </g>
 </svg>

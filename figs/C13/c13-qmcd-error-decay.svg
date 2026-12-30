@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.54pt" height="197.53pt" viewBox="0 0 282.54 197.53">
 <!-- figure c13-qmcd-error-decay from figs/C13/c13-qmcd-error-decay.py, function draw; fig:qmcd-error-decay -->
-<metadata id="m3-figure">{"name": "c13-qmcd-error-decay", "source": "figs/C13/c13-qmcd-error-decay.py", "function": "draw", "labels": ["fig:qmcd-error-decay"], "sha256": "cf00c4f1cb6dfd189c4ff7c489bcf264ffd13f9a139f8e777ae3e10a6173e55e", "alt": "A log-log plot of the error against n, for n from 16 to 10 to the 4. A straight line of slope minus one half is the Monte Carlo error. The Halton errors are marked points that fall faster and zigzag, and the lattice standard errors are marked points that fall at a rate close to one over n, below the Monte Carlo line. Two dashed guide lines have slopes minus one half and minus one."}</metadata>
+<metadata id="m3-figure">{"name": "c13-qmcd-error-decay", "source": "figs/C13/c13-qmcd-error-decay.py", "function": "draw", "labels": ["fig:qmcd-error-decay"], "sha256": "fd29efa137cd39ebfc2be5891862cc46851e2204c64945cd809e77bb30d4e6f5", "alt": "A log-log plot of the error against n, for n from 16 to 10 to the 4. A straight line of slope minus one half is the Monte Carlo error. The Halton errors are marked points that fall faster and zigzag, and the lattice standard errors are marked points that fall at a rate close to one over n, below the Monte Carlo line. Two dashed guide lines have slopes minus one half and minus one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -197,8 +197,8 @@
 <use xlink:href="#glyph-3-5" x="14.844" y="17.702"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-0" x="243.741" y="103.226"/>
-<use xlink:href="#glyph-4-1" x="250.412" y="103.226"/>
+<use xlink:href="#glyph-4-0" x="230.507" y="94.968"/>
+<use xlink:href="#glyph-4-1" x="237.178" y="94.968"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-4-2" x="89.137" y="51.927"/>
@@ -209,12 +209,12 @@
 <use xlink:href="#glyph-4-7" x="107.195" y="51.927"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-4-4" x="218.26" y="181.633"/>
-<use xlink:href="#glyph-4-3" x="220.359" y="181.633"/>
-<use xlink:href="#glyph-4-5" x="223.993" y="181.633"/>
-<use xlink:href="#glyph-4-5" x="226.505" y="181.633"/>
-<use xlink:href="#glyph-4-8" x="229.018" y="181.633"/>
-<use xlink:href="#glyph-4-9" x="231.173" y="181.633"/>
-<use xlink:href="#glyph-4-10" x="234.576" y="181.633"/>
+<use xlink:href="#glyph-4-4" x="177.934" y="176.345"/>
+<use xlink:href="#glyph-4-3" x="180.033" y="176.345"/>
+<use xlink:href="#glyph-4-5" x="183.666" y="176.345"/>
+<use xlink:href="#glyph-4-5" x="186.179" y="176.345"/>
+<use xlink:href="#glyph-4-8" x="188.691" y="176.345"/>
+<use xlink:href="#glyph-4-9" x="190.846" y="176.345"/>
+<use xlink:href="#glyph-4-10" x="194.249" y="176.345"/>
 </g>
 </svg>

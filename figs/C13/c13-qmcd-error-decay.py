@@ -133,7 +133,7 @@ def draw(c):
            yticklabels=[f"10^{{{j}}}" for j in range(-4, 1)], origin=(1, -4), over=0.15)
     xs = np.array([L10(16), 4.0])
     c.curve(np.c_[xs, L10(SIGMA) - xs / 2], color="series1")
-    c.label((4.0, L10(SIGMA) - 2), r"\text{MC}", pos="above left", color="series1", size="footnotesize")
+    c.label((3.6, L10(SIGMA) - 1.8), r"\text{MC}", pos="above right", color="series1", size="footnotesize")
     hp = [(L10(n), L10(e)) for n, e in HAL]
     c.polyline(hp, color="series2", width=style.CTRL)
     for p in hp:
@@ -143,7 +143,7 @@ def draw(c):
     c.polyline(lp, color="series3", width=style.CTRL)
     for p in lp:
         c.point(p, color="series3", r=1.4)
-    c.label(lp[-1], r"\text{lattice}", pos="below", color="series3", size="footnotesize")
+    c.label((3.1, -3.62), r"\text{lattice}", pos="below", color="series3", size="footnotesize")
     y0 = lp[0][1] + 0.5
     xs = np.array([L10(16), 3.8])
     c.curve(np.c_[xs, y0 + 0.5 * (xs[0] - xs)], color="muted", dash="dashed", width=style.CTRL)
