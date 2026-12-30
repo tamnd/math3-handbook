@@ -6241,6 +6241,8 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the zeta polynomial: the number of multichains $x_1 \le \dots \le x_{m-1}$ in $P$'
         concept: zeta-polynomial
+      - scope: G27/03-stone-cech-compactification
+        meaning: 'the zero set of a continuous real function f, as Z(f)'
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -8801,6 +8803,8 @@ symbols:
         meaning: the Killing field on G/K of an element X of the Lie algebra of G
       - scope: F14/06-rigid-categories
         meaning: 'the left dual of an object X of a monoidal category'
+      - scope: G27/03-stone-cech-compactification
+        meaning: 'the remainder \beta X \setminus X of the Stone-Cech compactification of a space X'
   # P2 Statistics, Chapter 10
   - latex: 'S_{xx}'
     meaning: the sum of the squared deviations of the x values from their mean
@@ -11959,6 +11963,8 @@ symbols:
         concept: universal-central-extension
       - scope: N15/10-stein-manifolds
         meaning: 'the holomorphically convex hull of a compact set K in a complex manifold X, as \hat K_X'
+      - scope: G27/03-stone-cech-compactification
+        meaning: 'the set of the z-ultrafilters that contain a zero set Z, as \hat Z, and the set of the ultrafilters on N that contain A, as \hat A'
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -13035,6 +13041,9 @@ symbols:
     meaning: the reverse of a path f, the path s -> f(1 - s)
     concept: path-homotopy
     volume: G5
+    local:
+      - scope: G27/03-stone-cech-compactification
+        meaning: 'the extension to \beta X of a bounded continuous function f on X'
   - latex: '\pi_1(.)'
     meaning: the fundamental group pi_1(X, x_0) of a space X at a point x_0
     concept: fundamental-group
@@ -17461,6 +17470,9 @@ symbols:
     meaning: the base change of a scheme X to the spectrum of a ring A
     concept: base-change-of-scheme
     volume: G13
+    local:
+      - scope: G27/03-stone-cech-compactification
+        meaning: 'the set of the pairs (F, \mathcal{A}) with A \cap F in \mathcal{A}, for a subset A of N'
   - latex: 'X_{\mathrm{red}}'
     meaning: the reduced closed subscheme of X with all points of X
     concept: reduced-induced-structure
@@ -20410,6 +20422,9 @@ symbols:
     meaning: 'the Drinfeld center of a monoidal category, as \mathcal{Z}(\mathcal{C})'
     concept: drinfeld-center
     volume: F14
+    local:
+      - scope: G27/03-stone-cech-compactification
+        meaning: 'the family of the zero sets of a space X, as \mathcal{Z}(X)'
   - latex: '\beta_{m, n}'
     meaning: 'the braid in which m strands on the left cross over n strands on the right, a component of the braiding of the braid category'
     concept: braid-category
@@ -23422,4 +23437,33 @@ symbols:
   - latex: 'J_w'
     meaning: 'the time interval of a word w of the Hilbert curve, the closed interval of length 4^{-n} that H maps onto the cell Q_w'
     concept: hilbert-curve
+    volume: G27
+  # G27 Dimension and Continua, Chapter 3
+  - latex: '\beta_z X'
+    meaning: 'the space of the z-ultrafilters on a Tychonoff space X, with the sets \hat Z as a base of the closed sets'
+    concept: z-ultrafilter
+    volume: G27
+  - latex: 'p_x'
+    meaning: 'the z-ultrafilter of the zero sets that contain the point x'
+    concept: z-ultrafilter
+    volume: G27
+  - latex: '\mathbb{N}^*'
+    meaning: 'the remainder \beta N \setminus N, the space of the free ultrafilters on N'
+    concept: stone-cech-remainder
+    volume: G27
+  - latex: 'H^*'
+    meaning: 'the remainder \beta H \setminus H of the half-line H = [0, \infty)'
+    concept: stone-cech-remainder
+    volume: G27
+  - latex: '\mathbb{R}^*'
+    meaning: 'the remainder \beta R \setminus R of the real line'
+    concept: stone-cech-remainder
+    volume: G27
+  - latex: 'wX'
+    meaning: 'the Wallman compactification of a T_1 space X, the space of its closed ultrafilters'
+    concept: wallman-compactification
+    volume: G27
+  - latex: 'F^w'
+    meaning: 'the set of the closed ultrafilters that contain a closed set F'
+    concept: wallman-compactification
     volume: G27
