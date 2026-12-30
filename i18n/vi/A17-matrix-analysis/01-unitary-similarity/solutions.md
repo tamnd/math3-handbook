@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:usim-specht
 1. Cả hai đều có các trị riêng $1$ và $3$, nhưng $\operatorname{tr} A^*A$ bằng $1 + 4 + 9 = 14$ với ma trận thứ nhất và bằng $10$ với ma trận thứ hai.
 2. Với một ma trận lũy linh $A \in M_2$, $\operatorname{tr} A = \operatorname{tr} A^2 = 0$. Vậy theo @prop:usim-two-by-two, số $\operatorname{tr} A^*A = \lVert A \rVert_F^2$ quyết định lớp. $A$ đồng dạng unita với $\begin{pmatrix} 0 & c \\ 0 & 0 \end{pmatrix}$ với $c = \lVert A \rVert_F$.
-3. $A^*A^2A^* = A^*AAA^*$ đến từ từ $ts^2t = tsst$, có độ dài $4$.
+3. $A^*A^2A^* = A^*AAA^*$ ứng với từ $ts^2t = tsst$, có độ dài $4$.
 :::
 
 ::: answer chk:usim-numerical-range
@@ -116,7 +116,7 @@ $$ (H_0v)_j = \tfrac12 \bigl( \sin((j - 1)\varphi) + \sin((j + 1)\varphi) \bigr)
 ::: solution exr:usim-zero-diagonal-steps
 1. Các ma trận unita tạo thành một tập đóng và bị chặn trong $M_n$, vì $U^*U = I$ là một điều kiện đóng và mỗi cột là một vectơ đơn vị. Hàm $f$ liên tục, nên nó có giá trị nhỏ nhất.
 2. Đặt $m = \tfrac12(\alpha + \delta)$. Theo @prop:usim-ellipse, $W(C)$ lồi, và nó chứa $\alpha = \langle e_1, Ce_1 \rangle$ và $\delta$, nên nó chứa $m$. Lấy một vectơ đơn vị $v_1$ với $\langle v_1, Cv_1 \rangle = m$ và một vectơ đơn vị $v_2 \perp v_1$, và gọi $V$ là ma trận có các cột $v_1, v_2$. Phần tử $(1,1)$ của $V^*CV$ là $m$, và vết cho phần tử $(2,2)$ bằng $m$. Khi đó $|\alpha|^2 + |\delta|^2 - 2|m|^2 = \tfrac12 |\alpha - \delta|^2 > 0$.
-3. Giả sử $U_0$ cho giá trị nhỏ nhất, và đặt $B = U_0^*AU_0$. Nếu $b_{ii} \ne b_{jj}$, áp dụng phần 2 cho khối $2 \times 2$ của $B$ ở các hàng và các cột $i, j$. Gọi $W$ là ma trận tác động như $V$ lên $e_i, e_j$ và giữ nguyên các $e_k$ khác. Khi đó $W^*BW$ có cùng các phần tử trên đường chéo như $B$ ở ngoài $i, j$, và có tổng $|b_{ii}|^2 + |b_{jj}|^2$ nhỏ hơn. Vậy $f(U_0W) < f(U_0)$, điều này sai. Do đó mọi $b_{ii}$ bằng nhau. Tổng của chúng là $\operatorname{tr} A = 0$, nên chúng bằng $0$.
+3. Giả sử $U_0$ cho giá trị nhỏ nhất, và đặt $B = U_0^*AU_0$. Nếu $b_{ii} \ne b_{jj}$, áp dụng phần 2 cho khối $2 \times 2$ của $B$ ở các hàng và các cột $i, j$. Gọi $W$ là ma trận tác động như $V$ lên $e_i, e_j$ và giữ nguyên các $e_k$ khác. Khi đó $W^*BW$ có cùng các phần tử trên đường chéo như $B$ ở ngoài $i, j$, và có tổng $|b_{ii}|^2 + |b_{jj}|^2$ nhỏ hơn. Vậy $f(U_0W) < f(U_0)$, điều này mâu thuẫn với tính nhỏ nhất của $f(U_0)$. Do đó mọi $b_{ii}$ bằng nhau. Tổng của chúng là $\operatorname{tr} A = 0$, nên chúng bằng $0$.
 :::
 
 ::: solution exr:usim-jacobson

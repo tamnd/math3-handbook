@@ -1,7 +1,7 @@
 ---
 title: "Các phần tử do một tập xác định"
 source: content/F8-model-theory/01-structures-theories/08-mstr-closure.md
-source_hash: "5a61e2a7"
+source_hash: "5b3fc765"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\mathfrak{M}$ là một $\mathcal{L}$-cấu trúc và $A \subseteq M$.
 
 1. Một phần tử $b \in M$ *định nghĩa được trên* $A$ nếu tập $\{b\}$ định nghĩa được trên $A$. Tập $\operatorname{dcl}(A)$ gồm các phần tử này là **bao đóng định nghĩa được** của $A$.
 2. Một phần tử $b \in M$ *đại số trên* $A$ nếu nó nằm trong một tập hữu hạn định nghĩa được trên $A$. Tập $\operatorname{acl}(A)$ gồm các phần tử này là bao đóng đại số của $A$ trong $\mathfrak{M}$. Tên đầy đủ của khái niệm này là **bao đóng đại số trong một cấu trúc**, vì các trường có một loại bao đóng đại số khác.
+:::
+
+::: lean def:mstr-closure
 :::
 
 Vậy $b \in \operatorname{acl}(A)$ khi và chỉ khi có một công thức $\varphi(x, a)$ trên $A$ và một số $k$ sao cho $\varphi(x, a)$ có đúng $k$ nghiệm trong $\mathfrak{M}$ và $b$ là một trong các nghiệm đó. Với $k = 1$ ta được $\operatorname{dcl}(A)$. Khi cần nêu tên cấu trúc, ta viết $\operatorname{dcl}^{\mathfrak{M}}$ và $\operatorname{acl}^{\mathfrak{M}}$.
@@ -57,6 +60,9 @@ Cho $A, B \subseteq M$, và cho $\operatorname{cl}$ là một trong hai bao đó
 5. Có nhiều nhất $\lvert A \rvert + \lvert \mathcal{L} \rvert$ công thức trên $A$. Trong các tập mà chúng định nghĩa, ta lấy những tập hữu hạn. Hợp của tất cả các tập hữu hạn này có nhiều nhất $(\lvert A \rvert + \lvert \mathcal{L} \rvert) \cdot \aleph_0 = \lvert A \rvert + \lvert \mathcal{L} \rvert$ phần tử.
 :::
 
+::: lean prop:mstr-closure-rules
+:::
+
 Trong chứng minh của quy tắc 4, phần $\delta(y)$ là cần thiết. Với một bộ $y$ khác thay cho $c$, công thức $\varphi(x, y)$ có thể có vô hạn nghiệm.
 
 Quy tắc 3 được gọi là *tính hữu hạn* của bao đóng: mỗi phần tử của bao đóng chỉ cần hữu hạn tham số. Nhờ quy tắc này ta có thể tính các bao đóng bằng các tự đẳng cấu: nếu một tự đẳng cấu của $\mathfrak{M}$ giữ cố định mỗi phần tử của $A$, thì nó ánh xạ mỗi tập định nghĩa được trên $A$ lên chính tập đó (@thm:dfn-automorphism). Khi $A$ vô hạn, có thể có quá ít tự đẳng cấu như vậy, và khi đó trước hết ta chuyển sang một phần hữu hạn của $A$.
@@ -85,6 +91,9 @@ Nói riêng, mỗi cấu trúc con sơ cấp của $\mathfrak{N}$ chứa $A$ th�
 
 ::: proof
 Cho $\varphi(x, a)$ là một công thức trên $A$, và cho $k \in \mathbb{N}$. “Công thức $\varphi(x, a)$ có đúng $k$ nghiệm” là một câu với tham số trong $M$, nên câu này đúng trong $\mathfrak{M}$ khi và chỉ khi nó đúng trong $\mathfrak{N}$. Giả sử câu này đúng. Mỗi nghiệm trong $\mathfrak{M}$ là một nghiệm trong $\mathfrak{N}$, vì $\mathfrak{M} \preccurlyeq \mathfrak{N}$. Cả hai tập nghiệm đều có $k$ phần tử, nên chúng bằng nhau. Do đó các tập hữu hạn định nghĩa được trên $A$ là như nhau trong $\mathfrak{M}$ và trong $\mathfrak{N}$. Hợp của tất cả các tập này là bao đóng đại số, và hợp của những tập có một phần tử là bao đóng định nghĩa được.
+:::
+
+::: lean prop:mstr-closure-extension
 :::
 
 Vậy các số thực đại số nằm trong mỗi cấu trúc con sơ cấp của trường số thực, đúng như @ex:mstr-countable-reals: chúng nằm trong $\operatorname{dcl}(\emptyset)$.

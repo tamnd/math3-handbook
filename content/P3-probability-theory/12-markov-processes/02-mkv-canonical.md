@@ -10,10 +10,16 @@ For $n = 1$ the right side is $\mathbb{E}[\mathbf{1}_{B_0}(X_0) P(X_0, B_1)]$, a
 Let $\Omega = E^{\mathbb{N}}$ with the product σ-algebra, let $X_n(\omega) = \omega_n$ be the coordinates, and let $\mathcal{F}_n = \sigma(X_0, \ldots, X_n)$. The **canonical chain** with the kernel $P$ and the initial law $\mu$ is the sequence $(X_n)$ under a probability $\mathbb{P}_\mu$ on $\Omega$ that satisfies @eq:mkv-fdd for all $n$ and $B_0, \ldots, B_n \in \mathcal{E}$. We write $\mathbb{P}_x$ for $\mathbb{P}_{\delta_x}$, and $\mathbb{E}_\mu$ and $\mathbb{E}_x$ for the means.
 :::
 
+::: lean def:mkv-canonical
+:::
+
 The sets $\{X_0 \in B_0, \ldots, X_n \in B_n\}$ form a π-system that generates the product σ-algebra. So there is at most one such $\mathbb{P}_\mu$ (@thm:pspace-law-unique), and each chain with the kernel $P$ and the initial law $\mu$ has the law $\mathbb{P}_\mu$ on $E^{\mathbb{N}}$. The existence is the next theorem.
 
 ::: theorem thm:mkv-ionescu-tulcea (Ionescu-Tulcea theorem)
 Let $(E, \mathcal{E})$ be a measurable space, $\mu$ a law on $E$, and $P$ a Markov kernel on $E$. Then there is exactly one probability $\mathbb{P}_\mu$ on $E^{\mathbb{N}}$ that satisfies @eq:mkv-fdd. The same holds when the kernel of step $n$ depends on the whole past, as a probability kernel $P_n$ from $E^{n+1}$ to $E$.
+:::
+
+::: lean thm:mkv-ionescu-tulcea
 :::
 
 This is the **Ionescu-Tulcea theorem**. We prove it only for a countable set $S$. Number the states, so that $S \subseteq \mathbb{N} \subseteq \mathbb{R}$. Let $\nu_{n+1}$ be the law on $\mathbb{R}^{n+1}$ that gives the point $(x_0, \ldots, x_n)$ of $S^{n+1}$ the mass $\mu(x_0) P(x_0, x_1) \cdots P(x_{n-1}, x_n)$. Since each row of $P$ sums to $1$, $\nu_{n+2}(B \times \mathbb{R}) = \nu_{n+1}(B)$. Kolmogorov's extension theorem (@thm:indep-kolmogorov-extension) gives a probability on $\mathbb{R}^{\mathbb{N}}$ with these laws, and it lives on $S^{\mathbb{N}}$. For a general $E$ there is no topology, so the compact sets of Kolmogorov's proof are not available. Ionescu Tulcea's proof uses the kernels in their place, and it needs no condition on $E$ [@ionescutulcea1949].

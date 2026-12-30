@@ -8678,6 +8678,72 @@
   home: C17/12-path-following/08-pfol-limits
   prerequisites: [central-path, linear-program]
   mathlib: none
+# C23 Mathematical Biology, Chapter 1 Growth of a single population
+- id: per-capita-growth-rate
+  term:
+    en: per capita growth rate
+    vi: tốc độ tăng trưởng bình quân đầu cá thể
+  forms:
+    en: [per capita growth rates]
+    vi: [các tốc độ tăng trưởng bình quân đầu cá thể]
+  home: C23/01-single-population/02-popu-growth-laws
+  prerequisites: [autonomous-equation]
+  mathlib: none
+- id: carrying-capacity
+  term:
+    en: carrying capacity
+    vi: sức chứa của môi trường
+  forms:
+    en: [carrying capacities]
+    vi: [sức chứa]
+  home: C23/01-single-population/02-popu-growth-laws
+  prerequisites: [per-capita-growth-rate, phase-line]
+  mathlib: none
+- id: allee-effect
+  term:
+    en: Allee effect
+    vi: hiệu ứng Allee
+  forms:
+    en: [Allee effects]
+    vi: [các hiệu ứng Allee]
+  home: C23/01-single-population/02-popu-growth-laws
+  prerequisites: [per-capita-growth-rate, carrying-capacity]
+  mathlib: none
+- id: maximum-sustainable-yield
+  term:
+    en: maximum sustainable yield
+    vi: sản lượng bền vững tối đa
+  home: C23/01-single-population/03-popu-harvest
+  prerequisites: [logistic-equation, carrying-capacity]
+  mathlib: none
+- id: beverton-holt-map
+  term:
+    en: Beverton-Holt map
+    vi: ánh xạ Beverton-Holt
+  home: C23/01-single-population/06-popu-generations
+  prerequisites: [attracting-fixed-point, carrying-capacity]
+  mathlib: none
+- id: ricker-map
+  term:
+    en: Ricker map
+    vi: ánh xạ Ricker
+  home: C23/01-single-population/06-popu-generations
+  prerequisites: [attracting-fixed-point, flip-bifurcation, lyapunov-function]
+  mathlib: none
+- id: hutchinson-delay-equation
+  term:
+    en: Hutchinson's delay equation
+    vi: phương trình có trễ Hutchinson
+  home: C23/01-single-population/07-popu-delay
+  prerequisites: [logistic-equation, carrying-capacity]
+  mathlib: none
+- id: demographic-stochasticity
+  term:
+    en: demographic stochasticity
+    vi: tính ngẫu nhiên nhân khẩu học
+  home: C23/01-single-population/08-popu-birth-death
+  prerequisites: [continuous-time-markov-chain, kolmogorov-backward-equation]
+  mathlib: none
 - id: work-normalized-variance
   term:
     en: work-normalized variance
@@ -8718,6 +8784,184 @@
   home: C13/01-monte-carlo-integration/07-mcin-sequential
   prerequisites: [stopping-time, confidence-interval]
   mathlib: none
+- id: importance-weight
+  term:
+    en: importance weight
+    vi: trọng số quan trọng
+  forms:
+    en: [importance weights]
+    vi: [các trọng số quan trọng]
+  home: C13/04-importance-sampling/02-imps-estimator
+  prerequisites: [density, radon-nikodym-derivative]
+  mathlib: none
+- id: importance-sampling-estimator
+  term:
+    en: importance sampling estimator
+    vi: ước lượng lấy mẫu quan trọng
+  forms:
+    en: [importance sampling estimators, importance sampling]
+    vi: [các ước lượng lấy mẫu quan trọng, lấy mẫu quan trọng]
+  home: C13/04-importance-sampling/02-imps-estimator
+  prerequisites: [importance-weight, monte-carlo-estimator]
+  mathlib: none
+- id: optimal-importance-density
+  term:
+    en: optimal importance density
+    vi: mật độ quan trọng tối ưu
+  forms:
+    en: [optimal importance densities, zero-variance density]
+    vi: [các mật độ quan trọng tối ưu]
+  home: C13/04-importance-sampling/02-imps-estimator
+  prerequisites: [importance-sampling-estimator, variance]
+  mathlib: none
+- id: self-normalized-importance-sampling
+  term:
+    en: self-normalized importance sampling
+    vi: lấy mẫu quan trọng tự chuẩn hóa
+  forms:
+    en: [self-normalized estimator, self-normalized estimators]
+    vi: [ước lượng tự chuẩn hóa]
+  home: C13/04-importance-sampling/03-imps-self-normalized
+  prerequisites: [importance-sampling-estimator, monte-carlo-estimator]
+  mathlib: none
+- id: effective-sample-size
+  term:
+    en: effective sample size
+    vi: cỡ mẫu hiệu dụng
+  forms:
+    en: [effective sample sizes, ESS]
+    vi: [các cỡ mẫu hiệu dụng]
+  home: C13/04-importance-sampling/05-imps-ess
+  prerequisites: [self-normalized-importance-sampling, importance-weight]
+  mathlib: none
+- id: bounded-relative-error
+  term:
+    en: bounded relative error
+    vi: sai số tương đối bị chặn
+  forms:
+    en: [bounded relative errors]
+    vi: [các sai số tương đối bị chặn]
+  home: C13/04-importance-sampling/06-imps-tilting
+  prerequisites: [importance-sampling-estimator, variance]
+  mathlib: none
+- id: logarithmic-efficiency
+  term:
+    en: logarithmic efficiency
+    vi: hiệu quả lôgarit
+  forms:
+    en: [logarithmically efficient]
+    vi: [hiệu quả lôgarit]
+  home: C13/04-importance-sampling/06-imps-tilting
+  prerequisites: [bounded-relative-error, exponential-tilting, cramer-theorem]
+  mathlib: none
+- id: siegmund-estimator
+  term:
+    en: Siegmund's estimator
+    vi: ước lượng Siegmund
+  forms:
+    en: [Siegmund estimator, Siegmund's algorithm]
+    vi: [thuật toán Siegmund]
+  home: C13/04-importance-sampling/07-imps-siegmund
+  prerequisites: [exponential-tilting, stopping-time, cumulant-generating-function]
+  mathlib: none
+- id: defensive-mixture
+  term:
+    en: defensive mixture
+    vi: hỗn hợp phòng vệ
+  forms:
+    en: [defensive mixtures, defensive importance sampling]
+    vi: [các hỗn hợp phòng vệ]
+  home: C13/04-importance-sampling/08-imps-mixtures
+  prerequisites: [importance-sampling-estimator, convex-combination]
+  mathlib: none
+- id: multiple-importance-sampling
+  term:
+    en: multiple importance sampling
+    vi: lấy mẫu quan trọng nhiều đề xuất
+  forms:
+    en: [balance heuristic]
+    vi: [quy tắc kinh nghiệm cân bằng]
+  home: C13/04-importance-sampling/08-imps-mixtures
+  prerequisites: [importance-sampling-estimator, defensive-mixture]
+- id: antithetic-variates
+  term:
+    en: antithetic variates
+    vi: biến đối nghịch
+  forms:
+    en: [antithetic variate, antithetic pair, antithetic pairs]
+    vi: [cặp đối nghịch]
+  home: C13/03-variance-reduction/02-vred-antithetic
+  prerequisites: [monte-carlo-estimator, covariance]
+  mathlib: none
+- id: control-variate
+  term:
+    en: control variate
+    vi: biến điều khiển
+  forms:
+    en: [control variates]
+    vi: [các biến điều khiển]
+  home: C13/03-variance-reduction/03-vred-control
+  prerequisites: [monte-carlo-estimator, covariance]
+  mathlib: none
+- id: regression-estimator
+  term:
+    en: regression estimator
+    vi: ước lượng hồi quy
+  forms:
+    en: [regression estimators]
+    vi: [các ước lượng hồi quy]
+  home: C13/03-variance-reduction/08-vred-compare
+  prerequisites: [control-variate]
+  mathlib: none
+- id: stratified-estimator
+  term:
+    en: stratified estimator
+    vi: ước lượng phân tầng
+  forms:
+    en: [stratified estimators]
+    vi: [các ước lượng phân tầng]
+  home: C13/03-variance-reduction/04-vred-stratified
+  prerequisites: [monte-carlo-estimator, variance]
+  mathlib: none
+- id: neyman-allocation
+  term:
+    en: Neyman allocation
+    vi: phân bổ Neyman
+  forms:
+    en: []
+    vi: []
+  home: C13/03-variance-reduction/04-vred-stratified
+  prerequisites: [stratified-estimator]
+  mathlib: none
+- id: latin-hypercube-sampling
+  term:
+    en: Latin hypercube sampling
+    vi: lấy mẫu siêu lập phương Latin
+  forms:
+    en: [Latin hypercube sample, Latin hypercube]
+    vi: [mẫu siêu lập phương Latin]
+  home: C13/03-variance-reduction/06-vred-latin
+  prerequisites: [stratified-estimator, uniform-distribution]
+  mathlib: none
+- id: conditional-monte-carlo
+  term:
+    en: conditional Monte Carlo
+    vi: Monte Carlo có điều kiện
+  forms:
+    en: []
+    vi: []
+  home: C13/03-variance-reduction/07-vred-conditional
+  prerequisites: [conditional-expectation, monte-carlo-estimator]
+  mathlib: none
+- id: common-random-numbers
+  term:
+    en: common random numbers
+    vi: số ngẫu nhiên chung
+  forms:
+    en: []
+    vi: []
+  home: C13/03-variance-reduction/07-vred-conditional
+  prerequisites: [monte-carlo-estimator, covariance]
 # C13 Monte Carlo Methods, Chapter 2
 - id: linear-congruential-generator
   term:
@@ -8801,4 +9045,304 @@
     en: [Fisher-Yates shuffles]
   home: C13/02-generating-random-variables/08-rvgn-combinatorial
   prerequisites: [permutation, uniform-distribution]
+  mathlib: none
+- id: strategic-game
+  term:
+    en: game in strategic form
+    vi: trò chơi dạng chiến lược
+  forms:
+    en: [games in strategic form, strategic game, strategic games]
+    vi: [các trò chơi dạng chiến lược, trò chơi chiến lược, các trò chơi chiến lược]
+  home: C21/01-strategic-games/02-sgam-games
+  prerequisites: [function, cartesian-product]
+  mathlib: none
+- id: bimatrix-game
+  term:
+    en: bimatrix game
+    vi: trò chơi hai ma trận
+  forms:
+    en: [bimatrix games]
+    vi: [các trò chơi hai ma trận]
+  home: C21/01-strategic-games/02-sgam-games
+  prerequisites: [strategic-game, matrix-game]
+  mathlib: none
+- id: pure-strategy
+  term:
+    en: pure strategy
+    vi: chiến lược thuần
+  forms:
+    en: [pure strategies]
+    vi: [các chiến lược thuần]
+  home: C21/01-strategic-games/02-sgam-games
+  prerequisites: [strategic-game]
+  mathlib: none
+- id: mixed-extension
+  term:
+    en: mixed extension
+    vi: mở rộng hỗn hợp
+  forms:
+    en: [mixed extensions]
+    vi: [các mở rộng hỗn hợp]
+  home: C21/01-strategic-games/02-sgam-games
+  prerequisites: [strategic-game, matrix-game, expectation]
+  mathlib: none
+- id: strategy-profile
+  term:
+    en: strategy profile
+    vi: bộ chiến lược
+  forms:
+    en: [strategy profiles]
+    vi: [các bộ chiến lược]
+  home: C21/01-strategic-games/02-sgam-games
+  prerequisites: [strategic-game]
+  mathlib: none
+- id: best-response
+  term:
+    en: best response
+    vi: phản ứng tốt nhất
+  forms:
+    en: [best responses]
+    vi: [các phản ứng tốt nhất]
+  home: C21/01-strategic-games/03-sgam-dominance
+  prerequisites: [mixed-extension, strategy-profile]
+  mathlib: none
+- id: strictly-dominated-strategy
+  term:
+    en: strictly dominated strategy
+    vi: chiến lược bị trội ngặt
+  forms:
+    en: [strictly dominated strategies]
+    vi: [các chiến lược bị trội ngặt]
+  home: C21/01-strategic-games/03-sgam-dominance
+  prerequisites: [mixed-extension, pure-strategy]
+  mathlib: none
+- id: weakly-dominated-strategy
+  term:
+    en: weakly dominated strategy
+    vi: chiến lược bị trội yếu
+  forms:
+    en: [weakly dominated strategies]
+    vi: [các chiến lược bị trội yếu]
+  home: C21/01-strategic-games/03-sgam-dominance
+  prerequisites: [mixed-extension, pure-strategy]
+  mathlib: none
+- id: never-best-response
+  term:
+    en: never-best response
+    vi: chiến lược không bao giờ là phản ứng tốt nhất
+  forms:
+    en: [never-best responses]
+    vi: [các chiến lược không bao giờ là phản ứng tốt nhất]
+  home: C21/01-strategic-games/03-sgam-dominance
+  prerequisites: [best-response, probability-measure]
+  mathlib: none
+- id: iterated-strict-dominance
+  term:
+    en: iterated elimination of strictly dominated strategies
+    vi: loại bỏ lặp các chiến lược bị trội ngặt
+  forms:
+    en: [iterated strict dominance]
+    vi: [trội ngặt lặp]
+  home: C21/01-strategic-games/03-sgam-dominance
+  prerequisites: [strictly-dominated-strategy]
+  mathlib: none
+- id: nash-equilibrium
+  term:
+    en: Nash equilibrium
+    vi: cân bằng Nash
+  forms:
+    en: [Nash equilibria]
+    vi: [các cân bằng Nash]
+  home: C21/01-strategic-games/04-sgam-nash
+  prerequisites: [best-response, mixed-extension, strategy-profile]
+  mathlib: none
+- id: prisoners-dilemma
+  term:
+    en: prisoner's dilemma
+    vi: thế lưỡng nan của người tù
+  forms:
+    en: [prisoner's dilemmas]
+    vi: [các thế lưỡng nan của người tù]
+  home: C21/01-strategic-games/01-sgam-opening
+  prerequisites: [strategic-game]
+  mathlib: none
+- id: potential-game
+  term:
+    en: potential game
+    vi: trò chơi thế năng
+  forms:
+    en: [potential games]
+    vi: [các trò chơi thế năng]
+  home: C21/01-strategic-games/06-sgam-potential
+  prerequisites: [strategic-game, nash-equilibrium]
+  mathlib: none
+- id: congestion-game
+  term:
+    en: congestion game
+    vi: trò chơi tắc nghẽn
+  forms:
+    en: [congestion games]
+    vi: [các trò chơi tắc nghẽn]
+  home: C21/01-strategic-games/06-sgam-potential
+  prerequisites: [potential-game]
+  mathlib: none
+- id: braess-paradox
+  term:
+    en: Braess's paradox
+    vi: nghịch lý Braess
+  forms:
+    en: [Braess paradox, paradox of Braess]
+    vi: [nghịch lý của Braess]
+  home: C21/01-strategic-games/06-sgam-potential
+  prerequisites: [congestion-game, nash-equilibrium]
+  mathlib: none
+- id: cournot-competition
+  term:
+    en: Cournot competition
+    vi: cạnh tranh Cournot
+  forms:
+    en: [Cournot game, Cournot duopoly, Cournot oligopoly]
+    vi: [trò chơi Cournot, song quyền Cournot, thiểu quyền Cournot]
+  home: C21/01-strategic-games/07-sgam-continuous
+  prerequisites: [nash-equilibrium, best-response]
+  mathlib: none
+- id: rationalizable-strategy
+  term:
+    en: rationalizable strategy
+    vi: chiến lược hợp lý hóa được
+  forms:
+    en: [rationalizable strategies]
+    vi: [các chiến lược hợp lý hóa được]
+  home: C21/01-strategic-games/08-sgam-interpretations
+  prerequisites: [never-best-response, iterated-strict-dominance]
+  mathlib: none
+- id: zero-sum-game
+  term:
+    en: zero-sum game
+    vi: trò chơi tổng bằng không
+  forms:
+    en: [zero-sum games, two-person zero-sum game]
+    vi: [các trò chơi tổng bằng không]
+  home: C21/02-zero-sum-games/02-zsum-saddle
+  prerequisites: [strategic-game, matrix-game]
+  mathlib: none
+- id: game-saddle-point
+  term:
+    en: saddle point of a game
+    vi: điểm yên ngựa của trò chơi
+  forms:
+    en: [saddle points of a game, saddle point of the game]
+    vi: [các điểm yên ngựa của trò chơi]
+  home: C21/02-zero-sum-games/02-zsum-saddle
+  prerequisites: [zero-sum-game]
+  mathlib: IsSaddlePointOn
+- id: lower-value
+  term:
+    en: lower value
+    vi: giá trị dưới
+  forms:
+    en: [lower values, maxmin value]
+    vi: [các giá trị dưới]
+  home: C21/02-zero-sum-games/02-zsum-saddle
+  prerequisites: [zero-sum-game]
+  mathlib: none
+- id: upper-value
+  term:
+    en: upper value
+    vi: giá trị trên
+  forms:
+    en: [upper values, minmax value]
+    vi: [các giá trị trên]
+  home: C21/02-zero-sum-games/02-zsum-saddle
+  prerequisites: [zero-sum-game]
+  mathlib: none
+- id: value-of-a-game
+  term:
+    en: value of a game
+    vi: giá trị của trò chơi
+  forms:
+    en: [value of the game, values of games]
+    vi: [giá trị của một trò chơi]
+  home: C21/02-zero-sum-games/02-zsum-saddle
+  prerequisites: [lower-value, upper-value]
+  mathlib: none
+- id: optimal-strategy
+  term:
+    en: optimal strategy
+    vi: chiến lược tối ưu
+  forms:
+    en: [optimal strategies]
+    vi: [các chiến lược tối ưu]
+  home: C21/02-zero-sum-games/02-zsum-saddle
+  prerequisites: [value-of-a-game]
+  mathlib: none
+- id: equalizing-strategy
+  term:
+    en: equalizing strategy
+    vi: chiến lược san bằng
+  forms:
+    en: [equalizing strategies]
+    vi: [các chiến lược san bằng]
+  home: C21/02-zero-sum-games/04-zsum-solving
+  prerequisites: [matrix-game, optimal-strategy]
+  mathlib: none
+- id: colonel-blotto-game
+  term:
+    en: Colonel Blotto game
+    vi: trò chơi Đại tá Blotto
+  forms:
+    en: [Colonel Blotto games, Blotto game]
+    vi: [các trò chơi Đại tá Blotto]
+  home: C21/02-zero-sum-games/04-zsum-solving
+  prerequisites: [matrix-game]
+  mathlib: none
+- id: game-on-the-square
+  term:
+    en: game on the square
+    vi: trò chơi trên hình vuông
+  forms:
+    en: [games on the square, game on the unit square]
+    vi: [các trò chơi trên hình vuông]
+  home: C21/02-zero-sum-games/06-zsum-square
+  prerequisites: [zero-sum-game, probability-measure]
+  mathlib: none
+- id: stochastic-game
+  term:
+    en: stochastic game
+    vi: trò chơi ngẫu nhiên
+  forms:
+    en: [stochastic games, discounted stochastic game]
+    vi: [các trò chơi ngẫu nhiên]
+  home: C21/02-zero-sum-games/07-zsum-stochastic
+  prerequisites: [matrix-game, zero-sum-game]
+  mathlib: none
+- id: shapley-operator
+  term:
+    en: Shapley operator
+    vi: toán tử Shapley
+  forms:
+    en: [Shapley operators]
+    vi: [các toán tử Shapley]
+  home: C21/02-zero-sum-games/07-zsum-stochastic
+  prerequisites: [stochastic-game, contraction]
+  mathlib: none
+- id: stationary-strategy
+  term:
+    en: stationary strategy
+    vi: chiến lược dừng
+  forms:
+    en: [stationary strategies]
+    vi: [các chiến lược dừng]
+  home: C21/02-zero-sum-games/07-zsum-stochastic
+  prerequisites: [stochastic-game]
+  mathlib: none
+- id: fictitious-play
+  term:
+    en: fictitious play
+    vi: chơi giả tưởng
+  forms:
+    en: [Brown's fictitious play]
+    vi: [chơi giả tưởng của Brown]
+  home: C21/02-zero-sum-games/08-zsum-next
+  prerequisites: [matrix-game, best-response]
   mathlib: none

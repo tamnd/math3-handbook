@@ -15,7 +15,7 @@ Cho $A = \begin{pmatrix} 2 & 1 & 0 \\ 1 & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix}$, v�
 :::
 
 ::: exercise exr:wmin-ky-fan-two {level=1}
-Cho $A = \begin{pmatrix} 3 & 1 & 0 \\ 1 & 3 & 0 \\ 0 & 0 & 1 \end{pmatrix}$. Hãy tìm $\lambda_1(A) + \lambda_2(A)$ và một ma trận $3 \times 2$ $U$ gồm các vectơ riêng đạt giá trị đó trong @eq:wmin-ky-fan. Chỉ ra rằng $U = (e_1, e_2)$ cũng đạt giá trị đó, và giải thích vì sao.
+Cho $A = \begin{pmatrix} 3 & 1 & 0 \\ 1 & 3 & 0 \\ 0 & 0 & 1 \end{pmatrix}$. Hãy tìm $\lambda_1(A) + \lambda_2(A)$ và một ma trận $U$ cỡ $3 \times 2$ gồm các vectơ riêng đạt giá trị đó trong @eq:wmin-ky-fan. Chỉ ra rằng $U = (e_1, e_2)$ cũng đạt giá trị đó, và giải thích vì sao.
 :::
 
 ::: exercise exr:wmin-delete-column {level=1}
@@ -38,7 +38,7 @@ Cho $A, B \in H_n$. Chứng minh rằng $\lambda_1(A + B) = \lambda_1(A) + \lamb
 :::
 
 ::: exercise exr:wmin-smallest-sum {level=2}
-Chứng minh rằng $\lambda_{n - k + 1}(A) + \dots + \lambda_n(A)$ là giá trị nhỏ nhất của $\operatorname{tr}(U^*AU)$ trên các ma trận $n \times k$ $U$ với $U^*U = I_k$, và rằng tổng này là một hàm lõm trên $H_n$.
+Chứng minh rằng $\lambda_{n - k + 1}(A) + \dots + \lambda_n(A)$ là giá trị nhỏ nhất của $\operatorname{tr}(U^*AU)$ trên các ma trận $U$ cỡ $n \times k$ với $U^*U = I_k$, và rằng tổng này là một hàm lõm trên $H_n$.
 :::
 
 ::: exercise exr:wmin-lambda2-not-convex {level=2}
@@ -66,7 +66,7 @@ Hãy tìm một vectơ thực $v$ sao cho $\operatorname{diag}(3, 1, 0) + vv^*$ 
 :::
 
 ::: exercise exr:wmin-det-max {level=3}
-Cho $A$ xác định dương và $1 \le k \le n$. Chứng minh rằng $\lambda_1(A) \cdots \lambda_k(A)$ là giá trị lớn nhất của $\det(U^*AU)$ trên các ma trận $n \times k$ $U$ với $U^*U = I_k$.
+Cho $A$ xác định dương và $1 \le k \le n$. Chứng minh rằng $\lambda_1(A) \cdots \lambda_k(A)$ là giá trị lớn nhất của $\det(U^*AU)$ trên các ma trận $U$ cỡ $n \times k$ với $U^*U = I_k$.
 :::
 
 ::: exercise exr:wmin-ostrowski-tight {level=3}

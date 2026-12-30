@@ -1,7 +1,7 @@
 ---
 title: "Chứng minh với ba biến"
 source: content/T8-diophantine-approximation/09-subspace-theorem/07-dsub-three.md
-source_hash: "9b741b01"
+source_hash: "4b7fa7a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Các số được chọn theo thứ tự sau. Mỗi lựa chọn chỉ phụ th
 
 Ta kiểm tra các giả thiết theo các bước có đánh số.
 
-*Bước 1: các bậc.* Theo mục 6 của danh sách, $\log H_h \leq \log H_m \leq \frac\omega2r_1\log H_1$. Vậy $r_h\log H_h$ nằm giữa $(n - 1)r_1\log H_1$ và $nr_1\log H_1$. Ngoài ra, $r_h \geq (n - 1)r_1\log H_1/\log H_m \geq 2/\omega$. Với mục 5,
+*Bước 1: các bậc.* Theo mục 6 của danh sách, $\log H_h \leq \log H_m \leq \frac\omega2r_1\log H_1$. Vậy với $h \geq 2$, số $r_h\log H_h$ nằm giữa $(n - 1)r_1\log H_1$ và $nr_1\log H_1$, và $r_h \geq (n - 1)r_1\log H_1/\log H_m \geq 2/\omega$. Với mục 5,
 $$ r_{h+1} \leq \frac{(n-1)r_1\log H_1}{\log H_{h+1}} + 1 \leq \frac\omega{2(n-1)}\cdot\frac{(n-1)r_1\log H_1}{\log H_h} + 1 \leq \frac\omega2r_h + 1 \leq \omega r_h . $$
 Với $h \geq 2$, phân số ở giữa không quá $r_h$, và với $h = 1$, nó là $(n - 1)r_1$. Bước cuối dùng $r_h \geq 2/\omega$, còn $r_1 \geq 2/\omega$ đúng theo mục 6. Đây là giả thiết 2 của @thm:dsub-roth-lemma, và $\sum r_h \leq 2r_1$.
 

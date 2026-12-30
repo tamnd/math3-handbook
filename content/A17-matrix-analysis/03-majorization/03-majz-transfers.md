@@ -45,7 +45,7 @@ $$ x = QT_s \cdots T_1 Ry = (QT_sQ^{-1}) \cdots (QT_1Q^{-1}) \, (QR) \, y . $$
 If $Q$ sends the place $j$ to $\pi(j)$, then $QP_{jk}Q^{-1}$ is the exchange of the places $\pi(j)$ and $\pi(k)$, so each $QT_iQ^{-1}$ is a T-transform. The permutation matrix $QR$ is a product of at most $n - 1$ exchanges. Each exchange puts the right entry in one more place, and when $n - 1$ places are right, the last one is right too. So $r \le 2n - 2$. Each list on the way is a permutation of a list $y^{(m)}$ of part 1, or a permutation of $y$, so it lies between $x$ and $y$ by @prop:majz-order.
 :::
 
-The bound $n - 1$ is reached for $x = (1/n, \dots, 1/n)$ and $y = (1, 0, \dots, 0)$. A T-transform makes at most one more entry nonzero, since it changes only two entries and keeps a pair of zeros. The list $y$ has one nonzero entry and $x$ has $n$, so at least $n - 1$ steps are needed. We do not claim that $2n - 2$ in part 2 is the least number.
+The bound $n - 1$ is reached for $x = (1/n, \dots, 1/n)$ and $y = (1, 0, \dots, 0)$. A T-transform makes at most one more entry nonzero: it changes only two entries, and if both are zero they stay zero. The list $y$ has one nonzero entry and $x$ has $n$, so at least $n - 1$ steps are needed. We do not claim that $2n - 2$ in part 2 is the least number.
 
 ## Majorization and doubly stochastic matrices
 

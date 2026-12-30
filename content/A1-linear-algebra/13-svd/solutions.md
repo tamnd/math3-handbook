@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:svd-reading
 1. The rank is 2. The row space has dimension 2 and the null space 1, both in $\mathbb{R}^3$. The column space has dimension 2 and the left null space 3, both in $\mathbb{R}^5$.
-2. The left null space is spanned by $\mathbf{u}_3$. The null space is $\{\mathbf{0}\}$, so no column of $V$ is needed: both belong to positive singular values.
+2. The left null space is spanned by $\mathbf{u}_3$. The null space is $\{\mathbf{0}\}$, so no column of $V$ is needed: both columns of $V$ belong to positive singular values.
 3. $|\det A| = 5 \cdot 2 \cdot 0.1 = 1$. The largest singular value of $A^{-1}$ is $1/0.1 = 10$.
 :::
 

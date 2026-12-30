@@ -2,7 +2,7 @@
 title: Muirhead's inequality
 ---
 
-Muirhead published the theorem in 1902. The proof uses the T-transforms of @sec:majz-transfers.
+Muirhead published the theorem in 1902 for integer exponents. The proof below works for all real exponents $\ge 0$.
 
 Let $a \in [0, \infty)^n$ be a list of exponents, and let $x \in (0, \infty)^n$. Put
 $$ M_a(x) = \sum_{\sigma} x_{\sigma(1)}^{a_1} x_{\sigma(2)}^{a_2} \cdots x_{\sigma(n)}^{a_n} , $$ {#eq:majz-muirhead-sum}

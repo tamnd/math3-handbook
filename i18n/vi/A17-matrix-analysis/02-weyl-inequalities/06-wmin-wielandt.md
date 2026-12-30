@@ -42,7 +42,7 @@ Với một không gian con $Z$, ánh xạ $P$ biến $X \cap Z$ lên toàn bộ
 1. $a \in X \cap S_1$. Với $1 \le l \le k - 1$, $a \in S_{l + 1}$ và $\dim(X \cap S_{l + 1}) = \dim(X' \cap S'_l) + 1 \ge l + 1$.
 2. Với $j < r$, $a \in W_j$ và $\dim(X \cap W_j) = \dim(X' \cap W'_j) + 1 \ge k - j + 1$.
 3. Với $j > r$, $\dim(X \cap W_j) \ge \dim(X' \cap W'_{j - 1}) \ge k - j + 1$.
-4. Với $j = r$: nếu $r = k$, thì $a \in X \cap W_k$. Nếu $r < k$, thì $X \cap W_r$ chứa $X \cap W_{r + 1}$, có số chiều ít nhất là $k - r$ theo mục 3, và cũng chứa $a$, là vectơ không nằm trong $W_{r + 1}$. Vậy $\dim(X \cap W_r) \ge k - r + 1$.
+4. Với $j = r$: nếu $r = k$, thì $a \in X \cap W_k$. Nếu $r < k$, thì $X \cap W_r$ chứa $X \cap W_{r + 1}$, có số chiều ít nhất là $k - r$ theo phần 3, và cũng chứa $a$, là vectơ không nằm trong $W_{r + 1}$. Vậy $\dim(X \cap W_r) \ge k - r + 1$.
 :::
 
 ::: proof (của @thm:wmin-wielandt)
@@ -50,15 +50,15 @@ Cho $u_1, \dots, u_n$ là một cơ sở riêng của $A$.
 
 Giá trị lớn nhất ít nhất bằng tổng. Lấy $S_j = \operatorname{span}(u_1, \dots, u_{i_j})$. Nếu $x_j \in S_j$ là một vectơ đơn vị, thì $x_j^*Ax_j \ge \lambda_{i_j}(A)$ theo @lem:wmin-rayleigh. Vậy mỗi dãy trực chuẩn với $x_j \in S_j$ có $\sum_j x_j^*Ax_j \ge \sum_j \lambda_{i_j}(A)$.
 
-Giá trị nhỏ nhất trên mỗi xích nhiều nhất bằng tổng. Cho $S_1 \subset \dots \subset S_k$ với $\dim S_j = i_j$, và đặt $W_j = \operatorname{span}(u_{i_j}, \dots, u_n)$, có số chiều $n - i_j + 1$. Theo @lem:wmin-meet,
+Giá trị nhỏ nhất trên mỗi xích không vượt quá tổng. Cho $S_1 \subset \dots \subset S_k$ với $\dim S_j = i_j$, và đặt $W_j = \operatorname{span}(u_{i_j}, \dots, u_n)$, có số chiều $n - i_j + 1$. Theo @lem:wmin-meet,
 $$ \dim(S_l \cap W_j) \ge i_l + (n - i_j + 1) - n = i_l - i_j + 1 \ge l - j + 1 , $$
-vì các $i_j$ là các số nguyên tăng dần. Vậy @lem:wmin-two-chains cho một không gian con $X$ có số chiều $k$. Cho $Q$ là một ma trận $n \times k$ có các cột là một cơ sở trực chuẩn của $X$, và cho $\gamma_1 \ge \dots \ge \gamma_k$ là các trị riêng của ma trận nén $C = Q^*AQ$. Như trong chứng minh của @thm:wmin-interlacing, @eq:wmin-courant-fischer cho $C$ thành
+vì các $i_j$ là các số nguyên tăng dần. Vậy @lem:wmin-two-chains cho một không gian con $X$ có số chiều $k$. Cho $Q$ là một ma trận $n \times k$ có các cột là một cơ sở trực chuẩn của $X$, và cho $\gamma_1 \ge \dots \ge \gamma_k$ là các trị riêng của ma trận nén $C = Q^*AQ$. Như trong chứng minh của @thm:wmin-interlacing, @eq:wmin-courant-fischer áp dụng cho $C$ trở thành
 $$ \gamma_j = \min_{Z \subset X, \ \dim Z = k - j + 1} \; \max_{x \in Z, \, \lVert x \rVert = 1} x^*Ax . $$
 Lấy $Z$ là một không gian con của $X \cap W_j$ có số chiều $k - j + 1$. Trên $W_j$ ta có $x^*Ax \le \lambda_{i_j}(A)$ theo @lem:wmin-rayleigh, nên $\gamma_j \le \lambda_{i_j}(A)$.
 
-Bây giờ ta chọn các vectơ. Lấy một vectơ đơn vị $x_1$ trong $X \cap S_1$. Nếu đã chọn $x_1, \dots, x_{j - 1}$, thì chúng nằm trong $X \cap S_j$, là không gian có số chiều ít nhất là $j$. Vậy $X \cap S_j$ có một vectơ đơn vị $x_j$ trực giao với $x_1, \dots, x_{j - 1}$. Dãy $x_1, \dots, x_k$ là một cơ sở trực chuẩn của $X$. Vậy $R = (x_1, \dots, x_k)$ bằng $QU$ với một ma trận unita $k \times k$ $U$, và
+Bây giờ ta chọn các vectơ. Lấy một vectơ đơn vị $x_1$ trong $X \cap S_1$. Nếu đã chọn $x_1, \dots, x_{j - 1}$, thì chúng nằm trong $X \cap S_j$, là không gian có số chiều ít nhất là $j$. Vậy $X \cap S_j$ có một vectơ đơn vị $x_j$ trực giao với $x_1, \dots, x_{j - 1}$. Dãy $x_1, \dots, x_k$ là một cơ sở trực chuẩn của $X$. Vậy $R = (x_1, \dots, x_k)$ bằng $QU$ với một ma trận unita $U$ cỡ $k \times k$, và
 $$ \sum_{j = 1}^k x_j^*Ax_j = \operatorname{tr}(R^*AR) = \operatorname{tr}(U^*CU) = \operatorname{tr}(C) = \sum_{j = 1}^k \gamma_j \le \sum_{j = 1}^k \lambda_{i_j}(A) . $$
-Vậy giá trị nhỏ nhất trên xích này nhiều nhất bằng tổng. Theo phần đầu, nó bằng tổng với xích gồm các $\operatorname{span}(u_1, \dots, u_{i_j})$, và điều này chứng minh @eq:wmin-wielandt.
+Vậy giá trị nhỏ nhất trên xích này không vượt quá tổng. Theo phần đầu, nó bằng tổng với xích gồm các $\operatorname{span}(u_1, \dots, u_{i_j})$, và điều này chứng minh @eq:wmin-wielandt.
 :::
 
 @fig:wmin-chain vẽ hai xích trong một trường hợp với $k = 2$ không phải là một trường hợp của Ky Fan.

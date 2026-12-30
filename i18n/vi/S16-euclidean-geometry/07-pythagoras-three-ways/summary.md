@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/S16-euclidean-geometry/07-pythagoras-three-ways/summary.md
-source_hash: "3b7f5162"
+source_hash: "2a0623e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 2. Đường cao ứng với cạnh huyền có chân nằm giữa hai đầu mút của cạnh huyền và chia cạnh huyền thành hai đoạn $p$ và $q$. Khi đó $h^2 = pq$, $a^2 = pc$ và $b^2 = qc$. Cộng hai đẳng thức sau, ta được định lý.
 3. Chứng minh của Euclid: đường cao ứng với cạnh huyền, kéo dài ra, chia hình vuông trên cạnh huyền thành hai hình chữ nhật, và mỗi hình chữ nhật có diện tích bằng hình vuông trên cạnh góc vuông kề với nó. Chứng minh đi qua hai tam giác bằng nhau, mỗi tam giác bằng một nửa một trong hai hình.
 4. Chứng minh của Garfield tính theo hai cách diện tích một hình thang ghép từ hai bản sao của tam giác và một tam giác vuông cân. Hình thang này là một nửa của hình gồm bốn tam giác trong một hình vuông cạnh $a + b$.
-5. Mọi chứng minh định lý Pythagore đều cần tiên đề song song. Trên mặt cầu, định lý không còn đúng.
+5. Mọi chứng minh định lý Pythagore đều cần tiên đề song song. Trên mặt cầu, định lý không còn đúng, nhưng ở đó các tiên đề khác cũng không còn đúng. Trong hình học hyperbolic, chỉ có tiên đề song song là sai, và định lý cũng sai theo.
 6. Định lý đảo: nếu $a^2 + b^2 = c^2$ thì góc đối diện với $c$ là góc vuông. Tổng quát hơn, góc đối diện với $c$ nhọn, vuông hay tù khi và chỉ khi $c^2$ lần lượt nhỏ hơn, bằng hay lớn hơn $a^2 + b^2$. Luôn kiểm tra với cạnh lớn nhất.
 7. Tam giác có các góc $45^\circ$, $45^\circ$, $90^\circ$ có các cạnh tỉ lệ với $1 : 1 : \sqrt2$, và tam giác có các góc $30^\circ$, $60^\circ$, $90^\circ$ có các cạnh tỉ lệ với $1 : \sqrt3 : 2$.
 8. Công thức của Euclid $(m^2 - n^2, 2mn, m^2 + n^2)$ cho các bộ ba Pythagore, và mọi bộ ba nguyên thủy đều đến từ nó.

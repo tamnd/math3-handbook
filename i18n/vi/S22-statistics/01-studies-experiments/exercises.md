@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S22-statistics/01-studies-experiments/exercises.md
-source_hash: "7c2bd9b0"
+source_hash: "841f2678"
 translator: agent
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ Có $2m$ đối tượng, và $k \le m$ đối tượng trong số đó có mộ
 :::
 
 ::: exercise exr:sty-reverse-mix {level=3}
-Hãy dùng @prop:sty-rate-mix để đặt ra các số liệu của một nghiên cứu về một cách điều trị cho một bệnh có ca nhẹ và ca nặng. Trong mỗi loại ca, số bệnh nhân tử vong khi được điều trị phải ít hơn khi không được điều trị. Nhưng trong cả nhóm, số tử vong khi được điều trị phải nhiều hơn. Điều gì phải đúng với tỉ lệ các ca nặng?
+Hãy dùng @prop:sty-rate-mix để đặt ra các số liệu của một nghiên cứu về một cách điều trị cho một bệnh có ca nhẹ và ca nặng. Trong mỗi loại ca, tỉ lệ bệnh nhân tử vong khi được điều trị phải nhỏ hơn khi không được điều trị. Nhưng trong cả nhóm, tỉ lệ tử vong khi được điều trị phải lớn hơn. Điều gì phải đúng với tỉ lệ các ca nặng?
 :::
 
 ::: exercise exr:sty-random-response {level=3}

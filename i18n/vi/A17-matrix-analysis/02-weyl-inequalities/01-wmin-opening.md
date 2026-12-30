@@ -41,7 +41,7 @@ Nói riêng, nếu $\dim S_1 + \dim S_2 > n$, thì $S_1$ và $S_2$ có một vec
 Với $r = 2$, @thm:dimension-of-sum cho $\dim(S_1 \cap S_2) = \dim S_1 + \dim S_2 - \dim(S_1 + S_2)$, và $\dim(S_1 + S_2) \le n$. Với $r > 2$, áp dụng trường hợp $r = 2$ cho $S_1 \cap \dots \cap S_{r - 1}$ và $S_r$, và dùng quy nạp theo $r$.
 :::
 
-Sự kiện thứ hai nói dạng toàn phương đạt một trị riêng ở đâu. Nhắc lại @eq:man-rayleigh-average: nếu $x = \sum_i c_iu_i$ trong một cơ sở riêng, thì $x^*Ax = \sum_i \lambda_i(A)|c_i|^2$.
+Sự kiện thứ hai nói dạng toàn phương đạt một trị riêng ở đâu. Nhắc lại @eq:man-rayleigh-average: nếu $x = \sum_i c_iu_i$ trong một cơ sở riêng của $A$, thì $x^*Ax = \sum_i \lambda_i(A)|c_i|^2$.
 
 ::: lemma lem:wmin-rayleigh (Đẳng thức trong một cận Rayleigh) {lean="none: Mathlib chỉ có các cận bằng thương Rayleigh cho các trị riêng ở hai đầu"}
 Cho $A \in H_n$ với một cơ sở riêng $u_1, \dots, u_n$, và cho $x$ là một vectơ đơn vị.

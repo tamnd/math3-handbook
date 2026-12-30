@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T8-diophantine-approximation/09-subspace-theorem/solutions.md
-source_hash: "d261c95f"
+source_hash: "08be44d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -150,7 +150,7 @@ Nhân mỗi điểm với một lũy thừa của $\ell$, và chia nó cho ướ
 :::
 
 ::: solution exr:dsub-one-lean
-Chứng minh của @exr:dsub-one trong Lean.
+Chứng minh khẳng định thứ nhất của @exr:dsub-one trong Lean.
 
 ```lean
 import Mathlib.Analysis.SpecialFunctions.Pow.Real

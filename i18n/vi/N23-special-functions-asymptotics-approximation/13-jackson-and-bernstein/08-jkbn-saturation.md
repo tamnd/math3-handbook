@@ -1,7 +1,7 @@
 ---
 title: "Sự bão hòa, và sự hội tụ chậm"
 source: content/N23-special-functions-asymptotics-approximation/13-jackson-and-bernstein/08-jkbn-saturation.md
-source_hash: "3e84db80"
+source_hash: "86342bbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Sai số của các đa thức Bernstein có cỡ $\frac1n$ đối với $x^2$, và không có cỡ nhỏ hơn đối với bất kỳ hàm nào không phải là hàm bậc nhất (@exr:jkbn-bernstein-saturation). Các trung bình Fejér cho thấy cùng một hiện tượng. Gọi $\sigma_n f = \frac{1}{n+1} \sum_{k=0}^n S_k f$ là trung bình của các tổng riêng của chuỗi Fourier (@def:fejr-cesaro-mean). Đó là một hàm của $\mathcal{T}_n$, và $\sigma_n f \to f$ đều (@thm:fejr-fejer).
 
-::: proposition prop:jkbn-saturation (Sự bão hòa của các trung bình Fejér) {lean="none: Mathlib có sự hội tụ của các trung bình Fejér và không có tốc độ nào; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: proposition prop:jkbn-saturation (Sự bão hòa của các trung bình Fejér)
 Cho $f$ là một hàm liên tục có chu kỳ $2\pi$.
 
 1. Nếu $\lVert \sigma_n f - f \rVert = o(\frac1n)$ khi $n \to \infty$, thì $f$ là hằng số.
@@ -24,15 +24,21 @@ Trung bình $\sigma_n f$ có các hệ số Fourier $(1 - \frac{|k|}{n+1}) \hat 
 2. Điều kiện này kéo theo $\sum |\hat f(k)| < \infty$. Vậy $f$ là tổng của chuỗi Fourier của nó (@thm:fser-absolute-convergence), và ta cộng các giá trị tuyệt đối của các hệ số của $\sigma_n f - f$. Các giá trị này là $\frac{|k|}{n+1} |\hat f(k)|$ với $|k| \le n$, và $|\hat f(k)| \le \frac{|k|}{n+1} |\hat f(k)|$ với $|k| > n$.
 :::
 
+::: lean prop:jkbn-saturation
+:::
+
 Chẳng hạn, phần 2 đúng với mỗi $f$ có hai đạo hàm liên tục. Khi đó $f''$ có các hệ số $c_k = -k^2 \hat f(k)$, và $|k| \, |\hat f(k)| = \frac{|c_k|}{|k|} \le \frac12 \big( |c_k|^2 + \frac{1}{k^2} \big)$ với $k \ne 0$. Tổng theo $k$ là hữu hạn theo đẳng thức Parseval (@thm:ltwo-parseval-fejer). Với $f(t) = \cos t$, sai số là $\frac{1}{n+1}$, còn $E_n^*(f) = 0$ với $n \ge 1$.
 
-::: definition def:jkbn-saturation (Sự bão hòa) {lean="none: Mathlib không có khái niệm bão hòa; định nghĩa này sẽ có cùng với tệp Lean của tập này"}
+::: definition def:jkbn-saturation (Sự bão hòa)
 Cho $A_1, A_2, \dots$ là các ánh xạ tuyến tính từ một không gian các hàm liên tục vào chính nó, và cho $\phi_n > 0$ với $\phi_n \to 0$. Dãy này *bão hòa* với bậc $\phi_n$ nếu hai điều sau đúng.
 
 1. Nếu $\lVert A_n f - f \rVert = o(\phi_n)$, thì $A_n f = f$ với mọi $n$.
 2. Có một $f$ với $\lVert A_n f - f \rVert = O(\phi_n)$ và $A_n f \ne f$ với một $n$ nào đó.
 
 **Lớp bão hòa** (saturation class) là tập mọi $f$ với $\lVert A_n f - f \rVert = O(\phi_n)$.
+:::
+
+::: lean def:jkbn-saturation
 :::
 
 Vậy các trung bình Fejér bão hòa với bậc $\frac1n$. Lớp bão hòa của chúng chứa mọi hàm có hai đạo hàm liên tục. Các đa thức Bernstein cũng bão hòa với bậc $\frac1n$. Nếu $n(B_n f - f) \to 0$ đều, thì $f$ là hàm bậc nhất (@exr:jkbn-bernstein-saturation), và $B_n f = f$ với $f$ là hàm bậc nhất.
@@ -43,8 +49,11 @@ Xấp xỉ tốt nhất không có sự bão hòa: $E_n^*(f)$ có thể tiến t
 
 Theo chiều kia thì không có giới hạn nào cả.
 
-::: theorem thm:jkbn-lethargy (Định lý Bernstein về sự hội tụ chậm) {lean="none: Mathlib không có định lý như vậy; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:jkbn-lethargy (Định lý Bernstein về sự hội tụ chậm)
 Cho $\varepsilon_0, \varepsilon_1, \dots$ là các số dương với $\varepsilon_n \to 0$. Có một $f \in C[-1, 1]$ sao cho $E_n(f) \ge \varepsilon_n$ với mọi $n \ge 0$.
+:::
+
+::: lean thm:jkbn-lethargy
 :::
 
 Đây là **định lý về sự hội tụ chậm tùy ý** (lethargy theorem).

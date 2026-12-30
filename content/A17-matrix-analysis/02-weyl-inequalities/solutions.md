@@ -63,7 +63,7 @@ Put $c_i = \lambda_i(A + B)$. Part 1 of @thm:wmin-weyl gives $c_1 \le 3 + 2 = 5$
 :::
 
 ::: solution exr:wmin-three-corners
-The corners with the rows and columns $\{1, 2\}$ and $\{2, 3\}$ are both $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, with the eigenvalues $3$ and $1$. The corner with $\{1, 3\}$ is $2I$, with the eigenvalues $2$ and $2$. With $\lambda(A) \approx (3.414, 2, 0.586)$, @eq:wmin-interlacing for $m = 2$ asks for $\lambda_1 \ge \mu_1 \ge \lambda_2 \ge \mu_2 \ge \lambda_3$. For the first two corners this is $3.414 \ge 3 \ge 2 \ge 1 \ge 0.586$. For the third it is $3.414 \ge 2 \ge 2 \ge 2 \ge 0.586$, with two equalities.
+The principal submatrices with the rows and columns $\{1, 2\}$ and $\{2, 3\}$ are both $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, with the eigenvalues $3$ and $1$. The one with $\{1, 3\}$ is $2I$, with the eigenvalues $2$ and $2$. With $\lambda(A) \approx (3.414, 2, 0.586)$, @eq:wmin-interlacing for $m = 2$ asks for $\lambda_1 \ge \mu_1 \ge \lambda_2 \ge \mu_2 \ge \lambda_3$. For the first two submatrices this is $3.414 \ge 3 \ge 2 \ge 1 \ge 0.586$. For the third it is $3.414 \ge 2 \ge 2 \ge 2 \ge 0.586$, with two equalities.
 :::
 
 ::: solution exr:wmin-ky-fan-two

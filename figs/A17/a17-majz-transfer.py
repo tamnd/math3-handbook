@@ -48,8 +48,9 @@ def transfer(cv):
         prev = LISTS[p - 1] if p else L
         for i, h in enumerate(L):
             a, b = x0 + i * STEP, x0 + i * STEP + W
-            box = [(a, 0), (b, 0), (b, H * h), (a, H * h)]
-            if h:
+            top = min(h, prev[i])   # the part of the bar that the last transfer did not add
+            box = [(a, 0), (b, 0), (b, H * top), (a, H * top)]
+            if top:
                 cv.polygon(box, color="ink", fill="white")
             g = h - prev[i]
             if g > 0:
@@ -58,7 +59,7 @@ def transfer(cv):
             if g < 0:
                 cv.polygon([(a, H * h), (b, H * h), (b, H * prev[i]), (a, H * prev[i])], color="muted",
                            dash="dashed")
-            cv.label(((a + b) / 2, H * max(h, prev[i])), str(h), pos="above", size="footnotesize")
+            cv.label(((a + b) / 2, 0), str(h), pos="above", size="footnotesize")
         cv.label((x0 + 2 * STEP - 0.15, -0.1), NAMES[p], pos="below", size="footnotesize")
     for p, words in ((1, "1 unit"), (2, "2 units")):
         xa = p * PANEL - GAP + 0.15

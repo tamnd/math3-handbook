@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/F9-forcing/09-martins-axiom/09-itma-computing.md
-source_hash: "e1fd5e48"
+source_hash: "d24be002"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,5 +72,5 @@ cặp như vậy: $64$, $32$, $16$ và $8$ cặp với $k = 0, 1, 2, 3$. Chươn
 ::: check chk:itma-computing
 1. Nhiệm vụ nào được xử lý ở lượt $30$? Nhiệm vụ $(5, 2)$ được xử lý ở lượt nào?
 2. Một người bạn dùng đường đi theo các đường chéo $\beta + \gamma = 0, 1, 2, \dots$, từ $(0, d)$ đến $(d, 0)$. Có phải mỗi nhiệm vụ được xử lý sau khi nó xuất hiện không?
-3. Nhánh nào chứa đỉnh có số $11$, và đỉnh tiếp theo trên nhánh đi tiếp bằng các số không là đỉnh nào?
+3. Đỉnh có số $11$ là dãy hữu hạn nào? Trên nhánh đi tiếp bằng các số không, đỉnh tiếp theo có số nào?
 :::

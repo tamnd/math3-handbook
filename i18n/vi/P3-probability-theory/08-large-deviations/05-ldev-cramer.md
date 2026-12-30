@@ -1,7 +1,7 @@
 ---
 title: Định lý Cramér
 source: content/P3-probability-theory/08-large-deviations/05-ldev-cramer.md
-source_hash: "6ac63c32"
+source_hash: "28cff580"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ \begin{gathered} \limsup_{n \to \infty} \frac1n \log \nu_n(F) \le -\inf_{x \i
 Cùng định nghĩa đó áp dụng cho các độ đo xác suất trên một không gian mêtric, chẳng hạn tập các phân phối trên một tập hữu hạn trong @sec:ldev-sanov.
 :::
 
+::: lean def:ldev-ldp
+:::
+
 Nếu $A$ là một tập với $\inf_{\bar A} I = \inf_{A^\circ} I$, trong đó $\bar A$ là bao đóng và $A^\circ$ là phần trong, thì hai cận gặp nhau, và $\frac1n \log \nu_n(A) \to -\inf_A I$. Một khoảng $[x, \infty)$ với $x$ lớn hơn kỳ vọng và $I$ liên tục tại $x$ là một tập như vậy.
 
 ## Định lý và chứng minh
@@ -43,6 +46,9 @@ Cho $X_1, X_2, \ldots$ là các biến ngẫu nhiên thực độc lập cùng p
 
 1. Các phân phối của $S_n / n$ thỏa mãn nguyên lý độ lệch lớn với hàm tốc độ $I$.
 2. Với mỗi $x \ge m$ có $\mathbb{P}(X_1 \ge x) > 0$, ta có $\frac1n \log \mathbb{P}(S_n \ge nx) \to -I(x)$.
+:::
+
+::: lean thm:ldev-cramer
 :::
 
 Đây là **định lý Cramér**. Chứng minh có năm bước. Ký hiệu $r$ và $s$ là giá trị nhỏ nhất và giá trị lớn nhất của $X_1$ theo nghĩa cận dưới cốt yếu và cận trên cốt yếu: $\mathbb{P}(r \le X_1 \le s) = 1$, và $\mathbb{P}(X_1 \ge a) > 0$ với mỗi $a < s$ và $\mathbb{P}(X_1 \le b) > 0$ với mỗi $b > r$. Chúng có thể vô hạn. Nếu $X_1$ là hằng số, thì $S_n/n = m$ và $I$ bằng $0$ tại $m$ và bằng $\infty$ ở mọi điểm khác, và cả hai phần đều hiển nhiên. Vậy ta giả sử $r < s$.

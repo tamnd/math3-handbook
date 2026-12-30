@@ -48,7 +48,7 @@ This exercise improves the bound on the number of permutation matrices in @thm:m
 1. Show that the real $n \times n$ matrices whose rows and columns all have the sum $0$ form a space of dimension $(n - 1)^2$.
 2. Let $D = \sum_{k = 1}^m \theta_kP_k$, a convex combination with $m > (n - 1)^2 + 1$. Find numbers $\lambda_k$, not all $0$, with $\sum_k \lambda_kP_k = 0$ and $\sum_k \lambda_k = 0$, and use them to remove one $P_k$.
 
-This step is the theorem of Carathéodory: in a space of dimension $d$, each point of the convex hull of a set is a convex combination of at most $d + 1$ points of the set.
+This step is the theorem of Carathéodory. In a space of dimension $d$, each point of the convex hull of a set is a convex combination of at most $d + 1$ points of the set.
 :::
 
 ::: exercise exr:majz-substochastic {level=3}
@@ -72,7 +72,7 @@ A graph on the vertices $1, \dots, n$ is a set of pairs $\{i, j\}$ with $i \ne j
 :::
 
 ::: exercise exr:majz-lean-t-transform {level=2 lean=true}
-Prove in Lean, with the set `doublyStochastic ℝ (Fin n)` of Mathlib, that each permutation matrix is doubly stochastic, and that $tI + (1 - t)P$ is doubly stochastic for each permutation matrix $P$ and each $t \in [0, 1]$.
+Use the set `doublyStochastic ℝ (Fin n)` of Mathlib. Prove in Lean that each permutation matrix is doubly stochastic. Then prove that $tI + (1 - t)P$ is doubly stochastic for each permutation matrix $P$ and each $t \in [0, 1]$.
 :::
 
 ## Talk about it

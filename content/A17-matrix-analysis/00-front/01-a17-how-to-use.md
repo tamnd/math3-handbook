@@ -11,7 +11,7 @@ So we know the full answer for matrices with two rows. One equality and one doub
 The way to it goes through much of the theory of matrices. @fig:a17-chapter-graph shows the thirteen chapters.
 
 ::: figure fig:a17-chapter-graph {fig=a17-front-chapter-graph width=0.95}
-The thirteen chapters of this book, with short titles, in frames for the five parts. The shaded Chapters 10 and 11 have the milestone. An arrow from one chapter to another says that the second chapter uses the first. Only the arrows that no other path of arrows gives are drawn. A chapter without an incoming arrow needs only earlier books.
+The thirteen chapters of this book, with short titles, in frames for the five parts. The shaded Chapters 10 and 11 have the milestone. An arrow from one chapter to another says that the second chapter uses the first. An arrow is drawn only if no other path of arrows joins the same two chapters. A chapter without an incoming arrow needs only earlier books.
 :::
 
 ## Why read it
@@ -101,7 +101,7 @@ Part I, Chapters 1 and 2, sees eigenvalues as extreme values. Chapter 1 asks whe
 
 Part II, Chapters 3 to 6, has the language in which such inequalities are short. Chapter 3 says when one list of numbers is more spread out than another. Chapter 4 finds the possible diagonals of a Hermitian matrix with given eigenvalues. Chapter 5 compares matrices in all invariant norms at once, and Chapter 6 measures the effect of an error.
 
-Part III, Chapters 7 to 9, is about positivity. Chapter 7 works with positive semidefinite matrices and with the maps that preserve them. Chapter 8 proves Loewner's theorem on the functions that respect their order. Chapter 9 is about matrices in which each minor is positive.
+Part III, Chapters 7 to 9, is about positivity. Chapter 7 works with positive semidefinite matrices and with the maps that preserve them. Chapter 8 proves Loewner's theorem on the functions that respect the order on Hermitian matrices. Chapter 9 is about matrices in which each minor is positive.
 
 Part IV, Chapters 10 and 11, has the milestone. Chapter 10 proves that certain inequalities decide which eigenvalues are possible for a sum. Chapter 11 proves that Horn's list gives the same inequalities, and it solves a problem on whole numbers with the same tools.
 
@@ -115,6 +115,6 @@ You can read the book in order. The paths below are shorter. Some examples, rema
 - The saturation theorem: the path to the milestone, and then Sections 11.5 to 11.7.
 - Norms and the effect of errors: Chapters 2 to 6.
 - Order and convexity: Sections 1.8, 2.1 to 2.4 and 2.7, and then Chapters 7 and 8.
-- Total positivity: Section 5.7 up to its first proposition, and then Chapter 9.
+- Total positivity: Section 5.7 up to the end of its first proposition, and then Chapter 9.
 - Polynomials and graphs: Sections 2.1 to 2.5, and then Chapters 12 and 13.
 - A course of one semester: Sections 2.1 to 2.4, 2.7, 3.1 to 3.5, 3.7, 4.1 to 4.3, 4.6 and 5.1 to 5.5. Then come Sections 6.1 to 6.4, 6.6, 6.7 and 7.1 to 7.5. The course has three possible ends: Chapter 10 with Sections 11.1 to 11.4, or Sections 1.8 and 7.7 with Chapter 8, or Section 2.5 with Chapters 12 and 13.

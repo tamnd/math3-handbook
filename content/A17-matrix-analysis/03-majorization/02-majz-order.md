@@ -13,7 +13,7 @@ This relation is **majorization**. We also say that $y$ majorizes $x$.
 For $n = 1$ the condition says $x_1 = y_1$. The sums of the smallest entries give the same order. Since $x^\uparrow_1 + \dots + x^\uparrow_{n - k} = S_n(x) - S_k(x)$, the relation $x \prec y$ holds if and only if $S_n(x) = S_n(y)$ and
 $$ x^\uparrow_1 + \dots + x^\uparrow_m \ge y^\uparrow_1 + \dots + y^\uparrow_m \qquad (m = 1, \dots, n - 1) . $$ {#eq:majz-smallest}
 
-Two signs look alike in this book. Between two lists, $x \prec y$ is majorization. Between two Hermitian matrices, $A \prec B$ is the strict Loewner order of Chapter 2: $B - A$ is positive definite. This chapter uses only the first meaning, and its letters $x$, $y$, $u$, $a$, $b$ always stand for lists.
+Two signs look alike in this book. Between two lists, $x \prec y$ is majorization. Between two Hermitian matrices the book writes $A \preceq B$, the Loewner order of Chapter 2: $B - A$ is positive semidefinite. The sign $\prec$ never stands between two matrices, and in this chapter the letters $x$, $y$, $u$, $a$, $b$ always stand for lists.
 
 The sum $S_k(x)$ is also a maximum. For each set $I \subseteq \{1, \dots, n\}$ with $k$ elements, the sum $\sum_{i \in I} x_i$ is at most $S_k(x)$, since its $k$ terms are entries of $x$ and the $k$ largest entries give the largest sum. The set of the places of $x^\downarrow_1, \dots, x^\downarrow_k$ reaches $S_k(x)$. So
 $$ S_k(x) = \max \Big\{ \sum_{i \in I} x_i : I \subseteq \{1, \dots, n\}, \ |I| = k \Big\} . $$ {#eq:majz-max-form}

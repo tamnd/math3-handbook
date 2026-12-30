@@ -7,7 +7,7 @@ title: Summary
 - Hall's theorem gives Birkhoff's theorem: the doubly stochastic matrices are the convex combinations of the permutation matrices, and these are the extreme points.
 - The theorem of Hardy, Littlewood and Pólya: $x \prec y$ exactly when $x$ lies in the convex hull of the permutations of $y$, and exactly when $\sum_i \varphi(x_i) \le \sum_i \varphi(y_i)$ for each convex $\varphi$.
 - A Schur-convex function respects the order. For a symmetric differentiable $f$ the test is $(x_i - x_j)(\partial_i f - \partial_j f) \ge 0$. The entropy is Schur-concave.
-- $x \prec_w y$ means $x \le u \prec y$ for some $u$, or the inequality for convex increasing $\varphi$. For lists with entries $\ge 0$, $x \prec_{w \log} y$ gives $x \prec_w y$ and $x^p \prec_w y^p$.
+- $x \prec_w y$ holds exactly when $x \le u \prec y$ for some $u$, and exactly when $\sum_i \varphi(x_i) \le \sum_i \varphi(y_i)$ for each convex increasing $\varphi$. For lists with entries $\ge 0$, $x \prec_{w \log} y$ gives $x \prec_w y$ and $x^p \prec_w y^p$.
 - Muirhead: $M_a \le M_b$ on positive lists exactly when $a \prec b$. The AM-GM inequality is the case $(1, \dots, 1) \prec (n, 0, \dots, 0)$.
 
 ## Symbols

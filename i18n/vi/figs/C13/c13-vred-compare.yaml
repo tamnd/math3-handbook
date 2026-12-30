@@ -1,0 +1,7 @@
+# The labels of figs/C13/c13-vred-compare.py in Vietnamese.
+'$\text{crude}$': '$\text{thô}$'
+'$\text{antithetic}$': '$\text{đối nghịch}$'
+'$\text{control}$': '$\text{điều khiển}$'
+'$\text{Latin}$': '$\text{Latin}$'
+alt:
+  c13-vred-compare: "Một đồ thị của phương sai nhân chi phí trên thang lôgarit từ 0.001 đến 2 theo số chiều d từ 1 đến 10. Bốn đường cong đi lên theo d: Monte Carlo thô ở trên cùng, rồi đến cặp đối nghịch, rồi đến biến điều khiển, và các điểm siêu lập phương Latin thấp nhất hoặc gần biến điều khiển. Khoảng cách giữa các đường cong thu hẹp khi d tăng."

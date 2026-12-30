@@ -1,7 +1,7 @@
 ---
 title: "Nhiều số hạng hơn"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/07-dsun-more.md
-source_hash: "db5c4d2f"
+source_hash: "4b137d44"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Giả sử @thm:dsub-p-adic. Cho $K$ là một trường số, $S$ là một t�
 Kế hoạch chứng minh: tại mỗi chỗ, ta thay số hạng lớn nhất bằng tổng, tức là $1$. Điều này làm một tích các dạng tuyến tính trở nên nhỏ, và định lý không gian con cho một hệ thức tuyến tính, nhờ đó bớt đi một biến.
 
 ::: proof
-Ta dùng quy nạp theo $n$, đồng thời cho mọi $S$ và mọi $a_i$. Với $n = 1$ có một nghiệm. Cho $n \geq 2$. Ta có thể mở rộng $S$ cho đến khi mọi $a_i$ là phần tử $S$-khả nghịch, rồi thay $a_ix_i$ bằng $x_i$. Vậy giả sử mọi $a_i = 1$.
+Ta dùng quy nạp theo $n$, đồng thời cho mọi $S$ và mọi $a_i$. Với $n = 1$ có nhiều nhất một nghiệm. Cho $n \geq 2$. Ta có thể mở rộng $S$ cho đến khi mọi $a_i$ là phần tử $S$-khả nghịch, rồi thay $a_ix_i$ bằng $x_i$. Vậy giả sử mọi $a_i = 1$.
 
 *Một hệ thức.* Cho $x = (x_1, \dots, x_n)$ là một nghiệm. Với mỗi $v \in M_S$, chọn một chỉ số $i(v)$ với $\lvert x_{i(v)}\rvert_v = \max_i\lvert x_i\rvert_v$. Có hữu hạn hàm $v \mapsto i(v)$, nên ta cố định một hàm. Lấy các dạng $L_{iv} = X_i$ với $i \neq i(v)$ và $L_{i(v)v} = X_1 + \dots + X_n$. Chúng độc lập tuyến tính với mỗi $v$, và dạng cuối có giá trị $1$ tại $x$. Theo công thức tích, $\prod_{v\in M_S}\lvert x_i\rvert_v = 1$ với mỗi $i$, và do đó
 $$ \prod_{v\in M_S}\prod_{i=1}^n\lvert L_{iv}(x)\rvert_v = \prod_{v\in M_S}\frac{1}{\max_i\lvert x_i\rvert_v} = H(x)^{-1} , $$

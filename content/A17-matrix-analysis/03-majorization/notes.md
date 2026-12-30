@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-R. F. Muirhead [@muirhead1902] compared symmetric sums of monomials in 1902, and his condition on the exponents is the order of this chapter. Issai Schur [@schur1923] studied in 1923 averages with doubly stochastic weights, and applied them to the diagonal and the eigenvalues of a Hermitian form. The functions that respect the order carry his name. G. H. Hardy, J. E. Littlewood and G. Pólya [@hardylittlewoodpolya1929] proved in 1929 that the partial sums, the doubly stochastic matrices and the convex functions give the same order. J. Karamata proved the form for convex functions on an interval in 1932.
+R. F. Muirhead [@muirhead1902] compared symmetric sums of monomials with integer exponents in 1902, and his condition on the exponents is the order of this chapter. Issai Schur [@schur1923] studied in 1923 averages with doubly stochastic weights, and applied them to the diagonal and the eigenvalues of a Hermitian form. The functions that respect the order carry his name. G. H. Hardy, J. E. Littlewood and G. Pólya [@hardylittlewoodpolya1929] proved in 1929 that the partial sums, the doubly stochastic matrices and the convex functions give the same order. J. Karamata proved the form for convex functions on an interval in 1932.
 
-Dénes Kőnig [@konig1916] showed in 1916 that a bipartite graph in which each dot has $k$ lines splits into $k$ matchings. @exr:majz-regular is the same fact for matrices. Philip Hall [@hall1935] proved his theorem on distinct representatives in 1935, and P. R. Halmos and H. E. Vaughan [@halmos1950] gave the short induction of @thm:majz-hall in 1950. Garrett Birkhoff [@birkhoff1946] proved in 1946 that the doubly stochastic matrices are the convex hull of the permutation matrices.
+Dénes Kőnig [@konig1916] showed in 1916 that a bipartite graph in which each dot has $k$ lines splits into $k$ matchings. @exr:majz-regular is the same fact for matrices, with several lines between two dots allowed. Philip Hall [@hall1935] proved his theorem on distinct representatives in 1935, and P. R. Halmos and H. E. Vaughan [@halmos1950] gave the short induction of @thm:majz-hall in 1950. Garrett Birkhoff [@birkhoff1946] proved in 1946 that the doubly stochastic matrices are the convex hull of the permutation matrices.
 
 ## Where it goes
 

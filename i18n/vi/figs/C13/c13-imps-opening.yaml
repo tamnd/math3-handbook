@@ -1,0 +1,4 @@
+# The labels of figs/C13/c13-imps-opening.py in Vietnamese.
+'$\text{density}$': '$\text{mật độ}$'
+alt:
+  c13-imps-opening: "Một đồ thị của hai đường cong hình chuông trên thang lôgarit từ 10 mũ âm 18 đến 1, với x từ -3 đến 9. Mật độ chuẩn tắc có đỉnh tại 0, và mật độ dịch chuyển có đỉnh tại 5. Dải x > 5 được tô bóng. Một đoạn thẳng đứng tại x = 6.5 nối hai đường cong; độ dài của nó là lôgarit của trọng số."

@@ -29,7 +29,7 @@ For part 3, suppose first that equality holds in part 1. Then the two inequaliti
 
 For $j = 1$ and $i = k$, part 1 is the upper bound of @cor:man-weyl. For $j = n$ and $i = k$, part 2 is the lower bound.
 
-Each pair $(i, j)$ with $i + j - 1 \le n$ gives one upper bound, and each pair with $i + j \ge n + 1$ gives one lower bound. @fig:wmin-weyl shows the pairs for $n = 4$. The pairs on one diagonal $i + j = \text{const}$ give bounds for the same eigenvalue of $C$, and the best bound is the least of them.
+Each pair $(i, j)$ with $i + j - 1 \le n$ gives one upper bound, and each pair with $i + j \ge n + 1$ gives one lower bound. @fig:wmin-weyl shows the pairs for $n = 4$. On one diagonal $i + j = \text{const}$, the upper bounds are for the same eigenvalue of $C$, and the best one is the least. The lower bounds on it are for one eigenvalue too, and the best one is the greatest.
 
 ::: figure fig:wmin-weyl {fig=a17-wmin-weyl width=0.9}
 The pairs $(i, j)$ of Weyl's inequalities for $n = 4$. A filled dot at $(i, j)$ gives the upper bound $\lambda_{i + j - 1}(C) \le \lambda_i(A) + \lambda_j(B)$, and its number is $i + j - 1$. A ring gives the lower bound $\lambda_{i + j - 4}(C) \ge \lambda_i(A) + \lambda_j(B)$, and its number is $i + j - 4$. The dots on the diagonal $i + j = 5$ give both bounds, for $\lambda_4(C)$ and for $\lambda_1(C)$.

@@ -1,0 +1,12 @@
+key: smith1972
+type: article
+authors: [P. F. Smith]
+title: On two-sided artinian quotient rings
+journal: Glasgow Mathematical Journal
+volume: 13
+number: 2
+year: 1972
+pages: 159-163
+doi: 10.1017/S0017089500001592
+open: true
+note: Recalls Small's theorem on Artinian quotient rings in its right-hand form (Theorem 1.5) and proves that a Noetherian ring has an Artinian two-sided quotient ring exactly when each prime made of zero divisors is minimal.

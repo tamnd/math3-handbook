@@ -1,0 +1,10 @@
+key: agdaunimath2026
+type: software
+authors: [The agda-unimath developers]
+last_names: [The agda-unimath developers]
+title: "agda-unimath: a library of univalent mathematics in Agda"
+commit: 86c8c81c0d68022a7108639b51d1161e2b18f6e5
+year: 2026
+url: https://github.com/UniMath/agda-unimath
+open: true
+note: Looked at on 29 December 2026. It has the files src/foundation/structure-identity-principle.lagda.md and src/category-theory/categories.lagda.md.

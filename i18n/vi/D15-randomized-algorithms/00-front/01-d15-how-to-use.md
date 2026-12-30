@@ -22,7 +22,7 @@ Mười hai chương của cuốn sách này, với tên ngắn. Các khung củ
 
 ## Vì sao nên đọc
 
-Đồng xu làm cho nhiều thuật toán đơn giản và nhanh. Một phần tử chốt ngẫu nhiên làm cho sắp xếp nhanh chạy nhanh trên mọi đầu vào, và một hàm băm ngẫu nhiên rải mọi tập khóa lên một bảng. Một bước ngẫu nhiên khám phá một đồ thị với ít bộ nhớ. Một bản phác ngẫu nhiên của một luồng dữ liệu dài trả lời các câu hỏi về luồng chỉ với vài từ bộ nhớ. Với việc đếm, đồng xu còn làm được nhiều hơn: một mẫu ngẫu nhiên của một tập lớn các đối tượng cho biết tập đó lớn đến mức nào.
+Đồng xu làm cho nhiều thuật toán đơn giản và nhanh. Một phần tử chốt ngẫu nhiên làm cho sắp xếp nhanh chạy nhanh trên mọi đầu vào, và một hàm băm ngẫu nhiên rải mọi tập khóa lên một bảng. Một bước ngẫu nhiên khám phá một đồ thị với ít bộ nhớ. Một bản phác thảo ngẫu nhiên của một luồng dữ liệu dài trả lời các câu hỏi về luồng chỉ với vài từ bộ nhớ. Với việc đếm, đồng xu còn làm được nhiều hơn: một mẫu ngẫu nhiên của một tập lớn các đối tượng cho biết tập đó lớn đến mức nào.
 
 Khi học xong cuốn sách, bạn có thể:
 
@@ -103,7 +103,7 @@ Lôgarit $\ln$ là lôgarit tự nhiên, còn $\log_2$ là lôgarit cơ số 2. 
 
 Phần I, các Chương 1 đến 4, có các cách thiết kế cơ bản. Chương 1 định nghĩa hai loại thuật toán ngẫu nhiên hóa và tìm một lát cắt nhỏ nhất bằng phép co cạnh. Chương 2 bỏ bi vào hộp, chứng minh các cận Chernoff mà phần còn lại của cuốn sách dùng, và chỉ ra rằng hai lựa chọn ngẫu nhiên tốt hơn một lựa chọn rất nhiều. Chương 3 dựng các bảng băm: băm phổ quát, băm hoàn hảo, băm chim cu và các bộ lọc Bloom. Chương 4 kiểm tra xem hai đối tượng có bằng nhau không bằng một dấu vân tay ngẫu nhiên ngắn, và tìm các cặp ghép hoàn hảo bằng đa thức.
 
-Phần II, các Chương 5 đến 7, có các bước ngẫu nhiên và dữ liệu. Chương 5 tính thời gian chạm và thời gian phủ của các bước ngẫu nhiên từ một mạng điện, và lấy mẫu một cây khung đều. Chương 6 đọc một luồng dữ liệu dài một lần và giữ một bản phác nhỏ của nó. Chương 7 đưa các điểm vào một không gian ít chiều và tìm các láng giềng gần.
+Phần II, các Chương 5 đến 7, có các bước ngẫu nhiên và dữ liệu. Chương 5 tính thời gian chạm và thời gian phủ của các bước ngẫu nhiên từ một mạng điện, và lấy mẫu một cây khung đều. Chương 6 đọc một luồng dữ liệu dài một lần và giữ một bản phác thảo nhỏ của nó. Chương 7 đưa các điểm vào một không gian ít chiều và tìm các láng giềng gần.
 
 Phần III, các Chương 8 và 9, lấy mẫu. Chương 8 phân tích thuật toán lấy mẫu lại của bổ đề địa phương bằng nén entropy, và lấy mẫu chính xác bằng cách loại bỏ từng phần. Chương 9 dựng các xích Markov cho các phép tô màu và cho các mô hình của vật lý, chặn thời gian trộn của chúng bằng ghép cặp theo đường, và lấy mẫu chính xác bằng ghép cặp từ quá khứ.
 

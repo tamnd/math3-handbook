@@ -35,7 +35,7 @@ The line $l$ through $C$ is parallel to $AB$. The angle $a$ at $A$ is alternate 
 
 The line $l$ is not part of the triangle. We drew it to make the proof work. It is an auxiliary line, as the line $k$ in @ex:apl-zigzag. Many proofs in geometry start with a good auxiliary line.
 
-Look at what the proof used: the parallel through a point, the equal alternate angles, and the angles on a straight line. Each of these is proved in Chapter 1 or in S7 from the basic fact of parallel lines. So the angle sum depends on the basic fact. This is why it fails on a ball, where no lines are parallel.
+Look at what the proof used: the parallel through a point, the equal alternate angles, and the angles on a straight line. The first two are proved in Chapter 1, and the third in S7. The proof that alternate angles are equal needs the basic fact of parallel lines. So the angle sum depends on the basic fact. This is why it fails on a ball, where no lines are parallel.
 
 ## Five results from the angle sum
 

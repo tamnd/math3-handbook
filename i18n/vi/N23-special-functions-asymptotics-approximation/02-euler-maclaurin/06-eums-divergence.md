@@ -1,7 +1,7 @@
 ---
 title: "Khi nào thì dừng"
 source: content/N23-special-functions-asymptotics-approximation/02-euler-maclaurin/06-eums-divergence.md
-source_hash: "84897f02"
+source_hash: "66839419"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Nếu số các số hạng là một số $m$ cố định thì sai số của công thức Stirling tiến tới 0 khi $z \to \infty$. Điều gì xảy ra với một $z$ cố định khi số các số hạng tăng?
 
-::: proposition prop:eums-divergence (Sự phân kỳ và số hạng nhỏ nhất) {lean="none: Mathlib không có kết quả tiệm cận nào cho các số Bernoulli"}
+::: proposition prop:eums-divergence (Sự phân kỳ và số hạng nhỏ nhất)
 1. Khi $j \to \infty$, ta có $|B_{2j}| \Big/ \dfrac{2 (2j)!}{(2\pi)^{2j}} \to 1$. Chuỗi Stirling $\sum_{j \ge 1} \frac{B_{2j}}{2j (2j - 1) z^{2j-1}}$ phân kỳ với mỗi $z \ne 0$, và các số hạng của nó không bị chặn.
 2. Với $x > 0$, gọi $A(x) = \min_{j \ge 1} \frac{|B_{2j}|}{2j(2j - 1) x^{2j-1}}$ là giá trị tuyệt đối nhỏ nhất của một số hạng. Khi đó
 $$ A(x) \Big/ \frac{e^{-2\pi x}}{\pi \sqrt x} \to 1 \qquad (x \to \infty) . $$ {#eq:eums-least-term}
@@ -30,6 +30,9 @@ $$ b_v = \sqrt{\frac{2\pi}{v}} \Big( 1 + \frac sy \Big)^{y+s} e^{-y-s} \Big( 1 +
 *Chỉ số $u$ lẻ và thừa số.* Một trong hai số $v$ và $v + 1$ là số lẻ. Ta gọi số lẻ đó là $u_0 = 2j_0 - 1$. Theo công thức của thương, $b_{u_0} \le \frac{v}{y} b_v \le (1 + \frac1y) b_v$. Vì $\zeta(2j) \ge 1$ với mọi $j$,
 $$ \frac{b_v}{\pi} \le A(x) \le \frac{\zeta(2j_0)}{\pi} \, b_{u_0} \le \frac{\zeta(2j_0)}{\pi} \Big( 1 + \frac1y \Big) b_v . $$
 Khi $x \to \infty$ thì $j_0 \to \infty$ và $\zeta(2j_0) \to 1$. Cả hai đầu của dãy bất đẳng thức, khi chia cho $\frac{e^{-2\pi x}}{\pi \sqrt x}$, đều tiến tới 1.
+:::
+
+::: lean prop:eums-divergence
 :::
 
 Chứng minh còn cho thấy số hạng nhỏ nhất nằm ở đâu: $2j - 1$ xấp xỉ bằng $2\pi x$, nên $j$ xấp xỉ bằng $\pi x$. Cho đến vị trí này các số hạng giảm, và sau đó chúng tăng không bị chặn. @fig:eums-terms cho thấy các số hạng với ba giá trị của $x$.

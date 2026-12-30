@@ -31,7 +31,7 @@ A calculator gives the three ratios for any angle. Set it to degrees first. Most
 | $\cos A$ | 0.9848 | 0.9397 | 0.8660 | 0.7660 | 0.6428 | 0.5000 | 0.3420 | 0.1736 |
 | $\tan A$ | 0.1763 | 0.3640 | 0.5774 | 0.8391 | 1.1918 | 1.7321 | 2.7475 | 5.6713 |
 
-The calculator does not measure drawings. It computes the values with formulas that you will meet in later books. For now, a calculator value is a fact that you can check with a careful drawing, as in @ex:rtt-measure: the table gives $\tan 35^\circ \approx 0.7002$, and the drawing gave 0.70.
+The calculator does not measure drawings. It computes the values with formulas that you will meet in later books. For now, a calculator value is a fact that you can check with a careful drawing, as in @ex:rtt-measure: the calculator gives $\tan 35^\circ \approx 0.7002$, and the drawing gave 0.70.
 
 ::: pitfall pit:rtt-sin-times (The sine is not a product)
 $\sin A$ is one number, the sine of the angle $A$. It is not "sin" times $A$, and "sin" with no angle means nothing. So you cannot cancel: $\frac{\sin A}{A}$ is not "sin", and $\sin 2A$ is not $2 \sin A$. For example, $\sin 60^\circ \approx 0.866$, but $2 \sin 30^\circ = 1$.

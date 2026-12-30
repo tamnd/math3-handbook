@@ -1,7 +1,7 @@
 ---
 title: Ghép nhóm dữ liệu
 source: content/S13-data-and-chance/02-dot-plots-histograms/03-dph-intervals.md
-source_hash: "1fb5cae2"
+source_hash: "f0a49801"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Bước 3. Kiểm tra: $2 + 3 + 7 + 8 + 4 + 3 + 2 + 1 = 30$.
 Một bảng ghép nhóm làm mất một số thông tin. Từ bảng, ta biết rằng 8 học sinh cao từ 150 đến dưới 155 cm, nhưng ta không còn biết chiều cao chính xác của các bạn ấy. Đổi lại, ta thấy được hình dạng.
 
 ::: example ex:dph-bad-intervals (Một phản ví dụ: các khoảng chồng lên nhau)
-Sam dùng các khoảng 135 đến 140, 140 đến 145, 145 đến 150, và cứ thế, và bạn ấy xếp mỗi chiều cao nằm trên vết cắt vào cả hai khoảng. Bảng của bạn ấy đếm 150 hai lần và có tổng là 33. Đây không phải là các khoảng nhóm theo nghĩa của ta, vì 150 thuộc hai khoảng. Quy tắc “từ $a$ đến dưới $b$” ngăn điều này.
+Sam dùng các khoảng 135 đến 140, 140 đến 145, 145 đến 150, và cứ thế, và bạn ấy xếp mỗi chiều cao nằm trên vết cắt vào cả hai khoảng. Sáu chiều cao nằm trên vết cắt: 145, 150, 150, 155, 160 và 165. Bảng của bạn ấy đếm mỗi chiều cao đó hai lần và có tổng là 36, chứ không phải 30. Đây không phải là các khoảng nhóm theo nghĩa của ta, vì 150 thuộc hai khoảng. Quy tắc “từ $a$ đến dưới $b$” ngăn điều này.
 :::
 
 ## Chọn các khoảng

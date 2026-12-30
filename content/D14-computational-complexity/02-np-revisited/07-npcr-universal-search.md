@@ -50,7 +50,7 @@ So if $\mathrm{P} = \mathrm{NP}$, we already have a program that solves all sati
 The bound @eq:npcr-levin-bound hides a factor $4^{|\alpha|}$. If the best program for the usual formulas has a code of $1000$ letters, then the bound allows $W$ to be slower by a factor of $4^{1000} > 10^{600}$.
 :::
 
-The same works for each problem in $\mathrm{NP}$, with its verifier in the place of the check. The proof relativizes, if $W$ and the machines $A$ use the same oracle and we search certificates for an NP-complete set for this oracle.
+The same works for each problem in $\mathrm{NP}$, with its verifier in the place of the check. The proof relativizes, if $W$ and the machines $A$ use the same oracle and we search for certificates for an NP-complete set for this oracle.
 
 ::: check chk:npcr-universal-search
 1. In @ex:npcr-levin, let $A_4$ need $40$ steps. In which stage does the search succeed?

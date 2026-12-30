@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S20-sequences-and-series/09-squares-and-cubes/notes.md
-source_hash: "21bd1444"
+source_hash: "8b83207e"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,4 +24,4 @@ Graham, Knuth và Patashnik tìm tổng các bình phương theo nhiều cách, 
 
 ## Kiến thức này dẫn tới đâu
 
-Chương 10 cho số các số hạng của một tổng tăng mãi không dừng. Trong N1 Giải tích, các cột của @fig:sqc-volume trở nên ngày càng mảnh hơn, và diện tích dưới $y = x^2$ từ 0 đến $a$ trở thành tích phân $\frac{a^3}{3}$. Đây là giới hạn của $\frac{P_n}{n^3} = \frac13$ dưới một hình thức mới. S21 Đếm và xác suất đếm các cách chọn 2 và 3 đối tượng từ $n$ đối tượng, và các số $T_n$ và $\mathrm{Te}_n$ quay lại dưới dạng những số đếm như vậy. Trong S22 Thống kê, tổng của @exr:sqc-spread cho độ phân tán của dữ liệu $1, 2, \dots, n$. D1 Toán rời rạc và F1 Chứng minh tìm tổng của mọi lũy thừa bằng phép tính sai phân và bằng các số Bernoulli.
+Chương 10 cho số các số hạng của một tổng tăng mãi không dừng. Trong N1 Giải tích, các cột của @fig:sqc-volume trở nên ngày càng mảnh hơn, và diện tích dưới $y = x^2$ từ 0 đến $a$ trở thành tích phân $\frac{a^3}{3}$. Đây là cách nói mới của việc $\frac{P_n}{n^3}$ gần $\frac13$ bao nhiêu tùy ý khi $n$ tăng. S21 Đếm và xác suất đếm các cách chọn 2 và 3 đối tượng từ $n$ đối tượng, và các số $T_n$ và $\mathrm{Te}_n$ quay lại dưới dạng những số đếm như vậy. Trong S22 Thống kê, tổng của @exr:sqc-spread cho độ phân tán của dữ liệu $1, 2, \dots, n$. D1 Toán rời rạc và F1 Chứng minh tìm tổng của mọi lũy thừa bằng phép tính sai phân và bằng các số Bernoulli.

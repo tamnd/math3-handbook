@@ -1,5 +1,5 @@
 ---
-title: "A larger exponent gives a larger power"
+title: "Larger exponents and larger powers"
 ---
 
 In Chapter 2 we gave a meaning to $b^r$ for every base $b > 0$ and every rational exponent $r$. For example, $2^{1/2} = \sqrt{2} \approx 1.414$, $2^{2/3} = \sqrt[3]{4} \approx 1.587$ and $2^{3/4} = \sqrt[4]{8} \approx 1.682$. The exponents grow, $\frac{1}{2} < \frac{2}{3} < \frac{3}{4}$, and the powers grow too. In this section we prove that this always happens when the base is larger than 1. This rule of order is the tool of the whole chapter.
