@@ -63,25 +63,25 @@ The double integrator from $x(0) = (1, 0)$, with the observer started at $\hat x
 The observer is a special case of a linear controller with a state of its own. A **dynamic output feedback** is a controller
 $$ z' = Fz + Gy , \qquad u = Hz + Jy , $$ {#eq:stbz-controller}
 with a state $z \in \mathbb{R}^q$ and real matrices $F$, $G$, $H$ and $J$ of matching sizes. The dimension $q = 0$ is allowed, and then the controller is $u = Jy$. With @eq:stbz-plant the closed loop has the state $(x, z)$ and the matrix
-$$ M_{\mathrm{cl}} = \begin{bmatrix} A + BJC & BH \\ GC & F \end{bmatrix} . $$ {#eq:stbz-closed-controller}
+$$ N = \begin{bmatrix} A + BJC & BH \\ GC & F \end{bmatrix} . $$ {#eq:stbz-closed-controller}
 
 ::: theorem thm:stbz-output-feedback (Stabilization by output feedback) {lean="none: no Lean tie is planned"}
-There is a controller @eq:stbz-controller of some dimension $q \ge 0$ that makes $M_{\mathrm{cl}}$ a Hurwitz matrix if and only if $(A, B)$ is stabilizable and $(C, A)$ is detectable.
+There is a controller @eq:stbz-controller of some dimension $q \ge 0$ that makes $N$ a Hurwitz matrix if and only if $(A, B)$ is stabilizable and $(C, A)$ is detectable.
 :::
 
 ::: proof
-Sufficiency. Choose $K$ with $A + BK$ Hurwitz and, by @prop:stbz-observer, $L$ with $A - LC$ Hurwitz. Take $q = n$, $F = A + BK - LC$, $G = L$, $H = K$ and $J = 0$. Then $M_{\mathrm{cl}}$ is the matrix $M$ of @eq:stbz-observer-loop, and it is Hurwitz by @thm:stbz-separation.
+Sufficiency. Choose $K$ with $A + BK$ Hurwitz and, by @prop:stbz-observer, $L$ with $A - LC$ Hurwitz. Take $q = n$, $F = A + BK - LC$, $G = L$, $H = K$ and $J = 0$. Then $N$ is the matrix $M$ of @eq:stbz-observer-loop, and it is Hurwitz by @thm:stbz-separation.
 
-The pair is stabilizable. Let $M_{\mathrm{cl}}$ be Hurwitz and $x^0 \in \mathbb{R}^n$. Let $(x(t), z(t))$ be the solution of the closed loop from $(x^0, 0)$, and put $u(t) = H z(t) + J C x(t)$. This control is continuous, so it is admissible, and $x' = Ax + Bu$ with $x(0) = x^0$. Since $M_{\mathrm{cl}}$ is Hurwitz, $(x(t), z(t)) \to 0$ by @cor:jor-stability. So condition (d) of @thm:stbz-stabilizable holds, and $(A, B)$ is stabilizable.
+The pair is stabilizable. Let $N$ be Hurwitz and $x^0 \in \mathbb{R}^n$. Let $(x(t), z(t))$ be the solution of the closed loop from $(x^0, 0)$, and put $u(t) = H z(t) + J C x(t)$. This control is continuous, so it is admissible, and $x' = Ax + Bu$ with $x(0) = x^0$. Since $N$ is Hurwitz, $(x(t), z(t)) \to 0$ by @cor:jor-stability. So condition (d) of @thm:stbz-stabilizable holds, and $(A, B)$ is stabilizable.
 
-The pair is detectable. Let $x$ solve $x' = Ax$ with $C x(t) = 0$ for all $t \ge 0$, and put $z(t) = 0$. Then $x' = Ax = (A + BJC) x + BH z$, since $Cx = 0$, and $z' = 0 = GCx + Fz$. So $(x, z)$ solves the closed loop, and it tends to $0$ because $M_{\mathrm{cl}}$ is Hurwitz. So $x(t) \to 0$, and $(C, A)$ is detectable by @def:obsv-detectable.
+The pair is detectable. Let $x$ solve $x' = Ax$ with $C x(t) = 0$ for all $t \ge 0$, and put $z(t) = 0$. Then $x' = Ax = (A + BJC) x + BH z$, since $Cx = 0$, and $z' = 0 = GCx + Fz$. So $(x, z)$ solves the closed loop, and it tends to $0$ because $N$ is Hurwitz. So $x(t) \to 0$, and $(C, A)$ is detectable by @def:obsv-detectable.
 :::
 
 For the double integrator with $y = x_1$, the controller of the proof has $F = A + bK - LC$ with the rows $(-4, 1)$ and $(-5, -2)$, $G = (4, 4)$, $H = (-1, -2)$ and $J = 0$.
 
 ## When a hypothesis is missing
 
-Let the camera see only the speed, $y = x_2$, as in @ex:obsv-speed-only. The pair $(A, b)$ of the double integrator is controllable, but $(C, A)$ with $C = (0, 1)$ is not detectable: the solution $x(t) = (1, 0)$ of $x' = Ax$ has $y = 0$ and does not tend to $0$. So no controller works. We can see this directly. For any controller @eq:stbz-controller and any number $c$, the constant $(x, z) = ((c, 0), 0)$ solves the closed loop, since $y = 0$, $u = 0$ and $z' = 0$. So $M_{\mathrm{cl}}$ has the eigenvalue $0$. No measurement of the speed tells where the cart stands.
+Let the camera see only the speed, $y = x_2$, as in @ex:obsv-speed-only. The pair $(A, b)$ of the double integrator is controllable, but $(C, A)$ with $C = (0, 1)$ is not detectable: the solution $x(t) = (1, 0)$ of $x' = Ax$ has $y = 0$ and does not tend to $0$. So no controller works. We can see this directly. For any controller @eq:stbz-controller and any number $c$, the constant $(x, z) = ((c, 0), 0)$ solves the closed loop, since $y = 0$, $u = 0$ and $z' = 0$. So $N$ has the eigenvalue $0$. No measurement of the speed tells where the cart stands.
 
 ::: check chk:stbz-observer
 1. For the double integrator with $y = x_1$, find $L$ such that $A - LC$ has the double root $-3$.

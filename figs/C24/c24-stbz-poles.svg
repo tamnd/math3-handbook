@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="158.44pt" viewBox="0 0 378.1 158.44">
-<!-- figure c24-stbz-poles from figs/C24/c24-stbz-poles.py, function poles; no label -->
-<metadata id="m3-figure">{"name": "c24-stbz-poles", "source": "figs/C24/c24-stbz-poles.py", "function": "poles", "labels": [], "sha256": "833fb4c2aa45826acf1a2e531e4224150ec96181c830688f4dc125bba0ee52d6", "alt": "Two panels. Left: the left part of the complex plane. Black dots mark -1 and -2, each twice; open circles mark -2 + 2i and -2 - 2i, each twice; and an accent dot marks -3 four times. Right: the control u against the time t from 0 to 4 for the three laws. The curves start at about 2.3, 4.8 and 7.2, fall below 0 within one second and then die out."}</metadata>
+<!-- figure c24-stbz-poles from figs/C24/c24-stbz-poles.py, function poles; fig:stbz-poles -->
+<metadata id="m3-figure">{"name": "c24-stbz-poles", "source": "figs/C24/c24-stbz-poles.py", "function": "poles", "labels": ["fig:stbz-poles"], "sha256": "3377c644398a69cc8a7029e0f73f24ccaca6613c84446330b889d0b431e838d7", "alt": "Two panels. Left: the left part of the complex plane. Black dots mark -1 and -2, each twice; open circles mark -2 + 2i and -2 - 2i, each twice; and an accent dot marks -3 four times. Right: the control u against the time t from 0 to 4 for the three laws. The curves start at about 2.3, 4.8 and 7.2, fall below 0 within one second and then die out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -204,12 +204,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="187.904" y="9.224"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="229.214" y="119.884"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="270.172" y="119.9"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="311.158" y="119.9"/>

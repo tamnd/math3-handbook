@@ -74,7 +74,7 @@ Put $G(s) = e^{-As} B B^{\mathsf T} e^{-A^{\mathsf T} s}$ and $E = G(T)$. Then $
 $$ A V_T + V_T A^{\mathsf T} = B B^{\mathsf T} - E . $$
 Since $BK V_T = -B B^{\mathsf T}$ and $V_T K^{\mathsf T} B^{\mathsf T} = -B B^{\mathsf T}$, with $F = A + BK$ this becomes
 $$ F V_T + V_T F^{\mathsf T} = -B B^{\mathsf T} - E . $$ {#eq:stbz-kb}
-The right side is only negative semidefinite, so @thm:lyap-equation does not apply directly. We argue with an eigenvector instead. Let $\lambda$ be an eigenvalue of $F$, and let $w \ne 0$ be a complex row with $wF = \lambda w$. Since $F$ is real, $F^{\mathsf T} w^* = \bar\lambda w^*$, where $w^*$ is the conjugate transpose. Multiply @eq:stbz-kb by $w$ on the left and by $w^*$ on the right:
+The right side is negative semidefinite but need not be negative definite, so @thm:lyap-equation does not apply directly. We argue with an eigenvector instead. Let $\lambda$ be an eigenvalue of $F$, and let $w \ne 0$ be a complex row with $wF = \lambda w$. Since $F$ is real, $F^{\mathsf T} w^* = \bar\lambda w^*$, where $w^*$ is the conjugate transpose. Multiply @eq:stbz-kb by $w$ on the left and by $w^*$ on the right:
 $$ 2 \operatorname{Re} \lambda \cdot w V_T w^* = -|wB|^2 - |w e^{-AT} B|^2 \le 0 . $$
 Write $w^* = a + ib$ with real $a$ and $b$. Then $w V_T w^* = a^{\mathsf T} V_T a + b^{\mathsf T} V_T b > 0$, so $\operatorname{Re} \lambda \le 0$. If $\operatorname{Re} \lambda = 0$, then $wB = 0$, so $wA = wF - wBK = \lambda w$. So $\lambda$ is an eigenvalue of $A$ and $\operatorname{rank}_{\mathbb{C}} [\lambda I - A, B] < n$, against @thm:ctrb-hautus. Hence $\operatorname{Re} \lambda < 0$ for each eigenvalue of $F$.
 :::
@@ -95,5 +95,5 @@ The proposition needs controllability, not only stabilizability. For $A = \opera
 ::: check chk:stbz-stabilizable
 1. Is the pair $A = \begin{bmatrix} 0 & 1 \\ 0 & 1 \end{bmatrix}$, $b = e_1$ stabilizable? Use test (b).
 2. Find the gain of Kleinman and Bass for the double integrator with $T = 2$ and the polynomial of its closed loop.
-3. For $A = \operatorname{diag}(1, -1)$ and $b = e_1$, find a number $c$ such that the control $u(t) = c e^{-t}$ brings the solution from $x^0$ to $0$ as $t \to \infty$. This control is not of the form $u = Kx(t)$ with a fixed $K$ that serves all starts.
+3. For $A = \operatorname{diag}(1, -1)$ and $b = e_1$, find a number $c$ such that the control $u(t) = c e^{-t}$ brings the solution from $x^0$ to $0$ as $t \to \infty$. Which law $u = Kx$ gives the same control for every start?
 :::

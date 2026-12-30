@@ -111,8 +111,8 @@ def poles(left, right):
     left.point((-3, 0), color="accent", r=2.2)
     left.label((-3, 0), "4", pos="above", gap=3, color="accent")
     right.view(-0.5, 4.5, -2.2, 8.4)
-    right.axes(0, 4.2, -1.8, 7.8, xlabel="t", ylabel="u", xticks=[2, 3, 4], yticks=[-1, 2, 4, 6],
-               yticklabels=["-1", "2", "4", "6"], origin=(0, 0), over=0.15)
+    right.axes(0, 4.2, -1.8, 7.8, xlabel="t", ylabel="u", xticks=[1, 2, 3, 4], yticks=[-1, 2, 4, 6],
+               yticklabels=["-1", "2", "4", "6"], origin=(0, 0), over=0.15, bare=("x1", "x2"))
     for name, pts in U.items():
         c, w, d = STYLE[name]
         right.curve(pts, color=c, width=w, dash=d)
