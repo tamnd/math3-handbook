@@ -8286,6 +8286,78 @@
     en: [algorithm of Wilson]
   home: D15/05-random-walks-electrical/08-rwg-wilson
   prerequisites: [loop-erased-random-walk, spanning-tree]
+- id: streaming-model
+  term:
+    en: streaming model
+    vi: mô hình luồng dữ liệu
+  forms:
+    en: [streaming models]
+  home: D15/06-streaming-sketches/02-skch-model
+  prerequisites: [randomized-algorithm, frequency]
+- id: frequency-moment
+  term:
+    en: frequency moment
+    vi: mômen tần số
+  forms:
+    en: [frequency moments]
+  home: D15/06-streaming-sketches/02-skch-model
+  prerequisites: [streaming-model, lp-norm]
+- id: ams-sketch
+  term:
+    en: AMS sketch
+    vi: bản phác thảo AMS
+  forms:
+    en: [AMS sketches]
+  home: D15/06-streaming-sketches/03-skch-ams
+  prerequisites: [frequency-moment, strongly-universal-hashing, finite-field, variance, median-trick]
+- id: count-min-sketch
+  term:
+    en: Count-Min sketch
+    vi: bản phác thảo Count-Min
+  forms:
+    en: [Count-Min sketches]
+  home: D15/06-streaming-sketches/04-skch-count-min
+  prerequisites: [streaming-model, universal-hashing]
+- id: count-sketch
+  term:
+    en: Count Sketch
+    vi: Count Sketch
+  forms:
+    en: [Count Sketches]
+  home: D15/06-streaming-sketches/04-skch-count-min
+  prerequisites: [count-min-sketch, pairwise-independent, median-trick, euclidean-norm]
+- id: heavy-hitter
+  term:
+    en: heavy hitter
+    vi: phần tử xuất hiện nhiều
+  forms:
+    en: [heavy hitters]
+  home: D15/06-streaming-sketches/05-skch-misra-gries
+  prerequisites: [streaming-model, frequency]
+- id: misra-gries-summary
+  term:
+    en: Misra-Gries summary
+    vi: bản tóm tắt Misra-Gries
+  forms:
+    en: [Misra-Gries summaries]
+  home: D15/06-streaming-sketches/05-skch-misra-gries
+  prerequisites: [heavy-hitter]
+- id: distinct-elements-estimator
+  term:
+    en: distinct elements estimator
+    vi: bộ ước lượng số phần tử phân biệt
+  forms:
+    en: [distinct elements estimators]
+  home: D15/06-streaming-sketches/06-skch-distinct
+  prerequisites: [frequency-moment, order-statistic, beta-distribution, hash-function]
+- id: morris-counter
+  term:
+    en: Morris counter
+    vi: bộ đếm Morris
+  forms:
+    en: [Morris counters]
+  home: D15/06-streaming-sketches/07-skch-morris
+  prerequisites: [streaming-model, expectation, variance, markov-chain]
 - id: order-dimension
   term:
     en: dimension of a poset
@@ -8663,3 +8735,352 @@
   home: D13/10-matroid-duality-minors/08-mdm-connected
   prerequisites: [matroid, matroid-rank-function]
   mathlib: Matroid.disjointSum
+# D13 Posets, Lattices and Matroids, Chapter 11
+- id: tutte-polynomial
+  term:
+    en: Tutte polynomial
+    vi: đa thức Tutte
+  forms:
+    en: [Tutte polynomials]
+    vi: [các đa thức Tutte]
+  home: D13/11-tutte-polynomial/02-ttp-rank-polynomial
+  prerequisites: [matroid-rank-function, polynomial-ring]
+- id: rank-generating-polynomial
+  term:
+    en: rank generating polynomial
+    vi: đa thức sinh theo hạng
+  forms:
+    en: [rank generating polynomials]
+    vi: [các đa thức sinh theo hạng]
+  home: D13/11-tutte-polynomial/02-ttp-rank-polynomial
+  prerequisites: [tutte-polynomial, matroid-rank-function]
+- id: tutte-grothendieck-invariant
+  term:
+    en: Tutte-Grothendieck invariant
+    vi: bất biến Tutte-Grothendieck
+  forms:
+    en: [Tutte-Grothendieck invariants]
+    vi: [các bất biến Tutte-Grothendieck]
+  home: D13/11-tutte-polynomial/05-ttp-universal
+  prerequisites: [tutte-polynomial, matroid-minor, matroid-loop, coloop, commutative-ring]
+- id: basis-activity
+  term:
+    en: activity of a basis
+    vi: độ hoạt động của cơ sở
+  forms:
+    en: [activity, activities, internally active, externally active]
+    vi: [độ hoạt động, hoạt động trong, hoạt động ngoài]
+  home: D13/11-tutte-polynomial/06-ttp-activities
+  prerequisites: [matroid-base, fundamental-circuit, dual-matroid]
+- id: flow-polynomial
+  term:
+    en: flow polynomial
+    vi: đa thức luồng
+  forms:
+    en: [flow polynomials]
+    vi: [các đa thức luồng]
+  home: D13/11-tutte-polynomial/07-ttp-flows
+  prerequisites: [nowhere-zero-flow, tutte-polynomial]
+- id: nowhere-zero-flow
+  term:
+    en: nowhere-zero flow
+    vi: luồng khác không khắp nơi
+  forms:
+    en: [nowhere-zero flows, flow with values in a group]
+    vi: [các luồng khác không khắp nơi]
+  home: D13/11-tutte-polynomial/07-ttp-flows
+  prerequisites: [multigraph, graph-orientation, abelian-group]
+- id: hyperplane-arrangement
+  term:
+    en: hyperplane arrangement
+    vi: sắp xếp siêu phẳng
+  forms:
+    en: [hyperplane arrangements]
+    vi: [các sắp xếp siêu phẳng]
+  home: D13/12-hyperplane-arrangements/02-har-arrangements
+  prerequisites: [affine-subspace, hyperplane]
+- id: central-arrangement
+  term:
+    en: central arrangement
+    vi: sắp xếp tâm
+  forms:
+    en: [central arrangements]
+    vi: [các sắp xếp tâm]
+  home: D13/12-hyperplane-arrangements/02-har-arrangements
+  prerequisites: [hyperplane-arrangement]
+- id: essential-arrangement
+  term:
+    en: essential arrangement
+    vi: sắp xếp cốt yếu
+  forms:
+    en: [essential arrangements]
+    vi: [các sắp xếp cốt yếu]
+  home: D13/12-hyperplane-arrangements/02-har-arrangements
+  prerequisites: [hyperplane-arrangement]
+- id: arrangement-in-general-position
+  term:
+    en: arrangement in general position
+    vi: sắp xếp ở vị trí tổng quát
+  forms:
+    en: [arrangements in general position]
+    vi: [các sắp xếp ở vị trí tổng quát]
+  home: D13/12-hyperplane-arrangements/02-har-arrangements
+  prerequisites: [hyperplane-arrangement]
+- id: intersection-poset
+  term:
+    en: intersection poset
+    vi: tập sắp thứ tự các giao
+  forms:
+    en: [intersection posets]
+    vi: [các tập sắp thứ tự các giao]
+  home: D13/12-hyperplane-arrangements/03-har-intersections
+  prerequisites: [hyperplane-arrangement, geometric-lattice]
+- id: characteristic-polynomial-of-arrangement
+  term:
+    en: characteristic polynomial of an arrangement
+    vi: đa thức đặc trưng của sắp xếp
+  forms:
+    en: [characteristic polynomials of arrangements]
+    vi: [các đa thức đặc trưng của sắp xếp]
+  home: D13/12-hyperplane-arrangements/03-har-intersections
+  prerequisites: [intersection-poset, mobius-function-poset, characteristic-polynomial-of-matroid]
+- id: deletion-restriction
+  term:
+    en: deletion and restriction
+    vi: xóa và hạn chế
+  forms:
+    en: [deletion-restriction]
+    vi: [phép xóa và phép hạn chế]
+  home: D13/12-hyperplane-arrangements/04-har-recursion
+  prerequisites: [characteristic-polynomial-of-arrangement]
+- id: finite-field-method
+  term:
+    en: finite field method
+    vi: phương pháp trường hữu hạn
+  forms:
+    en: [method of finite fields]
+    vi: [phương pháp dùng trường hữu hạn]
+  home: D13/12-hyperplane-arrangements/05-har-finite-field
+  prerequisites: [characteristic-polynomial-of-arrangement, finite-field]
+- id: graphical-arrangement
+  term:
+    en: graphical arrangement
+    vi: sắp xếp của đồ thị
+  forms:
+    en: [graphical arrangements]
+    vi: [các sắp xếp của đồ thị]
+  home: D13/12-hyperplane-arrangements/06-har-graphs
+  prerequisites: [hyperplane-arrangement, chromatic-polynomial, bond-lattice]
+- id: braid-arrangement
+  term:
+    en: braid arrangement
+    vi: sắp xếp bện
+  forms:
+    en: [braid arrangements]
+    vi: [các sắp xếp bện]
+  home: D13/12-hyperplane-arrangements/06-har-graphs
+  prerequisites: [graphical-arrangement]
+- id: shi-arrangement
+  term:
+    en: Shi arrangement
+    vi: sắp xếp Shi
+  forms:
+    en: [Shi arrangements]
+    vi: [các sắp xếp Shi]
+  home: D13/12-hyperplane-arrangements/07-har-deformations
+  prerequisites: [braid-arrangement, finite-field-method]
+- id: catalan-arrangement
+  term:
+    en: Catalan arrangement
+    vi: sắp xếp Catalan
+  forms:
+    en: [Catalan arrangements]
+    vi: [các sắp xếp Catalan]
+  home: D13/12-hyperplane-arrangements/07-har-deformations
+  prerequisites: [braid-arrangement, finite-field-method, catalan-number]
+
+# D13 Posets, Lattices and Matroids, Chapter 13
+- id: region-of-arrangement
+  term:
+    en: region of an arrangement
+    vi: miền của một sắp xếp
+  forms:
+    en: [regions of an arrangement]
+    vi: [các miền của một sắp xếp]
+  home: D13/13-zaslavsky-theorem/02-zsl-regions
+  prerequisites: [hyperplane-arrangement]
+- id: relatively-bounded-region
+  term:
+    en: relatively bounded region
+    vi: miền bị chặn tương đối
+  forms:
+    en: [relatively bounded regions]
+    vi: [các miền bị chặn tương đối]
+  home: D13/13-zaslavsky-theorem/02-zsl-regions
+  prerequisites: [region-of-arrangement]
+- id: bounded-region
+  term:
+    en: bounded region of an arrangement
+    vi: miền bị chặn của một sắp xếp
+  forms:
+    en: [bounded region, bounded regions]
+    vi: [miền bị chặn, các miền bị chặn]
+  home: D13/13-zaslavsky-theorem/02-zsl-regions
+  prerequisites: [region-of-arrangement]
+- id: zaslavsky-theorem
+  term:
+    en: Zaslavsky's theorem
+    vi: định lý Zaslavsky
+  forms:
+    en: [theorem of Zaslavsky]
+    vi: [định lý của Zaslavsky]
+  home: D13/13-zaslavsky-theorem/03-zsl-theorem
+  prerequisites: [region-of-arrangement, relatively-bounded-region, characteristic-polynomial-of-arrangement, deletion-restriction]
+- id: face-of-arrangement
+  term:
+    en: face of an arrangement
+    vi: mặt của một sắp xếp
+  forms:
+    en: [faces of an arrangement]
+    vi: [các mặt của một sắp xếp]
+  home: D13/13-zaslavsky-theorem/06-zsl-faces
+  prerequisites: [region-of-arrangement]
+- id: beta-invariant
+  term:
+    en: beta invariant of a matroid
+    vi: bất biến beta của matroid
+  forms:
+    en: [beta invariant, Crapo beta invariant]
+    vi: [bất biến beta]
+  home: D13/13-zaslavsky-theorem/07-zsl-beta
+  prerequisites: [characteristic-polynomial-of-matroid, connected-matroid]
+- id: parking-function
+  term:
+    en: parking function
+    vi: hàm đỗ xe
+  forms:
+    en: [parking functions]
+    vi: [các hàm đỗ xe]
+  home: D13/13-zaslavsky-theorem/08-zsl-shi
+  prerequisites: []
+
+# D15 Randomized Algorithms, Chapter 7
+- id: approximate-near-neighbour
+  term:
+    en: approximate near neighbour problem
+    vi: bài toán láng giềng gần xấp xỉ
+  forms:
+    en: [approximate near neighbour, approximate near neighbor, approximate near neighbour search]
+    vi: [láng giềng gần xấp xỉ]
+  home: D15/07-dimension-reduction-nns/05-dimr-lsh
+  prerequisites: [metric-space]
+- id: locality-sensitive-hashing
+  term:
+    en: locality-sensitive hashing
+    vi: băm nhạy địa phương
+  forms:
+    en: [locality-sensitive family, locality-sensitive families, LSH]
+    vi: [họ băm nhạy địa phương]
+  home: D15/07-dimension-reduction-nns/05-dimr-lsh
+  prerequisites: [hash-function, approximate-near-neighbour, metric-space]
+- id: bit-sampling-lsh
+  term:
+    en: bit sampling
+    vi: lấy mẫu bit
+  home: D15/07-dimension-reduction-nns/06-dimr-bit-sampling
+  prerequisites: [locality-sensitive-hashing, hamming-distance]
+- id: jaccard-similarity
+  term:
+    en: Jaccard similarity
+    vi: độ tương đồng Jaccard
+  home: D15/07-dimension-reduction-nns/07-dimr-minhash
+  prerequisites: [intersection, union, finite-set]
+- id: minhash
+  term:
+    en: MinHash
+    vi: MinHash
+  home: D15/07-dimension-reduction-nns/07-dimr-minhash
+  prerequisites: [jaccard-similarity, permutation, locality-sensitive-hashing]
+- id: simhash
+  term:
+    en: SimHash
+    vi: SimHash
+  home: D15/07-dimension-reduction-nns/07-dimr-minhash
+  prerequisites: [angle, standard-normal-distribution, locality-sensitive-hashing]
+
+# D6 Algebraic Combinatorics, Chapter 1
+- id: young-lattice
+  term:
+    en: "Young's lattice"
+    vi: dàn Young
+  home: D6/01-partitions-tableaux/02-ptab-lattice
+  prerequisites: [integer-partition, young-diagram, lattice-order]
+- id: skew-diagram
+  term:
+    en: skew diagram
+    vi: biểu đồ lệch
+  forms:
+    en: [skew diagrams, skew shape, skew shapes]
+    vi: [các biểu đồ lệch, hình dạng lệch, các hình dạng lệch]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [young-diagram, young-lattice]
+- id: horizontal-strip
+  term:
+    en: horizontal strip
+    vi: dải ngang
+  forms:
+    en: [horizontal strips]
+    vi: [các dải ngang]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [skew-diagram]
+- id: vertical-strip
+  term:
+    en: vertical strip
+    vi: dải dọc
+  forms:
+    en: [vertical strips]
+    vi: [các dải dọc]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [skew-diagram]
+- id: skew-tableau
+  term:
+    en: skew tableau
+    vi: bảng Young lệch
+  forms:
+    en: [skew tableaux]
+    vi: [các bảng Young lệch]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [skew-diagram, semistandard-tableau]
+- id: bender-knuth-involution
+  term:
+    en: Bender-Knuth involution
+    vi: phép đối hợp Bender-Knuth
+  forms:
+    en: [Bender-Knuth involutions]
+    vi: [các phép đối hợp Bender-Knuth]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [skew-tableau, involution]
+- id: reverse-plane-partition
+  term:
+    en: reverse plane partition
+    vi: phân hoạch phẳng ngược
+  forms:
+    en: [reverse plane partitions]
+    vi: [các phân hoạch phẳng ngược]
+  home: D6/01-partitions-tableaux/05-ptab-hillman-grassl
+  prerequisites: [young-diagram, plane-partition]
+- id: hillman-grassl-correspondence
+  term:
+    en: Hillman-Grassl correspondence
+    vi: tương ứng Hillman-Grassl
+  home: D6/01-partitions-tableaux/05-ptab-hillman-grassl
+  prerequisites: [reverse-plane-partition, hook-length]
+- id: excited-diagram
+  term:
+    en: excited diagram
+    vi: biểu đồ kích thích
+  forms:
+    en: [excited diagrams]
+    vi: [các biểu đồ kích thích]
+  home: D6/01-partitions-tableaux/07-ptab-skew-counting
+  prerequisites: [skew-diagram]

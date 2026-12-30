@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-shfs-exponential-map.py in Vietnamese.
+'they agree': 'chúng trùng nhau'
+'they differ by $2 \pi i$': 'chúng sai khác $2 \pi i$'
+alt:
+  f10-shfs-exponential-map: "Một đường tròn với điểm 1 ở bên phải và điểm âm 1 ở bên trái, vẽ thành các chấm rỗng. Bên ngoài đường tròn, một cung tô màu U 1 chạy hết một vòng, chỉ trừ điểm âm 1; bên trong, một cung thứ hai U 2 chạy hết một vòng, chỉ trừ điểm 1. Điểm 1 nằm ở chỗ hở của cung trong, và điểm âm 1 nằm ở chỗ hở của cung ngoài. Phía trên đường tròn là dòng chữ chúng trùng nhau; phía dưới là dòng chữ chúng sai khác 2 pi i."

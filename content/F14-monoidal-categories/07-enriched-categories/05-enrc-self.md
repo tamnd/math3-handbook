@@ -83,5 +83,5 @@ For bounded real functions this is the uniform distance of N3 (@thm:ms-uniform-d
 
 ::: check chk:enrc-self
 1. Find the space $[X, Y]$ for $X = \{\ast\}$ and any Lawvere metric space $Y$.
-2. Find the cotensor and the tensor of a truth value $u$ with a truth value $v$.
+2. Find the cotensor and the tensor of a truth value $v$ with a truth value $u$.
 :::

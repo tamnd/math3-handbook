@@ -1,14 +1,14 @@
 ---
 title: "Bài toán thứ bảy của Hilbert"
 source: content/T8-diophantine-approximation/05-gelfond-schneider/01-dgsc-opening.md
-source_hash: "a1e49b11"
+source_hash: "4243d5c0"
 translator: agent
 reviewed_by: ""
 ---
 
 Số $2^{\sqrt2} = 2.66514\ldots$ có phải là số đại số không? Hàm $2^x$ có giá trị đại số tại mọi phân số. Tại $x = p/q$, giá trị là một nghiệm của $y^q - 2^p$. Điểm $\sqrt2$ cũng là số đại số, nhưng ta không nghĩ ra đa thức nào cho $2^{\sqrt2}$. @fig:dgsc-power cho thấy đồ thị.
 
-Năm 1900, Hilbert đưa câu hỏi này vào danh sách các bài toán của ông. **Bài toán thứ bảy của Hilbert** yêu cầu chứng minh rằng $\alpha^\beta$ siêu việt, hoặc ít nhất là vô tỉ, nếu $\alpha$ đại số và $\beta$ đại số vô tỉ. Ông nêu $2^{\sqrt2}$ và $e^\pi$ làm ví dụ [@hilbert1902b]. Người ta kể rằng trong một bài giảng vào khoảng năm 1920, ông vẫn cho rằng bài toán này khó hơn giả thuyết Riemann [@reid1970]. Thứ tự thực tế lại khác: $2^{\sqrt2}$ được giải quyết vào năm 1930, và trường hợp tổng quát vào năm 1934.
+Năm 1900, Hilbert đưa câu hỏi này vào danh sách các bài toán của ông. **Bài toán thứ bảy của Hilbert** yêu cầu chứng minh rằng $\alpha^\beta$ siêu việt, hoặc ít nhất là vô tỉ, nếu $\alpha \neq 0, 1$ là số đại số và $\beta$ là số đại số vô tỉ. Ông nêu $2^{\sqrt2}$ và $e^\pi$ làm ví dụ [@hilbert1902b]. Người ta kể rằng trong một bài giảng vào khoảng năm 1920, ông vẫn cho rằng bài toán này khó hơn giả thuyết Riemann [@reid1970]. Thứ tự thực tế lại khác: $2^{\sqrt2}$ được giải quyết vào năm 1930, và trường hợp tổng quát vào năm 1934.
 
 ## Định lý
 

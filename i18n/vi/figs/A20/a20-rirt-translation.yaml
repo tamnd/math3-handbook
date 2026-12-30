@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-rirt-translation.py in Vietnamese.
+alt:
+  a20-rirt-translation: "Hai đường thẳng đứng, H_theta,0 ở bên trái và H_theta,1 ở bên phải. Một điểm x nằm ngay bên phải đường thẳng bên trái. Ảnh đối xứng r_theta x của nó nằm ngay bên trái đường thẳng ấy ở cùng độ cao, và ảnh đối xứng của r_theta x qua đường thẳng bên phải là điểm x + theta, xa hơn về bên phải. Các mũi tên cong mang nhãn r_theta và r_0 biểu diễn hai phép phản xạ, và một mũi tên thẳng mang nhãn theta đi từ x tới x + theta ở bên dưới chúng."

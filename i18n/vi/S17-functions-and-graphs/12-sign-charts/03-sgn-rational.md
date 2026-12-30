@@ -1,7 +1,7 @@
 ---
 title: Bất phương trình phân thức
 source: content/S17-functions-and-graphs/12-sign-charts/03-sgn-rational.md
-source_hash: "bb4dfc61"
+source_hash: "41e35dd1"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Giải $\frac{x^2 - 1}{x - 1} > 0$.
 Tập xác định là $x \ne 1$. Với $x \ne 1$ ta có $\frac{x^2 - 1}{x - 1} = \frac{(x - 1)(x + 1)}{x - 1} = x + 1$. Vậy bất phương trình nói rằng $x + 1 > 0$ và $x \ne 1$. Tập nghiệm là $(-1, 1) \cup (1, \infty)$. Chương 11 cho thấy đồ thị của $\frac{x^2 - 1}{x - 1}$ là đường thẳng $y = x + 1$ bị khuyết điểm $(1, 2)$.
 :::
 
-Khi một mẫu số không có nghiệm nào, nó có dấu không đổi, và ta được phép nhân với nó. Chẳng hạn, $x^2 + 1 > 0$ với mọi $x$. Vì vậy $\frac{x}{x^2 + 1} \le \frac{1}{2}$ có cùng tập nghiệm với $2x \le x^2 + 1$, tức là $(x - 1)^2 \ge 0$. Mọi số thực đều là nghiệm.
+Khi một mẫu số không có nghiệm nào, nó có dấu không đổi, và ta được phép nhân với nó. Nếu dấu này là âm thì bất đẳng thức đổi chiều. Chẳng hạn, $x^2 + 1 > 0$ với mọi $x$. Vì vậy $\frac{x}{x^2 + 1} \le \frac{1}{2}$ có cùng tập nghiệm với $2x \le x^2 + 1$, tức là $(x - 1)^2 \ge 0$. Mọi số thực đều là nghiệm.
 
 ::: example ex:sgn-rat-non (Không phải ví dụ: một căn bậc hai)
 Bất phương trình $\frac{\sqrt{x}}{x - 4} > 0$ không phải là một bất phương trình phân thức, vì $\sqrt{x}$ không phải là một đa thức. Ta không thể dùng trực tiếp phương pháp của mục này. Nhưng các quy tắc về dấu vẫn giúp được. Khi $x > 0$, số $\sqrt{x}$ dương, nên thương cùng dấu với $x - 4$. Tại $x = 0$ thương bằng 0, và khi $x < 0$ nó không có giá trị. Vậy tập nghiệm là $(4, \infty)$. Mục 4 xử lý các căn bậc hai.

@@ -6,7 +6,7 @@ title: Methods given by a matrix
 
 The Cesàro mean $\sigma_n$ is a combination of $s_0, \dots, s_n$ with the coefficients $\frac{1}{n + 1}$. We now allow every table of coefficients. A method acts on the *sequence* $(s_n)$. We say that it sums the *series* $\sum a_n$ if it sums the sequence of the partial sums $s_n = a_0 + \dots + a_n$. We always write $a_n$ with one index for the terms of a series, and $a_{nk}$ with two indices for the entries of a matrix.
 
-::: definition def:smby-method (Summability method) {lean="none: Mathlib has no summability methods for divergent series"}
+::: definition def:smby-method (Summability method)
 A **summability method** is a rule $M$ that gives a number $s = M\text{-}\lim s_n$ to each sequence of a certain set of complex sequences, its *domain*. A sequence in the domain is *summable* by $M$ to $s$. A **regular summability method** is one with every convergent sequence in its domain, such that $M\text{-}\lim s_n = \lim s_n$ for each of them.
 
 Let $A = (a_{nk})_{n, k \ge 0}$ be an infinite matrix of complex numbers. The method of $A$ sums $(s_k)$ to $s$ if the series
@@ -14,9 +14,12 @@ $$ t_n = \sum_{k=0}^{\infty} a_{nk} s_k $$ {#eq:smby-transform}
 converges for each $n \ge 0$, and $t_n \to s$ as $n \to \infty$. We call $A$ *regular* if its method is regular.
 :::
 
+::: lean def:smby-method
+:::
+
 A method of this kind is linear, because sums and limits are linear. The matrix of the Cesàro means has $a_{nk} = \frac{1}{n + 1}$ for $k \le n$ and $a_{nk} = 0$ for $k > n$. Such a matrix with zeros above the diagonal is *triangular*, and then @eq:smby-transform is a finite sum.
 
-::: theorem thm:smby-silverman-toeplitz (Silverman-Toeplitz theorem) {lean="none: Mathlib has the Banach-Steinhaus theorem, but no summability methods"}
+::: theorem thm:smby-silverman-toeplitz (Silverman-Toeplitz theorem)
 The complex matrix $A = (a_{nk})$ is regular if and only if these three conditions hold.
 
 1. There is a number $C$ with $\sum_{k=0}^{\infty} |a_{nk}| \le C$ for every $n \ge 0$.
@@ -40,6 +43,9 @@ First fix $n$. For $K \ge 0$ let $T_{n,K} x = \sum_{k \le K} a_{nk} x_k$ for $x 
 Now let $T_n x = \sum_{k=0}^{\infty} a_{nk} x_k$, the limit of the $T_{n,K} x$. Then $|T_n x| \le \lVert x \rVert \sum_k |a_{nk}|$, and the test sequences above show that $\lVert T_n \rVert \ge \sum_{k \le K} |a_{nk}|$ for each $K$. So $\lVert T_n \rVert = \sum_k |a_{nk}|$. Since $A$ is regular, $T_n x = t_n$ converges for each $x \in c$ as $n \to \infty$. The theorem of Banach and Steinhaus gives $\sup_{n \ge 0} \lVert T_n \rVert < \infty$, and this is condition 1 for all rows, the first ones too.
 :::
 
+::: lean thm:smby-silverman-toeplitz
+:::
+
 This result is the **Silverman-Toeplitz theorem**. The first half is elementary, and we use it many times. It has a variant for null sequences, which we also need: if conditions 1 and 2 hold and $s_k \to 0$, then $t_n \to 0$. This is the same proof with $s = 0$ in @eq:smby-split, and condition 3 is not used.
 
 ::: example ex:smby-three-matrices (Row sums of three matrices)
@@ -60,7 +66,7 @@ The rows $n = 0, \dots, 9$ of three triangular matrices, with $n$ downward and $
 
 Can one regular matrix sum all bounded sequences? Then no other method would be needed for them. The answer is no, and it does not help to choose the matrix well.
 
-::: theorem thm:smby-steinhaus (Steinhaus's theorem) {lean="none: Mathlib has no summability methods for divergent series"}
+::: theorem thm:smby-steinhaus (Steinhaus's theorem)
 For each regular matrix $A$ there is a sequence of zeros and ones that the method of $A$ does not sum.
 :::
 
@@ -78,9 +84,12 @@ $$ | t_{n_j} - 1 | \le \Big| \sum_{k=0}^{\infty} a_{n_j k} - 1 \Big| + \Big| \su
 Let $j$ be even. Then $s_k = 0$ on block $j$, and $|t_{n_j}| \le \frac18 + \frac18 = \frac14$. So infinitely many $t_n$ lie in the disc $|t| \le \frac14$, and infinitely many in the disc $|t - 1| \le \frac38$. These discs have a distance of $\frac38$, and $(t_n)$ does not converge.
 :::
 
+::: lean thm:smby-steinhaus
+:::
+
 A regular method also cannot make a bounded sequence jump out of its range, if all weights are $\ge 0$. For the Cesàro means this is clear. For a general matrix the row sums need not be 1, and the statement is about the limits.
 
-::: proposition prop:smby-core (The limits stay between lim inf and lim sup) {lean="none: Mathlib has no summability methods for divergent series"}
+::: proposition prop:smby-core (The limits stay between lim inf and lim sup)
 Let $A$ be a regular matrix with $a_{nk} \ge 0$ for all $n, k$. For each bounded real sequence $(s_k)$,
 $$ \liminf_{k \to \infty} s_k \le \liminf_{n \to \infty} t_n \le \limsup_{n \to \infty} t_n \le \limsup_{k \to \infty} s_k . $$ {#eq:smby-core}
 :::
@@ -89,6 +98,9 @@ $$ \liminf_{k \to \infty} s_k \le \liminf_{n \to \infty} t_n \le \limsup_{n \to 
 Let $L = \limsup s_k$, let $|s_k| \le H$, and let $\varepsilon > 0$. There is a $K$ with $s_k \le L + \varepsilon$ for $k \ge K$. For $k < K$ we have $s_k \le (L + \varepsilon) + 2H$, since $|L| \le H$. The weights are $\ge 0$, so
 $$ t_n \le (L + \varepsilon) \sum_{k=0}^{\infty} a_{nk} + 2H \sum_{k < K} a_{nk} . $$
 As $n \to \infty$, the right side tends to $L + \varepsilon$ by conditions 3 and 2. So $\limsup t_n \le L + \varepsilon$ for each $\varepsilon > 0$, and this is the last inequality. The first inequality is the last one for the sequence $(-s_k)$. The middle inequality is always true.
+:::
+
+::: lean prop:smby-core
 :::
 
 ::: example ex:smby-core (Weights with a sign can leave the range)

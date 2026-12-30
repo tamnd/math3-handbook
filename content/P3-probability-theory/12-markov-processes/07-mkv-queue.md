@@ -11,7 +11,7 @@ Customers arrive at one server as a Poisson process of rate $\lambda = 2$ per mi
 
 The fractions approach $\frac13 (\frac23)^k$, the mean number approaches $2$, and the mean time approaches $1$. In both runs the product of the arrival rate and $W$ is within $0.0002$ of $L$. This section explains the three facts.
 
-::: algorithm alg:mkv-mm1 (An event-driven M/M/1 queue)
+::: algorithm alg:mkv-mm1 (An event-driven M/M/1 queue) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/markov/markov.go region=mm1
 // MM1 runs an M/M/1 queue that starts empty, with arrivals at rate lambda
 // and service at rate mu, up to the time T. It serves the customers in
@@ -78,6 +78,9 @@ with the mean $\rho / (1 - \rho) = \lambda / (\mu - \lambda)$. If $\rho \ge 1$, 
 By @prop:mkv-birth-death-stationary, a law with $\pi Q = 0$ has $\pi(k) = \pi(0) \rho^k$. The sum $\sum_k \rho^k$ is finite exactly when $\rho < 1$, and then $\pi(0) = 1 - \rho$. The mean is $\sum_k k (1 - \rho) \rho^k = \rho / (1 - \rho)$.
 :::
 
+::: lean thm:mkv-mm1
+:::
+
 For $\lambda = 2$ and $\mu = 3$, $\rho = \frac23$, $\pi(k) = \frac13 (\frac23)^k$ and the mean is $2$, as in the table. The server is busy for the fraction $1 - \pi(0) = \rho$ of the time. For $\rho > 1$ the queue tends to $\infty$. For $\rho = 1$ it returns to $0$ again and again, but the mean time to return is infinite. @fig:mkv-queue shows a path and the time fractions.
 
 ::: figure fig:mkv-queue {fig=p3-mkv-queue width=1.0 panels=2}
@@ -86,7 +89,7 @@ The M/M/1 queue with $\lambda = 2$ and $\mu = 3$, from numpy seed $9$. (a) The n
 
 The time fractions of one long run tend to $\pi$. This is the ergodic theorem for chains in continuous time, which P4 proves [@norris1997, Chapter 3]. The mean time in the system follows from a rule that holds for almost any queue.
 
-::: proposition prop:mkv-little (Little's law)
+::: proposition prop:mkv-little (Little's law) {lean="none: the proof needs bounds on the area under the path of the queue, which this library has not proved yet"}
 Consider a queue that starts empty, and in which the customers leave in the order of their arrival, as with one server. Let $a_n$ be the arrival time and $W_n$ the time in the system of the $n$-th customer, and let $Q_t$ be the number in the system at the time $t$. Suppose that, along a path, $a_n / n \to 1 / \lambda$ and $\frac1n \sum_{i=1}^{n} W_i \to W$ with $0 < \lambda, W < \infty$. Then
 $$ L = \lim_{T \to \infty} \frac1T \int_0^T Q_t \, dt \quad \text{exists, and} \quad L = \lambda W . $$
 :::

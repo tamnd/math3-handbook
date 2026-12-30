@@ -1,0 +1,5 @@
+title: Ore's condition and rings of fractions
+budget: 30
+concepts: [ore-condition, left-denominator-set, ring-of-left-fractions, ore-domain, division-ring-of-fractions]
+figures: [a18-oreq-opening, a18-oreq-square, a18-oreq-pairs, a18-oreq-chain, a18-oreq-dichotomy, a18-oreq-one-sided, a18-oreq-embeds]
+sources: [goodearlwarfield2004, mcconnellrobson2001, lam1999, ore1931, jategaonkar1969, malcev1937, makarlimanov1983, bellrogalski2012, herberasanchez2015, mathlib2026]

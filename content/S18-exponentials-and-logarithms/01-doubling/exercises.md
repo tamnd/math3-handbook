@@ -79,7 +79,7 @@ For which $r \ge -1$ and whole numbers $n \ge 0$ is the inequality of Bernoulli 
 :::
 
 ::: exercise exr:dbl-slow-factor {level=3}
-Use @prop:dbl-wins to give a whole number $n$ with $1.01^n > 1000n$. A computer finds that the first such $n$ is 1424. Why is your $n$ so much larger?
+Use @prop:dbl-wins to give a whole number $n$ with $1.01^n > 1000n$. A computer finds that the first such $n \ge 1$ is 1424. Why is your $n$ so much larger?
 :::
 
 ::: exercise exr:dbl-squaring {level=3 source=biruni1879}

@@ -1,0 +1,3 @@
+# The labels of figs/F10/f10-shfs-orbits.py in Vietnamese.
+alt:
+  f10-shfs-orbits: "Bảy hình nhỏ xếp thành hai hàng. Mỗi hình có hai, ba hoặc bốn điểm được đánh số nằm trên một hàng, một mũi tên phía trên hàng đi từ a tới b, và một mũi tên phía dưới hàng đi từ c tới d, cho các đại diện (1, 2) và (3, 4); (1, 2) và (1, 3); (1, 2) và (3, 1); (1, 2) và (2, 3); (1, 2) và (3, 2); (1, 2) và (1, 2); (1, 2) và (2, 1)."

@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-mtd-vamos.py in Vietnamese.
+alt:
+  d13-mtd-vamos: "Sáu ô xếp thành hai hàng, mỗi hàng ba ô. Mỗi ô có cùng tám điểm: a và a' ở bên trái, b và b' ở trên cùng, c và c' ở bên phải, d và d' ở dưới cùng, hai điểm của mỗi cặp nằm sát nhau. Trong năm ô đầu, một tứ giác có các đỉnh là hai cặp được tô bóng: aa'bb' (phía trên bên trái), aa'cc' (một dải nằm ngang cắt qua giữa), aa'dd' (phía dưới bên trái), bb'cc' (phía trên bên phải) và bb'dd' (một dải thẳng đứng). Trong ô thứ sáu, tứ giác cc'dd' ở phía dưới bên phải chỉ được viền bằng một đường nét đứt."

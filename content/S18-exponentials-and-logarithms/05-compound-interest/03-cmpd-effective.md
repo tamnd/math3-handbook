@@ -36,7 +36,7 @@ Bank A: $i = 1.005^{12} - 1 \approx 0.06168$, or 6.168 %. Bank B: $i = 0.061$, o
 The three offers of @ex:cmpd-three-banks. Each pair of bars shows the nominal rate (light) and the effective annual rate (dark), in percent. The vertical axis starts at 5.9 % to show the small differences.
 :::
 
-The differences look small: on 1000 for one year, bank C pays about 0.89 more than bank B. On larger sums and over many years they grow. On 50 000 for 20 years the amounts are $50\,000 \cdot 1.06189^{20} \approx 166\,162$ at bank C and $50\,000 \cdot 1.061^{20} \approx 163\,410$ at bank B.
+The differences look small: on 1000 for one year, bank C pays about 0.89 more than bank B. On larger sums and over many years they grow. On 50 000 for 20 years the amounts are $50\,000 \cdot \left(1 + \frac{0.0605}{4}\right)^{80} \approx 166\,162$ at bank C and $50\,000 \cdot 1.061^{20} \approx 163\,410$ at bank B.
 
 ## Loans and cards
 

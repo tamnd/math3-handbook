@@ -1,7 +1,7 @@
 ---
 title: "Các hàm hợp lưu"
 source: content/N23-special-functions-asymptotics-approximation/07-hypergeometric-functions/07-hygf-confluent.md
-source_hash: "421b5f5d"
+source_hash: "2f46e1a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,14 @@ reviewed_by: ""
 
 Trong $F(a, b; c; \frac zb)$, ta cho $b \to \infty$. Điểm kỳ dị $z = b$ của phương trình dời ra vô cùng, nơi đã có sẵn một điểm kỳ dị khác. Trong chuỗi, $\frac{(b)_n}{b^n} \to 1$, và một tham số không còn nữa.
 
-::: definition def:hygf-confluent (Các hàm siêu bội hợp lưu) {lean="none: Mathlib có chuỗi của M, chia cho một thừa số gamma, như một trường hợp của một hàm tổng quát hơn, nhưng không có U"}
+::: definition def:hygf-confluent (Các hàm siêu bội hợp lưu)
 Với $a \in \mathbb{C}$, $c \in \mathbb{C} \setminus \{0, -1, -2, \dots\}$ và $z \in \mathbb{C}$, **hàm siêu bội hợp lưu** $M$ là
 $$ M(a, c, z) = \sum_{n=0}^{\infty} \frac{(a)_n}{(c)_n \, n!} \, z^n . $$ {#eq:hygf-kummer-m}
 Với $\operatorname{Re} a > 0$, $c \in \mathbb{C}$ và $\operatorname{Re} z > 0$, đặt
 $$ U(a, c, z) = \frac{1}{\Gamma(a)} \int_0^\infty e^{-zt} t^{a-1} (1 + t)^{c-a-1} \, dt . $$ {#eq:hygf-kummer-u}
+:::
+
+::: lean def:hygf-confluent
 :::
 
 Tỉ số của hai số hạng liên tiếp của $M$ là $\frac{(n + a) \, z}{(n + c)(n + 1)}$. Tỉ số này tiến tới 0, nên $M$ là hàm nguyên theo $z$. Người ta gọi $M$ là hàm Kummer và $U$ là hàm Tricomi. Một số hàm mà ta đã biết là các trường hợp của $M$:
@@ -26,7 +29,7 @@ $$ z w'' + (c - z) w' - a w = 0 . $$ {#eq:hygf-kummer-equation}
 Hàm $U$ cũng thỏa mãn phương trình này. Đặt $\varphi(t) = e^{-zt} t^{a-1} (1 + t)^{c-a-1}$. Với $w = \int_0^\infty \varphi(t) \, dt$, @lem:gmfn-parameter cho phép ta lấy đạo hàm dưới dấu tích phân, và vế trái của @eq:hygf-kummer-equation là
 $$ \int_0^\infty \varphi(t) \, \big( z t^2 - (c - z) t - a \big) \, dt = -\int_0^\infty \frac{d}{dt} \Big( e^{-zt} t^a (1 + t)^{c-a} \Big) \, dt = 0 . $$
 
-::: proposition prop:hygf-kummer (Phép biến đổi Kummer) {lean="none: Mathlib có chuỗi này như một trường hợp của một hàm tổng quát hơn, nhưng không có phép biến đổi nào"}
+::: proposition prop:hygf-kummer (Phép biến đổi Kummer)
 Với $c \notin \{0, -1, -2, \dots\}$, ta có $\; M(a, c, z) = e^z M(c - a, c, -z)$.
 :::
 
@@ -34,6 +37,9 @@ Với $c \notin \{0, -1, -2, \dots\}$, ta có $\; M(a, c, z) = e^z M(c - a, c, -
 Theo tích của hai chuỗi, hệ số của $z^n$ ở vế phải là
 $$ \sum_{k=0}^{n} \frac{(-1)^k (c - a)_k}{(c)_k \, k! \, (n - k)!} = \frac{1}{n!} \sum_{k=0}^{n} \frac{(-n)_k (c - a)_k}{(c)_k \, k!} = \frac{1}{n!} \cdot \frac{(a)_n}{(c)_n} . $$
 Ở đây ta đã dùng $\frac{n!}{(n - k)!} = (-1)^k (-n)_k$, rồi dùng tổng Vandermonde (@cor:hygf-vandermonde) với $b = c - a$.
+:::
+
+::: lean prop:hygf-kummer
 :::
 
 Với $a = -n$, trong đó $n \ge 0$ là số nguyên, $M(a, c, z)$ là một đa thức. Với $c = 1$, đây là các đa thức Laguerre, được nghiên cứu trong Chương 8. @fig:hygf-confluent cho thấy ba đa thức trong số đó, và một hàm không phải là đa thức.
@@ -46,7 +52,7 @@ Các hàm $M(a, 1, x)$ với $a = -1, -2, -3$ và $a = \frac12$. Với $a = -n$,
 
 Bổ đề Watson là công cụ cho $U$. Các số mũ trong @thm:asxp-watson là số thực. Ở đây $a$ là số phức, nên trước hết ta chứng minh một dạng của bổ đề với số mũ phức. Chứng minh vẫn như cũ.
 
-::: lemma lem:hygf-watson (Bổ đề Watson với một số mũ phức) {lean="none: Mathlib có tích phân gamma nhưng không có khai triển nào cho tích phân Laplace"}
+::: lemma lem:hygf-watson (Bổ đề Watson với một số mũ phức)
 Cho $\operatorname{Re} \alpha > 0$. Cho $f \colon (0, \infty) \to \mathbb{C}$ liên tục từng khúc, với $|f(t)| \le C e^{\kappa t}$ khi $t \ge 1$. Giả sử với mỗi $N \ge 1$, ta có $f(t) = \sum_{n < N} h_n t^{\alpha + n - 1} + O(t^{\operatorname{Re} \alpha + N - 1})$ khi $t \to 0$. Cho $0 < \delta < \frac\pi2$. Khi đó, đều với $|\operatorname{Arg} \zeta| \le \frac\pi2 - \delta$,
 $$ \int_0^\infty e^{-\zeta t} f(t) \, dt \sim \zeta^{-\alpha} \sum_{n=0}^{\infty} h_n \, \Gamma(\alpha + n) \, \zeta^{-n} \qquad (\zeta \to \infty) . $$
 :::
@@ -55,6 +61,9 @@ $$ \int_0^\infty e^{-\zeta t} f(t) \, dt \sim \zeta^{-\alpha} \sum_{n=0}^{\infty
 Cho $N \ge 1$, và gọi $f_N$ là hiệu của $f$ và $N$ số hạng đầu. Với $t \ge 1$, mỗi số hạng có giá trị tuyệt đối không vượt quá $|h_n| \, t^{\operatorname{Re} \alpha + N - 1}$. Vậy có một hằng số $B$ sao cho $|f_N(t)| \le B \, t^{\operatorname{Re} \alpha + N - 1} e^{\kappa_1 t}$ với mọi $t > 0$, trong đó $\kappa_1 = \max(\kappa, 0)$. Với $|\operatorname{Arg} \zeta| \le \frac\pi2 - \delta$, ta có $\operatorname{Re} \zeta \ge |\zeta| \sin \delta$. Nếu $|\zeta| \sin \delta \ge 2 \kappa_1$ thì
 $$ \bigg| \int_0^\infty e^{-\zeta t} f_N(t) \, dt \bigg| \le B \, \frac{\Gamma(\operatorname{Re} \alpha + N)}{(\operatorname{Re} \zeta - \kappa_1)^{\operatorname{Re} \alpha + N}} \le B \, \Gamma(\operatorname{Re} \alpha + N) \Big( \frac{2}{|\zeta| \sin \delta} \Big)^{\operatorname{Re} \alpha + N} . $$
 Cận này là $O(|\zeta^{-\alpha - N}|)$, vì $|\zeta^{-\alpha}|$ và $|\zeta|^{-\operatorname{Re} \alpha}$ khác nhau một thừa số bị chặn. Còn $N$ số hạng đầu cho các biểu thức $h_n \Gamma(\alpha + n) \zeta^{-\alpha - n}$. Công thức này là tích phân gamma khi $\zeta > 0$, và cả hai vế chỉnh hình với $\operatorname{Re} \zeta > 0$.
+:::
+
+::: lean lem:hygf-watson
 :::
 
 ::: theorem thm:hygf-confluent-asymptotic (Các hàm hợp lưu tại vô cùng) {lean="none: Mathlib có chuỗi của M như một trường hợp của một hàm tổng quát hơn, nhưng không có khai triển nào tại vô cùng"}

@@ -10,10 +10,13 @@ A holomorphic function that is not 0 can have infinitely many zeros, but they ha
 Left: the plane of $s$ with the point $s_0$ and the points $s_0 + n\ell$ for $n = 1, \dots, 6$. The transform converges in the shaded half-plane. Right: the map $x = e^{-\ell t}$ takes the half-line $t \ge 0$ to the interval $(0, 1]$, with $t = \infty$ at $x = 0$. The function $e^{-n\ell t}$ becomes the power $x^n$, here for $n = 1, 2, 3, 6$.
 :::
 
-::: theorem thm:lopc-lerch (Lerch) {lean="none: Mathlib has no uniqueness theorem for Laplace transforms of locally integrable functions"}
+::: theorem thm:lopc-lerch (Lerch)
 Let $f$ be locally integrable on $[0, \infty)$, let its transform $F$ converge at $s_0 \in \mathbb{C}$, and let $\ell > 0$. If
 $$ F(s_0 + n\ell) = 0 \qquad \text{for } n = 1, 2, 3, \dots , $$
 then $f(t) = 0$ for almost every $t \ge 0$.
+:::
+
+::: lean thm:lopc-lerch
 :::
 
 The idea is one substitution. With $x = e^{-\ell t}$ the values $F(s_0 + n\ell)$ become the moments of a function on $[0, 1]$. If $f$ is only locally integrable, this function can be bad. So we first go to the integral $\Phi$, which is continuous and has a limit at infinity.
@@ -32,12 +35,15 @@ By Lebesgue's theorem (@thm:ldiff-ftc) $\Phi'(t) = e^{-s_0 t} f(t)$ for almost e
 
 This is **Lerch's theorem**. The convergence at $s_0$ gives $g$ its value at 0, and the moments do the rest. They determine a continuous function by the theorem of Weierstrass on approximation by polynomials.
 
-::: corollary cor:lopc-unique (A transform determines its function) {lean="none: Mathlib has no uniqueness theorem for Laplace transforms of locally integrable functions"}
+::: corollary cor:lopc-unique (A transform determines its function)
 Let $f$ and $g$ be locally integrable on $[0, \infty)$. Suppose that there is a real $a$ such that both transforms converge for real $s > a$ and are equal there. Then $f = g$ almost everywhere. If $f$ and $g$ are also continuous from the right at each point of $[0, \infty)$, then $f(t) = g(t)$ for every $t \ge 0$.
 :::
 
 ::: proof
 The transform of $f - g$ converges for $s > a$ and is 0. We apply @thm:lopc-lerch with $s_0 = a + 1$ and $\ell = 1$. So $f = g$ outside a set $N$ of measure 0. Each interval $(t, t + \varepsilon)$ contains points outside $N$, so continuity from the right gives $f(t) = g(t)$ for every $t \ge 0$.
+:::
+
+::: lean cor:lopc-unique
 :::
 
 This closes the gap of N4. That volume says that two continuous functions of exponential order with the same transform for all large $s$ are equal, and it states this without a proof. The corollary is stronger: the functions need not be bounded by an exponential, and it is enough that the transforms agree at the points $a + 1, a + 2, a + 3, \dots$ with convergence at $a + 1$. So the last move of the method, the look in the table, is safe.

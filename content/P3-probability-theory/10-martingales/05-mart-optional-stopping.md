@@ -29,13 +29,16 @@ $$ \lvert X_{\tau \wedge n} \rvert \le \lvert X_0 \rvert + \sum_{k=1}^{\tau \wed
 and the right side is integrable. In case (b) the bound is $K$. In both cases dominated convergence (N6, @thm:mct-dominated) gives $\mathbb{E}[X_\tau] = \lim_n \mathbb{E}[X_{\tau \wedge n}] \ge \mathbb{E}[X_0]$, and the dominating variable makes $X_\tau$ integrable. For a supermartingale apply the theorem to $-X$, and for a martingale to $X$ and $-X$.
 :::
 
+::: lean thm:mart-optional-stopping
+:::
+
 For the walk stopped at its first visit to $1$, (a) fails since $\mathbb{E}[\tau] = \infty$, and (b) fails since the stopped walk has no lower bound. Both conditions make $(X_{\tau \wedge n})$ uniformly integrable (@prop:pexp-bounded-lp-ui), and Chapter 11 shows that this condition suffices. The method is: find a martingale that contains the unknown, check a condition, and solve $\mathbb{E}[X_\tau] = \mathbb{E}[X_0]$.
 
 ## The gambler's ruin
 
 A walk starts at $i \in \{0, \ldots, N\}$, and its steps $\xi_k$ are independent, $+1$ with probability $p$ and $-1$ with probability $q = 1 - p$. Let $\tau$ be the first time the walk $S_n = i + \xi_1 + \cdots + \xi_n$ is $0$ or $N$. Let $r_i = \mathbb{P}(S_\tau = 0)$ and $k_i = \mathbb{E}[\tau]$. P1, @prop:gamblers-ruin found both by first-step analysis. Four martingales give them without recurrences.
 
-::: proposition prop:mart-gambler-ruin (Ruin by martingales)
+::: proposition prop:mart-gambler-ruin (Ruin by martingales) {lean="none: this library has not defined the model of the gambler's ruin yet, a walk that stops at the two ends"}
 In the gambler's ruin with $0 < p < 1$, $\mathbb{E}[\tau] < \infty$, and with $\rho = q/p$:
 
 1. if $p = \frac12$, then $r_i = 1 - \frac{i}{N}$ and $k_i = i(N - i)$;
@@ -68,7 +71,7 @@ The gambler's ruin with $N = 20$ for $p = 0.5$, $0.49$ and $0.45$. (a) The ruin 
 
 Monkeys type independent letters, each uniform on an alphabet of $m$ letters. Let $\tau$ be the first time at which the last $L$ letters form a given word $w = w_1 \cdots w_L$. A casino of gamblers finds $\mathbb{E}[\tau]$. Call $j \in \{1, \ldots, L\}$ an overlap of $w$ when the first $j$ letters of $w$ are its last $j$ letters, $w_1 \cdots w_j = w_{L-j+1} \cdots w_L$. The length $L$ is always an overlap.
 
-::: proposition prop:mart-abracadabra (The waiting time of a word)
+::: proposition prop:mart-abracadabra (The waiting time of a word) {lean="none: this library has not defined the casino of gamblers who bet on the letters of the word yet"}
 $\mathbb{E}[\tau] = \sum_j m^j$, where the sum runs over the overlaps $j$ of $w$.
 :::
 
@@ -93,7 +96,7 @@ HH and HT are equally likely at each place, but HH takes longer. Its appearances
 The word ABRACADABRA at the moment $\tau$ of its first appearance, with the times $\tau - 10, \ldots, \tau$ under the letters. The brackets mark the three gamblers who still hold money. The one who arrived before the first letter holds $26^{11}$, the one before the second ABRA holds $26^4$, and the one before the last A holds $26$.
 :::
 
-::: algorithm alg:mart-waiting-word (The waiting time of a word)
+::: algorithm alg:mart-waiting-word (The waiting time of a word) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/martingale/martingale.go region=waiting-word
 // Overlaps returns the lengths j = 1, ..., len(w) for which the first j letters
 // of w equal its last j letters. The length len(w) is always one of them.

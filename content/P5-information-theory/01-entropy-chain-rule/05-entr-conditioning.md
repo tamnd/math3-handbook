@@ -69,7 +69,7 @@ $$ H(X) = H(X) + H(f(X) \mid X) = H(X, f(X)) = H(f(X)) + H(X \mid f(X)) . $$
 The last term is at least 0. It is 0 exactly if for each $z$ with $\mathbb{P}(f(X) = z) > 0$ the conditional law of $X$ given $f(X) = z$ is a sure law, by @thm:entr-bounds. This means that only one letter of the support has the value $z$. So $f$ is one-to-one on the support.
 :::
 
-If you know only a function of $Y$, you know less about $X$. The pair $(Y, f(Y))$ carries the same information as $Y$, so part 2 of @thm:entr-conditioning gives
+If you know only a function of $Y$, you know no more about $X$ than with $Y$ itself. The pair $(Y, f(Y))$ carries the same information as $Y$, so part 2 of @thm:entr-conditioning gives
 $$ H(X \mid Y) = H(X \mid Y, f(Y)) \le H(X \mid f(Y)) . $$ {#eq:entr-less-known}
 
 ::: check chk:entr-conditioning

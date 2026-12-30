@@ -39,7 +39,7 @@ Write each amount as a decimal of the larger unit. (a) 3 m and 7 cm (b) 5 cm and
 :::
 
 ::: exercise exr:metric-order {level=2}
-Put these lengths in order, from the shortest to the longest: 1.2 m, 105 cm, 1150 mm, 0.9 m, 1 m and 3 dm.
+Put these lengths in order, from the shortest to the longest: 1.2 m, 105 cm, 1150 mm, 0.9 m, 1 m 3 dm.
 :::
 
 ::: exercise exr:metric-relay {level=2}

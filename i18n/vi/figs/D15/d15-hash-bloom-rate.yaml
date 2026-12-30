@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-hash-bloom-rate.py in Vietnamese.
+alt:
+  d15-hash-bloom-rate: "Đồ thị log10 của tỷ lệ dương tính giả theo k từ 1 đến 14. Hai đường cong đi xuống rồi đi lên, mỗi đường có các chấm tại các số nguyên. Đường nét liền ứng với m chia cho n bằng 8 có điểm thấp nhất gần k bằng 5.5, ở khoảng 0.021. Đường nét đứt ứng với m chia cho n bằng 10 nằm dưới nó và có điểm thấp nhất gần k bằng 6.9, ở khoảng 0.0082. Các đường mảnh nằm ngang đánh dấu hai giá trị nhỏ nhất."

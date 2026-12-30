@@ -1,7 +1,7 @@
 ---
 title: Xác suất có điều kiện theo σ-đại số
 source: content/P3-probability-theory/09-conditional-expectations/04-cexp-probability.md
-source_hash: "15ed6346"
+source_hash: "a6504fe2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một biến cố là một biến nhận các giá trị $0$ và $1$, nên lấ
 
 ::: definition def:cexp-conditional-probability (Xác suất có điều kiện theo σ-đại số)
 Với $A \in \mathcal{F}$, **xác suất có điều kiện theo σ-đại số** $\mathcal{G}$ là $\mathbb{P}(A \mid \mathcal{G}) = \mathbb{E}[\mathbf{1}_A \mid \mathcal{G}]$. Với một phần tử ngẫu nhiên $Z$, ta viết $\mathbb{P}(A \mid Z) = \mathbb{P}(A \mid \sigma(Z))$.
+:::
+
+::: lean def:cexp-conditional-probability
 :::
 
 Vậy $\mathbb{P}(A \mid \mathcal{G})$ là một biến $\mathcal{G}$-đo được với $\mathbb{P}(A \cap G) = \mathbb{E}[\mathbb{P}(A \mid \mathcal{G}) \mathbf{1}_G]$ với mọi $G \in \mathcal{G}$. Với một phân hoạch có các ô $B_i$ xác suất dương, @prop:cexp-partition cho công thức sơ cấp: trên $B_i$, $\mathbb{P}(A \mid \mathcal{G}) = \mathbb{P}(A \cap B_i)/\mathbb{P}(B_i)$. Với con xúc xắc và phân hoạch thành các kết quả lẻ và chẵn, $\mathbb{P}(X \le 2 \mid \mathcal{G})$ bằng $\frac13$ trên mỗi ô.

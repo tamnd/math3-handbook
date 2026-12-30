@@ -121,7 +121,7 @@ So a generic algorithm that succeeds with probability at least $\frac12$ makes a
 The plan of the proof has three steps.
 
 1. Each string that the algorithm holds stands for a polynomial $a + bX$ in an unknown $X$, evaluated at $X = x$. In a second game the oracle answers by these polynomials and never uses $x$, which it draws only at the end.
-2. The two games differ only when two different polynomials take the same value at $x$. A polynomial of degree at most 1 has at most one root, so each pair costs at most $1/q$.
+2. The two games differ only when two different polynomials take the same value at $x$. Their difference is a nonzero polynomial of degree at most 1. It has at most one root, so each pair costs at most $1/q$.
 3. In the second game the answer is independent of $x$, so it is right with probability $1/q$.
 
 ::: proof

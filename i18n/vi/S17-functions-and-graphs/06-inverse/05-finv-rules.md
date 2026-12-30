@@ -1,7 +1,7 @@
 ---
 title: "Các quy tắc cho hàm số ngược"
 source: content/S17-functions-and-graphs/06-inverse/05-finv-rules.md
-source_hash: "0d0afe56"
+source_hash: "81544ed9"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Hàm số ngược tuân theo một vài quy tắc, giống như các quy tắc 
 ## Hàm số ngược của hàm số ngược
 
 ::: theorem thm:finv-double (Hàm số ngược của hàm số ngược)
-Cho $f$ là đơn ánh có tập xác định $A$ và tập giá trị $B$. Khi đó $f^{-1}$ là đơn ánh có tập giá trị $A$, và $(f^{-1})^{-1} = f$.
+Cho $f$ là đơn ánh có tập xác định $A$ và tập giá trị $B$, và $B$ cũng là tập đích của $f$. Khi đó $f^{-1}$ là đơn ánh có tập giá trị $A$, và $(f^{-1})^{-1} = f$.
 :::
 
 ::: proof

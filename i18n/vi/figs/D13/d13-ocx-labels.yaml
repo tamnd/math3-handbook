@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-ocx-labels.py in Vietnamese.
+alt:
+  d13-ocx-labels: "Một phần của dàn phân hoạch Pi_4, xếp thành bốn hàng. Dưới cùng là 0, phân hoạch thành các điểm đơn lẻ. Hàng thứ hai gồm các nguyên tử 23, 14, 34 và 24, hàng thứ ba gồm các phân hoạch 14|23, 134, 234 và 13|24, và trên cùng là 1. Các đoạn thẳng nối 0 với bốn nguyên tử mang lần lượt các nhãn 4, 3, 6, 5. Đoạn thẳng từ 23 tới 14|23 mang nhãn 3, từ 14 tới 134 mang nhãn 2, từ 34 tới 134 mang nhãn 2, từ 34 tới 234 mang nhãn 4, từ 24 tới 234 mang nhãn 4, và từ 24 tới 13|24 mang nhãn 2. Các đoạn thẳng nối bốn phân hoạch của hàng thứ ba với 1 đều mang nhãn 1. Mỗi đường đi trong sáu đường đi từ dưới lên trên có các nhãn giảm."

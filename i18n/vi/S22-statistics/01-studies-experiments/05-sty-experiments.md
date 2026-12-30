@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm có đối chứng ngẫu nhiên hóa"
 source: content/S22-statistics/01-studies-experiments/05-sty-experiments.md
-source_hash: "ff1f3a26"
+source_hash: "15f3d28a"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Số ca bại liệt trên 100 000 trẻ em trong cuộc thử nghiệm năm 195
 $$ \frac{57}{200745} \cdot 100000 \approx 28 \quad\text{và}\quad \frac{142}{201229} \cdot 100000 \approx 71 . $$
 Vắc xin làm tỉ lệ giảm xuống dưới một nửa. Chương 10 cho thấy một chênh lệch cỡ này giữa hai nhóm 200 000 em là quá lớn để có thể do ngẫu nhiên.
 
-Bây giờ hãy xem những trẻ em không được cha mẹ đồng ý. Ở cả hai thiết kế, các em có tỉ lệ thấp hơn những trẻ được cha mẹ đồng ý: 46 so với 71 ở các vùng ngẫu nhiên hóa. Các gia đình tình nguyện thường có học vấn cao hơn và khá giả hơn [@meier1972]. Trẻ em của những gia đình như thế dễ mắc bại liệt hơn. Freedman và các đồng tác giả giải thích điều này bằng vệ sinh: trẻ em trong những ngôi nhà kém sạch sẽ thường gặp virus sớm, khi kháng thể từ mẹ vẫn còn bảo vệ các em [@freedman2007, Chapter 1]. Vậy sự đồng ý là một biến gây nhiễu.
+Bây giờ hãy xem những trẻ em không được cha mẹ đồng ý. Ở các vùng ngẫu nhiên hóa, các em có tỉ lệ thấp hơn những trẻ trong nhóm giả dược, là các em được cha mẹ đồng ý: 46 so với 71. Các gia đình tình nguyện thường có học vấn cao hơn và khá giả hơn [@meier1972]. Trẻ em của những gia đình như thế dễ mắc bại liệt hơn. Freedman và các đồng tác giả giải thích điều này bằng vệ sinh: trẻ em trong những ngôi nhà kém sạch sẽ thường gặp virus sớm, khi kháng thể từ mẹ vẫn còn bảo vệ các em [@freedman2007, Chapter 1]. Vậy sự đồng ý là một biến gây nhiễu.
 
 Thiết kế quan sát so sánh các trẻ được tiêm vắc xin, tất cả đều được đồng ý, với mọi trẻ em lớp 1 và lớp 3, có và không được đồng ý. Nhóm đối chứng là hỗn hợp của trẻ có tỉ lệ cao và trẻ có tỉ lệ thấp, nên tỉ lệ của nó, 54, là quá thấp. Thiết kế này làm vắc xin trông yếu hơn thực tế: 25 so với 54, trong khi thiết kế ngẫu nhiên hóa cho 28 so với 71. Các lớp cũng khác nhau về tuổi, và các bác sĩ biết những em nào học lớp 2.
 
@@ -52,7 +52,7 @@ Có $2m$ đối tượng, và $k$ đối tượng trong số đó có một đ�
 Đánh số các đối tượng có đặc điểm đó từ 1 đến $k$. Đặt $X_i = 1$ nếu đối tượng $i$ thuộc nhóm can thiệp và $X_i = 0$ nếu không. Theo @prop:sty-srs-chance với $n = m$ và $N = 2m$, đối tượng $i$ thuộc nhóm can thiệp với xác suất $\frac{m}{2m} = \frac12$. Vậy giá trị kỳ vọng của $X_i$ là $1 \cdot \frac12 + 0 \cdot \frac12 = \frac12$. Số đối tượng có đặc điểm đó trong nhóm can thiệp là $X_1 + \cdots + X_k$. Theo tính tuyến tính của kỳ vọng, giá trị kỳ vọng của nó là $\frac12 + \cdots + \frac12 = \frac{k}{2}$. Nhóm đối chứng có các đối tượng còn lại mang đặc điểm đó, nên số kỳ vọng ở đó là $k - \frac{k}{2} = \frac{k}{2}$.
 :::
 
-Mệnh đề đúng với mọi đặc điểm cùng một lúc, kể cả một gen mà chưa ai phát hiện ra. Trong một thí nghiệm riêng lẻ, hai nhóm không bằng nhau hoàn toàn, nhưng với các nhóm lớn thì chênh lệch ngẫu nhiên là nhỏ, và Chương 10 đo chúng. Vậy nếu hai nhóm khác nhau về kết quả nhiều hơn hẳn mức mà sự ngẫu nhiên có thể giải thích, thì nguyên nhân duy nhất còn lại là can thiệp. Đây là lý do vì sao một thí nghiệm có đối chứng ngẫu nhiên hóa có thể chỉ ra quan hệ nhân quả còn một nghiên cứu quan sát thì không.
+Mệnh đề đúng với mọi đặc điểm cùng một lúc, kể cả một gen mà chưa ai phát hiện ra. Trong một thí nghiệm riêng lẻ, hai nhóm không bằng nhau hoàn toàn, nhưng với các nhóm lớn thì chênh lệch ngẫu nhiên là nhỏ, và Chương 10 đo chúng. Vậy nếu hai nhóm khác nhau về kết quả nhiều hơn hẳn mức mà sự ngẫu nhiên có thể giải thích, thì nguyên nhân duy nhất còn lại là can thiệp. Đây là lý do vì sao một thí nghiệm có đối chứng ngẫu nhiên hóa có thể chỉ ra quan hệ nhân quả, còn một nghiên cứu quan sát đơn lẻ thì không.
 
 ::: pitfall pit:sty-volunteers (Người tình nguyện không phải là nhóm đối chứng)
 So sánh những người đã chọn một can thiệp với những người không chọn là một nghiên cứu quan sát, ngay cả khi các nhà nghiên cứu là người thực hiện can thiệp. Trong cuộc thử nghiệm vắc xin bại liệt, trẻ em không được cha mẹ đồng ý có tỉ lệ thấp hơn nhóm giả dược. Một nghiên cứu so sánh trẻ được tiêm vắc xin với các em này sẽ đánh giá thấp vắc xin. Hãy ngẫu nhiên hóa trong số những người tình nguyện, và chỉ so sánh những người tình nguyện.

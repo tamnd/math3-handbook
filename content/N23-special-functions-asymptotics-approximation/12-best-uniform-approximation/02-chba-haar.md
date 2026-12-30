@@ -6,12 +6,15 @@ title: Haar spaces and uniqueness
 
 Let $V$ be a linear subspace of $C(K)$ of finite dimension, and let $f \in C(K)$. A [[best-uniform-approximation|best approximation]] of $f$ in $V$ is a $p \in V$ with $\lVert f - p \rVert = \operatorname{dist}(f, V)$.
 
-::: proposition prop:chba-existence (Existence) {lean="none: Mathlib has the distance to a set as Metric.infDist and compact closed balls in finite dimension; the statement comes with the Lean file of the volume"}
+::: proposition prop:chba-existence (Existence)
 Each $f \in C(K)$ has a best approximation in $V$.
 :::
 
 ::: proof
 The ball $B = \{ v \in V : \lVert v \rVert \le 2 \lVert f \rVert \}$ is closed and bounded in $V$, so it is compact (@cor:nsp-finite-dim). The continuous function $v \mapsto \lVert f - v \rVert$ has a least value on $B$ (@thm:mcont-extreme-value). If $v \in V$ is not in $B$, then $\lVert f - v \rVert \ge \lVert v \rVert - \lVert f \rVert > \lVert f \rVert = \lVert f - 0 \rVert$, so $v$ is worse than $0 \in B$.
+:::
+
+::: lean prop:chba-existence
 :::
 
 ::: example ex:chba-many (The multiples of $x$)
@@ -20,8 +23,11 @@ Let $K = [0, 1]$, let $V = \{ \lambda x : \lambda \in \mathbb{R} \}$ and $f = 1$
 
 The space has dimension 1, and its functions have a zero. This is the reason, as we will see. A nonzero constant has no zero, and the best constant is unique: it is the mean of the largest and the least value of $f$.
 
-::: definition def:chba-haar-space (Haar space) {lean="none: Mathlib has no Haar spaces of functions; the definition comes with the Lean file of the volume"}
+::: definition def:chba-haar-space (Haar space)
 Let $V \subseteq C(K)$ be a linear space of dimension $n \ge 1$, and let $K$ have at least $n$ points. $V$ is a **Haar space** if each $v \in V$ with $v \ne 0$ has at most $n - 1$ zeros in $K$.
+:::
+
+::: lean def:chba-haar-space
 :::
 
 ::: example ex:chba-haar-spaces (Three Haar spaces)
@@ -32,7 +38,7 @@ Let $V \subseteq C(K)$ be a linear space of dimension $n \ge 1$, and let $K$ hav
 
 A Haar space is a space in which interpolation always works.
 
-::: lemma lem:chba-interpolation (Interpolation) {lean="none: Mathlib has Lagrange interpolation for polynomials as Lagrange.interpolate, but not for Haar spaces"}
+::: lemma lem:chba-interpolation (Interpolation)
 Let $V$ be a Haar space of dimension $n$ on $K$. Let $x_1, \dots, x_k$ be $k \le n$ different points of $K$, and let $y_1, \dots, y_k$ be real numbers. Then there is a $v \in V$ with $v(x_i) = y_i$ for all $i$. For $k = n$ there is exactly one.
 :::
 
@@ -40,11 +46,14 @@ Let $V$ be a Haar space of dimension $n$ on $K$. Let $x_1, \dots, x_k$ be $k \le
 Add points so that $k = n$. The linear map $V \to \mathbb{R}^n$, $v \mapsto (v(x_1), \dots, v(x_n))$, is injective, since a function in its kernel has $n$ zeros. The two spaces have the same dimension, so the map is bijective.
 :::
 
+::: lean lem:chba-interpolation
+:::
+
 ## Haar's theorem
 
 We need one more tool. If a function $v$ has the sign of the error wherever the error is extreme, then a small multiple of $v$ makes the error smaller.
 
-::: lemma lem:chba-descent (A step down) {lean="none: Mathlib has the extreme value theorem as IsCompact.exists_isMaxOn; the lemma comes with the Lean file of the volume"}
+::: lemma lem:chba-descent (A step down)
 Let $e \in C(K)$ with $\lVert e \rVert = d > 0$, and let $E = \{ x \in K : |e(x)| = d \}$. If $v \in C(K)$ and $e(x) v(x) > 0$ for all $x \in E$, then $\lVert e - tv \rVert < d$ for all small $t > 0$.
 :::
 
@@ -54,8 +63,14 @@ $$ (e - tv)^2 = e^2 - 2t \, ev + t^2 v^2 \le d^2 - 2t\eta + t^2 \lVert v \rVert^
 So $|e - tv| < d$ at each point of $K$, and the maximum is less than $d$.
 :::
 
-::: theorem thm:chba-haar (Haar) {lean="none: Mathlib has no theorem on the uniqueness of best uniform approximations; the proof comes with the Lean file of the volume"}
+::: lean lem:chba-descent
+:::
+
+::: theorem thm:chba-haar (Haar)
 Let $V \subseteq C(K)$ be a linear space of dimension $n \ge 1$, and let $K$ have at least $n$ points. Then $V$ is a Haar space if and only if every $f \in C(K)$ has exactly one best approximation in $V$.
+:::
+
+::: lean thm:chba-haar
 :::
 
 *Plan of the proof.* If a Haar space had two best approximations $p$ and $q$, then their mean would be a best one too, and $p = q$ would hold where its error is extreme. By interpolation there are at least $n + 1$ such points, too many zeros for $p - q$. In the other direction, a function $v$ with $n$ zeros gives a linear relation between the values of the functions of $V$ at these zeros. We build an $f$ that this relation keeps at the distance 1 from $V$, and that leaves room for small multiples of $v$.

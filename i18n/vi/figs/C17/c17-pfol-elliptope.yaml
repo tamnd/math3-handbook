@@ -1,0 +1,3 @@
+# The labels of figs/C17/c17-pfol-elliptope.py in Vietnamese.
+alt:
+  c17-pfol-elliptope: "Một khối tứ diện bo tròn nhìn xiên, với các trục a, b và c. Bốn đỉnh của nó là các điểm (1, 1, 1), (1, -1, -1), (-1, 1, -1) và (-1, -1, 1), và sáu cạnh thẳng nối chúng nằm trên mặt cong của nó. Mỗi mặt cong có sắc độ riêng; các cạnh bị khuất và các phần của các trục nằm bên trong khối được vẽ nét đứt. Một đường cong nét đứt, đường trung tâm, chạy bên trong khối từ gốc tọa độ, được đánh dấu I, đến một chấm tại điểm (-1/4, -1/4, -7/8) trên mặt hướng về phía người xem."

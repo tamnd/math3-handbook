@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-glt-permutation.py in Vietnamese.
+alt:
+  d13-glt-permutation: "Hai hàng liệt kê mười hai phẳng của matroid đều hạng 3 trên 1, 2, 3, 4 theo hạng: tập rỗng; các điểm 1, 2, 3, 4; các cặp 12, 13, 14, 23, 24, 34; và E. Một đoạn thẳng nối mỗi phẳng ở hàng trên với bạn ghép của nó ở hàng dưới: tập rỗng với E, 1 với 23, 2 với 34, 3 với 14, 4 với 12, 12 với 3, 13 với 24, 14 với 2, 23 với 4, 24 với 13, 34 với 1, và E với tập rỗng."

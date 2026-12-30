@@ -1,0 +1,4 @@
+# The labels of figs/F10/f10-shfs-closed-sieve.py in Vietnamese.
+'parts': 'các phần'
+alt:
+  f10-shfs-closed-sieve: "Các hàng khoảng mở trên một trục từ 0 tới 3. Hàng trên cùng là U, từ 0 tới 3. Hàng tiếp theo có hai phần tử sinh của S, từ 0 tới 1.5 và từ 1 tới 2.5. Hàng tiếp theo là W, từ 0 tới 2.5, và các tập con mở của nó tạo thành bao đóng. Các hàng dưới cùng chỉ ra khoảng từ 0.5 tới 2 và hai phần của nó, từ 0.5 tới 1.5 và từ 1 tới 2, mỗi phần nằm trong một phần tử sinh."

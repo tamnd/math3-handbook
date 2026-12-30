@@ -13,6 +13,9 @@ Let $X = (X_1, \ldots, X_d)$ be a random vector. Its characteristic function is 
 $$ \varphi_X(t) = \mathbb{E}\big[e^{i \langle t, X \rangle}\big] , \qquad \langle t, X \rangle = t_1 X_1 + \cdots + t_d X_d . $$
 :::
 
+::: lean def:chf-vector
+:::
+
 As for $d = 1$, $\varphi_X(0) = 1$, $\lvert \varphi_X \rvert \le 1$ and $\varphi_X$ is uniformly continuous. Two facts tie it to the case $d = 1$. First, $\varphi_X(st) = \varphi_{\langle t, X \rangle}(s)$ for real $s$: the values of $\varphi_X$ on the line through $t$ form the characteristic function of the projection $\langle t, X \rangle$. Second, $\varphi_X(0, \ldots, 0, t_j, 0, \ldots, 0) = \varphi_{X_j}(t_j)$.
 
 ::: proposition prop:chf-vector-uniqueness (Uniqueness for vectors)
@@ -30,6 +33,9 @@ As in @thm:chf-uniqueness, the set of the points $c$ with $\mathbb{P}(X_j = c) >
 2. Let the coordinates be independent. The variables $e^{it_j X_j}$ are bounded complex functions of the independent coordinates. The argument in the proof of @prop:chf-sum, with induction on $d$, shows that the mean of their product is the product of their means. Conversely, let $\mu_1, \ldots, \mu_d$ be the laws of the coordinates, and let $Y$ have the product law $\mu_1 \otimes \cdots \otimes \mu_d$. By Fubini's theorem, $\varphi_Y(t) = \prod_j \varphi_{X_j}(t_j) = \varphi_X(t)$. By part 1, $X$ has the product law, and by @prop:indep-product-law its coordinates are independent.
 :::
 
+::: lean prop:chf-vector-uniqueness
+:::
+
 ## The Cramér-Wold device
 
 The pair of @pit:wconv-marginals shows that the convergence in law of each coordinate does not give the convergence of the vector: with $X_n = Z$ and $Y_n = (-1)^n Z$, the sum $X_n + Y_n$ jumps between $2Z$ and $0$. The sum is a projection $\langle t, (X_n, Y_n) \rangle$ with $t = (1, 1)$. If all the projections converge, the vector converges.
@@ -40,6 +46,9 @@ Let $X, X_1, X_2, \ldots$ be random vectors in $\mathbb{R}^d$. The following are
 1. $X_n \Rightarrow X$;
 2. $\langle t, X_n \rangle \Rightarrow \langle t, X \rangle$ for each $t \in \mathbb{R}^d$;
 3. $\varphi_{X_n}(t) \to \varphi_X(t)$ for each $t \in \mathbb{R}^d$.
+:::
+
+::: lean thm:chf-cramer-wold
 :::
 
 We call the step from 2 to 1 the **Cramér-Wold device**. It reduces the convergence in law of vectors to that of real random variables.
@@ -63,6 +72,9 @@ A characteristic function is continuous with $\varphi(0) = 1$ and $\lvert \varph
 ::: proposition prop:chf-bochner (Bochner's theorem)
 A function $g : \mathbb{R} \to \mathbb{C}$ is the characteristic function of a law if and only if $g$ is continuous, $g(0) = 1$ and $g$ is positive definite: for all $n$, all real $t_1, \ldots, t_n$ and all complex $z_1, \ldots, z_n$,
 $$ \sum_{j=1}^{n} \sum_{k=1}^{n} g(t_j - t_k) \, z_j \overline{z_k} \ge 0 . $$
+:::
+
+::: lean prop:chf-bochner
 :::
 
 We call this result **Bochner's theorem**, and we prove only the first direction here. The other direction needs more Fourier analysis; the second volume of Feller's book has a proof [@feller1971].
@@ -89,6 +101,9 @@ $$ (1 - \lvert t \rvert)_+ = \int_{\mathbb{R}} e^{itx} \, \frac{1 - \cos x}{\pi 
 At $t = 0$ this shows that $\frac{1 - \cos x}{\pi x^2}$, which is at least $0$, has the integral $1$. So it is a density, and the display is its characteristic function.
 2. If $X$ has the law of part 1, then $X/s$ has the characteristic function $(1 - \lvert t \rvert / s)_+$, by @prop:chf-basic.
 3. Let $S$ have the law $\nu$, independent of $X$. The law of $(X, S)$ is the product law (@prop:indep-product-law), so Fubini's theorem gives $\mathbb{E}\big[e^{itX/S}\big] = \int \varphi_X(t/s) \, d\nu(s) = g(t)$.
+:::
+
+::: lean prop:chf-polya
 :::
 
 ::: example ex:chf-cauchy-mixture (The Cauchy law as a mixture)

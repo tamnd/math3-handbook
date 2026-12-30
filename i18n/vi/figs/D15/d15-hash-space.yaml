@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-hash-space.py in Vietnamese.
+alt:
+  d15-hash-space: "Đồ thị số bit cho mỗi khóa theo tỷ lệ dương tính giả, từ 0.1 ở bên trái đến 0.000001 ở bên phải, trên thang lôgarit. Đường nét liền của bộ lọc Bloom tăng từ khoảng 4.8 đến khoảng 28.8 bit. Đường nét liền bên dưới nó, log2 của 1 chia cho epsilon, tăng từ khoảng 3.3 đến khoảng 19.9 bit. Một đường cong nét đứt đi theo đường phía dưới khi tỷ lệ lớn, rồi cong xuống dưới đường đó về bên phải, và kết thúc gần 12 bit."

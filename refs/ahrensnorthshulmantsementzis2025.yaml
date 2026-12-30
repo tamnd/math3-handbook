@@ -1,0 +1,14 @@
+key: ahrensnorthshulmantsementzis2025
+type: book
+authors: [Benedikt Ahrens, Paige Randall North, Michael Shulman, Dimitris Tsementzis]
+last_names: [Ahrens, North, Shulman, Tsementzis]
+title: The univalence principle
+publisher: American Mathematical Society
+series: Memoirs of the American Mathematical Society 1541
+volume: 305
+year: 2025
+doi: 10.1090/memo/1541
+arxiv: "2102.06275"
+url: https://arxiv.org/abs/2102.06275
+open: true
+note: Proves that equivalent structures are indistinguishable, for set-based, categorical and higher-categorical structures given by signatures in the style of Makkai's first-order logic with dependent sorts. The univalence condition of a signature generalizes the completeness condition of Rezk for Segal spaces.

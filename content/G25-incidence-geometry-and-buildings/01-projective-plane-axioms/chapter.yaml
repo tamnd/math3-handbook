@@ -1,0 +1,5 @@
+title: Axioms for projective planes
+budget: 32
+concepts: [point-line-geometry, partial-linear-space, linear-space-of-points, incidence-graph, near-pencil, de-bruijn-erdos-theorem, free-completion, confined-configuration, subplane, baer-subplane, central-collineation, elation, homology-of-plane]
+figures: [g25-plax-deck, g25-plax-heawood, g25-plax-moulton, g25-plax-free, g25-plax-baer, g25-plax-elation]
+sources: [hughespiper1973, dembowski1968, cameronpps, moorhouse2007, moulton1902, hall1943, debruijnerdos1948, baer1946b, bruck1955, aigner2018, mathlib2026]

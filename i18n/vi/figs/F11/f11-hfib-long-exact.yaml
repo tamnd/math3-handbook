@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-hfib-long-exact.py in Vietnamese.
+groups: các nhóm
+pointed sets: tập hợp có điểm gốc
+alt:
+  f11-hfib-long-exact: "Ba hàng. Hàng trên cùng là pi_2(F), pi_2(E), pi_2(B); hàng giữa cũng vậy với chỉ số 1, và hàng dưới cùng với chỉ số 0. Dọc theo mỗi hàng có các mũi tên pi_k(i) và pi_k(f). Các mũi tên cong mang nhãn partial_1 và partial_0 đi từ cuối bên phải của một hàng tới đầu bên trái của hàng bên dưới, còn partial_2 đi từ dấu ba chấm ở trên cùng bên phải. Bên phải có ghi: các nhóm cho hai hàng trên, tập hợp có điểm gốc cho hàng dưới cùng."

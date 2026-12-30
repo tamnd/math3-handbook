@@ -1,0 +1,5 @@
+title: "The dimension of a poset"
+budget: 26
+concepts: [order-dimension, realizer-of-poset, standard-example, critical-pair-of-poset, alternating-cycle-of-poset, hiraguchi-theorem, interval-order]
+figures: [d13-odm-flats, d13-odm-realizer, d13-odm-standard, d13-odm-cycle, d13-odm-chain-up, d13-odm-permutation, d13-odm-intervals]
+sources: [dushnikmiller1941, trotter1975, bogart1973, trottermoore1977, fishburn1970, yannakakis1982, schnyder1989, bakerfishburnroberts1972, kellyrival1975, kellertrotter2017, dongwang2026, trotter1992, birohamburgerportrotter2016, mathlib2026]

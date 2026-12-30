@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S15-polynomials-and-quadratic-equations/01-exponents/exercises.md
-source_hash: "30e0cd6f"
+source_hash: "5f855519"
 translator: agent
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ Một học sinh đề xuất một ý nghĩa khác: $2^{-1} = -2$, $2^{-2} = -4
 :::
 
 ::: exercise exr:exp-sand-reckoner {level=4 source=heath1921v1}
-Trong tác phẩm Người đếm cát (The Sand-Reckoner), Archimedes đã ước lượng cần bao nhiêu hạt cát để lấp đầy vũ trụ như người Hy Lạp hình dung, và ông tìm được một số nhỏ hơn $10^{63}$. Hãy làm một ước lượng hiện đại theo cùng tinh thần đó. Coi một hạt cát là một hình lập phương có cạnh 0.5 mm. Coi “vũ trụ” là một hình lập phương có cạnh $3 \times 10^{13}$ m, lớn hơn quỹ đạo của Sao Hải Vương một chút.
+Trong tác phẩm Người đếm cát (The Sand-Reckoner), Archimedes đã ước lượng cần bao nhiêu hạt cát để lấp đầy vũ trụ như người Hy Lạp hình dung, và ông tìm được một số nhỏ hơn $10^{63}$. Hãy làm một ước lượng hiện đại theo cùng tinh thần đó. Coi một hạt cát là một hình lập phương có cạnh 0.5 mm. Coi “vũ trụ” là một hình lập phương có cạnh $3 \times 10^{13}$ m, rộng khoảng gấp ba lần quỹ đạo của Sao Hải Vương.
 
 (a) Cần bao nhiêu hạt cát để lấp đầy một hình lập phương cạnh 1 m? Hãy viết đáp số dưới dạng ký hiệu khoa học.
 

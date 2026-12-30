@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-bins-birthday.py in Vietnamese.
+alt:
+  d15-bins-birthday: "Đồ thị xác suất có hai người trùng ngày sinh theo số người, từ 1 đến 60. Các điểm tăng chậm, rồi tăng dốc, và vượt một phần hai tại 23 người, nơi một đường gạch nằm ngang ở mức một phần hai và một đường gạch thẳng đứng tại 23 gặp nhau. Gần 60 người, các điểm gần bằng 1. Một đường cong mảnh nét gạch nằm ngay dưới các điểm trên suốt đồ thị."

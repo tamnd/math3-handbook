@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-ivbf-light-cone.py in Vietnamese.
+alt:
+  a20-ivbf-light-cone: "Hai hình với trục ngang x, hệ số của alpha_1, và trục đứng y, hệ số của delta. Hình (a), mức 0: hai đường thẳng đứng x = 1 và x = -1 mang các chấm đặc, là các nghiệm cộng hoặc trừ alpha_1 cộng n delta, và trục đứng mang các chấm rỗng tại các bội của delta, là các vectơ đẳng hướng. Hình (b), mức 1: một parabol quay xuống y = -x^2 đi qua gốc tọa độ, với miền bên dưới nó được tô bóng, là nơi dạng âm, và năm chấm đặc trên parabol tại x = -2, -1, 0, 1, 2; chấm tại gốc tọa độ là Lambda_0."

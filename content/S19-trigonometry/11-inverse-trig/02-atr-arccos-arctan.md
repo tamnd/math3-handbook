@@ -17,7 +17,7 @@ The function $\arccos$ has the domain $[-1, 1]$ and the range $[0, \pi]$.
 The angle $\arccos y$ is the principal value of the solutions of $\cos x = y$. Its graph is @fig:atr-graphs (a).
 
 ::: example ex:atr-arccos (Values of the arccosine)
-$\arccos\frac12 = \frac{\pi}{3}$ and $\arccos 0 = \frac{\pi}{2}$. Also $\arccos\left(-\frac{\sqrt3}{2}\right) = \frac{5\pi}{6}$, since $\frac{5\pi}{6}$ is in $[0, \pi]$ and its cosine is $-\frac{\sqrt3}{2}$. The arccosine of a negative number is an obtuse angle, never a negative one.
+$\arccos\frac12 = \frac{\pi}{3}$ and $\arccos 0 = \frac{\pi}{2}$. Also $\arccos\left(-\frac{\sqrt3}{2}\right) = \frac{5\pi}{6}$, since $\frac{5\pi}{6}$ is in $[0, \pi]$ and its cosine is $-\frac{\sqrt3}{2}$. The arccosine of a negative number is larger than $\frac{\pi}{2}$. It is never a negative angle.
 :::
 
 This is why a calculator finds an obtuse angle of a triangle with the cosine, and not with the sine. The law of cosines of Chapter 4 gives the cosine of an angle of a triangle, and the arccosine of it is the angle, acute or obtuse. The sine of an obtuse angle is the sine of an acute angle too, and so the arcsine cannot tell them apart.

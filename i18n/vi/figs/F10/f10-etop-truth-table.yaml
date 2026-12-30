@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-etop-truth-table.py in Vietnamese.
+'(a)~the sieves on $E$': '(a)~các sàng trên $E$'
+'(b)~$S \Rightarrow T$, row $S$, column $T$': '(b)~$S \Rightarrow T$, hàng $S$, cột $T$'
+alt:
+  f10-etop-truth-table: "Hai hình. Trong hình thứ nhất là một sơ đồ của năm sàng sắp theo quan hệ bao hàm: 0 ở dưới cùng, s và t cạnh nhau ở trên nó, st ở trên hai sàng ấy và 1 ở trên cùng. Trong hình thứ hai là một bảng năm hàng năm cột của S kéo theo T, với các hàng và các cột được ghi 1, st, s, t, 0. Mỗi ô chứa tên của một sàng và được tô đậm hơn cho các sàng lớn hơn. Hàng cuối gồm toàn 1, và đường chéo gồm toàn 1."

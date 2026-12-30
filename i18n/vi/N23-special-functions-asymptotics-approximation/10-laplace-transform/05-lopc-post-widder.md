@@ -1,7 +1,7 @@
 ---
 title: "Phép nghịch đảo với các số thực"
 source: content/N23-special-functions-asymptotics-approximation/10-laplace-transform/05-lopc-post-widder.md
-source_hash: "a41df8f2"
+source_hash: "f1c36656"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,12 +25,15 @@ Các mật độ $k_n(v) = \frac{n^{n+1}}{n!} v^n e^{-nv}$ với $n = 5$, $20$ v
 Ta cần một cận cho $k_n$ ở xa đỉnh. Đặt $\varphi(v) = v e^{1 - v}$. Hàm này tăng trên $[0, 1]$ từ 0 đến 1 và giảm trên $[1, \infty)$. Vì $n! \ge (\frac ne)^n$,
 $$ k_n(v) = \frac{n^{n+1}}{n! \, e^n} \, \varphi(v)^n \le n \, \varphi(v)^n . $$ {#eq:lopc-widder-bound}
 
-::: theorem thm:lopc-post-widder (Post và Widder) {lean="none: Mathlib không có công thức nghịch đảo nào dùng các đạo hàm của biến đổi"}
+::: theorem thm:lopc-post-widder (Post và Widder)
 Cho $f$ khả tích địa phương trên $[0, \infty)$, và giả sử biến đổi của $f$ hội tụ tại một điểm nào đó.
 
 1. Nếu $f$ liên tục tại $t > 0$, thì $L_n f(t) \to f(t)$ khi $n \to \infty$. Nếu $f$ liên tục trên một khoảng mở $J \subseteq (0, \infty)$, thì sự hội tụ là đều trên mỗi tập con compact của $J$.
 2. Nếu $f(u) = f(t) + f'(t) (u - t) + \frac12 f''(t) (u - t)^2 + o\big( (u - t)^2 \big)$ khi $u \to t$, với hai số $f'(t)$ và $f''(t)$, thì
 $$ L_n f(t) = f(t) + \frac1n \Big( t f'(t) + \frac{t^2}{2} f''(t) \Big) + o\Big( \frac1n \Big) \qquad (n \to \infty) . $$ {#eq:lopc-widder-error}
+:::
+
+::: lean thm:lopc-post-widder
 :::
 
 Phần thứ nhất là **công thức Post-Widder**:

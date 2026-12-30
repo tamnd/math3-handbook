@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-rwg-network.py in Vietnamese.
+alt:
+  d15-rwg-network: "Một mạng có năm đỉnh và bảy cạnh. Đỉnh 0 ở bên trái, 1 và 2 ở phía trên và phía dưới bên phải của nó, 3 ở phía trên bên phải và 4 ở bên phải. Các cạnh là 01, 02, 12, 13, 23, 24 và 34. Các điện thế, được tô màu, là 8 tại 0, 5 tại 1, 4 tại 2, 3 tại 3 và 0 tại 4. Một mũi tên trên mỗi cạnh chỉ từ điện thế cao hơn tới điện thế thấp hơn và mang dòng điện: 3 trên 01, 4 trên 02, 1 trên 12, 2 trên 13, 1 trên 23, 4 trên 24 và 3 trên 34. Một dây dẫn bên dưới mạng nối 0 và 4 qua một bộ pin ghi 8 V."

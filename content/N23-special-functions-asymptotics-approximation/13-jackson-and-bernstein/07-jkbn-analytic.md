@@ -26,7 +26,7 @@ For $\rho > 1$ let $D_\rho$ be the open set inside the ellipse with the foci $\p
 $$ z = \tfrac12 \Big( w + \frac1w \Big) $$ {#eq:jkbn-joukowski}
 takes each circle $|w| = R$ with $R > 1$ to the ellipse of $R$, and the circle $|w| = 1$ to $[-1, 1]$. So the ring $\frac1\rho < |w| < \rho$ goes to $D_\rho$, where $w$ and $\frac1w$ give the same point.
 
-::: theorem thm:jkbn-analytic (Bernstein's bound for holomorphic functions) {lean="none: Mathlib has no rate of polynomial approximation; the proof comes with the Lean file of the volume"}
+::: theorem thm:jkbn-analytic (Bernstein's bound for holomorphic functions)
 Let $\rho > 1$, and let $f$ be holomorphic in $D_\rho$ with $|f| \le M$ there. Then for all $n \ge 0$
 $$ E_n(f) \le \frac{2M}{\rho - 1} \, \rho^{-n} . $$
 :::
@@ -37,9 +37,12 @@ $$ f(x) = c_0 + 2 \sum_{k=1}^\infty c_k \cos k\theta = c_0 + 2 \sum_{k=1}^\infty
 The sum up to $k = n$ is a polynomial of degree at most $n$. The error is at most $2 \sum_{k > n} M \rho^{-k} = \frac{2M}{\rho - 1} \rho^{-n}$.
 :::
 
+::: lean thm:jkbn-analytic
+:::
+
 The series in the proof is the Chebyshev series of $f$. For the converse we need to know how fast a polynomial grows in the plane. @thm:chba-growth has the exact answer for real $x$. For complex points the following is enough.
 
-::: lemma lem:jkbn-walsh (Growth on an ellipse) {lean="none: Mathlib has no such lemma; it comes with the Lean file of the volume"}
+::: lemma lem:jkbn-walsh (Growth on an ellipse)
 Let $p$ be a complex polynomial of degree at most $n$ with $|p| \le 1$ on $[-1, 1]$. If $z = \frac12 (w + \frac1w)$ with $|w| \ge 1$, then $|p(z)| \le |w|^n$.
 :::
 
@@ -47,12 +50,18 @@ Let $p$ be a complex polynomial of degree at most $n$ with $|p| \le 1$ on $[-1, 
 The function $G(u) = u^n \, p \big( \frac12 (u + \frac1u) \big)$ is a polynomial in $u$. For $|u| = 1$ the point $\frac12 (u + \frac1u)$ is in $[-1, 1]$, so $|G(u)| \le 1$. By the maximum principle (@cor:cif-maximum-boundary) $|G(u)| \le 1$ for $|u| \le 1$. We put $u = \frac1w$ and get $|w|^{-n} |p(z)| \le 1$.
 :::
 
-::: theorem thm:jkbn-analytic-converse (Bernstein's converse) {lean="none: Mathlib has no inverse theorem of approximation; the proof comes with the Lean file of the volume"}
+::: lean lem:jkbn-walsh
+:::
+
+::: theorem thm:jkbn-analytic-converse (Bernstein's converse)
 Let $f$ be continuous on $[-1, 1]$ and $\rho > 1$ with $\limsup_{n \to \infty} E_n(f)^{1/n} \le \frac1\rho$. Then $f$ is the restriction of a holomorphic function on $D_\rho$.
 :::
 
 ::: proof
 Let $1 < R < R' < \rho$. There is a $C$ with $E_n(f) \le C R'^{-n}$ for all $n \ge 0$. Let $p_n$ be a best approximation of degree at most $n$. On $[-1, 1]$ we have $|p_{n+1} - p_n| \le 2 C R'^{-n}$. So $|p_{n+1} - p_n| \le 2 C R'^{-n} R^{n+1}$ on $D_R$ by @lem:jkbn-walsh. Since $R < R'$, the series $p_0 + \sum_{n \ge 0} (p_{n+1} - p_n)$ converges uniformly on $D_R$. Its sum is holomorphic there (@thm:cif-weierstrass), and it is equal to $f$ on $[-1, 1]$. The functions for two different $R$ agree on $[-1, 1]$, so they agree on the smaller set by the identity theorem (@thm:cif-identity). Together they define a holomorphic function on $D_\rho$.
+:::
+
+::: lean thm:jkbn-analytic-converse
 :::
 
 The two theorems fit together. If $\rho > 1$ is the largest number such that $f$ is holomorphic in $D_\rho$, then $\limsup E_n(f)^{1/n} = \frac1\rho$. For the upper bound we use @thm:jkbn-analytic for each $R < \rho$. To find the rate, one looks for the singularity on the smallest ellipse.

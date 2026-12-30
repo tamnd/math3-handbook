@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-brk-maps.py in Vietnamese.
+alt:
+  d13-brk-maps: "Bên trái: bốn chấm 1, 2, 3, 4 trên một hàng ở dưới, và ở trên chúng là tập sắp thứ tự có a nằm dưới b và c đứng riêng. Các mũi tên đi từ 1 tới a, từ 2 tới b, và từ 3 và 4 tới c. Bên phải: sáu tập dưới của tập sắp thứ tự ở trên, vẽ thành một lưới nghiêng ba nhân hai chấm. Mỗi chấm mang tập các số mà ánh xạ gửi vào tập dưới đó: từ dưới lên, tập rỗng; {1} và {3, 4}; {1, 2} và {1, 3, 4}; {1, 2, 3, 4} ở trên cùng."

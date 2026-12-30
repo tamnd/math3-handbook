@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/P5-information-theory/11-rate-distortion/notes.md
-source_hash: "dee9a587"
+source_hash: "f39139ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Phép lặp cho $R(D)$ lấy từ bài báo năm 1972 của Richard Blahut [@bla
 
 ## Đi tiếp từ đây
 
-Chương 12 có nhiều bên gửi hoặc nhiều bên nhận, với các mã lại là các bảng ngẫu nhiên. Trong C6 (Nén dữ liệu), các bộ lượng tử hóa trở thành bộ phận của những chương trình thực tế cho ảnh và âm thanh. Câu hỏi của @prop:ratd-cover, tức là cần ít nhất bao nhiêu hình cầu để phủ mọi từ, thuộc về lý thuyết mã trong D5.
+Chương 12 có nhiều bên gửi hoặc nhiều bên nhận, với các mã lại là các bảng ngẫu nhiên. Trong C6 (Xử lý tín hiệu), các bộ lượng tử hóa trở thành bộ phận của những chương trình thực tế cho ảnh và âm thanh. Câu hỏi của @prop:ratd-cover, tức là cần ít nhất bao nhiêu hình cầu để phủ mọi từ, thuộc về lý thuyết mã trong D5.
 
 ## Sách khác
 

@@ -1,7 +1,7 @@
 ---
 title: Co giãn và các đối xứng khác
 source: content/P3-probability-theory/13-brownian-motion/04-brown-invariance.md
-source_hash: "eba0e5e1"
+source_hash: "97a86cec"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Các số gia $B_n - B_{n-1}$ là các biến $N(0, 1)$ độc lập, nên $B_n 
 $$ \Big\lvert \frac{B_t}{t} \Big\rvert \le \frac{\lvert B_n \rvert + R_n}{n} \to 0 . $$
 :::
 
+::: lean prop:brown-lln
+:::
+
 ## Định lý bất biến
 
 ::: theorem thm:brown-invariance (Tính bất biến của chuyển động Brown)
@@ -47,6 +50,9 @@ Trong mỗi trường hợp, họ mới là một ảnh tuyến tính của $B$ 
 4. Với $s, t > 0$, $st \min(1/s, 1/t) = st / \max(s, t) = \min(s, t)$. Quỹ đạo liên tục với $t > 0$. Tại $0$, đặt $u = 1/t$: khi đó $X_t = B_u / u \to 0$ khi $t \to 0$, hầu chắc chắn, theo @prop:brown-lln.
 :::
 
+::: lean thm:brown-invariance
+:::
+
 Phần 2 là **phép co giãn Brown**, sự kiện đứng sau @fig:brown-scaling. Nó biến các câu hỏi về thời gian dài thành các câu hỏi trên $[0, 1]$. Chẳng hạn, đặt $M_t = \max_{s \le t} B_s$. Khi đó $M_t = \sqrt{t} \max_{s \le 1} t^{-1/2} B_{ts}$, và cực đại cuối cùng là cực đại của một chuyển động Brown trên $[0, 1]$. Vậy
 $$ \mathbb{P}(M_t \ge a) = \mathbb{P}\big(M_1 \ge a / \sqrt{t}\big) . $$ {#eq:brown-max-scaling}
 Cũng như vậy, thời điểm $\tau_a = \inf\{t : B_t = a\}$ của lần đầu tiên đến $a > 0$ có phân phối của $a^2 \tau_1$. Một mức xa gấp đôi cần thời gian lâu gấp bốn lần.
@@ -57,6 +63,9 @@ Phép nghịch đảo thời gian chuyển dáng điệu của $B$ gần $t = 0$
 
 ::: proposition prop:brown-blumenthal (Luật 0-1 Blumenthal)
 Đặt $\mathcal{F}_{0+} = \bigcap_{t > 0} \sigma(B_s : s \le t)$. Mỗi biến cố trong $\mathcal{F}_{0+}$ có xác suất $0$ hoặc $1$.
+:::
+
+::: lean prop:brown-blumenthal
 :::
 
 Ta không chứng minh điều này ở đây. Chứng minh dùng tính Markov tại thời điểm $0+$ và nằm trong P4 [@morters2010, Theorem 2.7]. Hãy so sánh nó với luật 0-1 Kolmogorov (@thm:indep-kolmogorov-01), luật nói về các biến độc lập.

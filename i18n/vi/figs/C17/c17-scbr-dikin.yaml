@@ -1,0 +1,3 @@
+# The labels of figs/C17/c17-scbr-dikin.py in Vietnamese.
+alt:
+  c17-scbr-dikin: "Một tam giác vuông được tô màu, có các đỉnh (0, 0), (4, 0) và (0, 3). Ba elip được tô nhạt nằm bên trong nó, mỗi elip có một chấm tại tâm. Elip tại tâm của tam giác là lớn nhất. Elip gần đỉnh (0, 0) thì nhỏ. Elip gần cạnh dài và trục x_1 thì dài và mảnh, nằm dọc theo các cạnh ở gần nó."

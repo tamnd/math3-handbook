@@ -1,0 +1,5 @@
+title: Path-following interior point methods
+budget: 28
+concepts: [conic-central-path, self-scaled-barrier, nesterov-todd-direction, tropical-central-path]
+figures: [c17-pfol-path, c17-pfol-tube, c17-pfol-predictor, c17-pfol-phase-one, c17-pfol-elliptope, c17-pfol-tropical]
+sources: [frisch1955, fiacco1968, karmarkar1984, nesterov1994, nesterov2018, renegar1988, gonzaga1989, goldmantucker1957, mehrotra1992, yetoddmizuno1994, nemirovskitodd2008, nesterovtodd1997, nesterovtodd1998, renegar2001, wright1997, allamigeonbenchimolgaubertjoswig2018, allamigeongaubertvandame2022, cohenleesong2021, openai2026stronglp]

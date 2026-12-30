@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-lnx-ladder.py in Vietnamese.
+alt:
+  d13-lnx-ladder: "Một thanh nằm ngang từ 0 đến 1 với một dải tô màu từ 1/3 đến 2/3. Trên thanh có năm chấm, với các nhãn q_0 = 1, q_1 = 7/10, q_2 = 2/5, q_3 = 1/10 và q_4 = 0. Các cung bên trên thanh nối mỗi chấm với chấm tiếp theo ở bên trái nó, với các độ dài bước 3/10, 3/10, 3/10 và 1/10. Chấm q_2 nằm trong dải và được vẽ có màu."

@@ -1,5 +1,5 @@
 title: Noise stability and Arrow's theorem
-budget: 34
+budget: 30
 concepts: [correlated-inputs, noise-operator, noise-stability, noise-sensitivity, condorcet-paradox, arrow-theorem-three-candidates, linear-threshold-function]
 figures: [d9-nstb-curves, d9-nstb-flip, d9-nstb-sheppard, d9-nstb-weights, d9-nstb-nae, d9-nstb-circle, d9-nstb-groups]
 sources: [odonnell2014, garbansteif2014, kalai2002, arrow1950, sheppard1899, guilbaud1952, may1952, peres2021, benjaminikalaischramm1999, jain2017, kamathkumarmanurangsi2026, mathlib2026]
