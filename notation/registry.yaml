@@ -2852,6 +2852,9 @@ symbols:
         meaning: 'f is at most g, up to constants and a linear term'
       - scope: P8/07-matrix-concentration
         meaning: 'B - A is positive semidefinite, for symmetric matrices A and B'
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the order of the states of a monotone chain; for spins, $\sigma_v \le \tau_v$ at each site $v$, as $\sigma \preceq \tau$'
+        concept: monotone-coupling
   - latex: '. \prec .'
     meaning: a is below b in a partial order and a differs from b
     concept: partial-order
@@ -2889,6 +2892,9 @@ symbols:
       - scope: F8/03-ultraproducts
         meaning: 'is infinitely near, as in x \approx y when x - y is infinitely small'
         concept: nonstandard-reals
+      - scope: A14/07-free-algebras-hsp
+        meaning: 'an identity with the two sides s and t, as s \approx t'
+        concept: identity-of-algebras
   - latex: '\aleph_0'
     meaning: aleph zero, the size of the natural numbers and of each countably infinite set
     concept: countably-infinite
@@ -3098,6 +3104,8 @@ symbols:
     concept: lower-sum
     volume: N1
     local:
+      - scope: A20/05-affine-loop-algebras
+        meaning: 'the twisted loop algebra of an automorphism'
       - scope: A14/05-ordered-groups-holder
         meaning: 'the set of the fractions m/n with e^m <= g^n, for an element g of an Archimedean ordered group, as L(g)'
       - scope: P7/02-decision-theory
@@ -4086,6 +4094,8 @@ symbols:
     concept: graph-vertex
     volume: D1
     local:
+      - scope: A20/05-affine-loop-algebras
+        meaning: 'the evaluation module at a point'
       - scope: A14/04-priestley-duality
         meaning: 'the set of the prime ideals of Z that contain an ideal I, as V(I)'
       - scope: F8/06-real-closed-fields
@@ -4307,6 +4317,8 @@ symbols:
     concept: golden-ratio
     volume: D1
     local:
+      - scope: A20/05-affine-loop-algebras
+        meaning: 'the residue cocycle of the loop algebra'
       - scope: C13/02-generating-random-variables
         meaning: 'the integral of dx/(1 + x^2) over the real line, the half turn, used outside the normal density'
       - meaning: a contrast of the group means, a combination sum c_i mu_i with sum c_i = 0
@@ -4959,6 +4971,9 @@ symbols:
         meaning: 'the largest norm of a point of a convex body K, as \rho(K)'
       - scope: D13/12-hyperplane-arrangements
         meaning: 'the rank n - \dim x of an element x of the intersection poset, as \rho(x)'
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the path metric of a graph $H$, the length of a shortest path from $x$ to $y$ in $H$, as $\rho(x, y)$'
+        concept: path-coupling
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -6323,6 +6338,9 @@ symbols:
         concept: tutte-polynomial
       - scope: A18/04-goldie-theorem
         meaning: 'the torsion submodule of a module M over a semiprime left Goldie ring, the elements killed by a regular element, as T(M)'
+      - scope: A14/07-free-algebras-hsp
+        meaning: 'the term algebra over a set X of variables, as T(X)'
+        concept: term-algebra
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -6531,6 +6549,9 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the zeta polynomial: the number of multichains $x_1 \le \dots \le x_{m-1}$ in $P$'
         concept: zeta-polynomial
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the partition function of the hardcore model, the sum of $\lambda^{\lvert J \rvert}$ over the independent sets $J$, as $Z(\lambda)$'
+        concept: hardcore-model
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -7104,6 +7125,9 @@ symbols:
         meaning: Ackermann's function in the form A_0(j) = j + 1, A_k(j) = A_{k-1} applied j + 1 times to j
       - scope: F5/03-primitive-recursion
         meaning: the row n -> A(m, n) of the Ackermann-Péter function, as A_m(n)
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the set of the colours that no neighbour of $v$ has in the colouring $x$, as $A_v(x)$'
+        concept: glauber-dynamics
   # D3 Graph Theory, Chapter 1
   - latex: "\\kappa'(.)"
     meaning: the edge connectivity of a graph G, the least number of edges whose removal disconnects G
@@ -7273,6 +7297,10 @@ symbols:
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
     volume: D2
+    local:
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the least state of a monotone chain; $\hat{1}$ is the greatest state'
+        concept: monotone-coupling
   # D2 Combinatorics, Chapter 10
   - latex: '\operatorname{fix}(.)'
     meaning: the number of points of a finite set that a permutation or a group element g fixes, as fix(g)
@@ -7759,6 +7787,10 @@ symbols:
     meaning: the formula on the right is derivable by natural deduction from the set on the left
     concept: derivable-formula
     volume: F2
+    local:
+      - scope: A14/07-free-algebras-hsp
+        meaning: 'the identity on the right is derivable from the set Sigma on the left by the five rules'
+        concept: birkhoff-completeness-theorem
   - latex: '\vdash .'
     meaning: the formula is derivable by natural deduction with no open assumptions
     concept: derivable-formula
@@ -8854,6 +8886,8 @@ symbols:
     concept: lebesgue-constant
     volume: C1
     local:
+      - scope: A20/05-affine-loop-algebras
+        meaning: 'the fundamental weights of an affine algebra'
       - scope: C17/10-hyperbolic-polynomials
         meaning: 'the hyperbolicity cone of p in the direction e, as \Lambda_+(p, e), and its interior \Lambda_{++}(p, e)'
       - scope: T5/10-positive-characteristic
@@ -12204,6 +12238,8 @@ symbols:
     concept: halting-set
     volume: F5
     local:
+      - scope: A20/05-affine-loop-algebras
+        meaning: 'the central element of the extension of the loop algebra'
       - scope: G14/07-riemann-roch-surfaces
         meaning: 'a canonical divisor of a surface X, a divisor with \mathcal{O}_X(K) \cong \omega_X'
       - scope: G14/06-riemann-roch-curves
@@ -15551,6 +15587,8 @@ symbols:
     concept: aperiodic-chain
     volume: P4
     local:
+      - scope: A20/05-affine-loop-algebras
+        meaning: 'the degree derivation of the loop algebra'
       - scope: C8/04-small-oscillations
         meaning: the amplitude of the motion of a pivot
       - scope: D5/12-expander-codes
@@ -19227,6 +19265,9 @@ symbols:
         meaning: 'the state of the Morris counter after $n$ items'
       - scope: G25/01-projective-plane-axioms
         meaning: stage n of the free completion of a partial plane X
+      - scope: A14/07-free-algebras-hsp
+        meaning: 'the set of the variables x_1, ..., x_n'
+        concept: term-algebra
   - latex: '\mathfrak{S}'
     meaning: 'the Siegel set of SL(n, R)'
     concept: siegel-set
@@ -23782,6 +23823,10 @@ symbols:
     meaning: 'the inverse-variance weighted mean of dates t_1, ..., t_k, the sum of w_i t_i divided by W'
     concept: inverse-variance-weighted-mean
     volume: F12
+    local:
+      - scope: A14/07-free-algebras-hsp
+        meaning: 'the class of a term t in the free algebra F_{\mathcal{K}}(X) of a class'
+        concept: relatively-free-algebra
   # F10 Topos Theory, Chapter 3
   - latex: '\operatorname{Match}(., .)'
     meaning: 'the set of the matching families for a presheaf P on a sieve S, as \operatorname{Match}(S, P)'
@@ -24170,6 +24215,55 @@ symbols:
   - latex: '\mathbb{Z}(p^{\infty})'
     meaning: 'the group of the complex roots of unity of order a power of p'
     concept: subdirectly-irreducible-algebra
+    volume: A14
+  # A14 Lattices and Universal Algebra, Chapter 7
+  - latex: '\mathsf{H}(.)'
+    meaning: 'the class of the homomorphic images of members of a class K, as \mathsf{H}(\mathcal{K})'
+    concept: variety-of-algebras
+    volume: A14
+  - latex: '\mathsf{S}(.)'
+    meaning: 'the class of the algebras isomorphic to subalgebras of members of a class K, as \mathsf{S}(\mathcal{K})'
+    concept: variety-of-algebras
+    volume: A14
+  - latex: '\mathsf{P}(.)'
+    meaning: 'the class of the algebras isomorphic to products of members of a class K, as \mathsf{P}(\mathcal{K})'
+    concept: variety-of-algebras
+    volume: A14
+  - latex: '\mathsf{I}(.)'
+    meaning: 'the class of the algebras isomorphic to members of a class K, as \mathsf{I}(\mathcal{K})'
+    concept: variety-of-algebras
+    volume: A14
+  - latex: '\mathsf{V}(.)'
+    meaning: 'the variety generated by a class K, the class \mathsf{HSP}(\mathcal{K})'
+    concept: variety-of-algebras
+    volume: A14
+  - latex: 'X_{\omega}'
+    meaning: 'the set of the variables x_1, x_2, x_3, ... of the term algebra'
+    concept: term-algebra
+    volume: A14
+  - latex: 't^{A}'
+    meaning: 'the term operation of a term t on an algebra A'
+    concept: term-operation
+    volume: A14
+  - latex: '\operatorname{Id} .'
+    meaning: 'the identities in X_\omega that hold in each member of a class K, as \operatorname{Id} \mathcal{K}'
+    concept: equational-theory
+    volume: A14
+  - latex: '\operatorname{Mod} .'
+    meaning: 'the class of the algebras that satisfy each identity of a set Sigma, as \operatorname{Mod} \Sigma'
+    concept: equational-theory
+    volume: A14
+  - latex: '\theta_{\mathcal{K}}(.)'
+    meaning: 'the congruence of T(X) of the identities of a class K, as \theta_{\mathcal{K}}(X)'
+    concept: relatively-free-algebra
+    volume: A14
+  - latex: 'F_{\mathcal{K}}(.)'
+    meaning: 'the free algebra of the class K over a set X, as F_{\mathcal{K}}(X)'
+    concept: relatively-free-algebra
+    volume: A14
+  - latex: '\theta^{\vdash}_\Sigma(.)'
+    meaning: 'the set of the identities over X derivable from a set Sigma of identities, as \theta^{\vdash}_\Sigma(X)'
+    concept: fully-invariant-congruence
     volume: A14
   # D15 Randomized Algorithms, Chapter 2
   - latex: 'X_j'
@@ -25027,6 +25121,31 @@ symbols:
     meaning: 'the fundamental alcove, (x | alpha_i) > 0 for i >= 1 and (x | theta) < 1'
     concept: affine-weyl-alcove
     volume: A20
+  # A20 Kac-Moody Algebras, Chapter 5
+  - latex: '\dot{\mathfrak{g}}'
+    meaning: 'the simple Lie algebra of finite dimension whose loops are taken'
+    concept: loop-algebra
+    volume: A20
+  - latex: 'L\dot{\mathfrak{g}}'
+    meaning: 'the loop algebra of the simple algebra'
+    concept: loop-algebra
+    volume: A20
+  - latex: 'H^2(.)'
+    meaning: 'the 2-cocycles modulo the coboundaries'
+    concept: lie-algebra-two-cocycle
+    volume: A20
+  - latex: '\hat L'
+    meaning: 'the central extension of the loop algebra by the residue cocycle'
+    concept: central-extension-of-lie-algebra
+    volume: A20
+  - latex: '\hat{\mathfrak{g}}'
+    meaning: 'the affine Lie algebra, with the derivation added'
+    concept: affine-lie-algebra
+    volume: A20
+  - latex: '\mathfrak{s}'
+    meaning: 'the homogeneous Heisenberg subalgebra'
+    concept: homogeneous-heisenberg-subalgebra
+    volume: A20
   # C23 Mathematical Biology, Chapter 1
   - latex: 'x'
     meaning: 'the size of a population at time t, a real number'
@@ -25149,4 +25268,13 @@ symbols:
   - latex: '\operatorname{occ}(.)'
     meaning: 'the set of the events that occur at an assignment $\sigma$, as $\operatorname{occ}(\sigma)$'
     concept: partial-rejection-sampling
+    volume: D15
+  # D15 Randomized Algorithms, Chapter 9
+  - latex: '\lambda_c(.)'
+    meaning: 'the uniqueness threshold $(\Delta - 1)^{\Delta - 1}/(\Delta - 2)^{\Delta}$ of the hardcore model for the largest degree $\Delta$, as $\lambda_c(\Delta)$'
+    concept: uniqueness-threshold
+    volume: D15
+  - latex: 'F^{0}_{-T}'
+    meaning: 'the composition $f_{-1} \circ f_{-2} \circ \cdots \circ f_{-T}$ of the random maps of the times $-1, \dots, -T$'
+    concept: coupling-from-the-past
     volume: D15
