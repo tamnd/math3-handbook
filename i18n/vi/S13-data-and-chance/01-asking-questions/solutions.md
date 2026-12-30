@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S13-data-and-chance/01-asking-questions/solutions.md
-source_hash: "d00ce4da"
+source_hash: "07e0232c"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 
 ::: answer chk:ask-plan
 1. Đặt một câu hỏi thống kê, thu thập dữ liệu, biểu diễn dữ liệu, và trả lời câu hỏi.
-2. Một người nuôi 2 con vật hợp với hai phương án, và một người nuôi 0 hoặc 3 con vật không hợp với phương án nào. Các phương án tốt hơn: “0”, “1”, “2”, “3” và “4 trở lên”.
+2. Một người nuôi 2 con vật hợp với hai phương án, và một người nuôi 0 con vật không hợp với phương án nào. Các phương án tốt hơn: “0”, “1”, “2”, “3” và “4 trở lên”.
 3. Ví dụ: “Bạn thấy đồ ăn ở căng tin thế nào: ngon, tạm được hay dở?”
 4. Ở đây $7 \times 30 = 210$ và $8 \times 25 = 200$. Vì $210 > 200$, lớp C có phần học sinh đeo kính lớn hơn: 28% so với khoảng 26.7%.
 :::

@@ -10240,6 +10240,69 @@
     vi: [các toán tử Casimir của đại số Kac-Moody]
   home: A20/03-kac-moody-invariant-form/06-ivbf-casimir
   prerequisites: [standard-invariant-form, kac-moody-weyl-vector, restricted-module-kac-moody, casimir-element, universal-enveloping-algebra, dual-basis]
+- id: kac-moody-weyl-group
+  term:
+    en: Weyl group of the Kac-Moody algebra
+    vi: nhóm Weyl của đại số Kac-Moody
+  forms:
+    en: [Weyl group of the Kac-Moody algebra, Weyl groups of Kac-Moody algebras]
+    vi: [nhóm Weyl của đại số Kac-Moody, các nhóm Weyl của đại số Kac-Moody]
+  home: A20/04-real-imaginary-roots/02-rirt-weyl
+  prerequisites: [weyl-group, kac-moody-algebra, simple-reflection]
+- id: real-root
+  term:
+    en: real root
+    vi: nghiệm thực
+  forms:
+    en: [real roots]
+    vi: [các nghiệm thực]
+  home: A20/04-real-imaginary-roots/02-rirt-weyl
+  prerequisites: [kac-moody-weyl-group, simple-root]
+- id: imaginary-root
+  term:
+    en: imaginary root
+    vi: nghiệm ảo
+  forms:
+    en: [imaginary roots]
+    vi: [các nghiệm ảo]
+  home: A20/04-real-imaginary-roots/02-rirt-weyl
+  prerequisites: [real-root]
+- id: tits-cone
+  term:
+    en: Tits cone
+    vi: nón Tits
+  forms:
+    en: [Tits cones]
+    vi: [các nón Tits]
+  home: A20/04-real-imaginary-roots/04-rirt-tits
+  prerequisites: [kac-moody-weyl-group, weyl-chamber]
+- id: affine-root-system
+  term:
+    en: affine root system
+    vi: hệ nghiệm afin
+  forms:
+    en: [affine root systems]
+    vi: [các hệ nghiệm afin]
+  home: A20/04-real-imaginary-roots/07-rirt-affine-real
+  prerequisites: [real-root, affine-cartan-matrix]
+- id: affine-weyl-group
+  term:
+    en: affine Weyl group
+    vi: nhóm Weyl afin
+  forms:
+    en: [affine Weyl groups]
+    vi: [các nhóm Weyl afin]
+  home: A20/04-real-imaginary-roots/08-rirt-affine-weyl
+  prerequisites: [kac-moody-weyl-group, affine-cartan-matrix]
+- id: affine-weyl-alcove
+  term:
+    en: alcove
+    vi: hốc
+  forms:
+    en: [alcoves]
+    vi: [các hốc]
+  home: A20/04-real-imaginary-roots/08-rirt-affine-weyl
+  prerequisites: [affine-weyl-group]
 - id: essential-submodule
   term:
     en: essential submodule

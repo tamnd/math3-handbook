@@ -2,7 +2,7 @@
 title: Base and height
 ---
 
-A rectangle has a length and a width, and they meet at a right angle. A parallelogram or a triangle leans, so its sides do not meet at right angles. To find its area, we need two new words: the base and the height.
+A rectangle has a length and a width, and they meet at a right angle. In most parallelograms and triangles, no two sides meet at a right angle. To find the area of such a shape, we need two new words: the base and the height.
 
 ## Choose a base
 

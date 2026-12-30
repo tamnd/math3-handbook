@@ -1,0 +1,12 @@
+key: kanade2022
+type: article
+authors: [Shashank Kanade]
+title: "A_2l^(2) at level -l-1/2"
+journal: Journal of Algebra
+volume: 608
+year: 2022
+pages: 617-644
+doi: 10.1016/j.jalgebra.2022.06.020
+arxiv: "2008.00108"
+open: true
+note: Section 2.1 lists the real roots of A_2l^(2) for l > 1, in a numbering with the horizontal subalgebra of type B_l, as three Weyl-invariant sets of squared lengths 4, 2 and 1.
