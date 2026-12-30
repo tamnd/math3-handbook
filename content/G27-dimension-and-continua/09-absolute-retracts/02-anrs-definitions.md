@@ -9,7 +9,7 @@ In this chapter all spaces are metrizable. A space $Y$ is an **absolute retract*
 :::
 
 ::: definition def:anrs-anr (Absolute neighbourhood retract) {lean="none: Mathlib has no absolute neighbourhood retracts; the tie waits for Math3/G27/Ch09Retracts.lean"}
-A metrizable space $Y$ is an **absolute neighbourhood retract**, or ANR, when for each metrizable space $X$ and each closed set $Y' \subseteq X$ that is homeomorphic to $Y$, there is an open set $U$ of $X$ with $Y' \subseteq U$ such that $Y'$ is a retract of $U$.
+A metrizable space $Y$ is an **absolute neighbourhood retract**, or ANR, when the following holds. For each metrizable space $X$ and each closed set $Y' \subseteq X$ homeomorphic to $Y$, some open set $U \supseteq Y'$ of $X$ retracts onto $Y'$.
 :::
 
 The word "absolute" says that the condition holds for all metrizable spaces $X$. A space homeomorphic to an AR is an AR, and the same holds for ANRs. Each AR is an ANR, with $U = X$. Other books use other classes of spaces $X$: Borsuk took compact metric spaces [@borsuk1932], and Hanner took separable metric spaces [@hanner1951]. The class changes the theory, so we state it once here, and we use it in the whole chapter.

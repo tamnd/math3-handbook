@@ -14,12 +14,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| AR, ANR | absolute retract, absolute neighbourhood retract | @sec:anrs-definitions |
-| AE, ANE | absolute extensor, absolute neighbourhood extensor | @sec:anrs-definitions |
 | $\operatorname{conv} S$ | the convex hull of a set $S$ | @sec:anrs-dugundji |
 | $\ell^\infty(T)$ | the bounded functions on $T$ with the sup norm | @sec:anrs-ar-ae |
 | $j$ | the Kuratowski-Wojdysławski embedding | @sec:anrs-ar-ae |
 | $Q$ | the Hilbert cube $[0, 1]^{\mathbb{N}}$ | @sec:anrs-examples |
-| $CZ$ | the cone over $Z$ | @sec:anrs-examples |
+| $C X$ | the cone on a space $X$ | @sec:anrs-examples |
 | $W$, $C_n$ | the Hawaiian earring and its circles | @sec:anrs-earring |
 | $F_n$ | the free group on $a_1, \dots, a_n$ | @sec:anrs-earring |
