@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:ptab-hillman-grassl
 1. Cột đầu tiên không phải toàn số 0 là $s = 1$. Đường đi bắt đầu tại $(2, 1)$, đi sang phải đến $(2, 2)$ và đi lên đến $(1, 2)$. Ta ghi lại $(1, 1)$, với độ dài móc 3. Bây giờ cách điền là 0, nên $m(1, 1) = 1$ và mọi số khác là 0.
 2. Các hàng là $0\,0\,2$ và $0\,0$; $0\,0\,1$ và $0\,1$; $0\,0\,0$ và $1\,1$; $0\,0\,0$ và $0\,2$.
-3. Trong đoạn cuối, nếu $(t, j)$ là điểm đầu của đường đi. Ở đó cột bên trái phải là 0.
+3. Trong đoạn văn cuối, nếu $(t, j)$ là điểm đầu của đường đi. Ở đó cột bên trái phải là 0.
 :::
 
 ::: answer chk:ptab-hook-formula
@@ -119,7 +119,7 @@ Theo thứ tự của chứng minh, các ô được ghi là $(1, 1)$, $(2, 2)$,
 
 1. Với $(1, 3)$, đường đi ngược là ô $(1, 3)$. Sau hai bước như vậy, các hàng là $0\,0\,2$ và $0\,0$.
 2. Với $(2, 2)$, đường đi ngược là ô $(2, 2)$. Các hàng là $0\,0\,2$ và $0\,1$.
-3. Với $(1, 1)$, đường đi ngược bắt đầu tại $(1, 3)$ và đi sang trái đến $(1, 2)$. Số 1 bên dưới khác 0, nên nó đi sang trái đến $(1, 1)$. Số 0 bên dưới bằng nhau, nên nó đi xuống $(2, 1)$ và dừng. Các hàng là $1\,1\,3$ và $1\,1$.
+3. Với $(1, 1)$, đường đi ngược bắt đầu tại $(1, 3)$ và đi sang trái đến $(1, 2)$. Số 1 bên dưới khác 0, nên nó đi sang trái đến $(1, 1)$. Số 0 bên dưới bằng số trong ô $(1, 1)$, nên nó đi xuống $(2, 1)$ và dừng. Các hàng là $1\,1\,3$ và $1\,1$.
 
 Cỡ là $7 = 4 + 1 + 1 + 1$. Để kiểm tra: đường đi trong cách điền cuối cùng bắt đầu tại $(2, 1)$ và đi lên đến số bằng nó ở $(1, 1)$. Sau đó nó đi sang phải đến $(1, 2)$ và đến $(1, 3)$. Đường đi có 4 ô và ghi lại $(1, 1)$. Tiếp theo $(2, 2)$ được ghi, và $(1, 3)$ được ghi hai lần.
 :::

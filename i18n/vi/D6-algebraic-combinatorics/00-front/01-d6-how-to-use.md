@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D6-algebraic-combinatorics/00-front/01-d6-how-to-use.md
-source_hash: "e2ea4941"
+source_hash: "108805a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mười hai chương của cuốn sách này, với tên rút gọn. Màu của 
 
 ## Vì sao nên đọc
 
-Một đặc trưng của nhóm đối xứng, một đa thức đối xứng và một bảng số trong các ô trông như ba chủ đề. Kết quả của chủ đề này thường có chứng minh ngắn nhất trong một chủ đề khác. Số bảng Young chuẩn của một hình dạng là bậc của một đặc trưng. Bảng mọi đặc trưng của $S_n$ là ma trận viết các tổng lũy thừa theo các hàm Schur. Đoạn tăng dài nhất của một hoán vị là hàng thứ nhất của một bảng Young. Số nhóm con của một nhóm abel hữu hạn là giá trị của một đa thức tại một số nguyên tố, và đa thức ấy đến từ cùng một phép tính.
+Một đặc trưng của nhóm đối xứng, một đa thức đối xứng và một bảng số trong các ô trông như ba chủ đề. Kết quả của chủ đề này thường có chứng minh ngắn nhất trong một chủ đề khác. Số bảng Young chuẩn của một hình dạng là bậc của một đặc trưng. Bảng mọi đặc trưng của $S_n$ là ma trận viết các tổng lũy thừa theo các hàm Schur. Độ dài của dãy con tăng dài nhất của một hoán vị là độ dài hàng thứ nhất của một bảng Young. Số nhóm con của một nhóm abel hữu hạn là giá trị của một đa thức tại một số nguyên tố, và đa thức ấy đến từ cùng một phép tính.
 
 Các đối tượng là hữu hạn, và bạn có thể tính với chúng bằng tay. Phần lớn quy tắc của cuốn sách là những trò chơi với các ô: bỏ đi một dải dọc theo biên, chèn một số vào một hàng, trượt một ô vào một lỗ trống. Phần việc còn lại là chứng minh rằng trò chơi tính đúng điều chúng ta khẳng định. Cuốn sách trình bày đầy đủ các chứng minh này.
 
@@ -61,7 +61,7 @@ Mỗi chương có một bài tập bằng Lean, một chương trình máy tín
 
 ## Các quy ước đúng trong cả cuốn sách
 
-- Các biểu đồ được vẽ theo ký hiệu Anh. Các hàng đi xuống theo trang, và hàng thứ nhất ở trên cùng. Ô $(i, j)$ nằm ở hàng $i$ và cột $j$.
+- Các biểu đồ được vẽ theo ký hiệu Anh. Các hàng xếp từ trên xuống dưới trang, và hàng thứ nhất ở trên cùng. Ô $(i, j)$ nằm ở hàng $i$ và cột $j$.
 - Các số trong một bảng Young nửa chuẩn không giảm theo hàng và tăng ngặt theo cột từ trên xuống.
 - Một bảng Young được đọc thành một từ theo một trong hai cách. Từ theo hàng đọc các hàng từ dưới lên trên, mỗi hàng từ trái sang phải. Từ đọc ngược là từ theo hàng viết ngược lại.
 - Một định lý về hàm đối xứng nói rõ nó đúng trên $\mathbb{Z}$ hay trên $\mathbb{Q}$, và số biến có quan trọng hay không.

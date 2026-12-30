@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các bảng Young chuẩn khó dựng: đổi một số trong một ô buộc ta phải đổi các số ở chỗ khác. Bây giờ ta nới lỏng các quy tắc. Các số có thể là số nguyên $\geq 0$ bất kỳ, và các số bằng nhau có thể đứng cạnh nhau và đứng trên dưới nhau. Với các cách điền này có một công thức tích, với một chứng minh cho thấy các thừa số của nó.
+Các bảng Young chuẩn khó dựng: đổi một số trong một ô buộc ta phải đổi các số ở chỗ khác. Bây giờ ta nới lỏng các quy tắc. Các số có thể là số nguyên $\geq 0$ bất kỳ, và các số bằng nhau có thể đứng cạnh nhau và đứng trên dưới nhau. Với các cách điền này có một công thức dạng tích, và một chứng minh cho thấy các thừa số của công thức đó.
 
 ## Hàm sinh
 
@@ -26,7 +26,7 @@ $$ {#eq:ptab-hillman-grassl}
 trong đó tổng chạy trên mọi phân hoạch phẳng ngược $\pi$ có hình dạng $\lambda$, và $h(c)$ là độ dài móc của ô $c$.
 :::
 
-Vế phải là một tích các cấp số nhân. Hệ số của $q^m$ trong vế phải là số cách chọn một số nguyên $m(c) \geq 0$ cho mỗi ô $c$ sao cho $\sum_c h(c)\, m(c) = m$. Vậy ta cần một song ánh từ các phân hoạch phẳng ngược đến các bảng gồm các số $m(c)$ tự do, với $\lvert \pi \rvert = \sum_c h(c)\, m(c)$. Kế hoạch có bốn bước:
+Vế phải là một tích các chuỗi hình học. Hệ số của $q^m$ trong vế phải là số cách chọn một số nguyên $m(c) \geq 0$ cho mỗi ô $c$ sao cho $\sum_c h(c)\, m(c) = m$. Vậy ta cần một song ánh từ các phân hoạch phẳng ngược đến các bảng gồm các số $m(c)$ tự do, với $\lvert \pi \rvert = \sum_c h(c)\, m(c)$. Kế hoạch có bốn bước:
 
 1. Tìm trong $\pi$ một đường đi có số ô bằng số ô của một móc nào đó của $\lambda$, và trừ 1 ở mỗi số trên đường đi đó.
 2. Lặp lại việc này cho đến khi mọi số đều là 0, và ghi lại các móc xuất hiện.

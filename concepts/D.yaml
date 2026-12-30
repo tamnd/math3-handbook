@@ -8839,7 +8839,7 @@
     vi: biểu đồ lệch
   forms:
     en: [skew diagrams, skew shape, skew shapes]
-    vi: [các biểu đồ lệch, hình lệch, các hình lệch]
+    vi: [các biểu đồ lệch, hình dạng lệch, các hình dạng lệch]
   home: D6/01-partitions-tableaux/03-ptab-skew
   prerequisites: [young-diagram, young-lattice]
 - id: horizontal-strip

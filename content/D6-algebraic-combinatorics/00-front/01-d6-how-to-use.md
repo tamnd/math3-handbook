@@ -10,7 +10,7 @@ The twelve chapters of this book, with short titles. The color of a box gives it
 
 ## Why read it
 
-A character of a symmetric group, a symmetric polynomial and a table of numbers in cells look like three subjects. Results of one of them often have their shortest proof in another. The number of standard tableaux of a shape is the degree of a character. The table of all characters of $S_n$ is the matrix that writes power sums in Schur functions. The longest increasing part of a permutation is the first row of a tableau. The number of subgroups of a finite abelian group is the value of a polynomial at a prime, and that polynomial comes from the same calculus.
+A character of a symmetric group, a symmetric polynomial and a table of numbers in cells look like three subjects. Results of one of them often have their shortest proof in another. The number of standard tableaux of a shape is the degree of a character. The table of all characters of $S_n$ is the matrix that writes power sums in Schur functions. The length of the longest increasing subsequence of a permutation is the length of the first row of a tableau. The number of subgroups of a finite abelian group is the value of a polynomial at a prime, and that polynomial comes from the same calculus.
 
 The objects are finite, and you can compute with them by hand. Most rules of the book are games with cells: remove a strip along the border, insert a number in a row, slide a cell into a hole. The work is to prove that a game computes what we claim. The book gives these proofs in full.
 

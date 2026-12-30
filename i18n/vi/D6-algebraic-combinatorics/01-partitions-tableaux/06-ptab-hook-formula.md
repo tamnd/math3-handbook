@@ -33,7 +33,7 @@ $$
 \prod_{c \in \lambda} \frac{1}{1 - q^{h(c)}} = \sum_\pi q^{\lvert \pi \rvert} = S(q) + R(q) ,
 $$ {#eq:ptab-split}
 
-trong đó $S(q)$ là tổng theo các $\pi$ có $n$ số khác nhau, còn $R(q)$ là tổng theo các $\pi$ còn lại. Mọi hệ số đều $\geq 0$. Với một số thực $q$ thỏa mãn $0 < q < 1$, tích ở vế trái là một tích các cấp số nhân hội tụ. Vậy cả ba chuỗi đều hội tụ với các $q$ như vậy, và ta có thể xem chúng như các hàm số.
+trong đó $S(q)$ là tổng theo các $\pi$ có $n$ số khác nhau, còn $R(q)$ là tổng theo các $\pi$ còn lại. Mọi hệ số đều $\geq 0$. Với một số thực $q$ thỏa mãn $0 < q < 1$, tích ở vế trái là một tích các chuỗi hình học hội tụ. Vậy cả ba chuỗi đều hội tụ với các $q$ như vậy, và ta có thể xem chúng như các hàm số.
 
 *Phần ngặt.* Giả sử $\pi$ có các số khác nhau $a_1 < a_2 < \cdots < a_n$. Viết $k$ vào ô chứa số $a_k$. Ta được một bảng Young chuẩn, vì các số của $\pi$ tăng ngặt dọc theo các hàng và các cột. Ngược lại, một bảng Young chuẩn và các số $0 \leq a_1 < \cdots < a_n$ cho một $\pi$ như vậy. Các số $b_k = a_k - (k - 1)$ thỏa mãn $0 \leq b_1 \leq \cdots \leq b_n$, và mọi dãy như vậy đều xuất hiện. Tổng các $a_k$ bằng tổng các $b_k$ cộng với $0 + 1 + \cdots + (n - 1)$. Các dãy $b$ là các phân hoạch phẳng ngược có hình dạng $(n)$, với hàm sinh $\prod_{i=1}^n \frac{1}{1 - q^i}$. Vậy
 
@@ -41,7 +41,7 @@ $$
 S(q) = f^\lambda \, q^{n(n-1)/2} \prod_{i=1}^n \frac{1}{1 - q^i} .
 $$ {#eq:ptab-strict}
 
-*Phần còn lại.* Một cách điền $\pi$ trong $R(q)$ có hai số bằng nhau ở hai ô khác nhau. Cố định hai ô, và đếm mọi cách điền $\lambda$ bằng các số nguyên $\geq 0$, không theo thứ tự nào, có hai số bằng nhau ở hai ô này. Hàm sinh của chúng là $\frac{1}{(1 - q)^{n-2}(1 - q^2)}$, vì giá trị chung được tính hai lần. Có $\binom{n}{2}$ cặp ô. Vậy với $0 < q < 1$
+*Phần còn lại.* Một cách điền $\pi$ trong $R(q)$ có hai số bằng nhau ở hai ô khác nhau. Cố định hai ô, và đếm mọi cách điền các ô của $\lambda$ bằng các số nguyên $\geq 0$, không đòi hỏi điều kiện thứ tự nào, có hai số bằng nhau ở hai ô này. Hàm sinh của chúng là $\frac{1}{(1 - q)^{n-2}(1 - q^2)}$, vì giá trị chung được tính hai lần. Có $\binom{n}{2}$ cặp ô. Vậy với $0 < q < 1$
 
 $$
 0 \leq R(q) \leq \binom{n}{2} \frac{1}{(1 - q)^{n-2} (1 - q^2)} .

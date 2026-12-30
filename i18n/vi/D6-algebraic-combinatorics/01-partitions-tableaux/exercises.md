@@ -73,7 +73,7 @@ Gợi ý: viết các số dưới dạng $x$, $x + u$, $x + v$ và $x + \max(u,
 :::
 
 ::: exercise exr:ptab-lean-conjugate {level=2}
-Trong Mathlib, một biểu đồ Young là một hạng của kiểu `YoungDiagram`, một tập hữu hạn các cặp số tự nhiên với một quy tắc đóng. Phân hoạch liên hợp của `μ` là `μ.transpose`. Chứng minh trong Lean rằng biểu đồ liên hợp có cùng số ô, và liên hợp của liên hợp là chính biểu đồ đó. Sau đó chứng minh rằng phép lấy liên hợp giữ nguyên thứ tự: `μ.transpose ≤ ν.transpose` khi và chỉ khi `μ ≤ ν`. Vậy phép lấy liên hợp là một phép đối xứng của dàn Young.
+Trong Mathlib, một biểu đồ Young là một hạng của kiểu `YoungDiagram`, một tập hữu hạn các cặp số tự nhiên với một quy tắc đóng. Biểu đồ liên hợp của `μ` là `μ.transpose`. Chứng minh trong Lean rằng biểu đồ liên hợp có cùng số ô, và liên hợp của liên hợp là chính biểu đồ đó. Sau đó chứng minh rằng phép lấy liên hợp giữ nguyên thứ tự: `μ.transpose ≤ ν.transpose` khi và chỉ khi `μ ≤ ν`. Vậy phép lấy liên hợp là một phép đối xứng của dàn Young.
 :::
 
 ::: exercise exr:ptab-walks-any-end {level=3}
@@ -92,7 +92,7 @@ Chỉ ra rằng số các bảng Young chuẩn có $n$ ô và nhiều nhất hai
 Cho $\lambda$ là một phân hoạch có $\ell \geq 1$ hàng, và đặt $\mu = (\lambda_2 - 1, \dots, \lambda_\ell - 1)$. Khi đó $\lambda/\mu$ gồm các ô $(i, j)$ của $\lambda$ với $(i + 1, j + 1) \notin \lambda$. Ta gọi nó là viền của $\lambda$. Chứng minh công thức Naruse cho $\lambda/\mu$ theo các bước sau. Một đường đi là một dãy các ô của $\lambda$ từ $(\ell, 1)$ đến $(1, \lambda_1)$, trong đó mỗi bước đi lên 1 hoặc sang phải 1.
 
 1. Chỉ ra rằng các tập $\lambda \setminus D$, với $D$ chạy trên các biểu đồ kích thích của $\mu$, đúng là các tập ô của các đường đi. Nói riêng, mỗi đường đi có $N = \lambda_1 + \ell - 1$ ô.
-2. Gọi một ô $p$ của một đường đi là một đáy nếu nó thỏa mãn hai điều kiện. Nó là ô đầu tiên, hoặc đường đi đến nó từ bên dưới. Nó cũng là ô cuối cùng, hoặc đường đi rời nó sang bên phải. Một ô là một đỉnh nếu đường đi đến nó từ bên trái và rời nó đi lên. Chỉ ra rằng với mỗi đường đi, tổng các $h(p)$ theo các đáy trừ đi tổng các $h(p)$ theo các đỉnh bằng $h(1, 1) = N$.
+2. Gọi một ô $p$ của một đường đi là một đáy nếu nó thỏa mãn hai điều kiện. Thứ nhất, nó là ô đầu tiên, hoặc đường đi đến nó từ bên dưới. Thứ hai, nó là ô cuối cùng, hoặc đường đi rời nó sang bên phải. Một ô là một đỉnh nếu đường đi đến nó từ bên trái và rời nó đi lên. Chỉ ra rằng với mỗi đường đi, tổng các $h(p)$ theo các đáy trừ đi tổng các $h(p)$ theo các đỉnh bằng $h(1, 1) = N$.
 3. Với một đường đi $A$, đặt $F(A) = \prod_{c \in A} \frac{1}{h(c)}$, và đặt $G(\lambda) = \sum_A F(A)$, với $G(\emptyset) = 1$. Dùng phần 2 để biểu diễn $N\, G(\lambda)$ qua các số $G$ của các phân hoạch nhỏ hơn.
 4. Chỉ ra rằng $\frac{1}{N!} f^{\lambda/\mu}$ thỏa mãn cùng hệ thức truy hồi, bằng cách xét ô chứa số 1.
 :::

@@ -77,7 +77,7 @@ Số $w_m$ các hành trình độ dài $m$ là hệ số của $\emptyset$ tron
 
 $$ D(U + D)^m = (U + D)^m D + m (U + D)^{m-1} \qquad (m \geq 1) . $$
 
-Một phân hoạch $\nu$ không đóng góp gì vào hệ số của $\emptyset$ trong $U\nu$. Vậy hệ số của $\emptyset$ trong $(U + D)^{m+1}\emptyset$ bằng hệ số của $\emptyset$ trong $D(U + D)^m \emptyset$. Theo công thức trên và $D\emptyset = 0$, hệ số này là $m\, w_{m-1}$. Do đó $w_{m+1} = m\, w_{m-1}$ với $m \geq 1$, với $w_0 = 1$ và $w_1 = 0$. Điều này cho $w_{2n} = (2n - 1)(2n - 3) \cdots 3 \cdot 1$ và $w_{2n+1} = 0$.
+Một phân hoạch $\nu$ không đóng góp gì vào hệ số của $\emptyset$ trong $U\nu$. Vậy hệ số của $\emptyset$ trong $(U + D)^{m+1}\emptyset$ bằng hệ số của $\emptyset$ trong $D(U + D)^m \emptyset$. Theo công thức trên và $D\emptyset = 0$, hệ số này là $m\, w_{m-1}$. Do đó $w_{m+1} = m\, w_{m-1}$ với $m \geq 1$, và $w_0 = 1$, $w_1 = 0$. Điều này cho $w_{2n} = (2n - 1)(2n - 3) \cdots 3 \cdot 1$ và $w_{2n+1} = 0$.
 :::
 
 Với $n = 2$, ba hành trình độ dài 4 là: đi lên $(1)$ và quay về hai lần, hoặc đi qua $(2)$, hoặc đi qua $(1^2)$. Số $1 \cdot 3 \cdots (2n - 1)$ cũng đếm số cách chia $2n$ người thành $n$ cặp.
@@ -91,7 +91,7 @@ Với $n \geq 0$, gọi $t_n$ là số các $w \in S_n$ với $w^2 = 1$. Khi đ�
 
 $$ \sum_{\lambda \vdash n} f^\lambda = t_n . $$
 
-Cả hai vế đều thỏa mãn $t_{n+1} = t_n + n\, t_{n-1}$ với $n \geq 1$, với $t_0 = t_1 = 1$.
+Cả hai vế đều thỏa mãn $t_{n+1} = t_n + n\, t_{n-1}$ với $n \geq 1$, và $t_0 = t_1 = 1$.
 :::
 
 ::: proof
