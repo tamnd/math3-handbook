@@ -1,0 +1,5 @@
+title: Absolute retracts and absolute neighbourhood retracts
+budget: 24
+concepts: [absolute-retract, absolute-neighborhood-retract, absolute-extensor, dugundji-extension-theorem, kuratowski-wojdyslawski-embedding, locally-contractible, borsuk-homotopy-extension, hawaiian-earring]
+figures: [g27-anrs-opening, g27-anrs-dugundji, g27-anrs-comb, g27-anrs-borsuk, g27-anrs-earring, g27-anrs-earring-loop]
+sources: [borsuk1932, borsuk1967, kuratowski1935, wojdyslawski1939, dugundji1951, hanner1951, west1977, higman1952a, cannonconner2000, hu1965, vanmill2001, sakai2020, hatcher2002, mathlib2026]
