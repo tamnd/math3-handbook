@@ -7,10 +7,10 @@ title: Summary
 - $\ell(w)$ is the number of positive roots that $w$ makes negative, and the exchange condition holds (@prop:rirt-length). $W$ is a Coxeter group with $m_{ij} = 2, 3, 4, 6, \infty$ for $a_{ij}a_{ji} = 0, 1, 2, 3, \ge 4$ (@thm:rirt-coxeter).
 - The Tits cone $X = \bigcup_w w(C)$ is convex, each $W$-orbit in $X$ meets $C$ in exactly one point, and $X$ consists of the $h$ with finitely many $\alpha > 0$ negative on $h$ (@prop:rirt-tits). $W$ is finite exactly when $A$ is of finite type (@cor:rirt-finite-weyl).
 - A real root has multiplicity $1$, only $\pm\alpha$ among its multiples, a coroot and a reflection, and for symmetrizable $A$ a positive squared length (@prop:rirt-real).
-- The positive imaginary roots are the $W$-images of the set $\mathcal{K}$ of $\alpha \in Q_+$ with connected support and all $\langle \alpha, \alpha_i^\vee \rangle \le 0$ (@thm:rirt-imaginary). For symmetrizable $A$, a root is imaginary exactly when $(\alpha \mid \alpha) \le 0$ (@cor:rirt-imaginary-length). For an indecomposable affine matrix the imaginary roots are the $n\delta$, $n \neq 0$ (@cor:rirt-affine-imaginary).
+- The positive imaginary roots are the $W$-images of the set $\mathcal{K}$ of nonzero $\alpha \in Q_+$ with connected support and all $\langle \alpha, \alpha_i^\vee \rangle \le 0$ (@thm:rirt-imaginary). For symmetrizable $A$, a root is imaginary exactly when $(\alpha \mid \alpha) \le 0$ (@cor:rirt-imaginary-length). For an indecomposable affine matrix the imaginary roots are the $n\delta$, $n \neq 0$ (@cor:rirt-affine-imaginary).
 - For $X_\ell^{(1)}$ the real roots are the $\beta + n\delta$ with $\beta \in \dot\Delta$; for $A_2^{(2)}$ they are the $(x, y)$ with $x - 2y = \pm 1$, or $\pm 2$ with $4 \mid x$ (@prop:rirt-affine-real).
 - For $X_\ell^{(1)}$, $W = T \rtimes \dot W$ with $T \cong M = \mathbb{Z}\dot W\theta$ (@thm:rirt-affine-weyl). On $\langle \lambda, K \rangle = 1$ modulo $\delta$, $W$ acts by affine maps and exactly one element takes $A_0$ to each alcove (@prop:rirt-alcoves).
-- For $(2, -3; -3, 2)$ the real roots are the Fibonacci pairs $(F_{2k}, F_{2k+2})$ and $(F_{2k+2}, F_{2k})$, and the imaginary roots are the points of $Q_+$ with $q < 0$ (@sec:rirt-hyperbolic).
+- For $(2, -3; -3, 2)$ the positive real roots are the Fibonacci pairs $(F_{2k}, F_{2k+2})$ and $(F_{2k+2}, F_{2k})$, and the positive imaginary roots are the points of $Q_+$ with $q < 0$ (@sec:rirt-hyperbolic).
 
 ## Symbols
 
@@ -25,7 +25,7 @@ title: Summary
 | $m_{ij}$ | the order of $r_ir_j$ | @sec:rirt-coxeter |
 | $\mathfrak{h}_{\mathbb{R}}$ | the real form of $\mathfrak{h}$ | @sec:rirt-tits |
 | $C$, $X$ | the fundamental chamber and the Tits cone | @sec:rirt-tits |
-| $\mathcal{K}$ | the $\alpha \in Q_+$ with connected support and all $\langle \alpha, \alpha_i^\vee \rangle \le 0$ | @sec:rirt-imaginary |
+| $\mathcal{K}$ | the nonzero $\alpha \in Q_+$ with connected support and all $\langle \alpha, \alpha_i^\vee \rangle \le 0$ | @sec:rirt-imaginary |
 | $\dot\Delta$, $\dot W$, $\dot Q$ | the roots, the Weyl group and the root lattice of $\alpha_1, \dots, \alpha_\ell$ | @sec:rirt-affine-real |
 | $\theta$ | the highest root of $\dot\Delta$, equal to $\delta - \alpha_0$ | @sec:rirt-affine-real |
 | $t_\beta$ | the translation by $\beta$ | @sec:rirt-affine-weyl |

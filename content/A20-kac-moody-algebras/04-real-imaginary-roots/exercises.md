@@ -17,7 +17,7 @@ Show that $\lambda \in \mathfrak{h}^*$ is fixed by $W$ exactly when $\langle \la
 :::
 
 ::: exercise exr:rirt-connected-sum {level=1}
-Let $J$ be a set of indices whose diagram is connected. Use @prop:rirt-string to show that $\sum_{j \in J} \alpha_j$ is a root.
+Let $J$ be a nonempty set of indices whose diagram is connected. Use @prop:rirt-string to show that $\sum_{j \in J} \alpha_j$ is a root.
 :::
 
 ::: exercise exr:rirt-simple-string {level=1}

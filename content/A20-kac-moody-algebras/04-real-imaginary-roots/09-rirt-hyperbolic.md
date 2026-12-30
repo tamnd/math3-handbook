@@ -61,7 +61,7 @@ The multiplicities come from the program of Chapter 2. The table lists all roots
 | $(5, 2)$ | $-1$ | $1$ | $(8, 3)$ | $1$ | $1$ |
 | $(5, 3)$ | $-11$ | $4$ | $(8, 4)$ | $-16$ | $6$ |
 
-The table leaves out the points with $q > 0$ and $q \neq 1$, such as $(4, 1)$, $(6, 2)$ and $(9, 3)$. The program finds the dimension $0$ at all of them. Roots in one $W$-orbit have the same multiplicity by @thm:rirt-weyl-roots, and the table shows several such pairs: $r_1(4, 2) = (2, 2)$, $r_1(6, 3) = (3, 3)$, $r_1(5, 3) = (4, 3)$, $r_1(8, 4) = (4, 4)$ and $r_1(7, 4) = (5, 4)$. In each $W$-orbit the multiplicity is fixed by the element of $\mathcal{K}$, but $\mathcal{K}$ is infinite.
+The table leaves out the points with $q > 0$ and $q \neq 1$, such as $(4, 1)$, $(6, 2)$ and $(9, 3)$. The program finds the dimension $0$ at all of them. Roots in one $W$-orbit have the same multiplicity by @thm:rirt-weyl-roots, and the table shows several such pairs: $r_1(4, 2) = (2, 2)$, $r_1(6, 3) = (3, 3)$, $r_1(5, 3) = (4, 3)$, $r_1(8, 4) = (4, 4)$ and $r_1(7, 4) = (5, 4)$. In each $W$-orbit of imaginary roots the multiplicity is fixed by the element of $\mathcal{K}$, but $\mathcal{K}$ is infinite.
 
 Carbone, Freyn and Lee state an open problem: find an effective closed formula for the dimensions of the imaginary root spaces of hyperbolic and other indefinite Kac-Moody algebras [@carbonefreynlee2014, p. 2]. No answer is known to us on 30 December 2026. A preprint of 2025 by Kleinschmidt, Malcha and Nicolai studies one hyperbolic algebra of rank $3$ up to level $5$, but it gives no closed formula [@kleinschmidtmalchanicolai2025].
 

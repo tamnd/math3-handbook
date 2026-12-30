@@ -2,7 +2,7 @@
 title: Imaginary roots
 ---
 
-A positive imaginary root stays positive under $W$. In each orbit an element of least height satisfies linear inequalities from $A$, and every solution of these inequalities is a root.
+A positive imaginary root stays positive under $W$. In each orbit an element of least height satisfies linear inequalities from $A$, and every nonzero solution in $Q_+$ of these inequalities with connected support is a root.
 
 ## Supports
 
