@@ -2,10 +2,10 @@
 title: Integrable highest weight modules
 ---
 
-A simple Lie algebra of finite dimension has its irreducible modules of finite dimension, one for each dominant integral weight. For a Kac-Moody algebra of infinite dimension the useful modules have infinite dimension. Which modules take their place? This chapter answers with the modules $L(\Lambda)$ on which each $e_i$ and each $f_i$ acts locally nilpotently. Each copy of $\mathfrak{sl}_2$ in $\mathfrak{g}(A)$ then sees a sum of modules of finite dimension. We find which $\Lambda$ give such modules, prove that their weights are invariant under the Weyl group, and describe the weights for affine algebras. For symmetrizable $A$ we prove complete reducibility and find a positive definite hermitian form on each $L(\Lambda)$.
+A simple Lie algebra of finite dimension has one irreducible module of finite dimension for each dominant integral weight. For a Kac-Moody algebra of infinite dimension the useful modules are infinite. This chapter studies the modules $L(\Lambda)$ on which each $e_i$ and each $f_i$ acts locally nilpotently, so that each copy of $\mathfrak{sl}_2$ sees a sum of modules of finite dimension. For symmetrizable $A$ we prove complete reducibility and find a positive definite hermitian form on each of them.
 
 ::: figure fig:ihwm-opening {fig=a20-ihwm-opening width=0.85}
-The weights $\Lambda_0 + m\alpha_1 - n\delta$ of the module $L(\Lambda_0)$ of $\widehat{\mathfrak{sl}}_2$ for $n \le 4$, at the points $(m, -n)$, with their multiplicities. The arrows show $f_0$ and $f_1$ on the first vectors. The weights fill the region under the parabola $n = m^2$, and the multiplicities grow down each vertical line.
+The weights $\Lambda_0 + m\alpha_1 - n\delta$ of the module $L(\Lambda_0)$ of $\widehat{\mathfrak{sl}}_2$ for $n \le 4$, at the points $(m, -n)$, with their multiplicities. The weights fill the region under the parabola $n = m^2$.
 :::
 
 ## Goals

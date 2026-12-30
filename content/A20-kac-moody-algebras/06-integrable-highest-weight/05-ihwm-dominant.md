@@ -25,14 +25,14 @@ Here $f_i^{k-1} v \ne 0$, so $m_i = k - 1$, an integer $\ge 0$. This also proves
 $$ e_i u = (m_i + 1) f_i^{m_i} (\alpha_i^\vee - m_i) v = (m_i + 1)(m_i - m_i) f_i^{m_i} v = 0 . $$
 So all $e_j$ kill $u$, and $u$ has the weight $\Lambda - (m_i + 1)\alpha_i \ne \Lambda$. By part 2 of @prop:ihwm-schur, $u = 0$. In particular 2 implies 3.
 
-*From 2 to 1.* The module $L(\Lambda)$ is in $\mathcal{O}$ by @prop:ihwm-verma, so it is the direct sum of its weight spaces. Each $e_i$ is locally nilpotent: for $u \in L(\Lambda)_\lambda$, the vector $e_i^k u$ lies in the weight $\lambda + k\alpha_i$, and $\lambda + k\alpha_i \not\le \Lambda$ for large $k$.
+*From 2 to 1.* $L(\Lambda)$ is in $\mathcal{O}$ by @prop:ihwm-verma. Each $e_i$ is locally nilpotent: for $u \in L(\Lambda)_\lambda$, $e_i^k u$ has the weight $\lambda + k\alpha_i \not\le \Lambda$ for large $k$.
 
 For $f_i$, let $L^{(i)}$ be the set of $u$ with $f_i^N u = 0$ for some $N$. It is a subspace, and it contains $v$. In the algebra of operators, left multiplication by $f_i$ is the sum of right multiplication by $f_i$ and of $\operatorname{ad} f_i$, and these two maps commute. So the binomial formula gives, for $x \in \mathfrak{g}$,
 $$ f_i^M x = \sum_{p=0}^{M} \binom{M}{p} \big((\operatorname{ad} f_i)^p x\big) f_i^{M - p} . $$
 Let $u \in L^{(i)}$ with $f_i^N u = 0$. By @prop:kmal-locally-nilpotent some $(\operatorname{ad} f_i)^R$ kills $x$. For $M = N + R$, each term of the sum kills $u$: either $p \ge R$, or $M - p > N$. So $xu \in L^{(i)}$. Hence $L^{(i)}$ is a submodule that contains $v$, and it is $L(\Lambda)$.
 :::
 
-The step from 2 to $f_i^{m_i + 1}v = 0$ is the place where the irreducibility of $L(\Lambda)$ enters. In $M(\Lambda)$ the same computation shows only that $f_i^{m_i + 1} v_\Lambda$ is a highest weight vector, as in @ex:ihwm-verma-affine.
+Irreducibility enters only in the step to $f_i^{m_i + 1}v = 0$. In $M(\Lambda)$ the same computation shows only that $f_i^{m_i + 1} v_\Lambda$ is a highest weight vector (@ex:ihwm-verma-affine).
 
 ::: corollary cor:ihwm-dominant-orbit (Dominant weights in an orbit) {lean="none: planned for Math3/A20/Ch06Integrable.lean, which is not written yet"}
 Let $\Lambda \in P_+$, and let $P(\Lambda)$ be the set of weights of $L(\Lambda)$.
@@ -49,15 +49,15 @@ Part 1 follows from @thm:ihwm-integrable and @prop:ihwm-weyl-invariance. For par
 ::: example ex:ihwm-strings (Strings in $L(\Lambda_0)$)
 For $\widehat{\mathfrak{sl}}_2$ the weight $\Lambda_0$ lies in $P_+$, so $L(\Lambda_0)$ is integrable. Write $\lambda = \Lambda_0 + m\alpha_1 - n\delta$. Then $\langle \lambda, \alpha_1^\vee \rangle = 2m$ and $\langle \lambda, \alpha_0^\vee \rangle = 1 - 2m$, so
 $$ r_1(m, n) = (-m, n), \qquad r_0(m, n) = (1 - m, n + 1 - 2m) $$
-in the coordinates $(m, n)$. The $\alpha_1$-string through $\lambda$ is horizontal, and it contains all points between $(m, n)$ and $(-m, n)$. Since $\alpha_0 = \delta - \alpha_1$, the $\alpha_0$-string goes along the diagonal direction $(1, 1)$. For example the $\alpha_0$-string through $\Lambda_0$ is $\Lambda_0, \Lambda_0 - \alpha_0$, and the $\alpha_1$-string through $\Lambda_0 - \alpha_0 = (1, 1)$ is $(1, 1), (0, 1), (-1, 1)$, as in @sec:ihwm-opening. Both maps keep $n - m^2$: for $r_0$, $(n + 1 - 2m) - (1 - m)^2 = n - m^2$. @fig:ihwm-strings shows the strings.
+in the coordinates $(m, n)$. The $\alpha_1$-string through $\lambda$ is horizontal, from $(m, n)$ to $(-m, n)$. Since $\alpha_0 = \delta - \alpha_1$, the $\alpha_0$-strings go in the direction $(1, 1)$. For example the $\alpha_1$-string through $\Lambda_0 - \alpha_0 = (1, 1)$ is $(1, 1), (0, 1), (-1, 1)$, as in @sec:ihwm-opening. Both maps keep $n - m^2$: for $r_0$, $(n + 1 - 2m) - (1 - m)^2 = n - m^2$ (@fig:ihwm-strings).
 :::
 
 ::: figure fig:ihwm-strings {fig=a20-ihwm-strings width=0.95}
-The weights $\Lambda_0 + m\alpha_1 - n\delta$ of $L(\Lambda_0)$ with $n \le 4$, at the points $(m, -n)$, with their multiplicities. Left: the $\alpha_1$-strings are horizontal and symmetric under $m \mapsto -m$. Right: the $\alpha_0$-strings go down along the direction $(1, -1)$, and $r_0$ reverses each of them. Along each string the multiplicities are symmetric, by part 1 of @cor:ihwm-dominant-orbit.
+The weights $\Lambda_0 + m\alpha_1 - n\delta$ of $L(\Lambda_0)$ with $n \le 4$, at the points $(m, -n)$, with their multiplicities. Left: the horizontal $\alpha_1$-strings. Right: the $\alpha_0$-strings, in the direction $(1, -1)$. Along each string the multiplicities are symmetric (@cor:ihwm-dominant-orbit).
 :::
 
 ::: pitfall pit:ihwm-dominant-not-enough (Dominant is not enough for $M(\Lambda)$)
-For $\Lambda \in P_+$ the Verma module $M(\Lambda)$ is still not integrable. Integrability needs the quotient $L(\Lambda)$, where the vectors $f_i^{m_i + 1} v$ become $0$. A highest weight module between $M(\Lambda)$ and $L(\Lambda)$ can fail too: $M(\Lambda_0)/U(\mathfrak{g})f_1 v_{\Lambda_0}$ for $\widehat{\mathfrak{sl}}_2$ still has $f_0^k v \ne 0$ for all $k$.
+For $\Lambda \in P_+$ the module $M(\Lambda)$ is still not integrable, and nor are some modules between $M(\Lambda)$ and $L(\Lambda)$: for $\widehat{\mathfrak{sl}}_2$, $M(\Lambda_0)/U(\mathfrak{g})f_1 v_{\Lambda_0}$ has $f_0^k v \ne 0$ for all $k$.
 :::
 
 ::: check chk:ihwm-dominant
