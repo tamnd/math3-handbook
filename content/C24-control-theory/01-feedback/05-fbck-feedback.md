@@ -7,7 +7,7 @@ A tank holds water at a level that we want to keep at a set point. Let $x$ be th
 ## Open loop and closed loop
 
 ::: definition def:fbck-feedback (Open loop and closed loop) {lean="none: no Lean tie is planned"}
-Let $x' = f(x, u)$ be a control system. An **open-loop control** is an admissible control $u(t)$ that is fixed in advance as a function of the time. A **state feedback** is a map $k : X \to U$ for which $F(x) = f(x, k(x))$ is of class $C^1$ on $X$. The **closed-loop system** of $k$ is $x' = F(x)$.
+Let $x' = f(x, u)$ be a control system. An **open-loop control** is an admissible control $u(t)$ that is fixed in advance as a function of the time. A **state feedback** is a continuous map $k : X \to U$ for which $F(x) = f(x, k(x))$ is of class $C^1$ on $X$. The **closed-loop system** of $k$ is $x' = F(x)$.
 :::
 
 The closed-loop system is a control system with one control value, so @thm:fbck-caratheodory gives exactly one maximal solution from each start. Along it, the control is $u(t) = k(x(t))$. Later chapters also use laws with less smoothness, which are only continuous or locally Lipschitz, and they say there what a solution of the closed loop is. A controller can also carry a state $z$ of its own, with $z' = g(x, z)$ and $u = k(x, z)$. The closed loop is then a system for the pair $(x, z)$. @fig:fbck-loop shows the loop: the controller reads the state and sets the control, and the plant feels the control and the disturbance.
@@ -45,7 +45,7 @@ In the tank, $a = 0$, $b = 1$ and $d = -r$. Let the leak be $r = 1$ and the star
 The error of the tank $x' = u - 1$ from $x(0) = 0$. The proportional law $u = -2 x$ leaves the error $-0.5$. The integral law with $\kappa = \kappa_I = 2$ gives $-e^{-t} \sin t$, which tends to $0$.
 :::
 
-The hypothesis that $d$ is constant matters. Let $d(t) = d_0 + c t$, a disturbance that drifts. The same proof gives $x'' + p x' + q x = c$, and the constant $c / q$ solves this equation. For $p > 0$ and $q > 0$, each solution is $c / q$ plus a solution of @eq:fbck-second-order, so $x(t) \to c / q$, which is not $0$ for $c \ne 0$. For the tank with the leak $r(t) = 1 + 0.1 t$ and $\kappa_I = 2$, the error tends to $-0.05$.
+The hypothesis that $d$ is constant matters. Let $d(t) = d_0 + c t$, a disturbance that drifts. The same proof gives $x'' + p x' + q x = c$, and the constant $c / q$ solves this equation. For $p > 0$ and $q > 0$, each solution is $c / q$ plus a solution of $y'' + p y' + q y = 0$, so $x(t) \to c / q$, which is not $0$ for $c \ne 0$. For the tank with the leak $r(t) = 1 + 0.1 t$ and $\kappa_I = 2$, the error tends to $-0.05$.
 
 ::: check chk:fbck-feedback
 1. For $x' = x + u + d$ under $u = -3 x$, find the limit of $x$.

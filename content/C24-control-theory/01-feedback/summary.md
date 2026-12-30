@@ -8,7 +8,7 @@ title: Summary
 - A linearization gives $x' = A x + B u$, and controls that are constant on steps give $x_{k+1} = A_d x_k + B_d u_k$ (@prop:fbck-sampling).
 - Proportional feedback leaves an error under a constant disturbance, and integral control removes it exactly when $b \kappa > a$ and $b \kappa_I > 0$ (@prop:fbck-integral).
 - The roots of a polynomial move continuously, with roots at infinity for a lost degree (@lem:fbck-roots). One step of Routh lowers the degree and keeps the property of Hurwitz (@thm:fbck-routh), and the leading principal minors of $H(p)$ decide it (@cor:fbck-hurwitz-minors).
-- With $|u| \le 1$, the system $x' = a x + u$ with $a > 0$ can hold exactly the starts $|x^0| \le 1 / a$ (@prop:fbck-bounded). With a delay $\tau$, a gain without growing exponential solutions exists exactly when $a \tau < 1$ (@prop:fbck-delay).
+- With $|u| \le 1$, the system $x' = a x + u$ with $a > 0$ can hold exactly the starts $|x^0| \le 1 / a$ (@prop:fbck-bounded). With a delay $\tau$, a gain for which each exponential solution decays exists exactly when $a \tau < 1$ (@prop:fbck-delay).
 
 ## Symbols
 

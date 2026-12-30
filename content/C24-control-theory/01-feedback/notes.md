@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Maxwell studied the governors of steam engines in 1868 [@maxwell1868]. He reduced their stability to the condition that all real roots, and the real parts of all complex roots, of an equation are negative. On the second page of the paper he writes that he has not been able completely to determine these conditions for equations of a higher degree than the third. Hurwitz answered the question in 1895 for each degree [@hurwitz1895]. On the first page, p. 273, he says that the question came from his colleague Stodola, who used the result for the regulation of the turbines at Davos. The theorem with the determinants that @cor:fbck-hurwitz-minors proves is on p. 274. Nyquist turned to amplifiers with feedback in 1932 [@nyquist1932]. His rule on p. 136 decides stability only from the curve of the gain of the open loop, and Chapter 8 proves it.
+Maxwell studied the governors of steam engines in 1868 [@maxwell1868]. He reduced their stability to the condition that all real roots, and the real parts of all complex roots, of an equation are negative. On the second page of the paper he writes that he has not been able completely to determine these conditions for equations of a higher degree than the third. Hurwitz answered the question in 1895 for each degree [@hurwitz1895]. On the first page, p. 273, he says that the question came from his colleague Stodola, who used the result for the regulation of the turbines at Davos. The theorem with the determinants that @cor:fbck-hurwitz-minors proves is on p. 274. Nyquist turned to amplifiers with feedback in 1932 [@nyquist1932]. His rule on p. 136 decides stability only from the curve that the complex gain of the open loop draws in the plane, and Chapter 8 proves it.
 
 ## Where it goes
 

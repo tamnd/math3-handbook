@@ -73,7 +73,7 @@ Say that admissible controls $u_k$ on $[0, T]$ converge weakly to an admissible 
 
 1. Let $u_k(t) = 1$ where $\sin(2 \pi k t) \ge 0$ and $u_k(t) = -1$ elsewhere. Show that $u_k \to 0$ weakly.
 2. For $x' = u^2$ with $x(0) = 0$, show that the endpoints $x_k(T)$ do not converge to the endpoint for $u = 0$.
-3. Let $f(x, u) = g(x) + G(x) u$ on $X = \mathbb{R}^n$, with $g$ and $G$ Lipschitz with the constant $L$. Show that $u_k \to u$ weakly gives $x_k \to x$ uniformly on $[0, T]$ for the same start. So the failure in part 2 needs an $f$ that is not affine in $u$.
+3. Let $f(x, u) = g(x) + G(x) u$ on $X = \mathbb{R}^n$, with $g$ and $G$ of class $C^1$ and Lipschitz with the constant $L$. Show that $u_k \to u$ weakly gives $x_k \to x$ uniformly on $[0, T]$ for the same start. So the failure in part 2 needs an $f$ that is not affine in $u$.
 :::
 
 ::: exercise exr:fbck-lipschitz-bound {level=3}

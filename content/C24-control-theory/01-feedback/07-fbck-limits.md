@@ -42,7 +42,7 @@ Let the controller see the state with the delay $\tau > 0$, and use the law $u(t
 $$ x'(t) = a x(t) - \kappa x(t - \tau) . $$ {#eq:fbck-delay}
 The function $e^{\lambda t}$, with a complex $\lambda$, solves @eq:fbck-delay if and only if
 $$ g(\lambda) = \lambda - a + \kappa e^{-\lambda \tau} = 0 . $$
-We only ask whether the law leaves exponential solutions that do not decay. Whether all solutions then decay is a question for a later chapter.
+We only ask whether the law leaves exponential solutions that do not decay. This section does not ask whether all solutions then decay.
 
 ::: proposition prop:fbck-delay (A delay limits the gain) {lean="none: no Lean tie is planned"}
 Let $a > 0$ and $\tau > 0$. There is a real $\kappa$ for which @eq:fbck-delay has no solution $e^{\lambda t}$ with $\operatorname{Re} \lambda \ge 0$ if and only if $a \tau < 1$. If $a \tau < 1$, each $\kappa$ with $a < \kappa < 1 / \tau$ has this property.
@@ -61,7 +61,7 @@ $$ h(\theta) = \frac{\theta e^{a \tau - \theta \cot \theta}}{\sin \theta} = \kap
 The function $h$ is continuous on $(0, \pi)$. As $\theta \to 0$, $\theta / \sin \theta \to 1$ and $\theta \cot \theta \to 1$, so $h(\theta) \to e^{a \tau - 1}$. As $\theta \to \pi$, $\sin \theta \to 0$ from above and $\theta \cot \theta \to -\infty$, so $h(\theta) \to \infty$. So $h(\theta) = \kappa \tau$ for some $\theta$ in $(0, \pi)$. Also $\theta \cot \theta < 1$ on $(0, \pi)$, since $\tan \theta > \theta$ on $(0, \pi / 2)$ and $\cot \theta \le 0$ on $[\pi / 2, \pi)$. So $\mu > a - 1 / \tau \ge 0$.
 :::
 
-At the border $a \tau = 1$, the interval $a < \kappa < 1 / \tau$ is empty. The gain $\kappa = a$ gives $g(0) = 0$, so the constant $x = 1$ solves @eq:fbck-delay and does not decay. For $a = 1$ and $\tau = 0.5$ the proof allows $1 < \kappa < 2$. A computer finds the root with the largest real part: $-0.71557 \pm 1.28797 i$ for $\kappa = 1.5$, $-0.32582 \pm 1.94496 i$ for $\kappa = 2$, and $0.23217 \pm 2.55847 i$ for $\kappa = 3$. A root crosses the imaginary axis at $\omega = 2.331122$, where $\tan(\omega \tau) = \omega / a$ and $\kappa = (a^2 + \omega^2)^{1/2} = 2.536559$. More gain is not always better: with a delay, a large gain makes the loop oscillate and grow.
+At the border $a \tau = 1$, the interval $a < \kappa < 1 / \tau$ is empty. The gain $\kappa = a$ gives $g(0) = 0$, so the constant $x = 1$ solves @eq:fbck-delay and does not decay. For $a = 1$ and $\tau = 0.5$ the proof allows $1 < \kappa < 2$. A computer finds the root with the largest real part: $-0.71557 \pm 1.28797 i$ for $\kappa = 1.5$, $-0.32582 \pm 1.94496 i$ for $\kappa = 2$, and $0.23217 \pm 2.55847 i$ for $\kappa = 3$. A root crosses the imaginary axis at $\omega = 2.331122$, where $\tan(\omega \tau) = \omega / a$ and $\kappa = (a^2 + \omega^2)^{1/2} = 2.536559$. More gain is not always better: in this example the gain $\kappa = 3$ gives roots with a positive real part, and the loop oscillates and grows.
 
 ::: check chk:fbck-limits
 1. For $x' = 2 x + u$ with $|u| \le 1$, which starts can be brought to $0$? How long does $x^0 = 0.25$ take?

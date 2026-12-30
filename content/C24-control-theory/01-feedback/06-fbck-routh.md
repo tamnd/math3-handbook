@@ -94,7 +94,7 @@ For $n = 2$ the test is $a_1 > 0$ and $a_2 > 0$. For $n = 3$ with $a_0 = 1$ it i
 
 Let $p = s^4 + 2 s^3 + 3 s^2 + 4 s + K$. Here $c = 1 / 2$ and $s O(s) = 2 s^4 + 4 s^2$, so $q = 2 s^3 + s^2 + 4 s + K$. The next step has $c = 2$ and gives $q - 2 (s^3 + K s) = s^2 + (4 - 2 K) s + K$. The second coefficients $2$, $1$, $4 - 2 K$ and $K$ must be positive, so $p$ is Hurwitz exactly for $0 < K < 2$. The minors agree: $\Delta_1 = 2$, $\Delta_2 = 2$, $\Delta_3 = 8 - 4 K$ and $\Delta_4 = K (8 - 4 K)$. At $K = 2$ we get $p = (s^2 + 2) (s + 1)^2$, with the roots $\pm i \sqrt 2$ on the axis. For $K = 1$ a computer gives the roots $-0.10176 \pm 1.47110 i$, $-0.30921$ and $-1.48726$.
 
-In exact rational arithmetic, Routh's step is a short loop. The coefficient of $s^{n - j}$ in $q$ is $a_j - c a_{j + 1}$ for even $j$ and $a_j$ for odd $j$, with $a_{n + 1} = 0$. The tests of the package check the range $0 < K < 2$ with this function, and they check the minors as well.
+In exact rational arithmetic, Routh's step is a short loop. The loop computes the numbers $b_k$ from the proof of @cor:fbck-hurwitz-minors. The tests of the package check the range $0 < K < 2$ with this function, and they check the minors as well.
 
 ```go file=examples/C24/simulate/routh.go region=routh
 func RouthStep(p Poly) Poly {

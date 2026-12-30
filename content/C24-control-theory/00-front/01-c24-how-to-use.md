@@ -39,11 +39,11 @@ From A2 Advanced Linear Algebra, Part I uses the theorem of Cayley and Hamilton 
 
 From C4 you need the separation of convex sets, supporting hyperplanes, projection and Carathéodory's theorem in Sections 1.2, 1.4 and 1.5. Sections 2.7, 5.8 and 9.4 of this book use them. Section 9.8 uses the subgradients of Section 2.5 of C4, and Section 6.9 uses the inequality of Polyak and Łojasiewicz from Section 12.2. Chapter 7 uses conditional expectations and Gaussian vectors from P3 Probability Theory, in Sections 7.5, 9.2, 9.3, 9.6 and 9.7 there.
 
-Chapters 1, 9 and 12 and some sections of Parts I and II use the integral of Lebesgue from N6 Measure. You need the dominated convergence theorem in Section 6.4, Fubini's theorem in Section 7.4, and Lusin's theorem in Section 4.6. Sections 8.3, 8.4 and 8.7 of N6 give $L^2$ as a Hilbert space with the projection theorem. Sections 10.4 and 10.6 give Lebesgue points and absolutely continuous functions. From N3 Real Analysis, Chapter 1 uses contractions, the Neumann series and the implicit function theorem in Banach spaces from Sections 8.1, 8.2 and 11.7. Sections 5.7 and 9.4 use Brouwer's theorem from Section 8.7, and Chapters 9 to 11 use the theorem of Arzelà and Ascoli from Section 10.3. From N2 Multivariable Calculus you need the inverse and implicit function theorems in Sections 8.3 and 8.5, and the winding number in Section 12.6. The text recalls each of these theorems at the place where it uses it.
+Chapters 1, 9 and 12 and some sections of Parts I and II use the integral of Lebesgue from N6 Measure. You need the dominated convergence theorem in Section 6.4, Fubini's theorem in Section 7.4, and Lusin's theorem in Section 4.6. Sections 8.3, 8.4 and 8.7 of N6 give $L^2$ as a Hilbert space with the projection theorem. Sections 10.4 and 10.6 give Lebesgue points and absolutely continuous functions. From N3 Real Analysis, Chapter 1 uses contractions from Section 8.1. It also uses derivatives in Banach spaces, the mean value inequality and the implicit function theorem from Sections 11.4, 11.5 and 11.7. Sections 5.7 and 9.4 use Brouwer's theorem from Section 8.7, and Chapters 9 to 11 use the theorem of Arzelà and Ascoli from Section 10.3. From N2 Multivariable Calculus you need the inverse and implicit function theorems in Sections 8.3 and 8.5, and the winding number in Section 12.6. The text recalls each of these theorems at the place where it uses it.
 
 N10 and P4 give the wider view. N10 has the flows of nonlinear systems, and its Section 2.1 has adapted norms for linear maps. P4 has the Gaussian processes of its Chapter 9, which Chapter 7 names. The text names a few more ideas of N10 and P4 in remarks.
 
-You do not need all of this at the start. The shortest path to the milestone, Sections 1.2, 1.3 and 9.2 to 9.4, needs N4, N6, Chapter 8 of N3 and the supporting hyperplanes of C4. Take the test @sec:c24-are-you-ready first. It takes about 60 minutes. Each answer names the section of an earlier book that teaches the skill, so a wrong answer tells you what to read before you start.
+You do not need all of this at the start. The shortest path to the milestone, Sections 1.2, 1.3 and 9.2 to 9.4, needs N4, N6, Chapters 8 and 11 of N3 and the supporting hyperplanes of C4. Take the test @sec:c24-are-you-ready first. It takes about 60 minutes. Each answer names the section of an earlier book that teaches the skill, so a wrong answer tells you what to read before you start.
 
 ## How a chapter goes
 
@@ -70,7 +70,7 @@ Ask of each theorem three questions. What is the set of the states? What is the 
 
 Compute before you read a general theorem. These examples come back in many chapters.
 
-- The double integrator $x'' = u$, the cart of this page. A law $u = -\kappa x$ that uses only the place cannot bring it to rest, since $x'' + \kappa x = 0$ oscillates.
+- The double integrator $x'' = u$, the cart of this page. A law $u = -\kappa x$ that uses only the place cannot bring it to rest, since $x'' + \kappa x = 0$ oscillates for $\kappa > 0$, and for $\kappa \le 0$ it has solutions that grow without bound.
 - The scalar system $x' = a x + u$ with $a > 0$. With $|u| \le 1$ it can be brought to 0 only from $|x| < 1/a$.
 - The broom on a hand near the upright rest, $\theta'' = \lambda^2 \theta - u / \ell$ with $\lambda^2 = g / \ell$ and the acceleration $u$ of the hand.
 - The oscillator $x'' + x = u$. With $|u| \le 1$, each start can be brought to rest.

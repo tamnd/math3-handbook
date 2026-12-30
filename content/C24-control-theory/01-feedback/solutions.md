@@ -47,7 +47,7 @@ title: Solutions
 :::
 
 ::: answer chk:fbck-map
-1. The second row, "Can we find the state from the output?", of Chapter 3. With only the angle measured, the law of Section 1.1 needs the rate and the cart's position and speed, so we must first find the state.
+1. The second row, "Can we find the state from the output?", of Chapter 3. With only the angle measured, the law of Section 1.1 also needs the rate $\theta'$. A law that also keeps the cart near its start needs the cart's position and speed. So we must first find the state.
 2. The sixth row, "What if the model is wrong?". The model $x' = a x + u$ has no delay, the true loop has one, and @prop:fbck-delay shows that this error can turn a stable loop into an unstable one.
 :::
 
@@ -137,7 +137,9 @@ is Hurwitz. The test for $n = 3$, divided by the leading coefficient $a_1 > 0$, 
 1. Here $|u_k| \le 1$, so $r = 1$ works. Let $F_k(t) = \int_0^t u_k$. On each interval $[j / k, (j + 1) / k]$ the function $F_k$ rises from $0$ to $1 / (2 k)$ and falls back to $0$, so $0 \le F_k \le 1 / (2 k)$. Hence $|\int_a^b u_k| = |F_k(b) - F_k(a)| \le 1 / (2 k) \to 0$.
 2. $u_k^2 = 1$ almost everywhere, so $x_k(T) = T$ for each $k$, while $u = 0$ gives $x(T) = 0$.
 3. Since $|g(y) + G(y) v| \le |g(0)| + \lVert G(0) \rVert r + L (1 + r) |y|$ for $|v| \le r$, @cor:fbck-linear-growth gives the solutions on $[0, T]$. Subtract the integral equations:
-$$ x_k(t) - x(t) = \int_0^t ( (g(x_k) - g(x)) + (G(x_k) - G(x)) u_k ) + w_k(t) , \qquad w_k(t) = \int_0^t G(x(s)) (u_k - u)(s) \, ds . $$
+$$ x_k(t) - x(t) = \int_0^t ( (g(x_k) - g(x)) + (G(x_k) - G(x)) u_k ) + w_k(t) , $$
+where
+$$ w_k(t) = \int_0^t G(x(s)) (u_k - u)(s) \, ds . $$
 The first integral is at most $L (1 + r) \int_0^t |x_k - x|$. We show that $\max_t |w_k(t)| \to 0$. Let $\varepsilon > 0$. The function $G \circ x$ is uniformly continuous on $[0, T]$, so there is a step function $S$ with $\lVert G(x(s)) - S(s) \rVert \le \varepsilon$. For each $t$, the integral of $S (u_k - u)$ over $[0, t]$ is a finite sum of matrices times integrals of $u_k - u$ over intervals, and it tends to $0$. The rest is at most $2 r T \varepsilon$. So $w_k(t) \to 0$ for each $t$. Also $|w_k(t) - w_k(t')| \le 2 r M |t - t'|$ with $M = \max \lVert G \circ x \rVert$. Take a grid of $[0, T]$ with the step $\delta$. The maximum over the grid tends to $0$, and between grid points $w_k$ changes by at most $2 r M \delta$. So $\max_t |w_k(t)| \to 0$. Now @lem:fbck-gronwall gives $|x_k(t) - x(t)| \le \max |w_k| \, e^{L (1 + r) T} \to 0$.
 :::
 
