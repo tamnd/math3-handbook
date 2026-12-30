@@ -100,7 +100,7 @@ Let $\mathcal{E}$ have finite limits, a subobject classifier $\top \colon 1 \to 
 Let $R \rightarrowtail Y \times X$. Let $\rho \colon Y \to \Omega^X$ be the transpose of $\chi_R$, so $\operatorname{ev}(\rho \times 1_X) = \chi_R$ by @eq:mcc-transpose. By naturality of classifying maps, $(\rho \times 1_X)^{-1}(\in_X)$ is classified by $\operatorname{ev}(\rho \times 1_X) = \chi_R$, so it is $R$. Let $\rho'$ be a second map with $(\rho' \times 1_X)^{-1}(\in_X) = R$. Then $\operatorname{ev}(\rho' \times 1_X)$ classifies $R$, so it is $\chi_R$. A map is determined by its transpose, so $\rho' = \rho$.
 :::
 
-::: theorem thm:etop-grothendieck (Each Grothendieck topos is a topos) {lean="none: Mathlib has the classifier of sheaves only for some sites, and this chapter has no Lean ties"}
+::: theorem thm:etop-grothendieck (Each Grothendieck topos is a topos) {lean="none: Mathlib has the classifier of sheaves on each site but no elementary toposes, and this chapter has no Lean ties"}
 Each Grothendieck topos (@def:shfs-grothendieck-topos) is an elementary topos.
 :::
 

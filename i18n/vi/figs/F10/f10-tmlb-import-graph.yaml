@@ -1,0 +1,19 @@
+# The labels of figs/F10/f10-tmlb-import-graph.py in Vietnamese. The labels are Mathlib file names, and they stay.
+'$\texttt{Sieves/Basic}$': '$\texttt{Sieves/Basic}$'
+'$\texttt{Grothendieck}$': '$\texttt{Grothendieck}$'
+'$\texttt{IsSheafFor}$': '$\texttt{IsSheafFor}$'
+'$\texttt{Sheaf}$': '$\texttt{Sheaf}$'
+'$\texttt{Plus}$': '$\texttt{Plus}$'
+'$\texttt{Sheafification}$': '$\texttt{Sheafification}$'
+'$\texttt{LeftExact}$': '$\texttt{LeftExact}$'
+'$\texttt{Continuous}$': '$\texttt{Continuous}$'
+'$\texttt{CartesianClosed}$': '$\texttt{CartesianClosed}$'
+'$\texttt{Point/Basic}$': '$\texttt{Point/Basic}$'
+'$\texttt{CoverPreserving}$': '$\texttt{CoverPreserving}$'
+'$\texttt{Point/Conservative}$': '$\texttt{Point/Conservative}$'
+'$\texttt{CoverLifting}$': '$\texttt{CoverLifting}$'
+'$\texttt{DenseSubsite/SheafEquiv}$': '$\texttt{DenseSubsite/SheafEquiv}$'
+'$\texttt{Subobject/Classifier/Defs}$': '$\texttt{Subobject/Classifier/Defs}$'
+'$\texttt{Topos/Sheaf}$': '$\texttt{Topos/Sheaf}$'
+alt:
+  f10-tmlb-import-graph: "Một đồ thị gồm mười sáu tên tệp với các mũi tên đi xuống. Sieves Basic ở trên cùng; nó dẫn đến Grothendieck và IsSheafFor, cả hai dẫn đến Sheaf, và Sheaf dẫn đến Plus và Sheafification. Hai tệp này dẫn đến LeftExact và Continuous, và Sheafification cũng dẫn đến CartesianClosed. LeftExact dẫn đến Point Basic rồi đến Point Conservative. Continuous dẫn đến CoverPreserving, CoverLifting và DenseSubsite SheafEquiv, và LeftExact cũng đến được DenseSubsite SheafEquiv. Ở dưới cùng, Topos Sheaf có các mũi tên đến từ DenseSubsite SheafEquiv và từ Subobject Classifier Defs, tệp không có mũi tên nào đi vào."

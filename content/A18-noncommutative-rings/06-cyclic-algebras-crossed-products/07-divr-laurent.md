@@ -14,7 +14,7 @@ If $a_i = 0$ for $i < m$ and $b_j = 0$ for $j < m'$, then the inner sum runs ove
 The terms $a_i \sigma^i(b_j)$ of @eq:divr-laurent-product for two series that start at $t^{-1}$ and $t^0$. The coefficient of $t^k$ is the sum along the line $i + j = k$, and each such line holds finitely many terms.
 :::
 
-For $f \neq 0$, the **order** $\operatorname{ord}(f)$ is the least $i$ with $a_i \neq 0$, and $a_i$ is the leading coefficient. If $f$ and $g$ have the leading terms $a t^m$ and $b t^{m'}$, then $f g$ has the leading term $a \, \sigma^m(b) \, t^{m + m'} \neq 0$. So $\operatorname{ord}(fg) = \operatorname{ord}(f) + \operatorname{ord}(g)$, and $K((t; \sigma))$ has no zero divisors.
+For $f \neq 0$, the *order* $\operatorname{ord}(f)$ is the least $i$ with $a_i \neq 0$, and $a_i$ is the leading coefficient. If $f$ and $g$ have the leading terms $a t^m$ and $b t^{m'}$, then $f g$ has the leading term $a \, \sigma^m(b) \, t^{m + m'} \neq 0$. So $\operatorname{ord}(fg) = \operatorname{ord}(f) + \operatorname{ord}(g)$, and $K((t; \sigma))$ has no zero divisors.
 
 ::: proposition prop:divr-laurent (Twisted Laurent series) {lean="none: Mathlib has Laurent series but no twisted Laurent series"}
 Let $K$ be a field and $\sigma$ an automorphism of $K$, and let $F = \{ a \in K : \sigma(a) = a \}$.

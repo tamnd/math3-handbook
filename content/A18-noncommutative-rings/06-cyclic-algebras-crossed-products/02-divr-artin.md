@@ -6,7 +6,7 @@ A finite group $G$ of automorphisms of a field $K$ fixes a subfield $F$. We prov
 
 ## The fixed field
 
-Let $K$ be a field and $G$ a finite group of automorphisms of $K$, with $n = \lvert G \rvert$. Its **fixed field** is
+Let $K$ be a field and $G$ a finite group of automorphisms of $K$, with $n = \lvert G \rvert$. Its *fixed field* is
 $$ F = K^G = \{ a \in K : \sigma(a) = a \text{ for all } \sigma \in G \} . $$
 It is a subfield: if $\sigma(a) = a$ and $\sigma(b) = b$, then $\sigma(a - b) = a - b$, $\sigma(ab) = ab$, and $\sigma(a^{-1}) = a^{-1}$ for $a \neq 0$. So $K$ is a vector space over $F$, and each $\sigma \in G$ is an $F$-linear map of $K$, since $\sigma(fa) = f\sigma(a)$ for $f \in F$. In this chapter we use nothing more about $K$ and $F$ than this. No result of Galois theory is needed.
 
@@ -56,7 +56,7 @@ Let $K = \mathbb{Q}(x)$ be the field of rational functions, and let $\sigma(g)(x
 
 ## Norm and trace
 
-For $a \in K$ we define the **norm** and the **trace**
+For $a \in K$ we define the *norm* and the *trace*
 $$ N(a) = \prod_{\sigma \in G} \sigma(a) , \qquad \operatorname{Tr}(a) = \sum_{\sigma \in G} \sigma(a) . $$ {#eq:divr-norm}
 For $\tau \in G$ we have $\tau(N(a)) = \prod_\sigma (\tau\sigma)(a) = N(a)$, since $\tau\sigma$ runs over $G$. So $N(a) \in F$, and in the same way $\operatorname{Tr}(a) \in F$. The norm is multiplicative, $N(ab) = N(a)N(b)$, since $K$ is commutative. For $f \in F$ we have $N(f) = f^n$. If $a \neq 0$, then $N(a) \neq 0$, and $N(a^{-1}) = N(a)^{-1}$. The trace is $F$-linear. If $G$ is cyclic with generator $\sigma$, then
 $$ N(a) = a \, \sigma(a) \, \sigma^2(a) \cdots \sigma^{n-1}(a) . $$

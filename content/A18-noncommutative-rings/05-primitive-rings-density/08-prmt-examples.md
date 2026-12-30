@@ -24,7 +24,7 @@ By the universal property of the [[free-algebra|free algebra]] (A6, @def:talg-fr
 For every field $k$, the module $V$ of @eq:prmt-free-operators is a faithful simple left $k\langle x, y \rangle$-module. So $k\langle x, y \rangle$ is left primitive.
 :::
 
-We have not found these two operators in a source. The proof has two parts. First, words move every vector to $e_1$ and $e_1$ to every $e_m$. Second, on $e_i$ for large $i$ each word acts by a polynomial in $i$, and different words give different polynomials.
+We have not found these two operators in a source. The proof has two parts. First, words move every nonzero vector to a nonzero multiple of $e_1$, and $e_1$ to every $e_m$. Second, on $e_i$ for large $i$ each word acts by a polynomial in $i$, and different words give different polynomials.
 
 ::: proof
 Simple. Let $U \neq 0$ be a submodule and $v = \sum_{i \leq n} a_i e_i \in U$ with $a_n \neq 0$. The word $x^{n-1}$ kills $e_i$ for $i < n$ and sends $e_n$ to $e_1$. So $x^{n-1} v = a_n e_1$, and $e_1 \in U$. Let $t_0 = 1$ and $t_{j+1} = t_j^2 + 1$, so that $y^j e_1 = e_{t_j}$, and $t_0 < t_1 < t_2 < \dots$. For $m \geq 1$ choose $j$ with $t_j \geq m$. Then $x^{t_j - m} y^j e_1 = e_m$. So $U$ contains every $e_m$, and $U = V$.
@@ -33,7 +33,7 @@ Faithful. Let $s(i) = i - 1$ and $q(i) = i^2 + 1$, as polynomials in $\mathbb{Z}
 
 We claim that distinct words $u \neq w$ have $p_u \neq p_w$. Suppose not, and take a pair with $p_u = p_w$ and the least total length. Neither word is empty: a word $x^j$ with $j \geq 1$ gives $i - j$, and a word with a $y$ gives degree at least $2$. If both start with $x$, say $u = x u'$ and $w = x w'$, then $p_{u'} - 1 = p_{w'} - 1$. If both start with $y$, then $p_{u'}^2 + 1 = p_{w'}^2 + 1$, so $(p_{u'} - p_{w'})(p_{u'} + p_{w'}) = 0$. Here $p_{u'} + p_{w'} \neq 0$, since both are monic, so $p_{u'} = p_{w'}$. In both cases $(u', w')$ is a shorter pair, a contradiction.
 
-So let $u = x u'$ and $w = y w'$, with $A = p_{u'}$ and $B = p_{w'}$. Then $A - 1 = B^2 + 1$. If $u'$ has no letter $y$, then $A$ has degree $1$, while $B^2 + 2$ has degree at least $2$. Otherwise $u' = x^j y u''$ with $j \geq 0$, and $A = C^2 + 1 - j$ with $C = p_{u''}$. Then $(C - B)(C + B) = j + 1$. The factor $C + B$ has degree at least $1$, since $C$ and $B$ are monic, and $C - B \neq 0$, since $j + 1 \neq 0$. So the left side has degree at least $1$, and the right side is a nonzero constant, a contradiction.
+So, after we exchange $u$ and $w$ if necessary, let $u = x u'$ and $w = y w'$, with $A = p_{u'}$ and $B = p_{w'}$. Then $A - 1 = B^2 + 1$. If $u'$ has no letter $y$, then $A$ has degree $1$, while $B^2 + 2$ has degree at least $2$. Otherwise $u' = x^j y u''$ with $j \geq 0$, and $A = C^2 + 1 - j$ with $C = p_{u''}$. Then $(C - B)(C + B) = j + 1$. The factor $C + B$ has degree at least $1$, since $C$ and $B$ are monic, and $C - B \neq 0$, since $j + 1 \neq 0$. So the left side has degree at least $1$, and the right side is a nonzero constant, a contradiction.
 
 Now let $f = \sum_w c_w w$ be a nonzero element, a finite sum over distinct words with $c_w \neq 0$, and let $L$ be the largest length of these words. The polynomials $p_w$ are pairwise distinct, so their pairwise differences have finitely many roots. Choose $i > L$ outside these roots. Then $f e_i = \sum_w c_w e_{p_w(i)}$ is a sum over distinct basis vectors with nonzero coefficients, so $f e_i \neq 0$.
 :::

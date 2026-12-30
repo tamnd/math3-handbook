@@ -247,6 +247,7 @@ func TestSplitCases(t *testing.T) {
 		t.Fatal("(5 - (1 - 2i) u)(5 + (1 - 2i) u) is not 0")
 	}
 	// b = 3: no zero divisor with integer coordinates in [-2, 2]
+	// region search
 	C, _ := NewCyclic(G, q(3, 1))
 	found := 0
 	for a0 := int64(-2); a0 <= 2; a0++ {
@@ -262,6 +263,7 @@ func TestSplitCases(t *testing.T) {
 			}
 		}
 	}
+	// endregion
 	if found != 0 {
 		t.Fatalf("%d zero divisors for b = 3", found)
 	}

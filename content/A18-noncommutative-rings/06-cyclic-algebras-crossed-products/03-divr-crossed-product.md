@@ -8,10 +8,10 @@ From a field $K$, a finite group $G$ of automorphisms and a function $c$ on pair
 
 In this section $K$ is a field, $G$ a finite group of automorphisms of $K$ with $n = \lvert G \rvert$, and $F = K^G$. So $[K : F] = n$ by @thm:divr-artin.
 
-::: definition def:divr-crossed-product (Factor set and crossed product)
-A **factor set** for $G$ is a function $c : G \times G \to K^\times$ with
+::: definition def:divr-crossed-product (Factor set and crossed product) {lean="none: Mathlib has group cohomology but no crossed product algebra (K, G, c) of a field"}
+A *factor set* for $G$ is a function $c : G \times G \to K^\times$ with
 $$ c(\sigma, \tau) \, c(\sigma\tau, \rho) = \sigma\bigl(c(\tau, \rho)\bigr) \, c(\sigma, \tau\rho) \qquad \text{for all } \sigma, \tau, \rho \in G . $$ {#eq:divr-cocycle}
-The **crossed product** $(K, G, c)$ is the vector space over $K$ with a basis $u_\sigma$, one for each $\sigma \in G$, and the product
+The *crossed product* $(K, G, c)$ is the vector space over $K$ with a basis $u_\sigma$, one for each $\sigma \in G$, and the product
 $$ (a \, u_\sigma)(b \, u_\tau) = a \, \sigma(b) \, c(\sigma, \tau) \, u_{\sigma\tau} \qquad (a, b \in K) , $$ {#eq:divr-crossed-rule}
 extended to sums by the distributive laws.
 :::
@@ -43,7 +43,7 @@ Let $e = c(1, 1)^{-1} u_1$. By @eq:divr-crossed-rule and @eq:divr-c-one,
 $$ e \, (b u_\tau) = c(1, 1)^{-1} \, b \, c(1, \tau) \, u_\tau = b u_\tau , \qquad (b u_\tau) \, e = b \, \tau\bigl(c(1, 1)\bigr)^{-1} c(\tau, 1) \, u_\tau = b u_\tau . $$
 So $e$ is the identity of $(K, G, c)$. The map $a \mapsto a e$ is a one to one ring homomorphism from $K$, since $(a e)(b e) = a b e$. We write $a$ for $a e$, so that $K \subseteq (K, G, c)$ and $u_1 = c(1, 1)$. This agrees with the $K$-space structure, since $(a e)(b u_\tau) = a b u_\tau$. Also $u_\sigma (a e) = \sigma(a) \, \sigma(c(1, 1))^{-1} c(\sigma, 1) \, u_\sigma = \sigma(a) u_\sigma$ by @eq:divr-c-one. So in $(K, G, c)$
 $$ u_\sigma \, a = \sigma(a) \, u_\sigma \quad (a \in K) , \qquad u_\sigma u_\tau = c(\sigma, \tau) \, u_{\sigma\tau} . $$ {#eq:divr-crossed-rules}
-For $f \in F$ we have $\sigma(f) = f$, so $f$ commutes with each $u_\sigma$ and with $K$. Thus $(K, G, c)$ is an algebra over $F$. The factor set is **normalized** when $c(1, 1) = 1$. Then $u_1 = 1$.
+For $f \in F$ we have $\sigma(f) = f$, so $f$ commutes with each $u_\sigma$ and with $K$. Thus $(K, G, c)$ is an algebra over $F$. The factor set is *normalized* when $c(1, 1) = 1$. Then $u_1 = 1$.
 
 ## The main theorem
 

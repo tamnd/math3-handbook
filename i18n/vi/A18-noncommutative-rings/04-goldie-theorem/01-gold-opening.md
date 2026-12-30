@@ -1,7 +1,7 @@
 ---
 title: "Ma trận trên các số nguyên bên trong ma trận trên các số hữu tỉ"
 source: content/A18-noncommutative-rings/04-goldie-theorem/01-gold-opening.md
-source_hash: "a21af2c5"
+source_hash: "65d0ca1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Vành $M_2(\mathbb{Z})$ không Artin, nhưng nó nằm trong vành đơn Artin $
 Như trong cả cuốn sách, một vành có phần tử đơn vị $1$, một đồng cấu vành giữ nguyên phần tử đó, và “môđun” nghĩa là môđun trái. Một iđêan trái của $R$ là một môđun con của $R$ khi xem $R$ là môđun trái trên chính nó: một nhóm con cộng $L$ với $RL \subseteq L$. Một iđêan phải là một nhóm con cộng $L$ với $LR \subseteq L$, và một iđêan là một iđêan hai phía. Một tính chất có phía mang phía của nó trong tên. Vậy “$R$ là Goldie trái” là một tính chất của $R$ khi xem $R$ là môđun trái trên chính nó.
 
 Với một tập con $X$ của một vành $R$, ta viết
-$$ \ell(X) = \{ r \in R : rx = 0 \text{ với mọi } x \in X \} , \qquad r(X) = \{ r \in R : xr = 0 \text{ với mọi } x \in X \} , $$ {#eq:gold-annihilators}
+$$ \begin{aligned} \ell(X) &= \{ r \in R : rx = 0 \text{ với mọi } x \in X \} , \\ r(X) &= \{ r \in R : xr = 0 \text{ với mọi } x \in X \} , \end{aligned} $$ {#eq:gold-annihilators}
 và $\ell(a) = \ell(\{a\})$, $r(a) = r(\{a\})$ với $a \in R$. Nếu $rx = 0$ với mọi $x \in X$, thì $(sr)x = s(rx) = 0$, nên $\ell(X)$ là một iđêan trái. Tương tự, $r(X)$ là một iđêan phải. Một phần tử $c \in R$ là *chính quy* khi $\ell(c) = 0$ và $r(c) = 0$, tức là khi $c$ không là ước của không ở phía nào. Tích của hai phần tử chính quy là chính quy: nếu $x c d = 0$, thì $x c = 0$, rồi $x = 0$, và phía bên phải cũng vậy.
 
 Môđun không có vài vai trò đặc biệt. Môđun con duy nhất của nó là $0$, và môđun con này được xem là cốt yếu trong nó (@def:gold-essential). Môđun không không phải là môđun đều (@def:gold-uniform), và chiều đều của nó bằng $0$. Vành không là nửa nguyên tố, nhưng vành các thương của nó là vành không, và cuốn sách này không gọi vành không là nửa đơn. Vì vậy, từ @sec:gold-regular trở đi, các định lý giả thiết $R \neq 0$.

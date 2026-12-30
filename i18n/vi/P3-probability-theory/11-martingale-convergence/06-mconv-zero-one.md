@@ -1,7 +1,7 @@
 ---
 title: Luật 0-1 của Lévy
 source: content/P3-probability-theory/11-martingale-convergence/06-mconv-zero-one.md
-source_hash: "8f185dc2"
+source_hash: "f5e5767e"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $(\mathcal{F}_n)$ là một bộ lọc và $A \in \mathcal{F}_\infty$. Khi �
 Áp dụng @thm:mconv-levy-upward cho $X = 1_A$, với $\mathbb{E}[1_A \mid \mathcal{F}_\infty] = 1_A$.
 :::
 
+::: lean prop:mconv-levy-01
+:::
+
 Đây là **luật 0-1 của Lévy**. Nó đúng với mỗi biến cố được quyết định bởi toàn bộ lịch sử, không cần tính độc lập. Khi có tính độc lập, nó cho một chứng minh thứ hai của luật 0-1 Kolmogorov (@thm:indep-kolmogorov-01).
 
 ::: proposition prop:mconv-kolmogorov-01 (Luật 0-1 Kolmogorov qua martingale)
@@ -37,6 +40,9 @@ Cho $X_1, X_2, \ldots$ độc lập và cho $A$ là một biến cố đuôi. Kh
 
 ::: proof
 Đặt $\mathcal{F}_n = \sigma(X_1, \ldots, X_n)$. Khi đó $A \in \sigma(X_{n+1}, X_{n+2}, \ldots)$, σ-đại số này độc lập với $\mathcal{F}_n$ theo bổ đề nhóm (@thm:indep-grouping). Vậy $\mathbb{P}(A \mid \mathcal{F}_n) = \mathbb{P}(A)$ theo @prop:cexp-independent. Ngoài ra $A \in \mathcal{F}_\infty$, nên theo @prop:mconv-levy-01, hằng số $\mathbb{P}(A)$ dần tới $1_A$ hầu chắc chắn. Vậy $1_A$ hầu chắc chắn là một hằng số, và $\mathbb{P}(A)$ bằng $0$ hoặc $1$.
+:::
+
+::: lean prop:mconv-kolmogorov-01
 :::
 
 Hai luật này khác nhau ở điều chúng nói về quỹ đạo của các dự đoán. Trong bình Pólya, dự đoán $\mathbb{P}(A \mid \mathcal{F}_n)$ thay đổi theo các lần rút và cuối cùng dừng lại ở $0$ hoặc $1$. Với một biến cố đuôi của một dãy độc lập, dự đoán không bao giờ thay đổi, nên nó phải bắt đầu ở $0$ hoặc $1$.

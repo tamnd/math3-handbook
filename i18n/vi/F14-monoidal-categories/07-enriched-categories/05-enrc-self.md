@@ -1,7 +1,7 @@
 ---
 title: Một phạm trù làm giàu trên chính nó
 source: content/F14-monoidal-categories/07-enriched-categories/05-enrc-self.md
-source_hash: "4669dab6"
+source_hash: "818126af"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,5 +87,5 @@ Với các hàm thực bị chặn, đây là khoảng cách đều của N3 (@t
 
 ::: check chk:enrc-self
 1. Tìm không gian $[X, Y]$ khi $X = \{\ast\}$ và $Y$ là một không gian mêtric Lawvere bất kỳ.
-2. Tìm đối tensor và tensor của một giá trị chân lý $u$ với một giá trị chân lý $v$.
+2. Tìm đối tensor và tensor của một giá trị chân lý $v$ với một giá trị chân lý $u$.
 :::

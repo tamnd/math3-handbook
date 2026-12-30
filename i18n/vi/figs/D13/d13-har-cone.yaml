@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-har-cone.py in Vietnamese.
+alt:
+  d13-har-cone: "Hai đường thẳng cắt nhau tại gốc tọa độ của mặt phẳng, x_1 + x_2 = 0 đi xuống về bên phải và x_1 - x_2 = 0 đi lên về bên phải, cùng đường thẳng nằm ngang H_0 đi qua gốc tọa độ. Một đường thẳng nằm ngang nét đứt x_2 = 1 cắt hai đường thẳng đó tại các điểm -1 và 1. Gốc tọa độ được ghi là 0."

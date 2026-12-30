@@ -18,6 +18,9 @@ Let $X \in L^2$, and let $Y$ be the orthogonal projection of $X$ on $L^2(\mathca
 By the projection theorem (N6, @thm:lsp-projection, part 3), $Y \in L^2(\mathcal{G})$, so we may take $Y$ to be $\mathcal{G}$-measurable, and $X - Y$ is orthogonal to $L^2(\mathcal{G})$. For $G \in \mathcal{G}$ the indicator $\mathbf{1}_G$ lies in $L^2(\mathcal{G})$, so $\mathbb{E}[(X - Y) \mathbf{1}_G] = 0$, which is @eq:cexp-defining. Finally $Y \in L^2 \subseteq L^1$, since $\mathbb{E}\lvert Y \rvert \le (\mathbb{E}[Y^2])^{1/2}$.
 :::
 
+::: lean thm:cexp-l2-projection
+:::
+
 The projection theorem also says that $Y$ is the nearest point of $L^2(\mathcal{G})$ to $X$. In the language of guesses:
 
 ::: proposition prop:cexp-best-predictor (The best guess in mean square)
@@ -28,6 +31,9 @@ So $\mathbb{E}[X \mid \mathcal{G}]$ has the smallest mean square error among suc
 
 ::: proof
 Let $Y = \mathbb{E}[X \mid \mathcal{G}]$. Then $X - Y$ is orthogonal to $Y - Z \in L^2(\mathcal{G})$, and the formula is Pythagoras for $X - Z = (X - Y) + (Y - Z)$. The last term is $0$ only if $Z = Y$ almost surely.
+:::
+
+::: lean prop:cexp-best-predictor
 :::
 
 For $\mathcal{G} = \sigma(W)$ this is P1, @thm:best-predictor. The table of the opening gives the smallest errors for the σ-algebras $\mathcal{G}_k$. As $\mathcal{G}_k$ grows, $L^2(\mathcal{G}_k)$ grows, so the error can only fall.
@@ -46,6 +52,9 @@ $$ \mathbb{E}[Y \mathbf{1}_G] = \lim_n \mathbb{E}[Y_n \mathbf{1}_G] = \lim_n \ma
 With $G = \Omega$ this shows $\mathbb{E}[Y] = \mathbb{E}[X] < \infty$. So $Y$ is integrable, and $Y$ is a version of $\mathbb{E}[X \mid \mathcal{G}]$.
 
 For a general integrable $X$, write $X = X^+ - X^-$ and put $Y = \mathbb{E}[X^+ \mid \mathcal{G}] - \mathbb{E}[X^- \mid \mathcal{G}]$. Both terms satisfy @eq:cexp-defining, so the difference does too.
+:::
+
+::: lean thm:cexp-existence-l1
 :::
 
 This proof uses only the projection theorem and monotone limits. It is a second proof of N6, @thm:radn-conditional-exists for probabilities, and of P1, @thm:conditional-expectation-exists. John von Neumann ran the argument the other way, and obtained the theorem of Radon and Nikodym from a projection in $L^2$.

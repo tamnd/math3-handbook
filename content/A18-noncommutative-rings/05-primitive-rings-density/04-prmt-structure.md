@@ -22,7 +22,7 @@ Let $R$, $V$ and $D$ be as above.
 
 The map $\pi$ is onto. Let $T \in \operatorname{End}(W_D)$ and let $w_1, \dots, w_m$ be a basis of $W$. By @thm:prmt-density there is $r \in R$ with $r w_i = T w_i$ for all $i$. Then $rW \subseteq W$, so $r \in R_W$, and $\pi(r) = T$. So $R_W / \operatorname{Ann}(W) \cong \operatorname{End}(W_D)$, and $\operatorname{End}(W_D) \cong M_m(D)$ by @eq:prmt-end-matrices for $W$.
 
-3. If $\dim V_D$ is infinite, then $V$ has a subspace $W$ of dimension $m$ for every $m$: take the span of $m$ vectors of a basis (A2, @thm:fld-basis-exists). Part 2 ends the proof.
+3. If $\dim V_D$ is infinite, then for every $m$ the space $V$ has a subspace $W$ of dimension $m$. Choose $v_1, \dots, v_m$ one after another, each outside the span of the earlier ones. That span is not $V$, since it has finite dimension. Take $W$ to be the span of $v_1, \dots, v_m$. Part 2 ends the proof.
 :::
 
 The proofs of @thm:fld-basis-exists and @thm:fld-dimension-invariant in A2 add, subtract and divide by nonzero scalars, and they never use that scalars commute. So they hold word for word for right vector spaces over a division ring, and we use them in this form.
@@ -34,10 +34,10 @@ Let $k$ be a field and $V$ a $k$-space with basis $e_1, e_2, \dots$. Let $R = \o
 :::
 
 ::: figure fig:prmt-structure {fig=a18-prmt-structure width=0.8}
-An element of $\operatorname{End}_k(V)$ for a space $V$ with basis $e_1, e_2, \dots$, as a matrix in which each column has finitely many nonzero entries. For $T \in R_{W_m}$ the first $m$ columns vanish below row $m$, and the upper left corner is the image of $T$ in $M_m(k)$. The corners for $m = 1, 2, 3, 4$ are nested.
+The matrix of an element $T$ of $\operatorname{End}_k(V)$ that lies in $R_{W_m}$ for $m = 1, 2, 3, 4$. The cells marked $0$ are zero, since the first $m$ columns vanish below row $m$. The upper left corner of size $m$ is the image of $T$ in $M_m(k)$, and the four corners are nested.
 :::
 
-When $\dim V_D$ is infinite, @lem:prmt-annihilator gives a strictly descending chain of left ideals. Let $v_1, v_2, \dots$ be independent over $D$, and let $W_m$ be the span of $v_1, \dots, v_m$. Since $v_{m+1} \notin W_m$, there is $r \in \operatorname{Ann}(W_m)$ with $r v_{m+1} \neq 0$, so $r \notin \operatorname{Ann}(W_{m+1})$. So
+When $\dim V_D$ is infinite, @lem:prmt-annihilator gives a strictly descending chain of left ideals. Choose $v_1, v_2, \dots$ one after another so that they are independent over $D$; this uses the axiom of dependent choice. Let $W_m$ be the span of $v_1, \dots, v_m$. Since $v_{m+1} \notin W_m$, there is $r \in \operatorname{Ann}(W_m)$ with $r v_{m+1} \neq 0$, so $r \notin \operatorname{Ann}(W_{m+1})$. So
 $$ \operatorname{Ann}(W_1) \supsetneq \operatorname{Ann}(W_2) \supsetneq \operatorname{Ann}(W_3) \supsetneq \cdots . $$ {#eq:prmt-chain}
 
 ::: proposition prop:prmt-artinian (Left Artinian left primitive rings) {lean="none: Mathlib has IsArtinianRing and IsSimpleRing but no primitive rings"}
@@ -56,7 +56,7 @@ For a ring $R$ the following are equivalent.
 2 gives 1, by @prop:prmt-basic, part 1.
 :::
 
-In particular, a left Artinian ring is left primitive exactly when it is right primitive, since condition 3 has no side. Without a chain condition the two sides differ.
+In particular, a left Artinian ring $R$ is left primitive exactly when it is right primitive. If $R$ is left primitive, then $R \cong M_n(D)$, and the rows of length $n$ over $D$ form a faithful simple right module. Conversely, let $R$ be right primitive. By the right form of @prop:prmt-basic, part 2, $R$ is prime. So $R$ is semiprime, and it is semisimple by @prop:prsr-artinian. By A6, @thm:artw-artin-wedderburn, $R$ is a product of matrix rings over division rings. A product of two nonzero rings is not prime, so there is one factor, and condition 3 holds. Without a chain condition the two sides differ.
 
 ::: theorem thm:prmt-bergman (Bergman's example) {lean="none: stated without proof; Mathlib has no primitive rings"}
 There is a ring that has a faithful simple right module and no faithful simple left module [@bergman1964]. Its opposite ring is left primitive and not right primitive.

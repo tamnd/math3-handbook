@@ -1,12 +1,12 @@
 ---
 title: "Căn bậc hai và căn thức"
 source: content/S15-polynomials-and-quadratic-equations/02-square-roots/index.md
-source_hash: "b8e598ec"
+source_hash: "3427596d"
 translator: agent
 reviewed_by: ""
 ---
 
-Một gia đình muốn có một khu vườn hình vuông với diện tích 50 m². Mỗi cạnh dài bao nhiêu? Cạnh $s$ phải thỏa mãn $s^2 = 50$. Vì $7^2 = 49$, cạnh dài hơn 7 m một chút. Máy tính cho 7.0710678, nhưng số này cũng không chính xác: $7.0710678^2 = 49.99999986\ldots$. Cạnh chính xác là căn bậc hai của 50, viết là $\sqrt{50}$.
+Một gia đình muốn có một khu vườn hình vuông với diện tích 50 m². Mỗi cạnh dài bao nhiêu? Cạnh $s$ phải thỏa mãn $s^2 = 50$. Vì $7^2 = 49$, cạnh dài hơn 7 m một chút. Máy tính cho 7.0710678, nhưng số này cũng không chính xác: $7.0710678^2 = 49.99999983\ldots$. Cạnh chính xác là căn bậc hai của 50, viết là $\sqrt{50}$.
 
 Có một cách thứ hai để nhìn cạnh này. Hãy vẽ hình vuông với bốn đỉnh là bốn điểm của một lưới ô vuông có cạnh 1 m, như trong @fig:surd-opening. Hình vuông nằm nghiêng ở phần (b) gồm 25 hình vuông nhỏ nằm nghiêng, xếp thành 5 hàng, mỗi hàng 5 hình. Mỗi hình vuông nhỏ gồm bốn nửa ô vuông của lưới, nên diện tích của nó là 2 m². Cạnh của nó là đường chéo của một ô vuông của lưới, dài $\sqrt{1^2 + 1^2} = \sqrt{2}$ m. Vậy cạnh của khu vườn gồm 5 cạnh nhỏ: $\sqrt{50} = 5\sqrt{2}$.
 

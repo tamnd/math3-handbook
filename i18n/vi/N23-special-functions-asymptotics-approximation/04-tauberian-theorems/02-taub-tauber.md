@@ -1,7 +1,7 @@
 ---
 title: "Các định lý của Tauber"
 source: content/N23-special-functions-asymptotics-approximation/04-tauberian-theorems/02-taub-tauber.md
-source_hash: "e452afce"
+source_hash: "0cd09493"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,15 @@ $$ \Big| s_N - f \Big( 1 - \frac1N \Big) \Big| \le \frac1N \sum_{n=1}^{N} n |a_n
 $$ s_N - f(x) = \sum_{n=1}^{N} a_n (1 - x^n) - \sum_{n > N} a_n x^n . $$
 Trong tổng thứ nhất, $0 \le 1 - x^n \le n (1 - x) = \frac nN$. Đối với tổng thứ hai, gọi $S$ là cận trên đúng trong @eq:taub-difference, và giả sử $S$ hữu hạn. Khi đó $|a_n| \le \frac Sn \le \frac SN$ với $n > N$, nên giá trị tuyệt đối của tổng không vượt quá $\frac SN \sum_{n \ge 0} x^n = \frac{S}{N (1 - x)} = S$.
 
-::: theorem thm:taub-tauber-first (Định lý thứ nhất của Tauber) {lean="none: Mathlib có định lý Abel về chuỗi lũy thừa và không có định lý đảo nào của định lý này"}
+::: theorem thm:taub-tauber-first (Định lý thứ nhất của Tauber)
 Cho $a_0, a_1, \dots$ là các số phức sao cho $f(x) = \sum_{n \ge 0} a_n x^n$ hội tụ với $0 \le x < 1$ và $f(x) \to s$ khi $x \to 1-$. Nếu $n a_n \to 0$ khi $n \to \infty$ thì $\sum_{n \ge 0} a_n$ hội tụ và có tổng $s$.
 :::
 
 ::: proof
 Cho $N \to \infty$ trong @eq:taub-difference. Cận trên đúng tiến tới 0, vì $n |a_n| \to 0$. Số hạng đầu tiên là trung bình cộng của $N$ số đầu tiên của dãy $n |a_n|$, và các trung bình của một dãy có giới hạn 0 cũng tiến tới 0. Vậy $s_N - f(1 - \frac1N) \to 0$, và $f(1 - \frac1N) \to s$.
+:::
+
+::: lean thm:taub-tauber-first
 :::
 
 Chính bất đẳng thức đó còn cho một sự kiện khác, mà ta cần trong @sec:taub-littlewood. Nếu $n |a_n| \le C$ với mọi $n \ge 1$ thì
@@ -32,7 +35,7 @@ Vậy các trung bình Abel bị chặn cho các tổng riêng bị chặn, ngay
 
 Điều kiện $n a_n \to 0$ là một điều kiện mạnh. Chứng minh dùng trung bình cộng của các số $n a_n$, và hóa ra chính trung bình này mới là điều quan trọng. Tauber đã tự tìm ra điều kiện cần và đủ.
 
-::: theorem thm:taub-tauber-second (Định lý thứ hai của Tauber) {lean="none: Mathlib có định lý Abel về chuỗi lũy thừa và không có định lý đảo nào của định lý này"}
+::: theorem thm:taub-tauber-second (Định lý thứ hai của Tauber)
 Cho $a_0, a_1, \dots$ là các số phức sao cho $f(x) = \sum_{n \ge 0} a_n x^n$ hội tụ với $0 \le x < 1$ và $f(x) \to s$ khi $x \to 1-$. Khi đó $\sum_{n \ge 0} a_n = s$ khi và chỉ khi
 $$ \frac1n \sum_{k=1}^{n} k a_k \to 0 \qquad (n \to \infty) . $$ {#eq:taub-tauber-mean}
 :::
@@ -50,6 +53,9 @@ $$ f(x) - a_0 = \sum_{k=1}^{\infty} \frac{w_k}{k (k + 1)} \, x^k + (1 - x) \sum_
 *Điều kiện là cần.* Giả sử $s_n \to s$. Khi đó
 $$ \frac{w_n}{n} = \frac1n \sum_{k=1}^{n} k (s_k - s_{k-1}) = s_n - \frac1n \sum_{k=0}^{n-1} s_k , $$
 và cả hai phần ở vế phải đều tiến tới $s$.
+:::
+
+::: lean thm:taub-tauber-second
 :::
 
 ::: example ex:taub-powers-of-two (Các số hạng tại lũy thừa của 2)
@@ -70,9 +76,12 @@ Bây giờ ta lấy thêm dấu: $a_n = \frac{(-1)^k}{k}$ tại $n = 2^k$. Chu�
 
 Điều kiện của định lý thứ hai là cần và đủ, nhưng khó kiểm tra: ta phải biết tất cả các tổng $\sum_{k \le n} k a_k$. Ta muốn có một điều kiện đọc được ngay từ độ lớn của từng số hạng. Tốt nhất là phát biểu điều kiện đó cho các hàm. Biến là $u = \ln t$, như trong @sec:taub-opening.
 
-::: definition def:taub-slowly-decreasing (Hàm giảm chậm) {lean="none: Mathlib không có khái niệm hàm giảm chậm"}
+::: definition def:taub-slowly-decreasing (Hàm giảm chậm)
 Hàm $h \colon \mathbb{R} \to \mathbb{R}$ là một **hàm giảm chậm** (slowly decreasing function) tại $+\infty$ nếu với mỗi $\varepsilon > 0$ có $\delta > 0$ và $X$ sao cho
 $$ h(y) - h(x) \ge -\varepsilon \qquad \text{khi } X \le x \le y \le x + \delta . $$
+:::
+
+::: lean def:taub-slowly-decreasing
 :::
 
 Bất đẳng thức này chỉ có một phía. Hàm có thể nhảy lên một lượng bất kỳ, nhưng không được đi xuống quá $\varepsilon$ trong một khoảng có độ dài $\delta$. Mỗi hàm không giảm là giảm chậm, và mỗi hàm liên tục đều trên một nửa đường thẳng $[X, \infty)$ nào đó cũng vậy. @fig:taub-slowly cho thấy một hàm giảm chậm có vô hạn bước nhảy và không có giới hạn.

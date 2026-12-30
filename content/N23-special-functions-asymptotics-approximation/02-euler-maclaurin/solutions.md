@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:eums-stirling
 1. $\frac{1}{360 \cdot 10^3} \sec^4 \frac\pi4 = \frac{4}{360000} = 1.1 \cdot 10^{-5}$.
 2. By $\binom{2n}{n} 4^{-n} = \frac{\Gamma(n + 1/2)}{\sqrt\pi \, \Gamma(n + 1)}$ and @cor:eums-ratio with $a = \frac12$, $b = 1$, the limit is $\frac{1}{\sqrt\pi}$.
-3. $\Gamma(2 + it)$ is larger, by a factor of about $|t|^{3}$. The exponential factors are the same.
+3. $\Gamma(2 + it)$ is larger in absolute value, by a factor of about $|t|^{3}$. The exponential factors are the same.
 :::
 
 ::: answer chk:eums-divergence

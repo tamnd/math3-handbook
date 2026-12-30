@@ -1,7 +1,7 @@
 ---
 title: Phép chia nhiều chữ số trên giấy
 source: content/S4-big-numbers/06-long-division/02-ldiv-written.md
-source_hash: "c75e2fab"
+source_hash: "f6a879bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Mỗi vòng bốn bước là một dòng của @fig:s4-ldiv-share. Chia là chi
 ## Thêm hai phép chia
 
 ::: example ex:ldiv-168-paper (Không có chữ số nào trên hàng đầu tiên)
-Tính $168 \div 7$ trên giấy. Hãy nhìn @fig:s4-ldiv-steps (a). 1 trăm thì quá ít cho 7, nên ta không viết chữ số nào trên chữ số 1. Thay vào đó ta bắt đầu với 16 chục. Chia: $16 \div 7 = 2$, vì $7 \times 2 = 14$ và $7 \times 3 = 21$ thì quá lớn. Viết 2 ở trên chữ số 6. Nhân: 14. Trừ: $16 - 14 = 2$. Hạ 8: 28. Chia: $28 \div 7 = 4$. Nhân: 28. Trừ: 0. Vậy $168 \div 7 = 24$.
+Tính $168 \div 7$ trên giấy. Hãy nhìn @fig:s4-ldiv-steps (a). 1 trăm thì quá ít cho 7, nên ta không viết chữ số nào trên chữ số 1. Thay vào đó ta bắt đầu với 16 chục. Chia: $16 \div 7 = 2 \text{ r } 2$, vì $7 \times 2 = 14$ và $7 \times 3 = 21$ thì quá lớn. Viết 2 ở trên chữ số 6. Nhân: 14. Trừ: $16 - 14 = 2$. Hạ 8: 28. Chia: $28 \div 7 = 4$. Nhân: 28. Trừ: 0. Vậy $168 \div 7 = 24$.
 :::
 
 ::: figure fig:s4-ldiv-steps {fig=s4-ldiv-steps width=0.85}
@@ -54,7 +54,7 @@ Hai phép chia nhiều chữ số. (a) $168 \div 7 = 24$: không có chữ số 
 :::
 
 ::: example ex:ldiv-757-paper (Cuối cùng có số dư)
-Tính $757 \div 4$ trên giấy, như trong @fig:s4-ldiv-steps (b). Chia: $7 \div 4 = 1$; nhân: 4; trừ: 3; hạ 5: 35. Chia: $35 \div 4 = 8$; nhân: 32; trừ: 3; hạ 7: 37. Chia: $37 \div 4 = 9$; nhân: 36; trừ: 1. Không còn chữ số nào, nên 1 là số dư: $757 \div 4 = 189 \text{ r } 1$.
+Tính $757 \div 4$ trên giấy, như trong @fig:s4-ldiv-steps (b). Chia: $7 \div 4 = 1 \text{ r } 3$; nhân: 4; trừ: 3; hạ 5: 35. Chia: $35 \div 4 = 8 \text{ r } 3$; nhân: 32; trừ: 3; hạ 7: 37. Chia: $37 \div 4 = 9 \text{ r } 1$; nhân: 36; trừ: 1. Không còn chữ số nào, nên 1 là số dư: $757 \div 4 = 189 \text{ r } 1$.
 :::
 
 ::: pitfall pit:ldiv-rest-too-big (Số còn lại phải nhỏ hơn số chia)

@@ -1,7 +1,7 @@
 ---
 title: "Hai lý thuyết cùng một lúc"
 source: content/F8-model-theory/02-compactness-uses/06-cpct-joint.md
-source_hash: "7b494049"
+source_hash: "c2355e19"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ với mỗi $\mathcal{L}$-công thức $\varphi(x)$ và mỗi bộ hữu hạn $
 
 ::: proof
 Giả thiết nói rằng phép bao hàm của $A$ vào $N$ là một ánh xạ sơ cấp bộ phận từ $\mathfrak{M}$ tới $\mathfrak{N}$ (@def:mstr-partial-elementary). Vậy @thm:mstr-extend-map cho $\mathfrak{K}$ và $g$. Bốn bước của phương pháp nằm trong chứng minh của định lý đó. Nếu $\mathfrak{A} \preccurlyeq \mathfrak{M}$ và $\mathfrak{A} \preccurlyeq \mathfrak{N}$, thì cả hai vế của sự tương đương đều nói $\mathfrak{A} \models \varphi(a)$.
+:::
+
+::: lean thm:cpct-amalgamation
 :::
 
 @fig:cpct-amalgam cho thấy dạng mà ta dùng nhiều nhất của định lý. Nếu ta được cho các phép nhúng của $\mathfrak{A}$ thay cho các phép bao hàm, ta đổi tên các phần tử.
@@ -52,6 +55,9 @@ Ta lặp lại chứng minh của @thm:mstr-extend-map và để ý đến các 
 Theo tính compact, tập $\Sigma$ có một mô hình. Ta có thể lấy thu hẹp của mô hình ấy về $\mathcal{L}_2$ là một mở rộng sơ cấp $\mathfrak{N}'$ của $\mathfrak{N}$, và $g(m)$ là giá trị của $d_m$. Vì $\Sigma$ chứa $\varphi(d_m)$ hoặc $\neg \varphi(d_m)$ với mỗi $\mathcal{L}_0$-công thức, ánh xạ $g$ là $\mathcal{L}_0$-sơ cấp.
 :::
 
+::: lean lem:cpct-two-languages
+:::
+
 ::: theorem thm:cpct-robinson (Định lý Robinson về tính phi mâu thuẫn chung)
 Cho $T_1$ là một $\mathcal{L}_1$-lý thuyết và $T_2$ là một $\mathcal{L}_2$-lý thuyết, mỗi lý thuyết đều có một mô hình. Cho $T_0$ là một lý thuyết đầy đủ trong $\mathcal{L}_0 = \mathcal{L}_1 \cap \mathcal{L}_2$ với $T_1 \models T_0$ và $T_2 \models T_0$. Khi đó $T_1 \cup T_2$ có một mô hình.
 :::
@@ -65,6 +71,9 @@ $$ M_0 \xrightarrow{g_0} N_1 \xrightarrow{h_0} M_1 \xrightarrow{g_1} N_2 \xright
 Các $\mathfrak{M}_i$ tạo thành một xích sơ cấp trong ngôn ngữ $\mathcal{L}_1$, và các $\mathfrak{N}_i$ tạo thành một xích sơ cấp trong $\mathcal{L}_2$. Cho $\mathfrak{M}$ và $\mathfrak{N}$ là các hợp. Theo @thm:mstr-elementary-chain, $\mathfrak{M}$ là một mô hình của $T_1$ và $\mathfrak{N}$ là một mô hình của $T_2$. Với $m \in M_i$ ta có $g_{i + 1}(m) = g_{i + 1}(h_i(g_i(m))) = g_i(m)$. Vậy các $g_i$ ghép lại thành một ánh xạ $g \colon M \to N$. Ánh xạ này là toàn ánh, vì mỗi $n \in N_{i + 1}$ là giá trị của $g_{i + 1}$ tại $h_i(n)$. Mỗi $g_i$ là đơn ánh và tương thích với các ký hiệu của $\mathcal{L}_0$. Vậy $g$ là một đẳng cấu giữa các thu hẹp về $\mathcal{L}_0$.
 
 Bây giờ với mỗi ký hiệu của $\mathcal{L}_2$ không thuộc $\mathcal{L}_1$, ta cho nó trên $M$ ý nghĩa mà nó có trên $N$, chuyển về bằng $g^{-1}$. Kết quả là một cấu trúc cho $\mathcal{L}_1 \cup \mathcal{L}_2$. Thu hẹp của nó về $\mathcal{L}_1$ là $\mathfrak{M}$, và thu hẹp của nó về $\mathcal{L}_2$ đẳng cấu với $\mathfrak{N}$ qua $g$. Vậy đó là một mô hình của $T_1 \cup T_2$.
+:::
+
+::: lean thm:cpct-robinson
 :::
 
 Từng ánh xạ $g_i$ riêng lẻ không nhất thiết là toàn ánh. Chỉ nhờ việc tiến lùi giữa hai xích mà hợp của các $g_i$ là toàn ánh.

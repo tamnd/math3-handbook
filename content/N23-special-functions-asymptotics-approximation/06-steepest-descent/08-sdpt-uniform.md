@@ -10,7 +10,7 @@ For $a = 0$ the same theorem with $\mu = 2$ gives $I(0, x) \sim \frac{g(0)}2 \sq
 
 An expansion with a parameter $a$ is a **uniform asymptotic expansion** for $a$ in a set if the constants in its error terms do not depend on $a$. To get one we have to use a function that can describe the change from one form to the other. Here this is $\operatorname{erfc}$ (@def:gmfn-erf).
 
-::: theorem thm:sdpt-uniform-erfc (A saddle point near an end point) {lean="none: Mathlib has no name for the error function"}
+::: theorem thm:sdpt-uniform-erfc (A saddle point near an end point)
 Let $g \colon [0, \infty) \to \mathbb{C}$ be twice continuously differentiable with $|g''| \le M$. Then for all $x > 0$ and all $a \ge 0$
 $$ \int_a^\infty g(t) \, e^{-xt^2} \, dt = \frac{g(0)}2 \sqrt{\frac\pi x} \, \operatorname{erfc}(a \sqrt x) + \frac{g(a) - g(0)}{2ax} \, e^{-xa^2} + E , $$ {#eq:sdpt-uniform-erfc}
 $$ |E| \le \frac{\sqrt\pi \, M}{8} \, x^{-3/2} \, e^{-xa^2} . $$
@@ -22,6 +22,9 @@ For $t \ge 0$ let $h(t) = \int_0^1 g'(st) \, ds$. Then $g(t) = g(0) + t \, h(t)$
 $$ \int_a^\infty h(t) \, t \, e^{-xt^2} \, dt = \frac{h(a)}{2x} \, e^{-xa^2} + \frac{1}{2x} \int_a^\infty h'(t) \, e^{-xt^2} \, dt $$
 by integration by parts, since $h(t) \, e^{-xt^2} \to 0$ for $t \to \infty$. The first term on the right is the second one of @eq:sdpt-uniform-erfc, and the last term is $E$. With $t = a + s$ we have $t^2 \ge a^2 + s^2$. So
 $$ |E| \le \frac{M}{4x} \int_a^\infty e^{-xt^2} \, dt \le \frac{M}{4x} \, e^{-xa^2} \int_0^\infty e^{-xs^2} \, ds = \frac{\sqrt\pi \, M}{8} \, x^{-3/2} \, e^{-xa^2} . $$
+:::
+
+::: lean thm:sdpt-uniform-erfc
 :::
 
 The bound for $E$ holds for all $a \ge 0$ at the same time, and there is no condition on $a\sqrt x$. If $a \sqrt x$ is large, then $\operatorname{erfc}(a\sqrt x) \approx \frac{e^{-xa^2}}{a\sqrt{\pi x}}$ (@prop:gmfn-erfc-bounds). The first two terms then have the sum of @eq:sdpt-simple. If we repeat the step with $h'$ in place of $g$, we get further terms with $\operatorname{erfc}$ and $e^{-xa^2}$. @fig:sdpt-uniform compares the formulas for one $x$.

@@ -122,16 +122,22 @@ Since $1, i, j, ij$ are independent and $2 \neq 0$, $y^2 \in F$ exactly when $y_
 ::: solution exr:divr-zero-divisor-search
 1. $5 = N(1 + 2i)$. With $u' = (1 + 2i)^{-1} u = \tfrac15 (1 - 2i) u$ we have $u'^2 = N(\tfrac15(1 - 2i)) \cdot 5 = 1$, so $(1 - u')(1 + u') = 0$. Multiplied by $25$:
 $$ \bigl(5 - (1 - 2i) u\bigr)\bigl(5 + (1 - 2i) u\bigr) = 25 - (1 - 2i)(1 + 2i) \cdot 5 = 0 . $$
-2. The test `TestSplitCases` in `examples/A18/cyclic` runs over the $5^4 = 625$ elements and finds no zero divisor. Its core is the loop below; `IsZeroDivisor` tests whether the matrix of $y \mapsto x y$ over $\mathbb{Q}$ has determinant $0$.
+2. The test `TestSplitCases` in `examples/A18/cyclic` runs over the $5^4 = 625$ elements and finds no zero divisor. Its core is the loop below. Here `G` is $\mathbb{Q}(i)$ with complex conjugation, `q(3, 1)` is the rational number $3$, and `IsZeroDivisor` tests whether the matrix of $y \mapsto x y$ over $\mathbb{Q}$ has determinant $0$.
 
-```go
-G, _ := NewField([]int64{1, 0}, []int64{0, -1}) // X^2 + 1, sigma(X) = -X
-C, _ := NewCyclic(G, big.NewRat(3, 1))
-for a0 := int64(-2); a0 <= 2; a0++ { // and a1, b0, b1 in the same way
-    z := C.Zero()
-    z[0], z[1] = G.FromInts(a0, a1), G.FromInts(b0, b1)
-    if !C.IsZero(z) && C.IsZeroDivisor(z) {
-        found++
+```go file=examples/A18/cyclic/cyclic_test.go region=search
+C, _ := NewCyclic(G, q(3, 1))
+found := 0
+for a0 := int64(-2); a0 <= 2; a0++ {
+    for a1 := int64(-2); a1 <= 2; a1++ {
+        for b0 := int64(-2); b0 <= 2; b0++ {
+            for b1 := int64(-2); b1 <= 2; b1++ {
+                z := C.Zero()
+                z[0], z[1] = G.FromInts(a0, a1), G.FromInts(b0, b1)
+                if !C.IsZero(z) && C.IsZeroDivisor(z) {
+                    found++
+                }
+            }
+        }
     }
 }
 ```

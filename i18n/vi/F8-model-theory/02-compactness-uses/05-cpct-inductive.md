@@ -1,7 +1,7 @@
 ---
 title: "Xích và các câu “với mọi, tồn tại”"
 source: content/F8-model-theory/02-compactness-uses/05-cpct-inductive.md
-source_hash: "b8fccdfb"
+source_hash: "f74afb27"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một *câu $\forall\exists$* có dạng $\forall x \, \exists y \, \theta(x, y)
 Một **lý thuyết quy nạp** là một lý thuyết có cùng các mô hình như một tập câu $\forall\exists$ nào đó.
 :::
 
+::: lean def:cpct-inductive-theory
+:::
+
 Phần lớn các tiên đề của đại số có dạng này. Các câu “mỗi phần tử có một nghịch đảo”, “mỗi đa thức bậc 3 có một nghiệm” và “giữa hai điểm có một điểm thứ ba” là những ví dụ. Vậy các lý thuyết của nhóm, của trường, của trường đóng đại số và của thứ tự trù mật đều là lý thuyết quy nạp.
 
 ::: theorem thm:cpct-chang-los-suszko (Chang, Łoś và Suszko)
@@ -24,6 +27,9 @@ Với một $\mathcal{L}$-lý thuyết $T$, các điều kiện sau tương đư
 1. Lý thuyết $T$ là một lý thuyết quy nạp.
 2. Hợp của mỗi xích $(\mathfrak{M}_i)_{i \in I}$ gồm các mô hình của $T$, với thứ tự tuyến tính $I$ khác rỗng tùy ý, là một mô hình của $T$.
 3. Hợp của mỗi xích $\mathfrak{M}_0 \subseteq \mathfrak{M}_1 \subseteq \mathfrak{M}_2 \subseteq \cdots$ gồm các mô hình của $T$ là một mô hình của $T$.
+:::
+
+::: lean thm:cpct-chang-los-suszko
 :::
 
 Các cấu trúc của những xích này chỉ là cấu trúc con của nhau. Nếu chúng là cấu trúc con sơ cấp của nhau, thì với mỗi lý thuyết $T$, hợp của một xích các mô hình của $T$ sẽ là một mô hình của $T$ (@thm:mstr-elementary-chain).
@@ -38,6 +44,9 @@ Cho $\mathfrak{M}$ là một mô hình của $T_{\forall\exists}$. Khi đó có 
 *Cấu trúc $\mathfrak{N}$.* Lấy các tên cho các phần tử của $M$. Cho $\Sigma$ gồm $T$ và mọi câu phổ dụng của $\mathcal{L}(M)$ đúng trong $\mathfrak{M}_M$. Trong một phần hữu hạn của $\Sigma$, các câu thuộc loại thứ hai gộp lại tương đương với một câu $\psi(m)$, với một công thức phổ dụng $\psi(x)$ và một bộ $m$ gồm các phần tử khác nhau. Nếu $T \cup \{\psi(m)\}$ không có mô hình, thì $T \models \forall x \, \neg \psi(x)$ theo @lem:mstr-new-constants. Câu này tương đương với một câu $\forall\exists$, nên nó sẽ đúng trong $\mathfrak{M}$. Nhưng $\mathfrak{M} \models \psi(m)$. Theo tính compact, tập $\Sigma$ có một mô hình. Một câu không có lượng từ tương đương với một câu phổ dụng, nên sơ đồ nguyên tử của $\mathfrak{M}$ đúng trong mô hình này. Theo @prop:mstr-diagram, ta có thể lấy mô hình ấy là một mở rộng $\mathfrak{N}$ của $\mathfrak{M}$.
 
 *Cấu trúc $\mathfrak{M}'$.* Lấy các tên cho các phần tử của $N$, và cho $\Sigma'$ là $\operatorname{Diag}_{\mathrm{el}}(\mathfrak{M}) \cup \operatorname{Diag}(\mathfrak{N})$, trong đó mỗi phần tử của $M$ có cùng một tên trong cả hai tập. Trong một phần hữu hạn, các câu của $\operatorname{Diag}(\mathfrak{N})$ có hội là $\theta(m, n)$ không có lượng từ, trong đó $m$ là một bộ trong $M$ và $n$ là một bộ gồm các phần tử khác nhau của $N \setminus M$. Vậy $\mathfrak{N} \models \exists y \, \theta(m, y)$. Nếu câu này sai trong $\mathfrak{M}$, thì câu phổ dụng $\forall y \, \neg \theta(m, y)$ sẽ thuộc $\Sigma$, và nó sẽ đúng trong $\mathfrak{N}$, mâu thuẫn. Do đó $\mathfrak{M} \models \exists y \, \theta(m, y)$, và có một bộ $n'$ trong $M$ với $\mathfrak{M} \models \theta(m, n')$. Cho các tên của $n$ nhận các giá trị $n'$. Khi đó $\mathfrak{M}$ thỏa mãn phần hữu hạn. Theo tính compact, tập $\Sigma'$ có một mô hình. Theo @prop:mstr-diagram, áp dụng cho $\mathfrak{N}$, ta có thể lấy mô hình ấy là một mở rộng $\mathfrak{M}'$ của $\mathfrak{N}$ trong đó giá trị của mỗi tên là chính phần tử mang tên đó. Sơ đồ sơ cấp của $\mathfrak{M}$ đúng trong mở rộng này, nên $\mathfrak{M} \preccurlyeq \mathfrak{M}'$.
+:::
+
+::: lean lem:cpct-sandwich
 :::
 
 ::: figure fig:cpct-sandwich {fig=f8-cpct-sandwich width=0.95}

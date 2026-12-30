@@ -1,7 +1,7 @@
 ---
 title: "Bản đồ và mô hình: hình vẽ theo tỉ lệ"
 source: content/S9-ratio-and-rate/10-scale-drawings/index.md
-source_hash: "625e55c5"
+source_hash: "61f82e9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,4 +31,4 @@ Sau chương này bạn có thể:
 
 ## Trước khi bắt đầu
 
-Bạn cần [[equivalent-ratios|các tỉ số bằng nhau]], [[double-number-line|trục số kép]] (@sec:two-scales) và phương trình $y = k \times x$ (@prop:prp-equation). Bạn cũng cần các đơn vị độ dài: 10 mm trong 1 cm, 100 cm trong 1 m và 1000 m trong 1 km. Mục 4 dùng diện tích của một hình chữ nhật và thể tích của một hình hộp (S6).
+Bạn cần [[equivalent-ratios|các tỉ số bằng nhau]], [[double-number-line|trục số kép]] (@sec:two-scales) và phương trình $y = k \times x$ (@prop:prp-equation). Bạn cũng cần các đơn vị độ dài: 10 mm trong 1 cm, 100 cm trong 1 m và 1000 m trong 1 km. Mục 4 dùng diện tích của một hình chữ nhật và thể tích của một hình hộp (S7).

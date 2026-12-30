@@ -1,7 +1,7 @@
 ---
 title: "Một thuật toán tốt như mọi thuật toán khác"
 source: content/D14-computational-complexity/02-np-revisited/07-npcr-universal-search.md
-source_hash: "230bb14d"
+source_hash: "b8186e76"
 translator: agent
 reviewed_by: ""
 ---

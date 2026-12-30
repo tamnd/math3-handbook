@@ -1,7 +1,7 @@
 ---
 title: "Sóng trong thế giới quanh ta"
 source: content/S19-trigonometry/07-waves/05-wav-models.md
-source_hash: "7bd31d74"
+source_hash: "86b3f11c"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Nước trong một bến cảng ven biển dâng lên và rút xuống khoảng
 
 Gọi $t$ là thời gian tính bằng giờ sau nửa đêm. Khi đó $M = 4.6$ và $m = 0.8$, nên $A = 1.9$ và $D = 2.7$. Từ nước lớn đến nước ròng là nửa chu kỳ, $6.2$ giờ, nên $T = 12.4$ và $B = \frac{2\pi}{12.4}$. Độ sâu lớn nhất tại $t = 3$, nên ta dùng côsin với $h = 3$:
 $$ d(t) = 2.7 + 1.9\cos\frac{2\pi(t - 3)}{12.4} . $$
-Lúc giữa trưa, $t = 12$ và máy tính cho $d(12) \approx 2.7 + 1.9 \cdot (-0.152) \approx 2.41$ m. Nước đang dâng: nước ròng là lúc 9 giờ 12, và lần nước lớn tiếp theo là tại $15.4$ giờ, tức là lúc 15 giờ 24. @fig:wav-tide vẽ mô hình trong một ngày.
+Lúc giữa trưa, $t = 12$ và máy tính cho $d(12) \approx 2.7 + 1.9 \cdot (-0.151) \approx 2.41$ m. Nước đang dâng: nước ròng là lúc 9 giờ 12, và lần nước lớn tiếp theo là tại $15.4$ giờ, tức là lúc 15 giờ 24. @fig:wav-tide vẽ mô hình trong một ngày.
 :::
 
 ::: figure fig:wav-tide {fig=s19-wav-tide width=0.85}

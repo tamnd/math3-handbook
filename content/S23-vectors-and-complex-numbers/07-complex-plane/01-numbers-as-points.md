@@ -11,7 +11,7 @@ The **complex plane** is a plane with a coordinate system in which the complex n
 ::: lean def:plane-complex-plane
 :::
 
-The points of the real axis are the numbers $a + 0i = a$, so the real axis is the number line of earlier volumes. The points of the imaginary axis are the purely imaginary numbers $0 + bi = bi$. The number $0$ is the origin, $1$ is the point $(1, 0)$ and $i$ is the point $(0, 1)$ (@fig:plane-points). Each complex number is one point, and each point is one complex number. So we often say "the point $z$" for the point of the complex number $z$.
+The points of the real axis are the numbers $a + 0i = a$, so the real axis is the number line of earlier volumes. The points of the imaginary axis are the numbers $0 + bi = bi$: the number $0$ and the purely imaginary numbers. The number $0$ is the origin, $1$ is the point $(1, 0)$ and $i$ is the point $(0, 1)$ (@fig:plane-points). Each complex number is one point, and each point is one complex number. So we often say "the point $z$" for the point of the complex number $z$.
 
 ::: figure fig:plane-points {fig=s23-plane-points width=0.62}
 The complex plane. The number $3 + 2i$ is the point $(3, 2)$: go 3 along the real axis and 2 up. The real number $-1$ lies on the real axis, and the purely imaginary number $3i$ lies on the imaginary axis.

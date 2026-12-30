@@ -1,7 +1,7 @@
 ---
 title: "Tỉ số độ dài và tỉ số diện tích"
 source: content/S16-euclidean-geometry/06-similar-triangles/06-smr-area.md
-source_hash: "7fa376c7"
+source_hash: "5511a9b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Một tam giác có các cạnh dài gấp đôi thì không có diện tích g�
 :::
 
 ::: remark rem:smr-polygons-area (Các hình đồng dạng khác)
-Mọi đa giác đều có thể chia thành các tam giác bằng các đường chéo kẻ từ một đỉnh. Nếu hai đa giác đồng dạng với tỉ số $k$ thì các tam giác tương ứng cũng đồng dạng với tỉ số $k$, nên mỗi diện tích thay đổi theo $k^2$, và tổng của chúng cũng vậy. Với các hình khối, cùng ý tưởng đó cho $k^3$: một hình lập phương có cạnh gấp đôi được tạo thành từ $2^3 = 8$ hình lập phương có kích thước ban đầu.
+Mọi đa giác đều có thể chia thành các tam giác bằng các đường chéo (@rem:ara-diagonal). Nếu hai đa giác đồng dạng với tỉ số $k$ thì các tam giác tương ứng cũng đồng dạng với tỉ số $k$, nên mỗi diện tích thay đổi theo $k^2$, và tổng của chúng cũng vậy. Với các hình khối, cùng ý tưởng đó cho $k^3$: một hình lập phương có cạnh gấp đôi được tạo thành từ $2^3 = 8$ hình lập phương có kích thước ban đầu.
 :::
 
 ::: check chk:smr-area

@@ -10,10 +10,13 @@ The last move reads the table from right to left. This is allowed only if no oth
 
 This chapter answers both questions. It works with the largest class of functions for which the integral makes sense near each finite point.
 
-::: definition def:lopc-transform (Transform of a locally integrable function) {lean="none: Mathlib has the Mellin transform as mellin and no Laplace transform as a limit over [0, T]"}
+::: definition def:lopc-transform (Transform of a locally integrable function)
 A function $f \colon [0, \infty) \to \mathbb{C}$ is *locally integrable* if it is measurable and $\int_0^T |f(t)| \, dt < \infty$ for each $T > 0$. Let $f$ be locally integrable, and let $s \in \mathbb{C}$. If the limit
 $$ F(s) = \mathcal{L}f(s) = \lim_{T \to \infty} \int_0^T e^{-st} f(t) \, dt $$ {#eq:lopc-transform}
 exists in $\mathbb{C}$, we say that the transform *converges* at $s$. If $\int_0^\infty e^{-t \operatorname{Re} s} |f(t)| \, dt < \infty$, it *converges absolutely* at $s$.
+:::
+
+::: lean def:lopc-transform
 :::
 
 Absolute convergence implies convergence. N4 asks for a piecewise continuous $f$ with $|f(t)| \le M e^{\alpha t}$ and for real $s > \alpha$ (@def:lsys-laplace). Then the transform converges absolutely, and both definitions give the same number. Functions such as $t^{-1/2}$ or $\ln t$ are new, because they are not bounded near 0. We write $\int_0^\infty e^{-st} f(t) \, dt$ for the limit in @eq:lopc-transform, also where the convergence is not absolute.
@@ -34,7 +37,7 @@ For $0 < \delta < \frac\pi2$ let $S_\delta$ be the closed sector that consists o
 The plane of $s$ for a function with the abscissa of convergence $\sigma_c = 0$ and the abscissa of absolute convergence $\sigma_a = 1$, as in @ex:lopc-abscissa. The transform converges in the light and in the dark half-plane, and absolutely in the dark one. From a point $s_0$ of convergence the sector $S_\delta$ opens to the right. Its two sides make the angle $\delta$ with the vertical line through $s_0$.
 :::
 
-::: theorem thm:lopc-abscissa (The half-plane of convergence) {lean="none: Mathlib has no Laplace transform that converges only conditionally"}
+::: theorem thm:lopc-abscissa (The half-plane of convergence)
 Let $f$ be locally integrable on $[0, \infty)$, and let its transform converge at $s_0 \in \mathbb{C}$.
 
 1. The transform converges at each $s$ with $\operatorname{Re} s > \operatorname{Re} s_0$. For each $\delta \in (0, \frac\pi2)$ the convergence is uniform in $S_\delta$, and $F$ is continuous on $S_\delta$.
@@ -51,6 +54,9 @@ For $w = 0$ the bound holds too. The right side does not depend on $s$ or $T'$ a
 *The integrals over $[0, T]$.* Let $F_T(s) = \int_0^T e^{-st} f(t) \, dt$. The series $e^{-st} = \sum_k \frac{(-t)^k}{k!} s^k$ converges uniformly for $0 \le t \le T$, so $F_T(s) = \sum_k \frac{s^k}{k!} \int_0^T (-t)^k f(t) \, dt$ for each $s$. Hence $F_T$ is an entire function. We differentiate the power series $n$ times and use the exponential series again: $F_T^{(n)}(s) = \int_0^T (-t)^n e^{-st} f(t) \, dt$. In particular $F_T$ is continuous, and so is its uniform limit $F$ on $S_\delta$.
 
 *The limit.* A compact subset of the half-plane $\operatorname{Re} s > \operatorname{Re} s_0$ lies in some $S_\delta$. So $F_T \to F$ locally uniformly as $T \to \infty$. By the theorem of Weierstrass (@thm:cif-weierstrass) $F$ is holomorphic and $F_T^{(n)}(s) \to F^{(n)}(s)$ for each $n$. This is @eq:lopc-derivative.
+:::
+
+::: lean thm:lopc-abscissa
 :::
 
 With $T = 0$ and $T' \to \infty$, @eq:lopc-parts becomes a formula for $F$ with an integral that converges absolutely. We write it with

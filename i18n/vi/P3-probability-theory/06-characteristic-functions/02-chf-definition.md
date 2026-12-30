@@ -1,7 +1,7 @@
 ---
 title: Hàm đặc trưng
 source: content/P3-probability-theory/06-characteristic-functions/02-chf-definition.md
-source_hash: "74a3b80c"
+source_hash: "e54e9d85"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một đồng xu cho $1$ với xác suất $0.3$ và cho $0$ trong trường h�
 **Hàm đặc trưng** của một biến ngẫu nhiên $X$ có phân phối $\mu$ là hàm $\varphi_X : \mathbb{R} \to \mathbb{C}$,
 $$ \varphi_X(t) = \mathbb{E}\big[e^{itX}\big] = \mathbb{E}[\cos tX] + i \, \mathbb{E}[\sin tX] = \int_{\mathbb{R}} e^{itx} \, d\mu(x) . $$
 Ta cũng viết $\varphi_\mu$ cho hàm này, vì nó chỉ phụ thuộc vào phân phối.
+:::
+
+::: lean def:chf-characteristic
 :::
 
 ::: proposition prop:chf-basic (Các tính chất cơ bản)
@@ -32,6 +35,9 @@ Cho $\varphi$ là hàm đặc trưng của $X$. Khi đó:
 $$ \lvert \varphi(t + h) - \varphi(t) \rvert = \big\lvert \mathbb{E}\big[e^{itX} (e^{ihX} - 1)\big] \big\rvert \le \mathbb{E}\lvert e^{ihX} - 1 \rvert . $$
 Vế phải không phụ thuộc vào $t$. Khi $h \to 0$, $e^{ihX} - 1 \to 0$ tại mỗi điểm, với $\lvert e^{ihX} - 1 \rvert \le 2$. Theo định lý hội tụ bị chặn (@cor:mct-bounded), áp dụng cho $\lvert e^{ihX} - 1 \rvert$ dọc theo một dãy bất kỳ $h_n \to 0$, vế phải tiến tới $0$.
 4. $e^{it(aX + b)} = e^{itb} e^{i(at)X}$, và $e^{itb}$ là một hằng số.
+:::
+
+::: lean prop:chf-basic
 :::
 
 Phần 4 nói rằng một phép tịnh tiến nhân $\varphi$ với một thừa số có môđun $1$, và một phép co giãn kéo giãn biến $t$. Phần 2 cho thấy $\varphi$ là thực khi $X$ và $-X$ có cùng phân phối.
@@ -67,6 +73,9 @@ Bước thứ hai dùng $\phi'(x) = -x \phi(x)$, và bước thứ ba lấy tíc
 Trường hợp Cauchy cần đến công thức nghịch đảo, và @ex:chf-laplace-cauchy chứng minh nó.
 :::
 
+::: lean prop:chf-table
+:::
+
 Cùng với @prop:chf-basic, bảng này cho thêm nhiều phân phối. Phân phối chuẩn $N(m, s^2)$ là phân phối của $m + sZ$, nên hàm đặc trưng của nó là $e^{itm - s^2 t^2/2}$. Phân phối đều trên $[a, b]$ có hàm đặc trưng $(e^{itb} - e^{ita}) / (it(b - a))$.
 
 @fig:chf-table cho thấy hai sự kiện đúng trong trường hợp tổng quát. Thứ nhất, mật độ càng trơn thì $\varphi$ giảm càng nhanh: mật độ đều có các bước nhảy và $\sin t / t$ giảm như $1/t$, trong khi mật độ chuẩn là trơn và $e^{-t^2/2}$ giảm nhanh. Thứ hai, một phân phối tập trung trên các số nguyên có $e^{2\pi i k} = 1$ với mỗi số nguyên $k$, nên $\varphi(t + 2\pi) = \varphi(t)$. Hàm đặc trưng của nó không bao giờ tiến tới $0$, và các đường cong Bernoulli và Poisson trở lại môđun $1$ tại $t = 2\pi$.
@@ -87,11 +96,14 @@ Nếu $X$ và $Y$ độc lập, thì $\varphi_{X+Y} = \varphi_X \varphi_Y$. Vớ
 Trước hết, cho $Z = g(X)$ và $W = h(Y)$ là các biến ngẫu nhiên phức bị chặn, với các hàm Borel $g$ và $h$. Viết $Z = U + iV$ và $W = U' + iV'$. Khi đó $ZW = UU' - VV' + i(UV' + VU')$. Mỗi tích ghép một hàm bị chặn của $X$ với một hàm bị chặn của $Y$, nên theo @prop:indep-mean-product, kỳ vọng của nó là tích các kỳ vọng. Gom các số hạng lại cho $\mathbb{E}[ZW] = \mathbb{E}[Z] \, \mathbb{E}[W]$. Áp dụng điều này với $Z = e^{itX}$ và $W = e^{itY}$, vì $e^{it(X+Y)} = e^{itX} e^{itY}$ theo @lem:chf-complex-exp. Với $n$ biến, dùng quy nạp: $X_1 + \cdots + X_{n-1}$ độc lập với $X_n$ theo @thm:indep-grouping.
 :::
 
+::: lean prop:chf-sum
+:::
+
 Như vậy tổng của các biến Poisson độc lập với kỳ vọng $\lambda$ và $\kappa$ có hàm đặc trưng $e^{(\lambda + \kappa)(e^{it} - 1)}$. Khi ta đã biết rằng $\varphi$ xác định phân phối (@thm:chf-uniqueness), điều này chứng minh rằng tổng có phân phối Poisson với kỳ vọng $\lambda + \kappa$.
 
 ## Kiểm tra bảng bằng mô phỏng
 
-::: algorithm alg:chf-empirical (Hàm đặc trưng thực nghiệm)
+::: algorithm alg:chf-empirical (Hàm đặc trưng thực nghiệm) {lean="none: được các phép thử Go kiểm tra"}
 Cho một mẫu $x_1, \ldots, x_n$ và một số thực $t$, trả về trung bình của các điểm $e^{itx_j}$, tính bằng trung bình của $\cos tx_j$ cộng với $i$ nhân trung bình của $\sin tx_j$.
 
 ```go file=examples/P3/charfn/charfn.go region=empirical

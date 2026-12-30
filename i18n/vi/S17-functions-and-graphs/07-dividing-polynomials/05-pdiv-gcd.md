@@ -1,7 +1,7 @@
 ---
 title: "Ước chung lớn nhất"
 source: content/S17-functions-and-graphs/07-dividing-polynomials/05-pdiv-gcd.md
-source_hash: "5a35687a"
+source_hash: "82dbc236"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cùng ý tưởng đó tìm được ước chung lớn nhất của các số t
 
 ## Ước chung
 
-Một đa thức $g \ne 0$ *là ước của* một đa thức $p$ nếu $p = g\,u$ với một đa thức $u$ nào đó, tức là nếu $p$ chia hết cho $g$. Một *ước chung* của $p$ và $s$ là một đa thức là ước của cả hai. Mỗi số $c \ne 0$ là ước của mọi đa thức, vì $p = c \cdot \frac{1}{c}p$. Và nếu $g$ là ước của $p$, thì $c\,g$ cũng vậy. Vì vậy ta chọn ra một ước chung cho mỗi bậc theo một quy tắc: hệ số cao nhất của nó bằng 1.
+Một đa thức $g \ne 0$ *là ước của* một đa thức $p$ nếu $p = g\,u$ với một đa thức $u$ nào đó, tức là nếu $p$ chia hết cho $g$. Một *ước chung* của $p$ và $s$ là một đa thức là ước của cả hai. Mỗi số $c \ne 0$ là ước của mọi đa thức, vì $p = c \cdot \frac{1}{c}p$. Và nếu $g$ là ước của $p$, thì $c\,g$ cũng vậy. Vì vậy ta chọn ra một trong các bội $c\,g$ này theo một quy tắc: hệ số cao nhất của nó bằng 1.
 
 ::: definition def:pdiv-gcd (Ước chung lớn nhất)
 Cho $p$ và $s$ là các đa thức không đồng thời bằng 0. **Ước chung lớn nhất của hai đa thức** $p$ và $s$ là ước chung monic của $p$ và $s$ có bậc lớn nhất. Ta viết nó là $\gcd(p, s)$.

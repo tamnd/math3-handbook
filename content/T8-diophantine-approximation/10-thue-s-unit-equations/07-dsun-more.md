@@ -15,7 +15,7 @@ Assume @thm:dsub-p-adic. Let $K$ be a number field, $S$ a finite set of nonzero 
 The plan of the proof: at each place we replace the largest term by the sum, which is $1$. This makes a product of linear forms small, and the subspace theorem gives a linear relation, which removes one variable.
 
 ::: proof
-We use induction on $n$, for all $S$ and all $a_i$ at once. For $n = 1$ there is one solution. Let $n \geq 2$. We may enlarge $S$ until all $a_i$ are $S$-units, and then replace $a_ix_i$ by $x_i$. So let all $a_i = 1$.
+We use induction on $n$, for all $S$ and all $a_i$ at once. For $n = 1$ there is at most one solution. Let $n \geq 2$. We may enlarge $S$ until all $a_i$ are $S$-units, and then replace $a_ix_i$ by $x_i$. So let all $a_i = 1$.
 
 *A relation.* Let $x = (x_1, \dots, x_n)$ be a solution. For each $v \in M_S$ choose an index $i(v)$ with $\lvert x_{i(v)}\rvert_v = \max_i\lvert x_i\rvert_v$. There are finitely many functions $v \mapsto i(v)$, so we fix one. Take the forms $L_{iv} = X_i$ for $i \neq i(v)$ and $L_{i(v)v} = X_1 + \dots + X_n$. They are linearly independent for each $v$, and the last one has the value $1$ at $x$. By the product formula $\prod_{v\in M_S}\lvert x_i\rvert_v = 1$ for each $i$, and so
 $$ \prod_{v\in M_S}\prod_{i=1}^n\lvert L_{iv}(x)\rvert_v = \prod_{v\in M_S}\frac{1}{\max_i\lvert x_i\rvert_v} = H(x)^{-1} , $$

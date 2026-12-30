@@ -9,6 +9,9 @@ A process $(H_n)_{n \ge 1}$ is **predictable** for $(\mathcal{F}_n)$ if $H_n$ is
 $$ (H \cdot X)_n = \sum_{k=1}^n H_k (X_k - X_{k-1}) , \qquad (H \cdot X)_0 = 0 . $$ {#eq:mart-transform}
 :::
 
+::: lean def:mart-predictable
+:::
+
 The transform is a discrete stochastic integral $\int H \, dX$. A strategy that bets $2$ after a loss and $1$ after a win is predictable, since $H_k$ depends on the toss $k - 1$ only.
 
 ::: theorem thm:mart-transform (You cannot beat a fair game)
@@ -24,6 +27,9 @@ In particular $\mathbb{E}[(H \cdot X)_n] = 0$ for each $n$ in part 1.
 $(H \cdot X)_n$ is $\mathcal{F}_n$-measurable, since $H_k$ is $\mathcal{F}_{k-1}$-measurable and $X_k, X_{k-1}$ are $\mathcal{F}_k$-measurable for $k \le n$. It is integrable, since $\lvert H_k (X_k - X_{k-1}) \rvert \le c_k (\lvert X_k \rvert + \lvert X_{k-1} \rvert)$. The bounded variable $H_{n+1}$ is $\mathcal{F}_n$-measurable, so taking out what is known (@thm:cexp-properties, part 4) gives
 $$ \mathbb{E}\big[(H \cdot X)_{n+1} - (H \cdot X)_n \bigm| \mathcal{F}_n\big] = \mathbb{E}[H_{n+1} (X_{n+1} - X_n) \mid \mathcal{F}_n] = H_{n+1} \, \mathbb{E}[X_{n+1} - X_n \mid \mathcal{F}_n] . $$
 In part 1 the last factor is $0$. In part 2 it is $\ge 0$, and so is $H_{n+1}$. For supermartingales apply part 2 to $-X$. The mean of a martingale with the value $0$ at time $0$ is $0$.
+:::
+
+::: lean thm:mart-transform
 :::
 
 Predictability matters: a player who knows the toss before she bets takes $H_k = X_k - X_{k-1}$, and wins $n$ in $n$ fair tosses. The bound on $H$ only makes each term integrable. For instance, $H_n, X_n \in L^2$ for each $n$ is also enough (@exr:mart-transform-l2).

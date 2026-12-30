@@ -22,7 +22,7 @@ After this chapter you can:
 - multiply, divide and integrate expansions, and say when you may differentiate one;
 - construct a holomorphic function with a given expansion;
 - use Watson's lemma for real and complex arguments, with an error bound;
-- expand a loop integral, and find the large solutions of $w'' = q(x) w$;
+- expand a loop integral, and find the solutions of $w'' = q(x) w$ for large $x$;
 - stop a divergent series at the best place, and estimate the error;
 - explain the phenomenon of Stokes with the function $S$;
 - find large roots of an equation by iteration.

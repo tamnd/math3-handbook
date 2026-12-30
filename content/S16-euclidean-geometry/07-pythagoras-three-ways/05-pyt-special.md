@@ -36,7 +36,7 @@ In @prop:pyt-special (b), the leg opposite $30^\circ$ is half the hypotenuse. It
 
 ## Pythagorean triples
 
-The triangle with the sides 3, 4 and 5 has whole-number sides. So does the triangle with 5, 12 and 13. Three whole numbers $x$, $y$, $z$ with $x^2 + y^2 = z^2$ are called a Pythagorean triple. By @thm:pyt-converse, each triple gives a right triangle, and the rope of the opening works for every triple. If $(x, y, z)$ is a triple, so is $(kx, ky, kz)$ for each whole number $k \ge 1$, because $(kx)^2 + (ky)^2 = k^2 (x^2 + y^2) = (kz)^2$. So the triples $(6, 8, 10)$ and $(9, 12, 15)$ are not new. A triple whose three numbers have no common factor larger than 1 is called primitive. Euclid gives a rule that makes triples, in Book X of the *Elements* [@heath1908].
+The triangle with the sides 3, 4 and 5 has whole-number sides. So does the triangle with 5, 12 and 13. Three positive whole numbers $x$, $y$, $z$ with $x^2 + y^2 = z^2$ are called a Pythagorean triple. By @thm:pyt-converse, each triple gives a right triangle, and the rope of the opening works for every triple. If $(x, y, z)$ is a triple, so is $(kx, ky, kz)$ for each whole number $k \ge 1$, because $(kx)^2 + (ky)^2 = k^2 (x^2 + y^2) = (kz)^2$. So the triples $(6, 8, 10)$ and $(9, 12, 15)$ are not new. A triple whose three numbers have no common factor larger than 1 is called primitive. Euclid gives a rule that makes triples, in Book X of the *Elements* [@heath1908].
 
 ::: proposition prop:pyt-euclid-formula (Euclid's formula)
 For whole numbers $m > n \ge 1$, the numbers

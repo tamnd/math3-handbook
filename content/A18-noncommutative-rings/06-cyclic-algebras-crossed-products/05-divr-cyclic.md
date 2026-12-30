@@ -6,7 +6,7 @@ When $G$ is cyclic, a crossed product has one generator $u$ with $u^n = b$ in th
 
 ## The definition
 
-::: definition def:divr-cyclic-algebra (Cyclic algebra)
+::: definition def:divr-cyclic-algebra (Cyclic algebra) {lean="none: Mathlib has no cyclic algebra (K/F, sigma, b)"}
 Let $K$ be a field, $\sigma$ an automorphism of $K$ of order $n$, $G = \{1, \sigma, \dots, \sigma^{n-1}\}$, $F = K^G$, and $b \in F^\times$. The **cyclic algebra** $(K/F, \sigma, b)$ is the crossed product $(K, G, c_b)$ with the factor set @eq:divr-cyclic-factor-set. It has the basis $1, u, \dots, u^{n-1}$ over $K$, and
 $$ u a = \sigma(a) u \quad (a \in K), \qquad u^n = b . $$ {#eq:divr-cyclic-rules}
 :::
@@ -74,7 +74,7 @@ The proof shows a little more: $m = n / r$ divides $n$. So if $A$ is not a divis
 @fig:divr-criterion shows the powers of $b$ modulo norms. Since $b^n = N(b)$, the classes of $1, b, b^2, \dots$ in $F^\times / N(K^\times)$ repeat with a period that divides $n$.
 
 ::: figure fig:divr-criterion {fig=a18-divr-criterion width=0.9}
-The powers $b^0, \dots, b^8$ for $n = 4$, with a filled disc where the power is a norm. In the top row $b^2$ is a norm, so the period is $2$ and part 2 of @thm:divr-norm-criterion does not apply. In the bottom row $b^4 = N(b)$ is the first power that is a norm, and the algebra is a division algebra.
+The powers $b^0, \dots, b^8$ for $n = 4$, with a filled disc where the power is a norm. The label $m$ of a row is the least $k \geq 1$ such that $b^k$ is a norm. In the top row $b^2$ is a norm, so the period is $2$ and part 2 of @thm:divr-norm-criterion does not apply. In the bottom row $b^4 = N(b)$ is the first power that is a norm, and the algebra is a division algebra.
 :::
 
 ::: example ex:divr-gaussian (Two algebras over $\mathbb{Q}(i)$)

@@ -36,7 +36,7 @@ Let $f(x) = x^3 - 3x$. Then $f(-x) = -x^3 + 3x = -(x^3 - 3x) = -f(x)$. So $f$ is
 The odd function $y = x^3 - 3x$. The half turn about the origin sends the graph onto itself. The points $(1, -2)$ and $(-1, 2)$ are a pair, and the origin is the midpoint of the segment between them.
 :::
 
-## An odd function passes through the origin
+## An odd function defined at 0 passes through the origin
 
 ::: proposition prop:eo-odd-zero (Value at zero)
 Let $f$ be odd, and let 0 be in its domain. Then $f(0) = 0$.

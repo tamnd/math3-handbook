@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S16-euclidean-geometry/01-what-is-a-proof/exercises.md
-source_hash: "861c7931"
+source_hash: "6793dd0c"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ $A$ và $B$ nằm cùng phía đối với một đường thẳng $\ell$, còn 
 :::
 
 ::: exercise exr:prf-regions-formula {level=3}
-Đặt $n$ điểm trên một đường tròn sao cho không có ba đường nối nào đi qua cùng một điểm, và nối mỗi cặp điểm. Chứng tỏ rằng số miền là
+Đặt $n$ điểm trên một đường tròn sao cho không có ba đường nối nào đi qua cùng một điểm bên trong đường tròn, và nối mỗi cặp điểm. Chứng tỏ rằng số miền là
 $$ 1 + \binom{n}{2} + \binom{n}{4}, $$
 trong đó $\binom{n}{2} = \frac{n(n - 1)}{2}$ là số đường thẳng và $\binom{n}{4}$ là số cách chọn 4 trong các điểm đó. Kiểm tra công thức với $n = 1$ đến $6$, và tìm số miền với $n = 7$.
 :::

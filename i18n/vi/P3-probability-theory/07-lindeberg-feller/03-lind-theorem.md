@@ -1,7 +1,7 @@
 ---
 title: Định lý Lindeberg-Feller
 source: content/P3-probability-theory/07-lindeberg-feller/03-lind-theorem.md
-source_hash: "725949a9"
+source_hash: "1deee119"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $$ \sum_k \mathbb{E}\big[ 1 - \cos(t X_{n,k}) \big] \to \frac{t^2}{2} . $$
 Bây giờ cố định $\varepsilon > 0$ và tách mỗi kỳ vọng theo biến cố $\lvert X_{n,k} \rvert \le \varepsilon$. Trên biến cố này, $1 - \cos y \le y^2/2$ cho cận $(t^2/2) \mathbb{E}[X_{n,k}^2 \mathbf{1}\{\lvert X_{n,k} \rvert \le \varepsilon\}]$, và tổng theo $k$ của các cận này là $(t^2/2)(1 - L_n(\varepsilon))$. Trên phần bù, $1 - \cos y \le 2$, và theo bất đẳng thức Chebyshev, tổng theo $k$ không vượt quá $2 \sum_k \sigma_{n,k}^2 / \varepsilon^2 = 2/\varepsilon^2$. Vậy
 $$ \frac{t^2}{2} - o(1) \le \frac{t^2}{2} \big(1 - L_n(\varepsilon)\big) + \frac{2}{\varepsilon^2} , \qquad \text{nên} \qquad \limsup_n L_n(\varepsilon) \le \frac{4}{t^2 \varepsilon^2} . $$
 Điều này đúng với mọi $t$, nên $L_n(\varepsilon) \to 0$.
+:::
+
+::: lean thm:lind-lindeberg-feller
 :::
 
 Phần 2 cần điều kiện Feller. Không có nó, một số hạng lớn có thể có phân phối chuẩn chính xác, và khi đó tổng có phân phối chuẩn vì một lý do chẳng liên quan gì tới điều kiện Lindeberg. @sec:lind-examples đưa ra một mảng như vậy.
@@ -75,6 +78,9 @@ $$ \mathbb{E} \lvert R(U_j, Z_j) \rvert \le \frac{\lVert f''' \rVert}{6} \cdot \
 Cộng theo $j$ và dùng $\sum_j \sigma_j^2 = 1$.
 :::
 
+::: lean thm:lind-replacement
+:::
+
 Trong @ex:lind-replacement-steps với $t = 2$, cận cho một bước là $\lVert f''' \rVert (\mathbb{E} \lvert X_j \rvert^3 + \mathbb{E} \lvert Z_j \rvert^3)/6 = 8 \cdot (1 + 1.596) \cdot 20^{-3/2} / 6 = 0.0387$. Các bước thực tế nhỏ hơn $80$ lần. Lý do là một dấu cân đối và một biến chuẩn còn có cùng mômen bậc ba $0$, nên độ thay đổi ở mỗi bước là bậc bốn.
 
 ::: corollary cor:lind-replacement-clt (Chứng minh phần 1 bằng phép thay)
@@ -85,6 +91,9 @@ Nếu một mảng tam giác thỏa mãn điều kiện Lindeberg, thì $\mathbb
 Đặt $g(u) = 1$ với $u \le 0$, $g(u) = 0$ với $u \ge 1$, và $g(u) = 1 - 140 \int_0^u v^3 (1 - v)^3 \, dv$ với $0 \le u \le 1$. Hằng số này làm cho $g(1) = 0$, và $g'$, $g''$ và $g'''$ triệt tiêu tại $0$ và $1$, nên $g$ có ba đạo hàm liên tục bị chặn. Cố định $x$ và $\delta > 0$, và đặt $f(y) = g((y - x)/\delta)$. Khi đó $\mathbf{1}\{y \le x\} \le f(y) \le \mathbf{1}\{y \le x + \delta\}$, $\lVert f'' \rVert = \lVert g'' \rVert / \delta^2$ và $\lVert f''' \rVert = \lVert g''' \rVert / \delta^3$. Theo @thm:lind-replacement,
 $$ \mathbb{P}(S_n \le x) \le \mathbb{E} f(S_n) \le \Phi(x + \delta) + \frac{\lVert g''' \rVert}{\delta^3} \Big( \frac{\varepsilon}{6} + 0.27 \sqrt{m_n} \Big) + \frac{\lVert g'' \rVert}{\delta^2} L_n(\varepsilon) . $$
 Ở đây $m_n \to 0$ theo @prop:lind-lyapunov-implies và $L_n(\varepsilon) \to 0$. Vì $\varepsilon$ tùy ý, $\limsup_n \mathbb{P}(S_n \le x) \le \Phi(x + \delta)$. Hàm $y \mapsto g((y - x + \delta)/\delta)$ nằm giữa $\mathbf{1}\{y \le x - \delta\}$ và $\mathbf{1}\{y \le x\}$, và cùng các bước đó cho $\liminf_n \mathbb{P}(S_n \le x) \ge \Phi(x - \delta)$. Cho $\delta \to 0$, và dùng @prop:wconv-cdf.
+:::
+
+::: lean cor:lind-replacement-clt
 :::
 
 ::: check chk:lind-theorem
