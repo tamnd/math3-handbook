@@ -273,13 +273,13 @@ func (f Func) Omega() Func {
 // Pleth returns the plethysm f[g]. It sends p_k to p_k[g], the function g
 // with each p_μ changed to p_{kμ}; constants stay fixed.
 func (f Func) Pleth(g Func) Func {
-	// region pleth
 	pk := map[int]Func{}
 	var s Func
 	for _, t := range f.t {
 		prod := Const(big.NewRat(1, 1))
 		for _, k := range t.part {
 			if _, ok := pk[k]; !ok {
+				// region pleth
 				var r Func
 				for _, u := range g.t {
 					ku := make(Partition, len(u.part))
@@ -288,13 +288,13 @@ func (f Func) Pleth(g Func) Func {
 					}
 					r.add(ku, u.coeff)
 				}
+				// endregion
 				pk[k] = r
 			}
 			prod = prod.Mul(pk[k])
 		}
 		s = s.Add(prod.Scale(t.coeff))
 	}
-	// endregion
 	return s
 }
 

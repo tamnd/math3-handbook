@@ -31,7 +31,7 @@ Here $\binom{n}{k}_q$ is the Gaussian binomial coefficient of @def:qan-gaussian-
 ::: proof
 In $n$ variables, $\prod_{i=1}^n (1 + x_i t) = \sum_k e_k t^k$, as in @eq:symf-vieta. Substitute $x_i = q^{i-1}$ in each coefficient. The left side becomes $\prod_{i=0}^{n-1} (1 + q^i t)$, and @thm:qan-q-binomial-theorem gives the first formula. In the same way $\prod_{i=1}^n (1 - x_i t)^{-1} = \sum_k h_k t^k$ in $\mathbb{Z}[x_1, \dots, x_n][\![t]\!]$, as in the proof of @thm:symf-omega. After the substitution, @prop:qan-negative-q-binomial gives the second formula.
 
-For the limits, fix $m$ and take $n \ge m + 1$. Then the coefficients of $q^m$ agree in the finite and the infinite specialization. By @cor:qan-box-limit with $a = k$, the coefficient of $q^m$ in $\binom{k + b}{k}_q$ is the coefficient in $1/(q)_k$ for all $b \ge m$. For $h_k$ take $b = n - 1$, and for $e_k$ take $b = n - k$. In both cases $b \ge m$ for large $n$.
+For the limits, fix $m$ and take $n \ge m + 1$. Then the coefficients of $q^m$ agree in the finite and the infinite specialization. By @cor:qan-box-limit with $a = k$, the coefficient of $q^m$ in $\binom{k + b}{k}_q$ is the coefficient in $1/(q)_k$ for all $b \ge m$. For $h_k$ take $b = n - 1$, and for $e_k$ take $b = n - k$ and the coefficient of $q^{m - \binom{k}{2}}$. In both cases $b \ge m$ for large $n$.
 :::
 
 The formula for $h_k(1, q, q^2, \dots)$ also has a direct proof. A monomial of degree $k$ is $x_{i_1} x_{i_2} \cdots x_{i_k}$ with $i_1 \le i_2 \le \dots \le i_k$. It becomes $q^{(i_1 - 1) + \dots + (i_k - 1)}$. The numbers $i_k - 1 \ge \dots \ge i_1 - 1$ form a partition with at most $k$ nonzero parts. So @prop:ptid-at-most-k-parts gives $1/(q)_k$ again.

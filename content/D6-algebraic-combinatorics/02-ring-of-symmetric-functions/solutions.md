@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:symf-opening
 1. The rule $p_k = p_{k-2} + p_{k-3}$ gives $p_{11} = 12 + 10 = 22$, $p_{12} = 17 + 12 = 29$, $p_{13} = 22 + 17 = 39$ and $p_{14} = 29 + 22 = 51$. The number $12$ does not divide $29$.
-2. The numbers are $1, 3, 4, 7, 11, 18, 29$. Only $k = 1$ divides its number. But for the primes $k = 2, 3, 5, 7$ the remainder is $1$. Here $u + v = 1$, and for the cubic of the opening $a + b + c = 0$.
+2. The numbers are $1, 3, 4, 7, 11, 18, 29$. Only $k = 1$ and $k = 6$ divide their numbers, since $6 \mid 18$. For the primes $k = 2, 3, 5, 7$ the remainder is $1$. Here $u + v = 1$, and for the cubic of the opening $a + b + c = 0$.
 3. The product $(a + b + c)(ab + ac + bc)$ is the sum of the six terms plus $3abc$. So the sum is $(a + b + c)(ab + ac + bc) - 3abc$.
 :::
 
@@ -95,7 +95,7 @@ For the second sum we need $m_{22}$. By @prop:symf-zero-one, $e_2^2 = m_{22} + 2
 
 $$ m_{22} = e_2^2 - 2 e_1 e_3 + 2 e_4 = b^2 - 2ac + 2d . $$
 
-For $x^4 - 1$ we have $a = b = c = 0$ and $d = -1$. The roots are $1, -1, i, -i$, and their squares are $1, 1, -1, -1$. The sum of the squares is $0 = a^2 - 2b$. The sum of the products of two squares is $\frac{1}{2}(0^2 - 4) = -2 = 2d$.
+For $x^4 - 1$ we have $a = b = c = 0$ and $d = -1$. The roots are $1, -1, i, -i$, and their squares are $1, 1, -1, -1$. The sum of the squares is $0 = a^2 - 2b$. The products of two of these squares are $1$ twice and $-1$ four times, with the sum $-2 = 2d$.
 :::
 
 ::: solution exr:symf-newton-short
@@ -129,7 +129,7 @@ By @prop:symf-zero-one, $e_\lambda = \sum_\mu M_{\lambda\mu} m_\mu$, so $\operat
 ::: solution exr:symf-fermat-roots
 Let $x_1, \dots, x_n$ be the roots. By @eq:symf-vieta the numbers $e_k(x_1, \dots, x_n)$ are the coefficients of $f$ up to sign, so they are integers. Let $g \in \Lambda$. By @thm:symf-fundamental, $g = G(e_1, e_2, \dots)$ for a polynomial $G$ with coefficients in $\mathbb{Z}$. Then $\pi_n(g) = G(e_1, \dots, e_n, 0, 0, \dots)$, and its value at the roots is an integer.
 
-By @prop:symf-prime there is a $g \in \Lambda$ with $p_1^q - p_q = q g$. At the roots this gives $p_q \equiv p_1^q \pmod{q}$, because $g$ has an integer value. Here $p_1$ is an integer. By [[fermat-little-theorem|Fermat's little theorem]] (@cor:pol-fermat), $p_1^q \equiv p_1 \pmod{q}$.
+By @prop:symf-prime there is a $g \in \Lambda$ with $p_1^q - p_q = q g$. At the roots this gives $p_q \equiv p_1^q \pmod{q}$, because $g$ has an integer value. Here $p_1$ is an integer. It is congruent modulo $q$ to a positive integer, so [[fermat-little-theorem|Fermat's little theorem]] (@cor:pol-fermat) gives $p_1^q \equiv p_1 \pmod{q}$.
 :::
 
 ::: solution exr:symf-perrin-compute
