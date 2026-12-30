@@ -8820,3 +8820,32 @@
   home: C24/01-feedback/05-fbck-feedback
   prerequisites: [closed-loop-system, linear-system-constant-coefficients]
   mathlib: none
+- id: hurwitz-polynomial
+  term:
+    en: Hurwitz polynomial
+    vi: đa thức Hurwitz
+  forms:
+    en: [Hurwitz polynomials]
+    vi: [các đa thức Hurwitz]
+  home: C24/01-feedback/06-fbck-routh
+  prerequisites: [polynomial, root-of-polynomial, complex-number]
+  mathlib: none
+- id: hurwitz-matrix
+  term:
+    en: Hurwitz matrix
+    vi: ma trận Hurwitz
+  forms:
+    en: [Hurwitz matrices]
+    vi: [các ma trận Hurwitz]
+  home: C24/01-feedback/06-fbck-routh
+  prerequisites: [hurwitz-polynomial, characteristic-polynomial, eigenvalue]
+  mathlib: none
+- id: routh-hurwitz-criterion
+  term:
+    en: Routh-Hurwitz criterion
+    vi: tiêu chuẩn Routh-Hurwitz
+  forms:
+    en: [Routh-Hurwitz test]
+  home: C24/01-feedback/06-fbck-routh
+  prerequisites: [hurwitz-polynomial, determinant]
+  mathlib: none
