@@ -33,6 +33,9 @@ Each partial order on a finite set extends to a linear order on the same set.
 We use induction on the number of elements. For the empty set there is nothing to do. Let $X$ be finite and nonempty. Then $X$ has a minimal element $m$: start with any element and go to a smaller one as long as there is one. No element comes twice, by transitivity, so this ends. By the hypothesis the order on $X \setminus \{m\}$ extends to a linear order there. Put $m$ before all other elements. This keeps all relations, since no element is smaller than $m$.
 :::
 
+::: lean lem:cpct-finite-order
+:::
+
 ::: theorem thm:cpct-order-extension (Extension to a linear order)
 Let $<$ be a partial order on a set $X$. Then there is a linear order on $X$ that extends $<$.
 :::
@@ -47,6 +50,9 @@ Let $<$ be a partial order on a set $X$. Then there is a linear order on $X$ tha
 *Step 4, a model of the finite part.* By @lem:cpct-finite-order there is a linear order $<_Y$ on $Y$ that extends the restriction of $<$ to $Y$. Take the structure $(Y, <_Y)$, let $c_x$ have the value $x$ for $x \in Y$, and give the other constants any value in $Y$. All sentences of the finite part are true.
 
 By compactness $\Sigma$ has a model $\mathfrak{M}$. For $x, y \in X$ let $x <' y$ if $\mathfrak{M} \models c_x \prec c_y$. The values of the constants are different elements of a linear order. So two different elements of $X$ are comparable, and $<'$ is a linear order on $X$. It extends $<$ because of the last kind of sentences. For $X = \emptyset$ the claim is empty.
+:::
+
+::: lean thm:cpct-order-extension
 :::
 
 The model can have many more elements than $X$, and we restrict its order to the names. This works for universal properties like transitivity. F2 has the countable case in propositional logic (@ex:psc-order). For all sets the theorem is due to Szpilrajn, who published it in 1930 [@szpilrajn1930].

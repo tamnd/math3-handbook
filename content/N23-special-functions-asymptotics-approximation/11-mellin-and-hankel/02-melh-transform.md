@@ -6,17 +6,20 @@ title: The Mellin transform
 
 A function $f \colon (0, \infty) \to \mathbb{C}$ is *locally integrable* if it is measurable and integrable on each interval $[\alpha, \beta]$ with $0 < \alpha < \beta < \infty$. Nothing is asked near 0 or near $\infty$.
 
-::: definition def:melh-transform (Mellin transform) {lean="none: Mathlib has the transform as mellin and its convergence as MellinConvergent; the tie comes with the Lean file of the volume"}
+::: definition def:melh-transform (Mellin transform)
 Let $f$ be locally integrable on $(0, \infty)$. Its **Mellin transform** is
 $$ f^*(s) = \int_0^\infty f(x) \, x^{s-1} \, dx $$ {#eq:melh-transform}
 at each $s \in \mathbb{C}$ where the integral converges absolutely. If all points of an open strip $a < \operatorname{Re} s < b$ are of this kind, with $-\infty \le a < b \le \infty$, then the largest such strip is the **fundamental strip** of $f$.
+:::
+
+::: lean def:melh-transform
 :::
 
 Here the star is part of the name of the transform. It is not a conjugate and not an adjoint. Since $|x^{s-1}| = x^{\operatorname{Re} s - 1}$, absolute convergence depends only on $\sigma = \operatorname{Re} s$. For $\sigma_1 \le \sigma \le \sigma_2$ we have
 $$ x^{\sigma - 1} \le x^{\sigma_1 - 1} + x^{\sigma_2 - 1} , $$ {#eq:melh-convex}
 because the first term is larger for $x \le 1$ and the second for $x \ge 1$. So the set of the good $\sigma$ is an interval, and "the largest strip" has a meaning. The end points of the interval may be good or not; they do not belong to the strip.
 
-::: proposition prop:melh-strip (Convergence and holomorphy) {lean="none: Mathlib has the holomorphy as mellin_differentiableAt_of_isBigO_rpow; the tie comes with the Lean file of the volume"}
+::: proposition prop:melh-strip (Convergence and holomorphy)
 Let $f$ be locally integrable on $(0, \infty)$.
 
 1. Let $a < b$ be real numbers with $f(x) = O(x^{-a})$ as $x \to 0+$ and $f(x) = O(x^{-b})$ as $x \to \infty$. Then the integral @eq:melh-transform converges absolutely for $a < \operatorname{Re} s < b$.
@@ -27,6 +30,9 @@ Let $f$ be locally integrable on $(0, \infty)$.
 *Part 1.* Let $\sigma = \operatorname{Re} s$. There are $0 < \alpha < \beta$ and $C$ with $|f(x)| \le C x^{-a}$ for $x \le \alpha$ and $|f(x)| \le C x^{-b}$ for $x \ge \beta$. The integrals of $x^{\sigma - a - 1}$ over $(0, \alpha)$ and of $x^{\sigma - b - 1}$ over $(\beta, \infty)$ are finite, because $\sigma > a$ and $\sigma < b$. On $[\alpha, \beta]$ the function $f$ is integrable and $x^{\sigma - 1}$ is bounded.
 
 *Part 2.* For $\sigma_1 \le \operatorname{Re} s \le \sigma_2$ the integrand is at most $|f(x)| (x^{\sigma_1 - 1} + x^{\sigma_2 - 1})$ by @eq:melh-convex. This function is integrable and does not depend on $s$. It bounds $f^*$, and by @lem:gmfn-parameter $f^*$ is holomorphic and may be differentiated under the integral.
+:::
+
+::: lean prop:melh-strip
 :::
 
 So the behavior at 0 fixes the left end of the strip, and the behavior at $\infty$ the right end. A function that is small at $\infty$ has a strip that reaches far to the right. @fig:melh-strips shows six strips.

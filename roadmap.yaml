@@ -352,10 +352,10 @@ volumes:
     slug: topos-theory
     shelf: F
     level: graduate
-    budget: 400
+    budget: 450
     prerequisites: [F2, F6]
     msc: ["18B", "18F", "03G"]
-    status: writing
+    status: review
   - code: F11
     title: Homotopy Type Theory
     slug: homotopy-type-theory
@@ -625,7 +625,7 @@ volumes:
     budget: 400
     prerequisites: [A4, F2, G1]
     msc: ["06B", "06D", "06E", "06F", "08A", "08B"]
-    status: planned
+    status: writing
   - code: A15
     title: Finite Group Theory
     slug: finite-group-theory
@@ -652,7 +652,7 @@ volumes:
     budget: 400
     prerequisites: [A2, N3]
     msc: ["15A", "15B", "47A"]
-    status: planned
+    status: writing
   - code: A18
     title: Noncommutative Rings
     slug: noncommutative-rings
@@ -661,7 +661,7 @@ volumes:
     budget: 400
     prerequisites: [A6]
     msc: ["16P", "16N", "16R", "16S", "16K"]
-    status: planned
+    status: writing
   - code: A19
     title: Quiver Representations
     slug: quiver-representations
@@ -679,7 +679,7 @@ volumes:
     budget: 400
     prerequisites: [A9]
     msc: ["17B"]
-    status: planned
+    status: writing
   - code: A21
     title: Representations of p-adic Groups
     slug: representations-of-p-adic-groups
@@ -1010,7 +1010,7 @@ volumes:
     slug: special-functions-asymptotics-approximation
     shelf: N
     level: graduate
-    budget: 685
+    budget: 737
     prerequisites: [N4, N8]
     msc: ["33B", "33C", "40E", "40G", "41A", "44A", "42C"]
     status: released
@@ -1495,7 +1495,7 @@ volumes:
     shelf: G
     level: high
     grades: [10, 11, 12]
-    budget: 350
+    budget: 354
     prerequisites: [S24]
     msc: ["51M", "51N"]
     status: writing
@@ -1507,7 +1507,7 @@ volumes:
     budget: 400
     prerequisites: [G2, A7]
     msc: ["51A", "51E", "20E"]
-    status: planned
+    status: writing
   - code: G26
     title: Convex Geometry
     slug: convex-geometry
@@ -1525,7 +1525,7 @@ volumes:
     budget: 350
     prerequisites: [G5]
     msc: ["54F", "54D"]
-    status: planned
+    status: writing
   - code: G28
     title: Surgery Theory
     slug: surgery-theory
@@ -1938,7 +1938,7 @@ volumes:
     budget: 400
     prerequisites: [D2, A8]
     msc: ["05E", "05A", "20C"]
-    status: planned
+    status: writing
   - code: D7
     title: Extremal Combinatorics
     slug: extremal-combinatorics
@@ -1962,7 +1962,7 @@ volumes:
     slug: boolean-functions
     shelf: D
     level: graduate
-    budget: 350
+    budget: 366
     prerequisites: [D4]
     msc: ["06E", "68Q", "60C"]
     status: writing
@@ -2000,10 +2000,10 @@ volumes:
     slug: posets-lattices-matroids
     shelf: D
     level: graduate
-    budget: 400
+    budget: 450
     prerequisites: [D2, D3]
     msc: ["06A", "06B", "06C", "05B", "52C"]
-    status: writing
+    status: review
   - code: D14
     title: Computational Complexity
     slug: computational-complexity
@@ -2147,7 +2147,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 3
-    budget: 507
+    budget: 557
     prerequisites: [P1, N6]
     msc: ["60A", "60F", "60G"]
     status: released
@@ -2401,7 +2401,7 @@ volumes:
     budget: 400
     prerequisites: [P4, C1]
     msc: ["65C", "60J"]
-    status: planned
+    status: writing
   - code: C14
     title: Quantum Mechanics
     slug: quantum-mechanics
@@ -2434,10 +2434,10 @@ volumes:
     slug: convex-analysis
     shelf: C
     level: graduate
-    budget: 450
+    budget: 477
     prerequisites: [C4, N7]
     msc: ["90C", "49J", "52A", "65K"]
-    status: writing
+    status: released
   - code: C18
     title: Continuum Mechanics and Fields
     slug: continuum-mechanics-and-fields
@@ -2473,7 +2473,7 @@ volumes:
     budget: 400
     prerequisites: [C4, P3]
     msc: ["91A", "91B"]
-    status: planned
+    status: writing
   - code: C22
     title: Mathematical Finance
     slug: mathematical-finance
@@ -2491,7 +2491,7 @@ volumes:
     budget: 450
     prerequisites: [N9, N10, P4]
     msc: ["92D", "92C", "92B", "35K"]
-    status: planned
+    status: writing
   - code: C24
     title: Control Theory
     slug: control-theory
@@ -2500,7 +2500,7 @@ volumes:
     budget: 450
     prerequisites: [N10, C4, P4]
     msc: ["93B", "93C", "93D", "93E", "49K", "49L"]
-    status: planned
+    status: writing
   - code: C25
     title: Finite Element Exterior Calculus
     slug: finite-element-exterior-calculus

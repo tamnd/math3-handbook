@@ -6,9 +6,12 @@ title: The digamma function at rational points
 
 At $z = \frac12$ the series of the digamma function has the value $-\gamma - 2 \ln 2$ (@ex:gmfn-digamma-values). Gauss showed that $\psi$ has a finite formula at every rational number that is not a pole. By $\psi(z + 1) = \psi(z) + \frac1z$ it is enough to know $\psi(\frac pq)$ for $0 < p < q$.
 
-::: theorem thm:gmfn-gauss-digamma (Gauss) {lean="none: Mathlib does not have this theorem"}
+::: theorem thm:gmfn-gauss-digamma (Gauss)
 Let $p$ and $q$ be integers with $0 < p < q$. Then
 $$ \psi \Big( \frac pq \Big) = -\gamma - \ln q - \frac\pi2 \cot \frac{\pi p}{q} + \frac12 \sum_{k=1}^{q-1} \cos \frac{2\pi k p}{q} \, \ln \Big( 2 - 2 \cos \frac{2\pi k}{q} \Big) . $$ {#eq:gmfn-gauss-digamma}
+:::
+
+::: lean thm:gmfn-gauss-digamma
 :::
 
 This is **Gauss's digamma theorem**. The plan is as follows. The number $\psi(\frac pq) + \gamma$ is the sum of a series. We put powers of $y$ into this series, and for $y < 1$ we may split it into two series. Both are logarithms: the first one directly, and the second one with the help of the $q$-th roots of unity. The limit $y \to 1$ then exists term by term. At the end we take the real part.
@@ -50,7 +53,7 @@ For $q = 7$ and $p = 2$ the sum has six terms, and a program gives $\psi(\frac27
 
 A convergent series $\sum \frac{P(n)}{Q(n)}$ with polynomials $P$ and $Q$ is a sum of partial fractions. If the zeros of $Q$ are simple, then the digamma function gives its value.
 
-::: corollary cor:gmfn-rational-series (Sums of rational functions) {lean="none: Mathlib does not have this formula"}
+::: corollary cor:gmfn-rational-series (Sums of rational functions)
 Let $b_1, \dots, b_r$ be complex numbers that are different from each other and not in $\{0, -1, -2, \dots\}$. Let $c_1, \dots, c_r$ be complex numbers with $\sum_i c_i = 0$. Then
 $$ \sum_{n=0}^{\infty} \sum_{i=1}^{r} \frac{c_i}{n + b_i} = -\sum_{i=1}^{r} c_i \, \psi(b_i) , $$ {#eq:gmfn-rational-series}
 and the series over $n$ converges absolutely.
@@ -58,6 +61,9 @@ and the series over $n$ converges absolutely.
 
 ::: proof
 Since $\sum_i c_i = 0$, the term number $n$ is $\sum_i c_i \big( \frac{1}{n + b_i} - \frac{1}{n + 1} \big)$. For each $i$ the series of $\frac{1}{n + b_i} - \frac{1}{n + 1}$ converges absolutely, and its sum is $-(\psi(b_i) + \gamma)$ by @eq:gmfn-digamma-shifted. We multiply by $c_i$ and add over $i$. The numbers $c_i \gamma$ add up to 0.
+:::
+
+::: lean cor:gmfn-rational-series
 :::
 
 If all $b_i$ are rational, then @thm:gmfn-gauss-digamma turns the sum into a finite expression with $\pi$ and with logarithms. Euler's constant cancels. If $Q$ has zeros of a higher order, then the partial fractions $\frac{1}{(n + b)^{m+1}}$ give values of the [[polygamma-function|polygamma functions]] by @eq:gmfn-polygamma.

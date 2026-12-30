@@ -27,4 +27,4 @@ After this chapter you can:
 
 ## Before you start
 
-You need [[equivalent-ratios]], the [[double-number-line]] (@sec:two-scales) and the equation $y = k \times x$ (@prop:prp-equation). You also need the units of length: 10 mm in 1 cm, 100 cm in 1 m and 1000 m in 1 km. Section 4 uses the area of a rectangle and the volume of a box (S6).
+You need [[equivalent-ratios]], the [[double-number-line]] (@sec:two-scales) and the equation $y = k \times x$ (@prop:prp-equation). You also need the units of length: 10 mm in 1 cm, 100 cm in 1 m and 1000 m in 1 km. Section 4 uses the area of a rectangle and the volume of a box (S7).

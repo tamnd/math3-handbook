@@ -29,7 +29,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G21 | Gauge Theory | research | | G11, G18, N11 | 450 |
 | G22 | Birational Geometry | research | | G14, G15 | 400 |
 | G23 | Stacks and Moduli | research | | G14, A11 | 450 |
-| G24 | Olympiad Geometry | high | | S24 | 350 |
+| G24 | Olympiad Geometry | high | | S24 | 354 |
 | G25 | Incidence Geometry and Buildings | graduate | | G2, A7 | 400 |
 | G26 | Convex Geometry | graduate | | N6 | 450 |
 | G27 | Dimension and Continua | graduate | | G5 | 350 |
@@ -51,7 +51,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G43 | Set-Theoretic Topology | research | | F9, G27 | 350 |
 | G44 | Minimal Surfaces and Scalar Curvature | research | | G8, N20 | 400 |
 
-Totals: 44 volumes, 18,908 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,086 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,056 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,472 pages; research 19 volumes, 8,000 pages.
+Totals: 44 volumes, 18,912 pages; by level: high 1 volume, 354 pages; undergraduate 7 volumes, 3,086 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,056 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,472 pages; research 19 volumes, 8,000 pages.
 
 ## High
 
@@ -64,7 +64,7 @@ slug: olympiad-geometry
 level: high
 grades: [10, 11, 12]
 prereqs: [S24]
-pages: 350
+pages: 354
 msc: [51M, 51N]
 status: writing
 ```
@@ -569,7 +569,7 @@ level: graduate
 prereqs: [G2, A7]
 pages: 400
 msc: [51A, 51E, 20E]
-status: planned
+status: writing
 ```
 
 **Why read it.** Which axioms on points and lines force a projective plane to come from a field? This volume answers that question, then goes on to finite planes and to buildings, the geometries that Tits made for every group of Lie type. You will see a theorem of algebra, the fundamental theorem of projective geometry, come out of axioms about incidence and nothing else.
@@ -621,7 +621,7 @@ level: graduate
 prereqs: [G5]
 pages: 350
 msc: [54F, 54D]
-status: planned
+status: writing
 ```
 
 **Why read it.** Peano's curve fills a square, so what does dimension mean? This volume gives three answers, shows that they agree for separable metric spaces, and proves that R^n has dimension n. Then it opens the strange compact spaces that topology has found: the pseudo-arc, the Hilbert cube and the spaces built from them.

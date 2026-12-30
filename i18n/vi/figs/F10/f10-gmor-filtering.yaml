@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-gmor-filtering.py in Vietnamese.
+'$\mathbb{G}(V, -)$: passes': '$\mathbb{G}(V, -)$: đạt'
+'$1$: fails (F3)': '$1$: không thỏa mãn (F3)'
+alt:
+  f10-gmor-filtering: "Hai hàng. Hàng trên có ba hình nhỏ. F 1: một chấm a duy nhất. F 2: một chấm b với các mũi tên đến hai chấm a và a phẩy. F 3: một chấm b với một mũi tên h đến một chấm a, và hai mũi tên song song u và v từ a đến một chấm a phẩy. Hàng dưới có hai hình. Với hàm tử G của V và gạch ngang: một chấm V 1 với các mũi tên s và t đến hai chấm E s và E t, có nhãn đạt. Với hàm tử hằng 1: một chấm V với hai mũi tên song song s và t đến một chấm E, có nhãn không thỏa mãn F 3."

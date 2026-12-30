@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S16-euclidean-geometry/06-similar-triangles/solutions.md
-source_hash: "0f8bc597"
+source_hash: "b110dc7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ reviewed_by: ""
 1. Chu vi là $3 \cdot 12 = 36$ cm, và diện tích là $3^2 \cdot 6 = 54\ \text{cm}^2$.
 2. $k^2 = 50 / 8 = 6.25$, nên $k = 2.5$.
 3. $AD / AB = 1/3$, nên tam giác $ADE$ có diện tích bằng $\tfrac{1}{9}$ diện tích của $ABC$, và hình thang $DBCE$ có diện tích bằng $\tfrac{8}{9}$.
-4. Hình vẽ cắt một tam giác thành 4 bản sao nhỏ bằng một nửa, điều này cho $k = 2$. Với $k = 3$ ta có thể cắt thành 9 bản sao, nhưng với $k = \sqrt{2}$ thì không có cách cắt nào thành các bản sao bằng nhau. Chứng minh của @thm:smr-area-ratio áp dụng cho mọi $k$.
+4. Hình vẽ cắt một tam giác thành 4 bản sao nhỏ bằng một nửa, điều này cho $k = 2$. Với $k = 3$ ta có thể cắt thành 9 bản sao, nhưng với $k = \sqrt{2}$ thì điều này chỉ làm được với những tam giác đặc biệt, chẳng hạn tam giác vuông cân, được đường cao của nó cắt thành 2 bản sao bằng nhau. Chứng minh của @thm:smr-area-ratio áp dụng cho mọi $k$.
 :::
 
 ## Bài tập
@@ -75,7 +75,7 @@ Theo @thm:smr-intercept, $AE / EC = AD / DB = 3/5$, nên $EC = 4.5 \cdot \tfrac{
 :::
 
 ::: solution exr:smr-which-test
-(a) Các góc thứ ba là $\angle C = 180^\circ - 35^\circ - 85^\circ = 60^\circ$ và $\angle F = 180^\circ - 60^\circ - 35^\circ = 85^\circ$. Vậy cả hai tam giác đều có các góc $35^\circ$, $60^\circ$ và $85^\circ$, và theo trường hợp g.g, $\triangle ABC \sim \triangle EDF$, với $A \to E$, $B \to F$, $C \to D$.
+(a) Các góc thứ ba là $\angle C = 180^\circ - 35^\circ - 85^\circ = 60^\circ$ và $\angle F = 180^\circ - 60^\circ - 35^\circ = 85^\circ$. Vậy cả hai tam giác đều có các góc $35^\circ$, $60^\circ$ và $85^\circ$, và theo trường hợp g.g, $\triangle ABC \sim \triangle EFD$, với $A \to E$, $B \to F$, $C \to D$.
 
 (b) Theo thứ tự tăng dần, các cạnh là 3; 5; 7 và 4,5; 7,5; 10,5, với các tỉ số đều bằng $1.5$. Vậy hai tam giác đồng dạng theo trường hợp c.c.c. Sự tương ứng đưa $AB = 3$ thành $EF = 4.5$, $BC = 5$ thành $FD = 7.5$ và $CA = 7$ thành $DE = 10.5$. Đỉnh $B$ là đỉnh chung của $AB$ và $BC$, nên nó ứng với đỉnh chung $F$ của $EF$ và $FD$. Tương tự, $A \to E$ và $C \to D$: $\triangle ABC \sim \triangle EFD$.
 
@@ -133,7 +133,7 @@ Gọi $T$ là gốc và $P$ là ngọn cây, $M$ là cái gương, $L$ là đi�
 ::: solution exr:smr-half-area
 (a) Tam giác $ADE$ đồng dạng với $ABC$ theo tỉ số $k = AD / AB$, và diện tích của nó bằng $k^2$ lần diện tích của $ABC$. Từ $k^2 = \tfrac{1}{4}$ ta được $k = \tfrac{1}{2}$, nên $AD = 6$ cm: $D$ là trung điểm của $AB$.
 
-(b) Bây giờ $k^2 = \tfrac{1}{2}$, nên $k = 1 / \sqrt{2}$ và $AD = 12 / \sqrt{2} = 6\sqrt{2} \approx 8.49$ cm, tức là khoảng 84,9 mm.
+(b) Bây giờ $k^2 = \tfrac{1}{2}$, nên $k = 1 / \sqrt{2}$ và $AD = 12 / \sqrt{2} = 6\sqrt{2} \approx 8.49$ cm, tức là khoảng 85 mm.
 :::
 
 ::: solution exr:smr-midsegment

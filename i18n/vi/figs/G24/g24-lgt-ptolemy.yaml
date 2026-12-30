@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-lgt-ptolemy.py in Vietnamese.
+'(a)~$D$ on the circle': '(a)~$D$ nằm trên đường tròn'
+'(b)~$D$ off the circle': '(b)~$D$ không nằm trên đường tròn'
+alt:
+  g24-lgt-ptolemy: 'Hai hình. (a) Một đường tròn có bốn điểm A, B, C, D theo thứ tự này, tứ giác ABCD, và hai đường chéo AC và BD được tô màu. (b) Tam giác ABC trong đường tròn ngoại tiếp nét đứt, và một điểm D nằm bên trong tam giác. Các đoạn thẳng kẻ từ D vuông góc với BC, CA, AB lần lượt tại D_a, D_b, D_c, và ba chân này tạo thành tam giác thùy túc, có các cạnh được tô màu.'

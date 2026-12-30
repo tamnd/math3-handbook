@@ -1,0 +1,3 @@
+# The labels of figs/C17/c17-scbr-corner.py in Vietnamese.
+alt:
+  c17-scbr-corner: "Góc dưới bên trái của một hình vuông được tô màu, với điểm góc xbar tại gốc tọa độ. Điểm z nằm trên đường chéo tại (1/4, 1/4). Một mũi tên đậm p_1 đi từ z sang phải, và một mũi tên đậm p_2 đi từ z lên trên. Các chấm rỗng trên hai cạnh của hình vuông đánh dấu các điểm bên ngoài xbar + eps p_2 trên cạnh trái ở độ cao 1/4 và xbar + eps p_1 trên cạnh dưới. Một chấm trên mũi tên p_1 đánh dấu z + t p_1, và một dấu ngoặc nhọn bên dưới mũi tên, từ chấm rỗng trên cạnh trái tới chấm này, được ghi (eps + t) p_1."

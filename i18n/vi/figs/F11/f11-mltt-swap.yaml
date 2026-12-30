@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-mltt-swap.py in Vietnamese.
+'keep each element': 'giữ nguyên mỗi phần tử'
+'exchange': 'đổi chỗ'
+alt:
+  f11-mltt-swap: "Hai hình cạnh nhau. Trong mỗi hình, hai phần tử 0 và 1 của kiểu 2 đứng thành một cột ở bên trái và lại đứng thành một cột ở bên phải. Trong hình bên trái, có tên là giữ nguyên mỗi phần tử, các mũi tên nằm ngang nối 0 với 0 và 1 với 1. Trong hình bên phải, có tên là đổi chỗ, hai mũi tên cắt nhau nối 0 với 1 và 1 với 0."

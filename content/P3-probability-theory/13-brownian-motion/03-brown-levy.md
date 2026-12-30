@@ -20,6 +20,9 @@ Let $D_n = \{k 2^{-n} : 0 \le k \le 2^n\}$ be the dyadic points of level $n$ in 
 The **Schauder functions** on $[0, 1]$ are $s_0(t) = t$ and, for $n \ge 1$ and odd $k$ with $1 \le k < 2^n$, the tents $s_{n,k}$. The tent $s_{n,k}$ is $0$ outside $\big[(k-1) 2^{-n}, (k+1) 2^{-n}\big]$, is linear on each half of that interval, and has the value $2^{-(n+1)/2}$ at its centre $k 2^{-n}$.
 :::
 
+::: lean def:brown-schauder
+:::
+
 @fig:brown-schauder draws the first three levels. The tents of level $n$ have disjoint interiors, and each has its peak at a point of $D_n \setminus D_{n-1}$.
 
 ::: figure fig:brown-schauder {fig=p3-brown-schauder width=1.0 panels=3}
@@ -30,7 +33,7 @@ Let $Z_0$ and $Z_{n,k}$ be independent $N(0, 1)$ variables, and put
 $$ F_0(t) = Z_0 \, s_0(t) , \qquad F_n(t) = \sum_{k \text{ odd}} Z_{n,k} \, s_{n,k}(t) \quad (n \ge 1) . $$ {#eq:brown-levy-series}
 The partial sum $P_N = F_0 + \cdots + F_N$ is the polygon of level $N$ in @fig:brown-levy. Indeed $F_n$ vanishes on $D_{n-1}$ and is linear between the points of $D_n$. At $d = k 2^{-n}$ with $k$ odd it adds $2^{-(n+1)/2} Z_{n,k}$ to the mean of the two neighbours. Each $P_N$ is a sum of independent Gaussian terms, so $\operatorname{Cov}\big(P_N(s), P_N(t)\big) = \sum_e e(s) \, e(t)$ over the Schauder functions $e$ up to level $N$. The program of @fig:brown-schauder checks that this sum up to level $14$ is within $10^{-3}$ of $\min(s, t)$ at two pairs of times.
 
-::: algorithm alg:brown-levy (Lévy's construction on a dyadic grid)
+::: algorithm alg:brown-levy (Lévy's construction on a dyadic grid) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/brownian/brownian.go region=levy
 // LevyPath runs Lévy's construction on [0, 1] up to the given level. The
 // result holds B(k 2^-level) for k = 0, ..., 2^level. Level 0 sets B(0) = 0
@@ -66,6 +69,9 @@ $$ \mathbb{P}(Z \ge x) \le \frac{\varphi(x)}{x} . $$
 For $u \ge x$ we have $u/x \ge 1$, so $\mathbb{P}(Z \ge x) = \int_x^\infty \varphi(u) \, du \le \int_x^\infty \frac{u}{x} \varphi(u) \, du = \frac{\varphi(x)}{x}$.
 :::
 
+::: lean prop:brown-gaussian-tail
+:::
+
 ::: theorem thm:brown-levy-construction (Lévy's construction)
 Almost surely, the series $\sum_{n \ge 0} F_n(t)$ of @eq:brown-levy-series converges uniformly on $[0, 1]$. Its sum $B(t)$ is a Brownian motion on $[0, 1]$: $B$ is a Gaussian process with the mean $0$ and the covariance $\min(s, t)$ on $[0, 1]$, and every path is continuous.
 :::
@@ -82,6 +88,9 @@ Since $2e^{-2} < 1$ these numbers have a finite sum. By the first lemma of Borel
 Step 3: all times. Let $0 \le t_1 < \cdots < t_m \le 1$, and choose dyadic points $t_i^{(j)} \to t_i$ as $j \to \infty$. By step 1 the vector $V_j = \big(B(t_i^{(j)})\big)_i$ has the characteristic function $\exp\big(-\frac12 \sum_{i,l} u_i u_l \min(t_i^{(j)}, t_l^{(j)})\big)$. By continuity of the paths, $V_j \to V = \big(B(t_i)\big)_i$ almost surely. So $e^{i \langle u, V_j \rangle} \to e^{i \langle u, V \rangle}$, and these variables are bounded by $1$. Dominated convergence (N6, @thm:mct-dominated) gives $\mathbb{E} e^{i \langle u, V \rangle} = \exp\big(-\frac12 \sum_{i,l} u_i u_l \min(t_i, t_l)\big)$. So $V \sim N(0, \Sigma)$ with $\Sigma_{il} = \min(t_i, t_l)$.
 :::
 
+::: lean thm:brown-levy-construction
+:::
+
 To get all of $[0, \infty)$, take independent copies $B^{(0)}, B^{(1)}, \ldots$ on $[0, 1]$, and for $t = k + r$ with $k$ an integer and $0 \le r < 1$ put
 $$ B_t = B^{(0)}(1) + \cdots + B^{(k-1)}(1) + B^{(k)}(r) . $$
 The path is continuous, since at each integer $k$ the copy $B^{(k)}$ starts at $0$. The increments over the pieces of any partition are sums of increments of independent copies, so by @prop:brown-increments $B$ is a Brownian motion. So Brownian motion exists.
@@ -92,6 +101,9 @@ Let $C = C[0, \infty)$ be the set of continuous functions $w : [0, \infty) \to \
 
 ::: definition def:brown-wiener-measure (Wiener measure)
 The **Wiener measure** is the probability $\mathbb{W}$ on $(C, \mathcal{C})$ under which the coordinate process $X_t(w) = w(t)$ is a Brownian motion.
+:::
+
+::: lean def:brown-wiener-measure
 :::
 
 It exists: a Brownian motion $B$ with every path continuous defines a map $\omega \mapsto B(\omega)$ into $C$. The map is measurable, since each coordinate $B_t$ is a random variable. Its image law is a Wiener measure. It is unique: the cylinder sets $\{w : (w(t_1), \ldots, w(t_m)) \in A\}$ with Borel sets $A$ form a π-system that generates $\mathcal{C}$. Two Wiener measures agree on the cylinders, so they agree on $\mathcal{C}$ by N6, @thm:salg-uniqueness. The σ-algebra $\mathcal{C}$ is the Borel σ-algebra of the metric of uniform convergence on compact sets [@billingsley1999]. As with the canonical chain of Chapter 12, we may take $\Omega = C$ and $B_t(w) = w(t)$. Wiener built this measure in 1923, before measure theory had a probability language [@wiener1923].

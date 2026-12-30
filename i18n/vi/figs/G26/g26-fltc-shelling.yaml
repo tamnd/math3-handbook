@@ -1,0 +1,3 @@
+# The labels of figs/G26/g26-fltc-shelling.py in Vietnamese.
+alt:
+  g26-fltc-shelling: "Sáu ô xếp thành hai hàng, mỗi hàng ba ô. Mỗi ô vẽ phẳng hình lập phương: một hình vuông nhỏ nằm trong một hình vuông lớn, nối với nhau tại các góc, sao cho hình vuông nhỏ, bốn hình thang và phần bên ngoài hình vuông lớn là sáu mặt tối đa. Trong ô 1, hình vuông nhỏ có màu đậm. Trong các ô 2 đến 5, lần lượt hình thang bên phải, bên trên, bên trái và bên dưới có màu đậm, các mặt tối đa trước đó có màu nhạt, và các cạnh của hình thang đậm màu chạm vào phần nhạt màu được vẽ đậm nét: 1, 2, 2 và 3 cạnh tạo thành một đường gấp khúc. Trong ô 6, một khung bên ngoài hình vuông lớn có màu đậm, và cả bốn cạnh của hình vuông lớn được vẽ đậm nét."

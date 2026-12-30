@@ -51,7 +51,7 @@ Find the silly sentences and fix them. (a) My finger is 7 m long. (b) The bus is
 :::
 
 ::: exercise exr:len-shelf {level=3}
-Kim is 124 cm tall. She stands on a box that is 35 cm high. Her hand reaches 20 cm above her head. Can she reach a shelf that is 1 m 70 cm above the floor?
+Kim is 118 cm tall. She stands on a box that is 35 cm high. Her hand reaches 20 cm above her head. Can she reach a shelf that is 1 m 70 cm above the floor?
 :::
 
 ::: exercise exr:len-ribbon {level=3}

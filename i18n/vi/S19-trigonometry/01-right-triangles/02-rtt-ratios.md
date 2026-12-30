@@ -1,7 +1,7 @@
 ---
 title: "Sin, côsin và tang"
 source: content/S19-trigonometry/01-right-triangles/02-rtt-ratios.md
-source_hash: "1d44876c"
+source_hash: "445a1b5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Máy tính cầm tay cho ba tỉ số với mọi góc. Trước hết hãy đ�
 | $\cos A$ | 0,9848 | 0,9397 | 0,8660 | 0,7660 | 0,6428 | 0,5000 | 0,3420 | 0,1736 |
 | $\tan A$ | 0,1763 | 0,3640 | 0,5774 | 0,8391 | 1,1918 | 1,7321 | 2,7475 | 5,6713 |
 
-Máy tính không đo hình vẽ. Nó tính các giá trị bằng những công thức mà bạn sẽ gặp trong các cuốn sách sau. Hiện tại, giá trị của máy tính là một sự thật mà bạn có thể kiểm tra bằng một hình vẽ cẩn thận, như trong @ex:rtt-measure: bảng cho $\tan 35^\circ \approx 0.7002$, và hình vẽ cho 0,70.
+Máy tính không đo hình vẽ. Nó tính các giá trị bằng những công thức mà bạn sẽ gặp trong các cuốn sách sau. Hiện tại, giá trị của máy tính là một sự thật mà bạn có thể kiểm tra bằng một hình vẽ cẩn thận, như trong @ex:rtt-measure: máy tính cho $\tan 35^\circ \approx 0.7002$, và hình vẽ cho 0,70.
 
 ::: pitfall pit:rtt-sin-times (Sin không phải là một tích)
 $\sin A$ là một số, sin của góc $A$. Nó không phải là “sin” nhân với $A$, và “sin” không kèm góc thì không có nghĩa gì. Vì vậy bạn không thể giản ước: $\frac{\sin A}{A}$ không phải là “sin”, và $\sin 2A$ không phải là $2 \sin A$. Ví dụ, $\sin 60^\circ \approx 0.866$, nhưng $2 \sin 30^\circ = 1$.

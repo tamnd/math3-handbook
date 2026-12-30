@@ -1,0 +1,9 @@
+title: "Định lý biểu diễn Birkhoff cho dàn phân phối hữu hạn"
+budget: 34
+concepts: [lattice-of-down-sets, birkhoff-representation-theorem, zeta-polynomial]
+figures: [d13-brk-divisors, d13-brk-down-sets, d13-brk-irreducible, d13-brk-maps, d13-brk-width, d13-brk-stable, d13-brk-box]
+sources: [birkhoff1933, dilworth1950, stanley2012, gale1962, blair1984, vanhirtumetal2023, vanhirtumetal2024, oeisa000372, mathlib2026]
+source: content/D13-posets-lattices-matroids/05-birkhoff-representation/chapter.yaml
+source_hash: "6a082690"
+translator: agent
+reviewed_by: ""

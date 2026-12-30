@@ -10,7 +10,7 @@ The names come from the powers: $x^n$ is even when $n$ is even and odd when $n$ 
 
 ## Where it goes
 
-In S19 the cosine is an even function and the sine is an odd function. Many identities of trigonometry come from these two facts. In S18 the even part and the odd part of an exponential function are new functions in their own right. In N1, the area under the graph of an odd function from $-a$ to $a$ is 0.
+In S19 the cosine is an even function and the sine is an odd function. Many identities of trigonometry come from these two facts. In S18 the even part and the odd part of an exponential function are new functions in their own right. In N1, the integral of an odd function from $-a$ to $a$ is 0. The integral counts the area below the $x$-axis as negative, and the two halves cancel.
 
 The shift $x = t - \frac p3$, which removes the square term of a cubic, is also the first step of the classical solution of cubic equations. The mirror in a vertical line returns in Chapter 4 for the graphs of $|x - a|$.
 

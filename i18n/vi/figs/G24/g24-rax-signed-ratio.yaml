@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-rax-signed-ratio.py in Vietnamese.
+'(a)~the sign of $r(P)$': '(a)~dấu của $r(P)$'
+'(b)~the graph of $r$': '(b)~đồ thị của $r$'
+alt:
+  g24-rax-signed-ratio: 'Hai hình. (a) Một đường thẳng nằm ngang với hai điểm A và B. Bên trái A ghi -1 < r < 0, giữa A và B ghi r > 0, và bên phải B ghi r < -1. (b) Hệ trục với đồ thị của r = x/(1-x). Đồ thị có hai nhánh: một nhánh đi lên từ độ cao -1 ở xa bên trái, qua gốc tọa độ, rồi lên về phía đường thẳng đứng nét đứt x = 1; nhánh kia đi từ rất thấp ở bên phải x = 1 và lên về phía đường nằm ngang nét đứt ở độ cao -1 mà không chạm đến nó.'

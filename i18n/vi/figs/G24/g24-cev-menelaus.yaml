@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-cev-menelaus.py in Vietnamese.
+'(a)~two points inside the sides': '(a)~hai điểm nằm bên trong các cạnh'
+'(b)~no point inside the sides': '(b)~không điểm nào nằm bên trong các cạnh'
+alt:
+  g24-cev-menelaus: 'Hai hình có cùng một tam giác ABC, với B và C nằm trên cạnh đáy nằm ngang. (a) Một đường thẳng cắt cạnh CA tại E và cạnh AB tại F, đều ở bên trong các cạnh, và cắt đường thẳng BC tại D ở phía bên kia C; cạnh đáy được kéo dài đến D bằng một đường nét đứt. (b) Một đường thẳng nằm phía dưới cạnh đáy không cắt tam giác. Nó cắt đường thẳng BC tại D ở bên trái B, cắt đường thẳng CA tại E ở phía bên kia C và cắt đường thẳng AB tại F ở phía bên kia B; các đường nét đứt kéo dài ba cạnh đến các điểm này.'

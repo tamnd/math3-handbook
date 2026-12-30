@@ -1,0 +1,5 @@
+# The labels of figs/G24/g24-bry-areas.py in Vietnamese.
+'(a)~three areas': '(a)~ba diện tích'
+'(b)~the signs': '(b)~các dấu'
+alt:
+  g24-bry-areas: 'Hai hình. (a) Tam giác ABC với điểm P nằm bên trong, được nối với ba đỉnh. Ba tam giác nhỏ PBC, APC và ABP được tô bằng ba màu và mang các nhãn xK, yK và zK. (b) Ba đường thẳng chứa cạnh của tam giác, được vẽ kéo dài hết hình, chia mặt phẳng thành bảy miền. Trong mỗi miền có ghi dấu của ba tọa độ: (+,+,+) ở bên trong tam giác, một dấu trừ ở ba miền nằm bên ngoài tam giác và kề với một cạnh, và hai dấu trừ ở ba miền tại các đỉnh.'

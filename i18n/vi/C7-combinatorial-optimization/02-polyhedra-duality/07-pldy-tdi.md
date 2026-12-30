@@ -1,7 +1,7 @@
 ---
 title: "Hệ nguyên đối ngẫu hoàn toàn"
 source: content/C7-combinatorial-optimization/02-polyhedra-duality/07-pldy-tdi.md
-source_hash: "2bdd2728"
+source_hash: "54d0396c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Nghiệm duy nhất là $y = (1/2, 1/2, 0)$. Vậy bài toán gốc có một ng
 Cho $A$ và $b$ hữu tỉ. Hệ $Ax \le b$ là **nguyên đối ngẫu hoàn toàn** nếu với mỗi hàng nguyên $c$ mà $\max \{cx : Ax \le b\}$ hữu hạn, bài toán đối ngẫu
 $$ \min \{yb : y \ge 0, \ yA = c\} $$
 có một nghiệm tối ưu nguyên $y$.
+:::
+
+::: lean def:pldy-tdi
 :::
 
 Ta viết TDI cho nguyên đối ngẫu hoàn toàn. Một hệ không có nghiệm là TDI, vì không giá trị lớn nhất nào hữu hạn. Các hàng dạng khác được hiểu như trong Mục 2.3: một phương trình là hai hàng với dấu $\le$, và $x_j \ge 0$ là hàng $-x_j \le 0$. Với một ma trận nguyên, ta có thể bỏ qua các hệ số nhân $v_j$ của các hàng $-x_j \le 0$. Chúng là $v = yA - c$, nên chúng nguyên nếu các hệ số nhân còn lại nguyên.

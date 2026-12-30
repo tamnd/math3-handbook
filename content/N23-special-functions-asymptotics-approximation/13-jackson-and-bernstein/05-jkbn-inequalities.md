@@ -6,9 +6,12 @@ title: The inequalities of Bernstein and Markov
 
 For inverse theorems we need a bound in the other direction. How large can the derivative of a polynomial be, if the polynomial is at most 1? Marcel Riesz found a formula for $T'$ from which one can read the answer [@rieszm1914].
 
-::: theorem thm:jkbn-riesz (Formula of M. Riesz) {lean="none: Mathlib has no such formula; the proof comes with the Lean file of the volume"}
+::: theorem thm:jkbn-riesz (Formula of M. Riesz)
 Let $n \ge 1$, let $T$ be a trigonometric polynomial of degree at most $n$ with real or complex coefficients, and let $t_k = \frac{(2k-1)\pi}{2n}$. Then for all real $t$
 $$ T'(t) = \sum_{k=1}^{2n} (-1)^{k+1} w_k \, T(t + t_k) , \qquad w_k = \frac{1}{4n \sin^2 \frac{t_k}{2}} , \qquad \sum_{k=1}^{2n} w_k = n . $$ {#eq:jkbn-riesz}
+:::
+
+::: lean thm:jkbn-riesz
 :::
 
 This is the **interpolation formula of M. Riesz**.
@@ -53,7 +56,7 @@ func RieszDerivative(f func(float64) float64, n int, t float64) float64 {
 
 ## Bernstein's inequality
 
-::: theorem thm:jkbn-bernstein (Bernstein's inequality) {lean="none: Mathlib has no such inequality for trigonometric polynomials; the proof comes with the Lean file of the volume"}
+::: theorem thm:jkbn-bernstein (Bernstein's inequality)
 Let $T$ be a trigonometric polynomial of degree at most $n$ with real or complex coefficients. Then $\lVert T' \rVert \le n \, \lVert T \rVert$. Equality holds for $\sin nt$.
 :::
 
@@ -61,9 +64,12 @@ Let $T$ be a trigonometric polynomial of degree at most $n$ with real or complex
 For $n = 0$ both sides are 0. For $n \ge 1$, @eq:jkbn-riesz gives $|T'(t)| \le \sum_k w_k \lVert T \rVert = n \lVert T \rVert$.
 :::
 
+::: lean thm:jkbn-bernstein
+:::
+
 This is **Bernstein's inequality for trigonometric polynomials**. The substitution $x = \cos \theta$ brings it to the interval.
 
-::: corollary cor:jkbn-bernstein-interval (Bernstein's inequality on an interval) {lean="none: Mathlib has no such inequality; the proof comes with the Lean file of the volume"}
+::: corollary cor:jkbn-bernstein-interval (Bernstein's inequality on an interval)
 Let $p$ be a real or complex polynomial of degree at most $n$, and let $\lVert p \rVert$ be the maximum of $|p|$ on $[-1, 1]$. Then for $|x| < 1$
 $$ |p'(x)| \le \frac{n}{\sqrt{1 - x^2}} \, \lVert p \rVert . $$
 :::
@@ -72,11 +78,14 @@ $$ |p'(x)| \le \frac{n}{\sqrt{1 - x^2}} \, \lVert p \rVert . $$
 Let $T(\theta) = p(\cos \theta)$. Its degree is at most $n$, and $T'(\theta) = -p'(\cos \theta) \sin \theta$. So $|p'(\cos \theta)| \, |\sin \theta| \le n \lVert p \rVert$.
 :::
 
+::: lean cor:jkbn-bernstein-interval
+:::
+
 Inside the interval the derivative has the size $n$. At the ends the bound is infinite, and there we need another one.
 
 ## Markov's inequality
 
-::: lemma lem:jkbn-schur (From a weight to the ends) {lean="none: Mathlib has no such lemma; it comes with the Lean file of the volume"}
+::: lemma lem:jkbn-schur (From a weight to the ends)
 Let $n \ge 1$, and let $q$ be a polynomial of degree at most $n - 1$ with $|q(x)| \sqrt{1 - x^2} \le 1$ on $[-1, 1]$. Then $|q(x)| \le n$ on $[-1, 1]$.
 :::
 
@@ -90,12 +99,18 @@ $$ q(x) = \sum_{k=1}^n \frac{q(x_k)}{T_n'(x_k)} \cdot \frac{T_n(x)}{x - x_k} , \
 So $|q(x_k) / T_n'(x_k)| \le \frac1n$. All numbers $\frac{T_n(x)}{x - x_k}$ are positive, and their sum is $T_n'(x)$. Hence $|q(x)| \le \frac1n T_n'(x) = U_{n-1}(x)$. With $x = \cos \theta$ this is $\frac{\sin n\theta}{\sin \theta}$, and $|\sin n\theta| \le n |\sin \theta|$ by induction on $n$.
 :::
 
-::: theorem thm:jkbn-markov (Markov) {lean="none: Mathlib has bounds for derivatives of polynomials at points outside the interval; the proof comes with the Lean file of the volume"}
+::: lean lem:jkbn-schur
+:::
+
+::: theorem thm:jkbn-markov (Markov)
 Let $p$ be a real or complex polynomial of degree at most $n$. On $[-1, 1]$ we have $\lVert p' \rVert \le n^2 \lVert p \rVert$. Equality holds for $T_n$.
 :::
 
 ::: proof
 Let $n \ge 1$ and $\lVert p \rVert > 0$. By @cor:jkbn-bernstein-interval the polynomial $q = \frac{p'}{n \lVert p \rVert}$ satisfies the condition of @lem:jkbn-schur. So $|p'| \le n^2 \lVert p \rVert$. For $T_n$ we have $T_n'(1) = n U_{n-1}(1) = n^2$.
+:::
+
+::: lean thm:jkbn-markov
 :::
 
 A. A. Markov found this inequality, and his brother V. A. Markov found the best bound for all higher derivatives [@markoff1916]. It is $\lVert p^{(k)} \rVert \le T_n^{(k)}(1) \, \lVert p \rVert$, which we state without a proof. Together they are the **Markov brothers' inequality**. Outside the interval the bound with $T_n^{(k)}$ is a part of @thm:chba-growth. @fig:jkbn-markov shows the two bounds for the derivative of $T_6$.

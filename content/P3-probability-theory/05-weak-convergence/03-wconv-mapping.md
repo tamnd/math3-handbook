@@ -41,6 +41,9 @@ $$ \limsup_n \mu_n\big(h^{-1}(F)\big) \le \limsup_n \mu_n\big(\overline{h^{-1}(F
 This is the closed set form for the laws $\mu_n \circ h^{-1}$ and $\mu \circ h^{-1}$.
 :::
 
+::: lean thm:wconv-mapping
+:::
+
 A second proof through Skorokhod's representation comes in @sec:wconv-skorokhod. The laws $\mu_n$ may give mass to $D_h$. Only the limit $\mu$ must give it the mass $0$.
 
 ::: example ex:wconv-sign (The sign of a standardized count)

@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ sơ cấp bộ phận"
 source: content/F8-model-theory/01-structures-theories/04-mstr-partial-maps.md
-source_hash: "0bf26d91"
+source_hash: "97f52a87"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \mathfrak{M} \models \varphi(a) \iff \mathfrak{N} \models \varphi(f(a)) $$
 với mỗi $\mathcal{L}$-công thức $\varphi(x)$ và mỗi bộ hữu hạn $a$ trong $A$. Các công thức không có biến tự do, ứng với bộ rỗng, cũng được tính.
 :::
 
+::: lean def:mstr-partial-elementary
+:::
+
 Công thức $x = y$ cho thấy $f$ là đơn ánh. Với $A = M$, ánh xạ là một phép nhúng sơ cấp. Với $A = \emptyset$, chỉ còn lại các câu, nên ánh xạ rỗng là sơ cấp bộ phận khi và chỉ khi $\mathfrak{M} \equiv \mathfrak{N}$. Nếu giữa hai cấu trúc có một ánh xạ sơ cấp bộ phận nào đó, thì hai cấu trúc ấy tương đương sơ cấp.
 
 ::: example ex:mstr-partial-maps (Ba ánh xạ)
@@ -28,6 +31,9 @@ Công thức $x = y$ cho thấy $f$ là đơn ánh. Với $A = M$, ánh xạ là
 
 ::: theorem thm:mstr-extend-map (Mở rộng một ánh xạ sơ cấp bộ phận)
 Cho $\mathfrak{M}$ và $\mathfrak{N}$ là các $\mathcal{L}$-cấu trúc, cho $A \subseteq M$, và cho $f \colon A \to N$ là một ánh xạ sơ cấp bộ phận từ $\mathfrak{M}$ tới $\mathfrak{N}$. Khi đó có một mở rộng sơ cấp $\mathfrak{N}^*$ của $\mathfrak{N}$ và một phép nhúng sơ cấp $g \colon \mathfrak{M} \to \mathfrak{N}^*$ sao cho $g(a) = f(a)$ với mọi $a \in A$.
+:::
+
+::: lean thm:mstr-extend-map
 :::
 
 @fig:mstr-extend-map cho thấy tình huống này. Chứng minh có bốn bước, và mỗi chứng minh bằng tính compact trong cuốn sách này đều có bốn bước như vậy.
@@ -56,6 +62,9 @@ Hai $\mathcal{L}$-cấu trúc $\mathfrak{M}$ và $\mathfrak{N}$ tương đương
 
 ::: proof
 Nếu $\mathfrak{M} \equiv \mathfrak{N}$, thì ánh xạ rỗng là sơ cấp bộ phận, và @thm:mstr-extend-map với $A = \emptyset$ cho $\mathfrak{N}^*$ và $g$. Ngược lại, nếu có $\mathfrak{N}^*$ và phép nhúng ấy, thì $\mathfrak{M} \equiv \mathfrak{N}^* \equiv \mathfrak{N}$. Bây giờ giả sử $\mathfrak{M} \equiv \mathfrak{N}$, và $\mathfrak{N}$ có đúng $n$ phần tử. Có một câu nói lên điều này (@prop:fol-at-least-n), và câu ấy cũng đúng trong $\mathfrak{N}^*$ và trong $\mathfrak{M}$. Vậy $N^* = N$, và $g$ là một đơn ánh giữa hai tập có $n$ phần tử. Do đó $g$ là một phép nhúng sơ cấp lên toàn bộ $\mathfrak{N}$, và đó là một đẳng cấu.
+:::
+
+::: lean cor:mstr-common-extension
 :::
 
 ::: check chk:mstr-partial-maps

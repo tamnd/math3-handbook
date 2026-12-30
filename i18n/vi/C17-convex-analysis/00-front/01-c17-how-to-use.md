@@ -1,12 +1,12 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C17-convex-analysis/00-front/01-c17-how-to-use.md
-source_hash: "cf7c3598"
+source_hash: "7e914501"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy cực đại hóa $3x_1 + 2x_2$ với các điều kiện $x_1 + x_2 \le 4$, $x_1 + 3x_2 \le 6$, $x_1 \le 3$ và $x_1, x_2 \ge 0$. Điểm $(3, 1)$ thỏa mãn các điều kiện và có giá trị 11. Làm sao chứng minh rằng không điểm nào khác tốt hơn? Hãy cộng hai lần điều kiện thứ nhất với điều kiện thứ ba: $3x_1 + 2x_2 = 2(x_1 + x_2) + x_1 \le 8 + 3 = 11$. Các số $(2, 0, 1)$ là một chứng minh trọn vẹn của cận này, và C4 cho thấy mỗi bài toán quy hoạch tuyến tính có nghiệm đều có những số như vậy. Bây giờ hãy cực tiểu hóa $x_1$ với điều kiện ma trận đối xứng có các hàng $(0, x_1, 0)$, $(x_1, x_2, 0)$ và $(0, 0, x_1 + 1)$ là nửa xác định dương. Phần tử đầu tiên trên đường chéo của nó là 0, nên hàng đầu của nó bằng 0, và mọi điểm thỏa mãn điều kiện đều có $x_1 = 0$. Giá trị nhỏ nhất là 0. Nhưng cận tốt nhất mà các nhân tử chứng minh được ở đây là $-1$. Vì sao phương pháp này thất bại với ma trận mà không thất bại với quy hoạch tuyến tính, và sửa nó bằng cách nào? Và phương pháp này trở thành gì khi ẩn là một hàm? Cuốn sách này trả lời các câu hỏi đó. @fig:c17-chapter-graph cho thấy mười hai chương của cuốn sách trong bốn phần và cách chúng phụ thuộc vào nhau.
+Hãy cực đại hóa $3x_1 + 2x_2$ với các điều kiện $x_1 + x_2 \le 4$, $x_1 + 3x_2 \le 6$, $x_1 \le 3$ và $x_1, x_2 \ge 0$. Điểm $(3, 1)$ thỏa mãn các điều kiện và có giá trị 11. Làm sao chứng minh rằng không điểm nào khác tốt hơn? Hãy cộng hai lần điều kiện thứ nhất với điều kiện thứ ba: $3x_1 + 2x_2 = 2(x_1 + x_2) + x_1 \le 8 + 3 = 11$. Các số $(2, 0, 1)$ là một chứng minh trọn vẹn của cận này, và C4 cho thấy mỗi bài toán quy hoạch tuyến tính có nghiệm đều có những số như vậy. Bây giờ hãy cực tiểu hóa $x_1$ với điều kiện ma trận đối xứng có các hàng $(0, x_1, 0)$, $(x_1, x_2, 0)$ và $(0, 0, x_1 + 1)$ là nửa xác định dương. Phần tử đầu tiên trên đường chéo của nó là 0, nên hàng đầu của nó bằng 0, và mọi điểm thỏa mãn điều kiện đều có $x_1 = 0$. Giá trị nhỏ nhất là 0. Nhưng cận tốt nhất mà các nhân tử chứng minh được ở đây là $-1$. Vì sao phương pháp này không còn đúng với ma trận trong khi vẫn đúng với quy hoạch tuyến tính, và sửa nó bằng cách nào? Và phương pháp này trở thành gì khi ẩn là một hàm? Cuốn sách này trả lời các câu hỏi đó. @fig:c17-chapter-graph cho thấy mười hai chương của cuốn sách trong bốn phần và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:c17-chapter-graph {fig=c17-front-chapter-graph width=0.95}
 Mười hai chương của cuốn sách này, với tên rút gọn, trong các khung ứng với bốn phần. Lộ trình ngắn nhất đến cột mốc nằm trong các Chương 11 và 12, được tô nền. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng các chương có một đường đi theo các mũi tên dẫn tới nó. Bảng các lộ trình đọc dưới đây nêu tên các mục, vì một chương thường chỉ dùng vài mục của một chương trước. Hình chỉ vẽ những mũi tên không suy ra được từ một đường đi khác gồm các mũi tên.
@@ -16,21 +16,21 @@ Mười hai chương của cuốn sách này, với tên rút gọn, trong các 
 
 Một phương pháp xuyên suốt cuốn sách này. Mỗi bài toán lồi có một bài toán đối ngẫu, và mỗi điểm đối ngẫu là một chứng minh cho một cận. Trước hết bạn tách hai tập lồi bằng một phiếm hàm tuyến tính. Sau đó bạn viết phiếm hàm này dưới dạng một hàm liên hợp, một dưới gradient, một nhân tử hay một vectơ bù. Lần nào bạn cũng đặt ra hai câu hỏi sau. Cận đối ngẫu tốt nhất có bằng giá trị của bài toán không? Có điểm đối ngẫu nào đạt được cận đó không?
 
-Trong $\mathbb{R}^n$ các câu trả lời của C4 thường là có. Trong một không gian vô hạn chiều, có thể không có phiếm hàm nào tách được hai tập lồi đóng rời nhau. Tập các điểm mà tại đó một hàm lồi đóng nhận giá trị hữu hạn có thể trù mật và không có điểm trong nào, và khi đó các định lý của C4 về dưới gradient không áp dụng được. Cuốn sách này tìm ra các giả thiết đúng, chứng minh các định lý, và cho một ví dụ về mỗi trường hợp thất bại. Sau đó nó dùng phương pháp này cho các toán tử, cho các hàm không lồi, và cho quy hoạch tuyến tính và quy hoạch nón. Cột mốc của cuốn sách là định lý của Nesterov và Nemirovski về phương pháp bám đường. Định lý nói về một bài toán lồi trên một tập bị chặn có một hàm chắn tự tương hợp với tham số $\nu$. Từ một điểm trong cho trước, $O(\sqrt{\nu} \log(\nu/\varepsilon))$ bước của phương pháp Newton giải bài toán với độ chính xác tương đối $\varepsilon$. Hằng số chỉ phụ thuộc vào việc điểm trong đó gần biên đến mức nào.
+Trong $\mathbb{R}^n$ các câu trả lời của C4 thường là có. Trong một không gian vô hạn chiều, có thể không có phiếm hàm nào tách được hai tập lồi đóng rời nhau. Tập các điểm mà tại đó một hàm lồi đóng nhận giá trị hữu hạn có thể trù mật và không có điểm trong nào, và khi đó các định lý của C4 về dưới gradient không áp dụng được. Cuốn sách này tìm ra các giả thiết đúng, chứng minh các định lý, và cho một ví dụ về mỗi trường hợp mà kết luận không còn đúng. Sau đó nó dùng phương pháp này cho các toán tử, cho các hàm không lồi, và cho quy hoạch tuyến tính và quy hoạch nón. Cột mốc của cuốn sách là định lý của Nesterov và Nemirovski về phương pháp bám đường. Định lý nói về một bài toán lồi trên một tập bị chặn có một hàm chắn tự tương hợp với tham số $\nu$. Từ một điểm trong cho trước, $O(\sqrt{\nu} \log(\nu/\varepsilon))$ bước của phương pháp Newton giải bài toán với độ chính xác tương đối $\varepsilon$. Hằng số chỉ phụ thuộc vào việc điểm trong đó gần biên đến mức nào.
 
 Khi học xong cuốn sách, bạn có thể:
 
 - nói khi nào một phiếm hàm tách hai tập lồi trong một không gian vô hạn chiều, và cho hai tập mà không phiếm hàm nào tách được;
 - tính các hàm liên hợp, các hàm lùi xa và các $\varepsilon$-dưới vi phân, kể cả của các phiếm hàm tích phân;
 - viết bài toán đối ngẫu của một bài toán lồi từ một phép nhiễu, và nêu tên giả thiết khép khe đối ngẫu;
-- phân biệt việc hai giá trị bằng nhau với việc có một điểm đạt được giá trị đó, và cho một ví dụ về mỗi trường hợp thất bại;
+- phân biệt việc hai giá trị bằng nhau với việc có một điểm đạt được giá trị đó, và cho một ví dụ về mỗi trường hợp mà điều đó không xảy ra;
 - giải một phương trình với một toán tử đơn điệu, và tách một tổng của hai toán tử thành các bước mà bạn tính được;
 - dùng một dưới vi phân khi không có tính lồi, và kiểm tra tính chính quy mêtric bằng một đối đạo hàm;
 - chặn khoảng cách đến một tập đa diện bằng phần dư, và giải thích vì sao quy hoạch tuyến tính giải được trong thời gian đa thức;
-- nói những gì đã biết về đường kính của các tập đa diện, và từ các đa diện hình thoi dài dựng những đa diện lồi vượt quá cận của Hirsch;
+- nói những gì đã biết về đường kính của các tập đa diện, và từ các đa diện con thoi dài dựng những đa diện lồi vượt quá cận của Hirsch;
 - viết một bài toán thành một quy hoạch nón với nón Lorentz, nón mũ và nón nửa xác định dương;
 - sửa một quy hoạch nửa xác định có khe đối ngẫu, bằng phép rút gọn mặt;
-- kiểm tra một đa thức có hypebolic hay không, và viết ra nón và hàm chắn của nó;
+- kiểm tra một đa thức có hyperbolic hay không, và viết ra nón và hàm chắn của nó;
 - tính tham số của một hàm chắn, và chứng minh số bước của một phương pháp bám đường mà chỉ dựa vào hàm chắn đó.
 
 ## Cuốn sách này dành cho ai
@@ -41,7 +41,7 @@ Bạn cần C4 cho cả bốn phần. Từ C4 bạn cần Chương 1 về tập 
 
 Bạn cần N7 cho Phần I và II. Một số mục của Phần III và IV, như Mục 8.2 và 11.5, dùng các mục của Phần I, nên chúng cũng cần N7. Chương 4 của N7 cho định lý Hahn-Banach cùng phép tách trong một không gian định chuẩn. Chương 7 cho các tôpô yếu, với bổ đề Mazur, định lý Banach-Alaoglu và định lý Krein-Milman. Từ N7 bạn còn cần Mục 2.1, 2.4 và 2.7 về không gian Hilbert, và Chương 6 về các không gian đối ngẫu của $L^p$. Mục 5.2 và 5.3 cho định lý Banach-Steinhaus và định lý ánh xạ mở. Mục 12.2 của N7 cho các không gian lồi địa phương, còn Mục 9.2 và 9.8 cho các toán tử compact và định lý điểm bất động mà Mục 5.6 của cuốn sách này cần.
 
-Một số định lý đến từ các cuốn sách làm nền tảng cho hai cuốn đó. Từ F3 bạn cần bổ đề Zorn ở Mục 7.3, và từ N1 cần bất đẳng thức Grönwall ở Mục 17.6. Từ N2 bạn cần tập compact và giá trị cực trị ở Mục 2.3 và 2.5, công thức Taylor ở Mục 6.4, và ánh xạ co ở Mục 8.2. Từ N3 bạn cần định lý Baire ở Mục 9.2, ánh xạ co ở Chương 8, và các định lý hàm ngược và hàm ẩn ở Mục 11.6 và 11.7. Từ N6 bạn cần các định lý hội tụ ở Chương 6, định lý Fubini ở Chương 7, và Mục 8.5 về các dãy con hội tụ hầu khắp nơi. Bạn còn cần phép đổi biến tuyến tính ở Mục 11.1 của N6 và biểu diễn Riesz của các phiếm hàm trên $C(K)$ ở Mục 12.4. Từ G1 bạn cần các không gian compact ở Chương 5 và định lý Tychonoff ở Chương 9. Từ A1 bạn cần quy tắc Cramer ở Mục 7.7, định lý phổ ở Mục 12.2 và phân tích Cholesky ở Mục 12.5. Từ A2 bạn cần căn bậc hai dương ở Mục 9.6 và định lý Courant-Fischer ở Mục 13.5. Văn bản nhắc lại mỗi định lý này ở chỗ dùng đến nó.
+Một số định lý đến từ các cuốn sách làm nền tảng cho hai cuốn đó. Từ F3 bạn cần bổ đề Zorn ở Mục 7.3. Từ N2 bạn cần tập compact và giá trị cực trị ở Mục 2.3 và 2.5, công thức Taylor ở Mục 6.4, và ánh xạ co ở Mục 8.2. Từ N3 bạn cần định lý Baire ở Mục 9.2, ánh xạ co ở Chương 8, và các định lý hàm ngược và hàm ẩn ở Mục 11.6 và 11.7. Từ N6 bạn cần các định lý hội tụ ở Chương 6, định lý Fubini ở Chương 7, và Mục 8.5 về các dãy con hội tụ hầu khắp nơi. Bạn còn cần phép đổi biến tuyến tính ở Mục 11.1 của N6 và biểu diễn Riesz của các phiếm hàm trên $C(K)$ ở Mục 12.4. Từ G1 bạn cần các không gian compact ở Chương 5 và định lý Tychonoff ở Chương 9. Từ A1 bạn cần quy tắc Cramer ở Mục 7.7, định lý phổ ở Mục 12.2 và phân tích Cholesky ở Mục 12.5. Từ A2 bạn cần căn bậc hai dương ở Mục 9.6 và định lý Courant-Fischer ở Mục 13.5. Văn bản nhắc lại mỗi định lý này ở chỗ dùng đến nó.
 
 Bạn không cần tất cả những điều này ngay từ đầu. Mục 11.2 đến 11.4 và 12.2 đến 12.4 dẫn đến cột mốc. Chúng dùng C4 và giải tích của N2 và N3, và không dùng định lý nào của N7. Chương 7 chỉ dùng C4, đại số tuyến tính, và từ N6 là phép đổi biến tuyến tính. Hãy làm bài kiểm tra @sec:c17-are-you-ready trước. Bài mất khoảng 60 phút. Mỗi đáp án nêu tên mục của một cuốn sách trước dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -95,7 +95,7 @@ Phần I, Chương 1 đến 4, là giải tích lồi trong không gian vô hạ
 
 Phần II, Chương 5 và 6, đi từ các hàm sang các toán tử, rồi bỏ giả thiết lồi. Chương 5 nghiên cứu các toán tử đơn điệu cực đại, các giải thức của chúng, và các phương pháp tách một bài toán thành hai bài toán dễ hơn. Chương 6 là giải tích biến phân: các nón pháp tuyến và các dưới gradient khi không có tính lồi, và tính chính quy mêtric.
 
-Phần III, Chương 7 đến 10, nói về quy hoạch tuyến tính và quy hoạch nón. Chương 7 trình bày các tập đa diện, độ lớn của các số trong một bài toán quy hoạch tuyến tính, phương pháp ellipsoid và đường kính. Chương 8 cho thấy những bài toán nào viết được bằng một nón. Chương 9 chứng minh đối ngẫu nón và sửa các khe đối ngẫu bằng phép rút gọn mặt. Chương 10 nói về các đa thức hypebolic. Định thức của một ma trận đối xứng là một đa thức như vậy, và nón của nó là nón các ma trận nửa xác định dương.
+Phần III, Chương 7 đến 10, nói về quy hoạch tuyến tính và quy hoạch nón. Chương 7 trình bày các tập đa diện, độ lớn của các số trong một bài toán quy hoạch tuyến tính, phương pháp ellipsoid và đường kính. Chương 8 cho thấy những bài toán nào viết được bằng một nón. Chương 9 chứng minh đối ngẫu nón và sửa các khe đối ngẫu bằng phép rút gọn mặt. Chương 10 nói về các đa thức hyperbolic. Định thức của một ma trận đối xứng là một đa thức như vậy, và nón của nó là nón các ma trận nửa xác định dương.
 
 Phần IV, Chương 11 và 12, nói về các phương pháp điểm trong. Chương 11 xây dựng các hàm chắn tự tương hợp và các quy tắc tính của chúng. Nó chứng minh rằng mỗi tập lồi đóng có số chiều $n$ và không chứa đường thẳng nào đều có một hàm chắn với tham số không quá $n + 1$. Chương 12 đi theo đường trung tâm và chứng minh cột mốc.
 
@@ -112,7 +112,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 | Dưới vi phân khi không có tính lồi | 1.2 đến 1.4, 2.2 đến 2.5, 3.2 đến 3.5 và 6.2 đến 6.8 |
 | Hình học của quy hoạch tuyến tính | 7.2 đến 7.7 |
 | Quy hoạch nón và phép rút gọn mặt | 1.2 đến 1.5, 1.7, 1.8, 2.2 đến 2.5, 3.2, 3.3, 4.2 đến 4.4, 8.2, 8.3, 8.5 đến 8.7, 9.2, 9.3 và 9.5 đến 9.7 |
-| Đa thức hypebolic | 1.2 đến 1.4, 2.2 đến 2.4, 3.2, 3.3, 4.2, 4.3, 8.2, 8.3, 8.5 và 10.2 đến 10.7 |
+| Đa thức hyperbolic | 1.2 đến 1.4, 2.2 đến 2.4, 3.2, 3.3, 4.2, 4.3, 8.2, 8.3, 8.5 và 10.2 đến 10.7 |
 | Một khóa học một học kỳ | 1.2 đến 1.8, 2.2 đến 2.7, 3.2 đến 3.5, 4.2 đến 4.5, 5.2 đến 5.4, 5.7, 5.8, 8.2, 9.2, 9.3, 9.5, 9.6, 11.2 đến 11.4 và 12.2 đến 12.4 |
 
 Lộ trình ngắn nhất đến cột mốc bắt đầu từ C4. Nó giả định rằng hàm chắn đã được cho sẵn. Lộ trình thứ hai còn xây dựng các hàm chắn cho các nón thường gặp và cho mỗi miền lồi không chứa đường thẳng nào.

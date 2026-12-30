@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S24-precalculus/02-new-from-old/notes.md
-source_hash: "a6c38b8d"
+source_hash: "583dbae2"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Về sau, trong thế kỷ mười tám và mười chín, các bài toán về 
 
 ## Đi tiếp từ đây
 
-Chương 3 chứng minh $x + \frac{1}{x} \ge 2$ bằng bất đẳng thức giữa các trung bình. Chương 9 hỏi đồ thị của một tổng, một tích hay một hàm hợp dốc đến mức nào. Trong cuốn N1 *Giải tích*, câu trả lời là quy tắc đạo hàm của tổng, của tích, của thương và quy tắc dây chuyền, mỗi quy tắc cho một cách kết hợp trong chương này. Phép kẹp của @thm:nfo-sinc là bước đầu tiên hướng tới hệ số góc của $\sin x$ tại 0 trong Chương 9 và trong N1. Chương 12 kết hợp việc đi tìm tập xác định, bảng xét dấu và dáng điệu ở hai đầu thành những hình phác họa đầy đủ.
+Chương 3 chứng minh $x + \frac{1}{x} \ge 2$ bằng bất đẳng thức giữa các trung bình. Chương 9 hỏi đồ thị của một tổng hay một tích dốc đến mức nào. Cuốn N1 *Giải tích* trả lời câu hỏi này cho cả thương và hàm hợp. Các câu trả lời là quy tắc đạo hàm của tổng, của tích, của thương và quy tắc dây chuyền, mỗi quy tắc cho một cách kết hợp trong chương này. Phép kẹp của @thm:nfo-sinc là bước đầu tiên hướng tới hệ số góc của $\sin x$ tại 0 trong Chương 9 và trong N1. Chương 12 kết hợp việc đi tìm tập xác định, bảng xét dấu và dáng điệu ở hai đầu thành những hình phác họa đầy đủ.
 
 ## Sách khác
 

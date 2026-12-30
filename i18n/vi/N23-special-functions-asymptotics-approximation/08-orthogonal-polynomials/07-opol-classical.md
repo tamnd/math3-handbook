@@ -1,7 +1,7 @@
 ---
 title: "Các họ cổ điển"
 source: content/N23-special-functions-asymptotics-approximation/08-orthogonal-polynomials/07-opol-classical.md
-source_hash: "374ce074"
+source_hash: "0beac2a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ba hàm trọng xuất hiện nhiều lần: một tích các lũy thừa trên 
 
 Trong mục này, $\alpha, \beta > -1$ là các số thực, nên các hàm trọng khả tích. [[pochhammer-symbol|Ký hiệu Pochhammer]] $(a)_n = a(a+1) \cdots (a+n-1)$ là ký hiệu của @eq:gmfn-pochhammer.
 
-::: definition def:opol-classical (Các họ cổ điển) {lean="none: Mathlib có các đa thức Hermite với một hàm trọng khác, các đa thức Legendre dịch chuyển và các đa thức Chebyshev, nhưng không có các họ này"}
+::: definition def:opol-classical (Các họ cổ điển)
 Với $n \ge 0$, các đa thức của bảng có bậc $n$. Mỗi đa thức trực giao, đối với hàm trọng của mình, với mọi đa thức bậc nhỏ hơn $n$. Cột cuối cố định thừa số hằng.
 
 | Tên | Ký hiệu | Hàm trọng | Chuẩn hóa |
@@ -23,6 +23,9 @@ Với $n \ge 0$, các đa thức của bảng có bậc $n$. Mỗi đa thức tr
 | Hermite | $H_n$ | $e^{-x^2}$ trên $\mathbb{R}$ | hệ số của $x^n$ là $2^n$ |
 
 Dòng đầu là một **đa thức Jacobi**, dòng thứ hai là một **đa thức Gegenbauer** và dòng thứ ba là một **đa thức Laguerre**.
+:::
+
+::: lean def:opol-classical
 :::
 
 Định nghĩa này có nghĩa. Theo @thm:opol-recurrence, đa thức cần tìm là một bội của $p_n$. Theo @thm:opol-zeros, $p_n$ không có không điểm tại đầu nào của khoảng, nên có đúng một bội nhận giá trị đã cho. Các giá trị đã cho khác 0. Các đa thức Hermite cũng là các đa thức trong N8, vì công thức @eq:plch-rodrigues của N8 có cùng hệ số đầu.
@@ -47,7 +50,7 @@ Trước khi dùng một công thức lấy từ một bảng, bạn hãy xem c�
 
 ## Các công thức Rodrigues
 
-::: theorem thm:opol-rodrigues (Các công thức Rodrigues) {lean="none: Mathlib có trường hợp Hermite với một hàm trọng khác; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:opol-rodrigues (Các công thức Rodrigues)
 Với $n \ge 0$, và $x$ thuộc khoảng mở của hàm trọng,
 $$ P_n^{(\alpha,\beta)}(x) = \frac{(-1)^n}{2^n \, n!} \, (1 - x)^{-\alpha} (1 + x)^{-\beta} \, \frac{d^n}{dx^n} \Big( (1 - x)^{\alpha + n} (1 + x)^{\beta + n} \Big) , $$ {#eq:opol-rodrigues-jacobi}
 $$ L_n^{(\alpha)}(x) = \frac{x^{-\alpha} e^x}{n!} \, \frac{d^n}{dx^n} \Big( x^{n + \alpha} e^{-x} \Big) , \qquad H_n(x) = (-1)^n \, e^{x^2} \, \frac{d^n}{dx^n} e^{-x^2} . $$ {#eq:opol-rodrigues}
@@ -69,6 +72,9 @@ $$ R_n(x) = (1 - x)^{-\alpha} (1 + x)^{-\beta} \sum_{k=0}^n \binom nk \, \Big( (
 Số hạng có chỉ số $k$ chứa thừa số $(1 - x)^{n-k}$. Vậy tại $x = 1$ chỉ còn lại số hạng $k = n$, và $R_n(1) = (-1)^n (\alpha + 1)_n \, 2^n$. Nhân với thừa số $\frac{(-1)^n}{2^n n!}$, ta được giá trị trong định nghĩa. Đối với hàm trọng Laguerre, tương tự, tại $x = 0$ chỉ còn lại số hạng mà mọi đạo hàm đều tác động lên $x^{n+\alpha}$, và $R_n(0) = (\alpha + 1)_n$. Đối với hàm trọng Hermite, @eq:opol-rodrigues-step cho $r_{j+1} = -2x \, r_j + r_j'$ với $r_0 = 1$. Vậy $r_n$ có hệ số đầu $(-2)^n$.
 :::
 
+::: lean thm:opol-rodrigues
+:::
+
 Trong @eq:opol-rodrigues-jacobi, ta thay $x$ bằng $-x$ và được tính đối xứng
 $$ P_n^{(\alpha,\beta)}(-x) = (-1)^n \, P_n^{(\beta,\alpha)}(x) , \qquad \text{nên} \quad P_n^{(\alpha,\beta)}(-1) = (-1)^n \, \frac{(\beta + 1)_n}{n!} . $$ {#eq:opol-jacobi-symmetry}
 Đối với các đa thức Laguerre, quy tắc đạo hàm của tích cho ngay mọi hệ số:
@@ -77,7 +83,7 @@ Ví dụ, $L_1^{(\alpha)}(x) = \alpha + 1 - x$ và $L_2^{(0)}(x) = 1 - 2x + \fra
 
 ## Các phương trình vi phân
 
-::: proposition prop:opol-classical-ode (Các phương trình cấp hai) {lean="none: Mathlib không có phương trình vi phân của các họ này"}
+::: proposition prop:opol-classical-ode (Các phương trình cấp hai)
 1. Các đa thức $y = P_n^{(\alpha,\beta)}$, $y = L_n^{(\alpha)}$ và $y = H_n$ lần lượt thỏa mãn
 $$ (1 - x^2) \, y'' + \big( \beta - \alpha - (\alpha + \beta + 2) x \big) \, y' + n (n + \alpha + \beta + 1) \, y = 0 , $$ {#eq:opol-ode-jacobi}
 $$ x \, y'' + (\alpha + 1 - x) \, y' + n \, y = 0 , \qquad y'' - 2x \, y' + 2n \, y = 0 . $$ {#eq:opol-ode}
@@ -95,11 +101,14 @@ $$ t (1 - t) \, u'' + \big( \alpha + 1 - (\alpha + \beta + 2) t \big) \, u' + n 
 Đây là phương trình siêu bội với $a = -n$, $b = n + \alpha + \beta + 1$ và $c = \alpha + 1 > 0$. Theo @prop:hygf-ode, một nghiệm chỉnh hình ở gần 0 là một bội của $F(a, b; c; t)$. Giá trị tại $t = 0$ là $y(1) = \frac{(\alpha + 1)_n}{n!}$.
 :::
 
+::: lean prop:opol-classical-ode
+:::
+
 Hai công thức cho giá trị tại $-1$ kiểm tra lẫn nhau. Trong @eq:opol-hypergeometric, tổng Vandermonde (@cor:hygf-vandermonde) cho $F(-n, n + \alpha + \beta + 1; \alpha + 1; 1) = \frac{(-n - \beta)_n}{(\alpha + 1)_n} = (-1)^n \frac{(\beta + 1)_n}{(\alpha + 1)_n}$, và kết quả này phù hợp với @eq:opol-jacobi-symmetry.
 
 ## Chuẩn và hệ thức truy hồi
 
-::: proposition prop:opol-norms (Chuẩn) {lean="none: Mathlib có trường hợp Chebyshev; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: proposition prop:opol-norms (Chuẩn)
 Với $n \ge 1$
 $$ \int_{-1}^1 P_n^{(\alpha,\beta)}(x)^2 \, (1 - x)^\alpha (1 + x)^\beta \, dx = \frac{2^{\alpha+\beta+1}}{2n + \alpha + \beta + 1} \cdot \frac{\Gamma(n + \alpha + 1) \, \Gamma(n + \beta + 1)}{n! \; \Gamma(n + \alpha + \beta + 1)} . $$ {#eq:opol-norm-jacobi}
 Với $n = 0$, tích phân là $2^{\alpha+\beta+1} \frac{\Gamma(\alpha + 1) \, \Gamma(\beta + 1)}{\Gamma(\alpha + \beta + 2)}$. Với $n \ge 0$
@@ -119,6 +128,9 @@ Với $n = 0$, đây là khẳng định cần chứng minh. Với $n \ge 1$, s�
 *Laguerre.* Ở đây $c = \frac{1}{n!}$, $k_n = \frac{(-1)^n}{n!}$ theo @eq:opol-laguerre-sum, và $\int_0^\infty x^{n+\alpha} e^{-x} \, dx = \Gamma(n + \alpha + 1)$.
 
 *Hermite.* Ở đây $c = (-1)^n$, $k_n = 2^n$, và $\int e^{-x^2} \, dx = \sqrt\pi$.
+:::
+
+::: lean prop:opol-norms
 :::
 
 Các chuẩn và các hệ số đầu cho các số của hệ thức truy hồi.

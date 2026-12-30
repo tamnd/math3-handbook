@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F14-monoidal-categories/02-coherence/summary.md
-source_hash: "42dadbab"
+source_hash: "a82a2169"
 translator: agent
 reviewed_by: ""
 ---

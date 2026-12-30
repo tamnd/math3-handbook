@@ -1,0 +1,9 @@
+title: "Định lý treo Freudenthal"
+budget: 22
+concepts: [suspension-unit-map, freudenthal-suspension-theorem, wedge-connectivity-lemma, stable-range]
+figures: [f11-freu-table, f11-freu-sigma, f11-freu-wedge, f11-freu-codes, f11-freu-proof, f11-freu-diagonal, f11-freu-range]
+sources: [hottbook2013, freudenthal1938, licatafinster2014, brunerie2016, favoniaetal2016, ljungstrommortberg2023, toda1962, wangxu2017, isaksenwangxu2023, hatcher2002, cagne2026, kryazhev2026]
+source: content/F11-homotopy-type-theory/10-freudenthal-suspension/chapter.yaml
+source_hash: "38314f7a"
+translator: agent
+reviewed_by: ""

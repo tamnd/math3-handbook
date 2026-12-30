@@ -12,7 +12,7 @@ The idea is to cut the parts again, into smaller equal parts. Look at @fig:cmp-c
 The top strip shows $\frac{2}{3}$. In the bottom strip, each third is cut into 2 equal parts, so it shows $\frac{4}{6}$. The shaded part has the same length.
 :::
 
-We did not add or take away any of the strip. The shaded part has the same length. Only the names of the parts changed. So $\frac{2}{3}$ and $\frac{4}{6}$ are the same amount: $\frac{2}{3} = \frac{4}{6}$. When we cut each part into 2, the number of all the parts doubles, and the number of shaded parts doubles too. In Chapter 3 you learn more about fractions that name the same amount.
+We did not add or take away any of the strip. The shaded part has the same length. Only the names of the parts changed. So $\frac{2}{3}$ and $\frac{4}{6}$ are the same amount: $\frac{2}{3} = \frac{4}{6}$. When we cut each part into 2, the number of all the parts doubles, and the number of shaded parts doubles too. In Chapter 3 you learned more about fractions that name the same amount.
 
 ## Compare two thirds and three quarters
 

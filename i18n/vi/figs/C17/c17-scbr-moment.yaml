@@ -1,0 +1,3 @@
+# The labels of figs/C17/c17-scbr-moment.py in Vietnamese.
+alt:
+  c17-scbr-moment: "Hai đường cong mật độ theo t từ trừ 3.5 đến 4. Đường cong hình chuông p có tâm tại 0. Đường cong q bằng 0 ở bên trái t = trừ 1, nhảy lên 1 tại trừ 1, và giảm dần từ đó. Các đường đứng nét đứt đánh dấu t = trừ 1, b và c, nơi hai đường cong cắt nhau. Dấu của p trừ q được ghi giữa chúng: cộng ở bên trái trừ 1, trừ giữa trừ 1 và b, cộng giữa b và c, và trừ ở bên phải c."

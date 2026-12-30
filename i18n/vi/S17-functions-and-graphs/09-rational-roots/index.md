@@ -1,7 +1,7 @@
 ---
 title: "Phân số nào có thể là nghiệm?"
 source: content/S17-functions-and-graphs/09-rational-roots/index.md
-source_hash: "9da1e6f8"
+source_hash: "9ebeb15b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ 2x^3 + 3x^2 - 8x + 3 = 0. $$
 Đồ thị của $y = 2x^3 + 3x^2 - 8x + 3$. Chỉ có tám phân số có thể là nghiệm, và chúng được đánh dấu trên trục $x$. Đồ thị cắt trục tại ba trong số đó, $-3$, $\frac{1}{2}$ và 1, là các điểm được tô đậm.
 :::
 
-Cùng phép thử đó cũng cho ta biết khi nào không có nghiệm hữu tỉ nào cả. Khi đó các nghiệm là vô tỉ, và ta có một cách mới để chứng minh rằng những số như $\sqrt{2}$, $\sqrt[3]{5}$ và $\sqrt{2} + \sqrt{3}$ là vô tỉ. Ở cuối chương ta xem xét các phương trình bậc ba có nghiệm không hữu tỉ. Với những phương trình này, một công thức từ thế kỷ mười sáu cho một nghiệm bằng căn bậc ba và căn bậc hai.
+Cùng phép thử đó cũng cho ta biết khi nào không có nghiệm hữu tỉ nào cả. Khi đó các nghiệm là vô tỉ, và ta có một cách mới để chứng minh rằng những số như $\sqrt{2}$, $\sqrt[3]{5}$ và $\sqrt{2} + \sqrt{3}$ là vô tỉ. Ở cuối chương ta xem xét các phương trình bậc ba có nghiệm không hữu tỉ. Với một số phương trình trong đó, một công thức từ thế kỷ mười sáu cho một nghiệm bằng căn bậc ba và căn bậc hai.
 
 ::: note {for=teachers}
 Chương này có một kết quả chính, định lý về nghiệm hữu tỉ (@thm:rrt-rational-root). Mục 1 chứng minh trường hợp nghiệm nguyên, và Mục 2 chứng minh định lý đầy đủ từ một bổ đề về các số nguyên tố cùng nhau (@lem:rrt-coprime). Mục 3 biến định lý thành một cuộc tìm kiếm, cùng với định lý về nghiệm và nhân tử và sơ đồ Horner. Mục 4 dùng định lý để chứng minh tính vô tỉ (@thm:rrt-roots). Mục 5 là phần mở rộng: nó xây dựng công thức Cardano cho một phương trình bậc ba thu gọn (@thm:rrt-cardano) và cho thấy ở đâu công thức không cho một nghiệm hữu tỉ ở dạng dễ thấy. Các lỗi thường gặp là quên các nghiệm khả dĩ âm (@pit:rrt-negative), coi một nghiệm khả dĩ là một nghiệm (@pit:rrt-candidates-not-roots), và dừng việc tìm kiếm sau một nghiệm (@pit:rrt-repeated).

@@ -1,7 +1,7 @@
 ---
 title: Bậc độ lớn
 source: content/S18-exponentials-and-logarithms/11-log-scales/01-lsc-orders.md
-source_hash: "4f3bcb4b"
+source_hash: "506ddbae"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Trong [[scientific-notation|ký hiệu khoa học]], $4000 = 4 \cdot 10^3$ có s
 ::: example ex:lsc-heartbeats (Ước lượng số nhịp tim)
 Một trái tim đập khoảng 70 lần một phút. Trong một cuộc đời 80 năm, nó đập khoảng bao nhiêu lần?
 
-Ta nhân: $70 \cdot 60 \cdot 24 \cdot 365 \cdot 80 \approx 2.9 \cdot 10^9$. Vì $\log(2.9 \cdot 10^9) \approx 9.47$, bậc độ lớn là 9. Một cuộc đời 60 năm cho lôgarit $9.34$ và cùng bậc đó. Nhưng $9.47$ gần ranh giới $9.5$: một cuộc đời 95 năm cho $9.54$, và bậc độ lớn của nó là 10. Cả ba kết quả đều nằm giữa 2 tỉ và 4 tỉ, nên ở gần một ranh giới, chính con số cho biết nhiều hơn bậc độ lớn của nó.
+Ta nhân: $70 \cdot 60 \cdot 24 \cdot 365 \cdot 80 \approx 2.94 \cdot 10^9$. Vì $\log(2.94 \cdot 10^9) \approx 9.47$, bậc độ lớn là 9. Một cuộc đời 60 năm cho lôgarit $9.34$ và cùng bậc đó. Nhưng $9.47$ gần ranh giới $9.5$: một cuộc đời 95 năm cho $9.54$, và bậc độ lớn của nó là 10. Cả ba kết quả đều nằm giữa 2 tỉ và 4 tỉ, nên ở gần một ranh giới, chính con số cho biết nhiều hơn bậc độ lớn của nó.
 :::
 
 ## Điểm giữa của một thang lôgarit

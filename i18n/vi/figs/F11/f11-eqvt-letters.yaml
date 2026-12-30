@@ -1,0 +1,6 @@
+# The labels of figs/F11/f11-eqvt-letters.py in Vietnamese.
+'no hole': 'không có lỗ'
+'one hole': 'một lỗ'
+'two holes': 'hai lỗ'
+alt:
+  f11-eqvt-letters: "26 chữ cái in hoa vẽ bằng các nét mảnh, chia thành ba nhóm. Bên trái, trên hai hàng, là 19 chữ C, E, F, G, H, I, J, K, L, M, N, S, T, U, V, W, X, Y, Z, ghi là không có lỗ. Ở giữa là các chữ A, D, O, P, Q, R, ghi là một lỗ. Bên phải là chữ B, ghi là hai lỗ."

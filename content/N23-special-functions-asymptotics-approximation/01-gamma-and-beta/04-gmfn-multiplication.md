@@ -6,21 +6,27 @@ title: Gauss's multiplication formula
 
 Legendre's duplication formula (@thm:gz-duplication) writes the product $\Gamma(z) \Gamma(z + \frac12)$ with $\Gamma(2z)$. Gauss found the formula for $m$ factors at equal distances. The theorem of Bohr and Mollerup gives a short proof: we write down a function that satisfies its hypotheses, and then this function must be $\Gamma$.
 
-::: theorem thm:gmfn-multiplication (Gauss's multiplication formula) {lean="none: Mathlib has only the case m = 2, as Complex.Gamma_mul_Gamma_add_half"}
+::: theorem thm:gmfn-multiplication (Gauss's multiplication formula)
 Let $m \ge 1$ be an integer, and let $z \in \mathbb{C}$ be such that $mz$ is not in $\{0, -1, -2, \dots\}$. Then
 $$ \prod_{k=0}^{m-1} \Gamma \Big( z + \frac km \Big) = (2\pi)^{\frac{m-1}{2}} \, m^{\frac12 - mz} \, \Gamma(mz) . $$ {#eq:gmfn-multiplication}
+:::
+
+::: lean thm:gmfn-multiplication
 :::
 
 This is the **Gauss multiplication formula**. The number $z + \frac km$ is an integer $\le 0$ for some $k$ with $0 \le k < m$ exactly when $mz$ is an integer $\le 0$. So the theorem excludes exactly the poles of the factors on the left, and these are the poles of the right side.
 
 The proof needs one constant, and we compute it first.
 
-::: lemma lem:gmfn-sine-product (A product of sines) {lean="none: Mathlib does not have this product"}
+::: lemma lem:gmfn-sine-product (A product of sines)
 For each integer $m \ge 1$, $\displaystyle \prod_{k=1}^{m-1} \sin \frac{\pi k}{m} = \frac{m}{2^{m-1}}$.
 :::
 
 ::: proof
 Let $\omega = e^{2\pi i/m}$. The roots of $w^m - 1$ are the $m$ different numbers $\omega^k$ with $0 \le k < m$. We divide $w^m - 1 = \prod_{k=0}^{m-1} (w - \omega^k)$ by $w - 1$ and get $1 + w + \dots + w^{m-1} = \prod_{k=1}^{m-1} (w - \omega^k)$. At $w = 1$ this says $m = \prod_{k=1}^{m-1} (1 - \omega^k)$. Since $|1 - e^{i\theta}| = 2 |\sin \frac\theta2|$, the modulus of the factor number $k$ is $2 \sin \frac{\pi k}{m} > 0$.
+:::
+
+::: lean lem:gmfn-sine-product
 :::
 
 ::: proof (of @thm:gmfn-multiplication)
@@ -50,7 +56,7 @@ Let $m = 3$ and $z = 0.7$. The left side is $\Gamma(0.7) \, \Gamma(1.0333\ldots)
 
 The product $\prod_{n \ge 1} \frac{4n^2}{4n^2 - 1} = \frac\pi2$ of Wallis has factors that are rational functions of $n$. The next theorem computes all products of this kind that converge absolutely. The function $1/\Gamma$ is entire, and its zeros are the points $0, -1, -2, \dots$. At these points we read $1/\Gamma$ as 0.
 
-::: theorem thm:gmfn-rational-product (Products of rational functions) {lean="none: Mathlib has no statement on products of this kind"}
+::: theorem thm:gmfn-rational-product (Products of rational functions)
 Let $a_1, \dots, a_r$ and $b_1, \dots, b_r$ be complex numbers with $\sum_i a_i = \sum_i b_i$, and let no $b_i$ be in $\{0, -1, -2, \dots\}$. Then
 $$ \prod_{n=0}^{\infty} \, \prod_{i=1}^{r} \frac{n + a_i}{n + b_i} = \prod_{i=1}^{r} \frac{\Gamma(b_i)}{\Gamma(a_i)} , $$ {#eq:gmfn-rational-product}
 and the infinite product over $n$ converges absolutely.
@@ -62,6 +68,9 @@ and the infinite product over $n$ converges absolutely.
 *The value.* For each $w \in \mathbb{C}$, the limit formula of Gauss (@eq:gz-gauss) gives
 $$ \frac{1}{N! \, N^w} \prod_{n=0}^{N} (n + w) \longrightarrow \frac{1}{\Gamma(w)} \qquad (N \to \infty) . $$ {#eq:gmfn-gauss-inverse}
 If $w$ is one of the points $0, -1, -2, \dots$, then the left side is 0 for $N \ge |w|$, and this agrees with the right side. We take the product of these quotients for $w = a_1, \dots, a_r$ and divide it by the product for $w = b_1, \dots, b_r$. The limits of the denominators are not 0. The factorials cancel, and the powers of $N$ cancel too, because $N^{\sum a_i} = N^{\sum b_i}$. What is left is the partial product of @eq:gmfn-rational-product, and its limit is $\prod_i \Gamma(b_i)/\Gamma(a_i)$.
+:::
+
+::: lean thm:gmfn-rational-product
 :::
 
 The hypothesis on the sums is necessary for a limit that is a number other than 0. If $s = \sum_i a_i - \sum_i b_i$, then the same proof shows that the partial products, divided by $N^s$, tend to the right side of @eq:gmfn-rational-product.

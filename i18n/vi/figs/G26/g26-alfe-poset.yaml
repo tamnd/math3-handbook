@@ -1,0 +1,4 @@
+# The labels of figs/G26/g26-alfe-poset.py in Vietnamese.
+'place': 'vị trí'
+alt:
+  g26-alfe-poset: "Hai hình vẽ. Bên trái: sáu chấm xếp thành hai cột. Cột trái là 0, 1, 2 từ dưới lên trên, cột phải là 3, 4, 5. Các đoạn thẳng đi lên dọc theo mỗi cột, và một đoạn thẳng đi từ 0 lên 4. Bên phải: các vị trí 1 đến 6 trên một hàng; bên dưới là hai hàng ô chứa 0 3 4 1 5 2 và 0 1 3 2 4 5. Ô chứa 4 được tô màu; nó ở vị trí 3 trong hàng thứ nhất và ở vị trí 5 trong hàng thứ hai."

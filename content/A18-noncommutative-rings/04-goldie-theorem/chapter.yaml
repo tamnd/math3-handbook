@@ -1,0 +1,5 @@
+title: Goldie's theorem
+budget: 29
+concepts: [essential-submodule, uniform-module, uniform-dimension, left-annihilator, singular-ideal, goldie-ring, goldie-theorem, goldie-rank]
+figures: [a18-gold-opening, a18-gold-essential, a18-gold-uniform, a18-gold-singular, a18-gold-regular, a18-gold-goldie, a18-gold-primes]
+sources: [goodearlwarfield2004, mcconnellrobson2001, lam1999, goldie1958, goldie1960, lesieurcroisot1959, small1966, smith1972, faithutumi1965, lawrence1975, bavula2015, mathlib2026]

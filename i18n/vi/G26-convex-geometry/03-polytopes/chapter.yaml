@@ -1,0 +1,9 @@
+title: "Đa diện lồi và định lý Minkowski-Weyl"
+budget: 28
+concepts: [v-polytope, h-polytope, fourier-motzkin-elimination, polyhedral-cone, polar-polytope, simple-polytope, simplicial-polytope, normal-fan, strongly-isomorphic-polytopes, zonotope, permutahedron, birkhoff-polytope]
+figures: [g26-pltp-shadow, g26-pltp-elimination, g26-pltp-polar, g26-pltp-fan, g26-pltp-sum, g26-pltp-moving, g26-pltp-permutahedron]
+sources: [barvinok2010, henkrichtergebertziegler2017, ziegler1995]
+source: content/G26-convex-geometry/03-polytopes/chapter.yaml
+source_hash: "15c9cfa6"
+translator: agent
+reviewed_by: ""

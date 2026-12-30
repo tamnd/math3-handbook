@@ -1,0 +1,9 @@
+title: "Các tôpô Lawvere-Tierney"
+budget: 34
+concepts: [lawvere-tierney-topology, universal-closure-operator, dense-subobject, closed-subobject, geometric-embedding, subtopos, geometric-surjection, double-negation-topology, open-subtopos, closed-subtopos]
+figures: [f10-lawt-opening, f10-lawt-three-forms, f10-lawt-graph-operators, f10-lawt-sheaf-condition, f10-lawt-associated, f10-lawt-factorization, f10-lawt-slit, f10-lawt-open-closed, f10-lawt-lattice]
+sources: [maclanemoerdijk1992, johnstone2002, barrwells1985, lawvere1972, tierney1972, tierney2010, isbell1972]
+source: content/F10-topos-theory/08-lawvere-tierney/chapter.yaml
+source_hash: "aab1401c"
+translator: agent
+reviewed_by: ""
