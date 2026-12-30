@@ -17,7 +17,7 @@ $$ D_f(P) = \sum_{e} \ell(e) \, f(\theta(e)) , $$ {#eq:vltn-dehn}
 trong đó tổng lấy trên các cạnh của $P$. Các phép dời hình, kể cả các phép đảo hướng, giữ nguyên độ dài và góc, nên $D_f(gP) = D_f(P)$.
 
 Để so sánh $P$ với các mảnh của một cách cắt, tại mỗi điểm ta đo góc của $P$ quanh một đường thẳng. Gọi $d$ là một vectơ đơn vị, $D$ là hình tròn đơn vị trong $d^\perp$, và $Z = D + [-1, 1] d$ là một hình trụ có thể tích $2\pi$. Với một điểm $x$, đặt
-$$ \alpha_P(x) = r^{-3} \operatorname{vol}\big( P \cap (x + rZ) \big) \quad \text{với } r > 0 \text{ nhỏ} . $$
+$$ \alpha_P(x) = r^{-3} \operatorname{vol}\big( P \cap (x + rZ) \big) \quad \text{với các số đủ nhỏ } r > 0 . $$
 Nếu $x \notin P$, thì $P$ không gặp một hình cầu quanh $x$, và $\alpha_P(x) = 0$. Cho $x \in P$. Theo @thm:pltp-facets, các bất đẳng thức của các mặt tối đa không chứa $x$ là bất đẳng thức ngặt tại $x$. Vì vậy gần $x$, tập $P$ trùng với $x + T$, trong đó $T$ là nón xác định bởi các bất đẳng thức của các mặt tối đa đi qua $x$. Vì $T$ là một nón, vế phải không phụ thuộc vào $r$ khi $r$ đủ nhỏ.
 
 ::: proposition prop:vltn-dehn-invariant (Bất biến Dehn có tính cộng) {lean="none: Mathlib không có bất biến Dehn"}
