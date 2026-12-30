@@ -1,7 +1,7 @@
 ---
 title: "Chứng minh bằng tam giác đồng dạng"
 source: content/S16-euclidean-geometry/07-pythagoras-three-ways/01-pyt-similar.md
-source_hash: "384c6e78"
+source_hash: "65e02904"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Một tam giác vuông có cạnh huyền 13 cm và một cạnh góc vuông 5 c
 :::
 
 ::: remark rem:pyt-parallel (Chỗ tiên đề song song xuất hiện)
-Mọi chứng minh định lý Pythagore đều cần tiên đề song song (@def:pll-axiom-parallel). Chứng minh ở trên dùng nó qua trường hợp g.g, vốn cần tổng các góc, và qua định lý Thales. Không có tiên đề này thì định lý sai. Trên mặt cầu, với các đường tròn lớn đóng vai đường thẳng, hãy lấy cực bắc và hai điểm trên xích đạo cách nhau một phần tư xích đạo. Tam giác mà chúng tạo thành có ba góc vuông và ba cạnh bằng nhau, nên $a^2 + b^2 = 2c^2$, chứ không phải $c^2$. Chương 3 đã cho thấy các Tiên đề 1 đến 5 không chứng minh được tổng các góc. Chúng cũng không chứng minh được định lý Pythagore.
+Mọi chứng minh định lý Pythagore đều cần tiên đề song song (@def:pll-axiom-parallel). Chứng minh ở trên dùng nó qua trường hợp g.g, vốn cần tổng các góc, và qua định lý Thales. Không có tiên đề này thì định lý sai. Trên mặt cầu, với các đường tròn lớn đóng vai đường thẳng, hãy lấy cực bắc và hai điểm trên xích đạo cách nhau một phần tư xích đạo. Tam giác mà chúng tạo thành có ba góc vuông và ba cạnh bằng nhau, nên $a^2 + b^2 = 2c^2$, chứ không phải $c^2$. Trên mặt cầu, các tiên đề khác cũng không còn đúng: có nhiều đường tròn lớn đi qua hai điểm đối nhau, trái với Tiên đề 1 (@rem:pll-sphere). Trong hình học hyperbolic ở phần ghi chú của Chương 3, chỉ có tiên đề song song là sai. Ở đó $a^2 + b^2 < c^2$ trong mọi tam giác vuông; ta không chứng minh điều này ở đây. Chương 3 đã cho thấy các Tiên đề 1 đến 5 không chứng minh được tổng các góc. Chúng cũng không chứng minh được định lý Pythagore.
 :::
 
 ::: check chk:pyt-similar

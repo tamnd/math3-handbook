@@ -10,9 +10,12 @@ $$ L_n(\varepsilon) = \sum_{k=1}^{k_n} \mathbb{E}\big[ X_{n,k}^2 \, \mathbf{1}\{
 The array satisfies **Lindeberg's condition** when $L_n(\varepsilon) \to 0$ as $n \to \infty$, for each $\varepsilon > 0$.
 :::
 
+::: lean def:lind-lindeberg
+:::
+
 For the array @eq:lind-sequence-array, $\lvert X_{n,k} \rvert > \varepsilon$ means $\lvert Y_k - \mu_k \rvert > \varepsilon s_n$, and $L_n(\varepsilon)$ is the sum of @eq:clt-lindeberg in P1. Since $\sum_k \sigma_{n,k}^2 = 1$, the sum $L_n(\varepsilon)$ is the part of the variance that comes from the values above $\varepsilon$. It lies in $[0, 1]$, and it decreases as $\varepsilon$ grows.
 
-::: algorithm alg:lind-lindeberg (Lindeberg's sum for discrete laws)
+::: algorithm alg:lind-lindeberg (Lindeberg's sum for discrete laws) {lean="none: checked by the Go tests"}
 Given the laws of $Y_1, \ldots, Y_n$, each with finitely many values, compute the means $\mu_k$ and the total variance $s_n^2$. Then add $\mathbb{P}(Y_k = y)(y - \mu_k)^2$ over the values with $\lvert y - \mu_k \rvert > \varepsilon s_n$, and divide by $s_n^2$.
 
 ```go file=examples/P3/clt/clt.go region=lindeberg
@@ -67,6 +70,9 @@ A triangular array satisfies **Lyapunov's condition** when for some $\delta > 0$
 $$ \sum_{k=1}^{k_n} \mathbb{E} \lvert X_{n,k} \rvert^{2 + \delta} \to 0 . $$
 :::
 
+::: lean def:lind-lyapunov
+:::
+
 ::: proposition prop:lind-lyapunov-implies (Consequences of the conditions)
 Let $(X_{n,k})$ be a triangular array.
 
@@ -88,6 +94,9 @@ $$ L_n(\varepsilon) = \frac{n}{nv} \mathbb{E}\big[ (Y_1 - \mu)^2 \, \mathbf{1}\{
 The variable inside tends to $0$ pointwise and is bounded by $(Y_1 - \mu)^2$, which is integrable. By dominated convergence, $L_n(\varepsilon) \to 0$.
 
 4. Once $c_n \le \varepsilon$, every term of $L_n(\varepsilon)$ is $0$.
+:::
+
+::: lean prop:lind-lyapunov-implies
 :::
 
 Part 4 covers the cycles and the records, with $c_n = 1/s_n$. Part 2 shows why the heavy array fails: its largest variance is $\frac34$. Lyapunov's condition with $\delta = 1$ is the one used most: it asks that $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 \to 0$, and the same sum appears in the Berry-Esseen bound of @sec:lind-berry-esseen.

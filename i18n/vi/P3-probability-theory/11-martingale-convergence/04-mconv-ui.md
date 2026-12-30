@@ -1,7 +1,7 @@
 ---
 title: Tính khả tích đều và martingale đóng
 source: content/P3-probability-theory/11-martingale-convergence/04-mconv-ui.md
-source_hash: "3c075ed5"
+source_hash: "8fe433d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ X_n = \mathbb{E}[X \mid \mathcal{F}_n] \qquad \text{với mỗi } n . $$
 Ta nói rằng $X$ đóng $(X_n)$. Một martingale là một họ khả tích đều được gọi là một **martingale khả tích đều**.
 :::
 
+::: lean def:mconv-closed
+:::
+
 Theo quy tắc tháp (@prop:radn-tower), mỗi $X$ khả tích và mỗi bộ lọc cho một martingale đóng $\mathbb{E}[X \mid \mathcal{F}_n]$. Các trung bình nhị phân ở phần mở đầu của Chương 9 là một martingale như vậy. Kết quả tiếp theo nói rằng một martingale đóng là khả tích đều.
 
 ::: proposition prop:mconv-cexp-ui (Các kỳ vọng có điều kiện là khả tích đều)
@@ -24,6 +27,9 @@ Cho $X$ khả tích. Khi đó họ mọi $\mathbb{E}[X \mid \mathcal{G}]$, trong
 Đặt $Y = \mathbb{E}[X \mid \mathcal{G}]$. Theo @thm:cexp-properties, $\lvert Y \rvert \le \mathbb{E}[\lvert X \rvert \mid \mathcal{G}]$, nên $\mathbb{E}\lvert Y \rvert \le \mathbb{E}\lvert X \rvert$, và $\mathbb{P}(\lvert Y \rvert > K) \le \mathbb{E}\lvert X \rvert / K$ theo bất đẳng thức Markov. Biến cố $A = \{\lvert Y \rvert > K\}$ thuộc $\mathcal{G}$, nên
 $$ \mathbb{E}\big[\lvert Y \rvert ; A\big] \le \mathbb{E}\big[\mathbb{E}[\lvert X \rvert \mid \mathcal{G}] ; A\big] = \mathbb{E}\big[\lvert X \rvert ; A\big] . $$
 Cho $\varepsilon > 0$. Biến đơn lẻ $X$ là khả tích đều (@prop:pexp-bounded-lp-ui), nên theo @prop:pexp-ui-forms có $\delta > 0$ với $\mathbb{E}[\lvert X \rvert ; A] < \varepsilon$ mỗi khi $\mathbb{P}(A) < \delta$. Lấy $K > \mathbb{E}\lvert X \rvert / \delta$. Khi đó $\mathbb{E}[\lvert Y \rvert ; \lvert Y \rvert > K] < \varepsilon$ với mỗi $\mathcal{G}$.
+:::
+
+::: lean prop:mconv-cexp-ui
 :::
 
 ::: theorem thm:mconv-ui (Các martingale khả tích đều)
@@ -44,13 +50,16 @@ Nếu chúng đúng, giới hạn $X_\infty$ đóng $(X_n)$.
 3 kéo theo 1. Đây là @prop:mconv-cexp-ui.
 :::
 
+::: lean thm:mconv-ui
+:::
+
 Vậy bình hội tụ trong $L^1$, còn bước ngẫu nhiên bị dừng không khả tích đều. @sec:mconv-levy-upward tìm giới hạn của một martingale đóng: nếu $X$ đóng $(X_n)$, thì $X_\infty = \mathbb{E}[X \mid \mathcal{F}_\infty]$.
 
 ## Các martingale bị chặn trong $L^p$
 
 Với $p > 1$, điều kiện dễ kiểm tra hơn, và sự hội tụ mạnh hơn.
 
-::: proposition prop:mconv-lp (Hội tụ trong $L^p$)
+::: proposition prop:mconv-lp (Hội tụ trong $L^p$) {lean="none: chứng minh cần bất đẳng thức của Doob cho các lũy thừa, mà Mathlib không có và thư viện này chưa chứng minh"}
 Cho $p > 1$, và cho $(X_n)$ là một martingale với $\sup_n \mathbb{E}\lvert X_n \rvert^p < \infty$. Khi đó $X_n \to X_\infty$ hầu chắc chắn và trong $L^p$, và
 $$ \mathbb{E}\Big[\sup_n \lvert X_n \rvert^p\Big] \le \Big(\frac{p}{p - 1}\Big)^p \sup_n \mathbb{E}\lvert X_n \rvert^p . $$
 :::
@@ -79,6 +88,9 @@ Cho $(X_n)$ là một martingale và $\tau$ là một thời điểm dừng.
 2. Cho $A \in \mathcal{F}_\tau$ và $n < \infty$. Khi đó $A \cap \{\tau = n\} \in \mathcal{F}_n$, và $X_n = \mathbb{E}[X_\infty \mid \mathcal{F}_n]$ theo @thm:mconv-ui, nên
 $$ \mathbb{E}\big[X_\tau ; A \cap \{\tau = n\}\big] = \mathbb{E}\big[X_\infty ; A \cap \{\tau = n\}\big] . $$
 Với $A = \{X_\tau > 0\}$ và sau đó $A = \{X_\tau \le 0\}$, lấy tổng theo $n$ ta được $\mathbb{E}\lvert X_\tau \rvert \le \mathbb{E}\lvert X_\infty \rvert$. Vậy $X_\tau$ khả tích, và lấy tổng theo $n \le \infty$ ta được $\mathbb{E}[X_\tau ; A] = \mathbb{E}[X_\infty ; A]$. Vì $X_\tau$ là $\mathcal{F}_\tau$-đo được, đây chính là khẳng định.
+:::
+
+::: lean prop:mconv-ui-stopping
 :::
 
 Với bình, cho $\tau$ là thời điểm đầu tiên có $M_n \ge \frac34$, và $\tau = \infty$ nếu không có thời điểm nào như vậy. Phần 2 cho $\mathbb{E}[M_{\tau}] = \mathbb{E}[M_\infty] = \frac12$, với $M_\tau = M_\infty$ trên $\{\tau = \infty\}$. Vì $M_\tau \ge \frac34$ trên $\{\tau < \infty\}$, điều này cho một cận của $\mathbb{P}(\tau < \infty)$ (@exr:mconv-urn-hit).

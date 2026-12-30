@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: đẳng cấu đồ thị và nhóm hoán vị"
 source: content/D14-computational-complexity/02-np-revisited/09-npcr-link-isomorphism.md
-source_hash: "f2ec3502"
+source_hash: "4da896b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mục này dành cho bạn đọc của A3 Nhóm. Các chương sau không phụ
 
 ## Các phép đối xứng quyết định câu trả lời {#sec:npcr-link-permutation-groups link=A3}
 
-Cho hai đồ thị có $n$ đỉnh. Có hay không một song ánh giữa các đỉnh đưa cạnh tới cạnh? Các thuật toán tốt nhất không thử cả $n!$ song ánh, mà tính toán với các nhóm hoán vị.
+Cho hai đồ thị có $n$ đỉnh. Có hay không một song ánh giữa các đỉnh đưa cạnh tới cạnh và đưa cặp đỉnh không kề tới cặp đỉnh không kề? Các thuật toán tốt nhất không thử cả $n!$ song ánh, mà tính toán với các nhóm hoán vị.
 
 Các *tự đẳng cấu* của một đồ thị $X$, tức là các đẳng cấu từ đồ thị này lên chính nó, tạo thành một nhóm $\operatorname{Aut}(X)$ tác động lên các đỉnh (@def:act-action). Nhóm này có thể có $n!$ phần tử, nhưng một danh sách ngắn các phần tử sinh mô tả được nó. Khi đó thuật toán Schreier và Sims (@alg:alt-schreier-sims) tìm cấp của nhóm và kiểm tra một hoán vị có thuộc nhóm hay không, trong thời gian đa thức.
 

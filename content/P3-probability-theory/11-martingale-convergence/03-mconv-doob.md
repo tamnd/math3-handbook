@@ -18,6 +18,9 @@ $$ \mathbb{E}[X_n^-] = \mathbb{E}[X_n^+] - \mathbb{E}[X_n] \le K - \mathbb{E}[X_
 and Fatou's lemma gives $\mathbb{E}[X_\infty^-] \le K - \mathbb{E}[X_0]$. So $\mathbb{E}\lvert X_\infty \rvert < \infty$, and in particular $X_\infty$ is finite almost surely.
 :::
 
+::: lean thm:mconv-doob
+:::
+
 This is the **martingale convergence theorem**. The same computation shows that $\sup_n \mathbb{E}[X_n^+] < \infty$ exactly when $\sup_n \mathbb{E}\lvert X_n \rvert < \infty$, so the condition says that the submartingale is bounded in $L^1$. For a supermartingale apply the theorem to $-X$.
 
 ::: proposition prop:mconv-supermartingale (Nonnegative supermartingales converge)
@@ -28,11 +31,14 @@ Let $(X_n)$ be a supermartingale with $X_n \ge 0$ for each $n$. Then $X_n \to X_
 $(-X_n)$ is a submartingale with $(-X_n)^+ = 0$, so @thm:mconv-doob applies. By Fatou's lemma, $\mathbb{E}[X_\infty] \le \liminf_n \mathbb{E}[X_n] \le \mathbb{E}[X_0]$.
 :::
 
+::: lean prop:mconv-supermartingale
+:::
+
 ## Three examples
 
 The theorem gives almost sure convergence and nothing more. The first example shows that the means need not converge.
 
-::: proposition prop:mconv-not-l1 (A martingale that does not converge in mean)
+::: proposition prop:mconv-not-l1 (A martingale that does not converge in mean) {lean="none: this library has not proved yet that the fair walk reaches 1 almost surely"}
 Let $S_n$ be the fair walk from $0$, let $\tau = \min\{n : S_n = 1\}$ and $X_n = S_{\tau \wedge n}$. Then $\tau < \infty$ and $X_n \to 1$ almost surely, while $\mathbb{E}[X_n] = 0$ for each $n$. So $X_n$ does not converge in $L^1$.
 :::
 
@@ -46,7 +52,7 @@ The proof shows $\tau < \infty$ again, with no computation. The mean stays at $0
 The fair walk stopped at $1$, from numpy seed $5$. (a) Twenty stopped paths up to $n = 400$. Most reach $1$ early, and a few wander far below. (b) For $10\,000$ walks, the fraction stopped by time $n$ (rising curve) and the mean of $X_n$ (flat at $0$).
 :::
 
-::: proposition prop:mconv-polya (The limit of Pólya's urn)
+::: proposition prop:mconv-polya (The limit of Pólya's urn) {lean="none: this library has not defined the model of Pólya's urn yet"}
 In Pólya's urn from $r$ red and $b$ blue balls, $M_n \to M_\infty$ almost surely, and $M_\infty$ has the beta density $\beta_{r,b}$ of @eq:mconv-mixture. For $r = b = 1$ the limit is uniform on $[0, 1]$.
 :::
 
@@ -56,7 +62,7 @@ $(M_n)$ is a martingale with values in $[0, 1]$, so it converges almost surely b
 
 The third example is the branching process of P1 (@def:branching-process), with the offspring law $(p_k)$ of mean $m \in (0, \infty)$.
 
-::: proposition prop:mconv-branching (Branching processes)
+::: proposition prop:mconv-branching (Branching processes) {lean="none: this library has not defined the branching process yet"}
 Let $(Z_n)$ be a branching process with offspring mean $m \in (0, \infty)$, and $\mathcal{F}_n = \sigma(Z_0, \ldots, Z_n)$.
 
 1. $W_n = Z_n / m^n$ is a nonnegative martingale, so $W_n \to W$ almost surely.

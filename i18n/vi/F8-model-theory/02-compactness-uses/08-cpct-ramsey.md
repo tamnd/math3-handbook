@@ -1,7 +1,7 @@
 ---
 title: "Trật tự trong các tập lớn"
 source: content/F8-model-theory/02-compactness-uses/08-cpct-ramsey.md
-source_hash: "3e0659de"
+source_hash: "1985237e"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ c_i(s) = c(\{x_i\} \cup s) . $$
 Theo giả thiết quy nạp, có một tập vô hạn $X_{i + 1} \subseteq X_i \setminus \{x_i\}$ mà trên đó $c_i$ chỉ nhận một giá trị $d_i$.
 
 Các $x_i$ đôi một khác nhau, và $x_j \in X_{i + 1}$ với mọi $j > i$. Có một màu $d$ bằng $d_i$ với vô hạn chỉ số $i$. Đặt $H = \{x_i : d_i = d\}$. Lấy $k + 1$ phần tử của $H$, và cho $x_i$ là phần tử có chỉ số nhỏ nhất. Các phần tử còn lại tạo thành một tập $s \subseteq X_{i + 1}$. Vậy màu là $c_i(s) = d_i = d$.
+:::
+
+::: lean thm:cpct-infinite-ramsey
 :::
 
 ::: example ex:cpct-divides (Chia hết hay không chia hết)
@@ -52,6 +55,9 @@ Ta có thể giả sử $m \geq k$, vì một tập con của một tập thuầ
 *Bước 4, một mô hình của phần hữu hạn.* Lấy miền $\{1, \dots, n\}$, cho $a_i$ là $i$, và đọc các $P_j$ từ một cách tô màu không có tập thuần nhất nào có $m$ phần tử.
 
 Theo tính compact, tập $\Sigma$ có một mô hình. Mô hình này cho một cách tô màu của $[\mathbb{N}_{\geq 1}]^k$ bằng $r$ màu: màu của $\{i_1 < \dots < i_k\}$ là số $j$ mà $P_j$ đúng. Cách tô màu ấy không có tập thuần nhất nào có $m$ phần tử, trái với @thm:cpct-infinite-ramsey.
+:::
+
+::: lean cor:cpct-finite-ramsey
 :::
 
 Chứng minh chỉ ra rằng $n$ tồn tại, nhưng nó không cho một cận nào, kể cả với $k = r = 2$ và $m = 3$, khi $n = 6$ là số nhỏ nhất. D4 chứng minh các cận bằng cách đếm. F13 nghiên cứu một thay đổi nhỏ của phát biểu hữu hạn, do Paris và Harrington đưa ra; với phát biểu đã thay đổi này, số học Peano không có chứng minh nào.

@@ -4,9 +4,12 @@ title: The series, an integral, and the value at 1
 
 ## The definition
 
-::: definition def:hygf-gauss (The hypergeometric function) {lean="none: Mathlib has the function as ordinaryHypergeometric; the tie comes with the Lean file of the volume"}
+::: definition def:hygf-gauss (The hypergeometric function)
 Let $a, b, c \in \mathbb{C}$, and let $c$ not be in $\{0, -1, -2, \dots\}$. For $|z| < 1$ the **hypergeometric function** with the parameters $a$, $b$, $c$ is
 $$ F(a, b; c; z) = \sum_{n=0}^{\infty} \frac{(a)_n (b)_n}{(c)_n \, n!} \, z^n = 1 + \frac{ab}{c} \, z + \frac{a (a + 1) \, b (b + 1)}{c (c + 1) \cdot 2} \, z^2 + \cdots . $$ {#eq:hygf-gauss}
+:::
+
+::: lean def:hygf-gauss
 :::
 
 The condition on $c$ says that no denominator is 0. Many books write ${}_2F_1$ in place of $F$, for two parameters above and one below. Let $u_n$ be the coefficient of $z^n$. The quotient $\frac{u_{n+1}}{u_n} = \frac{(n + a)(n + b)}{(n + c)(n + 1)}$ tends to 1. So the radius of convergence is 1, with one exception. If $a$ or $b$ is one of the numbers $0, -1, -2, \dots$, then $u_n = 0$ from some $n$ on, and $F$ is a polynomial in $z$. For example,
@@ -27,7 +30,7 @@ These four terms give $1.0470517$, and $\frac\pi3 = 1.0471976$.
 
 ## Euler's integral
 
-::: theorem thm:hygf-euler-integral (Euler's integral) {lean="none: Mathlib has the Beta integral, but not this integral"}
+::: theorem thm:hygf-euler-integral (Euler's integral)
 Let $\operatorname{Re} c > \operatorname{Re} b > 0$ and $a \in \mathbb{C}$. The function
 $$ E(z) = \frac{\Gamma(c)}{\Gamma(b) \, \Gamma(c - b)} \int_0^1 t^{b-1} (1 - t)^{c-b-1} (1 - zt)^{-a} \, dt $$ {#eq:hygf-euler-integral}
 is holomorphic on $\mathbb{C} \setminus [1, \infty)$, and $E(z) = F(a, b; c; z)$ for $|z| < 1$.
@@ -43,6 +46,9 @@ $$ \frac{\Gamma(c)}{\Gamma(b) \Gamma(c - b)} \int_0^1 t^{b + n - 1} (1 - t)^{c -
 So the coefficient of $z^n$ is $\frac{(a)_n (b)_n}{(c)_n \, n!}$.
 :::
 
+::: lean thm:hygf-euler-integral
+:::
+
 The integral makes sense far outside the disc of convergence. For example,
 $$ F(1, 1; 2; z) = \int_0^1 \frac{dt}{1 - zt} = -\frac{\operatorname{Log}(1 - z)}{z} , \qquad F(1, 1; 2; -9) = \frac{\ln 10}{9} . $$
 The half-line $[1, \infty)$ is a true obstacle here. Above and below a point $x > 1$ the values of $\operatorname{Log}(1 - z)$ have limits that differ by $2 \pi i$.
@@ -51,7 +57,7 @@ The half-line $[1, \infty)$ is a true obstacle here. Above and below a point $x 
 
 The hypothesis $\operatorname{Re} c > \operatorname{Re} b > 0$ belongs to the integral, not to the function. Two relations between neighboring parameters remove it.
 
-::: theorem thm:hygf-continuation (Continuation to the plane with a cut) {lean="none: Mathlib has the function only as the sum of its series"}
+::: theorem thm:hygf-continuation (Continuation to the plane with a cut)
 Let $a, b, c \in \mathbb{C}$ with $c \notin \{0, -1, -2, \dots\}$.
 
 1. The function $F(a, b; c; z)$ has exactly one holomorphic continuation from the disc $|z| < 1$ to $\mathbb{C} \setminus [1, \infty)$. We write $F(a, b; c; z)$ for the continuation too.
@@ -77,6 +83,9 @@ and multiply by $\frac{(a)_n}{n!}$.
 *Second step: small $b$.* We now know the claims for $\operatorname{Re} b > 0$ and all $c$. We show them for $\operatorname{Re} b > -m$ and all $c$, by induction on $m$. Both functions on the right of @eq:hygf-raise-b have $b + 1$ in place of $b$. So the step works in the same way.
 :::
 
+::: lean thm:hygf-continuation
+:::
+
 @fig:hygf-cut shows the disc and the larger domain. By the identity theorem the two relations hold for the continuations, and $F(a, b; c; z) = F(b, a; c; z)$ holds there too. Part 2 gives a method that we use many times. Suppose that an identity between values of $F$ holds for all parameters in some open set. Then it holds for all parameters for which both sides are defined. For the proof we apply the identity theorem to one parameter after the other.
 
 ::: figure fig:hygf-cut {fig=n23-hygf-cut width=0.7}
@@ -85,9 +94,12 @@ The series converges in the disc $|z| < 1$. The continuation is holomorphic in t
 
 ## The value at 1
 
-::: theorem thm:hygf-gauss (Gauss's theorem) {lean="none: Mathlib does not have this sum"}
+::: theorem thm:hygf-gauss (Gauss's theorem)
 Let $c \notin \{0, -1, -2, \dots\}$ and $\operatorname{Re}(c - a - b) > 0$. Then the series @eq:hygf-gauss converges absolutely for $|z| \le 1$, its sum is continuous on this closed disc, and
 $$ F(a, b; c; 1) = \frac{\Gamma(c) \, \Gamma(c - a - b)}{\Gamma(c - a) \, \Gamma(c - b)} . $$ {#eq:hygf-value-one}
+:::
+
+::: lean thm:hygf-gauss
 :::
 
 If $c - a$ or $c - b$ is a pole of $\Gamma$, the right side is 0.

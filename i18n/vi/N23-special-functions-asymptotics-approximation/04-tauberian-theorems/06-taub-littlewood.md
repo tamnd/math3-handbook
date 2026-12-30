@@ -1,7 +1,7 @@
 ---
 title: "Trở lại định lý Littlewood"
 source: content/N23-special-functions-asymptotics-approximation/04-tauberian-theorems/06-taub-littlewood.md
-source_hash: "90741b72"
+source_hash: "7efcfdda"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trong @sec:taub-opening, ta đã viết các trung bình Abel của một chuỗi thành một tích chập. Bây giờ ta có thể xử lý chúng bằng định lý Pitt. Ta chỉ cần xét một biến đổi Fourier.
 
-::: proposition prop:taub-abel-kernel (Nhân của phương pháp Abel) {lean="none: Mathlib có tích phân gamma, và không có định lý Tauber nào dùng nhân này"}
+::: proposition prop:taub-abel-kernel (Nhân của phương pháp Abel)
 Đặt $k(v) = e^{-v} \exp(-e^{-v})$ với $v \in \mathbb{R}$. Khi đó $k > 0$, $\int_{\mathbb{R}} k \, dv = 1$, và
 $$ \hat k(\xi) = \Gamma(1 + 2\pi i \xi) \ne 0 \qquad (\xi \in \mathbb{R}) . $$
 :::
@@ -19,6 +19,9 @@ $$ \hat k(\xi) = \Gamma(1 + 2\pi i \xi) \ne 0 \qquad (\xi \in \mathbb{R}) . $$
 Ta thế $y = e^{-v}$. Khi đó $dy = -y \, dv$ và $e^{-2\pi i v \xi} = y^{2\pi i \xi}$, nên
 $$ \int_{\mathbb{R}} k(v) \, e^{-2\pi i v \xi} \, dv = \int_0^\infty e^{-y} \, y^{2\pi i \xi} \, dy = \Gamma(1 + 2\pi i \xi) . $$
 Tích phân hội tụ tuyệt đối, vì $|y^{2\pi i \xi}| = 1$. Với $\xi = 0$, tích phân bằng 1. Hàm gamma không có không điểm (@cor:gz-gamma-no-zeros).
+:::
+
+::: lean prop:taub-abel-kernel
 :::
 
 Theo @eq:gmfn-one-line, giá trị tuyệt đối là

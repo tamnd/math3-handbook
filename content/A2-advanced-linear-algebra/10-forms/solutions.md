@@ -107,7 +107,7 @@ Take a basis $v_1, \dots, v_n$ as in @thm:form-hermitian-inertia. Show that $v_1
 :::
 
 ::: hint exr:form-witt-cancellation
-By an orthogonal basis of $Q$ it is enough to cancel a form $ax^2$ of dimension 1 with $a \neq 0$. Then the whole space has a form $\Phi$ and two vectors $u$ and $w$ with $\Phi(u) = \Phi(w) = a$, and $Q_1$ and $Q_2$ are $\Phi$ on $u^\perp$ and on $w^\perp$. Since $\Phi(u + w) + \Phi(u - w) = 4a \neq 0$, one of the two is not 0. Show that $s_{u-w}$ takes $u$ to $w$ in the first case, and $s_ws_{u+w}$ does in the second. The map keeps $\Phi$, so it takes $u^\perp$ to $w^\perp$.
+By an orthogonal basis of $Q$ it is enough to cancel a form $ax^2$ of dimension 1 with $a \neq 0$. Then the whole space has a form $\Phi$ and two vectors $u$ and $w$ with $\Phi(u) = \Phi(w) = a$, and $Q_1$ and $Q_2$ are $\Phi$ on $u^\perp$ and on $w^\perp$. Since $\Phi(u + w) + \Phi(u - w) = 4a \neq 0$, one of the two is not 0. Show that $s_{u-w}$ takes $u$ to $w$ if $\Phi(u - w) \neq 0$, and that $s_ws_{u+w}$ does if $\Phi(u + w) \neq 0$. The map keeps $\Phi$, so it takes $u^\perp$ to $w^\perp$.
 :::
 
 ::: hint exr:form-finite-field

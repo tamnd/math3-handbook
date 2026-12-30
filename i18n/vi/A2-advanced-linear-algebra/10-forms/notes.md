@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A2-advanced-linear-algebra/10-forms/notes.md
-source_hash: "84619f3c"
+source_hash: "fc64d270"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Lagrange đưa các dạng toàn phương về tổng các bình phương bằng
 
 ## Đi tiếp từ đây
 
-Phép kiểm tra đạo hàm cấp hai của N2, Chương 7, là luật Sylvester cho ma trận Hesse, và ma trận Hesse viền của phương pháp nhân tử Lagrange trong N2, Chương 9, là ký số của một dạng trên một không gian con. Trong P1, Chương 7, số mũ của hàm mật độ của một vectơ ngẫu nhiên chuẩn là một dạng toàn phương xác định dương. Trong G3, dạng cơ bản thứ nhất và thứ hai của một mặt là các dạng toàn phương trên các mặt phẳng tiếp xúc của nó, và ký số của dạng thứ hai phân biệt một mái vòm với một yên ngựa. Chương 11 của cuốn sách này viết một dạng song tuyến tính trên $V$ thành một phần tử của $(V \otimes V)^*$. Dạng $t^2 - x^2 - y^2 - z^2$ có ký số $(1, 3)$ là hình học của thuyết tương đối hẹp, và dạng thay phiên $\omega$ là hình học của cơ học. Trên $\mathbb{Q}$, phép phân loại các dạng dẫn tới định lý Hasse và Minkowski, kiểm tra sự tương đương từng số nguyên tố một [@serre1973].
+Phép kiểm tra đạo hàm cấp hai của N2, Chương 7, là luật Sylvester cho ma trận Hesse, và ma trận Hesse viền của phương pháp nhân tử Lagrange trong N2, Chương 9, là ký số của một dạng trên một không gian con. Trong P1, Chương 7, số mũ của hàm mật độ của một vectơ ngẫu nhiên chuẩn có trung bình 0 là $-q$, với $q$ là một dạng toàn phương xác định dương. Trong G3, dạng cơ bản thứ nhất và thứ hai của một mặt là các dạng toàn phương trên các mặt phẳng tiếp xúc của nó, và ký số của dạng thứ hai phân biệt một mái vòm với một yên ngựa. Chương 11 của cuốn sách này viết một dạng song tuyến tính trên $V$ thành một phần tử của $(V \otimes V)^*$. Dạng $t^2 - x^2 - y^2 - z^2$ có ký số $(1, 3)$ là hình học của thuyết tương đối hẹp, và dạng thay phiên $\omega$ là hình học của cơ học. Trên $\mathbb{Q}$, phép phân loại các dạng dẫn tới định lý Hasse và Minkowski, kiểm tra sự tương đương từng số nguyên tố một [@serre1973].
 
 ## Sách khác
 

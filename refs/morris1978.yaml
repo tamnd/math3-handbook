@@ -1,0 +1,12 @@
+key: morris1978
+type: article
+authors: [Robert Morris]
+title: Counting large numbers of events in small registers
+journal: Communications of the ACM
+volume: 21
+number: 10
+year: 1978
+pages: 840-842
+doi: 10.1145/359619.359627
+open: false
+note: The approximate counter that keeps about the logarithm of the count and adds one with a probability that falls as the register grows.

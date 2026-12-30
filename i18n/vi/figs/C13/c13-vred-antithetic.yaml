@@ -1,0 +1,3 @@
+# The alt text of figs/C13/c13-vred-antithetic.py in Vietnamese.
+alt:
+  c13-vred-antithetic: "Đường cong tăng y = e^x với x từ 0 đến 1. Năm cặp điểm nằm trên đường cong tại u và 1 - u, được nối bằng các dây cung mảnh. Trung điểm của các dây cung đều nằm trên đường thẳng đứng x = 1/2, trong một đoạn ngắn quanh đường nằm ngang nét đứt ở độ cao e - 1."

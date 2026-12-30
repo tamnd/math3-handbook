@@ -21,12 +21,15 @@ The densities $k_n(v) = \frac{n^{n+1}}{n!} v^n e^{-nv}$ for $n = 5$, $20$ and $8
 We need a bound for $k_n$ away from the peak. Let $\varphi(v) = v e^{1 - v}$. This function increases on $[0, 1]$ from 0 to 1 and decreases on $[1, \infty)$. Since $n! \ge (\frac ne)^n$,
 $$ k_n(v) = \frac{n^{n+1}}{n! \, e^n} \, \varphi(v)^n \le n \, \varphi(v)^n . $$ {#eq:lopc-widder-bound}
 
-::: theorem thm:lopc-post-widder (Post and Widder) {lean="none: Mathlib has no inversion formula with derivatives of the transform"}
+::: theorem thm:lopc-post-widder (Post and Widder)
 Let $f$ be locally integrable on $[0, \infty)$, and let its transform converge at some point.
 
 1. If $f$ is continuous at $t > 0$, then $L_n f(t) \to f(t)$ as $n \to \infty$. If $f$ is continuous on an open interval $J \subseteq (0, \infty)$, then the convergence is uniform on each compact subset of $J$.
 2. If $f(u) = f(t) + f'(t) (u - t) + \frac12 f''(t) (u - t)^2 + o\big( (u - t)^2 \big)$ as $u \to t$, with two numbers $f'(t)$ and $f''(t)$, then
 $$ L_n f(t) = f(t) + \frac1n \Big( t f'(t) + \frac{t^2}{2} f''(t) \Big) + o\Big( \frac1n \Big) \qquad (n \to \infty) . $$ {#eq:lopc-widder-error}
+:::
+
+::: lean thm:lopc-post-widder
 :::
 
 The first part is the **Post-Widder formula**:

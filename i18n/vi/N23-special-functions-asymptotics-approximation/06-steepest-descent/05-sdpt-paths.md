@@ -1,7 +1,7 @@
 ---
 title: "Đường dốc nhất"
 source: content/N23-special-functions-asymptotics-approximation/06-steepest-descent/05-sdpt-paths.md
-source_hash: "0477d85f"
+source_hash: "405f214d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,8 +10,11 @@ reviewed_by: ""
 
 Cho $f$ và $g$ là các hàm chỉnh hình, và cho $x > 0$ lớn. Tích phân $\int_\Gamma g \, e^{xf} \, dz$ trên một đường $\Gamma$ trong mặt phẳng lớn đến mức nào? Môđun của $e^{xf}$ là $e^{x \operatorname{Re} f}$, nên ta cần điểm cao nhất của $\operatorname{Re} f$ trên đường. Theo định lý Cauchy, ta có thể dời đường, và ta muốn điểm cao nhất này thấp đến mức có thể. Nếu đường phải vượt qua một dãy núi thì nó đi qua một đèo.
 
-::: definition def:sdpt-saddle (Điểm yên ngựa của hàm chỉnh hình) {lean="none: Mathlib không có tên gọi cho một không điểm của đạo hàm của một hàm chỉnh hình"}
+::: definition def:sdpt-saddle (Điểm yên ngựa của hàm chỉnh hình)
 Cho $f$ là một hàm chỉnh hình, không là hằng, trên một miền $D$. Một **điểm yên ngựa của hàm chỉnh hình** $f$ là một điểm $z_0 \in D$ có $f'(z_0) = 0$. Điểm yên ngựa này là đơn nếu $f''(z_0) \ne 0$.
+:::
+
+::: lean def:sdpt-saddle
 :::
 
 Theo nguyên lý cực đại, $\operatorname{Re} f$ không có cực đại địa phương và không có cực tiểu địa phương trong $D$. Vậy mặt của $\operatorname{Re} f$ trên mặt phẳng không có đỉnh và không có hố, và các điểm nằm ngang của mặt này là các đèo. Theo ngôn ngữ thực, một điểm yên ngựa đơn của $f$ là một [[saddle-point|điểm yên ngựa]] của hàm $\operatorname{Re} f$ của hai biến thực.

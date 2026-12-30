@@ -18,7 +18,7 @@ The false law and the true law give the same number only when $a + b = ab$. @fig
 The graphs of $y = \log(x + 2)$ and $y = \log x + \log 2$. They meet only at $x = 2$. To the left of this point the false law gives a value that is too small, and to the right a value that is too large.
 :::
 
-A related error writes $\log(ab) = \log a \cdot \log b$. For $a = b = 10$ the left side is 2 and the right side is 1. The logarithm of a product is a sum, never a product.
+A related error writes $\log(ab) = \log a \cdot \log b$. For $a = b = 10$ the left side is 2 and the right side is 1. The logarithm of a product is the sum of the logarithms. It equals their product only by chance, as for $a = b = 100$.
 
 ## The square of a logarithm
 

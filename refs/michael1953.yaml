@@ -1,0 +1,12 @@
+key: michael1953
+type: article
+authors: [Ernest Michael]
+title: "A note on paracompact spaces"
+journal: Proceedings of the American Mathematical Society
+volume: 4
+number: 5
+year: 1953
+pages: 831-838
+doi: 10.1090/S0002-9939-1953-0056905-8
+open: true
+note: Proves that a regular space is paracompact exactly when each open cover has a sigma-locally finite open refinement, or a locally finite refinement, or a locally finite closed refinement. The data were confirmed through Crossref; the text was not opened for this handbook.

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Formulas for $\cos n\theta$ and $\sin n\theta$ are older than complex numbers in the plane. In 1593 the Dutch mathematician Adriaan van Roomen set a challenge: an equation of degree 45. François Viète saw that the equation came from writing $\sin 45\theta$ in terms of $\sin\theta$, and he solved it with this relation. He published the solution in 1595 [@oconnor2000a]. @exr:moivre-viete shows the idea for $\sin 5\theta$.
+Formulas for $\cos n\theta$ and $\sin n\theta$ are older than complex numbers in the plane. In 1593 the Flemish mathematician Adriaan van Roomen, from Leuven, set a challenge: an equation of degree 45. François Viète saw that the equation came from writing $\sin 45\theta$ in terms of $\sin\theta$, and he solved it with this relation. He published the solution in 1595 [@oconnor2000a]. @exr:moivre-viete shows the idea for $\sin 5\theta$.
 
 Abraham de Moivre was a French mathematician who lived in London. He gave a related formula in a paper of 1707, and the formula of @thm:moivre-formula appears in a paper of 1722 [@oconnor2004m]. He did not have the picture of Chapter 8: the geometric view of the complex numbers came only in 1797.
 

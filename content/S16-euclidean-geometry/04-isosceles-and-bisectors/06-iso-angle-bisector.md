@@ -39,10 +39,12 @@ Let $\angle AOB$ be an angle, and let $P \ne O$ be a point. For the lines $OA$ a
 | 6. The ray $OP$ is the bisector | 5, $P$ is in the interior, and @exr:prf-bisector-unique |
 :::
 
-So, inside an angle, the bisector is the locus of the points equally far from the two arms, as long as the feet fall on the arms.
+So, inside an angle, the bisector is the locus of the points equally far from the lines of the two arms. The proof of (b) uses that the feet fall on the arms. The next remark treats the other points.
 
 ::: remark rem:iso-feet (When do the feet fall on the arms)
-The condition on the feet in (b) is needed only for obtuse angles. If $\angle AOB \le 90^\circ$ and $P$ is in its interior, then both feet lie on the arms; @exr:iso-feet-on-arms asks for the proof. For an obtuse angle, take $P$ in the interior far out near the arm $OA$. Its foot on the line $OB$ can fall on the ray opposite to $OB$. Then $P$ can be equally far from the two lines without being on the bisector.
+The condition on the feet in (b) makes the proof short. If $\angle AOB \le 90^\circ$ and $P$ is in its interior, then both feet lie on the arms; @exr:iso-feet-on-arms asks for the proof. For an obtuse angle, take $P$ in the interior near the arm $OA$. Then its foot $F$ is on the arm $OA$, but its foot $G$ on the line $OB$ can fall on the ray opposite to $OB$, and step 5 of the proof of (b) fails.
+
+Such a point is never equally far from the two lines, so (b) is true without the condition too. Suppose that $PF = PG$. Steps 1 to 4 still hold, and $\angle FOP = \angle GOP$. Here $\angle FOP = \angle AOP$, but $\angle GOP$ is the supplement of $\angle POB$. So $\angle AOP + \angle POB = 180^\circ$. This is false, because the sum is $\angle AOB < 180^\circ$. If $G$ is the point $O$, then $PG = OP$ is the hypotenuse of the right triangle $OFP$, so again $PG \ne PF$.
 :::
 
 If we measure distances to the whole lines $OA$ and $OB$, not to the rays, the locus is larger. Two lines that cross at $O$ make four angles, and the points equally far from both lines are the points of the two lines that bisect these four angles. These two bisecting lines are perpendicular, because half of an angle plus half of its supplement is $90^\circ$.

@@ -1,7 +1,7 @@
 ---
 title: Vectơ Gauss và định lý giới hạn trung tâm trong R^d
 source: content/P3-probability-theory/07-lindeberg-feller/05-lind-multivariate.md
-source_hash: "f9069c40"
+source_hash: "70d15075"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \varphi_X(t) = \mathbb{E} e^{i \langle t, X \rangle} = \exp\Big( i \langle t,
 Ta viết $X \sim N(\mu, \Sigma)$. Theo @prop:chf-vector-uniqueness, phân phối được xác định bởi $\mu$ và $\Sigma$.
 :::
 
+::: lean def:lind-gaussian-vector
+:::
+
 Ma trận $\Sigma$ có thể suy biến. Với $d = 1$ và $\Sigma = 0$, phân phối là khối lượng điểm tại $\mu$, và với vectơ $(Z, Z)$, ma trận là $\begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$ và phân phối nằm trên đường chéo. Các phân phối như vậy không có hàm mật độ trên $\mathbb{R}^d$.
 
 ::: proposition prop:lind-gaussian-linear (Các tính chất của vectơ Gauss)
@@ -47,12 +50,18 @@ và $\lvert A^{\mathsf T} t \rvert^2 = \langle t, A A^{\mathsf T} t \rangle = \l
 4. Theo phần 3, $\langle a, X \rangle \sim N(\langle a, \mu \rangle, \langle a, \Sigma a \rangle)$ với mỗi $a$. Các vectơ đơn vị $a = e_i$ cho $\mathbb{E} X_i = \mu_i$ và $\operatorname{Var} X_i = \Sigma_{ii}$. Các vectơ $a = e_i + e_j$ cho $\operatorname{Var}(X_i + X_j) = \Sigma_{ii} + 2 \Sigma_{ij} + \Sigma_{jj}$, và do đó $\operatorname{Cov}(X_i, X_j) = \Sigma_{ij}$.
 :::
 
+::: lean prop:lind-gaussian-linear
+:::
+
 ::: proposition prop:lind-uncorrelated-independent (Các tọa độ Gauss không tương quan thì độc lập)
 Cho $X \sim N(\mu, \Sigma)$. Nếu $\Sigma$ chéo, các tọa độ $X_1, \ldots, X_d$ độc lập. Tổng quát hơn, nếu các tọa độ tách thành hai nhóm với $\Sigma_{ij} = 0$ khi $i$ thuộc nhóm thứ nhất và $j$ thuộc nhóm thứ hai, thì hai nhóm độc lập.
 :::
 
 ::: proof
 Với $\Sigma$ chéo, số mũ trong @eq:lind-gaussian-chf là $\sum_j (i t_j \mu_j - \Sigma_{jj} t_j^2 / 2)$, nên $\varphi_X(t) = \prod_j \varphi_{X_j}(t_j)$, với $X_j \sim N(\mu_j, \Sigma_{jj})$ theo phần 3 của @prop:lind-gaussian-linear. Theo phần 2 của @prop:chf-vector-uniqueness, các tọa độ độc lập. Với hai nhóm, $\varphi_X$ tách theo cùng cách thành tích của một hàm của nhóm thứ nhất các $t_j$ và một hàm của nhóm thứ hai. Chứng minh của @prop:chf-vector-uniqueness áp dụng được cho hai vectơ con theo cùng cách.
+:::
+
+::: lean prop:lind-uncorrelated-independent
 :::
 
 Không thể làm yếu điều kiện $X$ là vectơ Gauss thành điều kiện các tọa độ chuẩn. @pit:jd-normal-marginals đưa ra hai biến chuẩn tắc có hiệp phương sai $0$ nhưng phụ thuộc. Cặp này không phải là vectơ Gauss, vì $X + Y$ có một nguyên tử tại $0$.
@@ -66,6 +75,9 @@ $$ \frac{X_1 + \cdots + X_n - n \mu}{\sqrt{n}} \Rightarrow N(0, \Sigma) . $$
 
 ::: proof
 Gọi $T_n$ là vectơ ở vế trái, và cho $W \sim N(0, \Sigma)$. Cố định $a \in \mathbb{R}^d$. Các biến $\langle a, X_k \rangle$ độc lập cùng phân phối, với trung bình $\langle a, \mu \rangle$ và phương sai $v = \langle a, \Sigma a \rangle$. Nếu $v > 0$, @thm:chf-clt cho $\langle a, T_n \rangle \Rightarrow N(0, v)$. Nếu $v = 0$, thì $\langle a, X_k \rangle = \langle a, \mu \rangle$ hầu chắc chắn, và $\langle a, T_n \rangle = 0$. Trong cả hai trường hợp, $\langle a, T_n \rangle \Rightarrow \langle a, W \rangle$, theo phần 3 của @prop:lind-gaussian-linear. Theo @thm:chf-cramer-wold, $T_n \Rightarrow W$.
+:::
+
+::: lean thm:lind-multivariate
 :::
 
 Điều kiện Lindeberg mở rộng theo cùng cách. Nếu các hình chiếu của một mảng tam giác các vectơ thỏa mãn nó theo mọi hướng, và các hiệp phương sai của các tổng theo hàng dần tới $\Sigma$, thì các tổng theo hàng dần tới $N(0, \Sigma)$. @exr:lind-vector-lindeberg yêu cầu chứng minh điều này.
@@ -90,6 +102,9 @@ nên ma trận các hiệp phương sai là $P = I - q q^{\mathsf T}$. Vectơ $Y
 Còn phải tìm phân phối của $\lvert W \rvert^2$. Ma trận $P$ là phép chiếu trực giao lên siêu phẳng $q^\perp$ (@def:orthogonal-projection). Nó đối xứng với $P^2 = P$. Cho $Z$ chuẩn tắc trong $\mathbb{R}^k$. Theo phần 2 của @prop:lind-gaussian-linear, $PZ \sim N(0, P P^{\mathsf T}) = N(0, P)$, nên $\lvert W \rvert^2$ có phân phối của $\lvert PZ \rvert^2$. Bổ sung $u_k = q$ thành một cơ sở trực chuẩn $u_1, \ldots, u_k$ của $\mathbb{R}^k$, và gọi $U$ là ma trận trực giao có các hàng $u_i$. Khi đó $UZ \sim N(0, U U^{\mathsf T}) = N(0, I)$, nên các số $\langle u_i, Z \rangle$ độc lập và chuẩn tắc, theo @prop:lind-uncorrelated-independent. Vì $PZ = \sum_{i < k} \langle u_i, Z \rangle u_i$,
 $$ \lvert PZ \rvert^2 = \sum_{i=1}^{k-1} \langle u_i, Z \rangle^2 \sim \chi^2(k - 1) , $$
 theo sự kiện được phát biểu sau @def:cl-chi-squared. @exr:lind-chi-squared chứng minh lại điều này bằng hàm sinh mômen.
+:::
+
+::: lean prop:lind-pearson
 :::
 
 Chứng minh cho thấy $k - 1$ đến từ đâu. Các số đếm thỏa mãn $\sum_i O_i = n$, nên $\langle q, Y_n \rangle = \sum_i (O_i - n p_i)/\sqrt{n} = 0$, và $Y_n$ nằm trong siêu phẳng $q^\perp$ có số chiều $k - 1$.

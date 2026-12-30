@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N4-ordinary-differential-equations/01-first-order/exercises.md
-source_hash: "f5b20c22"
+source_hash: "7f545def"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Riccati nghiên cứu các phương trình có dạng $y' = a y^2 + b t^m$ với
 
 1. Với $m = -2$, chứng tỏ rằng $y = v/t$ cho một phương trình tách biến đối với $v$ theo biến $\ln t$, và giải $y' = y^2 - 2/t^2$.
 2. Với $m = 0$, hãy giải phương trình.
-3. Dùng @thm:foe-riccati-linear, viết phương trình tuyến tính cấp hai cho $y' = y^2 + t^m$. Với $m = 1$ và $a = 1$, $b = -1$, đó là phương trình nào của chương này?
+3. Dùng @thm:foe-riccati-linear, viết phương trình tuyến tính cấp hai cho $y' = a y^2 + b t^m$. Với $m = 1$ và $a = 1$, $b = -1$, đó là phương trình nào của chương này?
 :::
 
 ::: exercise exr:foe-pitchfork-compute {level=2 compute=true}

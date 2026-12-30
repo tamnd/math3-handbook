@@ -1,7 +1,7 @@
 ---
 title: Ba quy tắc
 source: content/A1-linear-algebra/07-determinants/02-three-rules.md
-source_hash: "7782a1f1"
+source_hash: "0251055a"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Thứ hai, hàm như vậy tồn tại. @thm:det-formula trong @sec:permutations
 Chứng minh tính duy nhất cũng là một phương pháp tính. Nó tính $\det A$ từ các phép biến đổi hàng rút gọn $A$, và @sec:by-elimination làm cho phương pháp này nhanh. Sự tồn tại thì cần nhiều công sức hơn, vì phương pháp trên không cho thấy hai cách rút gọn $A$ khác nhau cho cùng một số. Một công thức không phụ thuộc vào lựa chọn nào sẽ giải quyết vấn đề này.
 
 ::: remark rem:exchange-rule (Một dạng khác của quy tắc 2)
-Nhiều sách lấy phần 2 của @prop:axiom-consequences làm quy tắc thay cho quy tắc 2: đổi chỗ hai hàng thì đổi dấu. Với số thực và số phức, hai dạng này nói cùng một điều. Nếu $A$ có hai hàng bằng nhau thì đổi chỗ chúng không làm $A$ thay đổi nhưng làm đổi dấu $D(A)$, nên $D(A) = -D(A)$, và $D(A) = 0$. Bước cuối cùng chia cho 2. Trong trường có hai phần tử 0 và 1 của @sec:general-solution, nơi $1 + 1 = 0$, dạng đổi chỗ không nói gì về các hàng bằng nhau, và quy tắc 2 mới là quy tắc đúng. @exr:lights-out tính toán trong trường đó.
+Nhiều sách lấy phần 2 của @prop:axiom-consequences làm quy tắc thay cho quy tắc 2: đổi chỗ hai hàng thì đổi dấu. Với số thực và số phức, hai dạng này nói cùng một điều. Nếu $A$ có hai hàng bằng nhau thì đổi chỗ chúng không làm $A$ thay đổi nhưng làm đổi dấu $D(A)$, nên $D(A) = -D(A)$, và $D(A) = 0$. Bước cuối cùng chia cho 2. Trong trường có hai phần tử 0 và 1 của @sec:other-fields, nơi $1 + 1 = 0$, dạng đổi chỗ không nói gì về các hàng bằng nhau, và quy tắc 2 mới là quy tắc đúng. @exr:lights-out tính toán trong trường đó.
 :::
 
 ::: pitfall pit:det-sum

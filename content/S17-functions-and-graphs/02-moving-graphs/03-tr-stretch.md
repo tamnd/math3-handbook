@@ -54,7 +54,7 @@ The graph of $f$ (solid), of $y = f(2x)$ (dashed, half as wide) and of $y = f\le
 
 For some functions, a horizontal stretch and a vertical stretch give the same graph. For $f(x) = x^2$ we have $f(2x) = (2x)^2 = 4x^2 = 4f(x)$. So the graph of $y = 4x^2$ is the parabola $y = x^2$ squeezed to half its width, and also the same parabola pulled to four times its height. In the same way, for $x \ge 0$,
 $$ \sqrt{4x} = \sqrt4 \cdot \sqrt x = 2\sqrt x. $$
-@fig:tr-squares shows both cases. This fact explains why all parabolas $y = ax^2$ with $a > 0$ have the same shape. Each of them is the parabola $y = x^2$ seen at another scale.
+@fig:tr-squares shows both cases. The parabolas $y = ax^2$ with $a > 0$ even have the same shape. To see this, enlarge the parabola $y = x^2$ from the origin with the factor $\frac1a$ in both directions. The point $(p, p^2)$ goes to $\left(\frac pa, \frac{p^2}{a}\right)$. With $u = \frac pa$ this is the point $(u, au^2)$, since $a\left(\frac pa\right)^2 = \frac{p^2}{a}$. So each of them is the parabola $y = x^2$ seen at another scale.
 
 ::: figure fig:tr-squares {fig=s17-tr-squares width=1}
 (a) $y = x^2$ (solid) and $y = (2x)^2 = 4x^2$ (dashed). The squeeze to half the width and the stretch to four times the height give the same curve. (b) $y = \sqrt x$ (solid) and $y = \sqrt{4x} = 2\sqrt x$ (dashed).

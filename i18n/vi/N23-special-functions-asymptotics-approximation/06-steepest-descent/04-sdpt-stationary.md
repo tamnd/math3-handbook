@@ -1,7 +1,7 @@
 ---
 title: "Pha dừng"
 source: content/N23-special-functions-asymptotics-approximation/06-steepest-descent/04-sdpt-stationary.md
-source_hash: "54e47cf9"
+source_hash: "fa0a08ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $\varphi$ là một hàm thực, và xét $\int_a^b g \, e^{ix\varphi} \, dt$ với $x > 0$ lớn. Với $\varphi(t) = t$, bổ đề Riemann-Lebesgue (@thm:ftr-riemann-lebesgue) nói rằng tích phân tiến tới 0. Nhanh đến mức nào? Nếu $\varphi'$ không có không điểm thì phép tích phân từng phần trả lời câu hỏi này, và chỉ có các đầu mút là đáng kể.
 
-::: proposition prop:sdpt-endpoints (Không có điểm dừng) {lean="none: Mathlib có tích phân từng phần, không có khai triển này"}
+::: proposition prop:sdpt-endpoints (Không có điểm dừng)
 1. Cho $a < b$ là các số thực. Cho $\varphi$ là hàm thực và $g$ là hàm phức, cả hai đều trơn trên $[a, b]$, và giả sử $\varphi' \ne 0$ trên $[a, b]$. Đặt $g_0 = g$ và $g_{k+1} = - \big( \frac{g_k}{\varphi'} \big)'$. Khi đó với mỗi $N \ge 1$ và mỗi $x > 0$
 $$ \int_a^b g \, e^{ix\varphi} \, dt = \sum_{k=0}^{N-1} \frac{1}{(ix)^{k+1}} \Big[ \frac{g_k}{\varphi'} \, e^{ix\varphi} \Big]_a^b + \frac{1}{(ix)^N} \int_a^b g_N \, e^{ix\varphi} \, dt . $$ {#eq:sdpt-endpoints}
 2. Cho $\varphi$ là một hàm thực trơn trên $\mathbb{R}$, cho $g$ trơn với giá compact, và giả sử $\varphi' \ne 0$ trên giá của $g$. Khi đó $\int g \, e^{ix\varphi} \, dt = O(x^{-N})$ khi $x \to \infty$ với mỗi $N$.
@@ -21,6 +21,9 @@ $$ \int_a^b g \, e^{ix\varphi} \, dt = \sum_{k=0}^{N-1} \frac{1}{(ix)^{k+1}} \Bi
 $$ \int_a^b g_k \, e^{ix\varphi} \, dt = \frac{1}{ix} \Big[ \frac{g_k}{\varphi'} \, e^{ix\varphi} \Big]_a^b + \frac{1}{ix} \int_a^b g_{k+1} \, e^{ix\varphi} \, dt . $$
 Ta dùng công thức này lần lượt với $k = 0, 1, \dots, N - 1$.
 2. Hàm $\frac{g}{\varphi'}$, được đặt bằng 0 ở ngoài giá của $g$, trơn trên $\mathbb{R}$ với giá compact. Vậy mỗi $g_k$ trơn với giá compact. Cùng phép tích phân từng phần đó không có số hạng nào ở hai đầu, và tích phân bằng $(ix)^{-N} \int g_N \, e^{ix\varphi} \, dt$.
+:::
+
+::: lean prop:sdpt-endpoints
 :::
 
 Số hạng dư trong @eq:sdpt-endpoints có môđun không vượt quá $x^{-N} \int_a^b |g_N| \, dt$. Vậy tổng này là một khai triển theo các lũy thừa của $\frac1x$ với các hệ số dao động theo $x$. Chẳng hạn $\int_0^1 e^{ixt} \, dt = \frac{e^{ix} - 1}{ix}$ không có số hạng nào khác.
@@ -35,10 +38,13 @@ Bên trái: hàm $\cos(100 t^2)$ trên $[0, 1]$. Bên phải: tích phân $\int_
 
 Ta bắt đầu với pha $\pm \frac{y^2}2$.
 
-::: lemma lem:sdpt-quadratic (Một pha bậc hai) {lean="none: Mathlib có biến đổi của hàm Gauss với tham số phức nhưng không có khai triển nào thuộc loại này"}
+::: lemma lem:sdpt-quadratic (Một pha bậc hai)
 Cho $h \colon \mathbb{R} \to \mathbb{C}$ trơn với giá compact, và cho $\sigma = 1$ hoặc $\sigma = -1$. Khi đó với mỗi $N \ge 1$ và $x > 0$
 $$ \int_{-\infty}^\infty h(y) \, e^{i\sigma x y^2/2} \, dy = e^{i\sigma\pi/4} \sqrt{\frac{2\pi}{x}} \; \Big( \sum_{k=0}^{N-1} \frac{1}{k!} \Big( \frac{i\sigma}{2x} \Big)^k h^{(2k)}(0) + R_N \Big) , $$ {#eq:sdpt-quadratic}
 trong đó $|R_N| \le \frac{1}{N!} \big( \frac{2\pi^2}{x} \big)^N \int_{-\infty}^{\infty} \xi^{2N} |\hat h(\xi)| \, d\xi$ với biến đổi Fourier $\hat h(\xi) = \int h(y) \, e^{-2\pi i y \xi} \, dy$.
+:::
+
+::: lean lem:sdpt-quadratic
 :::
 
 Tích phân của $e^{ixy^2/2}$ trên $\mathbb{R}$ không hội tụ tuyệt đối. Vì vậy ta chứng minh một công thức cho $e^{-sy^2/2}$ với $s > 0$, và cuối cùng mới chuyển đến $s = -i\sigma x$.
@@ -56,7 +62,7 @@ $$ \frac{1}{k!} \Big( \frac{-2\pi^2 i \sigma}{x} \Big)^k \int \xi^{2k} \, \hat h
 
 Một pha tổng quát trở thành pha bậc hai theo một biến mới. Kết quả là **khai triển pha dừng**.
 
-::: theorem thm:sdpt-stationary (Pha dừng) {lean="none: dựa trên lem:sdpt-quadratic"}
+::: theorem thm:sdpt-stationary (Pha dừng) {lean="none: Mathlib không có định lý nào về pha dừng; trong Lean đến nay chỉ có lem:sdpt-quadratic, trường hợp pha bậc hai"}
 Cho $\varphi \colon \mathbb{R} \to \mathbb{R}$ trơn, và cho $g \colon \mathbb{R} \to \mathbb{C}$ trơn với giá compact. Giả sử $c$ là không điểm duy nhất của $\varphi'$ trong giá của $g$. Giả sử $\varphi''(c) \ne 0$, và gọi $\sigma = \pm 1$ là dấu của $\varphi''(c)$. Khi đó có các số $a_k$ sao cho khi $x \to +\infty$
 $$ \int_{-\infty}^\infty g(t) \, e^{ix\varphi(t)} \, dt \sim e^{ix\varphi(c) + i\sigma\pi/4} \sqrt{\frac{2\pi}{x \, |\varphi''(c)|}} \; \sum_{k=0}^\infty a_k x^{-k} , \qquad a_0 = g(c) , \quad a_1 = iA . $$ {#eq:sdpt-stationary}
 Ở đây $A$ là số trong @eq:sdpt-correction.

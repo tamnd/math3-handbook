@@ -32,6 +32,9 @@ since $G_0 \cap G \in \mathcal{G}$. By linearity the same holds for simple $\mat
 5. The first equality is N6, @prop:radn-tower. For the second, $\mathbb{E}[X \mid \mathcal{H}]$ is $\mathcal{H}$-measurable, so it is $\mathcal{G}$-measurable, and part 4 applied to the variable $1$, with $Z = \mathbb{E}[X \mid \mathcal{H}]$, gives the claim.
 :::
 
+::: lean thm:cexp-properties
+:::
+
 On the die, part 4 says that $\mathbb{E}[X \mathbf{1}_{\text{even}} \mid \mathcal{G}] = \mathbf{1}_{\text{even}} \, \mathbb{E}[X \mid \mathcal{G}]$, which is $4$ on the even outcomes and $0$ on the odd ones. Part 3 says $\frac12 \cdot 3 + \frac12 \cdot 4 = 3.5$. In the language of guesses, the tower rule says that a guess based on less information, made from a guess based on more information, is the guess based on less information. The smaller σ-algebra always wins.
 
 ## Independence
@@ -49,6 +52,9 @@ If the information is unrelated to $X$, it does not change the guess. Recall tha
 2. Let $Y = \mathbb{E}[X \mid \mathcal{G}]$, which is $\sigma(\mathcal{G}, \mathcal{K})$-measurable. First let $X \ge 0$ with $\mathbb{E}[X] > 0$. For $G \in \mathcal{G}$ and $K \in \mathcal{K}$, the variable $\mathbf{1}_K$ is independent of $X \mathbf{1}_G$ and of $Y \mathbf{1}_G$, so
 $$ \mathbb{E}[X \mathbf{1}_{G \cap K}] = \mathbb{E}[X \mathbf{1}_G] \, \mathbb{P}(K) = \mathbb{E}[Y \mathbf{1}_G] \, \mathbb{P}(K) = \mathbb{E}[Y \mathbf{1}_{G \cap K}] . $$
 The sets $G \cap K$ form a π-system that generates $\sigma(\mathcal{G}, \mathcal{K})$ and contains $\Omega$. The maps $A \mapsto \mathbb{E}[X \mathbf{1}_A]/\mathbb{E}[X]$ and $A \mapsto \mathbb{E}[Y \mathbf{1}_A]/\mathbb{E}[X]$ are probabilities that agree on it, so they agree on $\sigma(\mathcal{G}, \mathcal{K})$ by @thm:pspace-law-unique. This is @eq:cexp-defining for $\sigma(\mathcal{G}, \mathcal{K})$. If $\mathbb{E}[X] = 0$, then $X = 0$ almost surely, and there is nothing to prove. For general $X$, split $X = X^+ - X^-$.
+:::
+
+::: lean prop:cexp-independent
 :::
 
 Part 2 is used for Markov chains and martingales: noise that is independent of the past and of $X$ may be added to the information.
@@ -72,6 +78,9 @@ For each rational $q$ let $\ell_q(x) = \varphi(q) + \varphi'_+(q)(x - q)$, where
 By parts 1 and 2 of @thm:cexp-properties, $\ell_q(\mathbb{E}[X \mid \mathcal{G}]) = \mathbb{E}[\ell_q(X) \mid \mathcal{G}] \le \mathbb{E}[\varphi(X) \mid \mathcal{G}]$ outside a null set $N_q$. Outside the null set $\bigcup_q N_q$ this holds for all rational $q$ at once, and the supremum over $q$ gives the claim.
 :::
 
+::: lean thm:cexp-conditional-jensen
+:::
+
 The countable family of lines is the point of the proof. Each inequality between conditional expectations holds only outside its own null set, and a union of uncountably many null sets need not be null.
 
 ::: proposition prop:cexp-contraction (Contraction in $L^p$)
@@ -80,6 +89,9 @@ Let $1 \le p < \infty$ and $X \in L^p$. Then $\mathbb{E}\big[\lvert \mathbb{E}[X
 
 ::: proof
 Apply @thm:cexp-conditional-jensen with the convex function $\lvert x \rvert^p$, and take expectations with part 3 of @thm:cexp-properties. For the second claim apply the first to $X_n - X$, with linearity.
+:::
+
+::: lean prop:cexp-contraction
 :::
 
 ::: proposition prop:cexp-convergence (Conditional convergence theorems)
@@ -98,6 +110,9 @@ All statements hold almost surely.
 2. Put $V_n = \inf_{m \ge n} X_m$. Then $0 \le V_n \uparrow \liminf_m X_m$, and $V_n \le X_m$ for $m \ge n$. By part 1 and monotonicity, $\mathbb{E}[\liminf_m X_m \mid \mathcal{G}] = \lim_n \mathbb{E}[V_n \mid \mathcal{G}] \le \liminf_m \mathbb{E}[X_m \mid \mathcal{G}]$.
 
 3. Apply part 2 to $W + X_n \ge 0$ and to $W - X_n \ge 0$. This gives $\mathbb{E}[W \mid \mathcal{G}] \pm \mathbb{E}[X \mid \mathcal{G}] \le \mathbb{E}[W \mid \mathcal{G}] + \liminf_n \big(\pm \mathbb{E}[X_n \mid \mathcal{G}]\big)$. Subtract the finite value $\mathbb{E}[W \mid \mathcal{G}]$.
+:::
+
+::: lean prop:cexp-convergence
 :::
 
 ::: check chk:cexp-properties

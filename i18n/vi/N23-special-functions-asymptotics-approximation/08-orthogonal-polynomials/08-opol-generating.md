@@ -1,7 +1,7 @@
 ---
 title: "Các hàm sinh"
 source: content/N23-special-functions-asymptotics-approximation/08-orthogonal-polynomials/08-opol-generating.md
-source_hash: "ad367962"
+source_hash: "b5375352"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Thế của một điện tích điểm ở khoảng cách 1 đến tâm là $\f
 
 Trong mục này, $\lambda$ là chỉ số của các đa thức Gegenbauer. Hàm Christoffel không xuất hiện.
 
-::: theorem thm:opol-generating (Các hàm sinh) {lean="none: Mathlib không có hàm sinh của các họ này"}
+::: theorem thm:opol-generating (Các hàm sinh)
 1. Cho $\lambda > -\frac12$, $\lambda \ne 0$, $-1 \le x \le 1$, và cho $r$ là số phức với $|r| < 1$. Khi đó
 $$ \sum_{n=0}^\infty C_n^{(\lambda)}(x) \, r^n = (1 - 2xr + r^2)^{-\lambda} . $$ {#eq:opol-gen-gegenbauer}
 Với $x = \cos\theta$, vế phải có nghĩa là $(1 - r e^{i\theta})^{-\lambda} (1 - r e^{-i\theta})^{-\lambda}$ với các lũy thừa chính. Với $r$ thực, đó là lũy thừa thông thường của một số dương.
@@ -38,6 +38,9 @@ Tổng bên trong là $(1 - r)^{-\alpha - k - 1}$ (@prop:cps-binomial), và khi 
 *Phần 3.* Hàm $r \mapsto e^{-(x - r)^2}$ là hàm nguyên. Đạo hàm cấp $n$ của hàm này tại $r = 0$ là $(-1)^n \frac{d^n}{dx^n} e^{-x^2} = e^{-x^2} H_n(x)$ theo @eq:opol-rodrigues, và công thức này cũng đúng với $x$ phức. Vậy chuỗi lũy thừa là $e^{-(x-r)^2} = e^{-x^2} \sum H_n(x) \frac{r^n}{n!}$. Ta nhân với $e^{x^2}$.
 :::
 
+::: lean thm:opol-generating
+:::
+
 Với $\lambda = \frac12$, phần 1 là khai triển của thế:
 $$ \frac{1}{\sqrt{1 - 2xr + r^2}} = \sum_{n=0}^\infty P_n(x) \, r^n . $$ {#eq:opol-gen-legendre}
 
@@ -55,7 +58,7 @@ Số hạng đầu là thế của một lưỡng cực. Các số hạng chẵn
 
 Bây giờ ta lấy tích của hai đa thức Hermite. Kết quả là một hàm Gauss hai biến. Ta cần một tích phân cho $H_n$.
 
-::: lemma lem:opol-hermite-integral (Một tích phân cho các đa thức Hermite) {lean="none: Mathlib có các đa thức Hermite nhưng không có tích phân này"}
+::: lemma lem:opol-hermite-integral (Một tích phân cho các đa thức Hermite)
 Với mọi $x$ phức và mọi $n \ge 0$
 $$ H_n(x) = \frac{2^n}{\sqrt\pi} \int_{-\infty}^\infty (x + it)^n \, e^{-t^2} \, dt . $$ {#eq:opol-hermite-integral}
 Với $s \ge 0$ ta có $\sum_{n=0}^\infty |H_n(x)| \, \frac{s^n}{n!} \le e^{2|x|s + s^2}$.
@@ -67,11 +70,14 @@ $$ \frac{1}{\sqrt\pi} \int_{-\infty}^\infty e^{2r(x + it) - t^2} \, dt = e^{2rx}
 trong đó ta dùng @eq:opol-gauss-shift ở dưới với $A = 1$ và $B = r$. Theo @eq:opol-gen-hermite, các hệ số của $\frac{r^n}{n!}$ là $H_n(x)$. Để có cận, ta khai triển $e^{2xr} e^{-r^2}$ theo các lũy thừa của $r$. Các hệ số của $\frac{r^n}{n!}$ là các tổng, và khi lấy $|x|$ thay cho $x$ và $e^{r^2}$ thay cho $e^{-r^2}$ thì mọi số hạng của các tổng này trở thành giá trị tuyệt đối của chúng.
 :::
 
+::: lean lem:opol-hermite-integral
+:::
+
 Ta đã dùng tích phân Gauss
 $$ \int_{-\infty}^\infty e^{-A t^2 + 2iBt} \, dt = \sqrt{\frac\pi A} \; e^{-B^2/A} \qquad (\operatorname{Re} A > 0, \; B \in \mathbb{C}) $$ {#eq:opol-gauss-shift}
 với căn chính. Với $A > 0$ và $B$ thực, đây là @thm:ftr-gaussian. Vế phải chỉnh hình theo $A$ và theo $B$, và theo @lem:gmfn-parameter, dùng trên cả hai nửa đường thẳng, vế trái cũng vậy. Vậy công thức đúng trong trường hợp tổng quát theo [[identity-theorem|định lý đồng nhất]].
 
-::: theorem thm:opol-mehler (Công thức Mehler) {lean="none: Mathlib không có nhân Mehler"}
+::: theorem thm:opol-mehler (Công thức Mehler)
 Cho $r$ là số phức với $|r| < 1$. Với mọi số phức $x$ và $y$
 $$ \sum_{n=0}^\infty \frac{H_n(x) \, H_n(y)}{2^n \, n!} \, r^n = \frac{1}{\sqrt{1 - r^2}} \, \exp \Big( \frac{2xyr - (x^2 + y^2) r^2}{1 - r^2} \Big) . $$ {#eq:opol-mehler}
 Chuỗi hội tụ tuyệt đối, và căn là căn chính.
@@ -87,6 +93,9 @@ $$ \frac{1}{\sqrt\pi} \int_{-\infty}^\infty e^{2yr(x + it) - r^2 (x + it)^2 - t^
 Số mũ là $2xyr - r^2 x^2 + 2i r (y - rx) t - (1 - r^2) t^2$. Ta dùng @eq:opol-gauss-shift với $A = 1 - r^2$ và $B = r(y - rx)$. Tích phân bằng $(1 - r^2)^{-1/2}$ nhân với hàm mũ của
 $$ 2xyr - r^2 x^2 - \frac{r^2 (y - rx)^2}{1 - r^2} = \frac{2xyr - r^2 x^2 - r^2 y^2}{1 - r^2} . $$
 Để có bước cuối, ta nhân với $1 - r^2$. Các số hạng chứa $r^3$ và $r^4$ triệt tiêu.
+:::
+
+::: lean thm:opol-mehler
 :::
 
 Tại $x = y = 0$, công thức nói rằng $\sum \binom{2k}{k} \frac{r^{2k}}{4^k} = (1 - r^2)^{-1/2}$, vì $H_{2k}(0) = (-1)^k \frac{(2k)!}{k!}$. Đây là một chuỗi nhị thức, và là một phép kiểm tra tốt.
