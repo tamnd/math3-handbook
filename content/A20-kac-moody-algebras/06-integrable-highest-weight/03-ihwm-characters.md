@@ -88,5 +88,5 @@ The multiplicity $\dim V_\mu$ of a weight and the multiplicity $[V : L(\mu)]$ of
 ::: check chk:ihwm-characters
 
 1. Compute $(1 - e^{-\alpha_1})^{-1}(1 - e^{-\alpha_0})^{-1}$ up to the terms $e^{-\beta}$ with $\operatorname{ht}\beta \le 2$, and compare with the table of @ex:ihwm-kostant-affine.
-2. Why is $\prod_{n \ge 0} (1 + e^{\alpha_1 - n\delta})$ not an element of $\mathcal{E}$ in the sense above?
+2. Why is $\prod_{n \ge 1} (1 + e^{-\alpha_1 + n\delta})$ not an element of $\mathcal{E}$?
 :::

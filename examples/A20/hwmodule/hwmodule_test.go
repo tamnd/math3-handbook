@@ -200,3 +200,42 @@ func TestGramDeterminants(t *testing.T) {
 		}
 	}
 }
+
+// The tables of Section 6.9: the weights Λ_0 + mα_1 - nδ of L(Λ_0) for n ≤ 4, and the strings
+// below the dominant maximal weights of L(2Λ_0) and L(Λ_0 + Λ_1) for n ≤ 5.
+func TestLevelTables(t *testing.T) {
+	l0 := mustNew(t, a11, []int64{1, 0}, []int{4, 6})
+	rows := [][]int{{0, 0, 1, 0, 0}, {0, 1, 1, 1, 0}, {0, 1, 2, 1, 0}, {0, 2, 3, 2, 0}, {1, 3, 5, 3, 1}}
+	for n, row := range rows {
+		for k, w := range row {
+			m := k - 2 // the weight Λ_0 + mα_1 - nδ is the degree (n, n - m)
+			if got := l0.Dim(n, n-m); n-m >= 0 && got != w {
+				t.Errorf("L(Λ_0): dim at m = %d, n = %d is %d, want %d", m, n, got, w)
+			}
+		}
+	}
+	l2 := mustNew(t, a11, []int64{2, 0}, []int{6, 6})
+	l11 := mustNew(t, a11, []int64{1, 1}, []int{5, 5})
+	strings := []struct {
+		name string
+		m    *Module
+		da   int
+		want []int
+	}{
+		{"2Λ_0 - nδ", l2, 0, []int{1, 1, 3, 5, 10, 16}},
+		{"2Λ_1 - δ - nδ", l2, 1, []int{1, 2, 4, 7, 13, 21}},
+		{"Λ_0 + Λ_1 - nδ", l11, 0, []int{1, 2, 4, 8, 14, 24}},
+	}
+	for _, s := range strings {
+		for n, w := range s.want {
+			if got := s.m.Dim(n+s.da, n); got != w {
+				t.Errorf("%s: dim at n = %d is %d, want %d", s.name, n, got, w)
+			}
+		}
+	}
+	// The Gram matrix of L(Λ_0 + Λ_1) at the degree (1, 1).
+	g := l11.Gram([]int{1, 1})
+	if d := Det(g); d.Cmp(big.NewRat(8, 1)) != 0 {
+		t.Errorf("L(Λ_0 + Λ_1): det at (1, 1) is %v, want 8", d)
+	}
+}

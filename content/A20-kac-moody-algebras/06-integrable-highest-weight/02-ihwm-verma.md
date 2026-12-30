@@ -25,7 +25,7 @@ The morphisms are the maps of $\mathfrak{g}$-modules.
 Each $V$ in $\mathcal{O}$ is restricted (@def:ivbf-restricted). Indeed, if $u \in V_\mu$ and $\mathfrak{g}_\alpha u \ne 0$ with $\alpha > 0$, then $\mu + \alpha \le \lambda_j$ for some $j$, and for each $j$ only finitely many $\alpha \in Q_+$ have $\alpha \le \lambda_j - \mu$. So for symmetrizable $A$ the Casimir operator $\Omega$ acts on $V$ and commutes with $\mathfrak{g}$ (@thm:ivbf-casimir).
 
 ::: figure fig:ihwm-cones {fig=a20-ihwm-cones width=0.8}
-The weights of a module in $\mathcal{O}$ lie in the union of two cones $D(\lambda_1)$ and $D(\lambda_2)$, drawn in the coordinates of $Q$ for a matrix of size $2$. The point $\lambda_2 - \lambda_1$ is not in $Q$, so the two lattices of dots do not meet. For one weight $\mu$, the shaded weights $\nu \ge \mu$ are finitely many.
+The weights of a module in $\mathcal{O}$ lie in the union of two cones $D(\lambda_1)$ and $D(\lambda_2)$, drawn in the coordinates of $Q$ for a matrix of size $2$. The point $\lambda_2 - \lambda_1$ is not in $Q$, so the two lattices of dots do not meet. For one weight $\mu$, the weights $\nu \ge \mu$ are the twelve coloured dots in the box; the hollow dots in the box are not $\ge \mu$.
 :::
 
 The adjoint module of $\mathfrak{g}(A)$ for an affine matrix is not in $\mathcal{O}$: its weights include all $n\delta$ with $n > 0$, and no finite union of cones $D(\lambda_j)$ contains them.
