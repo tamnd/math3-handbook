@@ -1,7 +1,7 @@
 ---
 title: Aryabhata và kuttaka
 source: content/F12-history-of-mathematics/05-china-and-india/06-cnin-kuttaka.md
-source_hash: "2c77b4ac"
+source_hash: "a1514892"
 translator: agent
 reviewed_by: ""
 ---

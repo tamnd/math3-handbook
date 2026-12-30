@@ -1,7 +1,7 @@
 ---
 title: Số không, số âm và bản chép tay Bakhshali
 source: content/F12-history-of-mathematics/05-china-and-india/07-cnin-zero.md
-source_hash: "a2ad4635"
+source_hash: "2c77b4ac"
 translator: agent
 reviewed_by: ""
 ---
