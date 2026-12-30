@@ -114,7 +114,7 @@ theorem minimax_ineq {m n : ℕ} (A : Fin (m + 1) → Fin (n + 1) → ℝ) :
 :::
 
 ::: solution exr:zsum-abs-square
-The value is $\frac12$. The law $\mu = \frac12 (\delta_0 + \delta_1)$ gives $G_\mu(y) = \frac12 y + \frac12 (1 - y) = \frac12$, and $y = \frac12$ gives $|x - \frac12| \le \frac12$. Both are optimal by @eq:zsum-square-reply. No other law of player 1 is optimal: $\int |x - \frac12| \, d\mu \ge \frac12$ forces $\mu$ onto $\{0, 1\}$, and then $G_\mu(0) \ge \frac12$ and $G_\mu(1) \ge \frac12$ force the masses $\frac12$. A law $\nu$ of player 2 with the mean $m$ is optimal exactly when $m = \frac12$: the function $x \mapsto \int |x - y| \, d\nu(y)$ is convex, so its largest value on $[0, 1]$ is the larger of its values $m$ at $0$ and $1 - m$ at $1$.
+The value is $\frac12$. The law $\mu = \frac12 (\delta_0 + \delta_1)$ gives $G_\mu(y) = \frac12 y + \frac12 (1 - y) = \frac12$, and $y = \frac12$ gives $|x - \frac12| \le \frac12$. Both are optimal by @eq:zsum-square-reply. No other law of player 1 is optimal: $\int |x - \frac12| \, d\mu \ge \frac12$ forces $\mu$ onto $\{0, 1\}$, and then $G_\mu(0) \ge \frac12$ and $G_\mu(1) \ge \frac12$ force the masses $\frac12$. A law $\nu$ of player 2 with the mean $m$ is optimal exactly when $m = \frac12$. The function $x \mapsto \int |x - y| \, d\nu(y)$ is convex, so its largest value on $[0, 1]$ is the larger of its values $m$ at $0$ and $1 - m$ at $1$.
 :::
 
 ::: solution exr:zsum-wald-finite
