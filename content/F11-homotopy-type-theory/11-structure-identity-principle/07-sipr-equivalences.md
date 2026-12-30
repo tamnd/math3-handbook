@@ -11,7 +11,7 @@ Let $F : \mathcal{A} \to \mathcal{B}$ be a functor between precategories.
 1. $F$ is *fully faithful* if each map $F_{a,a'} : \mathrm{hom}(a, a') \to \mathrm{hom}(F(a), F(a'))$ is an equivalence.
 2. $F$ is *essentially surjective* if for each $b : \mathcal{B}_0$ there merely is an object $a$ with an isomorphism $F(a) \cong b$, that is, $\| \sum_{a : \mathcal{A}_0} (F(a) \cong b) \|$ has an element.
 
-A fully faithful functor also reflects isomorphisms. If $F(f)$ has the inverse $k$, then $F_{a,a'}^{-1}(k)$ is an inverse of $f$, since $F$ maps both composites to identities and $F_{a,a}$ is injective. So $F$ gives an equivalence $(a \cong a') \simeq (F(a) \cong F(a'))$.
+A fully faithful functor also reflects isomorphisms. If $F(f)$ has the inverse $k$, then $F_{a,a'}^{-1}(k)$ is an inverse of $f$, since $F$ maps both composites to identities and $F_{a,a}$ and $F_{a',a'}$ are injective. So $F$ gives an equivalence $(a \cong a') \simeq (F(a) \cong F(a'))$.
 
 ::: theorem thm:sipr-fully-faithful (Fully faithful and essentially surjective functors) {lean="none: Mathlib has the class CategoryTheory.Functor.IsEquivalence and the noncomputable Functor.asEquivalence, which picks a preimage of each object by choice; the version without choice needs univalent categories; no tie in math3-lean yet"}
 Let $\mathcal{A}$ be a univalent category, $\mathcal{B}$ a precategory and $F : \mathcal{A} \to \mathcal{B}$ a fully faithful and essentially surjective functor. Then $F$ is an equivalence of precategories (@def:sipr-functor). The proof uses no axiom of choice and no axiom beyond the univalence of $\mathcal{A}$.
@@ -50,7 +50,7 @@ Since $\mathcal{A}_Q$ has the morphisms of $\mathcal{A}$, the types $(a, s) \con
 The precategory $\mathcal{F}$ of @ex:sipr-precategory-examples has one object $n$ for each size. The functor $J : \mathcal{F} \to \mathsf{FinSet}$ sends $n$ to $\mathrm{Fin}(n)$ and each map to itself. It is fully faithful, since the morphisms are the same maps. It is essentially surjective, since an equivalence $X \simeq \mathrm{Fin}(n)$ gives an isomorphism $J(n) \cong X$. But $\mathcal{F}$ is not univalent (@ex:sipr-univalent-examples), and the conclusion of @thm:sipr-fully-faithful fails, as @fig:sipr-skeleton suggests.
 
 ::: figure fig:sipr-skeleton {fig=f11-sipr-skeleton width=0.85}
-The skeleton $\mathcal{F}$ and the finite sets. On the left, the objects $0, 1, 2, 3$ of $\mathcal{F}$; the exchange is an isomorphism $2 \cong 2$ but gives no loop at $2$. On the right, finite sets; the exchange of $\mathbf{2}$ gives the loop $\mathrm{ua}(\mathrm{exch})$. The functor $J$ sends $n$ to $\mathrm{Fin}(n)$.
+The skeleton $\mathcal{F}$ and the finite sets. On the left, the objects $0, 1, 2, 3$ of $\mathcal{F}$; the exchange is an isomorphism $2 \cong 2$ but gives no loop at $2$. On the right, finite sets; the exchange of $\mathrm{Fin}(2)$ gives the loop $\mathrm{ua}(\mathrm{exch})$. The functor $J$ sends $n$ to $\mathrm{Fin}(n)$.
 :::
 
 ::: proposition prop:sipr-skeleton (No inverse for the skeleton) {lean="none: the proof uses univalence, which contradicts the proof irrelevant equality of Lean; no tie in math3-lean yet"}

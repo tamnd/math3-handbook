@@ -8,6 +8,9 @@ title: Where to go next
 Let $\xi_1, \xi_2, \ldots$ be independent and identically distributed with the mean $0$ and the variance $1$. Then the laws of $\widetilde{W}_n$ on $C[0, 1]$ converge weakly to the Wiener measure on $C[0, 1]$.
 :::
 
+::: lean prop:brown-donsker
+:::
+
 We state this without proof [@donsker1951; @billingsley1999, Theorem 8.2]. The proof adds tightness to @prop:brown-walk-fdd: the paths of $\widetilde{W}_n$ must not oscillate too much, uniformly in $n$. Prokhorov's theorem (@thm:wconv-prokhorov) then gives the limit. P4 proves it.
 
 The theorem turns walk results into Brownian results and back. The map $w \mapsto \max_{t \le 1} w(t)$ is continuous on $C[0, 1]$, so by the mapping theorem (@thm:wconv-mapping), $\max_{t \le 1} \widetilde{W}_n(t) = M_n / \sqrt{n}$ tends in law to $\max_{t \le 1} B_t$. With @eq:brown-walk-max-limit this proves @prop:brown-maximum at $t = 1$. Here is the meaning of the name: the limit of a functional of the walk does not depend on the law of the steps. So we may compute it for the simple walk, where the reflection principle is exact, and use it for any steps with the mean $0$ and the variance $1$.

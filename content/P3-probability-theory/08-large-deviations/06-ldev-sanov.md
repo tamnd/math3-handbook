@@ -18,12 +18,18 @@ Let $A = \{1, \ldots, k\}$ be a finite alphabet, and let $X_1, X_2, \ldots$ be i
 The type of a sequence $x = (x_1, \ldots, x_n) \in A^n$ is the law $L(x)$ on $A$ with the masses $L(x)_a = \#\{i : x_i = a\}/n$. A law $\nu$ on $A$ is a type of length $n$ if each $n\nu_a$ is an integer. Its type class is $T_n(\nu) = \{x \in A^n : L(x) = \nu\}$. The empirical law of the sample is $L_n = L(X_1, \ldots, X_n)$.
 :::
 
+::: lean def:ldev-type
+:::
+
 ## Relative entropy
 
 ::: definition def:ldev-relative-entropy (Relative entropy)
 Let $\nu$ and $\mu$ be laws on $A$. The **relative entropy** of $\nu$ with respect to $\mu$ is
 $$ H(\nu \mid \mu) = \sum_{a \in A} \nu_a \log \frac{\nu_a}{\mu_a} , $$
 with $0 \log 0 = 0$, and $H(\nu \mid \mu) = \infty$ if $\nu_a > 0 = \mu_a$ for some $a$. For laws on any space, $H(\nu \mid \mu) = \int \log \frac{d\nu}{d\mu} \, d\nu$ if $\nu$ has a density with respect to $\mu$ (@thm:radn-radon-nikodym), and $\infty$ otherwise.
+:::
+
+::: lean def:ldev-relative-entropy
 :::
 
 For two coins, $H$ of the coin with the head probability $x$ with respect to the fair coin is $I(x)$ of @eq:ldev-coin-rate. In general $H(\nu \mid \mu) \ne H(\mu \mid \nu)$, and @chk:ldev-sanov asks for an example.
@@ -42,6 +48,9 @@ $$ -H(\nu \mid \mu) = \sum_{a \in B} \nu_a \log \frac{\mu_a}{\nu_a} \le \sum_{a 
 Equality needs $\mu_a = \nu_a$ for each $a \in B$, and then $\sum_{a \in B} \mu_a = 1$, so $\mu = \nu$.
 2. The laws $\mu$ and $\mu_\theta$ give positive mass to the same letters, so both sides are infinite together. Otherwise, for each $a$ with $\nu_a > 0$,
 $\log \frac{\nu_a}{\mu_a} = \log \frac{\nu_a}{\mu_\theta(a)} + \theta f(a) - \Lambda(\theta)$. Multiply by $\nu_a$ and add over $a$.
+:::
+
+::: lean prop:ldev-gibbs
 :::
 
 ## The method of types
@@ -65,6 +74,9 @@ $$ \frac{\mathbb{P}^\nu(L_n = \nu')}{\mathbb{P}^\nu(L_n = \nu)} = \prod_a \frac{
 For integers $m, l \ge 0$, $m!/l! \le m^{m - l}$, since it is a product of $m - l$ factors at most $m$ when $m \ge l$, and the inverse of a product of $l - m$ factors larger than $m$ when $m < l$. So the ratio is at most $\prod_a (n\nu_a)^{m_a - l_a} \nu_a^{l_a - m_a} = n^{\sum_a (m_a - l_a)} = 1$. A letter with $\nu_a = 0$ has $m_a = 0$, and then the factor is $0$ if $l_a > 0$ and $1$ if $l_a = 0$. So $\mathbb{P}^\nu(L_n = \nu)$ is the largest of at most $(n + 1)^k$ numbers with the sum $1$, and it is at least $(n + 1)^{-k}$.
 :::
 
+::: lean prop:ldev-types-count
+:::
+
 For $n = 10$ rolls of a die there are $\binom{15}{5} = 3003$ types, and for $n = 100$ there are $96\,560\,646$. The number grows like a power of $n$, while the probabilities change exponentially. @fig:ldev-types shows the types of length $20$ on three letters.
 
 ::: figure fig:ldev-types {fig=p3-ldev-types width=1.0 panels=2}
@@ -77,6 +89,9 @@ Types of length $n = 20$ on three letters, with $\mu = (0.5, 0.3, 0.2)$. (a) The
 Let $\mu$ be a law on $A$ with $\mu_a > 0$ for each $a$, and let $L_n$ be the empirical law of $n$ i.i.d. letters with the law $\mu$. For each set $\Gamma \subseteq \Delta$, with the interior $\Gamma^\circ$ relative to $\Delta$,
 $$ -\inf_{\nu \in \Gamma^\circ} H(\nu \mid \mu) \le \liminf_{n \to \infty} \frac1n \log \mathbb{P}(L_n \in \Gamma) \le \limsup_{n \to \infty} \frac1n \log \mathbb{P}(L_n \in \Gamma) \le -\inf_{\nu \in \Gamma} H(\nu \mid \mu) . $$
 In particular, the laws of $L_n$ satisfy the large deviation principle on $\Delta$ with the rate function $H(\cdot \mid \mu)$.
+:::
+
+::: lean thm:ldev-sanov
 :::
 
 This is **Sanov's theorem**.
@@ -107,6 +122,9 @@ and the minimum is attained only at the tilted law $\mu_\theta$ with $\Lambda'(\
 Let $\nu$ have the mean $x$. By @eq:ldev-gibbs with $f(a) = a$, for each $\theta$,
 $$ H(\nu \mid \mu) = \theta x - \Lambda(\theta) + H(\nu \mid \mu_\theta) \ge \theta x - \Lambda(\theta) , $$
 so $H(\nu \mid \mu) \ge I(x)$. By Step 4 of the proof of @thm:ldev-cramer, there is a $\theta$ with $\Lambda'(\theta) = x$. Then $\mu_\theta$ has the mean $x$ by @prop:ldev-tilted-mean, and $H(\mu_\theta \mid \mu) = \theta x - \Lambda(\theta) = I(x)$ by @eq:ldev-gibbs with $\nu = \mu_\theta$. If $H(\nu \mid \mu) = I(x)$, then $H(\nu \mid \mu_\theta) = 0$, and $\nu = \mu_\theta$ by part 1 of @prop:ldev-gibbs.
+:::
+
+::: lean thm:ldev-contraction
 :::
 
 The name comes from a general fact. Let laws $\nu_n$ satisfy a large deviation principle with a good rate $J$, that is, one whose sets $\{J \le a\}$ are compact. If $f$ is continuous, then the images of $\nu_n$ under $f$ satisfy one with the rate $y \mapsto \inf\{J(\nu) : f(\nu) = y\}$ [@dembozeitouni1998, Theorem 4.2.1]. On the compact simplex $\Delta$, every lower semicontinuous rate is good. The map $f$ contracts the information in $L_n$ to one number.

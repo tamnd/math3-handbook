@@ -1,7 +1,7 @@
 ---
 title: "Phép nghịch đảo trên một đường tốt hơn"
 source: content/N23-special-functions-asymptotics-approximation/10-laplace-transform/09-lopc-talbot.md
-source_hash: "dfb84364"
+source_hash: "1190feaf"
 translator: agent
 reviewed_by: ""
 ---

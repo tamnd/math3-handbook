@@ -28,6 +28,9 @@ For the perfect matchings of four towns (@ex:pldy-k4), the four equations have t
 A **facet** of a polyhedron $P$ is a nonempty face $F$ of $P$ with $\dim F = \dim P - 1$.
 :::
 
+::: lean def:pldy-facet
+:::
+
 The facets of a polygon are its sides, and the facets of the pyramid are its five two-dimensional sides. Call a row of a system $Ax \le b$ *superfluous* if the system without this row has the same set of solutions.
 
 ::: theorem thm:pldy-facets (Facets and the smallest description) {lean="none: not in Mathlib"}

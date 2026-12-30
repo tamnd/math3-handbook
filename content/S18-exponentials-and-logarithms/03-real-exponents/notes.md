@@ -8,7 +8,7 @@ The notation $a^3$ for a whole exponent appears in the Geometry of Descartes, of
 
 For a long time nobody asked what $2^{\sqrt{2}}$ means. Mathematicians took the real numbers as given, and they assumed that a power with an irrational exponent is the value that the powers with nearby fractions approach. The question of what a real number is came only in the nineteenth century. In 1872 Dedekind defined the real numbers by cuts of the rational numbers, and he proved the completeness that @rem:rexp-complete takes on trust [@dedekind1872].
 
-In his lecture of 1900 in Paris, Hilbert listed 23 problems for the new century. The seventh problem asks whether $2^{\sqrt{2}}$ is transcendental, that is, not a root of any polynomial with whole coefficients [@hilbert1902b]. In 1934 Gelfond and Schneider proved, each on their own, that the answer is yes.
+In his lecture of 1900 in Paris, Hilbert listed 23 problems for the new century. The seventh problem asks whether $2^{\sqrt{2}}$ is transcendental, that is, not a root of any polynomial with whole coefficients [@hilbert1902b]. In 1930 Rodion Kuzmin proved that it is [@kuzmin1930]. In 1934 Gelfond and Schneider solved the general problem, each on their own.
 
 ## Where it goes
 

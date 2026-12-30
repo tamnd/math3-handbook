@@ -5,7 +5,7 @@ title: "Univalent mathematics: the structure identity principle"
 In daily work a mathematician says "the same group" for two isomorphic groups, and then uses the one in place of the other. Set theory does not support this habit: two isomorphic groups can have different elements, and a statement about one of them need not hold for the other. With univalence the habit becomes a theorem. This chapter defines precategories, whose objects form a type and whose morphisms form sets. It calls a precategory univalent when its paths of objects are its isomorphisms. Then it proves the structure identity principle: structures of a standard kind on the objects of a univalent category form a univalent category again. Groups, monoids, partial orders and topological spaces are examples. @fig:sipr-tables shows four tables of groups with four elements, the first example of the chapter.
 
 ::: figure fig:sipr-tables {fig=f11-sipr-tables width=0.95}
-Four tables of groups with four elements. The table $T_1$ is addition modulo $4$, $T_2$ is multiplication of $1, -1, i, -i$, $T_3$ is multiplication of $1, 3, 5, 7$ modulo $8$, and $T_4$ is the Klein four-group. Each color marks one entry name in its own table. The tables $T_1$ and $T_2$ are isomorphic, and so are $T_3$ and $T_4$.
+Four tables of groups with four elements. The table $T_1$ is addition modulo $4$, $T_2$ is multiplication of $1, i, -1, -i$, $T_3$ is multiplication of $1, 3, 5, 7$ modulo $8$, and $T_4$ is the Klein four-group. Each color marks one entry name in its own table. The tables $T_1$ and $T_2$ are isomorphic, and so are $T_3$ and $T_4$.
 :::
 
 ## Goals

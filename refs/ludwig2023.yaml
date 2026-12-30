@@ -1,0 +1,12 @@
+key: ludwig2023
+type: inproceedings
+authors: [Monika Ludwig]
+title: "Geometric valuation theory"
+booktitle: European Congress of Mathematics
+publisher: EMS Press
+year: 2023
+pages: 93-123
+doi: 10.4171/8ecm/25
+arxiv: "2111.09024"
+open: true
+note: A survey of valuations on convex bodies. Theorem 3.1 is the theorem of Hadwiger, Theorems 4.2, 4.5 and 4.6 are the results of McMullen, Alesker and Klain and Schneider.

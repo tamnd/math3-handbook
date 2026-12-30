@@ -1,7 +1,7 @@
 ---
 title: "Nghịch lý Simpson"
 source: content/S22-statistics/11-mistakes/02-mis-simpson.md
-source_hash: "f0e954a4"
+source_hash: "49fecfe9"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Bây giờ ta có thể đọc dữ liệu của phần mở đầu. Bảng cho 
 | F | 22 | 373 | 5.9% | 24 | 341 | 7.0% |
 | Tất cả | 1198 | 2691 | 44.5% | 557 | 1835 | 30.4% |
 
-@fig:mis-shares cho thấy các trọng số, tức là phần những người nộp đơn vào mỗi khoa. Trong 2691 người nam, 825 + 560 = 1385 người, tức 51.5%, nộp đơn vào A và B. Hai khoa này nhận hơn 60% số người nộp đơn. Trong 1835 người nữ, chỉ 133 người, tức 7.2%, nộp đơn vào A và B. Những người nữ khác chủ yếu nộp đơn vào C, D, E và F, là những khoa nhận nhiều nhất 35% số người nộp đơn.
+@fig:mis-shares cho thấy các trọng số, tức là phần những người nộp đơn vào mỗi khoa. Trong 2691 người nam, 825 + 560 = 1385 người, tức 51.5%, nộp đơn vào A và B. Hai khoa này nhận hơn 60% số người nộp đơn. Trong 1835 người nữ, chỉ 133 người, tức 7.2%, nộp đơn vào A và B. Những người nữ khác nộp đơn vào C, D, E và F, là những khoa nhận khoảng 35% số người nộp đơn hoặc ít hơn.
 
 ::: figure fig:mis-shares {fig=s22-mis-shares width=1}
 Phần trăm trong tổng số người nộp đơn nam (các cột trắng) và trong tổng số người nộp đơn nữ (các cột tô đậm) đã nộp đơn vào mỗi khoa trong sáu khoa của Berkeley năm 1973 [@bickel1975]. Dưới mỗi khoa là tỉ lệ được nhận của khoa đó, tính chung cho nam và nữ.

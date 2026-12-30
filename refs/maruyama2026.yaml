@@ -1,9 +1,9 @@
 key: maruyama2026
 type: preprint
 authors: [Yoshihiro Maruyama]
-title: "Homotopy type theory and elementary ∞-toposes: proof of the internal language conjecture"
+last_names: [Maruyama]
+title: "Homotopy Type Theory and Elementary ∞-Toposes: Proof of the Internal Language Conjecture"
 year: 2026
 arxiv: "2612.00624"
-url: https://arxiv.org/abs/2612.00624
 open: true
-note: Preprint of 1 December 2026, not refereed. It claims an equivalence between the ∞-category of elementary ∞-toposes and the ∞-category of models of homotopy type theory with enough univalent universes.
+note: Claims an equivalence between elementary (∞,1)-toposes and models of homotopy type theory with enough univalent universes. First version of 1 December 2026; not refereed on 29 December 2026.

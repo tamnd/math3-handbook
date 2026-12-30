@@ -3,7 +3,7 @@ title: Notes
 ---
 
 ::: note {for=history}
-Did you know? About 3,500 years ago, in Egypt, a scribe called Ahmes copied a scroll of problems that we now call the Rhind papyrus. Many of its problems are stories with steps. In one of them, there are 7 houses, and in each house there are 7 cats. Each cat eats 7 mice. How many mice? Step 1: $7 \times 7 = 49$ cats. Step 2: $49 \times 7 = 343$ mice [@robins1987].
+Did you know? About 3700 years ago, in Egypt, a scribe called Ahmes copied a scroll of problems that we now call the Rhind papyrus. Many of its problems are stories with steps. In one of them, there are 7 houses, and in each house there are 7 cats. Each cat eats 7 mice. How many mice? Step 1: $7 \times 7 = 49$ cats. Step 2: $49 \times 7 = 343$ mice [@robins1987].
 :::
 
 ## Where this goes

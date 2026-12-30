@@ -1,7 +1,7 @@
 ---
 title: "Luồng có chi phí"
 source: content/C7-combinatorial-optimization/04-flows-cuts/04-fcut-costs.md
-source_hash: "3c54b2de"
+source_hash: "ac380cce"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Khoản lãi có một ý nghĩa riêng. Nếu xe tải trên QZ chở được 
 :::
 
 ::: pitfall pit:fcut-price-signs (Giá tăng theo chiều nào?)
-Dọc theo một cung được dùng, giá tăng ít nhất bằng chi phí vận chuyển: $\pi(w) \ge \pi(v) + c(a)$. Đó là dấu của Chương 3 (@pit:spst-sign). Trong những cuốn sách dùng dấu kia, giá giảm dần. Hãy thử công thức của bạn với một cung đầy, cung này phải có lãi.
+Dọc theo một cung được dùng, giá tăng ít nhất bằng chi phí vận chuyển: $\pi(w) \ge \pi(v) + c(a)$. Đó là dấu của Chương 3 (@pit:spst-sign). Trong những cuốn sách dùng dấu kia, giá giảm dần. Hãy thử công thức của bạn với một cung đầy, cung này không được lỗ.
 :::
 
 ::: check chk:fcut-costs

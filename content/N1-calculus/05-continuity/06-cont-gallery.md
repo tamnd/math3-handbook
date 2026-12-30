@@ -26,7 +26,7 @@ $$ T(x) = \begin{cases} 1/q & \text{if } x = p/q \text{ in lowest terms}, \\ 0 &
 So $T(0) = T(1) = 1$, $T(\tfrac12) = \tfrac12$, $T(\tfrac13) = T(\tfrac23) = \tfrac13$, and $T(\tfrac{7}{10}) = \tfrac1{10}$. @fig:cont-thomae shows why the graph is called the popcorn function. The large values are few: above any level $\varepsilon$ there are only finitely many points in $[0, 1]$.
 
 ::: figure fig:cont-thomae {fig=n1-thomae width=0.8}
-Thomae's function on $[0, 1]$, drawn at the fractions with denominator at most 40. Above the dashed level $\varepsilon = \tfrac15$ there are only seven points, the fractions with $q \le 4$ (drawn larger). Near any $a$ other than these seven, all values are below $\varepsilon$.
+Thomae's function on $[0, 1]$, drawn at the fractions with denominator at most 40. Above the dashed level $\varepsilon = \tfrac15$ there are only seven points, the fractions with $q \le 4$ (drawn larger). Near any $a$ other than these seven, all values are at most $\varepsilon$.
 :::
 
 ::: proposition prop:cont-thomae (Thomae's function)

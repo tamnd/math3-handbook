@@ -1,7 +1,7 @@
 ---
 title: Thời điểm dừng
 source: content/P3-probability-theory/10-martingales/04-mart-stopping.md
-source_hash: "1298f967"
+source_hash: "4b190259"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Người chơi phải quyết định dừng tại thời điểm $n$ dựa trê
 
 ::: definition def:mart-stopping-time (Thời điểm dừng)
 Một **thời điểm dừng** đối với $(\mathcal{F}_n)$ là một ánh xạ $\tau \colon \Omega \to \{0, 1, 2, \ldots\} \cup \{\infty\}$ sao cho $\{\tau = n\} \in \mathcal{F}_n$ với mỗi $n \ge 0$.
+:::
+
+::: lean def:mart-stopping-time
 :::
 
 Một điều kiện tương đương là $\{\tau \le n\} \in \mathcal{F}_n$ với mỗi $n$, vì $\{\tau \le n\} = \bigcup_{k \le n} \{\tau = k\}$. Khi đó $\{\tau \ge n\} = \{\tau \le n - 1\}^c \in \mathcal{F}_{n-1}$: việc người chơi còn trong cuộc chơi ở ván $n$ hay không đã được biết trước ván $n$.
@@ -26,6 +29,9 @@ Một biến cố $A$ được biết tại thời điểm $\tau$ khi, trên $\{
 Với một thời điểm dừng $\tau$, **σ-đại số của quá khứ** tại $\tau$ là
 $$ \mathcal{F}_\tau = \big\{ A \in \mathcal{F} : A \cap \{\tau = n\} \in \mathcal{F}_n \text{ với mỗi } n \ge 0 \big\} . $$
 Với một $(X_n)$ thích nghi, biến $X_\tau$ là $X_{\tau(\omega)}(\omega)$ trên $\{\tau < \infty\}$. **Quá trình dừng** là $X^\tau_n = X_{\tau \wedge n}$, trong đó $\tau \wedge n = \min(\tau, n)$.
+:::
+
+::: lean def:mart-past-at-stopping
 :::
 
 ::: proposition prop:mart-stopping-rules (Các quy tắc cho thời điểm dừng)
@@ -49,6 +55,9 @@ vì $\tau \le \sigma$. Mỗi tập $A \cap \{\tau = k\}$ với $k \le n$ thuộc
 4. Với một tập Borel $B$, $\{X_\tau \in B\} \cap \{\tau = n\} = \{X_n \in B\} \cap \{\tau = n\} \in \mathcal{F}_n$.
 :::
 
+::: lean prop:mart-stopping-rules
+:::
+
 ## Các quá trình dừng
 
 Dừng một quá trình là một chiến lược đặt cược: cược $1$ ở mỗi ván khi trò chơi còn tiếp diễn, và $0$ sau đó.
@@ -59,6 +68,9 @@ Cho $\tau$ là một thời điểm dừng và $(X_n)$ thích nghi, và đặt $
 
 ::: proof
 $\{\tau \ge k\} \in \mathcal{F}_{k-1}$, nên $H$ khả đoán, và $0 \le H_k \le 1$. Tổng $\sum_{k=1}^n \mathbf{1}\{\tau \ge k\} (X_k - X_{k-1})$ là một tổng lồng nhau, bằng $X_{\tau \wedge n} - X_0$. Bây giờ áp dụng @thm:mart-transform. Cộng thêm hằng số $X_0$ vẫn cho một martingale.
+:::
+
+::: lean prop:mart-stopped
 :::
 
 Với bước ngẫu nhiên công bằng và $\tau = \min\{n : S_n = 1\}$, bước ngẫu nhiên dừng $S_{\tau \wedge n}$ là một martingale với trung bình $0$. Nó hội tụ về $S_\tau = 1$ hầu chắc chắn. Các giá trị âm lớn với xác suất nhỏ giữ trung bình ở $0$. Mục tiếp theo đưa ra các điều kiện ngăn điều này.

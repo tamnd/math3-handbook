@@ -1,7 +1,7 @@
 ---
 title: "Các cách đo độ trơn"
 source: content/N23-special-functions-asymptotics-approximation/13-jackson-and-bernstein/02-jkbn-moduli.md
-source_hash: "ed2355e0"
+source_hash: "846f513a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,15 +10,18 @@ reviewed_by: ""
 
 Từ đây trở đi, một hàm được xét trên một đoạn $[a, b]$ hoặc trên đường tròn. Một hàm trên đường tròn là một hàm trên $\mathbb{R}$ có chu kỳ $2\pi$, và đối với hàm đó $x$ là số thực bất kỳ. Ta viết $\lVert f \rVert$ cho giá trị lớn nhất của $|f|$. Môđun liên tục so sánh hai điểm. Môđun thứ hai so sánh điểm giữa của một đoạn với hai đầu của đoạn đó.
 
-::: definition def:jkbn-second-modulus (Môđun bậc hai) {lean="none: Mathlib không có môđun độ trơn nào; định nghĩa này sẽ có cùng với tệp Lean của tập này"}
+::: definition def:jkbn-second-modulus (Môđun bậc hai)
 Cho $f$ là một hàm liên tục trên $[a, b]$ hoặc trên đường tròn. **Môđun liên tục bậc hai** của $f$ là
 $$ \omega_2(f, \delta) = \sup_{0 < h \le \delta} \ \sup_x \ | f(x + h) - 2 f(x) + f(x - h) | \qquad (\delta > 0) , $$
 trong đó $x$ được lấy sao cho $x - h$ và $x + h$ thuộc miền xác định.
 :::
 
+::: lean def:jkbn-second-modulus
+:::
+
 Trên $[a, b]$ chỉ có thể lấy $h \le \frac{b - a}{2}$. N3 chỉ ra rằng $\omega(f, \delta) \to 0$ khi $\delta \to 0$ nếu $f$ liên tục (@prop:mcont-modulus). N3 cũng chỉ ra rằng $f$ [[holder-continuous|liên tục Hölder]] với số mũ $\alpha$ khi và chỉ khi $\omega(f, \delta) \le C \delta^\alpha$. Với $\alpha = 1$, một hàm như vậy là một hàm Lipschitz.
 
-::: proposition prop:jkbn-moduli-rules (Các quy tắc cho các môđun) {lean="none: Mathlib không có môđun liên tục dưới dạng một hàm; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: proposition prop:jkbn-moduli-rules (Các quy tắc cho các môđun)
 Cho $f$ là một hàm liên tục trên $[a, b]$ hoặc trên đường tròn, và cho $\delta, \delta', \lambda > 0$.
 
 1. Các hàm $\omega(f, \cdot)$ và $\omega_2(f, \cdot)$ không giảm, và $\omega(f, \delta + \delta') \le \omega(f, \delta) + \omega(f, \delta')$.
@@ -34,6 +37,9 @@ Cho $f$ là một hàm liên tục trên $[a, b]$ hoặc trên đường tròn, 
 4. Cho $x, y$ là hai điểm có khoảng cách $\lambda \delta_j$. Theo phần 2, $|f(x) - f(y)| \le (1 + \lambda) \, \omega(f, \delta_j) = (\delta_j + |x - y|) \, \omega(f, \delta_j) / \delta_j \to 0$.
 :::
 
+::: lean prop:jkbn-moduli-rules
+:::
+
 Phần 4 nói rằng không hàm nào khác hằng số có môđun nhỏ hơn cỡ của $\delta$. Môđun bậc hai đi xa hơn, xuống đến $\delta^2$ đối với các hàm trơn. Môđun này bằng 0 đối với các hàm bậc nhất. Trong @fig:jkbn-moduli, hai môđun có cỡ khác nhau đối với một trong ba hàm.
 
 ::: figure fig:jkbn-moduli {fig=n23-jkbn-moduli width=1}
@@ -44,7 +50,7 @@ Các môđun $\omega$ (nét liền) và $\omega_2$ (nét đứt) ở gần 0 tr�
 
 Để xấp xỉ một hàm không trơn, trước hết ta làm cho hàm đó trơn. Trung bình trên một đoạn ngắn làm được việc này, và các môđun đo cái giá phải trả.
 
-::: lemma lem:jkbn-steklov (Các trung bình Steklov) {lean="none: Mathlib không có các trung bình như vậy; bổ đề này sẽ có cùng với tệp Lean của tập này"}
+::: lemma lem:jkbn-steklov (Các trung bình Steklov)
 Cho $f$ là một hàm liên tục có chu kỳ $2\pi$, cho $h > 0$, và đặt
 $$ f_h(x) = \frac1h \int_{-h/2}^{h/2} f(x + t) \, dt , \qquad f_{hh} = (f_h)_h . $$
 
@@ -65,10 +71,16 @@ $$ f_{hh}(x) - f(x) = \frac{1}{h^2} \int_0^h (h - t) \, \big( f(x + t) - 2 f(x) 
 Vậy $|f_{hh}(x) - f(x)| \le \frac12 \, \omega_2(f, h)$.
 :::
 
+::: lean lem:jkbn-steklov
+:::
+
 ## Lớp Zygmund
 
-::: definition def:jkbn-zygmund (Lớp Zygmund) {lean="none: Mathlib không có lớp Zygmund; định nghĩa này sẽ có cùng với tệp Lean của tập này"}
+::: definition def:jkbn-zygmund (Lớp Zygmund)
 Một hàm liên tục $f$ có chu kỳ $2\pi$ thuộc **lớp Zygmund** nếu có một $C$ sao cho $\omega_2(f, h) \le C h$ với mọi $h > 0$.
+:::
+
+::: lean def:jkbn-zygmund
 :::
 
 Mỗi hàm Lipschitz đều thuộc lớp này, theo phần 3 của @prop:jkbn-moduli-rules. Điều ngược lại không đúng. Hàm tiếp theo cho thấy lớp này rộng đến đâu. Đó là trường hợp $ab = 1$ của các tổng $\sum a^k \cos b^k t$, còn @thm:fwrk-nowhere cần $ab > 1$.

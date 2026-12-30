@@ -44,7 +44,7 @@ The proof uses no axiom.
 ::: proof
 Part 1. Let $(g, \eta, \varepsilon)$ and $(g', \eta', \varepsilon')$ be elements of $\mathrm{isIso}(f)$. First, the two inverses agree. The unit laws, associativity, $\varepsilon'$ and $\eta$ give paths
 $$ g = g \circ 1_b = g \circ (f \circ g') = (g \circ f) \circ g' = 1_a \circ g' = g'. $$
-Call the composite path $p : g = g'$. Second, the remaining parts agree. The type $(g' \circ f = 1_a) \times (f \circ g' = 1_b)$ is a product of path types in the sets $\mathrm{hom}(a, a)$ and $\mathrm{hom}(b, b)$. So it is a proposition, and the transport of $(\eta, \varepsilon)$ along $p$ is equal to $(\eta', \varepsilon')$. By @thm:pths-sigma-paths these two paths give a path $(g, \eta, \varepsilon) = (g', \eta', \varepsilon')$. This is the only step that uses that the morphisms form sets.
+Call the composite path $p : g = g'$. Second, the remaining parts agree. The type $(g' \circ f = 1_a) \times (f \circ g' = 1_b)$ is a product of path types in the sets $\mathrm{hom}(a, a)$ and $\mathrm{hom}(b, b)$. So it is a proposition, and the transport of $(\eta, \varepsilon)$ along $p$ is equal to $(\eta', \varepsilon')$. By @thm:pths-sigma-paths these two paths give a path $(g, \eta, \varepsilon) = (g', \eta', \varepsilon')$. This is the only step of part 1 that uses that the morphisms form sets.
 
 Part 2 follows from part 1 and @prop:ntyp-subtype-paths. For part 3, $a \cong b$ is a $\Sigma$-type over the set $\mathrm{hom}(a, b)$ with propositions as fibers, and part 3 of @thm:ntyp-closure makes it a set.
 :::

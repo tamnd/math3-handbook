@@ -1,7 +1,7 @@
 ---
 title: "Bài kiểm tra cột mốc"
 source: content/S15-polynomials-and-quadratic-equations/99-back/01-s15-milestone-check.md
-source_hash: "3fa890ff"
+source_hash: "fca4ec3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bài kiểm tra này là bài kiểm tra cuối cùng của cuốn sách. Bài c
 
 Nếu bạn làm đúng từ 13 câu trở lên, bạn đã đạt cột mốc của cuốn sách này. Bạn tính được với lũy thừa, căn thức và đa thức, phân tích được chúng thành nhân tử, và giải được mọi phương trình bậc hai bằng nhiều hơn một cách. Bạn vẽ được mỗi parabol từ phương trình của nó, và dùng parabol cho các bài toán giá trị lớn nhất và giá trị nhỏ nhất. Hãy học tiếp cuốn sách sau.
 
-Nếu bạn làm đúng ít hơn 13 câu, hãy đọc các mục mà đáp án nêu tên, làm các câu “Tự kiểm tra” của các mục đó, rồi làm lại các câu hỏi. Hầu hết các lỗi trong bài kiểm tra này đến từ ba chỗ. Chỗ thứ nhất là mất một dấu hoặc mất hạng tử ở giữa của một bình phương, ví dụ $(3x - 2)^2 \ne 9x^2 + 4$ (câu 4 và 7). Chỗ thứ hai là mất một nghiệm: căn bậc hai có hai dấu, và $x^2 = 4$ có hai nghiệm (câu 7, 9 và 13). Chỗ thứ ba là dùng tính chất tích bằng không với một số khác 0 (câu 6). Thử lại mỗi đáp số vào phương trình ban đầu sẽ tìm ra hầu hết các lỗi này.
+Nếu bạn làm đúng ít hơn 13 câu, hãy đọc các mục mà đáp án nêu tên, làm các câu “Tự kiểm tra” của các mục đó, rồi làm lại các câu hỏi. Hầu hết các lỗi trong bài kiểm tra này đến từ ba chỗ. Chỗ thứ nhất là mất một dấu hoặc mất hạng tử ở giữa của một bình phương, ví dụ $(3x - 2)^2 \ne 9x^2 + 4$ (câu 4 và 7). Chỗ thứ hai là mất một nghiệm: phương trình $x^2 = 4$ có hai nghiệm, $2$ và $-2$ (câu 7, 8 và 9). Chỗ thứ ba là dùng tính chất tích bằng không với một số khác 0 (câu 6). Thử lại mỗi đáp số vào phương trình ban đầu sẽ tìm ra hầu hết các lỗi này.
 
 ## Học gì tiếp theo
 

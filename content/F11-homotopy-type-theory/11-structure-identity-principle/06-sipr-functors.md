@@ -12,7 +12,7 @@ A natural transformation is a family of morphisms in $\prod_{a} \mathrm{hom}(F(a
 
 The *opposite* precategory $\mathcal{A}^{\mathrm{op}}$ has the same objects, $\mathrm{hom}_{\mathcal{A}^{\mathrm{op}}}(a, b) := \mathrm{hom}_{\mathcal{A}}(b, a)$, and the composites of $\mathcal{A}$ in the other order. A functor $\mathcal{A}^{\mathrm{op}} \to \mathcal{B}$ reverses the direction of morphisms of $\mathcal{A}$.
 
-::: lemma lem:sipr-natural-iso (Natural isomorphisms) {lean="none: Mathlib has it as CategoryTheory.NatIso.isIso_of_isIso_app; no tie in math3-lean yet"}
+::: lemma lem:sipr-natural-iso (Natural isomorphisms) {lean="none: Mathlib has one direction as CategoryTheory.NatIso.isIso_of_isIso_app and the other as an instance; no tie in math3-lean yet"}
 A natural transformation $\gamma : F \Rightarrow G$ is an isomorphism in $\mathrm{Fun}(\mathcal{A}, \mathcal{B})$ if and only if each component $\gamma_a$ is an isomorphism in $\mathcal{B}$.
 :::
 

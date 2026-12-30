@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp đến đâu
 source: content/S24-precalculus/99-back/03-s24-after.md
-source_hash: "8748b301"
+source_hash: "425608db"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Giờ đây bạn có thể lấy một hàm số được dựng từ mười h
 
 ## N1 Giải tích
 
-N1 làm cho các chương 8 đến 10 trở nên chính xác. Sách định nghĩa giới hạn của một dãy số bằng một sai số cho phép và một chỉ số mà từ đó mọi số hạng đều nằm trong sai số đó, và chứng minh các quy tắc mà Chương 8 đã dùng. Sau đó hệ số góc của một đường cong trở thành đạo hàm, và diện tích dưới nó trở thành tích phân. Định lý cơ bản của giải tích giải thích điều mà Chương 10 đã thấy trong các bảng số của nó: hệ số góc của hàm diện tích là chiều cao của đường cong. Mười hai hàm số của Chương 1 trở lại cùng với đạo hàm của chúng, và hệ số góc của $2^x$ tại 0 hóa ra đúng bằng $\ln 2$.
+N1 đi tiếp từ các chương 8 đến 10. Chương 8 đã định nghĩa giới hạn của một dãy số bằng một dung sai và một chỉ số mà từ đó mọi số hạng đều nằm trong dung sai đó, và đã chứng minh các quy tắc. N1 định nghĩa giới hạn của một hàm số trên nền ấy. Sau đó hệ số góc của một đường cong trở thành đạo hàm, và diện tích dưới nó trở thành tích phân. Định lý cơ bản của giải tích giải thích điều mà Chương 10 đã thấy trong các bảng số của nó: hệ số góc của hàm diện tích là chiều cao của đường cong. Mười hai hàm số của Chương 1 trở lại cùng với đạo hàm của chúng. Hệ số góc của $2^x$ tại 0, mà Chương 9 đã tìm ra đúng bằng $\ln 2$, cũng trở lại như một đạo hàm.
 
 ## A1 Đại số tuyến tính
 
@@ -18,7 +18,7 @@ Vectơ của S23 và hệ phương trình của S14 phát triển thành đại 
 
 ## F1 Chứng minh
 
-Cuốn sách này đã chứng minh các phát biểu của nó bằng ngôn ngữ thông thường của nhà trường. F1 làm cho ngôn ngữ của chứng minh trở nên chính xác: mệnh đề, lượng từ, tập hợp và hàm số, phép quy nạp và các cách chứng minh rằng một thứ gì đó không tồn tại. Định nghĩa giới hạn trong N1 là một mệnh đề có hai lượng từ, và F1 là nơi để học cách đọc những mệnh đề như vậy.
+Cuốn sách này đã chứng minh các phát biểu của nó bằng ngôn ngữ thông thường của nhà trường. F1 làm cho ngôn ngữ của chứng minh trở nên chính xác: mệnh đề, lượng từ, tập hợp và hàm số, phép quy nạp và các cách chứng minh rằng một thứ gì đó không tồn tại. Định nghĩa giới hạn trong Chương 8 mở đầu bằng hai lượng từ, “với mọi dung sai có một chỉ số”, và F1 là nơi để học cách đọc những mệnh đề như vậy.
 
 ## D1 Toán rời rạc và P1 Xác suất
 

@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S5-fractions/04-comparing/notes.md
-source_hash: "39d060f1"
+source_hash: "79f9e199"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Các nhà nghiên cứu đã đề nghị nhiều trẻ em và người lớn so
 
 ## Kiến thức này dẫn tới đâu
 
-Trong Chương 3 bạn học thêm về các phân số chỉ cùng một lượng, ví dụ $\frac{2}{3}$ và $\frac{4}{6}$. Trong Chương 5 bạn cộng và trừ các phân số cùng mẫu số. Trong Chương 6 bạn lại dùng mẫu số chung, để cộng và trừ các phân số khác mẫu số. Cùng một ý tưởng, cắt lại các phần cho đến khi chúng cùng cỡ, cũng làm được việc ở đó.
+Trong Chương 3 bạn đã học thêm về các phân số chỉ cùng một lượng, ví dụ $\frac{2}{3}$ và $\frac{4}{6}$. Trong Chương 5 bạn cộng và trừ các phân số cùng mẫu số. Trong Chương 6 bạn lại dùng mẫu số chung, để cộng và trừ các phân số khác mẫu số. Cùng một ý tưởng, cắt lại các phần cho đến khi chúng cùng cỡ, cũng làm được việc ở đó.
 
 ## Dành cho người lớn đọc sách cùng trẻ
 

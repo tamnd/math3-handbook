@@ -1,7 +1,7 @@
 ---
 title: "Các đầu mút, và các hàm chỉnh hình"
 source: content/N23-special-functions-asymptotics-approximation/13-jackson-and-bernstein/07-jkbn-analytic.md
-source_hash: "3805128b"
+source_hash: "d830deeb"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Với $\rho > 1$, gọi $D_\rho$ là tập mở ở bên trong elip có các ti�
 $$ z = \tfrac12 \Big( w + \frac1w \Big) $$ {#eq:jkbn-joukowski}
 đưa mỗi đường tròn $|w| = R$ với $R > 1$ thành elip ứng với $R$, và đưa đường tròn $|w| = 1$ thành $[-1, 1]$. Vậy hình vành khăn $\frac1\rho < |w| < \rho$ được đưa thành $D_\rho$, trong đó $w$ và $\frac1w$ cho cùng một điểm.
 
-::: theorem thm:jkbn-analytic (Cận của Bernstein cho các hàm chỉnh hình) {lean="none: Mathlib không có tốc độ nào của xấp xỉ bằng đa thức; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:jkbn-analytic (Cận của Bernstein cho các hàm chỉnh hình)
 Cho $\rho > 1$, và cho $f$ chỉnh hình trong $D_\rho$ với $|f| \le M$ ở đó. Khi đó với mọi $n \ge 0$
 $$ E_n(f) \le \frac{2M}{\rho - 1} \, \rho^{-n} . $$
 :::
@@ -41,9 +41,12 @@ $$ f(x) = c_0 + 2 \sum_{k=1}^\infty c_k \cos k\theta = c_0 + 2 \sum_{k=1}^\infty
 Tổng đến $k = n$ là một đa thức bậc nhiều nhất là $n$. Sai số không vượt quá $2 \sum_{k > n} M \rho^{-k} = \frac{2M}{\rho - 1} \rho^{-n}$.
 :::
 
+::: lean thm:jkbn-analytic
+:::
+
 Chuỗi trong chứng minh là chuỗi Chebyshev của $f$. Đối với chiều ngược lại, ta cần biết một đa thức tăng nhanh đến đâu trong mặt phẳng. @thm:chba-growth có câu trả lời chính xác cho $x$ thực. Đối với các điểm phức, điều sau đây là đủ.
 
-::: lemma lem:jkbn-walsh (Độ tăng trên một elip) {lean="none: Mathlib không có bổ đề như vậy; bổ đề này sẽ có cùng với tệp Lean của tập này"}
+::: lemma lem:jkbn-walsh (Độ tăng trên một elip)
 Cho $p$ là một đa thức phức bậc nhiều nhất là $n$ với $|p| \le 1$ trên $[-1, 1]$. Nếu $z = \frac12 (w + \frac1w)$ với $|w| \ge 1$, thì $|p(z)| \le |w|^n$.
 :::
 
@@ -51,12 +54,18 @@ Cho $p$ là một đa thức phức bậc nhiều nhất là $n$ với $|p| \le 
 Hàm $G(u) = u^n \, p \big( \frac12 (u + \frac1u) \big)$ là một đa thức theo $u$. Với $|u| = 1$, điểm $\frac12 (u + \frac1u)$ thuộc $[-1, 1]$, nên $|G(u)| \le 1$. Theo nguyên lý cực đại (@cor:cif-maximum-boundary), $|G(u)| \le 1$ với $|u| \le 1$. Ta đặt $u = \frac1w$ và được $|w|^{-n} |p(z)| \le 1$.
 :::
 
-::: theorem thm:jkbn-analytic-converse (Định lý đảo của Bernstein) {lean="none: Mathlib không có định lý ngược nào của lý thuyết xấp xỉ; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: lean lem:jkbn-walsh
+:::
+
+::: theorem thm:jkbn-analytic-converse (Định lý đảo của Bernstein)
 Cho $f$ liên tục trên $[-1, 1]$ và $\rho > 1$ với $\limsup_{n \to \infty} E_n(f)^{1/n} \le \frac1\rho$. Khi đó $f$ là hạn chế của một hàm chỉnh hình trên $D_\rho$.
 :::
 
 ::: proof
 Cho $1 < R < R' < \rho$. Có một $C$ sao cho $E_n(f) \le C R'^{-n}$ với mọi $n \ge 0$. Gọi $p_n$ là một xấp xỉ tốt nhất bậc nhiều nhất là $n$. Trên $[-1, 1]$ ta có $|p_{n+1} - p_n| \le 2 C R'^{-n}$. Vậy $|p_{n+1} - p_n| \le 2 C R'^{-n} R^{n+1}$ trên $D_R$ theo @lem:jkbn-walsh. Vì $R < R'$, chuỗi $p_0 + \sum_{n \ge 0} (p_{n+1} - p_n)$ hội tụ đều trên $D_R$. Tổng của chuỗi chỉnh hình ở đó (@thm:cif-weierstrass), và bằng $f$ trên $[-1, 1]$. Các hàm ứng với hai $R$ khác nhau trùng nhau trên $[-1, 1]$, nên chúng trùng nhau trên tập nhỏ hơn theo định lý đồng nhất (@thm:cif-identity). Cùng nhau, chúng xác định một hàm chỉnh hình trên $D_\rho$.
+:::
+
+::: lean thm:jkbn-analytic-converse
 :::
 
 Hai định lý khớp với nhau. Nếu $\rho > 1$ là số lớn nhất sao cho $f$ chỉnh hình trong $D_\rho$, thì $\limsup E_n(f)^{1/n} = \frac1\rho$. Đối với cận trên, ta dùng @thm:jkbn-analytic với mỗi $R < \rho$. Để tìm tốc độ, ta tìm điểm kỳ dị nằm trên elip nhỏ nhất.

@@ -12,6 +12,9 @@ Let $\mathcal{L} \subseteq \mathcal{L}'$ be languages. Let $\mathfrak{M}$ be an 
 Let $A \subseteq M$. The language $\mathcal{L}(A)$ is $\mathcal{L}$ with a new constant symbol $c_a$ for each $a \in A$, and different elements have different symbols. The structure $\mathfrak{M}_A$ is the expansion of $\mathfrak{M}$ to $\mathcal{L}(A)$ in which $c_a$ has the value $a$.
 :::
 
+::: lean def:mstr-expansion
+:::
+
 An *extension* has more elements, and an *expansion* has more symbols on the same elements. The ordered field $(\mathbb{R}, +, \cdot, <)$ is an expansion of $(\mathbb{R}, <)$, and it is an extension of $(\mathbb{Q}, +, \cdot, <)$. The definition of truth (@def:fol-satisfaction) uses only the universe and the symbols that occur in the formula. So an $\mathcal{L}$-formula says the same in $\mathfrak{M}'$ as in $\mathfrak{M}$.
 
 More symbols can give more definable sets, and they leave fewer automorphisms, or the same ones. @fig:mstr-names shows this for two names.
@@ -47,6 +50,9 @@ On the left sides the language is $\mathcal{L}$ with the constants $c_1, \dots, 
 1. Suppose $T \models \varphi(c)$. Let $\mathfrak{M}$ be an $\mathcal{L}$-structure that is a model of $T$, and let $a = (a_1, \dots, a_n)$ be a tuple in $M$. Expand $\mathfrak{M}$ to $\mathfrak{M}'$ by giving $c_i$ the value $a_i$. The constants do not occur in $T$, so $\mathfrak{M}'$ is a model of $T$. Hence $\mathfrak{M}' \models \varphi(c)$, and this says $\mathfrak{M} \models \varphi(a)$. The tuple $a$ was arbitrary, so $\mathfrak{M} \models \forall x \, \varphi(x)$. Conversely, a structure in which $\forall x \, \varphi(x)$ is true satisfies $\varphi(c)$ for each value of $c$.
 
 2. The set $T \cup \{\varphi(c)\}$ has no model if and only if $T \models \neg \varphi(c)$. By part 1 this holds if and only if $T \models \forall x \, \neg \varphi(x)$, which means that $T \cup \{\exists x \, \varphi(x)\}$ has no model.
+:::
+
+::: lean lem:mstr-new-constants
 :::
 
 Part 1 says for models what @lem:henk-new-constant says for derivations: a constant that is not in the axioms can be replaced by a variable. The completeness theorem translates one statement into the other. The words "not in $\mathcal{L}$" are necessary. For $T = \{\varphi(c)\}$ with $c$ in $\mathcal{L}$ we have $T \models \varphi(c)$, but $T \models \forall x \, \varphi(x)$ is false in general.

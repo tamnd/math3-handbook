@@ -102,7 +102,7 @@ With $H_{ab}(f) := (f(a) = b)$ the condition holds: $H_{ab}(\mathrm{id})$ is $a 
 
 ::: check chk:sipr-principle
 
-1. For the notion of pointed sets with pointed maps, write out the three parts of the condition of @def:sipr-notion-of-structure.
+1. For the notion of pointed sets with pointed maps, write out parts 2 to 4 of @def:sipr-notion-of-structure.
 2. In Step 2 of the proof of @thm:sipr-principle, where is it used that $P(y)$ is a set?
 3. Let $\mathcal{A}$ be univalent, $P(x) := \mathbf{1}$ and $H_{\star\star}(f) := \mathbf{1}$. What is $\mathsf{Str}_{(P, H)}(\mathcal{A})$?
 :::

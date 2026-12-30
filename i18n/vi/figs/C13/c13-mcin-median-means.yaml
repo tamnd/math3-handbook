@@ -1,0 +1,7 @@
+# The labels of figs/C13/c13-mcin-median-means.py in Vietnamese.
+'$\text{group mean}$': '$\text{trung bình nhóm}$'
+'$\text{group}$': '$\text{nhóm}$'
+'$\text{median}$': '$\text{trung vị}$'
+'$\text{true mean}$': '$\text{kỳ vọng đúng}$'
+alt:
+  c13-mcin-median-means: "Bốn mươi chấm, mỗi hàng một chấm, từ hàng 1 đến hàng 40, đặt tại các trung bình nhóm của một mẫu Student t. Một dải tô màu từ âm 0.69 đến 0.69 chứa 38 chấm. Một đường thẳng đứng liền đánh dấu trung vị tại 0.01, gần một đường nét đứt màu xám, vẽ đè lên trên, tại kỳ vọng đúng 0."

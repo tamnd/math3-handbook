@@ -13,6 +13,9 @@ Let $\mathfrak{M}$ be an $\mathcal{L}$-structure and $A \subseteq M$.
 2. An element $b \in M$ is *algebraic over* $A$ if it lies in a finite set that is definable over $A$. The set $\operatorname{acl}(A)$ of these elements is the algebraic closure of $A$ in $\mathfrak{M}$. The full name of this notion is **algebraic closure in a structure**, since fields have another algebraic closure.
 :::
 
+::: lean def:mstr-closure
+:::
+
 So $b \in \operatorname{acl}(A)$ if and only if there are a formula $\varphi(x, a)$ over $A$ and a number $k$ such that $\varphi(x, a)$ has exactly $k$ solutions in $\mathfrak{M}$ and $b$ is one of them. For $k = 1$ we get $\operatorname{dcl}(A)$. To name the structure, we write $\operatorname{dcl}^{\mathfrak{M}}$ and $\operatorname{acl}^{\mathfrak{M}}$.
 
 ::: example ex:mstr-closure-z (The successor function on the integers)
@@ -50,7 +53,10 @@ Let $A, B \subseteq M$, and let $\operatorname{cl}$ be one of $\operatorname{dcl
    $$ \exists y_1 \cdots \exists y_m \, \bigl( \psi_1(y_1) \wedge \dots \wedge \psi_m(y_m) \wedge \delta(y) \wedge \varphi(x, y) \bigr) . $$
    It is a formula over $A$, and $b$ is a solution, with $y = c$. Only finitely many tuples $y$ satisfy all $\psi_i$, and each of them gives at most $k$ solutions $x$. So $\chi$ has finitely many solutions, and $b \in \operatorname{acl}(A)$. In the case of $\operatorname{dcl}$ the only possible $y$ is $c$, and $b$ is the only solution. The other inclusion is rule 1.
 
-5. There are at most $\lvert A \rvert + \lvert \mathcal{L} \rvert$ formulas over $A$. Each gives a finite set. The union of all finite sets among them has at most $(\lvert A \rvert + \lvert \mathcal{L} \rvert) \cdot \aleph_0 = \lvert A \rvert + \lvert \mathcal{L} \rvert$ elements.
+5. There are at most $\lvert A \rvert + \lvert \mathcal{L} \rvert$ formulas over $A$. Of the sets that they define, take the finite ones. The union of all these finite sets has at most $(\lvert A \rvert + \lvert \mathcal{L} \rvert) \cdot \aleph_0 = \lvert A \rvert + \lvert \mathcal{L} \rvert$ elements.
+:::
+
+::: lean prop:mstr-closure-rules
 :::
 
 In the proof of rule 4 the part $\delta(y)$ is necessary. For another tuple $y$ in place of $c$, the formula $\varphi(x, y)$ could have infinitely many solutions.
@@ -81,6 +87,9 @@ In particular each elementary substructure of $\mathfrak{N}$ that contains $A$ c
 
 ::: proof
 Let $\varphi(x, a)$ be a formula over $A$, and let $k \in \mathbb{N}$. "The formula $\varphi(x, a)$ has exactly $k$ solutions" is a sentence with parameters in $M$, so it is true in $\mathfrak{M}$ if and only if it is true in $\mathfrak{N}$. Suppose that it is true. Each solution in $\mathfrak{M}$ is a solution in $\mathfrak{N}$, because $\mathfrak{M} \preccurlyeq \mathfrak{N}$. Both sets of solutions have $k$ elements, so they are equal. Hence the finite sets that are definable over $A$ are the same in $\mathfrak{M}$ and in $\mathfrak{N}$. The union of all of them is the algebraic closure, and the union of those with one element is the definable closure.
+:::
+
+::: lean prop:mstr-closure-extension
 :::
 
 So the real algebraic numbers are in each elementary substructure of the real field, which was @ex:mstr-countable-reals: they lie in $\operatorname{dcl}(\emptyset)$.

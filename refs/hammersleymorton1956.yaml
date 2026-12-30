@@ -1,0 +1,12 @@
+key: hammersleymorton1956
+type: article
+authors: [J. M. Hammersley, K. W. Morton]
+title: "A new Monte Carlo technique: antithetic variates"
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 52
+number: 3
+pages: 449-475
+year: 1956
+doi: 10.1017/S0305004100031455
+open: false
+note: Introduces antithetic variates, estimators built from negatively correlated values of the integrand, and studies their variance.

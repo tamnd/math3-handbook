@@ -96,7 +96,7 @@ The types $x = y$ are sets, since $X$ is a 1-type. The laws are $\mathrm{refl} \
 ::: solution exr:sipr-given-equivalence
 Write a group as $((X, u), \alpha)$ with $\alpha : \mathrm{Grp}(X)$, and put $T(X) := \mathrm{isSet}(X) \times \mathrm{Grp}(X)$. Reordering the components and the univalence axiom for $\mathcal{U}_0$, with part 1 of @thm:eqvt-total, give
 $$ W \simeq \sum_{X : \mathcal{U}_0} (X \simeq \mathrm{Fin}(4)) \times T(X) \simeq \sum_{X : \mathcal{U}_0} (X = \mathrm{Fin}(4)) \times T(X). $$
-The last type is the fiber over $\mathrm{Fin}(4)$ of the first projection $\sum_X T(X) \to \mathcal{U}_0$, after reordering. By @prop:eqvt-fibre-projection it is equivalent to $T(\mathrm{Fin}(4))$. This is equivalent to $\mathrm{Grp}(\mathrm{Fin}(4))$, since $\mathrm{isSet}(\mathrm{Fin}(4))$ is a proposition with an element. The count 16 is @exr:sipr-sixteen. The proof uses the univalence axiom for $\mathcal{U}_0$.
+The last type is the fiber over $\mathrm{Fin}(4)$ of the first projection $\sum_X T(X) \to \mathcal{U}_0$, after reordering. By @prop:eqvt-fibre-projection it is equivalent to $T(\mathrm{Fin}(4))$. This is equivalent to $\mathrm{Grp}(\mathrm{Fin}(4))$, since $\mathrm{isSet}(\mathrm{Fin}(4))$ is a proposition with an element. The unit and the inverses are determined by the product, by Step 2 of the proof of @cor:sipr-groups. So the elements correspond to the group tables, and @exr:sipr-sixteen counts 16. The proof uses the univalence axiom for $\mathcal{U}_0$.
 :::
 
 ::: solution exr:sipr-two-element
@@ -104,7 +104,7 @@ The family $X \mapsto \| X \simeq \mathbf{2} \|$ consists of propositions. So $\
 :::
 
 ::: solution exr:sipr-injections
-Let $\mathrm{inj}(f) := \prod_{x, x'} (f x = f x') \to (x = x')$, a proposition by part 4 of @thm:ntyp-closure. So $\mathrm{hom}(X, Y) := \sum_f \mathrm{inj}(f)$ is a set, and the laws hold by @prop:ntyp-subtype-paths. If $f$ has the inverse $g$ in $\mathsf{Set}_i$, then $g$ is injective: $g y = g y'$ gives $y = f(g y) = f(g y') = y'$. So $(f, s) \mapsto f$ gives an equivalence $\Psi$ from the isomorphisms of $\mathsf{Inj}_i$ to those of $\mathsf{Set}_i$. By path induction, $\Psi \circ \mathrm{idtoiso}_{\mathsf{Inj}} \sim \mathrm{idtoiso}_{\mathsf{Set}}$. @thm:sipr-sets-univalent, @lem:eqvt-homotopic-equivalence and part 2 of @prop:eqvt-two-of-three finish. The proof uses the axiom for $\mathcal{U}_i$.
+Let $\mathrm{inj}(f) := \prod_{x, x'} (f x = f x') \to (x = x')$, a proposition by part 4 of @thm:ntyp-closure. So $\mathrm{hom}(X, Y) := \sum_f \mathrm{inj}(f)$ is a set, and the laws hold by @prop:ntyp-subtype-paths. If $f$ has the inverse $g$ in $\mathsf{Set}_i$, then $g$ is injective: $g y = g y'$ gives $y = f(g y) = f(g y') = y'$. In the same way $f$ is injective. So $(f, s) \mapsto f$ gives an equivalence $\Psi$ from the isomorphisms of $\mathsf{Inj}_i$ to those of $\mathsf{Set}_i$. By path induction, $\Psi \circ \mathrm{idtoiso}_{\mathsf{Inj}} \sim \mathrm{idtoiso}_{\mathsf{Set}}$. @thm:sipr-sets-univalent, @lem:eqvt-homotopic-equivalence and part 2 of @prop:eqvt-two-of-three finish. The proof uses the axiom for $\mathcal{U}_i$.
 :::
 
 ::: solution exr:sipr-pointed
@@ -138,7 +138,7 @@ A group table on $\mathrm{Fin}(4)$ is cyclic or Klein, by the proof of part 1 of
 ::: solution exr:sipr-groups-direct
 For $G = ((X, u), \alpha)$ and $G' = ((Y, v), \beta)$ we give the chain
 $$ (G = G') \simeq \sum_{p} \bigl(\mathrm{transport}(p, \alpha) = \beta\bigr) \simeq \sum_{p} H_{\alpha\beta}(\mathrm{idtoiso}(p)) \simeq \sum_{f : X \cong Y} H_{\alpha\beta}(f), $$
-where $p$ runs over $(X, u) = (Y, v)$. The first step is @thm:pths-sigma-paths. For the second, by based path induction take $p \equiv \mathrm{refl}$. Then the two sides are $\alpha = \beta$ and $H_{\alpha\beta}(\mathrm{id})$. Maps both ways come from Step 2 of the proof of @cor:sipr-groups and from $\mathrm{refl}$. Both sides are propositions, since $\mathrm{Grp}(X)$ is a set by @thm:ntyp-relation-set. The third step is @thm:sipr-sets-univalent with part 1 of @prop:eqvt-type-formers. By Step 3 of the proof of @cor:sipr-groups the last type is equivalent to the isomorphisms of the precategory of groups. The composite sends $\mathrm{refl}$ to the identity, and @lem:eqvt-homotopic-equivalence finishes as in Step 4 of @thm:sipr-sets-univalent.
+where $p$ runs over $(X, u) = (Y, v)$. The first step is @thm:pths-sigma-paths. For the second, by based path induction take $p \equiv \mathrm{refl}$. Then the two sides are $\alpha = \beta$ and $H_{\alpha\beta}(\mathrm{id})$. Maps both ways come from Step 2 of the proof of @cor:sipr-groups and from $\mathrm{refl}$. Both sides are propositions, since $\mathrm{Grp}(X)$ is a set by @thm:ntyp-relation-set. The third step is @thm:sipr-sets-univalent with part 1 of @prop:eqvt-type-formers. By Step 3 of the proof of @cor:sipr-groups and part 3 of @lem:sipr-structures-set, the last type is equivalent to the isomorphisms of the precategory of groups. The composite sends $\mathrm{refl}$ to the identity, and @lem:eqvt-homotopic-equivalence finishes as in Step 4 of @thm:sipr-sets-univalent.
 :::
 
 ::: solution exr:sipr-equivalence-path

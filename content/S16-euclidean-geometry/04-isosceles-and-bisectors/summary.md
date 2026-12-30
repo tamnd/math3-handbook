@@ -10,7 +10,7 @@ title: Summary
 6. RHS: two right triangles with equal hypotenuses and one pair of equal legs are congruent. SSA is not a test of congruence in general.
 7. A locus is the set of all points with a given property. To prove that a set is a locus, prove both directions.
 8. The perpendicular bisector of $AB$ is the locus of the points equally far from $A$ and $B$. Two such points fix it.
-9. A point on the bisector of an angle is equally far from its arms. Conversely, a point inside the angle that is equally far from the arms lies on the bisector, when the feet of the perpendiculars fall on the arms.
+9. A point on the bisector of an angle is equally far from its arms. Conversely, a point inside the angle that is equally far from the lines of the arms lies on the bisector. The proof is shortest when the feet of the perpendiculars fall on the arms.
 
 ## Theorems
 

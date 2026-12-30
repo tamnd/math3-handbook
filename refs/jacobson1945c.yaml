@@ -1,0 +1,12 @@
+key: jacobson1945c
+type: article
+authors: [Nathan Jacobson]
+title: Structure Theory for Algebraic Algebras of Bounded Degree
+journal: Annals of Mathematics
+volume: 46
+number: 4
+year: 1945
+pages: 695-707
+doi: 10.2307/1969205
+open: false
+note: Proves that a ring in which every element x satisfies x^n = x for some n > 1 that depends on x is commutative. The arXiv papers 2011.00357 and 2310.05301 cite this paper for that theorem.

@@ -2,7 +2,7 @@
 title: Order on the line
 ---
 
-On Tuesday morning the temperature was $-7$ °C, and on Sunday morning it was $-2$ °C. Which morning was colder? You know the answer from the thermometer: $-7$ °C is further below zero, so Tuesday was colder. Leo is not sure. He says: "7 is larger than 2, so $-7$ is larger than $-2$." Who is right, and what does "larger" mean for [[negative-number|negative numbers]]?
+On Sunday morning the temperature was $-2$ °C, and two days later, on Tuesday morning, it was $-7$ °C. Which morning was colder? You know the answer from the thermometer: $-7$ °C is further below zero, so Tuesday was colder. Leo is not sure. He says: "7 is larger than 2, so $-7$ is larger than $-2$." Who is right, and what does "larger" mean for [[negative-number|negative numbers]]?
 
 ## Left is less
 

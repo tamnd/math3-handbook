@@ -1,7 +1,7 @@
 ---
 title: "Khai triển Hankel"
 source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/04-bsfn-hankel.md
-source_hash: "6f0827cc"
+source_hash: "31f8cf9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,12 @@ Với $x$ lớn, đồ thị của $J_0$ trông giống một sóng có độ ca
 
 ## Hai nghiệm có dáng điệu như $e^{\pm iz}$
 
-::: definition def:bsfn-hankel-function (Hàm Hankel) {lean="none: Mathlib không có hàm Hankel"}
+::: definition def:bsfn-hankel-function (Hàm Hankel)
 Với $\nu \in \mathbb{C}$ và $z$ trong mặt phẳng có vết cắt, **hàm Hankel** loại một và hàm cùng tên loại hai là
 $$ H_\nu^{(1)}(z) = J_\nu(z) + i \, Y_\nu(z) , \qquad H_\nu^{(2)}(z) = J_\nu(z) - i \, Y_\nu(z) . $$ {#eq:bsfn-hankel-function}
+:::
+
+::: lean def:bsfn-hankel-function
 :::
 
 Các hàm này đối với $J_\nu$ và $Y_\nu$ cũng như $e^{\pm ix}$ đối với $\cos x$ và $\sin x$. Theo @thm:bsfn-second-solution, chúng là nghiệm của phương trình Bessel và là hàm nguyên theo $\nu$. Nếu $\nu$ không phải là số nguyên, ta đưa @eq:bsfn-second vào định nghĩa và được

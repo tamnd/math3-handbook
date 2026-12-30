@@ -1,7 +1,7 @@
 ---
 title: "Con số -1/12"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/09-smby-cutoff.md
-source_hash: "a5ae371a"
+source_hash: "c24df354"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Tổng riêng $\sum_{n \le N} n = \frac{N^2}{2} + \frac N2$ kết thúc đột n
 $$ \sum_{n=1}^{\infty} a_n \, \eta \Big( \frac nN \Big) $$ {#eq:smby-smooth-sum}
 là một **tổng với hàm cắt trơn** của chuỗi. Đây là trung bình của @sec:smby-kernel với $\varepsilon = \frac1N$. Đối với một chuỗi hội tụ, tổng này tiến tới tổng của chuỗi: ta áp dụng @thm:smby-cutoff-regular cho các hàm thực $\operatorname{Re} \eta$ và $\operatorname{Re} \eta + \operatorname{Im} \eta$. Cả hai có giá trị 1 tại 0, và có biến phân bị chặn, vì $\eta'$ bị chặn và $\eta$ có giá compact. Đối với một chuỗi phân kỳ, tổng này không nhất thiết có giới hạn, nhưng ta có thể hỏi nó tăng như thế nào.
 
-::: theorem thm:smby-smooth-cutoff (Tổng của mọi số n với hàm cắt trơn) {lean="none: Mathlib không có công thức Euler-Maclaurin với số hạng dư cấp m"}
+::: theorem thm:smby-smooth-cutoff (Tổng của mọi số n với hàm cắt trơn)
 Cho $\eta \colon [0, \infty) \to \mathbb{C}$ có giá compact, có bốn đạo hàm liên tục (một phía tại 0) và $\eta(0) = 1$. Khi đó
 $$ \sum_{n=1}^{\infty} n \, \eta \Big( \frac nN \Big) = N^2 \int_0^\infty x \, \eta(x) \, dx - \frac{1}{12} + O \Big( \frac{1}{N^2} \Big) , \qquad N \to \infty . $$ {#eq:smby-smooth-cutoff}
 Số $N$ không nhất thiết là số nguyên. Hằng số trong $O$ phụ thuộc vào $\eta$. Với sai số $\rho_N$ ta có
@@ -31,6 +31,9 @@ $$ T_1 = \frac{B_2}{2!} (0 - 1) = -\frac{1}{12} , \quad T_2 = \frac{B_4}{4!} \Bi
 Số hạng dư là $-\frac{1}{4!} \int_0^b \tilde B_4 f^{(4)} \, dx$. Theo @eq:eums-bernoulli-size, $|\tilde B_4| \le |B_4| = \frac{1}{30}$, nên số hạng dư có giá trị tuyệt đối không vượt quá
 $$ \frac{1}{720} \int_0^b |f^{(4)}(x)| \, dx = \frac{1}{720 \, N^2} \int_0^\infty |4 \eta'''(u) + u \, \eta^{(4)}(u)| \, du . $$
 Tích phân cuối cùng hữu hạn, vì $\eta$ có giá compact.
+:::
+
+::: lean thm:smby-smooth-cutoff
 :::
 
 Ba phần của @eq:smby-smooth-cutoff có những vai trò khác nhau. Phần đầu lớn, và thừa số $C_\eta = \int_0^\infty x \eta(x) \, dx$ của nó phụ thuộc vào hàm cắt. Phần cuối tiến tới 0. Hằng số $-\frac{1}{12}$ là như nhau với mọi $\eta$. Đó là $\zeta(-1)$ theo @prop:gz-zeta-bernoulli, và nó đến từ $B_2$. Tương tự, $\sum n^3 \eta(\frac nN)$ có hằng số $\zeta(-3) = \frac{1}{120}$, xem @exr:smby-zeta-3.
@@ -67,7 +70,7 @@ Liệu một phương pháp khéo léo hơn có thể gán cho chuỗi $1 + 2 + 
 
 Một phương pháp khả tổng $M$ là *tuyến tính* nếu các chuỗi mà nó lấy được tổng lập thành một không gian vectơ và tổng của nó là một hàm tuyến tính trên không gian này. Phương pháp là *ổn định* nếu, với mỗi chuỗi, $M$ gán cho $a_0 + a_1 + a_2 + \cdots$ tổng $s$ khi và chỉ khi nó gán cho $a_1 + a_2 + a_3 + \cdots$ tổng $s - a_0$. Theo định nghĩa, một phương pháp gán cho một chuỗi nhiều nhất một tổng.
 
-::: proposition prop:smby-no-sum (Không có tổng cho 1 + 2 + 3 + ...) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: proposition prop:smby-no-sum (Không có tổng cho 1 + 2 + 3 + ...)
 Cho $M$ là một phương pháp khả tổng tuyến tính và ổn định. Khi đó $M$ không gán tổng nào cho $1 + 1 + 1 + \cdots$ và không gán tổng nào cho $1 + 2 + 3 + \cdots$.
 :::
 
@@ -75,6 +78,9 @@ Cho $M$ là một phương pháp khả tổng tuyến tính và ổn định. Kh
 Giả sử $1 + 1 + 1 + \cdots$ có tổng $t$. Bỏ số hạng đầu tiên, ta vẫn được chính chuỗi đó, và theo tính ổn định, tổng của nó là $t - 1$. Vậy $t = t - 1$, và điều này sai.
 
 Giả sử $1 + 2 + 3 + \cdots$ có tổng $s$. Theo tính ổn định, $2 + 3 + 4 + \cdots$ có tổng $s - 1$. Hiệu của hai chuỗi này, lấy theo từng số hạng, là $1 + 1 + 1 + \cdots$, và theo tính tuyến tính, chuỗi hiệu có tổng $-1$. Nhưng ta đã thấy rằng chuỗi này không có tổng.
+:::
+
+::: lean prop:smby-no-sum
 :::
 
 Mệnh đề không cần giả thiết $M$ là chính quy. Mệnh đề áp dụng cho phương pháp Abel, các phương pháp Cesàro và Euler, và mọi phương pháp khác có hai tính chất này. Các phương pháp $(C, k)$ ổn định vì $A_{n+1}^k / A_n^k \to 1$. Vậy đẳng thức “$1 + 2 + 3 + \cdots = -\frac{1}{12}$” là sai đối với mọi khái niệm tổng như vậy. Điều đúng là hai phát biểu khác: $\zeta(-1) = -\frac{1}{12}$, trong đó $\zeta$ là một hàm chỉnh hình mà tại $s = -1$ không được cho bởi $\sum n^{-s}$, và @eq:smby-smooth-cutoff.

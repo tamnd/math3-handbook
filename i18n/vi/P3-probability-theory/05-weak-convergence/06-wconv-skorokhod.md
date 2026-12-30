@@ -1,7 +1,7 @@
 ---
 title: Biểu diễn Skorokhod
 source: content/P3-probability-theory/05-weak-convergence/06-wconv-skorokhod.md
-source_hash: "63cd4371"
+source_hash: "883dfb7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,10 +42,16 @@ Cận trên. Cho $u < v < 1$, và chọn một điểm liên tục $y$ của $F$
 Hàm $F^{-1}$ không giảm, nên nó có nhiều nhất đếm được điểm gián đoạn. Một tập đếm được có độ dài $0$, nên $X_n \to X$ hầu chắc chắn.
 :::
 
+::: lean prop:wconv-skorokhod-real
+:::
+
 Trên một không gian tổng quát không có hàm phân vị, nhưng kết quả vẫn đúng. Đây là **định lý biểu diễn Skorokhod**.
 
 ::: theorem thm:wconv-skorokhod (Định lý biểu diễn Skorokhod)
 Cho $S$ là một không gian Ba Lan, và cho $\mu_n \Rightarrow \mu$ là các phân phối trên $S$. Có một không gian xác suất và các phần tử ngẫu nhiên $X_n$ và $X$ của $S$ trên đó, sao cho $X_n$ có phân phối $\mu_n$, $X$ có phân phối $\mu$, và $X_n \to X$ hầu chắc chắn.
+:::
+
+::: lean thm:wconv-skorokhod
 :::
 
 Ở đây ta không chứng minh trường hợp tổng quát. Chứng minh chia $S$ thành các tập nhỏ là các tập liên tục của $\mu$, và dùng một biến đều để chọn các tập cho mọi $n$ cùng một lúc, như phép biến đổi phân vị làm trên đường thẳng. Billingsley trình bày chứng minh này trong Mục 6 của lần xuất bản thứ hai cuốn sách của ông [@billingsley1999]. Trên đường thẳng, @prop:wconv-skorokhod-real là tất cả những gì ta cần.
@@ -67,6 +73,9 @@ Cho $X_n \Rightarrow X$ là các biến ngẫu nhiên, có thể trên các khô
 
 ::: proof
 Lấy $Y_n \to Y$ hầu chắc chắn như trong @prop:wconv-skorokhod-real. Họ $(Y_n)$ khả tích đều, và hội tụ hầu chắc chắn kéo theo hội tụ theo xác suất. Theo định lý Vitali (@thm:pexp-vitali), $Y$ khả tích và $\mathbb{E}[Y_n] \to \mathbb{E}[Y]$. Kỳ vọng chỉ phụ thuộc vào phân phối, nên $\mathbb{E}[X_n] \to \mathbb{E}[X]$.
+:::
+
+::: lean prop:wconv-ui-means
 :::
 
 ::: example ex:wconv-mean-abs (Kỳ vọng của giá trị tuyệt đối của một số đếm chuẩn hóa)

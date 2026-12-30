@@ -1,0 +1,11 @@
+key: openai2026mahlersym
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The symmetric Mahler conjecture and its equality cases
+series: Preprint of September 22, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/tree/main/preprints/The-symmetric-Mahler-conjecture-and-its-equality-cases-September-22-2026
+open: true
+note: Claims that every origin-symmetric convex body in R^n has volume product at least 4^n/n!, with equality exactly for linear images of Hanner polytopes. Not refereed.

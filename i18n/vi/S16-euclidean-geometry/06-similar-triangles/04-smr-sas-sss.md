@@ -1,7 +1,7 @@
 ---
 title: "Các trường hợp c.g.c và c.c.c"
 source: content/S16-euclidean-geometry/06-similar-triangles/04-smr-sas-sss.md
-source_hash: "60e8cc7c"
+source_hash: "01cfdd5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Hai tam giác có các cạnh 4, 6, 8 và 6, 9, 12 có đồng dạng không? Kh
 :::
 
 ::: example ex:smr-sas-crossed
-Trong tam giác $ABC$, $AB = 12$ và $AC = 9$. Điểm $D$ nằm trên $AC$ với $AD = 3$, và $E$ nằm trên $AB$ với $AE = 4$. Hai tam giác $ADE$ và $ABC$ có chung góc tại $A$. Với sự tương ứng $D \to B$, $E \to C$, tỉ số của các cạnh kề góc $A$ là $AD / AB = 3/12$ và $AE / AC = 4/9$, hai tỉ số này khác nhau. Với sự tương ứng $D \to C$, $E \to B$, chúng là $AD / AC = 3/9 = 1/3$ và $AE / AB = 4/12 = 1/3$. Góc tại $A$ là góc chung, nên $\triangle ADE \sim \triangle ACB$ theo @thm:smr-sas, với tỉ số $\tfrac{1}{3}$. Do đó $DE = \tfrac{1}{3} BC$, dù $DE$ không song song với $BC$.
+Trong tam giác $ABC$, $AB = 12$ và $AC = 9$. Điểm $D$ nằm trên $AC$ với $AD = 4$, và $E$ nằm trên $AB$ với $AE = 3$. Hai tam giác $ADE$ và $ABC$ có chung góc tại $A$. Với sự tương ứng $D \to C$, $E \to B$, tỉ số của các cạnh kề góc $A$ là $AD / AC = 4/9$ và $AE / AB = 3/12$, hai tỉ số này khác nhau. Với sự tương ứng $D \to B$, $E \to C$, chúng là $AD / AB = 4/12 = 1/3$ và $AE / AC = 3/9 = 1/3$. Góc tại $A$ là góc chung, nên $\triangle ADE \sim \triangle ABC$ theo @thm:smr-sas, với tỉ số $\tfrac{1}{3}$. Do đó $DE = \tfrac{1}{3} BC$, dù $DE$ không song song với $BC$. Một đường thẳng song song với $BC$ sẽ cắt $AC$ và $AB$ theo cùng một tỉ số (@thm:smr-intercept), nhưng $4/9$ và $3/12$ khác nhau.
 :::
 
 ## Những dấu hiệu sai

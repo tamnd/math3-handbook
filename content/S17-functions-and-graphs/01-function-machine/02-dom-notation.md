@@ -95,7 +95,7 @@ For each positive integer $n$, let $d(n)$ be the number of the positive divisors
 :::
 
 ::: example ex:dom-fare
-A taxi charges 10 at the start and 2 for each kilometre or part of a kilometre. A ride of 3 km costs $10 + 2 \cdot 3 = 16$. A ride of 3.2 km counts as 4 started kilometres and costs 18. The fare is a function of the distance. Its rule is a sentence with the word "started". Chapter 4 writes such rules with the floor function.
+A taxi charges 10 at the start and 2 for each kilometre or part of a kilometre. A ride of 3 km costs $10 + 2 \cdot 3 = 16$. A ride of 3.2 km counts as 4 started kilometres and costs 18. The fare is a function of the distance. Its rule is a sentence with the word "started". Chapter 4 writes such rules with the ceiling function.
 :::
 
 ::: check chk:dom-notation
