@@ -8718,3 +8718,111 @@
     vi: [các luồng khác không khắp nơi]
   home: D13/11-tutte-polynomial/07-ttp-flows
   prerequisites: [multigraph, graph-orientation, abelian-group]
+- id: hyperplane-arrangement
+  term:
+    en: hyperplane arrangement
+    vi: sắp xếp siêu phẳng
+  forms:
+    en: [hyperplane arrangements]
+    vi: [các sắp xếp siêu phẳng]
+  home: D13/12-hyperplane-arrangements/02-har-arrangements
+  prerequisites: [affine-subspace, hyperplane]
+- id: central-arrangement
+  term:
+    en: central arrangement
+    vi: sắp xếp tâm
+  forms:
+    en: [central arrangements]
+    vi: [các sắp xếp tâm]
+  home: D13/12-hyperplane-arrangements/02-har-arrangements
+  prerequisites: [hyperplane-arrangement]
+- id: essential-arrangement
+  term:
+    en: essential arrangement
+    vi: sắp xếp cốt yếu
+  forms:
+    en: [essential arrangements]
+    vi: [các sắp xếp cốt yếu]
+  home: D13/12-hyperplane-arrangements/02-har-arrangements
+  prerequisites: [hyperplane-arrangement]
+- id: arrangement-in-general-position
+  term:
+    en: arrangement in general position
+    vi: sắp xếp ở vị trí tổng quát
+  forms:
+    en: [arrangements in general position]
+    vi: [các sắp xếp ở vị trí tổng quát]
+  home: D13/12-hyperplane-arrangements/02-har-arrangements
+  prerequisites: [hyperplane-arrangement]
+- id: intersection-poset
+  term:
+    en: intersection poset
+    vi: tập sắp thứ tự các giao
+  forms:
+    en: [intersection posets]
+    vi: [các tập sắp thứ tự các giao]
+  home: D13/12-hyperplane-arrangements/03-har-intersections
+  prerequisites: [hyperplane-arrangement, geometric-lattice]
+- id: characteristic-polynomial-of-arrangement
+  term:
+    en: characteristic polynomial of an arrangement
+    vi: đa thức đặc trưng của sắp xếp
+  forms:
+    en: [characteristic polynomials of arrangements]
+    vi: [các đa thức đặc trưng của sắp xếp]
+  home: D13/12-hyperplane-arrangements/03-har-intersections
+  prerequisites: [intersection-poset, mobius-function-poset, characteristic-polynomial-of-matroid]
+- id: deletion-restriction
+  term:
+    en: deletion and restriction
+    vi: xóa và hạn chế
+  forms:
+    en: [deletion-restriction]
+    vi: [phép xóa và phép hạn chế]
+  home: D13/12-hyperplane-arrangements/04-har-recursion
+  prerequisites: [characteristic-polynomial-of-arrangement]
+- id: finite-field-method
+  term:
+    en: finite field method
+    vi: phương pháp trường hữu hạn
+  forms:
+    en: [method of finite fields]
+    vi: [phương pháp dùng trường hữu hạn]
+  home: D13/12-hyperplane-arrangements/05-har-finite-field
+  prerequisites: [characteristic-polynomial-of-arrangement, finite-field]
+- id: graphical-arrangement
+  term:
+    en: graphical arrangement
+    vi: sắp xếp của đồ thị
+  forms:
+    en: [graphical arrangements]
+    vi: [các sắp xếp của đồ thị]
+  home: D13/12-hyperplane-arrangements/06-har-graphs
+  prerequisites: [hyperplane-arrangement, chromatic-polynomial, bond-lattice]
+- id: braid-arrangement
+  term:
+    en: braid arrangement
+    vi: sắp xếp bện
+  forms:
+    en: [braid arrangements]
+    vi: [các sắp xếp bện]
+  home: D13/12-hyperplane-arrangements/06-har-graphs
+  prerequisites: [graphical-arrangement]
+- id: shi-arrangement
+  term:
+    en: Shi arrangement
+    vi: sắp xếp Shi
+  forms:
+    en: [Shi arrangements]
+    vi: [các sắp xếp Shi]
+  home: D13/12-hyperplane-arrangements/07-har-deformations
+  prerequisites: [braid-arrangement, finite-field-method]
+- id: catalan-arrangement
+  term:
+    en: Catalan arrangement
+    vi: sắp xếp Catalan
+  forms:
+    en: [Catalan arrangements]
+    vi: [các sắp xếp Catalan]
+  home: D13/12-hyperplane-arrangements/07-har-deformations
+  prerequisites: [braid-arrangement, finite-field-method, catalan-number]

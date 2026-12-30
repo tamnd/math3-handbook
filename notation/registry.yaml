@@ -1905,6 +1905,8 @@ symbols:
         meaning: 'the self-intersection of the sphere over the side number i of a Delzant polygon'
       - scope: D13/09-geometric-lattices
         meaning: 'the number of atoms below x_i and not below x_{i-1} in a modular chain'
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'the number of hyperplanes that contain x_i and not x_{i-1}, in a modular chain of an intersection poset'
 
   # S22 Chapter 8
   - latex: '\hat{p}'
@@ -1938,6 +1940,8 @@ symbols:
         scope: P2/06-hypothesis-tests
       - scope: C8/11-perturbation-kam
         meaning: the integrable part of a Hamiltonian function
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'the hyperplane x_{n+1} = 0 of the cone'
   - latex: 'H_a'
     meaning: the alternative hypothesis of a test
     concept: alternative-hypothesis-school
@@ -1980,6 +1984,8 @@ symbols:
         meaning: 'a Markov control, a feedback u_s = \alpha(s, X_s)'
       - scope: D15/03-randomized-hashing
         meaning: 'the load factor \alpha = n/m'
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'the seat of person 1 in a seating at a round table'
 
   # S22 Chapter 11
 
@@ -3108,6 +3114,8 @@ symbols:
         meaning: 'the lattice of flats of a matroid M, as L(M)'
       - scope: F12/03-greek-mathematics
         meaning: 'the fractions m/n with mb < na'
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'the intersection poset of a hyperplane arrangement, ordered by reverse inclusion, as L(\mathcal{A})'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3480,6 +3488,8 @@ symbols:
         meaning: 'the carrier of a point x of the simplex, the set of the indices i with x_i > 0'
       - scope: D13/09-geometric-lattices
         meaning: 'the characteristic polynomial of a geometric lattice L or of a matroid M, as \chi(L, t) and \chi(M, t)'
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'the characteristic polynomial of a hyperplane arrangement, as \chi(\mathcal{A}, t)'
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -4252,6 +4262,8 @@ symbols:
         meaning: 'an element of order 2n in Z_q, so a root of X^n + 1'
       - scope: N15/05-l2-estimates
         meaning: 'a smooth function with e^\psi at least the squares of the slopes of all cut-off functions'
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'an affine bijection from \mathbb{K}^{n-1} onto a hyperplane H'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -4868,6 +4880,8 @@ symbols:
         meaning: 'the integral of e^{-s_0 u} f(u) over [t, \infty), as \rho(t)'
       - scope: G26/08-isoperimetric
         meaning: 'the largest norm of a point of a convex body K, as \rho(K)'
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'the rank n - \dim x of an element x of the intersection poset, as \rho(x)'
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -6753,6 +6767,8 @@ symbols:
         meaning: the graph with the vertices of G renamed by the permutation pi
       - scope: D13/09-geometric-lattices
         meaning: 'the partition of the vertex set into the components of the graph with the edge set F, as \pi(F)'
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'the hyperplane \psi^{-1}(K \cap H) of the restriction that a hyperplane K of the deletion gives, as \pi(K)'
   - latex: '\theta(.)'
     meaning: Chebyshev's function, the sum of log p over the primes p at most x
     concept: chebyshev-function
@@ -8850,6 +8866,8 @@ symbols:
         concept: lattice-of-down-sets
       - scope: D13/09-geometric-lattices
         meaning: 'the set of the elements e with e in the closure of A_{>e}, as D(A)'
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'the module of the polynomial tuples that are compatible with each hyperplane of an arrangement, as D(\mathcal{A})'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -12816,6 +12834,8 @@ symbols:
         meaning: 'the density of N(0, 1)'
       - scope: D15/05-random-walks-electrical
         meaning: 'the voltage'
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'a linear bijection from \mathbb{K}^r onto U'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -13716,6 +13736,8 @@ symbols:
         concept: inverse-variance-weighted-mean
       - scope: D15/04-fingerprints-identity-testing
         meaning: 'the weight of the unique perfect matching of minimum weight'
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'the common kernel of the normals'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -14085,6 +14107,8 @@ symbols:
       - scope: G16/12-generating-functions-arnold
         meaning: 'the discrete action, a function of the closed paths with N corners'
         concept: broken-hamiltonian-path
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'a hyperplane arrangement, a finite set of hyperplanes of \mathbb{K}^n'
   - latex: '\mu_0'
     meaning: the finitely additive function on the cylinder algebra that a projective family gives
     concept: kolmogorov-extension-theorem
@@ -19701,6 +19725,9 @@ symbols:
     meaning: 'the constant of a number field K with an integral basis in the lemma of Siegel over \mathcal{O}_K'
     concept: siegel-lemma
     volume: T8
+    local:
+      - scope: D13/12-hyperplane-arrangements
+        meaning: 'the normal vector of the hyperplane \psi^{-1}(K \cap H) of \mathbb{K}^{n-1}'
   - latex: '\eta_{ab}'
     meaning: 'the coefficient of e^{(a + b\beta)\lambda z} in the auxiliary function of Gelfond, an algebraic integer'
     concept: gelfond-schneider-theorem
@@ -24407,4 +24434,76 @@ symbols:
     volume: D13
   - latex: 'y_0'
     meaning: 'the value of a Tutte-Grothendieck invariant at a matroid with one loop'
+    volume: D13
+  # D13 Posets, Lattices and Matroids, Chapter 12
+  - latex: 'a_H'
+    meaning: 'the normal vector of a chosen equation a_H \cdot x = b_H of a hyperplane H of an arrangement'
+    concept: hyperplane-arrangement
+    volume: D13
+    local:
+      - scope: D4/03-second-moment
+        meaning: 'the number of automorphisms of a graph H'
+  - latex: '\mathcal{A}^e'
+    meaning: 'the essential form of a hyperplane arrangement, an essential arrangement in \mathbb{K}^r with the same intersection poset'
+    concept: essential-arrangement
+    volume: D13
+  - latex: '\mathcal{A}_x'
+    meaning: 'the hyperplanes of an arrangement that contain the element x of the intersection poset'
+    concept: intersection-poset
+    volume: D13
+  - latex: "\\mathcal{A}'"
+    meaning: 'the deletion of a hyperplane H from an arrangement, the set of the other hyperplanes'
+    concept: deletion-restriction
+    volume: D13
+  - latex: "\\mathcal{A}''"
+    meaning: 'the restriction of an arrangement to a hyperplane H, the intersections with H, moved to \mathbb{K}^{n-1}'
+    concept: deletion-restriction
+    volume: D13
+  - latex: 'c\mathcal{A}'
+    meaning: 'the cone over an arrangement in \mathbb{K}^n, a central arrangement in \mathbb{K}^{n+1}'
+    concept: characteristic-polynomial-of-arrangement
+    volume: D13
+  - latex: '\mathcal{A}_p'
+    meaning: 'the reduced arrangement in \mathbb{F}_p^n, the reduction of an arrangement with integer equations modulo a prime p'
+    concept: finite-field-method
+    volume: D13
+  - latex: '\mathcal{A}_G'
+    meaning: 'the graphical arrangement of a graph G, the hyperplanes x_i = x_j for the edges ij'
+    concept: graphical-arrangement
+    volume: D13
+  - latex: '\mathcal{B}_n'
+    meaning: 'the braid arrangement in \mathbb{K}^n, the hyperplanes x_i = x_j for i < j'
+    concept: braid-arrangement
+    volume: D13
+  - latex: '\mathcal{S}_n'
+    meaning: 'the Shi arrangement in \mathbb{Q}^n, the hyperplanes x_i - x_j = 0 and x_i - x_j = 1 for i < j'
+    concept: shi-arrangement
+    volume: D13
+  - latex: '\mathcal{C}_n'
+    meaning: 'the Catalan arrangement in \mathbb{Q}^n, the hyperplanes x_i - x_j = -1, 0, 1 for i < j'
+    concept: catalan-arrangement
+    volume: D13
+  - latex: 'A_{\mathcal{B}}'
+    meaning: 'the matrix with the rows a_H for the hyperplanes H of a subset \mathcal{B} of an arrangement'
+    concept: hyperplane-arrangement
+    volume: D13
+  - latex: 'H^e'
+    meaning: 'a hyperplane of the essential form of an arrangement'
+    concept: essential-arrangement
+    volume: D13
+  - latex: 'cH'
+    meaning: 'the cone over one hyperplane H, a hyperplane of \mathbb{K}^{n+1} through 0'
+    concept: characteristic-polynomial-of-arrangement
+    volume: D13
+  - latex: '\bar{a}_H'
+    meaning: 'the remainders of the entries of a_H modulo a prime p'
+    concept: finite-field-method
+    volume: D13
+  - latex: '\bar{b}_H'
+    meaning: 'the remainder of b_H modulo a prime p'
+    concept: finite-field-method
+    volume: D13
+  - latex: '\mathcal{B}_p'
+    meaning: 'the reduced subset of a subset \mathcal{B} of an arrangement, its hyperplanes reduced modulo a prime p'
+    concept: finite-field-method
     volume: D13
