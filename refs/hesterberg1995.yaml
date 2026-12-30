@@ -1,0 +1,12 @@
+key: hesterberg1995
+type: article
+authors: [Tim Hesterberg]
+title: Weighted average importance sampling and defensive mixture distributions
+journal: Technometrics
+volume: 37
+number: 2
+pages: 185-194
+year: 1995
+doi: 10.1080/00401706.1995.10484303
+open: false
+note: Proposes defensive mixture distributions and weighted average importance sampling.

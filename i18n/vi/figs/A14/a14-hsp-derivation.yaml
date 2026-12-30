@@ -1,0 +1,8 @@
+# The labels of figs/A14/a14-hsp-derivation.py in Vietnamese.
+'rule 5, 2': 'quy tắc 5, 2'
+'rule 2, 4': 'quy tắc 2, 4'
+'rule 5, 4': 'quy tắc 5, 4'
+'axiom': 'tiên đề'
+'four uses of rule 3 join the links': 'bốn lần dùng quy tắc 3 nối các mắt xích'
+alt:
+  a14-hsp-derivation: "Một dãy gồm sáu hạng thức trên một hàng: w, w1, w(x nghịch đảo x), (w x nghịch đảo)x, 1x và x, với một dấu xấp xỉ bằng giữa hai hạng thức kề nhau. Phía trên mỗi mắt xích là các quy tắc cho mắt xích đó: 5 và 2, 2 và 4, 5 và 2, 5 và 4, và một tiên đề. Phía dưới mỗi mắt xích là tiên đề mà mắt xích đó dùng: x1 = x, x nghịch đảo x = 1, (xy)z = x(yz), x nghịch đảo x = 1, và 1x = x. Một ghi chú nói rằng bốn lần dùng quy tắc 3 nối các mắt xích lại với nhau."

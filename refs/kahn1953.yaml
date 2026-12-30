@@ -1,0 +1,12 @@
+key: kahn1953
+type: article
+authors: [Herman Kahn, Andrew W. Marshall]
+title: Methods of reducing sample size in Monte Carlo computations
+journal: Journal of the Operations Research Society of America
+volume: 1
+number: 5
+pages: 263-278
+year: 1953
+doi: 10.1287/opre.1.5.263
+open: false
+note: An early paper on importance sampling and other methods that reduce the variance of Monte Carlo estimates.
