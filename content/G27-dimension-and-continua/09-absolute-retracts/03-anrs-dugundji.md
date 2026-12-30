@@ -16,6 +16,8 @@ This result is **Dugundji's extension theorem**. The idea is in @fig:anrs-dugund
 A closed set $A$ (grey) in the plane and some of the balls $B_x = B(x, d(x, A) / 2)$ for points $x$ outside $A$. Each ball stays away from $A$, and the balls shrink as $x$ comes near $A$. A segment joins each centre $x$ to its chosen point $a_x \in A$, with $d(x, a_x) < 2 d(x, A)$.
 :::
 
+The proof has a plan in four lines. Cover $X \setminus A$ by the balls $B(x, d(x, A) / 2)$ and take a partition of unity under this cover. For each ball choose a point $a_x$ of $A$ within twice the distance of $x$ to $A$. Average the values $f(a_x)$ with the partition of unity. Near a point $a$ of $A$ all the chosen points are near $a$, so $F$ is continuous at $a$.
+
 ::: proof
 If $A = X$, take $F = f$. Otherwise the open set $X \setminus A$ is not empty, and $d(x, A) > 0$ for $x \notin A$, since $A$ is closed.
 

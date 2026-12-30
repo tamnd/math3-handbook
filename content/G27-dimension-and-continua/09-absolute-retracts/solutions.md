@@ -21,3 +21,21 @@ title: Solutions
 2. For $A = \emptyset$ the hull $\operatorname{conv} f(A)$ is empty, and no map from a nonempty $X$ takes values in it. The proof also needs points $a_x \in A$.
 3. A closed set need not contain a nearest point. For $X = \mathbb{R}^2 \setminus \{ (0, 0) \}$, $A = \{ (t, 0) : t > 0 \} \cap X$ is closed in $X$, and the point $(-1, 0)$ has distance $1$ to $A$ with no point of $A$ at distance $1$.
 :::
+
+::: answer chk:anrs-ar-ae
+1. Now $j(x)(z) = d(x, z) - d(q, z)$. So $j(p) = (0 - 1, \, 1 - 0) = (-1, 1)$ and $j(q) = (0, 0)$. Their distance is again $1$.
+2. No. Take $X = [0, 1]$, $A = \{ 0, 1 \}$ and $f(0) = 0$, $f(1) = 1$. An extension $F \colon [0, 1] \to K$ has a connected image in $\mathbb{R}$ that contains $0$ and $1$. A connected subset of $\mathbb{R}$ is an interval, so the image contains $3/4$. But $3/4 \notin K$. So $f$ has no extension, and $K$ is not an AE, so not an AR.
+3. The definition of an ANE asks only for an open set $U$ with $A \subseteq U$ and a map on $U$ that extends $f$. For $A = \emptyset$ the set $U = \emptyset$ and the empty map satisfy this.
+:::
+
+::: answer chk:anrs-examples
+1. It is an open set of the AR $\mathbb{R}^2$, so it is an ANR (@prop:anrs-permanence). It is not an AR. The map $x \mapsto \tfrac32 x / |x|$ retracts the annulus onto the circle $|x| = 3/2$. If the annulus were an AR, this circle would be an AR by part 2 of @prop:anrs-permanence, against the first worked example of @sec:anrs-examples.
+2. The map $r_k$ pushes the points of the open simplex of $\tau_k$ into its boundary. This needs $\sigma_k \subseteq P_{k - 1}$, so the larger simplices that contain $\tau_k$ must be gone already. A decreasing order of dimension makes sure of that.
+3. Yes. The circle is an ANR, so the product $S^1 \times S^1$ is an ANR (@prop:anrs-permanence, part 3).
+:::
+
+::: answer chk:anrs-borsuk
+1. Let $F \colon X \to Y$ extend $f$ and let $h \colon A \times I \to Y$ be a homotopy from $f$ to $f'$. @thm:anrs-homotopy-extension gives $H$ with $H(\cdot, 0) = F$ and $H = h$ on $A \times I$. Then $H(\cdot, 1)$ extends $f'$.
+2. The map $G$ is defined only on $U$. For $x \notin N$ the points $(x, s)$ with $s > 0$ need not lie in $U$, but $(x, 0)$ lies in $Z \subseteq U$.
+3. Any $\varepsilon \le 2$ works. If $|f(t) - g(t)| < 2$, then the two points are not antipodal, so the segment between them misses $0$, and $H(t, s) = \frac{(1 - s) f(t) + s g(t)}{|(1 - s) f(t) + s g(t)|}$ is a homotopy. This is @exr:anrs-close-sphere for $n = 1$.
+:::
