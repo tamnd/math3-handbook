@@ -24,7 +24,7 @@ $$
 q_I = \sum_{J \in \mathcal{I},\ J \supseteq I} (-1)^{|J| - |I|} \prod_{j \in J} p_j,
 $$
 
-để $q_I = 0$ khi $I$ không độc lập. Chúng ta viết $q_i$ thay cho $q_{\{i\}}$. Số $q_\emptyset$ là đa thức độc lập của $G$, với giá trị $-p_j$ được thay vào biến của mỗi đỉnh $j$.
+nên $q_I = 0$ khi $I$ không độc lập. Chúng ta viết $q_i$ thay cho $q_{\{i\}}$. Số $q_\emptyset$ là đa thức độc lập của $G$, với giá trị $-p_j$ được thay vào biến của mỗi đỉnh $j$.
 
 ::: theorem thm:alll-shearer (Bổ đề Shearer) {lean="none: planned for Math3/D15/Ch08AlgorithmicLLL.lean"}
 Cho $A_1, \dots, A_n$ là các biến cố có đồ thị phụ thuộc $G$ và có $\mathbb{P}(A_i) = p_i$. Nếu $q_I \ge 0$ với mọi $I \subseteq [n]$, thì
@@ -34,7 +34,7 @@ $$
 $$ {#eq:alll-shearer}
 :::
 
-Đây là Định lý 2 của [@guojerrumliu2019], lấy từ [@shearer1985]; chúng tôi không chứng minh nó. Guo, Jerrum và Liu gọi điều kiện của Shearer là điều kiện tối ưu cho bổ đề địa phương với một đồ thị phụ thuộc cố định [@guojerrumliu2019]. Ngưỡng đối xứng $(d-1)^{d-1}/d^d$ của @rem:lll-shearer là một cận duy nhất dùng được cho mọi đồ thị có bậc không quá $d$.
+Đây là Định lý 2 của [@guojerrumliu2019], lấy từ [@shearer1985]; chúng tôi không chứng minh nó. Guo, Jerrum và Liu gọi điều kiện của Shearer là điều kiện tối ưu cho bổ đề địa phương với một đồ thị phụ thuộc cố định [@guojerrumliu2019]. Ngưỡng đối xứng $(d-1)^{d-1}/d^d$ của @rem:lll-shearer là một cận chung, dùng được cho mọi đồ thị có bậc không quá $d$.
 
 ::: example ex:alll-triangle (Tam giác)
 Cho $G$ là tam giác $K_3$. Các tập độc lập của nó là $\emptyset$ và ba tập một đỉnh. Vậy $q_i = p_i$ và $q_\emptyset = 1 - p_1 - p_2 - p_3$. Điều kiện của Shearer là $p_1 + p_2 + p_3 \le 1$, và với các giá trị bằng nhau, điều kiện là $p \le 1/3$.

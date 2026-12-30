@@ -7922,7 +7922,7 @@ Words that need a choice:
 | tuple (of indices); term by term; $95\%$ interval | bộ chỉ số; từng số hạng; khoảng tin cậy $95\%$ |
 | hollow point; shaded (bucket, sector) | chấm rỗng; được tô bóng |
 | clause (of a formula); satisfiable; record (of a run) | mệnh đề tuyển, as in D4; thỏa được; bản ghi |
-| code word; incompressible (string); injective encoding | từ mã; không nén được, as in F5; phép mã hóa đơn ánh |
+| code word; incompressible (string); injective encoding | từ mã; không nén được, as in F5; cách mã hóa đơn ánh |
 | call; root call; return (of a call); top level (of a procedure) | lần gọi; lần gọi gốc; lần trả về; mức ngoài cùng |
 | instance (of the local lemma); slack (in a condition) | thể hiện, as in the concept thể hiện cực biên; khoảng dư |
 | Shearer's numbers; Shearer's lemma; independence polynomial | các số của Shearer; bổ đề Shearer; đa thức độc lập |

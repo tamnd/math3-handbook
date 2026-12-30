@@ -20,7 +20,7 @@ Các biến cố $A_v$ tạo thành một thể hiện cực biên, và đồ th
 Các biến của $A_v$ là các cạnh tại $v$. Vì $G$ là đồ thị đơn, các biến cố $A_u$ và $A_v$ với $u \ne v$ có chung một biến khi và chỉ khi $uv$ là một cạnh, và khi đó chúng chỉ có chung $X_{uv}$. Vậy đồ thị của @lem:lll-variables là $G$, và $G$ là một đồ thị phụ thuộc. Cho $uv$ là một cạnh. Nếu $A_u$ xảy ra, cạnh $uv$ chỉ vào $u$, nên $v$ có một cạnh đi ra và không phải là đỉnh hút. Vậy $A_u \cap A_v = \emptyset$, và thể hiện là cực biên.
 :::
 
-Với thể hiện này, @alg:alll-prs có một dạng ngắn. Guo, Jerrum và Liu đưa ra nó dưới tên Thuật toán 3 của họ, và ghi công nó cho Cohn, Pemantle và Propp [@guojerrumliu2019].
+Với thể hiện này, @alg:alll-prs có một dạng ngắn. Guo, Jerrum và Liu trình bày nó thành Thuật toán 3 của họ, và ghi công nó cho Cohn, Pemantle và Propp [@guojerrumliu2019].
 
 ::: algorithm alg:alll-sink-popping (Bóc đỉnh hút) {lean="none: planned for Math3/D15/Ch08AlgorithmicLLL.lean"}
 Đầu vào: một đồ thị đơn hữu hạn không có đỉnh cô lập và có một định hướng không có đỉnh hút. Đầu ra: một định hướng không có đỉnh hút.
@@ -97,7 +97,7 @@ Thuật toán Wilson trên cùng các chồng, xuất phát từ $1$ rồi từ 
 Các lượt của @ex:alll-popping, với gốc $0$ được vẽ thành một vòng tròn. Các đường màu xám là các cạnh của đồ thị, và các mũi tên là các mũi tên trên cùng của các chồng. Các mũi tên của chu trình bị bóc được tô màu.
 :::
 
-Chương trình `TestPoppingTrees` kiểm tra phần 2 trên cả $208$ đồ thị có không quá $6$ đỉnh, sai khác một phép đẳng cấu, với mọi gốc. Số cách chọn các mũi tên không có chu trình bằng số cây khung trong định lý ma trận-cây (@thm:gmx-matrix-tree). Với không quá $4$ đỉnh, chương trình còn kiểm tra rằng phân phối chính xác của đầu ra là phân phối đều. Chương trình `TestWilsonIsPRS` kiểm tra phần 3 trong $1194$ lần chạy trên các đồ thị liên thông ngẫu nhiên có từ $2$ đến $7$ đỉnh, lấy từ `rand.NewPCG(2026, 87)`. Mỗi lần, hai thuật toán cho cùng một cây và cùng các lần bóc.
+Chương trình `TestPoppingTrees` kiểm tra phần 2 trên cả $208$ đồ thị có không quá $6$ đỉnh, sai khác một đẳng cấu, với mọi gốc. Số cách chọn các mũi tên không có chu trình bằng số cây khung trong định lý ma trận-cây (@thm:gmx-matrix-tree). Với không quá $4$ đỉnh, chương trình còn kiểm tra rằng phân phối chính xác của đầu ra là phân phối đều. Chương trình `TestWilsonIsPRS` kiểm tra phần 3 trong $1194$ lần chạy trên các đồ thị liên thông ngẫu nhiên có từ $2$ đến $7$ đỉnh, lấy từ `rand.NewPCG(2026, 87)`. Mỗi lần, hai thuật toán cho cùng một cây và cùng các lần bóc.
 
 ::: check chk:alll-sink-free
 

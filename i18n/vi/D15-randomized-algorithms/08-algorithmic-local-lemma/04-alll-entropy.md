@@ -33,13 +33,13 @@ Các phương thức `Solve` và `fix` của chương trình `lll.go` trong `exa
 Một lần gọi có thể làm sai những mệnh đề tuyển đang đúng, nhưng chỉ các mệnh đề tuyển trong danh sách của chính nó, và nó sửa chúng trước khi trả về. Đây là bất biến của thủ tục.
 
 ::: proposition prop:alll-fix-invariant (Một lần gọi Fix giữ được gì) {lean="none: planned for Math3/D15/Ch08AlgorithmicLLL.lean"}
-Nếu một lần gọi Fix$(C)$ trả về, thì lúc trả về, mệnh đề tuyển $C$ đúng, và mỗi mệnh đề tuyển đúng lúc bắt đầu lần gọi vẫn đúng lúc trả về. Nếu Solve dừng, các giá trị của nó thỏa mãn $\varphi$.
+Nếu một lần gọi Fix$(C)$ trả về, thì lúc trả về, mệnh đề tuyển $C$ đúng, và mỗi mệnh đề tuyển đã đúng khi lần gọi bắt đầu thì vẫn đúng khi lần gọi trả về. Nếu Solve dừng, các giá trị của nó thỏa mãn $\varphi$.
 :::
 
 ::: proof
-Một lần gọi có trả về thì thực hiện hữu hạn lần gọi bên trong nó. Chúng ta quy nạp theo số này. Mỗi lần gọi Fix$(D)$ bên trong Fix$(C)$ đều trả về và thực hiện ít lần gọi bên trong hơn, nên theo giả thiết quy nạp, nó giữ đúng mỗi mệnh đề tuyển đúng lúc nó bắt đầu.
+Một lần gọi có trả về thì thực hiện hữu hạn lần gọi bên trong nó. Chúng ta quy nạp theo số này. Mỗi lần gọi Fix$(D)$ bên trong Fix$(C)$ đều trả về và thực hiện ít lần gọi bên trong hơn, nên theo giả thiết quy nạp, nó giữ đúng mỗi mệnh đề tuyển đã đúng khi nó bắt đầu.
 
-Lần gọi Fix$(C)$ chỉ trả về khi mọi mệnh đề tuyển của $\Gamma[C]$ đều đúng. Vì $C$ nằm trong $\Gamma[C]$, mệnh đề tuyển $C$ đúng lúc trả về. Bây giờ cho $D'$ là một mệnh đề tuyển đúng lúc bắt đầu lần gọi. Nếu $D'$ nằm trong $\Gamma[C]$, nó đúng lúc trả về, vì toàn bộ $\Gamma[C]$ đều đúng. Nếu không, $D'$ không có biến chung nào với $C$, nên các giá trị mới của bước 1 giữ nó đúng. Khi đó mỗi lần gọi bên trong bắt đầu với $D'$ đúng và giữ nó đúng. Vậy $D'$ đúng lúc trả về.
+Lần gọi Fix$(C)$ chỉ trả về khi mọi mệnh đề tuyển của $\Gamma[C]$ đều đúng. Vì $C$ nằm trong $\Gamma[C]$, mệnh đề tuyển $C$ đúng khi trả về. Bây giờ cho $D'$ là một mệnh đề tuyển đã đúng khi lần gọi bắt đầu. Nếu $D'$ nằm trong $\Gamma[C]$, nó đúng khi trả về, vì toàn bộ $\Gamma[C]$ đều đúng. Nếu không, $D'$ không có biến chung nào với $C$, nên các giá trị mới của bước 1 giữ nó đúng. Khi đó mỗi lần gọi bên trong bắt đầu với $D'$ đúng và giữ nó đúng. Vậy $D'$ đúng khi trả về.
 
 Với Solve, chúng ta chứng minh bằng quy nạp theo $i$ rằng $C_1, \dots, C_i$ đúng sau lượt của $i$. Nếu $C_i$ đúng ở lượt của nó, không có gì thay đổi. Nếu không, Fix$(C_i)$ làm $C_i$ đúng và giữ $C_1, \dots, C_{i-1}$ đúng. Sau lượt của $m$, mọi mệnh đề tuyển đều đúng.
 :::
@@ -53,7 +53,7 @@ Chạy Solve trên công thức vòng với $b = 2$, vì mỗi danh sách $\Gamm
 2. Các mệnh đề tuyển $C_2$, $C_3$ và $C_4$ đúng ở lượt của chúng, và Solve viết $000$.
 3. Mệnh đề tuyển $C_5$ sai. Solve viết $1$, và lần gọi 3 rút $100$, tức là các giá trị cũ. Mệnh đề tuyển $C_5$ ở vị trí $1$ của $\Gamma[C_5]$, nên lần gọi 3 viết $101$, và lần gọi 4 rút $110$. Sau đó các lần gọi 4 và 3 mỗi lần viết một $0$, và Solve viết $000$ cho $C_6$, $C_7$ và $C_8$.
 
-Bản ghi là $1\,101\,0\,0\,000\,1\,101\,0\,0\,000$, gồm $18$ bit. Các lần gọi là trên $C_1, C_2, C_5, C_5$, như trong lần chạy của @ex:alll-ring-run, và các giá trị cuối cùng là `1111000111000100`. @fig:alll-fix vẽ các lần gọi thành một cây.
+Bản ghi là $1\,101\,0\,0\,000\,1\,101\,0\,0\,000$, gồm $18$ bit. Các lần gọi được thực hiện trên $C_1, C_2, C_5, C_5$, như trong lần chạy của @ex:alll-ring-run, và các giá trị cuối cùng là `1111000111000100`. @fig:alll-fix vẽ các lần gọi thành một cây.
 :::
 
 ::: figure fig:alll-fix {fig=d15-alll-fix width=0.8}
@@ -69,7 +69,7 @@ Vậy giá trị ban đầu là `1000000110000100`, và các lần gọi đã r�
 
 ## Định lý
 
-Trong một lần chạy được dừng ngay sau khi lần gọi $t$ đã rút các giá trị của nó, gọi $R$ là bản ghi đến lúc đó và gọi $x$ là các giá trị ở thời điểm đó. Gọi $\operatorname{code}(r)$ là xâu $R$ nối tiếp bởi $n$ bit của $x$, trong đó $r$ là xâu các bit mà lần chạy đã đọc.
+Trong một lần chạy được dừng ngay sau khi lần gọi $t$ đã rút các giá trị của nó, gọi $R$ là bản ghi đến lúc đó và gọi $x$ là các giá trị ở thời điểm đó. Gọi $\operatorname{code}(r)$ là xâu $R$, theo sau là $n$ bit của $x$, trong đó $r$ là xâu các bit mà lần chạy đã đọc.
 
 ::: theorem thm:alll-entropy-compression (Định lý của Moser qua nén entropy) {lean="none: planned for Math3/D15/Ch08AlgorithmicLLL.lean"}
 Cho $k \ge 3$, và giả sử mỗi mệnh đề tuyển của $\varphi$ có chung biến với nhiều nhất $2^{k-3} - 1$ mệnh đề tuyển khác. Chạy Solve với $b = k - 3$ trên các bit ngẫu nhiên đều, và gọi $T$ là số lần gọi Fix. Khi đó với mọi số nguyên $t \ge m$,
@@ -107,7 +107,7 @@ $$
 \mathbb{E}\,T = \sum_{t \ge 1} \mathbb{P}(T \ge t) < m + \sum_{j \ge 1} 2^{-j} = m + 1,
 $$
 
-vì $m$ số hạng đầu tiên mỗi số hạng không quá $1$. Với xác suất $1$, lần chạy thực hiện hữu hạn lần gọi, nên Solve dừng, và theo @prop:alll-fix-invariant các giá trị của nó thỏa mãn $\varphi$. Vậy $\varphi$ thỏa được.
+vì mỗi số hạng trong $m$ số hạng đầu tiên không quá $1$. Với xác suất $1$, lần chạy thực hiện hữu hạn lần gọi, nên Solve dừng, và theo @prop:alll-fix-invariant các giá trị của nó thỏa mãn $\varphi$. Vậy $\varphi$ thỏa được.
 :::
 
 Thời gian của một lần chạy nhiều hơn số lần gọi của nó. Mỗi lần đi qua bước 2 của Fix kiểm tra nhiều nhất $2^{k-3}$ mệnh đề tuyển, và nó kết thúc bằng một lần gọi hoặc bằng việc trả về. Vậy một lần chạy có nhiều nhất $2T$ lần đi qua như vậy, và nhiều nhất $m + 2^{k-2}\,T$ phép kiểm tra mệnh đề tuyển. Trung bình của số phép kiểm tra không quá $m + 2^{k-2}(m + 1)$.

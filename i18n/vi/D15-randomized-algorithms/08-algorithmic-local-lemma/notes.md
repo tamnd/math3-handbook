@@ -10,9 +10,9 @@ reviewed_by: ""
 
 Theo lời Moser nhắc lại [@moser2009], Beck, rồi Alon, đưa ra các thuật toán nhanh đầu tiên, cho các lân cận khoảng $2^{k/48}$ và $2^{k/8}$ mệnh đề tuyển. Moser đạt tới $2^{k-5}$, tức điều kiện của bổ đề sai khác một thừa số hằng, bằng thủ tục đệ quy Fix. Tại STOC 2009, ông trình bày chứng minh đếm bit, và Fortnow viết lại nó theo ngôn ngữ của độ phức tạp Kolmogorov trong một bài blog ngày 2 tháng 6 năm 2009 [@fortnow2009kolmogorov]. Tao đặt tên cho phương pháp này là nén entropy [@tao2009entropy]. Sau đó Moser và Tardos chứng minh bổ đề tổng quát bằng một thuật toán, với các cây chứng kiến [@mosertardos2010].
 
-Shearer tìm ra điều kiện chính xác cho một đồ thị phụ thuộc cố định vào năm 1985 [@shearer1985]. Kolipaka và Szegedy chỉ ra rằng thuật toán của Moser và Tardos chạy được cho tới điều kiện đó, với cận của @thm:alll-kolipaka-szegedy [@kolipakaszegedy2011]. Guo, Jerrum và Liu tìm ra lấy mẫu loại bỏ từng phần và chi phí chính xác của nó trên các thể hiện cực biên [@guojerrumliu2019]. Họ nhận thấy rằng bóc đỉnh hút, của Cohn, Pemantle và Propp, và phép bóc chu trình của Wilson [@wilson1996] là các trường hợp riêng.
+Shearer tìm ra điều kiện chính xác cho một đồ thị phụ thuộc cố định vào năm 1985 [@shearer1985]. Kolipaka và Szegedy chỉ ra rằng thuật toán của Moser và Tardos chạy được cho tới điều kiện đó, với cận của @thm:alll-kolipaka-szegedy [@kolipakaszegedy2011]. Guo, Jerrum và Liu tìm ra lấy mẫu loại bỏ từng phần và chi phí chính xác của nó trên các thể hiện cực biên [@guojerrumliu2019]. Họ nhận thấy rằng bóc đỉnh hút, do Cohn, Pemantle và Propp đưa ra, và phép bóc chu trình của Wilson [@wilson1996] là các trường hợp riêng.
 
-Nén entropy sớm vượt ra ngoài bổ đề địa phương. Grytczuk, Kozik và Micek dùng nó cho các từ không chứa bình phương [@grytczukkozikmicek2013], và Esperet và Parreau dùng nó cho các phép tô màu cạnh không có chu trình [@esperetparreau2013].
+Nén entropy sớm vượt ra ngoài bổ đề địa phương. Grytczuk, Kozik và Micek dùng nó cho các từ không chứa bình phương [@grytczukkozikmicek2013], và Esperet và Parreau dùng nó cho các cách tô màu cạnh không chu trình [@esperetparreau2013].
 
 ## Các phiên bản chúng tôi đã đọc
 

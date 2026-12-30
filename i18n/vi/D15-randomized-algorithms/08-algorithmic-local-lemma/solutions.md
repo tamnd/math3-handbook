@@ -82,7 +82,7 @@ theorem card_bit_strings (n : ℕ) : Fintype.card (Fin n → Bool) = 2 ^ n := by
 :::
 
 ::: solution exr:alll-own-list
-Bây giờ $\Gamma[C_5] = (C_4, C_6)$. Lần gọi 3 rút $100$, nên $C_5$ vẫn sai, nhưng $C_4$ và $C_6$ đúng. Vậy lần gọi 3 viết $0$ rồi trả về, và Solve đi tiếp tới $C_6$, $C_7$ và $C_8$, các mệnh đề tuyển này đều đúng. Nó trả về `1111000110000100`, tại đó $C_5$ sai. Chứng minh bị hỏng ở câu “vì $C$ nằm trong $\Gamma[C]$, mệnh đề tuyển $C$ đúng lúc trả về”.
+Bây giờ $\Gamma[C_5] = (C_4, C_6)$. Lần gọi 3 rút $100$, nên $C_5$ vẫn sai, nhưng $C_4$ và $C_6$ đúng. Vậy lần gọi 3 viết $0$ rồi trả về, và Solve đi tiếp tới $C_6$, $C_7$ và $C_8$, các mệnh đề tuyển này đều đúng. Nó trả về `1111000110000100`, tại đó $C_5$ sai. Chứng minh bị hỏng ở câu “vì $C$ nằm trong $\Gamma[C]$, mệnh đề tuyển $C$ đúng khi trả về”.
 :::
 
 ::: solution exr:alll-general-c
@@ -132,14 +132,14 @@ Mỗi thành phần liên thông được định hướng riêng. Một cây c�
 
 1. Các cạnh tại $e$ dùng nhiều nhất $2(\Delta - 1)$ màu, và $K - 2(\Delta - 1) = 4\Delta - 3$.
 2. Việc xóa màu giữ một cách tô màu vẫn đúng và không chu trình. Một chu trình hai màu sau bước đó chứa $e$, vì cách tô màu trước đó không chu trình. Sau khi xóa màu, $e$ không có màu.
-3. Từ, đọc từ đầu, cho tập các cạnh chưa tô và cạnh của mỗi bước. Các hành trình cho các cạnh bị xóa màu. Hãy đi ngược từ cuối. Ở một bước không có chu trình, màu của $e$ nằm trong cách tô màu. Ở một bước có một chu trình độ dài $2\ell$, hai cạnh được giữ lại có hai màu, và chu trình xen kẽ hai màu đó, nên các màu của nó được khôi phục. Trong cả hai trường hợp, các màu tại $e$ cho $s$.
+3. Khi đọc từ đầu, từ này cho tập các cạnh chưa tô và cạnh của mỗi bước. Các hành trình cho các cạnh bị xóa màu. Hãy đi ngược từ cuối. Ở một bước không có chu trình, màu của $e$ nằm trong cách tô màu. Ở một bước có một chu trình độ dài $2\ell$, hai cạnh được giữ lại có hai màu, và chu trình xen kẽ hai màu đó, nên các màu của nó được khôi phục. Trong cả hai trường hợp, các màu tại $e$ cho $s$.
 4. Một hành trình cho một chu trình độ dài $2\ell$ có nhiều nhất $(\Delta - 1)^{2\ell - 2}$ lựa chọn, một thừa số $\Delta - 1$ cho mỗi cạnh trong $2\ell - 2$ cạnh bị xóa màu của nó. Vậy các hành trình có nhiều nhất $(\Delta - 1)^t$ lựa chọn. Số các từ là $\sum_{j \le t}\binom{t + j}{j} = \binom{2t+1}{t}$. Cách tô màu có nhiều nhất $(K + 1)^m$ giá trị. Hãy chia cho $(4\Delta - 3)^t$ lựa chọn của $s$. Cận này tiến tới $0$, nên thuật toán dừng, và tồn tại một cách tô màu cạnh không chu trình với $K$ màu.
 :::
 
 ::: solution exr:alll-squares
 
-1. Từ trước bước đó không chứa bình phương, nên một bình phương mới kết thúc tại ký hiệu mới. Xóa nửa sau $x$ để lại một tiền tố của từ cũ, và tiền tố này không chứa bình phương.
-2. Hãy đi ngược từ cuối. Nếu bước $s$ xóa $h$ ký hiệu, thì từ sau bước đó kết thúc bằng $x$, và các ký hiệu bị xóa là $h$ ký hiệu cuối cùng của từ đó. Ký hiệu đã rút là ký hiệu cuối cùng trước lần xóa.
+1. Trước bước đó, từ đang có không chứa bình phương, nên một bình phương mới kết thúc tại ký hiệu mới. Xóa nửa sau $x$ để lại một tiền tố của từ cũ, và tiền tố này không chứa bình phương.
+2. Hãy đi ngược từ cuối. Nếu bước $s$ xóa $h$ ký hiệu, thì từ thu được sau bước đó kết thúc bằng $x$, và các ký hiệu bị xóa là $h$ ký hiệu cuối cùng của từ đó. Ký hiệu đã rút là ký hiệu cuối cùng trước lần xóa.
 3. Bản ghi có $M$ chữ $\mathsf{U}$ và $M - \ell$ chữ $\mathsf{D}$, nên có nhiều nhất $\binom{2M-\ell}{M}$ bản ghi. Mỗi lần $\ell$ tăng thêm một, từ $\ell - 1$ lên $\ell$, cận này được chia cho $\frac{2M - \ell + 1}{M - \ell + 1} \ge 2$, nên $\binom{2M-\ell}{M} \le \binom{2M}{M}2^{-\ell}$.
 4. Số từ cuối cùng độ dài $\ell$ không vượt quá $4^\ell$. Số mã không vượt quá $\sum_{\ell < n}\binom{2M}{M}2^{-\ell}4^\ell < \binom{2M}{M}2^n$, trong khi có $4^M$ lần rút đồng khả năng. Vậy xác suất nhỏ hơn $2^n/\sqrt{3M + 1}$, và số này tiến tới $0$. Vậy có một lần chạy đạt độ dài $n$.
 :::

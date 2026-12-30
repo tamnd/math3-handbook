@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một chương trình đọc các bit ngẫu nhiên không thể viết ra một bản ghi ngắn hơn nhiều mà từ đó dựng lại được các bit, trừ khi với một xác suất nhỏ. Lý do là phép đếm: không có đủ các xâu ngắn. Mục này chứng minh sự kiện đó và biến nó thành một phương pháp chặn thời gian chạy.
+Một chương trình đọc các bit ngẫu nhiên không thể viết ra một bản ghi ngắn hơn nhiều mà từ đó dựng lại được các bit, ngoại trừ với một xác suất nhỏ. Lý do là phép đếm: không có đủ các xâu ngắn. Mục này chứng minh sự kiện đó và biến nó thành một phương pháp chặn thời gian chạy.
 
 Gọi $\{0, 1\}^*$ là tập mọi xâu bit hữu hạn, kể cả xâu rỗng, và gọi $|w|$ là độ dài của một xâu $w$. Một ánh xạ $E$ là đơn ánh nếu các đầu vào khác nhau cho các đầu ra khác nhau.
 

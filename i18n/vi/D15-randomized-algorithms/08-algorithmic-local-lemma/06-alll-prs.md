@@ -1,7 +1,7 @@
 ---
 title: "Lấy mẫu loại bỏ từng phần"
 source: content/D15-randomized-algorithms/08-algorithmic-local-lemma/06-alll-prs.md
-source_hash: "c43b40b1"
+source_hash: "6ba2dd4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $$
 \begin{aligned} \mathbf{1}[\operatorname{occ}(\sigma) = I] &= \prod_{i \in I} \mathbf{1}_{A_i} \prod_{j \notin I} \big(1 - \mathbf{1}_{A_j}\big) \\ &= \sum_{J \supseteq I} (-1)^{|J| - |I|} \prod_{j \in J} \mathbf{1}_{A_j}. \end{aligned}
 $$
 
-Lấy trung bình của từng số hạng. Nếu $J$ không độc lập, hai biến cố của $J$ là láng giềng, chúng không bao giờ cùng xảy ra, và số hạng bằng $0$. Nếu $J$ độc lập, các biến cố của $J$ phụ thuộc vào các tập biến rời nhau, nên chúng độc lập, và trung bình là $\prod_{j \in J} p_j$. Tổng là $q_I$. Nói riêng, mọi $q_I$ đều không nhỏ hơn $0$, và $\mu(\text{không biến cố nào xảy ra}) = q_\emptyset$: cận của Shearer @eq:alll-shearer xảy ra dấu bằng. Với vòng, số này là $577/2048$, như trong @ex:alll-ring.
+Lấy trung bình của từng số hạng. Nếu $J$ không độc lập, hai biến cố của $J$ là láng giềng, chúng không bao giờ cùng xảy ra, và số hạng bằng $0$. Nếu $J$ độc lập, các biến cố của $J$ phụ thuộc vào các tập biến rời nhau, nên chúng độc lập, và trung bình là $\prod_{j \in J} p_j$. Tổng là $q_I$. Nói riêng, mọi $q_I$ đều không nhỏ hơn $0$, và $\mu(\text{không biến cố nào xảy ra}) = q_\emptyset$: cận của Shearer @eq:alll-shearer đạt dấu bằng. Với vòng, số này là $577/2048$, như trong @ex:alll-ring.
 
 ## Thuật toán
 
@@ -42,7 +42,7 @@ Lấy trung bình của từng số hạng. Nếu $J$ không độc lập, hai b
 3. Trả về $\sigma$.
 :::
 
-Đây là một thuật toán Las Vegas: đầu ra của nó luôn tốt, và số lượt của nó là ngẫu nhiên. Guo, Jerrum và Liu gọi nó là **lấy mẫu loại bỏ từng phần**, một cái tên của Cohn, Pemantle và Propp [@guojerrumliu2019]. Lấy mẫu loại bỏ thông thường rút lại mọi biến. Thuật toán này chỉ rút lại các biến của những biến cố đang xảy ra. Với một thể hiện cực biên, tập $\operatorname{occ}(\sigma)$ là độc lập, nên một lượt là bước song song của @rem:alll-parallel với tập lớn nhất có thể. Trong chương trình, một `Instance` cho miền giá trị của mỗi biến và các biến cố, và `Resample` trả về các biến của những biến cố đang xảy ra.
+Đây là một thuật toán Las Vegas: đầu ra của nó luôn tốt, và số lượt của nó là ngẫu nhiên. Guo, Jerrum và Liu gọi nó là **lấy mẫu loại bỏ từng phần**, một cái tên do Cohn, Pemantle và Propp đặt ra [@guojerrumliu2019]. Lấy mẫu loại bỏ thông thường rút lại mọi biến. Thuật toán này chỉ rút lại các biến của những biến cố đang xảy ra. Với một thể hiện cực biên, tập $\operatorname{occ}(\sigma)$ là độc lập, nên một lượt là bước song song của @rem:alll-parallel với tập lớn nhất có thể. Trong chương trình, một `Instance` cho miền giá trị của mỗi biến và các biến cố, và `Resample` trả về các biến của những biến cố đang xảy ra.
 
 ```go file=examples/D15/lll/lll.go region=prs
 // PRS draws all variables. While some event happens, it draws again all variables of all events that happen.
@@ -74,7 +74,7 @@ Chứng minh có bốn bước.
 
 1. Tách biến cố $\operatorname{occ} = I$ thành một phần trên các biến $S(I)$ và một phần trên các biến còn lại.
 2. Chứng minh rằng sau một lượt xuất phát từ một trạng thái có $\operatorname{occ} = I$, trạng thái có phân phối $\mu(\,\cdot \mid B_I)$ với một biến cố $B_I$ trên các biến còn lại.
-3. Chứng minh bằng quy nạp theo số lượt rằng, khi biết các tập biến cố đã xảy ra cho tới lúc đó, trạng thái có phân phối $\mu$ với điều kiện là tập cuối cùng.
+3. Chứng minh bằng quy nạp theo số lượt rằng, khi biết các tập biến cố đã xảy ra cho tới lúc đó, trạng thái có phân phối $\mu(\,\cdot \mid \operatorname{occ} = I)$, trong đó $I$ là tập cuối cùng trong các tập đó.
 4. Chặn xác suất để một lượt là lượt cuối cùng.
 
 ::: proof
@@ -99,7 +99,7 @@ Cận của $L$ là cận của lấy mẫu loại bỏ thông thường, phươ
 Cho các biến cố tạo thành một thể hiện cực biên với $q_\emptyset > 0$. Khi đó trung bình của tổng số biến cố được lấy mẫu lại, $\sum_{\ell} |I_\ell|$ lấy trên mọi lượt, đúng bằng $\sum_{i=1}^{n} q_i / q_\emptyset$.
 :::
 
-Đây là Định lý 13 của [@guojerrumliu2019]; chúng tôi không chứng minh nó. Vậy trên các thể hiện cực biên, cận của @thm:alll-kolipaka-szegedy chính là chi phí đúng của lấy mẫu loại bỏ từng phần.
+Đây là Định lý 13 của [@guojerrumliu2019]; chúng tôi không chứng minh nó. Vậy trên các thể hiện cực biên, cận của @thm:alll-kolipaka-szegedy chính là chi phí chính xác của lấy mẫu loại bỏ từng phần.
 
 ::: example ex:alll-ring-uniform (Các nghiệm phân phối đều của vòng)
 Chạy @alg:alll-prs trên công thức vòng. Trong mỗi lượt, thuật toán rút giá trị mới cho các biến của mọi mệnh đề tuyển sai cùng một lúc. Theo @thm:alll-prs-extremal, đầu ra phân phối đều trên $18464$ phép gán thỏa mãn. Số lượt có $\mathbb{P}(L > t) \le (1471/2048)^t$ và $\mathbb{E}\,L \le 2048/577 \approx 3.55$. Theo @thm:alll-prs-time, số mệnh đề tuyển được lấy mẫu lại trung bình đúng bằng $956/577 \approx 1.657$.
