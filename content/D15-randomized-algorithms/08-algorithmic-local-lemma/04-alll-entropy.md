@@ -24,48 +24,7 @@ The procedure Fix$(C)$:
 3. Write $0$ and return.
 :::
 
-The program `lll.go` in `examples/D15/lll` follows the algorithm. In the program the clauses count from $0$, the record is the slice `Log`, and `Limit` stops a run right after a given call has drawn its values. We use this stop in the proof below.
-
-```go file=examples/D15/lll/lll.go region=fix
-// Solve draws all values. Then for i = 0, 1, ... it calls fix on the clause i if this clause is false when its
-// turn comes. The log gets one bit for each i: 1 if fix is called on the clause i, and 0 if not.
-func (s *Fixer) Solve() {
-    for v := range s.X {
-        s.X[v] = s.Next()
-    }
-    for c := range s.F.Clauses {
-        if s.stop() {
-            return
-        }
-        call := s.F.False(c, s.X)
-        s.Log = append(s.Log, call)
-        if call {
-            s.fix(c)
-        }
-    }
-}
-
-// fix draws new values for the variables of the clause c. Then, while some clause of Γ[c] is false, it writes
-// 1 and the place j of the first false clause in B bits, and calls fix on it. At the end it writes 0.
-func (s *Fixer) fix(c int) {
-    s.Calls = append(s.Calls, c)
-    for _, l := range s.F.Clauses[c] {
-        s.X[Var(l)] = s.Next()
-    }
-    for !s.stop() {
-        j := s.firstFalse(c)
-        if j < 0 {
-            s.Log = append(s.Log, false)
-            return
-        }
-        s.Log = append(s.Log, true)
-        for i := s.B - 1; i >= 0; i-- {
-            s.Log = append(s.Log, j>>i&1 == 1)
-        }
-        s.fix(s.Nbr[c][j])
-    }
-}
-```
+The methods `Solve` and `fix` of the program `lll.go` in `examples/D15/lll` follow the algorithm. In the program the clauses count from $0$, the record is the slice `Log`, and `Limit` stops a run right after a given call has drawn its values. We use this stop in the proof below.
 
 A call can make clauses false that were true, but only clauses of its own list, and it repairs them before it returns. This is the invariant of the procedure.
 
@@ -97,9 +56,9 @@ The record is $1\,101\,0\,0\,000\,1\,101\,0\,0\,000$, of $18$ bits. The calls ar
 The run of @ex:alll-fix-run. The top row is Solve, with the bit that it writes at the turn of each clause. Below it are the four calls of Fix, numbered in their order. Each edge from a call to a call inside it carries the bits $1$ and the place in the list, and each call writes $0$ when it returns.
 :::
 
-Now stop the same run right after call 4 has drawn its values. The record so far is `1101000001101`, of $13$ bits, and the values are `1111000111000100`. From these two strings alone we can rebuild all the bits that the run has read.
+Now stop the same run right after call 4 has drawn its values. The record so far is `1101000001101`, of $13$ bits, and the values are `1111000111000100`. From these two strings we can rebuild all the bits that the run has read.
 
-1. Read the record as Solve and Fix write it. The first $1$ is a call on $C_1$. The next bits $1$ and $01$ are a call on the place $1$ of $\Gamma[C_1]$, which is $C_2$. The two bits $0$ end calls 2 and 1. The bits $000$ are the turns of $C_2$, $C_3$ and $C_4$. Then $1$ is a call on $C_5$, and $1$ and $01$ are a call on the place $1$ of $\Gamma[C_5]$, which is $C_5$. So the calls are on $C_1, C_2, C_5, C_5$.
+1. Read the record as Solve and Fix write it. The bits $1$, $1\,01$, $0$, $0$ are a call on $C_1$, a call on the place $1$ of $\Gamma[C_1]$, which is $C_2$, and the ends of calls 2 and 1. Then $000$ are three turns, and $1$, $1\,01$ are a call on $C_5$ and a call on the place $1$ of $\Gamma[C_5]$, which is $C_5$.
 2. Go back from call 4. Each call is made only when its clause is false, and no value changes between this test and the draw. So before call 4, $(x_9, x_{10}, x_{11})$ was $100$, the false values of $C_5$, and call 4 drew the present values $110$. In the same way call 3 drew $100$, and before it the values were $100$ again. Call 2 drew $110$ for $(x_3, x_4, x_5)$, and before it these were $100$. Call 1 drew $111$, and before it $(x_1, x_2, x_3)$ was $100$.
 
 So the start was `1000000110000100`, and the calls drew $111$, $110$, $100$ and $110$. The code here has $13 + 16 = 29$ bits for $16 + 12 = 28$ random bits, so it compresses nothing. The ring has lists of $3$ clauses, which is too many for $k = 3$. The theorem below needs lists so short that each call writes fewer bits than it reads.
@@ -118,7 +77,7 @@ $$
 So $T$ is finite with probability $1$, $\mathbb{E}\,T < m + 1$, Solve returns values that satisfy $\varphi$, and $\varphi$ is satisfiable.
 :::
 
-Each list $\Gamma[C]$ has at most $2^{k-3}$ clauses, so its places fit in $b = k - 3$ bits. A call reads $k$ bits, and it writes at most $1 + (k - 3) + 1 = k - 1$ bits. It saves one bit, and this is enough.
+Each list $\Gamma[C]$ has at most $2^{k-3}$ clauses, so its places fit in $b = k - 3$ bits. A call reads $k$ bits, and it writes at most $1 + (k - 3) + 1 = k - 1$ bits. It saves one bit, and this is enough. This way to bound the time of an algorithm is **entropy compression**: a long run would give a short code of its random bits.
 
 The proof has four steps.
 
@@ -135,10 +94,7 @@ Step 2. Let $r \in B_t$. The last $n$ bits of $\operatorname{code}(r)$ are the v
 Step 3. The top level writes one bit for each turn that it reaches, at most $m$ bits. Each call inside a call costs $1 + b = k - 2$ bits. Call 1 is made by Solve, so at most $t - 1$ calls are inside calls. Each call that returns writes one $0$, and call $t$ has not returned, so there are at most $t - 1$ of these bits. Hence
 
 $$
-\begin{aligned}
-|\operatorname{code}(r)| &\le n + m + (t - 1)(k - 2) + (t - 1) \\
-&= N - (t - m) - (k - 1) < N - (t - m).
-\end{aligned}
+\begin{aligned} |\operatorname{code}(r)| &\le n + m + (t - 1)(k - 2) + (t - 1) \\ &= N - (t - m) - (k - 1) < N - (t - m). \end{aligned}
 $$
 
 Step 4. Let $t \ge m$, so that $c = t - m \ge 0$. By step 3 the event $T \ge t$ is the event that $r \in B_t$ and $|\operatorname{code}(r)| < N - c$. The first $N$ bits of a uniform sequence are uniform on $\{0, 1\}^N$, so @lem:alll-incompressible gives $\mathbb{P}(T \ge t) < 2^{m-t}$. This tends to $0$, so $\mathbb{P}(T = \infty) = 0$. Then
@@ -176,7 +132,7 @@ The program `TestFixRandom` tests the theorem on random formulas. For each $k = 
 
 Every run returned values that satisfy its formula. For every run the test rebuilt the bits from the code at $t = T$, as in step 2 of the proof, and for the first $20$ runs of each $k$ also at every $t \le T$. In each case the bits came out right.
 
-Moser's paper proves the theorem with $2^{k-5}$ in place of $2^{k-3}$ [@moser2009]. The form with $2^{k-3}$ is the one of his talk at STOC 2009, as Fortnow reports it [@fortnow2009kolmogorov], and Tao gives a proof of the same strength [@tao2009entropy]. Moser and Tardos then proved the full lemma @thm:lll-moser-tardos with the witness trees of D4 Chapter 5 [@mosertardos2010].
+Moser's paper proves the theorem with $2^{k-5}$ in place of $2^{k-3}$ [@moser2009]. The form with $2^{k-3}$ is the one of his talk at STOC 2009, as Fortnow reports it [@fortnow2009kolmogorov], and Tao gives a proof of the same strength [@tao2009entropy]. Moser and Tardos then gave a fast algorithm for the full lemma, with the witness trees of D4 Chapter 5 (@thm:lll-moser-tardos) [@mosertardos2010].
 
 ::: check chk:alll-entropy
 

@@ -20,7 +20,7 @@ $$
 $$
 :::
 
-Now run the resampling algorithm @alg:lll-ksat of D4 Chapter 5 on $\varphi$. Draw all $16$ values with fair coins. While some clause is false, take the first false clause and draw new values for its three variables.
+Now run the resampling algorithm of D4 Chapter 5 (@alg:lll-ksat) on $\varphi$. Draw all $16$ values with fair coins. While some clause is false, take the first false clause and draw new values for its three variables.
 
 ::: example ex:alll-ring-run (A run by hand)
 We draw the bits with the generator `rand.NewPCG(2026, 50)` of Go. The values are written as a string $x_1 x_2 \dots x_{16}$.

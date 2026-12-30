@@ -8,7 +8,7 @@ This section recalls the local lemma and the algorithm of Moser and Tardos from 
 
 In the setting of @def:lll-resampling there are independent random variables $X_1, \dots, X_m$ and events $A_1, \dots, A_n$. The event $A_i$ is determined by the variables $X_v$ with $v \in S_i$, and $\Gamma(i)$ is the set of the $j \ne i$ with $S_j \cap S_i \ne \emptyset$. The event $A_j$ is near $A_i$ when $j \in \Gamma(i) \cup \{i\}$. For the ring formula the variables are $x_1, \dots, x_{16}$, the event $A_i$ is "$C_i$ is false", and $\Gamma(i) = \{i - 1, i + 1\}$, with the indices modulo $8$.
 
-The symmetric lemma @cor:lll-symmetric needs $e p (d + 1) \le 1$. Here $p = 1/8$ and $d = 2$, and $3e/8 \approx 1.019 > 1$, so it fails. The general lemma @thm:lll-general with the weights $x_i = 1/3$ holds, as in @ex:lll-ring-weights:
+The symmetric lemma (@cor:lll-symmetric) needs $e p (d + 1) \le 1$. Here $p = 1/8$ and $d = 2$, and $3e/8 \approx 1.019 > 1$, so it fails. The general lemma (@thm:lll-general) with the weights $x_i = 1/3$ holds, as in @ex:lll-ring-weights:
 
 $$
 x_i \prod_{j \in \Gamma(i)} (1 - x_j) = \frac{1}{3} \cdot \frac{4}{9} = \frac{4}{27} \approx 0.148 \ge \frac{1}{8}.

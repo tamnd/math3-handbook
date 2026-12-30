@@ -203,7 +203,8 @@ func TestSinkFreeCounts(t *testing.T) {
 		n     int
 		edges [][2]int
 		none  int
-	}{{"K4", 4, k4(), 32}, {"C4", 4, c4(), 2}, {"cube", 8, cube(), 962}} {
+		z1    int
+	}{{"K4", 4, k4(), 32, 32}, {"C4", 4, c4(), 2, 12}, {"cube", 8, cube(), 962, 2232}} {
 		none, only := SinkCounts(g.n, g.edges)
 		m := len(g.edges)
 		t.Logf("%s: %d sink-free of %d, only-sink counts %v", g.name, none, 1<<m, only)
@@ -229,16 +230,23 @@ func TestSinkFreeCounts(t *testing.T) {
 		}
 		et := new(big.Rat).Quo(sum, Q(adj, p, 0))
 		t.Logf("%s: mean resampled events by Theorem 13 of GJL: %v", g.name, et)
+		z1 := 0
+		for _, c := range only {
+			z1 += c
+		}
+		wantInt(t, g.name+" Z1", z1, g.z1)
+		want(t, g.name+" Z1/Z0", et, rq(int64(z1), int64(none)))
 	}
 }
 
 // Section 8.6: the exact law of partial rejection sampling.
 func TestPRSLaw(t *testing.T) {
 	for _, g := range []struct {
-		name  string
-		n     int
-		edges [][2]int
-	}{{"K4", 4, k4()}, {"C4", 4, c4()}} {
+		name           string
+		n              int
+		edges          [][2]int
+		rounds, events *big.Rat
+	}{{"K4", 4, k4(), rq(1, 1), rq(1, 1)}, {"C4", 4, c4(), rq(27, 5), rq(6, 1)}} {
 		in := SinkFree(g.n, g.edges)
 		law, rounds, events := Exact(in.Dom, in.Resample)
 		none, _ := SinkCounts(g.n, g.edges)
@@ -251,6 +259,8 @@ func TestPRSLaw(t *testing.T) {
 			want(t, g.name+" law", pr, w)
 		}
 		t.Logf("%s: mean rounds %v, mean resampled events %v", g.name, rounds, events)
+		want(t, g.name+" mean rounds", rounds, g.rounds)
+		want(t, g.name+" mean events", events, g.events)
 	}
 	// Two events that share a variable and can both happen: A1 = {X1 = 1}, A2 = {X1 = 1, X2 = 1}.
 	in := &Instance{Dom: []int{2, 2}, Vars: [][]int{{0}, {0, 1}}}
