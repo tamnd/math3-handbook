@@ -2768,6 +2768,8 @@ symbols:
     concept: partial-order
     volume: F1
     local:
+      - scope: A17/02-weyl-inequalities
+        meaning: 'B - A is positive semidefinite, for Hermitian matrices A and B'
       - scope: D13/01-chains-and-antichains
         meaning: 'for antichains A and B, each element of A is below or equal to some element of B, as A \preceq B'
       - meaning: is at most as large as, as in A \preceq B when there is an injection from A to B
@@ -3505,6 +3507,8 @@ symbols:
     concept: harmonic-series
     volume: D1
     local:
+      - scope: A17/02-weyl-inequalities
+        meaning: 'the real vector space of the Hermitian n by n matrices, as H_n'
       - scope: C3/10-arnoldi-lanczos
         meaning: the k by k upper Hessenberg matrix H_k = V_k^T A V_k of k Arnoldi steps
       - scope: C3/11-gmres
@@ -6211,6 +6215,8 @@ symbols:
     meaning: the survivor of the Josephus circle of n people, as J(n)
     volume: D11
     local:
+      - scope: A17/02-weyl-inequalities
+        meaning: 'the Hermitian matrix [[0, A], [A^*, 0]] of a matrix A, as J(A)'
       - scope: A14/04-priestley-duality
         meaning: 'the set of the join-irreducible elements of a finite lattice L, as J(L)'
       - scope: A14/02-modular-distributive-lattices
@@ -15965,6 +15971,8 @@ symbols:
     concept: shortest-vector-problem
     volume: C9
     local:
+      - scope: A17/02-weyl-inequalities
+        meaning: 'the i-th largest eigenvalue of a Hermitian matrix A, as \lambda_i(A)'
       - scope: D9/03-degree-and-sensitivity
         meaning: 'the eigenvalue number i of a real symmetric matrix, in decreasing order, as \lambda_i(A)'
       - scope: T8/09-subspace-theorem

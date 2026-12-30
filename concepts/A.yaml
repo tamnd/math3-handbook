@@ -10018,3 +10018,30 @@
     vi: [các toán tử lũy linh địa phương, lũy linh địa phương]
   home: A20/02-kac-moody-by-generators/06-kmal-serre
   prerequisites: [nilpotent-operator]
+- id: ky-fan-maximum-principle
+  term:
+    en: Ky Fan's maximum principle
+    vi: nguyên lý cực đại Ky Fan
+  home: A17/02-weyl-inequalities/02-wmin-ky-fan
+  prerequisites: [rayleigh-quotient, trace]
+- id: matrix-compression
+  term:
+    en: matrix compression
+    vi: phép nén ma trận
+  forms:
+    en: [compression, compressions]
+    vi: [phép nén]
+  home: A17/02-weyl-inequalities/04-wmin-interlacing
+  prerequisites: [self-adjoint-operator, orthogonal-projection]
+- id: inverse-interlacing
+  term:
+    en: inverse interlacing
+    vi: bài toán đan xen ngược
+  home: A17/02-weyl-inequalities/04-wmin-interlacing
+  prerequisites: [matrix-compression]
+- id: wielandt-minimax
+  term:
+    en: Wielandt's minimax principle
+    vi: nguyên lý minimax Wielandt
+  home: A17/02-weyl-inequalities/06-wmin-wielandt
+  prerequisites: [ky-fan-maximum-principle, rayleigh-quotient]
