@@ -86,7 +86,7 @@ Then $Ab = (0, 2, 1, 0)$, $A^2 b = (2, 0, 0, -4)$ and $A^3 b = (0, -2, -4, 0)$. 
 
 A push along the radius, with $b = e_2$, gives a pair that is not controllable. Here $w = (2, 0, 0, 1)$ satisfies $w^{\mathsf T} A = 0$ and $w^{\mathsf T} e_2 = 0$, so $2r + s'$ never changes, whatever the control does. Indeed, $(2r + s')' = 2r' + (-2r') = 0$. The rank of $\mathcal{C}(A, e_2)$ is $3$.
 
-Take the tangential push, and move the satellite along its orbit by the angle $1$: from rest to $x^1 = (0, 0, 1, 0)$. The least energy $(x^1)^{\mathsf T} W_T^{-1} x^1$, computed with Simpson's rule on our test machine, is about $1.0953 \times 10^4$ for $T = 1$, $80.02$ for $T = 2$ and $0.01960$ for $T = 6$. For short times the price grows like $T^{-7}$: from $T = 0.25$ to $T = 0.125$ it grows by the factor $128.1$, near $2^7 = 128$.
+Take the tangential push, and move the satellite along its orbit by the angle $1$: from rest to $x^1 = (0, 0, 1, 0)$. The least energy $(x^1)^{\mathsf T} W_T^{-1} x^1$, computed with the program `examples/C24/linsys`, is about $1.0953 \times 10^4$ for $T = 1$, $80.02$ for $T = 2$ and $0.01960$ for $T = 6$. For short times the price grows like $T^{-7}$: from $T = 0.25$ to $T = 0.125$ it grows by the factor $128.1$, near $2^7 = 128$.
 
 A long time is cheap here. A small push changes the radius of the orbit, and an orbit with another radius has another speed. With $u = 0$, the solution $r = c$, $s = -3ct/2$ shows this drift. The angle then moves by itself, and the thruster only starts and stops the drift. @fig:ctrb-energy compares the satellite with the double integrator.
 :::

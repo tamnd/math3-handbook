@@ -196,10 +196,10 @@ func CharPoly(a Rat) []*big.Rat {
 // ControllerForm returns the matrices S and A_c = S^{-1} A S of
 // thm:ctrb-companion for a controllable pair (A, b) with one input. The
 // columns of S are v_n = b and v_k = A v_{k+1} + a_{n-k} b. The value ok is
-// false when the pair is not controllable.
+// false when b has more than one column or the pair is not controllable.
 func ControllerForm(a, b Rat) (s, ac Rat, ok bool) {
 	n := len(a)
-	if RankRat(CtrbRat(a, b)) < n {
+	if len(b[0]) != 1 || RankRat(CtrbRat(a, b)) < n {
 		return nil, nil, false
 	}
 	coef := CharPoly(a)

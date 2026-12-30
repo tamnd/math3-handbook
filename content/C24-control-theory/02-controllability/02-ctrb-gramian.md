@@ -88,7 +88,7 @@ $$ u^*(t) = -\frac{12 (T - t)}{T^3} + \frac{6}{T^2} = \frac{6 (2t - T)}{T^3} . $
 The cart is pushed back at first and forward at the end. Check by @eq:ctrb-solution: $x_2(T) = \int_0^T u^* = 0$ and $x_1(T) = 1 + \int_0^T (T - s) u^*(s) \, ds = 1 - 1 = 0$. The least energy is $d^{\mathsf T} W_T^{-1} d = 12 / T^3$.
 :::
 
-Without an invertible $W_T$ the theorem fails, and so does the formula. Take $A = 0$ and $B = e_1$ in $\mathbb{R}^2$. Then $W_T = \operatorname{diag}(T, 0)$, and $R_T(0)$ is the axis of $x_1$. The second coordinate never moves, and no control steers $0$ to $e_2$.
+Without an invertible $W_T$ the formula has no meaning. For a $d$ in the image of $W_T$ the proof still works with any $v$ that has $W_T v = d$: then $u(t) = B^{\mathsf T} e^{A^{\mathsf T}(T - t)} v$ is the only control of least energy, up to a null set, and this energy is $d^{\mathsf T} v$. For a $d$ outside the image, no control works. Take $A = 0$ and $B = e_1$ in $\mathbb{R}^2$. Then $W_T = \operatorname{diag}(T, 0)$, and $R_T(0)$ is the axis of $x_1$. The second coordinate never moves, and no control steers $0$ to $e_2$.
 
 ::: check chk:ctrb-gramian
 1. For $x' = u$ in $\mathbb{R}^1$, compute $W_T$, the control $u^*$ that steers $0$ to $1$, and its energy.

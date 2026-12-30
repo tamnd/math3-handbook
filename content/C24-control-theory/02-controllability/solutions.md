@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:ctrb-decomposition
 1. The pair is already in the form @eq:ctrb-decomposition with $A_{11} = 1$, $A_{12} = 0$, $A_{22} = 2$ and $B_1 = 1$. The control misses the mode $x_2(t) = e^{2t} x_2(0)$.
-2. The only eigenvalue is $\lambda = 0$, and $[-A, e_1] = \begin{bmatrix} 0 & -1 & 1 \\ 0 & 0 & 0 \end{bmatrix}$ has rank $1$. The vector $q = e_2$ has $q^{\mathsf T} A = 0$ and $q^{\mathsf T} e_1 = 0$.
+2. The only eigenvalue is $\lambda = 0$, and $[-A, e_1] = \begin{bmatrix} 0 & -1 & 1 \\ 0 & 0 & 0 \end{bmatrix}$ has rank $1$. The row $q = e_2^{\mathsf T}$ has $qA = 0$ and $q e_1 = 0$.
 3. With $K = (k_1, k_2)$ the matrix $A + bK$ has the characteristic polynomial $s^2 - k_2 s - k_1$. So $K = (-1, -2)$. The new pair is controllable by @prop:ctrb-generic.
 :::
 
@@ -132,7 +132,7 @@ If a control with $\int |u|^2 \le 1$ steers $0$ to $x$, then @thm:ctrb-energy wi
 :::
 
 ::: solution exr:ctrb-positive-control
-Since $u \ge 0$, $x_2$ never decreases. If $x(T) = 0$, then $x_2 \le 0$ on $[0, T]$, and $x_1(0) = -\int_0^T x_2 \ge 0$. If $x_2(0) = 0$, then $x_2 = 0$ throughout, so $x_1$ is constant and $x(0) = 0$. Let $x_2(0) = -c < 0$. Then $x_2(t) \le -c + t$ and $x_2(t) \le 0$, so $x_1(0) = \int_0^T (-x_2) \ge \int_0^c (c - t) \, dt = c^2/2$. Conversely, for $x_1(0) \ge c^2/2$, let $u = 0$ for the time $\tau = (x_1(0) - c^2/2)/c$ and then $u = 1$ for the time $c$. This ends at $0$. @thm:ctrb-bounded needs $U = [-1, 1]^m$; here $0$ is not an interior point of $U$, and $u \mapsto -u$ does not preserve $U$.
+Since $u \ge 0$, $x_2$ never decreases. If $x(T) = 0$, then $x_2 \le 0$ on $[0, T]$, and $x_1(0) = -\int_0^T x_2 \ge 0$. If $x_2(0) = 0$, then $x_2 = 0$ throughout, so $x_1$ is constant and $x(0) = 0$. Let $x_2(0) = -c < 0$. Then $x_2(t) \le -c + t$ and $x_2(t) \le 0$. From $0 = x_2(T) \le -c + T$ we get $T \ge c$, so $x_1(0) = \int_0^T (-x_2) \ge \int_0^c (c - t) \, dt = c^2/2$. Conversely, for $x_1(0) \ge c^2/2$, let $u = 0$ for the time $\tau = (x_1(0) - c^2/2)/c$ and then $u = 1$ for the time $c$. This ends at $0$. @thm:ctrb-bounded needs $U = [-1, 1]^m$; here $0$ is not an interior point of $U$, and $u \mapsto -u$ does not preserve $U$.
 :::
 
 ::: solution exr:ctrb-polynomial-control
@@ -141,7 +141,7 @@ Since $u \ge 0$, $x_2$ never decreases. If $x(T) = 0$, then $x_2 \le 0$ on $[0, 
 :::
 
 ::: solution exr:ctrb-lean-rank
-Since $(S^{-1} A S)(S^{-1} B) = S^{-1} A B$, the new matrix is $[S^{-1} B, S^{-1} AB] = S^{-1} [B, AB]$, and an invertible factor does not change the rank. On our test machine Lean accepts this proof.
+Since $(S^{-1} A S)(S^{-1} B) = S^{-1} A B$, the new matrix is $[S^{-1} B, S^{-1} AB] = S^{-1} [B, AB]$, and an invertible factor does not change the rank. Lean with Mathlib accepts this proof.
 
 ```lean
 import Mathlib
