@@ -1,0 +1,20 @@
+code: G27
+title: Dimension and Continua
+slug: dimension-and-continua
+level: graduate
+budget: 350
+prerequisites: [G5]
+lean_lib: G27
+chapters:
+  - 01-peano-curves
+  - 02-paracompact-spaces
+  - 03-stone-cech-compactification
+  - 04-covering-dimension
+  - 05-inductive-dimensions
+  - 06-dimension-of-euclidean-space
+  - 07-menger-nobeling
+  - 08-cohomological-dimension
+  - 09-absolute-retracts
+  - 10-indecomposable-continua
+  - 11-homogeneous-continua
+  - 12-hilbert-cube-torunczyk

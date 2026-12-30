@@ -1,0 +1,6 @@
+# The labels of figs/F12/f12-eucl-exhaustion.py in Vietnamese.
+'$4\text{ sides}$': '$4\text{ cạnh}$'
+'$8\text{ sides}$': '$8\text{ cạnh}$'
+'$16\text{ sides}$': '$16\text{ cạnh}$'
+alt:
+  f12-eucl-exhaustion: "Ba bản sao của một hình tròn nằm cạnh nhau. Trong hình thứ nhất có một hình vuông nội tiếp, trong hình thứ hai có một hình bát giác và trong hình thứ ba có một hình 16 cạnh, mỗi đa giác được tô màu. Các phần của hình tròn nằm ngoài đa giác, mà bước tiếp theo cắt bớt, vẫn để trắng, và chúng nhỏ dần từ trái sang phải."

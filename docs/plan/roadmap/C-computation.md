@@ -558,7 +558,7 @@ level: graduate
 prereqs: [N10, C4, P4]
 pages: 450
 msc: [93B, 93C, 93D, 93E, 49K, 49L]
-status: planned
+status: writing
 ```
 
 **Why read it.** Control theory asks how to steer a system to a goal and keep it there despite noise. This volume treats linear systems, stability, optimal control, filtering and nonlinear controllability, and ends with the control of PDEs.

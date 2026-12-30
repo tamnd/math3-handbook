@@ -1,0 +1,13 @@
+key: tsuchimoto2005
+type: article
+authors: [Yoshifumi Tsuchimoto]
+title: Endomorphisms of Weyl algebra and p-curvatures
+journal: Osaka Journal of Mathematics
+volume: 42
+number: 2
+year: 2005
+pages: 435-452
+doi: 10.18910/7472
+url: https://doi.org/10.18910/7472
+open: true
+note: Over a field of characteristic 0, Proposition 7.2(2) lists as known that the Dixmier conjecture for A_n implies the Jacobian conjecture in dimension n (with van den Essen as the reference), and Corollary 7.3 proves that the Jacobian conjecture in dimension 2n implies the Dixmier conjecture for A_n, by reduction to positive characteristic. Checked in the PDF of the Osaka repository on 2026-12-29.

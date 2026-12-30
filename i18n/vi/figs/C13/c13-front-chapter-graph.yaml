@@ -1,0 +1,17 @@
+# The labels of figs/C13/c13-front-chapter-graph.py in Vietnamese.
+'1 Integration': '1 Tích phân'
+'2 Sampling': '2 Lấy mẫu'
+'3 Variance': '3 Phương sai'
+'4 Importance': '4 Mẫu quan trọng'
+'5 Quasi-random': '5 Tựa ngẫu nhiên'
+'6 General chains': '6 Xích tổng quát'
+'7 Metropolis': '7 Metropolis'
+'8 Convergence': '8 Hội tụ'
+'9 Gradients': '9 Gradient'
+'10 Particles': '10 Hạt'
+'11 Multilevel': '11 Đa mức'
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+alt:
+  c13-front-chapter-graph: "Mười một ô, mỗi chương của cuốn sách một ô, ghi số của chương, một tiêu đề ngắn và phần chứa chương. Các ô của cùng một phần có cùng một màu. Chúng đứng trong năm cột và ba hàng. Cột thứ nhất có 2 ở trên 1. Cột thứ hai có 3, 4 và 5 từ trên xuống dưới. Cột thứ ba chỉ có 10, ở hàng giữa. Cột thứ tư có 6, 7 và 9 từ trên xuống dưới, và cột thứ năm có 8 ở hàng giữa và 11 ở dưới nó. Ô của Chương 8, chương chứa cột mốc, có khung dày. Các mũi tên đi từ 1 lên 3, sang phải tới 4 và xuống 5, và từ 4 sang phải tới 10. Các mũi tên đi từ 6 xuống 7, từ 7 xuống 9, từ 7 sang phải tới 8 và từ 7 sang trái tới 10. Không có mũi tên nào chạm vào 2 hoặc 11."
