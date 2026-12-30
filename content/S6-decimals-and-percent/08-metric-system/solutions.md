@@ -61,7 +61,7 @@ The pencil is 63 mm or 6.3 cm. The leaf starts at 10 mm and ends at 48 mm, so it
 :::
 
 ::: solution exr:metric-order
-In centimetres the lengths are 120, 105, 115, 90 and 130. So the order is 0.9 m, 105 cm, 1150 mm, 1.2 m, 1 m and 3 dm.
+In centimetres the lengths are 120, 105, 115, 90 and 130. So the order is 0.9 m, 105 cm, 1150 mm, 1.2 m, 1 m 3 dm.
 :::
 
 ::: solution exr:metric-relay
