@@ -24,8 +24,8 @@ Three objects describe the starts that the output cannot tell apart. The observa
 $$ \mathcal{O}(C, A) = \begin{bmatrix} C \\ CA \\ \vdots \\ CA^{n-1} \end{bmatrix} . $$ {#eq:obsv-matrix}
 Its kernel $N(C, A) = \ker \mathcal{O}(C, A)$ is the **unobservable subspace** of the pair. For $T > 0$ the **observability Gramian** is the $n \times n$ matrix
 $$ M_T = \int_0^T e^{A^{\mathsf T} t} C^{\mathsf T} C e^{At} \, dt . $$ {#eq:obsv-gramian}
-The integrand is continuous, so $M_T$ exists, and it is symmetric. Since $(e^{At})^{\mathsf T} = e^{A^{\mathsf T} t}$,
-$$ z^{\mathsf T} M_T z = \int_0^T \bigl| C e^{At} z \bigr|^2 \, dt \ge 0 \qquad \text{for all } z \in \mathbb{R}^n , $$ {#eq:obsv-gramian-form}
+The integrand is continuous, so $M_T$ exists, and it is symmetric. Since $(e^{At})^{\mathsf T} = e^{A^{\mathsf T} t}$, each $z \in \mathbb{R}^n$ satisfies
+$$ z^{\mathsf T} M_T z = \int_0^T \bigl| C e^{At} z \bigr|^2 \, dt \ge 0 , $$ {#eq:obsv-gramian-form}
 so $M_T$ is [[positive-semidefinite|positive semidefinite]].
 
 ## The rank test
@@ -55,8 +55,8 @@ Step 1: $\ker M_T = K_T$. Let $M_T z = 0$. Then $z^{\mathsf T} M_T z = 0$, and b
 $$ w^{\mathsf T} M_T z = \int_0^T \bigl( C e^{At} w \bigr)^{\mathsf T} C e^{At} z \, dt = 0 , $$
 so $M_T z = 0$.
 
-Step 2: $K_T = \ker \mathcal{O}(C, A)$. Let $z \in K_T$ and put $g(t) = C e^{At} z$. By @prop:lsys-exp-derivative, $g$ has the derivatives $g^{(k)}(t) = C A^k e^{At} z$, and they are continuous. Since $g = 0$ on $[0, T]$, all derivatives vanish on $(0, T)$. Let $t \to 0$: by continuity $C A^k z = 0$ for each $k \ge 0$, and in particular for $k \le n - 1$. Conversely, let $CA^k z = 0$ for $k = 0, \dots, n - 1$. By the theorem of Cayley and Hamilton (@thm:minp-cayley-hamilton), $A^n$ is a linear combination of $I, A, \dots, A^{n-1}$. Multiply by $A$ again and again: each power $A^k$ with $k \ge n$ is such a combination too. So $C A^k z = 0$ for all $k \ge 0$, and
-$$ C e^{At} z = \sum_{k=0}^{\infty} \frac{t^k}{k!} C A^k z = 0 \qquad \text{for all } t \in \mathbb{R} . $$
+Step 2: $K_T = \ker \mathcal{O}(C, A)$. Let $z \in K_T$ and put $g(t) = C e^{At} z$. By @prop:lsys-exp-derivative, $g$ has the derivatives $g^{(k)}(t) = C A^k e^{At} z$, and they are continuous. Since $g = 0$ on $[0, T]$, all derivatives vanish on $(0, T)$. Let $t \to 0$: by continuity $C A^k z = 0$ for each $k \ge 0$, and in particular for $k \le n - 1$. Conversely, let $CA^k z = 0$ for $k = 0, \dots, n - 1$. By the theorem of Cayley and Hamilton (@thm:minp-cayley-hamilton), $A^n$ is a linear combination of $I, A, \dots, A^{n-1}$. Multiply by $A$ again and again: each power $A^k$ with $k \ge n$ is such a combination too. So $C A^k z = 0$ for all $k \ge 0$, and each $t \in \mathbb{R}$ gives
+$$ C e^{At} z = \sum_{k=0}^{\infty} \frac{t^k}{k!} C A^k z = 0 . $$
 So $z \in K_T$. This proves @eq:obsv-kernels. The middle set does not depend on $T$, so the three sets are the same for each $T > 0$.
 
 Step 3: the largest invariant subspace. Write $N = N(C, A)$. The first block of $\mathcal{O}(C, A)$ is $C$, so $N \subseteq \ker C$. Let $z \in N$. Step 2 showed that $CA^k z = 0$ for all $k \ge 0$. Then $C A^k (Az) = C A^{k+1} z = 0$ for all $k$, so $Az \in N$, and $N$ is invariant under $A$. Now let $V$ be a subspace with $AV \subseteq V$ and $V \subseteq \ker C$. For $z \in V$ each $A^k z$ is in $V$, so $C A^k z = 0$, and $z \in N$. So $V \subseteq N$.
