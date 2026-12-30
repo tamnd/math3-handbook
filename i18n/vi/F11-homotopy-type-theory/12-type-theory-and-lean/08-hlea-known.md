@@ -1,7 +1,7 @@
 ---
 title: "Các hệ khác, và bản đồ của cuốn sách"
 source: content/F11-homotopy-type-theory/12-type-theory-and-lean/08-hlea-known.md
-source_hash: "7fbad473"
+source_hash: "51f1791d"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,17 +37,17 @@ Các kết quả chính của Chương 1 đến 11, được sắp xếp theo c�
 - *Tính ngoại diên của hàm.* Đó là @thm:uafe-equivalence-property, @thm:ntyp-closure trong các phần về kiểu Π, @thm:hits-circle-universal, @thm:hits-pushout-universal và @thm:trnc-join-connectivity.
 - *Tính đơn trị.* Đó là @thm:uafe-funext, @prop:uafe-universe-not-set, @thm:ntyp-type-of-types, @prop:hits-loop-nontrivial, @thm:hits-flattening, @thm:trnc-image-factorization, @thm:trnc-quotient-effective, @thm:scir-loops, @thm:scir-bouquet, @thm:hfib-coverings, @thm:hfib-long-exact, @thm:hfib-hopf, @thm:freu-freudenthal, @thm:freu-spheres và @cor:sipr-groups.
 
-The pattern has a reason. Read the rules of this book in Lean, with `Ident` as the identity type. Then every type is a set. The rules of Chapters 1 and 2 hold, with one exception that we name below. Function extensionality holds too, and the rules of Chapters 6 and 7 hold in a collapsed form.
+Quy luật này có một lý do. Hãy đọc các quy tắc của cuốn sách này trong Lean, với `Ident` là kiểu đồng nhất. Khi đó mọi kiểu là một tập hợp. Các quy tắc của Chương 1 và 2 đúng, với một ngoại lệ mà ta nêu tên dưới đây. Tính ngoại diên của hàm cũng đúng, và các quy tắc của Chương 6 và 7 đúng ở một dạng thu gọn.
 
-- *The circle.* Read it as `Unit`, with `base := ()` and `loop := refl`. For a family $P$ over `Unit` and $b : P(\mathrm{base})$, the function with the value $b$ gives circle induction. Its rule for $\mathrm{loop}$ asks for a path between two elements of one type `Ident x y`, so it holds by @prop:hlea-own-identity and `Ident.ofEq`.
-- *Pushouts.* Read them as the quotients of @exr:hlea-set-pushout. The induction principle is that of the quotient, `Quot.rec`. It asks for the condition on $\mathrm{glue}$ as an equation `Eq`, and `Ident.toEq` turns the given paths into such equations. On a class `Quot.mk` it computes by definition, so the rules for $\mathrm{inl}$ and $\mathrm{inr}$ stay judgements. The rule for $\mathrm{glue}$ holds as for the circle. Suspensions, joins and coequalizers are pushouts.
-- *Truncations.* For $n \ge 0$ read $\lVert A \rVert_n$ as $A$, which is a set and so an $n$-type. Read $\lVert A \rVert_{-1}$ as the quotient of $A$ by the relation that always holds. Any two of its elements are equal, by `Quot.ind` and `Quot.sound`, so it is a proposition. Here `Quot.rec` asks that certain elements of a type $P(z)$ are equal. They are, since the rule is for families of propositions.
+- *Đường tròn.* Hãy đọc nó là `Unit`, với `base := ()` và `loop := refl`. Với một họ $P$ trên `Unit` và $b : P(\mathrm{base})$, hàm có giá trị $b$ cho phép quy nạp trên đường tròn. Quy tắc của nó cho $\mathrm{loop}$ đòi hỏi một đường giữa hai phần tử của một kiểu `Ident x y`, nên nó đúng theo @prop:hlea-own-identity và `Ident.ofEq`.
+- *Các đối tích thớ.* Hãy đọc chúng là các thương của @exr:hlea-set-pushout. Nguyên lý quy nạp là nguyên lý của thương, `Quot.rec`. Nó đòi hỏi điều kiện trên $\mathrm{glue}$ dưới dạng một đẳng thức `Eq` dọc theo `Quot.sound`, cho mỗi cặp có quan hệ với nhau. Các đường đã cho sinh ra các đẳng thức này nhờ `Ident.toEq`, vì phép vận chuyển dọc theo `Ident.ofEq h` trùng với phép vận chuyển dọc theo `h`. Trên một lớp `Quot.mk` nó tính theo định nghĩa, nên các quy tắc cho $\mathrm{inl}$ và $\mathrm{inr}$ vẫn là các phán đoán. Quy tắc cho $\mathrm{glue}$ đúng như đối với đường tròn. Các phép treo, các phép nối và các bộ đối cân bằng là các đối tích thớ.
+- *Các phép chặt cụt.* Với $n \ge 0$, hãy đọc $\lVert A \rVert_n$ là $A$, vốn là một tập hợp và do đó là một $n$-kiểu. Hãy đọc $\lVert A \rVert_{-1}$ là thương của $A$ theo quan hệ luôn đúng. Hai phần tử bất kỳ của nó bằng nhau, theo `Quot.ind` và `Quot.sound`, nên nó là một mệnh đề. Ở đây `Quot.rec` đòi hỏi rằng một số phần tử nhất định của một kiểu $P(z)$ bằng nhau. Chúng bằng nhau, vì quy tắc này áp dụng cho các họ các mệnh đề.
 
-The exception is about universes. In this book they are cumulative: a type of $\mathcal{U}_0$ is also a type of $\mathcal{U}_1$ (@sec:mltt-universes). In Lean a type `A : Type` is not a type of `Type 1`, and `ULift A` is a new type. So a proof that uses cumulativity, as Chapter 5 does for excluded middle, need not be a proof in Lean as it stands. About such proofs this reading says nothing.
+Ngoại lệ liên quan tới các vũ trụ. Trong cuốn sách này chúng là tích lũy: một kiểu của $\mathcal{U}_0$ cũng là một kiểu của $\mathcal{U}_1$ (@sec:mltt-universes). Trong Lean, một kiểu `A : Type` không là một kiểu của `Type 1`, và `ULift A` là một kiểu mới. Vì vậy một chứng minh dùng tính tích lũy, như Chương 5 làm cho luật bài trung, không nhất thiết là một chứng minh trong Lean đúng như nó được viết. Về những chứng minh như vậy, cách đọc này không nói gì.
 
-Now take a proof that uses only function extensionality and the rules of Chapters 1, 2, 6 and 7 without cumulativity. Read in Lean, it is a proof there. So it cannot show that some loop is different from $\mathrm{refl}$, by @prop:hlea-own-identity, unless Lean itself has a contradiction.
+Bây giờ hãy lấy một chứng minh chỉ dùng tính ngoại diên của hàm và các quy tắc của Chương 1, 2, 6 và 7, mà không dùng tính tích lũy. Khi được đọc trong Lean, nó là một chứng minh ở đó. Vì vậy nó không thể chỉ ra rằng một vòng nào đó khác $\mathrm{refl}$, theo @prop:hlea-own-identity, trừ khi bản thân Lean có một mâu thuẫn.
 
-In this book each theorem that finds such a loop uses univalence. The code of the circle in Chapter 8 is a family of types that turns by $\mathrm{succ}$, and univalence makes the turn a path. This family gives $\pi_1(S^1) \cong \mathbb{Z}$. From this group the Hopf fibration gives $\pi_2(S^2) \cong \mathbb{Z}$, and then the theorem of Freudenthal gives the groups $\pi_n(S^n)$ for $n \ge 3$.
+Trong cuốn sách này, mỗi định lý tìm ra một vòng như vậy đều dùng tính đơn trị. Họ mã của đường tròn trong Chương 8 là một họ kiểu xoay theo $\mathrm{succ}$, và tính đơn trị biến phép xoay đó thành một đường. Họ này cho $\pi_1(S^1) \cong \mathbb{Z}$. Từ nhóm này, phân thớ Hopf cho $\pi_2(S^2) \cong \mathbb{Z}$, và sau đó định lý Freudenthal cho các nhóm $\pi_n(S^n)$ với $n \ge 3$.
 
 ## Những gì bạn chứng minh được bây giờ, và những gì còn mở
 
