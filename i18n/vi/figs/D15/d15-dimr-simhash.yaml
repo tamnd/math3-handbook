@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-dimr-simhash.py in Vietnamese.
+alt:
+  d15-dimr-simhash: "Một đường tròn quanh gốc tọa độ với hai mũi tên đi ra từ gốc: x chỉ sang phải và y chỉ lên trên và sang phải, hợp với x góc theta. Một đường thẳng đứng nét đứt qua gốc là biên của nửa mặt phẳng của x, và một đường nét đứt trực giao với y là biên của nửa mặt phẳng của y. Hai hình quạt đối nhau của hình tròn nằm giữa hai đường nét đứt được tô bóng, một ở phía trên bên trái và một ở phía dưới bên phải; mỗi hình quạt có góc theta."

@@ -11,7 +11,7 @@ title: Summary
 - For the cubic field $K = \mathbb{Q}(\theta)$ with $\theta^3 + \theta^2 - 2\theta - 1 = 0$ and $\sigma(\theta) = \theta^2 - 2$, every norm has $v_2$ a multiple of $3$. So $(K/\mathbb{Q}, \sigma, 2)$ is a division algebra of dimension $9$ over $\mathbb{Q}$ (@prop:divr-degree-three).
 - The twisted Laurent series $K((t; \sigma))$ form a division ring. For $\sigma$ of order $n$ it is a cyclic algebra of degree $n$ over its center $F((t^n))$. For $\sigma$ of infinite order its center is $F$ and it has infinite dimension (@prop:divr-laurent).
 - In characteristic $\neq 2$ the cyclic algebras of degree $2$ are the quaternion algebras, and every central division algebra of degree $2$ is one (@prop:divr-degree-two). Wedderburn proved that every central division algebra of degree $3$ is cyclic (@thm:divr-wedderburn-cubic, stated).
-- Amitsur found division algebras that are not crossed products (@thm:divr-amitsur-noncrossed, stated). Over number fields every central division algebra is cyclic. Whether every division algebra of prime degree $p \geq 7$ is cyclic was open on 2026-12-30.
+- Amitsur found division algebras that are not crossed products (@thm:divr-amitsur-noncrossed, stated). Over number fields every central division algebra is cyclic. We know no answer on 2026-12-30 to the question whether every division algebra of prime degree $p \geq 7$ is cyclic.
 
 ## Symbols
 

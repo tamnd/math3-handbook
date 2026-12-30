@@ -49,7 +49,7 @@ is an automorphism of $K$ of order $n$. Let $F$ be its fixed field. By @prop:div
 ::: example ex:divr-laurent-inverse (Two inverses)
 In any $K((t; \sigma))$ the element $t$ commutes with itself, so $(1 - t)^{-1} = 1 + t + t^2 + \cdots$, as for ordinary series. Now let $K = \mathbb{C}$ and $\sigma$ complex conjugation, so $n = 2$, and the center is $\mathbb{R}((t^2))$. Since $(it)(it) = i \, \sigma(i) \, t^2 = t^2$,
 $$ (1 - it)(1 + it) = 1 - t^2 , \qquad (1 - it)^{-1} = (1 + it)(1 + t^2 + t^4 + \cdots) , $$
-because $1 - t^2$ is central. The tests in `examples/A18/cyclic` check both products with $1 - it$ up to $t^{20}$.
+because $1 - t^2$ is central. A test in `examples/A18/cyclic` checks both products with $1 - it$ up to $t^{20}$.
 :::
 
 ::: check chk:divr-laurent

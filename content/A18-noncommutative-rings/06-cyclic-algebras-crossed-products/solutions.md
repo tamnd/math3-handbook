@@ -110,7 +110,7 @@ Write $J = \alpha + \beta t$ with $\alpha, \beta \in L$. Then $J i = \alpha i - 
 $$ J^2 = \beta \, t \beta \, t = \beta \, \sigma(\beta) \, s = (\beta_1^2 + \beta_2^2) \, s . $$
 So $J^2 = -1$ gives $\beta_1^2 + \beta_2^2 = -s^{-1}$. Here $\beta \neq 0$. The nonzero ones among $\beta_1^2$ and $\beta_2^2$ have even orders and positive leading coefficients, so no cancellation occurs. So $\beta_1^2 + \beta_2^2$ has an even order, the smallest of these orders. But $-s^{-1}$ has order $-1$. This contradiction shows that $D$ contains no copy of $\mathbb{H}$.
 
-A checker looks at the step $I = i$: it needs that $Z[I]$ is a field isomorphic to $L$.
+The step $I = i$ needs the fact that $Z[I]$ is a field isomorphic to $L$.
 :::
 
 ::: solution exr:divr-square-element
@@ -156,7 +156,7 @@ For $K = \mathbb{Q}(i)$ one finds $e = \tfrac12 (1 \otimes 1 - i \otimes i)$. Th
 :::
 
 ::: solution exr:divr-finite-field
-By @thm:divr-crossed-product, $A = (K, G, c)$ is central simple over $F$ of dimension $n^2$, and by @thm:artw-wedderburn $A \cong M_r(D)$ with a division ring $D$. Since $A$ is finite, $D$ is finite, and by Wedderburn's little theorem (A6, @thm:csa-little-wedderburn) $D$ is a field. The center of $M_r(D)$ is $D$, and the center of $A$ is $F$, so $D \cong F$ and $\dim_F D = 1$. So $n^2 = r^2$, $r = n$ and $A \cong M_n(F)$.
+By @thm:divr-crossed-product, $A = (K, G, c)$ is central simple over $F$ of dimension $n^2$, and by Wedderburn's theorem (A6, @thm:artw-wedderburn) $A \cong M_r(D)$ with a division ring $D$. Since $A$ is finite, $D$ is finite, and by Wedderburn's little theorem (A6, @thm:csa-little-wedderburn) $D$ is a field. The center of $M_r(D)$ is $D$, and the center of $A$ is $F$, so $D \cong F$ and $\dim_F D = 1$. So $n^2 = r^2$, $r = n$ and $A \cong M_n(F)$.
 :::
 
 ::: solution exr:divr-reduced-norm

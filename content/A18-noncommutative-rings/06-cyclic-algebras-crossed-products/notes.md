@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-L. E. Dickson defined cyclic algebras in an abstract in the Bulletin of the American Mathematical Society for 1905 and 1906, as A. A. Albert reports in his memoir of Dickson [@albert1955]. In 1906 Dickson published a paper on linear algebras in which division is always uniquely possible [@dickson1906], and in 1914 he returned to associative algebras and their link with abelian equations [@dickson1914]. In the same year J. H. M. Wedderburn studied a type of primitive algebra [@wedderburn1914]; this paper is the usual source for part 2 of @thm:divr-norm-criterion. In 1921 Wedderburn proved that every division algebra of degree $3$ is cyclic [@wedderburn1921].
+L. E. Dickson defined cyclic algebras in an abstract in volume 12 (1905 to 1906) of the Bulletin of the American Mathematical Society, as A. A. Albert reports in his memoir of Dickson [@albert1955]. In 1906 Dickson published a paper on linear algebras in which division is always uniquely possible [@dickson1906]. In 1914 he returned to associative algebras and their link with abelian equations [@dickson1914]. In the same year J. H. M. Wedderburn studied a type of primitive algebra [@wedderburn1914]; this paper is the usual source for part 2 of @thm:divr-norm-criterion. In 1921 Wedderburn proved that every division algebra of degree $3$ is cyclic [@wedderburn1921].
 
-E. Noether built the theory of crossed products and splitting fields with modules in her paper of 1933 [@noether1933]. In 1932 R. Brauer, H. Hasse and E. Noether proved that every central division algebra over a number field is cyclic [@brauerhassenoether1932], and A. A. Albert and H. Hasse published a determination of all such algebras [@alberthasse1932]. S. A. Amitsur found the first noncrossed products in 1972 [@amitsur1972].
+E. Noether built the theory of crossed products and splitting fields with modules in her paper of 1933 [@noether1933]. @sec:divr-next gives the results of 1932 on number fields and Amitsur's noncrossed products of 1972.
 
 ## Where it goes
 

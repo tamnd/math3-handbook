@@ -2,7 +2,7 @@
 title: Cyclic algebras
 ---
 
-When $G$ is cyclic, a crossed product has one generator $u$ with $u^n = b$ in the base field. Whether it is a division algebra depends on whether $b$ and its powers are norms.
+When $G$ is cyclic, a crossed product has one generator $u$ with $u^n = b$ in the base field. Norms from $K$ decide when it is a matrix algebra, and they give a test for a division algebra.
 
 ## The definition
 
@@ -11,7 +11,7 @@ Let $K$ be a field, $\sigma$ an automorphism of $K$ of order $n$, $G = \{1, \sig
 $$ u a = \sigma(a) u \quad (a \in K), \qquad u^n = b . $$ {#eq:divr-cyclic-rules}
 :::
 
-By @sec:divr-factor-sets these rules hold, and by @thm:divr-crossed-product the algebra is central simple over $F$ of dimension $n^2$. For $n = 1$ we have $K = F$ and $(F/F, 1, b) = F$, with $u = b$. Chapter 2 gives a second view. The product @eq:oreq-skew-product defines a ring $K[t; \sigma]$ for every field $K$ with an automorphism $\sigma$, by the same proof. In it the element $t^n - b$ commutes with $t$ and with $K$, since $\sigma^n = 1$, so the left ideal that it generates is two-sided. Division by the monic $t^n - b$, as in part 1 of @prop:oreq-one-sided, shows that the quotient has the basis $1, t, \dots, t^{n-1}$ over $K$. So $(K/F, \sigma, b) \cong K[t; \sigma] / (t^n - b)$, with $u$ the class of $t$.
+By @sec:divr-factor-sets these rules hold, and by @thm:divr-crossed-product the algebra is central simple over $F$ of dimension $n^2$. For $n = 1$ we have $K = F$ and $(F/F, 1, b) = F$; here we put $u = b$, not $u = u_1$. Chapter 2 gives a second view. The product @eq:oreq-skew-product defines a ring $K[t; \sigma]$ for every field $K$ with an automorphism $\sigma$, by the same proof. In it the element $t^n - b$ commutes with $t$ and with $K$, since $\sigma^n = 1$, so the left ideal that it generates is two-sided. Division by the monic $t^n - b$, as in part 1 of @prop:oreq-one-sided, shows that the quotient has the basis $1, t, \dots, t^{n-1}$ over $K$. So $(K/F, \sigma, b) \cong K[t; \sigma] / (t^n - b)$, with $u$ the class of $t$.
 
 ::: example ex:divr-hamilton (The quaternions are cyclic)
 Let $\sigma$ be complex conjugation on $\mathbb{C}$. It has order $2$, and its fixed field is $\mathbb{R}$. The algebra $(\mathbb{C}/\mathbb{R}, \sigma, -1)$ has the basis $1, i, u, iu$ over $\mathbb{R}$, with $u^2 = -1$ and $u i = -i u$. So it is $\mathbb{H}$, with $u = j$ and $iu = k$.
@@ -48,9 +48,9 @@ Let $A = (K/F, \sigma, b)$, where $\sigma$ has order $n$.
 ::: proof
 *Part 1, first half.* Let $b = N(c)$. By @eq:divr-change-b with $c^{-1}$, $A \cong (K/F, \sigma, 1)$. The factor set $c_1$ is the constant $1$, so $A \cong M_n(F)$ by @prop:divr-split.
 
-*A simple module.* The algebra $A$ is simple of finite dimension, so it is left Artinian, and $A \cong M_r(D)$ for a division ring $D$ by @thm:artw-wedderburn. The center $F$ of $A$ goes to the center of $M_r(D)$, which consists of the scalar matrices with entries in the center of $D$. So $D$ is an algebra over $F$. Let $d = \dim_F D$. Then $n^2 = r^2 d$. Let $V = D^r$, the columns, a left module over $M_r(D)$ and so over $A$. Then $\dim_F V = r d = n^2 / r$. Since $K \subseteq A$, the module $V$ is a vector space over $K$, and by the tower law its dimension is
+*A simple module.* The algebra $A$ is simple of finite dimension, so it is left Artinian, and $A \cong M_r(D)$ for a division ring $D$ by Wedderburn's theorem (A6, @thm:artw-wedderburn). The center $F$ of $A$ goes to the center of $M_r(D)$, which consists of the scalar matrices with entries in the center of $D$. So $D$ is an algebra over $F$. Let $d = \dim_F D$. Then $n^2 = r^2 d$. Let $V = D^r$, the columns, a left module over $M_r(D)$ and so over $A$. Then $\dim_F V = r d = n^2 / r$. Since $K \subseteq A$, the module $V$ is a vector space over $K$, and by the tower law its dimension is
 $$ m = \dim_K V = \frac{\dim_F V}{[K : F]} = \frac{n}{r} . $$
-So $m = n$ exactly when $r = 1$, that is, when $A$ is a division algebra. And $m = 1$ exactly when $r = n$ and $d = 1$, that is, when $A \cong M_n(F)$; here the uniqueness of $r$ in @thm:artw-wedderburn gives one direction.
+So $m = n$ exactly when $r = 1$, that is, when $A$ is a division algebra. And $m = 1$ exactly when $r = n$ and $d = 1$, that is, when $A \cong M_n(F)$; here the uniqueness of $r$ in that theorem gives one direction.
 
 *The matrix of $u$.* Let $v_1, \dots, v_m$ be a basis of $V$ over $K$, and let $U \in M_m(K)$ be the matrix with $u v_j = \sum_i U_{ij} v_i$. For $x = \sum_j x_j v_j$ with $x_j \in K$, the rule $u x_j = \sigma(x_j) u$ gives
 $$ u x = \sum_j \sigma(x_j) \, u v_j = \sum_i \Bigl( \sum_j U_{ij} \, \sigma(x_j) \Bigr) v_i . $$
@@ -69,12 +69,12 @@ $$ b = (b^i)^s (b^n)^t = N(a)^s \, N(b)^t = N(a^s b^t) , $$
 which is false. So no $b^i$ with $1 \leq i < n$ is a norm, and $A$ is a division algebra by part 2. Conversely, if $b$ is a norm, then $A \cong M_n(F)$ by part 1, and this is not a division algebra since $n \geq 2$.
 :::
 
-The proof shows a little more: $m = n / r$ divides $n$. So if $A$ is not a division algebra, then $b^m$ is a norm for some divisor $m < n$ of $n$. The order of the product in @eq:divr-semilinear matters. The tests in `examples/A18/cyclic` compute $U$ in random bases of $V = A$ for $n = 3$. They find @eq:divr-semilinear, and they find that the product in the reverse order is not $b I$.
+The proof shows a little more: $m = n / r$ divides $n$. So if $A$ is not a division algebra, then $b^m$ is a norm for some divisor $m < n$ of $n$. The order of the product in @eq:divr-semilinear matters. The Go tests of this chapter compute $U$ in random bases of $V = A$ for $n = 3$. They find @eq:divr-semilinear, and they find that the product in the reverse order is not $b I$.
 
 @fig:divr-criterion shows the powers of $b$ modulo norms. Since $b^n = N(b)$, the classes of $1, b, b^2, \dots$ in $F^\times / N(K^\times)$ repeat with a period that divides $n$.
 
 ::: figure fig:divr-criterion {fig=a18-divr-criterion width=0.9}
-The powers $b^0, \dots, b^8$ for $n = 4$, with a filled disc where the power is a norm. The label $m$ of a row is the least $k \geq 1$ such that $b^k$ is a norm. In the top row $b^2$ is a norm, so the period is $2$ and part 2 of @thm:divr-norm-criterion does not apply. In the bottom row $b^4 = N(b)$ is the first power that is a norm, and the algebra is a division algebra.
+The powers $b^0, \dots, b^8$ for $n = 4$, with a filled disc where the power is a norm. The label $e$ of a row is the least $k \geq 1$ such that $b^k$ is a norm. In the top row $b^2$ is a norm, so the period is $2$ and part 2 of @thm:divr-norm-criterion does not apply. In the bottom row $b^4 = N(b)$ is the first power that is a norm, and the algebra is a division algebra.
 :::
 
 ::: example ex:divr-gaussian (Two algebras over $\mathbb{Q}(i)$)

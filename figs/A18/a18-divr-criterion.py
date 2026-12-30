@@ -48,14 +48,14 @@ def check_labels(c, size):
     return len(boxes), len(segs), len(dots)
 
 
-# The k with b^k a norm form a subgroup m Z of Z, and b^n = N(b) for b in F, so m divides n = 4.
-# Top row: m = 2. Bottom row: m = 4, the case of part 2 of the norm criterion.
+# The k with b^k a norm form a subgroup e Z of Z, and b^n = N(b) for b in F, so e divides n = 4.
+# Top row: e = 2. Bottom row: e = 4, the case of part 2 of the norm criterion.
 N = 4
 K = range(9)
-ROWS = [("m = 2", 2), ("m = 4", 4)]
-for _, m in ROWS:
-    assert N % m == 0
-FILLED = {m: [k for k in K if k % m == 0] for _, m in ROWS}
+ROWS = [("e = 2", 2), ("e = 4", 4)]
+for _, e in ROWS:
+    assert N % e == 0
+FILLED = {e: [k for k in K if k % e == 0] for _, e in ROWS}
 assert FILLED[2] == [0, 2, 4, 6, 8] and FILLED[4] == [0, 4, 8]
 
 ALT = ("Two rows of nine dots for the powers b to the 0 up to b to the 8. In the top row the dots at 0, 2, 4, 6 and 8 "
@@ -69,12 +69,12 @@ DX = 0.42
 @figure("a18-divr-criterion", size=SIZE, aspect="equal", alt=ALT)
 def draw(c):
     x0 = 0.9
-    for r, (title, m) in enumerate(ROWS):
+    for r, (title, e) in enumerate(ROWS):
         y = 0.75 - 0.75 * r
         c.label((x0 - 0.25, y), title, pos="left", gap=2, size="footnotesize")
         c.path([(x0, y), (x0 + 8 * DX, y)], color="light", width=style.GRID)
         for k in K:
-            filled = k in FILLED[m]
+            filled = k in FILLED[e]
             c.point((x0 + k * DX, y), color="accent" if filled else "muted", hollow=not filled, r=2.6)
             if r == 0:
                 c.label((x0 + k * DX, y), "b^{%d}" % k, pos="above", gap=5, size="footnotesize")

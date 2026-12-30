@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-dimr-lsh.py in Vietnamese.
+alt:
+  d15-dimr-lsh: "Đồ thị của các xác suất theo khoảng cách t từ 0 đến 16. Một đường thẳng nét đứt giảm từ 1 tại khoảng cách 0 xuống 0 tại khoảng cách 16; đó là xác suất xung đột của một hàm. Một đường cong nét liền ở gần 1 với các khoảng cách nhỏ, bằng khoảng 0.65 tại khoảng cách 2, giảm rất nhanh, và ở gần 0 từ khoảng cách 5 trở đi. Các đường thẳng đứng mảnh đánh dấu các khoảng cách 2 và 4."

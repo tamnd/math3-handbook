@@ -471,7 +471,9 @@ func TestSemilinear(t *testing.T) {
 						}
 					}
 				}
-				t.Logf("n = 3: the reverse order gives b I too: %v", same)
+				if same {
+					t.Fatal("n = 3: the reverse order gives b I too")
+				}
 			}
 			if n == 3 {
 				if K.Norm(DetK3(K, U)).Cmp(new(big.Rat).Mul(c.b, new(big.Rat).Mul(c.b, c.b))) != 0 {

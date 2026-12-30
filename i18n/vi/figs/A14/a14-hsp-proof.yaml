@@ -1,0 +1,4 @@
+# The labels of figs/A14/a14-hsp-proof.py in Vietnamese.
+'onto': 'toàn ánh'
+alt:
+  a14-hsp-proof: "Một sơ đồ các ánh xạ. Hàng trên: đại số hạng thức T(Y), một mũi tên nu đến đại số tự do F_K(Y), và đại số tự do là một tập con của một tích các đại số A_p của K, được đánh dấu là một thành viên của P(K). Bên dưới F_K(Y) là đại số A. Một mũi tên k đi xuống từ T(Y) đến A, và một mũi tên g, được đánh dấu là toàn ánh, đi xuống từ F_K(Y) đến A."

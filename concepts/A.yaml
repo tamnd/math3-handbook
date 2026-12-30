@@ -9146,6 +9146,95 @@
     vi: định lý biểu diễn trực tiếp con của Birkhoff
   home: A14/06-algebras-and-congruences/08-alc-subdirect
   prerequisites: [subdirectly-irreducible-algebra, zorn-lemma]
+- id: variety-of-algebras
+  term:
+    en: variety of algebras
+    vi: đa tạp các đại số
+  forms:
+    en: [variety, varieties, varieties of algebras]
+    vi: [đa tạp, các đa tạp]
+  home: A14/07-free-algebras-hsp/02-hsp-operators
+  prerequisites: [general-algebra, direct-product-of-algebras, proper-class]
+- id: term-algebra
+  term:
+    en: term algebra
+    vi: đại số hạng thức
+  forms:
+    en: [term algebras]
+    vi: [các đại số hạng thức]
+  home: A14/07-free-algebras-hsp/03-hsp-terms
+  prerequisites: [first-order-term, general-algebra]
+  mathlib: FirstOrder.Language.Term
+- id: term-operation
+  term:
+    en: term operation
+    vi: phép toán hạng thức
+  forms:
+    en: [term operations]
+    vi: [các phép toán hạng thức]
+  home: A14/07-free-algebras-hsp/03-hsp-terms
+  prerequisites: [term-algebra]
+  mathlib: FirstOrder.Language.Term.realize
+- id: identity-of-algebras
+  term:
+    en: identity of algebras
+    vi: đồng nhất thức
+  forms:
+    en: [identity, identities]
+    vi: [các đồng nhất thức]
+  home: A14/07-free-algebras-hsp/04-hsp-identities
+  prerequisites: [term-algebra]
+- id: equational-theory
+  term:
+    en: equational theory
+    vi: lý thuyết đẳng thức
+  forms:
+    en: [equational theories]
+    vi: [các lý thuyết đẳng thức]
+  home: A14/07-free-algebras-hsp/04-hsp-identities
+  prerequisites: [identity-of-algebras, polarity]
+- id: relatively-free-algebra
+  term:
+    en: free algebra of a class
+    vi: đại số tự do của một lớp
+  forms:
+    en: [free algebra of the class, free algebras of a class]
+    vi: [đại số tự do của lớp, các đại số tự do của một lớp]
+  home: A14/07-free-algebras-hsp/05-hsp-free-algebras
+  prerequisites: [term-algebra, algebra-congruence, identity-of-algebras]
+- id: birkhoff-hsp-theorem
+  term:
+    en: 'Birkhoff''s HSP theorem'
+    vi: định lý HSP của Birkhoff
+  home: A14/07-free-algebras-hsp/06-hsp-birkhoff
+  prerequisites: [variety-of-algebras, relatively-free-algebra]
+- id: fully-invariant-congruence
+  term:
+    en: fully invariant congruence
+    vi: tương đẳng bất biến hoàn toàn
+  forms:
+    en: [fully invariant, fully invariant congruences]
+    vi: [bất biến hoàn toàn, các tương đẳng bất biến hoàn toàn]
+  home: A14/07-free-algebras-hsp/07-hsp-equational-logic
+  prerequisites: [algebra-congruence, term-algebra]
+- id: birkhoff-completeness-theorem
+  term:
+    en: completeness of equational logic
+    vi: tính đầy đủ của logic đẳng thức
+  forms:
+    en: ['Birkhoff''s completeness theorem']
+    vi: [định lý đầy đủ của Birkhoff]
+  home: A14/07-free-algebras-hsp/07-hsp-equational-logic
+  prerequisites: [fully-invariant-congruence, equational-theory]
+- id: locally-finite-variety
+  term:
+    en: locally finite variety
+    vi: đa tạp hữu hạn địa phương
+  forms:
+    en: [locally finite varieties]
+    vi: [các đa tạp hữu hạn địa phương]
+  home: A14/07-free-algebras-hsp/08-hsp-locally-finite
+  prerequisites: [variety-of-algebras, relatively-free-algebra]
 - id: semiregular-action
   term:
     en: semiregular action
@@ -10447,6 +10536,78 @@
     vi: [các hốc]
   home: A20/04-real-imaginary-roots/08-rirt-affine-weyl
   prerequisites: [affine-weyl-group]
+- id: central-extension-of-lie-algebra
+  term:
+    en: central extension of a Lie algebra
+    vi: mở rộng tâm của đại số Lie
+  forms:
+    en: [central extension, central extensions, central extensions of Lie algebras]
+    vi: [mở rộng tâm, các mở rộng tâm]
+  home: A20/05-affine-loop-algebras/02-afla-extensions
+  prerequisites: [lie-algebra-homomorphism, center-of-lie-algebra]
+- id: lie-algebra-two-cocycle
+  term:
+    en: 2-cocycle of a Lie algebra
+    vi: 2-đối chu trình của đại số Lie
+  forms:
+    en: [2-cocycle, 2-cocycles, 2-cocycles of Lie algebras]
+    vi: [2-đối chu trình, các 2-đối chu trình]
+  home: A20/05-affine-loop-algebras/02-afla-extensions
+  prerequisites: [central-extension-of-lie-algebra]
+- id: loop-algebra
+  term:
+    en: loop algebra
+    vi: đại số vòng
+  forms:
+    en: [loop algebras]
+    vi: [các đại số vòng]
+  home: A20/05-affine-loop-algebras/03-afla-loop
+  prerequisites: [simple-lie-algebra]
+- id: affine-lie-algebra
+  term:
+    en: affine Lie algebra
+    vi: đại số Lie afin
+  forms:
+    en: [affine Lie algebras]
+    vi: [các đại số Lie afin]
+  home: A20/05-affine-loop-algebras/04-afla-realization
+  prerequisites: [loop-algebra, lie-algebra-two-cocycle, kac-moody-algebra, affine-cartan-matrix]
+- id: level-of-weight
+  term:
+    en: level of a weight
+    vi: mức của một trọng
+  forms:
+    en: [level, levels]
+    vi: [mức]
+  home: A20/05-affine-loop-algebras/05-afla-roots
+  prerequisites: [canonical-central-element, weight-of-module]
+- id: twisted-loop-algebra
+  term:
+    en: twisted loop algebra
+    vi: đại số vòng xoắn
+  forms:
+    en: [twisted loop algebras]
+    vi: [các đại số vòng xoắn]
+  home: A20/05-affine-loop-algebras/07-afla-twisted
+  prerequisites: [loop-algebra, affine-lie-algebra]
+- id: homogeneous-heisenberg-subalgebra
+  term:
+    en: homogeneous Heisenberg subalgebra
+    vi: đại số con Heisenberg thuần nhất
+  forms:
+    en: [homogeneous Heisenberg subalgebras]
+    vi: [các đại số con Heisenberg thuần nhất]
+  home: A20/05-affine-loop-algebras/08-afla-heisenberg
+  prerequisites: [heisenberg-lie-algebra, affine-lie-algebra, lie-subalgebra]
+- id: evaluation-module
+  term:
+    en: evaluation module
+    vi: môđun lấy giá trị
+  forms:
+    en: [evaluation modules]
+    vi: [các môđun lấy giá trị]
+  home: A20/05-affine-loop-algebras/08-afla-heisenberg
+  prerequisites: [loop-algebra, lie-module]
 - id: essential-submodule
   term:
     en: essential submodule

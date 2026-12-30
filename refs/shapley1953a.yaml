@@ -1,0 +1,12 @@
+key: shapley1953a
+type: article
+authors: [Lloyd S. Shapley]
+title: Stochastic games
+journal: Proceedings of the National Academy of Sciences
+volume: 39
+number: 10
+year: 1953
+pages: 1095-1100
+doi: 10.1073/pnas.39.10.1095
+open: true
+note: Opened in the page scans at PubMed Central. The game stops after each stage with a positive probability that depends on the position and the choices. The paper names stationary strategies, states that the value of a matrix game moves by at most the largest change of an entry, proves that its operator T is a contraction with the constant 1 - s, proves that the values are the unique fixed point of T (Theorem 1), and proves that stationary strategies made of optimal strategies of the stage games are optimal (Theorem 2). Title, volume and pages verified through Crossref.

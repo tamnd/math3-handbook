@@ -2,7 +2,7 @@
 title: Beyond the quaternions
 ---
 
-Over $\mathbb{R}$ the quaternions are the only division algebra that is not commutative. Over $\mathbb{Q}$ we build one of dimension $9$, and we ask how to see that it has no zero divisors.
+Over $\mathbb{R}$ the quaternions are the only division algebra of finite dimension that is not commutative. Over $\mathbb{Q}$ we build one of dimension $9$, and we ask how to see that it has no zero divisors.
 
 ## The quaternions as a model
 
@@ -12,9 +12,9 @@ So $\mathbb{H}$ is a space of dimension $2$ over $\mathbb{C}$ with the basis $1,
 
 ## An algebra of dimension nine
 
-We copy this pattern with a field of degree $3$. Let $\theta = 2 \cos(2\pi/7)$. In @sec:divr-degree-three we show that $\theta$ is a root of
+We copy this pattern with a field of degree $3$. Let $\theta = 2 \cos(2\pi/7)$. In @exr:divr-seventh-roots you show that $\theta$ is a root of
 $$ f(X) = X^3 + X^2 - 2X - 1 , $$ {#eq:divr-cubic}
-that $f$ is irreducible over $\mathbb{Q}$, and that $\sigma(\theta) = \theta^2 - 2$ defines an automorphism $\sigma$ of order $3$ of the field $K = \mathbb{Q}(\theta)$. The field $K$ has the basis $1, \theta, \theta^2$ over $\mathbb{Q}$, and $\theta^3 = 1 + 2\theta - \theta^2$.
+and in @sec:divr-degree-three we show that $f$ is irreducible over $\mathbb{Q}$, and that $\sigma(\theta) = \theta^2 - 2$ defines an automorphism $\sigma$ of order $3$ of the field $K = \mathbb{Q}(\theta)$. The field $K$ has the basis $1, \theta, \theta^2$ over $\mathbb{Q}$, and $\theta^3 = 1 + 2\theta - \theta^2$.
 
 Let $A$ be the space over $\mathbb{Q}$ with the nine basis elements $\theta^i u^j$, $0 \leq i, j \leq 2$, of @fig:divr-opening. We multiply with the rules
 $$ u a = \sigma(a) u \quad (a \in K), \qquad u^3 = 2 . $$ {#eq:divr-opening-rules}
