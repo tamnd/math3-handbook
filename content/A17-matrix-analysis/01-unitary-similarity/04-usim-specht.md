@@ -50,7 +50,7 @@ $$ A = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 2 \\ 0 & 0 & 0 \end{pmatrix} . $$
 The permutation that reverses the order of the coordinates takes $A^{\mathsf T}$ to the matrix with the entries $2, 1$ above the diagonal. So the question is whether the weights $1, 2$ and $2, 1$ give unitarily similar matrices.
 
 ::: example ex:usim-word-six (One word of length 6)
-For $A$ above, $A^*A = \operatorname{diag}(0, 1, 4)$ and $AA^* = \operatorname{diag}(1, 4, 0)$. For $A^{\mathsf T}$ the two products change places, since $A$ is real: $(A^{\mathsf T})^*A^{\mathsf T} = AA^{\mathsf T} = \operatorname{diag}(1, 4, 0)$ and $A^{\mathsf T}(A^{\mathsf T})^* = \operatorname{diag}(0, 1, 4)$. Take the word $w = tstsst$, so that $u(A, A^*) = (A^*A)^2 AA^*$. Then
+For $A$ above, $A^*A = \operatorname{diag}(0, 1, 4)$ and $AA^* = \operatorname{diag}(1, 4, 0)$. For $A^{\mathsf T}$ the two products change places, since $A$ is real: $(A^{\mathsf T})^*A^{\mathsf T} = AA^{\mathsf T} = \operatorname{diag}(1, 4, 0)$ and $A^{\mathsf T}(A^{\mathsf T})^* = \operatorname{diag}(0, 1, 4)$. Take the word $u = tstsst$, so that $u(A, A^*) = (A^*A)^2 AA^*$. Then
 $$ \operatorname{tr} (A^*A)^2AA^* = 0 \cdot 1 + 1 \cdot 4 + 16 \cdot 0 = 4 , \qquad \operatorname{tr} u(A^{\mathsf T}, \overline{A}) = 1 \cdot 0 + 16 \cdot 1 + 0 \cdot 4 = 16 . $$
 The traces differ, so $A$ and $A^{\mathsf T}$ are not unitarily similar.
 :::

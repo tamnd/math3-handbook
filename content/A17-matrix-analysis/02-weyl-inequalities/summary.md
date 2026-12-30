@@ -9,7 +9,7 @@ title: Summary
 - The eigenvalues of $A$ and $A + vv^*$ interlace, and each such pair of lists occurs (@thm:wmin-rank-one).
 - Wielandt's minimax principle writes any sum of eigenvalues as a max-min over chains of subspaces (@thm:wmin-wielandt).
 - $\lambda_k(S^*AS) = \theta_k\lambda_k(A)$ with $\sigma_n(S)^2 \le \theta_k \le \sigma_1(S)^2$ (@thm:wmin-ostrowski).
-- Through $J(A)$ (@lem:wmin-jordan-wielandt), singular values satisfy Weyl's inequalities for sums and products and interlace under deletion (@thm:wmin-singular).
+- The singular values of $A$ are eigenvalues of $J(A)$ (@lem:wmin-jordan-wielandt). They satisfy Weyl's inequalities for sums and products, and they interlace under deletion (@thm:wmin-singular).
 - Each set of $2^{n - 1} + 1$ vertices of the $n$-cube has a vertex with at least $\sqrt{n}$ neighbors in the set (@thm:wmin-cube).
 
 ## Symbols

@@ -46,7 +46,7 @@ The secular function $\varphi(x) = 1 + \sum_i |v_i|^2/(\alpha_i - x)$ for $\alph
 
 The equation $\varphi(x) = 0$ is called the secular equation. Each zero lies in a known interval where $\varphi$ increases, so it is easy to compute. C3 uses this in the divide and conquer method for tridiagonal matrices.
 
-If some $v_i = 0$, then $\alpha_i$ stays an eigenvalue, with the eigenvector $e_i$. A repeated $\alpha_i$ reduces to this case by a rotation in its eigenspace.
+If some $v_i = 0$, then $\alpha_i$ stays an eigenvalue, with the eigenvector $e_i$. The other eigenvalues come from the matrix without row and column $i$. A repeated $\alpha_i$ reduces to this case by a unitary change of basis in its eigenspace that leaves at most one nonzero entry of $v$ there.
 
 ::: check chk:wmin-rank-one
 1. Let $A = \operatorname{diag}(2, 0)$ and $v = (1, 1)$. Find the eigenvalues of $A + vv^*$ and check the chain @eq:wmin-rank-one.

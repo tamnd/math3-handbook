@@ -47,10 +47,10 @@ So $\lambda_1(C) \in [4, 7]$, $\lambda_2(C) \in [2, 5]$ and $\lambda_3(C) \in [0
 
 ## The order of positive semidefinite matrices
 
-For $A, B \in H_n$ we write $A \preceq B$ when $B - A$ is positive semidefinite, and $A \prec B$ when $B - A$ is positive definite. This relation is the Loewner order. It is a partial order on $H_n$, and Chapter 7 studies it.
+For $A, B \in H_n$ we write $A \preceq B$ when $B - A$ is positive semidefinite. This relation is the Loewner order. It is a partial order on $H_n$, and Chapter 7 studies it.
 
 ::: proposition prop:wmin-monotone (Monotone eigenvalues) {lean="none: Mathlib has the Loewner order on matrices, but not the comparison of all eigenvalues"}
-Let $A, B \in H_n$ with $A \preceq B$. Then $\lambda_k(A) \le \lambda_k(B)$ for $k = 1, \dots, n$. If $A \prec B$, then $\lambda_k(A) < \lambda_k(B)$ for each $k$.
+Let $A, B \in H_n$ with $A \preceq B$. Then $\lambda_k(A) \le \lambda_k(B)$ for $k = 1, \dots, n$. If $B - A$ is positive definite, then $\lambda_k(A) < \lambda_k(B)$ for each $k$.
 :::
 
 ::: proof

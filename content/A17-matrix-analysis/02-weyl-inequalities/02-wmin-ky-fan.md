@@ -12,7 +12,7 @@ $$ \lambda_1(A) + \dots + \lambda_k(A) = \max \{ \operatorname{tr}(U^*AU) : U \i
 The maximum is reached at $U = (u_1, \dots, u_k)$ for each eigenbasis $u_1, \dots, u_n$ of $A$.
 :::
 
-We call @eq:wmin-ky-fan **Ky Fan's maximum principle**. For $k = 1$ it is the bound $x^*Ax \le \lambda_1(A)$ of @thm:rayleigh. The proof reduces the theorem to a statement on weights.
+We call @eq:wmin-ky-fan **Ky Fan's maximum principle**. For $k = 1$ it is the bound $x^*Ax \le \lambda_1(A)$ of @thm:rayleigh, which holds over $\mathbb{C}$ by @eq:man-rayleigh-average. The proof reduces the theorem to a statement on weights.
 
 ::: proof
 Let $u_1, \dots, u_n$ be an eigenbasis of $A$, and let $x_1, \dots, x_k$ be the columns of $U$. Each $x_j$ has the coordinates $u_i^*x_j$ in the eigenbasis, so @eq:man-rayleigh-average gives

@@ -10,7 +10,7 @@ $$ \sum_{j = 1}^k \lambda_{i_j}(A) = \max_{S_1 \subset \dots \subset S_k} \; \mi
 where the maximum is over the chains of subspaces of $\mathbb{C}^n$ with $\dim S_j = i_j$.
 :::
 
-We call @eq:wmin-wielandt **Wielandt's minimax principle**. The minimum exists by @thm:mcont-extreme-value, since the orthonormal lists with $x_j \in S_j$ form a closed and bounded set. The set is not empty: Gram-Schmidt (@alg:cip-gram-schmidt) applied to a basis of $S_k$ that begins with bases of $S_1, S_2, \dots$ gives such a list, since $\dim S_j \ge j$.
+We call @eq:wmin-wielandt **Wielandt's minimax principle**. The minimum exists by @thm:mcont-extreme-value, since the orthonormal lists with $x_j \in S_j$ form a closed and bounded set in $\mathbb{C}^{nk} = \mathbb{R}^{2nk}$, which is compact by @thm:cpt-heine-borel. The set is not empty: Gram-Schmidt (@alg:cip-gram-schmidt) applied to a basis of $S_k$ that begins with bases of $S_1, S_2, \dots$ gives such a list, since $\dim S_j \ge j$.
 
 For $k = 1$ the formula is the max-min form of @eq:wmin-courant-fischer. For $i_j = j$ the list is an orthonormal basis of $S_k$, the sum is a trace, and the formula is @thm:wmin-ky-fan.
 
@@ -54,13 +54,13 @@ Take for $Z$ a subspace of $X \cap W_j$ of dimension $k - j + 1$. On $W_j$ we ha
 
 Now choose the vectors. Take a unit vector $x_1$ in $X \cap S_1$. If $x_1, \dots, x_{j - 1}$ are chosen, they lie in $X \cap S_j$, which has dimension at least $j$. So $X \cap S_j$ has a unit vector $x_j$ orthogonal to $x_1, \dots, x_{j - 1}$. The list $x_1, \dots, x_k$ is an orthonormal basis of $X$. So $R = (x_1, \dots, x_k)$ equals $QU$ for a unitary $k \times k$ matrix $U$, and
 $$ \sum_{j = 1}^k x_j^*Ax_j = \operatorname{tr}(R^*AR) = \operatorname{tr}(U^*CU) = \operatorname{tr}(C) = \sum_{j = 1}^k \gamma_j \le \sum_{j = 1}^k \lambda_{i_j}(A) . $$
-So the minimum over this chain is at most the sum, and the two parts prove @eq:wmin-wielandt.
+So the minimum over this chain is at most the sum. By the first part it equals the sum for the chain of the $\operatorname{span}(u_1, \dots, u_{i_j})$, and this proves @eq:wmin-wielandt.
 :::
 
 @fig:wmin-chain shows the two chains in a case with $k = 2$ that is not a case of Ky Fan.
 
 ::: figure fig:wmin-chain {fig=a17-wmin-chain width=0.8}
-The proof of @thm:wmin-wielandt in $\mathbb{R}^3$ for $i_1 = 1$ and $i_2 = 3$. The rising chain is the line $S_1$ inside $S_2 = \mathbb{R}^3$. The falling chain is $W_1 = \mathbb{R}^3$ and the line $W_2$ spanned by the eigenvector $u_3$. The subspace $X$ (shaded) is the plane through $S_1$ and $W_2$. The unit vector $x_1$ spans $S_1$, and $x_2$ is the unit vector of $X$ orthogonal to it.
+The proof of @thm:wmin-wielandt in $\mathbb{R}^3$ for $i_1 = 1$ and $i_2 = 3$. The rising chain is the line $S_1$ inside $S_2 = \mathbb{R}^3$. The falling chain is $W_1 = \mathbb{R}^3$ and the line $W_2$ spanned by the eigenvector $u_3$. The subspace $X$ (shaded) is the plane through $S_1$ and $W_2$. The unit vector $x_1$ spans $S_1$, and $x_2$ is a unit vector of $X$ orthogonal to it.
 :::
 
 Section 4.6 uses the theorem to prove Lidskii's theorem on the eigenvalues of $A + B$.

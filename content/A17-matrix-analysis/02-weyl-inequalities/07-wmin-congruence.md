@@ -6,7 +6,7 @@ For $A \in H_n$ and an invertible $S$, the matrix $S^*AS$ is [[congruent-matrice
 
 For a complex $m \times n$ matrix $A$ put $p = \min(m, n)$. The matrix $A^*A$ is [[positive-semidefinite|positive semidefinite]], and for $i \le p$ we put $\sigma_i(A) = \sqrt{\lambda_i(A^*A)}$, as in @def:singular-value. For $i > p$ we put $\sigma_i(A) = 0$. Since $\lambda_i(A^*A) = 0$ for $p < i \le n$, we have $\sigma_i(A) = \sqrt{\lambda_i(A^*A)}$ for all $i \le n$. By @lem:wmin-rayleigh with $k = 1$ and $k = n$,
 $$ \sigma_n(A) \lVert x \rVert \le \lVert Ax \rVert \le \sigma_1(A) \lVert x \rVert \quad \text{for } x \in \mathbb{C}^n , $$ {#eq:wmin-sigma-bounds}
-since $\lVert Ax \rVert^2 = x^*A^*Ax$. Equality holds on the right for an eigenvector of $A^*A$ for $\lambda_1$. So the operator norm $\lVert A \rVert$ of @def:man-operator-norm equals $\sigma_1(A)$.
+since $\lVert Ax \rVert^2 = x^*A^*Ax$. Equality holds on the right for an eigenvector of $A^*A$ for $\lambda_1$. So the operator norm $\lVert A \rVert = \max_{\lVert x \rVert = 1} \lVert Ax \rVert$, which @def:man-operator-norm gives for square matrices, equals $\sigma_1(A)$.
 
 ## Ostrowski's theorem
 
@@ -15,7 +15,7 @@ Let $A \in H_n$, let $S$ be a complex $n \times n$ matrix, which can be singular
 :::
 
 ::: proof
-Put $\lambda = \lambda_k(A)$, $a = \min(\sigma_n(S)^2 \lambda, \sigma_1(S)^2 \lambda)$ and $b = \max(\sigma_n(S)^2 \lambda, \sigma_1(S)^2 \lambda)$. For a subspace $U$ of $\mathbb{C}^n$, let $S^{-1}(U)$ be the subspace of the $y$ with $Sy \in U$. Let $r$ be the rank of $S$. By @lem:wmin-meet, $U$ meets the range of $S$ in dimension at least $\dim U + r - n$. The kernel of $S$ has dimension $n - r$ by @thm:rank-nullity-maps, so $\dim S^{-1}(U) \ge \dim U$.
+Put $\lambda = \lambda_k(A)$, $a = \min(\sigma_n(S)^2 \lambda, \sigma_1(S)^2 \lambda)$ and $b = \max(\sigma_n(S)^2 \lambda, \sigma_1(S)^2 \lambda)$. For a subspace $U$ of $\mathbb{C}^n$, let $S^{-1}(U)$ be the subspace of the $y$ with $Sy \in U$. Let $r$ be the rank of $S$. By @lem:wmin-meet, $U$ meets the range of $S$ in dimension at least $\dim U + r - n$. The kernel of $S$ has dimension $n - r$ by @thm:rank-nullity-maps, and $S$ maps $S^{-1}(U)$ onto the meet of $U$ with the range. So $\dim S^{-1}(U) \ge \dim U$.
 
 Let $U = \operatorname{span}(u_1, \dots, u_k)$ for an eigenbasis $u_1, \dots, u_n$ of $A$, and let $T$ be a subspace of $S^{-1}(U)$ of dimension $k$. For $y \in T$ we have $Sy \in U$, so $(Sy)^*A(Sy) \ge \lambda \lVert Sy \rVert^2$ by @lem:wmin-rayleigh. By @eq:wmin-sigma-bounds, $\lVert Sy \rVert^2$ lies between $\sigma_n(S)^2 \lVert y \rVert^2$ and $\sigma_1(S)^2 \lVert y \rVert^2$. So $y^*(S^*AS)y \ge a \lVert y \rVert^2$ on $T$, whatever the sign of $\lambda$, and @eq:wmin-courant-fischer gives $\lambda_k(S^*AS) \ge a$.
 
@@ -50,7 +50,7 @@ Let $M$ and $F$ be complex $m \times n$ matrices, and let $F$ have rank at most 
 :::
 
 ::: proof
-If $r \ge n$, then $\sigma_{r + 1}(M) = 0$. Otherwise the kernel of $F$ has dimension at least $n - r$ by @thm:rank-nullity-maps, so it contains a subspace $T$ of dimension $n - r$. For a unit vector $x \in T$ we have $\lVert Mx \rVert = \lVert (M - F)x \rVert \le \lVert M - F \rVert$. The second form of @eq:wmin-courant-fischer for $M^*M$ gives $\lambda_{r + 1}(M^*M) \le \max_{x \in T} x^*M^*Mx \le \lVert M - F \rVert^2$.
+If $r \ge n$, then $\sigma_{r + 1}(M) = 0$. Otherwise the kernel of $F$ has dimension at least $n - r$ by @thm:rank-nullity-maps, so it contains a subspace $T$ of dimension $n - r$. For a unit vector $x \in T$ we have $\lVert Mx \rVert = \lVert (M - F)x \rVert \le \lVert M - F \rVert$. The second form of @eq:wmin-courant-fischer for $M^*M$ gives $\lambda_{r + 1}(M^*M) \le \max_{x \in T, \, \lVert x \rVert = 1} x^*M^*Mx \le \lVert M - F \rVert^2$.
 :::
 
 ::: theorem thm:wmin-singular (Weyl's inequalities for singular values) {lean="none: Mathlib has no theorem on the order of singular values"}
@@ -64,7 +64,7 @@ Let $A$ and $B$ be complex matrices, and let $i, j \ge 1$.
 ::: proof
 Part 1. Put $p = \min(m, n)$. If $i + j - 1 > p$, the left side is $0$. Otherwise $J(A + B) = J(A) + J(B)$, and @thm:wmin-weyl with @lem:wmin-jordan-wielandt gives the inequality, since $i$ and $j$ are at most $p$ too.
 
-Part 2. Let $v_1, \dots, v_n$ be an orthonormal eigenbasis of $A^*A$ as in the last proof, let $P$ be the [[orthogonal-projection|orthogonal projection]] onto the span of $v_1, \dots, v_{i - 1}$, and put $A' = AP$. Then $A'$ has rank at most $i - 1$. For each $x$, the vector $y = (I - P)x$ lies in the span of $v_i, \dots, v_n$ and has $\lVert y \rVert \le \lVert x \rVert$. So $\lVert (A - A')x \rVert^2 = y^*A^*Ay \le \sigma_i(A)^2 \lVert x \rVert^2$ by @lem:wmin-rayleigh, and $\lVert A - A' \rVert \le \sigma_i(A)$. In the same way $B$ has a matrix $B'$ of rank at most $j - 1$ with $\lVert B - B' \rVert \le \sigma_j(B)$. The matrix
+Part 2. The rank of $AB$ is at most $n$ and at most $q$. So if $i > n$ or $j > q$, both sides are $0$. Let $i \le n$ and $j \le q$. Let $v_1, \dots, v_n$ be an orthonormal eigenbasis of $A^*A$ as in the last proof, let $P$ be the [[orthogonal-projection|orthogonal projection]] onto the span of $v_1, \dots, v_{i - 1}$, and put $A' = AP$. Then $A'$ has rank at most $i - 1$. For each $x$, the vector $y = (I - P)x$ lies in the span of $v_i, \dots, v_n$ and has $\lVert y \rVert \le \lVert x \rVert$. So $\lVert (A - A')x \rVert^2 = y^*A^*Ay \le \sigma_i(A)^2 \lVert x \rVert^2$ by @lem:wmin-rayleigh, and $\lVert A - A' \rVert \le \sigma_i(A)$. In the same way $B$ has a matrix $B'$ of rank at most $j - 1$ with $\lVert B - B' \rVert \le \sigma_j(B)$. The matrix
 $$ F = AB - (A - A')(B - B') = A'B + (A - A')B' $$
 has rank at most $i + j - 2$. By @lem:wmin-low-rank, $\sigma_{i + j - 1}(AB) \le \lVert (A - A')(B - B') \rVert \le \sigma_i(A)\sigma_j(B)$, since $\lVert XY \rVert \le \lVert X \rVert \lVert Y \rVert$ for operator norms.
 
@@ -80,7 +80,7 @@ $$ \sum_{i = 1}^k \sigma_i(A + B) \le \sum_{i = 1}^k \sigma_i(A) + \sum_{i = 1}^
 Apply @cor:wmin-fan-sum to $J(A) + J(B) = J(A + B)$, and use @lem:wmin-jordan-wielandt.
 :::
 
-So the sum of the $k$ largest singular values is a norm on the matrices, the Ky Fan norm. Chapter 5 studies these norms.
+This is the triangle inequality. Also $\sigma_i(cA) = |c| \, \sigma_i(A)$ for a number $c$, and $\sigma_1(A) = \lVert A \rVert > 0$ for $A \ne 0$. So the sum of the $k$ largest singular values is a norm on the matrices, the Ky Fan norm. Chapter 5 studies these norms.
 
 ::: check chk:wmin-congruence
 1. Let $A = \operatorname{diag}(2, -3)$ and $S = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$. Find the eigenvalues of $S^*AS$ and check them against @thm:wmin-ostrowski.
