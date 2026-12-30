@@ -1,0 +1,3 @@
+# The labels of figs/F11/f11-freu-sigma.py in Vietnamese.
+alt:
+  f11-freu-sigma: "Một hình con thoi có cực bắc N ở trên cùng và cực nam S ở dưới cùng, và một hình elip X quanh phần giữa với hai điểm x và x_0. Kinh tuyến m_x qua x chạy từ N xuống S với một mũi tên; kinh tuyến qua x_0 chạy ngược từ S lên N với một mũi tên, mang nhãn m_{x_0}^{-1}. Cả hai cùng tạo thành vòng sigma(x) tại N."

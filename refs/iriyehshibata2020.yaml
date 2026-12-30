@@ -1,0 +1,13 @@
+key: iriyehshibata2020
+type: article
+authors: [Hiroshi Iriyeh, Masataka Shibata]
+title: "Symmetric Mahler's conjecture for the volume product in the 3-dimensional case"
+journal: Duke Mathematical Journal
+volume: 169
+number: 6
+year: 2020
+pages: 1077-1134
+doi: 10.1215/00127094-2019-0072
+arxiv: "1706.01749"
+open: true
+note: Proves the lower bound 32/3 for the volume product of centrally symmetric convex bodies in R^3 (Theorem 1.1) and describes the cases of equality.

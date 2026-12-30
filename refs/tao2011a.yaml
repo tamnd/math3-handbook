@@ -1,0 +1,10 @@
+key: tao2011a
+type: web
+authors: [Terence Tao]
+title: "Brouwer's fixed point and invariance of domain theorems, and Hilbert's fifth problem"
+publisher: "What's new (blog)"
+year: 2011
+url: https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/
+accessed: 2026-12-29
+open: true
+note: The post of 13 June 2011. It proves invariance of domain from Brouwer's theorem through the stability of a zero of a map on a ball under small changes, with a polynomial approximation and a small generic shift.
