@@ -8848,10 +8848,10 @@
 - id: heteroclinic-cycle
   term:
     en: heteroclinic cycle
-    vi: chu trình heteroclinic
+    vi: chu trình dị luân
   forms:
     en: [heteroclinic cycles]
-    vi: [các chu trình heteroclinic]
+    vi: [các chu trình dị luân]
   home: C23/02-competing-species/08-lvco-may-leonard
   prerequisites: [saddle-point, unstable-manifold, omega-limit-set]
   mathlib: none
