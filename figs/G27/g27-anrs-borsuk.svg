@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="102.52pt" viewBox="0 0 320.84 102.52">
 <!-- figure g27-anrs-borsuk from figs/G27/g27-anrs-borsuk.py, function plot; fig:anrs-borsuk -->
-<metadata id="m3-figure">{"name": "g27-anrs-borsuk", "source": "figs/G27/g27-anrs-borsuk.py", "function": "plot", "labels": ["fig:anrs-borsuk"], "sha256": "878e57a39b8348c418d170e425d19786ed694452a18c0e2df029d6039e0c4ed1", "alt": "A rectangle X times I, with X across and I upwards. The bottom edge X times 0 and a vertical strip A times I in the middle are dark: together they form Z. A light grey region U holds Z: a thin band along the bottom and a wider column round the strip. Inside the column a shaded tube N times I runs from bottom to top. A dashed curve rises from 0 at the left end of N to height 1 over A and falls to 0 at the right end of N."}</metadata>
+<metadata id="m3-figure">{"name": "g27-anrs-borsuk", "source": "figs/G27/g27-anrs-borsuk.py", "function": "plot", "labels": ["fig:anrs-borsuk"], "sha256": "b7e65d72c53063a606ba1c1000ec61572853ba106826c499391d1d36e684aa3c", "alt": "A rectangle X times I, with X across and I upwards. The bottom edge X times 0 and a vertical strip A times I in the middle are dark: together they form Z. A light grey region U holds Z: a thin band along the bottom and a wider column round the strip. Inside the column a shaded tube N times I runs from bottom to top. A dashed curve rises from 0 at the left end of N to height 1 over A and falls to 0 at the right end of N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -30,7 +30,7 @@
 <path clip-rule="nonzero" d="M 10 1.98 L 304 1.98 L 304 93 L 10 93 Z M 10 1.98 "/>
 </clipPath>
 </defs>
-<path fill="#e1e3e6" d="M 21.95 80.76 L 292.08 80.76 L 292.08 59.38 L 243.95 59.38 L 227.21 11.24 L 80.13 11.24 L 66.75 60.73 L 21.95 60.73 Z M 21.95 80.76 "/>
+<path fill="#e1e3e6" d="M 23.28 79.43 L 290.72 79.43 L 290.72 59.38 L 243.95 59.38 L 227.69 12.57 L 79.76 12.57 L 66.75 60.73 L 23.28 60.73 Z M 23.28 79.43 "/>
 <path fill="#ccdab5" d="M 96.83 79.43 L 203.82 79.43 L 203.82 12.57 L 96.83 12.57 Z M 96.83 79.43 "/>
 <path fill="#6d7073" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 131.95 -77.24 L 172.26 -77.24 L 172.26 -10.06 L 131.95 -10.06 Z M 131.95 -77.24 " transform="matrix(0.995, 0, 0, -0.995, -1.073, 2.55)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 24.46 -77.24 L 293.16 -77.24 L 293.16 -10.06 L 24.46 -10.06 Z M 24.46 -77.24 " transform="matrix(0.995, 0, 0, -0.995, -1.073, 2.55)"/>

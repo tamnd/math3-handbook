@@ -34,7 +34,6 @@ def plot(c):
     c.circle((0, 1), float(R), color="accent", width=0.9)
     c.point((0, 1), "c", pos="above left", size="footnotesize")
     c.label((1.04, 0.77), "U", pos="right", size="footnotesize", color="accent")
-    c.label((0, 0.25), "P", pos="left", size="footnotesize")
     c.label((0, 0), "0", pos="below", size="scriptsize")
     c.label((1, 0), "1", pos="below", size="scriptsize")
     for n in (2, 3):

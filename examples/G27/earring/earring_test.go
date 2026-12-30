@@ -42,8 +42,8 @@ func TestCommutatorLoopLengths(t *testing.T) {
 	}
 }
 
-// The loops l_S of prop:anrs-earring-uncountable for the even numbers and for the odd numbers have images that agree
-// in F_1 and differ in F_2.
+// The loops l_S of prop:anrs-earring-uncountable for the even numbers and for the odd numbers have images that differ
+// already in F_1: the odd loop gives a_1 and the even loop gives 1.
 func TestSubsetLoops(t *testing.T) {
 	even := func(k int) bool { return k%2 == 0 }
 	odd := func(k int) bool { return k%2 == 1 }
@@ -57,7 +57,12 @@ func TestSubsetLoops(t *testing.T) {
 	if got := SubsetLoopImage(even, 1); len(got) != 0 {
 		t.Errorf("even loop in F_1 is %v, want 1", got)
 	}
-	if a, b := SubsetLoopImage(even, 2), SubsetLoopImage(odd, 2); slices.Equal(a, b) {
-		t.Errorf("even and odd loops agree in F_2: %v", a)
+	if got, want := SubsetLoopImage(odd, 1), (Word{1}); !slices.Equal(got, want) {
+		t.Errorf("odd loop in F_1 is %v, want %v", got, want)
+	}
+	for n := 1; n <= 8; n++ {
+		if a, b := SubsetLoopImage(even, n), SubsetLoopImage(odd, n); slices.Equal(a, b) {
+			t.Errorf("even and odd loops agree in F_%d: %v", n, a)
+		}
 	}
 }

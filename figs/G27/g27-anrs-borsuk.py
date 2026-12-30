@@ -1,7 +1,7 @@
 """G27, Chapter 9, fig:anrs-borsuk. The sets in the proof of Borsuk homotopy extension theorem.
 
 X = [0, 4] is drawn across and I = [0, 1] upwards; A = [1.6, 2.2]. The set Z = X x {0} u A x I is dark, an open set U
-that holds Z is light grey, and the tube N x I with N = (1.1, 2.7) is shaded. The dashed curve is the graph of
+that holds Z is light grey (U is the trace on X x I of the polygon U below, so the picture clips it to the box), and the tube N x I with N = (1.1, 2.7) is shaded. The dashed curve is the graph of
 u(x) = d(x, X \\ N) / (d(x, A) + d(x, X \\ N)), the top height u(x) * 1 of the points (x, u(x) s). The program checks that
 the corners of the tube and sample points of Z lie in U, that the dashed curve lies in U, that u = 1 on A, u = 0 off N
 and 0 <= u <= 1.
@@ -13,6 +13,17 @@ A0, A1 = 1.6, 2.2
 N0, N1 = 1.1, 2.7
 U = [(-0.02, -0.02), (4.02, -0.02), (4.02, 0.3), (3.3, 0.3), (3.05, 1.02), (0.85, 1.02), (0.65, 0.28),
      (-0.02, 0.28)]
+
+
+def at_height(p, q, y):
+    return p[0] + (y - p[1]) * (q[0] - p[0]) / (q[1] - p[1])
+
+
+# The part of U in the box X x I = [0, 4] x [0, 1], the region that is drawn.
+U_BOX = [(0, 0), (4, 0), (4, 0.3), (3.3, 0.3), (at_height(U[3], U[4], 1.0), 1.0), (at_height(U[5], U[6], 1.0), 1.0),
+         (0.65, 0.28), (0, 0.28)]
+assert all(0 <= x <= 4 and 0 <= y <= 1 for x, y in U_BOX)
+assert 3.05 < U_BOX[4][0] < 3.3 and 0.65 < U_BOX[5][0] < 0.85
 
 
 def inside(p, poly=U):
@@ -57,7 +68,7 @@ ALT = ("A rectangle X times I, with X across and I upwards. The bottom edge X ti
 
 @figure("g27-anrs-borsuk", size=(FULL * 0.85, 1.9), panels=1, alt=ALT)
 def plot(c):
-    c.region(U, color="muted", k=0.8)
+    c.region(U_BOX, color="muted", k=0.8)
     c.region([(N0, 0), (N1, 0), (N1, 1), (N0, 1)], color="accent", k=0.65)
     c.polygon([(0, 0), (4, 0), (4, 1), (0, 1)], color="muted", width=0.6)
     c.region([(A0, 0), (A1, 0), (A1, 1), (A0, 1)], color="ink", k=0.35, edge="ink", width=0.8)

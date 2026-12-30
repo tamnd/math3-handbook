@@ -1,0 +1,12 @@
+key: corson2016
+type: article
+authors: [Samuel M. Corson]
+title: Torsion-free word hyperbolic groups are noncommutatively slender
+journal: International Journal of Algebra and Computation
+volume: 26
+year: 2016
+pages: 1467-1482
+doi: 10.1142/S0218196716500636
+arxiv: "1510.04326"
+open: true
+note: Proves that torsion-free word hyperbolic groups are noncommutatively slender. The introduction and Definition 3 state Higman's theorem of 1952 that free groups are noncommutatively slender. This means that each homomorphism from the Hawaiian earring group to a free group factors through the retraction onto a finite free subgroup.

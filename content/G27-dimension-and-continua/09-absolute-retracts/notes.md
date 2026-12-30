@@ -8,7 +8,7 @@ Borsuk defined the absolute retracts and the absolute neighbourhood retracts for
 
 ## Where it goes
 
-Chapter 12 proves that $X \times Q$ is homeomorphic to $Q$ for each compact AR $X$, and it characterizes $Q$ among the compact ARs by Toruńczyk's theorem. Chapter 4 shows that a space has covering dimension at most $n$ exactly when each map of a closed set into $S^n$ extends. So the question of @sec:anrs-opening for the target $S^n$ measures dimension.
+The chapter on the Hilbert cube proves that $X \times Q$ is homeomorphic to $Q$ for each compact AR $X$, and it characterizes $Q$ among the compact ARs by Toruńczyk's theorem. The chapter on covering dimension shows that a space has covering dimension at most $n$ exactly when each map of a closed set into $S^n$ extends. So the question of @sec:anrs-opening for the target $S^n$ measures dimension.
 
 In Mathlib [@mathlib2026], the file `Mathlib/Topology/TietzeExtension.lean` has the class `TietzeExtension` of the spaces $Y$ such that maps from closed sets of normal spaces into $Y$ extend. A comment there says that absolute retracts are not yet defined. The file `Mathlib/Topology/Homotopy/LocallyContractible.lean` defines `LocallyContractibleSpace` as in @prop:anrs-locally-contractible. The ties of this chapter are `ContinuousMap`, `ContractibleSpace`, `Path.Homotopy` and `FundamentalGroup`.
 

@@ -37,7 +37,7 @@ $$ \lVert F(y) - f(a) \rVert = \Bigl\lVert \sum_x \varphi_x(y) \bigl( f(a_x) - f
 So $F$ is continuous at each point of $A$, and $F$ is continuous.
 :::
 
-Dugundji covers $X \setminus A$ by open sets whose diameter is less than half their distance to $A$, and he chooses points $a_U$ of $A$ in the same way [@dugundji1951, Theorem 4.1]. He proved the theorem for each locally convex space $E$, and @exr:anrs-locally-convex asks you to do the same.
+Dugundji covers $X \setminus A$ by open sets $S_x$ with diameter less than $\tfrac12 d(x, A)$ and takes a locally finite refinement. For each of its sets $U$ he chooses a point $x_U \in U$ and a point $a_U \in A$ with $d(x_U, a_U) < 2 d(x_U, A)$ [@dugundji1951, Lemma 2.1 and Theorem 4.1]. He proved the theorem for each locally convex space $E$, and @exr:anrs-locally-convex asks you to do the same.
 
 Let $C$ be a nonempty convex set of $E$, and let $f \colon A \to C$. Then $\operatorname{conv} f(A) \subseteq C$, so the extension $F$ takes its values in $C$. If $A = \emptyset$, a constant map with a value in $C$ extends $f$. So each nonempty convex set of a normed space is an AE. @sec:anrs-examples uses this fact for balls, cubes and simplices.
 

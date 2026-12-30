@@ -39,7 +39,7 @@ Show that the closed sine curve $S$ of @prop:mcon-sine-curve is not an ANR.
 :::
 
 ::: exercise exr:anrs-graphs {level=2}
-Show that each finite graph is an ANR, and that a connected finite graph is an AR exactly when it is a tree.
+Show that each finite topological graph (@def:svk-graph) is an ANR, and that a connected finite topological graph is an AR exactly when it is a tree.
 :::
 
 ::: exercise exr:anrs-path-components {level=2}
@@ -59,7 +59,7 @@ Show that each singular homology group of a compact ANR is finitely generated.
 :::
 
 ::: exercise exr:anrs-locally-convex {level=4 source=dugundji1951}
-Prove @thm:anrs-dugundji for a Hausdorff locally convex space $E$ in place of a normed space.
+Prove @thm:anrs-dugundji for a locally convex space $E$ in place of a normed space. (A locally convex space is a real vector space with a topology for which addition and scalar multiplication are continuous, and in which each neighbourhood of a point contains a convex neighbourhood of that point.)
 :::
 
 ::: exercise exr:anrs-lean {level=2 lean=true}
