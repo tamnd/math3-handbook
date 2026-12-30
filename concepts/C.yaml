@@ -8814,7 +8814,7 @@
     vi: lấy mẫu quan trọng nhiều đề xuất
   forms:
     en: [balance heuristic]
-    vi: [heuristic cân bằng]
+    vi: [quy tắc kinh nghiệm cân bằng]
   home: C13/04-importance-sampling/08-imps-mixtures
   prerequisites: [importance-sampling-estimator, defensive-mixture]
 - id: antithetic-variates

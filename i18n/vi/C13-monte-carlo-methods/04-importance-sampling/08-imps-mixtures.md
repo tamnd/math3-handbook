@@ -70,7 +70,7 @@ Cho $\beta_1, \ldots, \beta_J \ge 0$ là các hàm với $\sum_j \beta_j = 1$ �
 
 $$ \hat{\theta} = \sum_{j=1}^{J} \frac{1}{n_j} \sum_{k=1}^{n_j} \frac{\beta_j(X_{jk}) f(X_{jk}) \pi(X_{jk})}{q_j(X_{jk})} . $$
 
-Cách chọn $\beta_j = n_j q_j / \sum_l n_l q_l$ là **heuristic cân bằng** (balance heuristic).
+Cách chọn $\beta_j = n_j q_j / \sum_l n_l q_l$ là **quy tắc kinh nghiệm cân bằng** (balance heuristic).
 :::
 
 Hai điều kiện này nói rằng các phân phối đề xuất gộp lại phủ phân phối mục tiêu, và rằng mỗi phân phối đề xuất chỉ được hỏi về vùng mà nó ghé tới. Một phân phối đề xuất đơn lẻ không cần phủ $\pi$.
@@ -87,7 +87,7 @@ $$ \mathbb{E} \frac{\beta_j(X_{jk}) f(X_{jk}) \pi(X_{jk})}{q_j(X_{jk})} = \int_{
 Trung bình bên trong theo $k$ cũng có kỳ vọng này. Cộng lại theo $j$: $\mathbb{E} \hat{\theta} = \int \big( \sum_j \beta_j \big) f\pi \, d\lambda = \int f \pi \, d\lambda$, vì $\sum_j \beta_j = 1$ ở mọi nơi mà $f\pi \ne 0$.
 :::
 
-Với heuristic cân bằng, mỗi lần rút cộng thêm $f\pi/\sum_l n_l q_l$, bất kể nó đến từ phân phối đề xuất nào:
+Với quy tắc kinh nghiệm cân bằng, mỗi lần rút cộng thêm $f\pi/\sum_l n_l q_l$, bất kể nó đến từ phân phối đề xuất nào:
 
 ```go file=examples/C13/impsamp/impsamp.go region=balance
 for j, q := range qs {
@@ -104,17 +104,17 @@ for j, q := range qs {
 
 Ở đây $g = f\pi$. Đây là lấy mẫu quan trọng thông thường từ hỗn hợp $\sum_l (n_l/n) q_l$, với các số lượng mẫu cố định. Veach đã chứng minh rằng không có cách chọn $\beta_j$ nào khác tốt hơn nhiều.
 
-::: theorem thm:imps-balance-heuristic (Cận của Veach cho heuristic cân bằng) {lean="none: the theorem is not in Mathlib"}
-Cho $\hat{\theta}$ dùng các hàm $\beta_j$ bất kỳ như trong @def:imps-multiple-importance-sampling, và cho $\hat{\theta}_{\mathrm{bal}}$ dùng heuristic cân bằng, với cùng các $n_j$. Khi đó
+::: theorem thm:imps-balance-heuristic (Cận của Veach cho quy tắc kinh nghiệm cân bằng) {lean="none: the theorem is not in Mathlib"}
+Cho $\hat{\theta}$ dùng các hàm $\beta_j$ bất kỳ như trong @def:imps-multiple-importance-sampling, và cho $\hat{\theta}_{\mathrm{bal}}$ dùng quy tắc kinh nghiệm cân bằng, với cùng các $n_j$. Khi đó
 
 $$ \operatorname{Var} \hat{\theta}_{\mathrm{bal}} \le \operatorname{Var} \hat{\theta} + \Big( \frac{1}{\min_j n_j} - \frac{1}{\sum_j n_j} \Big) \pi(f)^2 . $$
 :::
 
-Ta phát biểu định lý này mà không chứng minh [@veach1997, Theorem 9.2], [@veach1995]. Số hạng thêm vào không phụ thuộc vào các phân phối đề xuất. Nó ít ảnh hưởng khi phương sai tương đối $\operatorname{Var} \hat{\theta}/\pi(f)^2$ lớn so với $1/\min_j n_j$, và đó là trường hợp của một tích phân khó. Với $\pi(f) = \int x^2 \varphi(x) \, dx = 1$, với hai phân phối đề xuất $\mathcal{N}(\mp 1.5, 1)$ và 20 lần rút cho mỗi phân phối, $10^4$ lần chạy với các hạt giống $(2026, 1000 + s)$ cho trung bình $0.99925 \pm 0.00069$ và độ lệch chuẩn $0.0686$ cho mỗi lần chạy. Một phân phối đề xuất đơn lẻ với 40 lần rút có phương sai chính xác $203.5793/40$ và độ lệch chuẩn $2.2560$, vì nó chỉ phủ tốt một trong hai cái bướu của $x^2 \varphi(x)$.
+Ta phát biểu định lý này mà không chứng minh [@veach1997, Theorem 9.2], [@veach1995]. Số hạng thêm vào không phụ thuộc vào các phân phối đề xuất. Nó ít ảnh hưởng khi phương sai tương đối $\operatorname{Var} \hat{\theta}/\pi(f)^2$ lớn so với $1/\min_j n_j$, và đó là trường hợp của một tích phân khó. Với $\pi(f) = \int x^2 \varphi(x) \, dx = 1$, với hai phân phối đề xuất $\mathcal{N}(\mp 1.5, 1)$ và 20 lần rút cho mỗi phân phối, $10^4$ lần chạy với các hạt giống $(2026, 1000 + s)$ cho trung bình $0.99925 \pm 0.00069$ và độ lệch chuẩn $0.0686$ cho mỗi lần chạy. Một phân phối đề xuất đơn lẻ với 40 lần rút có phương sai chính xác $203.5793/40$ và độ lệch chuẩn $2.2560$, vì nó chỉ phủ tốt một trong hai bướu của $x^2 \varphi(x)$.
 
 ::: check chk:imps-mixtures
 
 1. Vì sao hỗn hợp phòng vệ không thể giúp ích khi ta chỉ biết $\pi$ sai khác một hằng số và không thể lấy mẫu từ $\pi$?
-2. Chỉ ra rằng heuristic cân bằng thỏa hai điều kiện của @def:imps-multiple-importance-sampling.
+2. Chỉ ra rằng quy tắc kinh nghiệm cân bằng thỏa hai điều kiện của @def:imps-multiple-importance-sampling.
 3. Với $J = 1$, ước lượng lấy mẫu quan trọng nhiều đề xuất là gì, và @thm:imps-balance-heuristic nói gì?
 :::

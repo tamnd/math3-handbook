@@ -95,7 +95,7 @@ Một phân phối đề xuất mũ trên $(5, \infty)$ gần $q^*$ hơn. Đặt
 
 $$ \int_5^\infty \frac{\varphi(x)^2}{q_\kappa(x)} \, dx = \frac{e^{\kappa^2/4 - 5\kappa}}{2\pi\kappa} \int_5^\infty e^{-(x - \kappa/2)^2} \, dx = \frac{e^{\kappa^2/4 - 5\kappa} \operatorname{erfc}(5 - \kappa/2)}{4 \kappa \sqrt{\pi}} , $$
 
-trong đó bước thứ nhất biến đổi về dạng bình phương. Chương trình tính giá trị của công thức này.
+trong đó bước thứ nhất đưa về bình phương đủ. Chương trình tính giá trị của công thức này.
 
 | $\kappa$ | $4$ | $5$ | $5.2$ | $5.3535$ | $6$ |
 | --- | --- | --- | --- | --- | --- |

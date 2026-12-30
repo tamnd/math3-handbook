@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Phương sai @eq:imps-variance cho biết sai số giảm nhanh thế nào khi $n$ đã lớn. Phương sai này có thể vô hạn, hoặc lớn đến mức nó không cho biết điều gì có ích tại những $n$ mà ta có thể chi trả. Chatterjee và Diaconis đã tìm ra một câu trả lời sắc hơn: cỡ mẫu phải vào khoảng $e^L$, trong đó $L$ là entropy tương đối của phân phối mục tiêu đối với phân phối đề xuất [@chatterjee2018, Theorem 1.1]. Mục này chứng minh hai cận của họ.
+Phương sai @eq:imps-variance cho biết sai số giảm nhanh thế nào khi $n$ đã lớn. Phương sai này có thể vô hạn, hoặc lớn đến mức nó không cho biết điều gì có ích tại những $n$ mà ta có thể chi trả. Chatterjee và Diaconis đã tìm ra một câu trả lời chặt hơn: cỡ mẫu phải vào khoảng $e^L$, trong đó $L$ là entropy tương đối của phân phối mục tiêu đối với phân phối đề xuất [@chatterjee2018, Theorem 1.1]. Mục này chứng minh hai cận của họ.
 
 ## Entropy tương đối
 
@@ -73,10 +73,10 @@ Lấy $a = 3$ và $f = 1$, nên $\theta = 1$, $L = 4.5$ và $e^L = 90$. Khi đó
 | $10^5$ | $11.51$ | $0.129$ | $0.285$ | $0.870$ |
 | $10^6$ | $13.82$ | $0.044$ | $0.090$ | $0.588$ |
 
-Độ lệch chuẩn $\sqrt{\operatorname{Var}_q w/n}$ lớn hơn sai số quan sát được tại mọi $n$ của bảng, gấp $6.3$ lần tại $n = 10^3$ và vẫn gấp $2.0$ lần tại $n = 10^6$. Ở đây $\log w(Y)$ có độ lệch chuẩn $a = 3$, so với kỳ vọng $L = 4.5$, nên nó không tập trung, và cận không chặt. Với $a$ lớn hơn, tỉ số $a/L = 2/a$ nhỏ hơn, và ngưỡng sắc hơn. @fig:imps-sample-size cho thấy điều này, và @exr:imps-cd-sharp chứng minh rằng ngưỡng là chặt khi $a \to \infty$.
+Độ lệch chuẩn $\sqrt{\operatorname{Var}_q w/n}$ lớn hơn sai số quan sát được tại mọi $n$ của bảng, gấp $6.3$ lần tại $n = 10^3$ và vẫn gấp $2.0$ lần tại $n = 10^6$. Ở đây $\log w(Y)$ có độ lệch chuẩn $a = 3$, so với kỳ vọng $L = 4.5$, nên nó không tập trung, và cận không chặt. Với $a$ lớn hơn, tỉ số $a/L = 2/a$ nhỏ hơn, và ngưỡng chặt hơn. @fig:imps-sample-size cho thấy điều này, và @exr:imps-cd-sharp chứng minh rằng ngưỡng là chặt khi $a \to \infty$.
 
 ::: figure fig:imps-sample-size {fig=c13-imps-sample-size width=0.85}
-Trung bình của $\lvert I_n(1) - 1 \rvert$ trên 100 lần chạy, theo $\log n$, với các phép dịch Gauss $a = 2$, $3$ và $4$. Các vạch đứng ngắn đánh dấu $\log n = L = a^2/2$. Mỗi đường cong bắt đầu ở trên 1 và giảm khi $n$ tăng. Với $a = 4$, đường cong nằm giữa $0.8$ và $1.05$ từ $\log n = 2$ đến $\log n = 7$, rồi giảm xuống $0.28$ tại $n = 10^6$. 100 lần chạy này không phải là các lần chạy của bảng, và với các trọng số nặng như vậy, các trung bình của chúng khác nhau một chút.
+Trung bình của $\lvert I_n(1) - 1 \rvert$ trên 100 lần chạy, theo $\log n$, với các phép dịch Gauss $a = 2$, $3$ và $4$. Các vạch đứng ngắn đánh dấu $\log n = L = a^2/2$. Mỗi đường cong bắt đầu ở trên 1 và giảm khi $n$ tăng. Với $a = 4$, đường cong nằm giữa $0.8$ và $1.05$ từ $\log n = 2$ đến $\log n = 7$, rồi giảm xuống $0.28$ tại $n = 10^6$. Một trăm lần chạy này không phải là các lần chạy của bảng, và với các trọng số nặng như vậy, các trung bình của chúng khác nhau một chút.
 :::
 
 ::: pitfall pit:imps-small-error-bar (Một mẫu nhỏ che giấu một phương sai lớn)

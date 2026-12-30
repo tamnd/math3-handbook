@@ -20,7 +20,7 @@ Vì $X \le b$, hàm sinh tích lũy $\Lambda(\theta) = \log \mathbb{E} e^{\theta
 
 $$ \Lambda(\gamma) = 0 , \quad \text{tức là} \quad \mathbb{E} e^{\gamma X} = 1 . $$ {#eq:imps-cramer-root}
 
-Ta gọi $\gamma$ là *nghiệm Cramér*. Nó đóng vai trò của $R$ trong @prop:ldev-lundberg, với các bước $Z_i = Y_i - cT_i$ của mô hình đó. Cho $\tilde{\mathbb{P}}$ là một xác suất mà dưới nó các $X_i$ độc lập cùng phân phối với phân phối nghiêng $e^{\gamma x} \mathbb{P}(X \in dx)$ của @def:ldev-tilted. Vì $\Lambda(\gamma) = 0$, đây là một xác suất. Kỳ vọng $\Lambda'(\gamma)$ của nó dương: $\Lambda'$ tăng ngặt trên $(0, \infty)$ theo phần 4 của @prop:ldev-tilted-mean, và giá trị trung bình của nó trên $[0, \gamma]$ là $(\Lambda(\gamma) - \Lambda(0))/\gamma = 0$.
+Ta gọi $\gamma$ là *nghiệm Cramér*. Nó đóng vai trò của $R$ trong @prop:ldev-lundberg, với các bước $Z_i = Y_i - cT_i$ của mô hình đó. Cho $\tilde{\mathbb{P}}$ là một độ đo xác suất, dưới đó các $X_i$ độc lập cùng phân phối với phân phối nghiêng $e^{\gamma x} \mathbb{P}(X \in dx)$ của @def:ldev-tilted. Vì $\Lambda(\gamma) = 0$, đây là một xác suất. Kỳ vọng $\Lambda'(\gamma)$ của nó dương: $\Lambda'$ tăng ngặt trên $(0, \infty)$ theo phần 4 của @prop:ldev-tilted-mean, và giá trị trung bình của nó trên $[0, \gamma]$ là $(\Lambda(\gamma) - \Lambda(0))/\gamma = 0$.
 
 ::: definition def:imps-siegmund-estimator (Ước lượng Siegmund) {lean="none: Mathlib has no name for this estimator"}
 Chạy bước ngẫu nhiên dưới $\tilde{\mathbb{P}}$ cho đến thời điểm $\tau$, và trả về $R = e^{-\gamma S_\tau}$. Trung bình của $N$ bản sao độc lập của $R$ là **ước lượng Siegmund** của $\psi(u)$.
@@ -66,7 +66,7 @@ Lấy kỳ vọng dưới $\tilde{\mathbb{P}}$, và dùng phần 1: $e^{-\gamma(
 
 Cận trên $\psi(u) \le e^{-\gamma u}$ lại là bất đẳng thức Lundberg, ở đây là một kết quả phụ. @exr:imps-lundberg chứng minh nó theo một cách thứ ba, với [[martingale|martingale]] $e^{\gamma S_n}$ và @thm:mart-optional-stopping, tức [[optional-stopping-theorem|định lý dừng tùy chọn]].
 
-## Một ví dụ có lời giải
+## Một ví dụ mẫu
 
 Cho $X$ có phân phối đều trên $[-1.2, 1]$, nên $\mathbb{E} X = -0.1$ và $b = 1$. Khi đó @eq:imps-cramer-root trở thành $(e^{\gamma} - e^{-1.2\gamma})/(2.2\gamma) = 1$, và phương pháp chia đôi cho $\gamma = 0.500839$. Phân phối nghiêng có mật độ tỉ lệ với $e^{\gamma x}$ trên $[-1.2, 1]$ và kỳ vọng $0.098032$, và chương trình rút từ phân phối này bằng phương pháp nghịch đảo. Cận của phần 3 là $e^{2\gamma} - 1 = 1.7228$. Với $N = 10^5$ lần chạy và hạt giống $(2026, 9)$:
 
@@ -79,7 +79,7 @@ Cho $X$ có phân phối đều trên $[-1.2, 1]$, nên $\mathbb{E} X = -0.1$ v�
 
 Độ lệch chuẩn tương đối của một bản sao của $R$ là $0.111$ với mọi $u$, nhỏ hơn rất nhiều so với cận $\sqrt{1.7228} = 1.31$. Các giá trị ước lượng nằm giữa hai cận của phần 2. Trung bình của $\tau$ lớn hơn $u/0.098$ một chút; đó là thời gian để độ trôi nghiêng đi hết quãng $u$. Vậy chi phí của một lần chạy chỉ tăng tuyến tính theo $u$.
 
-Để so sánh, Monte Carlo thô đã chạy $10^5$ bước ngẫu nhiên dài $1500$ bước với hạt giống $(2026, 10)$ tại $u = 5$. Nó cho $6.962 \cdot 10^{-2}$ với sai số chuẩn $8.05 \cdot 10^{-4}$, gấp 33 lần sai số của ước lượng Siegmund. Ngoài ra, 93 phần trăm số bước ngẫu nhiên của nó chạy hết cả 1500 bước, so với trung bình 54.5 bước cho một bước ngẫu nhiên nghiêng. Nó cũng có độ chệch, vì một bước ngẫu nhiên có thể vượt qua $u$ sau bước thứ $1500$. Tại $u = 50$, nó sẽ cần khoảng $9 \cdot 10^{10}$ bước ngẫu nhiên cho một lần trúng. @fig:imps-siegmund cho thấy các quỹ đạo của cả hai loại với $u = 10$.
+Để so sánh, Monte Carlo thô đã chạy $10^5$ quỹ đạo của bước ngẫu nhiên, mỗi quỹ đạo dài $1500$ bước, với hạt giống $(2026, 10)$ tại $u = 5$. Nó cho $6.962 \cdot 10^{-2}$ với sai số chuẩn $8.05 \cdot 10^{-4}$, gấp 33 lần sai số của ước lượng Siegmund. Ngoài ra, 93 phần trăm số quỹ đạo của nó chạy hết cả 1500 bước, so với trung bình 54.5 bước cho một quỹ đạo nghiêng. Nó cũng có độ chệch, vì một quỹ đạo có thể vượt qua $u$ sau bước thứ $1500$. Tại $u = 50$, nó sẽ cần khoảng $9 \cdot 10^{10}$ quỹ đạo cho một lần trúng. @fig:imps-siegmund cho thấy các quỹ đạo của cả hai loại với $u = 10$.
 
 ::: figure fig:imps-siegmund {fig=c13-imps-siegmund width=0.85}
 Các quỹ đạo của bước ngẫu nhiên có gia số phân phối đều trên $[-1.2, 1]$, với $u = 10$ (đường nét đứt). Các đường mảnh màu xám: năm quỹ đạo dưới phân phối ban đầu, trôi xuống với tốc độ $0.1$ và không đạt tới $u$. Các đường đậm: năm quỹ đạo dưới phân phối nghiêng, trôi lên với tốc độ $0.098$ và dừng khi chúng vượt qua $u$.

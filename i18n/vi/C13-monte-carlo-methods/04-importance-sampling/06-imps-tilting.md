@@ -28,7 +28,7 @@ $$ 1 \ge \frac{\log \mathbb{E} R_n^2}{2 \log p_n} \ge \frac{\log C}{2 \log p_n} 
 
 Giá trị ghi lại thô $R_n = \mathbf{1}_A$ với $\mathbb{P}(A) = p_n$ có $\mathbb{E} R_n^2 = p_n$, nên tỉ số bằng $\frac{1}{2}$. Nó không có tính chất nào trong hai tính chất trên.
 
-## Ước lượng theo phép nghiêng
+## Ước lượng nghiêng
 
 Cho $X_1, X_2, \ldots$ là các biến ngẫu nhiên thực độc lập cùng phân phối, không phải hằng số, với kỳ vọng $m$ và một [[cumulant-generating-function|hàm sinh tích lũy]] $\Lambda$ hữu hạn trên $\mathbb{R}$. Đặt $S_n = X_1 + \cdots + X_n$, cho $a > m$, và đặt $p_n = \mathbb{P}(S_n \ge na)$. [[rate-function|Hàm tốc độ]] $I$ của nó được cho bởi @eq:ldev-rate.
 
@@ -38,7 +38,7 @@ $$ R_n = W_n \mathbf{1}\{S_n \ge na\} , \qquad W_n = e^{-\lambda S_n + n\Lambda(
 
 và $\mathbb{E}_\lambda R_n = p_n$ theo phần 3 của @prop:ldev-tilted-mean. Ở đây $W_n$ là trọng số quan trọng của vectơ $(X_1, \ldots, X_n)$.
 
-::: theorem thm:imps-log-efficiency (Ước lượng theo phép nghiêng có hiệu quả lôgarit) {lean="none: the change of law is MeasureTheory.integral_toReal_rnDeriv_mul; Cramér's theorem is not in Mathlib"}
+::: theorem thm:imps-log-efficiency (Ước lượng nghiêng có hiệu quả lôgarit) {lean="none: the change of law is MeasureTheory.integral_toReal_rnDeriv_mul; Cramér's theorem is not in Mathlib"}
 Với các giả thiết trên, cho $\lambda \in \mathbb{R}$ thỏa $\Lambda'(\lambda) = a$. Khi đó $\lambda > 0$, $0 < I(a) < \infty$, và
 
 $$ \lim_{n \to \infty} \frac{1}{n} \log \mathbb{E}_\lambda R_n^2 = -2I(a) = 2 \lim_{n \to \infty} \frac{1}{n} \log p_n . $$
@@ -62,7 +62,7 @@ $$ \limsup_n \frac{1}{n} \log \mathbb{E}_\lambda R_n^2 \le -I(a) + \lim_n \frac{
 *Hiệu quả.* Chia hai giới hạn cho nhau. Vì $I(a) > 0$, $\log \mathbb{E}_\lambda R_n^2 / (2 \log p_n) \to (-2I(a))/(-2I(a)) = 1$.
 :::
 
-Chứng minh dùng cận $W_n \le e^{-n(\lambda a - \Lambda(\lambda))}$ trên biến cố, và $\lambda$ làm cho số mũ lớn nhất. Một phép nghiêng với kỳ vọng $b > a$ làm cho biến cố dễ xảy ra, nhưng khi đó các trọng số gần $S_n = na$ lớn hơn $e^{-nI(a)}$, và ta mất số mũ; @exr:imps-shift-efficiency cho thấy cùng sự mất mát đó cho một đuôi chuẩn. Với một biến cố hai phía như $\{\lvert S_n \rvert \ge na\}$ với các bước chuẩn tắc, không có phép nghiêng đơn lẻ nào có hiệu quả, nhưng hỗn hợp của các phép nghiêng theo $a$ và $-a$ thì có (@exr:imps-two-sided).
+Chứng minh dùng cận $W_n \le e^{-n(\lambda a - \Lambda(\lambda))}$ trên biến cố, và $\lambda$ làm cho số mũ lớn nhất. Một phép nghiêng với kỳ vọng $b > a$ làm cho biến cố dễ xảy ra, nhưng khi đó các trọng số gần $S_n = na$ lớn hơn $e^{-nI(a)}$, và ta mất số mũ; @exr:imps-shift-efficiency cho thấy cùng sự mất mát đó cho một đuôi chuẩn. Với một biến cố hai phía như $\{\lvert S_n \rvert \ge na\}$ với các bước có phân phối chuẩn tắc, không có phép nghiêng đơn lẻ nào có hiệu quả, nhưng hỗn hợp của các phép nghiêng theo $a$ và $-a$ thì có (@exr:imps-two-sided).
 
 ## Một đồng xu ra mặt ngửa 80 phần trăm
 
@@ -79,12 +79,12 @@ $$ \mathbb{E}_\lambda R_n^2 = \mathbb{E}[W_n \mathbf{1}\{S_n \ge na\}] = \sum_{k
 | 400 | $2.177241 \cdot 10^{-35}$ | $-0.19953$ | $-0.39283$ | $11.1075$ | $4.5930 \cdot 10^{34}$ |
 | 1600 | $3.877349 \cdot 10^{-136}$ | $-0.19487$ | $-0.38776$ | $23.1018$ | $2.5791 \cdot 10^{135}$ |
 
-Cột thứ ba dần tới $-I(0.8) = -0.192745$ một cách chậm chạp, và cột thứ tư dần tới $-2I(0.8) = -0.38549$, như định lý khẳng định. Cột cuối là phương sai tương đối của giá trị ghi lại thô. Phương sai tương đối của giá trị ghi lại theo phép nghiêng cũng tăng, nhưng chỉ theo một thừa số gần 2 khi $n$ tăng 4 lần, xấp xỉ như $\sqrt{n}$. Vậy ở đây ước lượng theo phép nghiêng không có sai số tương đối bị chặn. Chi phí của một sai số tương đối cố định tăng như $\sqrt{n}$ với phép nghiêng và như $e^{0.19 n}$ với phương pháp thô.
+Cột thứ ba dần tới $-I(0.8) = -0.192745$ một cách chậm chạp, và cột thứ tư dần tới $-2I(0.8) = -0.38549$, như định lý khẳng định. Cột cuối là phương sai tương đối của giá trị ghi lại thô. Phương sai tương đối của giá trị ghi lại theo phép nghiêng cũng tăng, nhưng chỉ theo một thừa số gần 2 khi $n$ tăng 4 lần, xấp xỉ như $\sqrt{n}$. Vậy ở đây ước lượng nghiêng không có sai số tương đối bị chặn. Chi phí của một sai số tương đối cố định tăng như $\sqrt{n}$ với phép nghiêng và như $e^{0.19 n}$ với phương pháp thô.
 
 Với $n = 100$, cận của @prop:ldev-importance là $e^{-nI}/p_n - 1 = 6.6314$, lớn hơn giá trị chính xác $5.1619$. Một lần chạy gồm $10^4$ giá trị ghi lại theo phép nghiêng với hạt giống $(2026, 8)$ cho $5.767914 \cdot 10^{-10}$ với sai số chuẩn $1.292 \cdot 10^{-11}$, tức là cách $p_{100}$ một khoảng $1.46$ sai số chuẩn. Monte Carlo thô sẽ cần khoảng $10^4 \cdot 1.7923 \cdot 10^9 / 5.1619 = 3.5 \cdot 10^{12}$ lần rút để đạt cùng sai số tương đối. @fig:imps-tilting cho thấy vì sao phép nghiêng hiệu quả: phân phối nghiêng đặt khối lượng của nó tại biên của biến cố.
 
 ::: figure fig:imps-tilting {fig=c13-imps-tilting width=0.85}
-Phân phối của $S_{100}$ với một đồng xu cân đối (các chấm) và với đồng xu nghiêng có xác suất ra mặt ngửa $0.8$ (các vòng tròn), trên thang lôgarit. Biến cố $S_{100} \ge 80$ nằm bên phải đường nét đứt. Phân phối nghiêng có kỳ vọng $na = 80$ nằm trên đường này, nên khoảng một nửa số lần chạy theo phép nghiêng trúng biến cố.
+Phân phối của $S_{100}$ với một đồng xu cân đối (các chấm) và với đồng xu nghiêng có xác suất ra mặt ngửa $0.8$ (các vòng tròn), trên thang lôgarit. Biến cố $S_{100} \ge 80$ nằm bên phải đường nét đứt. Phân phối nghiêng có kỳ vọng $na = 80$ nằm trên đường này, nên khoảng một nửa số lần chạy nghiêng trúng biến cố.
 :::
 
 ::: pitfall pit:imps-overshoot (Một phép nghiêng vượt quá)

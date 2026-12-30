@@ -22,7 +22,7 @@ ESS không đổi khi ta nhân mọi trọng số với cùng một hằng số,
 
 ## Giới hạn
 
-Để tìm giới hạn, ta cần thêm một đại lượng. Cho $w = \pi/q$ là trọng số đã chuẩn hóa, sao cho $\mathbb{E}_q w = 1$ khi $q > 0$ ở mọi nơi mà $\pi > 0$. *Khoảng cách chi bình phương* của $\pi$ tới $q$ là $\chi^2(\pi \| q) = \mathbb{E}_q w^2 - 1 = \operatorname{Var}_q w$.
+Để tìm giới hạn, ta cần thêm một đại lượng. Cho $w = \pi/q$ là trọng số đã chuẩn hóa, sao cho $\mathbb{E}_q w = 1$ khi $q > 0$ ở mọi nơi mà $\pi > 0$. *Khoảng cách khi bình phương* của $\pi$ tới $q$ là $\chi^2(\pi \| q) = \mathbb{E}_q w^2 - 1 = \operatorname{Var}_q w$.
 
 ::: proposition prop:imps-ess-limit (Giới hạn của cỡ mẫu hiệu dụng) {lean="none: the strong law is ProbabilityTheory.strong_law_ae; the statement is not in Mathlib"}
 Giả sử $q > 0$ ở mọi nơi mà $\pi > 0$, cho $X_1, X_2, \dots$ độc lập với mật độ $q$, và cho $\mathrm{ESS}_n$ là cỡ mẫu hiệu dụng của $w_u(X_1), \dots, w_u(X_n)$. Khi đó, hầu chắc chắn,
