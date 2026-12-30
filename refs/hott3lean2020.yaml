@@ -1,0 +1,10 @@
+key: hott3lean2020
+type: software
+authors: [The hott3 developers]
+last_names: [The hott3 developers]
+title: "hott3: homotopy type theory in Lean 3"
+commit: 7ead7a8a2503049eacd45cbff6587802bae2add2
+year: 2020
+url: https://github.com/gebner/hott3
+open: true
+note: Looked at on 30 December 2026. An attribute on each definition rejects proofs that eliminate a proposition into data. The authors conjecture that the system with this check is consistent with univalence.

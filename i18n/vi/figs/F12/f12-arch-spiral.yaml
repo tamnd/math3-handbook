@@ -1,0 +1,6 @@
+# The labels of figs/F12/f12-arch-spiral.py in Vietnamese.
+'$O$': '$O$'
+'$Q$': '$Q$'
+'$R$': '$R$'
+alt:
+  f12-arch-spiral: "Nửa vòng đầu tiên của một đường xoắn ốc bắt đầu tại O. Tia OQ hướng thẳng lên trên, tạo góc 90 độ với đường thẳng ban đầu dọc theo trục nằm ngang. Một đường tròn nhỏ tâm O, với bán kính bằng một phần ba OQ, cắt đường xoắn ốc tại R. Tia OR tạo một góc 30 độ với đường thẳng ban đầu."

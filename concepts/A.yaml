@@ -9002,6 +9002,239 @@
     vi: [các nhóm con lồi]
   home: A14/05-ordered-groups-holder/06-ogh-convex
   prerequisites: [ordered-group, subgroup]
+- id: general-algebra
+  term:
+    en: general algebra
+    vi: đại số tổng quát
+  forms:
+    en: [general algebras]
+    vi: [các đại số tổng quát]
+  home: A14/06-algebras-and-congruences/02-alc-algebras
+  prerequisites: [first-order-structure]
+- id: algebra-homomorphism
+  term:
+    en: homomorphism of algebras
+    vi: đồng cấu đại số
+  forms:
+    en: [homomorphisms of algebras]
+    vi: [các đồng cấu đại số]
+  home: A14/06-algebras-and-congruences/03-alc-homomorphisms-products
+  prerequisites: [general-algebra]
+- id: direct-product-of-algebras
+  term:
+    en: direct product of algebras
+    vi: tích trực tiếp của các đại số
+  forms:
+    en: [direct products of algebras]
+    vi: [các tích trực tiếp của các đại số]
+  home: A14/06-algebras-and-congruences/03-alc-homomorphisms-products
+  prerequisites: [general-algebra]
+- id: algebra-congruence
+  term:
+    en: congruence of an algebra
+    vi: tương đẳng của đại số
+  forms:
+    en: [congruences of an algebra]
+    vi: [các tương đẳng của đại số]
+  home: A14/06-algebras-and-congruences/04-alc-congruences
+  prerequisites: [general-algebra, equivalence-relation]
+- id: quotient-algebra
+  term:
+    en: quotient algebra
+    vi: đại số thương
+  forms:
+    en: [quotient algebras]
+    vi: [các đại số thương]
+  home: A14/06-algebras-and-congruences/04-alc-congruences
+  prerequisites: [algebra-congruence, quotient-set]
+- id: principal-congruence
+  term:
+    en: principal congruence
+    vi: tương đẳng chính
+  forms:
+    en: [principal congruences]
+    vi: [các tương đẳng chính]
+  home: A14/06-algebras-and-congruences/04-alc-congruences
+  prerequisites: [algebra-congruence]
+- id: unary-polynomial
+  term:
+    en: unary polynomial
+    vi: đa thức một ngôi
+  forms:
+    en: [unary polynomials]
+    vi: [các đa thức một ngôi]
+  home: A14/06-algebras-and-congruences/04-alc-congruences
+  prerequisites: [general-algebra, first-order-term]
+- id: congruence-lattice
+  term:
+    en: congruence lattice
+    vi: dàn tương đẳng
+  forms:
+    en: [congruence lattices]
+    vi: [các dàn tương đẳng]
+  home: A14/06-algebras-and-congruences/06-alc-congruence-lattices
+  prerequisites: [algebra-congruence, algebraic-lattice]
+- id: gratzer-schmidt-theorem
+  term:
+    en: Grätzer-Schmidt theorem
+    vi: định lý Grätzer-Schmidt
+  home: A14/06-algebras-and-congruences/06-alc-congruence-lattices
+  prerequisites: [congruence-lattice]
+- id: finite-lattice-representation-problem
+  term:
+    en: finite lattice representation problem
+    vi: bài toán biểu diễn dàn hữu hạn
+  home: A14/06-algebras-and-congruences/06-alc-congruence-lattices
+  prerequisites: [congruence-lattice]
+- id: factor-congruence
+  term:
+    en: factor congruence
+    vi: tương đẳng nhân tử
+  forms:
+    en: [factor congruences]
+    vi: [các tương đẳng nhân tử]
+  home: A14/06-algebras-and-congruences/07-alc-factor-congruences
+  prerequisites: [algebra-congruence, direct-product-of-algebras]
+- id: directly-indecomposable-algebra
+  term:
+    en: directly indecomposable algebra
+    vi: đại số không phân tích trực tiếp được
+  forms:
+    en: [directly indecomposable, directly indecomposable algebras]
+    vi: [không phân tích trực tiếp được, các đại số không phân tích trực tiếp được]
+  home: A14/06-algebras-and-congruences/07-alc-factor-congruences
+  prerequisites: [direct-product-of-algebras]
+- id: subdirect-product-of-algebras
+  term:
+    en: subdirect product of algebras
+    vi: tích trực tiếp con của các đại số
+  forms:
+    en: [subdirect products of algebras]
+    vi: [các tích trực tiếp con của các đại số]
+  home: A14/06-algebras-and-congruences/08-alc-subdirect
+  prerequisites: [direct-product-of-algebras, first-order-substructure]
+- id: subdirectly-irreducible-algebra
+  term:
+    en: subdirectly irreducible algebra
+    vi: đại số bất khả quy trực tiếp con
+  forms:
+    en: [subdirectly irreducible, subdirectly irreducible algebras]
+    vi: [bất khả quy trực tiếp con, các đại số bất khả quy trực tiếp con]
+  home: A14/06-algebras-and-congruences/08-alc-subdirect
+  prerequisites: [subdirect-product-of-algebras]
+- id: simple-general-algebra
+  term:
+    en: simple algebra
+    vi: đại số đơn
+  forms:
+    en: [simple algebras]
+    vi: [các đại số đơn]
+  home: A14/06-algebras-and-congruences/08-alc-subdirect
+  prerequisites: [algebra-congruence]
+- id: monolith
+  term:
+    en: monolith
+    vi: monolith
+  forms:
+    en: [monoliths]
+    vi: [các monolith]
+  home: A14/06-algebras-and-congruences/08-alc-subdirect
+  prerequisites: [subdirectly-irreducible-algebra]
+- id: birkhoff-subdirect-representation-theorem
+  term:
+    en: 'Birkhoff''s subdirect representation theorem'
+    vi: định lý biểu diễn trực tiếp con của Birkhoff
+  home: A14/06-algebras-and-congruences/08-alc-subdirect
+  prerequisites: [subdirectly-irreducible-algebra, zorn-lemma]
+- id: variety-of-algebras
+  term:
+    en: variety of algebras
+    vi: đa tạp các đại số
+  forms:
+    en: [variety, varieties, varieties of algebras]
+    vi: [đa tạp, các đa tạp]
+  home: A14/07-free-algebras-hsp/02-hsp-operators
+  prerequisites: [general-algebra, direct-product-of-algebras, proper-class]
+- id: term-algebra
+  term:
+    en: term algebra
+    vi: đại số hạng thức
+  forms:
+    en: [term algebras]
+    vi: [các đại số hạng thức]
+  home: A14/07-free-algebras-hsp/03-hsp-terms
+  prerequisites: [first-order-term, general-algebra]
+  mathlib: FirstOrder.Language.Term
+- id: term-operation
+  term:
+    en: term operation
+    vi: phép toán hạng thức
+  forms:
+    en: [term operations]
+    vi: [các phép toán hạng thức]
+  home: A14/07-free-algebras-hsp/03-hsp-terms
+  prerequisites: [term-algebra]
+  mathlib: FirstOrder.Language.Term.realize
+- id: identity-of-algebras
+  term:
+    en: identity of algebras
+    vi: đồng nhất thức
+  forms:
+    en: [identity, identities]
+    vi: [các đồng nhất thức]
+  home: A14/07-free-algebras-hsp/04-hsp-identities
+  prerequisites: [term-algebra]
+- id: equational-theory
+  term:
+    en: equational theory
+    vi: lý thuyết đẳng thức
+  forms:
+    en: [equational theories]
+    vi: [các lý thuyết đẳng thức]
+  home: A14/07-free-algebras-hsp/04-hsp-identities
+  prerequisites: [identity-of-algebras, polarity]
+- id: relatively-free-algebra
+  term:
+    en: free algebra of a class
+    vi: đại số tự do của một lớp
+  forms:
+    en: [free algebra of the class, free algebras of a class]
+    vi: [đại số tự do của lớp, các đại số tự do của một lớp]
+  home: A14/07-free-algebras-hsp/05-hsp-free-algebras
+  prerequisites: [term-algebra, algebra-congruence, identity-of-algebras]
+- id: birkhoff-hsp-theorem
+  term:
+    en: 'Birkhoff''s HSP theorem'
+    vi: định lý HSP của Birkhoff
+  home: A14/07-free-algebras-hsp/06-hsp-birkhoff
+  prerequisites: [variety-of-algebras, relatively-free-algebra]
+- id: fully-invariant-congruence
+  term:
+    en: fully invariant congruence
+    vi: tương đẳng bất biến hoàn toàn
+  forms:
+    en: [fully invariant, fully invariant congruences]
+    vi: [bất biến hoàn toàn, các tương đẳng bất biến hoàn toàn]
+  home: A14/07-free-algebras-hsp/07-hsp-equational-logic
+  prerequisites: [algebra-congruence, term-algebra]
+- id: birkhoff-completeness-theorem
+  term:
+    en: completeness of equational logic
+    vi: tính đầy đủ của logic đẳng thức
+  forms:
+    en: ['Birkhoff''s completeness theorem']
+    vi: [định lý đầy đủ của Birkhoff]
+  home: A14/07-free-algebras-hsp/07-hsp-equational-logic
+  prerequisites: [fully-invariant-congruence, equational-theory]
+- id: locally-finite-variety
+  term:
+    en: locally finite variety
+    vi: đa tạp hữu hạn địa phương
+  forms:
+    en: [locally finite varieties]
+    vi: [các đa tạp hữu hạn địa phương]
+  home: A14/07-free-algebras-hsp/08-hsp-locally-finite
+  prerequisites: [variety-of-algebras, relatively-free-algebra]
 - id: semiregular-action
   term:
     en: semiregular action
@@ -10303,6 +10536,78 @@
     vi: [các hốc]
   home: A20/04-real-imaginary-roots/08-rirt-affine-weyl
   prerequisites: [affine-weyl-group]
+- id: central-extension-of-lie-algebra
+  term:
+    en: central extension of a Lie algebra
+    vi: mở rộng tâm của đại số Lie
+  forms:
+    en: [central extension, central extensions, central extensions of Lie algebras]
+    vi: [mở rộng tâm, các mở rộng tâm]
+  home: A20/05-affine-loop-algebras/02-afla-extensions
+  prerequisites: [lie-algebra-homomorphism, center-of-lie-algebra]
+- id: lie-algebra-two-cocycle
+  term:
+    en: 2-cocycle of a Lie algebra
+    vi: 2-đối chu trình của đại số Lie
+  forms:
+    en: [2-cocycle, 2-cocycles, 2-cocycles of Lie algebras]
+    vi: [2-đối chu trình, các 2-đối chu trình]
+  home: A20/05-affine-loop-algebras/02-afla-extensions
+  prerequisites: [central-extension-of-lie-algebra]
+- id: loop-algebra
+  term:
+    en: loop algebra
+    vi: đại số vòng
+  forms:
+    en: [loop algebras]
+    vi: [các đại số vòng]
+  home: A20/05-affine-loop-algebras/03-afla-loop
+  prerequisites: [simple-lie-algebra]
+- id: affine-lie-algebra
+  term:
+    en: affine Lie algebra
+    vi: đại số Lie afin
+  forms:
+    en: [affine Lie algebras]
+    vi: [các đại số Lie afin]
+  home: A20/05-affine-loop-algebras/04-afla-realization
+  prerequisites: [loop-algebra, lie-algebra-two-cocycle, kac-moody-algebra, affine-cartan-matrix]
+- id: level-of-weight
+  term:
+    en: level of a weight
+    vi: mức của một trọng
+  forms:
+    en: [level, levels]
+    vi: [mức]
+  home: A20/05-affine-loop-algebras/05-afla-roots
+  prerequisites: [canonical-central-element, weight-of-module]
+- id: twisted-loop-algebra
+  term:
+    en: twisted loop algebra
+    vi: đại số vòng xoắn
+  forms:
+    en: [twisted loop algebras]
+    vi: [các đại số vòng xoắn]
+  home: A20/05-affine-loop-algebras/07-afla-twisted
+  prerequisites: [loop-algebra, affine-lie-algebra]
+- id: homogeneous-heisenberg-subalgebra
+  term:
+    en: homogeneous Heisenberg subalgebra
+    vi: đại số con Heisenberg thuần nhất
+  forms:
+    en: [homogeneous Heisenberg subalgebras]
+    vi: [các đại số con Heisenberg thuần nhất]
+  home: A20/05-affine-loop-algebras/08-afla-heisenberg
+  prerequisites: [heisenberg-lie-algebra, affine-lie-algebra, lie-subalgebra]
+- id: evaluation-module
+  term:
+    en: evaluation module
+    vi: môđun lấy giá trị
+  forms:
+    en: [evaluation modules]
+    vi: [các môđun lấy giá trị]
+  home: A20/05-affine-loop-algebras/08-afla-heisenberg
+  prerequisites: [loop-algebra, lie-module]
 - id: essential-submodule
   term:
     en: essential submodule
@@ -10365,3 +10670,97 @@
     en: [Goldie ranks]
   home: A18/04-goldie-theorem/07-gold-rank
   prerequisites: [goldie-theorem, uniform-dimension]
+- id: primitive-ring
+  term:
+    en: left primitive ring
+    vi: vành nguyên thủy trái
+  forms:
+    en: [left primitive rings, primitive ring, primitive rings, right primitive ring, right primitive rings]
+  home: A18/05-primitive-rings-density/02-prmt-primitive
+  prerequisites: [simple-module, ring]
+- id: primitive-ideal
+  term:
+    en: primitive ideal
+    vi: iđêan nguyên thủy
+  forms:
+    en: [primitive ideals]
+  home: A18/05-primitive-rings-density/02-prmt-primitive
+  prerequisites: [primitive-ring, simple-module, ideal]
+- id: jacobson-density-theorem
+  term:
+    en: Jacobson density theorem
+    vi: định lý trù mật Jacobson
+  forms:
+    en: [Jacobson's density theorem, density theorem of Jacobson]
+  home: A18/05-primitive-rings-density/03-prmt-density
+  prerequisites: [simple-module, division-ring, schur-lemma]
+- id: semiprimitive-ring
+  term:
+    en: semiprimitive ring
+    vi: vành nửa nguyên thủy
+  forms:
+    en: [semiprimitive rings, semiprimitive]
+  home: A18/05-primitive-rings-density/05-prmt-semiprimitive
+  prerequisites: [jacobson-radical, primitive-ideal]
+- id: jacobson-commutativity-theorem
+  term:
+    en: Jacobson's commutativity theorem
+    vi: định lý giao hoán Jacobson
+  forms:
+    en: [Jacobson commutativity theorem]
+  home: A18/05-primitive-rings-density/06-prmt-commutativity
+  prerequisites: [jacobson-density-theorem, wedderburn-little-theorem, semiprimitive-ring]
+- id: unitary-similarity
+  term:
+    en: unitary similarity
+    vi: tính đồng dạng unita
+  forms:
+    en: [unitarily similar, unitarily similar matrices]
+    vi: [đồng dạng unita, các ma trận đồng dạng unita]
+  home: A17/01-unitary-similarity/01-usim-opening
+  prerequisites: [unitary-operator, similar-matrices]
+- id: specht-theorem
+  term:
+    en: Specht's theorem
+    vi: định lý Specht
+  forms:
+    en: [Specht theorem, theorem of Specht]
+    vi: [định lý của Specht]
+  home: A17/01-unitary-similarity/04-usim-specht
+  prerequisites: [unitary-similarity, trace]
+- id: toeplitz-hausdorff-theorem
+  term:
+    en: Toeplitz-Hausdorff theorem
+    vi: định lý Toeplitz-Hausdorff
+  forms:
+    en: [theorem of Toeplitz and Hausdorff]
+    vi: [định lý của Toeplitz và Hausdorff]
+  home: A17/01-unitary-similarity/05-usim-numerical-range
+  prerequisites: [numerical-range, convex-set]
+- id: numerical-radius
+  term:
+    en: numerical radius
+    vi: bán kính số
+  forms:
+    en: [numerical radii]
+    vi: [các bán kính số]
+  home: A17/01-unitary-similarity/07-usim-numerical-radius
+  prerequisites: [numerical-range, spectral-norm]
+- id: unitary-dilation
+  term:
+    en: unitary dilation
+    vi: phép giãn unita
+  forms:
+    en: [unitary dilations]
+    vi: [các phép giãn unita]
+  home: A17/01-unitary-similarity/08-usim-dilations
+  prerequisites: [unitary-operator, spectral-norm, operator-square-root]
+- id: von-neumann-inequality
+  term:
+    en: von Neumann's inequality
+    vi: bất đẳng thức von Neumann
+  forms:
+    en: [von Neumann inequality, inequality of von Neumann]
+    vi: [bất đẳng thức của von Neumann]
+  home: A17/01-unitary-similarity/08-usim-dilations
+  prerequisites: [unitary-dilation, spectral-norm, polynomial-of-operator]
