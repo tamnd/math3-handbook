@@ -15,7 +15,8 @@ title: Summary
 | --- | --- | --- |
 | $\Lambda_n$ | the ring of symmetric polynomials in $x_1, \dots, x_n$ over $\mathbb{Z}$ | @sec:symf-polynomials |
 | $m_\lambda$ | the monomial symmetric function of $\lambda$ | @sec:symf-polynomials |
-| $\Lambda$, $\Lambda^n$ | the ring of symmetric functions and its part of degree $n$ | @sec:symf-ring |
+| $\Lambda$ | the ring of symmetric functions | @sec:symf-ring |
+| $\Lambda^n$ | the part of degree $n$ of $\Lambda$ | @sec:symf-ring |
 | $\Lambda_{\mathbb{Q}}$ | the symmetric functions with coefficients in $\mathbb{Q}$ | @sec:symf-ring |
 | $\pi_n$ | the map $\Lambda \to \Lambda_n$ that puts $x_i = 0$ for $i > n$ | @sec:symf-ring |
 | $e_\lambda$ | the elementary symmetric function $e_{\lambda_1} e_{\lambda_2} \cdots$ | @sec:symf-elementary |
@@ -23,6 +24,7 @@ title: Summary
 | $h_\lambda$ | the complete homogeneous symmetric function $h_{\lambda_1} h_{\lambda_2} \cdots$ | @sec:symf-complete |
 | $\omega$ | the involution of $\Lambda$ with $\omega(e_n) = h_n$ | @sec:symf-complete |
 | $p_\lambda$ | the power sum $p_{\lambda_1} p_{\lambda_2} \cdots$ | @sec:symf-power-sums |
-| $z_\lambda$, $\varepsilon_\lambda$ | $\prod_i i^{m_i} m_i!$ and $(-1)^{\lvert \lambda \rvert - \ell(\lambda)}$ | @sec:symf-power-sums |
+| $z_\lambda$ | the number $\prod_i i^{m_i} m_i!$ | @sec:symf-power-sums |
+| $\varepsilon_\lambda$ | the sign $(-1)^{\lvert \lambda \rvert - \ell(\lambda)}$ | @sec:symf-power-sums |
 | $\operatorname{ex}$ | the exponential specialization $\Lambda_{\mathbb{Q}} \to \mathbb{Q}[t]$ | @sec:symf-specializations |
 | $f[g]$ | the plethysm of $f$ and $g$ | @sec:symf-plethysm |

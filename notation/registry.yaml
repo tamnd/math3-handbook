@@ -1122,6 +1122,9 @@ symbols:
         meaning: 'the norm of an interpolation map, a Lebesgue constant'
       - scope: N24/12-numerical-methods
         meaning: 'the logarithm operator on the circle, with the kernel -(1/4\pi) log(4 sin^2((t - s)/2))'
+      - scope: D6
+        meaning: 'the ring of symmetric functions over Z in the variables x_1, x_2, ...'
+        concept: ring-of-symmetric-functions
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -2191,6 +2194,9 @@ symbols:
         meaning: 'the slice \{ z'' : (z'', 0) \in \Omega \} of an open set by the hyperplane z_n = 0'
       - scope: G24/08-complex-coordinates
         meaning: 'the cube root of unity \cos 120^\circ + i\sin 120^\circ'
+      - scope: D6
+        meaning: 'the involution of the ring of symmetric functions with \omega(e_n) = h_n'
+        concept: omega-involution
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -7207,6 +7213,9 @@ symbols:
         meaning: 'the transition density of a diffusion, as p_t(x, y)'
       - scope: F8/08-omitting-types
         meaning: 'the one type over 0 of the integers with the successor that is not isolated, as p_\infty'
+      - scope: D6
+        meaning: 'the power sum symmetric function p_k, and p_\lambda = p_{\lambda_1} p_{\lambda_2} ...'
+        concept: power-sum-symmetric-function
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -7715,6 +7724,9 @@ symbols:
         meaning: 'the monoid algebra K[M] or the group algebra K[G]'
       - scope: G14/08-base-change
         meaning: 'the product of a scheme X over k with the spectrum of the dual numbers, as X[\varepsilon]'
+      - scope: D6
+        meaning: 'the plethysm f[g] of two symmetric functions'
+        concept: plethysm
   - latex: '\mathrm{HF}'
     meaning: the class of the hereditarily finite sets
     concept: hereditarily-finite-set
@@ -8729,6 +8741,9 @@ symbols:
         meaning: 'the parts of the von Mangoldt function up to U and above U, as \Lambda_{\le U} and \Lambda_{> U}'
       - scope: G12/12-lattices
         meaning: 'the lattice of the vectors (q alpha - p, q) for a real number alpha, as Lambda_alpha'
+      - scope: D6
+        meaning: 'the ring of symmetric polynomials in x_1, ..., x_n over Z, as \Lambda_n'
+        concept: ring-of-symmetric-functions
   # P2 Statistics, Chapter 4
   - latex: 'L_n(.)'
     meaning: the likelihood of a sample of size n, the joint density or mass function of the data as a function of the parameter
@@ -9847,6 +9862,9 @@ symbols:
         meaning: the multiplicity m_α of a restricted root α, the dimension of its root space
       - scope: N15/02-hartogs-extension
         meaning: 'the moment of a function f with compact support in the plane, the integral of \zeta^j f, as m_j'
+      - scope: D6
+        meaning: 'the monomial symmetric function of a partition \lambda, as m_\lambda'
+        concept: monomial-symmetric-function
   - latex: '\operatorname{Tr}_{.}(.)'
     meaning: the field trace of β, the trace of multiplication by β
     concept: field-trace
@@ -9899,6 +9917,9 @@ symbols:
         meaning: 'an idempotent of K[S_n] of rank 1 on the Specht module of \lambda, as e_\lambda'
       - scope: F13/08-fragments
         meaning: 'the towers of ordinals with e_0 = \omega and e_{n + 1} = \omega^{e_n}, as e_n'
+      - scope: D6
+        meaning: 'the elementary symmetric function e_k, and e_\lambda = e_{\lambda_1} e_{\lambda_2} ...'
+        concept: elementary-symmetric-function
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -14687,6 +14708,9 @@ symbols:
     local:
       - scope: A8/08-symmetric-group
         meaning: the order z_lambda of the centralizer of a permutation of cycle type lambda
+      - scope: D6
+        meaning: 'the number z_\lambda, the product of i^{m_i} m_i! over the part sizes i of \lambda'
+        concept: power-sum-symmetric-function
   # A8 Representations of Finite Groups, Chapter 2
   - latex: '\bar{\pi}'
     meaning: the average over G of the conjugates rho(g) pi rho(g)^{-1} of a projection pi
@@ -15092,6 +15116,9 @@ symbols:
         meaning: the functor of points of a scheme X, which sends T to the set of the morphisms from T to X, as h_X
       - scope: D9/09-invariance-principle
         meaning: 'the normalized Hermite polynomial H_j/sqrt(j!), and the product of them for a multi-index, as h_j and h_\alpha'
+      - scope: D6
+        meaning: 'the complete homogeneous symmetric function h_k, and h_\lambda = h_{\lambda_1} h_{\lambda_2} ...'
+        concept: complete-homogeneous-symmetric-function
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -24565,4 +24592,17 @@ symbols:
   - latex: '\sigma_m'
     meaning: 'the staircase (m, m - 1, ..., 1)/(m - 2, ..., 1), a skew diagram with 2m - 1 cells'
     concept: skew-diagram
+    volume: D6
+  # D6 Algebraic Combinatorics, Chapter 2
+  - latex: '\Lambda^{.}'
+    meaning: 'the part of degree n of the ring of symmetric functions, as \Lambda^n'
+    concept: ring-of-symmetric-functions
+    volume: D6
+  - latex: '\varepsilon_{.}'
+    meaning: 'the sign (-1)^{|\lambda| - \ell(\lambda)} of a partition \lambda, as \varepsilon_\lambda'
+    concept: power-sum-symmetric-function
+    volume: D6
+  - latex: '\operatorname{ex}'
+    meaning: 'the exponential specialization, the ring homomorphism with ex(p_1) = t and ex(p_k) = 0 for k >= 2'
+    concept: exponential-specialization
     volume: D6
