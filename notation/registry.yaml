@@ -9163,6 +9163,8 @@ symbols:
         meaning: 'a Brownian motion at the time t, as B_t, with B_0 = 0 unless the text gives a start'
       - scope: A18/01-weyl-algebra
         meaning: 'the part of degree m of the Bernstein filtration of A_n(k), spanned by the x^a \partial^b with |a| + |b| <= m, as B_m'
+      - scope: C21/03-nash-fixed-points
+        meaning: 'the best-response correspondence of player i, which gives the best mixed strategies against a profile, as B_i'
   - latex: 'B_{.}(.)'
     meaning: the Bernoulli polynomial of degree k, as B_k(x)
     concept: bernoulli-polynomial
@@ -11570,6 +11572,8 @@ symbols:
         meaning: 'the mixed volume in u_i^\perp of the class of the projected facets F_i, as V_i'
       - scope: G26/11-minkowski-problem
         meaning: 'the cone-volume measure of a convex body, as V_K'
+      - scope: C21/03-nash-fixed-points
+        meaning: 'the grid of fineness k in a simplex, the integer vectors v >= 0 with the sum k, as V_k'
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -25255,17 +25259,6 @@ symbols:
     meaning: 'the gain of player i from a change to the pure strategy t, or 0 if there is no gain'
     concept: nash-map
     volume: C21
-  - latex: 'V_k'
-    meaning: 'the grid of fineness k in a simplex, the integer vectors v >= 0 with the sum k'
-    concept: kuhn-cell
-    volume: C21
-    local:
-      - scope: C4/10-proximal-methods
-        meaning: the energy V_k of the convergence proof of ADMM
-      - scope: C3/10-arnoldi-lanczos
-        meaning: 'the matrix of the orthonormal vectors $v_1, \dots, v_k$'
-      - scope: C5/03-pca
-        meaning: 'the $p$ by $k$ matrix of the first $k$ loadings'
   - latex: 'Y_k'
     meaning: 'the region 0 <= y_1 <= ... <= y_n <= k of the partial sums of the points of V_k'
     concept: kuhn-cell
@@ -25273,10 +25266,6 @@ symbols:
   - latex: '\operatorname{Gr} .'
     meaning: 'the graph of a correspondence F, the set of the pairs (x, y) with y in F(x), as \operatorname{Gr} F'
     concept: closed-graph-correspondence
-    volume: C21
-  - latex: 'B_i'
-    meaning: 'the best-response correspondence of player i, which gives the best mixed strategies against a profile'
-    concept: best-response-correspondence
     volume: C21
   # G25 Incidence Geometry and Buildings, Chapter 1
   - latex: 'k_L'
