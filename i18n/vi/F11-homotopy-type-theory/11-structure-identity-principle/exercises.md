@@ -55,7 +55,7 @@ Cho $\mathcal{A}$ và $\mathcal{B}$ là đơn trị. Hãy so sánh các đẳng 
 :::
 
 ::: exercise exr:sipr-magma-count {level=2 compute=true}
-Hãy đếm các magma chỉ sai khác một đẳng cấu bằng chương trình trong `examples/F11/structures`. Xác nhận rằng: trên $2$ tên, có $10$ lớp trong số $16$ bảng; trên $3$ tên, có $3330$ lớp trong số $19683$ bảng; với các magma có tính kết hợp, có $5$ lớp trong số $8$ bảng và $24$ lớp trong số $113$ bảng. Hãy kiểm tra $3330$ bằng bổ đề Burnside, và kiểm tra rằng tổng của $1/|\mathrm{Aut}|$ trên các lớp là $16/2$ và $19683/6$.
+Hãy đếm các magma chỉ sai khác một đẳng cấu bằng chương trình trong `examples/F11/structures`. Xác nhận rằng: trên $2$ tên, có $10$ lớp trong số $16$ bảng; trên $3$ tên, có $3330$ lớp trong số $19683$ bảng; với các magma có tính kết hợp, có $5$ lớp trong số $8$ bảng và $24$ lớp trong số $113$ bảng. Hãy kiểm tra $3330$ bằng bổ đề Burnside, và kiểm tra rằng $\sum 1/|\mathrm{Aut}|$ trên các lớp bằng $16/2$ và $19683/6$.
 :::
 
 ::: exercise exr:sipr-sixteen {level=2}

@@ -35,7 +35,7 @@ Phần 2. Bằng quy nạp đường theo $p$, ta có thể lấy $p \equiv \mat
 Các phần 3 và 4. Lấy $p \equiv \mathrm{refl}_a$. Phép vận chuyển dọc theo $\mathrm{refl}_a$ là ánh xạ đồng nhất theo quy tắc tính của nó. Các vế phải là $f \circ 1_a$ và $1_a \circ g$, và các luật đơn vị kết thúc chứng minh.
 :::
 
-Phần 1 theo thứ tự của @sec:sipr-precategories: đường $p \bullet q$ đi dọc theo $p$ trước, và cấu xạ hợp thành $\mathrm{idtoiso}(q) \circ \mathrm{idtoiso}(p)$ áp dụng $\mathrm{idtoiso}(p)$ trước.
+Phần 1 có thứ tự của @sec:sipr-precategories: đường $p \bullet q$ đi dọc theo $p$ trước, và cấu xạ hợp thành $\mathrm{idtoiso}(q) \circ \mathrm{idtoiso}(p)$ áp dụng $\mathrm{idtoiso}(p)$ trước.
 
 ::: definition def:sipr-univalent-category (Phạm trù đơn trị) {lean="none: in Lean the map from equalities of objects to isomorphisms cannot be an equivalence unless every isomorphism is an identity, so Mathlib has no counterpart; it has CategoryTheory.Skeletal for categories in which isomorphic objects are equal; no tie in math3-lean yet"}
 Một tiền phạm trù $\mathcal{A}$ là một **phạm trù đơn trị** nếu $\mathrm{idtoiso}_{a,b}$ là một tương đương với mọi $a, b : \mathcal{A}_0$. Ta viết

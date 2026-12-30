@@ -67,7 +67,7 @@ $$ \mathrm{transport}(\ell, \varepsilon_{\mathbf{2}}) = \lambda v.\, \mathrm{tra
 Phép vận chuyển bên trong là dọc theo $\mathrm{ap}_{G_0}(\ell^{-1})$, theo phần 3 của @prop:pths-transport-laws, và đường này là $\mathrm{refl}$, vì $\mathbb{N}$ là một tập hợp. Phép vận chuyển bên ngoài là $\mathrm{exch}$ theo @lem:uafe-transport-ua. Vậy $\mathrm{apd}_\varepsilon(\ell)$ cho $\mathrm{exch}(\varepsilon_{\mathbf{2}}(v)) = \varepsilon_{\mathbf{2}}(v)$ với mọi $v$. Lấy $v := \varepsilon_{\mathbf{2}}^{-1}(0_{\mathbf{2}})$. Khi đó $\mathrm{exch}(0_{\mathbf{2}}) = 0_{\mathbf{2}}$ sai khác các đường, nghĩa là $1_{\mathbf{2}} = 0_{\mathbf{2}}$, điều mà @prop:mltt-true-false bác bỏ. Một tương đương tiền phạm trù sẽ cho các $G_0$ và $\varepsilon$ như vậy.
 :::
 
-Vậy mỗi tập hữu hạn có một kích thước và một cách đánh số theo nghĩa tồn tại thuần túy, nhưng không thể chọn các cách đánh số cho tất cả cùng một lúc. Tiền phạm trù $\mathsf{FinSet}$ là tiền phạm trù đơn trị; $\mathcal{F}$ có cùng các cấu xạ nhưng có quá ít đường. @sec:sipr-rezk chỉ ra rằng mọi tiền phạm trù đều có một bạn đồng hành đơn trị như vậy.
+Vậy mỗi tập hữu hạn có một kích thước và một cách đánh số theo nghĩa tồn tại thuần túy, nhưng không thể chọn các cách đánh số cho tất cả cùng một lúc. Trong hai tiền phạm trù này, $\mathsf{FinSet}$ là tiền phạm trù đơn trị; $\mathcal{F}$ có cùng các cấu xạ nhưng có quá ít đường. @sec:sipr-rezk chỉ ra rằng mọi tiền phạm trù đều có một bạn đồng hành đơn trị như vậy.
 
 ::: check chk:sipr-equivalences
 
