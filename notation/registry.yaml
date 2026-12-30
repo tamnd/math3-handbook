@@ -2148,6 +2148,8 @@ symbols:
     concept: modulus
     volume: S23
     local:
+      - scope: D6/01-partitions-tableaux
+        meaning: 'the sum of the entries of a reverse plane partition \pi, as |\pi|'
       - scope: A14/05-ordered-groups-holder
         meaning: 'the absolute value max(h, -h), or max(g, g^{-1}), of an element of an ordered group, as |h|'
       - scope: T5/10-positive-characteristic
@@ -8752,6 +8754,8 @@ symbols:
     concept: t-distribution
     volume: P2
     local:
+      - scope: D6/01-partitions-tableaux
+        meaning: 'the number t_n of permutations w of n letters with w^2 = 1'
       - scope: C4/07-acceleration
         meaning: 'the sequence t_k of Nesterov''s method, t_0 = 1 and t_{k+1} = (1 + sqrt(1 + 4 t_k^2))/2'
       - scope: C5/09-spectral-clustering
@@ -25157,14 +25161,6 @@ symbols:
   - latex: 'f^{\lambda/\mu}'
     meaning: 'the number of standard tableaux of the skew shape \lambda/\mu'
     concept: skew-tableau
-    volume: D6
-  - latex: 't_n'
-    meaning: 'the number of permutations w of n letters with w^2 = 1'
-    concept: involution
-    volume: D6
-  - latex: '\lvert \pi \rvert'
-    meaning: 'the sum of the entries of a reverse plane partition \pi'
-    concept: reverse-plane-partition
     volume: D6
   - latex: '\sigma_m'
     meaning: 'the staircase (m, m - 1, ..., 1)/(m - 2, ..., 1), a skew diagram with 2m - 1 cells'
