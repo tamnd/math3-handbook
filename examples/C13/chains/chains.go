@@ -36,7 +36,9 @@ func (a AR1) Density(x, y float64) float64 { return normPDF(y, a.Rho*x, a.S()) }
 
 // MinorDensity is g(y), the density at y of the normal law N(0, 1 - ρ²) moved out to |y| + |ρ| c. For |x| <= c,
 // (y - ρx)² <= (|y| + |ρ| c)², so P(x, dy) >= g(y) dy: the measure g(y) dy is ε ν with ν = g/ε.
-func (a AR1) MinorDensity(c, y float64) float64 { return normPDF(math.Abs(y)+math.Abs(a.Rho)*c, 0, a.S()) }
+func (a AR1) MinorDensity(c, y float64) float64 {
+	return normPDF(math.Abs(y)+math.Abs(a.Rho)*c, 0, a.S())
+}
 
 // MinorEps is ε = ∫ g = 2 Φ(-|ρ| c / sqrt(1 - ρ²)), the constant of the minorization on [-c, c].
 func (a AR1) MinorEps(c float64) float64 { return 2 * NormCDF(-math.Abs(a.Rho)*c/a.S()) }

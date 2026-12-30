@@ -138,4 +138,19 @@ func main() {
 	}
 	th, tse = chains.RatioEstimate(ls, zs)
 	fmt.Printf("estimate of pi(x) = 0: %.4f se %.4f; mean cycle sum %.4f; E Z^2 / E L = %.3f (exact 19)\n", th, tse, sz/float64(len(ls)), q2/sl)
+
+	fmt.Println("== Exercise: the cycle formula for f = 1{x >= 1}, 10^4 cycles from 0, seed (2026, 72)")
+	ls, zs = a.Cycles(0, 1, func(x float64) float64 {
+		if x >= 1 {
+			return 1
+		}
+		return 0
+	}, 10000, rng(2026, 72))
+	fl = make([]float64, len(ls))
+	for i, l := range ls {
+		fl[i] = float64(l)
+	}
+	m, se = meanSE(fl)
+	th, tse = chains.RatioEstimate(ls, zs)
+	fmt.Printf("estimate of 1 - Phi(1) = %.6f: %.4f se %.4f; mean cycle length %.2f se %.2f (exact %.2f)\n", 1-chains.NormCDF(1), th, tse, m, se, 1/(eps*piC))
 }
