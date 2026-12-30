@@ -23544,9 +23544,12 @@ symbols:
     concept: lattice-ordered-group
     volume: A14
   - latex: '\varphi_e'
-    meaning: 'the map of an Archimedean ordered group into the real numbers given by the unit e, as \varphi_e'
-    concept: holder-theorem
-    volume: A14
+    meaning: the partial function computed by the program with the number e
+    concept: program-index
+    volume: F5
+    local:
+      - meaning: 'the map of an Archimedean ordered group into the real numbers given by the unit e, as \varphi_e'
+        scope: A14
   # D15 Randomized Algorithms, Chapter 2
   - latex: 'X_j'
     meaning: the load of the bin j
