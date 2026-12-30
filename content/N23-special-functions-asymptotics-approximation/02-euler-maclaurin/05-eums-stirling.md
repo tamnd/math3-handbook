@@ -10,7 +10,7 @@ For $|w| \le \frac12$ the series of the logarithm (@prop:cps-log-series) gives $
 
 This function is not the principal logarithm of the number $\Gamma(z)$. The imaginary part of $\operatorname{Log} \Gamma$ is continuous, and it leaves the interval $(-\pi, \pi]$. @ex:eums-critical-line has numbers.
 
-The formula needs finite sums. By $\operatorname{Log}(1 + \frac zk) = \operatorname{Log}(z + k) - \ln k$ the first $n$ terms of @eq:eums-log-gamma have the sum
+The formula needs finite sums. By $\operatorname{Log}(1 + \frac zk) = \operatorname{Log}(z + k) - \ln k$ the two terms before the series in @eq:eums-log-gamma and the first $n$ terms of the series have together the sum
 $$ -\gamma z - \operatorname{Log} z + z H_n + \ln n! - \sum_{k=1}^{n} \operatorname{Log}(z + k) . $$
 Since $H_n - \gamma - \ln n \to 0$,
 $$ \operatorname{Log} \Gamma(z) = \lim_{n \to \infty} \Big( z \ln n + \ln n! - \sum_{k=0}^{n} \operatorname{Log}(z + k) \Big) . $$ {#eq:eums-log-gamma-limit}
@@ -147,5 +147,5 @@ The derivative of $\operatorname{Log} \Gamma$ is the digamma function $\psi = \G
 ::: check chk:eums-stirling
 1. How large is the bound for the error of @eq:eums-stirling with $m = 2$ at $z = 10i$?
 2. Use @cor:eums-ratio to find the limit of $\sqrt n \, \binom{2n}{n} 4^{-n}$ as $n \to \infty$.
-3. Which of the two functions $\Gamma(2 + it)$ and $\Gamma(-1 + it)$ is larger for large $t$, and by which factor approximately?
+3. Which of the two functions $\Gamma(2 + it)$ and $\Gamma(-1 + it)$ is larger in absolute value for large $t$, and by which factor approximately?
 :::

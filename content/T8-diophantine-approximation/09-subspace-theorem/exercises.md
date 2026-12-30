@@ -55,7 +55,7 @@ Let $n = 2$, the forms be $x_1$, $\sqrt2\,x_1 - x_2$, $c = (1, -1)$ and $\delta 
 :::
 
 ::: exercise exr:dsub-quadratic {level=2}
-Let $\alpha$ be real algebraic of degree at least $3$, and $\delta > 0$. For a real quadratic number $\beta$ let $H(\beta)$ be the largest coefficient of its primitive minimal polynomial. Show that $\lvert\alpha - \beta\rvert > H(\beta)^{-3-\delta}$ for all but finitely many $\beta$.
+Let $\alpha$ be real algebraic of degree at least $3$, and $\delta > 0$. For a real quadratic number $\beta$ let $H(\beta)$ be the largest absolute value of a coefficient of its primitive minimal polynomial. Show that $\lvert\alpha - \beta\rvert > H(\beta)^{-3-\delta}$ for all but finitely many $\beta$.
 :::
 
 ::: exercise exr:dsub-two-forms {level=3}
@@ -71,7 +71,7 @@ Write a plan of the proof of @thm:dsub-p-adic for $K = \mathbb{Q}$, $S = \{\inft
 :::
 
 ::: exercise exr:dsub-one-lean {level=2 lean=true}
-Prove the case $n = 1$ of @exr:dsub-one in Lean.
+Prove the first claim of @exr:dsub-one in Lean.
 
 ```lean
 import Mathlib.Analysis.SpecialFunctions.Pow.Real

@@ -87,7 +87,7 @@ By @thm:cir-chord-perp, the perpendicular from $O$ meets the chord at its midpoi
 ::: solution exr:cir-tangent-numbers
 (a) The angle $\angle OAP$ is a right angle (@thm:cir-tangent-radius), so $PA^2 = 10^2 - 6^2 = 64$ and $PA = 8$.
 
-(b) The angles of the kite $OAPB$ at $A$ and $B$ are right angles, so $\angle AOB = 360^\circ - 180^\circ - 74^\circ = 106^\circ$. @exr:cir-tangent-angle proves this rule.
+(b) The angles of the kite $OAPB$ at $A$ and $B$ are right angles, so $\angle AOB = 360^\circ - 180^\circ - \angle APB \approx 180^\circ - 74^\circ = 106^\circ$. @exr:cir-tangent-angle proves this rule.
 :::
 
 ::: solution exr:cir-diameter-longest
@@ -171,5 +171,5 @@ So in step 4 of the false proof, $AC = AF + FC$ but $AB = AE - EB$, and the conc
 ::: solution exr:cir-power-line
 The point $P$ is on the line $AB$ but not between $A$ and $B$, so by @lem:cir-inside it is outside both circles. Let $PT_1$ and $PT_2$ be tangent segments to the two circles. By @prop:cir-tangent-secant, $PT_1^2 = PA \cdot PB$ and $PT_2^2 = PA \cdot PB$. So $PT_1 = PT_2$.
 
-Let a common tangent touch the circles at $T_1$ and $T_2$, and let it meet the line $AB$ at $M$. Each point of a tangent other than its point of contact is outside its circle, so $M$ is not between $A$ and $B$, by @lem:cir-inside. If $M$ were $A$, then $A$ would be on both tangents and so the point of contact of each, and $T_1 = T_2 = A$; we leave out this case. So by the first part, $MT_1 = MT_2$. As $T_1 \ne T_2$ are on one line through $M$, and $M$ is equally far from them, $M$ is the midpoint of $T_1 T_2$.
+Let a common tangent touch the circles at $T_1$ and $T_2$, and let it meet the line $AB$ at $M$. Each point of a tangent other than its point of contact is outside its circle, so $M$ is not between $A$ and $B$, by @lem:cir-inside. If $M$ were $A$, then $A$ would be on both tangents and so the point of contact of each, and $T_1 = T_2 = A$. This is impossible. Both centres would lie on the perpendicular to the tangent at $A$ (@thm:cir-tangent-radius). They also lie on the perpendicular bisector of $AB$, which does not contain $A$. These two lines are different, so they have at most one common point. Then the circles would have the same centre and both pass through $A$, so they would be the same circle. In the same way, $M$ is not $B$. So by the first part, $MT_1 = MT_2$. As $T_1 \ne T_2$ are on one line through $M$, and $M$ is equally far from them, $M$ is the midpoint of $T_1 T_2$.
 :::

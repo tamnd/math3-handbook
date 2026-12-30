@@ -1,7 +1,7 @@
 ---
 title: "Cắt một mặt nón"
 source: content/S24-precalculus/04-conic-sections/01-con-slices.md
-source_hash: "30381be1"
+source_hash: "7583ac1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Ba trường hợp lộ ra ngay. Nếu $\theta < 90^\circ - \alpha$, mặt phẳ
 
 ## Phương trình của một nhát cắt
 
-Cho mặt phẳng đi qua điểm $D$ của trục ở độ cao $d > 0$ phía trên $V$. Trong mặt phẳng, lấy $D$ làm gốc tọa độ. Cho trục $u$ chạy lên theo sườn dốc của mặt phẳng, và trục $v$ chạy ngang qua nó, nằm ngang và vuông góc với trục $u$. Khi đó một điểm $P$ của mặt phẳng có tọa độ $(u, v)$ nằm ở độ cao
+Cho mặt phẳng đi qua điểm $D$ của trục ở độ cao $d > 0$ phía trên $V$, với độ nghiêng $\theta < 90^\circ$. Một mặt phẳng thẳng đứng đi qua $D$ chứa cả trục, nên nó đi qua $V$, và @prop:con-degenerate bên dưới mô tả nhát cắt của nó. Trong mặt phẳng, lấy $D$ làm gốc tọa độ. Cho trục $u$ chạy lên theo sườn dốc của mặt phẳng, và trục $v$ chạy ngang qua nó, nằm ngang và vuông góc với trục $u$. Khi đó một điểm $P$ của mặt phẳng có tọa độ $(u, v)$ nằm ở độ cao
 $$ z = d + u \sin\theta $$
 phía trên $V$. Khoảng cách từ nó đến trục của mặt nón là độ dài cạnh huyền của một tam giác vuông, với các cạnh góc vuông $u \cos\theta$ dọc theo hình chiếu cạnh và $v$ ngang qua nó. Vậy bình phương của khoảng cách này là $u^2 \cos^2\theta + v^2$.
 

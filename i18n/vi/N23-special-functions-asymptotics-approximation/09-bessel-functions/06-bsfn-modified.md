@@ -1,7 +1,7 @@
 ---
 title: "Các hàm Bessel biến dạng"
 source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/06-bsfn-modified.md
-source_hash: "c3e3e231"
+source_hash: "bfe4d7b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -104,7 +104,7 @@ $$ \begin{aligned} \sqrt{x} \; I_{-1/3}(\zeta) &= \frac{3^{1/3}}{\Gamma(\frac23)
 Trong bước cuối, $\Gamma(\frac43) = \frac13 \Gamma(\frac13)$. Vì $\sin \frac\pi3 = \frac{\sqrt3}{2}$, ta có $K_{1/3} = \frac{\pi}{\sqrt3} (I_{-1/3} - I_{1/3})$. Vậy vế phải của @eq:bsfn-airy là $\frac{\sqrt x}{3} (I_{-1/3} - I_{1/3})(\zeta) = c_1 y_1 - c_2 y_2$.
 :::
 
-Cùng với @eq:bsfn-k-expansion và $a_1(\frac13) = -\frac{5}{72}$, mệnh đề này cho $\mathrm{Ai}(x) = \frac{e^{-\zeta}}{2 \sqrt\pi \, x^{1/4}} \big( 1 - \frac{5}{72 \zeta} + O(\zeta^{-2}) \big)$. Trong @sec:sdpt-examples, các điểm yên ngựa đã cho số hạng đầu tiên.
+Cùng với @eq:bsfn-k-expansion và $a_1(\frac13) = -\frac{5}{72}$, mệnh đề này cho $\mathrm{Ai}(x) = \frac{e^{-\zeta}}{2 \sqrt\pi \, x^{1/4}} \big( 1 - \frac{5}{72 \zeta} + O(\zeta^{-2}) \big)$. Trong @sec:sdpt-airy, các điểm yên ngựa đã cho cùng khai triển này.
 
 ::: check chk:bsfn-modified
 1. Viết $I_{1/2}(z)$ dưới dạng đóng.

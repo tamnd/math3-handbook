@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C7-combinatorial-optimization/00-front/01-c7-how-to-use.md
-source_hash: "1848bc83"
+source_hash: "2b67069e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Tám thị trấn được nối với nhau bằng mười hai con đường, v�
 
 Bốn câu hỏi khác trên cùng bản đồ trông rất giống câu hỏi này. Đường ngắn nhất giữa hai thị trấn A và G dài 15 km. Mạng đường rẻ nhất nối mọi thị trấn dài 31 km. Cách rẻ nhất để ghép các thị trấn thành bốn cặp tốn 18 km. Và nếu ta chia các thị trấn thành hai nhóm, thì nhiều nhất 48 trong 57 km đường chạy giữa hai nhóm. Mỗi câu hỏi có hữu hạn ứng viên, và lần nào số ứng viên cũng bùng nổ. Vậy mà ba câu hỏi đầu có thuật toán nhanh, còn với câu hỏi cuối và với lộ trình thì ta chưa biết thuật toán nhanh nào.
 
-Đằng sau mỗi câu hỏi đó còn có một câu hỏi thứ hai. Làm sao thuyết phục một người bạn rằng không lộ trình nào ngắn hơn 38 km, mà không đưa ra danh sách 2520 lộ trình? Hãy vẽ một hình tròn quanh mỗi thị trấn, với bán kính 3 quanh hai thị trấn A và F và bán kính 2 quanh sáu thị trấn còn lại. Hãy đo dọc theo các con đường. Khi đó không có hai hình tròn nào chồng lên nhau, vì tổng của hai bán kính không bao giờ lớn hơn khoảng cách giữa hai thị trấn. Mỗi lộ trình đi vào và đi ra khỏi mỗi hình tròn, nên độ dài của nó ít nhất bằng hai lần tổng các bán kính, tức là $2 \cdot 18 = 36$. Bây giờ hãy đào một con hào rộng 1 bao quanh cả hai hình tròn của C và F. Mỗi lộ trình đi qua con hào này hai lần, và như vậy có thêm 2 km. Vậy mỗi lộ trình dài ít nhất 38 km. Chín con số của chứng minh này là một nghiệm của một bài toán quy hoạch tuyến tính, bài toán đối ngẫu của bài toán cho lộ trình. Phần lớn các thuật toán trong cuốn sách này tìm ra một chứng minh như vậy cùng với đáp án của chúng. @fig:c7-chapter-graph cho thấy mười hai chương của cuốn sách trong năm phần và cách chúng phụ thuộc vào nhau.
+Đằng sau mỗi câu hỏi đó còn có một câu hỏi thứ hai. Làm sao thuyết phục một người bạn rằng không lộ trình nào ngắn hơn 38 km, mà không đưa ra danh sách 2520 lộ trình? Hãy vẽ một hình tròn quanh mỗi thị trấn, với bán kính 3 quanh hai thị trấn A và F và bán kính 2 quanh sáu thị trấn còn lại. Hãy đo dọc theo các con đường. Khi đó không có hai hình tròn nào chồng lên nhau, vì tổng của hai bán kính không bao giờ lớn hơn khoảng cách giữa hai thị trấn. Mỗi lộ trình đi vào và đi ra khỏi mỗi hình tròn, nên độ dài của nó ít nhất bằng hai lần tổng các bán kính, tức là $2 \cdot 18 = 36$. Bây giờ hãy đào một con hào rộng 1 bao quanh cả hai hình tròn của C và F. Mỗi lộ trình đi qua con hào này ít nhất hai lần, và như vậy có thêm ít nhất 2 km. Vậy mỗi lộ trình dài ít nhất 38 km. Chín con số của chứng minh này là một nghiệm của một bài toán quy hoạch tuyến tính, bài toán đối ngẫu của bài toán cho lộ trình. Phần lớn các thuật toán trong cuốn sách này tìm ra một chứng minh như vậy cùng với đáp án của chúng. @fig:c7-chapter-graph cho thấy mười hai chương của cuốn sách trong năm phần và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:c7-chapter-graph {fig=c7-front-chapter-graph width=0.95}
 Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của năm phần. Chương 12, được tô nền, chứa cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Điều này cũng đúng với các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ các mũi tên mà không dãy mũi tên nào khác cho được. Một chương thường chỉ cần vài mục của một chương trước, và các lộ trình đọc dưới đây có tính đến điều này.

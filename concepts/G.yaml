@@ -15344,6 +15344,85 @@
   home: G27/01-peano-curves/06-pean-sperner
   prerequisites: [sperner-lemma, top-closed-set]
   mathlib: none
+- id: point-finite-family
+  term:
+    en: point-finite family
+    vi: họ hữu hạn điểm
+  forms:
+    en: [point-finite families, point-finite]
+    vi: [hữu hạn điểm]
+  home: G27/02-paracompact-spaces/02-pcpt-recall
+  prerequisites: [open-cover]
+  mathlib: none
+- id: discrete-family
+  term:
+    en: discrete family
+    vi: họ rời rạc
+  forms:
+    en: [discrete families]
+    vi: [các họ rời rạc]
+  home: G27/02-paracompact-spaces/02-pcpt-recall
+  prerequisites: [locally-finite-family, top-neighbourhood]
+  mathlib: none
+- id: sigma-discrete-family
+  term:
+    en: σ-discrete family
+    vi: họ σ-rời rạc
+  forms:
+    en: [σ-discrete families, σ-discrete, sigma-discrete]
+    vi: [σ-rời rạc]
+  home: G27/02-paracompact-spaces/02-pcpt-recall
+  prerequisites: [discrete-family]
+  mathlib: none
+- id: shrinking-of-cover
+  term:
+    en: shrinking
+    vi: phủ co
+  forms:
+    en: [shrinkings, shrinking of a cover]
+    vi: [phủ co của một phủ]
+  home: G27/02-paracompact-spaces/02-pcpt-recall
+  prerequisites: [open-cover, top-closed-set]
+  mathlib: none
+- id: barycentric-refinement
+  term:
+    en: barycentric refinement
+    vi: phủ mịn hơn trọng tâm
+  forms:
+    en: [barycentric refinements]
+    vi: [các phủ mịn hơn trọng tâm]
+  home: G27/02-paracompact-spaces/04-pcpt-stars
+  prerequisites: [open-cover]
+  mathlib: none
+- id: star-refinement
+  term:
+    en: star refinement
+    vi: phủ mịn hơn hình sao
+  forms:
+    en: [star refinements, open star refinement]
+    vi: [các phủ mịn hơn hình sao]
+  home: G27/02-paracompact-spaces/04-pcpt-stars
+  prerequisites: [open-cover]
+  mathlib: none
+- id: nerve-of-cover
+  term:
+    en: nerve of a cover
+    vi: thần kinh của một phủ
+  forms:
+    en: [nerve, nerves, nerves of covers]
+    vi: [thần kinh]
+  home: G27/02-paracompact-spaces/06-pcpt-nerves
+  prerequisites: [open-cover, simplicial-complex]
+  mathlib: none
+- id: canonical-map-to-nerve
+  term:
+    en: canonical map into the nerve
+    vi: ánh xạ chính tắc vào thần kinh
+  forms:
+    en: [canonical maps into the nerve]
+    vi: [các ánh xạ chính tắc vào thần kinh]
+  home: G27/02-paracompact-spaces/06-pcpt-nerves
+  prerequisites: [nerve-of-cover, partition-of-unity]
 - id: surface-area-of-convex-body
   term:
     en: surface area of a convex body

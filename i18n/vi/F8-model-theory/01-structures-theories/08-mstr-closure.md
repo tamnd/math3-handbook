@@ -1,7 +1,7 @@
 ---
 title: "Các phần tử do một tập xác định"
 source: content/F8-model-theory/01-structures-theories/08-mstr-closure.md
-source_hash: "531bce69"
+source_hash: "5b3fc765"
 translator: agent
 reviewed_by: ""
 ---

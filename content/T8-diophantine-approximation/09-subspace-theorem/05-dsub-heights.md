@@ -24,7 +24,7 @@ The plane $3x - 5y + 2z = 0$ with its integer points near $0$. The shaded parall
 
 Let the forms be as in @sec:dsub-index, with $\lvert c_i\rvert \leq 1$. For $Q$ with $\lambda_{n-1}(Q) \leq Q^{-\delta}$ let $v_1, \dots, v_{n-1}$ attain the first $n - 1$ minima of $\Pi_c(Q)$, let $S(Q)$ be their span, and $N(Q)$ its primitive normal.
 
-The cross product connects $N(Q)$ with the dual forms $L^*_i$ of @sec:dsub-parametric. For every matrix $M$ we have $Mv_1 \times \dots \times Mv_{n-1} = (\det M)\,M^{-\mathsf T}(v_1 \times \dots \times v_{n-1})$, as both sides have the product $\det M\det(M^{-1}y, v_1, \dots)$ with $y$. The entry $i$ of the left side is a minor of the matrix $(L_l(v_j))$ without the row $l = i$. Since $\lvert L_l(v_j)\rvert \leq \lambda_jQ^{c_l}$ and $\sum_{l\neq i}c_l = -c_i$,
+The cross product connects $N(Q)$ with the dual forms $L^*_i$ of @sec:dsub-parametric. For every invertible matrix $M$ we have $Mv_1 \times \dots \times Mv_{n-1} = (\det M)\,M^{-\mathsf T}(v_1 \times \dots \times v_{n-1})$, as both sides have the product $\det M\det(M^{-1}y, v_1, \dots)$ with $y$. The entry $i$ of the left side is a minor of the matrix $(L_l(v_j))$ without the row $l = i$. Since $\lvert L_l(v_j)\rvert \leq \lambda_jQ^{c_l}$ and $\sum_{l\neq i}c_l = -c_i$,
 $$ \lvert L^*_i(N(Q))\rvert \leq \frac{(n-1)!}{\lvert D\rvert}\,\lambda_1\cdots\lambda_{n-1}\,Q^{-c_i} \leq C_1Q^{-c_i-\eta} , \qquad \eta = (n - 1)\delta . $$ {#eq:dsub-normal}
 Let $I = \{i : c_i \geq -\eta/2\}$. It is not empty, since some $c_i \geq 0$. For $i \in I$ the bound is $C_1Q^{-\eta/2}$. Let $V(I)$ be the subspace of $\mathbb{Q}^n$ spanned by the integer points $y$ with $L^*_i(y) = 0$ for all $i \in I$. It depends on the forms, $c$ and $\delta$, but not on $Q$.
 
