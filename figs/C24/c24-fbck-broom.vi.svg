@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="151.47pt" viewBox="0 0 302.5 151.47">
 <!-- figure c24-fbck-broom from figs/C24/c24-fbck-broom.py, function broom; fig:fbck-broom -->
-<metadata id="m3-figure">{"name": "c24-fbck-broom", "source": "figs/C24/c24-fbck-broom.py", "function": "broom", "labels": ["fig:fbck-broom"], "sha256": "f51e359582a5c409ca74e4d4e5235ea80241883c85838765702a7eebb16490f2", "alt": "Các trục, với thời gian t từ 0 tới 2.6 giây theo chiều ngang và góc theo chiều dọc trên một thang logarit từ 0.001 tới 1 radian. Hai đường cong bắt đầu nằm ngang tại 0.001 rồi đi lên dọc theo các đường gần như thẳng. Đường dốc là cây bút chì, đạt tới 1 radian tại 0.94 giây; đường kia là cây chổi, đạt tới 1 radian tại 2.43 giây."}</metadata>
+<metadata id="m3-figure">{"name": "c24-fbck-broom", "source": "figs/C24/c24-fbck-broom.py", "function": "broom", "labels": ["fig:fbck-broom"], "sha256": "e750e155aca824ea4ea0eb0b26ff65e6309a719c6a002751dd10325413e997a1", "alt": "Các trục, với thời gian t từ 0 tới 2.6 giây theo chiều ngang và góc theo chiều dọc trên một thang logarit từ 0.001 tới 1 radian. Hai đường cong bắt đầu nằm ngang tại 0.001 rồi đi lên dọc theo các đường gần như thẳng. Đường dốc là cây bút chì, đạt tới 1 radian tại 0.94 giây; đường kia là cây chổi, đạt tới 1 radian tại 2.43 giây."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -149,14 +149,14 @@
 <use xlink:href="#glyph-3-5" x="76.147" y="64.478"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="192.478" y="63.75"/>
-<use xlink:href="#glyph-3-6" x="196.303" y="63.75"/>
-<use xlink:href="#glyph-3-7" x="200.386" y="63.75"/>
+<use xlink:href="#glyph-3-3" x="201.32" y="69.06"/>
+<use xlink:href="#glyph-3-6" x="205.144" y="69.06"/>
+<use xlink:href="#glyph-3-7" x="209.228" y="69.06"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="207.221" y="63.75"/>
-<use xlink:href="#glyph-3-4" x="211.046" y="63.75"/>
-<use xlink:href="#glyph-3-8" x="215.853" y="63.75"/>
-<use xlink:href="#glyph-3-9" x="220.356" y="63.75"/>
+<use xlink:href="#glyph-3-3" x="216.063" y="69.06"/>
+<use xlink:href="#glyph-3-4" x="219.887" y="69.06"/>
+<use xlink:href="#glyph-3-8" x="224.694" y="69.06"/>
+<use xlink:href="#glyph-3-9" x="229.198" y="69.06"/>
 </g>
 </svg>

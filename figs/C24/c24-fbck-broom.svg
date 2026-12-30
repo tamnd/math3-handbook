@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="151.47pt" viewBox="0 0 302.5 151.47">
-<!-- figure c24-fbck-broom from figs/C24/c24-fbck-broom.py, function broom; no label -->
-<metadata id="m3-figure">{"name": "c24-fbck-broom", "source": "figs/C24/c24-fbck-broom.py", "function": "broom", "labels": [], "sha256": "f51e359582a5c409ca74e4d4e5235ea80241883c85838765702a7eebb16490f2", "alt": "Axes with the time t from 0 to 2.6 seconds across and the angle up on a logarithmic scale from 0.001 to 1 radian. Two curves start flat at 0.001 and then rise along nearly straight lines. The steep one, the pencil, reaches 1 radian at 0.94 seconds; the other one, the broom, reaches it at 2.43 seconds."}</metadata>
+<!-- figure c24-fbck-broom from figs/C24/c24-fbck-broom.py, function broom; fig:fbck-broom -->
+<metadata id="m3-figure">{"name": "c24-fbck-broom", "source": "figs/C24/c24-fbck-broom.py", "function": "broom", "labels": ["fig:fbck-broom"], "sha256": "e750e155aca824ea4ea0eb0b26ff65e6309a719c6a002751dd10325413e997a1", "alt": "Axes with the time t from 0 to 2.6 seconds across and the angle up on a logarithmic scale from 0.001 to 1 radian. Two curves start flat at 0.001 and then rise along nearly straight lines. The steep one, the pencil, reaches 1 radian at 0.94 seconds; the other one, the broom, reaches it at 2.43 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -149,14 +149,14 @@
 <use xlink:href="#glyph-3-5" x="76.21" y="63.491"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-6" x="192.478" y="64.483"/>
-<use xlink:href="#glyph-3-7" x="196.883" y="64.483"/>
+<use xlink:href="#glyph-3-6" x="201.32" y="69.793"/>
+<use xlink:href="#glyph-3-7" x="205.725" y="69.793"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-8" x="200.145" y="64.483"/>
+<use xlink:href="#glyph-3-8" x="208.986" y="69.793"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-8" x="204.702" y="64.483"/>
-<use xlink:href="#glyph-3-9" x="209.205" y="64.483"/>
+<use xlink:href="#glyph-3-8" x="213.543" y="69.793"/>
+<use xlink:href="#glyph-3-9" x="218.047" y="69.793"/>
 </g>
 </svg>
