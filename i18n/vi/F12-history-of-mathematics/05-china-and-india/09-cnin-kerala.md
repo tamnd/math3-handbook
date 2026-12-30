@@ -39,7 +39,7 @@ Bảng cho $4(S_n + (-1)^n c_n) - \pi$ với ba lựa chọn, và @fig:cnin-madh
 Lôgarit cơ số 10 của sai số của $4(S_n + (-1)^n c_n)$ theo $n$. Ba đường cong dùng: không hiệu chỉnh, và hai số hạng hiệu chỉnh của Whish, p. 513, đọc với $p = 2n$.
 :::
 
-Với số hạng hiệu chỉnh thứ hai, 50 số hạng cho $\pi$ tới 11 chữ số thập phân. Dani kể một giá trị mà Sankara Variar gán cho Madhava năm 1556: một hình tròn đường kính 900000000000 có chu vi 2827433388233. Giá trị này “chính xác tới 11 chữ số thập phân, khi làm tròn” (p. 16). Giá trị thật đã làm tròn là 2827433388231, và Krishnachandran chỉ ra rằng, “trừ một trường hợp khó xảy ra”, không chuỗi nào được gán cho Madhava cho ra giá trị đã nêu [@krishnachandran2024, p. 1]. Cả hai bài đều là bản tiền ấn phẩm, chưa được bình duyệt. Dani đặt Madhava vào nửa sau của thế kỷ mười bốn (p. 16).
+Với số hạng hiệu chỉnh thứ hai, 50 số hạng cho $\pi$ tới 11 chữ số thập phân. Dani kể một giá trị mà Sankara Variar gán cho Madhava năm 1556: một hình tròn đường kính 900000000000 có chu vi 2827433388233. Giá trị này “chính xác tới 11 chữ số thập phân, khi làm tròn” (p. 16). Giá trị thật đã làm tròn là 2827433388231, và Krishnachandran chỉ ra rằng, “trừ một trường hợp khó xảy ra”, không chuỗi nào được gán cho Madhava cho ra giá trị đã nêu [@krishnachandran2024, p. 1]. Cả hai bài đều là bản tiền ấn phẩm, chưa được bình duyệt. Dani đặt Madhava vào nửa sau của thế kỷ 14 (p. 16).
 
 ## Câu hỏi về sự truyền bá
 

@@ -10,7 +10,7 @@ Chương thứ nhất của Cửu chương toán thuật cho bốn quy tắc tí
 
 ## Các con số của Liu Hui
 
-Liu Hui bắt đầu từ hình lục giác trong một hình tròn bán kính 10, và tìm mỗi cạnh mới từ cạnh trước bằng các tam giác vuông (pp. 48-49). Đa giác 96 cạnh có diện tích $313\tfrac{584}{625}$ và đa giác 192 cạnh có diện tích $314\tfrac{64}{625}$. Hai lần hiệu của chúng, $\tfrac{210}{625}$, là diện tích của 96 hình chữ nhật dựng trên các cạnh của đa giác 96 cạnh, với các mũi tên làm chiều cao. Rồi (p. 49):
+Liu Hui bắt đầu từ hình lục giác trong một hình tròn bán kính 10, và tìm mỗi cạnh mới từ cạnh trước bằng các tam giác vuông (pp. 48-49). Đa giác 96 cạnh có diện tích $313\tfrac{584}{625}$ và đa giác 192 cạnh có diện tích $314\tfrac{64}{625}$. Hai lần hiệu của chúng, $\tfrac{210}{625}$, là diện tích của 96 hình chữ nhật dựng trên các cạnh của đa giác 96 cạnh, với các mũi tên (đoạn từ trung điểm của cạnh tới cung) làm chiều cao. Rồi (p. 49):
 
 > “Nếu ta cộng tổng này vào diện tích của đa giác 96 cạnh, kết quả lớn hơn diện tích hình tròn.”
 
@@ -39,13 +39,13 @@ Cộng trên $n$ cạnh: $A - S_n < 2(S_{2n} - S_n)$. Đây chính là $A < S_{2
 
 Với $A = 100\pi$ và các diện tích của Liu Hui, @eq:cnin-liu-hui cho
 $$ 314\tfrac{64}{625} < 100\pi < 314\tfrac{169}{625}, \qquad\text{nên}\qquad 3.141024 < \pi < 3.142704. $$
-Các diện tích chính xác là $S_{96} = 313.93502\ldots$ và $S_{192} = 314.10319\ldots$, và Liu Hui đã cắt chúng xuống tới phần 625. Việc cắt làm cận trên giảm ít hơn $0.001$, và cận vẫn lớn hơn $100\pi$ hơn $0.1$.
+Các diện tích chính xác là $S_{96} = 313.93502\ldots$ và $S_{192} = 314.10319\ldots$, và Liu Hui đã cắt chúng xuống thành bội của 1/625. Việc cắt làm cận trên giảm ít hơn $0.001$, và cận vẫn lớn hơn $100\pi$ quá $0.1$.
 
 Phép nhân đôi của Liu Hui làm công việc của phép nhân đôi của Archimedes (@prop:arch-doubling).
 
 ## Các giá trị của Zu Chongzhi
 
-Sử của nhà Sui, *Suishu*, kể về Zu Chongzhi (theo Mikami là Tsu Ch'ung-chih). Zu đã tìm ra “các giới hạn trên và dưới, 3·1415927 và 3·1415926”, và hai phân số, “được gọi là giá trị chính xác và giá trị không chính xác. Đó là 355/113 và 22/7” (p. 50). Zu mất năm 501, thọ 71 tuổi (p. 52). Tác giả của *Suishu*, Wei Zheng (theo Mikami là Wei Chih), mất năm 643 (p. 50), nên lời kể này muộn hơn Zu hơn một thế kỷ.
+Sử của triều Sui, *Suishu*, kể về Zu Chongzhi (theo Mikami là Tsu Ch'ung-chih). Zu đã tìm ra “các giới hạn trên và dưới, 3·1415927 và 3·1415926”, và hai phân số, “được gọi là giá trị chính xác và giá trị không chính xác. Đó là 355/113 và 22/7” (p. 50). Zu mất năm 501, thọ 71 tuổi (p. 52). Tác giả của *Suishu*, Wei Zheng (theo Mikami là Wei Chih), mất năm 643 (p. 50), nên lời kể này muộn hơn Zu hơn một thế kỷ.
 
 Vì $355/113 = 3.14159292\ldots$, giá trị chính xác nằm *trên* giới hạn trên của Zu. Vậy Zu không lấy nó từ các cận của mình, và *Suishu* không nói ông đã tìm ra nó như thế nào. @fig:cnin-pi-values đặt các giá trị của chương này bên cạnh sai số của chúng.
 
@@ -78,7 +78,7 @@ Về tính tốt nhất, $u = 146$ và $v = 1$ cho $52163/16604$. Sai số của
 
 Các phân số 333/106 và 355/113 là hai phân số hội tụ liên tiếp của $\pi = [3; 7, 15, 1, 292, \ldots]$, và số hạng lớn 292 làm cho $355/113$ tốt đến thế. Liên phân số thuộc về T1.
 
-*Phát biểu lại mất đi những gì.* @prop:cnin-355-113 nói phân số này tốt đến mức nào, nhưng không nói Zu đã tìm ra nó như thế nào. Các tên “chính xác” và “không chính xác” đánh giá cách dùng, không đánh giá sai số. Định lý nói về diện tích, nhưng Liu Hui làm việc với các số đã cắt tới phần 625. Ông dừng ở $157/50$, một giá trị để dùng mà ông biết là quá nhỏ.
+*Phát biểu lại mất đi những gì.* @prop:cnin-355-113 nói phân số này tốt đến mức nào, nhưng không nói Zu đã tìm ra nó như thế nào. Các tên “chính xác” và “không chính xác” đánh giá cách dùng, không đánh giá sai số. Định lý nói về diện tích, nhưng Liu Hui làm việc với các số đã cắt xuống thành bội của 1/625. Ông dừng ở $157/50$, một giá trị để dùng mà ông biết là quá nhỏ.
 
 ::: check chk:cnin-liu-hui
 

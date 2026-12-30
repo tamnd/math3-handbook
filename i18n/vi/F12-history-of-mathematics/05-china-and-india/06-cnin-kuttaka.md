@@ -10,7 +10,7 @@ reviewed_by: ""
 
 > “Khi ba yugapāda và sáu mươi lần sáu mươi năm đã trôi qua (từ đầu yuga) thì hai mươi ba năm của đời tôi đã qua.”
 
-Clark đếm các năm từ đầu Kaliyuga và đi tới năm 499. Theo lời ông, “Lấy năm này làm niên đại soạn thảo của luận văn là điều tự nhiên” (p. 55).
+Clark đếm các năm từ đầu Kaliyuga và đi tới năm 499. Theo lời ông, “Lấy năm này làm niên đại soạn thảo của chuyên luận là điều tự nhiên” (p. 55).
 
 ## Một giá trị của hình tròn
 
@@ -57,14 +57,14 @@ Clark lấy ví dụ này từ nhà chú giải Paramesvara (pp. 44-47): tìm $x
 
 *Phương trình thứ hai.* Ở đây lấy 3 vì $(3 + 7)/5 = 2$ (p. 45). Vì $1 \cdot 3 - 5 \cdot 2 = -7$, xích giải $17x - 45z = -7$ với số đỉnh 34, và Paramesvara lấy $45 - 34 = 11$ (p. 46).
 
-*Cả hai cùng nhau.* Bây giờ $x = 15 + 29w$ phải cho số dư 11 khi chia cho 45, nên $29w - 45v = -4$. Xích cho $w = 34$ và $x = 1001$, “số nhỏ nhất sẽ thỏa mãn cả hai phương trình” (p. 47). Các nghiệm khác khác 1001 một bội của $29 \cdot 45 = 1305$.
+*Cả hai cùng nhau.* Bây giờ $x = 15 + 29w$ phải cho số dư 11 khi chia cho 45, nên $29w - 45v = -4$. Xích cho $w = 34$ và $x = 1001$, “số nhỏ nhất sẽ thỏa mãn cả hai phương trình” (p. 47). Các nghiệm còn lại khác 1001 một bội của $29 \cdot 45 = 1305$.
 :::
 
 ::: figure fig:cnin-kuttaka {fig=f12-cnin-kuttaka width=0.8}
 Phương trình thứ nhất của ví dụ của Paramesvara, $8x - 29y = 4$. Bên trái: phép chia qua lại và số giả định 6. Bên phải: xích, được dựng từ dưới lên theo quy tắc của @thm:cnin-kuttaka. Số đỉnh 73 cho số dư 15.
 :::
 
-*Phát biểu lại mất đi những gì.* Định lý cố định chỗ phép chia dừng và dấu cần dùng, nhưng các câu thơ thì không. Clark hỏi: “Có phải tiếp tục tới chỗ số dư cuối là 1 không? Có phải số các thương lấy để làm xích phải là một số chẵn không?” (p. 47). Ông cũng ghi rằng, nói chặt chẽ, quy tắc chỉ bao gồm quá trình thứ ba, và coi phương trình đơn là điều đã biết (p. 47). Từ *matigunam* khó đọc, và Clark bác bỏ một cách dịch của nó (pp. 43-44). Vậy định lý là một cách đọc các khổ thơ, cách đọc theo Paramesvara và Brahmagupta.
+*Phát biểu lại mất đi những gì.* Định lý cố định chỗ phép chia dừng và dấu cần dùng, nhưng các câu thơ thì không. Clark hỏi: “Có nhất thiết phải tiếp tục tới chỗ số dư cuối là 1 không? Số các thương lấy để làm xích có nhất thiết phải là số chẵn không?” (p. 47). Ông cũng ghi rằng, nói chặt chẽ, quy tắc chỉ bao gồm quá trình thứ ba, và coi phương trình đơn là điều đã biết (p. 47). Từ *matigunam* khó đọc, và Clark bác bỏ một cách dịch của nó (pp. 43-44). Vậy định lý là một cách đọc các khổ thơ, cách đọc theo Paramesvara và Brahmagupta.
 
 ::: check chk:cnin-kuttaka
 

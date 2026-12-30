@@ -18,7 +18,7 @@ Trước khi đọc tiếp, bạn hãy giải hệ này theo cách của mình. 
 
 Cửu chương toán thuật không viết phương trình nào. Các số của một điều kiện đứng trong một cột của bảng, từ trên xuống dưới, và số đấu đứng ở chân cột. Mikami in bảng với điều kiện thứ nhất ở cột bên phải và điều kiện thứ ba ở cột bên trái [@mikami1913, p. 18]. Hai trang sau, ông thêm một nhận xét (p. 20):
 
-> “Tuy vậy, cách thao tác của người Trung Quốc chắc chắn đã được làm với các quân tính, không phải trên một sơ đồ viết ra.”
+> “Tuy vậy, có vẻ chắc chắn rằng cách thao tác của người Trung Quốc đã được làm với các quân tính, không phải trên một sơ đồ viết ra.”
 
 Vì vậy bảng của @fig:cnin-board là hình vẽ của chúng tôi cho các con số, không phải một trang sách.
 

@@ -19,11 +19,11 @@ Bằng kuttaka, tìm số dương nhỏ nhất cho số dư 5 khi chia cho 8 và
 :::
 
 ::: exercise exr:cnin-zero-real {level=1}
-Với mỗi quy tắc của Brahmagupta trong @sec:cnin-zero, nói nó có đúng trong các số thực không. Với quy tắc “Số rỗng, chia cho số rỗng, là không”, chỉ ra luật nào của phân số bị phá vỡ.
+Với mỗi quy tắc của Brahmagupta trong @sec:cnin-zero, nói nó có đúng trong các số thực không. Với quy tắc “Số rỗng, chia cho số rỗng, bằng không”, chỉ ra luật nào của phân số bị phá vỡ.
 :::
 
 ::: exercise exr:cnin-aryabhata {level=1}
-Chứng tỏ rằng $62832/20000 = 3.1416$, và khoảng cách của nó tới $\pi$ là $7.3 \cdot 10^{-6}$ khi làm tròn tới hai chữ số.
+Chỉ ra rằng $62832/20000 = 3.1416$, và khoảng cách của nó tới $\pi$ là $7.3 \cdot 10^{-6}$ khi làm tròn tới hai chữ số.
 :::
 
 ::: exercise exr:cnin-ninety-two {level=2}
@@ -43,7 +43,7 @@ Bhaskara cũng hợp bằng hiệu [@colebrooke1817, p. 171]. Chứng minh rằn
 :::
 
 ::: exercise exr:cnin-thirteen {level=2}
-Chứng tỏ rằng $18^2 - 13 \cdot 5^2 = -1$, và dùng @prop:cnin-brahmagupta-lemmas để giải $x^2 - 13y^2 = 1$.
+Chỉ ra rằng $18^2 - 13 \cdot 5^2 = -1$, và dùng @prop:cnin-brahmagupta-lemmas để giải $x^2 - 13y^2 = 1$.
 :::
 
 ::: exercise exr:cnin-polygons {level=2}
@@ -51,15 +51,15 @@ Chứng tỏ rằng $18^2 - 13 \cdot 5^2 = -1$, và dùng @prop:cnin-brahmagupta
 :::
 
 ::: exercise exr:cnin-between {level=2}
-Chứng tỏ rằng $(n^2 + 1)/(n(4n^2 + 5))$ nằm thực sự giữa $1/(4n + 2)$ và $1/(4n - 2)$ với mọi $n \ge 1$.
+Chỉ ra rằng $(n^2 + 1)/(n(4n^2 + 5))$ nằm thực sự giữa $1/(4n + 2)$ và $1/(4n - 2)$ với mọi $n \ge 1$.
 :::
 
 ::: exercise exr:cnin-four {level=3}
-Cho $x^2 - Ny^2 = \pm 4$ với $x, y \ge 1$. Nếu $x$ và $y$ chẵn, chứng tỏ rằng $(x/2, y/2)$ là một bộ ba với số cộng $\pm 1$. Nếu $x$ chẵn và $y$ lẻ, chứng tỏ rằng $4 \mid N$, nên trường hợp này cho một bộ ba với $N/4$ thay cho $N$. Nếu $x$ lẻ, chứng tỏ rằng $X = x(x^2 \mp 3)/2$ và $Y = y(x^2 \mp 1)/2$ là các số nguyên với $X^2 - NY^2 = \pm 1$, với các dấu của số cộng. Gợi ý: so sánh $X + Y\sqrt{N}$ với $((x + y\sqrt{N})/2)^3$. Quy tắc của Brahmagupta cho số cộng 4 nằm ở p. 365 của [@colebrooke1817].
+Cho $x^2 - Ny^2 = \pm 4$ với $x, y \ge 1$. Nếu $x$ và $y$ chẵn, chỉ ra rằng $(x/2, y/2)$ là một bộ ba với số cộng $\pm 1$. Nếu $x$ chẵn và $y$ lẻ, chỉ ra rằng $4 \mid N$, nên trường hợp này cho một bộ ba với $N/4$ thay cho $N$. Nếu $x$ lẻ, chỉ ra rằng $X = x(x^2 \mp 3)/2$ và $Y = y(x^2 \mp 1)/2$ là các số nguyên với $X^2 - NY^2 = \pm 1$, với các dấu của số cộng. Gợi ý: so sánh $X + Y\sqrt{N}$ với $((x + y\sqrt{N})/2)^3$. Quy tắc của Brahmagupta cho số cộng 4 nằm ở p. 365 của [@colebrooke1817].
 :::
 
 ::: exercise exr:cnin-zu {level=3}
-Chứng tỏ bằng các phân số chính xác rằng $355/113 > 3.1415927$. Rồi dùng $3.1415926535 < \pi < 3.1415926536$ để chứng tỏ rằng $355/113 - \pi$ là $2.67 \cdot 10^{-7}$ khi làm tròn tới ba chữ số.
+Chỉ ra bằng các phân số chính xác rằng $355/113 > 3.1415927$. Rồi dùng $3.1415926535 < \pi < 3.1415926536$ để chỉ ra rằng $355/113 - \pi$ là $2.67 \cdot 10^{-7}$ khi làm tròn tới ba chữ số.
 :::
 
 ::: exercise exr:cnin-best {level=3}

@@ -14,7 +14,7 @@ Các khổ thơ 65 và 66 kết hợp hai bộ ba (p. 363). “Số nhân” là
 
 > “Tích của [cặp] đầu, nhân với số nhân, cộng thêm tích của [cặp] cuối, là một căn ‘cuối’. Tổng các tích của phép nhân chéo là một căn ‘đầu’.”
 
-Số cộng mới là tích của hai số cộng. Ta gọi bộ ba mới là **bhavana (phép hợp)** của hai bộ ba. Colebrooke dịch từ tiếng Phạn này là “composition”, trong một ghi chú cho *Bijaganita* của Bhaskara mà ông lấy từ nhà chú giải Krishna (p. 171).
+Số cộng mới là tích của hai số cộng. Ta gọi bộ ba mới là **bhavana (phép hợp)** của hai bộ ba. Colebrooke dịch từ tiếng Phạn này sang tiếng Anh là “composition” (phép hợp), trong một ghi chú cho *Bijaganita* của Bhaskara mà ông lấy từ nhà chú giải Krishna (p. 171).
 
 ::: proposition prop:cnin-bhavana (Phép hợp) {lean="none: an identity of polynomials, checked by expanding both sides"}
 Với mọi số $x_1, y_1, x_2, y_2$ và $N$,
@@ -38,7 +38,7 @@ Theo @prop:cnin-bhavana, $(x^2 + Ny^2)^2 - N(2xy)^2 = k^2$. Chia cho $k^2$ để
 Trang 365 cho một quy tắc với $k = 4$, và @exr:cnin-four bàn về $k = \pm 4$.
 
 ::: example ex:cnin-ninety-two (Các ví dụ của Brahmagupta)
-Câu hỏi ở p. 364 đòi điều này với $N = 92$ và $N = 83$, và hứa rằng người giải “trong vòng một năm [là] một nhà toán học”. Với 92, lời giải mẫu sau câu hỏi bắt đầu từ $10^2 - 92 \cdot 1^2 = 8$. Bhavana với chính nó cho $(192, 20, 64)$. Chia cho 8 cho $(24, 5/2, 1)$, có một phân số. Bhavana của bộ ba này với chính nó cho $(1151, 120, 1)$. Với 83, lời giải bắt đầu từ $9^2 - 83 \cdot 1^2 = -2$, và @prop:cnin-brahmagupta-lemmas cho $(82, 9)$ (p. 364).
+Câu hỏi ở p. 364 đòi điều này với $N = 92$ và $N = 83$, và hứa rằng người giải “trong vòng một năm [là] một nhà toán học”. Với 92, lời giải mẫu sau câu hỏi bắt đầu từ $10^2 - 92 \cdot 1^2 = 8$. Bhavana với chính nó cho $(192, 20, 64)$. Chia cho 8 ta được $(24, 5/2, 1)$, có một phân số. Bhavana của bộ ba này với chính nó cho $(1151, 120, 1)$. Với 83, lời giải bắt đầu từ $9^2 - 83 \cdot 1^2 = -2$, và @prop:cnin-brahmagupta-lemmas cho $(82, 9)$ (p. 364).
 :::
 
 @fig:cnin-pell cho thấy con đường với 92. Mỗi bộ ba là một điểm gần đường của $k$ của nó, và phép chia cho 8 giữ nguyên tỉ số $x/y$.
@@ -68,7 +68,7 @@ Với 3, $|k|(xY - yX) = x^2 + xym - xym - Ny^2 = k$.
 :::
 
 ::: example ex:cnin-sixty-seven (Các ví dụ của Bhaskara)
-Bhaskara hỏi với $N = 67$ và $N = 61$ (p. 176). Ông thêm: “Hãy nói ra, bạn ơi, nếu phương pháp của bình phương chịu tác động đã được trải khắp tâm trí bạn, như một dây leo.” Với 67, ông bắt đầu từ $(8, 1, -3)$. Các số nhân 7, 5 và 9 cho $(41, 5, 6)$, $(90, 11, -7)$ và $(221, 27, -2)$ (pp. 176-177). Bhavana của bộ ba cuối với chính nó cho $(97684, 11934, 4)$. Chia các căn cho 2, căn của số cộng 4, cho $48842^2 - 67 \cdot 5967^2 = 1$ (pp. 177-178), như trong @prop:cnin-brahmagupta-lemmas. Với 61, số nhân 7 đưa $(8, 1, 3)$ tới $(39, 5, -4)$. Chia cho 2 cho $(39/2, 5/2, -1)$, và hai phép hợp với bộ ba này cho $(29718, 3805, -1)$, bộ ba của @exr:cnin-four. Bhavana của bộ ba đó với chính nó cho (p. 178)
+Bhaskara hỏi với $N = 67$ và $N = 61$ (p. 176). Ông thêm: “Hãy nói ra, bạn ơi, nếu phương pháp của bình phương chịu tác động đã được trải khắp tâm trí bạn, như một dây leo.” Với 67, ông bắt đầu từ $(8, 1, -3)$. Các số nhân 7, 5 và 9 cho $(41, 5, 6)$, $(90, 11, -7)$ và $(221, 27, -2)$ (pp. 176-177). Bhavana của bộ ba cuối với chính nó cho $(97684, 11934, 4)$. Chia các căn cho 2, căn của số cộng 4, cho $48842^2 - 67 \cdot 5967^2 = 1$ (pp. 177-178), như trong @prop:cnin-brahmagupta-lemmas. Với 61, số nhân 7 đưa $(8, 1, 3)$ tới $(39, 5, -4)$. Chia cho 2 ta được $(39/2, 5/2, -1)$, và hai phép hợp với bộ ba này cho $(29718, 3805, -1)$, bộ ba của @exr:cnin-four. Bhavana của bộ ba đó với chính nó cho (p. 178)
 $$ 1766319049^2 - 61 \cdot 226153980^2 = 1. $$
 :::
 

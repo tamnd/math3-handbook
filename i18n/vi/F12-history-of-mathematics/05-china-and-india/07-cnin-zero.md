@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Brahmagupta soạn *Brahmasphutasiddhanta* năm 628, tức là 129 năm sau *Aryabhatiya* nếu ta chấp nhận niên đại 499 [@clark1930, p. xi]. Chương XVIII của nó bàn về đại số, và Colebrooke dịch nó năm 1817. Trong các khổ thơ 31 tới 36, Brahmagupta cho các quy tắc về các đại lượng “khẳng định” và “âm” và về “số rỗng”, tức số không của chúng ta [@colebrooke1817, pp. 339-340]. Đây là quy tắc của ông cho các tích (p. 339):
 
-> “Tích của một đại lượng âm và một đại lượng khẳng định là âm; của hai đại lượng âm là dương; của hai đại lượng khẳng định là khẳng định. Tích của số rỗng và đại lượng âm, hoặc của số rỗng và đại lượng khẳng định, là không; của hai số rỗng là số rỗng.”
+> “Tích của một đại lượng âm và một đại lượng khẳng định là âm; của hai đại lượng âm là dương; của hai đại lượng khẳng định là khẳng định. Tích của số rỗng và đại lượng âm, hoặc của số rỗng và đại lượng khẳng định, bằng không; của hai số rỗng là số rỗng.”
 
-Các quy tắc cho tổng và hiệu cũng thuộc cùng loại. Ví dụ, “Đại lượng âm, lấy đi từ số rỗng, trở thành dương” (p. 339). Đây là bước của @sec:cnin-fangcheng lấy một số từ chỗ không có gì. Rồi các quy tắc cho phép chia nói “Số rỗng, chia cho số rỗng, là không” (p. 339). Một số dương hoặc âm chia cho số rỗng “là một phân số có nó làm mẫu số” (p. 340).
+Các quy tắc cho tổng và hiệu cũng thuộc cùng loại. Ví dụ, “Đại lượng âm, lấy đi từ số rỗng, trở thành dương” (p. 339). Đây là bước của @sec:cnin-fangcheng lấy một số từ chỗ không có gì. Rồi các quy tắc cho phép chia nói “Số rỗng, chia cho số rỗng, bằng không” (p. 339). Một số dương hoặc âm chia cho số rỗng “là một phân số có nó làm mẫu số” (p. 340).
 
 ## Một trường giữ những quy tắc nào
 
@@ -28,7 +28,7 @@ Cho $F$ là một trường.
 Với 1, $0 \cdot a = (0 + 0)a = 0 \cdot a + 0 \cdot a$, và ta trừ $0 \cdot a$ ở cả hai vế. Khi đó $(-a)b + ab = (-a + a)b = 0$, nên $(-a)b = -(ab)$. Dùng hai lần, điều này cho $(-a)(-b) = -(a(-b)) = -(-(ab)) = ab$. Với 2, theo 1, $0 \cdot z = 0$, và $0 \ne 1$ là một tiên đề của trường. Với 3, $0/0 = 0 \ne 1$. Ngoài ra $0/0 + 1/1 = 0 + 1 = 1$, nhưng quy tắc cho $(0 \cdot 1 + 1 \cdot 0)/(0 \cdot 1) = 0/0 = 0$.
 :::
 
-Vậy quy tắc “Số rỗng, chia cho số rỗng, là không” phá vỡ các luật của phân số. Đại số hiện đại để $a/0$ không có giá trị. Một số trợ lý chứng minh, trong đó có thư viện Mathlib của Lean, quả thật đặt $a/0 = 0$ theo quy ước, để phép chia được định nghĩa ở mọi nơi. Chúng trả giá cho điều đó bằng giả thiết $a \ne 0$ trong các luật như $a/a = 1$.
+Vậy quy tắc “Số rỗng, chia cho số rỗng, bằng không” phá vỡ các luật của phân số. Đại số hiện đại để $a/0$ không có giá trị. Một số trợ lý chứng minh, trong đó có thư viện Mathlib của Lean, quả thật đặt $a/0 = 0$ theo quy ước, để phép chia được định nghĩa ở mọi nơi. Chúng trả giá cho điều đó bằng giả thiết $a \ne 0$ trong các luật như $a/a = 1$.
 
 *Phát biểu lại mất đi những gì.* Các từ “khẳng định”, “âm” và “số rỗng” là của Colebrooke. Mệnh đề đặt các đại lượng vào một trường mà Brahmagupta không có. Các quy tắc của ông là một danh sách các trường hợp, mỗi trường hợp cho một cặp dấu, còn trường cho ra chúng từ một vài tiên đề. Cụm từ “một phân số có nó làm mẫu số” giữ $a/0$ như một dạng viết, và một trường không có dạng như vậy.
 
