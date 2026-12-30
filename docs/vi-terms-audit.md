@@ -8699,3 +8699,73 @@ Terms that the plan homes, by chapter:
 | 12 | mixed characteristic polynomial; matching polynomial; 2-lift; Ramanujan graph | đa thức đặc trưng hỗn hợp; đa thức cặp ghép; nâng bậc hai; đồ thị Ramanujan |
 | 13 | barrier function of a real stable polynomial; Marcus-Spielman-Srivastava theorem | hàm chắn của đa thức ổn định thực; định lý Marcus-Spielman-Srivastava |
 | 13 | Weaver's conjecture; paving; Kadison-Singer problem | giả thuyết Weaver; phép lát; bài toán Kadison-Singer |
+
+### 5.72 Algebraic combinatorics (D6)
+
+These words were decided from the plan `docs/plan/109_d6.md` before the first chapter, and compared with the registry and with the words of A8, D1, D2, D13, A5, F14 and G12 in this file. Words of those volumes stay: phân hoạch, biểu đồ Young, bảng Young, bảng Young chuẩn, bảng Young nửa chuẩn, thứ tự trội, số Kostka, quy tắc Young, độ dài móc, công thức độ dài móc, dải biên, quy tắc Murnaghan-Nakayama, môđun Specht, môđun hoán vị Young, phân hoạch phẳng, phép đối hợp đổi dấu, điểm giảm, chỉ số chính, chỉ số chu trình, hoán vị luân phiên, đa thức đối xứng, đa thức đối xứng sơ cấp, đa thức Schur, hàm tử Schur, đa thức sắc độ, mở rộng tuyến tính, dàn, không gian trọng, vectơ trọng cao nhất, mẫu Gelfand-Tsetlin.
+
+For many of these words no firm Vietnamese source was found when the plan was written, so they wait for a native reader (#2560). The most doubtful are biểu đồ kích thích (excited diagram), phép plethysm (plethysm), điện tích của từ (charge), phép sơ tán (evacuation), phép nắn thẳng (rectification), từ dàn (lattice word), định thức luân phiên (alternant), dải băng (ribbon) and bàn tính của phân hoạch (abacus).
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Algebraic Combinatorics (title of D6) | Tổ hợp đại số |
+| shape (of a tableau); skew; straight shape | hình dạng; lệch; hình dạng thẳng |
+| cell; row; column; corner; inner corner | ô; hàng; cột; góc; góc trong |
+| filling; entry; weight (of a tableau) | cách điền; số trong ô; trọng số. Trọng is the weight of a representation |
+| content (of a cell) | số nội dung c(ô). Nội dung alone is the content of a polynomial in A4 and A7 |
+| height (of a border strip); sign | chiều cao; dấu |
+| containment of diagrams; to cover | sự chứa nhau của biểu đồ; phủ |
+| up operator; down operator | toán tử lên; toán tử xuống |
+| symmetric function; symmetric polynomial | hàm đối xứng (infinitely many variables); đa thức đối xứng |
+| identity (of Cauchy, of Newton) | đẳng thức Cauchy; hằng đẳng thức Newton, as in A5 |
+| commutant; bicommutant theorem | tâm hóa tử, as in A6; định lý tâm hóa tử kép cho đại số nửa đơn. The short form định lý tâm hóa tử kép is the theorem of A6 on central simple algebras |
+| dual bases; adjoint (of a product) | hai cơ sở đối ngẫu; toán tử liên hợp |
+| specialization | phép đặc biệt hóa |
+| kernel (of Cauchy) | nhân Cauchy. Hạt nhân is the kernel of a homomorphism |
+| shuffle (of words); overlapping shuffle | cách trộn hai từ; cách trộn có chồng. Cách tráo and phép xáo are for cards |
+| ribbon | dải băng; the border strip stays dải biên |
+| to insert; to bump; row insertion | chèn; đẩy ra; phép chèn theo hàng |
+| two-line array | bảng hai dòng |
+| reading word; row word; reverse reading word | từ đọc; từ theo hàng; từ đọc ngược |
+| slide; hole; to rectify | bước trượt; lỗ trống; nắn thẳng |
+| jeu de taquin | jeu de taquin, with trò xếp hình trượt at the first use |
+| promotion; evacuation | phép thăng; phép sơ tán |
+| Frobenius characteristic; character | ánh xạ đặc trưng Frobenius; đặc trưng. Đặc số is the characteristic of a field |
+| bead; runner; abacus | hạt; thanh; bàn tính |
+| core; quotient (of a partition) | lõi; thương |
+| type (of a p-group); cotype | kiểu; kiểu của thương |
+| ballot; candidate; vote | cuộc bầu cử; ứng cử viên; phiếu |
+| tournament (of players) | vòng đấu |
+| plane partition in a box | phân hoạch phẳng trong hộp |
+| proper colouring; acyclic orientation; sink | cách tô màu đúng; định hướng không chu trình; đỉnh chìm |
+| saturated chain | xích bão hòa |
+| saturation theorem (home A17) | định lý bão hòa |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Young, Schur, Frobenius, Kostka, Pieri, Jacobi, Trudi, Bender, Knuth, Hillman, Grassl, Naruse, Robinson, Schensted, Greene, Gessel, Fomin, Schützenberger, Lascoux, Littlewood, Richardson, Murnaghan, Nakayama, Kronecker, Foulkes, Howe, Hall, Macdonald, Stembridge, Knutson, Tao | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Young's lattice; skew diagram; skew tableau; horizontal strip; vertical strip | dàn Young; biểu đồ lệch; bảng Young lệch; dải ngang; dải dọc |
+| 1 | Bender-Knuth involution; reverse plane partition; Hillman-Grassl correspondence; excited diagram | phép đối hợp Bender-Knuth; phân hoạch phẳng ngược; tương ứng Hillman-Grassl; biểu đồ kích thích |
+| 2 | ring of symmetric functions; monomial symmetric function; elementary symmetric function; complete homogeneous symmetric function; power sum symmetric function | vành các hàm đối xứng; hàm đối xứng đơn thức; hàm đối xứng sơ cấp; hàm đối xứng thuần nhất đầy đủ; hàm đối xứng tổng lũy thừa |
+| 2 | fundamental theorem of symmetric functions; omega involution; principal specialization; exponential specialization; plethysm | định lý cơ bản về hàm đối xứng; phép đối hợp omega; phép đặc biệt hóa chính; phép đặc biệt hóa mũ; phép plethysm |
+| 3 | Hall inner product; Cauchy kernel; forgotten symmetric function; skewing operator; contingency table | tích trong Hall; nhân Cauchy; hàm đối xứng bị quên; toán tử làm lệch; bảng có tổng biên cho trước |
+| 4 | Schur function; skew Schur function; alternant; bialternant formula; Cauchy determinant | hàm Schur; hàm Schur lệch; định thức luân phiên; công thức thương hai định thức luân phiên; định thức Cauchy |
+| 4 | Cauchy identity; dual Cauchy identity; Pieri rule; Jacobi-Trudi formula; hook-content formula | đẳng thức Cauchy; đẳng thức Cauchy đối ngẫu; quy tắc Pieri; công thức Jacobi-Trudi; công thức móc và nội dung |
+| 5 | quasisymmetric function; monomial quasisymmetric function; fundamental quasisymmetric function; P-partition; shuffle product | hàm tựa đối xứng; hàm tựa đối xứng đơn thức; hàm tựa đối xứng cơ bản; P-phân hoạch; tích trộn |
+| 5 | descent of a standard tableau; standardization; ribbon Schur function; chromatic symmetric function | điểm giảm của bảng Young chuẩn; phép đưa về bảng chuẩn; hàm Schur dải băng; hàm đối xứng sắc độ |
+| 6 | row insertion; recording tableau; Robinson-Schensted correspondence; RSK correspondence; dual RSK correspondence | phép chèn theo hàng; bảng ghi; tương ứng Robinson-Schensted; tương ứng RSK; tương ứng RSK đối ngẫu |
+| 6 | growth diagram; reading word; Knuth equivalence; Greene's theorem | sơ đồ tăng trưởng; từ đọc; tương đương Knuth; định lý Greene |
+| 7 | jeu de taquin; rectification; plactic monoid; product of tableaux; evacuation | jeu de taquin; phép nắn thẳng; vị nhóm plactic; tích các bảng Young; phép sơ tán |
+| 8 | Frobenius characteristic; induction product; Frobenius character formula; skew character | ánh xạ đặc trưng Frobenius; tích cảm sinh; công thức đặc trưng Frobenius; đặc trưng lệch |
+| 8 | Littlewood-Richardson coefficient; Kronecker coefficient; Foulkes's conjecture | hệ số Littlewood-Richardson; hệ số Kronecker; giả thuyết Foulkes |
+| 9 | border-strip tableau; beta-set; abacus of a partition; k-core; k-quotient | bảng dải biên; tập beta; bàn tính của phân hoạch; k-lõi; k-thương |
+| 10 | polynomial representation; rational representation; polynomial character; bicommutant theorem | biểu diễn đa thức; biểu diễn hữu tỉ; đặc trưng đa thức; định lý tâm hóa tử kép cho đại số nửa đơn |
+| 10 | Schur-Weyl duality; Howe duality for GL_m × GL_k; interlacing partitions | đối ngẫu Schur-Weyl; đối ngẫu Howe cho GL_m × GL_k; hai phân hoạch xen kẽ |
+| 11 | Hall-Littlewood polynomial; Kostka-Foulkes polynomial; charge | đa thức Hall-Littlewood; đa thức Kostka-Foulkes; điện tích của từ |
+| 11 | type of a finite abelian p-group; Hall polynomial; Hall algebra | kiểu của p-nhóm abel hữu hạn; đa thức Hall; đại số Hall |
+| 12 | lattice word; Littlewood-Richardson tableau; Littlewood-Richardson rule | từ dàn; bảng Littlewood-Richardson; quy tắc Littlewood-Richardson |

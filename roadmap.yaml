@@ -1938,7 +1938,7 @@ volumes:
     budget: 400
     prerequisites: [D2, A8]
     msc: ["05E", "05A", "20C"]
-    status: planned
+    status: writing
   - code: D7
     title: Extremal Combinatorics
     slug: extremal-combinatorics
